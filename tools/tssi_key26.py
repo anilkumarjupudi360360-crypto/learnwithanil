@@ -73,3 +73,47 @@ def counts():
 
 if __name__ == '__main__':
     print(len(key_html()), counts())
+
+
+def brand_hero(h1, lede_html):
+    """Branded top of /ts-police-si-answer-key-2026.html (Anil, 29 Nov 2026: "make it ... branded page"): replaces the plain
+    h1 + lede of static_page() (notif_page passes NOTIFS[rel]['hero'] through). Keeps the same h1 text for search."""
+    rows = load()['key']
+    nd = sum(1 for x in rows if x.get('doubt'))
+    css = ('<style>.lwah{position:relative;overflow:hidden;border-radius:18px;margin:6px 0 16px;color:#fff;'
+           'background:radial-gradient(circle at 92% 8%,rgba(251,191,36,.35),transparent 38%),linear-gradient(135deg,#0b1f5c 0%,#1846C7 58%,#2f6bff 100%);'
+           'box-shadow:0 10px 30px rgba(24,70,199,.25)}'
+           '.lwah:before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.08) 1px,transparent 1px);background-size:18px 18px;pointer-events:none}'
+           '.lwah-in{position:relative;padding:18px 22px 20px}'
+           '.lwah-top{display:flex;align-items:center;gap:10px;flex-wrap:wrap}'
+           '.lwah-la{width:40px;height:40px;border-radius:50%;background:#fff;color:#1846C7;display:grid;place-items:center;font-family:Archivo,sans-serif;font-weight:800;font-size:16px;box-shadow:inset 0 0 0 3px rgba(24,70,199,.25)}'
+           '.lwah-br{font-family:Archivo,sans-serif;font-weight:800;font-size:19px;letter-spacing:.2px}'
+           '.lwah-chip{margin-left:auto;border:1px solid rgba(255,255,255,.45);border-radius:999px;padding:4px 12px;font-size:13px;font-weight:700;background:rgba(255,255,255,.1)}'
+           '.lwah-main{display:grid;grid-template-columns:1fr 230px;gap:22px;align-items:center;margin-top:14px}'
+           '.lwah-kick{display:inline-block;background:#fbbf24;color:#3b2300;border-radius:6px;padding:3px 9px;font-size:12.5px;font-weight:800;letter-spacing:.4px;text-transform:uppercase}'
+           '.lwah h1{color:#fff;font-size:clamp(26px,4.4vw,40px);line-height:1.1;margin:10px 0 8px;max-width:none}'
+           '.lwah .lede{color:rgba(255,255,255,.9);margin:0 0 12px;font-size:15.5px;max-width:none}'
+           '.lwah-st{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}.lwah-st span{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);border-radius:10px;padding:6px 10px;font-size:13.5px;font-weight:600}'
+           '.lwah-st b{font-family:Archivo,sans-serif;font-size:17px;margin-right:4px}'
+           '.lwah-ac{display:flex;flex-wrap:wrap;gap:10px}.lwah-ac a{border-radius:999px;padding:11px 18px;font-weight:800;text-decoration:none;font-size:15px}'
+           '.lwah-ac .p{background:#fbbf24;color:#2b1a00}.lwah-ac .s{background:#fff;color:#1846C7}.lwah-ac .t{color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.6)}'
+           '.lwah-who{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);border-radius:16px;padding:14px;text-align:center}'
+           '.lwah-who img{width:120px;height:120px;border-radius:50%;object-fit:cover;border:4px solid #fbbf24;display:block;margin:0 auto 8px}'
+           '.lwah-who b{display:block;font-size:16px}.lwah-who span{display:block;font-size:13px;opacity:.88;line-height:1.35}'
+           '.lwah-who a{display:inline-block;margin-top:8px;background:#22c55e;color:#fff;border-radius:999px;padding:6px 12px;font-weight:700;font-size:13px;text-decoration:none}'
+           '@media(max-width:720px){.lwah-main{grid-template-columns:1fr}.lwah-who{display:flex;gap:12px;align-items:center;text-align:left}'
+           '.lwah-who img{width:64px;height:64px;margin:0;border-width:3px}.lwah-who a{margin-top:4px}.lwah-chip{margin-left:0}.lwah-in{padding:16px}}</style>')
+    return (css + '<section class="lwah" aria-label="Learn with Anil answer key"><div class="lwah-in">'
+            '<div class="lwah-top"><span class="lwah-la" aria-hidden="true">LA</span><span class="lwah-br">Learn with Anil</span>'
+            '<span class="lwah-chip">Exam held · 29 Nov 2026</span></div>'
+            '<div class="lwah-main"><div>'
+            '<span class="lwah-kick">TGPRB · SI Prelims · Booklet D · Set Q</span>'
+            f'<h1>{h1}</h1><p class="lede">{lede_html}</p>'
+            f'<div class="lwah-st"><span><b>200</b>answers with reasons</span><span><b>{nd}</b>debatable, flagged</span><span><b>Free</b>PDF download</span></div>'
+            '<div class="lwah-ac"><a class="p" href="/ts-police-si-answer-key-2026-booklet-d.pdf" download>⬇ Download PDF</a>'
+            '<a class="s" href="/ts-police-si-key-2026-marks-checker.html">Check my marks in every key →</a>'
+            '<a class="t" href="#akq1">See the answers</a></div></div>'
+            '<div class="lwah-who"><img src="/anil.jpg" alt="Jupudi Anil Kumar" width="120" height="120"><div>'
+            '<b>Key by Jupudi Anil Kumar</b><span>UPSC faculty &amp; mentor · Founder, Learn with Anil</span>'
+            '<a href="https://wa.me/919494792739?text=' + 'Doubt%20on%20the%20TS%20SI%202026%20answer%20key' + '" rel="nofollow">💬 Doubt? WhatsApp</a></div></div>'
+            '</div></div></section>')
