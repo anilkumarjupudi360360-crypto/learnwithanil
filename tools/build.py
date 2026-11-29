@@ -8684,7 +8684,7 @@ MOCK_PACKS = {
                           'five options per question; every puzzle is checked by computer to have exactly one solution.',
                           'The full mock runs on one 45-minute timer; take a section on its own for its real limit (Reasoning 25 minutes, Numerical Ability 20 minutes). '
                           'Every question, option and explanation is in English and Hindi.'],
-                   mocks=[dict(id=f'bk-ibpsrrb-{i}', name=f'Mock {i}', qn=80, mins=45, live=(i <= 3), pmins={'rea': 25, 'qa': 20},   # Mock 3 on 29 Nov 2026 (Anil: "upload only 3 tests of IBPS RRB clerk mocks")
+                   mocks=[dict(id=f'bk-ibpsrrb-{i}', name=f'Mock {i}', qn=80, mins=45, live=(i <= 4), pmins={'rea': 25, 'qa': 20},   # Mocks 3-4 on 29 Nov 2026 (Anil: "upload only 3 tests of IBPS RRB clerk mocks")
                                parts=[('rea', 'Reasoning', ['rea']), ('qa', 'Numerical Ability', ['qa'])])
                           for i in range(1, 11)]),
   # Anil, 16 Nov 2026: "start a test series for this exam (KEA FDA & SDA) ... and upload 1st test"; chose "all new questions" and the name
