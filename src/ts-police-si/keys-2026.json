@@ -1,0 +1,5 @@
+{
+ "about": "TS Police SI Preliminary Written Test, 29 Nov 2026. Answer keys of other institutes for the marks checker (/ts-police-si-key-2026-marks-checker.html). The Learn with Anil key is read from key-2026-prelims-booklet-d.json and need not be listed here. Each key: id, name, booklet (A/B/C/D), when (as published), src (link to the institute's key, optional), ans = list of 200 strings in that booklet's question order: \"1\"-\"4\", two digits like \"13\" when the key accepts either, \"\" when the key gives no answer. booklets: question order of each booklet against booklet D (list of 200 booklet-D numbers); D is the master and needs no entry. Add a booklet when its question paper is available.",
+ "booklets": {},
+ "keys": []
+}

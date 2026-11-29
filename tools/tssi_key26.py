@@ -41,7 +41,9 @@ def key_html():
              '<p style="margin:0 0 6px">This is <b>our key, not TGPRB\'s</b>. The official preliminary key may differ, and TGPRB may delete a question or accept two answers. '
              f'{len(doubt)} questions marked ⚑ ({", ".join(map(str, doubt))}) are debatable; the note under each says why.</p>'
              '<p style="margin:0">Wrote booklet A, B or C? The questions are the same but in a different order. Find each question by its first words in the lists below '
-             'and check the answer text, not only the option number.</p></div>')
+             'and check the answer text, not only the option number.</p>'
+             '<p style="margin:10px 0 0"><a href="/ts-police-si-key-2026-marks-checker.html" style="display:inline-block;background:#1846C7;color:#fff;border-radius:999px;padding:10px 18px;font-weight:700;text-decoration:none">'
+             'Check your marks in every institute key →</a></p></div>')
     DQ = ' class="dq"'
     grid = '<div class="akg" role="list" aria-label="Answer key, booklet D">' + ''.join(
         f'<a role="listitem" href="#akq{x["q"]}"{DQ if x.get("doubt") else ""}><span>Q{x["q"]}{" ⚑" if x.get("doubt") else ""}</span><b>{x["a"]}</b></a>'

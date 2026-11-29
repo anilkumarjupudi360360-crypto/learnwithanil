@@ -8,6 +8,7 @@ import json, re, os, sys, html, base64, shutil, io, hashlib
 from datetime import date, timedelta
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import tssi_key26   # Learn with Anil key for the TS SI prelims of 29 Nov 2026 (booklet D)
+import tssi_checker26   # marks checker across institute keys for the same exam (29 Nov 2026)
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, 'src')
@@ -7802,7 +7803,7 @@ NOTIFS.update({
     pdf=TGPRB + 'SI%20(Civil%20et%20al)%202026%20Notification%20dated%2029-07-2026.pdf',
     pdfname='TGPRB Notification Rc.No.225/Rect./Rect-1/2026 (SCT SI Civil and equivalent posts), dated 29 July 2026',
     more_src=[TS_SRC_2011, TS_SRC_1709, TS_SRC_0809, ('https://tgprb.in/Pdfs/PressNote29072022.pdf', 'TSLPRB hall-ticket press note of 29 July 2022 (exam-day instructions)'), TS_SRC_RES22],
-    related=['ts-police-si-answer-key-2026.html', 'ts-police-constable-exam-date-hall-ticket-2026.html', 'ts-police-constable-answer-key-2026.html'],
+    related=['ts-police-si-answer-key-2026.html', 'ts-police-si-key-2026-marks-checker.html', 'ts-police-constable-exam-date-hall-ticket-2026.html', 'ts-police-constable-answer-key-2026.html'],
     sections=[
       ('Important dates', 'table', [
         ('Notification (Rc.No.225/2026)', '29 July 2026'),
@@ -7863,7 +7864,7 @@ NOTIFS.update({
     pdf=TGPRB + 'SI%20(Civil%20et%20al)%202026%20Notification%20dated%2029-07-2026.pdf',
     pdfname='TGPRB Notification Rc.No.225/Rect./Rect-1/2026, dated 29 July 2026',
     more_src=[TS_SRC_2011, TS_SRC_1709, ('https://tgprb.in/Pdfs/PressNoteDatedon1408022.pdf', 'TSLPRB press note of 14 August 2022 (preliminary key and objections)'), TS_SRC_RES22],
-    related=['ts-police-si-exam-date-hall-ticket-2026.html', 'ts-police-constable-answer-key-2026.html'],
+    related=['ts-police-si-key-2026-marks-checker.html', 'ts-police-si-exam-date-hall-ticket-2026.html', 'ts-police-constable-answer-key-2026.html'],
     sections=[
       ('Learn with Anil answer key: booklet D (set code Q)', 'html', tssi_key26.key_html()),   # Anil, 29 Nov 2026: "prepare our key and upload in website"
       ('Calculate your score', 'html', score_calc('scsi', 200, TS_QUAL)),
@@ -7882,6 +7883,31 @@ NOTIFS.update({
         ('Qualified by category', 'BC 49,825 · SC 26,168 · ST 22,571 · OC 6,817 · Ex-Servicemen 222'),
         ('Average score', '47.25 out of 200'), ('Highest score', '133 out of 200'), ('Most common score', '36.80 (2,176 candidates)')]),
       ('', 'note', 'Scores in the 40s to 60s cleared the prelims in 2022 (the qualifying marks were cut to 30/25/20% in October 2022). Use the 2022 paper below to see the level.'),
+    ]),
+  'ts-police-si-key-2026-marks-checker.html': dict(   # Anil, 29 Nov 2026: compare institute keys; students register, mark answers, see marks in every key
+    exam='ts-police-si', board='TGPRB', site='tgprb.in', crumb='SI 2026 Marks Checker (All Keys)',
+    title='TS Police SI Answer Key 2026: Check Your Marks in Every Institute Key – Marks Calculator, Booklet A B C D | Learn with Anil',
+    desc='TS Police SI prelims 2026 (29 November): mark your answers once and see your score with the 0.2 negative mark in every answer key: '
+         'Learn with Anil and other institutes\' keys side by side, the questions where the keys disagree, and whether you clear 60/50/40. Free, register once.',
+    h1='TS Police SI 2026: check your marks in every answer key',
+    lede='Wrote the TS Police SI Preliminary Written Test on 29 November 2026? Mark the answers you gave once, and see your score in every answer key on one screen: '
+         'the Learn with Anil key and the keys of other institutes as they are published, with 1 mark for a right answer and −0.2 for a wrong one. '
+         'You also see the questions where the keys disagree and whether you clear the qualifying mark of your category. It is free; you register once.',
+    te='టీఎస్ పోలీస్ ఎస్ఐ 2026 (29 నవంబర్): మీ సమాధానాలు ఒకసారి గుర్తించండి — అన్ని ఇన్‌స్టిట్యూట్ కీల ప్రకారం మీ మార్కులు ఒకే చోట చూడండి (తప్పుకు 0.2 కోత). ఉచితం, ఒకసారి నమోదు చేసుకోండి.',
+    pdf=TGPRB + 'SI%20(Civil%20et%20al)%202026%20Notification%20dated%2029-07-2026.pdf',
+    pdfname='TGPRB Notification Rc.No.225/Rect./Rect-1/2026, dated 29 July 2026',
+    more_src=[TS_SRC_2011],
+    related=['ts-police-si-answer-key-2026.html', 'ts-police-si-exam-date-hall-ticket-2026.html'],
+    sections=[
+      ('', 'html', tssi_checker26.checker_html()[0]),
+      ('Keys compared on this page', 'html', tssi_checker26.keys_table(tssi_checker26.data()[0])),
+      ('', 'note', 'Other institutes\' keys are copied exactly as each institute published them, with a link to the source. More keys are added through the evening and the next days; '
+                   'your answers stay saved on your phone, so open this page again to see your marks in the new keys.'),
+      ('How the marks are counted', 'list', [
+        'Right answer: 1 mark. Wrong answer: −0.2 marks. Blank: 0. That is the TGPRB rule for the Preliminary Written Test.',
+        'Where a key accepts two answers for a question, either one counts as right. Where a key gives no answer, that question is left out of that key\'s total.',
+        'Qualifying marks: 60 out of 200 for OC and EWS, 50 for BC, 40 for SC, ST and Ex-Servicemen. There is no cut-off in the prelims.',
+        'Booklets A, B and C have the same questions as booklet D in a different order. Until your booklet\'s order is on the site, you mark each answer against the question shown.']),
     ]),
   'ts-police-constable-exam-date-hall-ticket-2026.html': dict(
     exam='ts-police-constable', board='TGPRB', site='tgprb.in', crumb='Constable Exam Date & Hall Ticket 2026',
