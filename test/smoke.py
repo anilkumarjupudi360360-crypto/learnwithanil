@@ -314,7 +314,9 @@ async def main():
             nt = await pg.locator('#home-static .etiles .etile:not(.etile-sm)').count()
             want = {'appsc-group-1': 6, 'tgpsc-group-1': 5}.get(sub, 3)   # APPSC Group-1: Prelims 3 + Mains 3; TGPSC Group-I: Prelims 3 + Mains 2 (questions only)
             # Anil, 16 Nov 2026: plus card 04 My Mistakes (every exam, mock-only ones too), 05 Notification (when the exam has a page), 06 Books (when it has books)
-            want += await pg.locator('#home-static .etile .etile-hd.eh4, #home-static .etile .etile-hd.eh5, #home-static .etile .etile-hd.eh6').count()
+            want += await pg.locator('#home-static .etile .etile-hd.eh4, #home-static .etile .etile-hd.eh5, #home-static .etile .etile-hd.eh6, #home-static .etile .etile-hd.eh7').count()
+            # Anil, 29 Nov 2026: 07 Answer key 2026 (TS Police SI only): free PDF of the Learn with Anil key + marks checker
+            if sub == 'ts-police-si' and not await pg.locator('#home-static .etile-hd.eh7 ~ .etile-acts a[href="/ts-police-si-answer-key-2026-booklet-d.pdf"]').count(): errors.append('ts-police-si: no answer-key PDF tile')
             if not await pg.locator('#home-static .etile-hd.eh4').count(): errors.append(f'{sub}: no My Mistakes card')
             if not await pg.locator('#home-static .etile-hd.eh5').count(): errors.append(f'{sub}: no Notification card')   # every exam has one (16 Nov 2026)
             if nt != want: errors.append(f'{sub}: {nt} main tiles on the exam home, expected {want}')

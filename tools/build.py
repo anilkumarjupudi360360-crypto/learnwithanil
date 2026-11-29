@@ -9391,6 +9391,16 @@ def extra_tiles(conf):
         cards.append(f'<a class="etile fx" href="#notes" data-v="notes">' + hd(6, bic, 'Books')
                      + f'<b>Books for {exam}</b><span class="etile-p">Learn with Anil books for this exam are being written. They will come with the same All-in-One Pass, at no extra cost.</span>'
                      '<span class="etile-price">Coming soon</span><span class="etile-btn">Open →</span></a>')
+    if conf['id'] == 'ts-police-si':
+        # Anil, 29 Nov 2026 (exam day): our answer key "should be in pdf ready to download in the TG Police portal ... in main portal itself".
+        # Free PDF made by tools/tssi_key26_pdf.py; the tile also opens the key page and the marks checker.
+        cards.append('<div class="etile fx">' + hd(7, '<path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M9 15l2 2 4-4"/>', 'Answer key 2026')
+                     + '<b>SI Prelims 2026 answer key</b><span class="etile-p">Learn with Anil key for the 29 November paper (booklet D): all 200 answers with a reason for each, '
+                     'as a free PDF. Then check your marks in every institute\'s key.</span>'
+                     '<span class="etile-price">Free · no pass needed</span><span class="etile-acts">'
+                     '<a class="etile-btn" href="/ts-police-si-answer-key-2026-booklet-d.pdf" download>⬇ Download PDF</a>'
+                     '<a class="etile-btn alt" href="/ts-police-si-key-2026-marks-checker.html">Check my marks →</a>'
+                     '<a class="etile-lnk" href="/ts-police-si-answer-key-2026.html">View the key online</a></span></div>')
     return ''.join(cards)
 
 

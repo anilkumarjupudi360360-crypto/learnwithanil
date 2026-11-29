@@ -43,7 +43,9 @@ def key_html():
              '<p style="margin:0">Wrote booklet A, B or C? The questions are the same but in a different order. Find each question by its first words in the lists below '
              'and check the answer text, not only the option number.</p>'
              '<p style="margin:10px 0 0"><a href="/ts-police-si-key-2026-marks-checker.html" style="display:inline-block;background:#1846C7;color:#fff;border-radius:999px;padding:10px 18px;font-weight:700;text-decoration:none">'
-             'Check your marks in every institute key →</a></p></div>')
+             'Check your marks in every institute key →</a> '
+             '<a href="/ts-police-si-answer-key-2026-booklet-d.pdf" download style="display:inline-block;margin-top:6px;border:2px solid #1846C7;color:#1846C7;border-radius:999px;padding:8px 16px;font-weight:700;text-decoration:none">'
+             '⬇ Download this key as PDF</a></p></div>')
     DQ = ' class="dq"'
     grid = '<div class="akg" role="list" aria-label="Answer key, booklet D">' + ''.join(
         f'<a role="listitem" href="#akq{x["q"]}"{DQ if x.get("doubt") else ""}><span>Q{x["q"]}{" ⚑" if x.get("doubt") else ""}</span><b>{x["a"]}</b></a>'
