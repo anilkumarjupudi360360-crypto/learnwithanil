@@ -100,8 +100,9 @@ FAQS = {
     ('Do the prelims marks count in the final selection?', 'No. The prelims only qualifies you for the physical tests; selection is on the Final Written Examination.'),
   ],
   'ts-police-si-answer-key-2026.html': [
-    ('Is the TS SI answer key 2026 out?', 'TGPRB\'s preliminary key is not out yet (29 November 2026, the exam day). The Learn with Anil key for booklet D, with all 200 answers and a reason for each, is on this page; candidates with booklets A, B or C can match the questions by their first words.'),
+    ('Is the TS SI answer key 2026 out?', 'TGPRB\'s preliminary key is not out yet (29 November 2026, the exam day; the board says it will come soon on www.tgprb.in). The Learn with Anil key for booklet D, with all 200 answers and a reason for each, is on this page; candidates with booklets A, B or C can match the questions by their first words.'),
     ('When will the official TS SI answer key 2026 come?', 'Not announced as of 29 November 2026. In 2022 the preliminary key came 5 days after the exam, so expect it in early December 2026 on www.tgprb.in (an estimate).'),
+    ('How many candidates wrote the TS SI prelims 2026?', '1,45,342 of the 1,60,712 candidates (90.44%) wrote the test on 29 November 2026 at about 335 centres, as reported from the board\'s exam-day press release; it passed off peacefully.'),
     ('Which TS SI 2026 questions are doubtful?', 'In the Learn with Anil key, booklet D questions 91, 95, 155, 174 and 180 are marked as debatable; TGPRB may accept another answer or delete them after objections.'),
     ('How do I raise an objection to the TS SI key?', 'In your candidate login on www.tgprb.in, question by question, during the objection window TGPRB announces with the key (three days in 2022).'),
     ('Is there a cut-off in the TS SI prelims?', 'No. Everyone who gets the qualifying mark of their category (60/50/40 out of 200) goes on to the physical tests.'),

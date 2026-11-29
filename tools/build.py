@@ -7856,14 +7856,16 @@ NOTIFS.update({
     desc='TS Police SI Prelims answer key 2026 by Learn with Anil: all 200 answers of the 29 November paper (booklet D, set code Q) with a one-line reason for each, '
          'a score calculator with the 0.2 negative mark, the qualifying marks (60/50/40 out of 200), and when TGPRB releases its preliminary key and takes objections.',
     h1='TS Police SI answer key 2026 (booklet D): all 200 answers',
-    lede='The TS Police SI Preliminary Written Test was held on Sunday, 29 November 2026, from 10 am to 1 pm, for 1,60,712 candidates at about 335 centres '
-         '(TGPRB press note of 20 November 2026). Below is the Learn with Anil key for booklet D (set code Q): all 200 answers, each with a one-line reason, worked out on the exam day. '
-         'TGPRB\'s own preliminary key is not out yet (as of 29 November 2026); it usually comes a few days after the exam on www.tgprb.in, with objections taken question by question '
-         'in the candidate login. Check your answers, then work out your score with the 0.2 negative mark.',
+    lede='The TS Police SI Preliminary Written Test was held on Sunday, 29 November 2026, from 10 am to 1 pm, at about 335 centres, and passed off peacefully: '
+         '1,45,342 of the 1,60,712 candidates wrote it (90.44%, as reported from the board\'s press release on the exam day). Below is the Learn with Anil key for booklet D (set code Q): all 200 answers, each with a one-line reason, worked out on the exam day. '
+         'TGPRB will publish its preliminary key on www.tgprb.in; its chairman said on the exam day that it will come soon, but no date or objection window has been announced yet (as of 29 November 2026). '
+         'Objections are taken question by question in the candidate login. Check your answers, then work out your score with the 0.2 negative mark.',
     te='టీఎస్ పోలీస్ ఎస్ఐ ప్రిలిమ్స్ ఆన్సర్ కీ 2026 (పరీక్ష 29 నవంబర్, బుక్‌లెట్ D): లెర్న్ విత్ అనిల్ కీ — 200 ప్రశ్నలకు సమాధానాలు, ప్రతి దానికి చిన్న వివరణ; మీ స్కోర్ లెక్కించండి (తప్పు సమాధానానికి 0.2 మార్కు కోత), అర్హత మార్కులు.',
     pdf=TGPRB + 'SI%20(Civil%20et%20al)%202026%20Notification%20dated%2029-07-2026.pdf',
     pdfname='TGPRB Notification Rc.No.225/Rect./Rect-1/2026, dated 29 July 2026',
-    more_src=[TS_SRC_2011, TS_SRC_1709, ('https://tgprb.in/Pdfs/PressNoteDatedon1408022.pdf', 'TSLPRB press note of 14 August 2022 (preliminary key and objections)'), TS_SRC_RES22],
+    more_src=[TS_SRC_2011, ('https://ntvtelugu.com/telangana-news/tslprb-si-preliminary-exam-concludes-peacefully-attendance-details-1040144.html', 'NTV Telugu, 29 November 2026 (exam concluded; attendance 90.44% per the board)'),
+              ('https://www.thehansindia.com/telangana/telangana-si-preliminary-exam-begins-at-335-centres-1146864', 'The Hans India, 29 November 2026 (exam began at 335 centres)'),
+              TS_SRC_1709, ('https://tgprb.in/Pdfs/PressNoteDatedon1408022.pdf', 'TSLPRB press note of 14 August 2022 (preliminary key and objections)'), TS_SRC_RES22],
     related=['ts-police-si-key-2026-marks-checker.html', 'ts-police-si-exam-date-hall-ticket-2026.html', 'ts-police-constable-answer-key-2026.html'],
     sections=[
       ('Learn with Anil answer key: booklet D (set code Q)', 'html', tssi_key26.key_html()),   # Anil, 29 Nov 2026: "prepare our key and upload in website"
@@ -7872,7 +7874,9 @@ NOTIFS.update({
         ('Preliminary key', '12 August 2022, five days after the 7 August exam'),
         ('Objections', '13 to 15 August 2022, question by question, in the candidate login on the board\'s website'),
         ('Final key and results', '21 October 2022, with the qualified list; candidates could see their OMR sheet in the login'),
-        ('2026', 'Exam held 29 November 2026. Key and objection dates not announced yet; at the 2022 gap the key would come around 4 December 2026 (an estimate, not a TGPRB date)')]),
+        ('2026 exam', 'Held on Sunday, 29 November 2026, 10 am to 1 pm, at about 335 centres; 1,45,342 of 1,60,712 candidates appeared (90.44%, as reported on the exam day)'),
+        ('2026 key', 'TGPRB will publish the preliminary key on www.tgprb.in \u2014 "soon", per the board chairman on 29 November; the key date and objection window are not announced yet. '
+                     'At the 2022 gap it would come around 4 December 2026 (an estimate, not a TGPRB date)')]),
       ('', 'note', 'TGPRB usually deletes a few questions (their marks are given to everyone) and accepts more than one answer for some, so your final score can differ slightly from the preliminary key.'),
       ('Qualifying marks', 'table+', (['Category', 'Minimum', 'Out of 200'], [
         ('OC (including EWS)', '30%', 60), ('BC', '25%', 50), ('SC, ST and Ex-Servicemen', '20%', 40)])),
