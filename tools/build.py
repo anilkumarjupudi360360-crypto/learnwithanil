@@ -8817,7 +8817,7 @@ MOCK_PACKS = {
                            'Current Affairs tests: the 150 practice questions of our EPFO Current Affairs 2026 book (November 2025 to November 2026: '
                            'schemes, labour and social security, economy, international, reports, awards and sports, science and environment) as three '
                            'timed tests of 50 questions, in English, each chapter also as a short sectional.'],
-                    mocks=[dict(id=f'bk-epfomk-{i}', name=f'Mock {i}', track='full', qn=120, mins=120, live=(i <= 6),   # Mock 6 (PYQ-based) on 29 Nov 2026; Mock 1 on 16 Nov 2026; Mocks 2-4 (PYQ-based, Anil 22 Nov 2026) from 22 Nov 2026; Mock 5 on 26 Nov 2026 (Anil: 'make EPFO tests 14' -> 11 full mocks + 3 CA tests)
+                    mocks=[dict(id=f'bk-epfomk-{i}', name=f'Mock {i}', track='full', qn=120, mins=120, live=(i <= 7),   # Mocks 6-7 (PYQ-based) on 29 Nov 2026; Mock 1 on 16 Nov 2026; Mocks 2-4 (PYQ-based, Anil 22 Nov 2026) from 22 Nov 2026; Mock 5 on 26 Nov 2026 (Anil: 'make EPFO tests 14' -> 11 full mocks + 3 CA tests)
                                 parts=[('eng', 'General English', ['eng']), ('ih', 'History & Freedom Struggle', ['ih']),
                                        ('cur', 'Current Events', ['cur']), ('pol', 'Indian Polity', ['pol']), ('eco', 'Indian Economy', ['eco']),
                                        ('acc', 'Accounting Principles', ['acc']), ('lab', 'Industrial Relations & Labour Laws', ['lab']),
