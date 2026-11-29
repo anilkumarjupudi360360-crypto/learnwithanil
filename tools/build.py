@@ -6,6 +6,8 @@ src/*.txt  (question transcriptions)  ->  dist/  (artifact page + hostable websi
 import urllib.parse
 import json, re, os, sys, html, base64, shutil, io, hashlib
 from datetime import date, timedelta
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import tssi_key26   # Learn with Anil key for the TS SI prelims of 29 Nov 2026 (booklet D)
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, 'src')
@@ -5960,9 +5962,9 @@ def FAQ_TS(post, mains=()):
             'The Police Constable Preliminary Written Test is one objective paper of 200 questions for 200 marks in 3 hours, covering English, Arithmetic, Reasoning / Mental Ability and General Studies. ')
            + 'The qualifying marks are 30% for OC, 25% for BC and 20% for SC, ST and ex-servicemen. Qualified candidates take the physical tests (PMT/PET) and then the Final Written Examination.'),
           ('When is the 2026 Preliminary Written Test?',
-           ('TGPRB has tentatively scheduled the SI Preliminary Written Test for 29 November 2026 (forenoon). ' if si else
-            'TGPRB has tentatively scheduled the Police Constable Preliminary Written Test for 20 December 2026 (forenoon). ')
-           + 'Dates can change, so confirm on tgprb.in. The 2022 prelims paper on this page follows the same pattern.'),
+           ('The SI Preliminary Written Test was held on 29 November 2026 (10 am to 1 pm). The Learn with Anil answer key for booklet D, with all 200 answers, is on the TS Police SI answer key 2026 page; TGPRB\'s own preliminary key comes a few days after the exam. ' if si else
+            'TGPRB has tentatively scheduled the Police Constable Preliminary Written Test for 20 December 2026 (forenoon). Dates can change, so confirm on tgprb.in. ')
+           + 'The 2022 prelims paper on this page follows the same pattern.'),
           (f'Are the {name} questions available in Telugu?',
            'Yes. Every question that the booklet printed in Telugu is here exactly as printed. Tap తెలుగు at the top of the page to practise in Telugu.'),
           (f'Is there a {name} mock test?',
@@ -6996,7 +6998,8 @@ LANDINGS = {
       intro='<p>Looking for TS Police SI previous papers, the TS SI or Constable mains 2023 question paper, the TS Constable question paper 2022, the older Constable papers of 2016, 2018 and 2019, TSLPRB / TGPRB previous question papers with answers, '
             'or a Telangana police mock test? They are all here: open a paper to see its questions, or practise it online with answers and explanations.</p>'
             '<p lang="te">తెలంగాణ పోలీస్ ఎస్ఐ, కానిస్టేబుల్ పాత ప్రశ్నాపత్రాలు (మునుపటి ప్రశ్నపత్రాలు) TSLPRB ఫైనల్ కీ సమాధానాలు, తెలుగులో వివరణలతో — ప్రాక్టీస్ క్విజ్‌లు, మాక్ టెస్ట్‌లు; అన్ని పరీక్షలకు ఒకే ₹149 ఆల్-ఇన్-వన్ పాస్.</p>'
-            '<p class="note">2026 prelims are tentatively on 29 November (SI) and 20 December (Constable). Full mock tests with a timer: '
+            '<p class="note">New: <a href="/ts-police-si-answer-key-2026.html">TS Police SI answer key 2026 (29 November, booklet D)</a>, all 200 answers with reasons. '
+            'The Constable prelims are tentatively on 20 December. Full mock tests with a timer: '
             '<a href="/ts-police-si/mock-test.html">TS Police SI mock test</a> · <a href="/ts-police-constable/mock-test.html">TS Police Constable mock test</a>.</p>',
       te={'TS Police SI': 'తెలంగాణ పోలీస్ ఎస్ఐ ప్రశ్నాపత్రాలు', 'TS Constable': 'తెలంగాణ పోలీస్ కానిస్టేబుల్ ప్రశ్నాపత్రాలు'},
       order=lambda c: 0 if c['id'] == 'ts-police-si' else 1),
@@ -7848,20 +7851,21 @@ NOTIFS.update({
     ]),
   'ts-police-si-answer-key-2026.html': dict(
     exam='ts-police-si', board='TGPRB', site='tgprb.in', crumb='SI Answer Key 2026',
-    title='TS Police SI Answer Key 2026 (Exam Held 29 November) – Preliminary Key Date, Objections, Score Calculator, Qualifying Marks | Learn with Anil',
-    desc='TS Police SI Prelims answer key 2026: when TGPRB releases the preliminary key and how to raise objections, a score calculator with the 0.2 negative mark, '
-         'the qualifying marks (60/50/40 out of 200), the 2022 results in numbers, and the previous SI papers with answers.',
-    h1='TS Police SI answer key 2026',
+    title='TS Police SI Answer Key 2026 (29 November, Booklet D) – All 200 Answers with Reasons, Score Calculator, Official Key Date | Learn with Anil',
+    desc='TS Police SI Prelims answer key 2026 by Learn with Anil: all 200 answers of the 29 November paper (booklet D, set code Q) with a one-line reason for each, '
+         'a score calculator with the 0.2 negative mark, the qualifying marks (60/50/40 out of 200), and when TGPRB releases its preliminary key and takes objections.',
+    h1='TS Police SI answer key 2026 (booklet D): all 200 answers',
     lede='The TS Police SI Preliminary Written Test was held on Sunday, 29 November 2026, from 10 am to 1 pm, for 1,60,712 candidates at about 335 centres '
-         '(TGPRB press note of 20 November 2026). The preliminary key is not out yet (as of 29 November 2026). TGPRB publishes a preliminary key on www.tgprb.in a few days after the exam, '
-         'takes objections question by question in the candidate login, and releases the final key with the results. Work out your score below with the 0.2 negative mark '
-         'and see whether you clear the qualifying mark. We will add the 2026 question paper with answers here once the paper is available.',
-    te='టీఎస్ పోలీస్ ఎస్ఐ ప్రిలిమ్స్ ఆన్సర్ కీ 2026 (పరీక్ష 29 నవంబర్): ప్రాథమిక కీ, అభ్యంతరాలు, మీ స్కోర్ లెక్కించండి (తప్పు సమాధానానికి 0.2 మార్కు కోత), అర్హత మార్కులు.',
+         '(TGPRB press note of 20 November 2026). Below is the Learn with Anil key for booklet D (set code Q): all 200 answers, each with a one-line reason, worked out on the exam day. '
+         'TGPRB\'s own preliminary key is not out yet (as of 29 November 2026); it usually comes a few days after the exam on www.tgprb.in, with objections taken question by question '
+         'in the candidate login. Check your answers, then work out your score with the 0.2 negative mark.',
+    te='టీఎస్ పోలీస్ ఎస్ఐ ప్రిలిమ్స్ ఆన్సర్ కీ 2026 (పరీక్ష 29 నవంబర్, బుక్‌లెట్ D): లెర్న్ విత్ అనిల్ కీ — 200 ప్రశ్నలకు సమాధానాలు, ప్రతి దానికి చిన్న వివరణ; మీ స్కోర్ లెక్కించండి (తప్పు సమాధానానికి 0.2 మార్కు కోత), అర్హత మార్కులు.',
     pdf=TGPRB + 'SI%20(Civil%20et%20al)%202026%20Notification%20dated%2029-07-2026.pdf',
     pdfname='TGPRB Notification Rc.No.225/Rect./Rect-1/2026, dated 29 July 2026',
     more_src=[TS_SRC_2011, TS_SRC_1709, ('https://tgprb.in/Pdfs/PressNoteDatedon1408022.pdf', 'TSLPRB press note of 14 August 2022 (preliminary key and objections)'), TS_SRC_RES22],
     related=['ts-police-si-exam-date-hall-ticket-2026.html', 'ts-police-constable-answer-key-2026.html'],
     sections=[
+      ('Learn with Anil answer key: booklet D (set code Q)', 'html', tssi_key26.key_html()),   # Anil, 29 Nov 2026: "prepare our key and upload in website"
       ('Calculate your score', 'html', score_calc('scsi', 200, TS_QUAL)),
       ('When the key comes: what happened in 2022', 'table', [
         ('Preliminary key', '12 August 2022, five days after the 7 August exam'),
