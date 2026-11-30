@@ -9,6 +9,7 @@ from datetime import date, timedelta
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import tssi_key26   # Learn with Anil key for the TS SI prelims of 29 Nov 2026 (booklet D)
 import tssi_checker26   # marks checker across institute keys for the same exam (29 Nov 2026)
+import telegram_channels   # one Telegram channel per exam family (30 Nov 2026)
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, 'src')
@@ -9406,9 +9407,9 @@ def extra_tiles(conf):
                      '<span class="etile-price">Free · no pass needed</span><span class="etile-acts">'
                      '<a class="etile-btn" href="/ts-police-si-answer-key-2026-booklet-d.pdf" download>⬇ Download PDF</a>'
                      '<a class="etile-btn alt" href="/ts-police-si-key-2026-marks-checker.html">Check my marks →</a></span></div>')   # the whole tile opens the key page (Anil, 29 Nov 2026)
-    if conf['id'] in ('ts-police-si', 'ts-police-constable'):
+    if conf['id'] in telegram_channels.FAMILY:
         # Anil, 30 Nov 2026: bring SI and Constable students to the Telegram channel (a channel: subscribers never see each other's numbers)
-        cards.append('<a class="etg" href="https://t.me/learn_with_anil06" rel="noopener"><span class="etg-ic" aria-hidden="true">✈</span>'
+        cards.append(f'<a class="etg" href="{telegram_channels.url_for(conf["id"])}" rel="noopener"><span class="etg-ic" aria-hidden="true">✈</span>'
                      '<span><b>Join the Learn with Anil Telegram channel</b><span>TS Police SI &amp; Constable answer keys, previous papers, mock tests and exam updates. '
                      'Your phone number stays private: subscribers cannot see each other.</span></span><span class="etg-go">Join →</span></a>')
     return ''.join(cards)

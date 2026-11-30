@@ -18,6 +18,8 @@ import html
 import json
 import os
 
+import telegram_channels
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OURS = os.path.join(ROOT, 'src', 'ts-police-si', 'key-2026-prelims-booklet-d.json')
 KEYS = os.path.join(ROOT, 'src', 'ts-police-si', 'keys-2026.json')
@@ -205,7 +207,7 @@ def checker_html(extra_keys=None):
             '<p class="muted" style="margin:0">1 mark for a right answer, −0.2 for a wrong one, 0 for a blank. "/ N" is the number of questions that key answers.</p>'
             '<div class="sum" id="kcSum"></div><div class="res" id="kcCards"></div>'
             '<p style="margin:12px 0;display:flex;flex-wrap:wrap;gap:10px"><button class="btn wa" type="button" id="kcWA">Share on WhatsApp</button>'
-            '<a class="btn tg" href="https://t.me/learn_with_anil06" rel="noopener">✈ Join our Telegram for new keys</a></p>'
+            f'<a class="btn tg" href="{telegram_channels.url_for("ts-police-si")}" rel="noopener">✈ Join our Telegram for new keys</a></p>'
             '<div id="kcDiff"></div>'
             '<p class="muted">These are coaching keys and our own key, not TGPRB\'s. Your final score depends on TGPRB\'s final key, which may delete questions or accept two answers.</p></section>'
             '</div>'

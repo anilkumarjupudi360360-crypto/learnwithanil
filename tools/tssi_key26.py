@@ -10,6 +10,8 @@ import html
 import json
 import os
 
+import telegram_channels
+
 SRC = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'src', 'ts-police-si', 'key-2026-prelims-booklet-d.json')
 
 PARTS = [(1, 50, 'Arithmetic'), (51, 100, 'Reasoning and mental ability'), (101, 115, 'General science'),
@@ -113,7 +115,7 @@ def brand_hero(h1, lede_html):
             '<div class="lwah-ac"><a class="p" href="/ts-police-si-answer-key-2026-booklet-d.pdf" download>⬇ Download PDF</a>'
             '<a class="s" href="/ts-police-si-key-2026-marks-checker.html">Check my marks in every key →</a>'
             '<a class="t" href="#akq1">See the answers</a>'
-            '<a class="tg" href="https://t.me/learn_with_anil06" rel="noopener">✈ Join our Telegram</a></div></div>'
+            f'<a class="tg" href="{telegram_channels.url_for("ts-police-si")}" rel="noopener">✈ Join our Telegram</a></div></div>'
             '<div class="lwah-who"><img src="/anil.jpg" alt="Jupudi Anil Kumar" width="120" height="120"><div>'
             '<b>Key by Jupudi Anil Kumar</b><span>UPSC faculty &amp; mentor · Founder, Learn with Anil</span>'
             '<a href="https://wa.me/919494792739?text=' + 'Doubt%20on%20the%20TS%20SI%202026%20answer%20key' + '" rel="nofollow">💬 Doubt? WhatsApp</a></div></div>'
