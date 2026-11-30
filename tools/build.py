@@ -8853,7 +8853,7 @@ MOCK_PACKS = {
                           parts=[('gk', 'GK & Current Affairs', ['gk']), ('pie', 'Perspectives in Education', ['pie']),
                                  ('psy', 'Educational Psychology', ['psy']), ('tel', 'Telugu (Language-I)', ['tel']), ('eng', 'English', ['eng']),
                                  ('mat', 'Mathematics', ['mat']), ('sci', 'Science', ['sci']), ('soc', 'Social Studies', ['soc'])]),
-                     dict(id=f'bk-dscmk-sass-{i}', name=f'Mock {i} · SA Social Studies', group=f'Mock {i}', track='sa-social-studies', qn=160, mins=150, live=(i <= 7),   # Mocks 4-7 (PYQ-based) on 30 Nov 2026; Mock 2 on 22 Nov 2026; Mock 3 on 25 Nov 2026
+                     dict(id=f'bk-dscmk-sass-{i}', name=f'Mock {i} · SA Social Studies', group=f'Mock {i}', track='sa-social-studies', qn=160, mins=150, live=(i <= 8),   # Mocks 4-8 (PYQ-based) on 30 Nov 2026; Mock 2 on 22 Nov 2026; Mock 3 on 25 Nov 2026
                           # a student's request (via Anil, 17 Nov 2026): the five SA Social parts as separate tests, so Social content and
                           # methodology are separate parts (4th element = topics: the part takes only those topics of its subjects)
                           parts=[('gk', 'GK & Current Affairs', ['gk']), ('pie', 'Perspectives in Education', ['pie']),
