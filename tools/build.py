@@ -9406,6 +9406,11 @@ def extra_tiles(conf):
                      '<span class="etile-price">Free · no pass needed</span><span class="etile-acts">'
                      '<a class="etile-btn" href="/ts-police-si-answer-key-2026-booklet-d.pdf" download>⬇ Download PDF</a>'
                      '<a class="etile-btn alt" href="/ts-police-si-key-2026-marks-checker.html">Check my marks →</a></span></div>')   # the whole tile opens the key page (Anil, 29 Nov 2026)
+    if conf['id'] in ('ts-police-si', 'ts-police-constable'):
+        # Anil, 30 Nov 2026: bring SI and Constable students to the Telegram channel (a channel: subscribers never see each other's numbers)
+        cards.append('<a class="etg" href="https://t.me/learn_with_anil06" rel="noopener"><span class="etg-ic" aria-hidden="true">✈</span>'
+                     '<span><b>Join the Learn with Anil Telegram channel</b><span>TS Police SI &amp; Constable answer keys, previous papers, mock tests and exam updates. '
+                     'Your phone number stays private: subscribers cannot see each other.</span></span><span class="etg-go">Join →</span></a>')
     return ''.join(cards)
 
 

@@ -82,7 +82,7 @@ CSS = '''<style>
 .kc .grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:4px 14px}
 .kc .consent{flex-direction:row;align-items:flex-start;font-weight:500;gap:8px}.kc .consent input{margin-top:4px}
 .kc .btn{display:inline-block;border:0;border-radius:999px;padding:11px 20px;font-weight:700;font-size:16px;cursor:pointer;background:var(--kc);color:#fff;text-decoration:none}
-.kc .btn.alt{background:#fff;color:var(--kc);border:2px solid var(--kc)}.kc .btn.wa{background:#128C7E}
+.kc .btn.tg{background:#229ED9}.kc .btn.alt{background:#fff;color:var(--kc);border:2px solid var(--kc)}.kc .btn.wa{background:#128C7E}
 .kc .err{color:#b91c1c;font-weight:600}.kc .bar{position:sticky;top:0;z-index:5;background:var(--surface);border-bottom:1px solid var(--line);padding:8px 0;margin:0 0 6px;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center}
 .kc .prog{font-weight:700}.kc .blk{margin:10px 0}.kc .blk>summary{cursor:pointer;font-weight:700;padding:6px 0}
 .kc .row{display:grid;grid-template-columns:46px 1fr;gap:2px 8px;align-items:center;padding:7px 0;border-top:1px solid var(--line)}
@@ -204,7 +204,8 @@ def checker_html(extra_keys=None):
             '<section class="kc-card" id="kcRes" hidden><h3>Step 3 · Your marks</h3>'
             '<p class="muted" style="margin:0">1 mark for a right answer, −0.2 for a wrong one, 0 for a blank. "/ N" is the number of questions that key answers.</p>'
             '<div class="sum" id="kcSum"></div><div class="res" id="kcCards"></div>'
-            '<p style="margin:12px 0"><button class="btn wa" type="button" id="kcWA">Share on WhatsApp</button></p>'
+            '<p style="margin:12px 0;display:flex;flex-wrap:wrap;gap:10px"><button class="btn wa" type="button" id="kcWA">Share on WhatsApp</button>'
+            '<a class="btn tg" href="https://t.me/learn_with_anil06" rel="noopener">✈ Join our Telegram for new keys</a></p>'
             '<div id="kcDiff"></div>'
             '<p class="muted">These are coaching keys and our own key, not TGPRB\'s. Your final score depends on TGPRB\'s final key, which may delete questions or accept two answers.</p></section>'
             '</div>'
