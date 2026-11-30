@@ -9408,10 +9408,17 @@ def extra_tiles(conf):
                      '<a class="etile-btn" href="/ts-police-si-answer-key-2026-booklet-d.pdf" download>⬇ Download PDF</a>'
                      '<a class="etile-btn alt" href="/ts-police-si-key-2026-marks-checker.html">Check my marks →</a></span></div>')   # the whole tile opens the key page (Anil, 29 Nov 2026)
     if conf['id'] in telegram_channels.FAMILY:
-        # Anil, 30 Nov 2026: bring SI and Constable students to the Telegram channel (a channel: subscribers never see each other's numbers)
-        cards.append(f'<a class="etg" href="{telegram_channels.url_for(conf["id"])}" rel="noopener"><span class="etg-ic" aria-hidden="true">✈</span>'
-                     '<span><b>Join the Learn with Anil Telegram channel</b><span>TS Police SI &amp; Constable answer keys, previous papers, mock tests and exam updates. '
-                     'Your phone number stays private: subscribers cannot see each other.</span></span><span class="etg-go">Join →</span></a>')
+        # Anil, 30 Nov 2026: bring SI and Constable students to our channel (a channel: followers never see each other's numbers).
+        # WhatsApp channel when the family has one (Telegram Web would not log in that day), else Telegram.
+        wa = telegram_channels.wa_for(conf['id'])
+        if wa:
+            cards.append(f'<a class="etg wa" href="{wa}" rel="noopener"><span class="etg-ic" aria-hidden="true">📢</span>'
+                         '<span><b>Follow the Learn with Anil WhatsApp channel</b><span>TS Police SI &amp; Constable answer keys, previous papers, mock tests and exam updates. '
+                         'Your phone number stays private: followers cannot see each other.</span></span><span class="etg-go">Follow →</span></a>')
+        else:
+            cards.append(f'<a class="etg" href="{telegram_channels.url_for(conf["id"])}" rel="noopener"><span class="etg-ic" aria-hidden="true">✈</span>'
+                         '<span><b>Join the Learn with Anil Telegram channel</b><span>TS Police SI &amp; Constable answer keys, previous papers, mock tests and exam updates. '
+                         'Your phone number stays private: subscribers cannot see each other.</span></span><span class="etg-go">Join →</span></a>')
     return ''.join(cards)
 
 

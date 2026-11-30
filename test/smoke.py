@@ -322,7 +322,7 @@ async def main():
             if nt != want: errors.append(f'{sub}: {nt} main tiles on the exam home, expected {want}')
             if await pg.locator('#qotd-home').count(): errors.append(f'{sub}: question of the day should only be on the start page')
             for h in await pg.eval_on_selector_all('#home-static .etiles a', 'els => els.map(e => e.getAttribute("href"))'):
-                if h.startswith('#') or h.startswith('https://wa.me/'): continue   # card 06 Books asks Anil on WhatsApp when an exam has no books yet
+                if h.startswith('#') or h.startswith(('https://wa.me/', 'https://t.me/', 'https://whatsapp.com/channel/')): continue   # card 06 Books asks Anil on WhatsApp; channel strips (30 Nov 2026)
                 f = os.path.join(SITE, h.split('#')[0].lstrip('/'))
                 if not (os.path.isfile(f) or os.path.isfile(os.path.join(f, 'index.html'))): errors.append(f'{sub}: tile links to missing {h}')
         # every previous paper runs with a countdown timer (1 minute per question), also question by question
