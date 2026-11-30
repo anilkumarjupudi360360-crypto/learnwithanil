@@ -1,7 +1,150 @@
 {
   "about": "Daily exam news for the start-page pill and the 'Latest exam news' list on /exam-notifications.html. Not site updates. Refreshed every morning (scheduled task, Anil 17 Nov 2026). Newest first is not required; the build sorts by date. Fields: date (YYYY-MM-DD the news came out), tag (Notification, Admit card, Exam date, Result, Answer key, Last date, Correction window, Notice), short (pill text, under about 80 characters), text (one or two sentences for the list), url (the board's own website), via (news source used, if not the board's site), exam (site exam id, optional, for a Practise link).",
-  "updated": "2026-11-19",
+  "updated": "2026-11-30",
   "items": [
+    {
+      "date": "2026-11-30",
+      "tag": "Last date",
+      "short": "GSSSB CCE 2.0 (1,237 posts): apply on OJAS by 30 Nov, 11.59 pm; fee by 2 Dec",
+      "text": "30 November is the last day to submit online applications for GSSSB's Combined Competitive Exam 2.0 (Advt. 468/2026-27) on ojas.gujarat.gov.in. The fee can still be paid until 2 December 2026.",
+      "url": "https://gsssb.gujarat.gov.in/",
+      "via": "Careers360",
+      "exam": "gsssb-cce"
+    },
+    {
+      "date": "2026-11-30",
+      "tag": "Last date",
+      "short": "OPSC ASO 2026 (340 posts): last day to apply is 30 Nov, 5 pm; exam 17 Jan",
+      "text": "Online applications for Assistant Section Officer (Advt. No. 15 of 2026-27) close at 5 pm on 30 November on opsc.gov.in. The written exam is scheduled for Sunday, 17 January 2027.",
+      "url": "https://www.opsc.gov.in/",
+      "via": "CareerIndia",
+      "exam": "opsc-aso"
+    },
+    {
+      "date": "2026-11-30",
+      "tag": "Last date",
+      "short": "AP DSC 2026: online applications close on 30 Nov; CBT from 20 Dec",
+      "text": "30 November is the last date to apply for the 2026 teacher recruitment (DSC), and no extension has been announced. Hall tickets are due from 14 December, and the computer-based test is scheduled from 20 December 2026 to 13 January 2027.",
+      "url": "https://tet2dsc.apcfss.in/",
+      "via": "The Hans India",
+      "exam": "ap-dsc"
+    },
+    {
+      "date": "2026-11-29",
+      "tag": "Notice",
+      "short": "TS Police SI 2026 prelims held on 29 Nov; official TGPRB key yet to come",
+      "text": "TGPRB held the preliminary written test for SCT SI (Civil) and equivalent posts on 29 November, 10 am to 1 pm, at about 335 centres across Telangana. The official preliminary key has not been published yet; it will be posted on tgprb.in.",
+      "url": "https://www.tgprb.in/",
+      "via": "Deccan Chronicle",
+      "exam": "ts-police-si"
+    },
+    {
+      "date": "2026-11-28",
+      "tag": "Call letter",
+      "short": "IBPS RRB Clerk (Office Assistant) prelims call letters out; exam 6, 12, 13 Dec",
+      "text": "IBPS has released the call letters and the information handout for the CRP RRBs-XV Office Assistant (Multipurpose) preliminary exam. The prelims are on 6, 12 and 13 December 2026; your call letter shows your own date and centre.",
+      "url": "https://www.ibps.in/",
+      "exam": "ibps-rrb"
+    },
+    {
+      "date": "2026-11-27",
+      "tag": "Last date",
+      "short": "MPSC Group-C 2026: application date extended to 29 Nov; fee till 30 Nov",
+      "text": "MPSC gave two more days to apply for the Group-C Services prelims 2026 after a corrigendum on equivalent qualifications. Online fee payment is allowed until 11:59 pm on 30 November; the prelims stay on 24 January 2027.",
+      "url": "https://mpsc.gov.in/",
+      "via": "Hindusthan Post",
+      "exam": "mpsc-group-c"
+    },
+    {
+      "date": "2026-11-27",
+      "tag": "Exam date",
+      "short": "UKPSC exam calendar: Lower PCS 2026 prelims proposed for 27 Dec",
+      "text": "UKPSC's revised exam calendar proposes 27 December 2026 for the Lower PCS 2026 prelims and moves the RO/ARO 2026 prelims to 30 May 2027. Lower PCS applicants can correct their forms from 3 to 12 December.",
+      "url": "https://psc.uk.gov.in/",
+      "via": "Amar Ujala",
+      "exam": "ukpsc-lower-pcs"
+    },
+    {
+      "date": "2026-11-27",
+      "tag": "Exam date",
+      "short": "UPPSC PCS 2026: prelims on 6 Dec in two shifts; exam city slips out",
+      "text": "UPPSC has put up the exam-city intimation slips for the Combined State/Upper Subordinate Services (PCS) Prelims 2026, which will be held on Sunday, 6 December in two shifts. The admit cards are expected a few days before the exam.",
+      "url": "https://uppsc.up.nic.in/",
+      "via": "CareerIndia"
+    },
+    {
+      "date": "2026-11-27",
+      "tag": "Notice",
+      "short": "Kerala PSC: February 2027 exam programme out; give confirmation by 16 Dec",
+      "text": "Kerala PSC has published its exam programme for February 2027. Candidates who applied for these exams must give their confirmation online between 27 November and 16 December 2026.",
+      "url": "https://www.keralapsc.gov.in/"
+    },
+    {
+      "date": "2026-11-26",
+      "tag": "Notice",
+      "short": "IBPS PO/MT-XVI: online personality test on 30 Nov, 1 pm; needed for interview",
+      "text": "Candidates shortlisted after the PO/MT-XVI mains must take a remote-proctored online personality test on 30 November from 1 pm; only those who take it can attend the interview. Interview dates have not been announced yet.",
+      "url": "https://www.ibps.in/"
+    },
+    {
+      "date": "2026-11-26",
+      "tag": "Notification",
+      "short": "KEA: 778 PU Lecturer posts notified; apply online 26 Nov – 25 Dec",
+      "text": "KEA has opened online applications for Pre-University college lecturer posts in the residual parent cadre from 26 November to 25 December 2026, with the fee due by 26 December.",
+      "url": "https://cetonline.karnataka.gov.in/kea/",
+      "via": "Adda247"
+    },
+    {
+      "date": "2026-11-25",
+      "tag": "Last date",
+      "short": "KEA FDA/SDA 2026: last date to apply and pay fee extended to 30 Nov",
+      "text": "KEA has given more time to apply for the 5,431 First and Second Division Assistant posts: the application and the fee can now both be completed by 30 November (earlier 25 and 26 November). The exams stay on 8, 9, 10, 16 and 17 January 2027.",
+      "url": "https://cetonline.karnataka.gov.in/kea/",
+      "via": "Oneindia Kannada",
+      "exam": "karnataka-fda-sda"
+    },
+    {
+      "date": "2026-11-25",
+      "tag": "Notification",
+      "short": "UKSSSC: 200 police SI and related posts notified; apply 1–31 Dec",
+      "text": "UKSSSC has advertised 200 posts, among them Sub-Inspector (Civil Police and Intelligence), Platoon Commander (PAC/IRB) and Fire Second Officer. Applications run on sssc.uk.gov.in from 1 to 31 December 2026; the written exam is tentatively set for 18 April 2027.",
+      "url": "https://sssc.uk.gov.in/",
+      "via": "Amar Ujala"
+    },
+    {
+      "date": "2026-11-23",
+      "tag": "Admit card",
+      "short": "SSC CHSL 2026 Tier-I: exam city intimation slips out",
+      "text": "SSC has released the city intimation slips for the CHSL 2026 Tier-I computer-based exam, which runs through December. Reports differ on the first exam day, so check your own date on the slip; admit cards follow a few days before each shift.",
+      "url": "https://ssc.gov.in/",
+      "via": "CareerIndia",
+      "exam": "ssc-chsl"
+    },
+    {
+      "date": "2026-11-20",
+      "tag": "Call letter",
+      "short": "SBI PO 2026: Phase-III call letters out; GE and interviews from 1 Dec",
+      "text": "SBI has issued call letters for Phase III (group exercise and interview) of the PO 2026 recruitment to candidates who cleared the mains. Phase III begins on 1 December; download the call letter from the SBI careers page.",
+      "url": "https://sbi.co.in/web/careers/",
+      "via": "CareerIndia",
+      "exam": "sbi-po"
+    },
+    {
+      "date": "2026-11-19",
+      "tag": "Answer key",
+      "short": "SSC JE 2026 Paper-I: tentative answer key released",
+      "text": "SSC has published the tentative answer key for the Junior Engineer 2026 Paper-I computer-based exam. The objection window has now closed; the final key and result come next.",
+      "url": "https://ssc.gov.in/",
+      "via": "Careers360"
+    },
+    {
+      "date": "2026-11-19",
+      "tag": "Admit card",
+      "short": "RRB Paramedical (CEN 05/2026): e-call letters out for 23 and 25 Nov CBTs",
+      "text": "RRBs released the e-call letters for the paramedical categories CBT in two batches, on 19 and 21 November, for the exams on 23 and 25 November. The answer key is awaited.",
+      "url": "https://www.rrbcdg.gov.in/",
+      "via": "CareerIndia"
+    },
     {
       "date": "2026-11-18",
       "tag": "Result",
