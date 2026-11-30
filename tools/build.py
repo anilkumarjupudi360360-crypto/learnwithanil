@@ -8515,7 +8515,7 @@ PASS_UNTIL = {'ts-police-si': ('2026-11-30', 'TS Police SI Prelims on 29 Novembe
               'ts-police-constable': ('2026-12-21', 'TS Police Constable Prelims on 20 December 2026'),
               'appsc-group-1': ('2027-01-25', 'APPSC Group 1 screening test on 24 January 2027')}
 # mock-test packs on sale (Anil sets the price per exam)
-UKM_LIVE = 2   # UKPSC Lower PCS mocks released
+UKM_LIVE = 3   # UKPSC Lower PCS mocks released
 EO_LIVE = 4   # APPSC EO Grade-III mocks released (each = Paper I + Paper II)
 MOCK_PACKS = {
   'ts-police-si': dict(id='mk-si', name='Mission Khaki', price=150, n=11, live=11, qn=200, free1=True,   # live = mocks released so far (Mock 2 added 1 Nov 2026, Mock 3 on 3 Nov 2026, Mock 4 on 8 Nov 2026, Mock 5 on 15 Nov 2026, Mocks 6-7 on 22 Nov 2026, Mocks 8-9 on 23 Nov 2026, Mock 10 on 24 Nov 2026; Mock 11, the hard 'advanced' mock, on 25 Nov 2026 (Anil: "create 11th mock ...and it should be hard mock"); rest: coming soon); free1: Mock 1 free for registered students (Anil, 28 Oct 2026; FREE_MOCKS in the payments script)
