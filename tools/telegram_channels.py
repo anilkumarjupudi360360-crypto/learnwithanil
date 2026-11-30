@@ -13,16 +13,18 @@ to its Telegram channel, or to the main Telegram channel.
 MAIN = 'https://t.me/learn_with_anil06'
 
 CHANNELS = {
-    'ts-police': {
-        'name': 'Learn with Anil | TS Police SI & Constable',
+    'police': {   # AP & TS Police SI and Constable (Anil, 30 Nov 2026: "add all the registered SI and Constable students of AP & TG")
+        'name': 'Learn with Anil | AP & TS Police SI & Constable',
         'url': '',   # Telegram (not made yet)
         'whatsapp': 'https://whatsapp.com/channel/0029VbEZc1PAojYxyBcqML2g',   # created 30 Nov 2026
     },
 }
 
 FAMILY = {
-    'ts-police-si': 'ts-police',
-    'ts-police-constable': 'ts-police',
+    'ts-police-si': 'police',
+    'ts-police-constable': 'police',
+    'ap-police-si': 'police',
+    'ap-police-constable': 'police',
 }
 
 

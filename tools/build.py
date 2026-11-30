@@ -9413,11 +9413,11 @@ def extra_tiles(conf):
         wa = telegram_channels.wa_for(conf['id'])
         if wa:
             cards.append(f'<a class="etg wa" href="{wa}" rel="noopener"><span class="etg-ic" aria-hidden="true">📢</span>'
-                         '<span><b>Follow the Learn with Anil WhatsApp channel</b><span>TS Police SI &amp; Constable answer keys, previous papers, mock tests and exam updates. '
+                         '<span><b>Follow the Learn with Anil WhatsApp channel</b><span>AP &amp; TS Police SI &amp; Constable answer keys, previous papers, mock tests and exam updates. '
                          'Your phone number stays private: followers cannot see each other.</span></span><span class="etg-go">Follow →</span></a>')
         else:
             cards.append(f'<a class="etg" href="{telegram_channels.url_for(conf["id"])}" rel="noopener"><span class="etg-ic" aria-hidden="true">✈</span>'
-                         '<span><b>Join the Learn with Anil Telegram channel</b><span>TS Police SI &amp; Constable answer keys, previous papers, mock tests and exam updates. '
+                         '<span><b>Join the Learn with Anil Telegram channel</b><span>AP &amp; TS Police SI &amp; Constable answer keys, previous papers, mock tests and exam updates. '
                          'Your phone number stays private: subscribers cannot see each other.</span></span><span class="etg-go">Join →</span></a>')
     return ''.join(cards)
 
