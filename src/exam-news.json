@@ -1,7 +1,69 @@
 {
   "about": "Daily exam news for the start-page pill and the 'Latest exam news' list on /exam-notifications.html. Not site updates. Refreshed every morning (scheduled task, Anil 17 Nov 2026). Newest first is not required; the build sorts by date. Fields: date (YYYY-MM-DD the news came out), tag (Notification, Admit card, Exam date, Result, Answer key, Last date, Correction window, Notice), short (pill text, under about 80 characters), text (one or two sentences for the list), url (the board's own website), via (news source used, if not the board's site), exam (site exam id, optional, for a Practise link).",
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "items": [
+    {
+      "date": "2026-12-01",
+      "tag": "Admit card",
+      "short": "UPPSC PCS 2026 prelims: e-admit cards from 1 Dec via OTR login; exam 6 Dec",
+      "text": "UPPSC's notice says the e-admit cards for the Combined State/Upper Subordinate Services (PCS) Prelims 2026 will be on its website from 1 December; log in with your OTR number to download yours. Take a printout, two passport-size photos and an original photo ID to the centre on 6 December.",
+      "url": "https://uppsc.up.nic.in/",
+      "via": "Amar Ujala"
+    },
+    {
+      "date": "2026-12-01",
+      "tag": "Last date",
+      "short": "OLM 2026 (1,115 posts): online applications close on 5 Dec",
+      "text": "Applications for the Odisha Livelihoods Mission's 1,115 contractual posts, including Block Manager, Block Mission Manager and Block Accountant cum MIS Assistant, close on 5 December. Apply on the Mission Shakti website; the CBT date will be printed on the e-admit card.",
+      "url": "https://missionshakti.odisha.gov.in/",
+      "via": "Careers360",
+      "exam": "olm"
+    },
+    {
+      "date": "2026-11-30",
+      "tag": "Admit card",
+      "short": "SSC CHSL 2026 Tier-I: admit cards out; CBT runs till 31 Dec",
+      "text": "SSC has issued the admit cards for the CHSL 2026 Tier-I computer-based exam, which continues until 31 December. Log in on the SSC website to download yours; it shows your own exam date, shift and centre.",
+      "url": "https://ssc.gov.in/",
+      "via": "Careers360",
+      "exam": "ssc-chsl"
+    },
+    {
+      "date": "2026-11-30",
+      "tag": "Notification",
+      "short": "UKSSSC: Group-C ad for draftsman, surveyor and cartographer posts",
+      "text": "UKSSSC has advertised Group-C technical posts such as draftsman, surveyor and cartographer in several Uttarakhand departments. Online applications open in December; check the advertisement on sssc.uk.gov.in for the post-wise vacancies, fee and dates.",
+      "url": "https://sssc.uk.gov.in/",
+      "via": "Amar Ujala"
+    },
+    {
+      "date": "2026-11-30",
+      "tag": "Result",
+      "short": "DSSSB PGT English (Female), post code 06/25: result notice out",
+      "text": "DSSSB has published Result Notice No. 1677 for PGT English (Female) in the Directorate of Education, post code 06/25, together with a rejection notice. Both are on the notifications page of the DSSSB website.",
+      "url": "https://dsssb.delhi.gov.in/"
+    },
+    {
+      "date": "2026-11-30",
+      "tag": "Result",
+      "short": "TNPSC CTS (Diploma/ITI) 2024, Civil: reserve list published",
+      "text": "TNPSC has released a reserve list for Civil posts from the Combined Technical Services Exam (Diploma/ITI Level), Notification 11/2024. It is on the Results page of tnpsc.gov.in.",
+      "url": "https://www.tnpsc.gov.in/"
+    },
+    {
+      "date": "2026-11-30",
+      "tag": "Result",
+      "short": "Kerala PSC: shortlists for Civil Excise Officer, Beat Forest Officer and more",
+      "text": "Kerala PSC uploaded five shortlists on 30 November, among them Civil Excise Officer (Trainee) for Thrissur, two NCA lists for Beat Forest Officer in Idukki, Supervisor (ICDS) and Confidential Assistant Gr II for Palakkad. See the Shortlists page on keralapsc.gov.in.",
+      "url": "https://www.keralapsc.gov.in/"
+    },
+    {
+      "date": "2026-11-30",
+      "tag": "Result",
+      "short": "OPSC Asst Professor (Emergency Medicine): recommendation list out",
+      "text": "OPSC has published the recommendation notice for Assistant Professor (Broad Speciality) in Emergency Medicine under Advt. No. 03 of 2025-26, along with a rejection notice. Both are on the What's New list of opsc.gov.in.",
+      "url": "https://www.opsc.gov.in/"
+    },
     {
       "date": "2026-11-30",
       "tag": "Last date",
