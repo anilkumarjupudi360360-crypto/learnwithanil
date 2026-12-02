@@ -1,0 +1,761 @@
+# APPSC Assistant Executive Engineers (Notification 09/2018), Main examination Paper II: Civil & Mechanical Engineering (Common), held May 2019.
+# Source: APPSC final key of 3 December 2019 (answers only; options are not printed). Explanations by Learn with Anil.
+# Deleted by APPSC: 6, 89.
+
+Q 1 | emc | Statics & Friction
+For the coplanar concurrent system of forces shown in Fig. 1, the system will be
+= will not be in-equilibrium whatever be the magnitude of F3
+! img/e19c-q1.png
+~ F3 acts down-left at 45°. ΣFx = 40 − F3cos45° = 0 needs F3 = 56.6 kN, but ΣFy = 20 − F3sin45° = 0 needs F3 = 28.3 kN. No single value of F3 satisfies both, so equilibrium is impossible.
+
+Q 2 | emc | Statics & Friction
+The resultant of two forces, when they act at an angle of 60° is √148 N. If the same forces are acting at right angles, their resultant is 10 N. Determine the magnitude of the two forces.
+= 8 N & 6 N
+~ At 90°: P² + Q² = 100; at 60°: P² + Q² + PQ = 148, so PQ = 48. Then P + Q = √196 = 14 and P − Q = √4 = 2, giving 8 N and 6 N.
+
+Q 3 | emc | Statics & Friction
+Four forces of magnitude 20N, 40N, 60N and 80N are acting respectively along the four sides of the square ABCD as shown in Fig. 2. Determine the magnitude of the resultant force.
+= 40√2 N
+! img/e19c-q3.png
+~ From the figure, ΣFx = 20 − 60 = −40 N and ΣFy = 40 − 80 = −40 N. Resultant R = √(40² + 40²) = 40√2 N ≈ 56.6 N.
+
+Q 4 | sta | Trusses, Arches & Cables
+Determine the force in member BD of a cantilever truss shown in Fig. 3. This truss is supported on wall at AE.
+= 2 kN compressive
+! img/e19c-q4.png
+~ At joint B, AB and BC are horizontal, so BD is the only member with a vertical component. It alone must balance the 2 kN load acting down at B. BD therefore pushes up on B with 2 kN, which means it is in compression.
+
+Q 5 | emc | Statics & Friction
+The force required to pull a body of weight 100N on a rough horizontal plane is 30N. Determine the co-efficient of friction if the same force is applied at an angle of 30° with the horizontal.
+= 0.305
+~ With P = 30 N at 30°, the normal reaction is R = 100 − 30 sin30° = 85 N and the horizontal pull is 30 cos30° = 25.98 N. So μ = 25.98/85 ≈ 0.305.
+
+Q 7 | som | Bending & Shear Stresses
+If a beam with the rectangular cross section is obtained by cutting from circular log of timber, then for the beam to have strongest section in bending, the ratio of breadth to depth should be
+= 0.707
+~ Z = bd²/6 with b² + d² = D². Maximising b(D² − b²) gives b = D/√3 and d = √2·D/√3, so b/d = 1/√2 ≈ 0.707.
+
+Q 8 | som | Stress, Strain & Elastic Constants
+A free bar of length 'l' is uniformly heated from 0°C to a temperature t°C, α is the coefficient of linear expansion and E is the modulus of elasticity. The stress in the bar is
+= zero
+~ A free bar can expand by αtl without any restraint, so no thermal stress develops. Stress (αtE) arises only when the expansion is prevented.
+
+Q 9 | som | Stress, Strain & Elastic Constants
+Young's modulus of elasticity and Poisson's ratio of a material are 1.2×10⁵ MPa and 0.34 respectively. The modulus of rigidity of the material is
+= 0.4477 × 10⁵ MPa
+~ G = E/[2(1 + ν)] = 1.2×10⁵/(2 × 1.34) = 0.4478×10⁵ MPa.
+
+Q 10 | som | Principal Stresses & Strain Energy
+If the cross-section of a member is subjected to a uniform shear stress of intensity 'q', then the strain energy stored per unit volume is equal to (G = modulus of rigidity)
+= q²/2G
+~ Shear strain energy per unit volume = ½ × q × φ = ½ × q × (q/G) = q²/2G.
+
+Q 11 | som | Stress, Strain & Elastic Constants
+The Poisson's ratio of a material which has Young's modulus of 120 GPa, and shear modulus of 50 GPa, is
+= 0.2
+~ E = 2G(1 + ν), so ν = E/2G − 1 = 120/100 − 1 = 0.2.
+
+Q 12 | som | Stress, Strain & Elastic Constants
+A 120mm long and 60mm diameter steel rod fits snugly between two rigid walls 120mm apart at room temperature. Young's modulus of elasticity and coefficient of linear expansion of steel are 2×10⁵ N/mm² and 12×10⁻⁶/°C respectively. The stress developed in the rod due to a 100°C rise in temperature will be
+= 240 N/mm²
+~ The walls prevent all expansion, so σ = αTE = 12×10⁻⁶ × 100 × 2×10⁵ = 240 N/mm² (compressive). The stress does not depend on the length or diameter of the rod.
+
+Q 13 | som | Stress, Strain & Elastic Constants
+The stretch in a steel rod of circular section, having a length l subjected to a tensile load P and tapering uniformly from a diameter d1 at one end to a diameter d2 at the other end, is given by
+= 4Pl/(πEd1d2)
+~ Integrating δ = ∫P dx/(A(x)E) along a linearly tapering circular rod gives δ = 4Pl/(πEd1d2). When d1 = d2 = d, this reduces to Pl/AE for a uniform rod.
+
+Q 14 | som | Stress, Strain & Elastic Constants
+A bar of copper and steel form a composite system. They are heated to a temperature of 40°C. What type of stress is induced in the copper bar?
+= compressive
+~ Copper has a higher coefficient of expansion than steel. In the composite bar, the steel holds the copper back, so the copper goes into compression and the steel into tension.
+
+Q 15 | som | Stress, Strain & Elastic Constants
+A solid uniform metal bar of diameter D and length L is hanging vertically from its upper end. The elongation of the bar due to self weight is
+= Proportional to L² but independent of D
+~ Elongation due to self weight is δ = ρgL²/(2E). The area cancels out, so δ varies with L² and does not depend on D.
+
+Q 16 | som | Principal Stresses & Strain Energy
+Steel has its yield strength of 415 N/mm² and modulus of elasticity of 2×10⁵ MPa. Assuming the material to obey Hooke's law up to yielding, what is its proof resilience?
+= 0.430 N/mm²
+~ Proof resilience per unit volume (modulus of resilience) = fy²/(2E) = 415²/(2 × 2×10⁵) = 0.4306 N/mm².
+
+Q 17 | som | Stress, Strain & Elastic Constants
+A bar is subjected to an axial tensile stress. If the volumetric strain in the bar is 0.4 times the axial strain, what is the Poisson's ratio of the material?
+= 0.30
+~ For uniaxial stress, εv = ε(1 − 2ν). Setting 1 − 2ν = 0.4 gives ν = 0.3.
+
+Q 18 | som | Principal Stresses & Strain Energy
+A bar of a square section (a × a) subjected to a tensile load P on a plane inclined at 45° to the axis of the bar, normal stress will be
+= P/(2a²)
+~ The normal stress on an inclined plane is σn = σ cos²θ. With σ = P/a² and θ = 45°, σn = P/(2a²). The shear stress on this plane is also P/(2a²), which is its maximum value.
+
+Q 19 | som | Stress, Strain & Elastic Constants
+A spherical ball of volume 1000 cm³ is subjected to a hydrostatic pressure of 100 N/mm² and bulk modulus of the material is 200 kN/mm². What is the change in volume of the ball?
+= 500 mm³
+~ ΔV = pV/K = 100 × 10⁶ mm³ / 200000 N/mm² = 500 mm³.
+
+Q 20 | som | Stress, Strain & Elastic Constants
+A composite bar is made of steel and aluminium strips, with Aa = 4As where Aa and As are areas of cross-section of aluminium and steel bars, respectively. Es/Ea = 3. Due to an external load, if the stress developed in the aluminium is 30 MPa, then what is the stress developed in the steel bar?
+= 90 MPa
+~ Both strips have equal strain, so σs/Es = σa/Ea. This gives σs = 3 × 30 = 90 MPa; the area ratio does not enter.
+
+Q 21 | som | Stress, Strain & Elastic Constants
+A copper bar of area of cross section 200 mm² is encased in a steel tube of area of cross section 400 mm². Due to an external load, the stress in copper bar is 10 MPa and load on composite bar is P. What is the load shared by the steel bar? Es/Ecu = 2
+= 0.8 P
+~ Equal strains give σs = 2 × 10 = 20 MPa, so Ps = 20 × 400 = 8000 N and Pcu = 10 × 200 = 2000 N. Then P = 10000 N, and the steel carries 8000/10000 = 0.8P.
+
+Q 22 | som | Stress, Strain & Elastic Constants
+A bimetallic strip is made of two metals with equal areas of cross section. Due to temperature change, the stress developed in one strip is 40 N/mm². What is the stress developed in another component of the composite bar?
+= −40 N/mm²
+~ With no external load, the internal forces must balance: σ1A1 + σ2A2 = 0. Since A1 = A2, σ2 = −40 N/mm², i.e. the same magnitude with the opposite sign.
+
+Q 23 | som | Principal Stresses & Strain Energy
+Strain energy stored in a body of volume V subjected to uniform stress σ is
+= σ²V/(2E)
+~ U = ½ × stress × strain × volume = ½ × σ × (σ/E) × V = σ²V/(2E).
+
+Q 24 | som | Principal Stresses & Strain Energy
+For the state of stress of pure shear τ, the strain energy stored per unit volume in the elastic, homogeneous isotropic material having elastic constants E and v will be
+= τ²(1 + v)/E
+~ Shear strain energy per unit volume is τ²/(2G). Substituting G = E/[2(1 + v)] gives τ²(1 + v)/E.
+
+Q 25 | som | Shear Force & Bending Moment
+For the beam ABCD, shown in the given Fig. 5, is loaded by udl of intensity 'w' on whole length such that the maximum positive bending moment is equal to the maximum negative bending moment. The value of L1 is
+= L/(2√2)
+! img/e19c-q25.png
+~ The maximum hogging moment at the supports is wL1²/2. The sagging moment at mid-span is wL²/8 − wL1²/2. Setting them equal gives wL²/8 = wL1², so L1 = L/(2√2) ≈ 0.354L.
+
+Q 26 | som | Shear Force & Bending Moment
+If the bending moment diagram for a simply supported beam is of the form as given in Fig. 6, then the load acting on the beam is
+= a moment applied at C
+! img/e19c-q26.png
+~ The BMD is made of straight lines of equal slope, which means the shear force is constant and there are no transverse loads. The sudden jump in bending moment at C shows a concentrated couple acting at C.
+
+Q 27 | som | Shear Force & Bending Moment
+A simply supported beam is loaded as shown in the Fig. 7. The maximum shear force in the beam will be
+= 3W
+! img/e19c-q27.png
+~ The three 2W loads are placed symmetrically, so each reaction is 6W/2 = 3W. The maximum shear force, next to the supports, is 3W.
+
+Q 28 | som | Shear Force & Bending Moment
+In a simply supported beam of length 'L' with a triangular load varying from zero at one end to the maximum value 'w' at the other end, the maximum bending moment is:
+= wL²/(9√3)
+~ The reactions are wL/6 and wL/3. Shear is zero at x = L/√3 from the zero end, where M = (wL/6)(L/√3) − wx³/(6L) = wL²/(9√3) ≈ 0.064wL².
+
+Q 29 | som | Shear Force & Bending Moment
+The fixed end moment MA of the beam ABCD as shown in Fig. 8, is
+= −120 kNm
+! img/e19c-q29.png
+~ For part BCD, moments about the hinge B give RC × 4 = 60 × 6, so RC = 90 kN. The hinge therefore transfers 30 kN between the two parts. Acting on cantilever AB at 4 m, this gives |MA| = 30 × 4 = 120 kNm; the minus sign follows APPSC's sign convention.
+
+Q 30 | som | Shear Force & Bending Moment
+A simply supported beam ABCD with equal overhang on both sides is loaded as shown in the Fig. 9. If the bending moment at mid-span is zero, then the percentage overhang on each side will be
+= 25
+! img/e19c-q30.png
+~ Let L be the total length and a each overhang, so each reaction is wL/2. Mid-span moment M = (wL/2)(L/2 − a) − wL²/8 = wL²/8 − wLa/2 = 0, which gives a = L/4, i.e. 25% of the length on each side.
+
+Q 31 | som | Bending & Shear Stresses
+The width required for a beam of uniform strength having a constant depth d, length L, simply supported at the ends and subjected to central load W is
+= 3WL/(2fd²)
+~ For uniform strength, M = f × bd²/6 at every section. The maximum moment is WL/4 at the centre, so b = 6(WL/4)/(fd²) = 3WL/(2fd²); this is the width at mid-span.
+
+Q 32 | som | Bending & Shear Stresses
+Cross section of two beams A (600 mm × 200 mm) and B (200 mm × 600 mm) are shown in Fig. 10. Both the beams have the same material. By how many times is the beam A stronger than the beam B in resisting bending
+= 3
+! img/e19c-q32.png
+~ Strength in bending is proportional to Z = bd²/6. Beam A is 200 wide and 600 deep: ZA = 200 × 600²/6. Beam B is 600 wide and 200 deep: ZB = 600 × 200²/6. ZA/ZB = 600/200 = 3.
+
+Q 33 | som | Bending & Shear Stresses
+Maximum shear stress in a circular cross-section is
+= (4/3) q_av
+~ For a solid circular section, the shear stress at the neutral axis is 4/3 times the average shear stress F/A. (For a rectangular section it is 1.5 times the average.)
+
+Q 34 | som | Principal Stresses & Strain Energy
+At a point in a strained body carrying two unequal unlike principal stresses p1 and p2 (p1 > p2) the maximum shear stress is given by
+= (p1 + p2)/2
+~ τmax = (σ1 − σ2)/2. For unlike stresses (one tensile, one compressive), σ1 − σ2 equals the sum of their magnitudes, so τmax = (p1 + p2)/2 when p1 and p2 are taken as magnitudes.
+
+Q 35 | som | Principal Stresses & Strain Energy
+The stresses acting on an element is shown below in the Fig. 11, are σx = 90 MPa, σy = 30 MPa and τxy = 40 MPa = τyx. The radius of Mohr's circle 'r' and principal stresses σ1 and σ2 are in (MPa) respectively.
+= 50, 110, 10
+! img/e19c-q35.png
+~ The centre of Mohr's circle is (90 + 30)/2 = 60 MPa and the radius is r = √(30² + 40²) = 50 MPa. So σ1 = 60 + 50 = 110 MPa and σ2 = 60 − 50 = 10 MPa.
+
+Q 36 | som | Principal Stresses & Strain Energy
+The radius of Mohr's circle of stress of a strained element is 20 N/mm² and minor principal tensile stress is 10 N/mm². The major principal stress is
+= 50 N/mm²
+~ The diameter of Mohr's circle equals σ1 − σ2 = 2 × 20 = 40 N/mm², so σ1 = 10 + 40 = 50 N/mm².
+
+Q 37 | som | Principal Stresses & Strain Energy
+Normal stresses of equal magnitude σ but of opposite signs, act at a point of a strained material in perpendicular direction. What is the magnitude of the stress on a plane inclined at 45° to the applied stresses?
+= Zero
+~ The normal stress on the 45° plane is σn = (σ − σ)/2 + [(σ + σ)/2]cos90° = 0. This is the pure-shear state: the 45° plane carries only shear stress of magnitude σ, and the key's "zero" refers to the normal stress.
+
+Q 38 | som | Principal Stresses & Strain Energy
+The principal stresses σ1, σ2 and σ3 at a point respectively are 80 MPa, 60 MPa and −40 MPa. The maximum shear stress is
+= 60 MPa
+~ In three dimensions, τmax = (σmax − σmin)/2 = (80 − (−40))/2 = 60 MPa.
+
+Q 39 | som | Principal Stresses & Strain Energy
+The major and minor principal stresses at a point are 140 MPa and 60 MPa respectively, on the plane passing through the point, the shear stress on the plane is 20 MPa. What is the angle of this plane with the plane of major principal stress?
+= 15°
+~ τ = [(σ1 − σ2)/2] sin2θ, so 20 = 40 sin2θ. Then sin2θ = 0.5, 2θ = 30° and θ = 15°.
+
+Q 40 | som | Principal Stresses & Strain Energy
+If maximum principal stresses σ1 = 60 N/mm², σ2 = 60 N/mm² and σ3 of value zero act on a cube of unit dimensions, then the maximum shear stress energy stored in it would be
+= 600/G
+~ Shear (distortion) strain energy per unit volume = [(σ1 − σ2)² + (σ2 − σ3)² + (σ3 − σ1)²]/(12G) = (0 + 3600 + 3600)/(12G) = 600/G.
+
+Q 41 | som | Principal Stresses & Strain Energy
+In a 2D stress system, the two principal stress are p1 = 180 N/mm² (tensile) and p2 (compressive). For the materials, yield stress in simple tension and compression is 240 N/mm² and Poisson's ratio is 0.25. According to maximum normal strain theory for what value of p2 shall yielding occur in compression?
+= 240 N/mm²
+~ APPSC's 240 comes from the strain along p1: (180 + 0.25p2)/E = 240/E, so p2 = 240 N/mm². Note: APPSC's key gives 240 N/mm²; by standard textbooks the answer appears to be 195 N/mm². The compressive strain along p2 is (p2 + 0.25 × 180)/E, which reaches 240/E at p2 = 195 N/mm², i.e. before 240.
+
+Q 42 | som | Columns & Struts
+For the case of slender column of length 'l' and flexural rigidity EI built in its base and free at the top, the Euler's buckling load is:
+= π²EI/(4l²)
+~ A column fixed at one end and free at the other has effective length 2l. So P = π²EI/(2l)² = π²EI/(4l²).
+
+Q 43 | som | Columns & Struts
+For no tension in column of diameter D, the eccentricity of the compressive load must be less than
+= D/8
+~ For a solid circular section, no tension requires e ≤ Z/A = (πD³/32)/(πD²/4) = D/8. This defines the middle-quarter rule, a core of diameter D/4.
+
+Q 44 | som | Columns & Struts
+If diameter of a long column is reduced by 20%, the percentage reduction in Euler's buckling load is
+= 59
+~ P ∝ I ∝ d⁴, so the new load is 0.8⁴ = 0.41 times the original. The reduction is about 59%.
+
+Q 45 | som | Columns & Struts
+A hollow circular column of internal diameter 'd' and external diameter '1.5d' is subjected to compressive load. The maximum distance of the point of application of load from the centre for no tension is
+= 13d/48
+~ For a hollow circular section, e = Z/A = (D² + d²)/(8D). With D = 1.5d: (2.25d² + d²)/(12d) = 3.25d/12 = 13d/48.
+
+Q 46 | som | Columns & Struts
+A column of length 3.0 m area of cross-section 2,000 mm² and moment of inertia of Ixx = 720×10⁴ mm⁴ and Iyy = 80×10⁴ mm⁴ is subjected to buckling load. Both the ends of the column are fixed. What is the slenderness ratio of column?
+= 75
+~ rmin = √(Imin/A) = √(80×10⁴/2000) = 20 mm, and with both ends fixed Le = 0.5 × 3000 = 1500 mm. Slenderness ratio = 1500/20 = 75.
+
+Q 47 | som | Columns & Struts
+The buckling load for a column pinned at both ends is 12 kN. If the ends are fixed, the buckling load changes to
+= 48 kN
+~ Fixing both ends halves the effective length (Le = l/2), and since P ∝ 1/Le², the buckling load becomes 4 × 12 = 48 kN.
+
+Q 48 | emc | Statics & Friction
+An effort of 100 N is applied to a machine to lift a load of 900 N. The distance moved by the effort is 100 cm. The load is raised through a distance of 10 cm. The efficiency of the machine is
+= 90 %
+~ Mechanical advantage = 900/100 = 9 and velocity ratio = 100/10 = 10. Efficiency = MA/VR = 9/10 = 90%.
+
+Q 49 | emc | Statics & Friction
+The efficiency of lifting machine is 60% when an effort of 10 N is required to raise a load of 600 N. The velocity ratio of the machine is
+= 100
+~ Mechanical advantage = 600/10 = 60. Then VR = MA/η = 60/0.6 = 100.
+
+Q 50 | emc | Statics & Friction
+The maximum efficiency (ηmax) of a lifting machine is given as
+= 1/(m × V.R.)
+~ With the law of machine P = mW + C, efficiency η = W/(P × VR) approaches 1/(m × VR) as the load W becomes large. This limiting value is the maximum efficiency.
+
+Q 51 | emc | Statics & Friction
+Ideal effort required to run a machine is
+= less than actual effort
+~ The ideal effort P₀ = W/V.R. assumes no friction, so it is always less than the actual effort P, which must also overcome friction (efficiency = P₀/P < 1).
+
+Q 52 | emc | Statics & Friction
+If the work is done by the machine in a reverse direction, the machine is known as
+= reversible
+~ A machine that can do work in the reverse direction (the load drives the machine back) when the effort is removed is called reversible; this happens when its efficiency exceeds 50%.
+
+Q 53 | emc | Statics & Friction
+The law for an ideal machine is given by
+= P=mW
+~ The general law of a machine is P = mW + C, where C is the effort lost in friction; for an ideal (frictionless) machine C = 0, so P = mW with m = 1/V.R.
+
+Q 54 | emc | Statics & Friction
+In a lifting machine an effort of 15 N raised a load of 70 N and an effort of 19 N raised a load of 90 N. The effort required to lift a load of 100 N is
+= 21 N
+~ Using P = mW + C: m = (19 − 15)/(90 − 70) = 0.2 and C = 15 − 0.2×70 = 1 N. For W = 100 N, P = 0.2×100 + 1 = 21 N.
+
+Q 55 | emc | Statics & Friction
+Virtual work is the product of
+= force and virtual displacement
+~ Virtual work is the work done by a real force acting through an imaginary (virtual) small displacement consistent with the constraints; for equilibrium the total virtual work is zero.
+
+Q 56 | emc | Statics & Friction
+A load of 2.5 kN is to be lifted by a screw jack, having threads of 10mm pitch. The efficiency of the jack at this load is 60%. The effort required at the end of a handle of 50 cm length is
+= 13.26 N
+~ V.R. = 2πL/p = 2π×500/10 = 314.16; M.A. = η × V.R. = 0.6 × 314.16 = 188.5. Effort P = W/M.A. = 2500/188.5 = 13.26 N.
+
+Q 57 | emc | Statics & Friction
+The number of teeth on the worm-wheel of a single threaded worm and worm wheel is 60, the diameter of effort wheel is 25cm and that of load drum is 12.5cm. The effort required to lift a load of 600 N by this machine is 30 N. The efficiency of the machine is
+= 16.66%
+~ V.R. = D×T/d = 25×60/12.5 = 120 and M.A. = 600/30 = 20, so η = 20/120 = 16.67%.
+
+Q 58 | emc | Dynamics
+If the force is acting at an angle of 90° with the direction of motion of the body, the work done will be
+= zero
+~ Work = F s cos θ; with θ = 90°, cos θ = 0, so the force does no work.
+
+Q 59 | som | Torsion, Springs & Cylinders
+A hollow shaft of inner radius 30mm and outer radius 50mm is subjected to a twisting moment. If the shear stress developed at inner radius of shaft is 60 N/mm². What is the maximum shear stress in shaft?
+= 100 N/mm².
+~ Torsional shear stress varies linearly with radius (τ/r = T/J), so τmax at the outer radius = 60 × 50/30 = 100 N/mm².
+
+Q 60 | som | Torsion, Springs & Cylinders
+A solid shaft of diameter D carries a twisting moment that develops maximum shear stress τ. If the shaft is replaced by hollow one of outside diameter 'D' and inside diameter D/2, then the maximum shear stress will be
+= 1.067τ
+~ τ = 16TD/[π(D⁴ − d⁴)] for the hollow shaft; with d = D/2 the denominator is D⁴(1 − 1/16) = 15D⁴/16, so τ_hollow = (16/15)τ = 1.067τ.
+
+Q 61 | som | Torsion, Springs & Cylinders
+A shaft is turns at 180 rpm under a torque of 150 Nm. Power transmitted is
+= 0.90π kW
+~ P = 2πNT/60 = 2π × 180 × 150/60 = 900π W = 0.9π kW (≈ 2.83 kW).
+
+Q 62 | som | Torsion, Springs & Cylinders
+A close coiled helical spring of stiffness 4N/mm is in series with another spring of stiffness 6 N/mm. What is the stiffness of composite spring?
+= 2.4 N/mm
+~ For springs in series 1/k = 1/k₁ + 1/k₂, so k = k₁k₂/(k₁ + k₂) = 4×6/10 = 2.4 N/mm.
+
+Q 63 | som | Torsion, Springs & Cylinders
+The outside diameter of a hollow shaft is twice its inside diameter. The ratio of its torque carrying capacity to that a solid shaft of the same material and the same outside diameter is
+= 15/16
+~ T ∝ (D⁴ − d⁴)/D for the same allowable stress; with d = D/2, T_hollow/T_solid = 1 − (1/2)⁴ = 15/16.
+
+Q 64 | som | Torsion, Springs & Cylinders
+The ratio of the moment of resistance of a solid circular shaft of diameter D and a hollow shaft (external diameter D and internal diameter d) is given by:
+= D⁴/(D⁴ − d⁴)
+~ For the same maximum stress, the resisting torque is proportional to the polar modulus: Zp(solid) = πD³/16 and Zp(hollow) = π(D⁴ − d⁴)/(16D), giving the ratio D⁴/(D⁴ − d⁴).
+
+Q 65 | som | Torsion, Springs & Cylinders
+A spring with 25 active coils cannot be accommodated within a given space. Hence 10 coils of the spring are cut. What is the stiffness of the new spring?
+= 1.66 times the original spring
+~ Spring stiffness k = Gd⁴/(8D³n) is inversely proportional to the number of active coils, so k_new/k = 25/15 = 1.67.
+
+Q 66 | som | Torsion, Springs & Cylinders
+The diameter of shaft B is twice that of shaft A. Both shafts have the same length and are of the same material. If both are subjected to same torque, then the ratio of the angle of twist of shaft A to that of shaft B will be
+= 16
+~ θ = TL/(GJ) with J ∝ d⁴, so θA/θB = (dB/dA)⁴ = 2⁴ = 16.
+
+Q 67 | som | Torsion, Springs & Cylinders
+A close coiled helical spring has 100mm mean diameter and is made of 20 turns of 10mm diameter steel wire. The spring carries an axial load of 120 N. Modulus of rigidity is 84 GPa. The shearing stress developed in the spring in N/mm² is
+= 96/π
+~ τ = 8WD/(πd³) = 8 × 120 × 100/(π × 10³) = 96/π ≈ 30.6 N/mm² (G and number of turns affect only the deflection).
+
+Q 68 | som | Torsion, Springs & Cylinders
+Hoop stress and longitudinal stress in a boiler shell under internal pressure are 80 N/mm² and 40N/mm² respectively. Young's modulus of elasticity and Poisson's ratio of the shell material are 200 GN/m² and 0.3 respectively. The hoop strain in boiler shell is:
+= 0.34 x 10⁻³
+~ εc = (σc − μσl)/E = (80 − 0.3×40)/200000 = 68/200000 = 0.34 × 10⁻³.
+
+Q 69 | som | Torsion, Springs & Cylinders
+A thick walled hollow cylinder having outside and inside radii of 90mm and 40mm respectively is subjected to an external pressure of 800 MN/m². The maximum circumferential stress in the cylinder will occur at a radius of
+= 40 mm
+~ By Lamé's equations the hoop stress σθ = a + b/r² is largest in magnitude at the inner surface, so under external pressure the maximum (compressive) hoop stress occurs at r = 40 mm.
+
+Q 70 | som | Torsion, Springs & Cylinders
+A thick cylinder with internal diameter d and outside diameter 2d is subjected to internal pressure p. Then the maximum hoop stress developed in the cylinder is
+= (5/3)p
+~ By Lamé, the maximum hoop stress at the inner radius is p(r₂² + r₁²)/(r₂² − r₁²) = p(4 + 1)/(4 − 1) = 5p/3.
+
+Q 71 | som | Torsion, Springs & Cylinders
+A thin cylindrical shell is subjected to internal pressure P. The Poisson's ratio of the material of shell is 0.3. Due to internal pressure, the shell is subjected to circumferential strain and axial strain. The ratio of circumferential strain to axial strain is:
+= 4.25
+~ With σc = 2σl: εc ∝ (1 − μ/2) = 0.85 and εl ∝ (1/2 − μ) = 0.2, so εc/εl = 0.85/0.2 = 4.25.
+
+Q 72 | som | Torsion, Springs & Cylinders
+A thin cylinder contains fluid at a pressure of 450 N/m² the internal diameter of the shell is 0.6m and the tensile stress in the material is to be limited to 9000 N/m². The shell must have a minimum wall thickness of nearly
+= 15.0 mm
+~ The hoop stress governs: t = pd/(2σ) = 450 × 0.6/(2 × 9000) = 0.015 m = 15 mm.
+
+Q 73 | som | Torsion, Springs & Cylinders
+The ratio of circumferential stress to longitudinal stress in a thin cylinder subjected to internal hydrostatic pressure is
+= 2
+~ σc = pd/(2t) and σl = pd/(4t), so the hoop stress is twice the longitudinal stress.
+
+Q 74 | emc | Centroid & Moment of Inertia
+The radius of gyration of a rectangular section (depth d, width b) from a centroidal axis parallel to the width is:
+= 0.28d
+~ k = √(I/A) = √[(bd³/12)/(bd)] = d/√12 ≈ 0.289d, which APPSC prints as 0.28d.
+
+Q 75 | som | Torsion, Springs & Cylinders
+A thin cylinder of thickness 't', width 'b' and internal radius 'r' is subjected to a pressure 'p' on the entire internal surface. What is the change in radius of the cylinder? (μ is the Poison's ratio and E is the modulus of elasticity)?
+= pr²(2 − μ)/(2Et)
+~ The hoop strain is εc = (σc − μσl)/E = (pr/(2tE))(2 − μ), and the change in radius is δr = r·εc = pr²(2 − μ)/(2Et).
+
+Q 76 | flm | Fluid Properties & Statics
+The absolute pressure at the depth of 10 m below the free surface of water will be [ρwater = 1000 kg/m³, g = 9.81 m/s², Patm = 0.1 MPa]
+= 198.1 kPa
+~ p_abs = Patm + ρgh = 100 + 1000 × 9.81 × 10/1000 = 100 + 98.1 = 198.1 kPa.
+
+Q 77 | flm | Fluid Properties & Statics
+The ratio of kinematic viscosity (ν) to dynamic viscosity (μ) is known as
+= specific volume
+~ ν = μ/ρ, so ν/μ = 1/ρ, which is the specific volume (volume per unit mass).
+
+Q 78 | thm | Thermodynamics
+What will be mass of air in a room of sides 4m x 4m x 4m at 100 kPa and 27°C? [Rair = 0.287 kJ/kg-K]
+= 74.332 kg
+~ From pV = mRT: m = 100 × 64/(0.287 × 300) = 74.33 kg.
+
+Q 79 | flm | Fluid Properties & Statics
+A 0.5mm diameter glass tube is inserted into water at 20°C. What will be the capillary rise of water in tube? [σ = 0.073 N/m, contact angle of water with glass is 0°]
+= 59.53 mm
+~ h = 4σcosθ/(ρgd) = 4 × 0.073/(1000 × 9.81 × 0.0005) = 0.05953 m = 59.53 mm.
+
+Q 80 | flm | Fluid Properties & Statics
+What will be absolute pressure at point in flow field, if vacuum pressure is 0.07 MPa? [Patm = 0.1 MPa]
+= 0.03 MPa
+~ Absolute pressure = atmospheric pressure − vacuum pressure = 0.1 − 0.07 = 0.03 MPa.
+
+Q 81 | flm | Fluid Properties & Statics
+A simple U-tube manometer is used to measure the pressure of oil (specific gravity = 0.9) flowing in a pipe line. Its right limb is open to atmosphere and left limb is connected to the pipe. The center of the pipe is 10 cm below the level of Hg (Specific gravity = 13.6) in the right limb. If Hg level in the right limb is 15 cm higher than that of in left limb, what will be the gauge pressure of the oil in the pipe?
+= 19.57kPa
+~ The left mercury level is 5 cm below the pipe centre, so p + 0.9 × 9810 × 0.05 = 13.6 × 9810 × 0.15, giving p = 9810 × (2.04 − 0.045) ≈ 19.57 kPa (gauge).
+
+Q 82 | flm | Fluid Properties & Statics
+What will be the internal pressure in the soap bubble of 2 cm diameter? [σ = 0.08 N/m]
+= 32 N/m² above atmospheric pressure
+~ A soap bubble has two surfaces, so the excess pressure is Δp = 8σ/d = 8 × 0.08/0.02 = 32 N/m² above atmospheric.
+
+Q 83 | flm | Fluid Properties & Statics
+A circular disc of diameter D is immersed vertically in a liquid of density ρ. The topmost point of the disc just touches the free liquid surface. The depth of center of pressure from free surface will be
+= 5D/8
+~ h_cp = h̄ + I_G/(A h̄) with h̄ = D/2 and I_G/A = D²/16, so h_cp = D/2 + D/8 = 5D/8.
+
+Q 84 | flm | Fluid Properties & Statics
+A stone weighs 500 N in air and 200 N in water. The specific gravity of stone will be
+= 1.67
+~ The loss of weight (buoyancy) is 300 N, which equals the weight of an equal volume of water, so specific gravity = 500/300 = 1.67.
+
+Q 85 | flm | Fluid Properties & Statics
+An open tank of base 2 m x 2 m contains water upto a height of 2.5 m. The tank is put in an elevator which is moving upwards at an acceleration of 2 m/s². What will be the force on the bottom of the tank?
+= 118.1 kN
+~ For upward acceleration, p = ρh(g + a) = 1000 × 2.5 × 11.81 = 29.525 kPa at the bottom, and force = 29.525 × 4 = 118.1 kN.
+
+Q 86 | flm | Fluid Properties & Statics
+An open cylindrical tank of 1m diameter and 2m high contains water upto 1.5 m depth. What will be the maximum angular velocity that can be attained without spilling the water, if cylinder rotates about its vertical axis?
+= 8.858 rad/s
+~ The free surface rises 0.5 m at the wall and falls 0.5 m at the centre, so the paraboloid height is 1 m = ω²R²/(2g); ω = √(2 × 9.81 × 1/0.5²) = 8.858 rad/s.
+
+Q 87 | flm | Fluid Properties & Statics
+The least radius of gyration of a ship is 8 m and metacentric height 75 cm. The time period of oscillation of the ship will be
+= 18.53 sec
+~ T = 2π√(k²/(g·GM)) = 2π × 8/√(9.81 × 0.75) = 18.53 s.
+
+Q 88 | flm | Kinematics & Dynamics
+Lagrangian method in fluid motion is
+= To identify a fluid particle and its motion is described for entire duration of study
+~ In the Lagrangian description an individual fluid particle is followed and its position, velocity etc. are described with time; the Eulerian method instead observes flow properties at fixed points in space.
+
+Q 90 | flm | Kinematics & Dynamics
+The stream function in a flow field is given by ψ = 2xy. The resultant velocity at (2,3) will be
+= √52 m/s
+~ u = ∂ψ/∂y = 2x = 4 and v = −∂ψ/∂x = −2y = −6 at (2,3), so V = √(4² + 6²) = √52 ≈ 7.21 m/s.
+
+Q 91 | flm | Kinematics & Dynamics
+Angular velocity in two-dimensional (x, y) flow field is given by
+= (1/2)(∂v/∂x − ∂u/∂y)
+~ The rotation (angular velocity) about the z-axis is ωz = ½(∂v/∂x − ∂u/∂y), i.e. half the vorticity.
+
+Q 92 | flm | Kinematics & Dynamics
+Continuity equation in polar coordinates for 2D, steady, incompressible flow will be
+= ∂(rVr)/∂r + ∂(Vθ)/∂θ = 0
+~ For incompressible 2D flow in polar coordinates (1/r)∂(rVr)/∂r + (1/r)∂Vθ/∂θ = 0; multiplying by r gives ∂(rVr)/∂r + ∂Vθ/∂θ = 0.
+
+Q 93 | flm | Kinematics & Dynamics
+Continuity equation in Cartesian coordinate for incompressible flow is given as
+= ∇·V = 0
+~ For incompressible flow (ρ constant) the continuity equation reduces to zero divergence of velocity: ∂u/∂x + ∂v/∂y + ∂w/∂z = 0.
+
+Q 94 | flm | Kinematics & Dynamics
+Free vortex flows are characterized by [vr = Radial velocity, vθ = Tangential velocity, c = Constant, ω = Angular velocity]
+= vr = 0, vθ = c/r
+~ In a free vortex the fluid moves in circles (no radial velocity) with no external torque, so angular momentum is constant: vθ·r = c, i.e. vθ = c/r. (A forced vortex has vθ = ωr.)
+
+Q 95 | flm | Pipe Flow & Boundary Layer
+Hydraulic gradient line represents the variation of
+= Piezometric head in the flow
+~ The HGL joins the piezometric heads (p/ρg + z) along the flow; the total energy line lies above it by the velocity head V²/2g.
+
+Q 96 | flm | Kinematics & Dynamics
+At the section1 of a smoothpipe of uniform diameter 25 cm, the pressure and elevation are 50 kPa and 10 m. At the section 2, the pressure and elevation are 20 kPa and 12 m. The velocity in the pipe is 1.25 m/s. The head loss and direction of flow will be
+= 1.057 m; from section 1 to 2
+~ With equal velocity heads, piezometric head at 1 = 50/9.81 + 10 = 15.097 m and at 2 = 20/9.81 + 12 = 14.039 m; flow goes from higher to lower energy, i.e. 1 to 2, with head loss ≈ 1.057 m.
+
+Q 97 | flm | Kinematics & Dynamics
+A 300 mm x 150 mm venturimeter is inserted in a vertical pipe carrying water, flowing in upward direction. A differential mercury manometer connected to the inlet and throat gives the reading of 20 cm. What will be the theoretical discharge? (SGHg = 13.6)
+= 128.3 liter/s
+~ h = 0.2(13.6 − 1) = 2.52 m of water (independent of pipe inclination); Q = A₁A₂√(2gh)/√(A₁² − A₂²) with A₁ = 0.07069 m², A₂ = 0.01767 m² gives 0.1283 m³/s = 128.3 L/s.
+
+Q 98 | flm | Kinematics & Dynamics
+A pitot static tube measures the stagnation pressure head as 8 m and static pressure head as 6 m. The velocity of the flow will be (Cv = 0.97)
+= 6.07 m/s
+~ V = Cv√(2g(h_stag − h_static)) = 0.97√(2 × 9.81 × 2) = 6.07 m/s.
+
+Q 99 | flm | Kinematics & Dynamics
+A submarine is cruising at a depth of 15m below the sea surface. If the forward speed of submarine is 20 km/hr, what will be pressure at the front stagnation point? [ρseawater = 1030 kg/m³]
+= 167.46 kPa(gauge)
+~ Stagnation pressure = ρgh + ½ρV² with V = 5.556 m/s: 1030 × 9.81 × 15 + 0.5 × 1030 × 5.556² = 151.56 + 15.90 = 167.46 kPa (gauge).
+
+Q 100 | flm | Kinematics & Dynamics
+Vena contracta is
+= Point at which the jet of fluid has minimum cross-sectional area after coming out of opening
+~ Because streamlines converge as they leave an orifice, the jet keeps contracting for a short distance; the section of minimum area (where streamlines become parallel) is the vena contracta.
+
+Q 101 | flm | Dimensional Analysis & Models
+Dimension of "energy" is
+= ML²T⁻²
+~ Energy = work = force × distance = (MLT⁻²)(L) = ML²T⁻².
+
+Q 102 | flm | Dimensional Analysis & Models
+Dimension of kinematic viscosity is
+= L²T⁻¹
+~ Kinematic viscosity ν = μ/ρ = (ML⁻¹T⁻¹)/(ML⁻³) = L²T⁻¹ (SI unit m²/s; 1 stoke = 10⁻⁴ m²/s).
+
+Q 103 | flm | Pipe Flow & Boundary Layer
+Pressure drop in a pipe flow is [V = Average velocity, L = Length of pipe, D = Diameter of pipe, μ = dynamic viscosity]
+= 32μVL/D²
+~ This is the Hagen–Poiseuille equation for steady laminar flow in a circular pipe: Δp = 32μVL/D².
+
+Q 104 | flm | Pipe Flow & Boundary Layer
+A laminar flow taking place in a pipe of diameter 200 mm. The maximum velocity is 1.5 m/s. What will be velocity at 40 mm from the wall of the pipe?
+= 0.96 m/s
+~ In laminar pipe flow u = u_max(1 − r²/R²). At 40 mm from the wall r = 100 − 40 = 60 mm, so u = 1.5(1 − 0.6²) = 1.5 × 0.64 = 0.96 m/s.
+
+Q 105 | flm | Pipe Flow & Boundary Layer
+A fluid is flowing through a circular pipe of diameter 100 mm. The maximum shear stress at the pipe wall is 196.2 N/m². What will be the pressure gradient?
+= -7848 Pa/m
+~ For pipe flow the wall shear stress is τ₀ = (−dp/dx)R/2, so dp/dx = −2τ₀/R = −2 × 196.2/0.05 = −7848 Pa/m (the negative sign shows pressure falls in the flow direction).
+
+Q 106 | flm | Pipe Flow & Boundary Layer
+Friction factor (f) for laminar flow in circular pipe is
+= 64/Re
+~ Comparing Hagen–Poiseuille with the Darcy–Weisbach equation hf = fLV²/(2gD) gives the Darcy friction factor f = 64/Re for laminar flow.
+
+Q 107 | flm | Pipe Flow & Boundary Layer
+Volume flow rate (Q) of laminar flow through a horizontal pipe of diameter (D), length (L) is [μ = Viscosity, ΔP = Pressure drop in length L]
+= Q = πD⁴ΔP/(128μL)
+~ From Δp = 32μVL/D² and Q = (πD²/4)V, we get Q = πD⁴Δp/(128μL), the Hagen–Poiseuille discharge formula.
+
+Q 108 | flm | Fluid Properties & Statics
+A sphere of diameter 2 mm falls 150 mm in 20 seconds in a viscous liquid. The density of sphere is 8000 kg/m³ and of liquid 950 kg/m³. The dynamic viscosity of liquid will be [Consider constant velocity of sphere]
+= 20.5 poise
+~ At terminal velocity (Stokes' law) μ = d²(ρs − ρl)g/(18V). With V = 0.15/20 = 0.0075 m/s: μ = (0.002)² × 7050 × 9.81/(18 × 0.0075) = 2.05 N·s/m² = 20.5 poise.
+
+Q 109 | flm | Kinematics & Dynamics
+Momentum correction factor is defined as [V = Velocity at any point in flow, Vav = Average velocity of the flow, Vmax = Maximum velocity of the flow, A = Cross-section area of flow]
+= (1/A) ∫ (V/Vav)² dA
+~ The momentum correction factor β is the ratio of the actual momentum flux to the momentum flux computed with the average velocity, β = (1/A)∫(V/Vav)² dA. Do not confuse it with the kinetic energy correction factor α, which uses the cube.
+
+Q 110 | flm | Kinematics & Dynamics
+The momentum correction factor for fully developed turbulent flow through pipe is approximately given by
+= 1.01-1.04
+~ The turbulent velocity profile is fairly flat, so β is only slightly above 1 (about 1.01–1.04). For laminar pipe flow β = 4/3.
+
+Q 111 | flm | Kinematics & Dynamics
+Linear momentum equation for steady flow is [α = Kinetic energy correction factor, β = momentum correction factor, F = net force acting on control volume, V = velocity of flow, ṁ = mass flow rate]
+= ΣF = Σ_out βṁV − Σ_in βṁV
+~ For a steady control volume, the net force equals the momentum flux leaving minus the momentum flux entering. The momentum correction factor β (not α) is used to allow for the non-uniform velocity.
+
+Q 112 | flm | Pipe Flow & Boundary Layer
+Oil of kinematic viscosity 0.4 stokes is flowing through a pipe of diameter 300 mm at the rate of 0.3 m³/s. What will be head loss due to friction for a 50 m length of the pipe [Friction factor for turbulent flow = 0.316/(Re)^(1/4), for 10⁴ < Re < 10⁵]
+= 3.62 m
+~ V = 0.3/(π × 0.3²/4) = 4.244 m/s, Re = VD/ν = 4.244 × 0.3/(0.4 × 10⁻⁴) = 31831, so f = 0.316/31831^0.25 = 0.02366. Then hf = fLV²/(2gD) = 0.02366 × 50 × 4.244²/(2 × 9.81 × 0.3) = 3.62 m.
+
+Q 113 | flm | Pipe Flow & Boundary Layer
+A pipe of diameter 0.2 m is suddenly enlarged to a diameter 0.4 m. If flow rate is 250 liter/s, what will be the head loss due to this enlargement?
+= 1.815 m
+~ V1 = 0.25/(π × 0.2²/4) = 7.958 m/s and V2 = 1.989 m/s. The loss for a sudden enlargement is (V1 − V2)²/(2g) = 5.968²/19.62 = 1.815 m.
+
+Q 114 | flm | Pipe Flow & Boundary Layer
+Three pipes of length L1, L2 and L3 of diameter d1, d2 and d3 respectively are connected in series. If these pipes are replaced by a single pipe of length (Le = L1 + L2 + L3), then diameter of equivalent pipe (de) is given by relation of [Assuming friction factor to be same for all the pipes]
+= Le/de⁵ = Σ (i = 1 to 3) Li/di⁵
+~ In series, the discharge is the same and the head losses add. Since hf = 8fLQ²/(π²gd⁵), equating the total loss to the loss in the equivalent pipe gives Dupuit's equation, Le/de⁵ = ΣLi/di⁵.
+
+Q 115 | flm | Open Channel Flow
+Hydraulic radius is given as [A = Cross-sectional area of flow, P = Wetted perimeter]
+= A/P
+~ The hydraulic radius (hydraulic mean depth) R = A/P. For a pipe flowing full it equals D/4.
+
+Q 116 | flm | Pipe Flow & Boundary Layer
+In a hydroelectric plant, the head available is 450 m of water and is connected with a penstock pipe of 25 cm diameter and length 3.6 km (Friction factor = 0.014). What will be maximum power available at pipe outlet?
+= 0.551 MW
+~ Power transmitted is maximum when hf = H/3 = 150 m. Then 150 = fLV²/(2gD) = 0.014 × 3600 × V²/(2 × 9.81 × 0.25), so V = 3.82 m/s and Q = 0.1876 m³/s. P = ρgQ(H − hf) = 9810 × 0.1876 × 300 ≈ 0.55 MW.
+
+Q 117 | flm | Pipe Flow & Boundary Layer
+A main pipe is branched into two parallel pipes (1 & 2), which again forms one pipe. The length and diameter of pipe1 are 2000 m and 1.0 m respectively, while the length and diameter of pipe2 are 2000 m and 0.8 m. If total flow rate is 3 m³/s, what will be the flow rate in pipe 1? [Friction factor for each pipe is 0.005]
+= 1.907 m³/s
+~ In parallel pipes the head loss is the same, and hf ∝ fLQ²/d⁵. With equal f and L, Q ∝ d^2.5, so Q1/Q2 = (1/0.8)^2.5 = 1.747. Then Q1 = 3 × 1.747/2.747 ≈ 1.907 m³/s.
+
+Q 118 | flm | Pipe Flow & Boundary Layer
+The water is flowing through a pipe of 2 km long at a velocity of 2 m/s. The pipe is provided with a valve at the end. If valve is closed in 20 seconds, what will be pressure developed? [Velocity of sound = 1460 m/s]
+= 0.2 MPa
+~ The critical time is 2L/C = 4000/1460 = 2.74 s, which is less than 20 s, so this is gradual closure. The pressure rise is p = ρLV/t = 1000 × 2000 × 2/20 = 2 × 10⁵ Pa = 0.2 MPa.
+
+Q 119 | flm | Pipe Flow & Boundary Layer
+Displacement thickness (δ*) is expressed as
+= δ* = ∫₀^δ (1 − u/U) dy
+~ Displacement thickness is the distance by which the wall would have to be shifted outward to make up for the loss of mass flux caused by the boundary layer: δ* = ∫(1 − u/U)dy.
+
+Q 120 | flm | Pipe Flow & Boundary Layer
+Momentum thickness (θ) is expressed as
+= θ = ∫₀^δ (u/U)(1 − u/U) dy
+~ Momentum thickness measures the loss of momentum flux caused by the boundary layer: θ = ∫(u/U)(1 − u/U)dy. Energy thickness uses (u/U)(1 − u²/U²).
+
+Q 121 | flm | Pipe Flow & Boundary Layer
+A flat plate 1.5 m x 1.5 m moves at 50 km/hr in stationary air of density 1.15 kg/m³. Lift force will be [CL = 0.75]
+= 187.1 N
+~ V = 50/3.6 = 13.89 m/s. The lift is FL = CL × ½ρAV² = 0.75 × 0.5 × 1.15 × 2.25 × 13.89² ≈ 187.1 N.
+
+Q 122 | flm | Pipe Flow & Boundary Layer
+The drag coefficient for sphere with creeping flow is given as
+= 24/Re
+~ For creeping flow (Re < 1), Stokes' law gives the drag FD = 3πμVd, so CD = FD/(½ρV² × πd²/4) = 24/Re.
+
+Q 123 | flm | Pipe Flow & Boundary Layer
+If the power to overcome aerodynamics drag of an aircraft remains the same, what will be the percentage increase in velocity, if there is a reduction of 15% in drag coefficient?
+= 5.56 %
+~ The drag power is P = FD × V = CD × ½ρAV³. At constant power, V ∝ CD^(−1/3), so V2/V1 = (1/0.85)^(1/3) = 1.0557. That is about a 5.56% increase.
+
+Q 124 | flm | Turbines & Pumps
+What will be the force exerted by a jet of water of diameter 80 mm on a stationary flat plate, when the jet strikes the plate normally with the velocity of 25 m/s?
+= 3.14 kN
+~ F = ρaV² = 1000 × (π × 0.08²/4) × 25² = 1000 × 0.005027 × 625 ≈ 3142 N ≈ 3.14 kN.
+
+Q 125 | flm | Turbines & Pumps
+A jet of water of 30 mm diameter strikes a vertical hinged (from top) square plate (weight = 1 kN) at its center with a velocity of 25 m/s. What will be the deflection of plate with vertical?
+= 26.2º
+~ For a plate hinged at the top and struck at its centre by a horizontal jet, moments about the hinge give sin θ = ρaV²/W. Here ρaV² = 1000 × (π × 0.03²/4) × 25² = 441.8 N, so sin θ = 441.8/1000 = 0.442 and θ ≈ 26.2°.
+
+Q 126 | flm | Turbines & Pumps
+Maximum efficiency of pelton turbine is [k = Blade velocity coefficient, β = Outlet angle of bucket]
+= (1 + k cos β)/2
+~ Maximum efficiency occurs when the bucket speed is half the jet speed (u = V/2), giving η_max = (1 + k cos β)/2. With k = 1 and β → 0 this tends to 100%.
+
+Q 127 | flm | Turbines & Pumps
+Mechanical efficiency (ηm) of runner of turbine is
+= ηm = Power available at the shaft of the turbine / Power delivered by water to the runner
+~ Mechanical efficiency accounts for the mechanical losses (bearing friction and so on) between the runner and the shaft. Hydraulic efficiency is runner power divided by water power, and overall efficiency = ηh × ηm.
+
+Q 128 | flm | Turbines & Pumps
+Shaft power for hydraulic turbine is given by [P = Power, ρ = Density of fluid, Q = Volume flow rate of fluid, H = Head of fluid]
+= P = ρQgH
+~ The power of the water supplied to a turbine is the weight flow rate times the head, P = ρgQH (watts in SI). APPSC prints this as the answer for "shaft power"; strictly, shaft power = η₀ρgQH.
+
+Q 129 | flm | Turbines & Pumps
+Specific speed of turbine is expressed as [N = Speed, P = Power, H = Head]
+= NP^(1/2)/H^(5/4)
+~ The specific speed of a turbine is Ns = N√P/H^(5/4). For a pump it is Ns = N√Q/H^(3/4).
+
+Q 130 | flm | Turbines & Pumps
+A turbine develops 9MW while running at 100rpm under head of 30m. If the head on the turbine reduces to 20m, what will be the speed (rpm) and power developed (MW) respectively by the turbine?
+= 81.65 rpm, 4.89 MW
+~ Using unit quantities, N ∝ √H and P ∝ H^(3/2). So N = 100√(20/30) = 81.65 rpm and P = 9 × (20/30)^1.5 = 4.90 MW.
+
+Q 131 | flm | Turbines & Pumps
+NPSH is related to
+= Pumps
+~ Net positive suction head is the pressure head at the pump inlet above the vapour pressure head. Keeping the available NPSH above the required NPSH prevents cavitation in pumps.
+
+Q 132 | flm | Turbines & Pumps
+Head coefficient (CH), which is a dimensionless pump parameter, may be given as
+= gH/(N²D²)
+~ The dimensionless pump groups are the flow coefficient Q/(ND³), the head coefficient gH/(N²D²) and the power coefficient P/(ρN³D⁵).
+
+Q 133 | wre | Hydrology
+'Hydrograph' depicts the variation in
+= Discharge with time
+~ A hydrograph plots the discharge (runoff) of a stream at a section against time.
+
+Q 134 | thm | Power Plants & Steam
+Which of the following is not the element of hydroelectric power plant?
+= Condenser
+~ A condenser belongs to a steam (thermal) power plant. A hydro plant has a reservoir, dam, penstock, surge tank, turbine, draft tube and tailrace.
+
+Q 135 | thm | Power Plants & Steam
+A small reservoir in which the water level rises or falls to reduce the pressure swings so that fluctuations are not transmitted to the closed conduits is known as
+= Surge tank
+~ A surge tank is placed between the head race and the penstock. It absorbs water-hammer pressure rises and supplies water when the load increases.
+
+Q 136 | wre | Hydraulic Structures & Dams
+Which of the following is not the type of "spillways"?
+= Energy spillway
+~ The common types of spillway are free overfall, ogee (overflow), chute (trough), side channel, shaft (morning glory), siphon and conduit (tunnel). There is no spillway type called an "energy spillway".
+
+Q 137 | thm | Power Plants & Steam
+Data of hydroelectric power plant are:
+Available head = 27 m
+Catchment area = 430 km²
+Rainfall = 150 cm/year
+Percentage of total rainfall utilized = 65%
+Penstock efficiency = 95%
+Turbine efficiency = 80%
+Generator efficiency = 86%
+What will be power developed?
+= 2.3 MW
+~ Q = 430 × 10⁶ × 1.5 × 0.65/(365 × 24 × 3600) = 13.29 m³/s. P = ρgQH × ηp × ηt × ηg = 9810 × 13.29 × 27 × 0.95 × 0.80 × 0.86 ≈ 2.30 MW.
+
+Q 138 | flm | Turbines & Pumps
+Check valves are used to
+= Allow the flow in one direction only and blocks the flow in the opposite direction
+~ A check (non-return) valve lets fluid flow freely in one direction and seats to block reverse flow.
+
+Q 139 | flm | Turbines & Pumps
+4/2 way directional control valve signifies
+= 2 position, 4 port
+~ In the "ports/positions" notation, the first number is the number of ports (ways) and the second is the number of switching positions. So 4/2 means 4 ports and 2 positions.
+
+Q 140 | flm | Turbines & Pumps
+Which of the following is not the pressure control valve?
+= Shuttle valve
+~ A shuttle valve is a directional (logic "OR") valve that passes flow from whichever of two inlets is pressurised. Relief, reducing, sequence, unloading and counterbalance valves are pressure control valves.
+
+Q 141 | flm | Turbines & Pumps
+Which of the following is not the direction control valve?
+= Counterbalance valve
+~ A counterbalance valve is a pressure control valve: it keeps a back-pressure to stop a vertical load from falling freely. Check, shuttle and spool valves are directional control valves.
+
+Q 142 | flm | Turbines & Pumps
+A pressure relief valve has a pressure setting of 150 bar. What will be the power loss across the valve, if all the flow returns back to the tank at a rate of 1.6 liter/sec from the pump?
+= 24 kW
+~ Power loss = Δp × Q = 150 × 10⁵ Pa × 1.6 × 10⁻³ m³/s = 24,000 W = 24 kW. This power is turned into heat.
+
+Q 143 | flm | Turbines & Pumps
+The primary part of a circuit is operating at 190 bar. A secondary circuit supplied from the primary circuit via a pressure-reducing valve require a constant flow of 1.0 liter/sec at 110 bar. What will be the power loss over pressure reducing valve?
+= 8 kW
+~ Power loss = Δp × Q = (190 − 110) × 10⁵ Pa × 1.0 × 10⁻³ m³/s = 8000 W = 8 kW.
+
+Q 144 | flm | Turbines & Pumps
+Thoma's cavitation parameter is defined as [H = Head developed by pump, NPSH = Net positive suction head]
+= NPSH/H
+~ Thoma's cavitation factor is σ = NPSH/H. Cavitation is avoided when σ is greater than the critical value σc.
+
+Q 145 | flm | Turbines & Pumps
+Euler equation of turbomachine is based on
+= Angular momentum principle
+~ Euler's turbomachine equation, T = ṁ(r₂Vw₂ − r₁Vw₁), comes from the moment-of-momentum (angular momentum) principle applied to the rotor.
+
+Q 146 | flm | Kinematics & Dynamics
+Velocity of sound may be expressed as [P = pressure, ρ = density, s = entropy]
+= √((∂P/∂ρ)_s)
+~ Sound waves are weak, isentropic pressure disturbances, so c = √(∂P/∂ρ)ₛ. For an ideal gas this equals √(γRT).
+
+Q 147 | flm | Fluid Properties & Statics
+A circular plate of diameter 0.75 m is immersed in a liquid of specific gravity 0.8, with its plane making an angle of 30º with horizontal. The center of the plate is at a depth of 1.5 m below the free surface. What will be the depth of center of pressure?
+= 1.5058 m
+~ h* = h̄ + I_G sin²θ/(A h̄). For a circle I_G/A = d²/16 = 0.03516 m², so h* = 1.5 + 0.03516 × 0.25/1.5 = 1.5059 m. The specific gravity does not affect the result.
+
+Q 148 | flm | Kinematics & Dynamics
+A 25 cm diameter pipe carries oil of specific gravity 0.9 at a velocity of 3 m/s. This pipe diameter reduces to 20 cm at another section. What will be the velocity at that section? (neglecting all the losses)
+= 4.68 m/s
+~ By continuity, A1V1 = A2V2, so V2 = 3 × (25/20)² = 4.6875 m/s (≈ 4.68 m/s as keyed). The specific gravity is not needed.
+
+Q 149 | emc | Statics & Friction
+A small block of weight 200 N is placed on an inclined plane which makes an angle θ = 30° with the horizontal. What is the component of this weight, parallel to the inclined plane.
+= 100 N
+~ The component of the weight along the incline is W sin θ = 200 × sin 30° = 100 N. The normal component is W cos θ = 173.2 N.
+
+Q 150 | emc | Statics & Friction
+Three like parallel forces 400N, 200N and 300N are acting at points A, B, C respectively on a straight line ABC. The distances are AB=30cm, BC=40cm and AC=70cm. Find the resultant and also the distance of the resultant from point A on line ABC.
+= 30 cm
+~ The resultant of like parallel forces is R = 400 + 200 + 300 = 900 N. Taking moments about A: x = (200 × 30 + 300 × 70)/900 = 27000/900 = 30 cm from A (APPSC prints only the distance).

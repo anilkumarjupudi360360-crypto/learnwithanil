@@ -1,0 +1,1332 @@
+# APPSC Assistant Executive Engineer (Civil) in Rural Water Supply & Sanitation Engineering Service (Notification 17/2025), Paper III: Civil Engineering, booklet C/EEA/606 Series A, held 29 January 2026.
+# Answers: APPSC final key of 23 April 2026 (the boxed answers in the final-key booklet, Series A). Explanations by Learn with Anil.
+# Deleted by APPSC: 98, 125, 143.
+
+Q 1 | bmc | Building Materials
+Hollow bricks are used for
+(1) Ornamental designs
+(2) Increasing bearing area
+(3) Resisting heat transmission
+(4) Earthquake resistance
+= 3
+~ The cavities in hollow (cellular) bricks trap air, which is a poor conductor, so walls made of them resist heat and sound transmission; they are also lighter, but they do not increase bearing area.
+
+Q 2 | bmc | Building Materials
+Which of the following is the not harmful constituent of brick clay ?
+(1) Excess lime
+(2) Iron pyrites
+(3) Vegetation and organic matter
+(4) Clay
+= 4
+~ Excess lime (melting and later slaking), iron pyrites (crystallisation and discolouration) and organic matter (porous, spongy bricks) are harmful ingredients; clay (alumina) itself is the essential plastic constituent of brick earth.
+
+Q 3 | bmc | Building Construction
+What is the minimum area requirement for a water-closet ?
+(1) 1.1 sq.m.
+(2) 2.1 sq.m.
+(3) 1.0 sq.m.
+(4) 2.0 sq.m.
+= 1
+~ As per the National Building Code (Part 3), a water-closet should have a minimum floor area of 1.1 m² with a minimum width of 0.9 m.
+
+Q 4 | bmc | Building Construction
+For public buildings, maximum riser is
+(1) 185 mm
+(2) 150 mm
+(3) 200 mm
+(4) 50 mm
+= 2
+~ The NBC limits the riser of stairs in public buildings to 150 mm (residential buildings may have up to about 190 mm), for comfortable and safe use by large numbers of people.
+
+Q 5 | bmc | Building Construction
+For residential building, minimum tread width is
+(1) 250 mm
+(2) 400 mm
+(3) 150 mm
+(4) 100 mm
+= 1
+~ The NBC specifies a minimum tread (going) of 250 mm for stairs in residential buildings (300 mm for other buildings).
+
+Q 6 | bmc | Building Construction
+The construction of a temporary structure required to support an unsafe structure is
+(1) Underpinning
+(2) Scaffolding
+(3) Shoring
+(4) Jacking
+= 3
+~ Shoring is temporary support (raking, flying or dead shores) given to an unsafe or damaged structure. Underpinning strengthens or deepens an existing foundation, and scaffolding is a working platform.
+
+Q 7 | bmc | Building Construction
+The brick laid with its length perpendicular to the face of wall is called
+(1) Course
+(2) Stretcher
+(3) Header
+(4) Closer
+= 3
+~ A header is a brick laid with its length across the wall, so only its end shows on the face. A stretcher is laid with its length parallel to the face.
+
+Q 8 | som | Principal Stresses & Strain Energy
+For a prismatic bar under uni-axial tension, the aspect angle defining the oblique section on which the normal and shear stresses are equal, is
+(1) 90°
+(2) 45°
+(3) 60°
+(4) 120°
+= 2
+~ On a plane at θ, σn = σcos²θ and τ = (σ/2)sin2θ = σ sinθ cosθ. These are equal when cosθ = sinθ, i.e. θ = 45° (where σn = τ = σ/2).
+
+Q 9 | som | Principal Stresses & Strain Energy
+If the normal stress on the c/s of a member is p, the shear stress on a plane inclined at α to the direction of stress is equal to
+(1) p cos²α
+(2) p sin²α
+(3) (p cos2α)/2
+(4) (p sin2α)/2
+= 4
+~ For uniaxial stress p, the shear stress on an oblique plane is τ = p sinα cosα = (p/2) sin2α. Its maximum value is p/2, at 45°.
+
+Q 10 | som | Stress, Strain & Elastic Constants
+A steel bar is rigidly held between two ends. If the temperature of the bar is raised by 80°C, the nature of stress produced in the bar will be
+(1) Compressive
+(2) Tensile
+(3) Torsional
+(4) Thermal
+= 1
+~ The bar tries to expand but the rigid supports prevent it, so they push back and induce a compressive stress σ = EαΔT. A fall in temperature would give tension.
+
+Q 11 | som | Shear Force & Bending Moment
+The point in a beam where the shear force changes its sign is called the point of
+(1) Maximum bending moment
+(2) Zero shear force
+(3) Zero curvature
+(4) Maximum curvature
+= 1
+~ Since dM/dx = V, the bending moment has a maximum (or minimum) where the shear force passes through zero and changes sign. The point where the bending moment changes sign is the point of contraflexure.
+
+Q 12 | som | Bending & Shear Stresses
+A member of length l and self-weight w per unit length is being lifted with an acceleration 'a' by two strings attached at its both ends. If the section modulus for member is Z, the maximum bending stress in the c/s of the member is
+(1) {wl²(1 + a/g)}/8Z
+(2) {wl²(1 − a/g)}/8Z
+(3) {wl²(1 + a/g)}/4Z
+(4) {wl²(1 + a/g)}/8
+= 1
+~ Upward acceleration raises the effective load to w(1 + a/g) per unit length on a beam simply supported by the two strings. So Mmax = w(1 + a/g)l²/8 and σ = M/Z = wl²(1 + a/g)/(8Z).
+
+Q 13 | emc | Centroid & Moment of Inertia
+The moment of inertia for a square section of side l about one of its diagonal is
+(1) l⁴/12
+(2) l⁴/12√2
+(3) l⁴/6
+(4) l⁴/6√2
+= 1
+~ For a square, the MI is the same about every centroidal axis because Ix = Iy and Ixy = 0. So the MI about a diagonal equals that about a centroidal axis parallel to a side: l⁴/12.
+
+Q 14 | rcc | RCC Design (Limit State & WSM)
+In limit state design of concrete structures, the strain distribution is assumed to be
+(1) Linear
+(2) Non-linear
+(3) Parabolic
+(4) Linear and parabolic
+= 1
+~ IS 456 (Cl. 38.1) assumes that plane sections remain plane, so strain varies linearly with distance from the neutral axis. It is the stress block that is parabolic-rectangular.
+
+Q 15 | som | Principal Stresses & Strain Energy
+The state of pure shear is represented by one of the following Mohr's circles. Identify the correct one.
+(1) Circle lying to the left of the τ-axis, touching it at the origin
+(2) Circle lying to the right of the τ-axis, touching it at the origin
+(3) Circle centred at the origin
+(4) Circle centred on the positive σ-axis, cutting the τ-axis
+= 3
+! img/e26v-q15.png
+~ In pure shear σx = σy = 0, so the centre (σx + σy)/2 is at the origin and the radius equals τ. The principal stresses are +τ and −τ, on planes at 45°.
+
+Q 16 | emc | Dynamics
+The combined motion of rotation and translation can be assumed to be a fixed axis rotation about a centre which goes on changing from time to time. This centre is called as
+(1) Meta-centre
+(2) Shear centre
+(3) Instantaneous centre
+(4) Gravitational centre
+= 3
+~ In general plane motion, the body at any instant can be treated as rotating purely about a point of zero velocity. This point is the instantaneous centre of rotation, and its position changes with time.
+
+Q 17 | som | Principal Stresses & Strain Energy
+U₁ and U₂ are the strain energies stored in a prismatic bar due to axial forces P₁ and P₂ respectively. The strain energy U stored in the same bar due to combined action of P₁ and P₂ will be
+(1) U = U₁ + U₂
+(2) U = U₁U₂
+(3) U < U₁ + U₂
+(4) U > U₁ + U₂
+= 4
+~ Strain energy is quadratic in load: U = (P₁ + P₂)²L/(2AE) = U₁ + U₂ + P₁P₂L/(AE). For forces acting in the same sense, U > U₁ + U₂, so superposition does not apply to strain energy.
+
+Q 18 | rcc | RCC Design (Limit State & WSM)
+The minimum cover in mm to the main reinforcement bars in slab, beam, column and footing respectively are
+(1) 10, 15, 20, 25
+(2) 15, 25, 40, 75
+(3) 20, 25, 30, 40
+(4) 20, 35, 40, 75
+= 2
+~ Traditional IS 456 values for clear cover to main bars are: slabs 15 mm, beams 25 mm, columns 40 mm and footings 50–75 mm (75 mm where concrete is cast against earth).
+
+Q 19 | rcc | Steel Structures
+The slenderness ratio of single angle single riveted strut should be less than
+(1) 180
+(2) 250
+(3) 300
+(4) 350
+= 1
+~ A single-angle discontinuous strut is a compression member carrying dead and imposed loads, so IS 800 limits its slenderness ratio to 180. The value 250 applies to members resisting only wind or earthquake loads.
+
+Q 20 | rcc | Prestressed Concrete
+If a simply supported concrete beam, prestressed with a force of 2500 kN, is designed by load balancing concept for an effective span of 10 m and to carry a total load of 40 kN/m, the central dip of the cable profile should be
+(1) 100 mm
+(2) 200 mm
+(3) 300 mm
+(4) 400 mm
+= 2
+~ For a parabolic cable, the balancing load is w = 8Pe/L². So e = wL²/(8P) = 40 × 10²/(8 × 2500) = 0.2 m = 200 mm.
+
+Q 21 | rcc | Steel Structures
+The angle of dispersion of a concentrated load on the flange to the web plate of a steel beam is
+(1) 70° with horizontal
+(2) 60° with vertical
+(3) 45° with vertical
+(4) 30° with vertical
+= 4
+~ APPSC keys 30° with the vertical for the spread of a concentrated load through the flange into the web, as used in older IS 800 web-crippling checks.
+
+Q 22 | rcc | Steel Structures
+Load on connection is not eccentric for
+(1) Lap joint
+(2) Single cover butt joint
+(3) Double cover butt joint
+(4) All of the above
+= 3
+~ In a double cover butt joint, the two cover plates are placed symmetrically about the main plates, so the load path has no eccentricity and the rivets are in double shear. Lap joints and single cover butt joints have eccentric load paths that cause bending.
+
+Q 23 | sta | Determinacy & Indeterminate Structures
+A uniform beam of span l is rigidly fixed at both supports. It carries a udl w per unit length. The bending moment at mid-span is
+(1) wl²/8
+(2) wl²/12
+(3) wl²/16
+(4) wl²/24
+= 4
+~ The fixed-end moments are wl²/12 (hogging). The mid-span moment is the free moment minus this: wl²/8 − wl²/12 = wl²/24 (sagging).
+
+Q 24 | rcc | RCC Design (Limit State & WSM)
+Lateral ties in RC columns are provided to resist
+(1) Bending moment
+(2) Shear
+(3) Buckling of longitudinal steel bars
+(4) Both bending moment and shear
+= 3
+~ Lateral ties hold the longitudinal bars in position and prevent them from buckling outwards under compression. They also give some confinement to the concrete core.
+
+Q 25 | rcc | Steel Structures
+In a fillet weld, the weakest section is the
+(1) Smaller side of the fillet
+(2) Throat of the fillet
+(3) Side perpendicular to force
+(4) Side parallel to force
+= 2
+~ The throat is the smallest section through the weld (about 0.7 × size for a 90° fillet). So failure is assumed to occur across the throat, and weld strength is computed on the throat area.
+
+Q 26 | sta | Trusses, Arches & Cables
+The horizontal thrust due to rise in temperature in a semi-circular two-hinged arch of radius R is proportional to
+(1) R
+(2) R²
+(3) 1/R
+(4) 1/R²
+= 3
+~ Thermal thrust is H = αTL/∫(y²ds/EI). With L = 2R and ∫y²ds = πR³/2, this gives H = 4EIαT/(πR²).
+  Note: APPSC's key gives (3); by standard textbooks the answer appears to be (4), because H = 4EIαT/(πR²) varies as 1/R².
+
+Q 27 | rcc | Steel Structures
+As per IS-875, where access is not provided except for maintenance, live load on roofs, while designing a truss, in respect of its plan area is adopted as
+(1) 100 N/sq.m.
+(2) 400 N/sq.m.
+(3) 750 N/sq.m.
+(4) 1500 N/sq.m.
+= 3
+~ IS 875 (Part 2) specifies an imposed load of 0.75 kN/m² (750 N/m²) on plan area for flat and sloping roofs (slope up to 10°) where access is provided only for maintenance. The value is reduced for steeper slopes.
+
+Q 28 | sta | Determinacy & Indeterminate Structures
+Clapeyron's theorem is applied to
+(1) Simply supported beam
+(2) Fixed beam
+(3) Propped cantilever beam
+(4) Fixed and continuous beams
+= 4
+~ Clapeyron's theorem of three moments relates the support moments of adjacent spans. It is used to analyse continuous beams, and fixed ends are handled by adding an imaginary zero-length span.
+
+Q 29 | sta | Determinacy & Indeterminate Structures
+Inclined loads generally cause
+(1) Twisting moment in the beams
+(2) Thrust in the beams
+(3) Point of contraflexure
+(4) All of the above
+= 2
+~ An inclined load has a component along the beam axis, which produces axial thrust in addition to bending from its transverse component.
+
+Q 30 | som | Principal Stresses & Strain Energy
+A simply supported beam of span l and flexural rigidity EI is subjected to a unit concentrated load at its mid-span. The strain energy, due to bending, stored in the beam is
+(1) l³/(48EI)
+(2) l³/(192EI)
+(3) l³/(96EI)
+(4) l³/(16EI)
+= 3
+~ M = x/2 on each half, so U = 2∫₀^(l/2) (x/2)² dx/(2EI) = l³/(96EI). Check: U = PΔ/2 = (1/2)(l³/48EI).
+
+Q 31 | emc | Statics & Friction
+If a block weighing 100 N is moved along a horizontal rough plane by a force of 50 N acting at an angle of 30° with horizontal, the coefficient of friction between the block and the horizontal plane is
+(1) √3
+(2) 1/√3
+(3) √3/2
+(4) 1/√2
+= 2
+~ Normal reaction N = 100 − 50 sin30° = 75 N. Friction = 50 cos30° = 43.3 N. So μ = 43.3/75 = 0.577 = 1/√3.
+
+Q 32 | som | Bending & Shear Stresses
+A steel plate is bent into a circular arc of radius 10 m. Modulus of elasticity for steel is 2 × 10⁵ N/mm². If the plate section was 120 × 20 mm. Then the maximum stress induced will be
+(1) 400 N/mm²
+(2) 200 N/mm²
+(3) 100 N/mm²
+(4) 50 N/mm²
+= 2
+~ σ = E·y/R, with y = 20/2 = 10 mm. So σ = 2 × 10⁵ × 10/10000 = 200 N/mm².
+
+Q 33 | som | Columns & Struts
+An electric pole 5 m high is fixed into the foundation. It carries a wire at the top and is free to move sideways. The effective length of the pole is
+(1) 3.25 m
+(2) 4 m
+(3) 5 m
+(4) 10 m
+= 4
+~ The pole is fixed at the base and free at the top, so it acts as a cantilever column with effective length 2L = 2 × 5 = 10 m.
+
+Q 34 | som | Principal Stresses & Strain Energy
+The maximum energy stored at elastic limit of a material is called
+(1) Resilience
+(2) Proof resilience
+(3) Modulus of resilience
+(4) Bulk resilience
+= 2
+~ Proof resilience is the maximum strain energy a body can store up to the elastic limit. Proof resilience per unit volume is called the modulus of resilience.
+
+Q 35 | som | Bending & Shear Stresses
+The shear stress at the neutral axis in a beam of triangular cross-section with a base of 40 mm and an altitude of 20 mm, subjected to a shear force of 3 kN is
+(1) 3 MPa
+(2) 6 MPa
+(3) 10 MPa
+(4) 20 MPa
+= 3
+~ τavg = 3000/(0.5 × 40 × 20) = 7.5 MPa. In a triangular section, τ at the neutral axis = (4/3)τavg = 10 MPa (the maximum, 1.5τavg, occurs at mid-height).
+
+Q 36 | sta | Determinacy & Indeterminate Structures
+The Degrees of Freedom of a propped cantilever beam are
+(1) 1
+(2) 2
+(3) 3
+(4) Zero
+= 1
+~ The fixed end has no freedom. At the prop, vertical displacement is restrained but rotation is free, so the kinematic indeterminacy is 1 (neglecting axial deformation).
+
+Q 37 | sta | Matrix & Plastic Analysis
+The absolute stiffness of a prismatic member with one end hinged is
+(1) 2EI/l
+(2) 4EI/l
+(3) 3EI/l
+(4) EI/l
+= 3
+~ The moment needed to produce a unit rotation at one end is 4EI/l when the far end is fixed and 3EI/l when the far end is hinged.
+
+Q 38 | sta | Trusses, Arches & Cables
+If all the vertical and horizontal members of the truss shown below are of equal length, the force in the middle horizontal member of the truss is
+(1) Zero
+(2) 2P, compression
+(3) P, compression
+(4) P, tension
+= 1
+! img/e26v-q38.png
+~ APPSC keys the middle horizontal member as a zero-force member.
+  Note: APPSC's key gives (1); by joint equilibrium the answer appears to be (4). At the unloaded top-right joint, both members are zero. Equilibrium at the top-left joint makes the upper diagonal carry P√2 in compression. Its horizontal component P at the middle-right joint must then be balanced by a tension P in the middle horizontal member.
+
+Q 39 | rcc | RCC Design (Limit State & WSM)
+In a footing, it is usual to assume that the maximum value of transverse bending will occur at a distance, equal to (measured from the face of the column)
+(1) Half the effective depth
+(2) Effective depth
+(3) Twice the effective depth
+(4) None of these
+= 4
+~ IS 456 (Cl. 34.2.3) takes the critical section for bending moment at the face of the column. Distances of d and d/2 from the face are the critical sections for one-way and two-way (punching) shear.
+
+Q 40 | rcc | RCC Design (Limit State & WSM)
+The minimum and maximum % of reinforcement in RCC short column are
+(1) 0.8 and 6
+(2) 6 and 0.8
+(3) 0.8 and 4
+(4) 4 and 6
+= 1
+~ IS 456 (Cl. 26.5.3.1) requires longitudinal steel of at least 0.8% and at most 6% of the gross area, with 4% recommended as the practical maximum.
+
+Q 41 | rcc | Steel Structures
+For compression member having the same effective length about any cross-sectional axis, the most preferred section from the point of view of strength is
+(1) A box
+(2) An I-section
+(3) A circular tube
+(4) A single angle
+= 3
+~ A circular tube has the same radius of gyration about every axis, and a large r for its area. So with equal effective lengths it gives the smallest slenderness ratio in all directions and the highest buckling strength.
+
+Q 42 | trn | Railways, Airports & Bridges
+As the span of a bridge increases, the impact factor
+(1) Decreases
+(2) Increases
+(3) Remains constant
+(4) Increase upto a critical value of span and then decreases
+= 1
+~ IRC impact formulas, e.g. 4.5/(6 + L) for Class A loading, decrease with span because heavier, longer spans respond less to the dynamic effect of moving loads.
+
+Q 43 | som | Shear Force & Bending Moment
+If the BMD for a simply supported beam is as shown below, the load on the beam will be
+(1) A concentrated load at C
+(2) Equal and opposite couples at the ends A and B
+(3) A uniformly distributed load acting on the entire span
+(4) A concentrated couple at C
+= 4
+! img/e26v-q43.png
+~ The BMD has a sudden jump at C, with straight lines of equal slope (constant shear) on both sides. A sudden change in bending moment is produced only by a concentrated couple applied at that point.
+
+Q 44 | som | Shear Force & Bending Moment
+If the bending moment at the fixed end of a cantilever beam of span l subjected to uniformly distributed load over its entire span is M, the bending moment at a section l/5 from the free end is
+(1) 4% of M
+(2) 5% of M
+(3) 10% of M
+(4) 0.4% of M
+= 1
+~ M = wl²/2 at the fixed end. At x = l/5 from the free end, Mx = w(l/5)²/2 = M/25 = 4% of M.
+
+Q 45 | rcc | Steel Structures
+The maximum slenderness ratio of compression members carrying loads resulting from dead loads and superimposed loads is
+(1) 100
+(2) 180
+(3) 150
+(4) 200
+= 2
+~ IS 800 limits the slenderness ratio of members carrying dead and imposed (superimposed) loads to 180. Higher values (250, 350) apply to members carrying only wind or seismic loads, or to stress reversal.
+
+Q 46 | rcc | Steel Structures
+The minimum thickness of web plate from corrosion point of view should be
+(1) 12 mm
+(2) 6 mm
+(3) 3 mm
+(4) 20 mm
+= 2
+~ IS 800 prescribes a minimum thickness of 6 mm for structural steel exposed to weather, to allow for corrosion. The same 6 mm limit is commonly applied to web plates of plate girders.
+
+Q 47 | sta | Matrix & Plastic Analysis
+For the structure shown, the elements of the flexibility matrix are
+(1) F₁₁ = l/(EI); F₂₁ = l²/(2EI); F₁₂ = l²/(2EI); F₂₂ = l³/(3EI)
+(2) F₁₁ = l³/(3EI); F₂₁ = l²/(2EI); F₁₂ = l²/(2EI); F₂₂ = l/(EI)
+(3) F₁₁ = l/(EI); F₂₁ = l²/(EI); F₁₂ = l²/(EI); F₂₂ = l³/(3EI)
+(4) F₁₁ = l/(EI); F₂₁ = l²/(2EI); F₁₂ = l²/(2EI); F₂₂ = l³/(4EI)
+= 1
+! img/e26v-q47.png
+~ Coordinate 1 is the rotation and coordinate 2 is the deflection at the free end of the cantilever. A unit moment gives rotation l/EI and deflection l²/2EI. A unit load gives rotation l²/2EI and deflection l³/3EI.
+
+Q 48 | emc | Dynamics
+The velocity in m/s of a particle traveling in a linear path is defined by v = t³ − t². Acceleration of the particle after four seconds is
+(1) 4.0 m/s²
+(2) 38 m/s²
+(3) 48 m/s²
+(4) 40 m/s²
+= 4
+~ a = dv/dt = 3t² − 2t. At t = 4 s, a = 48 − 8 = 40 m/s².
+
+Q 49 | flm | Fluid Properties & Statics
+The predominant fluid property when fluid is in the static condition is
+(1) Viscosity
+(2) Compressibility
+(3) Surface tension
+(4) Specific gravity
+= 4
+~ In a static fluid there is no relative motion, so viscosity plays no role. Pressure is then governed by the fluid's weight (p = γh), so specific gravity (specific weight) is the dominant property.
+
+Q 50 | flm | Open Channel Flow
+If the minimum specific energy for a 3 m wide rectangular channel is 6 Nm/N, the critical depth is equal to
+(1) 0.5 m
+(2) 9.0 m
+(3) 2.0 m
+(4) 4.0 m
+= 4
+~ For a rectangular channel, Emin = (3/2)yc. So yc = (2/3) × 6 = 4.0 m. The width does not affect this.
+
+Q 51 | flm | Turbines & Pumps
+If the force exerted by the jet of water on a flat plate is 10 kN, the force exerted by the same jet in the case of the semicircular plate (symmetrical) will be
+(1) 10 kN
+(2) 5 kN
+(3) 20 kN
+(4) Zero
+= 3
+~ On a fixed flat plate normal to the jet F = ρaV². A symmetrical semicircular plate turns the jet back through 180°, so F = ρaV(1 + cos 0°) = 2ρaV². That is 2 × 10 = 20 kN.
+
+Q 52 | flm | Kinematics & Dynamics
+If ϕ is the velocity potential which satisfies the Laplace equation for
+(1) Rotational flow
+(2) Irrotational flow
+(3) Uniform flow
+(4) Steady flow
+= 2
+~ A velocity potential exists only when the flow is irrotational. For incompressible flow, continuity then gives ∂²ϕ/∂x² + ∂²ϕ/∂y² = 0, which is the Laplace equation.
+
+Q 53 | wre | Hydrology
+For a 3-hour rainfall of 8.1 cm, the surface runoff is 3.6 cm. If φ-index is 1.6 cm, the W-index is equal to
+(1) 2.0 cm
+(2) 1.5 cm
+(3) 6.5 cm
+(4) 0.5 cm
+= 2
+~ W-index = (P − R)/t = (8.1 − 3.6)/3 = 1.5 cm/h. It is slightly less than the φ-index (1.6) because the W-index leaves out initial losses.
+
+Q 54 | wre | Irrigation Engineering
+The field capacity of a soil is 25%, its permanent wilting point is 15% and specific dry unit weight is 1.5, if the depth of root zone of a crop is 80 cm, the storage capacity of the soil is
+(1) 8 cm
+(2) 10 cm
+(3) 12 cm
+(4) 14 cm
+= 3
+~ Available moisture depth = (γd/γw) × d × (FC − PWP) = 1.5 × 80 × (0.25 − 0.15) = 12 cm.
+
+Q 55 | wre | Hydrology
+A process determining outflow pattern from reservoirs for any given pattern of inflow, storage and tail-water condition is known as
+(1) Hydrograph
+(2) Flood discharge estimate
+(3) Runoff estimate
+(4) Flood routing
+= 4
+~ Flood (reservoir) routing uses the storage (continuity) equation, I − O = dS/dt, to work out the outflow hydrograph from a given inflow hydrograph and the storage characteristics.
+
+Q 56 | wre | Hydrology
+The rain gauge station density as per BIS recommendation for plains is approximately equal to one station per ______ sq. km.
+(1) 130
+(2) 260
+(3) 390
+(4) 520
+= 4
+~ IS 4987 recommends 1 station per 520 km² in plains, 1 per 260–390 km² in areas of average elevation 1000 m, and 1 per 130 km² in predominantly hilly areas with heavy rainfall.
+
+Q 57 | wre | Irrigation Engineering
+If L is the total length of a canal in kilometers, P is total perimeter of its lining in meters and C is the cost of lining per square meter, the additional expenditure involved on lining, is
+(1) 100 PLC
+(2) (PLC)/1000
+(3) (PL)/(1000C)
+(4) (PC)/(100L)
+= 1
+~ Lined area = (1000 L m) × P m, so the cost of lining = 1000 PLC. Of the options, only (1) has the form k·PLC with a multiplier. Note: APPSC's key gives (1) 100 PLC; by the units the expenditure works out to 1000 PLC, so the printed coefficient looks wrong, but (1) is still the closest option.
+
+Q 58 | env | Water Supply & Treatment
+The principal coagulation mechanism generally occurring in low turbidity-high alkalinity water in water treatment process is
+(1) Interparticle bridging
+(2) Sweep coagulation
+(3) Ionic layer compression
+(4) Adsorption and charge neutralization
+= 2
+~ In low-turbidity water there are too few particles for charge neutralisation to work well. With plenty of alkalinity, a high alum dose forms a large amount of Al(OH)₃ precipitate that enmeshes and sweeps the particles out (sweep floc).
+
+Q 59 | env | Water Supply & Treatment
+In water distribution systems, surge tanks are used
+(1) To storing water line
+(2) To increase the velocity of flow in pipe
+(3) As overflow valves
+(4) To guard against water hammer
+= 4
+~ A surge tank absorbs the pressure rise and fall caused by sudden valve closure or opening. This protects pipelines against water hammer.
+
+Q 60 | env | Wastewater & Sanitation
+The first stage of natural process of sludge digestion is
+(1) Acid fermentation
+(2) Acetogenesis
+(3) Hydrolysis
+(4) Methane formation
+= 3
+~ Anaerobic digestion runs in this order: hydrolysis of complex organics (proteins, fats, carbohydrates) into soluble compounds, then acidogenesis, then acetogenesis, then methanogenesis.
+
+Q 61 | env | Air, Noise & Solid Waste
+The most suitable air pollution control equipment used for the removal of SO2 is
+(1) Wet scrubbers and electrostatic precipitator
+(2) Selective catalytic reduction or non-catalytic reduction system
+(3) Wet absorption system and thermal oxidation system
+(4) Wet FGD and Dry FGD system
+= 4
+~ SO₂ is removed by flue gas desulphurisation (FGD): wet limestone scrubbing or dry/semi-dry sorbent injection. SCR/SNCR is for NOx, and ESPs remove particulates.
+
+Q 62 | env | Air, Noise & Solid Waste
+The sound intensity level (IL) in bels is defined as (when I is sound intensity in watts and Io is the intensity of least audible sound level)
+(1) IL = log10(I/Io)
+(2) IL = log10(I × Io)
+(3) IL = log10(Io/I)
+(4) IL = log10(I − Io)
+= 1
+~ Intensity level in bels = log10(I/Io), with Io = 10⁻¹² W/m². In decibels it is 10 log10(I/Io).
+
+Q 63 | env | Water Supply & Treatment
+As per IS 10500 – 2012, what is the maximum concentration of total Alkalinity (as Ca) requirement (acceptable limit) for drinking water ?
+(1) 200 mg/l
+(2) 300 mg/l
+(3) 500 mg/l
+(4) 600 mg/l
+= 1
+~ IS 10500:2012 sets total alkalinity (as CaCO₃) at an acceptable limit of 200 mg/l and a permissible limit of 600 mg/l in the absence of an alternate source.
+
+Q 64 | env | Water Supply & Treatment
+The % of chlorine available in High-Test Hypochlorite power is
+(1) 30-40
+(2) 45-55
+(3) 65-70
+(4) 75-85
+= 3
+~ High-test hypochlorite (calcium hypochlorite, HTH) contains about 65–70% available chlorine. Bleaching powder contains only about 30–35%.
+
+Q 65 | gtk | Soil Properties & Classification
+Toughness Index gives a measure of Shear Strength of soil at
+(1) Plastic Limit
+(2) Liquid Limit
+(3) Shrinkage Limit
+(4) Dry State
+= 1
+~ Toughness index It = Ip/If (plasticity index ÷ flow index). It indicates the shear strength (toughness) of the soil at the plastic limit.
+
+Q 66 | gtk | Compaction & Consolidation
+Time rate of consolidation is expressed by
+(1) Compression Index
+(2) Coefficient of Consolidation
+(3) Coefficient of Compressibility
+(4) Coefficient of Volume Change
+= 2
+~ The coefficient of consolidation cv = k/(mv γw) governs how fast consolidation proceeds, through t = Tv d²/cv. The other options describe how much the soil compresses, not how fast.
+
+Q 67 | gtk | Compaction & Consolidation
+A clay deposit undergoes consolidation by 50% in 2 years under single drainage. How much time will be required for the same deposit to reach same level of consolidation under double drainage ?
+(1) 2 years
+(2) 1 year
+(3) 0.5 year
+(4) 4 years
+= 3
+~ t = Tv d²/cv, so t ∝ d². Double drainage halves the drainage path, so t = 2 × (1/2)² = 0.5 year.
+
+Q 68 | gtk | Shear Strength & Earth Pressure
+Name the field test to evaluate sensitivity of soft clay.
+(1) Standard Penetration Test
+(2) Plate Load Test
+(3) Pressure Meter Test
+(4) Vane Shear Test
+= 4
+~ The field vane shear test measures the undisturbed and remoulded undrained shear strength of soft clay in situ. Their ratio is the sensitivity.
+
+Q 69 | gtk | Compaction & Consolidation
+Name the roller best suitable for compaction of Cohesionless soils.
+(1) Sheep Foot Roller
+(2) Grid Roller
+(3) Vibratory Roller
+(4) Smooth Steel Roller
+= 3
+~ Vibration rearranges the grains of sands and gravels into a denser packing, so vibratory rollers suit cohesionless soils. Sheep-foot rollers are meant for cohesive soils.
+
+Q 70 | gtk | Shear Strength & Earth Pressure
+Which of the following shear test is best suited for conducting consolidated undrained test on saturated soil ?
+(1) Direct Shear Test
+(2) Tri-Axial Test
+(3) Vane Shear Test
+(4) Unconfined Compression Test
+= 2
+~ Only the triaxial test gives full control of drainage and allows pore-pressure measurement. This lets a sample be consolidated and then sheared undrained (CU test).
+
+Q 71 | gtk | Soil Properties & Classification
+The Indian Standard Soil Classification Symbol for low compressible inorganic silt is
+(1) LS
+(2) SL
+(3) ML
+(4) LM
+= 3
+~ In IS 1498 the first letter gives the soil type (M = silt) and the second gives the compressibility (L = low, wL < 35%), so the symbol is ML.
+
+Q 72 | srv | Modern Surveying & Remote Sensing
+Which among the following is having larger wavelengths ?
+(1) X-rays
+(2) Cosmic waves
+(3) Radio waves
+(4) Gamma rays
+= 3
+~ Radio waves are at the long-wavelength end of the electromagnetic spectrum (from mm to km). Gamma, cosmic and X-rays have very short wavelengths.
+
+Q 73 | srv | Modern Surveying & Remote Sensing
+The principle of GPS positioning is
+(1) Triangulation
+(2) Trilateration
+(3) Parallelism
+(4) Traversing
+= 2
+~ A GPS receiver measures distances (ranges) to at least four satellites and fixes its position by intersecting those distances. That is trilateration, not angle-based triangulation.
+
+Q 74 | srv | Chain, Compass & Levelling
+Angle between true north and magnetic north is called
+(1) Dip
+(2) Azimuth
+(3) Declination
+(4) Magnetic bearing
+= 3
+~ Magnetic declination is the horizontal angle between the true (geographic) meridian and the magnetic meridian. Dip is the vertical inclination of the needle.
+
+Q 75 | srv | Modern Surveying & Remote Sensing
+Which is related to vector data structure from the following ?
+(1) x, y coordinates
+(2) Grid structure
+(3) Quadtree tessellation
+(4) Column and row
+= 1
+~ Vector GIS data store points, lines and polygons as x, y coordinate pairs. Grids, quadtrees and row–column cells are raster structures.
+
+Q 76 | bmc | Building Materials
+Fire resistance of timber is enhanced by
+(1) Ammonium sulphate
+(2) Aluminium sulphate
+(3) Sodium sulphate
+(4) Sodium silicate
+= 1
+~ Timber is made fire-resistant by impregnating it with fire-retardant salts such as ammonium sulphate and ammonium phosphate. On heating these give off non-combustible gases and promote charring.
+
+Q 77 | bmc | Building Materials
+In which direction the tensile strength of timber is more ?
+(1) Perpendicular to the grains
+(2) Parallel to the grains
+(3) 45° to the growth
+(4) In all the directions
+= 2
+~ Timber's long fibres run along the grain, so its tensile strength parallel to the grain is many times greater than across the grain.
+
+Q 78 | bmc | Building Materials
+Maximum water absorption for higher class bricks as per the code
+(1) 25%
+(2) 15%
+(3) 5%
+(4) 0%
+= 2
+~ IS 1077 limits water absorption (24 h immersion) to 15% by mass for bricks of class 12.5 and above, and to 20% for lower classes.
+
+Q 79 | bmc | Concrete Technology
+Fineness of cement means
+(1) Volume/mass
+(2) Mass/volume
+(3) Mass/area
+(4) Area/mass
+= 4
+~ Fineness is expressed as specific surface, the surface area per unit mass (m²/kg or cm²/g), for example by Blaine's air-permeability method.
+
+Q 80 | bmc | Concrete Technology
+The compound responsible for initial setting of cement is
+(1) Tricalcium Aluminate
+(2) Tricalcium Silicate
+(3) Dicalcium Silicate
+(4) Tetracalcium Alumino Ferrite
+= 1
+~ C₃A reacts with water fastest and causes the initial (flash) set, which gypsum is added to control. C₃S gives early strength and C₂S gives later strength.
+
+Q 81 | bmc | Concrete Technology
+One of the following is not a workability test for concrete
+(1) Slump Test
+(2) Flow Table Test
+(3) Vee-Bee Consistometer Test
+(4) Blain's Air Permeability Test
+= 4
+~ Blaine's air-permeability test measures the fineness of cement. Slump, flow table and Vee-Bee are workability tests for fresh concrete.
+
+Q 82 | bmc | Concrete Technology
+If water cement ratio is 0.4, what is the quantity of water required for a standard cement bag ?
+(1) 20 lt
+(2) 50 lt
+(3) 25 kg
+(4) 60 kg
+= 1
+~ A standard bag holds 50 kg of cement. Water = 0.4 × 50 = 20 kg, which is 20 litres.
+
+Q 83 | bmc | Concrete Technology
+Consistency test yields
+(1) Amount of fine aggregate to be added to cement
+(2) Time of mixing of cement
+(3) Amount of water to be added to cement
+(4) Time of drying to test
+= 3
+~ The standard consistency test (Vicat apparatus, 5–7 mm plunger penetration from the bottom) gives the percentage of water needed to make a cement paste of standard consistency. That water content is then used for the setting-time and soundness tests.
+
+Q 84 | bmc | Concrete Technology
+Target mean strength of concrete for M25 concrete is
+(1) 25 N/mm²
+(2) 31.6 N/mm²
+(3) 35.6 N/mm²
+(4) 33.25 N/mm²
+= 2
+~ f'ck = fck + 1.65s = 25 + 1.65 × 4 = 31.6 N/mm², with s = 4 N/mm² for M25 per IS 10262.
+
+Q 85 | sta | Matrix & Plastic Analysis
+The plastic moment capacity of a rectangular beam section with breadth b, depth d and yield stress fy is
+(1) fy.b.d²/12
+(2) fy.b.d²/8
+(3) fy.b.d²/4
+(4) fy.b.d²/2
+= 3
+~ Plastic modulus Zp = 2 × (b·d/2) × (d/4) = bd²/4, so Mp = fy·bd²/4. This is 1.5 times the yield moment fy·bd²/6.
+
+Q 86 | sta | Determinacy & Indeterminate Structures
+In Kani's method the rotation contribution factor for pin support is
+(1) 1/2
+(2) 2
+(3) 0
+(4) 1
+= 3
+~ APPSC treats the support's own rotation contribution as zero, as is done for a fixed support, where there is no rotation. Note: APPSC's key gives (3). In standard Kani's method only a fixed end has zero rotation contribution. A hinged (pinned) end does rotate and is usually handled with modified (3/4) stiffness, so the question's wording is doubtful.
+
+Q 87 | sta | Determinacy & Indeterminate Structures
+For a propped cantilever beam of length L subjected to a central load of P the fixed end moment at the fixed end is
+(1) 3PL/16
+(2) 2PL/11
+(3) 7PL/16
+(4) PL/12
+= 1
+~ The prop reaction is R = 5P/16. Moment at the fixed end = PL/2 − (5P/16)L = 3PL/16 (hogging).
+
+Q 88 | sta | Matrix & Plastic Analysis
+Shape factor of circular section is
+(1) 4R/(3π)
+(2) 16R/(3π)
+(3) 16D/(3π)
+(4) 16/(3π)
+= 4
+~ For a solid circle Zp = D³/6 and Ze = πD³/32. Shape factor = Zp/Ze = 32/(6π) = 16/(3π) ≈ 1.70, a pure number.
+
+Q 89 | sta | Determinacy & Indeterminate Structures
+In slope-deflection method the following one is not an assumption
+(1) All joints are rigid
+(2) Shear deformations are neglected
+(3) Distortions due to axial deformations are neglected
+(4) Joints are frictionless
+= 4
+~ The slope-deflection method assumes rigid joints and neglects axial and shear deformations. Frictionless (pin) joints are an assumption of truss analysis, not of this method.
+
+Q 90 | som | Deflection of Beams
+A cantilever of length 2l subjected to a moment M at its free end. What is the slope at free end ?
+(1) Ml/EI
+(2) Ml/(2EI)
+(3) 2Ml/EI
+(4) Ml²/EI
+= 3
+~ For an end moment on a cantilever, slope = ML/EI. With L = 2l, slope = 2Ml/EI.
+
+Q 91 | som | Deflection of Beams
+In a conjugate beam method the deflection at any section equal to
+(1) Shear force at that section
+(2) Bending moment at that section
+(3) Strain at that section
+(4) Stress at that section
+= 2
+~ The conjugate beam is loaded with the M/EI diagram. The slope of the real beam equals the shear force in the conjugate beam, and the deflection equals its bending moment.
+
+Q 92 | som | Deflection of Beams
+Maximum deflection of simply supported beam carrying w at midspan is
+(1) wl³/(24EI)
+(2) wl³/(48EI)
+(3) wl/(48EI)
+(4) wl²/(48EI)
+= 2
+~ For a central point load W on a simply supported span l, δmax = Wl³/(48EI) at midspan.
+
+Q 93 | sta | Determinacy & Indeterminate Structures
+If number of members are more than 2j – 3 where j is number of joints in a frame, the frame is statically
+(1) Determinate
+(2) Interdeterminate
+(3) Collapsible
+(4) None of the above
+= 2
+~ For a plane pin-jointed frame, m = 2j − 3 is a perfect (determinate) frame. With m > 2j − 3 the frame is redundant, i.e. statically indeterminate, and with m < 2j − 3 it is deficient.
+
+Q 94 | rcc | Steel Structures
+The yield strength of class 4.6 bolt refers to
+(1) 400 N/mm²
+(2) 600 N/mm²
+(3) 240 N/mm²
+(4) 420 N/mm²
+= 3
+~ In property class 4.6, "4" gives fu = 4 × 100 = 400 N/mm² and ".6" gives fy = 0.6 × 400 = 240 N/mm².
+
+Q 95 | som | Stress, Strain & Elastic Constants
+The initial gauge length for tensile stress of a circular specimen, if ϕ is diameter
+(1) 3ϕ
+(2) 4ϕ
+(3) 5ϕ
+(4) 6ϕ
+= 3
+~ The proportional gauge length is Lo = 5.65√So (IS 1608). For a round bar this equals about 5d.
+
+Q 96 | rcc | Steel Structures
+Shielded metal arc welding is generally preferred at
+(1) Fabrication shop
+(2) Field application
+(3) Mass production
+(4) None of the above
+= 2
+~ SMAW (manual stick electrode welding) needs only simple, portable equipment, so it is the usual choice for site/field welding. Automatic processes such as submerged arc welding are used in shops for mass production.
+
+Q 97 | rcc | Steel Structures
+Lug angles in tension members are generally
+(1) Long
+(2) Short
+(3) Uneconomical
+(4) None of the above
+= 2
+~ Lug angles are short pieces of angle connected to the gusset and the outstanding leg of the main member. They shorten the end connection length.
+
+Q 99 | rcc | Steel Structures
+Best steel section for resistance of torsional stresses is
+(1) L-section
+(2) I-section
+(3) Pipe section
+(4) T-section
+= 3
+~ Closed hollow circular (pipe/tube) sections have a very high torsional constant. Open sections such as L, I and T are weak in torsion.
+
+Q 100 | rcc | Steel Structures
+Which of the statement is correct in the following ?
+(1) Purlin is a compression member
+(2) Purlin is a tension member
+(3) Purlin is a flexural member
+(4) Purlin is a inclined member
+= 3
+~ Purlins span between trusses carrying roof-covering and wind loads transverse to their length. They act as beams (flexural members), often bending about both axes.
+
+Q 101 | som | Columns & Struts
+If the length of a 24 cm diameter member is 3 m, what will be the slenderness ratio ?
+(1) 50
+(2) 12.5
+(3) 25
+(4) 0.72
+= 1
+~ For a solid circular section the least radius of gyration r = d/4 = 24/4 = 6 cm. Slenderness ratio = l/r = 300 cm / 6 cm = 50.
+
+Q 102 | rcc | RCC Design (Limit State & WSM)
+Two way slab means
+(1) L/B < 2
+(2) L/B > 2
+(3) L/B = 2B
+(4) L/B = 2L
+= 1
+~ A slab supported on all four sides acts as a two-way slab when the ratio of longer span to shorter span is less than 2 (IS 456 treats ly/lx ≥ 2 as one-way). When L/B > 2 the load goes mainly along the short span, i.e. one-way action.
+
+Q 103 | rcc | RCC Design (Limit State & WSM)
+Maximum percentage of reinforcement in case of slabs is
+(1) 5%
+(2) 0.5%
+(3) 4%
+(4) 0.4%
+= 3
+~ As for flexural members in IS 456, the maximum tension reinforcement should not exceed 4% of the gross cross-sectional area. Slabs in practice need far less, but 4% is the code upper limit.
+
+Q 104 | rcc | RCC Design (Limit State & WSM)
+For characteristic strength not more than ________ of the results are expected to fall.
+(1) 3%
+(2) 5%
+(3) 6%
+(4) 10%
+= 2
+~ IS 456 defines characteristic strength as the strength below which not more than 5% of the test results are expected to fall. This is why fck = fm − 1.65s.
+
+Q 105 | rcc | Prestressed Concrete
+Minimum 28-day compressive strength for pretensioned members is
+(1) 30 N/mm²
+(2) 40 N/mm²
+(3) 50 N/mm²
+(4) 60 N/mm²
+= 2
+~ IS 1343 sets the minimum grade as M40 for pre-tensioned members and M30 for post-tensioned members. The higher strength is needed because the bond transfers the prestress directly to the concrete.
+
+Q 106 | rcc | Prestressed Concrete
+The following one is not a loss of pre-tensioning
+(1) Loss due to creep of concrete
+(2) Loss due to shrinkage of concrete
+(3) Loss due to relaxation of stress in steel
+(4) Loss due to friction
+= 4
+~ Friction loss happens when post-tensioned tendons are stressed inside ducts. In pre-tensioning the tendons are stretched between abutments before the concrete is cast, so there is no duct friction. Creep, shrinkage and relaxation losses occur in both systems.
+
+Q 107 | rcc | Prestressed Concrete
+Which system is used for mass production of members in pre-tensioning ?
+(1) Freyssinet system
+(2) Lee-Mc call system
+(3) Hoyer system
+(4) Prescon system
+= 3
+~ The Hoyer (long-line) system stretches wires between abutments far apart, so several members are cast in one line. This makes it suited to mass production of pre-tensioned units. Freyssinet, Lee-McCall and Prescon are post-tensioning systems.
+
+Q 108 | rcc | RCC Design (Limit State & WSM)
+Minimum cover for columns to protect reinforcement is
+(1) 25 mm
+(2) 30 mm
+(3) 40 mm
+(4) 50 mm
+= 3
+~ IS 456 (cl. 26.4.2.1) requires a nominal cover of at least 40 mm to the longitudinal bars of a column, and not less than the bar diameter.
+
+Q 109 | rcc | RCC Design (Limit State & WSM)
+Flexural strength of M30 concrete is
+(1) 5 MPa
+(2) 3.83 MPa
+(3) 3.5 MPa
+(4) None of the above
+= 2
+~ IS 456 gives the flexural strength as fcr = 0.7√fck = 0.7 × √30 = 3.83 N/mm².
+
+Q 110 | bmc | Construction Planning & Management
+A project expected to complete in 20 weeks along critical path with a standard deviation of 3 weeks. The probability of completion of project in 17 weeks is
+(1) 84.13 %
+(2) 50 %
+(3) 15.87 %
+(4) 2.28 %
+= 3
+~ z = (17 − 20)/3 = −1. From normal tables, P(z ≤ −1) = 15.87%.
+
+Q 111 | bmc | Construction Planning & Management
+Negative slack is an indication of
+(1) Resources are more
+(2) Resources are less
+(3) Progress is more
+(4) All of the above
+= 2
+~ Negative slack means the event's latest allowable time is earlier than its earliest expected time, so the project is behind schedule. This points to too few resources, and more resources are needed to crash the activities.
+
+Q 112 | bmc | Construction Planning & Management
+The PERT time estimates for a job are 4, 9, 13 in day are respectively. The variance is
+(1) 1.5
+(2) 2.25
+(3) 8.8
+(4) 1
+= 2
+~ σ = (tp − to)/6 = (13 − 4)/6 = 1.5 days, so the variance σ² = 2.25.
+
+Q 113 | bmc | Construction Planning & Management
+Critical path in a network in CPM method is
+(1) Along total float zero activities
+(2) Along free float zero activities
+(3) Along independent float zero activities
+(4) Along interfering float zero activities
+= 1
+~ Critical activities have zero total float, meaning any delay in them delays the whole project. The critical path is the chain of these activities. Zero free float alone does not make an activity critical.
+
+Q 114 | bmc | Construction Planning & Management
+The ratio of events to activity for a good network should be specified as
+(1) 0 − 0.8
+(2) 1 − 1.6
+(3) 1.6 − 2.4
+(4) 2 − 2.5
+= 2
+~ APPSC keys a ratio of about 1 to 1.6 as typical of a well-drawn network. Standard texts usually quote the activity-to-event ratio as about 1.5 to 2. (Explanation follows APPSC's key.)
+
+Q 115 | wre | Hydraulic Structures & Dams
+The function of under sluice in a barrage is
+(1) Smooth flow
+(2) To prevent silt
+(3) Avoid negative pressure
+(4) Balance head
+= 2
+~ Under-sluices are deep openings in the weir/barrage next to the canal head regulator. They keep a clear, still pocket and scour away deposited silt, which stops silt from entering the canal.
+
+Q 116 | flm | Open Channel Flow
+A rectangular channel of width and depth 6 m and 1.5 m respectively carries a discharge of 12 m³/sec. The hydraulic radius is
+(1) 4 m
+(2) 1.33 m
+(3) 2 m
+(4) 1 m
+= 4
+~ A = 6 × 1.5 = 9 m² and P = 6 + 2 × 1.5 = 9 m. So R = A/P = 1 m. The discharge is not needed.
+
+Q 117 | flm | Dimensional Analysis & Models
+Distorted model means
+(1) All the dimensions are to a scale to prototype
+(2) Different scaling for different dimensions
+(3) Example model to another prototype
+(4) Same as prototype
+= 2
+~ A distorted model uses different scale ratios for different dimensions, typically horizontal and vertical scales in river models. An undistorted model is geometrically similar, with one scale for all dimensions.
+
+Q 118 | flm | Open Channel Flow
+The following is not a characteristic property of critical flow
+(1) Critical flow is unstable
+(2) The Froude number is unity
+(3) The specific energy is minimum
+(4) Specific force is minimum for a given discharge
+= 4
+~ At critical flow Fr = 1, specific energy is minimum for the given discharge, and the water surface is unstable/wavy. Note: APPSC's key gives (4). By standard textbooks, specific force (momentum function) is also minimum at critical depth for a given discharge, so all four statements appear true and the question looks defective.
+
+Q 119 | wre | Hydrology
+For maximum runoff efficiency of an ideal shape of catchment area is
+(1) Rectangular
+(2) Fan
+(3) Air foil
+(4) Triangle
+= 2
+~ In a fan-shaped catchment, runoff from all parts reaches the outlet at nearly the same time. This gives the quickest and highest concentration of runoff (peak flow), compared with elongated (fern-shaped) catchments.
+
+Q 120 | wre | Irrigation Engineering
+The process of entering ground water into roots of plants is
+(1) Surface tension
+(2) Osmosis
+(3) Reverse osmosis
+(4) Adsorption
+= 2
+~ Root hair cells hold more concentrated cell sap than the surrounding soil water. Water therefore moves into the roots by osmosis.
+
+Q 121 | wre | Hydraulic Structures & Dams
+Aqueducts meaning
+(1) Drain over canal
+(2) Canal over drain
+(3) Canal syphons
+(4) Syphon aqueducts
+= 2
+~ An aqueduct is a cross-drainage work that carries the canal over a natural drain, with the drain flowing freely below. A drain carried over the canal is a superpassage.
+
+Q 122 | wre | Irrigation Engineering
+The following is not a cause of water logging
+(1) Impervious top layer
+(2) Inadequate surface drainage
+(3) Seepage from canals
+(4) Adequate surface drainage
+= 4
+~ Waterlogging is caused by canal seepage, poor or inadequate drainage, impervious subsoil layers, over-irrigation and similar factors. Adequate surface drainage actually prevents waterlogging.
+
+Q 123 | env | Wastewater & Sanitation
+Final electron acceptor in anaerobic decomposition is
+(1) CO₂
+(2) O₂
+(3) CH₄
+(4) SO₄
+= 1
+~ In anaerobic decomposition (methanogenesis), carbon dioxide acts as the terminal electron acceptor and is reduced to methane. O₂ is the acceptor only in aerobic decomposition, and CH₄ is a product, not an acceptor.
+
+Q 124 | env | Air, Noise & Solid Waste
+One of the secondary air pollutants is
+(1) SO₂
+(2) NO₂
+(3) CO
+(4) O₃
+= 4
+~ Ozone is not emitted directly. It forms in the atmosphere through photochemical reactions between NOx and hydrocarbons in sunlight, which makes it a secondary pollutant. SO₂ and CO are emitted directly (primary).
+
+Q 126 | env | Wastewater & Sanitation
+Minimum water seal to be provided in single stack plumbing system
+(1) 100 mm
+(2) 75 mm
+(3) 50 mm
+(4) 25 mm
+= 2
+~ In the single-stack system there are no separate vent pipes. All traps need a deep water seal of at least 75 mm so that siphonage does not break the seal.
+
+Q 127 | env | Wastewater & Sanitation
+What is ultimate BOD if 5-day BOD at 20°C and K_D at 20°C are 110 mg/l and 0.12 mg/l respectively ?
+(1) 147 mg/l
+(2) 110 mg/l
+(3) 165 mg/l
+(4) 220 mg/l
+= 1
+~ With K_D to base 10, BOD5 = L0(1 − 10^(−K_D × 5)). So L0 = 110/(1 − 10^(−0.6)) = 110/0.749 ≈ 147 mg/l.
+
+Q 128 | env | Water Supply & Treatment
+Osmosis means
+(1) Water flows from more concentrated to less concentrated
+(2) Water flows from less concentrated to more concentrated
+(3) Water evaporates from surface of leaves
+(4) Water rises high in fine gaps like tubes
+= 2
+~ In osmosis, the solvent (water) passes through a semi-permeable membrane from the dilute (less concentrated) solution to the more concentrated solution. Option (3) describes transpiration and option (4) describes capillarity.
+
+Q 129 | env | Wastewater & Sanitation
+The moisture content of sludge is reduced from 94% to 88%. What is the reduction in volume ?
+(1) 44%
+(2) 91%
+(3) 50%
+(4) 60%
+= 3
+~ V2/V1 = (100 − p1)/(100 − p2) = (100 − 94)/(100 − 88) = 6/12 = 0.5. The sludge volume is halved, which is a 50% reduction.
+
+Q 130 | env | Air, Noise & Solid Waste
+Ambient noise standards as per EPA 1986 for silent zone in Bells at day time is
+(1) 40
+(2) 50
+(3) 60
+(4) 70
+= 2
+~ Under the Noise Pollution (Regulation and Control) Rules under EPA 1986, the silent zone limit is 50 dB(A) by day and 40 dB(A) at night.
+
+Q 131 | env | Air, Noise & Solid Waste
+Detrivores live on consuming
+(1) Only eating dead organic matter
+(2) Only eating chemical waste
+(3) Only eating chlorophil of plant matter
+(4) Only eating salts
+= 1
+~ Detritivores, such as earthworms and woodlice, feed on detritus, which is dead and decaying organic matter. They help to recycle nutrients.
+
+Q 132 | gtk | Soil Properties & Classification
+At what water content the expansive soil lost its significance ?
+(1) Plastic limit
+(2) Shrinkage limit
+(3) Optimum moisture content
+(4) None of the above
+= 2
+~ Below the shrinkage limit, a further loss of water causes no reduction in volume. The swell–shrink behaviour of an expansive soil therefore loses its significance at the shrinkage limit.
+
+Q 133 | som | Principal Stresses & Strain Energy
+In Mohr's circle the co-ordinates are, if σ1 and σ3 are major and minor principle stress
+(1) (σ1 + σ3)/4, (σ1 − σ3)/4
+(2) (σ1 + σ3)/2, (σ1 + σ3)/4
+(3) (σ1 + σ3)/2, (σ1 − σ3)/2
+(4) (σ1 + σ3)/2, (σ1 − σ3)/4
+= 3
+~ Mohr's circle has its centre at (σ1 + σ3)/2 on the σ-axis and a radius of (σ1 − σ3)/2. The radius is the maximum shear stress, so the top point of the circle is ((σ1 + σ3)/2, (σ1 − σ3)/2).
+
+Q 134 | gtk | Soil Properties & Classification
+To identify an expansive soil, what is the sample test to be followed ?
+(1) Sieve analysis
+(2) Differential free swell test
+(3) Specific gravity test
+(4) None of the above
+= 2
+~ The differential free swell test (IS 2720 Part 40) compares the volume of oven-dried soil in water and in kerosene. A high DFS (for example above 50%) indicates an expansive soil such as black cotton soil.
+
+Q 135 | gtk | Foundations & Slope Stability
+Which of the following criteria is required for estimating allowable bearing pressure of a soil deposit ?
+(1) Consolidation
+(2) Heave
+(3) Settlement
+(4) None of the above
+= 3
+~ Allowable bearing pressure is the pressure that is safe against shear failure and also keeps settlement within permissible limits. Of the options given, settlement is the governing criterion.
+
+Q 136 | gtk | Permeability & Seepage
+A soil sample has 10 cm diameter with a seepage velocity of 5×10⁻² cm/sec having a porosity of 40%. What are its void ratio and discharge velocity ?
+(1) 0.4 and 2.5×10⁻² cm/sec
+(2) 0.67 and 2×10⁻² cm/sec
+(3) 0.29 and 1.25×10⁻³ cm/sec
+(4) 1.5 and 2.5×10⁻² cm/sec
+= 2
+~ e = n/(1 − n) = 0.4/0.6 = 0.67. Discharge velocity v = n × vs = 0.4 × 5×10⁻² = 2×10⁻² cm/s.
+
+Q 137 | gtk | Foundations & Slope Stability
+In case of shallow foundations the depth of excavation depends on the following
+(1) Width of foundation
+(2) Depth of water table
+(3) Type of technology
+(4) None of the above
+= 1
+~ By definition, a shallow foundation has a depth no greater than about its width (Df ≤ B). APPSC therefore relates the depth of excavation to the width of the foundation.
+
+Q 138 | srv | Theodolite & Traversing
+The error of closure in a traverse depends upon
+(1) Holding
+(2) Unloading
+(3) Length and bearing of line
+(4) Declination
+= 3
+~ The closing error is found from the sums of latitudes (L cos θ) and departures (L sin θ). These depend on the length and bearing of each line.
+
+Q 139 | srv | Chain, Compass & Levelling
+The length of the line measured with a 20 m chain was 250 m. If the chain is 10 cm too long, what is the actual length of the line ?
+(1) 251.25 m
+(2) 248.75 m
+(3) 250.2 m
+(4) 250.1 m
+= 1
+~ True length = measured length × L′/L = 250 × 20.1/20 = 251.25 m. A chain that is too long gives a measured length that is too short.
+
+Q 140 | srv | Curves & Contours
+Two contour lines of different elevations in an overhanging cliff
+(1) Cross each other
+(2) Can't cross each other
+(3) Parallel
+(4) Perpendicular
+= 1
+~ Contours of different elevations can intersect only in the case of an overhanging cliff or a cave.
+
+Q 141 | trn | Highway Planning & Geometric Design
+The required equilibrium super elevation for a speed of 60 kmph running on a curve of radius 100 m is approximately equal to
+(1) 1 in 2.5
+(2) 1 in 3.5
+(3) 1 in 1.5
+(4) 1 in 0.5
+= 2
+~ For equilibrium (no friction), e = v²/(gR) = (16.67)²/(9.81 × 100) = 0.283, which is about 1 in 3.5. This is the same as V²/(127R) = 3600/12700.
+
+Q 142 | srv | Chain, Compass & Levelling
+The RL of a factory floor is 100 m. The staff reading kept on floor is 1.62 m and the staff reading kept touching the slab is 3.35 m. The height of the slab from the floor is
+(1) 103.35 m
+(2) 98.38 m
+(3) 4.97 m
+(4) 1.73 m
+= 3
+~ HI = 100 + 1.62 = 101.62 m. The staff on the slab bottom is held inverted, so RL of the slab = HI + 3.35 = 104.97 m. The height above the floor is 1.62 + 3.35 = 4.97 m.
+
+Q 144 | srv | Chain, Compass & Levelling
+The value of magnetic declination at a place, if the magnetic bearing of the sun at noon is 185° is
+(1) 9° E
+(2) 5° E
+(3) 5° W
+(4) 0°
+= 3
+~ At local noon the sun is due south, so its true bearing is 180°. True bearing = magnetic bearing + declination, so 180° = 185° + D, giving D = −5°, i.e. 5° W.
+
+Q 145 | trn | Pavement Materials & Design
+The average skid resistance of the pavement surface when a vehicle is running at a speed of 30 kmph if suddenly stopped in a length of 5 m is
+(1) 0.71
+(2) 0.84
+(3) 0.91
+(4) 0.62
+= 1
+~ v = 30/3.6 = 8.33 m/s. f = v²/(2gs) = 69.4/(2 × 9.81 × 5) ≈ 0.71.
+
+Q 146 | trn | Pavement Materials & Design
+The angularity number of an aggregate, if the weight of the aggregates filling the mould is 5.145 kgs, volume of mould is 3 Lts. and specific gravity is 2.85 is
+(1) 6
+(2) 7
+(3) 8
+(4) 9
+= 2
+~ Angularity number = 67 − 100W/(CG) = 67 − 100 × 5.145/(3 × 2.85) = 67 − 60.2 ≈ 7.
+
+Q 147 | trn | Highway Planning & Geometric Design
+The design speed on a highway is 60 kmph. Calculate the super elevation if radius of curve is 150 m.
+(1) 10%
+(2) 9%
+(3) 8%
+(4) 7%
+= 4
+~ The IRC first step is e = (0.75V)²/(127R) = 45²/(127 × 150) = 0.106. This is more than the plains maximum of 0.07, so the superelevation is limited to 7%.
+
+Q 148 | srv | Chain, Compass & Levelling
+The following one is not a principle of surveying
+(1) Working from whole to part
+(2) Every detail should be with minimum two measurements
+(3) Reciprocal ranging is done in hilly terrain
+(4) Fly levelling
+= 3
+~ The two basic principles of surveying are working from the whole to the part and locating each point by at least two measurements from reference points. Reciprocal ranging is a field technique used when the ends of a line are not intervisible, not a principle. Note: fly levelling (option 4) is not a principle of surveying either, so the question is ambiguous; APPSC keys (3).
+
+Q 149 | trn | Highway Planning & Geometric Design
+According to IRC the maximum super elevation on hilly terrain is
+(1) 7%
+(2) 8%
+(3) 9%
+(4) 10%
+= 4
+~ IRC limits superelevation to 7% in plain and rolling terrain and to 10% in hilly areas that are not snow-bound (7% in snow-bound areas).
+
+Q 150 | trn | Highway Planning & Geometric Design
+Calculate the Lag distance for a design speed of 50 kmph for two way traffic on a single lane road if coefficient of friction and reaction time of driver are 0.4 and 3 respectively.
+(1) 83.4 m
+(2) 41.7 m
+(3) 60 m
+(4) 100 m
+= 2
+~ Lag distance = 0.278 V t = 0.278 × 50 × 3 ≈ 41.7 m. The friction coefficient is needed only for the braking distance.

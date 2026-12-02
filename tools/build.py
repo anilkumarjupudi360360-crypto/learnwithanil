@@ -2864,6 +2864,155 @@ AEE_PAPERS = [
              '150 questions, 150 marks, 150 minutes, in English and Telugu. The same paper was set that day for Analyst Grade-II of the A.P. Pollution Control Board.'),
 ]
 
+# APPSC Assistant Executive Engineer (Civil / Mechanical / Electrical) in various Engineering Services (Anil, 2 Dec 2026: "upload APPSC AEE
+# PYQs in portal" -> "Both": the questions here plus APPSC's original key PDFs as downloads). Exam id appsc-aee (the start-page tile).
+# Papers, all with APPSC's final keys from psc.ap.gov.in (KeysToPapers): Notification 17/2025 (AEE Civil, RWS&S; booklets of 27-29 Jan
+# 2026, boxed answers; Paper I is the common GS/CP/600 paper also on the AMVI page), Notification 19/2022 (CBT 21-22 Aug 2023, APOnline
+# master question papers, ticks), Notification 09/2018 Mains (May 2019) and Screening Test (17 Feb 2019): answer-only keys (fmt 'recall').
+# Sources built in /home/claude/aeex (SPEC.md, merge.py). Original PDFs: src/static/appsc-aee-*-official.pdf.
+AEXE_ENG_SUBJECTS = [
+  ('som', 'Strength of Materials', 'strength-of-materials', ['Stress, Strain & Elastic Constants', 'Shear Force & Bending Moment', 'Bending & Shear Stresses', 'Torsion, Springs & Cylinders', 'Columns & Struts', 'Deflection of Beams', 'Principal Stresses & Strain Energy']),
+  ('sta', 'Structural Analysis', 'structural-analysis', ['Determinacy & Indeterminate Structures', 'Trusses, Arches & Cables', 'Influence Lines & Moving Loads', 'Matrix & Plastic Analysis']),
+  ('rcc', 'Concrete & Steel Structures', 'concrete-steel-structures', ['RCC Design (Limit State & WSM)', 'Prestressed Concrete', 'Steel Structures']),
+  ('bmc', 'Building Materials & Construction', 'building-materials-construction', ['Building Materials', 'Concrete Technology', 'Building Construction', 'Construction Planning & Management', 'Estimating & Costing']),
+  ('gtk', 'Geotechnical Engineering', 'geotechnical-engineering', ['Soil Properties & Classification', 'Permeability & Seepage', 'Compaction & Consolidation', 'Shear Strength & Earth Pressure', 'Foundations & Slope Stability']),
+  ('flm', 'Fluid Mechanics & Hydraulic Machines', 'fluid-mechanics-hydraulic-machines', ['Fluid Properties & Statics', 'Kinematics & Dynamics', 'Pipe Flow & Boundary Layer', 'Open Channel Flow', 'Dimensional Analysis & Models', 'Turbines & Pumps']),
+  ('wre', 'Water Resources Engineering', 'water-resources-engineering', ['Hydrology', 'Irrigation Engineering', 'Hydraulic Structures & Dams']),
+  ('env', 'Environmental Engineering', 'environmental-engineering', ['Water Supply & Treatment', 'Wastewater & Sanitation', 'Air, Noise & Solid Waste']),
+  ('trn', 'Transportation Engineering', 'transportation-engineering', ['Highway Planning & Geometric Design', 'Pavement Materials & Design', 'Traffic Engineering', 'Railways, Airports & Bridges']),
+  ('srv', 'Surveying', 'surveying', ['Chain, Compass & Levelling', 'Theodolite & Traversing', 'Curves & Contours', 'Modern Surveying & Remote Sensing']),
+  ('emc', 'Engineering Mechanics', 'engineering-mechanics', ['Statics & Friction', 'Dynamics', 'Centroid & Moment of Inertia']),
+  ('thm', 'Thermodynamics & Heat Transfer', 'thermodynamics-heat-transfer', ['Thermodynamics', 'Heat Transfer', 'Refrigeration & Air Conditioning', 'IC Engines', 'Power Plants & Steam']),
+  ('tom', 'Theory of Machines & Vibrations', 'theory-of-machines-vibrations', ['Mechanisms & Kinematics', 'Gears & Gear Trains', 'Flywheel, Governors & Balancing', 'Cams, Belts & Brakes', 'Vibrations']),
+  ('mds', 'Machine Design', 'machine-design', ['Design for Static & Fatigue Loads', 'Joints, Shafts & Keys', 'Bearings, Gears & Springs', 'Engineering Drawing & CAD']),
+  ('mfg', 'Manufacturing & Materials', 'manufacturing-materials', ['Engineering Materials & Heat Treatment', 'Casting', 'Welding', 'Metal Forming', 'Machining & Machine Tools', 'Metrology & Inspection', 'Non-traditional Machining & CNC']),
+  ('ipe', 'Industrial Engineering', 'industrial-engineering', ['Production Planning & Control', 'Operations Research', 'Work Study & Quality']),
+  ('mat', 'Engineering Mathematics & Computing', 'engineering-mathematics-computing', ['Engineering Mathematics', 'Numerical Methods', 'Computer Programming']),
+  ('ckt', 'Electric Circuits & Fields', 'electric-circuits-fields', ['DC Circuits & Network Theorems', 'AC Circuits & Resonance', 'Transients & Two-port Networks', 'Electromagnetic Fields']),
+  ('emh', 'Electrical Machines', 'electrical-machines', ['Transformers', 'DC Machines', 'Induction Machines', 'Synchronous Machines', 'Special Machines']),
+  ('pws', 'Power Systems', 'power-systems', ['Generation & Economics', 'Transmission & Distribution', 'Power System Analysis & Stability', 'Protection & Switchgear']),
+  ('pel', 'Power Electronics & Drives', 'power-electronics-drives', ['Power Semiconductor Devices', 'Converters & Inverters', 'Electric Drives']),
+  ('msr', 'Measurements & Instrumentation', 'measurements-instrumentation', ['Measuring Instruments', 'Bridges & Transducers']),
+  ('ctl', 'Control Systems', 'control-systems', ['Transfer Functions & Block Diagrams', 'Time & Frequency Response', 'Stability']),
+  ('edc', 'Electronics', 'electronics', ['Analog Electronics', 'Digital Electronics', 'Microprocessors']),
+  ('uti', 'Utilisation of Electrical Energy', 'utilisation-of-electrical-energy', ['Illumination, Heating & Welding', 'Electric Traction']),
+]
+AEXE_SUBJECTS = [s for s in AMVI_AP_SUBJECTS if s not in AMVI_AUTO] + AEXE_ENG_SUBJECTS
+AEXE_SUBJ_TE = dict(AMVI_AP_SUBJ_TE)
+_AEXE26 = 'Notification 17/2025 · Series A'
+_AEXE23 = 'Notification 19/2022 · CBT'
+_AEXE19 = 'Notification 09/2018 · answer-only key'
+_AEXE_REC = " APPSC's final key prints each question with only its correct answer, so these are quick-recall questions, in English."
+AEXE_PAPERS = [
+  dict(id='x26a', file='appsc-aee-2026-paper1-gsma.txt', year=2026, stage='Written Examination Paper I', short='AEE 2026 Paper 1 (GS & MA)',
+       kwname='APPSC AEE 2026 Paper 1 General Studies & Mental Ability',
+       title='APPSC Assistant Executive Engineer 2026: Paper I (General Studies & Mental Ability)', notif=_AEXE26, held='27 January 2026',
+       key="APPSC's final key", fmt='mcq', slug='appsc-aee-2026-paper-1-general-studies-mental-ability-question-paper-with-answers',
+       alt='General Studies & Mental Ability', te_paper='పేపర్-1 జనరల్ స్టడీస్ & మెంటల్ ఎబిలిటీ',
+       blurb='Paper I: General Studies & Mental Ability, the common APPSC paper (booklet GS/CP/600) of 27 January 2026 taken by AEE (Civil, RWS&S) and 13 other notifications, 150 questions, 150 marks, 150 minutes, in English and Telugu.'),
+  dict(id='x26b', file='appsc-aee-2026-paper2-civil-mechanical.txt', year=2026, stage='Written Examination Paper II', short='AEE 2026 Paper 2 (Civil & Mech)',
+       kwname='APPSC AEE 2026 Paper 2 Civil and Mechanical Engineering',
+       title='APPSC Assistant Executive Engineer 2026: Paper II (Civil & Mechanical Engineering, Common)', notif=_AEXE26, held='28 January 2026',
+       key="APPSC's final key", fmt='mcq', slug='appsc-aee-2026-paper-2-civil-mechanical-engineering-question-paper-with-answers',
+       alt='Civil & Mechanical Engineering (Common)', te_paper='పేపర్-2 సివిల్ & మెకానికల్ ఇంజనీరింగ్', en_only=True,
+       blurb='Paper II: Civil & Mechanical Engineering (Common): strength of materials, fluid mechanics and hydraulic machines and engineering mechanics, 150 questions, 150 marks, 150 minutes, in English.'),
+  dict(id='x26c', file='appsc-aee-2026-paper3-civil.txt', year=2026, stage='Written Examination Paper III', short='AEE 2026 Paper 3 (Civil)',
+       kwname='APPSC AEE 2026 Paper 3 Civil Engineering',
+       title='APPSC Assistant Executive Engineer 2026: Paper III (Civil Engineering)', notif=_AEXE26, held='29 January 2026',
+       key="APPSC's final key", fmt='mcq', slug='appsc-aee-2026-paper-3-civil-engineering-question-paper-with-answers',
+       alt='Civil Engineering', te_paper='పేపర్-3 సివిల్ ఇంజనీరింగ్', en_only=True,
+       blurb='Paper III: Civil Engineering (construction management, materials, structures, geotechnics, water resources, environmental, transportation and surveying), 150 questions, 150 marks, 150 minutes, in English.'),
+  dict(id='x23a', file='appsc-aee-2023-paper1-gsma.txt', year=2023, stage='Written Examination Paper I', short='AEE 2023 Paper 1 (GS & MA)',
+       kwname='APPSC AEE 2023 Paper 1 General Studies & Mental Ability',
+       title='APPSC Assistant Executive Engineer 2023: Paper I (General Studies & Mental Ability)', notif=_AEXE23, held='21 August 2023',
+       key="APPSC's final key", fmt='mcq', slug='appsc-aee-2023-paper-1-general-studies-mental-ability-question-paper-with-answers',
+       alt='General Studies & Mental Ability', te_paper='పేపర్-1 జనరల్ స్టడీస్ & మెంటల్ ఎబిలిటీ', en_only=True,
+       blurb='Paper I: General Studies & Mental Ability, computer-based test, 150 questions, 150 marks, 150 minutes (set in English and Telugu; here in English).'),
+  dict(id='x23b', file='appsc-aee-2023-paper2-civil-mechanical.txt', year=2023, stage='Written Examination Paper II', short='AEE 2023 Paper 2 (Civil & Mech)',
+       kwname='APPSC AEE 2023 Paper 2 Civil and Mechanical Engineering',
+       title='APPSC Assistant Executive Engineer 2023: Paper II (Civil & Mechanical Engineering, Common)', notif=_AEXE23, held='22 August 2023',
+       key="APPSC's final key", fmt='mcq', slug='appsc-aee-2023-paper-2-civil-mechanical-engineering-question-paper-with-answers',
+       alt='Civil & Mechanical Engineering (Common)', te_paper='పేపర్-2 సివిల్ & మెకానికల్ ఇంజనీరింగ్', en_only=True,
+       blurb='Paper II: Civil & Mechanical Engineering (Common): strength of materials, structures and fluid mechanics, computer-based test, 150 questions, 150 marks, 150 minutes, in English.'),
+  dict(id='x23c', file='appsc-aee-2023-paper3-civil.txt', year=2023, stage='Written Examination Paper III', short='AEE 2023 Paper 3 (Civil)',
+       kwname='APPSC AEE 2023 Paper 3 Civil Engineering',
+       title='APPSC Assistant Executive Engineer 2023: Paper III (Civil Engineering)', notif=_AEXE23, held='22 August 2023',
+       key="APPSC's final key", fmt='mcq', slug='appsc-aee-2023-paper-3-civil-engineering-question-paper-with-answers',
+       alt='Civil Engineering', te_paper='పేపర్-3 సివిల్ ఇంజనీరింగ్', en_only=True,
+       blurb='Paper III: Civil Engineering, computer-based test, 150 questions, 150 marks, 150 minutes, in English.'),
+  dict(id='x23d', file='appsc-aee-2023-paper3-mechanical.txt', year=2023, stage='Written Examination Paper III', short='AEE 2023 Paper 3 (Mechanical)',
+       kwname='APPSC AEE 2023 Paper 3 Mechanical Engineering',
+       title='APPSC Assistant Executive Engineer 2023: Paper III (Mechanical Engineering)', notif=_AEXE23, held='22 August 2023',
+       key="APPSC's final key", fmt='mcq', slug='appsc-aee-2023-paper-3-mechanical-engineering-question-paper-with-answers',
+       alt='Mechanical Engineering', te_paper='పేపర్-3 మెకానికల్ ఇంజనీరింగ్', en_only=True,
+       blurb='Paper III: Mechanical Engineering (thermal, machines, design, manufacturing, industrial engineering and numerical methods), computer-based test, 150 questions, 150 marks, 150 minutes, in English.'),
+  dict(id='x19a', file='appsc-aee-2019-paper1-gsma.txt', year=2019, stage='Main Examination Paper I', short='AEE 2019 Mains Paper 1 (GS & MA)',
+       kwname='APPSC AEE 2019 Mains Paper 1 General Studies & Mental Ability',
+       title='APPSC Assistant Executive Engineer 2019 Mains: Paper I (General Studies & Mental Ability)', notif=_AEXE19, held='May 2019',
+       key="APPSC's final key", fmt='recall', slug='appsc-aee-2019-mains-paper-1-general-studies-mental-ability-questions-with-answers',
+       alt='General Studies & Mental Ability', te_paper='పేపర్-1 జనరల్ స్టడీస్ & మెంటల్ ఎబిలిటీ', en_only=True,
+       blurb='Main examination Paper I: General Studies & Mental Ability, the common paper for AEE, ACE and AD.' + _AEXE_REC),
+  dict(id='x19b', file='appsc-aee-2019-paper2-civil-mechanical.txt', year=2019, stage='Main Examination Paper II', short='AEE 2019 Mains Paper 2 (Civil & Mech)',
+       kwname='APPSC AEE 2019 Mains Paper 2 Civil and Mechanical Engineering',
+       title='APPSC Assistant Executive Engineer 2019 Mains: Paper II (Civil & Mechanical Engineering, Common)', notif=_AEXE19, held='May 2019',
+       key="APPSC's final key", fmt='recall', slug='appsc-aee-2019-mains-paper-2-civil-mechanical-engineering-questions-with-answers',
+       alt='Civil & Mechanical Engineering (Common)', te_paper='పేపర్-2 సివిల్ & మెకానికల్ ఇంజనీరింగ్', en_only=True,
+       blurb='Main examination Paper II: Civil & Mechanical Engineering (Common).' + _AEXE_REC),
+  dict(id='x19c', file='appsc-aee-2019-paper2-electrical.txt', year=2019, stage='Main Examination Paper II', short='AEE 2019 Mains Paper 2 (Electrical)',
+       kwname='APPSC AEE 2019 Mains Paper 2 Electrical Engineering',
+       title='APPSC Assistant Executive Engineer 2019 Mains: Paper II (Electrical Engineering)', notif=_AEXE19, held='May 2019',
+       key="APPSC's final key", fmt='recall', slug='appsc-aee-2019-mains-paper-2-electrical-engineering-questions-with-answers',
+       alt='Electrical Engineering (Paper II)', te_paper='పేపర్-2 ఎలక్ట్రికల్ ఇంజనీరింగ్', en_only=True,
+       blurb='Main examination Paper II: Electrical Engineering (circuits, measurements, utilisation and electrical machines).' + _AEXE_REC),
+  dict(id='x19d', file='appsc-aee-2019-paper3-civil.txt', year=2019, stage='Main Examination Paper III', short='AEE 2019 Mains Paper 3 (Civil)',
+       kwname='APPSC AEE 2019 Mains Paper 3 Civil Engineering',
+       title='APPSC Assistant Executive Engineer 2019 Mains: Paper III (Civil Engineering)', notif=_AEXE19, held='May 2019',
+       key="APPSC's final key", fmt='recall', slug='appsc-aee-2019-mains-paper-3-civil-engineering-questions-with-answers',
+       alt='Civil Engineering', te_paper='పేపర్-3 సివిల్ ఇంజనీరింగ్', en_only=True,
+       blurb='Main examination Paper III: Civil Engineering.' + _AEXE_REC),
+  dict(id='x19e', file='appsc-aee-2019-paper3-mechanical.txt', year=2019, stage='Main Examination Paper III', short='AEE 2019 Mains Paper 3 (Mechanical)',
+       kwname='APPSC AEE 2019 Mains Paper 3 Mechanical Engineering',
+       title='APPSC Assistant Executive Engineer 2019 Mains: Paper III (Mechanical Engineering)', notif=_AEXE19, held='May 2019',
+       key="APPSC's final key", fmt='recall', slug='appsc-aee-2019-mains-paper-3-mechanical-engineering-questions-with-answers',
+       alt='Mechanical Engineering', te_paper='పేపర్-3 మెకానికల్ ఇంజనీరింగ్', en_only=True,
+       blurb='Main examination Paper III: Mechanical Engineering.' + _AEXE_REC),
+  dict(id='x19f', file='appsc-aee-2019-paper3-electrical.txt', year=2019, stage='Main Examination Paper III', short='AEE 2019 Mains Paper 3 (Electrical)',
+       kwname='APPSC AEE 2019 Mains Paper 3 Electrical Engineering',
+       title='APPSC Assistant Executive Engineer 2019 Mains: Paper III (Electrical Engineering)', notif=_AEXE19, held='May 2019',
+       key="APPSC's final key", fmt='recall', slug='appsc-aee-2019-mains-paper-3-electrical-engineering-questions-with-answers',
+       alt='Electrical Engineering (Paper III)', te_paper='పేపర్-3 ఎలక్ట్రికల్ ఇంజనీరింగ్', en_only=True,
+       blurb='Main examination Paper III: Electrical Engineering (power systems, protection and generation).' + _AEXE_REC),
+  dict(id='x19s', file='appsc-aee-2019-screening-civil-mechanical.txt', year=2019, stage='Screening Test', short='AEE 2019 Screening (Civil & Mech)',
+       kwname='APPSC AEE 2019 Screening Test Civil and Mechanical',
+       title='APPSC Assistant Executive Engineer 2019: Screening Test (Civil & Mechanical, code 500C)', notif=_AEXE19, held='17 February 2019',
+       key="APPSC's final key", fmt='recall', slug='appsc-aee-2019-screening-test-civil-mechanical-questions-with-answers',
+       alt='Screening Test (Civil & Mechanical)', te_paper='స్క్రీనింగ్ టెస్ట్ (సివిల్ & మెకానికల్)', en_only=True,
+       blurb='Screening Test 500C: Part A General Studies & Mental Ability (50) and Part B Civil & Mechanical Engineering (100).' + _AEXE_REC),
+  dict(id='x19t', file='appsc-aee-2019-screening-electrical.txt', year=2019, stage='Screening Test', short='AEE 2019 Screening (Electrical)',
+       kwname='APPSC AEE 2019 Screening Test Electrical',
+       title='APPSC Assistant Executive Engineer 2019: Screening Test (Electrical, code 500E)', notif=_AEXE19, held='17 February 2019',
+       key="APPSC's final key", fmt='recall', slug='appsc-aee-2019-screening-test-electrical-questions-with-answers',
+       alt='Screening Test (Electrical)', te_paper='స్క్రీనింగ్ టెస్ట్ (ఎలక్ట్రికల్)', en_only=True,
+       blurb='Screening Test 500E: Part A General Studies & Mental Ability (the same 50 as in 500C) and Part B Electrical Engineering (100).' + _AEXE_REC),
+]
+AEXE_OFFICIAL = [   # APPSC's original key PDFs, served from the site root (src/static); (file, label)
+  ('appsc-aee-2026-paper1-gsma-final-key-official.pdf', '2026 Paper I GS & MA (GS/CP/600, final key, 14.7 MB)'),
+  ('appsc-aee-2026-paper2-civil-mechanical-final-key-official.pdf', '2026 Paper II Civil & Mechanical (final key, 6 MB)'),
+  ('appsc-aee-2026-paper3-civil-final-key-official.pdf', '2026 Paper III Civil Engineering (final key, 5.9 MB)'),
+  ('appsc-aee-2023-paper1-gsma-final-key-official.pdf', '2023 Paper I GS & MA (final key, 6.1 MB)'),
+  ('appsc-aee-2023-paper2-civil-mechanical-final-key-official.pdf', '2023 Paper II Civil & Mechanical (final key, 5.5 MB)'),
+  ('appsc-aee-2023-paper3-civil-final-key-official.pdf', '2023 Paper III Civil Engineering (final key, 10.3 MB)'),
+  ('appsc-aee-2023-paper3-mechanical-final-key-official.pdf', '2023 Paper III Mechanical Engineering (final key, 11.9 MB)'),
+  ('appsc-aee-2019-mains-paper1-gsma-final-key-official.pdf', '2019 Mains Paper I GS & MA (final key)'),
+  ('appsc-aee-2019-mains-paper2-civil-mechanical-final-key-official.pdf', '2019 Mains Paper II Civil & Mechanical (final key)'),
+  ('appsc-aee-2019-mains-paper2-electrical-final-key-official.pdf', '2019 Mains Paper II Electrical (final key)'),
+  ('appsc-aee-2019-mains-paper3-civil-final-key-official.pdf', '2019 Mains Paper III Civil (final key)'),
+  ('appsc-aee-2019-mains-paper3-mechanical-final-key-official.pdf', '2019 Mains Paper III Mechanical (final key)'),
+  ('appsc-aee-2019-mains-paper3-electrical-final-key-official.pdf', '2019 Mains Paper III Electrical (final key)'),
+  ('appsc-aee-2019-screening-civil-mechanical-key-official.pdf', '2019 Screening Test 500C Civil & Mechanical (key)'),
+  ('appsc-aee-2019-screening-electrical-key-official.pdf', '2019 Screening Test 500E Electrical (key)'),
+]
+
 # APPSC Assistant Statistical Officer, A.P. Economics & Statistical Subordinate Service (Anil, 8 Nov 2026, after the TGPSC
 # MPSO/ASO notification page: "do we dont have anyother pyqs ?" -> "ok" to adding the APPSC Statistics papers). Paper II
 # (Subject: economics, financial accounting, statistics, basics of computers) of two exams, APOnline master question papers
@@ -3638,6 +3787,22 @@ def exam_confs():
                        "Questions APPSC ignored for all candidates are left out; where APPSC accepted more than one option, each accepted option is shown as correct. "
                        + ("Paper I is in English and Telugu as printed; Paper II (Common Subject) is in English only." if aee_p1() else
                           "Paper II (Common Subject) is set in English only. Paper I (General Studies & Mental Ability, English and Telugu) is being added next.")),
+      dict(id='appsc-aee', dir='appsc-assistant-executive-engineer', src='appsc-aee', key='ap-aee', name='APPSC Assistant Executive Engineer (AEE)',
+           short='APPSC AEE', seo='APPSC AEE', slugp='appsc-aee', papers=AEXE_PAPERS, subjects=AEXE_SUBJECTS, faq=FAQ_AEXE,
+           board='APPSC', l2=L2_TE, pb='/appsc-assistant-executive-engineer/', keyname="APPSC's final key", keyshort="APPSC's final keys", bits=True,
+           te_name='ఏపీపీఎస్సీ అసిస్టెంట్ ఎగ్జిక్యూటివ్ ఇంజనీర్ (AEE)', te_paper='రాత పరీక్ష', subj_te=AEXE_SUBJ_TE,
+           title='APPSC AEE Previous Question Papers with Answers – Assistant Executive Engineer 2026, 2023 & 2019 Civil, Mechanical, Electrical | Learn with Anil',
+           h1='APPSC Assistant Executive Engineer (AEE) previous question papers <em>with answers.</em>',
+           l2line='ఏపీపీఎస్సీ అసిస్టెంట్ ఎగ్జిక్యూటివ్ ఇంజనీర్ (AEE) 2026, 2023, 2019 ప్రశ్నాపత్రాలు సమాధానాలతో — జనరల్ స్టడీస్, సివిల్, మెకానికల్, ఎలక్ట్రికల్; అన్ని పరీక్షలకు ఒకే ₹149 ఆల్-ఇన్-వన్ పాస్.',
+           aka='Assistant Executive Engineer (AEE) in the A.P. engineering services (Panchayat Raj, RWS&S, Water Resources, R&B, Public Health and others), recruited by the Andhra Pradesh Public Service Commission.',
+           aka_short='APPSC Assistant Executive Engineer (Civil / Mechanical / Electrical)',
+           desc=lambda t: (f"APPSC AEE (Assistant Executive Engineer) previous question papers with answers from APPSC's final keys: 2026 (Notification 17/2025) Paper I, II and III Civil, "
+                           f"2023 (Notification 19/2022) Papers I, II, III Civil and III Mechanical, and the 2019 Mains and Screening Test for Civil, Mechanical and Electrical, "
+                           f"{t:,} questions with explanations, plus APPSC's original key PDFs. Practice quizzes and timed mock tests with the ₹149 All-in-One Pass."),
+           eyebrow='APPSC · Assistant Executive Engineer · Civil · Mechanical · Electrical · 2019–2026',
+           papers_note="Answers come from APPSC's final keys: the boxed answers in the 2026 final-key booklets (Notification 17/2025), the ticked options in the 2023 APOnline master question papers "
+                       "(Notification 19/2022), and the answer-only keys of the 2019 Main examination and Screening Test (Notification 09/2018), which are quick-recall questions. Deleted questions are left out. "
+                       "The engineering papers are in English; the 2026 Paper I is in English and Telugu. APPSC's original key PDFs can be downloaded free from the FAQ below."),
       dict(id='appsc-aso', dir='appsc-assistant-statistical-officer', src='appsc-aso', key='ap-aso', name='APPSC Assistant Statistical Officer (ASO)',
            short='APPSC ASO', seo='APPSC ASO', slugp='appsc-aso', papers=ASO_PAPERS, subjects=ASO_SUBJECTS, faq=FAQ_ASO,
            board='APPSC', l2=L2_TE, pb='/appsc-assistant-statistical-officer/', keyname="APPSC's final key", keyshort="APPSC's final keys", bits=True,
@@ -4756,6 +4921,7 @@ def exam_terms(e, cat):
     if e['id'] == 'ap-dsc': words += ['dsc', 'ap dsc', 'mega dsc', 'trt', 'teacher recruitment', 'teacher', 'teachers', 'sgt', 'secondary grade teacher', 'school assistant', 'sa',
                                       'pet', 'physical education', 'b.ed', 'd.ed', 'tet', 'school education', 'డీఎస్సీ', 'టీచర్']
     if e['id'] == 'appsc-aso': words += ['aso', 'assistant statistical officer', 'statistical officer', 'statistics', 'economics', 'ecostats', 'economics and statistics', 'des', 'mpso', 'accountancy']
+    if e['id'] == 'appsc-aee': words += ['aee', 'assistant executive engineer', 'executive engineer', 'civil engineering', 'mechanical engineering', 'electrical engineering', 'rws', 'panchayat raj', 'water resources', 'strength of materials']
     if e['id'] == 'appsc-env-engineer': words += ['aee', 'assistant environmental engineer', 'environmental engineer', 'environmental engineering', 'pollution control board', 'appcb', 'common subject', 'fluid mechanics', 'eia']
     if e['id'] == 'appsc-analyst': words += ['analyst', 'analyst grade 2', 'analyst grade ii', 'pollution control board', 'appcb', 'chemistry', 'biochemistry', 'biology', 'environmental science']
     if e['id'] == 'appsc-fro': words += ['fro', 'forest range officer', 'forest', 'forestry', 'general forestry', 'range officer', 'forest department']
@@ -5819,6 +5985,30 @@ def FAQ_TG2(total, npapers):
        "Questions TGPSC deleted in its final key are left out. Where the key accepted more than one option, each accepted option is shown as correct."),
     ]
 
+
+def FAQ_AEXE(total, npapers):
+    dl = ''.join(f'<li><a href="/{f}">{l}</a></li>' for f, l in AEXE_OFFICIAL)
+    return [
+      ('Where can I get APPSC AEE (Assistant Executive Engineer) previous question papers with answers?',
+       f'This page has {total:,} questions from {npapers} APPSC Assistant Executive Engineer papers: the 2026 exam of Notification 17/2025 (AEE Civil, RWS&amp;S: Paper I GS &amp; MA, '
+       'Paper II Civil &amp; Mechanical, Paper III Civil), the 2023 computer-based test of Notification 19/2022 (Paper I, Paper II, Paper III Civil and Paper III Mechanical) and the 2019 '
+       'Main examination and Screening Test of Notification 09/2018 (Civil, Mechanical and Electrical). Every answer is from APPSC\'s final key, with a short explanation for each question. '
+       'Practise each paper as a quiz or a timed mock test with one ₹149 All-in-One Pass for every exam.'),
+      ('Can I download APPSC\'s original AEE question papers and keys?',
+       'Yes, the original key PDFs published by APPSC are here, free: <ul>' + dl + '</ul>'),
+      ('What is the APPSC AEE exam pattern?',
+       'Three objective papers of degree standard, 150 questions, 150 marks and 150 minutes each, with one-third of a mark deducted for each wrong answer: Paper I General Studies &amp; Mental Ability, '
+       'Paper II Civil &amp; Mechanical Engineering (Common) (Electrical Engineering for electrical posts) and Paper III in the candidate\'s branch (Civil, Mechanical or Electrical Engineering).'),
+      ('Why do the 2019 papers have no options?',
+       'For the 2019 Main examination and Screening Test APPSC published final keys that print each question with only its correct answer, so those papers are quick-recall questions here. '
+       'Questions APPSC deleted, and the few whose printed answer only makes sense with the missing options (such as "All of the above"), are left out.'),
+      ('Which questions are left out?',
+       'Questions APPSC deleted or ignored for all candidates are left out; each paper lists them. Where APPSC accepted more than one option, each accepted option is shown as correct. '
+       'Where an answer in APPSC\'s key looks doubtful by standard textbooks, the explanation says so, but the answer shown is always APPSC\'s.'),
+      ('Is the 2026 Paper I the same as the AMVI Paper I?',
+       'Yes: on 27 January 2026 APPSC set one common General Studies &amp; Mental Ability paper (booklet GS/CP/600) for AEE (Civil, RWS&amp;S), AMVI and 12 other notifications, '
+       'so the same paper is also on the <a href="/appsc-amvi/">APPSC AMVI page</a>. It is in English and Telugu as printed; the engineering papers are in English.'),
+    ]
 
 def FAQ_AEE(total, npapers):
     return [
@@ -7495,6 +7685,63 @@ NOTIFS = {
         'cytoplasmic inheritance, mutations; origin of life, Darwinism, Hardy–Weinberg law; nucleosome, DNA types and replication, DNA repair, RNA and protein synthesis.',
         'Environmental Science: environment and ecology, ecosystems, energy flow, food chains, ecological pyramids and succession; forest, water, mineral and energy resources; air, water and soil pollution and waste management; '
         'greenhouse gases, global warming, the ozone hole, biogas; environmental assessment (plant, flora, animal and aquatic surveys); eco-planning, land use, urban and rural planning.']),
+      ('Paper I syllabus: General Studies & Mental Ability', 'p',
+       'Current events (international, national, Andhra Pradesh); general science and technology; history of India with a focus on AP and the national movement; geography of India and AP; '
+       'Indian polity and governance; Indian economy and planning; sustainable development and environment; disaster management; logical reasoning; data analysis.'),
+    ]),
+  'appsc-aee-notification-2026.html': dict(
+    exam='appsc-aee', crumb='AEE Notification 2026',
+    # Anil, 2 Dec 2026 (with the AEE previous papers): APPSC Notification 27/2026, brief 13 Oct 2026, detailed notification and web note 2 Nov 2026
+    # (AEE_FINAL_DETAILED_02112026.pdf, read from psc.ap.gov.in): 503 posts, applications 2-22 Nov 2026, CBRT date to be announced.
+    title='APPSC AEE Notification 2026 – 503 Assistant Executive Engineer Posts (No. 27/2026), Applications Closed, Exam Pattern, Syllabus & Previous Papers | Learn with Anil',
+    desc='APPSC Assistant Executive Engineer Notification 2026 (No. 27/2026): 503 posts in Civil, Mechanical and Electrical engineering services; online applications ran from 2 to 22 November 2026; '
+         'computer-based exam date to be announced. Post-wise vacancies, eligibility, fee, the three-paper exam pattern and syllabus, and AEE previous question papers with answers.',
+    h1='APPSC AEE Notification 2026: 503 Assistant Executive Engineer posts',
+    lede='APPSC Notification No. 27/2026 (brief notification 13 October 2026, detailed notification 2 November 2026) invited online applications for 503 posts of Assistant Executive Engineer '
+         'in eight engineering services of Andhra Pradesh, for Civil, Mechanical and Electrical engineering graduates. Applications ran from 2 to 22 November 2026 and are now closed; '
+         'the computer-based recruitment test (CBRT) date will be announced by APPSC. Below: dates, post-wise vacancies, eligibility, the exam pattern and syllabus, and the 2019–2026 papers to start practising.',
+    te='ఏపీపీఎస్సీ అసిస్టెంట్ ఎగ్జిక్యూటివ్ ఇంజనీర్ (AEE) నోటిఫికేషన్ (నం. 27/2026): 503 పోస్టులు — ఆన్‌లైన్ దరఖాస్తులు 2 నుంచి 22 నవంబర్ 2026 వరకు (ముగిశాయి); కంప్యూటర్ ఆధారిత పరీక్ష తేదీ ఇంకా ప్రకటించలేదు.',
+    pdf='https://psc.ap.gov.in/Documents/NotificationDocuments/AEE_FINAL_DETAILED_02112026.pdf', pdfname='APPSC detailed Notification No. 27/2026, dated 2 November 2026',
+    more_src=[('https://psc.ap.gov.in/Documents/NotificationDocuments/Webnote_AEE_02112026.pdf', 'APPSC web note of 2 November 2026 (applications 2 to 22 November 2026)'),
+              ('https://psc.ap.gov.in/Documents/NotificationDocuments/AEE_Revised_272026.pdf', 'APPSC brief Notification No. 27/2026, dated 13 October 2026')],
+    sections=[
+      ('Important dates', 'table', [
+        ('Brief notification (No. 27/2026)', '13 October 2026'),
+        ('Detailed notification', '2 November 2026'),
+        ('Online applications', '2 to 22 November 2026, 11:59 pm — now closed'),
+        ('Written examination', 'Computer-based recruitment test (CBRT); date to be announced'),
+        ('Official website', 'psc.ap.gov.in')]),
+      ('Posts and vacancies (503)', 'table', [
+        ('1. AEE (Civil), Public Health & Municipal Engineering', '21'),
+        ('2. AEE (Civil/Mech), Panchayat Raj & Rural Development Engineering', '100'),
+        ('3. AEE (Civil), Rural Water Supply & Sanitation', '73'),
+        ('4. AEE (Civil), Roads & Buildings', '75'),
+        ('5. AEE (Electrical), Roads & Buildings', '4'),
+        ('6. AEE (Civil/Mechanical), Tribal Welfare Engineering', '6'),
+        ('7. AEE (Civil), Water Resources', '203'),
+        ('8. AEE (Mech), Water Resources', '21')]),
+      ('Pay and age', 'table', [
+        ('Pay scale', '₹57,100 – ₹1,47,760'),
+        ('Age', '18 to 44 years as on 1 July 2026; 5 years more for SC, ST, BC and EWS, 10 years for persons with benchmark disabilities; ex-servicemen and regular AP government employees get the relaxations in the notification')]),
+      ('Who can apply', 'p', 'A B.E./B.Tech. degree in the branch of the post (Civil, Mechanical or Electrical Engineering; Civil or Mechanical for the Panchayat Raj and Tribal Welfare posts) from a recognised university, '
+                          'or a pass in Sections A and B of the AMIE (India) examination in that branch, as on the date of the detailed notification. '
+                          'Fee: ₹250 application processing fee plus ₹120 examination fee; SC, ST, BC, PwBD and ex-service candidates, white-card families and unemployed youth of AP are exempt from the ₹120 examination fee.'),
+      ('Exam pattern', 'table+', (['Paper', 'Subject', 'Questions · marks · time'], [
+        ('Paper I (objective, degree standard)', 'General Studies & Mental Ability (English and Telugu), common for all posts', '150 · 150 · 150 min'),
+        ('Paper II', 'Civil & Mechanical Engineering (Common), or Electrical Engineering for post 5', '150 · 150 · 150 min'),
+        ('Paper III', 'Civil Engineering (posts 1, 3, 4, 7), Civil & Mechanical (Common) (posts 2, 6), Electrical (post 5) or Mechanical Engineering (post 8)', '150 · 150 · 150 min'),
+        ('Computer Proficiency Test', 'Office automation with computers; qualifying', '60 min · 100 marks')])),
+      ('', 'note', 'One-third of a mark is deducted for each wrong answer, and scores are normalised if the CBRT is held in several sessions. Selection is on the 450 marks of the written examination, after the qualifying Computer Proficiency Test. '
+                   'Minimum qualifying marks: 40% for OC, sportspersons, ex-servicemen and EWS, 35% for BCs, 30% for SC, ST and PwBD. The engineering papers are in English only.'),
+      ('Paper II syllabus: Civil & Mechanical Engineering (Common)', 'p',
+       'Strength of materials (forces and equilibrium, trusses, friction, simple stresses and strains, shear force and bending moment, flexural and shear stresses, principal stresses, torsion, columns, deflection, cylinders) '
+       'and fluid mechanics and machinery (fluid properties, statics, kinematics and dynamics, flow through pipes and channels, dimensional analysis, boundary layer, turbines and pumps). '
+       'Electrical posts write Paper II in Electrical Engineering: circuits, measurements, illumination, DC machines, transformers, induction and synchronous machines.'),
+      ('Paper III syllabus', 'list', [
+        'Civil Engineering: building materials, structural analysis, steel and concrete design, construction planning and management, hydraulics and water resources, environmental engineering, soil mechanics and foundations, surveying and transportation.',
+        'Civil & Mechanical (Common), for Panchayat Raj and Tribal Welfare: engineering drawing, environmental science, ecosystems, biodiversity, solid waste and disaster management, principles of electrical and electronic engineering, computer fundamentals.',
+        'Electrical Engineering: transmission and distribution, insulators, cables, fault calculations, generating stations, protection, circuit breakers, economics of generation, utilisation of electrical energy.',
+        'Mechanical Engineering: thermodynamics, heat transfer, refrigeration and air conditioning, turbomachines, theory of machines, machine design, machine drawing, materials, manufacturing, CIM, industrial engineering, modelling and simulation.']),
       ('Paper I syllabus: General Studies & Mental Ability', 'p',
        'Current events (international, national, Andhra Pradesh); general science and technology; history of India with a focus on AP and the national movement; geography of India and AP; '
        'Indian polity and governance; Indian economy and planning; sustainable development and environment; disaster management; logical reasoning; data analysis.'),
@@ -9259,6 +9506,7 @@ EXAM_CLOCK = {   # exam id: (exam name, date or None, where the date comes from)
   'ibps-rrb': ('IBPS RRB Office Assistant (Clerk) Prelims 2026 (CRP RRBs-XV)', '2026-12-06', 'IBPS CRP RRBs-XV schedule: Office Assistant Prelims on 6, 12 and 13 December 2026, Mains on 30 January 2027.'),
   'upsc-epfo': ('UPSC EPFO APFC Recruitment Test 2026', '2026-12-20', 'UPSC Special Advertisement 52/2026 (80 APFC posts): pen-and-paper Recruitment Test on 20 December 2026.'),
   'appsc-analyst': ('APPSC Analyst Grade-II written examination', None, 'Applications 13 October to 2 November 2026, reported extended to 12 November (Notification 21/2026); APPSC has not announced the exam date yet.'),
+  'appsc-aee': ('APPSC Assistant Executive Engineer written examination (CBRT)', None, 'Applications for 503 posts (Notification 27/2026) closed on 22 November 2026; APPSC has not announced the exam date yet.'),
   'appsc-env-engineer': ('APPSC Assistant Environmental Engineer written examination', None, 'Applications closed on 9 November 2026 (Notification 08/2026, extended from 27 October); APPSC has not announced the exam date yet.'),
   'appsc-fro': ('APPSC Forest Range Officer written examination', None, 'Applications 16 October to 12 November 2026 (Notification 16/2026, extended); APPSC has not announced the exam date yet.'),
   'ap-police-si': ('AP Police SI Preliminary Written Test', None, 'SLPRB AP notified 378 SI posts on 16 September 2026; the application and exam dates will be announced in a press note.'),
@@ -9389,6 +9637,7 @@ EXAM_NOTIF = {
     'appsc-fro': 'appsc-fro-notification-2026.html', 'appsc-amvi': 'appsc-amvi-notification-2026.html',
     'appsc-eo': 'appsc-eo-grade-3-notification-2026.html', 'appsc-analyst': 'appsc-analyst-grade-2-notification-2026.html',
     'appsc-env-engineer': 'appsc-assistant-environmental-engineer-notification-2026.html',
+    'appsc-aee': 'appsc-aee-notification-2026.html',
     'ap-police-si': 'ap-police-si-notification-2026.html', 'ap-police-constable': 'ap-police-constable-notification-2026.html',
     'ap-dsc': 'ap-dsc-2026-notification.html', 'tgpsc-amvi': 'tgpsc-amvi-notification.html',
     'tgpsc-hmwssb-manager': 'tgpsc-hmwssb-manager-notification-2026.html', 'ssc-cgl': 'ssc-cgl-2026-notification.html',

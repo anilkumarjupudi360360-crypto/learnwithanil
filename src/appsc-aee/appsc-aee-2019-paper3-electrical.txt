@@ -1,0 +1,810 @@
+# APPSC Assistant Executive Engineers (Notification 09/2018), Main examination Paper III: Electrical Engineering, held May 2019.
+# Source: APPSC final key of 3 December 2019 (answers only; options are not printed). Explanations by Learn with Anil.
+# Deleted by APPSC: 13, 129.
+
+Q 1 | pws | Transmission & Distribution
+In a transmission system, the weight of copper used is proportional to
+= 1/E²
+~ For a given power, distance and percentage line loss, the conductor cross-section (and so the volume or weight of copper) needed varies inversely as the square of the transmission voltage E. This is why power is transmitted at high voltage.
+
+Q 2 | pws | Transmission & Distribution
+The self-inductance of a long cylindrical conductor due to its internal flux linkages is K H/m. If the diameter of the conductor is doubled, then the self-inductance of the conductor due to its internal flux linkages would be
+= K H/m
+~ The internal inductance of a round conductor with uniform current is μ0/(8π) = 0.5 × 10⁻⁷ H/m. It does not depend on the radius, so doubling the diameter leaves it at K H/m.
+
+Q 3 | pws | Transmission & Distribution
+The skin effect of a conductor reduces with the increase in
+= Resistivity of the conductor material
+~ Skin depth δ = √(2ρ/(ωμ)) increases with resistivity ρ, so current spreads more evenly and skin effect is less. Skin effect increases with frequency, permeability and conductor diameter.
+
+Q 4 | pws | Transmission & Distribution
+The inductance of a transmission line is minimum when
+= GMD is low and GMR is high
+~ Line inductance L = 2 × 10⁻⁷ ln(GMD/GMR) H/m per phase. It is smallest when the mutual GMD (spacing) is small and the self GMR (conductor size) is large.
+
+Q 5 | pws | Transmission & Distribution
+Consider the following materials for line conductors:
+1. Hard drawn copper
+2. Cadmium copper
+3. Aluminium
+4. Galvanised steel
+The correct sequence of the descending order of their electrical conductivity is
+= 1, 2, 3, 4
+~ Hard-drawn copper has about 97% of standard (IACS) conductivity, cadmium copper about 85–90%, aluminium about 61%, and galvanised steel only about 10–12%.
+
+Q 6 | pws | Transmission & Distribution
+For a single-phase overhead line having solid copper conductors of diameter 1 cm spaced 60 cm between centres, the inductance in mH/km is
+= 0.05 + 0.2 log (60/0.5)
+~ Inductance per conductor = (μ0/2π)[1/4 + ln(D/r)] = 0.05 + 0.2 ln(D/r) mH/km, with D = 60 cm and r = 0.5 cm (log here is the natural log). This is about 1.01 mH/km per conductor; the loop inductance of both conductors is twice this.
+
+Q 7 | pws | Transmission & Distribution
+The capacitance of an overhead transmission line increases with
+1. Increases in mutual geometrical mean distance
+2. Increase in height of conductors above ground
+Select the correct answer from the following
+= Both 1 and 2 are false
+~ C = 2πε0/ln(GMD/r), so a larger GMD lowers the capacitance. Raising the conductors higher above ground weakens the earth's effect, which also lowers the capacitance slightly. So neither statement is true.
+
+Q 8 | pws | Transmission & Distribution
+A 3-phase overhead transmission line has its conductors horizontally spaced with spacing between adjacent conductors equal to 'd'. If now the conductors of the line are rearranged to form an equilateral triangle of sides equal to 'd' then
+= Average capacitance will increase and inductance will decrease
+~ For horizontal spacing GMD = ∛(d·d·2d) = 1.26d; for the equilateral triangle GMD = d. A smaller GMD lowers L ∝ ln(GMD/r') and raises C ∝ 1/ln(GMD/r).
+
+Q 9 | pws | Transmission & Distribution
+If in a short transmission line, resistance and inductive reactance are found to be equal and regulation appears to be zero, then the load will
+= Be 0.707 leading
+~ Regulation ≈ I(R cos φ ∓ X sin φ)/V; it is zero only for a leading load with tan φ = R/X. With R = X, φ = 45°, so the power factor is cos 45° = 0.707 leading.
+
+Q 10 | pws | Transmission & Distribution
+A short transmission line, having its line Impedance angle as θ, is delivering a given power at the receiving end at a lagging power factor angle of φ. Which one of the following is a set of conditions for which this line will have maximum and zero regulation?
+= Maximum regulation: φ = θ; Zero regulation: φ + θ = π/2
+~ Regulation ∝ R cos φ + X sin φ = |Z| cos(θ − φ), which is greatest when φ = θ. It becomes zero when cos(θ + φ) = 0 with a leading current, i.e. φ + θ = π/2 (zero regulation actually requires a leading power factor).
+
+Q 11 | pws | Transmission & Distribution
+The A, B, C, D constants of a 220 kV line are: A = D = 0.94∠1°, B = 130∠73°, C = 0.001∠90°. If the sending-end voltage of the line for a given load delivered at a nominal voltage is 240 kV, the % voltage regulation of the line is
+= 16
+~ No-load receiving-end voltage = Vs/|A| = 240/0.94 = 255.3 kV. Regulation = (255.3 − 220)/220 × 100 ≈ 16%.
+
+Q 12 | pws | Transmission & Distribution
+The ABCD parameters of a 3-phase overhead transmission line are A = D = 0.9∠0°, B = 200∠90° Ω, C = 0.95 × 10⁻³∠90° S. At no-load condition a shunt inductive reactor is connected at the receiving end of the line to limit the receiving-end voltage to be equal to the sending-end voltage. The ohmic value of the reactor is
+= 2000 Ω
+~ With a reactor jX at the receiving end, Ir = Vr/(jX), so Vs = AVr + B·Vr/(jX) = Vr(0.9 + 200/X). Setting Vs = Vr gives 200/X = 0.1, so X = 2000 Ω.
+
+Q 14 | pws | Transmission & Distribution
+The ABCD constants of a 3-phase transmission line are: A = D = 0.8∠1°, B = 170∠85° Ω, C = 0.002∠90.4° mho. The sending-end voltage is 400 kV. The receiving end voltage under no-load condition is
+= 500 kV
+~ At no load Ir = 0, so Vs = A·Vr and Vr = Vs/|A| = 400/0.8 = 500 kV. This rise above the sending-end voltage is the Ferranti effect.
+
+Q 15 | pws | Transmission & Distribution
+The values of A, B, C and D constants for a short transmission line are respectively
+= 1, Z, 0 and 1
+~ A short line is treated as a series impedance Z with no shunt admittance, so Vs = Vr + Z·Ir and Is = Ir. This gives A = D = 1, B = Z, C = 0.
+
+Q 16 | pws | Transmission & Distribution
+What will be the most economical value of diameter of a single core cable to be used on 50 kV, single phase system, when the maximum permissible stress in the di-electric is not exceeding 40 kV/cm?
+= 3.53 cm
+~ For the most economical size, ln(R/r) = 1 and r = Vmax/gmax. Vmax = 50√2 = 70.7 kV, so r = 70.7/40 = 1.77 cm and d = 2r ≈ 3.53 cm.
+
+Q 17 | pws | Transmission & Distribution
+What is the empirical formula to calculate the number of strands?
+= 3n (n+1) + 1
+~ In a stranded conductor, each layer has 6 more strands than the one inside it. With n layers around the single central strand, the total is 3n(n + 1) + 1, e.g. 7, 19, 37, 61.
+
+Q 18 | pws | Transmission & Distribution
+The presence of ground causes the line capacitance to
+= Increases by about 0.2%
+~ The earth acts like image conductors below the line (method of images), which slightly increases the line capacitance. For normal conductor heights the increase is very small, of the order of a fraction of a per cent.
+
+Q 19 | pws | Transmission & Distribution
+A conductor is composed of seven identical copper strands each having a radius r, the self GMD of the conductor will be
+= 2.177 r
+~ For 7 strands (one centre strand and six around it), the 49th root of the product of all distances, taking r' = 0.7788r for each strand, gives GMR ≈ 2.177r.
+
+Q 20 | pws | Power System Analysis & Stability
+A 3-phase transmission line of negligible resistance and capacitance has an inductive reactance of 100 ohms per phase. When the sending-end and receiving-end voltages are maintained at 110 kV, the maximum power that can be transmitted will be
+= 121 MW
+~ Pmax = VsVr/X (line voltages, total 3-phase power, at δ = 90°) = 110 × 110/100 = 121 MW.
+
+Q 21 | pws | Transmission & Distribution
+The sag of the conductors of a transmission line is 2.5 m, when the span is 250 m. Now if the height of supporting tower is increased by 25%, the sag will
+= Remain unchanged
+~ Sag = wl²/(8T) depends only on conductor weight, span length and tension. Tower height only changes the ground clearance, not the sag.
+
+Q 22 | pws | Transmission & Distribution
+A 132 kV transmission line has following data: Wt. of conductor = 680 kg/km, Length of span = 260 m, Ultimate strength = 3100 kg, Safety factor = 2, Then the sag of the conductor will be
+= 3.7 m
+~ Working tension T = 3100/2 = 1550 kg and w = 0.68 kg/m. Sag = wl²/(8T) = 0.68 × 260²/(8 × 1550) ≈ 3.7 m.
+
+Q 23 | pws | Transmission & Distribution
+A transmission line has a span of 200 metres between level supports. The conductor has a cross-sectional area of 1·29 cm², weighs 1170 kg/km and has a breaking stress of 4218 kg/cm² with a safety factor 5, then what is the working tension on the conductor
+= 1088 kg
+~ Breaking load = 4218 × 1.29 = 5441 kg. Working tension = 5441/5 ≈ 1088 kg.
+
+Q 24 | pws | Transmission & Distribution
+The propagation constant of a transmission line is given as
+= jω√(LC)
+~ In general γ = √((R + jωL)(G + jωC)). For a lossless line (R = G = 0) this reduces to γ = jω√(LC), i.e. pure phase shift β = ω√(LC) with no attenuation.
+
+Q 25 | pws | Transmission & Distribution
+A transmission line has R, L, G, C distributed parameters per unit length of line. If γ is the propagation constant of the line, which one of the following expressions represents the characteristic impedance of the line
+= (R + jωL)/γ
+~ Zc = √(Z/Y) and γ = √(ZY), with Z = R + jωL and Y = G + jωC. Hence Zc = Z/γ = (R + jωL)/γ (equally γ/Y).
+
+Q 26 | pws | Transmission & Distribution
+Strain type insulators are used
+= Any of (At dead ends or At intermediate anchor towers)
+~ Strain insulators take the full mechanical pull of the conductor. They are used where the line ends (dead ends), at sharp corners or curves, and at intermediate anchor towers, so either of these answers was accepted.
+
+Q 27 | pws | Transmission & Distribution
+The voltage rating of a multiple shell pin type insulator unit cannot be increased beyond a limiting value by increasing the number of shells, because
+= The internal voltage distribution between shells becomes unequal
+~ As more shells are added, the voltage does not divide equally between them. The outer shells take an excessive share and flash over first, so adding shells beyond a limit gives no useful increase in rating. Suspension strings are used for higher voltages instead.
+
+Q 28 | pws | Transmission & Distribution
+In three-unit insulator string, voltage across the lowest unit is 17.5 kV and string efficiency is 84.28%. The total voltage across the string will be equal to
+= 44.25 kV
+~ String efficiency = V/(n × V_lowest), so V = 0.8428 × 3 × 17.5 = 44.25 kV.
+
+Q 29 | pws | Transmission & Distribution
+The equivalent capacitor arrangement of a two-string insulator is shown in the figure. The maximum voltage that each unit can withstand should not exceed 17.5 kV. The line voltage of the complete string is
+= 33 kV
+! img/e19l-q29.png
+~ At the junction, current in the lower unit = current in the upper unit + current in C' = C/8. So V_lower = V_upper(1 + 1/8) = 1.125 V_upper. With V_lower = 17.5 kV, V_upper = 15.56 kV and the total across the string is ≈ 33 kV.
+
+Q 30 | pws | Transmission & Distribution
+If the frequency of a transmission system is changed from 50 Hz to 100 Hz, the string efficiency
+= Remain unchanged
+~ Voltage distribution along a string depends only on the ratio m of shunt (pin-to-earth) capacitance to self-capacitance. Both reactances change in the same proportion with frequency, so the string efficiency stays the same.
+
+Q 31 | pws | Transmission & Distribution
+Two-insulator discs of identical capacitance value C makes up a string for a 22 kV, 50 Hz, single-phase overhead line insulation system. If the pin to earth capacitance is also C, then the string efficiency is
+= 75%
+~ With m = 1, V2 = V1(1 + m) = 2V1, so the total is 3V1. Efficiency = 3V1/(2 × 2V1) = 75%.
+
+Q 32 | pws | Transmission & Distribution
+A string insulator has 4 units. The voltage across the bottom most unit is 30% of the total voltage. Its string efficiency is
+= 83.33%
+~ Efficiency = V/(n × V_bottom) = V/(4 × 0.3V) = 1/1.2 = 83.33%.
+
+Q 33 | pws | Transmission & Distribution
+A suspension type insulator has three units with self-capacitance C and ground capacitance of 0.2 C having a string efficiency of
+= 78%
+~ With m = 0.2: V2 = 1.2V1 and V3 = (1 + 3m + m²)V1 = 1.64V1, so the total is 3.84V1. Efficiency = 3.84/(3 × 1.64) ≈ 78%.
+
+Q 34 | pws | Transmission & Distribution
+Consider the following statements:
+In the case of suspension type insulators, the string efficiency can be improved by
+1. Using a longer cross arm
+2. Using a guard ring
+3. Grading the insulator discs
+4. Reducing the cross-arm length
+Of these statements
+= 1, 2, and 3 are correct
+~ A longer cross-arm lowers the shunt capacitance to the tower (smaller m). Capacitance grading of the discs and a guard (static shielding) ring equalise the voltage across the units. A shorter cross-arm would make the distribution worse.
+
+Q 35 | pws | Transmission & Distribution
+Grading ring is used to equalize the potential distribution across the units of the suspension insulator because it
+= Forms capacitances which help to cancel the charging current from link pins
+~ The guard ring is connected to the line conductor and forms capacitances with the metal links. Charging currents through these capacitances cancel the pin-to-tower charging currents, so every unit carries about the same current and voltage.
+
+Q 36 | pws | Transmission & Distribution
+Single-core cable should have armour made of
+= Non-magnetic but conducting material
+~ The alternating magnetic field around a single-core cable would cause large eddy-current and hysteresis losses in steel armour. So such cables are left unarmoured or given non-magnetic armour (e.g. aluminium or copper wires).
+
+Q 37 | pws | Transmission & Distribution
+The insulation resistance of a single-core cable is 200 MΩ/km. The insulation resistance for 5 km length is
+= 40 MΩ
+~ Insulation resistance R = (ρ/2πl) ln(R/r) varies inversely with length (the leakage paths are in parallel). So R = 200/5 = 40 MΩ.
+
+Q 38 | pws | Transmission & Distribution
+Three insulating materials with breakdown strengths of 250 kV/cm, 200 kV/cm, 150 kV/cm and permittivities of 2.5, 3.0 and 3.5 are used in a single core cable. If the factor of safety for the materials is 5, the location of the materials with respect to the core of the cable will be
+= 2.5, 3.0, 3.5
+~ Working stresses are 50, 40 and 30 kV/cm. For each layer to be fully stressed, εg·r must be constant, so the product εg must decrease outwards. The products are 2.5×50 = 125, 3.0×40 = 120 and 3.5×30 = 105, so the order from the core is 2.5, 3.0, 3.5.
+
+Q 39 | pws | Transmission & Distribution
+Grading of cables
+= Reduces insulation cost and increases current rating
+~ Grading (capacitance or intersheath) makes the dielectric stress more uniform, so the insulation is used more fully. For the same voltage, less insulation thickness is needed; this cuts cost and allows better heat dissipation and hence a higher current rating.
+
+Q 40 | pws | Transmission & Distribution
+The intersheaths in cables are used to
+= Provide proper stress distribution
+~ Intersheaths are metallic layers inside the dielectric held at intermediate potentials. They make the stress across the insulation more uniform (intersheath grading).
+
+Q 41 | pws | Transmission & Distribution
+Consider a 3-core, 3-phase, 50 Hz, 11 kV cable whose conductors are denoted as R, Y and B in the figure. The inter-phase capacitance (C1) between each pair of conductors is 0.2 μF and the capacitance between each line conductor and the sheath is 0.4 μF. The per-phase charging current is
+= 2 A
+! img/e19l-q41.png
+~ Capacitance to neutral per phase = C2 + 3C1 = 0.4 + 0.6 = 1.0 μF. Ic = (11000/√3) × 2π × 50 × 1 × 10⁻⁶ ≈ 2.0 A.
+
+Q 42 | pws | Transmission & Distribution
+For the circuit shown in figure, the capacitance measured between terminals B and Y will be
+= (Cs + 3Cc)/2
+! img/e19l-q42.png
+~ R is joined to the sheath (earth), so B and Y each have Cs + Cc to earth, and these two are in series between B and Y. Adding the direct Cc between B and Y gives Cc + (Cs + Cc)/2 = (Cs + 3Cc)/2.
+
+Q 43 | pws | Transmission & Distribution
+In a test by Murray loop for ground fault on 500 m of cable having a resistance of 1·6 Ω/km, the faulty cable is looped with a sound cable of the same length and area of cross-section. If the ratio of the other two arms of the testing network at balance is 3:1, then what is the distance of the fault from the testing end of cables
+= 250 m
+~ At balance, (loop length − x)/x = 3/1, where the loop length is 2 × 500 = 1000 m. So x = 1000/4 = 250 m from the test end.
+
+Q 44 | pws | Transmission & Distribution
+Dielectric hysteresis loss in a cable varies as
+= (Impressed voltage)²
+~ Dielectric loss P = V²ωC tan δ, so it varies as the square of the applied voltage (and directly with frequency).
+
+Q 45 | pws | Transmission & Distribution
+The loss angle of a cable is δ. The power factor is
+= sin δ
+~ The cable current leads the voltage by φ = 90° − δ. So power factor = cos φ = cos(90° − δ) = sin δ, which is ≈ tan δ for small δ.
+
+Q 46 | pws | Power System Analysis & Stability
+The maximum short-circuit current occurs in the case of
+= Three-phase bolted fault
+~ A symmetrical three-phase fault with zero fault impedance (bolted) is normally the most severe fault, giving the largest fault current. That is why breaker ratings are generally based on it.
+
+Q 47 | pws | Power System Analysis & Stability
+An isolated synchronous generator with transient reactance equal to 0.1 p.u on a 100 MVA base is connected to the high voltage bus through a step-up transformer of reactance 0.1 p.u on a 100 MVA base. The fault level at the bus is
+= 500 MVA
+~ Total reactance up to the HV bus = 0.1 + 0.1 = 0.2 p.u. Fault level = base MVA/X = 100/0.2 = 500 MVA.
+
+Q 48 | pws | Power System Analysis & Stability
+If the positive, negative and zero-sequence reactances of an element of a power system are 0.3, 0.3 and 0.8 p.u respectively, then the element would be a
+= Transmission line
+~ For a static, symmetrical element such as a transmission line, X1 = X2, and X0 is much larger (about 2.5–3.5 times X1) because zero-sequence current returns through the earth and ground wires. Rotating machines have X2 ≠ X1 and a small X0.
+
+Q 49 | pws | Power System Analysis & Stability
+The load currents in short-circuit calculation are neglected because
+1. Short-circuit currents are much larger than load currents
+2. Short-circuit currents are greatly out of phase with load currents.
+Which of these statement(s) is/are correct?
+= 1 alone
+~ Fault currents are many times the load current, so neglecting the prefault load current causes very little error. Statement 2 is not the reason given.
+
+Q 50 | emh | Transformers
+A 10 kVA, 400 V/200 V single-phase transformer with 10% impedance, draws a steady short-circuit current of
+= 250 A
+~ With 10% impedance, Isc = rated current/0.1 = 10 × rated current. On the 400 V side, rated current = 10000/400 = 25 A, so Isc = 250 A (on the 200 V side it would be 500 A).
+
+Q 51 | pws | Power System Analysis & Stability
+The line currents of a 3-phase power supply are
+I_R = 3 + j5 A
+I_Y = 2 + j2 A
+I_B = −2 − j1 A
+The zero-sequence current will be:
+= 1 + j2 A
+~ I0 = (I_R + I_Y + I_B)/3 = [(3 + 2 − 2) + j(5 + 2 − 1)]/3 = (3 + j6)/3 = 1 + j2 A.
+
+Q 52 | pws | Power System Analysis & Stability
+The zero-sequence circuit of the three-phase transformer shown in the figure is
+= Series zero-sequence impedance connected to R, open at both ends: no path from R to r and none to the reference bus G (as shown in the figure)
+! img/e19l-q52.png
+~ The primary is star with an ungrounded neutral, so zero-sequence current cannot flow in the line on that side. The delta secondary lets zero-sequence current circulate inside the delta but not out into its lines. So the zero-sequence network is open on both sides.
+
+Q 53 | pws | Power System Analysis & Stability
+A 3-phase transmission line supplies Δ-connected load Z. The conductor 'c' of the line develops an open circuit fault as shown in figure. The currents in the lines are as shown on the diagram. The +ve sequence current component in line 'a' will be
+= 5.78∠−30°
+! img/e19l-q53.png
+~ Ia1 = (Ia + a·Ib + a²·Ic)/3 = (10∠0° + 10∠300° + 0)/3 = (15 − j8.66)/3 = 17.32∠−30°/3 ≈ 5.77∠−30° A.
+
+Q 54 | pws | Power System Analysis & Stability
+The positive, negative and zero sequence impedances of a solidly grounded system under steady state condition always follow the relations
+= Z1 > Z2 > Z0
+~ Under steady state the positive-sequence impedance includes the full synchronous reactance and is the largest. The negative-sequence impedance is smaller, and in a solidly grounded system the zero-sequence impedance is the smallest.
+
+Q 55 | pws | Power System Analysis & Stability
+The bus admittance matrix of a power system is given as
+[ −j50  +j10  +j5 ]
+[ +j10  −j30  +j10 ]
+[ +j5   +j10  −j25 ]
+the impedance of the line between bus 2 and 3 will be equal to
+= +j0.1
+~ An off-diagonal element is the negative of the line admittance: Y23 = −y23 = +j10, so y23 = −j10 S. The line impedance is z23 = 1/(−j10) = +j0.1.
+
+Q 56 | pws | Power System Analysis & Stability
+The positive-sequence current for a L-L fault of a 2 kV system is 1400 A, and corresponding current for a L-L-G fault is 2220 A. the zero-sequence impedance of the system is
+= 0.5275 Ω
+~ For an L-L fault, I1 = E/(Z1 + Z2). For an L-L-G fault, I1 = E/[Z1 + Z2Z0/(Z2 + Z0)]. Take Z1 = Z2, find Z1 from the L-L current, then solve the L-L-G equation for Z0. Note: with E = 2000/√3 V this standard method gives Z0 ≈ 0.146 Ω, and with E = 2000 V it gives Z0 ≈ 0.253 Ω. APPSC's 0.5275 Ω could not be reproduced.
+
+Q 57 | pws | Power System Analysis & Stability
+At a 220 kV substation of a power system, it is given that the three-phase fault level is 4000 MVA and single-line-to ground fault level is 5000 MVA. Neglect the resistance and the shunt capacitances of the system, then what is the positive sequence driving point reactance at the bus is
+= 12.1 Ω
+~ The three-phase fault level depends only on X1: X1 = V²/MVA = 220²/4000 = 12.1 Ω.
+
+Q 58 | pws | Power System Analysis & Stability
+What will be the sum of (I_B + I_Y) in case of line to line fault, if the fault is occurring in the B and Y lines?
+= 0
+~ In an L-L fault between Y and B, the fault current leaves through one line and returns through the other, so I_B = −I_Y and their sum is zero. Ground is not involved, so there is no zero-sequence current.
+
+Q 59 | pws | Power System Analysis & Stability
+A 3-phase, 3-wire system has a normal voltage of 10·4 kV between the lines. It is supplied by a generator having positive, negative and zero sequence reactances of 0·6, 0·5 and 0·2 Ω per phase respectively. What is the fault current which flows when a line-to-line fault occurs at the generator terminals?
+= 9447.5 A
+~ If = √3·E/(X1 + X2), with E = 10400/√3 ≈ 6000 V. This gives If ≈ 1.732 × 6000/1.1 ≈ 9447 A; the exact value is 10400/1.1 ≈ 9455 A. Zero-sequence reactance plays no part in an L-L fault.
+
+Q 60 | pws | Power System Analysis & Stability
+In case of an unbalanced star-connected load supplied from an unbalanced 3-phase, 3-wire system, load currents will consists of
+= Only Positive-sequence components and Negative-sequence components
+~ In a 3-wire system there is no neutral return, so I_R + I_Y + I_B = 0. The zero-sequence current I0 = (I_R + I_Y + I_B)/3 is therefore always zero.
+
+Q 61 | pws | Generation & Economics
+What is the correct expression for the electrical power developed by a hydroelectric plant in kW?
+= (0.736/75)·wQHη
+~ wQH/75 gives the water power in metric horsepower, with w in kgf/m³, Q in m³/s and H in m. Multiplying by 0.736 kW/hp and by the overall efficiency η gives the electrical output in kW.
+
+Q 62 | pws | Generation & Economics
+Taking the density of water to be 1,000 kg/m³, how much power would be developed by a hydroelectric generator unit, assuming 100% efficiency, with 1.0 m head and 1.0 m³/s discharge?
+= 9.80 kW
+~ P = ρgQH = 1000 × 9.81 × 1 × 1 ≈ 9.8 × 10³ W ≈ 9.8 kW.
+
+Q 63 | pws | Generation & Economics
+If power P available from a hydro-scheme is given by the formula P = 9.81 QH, where Q is the flow rate through the turbine in l/s and H is the head in metres, then P will be in units of
+= W
+~ P = ρgQH. With ρ = 1000 kg/m³ and Q in l/s (= Q/1000 m³/s), the factor 1000 cancels, so P = 9.81·Q·H gives watts.
+
+Q 64 | pws | Generation & Economics
+In a medium or high head hydroelectric power station, a surge tank is provided to
+= Control the pressure variations in the penstock pipes due to sudden load changes
+~ When the load drops suddenly, the turbine gates close and cause water hammer. The surge tank absorbs this rise in pressure and supplies extra water when the load rises suddenly, which protects the penstock.
+
+Q 65 | pws | Generation & Economics
+For harnessing lower variable water heads, the suitable hydraulic turbine with high percentage of reaction and runner adjustable vanes is
+= Kaplan
+~ The Kaplan turbine is an axial-flow reaction turbine with adjustable runner blades. It keeps a high efficiency at low heads and with varying flow.
+
+Q 66 | pws | Generation & Economics
+A hydel power plant of run-off-river type should be provided with pondage, so that the
+= Firm capacity of the plant is increased
+~ Pondage stores water during light-load hours for use at peak hours. This raises the power the plant can guarantee (its firm capacity) above what the minimum river flow alone would give.
+
+Q 67 | pws | Generation & Economics
+In pumped storage hydro power plant, the electrical machine is made to work alternately as generator and motor. The efficiency of the generator working at the same electrical power level is
+= Greater than that as motor
+~ Take the same electrical power P and the same losses L. As a generator, η = P/(P + L). As a motor, η = (P − L)/P, which is always smaller.
+
+Q 68 | pws | Generation & Economics
+Consider the following statements concerning steam power plants:
+1. Maintenance and operating costs are low
+2. Water is required in huge quantity
+3. Requires long time for starting
+4. Handling of coal and disposal of ash can be done easily
+Which of the above statements is/are correct?
+= 2 and 3
+~ Steam plants need large amounts of cooling and feed water, and they take hours to start from cold. Their operating and maintenance costs are high, and handling coal and ash is a major problem, so statements 1 and 4 are false.
+
+Q 69 | pws | Generation & Economics
+Maximum efficiency of modern coal fired steam-raising thermal power plants is restricted to about 0.35, mainly because of
+= High energy loss from turbine exhaust to condenser
+~ About half of the heat in the fuel is rejected as latent heat to the condenser cooling water. This is the largest single loss in the Rankine cycle.
+
+Q 70 | pws | Generation & Economics
+Arrange the following in the correct sequence in which the flue gas passes through them after coming out of the boiler in a thermal power station:
+1. ID Fan
+2. Air preheater
+3. Economiser
+4. Electrostatic precipitator
+Select the answer using the given below codes
+= 3, 2, 4, 1
+~ After leaving the boiler, the flue gas passes through the economiser, then the air preheater, then the ESP for dust removal. The induced-draught fan comes last and pushes the gas to the chimney.
+
+Q 71 | pws | Generation & Economics
+A super critical boiler is one that operates above the pressure and temperature of the following values
+= 218 kg/cm² and 540° C
+~ A supercritical boiler works above the critical pressure of water (about 221 bar, roughly 218–225 kg/cm²), where water turns directly into steam without boiling. Main steam temperatures are around 540 °C or more.
+
+Q 72 | pws | Generation & Economics
+The major function of the condenser is to
+= Reduce the back pressure so that maximum heat energy can be extracted from steam
+~ Condensing the exhaust steam creates a vacuum at the turbine exhaust. This increases the enthalpy drop across the turbine, so more work is obtained, and it also recovers the condensate as feed water.
+
+Q 73 | pws | Generation & Economics
+For a 3-element feed water control in a coal-fired thermal power station, measurements of level of water in the boiler drums is made, so that the water level does not
+= Violate specified upper and lower limits
+~ Three-element control uses drum level, steam flow and feed-water flow. The drum level signal keeps the water between its high and low limits, which prevents water carry-over and overheating of the tubes.
+
+Q 74 | pws | Generation & Economics
+In coal-fired thermal power stations, what are the electrostatic precipitators used for?
+= To collect the dust particles from the flue gases
+~ An ESP charges the fly-ash particles with a high-voltage corona and collects them on earthed plates before the gas goes up the chimney.
+
+Q 75 | pws | Generation & Economics
+The efficiency of a nuclear power plant is less than that of a conventional fuel fired thermal plant because of
+= Low temperature and pressure conditions
+~ Limits on fuel cladding and the reactor limit the steam to lower pressure and temperature, often saturated steam. This lowers the Rankine cycle efficiency.
+
+Q 76 | pws | Generation & Economics
+In the nuclear fission reactions, isotope of uranium used is
+= U235
+~ U-235 is the fissile isotope: it undergoes fission with slow (thermal) neutrons. U-238 is only fertile.
+
+Q 77 | pws | Generation & Economics
+Consider the following statements:
+1. Nuclear fission occurs whenever uranium reacts with a neutron
+2. Nuclear fission is accompanied by the release of neutrons and gamma rays
+3. About 200 MeV of energy is released in the fission of a U235 nucleus
+4. Energy from the fission of U235 nucleus is released mainly as kinetic energy of the neutrons and the energy of gamma radiations
+Which of the above statements are correct?
+= 1, 2, 3 and 4
+~ Each fission of U-235 releases 2–3 neutrons, gamma rays and about 200 MeV of energy. Note: APPSC's key gives all four. By standard textbooks the answer appears to be 2 and 3. Not every uranium–neutron reaction causes fission (U-238 mostly absorbs slow neutrons), and most of the energy (about 165 MeV) appears as kinetic energy of the fission fragments, not of the neutrons.
+
+Q 78 | pws | Generation & Economics
+The radiation shield for a nuclear power reactor for biological safety is provided by having the reactor:
+= Encased by thick concrete wall
+~ The biological shield is a thick wall of high-density concrete around the reactor. It absorbs neutrons and gamma rays and protects the operating staff.
+
+Q 79 | pws | Generation & Economics
+A heavy water reactor
+= Has higher neutron flux which can be produced at a given power level
+~ Heavy water absorbs very few neutrons. A heavy-water-moderated reactor therefore has a good neutron economy and a higher neutron flux, so it can even run on natural uranium.
+
+Q 80 | pws | Generation & Economics
+Tarapur atomic power station has
+= Boiling water reactors
+~ Tarapur units 1 and 2 (1969) are General Electric boiling water reactors, India's first nuclear power units. The later Tarapur units are PHWRs.
+
+Q 81 | pws | Protection & Switchgear
+The operating characteristics of a reactance relay in the complex impedance plane is a
+= Straight line parallel to the X-axis
+~ A reactance relay responds only to X = Z sin θ. On the R-X diagram its boundary is X = constant, a horizontal line parallel to the resistance (horizontal) axis.
+
+Q 82 | pws | Protection & Switchgear
+The plug setting of a negative sequence relay is 0.2 A. the current transformer ratio is 5:1. The minimum value of line to line fault current for the operation of the relay is
+= 1.732 A
+~ The relay operates at a primary negative-sequence current of 0.2 × 5 = 1 A. In an L-L fault I2 = If/√3, so If = √3 × 1 = 1.732 A.
+
+Q 83 | pws | Protection & Switchgear
+Directional overcurrent relays have two exciting coils connected across
+= CT and VT secondaries of the same phase
+~ The current coil is fed from the CT and the voltage (polarising) coil from the VT. The torque depends on the phase angle between the two, which gives the relay its directional property.
+
+Q 84 | pws | Protection & Switchgear
+In distance protection, the relay measures
+= Positive sequence impedance of the line from relay up to the fault point
+~ A distance relay compares voltage with current to measure the impedance up to the fault. With correct connections this equals the positive-sequence impedance of that length of line, so it is proportional to the distance.
+
+Q 85 | pws | Protection & Switchgear
+A 3-phase 11/66 kV delta/star transformer, protected by merz-price scheme has CT ratio of 400/5 on lt side. Ratio of CT on ht side will be equal to
+= 23 : 1
+~ The HV current for 400 A on the LV side is 400 × 11/66 = 66.7 A. The HV CTs are connected in delta, so their phase current must be 5/√3 A. The CT ratio is 66.7/(5/√3) ≈ 115.5/5 ≈ 23 : 1.
+
+Q 86 | pws | Protection & Switchgear
+For protection of parallel feeders fed from one end, the relays required are
+= Non-directional relays at the source end and directional relays at the load end
+~ A fault on one feeder is also fed back through the healthy feeder from the load end. Directional relays at the load end trip only the faulty feeder; time-graded non-directional relays are enough at the source end.
+
+Q 87 | pws | Protection & Switchgear
+The most efficient torque-producing actuating structure for induction-type relay is
+= Induction-cup structure
+~ The induction cup has low inertia and its four-pole magnetic circuit gives a high torque per VA. This makes it the most efficient and fastest induction relay structure.
+
+Q 88 | pws | Protection & Switchgear
+Consider the following statements with reference to protective relays:
+1. The minimum relay coil current at which the relay operates is called pick-up value
+2. The pick-up value of a relay is 7.5 A and fault current is 30 A. therefore plug setting multiplier is 5
+3. An earth fault current is generally lesser than the short-circuit current
+4. Induction relays are used with both ac and dc quantities
+Which of these statements are correct?
+= 1 and 3
+~ PSM = 30/7.5 = 4, not 5, so statement 2 is false. Induction relays need alternating flux and work only on ac, so statement 4 is false.
+
+Q 89 | pws | Protection & Switchgear
+In an inverse definite minimum time, electromagnetic type over current relay, the minimum time feature is achieved because of
+= Saturation of the magnetic circuit
+~ At high currents the relay's iron core saturates, so the torque stops rising. The operating time therefore levels off at a definite minimum value.
+
+Q 90 | pws | Protection & Switchgear
+A distance relay is said to be inherently directional if its characteristics on R-X diagram
+= Is a circle that passes through the origin
+~ The mho characteristic is a circle through the origin, lying in one direction only. It cannot operate for faults behind the relay, so it is inherently directional.
+
+Q 91 | pws | Protection & Switchgear
+For the protection a very long extra high voltage line, the protective relay used is
+= Mho type distance relay
+~ Long EHV lines carry heavy loads and have large power swings. The mho relay covers the smallest area on the R-X diagram, so it is least affected by power swings and load, and it is inherently directional.
+
+Q 92 | pws | Protection & Switchgear
+The short-circuit current of an alternator, in case of line-line fault, depends on its
+= Synchronous reactance
+~ The sustained (steady-state) fault current of an alternator is limited by its synchronous reactance, which is its steady-state positive-sequence reactance.
+
+Q 93 | pws | Protection & Switchgear
+We do not require any protection against prime mover failure in case of
+= Turbo-generator sets
+~ APPSC's key gives turbo-generator sets. Note: many textbooks say reverse-power (motoring) protection is needed especially for steam turbo-generators, because the turbine blades overheat when the steam supply fails, so this key is doubtful.
+
+Q 94 | pws | Power System Analysis & Stability
+A large ac generator supplying power to an infinite bus has a sudden short circuit occurring at its terminals. Assuming the prime mover input and the voltage behind the transient reactance to remain constant immediately after the fault, the acceleration of the generator rotor is
+= Inversely proportional to the moment of inertia of the machine
+~ A terminal fault makes Pe = 0, so the swing equation gives M·d²δ/dt² = Pm. The rotor acceleration is therefore Pm/M, inversely proportional to the inertia.
+
+Q 95 | pws | Protection & Switchgear
+The bias factor S in unit protection of synchronous generators
+= Lies between 0.05 and 0.1 pu
+~ The percentage bias in generator differential protection is kept low, about 5–10%. Both CTs see the same current with no tap changer or magnetising inrush, so a small bias is enough to cover CT mismatch.
+
+Q 96 | pws | Protection & Switchgear
+Consider a stator winding of an alternator with an internal high resistance ground fault. The currents under the fault conditions are as shown in figure. The winding is protected using a differential current scheme with current transformers of ratio 400/5 A as shown. The current through the operating coil is
+= 0.375 A
+! img/e19l-q96.png
+~ The CT secondary currents are 250 × 5/400 = 3.125 A and 220 × 5/400 = 2.75 A. Their difference, 0.375 A, flows through the operating coil.
+
+Q 97 | pws | Protection & Switchgear
+A negative sequence relay is commonly used to protect
+= Alternator
+~ Unbalanced loads and faults set up negative-sequence currents in the alternator. These induce double-frequency currents in the rotor and overheat it, so alternators are given negative-sequence (unbalance) protection.
+
+Q 98 | pws | Protection & Switchgear
+A large-size synchronous generator is protected against overloads by
+= Temperature sensitive relay
+~ Overload in large generators is detected by temperature detectors (RTDs or thermocouples) embedded in the stator slots, which operate temperature-sensitive relays. Overcurrent relays are not used for this.
+
+Q 99 | pws | Protection & Switchgear
+Which one of the following relays has the capability of anticipating the possible major fault in a transformer
+= Buchholz relay
+~ Slow gas build-up from incipient faults operates the Buchholz relay's alarm float before a major fault develops. A heavy fault operates its trip element.
+
+Q 100 | pws | Protection & Switchgear
+To protect the power transformer (Y-Y with neutral grounded) against fault, what type of connection do the CTs have?
+= Δ–Δ connection (Two correct options are available)
+~ CTs are connected in delta on a star winding and in star on a delta winding. For a Y-Y transformer both CT sets are in delta, which also stops zero-sequence currents from external earth faults from operating the relay. APPSC's key notes that two options were accepted.
+
+Q 101 | pws | Protection & Switchgear
+For the protection of transformers, harmonic restraint is used to guard against
+= Magnetising inrush current
+~ The inrush current at switch-on is rich in second harmonic, unlike a fault current. The differential relay uses this harmonic content as a restraint so that it does not trip on inrush.
+
+Q 102 | pws | Protection & Switchgear
+The connections of CTs are opposite to that of transformer windings, so that current in the pilot wires of two are/have
+= Same phase
+~ CTs on the star side of a power transformer are connected in delta and those on the delta side in star. This cancels the 30° phase shift of the transformer, so the secondary currents in the pilot wires are in the same phase and balance under normal conditions.
+
+Q 103 | pws | Protection & Switchgear
+The Buchholz relay protects a transformer from
+= Types of internal faults
+~ The Buchholz relay is a gas-actuated relay fitted in the pipe between an oil-immersed transformer tank and its conservator. Gas or oil surge produced by internal faults (insulation failure, core heating, winding faults) operates it. It cannot sense external faults.
+
+Q 104 | pws | Protection & Switchgear
+While energizing a transformer, to prevent the maloperation of a differentially connected relay, the relay restrained coil is biased with
+= Second harmonic current
+~ The magnetising inrush current has a large second-harmonic component (often 30–60 % of the fundamental). That component is filtered out and fed to the restraining coil, which blocks the relay during energisation.
+
+Q 105 | pws | Protection & Switchgear
+IDMT relays are used to protect the power transformers against
+= Both External short circuits and Overloads
+~ Inverse definite minimum time overcurrent relays give backup protection against sustained overloads and through faults (external short circuits). Internal faults are cleared fast by differential and Buchholz protection.
+
+Q 106 | pws | Protection & Switchgear
+The interrupting time of a circuit breaker is the period between the instant of
+= Energizing of the trip circuit and the arc extinction on an opening operation
+~ Total interrupting (break) time = opening time + arcing time. It runs from the moment the trip coil is energised to the final extinction of the arc.
+
+Q 107 | pws | Protection & Switchgear
+The arc voltage in a circuit breaker is
+= In the phase with the arcing current
+~ The arc behaves essentially as a resistance, so the arc voltage is in phase with the arc current. Its waveform is roughly rectangular and changes sign with the current.
+
+Q 108 | pws | Protection & Switchgear
+In connection with the arc extinction in the circuit breaker, resistance switching is employed. Wherein a resistance is placed in parallel with the poles of the circuit breaker as shown in figure. This process introduces damping in the L-C circuit. For critical damping, the value of 'R' should be equal to
+= 0.5√(L/C)
+! img/e19l-q108.png
+~ A shunt resistor across the contacts damps the L-C circuit, and the restriking voltage transient is critically damped when R = ½√(L/C). A smaller R makes it overdamped (no oscillation).
+
+Q 109 | pws | Protection & Switchgear
+A three-phase breaker is rated 2,000 MVA, 33 kV. Its making current will be
+= 89 kA
+~ Breaking current = 2000/(√3 × 33) = 35 kA (rms). Making current = 2.55 × breaking current = 2.55 × 35 ≈ 89 kA (peak).
+
+Q 110 | pws | Protection & Switchgear
+In a 220 kV system, the inductance and capacitance up to the circuit breaker location are 25 mH and 0.025 μF respectively. The value of resistor required to be connected across the breaker contacts which will give no transient oscillation is
+= 500 Ω
+~ For no transient oscillation (critical damping), R = 0.5√(L/C) = 0.5 × √(0.025/0.025×10⁻⁶) = 0.5 × 1000 = 500 Ω.
+
+Q 111 | pws | Protection & Switchgear
+A 50 Hz, 3-phase synchronous generator has inductance per phase of 15 mH. The capacitance of generator and circuit breaker is 0.002 μF. What is the natural frequency of oscillation?
+= 29 kHz
+~ fn = 1/(2π√(LC)) = 1/(2π√(15×10⁻³ × 0.002×10⁻⁶)) ≈ 29,058 Hz ≈ 29 kHz.
+
+Q 112 | pws | Protection & Switchgear
+The single most important property that makes SF₆ a very efficient medium for circuit breaking is
+= It is highly electronegative in character
+~ SF₆ is strongly electronegative: it captures free electrons to form heavy, slow negative ions. This makes the arc path lose conductivity very quickly near current zero, so the dielectric strength recovers fast.
+
+Q 113 | pws | Protection & Switchgear
+Keeping in view the cost and overall effectiveness, the following circuit breaker is best suited for capacitor bank switching
+= Vacuum
+~ Vacuum breakers recover their dielectric strength very fast and are almost free of restrikes. That makes them the economical choice for the frequent switching of capacitor banks at medium voltage.
+
+Q 114 | pws | Protection & Switchgear
+The making and breaking currents of 3-phase ac circuit breakers in power system are respectively in what form?
+= Instantaneous value, RMS value
+~ Making current is the peak (instantaneous) value of the first major loop, including the DC offset. Breaking current is stated as the rms value at contact separation.
+
+Q 115 | pws | Protection & Switchgear
+A three-phase, 33 kV oil circuit breaker is rated 1200 A, 2000 MVA, 3 s. the symmetrical breaking current is
+= 35 kA
+~ Symmetrical breaking current = MVA/(√3 × kV) = 2000/(√3 × 33) ≈ 35 kA (rms).
+
+Q 116 | pws | Generation & Economics
+The annual load duration curve of a power supply system may be considered as a straight line from 40 MW to 8 MW. The load factor of the system is
+= 60%
+~ For a straight-line load duration curve, average load = (40 + 8)/2 = 24 MW. Load factor = 24/40 = 0.6 = 60%.
+
+Q 117 | pws | Generation & Economics
+An industrial consumer has a load pattern of 2,000 kW, 0.8 lag for 12 hours and 1000 kW unity power factor for 12 hours. The load factor is
+= 0.75
+~ Average load = (2000 × 12 + 1000 × 12)/24 = 1500 kW. Maximum demand is 2000 kW, so load factor = 1500/2000 = 0.75. Power factor does not enter a kW load factor.
+
+Q 118 | pws | Generation & Economics
+A thermal generating station has an installed capacity of 15 MW and supplies a daily load of 10 MW for 12 hours and 5 MW of remaining 12 hours. The plant capacity factor for this station is
+= 0.5
+~ Average load = (10 × 12 + 5 × 12)/24 = 7.5 MW. Plant capacity factor = average load/installed capacity = 7.5/15 = 0.5.
+
+Q 119 | pws | Generation & Economics
+A generating station has a maximum demand of 30 MW, a load factor of 60% and a plant capacity factor of 50%. The reserve capacity of the plant is
+= 6MW
+~ Average load = 0.6 × 30 = 18 MW. Plant capacity = 18/0.5 = 36 MW, so reserve capacity = 36 − 30 = 6 MW.
+
+Q 120 | pws | Generation & Economics
+The power which must be available ever under emergency conditions is known as
+= Firm reserve
+~ Firm power is the power that must be available at all times, even under emergency conditions. The reserve kept to guarantee it is called the firm reserve.
+
+Q 121 | pws | Generation & Economics
+A power plant has a maximum demand of 15 MW. The load factor is 50% and the plant factor is 40%. The operating reserve is
+= 3.75 MW
+~ Average load = 0.5 × 15 = 7.5 MW. Plant capacity = 7.5/0.4 = 18.75 MW, so reserve = 18.75 − 15 = 3.75 MW.
+
+Q 122 | pws | Generation & Economics
+In an interconnected grid system, the diversity factor of the whole system
+= Increases
+~ Interconnection pools many loads whose maximum demands occur at different times. The sum of the individual maximum demands therefore rises relative to the combined maximum demand, so the diversity factor increases.
+
+Q 123 | pws | Generation & Economics
+The annual cost of generating station can be expressed in the form of Rs (A + B × kW + C × kWh), where A, B, C are constants and kW and kWh represent capacity of the station and energy generated per year respectively. The choice between the base-load station and peak-load station basically depends on the fact that
+= Factor B should be less for the peak-load station and factor C should be less for the base-load station
+~ A peak-load station runs only a few hours, so its capital-related cost per kW (B) should be low. A base-load station generates most of the energy, so its running cost per kWh (C) should be low.
+
+Q 124 | pws | Generation & Economics
+In the optimum generator scheduling different power plants, the minimum fuel cost is obtained when
+= The incremental fuel cost of each plant multiplied by its penalty factor is the same
+~ With transmission losses included, the coordination equation is (dFi/dPi) × Li = λ for every plant. Li = 1/(1 − ∂PL/∂Pi) is the penalty factor.
+
+Q 125 | pws | Generation & Economics
+Two generating stations connected to a load centre having capacity of 50 MVA and 75 MVA deliver 100 MW to the load. The incremental fuel cost of plant 1 is 15 + 0.15 P1 and that of the plant 2 is 18 + 0.15 P2. What are the values of P1 and P2, respectively?
+= 60 MW, 40MW
+~ Equal incremental costs: 15 + 0.15P1 = 18 + 0.15P2, so P1 − P2 = 20. With P1 + P2 = 100, P1 = 60 MW and P2 = 40 MW, both within the plant ratings.
+
+Q 126 | pws | Generation & Economics
+A lossless power system has to serve a load of 250 MW. There are two generators (G1 and G2) in the system with cost curves C1 and C2 respectively defined as follows:
+C1(PG1) = PG1 + 0.055 × PG1²
+C2(PG2) = 3PG2 + 0.03 × PG2²
+Where PG1 and PG2 are the MW injections from generator G1 and G2 respectively. Thus, the minimum cost dispatch will be
+= PG1 = 100 MW and PG2 = 150 MW
+~ Equate incremental costs: 1 + 0.11PG1 = 3 + 0.06PG2, with PG1 + PG2 = 250. Then 0.17PG1 = 17, so PG1 = 100 MW and PG2 = 150 MW (λ = 12 Rs/MWh at both).
+
+Q 127 | pws | Generation & Economics
+In terms of power generation and Bmn coefficients, the transmission loss for a two-plant system is
+= P1²B11 + 2P1P2B12 + P2²B22
+~ Kron's loss formula PL = ΣΣ Pm Bmn Pn. For two plants it expands to P1²B11 + 2P1P2B12 + P2²B22, since B12 = B21.
+
+Q 128 | pws | Generation & Economics
+If penalty factor of a plant is unity, its incremental transmission loss is
+= 0.0
+~ Penalty factor L = 1/(1 − ∂PL/∂P). L = 1 only when the incremental transmission loss ∂PL/∂P is zero.
+
+Q 130 | pws | Generation & Economics
+For economic operation, the generator with highest positive incremental transmission loss will operate at
+= The lowest positive incremental cost of production
+~ Each plant runs where (dF/dP) × L = λ. The plant with the largest incremental transmission loss has the largest penalty factor L, so its own incremental cost dF/dP must be the lowest.
+
+Q 131 | emh | DC Machines
+Match the following
+List 1 (Types of motors) | List 2 (Characteristics)
+(A) DC series motor | (1) Constant speed
+(B) DC shunt motor | (2) High starting torque
+(C) 3-phase induction motor | (3) Low starting torque
+(D) Synchronous motor | (4) Poor stability
+= A-2, B-1, C-3, D-4
+~ The DC series motor gives high starting torque and the DC shunt motor runs at nearly constant speed. The squirrel-cage induction motor has comparatively low starting torque. The synchronous motor can pull out of step on load or supply disturbances (stability problem).
+
+Q 132 | pel | Electric Drives
+The type of drive used for a paper mill requiring constant speed operation and flexibility of control is
+= Individual or multi-motor drive
+~ A paper machine has many sections that need their own closely controlled speeds. Separate motors for each section (sectional or multi-motor drive) give that flexibility, which a group drive cannot.
+
+Q 133 | pel | Electric Drives
+For estimation of power rating of an electric drive, its losses can be considered to be proportional to
+= (Power)²
+~ The dominant (copper) losses vary as the square of the current, and current is roughly proportional to load power. This is why the rms power over a duty cycle is used to choose the motor rating.
+
+Q 134 | pel | Electric Drives
+Two adjustable speed dc separately excited motors have maximum speeds of 1000 and 500 rpm. Speed is controlled by variation of field flux. Motor-A drives a load requiring constant developed power over the speed range and Motor-B drives a load requiring constant torque. All losses, including armature resistance and armature reaction may be neglected and magnetic circuit is assumed linear. If the developed power is equal at 500 rpm and armature currents are each 800 A, what will be the armature current at 1000 rpm
+= 1600 A
+~ The armature voltage is fixed, so E is constant and doubling the speed needs half the flux. For the constant-torque motor (B), T = kφIa, so Ia must double: 2 × 800 = 1600 A. The constant-power motor (A) would stay at 800 A, since P = E·Ia with E constant. APPSC's key gives the constant-torque motor's current.
+
+Q 135 | pel | Electric Drives
+An elevator drive is required to operate in
+= Four quadrants
+~ A lift moves up and down (both directions of rotation). In each direction it may motor or brake, depending on whether the cage is heavier or lighter than the counterweight, so it needs all four quadrants.
+
+Q 136 | pel | Electric Drives
+The load torque decreases with the increase in speed in case of
+= Lathes, boring machines, milling machines
+~ Machine tools such as lathes, boring and milling machines are roughly constant-power loads, so T ∝ 1/N. Their torque falls as speed rises.
+
+Q 137 | uti | Illumination, Heating & Welding
+A small assembly shop 16 m long, 10 m wide and 3 m up to trusses is to be illuminated to level of 200 lux. The utilization and maintenance factors are 0.74 and 0.8 respectively. How many number of lamps are required to illuminate the whole area if the lumen output of the lamp selected is 3000 lumens
+= 18
+~ N = E × A/(Φ × UF × MF) = 200 × 160/(3000 × 0.74 × 0.8) = 32000/1776 ≈ 18 lamps.
+
+Q 138 | emh | Induction Machines
+For the same rating, the size of the single-phase induction motor is about ______ that of the corresponding three-phase induction motor
+= 1.5 times
+~ A single-phase motor has pulsating power, a backward field and poorer winding utilisation. Its frame is therefore about 1.5 times that of a 3-phase motor of the same output.
+
+Q 139 | pel | Electric Drives
+The most economical method of electrical braking is
+= Regenerative braking
+~ In regenerative braking the motor acts as a generator and returns the kinetic or potential energy of the load to the supply. Energy is recovered instead of being wasted as heat, as in plugging or dynamic braking.
+
+Q 140 | pel | Electric Drives
+The duty cycle of a motor is
+Load | Duration
+20 kW | 120 s
+10 kW | 120 s
+Stopped | 280 s
+The continuous rating of motor suitable for above application would be
+= 14.14 kW
+~ The rating is the rms power over the cycle. 14.14 kW = √((20² × 120 + 10² × 120)/300) = √200, which counts the 280 s rest as only about 60 s of effective (reduced-cooling) time.
+  Note: APPSC's key gives 14.14 kW; by the plain rms method the answer appears to be √(60000/520) ≈ 10.74 kW with the full rest period counted, or ≈ 15.8 kW if the rest period is ignored.
+
+Q 141 | uti | Illumination, Heating & Welding
+A Lamp gives 1500 C.P. in every direction below the horizontal and no illumination above the horizontal, then how much of the total radiation sent vertically downward by the lamp in lumens.
+= 4710
+~ Total flux below the horizontal = 1500 × 2π ≈ 9425 lm. 4710 lm = 1500 × π, which is the flux within the cone of π steradians (60° on either side of the vertical), i.e. half of the downward flux. The question as printed is not clearly worded.
+
+Q 142 | uti | Illumination, Heating & Welding
+The distances of the screen from the lamp under test and standard lamp when adjusted are 1.6 m and 0.9 m respectively. If the standard lamp be of 80 CP, then what is the CP of the lamp under test
+= 252.84 CP
+~ At photometer balance, I1/d1² = I2/d2². So I = 80 × (1.6/0.9)² = 80 × 3.16 ≈ 252.84 CP.
+
+Q 143 | uti | Electric Traction
+Quadrilateral speed-time curve is the close approximation for
+= Urban service/ Suburban service
+~ Urban and suburban runs are short and have no free-running period: acceleration, coasting and braking. That is well approximated by a quadrilateral speed-time curve. The trapezoidal curve suits main-line service.
+
+Q 144 | pws | Protection & Switchgear
+Neutral earthing is provided for
+= Both Reducing the voltage stress on lines and equipment with respect to earth under various operating and fault conditions and Controlling the earth fault currents for protective relaying
+~ A grounded neutral keeps the healthy-phase voltages near phase value during earth faults and suppresses arcing-ground overvoltages. It also provides a definite earth-fault current path for relays to operate.
+
+Q 145 | pws | Protection & Switchgear
+The method of neutral grounding effects the
+= Zero-sequence network
+~ Neutral grounding impedance Zn appears as 3Zn only in the zero-sequence network. Positive- and negative-sequence currents do not flow through the neutral.
+
+Q 146 | pws | Protection & Switchgear
+What is the reactance of Peterson coil suitable for a 33 kV, 3-phase transmission line having a capacitance to earth of each conductor as 4.5 μF? Assume supply frequency to be 50 Hz.
+= 235.8 Ω
+~ For resonant grounding, XL = 1/(3ωC) = 1/(3 × 314.16 × 4.5×10⁻⁶) ≈ 235.8 Ω.
+
+Q 147 | pws | Protection & Switchgear
+A 230 kV, 3-phase, 50 Hz, 200 km transmission line has a capacitance to earth of 0.02 μF/km per phase. Then what is the inductance of the Peterson coil used for earthing the above system
+= 0.85 H
+~ C = 0.02 × 200 = 4 μF per phase. L = 1/(3ω²C) = 1/(3 × 314.16² × 4×10⁻⁶) ≈ 0.844 ≈ 0.85 H.
+
+Q 148 | pws | Protection & Switchgear
+A 50 Hz overhead line has line to earth capacitance of 1.2 μF. It is desired to use earth fault neutralizer. What is the reactance to neutralize the capacitance of 90% of the length of the line
+= 982.43 Ω
+~ The capacitance to be neutralised is 0.9 × 1.2 = 1.08 μF. XL = 1/(3ωC) = 1/(3 × 314.16 × 1.08×10⁻⁶) ≈ 982.4 Ω.
+
+Q 149 | pws | Protection & Switchgear
+When single line to earth fault occurs on an ungrounded neutral system, the capacitive current in the two healthy phases rises to _________ times the normal value
+= √3
+~ With one line earthed, the other two lines rise to line voltage (√3 × phase voltage) with respect to earth. Their charging currents therefore rise √3 times, and the fault current becomes 3 times the normal per-phase charging current.
+
+Q 150 | pws | Protection & Switchgear
+In Peterson coil grounding, when inductive fault current becomes equal to capacitive current of the system, then
+= XC = 3XL; XL = 3XC
+~ Coil current Vph/XL must equal the capacitive fault current 3Vph/XC, giving XC = 3XL, i.e. XL = XC/3 = 1/(3ωC), where XC is the per-phase capacitive reactance to earth.
+  Note: APPSC's key gives "XC = 3XL; XL = 3XC" (apparently two options accepted); by standard textbooks only XC = 3XL is correct, because XL = 3XC would make the coil current one-ninth of the capacitive fault current.

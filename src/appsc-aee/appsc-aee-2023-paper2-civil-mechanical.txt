@@ -1,0 +1,1442 @@
+# APPSC Assistant Executive Engineers in various Engineering Services (Notification 19/2022), Paper II: Civil & Mechanical Engineering (Common), computer-based test held 22 August 2023 (shift 1).
+# Answers: APPSC final key of 9 November 2023 (APOnline master question paper, correct option ticked). Explanations by Learn with Anil.
+# Deleted by APPSC: 59, 102.
+
+Q 1 | som | Bending & Shear Stresses
+Which of the following statements regarding the assumptions made in the theory of bending is INCORRECT?
+(1) The value of Young's modulus of elasticity is the same in tension and compression.
+(2) The transverse sections which were plane before bending remain plane after bending also.
+(3) The beam is initially straight, and all longitudinal filaments bend into circular arcs with a common centre of curvature.
+(4) The radius of curvature is small compared with the dimensions of the cross-section.
+= 4
+~ Simple bending theory assumes the radius of curvature is LARGE compared with the cross-section dimensions, so statement (4) is the incorrect one; the other three are standard assumptions.
+
+Q 2 | som | Bending & Shear Stresses
+A cantilever of length 2 metres fails when a load of 2 kN is applied at the free end. If the section of the beam is 40 mm (breadth) × 60 mm (depth), find the section modulus of the rectangular cross-section.
+(1) 24,000 mm³
+(2) 36,000 mm³
+(3) 40,000 mm³
+(4) 72,000 mm³
+= 1
+~ For a rectangle Z = bd²/6 = 40 × 60²/6 = 24,000 mm³ (the load and length are not needed for Z).
+
+Q 3 | som | Bending & Shear Stresses
+A steel plate of width 120 mm and thickness 20 mm is bent in the direction of its thickness into a circular arc of radius 10 m. Determine the maximum bending stress induced. Take E (Young's modulus) = 2 × 10⁵ N/mm².
+(1) 150 N/mm²
+(2) 200 N/mm²
+(3) 225 N/mm²
+(4) 320 N/mm²
+= 2
+~ From σ/y = E/R: σ = E·y/R = 2 × 10⁵ × 10/10,000 = 200 N/mm² (y = half the thickness = 10 mm, R = 10,000 mm).
+
+Q 4 | som | Shear Force & Bending Moment
+A 3 m long simply supported beam is loaded with triangular load throughout the length with zero intensity at the left end support to 2 kN/m intensity at the right end support. The maximum bending moment will be at ____________ from the left support.
+(1) 1.50 m
+(2) 1.73 m
+(3) 1.97 m
+(4) 2.22 m
+= 2
+~ For a triangular load rising from zero at A, R_A = wL/6 and the shear wx²/(2L) − wL/6 becomes zero at x = L/√3 = 3/1.732 = 1.73 m, where the bending moment is maximum.
+
+Q 5 | som | Bending & Shear Stresses
+A cantilever of length 2 m fails by bending stress when a load of 2 kN is applied at a free end. If the section of the beam is 40 mm × 60 mm, find the stress at failure.
+(1) 166.67 N/mm²
+(2) 208.98 N/mm²
+(3) 300.56 N/mm²
+(4) 375.23 N/mm²
+= 1
+~ M = 2 kN × 2 m = 4 × 10⁶ N·mm and Z = 40 × 60²/6 = 24,000 mm³, so σ = M/Z = 4 × 10⁶/24,000 = 166.67 N/mm².
+
+Q 6 | som | Columns & Struts
+Which of the following statements regarding the assumptions made in the Euler's column theory on long columns is INCORRECT?
+(1) Initially the column is perfectly straight, and the load is applied axially.
+(2) The column will fail by buckling alone.
+(3) The length of the column is very large as compared with its lateral dimensions.
+(4) The direct stress is very large as compared with the bending stress.
+= 4
+~ Euler's theory assumes the direct (compressive) stress is very SMALL compared with the bending stress at failure, since a long column fails by buckling alone; so (4) is incorrect.
+
+Q 7 | som | Columns & Struts
+What is the crippling load (P) for a column by Euler's formula for end condition 'when both ends are fixed'?
+l = actual length of the column
+E = Young's modulus of the material of the column
+I = Least moment of inertia of the column
+(1) P = 4π²EI/l²
+(2) P = 2π²EI/l²
+(3) P = π²EI/(4l²)
+(4) P = π²EI/l²
+= 1
+~ With both ends fixed the effective length is l/2, so P = π²EI/(l/2)² = 4π²EI/l². π²EI/(4l²) is for one end fixed and the other free.
+
+Q 8 | som | Principal Stresses & Strain Energy
+Tensile stresses at a point across two mutually perpendicular planes are 120 N/mm² and 60 N/mm². Determine the normal stresses on a plane inclined at 30° to the axis of minor stress.
+(1) 98 N/mm²
+(2) 105 N/mm²
+(3) 109 N/mm²
+(4) 180 N/mm²
+= 2
+~ σn = (σ1+σ2)/2 + (σ1−σ2)/2·cos2θ = 90 + 30 × cos60° = 105 N/mm² (equivalently 120cos²30° + 60sin²30° = 90 + 15).
+
+Q 9 | som | Principal Stresses & Strain Energy
+The point of intersection of Mohr's circle on the Y-axis (vertical axis) represents:
+(1) principal normal stress
+(2) normal stress
+(3) principal shear stress
+(4) shear stress
+= 3
+~ The vertical axis of Mohr's circle is the shear-stress axis; APPSC takes the point reached on that axis (top or bottom of the circle, whose ordinate equals the radius) as the maximum or principal shear stress. Points on the horizontal axis give the principal normal stresses.
+
+Q 10 | som | Principal Stresses & Strain Energy
+When a member is subjected to simple shear stress (τ), then the tangential stress (τt) on an oblique plane inclined at an angle θ is _______.
+(1) τt = −τcosθ
+(2) τt = τsinθ
+(3) τt = −τcos2θ
+(4) τt = τsin2θ
+= 3
+~ For pure shear, resolving forces on the oblique plane gives normal stress σn = τsin2θ and tangential stress τt = −τcos2θ (textbook sign convention). So τsin2θ is the normal stress, not the tangential one.
+
+Q 11 | som | Principal Stresses & Strain Energy
+When a member is subjected to a direct stress (σ) in one plane, then the maximum shear stress on an oblique plane which is inclined at an angle θ with the normal cross-section is _______.
+(1) σ
+(2) (σ/2)sin2θ
+(3) σcos²θ
+(4) σ/2
+= 4
+~ The tangential stress is (σ/2)sin2θ. It is greatest at θ = 45°, where it equals σ/2.
+
+Q 12 | som | Principal Stresses & Strain Energy
+Which of the following statements is/are true or false related to Mohr's circle?
+Statement 1: Mohr's circle is a graphical method of finding normal, tangential and resultant stresses on an oblique plane.
+Statement 2: Mohr's circle will be drawn for the case when a body is subjected to two mutually perpendicular principal stresses which are unequal and unlike (i.e. one is tensile and other is compressive).
+(1) Both statements are false.
+(2) Both statements are true.
+(3) Statement 1 is true, and statement 2 is false.
+(4) Statement 2 is true, and statement 1 is false.
+= 2
+~ Mohr's circle is a graphical method for the stresses on any oblique plane. It can be drawn for any 2-D stress state, including unequal principal stresses of unlike sign; the circle then crosses the shear axis.
+
+Q 13 | som | Principal Stresses & Strain Energy
+According to which theory of failure will the failure of a material occur when the maximum principal tensile stress in the complex system reaches the value of the maximum stress at the elastic limit in simple tension or the minimum principal stress reaches the value of the maximum stress at the elastic limit in simple compression?
+(1) Maximum principal stress theory
+(2) Maximum principal strain theory
+(3) Maximum shear stress theory
+(4) Maximum shear strain energy theory
+= 1
+~ This is the statement of Rankine's maximum principal stress theory, in which failure depends only on the extreme principal stresses.
+
+Q 14 | som | Principal Stresses & Strain Energy
+The principal stresses at a point in an elastic material are 200 N/mm² (tensile), 100 N/mm² (tensile) and 50 N/mm² (compressive). If the stress at the elastic limit in simple tension is 200 N/mm², according to the maximum shear stress theory, choose the correct statement from the following.
+(1) Maximum shear stress developed in the material is 100 N/mm².
+(2) Maximum shear stress at the elastic limit in simple tension is 125 N/mm².
+(3) Failure will occur.
+(4) Failure will not occur.
+= 3
+~ τmax = (σ1 − σ3)/2 = (200 − (−50))/2 = 125 N/mm², but the permissible value is 200/2 = 100 N/mm². Since 125 > 100, failure occurs. Options (1) and (2) swap these two values.
+
+Q 15 | som | Principal Stresses & Strain Energy
+Which of the following statements is/are true or false related to the theories of failures, which should be generally used in design?
+S1: The maximum principal stress theory should be used in case of brittle materials such as cast iron.
+S2: The maximum shear stress theory is more suitable for ductile materials.
+S3: The maximum principal strain theory is not used, in general, because it only gives reliable results in particular cases.
+(1) S1 and S2 are true, and S3 is false.
+(2) S1 and S3 are true, and S2 is false.
+(3) Only S2 is true.
+(4) S1, S2 and S3 are true.
+= 4
+~ All three are standard design guidance. Rankine's theory is used for brittle materials and Guest–Tresca for ductile ones. Saint-Venant's strain theory gives reliable results only in particular cases, so it is seldom used.
+
+Q 16 | som | Principal Stresses & Strain Energy
+Maximum strain energy theory used for members subjected to bi-axial stress is also known as _______.
+(1) Saint Venant theory
+(2) Rankine's theory
+(3) Energy of Distortion theory
+(4) Haigh's theory
+= 4
+~ The total (maximum) strain energy theory is Haigh's theory. Saint-Venant's is the maximum strain theory, Rankine's is the maximum principal stress theory, and distortion energy is von Mises' theory.
+
+Q 17 | som | Shear Force & Bending Moment
+A simply supported beam of length 'L' carries a point load 'W' at its mid span is shown in the figure. Calculate the shear force between C and B.
+(1) W/2
+(2) W/4
+(3) WL/4
+(4) WL/8
+= 1
+! img/e23c-q17.png
+~ By symmetry each reaction is W/2, so the shear force between C and B has magnitude W/2 (−W/2 by sign convention). WL/4 is the maximum bending moment, not a shear.
+
+Q 18 | som | Deflection of Beams
+Calculate the maximum deflection of a simply supported beam carrying a point load of 96 kN at midspan. Take span = 6 m and flexural rigidity of beam (EI) = 20,000 kN/m².
+(1) 21.60 mm
+(2) 14.22 mm
+(3) 19.12 mm
+(4) 23.60 mm
+= 1
+~ ymax = WL³/(48EI) = 96 × 6³/(48 × 20,000) = 0.0216 m = 21.60 mm. (EI is printed as kN/m²; its correct unit is kN·m².)
+
+Q 19 | som | Deflection of Beams
+Which of following methods utilises the strain energy at the position of the load acting on the beam to find deflections?
+(1) Double integration method
+(2) Superposition method
+(3) Moment-Area method
+(4) Castigliano's theorem
+= 4
+~ Castigliano's theorem gives the deflection at a load point as the partial derivative of the total strain energy with respect to that load, δ = ∂U/∂P.
+
+Q 20 | som | Deflection of Beams
+The maximum deflection (yc) in a cantilever beam carrying point load 'W' at its free end is given by _______.
+Where l = length of the beam, W = point load, EI = flexural rigidity of the beam.
+(1) yc = Wl²/(2EI)
+(2) yc = Wl³/(2EI)
+(3) yc = Wl²/(3EI)
+(4) yc = Wl³/(3EI)
+= 4
+~ For a cantilever with an end point load, the free-end deflection is Wl³/(3EI). Wl²/(2EI) is the free-end slope.
+
+Q 21 | som | Deflection of Beams
+The deflection (yc) at the mid span of a fixed beam carrying a point load at the mid span is given by ________.
+Where w = point load, l = length of beam, E = Young's modulus of material used in the beam and I = moment of inertia of beam cross-section.
+(1) yc = wl³/(192EI)
+(2) yc = wl⁴/(384EI)
+(3) yc = wl³/(3EI)
+(4) yc = wl³/(64EI)
+= 1
+~ A fixed-fixed beam with a central point load deflects wl³/(192EI), one quarter of the simply supported value wl³/(48EI).
+
+Q 22 | som | Deflection of Beams
+A cantilever beam of length 3 m is carrying a point load of 25 KN at the free end. If the moment of inertia of the beam = 10⁸ mm⁴ and value of E = 2.1 × 10⁵ N/mm², find the deflection at the free end.
+(1) 10.71 mm
+(2) 9.54 mm
+(3) 8.76 mm
+(4) 7.87 mm
+= 1
+~ y = WL³/(3EI) = 25,000 × 3000³/(3 × 2.1 × 10⁵ × 10⁸) = 10.71 mm.
+
+Q 23 | som | Deflection of Beams
+The maximum deflection in a cantilever beam loaded with point load at the free end occurs at:
+(1) fixed end
+(2) free end
+(3) half span
+(4) one-fourth span from the fixed end
+= 2
+~ Deflection is zero at the fixed end and increases along the span, so the maximum Wl³/(3EI) occurs at the free end.
+
+Q 24 | som | Deflection of Beams
+A cantilever beam of length 'L' is loaded with uniformly distributed load 'w' per unit length. If EI is flexural rigidity, then what is the deflection at its free end?
+(1) wL³/3EI
+(2) wL³/6EI
+(3) wL⁴/8EI
+(4) wL⁴/16EI
+= 3
+~ For a cantilever carrying a UDL over its whole length, the free-end deflection is wL⁴/(8EI) and the slope there is wL³/(6EI).
+
+Q 25 | som | Deflection of Beams
+Identify the correct option related to moment-area method by considering the below statements?
+Statement 1: The moment-area method is a semi-graphical procedure that utilises the properties of the area under the bending moment diagram.
+Statement 2: The moment-area method is useful for determining the slope or deflection of a beam at a specified location.
+(1) Both statements are false.
+(2) Both statements are true.
+(3) Statement 1 is true, and statement 2 is false.
+(4) Statement 2 is true, and statement 1 is false.
+= 2
+~ Mohr's moment-area theorems use the area and first moment of area of the M/EI diagram. They are well suited to finding the slope or deflection at a particular point.
+
+Q 26 | som | Deflection of Beams
+Which of the following statements regarding the properties of conjugate beam is INCORRECT?
+(1) A simple support for the real beam remains simple support for the conjugate beam.
+(2) The point of maximum moment for the conjugate beam corresponds to a point of maximum deflection for the real beam.
+(3) The point of zero shear for the conjugate beam corresponds to a point of zero slope for the real beam.
+(4) The length of a conjugate beam is not equal to the length of the actual beam.
+= 4
+~ A conjugate beam always has the same length as the real beam; only its supports change, e.g. fixed becomes free. So (4) is the incorrect statement.
+
+Q 27 | som | Deflection of Beams
+Which of the following statements is/are true related to the assumptions undertaken in order to derive a differential equation of elastic curve for the loaded beam?
+Statement 1: Stress is proportional to strain, i.e. Hooke's law applies. Thus, the equation is valid only for beams that are not stressed beyond the elastic limit.
+Statement 2: The curvature of a beam is always large.
+Statement 3: Any deflection resulting from the shear deformation of the material or shear stresses is neglected.
+(1) Only 3
+(2) 1 and 2
+(3) 1 and 3
+(4) Only 2
+= 3
+~ EI·d²y/dx² = M assumes elastic (Hookean) behaviour, SMALL curvature/slopes and negligible shear deformation. Statement 2 is therefore false.
+
+Q 28 | som | Stress, Strain & Elastic Constants
+Tensile strain along the length of a member is defined as the ratio of ___________.
+(1) increase in length to original length
+(2) decrease in length to original length
+(3) original length to increase in length
+(4) original length to decrease in length
+= 1
+~ Tensile strain = δL/L, the increase in length divided by the original length. Decrease in length over original length is compressive strain.
+
+Q 29 | som | Stress, Strain & Elastic Constants
+Find the minimum diameter of a steel wire which is used to lift a load of 4000 N in the vertical direction if the stress in the rod is not to exceed 102 MN/m².
+(1) 6.73 mm
+(2) 7.06 mm
+(3) 7.91 mm
+(4) 8.43 mm
+= 2
+~ A = P/σ = 4000/102 = 39.2 mm², so d = √(4A/π) = √49.93 = 7.06 mm.
+
+Q 30 | som | Stress, Strain & Elastic Constants
+The correct expression for thermal strain (e) when both ends of the bar are fixed to rigid supports is _______.
+Where α = co-efficient of linear expansion
+T = rise or fall of temperature
+E = Young's modulus of elasticity of material used in a bar.
+(1) e = αT
+(2) e = αTE
+(3) e = α/T
+(4) e = α/(TE)
+= 1
+~ The thermal strain that the rigid supports prevent is e = αT. The resulting thermal stress is σ = αTE, which is option (2) and is a stress, not a strain.
+
+Q 31 | som | Stress, Strain & Elastic Constants
+Identify the point 'P' on the stress-strain curve for mild steel.
+(1) Ultimate stress point
+(2) Upper yield point
+(3) Lower yield point
+(4) Elastic limit
+= 1
+! img/e23c-q31.png
+~ P is the highest point of the curve, after the yield drop and strain hardening. This is the ultimate (maximum) stress, after which necking begins and the curve falls to fracture.
+
+Q 32 | som | Stress, Strain & Elastic Constants
+Which of the following expressions provides total extension (dL) of a uniformly tapering circular rod of diameters D1 and D2 when the rod is subjected to an axial load 'P'?
+L = total length of the rod
+E = Young's modulus
+(1) dL = 2PL/(πE D1 D2)
+(2) dL = 4PL/(πE D1 D2)
+(3) dL = PL/(2πE D1 D2)
+(4) dL = PL/(4πE D1 D2)
+= 2
+~ Integrating 4P·dx/(πE d(x)²) along the linear taper gives dL = 4PL/(πE D1 D2). When D1 = D2 this reduces to the uniform-bar result PL/(AE).
+
+Q 33 | som | Stress, Strain & Elastic Constants
+The strain produced in the body upon applying deforming force, where the change in length takes place, is known as:
+(1) lateral strain
+(2) shear strain
+(3) volumetric strain
+(4) longitudinal strain
+= 4
+~ Longitudinal (linear) strain is the change in length divided by the original length, along the direction of the force. Lateral strain is the change in transverse dimension.
+
+Q 34 | som | Stress, Strain & Elastic Constants
+The ratio of decrease in length to the original length of the body when it is subjected to a certain magnitude of axial force is known as ________.
+(1) Volumetric strain
+(2) Compressive strain
+(3) Tensile strain
+(4) Shear strain
+= 2
+~ An axial compressive force shortens the body. Decrease in length divided by original length is the compressive strain.
+
+Q 35 | som | Shear Force & Bending Moment
+Which of the following represents the correct bending moment diagram for the beam shown in the figure? [Simply supported beam AB of span L carrying a UDL w over the whole span.]
+(1) [Straight line falling from wL/2 at A to −wL/2 at B, zero at L/2]
+(2) [Parabola from zero at A to wL²/8 at L/2 and back to zero at B]
+(3) [Rectangles +P/2 from A to L/2 and −P/2 from L/2 to B]
+(4) [Triangle from zero at A to PL/4 at L/2 and back to zero at B]
+= 2
+! img/e23c-q35.png
+~ For a UDL on a simply supported span, M = (wL/2)x − wx²/2. This is a parabola with maximum wL²/8 at midspan. Diagram (1) is its shear force diagram; (3) and (4) belong to a central point load.
+
+Q 36 | sta | Determinacy & Indeterminate Structures
+Which of the following is a statically determinate structure?
+(1) Double-side overhanging beams
+(2) Fixed beams
+(3) Fixed arches
+(4) Two-hinged arches
+= 1
+~ An overhanging beam on a hinge and a roller has only three reaction components, so the equilibrium equations are enough. Fixed beams, fixed arches and two-hinged arches have redundant reactions and are indeterminate.
+
+Q 37 | som | Stress, Strain & Elastic Constants
+Which of the following is wrongly matched?
+(1) The resistance offered per unit area of body against deformation ----> strain
+(2) The stress induced in a body which is subjected to two forces equal in magnitude and opposite direction ------> compressive stress
+(3) The stress induced in a body which is subjected to two forces equal in magnitude and opposite direction ------> tensile stress
+(4) The property by virtue of which certain materials return back to their original position after the removal of the external force -----> elasticity
+= 1
+~ The internal resistance per unit area against deformation is STRESS, not strain. Strain is the change in dimension divided by the original dimension.
+
+Q 38 | som | Stress, Strain & Elastic Constants
+Determine the change in length of a steel bar which is 4 m long, 30 mm wide and 20 mm thick and is subjected to an axial pull of 30 KN in the direction of its length. Take E = 2 × 10⁵ N/mm².
+(1) 1 mm
+(2) 2.4 mm
+(3) 3 mm
+(4) 3.6 mm
+= 1
+~ δL = PL/(AE) = 30,000 × 4000/(600 × 2 × 10⁵) = 1 mm.
+
+Q 39 | som | Stress, Strain & Elastic Constants
+Find the young's modulus of a brass rod of diameter 25 mm and of length 250 mm which is subjected to a tensile load of 50 KN when the extension of the rod is equal to 0.3 mm.
+(1) 84.88 GN/m²
+(2) 79.24 GN/m²
+(3) 76.54 GN/m²
+(4) 67.78 GN/m²
+= 1
+~ A = π/4 × 25² = 490.9 mm², so E = PL/(Aδ) = 50,000 × 250/(490.9 × 0.3) = 84,883 N/mm² ≈ 84.88 GN/m².
+
+Q 40 | som | Stress, Strain & Elastic Constants
+What do you understand by a stress necessary to cause a non-proportional or permanent extension equal to a defined percentage (0.1% to 0.2%) of gauge length?
+(1) Rupture strength
+(2) Ultimate strength
+(3) Factor of safety
+(4) Proof stress
+= 4
+~ Proof stress (offset yield stress) is the stress that produces a specified permanent set, usually 0.1–0.2% of gauge length. It is used for materials without a clear yield point.
+
+Q 41 | som | Shear Force & Bending Moment
+A beam of 5 m effective span has the left end 'P' as a free end, whereas the right end 'Q' is the fixed supported end. The beam is subjected to a uniformly distributed load of 3kN/m on the whole span. Find the point having the maximum shear force.
+(1) Point 'Q'
+(2) Midpoint of the beam span
+(3) 1 m from the fixed support
+(4) Point 'P'
+= 1
+~ In a cantilever under UDL the shear grows linearly from zero at the free end P to wL = 3 × 5 = 15 kN at the fixed end Q.
+
+Q 42 | som | Shear Force & Bending Moment
+A beam AB of length 'L' is simply supported at the ends A and B and is carrying a uniformly varying load with zero intensity at end A to 'w' kN per unit length at B. The vertical component of support reaction at 'A' is:
+(1) wL kN
+(2) wL/2 kN
+(3) wL/6 kN
+(4) wL/8 kN
+= 3
+~ Total load wL/2 acts at 2L/3 from A. Taking moments about B: R_A·L = (wL/2)(L/3), so R_A = wL/6 (and R_B = wL/3).
+
+Q 43 | som | Shear Force & Bending Moment
+A cantilever of length 'L' fixed at 'A' and carrying a gradually varying load with zero intensity at the free end 'B' to 'w' kN per unit length at the fixed end. Calculate the shear force by taking a section X-X at a distance 'x' from the free end 'B'.
+(1) wx²/(2L) kN
+(2) wx/(2L) kN
+(3) wx²/L kN
+(4) wx/L kN
+= 1
+~ At distance x from B the load intensity is wx/L, so the load on that portion is ½ × x × wx/L = wx²/(2L). This equals the shear force at the section.
+
+Q 44 | som | Torsion, Springs & Cylinders
+A solid shaft of 150 mm diameter is used to transmit torque. Find the maximum torque transmitted by the shaft if the maximum shear stress induced to the shaft is 48 N/mm².
+(1) 29,820.58 N-m
+(2) 31,812.75 N-m
+(3) 42,236.21 N-m
+(4) 47,631.45 N-m
+= 2
+~ T = (π/16)τD³ = (π/16) × 48 × 150³ ≈ 31.81 × 10⁶ N·mm ≈ 31,810 N·m. This matches option (2) within rounding of π.
+
+Q 45 | som | Stress, Strain & Elastic Constants
+The ultimate stress for a hollow steel column which carries an axial load of 1.8 MN is 440 N/mm². If the external diameter of the column is 200 mm, determine the permissible stress. Take factor of safety as 4.
+(1) 98 N/mm²
+(2) 110 N/mm²
+(3) 120 N/mm²
+(4) 132 N/mm²
+= 2
+~ Permissible (working) stress = ultimate stress/factor of safety = 440/4 = 110 N/mm². The load and diameter are needed only to find the internal diameter.
+
+Q 46 | som | Principal Stresses & Strain Energy
+What is the expression for modulus of resilience?
+Where σ = stress induced in the body, E = young's modulus, V = volume of the body
+(1) Modulus of resilience = (σ²/2E)·V
+(2) Modulus of resilience = (σ²/E)·V
+(3) Modulus of resilience = σ²/2E
+(4) Modulus of resilience = σ²/E
+= 3
+~ Modulus of resilience is the strain energy stored per unit volume, σ²/(2E). Multiplying by V gives the total resilience, option (1).
+
+Q 47 | som | Principal Stresses & Strain Energy
+If the load P is applied gradually, then the expression for maximum stress induced in a body is:
+(where A = area of the cross-section)
+(1) σ = 0.5 P/A
+(2) σ = P/A
+(3) σ = 2 P/A
+(4) σ = 2.5 P/A
+= 2
+~ A gradually applied load produces σ = P/A. A suddenly applied load gives twice this, 2P/A.
+
+Q 48 | som | Principal Stresses & Strain Energy
+When a bar is subjected to a sudden load, the expression for maximum strain energy (U) stored in a body when the load is applied suddenly is:
+(P = load applied suddenly
+σ = stress induced by the suddenly applied load
+A = area of the cross-section
+L = length of the bar)
+(1) U = (σ²/E)·AL
+(2) U = (σ²/E)·A
+(3) U = (σ²/2E)·AL
+(4) U = (σ²/2E)·A
+= 3
+~ Strain energy = (σ²/2E) × volume = (σ²/2E)·AL, where for a sudden load σ = 2P/A is the stress that is induced.
+
+Q 49 | som | Stress, Strain & Elastic Constants
+A tensile load of 60 KN is gradually applied to a circular bar of 4 cm diameter and 5m length. If the value of E = 2 × 10⁵ N/mm², determine the stretch in the rod.
+(1) 1.19 mm
+(2) 1.90 mm
+(3) 2.34 mm
+(4) 3.26 mm
+= 1
+~ A = π/4 × 40² = 1256.6 mm², so δ = PL/(AE) = 60,000 × 5000/(1256.6 × 2 × 10⁵) = 1.19 mm.
+
+Q 50 | som | Principal Stresses & Strain Energy
+A steel rod is 2 m long and 50 mm in diameter. An axial pull of 100 kN is suddenly applied to the rod. Calculate the instantaneous stress induced in the rod. Take E = 200 GN/m².
+(1) 98.43 N/mm²
+(2) 101.86 N/mm²
+(3) 110.67 N/mm²
+(4) 125.43 N/mm²
+= 2
+~ For a suddenly applied load σ = 2P/A = 2 × 100,000/(π/4 × 50²) = 200,000/1963.5 = 101.86 N/mm².
+
+Q 51 | som | Stress, Strain & Elastic Constants
+Which of the following statements regarding the modulus of elasticity is INCORRECT?
+(1) The modulus of elasticity is a measure of the stiffness of the material.
+(2) Since the modulus of elasticity is needed for computing deflections of beams and other members, it is an important design value.
+(3) The modulus of elasticity is determined by the binding forces between atoms.
+(4) Materials with lower modulus of elasticity show smaller elastic strain value, resulting from the applied force that compared to materials with higher modulus of elasticity.
+= 4
+~ Strain = σ/E, so for the same stress a material with a LOWER modulus of elasticity shows a LARGER elastic strain, not a smaller one. The other three statements are correct: E measures stiffness, governs deflections, and arises from interatomic bonding forces.
+
+Q 52 | flm | Fluid Properties & Statics
+The devices which are used for measuring the pressure of fluid by balancing the fluid column by the spring or dead weight are _________.
+(1) Mechanical gauges
+(2) Differential manometers
+(3) Piezometer
+(4) Simple manometers
+= 1
+~ Mechanical gauges (Bourdon tube, diaphragm, bellows, dead-weight gauges) balance the fluid pressure against a spring or dead weight. Manometers and piezometers instead balance the pressure against a column of liquid.
+
+Q 53 | flm | Kinematics & Dynamics
+Water is flowing through a pipe of 5 cm diameter under a pressure of 29.43 N/cm² (gauge) and with mean velocity of 2 m/s. Find the total head or total energy per unit weight of the water at a cross-section which is 5 m above the datum line.
+(1) 28.76 m
+(2) 31.21 m
+(3) 35.20 m
+(4) 42.65 m
+= 3
+~ Total head = p/ρg + V²/2g + z = 294300/9810 + 2²/(2 × 9.81) + 5 = 30 + 0.204 + 5 ≈ 35.20 m.
+
+Q 54 | flm | Fluid Properties & Statics
+A rectangular plane surface 2 m wide and 3 m deep lies in water in such a way that its plane makes an angle of 30° with the free surface of water. Determine the position of the centre of pressure when the upper edge is 1.5 m below the free water surface.
+(sin²30° = 1/4, cos²30° = 3/4)
+(1) 2.33 m
+(2) 3.45 m
+(3) 3.98 m
+(4) 4.23 m
+= 1
+! img/e23c-q54.png
+~ The depth of the centroid is h̄ = 1.5 + 1.5 sin30° = 2.25 m, with A = 6 m² and I_G = 2 × 3³/12 = 4.5 m⁴. So h* = h̄ + I_G sin²θ/(A h̄) = 2.25 + 4.5 × 0.25/(6 × 2.25) = 2.33 m below the free surface.
+
+Q 55 | flm | Fluid Properties & Statics
+Which of the following principles states that when pressure is applied to a closed system of fluid, the pressure is transmitted to every part of the fluid and also to the walls of the container in which the fluid is enclosed?
+(1) Bernoulli's principle
+(2) Archimedes' principle
+(3) Newton's second law of motion
+(4) Pascal's principle
+= 4
+~ Pascal's principle (Pascal's law) says that pressure applied to an enclosed fluid is transmitted undiminished to every part of the fluid and to the walls of the container. Hydraulic presses and jacks work on this principle.
+
+Q 56 | flm | Fluid Properties & Statics
+The pressure intensity at a point in a fluid is given as 3.924 N/cm². Find the corresponding height of fluid when the fluid is water.
+Take density of water = 1000 kg/m³, acceleration due to gravity g = 9.81 m/s²
+(1) 3.67 m
+(2) 4.00 m
+(3) 4.44 m
+(4) 5.12 m
+= 2
+~ p = 3.924 N/cm² = 39240 N/m², so h = p/ρg = 39240/(1000 × 9.81) = 4.00 m of water.
+
+Q 57 | flm | Fluid Properties & Statics
+The pressure which is measured with the help of a pressure measuring instrument in which the atmospheric pressure is taken as datum is known as _____.
+(1) Absolute pressure
+(2) Vacuum pressure
+(3) Gauge pressure
+(4) Atmospheric pressure
+= 3
+~ Gauge pressure is measured with atmospheric pressure taken as zero (the datum). Absolute pressure is measured from absolute zero (a perfect vacuum), and vacuum pressure is the amount by which a pressure falls below atmospheric.
+
+Q 58 | flm | Fluid Properties & Statics
+Calculate the gauge pressure at a point 3 m below the free surface of a liquid having a density of 1.53 × 10³ kg/m³; density of water is 1000 kg/m³.
+(1) 29,765 N/m²
+(2) 30,023 N/m²
+(3) 34,328 N/m²
+(4) 45,028 N/m²
+= 4
+~ p = ρgh = 1530 × 9.81 × 3 ≈ 45,028 N/m². The density of water is not needed, because the density of the liquid is given directly.
+
+Q 60 | flm | Fluid Properties & Statics
+A rectangular plate 3 m long and 1 m wide is immersed vertically in water in such a way that its 3 metres side is parallel to the water surface and is 1 metre below it. Find the total pressure on the plate.
+(1) 62.11 kN
+(2) 55.32 kN
+(3) 50.34 kN
+(4) 44.14 kN
+= 4
+~ The plate extends from 1 m to 2 m depth, so its centroid is at h̄ = 1.5 m. Total pressure F = ρg A h̄ = 9810 × (3 × 1) × 1.5 = 44,145 N ≈ 44.14 kN.
+
+Q 61 | flm | Fluid Properties & Statics
+The depth of the centre of pressure (h*) for a vertically immersed surface from the free surface of the liquid is _________.
+Where
+h = Depth of the centre of pressure below free liquid surface
+I_G = Moment of inertia of the immersed surface
+x = Depth of the centre of gravity of the surface from the liquid surface
+θ = Angle at which the immersed surface is inclined with the liquid surface and
+A = Area of the surface
+(1) h* = I_G/(Ah) + h
+(2) h* = I_G/(Ah) − h
+(3) h* = I_G sin²θ/(Ah) + h
+(4) h* = I_G sin²θ/(Ah) − h
+= 1
+~ For a vertical plane surface, h* = I_G/(A h̄) + h̄, where h̄ is the depth of the centroid; the paper writes h̄ as h. The centre of pressure always lies below the centroid. The sin²θ form (option 3) applies to an inclined surface.
+
+Q 62 | flm | Fluid Properties & Statics
+A uniform body of size 3 m long × 2 m wide × 1 m deep floats in water. What is the weight of the body if the depth of immersion is 0.8 m?
+(1) 36,552 N
+(2) 39,012 N
+(3) 47,088 N
+(4) 52,347 N
+= 3
+~ A floating body's weight equals the buoyant force, which is the weight of water displaced. W = 9810 × (3 × 2 × 0.8) = 9810 × 4.8 = 47,088 N.
+
+Q 63 | flm | Fluid Properties & Statics
+The point about which a body starts oscillating when the body is tilted is known as:
+(1) Buoyancy
+(2) Centre of Buoyancy
+(3) Meta-centre
+(4) Meta-centric Height
+= 3
+~ The metacentre is the point about which a floating body starts oscillating when it is given a small tilt. It is where the line of action of the buoyant force in the tilted position meets the body's original vertical axis.
+
+Q 64 | flm | Fluid Properties & Statics
+Identify the correct expression to find the time period (T) of oscillation or rolling of a floating body?
+Where K = radius of gyration, GM = Meta-centric height and g = acceleration due to gravity
+(1) T = 2π √(K²/(GM × g))
+(2) T = 2π √(K/(GM × g))
+(3) T = π √(K²/(GM × g))
+(4) T = π √(K/(GM × g))
+= 1
+~ For small angular oscillations, the restoring moment W·GM·θ acts on the mass moment of inertia (W/g)K². This gives simple harmonic motion with period T = 2π √(K²/(GM·g)).
+
+Q 65 | flm | Kinematics & Dynamics
+Which of the following statements regarding assumptions made in the derivation of Bernoulli's equation is INCORRECT?
+(1) The flow is rotational.
+(2) The flow is incompressible.
+(3) The fluid is ideal.
+(4) The flow is steady.
+= 1
+~ Bernoulli's equation (between any two points) assumes ideal, incompressible, steady and irrotational flow along a streamline. Saying the flow is "rotational" is therefore the incorrect assumption.
+
+Q 66 | emc | Centroid & Moment of Inertia
+The expression to determine the moment of inertia for triangle about the base (I_b) is:
+(where b = width of the triangle and h = height of the triangle)
+(1) bh³/10
+(2) bh³/12
+(3) bh³/36
+(4) bh³/64
+= 2
+~ About its centroidal axis a triangle has I_G = bh³/36. By the parallel-axis theorem, I_base = bh³/36 + (bh/2)(h/3)² = bh³/12.
+
+Q 67 | flm | Kinematics & Dynamics
+Which of the following statements is/are true or false related to orifice meter?
+S1: Orifice meter is a device used for measuring the rate of flow of fluid through a pipe.
+S2: The orifice diameter is kept generally 0.5 times the diameter of the pipe though it may vary from 0.4 to 0.8 times the pipe diameter.
+(1) S1 is true, and S2 is false.
+(2) S1 is false, and S2 is true.
+(3) Both S1 and S2 are true.
+(4) Both S1 and S2 are false.
+= 3
+~ An orifice meter is a cheap flow-measuring device: a thin plate with a sharp-edged hole placed in the pipe. Its orifice diameter is generally 0.5 times the pipe diameter, varying from 0.4 to 0.8 times (Bansal), so both statements are true.
+
+Q 68 | flm | Kinematics & Dynamics
+Which of the following devices is used for measuring the velocity of fluid flow at any point in a pipe or channel?
+(1) Piezometer
+(2) Venturimeter
+(3) Orifice meter
+(4) Pitot tube
+= 4
+~ A Pitot tube converts the kinetic energy at a point into a pressure head, so it measures the local (point) velocity: V = √(2gh). Venturimeters and orifice meters measure the discharge, and a piezometer measures pressure.
+
+Q 69 | flm | Kinematics & Dynamics
+A 30 cm × 15 cm venturimeter is inserted in a vertical pipe carrying water, flowing in the upward direction. A differential mercury manometer connected to the inlet and throat gives a reading of 20 cm. Find the difference of pressure head.
+(1) 221 cm of water
+(2) 252 cm of water
+(3) 300 cm of water
+(4) 312 cm of water
+= 2
+~ The difference of piezometric head is h = x(S_m/S − 1) = 20 × (13.6/1 − 1) = 20 × 12.6 = 252 cm of water.
+
+Q 70 | flm | Kinematics & Dynamics
+Identify the correct relationship between piezometric head, elevation head and pressure head.
+(1) Piezometric head = Elevation head × pressure head
+(2) Piezometric head = Elevation head − Pressure head
+(3) Piezometric head = Elevation head + Pressure head
+(4) Piezometric head = Elevation head / Pressure head
+= 3
+~ Piezometric head is the sum of the pressure head and the elevation (datum) head: p/ρg + z. Adding the velocity head V²/2g to this gives the total head.
+
+Q 71 | flm | Pipe Flow & Boundary Layer
+Hydraulic gradient line is defined as:
+(1) The line which gives the sum of pressure head and datum head of a flowing fluid in a pipe with respect to some reference line
+(2) The line which gives the difference of pressure head and datum head of a flowing fluid in a pipe with respect to some reference line
+(3) The line which gives the difference of pressure head, datum head and kinetic head of a flowing fluid in a pipe with respect to some reference line
+(4) The line which gives the sum of pressure head, datum head and kinetic head of a flowing fluid in a pipe with respect to some reference line
+= 1
+~ The HGL plots the piezometric head (p/ρg + z) along the pipe. Option 4, which also adds the kinetic head, defines the total energy line instead.
+
+Q 72 | flm | Kinematics & Dynamics
+Which of the following statements is/are true or false related to negative pressure at the throat of a venturi meter?
+S1: At the throat of a venturi meter, the velocity is minimum because it has minimum cross-sectional area and consequently the pressure is minimum. Thus, the pressure may be zero or even negative.
+S2: When the negative pressure reaches the value of vapour pressure of the liquid flowing in the pipe, the liquid evaporates. So, the flow becomes discontinuous due to the existed vapour.
+(1) S1 is true, and S2 is false.
+(2) S1 is false, and S2 is true.
+(3) Both S1 and S2 are true.
+(4) Both S1 and S2 are false.
+= 2
+~ S1 is false: because the throat has the smallest area, the velocity there is MAXIMUM (by continuity) and so the pressure is minimum. S2 is true: if the throat pressure falls to the vapour pressure, the liquid vaporises (cavitation) and the flow becomes discontinuous.
+
+Q 73 | flm | Kinematics & Dynamics
+Which of the following statements regarding the assumptions of Euler's equation of motion is INCORRECT?
+(1) The fluid is ideal (non-viscous or no friction losses).
+(2) The velocity of flow is uniform over the section.
+(3) The fluid is incompressible.
+(4) The flow is unsteady.
+= 4
+~ Euler's equation (as integrated to give Bernoulli's equation) assumes an ideal, homogeneous, incompressible fluid with uniform velocity over the section, and STEADY, irrotational flow. "The flow is unsteady" is therefore incorrect.
+
+Q 74 | flm | Kinematics & Dynamics
+A pitot-static tube is used to measure the velocity of water in a pipe. The stagnation pressure head is 8 m and static pressure head is 7 m. Calculate the velocity of flow assuming the co-efficient of tube is equal to 0.98.
+(1) 3.87 m/s
+(2) 4.34 m/s
+(3) 5.21 m/s
+(4) 5.83 m/s
+= 2
+~ h = 8 − 7 = 1 m, so V = Cv √(2gh) = 0.98 × √(2 × 9.81 × 1) = 4.34 m/s.
+
+Q 75 | flm | Turbines & Pumps
+Identify the correct option by considering the below mentioned statements with respect to the moment of momentum equation?
+S1: Moment of momentum equation is applied for the analysis of flow problems in turbines and centrifugal pumps.
+S2: Moment of momentum equation is applied for finding torque exerted by water on sprinkler.
+(1) S1 is true and S2 is false.
+(2) S1 is false and S2 is true.
+(3) Both S1 and S2 are true.
+(4) Both S1 and S2 are false.
+= 3
+~ The moment of momentum equation says that the torque equals the rate of change of angular momentum: T = ρQ(V₂r₂ − V₁r₁). It is used to analyse turbines and centrifugal pumps and to find the torque on lawn sprinklers, so both statements are true.
+
+Q 76 | som | Bending & Shear Stresses
+Consider the following statements regarding the assumptions made in the theory of simple bending.
+S1: The value of Young's modulus of elasticity of material used in beam is same in tension and compression.
+S2: The beam is initially straight and all longitudinal filaments bend into circular arcs with a common centre of curvature
+S3: The radius of curvature is small compared with the dimensions of the beam cross-section
+Choose the appropriate option from the following:
+(1) S1 and S2 are true and S3 is false
+(2) S2 and S3 are true and S1 is false
+(3) Only S2 is false
+(4) All S1, S2, S3 are true
+= 1
+~ Simple bending theory assumes that E is the same in tension and compression, and that an initially straight beam bends into circular arcs with a common centre of curvature. It also assumes the radius of curvature is LARGE compared with the cross-section dimensions, so S3 is false.
+
+Q 77 | som | Bending & Shear Stresses
+A steel plate of width 120mm and of thickness 20mm is bent into a circular arc of radius 10m. Determine the maximum stress induced. Take E = 2×10⁵ N/mm², Moment of inertia, I = 8×10⁴ mm⁴
+(1) 100 N/mm²
+(2) 150 N/mm²
+(3) 200 N/mm²
+(4) 240 N/mm²
+= 3
+~ From σ/y = E/R, σ_max = E·y_max/R = 2×10⁵ × 10/10,000 = 200 N/mm², where y_max is half the 20 mm thickness.
+
+Q 78 | som | Columns & Struts
+Which of the following statements regarding the assumptions made in the Euler's column theory is INCORRECT?
+(1) The direct stress is very large as compared to the bending stress
+(2) The cross-section of the column is uniform throughout its length
+(3) The column will fail by buckling alone
+(4) The column is initially perfectly straight and the load is applied axially
+= 1
+~ Euler's theory assumes the direct (axial) stress is very SMALL compared with the bending stress, so the column fails by buckling alone. The other three options are correct Euler assumptions.
+
+Q 79 | som | Columns & Struts
+What is the relation between effective length (L_e) and actual length (L_a), if the end condition of column is "one end is fixed and other is free"?
+(1) L_e = L_a/2
+(2) L_e = L_a/√2
+(3) L_e = 2L_a
+(4) L_e = L_a
+= 3
+~ A column fixed at one end and free at the other buckles like half of a pin-ended column of twice its length, so L_e = 2L. For comparison, L_e = L for both ends hinged, L/2 for both ends fixed, and L/√2 for one end fixed and the other hinged.
+
+Q 80 | som | Deflection of Beams
+The correct equation to determine the deflection (y) by moment area method is,
+Where, A = Area of B.M diagram, x = Distance of C.G of area
+(1) y = Ax/EI
+(2) y = EI/Ax
+(3) y = 2Ax/EI
+(4) y = Ax/(2EI)
+= 1
+~ Mohr's second moment-area theorem gives the deflection as y = A·x̄/EI. Here A is the area of the BM diagram between the two points and x̄ is the distance of its centroid from the point where the deflection is required.
+
+Q 81 | som | Deflection of Beams
+A Beam 3m long, simply supported at its ends, is carrying a point load 'W' at its mid span. If the slope at the ends of the beam should not exceed 1° (0.01745 radians), find the deflection at the mid span of the beam.
+(1) 15.64 mm
+(2) 17.45 mm
+(3) 18.68 mm
+(4) 20.23 mm
+= 2
+~ The end slope is θ = WL²/16EI and the central deflection is y = WL³/48EI, so y = θL/3. This gives y = 0.01745 × 3000/3 = 17.45 mm.
+
+Q 82 | som | Stress, Strain & Elastic Constants
+A steel rod 150cm long and of diameter 2 cm is subjected to an axial pull of 20kN. If the modulus of elasticity of the material of the rod is 2×10⁵ N/mm², determine the axial stress.
+(1) 93.21 N/mm² (tensile)
+(2) 85.92 N/mm² (tensile)
+(3) 72.55 N/mm² (tensile)
+(4) 63.66 N/mm² (tensile)
+= 4
+~ σ = P/A = 20,000/(π/4 × 20²) = 20,000/314.16 = 63.66 N/mm² (tensile). E and the length are needed only for the elongation, not for the stress.
+
+Q 83 | flm | Kinematics & Dynamics
+Which of the following device is used for measuring the velocity of fluid flow at any point in a pipe or channel?
+(1) Piezometer
+(2) Venturimeter
+(3) Orifice meter
+(4) Pitot tube
+= 4
+~ A Pitot tube measures the local (point) velocity from the rise of liquid caused by stagnation: V = √(2gh). Venturimeters and orifice meters measure the discharge, and a piezometer measures pressure.
+
+Q 84 | flm | Pipe Flow & Boundary Layer
+A sudden change in the slope of the hydraulic line drawn for a straight section of a water pipeline indicates the:
+(1) change in ground slope
+(2) presence of water hammer
+(3) accumulation of sediments
+(4) leakage in pipeline
+= 4
+~ In a straight pipe of uniform size the HGL falls at a constant slope, because head loss per unit length is constant for a constant discharge. A sudden change of slope means the discharge downstream has changed, which indicates a leakage (or a draw-off) at that point.
+
+Q 85 | flm | Kinematics & Dynamics
+Water is flowing through a pipe under a pressure of 2,00,000 N/m² and with the mean velocity of 2 m/s. Find the total head of the water at the cross section which is 4 m above the datum line.
+Take g = 10 m/s².
+(1) 22.2 m
+(2) 24.2 m
+(3) 26.2 m
+(4) 20 m
+= 2
+~ Total head = p/ρg + V²/2g + z = 200,000/(1000 × 10) + 2²/20 + 4 = 20 + 0.2 + 4 = 24.2 m.
+
+Q 86 | flm | Pipe Flow & Boundary Layer
+A Horizontal pipe of constant diameter is carrying a fluid at velocity V. If only frictional losses are considered then
+(1) Pressure head will increase
+(2) Pressure head + Datum head will be constant
+(3) Datum head + Dynamic head will be constant
+(4) Pressure head will be constant
+= 3
+~ In a horizontal pipe the datum head is constant, and with a constant diameter the velocity (dynamic) head is also constant, so their sum stays constant. Friction is taken entirely from the pressure head, which therefore falls along the pipe; this rules out options 1, 2 and 4.
+
+Q 87 | flm | Pipe Flow & Boundary Layer
+In an 8 cm diameter pipe, the minor losses are equal to 5V²/2g. The equivalent length of pipe to account for the minor losses for f = 0.04 is:
+(1) 10 m
+(2) 5 m
+(3) 20 m
+(4) 15 m
+= 1
+~ Set f(L_e/d)(V²/2g) = 5V²/2g, so L_e = 5d/f = 5 × 0.08/0.04 = 10 m.
+
+Q 88 | flm | Pipe Flow & Boundary Layer
+For a given system of pipe, answer the following
+If both pipes are made up of same material and Q₂ = 2 m³/s, then the value of Q₃ will be (neglect all losses other than frictional loss). Consider Pipe 2 and pipe 3 are parallel.
+[Figure: pipe D₁ = 20 cm branches into parallel pipes D₂ = 10 cm and D₃ = 20 cm, which rejoin into pipe D₄ = 30 cm]
+(1) 8 m³/s
+(2) 4 m³/s
+(3) 14.4 m³/s
+(4) 11.31 m³/s
+= 4
+! img/e23c-q88.png
+~ Parallel pipes have equal head loss, and h_f = fLQ²/(12.1d⁵). Taking the same f and length for both pipes, Q ∝ d^2.5, so Q₃ = 2 × (20/10)^2.5 = 2 × 5.657 = 11.31 m³/s.
+
+Q 89 | flm | Pipe Flow & Boundary Layer
+Find the head lost due to friction in a pipe of 300 mm diameter and length 50 m, through which water is flowing at a velocity of 3 m/s using Chezy's formulae.
+[Take C = 60]
+(1) 1.5 m
+(2) 1.825 m
+(3) 1.665 m
+(4) 2.025 m
+= 3
+~ For a circular pipe the hydraulic mean depth is m = d/4 = 0.075 m. Chezy's formula V = C√(mi) gives i = V²/(C²m) = 9/(3600 × 0.075) = 0.0333, so h_f = i × L = 0.0333 × 50 ≈ 1.665 m.
+
+Q 90 | flm | Pipe Flow & Boundary Layer
+Find the loss of head when a pipe of diameter of 200 mm is suddenly enlarged to a diameter of 400 mm. The rate of flow through pipe is 0.25 m³/sec.
+(1) 1.925 m
+(2) 1.816 m
+(3) 0.985 m
+(4) 2.231 m
+= 2
+~ V₁ = 0.25/(π/4 × 0.2²) = 7.958 m/s and V₂ = 0.25/(π/4 × 0.4²) = 1.989 m/s. The loss is h_L = (V₁ − V₂)²/2g = 5.968²/19.62 = 1.816 m.
+
+Q 91 | flm | Pipe Flow & Boundary Layer
+The diameter of circular pipe is suddenly increased by two times. The ratio of loss of energy to the velocity head before expansion is:
+(1) 1/2
+(2) 1/4
+(3) 9/16
+(4) 16/9
+= 3
+~ h_L = (V₁ − V₂)²/2g = (1 − A₁/A₂)² V₁²/2g. Doubling the diameter makes A₁/A₂ = 1/4, so the ratio is (1 − 1/4)² = 9/16.
+
+Q 92 | flm | Pipe Flow & Boundary Layer
+Water is flowing through a horizontal pipe of a diameter of 200 mm, at a velocity of 3 m/s. A circular solid plate of diameter 150 mm is placed in the pipe to obstruct the flow. Find the loss of head due to obstruction in pipe is Cc = 0.62
+(1) 3.311 m
+(2) 3.561 m
+(3) 3 m
+(4) 2.961 m
+= 1
+~ The pipe area is A = 0.031416 m² and the plate area is a = 0.017671 m², so A − a = 0.013745 m². The loss is h = (V²/2g)[A/(Cc(A − a)) − 1]² = 0.4587 × (3.6865 − 1)² ≈ 3.311 m.
+
+Q 93 | flm | Pipe Flow & Boundary Layer
+The water is flowing with the velocity of 1.5 m/s in a pipe length of 2.5km and of diameter 500 mm. At the end of the pipe, a valve is provided. Find the rise in pressure is valve is closed in 25 seconds. Take the value of C = 1460 m/s
+(1) 10 N/cm²
+(2) 18 N/cm²
+(3) 15 N/cm²
+(4) 20 N/cm²
+= 3
+~ 2L/C = 5000/1460 = 3.42 s, which is less than 25 s, so this is gradual closure. Then p = ρLV/t = 1000 × 2500 × 1.5/25 = 150,000 N/m² = 15 N/cm².
+
+Q 94 | flm | Pipe Flow & Boundary Layer
+Select the correct statement(s) for Hydraulic gradient line (HGL) from among the following.
+Statement A: It will always lie below the total energy line in a pipe flow.
+Statement B: It is the line joining the points representing the values of Piezometric head at the various cross-sections of pipe in pipe flow.
+(1) Only statement A
+(2) Only statement B
+(3) Both statements A and B are correct
+(4) Both statements A and B are incorrect
+= 3
+~ The HGL joins the piezometric heads (p/ρg + z) along the pipe. It always lies below the TEL by the velocity head V²/2g, so both statements are correct.
+
+Q 95 | flm | Pipe Flow & Boundary Layer
+Select the correct statement(s) for the total energy line (TEL) from among the following.
+Statement A: It is the line joining the points representing the value of the velocity head + elevation head at the various cross-section of pipe in a pipe flow.
+Statement B: This line always goes down in the direction of flow until and unless energy supplied externally.
+(1) Only statement A
+(2) Only statement B
+(3) Both statements A and B are correct
+(4) Both statements A and B are incorrect
+= 2
+~ Statement A is wrong: the TEL represents pressure head + velocity head + elevation head, and A leaves out the pressure head. Statement B is right: because of losses the TEL always falls in the direction of flow unless energy is added, for example by a pump.
+
+Q 96 | flm | Pipe Flow & Boundary Layer
+What is the condition to obtain the maximum efficiency of transmission through a pipe, where H = head available at the inlet and H_L = frictional head loss?
+(1) H_L = H/2
+(2) H_L = H/3
+(3) H_L = H/4
+(4) H_L = H/5
+= 2
+~ The power transmitted, ρgQ(H − h_f), is maximum when h_f = H/3. The corresponding efficiency is (H − H/3)/H = 66.7%.
+
+Q 97 | flm | Kinematics & Dynamics
+The relation that must hold for the flow to be irrotational is:
+(1) ∂u/∂x = ∂u/∂y
+(2) ∂u/∂y − ∂v/∂x = 0
+(3) ∂u/∂y + ∂v/∂x = 0
+(4) ∂v/∂x = ∂v/∂y
+= 2
+~ The rotation is ω_z = ½(∂v/∂x − ∂u/∂y), so for irrotational flow it must be zero, which means ∂u/∂y − ∂v/∂x = 0. Option 3 is the condition for zero shear strain rate, not zero rotation.
+
+Q 98 | flm | Kinematics & Dynamics
+The diameter of a pipe at sections 1 and 2 are 10 cm and 15 cm, respectively. If the velocity of water flowing through the pipe at section 1 is 5 m/s. Determine the velocity at section 2.
+[Figure: pipe with D₁ = 10 cm, V₁ = 5 m/sec at section 1 and D₂ = 15 cm at section 2]
+(1) 2.22 m/s
+(2) 2.10 m/s
+(3) 2.45 m/s
+(4) 2.62 m/s
+= 1
+~ By continuity, A₁V₁ = A₂V₂, so V₂ = V₁(D₁/D₂)² = 5 × (10/15)² = 2.22 m/s.
+
+Q 99 | flm | Kinematics & Dynamics
+A compressible fluid flows steadily through a duct whose area reduces by 40% from section (1) to section (2). It is further known that the corresponding reduction in density fluid is 15% compared to section (1). The velocity at section (2) is increased by a factor of:
+(1) 2.05
+(2) 2.18
+(3) 1.96
+(4) 1.85
+= 3
+~ For compressible flow, continuity gives ρ₁A₁V₁ = ρ₂A₂V₂. So V₂/V₁ = (ρ₁A₁)/(ρ₂A₂) = 1/(0.85 × 0.60) = 1.96.
+
+Q 100 | flm | Kinematics & Dynamics
+If a liquid enters a pipe of diameter d with a velocity v, what will be its velocity at the exit if the diameter reduces to 0.25d?
+(1) 2v
+(2) 16v
+(3) 8v
+(4) 32v
+= 2
+~ By continuity, V ∝ 1/d², so V₂ = v × (d/0.25d)² = v × 4² = 16v.
+
+Q 101 | flm | Kinematics & Dynamics
+Two pipes, each of diameter d having same fluid velocity v, converge to form a pipe of diameter D. What should be the relation between d and D such that the flow velocity in the third pipe becomes one-third of that in each of the two pipes?
+(1) D² = 6d²
+(2) D² = 8d²
+(3) D² = 12d²
+(4) D² = 5d²
+= 1
+~ By continuity, 2 × (π/4)d² × v = (π/4)D² × (v/3), so D² = 6d².
+
+Q 103 | flm | Kinematics & Dynamics
+A stream function is given by ψ = 5x – 6y. Calculate the velocity components in x and y directions.
+(1) 6 units/sec, 5 units/sec
+(2) 5 units/sec, 6 units/sec
+(3) 5 units/sec, 7 units/sec
+(4) 7 units/sec, 5 units/sec
+= 1
+~ u = −∂ψ/∂y = −(−6) = 6 units/s and v = ∂ψ/∂x = 5 units/s (in magnitude), so the components are 6 and 5.
+
+Q 104 | flm | Kinematics & Dynamics
+Which of the following is the use of flow net analysis in fluid mechanics?
+(1) To determine the surface tension of flowing fluid
+(2) To determine viscosity for given boundary of flow
+(3) To design hydraulic structure
+(4) To determine porosity of structure
+= 3
+~ A flow net gives seepage quantity, uplift pressure and exit gradient below dams and weirs, which are needed to design hydraulic structures. It says nothing about surface tension, viscosity or porosity.
+
+Q 105 | flm | Kinematics & Dynamics
+Select the correct option regarding flow net from among the following.
+Statement 1: Flow net is changed if boundary conditions are changed.
+Statement 2: It helps to determine the quantity of seepage.
+(1) Statement 1 is true and statement 2 is false.
+(2) Statement 1 is false and statement 2 is true.
+(3) Both statements 1 and 2 are true.
+(4) Both statements 1 and 2 are false.
+= 3
+~ A flow net depends only on the boundary geometry, so a change in boundaries changes the flow net. It is also used to find seepage, q = kH(Nf/Nd), so both statements are true.
+
+Q 106 | flm | Kinematics & Dynamics
+A fluid flow is given by V = 8x³i − 10x²yj. Find the shear strain rate.
+(1) −5xy
+(2) −10xy
+(3) −15xy
+(4) −12xy
+= 2
+~ Shear strain rate = ½(∂v/∂x + ∂u/∂y) = ½(−20xy + 0) = −10xy.
+
+Q 107 | flm | Kinematics & Dynamics
+A beaker contains water up to a certain height as shown. If the water is allowed to get discharged through a small pipe (of a uniform diameter), what type of flow will it be in the pipe?
+(1) Steady and uniform
+(2) Unsteady and uniform
+(3) Steady and non-uniform
+(4) Unsteady and non-uniform
+= 2
+! img/e23c-q107.png
+~ As the beaker drains, the head H falls, so the outlet velocity changes with time (unsteady). Because the pipe has a uniform diameter, the velocity is the same along its length at any instant (uniform).
+
+Q 108 | flm | Kinematics & Dynamics
+Consider the following parameters related to fluid flow.
+1. Vorticity
+2. Velocity potential
+3. Stream function
+Which of the given parameters exist both in rotational and irrotational flows?
+(1) 1 and 2
+(2) 2 and 3
+(3) 1 and 3
+(4) 1, 2 and 3
+= 3
+~ The stream function exists for any 2-D flow that satisfies continuity, rotational or not. The velocity potential exists only for irrotational flow. APPSC's key also counts vorticity, which is defined for any flow (it is simply zero in irrotational flow).
+
+Q 109 | flm | Pipe Flow & Boundary Layer
+An oil of viscosity 0.25 stokes flows through a pipe diameter of 10 cm. The flow is critical at a velocity of:
+(1) 0.5 m/s
+(2) 0.72 m/s
+(3) 0.68 m/s
+(4) 5 m/s
+= 1
+~ Critical flow is at Re = 2000. V = Re·ν/D = 2000 × 0.25×10⁻⁴ / 0.1 = 0.5 m/s.
+
+Q 110 | flm | Kinematics & Dynamics
+A plane flow has velocity components u = x/T₁, v = 3y/T₂ and w = 0 along x, y, z directions, respectively, where T₁ and T₂ are NOT equal to zero, and are constants having the dimension of time. The given flow exists if:
+(1) T₂ = T₁
+(2) T₂ = −T₁
+(3) T₂ = −2T₁
+(4) T₂ = −3T₁
+= 4
+~ The flow must satisfy continuity: ∂u/∂x + ∂v/∂y = 1/T₁ + 3/T₂ = 0, which gives T₂ = −3T₁.
+
+Q 111 | flm | Kinematics & Dynamics
+Which of the following stream functions ψ is a possible irrotational flow field?
+(1) Ψ = y² – x²
+(2) Ψ = A sin(xy)
+(3) Ψ = Ax²y²
+(4) Ψ = Ax + By²
+= 1
+~ A flow is irrotational if ψ satisfies Laplace's equation. For ψ = y² − x²: ∂²ψ/∂x² + ∂²ψ/∂y² = −2 + 2 = 0. None of the other functions gives zero.
+
+Q 112 | flm | Kinematics & Dynamics
+For the following flows, determine the components of rotation about the z axes.
+U = y²   V = −3x
+(1) (−3 − 2y)/2
+(2) (−2 − 3y)/2
+(3) (−3 − 2x)/2
+(4) (−2 + 3y)/2
+= 1
+~ ωz = ½(∂V/∂x − ∂U/∂y) = ½(−3 − 2y).
+
+Q 113 | flm | Kinematics & Dynamics
+Select the correct option with respect to the following statements for rotation in fluid.
+Statement A: A flow is rotational if fluid elements undergo rotation about their axis while flowing along streamlines.
+Statement B: The flow is rotational when its vorticity vector is non-zero in some of its regions.
+(1) Only statement A is correct.
+(2) Only statement B is correct.
+(3) Both the statements A and B are correct.
+(4) Both the statements A and B are incorrect.
+= 3
+~ Rotational flow means fluid particles spin about their own axes as they move. This is the same as a non-zero vorticity (vorticity = 2 × angular velocity) in the region, so both statements are correct.
+
+Q 114 | flm | Kinematics & Dynamics
+The velocity along the centreline of a nozzle of length L is given by V = 2t[1 − x/(2L)]². Where V = velocity in m/s, t = time in seconds and x = distance from inlet to nozzle. Find the local acceleration when t = 3s, x = 0.5 m, and L = 0.8 m.
+(1) 0.945 m/s²
+(2) 0.855 m/s²
+(3) 0.90 m/s²
+(4) 0.785 m/s²
+= 1
+~ Local acceleration = ∂V/∂t = 2[1 − x/(2L)]² = 2(1 − 0.5/1.6)² = 2 × 0.6875² ≈ 0.945 m/s².
+
+Q 115 | flm | Kinematics & Dynamics
+Two velocity components are given, find the third component such that they satisfy the continuity equation
+u = x³ + y² + 2z², v = −x²y – yz – xy, w = ?
+(1) xy + z² – 2x²y
+(2) xz + z²/2 – 2x²z
+(3) xy + z²/2 – 2x²z
+(4) xz + z² – 2x²y
+= 2
+~ ∂u/∂x + ∂v/∂y = 3x² − x² − z − x = 2x² − z − x, so ∂w/∂z = −2x² + z + x. Integrating gives w = xz + z²/2 − 2x²z (+ any f(x, y)).
+
+Q 116 | flm | Kinematics & Dynamics
+In a streamline steady flow, A and B on streamline are 1 m apart and the flow velocity varies uniformly from 2 m/s to 5 m/s. What is the acceleration of fluid at B?
+(1) 3 m/s²
+(2) 6 m/s²
+(3) 9 m/s²
+(4) 15 m/s²
+= 4
+~ In steady flow only convective acceleration acts: a = V(dV/ds). At B, a = 5 × (5 − 2)/1 = 15 m/s². (The options print "m/s^s", a misprint for m/s².)
+
+Q 117 | flm | Kinematics & Dynamics
+Vorticity is given as :
+(1) equal to rotation
+(2) 2 times the rotation
+(3) 1.5 times the rotation
+(4) 3 times the rotation
+= 2
+~ Rotation is ωz = ½(∂v/∂x − ∂u/∂y) and vorticity is Ω = ∂v/∂x − ∂u/∂y, so vorticity = 2 × rotation.
+
+Q 118 | flm | Fluid Properties & Statics
+An open circular tank of 20 cm diameter and 100 cm long contains water up to a height of 60 cm. The tank is rotated about its vertical axis at 300 rpm. Find the depth of parabola formed from the free surface of water?
+(1) 50.28 cm
+(2) 48.8 cm
+(3) 54.22 cm
+(4) 59.6 cm
+= 1
+~ ω = 2π × 300/60 = 31.42 rad/s, so Z = ω²R²/(2g) = 31.42² × 0.1²/(2 × 9.81) ≈ 0.503 m ≈ 50.3 cm.
+
+Q 119 | flm | Turbines & Pumps
+The correct sequence in the direction of the flow of water for installation in a hydropower plant is:
+(1) reservoir, surge tank, turbine, penstock
+(2) reservoir, penstock, surge tank, turbine
+(3) reservoir, turbine, penstock, surge tank
+(4) reservoir, turbine, surge tank, penstock
+= 2
+~ Water leaves the reservoir, goes down the penstock to the turbine, and a surge tank near the turbine end absorbs water-hammer surges. Of the options given, only (2) has the reservoir first and the turbine last. In most layouts the surge tank actually sits at the head of the penstock, but "reservoir, surge tank, penstock, turbine" is not one of the choices.
+
+Q 120 | flm | Pipe Flow & Boundary Layer
+For maximum transmission of power through a pipeline with total head H, the head lost due to friction (hf) is given as:
+(1) 0.25H
+(2) 0.67H
+(3) 0.5H
+(4) 0.33H
+= 4
+~ Power delivered is P = ρgQ(H − hf). Setting dP/dV = 0 gives hf = H/3 ≈ 0.33H, and the maximum efficiency is then 66.7%.
+
+Q 121 | flm | Turbines & Pumps
+Match the turbines in List I their specific speeds in List – II.
+(A) Francis | (1) 10-35
+(B) Kaplan | (2) 35-60
+(C) Pelton (one jet) | (3) 60-300
+(D) Pelton (two jets) | (4) 300-1000
+(1) A-1, B-2, C-3, D-4
+(2) A-2, B-3, C-4, D-1
+(3) A-3, B-4, C-1, D-2
+(4) A-4, B-1, C-3, D-2
+= 3
+~ The usual specific speed ranges (SI) are: Pelton with a single jet 10–35, Pelton with two or more jets 35–60, Francis 60–300 and Kaplan 300–1000.
+
+Q 122 | flm | Pipe Flow & Boundary Layer
+A pipe of diameter 200 mm is carrying water with a velocity of 2.5 m/s for transmission of power. If the head available at outlet is 400 m, find the power at the outlet of the pipe.
+[Take ρ = 1000 kg/m³, g = 10 m/s²]
+(1) 296 kW
+(2) 302 kW
+(3) 314 kW
+(4) 323 kW
+= 3
+~ Q = (π/4)(0.2)² × 2.5 = 0.0785 m³/s. P = ρgQH = 1000 × 10 × 0.0785 × 400 ≈ 314 kW.
+
+Q 123 | flm | Turbines & Pumps
+In a hydraulic machine, the moment of momentum of water is reduced by 12 kNm, when the machine is rotating at 600 rpm. The power developed is:
+(1) 754 kW
+(2) 762 kW
+(3) 725kW
+(4) 789 kW
+= 1
+~ The torque equals the change in moment of momentum, so P = Tω = 12 × (2π × 600/60) = 12 × 62.83 ≈ 754 kW.
+
+Q 124 | flm | Turbines & Pumps
+Select the correct option with respect to the following statements.
+Statement 1: In impulse turbines, pressure change occurs only in the nozzles of the machine. The pressure of liquid does not change while flowing through the rotor of the machine.
+Statement 2: The pressure of liquid changes while it flows through the rotor of the machine in reaction turbines.
+(1) Statement 1 is true and statement 2 is false.
+(2) Statement 1 is false and statement 2 is true.
+(3) Both statements 1 and 2 are true.
+(4) Both statements 1 and 2 are false.
+= 3
+~ In an impulse turbine the whole pressure drop happens in the nozzle and the runner works at atmospheric pressure. In a reaction turbine the pressure keeps falling as water passes through the runner, so both statements are true.
+
+Q 125 | flm | Turbines & Pumps
+Match the following.
+(A) Nozzle size | (1) Affects the penetration capability of a water jet.
+(B) Pressure | (2) Determines the primary factor that affects the impact force of a water jet.
+(C) Velocity | (3) Caused by pressure fluctuations in water jet applications
+(D) Cavitation erosion | (4) Influences the impact force of a water jet when decreased
+(1) A-4, B-1, C-2, D-3
+(2) A-4, B-1, C-3, D-2
+(3) A-1, B-4, C-2, D-3
+(4) A-1, B-2, C-3, D-4
+= 4
+~ APPSC's key matches A-1, B-2, C-3, D-4: nozzle size governs how far the jet penetrates, pressure sets the jet force, velocity changes cause pressure fluctuations, and cavitation erosion lowers the effective impact force. The wording of this item is loose. Note that by physics cavitation erosion is caused by pressure fluctuations (3), so the key is best taken simply as APPSC printed it.
+
+Q 126 | flm | Turbines & Pumps
+A jet of water 75 mm in diameter having velocity of 20 m/s strikes a series of the flat plates arranged around the periphery of a wheel such that each plate appears successively before the jet. If the plates are moving at a velocity of 5 m/s, compute the work done per second on the plate.
+(1) 6430 Nm/s
+(2) 6980 Nm/s
+(3) 6630 Nm/s
+(4) 6280 Nm/s
+= 3
+~ For a series of plates the whole jet flow is used: F = ρaV(V − u) and work/s = F × u. a = (π/4)(0.075)² = 0.004418 m², so work/s = 1000 × 0.004418 × 20 × 15 × 5 ≈ 6627 Nm/s ≈ 6630 Nm/s.
+
+Q 127 | flm | Turbines & Pumps
+A jet of oil of relative density of 0.8 and of area 0.03 m² issues at 8.5 m/s. If it strikes normally on a stationary plate, the force exerted on the plate is:
+(1) 1734 N
+(2) 1619 N
+(3) 1829 N
+(4) 1698 N
+= 1
+~ F = ρaV² = 800 × 0.03 × 8.5² = 1734 N.
+
+Q 128 | flm | Turbines & Pumps
+Water is flowing through a pipe at the end of which a nozzle is fitted. The diameter of the nozzle is 100 mm, and the head of water at the centre of the nozzle is 100 m. Find the force exerted by the jet of water on a fixed vertical plate. The coefficient of velocity is given as 0.95.
+(1) 14.5 kN
+(2) 21 kN
+(3) 18.3 kN
+(4) 13.9 kN
+= 4
+~ V = Cv√(2gH) = 0.95 × √(2 × 9.81 × 100) = 42.08 m/s. F = ρaV² = 1000 × (π/4)(0.1)² × 42.08² ≈ 13.9 kN.
+
+Q 129 | flm | Turbines & Pumps
+A centrifugal pump delivers water at the rate 50 litres/sec against a total head of 40 m. The power required to drive the pump is:
+(1) 12 kW
+(2) 15.2 kW
+(3) 19.6 kW
+(4) 22.8 kW
+= 3
+~ Assuming 100% efficiency, P = ρgQH = 1000 × 9.81 × 0.05 × 40 = 19.62 kW ≈ 19.6 kW.
+
+Q 130 | flm | Turbines & Pumps
+A centrifugal pump transfers energy from ______.
+(1) rotor to fluid
+(2) fluid to rotor
+(3) draft to rotor
+(4) rotor to draft
+= 1
+~ A pump is a power-absorbing machine: the impeller (rotor), driven by a motor, passes energy to the fluid as pressure and kinetic energy. A turbine works the other way, from fluid to rotor.
+
+Q 131 | flm | Turbines & Pumps
+Water is to be pumped out of a deep well under a total head of 90 m. A number of identical pumps of design speed 1000 rpm and specific speed 900 rpm with a rated capacity of 144 l/s are available. The number of pumps required will be:
+(1) 2
+(2) 3
+(3) 4
+(4) 5
+= 2
+~ Ns = N√Q/H^(3/4), so 900 = 1000√144/H^(3/4) and the head per pump is H ≈ 31.6 m (with Q in l/s). The number of pumps in series = 90/31.6 ≈ 2.85, so 3 pumps are needed.
+
+Q 132 | flm | Turbines & Pumps
+A centrifugal pump with radial vanes tips at the outlet has an impeller of 100 mm outer diameter. If the rotative speed is 3000 rpm and manometric efficiency is 0.8, then what is the net head developed?
+(1) 10 m
+(2) 20 m
+(3) 40 m
+(4) 15 m
+= 2
+~ With radial vanes at outlet, Vw2 = u2 = π × 0.1 × 3000/60 = 15.71 m/s. Hm = ηman × u2²/g = 0.8 × 15.71²/9.81 ≈ 20 m.
+
+Q 133 | flm | Turbines & Pumps
+A centrifugal pump with 1.2 m diameter runs at 200 rpm and pumps 1880 l/s, the average lift being 6 m. The angle that the vanes make at exit with the tangent to the impeller is 26°, and the radial velocity of flow is 2.5 m/s. Determine the manometric efficiency.
+(1) 69%
+(2) 82%
+(3) 63%
+(4) 55%
+= 3
+~ u2 = π × 1.2 × 200/60 = 12.57 m/s and Vw2 = u2 − Vf/tan 26° = 12.57 − 2.5/0.4877 = 7.44 m/s. ηman = gHm/(Vw2·u2) = 9.81 × 6/(7.44 × 12.57) ≈ 0.63 = 63%.
+
+Q 134 | flm | Turbines & Pumps
+A circular pump delivers 1000 l/min at 2000 rpm against total head of 50 m, and requires 32 BHP for operation. If the speed is reduced to 1000 rpm, the discharge and head developed will be:
+(1) 500 l/min and 25 min
+(2) 500 l/min and 12.5 min
+(3) 250 l/min and 25 min
+(4) 250 l/min and 12.5 min
+= 2
+~ By the affinity laws for the same pump, Q ∝ N and H ∝ N². Halving the speed gives Q = 500 l/min and H = 50/4 = 12.5 m. ("min" in the options is a misprint for m.)
+
+Q 135 | flm | Turbines & Pumps
+A centrifugal pump delivers a manometric head of 12 m when pumping a liquid of relative density 0.8. If all other factors remain the same but the liquid has a relative density of 1, then the new manometric head would be:
+(1) 10.6 m
+(2) 10.2 m
+(3) 9.6 m
+(4) 9.2 m
+= 3
+~ APPSC's key converts the head to water: 12 × 0.8/1 = 9.6 m. Note: APPSC's key gives (3). By standard textbooks the head developed by a centrifugal pump, in metres of the liquid pumped, does not depend on density (H = Vw2·u2/g), so it would stay 12 m, which is not among the options. Only the pressure rise (and power) scale with density.
+
+Q 136 | flm | Turbines & Pumps
+Find the number of pumps required to pump from water from deep well under a total head of 89m. All the pumps are identical and are running at 800 rpm.The specific speed of each pump is 25 while the rated capacity of each pump is 0.16 m³/s.
+(1) 2
+(2) 3
+(3) 4
+(4) 5
+= 2
+~ The head per pump is H = (N√Q/Ns)^(4/3) = (800 × √0.16/25)^(4/3) = 12.8^(4/3) ≈ 29.9 m. The number of pumps in series = 89/29.9 ≈ 2.97, so 3 pumps are needed.
+
+Q 137 | flm | Turbines & Pumps
+Select the correct option with respect to the following statements.
+Statement 1: Pumps operating in parallel boost the discharge, whereas pumps operating in series boost the head.
+Statement 2: Pumps operating in parallel boost the head, whereas pumps operating in series boost the discharge.
+Statement 3: Both, pumps operating in parallel and pumps operating in series, boost the discharge.
+Which of the following statements is/are correct?
+(1) Only 2
+(2) Only 2 and 3
+(3) 1, 2 and 3
+(4) Only 1
+= 4
+~ In series the same flow passes through every pump and the heads add, so series pumps are used for high head. In parallel the discharges add at the same head, so parallel pumps are used for large discharge. Only statement 1 is correct.
+
+Q 138 | flm | Turbines & Pumps
+Select the correct option with respect to the following statements.
+Statement A: Centrifugal pumps do not come under rotodynamic pumps.
+Statement B: Roto-dynamic pumps must have to be centrifugal rather than centripetal, from the very basic principles of hydrodynamics. Also, the stages are in series.
+(1) Only statement A is correct.
+(2) Only statement B is correct.
+(3) Both statements A and B are correct
+(4) Both statements A and B are incorrect
+= 2
+~ Centrifugal pumps are the most common rotodynamic pumps, so A is false. A pump must raise pressure, and outward (centrifugal) flow does this through the centrifugal head, so APPSC accepts B, with multistage pumps having their stages in series.
+
+Q 139 | flm | Turbines & Pumps
+Match the machines in List-1 with the respective associated terms in List-2.
+(A) Centrifugal pump | (a) Percent slip
+(B) Reciprocating pump | (b) Bucket
+(C) Francis turbine | (c) Guide blade
+(D) Pelton wheel | (d) Volute chamber
+(1) A-d, B-c, C-a, D-b
+(2) A-d, B-a, C-c, D-b
+(3) A-b, B-c, C-a, D-d
+(4) A-b, B-a, C-c, D-d
+= 2
+~ The volute casing belongs to the centrifugal pump, percentage slip to the reciprocating pump, guide blades (wicket gates) to the Francis turbine, and buckets to the Pelton wheel.
+
+Q 140 | flm | Pipe Flow & Boundary Layer
+A plate of very large length is inside a fluid. Assume that the fluid is flowing over a plate at velocity 0.3 m/s. The length at which the boundary layer will become turbulent is:
+[Take μ = 0.002 kg/ms and ρ = 1200 kg/m³]
+(1) 4.74 m
+(2) 3.33 m
+(3) 2.78 m
+(4) 4.13 m
+= 3
+~ Transition on a flat plate occurs at Re_x = 5 × 10⁵. x = Re·μ/(ρV) = 5×10⁵ × 0.002/(1200 × 0.3) ≈ 2.78 m.
+
+Q 141 | flm | Pipe Flow & Boundary Layer
+The momentum thickness for boundary layer with velocity distribution inside Boundary layer as u/v₀ = (y/δ)
+(1) δ/2
+(2) δ/4
+(3) δ/6
+(4) δ/8
+= 3
+~ θ = ∫₀^δ (u/U)(1 − u/U) dy = ∫₀^δ (y/δ − y²/δ²) dy = δ/2 − δ/3 = δ/6.
+
+Q 142 | flm | Pipe Flow & Boundary Layer
+Read the given assertion and reason and select the correct option.
+Statement A: The boundary layer thickness increases with increasing Reynolds number.
+Statement B: Higher Reynolds number corresponds to higher fluid velocity and greater fluid momentum, resulting in a thicker boundary layer.
+(1) Only Statement A True
+(2) Only Statement B True
+(3) Both the statement A and B are True
+(4) Both the statement A and B are False
+= 2
+~ Statement A is false because the boundary layer thickness falls as Reynolds number rises (laminar δ/x = 5/√Re_x). Note: APPSC's key gives (2). By standard textbooks the answer appears to be (4), because B also ends with "resulting in a thicker boundary layer", which is wrong: higher velocity and momentum give a thinner boundary layer.
+
+Q 143 | flm | Pipe Flow & Boundary Layer
+A flat plate 1 m × 1 m, moves at 5 m/s normal to its plane. Compute the resistance of the plate when surrounding fluid is water with mass density 1000 kg/m³.
+Assume Cd = 1.15
+(1) 14,375 N
+(2) 13,420 N
+(3) 14,180 N
+(4) 14,490 N
+= 1
+~ F_D = Cd·A·ρV²/2 = 1.15 × 1 × 1000 × 5²/2 = 14,375 N.
+
+Q 144 | flm | Pipe Flow & Boundary Layer
+Select the correct statement(s) for drag force on flat plate from among the following.
+Statement A: The Von Karman equation for boundary layer flow is used to find the frictional drag on smooth flat plate for both laminar and turbulent boundary layers.
+Statement B: Von Karman suggested a method to find the frictional drag based on the momentum equation.
+(1) Only statement A is correct.
+(2) Only statement B is correct.
+(3) Both the statements A and B are correct.
+(4) Both the statements A and B are incorrect.
+= 3
+~ Von Karman's momentum integral equation, τ₀/(ρU²) = dθ/dx, comes from applying the momentum principle to the boundary layer. It holds for both laminar and turbulent layers, so both statements are correct.
+
+Q 145 | flm | Pipe Flow & Boundary Layer
+Oil with free stream velocity of 2 m/s flows over a thin plate 2 m wide and 2 m long. Calculate the boundary layer thickness.
+(Take specific gravity as 0.86 and kinematic viscosity as 10⁻⁵ m²/s.)
+(1) 15.5 mm
+(2) 16.6 mm
+(3) 13.8 mm
+(4) 14.2 mm
+= 1
+~ Re_L = UL/ν = 2 × 2/10⁻⁵ = 4×10⁵, which is below 5×10⁵, so the layer is laminar. Blasius gives δ = 4.91L/√Re = 4.91 × 2/632.5 ≈ 15.5 mm at the trailing edge.
+
+Q 146 | flm | Pipe Flow & Boundary Layer
+Determine the thickness of the boundary layer at the trailing edge of a smooth plate of length 4 m and width of 1.5 m, when the plate is moving at a velocity of 4 m/s in stationary air.
+(Take kinematic viscosity of air as 1.5 × 10⁻⁵ m²/s)
+(1) 90 mm
+(2) 92.1 mm
+(3) 89.6 mm
+(4) 88.2 mm
+= 2
+~ Re_L = 4 × 4/(1.5×10⁻⁵) = 1.07×10⁶, which is above 5×10⁵, so the layer is turbulent. δ = 0.37L/Re^(1/5) = 0.37 × 4/(1.07×10⁶)^0.2 ≈ 0.0921 m = 92.1 mm.
+
+Q 147 | flm | Pipe Flow & Boundary Layer
+Select the correct statement(s) for turbulent flow from among the following.
+Statement A: Irregularity or randomness in time and space
+Statement B: Dissipation of the kinetic energy of the turbulence by viscous shear stresses.
+(1) Only statement A is correct.
+(2) Only Statement B is correct.
+(3) Both statements A and B are correct.
+(4) Both statements A and B are incorrect.
+= 3
+~ Turbulence has random, irregular fluctuations in time and space. Its eddy kinetic energy cascades to small scales, where viscous shear dissipates it as heat, so both statements describe turbulent flow.
+
+Q 148 | flm | Fluid Properties & Statics
+Select the correct statement(s) for real fluid from among the following.
+Statement A: Viscosity introduces resistance to motion by causing shear or friction forces between fluid particles and between these and boundary walls.
+Statement B: For flow to take place, work must be done against these resistance forces. In this process, energy is converted into heat (mechanical energy loss).
+(1) Only statement A is correct.
+(2) Only Statement B is correct.
+(3) Both statements A and B are correct.
+(4) Both statements A and B are incorrect.
+= 3
+~ A real fluid has viscosity, which produces shear stresses between layers and at walls. Work done against these stresses becomes heat, which shows up as head loss, so both statements are correct.
+
+Q 149 | flm | Pipe Flow & Boundary Layer
+With the boundary layer separation, displacement thickness ______.
+(1) increases
+(2) decreases
+(3) remains the same
+(4) is independent
+= 1
+~ Under an adverse pressure gradient the flow near the wall slows down and reverses. The velocity deficit grows, so the displacement thickness increases sharply at separation.
+
+Q 150 | flm | Pipe Flow & Boundary Layer
+Select the correct option with respect to the following statements.
+Statement A: Boundary layer thickness is the horizontal distance from the solid surface at which the velocity of the fluid becomes equal to 0.19 times the free stream velocity of the fluid approaching toward the solid surface.
+Statement B: The turbulent zone also has a smaller laminar region near the solid surface known as the laminar sublayer, and the thickness of this layer is denoted by δ'.
+(1) Only statement A is correct.
+(2) Only statement B is correct.
+(3) Both statements A and B are correct.
+(4) Both statements A and B are incorrect.
+= 2
+~ The boundary layer thickness is the distance from the surface (measured normal to it) at which u = 0.99U, not 0.19U, so A is false. A turbulent boundary layer does have a thin laminar sublayer next to the wall, with thickness δ', so B is true.

@@ -1,0 +1,1441 @@
+# APPSC Assistant Executive Engineers in various Engineering Services (Notification 19/2022), Paper III: Mechanical Engineering, computer-based test held 22 August 2023 (shift 2).
+# Answers: APPSC final key of 9 November 2023 (APOnline master question paper, correct option ticked). Explanations by Learn with Anil.
+
+Q 1 | thm | Power Plants & Steam
+Which of the following processes is NOT involved in a Rankine cycle?
+(1) Isobaric
+(2) Isentropic
+(3) Isochoric
+(4) Isothermal
+= 3
+~ The ideal Rankine cycle has two isentropic processes (pump and turbine) and two constant-pressure processes (boiler and condenser), and heat rejection in the condenser happens at constant temperature as well. There is no constant-volume (isochoric) process in it.
+
+Q 2 | thm | Power Plants & Steam
+The efficiency of the Rankine cycle is lower than that of the corresponding Carnot cycle because:
+(1) the average temperature at which heat is supplied in the Rankine cycle is less than that corresponding to the Carnot cycle
+(2) the Carnot cycle has gas as the working substance and the Rankine cycle has steam as the working substance
+(3) the Rankine cycle efficiency depends upon the properties of the working substance, whereas Carnot cycle efficiency is independent of the properties of the working substance
+(4) the temperature range of the Carnot cycle is greater than that of the Rankine cycle
+= 1
+~ In the Rankine cycle, part of the heat is added while the feed water is being heated from the pump exit up to saturation temperature. This lowers the mean temperature of heat addition below the maximum temperature, so η = 1 − T_rejection/T_mean,addition is lower than the Carnot efficiency.
+
+Q 3 | thm | Refrigeration & Air Conditioning
+With reference to refrigerating system shown in the figure, the coefficient of performance of the refrigerator is:
+(1) Q2/W
+(2) Q1/W
+(3) Q1/Q2
+(4) (Q1 − Q2)/W
+= 1
+! img/e23m-q3.png
+~ COP of a refrigerator = desired effect/work input = heat taken from the cold space/W = Q2/W. Q1/W is the COP of a heat pump.
+
+Q 4 | thm | Refrigeration & Air Conditioning
+If T1 and T2 are the highest and lowest operating temperatures in the cycle, then the coefficient of performance of a refrigerator working on Carnot cycle is
+(1) (T1 − T2)/T1
+(2) (T1 − T2)/T2
+(3) T2/(T1 − T2)
+(4) T1/(T1 − T2)
+= 3
+~ For a reversed Carnot refrigerator, COP = Q2/(Q1 − Q2) = T2/(T1 − T2). The expression T1/(T1 − T2) is the COP of a Carnot heat pump.
+
+Q 5 | thm | Power Plants & Steam
+A closed cycle gas turbine consists of:
+(1) compressor and turbine
+(2) heating chamber and turbine
+(3) cooling chamber and turbine
+(4) compressor, heater, cooler, and turbine
+= 4
+~ In a closed-cycle gas turbine the same working fluid goes round the cycle again and again. It is compressed, heated in a heater (an external heat exchanger), expanded in the turbine, and then cooled in a cooler (precooler) before it goes back to the compressor.
+
+Q 6 | thm | Power Plants & Steam
+If T1 is the air inlet temperature to the compressor and T3 is the air inlet temperature to turbine, then for the maximum work output per unit mass flow through a closed-cycle gas turbine plant, the optimum pressure ratio is given by:
+(1) rp = (T3/T1)^((γ−1)/γ)
+(2) rp = (T3/T1)^(2γ/(γ−1))
+(3) rp = (T3/T1)^(γ/(2γ−1))
+(4) rp = (T3/T1)^(γ/(2(γ−1)))
+= 4
+~ For the Brayton cycle, net work is maximum when the compressor exit temperature equals the turbine exit temperature, that is T2 = T4 = √(T1T3). Then rp^((γ−1)/γ) = √(T3/T1), which gives rp = (T3/T1)^(γ/(2(γ−1))).
+
+Q 7 | thm | Thermodynamics
+Which of the following systems is an isolated system?
+(1) The system which permits the passage of energy and matter across the boundaries
+(2) The system which permits the passage of energy only
+(3) The system which does not permit the passage of energy and matter across it
+(4) The system which permits the passage of mass only
+= 3
+~ An isolated system exchanges neither mass nor energy (heat or work) with its surroundings. A system that lets only energy through is a closed system, and one that lets both mass and energy through is an open system.
+
+Q 8 | thm | Thermodynamics
+When a system is taken from state point d to state point e along the path d-f-e as shown in figure, 100 kJ of heat flows into the system and it does 40 kJ of work. How much heat will flow into the system along path d-g-e if the work done by it along this path is 15 kJ?
+(1) 40 kJ
+(2) 60 kJ
+(3) 75 kJ
+(4) 90 kJ
+= 3
+! img/e23m-q8.png
+~ Internal energy is a property, so ΔU(d→e) is the same for both paths: ΔU = Q − W = 100 − 40 = 60 kJ. Along d-g-e, Q = ΔU + W = 60 + 15 = 75 kJ.
+
+Q 9 | thm | IC Engines
+Match the air standard cycle in column A with its heat addition and heat rejection characteristics in column B. For the given cycles, compression and expansion processes are carried out isentropically.
+(A) Otto cycle | (1) Both heat addition heat rejection are at constant pressure
+(B) Diesel cycle | (2) Heat addition at constant volume and heat rejection at constant pressure
+(C) Brayton cycle | (3) Both heat addition and heat rejection are at constant volume
+(D) Atkinson cycle | (4) Heat addition at constant pressure and heat rejection at constant volume
+(1) A-3, B-4, C-1, D-2
+(2) A-3, B-1, C-2, D-4
+(3) A-2, B-1, C-3, D-4
+(4) A-4, B-2, C-1, D-3
+= 1
+~ Otto: heat added and rejected at constant volume. Diesel: heat added at constant pressure and rejected at constant volume. Brayton (Joule): both at constant pressure. Atkinson: heat added at constant volume and rejected at constant pressure, because of its complete expansion.
+
+Q 10 | thm | Thermodynamics
+One kg of air (R = 287 J/Kg K) undergoes an irreversible process between equilibrium state 1 (35°C, 1.6 m³) and equilibrium state 2 (35°C, 0.8 m³). The change in entropy s2 − s1 (in J/kg K) is:
+(1) −188
+(2) −199
+(3) −205
+(4) −210
+= 2
+~ Entropy is a property, so evaluate it along any reversible path between the same end states. With T constant, s2 − s1 = R ln(V2/V1) = 287 × ln(0.8/1.6) = 287 × (−0.693) ≈ −199 J/kg K.
+
+Q 11 | thm | Heat Transfer
+A composite wall is made of two layers of thickness 2b and b having thermal conductivities k1 and k2 and equal surface area normal to the direction of heat flow. Temperature at the outer surfaces of composite wall is 100°C and 400°C, respectively. The temperature at the junction is 250°C.
+Assuming steady-state one-dimensional heat conduction, which of the following relations is true about the respective thermal conductivities?
+(1) 2k1 = k2
+(2) k1 = k2
+(3) 2k1 = 3k2
+(4) k1 = 2k2
+= 4
+! img/e23m-q11.png
+~ In steady state the same heat flux passes through both layers: k1(250 − 100)/(2b) = k2(400 − 250)/b. This gives 150k1/(2b) = 150k2/b, so k1 = 2k2.
+
+Q 12 | thm | Heat Transfer
+Which of the following is known as the basic law of heat conduction?
+(1) Newton's law of cooling
+(2) Fourier's law
+(3) Kirchhoff's law
+(4) Stefan's Law
+= 2
+~ Fourier's law, q = −kA dT/dx, is the basic law of conduction. Newton's law of cooling is for convection, and the Stefan–Boltzmann law is for radiation.
+
+Q 13 | thm | Heat Transfer
+If Δti and Δto is the temperature difference between hot and cold fluids at the inlet and outlet, respectively, then the logarithmic mean temperature difference for a heat exchanger is equal to:
+(1) (Δto + Δti)/loge(Δto/Δti)
+(2) (Δto − Δti)/loge(Δto/Δti)
+(3) loge(Δto − Δti)
+(4) (1/2) loge(Δto − Δti)
+= 2
+~ LMTD = (Δto − Δti)/ln(Δto/Δti), which is the same as (Δti − Δto)/ln(Δti/Δto). It is the effective mean temperature difference used in Q = UA·LMTD.
+
+Q 14 | thm | Heat Transfer
+For the two metal rods A and B, the thermal conductivities, specific heats, densities and cross-sectional area are shown in the figure. Heat will flow at the same rate in both rods if:
+(1) ka/kb = Ab/Aa
+(2) ka/kb = Aa/Ab
+(3) ka/kb = √(Ab/Aa)
+(4) ka/kb = (Ab/Aa)²
+= 1
+! img/e23m-q14.png
+~ Both rods have the same length and work between the same end temperatures, so in steady conduction Q = kAΔT/L. Equal heat flow needs ka·Aa = kb·Ab, that is ka/kb = Ab/Aa. Specific heat and density affect only the transient (time) response.
+
+Q 15 | thm | Heat Transfer
+Which of the following is NOT correct for unsteady state heat transfer?
+(1) A large number of analytical solutions are available for unsteady state heat transfer problems.
+(2) Unsteady-state heat transfer problems are generally more complex than steady-state problems.
+(3) The heat transfer rate, temperature, and other parameters change with time.
+(4) Some unsteady state heat transfer problems may require simplifying assumptions, such as lumped system analysis, which may not be valid for all situations.
+= 1
+~ In transient conduction, temperature depends on both position and time, so exact analytical solutions exist only for a few simple geometries and boundary conditions. Most real problems are solved with charts (Heisler), lumped analysis or numerical methods, so statement 1 is not correct.
+
+Q 16 | thm | Heat Transfer
+Read the assertion and reason carefully to mark the correct option out of the options given below:
+Assertion (A): Heat transfer at high temperature is dominated by radiation rather than convection.
+Reason (R): Heat transfer by convection is given by expression Q = HcA(Thot − Tcold), whereas for radiation Q = σ(Thot⁴ − Tcold⁴)A. Which clearly shows Q is directly proportional to 4th power of temperature in case of radiation and Q is directly proportional to unit power of temperature in case of convection.
+(1) Both A and R are true, and R is the correct explanation of A.
+(2) Both A and R are true, but R is not the correct explanation of A.
+(3) A is true, but R is false.
+(4) Both A and R are false.
+= 1
+~ Radiant exchange grows with the fourth power of absolute temperature, while convection grows only linearly with the temperature difference. So at high temperatures radiation becomes the dominant mode, and R explains A.
+
+Q 17 | thm | Heat Transfer
+Match the column A with appropriate meanings in column B.
+(A) Conduction | (1) Heat transfer occurs through electromagnetic waves without involving particles.
+(B) Convection | (2) Heat transfer occurs between objects by direct contact.
+(C) Radiation | (3) The heat transfer takes within the fluid.
+(1) A-1, B-2, C-3
+(2) A-3, B-1, C-2
+(3) A-2, B-3, C-1
+(4) A-3, B-2, C-1
+= 3
+~ Conduction is transfer by direct contact (molecular interaction). Convection is transfer within a moving fluid. Radiation travels as electromagnetic waves and needs no medium.
+
+Q 18 | thm | Heat Transfer
+Match the column A with appropriate meanings in column B.
+(A) Kirchoff's Law | (1) It states that the blackbody radiation curve for different temperatures will have different peaks at different wavelengths inversely proportional to temperature.
+(B) Stefan-Boltzman's Law | (2) It states that the total electromagnetic radiation emitted by a body is not emitted continuously but is made up of discrete units or quanta of energy.
+(C) Planck's Law | (3) At a given temperature the ratio of emissive power to absorptive power of a blackbody is a constant and is equal to the emissive power of a blackbody at the same temperature.
+(D) Wein's Displacement Law | (4) The total radiant energy emitted by a body is proportional to the fourth power of the absolute temperature.
+(1) A-3, B-4, C-2, D-1
+(2) A-3, B-1, C-2, D-4
+(3) A-2, B-1, C-3, D-4
+(4) A-4, B-2, C-1, D-3
+= 1
+~ Kirchhoff: E/α is the same for all bodies at a given temperature and equals Eb. Stefan–Boltzmann: Eb = σT⁴. Planck: radiation is emitted in discrete quanta (hν). Wien: λmax·T = constant, so the peak wavelength is inversely proportional to T.
+
+Q 19 | thm | Heat Transfer
+Read the assertion and reason carefully to mark the correct option out of the options given below:
+Assertion (A): Counter flow heat exchanger design is the most efficient when comparing heat transfer rate per unit surface area.
+Reason (R): Log mean temperature for a counter flow heat exchanger is larger than the log mean temperature for a similar parallel or cross flow heat exchanger.
+(1) Both A and R are true, and R is the correct explanation of A.
+(2) Both A and R are true, but R is not the correct explanation of A.
+(3) A is true, but R is false.
+(4) Both A and R are false.
+= 1
+~ For the same inlet and outlet temperatures, counter flow gives the largest LMTD. Since Q = UA·LMTD, it transfers the most heat per unit area (needs the least area for a given duty), so R explains A.
+
+Q 20 | thm | Refrigeration & Air Conditioning
+What is the minimum number of heat exchangers that all air conditioning systems contain?
+(1) 1
+(2) 2
+(3) 3
+(4) 4
+= 2
+~ Every air conditioning (refrigeration) system needs at least two heat exchangers: the evaporator, which absorbs heat from the conditioned space, and the condenser, which rejects heat to the surroundings.
+
+Q 21 | thm | Heat Transfer
+In which of the following examples are all three modes of heat transfer involved?
+(1) Ironing of clothes
+(2) Heat transfers as the barista 'steams' cold milk to make hot cocoa
+(3) Heat flows through the wall of the refrigerator
+(4) Automobile engine equipped with a thermo-syphon cooling system
+= 4
+~ In a thermo-syphon cooled engine, heat is conducted through the cylinder walls, carried by natural convection of the coolant, and given off from the hot radiator and engine surfaces partly by radiation. So all three modes take part.
+
+Q 22 | thm | Heat Transfer
+Fins are used to increase the heat transfer from a surface by:
+1. increasing the temperature difference
+2. increasing the effective surface area
+3. increasing the convective heat transfer coefficient
+(1) Both 1 and 2
+(2) Both 2 and 3
+(3) Both 1 and 3
+(4) Only 2
+= 4
+~ Fins (extended surfaces) increase the area exposed to the fluid, which raises Q = hAΔT. They do not raise h or the base temperature difference; in fact, the mean fin temperature is lower than the base temperature.
+
+Q 23 | thm | Heat Transfer
+The rate of the heat transfer from a solid surface to a fluid is obtained from:
+(1) Newton's law of cooling
+(2) Fourier's law
+(3) Kirchhoff's law
+(4) Stefan's Law
+= 1
+~ Convective heat transfer between a surface and a fluid is given by Newton's law of cooling, Q = hA(Ts − T∞). Fourier's law covers conduction within a solid.
+
+Q 24 | thm | Refrigeration & Air Conditioning
+Which of the following statements is INCORRECT?
+(1) A refrigerant should have high latent heat.
+(2) A refrigerant should have positive evaporating pressure.
+(3) A refrigerant should be cheap.
+(4) A refrigerant should have low thermal conductivity.
+= 4
+~ A good refrigerant should have high thermal conductivity, so that heat transfer in the evaporator and condenser is good. High latent heat, evaporator pressure above atmospheric (so air does not leak in) and low cost are all desirable, so statement 4 is the incorrect one.
+
+Q 25 | thm | Refrigeration & Air Conditioning
+Which of the following statements is correct?
+(1) Super-heating in a refrigeration cycle increases C.O.P.
+(2) Sub-cooling in a refrigeration cycle decreases C.O.P.
+(3) The refrigerant used in aeroplanes is Freon-II.
+(4) Ammonia-absorption refrigeration cycle requires less work input as compared to the vapour compression refrigeration cycle.
+= 4
+~ In an absorption system the compressor is replaced by an absorber, a small pump and a generator driven by heat, so the mechanical work needed is very small. Sub-cooling increases COP. Superheating does not reliably increase it. Aircraft use air as the refrigerant.
+
+Q 26 | thm | Refrigeration & Air Conditioning
+If TLow is the lowest absolute temperature and THigh is the highest absolute temperature, then the co-efficient of performance (C.O.P.) of a refrigerator working on reversed Carnot cycle is mathematically equal to:
+(1) (TLow − THigh)/TLow
+(2) TLow/(THigh − TLow)
+(3) THigh/(TLow − THigh)
+(4) (THigh − TLow)/TLow
+= 2
+~ For a reversed Carnot refrigerator, COP = refrigerating effect/work = TLow/(THigh − TLow).
+
+Q 27 | thm | Refrigeration & Air Conditioning
+The refrigerant usually used for refrigeration in aeroplanes is:
+(1) carbon dioxide
+(2) ammonia
+(3) freon-12
+(4) air
+= 4
+~ Aircraft use air-cycle (Bell-Coleman / Joule reversed) refrigeration. Air is light, freely available, non-toxic and safe, and compressed air bled from the engine compressor is readily available.
+
+Q 28 | thm | Refrigeration & Air Conditioning
+Which of the following statements is INCORRECT?
+(1) Ammonia mixed with water, attacks copper and copper alloys.
+(2) Ammonia mixed with water is non-corrosive to iron and steel.
+(3) Freon groups do not attack any metal.
+(4) Carbon dioxide has a high specific volume as compared to ammonia.
+= 4
+~ CO2 works at very high pressures and has a very low specific volume, so CO2 compressors are very small for a given capacity. Saying it has a high specific volume compared with ammonia is therefore incorrect.
+
+Q 29 | thm | Refrigeration & Air Conditioning
+Which of the following statements is correct?
+(1) The vapour compression cycle requires a liquid pump.
+(2) Undercooling decreases the net refrigerating effect.
+(3) A good refrigerant should have low latent heat.
+(4) Electrolux refrigerator requires no electricity for its operation.
+= 4
+~ The Electrolux (three-fluid ammonia–water–hydrogen) refrigerator has no moving parts and no pump. It runs only on heat supplied to the generator, which can come from a gas or kerosene flame. Undercooling increases the refrigerating effect, and a good refrigerant needs a high latent heat.
+
+Q 30 | thm | Refrigeration & Air Conditioning
+Which of the following statements is INCORRECT?
+(1) The coefficient of performance (COP) refers to the ratio of the desired effect to the energy supplied to achieve that effect.
+(2) COP of most refrigerators and heat pumps is less than one.
+(3) The higher the value of COP, the more efficient the refrigerators and heat pumps would be.
+(4) The refrigerators and heat pumps are reversed heat engines.
+= 2
+~ The COP of practical refrigerators is usually greater than 1 (typically 2–5). The COP of a heat pump is always greater than 1, since COP_HP = 1 + COP_R. So statement 2 is incorrect.
+
+Q 31 | thm | Refrigeration & Air Conditioning
+Read the assertion and reason carefully to mark the correct option out of the options given below:
+Assertion (A): The Bell-Coleman refrigerating system is extensively operated on ships for carrying frozen meat.
+Reason (R): The Bell-Coleman refrigerating system uses air as a refrigerant which is non-toxic, non-poisonous and non-expensive.
+(1) Both A and R are true, and R is the correct explanation of A.
+(2) Both A and R are true, but R is not the correct explanation of A.
+(3) A is true, but R is false.
+(4) Both A and R are false.
+= 1
+~ The Bell-Coleman (reversed Joule) air refrigerator was widely used on ships carrying frozen meat. Air is safe, non-toxic and free, so leaks are harmless in closed holds, and R explains A.
+
+Q 32 | thm | Refrigeration & Air Conditioning
+Match the column A with appropriate meanings in column B.
+(A) Absorber | (1) Producing ammonia vapour from high pressure ammonia strong ammonia solution
+(B) Generator | (2) Storage of high pressure ammonia liquid
+(C) Receiver | (3) Formation of strong aqua ammonia solution by dissolving fairly dry ammonia in water
+(D) Analyser | (4) Removal of water vapours escaping with ammonia vapours
+(1) A-3, B-4, C-2, D-1
+(2) A-3, B-1, C-2, D-4
+(3) A-1, B-4, C-3, D-2
+(4) A-2, B-3, C-4, D-1
+= 2
+~ In an ammonia absorption plant, the absorber dissolves the low-pressure ammonia vapour in weak solution to form strong aqua ammonia. The generator heats the strong solution to drive off ammonia vapour. The receiver stores the high-pressure liquid ammonia. The analyser removes water vapour carried along with the ammonia.
+
+Q 33 | thm | Refrigeration & Air Conditioning
+Read the assertion and reason carefully to mark the correct option out of the options given below:
+Assertion (A): Hydrogen is essential in an Electrolux refrigeration system.
+Reason (R): Hydrogen helps in maintaining low partial pressure for the evaporating ammonia.
+(1) Both A and R are true, and R is the correct explanation of A.
+(2) Both A and R are true, but R is not the correct explanation of A.
+(3) A is true, but R is false.
+(4) Both A and R are false.
+= 1
+~ The Electrolux system has the same total pressure throughout, so there is no pump or valve. Hydrogen in the evaporator lowers the partial pressure of ammonia, which lets the ammonia evaporate at a low temperature, and that is why hydrogen is essential.
+
+Q 34 | thm | Refrigeration & Air Conditioning
+The function of receiver in a refrigerant plant is to:
+(1) superheat the refrigerant gas
+(2) reduce the power consumption
+(3) allow for variation of load
+(4) increase the refrigerant effect by allowing complete evaporation in the evaporator
+= 3
+~ The receiver is a storage vessel after the condenser that holds the liquid refrigerant. It supplies more or less refrigerant to the evaporator as the load changes, and it also stores the charge during servicing.
+
+Q 35 | thm | Refrigeration & Air Conditioning
+Which aspect is NOT true in the context of vapour absorption system when compared to vapour compression system?
+(1) A compressor is replaced by the pump, generator and absorber.
+(2) Energy input is mainly heat which is a low grade energy.
+(3) Work done by pump is higher.
+(4) The system has less wear and tear.
+= 3
+~ An absorption system pumps a liquid solution instead of compressing a vapour, so the pump work is very small compared with compressor work. Statement 3 is therefore not true; the other statements are genuine features of absorption systems.
+
+Q 36 | flm | Turbines & Pumps
+If Vu2 is the whirl velocity at outlet, u2 is the tangential velocity of wheel at outlet, and Hm is the head against which the centrifugal pump has to work, then the manometric efficiency for a centrifugal pump is defined as:
+(1) ηman = gHm/(Vu2 u2)
+(2) ηman = Hm/(g Vu2 u2)
+(3) ηman = g Vu2 u2/Hm
+(4) ηman = Vu2 u2/(g Hm)
+= 1
+~ Manometric efficiency = manometric head/head imparted by the impeller = Hm/(Vu2u2/g) = gHm/(Vu2u2).
+
+Q 37 | flm | Turbines & Pumps
+To prevent cavitation in the centrifugal pump:
+(1) Net Positive Suction Head (NPSH) should be zero
+(2) Net Positive Suction Head (NPSH) should be negative
+(3) Net Positive Suction Head (NPSH) should be positive
+(4) Cavitation does not depend upon Net Positive Suction Head (NPSH)
+= 3
+~ Cavitation starts when the pressure at the pump inlet falls to the vapour pressure. To avoid it, the available NPSH must be positive and at least equal to the required NPSH, so that the suction pressure stays above vapour pressure.
+
+Q 38 | flm | Turbines & Pumps
+Which of the following are the functions of volute casing in a centrifugal pimp?
+1. To collect water from periphery of the impeller and to transmit it to the delivery pipe at a constant velocity
+2. To increase the discharge of the pump
+3. To increase the efficiency of the pump
+4. To reduce the loss of head in discharge
+(1) 1, 2 and 3
+(2) 2, 3 and 4
+(3) 1, 3 and 4
+(4) 1 and 2
+= 3
+~ The volute casing collects water from the impeller periphery and leads it to the delivery pipe. Its gradually increasing area keeps the velocity nearly constant and converts some kinetic energy into pressure, which reduces eddy losses and so raises efficiency. It does not increase the discharge.
+
+Q 39 | flm | Turbines & Pumps
+Select the correct option based on the following statement and conclusion.
+Statement: Two pumps having discharge Q and head H are connected in series and both the pumps are identical in all respect.
+Conclusion:
+i) New discharge is Q
+ii) New head is same as H
+(1) Only conclusion (i) is correct.
+(2) Only conclusion (ii) is correct.
+(3) Both conclusion (i) and (ii) are correct.
+(4) None of the conclusions are correct.
+= 1
+~ In series, the same flow passes through both pumps, so the discharge stays Q and the heads add (2H). Conclusion (i) is right and (ii) is wrong.
+
+Q 40 | flm | Turbines & Pumps
+Select the correct option based on the following statement and conclusion.
+Statement: Two pumps having discharge Q and head H are connected in parallel and both the pumps are identical in all respect.
+Conclusion:
+i) New discharge is 2Q.
+ii) New head is same as H.
+(1) Only conclusion (i) is correct.
+(2) Only conclusion (ii) is correct.
+(3) Both conclusion (i) and (ii) are correct.
+(4) None of the conclusions are correct.
+= 3
+~ In parallel, both pumps work against the same head H and their discharges add, giving 2Q in the ideal case. So both conclusions hold.
+
+Q 41 | flm | Turbines & Pumps
+The ratio of forces exerted by a water jet when it is made to strike a stationary flat plate held normal to it and a flat plate moving in the direction of the jet at one-third the velocity of the jet would be:
+(1) 3 : 1
+(2) 9 : 4
+(3) 3 : 2
+(4) 2 : 1
+= 2
+~ For a stationary plate, F1 = ρaV². For a plate moving at u = V/3, F2 = ρa(V − u)² = ρa(2V/3)² = (4/9)ρaV². So F1 : F2 = 9 : 4.
+
+Q 42 | flm | Turbines & Pumps
+Match the column A with appropriate meanings in column B.
+(A) Propeller | (1) Inward flow reaction
+(B) Francis | (2) Tangential flow impulse
+(C) Kaplan | (3) Axial flow reaction with fixed vanes
+(D) Pelton | (4) Axial flow reaction with adjustable vanes
+(1) A-3, B-4, C-2, D-1
+(2) A-3, B-1, C-4, D-2
+(3) A-3, B-4, C-1, D-2
+(4) A-2, B-3, C-4, D-1
+= 2
+~ The propeller turbine is an axial-flow reaction turbine with fixed blades, while the Kaplan has adjustable runner blades. The Francis is an inward (radial/mixed) flow reaction turbine, and the Pelton is a tangential-flow impulse turbine.
+
+Q 43 | flm | Turbines & Pumps
+Which of the following statements is INCORRECT?
+(1) A slow runner turbine has a degree of reaction greater than 50%.
+(2) For a 100% reaction turbine, the energy transfer becomes zero.
+(3) In decreasing order of specific speed, the water turbines can be put as propellor turbine, Francis turbine and Pelton wheel.
+(4) A bulb or tubular turbine belongs to the category of Kaplan turbine.
+= 1
+~ For a Francis runner, R = 1 − cot α1/[2(cot α1 − cot β1)]. A slow runner (β1 < 90°) gives R < 0.5, a medium runner (β1 = 90°) gives R = 0.5, and a fast runner gives R > 0.5. So statement 1 is incorrect.
+
+Q 44 | flm | Turbines & Pumps
+Which of the followings is a wrong statement?
+(1) Only the tangential component of absolute velocity is considered in the estimation of theoretical head of a turbomachine.
+(2) A high head turbine has a high value of specific speed.
+(3) For the same power, a turbomachine running at high specific speed will be small in size.
+(4) Pelton wheel is the tangential flow turbine whereas the propeller and Kaplan turbines are axial flow units.
+= 2
+~ Ns = N√P/H^(5/4), so specific speed falls as head rises. High-head turbines such as the Pelton wheel have low specific speed, and low-head Kaplan or propeller turbines have high specific speed.
+
+Q 45 | flm | Turbines & Pumps
+Which of the following turbines has not only a high design efficiency but that efficiency practically remains constant too over a wide range of regulations from the design condition?
+(1) Pelton wheel
+(2) Francis turbine
+(3) Kaplan turbine
+(4) Tubular turbine
+= 3
+~ In a Kaplan turbine, both the guide vanes and the runner blades can be adjusted with load (double regulation). This keeps the flow nearly shock-free, so its efficiency curve stays flat over a wide range of part loads.
+
+Q 46 | flm | Dimensional Analysis & Models
+Match the column A with appropriate meanings in column B.
+(A) Reynolds number | (1) p/(ρV²)
+(B) Mach number | (2) ρlV²/σ
+(C) Weber number | (3) V/√(K/ρ)
+(D) Euler number | (4) ρlV/μ
+(1) A-3, B-4, C-2, D-1
+(2) A-4, B-2, C-3, D-1
+(3) A-4, B-3, C-2, D-1
+(4) A-2, B-3, C-4, D-1
+= 3
+~ Reynolds number = ρVl/μ (inertia/viscous). Mach number = V/√(K/ρ), i.e. V/c (inertia/elastic). Weber number in the form ρlV²/σ (inertia/surface tension). Euler number in the form p/(ρV²) (pressure/inertia).
+
+Q 47 | flm | Dimensional Analysis & Models
+For which of the following cases is Reynolds model law applicable?
+(1) Phenomenon of cavitations
+(2) Flow of missiles
+(3) Water hammer created in penstocks
+(4) Flow over submarines
+= 4
+~ Reynolds model law applies where viscous forces dominate and there is no free surface, such as a fully submerged submarine or flow in pipes. Cavitation is modelled with Euler's law, and water hammer and high-speed missiles with Mach's (compressibility) law.
+
+Q 48 | tom | Gears & Gear Trains
+Match the column A with appropriate meanings in column B.
+(A) Worm gears | (1) Parallel shafts
+(B) Cross helical gears | (2) Non-parallel intersecting shafts
+(C) Bevel gears | (3) Non-parallel non-intersecting shafts
+(D) Spur gears | (4) Large speed ratios
+(1) A-4, B-3, C-2, D-1
+(2) A-4, B-2, C-1, D-3
+(3) A-3, B-2, C-4, D-1
+(4) A-2, B-1, C-3, D-4
+= 1
+~ Worm gears give very large speed reductions in a single stage. Crossed helical gears connect non-parallel, non-intersecting shafts. Bevel gears connect intersecting shafts, and spur gears connect parallel shafts.
+
+Q 49 | tom | Gears & Gear Trains
+What is the minimum number of teeth requirement in pinion for 20° stub involute gear system to avoid interference?
+(1) 12
+(2) 14
+(3) 17
+(4) 20
+= 2
+~ The minimum number of teeth on a pinion to avoid interference is 14 for the 20° stub involute system, about 18 for 20° full-depth teeth, and 32 for the 14½° composite/full-depth system. A stub tooth has a shorter addendum (0.8m), so fewer teeth are needed.
+
+Q 50 | tom | Gears & Gear Trains
+In which gear drive is self-locking possible?
+(1) Spur gear
+(2) Herringbone gear
+(3) Bevel gear
+(4) Worm gear
+= 4
+~ A worm drive is self-locking when the lead angle is smaller than the friction angle: the worm can drive the wheel, but the wheel cannot back-drive the worm. Spur, herringbone and bevel gears are reversible drives.
+
+Q 51 | tom | Cams, Belts & Brakes
+Which of the following statements is INCORRECT?
+(1) The reference point for a knife edge follower is the edge of the knife.
+(2) The reference point for a roller follower is the centre of the roller.
+(3) The pitch curve and cam profile, for a knife edge follower, are the same.
+(4) The pressure angle is the angle between the direction of the follower motion and a tangent to the pitch curve.
+= 4
+~ The pressure angle is measured between the direction of follower motion and the NORMAL to the pitch curve at the trace point, not the tangent. The other three statements are standard definitions.
+
+Q 52 | tom | Cams, Belts & Brakes
+The path, followed by a trace point if the follower moved about the cam, is known as:
+(1) Price circle
+(2) Base circle
+(3) Pitch circle
+(4) Pitch curve
+= 4
+~ The pitch curve is the locus of the trace point when the follower is imagined to move around a fixed cam. The pitch circle and base circle are circles drawn on the cam, not this path.
+
+Q 53 | tom | Flywheel, Governors & Balancing
+Which of the following statements is INCORRECT?
+(1) The unbalanced force due to reciprocating masses varies in magnitude but is constant in direction.
+(2) The effect of hammer blow can be reduced by using two or three pairs of wheels coupled together.
+(3) The resultant unbalanced force is minimum in reciprocating masses when half the reciprocating masses are balanced by rotating masses.
+(4) The swaying couple is due to a secondary unbalanced force.
+= 4
+~ In a two-cylinder locomotive, the swaying couple comes from the PRIMARY unbalanced forces of the two cylinders, which act a distance apart along the line of stroke. So statement 4 is wrong. The other statements are correct.
+
+Q 54 | tom | Flywheel, Governors & Balancing
+The following figure shows a 12 kg mass attached to a shaft at a radius of 50 cm. The balancing masses B1 and B2 are attached at radii 40 cm and 60 cm, respectively. If the planes of rotation of the three masses are parallel, then the balance mass B1 is:
+(1) 4 kg
+(2) 6 kg
+(3) 9 kg
+(4) 12 kg
+= 3
+! img/e23m-q54.png
+~ Take moments about plane a: B2 × 60 × 125 = 12 × 50 × 50, so B2 = 4 kg. Then balance the forces: B1 × 40 + 4 × 60 = 12 × 50, so B1 × 40 = 360 and B1 = 9 kg.
+
+Q 55 | emc | Dynamics
+If an object moves along x-axis from x = 0 to x = 16 cm under the action of a force Fx = 24 − 3x (x in cm), then the:
+(1) work done on the object will be 384 J
+(2) work done on the object will be zero
+(3) potential energy of the object will be maximum at x = 8 cm
+(4) object will oscillate about its mean position.
+= 2
+~ W = ∫₀¹⁶ (24 − 3x) dx = 24(16) − 1.5(16²) = 384 − 384 = 0. The force is zero at x = 8 and is a restoring force about that point, so the potential energy is a MINIMUM there, not a maximum.
+
+Q 56 | emc | Dynamics
+Which of the following statements is INCORRECT?
+(1) A glider put into space with some initial velocity is not a projectile.
+(2) For a ball thrown at 45° with the horizontal and with kinetic energy E, the kinetic energy at the highest point during the flight will be 2/3 E.
+(3) The sum of maximum heights attained by a projectile does not depend on the angle of projections which give the same horizontal range.
+(4) When a shell fired from a gun at an angle to the horizontal explodes in mid air, the centre of mass of its fragments moves along the parabolic path of the original shell.
+= 2
+~ At the highest point only the horizontal velocity u cos 45° remains, so KE = E cos²45° = E/2, not 2E/3. For angles θ and 90° − θ, the sum of the heights is u²/(2g), which does not depend on θ. So statement 3 is true.
+
+Q 57 | emc | Dynamics
+The velocity-time graph of a particle moving along a straight line is shown in the figure. What is the ratio of distance covered between time intervals BD and DC?
+(1) √2 : 1
+(2) √3 : 2
+(3) 3 : 1
+(4) 2 : 1
+= 3
+! img/e23m-q57.png
+~ The distances are the areas of two triangles with the same height AD, so they are in the ratio BD : DC. BD = AD/tan 30° = √3·AD and DC = AD/tan 60° = AD/√3, so BD : DC = 3 : 1.
+
+Q 58 | emc | Dynamics
+A body falls from 10th floor of building and it covers one-fourth of height in 4 second. What is the total time taken by the body to reach the ground?
+(1) 6.5 seconds
+(2) 8 seconds
+(3) 9 seconds
+(4) 9.5 seconds
+= 2
+~ For free fall from rest, h ∝ t². To cover h/4 takes 4 s, so the full height h takes 4 × √4 = 8 s.
+
+Q 59 | mfg | Metrology & Inspection
+Which of the following statements is correct?
+(1) A limit system is said to be on a shaft basis if the hole is kept constant and the shaft size is varied.
+(2) A limit system is said to be on a hole basis if the shaft is kept constant and the hole size is varied.
+(3) The standard tolerances are determined in terms of standard tolerances unit 'i' in microns.
+(4) The standard tolerance unit (i) for the first fundamental tolerance (IT1), is equal to 0.45 + 0.001D, where D is the diameter in mm.
+= 3
+~ IS 919 gives the standard tolerances as multiples of the tolerance unit i, in microns, where i = 0.45∛D + 0.001D. Options 1 and 2 swap the definitions of shaft basis and hole basis. Option 4 leaves out the cube root, and IT1 is in fact given as 0.8 + 0.020D.
+
+Q 60 | mfg | Metrology & Inspection
+Which of the following statements is INCORRECT?
+(1) Fit is defined as the degree of tightness or looseness between two mating parts.
+(2) The interference is the amount by which the actual size of a shaft is larger than the actual finished size of the mating hole.
+(3) The clearance is the amount by which the actual size of the shaft is less than the actual size of the mating hole.
+(4) Fit is of two types namely hole basis fit and shaft basis fit.
+= 4
+~ There are three types of fit: clearance, transition and interference. Hole basis and shaft basis are systems for getting fits, not types of fit.
+
+Q 61 | mfg | Metrology & Inspection
+As per Indian standard specification, the notation 70 H6/g5 means:
+(1) The basic size is 30 mm and tolerance grade for shaft is 6 and for hole is 5.
+(2) The basic size is 70 mm and tolerance grade for shaft is 6 and for hole is 5.
+(3) The basic size is 30 mm and tolerance grade for hole is 6 and for shaft is 5.
+(4) The basic size is 70 mm and tolerance grade for hole is 6 and for shaft is 5.
+= 4
+~ The number 70 is the basic size in mm. The capital letter H with grade 6 is the hole, and the small letter g with grade 5 is the shaft.
+
+Q 62 | mds | Bearings, Gears & Springs
+If W is the applied load, D is the mean diameter of coils, C is the modulus of rigidity, d is the diameter of spring wire and n is the number of effective coils then, in a closed-coiled helical spring, the deflection of spring coils is equal to:
+(1) 16WD³n/(Cd⁴)
+(2) 32WD³n/(Cd⁴)
+(3) 8WD³n/(Cd⁴)
+(4) 4WD³n/(Cd⁴)
+= 3
+~ For a close-coiled helical spring, δ = 64WR³n/(Cd⁴). With R = D/2 this becomes δ = 8WD³n/(Cd⁴).
+
+Q 63 | mds | Bearings, Gears & Springs
+If W is the applied load, D is the mean diameter of coils, and d is the diameter of spring wire then, in a closed-coiled helical spring, the maximum shear stress induced in a wire of the circular section is equal to:
+(1) 16WD/(πd³)
+(2) 32WD/(πd³)
+(3) 8WD/(πd³)
+(4) 4WD/(πd³)
+= 3
+~ The torque on the wire is T = WD/2. So τ = 16T/(πd³) = 8WD/(πd³). This ignores the Wahl correction factor.
+
+Q 64 | mds | Bearings, Gears & Springs
+Which of the following statements is INCORRECT?
+(1) The value of Wahl's stress factor (K) for spring decreases exponentially with the increase of value of spring index (C).
+(2) The spring mostly used in gramophones is a flat spiral spring.
+(3) The deflection of the helical spring is directly proportional to the cube of the mean diameter of the coil.
+(4) With the increase in the size of the wire of the compression springs, the allowable stress increases.
+= 4
+~ Spring wire of larger diameter has a lower ultimate strength, so the allowable stress DECREASES as the wire size increases. The Wahl factor K = (4C − 1)/(4C − 4) + 0.615/C falls steeply as C increases, and δ ∝ D³.
+
+Q 65 | mds | Bearings, Gears & Springs
+A flat spiral spring made of strip of breadth 5 mm, thickness 1 mm and length 1.5 m has been subjected to a winding couple which induces a maximum stress of 150 N/mm². The magnitude of winding couple is nearest to:
+(1) 22.6 N mm
+(2) 44.8 N mm
+(3) 62.5 N mm
+(4) 85.5 N mm
+= 3
+~ For a flat spiral spring, σmax = 12M/(bt²). So M = σbt²/12 = 150 × 5 × 1²/12 = 62.5 N mm.
+
+Q 66 | mds | Joints, Shafts & Keys
+In which of the following threads the lathe lead is usually provided?
+(1) Buttress threads
+(2) Acme threads
+(3) Knuckle threads
+(4) Whitworth threads
+= 2
+~ Lathe lead screws use Acme (trapezoidal, 29°) threads. They are strong, easy to cut, and work well with the split half-nut.
+
+Q 67 | mds | Joints, Shafts & Keys
+In which of the following threads the screw jack is usually provided?
+(1) Square threads
+(2) Acme threads
+(3) Knuckle threads
+(4) Whitworth threads
+= 1
+~ Screw jacks use square threads because they have the highest efficiency and very little radial (bursting) pressure for transmitting power.
+
+Q 68 | mds | Joints, Shafts & Keys
+A stud has:
+(1) both ends threaded
+(2) threads in the mid portion of its length
+(3) a hole drilled through for intersecting locking pin
+(4) a plane slotted head for the screw driver
+= 1
+~ A stud is a headless rod threaded at both ends. One end screws into a tapped hole and the other end takes a nut.
+
+Q 69 | mds | Bearings, Gears & Springs
+Which is NOT true in respect of sliding bearings in relation to roller contact bearings?
+(1) Sliding bearings has high friction losses
+(2) Sliding bearings are more silent in operation
+(3) Sliding Bearings cannot withstand shocks and vibrations
+(4) Sliding bearings requires more lubrication
+= 3
+~ The oil film in sliding (journal) bearings damps shocks and vibration, so they withstand shock better than rolling contact bearings. The other statements are true.
+
+Q 70 | mds | Bearings, Gears & Springs
+Which is NOT true for roller bearings?
+(1) It has greater capacity for radial loads for a given overall size.
+(2) At high speeds, more noise is detected.
+(3) Failures can be detected easily by loud noise.
+(4) It has a high resistance in case of shock load.
+= 4
+~ Rolling contact bearings have point or line contact and no damping oil film, so they resist shock loads poorly.
+
+Q 71 | som | Torsion, Springs & Cylinders
+The torsional rigidity of a shaft is equal to the:
+(1) product of modulus of rigidity and polar moment of inertia
+(2) sum of the modulus of rigidity and polar moment of inertia
+(3) difference between modulus of rigidity and polar moment of inertia
+(4) ratio of modulus of rigidity and polar moment of inertia
+= 1
+~ Torsional rigidity is GJ, the product of the modulus of rigidity G and the polar moment of inertia J. It is the torque needed per unit angle of twist per unit length.
+
+Q 72 | bmc | Construction Planning & Management
+GFC drawings issued at construction sites are _____.
+(1) good for construction
+(2) gross functional components
+(3) geometrical fraction construction
+(4) golden fracture construction
+= 1
+~ GFC stands for "Good For Construction". These are the final, approved drawings issued to site for execution.
+
+Q 73 | mds | Engineering Drawing & CAD
+In an assembly drawing, which statement is true for the title block?
+(1) It is drawn in the middle of the sheet.
+(2) It is drawn at the top right hand corner of the sheet.
+(3) It is drawn at the right hand bottom corner of the sheet.
+(4) It is drawn at the left hand bottom corner of the sheet.
+= 3
+~ BIS (SP 46) drawing practice places the title block at the bottom right-hand corner of the drawing sheet.
+
+Q 74 | mds | Engineering Drawing & CAD
+Identify the FALSE statement.
+(1) In third angle projection, top (plan) view is drawn above XY line.
+(2) In first angle projection, front (elevation) view is drawn below XY line.
+(3) In first angle projection, front (elevation)view is drawn above XY line.
+(4) In third angle projection, front (elevation) view is drawn below XY line.
+= 2
+~ In first angle projection the front view is drawn above XY and the top view below it. In third angle projection the top view is above XY and the front view below it. So statement 2 is false.
+
+Q 75 | mds | Engineering Drawing & CAD
+Which of following is NOT shown by a general assembly drawing?
+(1) Details of missing components
+(2) Detailed drawing of individual parts
+(3) Detailed drawing of sub-assembly
+(4) Assembly drawing of machine
+= 1
+~ A set of general assembly drawings shows the assembled machine, its sub-assemblies and its individual part details. It cannot show details of components that are missing.
+
+Q 76 | mfg | Metrology & Inspection
+Surface roughness on an engineering drawing is denoted by ___________.
+(1) pentagon
+(2) circle
+(3) semi-circle
+(4) inverted triangle
+= 4
+~ The basic surface texture symbol is a V-shaped mark, like an inverted triangle, with its point touching the surface. The roughness value is written with it.
+
+Q 77 | srv | Chain, Compass & Levelling
+________ is a used for profile levelling.
+(1) Collinear method
+(2) Circular method
+(3) Circumferential method
+(4) Collimation method
+= 4
+~ Profile (longitudinal section) levelling has many intermediate sights, so readings are usually reduced by the height of collimation (height of instrument) method.
+
+Q 78 | mds | Engineering Drawing & CAD
+Identify the odd one.
+(1) B-spline curve
+(2) Bezier curve
+(3) Ellipse
+(4) Hermite cubic curve
+= 3
+~ In CAD, B-spline, Bezier and Hermite cubic curves are synthetic (free-form) curves. An ellipse is an analytic curve defined by an equation.
+
+Q 79 | mds | Engineering Drawing & CAD
+Bezier curve ______________.
+(1) passes through each and every data point except first and last
+(2) does not pass through all data points except first and last
+(3) passes through only first control point
+(4) passes through only last control point
+= 2
+~ A Bezier curve passes through only its first and last control points. The intermediate points only shape the curve, which stays inside their convex hull.
+
+Q 80 | mds | Engineering Drawing & CAD
+Minimum _________ control points are needed to draw a quadratic B-spline curve.
+(1) four
+(2) two
+(3) one
+(4) three
+= 1
+~ The number of control points must be at least the order of the curve, which is degree + 1. Note: APPSC's key gives (1) four; by standard CAD texts (e.g. Zeid) the answer appears to be (4) three, because a quadratic (degree 2, order 3) B-spline needs at least 3 control points.
+
+Q 81 | mds | Engineering Drawing & CAD
+For the curves and splines, which is the most desirable scenario?
+(1) Wiggles should be increased
+(2) Wiggles should be minimised
+(3) Curve should have infinite wiggles
+(4) Curve should be rough
+= 2
+~ A good design curve or spline should be smooth and fair, with as few wiggles (unwanted oscillations) as possible. This is why lower-degree, piecewise splines are preferred to high-degree polynomials.
+
+Q 82 | mds | Engineering Drawing & CAD
+Which of the following is NOT an analytic entity for a wireframe model?
+(1) Circle
+(2) Arc
+(3) Spline
+(4) Chamfer
+= 3
+~ Points, lines, arcs, circles, fillets, chamfers and conics are analytic entities. Splines (cubic, Bezier, B-spline) are synthetic entities.
+
+Q 83 | mds | Engineering Drawing & CAD
+NURBS, a modelling approach stands for _______.
+(1) Notational Underestimated Recorded B-spline
+(2) Near Up Recorded B-spline
+(3) Non-negotiable Uniform Remedial B-spline
+(4) Non-Uniform Rational B-Spline
+= 4
+~ NURBS stands for Non-Uniform Rational B-Spline. It allows non-uniform knot vectors and weighted (rational) control points, so it can represent conics exactly.
+
+Q 84 | thm | IC Engines
+Identify the odd one with respect to type of lubrication system.
+(1) Vacuum sump lubrication system
+(2) Dry sump lubrication system
+(3) Wet sump lubrication system
+(4) Mist sump lubrication system
+= 1
+~ IC engine lubrication systems are mist (petroil), wet sump and dry sump. There is no "vacuum sump" system.
+
+Q 85 | thm | IC Engines
+IC engines are lubricated because of the _______ pumps.
+(1) positive velocity
+(2) negative velocity
+(3) positive displacement
+(4) negative velocity
+= 3
+~ Engine oil pumps are gear or rotor types. These are positive displacement pumps that deliver oil under pressure to the bearings.
+
+Q 86 | mfg | Engineering Materials & Heat Treatment
+Match column A with column B.
+(A) Stainless steel | (1) Ferrous steel
+(B) Aluminium | (2) Polymer
+(C) Teflon | (3) Non-ferrous steel
+(1) A-1; B-2; C-3
+(2) A-1; B-3; C-2
+(3) A-2; B-1; C-3
+(4) A-3; B-2; C-1
+= 2
+~ Stainless steel is an iron-based (ferrous) alloy and aluminium is a non-ferrous metal. Teflon (PTFE) is a polymer.
+
+Q 87 | mfg | Engineering Materials & Heat Treatment
+Which of the following material can potentially protect ferrous metal from rusting by galvanising process?
+(1) Zinc
+(2) Graphite
+(3) Cardboard
+(4) Tantalum
+= 1
+~ Galvanising coats steel with zinc. The zinc is more active than iron, so it corrodes sacrificially and protects the steel even where the coating is scratched.
+
+Q 88 | mfg | Engineering Materials & Heat Treatment
+Necking phenomenon occurring during creep testing occurs during ________ stage.
+(1) primary creep
+(2) secondary creep
+(3) tertiary creep
+(4) quaternary creep
+= 3
+~ In tertiary creep the strain rate speeds up because of necking and internal voids, and this ends in rupture. Secondary creep is the steady-state stage.
+
+Q 89 | mfg | Engineering Materials & Heat Treatment
+In eutectoid reaction of iron carbon phase diagram, ______.
+(1) solid phases convert into two different solids
+(2) liquid phase converts into two different liquids
+(3) solid phase is converted into one solid and liquid phase
+(4) liquid phase is converted into one solid and liquid phase
+= 1
+~ The eutectoid reaction at 727 °C is a solid-state change: austenite (γ) → ferrite (α) + cementite (Fe₃C), which together form pearlite. One solid becomes two different solids.
+
+Q 90 | mfg | Engineering Materials & Heat Treatment
+In ________, the same number of cations and anions are missing from lattice site.
+(1) Frenkel defect
+(2) Schottky defect
+(3) Route defect
+(4) Vale defect
+= 2
+~ A Schottky defect is a pair of cation and anion vacancies, so the crystal stays electrically neutral. In a Frenkel defect an ion leaves its site and moves to an interstitial position.
+
+Q 91 | mfg | Engineering Materials & Heat Treatment
+Study the given figure and identify the defect.
+(1) Schottky defect
+(2) Avalanche defect
+(3) Tunnel defect
+(4) Frenkel defect
+= 4
+! img/e23m-q91.png
+~ In the figure, an ion is missing from its lattice site and an extra ion sits in an interstitial position nearby. This vacancy–interstitial pair is a Frenkel defect.
+
+Q 92 | mfg | Engineering Materials & Heat Treatment
+________ is a strengthening mechanism wherein material is made harder and stronger by plastic deformation.
+(1) Wise hardening
+(2) Coupon hardening
+(3) Work hardening
+(4) Blow hardening
+= 3
+~ Work (strain) hardening comes from cold plastic deformation. Dislocations multiply and get in each other's way, which raises hardness and strength.
+
+Q 93 | mfg | Engineering Materials & Heat Treatment
+Precipitation hardening is also known as ____.
+(1) cage hardening
+(2) age hardening
+(3) strain hardening
+(4) stress hardening
+= 2
+~ Precipitation hardening is also called age hardening. After solution treatment and quenching, the alloy is aged so that fine precipitates form and block dislocations (as in Al–Cu alloys).
+
+Q 94 | mfg | Engineering Materials & Heat Treatment
+Identify the odd one with respect to types of surface treatment.
+(1) Peer carburising
+(2) Pack carburising
+(3) Ion carburising
+(4) Vacuum carburising
+= 1
+~ Pack, gas, liquid, vacuum and ion (plasma) carburising are all recognised case-hardening processes. "Peer carburising" does not exist.
+
+Q 95 | mfg | Engineering Materials & Heat Treatment
+Match column A with column B.
+(A) Tempering | (1) Hardening
+(B) Annealing | (2) Toughening
+(C) Quenching | (3) Softening
+(1) A-1; B-2; C-3
+(2) A-1; B-3; C-2
+(3) A-2; B-3; C-1
+(4) A-3; B-2; C-1
+= 3
+~ Tempering relieves brittleness and increases toughness, annealing softens the steel, and quenching hardens it (it forms martensite).
+
+Q 96 | mfg | Engineering Materials & Heat Treatment
+Select the option that is true regarding the following two statements labelled Assertion (A) and Reason (R).
+(A): Austenite is the hardest microstructure of steel.
+(R): Austenite is the supersaturated solution of carbon in iron.
+(1) Both A and R are true
+(2) A is true, but R is false
+(3) Both A and R are false
+(4) A is false, but R is true
+= 2
+~ Austenite is a soft, ductile FCC interstitial solid solution of carbon in γ-iron. Martensite, a supersaturated solution of carbon in α-iron, is the hardest structure, as Q 97 of this same paper keys. Note: APPSC's key gives (2); by standard textbooks the answer appears to be (3), because both A and R describe martensite, not austenite.
+
+Q 97 | mfg | Engineering Materials & Heat Treatment
+Which of the following microstructure imparts maximum hardness in steel ?
+(1) Austenite
+(2) Pearlite
+(3) Ferrite
+(4) Martensite
+= 4
+~ Martensite forms when steel is quenched rapidly. It is a supersaturated, body-centred tetragonal solution of carbon in iron with high lattice strain, and it is the hardest microstructure of steel.
+
+Q 98 | mfg | Casting
+Which of the following holds true for function of skim bob in the casting process?
+(1) Helps in trapping the impurities
+(2) Helps in cooling of metal
+(3) Helps in diverging the metal
+(4) Helps in casting hollow products
+= 1
+~ A skim bob is an enlargement in the gating system (in the runner or above the gate). It traps slag, dross and other lighter impurities so they do not enter the mould cavity.
+
+Q 99 | mfg | Casting
+Metal is fed in to the casting cavity by a _______.
+(1) puddle
+(2) havel
+(3) ladle
+(4) hopper
+= 3
+~ Molten metal is carried from the furnace in a ladle and poured from it into the pouring basin and gating system that feeds the mould cavity.
+
+Q 100 | mfg | Casting
+Chills are placed in _______.
+(1) sprue
+(2) mould cavity
+(3) pouring basin
+(4) riser
+= 2
+~ Chills are metal inserts placed in or on the walls of the mould cavity. They speed up local cooling and promote directional solidification towards the riser.
+
+Q 101 | mfg | Casting
+Which of the following is NOT a sand used in casting process?
+(1) Parting sand
+(2) Green sand
+(3) Loam sand
+(4) Leak sand
+= 4
+~ Parting sand, green sand and loam sand are all standard moulding sands (others include dry, facing, backing, core and system sand). "Leak sand" is not a recognised foundry sand.
+
+Q 102 | mfg | Casting
+Which rule is used for calculating the solidification time for the given volume of casting?
+(1) Namibear’s rule
+(2) Rockford rule
+(3) Chvorinov’s rule
+(4) Tolonov’s rule
+= 3
+~ Chvorinov's rule gives the solidification time as t = C(V/A)ⁿ (n ≈ 2), where V/A is the casting's volume-to-surface-area ratio (its modulus). It is also the basis for riser design.
+
+Q 103 | mfg | Metal Forming
+What is the stress type applied on a component during blanking?
+(1) Compressive stress
+(2) Tensile stress
+(3) Shear stress
+(4) Both tension and compression stress
+= 3
+~ Blanking (like punching) is a shearing operation. The punch and die shear the sheet along the cut edge, and the force needed is F = perimeter × thickness × shear strength.
+
+Q 104 | mfg | Metal Forming
+Which of the following is NOT a extrusion process?
+(1) Direct extrusion
+(2) Indirect extrusion
+(3) Hydrostatic extrusion
+(4) Inclined extrusion
+= 4
+~ The extrusion processes are direct (forward), indirect (backward), hydrostatic, impact and lateral extrusion. "Inclined extrusion" is not one of them.
+
+Q 105 | mfg | Metal Forming
+Select the correct option based on the given statements.
+‘Punching/Blanking are similar process wherein punch removes small pieces of metal from the sheet’.
+Statement A: If the small removed piece is discarded, the process is blanking.
+Statement B: If the small removed piece is used and rest of the sheet is discarded, the process is punching.
+(1) Only statement A is correct
+(2) Only statement B is correct
+(3) Both statements A and B are correct
+(4) Neither statement A nor B is correct
+= 4
+~ The two definitions are swapped. In blanking the removed piece (the blank) is the product and the rest of the sheet is scrap. In punching (piercing) the removed slug is scrap and the sheet with the hole is the product, so both statements are false.
+
+Q 106 | mfg | Metal Forming
+Atomisation process in powder metallurgy primarily ___________.
+(1) produces powders
+(2) relives stresses
+(3) gathers atoms
+(4) sinters atoms
+= 1
+~ Atomisation is a powder-production method. A stream of molten metal is broken up into fine droplets by a high-pressure gas or water jet, and the droplets solidify into powder particles.
+
+Q 107 | mfg | Metal Forming
+Which of the following is true for the conventional powder metallurgy process?
+(1) Blending is done after sintering.
+(2) Sintering is done after blending.
+(3) Sintering is done before atomisation.
+(4) Atomisation is done after blending.
+= 2
+~ The conventional powder metallurgy sequence is powder production (e.g. atomisation) → blending/mixing → compaction → sintering → secondary operations. So sintering comes after blending.
+
+Q 108 | mfg | Welding
+Match column A with column B.
+(A) Welding | (1) Between 450°C to 850°C
+(B) Brazing | (2) Below 450°C
+(C) Soldering | (3) Above 900°C
+(1) A-3; B-1; C-2
+(2) A-1; B-3; C-2
+(3) A-1; B-2; C-3
+(4) A-3; B-2; C-1
+= 1
+~ Soldering uses filler metals that melt below about 450°C. Brazing fillers melt above 450°C but below the base metal's melting point. Welding melts the base metal itself at much higher temperatures (above about 900°C for common metals), so the match is A-3, B-1, C-2.
+
+Q 109 | mfg | Welding
+Which of following are NOT alloys used for soft soldering?
+(1) Tin – Lead – Antimony
+(2) Tin – Lead
+(3) Tin – Lead – Cadmium
+(4) Tin – Lead – Vanadium
+= 4
+~ Common soft solders are tin–lead alloys, sometimes with added antimony or cadmium (or silver or bismuth). Vanadium is not used as a soft-solder alloying element.
+
+Q 110 | mfg | Welding
+Identify the odd one with respect to classification of welding process
+(1) Gas welding
+(2) Forge welding
+(3) Friction stir welding
+(4) Ultrasonic welding
+= 1
+~ Gas welding is a fusion welding process because the base metal is melted. Forge, friction stir and ultrasonic welding are solid-state processes, where the joint forms without melting.
+
+Q 111 | mfg | Welding
+Which of the following is NOT a terminology of friction stir welding, a solid state welding process?
+(1) Tool shoulder
+(2) Pin radius
+(3) Pin length
+(4) Electrode grade
+= 4
+~ Friction stir welding uses a non-consumable rotating tool, described by its shoulder, pin radius/diameter and pin length. It uses no electrode, so "electrode grade" belongs to arc welding.
+
+Q 112 | mfg | Non-traditional Machining & CNC
+Which of the following is an additive manufacturing technique?
+(1) Diluted enamel deposition
+(2) Direct energy deposition
+(3) Dribbled escalated deposition
+(4) Diverted energy deposition
+= 2
+~ Directed energy deposition (DED) is one of the seven ASTM additive manufacturing categories. A focused laser, electron beam or arc melts powder or wire as it is deposited, layer by layer. The other options are made-up names.
+
+Q 113 | mfg | Non-traditional Machining & CNC
+Select the option that is true regarding the following two statements labelled Assertion (A) and Reason (R).
+(A): Material wastage is less in additive manufacturing route as compared to conventional manufacturing route.
+(R): Additive manufacturing is a layer by layer deposition technique.
+(1) Both A and R are false
+(2) A is true, but R is false
+(3) Both A and R are true
+(4) A is false, but R is true
+= 3
+~ Additive manufacturing builds the part layer by layer and deposits material only where it is needed. It therefore wastes far less material than subtractive (conventional machining) routes, so both A and R are true.
+
+Q 114 | mfg | Machining & Machine Tools
+The cutting speed of a milling cutter is 31.4 m/min. Find the diameter of cutter if RPM is 100.
+(1) 100 mm
+(2) 10 mm
+(3) 1000 mm
+(4) 1 mm
+= 1
+~ V = πDN/1000 (V in m/min, D in mm), so D = 1000V/(πN) = 1000 × 31.4/(π × 100) ≈ 100 mm.
+
+Q 115 | mfg | Machining & Machine Tools
+Chisels have a _________ cross-section.
+(1) square
+(2) triangular
+(3) semi-circular
+(4) octagonal
+= 4
+~ Bench (cold) chisels are forged from octagonal-section tool steel bar. The octagonal shank gives a good grip and stops the chisel rolling off the bench.
+
+Q 116 | mfg | Machining & Machine Tools
+Match column A with column B.
+(A) Reducing the diameter of shaft | (1) Drilling machine
+(B) Joining two plates | (2) Lathe machine
+(C) Hole making in plate | (3) Welding machine
+(1) A-1; B-2; C-3
+(2) A-2; B-1; C-3
+(3) A-2; B-3; C-1
+(4) A-3; B-2; C-1
+= 3
+~ A shaft's diameter is reduced by turning on a lathe, plates are joined by welding, and holes are made with a drilling machine: A-2, B-3, C-1.
+
+Q 117 | mfg | Machining & Machine Tools
+Select the option that is true regarding the following two statements labelled Assertion (A) and Reason (R).
+(A): Three jaw chuck is known as self-centring chuck.
+(R): Each jaw in the three jaw chuck can be adjusted independently.
+(1) A is true, but R is false
+(2) Both A and R are true
+(3) Both A and R are false
+(4) A is false, but R is true
+= 1
+~ In a three-jaw (universal) chuck a scroll plate moves all three jaws together, which makes it self-centring. Independently adjustable jaws are a feature of the four-jaw independent chuck, so R is false.
+
+Q 118 | mfg | Metrology & Inspection
+Select the correct option based on the given statements.
+‘A dimension is mentioned in a drawing as 25H7’.
+Statement A: 25 is the basic size.
+Statement B: H7 is the fit designation.
+(1) Only statement A is correct
+(2) Only statement B is correct
+(3) Neither statement A nor B is correct
+(4) Both the statements are correct
+= 4
+~ In 25H7, 25 mm is the basic size and H7 is the hole's tolerance designation (fundamental deviation H, grade IT7). APPSC accepts both statements. Note: APPSC's key gives (4); by standard textbooks the answer appears to be (1), because H7 is strictly a tolerance (class) designation, and a fit is designated by a hole–shaft pair such as H7/g6.
+
+Q 119 | mfg | Metrology & Inspection
+The symbol ⌖ (a circle with a cross through it) is for _______.
+(1) perpendicularity
+(2) position
+(3) parallelism
+(4) flatness
+= 2
+! img/e23m-q119.png
+~ In geometric dimensioning and tolerancing, a circle with crosshairs (⌖) is the positional tolerance symbol. Perpendicularity is ⊥, parallelism is ∥ and flatness is a parallelogram ▱.
+
+Q 120 | mfg | Metrology & Inspection
+Which of the following symbols is for surface profile?
+(1) [closed semicircle – arc with base line]
+(2) [three horizontal lines, middle one longer]
+(3) [two concentric circles]
+(4) [single horizontal line]
+= 1
+! img/e23m-q120.png
+~ Profile of a surface is shown by a semicircle closed by a straight base line. An open arc (no base line) is profile of a line. The two concentric circles are concentricity, the three lines are symmetry and the single line is straightness.
+
+Q 121 | mfg | Metrology & Inspection
+Which of the following is NOT a grade of slip gauges?
+(1) Grade 2
+(2) Grade 1
+(3) Grade 0
+(4) Grade 5
+= 4
+~ Slip gauges are made in Grade 2 (workshop), Grade 1 (tool room), Grade 0 (inspection), Grade 00 (reference) and calibration grade. There is no Grade 5.
+
+Q 122 | mfg | Non-traditional Machining & CNC
+The nozzles for abrasive jet machining process is made from _______.
+(1) aluminium
+(2) graphite
+(3) tungsten carbide
+(4) copper
+= 3
+~ The high-velocity abrasive stream wears the nozzle rapidly, so AJM nozzles are made of hard, wear-resistant materials such as tungsten carbide or synthetic sapphire.
+
+Q 123 | mfg | Non-traditional Machining & CNC
+What is the material removal mechanism in laser beam machining process?
+(1) Cavitation
+(2) Melting and vaporisation
+(3) Mechanical shearing
+(4) Electrolysis
+= 2
+~ In LBM a focused, high-energy laser beam heats a small spot, so the material melts and vaporises (ablates) away. Electrolysis is the mechanism in ECM, and cavitation plays a role in USM.
+
+Q 124 | mfg | Non-traditional Machining & CNC
+Which of the following is NOT an advantage of CNC machining system?
+(1) Improved quality
+(2) Flexibility
+(3) Increased scrap rate
+(4) Increased productivity
+= 3
+~ CNC gives consistent, repeatable quality, so it reduces scrap. It also brings flexibility and higher productivity, which means an increased scrap rate is not an advantage.
+
+Q 125 | ipe | Production Planning & Control
+Exponential smoothing is a ________ type of forecasting method.
+(1) qualitative
+(2) market trial
+(3) market research
+(4) quantitative
+= 4
+~ Exponential smoothing is a quantitative time-series method: Fₜ₊₁ = αDₜ + (1 − α)Fₜ. Market research, market trials and the Delphi method are qualitative.
+
+Q 126 | ipe | Production Planning & Control
+Identify the correct statement.
+(1) Exponential smoothing method is used for forecasting when the horizon is large.
+(2) Exponential smoothing method is used for inventory control when the horizon is large.
+(3) Exponential smoothing method is used for repair control when the horizon is large.
+(4) Exponential smoothing method is used for forecasting when the horizon is very small/limited.
+= 1
+~ Exponential smoothing is a forecasting technique that weights past data with exponentially decreasing weights. Note: APPSC's key gives (1); by standard textbooks the answer appears to be (4), because simple exponential smoothing is mainly recommended for short-range forecasts (its forecast stays flat beyond the next period).
+
+Q 127 | ipe | Production Planning & Control
+The forecasting method which gives equal weightage to each of recent observation is ________.
+(1) exponential smoothing
+(2) moving average method
+(3) simplex method
+(4) queuing method
+= 2
+~ A simple moving average gives equal weight (1/n) to each of the last n observations. Exponential smoothing gives older data exponentially decreasing weights.
+
+Q 128 | ipe | Production Planning & Control
+In EOQ model, holding costs are defined as __________.
+(1) cost incurred due to delay
+(2) cost incurred for transporting it to final assembly
+(3) cost incurred for storing the item
+(4) cost incurred during ordering
+= 3
+~ Holding (carrying) cost is the cost of keeping items in stock. It covers storage, interest on capital, insurance, deterioration and obsolescence. Ordering cost is a separate EOQ cost.
+
+Q 129 | ipe | Production Planning & Control
+Cost of insurance is included in the ______.
+(1) maintenance cost
+(2) production cost
+(3) repair cost
+(4) carrying cost
+= 4
+~ Insurance on stock is one part of the inventory carrying (holding) cost. The other parts are storage, capital cost, taxes and obsolescence.
+
+Q 130 | ipe | Operations Research
+Linear programming method is used for ______.
+(1) optimising production processes
+(2) enabling research and development
+(3) reducing delivery times
+(4) reducing scrap
+= 1
+~ Linear programming optimises (maximises or minimises) a linear objective, such as profit or cost, subject to linear resource constraints. Its classic use is optimising product mix and production processes.
+
+Q 131 | ipe | Operations Research
+Which of the following data is NOT used for transportation model?
+(1) Origin of supply
+(2) Destination
+(3) Weight of component
+(4) Unit cost of shipping
+= 3
+~ A transportation problem needs the sources and their supplies, the destinations and their demands, and the unit shipping cost for each route. The component's weight is not an input.
+
+Q 132 | ipe | Operations Research
+Which of the following is NOT an assumption for transportation model?
+(1) Items are homogenous
+(2) Weight of the component is constant
+(3) Shipping costs per unit are same irrespective of quantity
+(4) Only one route is chosen
+= 2
+~ The transportation model assumes homogeneous items and a constant (linear) unit shipping cost on each route, among other things. The component's weight plays no part in the model, so it is not an assumption.
+
+Q 133 | ipe | Operations Research
+There ________ on critical path.
+(1) are maximum floats
+(2) are no float
+(3) are only two floats
+(4) is only one float
+= 2
+~ Activities on the critical path have zero float (slack): any delay in them delays the whole project.
+
+Q 134 | ipe | Operations Research
+From the given table, find the critical path out of the possible paths.
+Activity | Precedence | Duration (Days)
+P | – | 3
+Q | P | 7
+R | P | 5
+S | Q, R | 2
+(1) None are critical paths
+(2) All are critical paths
+(3) P–Q–S
+(4) P–R–S
+= 3
+~ Path P–Q–S takes 3 + 7 + 2 = 12 days and path P–R–S takes 3 + 5 + 2 = 10 days. The longest path, P–Q–S (12 days), is critical.
+
+Q 135 | ipe | Operations Research
+Float in PERT/CPM is a measure of _______.
+(1) project flow
+(2) project performance
+(3) flexibility in duration for an activity
+(4) activity performance
+= 3
+~ Float (slack) is how long an activity can be delayed without delaying the project, i.e. the scheduling flexibility of that activity. Total float = LST − EST.
+
+Q 136 | ipe | Operations Research
+Which of the following is a technique of PERT?
+(1) Node on node
+(2) Activity on node
+(3) Node on arrow
+(4) Activity on activity
+= 2
+~ PERT/CPM networks are drawn either as activity-on-arrow (AOA) or activity-on-node (AON). AON is the only valid convention among the options; the others are not real network conventions.
+
+Q 137 | ipe | Operations Research
+Project crashing in PERT refers to __________.
+(1) deletion of the non-critical activity
+(2) deletion of activity node
+(3) deletion of activity arrow
+(4) reduction in activity duration
+= 4
+~ Crashing shortens activity durations (usually on the critical path) by adding resources at extra cost, to cut the project completion time.
+
+Q 138 | ipe | Operations Research
+________ is used for solving linear programming problems.
+(1) Ranging method
+(2) Simplex method
+(3) Cross method
+(4) Balking method
+= 2
+~ The simplex method (Dantzig) is the standard algorithm for solving LP problems: it moves from one corner (basic feasible) solution to a better adjacent one until it reaches the optimum.
+
+Q 139 | ipe | Operations Research
+Which of the following is a type of queuing model?
+(1) Basking
+(2) Roger
+(3) Reneging
+(4) Buffon
+= 3
+~ Reneging describes a customer behaviour in queuing theory: a customer who joins a queue and then leaves it without being served. Balking (refusing to join) and jockeying (switching between queues) are the related behaviours.
+
+Q 140 | mat | Numerical Methods
+Identify the biggest disadvantage of explicit scheme in a time-dependent problem.
+(1) Limited time-step size
+(2) Small grid size
+(3) Reneging solution
+(4) Marching solution
+= 1
+~ Explicit finite-difference schemes are only conditionally stable. For the 1-D heat equation, for example, Δt is limited by αΔt/Δx² ≤ 1/2, so very small time steps are needed. Implicit schemes are unconditionally stable.
+
+Q 141 | mat | Numerical Methods
+In which conditions condition does the Newton Raphson method fail?
+(1) When equation is linear
+(2) When equation in non-linear
+(3) When function approaches infinity
+(4) When function approaches zero
+= 3
+~ Newton–Raphson iterates xₙ₊₁ = xₙ − f(xₙ)/f′(xₙ). It fails when f′(xₙ) → 0, because the correction f/f′ then blows up to infinity and the iterate shoots off. APPSC keys this as "function approaches infinity". (f → 0 just means a root has been reached.)
+
+Q 142 | mat | Numerical Methods
+Convergence of the Newton Raphson method depends on ________.
+(1) final derivative
+(2) initial assumed value
+(3) equation used
+(4) diagonal used
+= 2
+~ Newton–Raphson converges only if the initial guess x₀ is close enough to the root. A poor starting value can make it diverge or oscillate.
+
+Q 143 | mat | Numerical Methods
+If f(x) = 2x – 3, then f⁻¹(x) = ?
+(1) 2x + 3
+(2) (x/3) + 2
+(3) 1/(2x – 3)
+(4) (x + 3)/2
+= 4
+~ Write y = 2x − 3 and solve for x: x = (y + 3)/2. Hence f⁻¹(x) = (x + 3)/2.
+
+Q 144 | mat | Numerical Methods
+The number of degree of freedom is calculated as number of nodes _______ number of dependent variables.
+(1) multiplied by
+(2) divided by
+(3) added to
+(4) subtracted from
+= 1
+~ In finite element analysis, the total degrees of freedom = number of nodes × number of unknowns (dependent variables) per node. For example, 10 nodes with 2 displacements each give 20 DOF.
+
+Q 145 | mat | Numerical Methods
+Degree of freedom governs the ________ of the model.
+(1) solution time
+(2) accuracy
+(3) system
+(4) equation
+= 1
+~ The number of DOF sets the size of the system of equations to be solved, so it governs the computation (solution) time. More DOF means a larger stiffness matrix and longer run time.
+
+Q 146 | mat | Numerical Methods
+Which of the following is NOT an element of relationship in state space formulation?
+(1) Input
+(2) Output
+(3) State of system
+(4) Synergy of system
+= 4
+~ A state-space model (ẋ = Ax + Bu, y = Cx + Du) relates inputs, state variables and outputs. "Synergy of system" is not one of its elements.
+
+Q 147 | mat | Numerical Methods
+Which of the following defines the correct meaning of a model of a system?
+(1) Constructing a conceptual framework that describes a system
+(2) Calculating the degrees of freedom
+(3) Computing the system requirements
+(4) Calculating the system framework
+= 1
+~ A model is a simplified representation, i.e. a conceptual (often mathematical) framework that describes the system's behaviour, used to study or predict it.
+
+Q 148 | mat | Numerical Methods
+For equation y = 5^(log x), what will be the inverse?
+(1) X = 5 Log y
+(2) X = y^(1/log5)
+(3) X = 5^(1/log y)
+(4) X = Y Log 5
+= 2
+~ Take logs: log y = log x · log 5, so log x = log y/log 5. Then x = 10^(log y/log 5) = y^(1/log 5).
+
+Q 149 | mat | Numerical Methods
+Which of the following is NOT a method for finding non-linear root?
+(1) Bisection method
+(2) Regula falsi method
+(3) Octant method
+(4) Secant method
+= 3
+~ Bisection, regula falsi (false position) and secant are standard root-finding methods for non-linear equations. There is no "octant method".
+
+Q 150 | mat | Numerical Methods
+Which of the following methods has the highest order of convergence ?
+(1) False position method
+(2) Octant method
+(3) Secant method
+(4) Newton Raphson method
+= 4
+~ Newton–Raphson converges quadratically (order 2). The secant method's order is about 1.618, and false position converges linearly (order 1).

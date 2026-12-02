@@ -1,0 +1,831 @@
+# APPSC Assistant Executive Engineers (Notification 09/2018), Main examination Paper III: Mechanical Engineering, held May 2019.
+# Source: APPSC final key of 3 December 2019 (answers only; options are not printed). Explanations by Learn with Anil.
+# Left out: 118 (the key answer only makes sense with the options, which this key does not print).
+
+Q 1 | thm | Thermodynamics
+Which of the following is not a pure substance?
+= Mixture of air and liquid air
+~ A pure substance must have a uniform, unchanging chemical composition in all phases. Liquid air is richer in oxygen than the gaseous air above it, so a mixture of air and liquid air has a different composition in each phase and is not a pure substance (gaseous air alone is).
+
+Q 2 | thm | Thermodynamics
+3000 cm³ of a gas at a pressure of 100 kPa is compressed according to relation PVⁿ = Constant (n = 0) until the volume becomes 1500 cm³, the work transfer in this process is
+= -0.15 kJ
+~ With n = 0 the process is at constant pressure, so W = P(V2 − V1) = 100 kPa × (1500 − 3000) × 10⁻⁶ m³ = −0.15 kJ. The minus sign shows work is done on the gas (compression).
+
+Q 3 | thm | Thermodynamics
+Consider the following thermodynamic relations
+A. Tds = dh + Pdv
+B. Tds = du + Pdv
+C. Tds = dh – vdP
+D. Tds = du – vdP
+Which of the following relations are incorrect?
+= A and D
+~ The two Gibbs (T ds) relations are T ds = du + P dv and T ds = dh − v dP (B and C). Relations A and D mix the wrong terms, so they are incorrect.
+
+Q 4 | thm | Thermodynamics
+Experimental values of Critical compressibility factor (Zc) for most gases fall in a narrow range of
+= 0.2 to 0.3
+~ Measured values of Zc = PcVc/(RTc) for most real gases lie between about 0.23 and 0.31 (e.g. about 0.29 for N₂, 0.23 for water). This is well below the van der Waals prediction of 0.375.
+
+Q 5 | thm | Thermodynamics
+Consider the following statements about a mechanical energy reservoir (which is a large body)
+A. Enclosed by an adiabatic impermeable wall
+B. Capable of storing work as potential energy kinetic energy
+C. In which all processes of interest may or may not be quasi-static
+D. Capable of storing work as kinetic energy
+Which of the above mentioned statements are incorrect?
+= C
+~ A mechanical energy reservoir is a large body enclosed by an adiabatic impermeable wall that stores work as kinetic or potential energy. All processes of interest inside it are quasi-static, so statement C ("may or may not be quasi-static") is the incorrect one.
+
+Q 6 | thm | Thermodynamics
+A heat engine works between temperature limits of 27°C and 227°C, receives 500 kJ of heat from reservoir at 227°C and rejects 100 kJ of heat to 27°C reservoir.
+= Such a heat engine is impossible
+~ The claimed efficiency is (500 − 100)/500 = 0.8, but the Carnot limit is 1 − 300/500 = 0.4. No engine can beat the Carnot efficiency, so it is impossible. (Equivalently, its work of 400 kJ exceeds the reversible maximum of 200 kJ.)
+
+Q 7 | thm | Thermodynamics
+Entropy of wet steam is given by (Ts = Saturation temperature of steam and other symbols have usual meaning)
+= S = Sf + X·hfg/Ts
+~ Wet steam is saturated water plus a fraction x of evaporation. The entropy of evaporation is sfg = hfg/Ts, so s = sf + x·sfg = sf + x·hfg/Ts.
+
+Q 8 | thm | Thermodynamics
+A gas is enclosed by a piston at initial condition of 4 bar, 300 K and 1 m³. In a particular process, the gas expands isothermally until the volume becomes 10 m³. Heat exchange occurs with the atmosphere at 300 K during this process. The entropy changes for the universe during this process is
+= 0 kJ/K
+~ Heat is exchanged with the atmosphere at the same temperature (300 K) as the gas, so the transfer is reversible. Gas: ΔS = (P1V1/T) ln(V2/V1) = (400/300) ln 10 = +3.07 kJ/K. Atmosphere: −Q/T = −921/300 = −3.07 kJ/K. Total ΔS = 0.
+
+Q 9 | thm | Thermodynamics
+A thermal reservoir at 600 K transfers 100 kJ of heat to another reservoir at 400 K. The entropy generation, considering environment temperature as 300 K, is
+= 0.083 kJ/K
+~ Sgen = Q/T_cold − Q/T_hot = 100/400 − 100/600 = 0.25 − 0.167 = 0.083 kJ/K. The 300 K environment temperature is not needed here; it would only be used to find the lost work (T0·Sgen = 25 kJ).
+
+Q 10 | thm | Thermodynamics
+Entropy generation number is mathematically expressed as
+= Ṡgen/(ṁ Cp)
+~ The entropy generation number (Bejan) is the non-dimensional rate of entropy generation: Ns = Ṡgen/(ṁ cp). It is used to measure the irreversibility of heat exchangers and other flow devices.
+
+Q 11 | thm | Thermodynamics
+Which of the following for water is a compressed liquid state?
+= 1.01325 bar and 25 °C
+~ At 1.01325 bar water boils at 100 °C. At 25 °C it is below the saturation temperature for that pressure (or the pressure is above psat(25 °C) = 0.0317 bar), so it is a compressed (subcooled) liquid.
+
+Q 12 | thm | Thermodynamics
+In a Brayton cycle, use of maximum pressure ratio gives
+A. Maximum work output
+B. Work output is more than zero but less than maximum
+C. Efficiency equal to Carnot Efficiency
+D. Zero work output
+The correct statements from the above options are
+= C and D
+~ At the maximum pressure ratio, rp = (Tmax/Tmin)^(γ/(γ−1)), the compressor exit temperature equals the turbine inlet temperature. No heat is added, so net work is zero. Efficiency 1 − 1/rp^((γ−1)/γ) = 1 − Tmin/Tmax, the Carnot value.
+
+Q 13 | thm | Thermodynamics
+A power producing device is supplied with 'Q' kJ of heat from a reservoir at T1 and produces 'W' kJ of work, when operating between temperature limits of T0 and T1 (where T1 > T0), the second law efficiency of this device is given by the expression:
+= W / [Q(1 − T0/T1)]
+~ Second law efficiency = actual work / maximum (reversible) work. The maximum work from Q supplied at T1 with surroundings at T0 is Q(1 − T0/T1), so η_II = W/[Q(1 − T0/T1)].
+
+Q 14 | thm | Thermodynamics
+m1 kg of water at temperature T1 is isobarically and adiabatically mixed with m2 kg of water at temperature T2 (where T2 > T1). The entropy change of the universe is:
+= Necessarily positive
+~ Mixing fluids at different temperatures is an irreversible process. Since the system is adiabatic, all entropy change is generation, which is always positive. (For equal masses, ΔS = 2mc ln[Tm/√(T1T2)] > 0, because the arithmetic mean always exceeds the geometric mean.)
+
+Q 15 | thm | Thermodynamics
+A thermal energy reservoir at 1200 K supplies 500 kJ heat to a reversible heat engine E1. Engine E1 rejects heat Q2 to a reversible heat engine E2 at temperature T2. The engine E2 rejects heat to a thermal energy reservoir at temperature 300 K. If the efficiency of both the engines is same, then the ratio of temperatures T1: T2: T3 is
+= 2: 1 : 0.5
+~ Equal efficiencies need 1 − T2/1200 = 1 − 300/T2, so T2 = √(1200 × 300) = 600 K. Then T1 : T2 : T3 = 1200 : 600 : 300 = 2 : 1 : 0.5.
+
+Q 16 | thm | Thermodynamics
+For a steady flow process from state 1 to 2, enthalpy changes from h1 = 450 kJ/kg to h2 = 120 kJ/kg and entropy changes from s1 = 1.2 kJ/kg K to s2 = 0.9 kJ/kg K. The dead state temperature is 37 °C. The maximum work obtained in the process will be
+= 237 kJ/kg
+~ Wmax = (h1 − h2) − T0(s1 − s2) = 330 − 310 × 0.3 = 330 − 93 = 237 kJ/kg.
+
+Q 17 | thm | Thermodynamics
+Consider the following thermodynamic processes
+(A) Throttling process
+(B) Isentropic process
+(C) Isothermal process
+(D) Isopiestic process.
+Which set of processes can be considered as irreversible?
+= A and B
+~ Throttling is always irreversible: entropy rises while enthalpy stays the same. Isothermal and isopiestic (constant-pressure) processes can be done reversibly. Note: APPSC's key gives "A and B". By standard textbooks an isentropic process is normally a reversible adiabatic one, so "A only" would be expected. B is true only in the special case where the entropy generated by irreversibility is exactly removed as heat.
+
+Q 18 | thm | Thermodynamics
+The pressure, temperature and specific volume of water at critical point are
+= 221.2 bar, 374.15 °C, 0.00317 m³/kg
+~ At its critical point water has pc = 221.2 bar (22.12 MPa), tc = 374.15 °C and vc = 0.00317 m³/kg. Above this point, liquid and vapour cannot be told apart.
+
+Q 19 | thm | Thermodynamics
+A thermal energy reservoir at 800 K transfers 1000 kJ of heat to another thermal reservoir at 500 K. The ambient temperature is 27°C. The loss of available energy during the heat transfer is equal to
+= 225 kJ
+~ Loss of available energy = T0·Sgen = T0·Q(1/T2 − 1/T1) = 300 × 1000 × (1/500 − 1/800) = 300 × 0.75 = 225 kJ.
+
+Q 20 | thm | Thermodynamics
+Consider the following statements about the regenerator used in an ideal gas turbine cycle.
+A. The use of regenerator reduces heat rejected in the cycle.
+B. The use of regenerator increases heat supplied in the cycle.
+C. The use regenerator increases efficiency of the cycle up to a particular value of pressure ratio
+D. The use of regenerator increases work output.
+Out of the above statements, the correct statements are
+= A and C
+~ The regenerator moves exhaust heat to the compressed air. This cuts both the heat rejected and the external heat supplied by the same amount, while compressor and turbine work stay the same. Efficiency therefore rises, but only while the turbine exhaust is hotter than the compressor exit, i.e. below a certain pressure ratio. Work output does not change.
+
+Q 21 | thm | Power Plants & Steam
+The major exergy destruction in a Rankine cycle takes place in
+= Steam Generator
+~ In the boiler (steam generator), heat passes from very hot combustion gases (over 1500 °C) to steam at a much lower temperature. This large temperature difference makes it by far the biggest source of exergy destruction in a steam power plant.
+
+Q 22 | thm | Heat Transfer
+Which of the following non dimensional numbers represents the ratio of thermal and velocity boundary layers
+= Prandtl number
+~ Pr = ν/α compares how fast momentum diffuses with how fast heat diffuses. It therefore fixes the relative thickness of the velocity and thermal boundary layers, with δ/δt ≈ Pr^(1/3) for laminar flow over a plate.
+
+Q 23 | thm | Heat Transfer
+Heat is conducted through a 10 cm thick wall at the rate of 30 W/m² when the temperature difference across the wall is 12 °C. The thermal conductivity of the wall material is
+= 0.25 W/mK
+~ From Fourier's law, q = kΔT/L, so k = qL/ΔT = 30 × 0.1/12 = 0.25 W/mK.
+
+Q 24 | thm | Heat Transfer
+A 10 cm thick plane wall (k = 15 W/mK) generates heat at the rate of 40 kW/m³ when an electric current is passed through it. The wall surface temperature is 60 °C. The maximum temperature at the center of the wall will be
+= 63.33 °C
+~ For a plane wall with uniform heat generation, Tmax = Ts + q̇L²/(2k), where L = half-thickness = 0.05 m. Tmax = 60 + 40000 × 0.05²/(2 × 15) = 60 + 3.33 = 63.33 °C.
+
+Q 25 | thm | Heat Transfer
+For steady one dimensional heat transfer through a plate of thickness L, there can be various type of boundary conditions. The insulated boundary condition is given by
+= −k dT/dx = 0
+~ An insulated (adiabatic) surface lets no heat cross it, so the conduction heat flux there is zero: −k(dT/dx) = 0, i.e. dT/dx = 0 at that boundary.
+
+Q 26 | thm | Heat Transfer
+For a hollow cylinder, inside and outside radii, areas and heat transfer coefficients are ri, Ai, hi and ro, Ao, ho respectively. Thermal conductivity of the cylinder material is k. The overall heat transfer coefficient based on inside area of cylinder is given by the expression
+= Ui = 1 / [1/hi + (ri/k) ln(ro/ri) + Ai/(ho Ao)]
+~ The total resistance is 1/(hiAi) + ln(ro/ri)/(2πkL) + 1/(hoAo). Multiplying it by Ai = 2πriL gives 1/Ui = 1/hi + (ri/k) ln(ro/ri) + Ai/(hoAo).
+
+Q 27 | thm | Heat Transfer
+In an infinite long fin if the parameter m = √(hP/(kA)) increases, other parameters being maintained constant, then
+= The temperature drop along the length will be steeper
+~ The temperature in an infinitely long fin is θ/θb = e^(−mx). A larger m makes the exponential decay faster, so the temperature falls more steeply along the fin.
+
+Q 28 | thm | Heat Transfer
+For fully developed laminar flow in a circular tube with constant surface heat flux, the Nusselt number based on diameter is equal to
+= 4.364
+~ For fully developed laminar tube flow, Nu_D = 48/11 = 4.364 with uniform surface heat flux. With constant surface temperature it is 3.66.
+
+Q 29 | thm | Heat Transfer
+Colburn analogy for turbulent flow in a tube is given by the following expression (St = Stanton Number, Pr = Prandtl number, Cfx = local skin friction coefficient and f = friction factor)
+= St·Pr^(2/3) = f/8
+~ The Colburn (Chilton–Colburn) analogy is St·Pr^(2/3) = Cf/2. For tube flow the Darcy friction factor is f = 4Cf, so this becomes St·Pr^(2/3) = f/8.
+
+Q 30 | flm | Pipe Flow & Boundary Layer
+The equivalent diameter (hydraulic diameter) for flow through annulus between two concentric cylinders of diameters d and 2d is
+= d
+~ Dh = 4A/P = 4(π/4)(D² − d²)/[π(D + d)] = D − d = 2d − d = d.
+
+Q 31 | thm | Heat Transfer
+An enclosure consists of four surfaces 1, 2, 3 and 4. The view factors for radiation heat transfer (where the subscripts refer to the respective surfaces) are F11 = 0.1, F12 = 0.4 and F13 = 0.25. The surface areas A1 and A4 are 4 m² and 2 m² respectively. The view factor F41 is
+= 0.50
+~ By the summation rule, F14 = 1 − 0.1 − 0.4 − 0.25 = 0.25. By reciprocity, F41 = A1F14/A4 = 4 × 0.25/2 = 0.5.
+
+Q 32 | thm | Heat Transfer
+Consider the following statements about Wein's displacement law
+A. Maximum spectral emissive power is displaced to longer wavelengths with increasing temperature.
+B. Maximum spectral emissive power increases with decrease of temperature
+C. Maximum spectral emissive power is displaced to shorter wavelengths with increasing temperature
+D. Maximum spectral emissive power decreases with decrease of temperature
+The statements which are correct are
+= C and D
+~ Wien's law, λmax·T = 2898 μm·K, shows the peak moves to shorter wavelengths as temperature rises. The peak value itself, E_bλ,max ∝ T⁵, falls as temperature drops. So C and D are correct.
+
+Q 33 | thm | Heat Transfer
+For a convex surface 'i', the value of shape factor, Fii is
+= 0
+~ A flat or convex surface cannot "see" any part of itself, so none of the radiation leaving it falls back on it: Fii = 0. Only concave surfaces have Fii > 0.
+
+Q 34 | thm | Heat Transfer
+In a counter flow heat exchanger the hot and cold fluids enter at T1 and T2 respectively whereas cold fluid leaves at T3 and hot fluid leaves at T4, then LMTD is given by
+= [(T1 − T3) − (T4 − T2)] / ln[(T1 − T3)/(T4 − T2)]
+~ In counter flow, the hot inlet (T1) faces the cold outlet (T3), and the hot outlet (T4) faces the cold inlet (T2). So ΔT1 = T1 − T3, ΔT2 = T4 − T2, and LMTD = (ΔT1 − ΔT2)/ln(ΔT1/ΔT2).
+
+Q 35 | thm | Heat Transfer
+In condensation over a vertical surface, the convection coefficient varies with the thermal conductivity of liquid (k), as
+= k^0.75
+~ Nusselt's film condensation result for a vertical plate is h = 0.943[ρl(ρl − ρv)g hfg k³/(μl L ΔT)]^(1/4). So h ∝ (k³)^(1/4) = k^0.75.
+
+Q 36 | thm | Heat Transfer
+A fin will be effective only when Biot number is
+= Less than one
+~ A fin is worthwhile only when conduction inside it is strong compared with convection at its surface, i.e. Bi = h t/k is well below 1 (in practice hA/(kP) << 1). With a high Biot number the fin can even reduce heat transfer.
+
+Q 37 | thm | Heat Transfer
+For a temperature excess value of about 50 °C, the following regime of pool boiling is observed
+= Nucleate boiling
+~ APPSC treats an excess temperature of about 50 °C as being within the nucleate boiling regime, where bubbles form at nucleation sites and heat flux rises steeply toward the critical heat flux. Note: APPSC's key gives "Nucleate boiling". By standard textbooks (e.g. Cengel, Incropera) nucleate boiling of water at 1 atm ends near ΔTe ≈ 30 °C, so 50 °C would be in the transition boiling regime.
+
+Q 38 | thm | Heat Transfer
+Typical values of convective heat transfer coefficient for boiling and condensation lie in the range of
+= 2500 to 100000 W/m²K
+~ Phase-change processes involve large latent heat, so they have the highest convection coefficients, typically 2500–100,000 W/m²K. Free convection of gases, by comparison, is only about 2–25 W/m²K.
+
+Q 39 | thm | Heat Transfer
+For flow over a flat plate the hydrodynamic boundary layer thickness is 0.5 mm. The dynamic viscosity is 25×10⁻⁶ Pa s, specific heat is 2 kJ/kg K and thermal conductivity is 0.05 W/mK. The thermal boundary layer thickness would be
+= 0.5 mm
+~ Pr = μcp/k = 25×10⁻⁶ × 2000/0.05 = 1. Since δ/δt ≈ Pr^(1/3) = 1, the thermal boundary layer is also 0.5 mm thick.
+
+Q 40 | thm | Refrigeration & Air Conditioning
+The device necessary to be installed in a refrigerating machine to make it work as a heat pump is
+= Four way valve
+~ A four-way reversing valve reverses the direction of refrigerant flow. The indoor coil then acts as the condenser and the outdoor coil as the evaporator, so the same machine can heat the room.
+
+Q 41 | thm | Refrigeration & Air Conditioning
+The suction volume requirement per ton in m³/min is given by (qe is specific refrigerating effect in kJ/kg, v1 is specific volume at entry to compressor)
+= (211/qe) v1
+~ 1 TR = 211 kJ/min, so the refrigerant flow needed is 211/qe kg/min per ton. Multiplying by v1 gives the suction volume: V = (211/qe) v1 m³/min per TR.
+
+Q 42 | thm | Refrigeration & Air Conditioning
+The specific enthalpies at entry and exit of compressor are 515 kJ/kg and 530 kJ/kg respectively, 525 kJ/kg and 450 kJ/kg at entry and exit respectively of condenser. The COP of the Vapour compression cycle is
+= 4.33
+~ Throttling keeps enthalpy constant, so the evaporator inlet is at 450 kJ/kg. Refrigerating effect = 515 − 450 = 65 kJ/kg and compressor work = 530 − 515 = 15 kJ/kg, so COP = 65/15 = 4.33.
+
+Q 43 | thm | Refrigeration & Air Conditioning
+An azeotropic refrigerant
+= Behaves as a pure refrigerant
+~ An azeotrope (e.g. R-502, R-500) is a mixture that evaporates and condenses at a constant temperature, with the same composition in the liquid and vapour. It therefore behaves like a single pure substance.
+
+Q 44 | thm | Refrigeration & Air Conditioning
+Consider the following statements
+A. Multistage compression is used when pressure ratio is greater than 4 or 5.
+B. Multistage compression results in reduction of compressor work
+C. Multistage compression results in higher refrigerating capacity
+D. Multistage compression results in lower volumetric efficiency of compressor
+Out of the above mentioned statements, the correct statements are
+= A, B and C
+~ Multistage compression with intercooling (and flash gas removal) is used for high pressure ratios. It reduces work and raises the refrigerating effect. Because each stage has a smaller pressure ratio, it also improves volumetric efficiency, so D is wrong.
+
+Q 45 | thm | Refrigeration & Air Conditioning
+The optimum intermediate pressure in a compound compression refrigeration systems is (Tc is condenser temperature and Te is evaporator temperature)
+= Geometric mean of condenser and evaporator temperatures X √(Tc/Te)
+~ The simple optimum is pi = √(pc·pe), the geometric mean of the condenser and evaporator pressures. For refrigerant vapours this is corrected to pi = √(pc·pe) × √(Tc/Te). APPSC's printed answer says "temperatures", but the geometric mean is clearly meant to be of the pressures.
+
+Q 46 | thm | Refrigeration & Air Conditioning
+One of the desirable thermodynamic requirements of refrigerant absorbent pair for an absorption system is boiling point requirement. According to this requirement, the minimum temperature difference between the boiling points of absorbent and refrigerant should be
+= 200 °C
+~ The absorbent should be almost non-volatile, so that the generator drives off nearly pure refrigerant vapour. For this, its normal boiling point should be at least about 200 °C above that of the refrigerant. The NH₃–water pair fails this test and so needs a rectifier.
+
+Q 47 | thm | Refrigeration & Air Conditioning
+The maximum COP of a Vapour absorption system is 0.5. The heat source and sink temperatures are 110 °C and 55 °C. The approximate refrigeration temperature is
+= -18 °C
+~ COPmax = [(Tg − To)/Tg] × [Te/(To − Te)]. Here (383 − 328)/383 = 0.1436, so Te/(328 − Te) = 0.5/0.1436 = 3.48. This gives Te ≈ 254.8 K ≈ −18 °C.
+
+Q 48 | thm | Refrigeration & Air Conditioning
+The mass of water vapour in a sample of 2 kg of air is 0.15 kg. The specific humidity of air is
+= 0.081 kg of w.v./kg of d.a.
+~ Mass of dry air = 2 − 0.15 = 1.85 kg. Specific humidity ω = mass of vapour/mass of dry air = 0.15/1.85 = 0.081 kg/kg d.a.
+
+Q 49 | thm | Refrigeration & Air Conditioning
+Consider the following statements about heating and humidification psychrometric process
+A. Enthalpy of air increases
+B. Specific humidity increases
+C. Relative humidity may increase
+D. Relative humidity may decrease
+Out of the above statements, the correct statements are
+= A, B, C and D
+~ Heating with humidification adds both sensible heat and moisture, so enthalpy and specific humidity always rise. Relative humidity can go either way, depending on how much heating there is compared with moisture addition, so all four statements are correct.
+
+Q 50 | thm | Refrigeration & Air Conditioning
+Two air streams are mixed adiabatically. First air stream is having DBT = t1 and WBT = t1′ and second stream is having DBT = t1 and WBT = t2′, the final condition after mixing lies on
+= A vertical line joining the two states in the inverse ratio of their masses
+~ Both streams have the same dry bulb temperature, so both points lie on the same vertical DBT line of the psychrometric chart. In adiabatic mixing the mixture lies on the straight line joining the two states and divides it in the inverse ratio of the masses, so it lies on this vertical line.
+
+Q 51 | thm | Refrigeration & Air Conditioning
+In sensible cooling process, the initial DBT and DPT of the air are t1 and td respectively, temperature of the cooling coil (tc) should be such that
+= t1 > tc > td
+~ The coil must be colder than the air to cool it (tc < t1). To keep the cooling purely sensible, with no moisture condensing, the coil must stay above the dew point (tc > td).
+
+Q 52 | thm | Refrigeration & Air Conditioning
+Sol Air temperature (te) can be considered
+= equivalent outside air temperature such that the total heat transferred is the same as due to the combined effect of the incident solar radiation and outside air and wall temperature difference
+~ Sol-air temperature te = to + αI/ho is a fictitious outdoor air temperature. With convection alone, it would deliver the same heat to a sunlit wall as the actual solar radiation and outdoor air together, so cooling-load calculations can treat both effects as one.
+
+Q 53 | thm | Refrigeration & Air Conditioning
+In connection with fluorescent tubes, it may be stated that the electric power absorbed at the fitting is about
+= 25% more than necessary to produce the required lighting.
+~ A fluorescent fitting also powers its choke (ballast), which uses about 20–25% extra. Air-conditioning load estimates therefore take fluorescent lighting heat as about 1.25 × the rated lamp wattage.
+
+Q 54 | thm | Refrigeration & Air Conditioning
+ERSH (effective room sensible heat) is given by (notations: RSH is room sensible heat, OASH is outside air sensible heat and BPF is bypass factor)
+= ERSH = RSH + (OASH)(BPF)
+~ The fraction of outdoor air that bypasses the coil (BPF) reaches the room untreated. Its sensible load therefore adds to the room load: ERSH = RSH + BPF × OASH (plus any supply-duct gains and safety factor).
+
+Q 55 | thm | Refrigeration & Air Conditioning
+A thermostatic valve maintains
+= Constant degree of superheat in the evaporator
+~ A thermostatic expansion valve uses a bulb at the evaporator outlet to sense the suction temperature. It throttles the refrigerant flow to keep a constant degree of superheat (typically about 5 °C) at the evaporator exit, whatever the load.
+
+Q 56 | thm | Refrigeration & Air Conditioning
+When using a liquid line suction line heat exchanger,
+= Change in COP depends on refrigerant used
+~ The heat exchanger subcools the liquid, which raises the refrigerating effect, but it also superheats the suction vapour, which raises the specific volume and compressor work. Whether COP rises or falls depends on the refrigerant: it improves for R-12/R-134a and worsens for ammonia.
+
+Q 57 | thm | Refrigeration & Air Conditioning
+The cooling capacity of a household refrigerator (165 ltr) is approximately equal to
+= 90 W
+~ A typical domestic refrigerator of about 165 litres has a small hermetic compressor (about 1/8 hp) and a refrigerating capacity of roughly 90 W (about 0.025 TR).
+
+Q 58 | thm | Power Plants & Steam
+The maximum velocity of fluid (Cmax) is given by (h and h0 are enthalpy and stagnation enthalpy of fluid)
+= Cmax = √(2h0)
+~ h0 = h + C²/2. The velocity is greatest when all the enthalpy is turned into kinetic energy (h → 0, expansion to absolute zero), giving Cmax = √(2h0).
+
+Q 59 | thm | Power Plants & Steam
+In supersonic flow through a C-D nozzle, the density of the fluid
+= Decreases
+~ In the diverging part of a C-D nozzle the flow is supersonic (M > 1) and keeps accelerating as the area grows. Pressure, temperature and density all keep falling, and the area rises because density falls faster than velocity rises.
+
+Q 60 | flm | Turbines & Pumps
+Euler equation is given by ½[(C2² − C1²) + (U2² − U1²) + (V1² − V2²)] where C is absolute velocity of fluid at rotor, U is mean blade velocity and V is relative velocity. For an axial flow machine the following factor is zero.
+= (U2² − U1²)
+~ In an axial flow machine the fluid enters and leaves the rotor at the same mean radius, so U1 = U2. The centrifugal term (U2² − U1²)/2 is then zero.
+
+Q 61 | flm | Turbines & Pumps
+Consider the following statements
+A. For backward curved vanes, Euler head remains constant and flow rate drops
+B. For forward curved vanes, Euler head increases with increase in flow rate
+C. For forward curved vanes, Euler head increases with decrease in flow rate
+D. For backward curved vanes, Euler head goes on falling with increase in flow rate
+The correct statement/s is/are
+= B and D
+~ The Euler head is H = U2²/g − (U2/(gA2))·Q·cot β2. With forward-curved vanes (β2 > 90°) the slope is positive, so head rises with flow. With backward-curved vanes (β2 < 90°) it falls as flow increases. Radial vanes give a constant head.
+
+Q 62 | flm | Dimensional Analysis & Models
+Non dimensional combination of different variables, represented by (E/ρ)/(N²D²) is known as (E = elastic constant, ρ = density, N is rpm and D is diameter)
+= Mach number
+~ √(E/ρ) is the speed of sound a, and ND is proportional to the blade speed. So (E/ρ)/(N²D²) = (a/U)², i.e. 1/M². This group is the Mach number parameter in turbomachine dimensional analysis.
+
+Q 63 | flm | Turbines & Pumps
+If net positive suction head (NPSH) requirement for the pump is not satisfied, then
+= Cavitation will take place
+~ If the available NPSH is less than the NPSH required, the pressure at the impeller eye falls below the vapour pressure. Vapour bubbles then form and collapse, which is cavitation, causing noise, pitting and a drop in head.
+
+Q 64 | flm | Turbines & Pumps
+To prevent the jet from striking the back of the following bucket in a Pelton wheel, the speed ratio is usually kept
+= 0.46
+~ Theory gives an optimum bucket-to-jet speed ratio of 0.5. In practice it is kept around 0.43–0.47 (≈ 0.46), allowing for friction and preventing the deflected water from striking the back of the next bucket.
+
+Q 65 | flm | Turbines & Pumps
+Muschel curve of a hydraulic turbine are basically
+= Constant efficiency characteristic curve
+~ Muschel (iso-efficiency or "shell") curves are found by joining points of equal efficiency on the main characteristic curves (e.g. Q or P against N). They show the turbine's best operating zone.
+
+Q 66 | thm | Power Plants & Steam
+The small stage efficiency for an expansion process in a turbine is given by (γ = ratio of specific heats, n = polytropic index of expansion)
+= [(n − 1)/n] × [γ/(γ − 1)]
+~ For expansion, the polytropic (small stage) efficiency satisfies (n − 1)/n = ηp(γ − 1)/γ, so ηp = [(n − 1)/n]·[γ/(γ − 1)]. For compression the expression is inverted.
+
+Q 67 | thm | Power Plants & Steam
+The flow through a cascade can be considered as incompressible when
+= Mach number is below 0.3
+~ Below M ≈ 0.3, density changes are under about 5%, so cascade flow (low-speed cascade tests) can be treated as incompressible.
+
+Q 68 | thm | Power Plants & Steam
+In the compressor cascades, the various losses are
+= Profile losses ≈ 40 %, Secondary losses ≈ 40 % and annulus loss ≈ 20 %
+~ Losses in an axial compressor stage are usually split roughly as profile (blade surface) losses about 40%, secondary-flow losses about 40% and annulus (wall) losses about 20%.
+
+Q 69 | thm | Power Plants & Steam
+In a multistage velocity compounded impulse turbine with n stages, the optimum value of blade speed ratio is given by (α = Nozzle angle)
+= (1/(2n)) sin α
+~ For a velocity-compounded (Curtis) wheel with n rows of moving blades, the optimum blade speed ratio is ρopt = cos α/(2n) when α is measured from the plane of the wheel. This becomes sin α/(2n) when α is measured from the axial direction, as in APPSC's form. A single-row impulse stage (n = 1) gives cos α/2.
+
+Q 70 | thm | Power Plants & Steam
+Consider the following statements about cooling of turbine blades
+A. Internal cooling of blades can be achieved by passing cooling air from air compressor through internal cooling passages from hub to the blade tips.
+B. Internal cooling of blades can be achieved by passing cooling air from air compressor through internal cooling passages from blade tips to the hub.
+C. In external cooling, the cooling air enters the internal passages from the hub towards the tips. On its way upwards it is allowed to flow over the blade surface through a number of small orifices.
+The correct statements are
+= A and C
+~ Compressor bleed air always enters the blade at the hub (root) and flows outward to the tip. In internal (convection) cooling it stays inside the passages. In external (film) cooling it leaks through small holes to form a protective film over the blade surface. Flow from tip to hub (B) is not used.
+
+Q 71 | flm | Turbines & Pumps
+Specific speed of a hydraulic turbine is (H is head)
+= Indirectly proportional to H^(5/4)
+~ Ns = N√P/H^(5/4), so for given N and P the specific speed varies inversely with H^(5/4). APPSC's "indirectly" means "inversely".
+
+Q 72 | flm | Turbines & Pumps
+A turbine develops 9000 kW when running at 100 rpm at 64 m head. If the head is reduced to 16 m, then the speed of the turbine will be
+= 50
+~ For the same turbine, N/√H is constant (unit speed), so N2 = 100 × √(16/64) = 100 × 0.5 = 50 rpm.
+
+Q 73 | thm | Power Plants & Steam
+Following points relates to Surging in a compressor
+= Complete breakdown of the steady flow through compressor
+~ Surge happens when the mass flow is reduced below a limit, at a high pressure ratio. Delivery pressure drops below the system pressure, flow reverses and pulsates, and steady flow through the whole machine breaks down. It is more severe than rotating stall, which affects only part of the machine.
+
+Q 74 | thm | Power Plants & Steam
+Stagnation temperature in a diffuser at exit
+= Is equal to the inlet stagnation temperature
+~ A diffuser has no work and (ideally) no heat transfer, so the stagnation enthalpy h0 = h + C²/2 stays constant. For a perfect gas the stagnation temperature is therefore the same at inlet and exit, even with friction (only the stagnation pressure falls).
+
+Q 75 | thm | Power Plants & Steam
+The total to total efficiency of a turbine is ratio of (Δh is enthalpy drop, Δho is stagnation enthalpy, subscript 's' and 'a' stand for isentropic and actual respectively)
+= Δho,a / Δho,s
+~ Total-to-total efficiency compares the actual stagnation enthalpy drop with the isentropic stagnation enthalpy drop between the same inlet and exit total pressures: ηtt = (h01 − h03)/(h01 − h03s). This assumes the exit kinetic energy is put to use.
+
+Q 76 | mat | Computer Programming
+In reverse engineering process, what refers to the sophistication of the design information that can be extracted from the source code?
+= Abstraction level
+~ The abstraction level of a reverse-engineering process is how sophisticated the design information is that can be pulled out of source code (from low-level procedural detail up to program, data and architectural views). Completeness and interactivity are separate measures of the process.
+
+Q 77 | mat | Computer Programming
+Forward engineering is also known as-
+= Both renovation and reclamation
+~ In software re-engineering, forward engineering uses design information recovered from existing software to restructure or rebuild it with better quality. It is also called renovation or reclamation (Pressman).
+
+Q 78 | mat | Computer Programming
+What is the expansion of CASE tools?
+= Computer Aided Software Engineering
+~ CASE stands for Computer Aided Software Engineering. These are software tools that support the analysis, design, coding, testing and maintenance of software.
+
+Q 79 | mds | Engineering Drawing & CAD
+Which of the following is not an element of CAD/CAM package?
+= Computer aided Testing.
+~ A typical CAD/CAM package has computer-aided design (drafting and modelling), engineering analysis (CAE), manufacturing (CAM/NC part programming) and process planning (CAPP). "Computer aided testing" is not one of its standard elements.
+
+Q 80 | mfg | Non-traditional Machining & CNC
+NC contouring is an example of
+= Continuous path positioning
+~ In contouring (continuous-path) NC the tool stays in contact with the work while several axes move at the same time under control. This lets it cut lines, arcs and profiles, unlike point-to-point positioning.
+
+Q 81 | mds | Engineering Drawing & CAD
+Which of the following is not an analytical entity?
+= Spline
+~ Analytic entities such as points, lines, circles, arcs and conics are defined exactly by equations. Splines and Bezier curves are synthetic entities that are fitted through or controlled by a set of data points.
+
+Q 82 | mds | Engineering Drawing & CAD
+For generating coons patch we require?
+= Four bounding curves defining surface.
+~ A Coons patch is a surface that blends four boundary curves which meet at four corner points. The interior of the surface is interpolated from these curves.
+
+Q 83 | mfg | Non-traditional Machining & CNC
+Which of the following is not true of computer numerically controlled (CNC) machines?
+= They can learn from process errors.
+~ CNC machines store and edit part programs, give high accuracy and repeatability, and can be reprogrammed easily. However, they only follow the program and cannot learn from process errors by themselves; that would need adaptive or intelligent control.
+
+Q 84 | mfg | Non-traditional Machining & CNC
+Which of the following is a flying robot?
+= NETRA
+~ Netra is a small unmanned aerial vehicle (quadcopter) developed by DRDO with ideaForge for surveillance, so it is a flying robot.
+
+Q 85 | mfg | Non-traditional Machining & CNC
+A 'block' of information in N.C.machine program means
+= One complete instruction
+~ An NC part program is made of blocks. Each block is one complete instruction, for example N10 G01 X.. Y.. F.., and it is executed as a unit.
+
+Q 86 | mfg | Non-traditional Machining & CNC
+What is the purpose of satellite computers in Distributed Numerical Control machines?
+= To serve a group of NC machines
+~ In a hierarchical DNC system the central computer sends part programs to satellite minicomputers. Each satellite computer serves and controls a group of NC machines, which reduces the load on the central computer.
+
+Q 87 | mfg | Non-traditional Machining & CNC
+Which is not a commercially available CAM Tools?
+= MaxCAM
+~ Mastercam, SolidCAM, Edgecam, CATIA and NX CAM are well-known commercial CAM packages. "MaxCAM" is not one of them.
+
+Q 88 | mfg | Engineering Materials & Heat Treatment
+How many grams are there in one amu of a material?
+= 1.66 x 10⁻²⁴ g/amu
+~ 1 amu = 1/12 of the mass of a C-12 atom = 1/Nₐ g = 1/(6.022 × 10²³) = 1.66 × 10⁻²⁴ g.
+
+Q 89 | mfg | Engineering Materials & Heat Treatment
+Copper has, 0.128 nm- atomic radius, FCC-crystal structure, and 63.5 g/mol-atomic weight. Compute its theoretical density?
+= 8.89 g/cm³
+~ FCC: n = 4 and a = 2√2·R = 0.362 nm = 3.62 × 10⁻⁸ cm. So ρ = nA/(a³Nₐ) = 4 × 63.5/((3.62 × 10⁻⁸)³ × 6.022 × 10²³) ≈ 8.89 g/cm³.
+
+Q 90 | mfg | Engineering Materials & Heat Treatment
+Which defect does the following figure depict?
+= Schottky defect
+! img/e19m-q90.png
+~ The figure shows one anion and one cation missing together from their lattice sites in an ionic crystal, which keeps the crystal electrically neutral. This is a Schottky defect. In a Frenkel defect, an ion moves to an interstitial site instead.
+
+Q 91 | mfg | Metrology & Inspection
+Durometers are used to measure?
+= Hardness of non-metallic materials like plastics
+~ A durometer (Shore hardness tester) measures how deep a spring-loaded indenter goes into the material. It is used for rubbers, elastomers and plastics.
+
+Q 92 | mfg | Engineering Materials & Heat Treatment
+In a Jominy end-quench test of the eutectoid plain-carbon steel, which of the following represents the sequence of microstructures observed from the quenched end of the specimen?
+= Martensite, Martensite and Pearlite, Fine Pearlite, Coarse Pearlite
+~ The cooling rate is highest at the quenched end and falls along the bar. So the structure changes from martensite, to martensite plus pearlite, to fine pearlite, and then to coarse pearlite at the slowly cooled end.
+
+Q 93 | mfg | Engineering Materials & Heat Treatment
+Thermosetting plastics in general?
+= have no long range crystalline lattice structure
+~ Thermosets cure into a rigid three-dimensional cross-linked network. This network is amorphous, with no long-range crystalline order, which is why thermosets do not soften again when heated.
+
+Q 94 | mfg | Engineering Materials & Heat Treatment
+Consider the following statements in a binary phase diagram:
+[a] Freezing point of the alloy is minimum.
+[b] Eutectic mixture solidifies at a constant temperature like pure metal.
+[c] Eutectic reaction is irreversible.
+[d] At eutectic temperature, liquids of two metals will change into two solids
+Which of the above statements are correct?
+= a , b and d only
+~ The eutectic composition has the lowest freezing point in the system. It solidifies at one constant temperature like a pure metal, by L → α + β. The eutectic reaction is reversible: it goes the other way on heating. So (c) is false.
+
+Q 95 | mfg | Engineering Materials & Heat Treatment
+Consider the following statements regarding material:
+[A] In micro structure external forms of the crystal may reflect the internal symmetry of atom.
+[B] Electronic structure is arrangement of electrons in different orbit of atom.
+[C] Nuclear structure can be studied by Mossbauer studies.
+Which of these statements are correct?
+= A, B and C
+~ These are the levels of material structure. Crystal shapes seen at the micro/macro level can reflect the internal atomic symmetry. Electronic structure is how electrons are arranged in their orbitals. Nuclear structure is studied by nuclear spectroscopy such as Mössbauer spectroscopy.
+
+Q 96 | mfg | Engineering Materials & Heat Treatment
+Fe-C alloy containing less than 0.83% carbon is called
+= hypo-eutectoid steel
+~ The eutectoid point of the Fe–Fe₃C system is at about 0.8 (0.83)% C. Steels below this are hypo-eutectoid (ferrite + pearlite), and steels above it are hyper-eutectoid (pearlite + cementite).
+
+Q 97 | mfg | Engineering Materials & Heat Treatment
+Austempering is employed to obtain:
+= 100% bainitic structure
+~ In austempering, the steel is quenched into a salt bath held just above Ms and kept there until austenite fully changes isothermally to bainite. This gives a fully bainitic structure that is tough, with little distortion.
+
+Q 98 | mfg | Engineering Materials & Heat Treatment
+For improving the strength of steel at elevated temperatures, which one of the following alloying element is used?
+= Tungsten
+~ Tungsten forms stable, hard carbides and resists softening, which gives hot hardness and high-temperature strength. This is why it is the main element in high-speed tool steels (e.g. 18-4-1).
+
+Q 99 | mfg | Engineering Materials & Heat Treatment
+Which is the purest form of Iron?
+= Wrought Iron
+~ Wrought iron is almost pure iron, with only about 0.02–0.08% carbon plus some slag. Cast iron and steel contain much more carbon.
+
+Q 100 | mfg | Engineering Materials & Heat Treatment
+The crystal structure of austenite is
+= face centered cubic
+~ Austenite (γ-iron) is a solid solution of carbon in FCC iron. It is stable above about 727–912 °C in plain carbon steels.
+
+Q 101 | mfg | Engineering Materials & Heat Treatment
+The coordination number for FCC crystal structure is
+= 12
+~ In FCC, each atom touches 4 neighbours in its own plane, 4 above and 4 below, so the coordination number is 12. For comparison, BCC is 8 and simple cubic is 6.
+
+Q 102 | mfg | Metal Forming
+A shell of 100 mm diameter and 100 mm height with the corner radius of 0.4 mm is to be produced by cup drawing. The required blank diameter is-
+= 224 mm
+~ The corner radius is very small (r < 10% of d), so D = √(d² + 4dh) = √(100² + 4 × 100 × 100) = √50000 ≈ 223.6 ≈ 224 mm.
+
+Q 103 | mfg | Non-traditional Machining & CNC
+Which statement is true for E.D.M.
+A. M.R.R increases with decreasing resistance
+B. M.R.R increases with decreasing capacitance
+C. M.R.R increases till optimum spark gap then decreases with increasing spark gap.
+Select the correct answer using the codes given below.
+= A and C
+~ In an RC (relaxation) EDM circuit, lower resistance charges the capacitor faster, so sparks are more frequent and MRR goes up. MRR peaks at an optimum spark gap and then falls as the gap widens. Spark energy is ½CV², so MRR rises with more capacitance, not less; that makes B false.
+
+Q 104 | mfg | Machining & Machine Tools
+The stick-slip motion is found to occur in machine tools slides under certain conditions which are-
+= At very low feed rates and when there is small difference between the coefficients of static and dynamic friction at the slider and guide way interfaces.
+~ Stick-slip is a jerky, intermittent motion of slides at very low sliding speeds (feeds). It is caused by the difference between static and kinetic friction at the slide–guideway interface. Note: APPSC's key says "small difference"; textbooks usually say stick-slip becomes worse as the gap between static and dynamic friction grows, which is why anti-friction (rolling or hydrostatic) guideways are used.
+
+Q 105 | mfg | Metal Forming
+Consider the correct sequence of following steps involved in hammer forging a connecting rod from barstock:
+a. Blocking
+b. Trimming
+c. Finishing
+d. Fullering
+e. Edging
+= d e a c b
+~ The bar is first fullered to reduce the section and spread the metal, then edged to gather it, then blocked to the rough shape, then finished in the finishing impression, and finally trimmed to remove the flash: d-e-a-c-b.
+
+Q 106 | mds | Joints, Shafts & Keys
+In an interference fit between a shaft and a hub, the state of stress in the shaft due to interference fit is
+= a compressive tangential stress and a compressive radial stress
+~ The hub squeezes the shaft with the contact pressure p. In a solid shaft this gives σr = σt = −p, so both the radial and the tangential stress are compressive. The hub has tensile hoop stress.
+
+Q 107 | mfg | Welding
+Assertion (A): Straight polarity is always recommended for Carbon‐Electrode Welding.
+Reason (R): Carbon arc is stable in straight polarity.
+= Both A and R are individually true but R is NOT the correct explanation of A
+~ Carbon-arc welding uses DC straight polarity (electrode negative). The main reason is that about two-thirds of the heat goes to the positive side, so a positive carbon electrode would wear away quickly and add carbon to the weld. The arc is also more stable in straight polarity, but that is not the main reason.
+
+Q 108 | mfg | Engineering Materials & Heat Treatment
+Which of the following factors affect the mechanical properties of a material under applied loads?
+= Shape of material
+~ How a component behaves under load depends on its geometry as well as its composition. Shape and size change the stress distribution and create stress concentrations at notches and section changes, so shape affects strength, stiffness and the way the part fails.
+
+Q 109 | mfg | Engineering Materials & Heat Treatment
+The material property which depends only on the basic crystal structure is
+= Fracture strength
+~ APPSC's key gives fracture strength. Note: by standard textbooks the property that depends only on the basic crystal structure (interatomic bonding) is the elastic constant (modulus of elasticity). Fracture strength, fatigue strength and work hardening are structure-sensitive and depend on defects, grain size and processing.
+
+Q 110 | mfg | Engineering Materials & Heat Treatment
+By adding chromium to steel which of the following property is enhanced?
+= Resistance to corrosion
+~ Chromium forms a thin, adherent, self-healing Cr₂O₃ film. With about 12% Cr or more this makes steel "stainless". Chromium also improves hardenability and wear resistance.
+
+Q 111 | mfg | Engineering Materials & Heat Treatment
+Which of the following alloy is used for making castings of firearm chamber?
+= Wood's metal
+~ Wood's metal is a Bi–Pb–Sn–Cd fusible alloy that melts at about 70 °C. It can be poured into a firearm chamber to make a cast for measuring it without damaging the steel, and the cast expands slightly on cooling so it reproduces the dimensions accurately.
+
+Q 112 | mfg | Engineering Materials & Heat Treatment
+Rate of solid-state diffusion does not depend on which of the following?
+= Gravity
+~ Diffusion in solids depends on temperature (D = D₀e^(−Q/RT)), on the concentration gradient (Fick's law), on the diffusing species and host lattice, and on crystal defects. Gravity has no practical effect on it.
+
+Q 113 | mfg | Engineering Materials & Heat Treatment
+What is the shape of the graph for steady state diffusion where the concentration of diffusion species is in the y-axis and position is in x-axis?
+= Straight line
+~ In steady-state diffusion (Fick's first law, J = −D dC/dx) the flux is constant, so dC/dx is constant. The concentration profile is therefore linear across the thickness.
+
+Q 114 | mfg | Metrology & Inspection
+Which type of microscopic technique has been developed that generate topographical maps representing the surface features and characteristics of the specimen?
+= Scanning probe
+~ Scanning probe microscopes, such as the STM and the AFM, scan a very fine tip over the surface. They build a three-dimensional topographical map of the surface features at atomic or nanometre resolution.
+
+Q 115 | mfg | Engineering Materials & Heat Treatment
+In which of the following Bravais lattices, not all axial angles are right angles?
+= Rhombohedral
+~ The rhombohedral (trigonal) lattice has a = b = c and α = β = γ ≠ 90°, so its axial angles are not right angles. Cubic, tetragonal and orthorhombic lattices have all three angles equal to 90°.
+
+Q 116 | ipe | Operations Research
+Which of the following statements are correct concerning the use of antithetic variates as part of a Monte Carlo experiment?
+(i) Antithetic variates work by reducing the number of replications required to cover the whole probability space
+(ii) Antithetic variates involve employing a similar variable to that used in the simulation, but whose properties are known analytically
+(iii) Antithetic variates involve using the negative of each of the random draws and repeating the experiment using those values as the draws
+(iv) Antithetic variates involve taking one over each of the random draws and repeating the experiment using those values as the draws
+= (i) and (iii) only
+~ Antithetic variates reduce sampling variance by pairing each draw with its "opposite" (the negative of the draw, or 1 − u for uniforms). This covers the probability space with fewer replications. Statement (ii) describes control variates, and (iv) is not the method.
+
+Q 117 | ipe | Operations Research
+Monte Carlo simulation ensures that:
+= The simulated probability distribution will be the same as the actual probability distribution
+~ In Monte Carlo simulation, random numbers are mapped onto the cumulative probability distribution of the variable. The simulated outcomes therefore follow the same probability distribution as the actual (historical) data.
+
+Q 119 | mat | Engineering Mathematics
+Implicit functions are those functions
+= Which cannot be solved for a single variable
+~ An implicit function is given by a relation F(x, y) = 0, for example x² + xy + y³ = 1, in which the dependent variable is not (or cannot easily be) written explicitly as y = f(x). An explicit function is written directly as y = f(x).
+
+Q 120 | ipe | Work Study & Quality
+In a certain factory, 80% of the parts fabricated conform to the norms. Every part fabricated in this factory is subjected to three independent quality control operations. We suppose that each of these operations classifies as non-defective 95% of the parts that effectively conform to the norms, and 10% of the parts that are in fact defective. The probability that a part that has been sold conforms to the norms:
+= 0.9997
+~ A part is sold only if it passes all three checks. By Bayes' theorem, P(conforms | passed) = 0.8 × 0.95³ / (0.8 × 0.95³ + 0.2 × 0.1³) = 0.6859/0.6861 ≈ 0.9997.
+
+Q 121 | ipe | Production Planning & Control
+A product is made-to-stock. Annual demand is 60,000 units. Each unit costs $4.00 and the annual holding cost rate = 25%. Setup cost to produce this product is $300. Total inventory costs for this situation is:
+= $6000
+~ The holding cost is H = 0.25 × 4 = $1 per unit per year, so EOQ = √(2DS/H) = √(2 × 60000 × 300/1) = 6000 units. At the EOQ, setup cost = holding cost = $3000 each, so total inventory cost = √(2DSH) = $6000 (purchase cost excluded).
+
+Q 122 | ipe | Work Study & Quality
+Four basic characteristics of an optimal process are:
+= Economy, efficiency, productivity, quality
+~ An optimal production process uses resources economically and efficiently, gives high productivity, and delivers the required quality.
+
+Q 123 | ipe | Work Study & Quality
+Fifty observations of a production operation revealed a mean cycletime of 10 min. The worker was evaluated to be performing at 90%efficiency. Assuming the allowances to be 10% of, the normal time,the standard time (in seconds) for the job is:
+= 9.9
+~ Normal time = 10 × 0.90 = 9 min. Standard time = 9 × (1 + 0.10) = 9.9. Note: APPSC's key gives 9.9, which is the standard time in minutes (594 s), even though the question says "in seconds".
+
+Q 124 | ipe | Work Study & Quality
+A stopwatch time study on an operator with a performance rating of 120 yielded a time of 2 min. If allowances of 10% of the total available time are to be given, the standard time of the operation is:
+= 2.64 min
+~ Normal time = 2 × 120/100 = 2.4 min. Adding the allowance as 10% of normal time gives 2.4 × 1.1 = 2.64 min, which is APPSC's answer. Note: if the allowance is taken strictly as 10% of the total available time, standard time = 2.4/(1 − 0.1) ≈ 2.67 min.
+
+Q 125 | ipe | Production Planning & Control
+A manufacturing shop processes sheet metal jobs, wherein each job must pass through two machines (M1 and M2, in that order). The processing time (in hours) for these jobs is:
+Job: P, Q, R, S, T, U
+M1: 15, 32, 8, 27, 11, 16
+M2: 6, 19, 13, 20, 14, 7
+The optimal make-span (in hours) of the shop is:
+= 115
+~ Johnson's rule: jobs whose smallest time is on M1 go first in ascending M1 time (R, T); jobs whose smallest time is on M2 go last in descending M2 time (S, Q, U, P). The sequence R-T-S-Q-U-P gives M1 finishing at 109 h, and M2 finishes P at 109 + 6 = 115 h.
+
+Q 126 | ipe | Production Planning & Control
+The current date in the production calendar of the XYZ Company is day 15. There are three orders (A, B, and C) to be processed at a particular work center. The orders arrived in the sequence A-B-C at the work center. The following table indicates the remaining process time and production calendar due date for each order:
+Order | Remaining process time | Due date
+A | 5 days | Day 25
+B | 16 days | Day 34
+C | 7 days | Day 24
+The sequence of the orders that would be scheduled using critical ratio:
+= B - C - A
+~ CR = (due date − today)/remaining process time. A = 10/5 = 2.0, B = 19/16 = 1.19, C = 9/7 = 1.29. The lowest CR is scheduled first, giving B-C-A.
+
+Q 127 | ipe | Work Study & Quality
+Quality control chart for averages was maintained for a dimension of the product. After the control was established, it was found that the standard deviation (σ) of the process was 1.00 mm The dimension of the part is 70 ± 2.5 mm. Parts above 72.5 mm can be reworked but parts below 67.5 mm have to be scrapped. What should be the setting of the process to ensure production of no scrap and to minimize the rework?
+= 70.5 mm
+~ For practically no scrap, the lower 3σ limit should sit on the lower specification limit: μ − 3σ = 67.5, so μ = 67.5 + 3 × 1 = 70.5 mm. Any higher setting would only add more rework.
+
+Q 128 | ipe | Work Study & Quality
+In a weaving operation, the parameter to be controlled is the number of defects per 10 square yards of material. Control chart appropriate for this task is:
+= C-chart
+~ The c-chart is used for the number of defects (non-conformities) in a constant inspection unit, here 10 sq. yd of cloth, and it follows the Poisson distribution. p- and np-charts are for the fraction or number of defective items.
+
+Q 129 | ipe | Production Planning & Control
+In an MRP system, component demand is
+= calculated by the MRP system from the master production schedule
+~ Component demand is dependent demand. MRP calculates it by exploding the master production schedule through the bill of materials and then netting against inventory records; it is not forecast independently.
+
+Q 130 | ipe | Production Planning & Control
+Given the data 63, 64, 66, 67, 67, 69, 71, 72.
+Forecast for the ninth period using linear regression:
+= 73.11
+~ With x = 1…8: x̄ = 4.5, ȳ = 67.375, b = Σ(x−x̄)(y−ȳ)/Σ(x−x̄)² = 53.5/42 = 1.274, a = 67.375 − 1.274 × 4.5 = 61.64. The forecast is y₉ = 61.64 + 1.274 × 9 ≈ 73.11.
+
+Q 131 | ipe | Production Planning & Control
+Regarding supply chain which statement is correct?
+= Information and money flow in one direction and the goods flow in the other direction.
+~ In a supply chain, goods (materials and products) flow downstream from suppliers to customers. Money (payments) and demand information (orders) flow mainly upstream, in the opposite direction.
+
+Q 132 | tom | Mechanisms & Kinematics
+The distance between the two parallel shafts connected by Oldham's coupling is 25mm. If the speed of the driving shaft is 60rpm then the maximum speed of sliding of the tongue of intermediate piece will be:
+= 50π
+~ The maximum sliding velocity in an Oldham's coupling is ω × (distance between the shaft axes). Here ω = 2π × 60/60 = 2π rad/s, so v = 2π × 25 = 50π mm/s (≈ 157 mm/s).
+
+Q 133 | tom | Mechanisms & Kinematics
+The crank and slotted lever quick return motion mechanism used in a shaping machine is
+= an inversion of the single slider-crank chain.
+~ The crank and slotted-lever quick-return mechanism is obtained by fixing the link that is the crank in the slider-crank mechanism (the second inversion), with the slotted lever oscillating about a fixed pivot. It is therefore an inversion of the single slider-crank chain.
+
+Q 134 | tom | Cams, Belts & Brakes
+The profile of a cam in a particular zone is given by x = √3 cosθ and y = sinθ. The normal to the cam profile with respect to x axis at θ = 45° is at an angle
+= π/3
+~ The tangent slope is dy/dx = cosθ/(−√3 sinθ) = −1/√3 at θ = 45°. The normal slope is the negative reciprocal, √3, so the normal makes tan⁻¹√3 = 60° = π/3 with the x-axis.
+
+Q 135 | tom | Flywheel, Governors & Balancing
+In a single cylinder IC engine with effective reciprocating mass of 1kg, has a crank length of 60mm and a connecting rod length of 180mm. If the flywheel rotates at 600rpm then the magnitude of maximum secondary force developed by the engine is
+= 8π² N
+~ Maximum secondary force = m ω² r/n, where n = l/r = 3 and ω = 2π × 600/60 = 20π rad/s. So F = 1 × (20π)² × 0.06/3 = 8π² N (≈ 79 N).
+
+Q 136 | tom | Cams, Belts & Brakes
+For circular arc cam with flat footed follower in contact with the flank, the acceleration of the follower is given by (where notations have their usual meanings)
+= ω²(R−r)cosθ
+~ When the flat follower is on the circular flank of radius R, the lift is x = (R − r)(1 − cosθ), where r is the base-circle radius. Differentiating twice gives velocity ω(R − r)sinθ and acceleration ω²(R − r)cosθ.
+
+Q 137 | tom | Cams, Belts & Brakes
+A leather belt of mass 1.0 g/cm² has a maximum permissible tensile stress is 20bar. If the cross section of the belt is 250mmX10mm then for maximum power transmission, theoretical centrifugal tension in the belt is given by:
+= 5000/3 N
+~ Maximum tension T = σA = 20 × 10⁵ × (0.25 × 0.01) = 5000 N. For maximum power transmission, the centrifugal tension Tc = T/3 = 5000/3 N. The belt density (read as 1 g/cm³) is needed only to find the corresponding speed, v = √(T/3m).
+
+Q 138 | tom | Cams, Belts & Brakes
+A prime mover running at 300rpm drives a DC generator at 600 rpm by a flatbelt drive. Diameter of pulley on the output shaft of the prime mover is 600mm with a slip of 4%. If the thickness of the belt is 6mm then the diameter of the generator pulley is approximately
+= 285mm
+~ Including belt thickness and slip: N₂/N₁ = (d₁ + t)/(d₂ + t) × (1 − s). So 600/300 = 606/(d₂ + 6) × 0.96, which gives d₂ + 6 = 290.9 and d₂ ≈ 285 mm.
+
+Q 139 | tom | Cams, Belts & Brakes
+In a chain drive, each link subtends at an angle of 45° at the centre of the sprocket. If pitch is 20mm and sprocket speed is 120rpm then average speed of the chain is equal to
+= 0.32 m/s
+~ Number of teeth T = 360°/45° = 8. Average chain speed v = T p N/60 = 8 × 0.020 × 120/60 = 0.32 m/s.
+
+Q 140 | tom | Gears & Gear Trains
+Minimum number of teeth for rack and pinion arrangement with involute profile and pressure angle of 20° is
+= 17
+~ To avoid interference with a rack (addendum = 1 module), the minimum number of pinion teeth is T = 2/sin²φ = 2/sin²20° = 17.1. This is commonly quoted as 17; some texts round up to 18.
+
+Q 141 | tom | Mechanisms & Kinematics
+In Scott-Russel mechanism for generating straight line which of the following statements is correct:
+= The mechanism have two lower kinematic turning pairs and have one lower kinematic sliding pairs
+~ The Scott-Russell mechanism is an exact straight-line mechanism built only from lower pairs: turning pairs and a sliding pair at the slider. Note: in the usual figure it is a modified slider-crank chain with three turning pairs (at O, C and Q) and one sliding pair; APPSC's key states two turning pairs and one sliding pair.
+
+Q 142 | tom | Cams, Belts & Brakes
+For a cam and follower arrangement with follower moving with uniform velocity, the acceleration in the follower at the time it starts lifting is
+= Infinite.
+~ With uniform-velocity motion, the follower's velocity jumps from zero to a finite value instantly at the start (and end) of the lift. The acceleration at those instants is therefore theoretically infinite, which is why the motion is usually modified.
+
+Q 143 | tom | Gears & Gear Trains
+A pair of spiral gears is designed to connect two non-intersecting and non-parallel shafts at an angle of 75°, if the spiral angle for the driver gear is 45° and normal reaction at point of contact is 1000N then the magnitude of axial thrust on the shaft of driven gear is
+= 500
+~ For spiral gears, shaft angle = α₁ + α₂, so the driven gear's spiral angle is α₂ = 75° − 45° = 30°. Ignoring friction, the axial thrust on the driven shaft is F sin α₂ = 1000 × sin 30° = 500 N.
+
+Q 144 | mds | Joints, Shafts & Keys
+A solid shaft is designed in simple bending and torsion in such a way that its bending moment is equal to its torsional moment then the bending stress developed in the shaft will be:
+= 2 x the torsional shear stress
+~ σb = 32M/(πd³) and τ = 16T/(πd³). With M = T, σb = 2τ.
+
+Q 145 | som | Principal Stresses & Strain Energy
+The state of stress at a point in a component is given by three principal stresses (σ, 0, 0). If the same component is subjected to a mean compressive stress of magnitude of σ/3 simultaneously then what is the maximum shear-stress in the component?
+= σ/2
+~ Adding a hydrostatic stress −σ/3 gives principal stresses (2σ/3, −σ/3, −σ/3). τmax = (σ₁ − σ₃)/2 = (2σ/3 + σ/3)/2 = σ/2. A hydrostatic stress does not change shear stress.
+
+Q 146 | mds | Bearings, Gears & Springs
+In case of a close coil helical spring, the Wahl's correction factor for a minimum possible spring index is nearly
+= 1.4
+~ The practical minimum spring index is about C = 4. Then K = (4C − 1)/(4C − 4) + 0.615/C = 15/12 + 0.154 ≈ 1.40.
+
+Q 147 | tom | Cams, Belts & Brakes
+Consider a multiple disk clutch with 4 steel and 3 bronze disks and a cone clutch with a cone pitch angle of θ°, both operating at same speed, same mean diameter and same axial load. If the coefficient of friction is also same for both clutches then the ratio of torque capacity of disk clutch to torque capacity of cone clutch, considering uniform wear is given by
+= 6sinθ
+~ Number of friction pairs n = 4 + 3 − 1 = 6, so T_disc = 6μWRm. For the cone clutch, T_cone = μWRm/sinθ. The ratio is T_disc/T_cone = 6 sinθ.
+
+Q 148 | mds | Bearings, Gears & Springs
+If a hydrodynamic bearing is subjected to large fluctuations of load with heavy impacts, then the bearing characteristic number should be
+= 15 times the bearing modulus
+~ The bearing modulus K is the value of ZN/p at which friction is minimum. To keep a safe hydrodynamic film, ZN/p is taken as 3K for normal loads and 15K where there are large load fluctuations and heavy impacts.
+
+Q 149 | tom | Cams, Belts & Brakes
+If the velocity ratio for a chain drive, containing 60 number of teeth and chain pitch of 12.7mm, is unity then the pitch circle diameter of each sprocket is given by:
+= 25.4mm
+~ With velocity ratio 1, both sprockets have 60 teeth, and the pitch circle diameter is D = p/sin(180°/T). Note: APPSC's key gives 25.4 mm; by standard textbooks the answer appears to be 12.7/sin 3° ≈ 242.7 mm, so the key looks wrong.
+
+Q 150 | som | Torsion, Springs & Cylinders
+The diameter of a solid shaft with 100mm has the same cross sectional area and length as that of the hollow shaft of outside diameter as 200mm. If the material of both the shafts is same then the ratio of angle of twist of hollow shaft with that of the solid shaft is
+= 0.5
+~ Equal areas give dᵢ² = 200² − 100² = 30000, so dᵢ = 173.2 mm. Since θ ∝ 1/J at the same torque, θ_hollow/θ_solid = 100⁴/(200⁴ − 173.2⁴) = 10⁸/(7 × 10⁸). Note: APPSC's key gives 0.5; by standard textbooks the answer appears to be 1/7 ≈ 0.143, so the key looks wrong.

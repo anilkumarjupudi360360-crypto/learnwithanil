@@ -1,0 +1,1337 @@
+# APPSC Assistant Executive Engineer (Civil) in Rural Water Supply & Sanitation Engineering Service (Notification 17/2025), Paper II: Civil & Mechanical Engineering (Common), booklet MC/EEA/605 Series A, held 28 January 2026.
+# Answers: APPSC final key of 23 April 2026 (the boxed answers in the final-key booklet, Series A). Explanations by Learn with Anil.
+# Deleted by APPSC: 74, 80, 146.
+
+Q 1 | som | Bending & Shear Stresses
+The property of a cross-section indicating resistance to bending is called
+(1) Young's modulus
+(2) Moment of inertia
+(3) Shear modulus
+(4) Poisson's ratio
+= 2
+~ The second moment of area (moment of inertia) I of a section measures its resistance to bending (σ = My/I, flexural rigidity EI). Young's modulus and shear modulus are material properties, not section properties.
+
+Q 2 | som | Columns & Struts
+According to Euler's theory, the buckling load for a column depends on
+(1) Material's density
+(2) Column's length and moment of inertia
+(3) Applied axial load
+(4) Type of loading only
+= 2
+~ Euler's load P = π²EI/Le² depends on the modulus E, the moment of inertia I and the effective length Le (end conditions). Density and the applied load do not enter the formula.
+
+Q 3 | som | Torsion, Springs & Cylinders
+Which formula estimates the shear stress in a circular shaft under torsion ?
+(1) τ = Tr/J
+(2) τ = F/A
+(3) τ = My/I
+(4) τ = Eε
+= 1
+~ From the torsion equation T/J = τ/r = Gθ/L, the shear stress at radius r is τ = Tr/J. My/I is the bending stress and F/A a direct (average) stress.
+
+Q 4 | som | Principal Stresses & Strain Energy
+The total strain energy stored in a body within the elastic limit is called
+(1) Modulus of resilience
+(2) Proof resilience
+(3) Toughness
+(4) Hardness
+= 2
+~ Proof resilience is the maximum strain energy a body can store when stressed up to the elastic limit. Modulus of resilience is the proof resilience per unit volume.
+
+Q 5 | som | Shear Force & Bending Moment
+Which is true about the relation between shear force and bending moment ?
+(1) Bending moment is the derivative of shear force
+(2) Shear force is the derivative of bending moment
+(3) Both are always constant along the beam
+(4) Shear force has no relation with bending moment
+= 2
+~ dM/dx = V: the shear force is the rate of change (derivative) of the bending moment along the beam, so the BM is maximum where the SF is zero.
+
+Q 6 | som | Principal Stresses & Strain Energy
+Maximum principal stress theory fails in predicting failure in
+(1) Ductile materials
+(2) Brittle materials
+(3) Composite materials
+(4) Heating applications
+= 1
+~ Rankine's maximum principal stress theory suits brittle materials; ductile materials fail by shear, so it is unsafe for them (e.g. in pure shear it predicts failure at τ = σy, whereas ductile materials yield at about 0.5–0.577σy).
+
+Q 7 | som | Stress, Strain & Elastic Constants
+The property of material to resist shock and impact loads without failure is called
+(1) Resilience
+(2) Toughness
+(3) Hardness
+(4) Brittleness
+= 2
+~ Toughness is the ability to absorb energy (up to fracture) under shock or impact loading; it is the area under the whole stress–strain curve. Resilience refers only to energy stored within the elastic limit.
+
+Q 8 | som | Principal Stresses & Strain Energy
+The maximum shear stress in a material subjected to principal stresses
+(1) (σ1 + σ2)/2
+(2) (σ1 − σ2)/2
+(3) σ1 × σ2
+(4) σ1/σ2
+= 2
+~ The maximum in-plane shear stress is half the difference of the principal stresses, τmax = (σ1 − σ2)/2 (the radius of Mohr's circle). (σ1 + σ2)/2 is the normal stress on the plane of maximum shear.
+
+Q 9 | som | Torsion, Springs & Cylinders
+Hoop stress in a thin cylindrical shell subjected to internal pressure is
+(1) pd/4t
+(2) pd/2t
+(3) 2pt/d
+(4) pt/d
+= 2
+~ Circumferential (hoop) stress σc = pd/2t, while the longitudinal stress is pd/4t, i.e. half the hoop stress.
+
+Q 10 | som | Torsion, Springs & Cylinders
+The maximum shear stress in thick cylinders occurs
+(1) At the inner surface
+(2) At the outer surface
+(3) At mid-thickness
+(4) Equal throughout the thickness
+= 1
+~ By Lamé's equations both the hoop stress and the radial stress are numerically greatest at the inner radius, so the maximum shear stress (σθ − σr)/2 is also greatest at the inner surface.
+
+Q 11 | som | Shear Force & Bending Moment
+Shear force in a simply supported beam with a concentrated load at mid-span is
+(1) Maximum at mid-span
+(2) Zero at the supports
+(3) Maximum at supports
+(4) Uniform across the length
+= 3
+~ Each reaction is W/2, so the SF is ±W/2 (maximum in magnitude) starting at the supports and changes sign under the load at mid-span, where the bending moment is maximum.
+
+Q 12 | som | Columns & Struts
+Euler's critical load for a pin-ended column is inversely proportional to the square of its
+(1) Radius of gyration
+(2) Length
+(3) Cross-sectional area
+(4) Diameter
+= 2
+~ For a pin-ended column P = π²EI/L², so the critical load varies inversely as the square of the length.
+
+Q 13 | som | Torsion, Springs & Cylinders
+The angle of twist θ in a shaft subjected to torque T is given by
+(1) θ = TL/GJ
+(2) θ = GJ/TL
+(3) θ = TJ/GL
+(4) θ = L/GTJ
+= 1
+~ From T/J = Gθ/L, the angle of twist is θ = TL/GJ, where GJ is the torsional rigidity.
+
+Q 14 | som | Torsion, Springs & Cylinders
+For a hollow circular shaft with outer diameter D and inner diameter d, the polar moment of inertia is
+(1) (π/32)(D⁴ − d⁴)
+(2) (π/64)(D⁴ − d⁴)
+(3) (π/32)(D² − d²)
+(4) (π/64)(D² − d²)
+= 1
+~ J = (π/32)(D⁴ − d⁴). The expression with π/64 is the moment of inertia about a diameter, which is half of J.
+
+Q 15 | som | Torsion, Springs & Cylinders
+The ratio of maximum bending stress to maximum shear stress developed in a shaft under combined bending and torsion is
+(1) M/T
+(2) T/2M
+(3) 2M/T
+(4) M/2T
+= 3
+~ Bending stress σb = 32M/(πd³) and torsional shear stress τ = 16T/(πd³), so σb/τ = 2M/T.
+
+Q 16 | som | Stress, Strain & Elastic Constants
+In a bar subjected to axial load, the change in length is proportional to
+(1) Cross-sectional area
+(2) Cube of its length
+(3) Applied load
+(4) None of the above
+= 3
+~ δL = PL/(AE): the elongation is directly proportional to the load P (and length L) and inversely proportional to the area A.
+
+Q 17 | som | Principal Stresses & Strain Energy
+For a 2D stress system with σx = 50 MPa, σy = −10 MPa and τxy = 20 MPa, the maximum principal stress is
+(1) 50 MPa
+(2) 56.18 MPa
+(3) 37.5 MPa
+(4) 60 MPa
+= 2
+~ σ1 = (σx + σy)/2 + √[((σx − σy)/2)² + τxy²] = 20 + √(30² + 20²) = 20 + 36.06 ≈ 56.06 MPa, so option (2) (56.18 MPa) is the nearest value.
+
+Q 18 | som | Shear Force & Bending Moment
+The shear force at the fixed end of a cantilever beam with a point load at the free end is
+(1) Zero
+(2) Equal to the load
+(3) Half the load
+(4) Double the load
+= 2
+~ With only an end load W, the shear force is constant and equal to W along the whole span, including the fixed end. The bending moment there is WL.
+
+Q 19 | som | Columns & Struts
+For both ends fixed, Euler's critical load for a column is
+(1) π²EI/l²
+(2) 2π²EI/l²
+(3) 4π²EI/l²
+(4) π²EI/4l²
+= 3
+~ With both ends fixed, Le = l/2, so P = π²EI/(l/2)² = 4π²EI/l². π²EI/4l² is the case with one end fixed and the other free.
+
+Q 20 | som | Principal Stresses & Strain Energy
+In Mohr's circle, the radius represents
+(1) Maximum principal stress
+(2) Average normal stress
+(3) Maximum shear stress
+(4) None of the above
+= 3
+~ The radius R = √[((σx − σy)/2)² + τxy²] = (σ1 − σ2)/2, which is the maximum in-plane shear stress. The centre gives the average normal stress.
+
+Q 21 | som | Torsion, Springs & Cylinders
+The radial stress in a thin-walled cylinder at the surface is
+(1) Equal to the hoop stress
+(2) Equal to the longitudinal stress
+(3) Zero
+(4) Twice the hoop stress
+= 3
+~ In thin-cylinder theory the radial stress is very small compared with the hoop and longitudinal stresses and is neglected (it is zero at the free outer surface), giving a biaxial stress state.
+
+Q 22 | som | Bending & Shear Stresses
+Shear stress distribution in a rectangular section is
+(1) Maximum at centre, zero at edges
+(2) Maximum at edges, zero at centre
+(3) Uniform
+(4) Maximum at centre, minimum at top and bottom
+= 1
+~ τ = VAȳ/(Ib) gives a parabolic distribution: zero at the top and bottom edges and maximum (1.5 × average) at the neutral axis, which is at the centre.
+
+Q 23 | mds | Design for Static & Fatigue Loads
+Fatigue failure in materials is most likely under
+(1) Static loading
+(2) Dynamic repetitive loading
+(3) Impact loading
+(4) Bending only
+= 2
+~ Fatigue is failure caused by repeated or fluctuating (cyclic) stresses, often well below the static strength, through crack initiation and growth.
+
+Q 24 | som | Stress, Strain & Elastic Constants
+The number of independent elastic constants for a linear elastic isotropic and homogeneous material is
+(1) 4
+(2) 3
+(3) 2
+(4) 1
+= 3
+~ An isotropic material has two independent constants (for example E and μ). G and K follow from E = 2G(1 + μ) = 3K(1 − 2μ).
+
+Q 25 | som | Stress, Strain & Elastic Constants
+A brass bar of solid section is encased in a steel tube shown in figure. The coefficient of expansion of steel is 11.2 × 10⁻⁶ per °C and the coefficient of expansion of brass is 16.5 × 10⁻⁶ per °C. The composite bar is heated through 60°C. Now consider the following statements :
+i. The stress in the brass will be tensile.
+ii. The stress in the steel will be tensile.
+iii. The stress in the brass will be compressive.
+iv. The stress in the steel will be compressive.
+Which of the statements given above are correct ?
+(1) i and ii
+(2) i and iii
+(3) ii and iv
+(4) ii and iii
+= 4
+! img/e26c-q25.png
+~ Brass has the larger coefficient of expansion, so it wants to expand more than the steel. The steel holds it back (brass in compression), and the brass pulls the steel along (steel in tension).
+
+Q 26 | som | Stress, Strain & Elastic Constants
+Thermal stress in a composite bar does not depend on which of the following factors ?
+(1) Coefficient of thermal expansion
+(2) Temperature change
+(3) Area of cross-section
+(4) Modulus of elasticity
+= 3
+~ Thermal stress arises from restrained free expansion αΔT, and the stress is E times the prevented strain, so α, ΔT and E always enter (for a single fully restrained bar σ = EαΔT, independent of area). Note: in a composite bar the two stresses also depend on the area ratio (σ1A1 = σ2A2), but area is the intended answer.
+
+Q 27 | som | Stress, Strain & Elastic Constants
+Total elongation produced in a bar due to its self-weight is given by
+(1) 9.81ρl²/E
+(2) 9.81ρl²/2E
+(3) 9.81ρl/E
+(4) 9.81ρ²l/2E
+= 2
+~ For a uniform bar hanging under its own weight, δ = wl²/(2E) with specific weight w = ρg = 9.81ρ. This is half the elongation that the same total weight would cause if applied at the end.
+
+Q 28 | som | Stress, Strain & Elastic Constants
+Poisson's ratio for aluminium is
+(1) 0.13
+(2) 0.23
+(3) 0.33
+(4) 0.43
+= 3
+~ Aluminium alloys have μ ≈ 0.33 (steel about 0.27–0.30, concrete about 0.15–0.2).
+
+Q 29 | som | Stress, Strain & Elastic Constants
+If the Poisson's ratio of a material is 0.4, then the ratio of the shear modulus of elasticity to modulus of elasticity is
+(1) 5/7
+(2) 7/5
+(3) 5/14
+(4) 5/12
+= 3
+~ E = 2G(1 + μ), so G/E = 1/[2(1 + 0.4)] = 1/2.8 = 5/14.
+
+Q 30 | som | Principal Stresses & Strain Energy
+Which one of the following Mohr's circles Fig. represents the state of pure shear ?
+(1) Circle in figure (1)
+(2) Circle in figure (2)
+(3) Circle in figure (3)
+(4) Circle in figure (4)
+= 3
+! img/e26c-q30.png
+~ In pure shear σx = σy = 0, so Mohr's circle is centred at the origin with radius τ, giving σ1 = +τ and σ2 = −τ. The circles touching the origin represent uniaxial tension or compression.
+
+Q 31 | som | Torsion, Springs & Cylinders
+A circular solid shaft is subjected to a bending moment of 400 kN-m and a twisting moment of 300 kN-m. On the basis of the maximum principal stress theory, the direct stress is σ and according to the maximum shear stress theory, the shear stress is τ. The ratio σ/τ is
+(1) 1/5
+(2) 3/9
+(3) 9/5
+(4) 11/6
+= 3
+~ σ = (16/πd³)[M + √(M² + T²)] = (16/πd³)(400 + 500) and τ = (16/πd³)√(M² + T²) = (16/πd³)(500), so σ/τ = 900/500 = 9/5.
+
+Q 32 | som | Deflection of Beams
+A cantilever beam carries a load W uniformly distributed over its entire length. If the same load is placed at the free end of the same cantilever, then the ratio of maximum deflection in the first case to that in the second case will be
+(1) 3/8
+(2) 8/3
+(3) 5/8
+(4) 8/5
+= 1
+~ With the total load W spread as a UDL, δ = WL³/8EI. With W at the free end, δ = WL³/3EI. The ratio is (1/8)/(1/3) = 3/8.
+
+Q 33 | som | Shear Force & Bending Moment
+The given figure shows the shear force diagram for the beam ABCD. Bending moment in the portion BC of the beam
+(1) is a non-zero constant
+(2) is zero
+(3) varies linearly from B to C
+(4) varies parabolically from B to C
+= 1
+! img/e26c-q33.png
+~ In BC the shear force is zero, and since dM/dx = V the bending moment is constant there. Its value equals the area of the SFD from A to B, which is not zero (pure bending, as in a beam with two equal symmetric point loads).
+
+Q 34 | som | Bending & Shear Stresses
+Of the two prismatic beams A and B having the same length, the strongest beam in flexure will be the one having maximum
+(1) Moment of inertia
+(2) Section modulus
+(3) Area of cross-section
+(4) None of these
+= 2
+~ Moment of resistance M = σZ, so for a given allowable stress the beam with the larger section modulus Z = I/ymax is stronger in bending.
+
+Q 35 | som | Stress, Strain & Elastic Constants
+In a tensile test, what is the term for the maximum stress that a material can withstand before breaking ?
+(1) Yield strength
+(2) Ultimate tensile strength
+(3) Fatigue strength
+(4) Elastic limit
+= 2
+~ Ultimate tensile strength is the maximum load divided by the original area, i.e. the peak of the engineering stress–strain curve before necking and fracture.
+
+Q 36 | som | Stress, Strain & Elastic Constants
+A steel bar 1.5 m long and 25 mm diameter is subjected to a tensile force of 60 kN. Find the stress developed in the bar.
+(1) 98 MPa
+(2) 122 MPa
+(3) 153 MPa
+(4) 180 MPa
+= 2
+~ A = π(25)²/4 = 490.9 mm², so σ = 60000/490.9 ≈ 122 N/mm² = 122 MPa. The length does not affect the stress.
+
+Q 37 | som | Shear Force & Bending Moment
+Point of contraflexure is the point where
+(1) Bending moment is maximum
+(2) Bending moment is zero
+(3) Shear force is zero
+(4) Load changes direction
+= 2
+~ A point of contraflexure is where the bending moment changes sign, passing through zero (as in overhanging and fixed beams). Zero shear force marks a maximum bending moment instead.
+
+Q 38 | som | Principal Stresses & Strain Energy
+Principal stresses act on planes where
+(1) Shear stress is maximum
+(2) Normal stress is zero
+(3) Shear stress is zero
+(4) Bending stress is maximum
+= 3
+~ Principal planes are planes on which the shear stress is zero. The normal stresses on them (the principal stresses) are the maximum and minimum normal stresses.
+
+Q 39 | som | Principal Stresses & Strain Energy
+Maximum principal stress theory is also known as
+(1) Tresca theory
+(2) Rankine theory
+(3) Von Mises theory
+(4) Coulomb theory
+= 2
+~ The maximum principal stress theory is Rankine's theory. Tresca (Guest) is the maximum shear stress theory and von Mises (Hencky) is the distortion energy theory.
+
+Q 40 | som | Stress, Strain & Elastic Constants
+A composite bar of two sections of equal length and equal diameter is under an axial pull of 10 kN. What will be the stresses in the two sections ?
+(1) 2.21 N/mm²
+(2) 3.18 N/mm²
+(3) 2.14 N/mm²
+(4) 3.45 N/mm²
+= 2
+~ The same 10 kN passes through both sections in series, and since the diameters are equal the stress σ = P/A is the same in both. The diameter is not printed; the keyed 3.18 N/mm² corresponds to A ≈ 3142 mm² (d ≈ 63 mm). With d = 20 mm the stress would be 31.8 N/mm².
+
+Q 41 | som | Columns & Struts
+Slenderness ratio is defined as
+(1) Length/radius of gyration
+(2) Radius/length
+(3) Area/length
+(4) Load/area
+= 1
+~ Slenderness ratio λ = Le/k, the effective length divided by the least radius of gyration k = √(I/A).
+
+Q 42 | sta | Trusses, Arches & Cables
+In a pin-jointed plane truss, a joint has two non-collinear members and no external load. The force in the members is
+(1) Tensile
+(2) Compressive
+(3) Zero
+(4) Indeterminate
+= 3
+~ At an unloaded joint with only two non-collinear members, equilibrium in two directions can only be met if both member forces are zero (both are zero-force members).
+
+Q 43 | sta | Determinacy & Indeterminate Structures
+A truss is said to be statically determinate if
+(1) m > 2j − 3
+(2) m = 2j − 3
+(3) m < 2j − 3
+(4) m = 3j
+= 2
+~ A plane truss is internally determinate (perfect) when m = 2j − 3. If m > 2j − 3 it is redundant (indeterminate), and if m < 2j − 3 it is deficient (a mechanism).
+
+Q 44 | emc | Statics & Friction
+A necessary and sufficient condition for equilibrium of a coplanar force system is
+(1) ΣF = 0
+(2) ΣM = 0
+(3) ΣFx = 0 and ΣFy = 0
+(4) ΣFx = 0, ΣFy = 0, ΣM = 0
+= 4
+~ A general coplanar (non-concurrent) force system is in equilibrium only when both the resultant force (ΣFx = 0, ΣFy = 0) and the resultant moment (ΣM = 0) vanish.
+
+Q 45 | som | Shear Force & Bending Moment
+A simply supported beam of span 4 m carries a point load of 20 kN at mid-span. The reaction at each support is
+(1) 5 kN
+(2) 10 kN
+(3) 15 kN
+(4) 20 kN
+= 2
+~ By symmetry each support carries half the load: R = 20/2 = 10 kN.
+
+Q 46 | som | Stress, Strain & Elastic Constants
+Which of these are types of normal stresses ?
+(1) Tensile and compressive stresses
+(2) Tensile and thermal stresses
+(3) Shear and bending stresses
+(4) Compressive and plane stresses
+= 1
+~ Normal stresses act perpendicular to the plane and are either tensile or compressive. Shear stress acts parallel to the plane.
+
+Q 47 | som | Stress, Strain & Elastic Constants
+Consider two bars A and B of same material tightly secured between two unyielding walls. Coefficient of thermal expansion of bar A is more than that of B. What are the stresses induced on increasing the temperature ?
+(1) Tension in both the materials
+(2) Tension in material A and compression in material B
+(3) Compression in material A and tension in material B
+(4) Compression in both the materials
+= 4
+~ The bars are in series between rigid walls, so both try to expand and are prevented. The common axial force is a push, and both bars are in compression, whatever their α values.
+
+Q 48 | som | Bending & Shear Stresses
+A cast iron T section beam is subjected to pure bending. For maximum compressive stress to be 3 times the maximum tensile stress, centre of gravity of the section from flange side is
+(1) h/2
+(2) H/3
+(3) H/4
+(4) 2/3h
+= 3
+~ Bending stress is proportional to distance from the neutral axis, so yc = 3yt and yc + yt = H, giving yt = H/4. With the flange on the tension side, the centroid is H/4 from the flange face.
+
+Q 49 | som | Principal Stresses & Strain Energy
+What is the modulus of resilience ?
+(1) The ratio of resilience to volume
+(2) The ratio of proof resilience to the modulus of elasticity
+(3) The ratio of proof resilience to the strain energy
+(4) The ratio of proof resilience to volume
+= 4
+~ Modulus of resilience is the proof resilience per unit volume, σe²/2E, i.e. the maximum strain energy stored per unit volume up to the elastic limit.
+
+Q 50 | som | Bending & Shear Stresses
+When a beam is subjected to simple bending, __________ is the same in both tension and compression for the material.
+(1) Modulus of rigidity
+(2) Modulus of elasticity
+(3) Poisson's ratio
+(4) Modulus of section
+= 2
+~ One assumption of simple bending theory is that Young's modulus E is the same in tension and compression, so the stress varies linearly about the neutral axis.
+
+Q 51 | som | Columns & Struts
+Eccentrically loaded structures have to be designed for
+(1) Uniaxial force
+(2) Biaxial force
+(3) Combined axial force
+(4) Combined biaxial force
+= 3
+~ An eccentric load is equivalent to an axial load plus a bending moment P×e, so the member must be designed for the combined axial force and bending stresses (σ = P/A ± M/Z).
+
+Q 52 | rcc | RCC Design (Limit State & WSM)
+According to IS 456-2000, the minimum eccentricity subjected to a column is
+(1) 30 mm
+(2) 20 mm
+(3) 45 mm
+(4) 50 mm
+= 2
+~ IS 456:2000 (Cl. 25.4) requires every column to be designed for a minimum eccentricity e_min = l/500 + D/30, but not less than 20 mm.
+
+Q 53 | rcc | RCC Design (Limit State & WSM)
+What is the recommended value of effective length if the column is effectively held in position and fixed against rotation in both ends ?
+(1) 0.8l
+(2) 0.5l
+(3) 0.65l
+(4) 0.9l
+= 3
+~ IS 456:2000 Table 28 gives a theoretical effective length of 0.5l for both ends fixed, but the recommended design value is 0.65l because perfect fixity is never achieved in practice.
+
+Q 54 | som | Stress, Strain & Elastic Constants
+The compressive strength of brittle materials is ________ its tensile strength.
+(1) Equal to
+(2) Less than
+(3) Greater than
+(4) One fourth
+= 3
+~ Brittle materials such as cast iron, concrete and stone are much stronger in compression than in tension (cast iron roughly 3–4 times, concrete about 10 times).
+
+Q 55 | som | Bending & Shear Stresses
+The maximum induced ________ stresses should be within the safe permissible stresses to ensure strength of the beam.
+(1) Tensile
+(2) Compressive
+(3) Bending
+(4) Lateral
+= 3
+~ For a beam to be safe in strength, the maximum bending stress σ = M/Z at the extreme fibres must not exceed the permissible bending stress of the material.
+
+Q 56 | som | Deflection of Beams
+________ curve is formed due to bending of over hanging beams.
+(1) Elastic
+(2) Plastic
+(3) Flexural
+(4) Axial
+= 1
+~ The deflected shape of the neutral axis of any loaded beam (including an overhanging beam) is called the elastic curve; its equation is EI d²y/dx² = M.
+
+Q 57 | som | Torsion, Springs & Cylinders
+The efficiency of cylindrical section is the ratio of the strength of joint to the strength of
+(1) Solid plate
+(2) Boiler plate
+(3) Circumferential plate
+(4) Longitudinal plate
+= 1
+~ Efficiency of a riveted (or welded) joint in a cylindrical shell = strength of the joint / strength of the un-pierced solid plate; it is used in the hoop stress formula σ = pd/(2tη).
+
+Q 58 | rcc | RCC Design (Limit State & WSM)
+The pitch of the lateral ties shall not be more than the least of the
+(1) 300 mm
+(2) 450 mm
+(3) 500 mm
+(4) 550 mm
+= 1
+~ IS 456:2000 Cl. 26.5.3.2(c): the pitch of transverse ties shall not exceed the least of (i) the least lateral dimension of the column, (ii) 16 times the smallest longitudinal bar diameter and (iii) 300 mm.
+
+Q 59 | som | Deflection of Beams
+The maximum ________ should not exceed the permissible limit to the span of the beam.
+(1) Slope
+(2) Deflection
+(3) Load
+(4) Bending moment
+= 2
+~ For serviceability (stiffness), the maximum deflection is limited to a fraction of the span, e.g. span/250 for final deflection in IS 456.
+
+Q 60 | som | Columns & Struts
+In Rankine's formula, failure of column is due to
+(1) Crushing only
+(2) Buckling only
+(3) Combined crushing and buckling
+(4) Shear
+= 3
+~ Rankine's formula 1/P = 1/Pc + 1/Pe combines the crushing load Pc and the Euler buckling load Pe, so it accounts for failure by both crushing and buckling.
+
+Q 61 | som | Bending & Shear Stresses
+The neutral axis of a beam under pure bending experiences
+(1) Maximum stress
+(2) Zero stress
+(3) Maximum strain
+(4) Maximum shear
+= 2
+~ Bending stress σ = My/I varies linearly with distance y from the neutral axis, so at the neutral axis (y = 0) the bending stress and strain are zero.
+
+Q 62 | som | Bending & Shear Stresses
+For maximum strength, a beam section should have
+(1) Minimum area
+(2) Maximum section modulus
+(3) Minimum depth
+(4) Uniform stress
+= 2
+~ The moment of resistance M = σ·Z, so for a given permissible stress the strongest section is the one with the largest section modulus Z.
+
+Q 63 | som | Columns & Struts
+Rankine's formula is applicable to
+(1) Long columns only
+(2) Short columns only
+(3) Intermediate columns
+(4) All columns
+= 4
+~ Rankine's empirical formula reduces to the crushing load for short columns and to Euler's load for long columns, so it is used for all columns, short, intermediate and long.
+
+Q 64 | som | Principal Stresses & Strain Energy
+Mohr's circle is used to determine
+(1) Deflection
+(2) Strain energy
+(3) Principal stresses
+(4) Modulus of elasticity
+= 3
+~ Mohr's circle is a graphical method to find normal and shear stresses on any inclined plane, in particular the principal stresses and the maximum shear stress.
+
+Q 65 | som | Bending & Shear Stresses
+Maximum shear stress in a rectangular beam occurs at
+(1) Top fiber
+(2) Bottom fiber
+(3) Neutral axis
+(4) Edge
+= 3
+~ Shear stress τ = FAȳ/(Ib) is parabolic over a rectangular section, zero at the top and bottom fibres and maximum (1.5 × average) at the neutral axis.
+
+Q 66 | som | Stress, Strain & Elastic Constants
+Temperature stresses develop when
+(1) Expansion is free
+(2) Material is brittle
+(3) Expansion is restrained
+(4) Load is applied suddenly
+= 3
+~ If a bar is free to expand there is no stress; thermal stress σ = EαΔT develops only when the expansion or contraction is prevented.
+
+Q 67 | som | Stress, Strain & Elastic Constants
+How can Poisson's ratio be expressed in terms of bulk modulus (K) and modulus of rigidity (G) ?
+(1) (3K − 4G)/(6K + 4G)
+(2) (3K + 4G)/(6K − 4G)
+(3) (3K − 2G)/(6K + 2G)
+(4) (3K + 2G)/(6K − 2G)
+= 3
+~ From E = 2G(1 + μ) = 3K(1 − 2μ), eliminating E gives μ = (3K − 2G)/(6K + 2G).
+
+Q 68 | som | Bending & Shear Stresses
+The bending stress is
+(1) Directly proportional to the distance of layer from the neutral layer
+(2) Inversely proportional to the distance of layer from the neutral layer
+(3) Directly proportional to the neutral layer
+(4) Does not depend on the distance of layer from the neutral layer
+= 1
+~ From the bending equation M/I = σ/y = E/R, σ = (M/I)·y, so bending stress is directly proportional to the distance y from the neutral layer.
+
+Q 69 | som | Stress, Strain & Elastic Constants
+The property of a material by which it can be drawn into thin wires is
+(1) Malleability
+(2) Plasticity
+(3) Ductility
+(4) Elasticity
+= 3
+~ Ductility is the ability to undergo large plastic deformation in tension, i.e. to be drawn into wires; malleability is the ability to be hammered or rolled into thin sheets.
+
+Q 70 | som | Principal Stresses & Strain Energy
+A weight of 10 kN falls by 30 mm on a collar rigidly attached to a vertical bar 4 m long and 1000 mm² in section. What will be the instantaneous stress (E = 210 GPa) ?
+(1) 149.4 N/mm²
+(2) 179.24 N/mm²
+(3) 187.7 N/mm²
+(4) 156.1 N/mm²
+= 3
+~ Impact stress σ = (P/A)[1 + √(1 + 2AEh/(PL))] = 10[1 + √(1 + 2×1000×210000×30/(10000×4000))] = 10(1 + 17.78) ≈ 187.7 N/mm².
+
+Q 71 | som | Stress, Strain & Elastic Constants
+The stress which acts in a direction perpendicular to the area is called
+(1) Shear stress
+(2) Normal stress
+(3) Thermal stress
+(4) None of the above
+= 2
+~ A stress acting normal (perpendicular) to the plane is a normal stress (tensile or compressive); shear stress acts parallel to the plane.
+
+Q 72 | som | Stress, Strain & Elastic Constants
+Which point on the stress strain curve occurs after the proportionality limit ?
+(1) Upper yield point
+(2) Lower yield point
+(3) Elastic limit
+(4) Ultimate point
+= 3
+~ On the mild-steel stress–strain curve the order is limit of proportionality → elastic limit → upper yield point → lower yield point → ultimate point, so the point immediately after the proportional limit is the elastic limit.
+
+Q 73 | som | Stress, Strain & Elastic Constants
+Three sections in a beam are of equal length of 100 mm. All three sections are pulled axially with 50 kN and due to it elongated by 0.2 mm. What will be the resultant strain in the beam ?
+(1) 0.002
+(2) 0.004
+(3) 0.006
+(4) 0.020
+= 3
+~ Each 100 mm section elongates 0.2 mm, giving a strain of 0.2/100 = 0.002 per section; APPSC's key adds the three section strains, 3 × 0.002 = 0.006. Note: APPSC's key gives (3); by standard textbooks the answer appears to be (1), because the total elongation 0.6 mm over the total length 300 mm still gives a strain of 0.002 (strains of segments in series are not added).
+
+Q 75 | som | Bending & Shear Stresses
+What is the section modulus (Z) for a rectangular section ?
+(1) bd²/6
+(2) a³/6
+(3) BD³ − bd³
+(4) D⁴ − d⁴
+= 1
+~ For a rectangle, I = bd³/12 and y_max = d/2, so Z = I/y_max = bd²/6.
+
+Q 76 | flm | Fluid Properties & Statics
+An ideal fluid is defined as a fluid which is
+(1) Compressible and viscous
+(2) Compressible and non-viscous
+(3) Incompressible and non-viscous
+(4) Incompressible and viscous
+= 3
+~ An ideal fluid is an imaginary fluid that is incompressible and has no viscosity (no shear resistance, no surface tension).
+
+Q 77 | thm | Power Plants & Steam
+Hydroelectric power plant is mainly located in
+(1) Flat areas
+(2) Hilly areas
+(3) Deserts
+(4) Deltas
+= 2
+~ A hydroelectric plant needs a large available head and a site for a storage dam, which are found in hilly or mountainous regions.
+
+Q 78 | flm | Dimensional Analysis & Models
+For a flowing fluid, a dimensionless combination of velocity (V), length scale (l) and acceleration due to gravity (g) would be
+(1) V²/(gl)
+(2) Vg/l
+(3) gl²/(gl)
+(4) l/(gV²)
+= 1
+~ V² has dimensions L²T⁻² and gl also has L²T⁻², so V²/(gl) is dimensionless; it is the square of the Froude number.
+
+Q 79 | flm | Fluid Properties & Statics
+A pressure gauge attached to a rigid tank measures a vacuum of 40 kPa inside the tank, which is situated at a site in Himadri in the Himalayan range where the elevation is 6000 m and pressure is 47.2 kPa. Determine the absolute pressure in the tank.
+(1) 7.2 kPa
+(2) 87.2 kPa
+(3) −7.2 kPa
+(4) 87.2 MPa
+= 1
+~ Absolute pressure = atmospheric pressure − vacuum pressure = 47.2 − 40 = 7.2 kPa.
+
+Q 81 | flm | Fluid Properties & Statics
+Find out diameter of a water droplet assuming surface tension between air and water as 0.075 N/m at 20°C, if the difference between internal and external pressure is 0.015 N/cm².
+(1) 3 mm
+(2) 4 mm
+(3) 2 mm
+(4) 1 mm
+= 3
+~ For a droplet Δp = 4σ/d, so d = 4σ/Δp = 4 × 0.075/150 = 0.002 m = 2 mm (0.015 N/cm² = 150 N/m²).
+
+Q 82 | flm | Kinematics & Dynamics
+Find the velocity of flow of an oil through a pipe, when the difference of mercury level in a differential U-tube manometer connected to the two tappings of the pitot tube is 100 mm. Coefficient of pitot tube C = 0.98 and specific gravity of oil = 0.8.
+(1) 4.5 m/sec
+(2) 5.5 m/sec
+(3) 6.5 m/sec
+(4) 3.5 m/sec
+= 2
+~ Head h = x(Sm/So − 1) = 0.1(13.6/0.8 − 1) = 1.6 m of oil; V = C√(2gh) = 0.98√(2 × 9.81 × 1.6) ≈ 5.49 ≈ 5.5 m/s.
+
+Q 83 | flm | Kinematics & Dynamics
+A pitot tube is fitted in a pipe to measure the flow velocity of a fluid (ρ = 0.8), what will be the flow velocity if the manometer reading fitted to the pitot tube tapping is measured as 80 mm of mercury. Cv of the pitot tube is 0.98.
+(1) 4.91 m/s
+(2) 5.91 m/s
+(3) 3.91 m/s
+(4) 6.91 m/s
+= 1
+~ Taking the fluid's specific gravity as 0.8: h = 0.08(13.6/0.8 − 1) = 1.28 m; V = 0.98√(2 × 9.81 × 1.28) ≈ 4.91 m/s.
+
+Q 84 | flm | Fluid Properties & Statics
+The depth of centre pressure (h*) of a inclined immersed surface from free surface of the liquid is
+(1) I_G sin²θ/(A h̄) + h̄
+(2) I_G² sin²θ/(A h̄) + h̄
+(3) I_G sin²θ/(A h̄) − h̄
+(4) I_G³ sin²θ/(A h̄) + h̄
+= 1
+~ For an inclined plane surface the centre of pressure lies below the centroid: h* = I_G sin²θ/(A h̄) + h̄, where h̄ is the depth of the centroid.
+
+Q 85 | flm | Fluid Properties & Statics
+The time period of oscillation of floating body (T) is given by
+(1) 2π√(k²/(GM·g))
+(2) 3π√(k²/(GM·g))
+(3) 4π√(k²/(GM·g))
+(4) 5π√(k²/(GM·g))
+= 1
+~ A floating body rolling about its metacentre behaves like a pendulum with T = 2π√(k²/(GM·g)), where k is the radius of gyration and GM the metacentric height.
+
+Q 86 | flm | Kinematics & Dynamics
+The velocity components in x and y directions in terms of stream function (ψ) are
+(1) v = −∂ψ/∂x, u = ∂ψ/∂y
+(2) v = −∂ψ/∂x, u = −∂ψ/∂y
+(3) v = ∂ψ/∂x, u = ∂ψ/∂y
+(4) v = ∂ψ/∂x, u = −∂ψ/∂y
+= 4
+~ In the sign convention of the standard Indian texts (e.g. Bansal), u = −∂ψ/∂y and v = ∂ψ/∂x, which satisfies continuity ∂u/∂x + ∂v/∂y = 0. Option (1) is the other common convention, u = ∂ψ/∂y and v = −∂ψ/∂x; only the sign is different.
+
+Q 87 | flm | Fluid Properties & Statics
+An open circular cylinder of 15 cm diameter and 100 cm long contains water up to a height of 70 cm. Find the speed at which the cylinder is to be rotated about its vertical axis, so that the axial depth becomes zero.
+(1) 465 rpm
+(2) 505 rpm
+(3) 565 rpm
+(4) 605 rpm
+= 3
+~ For zero depth at the axis, the paraboloid height must equal the full cylinder height: Z = ω²R²/(2g) = 1.0 m, so ω = √(2 × 9.81 × 1)/0.075 = 59.06 rad/s and N = 60ω/(2π) ≈ 564 ≈ 565 rpm.
+
+Q 88 | flm | Kinematics & Dynamics
+Bernoulli's equation is derived based on the following assumptions
+(1) flow is incompressible, steady and irrotational
+(2) flow is steady, compressible and irrotational
+(3) flow is steady, incompressible and rotational
+(4) flow is unsteady, incompressible and irrotational
+= 1
+~ Bernoulli's equation is obtained by integrating Euler's equation for an ideal (non-viscous) fluid in steady, incompressible and irrotational flow.
+
+Q 89 | flm | Kinematics & Dynamics
+Time of emptying a circular horizontal tank by an orifice at the bottom of the tank is given by
+(1) 4L/(3C_d a√(2g)) [(2R − H₂)^1.5 − (2R − H₁)^1.5]
+(2) 4L/(3C_d a√(2g)) [(2R − H₂)² − (2R − H₁)²]
+(3) 4L/(3C_d a√(2g)) [(2R − H₁)^1.5 − (2R − H₂)^1.5]
+(4) 4L/(3C_d a√(2g)) [(2R − H₁)² − (2R − H₂)²]
+= 1
+~ The width of the free surface is 2L√(H(2R − H)), and integrating A dH = −C_d a√(2gH) dt from H₁ to H₂ gives T = 4L/(3C_d a√(2g)) [(2R − H₂)^(3/2) − (2R − H₁)^(3/2)].
+
+Q 90 | flm | Pipe Flow & Boundary Layer
+A fluid viscosity 0.7 Ns/m² and specific gravity 1.3 is flowing through a circular pipe of diameter 100 mm. The maximum shear stress at the pipe wall is given as 196.2 N/m². What is the pressure gradient ?
+(1) −7848 N/m²
+(2) −7858 N/m²
+(3) −7868 N/m²
+(4) −7878 N/m²
+= 1
+~ For laminar pipe flow τ₀ = −(dp/dx)·R/2, so dp/dx = −2τ₀/R = −2 × 196.2/0.05 = −7848 N/m² per m.
+
+Q 91 | flm | Pipe Flow & Boundary Layer
+Loss of head due to sudden expansion of pipe
+(1) V₁²/2g
+(2) V₂²/2g
+(3) (V₁² − V₂²)/2g
+(4) (V₂² − V₁²)/2g
+= 3
+~ The keyed option is the drop in velocity head across the expansion. Note: APPSC's key gives (3); by standard textbooks the sudden-expansion loss is h_L = (V₁ − V₂)²/2g, which is none of the options. Of the four, (3) is the only expression that is positive and becomes zero when V₁ = V₂.
+
+Q 92 | flm | Pipe Flow & Boundary Layer
+The water is flowing with a velocity of 1.5 m/s in a pipe of length 2500 m and of diameter 500 mm. At the end of the pipe, a valve is provided. Find the rise in pressure if the valve is closed in 25 seconds. Take the value of C = 1460 m/s.
+(1) 25 N/cm²
+(2) 20 N/cm²
+(3) 15 N/cm²
+(4) 10 N/cm²
+= 3
+~ 2L/C = 2 × 2500/1460 = 3.42 s, which is less than 25 s, so the closure is gradual: p = ρLV/t = 1000 × 2500 × 1.5/25 = 1.5 × 10⁵ N/m² = 15 N/cm².
+
+Q 93 | flm | Pipe Flow & Boundary Layer
+Air is flowing over a smooth plate with a velocity of 10 m/s. The length of the plate is 1.2 m and width 0.8 m. If laminar boundary layer exists up to a value of R_e = 2 × 10⁵. What will be the maximum thickness of laminar boundary layer if the velocity profile is given by u/U = 2(y/δ) − (y/δ)², take kinematic viscosity for air = 0.15 stokes ?
+(1) 3.97 mm
+(2) 3.77 mm
+(3) 3.87 mm
+(4) 3.67 mm
+= 4
+~ The laminar length is x = Re·ν/U = 2 × 10⁵ × 0.15 × 10⁻⁴/10 = 0.3 m. For the parabolic profile δ = 5.48x/√Re = 5.48 × 0.3/√(2 × 10⁵) ≈ 3.67 mm.
+
+Q 94 | flm | Pipe Flow & Boundary Layer
+The conditions for detached flow is
+(1) (∂u/∂y)_(y=0) = 0
+(2) (∂u/∂y)_(y=0) ≥ 0
+(3) (∂u/∂y)_(y=0) > 0
+(4) (∂u/∂y)_(y=0) < 0
+= 4
+~ A negative velocity gradient at the wall means reversed flow near the surface, so the boundary layer has separated (detached). A gradient of zero is the point of separation, and a positive gradient means the flow is still attached.
+
+Q 95 | flm | Dimensional Analysis & Models
+A ship has a length of 150 m and speed is 36 km/h. The Froude number is
+(1) 0.026
+(2) 0.26
+(3) 2.6
+(4) 0.0026
+= 2
+~ V = 36 km/h = 10 m/s; Fr = V/√(gL) = 10/√(9.81 × 150) ≈ 0.26.
+
+Q 96 | flm | Pipe Flow & Boundary Layer
+The velocity distribution in the boundary layer is given by u/U = 2(y/δ) − (y/δ)². What is the displacement thickness ?
+(1) δ
+(2) δ/4
+(3) δ/3
+(4) δ/2
+= 3
+~ δ* = ∫₀^δ (1 − u/U) dy = ∫₀^δ (1 − 2y/δ + y²/δ²) dy = δ − δ + δ/3 = δ/3.
+
+Q 97 | flm | Pipe Flow & Boundary Layer
+A man weighing 90 kgf descends to the ground from an aeroplane with the help of a parachute against the resistance of air. The velocity with which the parachute comes down is 20 m/s. What will be the diameter of hemispherical parachute when neglecting the parachute weight ? Assume C_d = 0.5 and density of air is 1.25 Kg/m³.
+(1) 3.0 m
+(2) 3.1 m
+(3) 3.2 m
+(4) 3.3 m
+= 1
+~ Drag = weight: 90 × 9.81 = 882.9 N = C_d·A·ρV²/2 = 0.5 × A × 1.25 × 400/2, so A = 7.06 m² = πD²/4 and D ≈ 3.0 m.
+
+Q 98 | flm | Kinematics & Dynamics
+The tangential velocity (u_θ) of ideal fluid at any point on the surface of the cylinder is given by
+(1) 2U sinθ
+(2) 2U cosθ
+(3) 2U cotθ
+(4) 2U tanθ
+= 1
+~ For ideal flow past a cylinder, u_θ = −U(1 + R²/r²) sinθ, which at r = R gives a magnitude of 2U sinθ, with a maximum of 2U at θ = 90°.
+
+Q 99 | flm | Kinematics & Dynamics
+In a wind tunnel, the velocity of air is 40 m/s and gas constant is 287 J/Kg/K, T = 288 K and k = 1.4. The Mach no. is
+(1) 0.01
+(2) 0.001
+(3) 1.01
+(4) 0.11
+= 4
+~ c = √(kRT) = √(1.4 × 287 × 288) ≈ 340.2 m/s; M = V/c = 40/340.2 ≈ 0.12, and the closest option is 0.11.
+
+Q 100 | flm | Turbines & Pumps
+Efficiency of a series of vanes is
+(1) 2u(V − u)/V²
+(2) 2u(V − u)/V
+(3) 2u(V² − u²)/V³
+(4) 2u²(V − u)/V³
+= 1
+~ For a jet striking a series of flat vanes, work done per second = ρaV(V − u)u and input KE = ρaV³/2, so η = 2u(V − u)/V². This is a maximum of 50% when u = V/2.
+
+Q 101 | flm | Open Channel Flow
+Chezy's constant is given by 157.6/(1.81 + k/√m). In this equation, k is __________ constant.
+(1) Euler's
+(2) Bazin's
+(3) Kutter's
+(4) Manning's
+= 2
+~ This is Bazin's formula for Chezy's C, where m is the hydraulic mean depth and k is Bazin's constant, which depends on the roughness of the channel surface.
+
+Q 102 | flm | Open Channel Flow
+A rectangular channel of width 10 m having bed slope of 1 in 1500. Find the maximum discharge through channel. Take value of C = 50.
+(1) 102 m³/s
+(2) 105 m³/s
+(3) 112 m³/s
+(4) 118 m³/s
+= 1
+~ The most economical rectangular section has b = 2d, so d = 5 m, A = 50 m², P = 20 m and m = A/P = 2.5 m. Then Q = AC√(mi) = 50 × 50 × √(2.5/1500) ≈ 102 m³/s.
+
+Q 103 | flm | Pipe Flow & Boundary Layer
+A viscous oil is flowing between two stationary parallel plates 1 m wide maintained 10 mm apart. The velocity midway between the plates is 2 m/s and oil viscosity is 0.02 Ns/m². What will be the pressure gradient along the flow?
+(1) 3200 N/m² per m
+(2) 3500 N/m² per m
+(3) -3200 N/m² per m
+(4) -3500 N/m² per m
+= 3
+~ For laminar flow between fixed plates, u_max = -(1/8μ)(dp/dx)t². So dp/dx = -8μu_max/t² = -8 × 0.02 × 2/(0.01)² = -3200 N/m² per m. The sign is negative because pressure falls in the direction of flow.
+
+Q 104 | flm | Kinematics & Dynamics
+A uniform flow of 10 m/s is flowing over a doublet of strength 15 m²/s. The doublet is in the line of the uniform flow. The polar coordinates of a point P in the flow field are 0.9 m and 30°. What will be stream line function?
+(1) 0.318 m²/s
+(2) 0.0318 m²/s
+(3) 31.8 m²/s
+(4) 3.18 m²/s
+= 4
+~ ψ = U r sinθ − (μ/2πr) sinθ = 10 × 0.9 × 0.5 − (15/(2π × 0.9)) × 0.5 = 4.5 − 1.33 ≈ 3.17 m²/s, which is option (4), 3.18 m²/s.
+
+Q 105 | flm | Fluid Properties & Statics
+The velocity distribution for flow over a flat plate is given by u = 3y/4 − y² in which u is the velocity in metre per second at a distance y metre above the plate. What will be the shear stress at y = 0.15 m? Take the dynamic viscosity of fluid as 10 poise.
+(1) 0.45 N/m²
+(2) 0.045 N/m²
+(3) 4.5 N/m²
+(4) 45 N/m²
+= 1
+~ du/dy = 3/4 − 2y = 0.75 − 0.30 = 0.45 s⁻¹ at y = 0.15 m. Also μ = 10 poise = 1 N·s/m², so τ = μ du/dy = 0.45 N/m².
+
+Q 106 | flm | Pipe Flow & Boundary Layer
+From Nikuradse's experiment, a boundary is known as hydrodynamically smooth if (where k = Average irregularities from the boundary, δ′ = Thickness of laminar sub layer)
+(1) k/δ′ > 0.3
+(2) k/δ′ = 6
+(3) k/δ′ < 0.25
+(4) k/δ′ = 0.25
+= 3
+~ Nikuradse's results: a boundary is hydrodynamically smooth when k/δ′ < 0.25, because the roughness stays buried in the laminar sub-layer. It is rough when k/δ′ > 6 and in transition between these limits.
+
+Q 107 | flm | Pipe Flow & Boundary Layer
+L1, L1, L1 are the lengths of three pipes, connected in series. If d1, d2, d3 are their diameters, then the equivalent size of the pipe as per Dupuit's is given by
+(1) L⁵/d⁵ = L1⁵/d1⁵ + L2⁵/d2⁵ + L3⁵/d3⁵
+(2) L⁵/d = L1⁵/d1 + L2⁵/d2 + L3⁵/d3
+(3) L/d = L1/d1 + L2/d2 + L3/d3
+(4) L/d⁵ = L1/d1⁵ + L2/d2⁵ + L3/d3⁵
+= 4
+~ The pipes are in series, so the head loss of the equivalent pipe equals the sum of the separate losses. With h_f ∝ fLQ²/d⁵ and the same f and Q, this gives Dupuit's equation L/d⁵ = L1/d1⁵ + L2/d2⁵ + L3/d3⁵. (The booklet misprints the lengths as L1, L1, L1; read them as L1, L2, L3.)
+
+Q 108 | flm | Pipe Flow & Boundary Layer
+A smooth plate of length 4 m and width 1.5 m is moving with a velocity of 4 m/s in stationary air. Evaluate boundary layer thickness at the trailing edge of smooth plate. Assume kinematic viscosity of air is 1.5 × 10⁻⁵ m²/s.
+(1) 92.2 mm
+(2) 94.1 mm
+(3) 96.1 mm
+(4) 98.2 mm
+= 1
+~ Re = UL/ν = 4 × 4/(1.5 × 10⁻⁵) = 1.07 × 10⁶, so the boundary layer is turbulent at the trailing edge. Then δ = 0.37x/Re^0.2 = 0.37 × 4/16.06 ≈ 0.0922 m = 92.2 mm.
+
+Q 109 | flm | Turbines & Pumps
+The efficiency of draft tube is
+(where V1 = Velocity of water at inlet of draft tube, V2 = Velocity of water at outlet of draft tube and hf = Loss of head in the draft tube.)
+(1) [(V1²/2g − V2²/2g) − hf]/(V1²/2g)
+(2) [(V1²/2g + V2²/2g) + hf]/(V2²/2g)
+(3) [(V2²/2g − V1²/2g) − hf]/(V2²/2g)
+(4) [(V1²/2g − V2²/2g) − hf]/(V1²/2g)
+= 1
+~ Draft tube efficiency = (actual conversion of kinetic head into pressure head)/(kinetic head at inlet) = [(V1² − V2²)/2g − hf]/(V1²/2g).
+
+Q 110 | flm | Turbines & Pumps
+A turbine develops 9000 kW when running at 100 rpm. The head on the turbine is 30 m. If the head on the turbine is reduced to 18 m, then calculate the speed and power developed by the turbine.
+(1) 87.50 rpm and 5182.82 kW
+(2) 97.50 rpm and 4182.82 kW
+(3) 77.50 rpm and 4182.82 kW
+(4) 67.50 rpm and 4182.82 kW
+= 3
+~ Unit quantities stay constant: N ∝ √H and P ∝ H^1.5. So N2 = 100 × √(18/30) = 77.46 ≈ 77.5 rpm and P2 = 9000 × (18/30)^1.5 = 4182.8 kW.
+
+Q 111 | flm | Turbines & Pumps
+A single acting reciprocating pump running at 50 rpm delivers 0.01 m³/s of water. The diameter of piston is 200 mm and stroke length is 400 mm. What is the coefficient of discharge?
+(1) 0.955
+(2) 0.855
+(3) 0.905
+(4) 0.805
+= 1
+~ Q_th = ALN/60 = (π/4 × 0.2²) × 0.4 × 50/60 = 0.01047 m³/s, so Cd = Q_act/Q_th = 0.01/0.01047 = 0.955.
+
+Q 112 | flm | Turbines & Pumps
+The specific speed (Ns) of a centrifugal pump is
+(1) N√Q/Hm^0.75
+(2) N²√Q/Hm^1.5
+(3) N³√Q/Hm^1.0
+(4) N^1.5√Q/Hm²
+= 1
+~ The specific speed of a pump is Ns = N√Q/Hm^(3/4), where Hm is the manometric head. (For turbines it is N√P/H^(5/4).)
+
+Q 113 | flm | Turbines & Pumps
+In multi stage centrifugal pump, the impellers are connected in series to produce
+(1) High head
+(2) Maximum discharge
+(3) Minimum head
+(4) Minimum discharge
+= 1
+~ With impellers in series on one shaft, the same discharge passes through each one and the heads add, giving a high total head. Impellers in parallel are used to get a large discharge.
+
+Q 114 | flm | Fluid Properties & Statics
+A hydraulic press has a ram of 200 mm diameter and a plunger of 30 mm diameter. It is used for lifting a weight of 3 kN. How much force is required at the plunger?
+(1) 67.50 N
+(2) 77.50 N
+(3) 57.70 N
+(4) 76.60 N
+= 1
+~ By Pascal's law the pressure is the same on the ram and the plunger, so F = W × (d/D)² = 3000 × (30/200)² = 67.5 N.
+
+Q 115 | flm | Turbines & Pumps
+A hydroelectric power plant has the following parameters:
+Flow rate (Q) = 50 m³/s, Electrical power output (Pout) = 8 MW, Water density (ρ) = 1000 kg/m³, Acceleration due to gravity (g) = 10 m/s². To achieve an overall efficiency of 80%, what should be the required net head (H)?
+(1) 18 m
+(2) 19 m
+(3) 20 m
+(4) 21 m
+= 3
+~ P = ηρgQH, so H = 8 × 10⁶/(0.8 × 1000 × 10 × 50) = 20 m.
+
+Q 116 | flm | Fluid Properties & Statics
+What is fluid mechanics?
+(1) Study of fluid behaviour at rest
+(2) Study of fluid behaviour in motion
+(3) Study of fluid behaviour at rest and in motion
+(4) Study of fluid behaviour
+= 3
+~ Fluid mechanics deals with fluids both at rest (fluid statics) and in motion (kinematics and dynamics).
+
+Q 117 | flm | Pipe Flow & Boundary Layer
+When a fluid is called turbulent?
+(1) High viscosity of fluid
+(2) Reynold's number is greater than 2000
+(3) Reynold's number is less than 2000
+(4) The density of the fluid is low
+= 2
+~ Pipe flow is laminar below Re ≈ 2000, so flow above this value is treated as turbulent. Strictly, 2000–4000 is a transition zone and fully turbulent flow starts above about 4000. A high viscosity gives a low Re, which favours laminar flow.
+
+Q 118 | flm | Kinematics & Dynamics
+Stagnation point is the point in fluid mechanics where the velocity of the fluid at that point is
+(1) Unity
+(2) Constant
+(3) Infinite
+(4) Zero
+= 4
+~ At a stagnation point the fluid is brought to rest (velocity = 0), so all of its kinetic head turns into pressure head (the stagnation pressure).
+
+Q 119 | flm | Open Channel Flow
+Open channel flow takes place
+(1) In a pump
+(2) Within a cylindrical depth
+(3) On a free surface
+(4) In the pipe
+= 3
+~ Open channel flow has a free surface exposed to atmospheric pressure and is driven by gravity. Pipe flow under pressure has no free surface.
+
+Q 120 | flm | Fluid Properties & Statics
+When a fluid is subjected to resistance, it undergoes a volumetric change due to
+(1) Cohesion
+(2) Strain
+(3) Compressibility
+(4) Adhesion
+= 3
+~ Compressibility is the property by which a fluid changes its volume under applied pressure. It is the reciprocal of the bulk modulus.
+
+Q 121 | wre | Hydraulic Structures & Dams
+The spillway can be best built independently of the dam when
+(1) Deep narrow gorge with steep slopes
+(2) Deep narrow gorge with gradual slopes
+(3) Wide gorge with a gradual slope
+(4) Wide valley with moderate slopes
+= 1
+~ In a deep narrow gorge with steep sides there is too little crest length on the dam (often an earth or rockfill dam) for an overflow spillway. A separate spillway (chute, side-channel or shaft) is then built independently of the dam, usually through a saddle or the flank.
+
+Q 122 | wre | Hydraulic Structures & Dams
+An ungated spillway starts functioning as soon as the water level in the reservoir crosses the
+(1) Maximum reservoir level
+(2) Minimum reservoir level
+(3) Maximum conservation level
+(4) Full supply level
+= 4
+~ The crest of an ungated spillway is set at the normal pool or full reservoir (full supply) level. Water starts spilling once the reservoir rises above it, and the maximum reservoir level is reached only during the design flood.
+
+Q 123 | wre | Hydrology
+Which part of the hydrograph is known as concentration curve?
+(1) Rising limb
+(2) Crest
+(3) Recession limb
+(4) Depletion curve
+= 1
+~ The rising limb is also called the concentration curve because it shows runoff from more and more of the catchment reaching the outlet. The falling limb is the recession or depletion curve.
+
+Q 124 | flm | Turbines & Pumps
+Impulse turbine and reaction turbine are classified based on
+(1) Type of energy at inlet
+(2) Direction of flow through runner
+(3) Head at inlet of turbine
+(4) Specific speed of turbine
+= 1
+~ In an impulse turbine all the energy at the runner inlet is kinetic (a free jet at atmospheric pressure). In a reaction turbine it is partly kinetic and partly pressure energy, so this classification is by the type of energy at inlet.
+
+Q 125 | wre | Hydrology
+Which of the following is a method used for predicting flood hydrographs?
+(1) Hyetograph
+(2) Unit hydrograph
+(3) Normal hydrograph
+(4) Crest method
+= 2
+~ The unit hydrograph method predicts the flood hydrograph for any design storm by superposing scaled unit hydrograph ordinates. A hyetograph is only a plot of rainfall intensity against time.
+
+Q 126 | flm | Turbines & Pumps
+Cavitation usually occurs due to the changes in
+(1) Pressure
+(2) Temperature
+(3) Volume
+(4) Heat
+= 1
+~ Cavitation occurs when the local pressure falls to the vapour pressure of the liquid. Vapour bubbles then form and collapse violently when they reach regions of higher pressure.
+
+Q 127 | flm | Turbines & Pumps
+Hydrodynamic cavitation is due to the process of
+(1) Vaporisation
+(2) Sedimentation
+(3) Filtration
+(4) Excavation
+= 1
+~ In hydrodynamic cavitation the liquid vaporises locally because a drop in pressure from high flow velocity takes it below the vapour pressure. The vapour cavities then implode.
+
+Q 128 | flm | Pipe Flow & Boundary Layer
+Which of the following is a formula for the friction factor of circular pipes?
+(1) Re/64
+(2) 16/Re
+(3) 64/Re
+(4) Re/16
+= 3
+~ For laminar flow in circular pipes, the Hagen–Poiseuille equation gives the Darcy friction factor f = 64/Re. The value 16/Re is the Fanning coefficient of friction.
+
+Q 129 | flm | Kinematics & Dynamics
+Which of the following equation must be perfunctorily satisfied while dealing with fluid flow problems?
+(1) Newton's third law
+(2) Law of conservation of momentum
+(3) Continuity equation
+(4) Newton's second law
+= 3
+~ The continuity equation (conservation of mass) must be satisfied by every possible fluid flow, steady or unsteady, ideal or real. A flow field that does not satisfy it cannot exist.
+
+Q 130 | flm | Fluid Properties & Statics
+A stone weighs 650 N in air and 275 N in water. Compute its specific gravity.
+(1) 1.73
+(2) 2.45
+(3) 3.46
+(4) 0.865
+= 1
+~ The loss of weight in water is 650 − 275 = 375 N, which equals the weight of water displaced. So S = 650/375 = 1.73.
+
+Q 131 | emc | Dynamics
+Which among the following is the correct formula for gravitational force?
+(1) F = Gm1m2/r²
+(2) F = Gm1m2
+(3) F = m1m2/r²
+(4) F = Gm1m2/r³
+= 1
+~ Newton's law of universal gravitation is F = Gm1m2/r²: the force is proportional to the product of the masses and inversely proportional to the square of the distance between them.
+
+Q 132 | flm | Pipe Flow & Boundary Layer
+The drag force acts in _____ to the flow velocity.
+(1) Perpendicular direction
+(2) Same direction
+(3) Opposite direction
+(4) Different directions
+= 3
+~ Drag is the component of the fluid force parallel to the relative velocity, and it resists the relative motion between the body and the fluid (lift is the perpendicular component). Note: APPSC's key gives (3). By standard textbooks the drag on a body in a stream acts along (in the same direction as) the free-stream flow velocity, which is (2); it is opposite only to the body's motion relative to the fluid.
+
+Q 133 | flm | Turbines & Pumps
+In a centrifugal pump casing, the direction of flow of water leaving, is
+(1) Vortex
+(2) Radial
+(3) Rectilinear
+(4) Centrifugal
+= 1
+~ Water leaves the impeller and moves through the volute or vortex casing as a free vortex. Its velocity head is gradually turned into pressure head there.
+
+Q 134 | flm | Turbines & Pumps
+In centrifugal pump impeller, the optimum value of vane exit angle, is
+(1) 05° – 10°
+(2) 10° – 15°
+(3) 15° – 20°
+(4) 20° – 25°
+= 4
+~ Centrifugal pump impellers use backward-curved vanes with an outlet angle usually of about 20°–25°, which gives a stable head–discharge characteristic and good efficiency.
+
+Q 135 | flm | Turbines & Pumps
+Which principle is used in Hydraulic Turbines?
+(1) Faraday's law
+(2) Newton's second law
+(3) Charles' law
+(4) Bragg's law
+= 2
+~ Hydraulic turbines work on the impulse–momentum principle, which comes from Newton's second law. The force on the vanes equals the rate of change of momentum of the water.
+
+Q 136 | flm | Turbines & Pumps
+In impulse turbines with stationary blades, there is _______ in nozzle or guide vanes of the turbine.
+(1) Pressure change
+(2) Same pressure
+(3) Volumetric change
+(4) Pressure independent
+= 1
+~ In an impulse turbine the whole pressure drop happens in the stationary nozzle, where pressure energy turns into kinetic energy. Pressure stays atmospheric (constant) over the moving buckets.
+
+Q 137 | flm | Turbines & Pumps
+Before reaching the turbine, the acceleration of the fluid takes place through the
+(1) Vane angle
+(2) Nozzle
+(3) Pump
+(4) Pipe
+= 2
+~ The nozzle (or the guide vanes) speeds up the water by converting pressure head into a high-velocity jet before it strikes the runner.
+
+Q 138 | flm | Turbines & Pumps
+In an outward radial flow reaction turbine, the ratio of tangential velocity at inlet to the given velocity is
+(1) Speed ratio
+(2) Flow ratio
+(3) Discharge
+(4) Radial discharge
+= 1
+~ Speed ratio = u1/√(2gH), the ratio of the peripheral (tangential) speed of the runner at inlet to the spouting velocity. Flow ratio uses the velocity of flow Vf1 in place of u1.
+
+Q 139 | flm | Turbines & Pumps
+In general, reaction turbines consist of which types of energies?
+(1) Kinetic energy and potential energy
+(2) Potential energy and pressure energy
+(3) Kinetic energy and pressure energy
+(4) Gravitational energy and potential energy
+= 3
+~ At the inlet of a reaction turbine runner the water has both kinetic energy and pressure energy, and both are given up as it passes through the runner.
+
+Q 140 | flm | Kinematics & Dynamics
+The flow of fluid along curvilinear or curved path is known as
+(1) Curvilinear flow
+(2) Circular flow
+(3) Sink flow
+(4) Vortex flow
+= 4
+~ Flow along a curved path is called vortex flow. It is free vortex flow if no external torque acts and forced vortex flow if one does (e.g., a rotating vessel).
+
+Q 141 | flm | Kinematics & Dynamics
+Which forces are neglected to obtain Euler's equation of motion from Newton's second law of motion?
+(1) Viscous force, Turbulence force, Compressible force
+(2) Gravity force, Turbulence force, Compressible force
+(3) Body force, Gravity force, Turbulence force
+(4) Viscous force, Turbulence force, Body force
+= 1
+~ Euler's equation keeps only the pressure and gravity forces and neglects the viscous, turbulence and compressibility forces. Adding viscous forces gives the Navier–Stokes equations, and adding turbulent forces gives the Reynolds equations.
+
+Q 142 | flm | Kinematics & Dynamics
+What is the relationship between Orificemeter diameter and pipe diameter?
+(1) Orificemeter diameter is 0.5 times the pipe diameter
+(2) Orificemeter diameter is one third times the pipe diameter
+(3) Orificemeter diameter is one fourth times the pipe diameter
+(4) Orificemeter diameter is equal to the pipe diameter
+= 1
+~ The orifice in an orifice meter is generally made 0.5 times the pipe diameter, though it may range from about 0.4 to 0.8 times.
+
+Q 143 | flm | Kinematics & Dynamics
+For incompressible fluid flow, if area reduces then what is the effect on the velocity?
+(1) Increases
+(2) Decreases
+(3) First increases then decreases
+(4) First decreases then increases
+= 1
+~ By continuity A1V1 = A2V2 for incompressible flow, so the velocity increases where the area decreases.
+
+Q 144 | flm | Pipe Flow & Boundary Layer
+The layer that is influenced by a planetary boundary is called
+(1) Atmospheric boundary layer
+(2) Lithosphere
+(3) Troposphere
+(4) Hydrosphere
+= 1
+~ The planetary boundary layer, also called the atmospheric boundary layer, is the lowest part of the atmosphere. Its flow is directly influenced by contact with the earth's surface.
+
+Q 145 | flm | Kinematics & Dynamics
+A wave that has propagating disturbance is called
+(1) Shock wave
+(2) Transverse wave
+(3) Compressed wave
+(4) Longitudinal wave
+= 4
+~ A pressure disturbance in a fluid, such as a sound wave, travels as a longitudinal wave: the fluid particles oscillate in the direction in which the disturbance propagates.
+
+Q 147 | flm | Fluid Properties & Statics
+What is the variation of total pressure with depth for any submerged surface if we neglect variation in the density?
+(1) Linear
+(2) Parabolic
+(3) Curvilinear
+(4) Logarithmic
+= 1
+~ With constant density, hydrostatic pressure p = ρgh increases linearly with depth, so the pressure diagram is triangular.
+
+Q 148 | flm | Fluid Properties & Statics
+What happens to the buoyant force acting on the airship as it rises in the air?
+(1) Buoyant force increases
+(2) Buoyant force decreases
+(3) Buoyant force remains constant
+(4) Buoyant force first increases then shows decrease
+= 2
+~ Buoyant force = weight of air displaced = ρ_air × g × V. Air density falls with altitude, so the buoyant force on the airship decreases as it rises.
+
+Q 149 | flm | Fluid Properties & Statics
+The greatest and the least depth of a circular plate of 4 m diameter from the free surface of water are 3 m and 1 m respectively as shown. What will be the total pressure in (kN) on the plate?
+(1) 123
+(2) 185
+(3) 246
+(4) 308
+= 3
+! img/e26c-q149.png
+~ The depth of the centroid is (1 + 3)/2 = 2 m and the area is π × 4²/4 = 12.566 m². So F = ρg A h̄ = 9810 × 12.566 × 2 ≈ 246.5 kN.
+
+Q 150 | flm | Fluid Properties & Statics
+A pipe line which is 6 m in diameter contains a gate valve. The pressure at the centre of the pipe is 25 N/cm². If the pipe is filled with specific gravity 0.8, find the force exerted by the oil upon the gate.
+(1) 7.07 MN
+(2) 14.12 MN
+(3) 3.53 MN
+(4) 28.24 MN
+= 1
+~ The pressure at the centroid is given directly (25 N/cm² = 2.5 × 10⁵ N/m²), so F = p̄A = 2.5 × 10⁵ × π × 6²/4 = 7.07 × 10⁶ N = 7.07 MN. The specific gravity matters only for finding the centre of pressure.

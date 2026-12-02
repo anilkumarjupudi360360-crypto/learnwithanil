@@ -1,0 +1,828 @@
+# APPSC Assistant Executive Engineers (Notification 09/2018), Main examination Paper II: Electrical Engineering, held May 2019.
+# Source: APPSC final key of 3 December 2019 (answers only; options are not printed). Explanations by Learn with Anil.
+# Deleted by APPSC: 8, 19, 28. Left out: 18, 35, 124, 125, 127, 149 (the key answer only makes sense with the options, which this key does not print).
+
+Q 1 | ckt | DC Circuits & Network Theorems
+The charge entering a certain element is shown in figure. Find the current at t = 6 ms
+= 0 A
+! img/e19e-q1.png
+~ Current is i = dq/dt, the slope of the q(t) graph. Between 2 ms and 8 ms the charge stays at 80 mC, so the slope and the current at t = 6 ms are zero.
+
+Q 2 | ckt | DC Circuits & Network Theorems
+Find Rab in the given figure
+= 11 Ω
+! img/e19e-q2.png
+~ Reduce from the far end: 20 Ω ∥ 5 Ω = 4 Ω, plus 1 Ω gives 5 Ω. That 5 Ω in parallel with 20 Ω is 4 Ω, plus 2 Ω gives 6 Ω. 18 Ω ∥ 9 Ω = 6 Ω, and 6 ∥ 6 = 3 Ω. So Rab = 8 + 3 = 11 Ω.
+
+Q 3 | ckt | DC Circuits & Network Theorems
+Three light bulbs are connected to a 9 V battery as shown in Figure. What is the total current supplied by the battery
+= 5 A
+! img/e19e-q3.png
+~ The battery supplies the total power drawn by the bulbs, 15 + 10 + 20 = 45 W. So I = P/V = 45/9 = 5 A.
+
+Q 4 | ckt | DC Circuits & Network Theorems
+An initially uncharged 1-mF capacitor has the current shown in Figure across it. Calculate the voltage across it at t = 2 ms
+= 100 mV
+! img/e19e-q4.png
+~ v = (1/C)∫i dt. From 0 to 2 ms the area under the ramp is ½ × 2 ms × 100 mA = 100 μC, so v = 100 μC / 1 mF = 0.1 V = 100 mV.
+
+Q 5 | ckt | DC Circuits & Network Theorems
+When the total charge in a capacitor is doubled, the energy stored:
+= Is quadrupled
+~ The stored energy is W = Q²/(2C), so it varies as Q². Doubling Q multiplies the energy by 4.
+
+Q 6 | ckt | DC Circuits & Network Theorems
+Find Leq that may be used to represent the inductive network
+= 5L/8
+! img/e19e-q6.png
+~ Inductors with no mutual coupling combine like resistors (series adds, parallel combines as the reciprocal of the sum of reciprocals). Reducing the symmetric ladder step by step from the terminals gives Leq = 5L/8.
+
+Q 7 | ckt | DC Circuits & Network Theorems
+What are the values of v0 and i in the given circuit
+= 48 V and – 8 A
+! img/e19e-q7.png
+~ The loop current i flows through the 6 Ω resistor against the marked polarity of v0, so v0 = −6i. KVL around the loop gives −12 + 4i + 2v0 − 4 − v0 = 0, i.e. 4i + v0 = 16. Substituting v0 = −6i gives −2i = 16, so i = −8 A and v0 = 48 V.
+
+Q 9 | ckt | DC Circuits & Network Theorems
+Find current gain i0/is in the given figure
+= - 0.3
+! img/e19e-q9.png
+~ The dependent source holds the middle node at −5v0, so i0 = −5v0/(10 + 40) = −0.1v0. KCL at the v0 node: is = v0/30 + (v0 + 5v0)/20 = v0/3, so v0 = 3is. Then i0 = −0.3is, giving i0/is = −0.3.
+
+Q 10 | ckt | DC Circuits & Network Theorems
+A load is connected to a network. At the terminals to which the load is connected, Rth = 10 Ω and Vth = 40 V. The maximum possible power supplied to the load is:
+= 40 W
+~ Maximum power transfer occurs when RL = Rth. Then Pmax = Vth²/(4Rth) = 1600/40 = 40 W.
+
+Q 11 | ckt | Transients & Two-port Networks
+The switch in the figure has been in position A for a long time. At t = 0, switch moves to B. find the time constant of the circuit in
+= 2 sec
+! img/e19e-q11.png
+~ In position B the capacitor sees only the 4 kΩ resistor (the 30 V source acts as a short for the Thevenin resistance). So τ = RC = 4 kΩ × 0.5 mF = 2 s.
+
+Q 12 | ckt | Transients & Two-port Networks
+The inductor current just before t = 0 is
+= 4A
+! img/e19e-q12.png
+~ Before t = 0 the switch is open and the circuit is in dc steady state, so the inductor acts as a short. The 10 A then divides between 2 Ω and 3 Ω: i = 10 × 2/(2 + 3) = 4 A.
+
+Q 13 | ckt | Transients & Two-port Networks
+Find v0(t) if i(0) = 2A and v(t) = 0 in the given circuit
+= −2e^(−16t) u(t) V
+! img/e19e-q13.png
+~ With v(t) = 0 the source becomes a short, so the inductor sees R = 3 + 1 = 4 Ω. τ = L/R = (1/4)/4 = 1/16 s, so i(t) = 2e^(−16t) A. The output v0 is across the 1 Ω resistor, which carries −i, so v0 = −1 × i = −2e^(−16t) V.
+
+Q 14 | ckt | Transients & Two-port Networks
+Find iL(0⁺) in the given circuit
+= –6 A
+! img/e19e-q14.png
+~ Before t = 0, 4u(t) = 0. In dc steady state the capacitor is open and the inductor is a short, so the inductor must supply all of the 6 A drawn by the source: iL(0⁻) = −6 A. Inductor current cannot change instantly, so iL(0⁺) = −6 A.
+
+Q 15 | ckt | Transients & Two-port Networks
+If R = 40 Ω, L = 4 H and C = 1/4 F. what type of natural response will the series RLC circuit has
+= Over damped
+~ α = R/(2L) = 40/8 = 5 and ω0 = 1/√(LC) = 1/√1 = 1 rad/s. Because α > ω0, the response is overdamped.
+
+Q 16 | ckt | AC Circuits & Resonance
+What is the phase angle between i1 = −4sin(377t + 25°) and i2 = 5cos(377t − 40°)
+= 155°
+~ Write i1 as a cosine: −4sin(377t + 25°) = 4cos(377t + 25° + 90°) = 4cos(377t + 115°). Compared with i2 at −40°, i1 leads by 115° − (−40°) = 155°.
+
+Q 17 | ckt | AC Circuits & Resonance
+A series RC circuit has VR = 12 V and VC = 5 V. The magnitude of supply voltage will be
+= 13 V
+~ VR and VC are 90° apart, so V = √(VR² + VC²) = √(144 + 25) = 13 V.
+
+Q 20 | ckt | AC Circuits & Resonance
+What is the RMS value of the current waveform shown in Fig. if the current passes through the 2 Ω resistor?
+= 8.165 A
+! img/e19e-q20.png
+~ The period is T = 4 s: i = 5t over 0–2 s, then −10 A over 2–4 s. I²rms = (1/4)[∫0² 25t² dt + 100 × 2] = (1/4)(66.67 + 200) = 66.67, so Irms = 8.165 A.
+
+Q 21 | ckt | AC Circuits & Resonance
+If in an acb phase sequence, Van = 100∠−20°, then Vcn is
+= 100∠−140°
+~ In the acb (negative) sequence, Vcn lags Van by 120° and Vbn lags by 240°. So Vcn = 100∠(−20° − 120°) = 100∠−140°.
+
+Q 22 | ckt | AC Circuits & Resonance
+A three-phase motor can be regarded as a balanced Y-load. A three phase motor draws 5.6 kW when the line voltage is 220 V and the line current is 18.2 A. what is the power factor of the motor?
+= 0.8075
+~ pf = P/(√3 VL IL) = 5600/(√3 × 220 × 18.2) = 5600/6935 ≈ 0.8075.
+
+Q 23 | ckt | AC Circuits & Resonance
+The Rms value of the line voltage is 208 V. what is the average power delivered to load
+= 1.02 kW
+! img/e19e-q23.png
+~ Vp = 208/√3 = 120.1 V, so Ip = 120.1/30 = 4.0 A. P = 3VpIp cos45° = 3 × 120.1 × 4.0 × 0.707 ≈ 1.02 kW.
+
+Q 24 | ckt | AC Circuits & Resonance
+A balanced delta-connected load is supplied by a 60-Hz three-phase source with a line voltage of 240 V. Each load phase draws 6 kW at a lagging power factor of 0.8. What is the value of capacitance needed to be connected in parallel with each load phase to minimize the current from the source
+= 207.2 µF
+~ Source current is minimum at unity power factor, so each capacitor must supply Q = 6000 × tan(cos⁻¹0.8) = 4500 VAR. In delta each capacitor sees 240 V, so C = Q/(ωV²) = 4500/(377 × 240²) = 207.2 μF.
+
+Q 25 | ckt | AC Circuits & Resonance
+Two wattmeter method produces wattmeter readings P1 = 1560 W and P2 = 2100 W when connected to a delta-connected load. If the line voltage is 220 V, what is the per-phase average power?
+= 1220 W
+~ Total power is P1 + P2 = 3660 W, so the power per phase is 3660/3 = 1220 W.
+
+Q 26 | msr | Measuring Instruments
+The total current I = I1 + I2 in a circuit is measured as I1 = 150 ± 1 A, I2 = 250 ± 2 A, where the limits of error are given as standard deviations. I is measured as
+= (400 ± 2.24) A
+~ For a sum of independent quantities, standard deviations add in quadrature: σ = √(1² + 2²) = 2.24 A. So I = 400 ± 2.24 A.
+
+Q 27 | msr | Bridges & Transducers
+The material of wires used for making resistance standards is usually
+= Manganin
+~ Manganin (Cu–Mn–Ni) is used because it has a very low temperature coefficient of resistance, high resistivity, long-term stability and a low thermo-EMF against copper.
+
+Q 29 | msr | Measuring Instruments
+A moving coil instrument gives a full scale deflection of 10 mA when the potential difference across its terminals is 100 mV. What is the shunt resistance for a full scale deflection corresponding to 100 A
+= 0.001 Ω
+~ The meter resistance is Rm = 100 mV/10 mA = 10 Ω. The shunt is Rsh = Vm/(I − Im) = 0.1/(100 − 0.01) ≈ 0.001 Ω.
+
+Q 30 | msr | Measuring Instruments
+Three moving iron type voltmeters are connected as shown below. Voltmeter readings are V, V1 and V2 as indicated. The correct relation among the voltmeter readings is
+= V = V2 − V1
+! img/e19e-q30.png
+~ The same current I flows through both elements: V1 = |−j1·I| = I and V2 = |j2·I| = 2I. The two voltages are 180° apart, so the supply voltage is |j1·I| = I = V2 − V1. Moving-iron meters read magnitudes (rms).
+
+Q 31 | msr | Measuring Instruments
+A capacitor is connected across a portion of a resistance of the multiplier in order to make the presser coil circuit non-inductive. The value of this resistance is 'r' while the total resistance and inductance of pressure circuit are respectively Rp and L. Then the capacitance C is
+= 0.41 L/r²
+~ Shunting part r of the multiplier with a capacitor cancels the pressure-coil inductance. The standard compensation result is C = 0.41L/r².
+
+Q 32 | msr | Bridges & Transducers
+The bridge circuit shown in the figure below is used for the measurement of an unknown element ZX. The bridge circuit is best suited when ZX is a
+= Low Q inductor
+! img/e19e-q32.png
+~ The arm with R1 in parallel with variable C1, opposite the unknown, makes this a Maxwell inductance–capacitance bridge. That bridge suits coils of low to medium Q (about 1 < Q < 10). High-Q coils need the Hay bridge instead.
+
+Q 33 | msr | Bridges & Transducers
+The equations under balance conditions for a bridge are: R1 = R2R3/R4 and L1 = R2R3C4 where R1 and L1 are respectively unknown resistance and inductance. In order to achieve converging balance
+= R4 and C4 should be chosen as variables
+~ In this Maxwell bridge, R4 appears only in the R1 equation and C4 only in the L1 equation. Choosing R4 and C4 as the variables lets the two balance conditions be adjusted independently, which gives quick convergence.
+
+Q 34 | msr | Measuring Instruments
+The power flowing in a 3-phase, 3 wire balanced load system is measured by two wattmeter method. The reading of wattmeter A is 7500 W and of wattmeter B is -1500 W. what is the power factor of the system
+= 0.358
+~ tanφ = √3(W1 − W2)/(W1 + W2) = √3 × 9000/6000 = 2.598, so φ ≈ 68.9° and cosφ ≈ 0.358.
+
+Q 36 | msr | Measuring Instruments
+Damping which is used in the electrodynamometer type wattmeter is
+= Air friction damping
+~ Eddy-current damping would need a permanent magnet, whose field would distort the weak working field of the dynamometer coils. Air-friction damping is therefore used.
+
+Q 37 | msr | Measuring Instruments
+The deflection of an electron beam on a CRT screen is 10 mm. suppose the pre-accelerating anode voltage is halved and the potential between deflecting plates is doubled, the deflection of the electron beam will be
+= 40 mm
+~ CRT deflection is D = LlEd/(2dEa), so D ∝ Ed/Ea. Doubling Ed and halving Ea multiplies D by 4: 10 mm × 4 = 40 mm.
+
+Q 38 | msr | Measuring Instruments
+The bandwidth of a CRO is from 0-20 MHz. The fastest rise time a sine wave can have to be accurately reproduced by the instrument is
+= 17.5 ns
+~ tr = 0.35/BW = 0.35/(20 × 10⁶) = 17.5 ns.
+
+Q 39 | msr | Bridges & Transducers
+Murray loop test is performed on a faulty cable 300 m long. At balance, the resistance connected to the faulty core was set at 15 Ω and the resistance of the resistor connected to the sound core was 45 Ω. What is the distance of the fault point from the test end in metres
+= 150
+~ In the Murray loop test, the distance to the fault is x = 2L × R1/(R1 + R2), where R1 is the arm connected to the faulty core. x = 600 × 15/(15 + 45) = 150 m.
+
+Q 40 | msr | Bridges & Transducers
+Loop tests work on the principle of
+= Wheatstone bridge
+~ Murray and Varley loop tests form a Wheatstone bridge from the ratio arms and the cable loop. At balance the resistance ratio locates the fault.
+
+Q 41 | uti | Illumination, Heating & Welding
+One Foot-Candle is equivalent to
+= 10.76 lux
+~ 1 foot-candle = 1 lm/ft². Since 1 m² = 10.764 ft², 1 lm/ft² = 10.76 lm/m² = 10.76 lux.
+
+Q 42 | uti | Illumination, Heating & Welding
+A 60 W lamp given a luminous flux of 1500 lumen. Its efficiency is
+= 25 lumen/watt
+~ Luminous efficiency = flux/power = 1500/60 = 25 lm/W.
+
+Q 43 | uti | Illumination, Heating & Welding
+The distances of the screen from the lamp under test and standard lamp when adjusted are 1.6 m and 0.9 m respectively. If the standard lamp be of 80 CP, then what is the CP of the lamp under test
+= 252.84 CP
+~ At photometer balance, I1/d1² = I2/d2², so I = 80 × (1.6/0.9)² = 252.84 CP.
+
+Q 44 | uti | Illumination, Heating & Welding
+The illumination at a surface due to a source of light placed at a distance 'd' from the surface varies as
+= 1/d²
+~ By the inverse square law, E = I/d² for a point source.
+
+Q 45 | uti | Illumination, Heating & Welding
+The illumination at various points on a horizontal surface illuminated by the same source varies as
+= Cos³θ
+~ At a point offset from directly below a lamp at height h, d = h/cosθ and the light arrives at angle θ. So E = (I/d²)cosθ = (I/h²)cos³θ.
+
+Q 46 | uti | Illumination, Heating & Welding
+The flux emitted by a lamp in all directions is 1000 lumens. Then what is its MSCP
+= 79.61
+~ MSCP = total flux/4π = 1000/(4π) ≈ 79.6 cd. APPSC's 79.61 comes from taking π ≈ 3.14.
+
+Q 47 | uti | Illumination, Heating & Welding
+A lamp of 500 W having a MSCP of 1250 is suspended 2.7 metres above the working plane. Then what is the lamp efficiency
+= 31.42 lumens/watt
+~ Total flux = 4π × MSCP = 4π × 1250 = 15708 lm. Efficiency = 15708/500 = 31.42 lm/W. The mounting height does not affect this.
+
+Q 48 | uti | Illumination, Heating & Welding
+The illumination at a point on a working plane directly below the lamp is to be 100 lumens/m². The lamp gives 256 CP, uniformly below the horizontal plane. Then what is the height at which the lamp is suspended in metres
+= 1.6
+~ Directly below the lamp, E = I/h², so h = √(I/E) = √(256/100) = 1.6 m.
+
+Q 49 | uti | Illumination, Heating & Welding
+A small assembly shop 16 m long, 10 m wide and 3 m up to trusses is to be illuminated to level of 200 lux. The utilization and maintenance factors are 0.74 and 0.8 respectively. Calculate the number of lamps required to illuminate the whole area if the lumen output of the lamp selected is 3000 lumens
+= 18
+~ N = E × A/(φ × UF × MF) = 200 × 160/(3000 × 0.74 × 0.8) = 32000/1776 ≈ 18 lamps.
+
+Q 50 | uti | Illumination, Heating & Welding
+Carbon arc lamps are commonly used in
+= Cinema projectors
+~ Carbon arc lamps give an intense, concentrated point source of white light. This made them the standard light source for cinema projectors and searchlights.
+
+Q 51 | uti | Illumination, Heating & Welding
+The illumination is directly proportional to the cosine of the angle made by the normal to the illuminated surface with the direction of the incident flux. Above statement is associated with
+= Lambert's cosine law
+~ Lambert's cosine law states E = (I/d²) cos θ, i.e. illumination varies as the cosine of the angle between the surface normal and the incident light. The inverse-square law covers only the 1/d² part.
+
+Q 52 | uti | Illumination, Heating & Welding
+Which of the following application does not require ultraviolet lamps?
+= Car lightning
+~ UV lamps are used for sterilisation, curing, fluorescence/blacklight effects and medical treatment. Car lighting needs visible light, so it does not use UV lamps.
+
+Q 53 | uti | Illumination, Heating & Welding
+The lumens emitted from a 100 W incandescent lamp will not increase if
+= The diameter of the glass shell is increased
+~ Light output depends on filament temperature and efficiency, for example the supply voltage, gas filling and coiled filament. A bigger bulb only lowers blackening of the glass and does not raise the lumens produced by the filament.
+
+Q 54 | uti | Illumination, Heating & Welding
+Which of the following will need the highest level of illumination?
+= Proof reading
+~ Proof reading is fine, close visual work on small print, so it needs a much higher illumination level than general tasks such as corridors, homes or ordinary offices.
+
+Q 55 | uti | Illumination, Heating & Welding
+The illumination level required for important traffic routes carrying fast traffic is about
+= 30 lux
+~ Street-lighting standards ask for about 30 lux on important traffic routes that carry fast traffic. Minor and residential roads need much less, only a few lux.
+
+Q 56 | emh | DC Machines
+In a DC machine, which one of the following statements is true?
+= Lap winding is suitable for higher currents & lower voltages whereas wave winding is suitable for lower currents & higher voltages.
+~ A lap winding has A = P parallel paths, so it carries large current at lower voltage. A wave winding has only A = 2 paths with many conductors in series, so it suits higher voltage at lower current.
+
+Q 57 | emh | DC Machines
+The armature of a DC generator has a 2-layer lap-winding housed in 72 slots with six conductors per slot. What is the minimum number of commutator bars required for the armature?
+= 72
+~ In a 2-layer winding each slot holds 2 coil sides, so the number of coils equals the number of slots (72), each coil having 3 turns. Number of commutator bars = number of coils = 72.
+
+Q 58 | emh | DC Machines
+A four-pole generator, having wave-wound armature winding has 51 slots, each slot containing 20 conductors. What will be the voltage generated in the machine when driven at 1500 rpm assuming the flux per pole to be 7.0 mWb?
+= 178.5 V
+~ Z = 51 × 20 = 1020. E = PφZN/(60A). Note: APPSC's key gives 178.5 V, but by standard textbooks the answer appears to be 357 V. For a wave winding A = 2, so E = 4 × 0.007 × 1020 × 1500/(60 × 2) = 357 V. The keyed 178.5 V comes from taking A = 4, which is a lap winding.
+
+Q 59 | emh | DC Machines
+A separately excited generator, when running at 1000 rpm supplied 200 A at 125 V. what will be the load current when speed drops to 800 rpm. If If is unchanged? Given that the armature resistance is 0.04 ohm and brush drop is 2 V.
+= 159.4 A
+~ E1 = 125 + 200 × 0.04 + 2 = 135 V, and the load resistance is 125/200 = 0.625 Ω. At 800 rpm E2 = 135 × 0.8 = 108 V, so I = (108 − 2)/(0.625 + 0.04) = 159.4 A.
+
+Q 60 | emh | DC Machines
+A DC shunt generator builds up to a voltage of 220 V at no load while running at its rated speed. If the speed of the generator is raised by 25% keeping the circuit conditions unaltered, then the voltage to which the machine would build up will
+= Increase to 1.25 times 220 V
+~ Generated emf is proportional to speed for a given field current (E ∝ φN). So a 25% rise in speed raises the no-load voltage to about 1.25 × 220 V.
+
+Q 61 | emh | DC Machines
+For the voltage build of a self-excited D.C. generator, which of the following is not an essential condition?
+= Armature speed must be very high
+~ Build-up needs residual magnetism, field mmf that aids the residual flux, and field resistance (and speed) on the right side of critical. The speed only has to be above the critical speed, not very high.
+
+Q 62 | emh | DC Machines
+A DC shunt generator having a shunt field of 50 Ω was generating normally at 1000 rpm. The critical resistance of this machine was 80 Ω. Due to some reason, the speed of the prime-mover became such that the generator just failed to generate. The speed at that time must have been
+= 625 rpm
+~ Critical field resistance is proportional to speed. The machine just fails when its critical resistance falls to the actual 50 Ω: N = 1000 × 50/80 = 625 rpm.
+
+Q 63 | emh | DC Machines
+A short-shunt cumulatively-compounded DC generator builds up a voltage of 220 V at no load at rated speed. If it is operated as a differentially compounded generator, other things remaining the same, it would build up
+= 220 V
+~ In a short-shunt machine the series field carries the load (line) current, which is zero at no load. So the series field has no effect on no-load build-up, and the voltage stays 220 V.
+
+Q 64 | emh | DC Machines
+A separately-excited DC generator feeds a DC shunt motor. If the load torque on the motor is halved approximately
+= Armature current of both motor and generator are halved
+~ With constant flux, motor torque ∝ Ia, so halving the torque halves the motor armature current. The generator armature is in series with the motor armature, so its current also halves.
+
+Q 65 | emh | DC Machines
+A 4-pole generator has a wave-wound armature with 722 conductors, and it delivers 100 A on full-load. If the brush lead is 8°, then what is the demagnetising ampere turns per pole
+= 802
+~ Wave winding: conductor current = 100/2 = 50 A. Demagnetising AT/pole = Z·Ic·θm/360 = 722 × 50 × 8/360 ≈ 802. (The degree sign is missing in the print.)
+
+Q 66 | emh | DC Machines
+A 400 V, 1000 A, lap-wound DC machine has 10 poles and 860 armature conductors. How many number of conductors are required in the pole face to give full compensation if the pole face covers 70% of pole span
+= 3010
+~ Ic = 1000/10 = 100 A. Compensating AT per pole = 0.7 × Z·Ic/(2P) = 0.7 × 860 × 100/20 = 3010 AT. Note: APPSC's key gives 3010, but that figure is the ampere-turns per pole. The compensating winding carries 1000 A, so about 3010/1000 ≈ 3 turns, i.e. about 6 conductors per pole face, are needed.
+
+Q 67 | emh | DC Machines
+The armature of a certain dynamo runs at 800 rpm. The commutator consists of 123 segments and the thickness of each brush is such that the brush spans three segments. What is the time during which the coil of an armature remains short-circuited in milli seconds
+= 1.83
+~ Commutator speed = 123 × 800/60 = 1640 segments/s. Short-circuit time = 3/1640 s ≈ 1.83 ms.
+
+Q 68 | emh | DC Machines
+A 240 V DC series motor takes 40 A when giving its rated output at 1500 rpm. Its resistance is 0.3 Ω. The value of resistance which must be added to obtain rated torque at 1000 rpm is
+= 1.9 Ω
+~ Rated torque means the same current (40 A) and so the same flux, so Eb ∝ N. Eb1 = 240 − 40 × 0.3 = 228 V and Eb2 = 228 × 1000/1500 = 152 V. Total R = (240 − 152)/40 = 2.2 Ω, so extra R = 1.9 Ω.
+
+Q 69 | emh | DC Machines
+A 240 V DC shunt motor with an armature resistance of 0.5 Ω has a full-load current of 40 A. what is the ratio of stalling torque to the full load torque when a resistance of 1 Ω is connected in series with the armature
+= 4
+~ At stall Eb = 0, so Ia = 240/(0.5 + 1) = 160 A. With constant shunt flux, torque ∝ Ia, so the ratio = 160/40 = 4.
+
+Q 70 | emh | DC Machines
+A DC series motor takes 40 A at 220 V and runs at 800 rpm. If the armature and field resistances are 0.2 Ω and 0.1 Ω respectively. Then what is the torque developed in the armature
+= 99.3 N-m
+~ Eb = 220 − 40 × (0.2 + 0.1) = 208 V, and Pm = 208 × 40 = 8320 W. T = 8320/(2π × 800/60) ≈ 99.3 N-m.
+
+Q 71 | emh | DC Machines
+A DC motor develops a torque of 200 N-m at 25 rps. At 20 rps it will develop a torque of ____________ N-m
+= Both 200 and 250
+~ The answer depends on the drive. In a constant-torque drive (e.g. armature voltage control) the torque stays 200 N-m. In a constant-power drive T ∝ 1/N, so T = 200 × 25/20 = 250 N-m.
+
+Q 72 | emh | DC Machines
+Match List I (DC motor) with List II (characteristics) and select the correct answer using the codes given below the lists:
+(A) Cumulatively compounded motor | (1) Fairly constant speed
+(B) Differentially Compounded motor | (2) It may start in reverse direction
+(C) Series motor | (3) Definite no load speed
+(D) Shunt motor | (4) Never started without load
+= A-3, B-2, C-4, D-1
+~ A cumulative compound motor has a definite no-load speed, unlike a series motor. A differential compound motor may start in reverse because the series field can overpower the shunt field at starting. A series motor must never be started without load because it would race. A shunt motor runs at fairly constant speed.
+
+Q 73 | emh | DC Machines
+Consider the following statements :
+To control the speed of a DC shunt motor above the base speed over a reasonably wide range, the motor must
+1. Have the compensating winding
+2. Have interpole winding
+3. Be started using 3-point starter
+4. Be started using 4-point starter
+Of these statements
+= 1, 2 and 4 are correct
+~ Wide field weakening makes armature reaction and commutation worse, so compensating windings and interpoles are needed. A 3-point starter's no-volt coil is in the field circuit and would drop out at low field current, so a 4-point starter is used.
+
+Q 74 | uti | Electric Traction
+The series-parallel system of speed control of series motors widely used in traction work gives a speed range about
+= 1:4
+~ With two identical series motors, the series connection gets half voltage and the same current as each motor in parallel. That gives about one-quarter of the parallel speed for the same torque, so the speed ratio is about 1:4.
+
+Q 75 | emh | DC Machines
+A Dc shunt motor is started at no load and its rated speed is noted as 1000 rpm during winter. After 5 hours of continuous no-load running, its speed would
+= Become somewhat more than 1000 rpm
+~ As the machine warms up, the shunt field resistance rises, so field current and flux fall. Since N ∝ 1/φ, the speed rises a little above 1000 rpm.
+
+Q 76 | emh | DC Machines
+The lower limit of speed in a Ward-Leonard method of speed control is governed by
+1. Losses in both the machines
+2. Residual magnetism of the generator
+3. Armature circuit resistance of both the machines
+4. Speed of the generator-prime mover
+From these, the correct answer is
+= 2 only
+~ Even with zero generator field current, the generator's residual magnetism produces a small voltage that keeps the motor creeping. This sets the lowest attainable speed unless a suicidal field winding is used.
+
+Q 77 | emh | DC Machines
+Consider the following statements regarding the speed control of DC motors:
+1. War-Leonard method is suitable for constant-torque drives
+2. War-Leonard method is suitable for constant-power drives
+3. Field control method facilitates speed control below base speed
+4. Armature-resistance control method is more efficient than Ward-Leonard method
+5. Field-control method is suitable for constant-torque drives
+6. Armature-resistance control method is suitable for constant-torque drives
+From these, the correct answer is
+= 1, 2, 6
+~ Ward-Leonard gives constant torque below base speed through armature voltage control and constant power above it through motor field control. Armature-resistance control is a constant-torque method but is inefficient. Field control gives speeds above base speed at constant power.
+
+Q 78 | emh | DC Machines
+If the field circuit of DC shunt motor, equipped with 3-point starter, gets interrupted accidentally, while running normally, then the
+= Starter arm will fly back to the off position
+~ The no-volt release coil of a 3-point starter is in series with the shunt field. When the field opens, the coil loses its magnetism and the spring pulls the arm back to OFF, so the motor does not race.
+
+Q 79 | emh | DC Machines
+In Swinburne's method of testing Dc machines, the shunt machine is run as a
+= Motor at no load at rated speed and rated voltage
+~ Swinburne's test is a no-load test. The machine runs as a motor at rated voltage and speed, and its input gives the constant (iron + mechanical + shunt copper) losses.
+
+Q 80 | emh | DC Machines
+In Field's test on two series machines
+1. Generator field current Ifg is more than motor field current Ifm
+2. Ifg = Ifm
+3. Armature voltage of generator Vtg is more than armature voltage of motor Vtm
+4. Vtg < Vtm
+From these, the correct statements are
+= 2, 4
+~ In Field's test both series fields are connected in series in the motor circuit, so Ifg = Ifm and the iron losses are equal. The generator terminal voltage is lower than the motor voltage because of the drops in both machines.
+
+Q 81 | emh | Transformers
+Two transformers A and B, having identical ratings, are to be designed with flux densities of 1.2 T and 1.4 T respectively. The weight of transformer A per kVA would be
+= More than that of transformer B
+~ For the same rating and flux, a lower flux density needs a larger core cross-section (φ = B·A). Transformer A therefore needs more iron and weighs more per kVA.
+
+Q 82 | emh | Transformers
+For understanding the behaviour of a transformer, the following laws may be called for
+1. Lenz's law
+2. Newton's second law
+3. Faraday's law of electromagnetic induction
+4. Ohm's law
+5. Fleming's right-hand rule
+6. Right-hand grip rule
+From these, the correct answer is
+= 1, 3, 4, 6
+~ Transformer action uses Faraday's and Lenz's laws for the induced emf and its direction, Ohm's law for the circuits, and the right-hand grip rule for flux direction. There is no conductor motion, so Fleming's right-hand rule and Newton's law are not needed.
+
+Q 83 | emh | Transformers
+A 3 : 1 transformer has impedance of (1 + j 5) Ω on the L.V side and (9 + j 45) Ω on the H.V side. The total equivalent impedance at the H.V terminals is
+= 18 + j 90 Ω
+~ LV impedance referred to HV = (1 + j5) × 3² = 9 + j45 Ω. Adding the HV impedance gives (9 + j45) + (9 + j45) = 18 + j90 Ω.
+
+Q 84 | emh | Transformers
+A 50 Hz transformer having equal hysteresis and eddy-current losses at rated excitation is operated at 45 Hz at 90% of rated voltage compared to rated operating point, the core loss under this condition
+= Reduces by 14.5%
+~ V/f is unchanged (0.9/0.9), so Bm is unchanged. Then Ph ∝ f gives 0.9 and Pe ∝ f² gives 0.81. New core loss = (0.9 + 0.81)/2 = 0.855 p.u., a reduction of 14.5%.
+
+Q 85 | emh | Transformers
+A 2200/200 V transformer draws a no-load primary current of 0.6 A and absorbs 400 Watts. Then what are the iron loss and magnetising currents
+= 0.182 A and 0.572 A
+~ Iw = 400/2200 = 0.182 A. Im = √(0.6² − 0.182²) = 0.572 A.
+
+Q 86 | emh | Transformers
+In a transformer, eddy current loss is 100 watts which is half of the total core loss. If both the thickness of laminations and frequency are increased by 10%, the new core loss would be
+= 256.41 W
+~ Pe ∝ t²f², so Pe = 100 × 1.1² × 1.1² = 146.41 W. Ph ∝ f (Bm taken constant), so Ph = 100 × 1.1 = 110 W. Total = 256.41 W.
+
+Q 87 | emh | Transformers
+While performing the open-circuit (O.C.) and short-circuit (S.C.) tests on a transformer to determine its parameters, the status of the low-voltage (L.V.) and high-voltage (H.V.) windings will be such that
+= In O.C., H.V. is open and in S.C., L.V. is shorted
+~ The O.C. test is done at rated voltage on the LV side with HV open, which is convenient voltage and safe. The S.C. test is done on the HV side at reduced voltage with LV shorted, so rated current is small and easy to handle.
+
+Q 88 | emh | Transformers
+The iron loss in a 100 KVA transformer is 1 kW and full-load copper loss is 2 kW. The maximum efficiency occurs at a load of
+= 70.7 KVA
+~ Maximum efficiency occurs when copper loss equals iron loss. Load = 100 × √(1/2) = 70.7 kVA.
+
+Q 89 | emh | Transformers
+The voltage regulation of a transformer depends on its
+1. Equivalent reactance
+2. Equivalent resistance
+3. Load power factor
+4. Transformer size
+5. Load current
+From these, the correct answer is
+= 1, 2, 3, 5
+~ Regulation ≈ I(R cos φ ± X sin φ)/V. It depends on the load current, equivalent R and X, and the power factor, not on the physical size of the transformer as such.
+
+Q 90 | emh | Transformers
+The voltage regulation of a transformer at full-load and 0.8 pf lagging is 2.5%. The voltage regulation at full load 0.8 pf leading will be
+= -0.9%
+~ Regulation = εr cos φ ± εx sin φ. Lagging: 0.8εr + 0.6εx = 2.5. Leading: 0.8εr − 0.6εx. The keyed −0.9% corresponds to εr = 1% and εx ≈ 2.83%. That split is not given in the question as printed (data appears to be missing).
+
+Q 91 | emh | Transformers
+Short-circuit test on a single-phase transformer gave the following data:
+30 V at 50 Hz, 20 A, pf = 0.2 lag. If s.c. test is performed on 30 V, 25 Hz, then short-circuit current
+= Increases at a pf > 0.2
+~ Z = 30/20 = 1.5 Ω, so R = 0.3 Ω and X ≈ 1.47 Ω. At 25 Hz X halves to 0.735 Ω, so Z ≈ 0.79 Ω. The current rises to about 38 A and pf = 0.3/0.79 ≈ 0.38, which is greater than 0.2.
+
+Q 92 | emh | Transformers
+Consider a 20 KVA, 2200/220 V, 50 Hz transformer. The O.C. and S.C. test results are as follows:
+O.C. test: 220 V, 4.2 A, 148 W (L.V. side)
+S.C. test: 86 V, 10.5 A, 360 W (H.V. side)
+What is the p.f. on short-circuit?
+= 0.4 lag
+~ pf on short-circuit = Psc/(Vsc·Isc) = 360/(86 × 10.5) ≈ 0.40 lagging.
+
+Q 93 | emh | Transformers
+Two 1-phase transformers with equal turns ratio have impedances of (0.5 + j 3) Ω and (0.6 + j 10) Ω with respect to the secondary. If they operate in parallel, how will they share a load of 100 kW at 0.8 pf lagging?
+= 78.2 kW, 21.8 kW
+~ S = 125∠−36.87° kVA. S1 = S·Z2/(Z1 + Z2) ≈ 78.2 kW + j55.7 kvar. S2 = S·Z1/(Z1 + Z2) ≈ 21.8 kW + j19.3 kvar.
+
+Q 94 | emh | Transformers
+A single-phase transformer has a rating of 15 kVA, 600 V/120 V. It is reconnected as an autotransformer to supply at 720 V from a 600 V primary source. The maximum load it can supply is
+= 90 kVA
+~ The 120 V winding becomes the series winding carrying its rated current of 15000/120 = 125 A. Output = 720 × 125 = 90 kVA.
+
+Q 95 | emh | Transformers
+A three-phase star-delta transformer has primary to secondary turns ratio per phase of 5. For a primary line current of 10 A, the secondary line current would be
+= 86.6 A
+~ Star primary: phase current = 10 A, so the secondary (delta) phase current = 10 × 5 = 50 A. Secondary line current = √3 × 50 = 86.6 A.
+
+Q 96 | emh | Induction Machines
+If Φm is the maximum value of flux due to any one phase, then resultant flux in 2-phase and 3-phase AC machines would respectively be given by
+= Φm and 1.5Φm; both rotating
+~ The rotating field has constant magnitude (m/2)Φm for an m-phase balanced winding (2 phases in quadrature give Φm). That is Φm for 2-phase and 1.5Φm for 3-phase, both rotating at synchronous speed.
+
+Q 97 | emh | Induction Machines
+The stator mmf wave in a 3-phase, 4-pole, 50 Hz IM is found to have fundamental, 5th and 7th harmonic component waves. The rotating fields due to by these harmonics rotate respectively at
+= 1500 rpm, -300 rpm, 214.3 rpm
+~ Ns = 120 × 50/4 = 1500 rpm. The 5th harmonic rotates backward at Ns/5 = 300 rpm, and the 7th rotates forward at Ns/7 ≈ 214.3 rpm.
+
+Q 98 | emh | Induction Machines
+A 4-pole, 50 Hz single phase induction motor has a slip of 5 %. The speed of the motor will be
+= 1425 rpm
+~ Ns = 120 × 50/4 = 1500 rpm. N = 1500 × (1 − 0.05) = 1425 rpm.
+
+Q 99 | emh | Induction Machines
+Torque developed by a three-phase, 400 V, induction motor is 100 N-m. If the applied voltage is reduced to 200 V, the developed torque will be
+= 25 N-m
+~ At a given slip, torque ∝ V². T = 100 × (200/400)² = 25 N-m.
+
+Q 100 | emh | Induction Machines
+A 3-phase induction motor runs at a slip of 3.2% at normal voltage. For the same load torque, if the supply voltage reduces to 80% of normal voltage, the motor would operate with a slip of
+= 5%
+~ In the low-slip region T ∝ sV², so for constant torque s ∝ 1/V². s = 3.2/0.8² = 5%.
+
+Q 101 | emh | Induction Machines
+A 3-phase, 50 Hz, SCIM develops an electrical torque of 50 N-m at a slip of 0.10. If synchronous speed of IM is 100 rad/s, then electrical damping constant is
+= 5
+~ Near synchronous speed the induction torque is proportional to slip speed: T = D × (s·ωs). Slip speed = 0.10 × 100 = 10 rad/s, so D = 50/10 = 5 N-m-s/rad.
+
+Q 102 | emh | Induction Machines
+A 3-phase WRIM develops rated torque at a slip of 0.05 with slip-rings short circuited. If the rotor circuit resistance is increased to four times by inserting external resistance in the rotor circuit, then at rated load torque, the slip would be
+= 0.20
+~ For a given torque the slip is proportional to rotor-circuit resistance (torque depends on R2/s). Four times the resistance gives 4 × 0.05 = 0.20.
+
+Q 103 | emh | Induction Machines
+In a 3-phase IM, if Pg represents the air-gap power, then rotor ohmic loss and mechanical power developed are respectively
+= Rotor ohmic loss = sPg; Mechanical power developed = (1 − s)Pg
+~ The air-gap power splits in the ratio s : (1 − s): rotor copper loss = sPg and gross mechanical power = (1 − s)Pg, so Pg : Pcu2 : Pm = 1 : s : (1 − s).
+
+Q 104 | emh | Induction Machines
+The rotor impedance of a slip-ring induction motor is (0.1 + j0.6) Ω/ph. The resistance/ph. to be inserted into rotor to get maximum torque at starting should be
+= 0.5 Ω
+~ Maximum torque at starting needs s_m = (R2 + Rext)/X2 = 1, i.e. R2 + Rext = X2 = 0.6 Ω. So Rext = 0.6 − 0.1 = 0.5 Ω.
+
+Q 105 | emh | Induction Machines
+For a 3-phase, 50 Hz, SCIM, rotor leakage reactance at stand-still is twice of its resistance. The frequency of the supply at which maximum torque is obtained at starting is
+= 25 Hz
+~ Maximum torque at starting requires X2 = R2. Reactance is proportional to frequency: X2 = 2R2 at 50 Hz, so X2 = R2 at 25 Hz.
+
+Q 106 | emh | Induction Machines
+A 6-pole, 3-phase induction motor develops the maximum torque at 1000 rpm when operated from a 60 Hz supply. Rotor resistance per phase is 1.2 Ω. Neglecting stator impedance, the speed at which it will develop maximum torque when operated from 50 Hz supply is
+= 800 rpm
+~ At 60 Hz, Ns = 1200 rpm, so s_m = 200/1200 = 1/6 = R2/X2. At 50 Hz, X2 falls in the ratio 50/60, so s_m = (1/6)(60/50) = 0.2. With Ns = 1000 rpm the speed is 1000(1 − 0.2) = 800 rpm.
+
+Q 107 | emh | Induction Machines
+A 3-phase pole-changing IM has 72 slots with two independent double-layer windings. One winding has 3 coils/phase/pole and the other has 4 coils/phase/pole. The two respective operating speeds would be in the ratio of
+= 3 : 4
+~ A double-layer winding in 72 slots has 72 coils. With 3 coils/phase/pole, P = 72/(3 × 3) = 8 poles. With 4 coils/phase/pole, P = 72/(3 × 4) = 6 poles. Speed is proportional to 1/P, so the ratio is 1/8 : 1/6 = 3 : 4.
+
+Q 108 | emh | Induction Machines
+From the speed control of a polyphase SCIM, if frequency of operation is decreased with
+1. Constant supply voltage V1, starting torque Te.st decreases
+2. Constant supply voltage V1, starting torque Te.st increases
+3. V1/f1 constant, Te.st decreases
+4. V1/f1 constant, Te.st increases
+From these, the correct answer is
+= 2, 4
+~ Te.st = (3/ωs)·V1²R2/(R2² + X2²). Lowering f reduces both ωs and X2, so Te.st rises at constant V1. With V1/f1 constant, the flux stays the same while X2 falls, so Te.st still increases because the rotor current is more nearly in phase with the flux.
+
+Q 109 | emh | Induction Machines
+Match the following :
+Type of motor | Characteristic/application
+(1) 3-phase squirrel-cage IM | (A) High starting torque
+(2) 3-phase slip-ring IM | (B) Wide speed control
+(3) 3-phase double-cage IM | (C) Controllable starting torque
+(4) Static Kramer drive | (D) Low-starting torque
+= A-3, B-4, C-2, D-1
+~ The double-cage IM gives high starting torque, and the static Kramer drive (slip-power recovery) gives wide speed control. The slip-ring IM's starting torque can be set with external rotor resistance. A plain squirrel-cage IM has low starting torque.
+
+Q 110 | emh | Induction Machines
+A 3-phase SCIM takes a line current of 100 A when started by direct switching. If an auto-transformer with 50% tapping is used, the motor-line current and the supply-line current would respectively be
+= 50 A, 25 A
+~ With tapping x = 0.5 the motor gets half voltage, so motor current = 0.5 × 100 = 50 A. The supply current is reduced again by the transformer ratio: 0.5 × 50 = 25 A (x² × direct-start current).
+
+Q 111 | emh | Synchronous Machines
+Match List I (Parts of a turbo generator used in Thermal power plants) with List II (materials from which these parts are made) and select the correct answer using the codes given below the lists :
+List I | List II
+(A) Stator core | (1) Copper
+(B) Rotor core | (2) Copper alloy
+(C) Stator windings | (3) Silicon steel
+(D) Slip-rings | (4) Mild steel
+ | (5) Aluminium
+= A-3, B-4, C-1, D-2
+~ The stator core carries alternating flux, so it is built from laminated silicon steel to keep iron losses low. The rotor core carries steady DC flux and is a solid forged (mild) steel body. Stator conductors are copper, and slip-rings are made of a hard copper alloy for wear resistance.
+
+Q 112 | emh | Synchronous Machines
+In 48 slot, 4-pole, 3-phase alternator, the coil-span is 10. Its distribution and pitch factors are respectively
+= 0.9577, 0.966
+~ Slot angle = 180° × 4/48 = 15°, q = 48/(4 × 3) = 4, so kd = sin(4 × 7.5°)/(4 sin 7.5°) = 0.5/0.522 = 0.9577. A pole pitch is 12 slots, so a span of 10 is short by 2 slots = 30°, giving kp = cos 15° = 0.966.
+
+Q 113 | emh | Synchronous Machines
+The armature of a single-phase alternator is completely wound with T single-turn coils distributed uniformly. The induced voltage in each turn is 2 V (rms). The emf of the whole winding is
+= 1.273 T volts
+~ A winding spread uniformly over the full 180° pole pitch has distribution factor (2/π) = 0.637. So E = 0.637 × 2T = 1.273T V.
+
+Q 114 | emh | Synchronous Machines
+A single-phase, 2000 V alternator has armature resistance and reactance of 0.8 Ω and 4.94 Ω respectively. The voltage regulation of the alternator at 100 A load at 0.8 leading power factor is
+= -8.9%
+~ E = V + IZ = 2000 + 100(0.8 + j0.6)(0.8 + j4.94), so |E| ≈ 1822 V. Regulation = (1822 − 2000)/2000 ≈ −8.9%, which is negative because the load is leading.
+
+Q 115 | emh | Synchronous Machines
+Match List I (methods of full-load regulation of 25 MVA alternator at 0.8 P.f lagging) with List II (% regulation) and select the correct answer using the codes given below the lists :
+List I | List II
+(A) Emf method | (1) 13%
+(B) Mmf method | (2) 18%
+(C) Zpf method | (3) 32%
+= A-3, B-1, C-2
+~ The EMF (synchronous impedance) method is pessimistic and gives the highest value (32%). The MMF method is optimistic and gives the lowest (13%). The ZPF (Potier) method is the most accurate and falls in between (18%).
+
+Q 116 | emh | Synchronous Machines
+SCR for a synchronous machine is the reciprocal of
+A. Xd in Ω
+B. Xd in p.u
+C. Xs in Ω
+D. Xs in p.u
+From above, the correct answer is
+= B, D
+~ The short-circuit ratio is SCR = If(rated OC voltage)/If(rated SC current) = 1/Xd(saturated) in per unit. Xs is the same synchronous reactance, so it must also be in p.u., not ohms.
+
+Q 117 | emh | Synchronous Machines
+Xd, Xd' and Xd'' are steady state d-axis synchronous reactance, transient d-axis reactance and sub-transient d-axis reactance of a synchronous machine respectively. Which of the following statement is true?
+= Xd > Xd' > Xd''
+~ Right after a disturbance, induced currents in the damper winding (sub-transient) and the field winding (transient) oppose flux change in the armature. This makes the effective reactance smallest at first, so Xd'' < Xd' < Xd.
+
+Q 118 | emh | Synchronous Machines
+An alternator of frequency 50.2 Hz is to be synchronized with an infinite bus of frequency 50 Hz by means of three-dark-lamp method. The lamp-flicker per minute will be
+= 12
+~ The lamps flicker at the difference frequency: 0.2 Hz × 60 = 12 flickers per minute.
+
+Q 119 | emh | Synchronous Machines
+In a synchronous machine connected to an infinite bus, if rotor speed Nr departs from synchronous speed Ns, then
+A. Induction motor (IM) torque is developed if Nr > Ns
+B. IM torque is developed if Nr < Ns
+C. Induction generator (IG) torque is developed if Nr > Ns
+D. IG torque is developed if Nr < Ns
+From these, the correct answer is
+= B, C
+~ The damper (cage) bars act like an induction machine. Below synchronous speed they give motoring torque that pulls the rotor up. Above synchronous speed they give generating (braking) torque, which is why dampers damp hunting.
+
+Q 120 | emh | Synchronous Machines
+In a synchronous machine, synchronized with infinite bus, the resultant air-gap flux wave (AG) coincides with the field-pole (FP) axis at no load. As a generator, sudden increment in the shaft power input would cause
+= AG axis to fall behind the FP axis
+~ More shaft input pushes the rotor (field-pole axis) ahead, so the field leads the resultant air-gap flux by the load angle. In other words, the AG axis falls behind the FP axis, which is the condition for generator action.
+
+Q 121 | emh | Synchronous Machines
+Two identical alternators are running in parallel and carry equal loads. If excitation of one alternator is increased without changing its steam supply, then
+= It will keep supplying almost the same load
+~ Active-power sharing is set by prime-mover (steam) input. Changing excitation only changes the reactive power (kVAr) and power factor, so the kW load stays almost the same.
+
+Q 122 | emh | Synchronous Machines
+Two Alternators A and B running in parallel supply power to a resistive load. For the same terminal voltage and steam inputs, if excitation of alternator A is increased, then
+i. A delivers reactive power at a leading pf
+ii. A delivers reactive power at a lagging pf
+iii. B absorbs reactive power at a leading pf
+iv. B absorbs reactive power at a lagging pf
+From these, the correct answer is
+= ii, iii
+~ The load needs no reactive power. The over-excited machine A supplies lagging kVAr (lagging pf), and the same kVAr is absorbed by B, which now runs at a leading pf.
+
+Q 123 | emh | Synchronous Machines
+Two alternators, with excitation voltages Ef1 and Ef2 are in parallel at no-load. If Ef1 is increased with no change in prime mover input, then
+A. Circulating current Ic is set up which magnetizes alternator 1
+B. Ic is setup which de-magnetizes alternator 1
+C. Ic is setup which magnetizes alternator 2
+D. Ic is setup but it produces no magnetizing effect
+From these, the correct answer is
+= B, C
+~ The circulating current is driven by (Ef1 − Ef2) and lags it by about 90° because the circuit is mostly reactive. In machine 1 it acts as a zero-pf lagging current (demagnetizing). In machine 2 it acts as zero-pf leading (magnetizing), which evens out the terminal voltages.
+
+Q 126 | emh | Synchronous Machines
+A cylindrical-rotor synchronous motor, connected to an infinite bus, is working with a load angle of 30°. If load on the synchronous motor is doubled, excitation remaining constant, then load angle would be
+= 90°
+~ P = (EV/Xs) sin δ. Doubling P at constant E needs sin δ = 2 sin 30° = 1, so δ = 90°, which is the pull-out limit.
+
+Q 128 | emh | Synchronous Machines
+A synchronous motor, fed from infinite bus, is delivering half full-load. If an increase in field current causes an increase in the armature current, then the motor will
+= Deliver reactive power to the bus and absorb active power from the bus
+~ On the V-curve, armature current rises with field current only on the over-excited (leading pf) side. There the motor still absorbs active power but delivers reactive power to the bus.
+
+Q 129 | emh | Synchronous Machines
+A 3-phase synchronous motor is operating at a load angle of 20° and with excitation voltage equal to applied voltage. The synchronous reactance drop in terms of excitation voltage will be
+= 34.73%
+~ With |Ef| = |V|, the reactance drop is |V − Ef| = 2E sin(δ/2) = 2 sin 10° × E = 0.3473E, i.e. 34.73%.
+
+Q 130 | emh | Synchronous Machines
+Under the conditions of maximum load on a cylindrical-rotor synchronous motor, the reactive power input to the motor is
+= 3Vt²/Xs
+~ The 3-phase reactive input is Q = 3(Vt² − Vt·Ef cos δ)/Xs. At maximum load δ = 90°, so cos δ = 0 and Q = 3Vt²/Xs.
+
+Q 131 | emh | Synchronous Machines
+In a synchronous motor running with fixed excitation, when the load is increased three times, its torque angle becomes approximately
+= Thrice
+~ Torque is proportional to sin δ, and for the small load angles of normal operation sin δ ≈ δ. So tripling the load roughly triples δ.
+
+Q 132 | emh | Synchronous Machines
+A synchronous motor operating at rated voltage draws 1.0 pu current at 1.0 power factor. The machine parameters are: synchronous reactance 1.0 pu; armature resistance, negligible. Apart from supplying this rated power, if the motor has to supply an additional leading reactive power of 0.8 pu, then the field current has to be increased by
+= 46%
+~ Initially E = |1 − j1(1)| = 1.414. Supplying 0.8 pu reactive power means the current becomes I = 1 + j0.8, so E = |1 − j(1 + j0.8)| = |1.8 − j1| = 2.059. The ratio 2.059/1.414 = 1.456, an increase of about 46% (field current ∝ E, ignoring saturation).
+
+Q 133 | emh | Synchronous Machines
+The synchronous motor is not inherently self-starting because
+= The force required to accelerate the rotor to the synchronous speed in an instant is absent
+~ At standstill the stator field rotates at synchronous speed, so the torque on the rotor poles alternates in direction every half cycle and averages zero. The heavy rotor cannot be pulled up to synchronous speed instantly.
+
+Q 134 | emh | Synchronous Machines
+Which the following method is used to start a synchronous motor?
+= Damper winding in conjunction with star-delta starter
+~ The damper (amortisseur) winding lets the motor start as an induction motor, and a reduced-voltage starter such as star-delta limits the starting current. The DC field is switched on near synchronous speed to pull the rotor into step.
+
+Q 135 | emh | Synchronous Machines
+A salient-pole synchronous motor runs under steady-state conditions at no load with armature current ia. If the field circuit gets open-circuited, then
+= it continues to run at the same speed and ia increases
+~ A salient-pole machine develops reluctance torque even without excitation, so at no load it stays in synchronism. All of its magnetizing now has to come from the armature as a lagging reactive current, so ia increases.
+
+Q 136 | emh | Synchronous Machines
+The plot of armature current verses excitation is known as V curves for synchronous generator. Identify the correct combination of load.
+= A – full load, B – half load, C – no load
+! img/e19e-q136.png
+~ At a given excitation, a larger load needs more armature current, so the full-load V-curve is the highest one (A) and the no-load curve is the lowest (C). The minimum of each curve is at unity pf.
+
+Q 137 | emh | Synchronous Machines
+A synchronous motor operates at 0.8 p.f lagging. If the field current of the motor is continuously increased :
+1. The p.f decreases upto a certain value of field current and thereafter it increases
+2. The armature current increases upto a certain value of field current and thereafter it decreases
+3. The power factor increases upto a certain value of field current and thereafter it decreases
+4. The armature current decreases upto a certain value of field current and thereafter it increases
+From these, the correct answer is
+= 3, 4
+~ Starting from under-excitation (lagging), raising the field current moves the motor along the V-curve. The pf rises to unity while the armature current falls to its minimum. Beyond that point the pf falls (now leading) and the current rises again.
+
+Q 138 | emh | Synchronous Machines
+A salient-pole synchronous motor is running with normal excitation. If the excitation is reduced to zero
+= It becomes a reluctance motor
+~ With no field, only the reluctance torque from saliency, (V²/2)(1/Xq − 1/Xd) sin 2δ, remains. The machine keeps running as a reluctance motor if the load is light enough.
+
+Q 139 | emh | Synchronous Machines
+A 3-phase over excited synchronous motor is installed near a 3-phase induction motor (IM) with a view to improve the power factor. With this installation
+= IM pf and its current does not change, pf of the combination improves
+~ The synchronous motor only supplies leading kVAr to the supply side. The induction motor's own current and pf are unchanged, but the combined load draws less reactive power from the supply, so the overall pf improves.
+
+Q 140 | emh | Synchronous Machines
+An industrial plant has a load of 1500 kVA at an average power factor of 0.6 lagging. Neglecting all losses, the kVA input to a synchronous condenser for an overall power factor of unity will be
+= 1200 kVA
+~ Plant kVAr = 1500 × sin(cos⁻¹0.6) = 1500 × 0.8 = 1200 kVAr. For unity pf the condenser must supply all of it. A lossless condenser takes purely reactive kVA, so its rating is 1200 kVA.
+
+Q 141 | emh | Special Machines
+A 1-phase, 50 Hz sub-synchronous motor has 2 stator poles and 10 rotor poles. It will run at a speed of
+= 600 rpm
+~ A sub-synchronous (reluctance-type) motor locks in at the synchronous speed corresponding to its number of rotor teeth/poles: N = 120f/Pr = 120 × 50/10 = 600 rpm.
+
+Q 142 | emh | Induction Machines
+In a 1-phase induction motor, according to the double-revolving field theory,
+A. Forward mmf Ff and backward mmf Fb are equal at standstill
+B. Ff and Fb are equal at all rotor speeds
+C. Forward flux φf and backward flux φb are equal at all rotor speeds
+D. φf and φb are equal at standstill
+From above, the correct is
+= A, B, D
+~ The pulsating stator mmf always splits into two equal halves rotating in opposite directions, at any speed. The fluxes are equal only at standstill. Once the rotor turns, its currents strengthen the forward flux and weaken the backward flux.
+
+Q 143 | emh | Induction Machines
+A single-phase, 6-pole, 50 Hz induction motor has rotor resistance of 19 ohms and rotor self-reactance of 20 ohms. In addition to zero speed, the motor torque would be zero at a speed of
+= 1000 rpm
+~ APPSC keys the synchronous speed, 120 × 50/6 = 1000 rpm, where the forward torque vanishes. Note: APPSC's key gives 1000 rpm; by standard double-revolving-field theory the answer appears to be about 312 rpm. Net torque is zero when Tf = Tb, which apart from s = 1 needs (R2/s)(R2/(2 − s)) = X2², i.e. s(2 − s) = (19/20)², so s = 0.688 and N ≈ 312 rpm. At 1000 rpm the backward torque still gives a net negative torque.
+
+Q 144 | emh | Induction Machines
+In a 1-phase induction motor, torque developed is proportional to
+= V1²
+~ Both the forward and backward torques come from rotor currents proportional to V1 acting on fluxes proportional to V1. So the net torque varies as the square of the applied voltage.
+
+Q 145 | emh | Induction Machines
+In various types of split-phase induction motors, the starting torques produced are in the following descending order :
+= Capacitor-split, resistor-split, shaded-pole
+~ The capacitor start gives nearly 90° between the winding currents and the highest starting torque (about 3–4.5 × full-load). A resistance split-phase gives a smaller phase angle and moderate torque. The shaded-pole motor has the weakest starting torque.
+
+Q 146 | emh | Induction Machines
+The starting torque of a capacitor-start induction-run motor is directly related to the angle α between its two winding currents by the relation
+= sin α
+~ The starting torque of a two-winding motor is Tst = K·Im·Ia·sin α. It is greatest when the main and auxiliary currents are 90° apart.
+
+Q 147 | emh | Induction Machines
+Split-phase motors are designed to have
+a) Low resistance and high leakage reactance for main winding
+b) Low resistance and high leakage reactance for auxiliary winding
+c) High resistance and low leakage reactance for main winding
+d) High resistance and low leakage reactance for auxiliary winding
+From above, the correct is
+= A, D
+~ A phase difference between the winding currents is needed for starting. The main winding (thick wire, many turns) has a low R/X ratio, so its current lags strongly. The auxiliary winding (thin wire) has a high R/X ratio, so its current is nearly in phase with the voltage.
+
+Q 148 | emh | Induction Machines
+A 6-pole, 50 Hz, 1-phase induction motor runs at a speed of 9000 rpm. The frequency/frequencies of current in the cage rotor will be
+= 5 Hz, 95 Hz
+~ The speed should read 900 rpm (printed as 9000). Ns = 1000 rpm, so s = 0.1. The forward field induces s·f = 5 Hz in the rotor, and the backward field induces (2 − s)f = 1.9 × 50 = 95 Hz.
+
+Q 150 | emh | Special Machines
+Match List I (Types of single-phase motors) with List II (Types of appliances)
+List I | List II
+(1) Permanent magnet type | (A) Rocket
+(2) Shaded-pole | (B) Refrigerator compressor
+(3) Universal | (C) Sewing machine
+(4) Capacitor-start, Capacitor-run IM | (D) Photocopying machine
+= A-1, B-4, C-3, D-2
+~ A refrigerator compressor needs high starting torque and good running pf, so it uses a capacitor-start capacitor-run motor. The sewing machine uses a universal motor for high speed and easy speed control. Small light-duty drives such as photocopier fans use shaded-pole motors, and a (toy/model) rocket uses a small permanent-magnet DC motor.

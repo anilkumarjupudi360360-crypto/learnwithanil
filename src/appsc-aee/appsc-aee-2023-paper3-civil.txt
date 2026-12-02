@@ -1,0 +1,1579 @@
+# APPSC Assistant Executive Engineers in various Engineering Services (Notification 19/2022), Paper III: Civil Engineering, computer-based test held 22 August 2023 (shift 2).
+# Answers: APPSC final key of 9 November 2023 (APOnline master question paper, correct option ticked). Explanations by Learn with Anil.
+# Deleted by APPSC: 69, 112.
+
+Q 1 | rcc | Steel Structures
+Based on the flexural strength of a plate girder the following assertion and reason statements, which of the options is correct?
+Assertion (A): The flexural strength of a plate girder is based on tension flange yielding or compression flange buckling.
+Reason (R): The buckling strength of compression flange is governed by local buckling or lateral torsional buckling of flange.
+(1) Both A and R are true, and R is the correct explanation of A.
+(2) Both A and R are true, but R is not the correct explanation of A.
+(3) A is true, but R is false.
+(4) Both A and R are false.
+= 1
+~ A plate girder fails in flexure either by yielding of the tension flange or by buckling of the compression flange, and that compression-flange buckling is itself controlled by local (flange) buckling or lateral torsional buckling, so R explains A.
+
+Q 2 | rcc | Steel Structures
+Among the following members of a roof truss, identify the members which are subjected to compressive forces.
+P - Principal rafter
+T - Tie
+S - Strut
+L - Sling
+Use codes for answering.
+(1) P and S only
+(2) T and L only
+(3) L only
+(4) P, T and L only.
+= 1
+~ The principal rafter (top chord) and struts carry compression, while ties and slings are tension members.
+
+Q 3 | rcc | Steel Structures
+The figure shows a welded bracket connection (bracket plate of depth d and thickness = 10 mm connected to a column flange by welded connection). The weld in this case is subjected to effects :
+(1) Torsion only
+(2) Direct shear stress only
+(3) Bending stress and Direct shear stress
+(4) Direct shear stress and torsion
+= 3
+! img/e23v-q3.png
+~ The load (100 kN at 100 mm eccentricity) acts in the plane of the bracket, perpendicular to the plane of the weld on the column flange, so the weld gets direct shear plus bending stress (not torsion, which arises when the eccentric load lies in the plane of the weld group).
+
+Q 4 | sta | Matrix & Plastic Analysis
+Match the items under List 1 (collapse load) with those under List 2 (structure details), based on plastic analysis of structures. Use codes in lists for matching.
+[Notations: L - span of beam; Mp - plastic moments]
+(P) 16Mp/L | (1) Simply supported beam with a concentrated load at Centre.
+(Q) 8Mp/L | (2) Propped Cantilever beam with a concentrated load at centre.
+(R) 4Mp/L | (3) Fixed beam with a point load at the centre.
+(S) 6Mp/L | (4) Fixed beam with a uniformly distributed load of intensity w
+(1) P – 3, Q – 1, R – 4, S – 2
+(2) P – 4, Q – 3, R – 1, S – 2
+(3) P – 4, Q – 1, R – 2, S – 3
+(4) P – 3, Q – 4, R – 2, S – 1
+= 2
+~ Collapse loads: fixed beam with UDL wL = 16Mp/L; fixed beam with central point load W = 8Mp/L; simply supported with central load W = 4Mp/L; propped cantilever with central load W = 6Mp/L.
+
+Q 5 | sta | Matrix & Plastic Analysis
+The number of possible plastic hinges are 5 and the degree of indeterminacy of the structure is 2. The number of possible independent mechanisms is :
+(1) 7
+(2) 5
+(3) 3
+(4) 2
+= 3
+~ Number of independent mechanisms = N − r = 5 − 2 = 3, where N is the number of possible hinges and r the degree of indeterminacy.
+
+Q 6 | rcc | Steel Structures
+For the following Assertion and Reason, which of the following options is correct?
+Assertion [A]: The load in the lap joint has eccentricity, therefore a couple is formed which causes undesirable bending in connection.
+Reason [R]: To minimise the effect of bending in lap joints at least two bolts in a line should be provided.
+(1) A and R are True but R is not the correct explanation of A.
+(2) A and R are True and R is correct explanation of A.
+(3) A is True and R is False.
+(4) A and R both are False.
+= 2
+~ In a lap joint the two plates' forces are not collinear, so a couple bends the joint; providing at least two bolts in a line along the load reduces this rotation/bending, which is why the rule exists.
+
+Q 7 | rcc | Steel Structures
+As per IS 800 : 2007, when lacings are provided for compression member (say laced steel columns), the lacing shall be designed to carry a transverse shear equal to :
+(1) 2.5 % of axial force in the member
+(2) 5 % of axial force in the member
+(3) 10 % of axial force in the member
+(4) 25 % of axial force in the member
+= 1
+~ IS 800:2007 (cl. 7.6.6) requires lacing to resist a transverse shear Vt = 2.5% of the axial force in the member (battens are also designed for 2.5%).
+
+Q 8 | sta | Matrix & Plastic Analysis
+The collapse load of a fixed beam of span L with concentrated load W at the mid span is _____, where Mp is the plastic moment.
+(1) 5Mp/64L
+(2) 16Mp/L
+(3) 8Mp/L
+(4) 3Mp/45L
+= 3
+~ Hinges form at both ends and at mid-span; by virtual work W·(L/2)·θ = Mp(θ + 2θ + θ) = 4Mpθ, giving W = 8Mp/L.
+
+Q 9 | rcc | Steel Structures
+A steel rod of 24 mm diameter is used as a tie member in the roof bracing system, and may be subjected to possible reversal of stress due to wind load. What is the maximum permissible length of the member?
+(1) 3000 mm
+(2) 2100 mm
+(3) 2800 mm
+(4) 1800 mm
+= 2
+~ For a tension member subject to reversal due to wind/earthquake, IS 800 limits KL/r to 350. For a round rod r = d/4 = 6 mm, so L = 350 × 6 = 2100 mm.
+
+Q 10 | bmc | Building Materials
+Match the various proportions of brick ingredients:
+1. Lime | A. <7 percent
+2. Ferric oxide | B. <1 percent
+3. Silica | C. 10 percent
+4. Magnesia | D. 50-60 percent
+(1) 1 - C, 2 - B, 3 - A, 4 - D
+(2) 1 - A, 2 - C, 3 - D, 4 - B
+(3) 1 - B, 2 - C, 3 - A, 4 - D
+(4) 1 - A, 2 - C, 3 - B, 4 - D
+= 2
+~ Silica forms 50–60% of good brick earth and magnesia is less than 1%, which fixes 3-D and 4-B; only option (2) has both. (Most textbooks give lime as up to about 10% and iron oxide as under 7%, so the lime and ferric oxide values in the list look swapped, but option (2) is still the only one that fits.)
+
+Q 11 | bmc | Concrete Technology
+___________ is done by a tremie pipe.
+(1) Grouting
+(2) Under water concreting
+(3) Shotcreting
+(4) Guniting
+= 2
+~ A tremie is a vertical pipe with a hopper whose lower end stays buried in fresh concrete, used to place concrete under water without washout; shotcrete/gunite are sprayed pneumatically.
+
+Q 12 | bmc | Building Materials
+The deformation of the shape of bricks caused by __________ is known as chuffs.
+(1) improper heating
+(2) rain water falling on hot bricks
+(3) over heating
+(4) impurities present in raw materials
+= 2
+~ Chuffs are bricks deformed in shape because rain water falls on them while they are still hot.
+
+Q 13 | bmc | Building Materials
+Match the items under List 1 (Properties of stone) with those under List 2 (Test on stones), based on stones used for masonry construction. Use codes in lists for matching.
+(P) Hardness | (1) Brard's test
+(Q) Toughness | (2) Acid test
+(R) Weather resistance | (3) Resistance to hammering
+(S) Frost resistance | (4) Mohs scale
+(1) P – 3, Q – 4, R – 1, S – 2
+(2) P – 3, Q – 1, R – 4, S – 2
+(3) P – 4, Q – 3, R – 2, S – 1
+(4) P – 4, Q – 3, R – 1, S – 2
+= 3
+~ Hardness is measured on Mohs scale, toughness by resistance to hammering (impact test), weathering resistance by the acid test, and frost resistance by Brard's (crystallisation) test.
+
+Q 14 | bmc | Building Materials
+Identify the type of defect in timber with the characteristics listed below:
+1. Formation of radial splits or cracks wide at circumference and diminishing towards the centre of the tree.
+2. Cracks appear as the wood dries below the fibre saturation point.
+3. The defect may arise from severe frost and fierce heat of sun.
+(1) Cup shake
+(2) Rind gall
+(3) Star shake
+(4) End split
+= 3
+~ Star shakes are radial cracks, widest at the bark and narrowing towards the pith, caused by shrinkage of the outer wood, severe frost or intense sun heat; cup shakes are curved splits between annual rings.
+
+Q 15 | bmc | Building Materials
+The following conclusions 1 and 2 are based on the statement pertaining to the effect of moisture on wood.
+Statement:
+When the moisture content of wood is above the fiber saturation point, the wood is dimensionally stable.
+1. The physical and mechanical properties of wood are independent of moisture content, for moisture content above the fiber saturation point.
+2. Shrinkage of wood in the longitudinal direction is the maximum when compared to the radial and tangential directions, for change in the moisture content from the fiber saturation point to oven dry.
+Select the correct option based on statement and conclusions.
+(1) Only Conclusion 1 is correct
+(2) Only Conclusion 2 is correct
+(3) Both conclusions 1 and 2 are correct
+(4) None of the conclusions is correct.
+= 1
+~ Above FSP only free water in cell cavities changes, so properties and dimensions stay essentially constant. Longitudinal shrinkage is the least (about 0.1–0.2%), tangential the greatest, so conclusion 2 is wrong.
+
+Q 16 | bmc | Building Materials
+According to IS 1786:2008, the yield strength of High strength deformed bars of grade Fe415 or Fe500 is taken as_______ percentage proof stress, in the absence of a definite yield point.
+(1) 0.02
+(2) 0.2
+(3) 0.5
+(4) 1
+= 2
+~ HYSD bars have no distinct yield point, so IS 1786 takes the 0.2% proof stress as the yield (characteristic) strength.
+
+Q 17 | bmc | Building Materials
+The following statements (S1, S2) pertain to the addition of carbon in properties of steel.
+S1 : The ductility of steel increases markedly as the carbon content increases.
+S2 : The modulus of elasticity is nearly same for tension and compression and is practically independent of the carbon content.
+Validate the statements as True/False and choose the correct option.
+(1) Both S1 and S2 are True
+(2) S1 is True and S2 is False
+(3) S1 is False and S2 is True
+(4) Both S1 and S2 are False
+= 3
+~ Increasing carbon raises strength and hardness but reduces ductility, so S1 is false; E (about 200 GPa) is the same in tension and compression and hardly changes with carbon content, so S2 is true.
+
+Q 18 | bmc | Concrete Technology
+Under identical conditions for making concrete, select the type of coarse aggregate, which is suitable for making high strength concrete ?
+(1) Rounded aggregates
+(2) Flaky aggregates
+(3) Irregular aggregates
+(4) Angular aggregates
+= 4
+~ Angular crushed aggregate has rough surfaces and interlocks well, giving better bond with the paste and higher strength; rounded aggregate gives better workability but lower bond.
+
+Q 19 | bmc | Building Materials
+Following IS 11215:1991, among the following methods for the determination of moisture content of wood, identify the incorrect method.
+(1) Oven drying method
+(2) Electrical moisture meter method
+(3) Torsion balance moisture meter method
+(4) Distillation method
+= 3
+~ IS 11215:1991 specifies the oven-drying, distillation (toluene) and electrical moisture meter methods; the torsion balance moisture meter is not one of its methods.
+
+Q 20 | rcc | RCC Design (Limit State & WSM)
+A reinforced concrete rectangular beam having a width = 240 mm and effective depth = 300 mm is designed as a balanced section, using limit state method. The concrete used is M25 grade and the reinforcing steel is Fe500 grade. The depth of neutral axis of beam from compression side is :
+(1) 159 mm
+(2) 150 mm
+(3) 144 mm
+(4) 138 mm
+= 4
+~ For Fe500, xu,max/d = 0.46 (IS 456 cl. 38.1), independent of concrete grade: xu = 0.46 × 300 = 138 mm.
+
+Q 21 | rcc | Prestressed Concrete
+A simply supported prestressed concrete beam of rectangular cross section of 250 mm wide and gross depth 500 mm is prestressed with a force 750 kN by horizontal cable tendons with a uniform eccentricity of 100 mm. Determine the maximum compressive stress (in N/mm² units) in the beam.
+(1) 6
+(2) 7.2
+(3) 13.2
+(4) 12
+= 3
+~ P/A = 750000/(250 × 500) = 6 N/mm²; Pe/Z = 750000 × 100/(250 × 500²/6) = 7.2 N/mm²; maximum compression (bottom fibre, prestress alone) = 6 + 7.2 = 13.2 N/mm².
+
+Q 22 | rcc | RCC Design (Limit State & WSM)
+The shorter span of an RCC slab = 2.5 m, what shall be the minimum span (in given options) in a longer direction to consider an RCC slab as two-way?
+(1) 4.8 m
+(2) 5.2 m
+(3) 3.2 m
+(4) 5.5 m
+= 3
+~ A slab acts two-way when ly/lx < 2, i.e. ly < 2 × 2.5 = 5 m. Of the options only 3.2 m (ratio 1.28) gives two-way action; 5.2 m and 5.5 m make it one-way, and 4.8 m is also below 5 m but is not the minimum.
+
+Q 23 | rcc | RCC Design (Limit State & WSM)
+The following statements (S1, S2) pertain to providing lateral reinforcement in reinforced cement concrete (RCC) columns.
+S1 : The purpose of providing lateral ties in a short RCC column is to increase the load carrying capacity of column.
+S2 : It is not mandatory to provide lateral reinforcement in RCC columns.
+Validate the statements as True/False and choose the correct answer.
+(1) Both S1 and S2 are true.
+(2) S1 is true and S2 is false.
+(3) S1 is false and S2 is true
+(4) Both S1 and S2 are false
+= 4
+~ Lateral ties hold the longitudinal bars in position, prevent their buckling and resist shear; they do not add to the axial capacity (only helical reinforcement gives a 5% increase). IS 456 cl. 26.5.3.2 makes transverse reinforcement mandatory, so both statements are false.
+
+Q 24 | rcc | RCC Design (Limit State & WSM)
+As per IS 456 : 2000, for 2 way slabs, with shorter span (less than 3.5 m) and imposed load less than 3 kN/m², the span to overall depth ratio of continuous slabs, with high strength deformed bars of grade Fe415 is :
+(1) 40
+(2) 35
+(3) 32
+(4) 28
+= 3
+~ IS 456 cl. 24.1 (Note 2) gives span/overall depth = 40 for continuous two-way slabs with mild steel; for Fe415 these values are multiplied by 0.8, giving 40 × 0.8 = 32.
+
+Q 25 | rcc | RCC Design (Limit State & WSM)
+Identify the correct statement with respect to reinforcement requirement in columns.
+(1) The cross-sectional area of longitudinal reinforcement shall be not less than 0.4 per cent of the gross cross-sectional area of the column.
+(2) The minimum number of longitudinal bars provided in a column shall be six rectangular columns.
+(3) The maximum diameter of longitudinal reinforcement bars shall not be less than 16 mm.
+(4) The spacing of longitudinal bars measured along the periphery of the column shall not exceed 300 mm.
+= 4
+~ IS 456 cl. 26.5.3.1 limits the peripheral spacing of longitudinal bars to 300 mm. The other statements are wrong: minimum steel is 0.8%, minimum bars are four in rectangular and six in circular columns, and bar diameter must be at least 12 mm.
+
+Q 26 | rcc | RCC Design (Limit State & WSM)
+Hooks are considered ineffective for which kind of bars for development length purposes?
+(1) Compression
+(2) Tension
+(3) Torsion
+(4) Tension and torsion
+= 1
+~ IS 456 cl. 26.2.2.2: in compression bars only the projected straight length is counted; hooks and bends are ineffective because the bar bears on the concrete at its end.
+
+Q 27 | rcc | RCC Design (Limit State & WSM)
+In order to limit the vertical deflection, according IS 456-2000, the value of span to effective depth ratios for span up to 10m, for continuous reinforced concrete beam is:
+(1) 26
+(2) 20
+(3) 15
+(4) 7
+= 1
+~ IS 456 cl. 23.2.1 gives basic span/effective depth ratios of 7 for cantilever, 20 for simply supported and 26 for continuous beams up to 10 m span.
+
+Q 28 | rcc | RCC Design (Limit State & WSM)
+A reinforced concrete beam is subjected to the following bending moments:
+Moment due to Dead load = 80 kNm;
+Moment due to live load = 120 kNm;
+Moment due to Seismic load = 40 kNm.
+Following IS 456 : 2000, determine the design bending moment for limit state of collapse.
+(1) 360 kNm
+(2) 288 kNm
+(3) 300 kNm
+(4) 180 kNm
+= 3
+~ Combinations (IS 456 Table 18): 1.5(DL + LL) = 1.5 × 200 = 300 kNm; 1.2(DL + LL + EL) = 1.2 × 240 = 288 kNm; 1.5(DL + EL) = 180 kNm. The governing (largest) value is 300 kNm.
+
+Q 29 | sta | Determinacy & Indeterminate Structures
+Match the following:
+1. Particle in space | A. 2
+2. Hinged support | B. 3
+3. Roller Support | C. 0
+4. Fixed Support | D. 1
+(1) 1 - D, 2 - B, 3 - A, 4 - C
+(2) 1 - C, 2 - D, 3 - A, 4 - B
+(3) 1 - B, 2 - D, 3 - A, 4 - C
+(4) 1 - C, 2 - D, 3 - B, 4 - A
+= 3
+~ A particle in space has 3 translational degrees of freedom; a hinge allows only rotation (1), a roller allows rotation and translation along the surface (2), and a fixed support allows none (0).
+
+Q 30 | som | Stress, Strain & Elastic Constants
+A specimen has a modulus of elasticity of 150GPa and a modulus of rigidity of 50GPa. The Poisson's ratio of the material is:
+(1) 1/2
+(2) 2
+(3) 1/3
+(4) 3
+= 1
+~ E = 2G(1 + μ) gives μ = E/(2G) − 1 = 150/100 − 1 = 0.5.
+
+Q 31 | som | Deflection of Beams
+Determine the deflection at the centre of a simply supported beam of span 4 m (with pin jointed supports at the two ends) with two equal unlike couples of 20 kNm at the two ends. (take flexural rigidity EI as constant for the beam).
+(1) 50/EI
+(2) 20/EI
+(3) 40/EI
+(4) 80/EI
+= 3
+~ Equal and opposite end couples put the beam in pure bending with constant M = 20 kNm, so δ = ML²/(8EI) = 20 × 4²/(8EI) = 40/EI.
+
+Q 32 | sta | Determinacy & Indeterminate Structures
+Identify the method which does not belong to the compatibility method for the analysis of statically indeterminate structures.
+(1) Method of consistent deformations
+(2) Slope deflection method
+(3) Column analogy method
+(4) Theorem of three moments
+= 2
+~ The slope deflection method takes joint displacements as unknowns and is an equilibrium (displacement/stiffness) method; consistent deformations, column analogy and three-moment theorem are force (compatibility) methods.
+
+Q 33 | som | Deflection of Beams
+A cantilever beam AB (fixed end is A and free end is B) of span 8 m carries a uniformly distributed load of 25 kN/m for the entire span. The virtual work equation to determine the deflection at the free end ΔB is expressed as : (Note : distance x is measured from the free end B). Assume EI as constant for the beam.
+(1) ΔB = (12.5/EI) ∫₀⁸ x³ dx
+(2) ΔB = (2.5/EI) ∫₀⁸ x³ dx
+(3) ΔB = (8/EI) ∫₀⁸ x³ dx
+(4) ΔB = (12.5/EI) ∫₀⁸ x² dx
+= 1
+~ M = 25x²/2 = 12.5x² and the unit-load moment m = x, so ΔB = ∫Mm dx/EI = (12.5/EI) ∫₀⁸ x³ dx.
+
+Q 34 | sta | Matrix & Plastic Analysis
+The various possible types of mechanism formation in the plastic analysis of steel structures are given as options. Identify the Incorrect one.
+(1) Beam mechanism
+(2) Sway mechanism
+(3) Gable mechanism
+(4) Load mechanism
+= 4
+~ The independent mechanisms are beam, sway (panel), gable and joint mechanisms (plus combined ones); there is no "load mechanism".
+
+Q 35 | sta | Determinacy & Indeterminate Structures
+For the following Assertion and Reason, which of the following options is correct?
+Assertion [A]: A structure whose reaction components cannot be determined by using static equations of equilibrium is called as Statically indeterminate structures.
+Reason [R]: The additional equations to solve statically indeterminate structures are taken from conditions of rotations, translations called as conditions of compatibility.
+(1) A is True and R is False.
+(2) A and R both are False.
+(3) A and R are True but R is the correct explanation of A.
+(4) A and R are True and R is not the correct explanation of A.
+= 3
+~ Both statements are true: equilibrium alone cannot give the reactions, and the extra equations come from compatibility of displacements and rotations. APPSC keyed option (3), which says R is the correct explanation of A.
+
+Q 36 | som | Principal Stresses & Strain Energy
+Select the correct option based on the meaning of the Statement.
+Statement:
+A simply supported beam carrying a point load at the midspan is analysed used strain energy method to calculate the deflection and strain energy.
+Conclusion:
+[i] The deflection is calculated as P³L³/96EI.
+[ii] The strain energy is calculated as PL³/48EI.
+(1) Only conclusion [i] is correct.
+(2) Only conclusion [ii] is correct.
+(3) Both conclusions [i] and [ii] are correct.
+(4) Neither conclusion [i] nor [ii] are correct.
+= 4
+~ U = 2∫₀^(L/2) (Px/2)² dx/(2EI) = P²L³/(96EI) and δ = ∂U/∂P = PL³/(48EI). The two expressions given are wrong (the powers of P are misplaced), so neither conclusion is correct.
+
+Q 37 | sta | Trusses, Arches & Cables
+If a plane truss contains m members and j joints, then the truss is said to be internally stable if:
+(1) m > 2j-3
+(2) m < 2j-3
+(3) m > 3j-2
+(4) m < 3j-2
+= 1
+~ A plane truss needs at least m = 2j − 3 members to be internally stable; with m < 2j − 3 it is a mechanism (unstable), and with more members it is stable and internally indeterminate.
+
+Q 38 | sta | Determinacy & Indeterminate Structures
+Castigliano's theorem of minimum strain energy used for the analysis of statically indeterminate structures, falls under the category of :
+(1) Equilibrium method
+(2) Compatibility method
+(3) Stiffness method
+(4) Displacement method
+= 2
+~ The minimum strain energy theorem (∂U/∂R = 0 for each redundant) is a force method. It sets the displacement at each redundant equal to zero, which is a compatibility condition.
+
+Q 39 | wre | Hydrology
+The average duration of a particle of water to pass through a place of the hydrological cycle is known as __________ of that phase.
+(1) evaporating time
+(2) residence time
+(3) passing time
+(4) precipitating time
+= 2
+~ Residence time = volume of water stored in a phase ÷ mean flow rate through it, i.e. the average time a water particle spends in that phase of the hydrological cycle.
+
+Q 40 | wre | Hydraulic Structures & Dams
+Among the following types of dams given as options, identify the dam which can be constructed both as an overflow dam and non-overflow dam.
+(1) Earth dam
+(2) Arch dam
+(3) Gravity dam
+(4) Rockfill dam
+= 3
+~ A masonry/concrete gravity dam can safely pass floods over its crest (spillway/ogee section) and is also built as a non-overflow section. Earth and rockfill dams must never be overtopped.
+
+Q 41 | wre | Irrigation Engineering
+The following statements (S1 to S4) pertain to the lining of canals.
+S1 : The cross-section area of lined canal is less than that for an unlined canal, for the same discharge.
+S2 : Lining of canals provides a rough surface, and thereby increases the rugosity co-efficient.
+S3 : Lined canals have greater evaporation loss than unlined canals.
+S4 : Lined canals have flatter hydraulic gradient than unlined canals, for carrying the same discharge.
+Which of the statement(s) is/are correct ?
+(1) S1, S2, S3 only
+(2) S3 only
+(3) S2, S3 only
+(4) S1, S4 only
+= 4
+~ Lining gives a smooth surface with a lower rugosity coefficient, so higher velocities are allowed. This means a smaller section and a flatter bed slope can carry the same discharge. The smaller water surface also reduces evaporation, so S2 and S3 are false.
+
+Q 42 | wre | Hydraulic Structures & Dams
+In the case of a diversion weir constructed in a river, with, having a horizontal impervious floor of length b with a cutoff of depth d at the downstream end of floor, the permissible value of exit gradient GE, following Khosla's theory is given by : (take H – height of water stored on the upstream of weir ; λ = (1/2)[1 + √(1 + (b/d)²)])
+(1) GE = (d/H)(1/(π√λ))
+(2) GE = (H/d)(1/(πλ))
+(3) GE = (H/d)(1/(π√λ))
+(4) GE = (H/d)(π/√λ)
+= 3
+~ Khosla's exit gradient for a floor with a downstream cutoff is GE = (H/d)·1/(π√λ), with λ = [1 + √(1 + α²)]/2 and α = b/d.
+
+Q 43 | wre | Hydraulic Structures & Dams
+It is proposed to design a barrage across a river in alluvial soil. The piezometric head at the bottom of the impervious floor is computed as 9.5 m. The datum is 3.5 m below the floor bottom. The assured standing water depth above the floor is 1 m. The specific gravity of floor material is 2.5. The required minimum thickness of the impervious floor is :
+(1) 3.3 m
+(2) 1.8 m
+(3) 2.5 m
+(4) 2m
+= 4
+~ The uplift head at the floor bottom is 9.5 − 3.5 = 6 m. Uplift must be balanced by the floor weight plus the standing water: 6 = 2.5t + 1, so t = 5/2.5 = 2 m.
+
+Q 44 | wre | Hydraulic Structures & Dams
+The base width of an elementary profile of a gravity dam of height H is B. If G is the specific gravity of the material and C co-efficient of uplift, the relationship for no tension development at the heal of dam is :
+(1) B = H/√(G − C)
+(2) B = H/(G − C)
+(3) B = H√(G − C)
+(4) B = H/(C√(G − C))
+= 1
+~ For no tension, the resultant (with full reservoir and uplift C) must fall at the edge of the middle third, giving B = H/√(G − C); with no uplift this becomes B = H/√G.
+
+Q 45 | wre | Irrigation Engineering
+Match the items under List 1 (Irrigation efficiencies) with those under List 2 (Estimation of Irrigation efficiencies). Use codes in the list for matching the items.
+(P) Water conveyance efficiency | (1) Ratio of quantity of water stored in the root zone of crops to quantity of water delivered to field.
+(Q) Consumptive use efficiency | (2) Ratio of normal consumptive use of water to net amount of water depleted from root zone of soil
+(R) Water application efficiency | (3) Ratio of water stored in root zone during irrigation to water needed in root zone prior to irrigation
+(S) Water storage efficiency | (4) Ratio of water delivered to farm to water diverted from the reservoir.
+(1) P – 4, Q – 3, R – 2, S – 1
+(2) P – 2, Q – 3, R – 4, S – 1
+(3) P – 3, Q – 1, R – 4, S – 2
+(4) P – 4, Q – 2, R – 1, S – 3
+= 4
+~ Conveyance efficiency = water delivered to the farm ÷ water diverted. Consumptive use efficiency = normal consumptive use ÷ net water depleted from the root zone. Application efficiency = water stored in the root zone ÷ water delivered to the field. Storage efficiency = water stored ÷ water needed in the root zone.
+
+Q 46 | wre | Hydraulic Structures & Dams
+The following conclusions 1 and 2 are based on the statement pertaining to criteria for design of solid gravity dams.
+Statement :
+According to IS 6512 -1984, the design of gravity dam has to be done for the adverse load combinations, of which two are given.
+1. Load combination A (Construction condition) : Full reservoir elevation, normal dry weather tail water, normal uplift, ice/silt (if applicable).
+2. Load combination C (Flood discharge condition) : Reservoir at maximum flood pool elevation, all gates open, tailwater at flood elevation, normal uplift and silt pressure (if applicable).
+Select the correct option based on statement and conclusions.
+(1) Only conclusion 1 is correct
+(2) Only conclusion 2 is correct
+(3) Both conclusions 1 and 2 are correct
+(4) None of the conclusions is correct.
+= 2
+~ In IS 6512, combination A (construction condition) is the dam completed with no reservoir water and no tail water. The conditions listed in conclusion 1 are those of combination B (normal operating), so only conclusion 2 is correct.
+
+Q 47 | wre | Hydraulic Structures & Dams
+In connection with the design of a barrage in an alluvial stream, identify the correct matching of List 1 (Components of design) with those in List 2 (Criteria used for design). Use codes in list for matching.
+(P) Width of waterway for the barrage | (1) Lacey's scour depth and exit hydraulic gradient as given by Khosla's theory
+(Q) Total length of floor and depth of downstream cut-off | (2) Hydraulic Jump considerations
+(R) Level and length of downstream floor | (3) Uplift pressure distribution determined by Khosla's theory
+(S) Thickness of Barrage floor at different locations | (4) Lacey's wetted perimeter and discharge capacity of barrage determined by weir formula
+(1) P – 4, Q – 1, R – 2, S – 3
+(2) P – 2, Q – 3, R – 4, S – 1
+(3) P – 4, Q – 3, R – 1, S – 2
+(4) P – 3, Q – 4, R – 1, S – 2
+= 1
+~ Waterway width follows Lacey's wetted perimeter and the weir discharge formula. Cutoff depth and floor length follow Lacey's scour depth and Khosla's safe exit gradient. The downstream floor level and length follow from the hydraulic jump, and floor thickness from Khosla's uplift pressures.
+
+Q 48 | wre | Irrigation Engineering
+The details pertaining to a distributary canal for the irrigation interval are as follows : Consumptive use of a crop = 8 cm ; irrigation interval = 12 days; effective rainfall = 2 cm ; water application efficiency = 75 % ; conveyance efficiency of canal = 50 %. Determine the Gross irrigation requirement of distributary. Ignore the water loss due to deep percolation.
+(1) 16 cm
+(2) 8 cm
+(3) 12 cm
+(4) 20 cm
+= 1
+~ NIR = 8 − 2 = 6 cm; field irrigation requirement = 6/0.75 = 8 cm; gross requirement at the distributary = 8/0.50 = 16 cm.
+
+Q 49 | wre | Irrigation Engineering
+The figure shows tile drainages provided for sub surface drainage for a water-logged area under steady state conditions. Neglecting the depth of water in the drains, an approximate relationship for the water table profile is given by :
+(Notations : L – spacing between the drains ; k – co-efficient of permeability of the soil, h – height of water table from the drain bottom, at a horizontal distance x from the drain; R – recharge rate by irrigation or rainfall)
+(1) h² = (R/k)(L − x)x²
+(2) h = (R/k)(L − x)x
+(3) h² = (R/k)(L − x)x
+(4) h² = (R/k)(L − x)²x
+= 3
+! img/e23v-q49.png
+~ Using Dupuit's assumptions with uniform recharge R between drains at x = 0 and x = L (h = 0 at both), integration gives the elliptical profile h² = (R/k)(L − x)x. Its maximum at x = L/2 is hm = (L/2)√(R/k).
+
+Q 50 | bmc | Estimating & Costing
+For the following Assertion and Reason, which of the following options is correct?
+Assertion [A]: The detailed estimate includes the determination of the quantities and costs of everything that is required to complete the project.
+Reason [R]: To perform this type of estimate, the contractor must have a complete set of contract documents. Each item of the project should be broken down into its parts and estimated.
+(1) A is True and R is False.
+(2) A and R both are False.
+(3) A and R are True and R is the correct explanation of A.
+(4) A and R are True and R is not the correct explanation of A.
+= 3
+~ A detailed estimate works out the quantity and cost of every item needed to finish the project. That is possible only from complete drawings, specifications and contract documents, with each item broken into its parts, so R explains A.
+
+Q 51 | bmc | Construction Planning & Management
+In the network shown for a project in Figure, identify the concurrent activities:
+(1) Activity 3 - 6 and 4 - 5
+(2) Activity 1 - 2 and 2 - 4
+(3) Activity 2 - 3 and 2 - 4
+(4) Activity 1 - 2 and 7 - 8
+= 3
+! img/e23v-q51.png
+~ Concurrent (parallel) activities start from the same event and can proceed at the same time; 2-3 and 2-4 both begin at event 2 once activity 1-2 is complete. 1-2 and 2-4 or 1-2 and 7-8 are in series, not concurrent.
+
+Q 52 | bmc | Estimating & Costing
+It is decided to have a bridge constructed across a river. Among the statements (S1, S2, S3, S4) given identify the statement(s) that is/are associated with detailed cost estimate.
+S1 : An estimate is made for each of the potential alternatives, like tied arch bridge, or cantilever truss bridge.
+S2 : Estimate is prepared on the basis of the layout of the selected bridge type based on preliminary conceptual design.
+S3 : Estimate prepared on the basis of detailed design with all essential details known.
+S4 : These estimates are associated with detailed plans and specifications for all items of the work.
+(1) S1 only
+(2) S1 and S2 only
+(3) S3 only
+(4) S3 and S4 only
+= 4
+~ A detailed estimate is prepared from the completed detailed design, drawings and specifications of every item of work (S3 and S4). S1 describes a conceptual/screening estimate of alternatives and S2 a preliminary estimate.
+
+Q 53 | bmc | Construction Planning & Management
+The following statements (S1, S2) pertain to cost control in construction projects.
+S1 : Cost control in a project is mainly associated with the construction stage and can be achieved on labour, plants and equipments.
+S2 : Cost control is independent on the design and specifications for the works involved in the project.
+Validate the statements as True/False and choose the correct option
+(1) Both S1 and S2 are True.
+(2) S1 is True and S2 is False
+(3) S1 is False and S2 is True
+(4) Both S1 and S2 are False
+= 2
+~ Cost control is exercised mainly during construction, by controlling the cost of labour, materials, plant and equipment. It is not independent of design: the design and specifications largely fix the cost of the works, so S2 is false.
+
+Q 54 | bmc | Construction Planning & Management
+Select the correct option based on the meaning of the Statement.
+Statement:
+The combination of direct and indirect project costs give a curvilinear relationship with time
+Conclusions:
+1. The total cost of the project will be minimum at a point corresponding to optimum duration.
+2. If the project duration is increased beyond the optimum duration for the project, the total project cost decreases.
+(1) Only conclusion 1 is correct
+(2) Only conclusion 2 is correct
+(3) Both conclusions 1 and 2 are correct
+(4) None of the conclusions are correct
+= 1
+~ Direct cost falls and indirect cost rises as duration increases, so the total-cost curve is U-shaped with its minimum at the optimum duration. Going beyond the optimum duration makes the total cost rise, not fall.
+
+Q 55 | bmc | Construction Planning & Management
+Select the correct option based on the meaning of the Statement.
+Statement:
+A bar chart displays the construction project's various activities in a graphical format, with their respective duration represented by bars.
+Conclusions:
+1. A bar chart refer to a chart that displays duration of various activities in a project.
+2. The time generally refers to the graphical representation of activities occurring over a specific time.
+(1) Only conclusion 1 is correct
+(2) Only conclusion 2 is correct
+(3) Both conclusions 1 and 2 are correct
+(4) None of the conclusions are correct.
+= 3
+~ A bar (Gantt) chart shows each activity as a horizontal bar whose length is its duration, plotted against a time scale. Both conclusions follow from the statement.
+
+Q 56 | bmc | Construction Planning & Management
+The total float for various activities in a network for a project is given in Table. The most critical activity is :
+Activity : 1-2 | 2-3 | 3-4 | 4-5
+Total float : 3 | 5 | 6 | 4
+(1) 1-2
+(2) 2-3
+(3) 3-4
+(4) 4-5
+= 1
+~ Criticality is judged by total float: the smaller the float, the more critical the activity (zero float means critical). Activity 1-2 has the least float (3), so it is the most critical.
+
+Q 57 | bmc | Construction Planning & Management
+Select the correct option based on the meaning of the Statement.
+Statement:
+PERT analysis is a management tool used for planning, controlling, and reviewing a project.
+Conclusion:
+1. The critical path in PERT represents the shortest path in a project network.
+2. Activities on the critical path have zero slack time.
+(1) Only conclusion 1 is correct
+(2) Only conclusion 2 is correct
+(3) Both conclusions 1 and 2 are correct
+(4) None of the conclusions are correct
+= 2
+~ The critical path is the longest time path through the network, not the shortest, so conclusion 1 is false. The events and activities on the critical path have zero slack.
+
+Q 58 | flm | Open Channel Flow
+The flow in the open channel is said to be laminar if the Reynold number is:
+(1) less than 500
+(2) more than 1200
+(3) between 500 and 800
+(4) between 800 and 1200
+= 1
+~ For open channels, with Re = VR/ν based on hydraulic radius, flow is laminar for Re < 500, transitional for 500–2000 (some books say 500–600 up to 2000), and turbulent above that.
+
+Q 59 | flm | Open Channel Flow
+For a channel having bed slope S0 the differential equation for gradually varied flow can be expressed in terms of section factor of flow Z and conveyance of channel K for the depth of flow y as : (Notations : Zc – section factor of channel corresponding to critical flow depth; Kn – conveyance of the channel corresponding to the normal depth yn of flow)
+(1) dy/dx = S0 [1 − (Kn/K)³]/[1 − (Zc/Z)³]
+(2) dy/dx = S0 [1 − (Zc/Z)²]/[1 − (Kn/K)²]
+(3) dy/dx = S0 [1 − (Kn/K)²]/[1 − (Zc/Z)²]
+(4) dy/dx = S0 [1 − (K/Kn)²]/[1 − (Z/Zc)²]
+= 3
+~ dy/dx = (S0 − Sf)/(1 − Fr²). With Sf/S0 = (Kn/K)² (since Q = K√Sf = Kn√S0) and Fr² = (Zc/Z)² (since Q = Zc√g), this gives dy/dx = S0[1 − (Kn/K)²]/[1 − (Zc/Z)²].
+
+Q 60 | flm | Open Channel Flow
+A circular drainage channel of radius R, carries water flow as in figure, subtending an angle 2θ at the centre. The hydraulic radius (HR) of the flow through the circular channel is expressed as :
+(1) HR = R(θ − sin2θ/2)/(2θ)
+(2) HR = R(θ − cos2θ/2)/(2θ)
+(3) HR = R(θ − sinθ/2)/θ
+(4) HR = R²(2θ − sin2θ/2)/(2θ)
+= 1
+! img/e23v-q60.png
+~ Flow area A = (R²/2)(2θ − sin2θ) and wetted perimeter P = 2Rθ. So HR = A/P = R(2θ − sin2θ)/(4θ) = R(θ − sin2θ/2)/(2θ).
+
+Q 61 | flm | Open Channel Flow
+Based on the velocity distribution in open channel flow, and the following assertion and reason statements, which of the options is correct?
+Assertion (A) :
+In an open channel flow, the maximum velocity does not occur on the free surface.
+Reason (R) :
+The surface wind has a pronounced effect on the vertical velocity distribution in channels.
+(1) Both A and R are true, and R is the correct explanation of A.
+(2) Both A and R are true, but R is not the correct explanation of A.
+(3) A is true, but R is false.
+(4) Both A and R are false.
+= 3
+~ The maximum velocity usually occurs a little below the free surface, at about 0.05–0.25 of the depth. This is mainly due to secondary currents and the channel's shape. Surface wind has very little effect on the vertical velocity distribution, so R is false.
+
+Q 62 | flm | Open Channel Flow
+In an open channel flow, if S0 is the bed slope of channel, Sw the free water surface slope and Se the slope of the total energy line. If uniform flow occurs in the channel, the valid condition is : (Symbols used ; < indicate less than ; = indicate equal to ; > indicates greater than)
+(1) S0 = Sw < Se
+(2) S0 = Sw = Se
+(3) S0 < Sw < Se
+(4) S0 > Sw = Se
+= 2
+~ In uniform flow, depth and velocity are constant along the channel. So the bed, water surface and energy line are all parallel: S0 = Sw = Se.
+
+Q 63 | flm | Open Channel Flow
+The flow in open channel is said to be sub critical if Froud's number is:
+(1) equal to 1
+(2) less than 1
+(3) more than 1
+(4) equal to 0
+= 2
+~ Fr = V/√(gD). Fr < 1 is subcritical (tranquil), Fr = 1 is critical and Fr > 1 is supercritical.
+
+Q 64 | flm | Open Channel Flow
+Match the items under List 1 (Type of Gradually varied flow profile) with those under List 2 (Range of values for flow depth for the gradually varied flow profile). Use codes in the list for matching the items.
+(Notations: yn – Normal depth of flow ; yc – critical depth of flow ; y – depth in gradually varied flow)
+(P) S1 profile | (1) y > yn > yc
+(Q) S3 Profile | (2) yn > y > yc
+(R) M1 Profile | (3) y > yc > yn
+(S) M2 profile | (4) yc > yn > y
+(1) P – 4, Q – 1, R – 2, S – 1
+(2) P – 2, Q – 3, R – 1, S – 4
+(3) P – 1, Q – 3, R – 4, S – 2
+(4) P – 3, Q – 4, R – 1, S – 2
+= 4
+~ Steep slope (yc > yn): S1 lies above both (y > yc > yn) and S3 below both (yc > yn > y). Mild slope (yn > yc): M1 has y > yn > yc and M2 has yn > y > yc.
+
+Q 65 | flm | Open Channel Flow
+The hydraulic radius for the most economical cross section of a rectangular open channel is 1 m. The cross sectional area of the channel in m² units is :
+(1) 12
+(2) 4
+(3) 6
+(4) 8
+= 4
+~ For the most economical rectangular section, b = 2y and R = y/2. So y = 2 m, b = 4 m and A = 4 × 2 = 8 m².
+
+Q 66 | flm | Open Channel Flow
+A stationary hydraulic jump occurs in a rectangular open channel when the depth of flow is 0.3 m. If the initial Froude number of the jump is √10, determine the sequent depth after the jump.
+(1) 2.4 m
+(2) 1.2 m
+(3) 1.6 m
+(4) 2.8 m
+= 2
+~ y2/y1 = ½[√(1 + 8Fr1²) − 1] = ½[√81 − 1] = 4, so y2 = 4 × 0.3 = 1.2 m.
+
+Q 67 | flm | Open Channel Flow
+In connection with the analysis of hydraulic jump in a horizontal rectangular open channel, the statements (S1 and S2) are given.
+S1 : Specific energy before the jump and after the jump are equal.
+S2 : Specific force before the jump is equal to Specific force after the jump.
+Validate the statements as True /False and choose the correct option.
+(1) Both S1 and S2 are True.
+(2) S1 is True and S2 is False
+(3) S1 is False and S2 is True.
+(4) Both S1 and S2 are False.
+= 3
+~ A hydraulic jump dissipates energy, so specific energy after the jump is less than before it. Momentum is conserved, so the specific force (momentum function) is the same at the two sequent depths.
+
+Q 68 | flm | Open Channel Flow
+Among the Gradually Varied Flow profiles in an open channel flow given as options, identify the one in which the flow is super critical in nature.
+(1) M1
+(2) M2
+(3) S1
+(4) S3
+= 4
+~ The S3 profile lies below both critical and normal depth (y < yn < yc), so its flow is supercritical. M1, M2 and S1 all have y > yc, which is subcritical.
+
+Q 70 | flm | Open Channel Flow
+The following conclusions 1 and 2 are based on the statement pertaining to critical state of flow in open channels.
+Statement : For a given discharge, the specific energy is a minimum at critical flow.
+1. Velocity head is equal to one half of the hydraulic depth.
+2. Froude number for the flow is unity.
+Select the correct option based on statement and conclusions.
+(1) Only Conclusion 1 is correct.
+(2) Only conclusion 2 is correct.
+(3) Both conclusions 1 and 2 are correct
+(4) None of the conclusions is correct.
+= 3
+~ Setting dE/dy = 0 gives Q²T/(gA³) = 1, i.e. V²/(gD) = 1. So Fr = 1 and V²/2g = D/2, which is half the hydraulic depth.
+
+Q 71 | flm | Open Channel Flow
+For a wide rectangular open channel of bottom width B and having normal depth of flow yn, following the Manning's equation, the conveyance K of the channel is estimated as : (n – Manning's co-efficient of roughness)
+(1) K = B·yn^(2/3)/n
+(2) K = B·yn^(5/3)/n
+(3) K = B·yn^(3/5)/n
+(4) K = B·yn^(8/3)/n
+= 2
+~ K = (1/n)AR^(2/3). For a wide channel, A = B·yn and R ≈ yn, so K = B·yn·yn^(2/3)/n = B·yn^(5/3)/n.
+
+Q 72 | rcc | Steel Structures
+What is the effective length (L) of the compression flange if the end condition of the beam is unrestrained against torsion and unrestrained against lateral bending in simply supported beams?
+(1) 0.7L
+(2) 0.85L
+(3) L
+(4) 3L
+= 3
+~ For a simply supported beam whose compression-flange ends are free to rotate in plan (no lateral bending restraint), the basic effective length is the span L. Full restraint against lateral bending reduces it to 0.7L, and partial restraint gives 0.85L.
+
+Q 73 | bmc | Building Materials
+Match the following.
+1. Blowing agent | A. To make the moulding of plastic easier
+2. Pigment | B. To accelerate the polymerisation
+3. Catalyst | C. To produce porous articles
+4. Lubricant | D. To achieve desired colour of the plastic
+(1) 1 - C, 2 - D, 3 - B, 4 - A
+(2) 1 - C, 2 - B, 3 - D, 4 - A
+(3) 1 - B, 2 - D, 3 - A, 4 - C
+(4) 1 - A, 2 - C, 3 - B, 4 - D
+= 1
+~ In plastics, a blowing agent releases gas to make foamed or porous articles, and a pigment gives colour. A catalyst (accelerator) speeds up polymerisation, and a lubricant makes moulding easier and stops sticking to the mould.
+
+Q 74 | sta | Determinacy & Indeterminate Structures
+For the following Assertion and Reason, which of the following options is correct?
+Assertion [A]: The Frames in which lateral translations are prevented are analysed as continuous beams.
+Reason [R]: The lateral sway is prevented by support conditions or due to symmetrical loading and symmetry of the frame.
+(1) A is True and R is False.
+(2) A and R both are False.
+(3) A and R are True but R is the correct explanation of A.
+(4) A and R are True and R is not the correct explanation of A.
+= 3
+~ When joints cannot translate sideways, a frame has only joint rotations as unknowns, so it is analysed like a continuous beam (no sway terms). Sway is prevented by bracing or supports, or by symmetry of the frame and its loading, which explains A.
+
+Q 75 | sta | Determinacy & Indeterminate Structures
+Select the correct option based on the meaning of the Statement.
+Statement: Carryover moment is defined as the moment induced at the fixed end of the beam by the action of moment applied at the other end that is hinged.
+Conclusion:
+[i] Carryover moment is opposite in nature of the applied moment.
+[ii] It is half the applied moment.
+(1) Only conclusion [i] is correct.
+(2) Only conclusion [ii] is correct.
+(3) Both conclusions [i] and [ii] are correct.
+(4) Neither conclusion [i] nor [ii] are correct.
+= 2
+~ For a prismatic member, a moment M applied at the hinged end induces M/2 at the far fixed end (carry-over factor ½). It has the same sense (sign convention) as the applied moment, so [i] is false.
+
+Q 76 | bmc | Construction Planning & Management
+Match the following as part of project planning.
+1. Total float | A. The amount of time by which an activity can be delayed without affecting the EST of the succeeding activity.
+2. Free float | B. Difference between total float and free float.
+3. Interfering float | C. The difference between the maximum time available and the actual time required for the completion of the activity.
+(1) 1 - A, 2 - B, 3 - C
+(2) 1 - C, 2 - B, 3 - A
+(3) 1 - B, 2 - C, 3 - A
+(4) 1 - C, 2 - A, 3 - B
+= 4
+~ Total float = (LFT − EST) − duration, i.e. time available minus time required. Free float is the delay possible without affecting the EST of the succeeding activity, and interfering float = total float − free float.
+
+Q 77 | bmc | Construction Planning & Management
+Match the following as part of project planning.
+1. Activity | A. It is an instant of time or state at which some specific milestone has been achieved.
+2. EVENT | B. This is the time by which an event may be delayed without affecting the completion time of the project.
+3. Slack | C. When the project is broken down into various operations, operations consume time or resources.
+(1) 1 - a, 2 - b, 3 - c
+(2) 1 - c, 2 - b, 3 - a
+(3) 1 - b, 2 - c, 3 - a
+(4) 1 - c, 2 - a, 3 - b
+= 4
+~ An activity is an operation that uses time or resources, and an event is an instant marking the start or end of activities (a milestone). Slack is the time by which an event can be delayed without delaying project completion.
+
+Q 78 | wre | Hydrology
+For a catchment area of 72 km², a triangular direct runoff hydrograph due to an isolated storm has a time base of 40 hours and a peak flow 50 m³/s occurring at 20 hours from the start. Determine the rainfall excess for the storm.
+(1) 10 cm
+(2) 5 cm
+(3) 7.5 cm
+(4) 8 cm
+= 2
+~ Runoff volume = ½ × 40 × 3600 × 50 = 3.6 × 10⁶ m³. Rainfall excess = 3.6 × 10⁶ / (72 × 10⁶) = 0.05 m = 5 cm.
+
+Q 79 | wre | Hydrology
+The following conclusions (1 and 2) are derived on the basis of a precipitation values from the mass curve of rainfall of a self-recording rain gauge given in the table.
+Time from start of rainfall (minutes) : 0 | 20 | 40 | 60 | 80 | 100
+Cumulative rainfall (mm) : 0 | 5 | 12 | 12 | 25 | 35
+Conclusions:
+1. The intensity of rainfall during the time interval (0 to 20) is more than the intensity of rainfall during the time interval (40 to 60).
+2. The intensity of rainfall during the time interval (20 to 40) is more than the intensity of rainfall during the time interval (80 to 100).
+Select the correct option based on conclusions.
+(1) Only conclusion 1 is correct
+(2) Only conclusion 2 is correct
+(3) Both conclusions 1 and 2 are correct
+(4) Neither conclusion 1 nor 2 is correct
+= 1
+~ Rain depths: 0–20 min = 5 mm and 40–60 min = 0 mm, so conclusion 1 is true. 20–40 min = 7 mm and 80–100 min = 10 mm, so conclusion 2 is false.
+
+Q 80 | wre | Hydrology
+Which of the following is NOT an analytical method for the estimation of lake evaporation ?
+(1) Water budget method
+(2) Energy balance method
+(3) Mass transfer method
+(4) Evaporimeter method
+= 4
+~ The analytical methods for lake evaporation are the water-budget, energy-budget and mass-transfer methods. Evaporimeters (pans) measure evaporation directly, and the reading is converted with a pan coefficient.
+
+Q 81 | wre | Hydrology
+Based on the evapotranspiration from a vegetative field and the following assertion (A) and reason (R) statements, which of the options is/are correct?
+Assertion (A) : When the soil moisture is maintained at field capacity of soil, the actual evapotranspiration is equal to potential evapotranspiration.
+Reason (R) : Potential evapotranspiration of a crop is calculated by dividing the reference crop evapotranspiration by the crop co-efficient.
+(1) Both A and R are true and R is the correct explanation of A
+(2) Both A and R are true, but R is not the correct explanation of A
+(3) A is true, but R is false
+(4) Both A and R are false
+= 3
+~ When water supply is adequate (soil at field capacity), AET equals PET. The crop's PET is found by multiplying the reference crop ET by the crop coefficient (ET = Kc × ET0), not dividing, so R is false.
+
+Q 82 | wre | Hydrology
+The following statements (S1, S2) pertain to transpiration from a vegetative field.
+S1 : Transpiration can be determined by using Lysimeters.
+S2 : Transpiration is essentially confined to daylight hours only.
+Validate the statements as true or false and select the most appropriate option.
+(1) Both S1 and S2 are true
+(2) S1 is true, but S2 is false
+(3) S1 is false, but S2 is true
+(4) Both S1 and S2 are false
+= 3
+~ Transpiration alone is measured with a phytometer. Lysimeters measure evapotranspiration (evaporation plus transpiration), so S1 is treated as false. Transpiration happens through stomata that open in light, so it is essentially confined to daylight hours.
+
+Q 83 | wre | Hydrology
+Analysis of annual flood series of a river yielded a sample mean of 5000 m³/s and standard deviation of 2000. Estimate the design flood for a bridge to be constructed across the river for a return period of 500 years. Take the frequency factor for the flood data, for return period of 500 years as 4.
+(1) 22000 cumecs
+(2) 13000 cumecs
+(3) 9000 cumecs
+(4) 14000 cumecs
+= 2
+~ By Chow's general equation, x_T = x̄ + Kσ = 5000 + 4 × 2000 = 13000 m³/s.
+
+Q 84 | wre | Hydrology
+Read the following statement and conclusions pertaining to soil strata at two aquifers with respect to ground water and select the most appropriate option.
+Statement: Two types of soil strata having high porosity values (40 to 48 %) are seen at two locations L1 and L2 as, L1 : Clay strata, and L2 : Sandy strata.
+Conclusions:
+1 : The specific yield values at L1 is more than that at L2, and hence more ground water can be extracted from L1 compared to L2.
+2: The specific retention values at L1 is lesser when compared to L2.
+(1) Only conclusion 1 is correct
+(2) Only conclusion 2 is correct
+(3) Both conclusions 1 and 2 are correct
+(4) Neither conclusion 1 nor 2 is correct
+= 4
+~ Porosity = specific yield + specific retention. Clay is very fine-grained and holds water strongly, so it has high specific retention and very low specific yield. Sand yields far more water, so both conclusions are wrong.
+
+Q 85 | wre | Hydrology
+A 30 cm diameter well completely penetrates a confined aquifer of permeability 45 m/day. The length of the strainer is 20 m. Under steady state of pumping of 1550 litre/minute, the drawdown at the well was found to be 3 m and the radius of influence is 300 m. If the drawdown in the well is increased to 4.5 m, and all other data remain unchanged, estimate the discharge (in litre/minute) from the well.
+(1) 1550.0
+(2) 2325.0
+(3) 1033.3
+(4) 3487.5
+= 2
+~ For a confined aquifer, Q = 2πKb·s/ln(R/r), so Q is proportional to drawdown s. Q2 = 1550 × 4.5/3 = 2325 litre/minute.
+
+Q 86 | wre | Hydrology
+Based on the hydrograph analysis, and the following assertion (A) and reason (R) statements, which of the options is correct?
+Assertion (A): The D-hour unit hydrograph of a catchment may be obtained by dividing the ordinates of a single peak direct runoff hydrograph due to a storm of D-hour duration, by the direct runoff volume (in cm units).
+Reason (R): The direct runoff response to the rainfall excess is assumed to be linear in unit hydrograph theory.
+(1) Both A and R are true, and R is the correct explanation of A
+(2) Both A and R are true, but R is not the correct explanation of A
+(3) A is true, but R is false
+(4) Both A and R are false
+= 1
+~ Unit hydrograph theory assumes a linear response, with ordinates proportional to the depth of rainfall excess. So dividing the DRH ordinates of a D-hour storm by its runoff depth in cm gives the D-hour unit hydrograph.
+
+Q 87 | wre | Hydrology
+Match the following items under List 1 (Field of hydrology) with those under List 2 (Name of theory/method).
+(P) Evaporation | (1) Dupit's theory
+(Q) Unit hydrograph | (2) Penman-monteith method
+(R) Steady flow to wells in unconfined aquifers | (3) Sherman theory
+(S) Reference crop evapotranspiration | (4) Dalton's method
+(1) P – 3, Q – 4, R – 2, S – 1
+(2) P – 2, Q – 4, R – 1, S – 3
+(3) P – 4, Q – 1, R – 2, S – 3
+(4) P – 4, Q – 3, R – 1, S – 2
+= 4
+~ Matches: Dalton's law for evaporation and Sherman (1932) for unit hydrograph theory. Dupuit's assumptions are used for steady flow to wells in unconfined aquifers, and the FAO Penman–Monteith method for reference crop ET.
+
+Q 88 | env | Water Supply & Treatment
+The indicator organism used to determine the contamination of drinking water is:
+(1) iron bacteria
+(2) coliform bacteria
+(3) giardia
+(4) salmonella
+= 2
+~ Coliform bacteria, especially E. coli, are the standard indicators of faecal contamination of drinking water. They are plentiful in faeces, easy to detect, and survive about as long as pathogens do.
+
+Q 89 | env | Water Supply & Treatment
+Following the drinking water standards IS 10500:2012, the permissible limit of Nitrates (as NO3) in mg/l units, in drinking water in the absence of alternate source is:
+(1) 200
+(2) 100
+(3) 45
+(4) 15
+= 3
+~ IS 10500:2012 sets the nitrate (as NO3) acceptable limit at 45 mg/l, with no relaxation in the absence of an alternate source. So the permissible limit is also 45 mg/l.
+
+Q 90 | env | Water Supply & Treatment
+Which of the following characteristics does NOT come under the classification of organoleptic and physical parameters specified in drinking water-specification of IS 10500 : 2012?
+(1) pH value
+(2) Turbidity
+(3) Total dissolved solids
+(4) E-coli
+= 4
+~ IS 10500 lists pH, turbidity, TDS, colour, odour and taste under organoleptic and physical parameters. E. coli comes under the bacteriological quality requirements.
+
+Q 91 | env | Water Supply & Treatment
+Which of the following is NOT a method of removal of excess fluorine if present in public water supplies?
+(1) Use of anion exchange resins
+(2) Facilitate oxidation using contact beds
+(3) Adsorption by magnesium hydroxide
+(4) Using activated carbon
+= 2
+~ Defluoridation uses anion exchange or activated alumina, adsorption on magnesia/magnesium hydroxide, activated carbon or bone char, and the Nalgonda technique. Oxidation on contact beds is used to remove iron and manganese, not fluoride.
+
+Q 92 | env | Water Supply & Treatment
+Identify the type of rotary valve used in water supply distribution lines with the following features.
+1. The valve has a large movable disk so as to completely fit in the inside of the pipe.
+2. The disk rotates on a spindle or shaft in only one direction to either closed or open position.
+(1) Plug valve
+(2) Butterfly valve
+(3) Ball valve
+(4) Altitude valve
+= 2
+~ A butterfly valve has a disc the size of the pipe bore that turns a quarter turn on a shaft to open or close. Plug and ball valves use a tapered plug or a bored sphere, and an altitude valve controls the water level in elevated tanks.
+
+Q 93 | env | Water Supply & Treatment
+Based on the disinfection process in water treatment and the following assertion (A) and reason (R) statements, which of the options is correct?
+Assertion (A): Free chlorine is one of the most commonly used disinfectants for removal of pathogens in treatment of water.
+Reason (R): When chlorine is added to water a mixture of hypochlorous acid (HOCl) and hydrochloric acid is formed, and the reaction depends on the pH of water.
+(1) Both A and R are true and R is the correct explanation of A
+(2) Both A and R are true, but R is not the correct explanation of A
+(3) A is true, but R is false
+(4) Both A and R are false
+= 1
+~ Cl₂ + H₂O → HOCl + HCl. HOCl, a strong disinfectant, then dissociates to OCl⁻ depending on pH, with more HOCl at low pH. This free available chlorine is what kills pathogens, so R explains A.
+
+Q 94 | env | Water Supply & Treatment
+Match the items under List 1 (Filtration mechanisms) with those under List 2 (Illustration of mechanisms).
+(P) Sedimentation | (1) Particles (with diameter less than 1 micron) move randomly about within the fluid, due to thermal gradients.
+(Q) Interception | (2) Larger particles move fast enough to travel off their streamlines and bump into media grains.
+(R) Brownian diffusion | (3) Due to force of gravity and the associate settling velocity of the particle, which causes it to cross the streamlines and reach the collector.
+(S) Inertia | (4) Large enough particle follows the streamline that lies very close to the media surface, hits the media grain and be captured.
+(1) P – 2, Q – 4, R – 1, S – 3
+(2) P – 3, Q – 4, R – 1, S – 2
+(3) P – 4, Q – 1, R – 2, S – 3
+(4) P – 3, Q – 1, R – 4, S – 2
+= 2
+~ In a filter, sedimentation means gravity settling across streamlines, and interception means a particle on a streamline near the grain touching it. Brownian diffusion is the random motion of particles smaller than 1 µm, and inertial impaction is a heavy particle leaving its streamline.
+
+Q 95 | env | Wastewater & Sanitation
+As per IS : 4111(Part1) – 1986, when a sewer connects with another sewer, where the difference in level between water lines (peak flow levels) of main line and the invert level of branch line is more than 600 mm, the type of manhole recommended for the site is:
+(1) scraper manhole
+(2) straight through manhole
+(3) drop manhole
+(4) junction manhole
+= 3
+~ IS 4111 (Part 1) requires a drop manhole when the difference between the main sewer's peak water level and the branch sewer's invert is more than 600 mm. This avoids splashing and scour, and lets workers enter safely.
+
+Q 96 | env | Wastewater & Sanitation
+Study the following statement and conclusions pertaining to design of gravity sewers and select the most appropriate option.
+Statement:
+A sewer M is to be designed to generate equivalent self-cleansing action as in sewer N.
+Conclusions:
+1. The slope of sewer M must be equal to slope of sewer N.
+2. Tractive force intensity generated in sewer M must be the same as that in sewer N.
+(1) Only conclusion 1 is correct
+(2) Only conclusion 2 is correct
+(3) Both conclusions 1 and 2 are correct
+(4) Neither conclusion 1 nor 2 is correct
+= 2
+~ Self-cleansing depends on the tractive force (drag) per unit area, τ = γRS. Equal self-cleansing needs equal tractive force intensity, which can be achieved with different slopes if the hydraulic radii differ.
+
+Q 97 | env | Wastewater & Sanitation
+According to SP : 35 (S&T) – 1987, steel pipes are recommended for pressure sewer mains of diameter above 750 mm. Identify the INCORRECT option related to the characteristic of steel pipes.
+(1) Pipes are susceptible to various types of corrosion
+(2) They are more ductile and withstand water hammer better
+(3) Likely to collapse when it is subjected to negative pressure
+(4) Ability to withstand high external load
+= 4
+~ Steel pipes are ductile and stand up well to internal pressure and water hammer. However, their thin walls corrode easily and can collapse under negative pressure or heavy external loads, so "ability to withstand high external load" is incorrect.
+
+Q 98 | env | Wastewater & Sanitation
+Two sewer pipes P and Q (having same length, diameter, friction factor, material) are used in a gravity sewer drainage system. The slope of sewer P is 1 in 125 and that of Q is 1 in 500. The ratio of velocity of flow in sewers P and Q (VP/VQ) is:
+(1) 2
+(2) 0.5
+(3) 4
+(4) 0.25
+= 1
+~ With everything else the same, V ∝ √S. VP/VQ = √[(1/125)/(1/500)] = √4 = 2.
+
+Q 99 | env | Wastewater & Sanitation
+As per the Ministry of Environment, Forest and Climate Change notification, October 2017, the Bio-chemical Oxygen Demand (BOD) concentration (in mg/l units) of effluents, for all modes of disposal from sewage treatment plants (STPs) in metro cities of India shall NOT exceed:
+(1) 35
+(2) 30
+(3) 20
+(4) 10
+= 2
+~ The MoEFCC notification of 13 October 2017 laid down separate discharge standards for sewage treatment plants: BOD not more than 20 mg/l and TSS below 50 mg/l in metro cities and state capitals, and BOD 30 mg/l and TSS 100 mg/l in other areas (pH 6.5–9.0 and faecal coliform below 1000 MPN/100 ml everywhere). Note: APPSC's key gives (2) 30; by the notification itself the metro-city BOD limit is 20 mg/l, option (3); 30 mg/l is the limit for areas other than metro cities and state capitals.
+
+Q 100 | env | Wastewater & Sanitation
+Among the different methods used for waste water treatment, identify the one that does NOT belong to the category of secondary treatment.
+(1) Precipitation
+(2) Adsorption
+(3) Sedimentation
+(4) Biological treatment for nitrogen removal
+= 3
+~ Plain sedimentation is a primary treatment unit operation that removes settleable solids before biological (secondary) treatment. The other options are treated here as secondary or advanced treatment processes.
+
+Q 101 | env | Wastewater & Sanitation
+Match the items under List 1 (Sewage treatment unit) with those under List 2 (Major component to be removed).
+(P) Square Grit chamber | (1) Dissolved organic matter
+(Q) Screens | (2) Suspended Inorganic matter
+(R) Trickling filter | (3) Suspended organic matter
+(S) Primary settling tanks | (4) Large floating matter
+(1) P – 4, Q – 1, R – 2, S – 3
+(2) P – 3, Q – 4, R – 2, S – 1
+(3) P – 2, Q – 3, R – 4, S – 1
+(4) P – 2, Q – 4, R – 1, S – 3
+= 4
+~ A grit chamber removes heavy inorganic grit (sand, silt), screens remove large floating matter, a trickling filter (biological unit) removes dissolved organic matter, and primary settling tanks remove settleable suspended organic solids.
+
+Q 102 | env | Wastewater & Sanitation
+In a water authority for a locality, the following quantities are known. Accounted water supplied from the water works (WS), Unaccounted private water supplies (PS), Ground water infiltration into sewers (IF), Water losses (WL), Water that is not entering the sewage system (NS). In connection with design of sewers, an estimate of the net quantity of domestic sewage (DS) from the locality is:
+(1) DS = WS + PS + IF – WL – NS
+(2) DS = WS + PS – IF – WL – NS
+(3) DS = WS + PS – IF + WL – NS
+(4) DS = WS – PS – IF – WL – NS
+= 1
+~ All water supplied (public + private) adds to sewage, and groundwater infiltration also enters the sewers, while water lost from the system (leakage) and water that never reaches the sewers (lawn watering, industrial use, etc.) must be deducted: DS = WS + PS + IF – WL – NS.
+
+Q 103 | env | Air, Noise & Solid Waste
+Based on the air pollution control using wet collectors and the following assertion (A) and reason (R) statements, which of the options is correct?
+Assertion (A): Wet scrubbing is a very effective means of removing small particles from a gas.
+Reason (R): Removal of particles results from collisions between particles in the gas stream and water drops.
+(1) Both A and R are true and R is the correct explanation of A
+(2) Both A and R are true, but R is not the correct explanation of A
+(3) A is true, but R is false
+(4) Both A and R are false
+= 1
+~ Wet scrubbers (e.g. venturi scrubbers) remove even fine particles efficiently, and they do so because particles collide with and are captured by water droplets (impaction, interception, diffusion), so R explains A.
+
+Q 104 | env | Air, Noise & Solid Waste
+Among the air pollutants, identify the pollutants that do NOT result from the combustion process.
+(1) Sulphur dioxide (SO₂) and Nitrogen dioxide (NO₂)
+(2) Hydrogen sulphide (H₂S) and Ozone (O₃)
+(3) Ammonia (NH₃) and Nitric oxide (NO)
+(4) Sulphur dioxide (SO₂) and Ammonia (NH₃)
+= 2
+~ SO₂, NO and NO₂ are typical combustion products; H₂S comes from anaerobic decomposition and industrial processes, and O₃ is a secondary pollutant formed photochemically in the atmosphere, not emitted by combustion.
+
+Q 105 | env | Air, Noise & Solid Waste
+Study the following statement and conclusions pertaining to noise pollution and select the most appropriate option.
+Statement: Noise pollution can be reduced using double glass window panes.
+Conclusions:
+1: The air trapped in the double glass system acts as an insulator and reduces the noise.
+2: The noise is totally reflected back due to the two layers of glass.
+(1) Only conclusion 1 is correct
+(2) Only conclusion 2 is correct
+(3) Both conclusions 1 and 2 are correct
+(4) Neither conclusion 1 nor 2 is correct
+= 1
+~ The air gap between the panes acts as an insulating layer that greatly reduces sound transmission; the noise is not "totally" reflected, part is still transmitted and absorbed, so conclusion 2 is wrong.
+
+Q 106 | env | Air, Noise & Solid Waste
+The partitioning (movement) of hazardous waste from source to air is:
+(1) solubility
+(2) volatilisation
+(3) sorption
+(4) bioconcentration
+= 2
+~ Volatilisation is the transfer of a chemical from the liquid/solid phase into air; solubility refers to water, sorption to soil/sediment and bioconcentration to organisms.
+
+Q 107 | env | Air, Noise & Solid Waste
+Which of the following is NOT a constituent of the type of solid waste categorised as ‘Rubbish’?
+(1) Paper and card boards
+(2) Ceramics, glass bottles
+(3) Plastics and rags
+(4) Waste from handling, storage and sale of meat and vegetables
+= 4
+~ Rubbish is the non-putrescible combustible and non-combustible waste (paper, plastics, rags, glass, ceramics); putrescible food waste from handling, storage and sale of meat and vegetables is classified as 'Garbage'.
+
+Q 108 | env | Air, Noise & Solid Waste
+The order of hierarchy of options in integrated solid waste management (ISWM) (most preferred to least preferred) is:
+(1) recycling, at source reduction and reuse, waste to energy, composting, landfills
+(2) at source reduction and reuse, composting, waste to energy, landfills, recycling
+(3) at source reduction and reuse, recycling, composting, waste to energy, landfills
+(4) composting, waste to energy, landfills, at source reduction and reuse, recycling
+= 3
+~ The ISWM hierarchy (MoUD Manual 2016) is: source reduction and reuse, then recycling, then composting, then waste-to-energy, with landfilling as the least preferred option.
+
+Q 109 | gtk | Soil Properties & Classification
+Following the soil classification as per IS : 1498 – 1970, the group symbol of a soil is assigned as CI. The plasticity index of the soil lies above the A-line when plotted on the plasticity chart. The range of liquid limit values of the soil is:
+(1) 51 to 60
+(2) 35 to 50
+(3) 20 to 35
+(4) 10 to 20
+= 2
+~ In IS 1498 the suffix L means low compressibility (wL < 35), I intermediate (35–50) and H high (wL > 50); CI is a clay of intermediate compressibility, so wL lies between 35 and 50.
+
+Q 110 | gtk | Compaction & Consolidation
+Read the given statement and conclusions pertaining to compaction of soils and select the most appropriate option.
+Statement:
+The effect of increasing the compactive effort is to increase the maximum dry density and to decrease the optimum water content.
+Conclusions:
+1: At a water content less than the optimum, effect of increased compaction is more predominant.
+2: The higher dry density is achieved up to the optimum water content by forcing water out from the soil solids.
+(1) Only conclusion 1 is correct
+(2) Only conclusion 2 is correct
+(3) Both conclusions 1 and 2 are correct
+(4) Neither conclusion 1 nor 2 is correct
+= 1
+~ On the dry side of optimum, extra compactive effort raises dry density much more than on the wet side, where the curves converge towards the zero-air-voids line. Compaction densifies soil by expelling air, not water, so conclusion 2 is wrong.
+
+Q 111 | gtk | Compaction & Consolidation
+Based on the compressibility of soils, and the following assertion (A) and reason (R) statements, select the correct option.
+Assertion (A): The slope of the void ratio versus effective stress (e – σ’) curve, gives the co-efficient of compressibility of soils.
+Reason (R): The co-efficient of compressibility increases with an increase in effective stress.
+(1) Both A and R are true and R is the correct explanation of A
+(2) Both A and R are true, but R is not the correct explanation of A
+(3) A is true, but R is false
+(4) Both A and R are false
+= 3
+~ av = –Δe/Δσ’ is the slope of the e–σ’ curve, so A is true. Since the e–σ’ curve flattens as stress increases, av decreases (not increases) with increasing effective stress, so R is false.
+
+Q 113 | gtk | Shear Strength & Earth Pressure
+If τf indicates the shear stress at failure, c’ and φ’ the cohesion and frictional angle, based on the effective stress, identify the correct statement(s).
+S1 : For normally consolidated clays, the cohesion c’ can be approximated as zero.
+S2 : For normally consolidated clays, the friction angle φ’ can be approximated as zero.
+S3 : For over consolidated clay, the friction angle φ’ can be approximated as zero.
+(1) Only S1
+(2) Only S3
+(3) Only S1 and S3
+(4) Only S2 and S3
+= 1
+~ In terms of effective stress, a normally consolidated clay behaves like a cohesionless material, c’ ≈ 0, with a definite φ’ (typically 20°–30°). φ’ is not zero for either NC or OC clays (φ = 0 applies only to undrained total-stress analysis), so S2 and S3 are wrong.
+
+Q 114 | gtk | Shear Strength & Earth Pressure
+The following statements (S1 and S2) pertain to direct shear test on soils.
+S1 : Failure take place along a predetermined failure plane, whose orientation is fixed.
+S2 : The friction angle φ’, obtained from a drained direct shear test of saturated sand will be nearly the same as that for a similar specimen of dry sand.
+Validate the statements as true or false and select the most appropriate option.
+(1) Both S1 and S2 are true
+(2) S1 is true and S2 is false
+(3) S1 is false and S2 is true
+(4) Both S1 and S2 are false
+= 1
+~ In the direct shear box the soil is forced to fail on the horizontal plane between the two halves, which is fixed in advance. In a drained test no excess pore pressure develops, so saturated sand gives practically the same φ’ as dry sand.
+
+Q 115 | gtk | Shear Strength & Earth Pressure
+Select the correct statement with regards to the direct shear test on sandy soils.
+(1) For sandy soils initially at critical void ratio, the volume change is a maximum with an increase in shear strain.
+(2) The void ratio of an initially loose sand increases with increase in shear strain.
+(3) The void ratio of an initially dense sand decreases with increase in shear strain.
+(4) For sandy soils initially at critical void ratio, there is practically no change in volume with an increase in shear strain.
+= 4
+~ The critical void ratio is the void ratio at which sand shears with no volume change. Loose sand contracts (void ratio decreases) and dense sand dilates (void ratio increases) on shearing, so options 2 and 3 are reversed.
+
+Q 116 | gtk | Permeability & Seepage
+At every point on the top flow line in a flow net, the pressure head is:
+(1) zero
+(2) equal to atmospheric pressure
+(3) greater than atmospheric pressure
+(4) equal to the pressure head of water causing the flow
+= 2
+~ The top flow line (phreatic line) is the free water surface in the soil. The pressure on it is atmospheric (zero gauge pressure), so only the elevation head varies along it.
+
+Q 117 | gtk | Shear Strength & Earth Pressure
+Determine the shear strength (τf) in terms of effective stress on a plane within a saturated soil mass at a point, where the total normal stress is 180 kN/m² and the pore water pressure is 80 kN/m². The effective stress shear strength parameters for the soil are cohesion c’ = 16 kN/m² and friction angle φ’ = 30°. (Take tan 30° = 0.6, sin 30° = 0.5.)
+(1) 34 kN/m²
+(2) 76 kN/m²
+(3) 66 kN/m²
+(4) 60 kN/m²
+= 2
+~ σ’ = 180 – 80 = 100 kN/m²; τf = c’ + σ’ tan φ’ = 16 + 100 × 0.6 = 76 kN/m².
+
+Q 118 | gtk | Soil Properties & Classification
+According to IS classification system, the number of classifications groups for coarse grained soils (C) and fine grained soils (F), respectively, are:
+(1) C – 10 groups; F – 8 groups
+(2) C – 8 groups; F – 7 groups
+(3) C – 8 groups; F – 10 groups
+(4) C – 9 groups; F – 9 groups
+= 3
+~ IS 1498 has 8 coarse-grained groups (GW, GP, GM, GC, SW, SP, SM, SC). The fine-grained soils have 9 groups (ML, CL, OL, MI, CI, OI, MH, CH, OH), and the key counts highly organic peat (Pt) with them to give 10.
+
+Q 119 | gtk | Soil Properties & Classification
+Comparing soils with equal plasticity index with liquid limit increasing, the compressibility characteristics:
+(1) remains constant
+(2) decreases
+(3) increases
+(4) decreases and then remains constant
+= 3
+~ On the plasticity chart, at equal plasticity index, soils with higher liquid limit are more compressible. This is why the L, I and H subdivisions are based on liquid limit, and compression index also rises with wL (Cc ≈ 0.009(wL – 10)).
+
+Q 120 | gtk | Compaction & Consolidation
+The variation of co-efficient of consolidation (Cv) of a soil with respect to the different variables: co-efficient of permeability (k), co-efficient of volume compressibility (mv) and co-efficient of compressibility (av) are given as options. Identify the correct relationship.
+(1) Cv is directly proportional to mv
+(2) Cv is directly proportional to av
+(3) Cv is inversely proportional to k
+(4) Cv is directly proportional to k
+= 4
+~ Cv = k/(mv·γw) = k(1 + e0)/(av·γw), so Cv is directly proportional to k and inversely proportional to mv and av.
+
+Q 121 | gtk | Foundations & Slope Stability
+Match the items under List 1 (Purpose to be served by foundation) with those under List 2 (Type of pile foundation).
+(P) Transmit heavy load to a strong stratum below a weak stratum | (1) Fender piles
+(Q) Protect water front structures from impact of ships/vessels | (2) Sheet piles
+(R) Densification of loose soils | (3) End bearing piles
+(S) Retain earth filling | (4) Compaction piles
+(1) P – 4, Q – 1, R – 2, S – 3
+(2) P – 3, Q – 1, R – 4, S – 2
+(3) P – 3, Q – 4, R – 1, S – 2
+(4) P – 2, Q – 3, R – 4, S – 1
+= 2
+~ End-bearing piles carry the load through weak soil to a firm stratum, fender piles absorb impact from ships, compaction piles densify loose granular soil, and sheet piles retain earth.
+
+Q 122 | gtk | Foundations & Slope Stability
+Read the given statement and conclusions pertaining to load test on piles and select the most appropriate option.
+Statement: Two categories of tests on piles, namely, initial test and routine test are usually carried out.
+Conclusions:
+1: Initial test is carried out on test piles to estimate the allowable load, or to predict the settlement at a working load.
+2: Routine test is carried out as a check on working piles and to assess the displacement corresponding to the working load.
+(1) Only conclusion 1 is correct
+(2) Only conclusion 2 is correct
+(3) Both conclusions 1 and 2 are correct
+(4) Neither conclusion 1 nor 2 is correct.
+= 2
+~ A routine test is done on selected working piles to check them and to measure the settlement under the working load (usually up to 1.5 times working load). Note: APPSC's key gives (2); by standard textbooks the answer appears to be (3), because IS 2911 (Part 4) defines the initial test as a test on test piles "for estimation of allowable load or for predicting settlement at working load", which is exactly conclusion 1.
+
+Q 123 | gtk | Foundations & Slope Stability
+The ultimate bearing capacity of a shallow foundation is qu. If Df is the depth of foundation and γ – unit weight of soil, net safe bearing capacity qns is given by (take F as the factor of safety):
+(1) qns = (qu + γ·Df)/F
+(2) qns = qu/F – γ·Df
+(3) qns = qu/F + γ·Df
+(4) qns = (qu – γ·Df)/F
+= 4
+~ The net ultimate bearing capacity is qnu = qu – γDf, and the net safe bearing capacity is qns = qnu/F = (qu – γDf)/F. Adding γDf back to this gives the gross safe bearing capacity.
+
+Q 124 | gtk | Foundations & Slope Stability
+Based on the settlement of foundation on soils, following IS : 8009 (Part 1) : 1976, and the given assertion (A) and reason (R) statements, which of the options is correct?
+Assertion (A): As per IS code, the permissible maximum settlement for multi-storeyed buildings found on sand with isolated foundations is 60 mm and that with raft foundation is 75 mm.
+Reason (R): The permissible settlement for raft is more than that of isolated footings, because the raft bridges over soft patches of the soils and differential settlement is reduced.
+(1) Both A and R are true and R is the correct explanation of A
+(2) Both A and R are true, but R is not the correct explanation of A
+(3) A is true, but R is false
+(4) Both A and R are false
+= 1
+~ For framed multi-storeyed buildings on sand, the IS limits are 60 mm for isolated footings and 75 mm for rafts. A larger total settlement is allowed for a raft because its rigidity bridges soft pockets and keeps differential settlement small.
+
+Q 125 | gtk | Foundations & Slope Stability
+In a standard penetration test done on a silty fine sand soil, the observed value of penetration number (N) is 11. The corrected value of N is:
+(1) 11
+(2) 13
+(3) 15
+(4) 14
+= 1
+~ The dilatancy correction for submerged fine or silty sand, N’ = 15 + ½(N – 15), applies only when N > 15. With N = 11 no correction is needed, so N stays 11.
+
+Q 126 | gtk | Foundations & Slope Stability
+A steel pedestal transmits a concentrated load of 5000 kN, acting vertically at a point on the soil surface. If Boussinesq’s equation is used for the computation of stresses, the ratio of vertical stresses at depths 2 m to that at 4 m (below surface), respectively, vertically below the point of application of load is:
+(1) 0.25
+(2) 0.5
+(3) 2
+(4) 4
+= 4
+~ Directly below the load σz = 0.4775Q/z², so σz ∝ 1/z²: σ2/σ4 = (4/2)² = 4.
+
+Q 127 | gtk | Foundations & Slope Stability
+The following statements (S1, S2) pertain to the bearing capacity of shallow foundations.
+S1: The bearing capacity factors Nc, Nq and Nγ in Terzaghi’s bearing capacity equation are functions of angle of shearing resistance of soil.
+S2: Terzaghi’s theory is applicable when the base of the foundation is smooth.
+Validate the statements as true or false and select the most appropriate answer.
+(1) Both S1 and S2 are true
+(2) S1 is true and S2 is false
+(3) S1 is false and S2 is true
+(4) Both S1 and S2 are false
+= 2
+~ Terzaghi's factors Nc, Nq and Nγ depend only on φ. His analysis assumes a rough base, which forms the elastic wedge below the footing, so S2 is false.
+
+Q 128 | gtk | Foundations & Slope Stability
+Following IS : 1904 – 1986, for foundation provided at different levels, in the case of footings in granular soil, a line drawn between the lower adjacent edges of adjacent footings as in the figure shall NOT have a steeper slope than (limiting value):
+(1) one vertical to one horizontal
+(2) one vertical to four horizontal
+(3) one vertical to two horizontal
+(4) two vertical to one horizontal
+= 3
+! img/e23v-q128.png
+~ IS 1904 says that for footings in granular soil, the line joining the lower adjacent edges of adjacent footings at different levels shall not be steeper than 1 vertical to 2 horizontal. This keeps the lower footing from overstressing the soil under the upper footing.
+
+Q 129 | gtk | Foundations & Slope Stability
+The following statements (S1, S2, S3) pertain to the co-efficient of subgrade reaction of soil.
+S1 : The co-efficient of subgrade reaction (k) of soil in the field can be determined by conducting a plate load test.
+S2 : For cohesive soils, the value of k increases with depth.
+S3 : For cohesionless soils, there is no significant change in the value of k with depth.
+Identify the correct statement(s).
+(1) Only S1
+(2) Only S2
+(3) Only S2 and S3
+(4) All S1, S2, S3
+= 1
+~ k = p/δ is found from a plate load test (usually 750 mm plate, 1.25 mm settlement). S2 and S3 are reversed: k increases with depth in cohesionless soils (confinement raises stiffness) but stays roughly constant with depth in stiff cohesive soils.
+
+Q 130 | gtk | Foundations & Slope Stability
+Based on the negative friction development on piles, and the following assertion (A) and reason (R) statements, which of the options is correct?
+Assertion (A): Lowering of ground water table is a possible cause for the occurrence of negative skin friction.
+Reason (R): Lowering of water table decreases the effective stress, thereby creating a resultant upward drag on the pile.
+(1) Both A and R are true and R is the correct explanation of A
+(2) Both A and R are true, but R is not the correct explanation of A
+(3) A is true, but R is false
+(4) Both A and R are false
+= 3
+~ Lowering the water table increases (not decreases) the effective stress, so the soil consolidates and settles relative to the pile. This produces a downward drag (negative skin friction), so A is true and R is false.
+
+Q 131 | srv | Chain, Compass & Levelling
+Based on the principle of surveying, and the following assertion (A) and reason (R) statements, which of the options is correct?
+Assertion (A): One of the fundamental principles of surveying is ‘working from part to whole’.
+Reason (R): Working from part to whole, prevents the accumulation of errors and thereby controls and localises minor errors.
+(1) Both A and R are true and R is the correct explanation of A
+(2) Both A and R are true, but R is not the correct explanation of A
+(3) A is true, but R is false
+(4) Both A and R are false
+= 4
+~ The fundamental principle is working from the WHOLE to the PART: a main control framework is fixed first and details are filled in. This localises errors. Working from part to whole lets errors accumulate and magnify, so both A and R are false.
+
+Q 132 | srv | Chain, Compass & Levelling
+Match the items under List 1 (Description of levelling) with those under List 2 (Types of levelling).
+(P) Difference in elevation between two points is proportional to the difference in atmospheric pressures at these points. | (1) Profile levelling
+(Q) Elevation of points are computed from the vertical angles and horizontal distances measured in field. | (2) Sprit levelling
+(R) Vertical distances with respect to a horizontal line (perpendicular to direction of gravity) is used to determine the relative difference in elevation between two points. | (3) Barometric levelling
+(S) Determining the elevation of points at short measured intervals along a fixed line (centre line of a road, canal etc) | (4) Trigonometric levelling
+(1) P – 4, Q – 3, R – 1, S – 2
+(2) P – 2, Q – 1, R – 4, S – 3
+(3) P – 3, Q – 4, R – 2, S – 1
+(4) P – 4, Q – 1, R – 2, S – 3
+= 3
+~ Barometric levelling uses pressure differences, trigonometric levelling uses vertical angles and distances, and spirit levelling uses vertical staff readings from a horizontal line of sight. Profile (longitudinal) levelling gives elevations at intervals along a centre line.
+
+Q 133 | srv | Theodolite & Traversing
+Study the given statement and conclusions pertaining to stadia tacheometry and select the most appropriate option.
+Statement: Stadia tacheometry is based on readings taken against the stadia cross hairs and two forms of stadia method (fixed hair and movable hair) are used.
+Conclusions:
+1 : Fixed hair stadia method, uses a special diaphragm that enable to change the distance between the cross hairs, the intercept is kept constant even though the distance varies.
+2: Movable hair method, wherein the distance between the stadia hairs is kept constant, the intercept varies as the distance varies.
+(1) Only conclusion 1 is correct
+(2) Only conclusion 2 is correct
+(3) Both conclusions 1 and 2 are correct
+(4) Neither conclusion 1 nor 2 is correct
+= 4
+~ The two descriptions are swapped. In the fixed hair method the hair spacing is fixed and the staff intercept varies with distance. In the movable (subtense) hair method the hairs are moved with a special diaphragm so that the intercept between fixed targets stays constant.
+
+Q 134 | srv | Chain, Compass & Levelling
+The zero/360 degree graduation in the graduated ring of a prismatic compass is marked in the:
+(1) North end of the circle
+(2) South end of the circle
+(3) West end of the circle
+(4) East end of the circle
+= 2
+~ In a prismatic compass the ring is fixed to the needle and is read through the prism on the side opposite the object, so 0° is marked at the south end and 180° at the north end. In the surveyor's compass, 0° is at north.
+
+Q 135 | srv | Modern Surveying & Remote Sensing
+Match the items under List 1 (Name of region in electromagnetic spectrum) with those under List 2 (Wave length values).
+(P) Visible region | (1) 3 to 14 μm
+(Q) Near and mid infrared region | (2) 1 mm to 1 m
+(R) Thermal infrared region | (3) 0.4 to 0.7 μm
+(S) Microwave region | (4) 0.7 to 3 μm
+(1) P – 4, Q – 1, R – 2, S – 3
+(2) P – 3, Q – 4, R – 1, S – 2
+(3) P – 4, Q – 3, R – 2, S – 1
+(4) P – 3, Q – 1, R – 4, S – 2
+= 2
+~ Visible light is 0.4–0.7 μm, reflected (near and mid) IR is 0.7–3 μm, thermal IR is about 3–14 μm, and microwaves are 1 mm–1 m.
+
+Q 136 | srv | Chain, Compass & Levelling
+In a chain survey work, in order to determine the length across a river of a continuing chain line, the following observations were made as in the figure. The points S, P, and Q are collinear. Also, the points Q, R, and T are collinear. PR = PS = 30 m. The angle SPR is 90°. Distance ST = 50 m, angle PST = 90°. Determine length PQ.
+(1) 40 m
+(2) 30 m
+(3) 45 m
+(4) 18 m
+= 3
+! img/e23v-q136.png
+~ PR and ST are both perpendicular to QS, so triangles QPR and QST are similar: PQ/(PQ + 30) = 30/50, which gives 50PQ = 30PQ + 900 and PQ = 45 m.
+
+Q 137 | srv | Modern Surveying & Remote Sensing
+Aerial photographs were taken with a camera having a focal length of 200 mm. The average elevation of the ground in the photograph was 200 m. Determine the scale of the map if the flying height was 2700 m.
+(1) 1 in 13,500
+(2) 1 in 12,500
+(3) 1 in 14,500
+(4) 1 in 12,000
+= 2
+~ Scale = f/(H – h) = 0.2/(2700 – 200) = 0.2/2500 = 1/12,500.
+
+Q 138 | srv | Modern Surveying & Remote Sensing
+Among the different types of resolutions used in remote sensing, spectral resolution is used to indicate:
+(1) sensitivity of the system to small changes in radiation
+(2) frequency with which images are obtained
+(3) wavelengths to which the remote sensing system is sensitive
+(4) ability of the system to distinguish details in the images
+= 3
+~ Spectral resolution refers to the number and width of wavelength bands the sensor records. Option 1 is radiometric resolution, option 2 is temporal resolution and option 4 is spatial resolution.
+
+Q 139 | srv | Modern Surveying & Remote Sensing
+Study the given statement and conclusions pertaining to Aerial photographic survey of an area and select the most appropriate option.
+Statement: Flight planning for aerial photogrammetry survey to be undertaken for an area of 192 km² is to be done. The scale of the photograph of size 200 mm × 200 mm is decided as 1 in 10,000. The longitudinal and side overlaps to be provided for a photograph are 60% and 40%, respectively.
+Conclusions:
+1: The ground area covered in one photograph is 9.6 km².
+2: The number photographs required to be taken for mapping the whole area is 20.
+(1) Only conclusion 1 is correct
+(2) Only conclusion 2 is correct
+(3) Both conclusions 1 and 2 are correct
+(4) Neither conclusions 1 nor 2 is correct
+= 4
+~ One photo covers 2 km × 2 km = 4 km² of ground. The net new area per photo is (0.4 × 2) × (0.6 × 2) = 0.96 km², so about 192/0.96 = 200 photographs are needed, and neither 9.6 km² nor 20 is correct.
+
+Q 140 | srv | Chain, Compass & Levelling
+Among the errors in chain surveying given as options, identify the error that has a chance to be classified as ‘compensating error’.
+(1) Incorrect length of tape
+(2) Error due to sag
+(3) Variation in pull
+(4) Variation in temperature
+= 3
+~ Random variation in pull is as likely to be more as less than the standard pull, so its errors tend to cancel (compensating). A wrong tape length and sag always act in one direction (cumulative). Temperature also usually acts one way during a survey.
+
+Q 141 | srv | Chain, Compass & Levelling
+In a compass survey, if the whole circle bearing (WCB) of a line is in between 270 and 360 degrees, the corresponding reduced bearing (RB) for the line can be computed as:
+(1) RB = 360° − WCB
+(2) RB = 180° − WCB
+(3) RB = WCB – 270°
+(4) RB = 270° − WCB
+= 1
+~ A WCB between 270° and 360° lies in the NW quadrant, and the reduced bearing is measured from north: RB = N(360° – WCB)W.
+
+Q 142 | trn | Highway Planning & Geometric Design
+The various stages of engineering surveys for highway alignment are as follows.
+P – Preliminary survey
+R – Reconnaissance survey
+M – Map study
+F – Final location and detailed surveys.
+Arrange them in the sequential order.
+(1) P–M–R–F
+(2) R–P–F–M
+(3) R–M–P–F
+(4) M–R–P–F
+= 4
+~ Highway alignment surveys proceed as map study, then reconnaissance, then preliminary survey, then final location and detailed survey.
+
+Q 143 | trn | Highway Planning & Geometric Design
+Based on the analysis of super elevation, and the following assertion (A) and reason (R) statements, which of the options is correct?
+Assertion (A): In a horizontal transition curve, the centrifugal ratio increases along the length of the transition curve.
+Reason (R): The super elevation increases along the length of the transition curve.
+(1) Both A and R are true and R is the correct explanation of A
+(2) Both A and R are true, but R is not the correct explanation of A
+(3) A is true, but R is false
+(4) Both A and R are false
+= 1
+~ Along a transition curve the radius falls from infinity to R, so the centrifugal ratio v²/(gR) rises gradually, and the superelevation is raised gradually along it to counteract this. Note: APPSC's key gives (1); by standard textbooks the answer appears to be (2), because the centrifugal ratio grows due to the decreasing radius, and superelevation is the response to it, not its cause.
+
+Q 144 | trn | Pavement Materials & Design
+The concepts/assumptions pertaining to the design of flexible pavements using layered elastic model are given as options. Identify the INCORRECT one.
+(1) Model can compute stresses, strains and deflections at any point in a pavement structure due to a surface load.
+(2) Each pavement structural layer is homogeneous, isotropic and will rebound to its original form once the load is removed.
+(3) Pavement layer extends infinitely in the horizontal direction.
+(4) The bottom layer (subgrade) has finite depth downwards.
+= 4
+~ The layered elastic model (Burmister) assumes that the layers are infinite horizontally and that the bottom layer (subgrade) is infinite in depth (a semi-infinite half-space), so a finite subgrade depth is incorrect.
+
+Q 145 | trn | Pavement Materials & Design
+In the construction of cement concrete highway pavements, the reinforcement provided at a contraction joint (indicated as R) and that at a longitudinal joint (indicated as S) in the figure, respectively, are known as:
+(1) R – Dowel bar; S – Tie bar
+(2) R – Tie bar; S – Dowel bar
+(3) R – Tie bar; S – Binder bar
+(4) R – Hanger bar; S – Dowel bar
+= 1
+! img/e23v-q145.png
+~ Dowel bars at transverse (contraction/expansion) joints transfer load while letting the slab move lengthwise. Tie bars at longitudinal joints hold adjacent slabs together and prevent them separating.
+
+Q 146 | trn | Pavement Materials & Design
+Match the items under List 1 (Material property) with those under List 2 (Tests to be performed) for highway construction materials.
+(P) Toughness of aggregates | (1) Spot test
+(Q) Skid resistance of aggregate | (2) Ring and ball test
+(R) Detection of overheated or cracked bitumen | (3) Impact test
+(S) Softening point of bitumen | (4) Accelerated polishing test
+(1) P – 2, Q – 4, R – 1, S – 3
+(2) P – 3, Q – 4, R – 2, S – 1
+(3) P – 3, Q – 4, R – 1, S – 2
+(4) P – 4, Q – 3, R – 2, S – 1
+= 3
+~ The impact test measures aggregate toughness, the accelerated polishing test measures skid resistance, the spot test detects overheated or cracked bitumen, and the ring and ball test gives the softening point.
+
+Q 147 | trn | Highway Planning & Geometric Design
+Arrange the different types of roads on the basis of the decreasing value of cambers (high to small values), so as to facilitate drainage of rain water from pavement surface on a heavy rainfall area. Follow the IRC recommended values of Camber for different roads. Use the codes: ER – Earth road, CC – Cement concrete road, WBM – Water bound macadam road, BM – Thin bituminous surface road.
+(1) ER, WBM, BM, CC
+(2) ER, BM, WBM, CC
+(3) WBM, ER, CC, BM
+(4) CC, BM, WBM, ER
+= 1
+~ For heavy rainfall, the IRC cambers are: earth road 4% (1 in 25), WBM/gravel 3% (1 in 33), thin bituminous 2.5% (1 in 40), and cement concrete/high-type bituminous 2% (1 in 50).
+
+Q 148 | trn | Pavement Materials & Design
+The following statements (S1, S2) pertain to pavement deterioration.
+S1: Rate of deterioration of bituminous pavement increases rapidly when water is retained in the void spaces of bituminous pavement layers.
+S2: In flexible pavements, the structural deterioration takes place due to the repeated application of heavy wheel load leading to fatigue in pavement.
+Validate the statements as true or false and select the most appropriate option.
+(1) Both statements S1 and S2 are true
+(2) Statement S1 is true, but statement S2 is false
+(3) Statement S1 is false, but statement S2 is true
+(4) Both statements S1 and S2 are false
+= 2
+~ Water held in the voids of bituminous layers causes stripping and loss of bond, so deterioration speeds up sharply. Note: APPSC's key gives (2); by standard textbooks the answer appears to be (1), because fatigue cracking from repeated heavy wheel loads is the main structural failure mode in flexible pavement design (IRC:37).
+
+Q 149 | trn | Traffic Engineering
+Which of the following is NOT a method used for data collection for origin and destination studies in traffic engineering?
+(1) Return post card method
+(2) Tag on car method
+(3) Floating car method
+(4) Road side interview method
+= 3
+~ The floating car (moving observer) method is used for speed, journey-time and delay studies. Return post cards, tags on cars and roadside interviews are origin–destination survey methods.
+
+Q 150 | trn | Traffic Engineering
+An uncontrolled intersection of two roads is shown in the figure. Road A (two lane, one way traffic); Road B (two lane, two way traffic). The number of potential conflict points at this intersection is:
+(1) 24
+(2) 11
+(3) 6
+(4) 17
+= 2
+! img/e23v-q150.png
+~ At the intersection of a one-way road with a two-way road the standard textbook (Khanna & Justo) count of potential conflict points is 11, against 24 when both roads carry two-way traffic.
