@@ -500,6 +500,54 @@
   "free": "/LearnWithAnil-Karnataka-History-Culture-Geography-KEA-FDA-SDA-Free-Sample.pdf"
  },
  {
+  "id": "kacomp-en",
+  "lang": "en",
+  "vol": null,
+  "series": "KEA FDA & SDA · Paper-2 Computer Knowledge",
+  "subject": "Computer Knowledge",
+  "title": "Computer Knowledge for KEA FDA & SDA (Paper-2)",
+  "title_en": "Computer Knowledge for KEA FDA & SDA (Paper-2)",
+  "subtitle": "The Computer Knowledge part of Paper-2 (about 30 questions), written from KEA's own 2026 questions: fundamentals, hardware, number systems, software and databases, Windows and DOS, MS Office and Google Workspace, Internet, networking, cyber security and the IT Act, Nudi and Karnataka e-governance, with all 90 KEA 2026 computer questions in English and Kannada and KEA's official answers",
+  "medium": "English Medium (with Kannada terms)",
+  "medium_en": "English Medium (with Kannada terms)",
+  "product": "Computer Knowledge for KEA FDA & SDA Paper-2, 2026-27 (English Medium)",
+  "pages": 236,
+  "chapters": [
+   "The Computer Knowledge section: pattern and what KEA asks",
+   "Computer fundamentals: history, generations and types",
+   "Hardware: CPU, memory, storage and input-output devices",
+   "Number systems, data representation and logic gates",
+   "Software, programming languages and databases",
+   "Operating systems, Windows and DOS commands",
+   "MS Word",
+   "MS Excel and Google Sheets",
+   "PowerPoint, Access and other office tools (Google Workspace)",
+   "The Internet, the web, e-mail and AI tools",
+   "Networking and data communication",
+   "Cyber security, cyber crime and the IT Act",
+   "Kannada computing and e-governance in Karnataka",
+   "Abbreviations, shortcut keys and last-day revision",
+   "Three full practice tests (30 questions each) with answers"
+  ],
+  "pyqs": 90,
+  "price": 45,
+  "syllabus": "KEA FDA & SDA · Paper-2 Computer Knowledge · also KPSC Group-C, VAO, PDO and other Karnataka exams with a computer section",
+  "badge": "KEA FDA & SDA",
+  "subject_label": "Computer Knowledge (Paper-2)",
+  "chapters_label": "15 chapters · all 90 KEA 2026 computer questions in English & Kannada with official answers · Kannada terms in every chapter · 232 practice MCQs incl. 3 full tests",
+  "product_en": "Computer Knowledge for KEA FDA & SDA Paper-2, 2026-27 (English Medium)",
+  "cover": "notes-kacomp-en-cover.jpg",
+  "samples": [
+   "notes-kacomp-en-p1.jpg",
+   "notes-kacomp-en-p2.jpg"
+  ],
+  "buy": "",
+  "exams": [
+   "karnataka-fda-sda"
+  ],
+  "free": "/LearnWithAnil-Computer-Knowledge-KEA-FDA-SDA-Free-Sample.pdf"
+ },
+ {
   "id": "cst-en",
   "lang": "en",
   "vol": null,
