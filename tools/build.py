@@ -8659,13 +8659,14 @@ MOCK_PACKS = {
                            '(Indian History, Geography, Indian Society, Current Affairs and Mental Ability, 30 each), in English and Telugu, '
                            'with an explanation for every answer. Each section can also be taken on its own as a sectional test.',
                    about=['History, Geography and Mental Ability: real questions from APPSC\'s other papers (Group-I Prelims 2024, EO, AMVI and '
-                          'AEE General Studies papers) and a few from the police exams, with the official answers; each explanation says which paper '
+                          'AEE General Studies papers), TGPSC papers and the police exams, with the official answers; each explanation says which paper '
                           'and question it came from. The Group-II 2024 paper itself is not used: practise it free on the previous-papers page.',
-                          'Indian Society and Current Affairs: new questions written for this series (current affairs from November 2025 to '
-                          'November 2026), each checked against official and newspaper sources.',
+                          'Indian Society: new questions in Mocks 1-8; from Mock 9, real questions from TGPSC Group-I and Group-II papers with the '
+                          'official answers. Current Affairs: new questions written for this series (November 2025 to December 2026), each checked '
+                          'against official and newspaper sources.',
                           'Every question is in English and Telugu, with an explanation in both. Your score, accuracy and topic-wise analysis '
                           'come after each mock. Mock 1 is free: register once and take it.'],
-                   mocks=[dict(id=f'bk-g2mk-{i}', name=f'Mock {i}', qn=150, mins=150, live=(i <= 8), free=(i == 1),   # Mocks 1-3 on 8 Nov 2026, Mock 4 on 15 Nov 2026, Mocks 5-6 on 24 Nov 2026, Mocks 7-8 on 25 Nov 2026
+                   mocks=[dict(id=f'bk-g2mk-{i}', name=f'Mock {i}', qn=150, mins=150, live=(i <= 9), free=(i == 1),   # Mocks 1-3 on 8 Nov 2026, Mock 4 on 15 Nov 2026, Mocks 5-6 on 24 Nov 2026, Mocks 7-8 on 25 Nov 2026, Mock 9 on 2 Dec 2026
                                parts=[('ih', 'Indian History', ['ih']), ('geo', 'Geography', ['geo']), ('soc', 'Indian Society', ['soc']),
                                       ('cur', 'Current Affairs', ['cur']), ('men', 'Mental Ability', ['men'])]) for i in range(1, 11)]),
   # Anil, 8 Nov 2026: SBI PO and IBPS SO — original Learn with Anil mocks (no previous papers exist to publish; see BANK_SUBJECTS).
