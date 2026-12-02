@@ -770,7 +770,7 @@ button.mbtn{cursor:pointer;font-family:inherit}
 .pc-top{display:flex;gap:12px;align-items:center}.pc-h{min-width:0}.pcard .tmk{margin:8px 0 2px;padding:8px 10px;border-radius:10px;background:var(--surface-2)}
 .btn.tres{background:#FFF1E6;border:1.5px solid #C2410C;color:#9A3412}
 @media (max-width:720px){.trow{grid-template-columns:auto minmax(0,1fr);gap:12px}.tside{grid-column:1/-1;width:auto;border-left:0;padding-left:0;border-top:1px dashed var(--line,#D6DFEC);padding-top:10px;flex-direction:row;flex-wrap:wrap;align-items:center;justify-content:space-between}}
-.mtrack{border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:var(--r);padding:6px 14px 10px;margin:14px 0;background:var(--surface)}.mtrack h3{margin:8px 0 6px}
+.mtrack{scroll-margin-top:84px;border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:var(--r);padding:6px 14px 10px;margin:14px 0;background:var(--surface)}.mtrack h3{margin:8px 0 6px}
 /* AP DSC: one tile per post (Anil, 17 Nov 2026) */
 .ptiles-h{font-size:15px;margin:18px 0 10px;color:var(--muted);font-weight:700}
 .ptiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
@@ -1901,6 +1901,7 @@ function render(){
   if(!hubCtx && PAYC && (EXAM_VIEWS.has(v) || (v==="notes" && !HUBPAGE))) rememberExam(PAYC.exam);
   fixLinks(); document.title = viewTitle(v); syncLang(); navAcct(); navMine(); gMount();
   if(v==="exams") applyHubLang();
+  jumpPending();
 }
 const BASE_TITLE = document.title;
 function viewTitle(v){
@@ -1954,8 +1955,12 @@ document.addEventListener("click", e=>{   // move between views without reloadin
   let u; try{ u = new URL(a.href, location.href); }catch(_){ return; }
   if(u.origin===location.origin && u.search && u.pathname.replace(/index\.html$/,"")===PB && linkAction(new URLSearchParams(u.search))){ e.preventDefault(); return; }
   if(u.origin!==location.origin || u.search) return;
-  const v = routeFromPath(u.pathname); if(v!==null){ e.preventDefault(); go(v); }
+  const v = routeFromPath(u.pathname); if(v!==null){ e.preventDefault(); go(v); jumpTo(u.hash); }
 });
+// a box inside a view, e.g. /ts-police-si/mocks/#mains (Mission Khaki Mains, 2 Dec 2026): scroll to it once the view is drawn
+function jumpTo(hash){ const h = (hash||"").slice(1); if(!h || isRoute(h)) return; UI.jump = {id:h, until:Date.now()+8000}; jumpPending(); }
+function jumpPending(){ const j = UI.jump; if(!j) return; if(Date.now() > j.until){ UI.jump = null; return; }   // also after a re-draw (e.g. once the pass check returns)
+  const el = document.getElementById(j.id); if(el){ UI.jump = null; setTimeout(()=>el.scrollIntoView({block:"start"}), 0); } }
 
 /* ---------- shared pieces ---------- */
 function bmBtn(id){ return ""; }   // bookmarks removed (Anil, 8 Nov 2026)
@@ -3623,7 +3628,7 @@ function start(data){
       if(sp.get("resume") && runRestore("test:"+tp)) return; startQuiz(QS.filter(q=>q.p===tp && isMCQ(q)).map(q=>q.id), PMAP[tp].title+" · Mock test", "test", "paper", PMAP[tp].mins, "test:"+tp); return; }
     const h = location.hash.slice(1); if(h && isRoute(h)) history.replaceState(null, "", pathOf(h));
   }
-  syncLang(); render();
+  syncLang(); render(); jumpTo(location.hash);
 }
 try{ window.claude?.hot?.snapshot?.(()=>({QZ, LAST})); }catch(_){}
 const hot = window.claude?.hot;

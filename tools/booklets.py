@@ -103,7 +103,7 @@ def released_mocks(eid):
     mk = B.MOCK_PACKS.get(eid)
     if not mk: return []
     if 'mocks' in mk:
-        return [(m['id'], mk['name'], m['name'], m.get('mins'), m.get('qn')) for m in mk['mocks'] if m.get('live')]
+        return [(m['id'], m.get('series') or mk['name'], m['name'], m.get('mins'), m.get('qn')) for m in mk['mocks'] if m.get('live')]   # series: Mission Khaki Mains inside the SI pack
     return [(f'{mk["id"]}-{i}', mk['name'], f'Mock {i}', 180, mk.get('qn')) for i in range(1, mk.get('live', 0) + 1)]   # Mission Khaki (SI): n / live counts
 
 
@@ -423,8 +423,11 @@ def main(exams, mocks_only=False):
             for i, q in enumerate(mq, 1): q.setdefault('n', i)
             if eid in PIPE_COLS: mq = [pipe_cols(q) for q in mq]
             mq = share_passages(mq)
+            if mid.startswith('bk-mkm-'): mname = re.sub(r'^Mains ', '', mname)   # 'Mission Khaki Mains · Test 1 · Paper IV', not '… Mains · Mains Test 1'
             p = dict(id=mock_pid(mid), mock=mid, notif=f'{pack} · {mname}', held='', kw=f'{pack} {mname}', key='Learn with Anil', mins=mins)
-            p['title'] = f'{conf["seo"]} Prelims 2026 · {mname}' if mid.startswith('mk-si-') or mid.startswith('mk-pc-') else f'{conf["seo"]} Mock Test · {mname}'
+            p['title'] = (f'{conf["seo"]} Prelims 2026 · {mname}' if mid.startswith('mk-si-') or mid.startswith('mk-pc-')
+                          else f'{conf["seo"]} Final Written Exam 2026 · {pack} · {mname}' if mid.startswith('bk-mkm-')   # Mission Khaki Mains (2 Dec 2026)
+                          else f'{conf["seo"]} Mock Test · {mname}')
             out = os.path.join(OUTDIR, f'{eid}-{p["id"]}.pdf')
             doc = paper_doc(conf, p, mq, mock=pack)
             jobs.append((out, doc))

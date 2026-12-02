@@ -4233,7 +4233,8 @@ def main():
             _ex = conf.get('seo') or conf['name']
             faq = list(faq) + [(f'How many previous-year questions and mock test questions does Learn with Anil have for {_ex}?',
                                 (f'{0 if conf.get("mockonly") else total:,} previous-year questions (PYQs) with answers' if not conf.get('mockonly') and total else 'No previous-year questions (the recruiting body does not publish its papers)')
-                                + (f', and {_nm:,} mock test questions in the {_mk.get("name", "")} test series' + (f' ({_mk["n"]} full-length mocks of {_mk["qn"]} questions each)' if 'mocks' not in _mk else f' ({len(_mk["mocks"])} mocks)') + ', counting the mocks still to be released' if _nm else '')
+                                + (f', and {_nm:,} mock test questions in the {_mk.get("name", "")} test series' + (f' ({_mk["n"]} full-length mocks of {_mk["qn"]} questions each)' if 'mocks' not in _mk else f' ({len(_mk["mocks"])} mocks)' if not any(m.get('series') for m in _mk['mocks'])
+                                   else f' ({_mk["n"]} Prelims mocks and {sum(1 for m in _mk["mocks"] if m.get("series"))} Mains papers)') + ', counting the mocks still to be released' if _nm else '')
                                 + '. All of it is included in the one ₹149 All-in-One Pass.')]
         faq_html = ''.join(f'<details><summary>{esc(qq)}</summary><p>{esc(aa)}</p></details>' for qq, aa in faq)
         hub = hub_html(catalog, counts, grand) if is_root else ''
@@ -5975,6 +5976,11 @@ def FAQ_TS(post, mains=()):
             + f'; the same pass opens Mission Khaki for both SI and Constable. You can also take the real TSLPRB previous papers as timed tests, or tap Create a quiz for a timed test from chosen subjects, with the All-in-One Pass.')
            if mkp else
            f'Yes. Tap Create a quiz, choose subjects or topics, and pick Timed test: you get a mock test made of real TSLPRB questions, with your score and a topic-wise analysis at the end. Practice mode works like practice bits, one question at a time with the answer and explanation.'),
+          *([('Is there a TS Police SI Mains (Final Written Exam) mock test?',
+              'Yes. Mission Khaki Mains is a test series for the TGPRB SI Final Written Examination: 10 tests, each with Paper III (Arithmetic and Reasoning / Mental Ability) '
+              'and Paper IV (General Studies, including ethics, gender and social sensitivity), 200 questions in 3 hours per paper as in the real exam, in English and Telugu, '
+              f'with an explanation for every answer. Every question is modelled on a real TSLPRB question. {series_text(mkp)}. It is included in the ₹{PAY["pyq_price"]} All-in-One Pass, '
+              'and the real 2023 Final Written Exam papers III and IV are on the previous-papers page.')] if si and mkp and series_text(mkp) else []),
           ('Do I need to register?',
            'Only once, and it is free. Before your first quiz or test you enter your name, phone, email and district one time; after that one ₹149 All-in-One Pass opens the previous papers of every exam for 12 months. There is no password.'),
           ('Which questions are left out?',
@@ -8520,11 +8526,37 @@ PASS_UNTIL = {'ts-police-si': ('2026-11-30', 'TS Police SI Prelims on 29 Novembe
 UKM_LIVE = 4   # UKPSC Lower PCS mocks released
 EO_LIVE = 4   # APPSC EO Grade-III mocks released (each = Paper I + Paper II)
 MOCK_PACKS = {
-  'ts-police-si': dict(id='mk-si', name='Mission Khaki', price=150, n=11, live=11, qn=200, free1=True,   # live = mocks released so far (Mock 2 added 1 Nov 2026, Mock 3 on 3 Nov 2026, Mock 4 on 8 Nov 2026, Mock 5 on 15 Nov 2026, Mocks 6-7 on 22 Nov 2026, Mocks 8-9 on 23 Nov 2026, Mock 10 on 24 Nov 2026; Mock 11, the hard 'advanced' mock, on 25 Nov 2026 (Anil: "create 11th mock ...and it should be hard mock"); rest: coming soon); free1: Mock 1 free for registered students (Anil, 28 Oct 2026; FREE_MOCKS in the payments script)
-                       title='Mission Khaki – TS Police SI Prelims 2026 Test Series',
+  # Mission Khaki (SI): Prelims mocks mk-si-1..11 (released 27 Oct - 25 Nov 2026, Mock 1 free for registered students: Anil, 28 Oct 2026; FREE_MOCKS in
+  # the payments script). Anil, 2 Dec 2026: "start TGPSC mains and add one exam", "i mean TGPSC SI mains" -> Mission Khaki Mains (his pick, over Ramappa
+  # Mains), the TGPRB SI Final Written Examination: 10 tests x Paper III (Arithmetic & Reasoning) and Paper IV (General Studies), 200 Q / 3 h each,
+  # English + Telugu. Test 1 = one full paper, Paper IV, every question modelled on a real TSLPRB question (SI FWE 2023 Paper IV first). Ids start
+  # with "bk-" (any paid All-in-One Pass holder; no payments-script change); sealed files in src/mission-khaki/ like the Prelims mocks.
+  # extra=True: the Mains tests are not counted as Prelims mocks (n / live stay 11); series= names their covers. Private source /home/claude/mkm.
+  'ts-police-si': dict(id='mk-si', name='Mission Khaki', price=150, langs='English &amp; Telugu',
+                       title='Mission Khaki – TS Police SI 2026 Test Series (Prelims & Mains)',
                        summary='11 full-length TS SI Prelims mock tests, 200 questions each (Arithmetic & Reasoning 100, General Studies 100), Mock 11 being a hard advanced-level mock, '
+                               'and Mission Khaki Mains for the SI Final Written Examination (Paper III and Paper IV, 200 questions each), '
                                'in English and Telugu, with an explanation for every answer. Each mock\'s sections can also be taken on their own as sectional tests.',
-                       sections=['Arithmetic', 'Reasoning & Mental Ability', 'General Studies']),
+                       tracks=[('mains-tests', 'Mission Khaki Mains · SI Final Written Exam · Paper III & Paper IV · 200 questions · 3 hours each'),
+                               ('prelims-tests', 'Mission Khaki · SI Prelims mocks · 200 questions · 3 hours')],
+                       about=['Mission Khaki Mains: full-length tests for the TGPRB SI Final Written Examination, Paper III (Arithmetic and Reasoning / Mental Ability) and '
+                              'Paper IV (General Studies, including ethics, gender and social sensitivity), 200 questions in 3 hours each, as in the real exam. Every question '
+                              'is modelled on a real TSLPRB question (Final Written Exam and Prelims papers), freshly written, and its explanation names that question.',
+                              'Prelims mocks: fresh questions in the TS SI Prelims pattern, not copied from coaching material: Arithmetic & Reasoning (100) and General Studies (100). '
+                              'Mock 1 is free: register once and take it.',
+                              'Every question is in English and Telugu, with an explanation (100–200 words) in both. Your score, accuracy and topic-wise analysis come after each test, '
+                              'and each test\'s sections can also be taken on their own as sectional tests.'],
+                       mocks=[dict(id=f'bk-mkm-{i}-p{p}', name=f'Mains Test {i} · Paper {"III (Arithmetic & Reasoning)" if p == 3 else "IV (General Studies)"}',
+                                   group=f'Mains Test {i}', track='mains-tests', series='Mission Khaki Mains', extra=True, qn=200, mins=180,
+                                   live=(i == 1 and p == 4),   # Test 1 Paper IV on 2 Dec 2026
+                                   parts=([('ari', 'Arithmetic', ['ari']), ('rea', 'Reasoning & Mental Ability', ['rea'])] if p == 3 else
+                                          [('sci', 'General Science', ['sci']), ('cur', 'Current Affairs', ['cur']), ('geo', 'Geography', ['geo']),
+                                           ('ih', 'History & Culture', ['ih']), ('pe', 'Polity & Economy', ['pol', 'eco']),
+                                           ('soc', 'Ethics & Social Sensitivity', ['soc']), ('tg', 'Telangana', ['tg'])]))
+                              for i in range(1, 11) for p in (3, 4)]
+                            + [dict(id=f'mk-si-{i}', name=f'Mock {i}', track='prelims-tests', qn=200, mins=180, live=True, free=(i == 1),
+                                    parts=[('ari', 'Arithmetic', ['ari']), ('rea', 'Reasoning & Mental Ability', ['rea']),
+                                           ('gs', 'General Studies', ['ih', 'tg', 'soc', 'sci', 'eco', 'geo', 'pol', 'cur'])]) for i in range(1, 12)]),
   # packs with a 'mocks' list (several kinds of mock, each with its own parts and time limit): generic pages and app code
   'ssc-cgl': dict(id='mk-cgl', name='Mission CGL', price=149, src='mission-cgl', langs='English &amp; Hindi',   # Anil, 24 Oct 2026: ₹149, 10 Tier-I + 3 Tier-II
                   title='Mission CGL – SSC CGL Mock Test Series (Tier-I & Tier-II)',
@@ -9311,6 +9343,19 @@ def live_text(mk):
     return f'{now} available now; {later} coming soon (included in the price)'
 
 
+def series_text(mk):
+    """Packs with a second series inside (Mission Khaki Mains in the SI pack, 2 Dec 2026): 'Mission Khaki Mains: Mains Test 1 · Paper IV (General Studies)
+    is available now; the other 19 papers are coming soon'. '' for other packs."""
+    out = []
+    for sr in dict.fromkeys(m['series'] for m in mk.get('mocks', []) if m.get('series')):
+        ms = [m for m in mk['mocks'] if m.get('series') == sr]
+        on = [m['name'] for m in ms if m['live']]
+        if not on: out.append(f'{sr}: coming soon'); continue
+        out.append(f'{sr}: {" and ".join(on)} {"is" if len(on) == 1 else "are"} available now'
+                   + (f'; the other {len(ms) - len(on)} papers are coming soon' if len(ms) > len(on) else ''))
+    return '. '.join(out)
+
+
 def pass_until_text(conf):
     u = PASS_UNTIL.get(conf['id'])
     if not u: return 'valid for 12 months'
@@ -9448,6 +9493,21 @@ def tiles_html(conf, papers, questions, extra_links, mains=()):
               f'<span>{len(mk["mocks"])} Screening mocks · {n_on} live · Mock 1 free</span><span class="etile-btn">Open →</span></a>'
               f'<a class="etile-sub" href="{BB_URL}#mains"><b>Mains</b>'
               f'<span>{2 * bahubali.TESTS_PER_PAPER} tests · Paper I &amp; II · {bb_n} live</span><span class="etile-btn">Open →</span></a></span>'
+              f'<span class="etile-price" data-paidtxt="✓ Included in your All-in-One Pass">🔒 {INCL}</span></div>')
+    elif mk and any(m.get('series') for m in mk.get('mocks', [])):
+        # Anil, 2 Dec 2026: Mission Khaki Mains (SI Final Written Exam) next to the Prelims mocks, like the Bahubali Prelims / Mains tile
+        pre = [m for m in mk['mocks'] if not m.get('series')]
+        sr = next(m['series'] for m in mk['mocks'] if m.get('series'))
+        mns = [m for m in mk['mocks'] if m.get('series') == sr]
+        on = [m for m in mns if m['live']]
+        papers_ = list(dict.fromkeys(re.sub(r'^.*· ', '', m['name']).split(' (')[0] for m in mns))
+        t2 = (f'<div class="etile fx etile-dual"><span class="etile-k">02 · Mock tests</span><b>{esc(mk["name"])} Test Series</b>'
+              f'<span class="etile-p">Prelims and Mains (Final Written Exam), 200 questions in every test, English and Telugu, with explanations.</span>'
+              f'<span class="etile-two"><a class="etile-sub" href="{pb}mocks/#mains-tests"><b>Mains · New</b>'
+              f'<span>{len(dict.fromkeys(m["group"] for m in mns))} tests · {" &amp; ".join(esc(x) for x in papers_)} · '
+              f'{esc(", ".join(re.sub(r"^Mains ", "", m["name"]).split(" (")[0] for m in on)) + " live" if on else "coming soon"}</span><span class="etile-btn">Open →</span></a>'
+              f'<a class="etile-sub" href="{pb}mocks/#prelims-tests"><b>Prelims</b>'
+              f'<span>{len(pre)} full mocks · {sum(m["live"] for m in pre)} live{" · Mock 1 free" if any(m.get("free") for m in pre) else ""}</span><span class="etile-btn">Open →</span></a></span>'
               f'<span class="etile-price" data-paidtxt="✓ Included in your All-in-One Pass">🔒 {INCL}</span></div>')
     elif mk:
         t2 = (f'<a class="etile" href="{pb}mocks/"><span class="etile-k">02 · Mock tests</span><b>{esc(mk["name"])} test series</b>'
@@ -9728,7 +9788,8 @@ def sec_mock_rows(conf, mk):
     if 'mocks' in mk:
         for m in mk['mocks']:
             kind_lbl = re.sub(r'\s*Mock\s*\d+\s*$', '', m['name']).strip() if m.get('group') else ''
-            cov = tcover('mock', mk['name'], mock_num(m), kind_lbl, hue, soon=not m['live'])
+            if m.get('series'): kind_lbl = re.sub(r'^.*· ', '', m['name']).split(' (')[0]
+            cov = tcover('mock', m.get('series') or mk['name'], mock_num(m), kind_lbl, tc_hue(m['series']) if m.get('series') else hue, soon=not m['live'])
             if not m['live']:
                 out += trow(cov, f'{m["name"]} sections', 'Coming soon, one by one', soon=True); continue
             parts = m.get('parts') or []
@@ -9774,7 +9835,7 @@ def sectional_page(conf, papers, questions):
     secrows = sec_mock_rows(conf, mk) if mk else ''
     mock_part = (f'<h2>{esc(mk["name"])} sectional mocks</h2>{secrows}<p>Each {esc(mk["name"])} mock\'s sections — '
                  + ', '.join(esc(x) for x in mk['sections']) + ' — open as separate timed tests as the mocks are released '
-                 f'({live_text(mk)}). {INCL}.</p>'
+                 f'({live_text(mk)}{"; " + esc(series_text(mk)) if series_text(mk) else ""}). {INCL}.</p>'
                  + (urgent_note(f'the next {mk["name"]} sectional mocks for {seo}') if 'Coming soon' in secrows else '')
                  if mk else (f'<h2>Sectional mocks</h2><p>Sectional mocks will come with the {esc(UPCOMING_PACKS[conf["id"]]["name"])} '
                              f'(coming soon, {INCL.lower()}).</p>' if conf['id'] in UPCOMING_PACKS else
@@ -9939,7 +10000,8 @@ def mock_rows(conf, ms, app=False, series=''):
     for m in ms:
         n = mock_num(m)
         kind_lbl = re.sub(r'\s*Mock\s*\d+\s*$', '', m['name']).strip() if m.get('group') else ''
-        cov = tcover('mock', series, n, kind_lbl, hue, soon=not m['live'])
+        if m.get('series'): kind_lbl = re.sub(r'^.*· ', '', m['name']).split(' (')[0]   # 'Paper IV'
+        cov = tcover('mock', m.get('series') or series, n, kind_lbl, tc_hue(m['series']) if m.get('series') else hue, soon=not m['live'])
         if not m['live']:
             out += trow(cov, m['name'], f'{m["qn"]} questions · {m["mins"]} min', soon=True); continue
         sh = f'{pb}?mock={m["id"]}'
@@ -10202,6 +10264,13 @@ def mock_page(conf, papers, questions):
                 + (f' ({qn} questions each' if qn else ' (') + f', English & {l2["name"]}, every answer explained)'
                 + (f' + {len(mcq)} real previous paper{"s" if len(mcq) > 1 else ""} as timed tests' if mcq else '')
                 + f'. ₹{PAY["pyq_price"]} All-in-One Pass.')
+        if series_text(mk):   # Mission Khaki Mains inside the SI pack (2 Dec 2026)
+            _sr = next(m['series'] for m in mk['mocks'] if m.get('series'))
+            _on = [m for m in mk['mocks'] if m.get('series') == _sr and m['live']]
+            title = f'{tseo} Mock Test 2026 – {mk["name"]} Prelims & Mains Test Series, Previous Papers with Timer | Learn with Anil'
+            desc = (f'{tseo} mock test 2026: {_sr} for the SI Final Written Exam'
+                    + (f' ({", ".join(re.sub(r"^Mains ", "", m["name"]).split(" (")[0] for m in _on)} live now)' if _on else ' (coming soon)')
+                    + f' and {mk["name"]} Prelims – {on} of {alln} full-length mocks, 200 questions each, English & {l2["name"]}, every answer explained. ₹{PAY["pyq_price"]} All-in-One Pass.')
     pack, rows, info = mock_parts(conf, papers)
     if conf.get('mockonly'):   # SBI PO / IBPS SO: the mock series only
         title = f'{seo} Mock Test 2026 – {mk["title"]}, English & Hindi | Learn with Anil'

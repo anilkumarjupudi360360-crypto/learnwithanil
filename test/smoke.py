@@ -504,6 +504,11 @@ async def main():
             for _m in _ids:
                 if f'?mock={_m}' not in _t: errors.append(f'{_d}/mock-test.html: no link to {_m}')
                 if not any(f.startswith(_m + '-') and f.endswith('.bin') for f in os.listdir(os.path.join(SITE, _d, 'mk'))): errors.append(f'{_d}/mk: sealed {_m} missing')
+        _t = open(os.path.join(SITE, 'ts-police-si', 'mock-test.html'), encoding='utf-8').read()   # Mission Khaki Mains (SI Final Written Exam), live since 2 Dec 2026
+        if 'Mission Khaki Mains' not in _t or '?mock=bk-mkm-1-p4' not in _t or '?mock=mk-si-11' not in _t or 'id="mains-tests"' not in _t: errors.append('ts-police-si/mock-test.html: should show Mission Khaki Mains Test 1 Paper IV and the 11 Prelims mocks')
+        if not any(f.startswith('bk-mkm-1-p4-') and f.endswith('.bin') for f in os.listdir(os.path.join(SITE, 'ts-police-si', 'mk'))): errors.append('ts-police-si/mk: sealed bk-mkm-1-p4 missing')
+        _h = open(os.path.join(SITE, 'ts-police-si', 'index.html'), encoding='utf-8').read()
+        if 'etile-dual' not in _h or '/ts-police-si/mocks/#mains-tests' not in _h: errors.append('ts-police-si home: the Mock tests tile should have Prelims and Mains parts')
         g1m = open(os.path.join(SITE, 'appsc-group-1', 'mock-test.html'), encoding='utf-8').read()   # Gandiva Group-I (APPSC Group-I Screening Test), live since 22 Nov 2026
         if 'Gandiva Group-I' not in g1m or '?buy=mock' in g1m: errors.append('appsc-group-1/mock-test.html: should show the Gandiva Group-I series in the All-in-One Pass')
         for _m in ('bk-g1mk-1a', 'bk-g1mk-1b'):
