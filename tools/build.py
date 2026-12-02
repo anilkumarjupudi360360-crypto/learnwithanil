@@ -9143,7 +9143,7 @@ MOCK_PACKS = {
                                  '150 questions, 150 marks, 150 minutes. Current affairs cover November 2025 onwards.',
                                  'Every question is in Telugu and English except the English section, which is in English only; every answer has an explanation '
                                  'in both. Your score, accuracy and topic-wise analysis come after each mock.'],
-                          mocks=[dict(id=f'bk-hmmk-{i}', name=f'Mock {i}', qn=150, mins=150, live=(i <= 2),   # Mocks 1-2 on 28 Nov 2026
+                          mocks=[dict(id=f'bk-hmmk-{i}', name=f'Mock {i}', qn=150, mins=150, live=(i <= 3),   # Mocks 1-2 on 28 Nov 2026; Mock 3 (PYQ-based) on 2 Dec 2026
                                       parts=[('tg', 'Telangana', ['tg']), ('ih', 'History & Polity', ['ih', 'pol']), ('eco', 'Economy', ['eco']),
                                              ('geo', 'Geography & Environment', ['geo', 'env']), ('sci', 'General Science', ['sci']),
                                              ('cur', 'Current Affairs', ['cur']), ('eng', 'English', ['eng']), ('rea', 'Reasoning', ['rea'])]) for i in range(1, 11)]),
