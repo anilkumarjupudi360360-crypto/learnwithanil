@@ -1,7 +1,32 @@
 {
   "about": "Daily exam news for the start-page pill and the 'Latest exam news' list on /exam-notifications.html. Not site updates. Refreshed every morning (scheduled task, Anil 17 Nov 2026). Newest first is not required; the build sorts by date. Fields: date (YYYY-MM-DD the news came out), tag (Notification, Admit card, Exam date, Result, Answer key, Last date, Correction window, Notice), short (pill text, under about 80 characters), text (one or two sentences for the list), url (the board's own website), via (news source used, if not the board's site), exam (site exam id, optional, for a Practise link).",
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "items": [
+    {
+      "date": "2026-12-01",
+      "tag": "Result",
+      "short": "UPSSSC ANM recruitment: final selection result and cut-off marks out",
+      "text": "UPSSSC has published the final selection result for its ANM (female health worker) recruitment of 5,272 posts, together with category-wise cut-off marks. Check the list on upsssc.gov.in.",
+      "url": "https://upsssc.gov.in/",
+      "via": "Careers360"
+    },
+    {
+      "date": "2026-12-01",
+      "tag": "Notification",
+      "short": "RBI Grade A (General) 2026: apply 4–24 Dec; Phase-I exam on 18 Jan 2027",
+      "text": "RBI has issued a short notice for direct recruitment of Officers in Grade A (General) for panel year 2026. The detailed advertisement and online form open on 4 December and close on 24 December at 6 pm; the Phase-I online exam is set for 18 January 2027.",
+      "url": "https://www.rbi.org.in/",
+      "via": "Careers360"
+    },
+    {
+      "date": "2026-12-01",
+      "tag": "Exam date",
+      "short": "RRB NTPC Graduate (CEN 06/2026): CBT-1 on 23–31 Dec; Aadhaar check at centre",
+      "text": "RRB has announced the tentative CBT-1 schedule for the graduate-level NTPC posts under CEN 06/2026: 23, 24 and 28 to 31 December. City slips come about 10 days and admit cards about 4 days before your date; carry your original Aadhaar, as it will be verified biometrically at the centre.",
+      "url": "https://www.rrbcdg.gov.in/",
+      "via": "Careers360",
+      "exam": "rrb-ntpc"
+    },
     {
       "date": "2026-12-01",
       "tag": "Admit card",
@@ -9,6 +34,22 @@
       "text": "UPPSC's notice says the e-admit cards for the Combined State/Upper Subordinate Services (PCS) Prelims 2026 will be on its website from 1 December; log in with your OTR number to download yours. Take a printout, two passport-size photos and an original photo ID to the centre on 6 December.",
       "url": "https://uppsc.up.nic.in/",
       "via": "Amar Ujala"
+    },
+    {
+      "date": "2026-12-01",
+      "tag": "Exam date",
+      "short": "UPSSSC: mains for five recruitments on 20–22 Dec; pay the exam fee online",
+      "text": "UPSSSC will hold the main exams for Accountant/Assistant Accountant, Vidhan Bhawan Rakshak, Livestock Extension Officer, Veterinary Pharmacist and Computer Operator posts on 20, 21 and 22 December. Shortlisted candidates must first pay the main-exam fee online; admit cards are issued only after payment.",
+      "url": "https://upsssc.gov.in/",
+      "via": "Careers360"
+    },
+    {
+      "date": "2026-12-01",
+      "tag": "Notice",
+      "short": "UPSC launches a new website with information in 22 Indian languages",
+      "text": "UPSC has launched a new, more accessible official website that gives its information in 22 Indian languages and adds features for candidates with disabilities. The Commission has asked candidates to rely only on its official website for notices and results.",
+      "url": "https://upsc.gov.in/",
+      "via": "Careers360"
     },
     {
       "date": "2026-12-01",
@@ -27,6 +68,14 @@
       "url": "https://ssc.gov.in/",
       "via": "Careers360",
       "exam": "ssc-chsl"
+    },
+    {
+      "date": "2026-11-30",
+      "tag": "Notice",
+      "short": "UPPSC PCS 2024: High Court sets aside final result, orders fresh mains",
+      "text": "The Allahabad High Court has set aside the PCS 2024 final selection result over how reserved-category candidates were placed, and told UPPSC to redraw the prelims merit list and hold the mains again. UPPSC has not announced new dates yet; candidates already selected stay in service until the fresh process ends.",
+      "url": "https://uppsc.up.nic.in/",
+      "via": "Business Standard"
     },
     {
       "date": "2026-11-30",
@@ -63,6 +112,14 @@
       "short": "OPSC Asst Professor (Emergency Medicine): recommendation list out",
       "text": "OPSC has published the recommendation notice for Assistant Professor (Broad Speciality) in Emergency Medicine under Advt. No. 03 of 2025-26, along with a rejection notice. Both are on the What's New list of opsc.gov.in.",
       "url": "https://www.opsc.gov.in/"
+    },
+    {
+      "date": "2026-11-30",
+      "tag": "Answer key",
+      "short": "CGSSB store keeper & driver exam: answer key out; objections by 7 Dec",
+      "text": "Chhattisgarh's staff selection board (CGSSB) has posted the model answer key for the 22 November exam for Store Keeper, Vehicle Driver, Mechanic and related posts. Objections can be filed online until 7 December, 3 pm.",
+      "url": "https://cgssb.cgstate.gov.in/",
+      "via": "Careers360"
     },
     {
       "date": "2026-11-30",
