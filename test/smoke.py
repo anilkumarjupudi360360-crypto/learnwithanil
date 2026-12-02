@@ -5,6 +5,18 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = os.path.join(ROOT, 'dist', 'site')
 SHOTS = os.path.join(ROOT, 'test')
 
+# build.shared_assets (2 Dec 2026) moves inline <style>/<script> blocks repeated on many pages to /shared/; the text checks below read the
+# page source, so a page read from SITE gets those blocks put back in place (the browser checks load the real /shared/ files).
+import builtins as _bi, io as _io
+_open = _bi.open
+def _expand(h):
+    h = re.sub(r'<link rel="stylesheet" href="/shared/([0-9a-f]{12}\.css)">', lambda m: '<style>' + _open(os.path.join(SITE, 'shared', m[1]), encoding='utf-8').read() + '</style>', h)
+    return re.sub(r'<script src="/shared/([0-9a-f]{12}\.js)"></script>', lambda m: '<script>' + _open(os.path.join(SITE, 'shared', m[1]), encoding='utf-8').read() + '</script>', h)
+def open(f, mode='r', *a, **k):
+    if isinstance(f, str) and f.endswith('.html') and 'b' not in mode and 'w' not in mode and 'a' not in mode and os.path.abspath(f).startswith(SITE):
+        return _io.StringIO(_expand(_open(f, mode, *a, **k).read()))
+    return _open(f, mode, *a, **k)
+
 
 class Pages(SimpleHTTPRequestHandler):
     """Serves dist/site like GitHub Pages: folder/ -> folder/index.html, unknown address -> 404.html with status 404."""

@@ -4718,7 +4718,38 @@ def main():
             if '__NPYQ__' in _h:
                 for _k, _v in _fill.items(): _h = _h.replace(_k, _v)
                 open(_p, 'w', encoding='utf-8').write(_h)
+    shared_assets(os.path.join(DIST, 'site'))
     print(f'  grand total {grand} questions, {len(all_pages)} static pages')
+
+
+def shared_assets(site, min_pages=20, min_bytes=1000):
+    """Anil, 2 Dec 2026 ("ok go ahead"): the site passed GitHub Pages' 1 GB limit (deploys timed out) because ~38,000 pages each carried the
+    same ~27 KB of inline <style>/<script>. Every inline block (not JSON-LD) found byte-identical on at least `min_pages` pages is written once
+    to /shared/<hash>.css|.js and replaced by a <link>/<script src> in the same place, so order and behaviour stay the same."""
+    import hashlib
+    rx = re.compile(r'<style>(.*?)</style>|<script>(.*?)</script>', re.S)
+    files, count = [], {}
+    for d, _, fs in os.walk(site):
+        for f in fs:
+            if f.endswith('.html'):
+                p = os.path.join(d, f); files.append(p)
+                for m in rx.finditer(open(p, encoding='utf-8').read()):
+                    if len(m.group(0)) >= min_bytes: count[m.group(0)] = count.get(m.group(0), 0) + 1
+    common = {b: n for b, n in count.items() if n >= min_pages}
+    if not common: return
+    os.makedirs(os.path.join(site, 'shared'), exist_ok=True)
+    tag = {}
+    for b in common:
+        css = b.startswith('<style>'); body = b[7:-8] if css else b[8:-9]
+        name = hashlib.sha256(body.encode()).hexdigest()[:12] + ('.css' if css else '.js')
+        open(os.path.join(site, 'shared', name), 'w', encoding='utf-8').write(body)
+        tag[b] = f'<link rel="stylesheet" href="/shared/{name}">' if css else f'<script src="/shared/{name}"></script>'
+    saved = 0
+    for p in files:
+        h = open(p, encoding='utf-8').read()
+        n = rx.sub(lambda m: tag.get(m.group(0), m.group(0)), h)
+        if n != h: saved += len(h) - len(n); open(p, 'w', encoding='utf-8').write(n)
+    print(f'  shared assets: {len(common)} blocks moved to /shared/, pages {saved / 1048576:,.0f} MB smaller')
 
 
 def bahubali_promo(url):
