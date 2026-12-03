@@ -1472,6 +1472,22 @@
    "mock": "bk-mgcmk-5",
    "name": "LearnWithAnil-Sahyadri-Group-C-Mock-5-Mock-Test.pdf",
    "pages": 45
+  },
+  "mgcmk6": {
+   "bytes": 728251,
+   "file": "mpsc-group-c-mgcmk6-fbcfca6ac9.bin",
+   "key": "bk-mpsc-group-c-mgcmk6",
+   "mock": "bk-mgcmk-6",
+   "name": "LearnWithAnil-Sahyadri-Group-C-Mock-6-Mock-Test.pdf",
+   "pages": 29
+  },
+  "mgcmk7": {
+   "bytes": 762746,
+   "file": "mpsc-group-c-mgcmk7-1a76a62802.bin",
+   "key": "bk-mpsc-group-c-mgcmk7",
+   "mock": "bk-mgcmk-7",
+   "name": "LearnWithAnil-Sahyadri-Group-C-Mock-7-Mock-Test.pdf",
+   "pages": 30
   }
  },
  "olm": {
