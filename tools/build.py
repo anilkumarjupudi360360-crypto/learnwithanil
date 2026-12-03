@@ -4682,7 +4682,32 @@ def main():
     today = date.today().isoformat()
     urls = [SITE_URL + '/'] + [SITE_URL + '/' + rel for rel in all_pages]
     sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
-    for u in urls: sm.append(f'  <url><loc>{esc(u)}</loc><lastmod>{today}</lastmod></url>')
+    # lastmod = the day the page's content last changed (Anil, 3 Dec 2026: "pls update seo"). Search engines ignore a lastmod that is
+    # today on every URL, so compare each page with the deployed copy in docs/ (ignoring hashed asset names, which change on most builds)
+    # and keep the previous date when nothing else changed.
+    prev_mod = {}
+    try:
+        for m in re.finditer(r'<loc>([^<]+)</loc><lastmod>([^<]+)</lastmod>', open(os.path.join(ROOT, 'docs', 'sitemap.xml'), encoding='utf-8').read()):
+            prev_mod[html.unescape(m.group(1))] = m.group(2)
+    except OSError:
+        pass
+    _hashref = re.compile(r'(/shared/|data/)[\w.-]*?[0-9a-f]{10,}\.(?:js|css|json)|-[0-9a-f]{10}\.(?:js|css|bin|json)')
+    def _norm(fp):
+        try:
+            return _hashref.sub('', open(fp, encoding='utf-8', errors='ignore').read())
+        except OSError:
+            return None
+    for u in urls:
+        rel = u[len(SITE_URL) + 1:]
+        rel = rel + 'index.html' if (rel == '' or rel.endswith('/')) else rel
+        mod = today
+        if u in prev_mod and rel.endswith('.html'):
+            new_c = _norm(os.path.join(DIST, 'site', rel))
+            if new_c is not None and new_c == _norm(os.path.join(ROOT, 'docs', rel)):
+                mod = prev_mod[u]
+        elif u in prev_mod and not rel.endswith('.html'):
+            mod = prev_mod[u]
+        sm.append(f'  <url><loc>{esc(u)}</loc><lastmod>{mod}</lastmod></url>')
     sm.append('</urlset>')
     open(os.path.join(DIST, 'site', 'sitemap.xml'), 'w').write('\n'.join(sm) + '\n')
     kit_dirs = ''.join(f'Disallow: /{c["dir"]}/{MAINS_DIR}/\n' for c, _, _ in loaded if c['id'] in MAINS_EXAMS)   # the paid tool-kit PDFs
