@@ -78,6 +78,12 @@ MOCK_NOTE_ID = {   # single mocks built differently from the rest of their serie
     # APPSC EO Grade-III Mocks 4-10 (Anil, 24 Nov 2026): new questions, not APPSC's own like Mocks 1-3
     **{f'bk-eomk-{i}{x}': 'New questions written by Learn with Anil, each built on a question APPSC asked in its EO Grade-III or AMVI papers '
                           '(the explanation names that previous question), in the subject proportions of the real exam' for i in range(4, 11) for x in 'ab'},
+    # Mission Khaki AP Mock 3 (SI and Constable, 3 Dec 2026): every question built on a real police PYQ
+    **{m: 'New questions written by Learn with Anil, each built on a real police exam question (SLPRB Andhra Pradesh 2023 and TSLPRB papers; '
+          'the explanation names that previous question), in SLPRB\'s pattern' for m in ('bk-apsimk-3a', 'bk-apsimk-3b', 'bk-appcmk-3')},
+    # Mission Khaki Mains Test 1 Paper III (3 Dec 2026)
+    'bk-mkm-1-p3': 'New questions written by Learn with Anil, each modelled on a real TSLPRB question (SI Final Written Exam 2023 Paper III first, then the SI '
+                   'Prelims 2022; the explanation names that previous question)',
     # Bahubali Prelims Mock 9 (2 Dec 2026): Indian Society is real TGPSC questions too
     'bk-g2mk-9': 'History, Geography, Indian Society and Mental Ability are real questions from APPSC\'s other papers, TGPSC papers and the police exams '
                  'with the official answers; Current Affairs are new questions written by Learn with Anil',
