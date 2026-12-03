@@ -2117,7 +2117,7 @@
    "pages": 36
   },
   "ukmk2": {
-   "bytes": 1553357,
+   "bytes": 1530845,
    "file": "ukpsc-lower-pcs-ukmk2-1fb849b48a.bin",
    "key": "bk-ukpsc-lower-pcs-ukmk2",
    "mock": "bk-ukmk-2",
@@ -2125,7 +2125,7 @@
    "pages": 60
   },
   "ukmk3": {
-   "bytes": 1648463,
+   "bytes": 1624817,
    "file": "ukpsc-lower-pcs-ukmk3-411d7b3a8f.bin",
    "key": "bk-ukpsc-lower-pcs-ukmk3",
    "mock": "bk-ukmk-3",
@@ -2133,12 +2133,20 @@
    "pages": 68
   },
   "ukmk4": {
-   "bytes": 1723607,
+   "bytes": 1700661,
    "file": "ukpsc-lower-pcs-ukmk4-9acd296ffa.bin",
    "key": "bk-ukpsc-lower-pcs-ukmk4",
    "mock": "bk-ukmk-4",
    "name": "LearnWithAnil-Devbhoomi-Lower-PCS-Mock-4-Mock-Test.pdf",
    "pages": 71
+  },
+  "ukmk5": {
+   "bytes": 1075782,
+   "file": "ukpsc-lower-pcs-ukmk5-467d2b536c.bin",
+   "key": "bk-ukpsc-lower-pcs-ukmk5",
+   "mock": "bk-ukmk-5",
+   "name": "LearnWithAnil-Devbhoomi-Lower-PCS-Mock-5-Mock-Test.pdf",
+   "pages": 44
   }
  },
  "uppsc-ro-aro": {
