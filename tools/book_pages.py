@@ -24,6 +24,7 @@ SLUGS = {
     'apeco-en': 'andhra-pradesh-economy-crisp-notes-english',
     'apeco-te': 'andhra-pradesh-economy-crisp-notes-telugu',
     'stfull-en': 'science-technology-appsc-group-1-group-2-mains-book',
+    'stfull-te': 'science-technology-appsc-group-1-group-2-mains-book-telugu',
     'eohp-en': 'hindu-philosophy-temple-system-appsc-eo-grade-3-book',
     'eohp-te': 'hindu-philosophy-temple-system-appsc-eo-grade-3-book-telugu',
     'kaeco-en': 'karnataka-economy-panchayat-raj-kea-fda-sda-book',
