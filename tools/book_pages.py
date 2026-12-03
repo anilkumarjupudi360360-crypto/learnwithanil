@@ -15,6 +15,7 @@ DIR = 'study-material'
 # short, searchable addresses; a new book without an entry gets one from its title
 SLUGS = {
     'aphist-en': 'ap-history-culture-appsc-group-1-group-2-book',
+    'aphist-te': 'ap-history-culture-appsc-group-1-group-2-book-telugu',
     'apgeo-en': 'ap-geography-appsc-group-1-group-2-book-english',
     'apgeo-te': 'ap-geography-appsc-group-1-group-2-book-telugu',
     'ma-en': 'mental-ability-appsc-group-1-group-2-book',

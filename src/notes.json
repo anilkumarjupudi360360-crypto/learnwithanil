@@ -51,6 +51,57 @@
   "free": "/LearnWithAnil-AP-History-APPSC-Group-1-Group-2-Free-Sample.pdf"
  },
  {
+  "id": "aphist-te",
+  "lang": "te",
+  "vol": null,
+  "series": "Group-I Mains Paper II · Group-II Mains Paper I",
+  "subject": "AP History",
+  "title": "ఆంధ్రప్రదేశ్ చరిత్ర, సంస్కృతి – APPSC గ్రూప్-I & గ్రూప్-II",
+  "title_en": "History and Culture of Andhra Pradesh for APPSC Group-I & Group-II",
+  "subtitle": "శాతవాహనుల నుంచి 2014 విభజన వరకు – APPSC అడిగిన ప్రశ్నల ఆధారంగా: ప్రతి AP చరిత్ర ప్రశ్న అధికారిక సమాధానంతో (APPSC తెలుగు పేపర్ల పదజాలంతో), గ్రూప్-I మెయిన్స్ కోసం సమాధాన చట్రాలు",
+  "medium": "తెలుగు మాధ్యమం",
+  "medium_en": "Telugu Medium",
+  "product": "ఆంధ్రప్రదేశ్ చరిత్ర, సంస్కృతి: APPSC గ్రూప్-I & II, 2026-27 (తెలుగు మాధ్యమం)",
+  "pages": 247,
+  "chapters": [
+   "భూభాగం, చరిత్రపూర్వ యుగం, ఆంధ్రుల పుట్టుక",
+   "ఆంధ్రలో బౌద్ధ, జైన మతాలు",
+   "శాతవాహనులు",
+   "ఇక్ష్వాకులు, శాలంకాయనులు, పల్లవులు, విష్ణుకుండినులు",
+   "వేంగి తూర్పు చాళుక్యులు, రేనాటి చోళులు, తెలుగు భాష ఆరంభం",
+   "కాకతీయులు",
+   "నెల్లూరు చోడులు, ముసునూరి నాయకులు, రెడ్డి రాజ్యాలు, వెలమలు, గజపతులు",
+   "విజయనగర సామ్రాజ్యం, ఆంధ్ర",
+   "తెలుగు భాష, సాహిత్యం: 11వ–17వ శతాబ్దాలు",
+   "గోల్కొండ కుతుబ్‌షాహీలు",
+   "యూరోపియన్లు, కంపెనీ, ఆంధ్రలో బ్రిటిష్ పాలన",
+   "సామాజిక, సాంస్కృతిక చైతన్యం: సంస్కర్తలు, మిషనరీలు, పత్రికలు, గ్రంథాలయాలు",
+   "ఆంధ్రలో జాతీయోద్యమం, 1885–1947",
+   "జానపద, గిరిజన, ప్రదర్శన కళలు",
+   "ఆంధ్రోద్యమం, ఆంధ్ర రాష్ట్రం, 1953",
+   "ఆంధ్రప్రదేశ్, 1956–2014",
+   "2014 విభజన, దాని ప్రభావం"
+  ],
+  "pyqs": 207,
+  "price": 45,
+  "syllabus": "Group-I Mains Paper II (Section B) · Group-I Prelims (Andhra) · Group-II Mains Paper I (Section A)",
+  "badge": "Group-I & II",
+  "subject_label": "AP History",
+  "chapters_label": "17 అధ్యాయాలు · APPSC అడిగిన 207 AP చరిత్ర ప్రశ్నలు అధికారిక కీతో · 30 గ్రూప్-I మెయిన్స్ సమాధాన చట్రాలు · 204 అభ్యాస MCQలు · ఇంగ్లీష్ సంచికకు పూర్తి అనువాదం",
+  "product_en": "History and Culture of Andhra Pradesh for APPSC Group-I & Group-II, 2026-27 (Telugu Medium)",
+  "cover": "notes-aphist-te-cover.jpg",
+  "samples": [
+   "notes-aphist-te-p1.jpg",
+   "notes-aphist-te-p2.jpg"
+  ],
+  "buy": "",
+  "exams": [
+   "appsc-group-1",
+   "appsc-group-2"
+  ],
+  "free": "/LearnWithAnil-AP-History-Telugu-APPSC-Group-1-Group-2-Free-Sample.pdf"
+ },
+ {
   "id": "apgeo-en",
   "lang": "en",
   "vol": null,
