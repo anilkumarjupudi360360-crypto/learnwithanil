@@ -1,0 +1,573 @@
+# UGC NET December 2021 & June 2022 cycle: Paper I (General Paper on Teaching & Research Aptitude), held 11 October 2022, Shift 1 (computer-based test conducted by NTA).
+# Answers: NTA's final answer key matched by Question ID for 29 questions; the other 16 checked question by question by Learn with Anil. Explanations by Learn with Anil.
+# Left out: reading-comprehension passages (not reproduced).
+
+Q 1 | di | Data Interpretation
+Consider the following table which shows the total number of seats in each college in bracket and the number of students admitted to different streams in a particular year. Based on the data in the table answer questions:
+College / Stream | College w (500) | College x (500) | College y (1000) | College x (1000)
+Science | 100 | 150 | 350 | 300
+Art | 100 | 100 | 300 | 350
+Engineering | 50 | 50 | 150 | 150
+Medical | 150 | 50 | 50 | 100
+
+What is the percentage of vacant seats?
+(1) 17.66
+(2) 15.66
+(3) 14.22
+(4) 16.67
+= 4
+~ Total seats = 500+500+1000+1000 = 3000; total admitted = 400+350+850+900 = 2500. Vacant = 500, so 500/3000 × 100 ≈ 16.67%.
+
+Q 2 | di | Data Interpretation
+Consider the following table which shows the total number of seats in each college in bracket and the number of students admitted to different streams in a particular year. Based on the data in the table answer questions:
+College / Stream | College w (500) | College x (500) | College y (1000) | College x (1000)
+Science | 100 | 150 | 350 | 300
+Art | 100 | 100 | 300 | 350
+Engineering | 50 | 50 | 150 | 150
+Medical | 150 | 50 | 50 | 100
+
+What is the average number of Arts students admitted to each college?
+(1) ∼214
+(2) ∼212
+(3) ∼215
+(4) ∼217
+= 2
+~ Arts admissions = 100+100+300+350 = 850; average over 4 colleges = 850/4 = 212.5 ≈ 212.
+
+Q 3 | di | Data Interpretation
+Consider the following table which shows the total number of seats in each college in bracket and the number of students admitted to different streams in a particular year. Based on the data in the table answer questions:
+College / Stream | College w (500) | College x (500) | College y (1000) | College x (1000)
+Science | 100 | 150 | 350 | 300
+Art | 100 | 100 | 300 | 350
+Engineering | 50 | 50 | 150 | 150
+Medical | 150 | 50 | 50 | 100
+
+In which stream the number of admitted students is highest?
+(1) Medical
+(2) Science
+(3) Arts
+(4) Engineering
+= 2
+~ Stream totals: Science 900, Arts 850, Engineering 400, Medical 350. Science has the highest admissions.
+
+Q 4 | di | Data Interpretation
+Consider the following table which shows the total number of seats in each college in bracket and the number of students admitted to different streams in a particular year. Based on the data in the table answer questions:
+College / Stream | College w (500) | College x (500) | College y (1000) | College x (1000)
+Science | 100 | 150 | 350 | 300
+Art | 100 | 100 | 300 | 350
+Engineering | 50 | 50 | 150 | 150
+Medical | 150 | 50 | 50 | 100
+
+What is the ratio of students admitted to science stream and engineering stream?
+(1) 9 ∶ 4
+(2) 7 ∶ 4
+(3) 11 ∶ 5
+(4) 9 ∶ 5
+= 1
+~ Science = 100+150+350+300 = 900; Engineering = 50+50+150+150 = 400. Ratio 900:400 = 9:4.
+
+Q 5 | di | Data Interpretation
+Consider the following table which shows the total number of seats in each college in bracket and the number of students admitted to different streams in a particular year. Based on the data in the table answer questions:
+College / Stream | College w (500) | College x (500) | College y (1000) | College x (1000)
+Science | 100 | 150 | 350 | 300
+Art | 100 | 100 | 300 | 350
+Engineering | 50 | 50 | 150 | 150
+Medical | 150 | 50 | 50 | 100
+
+What is the percenteage of students admitted to Medical stream among the total number of admissions of the college?
+(1) 13
+(2) 15
+(3) 14
+(4) 16
+= 3
+~ Medical = 150+50+50+100 = 350 out of 2500 total admissions; 350/2500 × 100 = 14%.
+
+Q 6 | lr | Arguments & Deduction
+Given below are two statements:
+Statement I: The intensional meaning consists of the qualities or attributes that the term denotes.
+Statement II: The extensional meaning consists of the members of the class that the term denotes.
+In the light of the above statements, choose the most appropriate answer from the options given below:
+(1) Both Statement I and Statement II are correct
+(2) Both Statement I and Statement II are incorrect
+(3) Statement I is correct but Statement II is incorrect
+(4) Statement I is incorrect but Statement II is correct
+= 1
+~ In logic (Copi), the intension or connotation of a term is the set of attributes it stands for, while its extension or denotation is the class of objects to which it applies. Both statements describe these two kinds of meaning, so both are accepted as correct.
+
+Q 7 | res | Research: Meaning, Types & Methods
+Given below are two statements: One is labelled as Assertion (A) and the other is labelled as Reason (R).
+Assertion (A): Qualitative research is guided by positivistic epistemology
+Reason (R): The aim of quantitative research is only to test hypothesis.
+In the light of the above statements, choose the most appropriate answer from the options given below:
+(1) Both (A) and (R) are correct and (R) is the correct explanation of (A)
+(2) Both (A) and (R) are correct but (R) is NOT the correct explanation of (A)
+(3) (A) is correct but (R) is not correct
+(4) (A) is not correct but (R) is correct
+= 4
+~ Assertion is wrong: positivist epistemology guides quantitative research, while qualitative research rests on interpretivism. The Reason is accepted as correct because quantitative research is mainly deductive, testing hypotheses derived from theory.
+
+Q 8 | hes | Ancient & Modern Higher Learning
+Modern Universities were established in India in 1857 at
+(1) Calcutta, Madras and Hyderabad
+(2) Calcutta, Madras and Bombay
+(3) Calcutta, Bombay and Hyderabad
+(4) Calcutta, Banaras and Hyderabad
+= 2
+~ Following Wood's Despatch (1854), the first three modern universities in India were set up in 1857 at Calcutta, Bombay and Madras on the model of the University of London.
+
+Q 9 | env | Development & Environment
+Match List I with List II
+List I (Energy Source) | List II (Environmental Impacts)
+(A) | Wind Energy | (I) | Emission of Green House Gases
+(B) | Thermal Energy | (II) | Loss of riparian vegetation
+(C) | Hydroelectric Energy | (III) | Hazardous for birds and bats
+(D) | Photovoltaic energy | (IV) | Production of toxic wastes
+Choose the correct answer from the options given below:
+(1) (A) - (IV), (B) - (III), (C) - (II), (D) - (I)
+(2) (A) - (IV), (B) - (II), (C) - (I), (D) - (III)
+(3) (A) - (III), (B) - (I), (C) - (IV), (D) - (II)
+(4) (A) - (III), (B) - (I), (C) - (II), (D) - (IV)
+= 4
+~ Wind turbines kill birds and bats (A-III). Thermal power from fossil fuels emits greenhouse gases (B-I). Dams and reservoirs submerge and destroy riparian vegetation (C-II). Making and disposing of photovoltaic panels produces toxic wastes such as cadmium and lead compounds (D-IV).
+
+Q 10 | res | Research: Meaning, Types & Methods
+Which among the following are examples of personal documents, for the purpose of sources of data?
+(A) Diaries
+(B) Mass media outputs
+(C) Letters
+(D) Autobiographies
+(E) Company documents
+Choose the most appropriate answer from the options given below:
+(1) (A), (B), (C) only
+(2) (A), (C), (E) only
+(3) (A), (C), (D) only
+(4) (B), (C), (D) only
+= 3
+~ Personal documents are written by individuals about their own lives, e.g. diaries, letters and autobiographies. Mass media outputs and company documents are public or official documents, not personal ones.
+
+Q 11 | com | Communication: Meaning, Types & Barriers
+As per the New London Group, the five modes of communication in sequence are:
+(A) Linguistic
+(B) Visual
+(C) Aural
+(D) Gestural
+(E) Spatial
+Choose the correct answer from the options given below:
+(1) (A), (B), (C), (D), (E)
+(2) (B), (C), (D), (E), (A)
+(3) (C), (D), (E), (A), (B)
+(4) (D), (E), (A), (B), (C)
+= 2
+~ The New London Group's multiliteracies framework (1996) names five modes of meaning: linguistic, visual, aural (audio), gestural and spatial. The key accepts the order visual, aural, gestural, spatial, linguistic, i.e. B, C, D, E, A.
+
+Q 12 | res | Steps of Research & Thesis Writing
+What is the full form of 'MLA' as a referencing style?
+(1) Machine Language Adaptation
+(2) Modern Language Association
+(3) Management Language Authority
+(4) Mainstream Language Association
+= 2
+~ MLA stands for Modern Language Association, whose style (author–page citation) is widely used in the humanities.
+
+Q 13 | mra | Arithmetic
+Which of the following has the highest value?
+(1) 15 2
+(2) 6 4
+(3) 2 7
+(4) 3 5
+= 2
+~ Reading the options as powers: 15^2 = 225, 6^4 = 1296, 2^7 = 128, 3^5 = 243. So 6^4 is the largest.
+
+Q 14 | ict | ICT: Terms & Internet
+Given below are two statements:
+Statement I: Piracy refers to attempts to gain information from otherwise undisclosed areas.
+Statement II: Hacking refers to the unauthorized duplication of computer software.
+In the light of the above statements, choose the corrrect answer from the options given below:
+(1) Both Statement I and Statement II are true
+(2) Both Statement I and Statement II are false
+(3) Statement I is true but Statement II is false
+(4) Statement I is false but Statement II is true
+= 2
+~ The definitions are swapped. Piracy is unauthorised copying of software, while hacking is gaining unauthorised access to systems or information. So both statements are false.
+
+Q 15 | com | Communication: Meaning, Types & Barriers
+Which of the following are barriers to acceptance of communicated messages?
+(A) Body language with positive vibes
+(B) Attitude of the listener
+(C) Values of the decoder
+(D) Status clash
+(E) Knowledge stimuli
+Choose the correct answer from the options given below:
+(1) (A), (B), (C) only
+(2) (B), (C), (D) only
+(3) (C), (D), (E) only
+(4) (A), (D), (E) only
+= 2
+~ The listener's attitude, the decoder's values and a status clash between sender and receiver are psychological and social barriers that block acceptance of a message. Positive body language and knowledge stimuli help communication instead.
+
+Q 16 | com | Communication: Meaning, Types & Barriers
+In terms of communication, most online platforms of teaching and learning are:
+(1) Synchronous
+(2) Asynchronous
+(3) One-to-none
+(4) Tied to specific timeframe
+= 2
+~ Most online learning platforms (MOOCs, LMS such as SWAYAM or Moodle) are asynchronous: recorded lectures, forums and assignments can be used at any time, not in a fixed live slot.
+
+Q 17 | env | Pollution & Natural Resources
+Given below are two statements: One is labelled as Assertion (A) and the other is labelled as Reason (R):
+Assertion (A): Geothermal fluids are rich in salts and other contaminants such as hydrogen sulphide (H 2S) and oxides of nitrogen (NO 2)
+Reasons (R): They are re-injected into ground rather than being dumped to river or ponds.
+In the light of the above statements, choose the most appropriate answer from the options given below:
+(1) Both (A) and (R) are correct and (R) is the correct explanation of (A)
+(2) Both (A) and (R) are correct but (R) is NOT the correct explanation of (A)
+(3) (A) is correct but (R) is not correct
+(4) (A) is not correct but (R) is correct
+= 2
+~ Geothermal fluids do carry dissolved salts, heavy metals and gases such as hydrogen sulphide, so A is correct. Re-injecting them into the ground is also true, but it is a way of managing the pollution, not the reason the fluids are contaminated, so R does not explain A.
+
+Q 18 | mra | Arithmetic
+A clock is set right at 5 A.M. The clock loses 16 minutes in 24 hours. What will be the true time when the clock indicates 10 P.M. on 4 ^th day?
+(1) 11 A.M.
+(2) 11 P.M.
+(3) 9 P.M.
+(4) 10 P.M.
+= 2
+~ The clock shows 1424 min for every 1440 true min. From 5 A.M. on day 1 to 10 P.M. on day 4 the clock shows 89 h = 5340 min, so true time = 5340 × 1440/1424 = 5400 min = 90 h, i.e. 11 P.M.
+
+Q 19 | res | Steps of Research & Thesis Writing
+Given below are two statements:
+Statement I: In present time, researchers prefer to write research papers over writing a monograph.
+Statement II: Monographs and books are not included in the data base of research.
+In the light of the above statements, choose the most appropriate answer from the options given below:
+(1) Both Statement I and Statement II are correct
+(2) Both Statement I and Statement II are incorrect
+(3) Statement I is correct but Statement II is incorrect
+(4) Statement I is incorrect but Statement II is correct
+= 1
+~ Researchers today favour journal papers over monographs because papers are quicker to publish, peer-reviewed and counted in indexing and citation metrics. The key also accepts Statement II, on the view that research databases mainly index journal articles rather than monographs and books.
+
+Q 20 | tap | Teaching Methods & Support Systems
+Match List I with List II:
+List I | List II
+(A) | Mind Maps | (I) | Allow student to explore the lesson before the teacher describes
+(B) | Gamifications | (II) | Virtual Reality
+(C) | Flipped Classrooms | (III) | Use of self-learning tools
+(D) | ICT based teaching method | (IV) | Learning through using quizzes
+Choose the correct answer from the options given below:
+(1) (A) - (I), (B) - (II), (C) - (III), (D) - (IV)
+(2) (A) - (IV), (B) - (I), (C) - (III), (D) - (II)
+(3) (A) - (III), (B) - (IV), (C) - (I), (D) - (II)
+(4) (A) - (II), (B) - (III), (C) - (IV), (D) - (I)
+= 3
+~ Mind maps are self-learning tools for organising ideas (A-III). Gamification uses quizzes and game elements for learning (B-IV). In a flipped classroom students explore the lesson before the teacher explains it in class (C-I). ICT-based teaching can use virtual reality (D-II).
+
+Q 21 | ict | Computers, Software & Digital Initiatives
+Which two of the following tasks are carried out by all operating systems?
+(A) Repairing mouse
+(B) Data logging
+(C) Managing system resources including memory
+(D) Transfering data to printer
+(E) Drawing image
+Choose the correct answer from the options given below:
+(1) (A) and (D) only
+(2) (B) and (C) only
+(3) (C) and (D) only
+(4) (C) and (E) only
+= 3
+~ Every operating system manages system resources such as memory and processor time, and handles input/output such as sending data to a printer. Repairing a mouse, data logging and drawing images are not OS functions.
+
+Q 22 | env | Pollution & Natural Resources
+Which one among the following is not a unit of measurement of surface ozone?
+(1) Microgram per meter cube
+(2) Nanogram per meter cube
+(3) Dobson unit
+(4) Parts per million
+= 3
+~ The Dobson unit measures the total amount of ozone in a vertical column of the atmosphere (e.g. the ozone layer), not ground-level concentration. Surface ozone is given as µg/m³, ng/m³ or ppm/ppb.
+
+Q 23 | tap | Evaluation Systems
+Put the following in correct sequence in the light of process of Evaluation systems.
+(A) Development and use of measurement instruments.
+(B) Interpretation of Data.
+(C) Setting objectives and criterion.
+(D) Formulation of judgements and taking of appropriate action.
+Choose the correct answer from the options given below:
+(1) (A), (B), (C), (D)
+(2) (B), (C), (A), (D)
+(3) (C), (A), (B), (D)
+(4) (A), (C), (B), (D)
+= 3
+~ Evaluation begins by setting objectives and criteria (C), then developing and using measuring instruments (A), interpreting the data (B), and finally forming judgements and taking action (D).
+
+Q 24 | tap | Teaching Methods & Support Systems
+In which of the learner-centered methods students are first presented with challenges?
+(1) Self learning
+(2) Active learning
+(3) Inductive teaching and learning
+(4) Cooperative learning
+= 3
+~ In inductive teaching and learning (e.g. inquiry, problem-based and case-based learning), students are first given a problem, question or case, and the principles are learnt while solving it.
+
+Q 25 | com | Communication: Meaning, Types & Barriers
+Given below are two statements:
+Statement I: Western concepts focus on wholeness and unity of communication.
+Statement II: Non-Western communication concepts have the strong central idea of individualism.
+In the light of the above statements, choose the correct answer from the options given below:
+(1) Both Statement I and Statement II are true
+(2) Both Statement I and Statement II are false
+(3) Statement I is true but Statement II is false
+(4) Statement I is false but Statement II is true
+= 2
+~ The statements are reversed. Western communication concepts stress individualism, whereas non-Western (e.g. Indian, Asian) concepts stress wholeness, harmony and unity. So both are false.
+
+Q 26 | lr | Indian Logic (Pramanas)
+Given below are two statements:
+Statement I: According to Nyaya philosophy an argument does not proceed on the issues that are well established.
+Statement II: According to Nyaya philosophy an argument can proceed only on those issues that are completely and absolutely unknown.
+In the light of the above statements, choose the most appropriate answer from the options given below:
+(1) Both Statement I and Statement II are correct
+(2) Both Statement I and Statement II are incorrect
+(3) Statement I is correct but Statement II is incorrect
+(4) Statement I is incorrect but Statement II is correct
+= 3
+~ In the Nyaya-bhashya, Vatsyayana says reasoning (nyaya) does not operate on what is wholly unknown nor on what is already settled; it proceeds only on a matter that is in doubt (samshaya). So Statement I is correct, and Statement II, which limits argument to the completely unknown, is incorrect.
+
+Q 27 | com | Communication: Meaning, Types & Barriers
+Match List I with List II:
+List I (Elements of Human Communication) | List II (Representational Description)
+(A) | People | (I) | Semanticism
+(B) | Ideas | (II) | Lead to modification of Physical environment
+(C) | Noise | (III) | Information processors
+(D) | Language | (IV) | Expression of creativity
+Choose the correct answer from the options given below:
+(1) (A) - (II), (B) - (III), (C) - (IV), (D) - (I)
+(2) (A) - (I), (B) - (II), (C) - (IV), (D) - (III)
+(3) (A) - (IV), (B) - (I), (C) - (III), (D) - (II)
+(4) (A) - (III), (B) - (IV), (C) - (II), (D) - (I)
+= 4
+~ People act as information processors (A-III); ideas are an expression of creativity (B-IV); noise is linked to the physical environment, which it modifies (C-II); language rests on semantics, i.e. meaning (D-I).
+
+Q 28 | hes | Institutions, Policies & Governance
+Which of the following were important aspects of Ninth Five Year plans (1997-2002) pertaining to higher education in India.
+(A) Improvement in quality and systemic efficiency
+(B) Conferring autonomous status by UGC on selected colleges
+(C) Encouraging research in higher education
+(D) Vocationalisation of higher education
+(E) Improvement of quality and relevnace of technical education
+Choose the most appropriate answer from the options given below:
+(1) (B), (C), (D), and (E) only
+(2) (A), (B), (D), and (E) only
+(3) (A) and (E) only
+(4) (C) and (D) only
+= 2
+~ The Ninth Plan (1997–2002) stressed quality and systemic efficiency, autonomous status for selected colleges through UGC, vocationalisation of first-degree courses, and better quality and relevance of technical education.
+
+Q 29 | ict | Computers, Software & Digital Initiatives
+The functional components of a digital computer are:
+(A) Input Device
+(B) Printer
+(C) Central Processing Unit
+(D) Memory
+(E) Output Device
+Choose the correct answer from the options given below:
+(1) (A), (B), (C), (D) only
+(2) (A), (D), (E) only
+(3) (A), (C), (D), (E) only
+(4) (C), (D), (E) only
+= 3
+~ A digital computer has four functional units: input unit, CPU (control unit + ALU), memory and output unit. A printer is just one example of an output device, not a separate functional component.
+
+Q 30 | env | Pollution & Natural Resources
+Match List I with List II:
+List I (Water Pollutant Type) | List II (Example)
+(A) | Toxic Pollutant | (I) | Chlorine
+(B) | Nontoxic Pollutant | (II) | Protozoa
+(C) | Macroscopic Pollutant | (III) | Benzene
+(D) | Pathogenic Pollutant | (IV) | Food cans
+Choose the correct answer from the options given below:
+(1) (A) - (III), (B) - (I), (C) - (II), (D) - (IV)
+(2) (A) - (III), (B) - (I), (C) - (IV), (D) - (II)
+(3) (A) - (II), (B) - (I), (C) - (IV), (D) - (III)
+(4) (A) - (I), (B) - (II), (C) - (III), (D) - (IV)
+= 2
+~ Benzene is a toxic organic pollutant (A-III). Chlorine is taken here as a nontoxic pollutant (B-I). Food cans are visible macroscopic litter (C-IV). Protozoa are disease-causing pathogens (D-II).
+
+Q 31 | lr | Arguments & Deduction
+'If Sneha tampered with the examination script, then she is guilty of a crime. Sneha did not tamper with the examination script. Therefore sneha is not guilty of a crime'. Which fallacy is committed in the above argument?
+(1) Fallacy of affirming the antecedent
+(2) Fallacy of composition
+(3) Fallacy of denying the antecedent
+(4) Fallacy of affirming the consequent
+= 3
+~ The form 'If P then Q; not P; therefore not Q' is invalid and is called denying the antecedent: Sneha could be guilty of a crime for some other reason.
+
+Q 32 | hes | Value Education
+Match List I with List II
+List I (Values) | List II (Meaning)
+(A) | Integrity | (I) | Having a good attitude
+(B) | Team work | (II) | Dedication and hardwork
+(C) | Discipline | (III) | Do the right thing
+(D) | Positivity | (IV) | Helping and cooperating with each other
+Choose the correct answer from the options given below:
+(1) (A) - (III), (B) - (IV), (C) - (II), (D) - (I)
+(2) (A) - (III), (B) - (II), (C) - (IV), (D) - (I)
+(3) (A) - (IV), (B) - (I), (C) - (III), (D) - (II)
+(4) (A) - (III), (B) - (IV), (C) - (I), (D) - (II)
+= 1
+~ Integrity means doing the right thing (A-III); teamwork means helping and cooperating with each other (B-IV); discipline means dedication and hard work (C-II); positivity means having a good attitude (D-I).
+
+Q 33 | tap | Evaluation Systems
+Match List I with List II:
+List I | List II
+(A) | Formative Evaluation | (I) | The purpose is to check the aptitude of a candidate for the course or subject. Entrance exam can be conducted for the same.
+(B) | Placement Evaluation | (II) | It provides the student with feedback regarding his/her success or failure in attaining the instructional objectives.
+(C) | Summative Evaluation | (III) | This evaluation provides an explanation for the possible causes for problems in learning.
+(D) | Diagnostic Evaluation | (IV) | It is a method of judging the worth of a programme at the end of programme activities.
+Choose the correct answer from the options given below:
+(1) (A) - (I), (B) - (II), (C) - (III), (D) - (IV)
+(2) (A) - (III), (B) - (I), (C) - (II), (D) - (IV)
+(3) (A) - (II), (B) - (I), (C) - (IV), (D) - (III)
+(4) (A) - (IV), (B) - (II), (C) - (I), (D) - (III)
+= 3
+~ Formative evaluation gives feedback on progress towards objectives during instruction (A-II). Placement evaluation checks entry aptitude, e.g. by an entrance test (B-I). Summative evaluation judges worth at the end of a programme (C-IV). Diagnostic evaluation finds the causes of learning difficulties (D-III).
+
+Q 34 | lr | Arguments & Deduction
+"The secretaries have asked us to provide lounge areas where they can spend their coffee breaks. This request will have to be refused. If we give them lounge areas. next they will ask for spas and swimming pools. Then it will be yoga centres and fitness gyms. Expenditures for these facilities will drive us into bankruptcy". Which fallacy is committed in the above argument?
+(1) Strawman
+(2) Hasty generalization
+(3) Red herring
+(4) Slippery slope
+= 4
+~ The argument claims that one small step (lounges) will lead through a chain of ever bigger demands to bankruptcy, without evidence for the chain; this is the slippery slope fallacy.
+
+Q 35 | ict | ICT: Terms & Internet
+What is the full form of the acronym CAD and CAM?
+(1) Control Aided Data and Computer Aided Man
+(2) Computer Aided Design and Computer Aided Manufacturing
+(3) Computer Aided Design and Computer Aided Maintenance
+(4) Computer Aided Design and Computer Aided Man
+= 2
+~ CAD is Computer Aided Design (software for drawings and models) and CAM is Computer Aided Manufacturing (computer control of machine tools).
+
+Q 36 | mra | Number Series & Coding
+If 7461 is coded as 135, then what will be the code for 6893?
+(1) 151
+(2) 161
+(3) 179
+(4) 152
+= 2
+~ Split the number into two 2-digit parts and add: 74 + 61 = 135. Likewise 68 + 93 = 161.
+
+Q 37 | ict | Computers, Software & Digital Initiatives
+Given below are two statements:
+Statement I: SWAYAM is Study Web of Active Learning for Young Aspiring Mind.
+Statement II: SWAYAM is Source With Active Young Aspirational Mindfullness.
+In the light of the above statements, choose the most appropriate answer from the options given below:
+(1) Both Statement I and Statement II are correct
+(2) Both Statement I and Statement II are incorrect
+(3) Statement I is correct but Statement II is incorrect
+(4) Statement I is incorrect but Statement II is correct
+= 3
+~ SWAYAM, the Government of India's MOOC platform launched in 2017, stands for Study Webs of Active-Learning for Young Aspiring Minds. Statement II's expansion is made up.
+
+Q 38 | tap | Teaching: Concepts & Levels
+Which of the following is/are the feature/s of Reflective level of teaching?
+(A) Students learn by understanding the facts and information.
+(B) Teaching is nothing but learning the subject by rote.
+(C) Development of problem-solving ability.
+(D) The student's original thinking and creative abilities.
+(E) The pupils are kept in strict disciplines and cramming is insisted.
+Choose the correct answer from the options given below:
+(1) (B) and (C) only
+(2) (D) and (E) only
+(3) (A) and (B) only
+(4) (C) and (D) only
+= 4
+~ The reflective level (Hunt) is the highest teaching level; it develops problem-solving ability and the learner's original, creative thinking. Rote learning and cramming belong to the memory level, and understanding facts to the understanding level.
+
+Q 39 | res | Research Ethics
+Which among the following are related to the quality of research articles?
+(A) number of research articles
+(B) impact factor
+(C) citation index
+(D) frequency of their publication
+(E) h-index
+Choose the correct answer from the options given below:
+(1) (A), (B), (C) Only
+(2) (B), (C), (D), (E) only
+(3) (B), (C), (E) only
+(4) (A), (B), (C), (E) only
+= 3
+~ Quality is judged by citation-based measures: the journal impact factor, citation index and h-index. The mere number of articles or how often they appear shows quantity, not quality.
+
+Q 40 | lr | Indian Logic (Pramanas)
+Which of the following is true regarding Nyaya view of invariable concomitance?
+(A) It is determined by inductive process of reasoning which corresponds to Mill's method of agreement and method of difference.
+(B) It is based on concomitance of affirmatives that wherever a product exists the material cause thereof exists.
+(C) It is based on the concomitance of negatives that wherever a material cause does not exist the product thereof does not exist.
+(D) Nyaya view of inductive process does not correspond to Mill's method of agreement and method of difference.
+Choose the correct answer from the options given below:
+(1) (A), (C) and (D) only
+(2) (B), (C) and (D) only
+(3) (B) and (C) only
+(4) (A), (B) and (C) only
+= 4
+~ In Nyaya, vyapti is established inductively through anvaya (agreement in presence: where the product is, its cause is) and vyatireka (agreement in absence: where the cause is absent, the product is absent). This resembles Mill's methods of agreement and difference, so A, B and C are true and D is false.
+
+Q 41 | res | Research: Meaning, Types & Methods
+Given below are two statements:
+Statement I: Field notes are important for prompting the ethnographer's memory and form much of the data for subsequent analysis.
+Statement II: Research methods such as qualitative interviewing are flexible, and are less disruptive of the work and personal lives of both researchers and research participants.
+In the light of the above statements, choose the most appropriate answer from the options given below:
+(1) Both Statement I and Statement II are correct
+(2) Both Statement I and Statement II are incorrect
+(3) Statement I is correct but Statement II is incorrect
+(4) Statement I is incorrect but Statement II is correct
+= 1
+~ In ethnography, field notes jog the researcher's memory and form much of the data analysed later. Qualitative interviewing is flexible and intrudes less on the work and lives of researchers and participants than prolonged participant observation. So both are correct.
+
+Q 42 | mra | Arithmetic
+Given below are two statements:
+Statement I: If you know the length of any one side of a right angled triangle, the area of the triangle can be found.
+Statement II: If you know the length of two sides of a right angled triangle, the length of the third side can be found.
+In the light of the above statements, choose the most appropriate answer from the options given below:
+(1) Both Statement I and Statement II are correct
+(2) Both Statement I and Statement II are incorrect
+(3) Statement I is correct but Statement II is incorrect
+(4) Statement I is incorrect but Statement II is correct
+= 4
+~ One side alone does not fix a right triangle (the other leg can vary), so its area cannot be found: Statement I is wrong. With two sides known, Pythagoras' theorem (a² + b² = c²) gives the third side: Statement II is right.
+
+Q 43 | env | Pollution & Natural Resources
+Match List I with List II:
+List I (Hazardous Waste) | List II (Explanation)
+(A) | F-list | (I) | Hazardous wastes from specific industrial processes
+(B) | K-list | (II) | Discarded chemicals exceeding 25 kilograms per month
+(C) | P-list | (III) | Hazardous wastes from non-specific sources
+(D) | U-list | (IV) | Discarded chemicals exceeding 1 kilogram per month
+Choose the correct answer from the options given below:
+(1) (A) - (III), (B) - (I), (C) - (IV), (D) - (II)
+(2) (A) - (II), (B) - (III), (C) - (I), (D) - (IV)
+(3) (A) - (IV), (B) - (II), (C) - (III), (D) - (I)
+(4) (A) - (I), (B) - (IV), (C) - (II), (D) - (III)
+= 1
+~ Under the US RCRA lists: the F-list covers wastes from non-specific sources (A-III); the K-list covers wastes from specific industries (B-I); the P-list covers acutely hazardous discarded chemicals, regulated above 1 kg per month (C-IV); the U-list covers toxic discarded chemicals, keyed here to the 25 kg per month threshold (D-II).
+
+Q 44 | mra | Arithmetic
+What will be the diameter of a circle having area equal to that of a square of side 2.0 m?
+(1) ∼1.256 m
+(2) ∼2.257 m
+(3) ∼0.88 m
+(4) ∼2.718 m
+= 2
+~ Square area = 2² = 4 m². For the circle πd²/4 = 4, so d = √(16/π) ≈ 2.257 m.
+
+Q 45 | hes | Institutions, Policies & Governance
+Which among the following is not related to the ranking of World Universities?
+(1) Times higher ranking
+(2) QS ranking
+(3) Madrid ranking
+(4) Shanghai ranking
+= 3
+~ The major world university rankings are Times Higher Education (THE), QS and the Shanghai ranking (ARWU). 'Madrid ranking' is not one of these recognised global rankings.

@@ -1307,6 +1307,96 @@ def FAQ_USI(total, npapers):
        'All-in-One Pass opens the previous papers of every exam for 12 months. There is no password.'),
     ]
 
+# ---------- UGC NET (NTA): Paper I (Teaching & Research Aptitude) and Paper II Political Science ----------
+# Anil, 4 Dec 2026: "ugc net paper 1 and political science for paper 2 ... last 5 years will be enough". NTA does not publish the shift papers as
+# documents: the text is from candidates' copies (response sheets) as posted by prepp.in, matched to NTA's final answer keys by Question ID where the
+# shift's question paper could be read (OCR of the official master / response sheets; work files /home/claude/ugcnet: keys/, ocr/, match.py,
+# assemble.py, write_src.py). Reading-comprehension passages are not reproduced. Every question in English and Hindi.
+UGN_CYCLE = {'11 October 2022': 'Dec 2021 & June 2022 cycle', '6 March 2023': 'December 2022 cycle', '15 June 2023': 'June 2023',
+             '11 December 2023': 'December 2023', '4 September 2024': 'June 2024 (re-exam)', '26 June 2025': 'June 2025',
+             '6 January 2026': 'December 2025', '7 January 2026': 'December 2025'}
+UGN_HI_MON = {'January': 'जनवरी', 'March': 'मार्च', 'June': 'जून', 'September': 'सितंबर', 'October': 'अक्टूबर', 'December': 'दिसंबर'}
+P1_BLURB = ('Paper I (General Paper on Teaching & Research Aptitude): 50 questions, 100 marks, two marks each, no negative marking; in the exam it is '
+            'taken together with Paper II in one 3-hour sitting.')
+PS_BLURB = ('Paper II Political Science (subject code 02): 100 questions, 200 marks, two marks each, no negative marking, in the same 3-hour sitting '
+            'as Paper I.')
+def _ugn(pid, paper, held, shift):
+    d, mon, y = held.split(); dd = f'{d} {mon} {y}'; hi_d = f'{d} {UGN_HI_MON[mon]} {y}'
+    slugd = f'{d}-{mon.lower()}-{y}-shift-{shift}'; cyc = UGN_CYCLE[held]
+    if paper == 1:
+        return dict(id=pid, file=f'ugc-net-paper-1-{slugd}.txt', year=int(y), stage='Paper I', short=f'Paper I · {d} {mon[:3]} {y} S{shift}',
+                    title=f'UGC NET Paper 1 Question Paper {dd} (Shift {shift}) with Answers – {cyc}', notif=f'UGC NET {cyc} · held {dd}, Shift {shift}',
+                    held=dd, key="NTA's final answer key", fmt='mcq', slug=f'ugc-net-paper-1-question-paper-{slugd}-with-answers',
+                    kwname=f'UGC NET Paper 1 {dd} Shift {shift}', hi_paper=f'पेपर-1 ({hi_d}, पाली {shift})', blurb=P1_BLURB, mins=60)
+    return dict(id=pid, file=f'ugc-net-political-science-{slugd}.txt', year=int(y), stage='Paper II Political Science',
+                short=f'Pol. Science · {d} {mon[:3]} {y} S{shift}',
+                title=f'UGC NET Political Science Question Paper {dd} (Shift {shift}) with Answers – {cyc}', notif=f'UGC NET {cyc} · held {dd}, Shift {shift}',
+                held=dd, key="NTA's final answer key", fmt='mcq', slug=f'ugc-net-political-science-question-paper-{slugd}-with-answers',
+                kwname=f'UGC NET Political Science {dd} Shift {shift}', hi_paper=f'राजनीति विज्ञान ({hi_d}, पाली {shift})', blurb=PS_BLURB, mins=120)
+UGN_PAPERS = [
+  _ugn('n26a', 1, '6 January 2026', 1), _ugn('n26b', 1, '7 January 2026', 1), _ugn('s26a', 2, '6 January 2026', 1),
+  _ugn('n25a', 1, '26 June 2025', 1), _ugn('n25b', 1, '26 June 2025', 2), _ugn('s25a', 2, '26 June 2025', 2),
+  _ugn('s24a', 2, '4 September 2024', 1), _ugn('s24b', 2, '4 September 2024', 2),
+  _ugn('n23e', 1, '11 December 2023', 1), _ugn('n23f', 1, '11 December 2023', 2), _ugn('s23e', 2, '11 December 2023', 1),
+  _ugn('n23c', 1, '15 June 2023', 1), _ugn('n23d', 1, '15 June 2023', 2), _ugn('s23c', 2, '15 June 2023', 1), _ugn('s23d', 2, '15 June 2023', 2),
+  _ugn('n23a', 1, '6 March 2023', 1), _ugn('n23b', 1, '6 March 2023', 2), _ugn('s23a', 2, '6 March 2023', 1), _ugn('s23b', 2, '6 March 2023', 2),
+  _ugn('n22a', 1, '11 October 2022', 1), _ugn('n22b', 1, '11 October 2022', 2), _ugn('s22a', 2, '11 October 2022', 1), _ugn('s22b', 2, '11 October 2022', 2),
+]
+UGN_SUBJECTS = [
+  ('tap', 'Teaching Aptitude', 'teaching-aptitude', ['Teaching: Concepts & Levels', 'Learner Characteristics', 'Teaching Methods & Support Systems', 'Evaluation Systems']),
+  ('res', 'Research Aptitude', 'research-aptitude', ['Research: Meaning, Types & Methods', 'Steps of Research & Thesis Writing', 'Research Ethics']),
+  ('com', 'Communication', 'communication', ['Communication: Meaning, Types & Barriers', 'Mass Media & Society']),
+  ('mra', 'Mathematical Reasoning & Aptitude', 'mathematical-reasoning', ['Number Series & Coding', 'Arithmetic']),
+  ('lr', 'Logical Reasoning', 'logical-reasoning', ['Arguments & Deduction', 'Analogies & Venn Diagrams', 'Indian Logic (Pramanas)']),
+  ('di', 'Data Interpretation', 'data-interpretation', ['Data Interpretation']),
+  ('ict', 'Information & Communication Technology', 'ict', ['ICT: Terms & Internet', 'Computers, Software & Digital Initiatives']),
+  ('env', 'People, Development & Environment', 'people-development-environment', ['Development & Environment', 'Pollution & Natural Resources', 'Disasters & Environmental Agreements']),
+  ('hes', 'Higher Education System', 'higher-education-system', ['Ancient & Modern Higher Learning', 'Institutions, Policies & Governance', 'Value Education']),
+  ('pt', 'Political Theory', 'political-theory', ['Concepts: Liberty, Equality, Justice, Rights', 'Democracy, Power & Citizenship', 'Ideologies: Liberalism, Marxism, Feminism & Others']),
+  ('wpt', 'Western Political Thought', 'western-political-thought', ['Ancient & Medieval Thinkers', 'Modern Thinkers']),
+  ('ipt', 'Indian Political Thought', 'indian-political-thought', ['Ancient Indian Thought', 'Modern Indian Thinkers']),
+  ('cpa', 'Comparative Political Analysis', 'comparative-politics', ['Approaches & Political Systems', 'Constitutions, Parties & Political Culture']),
+  ('ir', 'International Relations', 'international-relations', ['Theories & Concepts of IR', 'International Organisations & Global Issues']),
+  ('ifp', "India's Foreign Policy", 'indias-foreign-policy', ['Foreign Policy: Principles & Evolution', 'India & the World']),
+  ('pii', 'Political Institutions in India', 'political-institutions-india', ['Constitution & Fundamental Rights', 'Union & State Government', 'Judiciary & Constitutional Bodies']),
+  ('ppi', 'Political Processes in India', 'political-processes-india', ['Federalism, Parties & Elections', 'Social Movements, Caste & Identity']),
+  ('pad', 'Public Administration', 'public-administration', ['Theories & Principles of Administration', 'Administrative Thinkers']),
+  ('gpp', 'Governance & Public Policy in India', 'governance-public-policy', ['Public Policy & Governance', 'Accountability, Local Governance & Welfare']),
+]
+UGN_SUBJ_HI = {'tap': 'शिक्षण अभिवृत्ति', 'res': 'शोध अभिवृत्ति', 'com': 'संप्रेषण', 'mra': 'गणितीय तर्क एवं अभिवृत्ति', 'lr': 'तार्किक तर्क',
+               'di': 'आँकड़ों की व्याख्या', 'ict': 'सूचना एवं संचार प्रौद्योगिकी', 'env': 'जन, विकास एवं पर्यावरण', 'hes': 'उच्च शिक्षा प्रणाली',
+               'pt': 'राजनीतिक सिद्धांत', 'wpt': 'पाश्चात्य राजनीतिक चिंतन', 'ipt': 'भारतीय राजनीतिक चिंतन', 'cpa': 'तुलनात्मक राजनीतिक विश्लेषण',
+               'ir': 'अंतर्राष्ट्रीय संबंध', 'ifp': 'भारत की विदेश नीति', 'pii': 'भारत में राजनीतिक संस्थाएँ', 'ppi': 'भारत में राजनीतिक प्रक्रियाएँ',
+               'pad': 'लोक प्रशासन', 'gpp': 'भारत में शासन एवं लोक नीति'}
+
+
+def FAQ_UGN(total, npapers):
+    return [
+      ('Where can I get UGC NET previous year question papers with answers?',
+       f'This page has {total} questions from {npapers} UGC NET shift papers of the last five years (October 2022 to January 2026): Paper I '
+       '(Teaching & Research Aptitude) from 12 shifts and Paper II Political Science from 11 shifts, each in English and Hindi with the answer and '
+       'an explanation.'),
+      ('Are the answers official?',
+       "Yes, wherever it could be checked: NTA publishes a final answer key that lists each question's ID and the correct option. NTA does not "
+       'publish the shift papers as documents, so each paper here comes from a candidate\'s copy, and most questions were matched to the final key '
+       'by their Question ID. The rest were checked question by question. Questions NTA dropped are left out; where NTA accepted two options, '
+       'both are marked correct.'),
+      ('What is the UGC NET exam pattern?',
+       'UGC NET is a computer-based test of 3 hours with two papers and no break: Paper I (General Paper on Teaching and Research Aptitude), 50 questions '
+       'for 100 marks, and Paper II (the subject), 100 questions for 200 marks. Every question carries 2 marks and there is no negative marking.'),
+      ('When is UGC NET December 2026?',
+       'NTA will hold UGC NET December 2026 for 87 subjects from 14 to 19 December 2026 in computer-based mode. Applications closed on 31 October '
+       '2026 (with late fee). The subject-wise schedule and admit cards are on ugcnet.nta.nic.in.'),
+      ('Is the UGC NET question paper in Hindi?',
+       'Yes. NTA gives Paper I and Political Science in English and Hindi. Tap हिंदी at the top of the page to read every question and explanation in Hindi.'),
+      ('Is there a UGC NET mock test?',
+       'Yes. Every paper here can be taken as a full mock test on a timer (1 hour for Paper I, 2 hours for Political Science), and the sectional tests take '
+       'all the previous questions of one unit, such as Research Aptitude or Western Political Thought.'),
+      ('Do I need to register?',
+       'Only once, and it is free. Before your first quiz or test you enter your name, phone, email and district one time; after that one ₹149 '
+       'All-in-One Pass opens the previous papers of every exam for 12 months. There is no password.'),
+    ]
+
 # ---------- UPPSC RO/ARO (Samiksha Adhikari / Sahayak Samiksha Adhikari) Prelims ----------
 # Anil, 15 Nov 2026: "UP: ... UPPSC RO/ARO (26 Nov)"; 16 Nov 2026: "do 3 exams at a time". Advt. A-4/E-1/2026 (26 Oct 2026; 501 posts; apply till 26 Nov).
 # Papers: the 27 July 2025 prelims (Advt. A-7/E-1/2023) as UPPSC published it for its answer key (booklet UNHSIV-01, correct options boxed; one paper of
@@ -4069,6 +4159,25 @@ def exam_confs():
            papers_note=("UPSSSC does not publish its question booklets; each paper here was typed from a candidate's copy of the booklet and every answer was matched to "
                         "UPSSSC's revised answer key (master set), which gives each question with its answer. Every question is in Hindi and English, with five options "
                         "as printed. Questions for which UPSSSC gave full marks to everyone are left out.")),
+      dict(id='ugc-net', dir='ugc-net', src='ugc-net', key='ugc-net', name='UGC NET', short='UGC NET',
+           seo='UGC NET Paper 1 & Political Science', slugp='ugc-net', papers=UGN_PAPERS, subjects=UGN_SUBJECTS, faq=FAQ_UGN, board='NTA', l2=L2_HI,
+           pb='/ugc-net/', keyname="NTA's final answer key", keyshort="NTA's final answer key",
+           hi_name='यूजीसी नेट (पेपर-1 एवं राजनीति विज्ञान)', hi_paper='प्रश्न पत्र', subj_te=UGN_SUBJ_HI,
+           title="UGC NET Previous Year Question Papers with Answers – Paper 1 & Political Science (2022–2026), Hindi & English | Learn with Anil",
+           h1='UGC NET Paper 1 &amp; Political Science previous papers <em>with answers.</em>',
+           aka=('University Grants Commission National Eligibility Test (UGC NET), conducted by the National Testing Agency (NTA) for Assistant Professor, '
+                'Junior Research Fellowship and PhD admission: Paper I (Teaching & Research Aptitude) and Paper II Political Science, '
+                'shift papers from October 2022 to January 2026.'),
+           aka_short='UGC NET (NTA): Paper I and Political Science',
+           l2line='यूजीसी नेट पेपर-1 (शिक्षण एवं शोध अभिवृत्ति) और राजनीति विज्ञान के पिछले पाँच वर्षों के प्रश्न पत्र — हिंदी और अंग्रेज़ी में, उत्तर एवं व्याख्या सहित।',
+           desc=lambda t: (f"UGC NET previous year question papers with answers: Paper 1 (Teaching & Research Aptitude) and Political Science, {t:,} questions "
+                           f"from 2022–2026 shifts in Hindi and English, matched to NTA's final answer key, with explanations, unit-wise practice and mock tests "
+                           f"for UGC NET December 2026."),
+           eyebrow='NTA · UGC NET · Paper I & Political Science',
+           papers_note=("NTA does not publish the shift question papers as documents. Each paper here was taken from a candidate's copy, and its answers were "
+                        "matched to NTA's final answer key by Question ID wherever the shift's paper could be read; the remaining answers were checked question "
+                        "by question. Every question is in English and Hindi. Reading-comprehension passages are not reproduced, and questions NTA dropped are "
+                        "left out; where NTA accepted two options, both are marked correct.")),
       dict(id='uppsc-ro-aro', dir='uppsc-ro-aro', src='uppsc-ro-aro', key='up-roaro', name='UPPSC RO/ARO', short='UPPSC RO/ARO', seo='UPPSC RO ARO',
            slugp='uppsc-ro-aro', papers=URA_PAPERS, subjects=URA_SUBJECTS, faq=FAQ_URA, board='UPPSC', l2=L2_HI, pb='/uppsc-ro-aro/',
            keyname="UPPSC's answer key", keyshort="UPPSC's answer key",
@@ -4987,6 +5096,7 @@ def exam_terms(e, cat):
     if e['id'] == 'jkssb-je-civil': words += ['jkssb', 'jk ssb', 'jammu and kashmir services selection board', 'jammu', 'kashmir', 'j&k', 'je', 'junior engineer', 'civil', 'civil engineering', 'jal shakti', 'pwd', 'r&b', 'surveying', 'rcc', 'soil mechanics', 'hydraulics', 'jkssb je civil previous year paper', 'jkssb je question paper', 'jkssb junior engineer civil question paper']
     if e['id'] == 'meghalaya-psc': words += ['meghalaya', 'meghalaya psc', 'mpsc meghalaya', 'meghalaya public service commission', 'shillong', 'mcs', 'meghalaya civil service', 'lda', 'lower division assistant', 'meghalaya gk', 'khasi', 'garo', 'jaintia', 'north east', 'northeast', 'meghalaya psc previous year paper', 'mcs prelims question paper']
     if e['id'] == 'uppsc-ro-aro': words += ['uppsc', 'uttar pradesh public service commission', 'ro', 'aro', 'ro/aro', 'ro aro', 'review officer', 'assistant review officer', 'samiksha adhikari', 'sahayak samiksha adhikari', 'up', 'uttar pradesh', 'general hindi', 'up gk', 'prelims', 'uppsc ro aro mock test', 'यूपीपीएससी', 'समीक्षा अधिकारी', 'सहायक समीक्षा अधिकारी', 'आरओ', 'एआरओ', 'सामान्य हिंदी']
+    if e['id'] == 'ugc-net': words += ['ugc net', 'ugc-net', 'net', 'nta', 'nta net', 'ugc', 'jrf', 'junior research fellowship', 'assistant professor', 'phd', 'paper 1', 'paper i', 'general paper', 'teaching aptitude', 'research aptitude', 'political science', 'pol science', 'politics', 'net political science', 'net paper 1', 'ugc net mock test', 'यूजीसी नेट', 'राजनीति विज्ञान', 'शिक्षण अभिवृत्ति', 'शोध अभिवृत्ति']
     if e['id'] == 'upsssc-inter-level': words += ['upsssc', 'uttar pradesh subordinate services selection commission', 'up', 'uttar pradesh', 'inter level', 'intermediate level', 'inter level mains', 'mains', 'pet', 'pet 2025', 'lekhpal', 'gram vikas adhikari', 'vdo', 'gram panchayat adhikari', 'gpa', 'vpo', 'amin', 'vanijya kar sangrah amin', 'bhumi arjan amin', 'samaj kalyan paryavekshak', 'lower subordinate', 'lower pcs', 'up gk', 'hindi', 'upsssc mock test', 'यूपीएसएसएससी', 'लेखपाल', 'ग्राम विकास अधिकारी', 'ग्राम पंचायत अधिकारी', 'इंटर स्तरीय', 'मुख्य परीक्षा']
     if e['id'] == 'gsssb-cce': words += ['gsssb', 'gujarat subordinate service selection board', 'gujarat gaun seva pasandgi mandal', 'cce', 'cce 2.0', 'combined competitive exam', 'class 3', 'class-3', 'class iii', 'group a', 'group b', 'gujarat', 'gujarati', 'junior clerk', 'senior clerk', 'head clerk', 'office assistant', 'social welfare inspector', 'sub registrar', 'gsssb clerk', 'ojas', 'gsssb mock test', 'જુનિયર ક્લાર્ક', 'સિનિયર ક્લાર્ક', 'ગૌણ સેવા', 'જીએસએસએસબી', 'સંયુક્ત સ્પર્ધાત્મક પરીક્ષા']
     if e['id'] == 'mpsc-group-c': words += ['mpsc', 'maharashtra public service commission', 'group c', 'group-c', 'gat c', 'gat-k', 'maharashtra', 'marathi', 'clerk typist', 'clerk-typist', 'tax assistant', 'talathi', 'gram mahsul adhikari', 'village revenue officer', 'amvi', 'assistant motor vehicle inspector', 'industry inspector', 'staff nurse', 'craft instructor', 'civil engineering assistant', 'assistant agriculture officer', 'supply inspector', 'livestock supervisor', 'combined prelims', 'samanya kshamata chachani', 'mpsc group c mock test', 'गट-क', 'गट क', 'एमपीएससी', 'लिपिक-टंकलेखक', 'कर सहायक', 'तलाठी', 'सामान्य क्षमता चाचणी']
@@ -5218,7 +5328,8 @@ EXAM_PHOTO = {   # one free-licence photo per live exam (Wikimedia Commons; Anil
     'mpsc-group-c': ('Mantralaya, Mumbai', 'Sanket Oswal', 'CC BY-SA 4.0', _CW + 'Office_of_Chief_Minister_of_Maharashtra.jpg'),   # MPSC Group C (16 Nov 2026)
     'gsssb-cce': GSSSB_PHOTO,   # GSSSB CCE (16 Nov 2026)
     'uppsc-ro-aro': ('Triveni Sangam, Prayagraj', 'Rangan Datta Wiki', 'CC BY-SA 4.0', _CW + 'Prayagraj_Sangam_2.jpg'),   # UPPSC RO/ARO (16 Nov 2026)
-    'upsssc-inter-level': ('Rumi Darwaza, Lucknow', 'Rishabhgpt', 'CC BY-SA 4.0', _CW + 'Rumi_Darwaza_-_DSC2797-01.jpg'),   # UPSSSC Inter level (16 Nov 2026)
+    'upsssc-inter-level': ('Rumi Darwaza, Lucknow', 'Rishabhgpt', 'CC BY-SA 4.0', _CW + 'Rumi_Darwaza_-_DSC2797-01.jpg'),
+    'ugc-net': ('Shastri Bhawan, New Delhi (Ministry of Education)', 'Pinakpani', 'CC BY-SA 4.0', _CW + 'Shastri_Bhawan,_a_Government_buildings_in_New_Delhi_10.jpg'),   # UGC NET (4 Dec 2026)   # UPSSSC Inter level (16 Nov 2026)
     # upcoming exams too (Anil, 16 Nov 2026: "pls show all such without hiding ...and add photos to them....do it for all exams in same way")
     'upsc-nda': ('Khadakwasla lake, Pune', 'Devghorela', 'CC BY-SA 4.0', _CW + 'Khadakwasla.jpg'),
     'upsc-ese': ('Hirakud Dam, Odisha', 'Quarterbacker', 'CC BY 3.0', _CW + 'Hirakud_Dam_Panorama.jpg'),
@@ -9593,6 +9704,7 @@ EXAM_CLOCK = {   # exam id: (exam name, date or None, where the date comes from)
   'opsc-aso': ('OPSC Assistant Section Officer written exam (Advt. 15 of 2026-27)', '2027-01-17', 'OPSC Advt. No. 15 of 2026-27 (5 November 2026): written exam on 17 January 2027.'),
   'cg-vyapam-group-2': ('CG Vyapam (CGSSB) Group 2 written exam (G20227)', '2027-01-10', 'CGSSB press note of 5 November 2026: exam on 10 January 2027, 10:00 am to 12:15 pm.'),
   'uppsc-ro-aro': ('UPPSC RO/ARO Prelims 2026 (Advt. A-4/E-1/2026)', None, 'UPPSC Advt. A-4/E-1/2026: applications 26 October to 26 November 2026; UPPSC has not announced the prelims date yet.'),
+  'ugc-net': ('UGC NET December 2026 (NTA, 87 subjects)', '2026-12-14', 'NTA public notice of 8 October 2026: UGC NET December 2026 in computer-based mode from 14 to 19 December 2026; subject-wise dates are in NTA\'s schedule on ugcnet.nta.nic.in.'),
   'upsssc-inter-level': ('UPSSSC Intermediate Level Mains (Advt. 26-Exam/2026)', None, 'UPSSSC Advt. No. 26-Exam/2026: applications 10 November to 1 December 2026; UPSSSC has not announced the Mains date yet.'),
   'gsssb-cce': ('GSSSB CCE 2.0 (Advt. 468/2026-27) Preliminary exam', None, 'GSSSB Advt. No. 468/2026-27: applications 5 to 30 November 2026; GSSSB has not announced the prelims date yet.'),
   'mpsc-group-c': ('MPSC Maharashtra Group-C Services Combined Preliminary Examination 2026', '2027-01-24', 'MPSC corrigendum of 6 November 2026 (Advt. No. 017/2026): prelims moved from 3 January to 24 January 2027; applications 13 to 27 November 2026.'),
@@ -9745,6 +9857,7 @@ EXAM_NOTIF = {
     'tnpsc-group-4': 'tnpsc-group-4-notification-2026.html', 'karnataka-fda-sda': 'kea-fda-sda-notification-2026.html',
     'karnataka-gpstr': 'karnataka-teacher-recruitment-notification-2026.html', 'karnataka-police-si': 'karnataka-psi-notification-2026.html', 'karnataka-police-constable': 'ksp-constable-recruitment-2026.html', 'mpsc-group-c': 'mpsc-group-c-notification-2026.html', 'gsssb-cce': 'gsssb-cce-notification-2026.html',
     'uppsc-ro-aro': 'uppsc-ro-aro-notification-2026.html', 'upsssc-inter-level': 'upsssc-inter-level-notification-2026.html',
+    'ugc-net': 'ugc-net-december-2026-notification.html',
     'ukpsc-lower-pcs': 'ukpsc-lower-pcs-notification-2026.html', 'cg-vyapam-group-2': 'cg-vyapam-group-2-notification-2026.html',
     # 16 Nov 2026 (Anil: "why ... notification is not present in every exam tile"): pages that existed but were not linked
     'opsc-aso': 'opsc-aso-notification-2026.html', 'osssc-mlt': 'osssc-medical-laboratory-technician-notification-2026.html', 'olm': 'olm-recruitment-2026.html', 'rrb-group-d': 'rrb-group-d-result-2026.html',

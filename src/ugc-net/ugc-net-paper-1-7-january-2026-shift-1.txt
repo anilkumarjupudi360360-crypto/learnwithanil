@@ -1,0 +1,607 @@
+# UGC NET December 2025: Paper I (General Paper on Teaching & Research Aptitude), held 7 January 2026, Shift 1 (computer-based test conducted by NTA).
+# Answers: NTA's final answer key matched by Question ID for 45 questions; the other 0 checked question by question by Learn with Anil. Explanations by Learn with Anil.
+# Left out: reading-comprehension passages (not reproduced).
+
+Q 1 | di | Data Interpretation
+The following table shows the percentage of marks obtained by 7 students in different subjects. Study the table data and answer the question 1 to 5 based on this data. (Here M.M = maximum marks in a subject)
+Percentage of marks obtained by students
+Subject → | English (Μ.Μ=150) | Economics (Μ.Μ=130) | Sociology (Μ.Μ=120) | Philosphy (M.M=100) | Psychology (Μ.Μ=60) | IT (Μ.Μ=40)
+↓ Student | -
+A | 80 | 50 | 80 | 60 | 70 | 80
+B | 90 | 80 | 70 | 40 | 80 | 70
+C | 80 | 60 | 70 | 70 | 80 | 70
+D | 70 | 65 | 80 | 80 | 60 | 60
+E | 70 | 65 | 80 | 75 | 50 | 80
+F | 60 | 75 | 60 | 80 | 40 | 60
+G | 60 | 35 | 50 | 70 | 70 | 70
+
+How many students have got more or equal to 70% marks in atleast 4 subjects?
+(1) 3
+(2) 6
+(3) 4
+(4) 5
+= 3
+~ Count of subjects with ≥ 70%: A = 4, B = 5, C = 5, D = 3, E = 4, F = 2, G = 3. So A, B, C and E, i.e. 4 students.
+
+Q 2 | di | Data Interpretation
+The following table shows the percentage of marks obtained by 7 students in different subjects. Study the table data and answer the question 1 to 5 based on this data. (Here M.M = maximum marks in a subject)
+Percentage of marks obtained by students
+Subject → | English (Μ.Μ=150) | Economics (Μ.Μ=130) | Sociology (Μ.Μ=120) | Philosphy (M.M=100) | Psychology (Μ.Μ=60) | IT (Μ.Μ=40)
+↓ Student | -
+A | 80 | 50 | 80 | 60 | 70 | 80
+B | 90 | 80 | 70 | 40 | 80 | 70
+C | 80 | 60 | 70 | 70 | 80 | 70
+D | 70 | 65 | 80 | 80 | 60 | 60
+E | 70 | 65 | 80 | 75 | 50 | 80
+F | 60 | 75 | 60 | 80 | 40 | 60
+G | 60 | 35 | 50 | 70 | 70 | 70
+
+Find the aggregate marks obtained by the students C and F respectively.
+(1) 390, 428
+(2) 449, 390
+(3) 428, 387.5
+(4) 420, 385
+= 3
+~ C = 0.8×150 + 0.6×130 + 0.7×120 + 0.7×100 + 0.8×60 + 0.7×40 = 120 + 78 + 84 + 70 + 48 + 28 = 428; F = 90 + 97.5 + 72 + 80 + 24 + 24 = 387.5.
+
+Q 3 | di | Data Interpretation
+The following table shows the percentage of marks obtained by 7 students in different subjects. Study the table data and answer the question 1 to 5 based on this data. (Here M.M = maximum marks in a subject)
+Percentage of marks obtained by students
+Subject → | English (Μ.Μ=150) | Economics (Μ.Μ=130) | Sociology (Μ.Μ=120) | Philosphy (M.M=100) | Psychology (Μ.Μ=60) | IT (Μ.Μ=40)
+↓ Student | -
+A | 80 | 50 | 80 | 60 | 70 | 80
+B | 90 | 80 | 70 | 40 | 80 | 70
+C | 80 | 60 | 70 | 70 | 80 | 70
+D | 70 | 65 | 80 | 80 | 60 | 60
+E | 70 | 65 | 80 | 75 | 50 | 80
+F | 60 | 75 | 60 | 80 | 40 | 60
+G | 60 | 35 | 50 | 70 | 70 | 70
+
+Find the overall percentage in the subjects of English, Philosphy and IT respectively.
+(1) 71.5, 66.5 and 69.5
+(2) 70.2, 66.2 and 68.2
+(3) 72.2, 65.5 and 70
+(4) 72.85, 67.85 and 70
+= 4
+~ Since the maximum marks are the same for every student, the overall % of a subject is the mean of the column: English = 510/7 = 72.85, Philosophy = 475/7 = 67.85, IT = 490/7 = 70.
+
+Q 4 | di | Data Interpretation
+The following table shows the percentage of marks obtained by 7 students in different subjects. Study the table data and answer the question 1 to 5 based on this data. (Here M.M = maximum marks in a subject)
+Percentage of marks obtained by students
+Subject → | English (Μ.Μ=150) | Economics (Μ.Μ=130) | Sociology (Μ.Μ=120) | Philosphy (M.M=100) | Psychology (Μ.Μ=60) | IT (Μ.Μ=40)
+↓ Student | -
+A | 80 | 50 | 80 | 60 | 70 | 80
+B | 90 | 80 | 70 | 40 | 80 | 70
+C | 80 | 60 | 70 | 70 | 80 | 70
+D | 70 | 65 | 80 | 80 | 60 | 60
+E | 70 | 65 | 80 | 75 | 50 | 80
+F | 60 | 75 | 60 | 80 | 40 | 60
+G | 60 | 35 | 50 | 70 | 70 | 70
+
+Find the average marks in Sociology and IT respectively obtained by all the students (A to G).
+(1) 84, 28
+(2) 82, 30
+(3) 80, 28
+(4) 83, 30
+= 1
+~ Sociology: total % = 490, average = 70% of 120 = 84. IT: total % = 490, average = 70% of 40 = 28.
+
+Q 5 | di | Data Interpretation
+The following table shows the percentage of marks obtained by 7 students in different subjects. Study the table data and answer the question 1 to 5 based on this data. (Here M.M = maximum marks in a subject)
+Percentage of marks obtained by students
+Subject → | English (Μ.Μ=150) | Economics (Μ.Μ=130) | Sociology (Μ.Μ=120) | Philosphy (M.M=100) | Psychology (Μ.Μ=60) | IT (Μ.Μ=40)
+↓ Student | -
+A | 80 | 50 | 80 | 60 | 70 | 80
+B | 90 | 80 | 70 | 40 | 80 | 70
+C | 80 | 60 | 70 | 70 | 80 | 70
+D | 70 | 65 | 80 | 80 | 60 | 60
+E | 70 | 65 | 80 | 75 | 50 | 80
+F | 60 | 75 | 60 | 80 | 40 | 60
+G | 60 | 35 | 50 | 70 | 70 | 70
+
+Find the overall percentage of A and G.
+(1) 65.5 and 58.5
+(2) 69.16 and 55.91
+(3) 68.5 and 54.5
+(4) 69.76 and 55.79
+= 2
+~ Total maximum marks = 600. A = 120 + 65 + 96 + 60 + 42 + 32 = 415 → 69.16%; G = 90 + 45.5 + 60 + 70 + 42 + 28 = 335.5 → 55.91%.
+
+Q 6 | com | Mass Media & Society
+Arrange the following in chronological order as per year of their enactment.
+A. Working Journalists (Fixation of Rates of Wages) Act
+B. First Press Regulation Act
+C. Contempt of Courts Act
+D. The Indecent Representation of Women (Prohibition) Act
+Choose the correct answer from the options given below :
+(1) A, B, C, D
+(2) B, A, C, D
+(3) D, C, B, A
+(4) A, C, D, B
+= 2
+~ Wellesley's Press Regulations 1799; Working Journalists (Fixation of Rates of Wages) Act 1958; Contempt of Courts Act 1971; Indecent Representation of Women (Prohibition) Act 1986. Order: B, A, C, D.
+
+Q 7 | ict | Computers, Software & Digital Initiatives
+Match List - I with List - II.
+List - I | List - II
+(Digital Initiative) | (Description)
+A. SAKSHAT | I. Single point of access to all Government services
+B. IRINS | II. Reduce dependency on proprietary software in Educational Institutions
+C. UMANG | III. A 'One Stop Education' Portal
+D. FOSSEE | IV. Web-based Research Information Management
+Choose the correct answer from the options given below:
+(1) A-III, B-IV, C-I, D-II
+(2) A-IV, B-III, C-II, D-I
+(3) A-II, B-I, C-IV, D-III
+(4) A-I, B-II, C-III, D-IV
+= 1
+~ SAKSHAT is the MHRD 'one-stop education portal' (A-III); IRINS is INFLIBNET's web-based research information management service (B-IV); UMANG gives a single point of access to government services (C-I); FOSSEE (IIT Bombay) promotes free and open-source software in education (D-II).
+
+Q 8 | com | Mass Media & Society
+Which of the following characteristics of Mass Communication are true ?
+A. It needs a mass medium
+B. It is impersonal communication
+C. It has gatekeepers
+D. The feedback is ultrafast
+E. It is very cheap/no cost involved
+Choose the correct answer from the options given below :
+(1) A, D and E only
+(2) D and E only
+(3) A, B and C only
+(4) C, D and E only
+= 3
+~ Mass communication needs a mass medium, is impersonal, and passes through gatekeepers such as editors. Its feedback is delayed and weak, and setting up mass media is costly, so D and E are false.
+
+Q 9 | tap | Teaching: Concepts & Levels
+Match List - I with List - II.
+List - I (Purpose) | List - II (Act)
+A. To form firm beliefs in students | I. Instruction
+B. To shape their behavior and conduct | II. Indoctrination
+C. To improve learning skills | III. Training
+D. To command with knowledge | IV. Conditioning
+Choose the correct answer from the options given below :
+(1) A-II, B-I, C-IV, D-III
+(2) A-I, B-II, C-III, D-IV
+(3) A-II, B-III, C-IV, D-I
+(4) A-IV, B-III, C-II, D-I
+= 3
+~ Indoctrination fixes firm beliefs (A-II); training shapes behaviour and conduct (B-III); conditioning builds learning habits and skills through repeated association (C-IV); instruction imparts and commands knowledge (D-I).
+
+Q 10 | res | Research Ethics
+As a Junior Research Fellow (JRF), you plagiarized someone's work and you are caught, what is the likely consequence ?
+A. You will be rewarded for that over time.
+B. The research article is retracted with public documentation explaining the reason.
+C. The institute funding your research takes disciplinary action.
+D. Your academic standing and reputation come into question.
+Choose the correct answer from the given below:
+(1) C and D only
+(2) B and D only
+(3) B, C and D only
+(4) A, B and C only
+= 3
+~ Detected plagiarism leads to retraction of the article with a published notice, disciplinary action by the institution/funding body, and damage to the researcher's standing. Plagiarism is never rewarded, so A is false.
+
+Q 11 | lr | Arguments & Deduction
+Which of the following statement are logically equivalent ?
+A. No cars are non-vehicles
+B. Some cars are vehicles
+C. All vehicles are cars
+D. All cars are vehicles
+Choose the correct answer from the options given below:
+(1) B and C only
+(2) B and D only
+(3) A and D only
+(4) A, C and D only
+= 3
+~ 'No cars are non-vehicles' is the obverse of 'All cars are vehicles', so A and D are equivalent. B is only the subaltern of D and C is its converse, which does not follow.
+
+Q 12 | res | Research: Meaning, Types & Methods
+Four different populations consist of numbers as given in A-D below: Compute the variance of each different population and arrange in descending order.
+A. 6, 15, 27, 33, 39
+B. 1, 2, 3, 4, 5, 6, 7
+C. 10, 16, 10, 16, 10, 10, 16, 16
+D. 10, 15, 10, 15
+Choose the correct answer from the options given below :
+(1) D, B, A, C
+(2) A, C, D, B
+(3) B, D, C, A
+(4) C, A, B, D
+= 2
+~ Population variances: A: mean 24, variance 144; C: values 10 and 16 equally, variance 9; D: values 10 and 15 equally, variance 6.25; B: 1–7, variance 4. Descending: A, C, D, B.
+
+Q 13 | com | Communication: Meaning, Types & Barriers
+Match List - I with List - II.
+List - I (Communication Elements) | List - II (Explanation)
+A. Who | I. The Message
+B. Says what | II. The Communicator
+C. In which channel | III. The Audience
+D. To whom | IV. The Media
+Choose the correct answer from the options given below :
+(1) A-I, B-II, C-III, D-IV
+(2) A-IV, B-III, C-II, D-I
+(3) A-II, B-I, C-IV, D-III
+(4) A-III, B-II, C-I, D-IV
+= 3
+~ In Lasswell's formula (1948), 'Who' is the communicator (A-II), 'Says what' the message (B-I), 'In which channel' the medium (C-IV) and 'To whom' the audience (D-III).
+
+Q 14 | mra | Arithmetic
+Arrange the following in the increasing order of their percentage.
+A. 425 out of 500
+B. 384 out of 540
+C. 570 out of 700
+D. 480 out of 660
+Choose the correct answer from the options given below :
+(1) B, D, C, A
+(2) A, B, C, D
+(3) D, C, B, A
+(4) B, D, A, C
+= 1
+~ A = 85%, B = 71.1%, C = 81.4%, D = 72.7%. Increasing: B, D, C, A.
+
+Q 15 | lr | Indian Logic (Pramanas)
+Given below are two statements: one is labelled as Assertion (A) and the other is labelled as Reason (R).
+Assertion (A): As per classical Indian school of logic the argument 'the sky-Lotus is fragrant, because it is a Lotus, like the Lotus of a Lake' is fallacious.
+Reason (R): In the above argument the middle term is non exclusive.
+In the light of the above statements, choose the most appropriate answer from the options given below:
+(1) Both (A) and (R) are correct and (R) is the correct explanation of (A)
+(2) Both (A) and (R) are correct but (R) is not the correct explanation of (A)
+(3) (A) is correct but (R) is not correct
+(4) (A) is not correct but (R) is correct
+= 3
+~ The argument is fallacious because the 'sky-lotus' does not exist; this is ashrayasiddha (the subject itself is unreal), a form of asiddha hetvabhasa. R names the non-exclusive (savyabhichara/anaikantika) fallacy, which is not the defect here.
+
+Q 16 | mra | Number Series & Coding
+If in a certain code language :
+"Very bright boys" is coded as: 654
+"Most boys are allrounder" is coded as: 1432
+"Bright boys are smart" is coded as: 5437
+then how "smart" and "bright" shall be coded in that language, respectively ?
+(1) 6,7
+(2) 7,5
+(3) 7,4
+(4) 5,4
+= 2
+~ 'boys' is common to all three sentences and 4 is common to all codes, so boys = 4. 'Bright' is common to sentences 1 and 3 (other common digit 5), so bright = 5; then in sentence 3, are = 3 (shared with sentence 2), leaving smart = 7.
+
+Q 17 | mra | Arithmetic
+The average age of a class of 34 students and a teacher reduces by 0.5 years, if the teacher is excluded. The initial average of the class including teacher is 16 years. Find the age of the teacher.
+(1) 30 years
+(2) 33 years
+(3) 35 years
+(4) 37 years
+= 2
+~ Total with teacher = 35 × 16 = 560; without teacher = 34 × 15.5 = 527. Teacher's age = 560 − 527 = 33 years.
+
+Q 18 | lr | Arguments & Deduction
+Arrange the following terms in order of increasing extension.
+A. Lotus
+B. Plant
+C. Organism
+D. Flower
+Choose the correct answer from the options given below :
+(1) C, B, A, D
+(2) C, B, D, A
+(3) A, D, B, C
+(4) D, A, B, C
+= 3
+~ Extension (denotation) grows as the class becomes wider: lotus ⊂ flower ⊂ plant ⊂ organism. Order: A, D, B, C.
+
+Q 19 | lr | Arguments & Deduction
+Which of the following propositions are so related that they cannot both be true although they may both be false ?
+A. All cars are vehicles.
+B. Some cars are vehicles.
+C. No cars are vehicles.
+D. Some cars are not vehicles.
+Choose the correct answer from the options given below:
+(1) A and D only
+(2) A and C only
+(3) C and D only
+(4) B and C only
+= 2
+~ Propositions that cannot both be true but can both be false are contraries, i.e. the universal A and E: 'All cars are vehicles' and 'No cars are vehicles'.
+
+Q 20 | com | Mass Media & Society
+Given below are two statements: one is labelled as Assertion (A) and the other is labelled as Reason (R).
+Assertion (A): Mass communication is the process of delivering information, ideas and attitudes to a sizable and diversified audience.
+Reason (R): It uses media developed for that purpose.
+In the light of the above statements, choose the most appropriate answer from the options given below:
+(1) Both (A) and (R) are correct and (R) is the correct explanation of (A)
+(2) Both (A) and (R) are correct but (R) is not the correct explanation of (A)
+(3) (A) is correct but (R) is not correct
+(4) (A) is not correct but (R) is correct
+= 1
+~ Mass communication delivers information, ideas and attitudes to a large, diverse audience, and it can do so because it uses media built for the purpose (press, radio, TV, internet). So R explains A.
+
+Q 21 | res | Research Ethics
+Given below are two statements: one is labelled as Assertion (A) and the other is labelled as Reason (R).
+Assertion (A): The UGC made a course on 'research and publication ethics' compulsory for all students pursuing PhD as they all are potential College and University teachers.
+Reason (R): A teacher must have appropriate understanding of research ethics to teach how to produce knowledge ethically.
+In the light of the above statements, choose the most appropriate answer from the options given below:
+(1) Both (A) and (R) are correct and (R) is the correct explanation of (A)
+(2) Both (A) and (R) are correct but (R) is not the correct explanation of (A)
+(3) (A) is correct but (R) is not correct
+(4) (A) is not correct but (R) is correct
+= 1
+~ In 2019 UGC made a 2-credit course on 'Research and Publication Ethics' compulsory in PhD coursework. Since PhD scholars are future teachers who must teach ethical knowledge production, R explains A.
+
+Q 22 | tap | Teaching: Concepts & Levels
+Select appropriate maxims of Teaching :
+A. Simple to complex
+B. Rural to Urban
+C. Concrete to Abstract
+D. Analysis to Synthesis
+E. Low IQ to High IQ
+Choose the correct answer from the option given below :
+(1) B and E only
+(2) A,Band C only
+(3) D and E only
+(4) A,C and D only
+= 4
+~ Simple to complex, concrete to abstract and analysis to synthesis are standard maxims of teaching. 'Rural to urban' and 'low IQ to high IQ' are not maxims.
+
+Q 23 | env | Disasters & Environmental Agreements
+Which of the following is a flexibility mechanism under Kyoto protocol ? A. Joint Implementation (JI) B. Intended Nationally Determined Contributions (INDC) C. Common Minimum Programme (CMP) D. International Emission Trading (IET) E. Clean Development Mechanism (CDM) Choose the correct answer from the options given below :
+(1) A, B and E only
+(2) A, C and E only
+(3) A, C and D only
+(4) A, D and E only
+= 4
+~ The Kyoto Protocol (1997) has three flexibility mechanisms: Joint Implementation, International Emissions Trading and the Clean Development Mechanism. INDCs belong to the Paris Agreement process, and CMP is the Kyoto parties' meeting.
+
+Q 24 | res | Research: Meaning, Types & Methods
+Which of the following research design entails studying two contrasting cases using more or less identical methods ?
+(1) Comparative design
+(2) Experimental design
+(3) Longitudinal design
+(4) Latitudinal design
+= 1
+~ A comparative design studies two or more contrasting cases using more or less identical methods, so that differences between them can be understood.
+
+Q 25 | mra | Number Series & Coding
+Find the missing term in the series.
+-1, 2, 7, ?, 23, 34
+(1) 16
+(2) 15
+(3) 14
+(4) 18
+= 3
+~ Differences are consecutive odd numbers 3, 5, 7, 9, 11: −1, 2, 7, 14, 23, 34. Missing term = 7 + 7 = 14.
+
+Q 26 | hes | Ancient & Modern Higher Learning
+Match List - I with List - II.
+List - I (Pronouncements) | List - II (Act/Commission)
+A. Allocation of one lakh rupees per year for education | I. Wood's Despatch
+B. English as a medium and as a language is necessary for India's growth | II. Kothari Commission Report
+C. Grant-in-Aid for every educational institution | III. Charter Act of 1813
+D. India's destiny is getting shaped in her classrooms | IV. Macaulay Minutes
+Choose the correct answer from the options given below :
+(1) A-III, B-II, C-I, D-IV
+(2) A-IV, B-I, C-II, D-III
+(3) A-III, B-IV, C-I, D-II
+(4) A-IV, B-II, C-III, D-I
+= 3
+~ Charter Act 1813 set aside one lakh rupees a year for education (A-III); Macaulay's Minute 1835 pressed for English as medium and language (B-IV); Wood's Despatch 1854 introduced grant-in-aid (C-I); the Kothari Commission Report 1966 opens with 'The destiny of India is now being shaped in her classrooms' (D-II).
+
+Q 27 | hes | Ancient & Modern Higher Learning
+Select the CORRECT statements:
+A. Chanakya composed Arthashastra at the Vallabhi University.
+B. Panini who wrote Ashtadhyayi was an alumni of Takshashila.
+C. Acharya Shilbhadra was the highest living authority in Odantpuri.
+D. Agraharas was an educational institution with a whole settlement of Brahmanas.
+E. Jain educational institutions are also known as Basadis.
+Choose the correct answer from the options given below :
+(1) B, C, D and E only
+(2) A, C, D and E only
+(3) A and C only
+(4) B, D and E only
+= 4
+~ Panini (Ashtadhyayi) is associated with Takshashila, agraharas were land grants forming Brahmana settlements of learning, and Jain centres of learning are called basadis. Chanakya is linked to Takshashila, not Vallabhi, and Shilabhadra headed Nalanda, not Odantapuri.
+
+Q 28 | ict | Computers, Software & Digital Initiatives
+Which of the following technology was introduced in the development of third generation of computers ?
+(1) Transistors
+(2) Vacuum Tubes
+(3) Integrated Circuits
+(4) MICR
+= 3
+~ Generations of computers: vacuum tubes (1st), transistors (2nd), integrated circuits (3rd, mid-1960s), microprocessors/VLSI (4th).
+
+Q 29 | hes | Institutions, Policies & Governance
+Given below are two statements: one is labelled as Assertion (A) and the other is labelled as Reason (R).
+Assertion (A): India is one of the fastest growing economy of the World.
+Reason (R): To grow fast, India has been spending six percent of GDP on education since 2014.
+In the light of the above statements, choose the most appropriate answer from the options given below:
+(1) Both (A) and (R) are correct and (R) is the correct explanation of (A)
+(2) Both (A) and (R) are correct but (R) is not the correct explanation of (A)
+(3) (A) is correct but (R) is not correct
+(4) (A) is not correct but (R) is correct
+= 3
+~ India is among the fastest-growing major economies, so A is correct. R is wrong: public spending on education has stayed around 4–4.6% of GDP; 6% is only the target set by policy (Kothari Commission, NEP 2020).
+
+Q 30 | hes | Institutions, Policies & Governance
+Arrange the following chronologically.
+A. NCERT
+B. NAAC
+C. NIRF
+D. AICTE
+E. UGC
+Choose the correct answer from the options given below :
+(1) B, C, D, E, A
+(2) B, A, E, C, D
+(3) D, E, A, B, C
+(4) E, A, D, B, C
+= 3
+~ AICTE 1945, UGC 1953 (statutory 1956), NCERT 1961, NAAC 1994, NIRF 2015. Order: D, E, A, B, C.
+
+Q 31 | ict | Computers, Software & Digital Initiatives
+Identify the correct sequence of steps A-D followed by the CPU as it processes each instruction in a program.
+A. Store
+B. Decode
+C. Fetch
+D. Execute
+Choose the correct answer from the options given below :
+(1) D, C, A, B
+(2) C, B, D, A
+(3) B, C, D, A
+(4) A. D. B. C
+= 2
+~ The machine (instruction) cycle is fetch → decode → execute → store (write back the result): C, B, D, A.
+
+Q 32 | mra | Arithmetic
+If 40% of a number x is added to another number y, then y becomes 125% of its previous value. Find which of the following is true regarding the values of x and y ?
+(1) $\frac{x}{y} = \frac{8}{5}$
+(2) $x=y$
+(3) $\frac{x}{y} = \frac{5}{8}$
+(4) $\frac{x}{y} = \frac{3}{4}$
+= 3
+~ y + 0.4x = 1.25y, so 0.4x = 0.25y and x/y = 0.25/0.4 = 5/8.
+
+Q 33 | ict | Computers, Software & Digital Initiatives
+If $(L)_M$ represents a number L is base-M number system, then which of the following numbers are equivalent to $(AD)_{16}$ ?
+A. (255)₈
+B. (10101101)₂
+C. (173)₁₀
+D. (1141)₅
+Choose the correct answer from the options given below :
+(1) A, C and D only
+(2) B and D only
+(3) A and B only
+(4) A, B and C only
+= 4
+~ (AD)₁₆ = 10×16 + 13 = 173. (255)₈ = 128 + 40 + 5 = 173, (10101101)₂ = 173, (173)₁₀ = 173, but (1141)₅ = 125 + 25 + 20 + 1 = 171. So A, B and C.
+
+Q 34 | com | Mass Media & Society
+It is based on the assumption that mass media have subtle effects on audiences who unknowingly, absorb the dominant symbols, images and messages of media'.
+The above-mentioned communication theory is known by what name and who developed it ?
+(1) Agenda Setting by Maxwell McCombs and Donald L. Shaw
+(2) The Cultivation Theory by George Gerbner
+(3) Uses and Gratification Theory by Katz
+(4) Soviet Communist Theory by Wilbur Schramm
+= 2
+~ George Gerbner's cultivation theory holds that long-term exposure, especially to television, gradually and unknowingly shapes viewers' picture of reality through the dominant images and messages of the media.
+
+Q 35 | env | Disasters & Environmental Agreements
+Bhopal disaster (1984) is one of the most tragic industrial accident, which happened due to release of __________ gas into the atmosphere from Union Carbide factory.
+(1) Methyl isocyanate
+(2) Triethyl chlorine
+(3) Dimethylsulphide
+(4) Hydrogen disulphide
+= 1
+~ On the night of 2–3 December 1984, methyl isocyanate (MIC) gas leaked from the Union Carbide pesticide plant in Bhopal, killing thousands.
+
+Q 36 | env | Pollution & Natural Resources
+Arrange the following environment related acts in the chronological order of their enactment.
+A. The Wildlife Protection Act
+B. Air (Prevention and Control of Pollution) Act
+C. The National Green Tribunal Act
+D. Environment (Protection) Act
+E. The Forest (Conservation) Act
+Choose the correct answer from the options given below :
+(1) E, A, D, B, C
+(2) A, E, B, D, C
+(3) A, B, E, C, D
+(4) B, E, A, C, D
+= 2
+~ Wildlife (Protection) Act 1972, Forest (Conservation) Act 1980, Air (Prevention and Control of Pollution) Act 1981, Environment (Protection) Act 1986, National Green Tribunal Act 2010. Order: A, E, B, D, C.
+
+Q 37 | res | Research Ethics
+The h-index is a metric for the cumulative impact and productivity of a researcher's scholarly output. If Dr Amit has published 10 research papers that have been cited as follows: 9, 7, 3, 11, 4, 8, 2, 12, 6 and 1, then what is the h-index of Dr Amit ?
+(1) 5
+(2) 6
+(3) 7
+(4) 4
+= 2
+~ Sorted citations: 12, 11, 9, 8, 7, 6, 4, … The 6th paper has 6 citations but the 7th has only 4, so 6 papers have at least 6 citations each: h-index = 6.
+
+Q 38 | res | Research: Meaning, Types & Methods
+Match List - I with List - II.
+List - I (Measurement Scale) | List - II (Appropriate Example)
+A. Ordinal | I. Color of Hair
+B. Ratio | II. Satisfaction Level
+C. Nominal | III. Difference in temperature in degree Celsius
+D. Interval | IV. Salary of employees
+Choose the correct answer from the options given below :
+(1) A-II, B-I, C-IV, D-III
+(2) A-I, B-III, C-II, D-IV
+(3) A-IV, B-II, C-III, D-I
+(4) A-II, B-IV, C-I, D-III
+= 4
+~ Satisfaction level is ranked, so ordinal (A-II); salary has a true zero, so ratio (B-IV); hair colour is an unordered category, so nominal (C-I); temperature in °C has equal intervals but no true zero, so interval (D-III).
+
+Q 39 | lr | Arguments & Deduction
+"Statistically speaking, men who eat more bananas are more likely to be in committed relations. So start eating more bananas". Which of the following fallacies is committed in the above argument ?
+(1) False cause
+(2) Slippery slope
+(3) Red herring
+(4) Appeal to ignorance
+= 1
+~ The argument treats a mere statistical correlation (bananas and committed relationships) as if one causes the other. That is the false cause fallacy.
+
+Q 40 | env | Pollution & Natural Resources
+Ocean acidification occurs due to reaction of atmospheric carbon dioxide with sea water to produce _____________.
+(1) Carboxylic acid
+(2) Carbonic acid
+(3) Citric acid
+(4) Nitric acid
+= 2
+~ Seawater absorbs CO₂, which reacts with water to form carbonic acid (H₂CO₃): CO₂ + H₂O → H₂CO₃. This releases H⁺ ions and lowers the ocean's pH.
+
+Q 41 | env | Pollution & Natural Resources
+Match List - I with List - II.
+List - I (Biosphere Reserve) | List - II (Location)
+A. Nanda Devi Biosphere Reserve | I. Odisha
+B. Panchmarhi Biosphere Reserve | II. Meghalaya
+C. Simlipal Biosphere Reserve | III. Madhya Pradesh
+D. Nokrek Biosphere Reserve | IV. Uttarkhand
+Choose the correct answer from the options given below :
+(1) A-I, B-II, C-IV, D-III
+(2) A-II, B-I, C-III, D-IV
+(3) A-III, B-IV, C-II, D-I
+(4) A-IV, B-III, C-I, D-II
+= 4
+~ Nanda Devi is in Uttarakhand (A-IV), Pachmarhi in Madhya Pradesh (B-III), Simlipal in Odisha (C-I) and Nokrek in Meghalaya (D-II).
+
+Q 42 | ict | ICT: Terms & Internet
+Given below are two statements: one is labelled as Assertion (A) and the other is labelled as Reason (R).
+Assertion (A): VoIP is an acronym that stands for Voice over Internet Protocol.
+Reason (R): VoIP is a technology that allows you to make voice calls using a broadband Internet connection instead of a regular phone call.
+In the light of the above statements, choose the most appropriate answer from the options given below:
+(1) Both (A) and (R) are correct and (R) is the correct explanation of (A)
+(2) Both (A) and (R) are correct but (R) is not the correct explanation of (A)
+(3) (A) is correct but (R) is not correct
+(4) (A) is not correct but (R) is correct
+= 1
+~ VoIP stands for Voice over Internet Protocol, and as R says it carries voice calls as data packets over a broadband internet connection instead of the ordinary phone network. The key treats R as the explanation of A.
+
+Q 43 | tap | Teaching Methods & Support Systems
+A smart classroom is a:
+(1) Teacher centric classroom
+(2) ICT supported classroom
+(3) Flipped and Blended classroom
+(4) Learner centric classroom
+= 2
+~ A smart classroom is one equipped with ICT tools such as an interactive board, projector, computer and internet to support teaching and learning.
+
+Q 44 | tap | Teaching: Concepts & Levels
+Select the correct statements :
+A. Teachers in HEIs must be strict disciplinarian.
+B. Teachers in HEIs must motivate her learners to learn independently.
+C. Teachers in HEIs must not use any technology.
+D. Teachers in HEIs must not interact with students outside classroom.
+E. Teachers in HEIs must be an avid reader and a participant in her discipline's discourse.
+Choose the correct answer from the options given below :
+(1) A and C only
+(2) B and E only
+(3) C and D only
+(4) A, B, C, D and E
+= 2
+~ A higher-education teacher should encourage learners to learn independently and should be an avid reader who takes part in the discourse of the discipline. Being only a strict disciplinarian, avoiding technology or avoiding students outside class are not desirable.
+
+Q 45 | hes | Ancient & Modern Higher Learning
+Which of the following University is NOT amongst the first three Universities opened in India in 1857?
+(1) University of Delhi
+(2) University of Bombay
+(3) University of Calcutta
+(4) University of Madras
+= 1
+~ The universities of Calcutta, Bombay and Madras were set up in 1857 following Wood's Despatch. The University of Delhi was founded in 1922.

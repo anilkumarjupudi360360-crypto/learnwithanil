@@ -6,6 +6,11 @@
    "desc": "Civil Services and every other UPSC examination"
   },
   {
+   "id": "net",
+   "name": "UGC NET & Teaching",
+   "desc": "UGC NET (NTA) for Assistant Professor, JRF and PhD"
+  },
+  {
    "id": "ap",
    "name": "APPSC & Andhra Pradesh",
    "te": "ఆంధ్రప్రదేశ్",
@@ -1449,6 +1454,14 @@
    "t": "Class 12",
    "n": "Polity, History, Geography, Economics, Sociology, Art & Science · chapter-wise MCQs",
    "live": "ncert-class-12/"
+  },
+  {
+   "id": "ugc-net",
+   "cat": "net",
+   "b": "NTA",
+   "t": "UGC NET",
+   "n": "Paper 1 (Teaching & Research Aptitude) and Political Science PYQs, 2022–2026",
+   "live": "ugc-net/"
   }
  ],
  "timers": [
@@ -1487,6 +1500,12 @@
    "label": "IBPS RRB Officer Scale I Prelims",
    "date": "2026-11-21",
    "src": "IBPS Calendar 2026-27"
+  },
+  {
+   "exam": "ugc-net",
+   "label": "UGC NET December 2026",
+   "date": "2026-12-14",
+   "src": "NTA public notice, 8 October 2026"
   }
  ]
 }

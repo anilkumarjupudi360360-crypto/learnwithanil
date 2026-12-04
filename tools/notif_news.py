@@ -1408,6 +1408,48 @@ NEW['upsssc-inter-level-notification-2026.html'] = dict(   # Anil, 15 Nov 2026: 
     ])
 ASOF_PAGE['upsssc-inter-level-notification-2026.html'] = '16 November 2026'
 
+NEW['ugc-net-december-2026-notification.html'] = dict(   # Anil, 4 Dec 2026 (UGC NET Paper 1 + Political Science PYQs); facts from NTA's public notice of 8 Oct 2026 (ugcnet.nta.nic.in), read 4 Dec 2026
+    exam='ugc-net', board='NTA', site='ugcnet.nta.nic.in', crumb='UGC NET December 2026', faq_asof='4 December 2026',
+    title='UGC NET December 2026: Exam 14–19 December, Pattern, Paper 1 & Political Science Previous Papers | Learn with Anil',
+    desc='UGC NET December 2026: NTA holds the computer-based exam for 87 subjects from 14 to 19 December 2026 (applications closed 31 October). Exam pattern, '
+         'fee, eligibility and UGC NET Paper 1 and Political Science previous year papers with answers in Hindi and English.',
+    h1='UGC NET December 2026: exam from 14 to 19 December',
+    lede='The National Testing Agency (NTA) conducts UGC NET December 2026 for 87 subjects in computer-based mode from 14 to 19 December 2026. Online applications '
+         'ran from 8 to 28 October 2026 (with late fee till 31 October) and are closed; the exam city slips, admit cards and the subject-wise schedule are on '
+         'ugcnet.nta.nic.in. Below: the dates, the pattern and the previous papers to practise in the last days.',
+    hi='यूजीसी नेट दिसंबर 2026: राष्ट्रीय परीक्षा एजेंसी (NTA) 87 विषयों की कंप्यूटर आधारित परीक्षा 14 से 19 दिसंबर 2026 तक आयोजित करेगी। ऑनलाइन आवेदन 8 से 28 अक्टूबर 2026 तक '
+       '(विलंब शुल्क के साथ 31 अक्टूबर तक) थे। परीक्षा 3 घंटे की, पेपर-1 में 50 और विषय (पेपर-2) में 100 प्रश्न, प्रत्येक 2 अंक का, कोई ऋणात्मक अंकन नहीं।',
+    pdf='https://ugcnet.nta.nic.in', pdfname="NTA public notice of 8 October 2026 (opening of the online application for UGC-NET December 2026), ugcnet.nta.nic.in",
+    more_src=[],
+    sections=[
+      ('Key dates', 'table', [
+        ('Online applications', '8 to 28 October 2026 (fee by 28 October); late submission with ₹500 late fee 29 to 31 October 2026 — closed'),
+        ('Corrections in the form', '2 to 4 November 2026'),
+        ('Examination', '14 to 19 December 2026, computer-based test; the date and shift of each candidate are on the admit card'),
+        ('Answer keys and recorded responses', 'To be announced on ugcnet.nta.nic.in'),
+      ]),
+      ('Application fee', 'table', [
+        ('General / Unreserved', '₹1,150'),
+        ('General-EWS / OBC-NCL', '₹600'),
+        ('SC / ST / PwD / Third gender', '₹325')]),
+      ('Exam pattern', 'table+', (['Paper', 'What it tests', 'Questions · marks'], [
+        ('Paper I (common to all subjects)', 'Teaching and research aptitude: teaching, research, comprehension, communication, mathematical and logical reasoning, data interpretation, ICT, people–development–environment, higher education', '50 · 100'),
+        ('Paper II', 'The subject chosen by the candidate (for example Political Science, code 02)', '100 · 200'),
+        ('Total', 'One sitting of 3 hours, no break; 2 marks per question, no negative marking', '150 · 300')])),
+      ('What UGC NET qualifies you for', 'list', [
+        'Junior Research Fellowship (JRF) and appointment as Assistant Professor, or',
+        'appointment as Assistant Professor and admission to PhD, or',
+        'admission to PhD only — in Indian universities and colleges, depending on the category the candidate qualifies in.']),
+    ],
+    faqs=[
+      ('When is UGC NET December 2026?', 'From 14 to 19 December 2026, in computer-based mode, for 87 subjects; each candidate\'s date and shift are on the admit card.'),
+      ('Can I still apply for UGC NET December 2026?', 'No. Applications closed on 28 October 2026, and on 31 October 2026 with the late fee.'),
+      ('What is the UGC NET exam pattern?', 'Paper I (50 questions, 100 marks) and Paper II (100 questions, 200 marks) in one 3-hour sitting; every question carries 2 marks and there is no negative marking.'),
+      ('Is UGC NET Paper 1 the same for all subjects?', 'Yes. Paper I (Teaching and Research Aptitude) is common to every subject, so its previous papers help every candidate.'),
+      ('Where can I practise UGC NET previous papers?', 'On Learn with Anil: 12 Paper 1 shift papers and 11 Political Science papers from October 2022 to January 2026, in Hindi and English, with answers matched to NTA\'s final key and explanations.'),
+    ])
+ASOF_PAGE['ugc-net-december-2026-notification.html'] = '4 December 2026'
+
 NEW['uppsc-ro-aro-notification-2026.html'] = dict(   # Anil, 15 Nov 2026: UPPSC RO/ARO (apply till 26 November); facts from UPPSC's own advertisement A-4/E-1/2026, read on 16 Nov 2026
     exam='uppsc-ro-aro', board='UPPSC', site='uppsc.up.nic.in', crumb='UPPSC RO/ARO Notification 2026', faq_asof='16 November 2026',
     title='UPPSC RO/ARO Notification 2026: 501 Posts, Apply by 26 November, Age, Fee, Exam Pattern & Previous Papers | Learn with Anil',

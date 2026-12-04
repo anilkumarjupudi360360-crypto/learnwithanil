@@ -1,0 +1,584 @@
+# UGC NET December 2023: Paper I (General Paper on Teaching & Research Aptitude), held 11 December 2023, Shift 1 (computer-based test conducted by NTA).
+# Answers: NTA's final answer key matched by Question ID for 29 questions; the other 16 checked question by question by Learn with Anil. Explanations by Learn with Anil.
+# Left out: reading-comprehension passages (not reproduced).
+
+Q 1 | di | Data Interpretation
+Table-1 below shows the state-wise foreign investments (in Rs. crore) in the year 2022 and Table-2 shows the percentage (%) distribution of investments in different sectors for each state. Based on the data in the tables, answer the questions that follow.
+Table-1: State-wise Details of Foreign Investment
+State | Foreign Investment (in Rs. Crore)
+Rajasthan | 3120
+Madhya Pradesh (MP) | 3560
+Gujarat | 3940
+Tamil Nadu | 1380
+Andhra Pradesh (AP) | 1460
+Delhi | 1660
+Haryana | 3880
+Table-2: Sector-wise Distribution of invesment for each state
+Percentage (%) Distribution of Investment for each state in
+Defence | Telecom | Insurance | Pharmaceuticals | Construction | Others
+25.6% | 13.5% | 18.5% | 8.5% | 14.4% | 19.5%
+
+For which of the following pair of states, the ratio of foreign investment in Defence sector is 52 : 23?
+(1) Rajasthan, TN
+(2) Haryana, TN
+(3) MP, AP
+(4) MP. TN
+= 1
+~ The sector percentages are the same for every state, so the Defence ratio equals the ratio of total investments. Rajasthan : TN = 3120 : 1380 = 52 : 23 (dividing both by 60).
+
+Q 2 | di | Data Interpretation
+Table-1 below shows the state-wise foreign investments (in Rs. crore) in the year 2022 and Table-2 shows the percentage (%) distribution of investments in different sectors for each state. Based on the data in the tables, answer the questions that follow.
+Table-1: State-wise Details of Foreign Investment
+State | Foreign Investment (in Rs. Crore)
+Rajasthan | 3120
+Madhya Pradesh (MP) | 3560
+Gujarat | 3940
+Tamil Nadu | 1380
+Andhra Pradesh (AP) | 1460
+Delhi | 1660
+Haryana | 3880
+Table-2: Sector-wise Distribution of invesment for each state
+Percentage (%) Distribution of Investment for each state in
+Defence | Telecom | Insurance | Pharmaceuticals | Construction | Others
+25.6% | 13.5% | 18.5% | 8.5% | 14.4% | 19.5%
+
+The foreign investment in Insurance sector in Rajasthan is approximately _______% of the foreign investment in Construction sector in Haryana.
+(1) 101
+(2) 108
+(3) 107
+(4) 103
+= 4
+~ Insurance in Rajasthan = 18.5% of 3120 = 577.2; Construction in Haryana = 14.4% of 3880 = 558.72. 577.2/558.72 × 100 ≈ 103.3%, i.e. about 103%.
+
+Q 3 | di | Data Interpretation
+Table-1 below shows the state-wise foreign investments (in Rs. crore) in the year 2022 and Table-2 shows the percentage (%) distribution of investments in different sectors for each state. Based on the data in the tables, answer the questions that follow.
+Table-1: State-wise Details of Foreign Investment
+State | Foreign Investment (in Rs. Crore)
+Rajasthan | 3120
+Madhya Pradesh (MP) | 3560
+Gujarat | 3940
+Tamil Nadu | 1380
+Andhra Pradesh (AP) | 1460
+Delhi | 1660
+Haryana | 3880
+Table-2: Sector-wise Distribution of invesment for each state
+Percentage (%) Distribution of Investment for each state in
+Defence | Telecom | Insurance | Pharmaceuticals | Construction | Others
+25.6% | 13.5% | 18.5% | 8.5% | 14.4% | 19.5%
+
+The foreign investment in Pharmaceutical sector in AP is approximately _____% less than the foreign investment in Telecom sector in Delhi
+(1) 47.6
+(2) 44.6
+(3) 49.6
+(4) 45.8
+= 2
+~ Pharmaceuticals in AP = 8.5% of 1460 = 124.1; Telecom in Delhi = 13.5% of 1660 = 224.1. (224.1 − 124.1)/224.1 × 100 ≈ 44.6% less.
+
+Q 4 | di | Data Interpretation
+Table-1 below shows the state-wise foreign investments (in Rs. crore) in the year 2022 and Table-2 shows the percentage (%) distribution of investments in different sectors for each state. Based on the data in the tables, answer the questions that follow.
+Table-1: State-wise Details of Foreign Investment
+State | Foreign Investment (in Rs. Crore)
+Rajasthan | 3120
+Madhya Pradesh (MP) | 3560
+Gujarat | 3940
+Tamil Nadu | 1380
+Andhra Pradesh (AP) | 1460
+Delhi | 1660
+Haryana | 3880
+Table-2: Sector-wise Distribution of invesment for each state
+Percentage (%) Distribution of Investment for each state in
+Defence | Telecom | Insurance | Pharmaceuticals | Construction | Others
+25.6% | 13.5% | 18.5% | 8.5% | 14.4% | 19.5%
+
+What is the total foreign investment (in Rs. crore) in ‘Others’ sector in all the seven states together?
+(1) 3297
+(2) 3505
+(3) 3705
+(4) 3905
+= 3
+~ Total investment of the seven states = 19000 crore. 'Others' = 19.5% of 19000 = 3705 crore.
+
+Q 5 | di | Data Interpretation
+Table-1 below shows the state-wise foreign investments (in Rs. crore) in the year 2022 and Table-2 shows the percentage (%) distribution of investments in different sectors for each state. Based on the data in the tables, answer the questions that follow.
+Table-1: State-wise Details of Foreign Investment
+State | Foreign Investment (in Rs. Crore)
+Rajasthan | 3120
+Madhya Pradesh (MP) | 3560
+Gujarat | 3940
+Tamil Nadu | 1380
+Andhra Pradesh (AP) | 1460
+Delhi | 1660
+Haryana | 3880
+Table-2: Sector-wise Distribution of invesment for each state
+Percentage (%) Distribution of Investment for each state in
+Defence | Telecom | Insurance | Pharmaceuticals | Construction | Others
+25.6% | 13.5% | 18.5% | 8.5% | 14.4% | 19.5%
+
+What is the difference (in Rs. crore) between the foreign investment in Defence sector in Gujarat and in Construction and Insurance sectors together in MP?
+(1) 142.8
+(2) 184.4
+(3) 176.2
+(4) 162.6
+= 4
+~ Defence in Gujarat = 25.6% of 3940 = 1008.64; Construction + Insurance in MP = (14.4 + 18.5)% of 3560 = 1171.24. Difference = 1171.24 − 1008.64 = 162.6 crore.
+
+Q 6 | hes | Ancient & Modern Higher Learning
+In 1902 , in a telegram to Hamilton, who among the following proposed to appoint Indian Universities commission with six permanent members?
+(1) S.H. Wood
+(2) A. Abbott
+(3) Lord Curzon
+(4) Lord Macaulay
+= 3
+~ Viceroy Lord Curzon, after the Simla Educational Conference of 1901, appointed the Indian Universities Commission in 1902 under Sir Thomas Raleigh, communicating his proposal to Secretary of State Lord George Hamilton. Its recommendations led to the Indian Universities Act, 1904.
+
+Q 7 | res | Research: Meaning, Types & Methods
+Identify the characteristics of open ended questions in survery research:
+A. The questions suggest certain kinds of answer to the respondents.
+B. They are useful for exploring new areas.
+C. They are time consuming for interviewers to administer.
+Choose the correct answer from the options given below:
+(1) (A) and (B) only.
+(2) (B) and (C) only.
+(3) (A) and (C) only
+(4) (A), (B) and (C)
+= 2
+~ Open-ended questions let respondents answer in their own words, so they are useful for exploring new or little-known areas, but recording and probing answers takes interviewers more time. Suggesting particular answers (A) is a feature of closed-ended questions.
+
+Q 8 | mra | Arithmetic
+Two persons X and Y can do a piece of work in n days. If X alone can complete the work in (n + 3) days and Y alone can do the work in (n + 12) days, find the value of n
+(1) 6
+(2) 10
+(3) 7
+(4) 5
+= 1
+~ If X and Y together take n days and alone take (n + a) and (n + b) days, then n² = ab. Here n² = 3 × 12 = 36, so n = 6 (check: 1/9 + 1/18 = 1/6).
+
+Q 9 | mra | Number Series & Coding
+What number would replace question mark (?) in the series given below?
+1, 6, 18, 44, 98, 208, 430, ?
+(1) 638
+(2) 876
+(3) 896
+(4) 999
+= 2
+~ Each term is twice the previous term plus an even number increasing by 2: ×2+4, ×2+6, ×2+8, ×2+10, ×2+12, ×2+14. Next = 430 × 2 + 16 = 876.
+
+Q 10 | ict | Computers, Software & Digital Initiatives
+Given below are two statements:
+Statement (I): Edpuzzle is a tool used for mind mapping in education.
+Statement (II): Mindmeister is a tool used for creating interactive videos in education.
+In light of the above statements, choose the most appropriate answer from the options given below.
+(1) Both Statement (I) and Statement (II) are true.
+(2) Both Statement (I) and Statement (II) are false.
+(3) Statement (I) is true but Statement (II) is false.
+(4) Statement (I) is false but Statement (II) is true.
+= 2
+~ The descriptions are swapped: Edpuzzle is used to make interactive videos (adding questions and notes to videos), while MindMeister is an online mind-mapping tool. So both statements are false.
+
+Q 11 | lr | Arguments & Deduction
+If the statement "All trucks are polluting vehicles" is given as true, which of the following statements could be immediately inferred to be false?
+A. Some trucks are polluting vehicles.
+B. Some polluting vehicles are trucks.
+C. Some trucks are not polluting vehicles.
+D. No trucks are polluting vehicles.
+Choose the correct answer from the options given below:
+(1) (C) and (D) only.
+(2) (A) and (B) only.
+(3) (B) and (C) only.
+(4) (A) and (C) only.
+= 1
+~ 'All trucks are polluting vehicles' is an A proposition. If A is true, its contradictory O ('Some trucks are not polluting vehicles') and its contrary E ('No trucks are polluting vehicles') must be false; A and B (I and its converse) are true.
+
+Q 12 | com | Communication: Meaning, Types & Barriers
+Given below are two statements:
+Statement I: Communication media are neither neutral nor value free containers that carry information to different places.
+Statement II: No Communication technology has its own unique set of physical, technical, symbolic and environmental characteristics.
+In the light of the above statements, choose the correct answer from the options given below
+(1) Both Statement (I) and Statement (II) are true.
+(2) Both Statement (I) and Statement (II) are false.
+(3) Statement (I) is true but Statement (II) is false.
+(4) Statement (I) is false but Statement (II) is true.
+= 3
+~ Media are not neutral or value-free carriers; they shape the meaning of what they carry (McLuhan's 'the medium is the message'), so Statement I is true. Statement II is false because every communication technology does have its own unique physical, technical, symbolic and environmental characteristics.
+
+Q 13 | env | Pollution & Natural Resources
+Given below are two statements:
+Statement I: A nuclear power reactor is a system designed to sustain a fission chain reaction and extract useful energy.
+statement II: Light water reactors use ordinary water as the moderator.
+In light of the above statements, choose the most appropriate answer from the options given below.
+(1) Both Statement (I) and Statement (II) are true.
+(2) Both Statement (I) and Statement (II) are false.
+(3) Statement (I) is true but Statement (II) is false.
+(4) Statement (I) is false but Statement (II) is true.
+= 1
+~ A nuclear reactor is designed to sustain a controlled fission chain reaction and extract its heat as useful energy. Light water reactors (PWR, BWR) use ordinary water both as coolant and as moderator, so both statements are true.
+
+Q 14 | lr | Indian Logic (Pramanas)
+According to classical Indian school of logic which of the following are names of fallacies involving contradiction of the middle term by another middle term?
+A. Svarupāsiddha
+B. Badhita
+C. Vyapyatväsiddha
+D. Viruddha
+Choose the correct answer from the options given below:
+(1) (B) and (D) only.
+(2) (A) and (C) only.
+(3) (C) and (D) only
+(4) (C) only.
+= 1
+~ Among the hetvabhasas, Viruddha (contradictory middle, which proves the opposite of the conclusion) and Badhita (a middle whose conclusion is contradicted by another valid source of knowledge) are the fallacies of contradiction. Svarupasiddha and Vyapyatvasiddha are kinds of Asiddha (unproved middle), not contradiction.
+
+Q 15 | ict | ICT: Terms & Internet
+A Media Access Control (MAC) address refers to a number which uniquely identifies a device on the Internet and is usually made up ______ of bits.
+(1) 16
+(2) 32
+(3) 48
+(4) 128
+= 3
+~ A MAC address is a 48-bit (6-byte) hardware address burnt into a network interface card, usually written as 12 hexadecimal digits such as 00:1A:2B:3C:4D:5E.
+
+Q 16 | ict | Computers, Software & Digital Initiatives
+Which of the following statements about quantum computing are correct?
+A. Principles of quantum physics are applied in it.
+B. Quantum bits (qubits) are used as the information unit.
+C. Quantum Computers emit radiation fatal to humans/users.
+Choose the correct answer from the options given below:
+(1) (A) and (B) only.
+(2) (A) and (C) only.
+(3) (B) and (C) only.
+(4) (A), (B) and (C).
+= 1
+~ Quantum computing applies principles of quantum physics such as superposition and entanglement, and its basic unit of information is the qubit. Quantum computers do not emit radiation fatal to users, so C is wrong.
+
+Q 17 | com | Communication: Meaning, Types & Barriers
+According to the Hindu tradition, the purpose of good communication is to
+(1) create social groups
+(2) produce tasteful entertainment
+(3) make people seek enlightenment
+(4) offer an insight into materialism
+= 3
+~ In the Hindu (Indian) tradition, communication based on sadharanikaran aims at a shared experience (rasa) that leads beyond the material towards spiritual growth and ultimately liberation (moksha), i.e. enlightenment.
+
+Q 18 | lr | Arguments & Deduction
+Aman, while pointing towards a lady, said, "Her husband is the only son of my mother". How is the man related to the lady?
+(1) Husband
+(2) Son
+(3) Father-in-law
+(4) Brother-in-law
+= 1
+~ The only son of Aman's mother is Aman himself. So the lady's husband is Aman, i.e. the man is her husband.
+
+Q 19 | env | Pollution & Natural Resources
+Discovery of Ozone hole was first made over
+(1) Arctic
+(2) Equator
+(3) Antarctic
+(4) Tropics
+= 3
+~ The ozone hole was first reported over Antarctica in 1985 by Joseph Farman, Brian Gardiner and Jonathan Shanklin of the British Antarctic Survey.
+
+Q 20 | lr | Arguments & Deduction
+A girl walks straight in the opposite direction of the front door of her house. The front door of the house is facing towards south After walking for 50 meters, the girl turns to her left and walks 100 meters, thereafter the girl turns right and stops after walking for 100 meters. Which direction the girl is facing now?
+(1) North
+(2) South
+(3) North-West
+(4) North-east
+= 1
+~ The door faces south, so she walks north 50 m; turning left she walks west 100 m; turning right she walks north 100 m. She is therefore facing north.
+
+Q 21 | env | Pollution & Natural Resources
+What is the correct increasing order of prescribed limits for following pollutants on 24 hours basis in residential areas by CPCB?
+A. Suspended Particulate Matter (SPM)
+B. Respirable Suspended Particulate Matter (RSPM)
+C. Lead (pb)
+D. Ammonia (NH3)
+Choose the correct answer from the option given below:
+(1) (A), (B), (C), (D).
+(2) (B), (A), (C), (D).
+(3) (C), (D), (B), (A).
+(4) (C), (B), (A), (D).
+= 4
+~ Under CPCB's ambient air quality standards (24-hour, residential), the limits are roughly Lead 1 µg/m³, RSPM 100 µg/m³, SPM 200 µg/m³ and Ammonia 400 µg/m³. So the increasing order is C, B, A, D.
+
+Q 22 | mra | Number Series & Coding
+In a certain coding language:
+a) 'AMAN' is coded as 29
+b) 'RAMAN’ is coded as 47
+How 'SHAM' will be coded in that language?
+(1) 43
+(2) 28
+(3) 41
+(4) 37
+= 3
+~ Each word is coded as the sum of the alphabet positions of its letters: AMAN = 1+13+1+14 = 29, RAMAN = 18+1+13+1+14 = 47. So SHAM = 19+8+1+13 = 41.
+
+Q 23 | hes | Ancient & Modern Higher Learning
+The Indian university Act, 1904, was passed during the period of _____ asviceroy.
+(1) Lord wellesly
+(2) Lord Ripon
+(3) Lord Curzon
+(4) Lord Chelmsford
+= 3
+~ The Indian Universities Act, 1904 was passed when Lord Curzon was Viceroy (1899–1905), on the basis of the Raleigh Commission (1902). It increased government control over universities.
+
+Q 24 | res | Research: Meaning, Types & Methods
+Which among the following types of variables can NOT be rank ordered?
+(1) nominal
+(2) ordinal
+(3) interval
+(4) ratio
+= 1
+~ Nominal variables only name or classify categories (e.g. gender, religion) and have no inherent order. Ordinal, interval and ratio variables can all be ranked.
+
+Q 25 | hes | Institutions, Policies & Governance
+Which of the following autonomous scientific institutions come under the financial umbrella of the Department of Science and Technology?
+A. Bose Institute, Kolkata.
+B. Agarkar Research Institute, Pune
+C. Raman Research Institute, Bangalore.
+D. Wadia Institute of Himalayan Geology, Dehradun.
+E. Indian Council of Astrological science, Banglore.
+Choose the correct answer from the options given below.
+(1) (A), (B) and (E) only.
+(2) (B), (D) and (E) only.
+(3) (C), (D) and (E) only
+(4) (A), (B), (C) and (D) only.
+= 4
+~ Bose Institute (Kolkata), Agharkar Research Institute (Pune), Raman Research Institute (Bengaluru) and Wadia Institute of Himalayan Geology (Dehradun) are autonomous institutions funded by the Department of Science and Technology. There is no DST body called the 'Indian Council of Astrological Science'.
+
+Q 26 | res | Steps of Research & Thesis Writing
+Given below are two statements:
+Statement (I): In a reference written in APA style, the first name of an author is written first.
+Statement (II): In a reference written in APA style, the year of the publication is written after the page number.
+In light of the above statements, choose the most appropriate answer from the options given below.
+(1) Both Statement (I) and Statement (II) are true.
+(2) Both Statement (I) and Statement (II) are false.
+(3) Statement (I) is true but Statement (II) is false.
+(4) Statement (I) is false but Statement (II) is true.
+= 2
+~ In APA style the author's surname comes first, followed by initials, and the year of publication is given in brackets right after the author's name, not after the page numbers. So both statements are false.
+
+Q 27 | com | Communication: Meaning, Types & Barriers
+Which of the following are true in the case of metacommunication?
+(A). It is intentional.
+(B). It is not always intentional.
+(C). It often takes place spontaneously.
+(D). It can modify itself.
+(E). It decontextualises itself.
+Choose the correct answer from the options given below:
+(1) (A), (B) and (C) only.
+(2) (B), (C) and (D) only.
+(3) (C), (D) and (E) only.
+(4) (A), (D) and (E) only.
+= 2
+~ Metacommunication is the message about the message, carried by tone, gestures and context; it is not always intentional, often occurs spontaneously, and can modify (qualify) itself and the main message. It depends on context rather than decontextualising itself.
+
+Q 28 | tap | Teaching Methods & Support Systems
+Which of the following is not a benefit of Mind Mapping?
+(1) Improving memory retention
+(2) Enhancing creativity and problem solving skills
+(3) Reducing stress and anxiety
+(4) Making information more difficult to comprehend
+= 4
+~ Mind mapping organises ideas visually around a central concept, which aids memory, creativity, problem solving and reduces study stress. It makes information easier, not more difficult, to comprehend.
+
+Q 29 | lr | Arguments & Deduction
+Which of the following statements is equivalent to the statement- "Some non-realists are not non-philosophers."?
+(1) Some philosophers are not realists
+(2) No philosophers are realists.
+(3) Some realists are philosophers.
+(4) Some philosophers are realists.
+= 1
+~ Obvert the O proposition: 'Some non-realists are philosophers'. Convert it: 'Some philosophers are non-realists'. Obvert again: 'Some philosophers are not realists'.
+
+Q 30 | ict | Computers, Software & Digital Initiatives
+Which VLOOKUP in MS-EXCEL, when entered into cell L2 and then dragged to cell L5, returns the average number of calls for representative IDs listed in coloumn J?
+- | A | B | C | J | K | L
+1 | Representative ID Number | Avg. Call Length (Mins.) | Avg. Number of calls | Representative ID Number | Hire Date | Avg. Number of calls
+2 | 41186 | 9.3 | 139.2 | 44389 | 9/29/19 | -
+3 | 41888 | 6.1 | 132.4 | 41888 | 9/24/19 | -
+4 | 42434 | 7.5 | 129.5 | 42886 | 6/10/15 | -
+5 | 42886 | 8.3 | 136.0 | 41186 | 11/17/19 | -
+6 | 43027 | 4.9 | 126.9 | - | - | -
+7 | 44389 | 7.0 | 108.8 | - | - | -
+(1) =VLOOKUP (A2, J2:L5, 1,FALSE)
+(2) =VLOOKUP (J2, A$2:C$7, 1,FALSE)
+(3) =VLOOKUP (J2, A$2:C$7, 3, FALSE)
+(4) =VLOOKUP (J2, A2:C7, 3, FALSE)
+= 3
+~ The lookup value is the ID in J2, the table is A2:C7 with rows locked by $ so it does not shift when dragged down, and 'Avg. Number of calls' is the 3rd column of that table; FALSE asks for an exact match. Hence =VLOOKUP(J2, A$2:C$7, 3, FALSE).
+
+Q 31 | com | Communication: Meaning, Types & Barriers
+The maximum amount of information sent over a channel within a specific period of time reflects
+(1) Communication process
+(2) Information overload
+(3) Transmission barriers
+(4) Channel capacity
+= 4
+~ Channel capacity is the maximum amount of information a channel can carry in a given time (Shannon's concept, measured in bits per second).
+
+Q 32 | res | Research: Meaning, Types & Methods
+Match List I and List II
+List I (Types of Research / Study) | List II (Description)
+(A) | Basic Research | (I) | Invesgations meant to discover whether variables covary
+(B) | Correlational Research | (II) | An indepth study of a single or a few individuals to see how changes affect the person's behaviour
+(C) | Case study | (III) | A group of participants is observed and measured over time
+(D) | Longitudinal study | (IV) | A study / research that tests or expands on theory
+Choose the correct answer from the options given below:
+(1) A - II, B - IV, C - I, D - III
+(2) A - IV, B - I, C - II, D - III
+(3) A - III, B - I, C - II, D - IV
+(4) A - III, B - IV, C - I, D - II
+= 2
+~ A–IV: basic research tests or expands theory. B–I: correlational research checks whether variables covary. C–II: a case study is an in-depth study of one or a few individuals. D–III: a longitudinal study observes the same group over time.
+
+Q 33 | lr | Arguments & Deduction
+"No one has been ever able to prove that Glaciers in the arctic region are melting because of Global warming. Therefore, glaciers in the arctic region must be melting on their own." Which fallacy is committed in the above statement?
+(1) Fallacy of Accident
+(2) Slippery Slope
+(3) Hasty Generalisation
+(4) Appeal to Ignorance
+= 4
+~ The argument concludes that a claim is true merely because its opposite has not been proved. This is the fallacy of appeal to ignorance (argumentum ad ignorantiam).
+
+Q 34 | res | Research Ethics
+According to UGC regulations 2018 on plagiarism, level 3 plagiarism refers to similarities
+(1) above 60%
+(2) below 10%
+(3) above 10% to 30%
+(4) above 40% to 60%
+= 1
+~ The UGC (Promotion of Academic Integrity and Prevention of Plagiarism in HEIs) Regulations, 2018 define Level 0 up to 10%, Level 1 above 10–40%, Level 2 above 40–60% and Level 3 above 60% similarity.
+
+Q 35 | hes | Ancient & Modern Higher Learning
+Who among the following opposed the implementation of western system of education in India?
+(1) William Adam
+(2) Lord Canning
+(3) Mrs. Annie Besant
+(4) BL. Rice
+= 3
+~ Annie Besant criticised the purely western, denationalising system of education and championed national education rooted in Indian culture, founding the Central Hindu College at Banaras (1898). The others were associated with surveying or running the colonial system.
+
+Q 36 | ict | Computers, Software & Digital Initiatives
+Which of the following facilities are available in word-processing software such as MS-WORD?
+A. Find and Replace
+B. Mail Merge
+C. Spell check and thesaurus
+D. Automatic Recalculation
+Choose the correct answer from the options given below:
+(1) (A), (B) and (C) only.
+(2) (B) and (C) only.
+(3) (C) and (D) only
+(4) (A), (B) and (D) only.
+= 1
+~ MS-Word offers Find and Replace, Mail Merge, and spell check with thesaurus. Automatic recalculation of formulas is a spreadsheet (MS-Excel) feature.
+
+Q 37 | com | Communication: Meaning, Types & Barriers
+Given below are two statements:
+statement I: In the modern day world, language is an effective instrument of communication.
+statement II: The Buddhists regard language as an important social practice.
+In light of the above statements, choose the most appropriate answer from the options given below.
+(1) Both Statement (I) and Statement (II) are true.
+(2) Both Statement (I) and Statement (II) are false.
+(3) Statement (I) is true but Statement (II) is false.
+(4) Statement (I) is false but Statement (II) is true.
+= 1
+~ Language remains the most effective instrument of communication today. In Buddhist thought language is seen as a conventional social practice (vyavahara) used for right speech and teaching, so both statements are true.
+
+Q 38 | tap | Teaching: Concepts & Levels
+Which of the following is not the objective of teaching?
+(1) To help students to become better thinkers
+(2) To facilitate the development of problem solving ability among students.
+(3) To follow a rigid teaching plan
+(4) To help learner, adjust his perceptions to reality, attaining harmony between internal and external experiences
+= 3
+~ Teaching aims to develop thinking, problem-solving and adjustment of the learner to reality. Following a rigid plan is not an objective; good teaching is flexible and responsive to learners.
+
+Q 39 | tap | Learner Characteristics
+Which of the following are not the characteristics of Adolescent learners?
+A. They have uniformity in their physical development.
+B. They have stable self-concepts.
+C. They often experience mood swings and emotional turmoil.
+D. They have high hopes and aspirations for their future.
+E. They have increased peer group pressure.
+Choose the correct answer from the options given below:
+(1) A, C, D and E only
+(2) C and D only
+(3) B, C and E only
+(4) A and B only
+= 4
+~ Adolescents grow at very different rates, so physical development is not uniform, and their self-concept is still forming and unstable. Mood swings, high aspirations and peer pressure are typical traits, so A and B are not characteristics.
+
+Q 40 | env | Pollution & Natural Resources
+Given below are two statements:
+Statement I: Composting is aerobic degradation of organic materials under controlled conditions, yielding a marketable manure.
+Statement II: In such composts, concentrations of key nutrients such as nitrogen, phosphorous and potassium are sufficient enough to compete with commercial fertilizers.
+In light of the above statements, choose the most appropriate answer from the options given below.
+(1) Both Statement (I) and Statement (II) are true.
+(2) Both Statement (1) and Statement (II) are false.
+(3) Statement (I) is true but Statement (II) is false.
+(4) Statement (I) is false but Statement (II) is true.
+= 3
+~ Composting is controlled aerobic decomposition of organic matter that yields usable manure, so Statement I is true. Compost improves soil but its N, P and K concentrations are low compared with chemical fertilizers, so Statement II is false.
+
+Q 41 | hes | Ancient & Modern Higher Learning
+Who among the following are said to have had their education at Takshashilla?
+A. Sri Chaitanya
+B. Panini
+C. Nagarjuna
+D. Chanakya
+Choose the correct answer from the options given below:
+(1) (A) and (C) only.
+(2) (B), (C) and (D) only.
+(3) (A), (B) and (C) only.
+(4) (B) and (D) only.
+= 4
+~ Tradition holds that the grammarian Panini (author of the Ashtadhyayi) and Chanakya (Kautilya, author of the Arthashastra) studied at Takshashila. Nagarjuna is associated with Nalanda/Amaravati, and Sri Chaitanya with Navadvipa in the 15th–16th century.
+
+Q 42 | env | Pollution & Natural Resources
+When a water body is deficient in nutrients, it is known as
+(1) Oligotrophic
+(2) Eutrophic
+(3) Mesotrophic
+(4) Dystrophic
+= 1,4
+~ Oligotrophic water bodies are poor in nutrients, clear and rich in oxygen. Eutrophic ones are nutrient-rich and mesotrophic ones are intermediate.
+
+Q 43 | ict | Computers, Software & Digital Initiatives
+Which of the following are the National coordinators for the production of best quality content in SWAYAM?
+(A). NCTE
+(B). AICTE
+(C). IGNOU
+(D). UGC
+(E). CEC
+Choose the correct answer from the options given below:
+(1) (A), (B), (D) and (E) only.
+(2) (B), (C), (D) and (E) only.
+(3) (B) and (C) only
+(4) (A) and (D) only.
+= 2
+~ SWAYAM's national coordinators include AICTE, NPTEL, UGC, CEC, IGNOU, NCERT, NIOS, IIM Bangalore and NITTTR. NCTE is not one of them, so B, C, D and E are correct.
+
+Q 44 | lr | Arguments & Deduction
+Which of the following statements are so related that if one of them is false, the other must be true, even though both of them can be true?
+A. Some cars are e-vehicles.
+B. Some cars are not e-vehicles
+C. No cars are e-vehicles.
+D. All cars are e-vehicles.
+Choose the correct answer from the options given below.
+(1) (A) and (B) only.
+(2) (B) and (C) only.
+(3) (A) and (C) only.
+(4) (C) and (D) only.
+= 1
+~ Statements A (I) and B (O) are sub-contraries: they cannot both be false, so if one is false the other must be true, yet both can be true together.
+
+Q 45 | ict | ICT: Terms & Internet
+Given below are two statements:
+statement I: Denial-of-Service (DoS) attack is the large number of requests sent at the same time to the web server, thereby causing the server to crash.
+statement II: Virus is a self-replicating malicious software causing computer to run slowly.
+In light of the above statements, choose the most appropriate answer from the options given below.
+(1) Both Statement (I) and Statement (II) are true.
+(2) Both Statement (I) and Statement (II) are false.
+(3) Statement (I) is true but Statement (II) is false.
+(4) Statement (I) is false but Statement (II) is true.
+= 1
+~ A DoS attack floods a server with a large number of requests at once so that it slows down or crashes. A virus is self-replicating malicious code that spreads by attaching to files and can slow the computer, so both statements are true.

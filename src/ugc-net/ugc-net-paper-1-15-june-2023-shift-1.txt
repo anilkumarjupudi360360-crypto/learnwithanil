@@ -1,0 +1,549 @@
+# UGC NET June 2023: Paper I (General Paper on Teaching & Research Aptitude), held 15 June 2023, Shift 1 (computer-based test conducted by NTA).
+# Answers: NTA's final answer key matched by Question ID for 30 questions; the other 15 checked question by question by Learn with Anil. Explanations by Learn with Anil.
+# Left out: reading-comprehension passages (not reproduced).
+
+Q 1 | di | Data Interpretation
+The following table shows the percentage (%) distribution of children in five different villages (V1 to V5) and percentage (%) distribution of children attending school from these five villages. Total number of children in all the five villages is 5800 and total number of children attending school from these five villages is 3600. Based on the data in the table, answer the questions that follow:
+Village - wise percentage distribution of children
+Village | Percentage Distribution of
+Number of children (5800) | Number of children attending school (3600)
+V₁ | 16% | 15%
+V₂ | 24% | 28%
+V₃ | 11% | 14%
+V₄ | 18% | 21%
+V₅ | 31% | 22%
+
+What is the average number of children who do not attend school from village V2, V3 and V5 together?
+(1) 512
+(2) 508
+(3) 540
+(4) 532
+= 2
+~ Non-attenders = total children − attenders. V2: 1392−1008=384; V3: 638−504=134; V5: 1798−792=1006. Sum = 1524, so average = 1524/3 = 508.
+
+Q 2 | di | Data Interpretation
+The following table shows the percentage (%) distribution of children in five different villages (V1 to V5) and percentage (%) distribution of children attending school from these five villages. Total number of children in all the five villages is 5800 and total number of children attending school from these five villages is 3600. Based on the data in the table, answer the questions that follow:
+Village - wise percentage distribution of children
+Village | Percentage Distribution of
+Number of children (5800) | Number of children attending school (3600)
+V₁ | 16% | 15%
+V₂ | 24% | 28%
+V₃ | 11% | 14%
+V₄ | 18% | 21%
+V₅ | 31% | 22%
+
+What is the ratio of the total number of children from village V4 to the number of children attending school from the same village?
+(1) 22 ∶ 21
+(2) 29 ∶ 28
+(3) 29 ∶ 21
+(4) 31 ∶ 23
+= 3
+~ V4 total children = 18% of 5800 = 1044; V4 children attending school = 21% of 3600 = 756. Ratio 1044:756 = 29:21.
+
+Q 3 | di | Data Interpretation
+The following table shows the percentage (%) distribution of children in five different villages (V1 to V5) and percentage (%) distribution of children attending school from these five villages. Total number of children in all the five villages is 5800 and total number of children attending school from these five villages is 3600. Based on the data in the table, answer the questions that follow:
+Village - wise percentage distribution of children
+Village | Percentage Distribution of
+Number of children (5800) | Number of children attending school (3600)
+V₁ | 16% | 15%
+V₂ | 24% | 28%
+V₃ | 11% | 14%
+V₄ | 18% | 21%
+V₅ | 31% | 22%
+
+The total number of children from the village V4 and V5 together is approximately ____________ % more than the total number of children who do not attend school from the same two villages.
+(1) 118
+(2) 124
+(3) 122
+(4) 120
+= 4
+~ V4+V5 total = 1044+1798 = 2842; non-attenders = (1044−756)+(1798−792) = 288+1006 = 1294. (2842−1294)/1294 × 100 ≈ 119.6% ≈ 120% more.
+
+Q 4 | di | Data Interpretation
+The following table shows the percentage (%) distribution of children in five different villages (V1 to V5) and percentage (%) distribution of children attending school from these five villages. Total number of children in all the five villages is 5800 and total number of children attending school from these five villages is 3600. Based on the data in the table, answer the questions that follow:
+Village - wise percentage distribution of children
+Village | Percentage Distribution of
+Number of children (5800) | Number of children attending school (3600)
+V₁ | 16% | 15%
+V₂ | 24% | 28%
+V₃ | 11% | 14%
+V₄ | 18% | 21%
+V₅ | 31% | 22%
+
+What is the total number of children who do not attend school from the village V2 and V3 together?
+(1) 528
+(2) 508
+(3) 518
+(4) 628
+= 3
+~ V2: 24% of 5800 − 28% of 3600 = 1392−1008 = 384; V3: 11% of 5800 − 14% of 3600 = 638−504 = 134. Total = 384+134 = 518.
+
+Q 5 | di | Data Interpretation
+The following table shows the percentage (%) distribution of children in five different villages (V1 to V5) and percentage (%) distribution of children attending school from these five villages. Total number of children in all the five villages is 5800 and total number of children attending school from these five villages is 3600. Based on the data in the table, answer the questions that follow:
+Village - wise percentage distribution of children
+Village | Percentage Distribution of
+Number of children (5800) | Number of children attending school (3600)
+V₁ | 16% | 15%
+V₂ | 24% | 28%
+V₃ | 11% | 14%
+V₄ | 18% | 21%
+V₅ | 31% | 22%
+
+The number of children attending school from village V1 is approximately __________ % of the total number of children from that village.
+(1) 58
+(2) 60
+(3) 53
+(4) 54
+= 1
+~ V1 attenders = 15% of 3600 = 540; V1 total = 16% of 5800 = 928. 540/928 × 100 ≈ 58.2% ≈ 58%.
+
+Q 6 | lr | Arguments & Deduction
+If the statement "All saints and materialists" is given as true which of the following statements could be inferred to be true?
+(1) No saints are materialists.
+(2) Some saints are materialists.
+(3) Some saints are not materialists.
+(4) Some materialists are not saints.
+= 2
+~ Read as the A proposition 'All saints are materialists'. By subalternation, if the universal affirmative (A) is true, its subaltern particular affirmative (I) 'Some saints are materialists' must also be true.
+
+Q 7 | ict | Computers, Software & Digital Initiatives
+Which of the following ICT tools are associated with mind mapping?
+A. Mindmeister
+B. X-mind
+C. C-map
+D. Screen casto-matic
+E. Adobephotoshop
+Choose the correct answer from the options given below:
+(1) B and D only
+(2) A, B and C only
+(3) A, C and E only
+(4) D and E only
+= 2
+~ MindMeister, XMind and CmapTools (C-map) are tools for creating mind maps and concept maps. Screencast-O-Matic is a screen-recording tool and Adobe Photoshop is an image editor.
+
+Q 8 | lr | Arguments & Deduction
+Which of the following statements are so related that they cannot both be false, though they can both be true?
+A. Some saints are materialists.
+B. All saints are materialists.
+C. No saints are materialists.
+D. Some saints are not materialists.
+Choose the correct answer from the options given below:
+(1) A and C only
+(2) A and D only
+(3) C and D only
+(4) B and D only
+= 2
+~ Statements that cannot both be false but can both be true are subcontraries: the I proposition (A: 'Some saints are materialists') and the O proposition (D: 'Some saints are not materialists').
+
+Q 9 | ict | ICT: Terms & Internet
+Which of the following pair of acronym and its expansion is incorrectly matched?
+(1) GPS - Global Positioning System
+(2) GSM - Global System for Management
+(3) SIM - Subscriber Identity Module
+(4) Wimax - Worldwide Interoperability for Microwave Access
+= 2
+~ GSM stands for Global System for Mobile communications, not 'Global System for Management'. The other three expansions are correct.
+
+Q 10 | res | Research: Meaning, Types & Methods
+If you want to conclude that a given variable has a causal relation with a second variable, you have to be able to rule out other possible causal variables. The principle of causation involved here is the -
+(1) Causal ambiguity rule
+(2) Temporal precedence rule
+(3) Covariance rule
+(4) Internal validity rule
+= 4
+~ To claim causation one must show covariation, temporal precedence and the elimination of rival explanations; ruling out other possible causal variables is the internal validity requirement.
+
+Q 11 | env | Disasters & Environmental Agreements
+The latest amendment to Montreal protocol is -
+(1) Kigali Amendment
+(2) Nairobi Amendment
+(3) Copenhagen Amendment
+(4) Bangkok Amendment
+= 1
+~ The Kigali Amendment (2016) is the latest amendment to the Montreal Protocol; it provides for the phase-down of hydrofluorocarbons (HFCs).
+
+Q 12 | lr | Arguments & Deduction
+"Of course, XYZ political party is going to sweep the polls in the coming elections. Everybody is saying so". Which informal fallacy is committed in the above statement?
+(1) Appeal to Emotion
+(2) Begging the Question
+(3) Slippery slope
+(4) Appeal to Majority
+= 4
+~ The conclusion is supported only by the claim that 'everybody is saying so', i.e. by popular belief. This is the appeal to majority (bandwagon, argumentum ad populum).
+
+Q 13 | com | Communication: Meaning, Types & Barriers
+Which of the following are the distinguishable features of the Buddhist concept of communication?
+A. Unidirectional
+B. Process-oriented
+C. Competitiveness
+D. Creation of meaning
+E. Behaviour-centred
+Choose the correct answer from the options given below:
+(1) A, B, C only
+(2) B, C, D only
+(3) C, D, E only
+(4) B, D, E only
+= 4
+~ The Buddhist view treats communication as a process-oriented, behaviour-centred activity in which meaning is created jointly by the participants. It is not unidirectional or competitive.
+
+Q 14 | res | Research: Meaning, Types & Methods
+Given below are two statements :
+Statement I: Content analysis is an approach to the analysis of documents and texts that seeks to analyze them in qualitative terms.
+Statement II: Content analysis is a very transparent research method.
+In light of the above statements, choose the correct answer from the options given below:
+(1) Both Statement I and Statement II are true
+(2) Both Statement I and Statement II are false
+(3) Statement I is true but Statement II is false
+(4) Statement I is false but Statement II is true
+= 4
+~ Statement I is false: content analysis (in Bryman's definition) seeks to quantify content in terms of predetermined categories, not to analyse it qualitatively. Statement II is true: because its coding scheme and procedures are explicit, it is a very transparent method that is easy to replicate.
+
+Q 15 | hes | Ancient & Modern Higher Learning
+What were the important observations of Education Commission (Pre-Independence) 1882-83 ?
+A. There is a need to replace the despatch of 1854.
+B. It is necessary to refashion the general working of Indian universities
+C. There is also a need for local governments to extend the facilities of general education.
+D. It is important to fund each college depanding upon staff strength, maintenance expenses and locality requirements
+E. Special grants should be made available to improve the infrastructure of colleges.
+Choose the correct answer from the options given below:
+(1) A, B, C only
+(2) B, C, D only
+(3) C, D, E only
+(4) A, D, E only
+= 3
+~ The Hunter Commission (1882-83) asked local governments to extend facilities of general education. It also recommended grants-in-aid to colleges based on staff strength, expenditure and local needs, and special grants for buildings, libraries and equipment. It did not seek to replace the 1854 Despatch or to refashion the universities.
+
+Q 16 | ict | Computers, Software & Digital Initiatives
+In swayamprabha, channel no - 08 (Physical sciences. Mathematics, Physics, Chemistry and related subjects) is named as -
+(1) Vageesh
+(2) Saaraswat
+(3) Aryabhatt
+(4) Prabandhan
+= 3
+~ SWAYAM PRABHA is a group of DTH educational channels in which each channel has a name. Channel 08, covering physical sciences (mathematics, physics, chemistry and related subjects), is named 'Aryabhatt'.
+
+Q 17 | hes | Institutions, Policies & Governance
+Given below are two statements: One is lebelled as Assertion A and the other is labelled as Reason R.
+Assertion A: It is expected that a maningful partnership will be formed between the states and the union Government in managing Education.
+Reason R: Education is concurrent subject as per the constitutional amendment of 1976.
+In the light of the above statements, choose the correct answer from the options given below:
+(1) Both A and R are true and R is the correct explanation of A
+(2) Both A and R are true but R is not the correct explanation of A
+(3) A is true but R is false
+(4) A is false but R is true
+= 1
+~ The 42nd Constitutional Amendment (1976) moved education from the State List to the Concurrent List. Because both the Union and the states can now legislate on it, a meaningful partnership between them is expected. So R correctly explains A.
+
+Q 18 | com | Mass Media & Society
+Given below are two statements.
+Statement I: The study of the mass communication process is characterized by a macroscopic view of messages.
+Statement II: Semiology seeks a microscopic view of deconstructing messages.
+In light of the above statements, choose the correct answer from the options given below:
+(1) Both Statement I and Statement II are true
+(2) Both Statement I and Statement II are false
+(3) Statement I is true but Statement II is false
+(4) Statement I is false but Statement II is true
+= 1
+~ Mass communication studies look at messages at the macro level, in terms of their flow through society, institutions and effects. Semiology takes a micro view and deconstructs individual messages into signs, signifiers and codes. Both statements are true.
+
+Q 19 | com | Mass Media & Society
+In films, close-ups are termed as -
+(1) Pro-active paradigms
+(2) Static paradigms
+(3) Visual paradigms
+(4) Altered paradigms
+= 3
+~ In the semiotics of film, choices of shot such as the close-up are selections from a set of possible visual alternatives. They are therefore called visual paradigms, and the order in which shots are combined forms the syntagm.
+
+Q 20 | di | Data Interpretation
+Which of the following diagrams would be useful in depicting the median value in the data?
+(1) Bar chart
+(2) Box plot
+(3) Pie chart
+(4) Scatter plot
+= 2
+~ A box plot (box-and-whisker diagram) draws the median as a line inside the box, along with the quartiles and the range. Bar, pie and scatter charts do not show the median directly.
+
+Q 21 | ict | Computers, Software & Digital Initiatives
+One component of the internal memory of a computer is Random Access Memory (RAM). Which of the following statements are correct about characteristics of RAM?
+A. RAM can be read from and written to
+B. RAM is volatile memory
+C. RAM is temporary storage
+D. Modern PCs typically have from 2TB upto 32 TB of RAM
+Choose the correct answer from the options given below:
+(1) C and D only
+(2) A, B and C only
+(3) A and B only
+(4) A, B, C and D
+= 2
+~ RAM can be both read and written, and it is volatile, temporary storage that loses its contents when the power goes off. Statement D is wrong because PCs typically have a few GB of RAM (e.g. 4-32 GB), not terabytes.
+
+Q 22 | com | Mass Media & Society
+The audiences of digital media are affected by
+(1) Limited geographical area
+(2) Fragmentation
+(3) Passive messages
+(4) Identity - crisis
+= 2
+~ Digital media offer countless channels, platforms and niche content, so their audiences are split into many small groups. This fragmentation of audiences is the main way digital media affect them.
+
+Q 23 | tap | Evaluation Systems
+Which of the following is an example of innovative approach to evaluation systems?
+(1) Norm - referenced testing
+(2) Peer Evaluation
+(3) Standardized testing
+(4) Traditional grading
+= 2
+~ In peer evaluation, learners assess each other's work. This makes them active participants in evaluation and is an innovative approach. Norm-referenced testing, standardised testing and traditional grading are conventional methods.
+
+Q 24 | mra | Number Series & Coding
+In a certain coding language. 'KANPUR' is coded as 'JZMOTQ'. How 'MUMBAI' will be coded in that language?
+(1) LTLAZH
+(2) NVNZBH
+(3) NVNCBH
+(4) LTLZBH
+= 1
+~ Each letter is replaced by the one before it: K→J, A→Z, N→M, P→O, U→T, R→Q. So MUMBAI → LTLAZH.
+
+Q 25 | res | Steps of Research & Thesis Writing
+Given below are two statements :
+Statement I: Review of literature helps the researcher with the interpretation of his/her findings.
+Statement II: Review of literature is not of any help in learning different theoretical and methodological approaches to your research area.
+In the light of the above statements, choose the correct answer from the options given below :
+(1) Both Statement I and Statement II are true
+(2) Both Statement I and Statement II are false
+(3) Statement I is true but Statement II is false
+(4) Statement I is false but Statement II is true
+= 3
+~ A literature review helps the researcher interpret and position his/her findings against earlier work, so Statement I is true. It also introduces the theoretical and methodological approaches used in the area, so Statement II is false.
+
+Q 26 | ict | Computers, Software & Digital Initiatives
+What does the following MS-EXCEL formula do ?
+· = SUM (Sheet1 : Sheet4!D18)
+(1) It adds data from all D18 cells in sheet1, sheet2, sheet3 and sheet4
+(2) It adds data from cell D18 of sheet1 and cell D18 of Sheet4
+(3) It adds all data in the range A1 : D18 in sheet1, sheet2, sheet3 and sheet4
+(4) It adds data from cell A1 of Sheet1 and cell D18 of Sheet4
+= 1
+~ Sheet1:Sheet4!D18 is a 3-D reference: it refers to cell D18 on every sheet from Sheet1 to Sheet4. The formula therefore adds D18 of sheets 1, 2, 3 and 4.
+
+Q 27 | hes | Ancient & Modern Higher Learning
+Match List I with List II
+LIST - I (Authority/Viceroy) | LIST - II (Commission Chairman)
+A. | Lord Ripon | I. | Sarvapalli Radhakrishan
+B. | Lord Curzon | II. | Thomas Babington Macaulay
+C. | William Bentinck | III. | W. W. Hunter
+D. | Government of India | IV. | T. Raleigh
+Choose the correct answer from the options given below:
+(1) A - II, B - III, C - I, D - IV
+(2) A - I, B - II, C - IV, D - III
+(3) A - III, B - IV, C - II, D - I
+(4) A - IV, B - II, C - III, D - I
+= 3
+~ Lord Ripon appointed the Indian Education Commission (1882) under W. W. Hunter, and Lord Curzon appointed the Indian Universities Commission (1902) under Thomas Raleigh. Macaulay's Minute (1835) was adopted under William Bentinck. The Government of India set up the University Education Commission (1948-49) under S. Radhakrishnan. So A-III, B-IV, C-II, D-I.
+
+Q 28 | com | Communication: Meaning, Types & Barriers
+Given below are two statements:
+Statement I: The words - communication, community and communion are etymologically related.
+Statement II: As human society developed more and more simple systems of communication emerged.
+In the light of the above statements, choose the correct answer from the options given below:
+(1) Both Statement I and Statement II are true
+(2) Both Statement I and Statement II are false
+(3) Statement I is true but Statement II is false
+(4) Statement I is false but Statement II is true
+= 3
+~ 'Communication', 'community' and 'communion' all come from the Latin 'communis' (common), so Statement I is true. As human society developed, communication systems became more complex, not simpler, so Statement II is false.
+
+Q 29 | lr | Arguments & Deduction
+A girl walks 12 kms south from her house, turns left and walks 26 kms, again turns left and walks 37 kms. Again she turns right and walks 6 kms to reach her office. In which direction is the office of the girl from her house?
+(1) South-East
+(2) South
+(3) North-East
+(4) South-west
+= 3
+~ Taking the house as (0,0): 12 km south → (0,−12); a left turn means east, 26 km → (26,−12); a left turn means north, 37 km → (26,25); a right turn means east, 6 km → (32,25). The office is 32 km east and 25 km north of the house, i.e. north-east.
+
+Q 30 | env | Pollution & Natural Resources
+Ozone layer which protects us from harmful ultraviolet radiations is situated in
+(1) Troposphere
+(2) Stratosphere
+(3) Mesosphere
+(4) Ionosphere
+= 2
+~ The ozone layer that absorbs harmful UV-B radiation lies in the stratosphere, about 15-35 km above the Earth's surface.
+
+Q 31 | lr | Indian Logic (Pramanas)
+"All things are visible, because they are knowable." which fallacy is committed in the above statement according to Classical Indian School of Logic (Nyaya)
+(1) Sādhārana
+(2) Anupasamhāri
+(3) Asādhārana
+(4) Viruddha
+= 2
+~ In this inference the subject (paksha) is 'all things', so there is nothing outside it to serve as a positive or negative example. A reason like this is called anupasamhari (non-exclusive) hetvabhasa in Nyaya.
+
+Q 32 | ict | ICT: Terms & Internet
+Given below are two statements:
+Statement I: (11001000)₂ = (C8)₁₆ = (200)₁₀
+Statement II: (123)₁₀ = (01111011)₂ = (7B)₁₆
+In the light of the above statements, choose the correct answer from the options given below:
+(1) Both Statement I and Statement II are true.
+(2) Both Statement I and Statement II are false.
+(3) Statement I is true but Statement II is false.
+(4) Statement I is false but Statement II is true.
+= 1
+~ 11001000₂ = 128+64+8 = 200₁₀, and grouping it as 1100|1000 gives C8₁₆. 123₁₀ = 64+32+16+8+2+1 = 01111011₂, and 0111|1011 = 7B₁₆. Both statements are true.
+
+Q 33 | tap | Learner Characteristics
+Which of the following are the humanistic approaches to learning?
+A. It emphasises on self-motivation for better learning.
+B. Its emphasis is on learning at the higher level
+C. It fosters curiosity.
+D. It increases learner's reactivity.
+E. It believes that learning becomes effective when it is need-based.
+Choose the most appropriate answer from the options given below:
+(1) A and D only
+(2) B, C and E only
+(3) A, B, C, D and E
+(4) B and D only
+= 3
+~ Humanistic approaches (Maslow, Rogers) stress self-motivation and need-based learning. They also aim at higher-level learning such as self-actualisation, foster curiosity and make the learner more actively responsive. So all five features apply.
+
+Q 34 | hes | Ancient & Modern Higher Learning
+Given below are two statements:
+Statement I: Curriculum at Taxila was varied and included technical sciences.
+Statement II: Curriculum of Nalanda excluded technical sciences.
+In the light of the above statements, choose the most appropriate answer from the options given below:
+(1) Both Statement I and Statement II are correct
+(2) Both Statement I and Statement II are incorrect
+(3) Statement I is correct but Statement II is incorrect
+(4) Statement I is incorrect but Statement II is correct
+= 1
+~ Taxila offered a broad curriculum, including the Vedas and arts as well as technical subjects such as medicine (Jivaka studied there), archery and military science. Nalanda was mainly a centre of Buddhist and philosophical studies, and the key treats it as excluding technical sciences. So both statements are taken as correct.
+
+Q 35 | lr | Arguments & Deduction
+Which of the following statements are logically equivalent?
+A. All saints are materialists.
+B. No saints are non-materialists.
+C. All non-materialists are non-saints.
+D. No materialists are saints.
+Choose the most appropriate answer from the options given below:
+(1) B, C and D only
+(2) A and C only
+(3) A and B only
+(4) A, B and C only
+= 4
+~ Obverting A ('All saints are materialists') gives B ('No saints are non-materialists'), and contraposing A gives C ('All non-materialists are non-saints'). So A, B and C are equivalent. D is an E proposition and is the contrary of A.
+
+Q 36 | mra | Arithmetic
+When 18 is included in a list of natural numbers, the average of these numbers is increased by 2. When 8 is included in this new list of natural numbers, the average of these numbers in the new list remains the same. If there are N natural numbers in the original list of numbers and their average is X, find the value of N and X, respectively.
+(1) 5, 6
+(2) 6, 8
+(3) 8, 6
+(4) 6, 5
+= 1
+~ (NX+18)/(N+1) = X+2 gives X+2N = 16, and (NX+26)/(N+2) = X+2 gives X+N = 11. Solving, N = 5 and X = 6.
+
+Q 37 | ict | Computers, Software & Digital Initiatives
+Which of the following statements A-D apply to a laser printer?
+A. It uses a rotating drum to transfer the image to the paper.
+B. It uses powdered toner.
+C. It uses nozzles to spray droplets on to the paper.
+D. It uses a print head mechanism that moves side to side.
+Choose the most appropriate answer from the options given below:
+(1) A and B only
+(2) C and D only
+(3) A and C only
+(4) B and D only
+= 1
+~ A laser printer uses a rotating photosensitive drum to transfer the image, which is fused onto the paper with powdered toner. Spraying droplets through nozzles is how an inkjet printer works, and a side-to-side print head is typical of inkjet and dot-matrix printers.
+
+Q 38 | env | Pollution & Natural Resources
+Given below are two statements :
+Statement I: Chlorine is one of the most commonly used and inexpensive chemical disinfectants for water.
+Statement II: Optimum Fluoride levels in drinking water help prevent cavities in children.
+In the light of the above statements, choose the most appropriate answer from the options given below:
+(1) Both Statement I and Statement II are correct
+(2) Both Statement I and Statement II are incorrect
+(3) Statement I is correct but Statement II is incorrect
+(4) Statement I is incorrect but Statement II is correct
+= 1
+~ Chlorination is the most widely used and cheapest method of disinfecting drinking water. Fluoride at optimum levels (about 0.7-1 mg/L) helps prevent dental caries in children, although excess fluoride causes fluorosis. Both statements are correct.
+
+Q 39 | tap | Teaching Methods & Support Systems
+Which of the following are the examples of scaffolding?
+A. Providing hints and clues to solve a problem.
+B. Allowing the students to figure out the problem on their own.
+C. Providing the students with all the answers and solutions to a problem.
+D. Asking leading questions to guide the students thinking.
+Choose the most appropriate answer from the options given below:
+(1) B and C only
+(2) A and D only
+(3) B and D only
+(4) A, B, C and D
+= 2
+~ Scaffolding (from Vygotsky's zone of proximal development) means giving temporary support, such as hints, clues and leading questions, that guides the learner towards solving the problem. Leaving students entirely alone, or giving them all the answers, is not scaffolding.
+
+Q 40 | env | Pollution & Natural Resources
+What is the full form of NBOD?
+(1) Neutral Biochemical Oxygen Demand
+(2) Natural Biochemical Oxygen Demand
+(3) Normalised Biochemical Oxygen Demand
+(4) Nitrogenous Biochemical Oxygen Demand
+= 4
+~ NBOD is Nitrogenous Biochemical Oxygen Demand. It is the oxygen used by bacteria to oxidise ammonia and other nitrogen compounds to nitrite and nitrate (nitrification).
+
+Q 41 | res | Research: Meaning, Types & Methods
+Identify the disadvantages of closed ended questions in survey research
+A. It is difficult to make forced - choice answers exhaustive.
+B. There is loss of spontaneity in respondent's answers.
+C. They are time consuming for interviewers to administer.
+Choose the correct answer from the options given below:
+(1) A and B only
+(2) B and C only
+(3) A and C only
+(4) A, B and C
+= 1
+~ Closed-ended questions make it hard to provide an exhaustive set of fixed answers, and they lose the spontaneity of the respondent's own words. They are quick to administer, so being time-consuming (C) is a drawback of open questions instead.
+
+Q 42 | mra | Number Series & Coding
+Find the number that can replace question mark (?) in the series given below :
+20, 62, 189, 571, 1718, ?
+(1) 5160
+(2) 2160
+(3) 3160
+(4) 4660
+= 1
+~ Each term = previous × 3 + n, with n = 2, 3, 4, 5, ...: 20×3+2=62, 62×3+3=189, 189×3+4=571, 571×3+5=1718. The next term is 1718×3+6 = 5160.
+
+Q 43 | hes | Ancient & Modern Higher Learning
+Raja Ram Mohan Roy was responsible for the establishment of
+(1) Agra college, Agra
+(2) Hindu College, Kolkata
+(3) Banaras Sanskrit College, Banaras
+(4) Serampore College, Serampore
+= 2
+~ Hindu College, Calcutta (now Presidency University, Kolkata) was founded in 1817 with Raja Ram Mohan Roy's support, along with David Hare and others.
+
+Q 44 | mra | Arithmetic
+The selling price of 30 articles is equal to the purchase price of 25 articles. Find the percentage of profit or loss.
+(1) 18% profit
+(2) \(16 \frac{2}{3} \% \) loss
+(3) 18% loss
+(4) \(16 \frac{2}{3} \%\) profit
+= 2
+~ Let the cost price of one article be ₹1. Then the selling price of 30 articles = ₹25, while their cost price = ₹30, so the loss is ₹5. Loss % = 5/30 × 100 = 16⅔%.
+
+Q 45 | env | Pollution & Natural Resources
+Soot Particles are
+A. are also called black carbon
+B. are mostly of coarse size range
+C. are toxic
+D. contribute in global warming
+E. can penetrate in to deeper parts of lungs
+Choose the correct answer from the options given below:
+(1) A, B, C, D only
+(2) A, B, C, E only
+(3) A, C, D, E only
+(4) B, C, D, E only
+= 3
+~ Soot is also called black carbon. It is toxic, and it contributes to global warming by absorbing sunlight. Its fine particles (PM2.5 and smaller) penetrate deep into the lungs, so it does not fall mainly in the coarse size range.
