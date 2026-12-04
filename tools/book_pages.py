@@ -18,6 +18,8 @@ SLUGS = {
     'aphist-te': 'ap-history-culture-appsc-group-1-group-2-book-telugu',
     'apgeo-en': 'ap-geography-appsc-group-1-group-2-book-english',
     'apgeo-te': 'ap-geography-appsc-group-1-group-2-book-telugu',
+    'kpsy-en': 'educational-psychology-karnataka-teacher-recruitment-gpstr-book',
+    'kpsy-kn': 'educational-psychology-karnataka-teacher-recruitment-gpstr-book-kannada',
     'ma-en': 'mental-ability-appsc-group-1-group-2-book',
     'g1pa-en': 'public-administration-governance-appsc-group-1-mains-book',
     'g1eth-en': 'ethics-public-service-laws-appsc-group-1-mains-book',
@@ -52,7 +54,7 @@ def slug(b):
     if b['id'] in SLUGS: return SLUGS[b['id']]
     t = re.sub(r'\b2026-27\b|\(.*?\)', '', b.get('product_en') or b.get('title_en') or b['id']).lower()
     s = re.sub(r'[^a-z0-9]+', '-', t).strip('-')[:70].strip('-')
-    return s + ('-telugu' if b.get('lang') == 'te' else '') + '-book'
+    return s + {'te': '-telugu', 'kn': '-kannada'}.get(b.get('lang'), '') + '-book'
 
 
 def exams_of(B, b):
@@ -93,7 +95,7 @@ def write(B, loaded, notes, site_dir):
         nm, can = name(b), SITE + url(b)
         ens = ex_names(b)
         en_txt = ' and '.join(ens)
-        lang = 'Telugu' if b.get('lang') == 'te' else 'English'
+        lang = {'te': 'Telugu', 'kn': 'Kannada'}.get(b.get('lang'), 'English')
         chapters = b.get('chapters', [])
         base = re.sub(r'\s+for\s+.*$', '', b.get('title_en') or b['title'])
         title = f'{base} Book for {en_txt}, 2026-27 ({lang} Medium)' + (' – Free Sample PDF' if b.get('free') else '') + ' | Learn with Anil'
@@ -111,7 +113,7 @@ def write(B, loaded, notes, site_dir):
                 + f'<a class="cta" href="{main["pb"]}notes/">See the book on the {esc(main["name"])} study material page</a>'
                 + f'<a class="cta" href="{main["pb"]}?buy=pyq">Get the All-in-One Pass · ₹{price}</a></div>')
         samples = ''.join(f'<img src="/{esc(s)}" alt="Sample page {i + 1} of {esc(nm)}" width="560" height="793" loading="lazy">' for i, s in enumerate(b.get('samples', [])))
-        ch_lang = ' lang="te"' if b.get('lang') == 'te' else ''
+        ch_lang = f' lang="{b["lang"]}"' if b.get('lang') in ('te', 'kn') else ''
         others = {e: [x for x in by_exam.get(e, []) if x['id'] != b['id']] for e in exs}
         more = ''.join(f'<h2>Other Learn with Anil books for {esc(confs[e]["name"])}</h2><ul>'
                        + ''.join(f'<li><a href="{url(x)}">{esc(name(x))}</a> · {x["pages"]} pages</li>' for x in xs) + '</ul>'
@@ -134,7 +136,7 @@ def write(B, loaded, notes, site_dir):
         book_ld = {"@context": "https://schema.org", "@type": "Book", "name": nm, "url": can,
                    "author": {"@type": "Person", "name": "Jupudi Anil Kumar", "url": SITE + '/'},
                    "publisher": {"@type": "Organization", "name": "Learn with Anil", "url": SITE + '/'},
-                   "inLanguage": 'te' if b.get('lang') == 'te' else 'en', "bookFormat": "https://schema.org/EBook",
+                   "inLanguage": b.get('lang') if b.get('lang') in ('te', 'kn') else 'en', "bookFormat": "https://schema.org/EBook",
                    "numberOfPages": b['pages'], "bookEdition": "2026-27", "image": SITE + '/' + b['cover'],
                    "description": b.get('subtitle') or desc, "educationalUse": "Exam preparation",
                    "audience": {"@type": "EducationalAudience", "educationalRole": "student", "audienceType": f'{en_txt} aspirants'},
