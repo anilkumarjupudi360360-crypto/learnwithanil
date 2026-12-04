@@ -8844,7 +8844,7 @@ PASS_UNTIL = {'ts-police-si': ('2026-11-30', 'TS Police SI Prelims on 29 Novembe
               'ts-police-constable': ('2026-12-21', 'TS Police Constable Prelims on 20 December 2026'),
               'appsc-group-1': ('2027-01-25', 'APPSC Group 1 screening test on 24 January 2027')}
 # mock-test packs on sale (Anil sets the price per exam)
-UKM_LIVE = 7   # UKPSC Lower PCS mocks released (Mocks 5-7 on 4 Dec 2026)
+UKM_LIVE = 8   # UKPSC Lower PCS mocks released (Mocks 5-8 on 4 Dec 2026)
 EO_LIVE = 4   # APPSC EO Grade-III mocks released (each = Paper I + Paper II)
 MOCK_PACKS = {
   # Mission Khaki (SI): Prelims mocks mk-si-1..11 (released 27 Oct - 25 Nov 2026, Mock 1 free for registered students: Anil, 28 Oct 2026; FREE_MOCKS in
@@ -9233,7 +9233,7 @@ MOCK_PACKS = {
                           'Papers I and II are in English, as OPSC prints them; Paper III has English and Odia sections. In the real exam a wrong answer costs '
                           '0.25 mark, so practise skipping blind guesses. Your score and subject-wise analysis come after each test.'],
                    mocks=[dict(id=f'bk-oasmk-{i}', name=f'Test {i} · Paper {"I" * (((i - 1) % 3) + 1)}',
-                               qn=(100, 100, 200)[(i - 1) % 3], mins=(90, 90, 120)[(i - 1) % 3], live=(i <= 5),   # Tests 1-2 on 17 Nov 2026, Tests 3-4 on 3 Dec 2026, Test 5 on 4 Dec 2026
+                               qn=(100, 100, 200)[(i - 1) % 3], mins=(90, 90, 120)[(i - 1) % 3], live=(i <= 6),   # Tests 1-2 on 17 Nov 2026, Tests 3-4 on 3 Dec 2026, Tests 5-6 on 4 Dec 2026
                                parts=([('his', 'History', ['his']), ('pol', 'Indian Polity', ['pol']), ('geo', 'Geography & Environment', ['geo']),
                                        ('eco', 'Indian Economy', ['eco']), ('sci', 'Science & Technology', ['sci']), ('cur', 'Current Affairs', ['cur']),
                                        ('odk', 'Odisha GK', ['odk'])],

@@ -1586,6 +1586,14 @@
    "name": "LearnWithAnil-Konark-ASO-Test-5-Paper-II-Mock-Test.pdf",
    "pages": 13
   },
+  "oasmk6": {
+   "bytes": 794471,
+   "file": "opsc-aso-oasmk6-2ccd6ea0f0.bin",
+   "key": "bk-opsc-aso-oasmk6",
+   "mock": "bk-oasmk-6",
+   "name": "LearnWithAnil-Konark-ASO-Test-6-Paper-III-Mock-Test.pdf",
+   "pages": 26
+  },
   "s1": {
    "bytes": 5520554,
    "file": "opsc-aso-s1-286e62f637.bin",
@@ -2171,6 +2179,14 @@
    "mock": "bk-ukmk-7",
    "name": "LearnWithAnil-Devbhoomi-Lower-PCS-Mock-7-Mock-Test.pdf",
    "pages": 48
+  },
+  "ukmk8": {
+   "bytes": 1268975,
+   "file": "ukpsc-lower-pcs-ukmk8-b34e18d5c7.bin",
+   "key": "bk-ukpsc-lower-pcs-ukmk8",
+   "mock": "bk-ukmk-8",
+   "name": "LearnWithAnil-Devbhoomi-Lower-PCS-Mock-8-Mock-Test.pdf",
+   "pages": 50
   }
  },
  "uppsc-ro-aro": {
