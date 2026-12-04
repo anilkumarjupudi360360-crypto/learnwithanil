@@ -636,7 +636,7 @@ def _ntpc(pid, level, cbt, year, day, shift, time_, file_, cen):
     lv = 'Graduate' if level == 'g' else 'Undergraduate'
     lvh = 'स्नातक' if level == 'g' else 'स्नातक-पूर्व (12वीं स्तर)'
     return dict(id=pid, file=file_, year=year, stage=f'{lv} CBT-{cbt}', short=f'{"Graduate" if level == "g" else "UG"} CBT-{cbt} · {day} S{shift}',
-                title=f'RRB NTPC {lv} CBT-{cbt}, {day} {year}, Shift {shift}', notif=f'{cen} · Shift {shift} ({time_}) · RRB key', held=f'{day} {year}',
+                title=f'RRB NTPC {lv} CBT-{cbt}, {day} {year}, Shift {shift}', notif=f'{cen} · Shift {shift}' + (f' ({time_})' if time_ else '') + ' · RRB key', held=f'{day} {year}',
                 key=NTPC_KEY, fmt='mcq',
                 slug=f'rrb-ntpc-{lv.lower()}-cbt-{cbt}-{year}-{day.lower().replace(" ", "-")}-shift-{shift}-question-paper-with-answers',
                 alt=f'CBT {cbt}', kwname=f'RRB NTPC {lv} CBT {cbt} {year} ({day} Shift {shift})',
@@ -648,6 +648,20 @@ NTPC_PAPERS = [
   _ntpc('c2513', 'g', 2, 2025, '13 October', 1, '9:30 AM', 'rrb-ntpc-graduate-2025-cbt2-13oct-shift1.txt', 'CEN 05/2024'),
   _ntpc('u2501', 'u', 1, 2025, '1 September', 1, '9:00 AM', 'rrb-ntpc-undergraduate-2025-cbt1-01sep-shift1.txt', 'CEN 06/2024'),
   _ntpc('g2505', 'g', 1, 2025, '5 June', 1, '9:00 AM', 'rrb-ntpc-graduate-2025-cbt1-05jun-shift1.txt', 'CEN 05/2024'),
+  # 4 Dec 2026 (Anil: "can we add more pyqs"): 12 more 2026 papers, text via Prepp (its answers match RRB's sheet on every question matched in
+  # 16 and 27 March), Hindi text as printed. Work: /home/claude/ntpc (convert_ntpc.py, write_ntpc.py, ann/).
+  _ntpc('g2617', 'g', 1, 2026, '17 March', 1, '9:00 AM', 'rrb-ntpc-graduate-2026-cbt1-17mar-shift1.txt', 'CEN 06/2025'),
+  _ntpc('g2619', 'g', 1, 2026, '19 March', 1, '9:00 AM', 'rrb-ntpc-graduate-2026-cbt1-19mar-shift1.txt', 'CEN 06/2025'),
+  _ntpc('g2622', 'g', 1, 2026, '22 March', 1, '9:00 AM', 'rrb-ntpc-graduate-2026-cbt1-22mar-shift1.txt', 'CEN 06/2025'),
+  _ntpc('g2625', 'g', 1, 2026, '25 March', 1, '9:00 AM', 'rrb-ntpc-graduate-2026-cbt1-25mar-shift1.txt', 'CEN 06/2025'),
+  _ntpc('u2607', 'u', 1, 2026, '7 May', 1, '9:00 AM', 'rrb-ntpc-undergraduate-2026-cbt1-07may-shift1.txt', 'CEN 07/2025'),
+  _ntpc('u2608', 'u', 1, 2026, '8 May', 1, '9:00 AM', 'rrb-ntpc-undergraduate-2026-cbt1-08may-shift1.txt', 'CEN 07/2025'),
+  _ntpc('u2609', 'u', 1, 2026, '9 May', 1, '9:00 AM', 'rrb-ntpc-undergraduate-2026-cbt1-09may-shift1.txt', 'CEN 07/2025'),
+  _ntpc('u2614', 'u', 1, 2026, '14 June', 1, '9:00 AM', 'rrb-ntpc-undergraduate-2026-cbt1-14jun-shift1.txt', 'CEN 07/2025'),
+  _ntpc('u2616', 'u', 1, 2026, '16 June', 1, '9:00 AM', 'rrb-ntpc-undergraduate-2026-cbt1-16jun-shift1.txt', 'CEN 07/2025'),
+  _ntpc('u2618', 'u', 1, 2026, '18 June', 1, '9:00 AM', 'rrb-ntpc-undergraduate-2026-cbt1-18jun-shift1.txt', 'CEN 07/2025'),
+  _ntpc('c2610', 'g', 2, 2026, '10 July', 1, '', 'rrb-ntpc-graduate-2026-cbt2-10jul-shift1.txt', 'CEN 06/2025'),
+  _ntpc('uc2617', 'u', 2, 2026, '17 September', 1, '', 'rrb-ntpc-undergraduate-2026-cbt2-17sep-shift1.txt', 'CEN 07/2025'),
 ]
 NTPC_SUBJECTS = [(k, 'Mathematics' if k == 'qa' else n, 'mathematics' if k == 'qa' else slug, t) for k, n, slug, t in CGL_SUBJECTS if k != 'eng']
 NTPC_SUBJ_HI = dict(CGL_SUBJ_HI, qa='गणित')
@@ -657,12 +671,13 @@ def ntpc_text():
     """Wording for the RRB NTPC page that depends on which papers are on the site."""
     have = [p for p in NTPC_PAPERS if p['id'] in have_src('rrb-ntpc', NTPC_PAPERS)]
     g1 = [p for p in have if p['stage'] == 'Graduate CBT-1']; g2 = [p for p in have if p['stage'] == 'Graduate CBT-2']
-    u1 = [p for p in have if p['stage'].startswith('Undergraduate')]
+    u1 = [p for p in have if p['stage'] == 'Undergraduate CBT-1']; u2 = [p for p in have if p['stage'] == 'Undergraduate CBT-2']
     years = sorted({p['year'] for p in have}) or [2026]
     yr = f'{years[0]}–{years[-1]}' if len(years) > 1 else str(years[0])
     parts = [x for x in (f'{len(g1)} Graduate CBT-1 shift paper{"s" if len(g1) != 1 else ""}' if g1 else '',
                          f'{len(g2)} Graduate CBT-2 paper{"s" if len(g2) != 1 else ""}' if g2 else '',
-                         f'{len(u1)} Undergraduate CBT-1 paper{"s" if len(u1) != 1 else ""}' if u1 else '') if x]
+                         f'{len(u1)} Undergraduate CBT-1 paper{"s" if len(u1) != 1 else ""}' if u1 else '',
+                         f'{len(u2)} Undergraduate CBT-2 paper{"s" if len(u2) != 1 else ""}' if u2 else '') if x]
     what = (', '.join(parts[:-1]) + ' and ' + parts[-1]) if len(parts) > 1 else (parts[0] if parts else '')
     return dict(n=len(have), years=yr, what=what, g2=bool(g2), u1=bool(u1))
 # ---------- SSC GD Constable (Constable (GD) in CAPFs, SSF, Rifleman (GD) in Assam Rifles, Sepoy in NCB) ----------
@@ -686,6 +701,20 @@ GD_PAPERS = [
   _gd('g25d05s1', '5 February', 1, '9:00 AM', 'gd-2025-05feb-shift1.txt'),
   _gd('g25d05s2', '5 February', 2, '12:00 PM', 'gd-2025-05feb-shift2.txt'),
   _gd('g25d05s3', '5 February', 3, '3:00 PM', 'gd-2025-05feb-shift3.txt'),
+  # 4 Dec 2026 (Anil: "concentrate on ssc gd constable"): Shift 1 of every other exam day of the 2025 CBE, text via Prepp, answers SSC's (checked
+  # against the SSC sheets of 4-5 Feb: 406 of 410 agree). Work: /home/claude/gdx (convert_gd.py, write_gd.py, ann/).
+  _gd('g25d06s1', '6 February', 1, '9:00 AM', 'gd-2025-06feb-shift1.txt'),
+  _gd('g25d07s1', '7 February', 1, '9:00 AM', 'gd-2025-07feb-shift1.txt'),
+  _gd('g25d10s1', '10 February', 1, '9:00 AM', 'gd-2025-10feb-shift1.txt'),
+  _gd('g25d11s1', '11 February', 1, '9:00 AM', 'gd-2025-11feb-shift1.txt'),
+  _gd('g25d12s1', '12 February', 1, '9:00 AM', 'gd-2025-12feb-shift1.txt'),
+  _gd('g25d13s1', '13 February', 1, '9:00 AM', 'gd-2025-13feb-shift1.txt'),
+  _gd('g25d17s1', '17 February', 1, '9:00 AM', 'gd-2025-17feb-shift1.txt'),
+  _gd('g25d18s1', '18 February', 1, '9:00 AM', 'gd-2025-18feb-shift1.txt'),
+  _gd('g25d19s1', '19 February', 1, '9:00 AM', 'gd-2025-19feb-shift1.txt'),
+  _gd('g25d20s1', '20 February', 1, '9:00 AM', 'gd-2025-20feb-shift1.txt'),
+  _gd('g25d21s1', '21 February', 1, '9:00 AM', 'gd-2025-21feb-shift1.txt'),
+  _gd('g25d25s1', '25 February', 1, '9:00 AM', 'gd-2025-25feb-shift1.txt'),
 ]
 GD_SUBJECTS = [
   ('rea', 'General Intelligence & Reasoning', 'reasoning', ['Analogy & Classification', 'Series', 'Coding-Decoding', 'Blood Relations & Directions', 'Arrangement & Puzzles', 'Syllogism & Statements', 'Mathematical Operations', 'Non-verbal Reasoning', 'Miscellaneous Reasoning']),
@@ -738,8 +767,11 @@ def gd_text():
     have = [p for p in GD_PAPERS if p['id'] in have_src('ssc-gd', GD_PAPERS)]
     years = sorted({p['year'] for p in have}) or [2025]
     yr = f'{years[0]}–{years[-1]}' if len(years) > 1 else str(years[0])
-    days = sorted({p['held'] for p in have}, key=lambda d: (d.split()[-1], d))
-    return dict(n=len(have), years=yr, days=' and '.join(d.replace(' 2025', '') for d in days) + ' 2025' if days else '2025',
+    import datetime as _dt
+    days = sorted({p['held'] for p in have}, key=lambda d: _dt.datetime.strptime(d, '%d %B %Y'))
+    dl = [d.replace(' 2025', '') for d in days]
+    dtxt = (' and '.join(dl) if len(dl) <= 2 else f"{dl[0].split()[0]} to {dl[-1]}") + ' 2025' if days else '2025'   # 14 exam days from 4 Dec 2026
+    return dict(n=len(have), years=yr, days=dtxt,
                 what=f'{len(have)} shift paper{"s" if len(have) != 1 else ""} of the {yr} exam')
 
 

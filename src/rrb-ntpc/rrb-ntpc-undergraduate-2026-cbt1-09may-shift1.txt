@@ -1,0 +1,950 @@
+# RRB NTPC Undergraduate Level CBT-1 (CEN 07/2025), held 9 May 2026, Shift 1. 100 questions, 100 marks, 90 minutes, -1/3 for a wrong answer.
+# Source: the question paper as printed from the RRB portal (candidate response sheet; text via Prepp, whose answers match RRB's sheets on every question checked in the 16 and 27 March papers); answers are the options RRB marked correct on that sheet. Explanations by Learn with Anil.
+
+Q 1 | qa | Percentage, Profit & Interest
+During a sale, 50% of the goods are sold at 21% profit, 40% of the remaining goods are sold at 36% profit and the still remaining goods are sold at a loss of 29%. If there is an overall profit of x%, then what is the value of x?
+(1) 10
+(2) 8.5
+(3) 9
+(4) 9.5
+= 3
+~ Take 100 goods at cost 1 each. Profit = 50×0.21 + 20×0.36 − 30×0.29 = 10.5 + 7.2 − 8.7 = 9, so x = 9.
+
+Q 2 | qa | Number System & Simplification
+The largest four-digit number which when divided by 6, 14 and 7 leaves remainder 5 in each case is:
+(1) 9973
+(2) 9959
+(3) 9946
+(4) 9998
+= 2
+~ LCM of 6, 14 and 7 is 42. The largest 4-digit multiple of 42 that still stays 4-digit after adding 5 is 42 × 237 = 9954, so the number is 9954 + 5 = 9959.
+
+Q 3 | qa | Percentage, Profit & Interest
+A shopkeeper marks an article 40% above its cost price. He then allows two successive discounts of 18% and 5% on the marked price. Find the profit percentage.
+(1) 9.77%
+(2) 8.96%
+(3) 8.07%
+(4) 9.06%
+= 4
+~ Selling price = 1.40 × 0.82 × 0.95 = 1.0906 times the cost price, so the profit is 9.06%.
+
+Q 4 | qa | Percentage, Profit & Interest
+A trader buys a chair for ₹200, sells it at a 10% profit, and then the buyer sells it again at a 15% profit. What is the final selling price?
+(1) ₹253
+(2) ₹242
+(3) ₹260
+(4) ₹230
+= 1
+~ First sale: 200 × 1.10 = ₹220. Second sale: 220 × 1.15 = ₹253.
+
+Q 5 | qa | Number System & Simplification
+What is the digit y if the number 6y512 is exactly divisible by both 8 and 9?
+(1) 6
+(2) 2
+(3) 4
+(4) 8
+= 3
+~ The last three digits 512 = 8 × 64, so divisibility by 8 holds for any y. For 9 the digit sum 6 + y + 5 + 1 + 2 = 14 + y must be a multiple of 9, so y = 4.
+
+Q 6 | qa | Trigonometry & Heights
+Simplify: 15 + 12/(cot² A) - 12/(cos² A)
+(1) 4
+(2) 3
+(3) 5
+(4) 7
+= 2
+~ 12/cot²A = 12tan²A and 12/cos²A = 12sec²A. So the expression = 15 − 12(sec²A − tan²A) = 15 − 12 = 3.
+
+Q 7 | qa | Algebra
+The sum of two positive numbers is 35 and their product is 286. The positive difference between them is:
+(1) 8
+(2) 9
+(3) 18
+(4) 14
+= 2
+~ (a − b)² = (a + b)² − 4ab = 1225 − 1144 = 81, so the difference is 9 (the numbers are 22 and 13).
+
+Q 8 | qa | Ratio, Average & Mixtures
+The average of five numbers 7, 11, 15, x, and 23 is 15. What is the value of x?
+(1) 19
+(2) 17
+(3) 23
+(4) 21
+= 1
+~ Sum = 5 × 15 = 75. Known numbers add to 7 + 11 + 15 + 23 = 56, so x = 75 − 56 = 19.
+
+Q 9 | qa | Ratio, Average & Mixtures
+The average of 8 numbers is 45. If each number is decreased by 4, what will the new average be?
+(1) 8
+(2) 41
+(3) 45
+(4) 37
+= 2
+~ Decreasing every number by 4 decreases the average by 4: 45 − 4 = 41.
+
+Q 10 | qa | Geometry
+If a square's diagonal is extended by 6 units beyond a vertex, forming a triangle outside the square, what is the angle between this extension and the adjacent side of the square?
+(1) 30 degrees
+(2) 45 degrees
+(3) 90 degrees
+(4) 60 degrees
+= 2
+~ A diagonal of a square bisects the 90° corner angle, so it makes 45° with each side. Its extension beyond the vertex therefore also makes 45° with the line of the adjacent side (vertically opposite angles).
+
+Q 11 | qa | Algebra
+The sum of the ages of a daughter and her mother is 76 years. After 4 years, the age of the mother will be three times that of the daughter. What is the present age (in years) of the mother?
+(1) 17
+(2) 18
+(3) 57
+(4) 59
+= 4
+~ M + D = 76 and M + 4 = 3(D + 4), so M = 3D + 8. Then 4D + 8 = 76, D = 17 and M = 59.
+
+Q 12 | qa | Ratio, Average & Mixtures
+Two bags contain marbles in the ratio 5 : 7. If 12 marbles are transferred from the second bag to the first bag, the ratio of marbles in the two bags becomes 7 : 5. Find the original number of marbles in the second bag.
+(1) 68
+(2) 42
+(3) 63
+(4) 72
+= 2
+~ (5x + 12)/(7x − 12) = 7/5 gives 25x + 60 = 49x − 84, so x = 6. The second bag had 7 × 6 = 42 marbles.
+
+Q 13 | qa | Percentage, Profit & Interest
+Girish scored 448 marks in an examination and was 64 marks short of 16% of maximum marks. In the same examination, his friend scored 672 marks. What is the percentage of marks scored by his friend?
+(1) 19%
+(2) 24%
+(3) 22%
+(4) 21%
+= 4
+~ 16% of the maximum = 448 + 64 = 512, so maximum marks = 3200. The friend's percentage = 672/3200 × 100 = 21%.
+
+Q 14 | qa | Time, Work, Speed & Distance
+A and B can complete a task in 20 days and 25 days, respectively. They started working together, but B left after 5 days. How many more days will A take to finish the remaining work?
+(1) 12 days
+(2) 11 days
+(3) 10 days
+(4) 9 days
+= 2
+~ In 5 days together they do 5(1/20 + 1/25) = 9/20 of the work. The remaining 11/20 takes A (11/20) × 20 = 11 days.
+
+Q 15 | qa | Mensuration
+The perimeter of a rectangle is 56 cm. Its length is 4 cm more than twice its breadth. Find the breadth.
+(1) 6 cm
+(2) 12 cm
+(3) 10 cm
+(4) 8 cm
+= 4
+~ l + b = 28 and l = 2b + 4, so 3b + 4 = 28 and b = 8 cm.
+
+Q 16 | qa | Percentage, Profit & Interest
+A sum of ₹8,000 is invested at a compound interest rate of 12.5% per annum for 2 years, compounded annually. What is the compound interest earned?
+(1) ₹2,000
+(2) ₹2,500
+(3) ₹2,250
+(4) ₹2,125
+= 4
+~ Amount = 8000 × (1.125)² = 8000 × 81/64 = ₹10,125. CI = 10,125 − 8,000 = ₹2,125.
+
+Q 17 | qa | Percentage, Profit & Interest
+If the compound interest on a sum for 2 years at 5% per annum is ₹102.50, what is the sum?
+(1) ₹1,000
+(2) ₹1,025
+(3) ₹950
+(4) ₹1,100
+= 1
+~ CI for 2 years at 5% = P(1.05² − 1) = 0.1025P. So 0.1025P = 102.50 and P = ₹1,000.
+
+Q 18 | qa | Mensuration
+A solid cube is melted and half of its material is recast into a cuboid whose length, breadth, and height are in the ratio 2 : 1 : 1. The difference between the volume of the original cube and the cuboid formed is 250 cm³. Find the total surface area of the cuboid.
+(1) 100 cm²
+(2) 120 cm²
+(3) 80 cm²
+(4) 250 cm²
+= 4
+~ The cuboid uses half the cube, so the difference equals the cuboid's volume: 250 cm³. With sides 2x, x, x: 2x³ = 250, x = 5, so it is 10 × 5 × 5. TSA = 2(50 + 25 + 50) = 250 cm².
+
+Q 19 | qa | Percentage, Profit & Interest
+A shopkeeper offers the following schemes on toys of the same marked price.
+(A) Successive discounts of 5% and 30% on any number of toys bought.
+(B) Successive discounts of 18%, 15% and 5% on any number of toys bought.
+(C) 11% discount on the first 5 toys and 47% discount on each toy thereon.
+(D) 2 toys free of cost on buying 5 toys.
+A customer wants to buy 5 toys. Which of the above schemes is the least beneficial to her?
+(1) B
+(2) D
+(3) C
+(4) A
+= 3
+~ For 5 toys: A gives 1 − 0.95 × 0.70 = 33.5% off, B gives 1 − 0.82 × 0.85 × 0.95 ≈ 33.8% off, D gives 2 of 7 toys free ≈ 28.6% off, while C gives only 11% (all 5 toys fall in the first five). So C is least beneficial.
+
+Q 20 | qa | Number System & Simplification
+Simplify: {14/24 ÷ 14/9} ÷ (3/7 × 14/9 + 5/8) + 9/10 ÷ 31/24 of 24/10
+(1) 13/37
+(2) 18/31
+(3) 14/33
+(4) 17/26
+= 2
+~ First part: (14/24 × 9/14) = 3/8, divided by (2/3 + 5/8 = 31/24) gives 9/31. Second part: 'of' first, 31/24 × 24/10 = 31/10, so 9/10 ÷ 31/10 = 9/31. Total = 18/31.
+
+Q 21 | qa | Number System & Simplification
+Simplify: 5.25 + 2.75 - 3/5 - 2/5 × 10/20
+(1) 8.2
+(2) 7.2
+(3) 5.2
+(4) 6.2
+= 2
+~ 2/5 × 10/20 = 1/5 = 0.2. So 5.25 + 2.75 − 0.6 − 0.2 = 7.2.
+
+Q 22 | qa | Mensuration
+An altitude of 12√2 cm is drawn to the base of an isosceles triangle. The perimeter of this triangle is 48 cm. Find the area of the triangle.
+(1) 60√2 cm²
+(2) 36√2 cm²
+(3) 12√2 cm²
+(4) 72√2 cm²
+= 4
+~ Let equal sides be a and half-base b: a + b = 24 and a² − b² = 288, so a − b = 12, giving a = 18, b = 6. Area = b × h = 6 × 12√2 = 72√2 cm².
+
+Q 23 | qa | Ratio, Average & Mixtures
+Find the third proportional to 6 and 12.
+(1) 24
+(2) 36
+(3) 18
+(4) 48
+= 1
+~ Third proportional = 12²/6 = 144/6 = 24.
+
+Q 24 | qa | Ratio, Average & Mixtures
+Three numbers in the ratio 2 : 5 : 7 are taken as the first, second, and third terms, respectively. If their fourth proportional is 140, find the middle number.
+(1) 50
+(2) 35
+(3) 30
+(4) 40
+= 4
+~ With numbers 2k, 5k, 7k: 2k : 5k = 7k : 140, so 140 = 35k/2 and k = 8. The middle number is 5 × 8 = 40.
+
+Q 25 | qa | Time, Work, Speed & Distance
+A bus covers 90 km in 3 hours. If the speed of the bus is increased by 5 kmph, find the time taken to cover a distance of 70 km?
+(1) 3 hours
+(2) 2.5 hours
+(3) 3.5 hours
+(4) 2 hours
+= 4
+~ Speed = 90/3 = 30 km/h; increased speed = 35 km/h. Time = 70/35 = 2 hours.
+
+Q 26 | qa | Percentage, Profit & Interest
+The price of an article is increased by 25%. By what percentage should the increased price be reduced so that it becomes equal to the original price?
+(1) 22%
+(2) 20%
+(3) 30%
+(4) 25%
+= 2
+~ Reduction needed = 25/125 × 100 = 20%.
+
+Q 27 | qa | Number System & Simplification
+In a division sum, the divisor is 5 times the quotient and 4 times the remainder. If the remainder is 15, what is the dividend?
+(1) 740
+(2) 734
+(3) 739
+(4) 735
+= 4
+~ Remainder 15, so divisor = 4 × 15 = 60 and quotient = 60/5 = 12. Dividend = 60 × 12 + 15 = 735.
+
+Q 28 | qa | Time, Work, Speed & Distance
+Two taps can fill a cistern in 4 hours and 10 hours, respectively. A third tap can empty it in 10 hours. How long (in hours) will it take to fill one-fourth of the empty cistern if all the taps are opened together?
+(1) 2
+(2) 3
+(3) 1
+(4) 4
+= 3
+~ Net rate = 1/4 + 1/10 − 1/10 = 1/4 cistern per hour. One-fourth of the cistern fills in 1 hour.
+
+Q 29 | qa | Algebra
+If x² × x³ = x^a and (x²)/(x^b) = x¹, what is the value of a + b?
+(1) 7
+(2) 6
+(3) 4
+(4) 5
+= 2
+~ x² × x³ = x⁵, so a = 5. x²/x^b = x^(2−b) = x¹, so b = 1. a + b = 6.
+
+Q 30 | qa | Time, Work, Speed & Distance
+Ritu covers a distance of 40 km at 20 km/h and another distance at 40 km/h in 3 hours. Find the average speed for the whole journey.
+(1) 32 km/h
+(2) 26 km/h
+(3) 31 km/h
+(4) 38 km/h
+= 1
+~ First part: 40 km at 20 km/h = 2 h. Second part: 3 h at 40 km/h = 120 km. Average speed = 160/5 = 32 km/h.
+
+Q 31 | cur | International
+Which session of the UN Climate Change Conference was held in Baku, Azerbaijan, in November 2024?
+(1) COP27
+(2) COP28
+(3) COP29
+(4) COP26
+= 3
+~ The 29th Conference of the Parties (COP29) to the UNFCCC was held in Baku, Azerbaijan, in November 2024. COP28 was in Dubai (2023) and COP27 in Sharm el-Sheikh (2022).
+
+Q 32 | ih | Art & Culture
+Through his renowned work Jnaneshwari, Sant Gyaneshwar rendered the Bhagavad Gita into which regional language?
+(1) Malayalam
+(2) Marathi
+(3) Punjabi
+(4) Odia
+= 2
+~ Sant Dnyaneshwar (13th century) wrote the Jnaneshwari, a commentary on the Bhagavad Gita, in Marathi, making it accessible to common people of Maharashtra.
+
+Q 33 | pol | Constitution & Rights
+According to the Constitution of India, Citizenship by incorporation of territory applies when _________________.
+(1) India acquires new territory
+(2) A citizen moves from one state to another
+(3) A foreigner resides for five years
+(4) A state is divided into two
+= 1
+~ Under the Citizenship Act, 1955, when a foreign territory becomes part of India, the Government notifies which persons of that territory become Indian citizens. So it applies when India acquires new territory.
+
+Q 34 | cur | National
+Which body's Chairperson was appointed on 1 September 2025, with Ajay Seth taking over the role?
+(1) Reserve Bank of India (RBI)
+(2) NITI Aayog
+(3) Securities and Exchange Board of India (SEBI)
+(4) Insurance Regulatory and Development Authority of India (IRDAI)
+= 4
+~ Former Finance Secretary Ajay Seth was appointed Chairperson of the Insurance Regulatory and Development Authority of India (IRDAI) in 2025.
+
+Q 35 | comp | Computer Basics & Hardware
+What does RAM stand for in a computer system?
+(1) Read-Only Access Memory
+(2) Random Access Memory
+(3) Read Access Memory
+(4) Random Allocation Memory
+= 2
+~ RAM means Random Access Memory: volatile main memory whose any location can be read or written directly, holding data and programs currently in use.
+
+Q 36 | cur | International
+In 2025, who among the following became the first female Prime Minister of Japan?
+(1) Sanae Takaichi
+(2) Yōko Kamikawa
+(3) Kimi Onoda
+(4) Satsuki Katayama
+= 1
+~ Sanae Takaichi became Japan's first female Prime Minister in October 2025 after being elected leader of the Liberal Democratic Party.
+
+Q 37 | comp | Software & Operating Systems
+A web browser such as Chrome is used to access the internet. This makes it a/an:
+(1) System software
+(2) Hardware
+(3) Device troubleshooter
+(4) Application software
+= 4
+~ A web browser is a program the user runs for a specific task (viewing web pages), so it is application software, not system software like an operating system.
+
+Q 38 | cur | National
+After months of deadlock and implementation refusal, which State Government in November 2025 mandated the digitization of Waqf properties on the UMEED portal?
+(1) Andhra Pradesh
+(2) Bihar
+(3) Kerala
+(4) West Bengal
+= 4
+~ West Bengal, which had earlier resisted implementing the Waqf (Amendment) Act, 2025, directed in November 2025 that details of Waqf properties be uploaded on the Centre's UMEED portal.
+
+Q 39 | pol | Judiciary & Constitutional Bodies
+In which year did Junagadh district gain recognition for organizing the country's first-ever Lok Adalat at Una?
+(1) 1984
+(2) 1983
+(3) 1985
+(4) 1982
+= 4
+~ India's first Lok Adalat was held at Una in Junagadh district, Gujarat, in 1982. Lok Adalats later got statutory status under the Legal Services Authorities Act, 1987.
+
+Q 40 | pol | Constitution & Rights
+Suspension of enforcement of Fundamental Rights except Articles 20 and 21 occurs under which Article of the Indian Constitution?
+(1) Article 359
+(2) Article 353
+(3) Article 352
+(4) Article 360
+= 1
+~ Article 359 lets the President suspend the right to move courts for enforcement of Fundamental Rights during a National Emergency, except Articles 20 and 21 (protected since the 44th Amendment).
+
+Q 41 | geo | Environment & Ecology
+Which animal is targeted in Project Hangul?
+(1) Red panda
+(2) Indian Bison
+(3) Kashmir Stag
+(4) Himalayan Musk deer
+= 3
+~ Project Hangul aims to conserve the Hangul or Kashmir stag, a red deer subspecies found mainly in Dachigam National Park, Jammu and Kashmir.
+
+Q 42 | geo | Indian Geography
+Which season in India is characterised by hot, dry winds known as 'Loo'?
+(1) Summer season
+(2) Retreating monsoon
+(3) Pre-monsoon showers
+(4) Cold weather season
+= 1
+~ The Loo is a hot, dry, dusty wind that blows over north and north-western India in the afternoons of May and June, i.e. the summer season.
+
+Q 43 | cur | National
+Which company announced in 2025 that it plans to invest US$15 billion for the expansion of airports in India by 2030?
+(1) Jindal Group
+(2) Reliance Group
+(3) Tata Group
+(4) Adani Group
+= 4
+~ The Adani Group announced in 2025 a plan to invest about US$15 billion to expand its airports in India by around 2030.
+
+Q 44 | eco | Planning, Growth & Budget
+Which of the following is an example of structural unemployment?
+(1) A worker loses their job due to seasonal fluctuations in tourism
+(2) A person quits a job to pursue higher education
+(3) A worker is laid off during a temporary dip in demand
+(4) A textile worker loses the job due to industry automation
+= 4
+~ Structural unemployment arises when changes in technology or the structure of an industry make workers' skills obsolete, as when automation replaces textile workers. Seasonal and cyclical cases are other types.
+
+Q 45 | eco | Money, Banking & Finance
+What was a significant objective of the fiscal and monetary policy reforms initiated in India post 1991?
+(1) To decrease foreign investment in the financial sector
+(2) To stabilise the economy by liberalising interest rates and enhancing financial sector efficiency
+(3) To increase government control over the banking sector
+(4) To maintain fixed interest rates across all financial products
+= 2
+~ Post-1991 reforms aimed to stabilise the economy and improve financial sector efficiency, for example by deregulating interest rates, lowering reserve requirements and allowing private banks.
+
+Q 46 | pol | Constitution & Rights
+As of November 2025, Article 1 of the Indian Constitution classifies Indian territory into how many distinct categories under Constitutional provisions?
+(1) Four
+(2) Three
+(3) Two
+(4) Five
+= 2
+~ Article 1(3) says the territory of India comprises the territories of the States, the Union Territories, and such other territories as may be acquired: three categories.
+
+Q 47 | ih | Modern India
+What event caused Mahatma Gandhi to withdraw the non-cooperation movement in February 1922?
+(1) A decision by the British to suspend restrictions on civil liberties.
+(2) The violent attack on policemen during the Chauri Chaura incident.
+(3) The approval of a new round of constitutional negotiations by London.
+(4) A nationwide strike by textile workers in Bombay and Ahmedabad.
+= 2
+~ In February 1922 a crowd set fire to the police station at Chauri Chaura (Gorakhpur), killing 22 policemen. Gandhi, committed to non-violence, called off the movement.
+
+Q 48 | geo | Indian Geography
+Which irrigation technique is considered most efficient for conserving water?
+(1) Flood irrigation
+(2) Drip irrigation
+(3) Canal irrigation
+(4) Sprinkler irrigation
+= 2
+~ Drip irrigation delivers water drop by drop directly to plant roots, cutting evaporation and runoff losses, so it is the most water-efficient method.
+
+Q 49 | geo | Indian Geography
+Tank irrigation is mainly practiced in which of the following states of India due to uneven terrain and less rainfall?
+(1) West Bengal
+(2) Haryana
+(3) Himachal Pradesh
+(4) Karnataka
+= 4
+~ On the hard, uneven rock surface of the peninsular plateau, with seasonal rivers and modest rainfall, rainwater is stored in tanks; Karnataka, along with Tamil Nadu and Telangana, relies heavily on tank irrigation.
+
+Q 50 | cur | Sports
+Which of the following situations in football leads to a 'Penalty Kick' being awarded?
+(1) A player scores three consecutive goals
+(2) A foul is committed inside the penalty area
+(3) The goalkeeper handles the ball outside the goal
+(4) A player is offside
+= 2
+~ A penalty kick is given when a defending player commits a direct free-kick foul (or handball) inside their own penalty area.
+
+Q 51 | geo | Indian Geography
+Which of the following islands/island groups of India is of coral origin?
+(1) Lakshadweep Islands
+(2) Diu Island
+(3) Nicobar Islands
+(4) Andaman Islands
+= 1
+~ Lakshadweep consists of coral atolls and reefs in the Arabian Sea, while the Andaman and Nicobar Islands are mainly the raised peaks of submerged mountains.
+
+Q 52 | comp | MS Office & Applications
+Which of the following file formats does not get affected by the destination format and version?
+(1) .pptx
+(2) .ppt
+(3) .pdf
+(4) .docx
+= 3
+~ PDF (Portable Document Format) fixes the layout, fonts and images, so the document looks the same on any device, software or version, unlike .docx/.pptx files.
+
+Q 53 | cur | Static GK & Culture
+In which year was the Rashtriya Sanskrit Sansthan established for the development and promotion of Sanskrit?
+(1) 1970
+(2) 1990
+(3) 1960
+(4) 1980
+= 1
+~ The Rashtriya Sanskrit Sansthan was set up by the Government of India in 1970 to develop and promote Sanskrit; it became the Central Sanskrit University in 2020.
+
+Q 54 | comp | Software & Operating Systems
+Which of the following statements is/are true or false about the Windows 11 Task Manager?
+(i) It can monitor network usage and identify which app is using the most bandwidth.
+(ii) It can only view or end unresponsive apps, not start new programs or processes.
+(1) (i) False, (ii) False
+(2) (i) True, (ii) True
+(3) (i) True, (ii) False
+(4) (i) False, (ii) True
+= 3
+~ (i) is true: Task Manager shows per-app network usage. (ii) is false: besides ending tasks, it can start a program through 'Run new task'.
+
+Q 55 | geo | Indian Geography
+The Bhadla Solar Park, one of the largest in the world, is located in which Indian state?
+(1) Gujarat
+(2) Maharashtra
+(3) Rajasthan
+(4) Madhya Pradesh
+= 3
+~ Bhadla Solar Park is in Jodhpur district, Rajasthan, in the Thar Desert, with a capacity of over 2,000 MW.
+
+Q 56 | sci | Science & Technology
+What is the primary goal of the Bharatiya Antariksha Station (BAS) initiative announced by ISRO?
+(1) To privatize satellite launches in India
+(2) To establish an indigenous space station
+(3) To build India's first space telescope
+(4) To launch India's first human mission to Mars
+= 2
+~ Bharatiya Antariksha Station is ISRO's plan for India's own indigenous space station, with the first module targeted for 2028 and full station by 2035.
+
+Q 57 | sci | Physics
+Which of the following SI prefixes has a multiplicative factor of 10^−9 ?
+(1) Milli
+(2) Nano
+(3) Centi
+(4) Micro
+= 2
+~ Nano means 10⁻⁹. Milli is 10⁻³, centi 10⁻² and micro 10⁻⁶.
+
+Q 58 | sci | Physics
+In which of the following cases is the work done negative?
+(1) Force and displacement are between 0° and 90°
+(2) Force and displacement are in the same direction
+(3) Force and displacement are between 90° and 180°
+(4) Force and displacement are mutually perpendicular
+= 3
+~ Work W = Fd cos θ. For θ between 90° and 180°, cos θ is negative, so the work is negative; at 90° it is zero.
+
+Q 59 | ih | Modern India
+In which year was the Indian freedom fighter Tantia Tope, a prominent leader of the Revolt of 1857, executed by the British?
+(1) 1860
+(2) 1859
+(3) 1857
+(4) 1858
+= 2
+~ Tantia Tope, a leading commander of the 1857 revolt, was captured through betrayal and hanged by the British at Shivpuri on 18 April 1859.
+
+Q 60 | ih | Ancient India
+Which of the following rulers issued the famous Junagarh inscription?
+(1) Nahapana
+(2) Kanishka
+(3) Kadphises I
+(4) Rudradaman I
+= 4
+~ The Junagadh (Girnar) rock inscription of about 150 CE was issued by the Western Kshatrapa ruler Rudradaman I; it is an early long inscription in Sanskrit and records repair of the Sudarshana lake.
+
+Q 61 | sci | Science & Technology
+According to a 2025 release by the Department of Science and Technology, the new sodium-ion battery developed at Jawaharlal Nehru Centre for Advanced Scientific Research (JNCASR) can be fast-charged to about 80% in roughly:
+(1) 26 minutes
+(2) 16 minutes
+(3) 36 minutes
+(4) 6 minutes
+= 4
+~ DST reported that the NASICON-type sodium-ion battery developed at JNCASR, Bengaluru, can charge to about 80% in roughly 6 minutes.
+
+Q 62 | eco | Agriculture, Industry & Trade
+The main aim of globalisation in India was to____.
+(1) Promote only self-sufficiency within the nation
+(2) Restrict and close foreign trade completely
+(3) Increase and maintain higher trade barriers
+(4) Integrate Indian economy with global markets
+= 4
+~ Globalisation (from 1991) aimed to integrate the Indian economy with the world economy by easing trade barriers and opening up to foreign investment and technology.
+
+Q 63 | ih | Ancient India
+Kalidasa, the celebrated Sanskrit poet and dramatist, flourished in the court of which Gupta ruler?
+(1) Samudragupta
+(2) Chandragupta II
+(3) Chandragupta I
+(4) Skandagupta
+= 2
+~ Kalidasa is traditionally placed among the Navaratnas (nine gems) of the court of Chandragupta II Vikramaditya.
+
+Q 64 | ih | Ancient India
+Name the popular technique used by the Harappans for casting bronze.
+(1) Sand Casting Technique
+(2) Die Casting Technique
+(3) Lost-Wax Technique
+(4) Open Mould Casting Technique
+= 3
+~ The Harappans cast bronze figures such as the Dancing Girl by the lost-wax (cire perdue) method: a wax model is coated in clay, the wax is melted out and molten metal is poured in.
+
+Q 65 | pol | Judiciary & Constitutional Bodies
+Which of the following judicial approaches is best exemplified by the practice of Public Interest Litigation (PIL) in India?
+(1) Judicial Absolutism
+(2) Judicial Restraint
+(3) Judicial Activism
+(4) Judicial Passivism
+= 3
+~ PIL relaxed the rule of locus standi so courts could act on behalf of the disadvantaged, a key example of judicial activism.
+
+Q 66 | ih | Modern India
+Which policy decision of Lord Curzon directly provoked strong nationalist opposition in the early 1900s?
+(1) Issuing minor administrative regulations that changed routine procedures in provincial departments.
+(2) Revising local body finances by making small adjustments to grants and supervisory rules.
+(3) Altering advisory council arrangements without increasing Indian representation.
+(4) Enacting the Universities Act of 1904, which tightened official control over Indian higher education.
+= 4
+~ Curzon's Indian Universities Act, 1904 increased official control over universities and was seen as an attack on Indian education, provoking strong nationalist protest (along with the 1905 partition of Bengal).
+
+Q 67 | sci | Physics
+What will be the resultant force if a body of mass 10 kg is moving with an acceleration of 5 m/sec²?
+(1) 5 Newton
+(2) 2 Joule
+(3) 2 Newton
+(4) 50 Newton
+= 4
+~ By Newton's second law, F = ma = 10 × 5 = 50 N.
+
+Q 68 | sci | Biology
+Which pancreatic hormone regulates blood glucose levels by stimulating the uptake of glucose by body cells?
+(1) Thyroxine
+(2) Glucagon
+(3) Cortisol
+(4) Insulin
+= 4
+~ Insulin, secreted by beta cells of the pancreas, lowers blood glucose by helping body cells take up glucose. Glucagon does the opposite.
+
+Q 69 | pol | Constitution & Rights
+Which post-100th Amendment is the most recent and aims to reserve seats for women, with certain transitional and delimitation requirements before it becomes fully operational?
+(1) 106th Amendment
+(2) 105th Amendment
+(3) 103rd Amendment
+(4) 104th Amendment
+= 1
+~ The 106th Amendment (2023, Nari Shakti Vandan Adhiniyam) reserves one-third of seats for women in the Lok Sabha and State Assemblies; it takes effect after the next census and delimitation.
+
+Q 70 | cur | International
+Which declaration was NOT signed during PM Modi's visit to France in February 2025?
+(1) India-France Innovation Treaty
+(2) India-France Declaration on Artificial Intelligence
+(3) India-France Cybersecurity Agreement
+(4) India-France Infrastructure Pact
+= 4
+~ During PM Modi's France visit (February 2025, AI Action Summit) the outcomes included the India-France Declaration on Artificial Intelligence and launch of the India-France Year of Innovation 2026; no infrastructure pact was signed.
+
+Q 71 | rea | Series
+What should come in place of ? in the given series based on the English alphabetical order?
+FCZ YVS ROL KHE ?
+(1) DAX
+(2) DZW
+(3) DFG
+(4) DBW
+= 1
+~ Each letter moves 7 back (wrapping around): F→Y, C→V, Z→S, and so on. From KHE: K→D, H→A, E→X, giving DAX.
+
+Q 72 | rea | Analogy & Classification
+BO 7 is related to EI -7 in a certain way. In the same way, CS 10 is related to FM -4. To which of the following is IJ 20 related, following the same logic?
+(1) GJ 9
+(2) OP -3
+(3) HT -6
+(4) LD 6
+= 4
+~ First letter +3, second letter −6, number −14 (B→E, O→I, 7→−7; C→F, S→M, 10→−4). IJ 20 → L, D, 6 = LD 6.
+
+Q 73 | rea | Series
+What should come in place of '?' in the given series based on the English alphabetical order?
+CGT FJW IMZ LPC ?
+(1) OSF
+(2) ORF
+(3) NRE
+(4) QTC
+= 1
+~ Each letter moves +3: CGT → FJW → IMZ → LPC → OSF.
+
+Q 74 | rea | Arrangement & Puzzles
+Seven boxes R, S, T, U, V, W and X are kept one over the other but not necessarily in the same order. V is kept neither at the top nor at the bottom. Only three boxes are kept between U and W. R is kept one of the positions between S and T. W is kept second from the bottom and immediately below T.
+How many boxes are kept between X and T?
+(1) FOUR
+(2) THREE
+(3) ONE
+(4) TWO
+= 3
+~ W is 2nd from the bottom with T just above it (3rd), so X is at the bottom. U is four places from W, i.e. 6th, so S is at the top (V cannot be) and R, V fill 4th-5th. Between X (1st) and T (3rd) there is one box, W.
+
+Q 75 | rea | Miscellaneous Reasoning
+Refer to the following letter series and answer the question that follows. Counting to be done from left to right only.
+(Left) S Z E C A O Q M D P U I J L N X K D (Right)
+How many such vowels are there, each of which is immediately preceded by a consonant and also immediately followed by a vowel?
+(1) Two
+(2) None
+(3) Three
+(4) One
+= 1
+~ Vowels with a consonant just before and a vowel just after: A (C A O) and U (P U I). That is two.
+
+Q 76 | rea | Coding-Decoding
+In a certain code language, "SFOR" is coded as "116" and "WILA" is coded as "90". What is the code for "GMVC" in that given language?
+(1) 120
+(2) 95
+(3) 110
+(4) 90
+= 4
+~ Code = 2 × sum of letter positions: SFOR = 2 × (19+6+15+18) = 116, WILA = 2 × 45 = 90. GMVC = 2 × (7+13+22+3) = 2 × 45 = 90.
+
+Q 77 | rea | Analogy & Classification
+Select the set in which the numbers are related in the same way as are the numbers of the following sets.
+(NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into their constituent digits. E.g. 13 – Operations on 13 such as adding / subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.)
+(5, 3, 16)
+(6, 3, 19)
+(1) (3, 5, 15)
+(2) (1, 7, 8)
+(3) (7, 3, 20)
+(4) (4, 6, 21)
+= 2
+~ Rule: first × second + 1 = third (5×3+1 = 16, 6×3+1 = 19). For (1, 7, 8): 1×7+1 = 8. The others fail (16≠15, 22≠20, 25≠21).
+
+Q 78 | rea | Blood Relations & Directions
+In a certain code language,
+A + B means 'A is the husband of B',
+A - B means 'A is the brother of B',
+A × B means 'A is the mother of B', and
+A ÷ B means 'A is the sister of B'.
+Based on the above, how is G related to R if 'G ÷ H + I × T - R'?
+(1) Brother's wife
+(2) Mother's sister
+(3) Father's mother
+(4) Father's sister
+= 4
+~ G is H's sister; H is I's husband; I is T's mother; T is R's brother. So H is R's father and G is R's father's sister.
+
+Q 79 | rea | Arrangement & Puzzles
+Seven boxes B, C, D, E, Q, R and S are kept one over the other but not necessarily in the same order. No box is kept below C. Only two boxes are kept between E and C. Only Q is kept above D. S is kept at some place below B but at some place above R. Which box is kept immediately above S?
+(1) B
+(2) E
+(3) R
+(4) D
+= 2
+~ C is at the bottom, so E is 4th from the bottom; Q is at the top and D 6th. The remaining places 2, 3, 5 go to R, S, B in that order (R below S below B). S is 3rd and E (4th) is immediately above it.
+
+Q 80 | rea | Arrangement & Puzzles
+Seven boxes C,D,E,F,G,H and P are kept one over the other but not necessarily in the same order. C is kept second from the bottom. Only three boxes are kept between C and G. F is kept at one of the positions below C. Only H is kept between G and P. E is kept at one of the positions above G. How many boxes are kept between D and E?
+(1) Three
+(2) Four
+(3) Two
+(4) One
+= 1
+~ C is 2nd from the bottom, G is 6th, F is at the bottom. P is 4th with H (5th) between P and G, E is at the top (7th) and D takes the 3rd place. Between D (3rd) and E (7th) there are three boxes.
+
+Q 81 | rea | Blood Relations & Directions
+In a certain code language,
+A @ B means 'A is the mother of B',
+A & B means 'A is the husband of B',
+A # B means 'A is the father of B',
+A % B means 'A is the son of B' and
+A * B means 'A is the daughter of B'.
+If G * K & V @ P # W % J, then how is J related to G?
+(1) Mother's brother's son
+(2) Brother's wife
+(3) Brother's daughter
+(4) Sister's son
+= 2
+~ G is K's daughter; K is V's husband; V is P's mother, so P is G's brother. P is W's father and W is J's son, so J is P's wife: J is G's brother's wife.
+
+Q 82 | rea | Analogy & Classification
+Based on the English alphabetical order, three of the following four letter-cluster pairs are alike in a certain way and thus form a group. Which is the one that does not belong to that group?
+(Note: The odd one out is not based on the number of consonants/vowels or their position in the letter-cluster pairs.)
+(1) RL-IQ
+(2) OI – EN
+(3) VP – MU
+(4) CW-TB
+= 2
+~ In each pair the first letter moves −6 and the second +8 (R→L, I→Q; V→P, M→U; C→W, T→B). In OI – EN, E → N is +9, so it is the odd one.
+
+Q 83 | rea | Series
+What should come in place of '?' in the given series?
+217 190 165 142 121 102 ?
+(1) 92
+(2) 87
+(3) 90
+(4) 85
+= 4
+~ Differences are −27, −25, −23, −21, −19, so the next is −17: 102 − 17 = 85.
+
+Q 84 | rea | Series
+What should come in place of the question mark (?) in the given series based on the English alphabetical order?
+ACE DFH GIK JLN ?
+(1) OQS
+(2) MPQ
+(3) MOQ
+(4) NQT
+= 3
+~ Each cluster has letters with a gap of one (+2, +2), and each cluster starts 3 after the previous: A, D, G, J, M. So MOQ.
+
+Q 85 | rea | Analogy & Classification
+BGKM is related to HKMN in a certain way based on the English alphabetical order. In the same way, FHNP is related to LLPQ.
+To which of the following is NRTX related, following the same logic?
+(1) GFLN
+(2) TVVY
+(3) SWYC
+(4) TXZD
+= 2
+~ Letters change by +6, +4, +2, +1 (B→H, G→K, K→M, M→N). NRTX → T, V, V, Y = TVVY.
+
+Q 86 | rea | Analogy & Classification
+Based on the English alphabetical order, three of the following four are alike in a certain way and thus form a group. Which is the one that does not belong to that group?
+(Note: The odd man out is not based on the number of consonants/vowels or their position in the letter cluster.)
+(1) CEH
+(2) PRU
+(3) UWX
+(4) JLO
+= 3
+~ CEH, PRU and JLO follow +2, +3. UWX follows +2, +1, so it is the odd one.
+
+Q 87 | rea | Arrangement & Puzzles
+Seven people H, I, J, K, W, Y and Z are sitting in a row facing north. Only three people sit between H and W. K sits to the immediate left of W. No one sits to the right of I. Only two people sit between I and K. Z sits to the immediate right of J. How many people sit between Y and Z?
+(1) One
+(2) Three
+(3) Four
+(4) Two
+= 4
+~ I is at the right end; K is three places to its left (4th from left) with W just right of K (5th), so H is at the left end. J-Z must take places 2-3 and Y the 6th. Between Y (6th) and Z (3rd) sit K and W: two people.
+
+Q 88 | rea | Mathematical Operations
+What will come in place of the question mark (?) in the following equation if '+' and '−' are interchanged and '×' and '÷' are interchanged?
+2814 × 7 - 3 ÷ 75 + 5 = ?
+(1) 321
+(2) 622
+(3) 421
+(4) 522
+= 2
+~ After interchanging: 2814 ÷ 7 + 3 × 75 − 5 = 402 + 225 − 5 = 622.
+
+Q 89 | rea | Miscellaneous Reasoning
+If 2 is added to each odd digit and 2 is subtracted from each even digit in the number 7213546, which of the following digits will be third from the left in the new number thus formed?
+(1) 7
+(2) 9
+(3) 5
+(4) 3
+= 4
+~ 7→9, 2→0, 1→3, 3→5, 5→7, 4→2, 6→4 gives 9035724. The third digit from the left is 3.
+
+Q 90 | rea | Miscellaneous Reasoning
+Each letter in the word GUILDER is arranged in the English alphabetical order. How many letters are there in the English alphabetical order between the letter which is fourth from the left and the one which is second from the right in the new letter cluster thus formed?
+(1) 8
+(2) 11
+(3) 9
+(4) 7
+= 1
+~ Alphabetical order: D E G I L R U. Fourth from left is I and second from right is R. Between I and R in the alphabet lie J to Q: 8 letters.
+
+Q 91 | rea | Syllogism & Statements
+Read the given statement(s) and conclusions carefully. Assuming that the information given in the statements is true, even if it appears to be at variance with commonly known facts, decide which of the given conclusions logically follow(s) from the statement(s).
+Statements: All eggs are squares. Some crows are eggs.
+Conclusion (I): Some squares are crows.
+Conclusion (II): All eggs are crows.
+(1) Both conclusions (I) and (II) follow
+(2) Only conclusion (I) follows
+(3) Neither conclusion (I) nor (II) follows
+(4) Only conclusion (II) follows
+= 2
+~ Some crows are eggs and all eggs are squares, so those crows are squares: 'Some squares are crows' follows. 'All eggs are crows' does not follow.
+
+Q 92 | rea | Coding-Decoding
+In a certain code language, 'eagle gum novel' is coded as 'fq ko hz' and 'novel fresh zebra' is coded as 'ko ef ni'. How is 'novel' coded in the given language?
+(1) ef
+(2) hz
+(3) fq
+(4) ko
+= 4
+~ 'novel' is the only common word in both sentences and 'ko' the only common code, so novel = ko.
+
+Q 93 | rea | Mathematical Operations
+If 'A' stands for '÷', 'B' stands for '×', 'C' stands for '+' and 'D' stands for '−', then the resultant of which of the following will be 486?
+(1) 404 A 4 C 15 D 50 B 8
+(2) 404 D 4 D 15 C 50 A 8
+(3) 404 B 4 D 15 C 50 A 8
+(4) 404 A 4 D 15 C 50 B 8
+= 4
+~ Option 4 becomes 404 ÷ 4 − 15 + 50 × 8 = 101 − 15 + 400 = 486.
+
+Q 94 | rea | Blood Relations & Directions
+Mr. Yorly starts from Point A and drives 9 km towards North. He then takes a left turn, drives 13 km, turns left and drives 19 km. He then takes a left turn and drives 44 km. He takes a final left turn, drives 10 km and stops at Point P. How far (shortest distance) and towards which direction should he drive in order to reach Point A again?
+(All turns are 90 degrees turns only unless specified.)
+(1) 35 km to the North
+(2) 33 km to the South
+(3) 31 km to the West
+(4) 22 km to the East
+= 3
+~ Taking A as (0, 0): north 9 → (0, 9); west 13 → (−13, 9); south 19 → (−13, −10); east 44 → (31, −10); north 10 → (31, 0). P is 31 km east of A, so he must drive 31 km west.
+
+Q 95 | rea | Series
+What should come in place of the '?' in the given series?
+43 ? 31 67 19 79
+(1) 50
+(2) 52
+(3) 60
+(4) 55
+= 4
+~ Two alternating series: 43, 31, 19 (−12) and ?, 67, 79 (+12). So ? = 67 − 12 = 55.
+
+Q 96 | rea | Analogy & Classification
+Based on the English alphabetical order, three of the following four letter-cluster pairs are alike in a certain way and thus form a group. Which is the one that does not belong to that group?
+(Note: The odd one out is not based on the number of consonants/vowels or their position in the letter-cluster.)
+(1) HC - GB
+(2) JE - MK
+(3) NI - MH
+(4) LG - KF
+= 2
+~ In HC-GB, NI-MH and LG-KF each cluster has letters 5 apart and the second cluster is one step back. In JE-MK, M to K is 2 apart, so it is the odd one.
+
+Q 97 | rea | Arrangement & Puzzles
+Ar, Bg, Cf, Dn, Ej, Fm and Gv are sitting around a circular table, facing the centre.
+Bg sits third to the right of Ej. Gv sits third to the left of Ej. Fm is the immediate neighbour of Cf and Bg. Dn is not an immediate neighbour of Ej.
+How many people sit between Ar and Fm when counted from the left of Fm?
+(1) Four
+(2) One
+(3) Two
+(4) Three
+= 3
+~ Seating (to the right in order): Ej, Cf, Fm, Bg, Gv, Dn, Ar, which satisfies all clues. Counting to the left of Fm: Cf, Ej, then Ar, so two people sit between them.
+
+Q 98 | rea | Miscellaneous Reasoning
+Select the option that represents the correct order of the given words as they would appear in an English dictionary.
+1. Bright
+2. Bring
+3. Bread
+4. Break
+5. Brain
+(1) 5, 3, 4, 1, 2
+(2) 5, 3, 1, 2, 4
+(3) 2, 5, 1, 4, 3
+(4) 1, 5, 4, 2, 3
+= 1
+~ Brain (a) comes first; Bread and Break (ea…d before ea…k); then Bright before Bring (h before n). Order: 5, 3, 4, 1, 2.
+
+Q 99 | rea | Analogy & Classification
+LHLP is related to TPTX in a certain way based on the English alphabetical order. In the same way, DZDH is related to LHLP. To which of the following is JFJN related, following the same logic?
+(1) RNQV
+(2) ROQW
+(3) RMQV
+(4) RNRV
+= 4
+~ Each letter moves +8 (L→T, H→P; D→L, Z→H). JFJN → RNRV.
+
+Q 100 | rea | Syllogism & Statements
+Read the given statement(s) and conclusions carefully. Assuming that the information given in the statements is true, even if it appears to be at variance with commonly known facts, decide which of the given conclusions logically follow(s) from the statement(s).
+Statements: All carrots are onions. All onions are peas.
+Conclusions (I) : All peas are carrots.
+Conclusions (II) : Some onions are carrots.
+(1) Both conclusions (I) and (II) follow
+(2) Only conclusion (II) follows
+(3) Neither conclusion (I) nor (II) follows
+(4) Only conclusion (I) follows
+= 2
+~ All carrots are onions, so some onions are carrots: (II) follows. 'All peas are carrots' is not implied, so (I) does not follow.

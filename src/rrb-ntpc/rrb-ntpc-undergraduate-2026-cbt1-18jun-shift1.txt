@@ -1,0 +1,931 @@
+# RRB NTPC Undergraduate Level CBT-1 (CEN 07/2025), held 18 June 2026, Shift 1. 100 questions, 100 marks, 90 minutes, -1/3 for a wrong answer.
+# Source: the question paper as printed from the RRB portal (candidate response sheet; text via Prepp, whose answers match RRB's sheets on every question checked in the 16 and 27 March papers); answers are the options RRB marked correct on that sheet. Explanations by Learn with Anil.
+
+Q 1 | qa | Algebra
+The sum of two positive numbers is 26 and their product is 144. The positive difference between them is:
+(1) 5
+(2) 13
+(3) 10
+(4) 16
+= 3
+~ (a − b)² = (a + b)² − 4ab = 676 − 576 = 100, so the difference is 10 (the numbers are 18 and 8).
+
+Q 2 | qa | Percentage, Profit & Interest
+The price of a laptop was initially 1,200. During a sale, the price was first reduced by 20%, and then an additional discount of 15% was applied to the new price. What is the final price of the laptop?
+(1) 780
+(2) 816
+(3) 899
+(4) 799
+= 2
+~ 1200 × 0.80 = 960, then 960 × 0.85 = 816.
+
+Q 3 | qa | Number System & Simplification
+Three numbers are in the ratio 3:2:13, and their LCM is 2574. Their HCF is:
+(1) 23
+(2) 33
+(3) 43
+(4) 76
+= 2
+~ Let the numbers be 3x, 2x, 13x with HCF x. Their LCM is 78x = 2574, so x = 33.
+
+Q 4 | qa | Percentage, Profit & Interest
+A shopkeeper sells an article for ₹1,200 at a 20% profit. At what price (in ₹) should he sell the article to incur a loss of 10%?
+(1) ₹950
+(2) ₹875
+(3) ₹900
+(4) ₹980
+= 3
+~ CP = 1200/1.2 = ₹1000. For a 10% loss, SP = 1000 × 0.9 = ₹900.
+
+Q 5 | qa | Number System & Simplification
+The L.C.M. of two numbers is 210 and their H.C.F. is 3. If the first number is divided by 3, the quotient is 7 and the remainder is 0. The second number is:
+(1) 25
+(2) 30
+(3) 60
+(4) 35
+= 2
+~ The first number is 3 × 7 = 21. Second = HCF × LCM/first = 3 × 210/21 = 30.
+
+Q 6 | qa | Time, Work, Speed & Distance
+Two taps can fill a cistern in 4 hours and 19 hours, respectively. A third tap can empty it in 19 hours. How long (in hours) will it take to fill one-fourth of the empty cistern if all the taps are opened together?
+(1) 3
+(2) 1
+(3) 2
+(4) 4
+= 2
+~ Net filling per hour = 1/4 + 1/19 − 1/19 = 1/4. So one-fourth of the cistern fills in 1 hour.
+
+Q 7 | qa | Geometry
+ABCD is a quadrilateral in which AB ∥ DC, and E and F are the mid points of the diagonals AC and BD, respectively. If AB = 21 cm, BC = 33 cm, DC = 11 cm, and AD = 52 cm, then what is the length (in cm) of EF?
+(1) 3
+(2) 4
+(3) 6
+(4) 5
+= 4
+~ In a trapezium, the segment joining the midpoints of the diagonals equals half the difference of the parallel sides: EF = (21 − 11)/2 = 5 cm.
+
+Q 8 | qa | Mensuration
+A solid cylinder of radius 35 cm and height 50 cm is melted and recast into smaller identical cylinders, each having radius 3.5 cm and height 15 cm. How many complete such smaller cylinders are formed?
+(1) 121
+(2) 222
+(3) 333
+(4) 260
+= 3
+~ Number = (35² × 50)/(3.5² × 15) = 100 × 50/15 = 333.3, so 333 complete cylinders.
+
+Q 9 | qa | Ratio, Average & Mixtures
+Amit and Raghav invest in a business in the ratio 5:7. If the total profit is ₹48,000, what is Raghav’s share?
+(1) ₹26,000
+(2) ₹28,000
+(3) ₹30,000
+(4) ₹32,000
+= 2
+~ Raghav's share = 7/12 × 48000 = ₹28,000.
+
+Q 10 | qa | Percentage, Profit & Interest
+A sum of money is invested at a simple interest rate of 8% per annum. After 3 years, the simple interest earned is ₹1,920. What is the principal invested?
+(1) ₹8,000
+(2) ₹6,000
+(3) ₹7,500
+(4) ₹9,000
+= 1
+~ P = SI × 100/(R × T) = 1920 × 100/(8 × 3) = ₹8,000.
+
+Q 11 | qa | Percentage, Profit & Interest
+A dishonest shopkeeper claims to sell 1 kg of rice at the cost price per kg. He actually uses a weight of 1200 g while purchasing rice, and a weight of 840 g while selling rice. What is the overall percentage profit made by the shopkeeper?
+(Round off the result to two decimal places.)
+(1) 42.86%
+(2) 43.44%
+(3) 41.78%
+(4) 40.33%
+= 1
+~ For the price of 1000 g he receives 1200 g when buying, and gives 840 g when selling. 840 g cost him 840/1200 = 0.7 of the price he receives, so profit = (1 − 0.7)/0.7 × 100 = 42.86%.
+
+Q 12 | qa | Ratio, Average & Mixtures
+In an educational institute, the ratio of male students to female students is 4:3. The ratio of the same female students to teaching staff is 8:1. Find the ratio of total students (male + female) to teaching staff.
+(1) 66 : 7
+(2) 27 : 1
+(3) 21 : 2
+(4) 56 : 3
+= 4
+~ Make the female term equal: M : F = 32 : 24 and F : T = 24 : 3. Students : staff = (32 + 24) : 3 = 56 : 3.
+
+Q 13 | qa | Ratio, Average & Mixtures
+Three classes have 60, 40, and 50 students respectively. Their average marks are 65, 72, and 60. What is the average mark of all 150 students combined?
+(1) 70
+(2) 65.2
+(3) 60
+(4) 67
+= 2
+~ Total marks = 60 × 65 + 40 × 72 + 50 × 60 = 3900 + 2880 + 3000 = 9780. Average = 9780/150 = 65.2.
+
+Q 14 | qa | Data Interpretation & Statistics
+What is the mode of the following data?
+53, 46, 55, 53, 40, 48, 53, 47, 41, 54, 43, 55, 54, 51, 43, 42, 44, 47
+(1) 46
+(2) 48
+(3) 53
+(4) 55
+= 3
+~ 53 occurs three times, more than any other value (55, 54, 43, 47 occur twice), so the mode is 53.
+
+Q 15 | qa | Algebra
+The difference between two numbers is 8. If twice the larger number is 4 more than three times the smaller number, what is the larger number?
+(1) 18
+(2) 16
+(3) 20
+(4) 14
+= 3
+~ x − y = 8 and 2x = 3y + 4. Substituting x = y + 8: 2y + 16 = 3y + 4, so y = 12 and x = 20.
+
+Q 16 | qa | Percentage, Profit & Interest
+The price of a book is increased from ₹200 to ₹220. What is the percentage increase in the price?
+(1) 8%
+(2) 10%
+(3) 12%
+(4) 5%
+= 2
+~ Increase = 20 on 200, i.e. 20/200 × 100 = 10%.
+
+Q 17 | qa | Number System & Simplification
+If 3⁻²²+3⁻¹⁹+3⁻¹⁷+3⁻¹⁶=k· 3⁻²⁴, then find the value of k.
+(1) 9000
+(2) 900
+(3) 1000
+(4) 3000
+= 1
+~ Multiply both sides by 3²⁴: k = 3² + 3⁵ + 3⁷ + 3⁸ = 9 + 243 + 2187 + 6561 = 9000.
+
+Q 18 | qa | Time, Work, Speed & Distance
+Two pipes, A and B, can fill a tank in 20 minutes and 30 minutes, respectively. A waste pipe C can empty it in 60 minutes. All three are opened together. After 10 minutes, pipe C is closed. How much total time will it take to fill the tank?
+(1) 14 minutes
+(2) 15 minutes
+(3) 17 minutes
+(4) 12 minutes
+= 1
+~ In 10 min all three fill (1/20 + 1/30 − 1/60) × 10 = 2/3. A and B then fill the remaining 1/3 at 1/12 per min in 4 min. Total = 14 minutes.
+
+Q 19 | qa | Time, Work, Speed & Distance
+A train A passes a fixed pole in 24 seconds. The same train completely crosses another train B of length 150 m coming from the opposite direction in 20 seconds. Train B’s speed is 54 km/h. Find the length and the speed of train A.
+(1) 900 m and 134 km/h
+(2) 600 m and 135 km/h
+(3) 500 m and 135 km/h
+(4) 900 m and 135 km/h
+= 4
+~ Let A's speed be v m/s; its length is 24v. B's speed = 15 m/s. 24v + 150 = 20(v + 15) gives v = 37.5 m/s = 135 km/h, and length = 24 × 37.5 = 900 m.
+
+Q 20 | qa | Percentage, Profit & Interest
+A pen is priced at ₹47. A scheme offers “Buy 4, Get 1 at 50% off”. What is the effective price per pen?
+(1) ₹42.30
+(2) ₹40.30
+(3) ₹38.30
+(4) ₹39.30
+= 1
+~ 5 pens cost 4 × 47 + 23.50 = ₹211.50. Price per pen = 211.50/5 = ₹42.30.
+
+Q 21 | qa | Mensuration
+A cylindrical pipe has an external radius of 8 cm and an internal radius of 7 cm. If its length is 20 cm, what is the volume of material used in the pipe?
+(Use π = 3.14)
+(1) 192 cubic cm
+(2) 201 cubic cm
+(3) 320 cubic cm
+(4) 942 cubic cm
+= 4
+~ Volume = π(R² − r²)h = 3.14 × (64 − 49) × 20 = 3.14 × 300 = 942 cm³.
+
+Q 22 | qa | Ratio, Average & Mixtures
+If x is the fourth proportional of 37, 25 and 888, what is the value of x?
+(1) 400
+(2) 800
+(3) 500
+(4) 600
+= 4
+~ 37 : 25 = 888 : x, so x = 25 × 888/37 = 25 × 24 = 600.
+
+Q 23 | qa | Time, Work, Speed & Distance
+A daily commuter usually reaches his office on time by driving at a speed of 40 km/hr. One day, due to traffic, he drives at 30 km/hr and reaches 20 minutes late. What is the distance to his office?
+(1) 40 km
+(2) 60 km
+(3) 50 km
+(4) 30 km
+= 1
+~ d/30 − d/40 = 20 min = 1/3 h, so d/120 = 1/3 and d = 40 km.
+
+Q 24 | qa | Trigonometry & Heights
+Which of the expressions given below has the same value as that of cos²θ + sin²θ?
+(1) 1+tan²θ - (1-sec²θ)
+(2) cosec²θ + sec²θ
+(3) cosec²θ + cot²θ
+(4) 1+tan²θ + (1-sec²θ)
+= 4
+~ cos²θ + sin²θ = 1. Since sec²θ = 1 + tan²θ, option 4 gives 1 + tan²θ + 1 − sec²θ = sec²θ + 1 − sec²θ = 1.
+
+Q 25 | qa | Percentage, Profit & Interest
+What sum (in ₹) will earn a simple interest of ₹1,320 in 4 years at 12% per year rate of interest?
+(1) 5,500
+(2) 633.6
+(3) 1,375
+(4) 2,750
+= 4
+~ P = 1320 × 100/(12 × 4) = ₹2,750.
+
+Q 26 | qa | Number System & Simplification
+What least value must be given to n so that the number 5135n2 becomes divisible by 9?
+(1) 5
+(2) 3
+(3) 4
+(4) 2
+= 4
+~ Digit sum = 5 + 1 + 3 + 5 + n + 2 = 16 + n, which must be a multiple of 9. The least n is 2 (sum 18).
+
+Q 27 | qa | Algebra
+Five years ago, Rahul was twice as old as his brother. If Rahul is 10 years older than his brother, what is Rahul’s present age?
+(1) 15 years
+(2) 25 years
+(3) 30 years
+(4) 20 years
+= 2
+~ Let the brother be B; Rahul = B + 10. B + 5 = 2(B − 5) gives B = 15, so Rahul is 25.
+
+Q 28 | qa | Percentage, Profit & Interest
+A person spends 75% of his income. If his income increases by 20% and his expenditure increases by 10%, what is the percentage change in his savings?
+(1) 60% increase
+(2) 50% increase
+(3) 40% increase
+(4) 25% increase
+= 2
+~ Income 100, expense 75, saving 25. New income 120, new expense 82.5, new saving 37.5. Change = 12.5/25 × 100 = 50% increase.
+
+Q 29 | qa | Algebra
+If 2^(x) - 2^(x-1) = 32, then the value of (2x-1)/(2x+3) is:
+(1) 11/14
+(2) 11/15
+(3) 11/12
+(4) 11/13
+= 2
+~ 2ˣ − 2ˣ⁻¹ = 2ˣ⁻¹ = 32 = 2⁵, so x = 6. (2x − 1)/(2x + 3) = 11/15.
+
+Q 30 | qa | Number System & Simplification
+The 7-digit number 77A444B is divisible by 24. What is the maximum value of (A + B)?
+(1) 13
+(2) 12
+(3) 15
+(4) 16
+= 4
+~ For 8: 44B must be divisible by 8, so B = 0 or 8. For 3: digit sum 26 + A + B must be a multiple of 3; with B = 8, A can be 8. Maximum A + B = 16.
+
+Q 31 | comp | Internet, Networking & Security
+During group project file sharing in the CSE classroom, LAN connects which devices directly?
+(1) Global internet servers across continents
+(2) Local computers within the same building
+(3) Printers connected via Bluetooth pairing
+(4) Satellite phones for remote areas only
+= 2
+~ A LAN (Local Area Network) links computers in a small area such as one building or campus so they can share files and printers.
+
+Q 32 | ih | Art & Culture
+Which of the following traditions are the two major streams of Indian classical music?
+(1) Tribal Folk and Bhakti
+(2) Carnatic and Rajasthani Folk
+(3) Hindustani and Western Classical
+(4) Hindustani and Carnatic
+= 4
+~ Indian classical music has two main streams: Hindustani, mainly in the north, and Carnatic, mainly in the south.
+
+Q 33 | pol | Local Government & Governance
+Elections to Panchayats and Municipalities are managed by which body according to the Constitution?
+(1) Lok Sabha Secretariat
+(2) District Magistrates
+(3) State Election Commissions
+(4) Central Election Commission
+= 3
+~ Articles 243K and 243ZA give the conduct of Panchayat and Municipal elections to the State Election Commission of each state.
+
+Q 34 | eco | Planning, Growth & Budget
+The overall Labour Force Participation Rate (LFPR) for persons aged 15 years and above increased to what percentage in October 2025?
+(1) 54.2%
+(2) 55.0%
+(3) 55.4%
+(4) 56.1%
+= 3
+~ As per the monthly Periodic Labour Force Survey bulletin, LFPR for persons aged 15+ rose to 55.4% in October 2025.
+
+Q 35 | comp | Software & Operating Systems
+Which of the following shortcut keys opens File Explorer directly in MS Windows?
+(1) Ctrl + E
+(2) Shift + E
+(3) Windows logo key + E
+(4) Alt + E
+= 3
+~ Windows logo key + E opens File Explorer directly.
+
+Q 36 | cur | International
+In June 2025, which major summit was hosted for the first time by the Netherlands in The Hague (24–25 June)?
+(1) EU-27 Summit
+(2) ASEAN Summit
+(3) G7 Summit
+(4) NATO Summit
+= 4
+~ The 2025 NATO Summit was held in The Hague on 24–25 June, the first NATO summit hosted by the Netherlands.
+
+Q 37 | pol | Constitution & Rights
+The phrase “internal disturbance” in the Emergency provisions of the Constitution of India was replaced with which term?
+(1) Civil unrest
+(2) Armed rebellion
+(3) National instability
+(4) Internal security threat
+= 2
+~ The 44th Amendment (1978) replaced 'internal disturbance' with 'armed rebellion' as a ground for a national emergency under Article 352.
+
+Q 38 | ih | Medieval India
+Who among the following introduced the system of branding of horses (dagh) and maintaining descriptive rolls of soldiers (chehra)?
+(1) Muhammad bin Tughlaq
+(2) Alauddin Khalji
+(3) Iltutmish
+(4) Balban
+= 2
+~ Alauddin Khalji introduced dagh (branding of horses) and chehra (descriptive rolls of soldiers) to stop fraud in his army.
+
+Q 39 | comp | Computer Basics & Hardware
+Which statement is True or False regarding a computer's characteristics?
+(i) Accuracy guarantees zero errors in output, even with flawed input.
+(ii) No IQ means a computer cannot perform tasks without explicit instructions from the user or programmer.
+(1) (i) False, (ii) False
+(2) (i) True, (ii) False
+(3) (i) False, (ii) True
+(4) (i) True, (ii) True
+= 3
+~ (i) is false: with wrong input a computer gives wrong output (garbage in, garbage out). (ii) is true: a computer has no intelligence of its own and acts only on given instructions.
+
+Q 40 | eco | Money, Banking & Finance
+Which of the following was NOT a key objective of the demonetisation initiative implemented in November 2016?
+(1) Increasing reliance on cash transactions
+(2) Curbing corruption and black money
+(3) Promoting digital payments and a cashless economy
+(4) Reducing counterfeit currency and terror financing
+= 1
+~ Demonetisation aimed to curb black money and fake notes and to push digital payments, i.e. to reduce cash use. Increasing reliance on cash was not an objective.
+
+Q 41 | sci | Physics
+The quantity represented by the unit volt per ampere corresponds to which electrical unit?
+(1) Ohm
+(2) Coulomb
+(3) Watt
+(4) Joule
+= 1
+~ By Ohm's law R = V/I, so volt per ampere is the ohm, the unit of resistance.
+
+Q 42 | eco | Agriculture, Industry & Trade
+Metro trains in India are built and operated mainly in partnership with which Ministry of the Government of India?
+(1) Ministry of Urban Development
+(2) Ministry of Civil Aviation
+(3) Ministry of Railways
+(4) Ministry of Road Transport
+= 1
+~ Metro rail projects come under the Ministry of Urban Development (now the Ministry of Housing and Urban Affairs), usually as joint ventures with state governments.
+
+Q 43 | cur | Awards, Books & Persons
+Who is known for popularising the Santoor, an Indian classical instrument, globally?
+(1) Pandit Ravi Shankar
+(2) Pandit Hariprasad Chaurasia
+(3) Pandit Shivkumar Sharma
+(4) Ustad Amjad Ali Khan
+= 3
+~ Pandit Shivkumar Sharma took the santoor, a Kashmiri folk instrument, to the classical stage and made it known worldwide. Hariprasad Chaurasia is a flautist, Ravi Shankar a sitarist and Amjad Ali Khan a sarod player.
+
+Q 44 | geo | Indian Geography
+Which organization is responsible for the development and regulation of navigation through rivers and canals in India?
+(1) National Highway Authority of India
+(2) Shipping Corporation of India
+(3) Central Water Commission
+(4) Inland Waterways Authority of India
+= 4
+~ The Inland Waterways Authority of India (1986) develops and regulates inland waterways, including the National Waterways on rivers and canals.
+
+Q 45 | pol | Constitution & Rights
+Under the Fifth Schedule of the Indian Constitution, which States are excluded from the definition of State?
+(1) Assam, Meghalaya, Tripura, Nagaland
+(2) Assam, Manipur, Meghalaya
+(3) Assam, Meghalaya, Tripura, Mizoram
+(4) Assam, Mizoram, Arunachal Pradesh, Sikkim
+= 3
+~ For the Fifth Schedule, 'State' does not include Assam, Meghalaya, Tripura and Mizoram, because their tribal areas are covered by the Sixth Schedule.
+
+Q 46 | eco | Planning, Growth & Budget
+How did the Rangarajan Group recommend updating the poverty line in the future?
+(1) By removing the concept of poverty line altogether
+(2) By using the Fisher Index with data from NSSO
+(3) By relying on the National Accounts Statistics
+(4) By using a relative poverty measure compared to an absolute measure
+= 2
+~ The Rangarajan Expert Group (2014) recommended updating the poverty line over time using the Fisher price index built from NSSO data.
+
+Q 47 | geo | World & Physical Geography
+What demographic shift characterizes Brazil’s transition since the 1980s?
+(1) High births with low longevity
+(2) Rising urban mortality
+(3) Falling birth and death rates
+(4) Stable fertility with immigration
+= 3
+~ Since the 1980s Brazil has moved to a later stage of demographic transition, with both birth and death rates falling.
+
+Q 48 | sci | Biology
+The phenotype short in pea plants is expressed by which allele combination?
+(1) TT
+(2) tt
+(3) tT
+(4) Tt
+= 2
+~ Tall (T) is dominant over short (t), so the short phenotype appears only when both alleles are recessive: tt.
+
+Q 49 | pol | Government & Parliament
+Which of the following Amendments to the Constitution of India allows both the centre and states to levy the Goods and Services Tax (GST)?
+(1) 101st Amendment, 2016
+(2) 67th Amendment, 1990
+(3) 74th Amendment, 1992
+(4) 80th Amendment, 2000
+= 1
+~ The 101st Constitutional Amendment Act, 2016 introduced GST and, through Article 246A, gave both Parliament and state legislatures power to levy it.
+
+Q 50 | pol | Government & Parliament
+How does the Vidhan Parishad elect its chairman?
+(1) Appointed by the President
+(2) Elected by members of the Vidhan Parishad
+(3) Elected by members of the Lok Sabha
+(4) Nominated by the Governor
+= 2
+~ Under Article 182, the members of the Legislative Council elect its Chairman and Deputy Chairman from among themselves.
+
+Q 51 | ih | Modern India
+Which factor led to the Mysore rebellion of 1830–31 against the restored Wodeyar administration?
+(1) Protectionist policies designed to shield peasants from levies.
+(2) Expansion of irrigation that reduced the cost of agricultural dues.
+(3) Reduction in policing that strengthened the power of local chiefs.
+(4) Increased revenue pressure that ultimately burdened cultivators.
+= 4
+~ The Nagar (Mysore) revolt of 1830–31 broke out mainly because of heavy land-revenue demands that burdened the peasants.
+
+Q 52 | sci | Chemistry
+Oxidation in a redox reaction involves which of the following?
+(1) Electrons gained
+(2) Electrons lost
+(3) Protons gained
+(4) Protons lost
+= 2
+~ Oxidation is the loss of electrons and reduction is the gain of electrons (OIL RIG).
+
+Q 53 | eco | Agriculture, Industry & Trade
+Which of the following factors does NOT promote globalisation?
+(1) Subsidies and protectionism in domestic markets
+(2) Privatization of state-owned enterprises
+(3) Foreign Direct Investment (FDI)
+(4) Removal of trade barriers
+= 1
+~ Subsidies and protectionism shield the domestic market from foreign competition, so they work against globalisation. Privatisation, FDI and removal of trade barriers promote it.
+
+Q 54 | geo | World & Physical Geography
+Which of the following statements is true regarding the Marine West Coast Climate (Cfb) as per Koeppen's scheme of classification of climate?
+(1) It has a pronounced dry season in summer.
+(2) It is found in the interiors of continents far from the coast.
+(3) It experiences small daily and annual temperature ranges due to oceanic influence.
+(4) It receives less than 20 cm of rainfall annually.
+= 3
+~ Cfb climate lies on the west coasts of continents in mid-latitudes; onshore westerlies from the ocean keep daily and annual temperature ranges small and give rain all year.
+
+Q 55 | geo | World & Physical Geography
+Which of the following does NOT influence the horizontal distribution of air pressure?
+(1) Presence of water vapour
+(2) Ocean salinity
+(3) Air temperature
+(4) Earth's rotation
+= 2
+~ Horizontal pressure differences depend on temperature, water vapour and the earth's rotation; ocean salinity has no direct effect on air pressure.
+
+Q 56 | comp | Software & Operating Systems
+A user wants to quickly access a folder named Reports which is frequently used, but it is deeply nested within the following path: C:\Users\Public\Documents\Projects\2020_Q2\Reports. Which feature of the Windows File Explorer offers the most efficient way to create a one-click shortcut to this folder within the file explorer window itself?
+(1) Pinning the folder to the Start Menu
+(2) Creating a new library and including the folder
+(3) Mapping the folder as a new Network Drive
+(4) Adding the folder to the Quick Access section
+= 4
+~ Pinning a folder to Quick Access puts it in File Explorer's navigation pane, so it opens with one click from any Explorer window.
+
+Q 57 | ih | Modern India
+Which of the following was a unique feature of Arya Samaj meetings, as seen during Dayanand Saraswati's time?
+(1) They involved animal sacrifices
+(2) Women participated equally
+(3) Only Brahmins could attend
+(4) They were held only in temples
+= 2
+~ Dayanand Saraswati's Arya Samaj opposed caste restrictions and idol-centred ritual, supported women's education, and allowed women to take part in its meetings alongside men.
+
+Q 58 | pol | Government & Parliament
+What factors have caused the number of Rajya Sabha seats assigned to States and Union Territories to fluctuate since 1952?
+(1) Reorganization and formation of new States
+(2) Decisions of the Supreme Court
+(3) Economic reforms
+(4) Change in the President’s powers
+= 1
+~ Rajya Sabha seats are allotted by population to states/UTs (Fourth Schedule), so they changed as states were reorganised and new states formed.
+
+Q 59 | sci | Chemistry
+How do antacids reduce pain during indigestion?
+(1) Neutralising excess stomach acid
+(2) Reducing food intake
+(3) Thickening stomach walls
+(4) Increasing acid production
+= 1
+~ Antacids are mild bases such as magnesium hydroxide that neutralise excess hydrochloric acid in the stomach.
+
+Q 60 | ih | Ancient India
+The Rigveda, the oldest of the Vedas, mainly consists of which of the following?
+(1) Ritual manuals
+(2) Epic narratives
+(3) Philosophical essays
+(4) Hymns
+= 4
+~ The Rigveda is a collection of 1028 hymns (suktas) in praise of gods such as Indra, Agni and Varuna.
+
+Q 61 | ih | Ancient India
+Which of the following texts is considered the earliest Vedic composition depicting the life of early Vedic people?
+(1) Samaveda
+(2) Atharvaveda
+(3) Rigveda
+(4) Yajurveda
+= 3
+~ The Rigveda is the earliest Vedic text and the main source on the life of early Vedic people. The Sama, Yajur and Atharva Vedas came later.
+
+Q 62 | cur | International
+Annalena Baerbock, who served as the President of the 80th session of the UN General Assembly in 2025, belongs to which country?
+(1) Czech Republic
+(2) Denmark
+(3) Germany
+(4) Austria
+= 3
+~ Annalena Baerbock, a former German foreign minister, was elected President of the 80th UN General Assembly session in 2025.
+
+Q 63 | cur | National
+What was the theme of World Environmental Health Day 2025 observed on 26 September 2025?
+(1) Clean Air, Healthy People
+(2) Plastic-Free Future
+(3) Protecting Our Planet
+(4) Water for All
+= 1
+~ World Environmental Health Day is observed on 26 September; the 2025 theme was 'Clean Air, Healthy People', focusing on air pollution and health.
+
+Q 64 | cur | National
+In August 2025, which mission did PM Modi announce to stop enemy defence infiltrations and boost India’s attack strength?
+(1) Sudarshan Chakra Mission
+(2) Project Kusha
+(3) Agni‑V Shield Mission
+(4) Mission Trishul
+= 1
+~ In his Independence Day speech on 15 August 2025, PM Modi announced Mission Sudarshan Chakra, a national defence shield to protect key sites and strike back at threats.
+
+Q 65 | cur | International
+India has secured which rank in the Asia Power Index 2025?
+(1) First
+(2) Fourth
+(3) Third
+(4) Second
+= 3
+~ In the Lowy Institute's Asia Power Index 2025, India ranked third, after the USA and China, and is classed as a major power.
+
+Q 66 | geo | Indian Geography
+Which of the following coastal plains contains irregular, indented coastlines with natural harbours?
+(1) Konkan Region
+(2) East Coastal Plain
+(3) Kathiawar Plain
+(4) Rann of Kutch
+= 1
+~ The Konkan coast is part of the submerged western coastal plain; its indented coastline gives natural harbours such as Mumbai. The east coast is a smooth emergent coast with fewer natural harbours.
+
+Q 67 | ih | Modern India
+The Paika Rebellion (1817), considered one of the earliest anti-colonial uprisings, took place in which region?
+(1) Bengal
+(2) Assam
+(3) Odisha
+(4) Maharashtra
+= 3
+~ The Paika Rebellion of 1817 took place in Odisha (Khurda), led by Bakshi Jagabandhu against British revenue and land policies.
+
+Q 68 | cur | Sports
+India’s fourth Asia Cup win in men’s hockey (2025) ended a drought of how many years?
+(1) 12 years
+(2) 10 years
+(3) 8 years
+(4) 5 years
+= 3
+~ India beat South Korea in the 2025 Men's Hockey Asia Cup final at Rajgir; its previous title was in 2017, so the wait was 8 years.
+
+Q 69 | cur | Awards, Books & Persons
+What is the title of the book, released in April 2025 in New Delhi, that compiles Prime Minister Narendra Modi’s speeches on culture?
+(1) Sanskriti Ke Shilpkar
+(2) Modi on Culture and Heritage
+(3) Bharat Ki Sanskritik Yatra
+(4) Sanskriti Ka Panchva Adhyay
+= 4
+~ 'Sanskriti Ka Panchva Adhyay', a compilation of PM Modi's speeches on culture, was released in New Delhi in April 2025.
+
+Q 70 | ih | Ancient India
+Which of the following was a characteristic feature of Harappan street planning?
+(1) Narrow zig-zag streets designed to control traffic flow
+(2) Broad circular roads radiating out from a central square
+(3) Streets intersecting at right angles forming a criss-cross pattern
+(4) Elevated stone causeways replacing ordinary streets
+= 3
+~ Harappan towns followed a grid plan: main streets ran north–south and east–west and crossed at right angles, dividing the town into blocks.
+
+Q 71 | rea | Analogy & Classification
+Based on the English alphabetical order, three of the following four are alike in a certain way and thus form a group. Which is the one that does not belong to that group?
+(Note: The odd man out is not based on the number of consonants/vowels or their position in the letter cluster.)
+(1) PNN
+(2) KHI
+(3) ZWX
+(4) FCD
+= 1
+~ KHI, ZWX and FCD follow −3, +1 (K→H→I, Z→W→X, F→C→D). PNN follows −2, 0, so it is the odd one.
+
+Q 72 | rea | Arrangement & Puzzles
+Seven people F, G, H, L, M, O and Q are sitting in a row facing north. Only two people sit between H and Q. Only H sits to the right of G. Only three people sit between G and F. L sits at some place to the left of O, but at some place to the right of M. How many people sit between M and O?
+(1) Two
+(2) Three
+(3) Four
+(4) One
+= 2
+~ Only H is right of G, so G is 6th and H 7th. F is 2nd (three between G and F) and Q is 4th (two between H and Q). M, L, O fill 1, 3, 5 in that order. Between M (1st) and O (5th) sit F, L and Q: three.
+
+Q 73 | rea | Analogy & Classification
+Select the pair which follows the same pattern as that followed by the two pairs given below. Both pairs follow the same pattern.
+VXW − UWV
+WYX − VXW
+(1) BDC − ACB
+(2) BCA − ACB
+(3) BDC − ZCA
+(4) BCA − ZBA
+= 1
+~ Each letter moves back 1: VXW → UWV and WYX → VXW. Likewise BDC → ACB.
+
+Q 74 | rea | Coding-Decoding
+In a certain code language, ‘salt elbow care’ is coded as ‘zh pv nf’ and ‘night care jar’ is coded as ‘ab po zh’. How is ‘care’ coded in the given language?
+(1) zh
+(2) ab
+(3) nf
+(4) pv
+= 1
+~ 'care' is the only word common to both sentences and 'zh' the only common code, so care = zh.
+
+Q 75 | rea | Miscellaneous Reasoning
+Each of the digits in the number 73912685 is arranged in ascending order from left to right. The position(s) of how many digits will remain unchanged as compared to that in the original number?
+(1) None
+(2) Two
+(3) One
+(4) Three
+= 3
+~ 73912685 rearranged is 12356789. Comparing place by place, only 8 (7th place) stays in position: one digit.
+
+Q 76 | rea | Mathematical Operations
+What will come in place of the question mark (?) in the following equation, if ‘+’ and ‘−’ are interchanged and ‘×’ and ‘÷’ are interchanged?
+39 - 15 ÷ 3 + 124 × 4 = ?
+(1) 59
+(2) 52
+(3) 53
+(4) 50
+= 3
+~ After interchanging: 39 + 15 × 3 − 124 ÷ 4 = 39 + 45 − 31 = 53.
+
+Q 77 | rea | Arrangement & Puzzles
+Seven boxes A, B, C, D, E, F and G are kept one over the other but not necessarily in the same order. D is kept third from the bottom. C is kept above A but below D. Only two boxes are kept between G and F. E is kept above F but below B. How many boxes are kept between E and D?
+(1) Two
+(2) One
+(3) Three
+(4) None
+= 2
+~ From the bottom: D is 3rd, so C is 2nd and A 1st. F, E, B go upward in that order with G two places from F, so F is 4th, E 5th, B 6th and G 7th. One box (F) lies between E and D.
+
+Q 78 | rea | Analogy & Classification
+Select the set in which the numbers are related in the same way as are the numbers of the following sets.
+(NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into their constituent digits. E.g. 13 – Operations on 13 such as adding/subtracting/multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.)
+(15, 12, 37)
+(25, 15, 50)
+(1) (2, 8, 20)
+(2) (23, 5, 40)
+(3) (24, 10, 40)
+(4) (18, 17, 42)
+= 1
+~ Third number = first + second + 10: 15 + 12 + 10 = 37 and 25 + 15 + 10 = 50. Likewise 2 + 8 + 10 = 20.
+
+Q 79 | rea | Arrangement & Puzzles
+Seven boxes A, B, C, D, E, F and G are kept one over the other but not necessarily in the same order. Only G is kept above E. Only C is kept between E and A. Only F is kept below B. How many boxes are kept between C and F?
+(1) 4
+(2) 3
+(3) 1
+(4) 2
+= 2
+~ From the top: G, E, C, A. Only F is below B, so B is 6th, F 7th and D 5th. Between C (3rd) and F (7th) are A, D and B: 3 boxes.
+
+Q 80 | rea | Series
+What should come in place of ‘?’ in the given series based on the English alphabetical order?
+BMS EPV HSY KVB ?
+(1) NYD
+(2) NYE
+(3) OYE
+(4) NXE
+= 2
+~ Each letter moves forward 3: BMS → EPV → HSY → KVB → NYE.
+
+Q 81 | rea | Series
+What should come in place of the ‘?’ in the given series?
+51, 78, 132, 213, 321, ?
+(1) 456
+(2) 462
+(3) 448
+(4) 450
+= 1
+~ Differences are 27, 54, 81, 108 (multiples of 27), so the next is 135: 321 + 135 = 456.
+
+Q 82 | rea | Series
+Which of the following letter-number clusters will replace the question mark (?) in the given series to make it logically complete?
+GCH 10, DZE 21, AWB 32, XTY 43, ?
+(1) UQB 56
+(2) UQV 54
+(3) KPT 56
+(4) LFY 58
+= 2
+~ Each letter moves back 3 (GCH → DZE → AWB → XTY → UQV) and the number rises by 11 (10, 21, 32, 43, 54). Answer: UQV 54.
+
+Q 83 | rea | Arrangement & Puzzles
+Seven boxes A, B, C, D, E, F and G are kept one over the other but not necessarily in the same order. Only two boxes are kept between G and B. Only D is kept above C. No box is kept below B. F is kept at some place below A but at some place above E. How many boxes are kept between D and E?
+(1) 2
+(2) 1
+(3) 4
+(4) 3
+= 3
+~ From the top: D is 1st and C 2nd; B is 7th, so G is 4th. A, F, E fill 3, 5, 6 in that order. Between D (1st) and E (6th) are 4 boxes.
+
+Q 84 | rea | Analogy & Classification
+Based on the English alphabetical order, three of the following four letter-cluster pairs are alike in a certain way and thus form a group. Which is the one that does not belong to that group?
+(Note: The odd one out is not based on the number of consonants/vowels or their position in the letter-cluster.)
+(1) PS − OR
+(2) FI − EH
+(3) KN − JL
+(4) LO − KN
+= 3
+~ In PS–OR, FI–EH and LO–KN both letters go back 1. In KN–JL the second letter goes back 2, so it is the odd one.
+
+Q 85 | rea | Blood Relations & Directions
+Mr. Yorly starts from Point A and drives 29 km towards East. He then takes a right turn, drives 16 km, turns right and drives 39 km. He then takes a right turn and drives 9 km. He then takes a right turn, drives 6 km, turns left and drives 3 km. He takes a final right turn, drives 4 km and stops at Point P. How far (shortest distance) and towards which direction should he drive in order to reach Point A again? (All turns are 90 degrees turns only unless specified.)
+(1) 7 km to the West
+(2) 6 km to the South
+(3) 4 km to the North
+(4) 8 km to the East
+= 3
+~ Taking A as (0, 0): east 29 → (29, 0); south 16 → (29, −16); west 39 → (−10, −16); north 9 → (−10, −7); east 6 → (−4, −7); north 3 → (−4, −4); east 4 → (0, −4). P is 4 km south of A, so he must drive 4 km north.
+
+Q 86 | rea | Miscellaneous Reasoning
+Refer to the following series and answer the question. (Counting to be done from left to right only.) (All numbers are single-digit numbers only.)
+(Left) 5 4 3 1 6 8 8 1 5 7 7 7 4 1 6 2 7 9 1 3 9 7 7 3 9 2 6 (Right)
+How many such odd numbers are there, each of which is immediately preceded by an odd number and also immediately followed by an even number?
+(1) 4
+(2) 2
+(3) 5
+(4) 3
+= 4
+~ Odd numbers with an odd number before and an even number after: 1 in '3 1 6', 7 in '7 7 4' and 9 in '3 9 2'. Count = 3.
+
+Q 87 | rea | Coding-Decoding
+DIOR is related to AEJL in a certain way based on the English alphabetical order. In the same way, RSUT is related to OOPN. To which of the following options is IGFB related, following the same logic?
+(1) FCAV
+(2) FCVA
+(3) FVCA
+(4) FAVC
+= 1
+~ The letters move back 3, 4, 5, 6 in turn (D→A, I→E, O→J, R→L). So I→F, G→C, F→A, B→V, giving FCAV.
+
+Q 88 | rea | Arrangement & Puzzles
+A, B, D, J, O, T and Z are sitting around a circular table facing the center. Only four people sit between B and D when counted from the right of B. O and T are immediate neighbors of J. Exactly four people sit between A and Z when counted from the left of A. Z is not an immediate neighbor of O or D. How many people sit between D and Z when counted from the left of D?
+(1) One
+(2) Three
+(3) Four
+(4) Two
+= 2
+~ Solving the conditions gives the order, going left (clockwise) from A: A, D, O, J, T, Z, B. Counting left from D we pass O, J and T before Z: three people.
+
+Q 89 | rea | Series
+What should come in place of the question mark (?) in the given series based on the English alphabetical order?
+LJL MKM NLN OMO ?
+(1) PQS
+(2) POO
+(3) PNP
+(4) PMO
+= 3
+~ Each letter moves forward 1 per term: LJL, MKM, NLN, OMO, PNP.
+
+Q 90 | rea | Syllogism & Statements
+Read the given statement(s) and conclusions carefully. Assuming that the information given in the statements is true, even if it appears to be at variance with commonly known facts, decide which of the given conclusions logically follow(s) from the statement(s).
+Statements: Some doors are petals. Some flowers are petals.
+Conclusion (I): Some flowers are doors.
+Conclusion (II): All petals are flowers.
+(1) Only conclusion (I) follows
+(2) Both conclusions (I) and (II) follow
+(3) Neither conclusion (I) nor (II) follows
+(4) Only conclusion (II) follows
+= 3
+~ Doors and flowers are linked only through different parts of petals, so 'Some flowers are doors' is not certain. 'Some flowers are petals' does not mean all petals are flowers. Neither follows.
+
+Q 91 | rea | Blood Relations & Directions
+In a certain code language,
+A + B means ‘A is the sister of B’,
+A − B means ‘A is the brother of B’,
+A × B means ‘A is the father of B’ and
+A ÷ B means ‘A is the mother of B’.
+Based on the above, how is M related to R if ‘M × N ÷ O − P + Q − R’?
+(1) Father's father
+(2) Brother
+(3) Father
+(4) Mother's father
+= 4
+~ M is the father of N, and N is the mother of O. O, P, Q and R are siblings (brother/sister links), so N is R's mother and M is R's mother's father.
+
+Q 92 | rea | Miscellaneous Reasoning
+Study the given diagram carefully and answer the question. The numbers in different sections indicate the number of persons. (NOTE: You have to take the given data to be true even if it seems to be at variance from commonly known facts.)
+How many such Consultants are there who are Bankers as well as Advocates?
+(1) 25
+(2) 32
+(3) 17
+(4) 11
+= 2
+! img/u2618-q92.png
+~ Consultants who are also Bankers and Advocates sit in the region common to all three circles, which shows 32.
+
+Q 93 | rea | Coding-Decoding
+In a certain code language, ‘FISH’ is coded as ‘1963’ and ‘HITS’ is coded as ‘6983’. What is the code for ‘T’ in the given code language?
+(1) 8
+(2) 9
+(3) 6
+(4) 3
+= 1
+~ FISH = 1963 and HITS = 6983 share I, S, H and codes 9, 3, 6 (H = 6, I = 9, S = 3). The leftover letter T gets the leftover code 8.
+
+Q 94 | rea | Series
+What should come in place of '?' in the given series?
+211, 219, 235, 259, 291, ?
+(1) 341
+(2) 331
+(3) 321
+(4) 330
+= 2
+~ Differences are 8, 16, 24, 32 (multiples of 8), so the next is 40: 291 + 40 = 331.
+
+Q 95 | rea | Miscellaneous Reasoning
+Refer to the following letter series and answer the question. (Counting to be done from left to right only.)
+(Left) I G I H C Y A O Z L K E P D J C O P T I R G (Right)
+How many such consonants are there, each of which is immediately preceded by a consonant and also immediately followed by a vowel?
+(1) 3
+(2) 5
+(3) 4
+(4) 6
+= 3
+~ Consonants with a consonant before and a vowel after: Y (C_A), K (L_E), C (J_O), T (P_I). Count = 4.
+
+Q 96 | rea | Mathematical Operations
+If ‘A’ stands for ‘÷’, ‘B’ stands for ‘×’, ‘C’ stands for ‘+’ and ‘D’ stands for ‘−’, what will come in place of the question mark ‘?’ in the following equation?
+220 C 56 A 14 D 17 B 12 = ?
+(1) 24
+(2) 36
+(3) 30
+(4) 20
+= 4
+~ The equation becomes 220 + 56 ÷ 14 − 17 × 12 = 220 + 4 − 204 = 20.
+
+Q 97 | rea | Analogy & Classification
+Select the pair which follows the same pattern as that followed by the two sets of pairs given below. Both pairs follow the same pattern.
+NPS : KMP
+DOQ : ALN
+(1) SEL : OAI
+(2) EHL : CFI
+(3) HDP : EAM
+(4) DHG : BEC
+= 3
+~ Each letter moves back 3: NPS → KMP and DOQ → ALN. Likewise HDP → EAM.
+
+Q 98 | rea | Miscellaneous Reasoning
+Refer to the given series and answer the question that follows. All numbers are single-digit numbers only.
+(Left) 8 7 1 9 3 4 1 2 3 7 5 7 7 8 5 6 6 1 6 3 7 3 5 (Right)
+How many such even digits are there, each of which is immediately preceded by an even digit and also immediately followed by an even digit?
+(1) One
+(2) None
+(3) Three
+(4) Two
+= 2
+~ No even digit in the series has even digits on both sides (e.g. in '5 6 6 1' neither 6 qualifies), so the answer is none.
+
+Q 99 | rea | Analogy & Classification
+Based on the English alphabetical order, three of the following four letter-cluster pairs are alike in a certain way and thus form a group. Which is the one that does not belong to that group?
+(Note: The odd man out is not based on the number of consonants/vowels or their position in the letter cluster.)
+(1) NV – JR
+(2) GT – CP
+(3) HL – FD
+(4) QF – MB
+= 3
+~ In NV–JR, GT–CP and QF–MB both letters go back 4. In HL–FD they go back 2 and 8, so it is the odd one.

@@ -1,0 +1,945 @@
+# RRB NTPC Undergraduate Level CBT-1 (CEN 07/2025), held 8 May 2026, Shift 1. 100 questions, 100 marks, 90 minutes, -1/3 for a wrong answer.
+# Source: the question paper as printed from the RRB portal (candidate response sheet; text via Prepp, whose answers match RRB's sheets on every question checked in the 16 and 27 March papers); answers are the options RRB marked correct on that sheet. Explanations by Learn with Anil.
+
+Q 1 | qa | Percentage, Profit & Interest
+If the salary of a person is first increased by 15% and thereafter decreased by 12%, what is the net change in his salary?
+(1) 1.4% decrease
+(2) 1.2% increase
+(3) 1.32% decrease
+(4) 1.2% decrease
+= 2
+~ Net factor = 1.15 × 0.88 = 1.012, so the salary rises by 1.2%.
+
+Q 2 | qa | Algebra
+Evaluate 21³ + (-2)³ + (-19)³
+(1) 2397
+(2) 2468
+(3) 2394
+(4) 2354
+= 3
+~ 21 + (−2) + (−19) = 0, so a³ + b³ + c³ = 3abc = 3 × 21 × (−2) × (−19) = 2394.
+
+Q 3 | qa | Number System & Simplification
+Which of the following numbers is not divisible by 88?
+(1) 1232
+(2) 1144
+(3) 968
+(4) 1058
+= 4
+~ 1232 = 88 × 14, 1144 = 88 × 13 and 968 = 88 × 11. 1058 is not divisible by 8 (058 = 58), so it is not divisible by 88.
+
+Q 4 | qa | Ratio, Average & Mixtures
+The average of 5 numbers is 18.5. If one number is removed, the average of the remaining 4 numbers becomes 16. Find the number that was removed.
+(1) 28
+(2) 29.5
+(3) 28.5
+(4) 29
+= 3
+~ Removed number = 5 × 18.5 − 4 × 16 = 92.5 − 64 = 28.5.
+
+Q 5 | qa | Algebra
+The ages of a mother and daughter are 36 years and 12 years, respectively. In how many years will the mother be twice the age of the daughter?
+(1) 15 years
+(2) 8 years
+(3) 10 years
+(4) 12 years
+= 4
+~ 36 + x = 2(12 + x) gives x = 12 years (mother 48, daughter 24).
+
+Q 6 | qa | Mensuration
+The length of each edge of a cube is 10 cm. If a sphere is inscribed inside the cube, what is the ratio of the surface area of the sphere to the outer surface area of the cube?
+(1) π : 3
+(2) π : 6
+(3) 6 : π
+(4) 3 : π
+= 2
+~ The inscribed sphere has radius 5 cm. Sphere surface area = 4π × 25 = 100π; cube surface area = 6 × 100 = 600. Ratio = π : 6.
+
+Q 7 | qa | Time, Work, Speed & Distance
+Pipe A can fill a cistern in 12 hours and another pipe B can empty it in 18 hours. Pipe A is opened first and after 4 hours, pipe B is also opened. In how much total time will the cistern be filled?
+(1) 36 hours
+(2) 32 hours
+(3) 28 hours
+(4) 24 hours
+= 3
+~ In 4 hours A fills 4/12 = 1/3. Net rate together = 1/12 − 1/18 = 1/36, so the remaining 2/3 takes 24 hours. Total = 4 + 24 = 28 hours.
+
+Q 8 | qa | Ratio, Average & Mixtures
+Which of the following ratios is the greatest?
+a) 7 : 11
+b) 9 : 14
+c) 11 : 18
+d) 13 : 21
+(1) 9 : 14
+(2) 11 : 18
+(3) 7 : 11
+(4) 13 : 21
+= 1
+~ 7/11 ≈ 0.636, 9/14 ≈ 0.643, 11/18 ≈ 0.611, 13/21 ≈ 0.619. The greatest is 9 : 14.
+
+Q 9 | qa | Algebra
+Find the value of m which satisfies
+(14/6)⁸ × (6/14)³ × (14/6)¹⁰ = (6/14)^(9m + 9).
+(1) -28/9
+(2) -32/9
+(3) -8/3
+(4) -25/9
+= 3
+~ Left side = (14/6)^(8 − 3 + 10) = (14/6)¹⁵ = (6/14)^(−15). So 9m + 9 = −15, giving m = −24/9 = −8/3.
+
+Q 10 | qa | Trigonometry & Heights
+If sin A = 5/7, find the value of (5 cosec A - 7sin A)/(2√6 sec A + 7cos² A).
+(1) 9/23
+(2) 14/73
+(3) 3/19
+(4) 11/46
+= 2
+~ cos A = √24/7 = 2√6/7. Numerator = 5 × 7/5 − 7 × 5/7 = 7 − 5 = 2. Denominator = 2√6 × 7/(2√6) + 7 × 24/49 = 7 + 24/7 = 73/7. Value = 2 ÷ 73/7 = 14/73.
+
+Q 11 | qa | Percentage, Profit & Interest
+A sum of money amounts to ₹4,600 in 3 years at 5% simple interest per annum. What is the sum?
+(1) ₹4,200
+(2) ₹3,800
+(3) ₹3,500
+(4) ₹4,000
+= 4
+~ Amount = P(1 + 0.15) = 4600, so P = ₹4,000.
+
+Q 12 | qa | Number System & Simplification
+Which of the following pairs of numbers is not coprime?
+(1) (127, 257)
+(2) (173, 351)
+(3) (177, 827)
+(4) (171, 273)
+= 4
+~ 171 = 3² × 19 and 273 = 3 × 7 × 13 share the factor 3, so they are not coprime. Each of the other pairs has HCF 1.
+
+Q 13 | qa | Time, Work, Speed & Distance
+Two buses start at the same time from two towns that are 264 km apart and travel towards each other along the same highway. The first bus travels at a speed of 22 km/h, while the second bus travels at a speed of 26 km/h. After how much time will they meet?
+(1) 6.25 hours
+(2) 6.5 hours
+(3) 5.5 hours
+(4) 5 hours
+= 3
+~ Relative speed = 22 + 26 = 48 km/h. Time = 264 / 48 = 5.5 hours.
+
+Q 14 | qa | Percentage, Profit & Interest
+If the simple interest on ₹5,000 for T years at 6% p.a. equals the simple interest on ₹7,500 for 4 years at 4% per annum, then find the value of T.
+(1) 4
+(2) 2
+(3) 1
+(4) 3
+= 1
+~ 5000 × 6 × T = 7500 × 4 × 4, so 30000T = 120000 and T = 4.
+
+Q 15 | qa | Percentage, Profit & Interest
+Chitra gets a discount of 40% on a water cooler whose marked price is ₹2,200. Since she pays by credit card, she gets an additional 20% discount. How much does she pay (in ₹)?
+(1) 1,055
+(2) 1,059
+(3) 1,058
+(4) 1,056
+= 4
+~ 2200 × 0.60 × 0.80 = ₹1,056.
+
+Q 16 | qa | Percentage, Profit & Interest
+A student initially scored equal marks in Mathematics and Physics. Later, the marks in Mathematics increase by 20% of the original Mathematics marks, while the marks in Physics decrease by 10% of the original Physics marks. Taking the initial total marks as the base, what is the overall percentage change in the total marks?
+(1) 10% increase
+(2) 5% decrease
+(3) 5% increase
+(4) No change
+= 3
+~ Take each subject as 100: new total = 120 + 90 = 210 against 200, a 5% increase.
+
+Q 17 | qa | Number System & Simplification
+Simplify: (3 + √6)/(5√3 - 2√12 - √32 + √50)
+(1) √3
+(2) √5
+(3) √2
+(4) √6
+= 1
+~ Denominator = 5√3 − 4√3 − 4√2 + 5√2 = √3 + √2. Numerator 3 + √6 = √3(√3 + √2), so the value is √3.
+
+Q 18 | qa | Number System & Simplification
+The largest four-digit number which when divided by 15, 12 and 14 leaves remainder 5 in each case is:
+(1) 9595
+(2) 9192
+(3) 9665
+(4) 9988
+= 3
+~ LCM(15, 12, 14) = 420. The largest 4-digit multiple is 420 × 23 = 9660; adding 5 gives 9665.
+
+Q 19 | qa | Time, Work, Speed & Distance
+Three friends Arshdeep, Sandeep and Avtar are on a trip by a car. Arshdeep drives during the first 3 hours at an average speed of 52 km/hr. Sandeep drives during the next 4 hours at an average speed of 65 km/hr. Avtar drives for the next 3 hours at an average speed of 76 km/hr. They reached their destination after exactly 10 hours. Their average speed during the journey was:
+(1) 64.4 km/hr
+(2) 60.2 km/hr
+(3) 56.4 km/hr
+(4) 65.2 km/hr
+= 1
+~ Total distance = 3 × 52 + 4 × 65 + 3 × 76 = 156 + 260 + 228 = 644 km. Average speed = 644/10 = 64.4 km/h.
+
+Q 20 | qa | Ratio, Average & Mixtures
+The present ages of two sisters are in the ratio 5:7. After 4 years, their ages will be in the ratio 6:8. Find the present age of the younger sister.
+(1) 22 years
+(2) 20 years
+(3) 18 years
+(4) 24 years
+= 2
+~ (5x + 4)/(7x + 4) = 6/8 gives 40x + 32 = 42x + 24, so x = 4. The younger sister is 5 × 4 = 20 years.
+
+Q 21 | qa | Ratio, Average & Mixtures
+A cricketer has scored an average of 55 runs in 9 matches. In the 10th match, he scores 85 runs. What is his new average?
+(1) 57
+(2) 58
+(3) 56
+(4) 55
+= 2
+~ New average = (9 × 55 + 85)/10 = 580/10 = 58.
+
+Q 22 | qa | Percentage, Profit & Interest
+A bookseller bought 7 identical sets of books at ₹375 each. He sold 3 sets at a profit of 16% per set and the remaining sets at a profit of 24% per set. What was his total profit (in ₹) from selling all the sets?
+(1) ₹504
+(2) ₹588
+(3) ₹540
+(4) ₹572
+= 3
+~ Profit = 375 × (3 × 0.16 + 4 × 0.24) = 375 × 1.44 = ₹540.
+
+Q 23 | qa | Algebra
+A group of 3 adults and 4 children pay ₹380 for movie tickets. Another group of 2 adults and 3 children pay ₹270 for the same tickets. What is the price of one adult ticket?
+(1) ₹80
+(2) ₹50
+(3) ₹60
+(4) ₹70
+= 3
+~ 3a + 4c = 380 and 2a + 3c = 270. Multiply by 3 and 4: 9a + 12c = 1140 and 8a + 12c = 1080. Subtracting gives a = ₹60.
+
+Q 24 | qa | Ratio, Average & Mixtures
+A Company produces 1,520 packets of noodles in 5 hours. How many packets will it produce in 17 hours at the same rate?
+(1) 5,861
+(2) 5,816
+(3) 5,168
+(4) 5,618
+= 3
+~ Rate = 1520/5 = 304 packets per hour; 304 × 17 = 5,168.
+
+Q 25 | qa | Geometry
+The sum of all interior angles of a regular polygon is 1800°. How many diagonals does the polygon have?
+(1) 51
+(2) 50
+(3) 53
+(4) 54
+= 4
+~ (n − 2) × 180 = 1800 gives n = 12. Diagonals = n(n − 3)/2 = 12 × 9/2 = 54.
+
+Q 26 | qa | Ratio, Average & Mixtures
+A, B, and C start a business by investing ₹60,000, ₹80,000, and ₹1,20,000, respectively. After one year, the total profit earned is ₹78,000. By how much does C’s share exceed B’s share?
+(1) ₹9,800
+(2) ₹12,000
+(3) ₹9,400
+(4) ₹10,600
+= 2
+~ Ratio 60 : 80 : 120 = 3 : 4 : 6 (total 13). C − B = 2/13 × 78,000 = ₹12,000.
+
+Q 27 | qa | Mensuration
+The diagonals of a rhombus are mutually perpendicular and bisect each other. One diagonal is 10 cm longer than the other. If the area of the rhombus is 600 cm², the perimeter (in cm) of the rhombus is:
+(1) 96 cm
+(2) 84 cm
+(3) 100 cm
+(4) 120 cm
+= 3
+~ d(d + 10)/2 = 600 gives d² + 10d − 1200 = 0, so d = 30 and the other diagonal is 40. Side = √(15² + 20²) = 25 cm; perimeter = 100 cm.
+
+Q 28 | qa | Percentage, Profit & Interest
+A shopkeeper offers two successive discounts of 18% and 15% on a frock whose marked price is ₹1,000. What is the final selling price (in ₹) of the frock?
+(1) 679
+(2) 796
+(3) 769
+(4) 697
+= 4
+~ 1000 × 0.82 × 0.85 = ₹697.
+
+Q 29 | qa | Percentage, Profit & Interest
+A shopkeeper offers the following schemes on toys of the same marked price.
+(A) Successive discounts of 43% and 19% on any number of toys bought.
+(B) Successive discounts of 41%, 21% and 49% on any number of toys bought.
+(C) 35% discount on the first 5 toys and 3% discount on each toy thereon.
+(D) 4 toys free of cost on buying 5 toys.
+A customer wants to buy 5 toys. Which of the above schemes is the least beneficial to her?
+(1) D
+(2) A
+(3) B
+(4) C
+= 4
+~ Effective discounts: A = 1 − 0.57 × 0.81 ≈ 53.8%; B = 1 − 0.59 × 0.79 × 0.51 ≈ 76.2%; C = 35% (all 5 toys at 35% off); D gives 4 of 9 toys free ≈ 44.4% (even more if read as paying for 1 of 5). C is the smallest, so it is the least beneficial.
+
+Q 30 | qa | Time, Work, Speed & Distance
+A tank can be filled by pipe P in 8 hours and by pipe Q in 4 hours. If they open alternately for one hour each with Q starting first, what is the total time taken to fill the tank?
+(1) 5 hours
+(2) 4 hours and 40 minutes
+(3) 6 hours
+(4) 5 hours and 20 minutes
+= 1
+~ Q fills 1/4 and P 1/8 per hour, so every 2 hours (Q then P) fill 3/8. After 4 hours 3/4 is full; in the 5th hour Q adds 1/4 and the tank is full. Total = 5 hours.
+
+Q 31 | pol | Government & Parliament
+Which type of Centre-State relation is covered under Articles 245 to 255 of Part XI of the Indian Constitution?
+(1) Financial relations
+(2) Judicial relations
+(3) Legislative relations
+(4) Administrative relations
+= 3
+~ Articles 245–255 in Part XI cover legislative relations between the Union and the states. Administrative relations are in Articles 256–263, and financial relations in Part XII.
+
+Q 32 | cur | International
+According to the World Bank's Travel and Tourism Economic Impact Research (EIR) of 2025, what was the contribution of the global tourism industry to the total Global Gross Domestic Product (GDP) in 2024?
+(1) 20%
+(2) 15%
+(3) 12%
+(4) 10%
+= 4
+~ The Economic Impact Research for 2025 put travel and tourism at about 10% of global GDP in 2024 (roughly US$10.9 trillion).
+
+Q 33 | ih | Art & Culture
+Which of the following sites is known for its paintings and sculptures, considered masterpieces of Buddhist art?
+(1) Elephanta Caves
+(2) Ajanta Caves
+(3) Bhimbetka Caves
+(4) Mawsmai Cave
+= 2
+~ The Ajanta Caves in Maharashtra (2nd century BCE to 6th century CE) have Buddhist murals and sculptures, many showing Jataka tales, and are regarded as masterpieces of Buddhist art.
+
+Q 34 | pol | Constitution & Rights
+Which of the following Schedules of the Indian Constitution contains provisions for administration of tribal areas in northeastern India?
+(1) Third Schedule
+(2) Eleventh Schedule
+(3) Sixth Schedule
+(4) Eighth Schedule
+= 3
+~ The Sixth Schedule provides for autonomous district councils to administer tribal areas in Assam, Meghalaya, Tripura and Mizoram.
+
+Q 35 | pol | Government & Parliament
+The Anti-Defection Law was introduced through which Constitutional Amendment?
+(1) 73rd Amendment
+(2) 44th Amendment
+(3) 61st Amendment
+(4) 52nd Amendment
+= 4
+~ The 52nd Amendment Act, 1985 added the Tenth Schedule, which contains the anti-defection law.
+
+Q 36 | cur | International
+Which of the following editions of the Seatrade Maritime Logistics Middle East (SMLME) conference opened on May 6, 2025 at the Dubai World Trade Centre?
+(1) 9th
+(2) 11th
+(3) 7th
+(4) 12th
+= 2
+~ The 11th edition of Seatrade Maritime Logistics Middle East opened on 6 May 2025 at the Dubai World Trade Centre, as part of UAE Maritime Week.
+
+Q 37 | sci | Chemistry
+Why do noble gases exist as gases at room temperature, while halogens exist as solids, liquids, or gases down the group?
+(1) Strong chemical bonds in noble gases
+(2) Larger atomic size of noble gases
+(3) Weak intermolecular forces in noble gases
+(4) High reactivity of noble gases
+= 3
+~ Noble gases exist as single atoms held only by very weak van der Waals forces, so they stay gaseous. Halogen molecules get larger down the group and their intermolecular forces grow, which takes them from gas (F₂, Cl₂) to liquid (Br₂) to solid (I₂).
+
+Q 38 | cur | National
+Which city’s metro rail system’s first phase was inaugurated on 6 October 2025, making it the 24th Indian city with a functional metro?
+(1) Bhubaneswar
+(2) Kolkata
+(3) Patna
+(4) Lucknow
+= 3
+~ The first phase of the Patna Metro was inaugurated on 6 October 2025, making Patna the 24th Indian city with an operational metro.
+
+Q 39 | ih | Ancient India
+Which Late Harappan and Chalcolithic site in Maharashtra has yielded excellent examples of metal-cast sculptures?
+(1) Chandoli
+(2) Tekwada
+(3) Inamgaon
+(4) Daimabad
+= 4
+~ Daimabad in Ahmednagar district, Maharashtra, yielded a famous hoard of bronze sculptures: a chariot with a rider, a rhinoceros, an elephant and a buffalo.
+
+Q 40 | sci | Physics
+In a sound wave traveling through air, which of the following terms refers to a region where the particles are crowded together, resulting in high pressure and high density?
+(1) Compression
+(2) Wavelength
+(3) Rarefaction
+(4) Crest
+= 1
+~ In a longitudinal sound wave, a compression is the region where particles are crowded together (high pressure and density). A rarefaction is where they are spread apart.
+
+Q 41 | comp | Software & Operating Systems
+A device driver acts as an interface between which two components?
+(1) User and Computer
+(2) Operating system and Hardware device
+(3) Software and User
+(4) CPU and Memory
+= 2
+~ A device driver translates the operating system's general commands into instructions a particular hardware device understands, so it links the OS and the hardware.
+
+Q 42 | cur | Sports
+In November 2025, which of the following brands partnered with the Board of Control for Cricket in India (BCCI) as Team India's official colour partner for a period of three years?
+(1) Kansai Nerolac
+(2) Berger Paints
+(3) Nippon Paint
+(4) Asian Paints
+= 4
+~ In November 2025 Asian Paints became Team India's official colour partner with the BCCI for three years.
+
+Q 43 | geo | Indian Geography
+Which of the following is classified as a longitudinal valley located between the Lesser Himalaya and the Shiwaliks?
+(1) Dehra Dun
+(2) Kangra Valley
+(3) Patkai Hill Valley
+(4) Kullu Valley
+= 1
+~ Longitudinal valleys between the Lesser Himalaya and the Shiwaliks are called 'duns'. Dehra Dun is the best-known example.
+
+Q 44 | ih | Modern India
+Who were the founding members of the 'Servants of India Society' along with Gopal Krishna Gokhale?
+(1) A.O. Hume, Dadabhai Naoroji, Lala Lajpat Rai
+(2) Subhas Chandra Bose, Jawaharlal Nehru, Sardar Patel
+(3) Natesh Appaji Dravid, Gopal Krishna Deodhar, Anant Vinayak Patwardhan
+(4) Rajendra Prasad, C.R. Das, Mahatma Gandhi
+= 3
+~ Gokhale founded the Servants of India Society in Pune in 1905. Its founding members included Natesh Appaji Dravid, Gopal Krishna Deodhar and Anant Vinayak Patwardhan.
+
+Q 45 | geo | Indian Geography
+Which of the following Union Territories had the lowest density of population according to Census 2011?
+(1) Lakshadweep
+(2) Andaman and Nicobar Islands
+(3) Puducherry
+(4) Chandigarh
+= 2
+~ In Census 2011 the Andaman and Nicobar Islands had the lowest density among UTs, about 46 persons per km². Delhi had the highest.
+
+Q 46 | ih | Medieval India
+Gangaikondacholapuram was established as a capital city by which Chola ruler?
+(1) Rajendra I
+(2) Rajaraja I
+(3) Kulottunga I
+(4) Rajadhiraja I
+= 1
+~ Rajendra I built Gangaikondacholapuram as his new capital to commemorate his northern campaign up to the Ganga (about 1025 CE).
+
+Q 47 | ih | Ancient India
+Which of the following features at Lothal provides the most convincing evidence of its role as a maritime trading centre in the Harappan Civilization?
+(1) A large warehouse located near the dock structure
+(2) Discovery of seals indicating contacts with distant regions
+(3) A brick-built basin connected to an ancient river channel
+(4) Evidence of bead-making workshops within the settlement
+= 3
+~ Lothal's large brick-lined basin, linked by channels to an old course of the Sabarmati, is interpreted as a dockyard. It is the strongest sign of Lothal's role as a sea-trade port.
+
+Q 48 | cur | International
+In which of the following countries did the One Health Summit take place from 5-7 April 2026?
+(1) China
+(2) France
+(3) Myanmar
+(4) Germany
+= 2
+~ The One Health Summit was held in Lyon, France, on 5–7 April 2026. It focused on the links between human, animal and environmental health.
+
+Q 49 | geo | Environment & Ecology
+'Agenda 21' — a comprehensive action plan for sustainable development — was adopted at which international conference?
+(1) 1972 – Stockholm Conference
+(2) 1992 – Earth Summit, Rio de Janeiro
+(3) 1961 – Vienna Convention
+(4) 2016 – Kigali Agreement
+= 2
+~ Agenda 21 was adopted at the 1992 UN Conference on Environment and Development (the Earth Summit) in Rio de Janeiro.
+
+Q 50 | pol | Government & Parliament
+Which Part of the Indian Constitution deals specifically with the Union executive structure?
+(1) Part VI
+(2) Part V
+(3) Part IV
+(4) Part III
+= 2
+~ Part V (Articles 52–151) deals with the Union: the President, Vice-President, Council of Ministers, Parliament and the judiciary. Part VI covers the states.
+
+Q 51 | cur | National
+Which of the following tunnels was recognised as the Longest Highway Tunnel above 10,000 feet by the World Book of Records in February 2022?
+(1) Zojila Tunnel
+(2) Pir Panjal Tunnel
+(3) Atal Tunnel
+(4) Chenani-Nashri Tunnel
+= 3
+~ In February 2022 the World Book of Records recognised the 9.02 km Atal Tunnel (Rohtang, Himachal Pradesh) as the world's longest highway tunnel above 10,000 feet.
+
+Q 52 | comp | Computer Basics & Hardware
+In the context of computer hardware, what does the abbreviation "PCB" stand for?
+(1) Primary Cache Buffer
+(2) Processor Control Base
+(3) Printed Circuit Board
+(4) Peripheral Communication Bus
+= 3
+~ PCB stands for Printed Circuit Board: the board with copper tracks that holds and connects electronic components, as in a motherboard.
+
+Q 53 | eco | Agriculture, Industry & Trade
+In which year was the National seeds policy launched?
+(1) 2000
+(2) 2002
+(3) 2005
+(4) 2007
+= 2
+~ The National Seeds Policy was announced in 2002 to make quality seed available and to support seed research and private participation.
+
+Q 54 | cur | Awards, Books & Persons
+V.S. Achuthanandan, who passed away in July 2025, was a prominent leader of which political party in India?
+(1) Indian National Congress
+(2) Bharatiya Janata Party
+(3) Communist Party of India (Marxist)
+(4) All India Trinamool Congress
+= 3
+~ V.S. Achuthanandan, a former Kerala Chief Minister (2006–11), was a founding leader of the CPI(M). He died in July 2025.
+
+Q 55 | ih | Art & Culture
+The Dashavatar Temple-Deogarh is important because it is an early example of which temple style?
+(1) Vesara style
+(2) Rock-cut architecture
+(3) Panchayatana Nagara temple
+(4) Dravida style
+= 3
+~ The Gupta-era Dashavatara temple at Deogarh (Uttar Pradesh) is one of the earliest Nagara temples and follows the panchayatana plan.
+
+Q 56 | comp | Software & Operating Systems
+An image‑editing program and a video‑editing program both use the same shared library for color correction. Which advantage of modular application software does this situation show?
+(1) Code reusability across different applications
+(2) Removal of all dependencies
+(3) Increased redundancy
+(4) Guaranteed offline operation
+= 1
+~ One colour-correction library used by two different programs shows code reusability, a key benefit of modular software.
+
+Q 57 | cur | International
+Which city hosted the Global Justice, Love and Peace Summit in April 2025?
+(1) New Delhi
+(2) Oslo
+(3) Dubai
+(4) Milan
+= 3
+~ The Global Justice, Love and Peace Summit was held in Dubai in April 2025 and brought together world leaders, Nobel laureates and faith leaders.
+
+Q 58 | ih | Modern India
+Which of the following British officials was responsible for the annexation of Awadh, a major cause of resentment before 1857?
+(1) Charles Metcalfe
+(2) Lord Canning
+(3) Lord Dalhousie
+(4) Henry Lawrence
+= 3
+~ Lord Dalhousie annexed Awadh in 1856 on the grounds of 'misgovernment'. This angered sepoys, many of whom came from Awadh, and fed the 1857 revolt.
+
+Q 59 | ih | Modern India
+Which characteristic correctly describes the Dual System of Administration established in Bengal after 1765?
+(1) Revenue collection was handled solely by Mughal officials without Company control.
+(2) Criminal justice remained independent of Company supervision throughout.
+(3) Revenue powers lay with the Company, while administrative responsibility lay with the Nawab.
+(4) Judicial authority was fully consolidated under the Company’s direct rule.
+= 3
+~ Under the Dual System (1765–72) the Company held the Diwani (revenue), while the Nawab kept administrative responsibility (Nizamat) without real power.
+
+Q 60 | cur | Awards, Books & Persons
+Who among the following has been appointed as the Deputy Governor of the Reserve Bank of India in April 2025?
+(1) Nidhi Tiwari
+(2) Dr. Jay Bhattacharya
+(3) Manan Kumar Mishra
+(4) Dr. Poonam Gupta
+= 4
+~ Economist Dr. Poonam Gupta was appointed Deputy Governor of the RBI in April 2025 for three years.
+
+Q 61 | sci | Biology
+The incidence of oral cancer in India is strongly linked to the frequent consumption of which of the following harmful substances?
+(1) Tobacco
+(2) Soft drinks
+(3) Fried food
+(4) High-salt diet
+= 1
+~ Chewing and smoking tobacco (gutka, khaini, bidi) is the main cause of India's high oral cancer rate.
+
+Q 62 | pol | Local Government & Governance
+The laws to provide for the representation of the Chairpersons of the Panchayats are made by ___________.
+(1) The Parliament of India
+(2) The President of India
+(3) Governor of State
+(4) State Legislature
+= 4
+~ Under Article 243C, the State Legislature may by law provide for the representation of Panchayat chairpersons at higher levels.
+
+Q 63 | eco | Money, Banking & Finance
+In the Balance of Payments, an increase in foreign exchange reserves appears under which category?
+(1) Current Account – Debit
+(2) Capital Account – Credit
+(3) Current Account – Credit
+(4) Capital Account – Debit
+= 4
+~ In BoP accounting, an increase in reserves is a use of foreign exchange, so it is recorded as a debit (a negative entry) in the capital/financial account.
+
+Q 64 | cur | National
+The Tri-Services Exercise (TSE-2025) “Trishul,” commencing in November 2025, is being led by which branch of the Indian Armed Forces?
+(1) Indian Air Force
+(2) Indian Navy
+(3) Indian Army
+(4) Indian Coast Guard
+= 2
+~ Exercise Trishul (TSE-2025), held in November 2025 with the Army and the Air Force, was led by the Indian Navy's Western Naval Command.
+
+Q 65 | eco | Planning, Growth & Budget
+In which year did the Indian Parliament enact the Fiscal Responsibility and Budget Management Act to institutionalise financial discipline and ensure long-term macroeconomic stability?
+(1) 2000
+(2) 2006
+(3) 2009
+(4) 2003
+= 4
+~ The Fiscal Responsibility and Budget Management (FRBM) Act was enacted in 2003 to set targets for cutting the fiscal and revenue deficits.
+
+Q 66 | sci | Biology
+Which of the following is included among the water-soluble vitamins collectively grouped together in a specific vitamin class known as vitamin B complex?
+(1) Tocopherol
+(2) Calciferol
+(3) Thiamin
+(4) Retinol
+= 3
+~ Thiamin is vitamin B1, part of the water-soluble B complex. Tocopherol (E), calciferol (D) and retinol (A) are fat-soluble.
+
+Q 67 | pol | Constitution & Rights
+Directive Principles collectively aim to achieve which ideals prominently declared in the Constitution’s Preamble?
+(1) Justice, liberty, equality, fraternity
+(2) Unity, diversity and fraternity
+(3) Sovereignty, security and hierarchy
+(4) Property, privilege, hierarchy
+= 1
+~ The Directive Principles aim to build a welfare state that secures the Preamble's ideals of justice (social, economic, political), liberty, equality and fraternity.
+
+Q 68 | comp | Software & Operating Systems
+In the search box of File Explorer, which search pattern finds all Word documents in the current folder whose names start with “Unit”?
+(1) Unit?.txt
+(2) *Unit.docx
+(3) Unit* .docx
+(4) Unit*.docx
+= 4
+~ The wildcard * matches any characters, so Unit*.docx finds every Word file whose name begins with 'Unit'. *Unit.docx would match names ending in 'Unit'.
+
+Q 69 | ih | Art & Culture
+In the context of Indian classical music, the term "Khayal" literally signifies which of the following?
+(1) Imagination or reflective thought
+(2) An expression of devotional sentiment
+(3) A melodic framework
+(4) A structured rhythmic pattern
+= 1
+~ 'Khayal' is a Persian/Arabic word meaning imagination or thought. The style gives the singer freedom to improvise within the raga.
+
+Q 70 | geo | Indian Geography
+Which of the following coastal plains is correctly matched with its state?
+(1) Malabar Plain – Gujarat
+(2) Utkal Plain – Odisha
+(3) Coromandel Plain – Kerala
+(4) Konkan Plain – Tamil Nadu
+= 2
+~ The Utkal Plain is the coastal plain of Odisha. Malabar is in Kerala, Coromandel in Tamil Nadu/Andhra Pradesh, and Konkan in Maharashtra/Goa.
+
+Q 71 | rea | Series
+What should come in place of '?' in the given series based on the English alphabetical order?
+GJE ZCX SVQ LOJ ?
+(1) EHC
+(2) BFU
+(3) LNJ
+(4) PRN
+= 1
+~ Each letter moves 7 places back: G→Z, J→C, E→X, and so on. L−7 = E, O−7 = H, J−7 = C, giving EHC.
+
+Q 72 | rea | Coding-Decoding
+In a certain code language, ‘steak tooth badge’ is coded as ‘qj hc sv’ and ‘badge poet lemon’ is coded as ‘tz qj wv’. How is ‘badge’ coded in that language? (All codes are two-letter codes.)
+(1) sv
+(2) tz
+(3) qj
+(4) hc
+= 3
+~ 'badge' is the only word in both sentences, and 'qj' is the only code in both. So badge = qj.
+
+Q 73 | rea | Blood Relations & Directions
+In a certain code language,
+A @ B means ‘A is the son of B’,
+A ≤ B means ‘A is the wife of B’,
+A £ B means ‘A is the father of B’ and
+A ≠ B means ‘A is the brother of B’.
+How is A related to P if ‘A @ D £ J ≠ L ≤ P’?
+(1) Wife’s mother’s mother
+(2) Wife’s brother
+(3) Wife’s sister
+(4) Wife’s mother
+= 2
+~ A is the son of D, and D is the father of J; J is the brother of L, so A is L's brother. L is the wife of P. So A is P's wife's brother.
+
+Q 74 | rea | Arrangement & Puzzles
+Tuv ranked 27th from the top and 64th from the bottom in his class. How many students are there in his class?
+(1) 91
+(2) 92
+(3) 90
+(4) 89
+= 3
+~ Total = 27 + 64 − 1 = 90 students.
+
+Q 75 | rea | Arrangement & Puzzles
+Seven people, Q, M, B, L, E, F and G, are sitting in a row, facing north. Only six people sit to the right of E. Only five people sit to the left of Q. Only three people sit between M and Q. B is the immediate neighbour of L and G. Only three people sit between F and L.
+How many people sit between G and F?
+(1) One
+(2) Four
+(3) Three
+(4) Two
+= 1
+~ E is 1st and Q is 6th, so M (3 between M and Q) is 2nd. L-B-G must be consecutive with 3 people between F and L, which gives L 3rd, B 4th, G 5th and F 7th. Only Q sits between G and F, so the answer is one.
+
+Q 76 | rea | Arrangement & Puzzles
+Ayush ranked 44th from the top and 25th from the bottom in his class. How many students are there in his class?
+(1) 68
+(2) 66
+(3) 67
+(4) 69
+= 1
+~ Total = 44 + 25 − 1 = 68 students.
+
+Q 77 | rea | Series
+Which of the following options should come in place of the ‘?’ in the given series based on the English alphabetical order?
+N 32, I 25, D 18, Y 11, ?
+(1) T 4
+(2) Z 4
+(3) S 4
+(4) Y 4
+= 1
+~ Letters move 5 places back (N, I, D, Y, then T) and the numbers fall by 7 (32, 25, 18, 11, 4). The next term is T 4.
+
+Q 78 | rea | Analogy & Classification
+Based on the English alphabetical order, three of the following four letter-cluster pairs are alike in a certain way and thus form a group. Which is the one that does not belong to that group? (Note: The odd one out is not based on the number of consonants/vowels or their position in the letter cluster.)
+(1) FE−IH
+(2) LK−ON
+(3) CB−FE
+(4) KJ−MO
+= 4
+~ In FE−IH, LK−ON and CB−FE both letters move +3. In KJ−MO, K→M is +2 and J→O is +5, so it is the odd one.
+
+Q 79 | rea | Coding-Decoding
+Each vowel in the word REFERTILIZES is changed to the second letter immediately following it in the English alphabetical order, and each consonant is changed to the second letter immediately preceding it in the English alphabetical order. Which of the following letters will appear exactly twice in the group of letters thus formed?
+(1) R
+(2) K
+(3) X
+(4) G
+= 2
+~ REFERTILIZES becomes P G D G P R K J K X G Q. P and K appear exactly twice (G appears three times). Of the options, K.
+
+Q 80 | rea | Analogy & Classification
+KY 1 is related to MU 17 in a certain way. In the same way, FI 8 is related to HE 24. To which of the following is RF 3 related, following the same logic?
+(1) KL 5
+(2) KJ 7
+(3) TB 19
+(4) YG 9
+= 3
+~ First letter +2, second letter −4, number +16: KY1 → MU17 and FI8 → HE24. So RF3 → TB19.
+
+Q 81 | rea | Syllogism & Statements
+Read the given statement(s) and conclusions carefully. Assuming that the information given in the statements is true, even if it appears to be at variance with commonly known facts, decide which of the given conclusions logically follow(s) from the statement(s).
+Statements:
+All jokers are frogs.
+All frogs are cars.
+Conclusions:
+(I) Some cars are frogs.
+(II) All jokers are cars.
+(1) Neither conclusion (I) nor (II) follows
+(2) Both conclusions (I) and (II) follow
+(3) Only conclusion (II) follows
+(4) Only conclusion (I) follows
+= 2
+~ Jokers ⊂ frogs ⊂ cars, so all jokers are cars (II follows). Since all frogs are cars, some cars are frogs (I follows). Both follow.
+
+Q 82 | rea | Series
+What should come in place of ‘?’ in the given series?
+8 9 17 26 90 115 ?
+(1) 313
+(2) 331
+(3) 198
+(4) 231
+= 2
+~ The differences are 1², 2³, 3², 4³, 5², so the next is 6³ = 216. 115 + 216 = 331.
+
+Q 83 | rea | Miscellaneous Reasoning
+Refer to the following series and answer the question. (All numbers are single digit numbers only. Counting has to be done from left to right).
+(Left) 2 9 3 3 8 4 7 2 4 2 8 9 9 7 4 9 9 4 6 7 7 (Right)
+How many such odd digits are there each of which is immediately preceded by an odd digit and also immediately followed by a perfect square? (NOTE: 1 is also a perfect square)
+(1) Three
+(2) Two
+(3) Four
+(4) One
+= 2
+~ Look for an odd digit with an odd digit before it and 1, 4 or 9 after it: 9-7-4 and 9-9-4 (the 9s in 4 9 9 4). That makes two.
+
+Q 84 | rea | Analogy & Classification
+In the following number-pairs, the second number is obtained by applying certain mathematical operations to the first number. Select the set in which the numbers are related in the same way as are the numbers of the following sets.
+(NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into their constituent digits. E.g. 13 – Operations on 13 such as adding / subtracting / multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.)
+18, 109
+17, 103
+(1) 26, 130
+(2) 24, 155
+(3) 22, 133
+(4) 19, 116
+= 3
+~ Second number = first × 6 + 1: 18 × 6 + 1 = 109 and 17 × 6 + 1 = 103. Likewise 22 × 6 + 1 = 133.
+
+Q 85 | rea | Blood Relations & Directions
+Mr. Yorly starts from Point A and drives 6 km towards South. He then takes a right turn, drives 37 km, turns right and drives 42 km. He then takes a right turn and drives 47 km. He takes a final right turn, drives 36 km and stops at Point P. How far (shortest distance) and towards which direction should he drive in order to reach Point A again? (All turns are 90 degrees turns only unless specified.)
+(1) 10 km to the West
+(2) 11 km to the North
+(3) 12 km to the East
+(4) 15 km to the South
+= 1
+~ North–south: −6 + 42 − 36 = 0. East–west: −37 + 47 = +10. P is 10 km east of A, so he must drive 10 km west.
+
+Q 86 | rea | Miscellaneous Reasoning
+If 2 is added to each odd digit and 1 is subtracted from each even digit in the number 82135746, then what will be the difference between the first digit from the right end and the first digit from the left end in the new number thus formed?
+(1) 2
+(2) 6
+(3) 8
+(4) 4
+= 1
+~ 82135746 becomes 7 1 3 5 7 9 3 5. Rightmost digit 5, leftmost 7; the difference is 2.
+
+Q 87 | rea | Miscellaneous Reasoning
+If 1 is added to each odd digit and 2 is subtracted from each even digit in the number 51748623, then how many digits will appear more than once in the new number thus formed?
+(1) Four
+(2) Two
+(3) Three
+(4) One
+= 3
+~ 51748623 becomes 6 2 8 2 6 4 0 4. The digits 6, 2 and 4 repeat, so three digits appear more than once.
+
+Q 88 | rea | Analogy & Classification
+BFGJ is related to GKLO in a certain way based on the English alphabetical order. In the same way, HKMN is related to MPRS.
+To which of the following is ORTU related, following the same logic?
+(1) QEIY
+(2) TWYZ
+(3) UXZA
+(4) SVXY
+= 2
+~ Each letter moves 5 places forward: B→G, F→K, H→M, K→P. So ORTU → TWYZ.
+
+Q 89 | rea | Series
+What should come in place of ‘?’ in the given series?
+7 ? 19 31 47 67
+(1) 11
+(2) 16
+(3) 14
+(4) 18
+= 1
+~ The differences go up by 4: 4, 8, 12, 16, 20. So 7 + 4 = 11 (then 11 + 8 = 19, 19 + 12 = 31, and so on).
+
+Q 90 | rea | Blood Relations & Directions
+X is the mother of F. F is the sister of T. U is the father of K. K is the husband of T. How is X related to U?
+(1) Son's wife's mother
+(2) Mother
+(3) Daughter
+(4) Son's wife's sister
+= 1
+~ X is the mother of F and T, who are sisters. T is the wife of K, and K is U's son. So X is U's son's wife's mother.
+
+Q 91 | rea | Analogy & Classification
+Based on the English alphabetical order, three of the following four letter-cluster pairs are alike in a certain way and thus form a group. Which is the one that does not belong to that group?
+(Note: The odd one out is not based on the number of consonants/vowels or their position in the letter-cluster.)
+(1) AE - GK
+(2) DH - JN
+(3) KO - QV
+(4) HL - NR
+= 3
+~ In AE−GK, DH−JN and HL−NR the pattern is +4, +2, +4 (A→E→G→K). In KO−QV the last step is Q→V (+5), so it is the odd one.
+
+Q 92 | rea | Analogy & Classification
+Based on the alphabetical order, three of the following four are alike in a certain way and thus form a group. Which is the one that does not belong to that group?
+(Note: The odd man out is not based on the number of consonants/vowels or their position in the letter cluster.)
+(1) PNK
+(2) DAY
+(3) OLJ
+(4) NKI
+= 1
+~ DAY, OLJ and NKI follow −3 then −2 (D→A→Y). PNK follows −2 then −3, so it is the odd one.
+
+Q 93 | rea | Miscellaneous Reasoning
+Each of the digits in the number 84157639 is arranged in ascending order from left to right. The position of how many digits will remain unchanged as compared to that in the original number?
+(1) One
+(2) Two
+(3) None
+(4) Three
+= 2
+~ 84157639 sorted is 13456789. Only 5 (4th place) and 9 (8th place) stay in the same position, so the answer is two.
+
+Q 94 | rea | Analogy & Classification
+LM 5 is related to NL -14 in a certain way. In the same way, JK 9 is related to LJ -10. To which of the following is UV 11 related, following the same logic?
+(1) NJ 9
+(2) GT 3
+(3) WU -8
+(4) YT -7
+= 3
+~ First letter +2, second letter −1, number −19: LM5 → NL−14 and JK9 → LJ−10. So UV11 → WU−8.
+
+Q 95 | rea | Series
+Which of the following letter-number clusters will replace the question mark (?) in the given series to make it logically complete?
+HWR66 , MBW78 , RGB90 , WLG102 , ?
+(1) BOL114
+(2) BQM114
+(3) EQL114
+(4) BQL114
+= 4
+~ Each letter moves 5 places forward (W→B, L→Q, G→L) and the number rises by 12. The next term is BQL114.
+
+Q 96 | rea | Syllogism & Statements
+Read the given statement(s) and conclusions carefully. Assuming that the information given in the statements is true, even if it appears to be at variance with commonly known facts, decide which of the given conclusions logically follow(s) from the statement(s).
+Statements:
+All huts are villages.
+No hut is a district.
+Conclusions:
+(I) No village is a district.
+(II) Some districts are huts.
+(1) Both conclusions (I) and (II) follow
+(2) Only conclusion (II) follows
+(3) Neither conclusion (I) nor (II) follows
+(4) Only conclusion (I) follows
+= 3
+~ Huts are inside villages and separate from districts, but villages outside huts may still be districts, so I does not follow. 'No hut is a district' directly contradicts II. Neither follows.
+
+Q 97 | rea | Arrangement & Puzzles
+Seven people A, B, D, J, O, T and Z are sitting in a row, facing north. Only one person sits to the right of A. Only three people sit between B and A. Only three people sit between T and J, neither of whom sits on the left end. D sits immediately to the right of Z. Only one person sits between T and O. Who sits immediately to the left of A?
+(1) T
+(2) J
+(3) B
+(4) D
+= 4
+~ A is 6th from the left, so B is 2nd. T and J are 4 apart and neither is 1st, so they take the 3rd and 7th places. With Z immediately left of D and O two away from T, the order is O B T Z D A J. D sits immediately left of A.
+
+Q 98 | rea | Miscellaneous Reasoning
+Refer to the following series and answer the question (all numbers are single digit numbers only).
+(Left) 45623332112387464658256543423 (Right)
+How many such odd digits are there each of which is immediately preceded by an even digit and also immediately followed by an odd digit?
+(1) ONE
+(2) TWO
+(3) FIVE
+(4) NONE
+= 2
+~ Odd digits with an even digit before and an odd digit after: 2-3-3 (in 6 2 3 3) and 2-1-1 (in 2 1 1). That makes two.
+
+Q 99 | rea | Coding-Decoding
+In a certain code language, ‘COAL’ is coded as ‘7649’ and ‘ALSO’ is coded as ‘5967’. What is the code for ‘S’ in the given code language?
+(1) 5
+(2) 9
+(3) 6
+(4) 7
+= 1
+~ COAL and ALSO share A, L and O, coded with 6, 7 and 9. So C = 4 and S = 5.
+
+Q 100 | rea | Arrangement & Puzzles
+Seven boxes M, N, O, P, X, Y and Z are kept one over the other but not necessarily in the same order. Only N is kept above P. Only two boxes are kept between P and X. Only O is kept below Y. Z is not kept immediately above X. Which box is kept second above M?
+(1) P
+(2) X
+(3) Z
+(4) O
+= 1
+~ From the top: N is 1st and P 2nd; X is 5th (two boxes between P and X); Y is 6th and O 7th. Z cannot be immediately above X, so Z is 3rd and M 4th. Second above M is P.
