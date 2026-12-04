@@ -9344,6 +9344,30 @@ MOCK_PACKS = {
                                         ('chs', 'Chassis & Transmission', ['chs']),
                                         ('thm', 'Thermodynamics, Mechanics & Materials', ['thm', 'mec', 'mfg', 'flu']),
                                         ('ele', 'Auto Electricals, Alternative Fuels & Testing', ['ael', 'emv', 'mva'])]) for i in range(1, 11)]),
+  # Anil, 4 Dec 2026 (16:34 IST): "start test series for APPSC ASO and upload first 2 tests"; he chose Assistant Statistical Officer.
+  # PYQ-based (his standing rule): every question is new but built on one APPSC ASO Paper II question (2022, 2025), same concept and
+  # style; its explanation names that PYQ. Topic mix = average of the two papers: ect 21, ine 9, ind 16, acc 15, sdc 15, mct 15,
+  # dsp 16, cor 13, tsi 15, cmp 15 = 150. English & Telugu (computers in English only, as in the real paper). Private source
+  # /home/claude/asomk; ids start with "bk-" (any paid All-in-One Pass holder). Sealed files: src/appsc-aso-mocks/.
+  'appsc-aso': dict(id='bk-asomk', name='Sankhya ASO', price=149, src='appsc-aso-mocks', dir='appsc-assistant-statistical-officer', langs='English &amp; Telugu',
+                    title='Sankhya ASO – APPSC Assistant Statistical Officer Paper II (Statistics, Economics, Accountancy & Computers) Mock Test Series',
+                    summary='10 full-length mock tests for APPSC Assistant Statistical Officer Paper II, 150 questions in 150 minutes, in English '
+                            'and Telugu, with an explanation for every answer. Each part of the syllabus can also be taken on its own as a sectional test.',
+                    about=['Built on APPSC\'s own ASO Paper II papers of 2022 and 2025: every question is new, but each one tests a concept APPSC '
+                           'has already asked, in the same style, and its explanation names the previous question it comes from. The real papers '
+                           'themselves are on the previous-papers page, in the same pass.',
+                           'Each mock follows the topic mix of those papers: economic theory 21, international economics 9, Indian economy 16, '
+                           'financial accounting 15, statistics 74 (data, sampling and diagrams 15, central tendency 15, dispersion, skewness and the '
+                           'normal distribution 16, correlation 13, time series and index numbers 15) and basics of computers 15: 150 questions in '
+                           '150 minutes.',
+                           'Direct, statement, match-the-list and assertion–reason questions with short numericals, in English and Telugu (computer '
+                           'questions in English, as APPSC sets them). Your score, accuracy and topic-wise analysis come after each mock. In the real '
+                           'exam a wrong answer costs one-third of a mark, so practise skipping blind guesses.'],
+                    mocks=[dict(id=f'bk-asomk-{i}', name=f'Mock {i}', qn=150, mins=150, live=(i <= 2),   # Mocks 1-2 on 4 Dec 2026
+                                parts=[('eco', 'Economics', ['ect', 'ine', 'ind']),
+                                       ('acc', 'Financial Accounting', ['acc']),
+                                       ('sta', 'Statistics', ['sdc', 'mct', 'dsp', 'cor', 'tsi']),
+                                       ('cmp', 'Basics of Computers', ['cmp'])]) for i in range(1, 11)]),
   # Anil, 26 Nov 2026 (21:32 IST): "pls start a test series for AP FRo and add one test". Notification 16/2026 has no screening test:
   # one main exam (qualifying English & Telugu; Paper I GS & MA, II Mathematics, III General Forestry-I, IV General Forestry-II, 150 Qs /
   # 150 min each, 1/3 negative). He chose "Both forestry papers" (each mock = GF-I + GF-II) and the name "Nallamala FRO". PYQ-based (his

@@ -443,6 +443,22 @@
    "key": "bk-appsc-aso-aso25",
    "name": "LearnWithAnil-APPSC-ASO-2025-Paper-2-Statistics-Economics-Accountancy-Computers-Question-Paper.pdf",
    "pages": 43
+  },
+  "asomk1": {
+   "bytes": 865454,
+   "file": "appsc-aso-asomk1-f07c5464ec.bin",
+   "key": "bk-appsc-aso-asomk1",
+   "mock": "bk-asomk-1",
+   "name": "LearnWithAnil-Sankhya-ASO-Mock-1-Mock-Test.pdf",
+   "pages": 43
+  },
+  "asomk2": {
+   "bytes": 844275,
+   "file": "appsc-aso-asomk2-8e16029e1a.bin",
+   "key": "bk-appsc-aso-asomk2",
+   "mock": "bk-asomk-2",
+   "name": "LearnWithAnil-Sankhya-ASO-Mock-2-Mock-Test.pdf",
+   "pages": 41
   }
  },
  "appsc-env-engineer": {

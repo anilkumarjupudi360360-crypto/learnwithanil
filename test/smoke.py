@@ -501,6 +501,7 @@ async def main():
         amv = open(os.path.join(SITE, 'appsc-amvi', 'mock-test.html'), encoding='utf-8').read()   # Chakra AMVI (APPSC AMVI Paper II), live since 22 Nov 2026
         if 'Chakra AMVI' not in amv or '?buy=mock' in amv: errors.append('appsc-amvi/mock-test.html: should show the Chakra AMVI series in the All-in-One Pass')
         if not any(f.startswith('bk-amvimk-1-') and f.endswith('.bin') for f in os.listdir(os.path.join(SITE, 'appsc-amvi', 'mk'))): errors.append('appsc-amvi/mk: sealed bk-amvimk-1 missing')
+        if not any(f.startswith('bk-asomk-1-') and f.endswith('.bin') for f in os.listdir(os.path.join(SITE, 'appsc-assistant-statistical-officer', 'mk'))): errors.append('appsc-assistant-statistical-officer/mk: sealed bk-asomk-1 missing')
         fro = open(os.path.join(SITE, 'appsc-forest-range-officer', 'mock-test.html'), encoding='utf-8').read()   # Nallamala FRO (APPSC FRO General Forestry I & II), live since 27 Nov 2026
         if 'Nallamala FRO' not in fro or '?buy=mock' in fro: errors.append('appsc-forest-range-officer/mock-test.html: should show the Nallamala FRO series in the All-in-One Pass')
         for _m in ('bk-nlmk-1a', 'bk-nlmk-1b'):
