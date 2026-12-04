@@ -9604,7 +9604,7 @@ MOCK_PACKS = {
   # New questions on the pattern of the GPSTR 2022 Paper-1 and HMWSSB Manager 2015 Paper 1; writers + independent checkers; private source /home/claude/mk2.
   'karnataka-gpstr': dict(id='bk-gpsmk', name='Shikshaka GPSTR', price=149, src='karnataka-gpstr-mocks', dir='karnataka-gpstr', langs='Kannada &amp; English',
                           title='Shikshaka GPSTR – Karnataka Teacher Recruitment 2026 Paper-1 Mock Test Series (Kannada & English)',
-                          summary='10 full-length Paper-1 General mock tests for Karnataka Teacher Recruitment 2026 (GPSTR / GPT and other cadres), '
+                          summary='5 full-length Paper-1 General mock tests for Karnataka Teacher Recruitment 2026 (GPSTR / GPT and other cadres), '
                                   '100 questions in 2 hours as in the 2026 rules, in Kannada and English, with an explanation for every answer. '
                                   'Every section can also be taken on its own as a sectional test.',
                           about=['New questions written by Learn with Anil for this series, in the question types and level of the GPSTR 2022 Paper-1 '
@@ -9615,11 +9615,11 @@ MOCK_PACKS = {
                                  'General Kannada is in Kannada only and General English in English only, as the department prints them; every other question is '
                                  'in Kannada and English, and every answer has an explanation in both. You need 35% in each paper. Your score, accuracy and '
                                  'topic-wise analysis come after each mock.'],
-                          mocks=[dict(id=f'bk-gpsmk-{i}', name=f'Mock {i}', qn=100, mins=120, live=(i <= 2),   # Mocks 1-2 on 28 Nov 2026
+                          mocks=[dict(id=f'bk-gpsmk-{i}', name=f'Mock {i}', qn=100, mins=120, live=(i <= 3),   # Mocks 1-2 on 28 Nov 2026, Mock 3 on 4-5 Dec 2026; series cut to 5 mocks (Anil, 4 Dec 2026)
                                       parts=[('kan', 'General Kannada', ['kan']), ('eng', 'General English', ['eng']),
                                              ('gk', 'General Knowledge & Mental Ability', ['gk', 'apt']),
                                              ('psy', 'Educational Psychology & Pedagogy', ['psy']),
-                                             ('hve', 'Health, Value Education & Computers', ['hve', 'cmp'])]) for i in range(1, 11)]),
+                                             ('hve', 'Health, Value Education & Computers', ['hve', 'cmp'])]) for i in range(1, 6)]),
   'tgpsc-hmwssb-manager': dict(id='bk-hmmk', name='Jaladhara HMWSSB', price=149, src='tgpsc-hmwssb-manager-mocks', dir='tgpsc-hmwssb-manager', langs='English &amp; Telugu',
                           title='Jaladhara HMWSSB – TGPSC HMWSSB Manager Paper 1 General Studies Mock Test Series (Telugu & English)',
                           summary='10 full-length Paper 1 General Studies mock tests for TGPSC Manager (Engineering), HMWSSB, 150 questions in 150 minutes, '

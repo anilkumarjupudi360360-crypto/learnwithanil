@@ -1308,6 +1308,14 @@
    "mock": "bk-gpsmk-2",
    "name": "LearnWithAnil-Shikshaka-GPSTR-Mock-2-Mock-Test.pdf",
    "pages": 23
+  },
+  "gpsmk3": {
+   "bytes": 596762,
+   "file": "karnataka-gpstr-gpsmk3-2939d1f675.bin",
+   "key": "bk-karnataka-gpstr-gpsmk3",
+   "mock": "bk-gpsmk-3",
+   "name": "LearnWithAnil-Shikshaka-GPSTR-Mock-3-Mock-Test.pdf",
+   "pages": 26
   }
  },
  "karnataka-police-constable": {
