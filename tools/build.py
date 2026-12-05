@@ -4895,7 +4895,15 @@ def main():
     kit_dirs = ''.join(f'Disallow: /{c["dir"]}/{MAINS_DIR}/\n' for c, _, _ in loaded if c['id'] in MAINS_EXAMS)   # the paid tool-kit PDFs
     # the AI assistants' crawlers are named too (16 Nov 2026), with the same rules: everything except the paid PDF folders
     ai_bots = ''.join(f'User-agent: {x}\n' for x in ('GPTBot', 'OAI-SearchBot', 'ChatGPT-User', 'ClaudeBot', 'Claude-SearchBot', 'PerplexityBot', 'Google-Extended', 'Bingbot'))
-    open(os.path.join(DIST, 'site', 'robots.txt'), 'w').write(f'User-agent: *\nAllow: /\n{kit_dirs}Disallow: /books/\n\n{ai_bots}Allow: /\n{kit_dirs}Disallow: /books/\n\nSitemap: {SITE_URL}/sitemap.xml\n')
+    # Anil, 5 Dec 2026 ("update seo", "ok go ahead"): Search Console showed 234 pages indexed and ~4,000 crawled or discovered but not indexed,
+    # half of Google's crawls going to one-question pages (googlebot-noindex since 2 Nov) and app-state links (?q=, ?sec=, ?buy=, canonical to the
+    # exam page). Googlebot now skips both, so its crawl budget goes to the exam, paper, subject, notification and Mains pages; Bing and the AI
+    # crawlers keep the one-question pages. The app links still work for visitors.
+    app_params = 'Disallow: /*?q=\nDisallow: /*?sec=\nDisallow: /*?buy=\n'
+    open(os.path.join(DIST, 'site', 'robots.txt'), 'w').write(
+        f'User-agent: *\nAllow: /\n{kit_dirs}Disallow: /books/\n{app_params}\n'
+        f'User-agent: Googlebot\nAllow: /\n{kit_dirs}Disallow: /books/\nDisallow: /*/q/\n{app_params}\n'
+        f'{ai_bots}Allow: /\n{kit_dirs}Disallow: /books/\n{app_params}\nSitemap: {SITE_URL}/sitemap.xml\n')
     open(os.path.join(DIST, 'site', 'llms.txt'), 'w', encoding='utf-8').write(llms_txt(loaded, sum(len(q) for _, _, q in loaded)))
     # extra files served as-is at the site root (search-engine verification files etc.)
     static = os.path.join(SRC, 'static')

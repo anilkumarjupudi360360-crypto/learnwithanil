@@ -2,6 +2,18 @@ User-agent: *
 Allow: /
 Disallow: /appsc-group-1/mains/kit/
 Disallow: /books/
+Disallow: /*?q=
+Disallow: /*?sec=
+Disallow: /*?buy=
+
+User-agent: Googlebot
+Allow: /
+Disallow: /appsc-group-1/mains/kit/
+Disallow: /books/
+Disallow: /*/q/
+Disallow: /*?q=
+Disallow: /*?sec=
+Disallow: /*?buy=
 
 User-agent: GPTBot
 User-agent: OAI-SearchBot
@@ -14,5 +26,8 @@ User-agent: Bingbot
 Allow: /
 Disallow: /appsc-group-1/mains/kit/
 Disallow: /books/
+Disallow: /*?q=
+Disallow: /*?sec=
+Disallow: /*?buy=
 
 Sitemap: https://learnwithanil.in/sitemap.xml
