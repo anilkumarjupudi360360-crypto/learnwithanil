@@ -1432,6 +1432,64 @@
    "pages": 24
   }
  },
+ "mppsc-state-service": {
+  "m24a": {
+   "bytes": 1559366,
+   "file": "mppsc-state-service-m24a-f9ed564e2f.bin",
+   "key": "bk-mppsc-state-service-m24a",
+   "name": "LearnWithAnil-MPPSC-Prelims-2024-Paper-1-Question-Paper.pdf",
+   "orig": 1,
+   "pages": 35
+  },
+  "m24b": {
+   "bytes": 1574684,
+   "file": "mppsc-state-service-m24b-ea35fb5457.bin",
+   "key": "bk-mppsc-state-service-m24b",
+   "name": "LearnWithAnil-MPPSC-Prelims-2024-Paper-2-Question-Paper.pdf",
+   "orig": 1,
+   "pages": 35
+  },
+  "m25a": {
+   "bytes": 2302224,
+   "file": "mppsc-state-service-m25a-cd526b079c.bin",
+   "key": "bk-mppsc-state-service-m25a",
+   "name": "LearnWithAnil-MPPSC-Prelims-2025-Paper-1-Question-Paper.pdf",
+   "orig": 1,
+   "pages": 31
+  },
+  "m25b": {
+   "bytes": 2296718,
+   "file": "mppsc-state-service-m25b-c02c1e7bf6.bin",
+   "key": "bk-mppsc-state-service-m25b",
+   "name": "LearnWithAnil-MPPSC-Prelims-2025-Paper-2-Question-Paper.pdf",
+   "orig": 1,
+   "pages": 35
+  },
+  "m26a": {
+   "bytes": 1132246,
+   "file": "mppsc-state-service-m26a-299b8f4700.bin",
+   "key": "bk-mppsc-state-service-m26a",
+   "name": "LearnWithAnil-MPPSC-Prelims-2026-Paper-1-Question-Paper.pdf",
+   "orig": 1,
+   "pages": 35
+  },
+  "m26b": {
+   "bytes": 1082189,
+   "file": "mppsc-state-service-m26b-23b8376b01.bin",
+   "key": "bk-mppsc-state-service-m26b",
+   "name": "LearnWithAnil-MPPSC-Prelims-2026-Paper-2-Question-Paper.pdf",
+   "orig": 1,
+   "pages": 35
+  },
+  "mpmk1": {
+   "bytes": 733982,
+   "file": "mppsc-state-service-mpmk1-96938e89f2.bin",
+   "key": "bk-mppsc-state-service-mpmk1",
+   "mock": "bk-mpmk-1",
+   "name": "LearnWithAnil-Narmada-MPPSC-Prelims-Mock-1-Mock-Test.pdf",
+   "pages": 31
+  }
+ },
  "mpsc-group-c": {
   "g23": {
    "bytes": 1393062,

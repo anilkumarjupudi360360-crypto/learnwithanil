@@ -1,0 +1,1029 @@
+# MPPSC State Service Preliminary Exam 2026, held 26 April 2026, Paper II General Aptitude Test, Set A (MPPSC's own booklet, 100 questions); answers: MPPSC's final answer key dated 19 May 2026 (# deleted: Q60)
+
+Q 1 | apt | Mathematics & Data Interpretation
+How many numbers are there in between 95 and 500 having the digit 7 at the unit's place?
+(1) 40
+(2) 41
+(3) 50
+(4) 51
+= 2
+~ The numbers ending in 7 between 95 and 500 are 97, 107, 117, …, 497, an arithmetic progression with common difference 10. Number of terms = (497 − 97)/10 + 1 = 40 + 1 = 41. Option 40 is the common slip of forgetting to add 1 for the first term.
+
+Q 2 | apt | Mathematics & Data Interpretation
+If y² − x² = 84 and x − y = −7, then the value of x × y is :
+(1) 95/2
+(2) 93/4
+(3) 98/4
+(4) 95/4
+= 4
+~ x − y = −7 means y − x = 7, and y² − x² = (y − x)(y + x) = 84, so y + x = 12. Solving gives y = 19/2 and x = 5/2, so xy = 95/4 (= 23.75). The other fractions do not fit this pair of values.
+
+Q 3 | apt | Mathematics & Data Interpretation
+The value of
+1/(√9 + √10) + 1/(√10 + √11) + 1/(√11 + √12) + …
+up to 91 terms is :
+(1) 6
+(2) 7
+(3) 8
+(4) 9
+= 2
+~ Rationalising, 1/(√n + √(n+1)) = √(n+1) − √n, so the series telescopes. The 91 terms run from n = 9 to n = 99, leaving √100 − √9 = 10 − 3 = 7. Taking the last term as √99 or miscounting the terms gives the wrong options.
+
+Q 4 | apt | Mathematics & Data Interpretation
+If a679b is a 5-digit number divisible by 72, then a − b is equal to :
+(1) 1
+(2) −1
+(3) 2
+(4) −2
+= 1
+~ 72 = 8 × 9. For divisibility by 8 the last three digits 79b must be divisible by 8; only 792 works, so b = 2. For divisibility by 9 the digit sum a + 6 + 7 + 9 + 2 = a + 24 must be a multiple of 9, so a = 3 (the number is 36792). Hence a − b = 3 − 2 = 1.
+
+Q 5 | apt | Mathematics & Data Interpretation
+The monthly incomes of Rajesh and Suresh are in the ratio 4 : 3 and their monthly expenses are in the ratio 3 : 2. If each saves ₹ 6,000 at the end of a month, then the sum of their monthly incomes is :
+(1) ₹ 12,000
+(2) ₹ 22,000
+(3) ₹ 32,000
+(4) ₹ 42,000
+= 4
+~ Let incomes be 4x and 3x and expenses 3y and 2y. Then 4x − 3y = 6000 and 3x − 2y = 6000; solving gives x = 6000 and y = 6000. Incomes are ₹ 24,000 and ₹ 18,000 (expenses ₹ 18,000 and ₹ 12,000), so their sum is ₹ 42,000.
+
+Q 6 | apt | Mathematics & Data Interpretation
+If the sum of three consecutive integers is equal to their product, then how many such possibilities are there?
+(1) 1
+(2) 2
+(3) 3
+(4) 4
+= 3
+~ Write the integers as n − 1, n, n + 1: the sum is 3n and the product n(n² − 1). Setting them equal gives n = 0 or n² = 4, i.e. n = 0, 2 or −2. So there are three sets: (−1, 0, 1), (1, 2, 3) and (−3, −2, −1). Counting only positive integers would wrongly give 1.
+
+Q 7 | apt | Mathematics & Data Interpretation
+If
+P = 2 × 4 × 6 × … × 20 and
+Q = 1 × 3 × 5 × 7 × 9 × … × 19,
+then the highest common factor of P and Q is :
+(1) 3⁴ × 5² × 7
+(2) 3³ × 5² × 7
+(3) 3³ × 5³ × 7
+(4) 3⁴ × 5³ × 7
+= 1
+~ P = 2¹⁰ × 10! = 2¹⁸ × 3⁴ × 5² × 7. Q is odd, so the HCF contains no 2; Q contains 3⁴ (from 3, 9, 15), 5² (from 5, 15), 7 and higher primes 11, 13, 17, 19 that P lacks. The common part is 3⁴ × 5² × 7. Options with 3³ or 5³ miscount the powers.
+
+Q 8 | apt | Mathematics & Data Interpretation
+The value of
+48 + 5 × 0.75 − 27 ÷ 4
+is :
+(1) 51
+(2) 45.25
+(3) 51.25
+(4) 45
+= 4
+~ By BODMAS, do division and multiplication first: 5 × 0.75 = 3.75 and 27 ÷ 4 = 6.75. Then 48 + 3.75 − 6.75 = 45. Working strictly left to right gives the other values.
+
+Q 9 | apt | Mathematics & Data Interpretation
+A number when divided by 32, gives a remainder of 28. The same number when divided by 8, the remainder will be :
+(1) 2
+(2) 4
+(3) 6
+(4) 7
+= 2
+~ The number is 32k + 28. Since 32k is divisible by 8, the remainder on dividing by 8 is the remainder of 28 ÷ 8, which is 4 (e.g. 60 = 7 × 8 + 4). This works because 8 is a factor of 32.
+
+Q 10 | apt | Mathematics & Data Interpretation
+Total cost of production of a firm is ₹ 300 lakh. The following pie chart shows the percentage distribution of the production cost for different purposes. The letters R, P, L, M represent :
+R = Cost of raw material
+P = Packaging cost
+L = Labour cost
+M = Maintenance cost
+Then packaging cost and labour cost together amount to :
+(1) ₹ 120 lakh
+(2) ₹ 140 lakh
+(3) ₹ 150 lakh
+(4) ₹ 180 lakh
+= 3
+~ Packaging (20%) and labour (30%) together make 50% of the cost. 50% of ₹ 300 lakh = ₹ 150 lakh. ₹ 120 lakh would be only 40% and ₹ 180 lakh would be 60% of the total.
+! img/m26b-q10.png
+
+Q 11 | apt | Reasoning & Mental Ability
+If the net given below in the figure can be used to make a cube, then which edge meets AN ?
+(1) HG
+(2) LK
+(3) CD
+(4) IH
+= 1
+~ Keep square MBCD as the base. Square ANMB folds up along MB, so A lies above B and N above M. Squares LKDM, KJED and JGFE fold up round the cube, and square IJGH becomes the top face, with G landing on the corner above B and H on the corner above M. Thus A meets G and N meets H, so edge AN meets HG; LK, CD and IH lie on other edges.
+! img/m26b-q11.png
+
+Q 12 | apt | Reasoning & Mental Ability
+Gita is older than her cousin Meera. Meera's brother Aman is older than Gita. When Meera and Aman visit Gita's home, all three like to play ludo. Meera wins more often than Gita does. Choose the correct statement :
+(1) When Aman plays with Meera and Gita, he often loses.
+(2) Of the three, Gita is the oldest.
+(3) Gita absolutely dislikes losing the game.
+(4) Of the three, Meera is the youngest.
+= 4
+~ Aman > Gita > Meera in age, so Meera is the youngest of the three. Gita is not the oldest (Aman is), and nothing is said about how often Aman loses or how Gita feels about losing, so those statements cannot be concluded.
+
+Q 13 | apt | Reasoning & Mental Ability
+In a coaching class there are six students namely A, B, C, D, E and F. A and E are brothers. F is the sister of E. C is the only son of A's uncle. B and D are the daughters of the brother of C's father. Which of the following statements are true on the basis of this?
+I. There are 3 female students.
+II. There are 2 male students.
+III. C and F are cousins.
+(1) I and II only
+(2) II and III only
+(3) I, II and III
+(4) I and III only
+= 4
+~ A, E (brothers) and C (a son) are male; F, B and D (sister/daughters) are female, so there are 3 female and 3 male students — I is true and II is false. C is the son of A's uncle, i.e. a cousin of A, E and F, so III is true. Hence I and III only.
+
+Q 14 | apt | Reasoning & Mental Ability
+Statement :
+All goats are tigers but all tigers are not goats.
+Conclusions :
+I. Some tigers are goats.
+II. Some goats are not tigers.
+Which of the following options is true for the conclusions based on the statement?
+(1) Only I follows.
+(2) Only II follows.
+(3) Both I and II follow.
+(4) Both I and II do not follow.
+= 1
+~ "All goats are tigers" implies by conversion that some tigers are goats, so I follows. II directly contradicts "All goats are tigers", so it does not follow. Hence only I follows.
+
+Q 15 | apt | Reasoning & Mental Ability
+Nurse Komal has worked more consecutive night shifts than nurse Reeta, who has worked 5 shifts. Nurse Meera has worked 15 consecutive night shifts, which is more than the combined shifts of nurse Komal and nurse Reeta. Nurse Kashish has worked 8 consecutive night shifts, which is less than nurse Komal. How many consecutive night shifts has nurse Komal worked?
+(1) 8
+(2) 9
+(3) 10
+(4) 11
+= 2
+~ Komal > 8 (more than Kashish) and Komal + 5 < 15, i.e. Komal < 10. The only whole number satisfying 8 < Komal < 10 is 9. 8 is not more than Kashish, and 10 or 11 would make Komal + Reeta ≥ 15.
+
+Q 16 | apt | Reasoning & Mental Ability
+Following are given three Facts, followed by three Statements I, II and III. Select the statement(s) which follow(s) the facts and choose the correct option :
+Fact-1 : Jessica has four children.
+Fact-2 : Two children have blue eyes and two children have brown eyes.
+Fact-3 : Half of the children are girls.
+Statement-I : At least one girl has blue eyes.
+Statement-II : Two of the children are boys.
+Statement-III : The boys have brown eyes.
+(1) II only
+(2) I and III only
+(3) II and III only
+(4) III only
+= 1
+~ Half of four children are girls, so the other two are boys — Statement II follows. The facts do not link eye colour to gender: both blue-eyed children could be boys (so I is not certain), and the boys could have blue eyes (so III is not certain). Hence only II follows.
+
+Q 17 | apt | Reasoning & Mental Ability
+Ramesh starts walking from a point A and walks 12 km towards North. From there he turns right and walks 4 km, then he again turns right and walks 9 km. How far and in which direction is he from his starting point?
+(1) 13 km East
+(2) 13 km South
+(3) 5 km North
+(4) 5 km North-East
+= 4
+~ He goes 12 km north, turns right to go 4 km east, then turns right again to go 9 km south. He ends 12 − 9 = 3 km north and 4 km east of A, so the distance is √(3² + 4²) = 5 km in the North-East direction. "5 km North" ignores the eastward shift.
+
+Q 18 | apt | Reasoning & Mental Ability
+Which one of the following Venn diagrams best illustrates the three classes : Rhombus, Quadrilaterals, Polygons?
+(1) [A] Three mutually overlapping circles
+(2) [B] Two overlapping circles and a separate circle
+(3) [C] One circle inside another, with a separate circle
+(4) [D] Three concentric circles (one inside another)
+= 4
+~ Every rhombus is a quadrilateral and every quadrilateral is a polygon, so the classes are nested: Rhombus ⊂ Quadrilaterals ⊂ Polygons. This is shown by three concentric circles, figure [D]. The other figures show overlapping or unrelated classes.
+! img/m26b-q18.png
+
+Q 19 | apt | Reasoning & Mental Ability
+Among a group of five persons P, Q, R, S and T, one is a psychologist, one is a chemist, one is a doctor, one is a businessman and one is a teacher. Three of them P, R and the teacher do exercise and two of them Q and the doctor are non-exercisers. The businessman, S and P are friends to one another but two of them are non-exercisers. The psychologist is R's brother.
+Based on the above paragraph, who is the psychologist?
+(1) P
+(2) Q
+(3) S
+(4) T
+= 1
+~ Exercisers are P, R and the teacher; non-exercisers are Q and the doctor, so the teacher and doctor are S and T. Among the businessman, S and P, two are non-exercisers; P exercises, so the businessman and S are non-exercisers — S is the doctor, T the teacher and the businessman is Q. P and R are left as psychologist and chemist; the psychologist is R's brother, so P is the psychologist.
+
+Q 20 | apt | Reasoning & Mental Ability
+How many triangles are there in the figure given below?
+(1) 9
+(2) 12
+(3) 15
+(4) 16
+= 3
+~ The figure is a rectangle with a triangle (left apex) attached, a horizontal line from the apex across the rectangle and two slanting lines inside the rectangle. Counting systematically (small triangles, then those formed by combining parts, including the large ones spanning the left triangle and rectangle) gives 15 triangles; a computer check of every set of three intersecting lines also gives 15.
+! img/m26b-q20.png
+
+Q 21 | apt | Reasoning & Mental Ability
+Aman is older than Raj but younger than Sandeep. Ravi is younger than Aman but older than Raj. Vikram is older than Raj and Sandeep. Who is the oldest?
+(1) Raj
+(2) Ravi
+(3) Vikram
+(4) Sandeep
+= 3
+~ From the statements: Sandeep > Aman > Ravi > Raj, and Vikram is older than Sandeep. So the order is Vikram > Sandeep > Aman > Ravi > Raj, and Vikram is the oldest. Sandeep is older than Aman but younger than Vikram.
+
+Q 22 | apt | Reasoning & Mental Ability
+Find the next number in the following series :
+4, 5, 8, 13, 20, ?
+(1) 29
+(2) 31
+(3) 28
+(4) 33
+= 1
+~ The differences are 1, 3, 5, 7 — consecutive odd numbers. The next difference is 9, so the next term is 20 + 9 = 29.
+
+Q 23 | apt | Reasoning & Mental Ability
+Choose the correct option which will replace the question mark.
+WORD : 23, 15, 18, 4 :: WRITE : ?
+(1) 23, 18, 9, 20, 5
+(2) 22, 19, 9, 10, 6
+(3) 23, 9, 18, 10, 5
+(4) 18, 23, 10, 5, 9
+= 1
+~ Each letter is replaced by its position in the alphabet: W = 23, O = 15, R = 18, D = 4. So WRITE = W 23, R 18, I 9, T 20, E 5, i.e. 23, 18, 9, 20, 5. The other options shuffle or shift the values.
+
+Q 24 | apt | Reasoning & Mental Ability
+Which of the following is in the superlative form?
+(1) More beautiful
+(2) Tallest
+(3) More easily
+(4) Stronger
+= 2
+~ The superlative degree compares more than two and is formed with "-est" or "most", so "tallest" is superlative. "More beautiful" and "stronger" are comparative adjectives, and "more easily" is a comparative adverb.
+
+Q 25 | apt | Mathematics & Data Interpretation
+The average of five numbers is 15. If each number is divided by 3, what will be the average of the new set of numbers?
+(1) 5
+(2) 15
+(3) 45
+(4) 20
+= 1
+~ Dividing every number by the same constant divides the average by that constant. So the new average is 15 ÷ 3 = 5 (the total 75 becomes 25, and 25 ÷ 5 = 5). 45 would result from multiplying by 3.
+
+Q 26 | apt | Reasoning & Mental Ability
+Which is the correct logical sequence of the following words?
+(a) Egg
+(b) Caterpillar
+(c) Chrysalis
+(d) Butterfly
+(1) (a), (b), (c), (d)
+(2) (a), (c), (b), (d)
+(3) (d), (c), (b), (a)
+(4) (b), (a), (c), (d)
+= 1
+~ The life cycle of a butterfly runs egg → caterpillar (larva) → chrysalis (pupa) → butterfly (adult). So the order is (a), (b), (c), (d). The chrysalis stage comes after the caterpillar, not before it.
+
+Q 27 | apt | Reasoning & Mental Ability
+Choose the correct alternative :
+Flute : Clarinet :: Veena : ?
+(1) Piano
+(2) Sitar
+(3) Tabla
+(4) Saxophone
+= 2
+~ Flute and clarinet are both wind instruments. In the same way, veena is a plucked string instrument, and its counterpart is the sitar. Tabla is percussion, saxophone is a wind instrument, and the piano is a keyboard instrument.
+
+Q 28 | apt | Reasoning & Mental Ability
+If 'pen' is called 'paper', 'paper' is called 'book', 'book' is called 'table' and 'table' is called 'chair', then which of the following do we write on?
+(1) Paper
+(2) Book
+(3) Table
+(4) None of the above
+= 2
+~ We write on paper, and in this code 'paper' is called 'book'. So the answer is "book". Choosing "paper" ignores the coding.
+
+Q 29 | apt | Reasoning & Mental Ability
+Fill in the blank :
+1, 10, 19, ____, 37, 46
+(1) 29
+(2) 32
+(3) 28
+(4) 24
+= 3
+~ Each term increases by 9: 1, 10, 19, 28, 37, 46. So the missing number is 19 + 9 = 28, and 28 + 9 = 37 confirms it.
+
+Q 30 | apt | Mathematics & Data Interpretation
+Which value will replace the x mark in the following equation?
+x − 1586219 = 1903431
+(1) 6243566
+(2) 3489650
+(3) 3526719
+(4) 4132282
+= 2
+~ x = 1903431 + 1586219 = 3489650. Check: 3489650 − 1586219 = 1903431. The other options do not satisfy the equation.
+
+Q 31 | apt | Comprehension
+Noise in communication refers to :
+(1) Loud sounds
+(2) Any interference that distorts the message
+(3) Quiet environment
+(4) Only physical sound
+= 2
+~ In communication models, "noise" means any disturbance — physical, semantic, psychological or technical — that distorts or blocks the message between sender and receiver. It is not limited to loud or physical sounds.
+
+Q 32 | apt | Comprehension
+Which of the following is an example of non-verbal communication?
+(1) E-mail
+(2) Lecture
+(3) Hand gestures
+(4) Newsletter
+= 3
+~ Non-verbal communication conveys meaning without words, e.g. gestures, facial expressions, posture and eye contact. Hand gestures are non-verbal. An e-mail and a newsletter are written (verbal) communication, and a lecture is oral (verbal) communication.
+
+Q 33 | apt | Comprehension
+Which of the following is not a component of communication?
+(1) Sender
+(2) Message
+(3) Feedback
+(4) Telephone
+= 4
+~ The components of the communication process are sender, message, encoding, channel, receiver, decoding and feedback. A telephone is only a device or medium that may carry a message; it is not itself a component of the process.
+
+Q 34 | apt | Comprehension
+Orders and directives are the examples of :
+(1) Downward communication
+(2) Upward communication
+(3) Lateral communication
+(4) Visceral communication
+= 1
+~ Downward communication flows from superiors to subordinates, typically as orders, instructions and directives. Upward communication carries reports and suggestions from subordinates to superiors, and lateral communication takes place between peers at the same level.
+
+Q 35 | apt | Comprehension
+Informal communication is otherwise known as ________ communication.
+(1) Grapevine
+(2) Lateral
+(3) Colloquial
+(4) Vertical
+= 1
+~ Informal communication, which spreads through unofficial social channels in an organisation, is called the grapevine. Lateral and vertical describe the direction of formal communication, and "colloquial" describes a style of language.
+
+Q 36 | apt | Comprehension
+The first step in the communication process is :
+(1) Feedback
+(2) Encoding
+(3) Sender has an idea
+(4) Decoding
+= 3
+~ Communication starts when the sender has an idea (ideation). The sender then encodes it, sends it through a channel, the receiver decodes it, and feedback comes last.
+
+Q 37 | apt | Comprehension
+Feedback in communication helps to :
+(1) Confuse the sender
+(2) Confirm understanding
+(3) Delay the process
+(4) Send the incorrect data
+= 2
+~ Feedback is the receiver's response to the sender. It shows whether the message was understood as intended and completes the two-way communication loop. It does not confuse, delay or carry incorrect data.
+
+Q 38 | apt | Comprehension
+A barrier that occurs due to physical distractions is called :
+(1) Semantic barrier
+(2) Physical barrier
+(3) Cultural barrier
+(4) Psychological barrier
+= 2
+~ Physical (environmental) barriers come from physical distractions such as noise, distance, poor lighting or faulty equipment. Semantic barriers come from language and meaning, cultural barriers from differences in culture, and psychological barriers from emotions and attitudes.
+
+Q 39 | apt | Comprehension
+Perspectives in communication can be influenced by :
+(1) Past experience
+(2) Language only
+(3) Noise only
+(4) Cannot be influenced
+= 1
+~ A person's perspective, i.e. how they view and interpret a message, is shaped by past experiences, along with culture, values and emotions. The words "only" make options (2) and (3) too narrow, and option (4) is clearly false.
+
+Q 40 | apt | Comprehension
+Which of the following terms refers to the study of speech process?
+(1) Semantics
+(2) Phoneticology
+(3) Allophones
+(4) Phonetics
+= 4
+~ Phonetics is the study of speech sounds — how they are produced, transmitted and perceived. Semantics studies meaning, and allophones are variant pronunciations of a single phoneme. "Phoneticology" is not a standard term.
+
+Q 41 | apt | Comprehension
+Which of the following is the effective way to gather information for making a decision?
+(1) To rely solely on your intuition.
+(2) To use only outdated data.
+(3) To consult multiple reliable sources.
+(4) To ignore relevant facts.
+= 3
+~ Good decisions need accurate and complete information, which is best gathered by consulting several reliable sources and cross-checking them. Relying only on intuition, using outdated data or ignoring relevant facts all lead to poor decisions.
+
+Q 42 | apt | Comprehension
+What is the benefit of brainstorming in problem solving?
+(1) It limits the number of ideas.
+(2) It helps to generate a wide range of ideas.
+(3) It guarantees the best solution.
+(4) It avoids all conflicts.
+= 2
+~ Brainstorming is a group technique in which ideas are put forward freely without immediate criticism, so it produces a wide range of possible solutions. It does not limit ideas, and it cannot guarantee the best solution or avoid all conflict.
+
+Q 43 | apt | Comprehension
+What should you do if your initial solution to a problem does not work?
+(1) Give up on solving the problem.
+(2) Reassess the problem and try a different solution.
+(3) Blame others for the failure.
+(4) Stick to the original solution regardless of the outcome.
+= 2
+~ Problem solving is a repeated cycle: if a solution fails, you review the problem and the reasons for the failure and then try another option. Giving up, blaming others or rigidly sticking to a failed solution are not constructive.
+
+Q 44 | apt | Comprehension
+While making a decision, what should you consider to avoid biases?
+(1) To rely only on personal opinion.
+(2) To consider diverse perspectives.
+(3) To disregard other people's inputs.
+(4) To stick to your initial choice.
+= 2
+~ Considering diverse perspectives exposes blind spots and counters biases such as confirmation bias. Relying only on personal opinion, disregarding others' inputs or sticking to the first choice (anchoring) actually increase bias.
+
+Q 45 | apt | Comprehension
+In decision-making, what is the role of intuition?
+(1) It should be the only factor to be considered.
+(2) It can provide valuable insights in conjunction with logical analysis.
+(3) It is always unreliable.
+(4) It replaces the need for data.
+= 2
+~ Intuition, built on experience, can offer useful insights, but it works best together with logical analysis and data. It should not be the only factor, it is not always unreliable, and it does not replace the need for data.
+
+Q 46 | apt | Comprehension
+What is the benefit of using a flowchart in problem solving?
+(1) It complicates the problem.
+(2) It provides a visual representation of the steps involved.
+(3) It limits the number of solutions.
+(4) It discourages systematic thinking.
+= 2
+~ A flowchart uses symbols and arrows to show the sequence of steps and decisions in a process. This visual representation makes the problem easier to understand and encourages systematic thinking; it does not complicate the problem or limit solutions.
+
+Q 47 | apt | Comprehension
+A decision matrix is useful for :
+(1) Evaluating and comparing different options.
+(2) Generating new ideas.
+(3) Determining root causes.
+(4) Implementing decisions.
+= 1
+~ A decision matrix lists options against weighted criteria and scores them, so it is a tool for evaluating and comparing alternatives. New ideas come from brainstorming, root causes from tools such as the fishbone diagram or "5 Whys", and implementation is a later stage.
+
+Q 48 | apt | Comprehension
+The 'Delphi' technique is primarily used to :
+(1) Collect experts' opinions.
+(2) Generate creative ideas.
+(3) Make quick decisions.
+(4) Evaluate financial risks.
+= 1
+~ The Delphi technique gathers the opinions of a panel of experts through several anonymous rounds of questionnaires, with feedback after each round, until a consensus emerges. It is slow rather than quick, and it is not mainly an idea-generation or financial-risk tool.
+
+Q 49 | apt | Comprehension
+SWOT analysis is a tool used to identify :
+(1) Strengths, Weaknesses, Opportunities and Threats.
+(2) Solutions, Weaknesses, Outcomes and Trends.
+(3) Strengths, Weaknesses, Options and Tactics.
+(4) Strategies, Wins, Opportunities and Threats.
+= 1
+~ SWOT stands for Strengths, Weaknesses (internal factors), Opportunities and Threats (external factors). The other options expand the letters wrongly.
+
+Q 50 | apt | Comprehension
+Why is it important to evaluate multiple options before making a decision?
+(1) To ensure a random choice.
+(2) To increase the chances of finding the best solution.
+(3) To confuse yourself.
+(4) To avoid making a decision.
+= 2
+~ Comparing several alternatives lets the decision-maker weigh their pros and cons and so improves the chance of choosing the best solution. It is meant to make the choice informed rather than random, not to confuse or to avoid deciding.
+
+Q 51 | apt | Comprehension
+Passage – 1
+Direction (Q. Nos. 51 – 55): Read the following passage and answer the questions asked at the end. The answers to the questions should be based on the passage.
+In his first novel, Kanthapura, Raja Rao is able to successfully bring out the impact of Gandhi and his ideas on a small Mysore village. The narrator, an old woman, tells us about life in the village, narrating the story in a garrulous and descriptive style, bringing in narration, religious discourses, poetry, folklore, history and legend together. Kanthapura, in a sense, is a work of realism in fiction, yet it is not purely realistic. It is combined with myths, Gods and Goddesses, blind superstitions and mysterious insights. This novel is an excellent piece of work that includes a few significant events of history in contemporary India like the Salt March of Gandhi, his hunger strike, his arrest and the brutal massacre of the people participating in the Satyagraha, by the police.
+The passage suggests that Kanthapura's narrative technique is characterized by :
+(1) A linear, chronological structure.
+(2) Strict adherence to realistic conventions.
+(3) Exclusive focus on contemporary political events.
+(4) An inductive style that interweaves multiple elements.
+= 4
+~ The passage says the old-woman narrator tells the story in a garrulous, descriptive style, 'bringing in narration, religious discourses, poetry, folklore, history and legend together' – i.e. a style that weaves many elements together. Option (2) is contradicted ('not purely realistic'), (3) ignores the myths and folklore, and nothing suggests a strictly linear chronology.
+
+Q 52 | apt | Comprehension
+Passage – 1
+Direction (Q. Nos. 51 – 55): Read the following passage and answer the questions asked at the end. The answers to the questions should be based on the passage.
+In his first novel, Kanthapura, Raja Rao is able to successfully bring out the impact of Gandhi and his ideas on a small Mysore village. The narrator, an old woman, tells us about life in the village, narrating the story in a garrulous and descriptive style, bringing in narration, religious discourses, poetry, folklore, history and legend together. Kanthapura, in a sense, is a work of realism in fiction, yet it is not purely realistic. It is combined with myths, Gods and Goddesses, blind superstitions and mysterious insights. This novel is an excellent piece of work that includes a few significant events of history in contemporary India like the Salt March of Gandhi, his hunger strike, his arrest and the brutal massacre of the people participating in the Satyagraha, by the police.
+Kanthapura novel is related to which part of India?
+(1) Southern
+(2) Northern
+(3) Western
+(4) Eastern
+= 1
+~ The passage places the story in 'a small Mysore village'; Mysore (in present-day Karnataka) lies in southern India. Hence the novel relates to Southern India, not the north, west or east.
+
+Q 53 | apt | Comprehension
+Passage – 1
+Direction (Q. Nos. 51 – 55): Read the following passage and answer the questions asked at the end. The answers to the questions should be based on the passage.
+In his first novel, Kanthapura, Raja Rao is able to successfully bring out the impact of Gandhi and his ideas on a small Mysore village. The narrator, an old woman, tells us about life in the village, narrating the story in a garrulous and descriptive style, bringing in narration, religious discourses, poetry, folklore, history and legend together. Kanthapura, in a sense, is a work of realism in fiction, yet it is not purely realistic. It is combined with myths, Gods and Goddesses, blind superstitions and mysterious insights. This novel is an excellent piece of work that includes a few significant events of history in contemporary India like the Salt March of Gandhi, his hunger strike, his arrest and the brutal massacre of the people participating in the Satyagraha, by the police.
+What paradoxical quality of Kanthapura does the passage highlight?
+(1) It combines realistic elements with myths, Gods and superstitions.
+(2) It is entirely mythological.
+(3) It is entirely historical.
+(4) It avoids all references to Gandhiji.
+= 1
+~ The paradox is that Kanthapura is 'a work of realism in fiction, yet it is not purely realistic' – it is combined with myths, Gods and Goddesses and superstitions. It is neither 'entirely' mythological nor 'entirely' historical, and it is full of references to Gandhi, so (2), (3) and (4) are wrong.
+
+Q 54 | apt | Comprehension
+Passage – 1
+Direction (Q. Nos. 51 – 55): Read the following passage and answer the questions asked at the end. The answers to the questions should be based on the passage.
+In his first novel, Kanthapura, Raja Rao is able to successfully bring out the impact of Gandhi and his ideas on a small Mysore village. The narrator, an old woman, tells us about life in the village, narrating the story in a garrulous and descriptive style, bringing in narration, religious discourses, poetry, folklore, history and legend together. Kanthapura, in a sense, is a work of realism in fiction, yet it is not purely realistic. It is combined with myths, Gods and Goddesses, blind superstitions and mysterious insights. This novel is an excellent piece of work that includes a few significant events of history in contemporary India like the Salt March of Gandhi, his hunger strike, his arrest and the brutal massacre of the people participating in the Satyagraha, by the police.
+An antonym for the word 'garrulous' as used in the passage would be :
+(1) Taciturn
+(2) Sociable
+(3) Extrovert
+(4) Convivial
+= 1
+~ 'Garrulous' means excessively talkative; its opposite is 'taciturn' – reserved, saying little. Sociable, extrovert and convivial all describe outgoing, talkative people, so they are closer to synonyms than antonyms.
+
+Q 55 | apt | Comprehension
+Passage – 1
+Direction (Q. Nos. 51 – 55): Read the following passage and answer the questions asked at the end. The answers to the questions should be based on the passage.
+In his first novel, Kanthapura, Raja Rao is able to successfully bring out the impact of Gandhi and his ideas on a small Mysore village. The narrator, an old woman, tells us about life in the village, narrating the story in a garrulous and descriptive style, bringing in narration, religious discourses, poetry, folklore, history and legend together. Kanthapura, in a sense, is a work of realism in fiction, yet it is not purely realistic. It is combined with myths, Gods and Goddesses, blind superstitions and mysterious insights. This novel is an excellent piece of work that includes a few significant events of history in contemporary India like the Salt March of Gandhi, his hunger strike, his arrest and the brutal massacre of the people participating in the Satyagraha, by the police.
+Literary device used in the novel Kanthapura is :
+(1) Simile
+(2) Alliteration
+(3) Allegory
+(4) Foreshadowing
+= 3
+~ Kanthapura is an allegory: the story of one Mysore village stands for the whole Gandhian freedom struggle, and its events are woven with myths and Gods (Moorthy as a Gandhi-figure, the struggle as a Ramayana-like battle). Simile and alliteration are sentence-level figures, and foreshadowing is not what the passage describes.
+
+Q 56 | apt | Comprehension
+Passage – 2
+Direction (Q. Nos. 56 – 60): Read the following passage and answer the questions asked at the end. The answers to the questions should be based on the passage.
+The terms microeconomics and macroeconomics are used in connection with the level of aggregation that is the extent to which economic units and variable are covered in economic analysis. At one end the analysis may cover the behaviour and responses of a single economic unit and at other extreme it may cover the entire economy. These two terms (micro and macro) are derived from Greek words 'mikros' and 'makros' which mean small and large respectively. Microeconomics deals with the behaviour of individual elements in an economy such as the determination of the price of a single product or the behaviour of single consumer or business firm.
+According to the passage, microeconomics deals with :
+(1) Entire economy
+(2) Large collection of economic units
+(3) Individual elements like single consumer or firm
+(4) International trade pattern
+= 3
+~ The last sentence states that microeconomics deals with the behaviour of individual elements in an economy, such as the price of a single product or the behaviour of a single consumer or business firm. The entire economy and large aggregates belong to macroeconomics, and trade patterns are not mentioned.
+
+Q 57 | apt | Comprehension
+Passage – 2
+Direction (Q. Nos. 56 – 60): Read the following passage and answer the questions asked at the end. The answers to the questions should be based on the passage.
+The terms microeconomics and macroeconomics are used in connection with the level of aggregation that is the extent to which economic units and variable are covered in economic analysis. At one end the analysis may cover the behaviour and responses of a single economic unit and at other extreme it may cover the entire economy. These two terms (micro and macro) are derived from Greek words 'mikros' and 'makros' which mean small and large respectively. Microeconomics deals with the behaviour of individual elements in an economy such as the determination of the price of a single product or the behaviour of single consumer or business firm.
+The word 'aggregation' in the passage is closest in meaning to :
+(1) Separation
+(2) Collection
+(3) Subtraction
+(4) Isolation
+= 2
+~ 'Aggregation' means gathering things together into a whole, i.e. collection. Separation, subtraction and isolation all mean taking apart or keeping apart – the opposite idea.
+
+Q 58 | apt | Comprehension
+Passage – 2
+Direction (Q. Nos. 56 – 60): Read the following passage and answer the questions asked at the end. The answers to the questions should be based on the passage.
+The terms microeconomics and macroeconomics are used in connection with the level of aggregation that is the extent to which economic units and variable are covered in economic analysis. At one end the analysis may cover the behaviour and responses of a single economic unit and at other extreme it may cover the entire economy. These two terms (micro and macro) are derived from Greek words 'mikros' and 'makros' which mean small and large respectively. Microeconomics deals with the behaviour of individual elements in an economy such as the determination of the price of a single product or the behaviour of single consumer or business firm.
+Based on the passage, what is the fundamental distinction between microeconomics and macroeconomics?
+(1) Microeconomics studies theory while macroeconomics studies practice.
+(2) Microeconomics focuses on individual units while macroeconomics covers large aggregates or the entire economy.
+(3) Microeconomics is modern while macroeconomics is traditional.
+(4) Microeconomics is based on mathematics whereas macroeconomics is not mathematical.
+= 2
+~ The passage distinguishes the two by the level of aggregation: at one end a single economic unit, at the other the entire economy. Theory vs practice, modern vs traditional and mathematical vs non-mathematical are never mentioned.
+
+Q 59 | apt | Comprehension
+Passage – 2
+Direction (Q. Nos. 56 – 60): Read the following passage and answer the questions asked at the end. The answers to the questions should be based on the passage.
+The terms microeconomics and macroeconomics are used in connection with the level of aggregation that is the extent to which economic units and variable are covered in economic analysis. At one end the analysis may cover the behaviour and responses of a single economic unit and at other extreme it may cover the entire economy. These two terms (micro and macro) are derived from Greek words 'mikros' and 'makros' which mean small and large respectively. Microeconomics deals with the behaviour of individual elements in an economy such as the determination of the price of a single product or the behaviour of single consumer or business firm.
+The terms microeconomics and macroeconomics are derived from the Greek words which mean :
+(1) Individual and collective
+(2) Simple and complex
+(3) Small and large
+(4) Supply and demand
+= 3
+~ The passage states directly that 'mikros' and 'makros' mean small and large respectively. 'Individual and collective' describes the subject matter, not the literal meaning of the Greek words.
+
+Q 61 | apt | Hindi Language
+निम्नलिखित में से शुद्ध वाक्य का चयन कीजिए :
+(1) वह घोड़े में सवार था।
+(2) मारे राम, जिलावे राम।
+(3) उन्होंने हाथ जोड़ा।
+(4) मुझे भारी दुःख हुआ।
+= 2
+~ 'मारे राम, जिलावे राम' is grammatically correct. The others have errors: (1) should be 'वह घोड़े पर सवार था' (wrong postposition), (3) should be 'उन्होंने हाथ जोड़े' (हाथ joined are plural), and (4) should be 'मुझे बहुत/गहरा दुःख हुआ' (भारी is not used with दुःख).
+
+Q 62 | apt | Hindi Language
+'हस्ती' का अनेकार्थक शब्द है :
+(1) गति
+(2) चेष्टा
+(3) नटखटपन
+(4) अस्तित्व
+= 4
+~ 'हस्ती' has several meanings: हाथी (elephant), and अस्तित्व/हैसियत (existence, standing). So अस्तित्व is one of its meanings. गति, चेष्टा and नटखटपन are not meanings of हस्ती.
+
+Q 63 | apt | Hindi Language
+निम्नलिखित में से विराम चिह्न के संबंध में असंगत युग्म है :
+(1) अर्द्ध विराम (;)
+(2) विवरण चिह्न (:-)
+(3) लाघव चिह्न (०)
+(4) पुनरुक्ति सूचक चिह्न (˙˙˙)
+= 4
+~ The पुनरुक्ति सूचक चिह्न (ditto mark) is („), not a row of three dots; three dots (…) are the लोप/विस्मरण चिह्न (omission mark). The other pairs are correct: अर्द्ध विराम (;), विवरण चिह्न (:-) and लाघव/संक्षेप चिह्न (०, as in डॉ०).
+
+Q 64 | apt | Hindi Language
+'जलमग्न' में कौन-सा तत्पुरुष समास है?
+(1) संप्रदान
+(2) संबंध
+(3) करण
+(4) अधिकरण
+= 4
+~ जलमग्न = जल में मग्न; the dropped case-marker 'में' belongs to the locative (अधिकरण) case, so it is अधिकरण तत्पुरुष. Sampradan would need 'के लिए', sambandh 'का/के/की', and karan 'से/द्वारा'.
+
+Q 65 | apt | Hindi Language
+निम्नलिखित में से बेमेल शब्द युग्म छाँटिए :
+(1) अंक - अध्याय
+(2) अब्ज - कपूर
+(3) अब्धि - सरोवर
+(4) अधर - कलंक
+= 4
+~ Each pair gives a word and one of its meanings. अंक can mean an act/chapter (अध्याय), अब्ज can mean कपूर (also lotus, conch, moon), and अब्धि means sea and also सरोवर. अधर means lip, sky or the underworld – never कलंक – so (4) is the odd pair.
+
+Q 66 | apt | Hindi Language
+निम्नलिखित में से कौन-सा, सही भिन्नार्थक शब्द युग्म है?
+(1) अतुल - गहरा
+(2) अपर - दूसरा
+(3) अपकार - भला
+(4) अचल - पृथ्वी
+= 2
+~ In these similar-sounding word pairs, अपर correctly means 'दूसरा' (other). अतुल means incomparable (गहरा = अतल), अपकार means harm (भला = उपकार), and अचल means mountain/immovable (पृथ्वी = अचला).
+
+Q 67 | apt | Hindi Language
+'तीन युगों में होने वाला' के लिए उपयुक्त शब्द है :
+(1) त्रिकूट
+(2) त्रियामा
+(3) त्रियुगी
+(4) त्रिलोक
+= 3
+~ त्रियुगी means one who exists in three ages (युग). त्रिकूट is a three-peaked mountain, त्रियामा means night (of three watches), and त्रिलोक means the three worlds.
+
+Q 68 | apt | Hindi Language
+'अन्वेषण' शब्द में कौन-सी संधि है?
+(1) गुण संधि
+(2) यण संधि
+(3) व्यंजन संधि
+(4) अयादि संधि
+= 2
+~ अन्वेषण = अनु + एषण: the उ of अनु followed by a dissimilar vowel (ए) becomes व्, giving अन्व् + एषण. This change of इ/उ/ऋ into य्/व्/र् is यण संधि, not गुण, अयादि or a consonant sandhi.
+
+Q 69 | apt | Hindi Language
+निम्नलिखित में से शुद्ध वर्तनी वाला शब्द है :
+(1) श्रृंगार
+(2) विरहणी
+(3) संन्यासिनी
+(4) सिंहवाहनी
+= 3
+~ संन्यासिनी is correctly spelt. The others are wrong: श्रृंगार should be शृंगार, विरहणी should be विरहिणी, and सिंहवाहनी should be सिंहवाहिनी.
+
+Q 70 | apt | Hindi Language
+निम्नलिखित में से सही वाक्य छाँटिए :
+(1) आपका भवदीय।
+(2) वर्तमान महासमर विश्व की सर्वप्रमुख समस्या है।
+(3) साहित्य और जीवन का अभिन्न संबंध है।
+(4) वह गीत की दो-चार लड़ियाँ गाती है।
+= 3
+~ 'साहित्य और जीवन का अभिन्न संबंध है' is correct. 'आपका भवदीय' is redundant (भवदीय already means 'yours'), 'सर्वप्रमुख' is an incorrect form ('प्रमुख/सबसे बड़ी' is enough), and lines of a song are 'कड़ियाँ', not 'लड़ियाँ'.
+
+Q 71 | apt | Hindi Language
+'जो सबको समान भाव से देखे' उसे _____ कहते हैं।
+(1) समदर्शी
+(2) प्रत्युत्पन्नमति
+(3) मितभाषी
+(4) समसामयिक
+= 1
+~ One who looks upon all with equal regard is समदर्शी. प्रत्युत्पन्नमति means quick-witted, मितभाषी one who speaks little, and समसामयिक a contemporary.
+
+Q 72 | apt | Hindi Language
+निम्नलिखित में से बेमेल विपरीतार्थक शब्द है :
+(1) अथ-इति
+(2) अमर-मर्त्य
+(3) अपकार-आदर
+(4) अर्वाचीन-प्राचीन
+= 3
+~ The antonym of अपकार (harm) is उपकार (favour), not आदर; आदर's antonym is अनादर. The pairs अथ–इति (beginning–end), अमर–मर्त्य (immortal–mortal) and अर्वाचीन–प्राचीन (modern–ancient) are correct.
+
+Q 73 | apt | Hindi Language
+निम्नलिखित में से 'शठता' शब्द का विपरीतार्थक शब्द है :
+(1) वरदान
+(2) भीरुता
+(3) आवश्यकता
+(4) सज्जनता
+= 4
+~ शठता means wickedness/deceit (शठ = rogue); its opposite is सज्जनता (goodness, nobility). वरदान, भीरुता (cowardice) and आवश्यकता have no opposite relation with शठता.
+
+Q 74 | apt | Hindi Language
+'यति' का विलोम शब्द है :
+(1) कल्पित
+(2) भूल
+(3) बुढ़ापा
+(4) गृहस्थ
+= 4
+~ यति means an ascetic/renunciant (संन्यासी); its opposite is गृहस्थ, a householder. The other options are unrelated to यति.
+
+Q 75 | apt | Hindi Language
+'संसार' शब्द में उपसर्ग है :
+(1) स
+(2) सत्
+(3) सम्
+(4) सह्
+= 3
+~ संसार = सम् + सार (from सृ, 'to move'); the prefix is सम्, whose म् becomes the anusvara before स. स, सत् and सह् are not the prefix here.
+
+Q 76 | apt | Hindi Language
+'सूरदास की काली कमरी चढ़े न दूजो रंग' लोकोक्ति का अर्थ है :
+(1) एक से बढ़कर दूसरा
+(2) गुण के साथ और कोई विशेषता
+(3) आदतें पक्की होती हैं, बदलती नहीं
+(4) किसी के भीतर और बाहर में अंतर होना
+= 3
+~ Just as no other colour can be dyed onto a black blanket, a person's settled nature does not change – a wicked or habitual person does not change his ways. So the proverb means habits are fixed and do not change.
+
+Q 77 | apt | Hindi Language
+'उधार खाए बैठना' मुहावरे का अर्थ है :
+(1) गायब हो जाना
+(2) सोच-विचार करते रहना
+(3) बहुत दिनों बाद दिखाई देना
+(4) हठ करना
+= 4
+~ 'उधार खाए बैठना' means to be bent upon something – to sit fully prepared and obstinately set on doing it. MPPSC accepts 'हठ करना'; the other options do not fit the idiom.
+
+Q 78 | apt | Hindi Language
+'आब' का अनेकार्थक शब्द नहीं है :
+(1) पानी
+(2) दृष्टि
+(3) चमक
+(4) शोभा
+= 2
+~ आब means पानी (water), चमक/कांति (lustre) and शोभा/प्रतिष्ठा (grace, honour). It does not mean दृष्टि (sight), so (2) is the answer.
+
+Q 79 | apt | Hindi Language
+'गुरुत्व' में कौन-सा प्रत्यय है?
+(1) त्व
+(2) त
+(3) व
+(4) तव
+= 1
+~ गुरुत्व = गुरु + त्व; 'त्व' is the abstract-noun suffix (as in महत्व, बंधुत्व). त, व and तव are not the suffix here.
+
+Q 80 | apt | Hindi Language
+'भरपेट' में कौन-सा समास है?
+(1) कर्मधारय
+(2) अव्ययीभाव
+(3) तत्पुरुष
+(4) बहुव्रीहि
+= 2
+~ भरपेट = पेट भरकर; the compound works as an adverb (indeclinable) with the first member भर dominant, so it is अव्ययीभाव, like यथाशक्ति or आजन्म. It is not karmadharaya, tatpurusha or bahuvrihi.
+
+Q 81 | apt | Comprehension
+गद्यांश – 3
+निर्देश (प्रश्न संख्या 81 – 85) : निम्नलिखित गद्यांश के आधार पर दिए गए प्रश्नों के उत्तर दीजिए :
+साहित्योन्नति के साधनों में पुस्तकालयों का स्थान अत्यंत महत्वपूर्ण है। इनके द्वारा साहित्य के जीवन की रक्षा, पुष्टि और अभिवृद्धि होती है। पुस्तकालय, सभ्यता के इतिहास का जीता-जागता गवाह है। इसी के बल पर वर्तमान भारत को अपने अतीत गौरव पर गर्व है। पुस्तकालय भारत के लिए कोई नई वस्तु नहीं है। लिपि के आविष्कार से आज तक लोग निरंतर पुस्तकों का संग्रह करते रहे हैं। पहले देवालय, विद्यालय और नृपालय इन संग्रहों के प्रमुख स्थान होते थे। इनके अतिरिक्त, विद्वज्जनों के अपने निजी पुस्तकालय भी होते थे। मुद्रण कला के आविष्कार से पूर्व पुस्तकों का संग्रह करना आजकल की तरह सरल बात न थी। आजकल साधारण स्थिति के पुस्तकालय में जितनी संपत्ति लगती है, उतनी उन दिनों कभी-कभी एक-एक पुस्तक की तैयारी में लग जाया करती थी। भारत के पुस्तकालय संसार भर में अपना सानी नहीं रखते थे। प्राचीनकाल से मुगल सम्राटों के समय तक यही स्थिति रही। चीन, फारस प्रभृति सुदूर स्थित देशों से झुंड-के-झुंड विद्यानुरागी लंबी यात्राएँ करके भारत आया करते थे।
+साहित्य की उन्नति का सबसे महत्वपूर्ण साधन क्या है?
+(1) अध्ययन
+(2) पुस्तकालय
+(3) विचारधारा का प्रचार
+(4) साहित्य रचना
+= 2
+~ The opening sentence says that among the means of literary progress, libraries hold an extremely important place, since they protect, nourish and enrich the life of literature. The other options are not called the most important means in the passage.
+
+Q 82 | apt | Comprehension
+गद्यांश – 3
+निर्देश (प्रश्न संख्या 81 – 85) : निम्नलिखित गद्यांश के आधार पर दिए गए प्रश्नों के उत्तर दीजिए :
+साहित्योन्नति के साधनों में पुस्तकालयों का स्थान अत्यंत महत्वपूर्ण है। इनके द्वारा साहित्य के जीवन की रक्षा, पुष्टि और अभिवृद्धि होती है। पुस्तकालय, सभ्यता के इतिहास का जीता-जागता गवाह है। इसी के बल पर वर्तमान भारत को अपने अतीत गौरव पर गर्व है। पुस्तकालय भारत के लिए कोई नई वस्तु नहीं है। लिपि के आविष्कार से आज तक लोग निरंतर पुस्तकों का संग्रह करते रहे हैं। पहले देवालय, विद्यालय और नृपालय इन संग्रहों के प्रमुख स्थान होते थे। इनके अतिरिक्त, विद्वज्जनों के अपने निजी पुस्तकालय भी होते थे। मुद्रण कला के आविष्कार से पूर्व पुस्तकों का संग्रह करना आजकल की तरह सरल बात न थी। आजकल साधारण स्थिति के पुस्तकालय में जितनी संपत्ति लगती है, उतनी उन दिनों कभी-कभी एक-एक पुस्तक की तैयारी में लग जाया करती थी। भारत के पुस्तकालय संसार भर में अपना सानी नहीं रखते थे। प्राचीनकाल से मुगल सम्राटों के समय तक यही स्थिति रही। चीन, फारस प्रभृति सुदूर स्थित देशों से झुंड-के-झुंड विद्यानुरागी लंबी यात्राएँ करके भारत आया करते थे।
+पुस्तकालयों के कारण भारत को क्या गौरव प्राप्त था?
+(1) सुदूर स्थित देशों से विद्यानुरागियों का आगमन होता था।
+(2) देवालय, विद्यालय और नृपालय पुस्तकालय के प्रमुख स्थान होते थे।
+(3) साहित्य के जीवन की रक्षा, पुष्टि और अभिवृद्धि होती थी।
+(4) भारत के पुस्तकालय संसार भर में अपना सानी नहीं रखते थे।
+= 1
+~ MPPSC's key is (1): because of its libraries, crowds of scholars came to India on long journeys from distant lands such as China and Persia – a mark of India's glory. Option (2) only says where books were kept and (3) is the general function of any library; (4) is also stated in the passage, so the question is somewhat close, but the official answer is (1).
+
+Q 83 | apt | Comprehension
+गद्यांश – 3
+निर्देश (प्रश्न संख्या 81 – 85) : निम्नलिखित गद्यांश के आधार पर दिए गए प्रश्नों के उत्तर दीजिए :
+साहित्योन्नति के साधनों में पुस्तकालयों का स्थान अत्यंत महत्वपूर्ण है। इनके द्वारा साहित्य के जीवन की रक्षा, पुष्टि और अभिवृद्धि होती है। पुस्तकालय, सभ्यता के इतिहास का जीता-जागता गवाह है। इसी के बल पर वर्तमान भारत को अपने अतीत गौरव पर गर्व है। पुस्तकालय भारत के लिए कोई नई वस्तु नहीं है। लिपि के आविष्कार से आज तक लोग निरंतर पुस्तकों का संग्रह करते रहे हैं। पहले देवालय, विद्यालय और नृपालय इन संग्रहों के प्रमुख स्थान होते थे। इनके अतिरिक्त, विद्वज्जनों के अपने निजी पुस्तकालय भी होते थे। मुद्रण कला के आविष्कार से पूर्व पुस्तकों का संग्रह करना आजकल की तरह सरल बात न थी। आजकल साधारण स्थिति के पुस्तकालय में जितनी संपत्ति लगती है, उतनी उन दिनों कभी-कभी एक-एक पुस्तक की तैयारी में लग जाया करती थी। भारत के पुस्तकालय संसार भर में अपना सानी नहीं रखते थे। प्राचीनकाल से मुगल सम्राटों के समय तक यही स्थिति रही। चीन, फारस प्रभृति सुदूर स्थित देशों से झुंड-के-झुंड विद्यानुरागी लंबी यात्राएँ करके भारत आया करते थे।
+उपर्युक्त गद्यांश का उपयुक्त शीर्षक है :
+(1) साहित्योन्नति
+(2) पुस्तकालय और भारत
+(3) लेखन और मुद्रण कला
+(4) भारत में साहित्य
+= 2
+~ The whole passage is about libraries and their long history and glory in India, so 'पुस्तकालय और भारत' is the best title. 'साहित्योन्नति' is only the opening idea, and printing or literature in general are side points.
+
+Q 84 | apt | Comprehension
+गद्यांश – 3
+निर्देश (प्रश्न संख्या 81 – 85) : निम्नलिखित गद्यांश के आधार पर दिए गए प्रश्नों के उत्तर दीजिए :
+साहित्योन्नति के साधनों में पुस्तकालयों का स्थान अत्यंत महत्वपूर्ण है। इनके द्वारा साहित्य के जीवन की रक्षा, पुष्टि और अभिवृद्धि होती है। पुस्तकालय, सभ्यता के इतिहास का जीता-जागता गवाह है। इसी के बल पर वर्तमान भारत को अपने अतीत गौरव पर गर्व है। पुस्तकालय भारत के लिए कोई नई वस्तु नहीं है। लिपि के आविष्कार से आज तक लोग निरंतर पुस्तकों का संग्रह करते रहे हैं। पहले देवालय, विद्यालय और नृपालय इन संग्रहों के प्रमुख स्थान होते थे। इनके अतिरिक्त, विद्वज्जनों के अपने निजी पुस्तकालय भी होते थे। मुद्रण कला के आविष्कार से पूर्व पुस्तकों का संग्रह करना आजकल की तरह सरल बात न थी। आजकल साधारण स्थिति के पुस्तकालय में जितनी संपत्ति लगती है, उतनी उन दिनों कभी-कभी एक-एक पुस्तक की तैयारी में लग जाया करती थी। भारत के पुस्तकालय संसार भर में अपना सानी नहीं रखते थे। प्राचीनकाल से मुगल सम्राटों के समय तक यही स्थिति रही। चीन, फारस प्रभृति सुदूर स्थित देशों से झुंड-के-झुंड विद्यानुरागी लंबी यात्राएँ करके भारत आया करते थे।
+पुराने समय में पुस्तकालयों की स्थापना में अधिक व्यय क्यों होता था?
+(1) आर्थिक कमजोरी के कारण
+(2) विद्यानुरागियों की कमी के कारण
+(3) नये आविष्कार होने के कारण
+(4) मुद्रण की व्यवस्था न होने के कारण
+= 4
+~ The passage says that before printing was invented, collecting books was not easy; the money now spent on an ordinary library was sometimes spent on preparing a single book. So the high cost was due to the absence of printing.
+
+Q 85 | apt | Comprehension
+गद्यांश – 3
+निर्देश (प्रश्न संख्या 81 – 85) : निम्नलिखित गद्यांश के आधार पर दिए गए प्रश्नों के उत्तर दीजिए :
+साहित्योन्नति के साधनों में पुस्तकालयों का स्थान अत्यंत महत्वपूर्ण है। इनके द्वारा साहित्य के जीवन की रक्षा, पुष्टि और अभिवृद्धि होती है। पुस्तकालय, सभ्यता के इतिहास का जीता-जागता गवाह है। इसी के बल पर वर्तमान भारत को अपने अतीत गौरव पर गर्व है। पुस्तकालय भारत के लिए कोई नई वस्तु नहीं है। लिपि के आविष्कार से आज तक लोग निरंतर पुस्तकों का संग्रह करते रहे हैं। पहले देवालय, विद्यालय और नृपालय इन संग्रहों के प्रमुख स्थान होते थे। इनके अतिरिक्त, विद्वज्जनों के अपने निजी पुस्तकालय भी होते थे। मुद्रण कला के आविष्कार से पूर्व पुस्तकों का संग्रह करना आजकल की तरह सरल बात न थी। आजकल साधारण स्थिति के पुस्तकालय में जितनी संपत्ति लगती है, उतनी उन दिनों कभी-कभी एक-एक पुस्तक की तैयारी में लग जाया करती थी। भारत के पुस्तकालय संसार भर में अपना सानी नहीं रखते थे। प्राचीनकाल से मुगल सम्राटों के समय तक यही स्थिति रही। चीन, फारस प्रभृति सुदूर स्थित देशों से झुंड-के-झुंड विद्यानुरागी लंबी यात्राएँ करके भारत आया करते थे।
+पुस्तकालय का प्रारंभ कब से हुआ?
+(1) मानव सभ्यता के साथ
+(2) मुद्रण कला के आविष्कार के साथ
+(3) लिपि के आविष्कार के साथ
+(4) अध्येताओं की रुचि के साथ
+= 3
+~ The passage states that from the invention of script until today, people have continuously collected books – so libraries began with the invention of script. Printing came much later, and the passage does not date libraries to the start of civilisation.
+
+Q 86 | apt | Comprehension
+गद्यांश – 4
+निर्देश (प्रश्न संख्या 86 – 90) : निम्नलिखित गद्यांश के आधार पर दिए गए प्रश्नों के उत्तर दीजिए :
+न्याय और करुणा का विरोध प्रायः सुनने में आता है। न्याय से ठीक प्रतिकार का भाव समझा जाता है। यदि किसी ने हमसे ₹ 1,000 उधार लिये तो न्याय यह है कि वह हमें ₹ 1,000 लौटा दे। यदि किसी ने कोई अपराध किया तो न्याय यह है कि उसको दण्ड मिले। यदि ₹ 1,000 लेने के उपरांत उस व्यक्ति पर कोई आपत्ति पड़ी और उसकी दशा अत्यंत शोचनीय हो गयी तो न्याय पालने के विचार का विरोध करुणा कर सकती है। इसी प्रकार यदि अपराधी मनुष्य बहुत रोता, गिड़गिड़ाता और कान पकड़ता है तथा पूर्ण दंड की अवस्था में अपने परिवार की घोर दुर्दशा का वर्णन करता है, तो न्याय के पूर्ण निर्वाह का विरोध करुणा कर सकती है। ऐसी अवस्थाओं में करुणा करने का सारा अधिकार विपक्षी अर्थात् जिसका रुपया चाहिए या जिसका अपराध किया गया है उसको है, न्यायकर्ता या तीसरे व्यक्ति को नहीं। जिसने अपनी कमाई के ₹ 1,000 अलग किये, या अपराध द्वारा जो क्षतिग्रस्त हुआ विश्वात्मा उसी के हाथ में करुणा जैसी उच्च सद्वृत्ति के पालन का शुभ अवसर देती है। करुणा सेंत का सौदा नहीं है। यदि न्यायकर्ता को करुणा है तो वह उसकी शांति पृथक् रूप से कर सकता है, जैसे ऊपर लिखे मामले में वह चाहे तो दुखिया ऋणी को हजार-पाँच सौ अपने पास से दे दे या दण्डित व्यक्ति तथा उसके परिवार की और प्रकार से सहायता कर दे। उसके लिए भी करुणा का द्वार खुला है।
+गद्यांश का मुख्य विचार क्या है?
+(1) करुणा न्याय से श्रेष्ठ है।
+(2) न्याय और करुणा समान है।
+(3) न्याय और करुणा के अधिकार की सीमा।
+(4) अपराधियों को क्षमा कर देना चाहिए।
+= 3
+~ The passage explains when compassion may oppose justice and, above all, who has the right to show compassion – the wronged party, not the judge or a third person, who may help only separately. So its central idea is the limits of justice and of the right to compassion. It does not rank one above the other or say criminals should be forgiven.
+
+Q 87 | apt | Comprehension
+गद्यांश – 4
+निर्देश (प्रश्न संख्या 86 – 90) : निम्नलिखित गद्यांश के आधार पर दिए गए प्रश्नों के उत्तर दीजिए :
+न्याय और करुणा का विरोध प्रायः सुनने में आता है। न्याय से ठीक प्रतिकार का भाव समझा जाता है। यदि किसी ने हमसे ₹ 1,000 उधार लिये तो न्याय यह है कि वह हमें ₹ 1,000 लौटा दे। यदि किसी ने कोई अपराध किया तो न्याय यह है कि उसको दण्ड मिले। यदि ₹ 1,000 लेने के उपरांत उस व्यक्ति पर कोई आपत्ति पड़ी और उसकी दशा अत्यंत शोचनीय हो गयी तो न्याय पालने के विचार का विरोध करुणा कर सकती है। इसी प्रकार यदि अपराधी मनुष्य बहुत रोता, गिड़गिड़ाता और कान पकड़ता है तथा पूर्ण दंड की अवस्था में अपने परिवार की घोर दुर्दशा का वर्णन करता है, तो न्याय के पूर्ण निर्वाह का विरोध करुणा कर सकती है। ऐसी अवस्थाओं में करुणा करने का सारा अधिकार विपक्षी अर्थात् जिसका रुपया चाहिए या जिसका अपराध किया गया है उसको है, न्यायकर्ता या तीसरे व्यक्ति को नहीं। जिसने अपनी कमाई के ₹ 1,000 अलग किये, या अपराध द्वारा जो क्षतिग्रस्त हुआ विश्वात्मा उसी के हाथ में करुणा जैसी उच्च सद्वृत्ति के पालन का शुभ अवसर देती है। करुणा सेंत का सौदा नहीं है। यदि न्यायकर्ता को करुणा है तो वह उसकी शांति पृथक् रूप से कर सकता है, जैसे ऊपर लिखे मामले में वह चाहे तो दुखिया ऋणी को हजार-पाँच सौ अपने पास से दे दे या दण्डित व्यक्ति तथा उसके परिवार की और प्रकार से सहायता कर दे। उसके लिए भी करुणा का द्वार खुला है।
+लेखक के अनुसार करुणा _____ नहीं है।
+(1) महान गुण
+(2) सेंत का सौदा
+(3) सद्वृत्ति
+(4) मानवीय भावना
+= 2
+~ The passage says plainly 'करुणा सेंत का सौदा नहीं है' – compassion is not something free of cost (one must give up one's own due to show it). It calls compassion an 'उच्च सद्वृत्ति', so the other options are things compassion is.
+
+Q 88 | apt | Comprehension
+गद्यांश – 4
+निर्देश (प्रश्न संख्या 86 – 90) : निम्नलिखित गद्यांश के आधार पर दिए गए प्रश्नों के उत्तर दीजिए :
+न्याय और करुणा का विरोध प्रायः सुनने में आता है। न्याय से ठीक प्रतिकार का भाव समझा जाता है। यदि किसी ने हमसे ₹ 1,000 उधार लिये तो न्याय यह है कि वह हमें ₹ 1,000 लौटा दे। यदि किसी ने कोई अपराध किया तो न्याय यह है कि उसको दण्ड मिले। यदि ₹ 1,000 लेने के उपरांत उस व्यक्ति पर कोई आपत्ति पड़ी और उसकी दशा अत्यंत शोचनीय हो गयी तो न्याय पालने के विचार का विरोध करुणा कर सकती है। इसी प्रकार यदि अपराधी मनुष्य बहुत रोता, गिड़गिड़ाता और कान पकड़ता है तथा पूर्ण दंड की अवस्था में अपने परिवार की घोर दुर्दशा का वर्णन करता है, तो न्याय के पूर्ण निर्वाह का विरोध करुणा कर सकती है। ऐसी अवस्थाओं में करुणा करने का सारा अधिकार विपक्षी अर्थात् जिसका रुपया चाहिए या जिसका अपराध किया गया है उसको है, न्यायकर्ता या तीसरे व्यक्ति को नहीं। जिसने अपनी कमाई के ₹ 1,000 अलग किये, या अपराध द्वारा जो क्षतिग्रस्त हुआ विश्वात्मा उसी के हाथ में करुणा जैसी उच्च सद्वृत्ति के पालन का शुभ अवसर देती है। करुणा सेंत का सौदा नहीं है। यदि न्यायकर्ता को करुणा है तो वह उसकी शांति पृथक् रूप से कर सकता है, जैसे ऊपर लिखे मामले में वह चाहे तो दुखिया ऋणी को हजार-पाँच सौ अपने पास से दे दे या दण्डित व्यक्ति तथा उसके परिवार की और प्रकार से सहायता कर दे। उसके लिए भी करुणा का द्वार खुला है।
+गद्यांश में 'विश्वात्मा' शब्द किसके लिए प्रयुक्त हुआ है?
+(1) न्यायाधीश
+(2) समाज
+(3) ईश्वर
+(4) पीड़ित व्यक्ति
+= 3
+~ 'विश्वात्मा' means the Soul of the universe, i.e. God. In the passage it is the विश्वात्मा (God) who gives the wronged person the auspicious chance to practise compassion; the wronged person is the one who receives the chance, not the विश्वात्मा.
+
+Q 89 | apt | Comprehension
+गद्यांश – 4
+निर्देश (प्रश्न संख्या 86 – 90) : निम्नलिखित गद्यांश के आधार पर दिए गए प्रश्नों के उत्तर दीजिए :
+न्याय और करुणा का विरोध प्रायः सुनने में आता है। न्याय से ठीक प्रतिकार का भाव समझा जाता है। यदि किसी ने हमसे ₹ 1,000 उधार लिये तो न्याय यह है कि वह हमें ₹ 1,000 लौटा दे। यदि किसी ने कोई अपराध किया तो न्याय यह है कि उसको दण्ड मिले। यदि ₹ 1,000 लेने के उपरांत उस व्यक्ति पर कोई आपत्ति पड़ी और उसकी दशा अत्यंत शोचनीय हो गयी तो न्याय पालने के विचार का विरोध करुणा कर सकती है। इसी प्रकार यदि अपराधी मनुष्य बहुत रोता, गिड़गिड़ाता और कान पकड़ता है तथा पूर्ण दंड की अवस्था में अपने परिवार की घोर दुर्दशा का वर्णन करता है, तो न्याय के पूर्ण निर्वाह का विरोध करुणा कर सकती है। ऐसी अवस्थाओं में करुणा करने का सारा अधिकार विपक्षी अर्थात् जिसका रुपया चाहिए या जिसका अपराध किया गया है उसको है, न्यायकर्ता या तीसरे व्यक्ति को नहीं। जिसने अपनी कमाई के ₹ 1,000 अलग किये, या अपराध द्वारा जो क्षतिग्रस्त हुआ विश्वात्मा उसी के हाथ में करुणा जैसी उच्च सद्वृत्ति के पालन का शुभ अवसर देती है। करुणा सेंत का सौदा नहीं है। यदि न्यायकर्ता को करुणा है तो वह उसकी शांति पृथक् रूप से कर सकता है, जैसे ऊपर लिखे मामले में वह चाहे तो दुखिया ऋणी को हजार-पाँच सौ अपने पास से दे दे या दण्डित व्यक्ति तथा उसके परिवार की और प्रकार से सहायता कर दे। उसके लिए भी करुणा का द्वार खुला है।
+लेखक के अनुसार करुणा करने का अधिकार किसे है?
+(1) न्यायाधीश को
+(2) तीसरे व्यक्ति को
+(3) अपराधी को
+(4) पीड़ित व्यक्ति को
+= 4
+~ The passage states that in such cases the whole right to show compassion belongs to the opposite party – the one whose money is due or against whom the crime was committed – and not to the judge or a third person. So it is the victim.
+
+Q 90 | apt | Comprehension
+गद्यांश – 4
+निर्देश (प्रश्न संख्या 86 – 90) : निम्नलिखित गद्यांश के आधार पर दिए गए प्रश्नों के उत्तर दीजिए :
+न्याय और करुणा का विरोध प्रायः सुनने में आता है। न्याय से ठीक प्रतिकार का भाव समझा जाता है। यदि किसी ने हमसे ₹ 1,000 उधार लिये तो न्याय यह है कि वह हमें ₹ 1,000 लौटा दे। यदि किसी ने कोई अपराध किया तो न्याय यह है कि उसको दण्ड मिले। यदि ₹ 1,000 लेने के उपरांत उस व्यक्ति पर कोई आपत्ति पड़ी और उसकी दशा अत्यंत शोचनीय हो गयी तो न्याय पालने के विचार का विरोध करुणा कर सकती है। इसी प्रकार यदि अपराधी मनुष्य बहुत रोता, गिड़गिड़ाता और कान पकड़ता है तथा पूर्ण दंड की अवस्था में अपने परिवार की घोर दुर्दशा का वर्णन करता है, तो न्याय के पूर्ण निर्वाह का विरोध करुणा कर सकती है। ऐसी अवस्थाओं में करुणा करने का सारा अधिकार विपक्षी अर्थात् जिसका रुपया चाहिए या जिसका अपराध किया गया है उसको है, न्यायकर्ता या तीसरे व्यक्ति को नहीं। जिसने अपनी कमाई के ₹ 1,000 अलग किये, या अपराध द्वारा जो क्षतिग्रस्त हुआ विश्वात्मा उसी के हाथ में करुणा जैसी उच्च सद्वृत्ति के पालन का शुभ अवसर देती है। करुणा सेंत का सौदा नहीं है। यदि न्यायकर्ता को करुणा है तो वह उसकी शांति पृथक् रूप से कर सकता है, जैसे ऊपर लिखे मामले में वह चाहे तो दुखिया ऋणी को हजार-पाँच सौ अपने पास से दे दे या दण्डित व्यक्ति तथा उसके परिवार की और प्रकार से सहायता कर दे। उसके लिए भी करुणा का द्वार खुला है।
+न्याय से ठीक किसका भाव समझा जाता है?
+(1) क्षमा
+(2) करुणा
+(3) प्रतिकार
+(4) सहानुभूति
+= 3
+~ The second sentence says 'न्याय से ठीक प्रतिकार का भाव समझा जाता है' – justice means exact requital (returning what is due, punishment for a crime). Forgiveness, compassion and sympathy are what may oppose strict justice.
+
+Q 91 | apt | Comprehension
+गद्यांश – 5
+निर्देश (प्रश्न संख्या 91 – 95) : निम्नलिखित गद्यांश के आधार पर दिए गए प्रश्नों के उत्तर दीजिए :
+'बेटी बचाओ, बेटी पढ़ाओ' एक योजना है जिसका अर्थ है कन्या शिशुओं को बचाना, उन्हें सुरक्षा प्रदान करना तथा उन्हें शिक्षित बनाना। यह योजना भारत सरकार द्वारा 22 जनवरी 2015 को कन्याओं के प्रति लोगों में जागरूकता उत्पन्न करने तथा महिलाओं के लिए कल्याण-कार्यक्रमों में सुधार करने के लिए शुरू की गयी थी। यह अभियान विभिन्न गतिविधियों; जैसे — बड़ी रैलियों, दीवार पत्रिका लेखन, टीवी विज्ञापनों, होर्डिंग, लघु एनिमेशन, वीडियो फिल्म, निबंध लेखन, वाद-विवाद प्रतियोगिता आदि के आयोजनों के माध्यम से प्रारंभ किया गया जिससे समाज के अधिक से अधिक लोगों को जागरूक बनाया जा सके। यह योजना पूरे देश में 'कन्या शिशु बचाओ' के सन्दर्भ में लोगों में जागरूकता पैदा करने में महत्वपूर्ण भूमिका तो निभाएगी ही साथ ही भारतीय समाज में लड़कियों के स्तर को ऊपर उठाने में भी मदद करेगी। भारत के प्रत्येक नागरिक को यह समझना चाहिए कि लड़का और लड़की में कोई अंतर नहीं है। वे जिस तरह का दृष्टिकोण अपने लड़कों के प्रति रखते हैं वैसा ही लड़कियों के प्रति भी रखें। आज ऐसा कोई कार्य नहीं है जिसे लड़कियाँ नहीं कर सकतीं, अतः भारत सरकार को प्रत्येक नागरिक से अपेक्षा है कि वे 'बेटी बचाओ, बेटी पढ़ाओ' योजना को सफल बनाने के लिए अपना सहयोग प्रदान करें।
+'बेटी बचाओ, बेटी पढ़ाओ' योजना के सम्बन्ध में निम्नलिखित में से कौन-सा कथन असत्य है?
+(1) इस योजना का अर्थ है कन्या शिशुओं को बचाना।
+(2) उनको सुरक्षा प्रदान करना।
+(3) उनको शिक्षित करना।
+(4) उनको लड़कों से अधिक महत्व देना।
+= 4
+~ The passage defines the scheme as saving girl children, protecting them and educating them, and stresses that there is no difference between boys and girls – girls should get the same outlook, not more importance than boys. So (4) is the untrue statement.
+
+Q 92 | apt | Comprehension
+गद्यांश – 5
+निर्देश (प्रश्न संख्या 91 – 95) : निम्नलिखित गद्यांश के आधार पर दिए गए प्रश्नों के उत्तर दीजिए :
+'बेटी बचाओ, बेटी पढ़ाओ' एक योजना है जिसका अर्थ है कन्या शिशुओं को बचाना, उन्हें सुरक्षा प्रदान करना तथा उन्हें शिक्षित बनाना। यह योजना भारत सरकार द्वारा 22 जनवरी 2015 को कन्याओं के प्रति लोगों में जागरूकता उत्पन्न करने तथा महिलाओं के लिए कल्याण-कार्यक्रमों में सुधार करने के लिए शुरू की गयी थी। यह अभियान विभिन्न गतिविधियों; जैसे — बड़ी रैलियों, दीवार पत्रिका लेखन, टीवी विज्ञापनों, होर्डिंग, लघु एनिमेशन, वीडियो फिल्म, निबंध लेखन, वाद-विवाद प्रतियोगिता आदि के आयोजनों के माध्यम से प्रारंभ किया गया जिससे समाज के अधिक से अधिक लोगों को जागरूक बनाया जा सके। यह योजना पूरे देश में 'कन्या शिशु बचाओ' के सन्दर्भ में लोगों में जागरूकता पैदा करने में महत्वपूर्ण भूमिका तो निभाएगी ही साथ ही भारतीय समाज में लड़कियों के स्तर को ऊपर उठाने में भी मदद करेगी। भारत के प्रत्येक नागरिक को यह समझना चाहिए कि लड़का और लड़की में कोई अंतर नहीं है। वे जिस तरह का दृष्टिकोण अपने लड़कों के प्रति रखते हैं वैसा ही लड़कियों के प्रति भी रखें। आज ऐसा कोई कार्य नहीं है जिसे लड़कियाँ नहीं कर सकतीं, अतः भारत सरकार को प्रत्येक नागरिक से अपेक्षा है कि वे 'बेटी बचाओ, बेटी पढ़ाओ' योजना को सफल बनाने के लिए अपना सहयोग प्रदान करें।
+इस योजना को शुरू करने के पीछे कई कारण थे। निम्नलिखित में से किस कारण का उल्लेख गद्यांश में नहीं किया गया है?
+(1) कन्याओं की हत्या से माता-पिता को रोकना।
+(2) कन्याओं के प्रति लोगों में जागरूकता पैदा करना।
+(3) महिलाओं के लिए कल्याण-कार्यक्रमों में सुधार लाना।
+(4) कन्या शिशुओं को बचाना, उन्हें सुरक्षा प्रदान करना तथा उन्हें शिक्षित बनाना।
+= 1
+~ The passage mentions creating awareness about girls, improving welfare programmes for women, and saving, protecting and educating girl children. Stopping parents from killing daughters is not mentioned in the passage, even though it is a real concern behind the scheme.
+
+Q 93 | apt | Comprehension
+गद्यांश – 5
+निर्देश (प्रश्न संख्या 91 – 95) : निम्नलिखित गद्यांश के आधार पर दिए गए प्रश्नों के उत्तर दीजिए :
+'बेटी बचाओ, बेटी पढ़ाओ' एक योजना है जिसका अर्थ है कन्या शिशुओं को बचाना, उन्हें सुरक्षा प्रदान करना तथा उन्हें शिक्षित बनाना। यह योजना भारत सरकार द्वारा 22 जनवरी 2015 को कन्याओं के प्रति लोगों में जागरूकता उत्पन्न करने तथा महिलाओं के लिए कल्याण-कार्यक्रमों में सुधार करने के लिए शुरू की गयी थी। यह अभियान विभिन्न गतिविधियों; जैसे — बड़ी रैलियों, दीवार पत्रिका लेखन, टीवी विज्ञापनों, होर्डिंग, लघु एनिमेशन, वीडियो फिल्म, निबंध लेखन, वाद-विवाद प्रतियोगिता आदि के आयोजनों के माध्यम से प्रारंभ किया गया जिससे समाज के अधिक से अधिक लोगों को जागरूक बनाया जा सके। यह योजना पूरे देश में 'कन्या शिशु बचाओ' के सन्दर्भ में लोगों में जागरूकता पैदा करने में महत्वपूर्ण भूमिका तो निभाएगी ही साथ ही भारतीय समाज में लड़कियों के स्तर को ऊपर उठाने में भी मदद करेगी। भारत के प्रत्येक नागरिक को यह समझना चाहिए कि लड़का और लड़की में कोई अंतर नहीं है। वे जिस तरह का दृष्टिकोण अपने लड़कों के प्रति रखते हैं वैसा ही लड़कियों के प्रति भी रखें। आज ऐसा कोई कार्य नहीं है जिसे लड़कियाँ नहीं कर सकतीं, अतः भारत सरकार को प्रत्येक नागरिक से अपेक्षा है कि वे 'बेटी बचाओ, बेटी पढ़ाओ' योजना को सफल बनाने के लिए अपना सहयोग प्रदान करें।
+'लड़का और लड़की में कोई अन्तर नहीं है' — यह समझ किसमें विकसित होनी आवश्यक है?
+(1) सरकार में
+(2) भारत के प्रत्येक नागरिक में
+(3) पुरुष वर्ग में
+(4) महिलाओं में
+= 2
+~ The passage says 'भारत के प्रत्येक नागरिक को यह समझना चाहिए कि लड़का और लड़की में कोई अंतर नहीं है'. It is addressed to every citizen, not only the government, men or women.
+
+Q 94 | apt | Comprehension
+गद्यांश – 5
+निर्देश (प्रश्न संख्या 91 – 95) : निम्नलिखित गद्यांश के आधार पर दिए गए प्रश्नों के उत्तर दीजिए :
+'बेटी बचाओ, बेटी पढ़ाओ' एक योजना है जिसका अर्थ है कन्या शिशुओं को बचाना, उन्हें सुरक्षा प्रदान करना तथा उन्हें शिक्षित बनाना। यह योजना भारत सरकार द्वारा 22 जनवरी 2015 को कन्याओं के प्रति लोगों में जागरूकता उत्पन्न करने तथा महिलाओं के लिए कल्याण-कार्यक्रमों में सुधार करने के लिए शुरू की गयी थी। यह अभियान विभिन्न गतिविधियों; जैसे — बड़ी रैलियों, दीवार पत्रिका लेखन, टीवी विज्ञापनों, होर्डिंग, लघु एनिमेशन, वीडियो फिल्म, निबंध लेखन, वाद-विवाद प्रतियोगिता आदि के आयोजनों के माध्यम से प्रारंभ किया गया जिससे समाज के अधिक से अधिक लोगों को जागरूक बनाया जा सके। यह योजना पूरे देश में 'कन्या शिशु बचाओ' के सन्दर्भ में लोगों में जागरूकता पैदा करने में महत्वपूर्ण भूमिका तो निभाएगी ही साथ ही भारतीय समाज में लड़कियों के स्तर को ऊपर उठाने में भी मदद करेगी। भारत के प्रत्येक नागरिक को यह समझना चाहिए कि लड़का और लड़की में कोई अंतर नहीं है। वे जिस तरह का दृष्टिकोण अपने लड़कों के प्रति रखते हैं वैसा ही लड़कियों के प्रति भी रखें। आज ऐसा कोई कार्य नहीं है जिसे लड़कियाँ नहीं कर सकतीं, अतः भारत सरकार को प्रत्येक नागरिक से अपेक्षा है कि वे 'बेटी बचाओ, बेटी पढ़ाओ' योजना को सफल बनाने के लिए अपना सहयोग प्रदान करें।
+कथन (A) और कारण (R) को पढ़कर उपयुक्त विकल्प चुनिए :
+कथन (A) : 'बेटी बचाओ, बेटी पढ़ाओ' योजना भारत सरकार द्वारा 22 जनवरी 2015 को शुरू की गई थी।
+कारण (R) : कन्याओं के प्रति जागरूकता उत्पन्न करने और महिलाओं के लिए कल्याण कार्यक्रमों में सुधार लाने के लिए।
+(1) कथन (A) सही है पर कारण (R) गलत है।
+(2) कथन (A) गलत है पर कारण (R) सही है।
+(3) कथन (A) सही है पर कारण (R), कथन (A) की सही व्याख्या नहीं है।
+(4) कथन (A) सही है और कारण (R), कथन (A) की सही व्याख्या है।
+= 4
+~ Both A and R come from the passage: the scheme was launched by the Government of India on 22 January 2015 in order to create awareness about girls and improve welfare programmes for women. R gives the purpose for which A happened, so R correctly explains A.
+
+Q 95 | apt | Comprehension
+गद्यांश – 5
+निर्देश (प्रश्न संख्या 91 – 95) : निम्नलिखित गद्यांश के आधार पर दिए गए प्रश्नों के उत्तर दीजिए :
+'बेटी बचाओ, बेटी पढ़ाओ' एक योजना है जिसका अर्थ है कन्या शिशुओं को बचाना, उन्हें सुरक्षा प्रदान करना तथा उन्हें शिक्षित बनाना। यह योजना भारत सरकार द्वारा 22 जनवरी 2015 को कन्याओं के प्रति लोगों में जागरूकता उत्पन्न करने तथा महिलाओं के लिए कल्याण-कार्यक्रमों में सुधार करने के लिए शुरू की गयी थी। यह अभियान विभिन्न गतिविधियों; जैसे — बड़ी रैलियों, दीवार पत्रिका लेखन, टीवी विज्ञापनों, होर्डिंग, लघु एनिमेशन, वीडियो फिल्म, निबंध लेखन, वाद-विवाद प्रतियोगिता आदि के आयोजनों के माध्यम से प्रारंभ किया गया जिससे समाज के अधिक से अधिक लोगों को जागरूक बनाया जा सके। यह योजना पूरे देश में 'कन्या शिशु बचाओ' के सन्दर्भ में लोगों में जागरूकता पैदा करने में महत्वपूर्ण भूमिका तो निभाएगी ही साथ ही भारतीय समाज में लड़कियों के स्तर को ऊपर उठाने में भी मदद करेगी। भारत के प्रत्येक नागरिक को यह समझना चाहिए कि लड़का और लड़की में कोई अंतर नहीं है। वे जिस तरह का दृष्टिकोण अपने लड़कों के प्रति रखते हैं वैसा ही लड़कियों के प्रति भी रखें। आज ऐसा कोई कार्य नहीं है जिसे लड़कियाँ नहीं कर सकतीं, अतः भारत सरकार को प्रत्येक नागरिक से अपेक्षा है कि वे 'बेटी बचाओ, बेटी पढ़ाओ' योजना को सफल बनाने के लिए अपना सहयोग प्रदान करें।
+इस अभियान के आरंभ किए जाने हेतु, निम्नलिखित में से किस गतिविधि को नहीं अपनाया गया?
+(1) बड़ी-बड़ी रैलियों का आयोजन।
+(2) महिलाओं को नौकरियाँ दिया जाना।
+(3) दीवार पत्रिका लेखन।
+(4) एनिमेशन और वीडियो फिल्म बनाना।
+= 2
+~ The activities listed are big rallies, wall-magazine writing, TV ads, hoardings, short animations, video films, essay writing and debates. Giving jobs to women is not among them.
+
+Q 96 | apt | Comprehension
+गद्यांश – 6
+निर्देश (प्रश्न संख्या 96 – 100) : निम्नलिखित गद्यांश के आधार पर दिए गए प्रश्नों के उत्तर दीजिए :
+भारत के नवजागरण की शंख-ध्वनि करने वाले महापुरुषों में स्वामी विवेकानंद का स्थान अद्वितीय है। उनका दिव्य संदेश वस्तुतः भारत के लिए ही नहीं, अपितु संपूर्ण विश्व के लिए नए आध्यात्मिक उत्थान का उद्घोष था।
+स्वामी विवेकानंद का जन्म 1863 ई० में हुआ। बचपन में उनका नाम नरेंद्र नाथ था। वे बचपन से ही होनहार दिखाई देते थे। उन्होंने अंग्रेजी स्कूलों में शिक्षा पाई और 1884 ई० में बी०ए० की डिग्री प्राप्त की। बचपन से ही उनके अंदर एक प्रबल आध्यात्मिक भूख थी। कुछ दिनों तक वे ब्रह्म समाज के अनुयायी रहे। वे नित्य प्रार्थना में सम्मिलित होते। स्वर बहुत ही अच्छा होने के कारण कीर्तन-समाज में उनका बड़ा आदर था, परंतु ब्रह्म समाज के सिद्धांत उनकी प्यास न बुझा सके। अतः सत्य की खोज में वे इधर-उधर भटकने लगे। उन दिनों स्वामी रामकृष्ण परमहंस के प्रति लोगों की बड़ी श्रद्धा थी। नवयुवक नरेंद्र नाथ भी उनके उपदेशों से इतने प्रभावित हुए कि उनकी भक्त-मंडली में सम्मिलित हो गए। उस सच्चे गुरु से अध्यात्म-तत्व और वेदांत रहस्य पाकर युवक नरेंद्र की आध्यात्मिक पिपासा शांत हुई। उनकी गुरु-भक्ति, गुरु-पूजा की सीमा तक पहुँच गई। जब कभी वे परमहंस जी की चर्चा करते तो एक-एक शब्द से श्रद्धा और सम्मान टपकता।
+कथन (A) और कारण (R) को पढ़कर उपयुक्त विकल्प चुनिए :
+कथन (A) : स्वामी विवेकानंद बचपन से ही होनहार दिखाई देते थे।
+कारण (R) : उन्होंने अंग्रेजी स्कूलों में शिक्षा प्राप्त की थी।
+(1) कथन (A) सही है पर कारण (R) गलत है।
+(2) कथन (A) गलत है पर कारण (R) सही है।
+(3) कथन (A) सही है और कारण (R), कथन (A) की सही व्याख्या है।
+(4) कथन (A) सही है पर कारण (R), कथन (A) की सही व्याख्या नहीं है।
+= 4
+~ Both statements are true according to the passage, but being promising from childhood is not explained by studying in English schools – the passage just lists the two facts side by side. So A is true but R is not its correct explanation (note that in this question the order of options (3) and (4) differs from Q 94).
+
+Q 97 | apt | Comprehension
+गद्यांश – 6
+निर्देश (प्रश्न संख्या 96 – 100) : निम्नलिखित गद्यांश के आधार पर दिए गए प्रश्नों के उत्तर दीजिए :
+भारत के नवजागरण की शंख-ध्वनि करने वाले महापुरुषों में स्वामी विवेकानंद का स्थान अद्वितीय है। उनका दिव्य संदेश वस्तुतः भारत के लिए ही नहीं, अपितु संपूर्ण विश्व के लिए नए आध्यात्मिक उत्थान का उद्घोष था।
+स्वामी विवेकानंद का जन्म 1863 ई० में हुआ। बचपन में उनका नाम नरेंद्र नाथ था। वे बचपन से ही होनहार दिखाई देते थे। उन्होंने अंग्रेजी स्कूलों में शिक्षा पाई और 1884 ई० में बी०ए० की डिग्री प्राप्त की। बचपन से ही उनके अंदर एक प्रबल आध्यात्मिक भूख थी। कुछ दिनों तक वे ब्रह्म समाज के अनुयायी रहे। वे नित्य प्रार्थना में सम्मिलित होते। स्वर बहुत ही अच्छा होने के कारण कीर्तन-समाज में उनका बड़ा आदर था, परंतु ब्रह्म समाज के सिद्धांत उनकी प्यास न बुझा सके। अतः सत्य की खोज में वे इधर-उधर भटकने लगे। उन दिनों स्वामी रामकृष्ण परमहंस के प्रति लोगों की बड़ी श्रद्धा थी। नवयुवक नरेंद्र नाथ भी उनके उपदेशों से इतने प्रभावित हुए कि उनकी भक्त-मंडली में सम्मिलित हो गए। उस सच्चे गुरु से अध्यात्म-तत्व और वेदांत रहस्य पाकर युवक नरेंद्र की आध्यात्मिक पिपासा शांत हुई। उनकी गुरु-भक्ति, गुरु-पूजा की सीमा तक पहुँच गई। जब कभी वे परमहंस जी की चर्चा करते तो एक-एक शब्द से श्रद्धा और सम्मान टपकता।
+'स्वामी विवेकानंद का कीर्तन-समाज में बड़ा आदर था।' — इसका कारण था :
+(1) वे रामकृष्ण परमहंस जैसे महान संत के शिष्य थे।
+(2) उनका स्वर बहुत ही अच्छा था।
+(3) वे नित्य प्रार्थना में सम्मिलित होते थे।
+(4) उनके प्रति लोगों की बड़ी श्रद्धा थी।
+= 2
+~ The passage says 'स्वर बहुत ही अच्छा होने के कारण कीर्तन-समाज में उनका बड़ा आदर था' – he was respected because of his very good voice. Daily prayer is mentioned separately, and the great reverence of people was for Ramakrishna Paramahamsa, not for him.
+
+Q 98 | apt | Comprehension
+गद्यांश – 6
+निर्देश (प्रश्न संख्या 96 – 100) : निम्नलिखित गद्यांश के आधार पर दिए गए प्रश्नों के उत्तर दीजिए :
+भारत के नवजागरण की शंख-ध्वनि करने वाले महापुरुषों में स्वामी विवेकानंद का स्थान अद्वितीय है। उनका दिव्य संदेश वस्तुतः भारत के लिए ही नहीं, अपितु संपूर्ण विश्व के लिए नए आध्यात्मिक उत्थान का उद्घोष था।
+स्वामी विवेकानंद का जन्म 1863 ई० में हुआ। बचपन में उनका नाम नरेंद्र नाथ था। वे बचपन से ही होनहार दिखाई देते थे। उन्होंने अंग्रेजी स्कूलों में शिक्षा पाई और 1884 ई० में बी०ए० की डिग्री प्राप्त की। बचपन से ही उनके अंदर एक प्रबल आध्यात्मिक भूख थी। कुछ दिनों तक वे ब्रह्म समाज के अनुयायी रहे। वे नित्य प्रार्थना में सम्मिलित होते। स्वर बहुत ही अच्छा होने के कारण कीर्तन-समाज में उनका बड़ा आदर था, परंतु ब्रह्म समाज के सिद्धांत उनकी प्यास न बुझा सके। अतः सत्य की खोज में वे इधर-उधर भटकने लगे। उन दिनों स्वामी रामकृष्ण परमहंस के प्रति लोगों की बड़ी श्रद्धा थी। नवयुवक नरेंद्र नाथ भी उनके उपदेशों से इतने प्रभावित हुए कि उनकी भक्त-मंडली में सम्मिलित हो गए। उस सच्चे गुरु से अध्यात्म-तत्व और वेदांत रहस्य पाकर युवक नरेंद्र की आध्यात्मिक पिपासा शांत हुई। उनकी गुरु-भक्ति, गुरु-पूजा की सीमा तक पहुँच गई। जब कभी वे परमहंस जी की चर्चा करते तो एक-एक शब्द से श्रद्धा और सम्मान टपकता।
+गद्यांश के आधार पर स्वामी विवेकानंद के संबंध में निम्नलिखित में से कौन-सा कथन असत्य है?
+(1) उन्होंने भारत के नवजागरण की शंख-ध्वनि की।
+(2) उनके दिव्य संदेश सम्पूर्ण विश्व के लिए आध्यात्मिक उत्थान का उद्घोष थे।
+(3) वे आजीवन ब्रह्म समाज के अनुयायी रहे।
+(4) वे परमहंस जी की चर्चा अत्यंत श्रद्धा और सम्मान से करते थे।
+= 3
+~ The passage says he followed the Brahmo Samaj only for some days ('कुछ दिनों तक'), and its principles could not quench his thirst, so he left in search of truth. Hence 'he remained a follower of the Brahmo Samaj all his life' is false; the other statements are in the passage.
+
+Q 99 | apt | Comprehension
+गद्यांश – 6
+निर्देश (प्रश्न संख्या 96 – 100) : निम्नलिखित गद्यांश के आधार पर दिए गए प्रश्नों के उत्तर दीजिए :
+भारत के नवजागरण की शंख-ध्वनि करने वाले महापुरुषों में स्वामी विवेकानंद का स्थान अद्वितीय है। उनका दिव्य संदेश वस्तुतः भारत के लिए ही नहीं, अपितु संपूर्ण विश्व के लिए नए आध्यात्मिक उत्थान का उद्घोष था।
+स्वामी विवेकानंद का जन्म 1863 ई० में हुआ। बचपन में उनका नाम नरेंद्र नाथ था। वे बचपन से ही होनहार दिखाई देते थे। उन्होंने अंग्रेजी स्कूलों में शिक्षा पाई और 1884 ई० में बी०ए० की डिग्री प्राप्त की। बचपन से ही उनके अंदर एक प्रबल आध्यात्मिक भूख थी। कुछ दिनों तक वे ब्रह्म समाज के अनुयायी रहे। वे नित्य प्रार्थना में सम्मिलित होते। स्वर बहुत ही अच्छा होने के कारण कीर्तन-समाज में उनका बड़ा आदर था, परंतु ब्रह्म समाज के सिद्धांत उनकी प्यास न बुझा सके। अतः सत्य की खोज में वे इधर-उधर भटकने लगे। उन दिनों स्वामी रामकृष्ण परमहंस के प्रति लोगों की बड़ी श्रद्धा थी। नवयुवक नरेंद्र नाथ भी उनके उपदेशों से इतने प्रभावित हुए कि उनकी भक्त-मंडली में सम्मिलित हो गए। उस सच्चे गुरु से अध्यात्म-तत्व और वेदांत रहस्य पाकर युवक नरेंद्र की आध्यात्मिक पिपासा शांत हुई। उनकी गुरु-भक्ति, गुरु-पूजा की सीमा तक पहुँच गई। जब कभी वे परमहंस जी की चर्चा करते तो एक-एक शब्द से श्रद्धा और सम्मान टपकता।
+स्वामी विवेकानंद की आध्यात्मिक पिपासा शांत हुई :
+(1) अध्यात्म-तत्व व वेदांत रहस्य से
+(2) ब्रह्म समाज की शिक्षा से
+(3) गुरु-भक्ति व गुरु-पूजा से
+(4) परमहंस जी की छत्रछाया में रहने से
+= 1
+~ The passage states that on receiving the essence of spirituality and the secret of Vedanta from that true guru, young Narendra's spiritual thirst was quenched. The Brahmo Samaj failed to quench it, and guru-bhakti was the result, not the cause.
+
+Q 100 | apt | Comprehension
+गद्यांश – 6
+निर्देश (प्रश्न संख्या 96 – 100) : निम्नलिखित गद्यांश के आधार पर दिए गए प्रश्नों के उत्तर दीजिए :
+भारत के नवजागरण की शंख-ध्वनि करने वाले महापुरुषों में स्वामी विवेकानंद का स्थान अद्वितीय है। उनका दिव्य संदेश वस्तुतः भारत के लिए ही नहीं, अपितु संपूर्ण विश्व के लिए नए आध्यात्मिक उत्थान का उद्घोष था।
+स्वामी विवेकानंद का जन्म 1863 ई० में हुआ। बचपन में उनका नाम नरेंद्र नाथ था। वे बचपन से ही होनहार दिखाई देते थे। उन्होंने अंग्रेजी स्कूलों में शिक्षा पाई और 1884 ई० में बी०ए० की डिग्री प्राप्त की। बचपन से ही उनके अंदर एक प्रबल आध्यात्मिक भूख थी। कुछ दिनों तक वे ब्रह्म समाज के अनुयायी रहे। वे नित्य प्रार्थना में सम्मिलित होते। स्वर बहुत ही अच्छा होने के कारण कीर्तन-समाज में उनका बड़ा आदर था, परंतु ब्रह्म समाज के सिद्धांत उनकी प्यास न बुझा सके। अतः सत्य की खोज में वे इधर-उधर भटकने लगे। उन दिनों स्वामी रामकृष्ण परमहंस के प्रति लोगों की बड़ी श्रद्धा थी। नवयुवक नरेंद्र नाथ भी उनके उपदेशों से इतने प्रभावित हुए कि उनकी भक्त-मंडली में सम्मिलित हो गए। उस सच्चे गुरु से अध्यात्म-तत्व और वेदांत रहस्य पाकर युवक नरेंद्र की आध्यात्मिक पिपासा शांत हुई। उनकी गुरु-भक्ति, गुरु-पूजा की सीमा तक पहुँच गई। जब कभी वे परमहंस जी की चर्चा करते तो एक-एक शब्द से श्रद्धा और सम्मान टपकता।
+ब्रह्म समाज के अनुयायी होने पर भी स्वामी विवेकानंद किसकी खोज में भटकते रहे?
+(1) सत्य की
+(2) ईश्वर की
+(3) अध्यात्म की
+(4) गुरु की
+= 1
+~ The passage says that since the Brahmo Samaj principles could not quench his thirst, he wandered here and there 'सत्य की खोज में' – in search of truth. God, spirituality or a guru are not the words the passage uses.
+

@@ -83,6 +83,11 @@
    "desc": "CG Vyapam Group 2, Patwari, ADEO and SI, CGPSC State Service, CG Police and CG TET"
   },
   {
+   "id": "mp",
+   "name": "MPPSC & Madhya Pradesh",
+   "desc": "MPPSC State Service and other Madhya Pradesh exams"
+  },
+  {
    "id": "od",
    "name": "OPSC, OSSC & Odisha",
    "desc": "OPSC Assistant Section Officer, OLM (Mission Shakti) and other Odisha exams"
@@ -1333,6 +1338,28 @@
    "b": "CG Vyapam",
    "t": "CG TET",
    "n": "Teacher Eligibility Test"
+  },
+  {
+   "id": "mppsc-state-service",
+   "cat": "mp",
+   "b": "MPPSC",
+   "t": "State Service",
+   "n": "State Service (Rajya Sewa) Preliminary Exam",
+   "live": "mppsc-state-service/"
+  },
+  {
+   "id": "mppsc-forest-service",
+   "cat": "mp",
+   "b": "MPPSC",
+   "t": "State Forest Service",
+   "n": "State Forest Service Exam"
+  },
+  {
+   "id": "mpesb-group-4",
+   "cat": "mp",
+   "b": "MPESB",
+   "t": "Group 4",
+   "n": "Combined Group 4 (Assistant Grade 3, Steno, Typist)"
   },
   {
    "id": "opsc-aso",

@@ -50,6 +50,7 @@ ORIGINALS = {'mpsc-group-c': {pid: (f'{pid}-qp.pdf', f'{pid}-key.pdf') for pid i
              'uppsc-ro-aro': {'r25': ('r25-qp.pdf',)},   # UPPSC's own booklet with its key boxed; the 2021 papers are candidates' scans, so typeset (GSSSB's paper preview marks the final answers)
              'ukpsc-lower-pcs': {pid: (f'{pid}-qp.pdf', f'{pid}-key.pdf') for pid in ('l24', 'l21', 'r23')},   # UKPSC's own clean booklets + final keys
              'cg-vyapam-group-2': {pid: (f'{pid}-qp.pdf', f'{pid}-key.pdf') for pid in ('vd', 'ag', 'sg')},
+             'mppsc-state-service': {pid: (f'{pid}-qp.pdf', f'{pid}-key.pdf') for pid in ('m26a', 'm26b', 'm25a', 'm25b', 'm24a', 'm24b')},   # MPPSC's own Set A booklets + final keys (5 Dec 2026)
              'opsc-aso': {pid: (f'{pid}-qp.pdf', f'{pid}-key.pdf') for pid in ('a1', 'a2', 'a3', 's1', 's2', 's3')},
              'wbpsc-ido': {pid: (f'{pid}-qp.pdf', f'{pid}-key.pdf') for pid in ('i19', 'm23')},
              'dsssb': {pid: (f'{pid}-qp.pdf',) for pid in ('j22', 'p22')},
@@ -63,6 +64,7 @@ ORIGINALS = {'mpsc-group-c': {pid: (f'{pid}-qp.pdf', f'{pid}-key.pdf') for pid i
 # The list comes from build.MOCK_PACKS (live mocks only); the private keys of the sealed mocks are in BOOKS_PRIV/mock-keys.json.
 MOCK_NOTE = {   # series not made of new questions only: what the booklet's note says instead
     'ukpsc-lower-pcs': 'New questions written by Learn with Anil, each built on a question UKPSC asked in its Lower PCS Prelims 2024 and 2021 or RO/ARO Prelims 2023 papers (the explanation names that previous question), in the weightage of the real paper',
+    'mppsc-state-service': 'New questions written by Learn with Anil, each built on a question MPPSC asked in its State Service Prelims 2024, 2025 and 2026 Paper I (the explanation names that previous question), in Hindi and English',
     'olm': 'New questions written by Learn with Anil, each built on a real previous question from an official exam paper (the explanation names that question), in our pattern for the OLM CBT',
     'appsc-eo': 'Built from real APPSC questions (EO Grade-III, AMVI and other APPSC papers) with APPSC\'s official answers, mixed in the proportions APPSC asks',
     'appsc-group-2': 'History, Geography and Mental Ability are real questions from APPSC\'s other papers with the official answers; Indian Society and Current Affairs are new questions written by Learn with Anil',
@@ -196,6 +198,7 @@ def time_marks(conf, p):
     if conf['id'] == 'dsssb': return '120 Minutes', 200   # DSSSB one-tier tests: 200 questions, 1 mark each
     if conf['id'] == 'wbpsc-ido': return ('1 Hour 30 Minutes', 200 if p['id'] == 'm23' else 100)   # WBPSC: IDO 100 marks; Miscellaneous 100 questions x 2 marks
     if conf['id'] == 'ukpsc-lower-pcs': return '2 Hours', 150   # UKPSC prelims: 150 questions, 150 marks
+    if conf['id'] == 'mppsc-state-service': return '2 Hours', (300 if p['id'].startswith('m26') else 200)   # MPPSC prelims: 100 questions; 3 marks each in 2026, 2 before
     if conf['id'] == 'cg-vyapam-group-2': return {'vd': ('3 Hours', 200), 'ag': ('3 Hours', 200), 'sg': ('2 Hours 30 Minutes', 150)}[p['id']]   # Vyapam 2021 papers
     if conf['id'] == 'uppsc-ro-aro': return {'r25': ('3 Hours', 200), 'g21': ('2 Hours', 140), 'h21': ('1 Hour', 60)}[p['id']]   # RO/ARO prelims
     if conf['id'] == 'ssc-mts': return '90 Minutes (two sessions of 45)', 270   # MTS: 90 questions, 3 marks each

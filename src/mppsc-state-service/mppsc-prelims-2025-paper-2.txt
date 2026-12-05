@@ -1,0 +1,1075 @@
+# MPPSC State Service Preliminary Exam 2025, held 16 February 2025, Paper II General Aptitude Test, Set A (MPPSC's own booklet, 100 questions); answers: MPPSC's final answer key dated 28 February 2025
+
+Q 1 | apt | Reasoning & Mental Ability
+A boy and a girl are standing at a point P. The boy walked 3 km straight towards east. He turned left and walked 3 km straight, then turned left again and walked 3 km straight. The girl started from point P and walked 2 km straight towards south. She turned left and walked 3 km straight, then turned left and walked 2 km straight. The boy is now in which direction of the girl ?
+(1) North-East
+(2) North-West
+(3) South-West
+(4) South-East
+= 2
+~ Take P = (0, 0). Boy: 3 km east to (3, 0), left = north 3 km to (3, 3), left = west 3 km to (0, 3). Girl: 2 km south to (0, −2), left = east 3 km to (3, −2), left = north 2 km to (3, 0). The boy at (0, 3) is up and to the left of the girl at (3, 0), i.e. North-West.
+
+Q 2 | apt | Reasoning & Mental Ability
+Find the missing term :
+6A4, 12D7, 20G11, 30J16, ?
+(1) 42M22
+(2) 40M23
+(3) 42M24
+(4) 40N20
+= 1
+~ Three parts change independently: 6, 12, 20, 30, 42 (differences +6, +8, +10, +12, i.e. n(n+1)); letters A, D, G, J, M (+3 each); and 4, 7, 11, 16, 22 (differences +3, +4, +5, +6). So the term is 42M22; the other options break either the letter step or the last number.
+
+Q 3 | apt | Reasoning & Mental Ability
+Read the following statements and choose the correct option :
+Statement I : Cheetah runs faster than horse.
+Statement II : Horse runs faster than cat.
+(1) Both I and II are true.
+(2) Only I is true.
+(3) Only II is true.
+(4) Both I and II are false.
+= 1
+~ Both statements are factually correct: a cheetah (around 100 km/h) is far faster than a horse (roughly 70 km/h at full gallop), and a horse is faster than a domestic cat (roughly 48 km/h). Hence both I and II are true, so options (2), (3) and (4) are ruled out.
+
+Q 4 | apt | Mathematics & Data Interpretation
+The following figure is made with nine squares of length 1 cm each.
+[Figure: a 3 × 3 grid of squares; P at the bottom-left corner, Q at the top-right corner]
+A student is standing at point P. The total number of shortest paths to reach point Q from point P, if the student walks along the boundaries of the squares only, is :
+(1) 19
+(2) 20
+(3) 21
+(4) 18
+= 2
+~ Every shortest path from P to Q has exactly 3 steps right and 3 steps up, in some order. The number of such arrangements is 6C3 = 6!/(3!·3!) = 20. Options 18, 19 and 21 come from miscounting.
+! img/m25b-q4.png
+
+Q 5 | apt | Comprehension
+________ help(s) students become aware of their strengths and weaknesses as learners, writers, readers, etc.
+(1) Meta-cognitive abilities
+(2) Meta-linguistic abilities
+(3) Meta-morphosis
+(4) Meta-recognition
+= 1
+~ Metacognition means 'thinking about one's own thinking': monitoring and evaluating how one learns, which makes learners aware of their own strengths and weaknesses. Meta-linguistic ability is awareness of language as a system, metamorphosis is a biological change of form, and 'meta-recognition' is not the standard term.
+
+Q 6 | apt | Mathematics & Data Interpretation
+Which of the following numbers is different from other numbers ?
+(1) 484
+(2) 784
+(3) 256
+(4) 356
+= 4
+~ 484 = 22², 784 = 28² and 256 = 16² are perfect squares, while 356 lies between 18² = 324 and 19² = 361 and is not a perfect square. So 356 is the odd one out.
+
+Q 7 | apt | Mathematics & Data Interpretation
+The value of the following expression is :
+√[(999 × 1001) + 1]
+(1) 990
+(2) 1000
+(3) 1010
+(4) 1100
+= 2
+~ 999 × 1001 = (1000 − 1)(1000 + 1) = 1000² − 1 = 999999. Adding 1 gives 1000000, whose square root is 1000.
+
+Q 8 | apt | Mathematics & Data Interpretation
+If each side of a scalene triangle is doubled, then the area will be increased by :
+(1) 100%
+(2) 200%
+(3) 300%
+(4) 150%
+= 3
+~ For similar figures, area varies as the square of the side. Doubling every side multiplies the area by 2² = 4, so the area becomes 400% of the original, an increase of 300% (not 100% or 200%, which confuse 'becomes' with 'increases by').
+
+Q 9 | apt | Mathematics & Data Interpretation
+If x + 1/x = 3, then the value of x³ + 1/x³ is :
+(1) 16
+(2) 17
+(3) 18
+(4) 21
+= 3
+~ Use x³ + 1/x³ = (x + 1/x)³ − 3(x + 1/x) = 3³ − 3 × 3 = 27 − 9 = 18.
+
+Q 10 | apt | Reasoning & Mental Ability
+The total number of triangles in the following figure is :
+[Figure: a rectangle with both diagonals drawn, and a triangular 'roof' on its top side divided by a vertical line from the apex to the middle of the top side]
+(1) 11
+(2) 12
+(3) 13
+(4) 14
+= 1
+~ Roof: the 2 small right triangles plus the whole roof triangle = 3. Rectangle with both diagonals: 4 small triangles meeting at the centre plus 4 triangles each formed by one diagonal with two sides = 8. No triangle uses parts of both the roof and the rectangle, so the total is 3 + 8 = 11.
+! img/m25b-q10.png
+
+Q 11 | apt | Mathematics & Data Interpretation
+If x/(x+y+z) = y/(x+y+z) = z/(x+y+z) = 2k/3 and x > 0, y > 0, z > 0, then 6k is :
+(1) 1
+(2) 3
+(3) 2
+(4) 4
+= 2
+~ Adding the three equal fractions: (x + y + z)/(x + y + z) = 3 × (2k/3), so 1 = 2k and k = 1/2. Therefore 6k = 3.
+
+Q 12 | apt | Reasoning & Mental Ability
+If "+" and "$" both denote "division", "×" denotes "subtraction", "@" denotes "addition", and "#" denotes "multiplication", then which of the following options is incorrect ?
+(1) 18 @ 3 $ 3 # 12 = 30
+(2) 3 @ 18 $ 3 # 12 = 75
+(3) 3 # 18 $ 12 × 3 = 1·5
+(4) 18 × 3 # 12 + 3 = 30
+= 4
+~ Decoding with BODMAS: (1) 18 + 3 ÷ 3 × 12 = 18 + 12 = 30 ✓; (2) 3 + 18 ÷ 3 × 12 = 3 + 72 = 75 ✓; (3) 3 × 18 ÷ 12 − 3 = 4.5 − 3 = 1.5 ✓; (4) 18 − 3 × 12 ÷ 3 = 18 − 12 = 6, not 30. So option (4) is incorrect.
+
+Q 13 | apt | Mathematics & Data Interpretation
+The value of the following expression is :
+[(9·1)² − (10·9)²] / [(9·1)³ − (10·9)³] ×
+[(9·1)² + (9·1 × 10·9) + (10·9)²] / [(7·9)² + (7·9 × 2·1) + (2·1)²] ×
+[(7·9)³ − (2·1)³] / [(7·9)² − (2·1)²]
+(1) 1
+(2) 2
+(3) 3
+(4) 4
+= 2
+~ Let a = 9.1, b = 10.9, c = 7.9, d = 2.1. Using a² − b² = (a − b)(a + b) and a³ − b³ = (a − b)(a² + ab + b²), the expression becomes (a + b)/(a² + ab + b²) × (a² + ab + b²)/(c² + cd + d²) × (c² + cd + d²)/(c + d) = (a + b)/(c + d) = 20/10 = 2.
+
+Q 14 | apt | Comprehension
+Which of the following is not one of the constituents of the principles of oral communication ?
+(1) Accuracy
+(2) Clarity
+(3) Courtesy
+(4) Creativity
+= 4
+~ Principles of effective oral communication include clarity, accuracy (correctness), courtesy, conciseness, completeness, etc. Creativity may be a desirable personal quality, but it is not one of the listed principles of oral communication.
+
+Q 15 | apt | Comprehension
+Which of the following is a system that digitizes a spoken message, transmits it over the network and stores it for the receiver to retrieve later ?
+(1) Instant message
+(2) E-mail
+(3) Fax machine
+(4) Voicemail
+= 4
+~ Voicemail records a spoken message in digital form, sends it over the network and stores it in a mailbox until the receiver listens to it. Instant messages and e-mail carry typed text, and a fax machine transmits images of printed documents.
+
+Q 16 | apt | Comprehension
+Which of the following is not one of seven principles (constituents) of communication ?
+(1) Conciseness
+(2) Courtesy
+(3) Completeness
+(4) Curiosity
+= 4
+~ The seven Cs of communication are Clarity, Conciseness, Concreteness, Correctness, Coherence (or Consideration), Completeness and Courtesy. Curiosity is not one of them, while conciseness, courtesy and completeness are.
+
+Q 17 | apt | Reasoning & Mental Ability
+Directions : (Questions No. 17 – 19) : Look at the following figure and answer the questions asked at the end. The answers to the questions should be based on the figure only.
+In the Venn Diagram given below, the square represents persons who like bananas, the triangle represents persons who like strawberries, and the circle represents persons who like apples.
+[Figure: Venn diagram of a square, a triangle and a circle with numbers 5, 4, 9, 7, 6, 2, 3 in its regions]
+How many persons like strawberries and apples but not bananas ?
+(1) 2
+(2) 4
+(3) 5
+(4) 9
+= 1
+~ We need the region inside the triangle and the circle but outside the square, which contains 2. Reading the regions: square only 5, square ∩ triangle only 4, square ∩ circle only 9, all three 7, circle only 6, circle ∩ triangle only 2, triangle only 3. 7 is wrong because those people also like bananas.
+! img/m25b-q17.png
+
+Q 18 | apt | Reasoning & Mental Ability
+Directions : (Questions No. 17 – 19) : Look at the following figure and answer the questions asked at the end. The answers to the questions should be based on the figure only.
+In the Venn Diagram given below, the square represents persons who like bananas, the triangle represents persons who like strawberries, and the circle represents persons who like apples.
+[Figure: Venn diagram of a square, a triangle and a circle with numbers 5, 4, 9, 7, 6, 2, 3 in its regions]
+How many persons like bananas and apples but not strawberries ?
+(1) 2
+(2) 4
+(3) 5
+(4) 9
+= 4
+~ We need the region common to the square and the circle but outside the triangle, which contains 9. Reading the regions: square only 5, square ∩ triangle only 4, square ∩ circle only 9, all three 7, circle only 6, circle ∩ triangle only 2, triangle only 3.
+! img/m25b-q18.png
+
+Q 19 | apt | Reasoning & Mental Ability
+Directions : (Questions No. 17 – 19) : Look at the following figure and answer the questions asked at the end. The answers to the questions should be based on the figure only.
+In the Venn Diagram given below, the square represents persons who like bananas, the triangle represents persons who like strawberries, and the circle represents persons who like apples.
+[Figure: Venn diagram of a square, a triangle and a circle with numbers 5, 4, 9, 7, 6, 2, 3 in its regions]
+How many persons like bananas and strawberries but not apples ?
+(1) 2
+(2) 4
+(3) 5
+(4) 9
+= 2
+~ We need the region common to the square and the triangle but outside the circle, which contains 4. Reading the regions: square only 5, square ∩ triangle only 4, square ∩ circle only 9, all three 7, circle only 6, circle ∩ triangle only 2, triangle only 3.
+! img/m25b-q19.png
+
+Q 20 | apt | Comprehension
+With reference to communication, which of the following provides an immediate feedback ?
+(1) Oral communication
+(2) Written communication
+(3) Non-verbal communication
+(4) Visual communication
+= 1
+~ In oral (face-to-face or telephonic) communication the listener can respond at once with questions or replies, so feedback is immediate. Written communication involves a time lag, and non-verbal or visual messages give only limited, indirect feedback.
+
+Q 21 | apt | Comprehension
+Which is the most important symbol used in communication ?
+(1) Words
+(2) Pictures
+(3) Actions
+(4) Eye contact
+= 1
+~ Words (verbal symbols, spoken or written) are the most important and most widely used symbols for conveying precise meaning. Pictures, actions and eye contact support communication but cannot carry detailed or abstract ideas as fully as words.
+
+Q 22 | apt | Comprehension
+Match List-I with List-II and select the correct answer from the codes given below the lists :
+List-I (Classification of non-verbal communication) — List-II (Description)
+(i) Kinesics — 1. It is about eyes
+(ii) Proxemics — 2. It focuses on understanding the voice pitch
+(iii) Para language — 3. Meeting at 10.30 a.m.
+(iv) Time language — 4. It is the study of space around us
+Code :
+(1) (i)-1, (ii)-4, (iii)-2, (iv)-3
+(2) (i)-2, (ii)-1, (iii)-4, (iv)-3
+(3) (i)-3, (ii)-1, (iii)-2, (iv)-4
+(4) (i)-4, (ii)-1, (iii)-2, (iv)-3
+= 1
+~ Kinesics is body language, including eye movements and eye contact (1); proxemics studies the use of space around us (4); paralanguage deals with how the voice is used, such as pitch and tone (2); and time language (chronemics) concerns the use of time, such as fixing a meeting at 10.30 a.m. (3). Only code (1) gives this matching.
+
+Q 23 | apt | Mathematics & Data Interpretation
+Which of the following is not a rational number ?
+(1) 5/7
+(2) 0·3333333
+(3) √2
+(4) −11/4
+= 3
+~ A rational number can be written as p/q with integers p, q (q ≠ 0). 5/7 and −11/4 are already of that form, and the terminating decimal 0.3333333 equals 3333333/10000000. √2 is non-terminating and non-recurring, so it is irrational.
+
+Q 24 | apt | Mathematics & Data Interpretation
+Consider the following statements (all the angles are measured in degrees) :
+1. If two supplementary angles are 4x + 40 and 10x, then x is :
+2. The complementary angle of (4/5) × 45 is :
+3. If two complementary angles are in the ratio of 4 : 5, then the smallest angle is :
+Which of the following is correct ?
+Codes :
+    1   2   3
+(1) 10   63   15
+(2) 15   27   36
+(3) 10   54   40
+(4) 10   27   30
+= 3
+~ 1: supplementary means 4x + 40 + 10x = 180, so 14x = 140 and x = 10. 2: (4/5) × 45 = 36°, whose complement is 90 − 36 = 54°. 3: the angles are 4k + 5k = 90, k = 10, so the smaller is 40°. Hence 10, 54, 40.
+
+Q 25 | apt | Mathematics & Data Interpretation
+A box contains identical balls of which 31 are red, 23 are black and 57 are green. The least number of balls to be taken out to ensure that at least one ball of each colour is drawn is :
+(1) 55
+(2) 89
+(3) 111
+(4) 81
+= 2
+~ In the worst case we first draw all balls of the two largest colours: 57 green + 31 red = 88, still with no black. The next (89th) ball must be black, so 89 draws guarantee all three colours. 111 is the total and is more than needed.
+
+Q 26 | apt | Mathematics & Data Interpretation
+A train of length 200 meters is running at a uniform speed of 80 km/hr. It will pass a bridge of length 600 meters in :
+(1) 56 seconds
+(2) 48 seconds
+(3) 64 seconds
+(4) 36 seconds
+= 4
+~ To cross the bridge the train covers its own length plus the bridge: 200 + 600 = 800 m. Speed = 80 × 5/18 = 200/9 m/s. Time = 800 ÷ (200/9) = 36 seconds.
+
+Q 27 | apt | Reasoning & Mental Ability
+Consider the following series where some of the letters are missing :
+k_l_kml__mlnkm_n
+Choose the correct option so that the letters appear in a particular order.
+(1) lmnnk
+(2) mnnlk
+(3) klnml
+(4) mnnkl
+= 4
+~ Filling the blanks with m, n, n, k, l gives kmln kmln kmln kmln — the group 'kmln' repeated four times. The other options break this repetition.
+
+Q 28 | apt | Reasoning & Mental Ability
+Which of the following word is the mirror image of itself ?
+(1) MWXIXMW
+(2) XWTSTWX
+(3) MOTWTOM
+(4) BODHIXE
+= 3
+~ A word looks the same in a vertical mirror only if it reads the same backwards and every letter is left-right symmetric. MOTWTOM is a palindrome made of symmetric letters M, O, T, W. MWXIXMW is not a palindrome, XWTSTWX contains the asymmetric S, and BODHIXE has B, D and E.
+
+Q 29 | apt | Comprehension
+Passage 1
+Directions (Questions No. 29 – 33) : Read the following passage and answer the questions asked at the end. The answers to the questions should be based on the passage.
+Power foods, also known as superfoods, are nutrient-rich foods that contain lots of healthy nutrients, such as protein, fiber, vitamins, and minerals. Most of the health trainers encourage their clients to include these foods in their daily diet to strengthen muscles. Millets are also rich in fiber, protein, vitamins, and minerals, making them an excellent addition to a healthy diet. Millets as a subhead consist of sorghum (jowar), pearl millet (bajra), finger millet (ragi) and barnyard millet. The Indian millets are nutritionally superior to wheat and rice as they are rich in protein, vitamins and minerals. They are also gluten-free and have a low glycemic index, making them ideal for people with celiac disease or diabetes. India is the world's largest producer of millets. Millets are found to be helpful in managing high blood pressure and its cultivation helps to reduce the carbon footprint. With the aim to create awareness and increase production and consumption of millets, the United Nations declared 2023 as the International Year of Millets (IYM).
+Protein is essential for :
+(1) Weakening muscles
+(2) Muscle strength
+(3) Changing the colour of the skin
+(4) None of these
+= 2
+~ The passage says health trainers encourage protein-rich power foods in the daily diet 'to strengthen muscles'. Nothing links protein to weakening muscles or changing skin colour.
+
+Q 30 | apt | Comprehension
+Passage 1
+Directions (Questions No. 29 – 33) : Read the following passage and answer the questions asked at the end. The answers to the questions should be based on the passage.
+Power foods, also known as superfoods, are nutrient-rich foods that contain lots of healthy nutrients, such as protein, fiber, vitamins, and minerals. Most of the health trainers encourage their clients to include these foods in their daily diet to strengthen muscles. Millets are also rich in fiber, protein, vitamins, and minerals, making them an excellent addition to a healthy diet. Millets as a subhead consist of sorghum (jowar), pearl millet (bajra), finger millet (ragi) and barnyard millet. The Indian millets are nutritionally superior to wheat and rice as they are rich in protein, vitamins and minerals. They are also gluten-free and have a low glycemic index, making them ideal for people with celiac disease or diabetes. India is the world's largest producer of millets. Millets are found to be helpful in managing high blood pressure and its cultivation helps to reduce the carbon footprint. With the aim to create awareness and increase production and consumption of millets, the United Nations declared 2023 as the International Year of Millets (IYM).
+Which of the following statements is true ?
+(1) USA is the largest producer country of millets.
+(2) Wheat has low glycemic index as compared to pearl millet (bajra).
+(3) Millets are gluten-free.
+(4) None of these
+= 3
+~ The passage states that millets 'are also gluten-free'. It names India, not the USA, as the largest producer, and says millets (not wheat) have a low glycemic index.
+
+Q 31 | apt | Comprehension
+Passage 1
+Directions (Questions No. 29 – 33) : Read the following passage and answer the questions asked at the end. The answers to the questions should be based on the passage.
+Power foods, also known as superfoods, are nutrient-rich foods that contain lots of healthy nutrients, such as protein, fiber, vitamins, and minerals. Most of the health trainers encourage their clients to include these foods in their daily diet to strengthen muscles. Millets are also rich in fiber, protein, vitamins, and minerals, making them an excellent addition to a healthy diet. Millets as a subhead consist of sorghum (jowar), pearl millet (bajra), finger millet (ragi) and barnyard millet. The Indian millets are nutritionally superior to wheat and rice as they are rich in protein, vitamins and minerals. They are also gluten-free and have a low glycemic index, making them ideal for people with celiac disease or diabetes. India is the world's largest producer of millets. Millets are found to be helpful in managing high blood pressure and its cultivation helps to reduce the carbon footprint. With the aim to create awareness and increase production and consumption of millets, the United Nations declared 2023 as the International Year of Millets (IYM).
+Which of the following statements is true ?
+(1) Wheat is helpful for reducing the blood sugar level as compared to millets.
+(2) High glycemic index foods are helpful for fighting diabetes.
+(3) Low glycemic index foods are helpful for fighting diabetes.
+(4) None of these
+= 3
+~ The passage says millets have a low glycemic index, 'making them ideal for people with … diabetes'; so low-GI foods help fight diabetes. It presents millets, not wheat, as better, and high-GI foods are the opposite of what is recommended.
+
+Q 32 | apt | Comprehension
+Passage 1
+Directions (Questions No. 29 – 33) : Read the following passage and answer the questions asked at the end. The answers to the questions should be based on the passage.
+Power foods, also known as superfoods, are nutrient-rich foods that contain lots of healthy nutrients, such as protein, fiber, vitamins, and minerals. Most of the health trainers encourage their clients to include these foods in their daily diet to strengthen muscles. Millets are also rich in fiber, protein, vitamins, and minerals, making them an excellent addition to a healthy diet. Millets as a subhead consist of sorghum (jowar), pearl millet (bajra), finger millet (ragi) and barnyard millet. The Indian millets are nutritionally superior to wheat and rice as they are rich in protein, vitamins and minerals. They are also gluten-free and have a low glycemic index, making them ideal for people with celiac disease or diabetes. India is the world's largest producer of millets. Millets are found to be helpful in managing high blood pressure and its cultivation helps to reduce the carbon footprint. With the aim to create awareness and increase production and consumption of millets, the United Nations declared 2023 as the International Year of Millets (IYM).
+Which of the following is a superfood ?
+(1) Rice
+(2) Barnyard millet
+(3) High glycemic index foods
+(4) All of the above
+= 2
+~ Barnyard millet is one of the millets the passage describes as nutrient-rich and nutritionally superior to wheat and rice, so it fits the passage's idea of a superfood. Rice is presented as inferior, and high-GI foods are not praised, so 'All of the above' is also wrong.
+
+Q 33 | apt | Comprehension
+Passage 1
+Directions (Questions No. 29 – 33) : Read the following passage and answer the questions asked at the end. The answers to the questions should be based on the passage.
+Power foods, also known as superfoods, are nutrient-rich foods that contain lots of healthy nutrients, such as protein, fiber, vitamins, and minerals. Most of the health trainers encourage their clients to include these foods in their daily diet to strengthen muscles. Millets are also rich in fiber, protein, vitamins, and minerals, making them an excellent addition to a healthy diet. Millets as a subhead consist of sorghum (jowar), pearl millet (bajra), finger millet (ragi) and barnyard millet. The Indian millets are nutritionally superior to wheat and rice as they are rich in protein, vitamins and minerals. They are also gluten-free and have a low glycemic index, making them ideal for people with celiac disease or diabetes. India is the world's largest producer of millets. Millets are found to be helpful in managing high blood pressure and its cultivation helps to reduce the carbon footprint. With the aim to create awareness and increase production and consumption of millets, the United Nations declared 2023 as the International Year of Millets (IYM).
+Which of the following statements is correct ?
+(1) Millet cultivation helps to reduce the carbon footprint.
+(2) India is the second largest producer country of millets.
+(3) The year 2021 has been declared as the year of millets.
+(4) All of the above
+= 1
+~ The passage says millet cultivation 'helps to reduce the carbon footprint'. India is called the largest (not second largest) producer, and the UN declared 2023 (not 2021) as the International Year of Millets, so 'All of the above' fails.
+
+Q 34 | apt | Reasoning & Mental Ability
+When number 1 is at the top, which number will come at the bottom ?
+[Figure: two views of the same cube — (i) top 2, front 5, right 1; (ii) top 2, front 3, right 6]
+(1) 2
+(2) 1
+(3) 5
+(4) 6
+= 4
+~ In both views 2 is on top, so 5, 1, 3, 6 are the four side faces and 4 is opposite 2. Going round the cube, 1 follows 5 in view (i) and 6 follows 3 in view (ii), so the cycle is 5 → 1 → 3 → 6; faces two steps apart are opposite: 5–3 and 1–6. Hence when 1 is on top, 6 is at the bottom.
+! img/m25b-q34.png
+
+Q 35 | apt | Mathematics & Data Interpretation
+A clock buzzes 1 time at 1 o'clock, 2 times at 2 o'clock, 3 times at 3 o'clock and so on. How many total number of times will it buzz from 12 noon till 11 p.m. (including both) ?
+(1) 66
+(2) 67
+(3) 78
+(4) 74
+= 3
+~ At 12 noon it buzzes 12 times; from 1 p.m. to 11 p.m. it buzzes 1 + 2 + … + 11 = 66 times. Total = 12 + 66 = 78. Option 66 forgets the 12 o'clock buzzes.
+
+Q 36 | apt | Reasoning & Mental Ability
+The next word in the series will be :
+aau, ebo, ici, ode, ______
+(1) uea
+(2) uae
+(3) aue
+(4) aeu
+= 1
+~ First letters run through the vowels a, e, i, o, u; middle letters go a, b, c, d, e; last letters run backwards through the vowels u, o, i, e, a. So the next word is u-e-a = uea.
+
+Q 37 | apt | Reasoning & Mental Ability
+The values of the missing numbers A, B and C are :
+9 | A | 12
+B | 10 | 7
+8 | C | 11
+(1) A = 9, B = 13, C = 11
+(2) A = 13, B = 9, C = 11
+(3) A = 13, B = 11, C = 9
+(4) A = 9, B = 11, C = 13
+= 1
+~ The grid works as a magic square with every row and column summing to 30 (the middle column 10 and the third column 12 + 7 + 11 = 30 fix the total). Row 1: 9 + A + 12 = 30 gives A = 9; row 2: B + 10 + 7 = 30 gives B = 13; row 3: 8 + C + 11 = 30 gives C = 11. Columns check: 9 + 13 + 8 = 30 and 9 + 10 + 11 = 30.
+
+Q 38 | apt | Reasoning & Mental Ability
+The faces of a cube are numbered 1 to 6. Four different positions of the cube are shown below :
+[Figure: four views of the cube showing (2, 3, 4), (1, 3, 2), (3, 5, 4) and (6, 2, 4) on the three visible faces]
+The number on the face opposite to 2 is :
+(1) 3
+(2) 4
+(3) 5
+(4) 6
+= 3
+~ Faces seen together with 2 are adjacent to it: 3 and 4 (view 1), 1 and 3 (view 2), 6 and 4 (view 4). So 1, 3, 4, 6 all touch 2, leaving 5 as the only face that never appears with 2 — it is opposite 2.
+! img/m25b-q38.png
+
+Q 39 | apt | Reasoning & Mental Ability
+If '+' means '÷', '÷' means '−', '−' means '×', '×' means '+', then the value of
+12 − 8 × 6 − 4 ÷ 6 + 3 is :
+(1) −33 2/3
+(2) −112
+(3) 118
+(4) 92
+= 3
+~ Replacing the signs: 12 × 8 + 6 × 4 − 6 ÷ 3. By BODMAS this is 96 + 24 − 2 = 118.
+
+Q 40 | apt | Comprehension
+Match List-I with List-II and select the correct answer from the codes given below the lists :
+List-I — List-II
+(i) Sender — 1. Physical product from the source
+(ii) Message — 2. The communication source
+(iii) Channel — 3. Determining whether understanding has been achieved
+(iv) Feedback — 4. The medium through which the message travels
+Code :
+(1) (i)-2, (ii)-1, (iii)-4, (iv)-3
+(2) (i)-1, (ii)-3, (iii)-4, (iv)-2
+(3) (i)-3, (ii)-2, (iii)-1, (iv)-4
+(4) (i)-1, (ii)-2, (iii)-3, (iv)-4
+= 1
+~ The sender is the source of communication (2); the message is the physical product (encoded output) of the source (1); the channel is the medium through which the message travels (4); and feedback tells whether understanding has been achieved (3). This is code (1).
+
+Q 41 | apt | Comprehension
+With reference to communication, which of the following is correct ?
+(1) The grapevine is the official way that communication takes place in an organisation.
+(2) The grapevine is the unofficial way that communication takes place in an organisation.
+(3) The grapevine is both the official and the unofficial way that communication takes place in an organisation.
+(4) The grapevine is neither the official nor the unofficial way that communication takes place in an organisation.
+= 2
+~ The grapevine is the informal, unofficial network through which news and rumours spread among employees, outside the formal chain of command. It is therefore not an official channel, so options (1), (3) and (4) are wrong.
+
+Q 42 | apt | Comprehension
+Which of the following statements is/are correct ?
+1. Communication is transfer of understanding.
+2. Communication is transfer of meaning from one person to another.
+Choose the correct answer from the codes given below :
+Codes :
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 3
+~ Standard management texts define communication both as the transfer of understanding (Keith Davis: the transfer of information and understanding from one person to another) and as the transfer of meaning from one person to another. The two statements express the same idea, so both are correct.
+
+Q 43 | apt | Comprehension
+With reference to communication, which of the following statements is/are correct ?
+1. Words can be transmitted orally and received by listening.
+2. Words can be transmitted in written and received by reading.
+Choose the correct answer from the codes given below :
+Codes :
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 3
+~ Verbal communication uses words in two forms: oral (spoken and received by listening) and written (written and received by reading). Both statements describe these forms, so both are correct.
+
+Q 44 | apt | Mathematics & Data Interpretation
+A student studies 8 hours per day. The following pie-chart shows the time spent by him on each subject. How much time (in minutes) is the student studying Mathematics ?
+[Pie-chart: Mathematics 20%, Science 20%, Social Science 25%, English 10%, Music 5%, Hindi 20%]
+(1) 92 minutes
+(2) 94 minutes
+(3) 96 minutes
+(4) 98 minutes
+= 3
+~ 8 hours = 480 minutes. Mathematics takes 20% of this: 0.20 × 480 = 96 minutes.
+! img/m25b-q44.png
+
+Q 45 | apt | Mathematics & Data Interpretation
+Read the given statements. State 'T' for true and 'F' for false.
+1. Mean, Median and Mode cannot be the same for any data.
+2. Median of the data can be less than the Mean of the data.
+3. Mean of the data is the sum of all the observations.
+Which of the following is correct ?
+Codes :
+    1   2   3
+(1) T   T   T
+(2) T   F   T
+(3) F   T   T
+(4) F   T   F
+= 4
+~ 1 is false: for symmetric data such as 2, 3, 3, 4 the mean, median and mode are all 3. 2 is true: in positively skewed data (e.g. 1, 2, 9) the median 2 is less than the mean 4. 3 is false: the mean is the sum of observations divided by their number, not the sum itself. Hence F, T, F.
+
+Q 46 | apt | Comprehension
+On a road, you observe a group of people beating a person assuming that person to be a thief. What should you do ?
+(1) Ignore the incident
+(2) Enjoy the incident
+(3) Leave the place
+(4) Inform the police
+= 4
+~ Mob violence is a crime, and even a real thief must be dealt with by law, not by the crowd. A responsible citizen should promptly inform the police so the person is protected and due process is followed. Ignoring, enjoying or leaving the scene shows indifference.
+
+Q 47 | apt | Reasoning & Mental Ability
+In a code language, NECK is coded as 43-11-5-31. In the same language, APPLE will be coded as :
+(1) 5-47-47-37-11
+(2) 2-53-53-37-11
+(3) 2-37-37-47-11
+(4) 2-47-47-37-11
+= 2
+~ Each letter is replaced by the prime number at its alphabetical position: N (14) → 14th prime 43, E (5) → 11, C (3) → 5, K (11) → 31. So A (1) → 2, P (16) → 53, L (12) → 37, E (5) → 11, giving APPLE = 2-53-53-37-11.
+
+Q 48 | apt | Mathematics & Data Interpretation
+Consider the following numbers :
+527, 693, 518, 734, 625
+If the first and third digits of each of the given numbers are interchanged and the numbers are arranged in ascending order, then the sum of the digits of the third highest number formed is :
+(1) 17
+(2) 18
+(3) 13
+(4) 14
+= 3
+~ After swapping: 725, 396, 815, 437, 526. In ascending order: 396, 437, 526, 725, 815. The third highest is 526 (it is also the middle one), and 5 + 2 + 6 = 13.
+
+Q 49 | apt | Reasoning & Mental Ability
+The pair which is differently related from the other pairs is :
+(1) Jaundice : Liver
+(2) Rickets : Bone
+(3) Tuberculosis : Lungs
+(4) Dengue : Fever
+= 4
+~ In the first three pairs a disease is paired with the organ it mainly affects: jaundice–liver, rickets–bones, tuberculosis–lungs. Dengue is paired with fever, which is a symptom, not an organ, so it is the odd pair.
+
+Q 50 | apt | Reasoning & Mental Ability
+Which of the following conclusions can definitely be drawn logically from the given statements ?
+Statement I : All bricks are huts.
+Statement II : No hut is a flower.
+Conclusions :
+I : Some bricks are huts.
+II : Some huts are not flowers.
+III : Some bricks are not flowers.
+Options :
+(1) Only I and II
+(2) Only II and III
+(3) Only I and III
+(4) I, II and III
+= 4
+~ 'All bricks are huts' implies 'Some bricks are huts' (I). 'No hut is a flower' implies 'Some huts are not flowers' (II). Combining the two, no brick is a flower, so 'Some bricks are not flowers' (III) also follows. All three conclusions follow.
+
+Q 51 | apt | Reasoning & Mental Ability
+The next term in the sequence
+2, 10, 60, 420, 3360 ... is :
+(1) 30240
+(2) 27840
+(3) 25140
+(4) 22240
+= 1
+~ Each term is multiplied by successive integers: 2×5 = 10, 10×6 = 60, 60×7 = 420, 420×8 = 3360. The next multiplier is 9, so 3360×9 = 30240. The other options do not fit this ×5, ×6, ×7, ×8, ×9 pattern.
+
+Q 52 | apt | Reasoning & Mental Ability
+The correct alternative to complete the given analogy is :
+COMMENCE : FSRSLVLO :: BEGIN : ?
+(1) EHKNU
+(2) EIMOV
+(3) EIKNU
+(4) EILOU
+= 4
+~ The letters of COMMENCE are shifted forward by +3, +4, +5, +6, +7, +8, +9, +10 in turn (C→F, O→S, M→R, M→S, E→L, N→V, C→L, E→O). Applying +3, +4, +5, +6, +7 to BEGIN gives B→E, E→I, G→L, I→O, N→U = EILOU. Options like EIKNU or EHKNU break the increasing-shift pattern at the third letter.
+
+Q 53 | apt | Reasoning & Mental Ability
+Ravi walks 20 m North, then he turns right and walks 30 m. He then turns right and walks 35 m. Now he turns left and walks 15 m. Further, he again turns left and walks 15 m. His distance and direction from the starting point is :
+(1) 45 m West
+(2) 30 m East
+(3) 30 m West
+(4) 45 m East
+= 4
+~ Taking the start as (0, 0): 20 m North → (0, 20); right = East 30 m → (30, 20); right = South 35 m → (30, −15); left = East 15 m → (45, −15); left = North 15 m → (45, 0). He is on the starting line, 30 + 15 = 45 m to the East. 'West' options reverse the direction, and 30 m ignores the last eastward leg.
+
+Q 54 | apt | Reasoning & Mental Ability
+The value of the missing number is :
+[Figure: two circles – outer numbers 5, 8, 3 with 256 in the centre; outer numbers 11, ?, 7 with 676 in the centre]
+(1) 5
+(2) 6
+(3) 7
+(4) 8
+= 4
+~ The centre number is the square of the sum of the three outer numbers: (5 + 8 + 3)² = 16² = 256. For the second circle, 676 = 26², so 11 + ? + 7 = 26, giving ? = 8. Any other value would make the sum differ from 26.
+! img/m25b-q54.png
+
+Q 55 | apt | Reasoning & Mental Ability
+In a certain code, TRAVEL is written as TAELVR. In this code, SIMPLE will be written as :
+(1) SMLIPE
+(2) SMLEPI
+(3) SMLPEI
+(4) SMLEIP
+= 2
+~ Number the letters of TRAVEL 1–6; TAELVR takes them in the order 1, 3, 5, 6, 4, 2. Applying the same order to SIMPLE (S1 I2 M3 P4 L5 E6) gives S, M, L, E, P, I = SMLEPI. The other options shuffle the last three letters wrongly.
+
+Q 56 | apt | Mathematics & Data Interpretation
+Directions : Consider the following diagram and answer the questions asked at the end, Questions No. 56 to 60.
+[Bar chart: monthly rainfall in inches – Jan 2, Feb 1.5, March 1, April 2.5, May 3, June 3.5, July 4, August 4.5, Sept 3.5, Oct 3, Nov 2, Dec 1]
+The total rainfall for August and September is more than the total rainfall for April and February by :
+(1) 75%
+(2) 100%
+(3) 60%
+(4) 45%
+= 2
+~ From the chart, August + September = 4.5 + 3.5 = 8 inches and April + February = 2.5 + 1.5 = 4 inches. The excess is 4 inches, which is 4/4 × 100 = 100% of the April–February total. 75% or 60% would come from misreading bar heights.
+! img/m25b-q56.png
+
+Q 57 | apt | Mathematics & Data Interpretation
+Directions : Consider the following diagram and answer the questions asked at the end, Questions No. 56 to 60.
+[Bar chart: monthly rainfall in inches – Jan 2, Feb 1.5, March 1, April 2.5, May 3, June 3.5, July 4, August 4.5, Sept 3.5, Oct 3, Nov 2, Dec 1]
+The rainfall in January is ______ that of the rainfall in July.
+(1) 0·5 times
+(2) 0·2 times
+(3) 0·3 times
+(4) 0·8 times
+= 1
+~ January rainfall is 2 inches and July rainfall is 4 inches, so January = 2/4 = 0·5 times July. The other ratios do not match these bar heights.
+! img/m25b-q57.png
+
+Q 58 | apt | Mathematics & Data Interpretation
+Directions : Consider the following diagram and answer the questions asked at the end, Questions No. 56 to 60.
+[Bar chart: monthly rainfall in inches – Jan 2, Feb 1.5, March 1, April 2.5, May 3, June 3.5, July 4, August 4.5, Sept 3.5, Oct 3, Nov 2, Dec 1]
+The rainfall in July, August and September is ______ of the total rainfall in the whole year, excluding February.
+(1) 23%
+(2) 40%
+(3) 50%
+(4) 45%
+= 2
+~ July + August + September = 4 + 4.5 + 3.5 = 12 inches. The year's total is 31.5 inches; excluding February (1.5) it is 30 inches. 12/30 × 100 = 40%. Using the full-year total (12/31.5 ≈ 38%) or other misreadings gives the wrong options.
+! img/m25b-q58.png
+
+Q 59 | apt | Mathematics & Data Interpretation
+Directions : Consider the following diagram and answer the questions asked at the end, Questions No. 56 to 60.
+[Bar chart: monthly rainfall in inches – Jan 2, Feb 1.5, March 1, April 2.5, May 3, June 3.5, July 4, August 4.5, Sept 3.5, Oct 3, Nov 2, Dec 1]
+What is the ratio of the total rainfall in March, June and September, taken together, to the total rainfall in January, July and November ?
+(1) 2 : 1
+(2) 1 : 2
+(3) 1 : 1
+(4) 3 : 2
+= 3
+~ March + June + September = 1 + 3.5 + 3.5 = 8 inches; January + July + November = 2 + 4 + 2 = 8 inches. The ratio is 8 : 8 = 1 : 1, so none of the unequal ratios fits.
+! img/m25b-q59.png
+
+Q 60 | apt | Mathematics & Data Interpretation
+Directions : Consider the following diagram and answer the questions asked at the end, Questions No. 56 to 60.
+[Bar chart: monthly rainfall in inches – Jan 2, Feb 1.5, March 1, April 2.5, May 3, June 3.5, July 4, August 4.5, Sept 3.5, Oct 3, Nov 2, Dec 1]
+The rainfall in May is ______ that of the rainfall in February.
+(1) 1·6 times
+(2) 0·5 times
+(3) 1·5 times
+(4) 2 times
+= 4
+~ May rainfall is 3 inches and February rainfall is 1.5 inches, so May = 3/1.5 = 2 times February. 1·5 times confuses February's value with the ratio, and 0·5 times inverts it.
+! img/m25b-q60.png
+
+Q 61 | apt | Comprehension
+निर्देश (प्रश्न सं. 61 से 65) : निम्नलिखित गद्यांश के आधार पर दिए गए प्रश्नों के उत्तर दीजिए :
+गद्यांश 2
+क्रोध एक मनोविकार है, जो किसी अनुचित कार्य, अपकार आदि से अथवा उसकी सम्भावना या आशंका से उत्पन्न होता है। क्रोध वस्तुतः मन की एक विकारपूर्ण अवस्था है, जो किसी शरीर एवं स्वास्थ्य पर भी प्रतिकूल प्रभाव डालती है। कौन नहीं जानता कि क्रोधी व्यक्ति प्रायः चिड़चिड़े स्वभाव वाले, क्षीण, दुर्बल, रोगग्रस्त होते हैं। हम यह कह सकते हैं कि क्रोध एक रोगकारक मनोविकार है। जहाँ क्रोध है, वहाँ रोग, विकार अथवा अस्वास्थ्य है; अतः क्रोध एक ऐसा मनोविकार है, जिसे हम लोक व्यवहार की भाषा में एक रोग या मन की बीमारी कह सकते हैं। क्रोध के वशीभूत व्यक्ति विक्षिप्त की भाँति अपना विवेक खो देता है और कुछ भी कह बैठता है, कुछ भी कर गुज़रता है। क्रोधरूपी पागलपन एक ऐसा रोग है, जो ठीक होने में समय लेता है। क्रोध का आवेग अपेक्षाकृत कम अवधि तक रहता है। समझाने-बुझाने से, विवेक जागृत होने से, परिवेश एवं वातावरण बदल देने तथा कभी-कभी पानी पी लेने अथवा भोजन कर लेने से क्रोध शान्त हो जाता है। अतएव क्रोध को हम अल्पकालिक या क्षणिक पागलपन कहेंगे।
+क्रोध उत्पन्न होता है :
+(1) प्रेम न होने से
+(2) दयाभाव से
+(3) उचितानुचित विवेक से
+(4) अनुचित कार्य से
+= 4
+~ The passage opens by saying anger is a mental disorder that arises from some improper act (अनुचित कार्य), harm, or its possibility or apprehension. Lack of love, compassion or discernment of right and wrong are not mentioned as causes; discernment (विवेक) is in fact what calms anger.
+
+Q 62 | apt | Comprehension
+निर्देश (प्रश्न सं. 61 से 65) : निम्नलिखित गद्यांश के आधार पर दिए गए प्रश्नों के उत्तर दीजिए :
+गद्यांश 2
+क्रोध एक मनोविकार है, जो किसी अनुचित कार्य, अपकार आदि से अथवा उसकी सम्भावना या आशंका से उत्पन्न होता है। क्रोध वस्तुतः मन की एक विकारपूर्ण अवस्था है, जो किसी शरीर एवं स्वास्थ्य पर भी प्रतिकूल प्रभाव डालती है। कौन नहीं जानता कि क्रोधी व्यक्ति प्रायः चिड़चिड़े स्वभाव वाले, क्षीण, दुर्बल, रोगग्रस्त होते हैं। हम यह कह सकते हैं कि क्रोध एक रोगकारक मनोविकार है। जहाँ क्रोध है, वहाँ रोग, विकार अथवा अस्वास्थ्य है; अतः क्रोध एक ऐसा मनोविकार है, जिसे हम लोक व्यवहार की भाषा में एक रोग या मन की बीमारी कह सकते हैं। क्रोध के वशीभूत व्यक्ति विक्षिप्त की भाँति अपना विवेक खो देता है और कुछ भी कह बैठता है, कुछ भी कर गुज़रता है। क्रोधरूपी पागलपन एक ऐसा रोग है, जो ठीक होने में समय लेता है। क्रोध का आवेग अपेक्षाकृत कम अवधि तक रहता है। समझाने-बुझाने से, विवेक जागृत होने से, परिवेश एवं वातावरण बदल देने तथा कभी-कभी पानी पी लेने अथवा भोजन कर लेने से क्रोध शान्त हो जाता है। अतएव क्रोध को हम अल्पकालिक या क्षणिक पागलपन कहेंगे।
+क्रोधी का स्वभाव होता है :
+(1) असाधारण-अद्भुत
+(2) चिड़चिड़ा-अस्थिर
+(3) कौतुकी-कुटैवी
+(4) कुटिल-कुचाली
+= 2
+~ The passage says angry people are usually irritable by nature (चिड़चिड़े स्वभाव वाले) and that, under anger, a person loses his judgement like a deranged person – i.e. an irritable, unstable temperament. 'Extraordinary', 'playful-ill-habited' and 'crooked-wicked' are not described in the passage.
+
+Q 63 | apt | Comprehension
+निर्देश (प्रश्न सं. 61 से 65) : निम्नलिखित गद्यांश के आधार पर दिए गए प्रश्नों के उत्तर दीजिए :
+गद्यांश 2
+क्रोध एक मनोविकार है, जो किसी अनुचित कार्य, अपकार आदि से अथवा उसकी सम्भावना या आशंका से उत्पन्न होता है। क्रोध वस्तुतः मन की एक विकारपूर्ण अवस्था है, जो किसी शरीर एवं स्वास्थ्य पर भी प्रतिकूल प्रभाव डालती है। कौन नहीं जानता कि क्रोधी व्यक्ति प्रायः चिड़चिड़े स्वभाव वाले, क्षीण, दुर्बल, रोगग्रस्त होते हैं। हम यह कह सकते हैं कि क्रोध एक रोगकारक मनोविकार है। जहाँ क्रोध है, वहाँ रोग, विकार अथवा अस्वास्थ्य है; अतः क्रोध एक ऐसा मनोविकार है, जिसे हम लोक व्यवहार की भाषा में एक रोग या मन की बीमारी कह सकते हैं। क्रोध के वशीभूत व्यक्ति विक्षिप्त की भाँति अपना विवेक खो देता है और कुछ भी कह बैठता है, कुछ भी कर गुज़रता है। क्रोधरूपी पागलपन एक ऐसा रोग है, जो ठीक होने में समय लेता है। क्रोध का आवेग अपेक्षाकृत कम अवधि तक रहता है। समझाने-बुझाने से, विवेक जागृत होने से, परिवेश एवं वातावरण बदल देने तथा कभी-कभी पानी पी लेने अथवा भोजन कर लेने से क्रोध शान्त हो जाता है। अतएव क्रोध को हम अल्पकालिक या क्षणिक पागलपन कहेंगे।
+क्रोध एक मनोरोग है :
+(1) लोक व्यवहार की भाषा में
+(2) लोक-प्रशासन की दृष्टि से
+(3) लोक-परलोक के न्याय से
+(4) लोकोत्तर सन्दर्भ में
+= 1
+~ The passage states that anger is a mental disorder which, 'in the language of everyday dealings' (लोक व्यवहार की भाषा में), we may call a disease or illness of the mind. Public administration, justice of this and the next world, or a transcendental context are not mentioned.
+
+Q 64 | apt | Comprehension
+निर्देश (प्रश्न सं. 61 से 65) : निम्नलिखित गद्यांश के आधार पर दिए गए प्रश्नों के उत्तर दीजिए :
+गद्यांश 2
+क्रोध एक मनोविकार है, जो किसी अनुचित कार्य, अपकार आदि से अथवा उसकी सम्भावना या आशंका से उत्पन्न होता है। क्रोध वस्तुतः मन की एक विकारपूर्ण अवस्था है, जो किसी शरीर एवं स्वास्थ्य पर भी प्रतिकूल प्रभाव डालती है। कौन नहीं जानता कि क्रोधी व्यक्ति प्रायः चिड़चिड़े स्वभाव वाले, क्षीण, दुर्बल, रोगग्रस्त होते हैं। हम यह कह सकते हैं कि क्रोध एक रोगकारक मनोविकार है। जहाँ क्रोध है, वहाँ रोग, विकार अथवा अस्वास्थ्य है; अतः क्रोध एक ऐसा मनोविकार है, जिसे हम लोक व्यवहार की भाषा में एक रोग या मन की बीमारी कह सकते हैं। क्रोध के वशीभूत व्यक्ति विक्षिप्त की भाँति अपना विवेक खो देता है और कुछ भी कह बैठता है, कुछ भी कर गुज़रता है। क्रोधरूपी पागलपन एक ऐसा रोग है, जो ठीक होने में समय लेता है। क्रोध का आवेग अपेक्षाकृत कम अवधि तक रहता है। समझाने-बुझाने से, विवेक जागृत होने से, परिवेश एवं वातावरण बदल देने तथा कभी-कभी पानी पी लेने अथवा भोजन कर लेने से क्रोध शान्त हो जाता है। अतएव क्रोध को हम अल्पकालिक या क्षणिक पागलपन कहेंगे।
+निम्नलिखित में से असत्य कथन की पहचान कीजिए :
+(1) क्रोध समझाने-बुझाने से शान्त हो जाता है।
+(2) क्रोध विवेक जागृत होने पर शान्त हो जाता है।
+(3) क्रोध दाण्डिक होने से शान्त हो जाता है।
+(4) क्रोध परिवेश-वातावरण बदलने से शान्त हो जाता है।
+= 3
+~ The passage lists persuasion, awakening of discernment, changing the surroundings, and sometimes drinking water or eating as ways anger subsides. Becoming punitive (दाण्डिक) is nowhere given as a remedy, so statement (3) is the false one; (1), (2) and (4) are taken directly from the passage.
+
+Q 65 | apt | Comprehension
+निर्देश (प्रश्न सं. 61 से 65) : निम्नलिखित गद्यांश के आधार पर दिए गए प्रश्नों के उत्तर दीजिए :
+गद्यांश 2
+क्रोध एक मनोविकार है, जो किसी अनुचित कार्य, अपकार आदि से अथवा उसकी सम्भावना या आशंका से उत्पन्न होता है। क्रोध वस्तुतः मन की एक विकारपूर्ण अवस्था है, जो किसी शरीर एवं स्वास्थ्य पर भी प्रतिकूल प्रभाव डालती है। कौन नहीं जानता कि क्रोधी व्यक्ति प्रायः चिड़चिड़े स्वभाव वाले, क्षीण, दुर्बल, रोगग्रस्त होते हैं। हम यह कह सकते हैं कि क्रोध एक रोगकारक मनोविकार है। जहाँ क्रोध है, वहाँ रोग, विकार अथवा अस्वास्थ्य है; अतः क्रोध एक ऐसा मनोविकार है, जिसे हम लोक व्यवहार की भाषा में एक रोग या मन की बीमारी कह सकते हैं। क्रोध के वशीभूत व्यक्ति विक्षिप्त की भाँति अपना विवेक खो देता है और कुछ भी कह बैठता है, कुछ भी कर गुज़रता है। क्रोधरूपी पागलपन एक ऐसा रोग है, जो ठीक होने में समय लेता है। क्रोध का आवेग अपेक्षाकृत कम अवधि तक रहता है। समझाने-बुझाने से, विवेक जागृत होने से, परिवेश एवं वातावरण बदल देने तथा कभी-कभी पानी पी लेने अथवा भोजन कर लेने से क्रोध शान्त हो जाता है। अतएव क्रोध को हम अल्पकालिक या क्षणिक पागलपन कहेंगे।
+क्रोध शान्त नहीं होता है :
+(1) समझाने-बुझाने से
+(2) विवेक जागृत होने से
+(3) परिवेश एवं वातावरण बदलने से
+(4) चिड़चिड़ाने से
+= 4
+~ Options (1)–(3) are exactly the ways the passage says anger calms down. Irritability (चिड़चिड़ाना) is described as a trait of angry people, not as something that calms anger, so anger does not subside by it.
+
+Q 66 | apt | Comprehension
+निर्देश (प्रश्न सं. 66 से 70) : निम्नलिखित गद्यांश के आधार पर दिए गए प्रश्नों के उत्तर दीजिए :
+गद्यांश 3
+सत्संग के बिना मनुष्य अपनी वासनाओं के दुःखों से किसी प्रकार नहीं बच सकता। वासनाएँ भी जब सत्पुरुषों के दर्शन करती हैं, तो वे भी धन्य हो जाती हैं और उनके स्वरूप बदल जाते हैं; फिर वे शुद्ध संकल्प बनकर उठने लगती हैं। वासनाएँ यदि लोहे के समान हैं, तो सत्संग पारसमणि है। बस ! स्पर्श करते ही वे स्वर्ण हो जाती हैं। बड़े दुष्ट स्वभाव वाले केवल सत्संग से सन्त बन गए। महादुःखितों का दुःख सत्संग से कुछ समय में ही जाता रहा और घोर अन्यायी राजा तथा नराधम लोग सत्पुरुषों के सम्पर्क में आते ही महान् दयावान बन गए। हृदय-परिवर्तन के ऐसे अनूठे उदाहरण भारतीय इतिहास में भरे पड़े हैं, इसीलिए भारतीय मनीषा ने सत्संग को विशेष महत्त्व प्रदान किया है।
+वासनाओं से बचा जा सकता है :
+(1) सत्संग द्वारा
+(2) संगति-सहमति से
+(3) असङ्ग द्वारा
+(4) प्रसङ्ग से
+= 1
+~ The first line says that without satsang (good company) a person cannot escape the sorrows of his desires, so satsang is the way out. 'Agreement of company', detachment (असङ्ग) and context (प्रसङ्ग) are distractors that merely sound similar.
+
+Q 67 | apt | Comprehension
+निर्देश (प्रश्न सं. 66 से 70) : निम्नलिखित गद्यांश के आधार पर दिए गए प्रश्नों के उत्तर दीजिए :
+गद्यांश 3
+सत्संग के बिना मनुष्य अपनी वासनाओं के दुःखों से किसी प्रकार नहीं बच सकता। वासनाएँ भी जब सत्पुरुषों के दर्शन करती हैं, तो वे भी धन्य हो जाती हैं और उनके स्वरूप बदल जाते हैं; फिर वे शुद्ध संकल्प बनकर उठने लगती हैं। वासनाएँ यदि लोहे के समान हैं, तो सत्संग पारसमणि है। बस ! स्पर्श करते ही वे स्वर्ण हो जाती हैं। बड़े दुष्ट स्वभाव वाले केवल सत्संग से सन्त बन गए। महादुःखितों का दुःख सत्संग से कुछ समय में ही जाता रहा और घोर अन्यायी राजा तथा नराधम लोग सत्पुरुषों के सम्पर्क में आते ही महान् दयावान बन गए। हृदय-परिवर्तन के ऐसे अनूठे उदाहरण भारतीय इतिहास में भरे पड़े हैं, इसीलिए भारतीय मनीषा ने सत्संग को विशेष महत्त्व प्रदान किया है।
+वासनाएँ रूपान्तरित होने लगती हैं :
+(1) कामनापूर्ति से
+(2) सत्पुरुष-दर्शन से
+(3) पौरुष-प्रदर्शन से
+(4) कृतकाम होने से
+= 2
+~ The passage says that when desires 'see' (are exposed to) virtuous people, they are blessed and their form changes, rising as pure resolves. Fulfilment of wishes, display of valour or having one's desires accomplished are not the cause given.
+
+Q 68 | apt | Comprehension
+निर्देश (प्रश्न सं. 66 से 70) : निम्नलिखित गद्यांश के आधार पर दिए गए प्रश्नों के उत्तर दीजिए :
+गद्यांश 3
+सत्संग के बिना मनुष्य अपनी वासनाओं के दुःखों से किसी प्रकार नहीं बच सकता। वासनाएँ भी जब सत्पुरुषों के दर्शन करती हैं, तो वे भी धन्य हो जाती हैं और उनके स्वरूप बदल जाते हैं; फिर वे शुद्ध संकल्प बनकर उठने लगती हैं। वासनाएँ यदि लोहे के समान हैं, तो सत्संग पारसमणि है। बस ! स्पर्श करते ही वे स्वर्ण हो जाती हैं। बड़े दुष्ट स्वभाव वाले केवल सत्संग से सन्त बन गए। महादुःखितों का दुःख सत्संग से कुछ समय में ही जाता रहा और घोर अन्यायी राजा तथा नराधम लोग सत्पुरुषों के सम्पर्क में आते ही महान् दयावान बन गए। हृदय-परिवर्तन के ऐसे अनूठे उदाहरण भारतीय इतिहास में भरे पड़े हैं, इसीलिए भारतीय मनीषा ने सत्संग को विशेष महत्त्व प्रदान किया है।
+यदि सत्संग पारसमणि है, तो वासनाएँ हैं :
+(1) दर्शन
+(2) लौहधातुवत्
+(3) दुःख
+(4) लौहशक्तिवत्
+= 2
+~ The passage says: if desires are like iron, satsang is the philosopher's stone (पारसमणि) that turns them into gold. So desires are 'like the metal iron' (लौहधातुवत्). 'Like iron strength' changes the meaning, and 'sight' or 'sorrow' are not the comparison drawn.
+
+Q 69 | apt | Comprehension
+निर्देश (प्रश्न सं. 66 से 70) : निम्नलिखित गद्यांश के आधार पर दिए गए प्रश्नों के उत्तर दीजिए :
+गद्यांश 3
+सत्संग के बिना मनुष्य अपनी वासनाओं के दुःखों से किसी प्रकार नहीं बच सकता। वासनाएँ भी जब सत्पुरुषों के दर्शन करती हैं, तो वे भी धन्य हो जाती हैं और उनके स्वरूप बदल जाते हैं; फिर वे शुद्ध संकल्प बनकर उठने लगती हैं। वासनाएँ यदि लोहे के समान हैं, तो सत्संग पारसमणि है। बस ! स्पर्श करते ही वे स्वर्ण हो जाती हैं। बड़े दुष्ट स्वभाव वाले केवल सत्संग से सन्त बन गए। महादुःखितों का दुःख सत्संग से कुछ समय में ही जाता रहा और घोर अन्यायी राजा तथा नराधम लोग सत्पुरुषों के सम्पर्क में आते ही महान् दयावान बन गए। हृदय-परिवर्तन के ऐसे अनूठे उदाहरण भारतीय इतिहास में भरे पड़े हैं, इसीलिए भारतीय मनीषा ने सत्संग को विशेष महत्त्व प्रदान किया है।
+दुष्ट स्वभाव वाले लोग सन्त बनते हैं :
+(1) कानन-सेवन से
+(2) सन्तति प्राप्ति से
+(3) गृहत्याग से
+(4) सत्-संगति से
+= 4
+~ The passage states that very wicked people became saints merely through satsang, i.e. good company (सत्-संगति). Living in the forest, having children or renouncing home are not mentioned.
+
+Q 70 | apt | Comprehension
+निर्देश (प्रश्न सं. 66 से 70) : निम्नलिखित गद्यांश के आधार पर दिए गए प्रश्नों के उत्तर दीजिए :
+गद्यांश 3
+सत्संग के बिना मनुष्य अपनी वासनाओं के दुःखों से किसी प्रकार नहीं बच सकता। वासनाएँ भी जब सत्पुरुषों के दर्शन करती हैं, तो वे भी धन्य हो जाती हैं और उनके स्वरूप बदल जाते हैं; फिर वे शुद्ध संकल्प बनकर उठने लगती हैं। वासनाएँ यदि लोहे के समान हैं, तो सत्संग पारसमणि है। बस ! स्पर्श करते ही वे स्वर्ण हो जाती हैं। बड़े दुष्ट स्वभाव वाले केवल सत्संग से सन्त बन गए। महादुःखितों का दुःख सत्संग से कुछ समय में ही जाता रहा और घोर अन्यायी राजा तथा नराधम लोग सत्पुरुषों के सम्पर्क में आते ही महान् दयावान बन गए। हृदय-परिवर्तन के ऐसे अनूठे उदाहरण भारतीय इतिहास में भरे पड़े हैं, इसीलिए भारतीय मनीषा ने सत्संग को विशेष महत्त्व प्रदान किया है।
+महान् दयावान बनने का पंथ प्रशस्त होता है :
+(1) नराधमता और नृशंसता से
+(2) संगर-समाप्ति के पश्चात्
+(3) सत्पुरुषों के सम्पर्क से
+(4) ज्ञानवान बनने से
+= 3
+~ According to the passage, even cruel kings and the vilest men became greatly compassionate as soon as they came in contact with virtuous people (सत्पुरुषों के सम्पर्क से). Cruelty, the end of a war, or acquiring knowledge are not given as the path.
+
+Q 71 | apt | Comprehension
+निर्देश (प्रश्न सं. 71 से 75) : निम्नलिखित गद्यांश के आधार पर दिए गए प्रश्नों के उत्तर दीजिए :
+गद्यांश 4
+जीवन की सफलता का रहस्य समय के सदुपयोग में ही निहित है। चाहे वह निर्धन हो या धनवान, किसान हो या मज़दूर, राजा हो या प्रजा, विद्वान हो या मूर्ख; समय पर सभी का समान अधिकार है। समय की उपयोगिता साधारण-से-साधारण व्यक्ति को भी महान् बना देती है। आज तक जितने भी महान् पुरुष हुए हैं, उनके जीवन की सफलता का रहस्य एकमात्र समय के अमूल्य क्षणों का सदुपयोग ही रहा है। बड़े-से-बड़े संकटों, भयानक-से-भयानक संघर्षों में भी सदैव विजय-वैजयन्ती उनका वरण करती है। आलस्यरहित होकर यथासमय प्रत्येक कार्य को करना ही समय की उपयोगिता है। जो मनुष्य आज का काज कल पर टाल देते हैं, उनका काम कभी पूरा नहीं होता। वे जीवन में सदैव पश्चाताप की आग में जलते रहते हैं, परन्तु जलने से कोई लाभ नहीं होता क्योंकि समय-चूकि पुनि का पछिताने। वे आगे बढ़ने के समय में भी पीछे रहते हैं। बुद्धिमान व्यक्ति अपने अवकाश के क्षणों को भी व्यर्थ नहीं जाने देता।
+जीवन की सफलता का रहस्य निहित है :
+(1) समयान्तरण में
+(2) विषम समय में लड़ने में
+(3) समय के सदुपयोग में
+(4) सामयिक उद्योग में
+= 3
+~ The passage opens: 'The secret of success in life lies in the proper use of time' (समय के सदुपयोग में). The other options use time-related words but are not what the passage says.
+
+Q 72 | apt | Comprehension
+निर्देश (प्रश्न सं. 71 से 75) : निम्नलिखित गद्यांश के आधार पर दिए गए प्रश्नों के उत्तर दीजिए :
+गद्यांश 4
+जीवन की सफलता का रहस्य समय के सदुपयोग में ही निहित है। चाहे वह निर्धन हो या धनवान, किसान हो या मज़दूर, राजा हो या प्रजा, विद्वान हो या मूर्ख; समय पर सभी का समान अधिकार है। समय की उपयोगिता साधारण-से-साधारण व्यक्ति को भी महान् बना देती है। आज तक जितने भी महान् पुरुष हुए हैं, उनके जीवन की सफलता का रहस्य एकमात्र समय के अमूल्य क्षणों का सदुपयोग ही रहा है। बड़े-से-बड़े संकटों, भयानक-से-भयानक संघर्षों में भी सदैव विजय-वैजयन्ती उनका वरण करती है। आलस्यरहित होकर यथासमय प्रत्येक कार्य को करना ही समय की उपयोगिता है। जो मनुष्य आज का काज कल पर टाल देते हैं, उनका काम कभी पूरा नहीं होता। वे जीवन में सदैव पश्चाताप की आग में जलते रहते हैं, परन्तु जलने से कोई लाभ नहीं होता क्योंकि समय-चूकि पुनि का पछिताने। वे आगे बढ़ने के समय में भी पीछे रहते हैं। बुद्धिमान व्यक्ति अपने अवकाश के क्षणों को भी व्यर्थ नहीं जाने देता।
+सभी का समान अधिकार होता है :
+(1) समय पर
+(2) सामयिकता पर
+(3) राष्ट्र पर
+(4) राष्ट्रीय सम्पत्ति पर
+= 1
+~ The passage says that whether rich or poor, farmer or labourer, king or subject, scholar or fool, everyone has an equal right over time (समय पर). Timeliness, the nation or national property are not mentioned.
+
+Q 73 | apt | Comprehension
+निर्देश (प्रश्न सं. 71 से 75) : निम्नलिखित गद्यांश के आधार पर दिए गए प्रश्नों के उत्तर दीजिए :
+गद्यांश 4
+जीवन की सफलता का रहस्य समय के सदुपयोग में ही निहित है। चाहे वह निर्धन हो या धनवान, किसान हो या मज़दूर, राजा हो या प्रजा, विद्वान हो या मूर्ख; समय पर सभी का समान अधिकार है। समय की उपयोगिता साधारण-से-साधारण व्यक्ति को भी महान् बना देती है। आज तक जितने भी महान् पुरुष हुए हैं, उनके जीवन की सफलता का रहस्य एकमात्र समय के अमूल्य क्षणों का सदुपयोग ही रहा है। बड़े-से-बड़े संकटों, भयानक-से-भयानक संघर्षों में भी सदैव विजय-वैजयन्ती उनका वरण करती है। आलस्यरहित होकर यथासमय प्रत्येक कार्य को करना ही समय की उपयोगिता है। जो मनुष्य आज का काज कल पर टाल देते हैं, उनका काम कभी पूरा नहीं होता। वे जीवन में सदैव पश्चाताप की आग में जलते रहते हैं, परन्तु जलने से कोई लाभ नहीं होता क्योंकि समय-चूकि पुनि का पछिताने। वे आगे बढ़ने के समय में भी पीछे रहते हैं। बुद्धिमान व्यक्ति अपने अवकाश के क्षणों को भी व्यर्थ नहीं जाने देता।
+विजय-वैजयन्ती उनका वरण करती है, जो ______ ।
+(1) खुलकर वीरतापूर्वक लड़ते ही रहते हैं
+(2) समय के अमूल्य क्षणों का सदुपयोग करते हैं
+(3) लगातार पढ़ते ही रहते हैं
+(4) प्रमादपूर्वक रहते हैं
+= 2
+~ The passage says that great men's success lay solely in the proper use of the precious moments of time, and that the banner of victory always chooses them even in the greatest crises. Fighting bravely or studying constantly is not the stated reason, and living carelessly (प्रमादपूर्वक) is the opposite.
+
+Q 74 | apt | Comprehension
+निर्देश (प्रश्न सं. 71 से 75) : निम्नलिखित गद्यांश के आधार पर दिए गए प्रश्नों के उत्तर दीजिए :
+गद्यांश 4
+जीवन की सफलता का रहस्य समय के सदुपयोग में ही निहित है। चाहे वह निर्धन हो या धनवान, किसान हो या मज़दूर, राजा हो या प्रजा, विद्वान हो या मूर्ख; समय पर सभी का समान अधिकार है। समय की उपयोगिता साधारण-से-साधारण व्यक्ति को भी महान् बना देती है। आज तक जितने भी महान् पुरुष हुए हैं, उनके जीवन की सफलता का रहस्य एकमात्र समय के अमूल्य क्षणों का सदुपयोग ही रहा है। बड़े-से-बड़े संकटों, भयानक-से-भयानक संघर्षों में भी सदैव विजय-वैजयन्ती उनका वरण करती है। आलस्यरहित होकर यथासमय प्रत्येक कार्य को करना ही समय की उपयोगिता है। जो मनुष्य आज का काज कल पर टाल देते हैं, उनका काम कभी पूरा नहीं होता। वे जीवन में सदैव पश्चाताप की आग में जलते रहते हैं, परन्तु जलने से कोई लाभ नहीं होता क्योंकि समय-चूकि पुनि का पछिताने। वे आगे बढ़ने के समय में भी पीछे रहते हैं। बुद्धिमान व्यक्ति अपने अवकाश के क्षणों को भी व्यर्थ नहीं जाने देता।
+जो समय पर कार्य पूरा नहीं करते, वे ______ ।
+(1) पश्चाताप की अग्नि में जलते हैं
+(2) बड़वानल में जलते हैं
+(3) दावाग्नि में जलते हैं
+(4) समय बीतने पर पछताया नहीं करते
+= 1
+~ Those who put off today's work till tomorrow, says the passage, always burn in the fire of repentance (पश्चाताप की आग). Submarine fire (बड़वानल) and forest fire (दावाग्नि) are word-traps, and option (4) contradicts the passage.
+
+Q 75 | apt | Comprehension
+निर्देश (प्रश्न सं. 71 से 75) : निम्नलिखित गद्यांश के आधार पर दिए गए प्रश्नों के उत्तर दीजिए :
+गद्यांश 4
+जीवन की सफलता का रहस्य समय के सदुपयोग में ही निहित है। चाहे वह निर्धन हो या धनवान, किसान हो या मज़दूर, राजा हो या प्रजा, विद्वान हो या मूर्ख; समय पर सभी का समान अधिकार है। समय की उपयोगिता साधारण-से-साधारण व्यक्ति को भी महान् बना देती है। आज तक जितने भी महान् पुरुष हुए हैं, उनके जीवन की सफलता का रहस्य एकमात्र समय के अमूल्य क्षणों का सदुपयोग ही रहा है। बड़े-से-बड़े संकटों, भयानक-से-भयानक संघर्षों में भी सदैव विजय-वैजयन्ती उनका वरण करती है। आलस्यरहित होकर यथासमय प्रत्येक कार्य को करना ही समय की उपयोगिता है। जो मनुष्य आज का काज कल पर टाल देते हैं, उनका काम कभी पूरा नहीं होता। वे जीवन में सदैव पश्चाताप की आग में जलते रहते हैं, परन्तु जलने से कोई लाभ नहीं होता क्योंकि समय-चूकि पुनि का पछिताने। वे आगे बढ़ने के समय में भी पीछे रहते हैं। बुद्धिमान व्यक्ति अपने अवकाश के क्षणों को भी व्यर्थ नहीं जाने देता।
+अवकाश का समय कौन व्यर्थ नहीं जाने देता ?
+(1) धनवान
+(2) शक्तिमान
+(3) बुद्धिमान
+(4) विशेषज्ञ
+= 3
+~ The last line of the passage says the wise person (बुद्धिमान व्यक्ति) does not let even his moments of leisure go waste. The rich, the powerful and the expert are not mentioned in this context.
+
+Q 76 | apt | Comprehension
+निर्देश (प्रश्न सं. 76 से 80) : निम्नलिखित गद्यांश के आधार पर दिए गए प्रश्नों के उत्तर दीजिए :
+गद्यांश 5
+मानव के व्यक्तित्व का निर्माण करने वाले विभिन्न तत्त्वों में चरित्र का सबसे अधिक महत्त्व है। चरित्र एक ऐसी शक्ति है, जो मानव-जीवन को सफल बनाती है। चरित्र की शक्ति ही आत्मविश्वास और आत्मनिर्भरता उत्पन्न करती है। चरित्र मनुष्य के कार्यकलाप और आचरण-समूह का नाम है। चरित्र रूपी शक्ति के आगे समस्त प्रकार की पाशविक शक्ति नष्ट हो जाती है। चरित्र-शक्ति, विद्या, बुद्धि और सम्पत्ति की शक्ति से भी महान् होती है। इतिहास इस बात का साक्षी है कि कई चक्रवर्ती सम्राट धन, पद, वस्तु और विद्या के स्वामी थे, किन्तु चरित्र के अभाव में अस्तित्वहीन हो गए। तन-मन की पवित्रता, कर्तव्य निर्वाह की भावना, परोपकारिता और समाज सेवा भी चारित्रिक गुणों में आती है। मानव-जीवन की सम्पूर्ण सफलता, यश और गौरव अर्जित करने के लिए यह आवश्यक है कि प्रत्येक व्यक्ति अपने चरित्र को ऊँचा बनाए क्योंकि व्यक्तियों का सामूहिक चरित्र राष्ट्रीय चरित्र के नाम से जाना जाता है।
+मानव के व्यक्तित्व का निर्माण करने वाले विभिन्न तत्त्वों में सबसे अधिक महत्त्व किसका है ?
+(1) धन का
+(2) चरित्र का
+(3) बल का
+(4) विद्या का
+= 2
+~ The first sentence says that among the elements forming human personality, character (चरित्र) is the most important. The passage even says the power of character is greater than that of learning, intellect and wealth, so (1), (3) and (4) are wrong.
+
+Q 77 | apt | Comprehension
+निर्देश (प्रश्न सं. 76 से 80) : निम्नलिखित गद्यांश के आधार पर दिए गए प्रश्नों के उत्तर दीजिए :
+गद्यांश 5
+मानव के व्यक्तित्व का निर्माण करने वाले विभिन्न तत्त्वों में चरित्र का सबसे अधिक महत्त्व है। चरित्र एक ऐसी शक्ति है, जो मानव-जीवन को सफल बनाती है। चरित्र की शक्ति ही आत्मविश्वास और आत्मनिर्भरता उत्पन्न करती है। चरित्र मनुष्य के कार्यकलाप और आचरण-समूह का नाम है। चरित्र रूपी शक्ति के आगे समस्त प्रकार की पाशविक शक्ति नष्ट हो जाती है। चरित्र-शक्ति, विद्या, बुद्धि और सम्पत्ति की शक्ति से भी महान् होती है। इतिहास इस बात का साक्षी है कि कई चक्रवर्ती सम्राट धन, पद, वस्तु और विद्या के स्वामी थे, किन्तु चरित्र के अभाव में अस्तित्वहीन हो गए। तन-मन की पवित्रता, कर्तव्य निर्वाह की भावना, परोपकारिता और समाज सेवा भी चारित्रिक गुणों में आती है। मानव-जीवन की सम्पूर्ण सफलता, यश और गौरव अर्जित करने के लिए यह आवश्यक है कि प्रत्येक व्यक्ति अपने चरित्र को ऊँचा बनाए क्योंकि व्यक्तियों का सामूहिक चरित्र राष्ट्रीय चरित्र के नाम से जाना जाता है।
+चरित्र की शक्ति क्या उत्पन्न करती है ?
+(1) आत्मविश्वास
+(2) अभिमान
+(3) पाशविक शक्ति
+(4) सङ्कोच
+= 1
+~ The passage states that the power of character alone generates self-confidence (आत्मविश्वास) and self-reliance. Brute force is said to be destroyed before character, and pride or hesitation are not mentioned.
+
+Q 78 | apt | Comprehension
+निर्देश (प्रश्न सं. 76 से 80) : निम्नलिखित गद्यांश के आधार पर दिए गए प्रश्नों के उत्तर दीजिए :
+गद्यांश 5
+मानव के व्यक्तित्व का निर्माण करने वाले विभिन्न तत्त्वों में चरित्र का सबसे अधिक महत्त्व है। चरित्र एक ऐसी शक्ति है, जो मानव-जीवन को सफल बनाती है। चरित्र की शक्ति ही आत्मविश्वास और आत्मनिर्भरता उत्पन्न करती है। चरित्र मनुष्य के कार्यकलाप और आचरण-समूह का नाम है। चरित्र रूपी शक्ति के आगे समस्त प्रकार की पाशविक शक्ति नष्ट हो जाती है। चरित्र-शक्ति, विद्या, बुद्धि और सम्पत्ति की शक्ति से भी महान् होती है। इतिहास इस बात का साक्षी है कि कई चक्रवर्ती सम्राट धन, पद, वस्तु और विद्या के स्वामी थे, किन्तु चरित्र के अभाव में अस्तित्वहीन हो गए। तन-मन की पवित्रता, कर्तव्य निर्वाह की भावना, परोपकारिता और समाज सेवा भी चारित्रिक गुणों में आती है। मानव-जीवन की सम्पूर्ण सफलता, यश और गौरव अर्जित करने के लिए यह आवश्यक है कि प्रत्येक व्यक्ति अपने चरित्र को ऊँचा बनाए क्योंकि व्यक्तियों का सामूहिक चरित्र राष्ट्रीय चरित्र के नाम से जाना जाता है।
+पाशविक शक्ति नष्ट हो जाती है :
+(1) चरित की शक्ति के सामने
+(2) उच्चरित शक्ति के सामने
+(3) आचरित शक्ति के सामने
+(4) चरित्र की शक्ति के सामने
+= 4
+~ The passage says all kinds of brute force are destroyed before the power of character (चरित्र रूपी शक्ति). Options (1)–(3) use look-alike words (चरित, उच्चरित, आचरित) that change the meaning.
+
+Q 79 | apt | Comprehension
+निर्देश (प्रश्न सं. 76 से 80) : निम्नलिखित गद्यांश के आधार पर दिए गए प्रश्नों के उत्तर दीजिए :
+गद्यांश 5
+मानव के व्यक्तित्व का निर्माण करने वाले विभिन्न तत्त्वों में चरित्र का सबसे अधिक महत्त्व है। चरित्र एक ऐसी शक्ति है, जो मानव-जीवन को सफल बनाती है। चरित्र की शक्ति ही आत्मविश्वास और आत्मनिर्भरता उत्पन्न करती है। चरित्र मनुष्य के कार्यकलाप और आचरण-समूह का नाम है। चरित्र रूपी शक्ति के आगे समस्त प्रकार की पाशविक शक्ति नष्ट हो जाती है। चरित्र-शक्ति, विद्या, बुद्धि और सम्पत्ति की शक्ति से भी महान् होती है। इतिहास इस बात का साक्षी है कि कई चक्रवर्ती सम्राट धन, पद, वस्तु और विद्या के स्वामी थे, किन्तु चरित्र के अभाव में अस्तित्वहीन हो गए। तन-मन की पवित्रता, कर्तव्य निर्वाह की भावना, परोपकारिता और समाज सेवा भी चारित्रिक गुणों में आती है। मानव-जीवन की सम्पूर्ण सफलता, यश और गौरव अर्जित करने के लिए यह आवश्यक है कि प्रत्येक व्यक्ति अपने चरित्र को ऊँचा बनाए क्योंकि व्यक्तियों का सामूहिक चरित्र राष्ट्रीय चरित्र के नाम से जाना जाता है।
+चरित्र के अभाव में अस्तित्वहीन हो गए :
+(1) चक्रवर्ती सम्राट
+(2) चरित्रवान
+(3) अमानुष
+(4) चरित रचयिता
+= 1
+~ History bears witness, says the passage, that many universal emperors (चक्रवर्ती सम्राट) who owned wealth, rank and learning faded into nothing for want of character. People of character obviously do not fit, and the other options are not mentioned.
+
+Q 80 | apt | Comprehension
+निर्देश (प्रश्न सं. 76 से 80) : निम्नलिखित गद्यांश के आधार पर दिए गए प्रश्नों के उत्तर दीजिए :
+गद्यांश 5
+मानव के व्यक्तित्व का निर्माण करने वाले विभिन्न तत्त्वों में चरित्र का सबसे अधिक महत्त्व है। चरित्र एक ऐसी शक्ति है, जो मानव-जीवन को सफल बनाती है। चरित्र की शक्ति ही आत्मविश्वास और आत्मनिर्भरता उत्पन्न करती है। चरित्र मनुष्य के कार्यकलाप और आचरण-समूह का नाम है। चरित्र रूपी शक्ति के आगे समस्त प्रकार की पाशविक शक्ति नष्ट हो जाती है। चरित्र-शक्ति, विद्या, बुद्धि और सम्पत्ति की शक्ति से भी महान् होती है। इतिहास इस बात का साक्षी है कि कई चक्रवर्ती सम्राट धन, पद, वस्तु और विद्या के स्वामी थे, किन्तु चरित्र के अभाव में अस्तित्वहीन हो गए। तन-मन की पवित्रता, कर्तव्य निर्वाह की भावना, परोपकारिता और समाज सेवा भी चारित्रिक गुणों में आती है। मानव-जीवन की सम्पूर्ण सफलता, यश और गौरव अर्जित करने के लिए यह आवश्यक है कि प्रत्येक व्यक्ति अपने चरित्र को ऊँचा बनाए क्योंकि व्यक्तियों का सामूहिक चरित्र राष्ट्रीय चरित्र के नाम से जाना जाता है।
+व्यक्तियों का सामूहिक चरित्र जाना जाता है :
+(1) अन्तर्राष्ट्रीय चरित्र के नाम से
+(2) राष्ट्रीय चरित्र के नाम से
+(3) दुनियावी चरित्र के नाम से
+(4) वैश्विक चरित्र के नाम से
+= 2
+~ The last sentence says the collective character of individuals is known as national character (राष्ट्रीय चरित्र). International, worldly and global character are not mentioned.
+
+Q 81 | apt | Hindi Language
+'अद्य' का विलोम शब्द है :
+(1) सद्य
+(2) नद्य
+(3) नदी
+(4) मद्य
+= 2
+~ अद्य is Sanskrit for 'today'; MPPSC's key gives नद्य as its opposite, presumably read as न + अद्य ('not today'). सद्य means 'immediately', नदी is 'river' and मद्य is 'liquor', so none of them negates अद्य. The key is debatable, since the usual antonym of अद्य is श्वः ('tomorrow'), which is not among the options.
+
+Q 82 | apt | Hindi Language
+'अध्यारोप' शब्द में कौन-सा उपसर्ग है ?
+(1) अध्
+(2) अधि
+(3) आधि
+(4) अध्य
+= 2
+~ अध्यारोप = अधि + आरोप; the prefix अधि joins आरोप by yan sandhi (इ + आ = या). अध् and अध्य are not prefixes, and आधि is a separate noun (mental anguish), not this prefix.
+
+Q 83 | apt | Hindi Language
+'महाजनी' शब्द में कौन-सा प्रत्यय है ?
+(1) ई
+(2) अनी
+(3) नी
+(4) इ
+= 1
+~ महाजनी = महाजन + ई; the suffix ई forms the abstract noun/adjective 'pertaining to a moneylender (महाजन)'. Splitting it as महाज + नी or महा + जनी is wrong because the root word is महाजन.
+
+Q 84 | apt | Hindi Language
+'भ्रमर' का पर्यायवाची शब्द है :
+(1) चिकुर
+(2) निकर
+(3) द्विरेफ
+(4) खग
+= 3
+~ द्विरेफ ('having two r's', from the two र in भ्रमर) is a classical synonym of भ्रमर, the bumblebee; मधुप, अलि and षट्पद are others. चिकुर means hair, निकर means a heap or group, and खग means a bird.
+
+Q 85 | apt | Hindi Language
+अपनी प्रशंसा करने वाला कहलाता है :
+(1) श्लाघनीय
+(2) आत्मश्लाघ्य
+(3) आत्मश्लाघा
+(4) आत्मश्लाघी
+= 4
+~ One who praises himself is आत्मश्लाघी. आत्मश्लाघा is the act of self-praise (a noun), श्लाघनीय means 'praiseworthy', and आत्मश्लाघ्य is not the agent noun.
+
+Q 86 | apt | Hindi Language
+"सब धान बाईस पसेरी" का सही अर्थ है :
+(1) अच्छे-बुरे सबको एक समान समझना
+(2) ऊँच-नीच न मानना
+(3) छिद्रान्वेषण न करना
+(4) सबसे इक्कीस सिद्ध होना
+= 1
+~ The saying 'all paddy at twenty-two paseri' means selling every grain at the same rate, i.e. treating good and bad alike without discrimination. 'Not believing in high and low' is close but loses the sense of failing to distinguish quality; the other options are unrelated.
+
+Q 87 | apt | Hindi Language
+शुद्ध युग्म का चयन कीजिए :
+(1) पुस्तक का गुण-दोष विवेचन करना – छिद्रान्वेषण
+(2) अहिरावण से जुड़ी घटना – ऐहिक
+(3) नयाचार से सम्बन्धित – नैयायिक
+(4) आकाश में विचरण करने वाला – खेचर
+= 4
+~ खेचर (ख = sky + चर = moving) means one who moves in the sky. Reviewing a book's merits and faults is समीक्षा/आलोचना, whereas छिद्रान्वेषण is fault-finding; ऐहिक means 'of this world'; नैयायिक relates to the Nyaya school/logic, not to protocol (नयाचार).
+
+Q 88 | apt | Hindi Language
+निम्नलिखित में से शुद्ध वर्तनी वाला शब्द है :
+(1) तिवहार
+(2) तेवहार
+(3) त्योहार
+(4) त्यौहार
+= 4
+~ MPPSC's key gives त्यौहार as the correct spelling; तिवहार and तेवहार are clearly wrong. Note that many Hindi grammar guides and dictionaries treat त्योहार as the standard form, so option (3) is also widely regarded as correct and the key is debatable.
+
+Q 89 | apt | Hindi Language
+'दाँत काटी रोटी' का सही अर्थ है :
+(1) हिस्सा-बाँट करवाना
+(2) गहरी दोस्ती
+(3) रोज़ी छीनना
+(4) मुँह का निवाला
+= 2
+~ 'दाँत काटी रोटी' (sharing a bitten roti) is an idiom for very close, intimate friendship. Taking away someone's livelihood is 'मुँह का निवाला छीनना'/'रोज़ी छीनना', and the other options are literal misreadings.
+
+Q 90 | apt | Hindi Language
+निम्नलिखित में से कौन-सा वाक्य शुद्ध है ?
+(1) उसने स्वीकार कर कहा।
+(2) वह इनकार कर चला गया।
+(3) वह मुझसे बात कर चला गया।
+(4) वे कार पर सवार होकर भाग खड़े हुए।
+= 4
+~ MPPSC's key marks (4) 'वे कार पर सवार होकर भाग खड़े हुए।' as correct; the conjunctive 'होकर' with the compound verb 'भाग खड़े हुए' is idiomatic and agrees with the plural subject. In the others the conjunctive form is faulty: one would say 'स्वीकार करके कहा', 'इनकार करके चला गया', 'बात करके चला गया'.
+
+Q 91 | apt | Hindi Language
+'परिव्राजक' शब्द से तात्पर्य है :
+(1) घुमन्तू साधु से
+(2) व्रजवासी से
+(3) व्रजक्षेत्र की परिधि से
+(4) व्रजमाण्डलिक से
+= 1
+~ परिव्राजक (from परि + व्रज्, 'to wander about') denotes a wandering ascetic/mendicant who moves from place to place. The options with व्रज (Braj region) are traps based on the similar-looking root.
+
+Q 92 | apt | Hindi Language
+बेमेल विलोमार्थक शब्द-युग्म छाँटिए :
+(1) अज्ञ – प्रज्ञ
+(2) अलभ्य – दुर्लभ
+(3) अनुग्रह – विग्रह
+(4) अमावस्या – पूर्णिमा
+= 2
+~ अलभ्य (unobtainable) and दुर्लभ (hard to obtain) are near-synonyms, not antonyms, so this pair is the odd one out. अज्ञ–प्रज्ञ (ignorant–wise), अनुग्रह–विग्रह (favour–hostility) and अमावस्या–पूर्णिमा (new moon–full moon) are opposites.
+
+Q 93 | apt | Hindi Language
+निम्नलिखित में से बेमेल शब्द-युग्म छाँटिए :
+(1) अरुण – सूर्य-सारथी
+(2) अक्षर – विष्णु
+(3) केवल्य – विशुद्ध ज्ञान
+(4) कोटि – कोट
+= 4
+~ In (1)–(3) the second word is a meaning of the first: अरुण is the charioteer of the Sun, अक्षर ('imperishable') is an epithet of Vishnu, and कैवल्य means pure knowledge/liberation. कोटि (category; crore) and कोट (fort; coat) are merely similar-sounding words with different meanings, so (4) is the odd pair.
+
+Q 94 | apt | Hindi Language
+'ईषत्' का विलोम शब्द है :
+(1) आलय
+(2) आलम
+(3) अलम्
+(4) आलस्य
+= 3
+~ ईषत् means 'a little, slight'; its opposite is अलम् ('enough, ample'). आलय means abode, आलम means world/state, and आलस्य means laziness – none is an antonym.
+
+Q 95 | apt | Hindi Language
+'आँख' का पर्यायवाची शब्द नहीं है :
+(1) ईक्षण
+(2) दृग
+(3) अम्बक
+(4) मयूख
+= 4
+~ ईक्षण, दृग and अम्बक are all synonyms of आँख (eye). मयूख means a ray of light, so it is not a synonym of eye.
+
+Q 96 | apt | Hindi Language
+'नाट्यशास्त्र (भरतमुनि)' में कितने रसों की चर्चा है ?
+(1) आठ रसों की
+(2) नव रसों की
+(3) दस रसों की
+(4) एकादश रसों की
+= 1
+~ Bharata's Natyashastra names eight rasas (shringara, hasya, karuna, raudra, veera, bhayanaka, bibhatsa, adbhuta). Shanta was added later by commentators to make nine, and vatsalya/bhakti were added later still to make ten or eleven.
+
+Q 97 | apt | Hindi Language
+निम्नलिखित में से शुद्ध शब्द छाँटिए :
+(1) अनाधिकार
+(2) दुरवस्था
+(3) अधिआत्म
+(4) आधीन
+= 2
+~ दुरवस्था (दुर् + अवस्था, 'bad condition') is correctly spelt. The correct forms of the others are अनधिकार (अन् + अधिकार), अध्यात्म (अधि + आत्म, yan sandhi) and अधीन.
+
+Q 98 | apt | Hindi Language
+'प्रोत्साहन' शब्द में कौन-सी सन्धि है ?
+(1) दीर्घ
+(2) वृद्धि
+(3) यण
+(4) गुण
+= 4
+~ प्रोत्साहन = प्र + उत्साहन; अ + उ = ओ, which is guna sandhi. Dirgha would give a long vowel of the same kind, vriddhi gives औ, and yan replaces इ/उ with य/व – none applies here.
+
+Q 99 | apt | Hindi Language
+"सुबरन को ढूँढ़त फिरत, कवि, व्यभिचारी, चोर" में श्लिष्ट शब्द है :
+(1) सुबरन
+(2) कवि
+(3) व्यभिचारी
+(4) चोर
+= 1
+~ सुबरन carries three meanings at once (shlesha): for the poet it means good letters/words (सु-वर्ण), for the lecher a fair complexion (सुंदर रंग-रूप), and for the thief gold (सुवर्ण). The other words have a single meaning; they are the three seekers.
+
+Q 100 | apt | Hindi Language
+'वज्रदेह' में कौन-सा समास है ?
+(1) द्वन्द्व
+(2) बहुव्रीहि
+(3) तत्पुरुष
+(4) अव्ययीभाव
+= 2
+~ MPPSC takes वज्रदेह as 'वज्र के समान देह है जिसकी' (one whose body is like a thunderbolt, i.e. Hanuman) – a bahuvrihi, since the compound points to a third person. Read simply as 'a body like vajra' it would be karmadharaya (a type of tatpurusha), but in the epithet sense the key's bahuvrihi is standard. It is not dvandva or avyayibhava.
+

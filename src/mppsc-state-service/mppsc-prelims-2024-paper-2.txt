@@ -1,0 +1,1064 @@
+# MPPSC State Service Preliminary Exam 2024, held 30 June 2024, Paper II General Aptitude Test, Set A (MPPSC's own booklet, 100 questions); answers: MPPSC's final answer key dated 19 July 2024
+
+Q 1 | apt | Reasoning & Mental Ability
+In a row of girls, Rama is 10th to the left of Radha and Radha is 17th from the right end. Sheela is 4th from right of Rama. If Sheela is 10th from the left end, then how many girls are there in the row ?
+(1) 31
+(2) 32
+(3) 30
+(4) 33
+= 2
+~ Sheela is 10th from the left and 4th to the right of Rama, so Rama is 10 − 4 = 6th from the left. Radha is 10 places to the right of Rama, i.e. 16th from the left, and she is 17th from the right. Total = 16 + 17 − 1 = 32. Options 31 or 33 come from forgetting to subtract (or double-subtracting) Radha herself.
+
+Q 2 | apt | Mathematics & Data Interpretation
+Of three numbers, the second number is twice the first and thrice the third. If the average of the three numbers is 44, the largest number is :
+(1) 108
+(2) 22
+(3) 36
+(4) 72
+= 4
+~ Let the first number be x; then the second is 2x and the third is 2x/3. Their sum is 3 × 44 = 132, so x + 2x + 2x/3 = 11x/3 = 132, giving x = 36. The numbers are 36, 72 and 24, so the largest is 72. 36 is only the first number, and 108 is not one of the three.
+
+Q 3 | apt | Mathematics & Data Interpretation
+In a flower bed, there are 23 rose plants in the first row, 21 in the second row, 19 in the third row and 5 rose plants in the last row. The number of rows in the flower bed is :
+(1) 10
+(2) 15
+(3) 17
+(4) 18
+= 1
+~ The plants per row form an AP 23, 21, 19, …, 5 with common difference −2. Number of terms n = (23 − 5)/2 + 1 = 9 + 1 = 10. The larger options ignore that the count drops by 2 each row.
+
+Q 4 | apt | Reasoning & Mental Ability
+In the following number series, find out the wrong number :
+2, 9, 18, 29, 43, 57, 74
+(1) 9
+(2) 43
+(3) 29
+(4) 74
+= 2
+~ The differences should be consecutive odd numbers: +7, +9, +11, +13, +15, +17. So after 29 the next term is 29 + 13 = 42, then 42 + 15 = 57 and 57 + 17 = 74. Hence 43 is wrong; 9, 29 and 74 all fit the pattern.
+
+Q 5 | apt | Reasoning & Mental Ability
+One morning during sunrise, Ravi was standing facing a pole. The shadow of the pole was forming on the left side. Ravi was facing towards :
+(1) South
+(2) North
+(3) East
+(4) West
+= 2
+~ At sunrise the Sun is in the east, so shadows fall towards the west. The shadow is on Ravi's left, so his left hand points west. A person whose left is west is facing north. Facing south would put the shadow on his right.
+
+Q 6 | apt | Reasoning & Mental Ability
+Which of the given answer figure is the correct mirror image of the question figure, when the mirror is held at RP ?
+(See the question figure and answer figures (A)–(D) in the image.)
+(1) Figure (A)
+(2) Figure (B)
+(3) Figure (C)
+(4) Figure (D)
+= 1
+~ The mirror RP is vertical, so left and right are swapped while top and bottom stay the same. The dot moves from the top-right to the top-left corner, the small square shifts to the right with its shaded part in its bottom-right corner, and the V-shaped mark stays below the square. Only figure (A) shows this; (B) and (C) are flipped upside down and (D) keeps the dot on the right.
+! img/m24b-q6.png
+
+Q 7 | apt | Reasoning & Mental Ability
+Which of the following words cannot be formed using the letters of the word 'TRAINING' ?
+(1) GAIN
+(2) RAIN
+(3) RING
+(4) KING
+= 4
+~ TRAINING contains the letters T, R, A, I, N, G (with I and N repeated). GAIN, RAIN and RING use only these letters, but KING needs a K, which is not in TRAINING.
+
+Q 8 | apt | Reasoning & Mental Ability
+Find the missing number :
+(Two circles: the first has 10, 11 in the upper quarters, 6, 9 in the lower quarters and 56 in the centre; the second has 12, 10 in the upper quarters, 7, 8 in the lower quarters and ? in the centre.)
+(1) 44
+(2) 64
+(3) 60
+(4) 54
+= 2
+~ In the first circle, (product of the upper numbers) − (product of the lower numbers) = 10 × 11 − 6 × 9 = 110 − 54 = 56. Applying the same rule to the second circle: 12 × 10 − 7 × 8 = 120 − 56 = 64.
+! img/m24b-q8.png
+
+Q 9 | apt | Reasoning & Mental Ability
+If in a code language, MANAGER = 34, DIRECTOR = 35 and ASSISTANT = 36, then STAFF will be written in the same code language as :
+(1) 14
+(2) 41
+(3) 33
+(4) 23
+= 1
+~ The first digit is the number of vowels and the second the number of consonants: MANAGER has 3 vowels (A, A, E) and 4 consonants → 34; DIRECTOR 3 and 5 → 35; ASSISTANT 3 and 6 → 36. STAFF has 1 vowel (A) and 4 consonants (S, T, F, F) → 14. 41 reverses the order.
+
+Q 10 | apt | Reasoning & Mental Ability
+In a code language, 'ROAM' is written as 'URDP'. How will 'SHAN' be written in the same code language ?
+(1) VKDQ
+(2) VSDI
+(3) VUFK
+(4) GHSP
+= 1
+~ Each letter is shifted three places forward: R→U, O→R, A→D, M→P. Applying +3 to SHAN gives S→V, H→K, A→D, N→Q, i.e. VKDQ.
+
+Q 11 | apt | Mathematics & Data Interpretation
+A person has to touch the top of a tower of 60 feet height. In every second, he climbs 5 feet, but slips down 4 feet. In how many seconds would he touch the top ?
+(1) 56
+(2) 60
+(3) 64
+(4) 65
+= 1
+~ Net gain is 1 foot per second, but once he can reach the top with a 5-foot climb he does not slip back. He needs to reach 60 − 5 = 55 feet first, which takes 55 seconds; in the 56th second he climbs 5 feet to touch 60 feet. The answer 60 wrongly assumes a slip after the final climb.
+
+Q 12 | apt | Reasoning & Mental Ability
+In a month of 30 days, the last day is Saturday. What will be the date on the fourth Tuesday of that month ?
+(1) 20
+(2) 21
+(3) 25
+(4) 26
+= 4
+~ The 30th is a Saturday, so the 26th (four days earlier) is a Tuesday. Going back in steps of 7, the Tuesdays are 5, 12, 19 and 26. The fourth Tuesday is therefore the 26th.
+
+Q 13 | apt | Reasoning & Mental Ability
+If in a certain code language 'bir le nac' means 'green and tasty'; 'pic nac hor' means 'tomato is green', then which of the following is definitely true ?
+(1) 'bir' means 'green'
+(2) 'nac' means 'tomato'
+(3) 'le' means 'tasty'
+(4) 'nac' means 'green'
+= 4
+~ The only word common to both statements is 'green', and the only code common to both is 'nac', so 'nac' means 'green'. The codes for 'and', 'tasty', 'tomato' and 'is' cannot be fixed, so options (1)–(3) are not definitely true.
+
+Q 14 | apt | Reasoning & Mental Ability
+Some cricket players are tennis players. All tennis players are hockey players. Which of the following is definitely true ?
+(1) All cricket players are hockey players.
+(2) Some cricket players are not hockey players.
+(3) Some tennis players are not hockey players.
+(4) Some cricket players are hockey players.
+= 4
+~ The cricket players who are tennis players are also hockey players (since all tennis players are hockey players), so some cricket players are definitely hockey players. Whether all or only some cricket players are hockey players cannot be decided, and (3) contradicts the second statement.
+
+Q 15 | apt | Reasoning & Mental Ability
+In the figure given below, triangle represents doctors, circle represents players and square represents artists. Then what is the number of artists who are players only ?
+(1) 14
+(2) 10
+(3) 4
+(4) 13
+= 1
+~ Artists who are players only lie inside both the square and the circle but outside the triangle. These regions carry 10 and 4, so the answer is 10 + 4 = 14. The region 3 is inside the triangle too (doctors), and 13 is players who are not artists.
+! img/m24b-q15.png
+
+Q 16 | apt | Reasoning & Mental Ability
+Which of the following diagram indicates the best relation between Rose, Flower and Mango ?
+(1) Figure (A)
+(2) Figure (B)
+(3) Figure (C)
+(4) Figure (D)
+= 3
+~ Every rose is a flower, so the Rose circle lies entirely inside the Flower circle. Mango is a fruit, not a flower, and no rose is a mango, so the Mango circle is completely separate. Figure (C) shows exactly this; the other figures show Mango overlapping or inside Flower.
+! img/m24b-q16.png
+
+Q 17 | apt | Mathematics & Data Interpretation
+If × stand for −, ÷ stands for +, + stands for ÷ and − stands for ×, then arrange the following in increasing order :
+1. 15 − 5 ÷ 5 × 20 + 10
+2. 8 ÷ 10 − 3 + 5 × 6
+3. 6 × 2 + 3 ÷ 12 − 3
+4. 3 ÷ 7 − 5 × 10 + 3
+Choose the correct answer from the code given below :
+Code :
+(1) 4, 1, 3, 2
+(2) 2, 4, 3, 1
+(3) 4, 3, 2, 1
+(4) 2, 4, 1, 3
+= 2
+~ After replacing the signs: (1) 15 × 5 + 5 − 20 ÷ 10 = 75 + 5 − 2 = 78; (2) 8 + 10 × 3 ÷ 5 − 6 = 8 + 6 − 6 = 8; (3) 6 − 2 ÷ 3 + 12 × 3 = 6 − 0.67 + 36 ≈ 41.33; (4) 3 + 7 × 5 − 10 ÷ 3 = 38 − 3.33 ≈ 34.67. In increasing order: 8, 34.67, 41.33, 78, i.e. 2, 4, 3, 1.
+
+Q 18 | apt | Mathematics & Data Interpretation
+In a cricket match, five batsmen A, B, C, D and E scored an average of 41 runs. D scored 5 more than E; E scored 8 fewer than A; B scored 5 fewer than D and E combined; B and C scored 117 between them. How many runs did C score ?
+(1) 37
+(2) 85
+(3) 67
+(4) 53
+= 3
+~ Total = 5 × 41 = 205, so A + D + E = 205 − 117 = 88. With A = E + 8 and D = E + 5: 3E + 13 = 88, so E = 25, D = 30, A = 33. Then B = D + E − 5 = 50 and C = 117 − 50 = 67.
+
+Q 19 | apt | Reasoning & Mental Ability
+A printer numbers the pages of a book starting with 1A. If 4S is the last page of the book, then how many pages are in the book ?
+(1) 104
+(2) 98
+(3) 97
+(4) 95
+= 3
+~ The pages run 1A to 1Z (26 pages), 2A to 2Z (26), 3A to 3Z (26), and then 4A to 4S. S is the 19th letter, so the total is 3 × 26 + 19 = 78 + 19 = 97.
+
+Q 20 | apt | Mathematics & Data Interpretation
+In a group of 18 people, 10 read French, 11 read English, while 6 read none of these two. How many of them read both French and English ?
+(1) 6
+(2) 9
+(3) 3
+(4) 4
+= 2
+~ People reading at least one language = 18 − 6 = 12. By n(F ∪ E) = n(F) + n(E) − n(F ∩ E): 12 = 10 + 11 − both, so both = 9.
+
+Q 21 | apt | Reasoning & Mental Ability
+A condition of people or a group that exists, but members of the group consider that undesirable is :
+(1) Rule
+(2) Problem
+(3) Law
+(4) Parameters
+= 2
+~ In problem-solving theory a problem is an existing condition (a gap between what is and what is desired) that the people or group concerned regard as undesirable. Rules and laws are prescribed norms, and parameters only describe the scope of a problem.
+
+Q 22 | apt | Reasoning & Mental Ability
+Which is the last step of the Five-Step Problem Solving model ?
+(1) Problem solving
+(2) Selection of an alternative
+(3) Evaluation of the situation
+(4) Decision-making
+= 3
+~ The five-step model runs: define/identify the problem, analyse it and gather information, generate alternatives, select and implement the best alternative, and finally evaluate the situation (the results). Selection of an alternative and decision-making are intermediate steps, while problem solving is the whole process.
+
+Q 23 | apt | Reasoning & Mental Ability
+The process of identifying and selecting a course of action from two or more courses of action to be taken to solve a problem is called ______.
+(1) problem solving
+(2) appreciative inquiry
+(3) decision-making
+(4) rationalizing the problem
+= 3
+~ Decision-making is defined as choosing one course of action from two or more alternatives. Problem solving is the wider process of which decision-making is a part, and appreciative inquiry is a strengths-based change approach, not a choice among alternatives.
+
+Q 24 | apt | Reasoning & Mental Ability
+Implementation of the solution starts with ______.
+(1) developing an action plan
+(2) determining objectives
+(3) building a plan
+(4) identifying resources
+= 1
+~ Once a solution is chosen, implementation begins by developing an action plan that sets out who will do what, when and with what resources. Determining objectives belongs to the earlier stage of defining the problem, and identifying resources is a part of the action plan itself.
+
+Q 25 | apt | Reasoning & Mental Ability
+An environment in which the participants are free to 'think aloud' is
+(1) Analysing
+(2) Brainstorming
+(3) Discussion
+(4) Debate
+= 2
+~ Brainstorming is a group technique in which participants freely voice ideas ('think aloud') without criticism, to generate as many ideas as possible. Discussion and debate involve evaluating or arguing positions, and analysing is a critical rather than free-flowing activity.
+
+Q 26 | apt | Reasoning & Mental Ability
+Problem parameters do not include
+(1) Who is involved ?
+(2) Who is not involved ?
+(3) What is happening ?
+(4) What the stakes are ?
+= 2
+~ Defining the parameters of a problem means describing what is happening, who is involved and what is at stake. Those who are not involved lie outside the problem's boundaries, so 'Who is not involved?' is not a problem parameter.
+
+Q 27 | apt | Reasoning & Mental Ability
+Routine decisions are ______ in nature.
+(1) Internal
+(2) Constant
+(3) Irrelevant
+(4) Repetitive
+= 4
+~ Routine (programmed) decisions deal with recurring, day-to-day situations and are taken by following set rules or procedures, so they are repetitive in nature. They are not irrelevant, and they may concern internal or external matters.
+
+Q 28 | apt | Reasoning & Mental Ability
+A decision taken by an individual in the organisation is known as ______.
+(1) Individual decision
+(2) Group decision
+(3) Collective decision
+(4) Separate decision
+= 1
+~ A decision made by a single person in an organisation is an individual decision. Group or collective decisions are taken jointly by several members, and 'separate decision' is not a standard category.
+
+Q 29 | apt | Reasoning & Mental Ability
+Attributes of an effective decision maker include
+(1) No judgement
+(2) Risk taking
+(3) Rigidness
+(4) Comprehensiveness
+= 4
+~ MPPSC's key gives comprehensiveness: an effective decision maker looks at the problem as a whole, considers all relevant information and alternatives and their consequences. Lack of judgement and rigidness are clearly undesirable; calculated risk-taking is also often cited as a trait, but the official answer is comprehensiveness.
+
+Q 30 | apt | Reasoning & Mental Ability
+The outcomes of mechanistic decisions are ______.
+(1) known
+(2) unknown
+(3) hidden
+(4) irrelevant
+= 1
+~ Mechanistic (routine, programmed) decisions are made under conditions of certainty using standard procedures, so their outcomes are known in advance. Unknown or uncertain outcomes are typical of non-programmed, analytical or adaptive decisions.
+
+Q 31 | apt | Mathematics & Data Interpretation
+Number 198 is divided into three parts such that 1/2 of the first part, 1/3rd of the second part and 1/4th of the third part shall all be equal. Then the value of the largest part will be :
+(1) 68
+(2) 78
+(3) 88
+(4) 98
+= 3
+~ If first/2 = second/3 = third/4 = k, the parts are 2k, 3k and 4k. Then 9k = 198, so k = 22 and the parts are 44, 66 and 88. The largest part is 88.
+
+Q 32 | apt | Mathematics & Data Interpretation
+Which of the following number is in the list of numbers 5, 11, 17, 23, ... ?
+(1) 179
+(2) 189
+(3) 169
+(4) 159
+= 1
+~ The list is an AP with first term 5 and common difference 6, so every term has the form 6n − 1 (one less than a multiple of 6). 179 = 6 × 30 − 1 fits (it is the 30th term), while 189, 169 and 159 leave remainders 3, 1 and 3 on division by 6.
+
+Q 33 | apt | Mathematics & Data Interpretation
+The number of all three-digit numbers that are divisible by 7 is :
+(1) 127
+(2) 128
+(3) 129
+(4) 130
+= 2
+~ The smallest three-digit multiple of 7 is 105 (7 × 15) and the largest is 994 (7 × 142). The count is 142 − 15 + 1 = 128.
+
+Q 34 | apt | Mathematics & Data Interpretation
+How many 3-digit even numbers can be formed, using the digits 0, 1, 2, 3, 4, 5, if repetition of the digits is allowed :
+(1) 90
+(2) 216
+(3) 75
+(4) 150
+= 1
+~ The hundreds digit can be any of 1–5 (5 ways, as 0 is not allowed), the tens digit any of the 6 digits, and the units digit must be even: 0, 2 or 4 (3 ways). Total = 5 × 6 × 3 = 90. 216 = 6³ ignores both restrictions.
+
+Q 35 | apt | Mathematics & Data Interpretation
+The median of the following data is :
+17, 8, 9, 5, 26, 19, 13, 26, 29
+(1) 13
+(2) 17
+(3) 18
+(4) 19
+= 2
+~ Arranged in order: 5, 8, 9, 13, 17, 19, 26, 26, 29. There are 9 values, so the median is the 5th value, 17. 13 and 19 are the values just before and after it.
+
+Q 36 | apt | Mathematics & Data Interpretation
+The following pie-chart shows the monthly expenses and savings of a family. If the expenditure on the house rent is ₹18,000 per month, then the sum of the expenditure on food and transport is :
+(Pie-chart: Food 30%, Education 12%, Clothes 5%, Transport 8%, Others 10%, Savings 20%, House rent 15%)
+(1) ₹36,000
+(2) ₹45,000
+(3) ₹36,600
+(4) ₹45,600
+= 4
+~ House rent is 15% = ₹18,000, so the total monthly income is 18,000 ÷ 0.15 = ₹1,20,000. Food + transport = 30% + 8% = 38%, and 38% of 1,20,000 = ₹45,600. ₹36,000 is food alone.
+! img/m24b-q36.png
+
+Q 37 | apt | Mathematics & Data Interpretation
+The average of 4 consecutive odd numbers is 18. Then the product of the largest and smallest numbers among them is :
+(1) 187
+(2) 247
+(3) 315
+(4) 391
+= 3
+~ Four consecutive odd numbers with average 18 are symmetric about 18: 15, 17, 19 and 21. The product of the largest and smallest is 21 × 15 = 315.
+
+Q 38 | apt | Mathematics & Data Interpretation
+One card is drawn randomly from a well-shuffled pack of 52 cards. The probability of the drawn card being a face card is :
+(1) 1
+(2) 1/13
+(3) 2/13
+(4) 3/13
+= 4
+~ A pack has 12 face cards (King, Queen and Jack in each of the 4 suits). Probability = 12/52 = 3/13. 1/13 would be the chance of one particular rank, e.g. a king.
+
+Q 39 | apt | Mathematics & Data Interpretation
+A man has ₹ 9,000 to invest. He invests ₹ 3,500 at 6% per annum simple interest and ₹ 3,000 at 5% per annum simple interest. In order to have a yearly income of ₹ 450, at what rate must he invest the remaining amount ?
+(1) 3·6% per annum
+(2) 3·5% per annum
+(3) 3·8% per annum
+(4) 3·9% per annum
+= 1
+~ Yearly interest so far = 6% of 3,500 + 5% of 3,000 = 210 + 150 = ₹360. He needs ₹90 more from the remaining 9,000 − 6,500 = ₹2,500. Rate = 90/2,500 × 100 = 3.6% per annum.
+
+Q 40 | apt | Mathematics & Data Interpretation
+If a number 5a108 is completely divisible by 11, then the value of 'a' will be :
+(1) 1
+(2) 2
+(3) 3
+(4) 4
+= 3
+~ For divisibility by 11, the difference between the sums of alternate digits must be 0 or a multiple of 11. Digits at odd places (from the right): 8 + 1 + 5 = 14; at even places: 0 + a = a. So 14 − a must be 0 or 11, giving a = 3 (a single digit). Check: 53108 = 11 × 4828.
+
+Q 41 | apt | Comprehension
+Passage I
+Light pollution is one of the most rapidly growing threats to our environment. The resultant increase of brightness of the night sky is not only damaging our view of the starry sky, but is altering our perception of dark and moonlit nights and even our physical and mental health. It is only recently that these effects of outdoor lighting have been recognised. Light pollution also indicates wasted energy, since upward directed light does not usually provide useful or intended illumination. Dealing with light pollution and its adverse effects is a complex issue with potential conflicts of interest between the utility providers, environmentalists, astronomers, the lighting industry and various governmental agencies.
+Satellite images looking down at the Earth at night have been available since the early 1970s. They measure the light beamed upwards from sources on the Earth's surface but do not give any direct information about the effects of this light pollution on the night sky brightness, as observed by humans on the surface of the Earth, or about its impact on the visibility.
+These effects may be calculated by including a physical model of the effects of scattering of light by air molecules and other small particles. Maps that show this calculated sky brightness have now been prepared for the entire world and provide a vivid record of growth of light pollution in both developed urban areas and densely populated areas.
+
+Which one of the following is not involved in the potential conflict of interests ?
+(1) Environmentalists
+(2) Satellite image providers
+(3) Lighting industry
+(4) Government agencies
+= 2
+~ The passage lists the parties to the potential conflict as utility providers, environmentalists, astronomers, the lighting industry and various governmental agencies. Satellite images are mentioned only as a source of data, and their providers are not named among the conflicting interests.
+
+Q 42 | apt | Comprehension
+Passage I
+Light pollution is one of the most rapidly growing threats to our environment. The resultant increase of brightness of the night sky is not only damaging our view of the starry sky, but is altering our perception of dark and moonlit nights and even our physical and mental health. It is only recently that these effects of outdoor lighting have been recognised. Light pollution also indicates wasted energy, since upward directed light does not usually provide useful or intended illumination. Dealing with light pollution and its adverse effects is a complex issue with potential conflicts of interest between the utility providers, environmentalists, astronomers, the lighting industry and various governmental agencies.
+Satellite images looking down at the Earth at night have been available since the early 1970s. They measure the light beamed upwards from sources on the Earth's surface but do not give any direct information about the effects of this light pollution on the night sky brightness, as observed by humans on the surface of the Earth, or about its impact on the visibility.
+These effects may be calculated by including a physical model of the effects of scattering of light by air molecules and other small particles. Maps that show this calculated sky brightness have now been prepared for the entire world and provide a vivid record of growth of light pollution in both developed urban areas and densely populated areas.
+
+Why is light pollution called a wasted energy ?
+(1) Because light pollution damages our perception of the dark.
+(2) Most pollutions are wasteful.
+(3) Because upward directed light which causes light pollution does not provide the intended illumination.
+(4) Because light pollution is wasting our power of visibility.
+= 3
+~ The passage says light pollution indicates wasted energy 'since upward directed light does not usually provide useful or intended illumination'. Option (1) is a separate harmful effect mentioned in the passage, not the reason it is called wasted energy, and (2) and (4) are not stated.
+
+Q 43 | apt | Comprehension
+Passage I
+Light pollution is one of the most rapidly growing threats to our environment. The resultant increase of brightness of the night sky is not only damaging our view of the starry sky, but is altering our perception of dark and moonlit nights and even our physical and mental health. It is only recently that these effects of outdoor lighting have been recognised. Light pollution also indicates wasted energy, since upward directed light does not usually provide useful or intended illumination. Dealing with light pollution and its adverse effects is a complex issue with potential conflicts of interest between the utility providers, environmentalists, astronomers, the lighting industry and various governmental agencies.
+Satellite images looking down at the Earth at night have been available since the early 1970s. They measure the light beamed upwards from sources on the Earth's surface but do not give any direct information about the effects of this light pollution on the night sky brightness, as observed by humans on the surface of the Earth, or about its impact on the visibility.
+These effects may be calculated by including a physical model of the effects of scattering of light by air molecules and other small particles. Maps that show this calculated sky brightness have now been prepared for the entire world and provide a vivid record of growth of light pollution in both developed urban areas and densely populated areas.
+
+Which of the following information are the maps showing sky brightness additionally furnishing ?
+(1) Effect of light pollution on the night sky
+(2) Scattering of light by air molecules
+(3) Growth of light pollution in developed urban areas and densely populated areas
+(4) Light beamed upward from the Earth's surface
+= 3
+~ The last sentence says the maps of calculated sky brightness 'provide a vivid record of growth of light pollution in both developed urban areas and densely populated areas'. Scattering by air molecules is part of the model used to calculate them, and light beamed upward is what satellite images measure.
+
+Q 44 | apt | Comprehension
+Passage I
+Light pollution is one of the most rapidly growing threats to our environment. The resultant increase of brightness of the night sky is not only damaging our view of the starry sky, but is altering our perception of dark and moonlit nights and even our physical and mental health. It is only recently that these effects of outdoor lighting have been recognised. Light pollution also indicates wasted energy, since upward directed light does not usually provide useful or intended illumination. Dealing with light pollution and its adverse effects is a complex issue with potential conflicts of interest between the utility providers, environmentalists, astronomers, the lighting industry and various governmental agencies.
+Satellite images looking down at the Earth at night have been available since the early 1970s. They measure the light beamed upwards from sources on the Earth's surface but do not give any direct information about the effects of this light pollution on the night sky brightness, as observed by humans on the surface of the Earth, or about its impact on the visibility.
+These effects may be calculated by including a physical model of the effects of scattering of light by air molecules and other small particles. Maps that show this calculated sky brightness have now been prepared for the entire world and provide a vivid record of growth of light pollution in both developed urban areas and densely populated areas.
+
+What according to the passage is rapidly threatening our environment ?
+(1) Light pollution
+(2) Maps
+(3) Satellite images
+(4) Stars in the sky
+= 1
+~ The opening sentence states that light pollution is one of the most rapidly growing threats to our environment. Maps and satellite images are tools for studying it, and the stars are what it hides.
+
+Q 45 | apt | Comprehension
+Passage I
+Light pollution is one of the most rapidly growing threats to our environment. The resultant increase of brightness of the night sky is not only damaging our view of the starry sky, but is altering our perception of dark and moonlit nights and even our physical and mental health. It is only recently that these effects of outdoor lighting have been recognised. Light pollution also indicates wasted energy, since upward directed light does not usually provide useful or intended illumination. Dealing with light pollution and its adverse effects is a complex issue with potential conflicts of interest between the utility providers, environmentalists, astronomers, the lighting industry and various governmental agencies.
+Satellite images looking down at the Earth at night have been available since the early 1970s. They measure the light beamed upwards from sources on the Earth's surface but do not give any direct information about the effects of this light pollution on the night sky brightness, as observed by humans on the surface of the Earth, or about its impact on the visibility.
+These effects may be calculated by including a physical model of the effects of scattering of light by air molecules and other small particles. Maps that show this calculated sky brightness have now been prepared for the entire world and provide a vivid record of growth of light pollution in both developed urban areas and densely populated areas.
+
+What is damaging our view of the starry sky ?
+(1) Increasing darkness of the sky
+(2) Increasing brightness of the night sky
+(3) Increasing water pollution
+(4) Increasing mental inertia
+= 2
+~ The passage says 'the resultant increase of brightness of the night sky is not only damaging our view of the starry sky'. Darkness is the opposite of the problem, and water pollution and mental inertia are not mentioned.
+
+Q 46 | apt | Comprehension
+Passage II
+We must have these four sorts of ideas. We must have friendship for all; we must be merciful towards those that are in misery; when people are happy, we ought to be happy and to the wicked we must be indifferent. So with all subjects that come before us. If the subject is a good one, we shall feel friendly towards it, if the subject of thought is one that is miserable, we must be merciful towards it. If it is good, we must be glad; if it is evil, we must be indifferent. These attitudes of the mind towards the different subjects that come before it, will make the mind peaceful. Most of our difficulties in our daily lives come from being unable to hold our mind in this way. For instance, if a man does evil to us, instantly we want to react evil, and every reaction of evil shows that we are not able to hold the chitta down; it comes out in waves towards the object, and we lose our power. It is not that we lose by thus restraining ourselves; we are gaining infinitely more than we suspect. Each time we suppress hatred, or a feeling of anger, it is so much good energy stored up in our favour; that piece of energy will be converted into the higher powers.
+
+What kind of attitude should one have towards an evil subject ?
+(1) Indifferent
+(2) Negative
+(3) Friendly
+(4) Merciful
+= 1
+~ The passage says 'to the wicked we must be indifferent' and 'if it is evil, we must be indifferent'. Friendliness is for good subjects and mercy for miserable ones; a negative attitude is never recommended.
+
+Q 47 | apt | Comprehension
+Passage II
+We must have these four sorts of ideas. We must have friendship for all; we must be merciful towards those that are in misery; when people are happy, we ought to be happy and to the wicked we must be indifferent. So with all subjects that come before us. If the subject is a good one, we shall feel friendly towards it, if the subject of thought is one that is miserable, we must be merciful towards it. If it is good, we must be glad; if it is evil, we must be indifferent. These attitudes of the mind towards the different subjects that come before it, will make the mind peaceful. Most of our difficulties in our daily lives come from being unable to hold our mind in this way. For instance, if a man does evil to us, instantly we want to react evil, and every reaction of evil shows that we are not able to hold the chitta down; it comes out in waves towards the object, and we lose our power. It is not that we lose by thus restraining ourselves; we are gaining infinitely more than we suspect. Each time we suppress hatred, or a feeling of anger, it is so much good energy stored up in our favour; that piece of energy will be converted into the higher powers.
+
+Identify which one of the following ideas does the author not want us to have.
+(1) We must be merciful towards people in misery.
+(2) We must have friendship for all.
+(3) We ought to be happy towards unhappy people.
+(4) We must be indifferent to the wicked.
+= 3
+~ The author asks for friendship for all, mercy towards those in misery, happiness when people are happy and indifference to the wicked. Being happy towards unhappy people is not one of these; towards them we should be merciful.
+
+Q 48 | apt | Comprehension
+Passage II
+We must have these four sorts of ideas. We must have friendship for all; we must be merciful towards those that are in misery; when people are happy, we ought to be happy and to the wicked we must be indifferent. So with all subjects that come before us. If the subject is a good one, we shall feel friendly towards it, if the subject of thought is one that is miserable, we must be merciful towards it. If it is good, we must be glad; if it is evil, we must be indifferent. These attitudes of the mind towards the different subjects that come before it, will make the mind peaceful. Most of our difficulties in our daily lives come from being unable to hold our mind in this way. For instance, if a man does evil to us, instantly we want to react evil, and every reaction of evil shows that we are not able to hold the chitta down; it comes out in waves towards the object, and we lose our power. It is not that we lose by thus restraining ourselves; we are gaining infinitely more than we suspect. Each time we suppress hatred, or a feeling of anger, it is so much good energy stored up in our favour; that piece of energy will be converted into the higher powers.
+
+What follows when we suppress hatred or a feeling of anger ?
+(1) It comes out in waves towards the object.
+(2) We lose our power.
+(3) Good energy is stored up in our favour.
+(4) None of the above
+= 3
+~ The passage says 'each time we suppress hatred, or a feeling of anger, it is so much good energy stored up in our favour'. Coming out in waves and losing power happen when we react with evil, not when we restrain ourselves.
+
+Q 49 | apt | Comprehension
+Passage II
+We must have these four sorts of ideas. We must have friendship for all; we must be merciful towards those that are in misery; when people are happy, we ought to be happy and to the wicked we must be indifferent. So with all subjects that come before us. If the subject is a good one, we shall feel friendly towards it, if the subject of thought is one that is miserable, we must be merciful towards it. If it is good, we must be glad; if it is evil, we must be indifferent. These attitudes of the mind towards the different subjects that come before it, will make the mind peaceful. Most of our difficulties in our daily lives come from being unable to hold our mind in this way. For instance, if a man does evil to us, instantly we want to react evil, and every reaction of evil shows that we are not able to hold the chitta down; it comes out in waves towards the object, and we lose our power. It is not that we lose by thus restraining ourselves; we are gaining infinitely more than we suspect. Each time we suppress hatred, or a feeling of anger, it is so much good energy stored up in our favour; that piece of energy will be converted into the higher powers.
+
+Which of the following statements is not true with reference to this passage ?
+(1) Each time we suppress hatred, we see so much good energy stored up in our favour.
+(2) We must be merciful towards the miserable ones.
+(3) Every reaction as hatred or evil leads to loss of mind.
+(4) If a man does evil to us we should react in the form of hatred.
+= 4
+~ The author's point is that reacting to evil with evil shows we cannot hold the chitta down and makes us lose our power, so reacting with hatred is exactly what we should not do. Statements (1) and (2) are stated directly, and (3) loosely reflects the idea that every evil reaction means losing control of the mind.
+
+Q 50 | apt | Comprehension
+Passage II
+We must have these four sorts of ideas. We must have friendship for all; we must be merciful towards those that are in misery; when people are happy, we ought to be happy and to the wicked we must be indifferent. So with all subjects that come before us. If the subject is a good one, we shall feel friendly towards it, if the subject of thought is one that is miserable, we must be merciful towards it. If it is good, we must be glad; if it is evil, we must be indifferent. These attitudes of the mind towards the different subjects that come before it, will make the mind peaceful. Most of our difficulties in our daily lives come from being unable to hold our mind in this way. For instance, if a man does evil to us, instantly we want to react evil, and every reaction of evil shows that we are not able to hold the chitta down; it comes out in waves towards the object, and we lose our power. It is not that we lose by thus restraining ourselves; we are gaining infinitely more than we suspect. Each time we suppress hatred, or a feeling of anger, it is so much good energy stored up in our favour; that piece of energy will be converted into the higher powers.
+
+How should we treat a miserable subject ?
+(1) Show anger
+(2) Be indifferent
+(3) Be merciful
+(4) Express hatred
+= 3
+~ The passage says 'if the subject of thought is one that is miserable, we must be merciful towards it'. Indifference is reserved for evil subjects, and anger or hatred are never recommended.
+
+Q 51 | apt | Comprehension
+Which of the following organisational communication is not defined by the organisation's structural hierarchy ?
+1. Formal communication
+2. Informal communication
+Choose the correct answer from the code given below :
+Code :
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 2
+~ Formal communication flows through official channels laid down by the organisation's hierarchy (upward, downward, horizontal). Informal communication (the 'grapevine') arises from personal relationships and is not defined by the structural hierarchy, so only 2 is correct.
+
+Q 52 | apt | Comprehension
+Which of the following is an example of the non-verbal component of communication ?
+1. What you say ?
+2. How you say ?
+Choose the correct answer from the code given below :
+Code :
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 2
+~ 'What you say' is the content – the words themselves – and is the verbal component. 'How you say it' (tone, pitch, facial expression, gestures, body language) is the non-verbal component, so only 2 is correct.
+
+Q 53 | apt | Comprehension
+With reference to effective persuasion skill, which of the following statements is/are correct ?
+1. It starts with stating the importance of following a course of action and the likely benefits.
+2. It starts with stating the pros and cons of following a course of action.
+Choose the correct answer from the code given below :
+Code :
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 1
+~ Effective persuasion opens by explaining why a course of action matters and what benefits it is likely to bring, so the listener is motivated from the outset. Opening with a balanced list of pros and cons weakens the persuasive appeal, so only 1 is correct.
+
+Q 54 | apt | Comprehension
+Which of the following is not a communication skill ?
+1. Persuasion skill
+2. Speaking skill
+3. Writing skill
+4. Conceptual skill
+Choose the correct answer from the code given below :
+Code :
+(1) 1 only
+(2) 2 only
+(3) 3 only
+(4) 4 only
+= 4
+~ Persuading, speaking and writing are all ways of conveying messages to others and are communication skills. Conceptual skill – the ability to see the organisation as a whole and think in abstract terms – is a managerial skill (Katz's classification), not a communication skill.
+
+Q 55 | apt | Comprehension
+With reference to persuasion skill, which of the following statements is/are correct ?
+1. It enables a person to influence others to change their minds.
+2. It enables a person to influence others to change their behaviour.
+Choose the correct answer from the code given below :
+Code :
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 3
+~ Persuasion is the ability to influence other people's attitudes, beliefs and opinions (their minds) as well as their actions (their behaviour). Both statements therefore describe persuasion skill.
+
+Q 56 | apt | Comprehension
+Consider the following events in the communication process and arrange them in chronological order :
+1. Message
+2. Sender
+3. Encoding
+4. Channel
+5. Decoding
+6. Receiver
+7. Feedback
+Choose the correct answer from the code given below :
+Code :
+(1) 1, 2, 3, 4, 5, 6, 7
+(2) 2, 1, 3, 4, 5, 7, 6
+(3) 2, 1, 3, 4, 5, 6, 7
+(4) 1, 2, 4, 3, 5, 6, 7
+= 3
+~ The communication process begins with the sender, who has a message, encodes it into symbols, sends it through a channel; the message is decoded and understood by the receiver, who then gives feedback. This gives 2, 1, 3, 4, 5, 6, 7; option (B) wrongly puts feedback before the receiver.
+
+Q 57 | apt | Comprehension
+The function of communication includes :
+(1) Controlling employee behaviour
+(2) Motivating employees
+(3) Fulfilment of social needs
+(4) All of the above
+= 4
+~ In organisations communication serves four classic functions: control (guiding and regulating employee behaviour), motivation (clarifying goals and giving feedback), emotional expression / fulfilment of social needs, and information for decision-making. All three listed functions are included, so 'All of the above' is correct.
+
+Q 58 | apt | Comprehension
+With reference to organising your content in communication, which of the following statements is/are correct ?
+1. It includes a story that engages the audience.
+2. It includes use of data or other information to help the audience to understand the problem at hand.
+Choose the correct answer from the code given below :
+Code :
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 3
+~ Well-organised content usually combines a narrative (a story that hooks and holds the audience) with supporting evidence (data or other information that helps the audience grasp the problem). Both elements are part of organising content, so both statements are correct.
+
+Q 59 | apt | Comprehension
+Consider the following steps related to practising the skill and arrange them in chronological order :
+1. Know your audience.
+2. Organise your content.
+3. Prepare compelling visuals.
+4. Calm yourself.
+5. Focus on your presentation.
+Choose the correct answer from the code given below :
+Code :
+(1) 5, 4, 3, 2, 1
+(2) 1, 2, 3, 4, 5
+(3) 1, 3, 2, 4, 5
+(4) 2, 1, 3, 4, 5
+= 2
+~ You must first know your audience, because content is shaped for them; then organise the content, and only then prepare visuals that support it. Just before speaking you calm yourself, and finally you focus on delivering the presentation – i.e. 1, 2, 3, 4, 5.
+
+Q 60 | apt | Comprehension
+With reference to practising communication skills, which of the following statements is/are correct ?
+1. Understanding your audience and their needs can help you tailor your message.
+2. Understanding your audience and their needs can help you tailor your subject matter.
+Choose the correct answer from the code given below :
+Code :
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 3
+~ Audience analysis lets a speaker adapt both the message (tone, language, emphasis) and the subject matter (depth, examples, what to include or leave out) to the listeners' needs. Hence both statements are correct.
+
+Q 61 | apt | Comprehension
+निर्देश (प्रश्न संख्या 61 से 65) : दिए गए गद्यांश के आधार पर निम्नलिखित प्रश्नों के उत्तर दीजिए :
+गद्यांश 1
+पिताजी हमें बड़े प्यार से ‘भोलानाथ’ कहकर पुकारा करते। पर असल में हमारा नाम था ‘तारकेश्वरनाथ’। हम भी उनको ‘बाबू जी’ कहकर पुकारा करते और माता को ‘मइयाँ’। जब बाबू जी रामायण का पाठ करते तब हम उनकी बगल में बैठे-बैठे आइने में अपना मुँह निहारा करते थे। पूजा-पाठ कर चुकने के बाद वह राम-राम लिखने लगते। अपनी एक ‘रामनामा बही’ पर हज़ार राम नाम लिखकर वह उसे अपने पाठ करने की पोथी के साथ बाँधकर रख देते। फिर पाँच सौ बार कागज़ के छोटे-छोटे टुकड़ों पर राम नाम लिखकर आटे की गोलियों में लपेटते और उन गोलियों को लेकर गंगा जी की ओर चल पड़ते थे। उस समय भी हम उनके कंधे पर विराजमान रहते थे। जब वह गंगा में एक-एक आटे की गोलियाँ फेंककर मछलियों को खिलाने लगते तब भी हम उनके कंधे पर ही बैठे-बैठे हँसा करते थे। लौटते हुए बीच रास्ते में झुके हुए पेड़ों की डाली पर हमें बिठाकर झूला झुलाते थे। जब हम घर आते तब उनके साथ ही हम भी चौके पर खाने बैठते थे। वह हमें अपने ही हाथ से, फूल के एक कटोरे में गोरस और भात सानकर खिलाते थे। माता-पिता जी के साथ जीवन बहुत ही आनंददायक बीता करता था।
+बाबू जी किसका पाठ किया करते थे ?
+(1) गीता
+(2) रामचरितमानस
+(3) रामायण
+(4) भगवद्गीता
+= 3
+~ The passage says 'जब बाबू जी रामायण का पाठ करते…' – Babu ji used to recite the Ramayana. Ramcharitmanas, Gita and Bhagavad Gita are not mentioned.
+
+Q 62 | apt | Comprehension
+निर्देश (प्रश्न संख्या 61 से 65) : दिए गए गद्यांश के आधार पर निम्नलिखित प्रश्नों के उत्तर दीजिए :
+गद्यांश 1
+पिताजी हमें बड़े प्यार से ‘भोलानाथ’ कहकर पुकारा करते। पर असल में हमारा नाम था ‘तारकेश्वरनाथ’। हम भी उनको ‘बाबू जी’ कहकर पुकारा करते और माता को ‘मइयाँ’। जब बाबू जी रामायण का पाठ करते तब हम उनकी बगल में बैठे-बैठे आइने में अपना मुँह निहारा करते थे। पूजा-पाठ कर चुकने के बाद वह राम-राम लिखने लगते। अपनी एक ‘रामनामा बही’ पर हज़ार राम नाम लिखकर वह उसे अपने पाठ करने की पोथी के साथ बाँधकर रख देते। फिर पाँच सौ बार कागज़ के छोटे-छोटे टुकड़ों पर राम नाम लिखकर आटे की गोलियों में लपेटते और उन गोलियों को लेकर गंगा जी की ओर चल पड़ते थे। उस समय भी हम उनके कंधे पर विराजमान रहते थे। जब वह गंगा में एक-एक आटे की गोलियाँ फेंककर मछलियों को खिलाने लगते तब भी हम उनके कंधे पर ही बैठे-बैठे हँसा करते थे। लौटते हुए बीच रास्ते में झुके हुए पेड़ों की डाली पर हमें बिठाकर झूला झुलाते थे। जब हम घर आते तब उनके साथ ही हम भी चौके पर खाने बैठते थे। वह हमें अपने ही हाथ से, फूल के एक कटोरे में गोरस और भात सानकर खिलाते थे। माता-पिता जी के साथ जीवन बहुत ही आनंददायक बीता करता था।
+बाबू जी आटे की गोलियों का क्या करते थे ?
+(1) स्वयं खाते थे
+(2) मछलियों को खिलाते थे
+(3) ईश्वर को चढ़ाते थे
+(4) भोलानाथ को देते थे
+= 2
+~ Babu ji wrapped slips bearing Ram's name in balls of flour, took them to the Ganga and threw them one by one to feed the fish ('मछलियों को खिलाने लगते'). He did not eat them, offer them to God or give them to Bholanath.
+
+Q 63 | apt | Comprehension
+निर्देश (प्रश्न संख्या 61 से 65) : दिए गए गद्यांश के आधार पर निम्नलिखित प्रश्नों के उत्तर दीजिए :
+गद्यांश 1
+पिताजी हमें बड़े प्यार से ‘भोलानाथ’ कहकर पुकारा करते। पर असल में हमारा नाम था ‘तारकेश्वरनाथ’। हम भी उनको ‘बाबू जी’ कहकर पुकारा करते और माता को ‘मइयाँ’। जब बाबू जी रामायण का पाठ करते तब हम उनकी बगल में बैठे-बैठे आइने में अपना मुँह निहारा करते थे। पूजा-पाठ कर चुकने के बाद वह राम-राम लिखने लगते। अपनी एक ‘रामनामा बही’ पर हज़ार राम नाम लिखकर वह उसे अपने पाठ करने की पोथी के साथ बाँधकर रख देते। फिर पाँच सौ बार कागज़ के छोटे-छोटे टुकड़ों पर राम नाम लिखकर आटे की गोलियों में लपेटते और उन गोलियों को लेकर गंगा जी की ओर चल पड़ते थे। उस समय भी हम उनके कंधे पर विराजमान रहते थे। जब वह गंगा में एक-एक आटे की गोलियाँ फेंककर मछलियों को खिलाने लगते तब भी हम उनके कंधे पर ही बैठे-बैठे हँसा करते थे। लौटते हुए बीच रास्ते में झुके हुए पेड़ों की डाली पर हमें बिठाकर झूला झुलाते थे। जब हम घर आते तब उनके साथ ही हम भी चौके पर खाने बैठते थे। वह हमें अपने ही हाथ से, फूल के एक कटोरे में गोरस और भात सानकर खिलाते थे। माता-पिता जी के साथ जीवन बहुत ही आनंददायक बीता करता था।
+तारकेश्वरनाथ किसका नाम था ?
+(1) भोलानाथ का
+(2) भोलानाथ के पिता का
+(3) भोलानाथ के भाई का
+(4) भोलानाथ के मित्र का
+= 1
+~ The narrator says his father lovingly called him 'Bholanath', but 'पर असल में हमारा नाम था तारकेश्वरनाथ' – his real name was Tarkeshwarnath. So Tarkeshwarnath and Bholanath are the same child; the father was called 'Babu ji'.
+
+Q 64 | apt | Comprehension
+निर्देश (प्रश्न संख्या 61 से 65) : दिए गए गद्यांश के आधार पर निम्नलिखित प्रश्नों के उत्तर दीजिए :
+गद्यांश 1
+पिताजी हमें बड़े प्यार से ‘भोलानाथ’ कहकर पुकारा करते। पर असल में हमारा नाम था ‘तारकेश्वरनाथ’। हम भी उनको ‘बाबू जी’ कहकर पुकारा करते और माता को ‘मइयाँ’। जब बाबू जी रामायण का पाठ करते तब हम उनकी बगल में बैठे-बैठे आइने में अपना मुँह निहारा करते थे। पूजा-पाठ कर चुकने के बाद वह राम-राम लिखने लगते। अपनी एक ‘रामनामा बही’ पर हज़ार राम नाम लिखकर वह उसे अपने पाठ करने की पोथी के साथ बाँधकर रख देते। फिर पाँच सौ बार कागज़ के छोटे-छोटे टुकड़ों पर राम नाम लिखकर आटे की गोलियों में लपेटते और उन गोलियों को लेकर गंगा जी की ओर चल पड़ते थे। उस समय भी हम उनके कंधे पर विराजमान रहते थे। जब वह गंगा में एक-एक आटे की गोलियाँ फेंककर मछलियों को खिलाने लगते तब भी हम उनके कंधे पर ही बैठे-बैठे हँसा करते थे। लौटते हुए बीच रास्ते में झुके हुए पेड़ों की डाली पर हमें बिठाकर झूला झुलाते थे। जब हम घर आते तब उनके साथ ही हम भी चौके पर खाने बैठते थे। वह हमें अपने ही हाथ से, फूल के एक कटोरे में गोरस और भात सानकर खिलाते थे। माता-पिता जी के साथ जीवन बहुत ही आनंददायक बीता करता था।
+बाबू जी रामनामा बही पर कितने राम नाम लिखते थे ?
+(1) सौ
+(2) पाँच सौ
+(3) हज़ार
+(4) एक हज़ार एक सौ
+= 3
+~ The passage states that he wrote Ram's name a thousand times ('हज़ार राम नाम') in his 'Ramnama bahi'. Five hundred is the number of paper slips put into flour balls – the tempting distractor.
+
+Q 65 | apt | Comprehension
+निर्देश (प्रश्न संख्या 61 से 65) : दिए गए गद्यांश के आधार पर निम्नलिखित प्रश्नों के उत्तर दीजिए :
+गद्यांश 1
+पिताजी हमें बड़े प्यार से ‘भोलानाथ’ कहकर पुकारा करते। पर असल में हमारा नाम था ‘तारकेश्वरनाथ’। हम भी उनको ‘बाबू जी’ कहकर पुकारा करते और माता को ‘मइयाँ’। जब बाबू जी रामायण का पाठ करते तब हम उनकी बगल में बैठे-बैठे आइने में अपना मुँह निहारा करते थे। पूजा-पाठ कर चुकने के बाद वह राम-राम लिखने लगते। अपनी एक ‘रामनामा बही’ पर हज़ार राम नाम लिखकर वह उसे अपने पाठ करने की पोथी के साथ बाँधकर रख देते। फिर पाँच सौ बार कागज़ के छोटे-छोटे टुकड़ों पर राम नाम लिखकर आटे की गोलियों में लपेटते और उन गोलियों को लेकर गंगा जी की ओर चल पड़ते थे। उस समय भी हम उनके कंधे पर विराजमान रहते थे। जब वह गंगा में एक-एक आटे की गोलियाँ फेंककर मछलियों को खिलाने लगते तब भी हम उनके कंधे पर ही बैठे-बैठे हँसा करते थे। लौटते हुए बीच रास्ते में झुके हुए पेड़ों की डाली पर हमें बिठाकर झूला झुलाते थे। जब हम घर आते तब उनके साथ ही हम भी चौके पर खाने बैठते थे। वह हमें अपने ही हाथ से, फूल के एक कटोरे में गोरस और भात सानकर खिलाते थे। माता-पिता जी के साथ जीवन बहुत ही आनंददायक बीता करता था।
+भोलानाथ का घर किस नदी के पास था ?
+(1) नर्मदा
+(2) कावेरी
+(3) यमुना
+(4) गंगा
+= 4
+~ Babu ji walked with the flour balls to the Ganga ('गंगा जी की ओर चल पड़ते') and fed the fish there, then returned home on foot, so the house was near the Ganga. No other river is mentioned.
+
+Q 66 | apt | Comprehension
+निर्देश (प्रश्न संख्या 66 से 70) : दिए गए गद्यांश के आधार पर निम्नलिखित प्रश्नों के उत्तर दीजिए :
+गद्यांश 2
+“मनुष्य एक सामाजिक प्राणी है। सम्भवतः वह समाज में अथवा समाज बनाकर, रहना पसंद करता है। इसके लिए वह अपनी व्यक्तिगत इच्छाओं का, एक सीमा तक, नियंत्रण, समाज के हाथ में सौंप देता है, पर जहाँ मनुष्य एक सामाजिक प्राणी है वहाँ वह एक विचार-प्रधान प्राणी भी है। कौन-से अधिकार किस सीमा तक समाज के हाथ में रहें इसका निर्णय भी वह स्वयं इसी विचार-शक्ति के सहारे करता है। चाहे समाज की जो व्यवस्था हो और चाहे जिस सिद्धांत पर उसका संगठन हुआ हो, सत्यासत्य निर्णय और विवेचन की जो शक्ति मनुष्य में है उसे छोड़ते या उस पर किसी दूसरे पक्ष को प्रधानता देने की बात यह कभी स्वीकार न करेगा। समाज को संपूर्ण शक्ति प्रदान करने वाले जितने भी वाद हैं, वे भी एक या कुछ व्यक्तियों के मस्तिष्क की उपज हैं। अप्रतिम प्रतिभाशाली व्यक्ति ही समाज की विशिष्ट धारणाओं या व्यवस्थाओं को जन्म देते हैं। समाज जड़ है; वह स्वयं कुछ नहीं सोच सकता, सोचने वाले अथवा किसी विचारधारा का प्रवर्तन करने वाले कुछ जाग्रत व्यक्ति होते हैं।”
+किसी भी विचारधारा का प्रवर्तन करने वाला व्यक्ति कैसा होता है ?
+(1) सतर्क
+(2) परिश्रमी
+(3) कठोर
+(4) जाग्रत
+= 4
+~ The last sentence says 'सोचने वाले अथवा किसी विचारधारा का प्रवर्तन करने वाले कुछ जाग्रत व्यक्ति होते हैं' – those who originate an ideology are 'jagrat' (awakened) individuals. The other adjectives do not appear in the passage.
+
+Q 67 | apt | Comprehension
+निर्देश (प्रश्न संख्या 66 से 70) : दिए गए गद्यांश के आधार पर निम्नलिखित प्रश्नों के उत्तर दीजिए :
+गद्यांश 2
+“मनुष्य एक सामाजिक प्राणी है। सम्भवतः वह समाज में अथवा समाज बनाकर, रहना पसंद करता है। इसके लिए वह अपनी व्यक्तिगत इच्छाओं का, एक सीमा तक, नियंत्रण, समाज के हाथ में सौंप देता है, पर जहाँ मनुष्य एक सामाजिक प्राणी है वहाँ वह एक विचार-प्रधान प्राणी भी है। कौन-से अधिकार किस सीमा तक समाज के हाथ में रहें इसका निर्णय भी वह स्वयं इसी विचार-शक्ति के सहारे करता है। चाहे समाज की जो व्यवस्था हो और चाहे जिस सिद्धांत पर उसका संगठन हुआ हो, सत्यासत्य निर्णय और विवेचन की जो शक्ति मनुष्य में है उसे छोड़ते या उस पर किसी दूसरे पक्ष को प्रधानता देने की बात यह कभी स्वीकार न करेगा। समाज को संपूर्ण शक्ति प्रदान करने वाले जितने भी वाद हैं, वे भी एक या कुछ व्यक्तियों के मस्तिष्क की उपज हैं। अप्रतिम प्रतिभाशाली व्यक्ति ही समाज की विशिष्ट धारणाओं या व्यवस्थाओं को जन्म देते हैं। समाज जड़ है; वह स्वयं कुछ नहीं सोच सकता, सोचने वाले अथवा किसी विचारधारा का प्रवर्तन करने वाले कुछ जाग्रत व्यक्ति होते हैं।”
+प्रतिभाशाली व्यक्ति क्या-क्या करते हैं ?
+(1) समाज में क्रान्ति को जन्म देते हैं।
+(2) समाज में अपने अधिकारों के लिए लड़ते हैं।
+(3) समाज की विशिष्ट धारणाओं या व्यवस्थाओं को जन्म देते हैं।
+(4) समाज को जड़ बनाते हैं।
+= 3
+~ The passage states 'अप्रतिम प्रतिभाशाली व्यक्ति ही समाज की विशिष्ट धारणाओं या व्यवस्थाओं को जन्म देते हैं'. Revolution and fighting for rights are not mentioned, and society is described as inert by nature, not made so by gifted people.
+
+Q 68 | apt | Comprehension
+निर्देश (प्रश्न संख्या 66 से 70) : दिए गए गद्यांश के आधार पर निम्नलिखित प्रश्नों के उत्तर दीजिए :
+गद्यांश 2
+“मनुष्य एक सामाजिक प्राणी है। सम्भवतः वह समाज में अथवा समाज बनाकर, रहना पसंद करता है। इसके लिए वह अपनी व्यक्तिगत इच्छाओं का, एक सीमा तक, नियंत्रण, समाज के हाथ में सौंप देता है, पर जहाँ मनुष्य एक सामाजिक प्राणी है वहाँ वह एक विचार-प्रधान प्राणी भी है। कौन-से अधिकार किस सीमा तक समाज के हाथ में रहें इसका निर्णय भी वह स्वयं इसी विचार-शक्ति के सहारे करता है। चाहे समाज की जो व्यवस्था हो और चाहे जिस सिद्धांत पर उसका संगठन हुआ हो, सत्यासत्य निर्णय और विवेचन की जो शक्ति मनुष्य में है उसे छोड़ते या उस पर किसी दूसरे पक्ष को प्रधानता देने की बात यह कभी स्वीकार न करेगा। समाज को संपूर्ण शक्ति प्रदान करने वाले जितने भी वाद हैं, वे भी एक या कुछ व्यक्तियों के मस्तिष्क की उपज हैं। अप्रतिम प्रतिभाशाली व्यक्ति ही समाज की विशिष्ट धारणाओं या व्यवस्थाओं को जन्म देते हैं। समाज जड़ है; वह स्वयं कुछ नहीं सोच सकता, सोचने वाले अथवा किसी विचारधारा का प्रवर्तन करने वाले कुछ जाग्रत व्यक्ति होते हैं।”
+मनुष्य एक ________ प्राणी है।
+(1) व्यावहारिक
+(2) सामाजिक
+(3) अहंकारी
+(4) निरंकुश
+= 2
+~ The passage opens with 'मनुष्य एक सामाजिक प्राणी है' – man is a social animal. The other adjectives are not used for man in the passage.
+
+Q 69 | apt | Comprehension
+निर्देश (प्रश्न संख्या 66 से 70) : दिए गए गद्यांश के आधार पर निम्नलिखित प्रश्नों के उत्तर दीजिए :
+गद्यांश 2
+“मनुष्य एक सामाजिक प्राणी है। सम्भवतः वह समाज में अथवा समाज बनाकर, रहना पसंद करता है। इसके लिए वह अपनी व्यक्तिगत इच्छाओं का, एक सीमा तक, नियंत्रण, समाज के हाथ में सौंप देता है, पर जहाँ मनुष्य एक सामाजिक प्राणी है वहाँ वह एक विचार-प्रधान प्राणी भी है। कौन-से अधिकार किस सीमा तक समाज के हाथ में रहें इसका निर्णय भी वह स्वयं इसी विचार-शक्ति के सहारे करता है। चाहे समाज की जो व्यवस्था हो और चाहे जिस सिद्धांत पर उसका संगठन हुआ हो, सत्यासत्य निर्णय और विवेचन की जो शक्ति मनुष्य में है उसे छोड़ते या उस पर किसी दूसरे पक्ष को प्रधानता देने की बात यह कभी स्वीकार न करेगा। समाज को संपूर्ण शक्ति प्रदान करने वाले जितने भी वाद हैं, वे भी एक या कुछ व्यक्तियों के मस्तिष्क की उपज हैं। अप्रतिम प्रतिभाशाली व्यक्ति ही समाज की विशिष्ट धारणाओं या व्यवस्थाओं को जन्म देते हैं। समाज जड़ है; वह स्वयं कुछ नहीं सोच सकता, सोचने वाले अथवा किसी विचारधारा का प्रवर्तन करने वाले कुछ जाग्रत व्यक्ति होते हैं।”
+मनुष्य अपनी व्यक्तिगत इच्छाओं का नियंत्रण किसके हाथों में सौंप देता है ?
+(1) मनुष्य
+(2) राष्ट्र
+(3) बाज़ार
+(4) समाज
+= 4
+~ According to the passage, to live in society man hands over the control of his personal desires, to a certain extent, 'समाज के हाथ में' – to society. Nation and market are not mentioned.
+
+Q 70 | apt | Comprehension
+निर्देश (प्रश्न संख्या 66 से 70) : दिए गए गद्यांश के आधार पर निम्नलिखित प्रश्नों के उत्तर दीजिए :
+गद्यांश 2
+“मनुष्य एक सामाजिक प्राणी है। सम्भवतः वह समाज में अथवा समाज बनाकर, रहना पसंद करता है। इसके लिए वह अपनी व्यक्तिगत इच्छाओं का, एक सीमा तक, नियंत्रण, समाज के हाथ में सौंप देता है, पर जहाँ मनुष्य एक सामाजिक प्राणी है वहाँ वह एक विचार-प्रधान प्राणी भी है। कौन-से अधिकार किस सीमा तक समाज के हाथ में रहें इसका निर्णय भी वह स्वयं इसी विचार-शक्ति के सहारे करता है। चाहे समाज की जो व्यवस्था हो और चाहे जिस सिद्धांत पर उसका संगठन हुआ हो, सत्यासत्य निर्णय और विवेचन की जो शक्ति मनुष्य में है उसे छोड़ते या उस पर किसी दूसरे पक्ष को प्रधानता देने की बात यह कभी स्वीकार न करेगा। समाज को संपूर्ण शक्ति प्रदान करने वाले जितने भी वाद हैं, वे भी एक या कुछ व्यक्तियों के मस्तिष्क की उपज हैं। अप्रतिम प्रतिभाशाली व्यक्ति ही समाज की विशिष्ट धारणाओं या व्यवस्थाओं को जन्म देते हैं। समाज जड़ है; वह स्वयं कुछ नहीं सोच सकता, सोचने वाले अथवा किसी विचारधारा का प्रवर्तन करने वाले कुछ जाग्रत व्यक्ति होते हैं।”
+मनुष्य एक सामाजिक प्राणी है वहाँ वह
+(1) विचार-प्रधान प्राणी भी है।
+(2) बुद्धि-प्रधान प्राणी भी है।
+(3) वाणी-प्रधान प्राणी भी है।
+(4) बल-प्रधान प्राणी भी है।
+= 1
+~ The passage says 'जहाँ मनुष्य एक सामाजिक प्राणी है वहाँ वह एक विचार-प्रधान प्राणी भी है' – man is also a thinking being. 'Buddhi-pradhan' is close in meaning but is not the passage's wording.
+
+Q 71 | apt | Comprehension
+निर्देश (प्रश्न संख्या 71 से 75) : दिए गए गद्यांश के आधार पर निम्नलिखित प्रश्नों के उत्तर दीजिए :
+गद्यांश 3
+भारतेन्दु के गद्य की एक विशेषता यह है कि उसमें जनपदीय शब्द का धड़ल्ले से व्यवहार होता है। उनके कलात्मक गद्य की विशेषता यह है कि उसमें ब्रजभाषा की मिठास है। हिन्दी भाषी क्षेत्र में मैथिली, भोजपुरी, अवधी आदि अनेक जनपदीय बोलियाँ बोली जाती हैं। यहाँ की जातीय भाषा के लिए — उस भाषा के लिए जो विभिन्न जनपदों की शिष्ट भाषा के रूप में विकसित हो — यह आवश्यक था कि वह इन बोलियों के नज़दीक हों, उन शब्दों का व्यवहार करें जो इन बोलियों में सामान्य हैं। ब्रज, अवधी और मैथिली में समृद्ध साहित्य था। आधुनिक हिन्दी साहित्य ने सूर, तुलसी और कबीर की साहित्यिक परम्परा को अपनाया। ब्रज, अवधी और मैथिली के सैकड़ों शब्द भारतेन्दु की रचनाओं में मिलते हैं। भारतेन्दु के समय से अब तक हिन्दी ने इतनी शक्ति से और इतने वेग से प्रगति की, इसका बहुत बड़ा कारण जनपदीय बोलियों तथा पुराने हिन्दी साहित्य से उसका सम्बन्ध है। भारतेन्दु ने गद्य साहित्य को एक नया आयाम दिया एवं साहित्य को जन से जोड़ा।
+निम्नलिखित में से कौन-सी जनपदीय बोली नहीं है ?
+(1) आंग्ल
+(2) मैथिली
+(3) भोजपुरी
+(4) अवधी
+= 1
+~ The passage names Maithili, Bhojpuri and Awadhi as janpadiya (regional) dialects spoken in the Hindi region. 'Angl' means English, a foreign language, not a regional dialect.
+
+Q 72 | apt | Comprehension
+निर्देश (प्रश्न संख्या 71 से 75) : दिए गए गद्यांश के आधार पर निम्नलिखित प्रश्नों के उत्तर दीजिए :
+गद्यांश 3
+भारतेन्दु के गद्य की एक विशेषता यह है कि उसमें जनपदीय शब्द का धड़ल्ले से व्यवहार होता है। उनके कलात्मक गद्य की विशेषता यह है कि उसमें ब्रजभाषा की मिठास है। हिन्दी भाषी क्षेत्र में मैथिली, भोजपुरी, अवधी आदि अनेक जनपदीय बोलियाँ बोली जाती हैं। यहाँ की जातीय भाषा के लिए — उस भाषा के लिए जो विभिन्न जनपदों की शिष्ट भाषा के रूप में विकसित हो — यह आवश्यक था कि वह इन बोलियों के नज़दीक हों, उन शब्दों का व्यवहार करें जो इन बोलियों में सामान्य हैं। ब्रज, अवधी और मैथिली में समृद्ध साहित्य था। आधुनिक हिन्दी साहित्य ने सूर, तुलसी और कबीर की साहित्यिक परम्परा को अपनाया। ब्रज, अवधी और मैथिली के सैकड़ों शब्द भारतेन्दु की रचनाओं में मिलते हैं। भारतेन्दु के समय से अब तक हिन्दी ने इतनी शक्ति से और इतने वेग से प्रगति की, इसका बहुत बड़ा कारण जनपदीय बोलियों तथा पुराने हिन्दी साहित्य से उसका सम्बन्ध है। भारतेन्दु ने गद्य साहित्य को एक नया आयाम दिया एवं साहित्य को जन से जोड़ा।
+सूर, तुलसी और कबीर की साहित्यिक परंपरा को किसने अपनाया ?
+(1) मध्यकालीन हिन्दी साहित्य
+(2) वीरगाथाकालीन हिन्दी साहित्य
+(3) आधुनिक हिन्दी साहित्य
+(4) रीतिकालीन हिन्दी साहित्य
+= 3
+~ The passage says 'आधुनिक हिन्दी साहित्य ने सूर, तुलसी और कबीर की साहित्यिक परम्परा को अपनाया' – modern Hindi literature adopted their tradition. Although Sur, Tulsi and Kabir themselves belong to the medieval (Bhakti) period, the question asks who adopted their tradition.
+
+Q 73 | apt | Comprehension
+निर्देश (प्रश्न संख्या 71 से 75) : दिए गए गद्यांश के आधार पर निम्नलिखित प्रश्नों के उत्तर दीजिए :
+गद्यांश 3
+भारतेन्दु के गद्य की एक विशेषता यह है कि उसमें जनपदीय शब्द का धड़ल्ले से व्यवहार होता है। उनके कलात्मक गद्य की विशेषता यह है कि उसमें ब्रजभाषा की मिठास है। हिन्दी भाषी क्षेत्र में मैथिली, भोजपुरी, अवधी आदि अनेक जनपदीय बोलियाँ बोली जाती हैं। यहाँ की जातीय भाषा के लिए — उस भाषा के लिए जो विभिन्न जनपदों की शिष्ट भाषा के रूप में विकसित हो — यह आवश्यक था कि वह इन बोलियों के नज़दीक हों, उन शब्दों का व्यवहार करें जो इन बोलियों में सामान्य हैं। ब्रज, अवधी और मैथिली में समृद्ध साहित्य था। आधुनिक हिन्दी साहित्य ने सूर, तुलसी और कबीर की साहित्यिक परम्परा को अपनाया। ब्रज, अवधी और मैथिली के सैकड़ों शब्द भारतेन्दु की रचनाओं में मिलते हैं। भारतेन्दु के समय से अब तक हिन्दी ने इतनी शक्ति से और इतने वेग से प्रगति की, इसका बहुत बड़ा कारण जनपदीय बोलियों तथा पुराने हिन्दी साहित्य से उसका सम्बन्ध है। भारतेन्दु ने गद्य साहित्य को एक नया आयाम दिया एवं साहित्य को जन से जोड़ा।
+भारतेन्दु युग से अब तक हिन्दी की प्रगति का क्या कारण है ?
+(1) शिष्ट भाषा के रूप में हिन्दी की प्रगति
+(2) उर्दू से अलगाव
+(3) जनपदीय बोलियों तथा पुराने हिन्दी साहित्य से संबंध
+(4) अवधी भाषा से संबंध
+= 3
+~ The passage says the main reason for Hindi's rapid and powerful progress since Bharatendu is 'जनपदीय बोलियों तथा पुराने हिन्दी साहित्य से उसका सम्बन्ध'. Separation from Urdu is not mentioned, and Awadhi alone is only part of the answer.
+
+Q 74 | apt | Comprehension
+निर्देश (प्रश्न संख्या 71 से 75) : दिए गए गद्यांश के आधार पर निम्नलिखित प्रश्नों के उत्तर दीजिए :
+गद्यांश 3
+भारतेन्दु के गद्य की एक विशेषता यह है कि उसमें जनपदीय शब्द का धड़ल्ले से व्यवहार होता है। उनके कलात्मक गद्य की विशेषता यह है कि उसमें ब्रजभाषा की मिठास है। हिन्दी भाषी क्षेत्र में मैथिली, भोजपुरी, अवधी आदि अनेक जनपदीय बोलियाँ बोली जाती हैं। यहाँ की जातीय भाषा के लिए — उस भाषा के लिए जो विभिन्न जनपदों की शिष्ट भाषा के रूप में विकसित हो — यह आवश्यक था कि वह इन बोलियों के नज़दीक हों, उन शब्दों का व्यवहार करें जो इन बोलियों में सामान्य हैं। ब्रज, अवधी और मैथिली में समृद्ध साहित्य था। आधुनिक हिन्दी साहित्य ने सूर, तुलसी और कबीर की साहित्यिक परम्परा को अपनाया। ब्रज, अवधी और मैथिली के सैकड़ों शब्द भारतेन्दु की रचनाओं में मिलते हैं। भारतेन्दु के समय से अब तक हिन्दी ने इतनी शक्ति से और इतने वेग से प्रगति की, इसका बहुत बड़ा कारण जनपदीय बोलियों तथा पुराने हिन्दी साहित्य से उसका सम्बन्ध है। भारतेन्दु ने गद्य साहित्य को एक नया आयाम दिया एवं साहित्य को जन से जोड़ा।
+भारतेन्दु जी के गद्य में किस भाषा की मिठास है ?
+(1) ब्रजभाषा
+(2) अवधी
+(3) उर्दू
+(4) भोजपुरी
+= 1
+~ The passage states that the hallmark of Bharatendu's artistic prose is 'ब्रजभाषा की मिठास' – the sweetness of Braj Bhasha. Awadhi and Bhojpuri are mentioned only as dialects whose words appear in his work.
+
+Q 75 | apt | Comprehension
+निर्देश (प्रश्न संख्या 71 से 75) : दिए गए गद्यांश के आधार पर निम्नलिखित प्रश्नों के उत्तर दीजिए :
+गद्यांश 3
+भारतेन्दु के गद्य की एक विशेषता यह है कि उसमें जनपदीय शब्द का धड़ल्ले से व्यवहार होता है। उनके कलात्मक गद्य की विशेषता यह है कि उसमें ब्रजभाषा की मिठास है। हिन्दी भाषी क्षेत्र में मैथिली, भोजपुरी, अवधी आदि अनेक जनपदीय बोलियाँ बोली जाती हैं। यहाँ की जातीय भाषा के लिए — उस भाषा के लिए जो विभिन्न जनपदों की शिष्ट भाषा के रूप में विकसित हो — यह आवश्यक था कि वह इन बोलियों के नज़दीक हों, उन शब्दों का व्यवहार करें जो इन बोलियों में सामान्य हैं। ब्रज, अवधी और मैथिली में समृद्ध साहित्य था। आधुनिक हिन्दी साहित्य ने सूर, तुलसी और कबीर की साहित्यिक परम्परा को अपनाया। ब्रज, अवधी और मैथिली के सैकड़ों शब्द भारतेन्दु की रचनाओं में मिलते हैं। भारतेन्दु के समय से अब तक हिन्दी ने इतनी शक्ति से और इतने वेग से प्रगति की, इसका बहुत बड़ा कारण जनपदीय बोलियों तथा पुराने हिन्दी साहित्य से उसका सम्बन्ध है। भारतेन्दु ने गद्य साहित्य को एक नया आयाम दिया एवं साहित्य को जन से जोड़ा।
+विभिन्न जनपदों की शिष्ट भाषा के रूप में विकसित होने वाली भाषा को क्या कहते हैं ?
+(1) जनपदीय भाषा
+(2) जनपदीय बोलियाँ
+(3) जातीय भाषा
+(4) इनमें से कोई नहीं
+= 3
+~ The passage defines 'जातीय भाषा' as 'उस भाषा के लिए जो विभिन्न जनपदों की शिष्ट भाषा के रूप में विकसित हो' – the language that develops as the standard language of various regions. Janpadiya bolis are the regional dialects themselves.
+
+Q 76 | apt | Comprehension
+निर्देश (प्रश्न संख्या 76 से 80) : दिए गए गद्यांश के आधार पर निम्नलिखित प्रश्नों के उत्तर दीजिए :
+गद्यांश 4
+अनंत शक्ति के साथ धीरता, गंभीरता और कोमलता ‘राम’ का प्रधान लक्षण है। यही उनका रामत्व है। अपनी शक्ति की स्वानुभूति ही उस उत्साह का मूल है, जिससे बड़े-बड़े दुःसाध्य कर्म होते हैं। बाल्यावस्था में ही जिस प्रसन्नता के साथ दोनों भाइयों ने घर छोड़ा और विश्वामित्र के साथ बाहर रहकर अस्त्र शिक्षा प्राप्त की तथा विघ्नकारी विकट राक्षसों पर पहले-पहल अपना बल आजमाया, वह उस उल्लासपूर्ण साहस का सूचक है, जिसे ‘उत्साह’ कहते हैं। छोटी अवस्था में ही ऐसे विकट प्रवास के लिए जिनकी धड़क खुलती हमने देखी, उन्हीं को पीछे चौदह वर्ष वन में रहकर अनेक कष्टों का सामना करते हुए जगत को क्षुब्ध करने वाले कुंभकर्ण और रावण जैसे राक्षसों को मारते हुए हम देखते हैं। इस प्रकार जिन परिस्थितियों के बीच वीर जीवन का विकास होता है, उनकी परंपरा का निर्वाह हम क्रम से रामचरित में देखते हैं। राम और लक्ष्मण ये दो अद्वितीय वीर हम उस समय पृथ्वी पर पाते हैं। वीरता की दृष्टि से हम कोई भेद दोनों पात्रों में नहीं कर सकते, पर सीता के स्वयंवर में दोनों भाइयों के स्वभाव में जो पार्थक्य दिखाई पड़ा उसका निर्वाह हम अंत तक पाते हैं। जनक के परिताप वचन पर उग्रता और परशुराम की बातों के उत्तर में जो चपलता हम लक्ष्मण में देखते हैं, उसे हम बराबर अवसर-अवसर पर देखते चले जाते हैं। राम का चरित ही हमारे जीवन का आदर्श है। एक भाई का दूसरे भाई के प्रति प्रेम जीवन की कसौटी है। आज के समय में इसी प्रेम की ज़रूरत समाज को है।
+परशुराम के साथ संवाद के अवसर पर लक्ष्मण में कौन-सा भाव दिखाई पड़ता है ?
+(1) धीरता
+(2) गंभीरता
+(3) विनय
+(4) चपलता
+= 4
+~ The passage mentions 'परशुराम की बातों के उत्तर में जो चपलता हम लक्ष्मण में देखते हैं' – Lakshman showed chapalta (impetuousness) in replying to Parshuram. Composure and gravity are described as qualities of Ram.
+
+Q 77 | apt | Comprehension
+निर्देश (प्रश्न संख्या 76 से 80) : दिए गए गद्यांश के आधार पर निम्नलिखित प्रश्नों के उत्तर दीजिए :
+गद्यांश 4
+अनंत शक्ति के साथ धीरता, गंभीरता और कोमलता ‘राम’ का प्रधान लक्षण है। यही उनका रामत्व है। अपनी शक्ति की स्वानुभूति ही उस उत्साह का मूल है, जिससे बड़े-बड़े दुःसाध्य कर्म होते हैं। बाल्यावस्था में ही जिस प्रसन्नता के साथ दोनों भाइयों ने घर छोड़ा और विश्वामित्र के साथ बाहर रहकर अस्त्र शिक्षा प्राप्त की तथा विघ्नकारी विकट राक्षसों पर पहले-पहल अपना बल आजमाया, वह उस उल्लासपूर्ण साहस का सूचक है, जिसे ‘उत्साह’ कहते हैं। छोटी अवस्था में ही ऐसे विकट प्रवास के लिए जिनकी धड़क खुलती हमने देखी, उन्हीं को पीछे चौदह वर्ष वन में रहकर अनेक कष्टों का सामना करते हुए जगत को क्षुब्ध करने वाले कुंभकर्ण और रावण जैसे राक्षसों को मारते हुए हम देखते हैं। इस प्रकार जिन परिस्थितियों के बीच वीर जीवन का विकास होता है, उनकी परंपरा का निर्वाह हम क्रम से रामचरित में देखते हैं। राम और लक्ष्मण ये दो अद्वितीय वीर हम उस समय पृथ्वी पर पाते हैं। वीरता की दृष्टि से हम कोई भेद दोनों पात्रों में नहीं कर सकते, पर सीता के स्वयंवर में दोनों भाइयों के स्वभाव में जो पार्थक्य दिखाई पड़ा उसका निर्वाह हम अंत तक पाते हैं। जनक के परिताप वचन पर उग्रता और परशुराम की बातों के उत्तर में जो चपलता हम लक्ष्मण में देखते हैं, उसे हम बराबर अवसर-अवसर पर देखते चले जाते हैं। राम का चरित ही हमारे जीवन का आदर्श है। एक भाई का दूसरे भाई के प्रति प्रेम जीवन की कसौटी है। आज के समय में इसी प्रेम की ज़रूरत समाज को है।
+किनके परिताप वचनों पर लक्ष्मण में उग्रता दिखाई पड़ती है ?
+(1) राम
+(2) रावण
+(3) कुंभकर्ण
+(4) जनक
+= 4
+~ The passage says 'जनक के परिताप वचन पर उग्रता' – Lakshman became fierce at Janak's words of lament at Sita's swayamvar. Ravan and Kumbhkarn appear only as demons killed later.
+
+Q 78 | apt | Comprehension
+निर्देश (प्रश्न संख्या 76 से 80) : दिए गए गद्यांश के आधार पर निम्नलिखित प्रश्नों के उत्तर दीजिए :
+गद्यांश 4
+अनंत शक्ति के साथ धीरता, गंभीरता और कोमलता ‘राम’ का प्रधान लक्षण है। यही उनका रामत्व है। अपनी शक्ति की स्वानुभूति ही उस उत्साह का मूल है, जिससे बड़े-बड़े दुःसाध्य कर्म होते हैं। बाल्यावस्था में ही जिस प्रसन्नता के साथ दोनों भाइयों ने घर छोड़ा और विश्वामित्र के साथ बाहर रहकर अस्त्र शिक्षा प्राप्त की तथा विघ्नकारी विकट राक्षसों पर पहले-पहल अपना बल आजमाया, वह उस उल्लासपूर्ण साहस का सूचक है, जिसे ‘उत्साह’ कहते हैं। छोटी अवस्था में ही ऐसे विकट प्रवास के लिए जिनकी धड़क खुलती हमने देखी, उन्हीं को पीछे चौदह वर्ष वन में रहकर अनेक कष्टों का सामना करते हुए जगत को क्षुब्ध करने वाले कुंभकर्ण और रावण जैसे राक्षसों को मारते हुए हम देखते हैं। इस प्रकार जिन परिस्थितियों के बीच वीर जीवन का विकास होता है, उनकी परंपरा का निर्वाह हम क्रम से रामचरित में देखते हैं। राम और लक्ष्मण ये दो अद्वितीय वीर हम उस समय पृथ्वी पर पाते हैं। वीरता की दृष्टि से हम कोई भेद दोनों पात्रों में नहीं कर सकते, पर सीता के स्वयंवर में दोनों भाइयों के स्वभाव में जो पार्थक्य दिखाई पड़ा उसका निर्वाह हम अंत तक पाते हैं। जनक के परिताप वचन पर उग्रता और परशुराम की बातों के उत्तर में जो चपलता हम लक्ष्मण में देखते हैं, उसे हम बराबर अवसर-अवसर पर देखते चले जाते हैं। राम का चरित ही हमारे जीवन का आदर्श है। एक भाई का दूसरे भाई के प्रति प्रेम जीवन की कसौटी है। आज के समय में इसी प्रेम की ज़रूरत समाज को है।
+राम और लक्ष्मण ने बाल्यावस्था में किस ऋषि से अस्त्र शिक्षा प्राप्त की ?
+(1) वशिष्ठ
+(2) संदीपन
+(3) विश्वामित्र
+(4) शांडिल्य
+= 3
+~ The passage says the two brothers left home in childhood and 'विश्वामित्र के साथ बाहर रहकर अस्त्र शिक्षा प्राप्त की'. Vashishtha was the family guru, and Sandipani was Krishna's teacher.
+
+Q 79 | apt | Comprehension
+निर्देश (प्रश्न संख्या 76 से 80) : दिए गए गद्यांश के आधार पर निम्नलिखित प्रश्नों के उत्तर दीजिए :
+गद्यांश 4
+अनंत शक्ति के साथ धीरता, गंभीरता और कोमलता ‘राम’ का प्रधान लक्षण है। यही उनका रामत्व है। अपनी शक्ति की स्वानुभूति ही उस उत्साह का मूल है, जिससे बड़े-बड़े दुःसाध्य कर्म होते हैं। बाल्यावस्था में ही जिस प्रसन्नता के साथ दोनों भाइयों ने घर छोड़ा और विश्वामित्र के साथ बाहर रहकर अस्त्र शिक्षा प्राप्त की तथा विघ्नकारी विकट राक्षसों पर पहले-पहल अपना बल आजमाया, वह उस उल्लासपूर्ण साहस का सूचक है, जिसे ‘उत्साह’ कहते हैं। छोटी अवस्था में ही ऐसे विकट प्रवास के लिए जिनकी धड़क खुलती हमने देखी, उन्हीं को पीछे चौदह वर्ष वन में रहकर अनेक कष्टों का सामना करते हुए जगत को क्षुब्ध करने वाले कुंभकर्ण और रावण जैसे राक्षसों को मारते हुए हम देखते हैं। इस प्रकार जिन परिस्थितियों के बीच वीर जीवन का विकास होता है, उनकी परंपरा का निर्वाह हम क्रम से रामचरित में देखते हैं। राम और लक्ष्मण ये दो अद्वितीय वीर हम उस समय पृथ्वी पर पाते हैं। वीरता की दृष्टि से हम कोई भेद दोनों पात्रों में नहीं कर सकते, पर सीता के स्वयंवर में दोनों भाइयों के स्वभाव में जो पार्थक्य दिखाई पड़ा उसका निर्वाह हम अंत तक पाते हैं। जनक के परिताप वचन पर उग्रता और परशुराम की बातों के उत्तर में जो चपलता हम लक्ष्मण में देखते हैं, उसे हम बराबर अवसर-अवसर पर देखते चले जाते हैं। राम का चरित ही हमारे जीवन का आदर्श है। एक भाई का दूसरे भाई के प्रति प्रेम जीवन की कसौटी है। आज के समय में इसी प्रेम की ज़रूरत समाज को है।
+राम व लक्ष्मण ने जिस उल्लासपूर्ण साहस से पहले-पहल राक्षसों पर अपना बल आजमाया, उसे कह सकते हैं :
+(1) करुणा
+(2) क्रोध
+(3) गर्व
+(4) उत्साह
+= 4
+~ The passage calls this joyful courage 'उस उल्लासपूर्ण साहस का सूचक है, जिसे ‘उत्साह’ कहते हैं' – it is utsah (enthusiasm). Compassion, anger and pride are not used for it.
+
+Q 80 | apt | Comprehension
+निर्देश (प्रश्न संख्या 76 से 80) : दिए गए गद्यांश के आधार पर निम्नलिखित प्रश्नों के उत्तर दीजिए :
+गद्यांश 4
+अनंत शक्ति के साथ धीरता, गंभीरता और कोमलता ‘राम’ का प्रधान लक्षण है। यही उनका रामत्व है। अपनी शक्ति की स्वानुभूति ही उस उत्साह का मूल है, जिससे बड़े-बड़े दुःसाध्य कर्म होते हैं। बाल्यावस्था में ही जिस प्रसन्नता के साथ दोनों भाइयों ने घर छोड़ा और विश्वामित्र के साथ बाहर रहकर अस्त्र शिक्षा प्राप्त की तथा विघ्नकारी विकट राक्षसों पर पहले-पहल अपना बल आजमाया, वह उस उल्लासपूर्ण साहस का सूचक है, जिसे ‘उत्साह’ कहते हैं। छोटी अवस्था में ही ऐसे विकट प्रवास के लिए जिनकी धड़क खुलती हमने देखी, उन्हीं को पीछे चौदह वर्ष वन में रहकर अनेक कष्टों का सामना करते हुए जगत को क्षुब्ध करने वाले कुंभकर्ण और रावण जैसे राक्षसों को मारते हुए हम देखते हैं। इस प्रकार जिन परिस्थितियों के बीच वीर जीवन का विकास होता है, उनकी परंपरा का निर्वाह हम क्रम से रामचरित में देखते हैं। राम और लक्ष्मण ये दो अद्वितीय वीर हम उस समय पृथ्वी पर पाते हैं। वीरता की दृष्टि से हम कोई भेद दोनों पात्रों में नहीं कर सकते, पर सीता के स्वयंवर में दोनों भाइयों के स्वभाव में जो पार्थक्य दिखाई पड़ा उसका निर्वाह हम अंत तक पाते हैं। जनक के परिताप वचन पर उग्रता और परशुराम की बातों के उत्तर में जो चपलता हम लक्ष्मण में देखते हैं, उसे हम बराबर अवसर-अवसर पर देखते चले जाते हैं। राम का चरित ही हमारे जीवन का आदर्श है। एक भाई का दूसरे भाई के प्रति प्रेम जीवन की कसौटी है। आज के समय में इसी प्रेम की ज़रूरत समाज को है।
+जिन परिस्थितियों के बीच वीर जीवन का विकास होता है, उनकी परंपरा का निर्वाह हमें किसके चरित्र में दिखाई पड़ता है ?
+(1) लक्ष्मण के चरित्र में
+(2) राम के चरित्र में
+(3) वशिष्ठ के चरित्र में
+(4) विश्वामित्र के चरित्र में
+= 2
+~ The passage says 'जिन परिस्थितियों के बीच वीर जीवन का विकास होता है, उनकी परंपरा का निर्वाह हम क्रम से रामचरित में देखते हैं' – in the character (charit) of Ram. Lakshman is discussed separately for his contrasting temperament.
+
+Q 81 | apt | Hindi Language
+‘सूर्य’ का पर्यायवाची शब्द है :
+(1) कलानिधि
+(2) किरण
+(3) अर्क
+(4) देवापगा
+= 3
+~ Ark (अर्क) is a synonym of Surya (sun), along with Ravi, Dinkar, Bhaskar etc. Kalanidhi means the moon, kiran is a ray of light, and Devapaga is the Ganga.
+
+Q 82 | apt | Hindi Language
+‘अनुरक्ति’ का विलोम शब्द है :
+(1) आसक्ति
+(2) विरक्ति
+(3) मुक्ति
+(4) प्रेम
+= 2
+~ Anurakti means attachment or affection; its antonym is virakti (detachment). Aasakti and prem are near-synonyms of anurakti, and mukti (liberation) is not its direct opposite.
+
+Q 83 | apt | Hindi Language
+निम्नलिखित में से बेमेल शब्द-युग्म छाँटिए :
+(1) कटक – सोना
+(2) तरणि – सूर्य
+(3) प्रतीप – विपरीत
+(4) लक्ष – उद्देश्य
+= 4
+~ Laksh (लक्ष) means one lakh (100,000); the word meaning 'aim/objective' is lakshya (लक्ष्य), so 'लक्ष – उद्देश्य' is the mismatched pair. Tarani = sun and prateep = opposite are correct meanings. 'कटक' usually means army or bracelet (gold is कनक), so (1) is also questionable, but MPPSC's key gives (4).
+
+Q 84 | apt | Hindi Language
+बेमेल विलोमार्थक शब्द छाँटिए :
+(1) ग्रस्त – मुक्त
+(2) देव – दानव
+(3) नूतन – नवीन
+(4) अवनत – उन्नत
+= 3
+~ Grast–mukt, dev–danav and avanat–unnat are antonym pairs. Nutan and naveen both mean 'new' – they are synonyms, so this pair is the odd one out.
+
+Q 85 | apt | Hindi Language
+‘जिजीविषा’ से तात्पर्य है :
+(1) मोक्ष की इच्छा रखना
+(2) जीवन की इच्छा रखना
+(3) कुछ जानने की इच्छा रखना
+(4) क्षमा करने की क्षमता रखना
+= 2
+~ Jijeevisha means the desire to live (will to live). The desire for liberation is mumukshā, the desire to know is jigyāsā, and the capacity to forgive is kshamāsheelta.
+
+Q 86 | apt | Hindi Language
+किए गए उपकार को मानने वाला कहलाता है :
+(1) उपकारी
+(2) कृतज्ञ
+(3) आदरणीय
+(4) कृतघ्न
+= 2
+~ One who acknowledges a favour done to him is kritagya (grateful). Kritaghna is the opposite – one who forgets a favour – and upkari is one who does a favour.
+
+Q 87 | apt | Hindi Language
+‘पृथ्वी’ का पर्यायवाची शब्द है :
+(1) उर्वी
+(2) तनया
+(3) अर्कजा
+(4) नंदिनी
+= 1
+~ Urvi (उर्वी) is a synonym of Prithvi (earth), along with Dhara, Vasudha, Bhoomi. Tanaya and Nandini mean daughter, and Arkaja (daughter of the sun) is the Yamuna.
+
+Q 88 | apt | Hindi Language
+‘आगामी’ का विलोम शब्द है :
+(1) अगला
+(2) अधिक
+(3) विगत
+(4) आने वाला
+= 3
+~ Aagami means 'coming/forthcoming'; its antonym is vigat (past, gone by). Agla and aane wala are synonyms of aagami.
+
+Q 89 | apt | Hindi Language
+‘अल्पज्ञ’ का विलोम शब्द है :
+(1) वाचाल
+(2) क्रोधी
+(3) बहुज्ञ
+(4) मन्दबुद्धि
+= 3
+~ Alpagya means one with little knowledge; its antonym is bahugya (one who knows much). Mandbuddhi is closer to a synonym, and vachal/krodhi are unrelated.
+
+Q 90 | apt | Hindi Language
+‘इच्छा’ का पर्यायवाची शब्द नहीं है :
+(1) ईहा
+(2) वांछा
+(3) ईप्सा
+(4) उल्लास
+= 4
+~ Iha, vanchha and eepsa all mean desire and are synonyms of ichchha. Ullas means joy or delight, so it is not a synonym of ichchha.
+
+Q 91 | apt | Hindi Language
+‘ईंट से ईंट बजाना’ मुहावरे का अर्थ है :
+(1) नष्ट कर देना
+(2) वीरगति पाना
+(3) नियम के विरुद्ध कार्य करना
+(4) घर तोड़ देना
+= 1
+~ The idiom 'ईंट से ईंट बजाना' means to destroy completely or lay waste. 'घर तोड़ देना' is a literal reading, not the idiomatic meaning.
+
+Q 92 | apt | Hindi Language
+‘प्रतिफल’ में कौन-सा समास है ?
+(1) कर्मधारय समास
+(2) अव्ययीभाव समास
+(3) तत्पुरुष समास
+(4) बहुव्रीहि समास
+= 2
+~ In 'प्रतिफल' the first member is the indeclinable prefix 'प्रति', and compounds whose first member is an avyaya (like प्रतिदिन, प्रत्येक) are classed as Avyayibhav. MPPSC's key gives Avyayibhav; some grammar books treat 'प्रतिफल' (फल के बदले फल) as Tatpurush.
+
+Q 93 | apt | Hindi Language
+निम्नलिखित में से शुद्ध शब्द छाँटिए :
+(1) वाल्मिकी
+(2) वाल्मीकि
+(3) बाल्मीक
+(4) वाल्मीक
+= 2
+~ The correct spelling is 'वाल्मीकि' – with a long ī in the middle (मी) and a short i at the end (कि), from 'वल्मीक' (ant-hill). The other spellings reverse the vowels or drop the final vowel.
+
+Q 94 | apt | Hindi Language
+निम्नलिखित में से शुद्ध वर्तनी छाँटिए :
+(1) आर्शीवाद
+(2) आशीवार्द
+(3) अर्शीवाद
+(4) आशीर्वाद
+= 4
+~ The correct spelling is 'आशीर्वाद' (आशीः + वाद), with the reph (र्) placed on 'वा'. Writing the reph on 'शी' or on 'द' gives the common misspellings in the other options.
+
+Q 95 | apt | Hindi Language
+‘भव’ का अनेकार्थक शब्द नहीं है :
+(1) कुशल
+(2) महादेव
+(3) संसार
+(4) सम्मान
+= 4
+~ 'Bhav' has several meanings: world (sansar), Lord Shiva (Mahadev), birth/existence, and welfare (kushal). 'Samman' (respect) is not one of its meanings.
+
+Q 96 | apt | Hindi Language
+‘जिसके बिना काम न चल सके’ वह शब्द है :
+(1) आवश्यक
+(2) अनमोल
+(3) अपरिहार्य
+(4) अनिर्वचनीय
+= 3
+~ That without which work cannot go on is 'अपरिहार्य' (indispensable). 'Aavashyak' only means necessary, 'anmol' means priceless, and 'anirvachaneeya' means indescribable.
+
+Q 97 | apt | Hindi Language
+निम्नलिखित में से शुद्ध वाक्य छाँटिए :
+(1) ईश्वर के अनेकों रूप हैं।
+(2) मैं अगले साल यहाँ पढ़ता था।
+(3) बाज़ार में भारी-भरकम भीड़ जमा थी।
+(4) मुझे उपर्युक्त शर्तें स्वीकार हैं।
+= 4
+~ (D) is correct. (A) is wrong because 'अनेक' is already plural – it should be 'अनेक रूप'; (B) mixes the future 'अगले साल' with the past 'पढ़ता था'; (C) 'भारी-भरकम' describes a heavy body, not a crowd – 'भारी भीड़' is correct.
+
+Q 98 | apt | Hindi Language
+‘वामांगी’ का पर्यायवाची शब्द है :
+(1) पत्नी
+(2) पृथ्वी
+(3) मयूख
+(4) नदी
+= 1
+~ Vamangi (she who sits on the left side) is a synonym of patni (wife), like ardhangini and bharya. Mayukh means a ray of light; prithvi and nadi are unrelated.
+
+Q 99 | apt | Hindi Language
+‘किसी गलती पर दुःखी होने’ को कहते हैं :
+(1) क्लेश
+(2) पीड़ा
+(3) खेद
+(4) शोक
+= 3
+~ Khed is the sorrow or regret felt over a mistake. Klesh is mental anguish in general, peeda is pain, and shok is grief (as over a death).
+
+Q 100 | apt | Hindi Language
+‘अमिय’ का पर्यायवाची शब्द है :
+(1) अमृत
+(2) गंगा
+(3) अग्नि
+(4) विष्णु
+= 1
+~ Amiya (अमिय) is a tadbhav synonym of amrit (nectar), like sudha, piyush and som. Ganga, agni and Vishnu are unrelated.
+
