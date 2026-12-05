@@ -5943,7 +5943,7 @@ def FAQ_GD(total, npapers):
        'Learn with Anil\'s translation and SSC\'s Hindi-medium paper may word a question differently; Part D (English) stays in English. SSC sets the GD paper in English, '
        'Hindi and 13 regional languages, Telugu included, and a candidate chooses English or Hindi for Part D.'),
       ('Who can apply for SSC GD Constable?',
-       'A Class 10 (matriculation) pass, aged 18 to 23 years on the cut-off date (1 January 2026 for the 2026 exam), with age relaxation of 3 years for OBC and 5 years for SC and ST. '
+       'A Class 10 (matriculation) pass, aged 18 to 23 years on the cut-off date (1 January 2026 for the 2026 exam; SSC will give the date for the 2027 exam in its notification), with age relaxation of 3 years for OBC and 5 years for SC and ST. '
        'The posts are Constable (GD) in the BSF, CISF, CRPF, ITBP, SSB and SSF, Rifleman (GD) in the Assam Rifles and Sepoy in the NCB, at Pay Level 3 (₹21,700 – ₹69,100).'),
       ('Is there an SSC GD mock test?',
        'Yes. Every shift paper here can be taken as a timed mock test with the real 60-minute limit and SSC\'s marking, with the same ₹149 All-in-One Pass that opens every exam on the site.'),
@@ -9742,7 +9742,7 @@ EXAM_CLOCK = {   # exam id: (exam name, date or None, where the date comes from)
   'mpsc-group-c': ('MPSC Maharashtra Group-C Services Combined Preliminary Examination 2026', '2027-01-24', 'MPSC corrigendum of 6 November 2026 (Advt. No. 017/2026): prelims moved from 3 January to 24 January 2027; applications 13 to 27 November 2026.'),
   'ssc-gd': ('SSC GD Constable 2027 computer-based exam', None, "SSC's exam calendar puts the GD 2027 computer-based exam in January–March 2027; the notification, listed for 30 September 2026, was not out as of 15 November 2026."),
   'ssc-cgl': ('SSC CGL 2026 Tier-II', None, 'CGL 2026 Tier-I is being held from 30 September to 30 October 2026; SSC has not announced the Tier-II date yet.'),
-  'rrb-ntpc': ('RRB NTPC 2026 CBT-1 (CEN 06/2026 and 07/2026)', None, 'Applications closed (graduate 8 November, undergraduate 13 November 2026); RRB has not announced the CBT-1 dates yet. One report says the graduate CBT-1 may be in the fourth week of December 2026.'),
+  'rrb-ntpc': ('RRB NTPC 2026 CBT-1 (CEN 06/2026 and 07/2026)', None, 'Applications closed (graduate 8 November, undergraduate 13 November 2026); RRB\'s notice of 12 October 2026 says the graduate CBT-1 is tentatively planned from the fourth week of December 2026; exact dates are not out yet. (The 2026 papers on this page are from the previous cycle, CEN 06/2025 and 07/2025, whose exams were held in 2026.)'),
   'ssc-mts': ('SSC MTS & Havaldar 2026 Computer Based Examination', None, 'SSC Calendar 2026 had the MTS notice on 30 June 2026; it was postponed and SSC has not published the MTS 2026 notice or exam date yet.'),
   'ssc-chsl': ('SSC CHSL 2026 Tier-I computer-based exam', '2026-11-30', 'SSC CHSL 2026 notice (7 September 2026, 2,536 posts): Tier-I is being held from 30 November to 31 December 2026.'),
   'ibps-rrb': ('IBPS RRB Office Assistant (Clerk) Prelims 2026 (CRP RRBs-XV)', '2026-12-06', 'IBPS CRP RRBs-XV schedule: Office Assistant Prelims on 6, 12 and 13 December 2026, Mains on 30 January 2027.'),
