@@ -715,6 +715,31 @@ GD_PAPERS = [
   _gd('g25d20s1', '20 February', 1, '9:00 AM', 'gd-2025-20feb-shift1.txt'),
   _gd('g25d21s1', '21 February', 1, '9:00 AM', 'gd-2025-21feb-shift1.txt'),
   _gd('g25d25s1', '25 February', 1, '9:00 AM', 'gd-2025-25feb-shift1.txt'),
+  # 5 Dec 2026 (Anil chose "SSC GD Shift 2 & 3 papers"): Shifts 2 and 3 of the same 12 days, same source and checks.
+  _gd('g25d06s2', '6 February', 2, '12:00 PM', 'gd-2025-06feb-shift2.txt'),
+  _gd('g25d06s3', '6 February', 3, '3:00 PM', 'gd-2025-06feb-shift3.txt'),
+  _gd('g25d07s2', '7 February', 2, '12:00 PM', 'gd-2025-07feb-shift2.txt'),
+  _gd('g25d07s3', '7 February', 3, '3:00 PM', 'gd-2025-07feb-shift3.txt'),
+  _gd('g25d10s2', '10 February', 2, '12:00 PM', 'gd-2025-10feb-shift2.txt'),
+  _gd('g25d10s3', '10 February', 3, '3:00 PM', 'gd-2025-10feb-shift3.txt'),
+  _gd('g25d11s2', '11 February', 2, '12:00 PM', 'gd-2025-11feb-shift2.txt'),
+  _gd('g25d11s3', '11 February', 3, '3:00 PM', 'gd-2025-11feb-shift3.txt'),
+  _gd('g25d12s2', '12 February', 2, '12:00 PM', 'gd-2025-12feb-shift2.txt'),
+  _gd('g25d12s3', '12 February', 3, '3:00 PM', 'gd-2025-12feb-shift3.txt'),
+  _gd('g25d13s2', '13 February', 2, '12:00 PM', 'gd-2025-13feb-shift2.txt'),
+  _gd('g25d13s3', '13 February', 3, '3:00 PM', 'gd-2025-13feb-shift3.txt'),
+  _gd('g25d17s2', '17 February', 2, '12:00 PM', 'gd-2025-17feb-shift2.txt'),
+  _gd('g25d17s3', '17 February', 3, '3:00 PM', 'gd-2025-17feb-shift3.txt'),
+  _gd('g25d18s2', '18 February', 2, '12:00 PM', 'gd-2025-18feb-shift2.txt'),
+  _gd('g25d18s3', '18 February', 3, '3:00 PM', 'gd-2025-18feb-shift3.txt'),
+  _gd('g25d19s2', '19 February', 2, '12:00 PM', 'gd-2025-19feb-shift2.txt'),
+  _gd('g25d19s3', '19 February', 3, '3:00 PM', 'gd-2025-19feb-shift3.txt'),
+  _gd('g25d20s2', '20 February', 2, '12:00 PM', 'gd-2025-20feb-shift2.txt'),
+  _gd('g25d20s3', '20 February', 3, '3:00 PM', 'gd-2025-20feb-shift3.txt'),
+  _gd('g25d21s2', '21 February', 2, '12:00 PM', 'gd-2025-21feb-shift2.txt'),
+  _gd('g25d21s3', '21 February', 3, '3:00 PM', 'gd-2025-21feb-shift3.txt'),
+  _gd('g25d25s2', '25 February', 2, '12:00 PM', 'gd-2025-25feb-shift2.txt'),
+  _gd('g25d25s3', '25 February', 3, '3:00 PM', 'gd-2025-25feb-shift3.txt'),
 ]
 GD_SUBJECTS = [
   ('rea', 'General Intelligence & Reasoning', 'reasoning', ['Analogy & Classification', 'Series', 'Coding-Decoding', 'Blood Relations & Directions', 'Arrangement & Puzzles', 'Syllogism & Statements', 'Mathematical Operations', 'Non-verbal Reasoning', 'Miscellaneous Reasoning']),
@@ -9021,6 +9046,35 @@ MOCK_PACKS = {
                             + [dict(id=f'mk-si-{i}', name=f'Mock {i}', track='prelims-tests', qn=200, mins=180, live=True, free=(i == 1),
                                     parts=[('ari', 'Arithmetic', ['ari']), ('rea', 'Reasoning & Mental Ability', ['rea']),
                                            ('gs', 'General Studies', ['ih', 'tg', 'soc', 'sci', 'eco', 'geo', 'pol', 'cur'])]) for i in range(1, 12)]),
+  # Anil, 5 Dec 2026: "1 & 2" (SSC GD shift 2-3 papers, and "NTPC/GD mock series"). Named Mission GD and Mission NTPC (same family as
+  # Mission CGL). Every question built on a real SSC GD 2025 / RRB NTPC 2025-26 question from the site's PYQ bank (freshly written, the
+  # explanation names the PYQ); writer + independent blind-checker helper agents. English + Hindi (GD Part D English only).
+  # Ids start with "bk-" (any paid All-in-One Pass holder; no payments-script change). Private source /home/claude/mgd.
+  'ssc-gd': dict(id='bk-gdmk', name='Mission GD', price=149, src='ssc-gd-mocks', dir='ssc-gd-constable', langs='English &amp; Hindi',
+                 title='Mission GD – SSC GD Constable Mock Test Series',
+                 summary='10 full-length SSC GD Constable mock tests in the latest CBE pattern, 80 questions in 60 minutes each, in English and Hindi, '
+                         'with an explanation for every answer. Each part can also be taken on its own as a sectional test.',
+                 about=['Every question is built on a real SSC GD Constable 2025 question (the 42 shift papers on this site): the same topic and SSC\'s style, '
+                        'freshly written with new numbers and facts, and its explanation names the PYQ it builds on.',
+                        'Each mock: Part A General Intelligence & Reasoning 20, Part B General Knowledge & General Awareness 20, Part C Elementary '
+                        'Mathematics 20 and Part D English 20: 80 questions, 160 marks, 60 minutes, with ¼ mark cut for a wrong answer, as in the real exam.',
+                        'Parts A–C are in English and Hindi, with explanations in both; Part D is in English. Your score, accuracy and topic-wise analysis '
+                        'come after each mock.'],
+                 mocks=[dict(id=f'bk-gdmk-{i}', name=f'Mock {i}', qn=80, mins=60, live=(i == 1),   # Mock 1 sealed 5 Dec 2026
+                             parts=[('rea', 'General Intelligence & Reasoning', ['rea']), ('ga', 'General Knowledge & Awareness', ['ih', 'pol', 'geo', 'eco', 'sci', 'cur']),
+                                    ('qa', 'Elementary Mathematics', ['qa']), ('eng', 'English', ['eng'])]) for i in range(1, 11)]),
+  'rrb-ntpc': dict(id='bk-ntpcmk', name='Mission NTPC', price=149, src='rrb-ntpc-mocks', dir='rrb-ntpc', langs='English &amp; Hindi',
+                   title='Mission NTPC – RRB NTPC CBT-1 Mock Test Series',
+                   summary='10 full-length RRB NTPC CBT-1 mock tests (Graduate and Undergraduate), 100 questions in 90 minutes each, in English and Hindi, '
+                           'with an explanation for every answer. Each section can also be taken on its own as a sectional test.',
+                   about=['Every question is built on a real RRB NTPC question (the CBT-1 and CBT-2 papers of 2025–2026 on this site): the same topic and '
+                          'RRB\'s style, freshly written with new numbers and facts, and its explanation names the PYQ it builds on.',
+                          'Each mock: Mathematics 30, General Awareness 40 (history, polity, geography, economy, science, computers and current affairs) '
+                          'and General Intelligence & Reasoning 30: 100 questions in 90 minutes, with ⅓ mark cut for a wrong answer, as in CBT-1.',
+                          'Every question and explanation is in English and Hindi. Your score, accuracy and topic-wise analysis come after each mock.'],
+                   mocks=[dict(id=f'bk-ntpcmk-{i}', name=f'Mock {i}', qn=100, mins=90, live=(i == 1),   # Mock 1 sealed 5 Dec 2026
+                               parts=[('qa', 'Mathematics', ['qa']), ('ga', 'General Awareness', ['ih', 'pol', 'geo', 'eco', 'sci', 'cur', 'comp']),
+                                      ('rea', 'General Intelligence & Reasoning', ['rea'])]) for i in range(1, 11)]),
   # packs with a 'mocks' list (several kinds of mock, each with its own parts and time limit): generic pages and app code
   'ssc-cgl': dict(id='mk-cgl', name='Mission CGL', price=149, src='mission-cgl', langs='English &amp; Hindi',   # Anil, 24 Oct 2026: ₹149, 10 Tier-I + 3 Tier-II
                   title='Mission CGL – SSC CGL Mock Test Series (Tier-I & Tier-II)',
@@ -9674,6 +9728,8 @@ COMBO = dict(price=199, exams=('ts-police-si', 'ts-police-constable'), name='Mis
              title='Mission Khaki combo: TS Police SI + Constable mock tests',
              what='Both test series in one payment: Mission Khaki for the SI Prelims (10 mocks, 200 questions each) and Mission Khaki – Constable '
                   '(10 mocks, 200 questions each), in English and Telugu, with explanations and sectional tests. Each pack is valid till its exam.')
+MOCKS_WAITING_FOR_KEYS = ('ssc-gd', 'rrb-ntpc')   # 5 Dec 2026: sealed, published once Anil has added the key rows to the sheet's keys tab
+for _k in MOCKS_WAITING_FOR_KEYS: MOCK_PACKS.pop(_k, None)
 for _mk in MOCK_PACKS.values():   # n / live / qn / sections for packs described by a 'mocks' list
     if 'mocks' in _mk:
         _mk.update(n=sum(not m.get('extra') for m in _mk['mocks']), live=sum(m['live'] and not m.get('extra') for m in _mk['mocks']), qn=_mk['mocks'][0]['qn'],
