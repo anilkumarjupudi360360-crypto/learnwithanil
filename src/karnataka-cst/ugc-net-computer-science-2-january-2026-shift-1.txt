@@ -1,0 +1,1286 @@
+# UGC NET December 2025 cycle: Paper II Computer Science and Applications (subject code 87), held 2 January 2026, Shift 1 (computer-based test by NTA).
+# Placed on the Karnataka CST page because CST Paper-2 (Computer Science) follows the UGC NET Computer Science syllabus almost word for word; no earlier Karnataka CST paper exists (CST is a new post in the 2026 recruitment).
+# Question order and answers: NTA's master question paper (Question IDs 6119872208-6119872310) and NTA's final answer key (UGC-NET December 2025, exam date 02.01.2026, shift 1), matched by Question ID for all 100 questions.
+# Question text: typed from the master paper (images) with Prepp's transcription, checked against our OCR of the master. Explanations by Learn with Anil (6 Dec 2026).
+
+Q 1 | dsm | Algebraic Structures
+Which of the following is FALSE?
+(1) Every field is an integral domain.
+(2) Every integral domain is field.
+(3) Finite integral domain is field.
+(4) The ring Z_p of integers module p is field iff p is prime.
+= 2
+~ A field is a commutative ring with unity in which every non-zero element has a multiplicative inverse. An integral domain only needs to be a commutative ring with unity that has no zero divisors. Every field is an integral domain, because if ab = 0 and a ≠ 0, multiplying by a⁻¹ gives b = 0. The reverse is not true: the ring of integers Z is an integral domain, yet 2 has no inverse in Z, so Z is not a field. Statement 2 is therefore FALSE. Statement 3 is a standard theorem: in a finite integral domain, the map x → ax is one-to-one and hence onto, so some x gives ax = 1 and every non-zero a has an inverse. Statement 4 is also true: Zₚ has zero divisors when p is composite (for example 2 × 3 = 0 in Z₆), but when p is prime every non-zero class has an inverse, so Zₚ is a field exactly when p is prime.
+
+Q 2 | dsm | Algebraic Structures
+If the set S = { [a 0; 0 b] : a, b ∈ ℤ } is subring of the ring M₂ of 2 × 2 matrices over the integers then S is a
+(1) left ideal but not right ideal.
+(2) right ideal but not left ideal.
+(3) both left and right ideal.
+(4) neither left ideal nor right ideal.
+= 4
+~ S is the set of 2 × 2 diagonal matrices with integer entries. It is closed under addition, subtraction and multiplication, so it is a subring of M₂(Z). An ideal must also "absorb" multiplication by any matrix of the whole ring. Take D = diag(1, 0) in S and the matrix E with 1 in the top-right corner and 0 elsewhere. Then E·D has its only non-zero entry off the diagonal (left multiplication test fails), and D·E also has a non-zero top-right entry (right multiplication test fails). So multiplying a diagonal matrix by an ordinary matrix on either side can leave the set of diagonal matrices. Hence S is neither a left ideal nor a right ideal; it is only a subring. Remember: a subring becomes an ideal only if rS ⊆ S (left ideal) or Sr ⊆ S (right ideal) for every r in the bigger ring.
+
+Q 3 | dsm | Algebraic Structures
+Given below are two statements: one is labelled as Assertion A and the other is labelled as Reason R
+Assertion A: The order of the group (Z₅, ×) divides the order of the group (Z₁₃, ×)
+Reason R: The order of a subgroup of a group divides the order of the group.
+In the light of the above statements, choose the most appropriate answer from the options given below
+(1) Both A and R are correct and R is the correct explanation of A
+(2) Both A and R are correct but R is NOT the correct explanation of A
+(3) A is correct but R is not correct
+(4) A is not correct but R is correct
+= 3
+~ (Z₅, ×) here means the multiplicative group of non-zero residues modulo 5, {1, 2, 3, 4}, so its order is 4. (Z₁₃, ×) is {1, 2, …, 12}, of order 12. Since 4 divides 12, Assertion A is correct. Reason R is Lagrange's theorem: in a finite group, the order of every subgroup divides the order of the group. NTA's final key gives option 3, treating R as "not correct". The key's view can be defended only on narrow grounds: (Z₅, ×) is not a subgroup of (Z₁₃, ×) at all, so R does not apply to A, and R as worded leaves out the word "finite" (for infinite groups "order divides order" has no meaning). Many teachers would instead mark option 2 (both true, R not the explanation), because Lagrange's theorem itself is a true statement. For the exam, know Lagrange's theorem and how to find the order of Zₙ* (it equals φ(n), Euler's totient). (Official key; some sources differ.)
+
+Q 4 | dsm | Logic & Sets
+Given below are two statements: one is labelled as Assertion A and the other is labelled as Reason R
+Assertion A: Let R ⊆ A × A be a binary relation as defined below:
+A = ℕ × ℕ; ((a,b), (c,d)) ∈ R if only if a ≤ c or b ≤ d. This binary relation R is a partial order.
+Reason R: A binary relation will be a partial order if this satisfy reflexive, anti-symmetric and transitive property.
+In the light of the above statements, choose the most appropriate answer from the options given below
+(1) Both A and R are correct and R is the correct explanation of A
+(2) Both A and R are correct but R is NOT the correct explanation of A
+(3) A is correct but R is not correct
+(4) A is not correct but R is correct
+= 4
+~ A partial order must be reflexive, antisymmetric and transitive; that is exactly what Reason R says, so R is correct. Now test the relation in A: on N × N, (a, b) R (c, d) when a ≤ c OR b ≤ d. Reflexive: yes, since a ≤ a. Antisymmetric: take (1, 2) and (2, 1). (1, 2) R (2, 1) because 1 ≤ 2, and (2, 1) R (1, 2) because 1 ≤ 2 in the second place. The two pairs are different, so antisymmetry fails. Transitivity fails too: (3, 1) R (1, 5) because 1 ≤ 5, and (1, 5) R (2, 0) because 1 ≤ 2, but (3, 1) is not related to (2, 0), since 3 ≤ 2 and 1 ≤ 0 are both false. Because these properties fail, R is not a partial order and Assertion A is wrong. The "AND" version (a ≤ c and b ≤ d) is the usual product order, which is a partial order.
+
+Q 5 | dsm | Logic & Sets
+Which of the following statements are true if universe of discourse for all variables consist of all integers?
+A. ∀ n ∃ m (n² < m)
+B. ∃ n ∃ m (n + m = 4 ∧ n - m = 2)
+C. ∃ n ∃ m (n² + m² = 5)
+D. ∃ m ∀ n (m + n = 0)
+E. ∀ m ∃ n (m + n = 0)
+Choose the correct answer from the options given below:
+(1) A, B & C Only
+(2) A, B, C & D Only
+(3) A, B, C & E Only
+(4) B, C, E & D Only
+= 3
+~ Check each statement over the integers. A: for every n there is an m with n² < m; take m = n² + 1, so A is true. B: solve n + m = 4 and n − m = 2: adding gives 2n = 6, so n = 3 and m = 1, both integers; B is true. C: n² + m² = 5 has the solution n = 1, m = 2; C is true. D: "there is one m such that for every n, m + n = 0" would need a single m equal to −n for all n at once, which is impossible; D is false. E: "for every m there is an n with m + n = 0"; choose n = −m; E is true. So A, B, C and E are true, which is option 3. Watch the order of quantifiers: ∀m ∃n lets n depend on m, while ∃m ∀n demands one fixed m that works for every n. Swapping them usually changes the truth value.
+
+Q 6 | dsm | Logic & Sets
+Which of the following logical implications are tautology?
+A. [~ p ∧ (p ∨ q)] → q
+B. ~ p → (p → q)
+C. [p ∧ (p → q)] → q
+D. ~ (p → q) → q
+Choose the correct answer from the options given below:
+(1) A & B Only
+(2) B & D Only
+(3) A, B & C Only
+(4) B, C & D Only
+= 3
+~ An implication P → Q is false only when P is true and Q is false, so test whether that case can happen. A: [~p ∧ (p ∨ q)] → q. If ~p is true then p is false, and p ∨ q true forces q true, so the conclusion cannot be false: tautology (disjunctive syllogism). B: ~p → (p → q). If ~p is true, p is false, and p → q is automatically true: tautology. C: [p ∧ (p → q)] → q is modus ponens: if p and p → q are both true, q must be true: tautology. D: ~(p → q) → q. ~(p → q) is true only when p is true and q is false; in that case the conclusion q is false, so the whole implication is false: not a tautology. Hence A, B and C only (option 3). A quick truth table or the "can premise be T and conclusion F?" test settles such questions fast.
+
+Q 7 | dsm | Graph Theory
+If K_n is complete simple graph of n vertices and K_m,n is complete bipartite graph then arrange the following non-planner graph in ascending order on the bases of the minimum number of crossings.
+A. K₆
+B. K₇
+C. K_4,4
+D. K_5,5
+Choose the correct answer from the options given below:
+(1) A, B, C, D
+(2) C, D, A, B
+(3) A, C, B, D
+(4) B, D, A, C
+= 3
+~ The crossing number cr(G) is the least number of edge crossings in any drawing of G in the plane. Known values: cr(K₆) = 3 and cr(K₇) = 9 (Guy's formula ¼⌊n/2⌋⌊(n−1)/2⌋⌊(n−2)/2⌋⌊(n−3)/2⌋ gives ¼·3·2·2·1 = 3 for n = 6 and ¼·3·3·2·2 = 9 for n = 7). For complete bipartite graphs, Zarankiewicz's formula ⌊m/2⌋⌊(m−1)/2⌋⌊n/2⌋⌊(n−1)/2⌋ gives cr(K₄,₄) = 2·1·2·1 = 4 and cr(K₅,₅) = 2·2·2·2 = 16. Arranging in ascending order: K₆ (3), K₄,₄ (4), K₇ (9), K₅,₅ (16), that is A, C, B, D, option 3. All four graphs are non-planar: K₅ and K₃,₃ are the smallest non-planar graphs (Kuratowski), and any graph containing them, such as K₆, K₇, K₄,₄ and K₅,₅, is also non-planar.
+
+Q 8 | ds | Data Structures
+Arrange the following prefix expressions in ascending order on the basis of their values.
+A. - * 2 / 8 4 3
+B. ↑ - * 3 6 * 4 2 5
+C. + - ↑ 3 2 ↑ 2 3 / 6 - 4 2
+D. * + 3 + 3 ↑ 3 + 1 1 3
+Choose the correct answer from the options given below:
+(1) A, D, C, B
+(2) A, C, D, B
+(3) A, B, C, D
+(4) C, A, D, B
+= 2
+~ Evaluate a prefix expression by reading it right to left with a stack, or by bracketing each operator with the two operands that follow it (↑ means power). A: − (* 2 (/ 8 4)) 3 = 2 × 2 − 3 = 1. B: ↑ (− (* 3 6) (* 4 2)) 5 = (18 − 8)⁵ = 10⁵ = 100000. C: + (− (↑ 3 2) (↑ 2 3)) (/ 6 (− 4 2)) = (9 − 8) + 6/2 = 1 + 3 = 4. D: * (+ 3 (+ 3 (↑ 3 (+ 1 1)))) 3 = (3 + (3 + 3²)) × 3 = (3 + 12) × 3 = 45. In ascending order of value: A (1), C (4), D (45), B (100000), which is option 2. Tip: every operator in prefix (Polish) notation applies to the next two complete sub-expressions, so draw the expression tree if the string is long; evaluation then needs no precedence rules or brackets.
+
+Q 9 | dsm | Boolean Algebra
+Match the LIST-I with LIST-II : BOOLEAN IDENTITIES
+LIST-I (Name) | LIST-II (Identity)
+A. Domination law | I. x + 1 = 1
+B. Associative law | II. x + (yz) = (x + y)(x + z)
+C. Distributive law | III. x + xy = x
+D. Absorption law | IV. x + (y + z) = (x + y) + z
+Choose the correct answer from the options given below:
+(1) A-I, B-II, C-IV, D-III
+(2) A-I, B-IV, C-II, D-III
+(3) A-III, B-IV, C-II, D-I
+(4) A-III, B-II, C-IV, D-I
+= 2
+~ Learn the standard Boolean laws by their shapes. Domination (null) law: x + 1 = 1 and x · 0 = 0, so A matches I. Associative law: grouping does not matter, x + (y + z) = (x + y) + z, so B matches IV. Distributive law: in Boolean algebra OR distributes over AND as well as AND over OR, so x + yz = (x + y)(x + z) is the distributive law, C matches II. Absorption law: x + xy = x (and its dual x(x + y) = x), so D matches III. The correct code is A-I, B-IV, C-II, D-III, option 2. The second distributive law, x + yz = (x + y)(x + z), is the one students forget, because it does not hold for ordinary numbers; prove it by expanding the right side: x + xz + xy + yz = x(1 + z + y) + yz = x + yz.
+
+Q 10 | dsm | Optimization
+Match the LIST-I with LIST-II
+LIST-I (Name of Methods) | LIST-II (Problem Type)
+A. Branch and bound method | I. Integer Programming Problem
+B. The North-west corner rule | II. Quadratic Programming Problem
+C. Lagrange Multiplier Method | III. Transportation Problem
+D. Wolfe's Modified Method | IV. Non-Linear programming problem
+Choose the correct answer from the options given below:
+(1) A-III, B-II, C-IV, D-I
+(2) A-I, B-III, C-IV, D-II
+(3) A-II, B-I, C-IV, D-III
+(4) A-IV, B-I, C-II, D-III
+= 2
+~ Each method belongs to one family of optimisation problems. Branch and bound solves integer programming problems: it solves the LP relaxation, then branches on a variable with a fractional value and prunes branches by bounds, so A matches I. The North-West Corner Rule finds an initial basic feasible solution of a transportation problem by filling the table from the top-left cell, so B matches III. The Lagrange multiplier method handles non-linear programming with equality constraints, by forming L = f + λg and setting the partial derivatives to zero, so C matches IV. Wolfe's modified simplex method solves quadratic programming problems, using the Kuhn–Tucker conditions to turn the problem into a linear one, so D matches II. The answer is A-I, B-III, C-IV, D-II, option 2. Other transportation starts you should know are the Least Cost method and Vogel's Approximation Method (VAM).
+
+Q 11 | pl | Computer Graphics
+A normalized matrix that maps a 3D window specified by coordinates (1, 1, 1) and (4, 5, 6) on to a viewport specified by coordinates (2, 4, 2) and (8, 10, 8) is
+(1) [2 0 0 0; 0 3/2 0 5/2; 0 0 6/5 4/5; 0 0 0 1]
+(2) [2 0 0 0; 0 3 0 5; 0 0 6 4; 0 0 0 1]
+(3) [2 1 0 1; 1 3 4 5; 0 0 2 4; 0 1 0 0]
+(4) [1 0 0 1; 2 3 0 5; 1 0 4 5; 0 0 0 1]
+= 1
+~ Window-to-viewport mapping in 3D scales each axis and then shifts it. Scale factors: sx = (8 − 2)/(4 − 1) = 2, sy = (10 − 4)/(5 − 1) = 6/4 = 3/2, sz = (8 − 2)/(6 − 1) = 6/5. Translations (viewport minimum minus scale × window minimum): tx = 2 − 2 × 1 = 0, ty = 4 − (3/2) × 1 = 5/2, tz = 2 − (6/5) × 1 = 4/5. In homogeneous coordinates the mapping matrix has the scale factors on the diagonal and the translations in the last column: rows [2 0 0 0], [0 3/2 0 5/2], [0 0 6/5 4/5], [0 0 0 1], which is option 1. Check with a corner: the window corner (4, 5, 6) gives x = 2·4 + 0 = 8, y = 1.5·5 + 2.5 = 10, z = 1.2·6 + 0.8 = 8, exactly the far viewport corner (8, 10, 8).
+
+Q 12 | pl | C & C++
+Which of the following is not true about constructor
+(1) When an object is created and initialized at the same time, a copy constructor gets called.
+(2) They do not have return types, not even void.
+(3) They can be virtual.
+(4) They can not be inherited, though a derived class can call the base class constructor.
+= 3
+~ In C++ a constructor cannot be virtual. A virtual call is resolved through the object's virtual table pointer, but while the constructor runs the object (and its vptr) is still being built, so there is nothing to dispatch on; the compiler rejects "virtual" on a constructor. Statement 3 is therefore not true. The others are true: when an object is created and initialised from another object in the same statement (A b = a;), the copy constructor is called; constructors have no return type, not even void; and constructors are not inherited, although a derived-class constructor calls the base-class constructor (in C++11 "using Base::Base;" can bring base constructors into the derived class, but they are still not inherited in the ordinary sense). Destructors, by contrast, can and often should be virtual in a base class, so that deleting a derived object through a base pointer runs the right destructor.
+
+Q 13 | pl | Computer Graphics
+Given below are two statements: one is labelled as Assertion A and the other is labelled as Reason R
+Assertion A: The control points have only local control over the shape of the B-Splines.
+Reason R: Bezier curves do have local control.
+In the light of the above statements, choose the most appropriate answer from the options given below
+(1) Both A and R are correct and R is the correct explanation of A
+(2) Both A and R are correct but R is NOT the correct explanation of A
+(3) A is correct but R is not correct
+(4) A is not correct but R is correct
+= 3
+~ In a B-spline curve each basis function is non-zero only over a few knot intervals, so moving one control point changes only the nearby part of the curve: B-splines give local control. Assertion A is correct. In a Bézier curve every Bernstein basis polynomial is non-zero over the whole parameter range 0 < t < 1, so moving any one control point changes the shape of the entire curve. Bézier curves therefore have global control, not local control, and Reason R is false. The answer is option 3. Other contrasts worth remembering: a Bézier curve's degree is fixed by the number of control points (n + 1 points give degree n), while a B-spline's degree is chosen independently; both lie inside the convex hull of their control points; and a Bézier curve always passes through its first and last control points.
+
+Q 14 | pl | C & C++
+Given below are two statements: one is labelled as Assertion A and the other is labelled as Reason R
+Assertion A: We can build an object from a class containing a pure virtual function.
+Reason R: A class containing a pure virtual function is called an abstract class.
+In the light of the above statements, choose the most appropriate answer from the options given below
+(1) Both A and R are correct and R is the correct explanation of A
+(2) Both A and R are correct but R is NOT the correct explanation of A
+(3) A is correct but R is not correct
+(4) A is not correct but R is correct
+= 4
+~ A pure virtual function is declared with "= 0", for example virtual void draw() = 0;. A class containing at least one pure virtual function is an abstract class, so Reason R is correct. Assertion A is wrong: the compiler does not allow an object of an abstract class to be created (Shape s; is an error), because the class has a function with no implementation. You can only declare pointers or references to it and create objects of derived classes that override every pure virtual function. If a derived class leaves even one pure virtual function unimplemented, it too remains abstract. Abstract classes are used to define a common interface: Shape *p = new Circle; p->draw(); calls Circle::draw through dynamic binding. Hence A is not correct but R is correct, option 4.
+
+Q 15 | pl | C & C++
+For implicit type conversion, arrange the following from a lower size type to a high type size.
+A. double
+B. unsigned long int
+C. unsigned int
+D. long double
+E. long int
+Choose the correct answer from the options given below:
+(1) E, C, B, A, D
+(2) C, B, E, D, A
+(3) E, C, A, B, D
+(4) C, E, B, A, D
+= 4
+~ In implicit conversion (usual arithmetic conversion), the operand of the "lower" type is promoted to the "higher" type. The standard ranking from low to high is: int → unsigned int → long int → unsigned long int → long long → float → double → long double. Placing the given types on this ladder: unsigned int (C), long int (E), unsigned long int (B), double (A), long double (D). So the order is C, E, B, A, D, option 4. Note that char and short are first promoted to int (integral promotion) before any of these conversions, and floating types always rank above integer types, whatever their byte size. Mixing signed and unsigned values of the same rank converts the signed value to unsigned, which can give surprising results for negative numbers, a favourite trap in C output questions.
+
+Q 16 | pl | Object-Oriented Programming & Java
+Arrange the following applet life cycles methods in sequence
+A. start()
+B. paint()
+C. init()
+D. stop()
+Choose the correct answer from the options given below:
+(1) A, B, C, D
+(2) C, A, B, D
+(3) A, C, B, D
+(4) B, A, C, D
+= 2
+~ A Java applet goes through fixed life-cycle methods called by the browser or applet viewer. init() runs once, when the applet is first loaded, to set up variables and the user interface. start() runs after init() and every time the applet becomes visible again. paint(Graphics g) draws the applet's output and is called after start() and whenever the display must be redrawn. stop() runs when the user leaves the page or the applet is hidden. Finally destroy() runs once when the applet is removed from memory. So the sequence is init(), start(), paint(), stop(), that is C, A, B, D, option 2. Applets are now deprecated (removed from modern browsers and from Java 17's API), but the life-cycle order is still asked in UGC NET and teacher exams, as is the related Servlet life cycle: init(), service(), destroy().
+
+Q 17 | pl | C & C++
+Which of the following statements are True?
+A. The ++ operator can be overloaded to perform decrementation of a variable.
+B. It is necessary that a constructor in a class should always be public.
+C. Size of an object is equal to sum of sizes of data members and member functions within the class.
+D. A static data member is useful when all objects of a class are to share a common item of information.
+E. The this pointer always contains the address of the object using which the member function is being called.
+Choose the correct answer from the options given below:
+(1) A, B, C Only
+(2) B, C, E Only
+(3) A, D, E Only
+(4) B, D, E Only
+= 3
+~ A is true: C++ lets you overload ++ to do anything, even decrement; the language checks only the signature, not the meaning (doing so is bad style, but allowed). B is false: constructors can be private or protected, for example in the Singleton pattern or to stop objects being created directly. C is false: member functions are stored once for the whole class, not inside each object, so sizeof(object) counts only non-static data members plus any padding (and a hidden vptr if the class has virtual functions). D is true: a static data member has one copy shared by all objects of the class, useful for counters or common settings. E is true: inside a non-static member function, this points to the object through which the function was called. So A, D and E are true, option 3.
+
+Q 18 | pl | Computer Graphics
+Which of the following statements are true.
+A. Painters' algorithm is also called depth sort algorithm.
+B. Gourad shading is on interpolating shading method.
+C. Gourad shading is an averaging shading method.
+D. The Z-buffer algorithm finds the largest depth value Z.
+Choose the correct answer from the options given below:
+(1) A, B Only
+(2) B, C Only
+(3) C, D Only
+(4) A, D Only
+= 1
+~ A is true: the painter's algorithm sorts polygons by depth and paints them from the farthest to the nearest, so it is also called the depth-sort algorithm (Newell, Newell and Sancha). B is true: Gouraud shading computes intensities at the vertices of each polygon and then linearly interpolates them across edges and scan lines, so it is an intensity-interpolation shading method. C is not accepted in the key: Gouraud does average the surface normals of polygons meeting at a vertex, but the method itself is classed as an interpolation method, not an "averaging" one. D is false: the Z-buffer (depth-buffer) algorithm keeps, for each pixel, the smallest depth value, that is the surface nearest the viewer (when z increases away from the viewer). So only A and B are true, option 1. Phong shading, by contrast, interpolates the normals themselves.
+
+Q 19 | pl | Computer Graphics
+Match the LIST-I with LIST-II
+LIST-I (Quadric surfaces) | LIST-II (Equation)
+A. One-sheeted hyperboloid | I. (x²)/(a²) + (y²)/(b²) = cz
+B. Two-sheeted hyperboloid | II. (x²)/(a²) + (y²)/(b²) - (z²)/(c²) = 1
+C. Elliptic paraboloid | III. (x²)/(a²) - (y²)/(b²) = cz
+D. Hyperbolic paraboloid | IV. (z²)/(c²) - (x²)/(a²) - (y²)/(b²) = 1
+Choose the correct answer from the options given below:
+(1) A-I, B-II, C-III, D-IV
+(2) A-II, B-III, C-IV, D-I
+(3) A-II, B-IV, C-I, D-III
+(4) A-IV, B-II, C-I, D-III
+= 3
+~ Quadric surfaces are recognised by the signs of the squared terms. A one-sheeted hyperboloid has two positive squares and one negative square equal to 1: x²/a² + y²/b² − z²/c² = 1, so A matches II. A two-sheeted hyperboloid has one positive and two negative squares equal to 1: z²/c² − x²/a² − y²/b² = 1, so B matches IV. An elliptic paraboloid has two squared terms of the same sign equal to a linear term: x²/a² + y²/b² = cz, so C matches I. A hyperbolic paraboloid (the "saddle") has squares of opposite sign equal to a linear term: x²/a² − y²/b² = cz, so D matches III. The answer is A-II, B-IV, C-I, D-III, option 3. Rule of thumb: "= 1" with three squares means an ellipsoid or a hyperboloid (count the minus signs: one minus gives one sheet, two minuses give two sheets), and a linear term on one side means a paraboloid.
+
+Q 20 | pl | C & C++
+Match the LIST-I with LIST-II
+LIST-I (file mode parameters) | LIST-II (Meaning)
+A. ios::ate | I. Go to end of file on opening
+B. ios::in | II. Open fails if the file already exists.
+C. ios::nocreate | III. Open file for reading only
+D. ios::noreplace | IV. Open fails if the file does not exist.
+Choose the correct answer from the options given below:
+(1) A-III, B-IV, C-II, D-I
+(2) A-I, B-III, C-II, D-IV
+(3) A-II, B-IV, C-I, D-III
+(4) A-I, B-III, C-IV, D-II
+= 4
+~ These are file-opening modes of the C++ fstream classes. ios::ate opens the file and moves the file pointer to the end at once ("at end"), so A matches I. ios::in opens the file for reading (input), so B matches III. ios::nocreate makes the open fail if the file does not already exist, so C matches IV. ios::noreplace makes the open fail if the file already exists, so D matches II. The answer is A-I, B-III, C-IV, D-II, option 4. Other modes: ios::out (write), ios::app (append; every write goes to the end), ios::trunc (delete the old contents), ios::binary (binary mode). Modes are combined with the bitwise OR operator, for example ios::in | ios::out. Note that nocreate and noreplace belong to pre-standard C++ (Turbo C++ era) and are missing from ISO C++, which explains why they still appear in Indian exam papers.
+
+Q 21 | db | Data Models & ER
+Specialization process does not allow
+(1) to define a set a sub classes of an entity type.
+(2) to establish additional specific attributes with each subclass.
+(3) to define a generalized entity type from the given entity types.
+(4) to establish additional specific relationship types between each subclass and other entity types or other subclasses.
+= 3
+~ Specialization is a top-down process in the Enhanced ER (EER) model. It starts from one general entity type, such as EMPLOYEE, and defines a set of subclasses, such as SECRETARY, ENGINEER and TECHNICIAN, on some distinguishing feature. It lets the designer attach specific attributes to each subclass (TypingSpeed only for SECRETARY) and specific relationship types between a subclass and other entity types (only ENGINEER belongs to PROJECT). So options 1, 2 and 4 all describe specialization. Option 3, defining a generalized entity type from given entity types, is the opposite, bottom-up process called generalization: CAR and TRUCK are combined into a superclass VEHICLE by identifying their common attributes. Hence specialization does not allow option 3. Remember the pair: specialization = superclass to subclasses (top-down); generalization = subclasses to superclass (bottom-up). Both produce the same kind of IS-A hierarchy in the EER diagram, with attribute inheritance from superclass to subclass.
+
+Q 22 | db | Normalization & Transactions
+If a transaction t_a holds a lock on some data item d in shared and intention-exclusive (SIX) mode, then which of the following is true for another transaction t_b?
+(1) t_b can lock d in shared (s) mode
+(2) t_b can lock d in exclusive (X) mode
+(3) t_b can lock d in intention-exclusive (IX) mode
+(4) t_b can lock d in intention-shared (IS) mode
+= 4
+~ Multiple-granularity locking uses five modes: IS, IX, S, SIX and X. SIX (shared and intention-exclusive) means the holder reads the whole node in shared mode and also intends to take exclusive locks on some lower-level items. Its compatibility row is: compatible with IS only. Another transaction may still take an IS lock on the same node, because IS only signals the intention to read some descendants, which does not conflict with the SIX holder's shared reading. It cannot take S (the SIX holder may be writing below), IX (two writers below could clash with the SIX holder's shared lock on the whole), SIX or X. So option 4 is true: tb can lock d in IS mode. Full compatibility: IS is compatible with IS, IX, S and SIX; IX with IS and IX; S with IS and S; SIX with IS only; X with nothing. Locks are taken root-to-leaf and released leaf-to-root.
+
+Q 23 | db | Data Warehousing & Mining
+Given below are two statements: one is labelled as Assertion A and the other is labelled as Reason R
+Assertion A: OLAP systems are optimized for complex queries and analysis.
+Reason R: OLTP systems are designed for transactions processing with large read-only queries.
+In the light of the above statements, choose the most appropriate answer from the options given below
+(1) Both A and R are correct and R is the correct explanation of A
+(2) Both A and R are correct but R is NOT the correct explanation of A
+(3) A is correct but R is not correct
+(4) A is not correct but R is correct
+= 3
+~ Assertion A is correct: OLAP (Online Analytical Processing) systems work on historical, summarised data in a data warehouse and are built for complex, multi-dimensional queries such as roll-up, drill-down, slice and dice, used for analysis and decision-making. Reason R is wrong: OLTP (Online Transaction Processing) systems handle the day-to-day operations of an organisation, with a very large number of short transactions that insert, update and delete records (bank deposits, railway bookings). Their queries are small and touch few records; large read-only queries are typical of OLAP, not OLTP. OLTP databases are normalised for fast updates, whereas OLAP warehouses are often de-normalised (star or snowflake schema) for fast reading. Hence A is correct but R is not correct, option 3. A handy contrast: OLTP = current, detailed, many users, many writes; OLAP = historical, aggregated, fewer users, mostly reads.
+
+Q 24 | net | Mobile, Cloud & IoT
+Arrange the following steps of the Map reduce framework
+A. Input Splitting
+B. Reducing
+C. Mapping
+D. Shuffling & Sorting
+Choose the correct answer from the options given below:
+(1) D, A, C, B
+(2) B, C, A, D
+(3) A, C, D, B
+(4) C, B, D, A
+= 3
+~ A MapReduce job (for example in Hadoop) runs in a fixed pipeline. First, input splitting: the input file is divided into fixed-size splits, and each split goes to one map task. Second, mapping: each mapper reads its split and emits intermediate key-value pairs, such as (word, 1) in a word-count job. Third, shuffling and sorting: the framework moves all values for the same key to the same reducer and sorts them by key. Fourth, reducing: each reducer combines the values for a key (for example, sums the 1s) and writes the final output. So the sequence is A, C, D, B, option 3. An optional combiner can run after mapping to pre-aggregate values on the mapper's machine and cut network traffic. In Hadoop 2 and later, YARN schedules these map and reduce tasks across the cluster's data nodes.
+
+Q 25 | db | Normalization & Transactions
+In transactions, a write-item (X) command includes the following steps. Arrange the following steps in correct sequence.
+A. Copy item X from the program variable named X into its correct location in the buffer.
+B. Store the updated block from the buffer back to disk.
+C. Find the address of the disk block that contains item.
+D. Copy that disk block into a buffer in main memory.
+Choose the correct answer from the options given below:
+(1) C, D, A, B
+(2) A, C, D, B
+(3) C, A, B, D
+(4) D, B, C, A
+= 1
+~ In Elmasri and Navathe's description, write_item(X) is carried out in four steps. First, find the address of the disk block that contains item X (C). Second, copy that disk block into a buffer in main memory, if it is not already there (D). Third, copy item X from the program variable named X into its correct location in the buffer (A). Fourth, store the updated block from the buffer back to disk, either immediately or at some later time decided by the buffer manager and recovery manager (B). So the order is C, D, A, B, option 1. The read_item(X) operation has the first two steps in common and then copies X from the buffer into the program variable. The delay allowed in the last step of write_item is why DBMS recovery needs logs: the change may be in the buffer but not yet on disk when a crash occurs.
+
+Q 26 | net | Mobile, Cloud & IoT
+Given below are two statements: one is labelled as Assertion A and the other is labelled as Reason R
+Assertion A: HDFS follows a master-slave architecture with Name Node and Data Nodes.
+Reason R: Name Node stores metadata, while Data Nodes store actual data blocks.
+In the light of the above statements, choose the most appropriate answer from the options given below
+(1) Both A and R are correct and R is the correct explanation of A
+(2) Both A and R are correct but R is NOT the correct explanation of A
+(3) A is correct but R is not correct
+(4) A is not correct but R is correct
+= 1
+~ HDFS, the Hadoop Distributed File System, follows a master-slave (master-worker) architecture. The single NameNode is the master: it keeps the file-system namespace and metadata, that is the directory tree, file names, permissions and the map of which blocks make up each file and where they are stored. Many DataNodes are the slaves: they store the actual data blocks (128 MB by default in Hadoop 2 and 3), serve read and write requests from clients and send heartbeats and block reports to the NameNode. Blocks are replicated, three copies by default, on different DataNodes for fault tolerance. Reason R describes exactly this division of work, and that division is what makes the architecture master-slave. So both A and R are correct and R correctly explains A, option 1. A Secondary NameNode only checkpoints the metadata; it is not a hot standby.
+
+Q 27 | db | Normalization & Transactions
+In relation to Index structures for files which of the following are true?
+A. An index is an integral part of the data file.
+B. An index can be created in conjunction with virtually any primary record organization.
+C. An index cannot be created dynamically.
+D. An index can be used to enforce a key constraint on an attribute.
+E. An index can be created dynamically.
+Choose the correct answer from the options given below:
+(1) A, B, C Only
+(2) B, C, D Only
+(3) B, D, E Only
+(4) A, C, E Only
+= 3
+~ An index is an auxiliary access structure kept in a separate file; it is not an integral part of the data file, so A is false. An index can be built on top of virtually any primary file organisation (heap, sorted or hashed), so B is true. Indexes can be created and dropped at any time without changing the data file (CREATE INDEX … in SQL), so they can be created dynamically: E is true and C is false. A unique index can enforce a key constraint, because inserting a duplicate key value is rejected when the index is updated, so D is true. The correct set is B, D and E, option 3. Kinds of index to remember: primary (on the ordering key field), clustering (on a non-key ordering field) and secondary (on a non-ordering field); dense versus sparse; and multilevel indexes such as B and B+ trees.
+
+Q 28 | db | SQL & Relational Algebra
+Which of the following statements are correct?
+A. The HAVING CLAUSE is an optional clause which tells Oracle to group rows based on distinct values that exist for specified columns.
+B. Unions can be used in subqueries.
+C. The intersect clause outputs only rows produced by both the queries intersected.
+D. The statement containing a subquery is called a parent statement.
+E. If a select statement is defined as a subquery, the innermost select statement gets executed first.
+Choose the correct answer from the options given below:
+(1) A, B, C Only
+(2) C, D, E Only
+(3) B, C, E Only
+(4) A, B, D Only
+= 2
+~ A is false: grouping rows on the distinct values of columns is what GROUP BY does; HAVING is an optional clause that filters the groups after grouping, for example HAVING COUNT(*) > 5. B is marked false in the key: in the Oracle SQL textbooks this question follows, a UNION cannot be used inside a subquery (modern SQL allows set operators in subqueries, so this rule is textbook-specific). C is true: INTERSECT returns only the rows produced by both queries. D is true: a statement that contains a subquery is called the parent (outer) statement. E is true: for a nested, non-correlated subquery the innermost SELECT is evaluated first and its result is passed outward. (A correlated subquery is different: it is evaluated once for every row of the outer query.) So C, D and E are correct, option 2.
+
+Q 29 | se | Requirements & Design
+Match the LIST-I with LIST-II
+LIST-I | LIST-II
+A. Class diagram | I. subset
+B. Package diagram | II. relationship
+C. Object diagram | III. dependencies
+D. Component diagram | IV. static structure
+Choose the correct answer from the options given below:
+(1) A-II, B-III, C-IV, D-I
+(2) A-IV, B-I, C-III, D-II
+(3) A-IV, B-I, C-II, D-III
+(4) A-III, B-IV, C-II, D-I
+= 3
+~ In UML each diagram type has a typical use. A class diagram shows the static structure of a system: classes, their attributes and operations and the associations between them, so A matches IV. A package diagram groups model elements into packages, so each package holds a subset of the model and the diagram shows how those subsets are organised, so B matches I. An object diagram is a snapshot of instances at one moment and shows the relationships (links) between particular objects, so C matches II. A component diagram shows the physical components (libraries, executables) and the dependencies among them through interfaces, so D matches III. The answer is A-IV, B-I, C-II, D-III, option 3. UML 2 has 14 diagram types in two groups: structural diagrams (class, object, package, component, deployment, composite structure, profile) and behavioural diagrams (use case, activity, state machine, sequence, communication, timing, interaction overview).
+
+Q 30 | os | Memory & Storage
+What is a superblock object represents in virtual file system of Linux OS
+(1) an open file
+(2) an entire file system
+(3) individual directory entry
+(4) an individual file
+= 2
+~ Linux's Virtual File System (VFS) presents one common interface over many concrete file systems (ext4, XFS, FAT and others) using four main object types. The superblock object represents an entire mounted file system: its block size, total size, state and the operations for reading and writing inodes. The inode object represents an individual file (its metadata, not its name). The dentry object represents an individual directory entry, linking a name to an inode, and dentries are cached to speed up path lookup. The file object represents an open file as seen by a process, with the current file position and access mode. So the superblock stands for an entire file system, option 2. Mapping the other options: an open file is the file object, a directory entry is the dentry object, and an individual file is the inode object.
+
+Q 31 | os | Processes & Scheduling
+Consider the following set of processes assumed to have arrived at time 0 in order P₁, P₂, P₃, P₄ and P₅ with the length of CPU burst given in Milliseconds.
+Process | Burst Time | Priority
+P₁ | 10 | 3
+P₂ | 1 | 1
+P₃ | 2 | 4
+P₄ | 1 | 5
+P₅ | 5 | 2
+What is the average waiting time (in milliseconds) using priority scheduling.
+(1) 8
+(2) 8.2
+(3) 8.3
+(4) 8.4
+= 2
+~ All five processes arrive at time 0, and in non-pre-emptive priority scheduling a smaller number means a higher priority. Order of execution by priority: P₂ (1), P₅ (2), P₁ (3), P₃ (4), P₄ (5). Gantt chart: P₂ runs 0–1, P₅ runs 1–6, P₁ runs 6–16, P₃ runs 16–18, P₄ runs 18–19. Since every arrival time is zero, each waiting time equals its start time: P₁ = 6, P₂ = 0, P₃ = 16, P₄ = 18, P₅ = 1. Total waiting time = 6 + 0 + 16 + 18 + 1 = 41 ms, so the average is 41 / 5 = 8.2 ms, option 2. This is the standard example from Silberschatz's Operating System Concepts. The main problem of priority scheduling is starvation of low-priority processes, and the usual remedy is ageing, which slowly raises the priority of processes that have waited a long time.
+
+Q 32 | os | Memory & Storage
+Given below are two statements: one is labelled as Assertion A and the other is labelled as Reason R
+Assertion A: Thrashing occurs when a process spends more time on paging than executing.
+Reason R: It happens when the degree of multiprogramming is too low and frames are insufficient.
+In the light of the above statements, choose the most appropriate answer from the options given below
+(1) Both A and R are correct and R is the correct explanation of A
+(2) Both A and R are correct but R is NOT the correct explanation of A
+(3) A is correct but R is not correct
+(4) A is not correct but R is correct
+= 3
+~ Assertion A is correct: thrashing is the state in which a process spends more time paging (bringing pages in and out of memory) than executing, because it does not have enough frames to hold its working set. Reason R gets the cause the wrong way round: thrashing happens when the degree of multiprogramming is too HIGH. The classic cycle is: CPU use drops, so the OS admits more processes; each now has fewer frames, so page faults rise; processes queue at the paging device; CPU use drops further; and the OS adds still more processes. Because R says "too low", it is not correct, and the answer is option 3. Remedies include the working-set model (give each process enough frames for its working set, suspending others if needed), page-fault-frequency control, local rather than global replacement, and reducing the degree of multiprogramming.
+
+Q 33 | os | Memory & Storage
+Consider a disk queue with requests for I/O to blocks on cylinders 98, 183, 37, 122, 14, 124, 65, 67 in that order. If the disk head is initially at cylinder 53. Using SSTF scheduling, Arrange the following movement of head position in order of transversal.
+A. 67
+B. 37
+C. 65
+D. 98
+E. 14
+Choose the correct answer from the options given below:
+(1) A, B, C, D, E
+(2) C, A, E, B, D
+(3) C, A, B, E, D
+(4) A, C, D, B, E
+= 3
+~ SSTF (Shortest Seek Time First) always serves the pending request nearest to the current head position. Start at 53. Distances: 65 is 12 away, 37 is 16 away; nearest is 65. From 65 the nearest is 67 (2). From 67: 37 is 30 away and 98 is 31 away, so 37 is next. From 37 the nearest is 14 (23). From 14 the only requests left are to the right, so the head goes to 98, then 122, 124 and 183. Among the listed positions the order of visits is 65, 67, 37, 14, 98, that is C, A, B, E, D, option 3. The total head movement for the whole queue is 12 + 2 + 30 + 23 + 84 + 24 + 2 + 59 = 236 cylinders. SSTF beats FCFS on seek time but can starve requests far from the head; SCAN and C-SCAN avoid that by sweeping across the disk.
+
+Q 34 | os | Processes & Scheduling
+Which of the following is correct about Real time operating system.
+A. It permits creation of multiple processes within an application.
+B. It does not permit priorities to be assigned to processes.
+C. It permits a programmer to define interrupts and interrupt processing routines.
+D. It does not uses priority driver or deadline oriented scheduling.
+E. It provides fault tolerance and graceful degradation capabilities.
+Choose the correct answer from the options given below:
+(1) A, B & D Only
+(2) B, C & D Only
+(3) A, C & E Only
+(4) B, D & E Only
+= 3
+~ A real-time operating system (RTOS) must guarantee that tasks finish within their deadlines. To do this it allows an application to be split into several processes or threads (A true), lets the programmer assign priorities to processes so that urgent tasks run first (so B, which says it does not permit priorities, is false), lets the programmer define interrupts and their interrupt service routines so that events are handled at once (C true), and uses priority-driven or deadline-oriented scheduling such as rate-monotonic or earliest-deadline-first (so D is false). It also offers fault tolerance and graceful degradation, so that when part of the system fails, the most critical functions keep running (E true). The correct set is A, C and E, option 3. Examples of RTOSs: VxWorks, FreeRTOS, QNX. A hard real-time system must never miss a deadline; a soft real-time system may occasionally.
+
+Q 35 | os | Processes & Scheduling
+Match the LIST-I with LIST-II
+LIST-I | LIST-II
+A. Short term scheduler | I. Determine which process are added to the system for execution level place them in ready queue.
+B. Medium term scheduler | II. Select which process should be executed next and allocate CPU time.
+C. Long term scheduler | III. Manage the degree of multi programming by swapping processes between main memory and disk storage
+D. I/O Scheduler | IV. Order the input/output requests from processes waiting for I/O operations.
+Choose the correct answer from the options given below:
+(1) A-I, B-IV, C-II, D-III
+(2) A-III, B-II, C-I, D-IV
+(3) A-II, B-III, C-I, D-IV
+(4) A-I, B-II, C-III, D-IV
+= 3
+~ The short-term scheduler (CPU scheduler) picks which ready process runs next and gives it the CPU; it runs very often, every few milliseconds, so A matches II. The medium-term scheduler controls the degree of multiprogramming by swapping processes out of main memory to disk and back in later, so B matches III. The long-term scheduler (job scheduler) decides which jobs are admitted into the system and places them in the ready queue; it controls the mix of CPU-bound and I/O-bound processes, so C matches I. The I/O (disk) scheduler orders the pending input/output requests of processes waiting for a device, using algorithms such as SSTF or SCAN, so D matches IV. The answer is A-II, B-III, C-I, D-IV, option 3. Many time-sharing systems such as Unix and Windows have almost no long-term scheduler and simply admit every new process.
+
+Q 36 | os | System Software
+Match the LIST-I with LIST-II
+LIST-I | LIST-II
+A. System Call | I. A process requests a function that is located in a different computer system
+B. Preemption | II. A request that a program makes to the operating system.
+C. Real time application | III. The forced deallocation of the CPU from a process.
+D. Remote procedure call | IV. A program that responds to activities in an external within a maximum time determined by the external system.
+Choose the correct answer from the options given below:
+(1) A-I, B-II, C-III, D-IV
+(2) A-II, B-III, C-IV, D-I
+(3) A-IV, B-III, C-II, D-I
+(4) A-II, B-III, C-I, D-IV
+= 2
+~ A system call is a request a program makes to the operating system kernel for a service such as reading a file or creating a process (for example read(), fork()), so A matches II. Pre-emption is the forced removal of the CPU from a running process, for example when its time slice ends or a higher-priority process becomes ready, so B matches III. A real-time application must respond to events in an external system within a maximum time fixed by that system, such as an airbag controller, so C matches IV. A remote procedure call (RPC) lets a process call a procedure that runs on a different computer as if it were a local call; stubs marshal the parameters and send them over the network, so D matches I. The answer is A-II, B-III, C-IV, D-I, option 2. Note that a system call switches the CPU from user mode to kernel mode through a trap.
+
+Q 37 | ds | Data Structures
+The inorder and preorder traversal of binary tree are d, b, e, a, f, c, g and a, b, d, e, c, f, g respectively. The postorder traversal of the binary tree is
+(1) d, e, b, f, g, c, a
+(2) e, d, b, g, f, c, a
+(3) e, d, b, f, g, c, a
+(4) d, e, f, g, b, c, a
+= 1
+~ The first element of the preorder traversal is the root: a. In the inorder sequence d, b, e, a, f, c, g, everything left of a (d, b, e) forms the left subtree and everything right (f, c, g) the right subtree. In preorder, after a come b, d, e, so b is the root of the left subtree; in inorder d is left of b and e right of b, so d and e are b's left and right children. Similarly, c is the root of the right subtree, with f as its left child and g as its right child. Postorder visits left subtree, right subtree, then root: left subtree gives d, e, b; right subtree gives f, g, c; finally a. Postorder is d, e, b, f, g, c, a, option 1. Remember that inorder plus either preorder or postorder fixes a unique binary tree, but preorder and postorder together do not, unless the tree is full.
+
+Q 38 | ds | Algorithm Design & Complexity
+Which of the following is correct solution of the given recurrence relation? T(n) = 3T(n/4) + n log n
+(1) θ (n log n)
+(2) θ (n² log n)
+(3) θ (n (log n)²)
+(4) θ (n log log n)
+= 1
+~ Apply the Master theorem to T(n) = aT(n/b) + f(n) with a = 3, b = 4 and f(n) = n log n. Compute n^(log_b a) = n^(log₄ 3) ≈ n^0.79. Since f(n) = n log n is polynomially larger than n^0.79 (f(n) = Ω(n^(0.79 + ε)) with, say, ε = 0.2), we are in Case 3, provided the regularity condition holds: a·f(n/b) ≤ c·f(n) for some c < 1. Here 3·(n/4)·log(n/4) ≤ (3/4)·n log n, so c = 3/4 works. Case 3 gives T(n) = Θ(f(n)) = Θ(n log n), option 1. This is a textbook example from Cormen (CLRS). In Case 3 the work at the top level, f(n), dominates the whole recursion tree, because the cost per level shrinks geometrically (by the factor 3/4 here) as you go down.
+
+Q 39 | ds | Data Structures
+Consider B^+ tree in which the maximum number of keys in a node is 5. What is the minimum number of keys in any non-root node?
+(1) 1
+(2) 2
+(3) 3
+(4) 4
+= 2
+~ If a B+ tree node can hold at most 5 keys, its order (the maximum number of children of an internal node) is m = 6. Every node other than the root must be at least half full: an internal non-root node has at least ⌈m/2⌉ = ⌈6/2⌉ = 3 children, and therefore at least ⌈m/2⌉ − 1 = 2 keys. So the minimum number of keys in a non-root node is 2, option 2, which is the value in NTA's key. Be careful with conventions: some books define the order as the maximum number of keys, and some books apply a slightly different minimum to leaf nodes (⌈(m − 1)/2⌉ keys), so always use the definition given in the question. The root is the exception: it may have as few as one key (two children) if it is internal, or be a single leaf. The half-full rule keeps the tree height O(log n).
+
+Q 40 | ds | Algorithm Design & Complexity
+How many number of comparison are required in worst case to find out second smallest element of n elements list?
+(1) n + ⌈ log n ⌉ - 1
+(2) n + ⌈ log n ⌉
+(3) ⌈ log n ⌉
+(4) n + ⌈ log n ⌉ - 2
+= 4
+~ Use the tournament (knockout) method. Find the smallest element by pairing elements and comparing winners round by round, like a sports tournament: this takes n − 1 comparisons, because each comparison eliminates exactly one element. The second smallest must be one of the elements that lost directly to the overall winner, since every other element lost to something that is not the smallest. The winner plays ⌈log₂ n⌉ matches, so there are at most ⌈log n⌉ candidates, and finding the smallest of them takes ⌈log n⌉ − 1 comparisons. Total in the worst case: (n − 1) + (⌈log n⌉ − 1) = n + ⌈log n⌉ − 2, option 4. This bound is optimal: no comparison-based algorithm can do better in the worst case. The naive method (scan twice) needs 2n − 3 comparisons.
+
+Q 41 | ds | Algorithm Design & Complexity
+Which of the following is correct order of increasing time complexity of algorithms
+A. Tower of Hanoi with n disk.
+B. Binary search given n sorted numbers.
+C. Heap sort given n numbers at the worst case.
+D. Addition of two n x n matrices.
+Choose the correct answer from the options given below:
+(1) B, C, D, A
+(2) A, B, C, D
+(3) D, C, B, A
+(4) C, A, D, B
+= 1
+~ Find the running time of each task first. Binary search on n sorted numbers halves the search range at every step, so it takes O(log n) time (B). Heap sort in the worst case takes O(n log n): building the heap is O(n) and each of the n deletions costs O(log n) (C). Adding two n × n matrices touches each of the n² entries once, so it is O(n²) (D). The Tower of Hanoi with n disks needs 2ⁿ − 1 moves, which is exponential, O(2ⁿ) (A). Arranged in increasing order of growth: log n < n log n < n² < 2ⁿ, that is B, C, D, A, option 1. A common growth ladder to memorise: 1 < log n < √n < n < n log n < n² < n³ < 2ⁿ < n! < nⁿ. Multiplying two n × n matrices by the ordinary method is O(n³), and Strassen's method about O(n^2.81).
+
+Q 42 | ds | Graph Algorithms
+Arrange the following algorithms from the most efficient to least efficient based on their time complexity.
+A. Kruskal's Algorithm
+B. Breadth first search Algorithm
+C. Bellman-Ford Algorithm
+D. Dijkstra's Algorithm
+E. Edmonds-Karp Algorithm.
+Choose the correct answer from the options given below:
+(1) B, D, A, E, C
+(2) E, C, A, D, B
+(3) B, D, A, C, E
+(4) B, C, A, E, D
+= 3
+~ Compare their standard time bounds for a graph with V vertices and E edges. BFS visits every vertex and edge once: O(V + E), the fastest. Dijkstra's algorithm with a binary heap: O((V + E) log V). Kruskal's algorithm is dominated by sorting the edges: O(E log E), which equals O(E log V). Bellman-Ford relaxes every edge V − 1 times: O(VE). Edmonds-Karp (Ford-Fulkerson with BFS for augmenting paths) is O(VE²), the slowest of the five. From most to least efficient: BFS, Dijkstra, Kruskal, Bellman-Ford, Edmonds-Karp, that is B, D, A, C, E, option 3. Dijkstra and Kruskal are close; on dense graphs E log V terms dominate both, so the key's placing of Dijkstra first follows the usual textbook ranking. Remember that Bellman-Ford is slower than Dijkstra but handles negative edge weights and detects negative cycles.
+
+Q 43 | ds | Graph Algorithms
+Given below are two statements: one is labelled as Assertion A and the other is labelled as Reason R
+Assertion A: Kruskal's algorithm and Prim's algorithm always produce minimum spanning tree (MST).
+Reason R: Every connected graph has a unique MST.
+In the light of the above statements, choose the most appropriate answer from the options given below
+(1) Both A and R are correct and R is the correct explanation of A
+(2) Both A and R are correct but R is NOT the correct explanation of A
+(3) A is correct but R is not correct
+(4) A is not correct but R is correct
+= 3
+~ Assertion A is correct: both Kruskal's algorithm (add the cheapest edge that does not form a cycle) and Prim's algorithm (grow one tree by always adding the cheapest edge leaving it) are greedy algorithms that are proved, by the cut property, to always produce a minimum spanning tree of a connected weighted graph. Reason R is false: a connected graph can have more than one MST. For example, a triangle with all three edges of weight 1 has three different spanning trees, each of total weight 2, and all three are minimum. The MST is guaranteed to be unique only when all edge weights are distinct. When weights repeat, Kruskal and Prim may return different trees, but those trees always have the same total weight. Hence A is correct but R is not correct, option 3.
+
+Q 44 | ds | Graph Algorithms
+Given below are two statements: one is labelled as Assertion A and the other is labelled as Reason R
+Assertion A: Depth first search can be used to perform a topological sort of a directed acyclic graph.
+Reason R: A topological sort a directed acyclic graph G =(V, E) is a linear ordering of its vertices such that if G contain an edge (u, v) then u appears before v in the ordering.
+In the light of the above statements, choose the most appropriate answer from the options given below
+(1) Both A and R are correct and R is the correct explanation of A
+(2) Both A and R are correct but R is NOT the correct explanation of A
+(3) A is correct but R is not correct
+(4) A is not correct but R is correct
+= 1
+~ Assertion A is correct: depth-first search gives a topological sort of a directed acyclic graph (DAG). Run DFS over the whole graph and record each vertex's finishing time; listing the vertices in decreasing order of finishing time (or pushing each vertex onto a stack when it finishes) gives a valid topological order, in O(V + E) time. Reason R is the definition of a topological sort: a linear ordering of the vertices such that for every edge (u, v), u comes before v. The key treats R as explaining A: DFS works precisely because, in a DAG, when DFS finishes u every vertex reachable from u (including v for any edge u → v) has already finished, so u gets a larger finishing time and appears before v, which is exactly the property R defines. So both are correct and R explains A, option 1. Kahn's algorithm, using in-degrees and a queue, is the other standard method.
+
+Q 45 | ds | Graph Algorithms
+Which of the following statements about DFS are correct?
+A. It can detect cycles in a graph
+B. It can be used to find connected components.
+C. It works for both directed and undirected graph.
+D. Guarantees shortest path in unweighted graphs.
+Choose the correct answer from the options given below:
+(1) A, B, C Only
+(2) A, B, C, D
+(3) C, D Only
+(4) B, C Only
+= 1
+~ A is correct: DFS detects a cycle when it meets a back edge, an edge to a vertex that is still on the recursion stack (directed graphs), or an already visited vertex that is not the parent (undirected graphs). B is correct: each call of DFS from an unvisited vertex in an undirected graph marks one complete connected component, and DFS-based algorithms (Kosaraju, Tarjan) find strongly connected components in directed graphs. C is correct: DFS works on both directed and undirected graphs. D is false: DFS goes deep along one branch before backtracking, so the first path it finds to a vertex can be much longer than the shortest one. Breadth-first search, which explores level by level, is the method that gives shortest paths (fewest edges) in unweighted graphs. Hence A, B and C only, option 1. Both DFS and BFS run in O(V + E) time with adjacency lists.
+
+Q 46 | ds | Algorithm Design & Complexity
+Which of the following are limitations of Greedy algorithms?
+A. They always fail for NP hard problem.
+B. They may not give the optimal solution for all problems.
+C. They are faster than dynamic programming in most cases
+D. They make local choices without looking ahead.
+Choose the correct answer from the options given below:
+(1) A, C Only
+(2) B, C Only
+(3) A, B, C, D
+(4) B, D Only
+= 4
+~ A greedy algorithm builds a solution step by step, always taking the choice that looks best at that moment and never reconsidering it. Its real limitations are B and D. B: it may not give the optimal solution for every problem; for example, greedy coin change with coins 1, 3 and 4 for amount 6 picks 4 + 1 + 1 (three coins) while 3 + 3 (two coins) is optimal, and greedy fails for 0/1 knapsack. D: it makes local choices without looking ahead at their future consequences, which is the root of that weakness. A is wrong because greedy methods do not "always fail" for NP-hard problems; they often give good approximate solutions, for example the greedy set-cover algorithm. C is not a limitation at all: being faster than dynamic programming is an advantage. Greedy is optimal only when the problem has the greedy-choice property and optimal substructure, as in Huffman coding, Kruskal, Prim and activity selection. Answer: option 4.
+
+Q 47 | ds | Algorithm Design & Complexity
+Match the LIST-I with LIST-II
+LIST-I | LIST-II
+A. Dynamic programming | I. Floyd Warshall Shortest path
+B. Greedy | II. Huffman coding
+C. Back tracking | III. Hamiltonian cycle problem
+D. Branch and bound | IV. Travelling salesman (TSP) using lower bound
+Choose the correct answer from the options given below:
+(1) A-II, B-III, C-IV, D-I
+(2) A-IV, B-III, C-II, D-I
+(3) A-I, B-II, C-III, D-IV
+(4) A-III, B-IV, C-I, D-II
+= 3
+~ Floyd-Warshall's all-pairs shortest path algorithm is dynamic programming: it builds D(k)[i][j] = min(D(k−1)[i][j], D(k−1)[i][k] + D(k−1)[k][j]) from smaller sub-problems in O(V³), so A matches I. Huffman coding is greedy: it repeatedly merges the two least frequent symbols, so B matches II. The Hamiltonian cycle problem is usually solved by backtracking: extend a path vertex by vertex and back up as soon as no unvisited neighbour can be added, so C matches III. The Travelling Salesman Problem with a lower bound (for example, reduced cost matrix bound) is the textbook branch-and-bound example: nodes whose bound exceeds the best tour found so far are pruned, so D matches IV. The answer is A-I, B-II, C-III, D-IV, option 3. Other common pairs: N-Queens with backtracking, 0/1 knapsack with dynamic programming or branch and bound, matrix-chain multiplication with dynamic programming.
+
+Q 48 | ds | Graph Algorithms
+Match the LIST-I with LIST-II
+LIST-I | LIST-II
+A. Dijkstra's Algorithm | I. GPS route finding
+B. Huffman Coding | II. Data compression
+C. KMP string matching | III. Text editor search function
+D. Ford-Fulkerson | IV. Network bandwidth optimization
+Choose the correct answer from the options given below:
+(1) A-II, B-IV, C-I, D-III
+(2) A-I, B-II, C-III, D-IV
+(3) A-IV, B-II, C-III, D-I
+(4) A-IV, B-III, C-II, D-I
+= 2
+~ Each algorithm has a well-known real-world use. Dijkstra's algorithm finds the shortest path from a source to every other vertex in a graph with non-negative weights, which is what GPS and map apps do when they find the shortest or fastest route, so A matches I. Huffman coding builds variable-length prefix codes from symbol frequencies and is used in data compression (ZIP, JPEG, MP3 use Huffman stages), so B matches II. The Knuth-Morris-Pratt (KMP) algorithm finds a pattern in a text in O(n + m) time using a prefix (failure) function, and is the basis of the "Find" or search function in text editors, so C matches III. Ford-Fulkerson computes the maximum flow in a network, which models how much data or traffic a network can carry, so D matches IV. The answer is A-I, B-II, C-III, D-IV, option 2.
+
+Q 49 | toc | Automata & Languages
+Let P and Q be two regular expressions over Σ. If P does not contain ε, then the following equation in R namely,
+R = Q + RP
+has a unique solution given by,
+(1) R = Q*P*
+(2) R = QP*
+(3) R = PQ*
+(4) R = Q* + P*R
+= 2
+~ This is Arden's theorem. If P and Q are regular expressions over Σ and P does not contain ε (the empty string), then the equation R = Q + RP has the unique solution R = QP*. Check it by substitution: QP* = Q + QP*P, because QP* means Q followed by zero P's (giving Q) or by one or more P's (giving QP*P). Expanding the equation repeatedly also shows it: R = Q + RP = Q + (Q + RP)P = Q + QP + RP² = … = Q(ε + P + P² + …) = QP*. The condition that P does not contain ε is needed for uniqueness; if ε ∈ P, then R = (Q + S)P* also satisfies the equation for any S, so there are infinitely many solutions. Arden's theorem is the standard tool for converting a finite automaton into a regular expression, by writing one equation per state. Answer: option 2.
+
+Q 50 | toc | Compilers
+A phase of a compiler which produce the symbol table is
+(1) Syntax analysis
+(2) Semantic analysis
+(3) Target code generation
+(4) Code optimization
+= 1
+~ The symbol table records every identifier used in a program together with its attributes: type, scope, storage location, number and types of parameters and so on. It is created during the analysis phases of the compiler. The lexical analyser makes the first entries when it meets identifiers, and the syntax analyser (parser) fills in the structure, scope and declaration information as it recognises declarations; later phases (semantic analysis, code generation) mainly read and add to it. NTA's final key gives "syntax analysis" (option 1) as the phase that produces the symbol table, and the other choices, code optimisation and target code generation, only use it. Some textbooks credit the lexical analyser with creating the table, which is why the question is debated; among the given options, syntax analysis fits best. Remember that the symbol table is shared by all phases, usually implemented as a hash table for fast lookup. (Official key; some sources differ.)
+
+Q 51 | toc | Automata & Languages
+Given below are two statements: one is labelled as Assertion A and the other is labelled as Reason R
+Assertion A: If L is regular, then its compliment L' is necessarily regular.
+Reason R: Complement of a language can be obtained by swapping final and non-final states in a DFA.
+In the light of the above statements, choose the most appropriate answer from the options given below
+(1) Both A and R are correct and R is the correct explanation of A
+(2) Both A and R are correct but R is NOT the correct explanation of A
+(3) A is correct but R is not correct
+(4) A is not correct but R is correct
+= 1
+~ Regular languages are closed under complement, so Assertion A is correct: if L is regular, its complement L' = Σ* − L is also regular. Reason R gives the construction that proves it: take a DFA for L, make sure it is complete (every state has a transition on every symbol, adding a dead state if necessary), and swap final and non-final states. The new DFA accepts exactly the strings the old one rejected, so it accepts L'. Since this construction is the reason the complement is regular, R correctly explains A, option 1. Two cautions: the DFA must be complete, or strings that "fall off" the automaton will be wrongly handled; and the trick does not work on an NFA, because an NFA accepts if any path ends in a final state. Context-free languages, by contrast, are not closed under complement.
+
+Q 52 | toc | Automata & Languages
+Given below are two statements: one is labelled as Assertion A and the other is labelled as Reason R
+Assertion A: L = { aⁿ bⁿ cⁿ : n ≥ 0 } is accepted by a linear bounded automata.
+Reason R: Linear bounded automata's recognize exactly the class of context sensitive languages.
+In the light of the above statements, choose the most appropriate answer from the options given below
+(1) Both A and R are correct and R is the correct explanation of A
+(2) Both A and R are correct but R is NOT the correct explanation of A
+(3) A is correct but R is not correct
+(4) A is not correct but R is correct
+= 1
+~ L = {aⁿbⁿcⁿ : n ≥ 0} is the standard example of a language that is context-sensitive but not context-free (the pumping lemma for CFLs shows it is not context-free). A linear bounded automaton (LBA) is a non-deterministic Turing machine whose tape is limited to the cells holding the input. An LBA can accept L by sweeping back and forth across the input, crossing off one a, one b and one c on each pass, and accepting if all three run out together, all within the input's own cells. So Assertion A is correct. Reason R states the theorem that LBAs accept exactly the context-sensitive languages (type-1 in the Chomsky hierarchy). Since L is context-sensitive, R is precisely why an LBA accepts it, so R explains A, option 1. Chomsky hierarchy and machines: type 3 regular – finite automaton; type 2 context-free – pushdown automaton; type 1 context-sensitive – LBA; type 0 – Turing machine.
+
+Q 53 | toc | Automata & Languages
+Arrange the following in the order of execution while proving a Language is non-Regular using Pumping Lemma.
+A. Split in to xyz satisfying pumping Lemma conditions.
+B. Assume the language is regular.
+C. Choose a string of length ≥ pumping length.
+D. Show contradiction when pumping y.
+Choose the correct answer from the options given below:
+(1) B, C, D, A
+(2) C, D, A, B
+(3) B, C, A, D
+(4) A, B, C, D
+= 3
+~ The pumping lemma proof is a proof by contradiction, and it always follows the same order. First, assume the language L is regular (B), so the pumping lemma applies with some pumping length p. Second, choose a particular string w in L with |w| ≥ p (C); the choice matters, for example aᵖbᵖ for {aⁿbⁿ}. Third, consider every way of splitting w into xyz that satisfies the lemma's conditions, |xy| ≤ p and |y| ≥ 1 (A). Fourth, show that pumping y, that is taking xyⁱz for some i such as 0 or 2, gives a string not in L, which contradicts the lemma (D); so L cannot be regular. The order is B, C, A, D, option 3. Remember that the pumping lemma can only prove a language is NOT regular; a language that satisfies the pumping conditions is not thereby proved regular.
+
+Q 54 | toc | Compilers
+Arrange the following tasks of Lexical Analyzer in correct sequence:
+A. Token Generation.
+B. Removal of comments/White sphere.
+C. Buffering and reading source characters.
+D. Return token stream to parser.
+(1) A, B, C, D
+(2) B, A, C, D
+(3) C, B, A, D
+(4) B, A, D, C
+= 3
+~ The lexical analyser (scanner) is the first phase of a compiler, and its work flows in this order. First, it buffers and reads the source program character by character, usually with a two-buffer scheme and sentinels to cut I/O cost (C). Second, it strips out comments and white space (blanks, tabs, newlines), which the later phases do not need (B). Third, it groups the remaining characters into lexemes and generates tokens such as id, number, keyword and operator, entering identifiers into the symbol table (A). Fourth, it returns the token stream to the parser, usually one token at a time whenever the parser calls getNextToken() (D). The order is C, B, A, D, option 3. Lexical analysers are generated from regular-expression specifications by tools such as Lex or Flex, and they also report lexical errors with line numbers.
+
+Q 55 | toc | Automata & Languages
+If r₁ and r₂ are regular expressions, then which of the following are correct.
+A. L(r₁ + r₂) = L(r₁) ∪ L(r₂)
+B. L(r₁ · r₂) = L(r₁) L(r₂)
+C. L((r₁)) = L(r₁)
+D. L(r₁*) = (L(r₁))*
+(1) A & B Only
+(2) B, C & D Only
+(3) A, C & D Only
+(4) A, B, C & D
+= 4
+~ These are the basic rules that define the language of a regular expression. A: the language of a union r₁ + r₂ is the union of their languages, L(r₁) ∪ L(r₂). B: the language of a concatenation r₁·r₂ is the concatenation of the languages, L(r₁)L(r₂), the set of strings xy with x in L(r₁) and y in L(r₂). C: putting brackets around a regular expression does not change its language, L((r₁)) = L(r₁); brackets only show grouping. D: the language of the Kleene star r₁* is the Kleene closure of L(r₁), that is ε together with all finite concatenations of strings from L(r₁). All four statements are part of the formal definition, so the answer is A, B, C and D, option 4. Together with the base cases (∅, ε and each single symbol a), these rules define exactly the regular languages.
+
+Q 56 | toc | Automata & Languages
+Which of the following languages cannot be accepted by push down automata?
+A. L = { aⁿ bⁿ cⁿ : n ≥ 0 }
+B. L = { a^p : p is Prime }
+C. L = { wcw^R : w ∈ (a, b)* }
+D. L = { w ∈ (a, b)* : n_a(w) = n_b(w) }
+E. L = { aⁿ b^m c^(n+m) : n ≥ 0, m ≥ 0 }
+(1) A, C & D Only
+(2) B, D & E Only
+(3) A & B Only
+(4) C & D Only
+= 3
+~ A pushdown automaton (PDA) accepts exactly the context-free languages. A: aⁿbⁿcⁿ needs three counts to match, but a PDA has only one stack; it is not context-free (pumping lemma for CFLs), so no PDA accepts it. B: {aᵖ : p is prime} is not context-free (it is not even regular, and over a one-letter alphabet every context-free language is regular), so no PDA accepts it. C: wcwᴿ is accepted by a deterministic PDA: push w, see the centre marker c, then pop and match wᴿ. D: strings with equal numbers of a's and b's are accepted by a PDA that uses the stack as a counter. E: aⁿbᵐcⁿ⁺ᵐ is accepted by pushing a symbol for every a and every b and popping one for every c. So the languages that cannot be accepted are A and B only, option 3. Both A and B are context-sensitive, so they need a linear bounded automaton.
+
+Q 57 | toc | Compilers
+Match the LIST-I with LIST-II
+LIST-I Input | LIST-II Compiler Phase
+A. Syntax Tree | I. Code Generator
+B. Character Stream | II. Syntax Analyzer
+C. Intermediate Representation | III. Semantic Analyzer
+D. Token Stream | IV. Lexical Analyzer
+(1) A-II, B-III, C-IV, D-I
+(2) A-III, B-IV, C-I, D-II
+(3) A-III, B-I, C-IV, D-II
+(4) A-I, B-IV, C-II, D-III
+= 2
+~ Each compiler phase takes the output of the previous one as its input. The lexical analyser reads the character stream of the source program and produces tokens, so B (character stream) matches IV. The syntax analyser takes the token stream and builds a parse or syntax tree, so D (token stream) matches II. The semantic analyser takes the syntax tree and checks types, declarations and scope, annotating the tree, so A (syntax tree) matches III. The code generator takes the intermediate representation (such as three-address code), usually after optimisation, and produces target machine code, so C (intermediate representation) matches I. The answer is A-III, B-IV, C-I, D-II, option 2. The full pipeline: character stream → lexical analysis → tokens → syntax analysis → syntax tree → semantic analysis → annotated tree → intermediate code generation → optimisation → code generation → target code, with the symbol table and error handler shared by all phases.
+
+Q 58 | toc | Automata & Languages
+Match the LIST-I with LIST-II
+LIST-I Grammar | LIST-II All productions are of the form
+A. Regular Grammar | I. A → aX, where a ∈ T and X ∈ V*
+B. Unrestricted Grammar | II. A → xB, A → x or A → Bx, A → x where A, B ∈ V and x ∈ T*
+C. Chomsky Normal Form | III. x → y, where x ∈ (V ∪ T)^+ and y ∈ (V ∪ T)*
+D. Greibach Normal Form | IV. A → BC or A → a, where A, B, C are in V and a is in T.
+(1) A-II, B-III, C-I, D-IV
+(2) A-I, B-III, C-II, D-IV
+(3) A-II, B-III, C-IV, D-I
+(4) A-II, B-IV, C-I, D-III
+= 3
+~ Recognise each grammar by the shape of its productions. A regular grammar is right-linear (A → xB, A → x) or left-linear (A → Bx, A → x), with x a string of terminals, so A matches II. An unrestricted (type-0) grammar allows any production x → y where the left side x is a non-empty string of variables and terminals and y is any string, so B matches III. Chomsky Normal Form (CNF) allows only A → BC (two variables) or A → a (one terminal), so C matches IV. Greibach Normal Form (GNF) requires every production to start with a terminal followed by any number of variables, A → aX with a ∈ T and X ∈ V*, so D matches I. The answer is A-II, B-III, C-IV, D-I, option 3. Every context-free language without ε can be written in both CNF and GNF; CNF is used in the CYK parsing algorithm, and GNF ensures one terminal is consumed at each derivation step.
+
+Q 59 | net | Network Models & Protocols
+Dialog control is a function of the which layer
+(1) Network Layer
+(2) Transport Layer
+(3) Session Layer
+(4) Presentation Layer
+= 3
+~ In the OSI reference model, dialog control is a function of the session layer (layer 5). The session layer sets up, manages and ends sessions between two communicating processes. Dialog control decides who may send and when: communication can be half-duplex (one side at a time, managed with a token) or full-duplex. The session layer also provides synchronisation: it inserts checkpoints (synchronisation points) into a long data stream, so that after a crash only the data after the last checkpoint needs to be resent. The other layers have different jobs: the network layer handles logical addressing and routing, the transport layer provides process-to-process delivery, segmentation, flow and error control, and the presentation layer handles translation, encryption and compression. So the answer is option 3. In the TCP/IP suite there is no separate session layer; its functions are folded into the application layer.
+
+Q 60 | net | Data Communication
+Assume a signal travels through a transmission medium and its power is reduced to one-half of means P₂ = 1/2 P₁. What is the power loss in attenuation?
+(1) -6 db
+(2) -3 db
+(3) -1.5 db
+(4) -1 db
+= 2
+~ Attenuation is the loss of signal power as it travels through a medium, and it is measured in decibels: dB = 10 log₁₀(P₂ / P₁). Here P₂ = P₁/2, so dB = 10 log₁₀(0.5) = 10 × (−0.301) ≈ −3 dB. The negative sign shows a loss: halving the power is a loss of about 3 dB, option 2. Similarly, doubling the power is a gain of about +3 dB, and reducing power to one-tenth is −10 dB. Decibels are convenient because the gains and losses of several stages simply add: a signal that loses 3 dB in one segment, gains 7 dB in an amplifier and loses 3 dB again ends with a net gain of +1 dB. When voltages rather than powers are compared, the formula becomes 20 log₁₀(V₂ / V₁), because power is proportional to the square of voltage.
+
+Q 61 | net | Network Models & Protocols
+Which of the following statement are true for link state routing
+A. Link state Routing is suffer from count-to-infinity problem.
+B. Link state Routing uses flooding in the network to distribute link state packets.
+C. Each router creates its own link state packet.
+D. Every router has exactly the same link state database.
+E. Each router finds its own shortest paths to the other routers by using distance vector routing.
+(1) A & E Only
+(2) B, C & D Only
+(3) A, B, C & D Only
+(4) A, B & E Only
+= 2
+~ In link state routing (for example OSPF and IS-IS), each router discovers its neighbours and the cost of each link, and builds its own link state packet (LSP) listing them, so C is true. LSPs are distributed to every router by reliable flooding, so B is true. Because every router receives every LSP, all routers end up with the same link state database, a complete map of the network, so D is true. Each router then runs Dijkstra's shortest path algorithm on that map, not distance vector routing, so E is false. The count-to-infinity problem belongs to distance vector routing (for example RIP), where routers know only distances learnt from neighbours and bad news spreads slowly; link state routing avoids it because each router knows the whole topology, so A is false. The true set is B, C and D only, option 2. Link state needs more memory and CPU, but converges faster.
+
+Q 62 | net | Data Communication
+Which statements are true for digital to digital Encoding schemes.
+A. Unipolar encoding uses one level of value.
+B. Unipolar encoded signal contains a direct current component(a component with zero frequency)
+C. In NRZ-L, the level of the signal is dependent upon the state of the bit.
+D. In NRZ-I, the signal is not inverted of a 1 is an encountered.
+E. RZ encoding scheme removes both DC components and problem of synchronization.
+(1) A, B, C & E Only
+(2) A, C, D & E Only
+(3) B, C, D & E Only
+(4) A, B, D & E Only
+= 1
+~ These statements follow Forouzan's description of line coding. A is true: unipolar encoding uses only one voltage level besides zero (for example +V for 1 and 0 V for 0). B is true: because all its pulses are of one polarity, a unipolar signal has a non-zero average, a DC (zero-frequency) component, which cannot pass through some media. C is true: in NRZ-L (non-return-to-zero level) the signal level depends directly on the bit value. D is false: in NRZ-I (non-return-to-zero invert) the signal IS inverted when a 1 is encountered, and stays the same for a 0; it is the transition, not the level, that carries the information. E is accepted in the key: RZ (return-to-zero) uses three levels and returns to zero in the middle of every bit, so each bit has a transition that keeps the receiver synchronised, and its positive and negative pulses remove the DC component, at the cost of more bandwidth. So A, B, C and E, option 1.
+
+Q 63 | net | Network Security
+Given below are two statements: one is labelled as Assertion A and the other is labelled as Reason R
+Assertion A: Asymmetric key cryptography is significant slower than symmetric key cryptography.
+Reason R: Asymmetric key cryptography is based on complex mathematical structure to secure data.
+In the light of the above statements, choose the most appropriate answer from the options given below
+(1) Both A and R are correct and R is the correct explanation of A
+(2) Both A and R are correct but R is NOT the correct explanation of A
+(3) A is correct but R is not correct
+(4) A is not correct but R is correct
+= 1
+~ Asymmetric (public key) cryptography, such as RSA or elliptic-curve cryptography, is much slower than symmetric cryptography, such as AES or DES, often by a factor of hundreds or thousands. Assertion A is correct. The reason is the one given in R: asymmetric algorithms are built on hard mathematical problems, for example factorising the product of two large primes (RSA) or the discrete logarithm problem (Diffie-Hellman, ECC). They need operations such as modular exponentiation on numbers of 2048 bits or more, while symmetric ciphers use fast bit operations such as substitution, permutation and XOR. So R correctly explains A, option 1. That is why real systems such as TLS (HTTPS) use hybrid encryption: asymmetric cryptography is used only to exchange or agree on a short session key, and the bulk data is then encrypted with a fast symmetric cipher. Asymmetric keys are also used for digital signatures.
+
+Q 64 | net | Network Models & Protocols
+Given below are two statements: one is labelled as Assertion A and the other is labelled as Reason R
+Assertion A: 1-persistent CSMA provides low delay under low load conditions.
+Reason R: When the channel is free, stations transmits immediately without any random delay, ensuring quick access and minimal delay.
+In the light of the above statements, choose the most appropriate answer from the options given below
+(1) Both A and R are correct and R is the correct explanation of A
+(2) Both A and R are correct but R is NOT the correct explanation of A
+(3) A is correct but R is not correct
+(4) A is not correct but R is correct
+= 1
+~ In 1-persistent CSMA a station that wants to send senses the channel; if the channel is idle it transmits immediately, with probability 1; if it is busy, it keeps sensing and transmits as soon as the channel becomes free. Under low load the channel is usually idle, so a station sends at once with no random waiting, which gives very low delay: Assertion A is correct, and Reason R states exactly why, so R explains A, option 1. The weakness appears under heavy load: if several stations are waiting for a busy channel, they all transmit the moment it becomes free, so collisions become very likely. Non-persistent CSMA waits a random time before sensing again (fewer collisions but more delay), and p-persistent CSMA transmits with probability p when the channel is idle, a compromise used in slotted channels. Ethernet's CSMA/CD is 1-persistent with collision detection and binary exponential backoff.
+
+Q 65 | net | Network Models & Protocols
+Match the LIST-I with LIST-II
+LIST-I | LIST-II
+A. 190.10.75.250 | I. Class E IP address
+B. 230.41.10.20 | II. Class B IP address
+C. 242.9.20.80 | III. Class A IP address
+D. 127.10.125.230 | IV. Class D IP adddress
+(1) A-I, B-II, C-III, D-IV
+(2) A-II, B-I, C-IV, D-III
+(3) A-II, B-IV, C-I, D-III
+(4) A-III, B-I, C-II, D-IV
+= 3
+~ In classful IPv4 addressing the first octet decides the class. Class A: 0–127 (first bit 0); 127 is reserved for loopback but still lies in the class A range, so 127.10.125.230 is class A (D matches III). Class B: 128–191 (first bits 10), so 190.10.75.250 is class B (A matches II). Class C: 192–223 (first bits 110). Class D: 224–239 (first bits 1110), used for multicast, so 230.41.10.20 is class D (B matches IV). Class E: 240–255 (first bits 1111), reserved for experimental use, so 242.9.20.80 is class E (C matches I). The answer is A-II, B-IV, C-I, D-III, option 3. Default masks: class A /8 (255.0.0.0), class B /16, class C /24. Classful addressing has been replaced on the Internet by CIDR (classless addressing), but exam questions on classes remain common.
+
+Q 66 | net | Network Models & Protocols
+Match the LIST-I with LIST-II
+LIST-I | LIST-II
+A. SMTP | I. Application layer
+B. BGP | II. Transport layer
+C. TCP | III. Data Link Layer
+D. PPP | IV. Network Layer
+(1) A-I, B-II, C-III, D-IV
+(2) A-II, B-I, C-IV, D-III
+(3) A-IV, B-II, C-III, D-I
+(4) A-I, B-IV, C-II, D-III
+= 4
+~ SMTP (Simple Mail Transfer Protocol), which sends e-mail between servers on port 25, is an application layer protocol, so A matches I. TCP is the transport layer's reliable, connection-oriented protocol, so C matches II. PPP (Point-to-Point Protocol), used to carry IP over a serial or dial-up link with framing, authentication (PAP/CHAP) and link configuration, is a data link layer protocol, so D matches III. BGP (Border Gateway Protocol) is the inter-domain routing protocol of the Internet, so by function it belongs to routing at the network layer, and the key places it there (B matches IV), even though BGP messages are actually carried over TCP port 179. The answer is A-I, B-IV, C-II, D-III, option 4. Other routing protocols: RIP (distance vector, runs over UDP port 520) and OSPF (link state, runs directly over IP, protocol number 89).
+
+Q 67 | net | Network Models & Protocols
+Arrange the following interframe time interval in increasing order.
+A. PIFS(PCF interframe Spacing)
+B. DIFS(DCF interframe Spacing)
+C. SIFS(Short interframe Spacing)
+D. EIFS (Extended interframe Spacing)
+(1) A, B, C, D
+(2) B, C, A, D
+(3) D, A, B, C
+(4) C, A, B, D
+= 4
+~ IEEE 802.11 (Wi-Fi) uses interframe spaces (IFS) of different lengths to give priority to different kinds of frames: the shorter the wait, the higher the priority. SIFS (Short IFS) is the shortest; it is used before ACK, CTS and the next fragment of a burst, so these frames always win. PIFS (PCF IFS) = SIFS + one slot time; it lets the access point using the point coordination function take control before ordinary stations. DIFS (DCF IFS) = SIFS + two slot times; ordinary stations using the distributed coordination function (CSMA/CA) must wait DIFS before contending. EIFS (Extended IFS) is the longest; a station uses it after receiving a corrupted frame, so that it does not interrupt an ongoing exchange it could not decode. Increasing order: SIFS < PIFS < DIFS < EIFS, that is C, A, B, D, option 4. Memory aid: S-P-D-E.
+
+Q 68 | net | Data Communication
+Arrange the following steps for Pulse Code Modulation (PCM).
+A. Sampling
+B. Low-Pass filter
+C. Encoding
+D. Quantization
+(1) A, B, C, D
+(2) B, C, D, A
+(3) B, A, D, C
+(4) D, C, B, A
+= 3
+~ Pulse Code Modulation (PCM) turns an analog signal into a digital bit stream in a fixed sequence. First, a low-pass (anti-aliasing) filter removes frequencies above the highest frequency we want to keep, so that sampling does not cause aliasing (B). Second, sampling takes the signal's amplitude at regular intervals; by the Nyquist theorem the sampling rate must be at least twice the highest frequency, for example 8,000 samples per second for 4 kHz telephone voice (A). Third, quantization rounds each sample to the nearest of a fixed set of levels, which introduces quantization error (D). Fourth, encoding converts each quantized level into a binary code word, for example 8 bits per sample, giving 64 kbps for voice (C). So the order is B, A, D, C, option 3. The receiver reverses the process: decode, then smooth with a low-pass filter to rebuild the analog signal.
+
+Q 69 | ai | Search & Knowledge Representation
+Which planning approach is used for environment with no observations?
+(1) Hierarchical planning
+(2) Reactive planning
+(3) Conformant planning
+(4) Contingency Planning
+= 3
+~ When an agent receives no observations at all, it cannot check where it is during execution, so it needs a plan that works in every possible state it might be in. This is conformant planning, also called sensorless planning (Russell and Norvig). The agent reasons over belief states, the set of all states it could be in, and finds a sequence of actions that reaches the goal from all of them; for example, a vacuum robot that does not know its position can still clean both squares by doing Right, Suck, Left, Suck. Contingency (conditional) planning is for partially observable or nondeterministic environments: the plan contains branches that depend on what the agent perceives. Reactive planning chooses actions directly from current perceptions, and hierarchical planning breaks high-level actions into lower-level steps. So the answer is option 3. Replanning (online planning) is another approach: execute, monitor, and plan again when things go wrong.
+
+Q 70 | ai | Search & Knowledge Representation
+Which logic is designed to address the problem of referential opacity in propositional attitudes?
+(1) Regular Logic
+(2) Modal Logic
+(3) First-order logic
+(4) Predicate logic
+= 2
+~ Propositional attitudes are mental states such as "believes", "knows" or "wants" that relate an agent to a proposition. They show referential opacity: in "Lois believes Superman can fly", replacing "Superman" with the equal term "Clark Kent" can change the truth of the sentence, because Lois may not know they are the same person. Ordinary first-order (predicate) logic is referentially transparent: equal terms can always be substituted for each other without changing the truth value, so it cannot represent this. Modal logic was designed for such contexts. It adds modal operators, for example K_A P ("agent A knows P") or B_A P ("A believes P"), whose meaning is defined over possible worlds; a statement is known if it is true in every world the agent considers possible. Substitution of equals inside a modal operator is then not automatically allowed, which models referential opacity. Answer: option 2.
+
+Q 71 | ai | Natural Language Processing
+What is the space complexity of the CYK algorithm for the P table, where n is the number of words in the sentence and m is the number of non terminal symbols in the grammar?
+(1) O(n³)
+(2) O(nm²)
+(3) O(n²m)
+(4) O(n²m²)
+= 3
+~ The CYK (Cocke–Younger–Kasami) algorithm parses a sentence with a context-free grammar in Chomsky Normal Form using dynamic programming. Its table P[i, j, A] records whether the non-terminal A can generate the substring that starts at word i and has length j (or ends at word j). There are about n²/2 substrings (pairs of start and length) for a sentence of n words, and for each substring the table stores an entry for each of the m non-terminals. So the space needed is O(n²m), option 3. The time complexity is O(n³m), or O(n³·|G|) in terms of grammar size, because for each of the O(n²) cells the algorithm tries O(n) split points and the grammar rules. Russell and Norvig present CYK as the standard chart parser for probabilistic context-free grammars, where each cell stores the probability of the best parse.
+
+Q 72 | ai | Search & Knowledge Representation
+In artificial intelligence, the term "Turing Test" is primarily associated with:
+(1) Testing neural network convergence
+(2) Measuring computational efficiency of algorithm
+(3) Evaluating machine ability to exhibit human-like behavior.
+(4) Verifying correctness of AI search algorithm
+= 3
+~ The Turing Test was proposed by Alan Turing in his 1950 paper "Computing Machinery and Intelligence", where he replaced the question "Can machines think?" with the "imitation game". A human interrogator holds text conversations with a hidden human and a hidden machine; if the interrogator cannot reliably tell which is the machine, the machine is said to pass. So the test evaluates a machine's ability to exhibit intelligent, human-like behaviour, option 3. It is not about neural network convergence, computational efficiency or the correctness of search algorithms. In AI textbooks, the Turing Test is the "acting humanly" approach to defining AI, and passing it would need natural language processing, knowledge representation, automated reasoning and machine learning; the "total Turing Test" adds computer vision and robotics. Criticisms include Searle's Chinese Room argument, which says imitation is not the same as understanding.
+
+Q 73 | ai | Machine Learning & Neural Networks
+Given below are two statements: one is labelled as Assertion A and the other is labelled as Reason R
+Assertion A: Unsupervised learning algorithms are used for tasks like data summarization and exploratory data analysis.
+Reason R: Unsupervised learning requires labelled dataset to find relationships and patterns in data.
+In the light of the above statements, choose the most appropriate answer from the options given below
+(1) Both A and R are correct and R is the correct explanation of A
+(2) Both A and R are correct but R is NOT the correct explanation of A
+(3) A is correct but R is not correct
+(4) A is not correct but R is correct
+= 3
+~ Assertion A is correct: unsupervised learning finds structure in data without known outputs, so it is used for clustering (k-means, hierarchical clustering), dimensionality reduction and data summarisation (PCA), association rules (Apriori) and exploratory data analysis, where we want to discover groups or patterns we did not know about. Reason R is wrong: unsupervised learning does NOT require labelled data; working with unlabelled data is its defining feature. Supervised learning is the kind that needs labelled examples (input with correct output). Semi-supervised learning uses a small amount of labelled data with a large amount of unlabelled data, and reinforcement learning learns from rewards rather than labels. Hence A is correct but R is not correct, option 3. Typical examples: customer segmentation (unsupervised) versus spam detection from labelled e-mails (supervised).
+
+Q 74 | ai | Machine Learning & Neural Networks
+Consider the following statements about reinforcement learning.
+A. The adaptive dynamic programming agent leaves the transition model between states utilizes to solve the corresponding Markov decision process using dynamic programming.
+B. Temporal difference needs a transition model to perform its updates.
+C. The prioritized sweeping heuristic focuses on adjusting states with successors that have undergone significant changes in utility estimates.
+D. The approach of modified policy iteration involves adopting a simplified value utility estimates following each change to the learned model.
+Choose the correct answer from the options given below :
+(1) A, B & C Only
+(2) A, B & D Only
+(3) A, C & D Only
+(4) B, C & D Only
+= 3
+~ These statements come from the passive reinforcement learning chapter of Russell and Norvig. A is true: an adaptive dynamic programming (ADP) agent learns the transition model of the environment from experience and then solves the resulting Markov decision process with dynamic programming. B is false: temporal-difference (TD) learning is model-free; it updates a state's utility from the observed successor, U(s) ← U(s) + α(R(s) + γU(s') − U(s)), with no transition model at all. C is true: prioritized sweeping is a heuristic that first adjusts the states whose likely successors have just had large changes in their utility estimates. D is true: modified policy iteration does a few simplified value-iteration updates of the utility estimates after each change to the learned model, instead of solving the equations exactly. The true set is A, C and D, option 3. Q-learning and SARSA are model-free like TD.
+
+Q 75 | ai | Search & Knowledge Representation
+In a multi-agent system(MAS), what are the key characteristics of individual agents?
+A. They must be identical in their capabilities and goals.
+B. They are autonomous and act independently.
+C. They interact with each other and their environment.
+D. They are controlled by a single, centralized authority at all times.
+Choose the correct answer from the options given below :
+(1) A, B & C Only
+(2) B, C & D Only
+(3) B & D Only
+(4) A & D Only
+= 1
+~ In a multi-agent system (MAS), the key characteristics of agents are autonomy, meaning each agent acts independently on its own information and goals (B), and interaction, meaning agents communicate, cooperate, coordinate or compete with each other and act on a shared environment (C). D is clearly false: being under a single central authority at all times is the opposite of a MAS, which is decentralised. A is also not a general property, since agents in a MAS are often heterogeneous, with different capabilities and goals (a buyer agent and a seller agent, for example). However, among the options only option 1 contains both B and C without the false statement D, and NTA's final key gives option 1 (A, B and C). Read it as "B and C are the defining features"; the correct set strictly would be B and C only, which is not offered. (Official key; some sources differ.)
+
+Q 76 | ai | Natural Language Processing
+Arrange the following sequence related to FASTUS system:
+A. Basic-group handling
+B. Structure merging
+C. Tokenization
+D. Complex phrase handling
+E. Complex word handling
+Choose the correct answer from the options given below :
+(1) C, A, D, E, B
+(2) E, A, C, D, B
+(3) C, E, A, D, B
+(4) C, E, D, A, B
+= 3
+~ FASTUS (Finite State Automaton Text Understanding System) is an information extraction system built as a cascade of finite-state transducers, described in Russell and Norvig. Its stages run in this order: first, tokenization breaks the text into tokens (C); second, complex-word handling recognises multi-word units such as "set up" and "joint venture" and company names (E); third, basic-group handling chunks words into noun groups, verb groups and prepositions (A); fourth, complex-phrase handling combines basic groups into complex phrases such as "joint venture with Toyota" (D); fifth, structure merging combines the structures built in earlier steps into templates with filled slots (B). The order is C, E, A, D, B, option 3. Each stage is a finite-state machine that processes the output of the previous one, which made FASTUS fast and accurate on news texts (it was built at SRI for the Message Understanding Conferences).
+
+Q 77 | ai | Natural Language Processing
+Arrange the following steps of Natural Language Processing pipeline in correct order
+A. Syntax Analysis
+B. Morphological Analysis
+C. Pragmatics
+D. Semantic analysis.
+Choose the correct answer from the options given below :
+(1) A, B, C, D
+(2) B, A, D, C
+(3) B, D, A, C
+(4) A, C, B, D
+= 2
+~ A classical NLP pipeline goes from the smallest units to the whole context. Morphological analysis comes first: it breaks words into morphemes, finds roots and affixes and handles forms such as "running" = run + ing (B). Syntax analysis (parsing) then checks how the words combine into phrases and sentences according to the grammar and builds a parse tree (A). Semantic analysis assigns meaning to words and sentences, resolving word senses and building a logical representation (D). Pragmatic analysis finally interprets the sentence in its context and the speaker's intention, for example understanding "Can you pass the salt?" as a request (C). The order is B, A, D, C, option 2. Some lists add lexical analysis (tokenisation) at the start and discourse integration (how a sentence relates to the ones around it, such as resolving pronouns) before pragmatics.
+
+Q 78 | ai | Machine Learning & Neural Networks
+Given below are two statements: one is labelled as Assertion A and the other is labelled as Reason R
+Assertion A: Neural networks are capable of approximating any continuous function to an arbitrary degree of accuracy.
+Reason R: This is explained by the universal approximation theorem.
+In the light of the above statements, choose the most appropriate answer from the options given below
+(1) Both A and R are correct and R is the correct explanation of A
+(2) Both A and R are correct but R is NOT the correct explanation of A
+(3) A is correct but R is not correct
+(4) A is not correct but R is correct
+= 1
+~ Assertion A is correct, and Reason R names the result that proves it. The universal approximation theorem (Cybenko 1989, Hornik 1991) states that a feed-forward neural network with a single hidden layer containing enough neurons, and a suitable non-linear activation function such as the sigmoid, can approximate any continuous function on a compact (closed and bounded) region to any desired accuracy. So R correctly explains A, option 1. Two points to remember: the theorem shows such a network exists, but it does not say how many neurons are needed (it may be very many) or how to find the weights by training; and it is the non-linearity of the activation that matters, since a network with only linear activations, however many layers it has, can represent only linear functions. Deep networks often achieve the same accuracy with far fewer neurons than one wide hidden layer.
+
+Q 79 | ai | Machine Learning & Neural Networks
+Given below are two statements: one is labelled as Assertion A and the other is labelled as Reason R
+Assertion A: In supervised learning, the model is trained using labelled data.
+Reason R: Supervised learning algorithms find patterns in data to predict outcomes without any prior knowledge of the correct output.
+In the light of the above statements, choose the most appropriate answer from the options given below
+(1) Both A and R are correct and R is the correct explanation of A
+(2) Both A and R are correct but R is NOT the correct explanation of A
+(3) A is correct but R is not correct
+(4) A is not correct but R is correct
+= 3
+~ Assertion A is correct: supervised learning trains a model on labelled data, that is input–output pairs such as e-mails marked "spam" or "not spam", or house features paired with prices. The model learns a mapping from inputs to outputs and is then used to predict outputs for new inputs. Reason R is wrong: supervised learning depends on prior knowledge of the correct output for every training example; that is what the labels are. Finding patterns without any knowledge of the correct output describes unsupervised learning. Hence A is correct but R is not correct, option 3. The two main kinds of supervised learning are classification (discrete output, for example decision trees, logistic regression, support vector machines) and regression (continuous output, for example linear regression). A model's quality is measured on test data it has not seen, using metrics such as accuracy or mean squared error.
+
+Q 80 | ai | Search & Knowledge Representation
+Match the LIST-I with LIST-II
+LIST-I | LIST-II
+A. Expert systems | I. Medical Diagnosis
+B. NLP | II. Text Summarization
+C. Computer Vision | III. Image Classification
+D. ML | IV. Predictive Analysis
+(1) A-I, B-II, C-III, D-IV
+(2) A-II, B-I, C-III, D-IV
+(3) A-II, B-III, C-I, D-IV
+(4) A-III, B-II, C-I, D-IV
+= 1
+~ Match each AI field with its typical application. Expert systems capture the knowledge of human experts as rules and reason with it; the classic examples are in medical diagnosis, such as MYCIN (diagnosis of blood infections), so A matches I. Natural language processing deals with human language, and text summarisation (producing a short summary of a long document) is an NLP task, so B matches II. Computer vision interprets images and video; image classification (deciding what an image shows) is a core vision task, so C matches III. Machine learning builds models from data to make predictions, so predictive analysis, for example forecasting sales or customer churn, matches D with IV. The answer is A-I, B-II, C-III, D-IV, option 1. Other examples: DENDRAL (chemical analysis) and XCON (computer configuration) were also early expert systems.
+
+Q 81 | ai | Search & Knowledge Representation
+Match the LIST-I with LIST-II
+LIST-I | LIST-II
+A. Definite clause | I. Forward Chaining
+B. Horn Clause | II. At most one is positive literals
+C. Goal Clause | III. No positive literals
+D. Inference with Horn clause | IV. Exactly one is positive literals
+(1) A-II, B-IV, C-III, D-I
+(2) A-IV, B-II, C-I, D-III
+(3) A-II, B-III, C-I, D-IV
+(4) A-IV, B-II, C-III, D-I
+= 4
+~ A clause is a disjunction of literals, and these clause types are defined by how many positive literals they contain. A definite clause has exactly one positive literal, for example ¬A ∨ ¬B ∨ C, which is the rule A ∧ B ⇒ C, so A matches IV. A Horn clause has at most one positive literal, so it is either a definite clause or a goal clause, so B matches II. A goal clause has no positive literals, for example ¬A ∨ ¬B, which is the constraint "A and B cannot both be true", so C matches III. Inference with Horn clauses can be done by forward chaining (data-driven, from known facts towards conclusions) or backward chaining (goal-driven), both in time linear in the size of the knowledge base; forward chaining is the matching item here, so D matches I. The answer is A-IV, B-II, C-III, D-I, option 4. Prolog programs are built from definite clauses and answer queries by backward chaining.
+
+Q 82 | arch | Input-Output Organization
+Arrange the following events in correct order when an interrupt occurs during instruction execution.
+A. Save program counter (PC) and status register.
+B. Fetch interrupt vector from memory.
+C. Execute the interrupted instruction completely.
+D. Transfer control to interrupt service routine (ISR)
+E. Restore PC and register after ISR
+Choose the correct answer from the options given below :
+(1) A, B, C, D, E
+(2) E, D, C, B, A
+(3) C, A, B, D, E
+(4) A, B, E, C, D
+= 3
+~ When an interrupt request arrives, the CPU does not stop in the middle of an instruction. First it completes the instruction it is executing (C). Then it saves the program counter and the status register (flags), usually on the stack, so that the interrupted program can be resumed exactly where it stopped (A). Next it identifies the source and fetches the interrupt vector, the address of the right interrupt service routine (ISR), from the vector table in memory (B). Control is transferred to the ISR, which services the device (D). Finally, the return-from-interrupt instruction restores the PC and the saved registers, and the interrupted program continues (E). So the order is C, A, B, D, E, option 3. Interrupts are checked at the end of each instruction cycle; the ISR itself usually saves any general registers it uses and re-enables interrupts as needed.
+
+Q 83 | arch | CPU & Memory
+Which of the following are characteristics of RISC architecture:
+A. Large instruction set with many adversing modes.
+B. Fixed instruction length.
+C. Emphasis on software rather than hardware.
+D. Simple instruction that execute in one cycle.
+Choose the correct answer from the options given below :
+(1) A, B Only
+(2) B, C, D Only
+(3) A, C, D only
+(4) A, B, C, D
+= 2
+~ RISC (Reduced Instruction Set Computer) designs use a small set of simple instructions, most of which execute in one clock cycle (D true), all of the same fixed length, which makes fetching, decoding and pipelining easy (B true). Because each instruction does little, more work is shifted to software: the compiler must schedule instructions and use the many registers well, so RISC emphasises software rather than complex hardware (C true). A large instruction set with many addressing modes is the hallmark of CISC (Complex Instruction Set Computer), such as Intel x86, not RISC; RISC has few addressing modes and is a load-store architecture, where only load and store instructions access memory. So B, C and D only, option 2. Examples of RISC processors: ARM, MIPS, RISC-V, SPARC. CISC instructions are variable in length and often use microprogrammed control, while RISC uses hardwired control.
+
+Q 84 | net | Network Models & Protocols
+Match the LIST-I with LIST-II
+LIST-I | LIST-II
+A. Address resolution protocol | I. Map physical address to IP address
+B. Reverse address resolution protocol | II. Used by host and router to seed notification of datagram problem back to the sender.
+C. Internet control message protocol | III. Help a multi-cast router identify host in a LAN
+D. Internet Group message protocol | IV. Map IP address to physical address.
+(1) A-I, B-II, C-III, D-IV
+(2) A-II, B-I, C-IV, D-III
+(3) A-IV, B-II, C-III, D-I
+(4) A-IV, B-I, C-II, D-III
+= 4
+~ ARP (Address Resolution Protocol) finds the physical (MAC) address of a host when its IP address is known, by broadcasting a request on the LAN, so A matches IV. RARP (Reverse ARP) does the opposite, finding the IP address for a known physical address; it was used by diskless workstations at boot time and has been replaced by BOOTP and DHCP, so B matches I. ICMP (Internet Control Message Protocol) is used by hosts and routers to send error and query messages about datagram problems back to the sender, for example destination unreachable, time exceeded and echo request/reply (used by ping and traceroute), so C matches II. IGMP (Internet Group Management Protocol) lets a multicast router learn which hosts on its LAN belong to which multicast groups, so D matches III. The answer is A-IV, B-I, C-II, D-III, option 4.
+
+Q 85 | arch | CPU & Memory
+Given below are two statements: one is labelled as Assertion A and the other is labelled as Reason R
+Assertion A: Instruction pipelining improves CPU throughput.
+Reason R: Pipelining decreases the execution time of each individual instruction.
+In the light of the above statements, choose the most appropriate answer from the options given below
+(1) Both A and R are correct and R is the correct explanation of A
+(2) Both A and R are correct but R is NOT the correct explanation of A
+(3) A is correct but R is not correct
+(4) A is not correct but R is correct
+= 3
+~ Instruction pipelining overlaps the stages of different instructions (fetch, decode, execute, memory, write-back), like an assembly line. Once the pipeline is full, ideally one instruction finishes every clock cycle, so the number of instructions completed per unit time, the throughput, rises: for a k-stage pipeline the ideal speed-up approaches k. Assertion A is correct. Reason R is wrong: pipelining does not shorten the time each individual instruction takes (its latency). Each instruction still passes through all the stages, and latches between stages and pipeline hazards can even make a single instruction take slightly longer than in an unpipelined design. The gain comes only from overlap. Hence A is correct but R is not correct, option 3. Throughput falls below the ideal because of hazards: structural (resource conflicts), data (dependences between instructions) and control (branches), handled by stalls, forwarding and branch prediction.
+
+Q 86 | se | Requirements & Design
+Arrange the following WebApp design layers from top to bottom:
+A. Navigation design
+B. Aesthetic Design
+C. Interface Design
+D. Content Design
+E. Performance Design
+Choose the correct answer from the options given below :
+(1) C, B, D, A, E
+(2) C, B, D, E, A
+(3) C, D, B, A, E
+(4) C, D, A, B, E
+= 1
+~ Pressman's WebApp design pyramid lists the design layers from the user-facing top to the technical bottom: interface design, aesthetic design, content design, navigation design, architecture design and component design. Interface design (C) is at the top because it is what the user directly meets. Aesthetic or graphic design (B) covers the look and feel: layout, colour, typography. Content design (D) defines the structure and layout of all the content and the objects in it. Navigation design (A) defines the navigational pathways that let users reach the content. Among the five items given, performance design (E) is the remaining, most technical layer and sits at the base, below navigation. So the top-to-bottom order is C, B, D, A, E, option 1. Remember the pyramid by this rule: the higher the layer, the closer it is to the user; the lower the layer, the closer it is to the technology.
+
+Q 87 | se | Testing & Quality
+Given below are two statements: one is labelled as Assertion A and the other is labelled as Reason R
+Assertion A: Higher cyclomatic complexity indicates a more complex program.
+Reason R: It is calculated based on the number of independent execution path in the program.
+In the light of the above statements, choose the most appropriate answer from the options given below
+(1) Both A and R are correct and R is the correct explanation of A
+(2) Both A and R are correct but R is NOT the correct explanation of A
+(3) A is correct but R is not correct
+(4) A is not correct but R is correct
+= 1
+~ Cyclomatic complexity, proposed by Thomas McCabe in 1976, measures the logical complexity of a program from its control-flow graph. It can be computed as V(G) = E − N + 2 (edges minus nodes plus 2), as the number of decision points plus 1, or as the number of regions of the planar flow graph. Its value equals the number of linearly independent paths through the program. A higher value means more decisions and more paths, so the program is more complex, harder to understand and needs more test cases: Assertion A is correct. Reason R gives the basis of the measure: it is computed from the number of independent execution paths, and that is precisely why a higher value indicates greater complexity, so R explains A, option 1. In basis path testing, V(G) gives the number of test cases needed to execute every independent path, and modules with V(G) above about 10 are often considered for redesign.
+
+Q 88 | se | Testing & Quality
+Which of the following statements are correct regarding task elaboration in interface design.
+A. Alpha testing is done at the developer's site in a controlled environment.
+B. Beta testing is done at the end-user site with developer presence.
+C. Acceptance testing may be very formal and last for weeks.
+D. Alpha testing always replaces Beta testing.
+Choose the correct answer from the options given below:
+(1) A, B, C Only
+(2) A, B, D Only
+(3) B, C, D Only
+(4) A, B, C, D
+= 1
+~ The question heading is muddled (it mentions interface design), but the statements are about acceptance testing, so judge them on that. A is true: alpha testing is done at the developer's site by representative users, with the developer watching and recording errors in a controlled environment. C is true: acceptance testing, done by the customer before accepting the software, can range from an informal "test drive" to a planned and systematic series of tests that may last weeks or months. D is false: alpha testing does not replace beta testing; they are done one after the other. B is doubtful: in Pressman's description, beta testing is done at end-user sites and the developer is generally NOT present, the software being used in a live environment the developer cannot control. Since D is false, option 1 (A, B, C) is the only possible choice, and it is NTA's key. (Official key; some sources differ.)
+
+Q 89 | se | Requirements & Design
+Match the LIST-I with LIST-II
+LIST-I | LIST-II
+A. Content coupling | I. Modifies internal data of another component
+B. Control Coupling | II. Pass control flag to influence logic
+C. Stamp Coupling | III. Uses entire structure/class as argument
+D. Data Coupling | IV. Passes long list of data arguments.
+Choose the correct answer from the options given below:
+(1) A-I, B-II, C-IV, D-III
+(2) A-II, B-IV, C-I, D-III
+(3) A-I, B-III, C-IV, D-II
+(4) A-I, B-II, C-III, D-IV
+= 4
+~ Coupling measures how strongly modules depend on each other; lower coupling is better. Content coupling, the worst kind, occurs when one module directly modifies or refers to the internal data or code of another, so A matches I. Control coupling occurs when one module passes a control flag that decides the logic inside the other module, so B matches II. Stamp coupling occurs when a whole data structure or object is passed as an argument although only parts of it are used, so C matches III. Data coupling, the best kind, occurs when modules communicate only through simple data parameters; Pressman notes that problems arise when the list of data arguments grows long, which is the description given here, so D matches IV. The answer is A-I, B-II, C-III, D-IV, option 4. Ranking from worst to best: content, common, external, control, stamp, data coupling. Cohesion should be high while coupling is low.
+
+Q 90 | se | Process Models
+Match the LIST-I with LIST-II
+LIST-I | LIST-II
+A. V-Model | I. Trigger transition
+B. Incremental process model | II. Classic life cycle
+C. Spiral Model | III. Risk Driven
+D. Concurrent Model | IV. Core product
+Choose the correct answer from the options given below:
+(1) A-IV, B-I, C-III, D-II
+(2) A-II, B-III, C-IV, D-I
+(3) A-II, B-I, C-III, D-IV
+(4) A-II, B-IV, C-III, D-I
+= 4
+~ The V-model is a variation of the waterfall model, which Pressman calls the classic life cycle: each development phase on the left of the V has a matching testing phase on the right, so A matches II. The incremental model delivers the software in increments, and its first increment is often a core product that delivers the basic requirements, with extra features added later, so B matches IV. The spiral model (Boehm) is a risk-driven process model: each loop includes risk analysis before deciding how to proceed, so C matches III. The concurrent model represents each activity as a set of states (inactive, under development, awaiting changes, done), and events trigger transitions from one state to another, so D matches I. The answer is A-II, B-IV, C-III, D-I, option 4. Other models: prototyping (for unclear requirements) and the Rapid Application Development (RAD) model (very short cycles).
+
+Q 91 | se | Project Management
+A project is planned for an enterprise accounting system with an estimated size 60 KLOC. The organization applies Basic COCOMO(Semi-Detached Mode with parameters:)
+--Effort = 3.0 (KLOC)^(1.0)
+--Development time = 2.5 (Effort)^(1/2)
+--Average cost per person-month (pm) = $10,000
+--A contingency margin of 10% effort is mandatory
+-- The client demands a detailed schedule if staff is capped at 15 engineers.
+Answer the following 5 questions based on this paragraph.
+What is the initial effort in Person-month (PM) before adding the contingency margin?
+(1) 240 PM
+(2) 260 PM
+(3) 180 PM
+(4) 200 PM
+= 3
+~ In Basic COCOMO the effort in person-months is Effort = a × (KLOC)^b. The question gives the coefficients as a = 3.0 and b = 1.0 for this project, with a size of 60 KLOC. So the initial effort = 3.0 × 60¹·⁰ = 3.0 × 60 = 180 person-months (PM), option 3. This is the effort before adding the mandatory contingency margin; adding 10% gives 180 × 1.1 = 198 PM, which is used in the later questions on cost and capped staffing. For reference, the standard Basic COCOMO constants are: organic mode a = 2.4, b = 1.05, c = 2.5, d = 0.38; semi-detached mode a = 3.0, b = 1.12, c = 2.5, d = 0.35; embedded mode a = 3.6, b = 1.20, c = 2.5, d = 0.32. The question simplifies the semi-detached exponents (b = 1.0 and d = 1/2), so always use the formula printed in the question rather than the memorised constants.
+
+Q 92 | se | Project Management
+A project is planned for an enterprise accounting system with an estimated size 60 KLOC. The organization applies Basic COCOMO(Semi-Detached Mode with parameters:)
+--Effort = 3.0 (KLOC)^(1.0)
+--Development time = 2.5 (Effort)^(1/2)
+--Average cost per person-month (pm) = $10,000
+--A contingency margin of 10% effort is mandatory
+-- The client demands a detailed schedule if staff is capped at 15 engineers.
+Answer the following 5 questions based on this paragraph.
+What is the estimated development time in months?
+(1) 28 Months
+(2) 26 Months
+(3) 34 Months
+(4) 12 Months
+= 3
+~ The development time formula given is Tdev = 2.5 × (Effort)^(1/2). Using the initial effort of 180 PM: √180 ≈ 13.42, so Tdev = 2.5 × 13.42 ≈ 33.5 months, which rounds to about 34 months, option 3. (Even with the 10% contingency, √198 ≈ 14.07 gives 35.2 months, still closest to 34 among the options, but the question builds on the initial effort.) In COCOMO the schedule grows much more slowly than the effort, because it depends on a fractional power of effort: doubling the effort does not double the time. This reflects the fact that a bigger project can use more people working in parallel. Note that the standard semi-detached exponent for time is 0.35, not 0.5; the question uses its own simplified parameters, so follow them exactly.
+
+Q 93 | se | Project Management
+A project is planned for an enterprise accounting system with an estimated size 60 KLOC. The organization applies Basic COCOMO(Semi-Detached Mode with parameters:)
+--Effort = 3.0 (KLOC)^(1.0)
+--Development time = 2.5 (Effort)^(1/2)
+--Average cost per person-month (pm) = $10,000
+--A contingency margin of 10% effort is mandatory
+-- The client demands a detailed schedule if staff is capped at 15 engineers.
+Answer the following 5 questions based on this paragraph.
+What is the implied average staffing level?
+(1) 8 Engineers
+(2) 5 Engineers
+(3) 10 Engineers
+(4) 12 Engineers
+= 2
+~ The average staffing level is the effort divided by the development time: Staff = Effort / Tdev = 180 PM / 33.5 months ≈ 5.4 persons, so about 5 engineers on average, option 2. This "implied" average is what the COCOMO estimates suggest if the project follows the nominal schedule. In practice staffing is not flat: according to the Putnam–Norden–Rayleigh curve, staff numbers build up slowly in the early phases, peak during coding and testing, and fall off towards delivery. Brooks' law warns that adding people to a late software project makes it later, because new members need training and communication paths grow as n(n − 1)/2. Average staffing helps the manager check whether the team available (here up to 15 engineers) is enough for the plan.
+
+Q 94 | se | Project Management
+A project is planned for an enterprise accounting system with an estimated size 60 KLOC. The organization applies Basic COCOMO(Semi-Detached Mode with parameters:)
+--Effort = 3.0 (KLOC)^(1.0)
+--Development time = 2.5 (Effort)^(1/2)
+--Average cost per person-month (pm) = $10,000
+--A contingency margin of 10% effort is mandatory
+-- The client demands a detailed schedule if staff is capped at 15 engineers.
+Answer the following 5 questions based on this paragraph.
+If the staff is capped at 15 engineers what is the revised calendar duration?
+(1) 20.0 Months
+(2) 18.4 Months
+(3) 13.2 Months
+(4) 22.0 Months
+= 3
+~ With the 10% contingency, the total effort is 180 × 1.10 = 198 person-months. If the team is capped at 15 engineers working full-time, the calendar duration is Effort / Staff = 198 / 15 = 13.2 months, option 3. This is a simple division and assumes that all 15 engineers can be used productively from the first month to the last, which is optimistic: COCOMO's own schedule estimate was about 34 months, so compressing the schedule to 13.2 months would in practice raise the effort, because more people need more coordination (Brooks' law). Barry Boehm suggested that a schedule can rarely be compressed by more than about 25% of the nominal value. Exam tip: when a question gives a staff cap and asks for the duration, divide the (contingency-included) effort by the number of staff.
+
+Q 95 | se | Project Management
+A project is planned for an enterprise accounting system with an estimated size 60 KLOC. The organization applies Basic COCOMO(Semi-Detached Mode with parameters:)
+--Effort = 3.0 (KLOC)^(1.0)
+--Development time = 2.5 (Effort)^(1/2)
+--Average cost per person-month (pm) = $10,000
+--A contingency margin of 10% effort is mandatory
+-- The client demands a detailed schedule if staff is capped at 15 engineers.
+Answer the following 5 questions based on this paragraph.
+Including 10% contingency margin what is the project cost?
+(1) $ 1.80 M
+(2) $ 1.98 M
+(3) $ 2.4 M
+(4) $ 2.36 M
+= 2
+~ The project cost equals effort × cost per person-month. Effort including the 10% contingency margin = 180 × 1.10 = 198 PM. Cost = 198 × $10,000 = $1,980,000 = $1.98 million, option 2. Without the contingency the cost would be 180 × $10,000 = $1.80 million (option 1), which is the trap answer for those who forget the margin. A contingency (management) reserve is added because early estimates are uncertain: Boehm's "cone of uncertainty" shows that at the feasibility stage, estimates can be off by a factor of up to four in either direction. Cost estimation models besides COCOMO include function point analysis, COCOMO II (which uses object points and function points) and Putnam's SLIM model. Note that COCOMO estimates labour effort only; hardware, licences and travel costs must be added separately.
+
+Q 96 | arch | Input-Output Organization
+A system transfer data blocks of 2000 bytes with programmed I/O, each byte transfer takes 6 CPU cycles, with direct memory access (DMA), the block transfer takes 3000 Cycles total, with CPU setup overhead of 200 cycles. The CPU clock is 1 GHZ. Answer the following 5 questions based on this paragraph.
+How many CPU cycles are spent using programmed I/O?
+(1) 2000
+(2) 6000
+(3) 12000
+(4) 20000
+= 3
+~ With programmed I/O the CPU itself moves every byte: it checks the device status and transfers each byte between the device and memory. Each byte costs 6 CPU cycles, and the block has 2000 bytes, so the CPU spends 2000 × 6 = 12,000 cycles on the transfer, option 3. During all this time the CPU can do nothing else; in pure programmed I/O (polling) it also wastes cycles busy-waiting while the device is not ready. Interrupt-driven I/O improves on this by letting the CPU do other work until the device interrupts, but the CPU still handles every byte or word. Direct memory access (DMA) removes the CPU from the data transfer itself, which the next questions in this set compare. Formula to remember: CPU cycles for programmed I/O = (number of bytes or words) × (cycles per byte or word).
+
+Q 97 | arch | Input-Output Organization
+A system transfer data blocks of 2000 bytes with programmed I/O, each byte transfer takes 6 CPU cycles, with direct memory access (DMA), the block transfer takes 3000 Cycles total, with CPU setup overhead of 200 cycles. The CPU clock is 1 GHZ. Answer the following 5 questions based on this paragraph.
+How many CPU cycles are spent with DMA?
+(1) 200 Cycles
+(2) 3000 Cycles
+(3) 3200 Cycles
+(4) 4000 Cycles
+= 1
+~ With direct memory access (DMA) the CPU only sets up the transfer: it gives the DMA controller the memory address, the byte count and the direction, and then continues with other work. The DMA controller moves the whole block between the device and memory on its own and interrupts the CPU when it is finished. The passage says the block transfer takes 3000 cycles in total, but those cycles are the DMA controller's (it steals memory-bus cycles, but does not use the CPU's instruction cycles); the CPU's own cost is only the setup overhead of 200 cycles. So the CPU cycles spent with DMA are 200, option 1. The trap answers are 3000 (the DMA transfer time) and 3200 (setup plus transfer). DMA modes include burst mode (the controller holds the bus for the whole block), cycle stealing (one word at a time) and transparent mode (only when the CPU is not using the bus).
+
+Q 98 | arch | Input-Output Organization
+A system transfer data blocks of 2000 bytes with programmed I/O, each byte transfer takes 6 CPU cycles, with direct memory access (DMA), the block transfer takes 3000 Cycles total, with CPU setup overhead of 200 cycles. The CPU clock is 1 GHZ. Answer the following 5 questions based on this paragraph.
+How much CPU time is consumed by programmed I/O ?
+(1) 12 μs
+(2) 20 μs
+(3) 24 μs
+(4) 30 μs
+= 1
+~ Programmed I/O uses 12,000 CPU cycles (2000 bytes × 6 cycles per byte). The CPU clock is 1 GHz, so one cycle takes 1/10⁹ second = 1 nanosecond. Total CPU time = 12,000 × 1 ns = 12,000 ns = 12 microseconds (μs), option 1. The conversion to remember: at 1 GHz, 1,000 cycles = 1 μs; at 2 GHz each cycle is 0.5 ns, so the same work would take 6 μs. In general, CPU time = number of cycles ÷ clock frequency, or number of cycles × clock period. For 2000 bytes this cost looks small, but it grows linearly with the block size and is paid on every transfer; for a disk or network device moving megabytes per second, programmed I/O would keep the processor almost fully busy just moving data, which is why such devices use DMA.
+
+Q 99 | arch | Input-Output Organization
+A system transfer data blocks of 2000 bytes with programmed I/O, each byte transfer takes 6 CPU cycles, with direct memory access (DMA), the block transfer takes 3000 Cycles total, with CPU setup overhead of 200 cycles. The CPU clock is 1 GHZ. Answer the following 5 questions based on this paragraph.
+How much CPU time is consumed by DMA overhead?
+(1) 0.2 μs
+(2) 2.0 μs
+(3) 3.0 μs
+(4) 12.0 μs
+= 1
+~ With DMA the CPU's only work is the setup overhead of 200 cycles. At 1 GHz each cycle is 1 ns, so the CPU time = 200 × 1 ns = 200 ns = 0.2 μs, option 1. Compare this with programmed I/O for the same 2000-byte block: 12 μs. DMA therefore uses only 0.2/12 ≈ 1.7% of the CPU time that programmed I/O needs, a saving of about 98%, and the saving grows with larger blocks because the setup cost stays fixed while the programmed-I/O cost rises with every byte. One small extra cost is not counted here: when the DMA controller uses cycle stealing, the CPU may occasionally be delayed while the controller holds the memory bus, and it must also handle the completion interrupt at the end of the transfer.
+
+Q 100 | arch | Input-Output Organization
+A system transfer data blocks of 2000 bytes with programmed I/O, each byte transfer takes 6 CPU cycles, with direct memory access (DMA), the block transfer takes 3000 Cycles total, with CPU setup overhead of 200 cycles. The CPU clock is 1 GHZ. Answer the following 5 questions based on this paragraph.
+Which is more CPU-efficient for large block transfer?
+(1) Programmed I/O
+(2) DMA
+(3) Both programmed I/O and DMA
+(4) Depends on block size
+= 2
+~ DMA is more CPU-efficient for large block transfers, option 2. With programmed I/O the CPU cost grows in proportion to the block size (6 cycles for every byte, 12,000 cycles for 2000 bytes), whereas with DMA the CPU pays only a fixed setup cost (200 cycles here) plus an interrupt at the end, however large the block is. For large blocks, DMA frees the CPU to run other programs while the transfer happens, raising overall system throughput. Programmed I/O can still make sense for very small or infrequent transfers, such as reading one character from a keyboard, where the DMA setup overhead would be larger than the transfer itself; that is why "depends on block size" is a tempting distractor, but the question asks specifically about large block transfers. Devices such as disks, network cards and graphics cards all use DMA (often bus-mastering DMA in modern systems).

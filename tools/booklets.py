@@ -44,9 +44,11 @@ SERIES = {'ap-police-si': {'a2023s1': 'A', 'a2023s2': 'C'}, 'ap-police-constable
           'kpsc-kas': {'kas26p1': 'H', 'kas26p2': 'N', 'kas24p1': 'B', 'kas24p2': 'P'}}
 # Papers whose PDF is the board's ORIGINAL booklet, not a typeset one (Anil, 16 Nov 2026: "no need to upload like this... upload the original ones...
 # just add our brand (at bottom of every page or something like that) on the original and upload... no need to use more energy for making new pdfs").
+ORIG_BOARD = {'karnataka-cst': 'NTA'}   # whose paper it is, when that is not the exam's own board
 # exam -> paper -> (question booklet, official key) under BOOKS_PRIV/originals/<exam>/ (never committed); brand_original() adds a Learn with Anil
 # footer strip under every page (the page itself is untouched) and appends the official answer key pages.
-ORIGINALS = {'appsc-hwo': {pid: (f'{pid}-qp.pdf',) for pid in ('h26a', 'h26b')},   # APPSC's own final-key booklets (answers boxed), psc.ap.gov.in, 6 Dec 2026
+ORIGINALS = {'karnataka-cst': {'cs26a': ('cs26a-qp.pdf', 'cs26a-key.pdf')},   # NTA's UGC NET CS master question paper (cover + CS section) + NTA final key, 6 Dec 2026
+             'appsc-hwo': {pid: (f'{pid}-qp.pdf',) for pid in ('h26a', 'h26b')},   # APPSC's own final-key booklets (answers boxed), psc.ap.gov.in, 6 Dec 2026
              'appsc-supervisor': {pid: (f'{pid}-qp.pdf',) for pid in ('s22a', 's22b')},   # APPSC's master question papers with the final key (green ticks), psc.ap.gov.in, 6 Dec 2026
              'mpsc-group-c': {pid: (f'{pid}-qp.pdf', f'{pid}-key.pdf') for pid in ('g25', 'g24', 'g23')},
              'gsssb-cce': {pid: (f'{pid}-qp.pdf',) for pid in ('c01', 'c02', 'c71')},
@@ -384,8 +386,9 @@ def brand_original(conf, p, srcs, out):
         sizes.append((w, h))
     buf = io.BytesIO(); c = canvas.Canvas(buf, invariant=1)
     logo = ImageReader(os.path.join(ROOT, 'src', 'static', 'icon-192.png'))
-    label = (f'{p.get("kwname") or p["title"]} · {conf["board"]}\'s original question booklet and final answer key' if len(srcs) > 1 else
-             f'{p.get("kwname") or p["title"]} · {conf["board"]}\'s original question paper, ' + ('answer key marked' if conf['id'] == 'uppsc-ro-aro' else 'final answers marked'))   # GSSSB: the paper preview ticks the answers
+    brd = ORIG_BOARD.get(conf['id'], conf['board'])   # Karnataka CST: the papers are NTA's (UGC NET), not the School Education Department's
+    label = (f'{p.get("kwname") or p["title"]} · {brd}\'s original question booklet and final answer key' if len(srcs) > 1 else
+             f'{p.get("kwname") or p["title"]} · {brd}\'s original question paper, ' + ('answer key marked' if conf['id'] == 'uppsc-ro-aro' else 'final answers marked'))   # GSSSB: the paper preview ticks the answers
     for i, (w, h) in enumerate(sizes):
         c.setPageSize((w, S))
         c.setStrokeColorRGB(0.09, 0.27, 0.78); c.setLineWidth(0.8); c.line(18, S - 1, w - 18, S - 1)
