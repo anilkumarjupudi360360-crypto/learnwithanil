@@ -10152,7 +10152,7 @@ MOCK_PACKS = {
                           'Papers I and II are in English, as OPSC prints them; Paper III has English and Odia sections. In the real exam a wrong answer costs '
                           '0.25 mark, so practise skipping blind guesses. Your score and subject-wise analysis come after each test.'],
                    mocks=[dict(id=f'bk-oasmk-{i}', name=f'Test {i} · Paper {"I" * (((i - 1) % 3) + 1)}',
-                               qn=(100, 100, 200)[(i - 1) % 3], mins=(90, 90, 120)[(i - 1) % 3], live=(i <= 9),   # Tests 1-2 on 17 Nov 2026, Tests 3-4 on 3 Dec 2026, Tests 5-8 on 4 Dec 2026, Test 9+ (PYQ-based) from 6 Dec 2026
+                               qn=(100, 100, 200)[(i - 1) % 3], mins=(90, 90, 120)[(i - 1) % 3], live=(i <= 9 or i == 11),   # Tests 1-2 on 17 Nov 2026, Tests 3-4 on 3 Dec 2026, Tests 5-8 on 4 Dec 2026, Test 9+ (PYQ-based) from 6 Dec 2026: 9 and 11 on 6 Dec
                                parts=([('his', 'History', ['his']), ('pol', 'Indian Polity', ['pol']), ('geo', 'Geography & Environment', ['geo']),
                                        ('eco', 'Indian Economy', ['eco']), ('sci', 'Science & Technology', ['sci']), ('cur', 'Current Affairs', ['cur']),
                                        ('odk', 'Odisha GK', ['odk'])],
