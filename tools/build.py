@@ -6963,6 +6963,7 @@ ol.qs{gap:16px}.q{border-radius:14px;padding:18px 20px;box-shadow:0 1px 2px rgba
 .plist a{display:block;padding:7px 10px;border-radius:8px;text-decoration:none;color:var(--ink);font-size:15px;font-weight:600}
 .plist a:hover{background:var(--bg)}.plist a[aria-current]{background:var(--accent-soft);color:var(--accent-text)}.plist a[aria-current]::after{content:" · you are here";font-weight:400;font-size:13px}
 .pmore{display:inline-block;margin-top:8px;font-weight:700;text-decoration:none}
+ul.nf{columns:2 260px;column-gap:28px;margin:0;padding-left:20px}ul.nf li{margin:0 0 6px;break-inside:avoid}ul.nf a{font-weight:700;text-decoration:none}
 .golinks{display:flex;flex-direction:column;gap:8px}.golinks a{display:flex;align-items:center;gap:8px;font-weight:700;text-decoration:none}
 .totop{position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;background:var(--accent);color:#fff;display:grid;place-items:center;text-decoration:none;font-size:20px;box-shadow:0 6px 18px rgba(24,70,199,.35);opacity:0;pointer-events:none;transition:opacity .2s;z-index:40}
 .totop.on{opacity:1;pointer-events:auto}
@@ -11566,7 +11567,8 @@ _SVG = lambda d: (f'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" s
                   f'aria-hidden="true"><path d="{d}"/></svg>')
 
 
-def paper_page(conf, p, qs, papers, subj, subs, title, desc, can, kw, alt, pkey, fmt, home_crumbs, unl, base):
+def paper_page(conf, p, qs, papers, subj, subs, title, desc, can, kw, alt, pkey, fmt, home_crumbs, unl, base,
+               h1=None, lede=None, about_text=None, facts_pre=(), more_title=None, last_crumb=None):
     """One previous paper's public page. Redesigned 6 Dec 2026 (Anil, after landing on the NDA (I) 2025 GAT page from a ChatGPT link:
     "it is very poor and students cannot go back to home page also....make some proper design for such pages for all exams"):
     photo band with the breadcrumb, the paper's facts and the Attempt button; a subject chart; what is free and what the pass adds;
@@ -11582,18 +11584,18 @@ def paper_page(conf, p, qs, papers, subj, subs, title, desc, can, kw, alt, pkey,
     keylab = ('Learn with Anil' if 'learn with anil' in kl else 'Provisional key' if ('provisional' in kl or 'preliminary key' in kl)
               else 'Final key' if 'final' in kl else 'Official key')
     mk = [int(x.replace(',', '')) for x in re.findall(r'(\d[\d,]*) marks\b(?!\s+(?:each|a question|per|for a))', p.get('blurb', ''))]   # the total: not "(30 marks each)", "3 marks a question"
-    facts = ([('Questions', str(n))] + ([('Marks', f'{max(mk):,}')] if mk else []) + ([('Time', f'{p["mins"]} min')] if p.get('mins') else [])
+    facts = ([('Questions', str(n))] + list(facts_pre) + ([('Marks', f'{max(mk):,}')] if mk else []) + ([('Time', f'{p["mins"]} min')] if p.get('mins') else [])
              + ([] if ncert else [('Held on' if re.match(r'\d|[A-Z][a-z]+ \d{4}', p['held']) else 'From', p['held'])])
              + [('Language', langs['label']), ('Answers', keylab)])
     tmins = p.get('mins') or n
     att = f'{pb}?practice={p["id"]}'
-    l2kw = paper_kw_l2(conf, p)
+    l2kw = '' if ncert else paper_kw_l2(conf, p)
     hero_extra = ((f'<p lang="{l2["code"]}">{esc(l2kw)}</p>' if l2kw else '')
                   + '<ul class="pf">' + ''.join(f'<li><small>{k}</small><b>{esc(v)}</b></li>' for k, v in facts) + '</ul>'
-                  + f'<div class="hx"><a class="cta" href="{att}">Attempt this paper · {tmins} min timer</a>'
+                  + f'<div class="hx"><a class="cta" href="{att}">Attempt this {"chapter" if ncert else "paper"} · {tmins} min timer</a>'
                   + f'<a class="cta alt" href="#questions">See all {n} questions ↓</a></div>')
     alt_s = alt_shown(alt, p['title'])
-    lede = esc(f'All {n} questions of the {p["title"]}{f" ({alt_s})" if alt_s else ""}, each with its correct answer and a short explanation by Learn with Anil.')
+    lede = esc(lede or f'All {n} questions of the {p["title"]}{f" ({alt_s})" if alt_s else ""}, each with its correct answer and a short explanation by Learn with Anil.')
     # about the paper: what it covers, when it was held, where the answers come from, which languages
     if p.get('held_line'): held = p['held_line']
     elif conf['board'] == 'APPSC': held = f'{p["notif"]}, held on {p["held"]}'
@@ -11605,12 +11607,12 @@ def paper_page(conf, p, qs, papers, subj, subs, title, desc, can, kw, alt, pkey,
     ls = ((conf.get('l2_line') or f'Every question is shown in English and {l2["name"]}, as printed in the '
            + ('question paper.' if 'CBT' in p['notif'] or 'CBRT' in p['notif'] else 'booklet.')) if langs['both']
           else f'The questions are in {l2["name"]}, as printed.' if langs['label'] == l2['label'] else '')
-    about_t = ' '.join(x for x in (p['blurb'], held + '.' if held else '', ks, ls) if x)
+    about_t = about_text or ' '.join(x for x in (p['blurb'], held + '.' if held else '', ks, ls) if x)
     mx = max(subs.values())
     bars = ''.join(f'<a href="../subjects/{conf["slugp"]}-{subj[sid][2]}-pyqs.html"><span class="sbn">{esc(subj[sid][1])}</span>'
                    f'<span class="sbb"><i style="width:{max(4, round(c * 100 / mx))}%"></i></span><span class="sbc">{c}</span></a>'
                    for sid, c in sorted(subs.items(), key=lambda x: -x[1]))
-    about = (f'<section class="pcard"><h2>About this paper</h2><p>{esc(about_t)}</p>'
+    about = (f'<section class="pcard"><h2>About this {"chapter" if ncert else "paper"}</h2><p>{esc(about_t)}</p>'
              + (f'<h3>Subjects in this paper</h3><div class="sbars">{bars}</div>' if len(subs) > 1 else '') + '</section>')
     # what is free here and what the pass adds
     free_pyq = paper_free(conf['id'], p['id'])
@@ -11618,8 +11620,8 @@ def paper_page(conf, p, qs, papers, subj, subs, title, desc, can, kw, alt, pkey,
     li = lambda xs: ''.join(f'<li>{esc(x)}</li>' for x in xs)
     free_items = ([f'All {n} questions' + (f' in English and {l2["name"]}' if langs['both'] else ''), 'The correct answer to every question']
                   + ([f'Explanations of the first {nfree} questions' if nfree < n else 'Every explanation'] if nfree else [])
-                  + (['This paper as a timed practice test, with your score'] if free_pyq else []))
-    pass_items = ([f'All {n} explanations'] if nfree < n else []) + ([] if free_pyq else ['This paper as a timed test, with your score']) + \
+                  + ([f'This {"chapter" if ncert else "paper"} as a timed practice test, with your score'] if free_pyq else []))
+    pass_items = ([f'All {n} explanations'] if nfree < n else []) + ([] if free_pyq else [f'This {"chapter" if ncert else "paper"} as a timed test, with your score']) + \
                  ['Topic-wise quizzes and your mistakes book', 'Every paper and mock test of every exam on the site, for 12 months']
     pfree = (f'<section class="pcard pfree"><div><h3>Free on this page</h3><ul class="ticks">{li(free_items)}</ul></div>'
              f'<div class="pp"><h3>With the All-in-One Pass · ₹{price}</h3><ul class="ticks">{li(pass_items)}</ul>'
@@ -11641,7 +11643,7 @@ def paper_page(conf, p, qs, papers, subj, subs, title, desc, can, kw, alt, pkey,
             f'<a class="cta" href="{att}">Attempt this {"chapter" if ncert else "paper"}</a><a class="cta alt" href="{pb}practice/">Topic-wise quiz</a>'
             + ('' if ncert else f'<a class="cta alt" href="{pb}mock-test.html">Mock tests</a>') + '</div>')
     side = ('<aside class="pside">'
-            + (f'<div class="pcard"><h3>More {esc(conf["name"])} {word}</h3><ul class="plist">{plist}</ul>'
+            + (f'<div class="pcard"><h3>{esc(more_title or "More " + conf["name"] + " " + word)}</h3><ul class="plist">{plist}</ul>'
                + (f'<a class="pmore" href="{pb}papers/">All {len(papers)} {word} →</a>' if len(papers) > len(show) else '') + '</div>' if len(papers) > 1 else '')
             + f'<div class="pcard golinks"><a href="{pb}">← {esc(conf["name"])} home</a><a href="{pb}papers/">All {esc(conf["name"])} {word}</a><a href="/">All exams on Learn with Anil</a></div>'
             + side_cta + '</aside>')
@@ -11650,8 +11652,8 @@ def paper_page(conf, p, qs, papers, subj, subs, title, desc, can, kw, alt, pkey,
              f'<a href="#qnav" data-jump>{_SVG("M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z")}Questions</a>'
              f'<a href="#top">{_SVG("M12 19V5M5 12l7-7 7 7")}Top</a><a class="cta" href="{att}">Attempt {"chapter" if ncert else "paper"}</a></nav>'
              f'<a class="totop" href="#top" aria-label="Back to top">↑</a><script>{PAGE_JS}</script>')
-    crumbs = [('Home', SITE_URL + '/'), (conf['name'], SITE_URL + pb), ('Chapters' if ncert else 'Previous papers', SITE_URL + pb + 'papers/'), (p['title'], can)]
-    return static_page(1, title, desc, can, f'{kw} question paper with answers', lede, body, crumbs, conf, wide=True,
+    crumbs = [('Home', SITE_URL + '/'), (conf['name'], SITE_URL + pb), ('Chapters' if ncert else 'Previous papers', SITE_URL + pb + 'papers/'), (last_crumb or p['title'], can)]
+    return static_page(1, title, desc, can, h1 or f'{kw} question paper with answers', lede, body, crumbs, conf, wide=True,
                        eyebrow=f'{esc(conf["board"])} · {"Chapter MCQs" if ncert else "Previous year question paper"}', hero_extra=hero_extra,
                        after_main=after, nav_cur=pb + 'papers/')
 
@@ -11776,12 +11778,9 @@ def question_pages(conf, papers, questions, subj):
 
 def not_found_page(old_pdfs=None):
     """GitHub Pages serves this for any unknown address. Practice-app links such as /upsc-capf/q/c2026a-3/ are sent to the app,
-    and the old free-PDF addresses (/…/pdf/<paper>.pdf, removed 23 Oct 2026) to that paper's page."""
-    return """<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Page not found | Learn with Anil</title><meta name="robots" content="noindex">
-<link rel="icon" href="/favicon.ico" sizes="48x48">
-<script>
+    and the old free-PDF addresses (/…/pdf/<paper>.pdf, removed 23 Oct 2026) to that paper's page. Since 6 Dec 2026 in the site's own
+    design (top bar, band, Home path), so no page is left without it."""
+    script = """<script>
 (function(){
   var pdfs = """ + json.dumps(old_pdfs or {}, separators=(',', ':')) + """;
   if (pdfs[location.pathname]) { location.replace(pdfs[location.pathname]); return; }
@@ -11791,20 +11790,19 @@ def not_found_page(old_pdfs=None):
   var ok = base === "/" ? /^exam\\/[\\w-]+\\/?$/.test(rest) : /^(q\\/[\\w-]+|quiz|result|join|mistakes|bank|smart|bookmarks|heatmap)\\/?$/.test(rest);
   if (ok) { try { sessionStorage.setItem("lwa-path", p); } catch (e) {} location.replace(base); }
 })();
-</script>
-<style>body{margin:0;font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#0D1830;background:#F3F6FB}
-@media (prefers-color-scheme:dark){body{color:#E5ECF8;background:#0A1020}a{color:#9DB7FF}}
-main{max-width:640px;margin:0 auto;padding:48px 16px}h1{font-size:28px;margin:0 0 8px}a{color:#1440B8;font-weight:700}li{margin:6px 0}</style>
-</head><body><main>
-<h1>This page does not exist</h1>
-<p>The address may be mistyped, or the page has moved. Try one of these:</p>
-<ul><li><a href="/">All exams on Learn with Anil</a></li><li><a href="/appsc-group-2/">APPSC Group-II PYQs</a></li>
+</script>"""
+    links = """<ul><li><a href="/">All exams on Learn with Anil</a></li><li><a href="/appsc-group-2/">APPSC Group-II PYQs</a></li>
 <li><a href="/appsc-group-1/">APPSC Group-I PYQs</a></li><li><a href="/upsc-prelims/">UPSC Prelims PYQs</a></li><li><a href="/upsc-cse/">UPSC Mains PYQs</a></li><li><a href="/upsc-capf/">UPSC CAPF (AC) PYQs</a></li><li><a href="/upsc-epfo/">UPSC EPFO APFC PYQs</a></li><li><a href="/ssc-cgl/">SSC CGL PYQs</a></li><li><a href="/ssc-mts/">SSC MTS PYQs</a></li><li><a href="/ssc-chsl/">SSC CHSL PYQs</a></li><li><a href="/ssc-gd-constable/">SSC GD Constable PYQs</a></li><li><a href="/rrb-ntpc/">RRB NTPC PYQs</a></li><li><a href="/rrb-group-d/">RRB Group D PYQs</a></li>
 <li><a href="/ts-police-si/">TS Police SI PYQs</a></li><li><a href="/ts-police-constable/">TS Police Constable PYQs</a></li><li><a href="/appsc-pyqs.html">All APPSC previous question papers</a></li>
 <li><a href="/ts-police-pyqs.html">All TS Police previous question papers</a></li><li><a href="/ap-police-si/">AP Police SI PYQs</a></li><li><a href="/ap-police-constable/">AP Police Constable PYQs</a></li>
-<li><a href="/rpf-si/">RPF SI PYQs</a></li><li><a href="/rpf-constable/">RPF Constable PYQs</a></li><li><a href="/tnpsc-group-4/">TNPSC Group 4 PYQs</a></li><li><a href="/karnataka-fda-sda/">KEA FDA &amp; SDA PYQs</a></li><li><a href="/karnataka-gpstr/">GPSTR (Karnataka Teacher) PYQs</a></li><li><a href="/karnataka-police-si/">Karnataka Police SI PYQs</a></li><li><a href="/karnataka-police-constable/">Karnataka Police Constable PYQs</a></li><li><a href="/kpsc-kas/">KPSC KAS PYQs</a></li><li><a href="/mpsc-group-c/">MPSC Group C PYQs</a></li><li><a href="/gsssb-cce/">GSSSB CCE PYQs</a></li><li><a href="/upsssc-inter-level/">UPSSSC Inter Level Mains PYQs</a></li><li><a href="/uppsc-ro-aro/">UPPSC RO/ARO PYQs</a></li><li><a href="/ukpsc-lower-pcs/">UKPSC Lower PCS PYQs</a></li><li><a href="/cg-vyapam-group-2/">CG Vyapam Group 2 PYQs</a></li><li><a href="/mppsc-state-service/">MPPSC State Service PYQs</a></li><li><a href="/opsc-aso/">OPSC ASO PYQs</a></li><li><a href="/wbpsc-ido/">WBPSC IDO PYQs</a></li><li><a href="/dsssb/">DSSSB MTS &amp; JE PYQs</a></li><li><a href="/jkssb-je-civil/">JKSSB JE Civil PYQs</a></li><li><a href="/meghalaya-psc/">Meghalaya PSC PYQs</a></li></ul>
-</main></body></html>
-"""
+<li><a href="/rpf-si/">RPF SI PYQs</a></li><li><a href="/rpf-constable/">RPF Constable PYQs</a></li><li><a href="/tnpsc-group-4/">TNPSC Group 4 PYQs</a></li><li><a href="/karnataka-fda-sda/">KEA FDA &amp; SDA PYQs</a></li><li><a href="/karnataka-gpstr/">GPSTR (Karnataka Teacher) PYQs</a></li><li><a href="/karnataka-police-si/">Karnataka Police SI PYQs</a></li><li><a href="/karnataka-police-constable/">Karnataka Police Constable PYQs</a></li><li><a href="/kpsc-kas/">KPSC KAS PYQs</a></li><li><a href="/mpsc-group-c/">MPSC Group C PYQs</a></li><li><a href="/gsssb-cce/">GSSSB CCE PYQs</a></li><li><a href="/upsssc-inter-level/">UPSSSC Inter Level Mains PYQs</a></li><li><a href="/uppsc-ro-aro/">UPPSC RO/ARO PYQs</a></li><li><a href="/ukpsc-lower-pcs/">UKPSC Lower PCS PYQs</a></li><li><a href="/cg-vyapam-group-2/">CG Vyapam Group 2 PYQs</a></li><li><a href="/mppsc-state-service/">MPPSC State Service PYQs</a></li><li><a href="/opsc-aso/">OPSC ASO PYQs</a></li><li><a href="/wbpsc-ido/">WBPSC IDO PYQs</a></li><li><a href="/dsssb/">DSSSB MTS &amp; JE PYQs</a></li><li><a href="/jkssb-je-civil/">JKSSB JE Civil PYQs</a></li><li><a href="/meghalaya-psc/">Meghalaya PSC PYQs</a></li></ul>"""
+    body = ('<section class="pcard" style="margin-top:22px"><h2>Try one of these</h2>'
+            + links.replace('<ul>', '<ul class="nf">', 1) + '</section>')
+    page = static_page(0, 'Page not found | Learn with Anil', 'This page does not exist on Learn with Anil.', SITE_URL + '/404.html',
+                       'This page does not exist', 'The address may be mistyped, or the page has moved. Every exam is one tap away from the top of this page.',
+                       body, [('Home', SITE_URL + '/'), ('Page not found', SITE_URL + '/404.html')], None, ename='All exams', at_root=True, head_all=True)
+    page = re.sub(r'<link rel="canonical"[^>]*>\n?', '', page, count=1).replace('<meta property="og:url" content="' + SITE_URL + '/404.html">', '')
+    return page.replace('<meta charset="utf-8">', '<meta charset="utf-8">\n<meta name="robots" content="noindex">\n' + script, 1)
 
 
 if __name__ == '__main__':

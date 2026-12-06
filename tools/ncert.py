@@ -479,16 +479,17 @@ def static_pages(B, conf, papers, subjects_, questions, subj):
                + (f'<a href="{next_p["slug"]}.html">Chapter {next_p["nch"]} →</a>' if next_p else '')
                + f'<a href="{pb}#chapters">All NCERT Class {cls} chapters</a>'
                + f'<a href="../subjects/ncert-class-{cls}-{SN[p["nsub"]][2]}-mcqs.html">All Class {cls} {esc(sshort)} MCQs</a></nav>')
-        body = (f'<a class="cta" href="{pb}?practice={p["id"]}">Practise this chapter · {len(qs)} questions</a>'
-                f'<a class="cta alt" href="{pb}?test={p["id"]}">Take it as a timed test</a>'
-                f'<p class="note">The correct answer to every question is free on this page, and so are the explanations of the first {min(B.SAMPLE_N, len(qs))}. '
-                f'For all {len(qs)} explanations, practise the chapter in the app with the ₹{B.PAY["pyq_price"]} All-in-One Pass, one payment for every exam on the site.</p>'
-                f'<h2>All {len(qs)} questions</h2><ol class="qs">'
-                + ''.join(B.q_html(q, p['short'], f'Q{q["n"]}', subj, conf['l2'], f'{pb}q/{q["id"]}.html', unl(q)) for q in qs) + '</ol>' + nav)
-        lede = esc(f'Multiple-choice questions on Chapter {p["nch"]}, "{ch}", of the NCERT Class {cls} {sname} textbook {p["stage"]} (current edition). '
-                   f'Written by Learn with Anil to test the chapter\'s ideas the way UPSC, state PSC and SSC exams ask them; each has the answer and a short explanation.')
-        pages[rel] = B.static_page(1, title, desc, can, f'NCERT Class {cls} {sshort} · Chapter {p["nch"]}: {ch} · MCQs', lede, body,
-                                   home + [(f'Chapter {p["nch"]}: {ch}', can)], conf)
+        # the same layout as the previous-paper pages (Anil, 6 Dec 2026: "no page in website should be left out without a design")
+        subs = {}
+        for q in qs: subs[q['s']] = subs.get(q['s'], 0) + 1
+        about = (f'Multiple-choice questions on Chapter {p["nch"]}, "{ch}", of the NCERT Class {cls} {sname} textbook {p["stage"]} (current edition), '
+                 f'written by Learn with Anil to test the chapter\'s ideas the way UPSC, state PSC and SSC exams ask them. Each has the answer and a short explanation.')
+        pages[rel] = B.paper_page(conf, p, qs, [x for x in papers if x['stage'] == p['stage']], subj, subs, title, desc, can,
+                                  f'NCERT Class {cls} {sshort} Chapter {p["nch"]}', '', p.get('key', conf.get('keyname', "Learn with Anil's answers")), '', home, unl, base,
+                                  h1=f'NCERT Class {cls} {sshort} · Chapter {p["nch"]}: {ch} · MCQs',
+                                  lede=f'{len(qs)} MCQs on this chapter, each with its correct answer and a short explanation by Learn with Anil.',
+                                  about_text=about, facts_pre=[('Book', p['stage']), ('Chapter', str(p['nch']))],
+                                  more_title=f'More chapters of {p["stage"]}', last_crumb=f'Chapter {p["nch"]}: {ch}')
     for s in subjects_:
         sp = [p for p in papers if p['nsub'] == s['id']]
         if not sp: continue
