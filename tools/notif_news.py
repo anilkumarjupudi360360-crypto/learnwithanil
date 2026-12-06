@@ -1342,6 +1342,51 @@ NEW['appsc-hwo-notification-2026.html'] = dict(   # Anil, 6 Dec 2026: APPSC HWO 
     ])
 ASOF_PAGE['appsc-hwo-notification-2026.html'] = '6 December 2026'
 
+NEW['appsc-supervisor-notification-2026.html'] = dict(   # Anil, 6 Dec 2026: APPSC Supervisor Grade-I PYQs; facts from APPSC's detailed Notification 13/2026 of 16/10/2026 (psc.ap.gov.in)
+    exam='appsc-supervisor', board='APPSC', site='psc.ap.gov.in', crumb='APPSC Supervisor Grade-I Notification 2026', faq_asof='6 December 2026',
+    title='APPSC Supervisor Grade-I Notification 2026 – 31 Posts (Women Only), Qualification, Fee, Exam Pattern & Previous Papers | Learn with Anil',
+    desc='APPSC Notification 13/2026 (16 October 2026): 31 posts of Supervisor Grade-I in the A.P. Women Development and Child Welfare Subordinate Service, for women only, '
+         'pay ₹37,640–1,15,500; online applications 16 October to 5 November 2026; age 18–44; degree in Home Science, Social Work or a listed subject; computer-based test '
+         'of two papers (General Studies & Mental Ability, Home Science & Social Work); and the 2022 Supervisor papers with answers.',
+    h1='APPSC Supervisor Grade-I notification 2026: 31 posts for women',
+    lede='The Andhra Pradesh Public Service Commission has notified 31 posts of Supervisor Grade-I in the A.P. Women Development and Child Welfare Subordinate Service, '
+         'open only to women (Notification No. 13/2026, 16 October 2026). Supervisors guide the anganwadi centres of the ICDS projects. Online applications ran from '
+         '16 October to 5 November 2026; the date of the computer-based test will be announced by APPSC. Below: posts, eligibility, fee, the two-paper pattern and the '
+         'previous papers with answers.',
+    te='ఏపీపీఎస్సీ సూపర్వైజర్ గ్రేడ్-I నోటిఫికేషన్ (నం. 13/2026): మహిళాభివృద్ధి, శిశు సంక్షేమ శాఖలో 31 పోస్టులు (మహిళలకు మాత్రమే); దరఖాస్తులు 16 అక్టోబర్ నుంచి 5 నవంబర్ 2026; '
+       'అర్హత హోమ్ సైన్స్ / సోషల్ వర్క్ డిగ్రీ లేదా నోటిఫికేషన్‌లోని డిగ్రీలు; పేపర్-1 జనరల్ స్టడీస్ & మెంటల్ ఎబిలిటీ, పేపర్-2 హోమ్ సైన్స్ & సోషల్ వర్క్. 2022 పాత ప్రశ్నాపత్రాలు సమాధానాలతో ఇక్కడ.',
+    pdf='https://psc.ap.gov.in/Documents/NotificationDocuments/Supervisior_Grade_I_132026_16102026.pdf',
+    pdfname='APPSC Notification No. 13/2026 (Supervisor Grade-I, A.P. Women Development and Child Welfare Subordinate Service), 16 October 2026, psc.ap.gov.in',
+    more_src=[('https://psc.ap.gov.in/Documents/NotificationDocuments/Supervisor_Grade_I_132026.pdf', 'APPSC brief notification, 15 September 2026'),
+              ('https://psc.ap.gov.in/Documents/NotificationDocuments/21_2021.pdf', 'APPSC Notification No. 21/2021 (Extension Officer Grade-I (Supervisor), 22 posts)')],
+    related=[],
+    sections=[
+      ('Posts (Notification 13/2026)', 'table+', (['Zone', 'Vacancies', 'Pay (₹ per month)'], [
+        ('Zone I', '5', '37,640 – 1,15,500'), ('Zone II', '5', '37,640 – 1,15,500'), ('Zone III', '4', '37,640 – 1,15,500'),
+        ('Zone IV', '7 (1 carried forward)', '37,640 – 1,15,500'), ('Zone V', '5', '37,640 – 1,15,500'), ('Zone VI', '5', '37,640 – 1,15,500'),
+        ('Total', '31', 'Supervisor Grade-I, A.P. Women Development and Child Welfare Subordinate Service (zonal post, women only)')])),
+      ('Key facts', 'table', [
+        ('Notification', 'No. 13/2026, dated 16 October 2026 (brief notification 15 September 2026); general recruitment; zonal posts; only for women'),
+        ('Online applications', '16 October to 5 November 2026, up to 11.59 pm, at psc.ap.gov.in (after One Time Profile Registration)'),
+        ('Age', '18 to 44 years as on 1 July 2026, with the usual relaxations'),
+        ('Qualification', "Bachelor's degree in Home Science or Bachelor of Social Work; or a degree in Sociology, or one of the B.Sc. food and nutrition degrees listed in the notification (with Botany/Zoology and Chemistry/Bio-Chemistry)"),
+        ('Fee', '₹250 application processing fee + ₹80 examination fee; SC, ST, BC, PBD, ex-servicemen and white-card families are exempt from the ₹80 exam fee'),
+        ('Selection', 'Written examination, online computer-based test (CBRT); date to be announced; shortlisted candidates must also qualify a Computer Proficiency Test')]),
+      ('Written examination', 'table+', (['Paper', 'Subject', 'Questions · time · marks'], [
+        ('Paper I', 'General Studies & Mental Ability (degree standard)', '150 · 150 minutes · 150'),
+        ('Paper II', 'Home Science & Social Work: food science and nutrition, child development, extension and rural development, social work', '150 · 150 minutes · 150')])),
+      ('', 'note', 'A third of a mark is deducted for each wrong answer. The last recruitment (Notification 21/2021, Extension Officer Grade-I (Supervisor), 22 posts) '
+                   'had the same two papers on 7 November 2022; both are on this site with APPSC\'s final-key answers.'),
+    ],
+    faqs=[
+      ('How many posts are in APPSC Supervisor Grade-I 2026?', '31 posts of Supervisor Grade-I in the A.P. Women Development and Child Welfare Subordinate Service, for women only (Notification 13/2026).'),
+      ('What is the qualification for APPSC Supervisor Grade-I?', "A bachelor's degree in Home Science or Social Work, or a degree in Sociology or one of the B.Sc. food and nutrition degrees listed in the notification."),
+      ('What is the APPSC Supervisor exam pattern?', 'Two objective papers of 150 questions, 150 marks and 150 minutes each: General Studies & Mental Ability and Home Science & Social Work, with a third of a mark deducted for each wrong answer.'),
+      ('When is the APPSC Supervisor Grade-I exam?', 'APPSC will announce the date of the computer-based test; applications closed on 5 November 2026.'),
+      ('Where can I practise APPSC Supervisor previous papers?', "On Learn with Anil: Paper II Home Science & Social Work and Paper I General Studies & Mental Ability of 7 November 2022, with APPSC's final-key answers and explanations in Telugu and English."),
+    ])
+ASOF_PAGE['appsc-supervisor-notification-2026.html'] = '6 December 2026'
+
 NEW['mpsc-group-c-notification-2026.html'] = dict(   # Anil, 15 Nov 2026: MPSC Group C (apply till 27 November; prelims 24 January 2027); facts from MPSC's own PDFs (in Marathi), read on 16 Nov 2026
     exam='mpsc-group-c', board='MPSC', site='mpsc.gov.in', crumb='MPSC Group C Notification 2026', faq_asof='16 November 2026',
     title='MPSC Group C Notification 2026: 16,717 Posts, Apply 13–27 November, Prelims 24 January 2027, Pattern & Previous Papers | Learn with Anil',
