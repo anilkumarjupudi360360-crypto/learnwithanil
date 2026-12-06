@@ -34,7 +34,7 @@ BOARD_NAME = {'TSLPRB': 'TELANGANA STATE LEVEL POLICE RECRUITMENT BOARD', 'APPSC
               'UPSSSC': 'UTTAR PRADESH SUBORDINATE SERVICES SELECTION COMMISSION', 'UPPSC': 'UTTAR PRADESH PUBLIC SERVICE COMMISSION',
               'UKPSC': 'UTTARAKHAND PUBLIC SERVICE COMMISSION', 'CG Vyapam': 'CHHATTISGARH VYAPAM (CHHATTISGARH KARMCHARI CHAYAN MANDAL)',
               'OPSC': 'ODISHA PUBLIC SERVICE COMMISSION', 'OSSSC': 'ODISHA SUB-ORDINATE STAFF SELECTION COMMISSION', 'WBPSC': 'PUBLIC SERVICE COMMISSION, WEST BENGAL', 'DSSSB': 'DELHI SUBORDINATE SERVICES SELECTION BOARD', 'JKSSB': 'JAMMU & KASHMIR SERVICES SELECTION BOARD', 'Meghalaya PSC': 'MEGHALAYA PUBLIC SERVICE COMMISSION',
-              'Karnataka School Education': 'DEPARTMENT OF SCHOOL EDUCATION, GOVERNMENT OF KARNATAKA', 'KPSC': 'KARNATAKA PUBLIC SERVICE COMMISSION'}
+              'Karnataka School Education': 'DEPARTMENT OF SCHOOL EDUCATION, GOVERNMENT OF KARNATAKA', 'TG TET': 'COMMISSIONER & DIRECTOR OF SCHOOL EDUCATION, GOVERNMENT OF TELANGANA', 'KPSC': 'KARNATAKA PUBLIC SERVICE COMMISSION'}
 BOARD_NAME_EXAM = {'rrb-group-d': 'RAILWAY RECRUITMENT BOARDS', 'olm': 'LEARN WITH ANIL · PRACTICE SET FOR THE ODISHA LIVELIHOODS MISSION (OLM) CBT'}   # an exam whose board line differs from its board's (RRB: RPF papers also use 'RRB')
 # booklet series of the papers transcribed from a known booklet (others show the Learn with Anil box)
 SERIES = {'ap-police-si': {'a2023s1': 'A', 'a2023s2': 'C'}, 'ap-police-constable': {'a2023pc': 'A'}, 'appsc-group-2': {'s2024': 'A', 'm2025p1': 'A', 'm2025p2': 'A'}, 'appsc-group-1': {'p2024a': 'A', 'p2024b': 'A'},
@@ -188,6 +188,7 @@ def time_marks(conf, p):
     if conf['id'] == 'karnataka-gpstr': return '2 Hours 30 Minutes', 150   # GPSTR 2022 Paper-1: 150 questions, 150 marks
     if conf['id'] == 'karnataka-police-constable': return '90 Minutes', 100   # KSP CPC / CAR-DAR 2026: 100 questions, 100 marks
     if conf['id'] == 'karnataka-police-si': return '90 Minutes', (100 if p['id'] == 'kpj24' else 150)   # PSI Paper-2: 100 questions, 150 marks (2024 re-exam: 100)
+    if conf['id'] == 'tg-tet': return '150 Minutes', 150   # TG TET: each paper 150 questions, 150 marks, 2 h 30 min
     if conf['id'] == 'kpsc-kas': return '2 Hours', 200   # KAS prelims: each paper 100 questions, 200 marks, 2 hours
     if conf['id'] == 'karnataka-fda-sda': return '2 Hours', 100   # KEA FDA/SDA: each paper 100 questions, 100 marks, 2 hours
     if conf['id'] == 'mpsc-group-c': return '1 Hour', 100   # MPSC Group-C prelims: 100 questions, 100 marks, 1 hour

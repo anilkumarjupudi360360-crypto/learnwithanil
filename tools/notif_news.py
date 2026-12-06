@@ -1251,6 +1251,50 @@ NEW['kpsc-kas-notification-2026.html'] = dict(   # Anil, 6 Dec 2026: KPSC KAS PY
     ])
 ASOF_PAGE['kpsc-kas-notification-2026.html'] = KAS_ASOF
 
+NEW['tg-tet-notification-2027.html'] = dict(   # Anil, 6 Dec 2026: TG TET PYQs; facts from the School Education Department's notification Rc.No.555/TGTET-January-2027/2026 (13 Nov 2026, tgtet.aptonline.in)
+    exam='tg-tet', board='TG TET', site='tgtet.aptonline.in', crumb='TG TET January 2027 Notification', faq_asof='6 December 2026',
+    title='TG TET January 2027 Notification – CBT 3 to 15 January 2027, Fee, Pass Marks, Pattern & Previous Papers | Learn with Anil',
+    desc='TGTET-January-2027 (Rc.No.555, 13 November 2026): the Telangana Teacher Eligibility Test will be held online between 3 and 15 January 2027; applications '
+         '16 November to 10 December 2026; fee ₹750 for one paper and ₹1,000 for both (SC/ST/PwD ₹700 and ₹950); pass marks 60%, 50% and 40%; Paper I and Paper II '
+         'pattern; and the January 2026 TG TET papers with answers in Telugu and English.',
+    h1='TG TET January 2027: computer-based test from 3 to 15 January',
+    lede='The School Education Department, Government of Telangana, has notified TGTET-January-2027 (Rc.No.555/TGTET-January-2027/2026, 13 November 2026). The '
+         'Teacher Eligibility Test will be held online as a computer-based test between 3 and 15 January 2027, in two sessions a day; the detailed schedule will '
+         'be published later. Below: the dates, fee, who can write it, pass marks, the pattern, and the January 2026 papers with answers.',
+    te='టీజీ టెట్ జనవరి 2027 (నోటిఫికేషన్ Rc.No.555, 13 నవంబర్ 2026): కంప్యూటర్ ఆధారిత పరీక్ష 2027 జనవరి 3 నుండి 15 వరకు; దరఖాస్తులు 16 నవంబర్ నుండి 10 డిసెంబర్ 2026 వరకు; '
+       'ఫీజు ఒక పేపర్‌కు ₹750, రెండు పేపర్లకు ₹1,000 (ఎస్సీ/ఎస్టీ/దివ్యాంగులకు ₹700, ₹950). జనవరి 2026 టెట్ పేపర్-I, పేపర్-II ప్రశ్నాపత్రాలు సమాధానాలు, వివరణలతో ఇక్కడ సాధన చేయండి.',
+    pdf='https://tgtet.aptonline.in/Documents/TGTET-Janury-2027-Notificaiton.pdf', pdfname='TGTET-January-2027 notification (School Education Department, Telangana), tgtet.aptonline.in',
+    more_src=[('https://tgtet.aptonline.in/', 'TG TET official website'), ('https://schooledu.telangana.gov.in/', 'School Education Department, Telangana')],
+    related=[],
+    sections=[
+      ('TG TET January 2027 at a glance', 'table', [
+        ('Notification', 'Rc.No.555/TGTET-January-2027/2026, dated 13 November 2026 (TGTET Cell, O/o the Director, SCERT, Hyderabad)'),
+        ('Exam', 'Online, computer-based test between 3 and 15 January 2027; morning session 9.00 to 11.30 am, afternoon session 2.00 to 4.30 pm; detailed schedule to be published'),
+        ('Applications', '16 November to 10 December 2026, online at schooledu.telangana.gov.in'),
+        ('Exam fee', 'General and BC: ₹750 for one paper, ₹1,000 for both papers. SC, ST and PwD: ₹700 for one paper, ₹950 for both'),
+        ('Who can write', 'Candidates with D.El.Ed. / D.Ed. / B.Ed. / Language Pandit or equivalent qualifications, and those in the final year of these courses, with the percentage of marks given in the Information Bulletin; candidates who passed an earlier TET may write it again to improve their score'),
+        ('In-service teachers', 'Teachers in government, local body, residential, model and private schools may write TGTET (or CTET); SGTs and LFL Head Masters with both D.El.Ed. and B.Ed. may write Paper I; School Assistants, Language Pandits and High School Head Masters may write Paper II'),
+        ('Keys', 'An initial key with online objections after the test; then the final key')]),
+      ('Pattern of each paper', 'table+', (['Paper', 'Sections', 'Questions · time'], [
+        ('Paper I (Classes I–V)', 'Child Development & Pedagogy 30, Language I 30, Language II (English) 30, Mathematics 30, Environmental Studies 30', '150 questions, 150 marks · 2 hours 30 minutes'),
+        ('Paper II (Classes VI–VIII)', 'Child Development & Pedagogy 30, Language I 30, Language II (English) 30, and Mathematics & Science 60 or Social Studies 60', '150 questions, 150 marks · 2 hours 30 minutes')])),
+      ('', 'note', 'Each question carries one mark and there is no negative marking. Candidates who want to teach Classes I to VIII write both papers. The pattern is '
+                   'the one followed in the January 2026 test (see the papers below); the Information Bulletin gives the full structure.'),
+      ('Pass marks', 'table', [
+        ('General / EWS', '60% and above'),
+        ('BC', '50% and above'),
+        ('SC / ST / Differently abled', '40% and above'),
+        ('Validity of the TET certificate', 'For life, unless the Government of Telangana notifies otherwise')]),
+    ],
+    faqs=[
+      ('When is TG TET January 2027?', 'Between 3 and 15 January 2027, as an online computer-based test in two sessions a day. The detailed schedule will be published by the department.'),
+      ('What is the last date to apply for TG TET January 2027?', '10 December 2026. Applications and fee payment opened on 16 November 2026 at schooledu.telangana.gov.in.'),
+      ('What is the TG TET fee?', '₹750 for one paper and ₹1,000 for both papers for General and BC candidates; ₹700 and ₹950 for SC, ST and PwD candidates.'),
+      ('What are the TG TET pass marks?', '60% for General and EWS candidates, 50% for BC candidates and 40% for SC, ST and differently abled candidates.'),
+      ('Where can I practise TG TET previous papers?', 'On Learn with Anil: the January 2026 Paper I, Paper II Mathematics & Science and Paper II Social Studies (Telugu medium), with the department\'s answers and explanations in Telugu and English, as 150-minute timed tests or subject-wise practice.'),
+    ])
+ASOF_PAGE['tg-tet-notification-2027.html'] = '6 December 2026'
+
 NEW['mpsc-group-c-notification-2026.html'] = dict(   # Anil, 15 Nov 2026: MPSC Group C (apply till 27 November; prelims 24 January 2027); facts from MPSC's own PDFs (in Marathi), read on 16 Nov 2026
     exam='mpsc-group-c', board='MPSC', site='mpsc.gov.in', crumb='MPSC Group C Notification 2026', faq_asof='16 November 2026',
     title='MPSC Group C Notification 2026: 16,717 Posts, Apply 13–27 November, Prelims 24 January 2027, Pattern & Previous Papers | Learn with Anil',
