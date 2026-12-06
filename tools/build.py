@@ -5228,7 +5228,7 @@ def main():
             faq = list(faq) + [(f'How many previous-year questions and mock test questions does Learn with Anil have for {_ex}?',
                                 (f'{0 if conf.get("mockonly") else total:,} previous-year questions (PYQs) with answers' if not conf.get('mockonly') and total else 'No previous-year questions (the recruiting body does not publish its papers)')
                                 + (f', and {_nm:,} mock test questions in the {_mk.get("name", "")} test series' + (f' ({_mk["n"]} full-length mocks of {_mk["qn"]} questions each)' if 'mocks' not in _mk else f' ({len(_mk["mocks"])} mocks)' if not any(m.get('series') for m in _mk['mocks'])
-                                   else f' ({_mk["n"]} Prelims mocks and {sum(1 for m in _mk["mocks"] if m.get("series"))} Mains papers)') + ', counting the mocks still to be released' if _nm else '')
+                                   else f' ({_mk["n"]} Prelims mocks and {sum(1 for m in _mk["mocks"] if m.get("series"))} Mains papers)') + (', counting the mocks still to be released' if not ('mocks' in _mk and all(m.get('live') for m in _mk['mocks'])) else '') if _nm else '')
                                 + '. All of it is included in the one ₹149 All-in-One Pass.')]
         faq_html = ''.join(f'<details><summary>{esc(qq)}</summary><p>{esc(aa)}</p></details>' for qq, aa in faq)
         if conf.get('faq_page'):   # an exam's own long FAQ page (KEA FDA & SDA, 6 Dec 2026: tools/kea_faq.py)
@@ -10367,7 +10367,7 @@ MOCK_PACKS = {
                           'real exam (where a wrong answer costs ¼ mark, so practise skipping blind guesses).',
                           'Every question and every explanation is in Marathi and English. Your score, accuracy and topic-wise analysis come '
                           'after each mock.'],
-                   mocks=[dict(id=f'bk-mgcmk-{i}', name=f'Mock {i}', qn=100, mins=60, live=(i <= 7),   # Mock 1 on 16 Nov 2026; Mocks 2-3 (PYQ-based) on 22 Nov 2026; Mocks 4-5 on 26 Nov 2026; Mocks 6-7 on 3 Dec 2026
+                   mocks=[dict(id=f'bk-mgcmk-{i}', name=f'Mock {i}', qn=100, mins=60, live=(i <= 8),   # Mock 1 on 16 Nov 2026; Mocks 2-3 (PYQ-based) on 22 Nov 2026; Mocks 4-5 on 26 Nov 2026; Mocks 6-7 on 3 Dec 2026; Mock 8+ on 6 Dec 2026
                                parts=[('his', 'History', ['his']), ('geo', 'Geography & Environment', ['geo']),
                                       ('pol', 'Indian Constitution & Polity', ['pol']), ('eco', 'Economy', ['eco']),
                                       ('sci', 'General Science', ['sci']), ('cur', 'Current Affairs', ['cur']),
