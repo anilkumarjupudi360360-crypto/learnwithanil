@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "in.learnwithanil.app",
+      "sha256_cert_fingerprints": [
+        "F8:15:F2:9C:70:26:71:F2:EC:F3:C8:54:C0:2A:B2:3E:43:C8:7A:69:C0:96:74:A2:27:FD:86:15:41:FD:9A:10"
+      ]
+    }
+  }
+]

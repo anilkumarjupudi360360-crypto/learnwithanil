@@ -11,9 +11,11 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/manifest.webmanifest">
 <meta name="theme-color" content="#1846C7">
+<style>.twa #navSub,.twa [data-act="openpay"],.twa a[href*="buy=pyq"],.twa a[href*="buy=mock"],.twa a[href*="buy=combo"],.twa div.buy:not(#buy),.twa #buy>.price,.twa #buy>ul,.twa #buy>.eyebrow,.twa .note-buy a[target="_blank"],.twa table.plans,.twa h2:has(+table.plans),.twa .twa-hide{display:none!important}</style>
+<script src="/shared/fe0c507dd100.js"></script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-PN0QCDCJBL"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-PN0QCDCJBL");</script>
-<script src="/shared/e7670f038d05.js"></script>
+<script src="/shared/91ea7bac8107.js"></script>
 <link rel="canonical" href="https://learnwithanil.in/appsc-assistant-executive-engineer/account/">
 <meta name="robots" content="noindex,follow">
 <meta property="og:type" content="website"><meta property="og:site_name" content="Learn with Anil"><meta property="og:title" content="My account – Learn with Anil"><meta property="og:description" content="Your Learn with Anil account: your All-in-One Pass, devices and payments."><meta property="og:url" content="https://learnwithanil.in/appsc-assistant-executive-engineer/account/"><meta property="og:image" content="https://learnwithanil.in/anil.jpg"><meta name="twitter:card" content="summary">
@@ -275,9 +277,31 @@ function needPaid(){ if(paidOK()) return false; if(bonusOnly()) toast("PDF downl
 /* Anil, 28 Oct 2026: TS Police papers are free to attempt (DATA.pay.freePyq): every paper, practice and the question bank, with
    the answers and the score. Explanations (sealed, see exLoad), mocks from Mock 2, PDFs and the study tools stay in the All-in-One Pass. */
 const FREEPYQ = !!(PAYC && PAYC.freePyq);
+/* ---------- the Android app (Anil, 6 Dec 2026) ----------
+   The Play Store app "Learn with Anil" (in.learnwithanil.app) is this website in a Trusted Web Activity, opened at /?source=twa.
+   Anil: "no need sales in app ....they should buy in website only....and they can access content in app also....only if they paid
+   in website." Google Play then allows no price, no Buy button and no pointer to paying elsewhere inside the app, so in the app:
+   no Subscribe button, no checkout, and a locked item only says it needs the All-in-One Pass and offers to log in / check.
+   The head of every page (TWA_HEAD in build.py) sets the flag, hides buy links and takes the price out of pass texts.
+   The flag lives in sessionStorage, which belongs to the app's own tab: Chrome on the same phone keeps the normal checkout. */
+const TWA = (()=>{ try{
+  if(new URLSearchParams(location.search).get("source")==="twa" || String(document.referrer).indexOf("android-app://in.learnwithanil.app")===0) sessionStorage.setItem("lwa-twa", "1");
+  return sessionStorage.getItem("lwa-twa")==="1";
+}catch(_){ return false; } })();
+if(TWA) document.documentElement.classList.add("twa");
+function twaPass(){   // the app's "pass needed" window: no price, no buy, no pointer to paying elsewhere (Google Play rules)
+  let d = document.getElementById("payDlg");
+  if(!d){ d = document.createElement("dialog"); d.id = "payDlg"; d.className = "pay-dlg"; document.body.appendChild(d); d.addEventListener("click", e=>{ if(e.target===d) d.close(); }); }
+  d.innerHTML = `<div class="pay-in"><h2>All-in-One Pass needed</h2>
+    <p>This is part of the All-in-One Pass. If your account has the pass, ${ST.name ? "tap “I have the pass · check”" : "log in with the same phone and email (or Google account)"} and it opens here at once.</p>
+    ${ST.name ? `<p class="small">Logged in as ${esc(ST.phone||ST.email||ST.name)}. The pass works with the phone number and email it is linked to.</p>` : ""}
+    <div class="row">${ST.name ? `<button class="btn btn-primary" type="button" data-act="paycheck">I have the pass · check</button>` : `<button class="btn btn-primary" type="button" data-act="twalogin">Log in</button>`}<button class="btn btn-ghost" type="button" data-act="payclose">Close</button></div></div>`;
+  if(d.showModal) d.showModal(); else d.setAttribute("open","");
+  d.scrollTop = 0;
+}
 const pyqOpen = ()=> FREEPYQ || passOK("pyq");
 function upsellCard(){   // after a free test: the All-in-One Pass for the explanations and the mocks
-  if(!FREEPYQ || passOK("pyq") || !PAYC || !PAYC.on) return "";
+  if(TWA || !FREEPYQ || passOK("pyq") || !PAYC || !PAYC.on) return "";
   const price = PAYC.pyq.price;
   return `<section class="card pad" style="background:var(--good-soft,#E8F6EE);border-color:var(--good,#0E7A43)"><h2 style="font-size:18px;font-weight:800;margin:0 0 6px">Want the explanations and full mock tests?</h2>
     <p style="margin:0 0 10px">This paper was free. The ₹${price} All-in-One Pass adds the explanation for every question in English and Telugu, the Mission Khaki mock tests, the PDF booklets and every other exam on the site, for 12 months.</p>
@@ -345,6 +369,9 @@ function vLocked(v){
   const body = pyq
     ? `The ${name.toLowerCase()} is part of the All-in-One Pass: every previous paper of every exam on Learn with Anil, with answers and explanations, practice quizzes, timed tests and all study tools. ₹${price} for 12 months.`
     : `The ${name} comes with the All-in-One Pass: ₹${price} for 12 months, for everything on the site (every previous paper, every mock test series and the study books).`;
+  if(TWA) return `<div class="wrap view">${REV.includes(v)? revTabs(v) : ""}${head("All-in-One Pass", esc(name), "")}${emptyHTML("Unlock " + esc(name),
+      esc(`The ${name} is part of the All-in-One Pass. If your account has the pass, ${ST.name ? "check it below" : "log in with the same phone and email (or Google account)"} and it opens here at once.`),
+      ST.name ? `<button class="btn btn-primary" type="button" data-act="paycheck">I have the pass · check</button>` : `<button class="btn btn-primary" type="button" data-act="twalogin">Log in</button>`)}</div>`;
   const trialLine = !ST.name ? " Register once with your phone number, then pay." : "";
   const btns = (!ST.name ? `<button class="btn btn-primary" type="button" data-act="unlockpyq">Register to get the All-in-One Pass</button>`
                          : `<button class="btn btn-primary" type="button" data-act="openpay" data-kind="pyq">Get the All-in-One Pass · ₹${price}</button>`);
@@ -397,10 +424,12 @@ function payHelpLink(kind){
 }
 function openPay(kind, note){
   if(!PAYC) return;
+  if(TWA){ twaPass(); return; }
   kind = "pyq";   // the only thing on sale (26 Oct 2026)
   if(!note && UI.justJoined && Date.now() - UI.justJoined < 30000) note = "joined";   // the first checkout after registering says so
   UI.justJoined = 0;
   const x = payInfo(kind), open = PAYC.on && PAYC.api, n = note && PAY_NOTE[note];
+  const how = "Pay by UPI, card or net banking on the secure payment page.";
   let d = document.getElementById("payDlg");
   if(!d){ d = document.createElement("dialog"); d.id = "payDlg"; d.className = "pay-dlg"; document.body.appendChild(d); d.addEventListener("click", e=>{ if(e.target===d) d.close(); }); }
   const buttons = `<div class="row"><button class="btn btn-primary" type="button" data-act="paybuy" data-kind="${kind}" autofocus>${esc(n && note!=="pending" && note!=="joined" ? "Try again · ₹"+x.price : x.btn)}</button><button class="btn btn-secondary" type="button" data-act="paycheck">I have paid · check</button><button class="btn btn-ghost" type="button" data-act="payclose">Close</button></div>`;
@@ -409,12 +438,12 @@ function openPay(kind, note){
     ? `<div class="pay-in"><div class="pay-note ${n.cls}" role="alert"><b>${esc(n.title)}</b><span>${esc(n.body)}</span>${n.l2[L2.code] ? `<span lang="${L2.code}">${esc(n.l2[L2.code])}</span>` : ""}</div>
       ${buttons}<p class="small"><a href="${payHelpLink(kind)}" target="_blank" rel="noopener">Need help? Message us on WhatsApp →</a></p>
       <h2>${esc(x.name)} · ₹${x.price}</h2><ul>${x.what.map(w=>`<li>${esc(w)}</li>`).join("")}</ul>
-      <p class="small"><b>${esc(x.valid)}.</b> The pass is linked to your registered phone and email${ST.phone? " ("+esc(ST.phone)+")" : ""}. Pay by UPI, card or net banking on the secure payment page.</p></div>`
+      <p class="small"><b>${esc(x.valid)}.</b> The pass is linked to your registered phone and email${ST.phone? " ("+esc(ST.phone)+")" : ""}. ${how}</p></div>`
     : `<div class="pay-in"><h2>${esc(x.name)}</h2><div class="price">₹${x.price}</div>
     <ul>${x.what.map(w=>`<li>${esc(w)}</li>`).join("")}</ul>
     <p class="small"><b>${esc(x.valid)}.</b>${!ST.name ? " Register once with your phone number, then pay." : ""}</p>
     ${kind==="pyq" && PAYC.sample && PAYC.pages && PAYC.pages.pyq ? `<p class="small"><a href="${PAYC.pages.pyq}#free-sample">Not sure yet? Try ${PAYC.sample} free questions first →</a></p>` : ""}
-    ${open ? `<p class="small">The pass is linked to your registered phone and email${ST.phone? " ("+esc(ST.phone)+")" : ""}, on up to 3 devices. Pay by UPI, card or net banking on the secure payment page.</p>
+    ${open ? `<p class="small">The pass is linked to your registered phone and email${ST.phone? " ("+esc(ST.phone)+")" : ""}, on up to 3 devices. ${how}</p>
       ${buttons}`
     : `<p class="small"><b>Online payment is being switched on.</b> Please check back shortly.</p><div class="row"><button class="btn btn-secondary" type="button" data-act="payclose">Close</button></div>`}<p class="small" style="margin-top:10px">Problem with a payment or your pass? <a href="/help.html">Help &amp; grievances</a> (reply within 48 hours).</p></div>`;
   if(d.showModal) d.showModal(); else d.setAttribute("open","");
@@ -451,6 +480,7 @@ function payWarm(){
 }
 async function payBuy(kind){
   kind = "pyq";
+  if(TWA){ twaPass(); return; }   // nothing is sold inside the Android app
   if(!PAYC || !PAYC.on || !PAYC.api){ toast("Online payment is being switched on. Please check back shortly."); return; }
   if(!ST.name){ UI.pendingBuy = kind; closePay(); go("join"); return; }
   if(payBusy) return;
@@ -775,7 +805,7 @@ function navAcct(){
   // Anil, 22 Nov 2026: no "👤 <name>" page link in the top bar. Logged-out visitors still see Login; a logged-in student
   // reaches My account from the footer and the About page.
   const a = $("#navAcct"); if(a){ a.textContent = "Login"; a.hidden = !!ST.name; }
-  const s = $("#navSub"); if(s){ s.hidden = !(PAYC && PAYC.on) || paidOK(); s.textContent = "Subscribe ₹" + (PAYC ? PAYC.pyq.price : 149); }
+  const s = $("#navSub"); if(s){ s.hidden = TWA || !(PAYC && PAYC.on) || paidOK(); s.textContent = "Subscribe ₹" + (PAYC ? PAYC.pyq.price : 149); }
 }
 const fmtDayY = d=> d ? new Date(d + "T12:00:00+05:30").toLocaleDateString(undefined, {day:"numeric", month:"long", year:"numeric"}) : "";
 async function loadMe(){
@@ -793,6 +823,7 @@ function vAccount(){
     ? `<div class="card pad acct-plan ok"><p class="eyebrow">Your plan</p><h2>✓ All-in-One Pass · active</h2><p>Everything on Learn with Anil (every exam's previous papers with explanations, every mock test series and the study books) until <b>${esc(fmtDayY(pass.pyq))}</b>.</p></div>`
     : bonusOnly()
     ? `<div class="card pad acct-plan ok"><p class="eyebrow">Your plan</p><h2>🎁 Free days from inviting friends</h2><p>Every previous paper of every exam with answers and explanations, practice and mock tests, until <b>${esc(fmtDayY(pass.bonus))}</b>. PDF downloads and the study books need the All-in-One Pass.</p><div class="row"><button class="btn btn-primary" type="button" data-act="openpay" data-kind="pyq">Get the All-in-One Pass · ₹${price} for 12 months</button></div></div>`
+    : TWA ? `<div class="card pad acct-plan"><p class="eyebrow">Your plan</p><h2>No active pass on this account</h2><p>The All-in-One Pass opens every previous paper of every exam with explanations, every mock test series and the study books. If you have it on another phone number or email, log in with that account.</p><div class="row"><button class="btn btn-secondary" type="button" data-act="paycheck">Check again</button></div></div>`
     : `<div class="card pad acct-plan"><p class="eyebrow">Your plan</p><h2>No active pass</h2><p>The All-in-One Pass opens everything on the site for 12 months: every previous paper of every exam with explanations, every mock test series and the study books.</p><div class="row"><button class="btn btn-primary" type="button" data-act="openpay" data-kind="pyq">Subscribe · ₹${price} for 12 months</button></div></div>`;
   const claim = PAYC && PAYC.on && PAYC.api ? `<form class="card pad" id="claimForm" novalidate><h2 class="acct-h">Paid already but still locked?</h2>
     <p class="muted" style="margin:0 0 10px">Enter the payment ID or order ID from your payment SMS or email (it starts with MOJO or LWA). It is linked to this number at once, even if you paid with another number.</p>
@@ -807,7 +838,7 @@ function vAccount(){
       <p class="muted" style="margin:0 0 10px">${ST.session ? (ST.lm==="email" ? "Logged in with your email" : "Logged in with Google") + " · you stay logged in on this device for 12 months." : "Registered on this device with phone and email."}</p>
       <div class="row"><a class="btn btn-ghost btn-sm" href="/appsc-assistant-executive-engineer/join/">Edit details</a><button class="btn btn-ghost btn-sm" type="button" data-act="logoutme">Log out of this device</button></div></div>
     ${plan}${inviteCard()}${claim}${devs}${pays}
-    <p class="muted" style="font-size:14px">Problem with a payment? <a href="/help.html">Help &amp; grievances</a></p></div>`;
+    <p class="muted" style="font-size:14px">Problem with a payment? <a href="/help.html">Help &amp; grievances</a> · <a href="/delete-account.html">Delete my account</a></p></div>`;
 }
 async function claimSubmit(e){
   e.preventDefault();
@@ -1243,7 +1274,7 @@ let INSTALL = null;
 const STANDALONE = ()=> (window.matchMedia && matchMedia("(display-mode: standalone)").matches) || navigator.standalone===true;
 const IOS = /iPhone|iPad|iPod/.test(navigator.userAgent||"") && !INAPP;
 function installRow(){
-  if(STANDALONE() || !(INSTALL || IOS)) return "";
+  if(TWA || STANDALONE() || !(INSTALL || IOS)) return "";
   return `<div class="me-row"><span>📲 <b>Install Learn with Anil</b> <span class="muted">· opens from your home screen like an app</span></span>${INSTALL ? `<button class="btn btn-secondary btn-sm" type="button" data-act="install">Install app</button>` : `<span class="muted">iPhone: tap Share ⬆ then “Add to Home Screen”</span>`}</div>`;
 }
 function dailyRow(card){
@@ -1893,7 +1924,7 @@ function vHeatmap(){
 function vJoin(){
   const p = UI.pending, s = ST, fresh = !s.name, pay = PAYC && PAYC.on && !UI.pendingMock, price = PAYC ? PAYC.pyq.price : 149;
   const intro = p || fresh
-    ? (pay ? `Registration is only once. Next you pay ₹${price} for the All-in-One Pass, which opens every previous paper of every exam on the site for 12 months.` : "Registration is only once, and it is free.")
+    ? (pay && TWA ? `Registration is only once. If you have the All-in-One Pass, use the phone number and email it is linked to.` : pay ? `Registration is only once. Next you pay ₹${price} for the All-in-One Pass, which opens every previous paper of every exam on the site for 12 months.` : "Registration is only once, and it is free.")
     : "Your test scores are saved with these details, so Anil can follow your progress and help you.";
   if(UI.gacc && ST.session) return `<div class="wrap view">${head("One last step", "Add your phone number", "Asked only once. Your All-in-One Pass, tests and mocks are linked to it.")}${gPhoneStep()}</div>`;
   if(UI.otp && fresh) return otpStep();
@@ -2452,6 +2483,7 @@ document.addEventListener("click", e=>{
     case "mode": P.mode=b.dataset.mode; savePrefs(); render(); break;
     case "start": { const pl=shuffle(pool()); const n=P.count==="all"?pl.length:Math.min(P.count,pl.length); startQuiz(pl.slice(0,n).map(q=>q.id), quizTitle(), P.mode, "custom"); break; }
     case "paybuy": { payBuy(b.dataset.kind); break; }
+    case "twalogin": { closePay(); go(GID ? "account" : "join"); break; }
     case "paycheck": { payCheck(); break; }
     case "payclose": { closePay(); break; }
     case "paperpractice": { const p=PMAP[b.dataset.paper]; startQuiz(QS.filter(q=>q.p===p.id).map(q=>q.id), p.title, "practice", "paper", p.mins, "paper:"+p.id); break; }
