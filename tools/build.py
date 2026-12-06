@@ -6969,8 +6969,6 @@ def privacy_page():
          'so that you can see your devices on the My Account page and log out of any of them. At most 3 devices stay logged in at a time.</li>'
          '<li><b>When you pay:</b> the payment is made on the secure page of our payment gateway (Instamojo or Cashfree Payments). We receive the payment ID, amount, date, and the name, phone and '
          'email given there. We never see or store your card, UPI or bank details.</li>'
-         '<li><b>When you buy in the Android app:</b> the payment is made through Google Play. Google tells us the order ID and that the pass was paid for; '
-         'we never see your payment details.</li>'
          '<li><b>Complaints:</b> what you send through the help form.</li>'
          '<li><b>Visits:</b> pages visited are counted with Google Analytics, which uses cookies.</li></ul>'),
         ('What stays on your own device',
@@ -6982,7 +6980,7 @@ def privacy_page():
          'We do not sell or rent your details, and we do not use them for advertising.</p>'),
         ('Where it is kept and who can see it',
          '<p>Your details are kept in a private Google Sheet in Learn with Anil\'s Google account, which only Learn with Anil can open. '
-         'They are shared only with the services that make the site work: Google (sign-in, storage, visit counts and Google Play purchases in the Android app), Instamojo and Cashfree Payments (payments) and '
+         'They are shared only with the services that make the site work: Google (sign-in, storage and visit counts), Instamojo and Cashfree Payments (payments) and '
          'GitHub Pages (which hosts the site), or with the authorities when the law requires it. All of it travels encrypted (HTTPS).</p>'),
         ('How long we keep it',
          '<p>For as long as you have an account or a pass, and after that only as long as needed for payment records and the law. '
@@ -7022,8 +7020,8 @@ def terms_page():
         ('Passes and payments',
          f'<p>The All-in-One Pass costs ₹{PAY["pyq_price"]} and opens everything on the site (every previous paper with explanations, the mock '
          'test series and the study booklets, including exams added later) for 12 months from the date of payment. Some papers and '
-         'mocks are free for registered students, as marked on the site. Payments on the website are made through our payment gateways, Instamojo and Cashfree Payments; in the Android app they are made '
-         'through Google Play. A pass bought in either place works in both. If you have paid but '
+         'mocks are free for registered students, as marked on the site. Payments are made on the website through our payment gateways, Instamojo and Cashfree Payments. The Learn with Anil Android app '
+         'sells nothing; it opens the content of an All-in-One Pass for the account that has it. If you have paid but '
          'your pass has not opened, use "Link my payment" on the My Account page or the <a href="/help.html">help page</a>.</p>'),
         ('Refunds',
          '<p>If you paid and the pass or test pack does not work, and we cannot fix it within 7 days of your complaint, you get the full '
@@ -7086,10 +7084,6 @@ def refund_page():
         ('How a refund is paid',
          '<p>To the same UPI ID, card or bank account you paid from, within 7 working days of our decision. Your bank may take a few more '
          'working days to show it.</p>'),
-        ('Purchases in the Android app',
-         '<p>A pass bought in the Learn with Anil app is paid through Google Play, and the refund goes back through Google Play. The same '
-         'promises apply: write to us as below and we refund it from Google Play. Google Play\'s own refund rules also apply '
-         '(<a href="https://support.google.com/googleplay/answer/2479637" rel="nofollow">Google Play refunds</a>).</p>'),
         ('How to ask',
          '<p>Use the <a href="/help.html">help form</a> (choose "Refund"), email or WhatsApp us with your registered phone number and the '
          'payment ID or order ID from your payment SMS or email. Every request gets a ticket number and a reply within 48 hours.</p>'
@@ -9142,6 +9136,25 @@ PAY = dict(
     prog=True,  # My Mistakes saved with the Google login: payments script actions 'progget'/'progput' (deployed as v14, 8 Nov 2026)
 )
 PYQ_VALID = 'valid for 12 months from the day you pay, on every exam'
+
+# ---------- the Android app (Anil, 6 Dec 2026) ----------
+# The Play Store app "Learn with Anil" (in.learnwithanil.app, built from the android-app branch) opens this site at /?source=twa.
+# Anil: "no need sales in app ....they should buy in website only....and they can access content in app also....only if they paid
+# in website." Inside a Play app Google allows no price, no Buy button and no pointer to paying elsewhere, so the head of every page
+# sets the app flag (sessionStorage: it belongs to the app's tab, so Chrome on the same phone keeps the website checkout), hides the
+# Subscribe button and buy links, and takes the pass price out of texts about the pass. tools/app.html (TWA) does the rest.
+TWA_HEAD = r'''<style>.twa #navSub,.twa [data-act="openpay"],.twa a[href*="buy=pyq"],.twa a[href*="buy=mock"],.twa a[href*="buy=combo"],.twa div.buy:not(#buy),.twa #buy>.price,.twa #buy>ul,.twa #buy>.eyebrow,.twa .note-buy a[target="_blank"],.twa table.plans,.twa h2:has(+table.plans),.twa .twa-hide{display:none!important}</style>
+<script>(function(){try{if(/[?&]source=twa(&|$)/.test(location.search)||String(document.referrer).indexOf("android-app://in.learnwithanil.app")===0)sessionStorage.setItem("lwa-twa","1");if(sessionStorage.getItem("lwa-twa")!=="1")return}catch(e){return}
+document.documentElement.classList.add("twa");
+var R=/\s*·\s*₹\s?PRICE(\s+once|\s+for 12 months)?|₹\s?PRICE\s+once|₹\s?PRICE\s*/g,K=/pass|Pass|PASS|Unlock|unlock|Subscribe|[Pp]ay|once|पास|పాస్/,S=/^(SCRIPT|STYLE|TEXTAREA)$/,L=/^\s*₹\s?PRICE\s*$/;
+function fix(n){var v=n.nodeValue,p=n.parentNode;if(!v||v.indexOf("₹")<0||v.indexOf("PRICE")<0||(p&&S.test(p.nodeName)))return;
+if(L.test(v)&&p&&p.closest){var h=p.closest(".hero-stats > span,.figure,.etile-price,.price");if(h)h.style.setProperty("display","none","important");else n.nodeValue="";return}
+if(!K.test(v))return;var w=v.replace(R,function(m){return /once\s*$/.test(m)&&!/·/.test(m)?"All-in-One Pass":""});if(w!==v)n.nodeValue=w}
+function walk(r){if(r.nodeType===3){fix(r);return}if(r.nodeType!==1||S.test(r.nodeName))return;var t=document.createTreeWalker(r,4),n;while((n=t.nextNode()))fix(n)}
+new MutationObserver(function(ms){for(var i=0;i<ms.length;i++){var m=ms[i];if(m.type==="characterData")fix(m.target);else for(var j=0;j<m.addedNodes.length;j++)walk(m.addedNodes[j])}}).observe(document.documentElement,{childList:true,subtree:true,characterData:true});
+})();</script>
+'''.replace('PRICE', str(PAY['pyq_price']))
+ICONS += TWA_HEAD   # every page's head carries ICONS
 # The APPSC Group 2 micro-syllabus page (appsc-group-2-syllabus-2026.html, 30 Oct 2026) was removed on 17 Nov 2026 (Anil: "remove micro syllabus of group-2 from website").
 NOTIFS['appsc-group-1-syllabus-2026.html'] = g1_syllabus_notif()   # the APPSC Group 1 syllabus page (3 Nov 2026)
 import notif_news   # Quick answers on every notification page + notification pages for the other live exams (Anil, 4 Nov 2026)

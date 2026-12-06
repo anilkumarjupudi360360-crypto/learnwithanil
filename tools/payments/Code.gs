@@ -16,8 +16,6 @@
  *  - buy:     creates an Instamojo payment request for a pass (price fixed here, never taken from the browser)
  *             and returns Instamojo's checkout link; or, when Cashfree is switched on, a Cashfree order and its payment
  *             session, which the website opens with Cashfree's checkout script.
- *  - playbuy: a purchase made in the Android app through Google Play (see "Google Play" below): checked with Google, recorded
- *             as the same All-in-One Pass, then consumed.
  *  - verify:  after Instamojo or Cashfree sends the student back to learnwithanil.in, asks that gateway whether the payment
  *             request or order was paid and, if so, records the pass.
  *  - webhook: Instamojo (form-encoded, signed with the private salt) and Cashfree (JSON, checked by asking Cashfree) also
@@ -92,7 +90,6 @@ function doPost(e) {
       case 'logout': return out(S ? logout(S, String(b.session), String(b.target || '')) : {ok: true});
       case 'claim': return out(claim(b, exam));
       case 'buy': return out(buy(b, exam));
-      case 'playbuy': return out(playBuy(b, exam));
       case 'verify': return out(verify(b, exam));
       case 'passes': return out(passesFor(phoneOf(b.phone), exam, b.device, b.email, true, S));
       case 'mock': return out(mock(b, exam));
@@ -231,76 +228,6 @@ function cfWebhook_(body) {
   try { paid = cfConfirmPaid_(req, id, 'cf-webhook'); } catch (e) { log_('cf-webhook-error', String(e && e.stack || e)); }
   if (!paid && /FAIL|DROP/.test(String(body.type))) log_('cf-payment-failed', id + ' ' + JSON.stringify(((body.data.payment || {}).payment_message) || ''));
   return out({ok: true});
-}
-
-// ---------- Google Play: the Learn with Anil Android app (Anil, 6 Dec 2026) ----------
-// "students can buy anywhere...website or app...if they buy one place also...they can access both". The Play Store app
-// (in.learnwithanil.app) is this website in a Trusted Web Activity. Inside it Google Play's rules allow only Google Play Billing for
-// the pass, so the site asks Google Play for the purchase (Digital Goods API + Payment Request) and sends the purchase token here.
-// This script asks Google Play itself (Android Publisher API, signed in with a service account) whether the token is a real, paid
-// purchase of the pass, records the same All-in-One Pass as a Cashfree payment would (payment id = Google's order id, GPA.…; source
-// 'play' or 'play-test' for a licence tester), and consumes the purchase so the student can buy again when the pass ends.
-// A pass bought in the app works on the website and the other way round: both are rows of the passes tab.
-// Script property PLAY_SA_JSON: the whole JSON key file of the Google Cloud service account that has access to the app in Play
-// Console (Users and permissions: "View financial data" and "Manage orders and subscriptions").
-const PLAY = {pkg: 'in.learnwithanil.app', sku: 'all_in_one_pass'};
-
-function playAccess_() {
-  const cache = CacheService.getScriptCache(), hit = cache.get('play-at');
-  if (hit) return hit;
-  let sa = null;
-  try { sa = JSON.parse(prop('PLAY_SA_JSON') || 'null'); } catch (e) { sa = null; }
-  if (!sa || !sa.client_email || !sa.private_key) throw new Error('Google Play is not set up (Script property PLAY_SA_JSON).');
-  const now = Math.floor(Date.now() / 1000), b64 = x => Utilities.base64EncodeWebSafe(x).replace(/=+$/, '');
-  const unsigned = b64(JSON.stringify({alg: 'RS256', typ: 'JWT'})) + '.' + b64(JSON.stringify({iss: sa.client_email,
-    scope: 'https://www.googleapis.com/auth/androidpublisher', aud: 'https://oauth2.googleapis.com/token', iat: now, exp: now + 3600}));
-  const jwt = unsigned + '.' + b64(Utilities.computeRsaSha256Signature(unsigned, sa.private_key));
-  const r = UrlFetchApp.fetch('https://oauth2.googleapis.com/token', {method: 'post', muteHttpExceptions: true,
-    payload: {grant_type: 'urn:ietf:params:oauth:grant-type:jwt-bearer', assertion: jwt}});
-  const j = JSON.parse(r.getContentText() || '{}');
-  if (!j.access_token) throw new Error('Google sign-in for Play failed: ' + r.getResponseCode() + ' ' + r.getContentText().slice(0, 200));
-  cache.put('play-at', j.access_token, 3000);   // Google's token lasts an hour
-  return j.access_token;
-}
-
-function play_(method, path) {   // Android Publisher API v3, under /applications/<package>
-  const r = UrlFetchApp.fetch('https://androidpublisher.googleapis.com/androidpublisher/v3/applications/' + PLAY.pkg + path,
-    {method: method, muteHttpExceptions: true, headers: {Authorization: 'Bearer ' + playAccess_()}});
-  const code = r.getResponseCode(), t = r.getContentText() || '{}';
-  if (code >= 300) { const e = new Error('Google Play ' + path.split('/tokens/')[0] + ': ' + code + ' ' + t.slice(0, 300)); e.code = code; throw e; }
-  return t.trim() ? JSON.parse(t) : {};
-}
-
-function playBuy(b, exam) {
-  const phone = phoneOf(b.phone), email = String(b.email || '').trim().toLowerCase();
-  if (!phone) return {ok: false, error: b.acct ? 'Please add your mobile number first (My Account).' : 'Please register with a valid 10-digit mobile number first.'};
-  const token = String(b.token || ''), sku = String(b.sku || PLAY.sku);
-  if (sku !== PLAY.sku || !/^[A-Za-z0-9._:-]{20,1500}$/.test(token)) return {ok: false, error: 'This purchase could not be read.'};
-  let p;
-  try { p = play_('get', '/purchases/products/' + sku + '/tokens/' + encodeURIComponent(token)); }
-  catch (e) {
-    log_('play-error', String(e && e.message || e));
-    return {ok: false, error: e.code === 404 || e.code === 400 ? 'Google Play does not know this purchase.' : 'Could not reach Google Play. Please tap “I have paid · check” in a minute.'};
-  }
-  // purchaseState: 0 purchased, 1 cancelled, 2 pending (e.g. a UPI payment not finished yet)
-  if (p.purchaseState === 2) return {ok: false, pending: true, error: 'Google Play is still confirming your payment. It opens here as soon as it is done.'};
-  if (p.purchaseState !== 0 || !p.orderId) return {ok: false, error: 'This Google Play purchase was cancelled or refunded.'};
-  // one Google order = one pass: if this order is already recorded for another phone, it is not given again
-  const v = sheet('passes', PASS_HEAD).getDataRange().getValues();
-  for (let i = 1; i < v.length; i++) if (String(v[i][5]) === String(p.orderId) && String(v[i][1]) !== phone) {
-    log_('play-reuse', p.orderId + ' asked for ' + phone + ', recorded for ' + v[i][1]);
-    return {ok: false, used: true, error: 'This Google Play purchase is already linked to another account. Message us on WhatsApp if this is wrong.'};
-  }
-  const req = {phone: phone, exam: 'all', kind: 'pyq', amount: PYQ.price, email: email, request: 'play-' + sha_(token).slice(0, 16)};
-  grant_(req, String(p.orderId), PYQ.price, p.purchaseType === 0 ? 'play-test' : 'play');
-  let consumed = p.consumptionState === 1;
-  if (!consumed) {
-    try { play_('post', '/purchases/products/' + sku + '/tokens/' + encodeURIComponent(token) + ':consume'); consumed = true; }
-    catch (e) { log_('play-consume-error', String(e && e.message || e)); }   // the app consumes it then (and Google refunds an unacknowledged purchase after 3 days)
-  }
-  const res = passesFor(phone, exam, b.device, email, false, b.acct);
-  res.consumed = consumed;
-  return res;
 }
 
 // ---------- actions ----------
