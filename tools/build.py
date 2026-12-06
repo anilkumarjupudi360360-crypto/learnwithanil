@@ -1170,6 +1170,89 @@ def FAQ_KP(kind):
     return f
 
 
+# ---------- KPSC KAS: Gazetted Probationers (Group A & B) Preliminary Examination ----------
+# Anil, 6 Dec 2026: "pls add pyqs for KPSC KAS (gazatted probationers (Group A and B))...english & kannada"; chose the 2026 prelims and the December 2024
+# re-exam. KPSC publishes only key charts (kpsc.karnataka.gov.in > Answer keys), not the booklets, so the question text is read from booklet scans
+# posted by Prepp: 2026 Paper-I series H (Kannada pages only; the English is Prepp's typed copy of the English pages, checked against the Kannada),
+# 2026 Paper-II series N and the 2024 re-exam Paper-I series B / Paper-II series P (Kannada and English pages). Answers: KPSC's final key answers of
+# 26 Nov 2026 (2026) and the key of 15 Jan 2025 as revised on 30 Jan 2025 (notice of 3 Feb 2025). Grace questions left out; "or" answers all marked.
+# The 27 Aug 2024 prelims was cancelled (Kannada translation errors) and re-held on 29 Dec 2024; it is not here.
+# Work files (container): /home/claude/kas (SPEC.md, CHECK.md, keys/keys.json, work/, chk/, tools/merge.py).
+KAS_BLURB1 = ('Paper-I General Studies: 100 questions, 200 marks (2 each), 2 hours, in Kannada and English: 40 questions of national and international '
+              'importance and 60 on the humanities (history, geography, polity, economy). A quarter of the marks is deducted for a wrong answer.')
+KAS_BLURB2 = ('Paper-II General Studies: 100 questions, 200 marks (2 each), 2 hours, in Kannada and English: 40 questions of state (Karnataka) importance, '
+              '30 on general science & technology and environment & ecology, and 30 on general mental ability (SSLC level). A quarter of the marks is '
+              'deducted for a wrong answer.')
+def _kas(pid, year, paper, code, series, held, key, recruit):
+    pp = 'I' if paper == 1 else 'II'
+    sitting = 'Prelims 2026' if year == 2026 else 'Prelims re-exam 2024'
+    t = 'General Studies & Humanities' if paper == 1 else 'General Studies, Science & Mental Ability'
+    tag = '2026' if year == 2026 else '2024-re-exam'
+    return dict(id=pid, file=f'kas-prelims-{tag}-paper-{paper}.txt', year=year, stage=f'{sitting} · Paper-{pp}',
+                short=f'{"2026" if year == 2026 else "Dec 2024"} · P-{pp}', title=f'KPSC KAS {sitting} Paper-{pp}: {t}',
+                notif=f'{recruit} · Paper-{pp}, subject code {code} · booklet series {series}', held=held, key=key, fmt='mcq',
+                slug=f'kpsc-kas-{"prelims-2026" if year == 2026 else "prelims-2024-re-exam"}-paper-{paper}-question-paper-with-answers',
+                kwname=f'KPSC KAS {"Prelims 2026" if year == 2026 else "Prelims 2024 (re-exam)"} Paper {paper}',
+                kn_paper=f'ಪತ್ರಿಕೆ-{paper} ({"2026" if year == 2026 else "ಡಿಸೆಂಬರ್ 2024 ಮರು ಪರೀಕ್ಷೆ"})', blurb=KAS_BLURB1 if paper == 1 else KAS_BLURB2, mins=120)
+_KAS26 = 'KPSC Gazetted Probationers (Group A & B) 2026-27, 319 posts, preliminary examination'
+_KAS24 = 'KPSC Gazetted Probationers (Group A & B) 2023-24, 384 posts, preliminary re-examination'
+KAS_PAPERS = [
+  _kas('kas26p1', 2026, 1, 671, 'H', '15 November 2026', "KPSC's final key answers (26 November 2026)", _KAS26),
+  _kas('kas26p2', 2026, 2, 672, 'N', '15 November 2026', "KPSC's final key answers (26 November 2026)", _KAS26),
+  _kas('kas24p1', 2024, 1, 589, 'B', '29 December 2024', "KPSC's key answers as revised on 30 January 2025", _KAS24),
+  _kas('kas24p2', 2024, 2, 590, 'P', '29 December 2024', "KPSC's key answers as revised on 30 January 2025", _KAS24),
+]
+KAS_SUBJECTS = [
+  ('his', 'History & Culture', 'history-culture', ['Ancient India', 'Medieval India', 'Modern India & Freedom Struggle', 'Karnataka History', 'Art & Culture']),
+  ('geo', 'Geography', 'geography', ['Indian Geography', 'Karnataka Geography', 'World Geography']),
+  ('env', 'Environment & Ecology', 'environment-ecology', ['Environment & Ecology', 'Biodiversity & Climate Change']),
+  ('pol', 'Polity & Governance', 'polity-governance', ['Constitution & Rights', 'Union & State Government', 'Judiciary & Constitutional Bodies',
+                                                       'Panchayat Raj & Local Bodies', 'Governance & Public Administration']),
+  ('eco', 'Economy', 'economy', ['Indian Economy', 'Karnataka Economy', 'Money, Banking & Budget', 'Schemes & Development']),
+  ('sci', 'Science & Technology', 'science-technology', ['Physics', 'Chemistry', 'Biology & Health', 'Science & Technology']),
+  ('cur', 'Current Affairs', 'current-affairs', ['National', 'Karnataka', 'International', 'Sports', 'Awards, Books & Persons']),
+  ('apt', 'General Mental Ability', 'general-mental-ability', ['Arithmetic', 'Reasoning', 'Data Interpretation', 'Reading Comprehension']),
+]
+KAS_SUBJ_KN = {'his': 'ಇತಿಹಾಸ ಮತ್ತು ಸಂಸ್ಕೃತಿ', 'geo': 'ಭೂಗೋಳಶಾಸ್ತ್ರ', 'env': 'ಪರಿಸರ ಮತ್ತು ಪರಿಸರ ವಿಜ್ಞಾನ', 'pol': 'ರಾಜ್ಯಶಾಸ್ತ್ರ ಮತ್ತು ಆಡಳಿತ',
+               'eco': 'ಅರ್ಥಶಾಸ್ತ್ರ', 'sci': 'ವಿಜ್ಞಾನ ಮತ್ತು ತಂತ್ರಜ್ಞಾನ', 'cur': 'ಪ್ರಚಲಿತ ವಿದ್ಯಮಾನಗಳು', 'apt': 'ಸಾಮಾನ್ಯ ಮಾನಸಿಕ ಸಾಮರ್ಥ್ಯ'}
+
+
+def FAQ_KAS(total, npapers):
+    return [
+      ('Where can I get KPSC KAS previous year question papers with answers?',
+       f'This page has {total} questions from {npapers} papers of the KPSC Gazetted Probationers (Group A & B) Preliminary Examination, popularly called the '
+       'KAS Prelims: Paper-I and Paper-II of the 2026-27 prelims held on 15 November 2026 and of the 2023-24 re-examination held on 29 December 2024. Every '
+       'question is in Kannada and English, with KPSC\'s official answer and an explanation in both languages.'),
+      ('Are the answers official?',
+       'Yes. The 2026 answers are from KPSC\'s final key answers of 26 November 2026, and the December 2024 answers from KPSC\'s key answers as revised on '
+       '30 January 2025. Questions KPSC deleted (grace marks) are left out, and where KPSC accepted two or three options, all of them are marked correct. '
+       'Where the final key changed the provisional answer, the explanation says so. The explanations are written by Learn with Anil.'),
+      ('What is the KAS prelims exam pattern?',
+       'The preliminary examination has two objective papers on the same day, each with 100 questions, 200 marks and 2 hours. Paper-I has 40 questions of '
+       'national and international importance and 60 on the humanities; Paper-II has 40 questions of state (Karnataka) importance, 30 on general science & '
+       'technology and environment & ecology, and 30 on general mental ability at SSLC level. A quarter of the marks is deducted for each wrong answer. The '
+       'prelims only screens candidates for the Main examination; its marks are not counted in the final merit.'),
+      ('Is the KAS question paper available in Kannada?',
+       'Yes. Tap ಕನ್ನಡ at the top of the page. Every question is shown in Kannada and English, as KPSC printed both versions, and the explanations are in '
+       'both languages too.'),
+      ('Why was the KAS prelims held again in December 2024?',
+       'The 2023-24 prelims for 384 posts was first held on 27 August 2024. After complaints about errors in the Kannada translation of the question paper, '
+       'the State Government directed KPSC to hold it again, and the re-examination was held on 29 December 2024. The re-examination papers are on this page.'),
+      ('Is there a KPSC KAS mock test series?',   # Hampi KAS, 6 Dec 2026
+       'Yes: <a href="/kpsc-kas/mock-test.html">Hampi KAS</a>, Learn with Anil\'s test series for the KAS Prelims. Each test has both papers as on the exam '
+       'day, Paper-I and Paper-II, 100 new questions in 2 hours each, in Kannada and English with an explanation for every answer. Every question is built on '
+       'a question KPSC asked in its 2026 or December 2024 prelims, and every section can also be taken as a sectional test. It is in the same ₹149 '
+       'All-in-One Pass. The real papers on this page can also be taken as 2-hour timed tests.'),
+      ('What is the status of KPSC KAS 2026?',
+       'KPSC notified 319 Gazetted Probationer posts (117 Group A and 202 Group B) on 31 July 2026. The preliminary examination was held on 15 November 2026, '
+       'the provisional result came on 21 November and the final key answers on 26 November 2026. The Main examination (essay and four General Studies '
+       'papers, with qualifying Kannada and English papers) is next.'),
+      ('Do I need to register?',
+       'Only once, and it is free. Before your first quiz or test you enter your name, phone, email and district one time; after that one ₹149 '
+       'All-in-One Pass opens the previous papers of every exam for 12 months. There is no password.'),
+    ]
+
+
 # ---------- MPSC Group-C (Maharashtra Group-C Services Combined Preliminary Examination) ----------
 # Anil, 15 Nov 2026: "Maharashtra: MPSC Group C (apply till 27 November; prelims 24 January 2027) ... add these exams pyqs also and other details also ...
 # one exam at a time". Advt. No. 017/2026 of 25 June 2026; MPSC's corrigendum of 6 November 2026 raised the posts to 16,717 (27 cadres), reopened applications
@@ -4231,6 +4314,26 @@ def exam_confs():
            papers_note=("All four papers are KEA's own question booklets (version A1). Civil Police Constable answers are from KEA's key of 3 August 2026 as revised "
                         "on 7 August 2026; CAR/DAR answers are from KEA's final key of 17 September 2026. Every question is printed in Kannada and English, and both "
                         "are shown here. Questions KEA deleted (grace marks) are left out; where KEA accepted two options, both are marked correct.")),
+      dict(id='kpsc-kas', dir='kpsc-kas', src='kpsc-kas', key='ka-kas', name='KPSC KAS (Gazetted Probationers)', short='KPSC KAS', seo='KPSC KAS',
+           slugp='kpsc-kas', papers=KAS_PAPERS, subjects=KAS_SUBJECTS, faq=FAQ_KAS, board='KPSC', l2=L2_KN, pb='/kpsc-kas/',
+           keyname="KPSC's final key answers", keyshort="KPSC's final and revised key answers", bits=True,
+           kn_name='ಕೆಎಎಸ್', subj_te=KAS_SUBJ_KN,
+           title="KPSC KAS Previous Year Question Papers with Answers – Gazetted Probationers Prelims 2026 & 2024 Paper 1, Paper 2, Kannada & English | Learn with Anil",
+           h1='KPSC KAS previous year question papers <em>with answers.</em>',
+           aka=('Also known as the KAS exam: the Karnataka Public Service Commission\'s Gazetted Probationers (Group A & B) competitive examination for the Karnataka '
+                'Administrative Service, DySP, Commercial Tax and other Group A and B posts. Prelims Paper-I and Paper-II of 15 November 2026 and of the '
+                're-examination of 29 December 2024.'),
+           aka_short='Karnataka Administrative Service: Gazetted Probationers (Group A & B)',
+           l2line='ಕೆಪಿಎಸ್‌ಸಿ ಗೆಜೆಟೆಡ್ ಪ್ರೊಬೇಷನರ್ಸ್ (ಗ್ರೂಪ್ ಎ ಮತ್ತು ಬಿ) ಕೆಎಎಸ್ ಪೂರ್ವಭಾವಿ ಪರೀಕ್ಷೆಯ ಹಿಂದಿನ ವರ್ಷದ ಪ್ರಶ್ನೆಪತ್ರಿಕೆಗಳು — 2026 (15 ನವೆಂಬರ್) ಮತ್ತು 2024ರ ಮರು ಪರೀಕ್ಷೆ (29 ಡಿಸೆಂಬರ್) ಪತ್ರಿಕೆ-1, ಪತ್ರಿಕೆ-2, ಕೆಪಿಎಸ್‌ಸಿ ಕೀ ಉತ್ತರಗಳೊಂದಿಗೆ; ಕನ್ನಡ ಮತ್ತು ಇಂಗ್ಲಿಷ್‌ನಲ್ಲಿ ವಿವರಣೆಗಳು; ಎಲ್ಲಾ ಪರೀಕ್ಷೆಗಳಿಗೆ ಒಂದೇ ₹149 ಆಲ್-ಇನ್-ಒನ್ ಪಾಸ್.',
+           desc=lambda t: (f"KPSC KAS previous year question papers with answers from KPSC's key answers: Gazetted Probationers Prelims 2026 (15 November) and the "
+                           f"2024 re-exam (29 December), Paper-I and Paper-II. {t:,} questions in Kannada and English with explanations; subject-wise practice "
+                           f"and 2-hour timed mock tests with the ₹149 All-in-One Pass."),
+           eyebrow='KPSC · Gazetted Probationers (Group A &amp; B) · Prelims 2024–2026',
+           papers_note=("KPSC publishes the key answers but not the question booklets, so the questions are read from scans of the candidates' booklets: 2026 "
+                        "Paper-I series H, 2026 Paper-II series N, and the December 2024 Paper-I series B and Paper-II series P, with the answers from KPSC's key "
+                        "for that series. Every question is printed in Kannada and English, and both are shown here (for 2026 Paper-I only the Kannada pages "
+                        "were scanned, so its English text was checked against the Kannada). Questions KPSC deleted (grace marks) are left out; where KPSC "
+                        "accepted more than one option, all of them are marked correct.")),
       dict(id='mpsc-group-c', dir='mpsc-group-c', src='mpsc-group-c', key='mh-gc', name='MPSC Group C', short='MPSC Group C', seo='MPSC Group C',
            slugp='mpsc-group-c', papers=MGC_PAPERS, subjects=MGC_SUBJECTS, faq=FAQ_MGC, board='MPSC', l2=L2_MR, pb='/mpsc-group-c/',
            keyname="MPSC's final answer key", keyshort="MPSC's final answer keys",
@@ -5211,7 +5314,8 @@ def exam_terms(e, cat):
                 'karnataka-police-constable': ['ksp', 'karnataka police', 'police constable', 'civil police constable', 'cpc', 'apc', 'car', 'dar', 'car/dar', 'armed police', 'armed police constable', 'ksrp', 'kea', 'karnataka constable', 'ksp pc', 'ಪೊಲೀಸ್ ಕಾನ್ಸ್‌ಟೇಬಲ್', 'ಸಿವಿಲ್ ಪೊಲೀಸ್ ಕಾನ್ಸ್‌ಟೇಬಲ್', 'ಸಶಸ್ತ್ರ ಪೊಲೀಸ್ ಕಾನ್ಸ್‌ಟೇಬಲ್'],
                 'karnataka-police-si': ['ksp', 'karnataka police', 'psi', 'si', 'sub inspector', 'police sub inspector', 'karnataka psi', 'ksp psi', 'psi civil', 'kea', 'ಪಿಎಸ್‌ಐ', 'ಪೊಲೀಸ್ ಸಬ್ ಇನ್ಸ್‌ಪೆಕ್ಟರ್'],
                 'karnataka-gpstr': ['gpstr', 'gpt', 'graduate primary teacher', 'teacher recruitment', 'karnataka teacher', 'hstr', 'school education', 'teacher cet', 'karnataka teacher cet', 'pst', 'primary school teacher', 'assistant master', 'teacher', 'teachers', 'educational psychology', 'ಶಿಕ್ಷಕರ ನೇಮಕಾತಿ', 'ಪದವೀಧರ ಪ್ರಾಥಮಿಕ ಶಿಕ್ಷಕ', 'ಜಿಪಿಎಸ್‌ಟಿಆರ್'],
-                'kartet': ['kartet', 'tet', 'karnataka tet', 'teacher eligibility test', 'paper 1', 'paper 2']}
+                'kartet': ['kartet', 'tet', 'karnataka tet', 'teacher eligibility test', 'paper 1', 'paper 2'],
+                'kpsc-kas': ['kas', 'kpsc', 'kpsc kas', 'karnataka administrative service', 'gazetted probationers', 'gazetted probationer', 'gp', 'group a', 'group b', 'kas prelims', 'kpsc prelims', 'state civil services', 'civil services', 'psc', 'assistant commissioner', 'tahsildar', 'dysp', 'ಕೆಎಎಸ್', 'ಗೆಜೆಟೆಡ್ ಪ್ರೊಬೇಷನರ್ಸ್', 'ಕೆಪಿಎಸ್‌ಸಿ']}
     if e['id'] in KA_WORDS: words += KA_WORDS[e['id']] + ['karnataka', 'kannada']
     # other state boards (16 Nov 2026): the state's name and what students type for police, revenue, panchayat and teacher exams
     ST_WORDS = {'tn': ['tamil nadu', 'tamilnadu', 'tn', 'tamil'], 'kl': ['kerala', 'kerala psc', 'malayalam'], 'mh': ['maharashtra', 'marathi', 'mh'],
@@ -6681,7 +6785,7 @@ def static_page(rel_depth, title, desc, canonical, h1, lede, body_html, crumbs, 
 {top_html}
 {'<p class="passon" hidden></p>' if PAY.get('on') else ''}{body_html}
 </main>
-<footer><div class="wrap"><p style="margin:0 0 8px"><b>Learn with Anil</b> · <a href="/">LearnWithAnil.in</a>: previous year questions with answers for every exam.</p><p style="margin:0 0 8px"><a href="/appsc-pyqs.html">All APPSC previous question papers (PYQs)</a> · <a href="/ts-police-pyqs.html">All TS Police previous question papers</a> · <a href="/ap-police-pyqs.html">All AP Police previous question papers</a> · <a href="/exam-notifications.html">All exam notifications 2026</a> · <a href="/appsc-group-2-notification-2026.html">APPSC Group 2 Notification 2026</a> · <a href="/appsc-group-1-notification-2026.html">Group 1 Notification 2026</a> · <a href="/appsc-group-1/">APPSC Group-I</a> · <a href="/appsc-group-2/">APPSC Group-II</a> · <a href="/upsc-prelims/">UPSC Prelims</a> · <a href="/upsc-cse/">UPSC Mains</a> · <a href="/upsc-capf/">UPSC CAPF (AC)</a> · <a href="/upsc-cds/">UPSC CDS</a> · <a href="/upsc-nda/">UPSC NDA</a> · <a href="/upsc-epfo/">UPSC EPFO (APFC)</a> · <a href="/ssc-cgl/">SSC CGL</a> · <a href="/ssc-mts/">SSC MTS</a> · <a href="/ssc-chsl/">SSC CHSL</a> · <a href="/ssc-gd-constable/">SSC GD Constable</a> · <a href="/rrb-ntpc/">RRB NTPC</a> · <a href="/rrb-group-d/">RRB Group D</a> · <a href="/rrb-ntpc-2026-notification.html">RRB NTPC 2026 Notification</a> · <a href="/ts-police-si/">TS Police SI</a> · <a href="/ts-police-constable/">TS Police Constable</a> · <a href="/ap-police-si/">AP Police SI</a> · <a href="/ap-police-constable/">AP Police Constable</a> · <a href="/ap-police-si-notification-2026.html">AP Police SI Notification 2026</a> · <a href="/ap-police-constable-notification-2026.html">AP Police Constable Notification 2026</a> · <a href="/rpf-si/">RPF SI</a> · <a href="/rpf-constable/">RPF Constable</a> · <a href="/tnpsc-group-4/">TNPSC Group 4</a> · <a href="/tnpsc-pyqs.html">All TNPSC previous question papers</a> · <a href="/tnpsc-group-4-notification-2026.html">TNPSC Group 4 Notification 2026</a> · <a href="/karnataka-fda-sda/">KEA FDA &amp; SDA (Karnataka)</a> · <a href="/kea-pyqs.html">All KEA previous question papers</a> · <a href="/kea-fda-sda-notification-2026.html">KEA FDA SDA Notification 2026</a> · <a href="/karnataka-gpstr/">Karnataka GPSTR (Teacher Recruitment)</a> · <a href="/karnataka-teacher-recruitment-notification-2026.html">Karnataka Teacher Recruitment 2026</a> · <a href="/karnataka-police-si/">Karnataka Police SI (KSP PSI)</a> · <a href="/karnataka-police-constable/">Karnataka Police Constable</a> · <a href="/karnataka-police-pyqs.html">All Karnataka Police previous question papers</a> · <a href="/mpsc-group-c/">MPSC Group C (Maharashtra)</a> · <a href="/mpsc-pyqs.html">All MPSC previous question papers</a> · <a href="/mpsc-group-c-notification-2026.html">MPSC Group C Notification 2026</a> · <a href="/gsssb-cce/">GSSSB CCE (Gujarat)</a> · <a href="/gsssb-pyqs.html">All GSSSB previous question papers</a> · <a href="/gsssb-cce-notification-2026.html">GSSSB CCE Notification 2026</a> · <a href="/upsssc-inter-level/">UPSSSC Inter Level Mains</a> · <a href="/upsssc-pyqs.html">All UPSSSC previous question papers</a> · <a href="/upsssc-inter-level-notification-2026.html">UPSSSC Inter Level Notification 2026</a> · <a href="/uppsc-ro-aro/">UPPSC RO/ARO</a> · <a href="/uppsc-pyqs.html">All UPPSC previous question papers</a> · <a href="/uppsc-ro-aro-notification-2026.html">UPPSC RO/ARO Notification 2026</a> · <a href="/ukpsc-lower-pcs/">UKPSC Lower PCS (Uttarakhand)</a> · <a href="/ukpsc-pyqs.html">All UKPSC previous question papers</a> · <a href="/ukpsc-lower-pcs-notification-2026.html">UKPSC Lower PCS Notification 2026</a> · <a href="/cg-vyapam-group-2/">CG Vyapam Group 2 (Chhattisgarh)</a> · <a href="/cg-vyapam-pyqs.html">All CG Vyapam previous question papers</a> · <a href="/cg-vyapam-group-2-notification-2026.html">CG Vyapam Group 2 Notification 2026</a> · <a href="/mppsc-state-service/">MPPSC State Service (Madhya Pradesh)</a> · <a href="/mppsc-pyqs.html">All MPPSC previous question papers</a> · <a href="/opsc-aso/">OPSC ASO (Odisha)</a> · <a href="/opsc-pyqs.html">All OPSC previous question papers</a> · <a href="/opsc-aso-notification-2026.html">OPSC ASO Notification 2026</a> · <a href="/olm/">OLM &amp; Mission Shakti (Odisha)</a> · <a href="/osssc-lab-technician/">OSSSC Lab Technician (Odisha)</a> · <a href="/wbpsc-ido/">WBPSC IDO (West Bengal)</a> · <a href="/wbpsc-pyqs.html">All WBPSC previous question papers</a> · <a href="/wbpsc-ido-notification-2026.html">WBPSC IDO Notification 2026</a> · <a href="/dsssb/">DSSSB MTS &amp; JE (Delhi)</a> · <a href="/dsssb-pyqs.html">All DSSSB previous question papers</a> · <a href="/dsssb-mts-je-notification-2026.html">DSSSB MTS &amp; JE Notification 2026</a> · <a href="/jkssb-je-civil/">JKSSB JE Civil (J&amp;K)</a> · <a href="/jkssb-pyqs.html">All JKSSB previous question papers</a> · <a href="/jkssb-je-civil-notification-2026.html">JKSSB JE Civil Notification 2026</a> · <a href="/meghalaya-psc/">Meghalaya PSC</a> · <a href="/meghalaya-psc-pyqs.html">All Meghalaya PSC previous question papers</a> · <a href="/meghalaya-psc-notification-2026.html">Meghalaya PSC Notification 2026</a> · <a href="/rpf-pyqs.html">All RPF previous question papers</a> · <a href="/appsc-amvi/">APPSC AMVI</a> · <a href="/tgpsc-amvi/">TGPSC AMVI</a> · <a href="/tgpsc-group-1/">TGPSC Group-I</a> · <a href="/tgpsc-group-2/">TGPSC Group-II</a> · <a href="/appsc-endowment-officer/">APPSC Endowment Officer (EO Grade-III)</a> · <a href="/appsc-eo-grade-3-notification-2026.html">EO Grade-III Notification 2026</a> · <a href="/appsc-analyst-grade-2/">APPSC Analyst Grade-II</a> · <a href="/appsc-assistant-environmental-engineer/">APPSC Assistant Environmental Engineer</a> · <a href="/appsc-assistant-statistical-officer/">APPSC Assistant Statistical Officer (ASO)</a> · <a href="/appsc-forest-range-officer/">APPSC Forest Range Officer (FRO)</a> · <a href="/sbi-po/">SBI PO mock tests</a> · <a href="/ibps-so/">IBPS SO mock tests</a> · <a href="/study-material.html">Study material (books)</a> · <a href="/">All exams</a> · <a href="/help.html">Help &amp; grievances</a> · <a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a> · <a href="/refund.html">Refunds</a> · <a href="/delivery.html">Delivery</a> · <a href="/contact.html">Contact</a> · <a href="/funders.html">Fund this project</a></p>{foot} Visits are counted with Google Analytics.</div></footer>
+<footer><div class="wrap"><p style="margin:0 0 8px"><b>Learn with Anil</b> · <a href="/">LearnWithAnil.in</a>: previous year questions with answers for every exam.</p><p style="margin:0 0 8px"><a href="/appsc-pyqs.html">All APPSC previous question papers (PYQs)</a> · <a href="/ts-police-pyqs.html">All TS Police previous question papers</a> · <a href="/ap-police-pyqs.html">All AP Police previous question papers</a> · <a href="/exam-notifications.html">All exam notifications 2026</a> · <a href="/appsc-group-2-notification-2026.html">APPSC Group 2 Notification 2026</a> · <a href="/appsc-group-1-notification-2026.html">Group 1 Notification 2026</a> · <a href="/appsc-group-1/">APPSC Group-I</a> · <a href="/appsc-group-2/">APPSC Group-II</a> · <a href="/upsc-prelims/">UPSC Prelims</a> · <a href="/upsc-cse/">UPSC Mains</a> · <a href="/upsc-capf/">UPSC CAPF (AC)</a> · <a href="/upsc-cds/">UPSC CDS</a> · <a href="/upsc-nda/">UPSC NDA</a> · <a href="/upsc-epfo/">UPSC EPFO (APFC)</a> · <a href="/ssc-cgl/">SSC CGL</a> · <a href="/ssc-mts/">SSC MTS</a> · <a href="/ssc-chsl/">SSC CHSL</a> · <a href="/ssc-gd-constable/">SSC GD Constable</a> · <a href="/rrb-ntpc/">RRB NTPC</a> · <a href="/rrb-group-d/">RRB Group D</a> · <a href="/rrb-ntpc-2026-notification.html">RRB NTPC 2026 Notification</a> · <a href="/ts-police-si/">TS Police SI</a> · <a href="/ts-police-constable/">TS Police Constable</a> · <a href="/ap-police-si/">AP Police SI</a> · <a href="/ap-police-constable/">AP Police Constable</a> · <a href="/ap-police-si-notification-2026.html">AP Police SI Notification 2026</a> · <a href="/ap-police-constable-notification-2026.html">AP Police Constable Notification 2026</a> · <a href="/rpf-si/">RPF SI</a> · <a href="/rpf-constable/">RPF Constable</a> · <a href="/tnpsc-group-4/">TNPSC Group 4</a> · <a href="/tnpsc-pyqs.html">All TNPSC previous question papers</a> · <a href="/tnpsc-group-4-notification-2026.html">TNPSC Group 4 Notification 2026</a> · <a href="/karnataka-fda-sda/">KEA FDA &amp; SDA (Karnataka)</a> · <a href="/kea-pyqs.html">All KEA previous question papers</a> · <a href="/kea-fda-sda-notification-2026.html">KEA FDA SDA Notification 2026</a> · <a href="/karnataka-gpstr/">Karnataka GPSTR (Teacher Recruitment)</a> · <a href="/karnataka-teacher-recruitment-notification-2026.html">Karnataka Teacher Recruitment 2026</a> · <a href="/karnataka-police-si/">Karnataka Police SI (KSP PSI)</a> · <a href="/karnataka-police-constable/">Karnataka Police Constable</a> · <a href="/karnataka-police-pyqs.html">All Karnataka Police previous question papers</a> · <a href="/kpsc-kas/">KPSC KAS (Gazetted Probationers)</a> · <a href="/kpsc-pyqs.html">All KPSC previous question papers</a> · <a href="/kpsc-kas-notification-2026.html">KPSC KAS Notification 2026</a> · <a href="/mpsc-group-c/">MPSC Group C (Maharashtra)</a> · <a href="/mpsc-pyqs.html">All MPSC previous question papers</a> · <a href="/mpsc-group-c-notification-2026.html">MPSC Group C Notification 2026</a> · <a href="/gsssb-cce/">GSSSB CCE (Gujarat)</a> · <a href="/gsssb-pyqs.html">All GSSSB previous question papers</a> · <a href="/gsssb-cce-notification-2026.html">GSSSB CCE Notification 2026</a> · <a href="/upsssc-inter-level/">UPSSSC Inter Level Mains</a> · <a href="/upsssc-pyqs.html">All UPSSSC previous question papers</a> · <a href="/upsssc-inter-level-notification-2026.html">UPSSSC Inter Level Notification 2026</a> · <a href="/uppsc-ro-aro/">UPPSC RO/ARO</a> · <a href="/uppsc-pyqs.html">All UPPSC previous question papers</a> · <a href="/uppsc-ro-aro-notification-2026.html">UPPSC RO/ARO Notification 2026</a> · <a href="/ukpsc-lower-pcs/">UKPSC Lower PCS (Uttarakhand)</a> · <a href="/ukpsc-pyqs.html">All UKPSC previous question papers</a> · <a href="/ukpsc-lower-pcs-notification-2026.html">UKPSC Lower PCS Notification 2026</a> · <a href="/cg-vyapam-group-2/">CG Vyapam Group 2 (Chhattisgarh)</a> · <a href="/cg-vyapam-pyqs.html">All CG Vyapam previous question papers</a> · <a href="/cg-vyapam-group-2-notification-2026.html">CG Vyapam Group 2 Notification 2026</a> · <a href="/mppsc-state-service/">MPPSC State Service (Madhya Pradesh)</a> · <a href="/mppsc-pyqs.html">All MPPSC previous question papers</a> · <a href="/opsc-aso/">OPSC ASO (Odisha)</a> · <a href="/opsc-pyqs.html">All OPSC previous question papers</a> · <a href="/opsc-aso-notification-2026.html">OPSC ASO Notification 2026</a> · <a href="/olm/">OLM &amp; Mission Shakti (Odisha)</a> · <a href="/osssc-lab-technician/">OSSSC Lab Technician (Odisha)</a> · <a href="/wbpsc-ido/">WBPSC IDO (West Bengal)</a> · <a href="/wbpsc-pyqs.html">All WBPSC previous question papers</a> · <a href="/wbpsc-ido-notification-2026.html">WBPSC IDO Notification 2026</a> · <a href="/dsssb/">DSSSB MTS &amp; JE (Delhi)</a> · <a href="/dsssb-pyqs.html">All DSSSB previous question papers</a> · <a href="/dsssb-mts-je-notification-2026.html">DSSSB MTS &amp; JE Notification 2026</a> · <a href="/jkssb-je-civil/">JKSSB JE Civil (J&amp;K)</a> · <a href="/jkssb-pyqs.html">All JKSSB previous question papers</a> · <a href="/jkssb-je-civil-notification-2026.html">JKSSB JE Civil Notification 2026</a> · <a href="/meghalaya-psc/">Meghalaya PSC</a> · <a href="/meghalaya-psc-pyqs.html">All Meghalaya PSC previous question papers</a> · <a href="/meghalaya-psc-notification-2026.html">Meghalaya PSC Notification 2026</a> · <a href="/rpf-pyqs.html">All RPF previous question papers</a> · <a href="/appsc-amvi/">APPSC AMVI</a> · <a href="/tgpsc-amvi/">TGPSC AMVI</a> · <a href="/tgpsc-group-1/">TGPSC Group-I</a> · <a href="/tgpsc-group-2/">TGPSC Group-II</a> · <a href="/appsc-endowment-officer/">APPSC Endowment Officer (EO Grade-III)</a> · <a href="/appsc-eo-grade-3-notification-2026.html">EO Grade-III Notification 2026</a> · <a href="/appsc-analyst-grade-2/">APPSC Analyst Grade-II</a> · <a href="/appsc-assistant-environmental-engineer/">APPSC Assistant Environmental Engineer</a> · <a href="/appsc-assistant-statistical-officer/">APPSC Assistant Statistical Officer (ASO)</a> · <a href="/appsc-forest-range-officer/">APPSC Forest Range Officer (FRO)</a> · <a href="/sbi-po/">SBI PO mock tests</a> · <a href="/ibps-so/">IBPS SO mock tests</a> · <a href="/study-material.html">Study material (books)</a> · <a href="/">All exams</a> · <a href="/help.html">Help &amp; grievances</a> · <a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a> · <a href="/refund.html">Refunds</a> · <a href="/delivery.html">Delivery</a> · <a href="/contact.html">Contact</a> · <a href="/funders.html">Fund this project</a></p>{foot} Visits are counted with Google Analytics.</div></footer>
 <script>try{{var c=(new URLSearchParams(location.search).get("ref")||"").toUpperCase(),st=JSON.parse(localStorage.getItem("lwa-appsc-g2-student-v1")||"{{}}")||{{}},rf=JSON.parse(localStorage.getItem("lwa-ref-from")||"null");
 if(/^[A-Z]{{6}}$/.test(c)&&!st.name&&!(rf&&rf.c&&Date.now()-rf.t<2592e6))localStorage.setItem("lwa-ref-from",JSON.stringify({{c:c,t:Date.now()}}))}}catch(e){{}}
 try{{var a=(JSON.parse(localStorage.getItem("lwa-passes-v1")||"{{}}").all)||{{}},L=function(d){{return!!d&&new Date(d+"T23:59:59+05:30")>=new Date()}};
@@ -7662,6 +7766,22 @@ LANDINGS = {
             '<a href="/karnataka-police-constable/mock-test.html">Karnataka Police Constable mock test</a>.</p>',
       te={'Karnataka Police SI': 'ಕರ್ನಾಟಕ ಪಿಎಸ್‌ಐ ಪ್ರಶ್ನೆಪತ್ರಿಕೆಗಳು', 'Karnataka Police Constable': 'ಕರ್ನಾಟಕ ಪೊಲೀಸ್ ಕಾನ್ಸ್‌ಟೇಬಲ್ ಪ್ರಶ್ನೆಪತ್ರಿಕೆಗಳು'},
       order=lambda c: 0 if c['id'] == 'karnataka-police-si' else 1),
+  'kpsc-pyqs.html': dict(   # Anil, 6 Dec 2026: KPSC KAS (Gazetted Probationers) prelims PYQs
+      board='KPSC', ename='KPSC', crumb='KPSC PYQs', lang='kn',
+      title='KPSC Previous Year Question Papers with Answers – KAS (Gazetted Probationers) Prelims PYQs 2026 & 2024, Kannada & English | Learn with Anil',
+      desc='KPSC (Karnataka Public Service Commission) previous year question papers in one place: the Gazetted Probationers (KAS) Prelims Paper-I and Paper-II '
+           'of 2026 and of the December 2024 re-exam, {n} questions with KPSC\'s key answers and explanations in Kannada and English. '
+           'Practise them online with one ₹149 All-in-One Pass for every exam.',
+      h1='KPSC previous question papers with answers',
+      lede="Every KPSC question paper on Learn with Anil, {n} questions in all, with the answer from KPSC's key answers for that booklet series and an "
+           "explanation in Kannada and English.",
+      intro='<p>Looking for the KPSC KAS prelims question paper 2026 with the key answer, the Gazetted Probationers prelims re-exam paper of December 2024, '
+            'or a KAS mock test in Kannada? They are all here: open a paper to see its questions, or practise it online with answers and explanations.</p>'
+            '<p lang="kn">ಕೆಪಿಎಸ್‌ಸಿ ಕೆಎಎಸ್ (ಗೆಜೆಟೆಡ್ ಪ್ರೊಬೇಷನರ್ಸ್) ಪೂರ್ವಭಾವಿ ಪರೀಕ್ಷೆಯ ಹಿಂದಿನ ವರ್ಷದ ಪ್ರಶ್ನೆಪತ್ರಿಕೆಗಳು — 2026 ಮತ್ತು 2024ರ ಮರು ಪರೀಕ್ಷೆ, ಪತ್ರಿಕೆ-1 ಮತ್ತು ಪತ್ರಿಕೆ-2, '
+            'ಕೆಪಿಎಸ್‌ಸಿ ಕೀ ಉತ್ತರಗಳು ಮತ್ತು ಕನ್ನಡ, ಇಂಗ್ಲಿಷ್ ವಿವರಣೆಗಳೊಂದಿಗೆ.</p>'
+            '<p class="note">Full papers with a 2-hour timer: <a href="/kpsc-kas/mock-test.html">KPSC KAS mock test</a>.</p>',
+      te={'KPSC KAS': 'ಕೆಪಿಎಸ್‌ಸಿ ಕೆಎಎಸ್ ಪ್ರಶ್ನೆಪತ್ರಿಕೆಗಳು'},
+      order=lambda c: 0),
   'mpsc-pyqs.html': dict(   # Anil, 15 Nov 2026: Maharashtra exams, starting with MPSC Group C
       board='MPSC', ename='MPSC', crumb='MPSC PYQs', lang='mr',
       title='MPSC Previous Year Question Papers with Answers – Group C Prelims PYQs (2025, 2024, 2023), Marathi & English | Learn with Anil',
@@ -9014,7 +9134,7 @@ def notif_page(loaded, rel):
 
 NEWS_HUB = 'exam-notifications.html'
 NEWS_BOARDS = [('UPSC', 'UPSC'), ('SSC', 'SSC'), ('RRB', 'Railways (RRB): NTPC, Group D'), ('APPSC', 'APPSC (Andhra Pradesh)'), ('SLPRB AP', 'AP Police (SLPRB)'), ('AP DSC', 'AP DSC (teachers)'),
-               ('TGPSC', 'TGPSC (Telangana)'), ('TGPRB', 'TS Police (TGPRB)'), ('RPF', 'Railways: RPF SI & Constable'), ('TNPSC', 'TNPSC (Tamil Nadu)'), ('KEA', 'KEA (Karnataka): FDA, SDA, Police SI & Constable'), ('MPSC', 'MPSC (Maharashtra): Group C'), ('GSSSB', 'GSSSB (Gujarat): CCE'), ('UPSSSC', 'UPSSSC (Uttar Pradesh): Inter Level Mains'), ('UPPSC', 'UPPSC (Uttar Pradesh): RO/ARO'), ('UKPSC', 'UKPSC (Uttarakhand): Lower PCS'), ('CG Vyapam', 'CG Vyapam (CGSSB, Chhattisgarh): Group 2'), ('OPSC', 'OPSC (Odisha): ASO'), ('OLM', 'OLM (Odisha): Mission Shakti'), ('OSSSC', 'OSSSC (Odisha): Lab Technician'), ('WBPSC', 'WBPSC (West Bengal): IDO'), ('DSSSB', 'DSSSB (Delhi): MTS, JE'), ('JKSSB', 'JKSSB (Jammu & Kashmir): JE Civil'), ('Meghalaya PSC', 'Meghalaya PSC'), ('SBI', 'Banking: SBI PO'), ('IBPS', 'Banking: IBPS SO')]
+               ('TGPSC', 'TGPSC (Telangana)'), ('TGPRB', 'TS Police (TGPRB)'), ('RPF', 'Railways: RPF SI & Constable'), ('TNPSC', 'TNPSC (Tamil Nadu)'), ('KEA', 'KEA (Karnataka): FDA, SDA, Police SI & Constable'), ('KPSC', 'KPSC (Karnataka): KAS'), ('MPSC', 'MPSC (Maharashtra): Group C'), ('GSSSB', 'GSSSB (Gujarat): CCE'), ('UPSSSC', 'UPSSSC (Uttar Pradesh): Inter Level Mains'), ('UPPSC', 'UPPSC (Uttar Pradesh): RO/ARO'), ('UKPSC', 'UKPSC (Uttarakhand): Lower PCS'), ('CG Vyapam', 'CG Vyapam (CGSSB, Chhattisgarh): Group 2'), ('OPSC', 'OPSC (Odisha): ASO'), ('OLM', 'OLM (Odisha): Mission Shakti'), ('OSSSC', 'OSSSC (Odisha): Lab Technician'), ('WBPSC', 'WBPSC (West Bengal): IDO'), ('DSSSB', 'DSSSB (Delhi): MTS, JE'), ('JKSSB', 'JKSSB (Jammu & Kashmir): JE Civil'), ('Meghalaya PSC', 'Meghalaya PSC'), ('SBI', 'Banking: SBI PO'), ('IBPS', 'Banking: IBPS SO')]
 
 
 def news_hub_page(loaded, rels):
@@ -9473,6 +9593,29 @@ MOCK_PACKS = {
                                    ('cur', 'Current Affairs', ['cur']), ('apt', 'Mental Ability', ['apt'])]),
                        dict(id=f'bk-kfsmk-{i}b', name=f'Mock {i} · Paper-2 (Kannada, English & Computer)', group=f'Mock {i}', qn=100, mins=120, live=(i <= 10),
                             parts=[('kan', 'General Kannada', ['kan']), ('eng', 'General English', ['eng']), ('comp', 'Computer Knowledge', ['comp'])]))]),
+  # Anil, 6 Dec 2026: "after this pls start test series at one test....test should be based on pyqs model" (KPSC KAS). Chose the name "Hampi KAS".
+  # Test 1 = both prelims papers, as on the exam day: Paper-I (bk-kasmk-1a) and Paper-II (bk-kasmk-1b), 100 questions / 2 hours each, Kannada + English.
+  # Every question is built on a KAS PYQ on this site (2026 and December 2024 papers, the subject mix of the 2026 papers), freshly written; the
+  # explanation names the PYQ. Writer + independent blind-checker helper agents; answers balanced 25 per option. Ids start with "bk-" (any paid
+  # All-in-One Pass holder; no payments-script change). Private source /home/claude/kas/hampi (plan.json, chk/, tools/hseal.py).
+  'kpsc-kas': dict(id='bk-kasmk', name='Hampi KAS', price=149, src='kpsc-kas-mocks', dir='kpsc-kas', langs='English &amp; Kannada',
+                   title='Hampi KAS – KPSC KAS (Gazetted Probationers) Prelims Test Series',
+                   summary='Full-length KPSC KAS Prelims mock tests, each with Paper-I and Paper-II as on the exam day (100 questions in 2 hours each), '
+                           'in Kannada and English, with an explanation for every answer. Every section can also be taken on its own as a sectional test.',
+                   about=['Every question is built on a question KPSC actually asked in its Gazetted Probationers Prelims (15 November 2026 and the '
+                          '29 December 2024 re-examination): the same topic and question type from a new angle, freshly worded, and its explanation '
+                          'names the PYQ it builds on. Practise KPSC\'s real papers on the previous-papers page.',
+                          'Paper-I follows the 2026 paper\'s mix: current affairs of national and international importance, history, economy, polity and '
+                          'geography. Paper-II: general studies of state (Karnataka) importance, science, technology and environment, and general mental '
+                          'ability at SSLC level. 200 marks each; the real exam deducts a quarter of the marks for a wrong answer.',
+                          'Every question and every explanation is in Kannada and English. Your score, accuracy and topic-wise analysis come after each paper.'],
+                   mocks=[m for i in range(1, 11) for m in (
+                       dict(id=f'bk-kasmk-{i}a', name=f'Test {i} · Paper-I', group=f'Test {i}', qn=100, mins=120, live=(i <= 1),   # Test 1 on 6 Dec 2026
+                            parts=[('cur', 'Current Affairs & Science', ['cur', 'sci']), ('his', 'History & Culture', ['his']), ('eco', 'Economy', ['eco']),
+                                   ('pol', 'Polity & Governance', ['pol']), ('geo', 'Geography & Environment', ['geo', 'env'])]),
+                       dict(id=f'bk-kasmk-{i}b', name=f'Test {i} · Paper-II', group=f'Test {i}', qn=100, mins=120, live=(i <= 1),
+                            parts=[('gs', 'General Studies (Karnataka & current affairs)', ['cur', 'his', 'geo', 'eco', 'pol']),
+                                   ('sci', 'Science, Technology & Environment', ['sci', 'env']), ('apt', 'General Mental Ability', ['apt'])]))]),
   # Anil, 23 Nov 2026: "start mock test series for karnataka SI based on pyqs.... Name the test series.... And add one test".
   # Name "Rakshaka PSI" (ರಕ್ಷಕ, protector). KSP PSI (Civil) Paper-2 pattern: 100 questions, 90 minutes, 150 marks, 0.375 negative, Kannada +
   # English. Subject mix = the average of KSP's six real Paper-2s on the site (595 PYQs); every question is built on one of those PYQs
@@ -9972,6 +10115,7 @@ EXAM_CLOCK = {   # exam id: (exam name, date or None, where the date comes from)
   'upsc-cds': ('UPSC CDS (I) 2027', '2027-04-11', 'UPSC Calendar 2027: notification 2 December 2026, applications till 22 December 2026.'),
   'upsc-prelims': ('UPSC Civil Services (Preliminary) Examination 2027', '2027-05-23', 'UPSC Calendar 2027.'),
   'tnpsc-group-4': ('TNPSC Group 4 (CCSE-IV) written exam', '2027-01-10', 'TNPSC Notification No. 11/2026 of 6 October 2026 (exam dashboard on tnpsc.gov.in).'),
+  'kpsc-kas': ('KPSC KAS 2026-27 Main examination', None, 'The 2026-27 Gazetted Probationers prelims was held on 15 November 2026; the provisional result came on 21 November and the final key answers on 26 November 2026. The Main examination is next.'),
   'karnataka-police-si': ('Next Karnataka PSI (Civil) written exam', None, 'No new KSP Police Sub-Inspector notification as of 22 November 2026; the last written exams were held by KEA on 23 January and 3 October 2024.'),
   'karnataka-police-constable': ('Next KSP Police Constable written exam', None, 'The 2026 Civil (2 August) and CAR/DAR (6 September) written exams are over; no new constable notification as of 22 November 2026.'),
   'karnataka-fda-sda': ('KEA FDA/SDA competitive exam (FDA-level papers, Kalyana Karnataka)', '2027-01-09', 'KEA notifications of 29 October 2026: Kannada language test 8 January; FDA-level papers 9 (KK) and 10 January (RPC); SDA-level papers 16 (KK) and 17 January 2027 (RPC).'),
@@ -10135,7 +10279,7 @@ EXAM_NOTIF = {
     'ssc-gd': 'ssc-gd-constable-2027-notification.html', 'rrb-ntpc': 'rrb-ntpc-2026-notification.html',
     'rpf-si': 'rpf-si-notification-2026.html', 'rpf-constable': 'rpf-constable-notification-2026.html',
     'tnpsc-group-4': 'tnpsc-group-4-notification-2026.html', 'karnataka-fda-sda': 'kea-fda-sda-notification-2026.html',
-    'karnataka-gpstr': 'karnataka-teacher-recruitment-notification-2026.html', 'karnataka-police-si': 'karnataka-psi-notification-2026.html', 'karnataka-police-constable': 'ksp-constable-recruitment-2026.html', 'mpsc-group-c': 'mpsc-group-c-notification-2026.html', 'gsssb-cce': 'gsssb-cce-notification-2026.html',
+    'karnataka-gpstr': 'karnataka-teacher-recruitment-notification-2026.html', 'karnataka-police-si': 'karnataka-psi-notification-2026.html', 'kpsc-kas': 'kpsc-kas-notification-2026.html', 'karnataka-police-constable': 'ksp-constable-recruitment-2026.html', 'mpsc-group-c': 'mpsc-group-c-notification-2026.html', 'gsssb-cce': 'gsssb-cce-notification-2026.html',
     'uppsc-ro-aro': 'uppsc-ro-aro-notification-2026.html', 'upsssc-inter-level': 'upsssc-inter-level-notification-2026.html',
     'ugc-net': 'ugc-net-december-2026-notification.html',
     'ukpsc-lower-pcs': 'ukpsc-lower-pcs-notification-2026.html', 'cg-vyapam-group-2': 'cg-vyapam-group-2-notification-2026.html',
@@ -11203,7 +11347,7 @@ def not_found_page(old_pdfs=None):
 (function(){
   var pdfs = """ + json.dumps(old_pdfs or {}, separators=(',', ':')) + """;
   if (pdfs[location.pathname]) { location.replace(pdfs[location.pathname]); return; }
-  var p = location.pathname, bases = ["/appsc-group-2/", "/appsc-group-1/", "/upsc-capf/", "/upsc-cds/", "/upsc-nda/", "/upsc-epfo/", "/upsc-prelims/", "/ssc-cgl/", "/ssc-mts/", "/ssc-chsl/", "/ssc-gd-constable/", "/tnpsc-group-4/", "/karnataka-fda-sda/", "/karnataka-gpstr/", "/karnataka-police-si/", "/karnataka-police-constable/", "/mpsc-group-c/", "/gsssb-cce/", "/upsssc-inter-level/", "/uppsc-ro-aro/", "/ukpsc-lower-pcs/", "/cg-vyapam-group-2/", "/mppsc-state-service/", "/opsc-aso/", "/wbpsc-ido/", "/dsssb/", "/jkssb-je-civil/", "/meghalaya-psc/", "/rrb-ntpc/", "/rrb-group-d/", "/ts-police-si/", "/ts-police-constable/", "/tgpsc-hmwssb-manager/", "/appsc-amvi/", "/tgpsc-amvi/", "/tgpsc-group-1/", "/tgpsc-group-2/", "/appsc-endowment-officer/", "/appsc-analyst-grade-2/", "/appsc-assistant-environmental-engineer/", "/appsc-assistant-statistical-officer/", "/appsc-forest-range-officer/", "/ap-police-si/", "/ap-police-constable/", "/rpf-si/", "/rpf-constable/", "/sbi-po/", "/ibps-so/", """ + ', '.join(f'"/ncert-class-{c}/"' for c in _ncert().CLASSES) + """], base = "/";
+  var p = location.pathname, bases = ["/appsc-group-2/", "/appsc-group-1/", "/upsc-capf/", "/upsc-cds/", "/upsc-nda/", "/upsc-epfo/", "/upsc-prelims/", "/ssc-cgl/", "/ssc-mts/", "/ssc-chsl/", "/ssc-gd-constable/", "/tnpsc-group-4/", "/karnataka-fda-sda/", "/karnataka-gpstr/", "/karnataka-police-si/", "/karnataka-police-constable/", "/kpsc-kas/", "/mpsc-group-c/", "/gsssb-cce/", "/upsssc-inter-level/", "/uppsc-ro-aro/", "/ukpsc-lower-pcs/", "/cg-vyapam-group-2/", "/mppsc-state-service/", "/opsc-aso/", "/wbpsc-ido/", "/dsssb/", "/jkssb-je-civil/", "/meghalaya-psc/", "/rrb-ntpc/", "/rrb-group-d/", "/ts-police-si/", "/ts-police-constable/", "/tgpsc-hmwssb-manager/", "/appsc-amvi/", "/tgpsc-amvi/", "/tgpsc-group-1/", "/tgpsc-group-2/", "/appsc-endowment-officer/", "/appsc-analyst-grade-2/", "/appsc-assistant-environmental-engineer/", "/appsc-assistant-statistical-officer/", "/appsc-forest-range-officer/", "/ap-police-si/", "/ap-police-constable/", "/rpf-si/", "/rpf-constable/", "/sbi-po/", "/ibps-so/", """ + ', '.join(f'"/ncert-class-{c}/"' for c in _ncert().CLASSES) + """], base = "/";
   for (var i = 0; i < bases.length; i++) if (p.indexOf(bases[i]) === 0) base = bases[i];
   var rest = p.slice(base.length);
   var ok = base === "/" ? /^exam\\/[\\w-]+\\/?$/.test(rest) : /^(q\\/[\\w-]+|quiz|result|join|mistakes|bank|smart|bookmarks|heatmap)\\/?$/.test(rest);
@@ -11220,7 +11364,7 @@ main{max-width:640px;margin:0 auto;padding:48px 16px}h1{font-size:28px;margin:0 
 <li><a href="/appsc-group-1/">APPSC Group-I PYQs</a></li><li><a href="/upsc-prelims/">UPSC Prelims PYQs</a></li><li><a href="/upsc-cse/">UPSC Mains PYQs</a></li><li><a href="/upsc-capf/">UPSC CAPF (AC) PYQs</a></li><li><a href="/upsc-epfo/">UPSC EPFO APFC PYQs</a></li><li><a href="/ssc-cgl/">SSC CGL PYQs</a></li><li><a href="/ssc-mts/">SSC MTS PYQs</a></li><li><a href="/ssc-chsl/">SSC CHSL PYQs</a></li><li><a href="/ssc-gd-constable/">SSC GD Constable PYQs</a></li><li><a href="/rrb-ntpc/">RRB NTPC PYQs</a></li><li><a href="/rrb-group-d/">RRB Group D PYQs</a></li>
 <li><a href="/ts-police-si/">TS Police SI PYQs</a></li><li><a href="/ts-police-constable/">TS Police Constable PYQs</a></li><li><a href="/appsc-pyqs.html">All APPSC previous question papers</a></li>
 <li><a href="/ts-police-pyqs.html">All TS Police previous question papers</a></li><li><a href="/ap-police-si/">AP Police SI PYQs</a></li><li><a href="/ap-police-constable/">AP Police Constable PYQs</a></li>
-<li><a href="/rpf-si/">RPF SI PYQs</a></li><li><a href="/rpf-constable/">RPF Constable PYQs</a></li><li><a href="/tnpsc-group-4/">TNPSC Group 4 PYQs</a></li><li><a href="/karnataka-fda-sda/">KEA FDA &amp; SDA PYQs</a></li><li><a href="/karnataka-gpstr/">GPSTR (Karnataka Teacher) PYQs</a></li><li><a href="/karnataka-police-si/">Karnataka Police SI PYQs</a></li><li><a href="/karnataka-police-constable/">Karnataka Police Constable PYQs</a></li><li><a href="/mpsc-group-c/">MPSC Group C PYQs</a></li><li><a href="/gsssb-cce/">GSSSB CCE PYQs</a></li><li><a href="/upsssc-inter-level/">UPSSSC Inter Level Mains PYQs</a></li><li><a href="/uppsc-ro-aro/">UPPSC RO/ARO PYQs</a></li><li><a href="/ukpsc-lower-pcs/">UKPSC Lower PCS PYQs</a></li><li><a href="/cg-vyapam-group-2/">CG Vyapam Group 2 PYQs</a></li><li><a href="/mppsc-state-service/">MPPSC State Service PYQs</a></li><li><a href="/opsc-aso/">OPSC ASO PYQs</a></li><li><a href="/wbpsc-ido/">WBPSC IDO PYQs</a></li><li><a href="/dsssb/">DSSSB MTS &amp; JE PYQs</a></li><li><a href="/jkssb-je-civil/">JKSSB JE Civil PYQs</a></li><li><a href="/meghalaya-psc/">Meghalaya PSC PYQs</a></li></ul>
+<li><a href="/rpf-si/">RPF SI PYQs</a></li><li><a href="/rpf-constable/">RPF Constable PYQs</a></li><li><a href="/tnpsc-group-4/">TNPSC Group 4 PYQs</a></li><li><a href="/karnataka-fda-sda/">KEA FDA &amp; SDA PYQs</a></li><li><a href="/karnataka-gpstr/">GPSTR (Karnataka Teacher) PYQs</a></li><li><a href="/karnataka-police-si/">Karnataka Police SI PYQs</a></li><li><a href="/karnataka-police-constable/">Karnataka Police Constable PYQs</a></li><li><a href="/kpsc-kas/">KPSC KAS PYQs</a></li><li><a href="/mpsc-group-c/">MPSC Group C PYQs</a></li><li><a href="/gsssb-cce/">GSSSB CCE PYQs</a></li><li><a href="/upsssc-inter-level/">UPSSSC Inter Level Mains PYQs</a></li><li><a href="/uppsc-ro-aro/">UPPSC RO/ARO PYQs</a></li><li><a href="/ukpsc-lower-pcs/">UKPSC Lower PCS PYQs</a></li><li><a href="/cg-vyapam-group-2/">CG Vyapam Group 2 PYQs</a></li><li><a href="/mppsc-state-service/">MPPSC State Service PYQs</a></li><li><a href="/opsc-aso/">OPSC ASO PYQs</a></li><li><a href="/wbpsc-ido/">WBPSC IDO PYQs</a></li><li><a href="/dsssb/">DSSSB MTS &amp; JE PYQs</a></li><li><a href="/jkssb-je-civil/">JKSSB JE Civil PYQs</a></li><li><a href="/meghalaya-psc/">Meghalaya PSC PYQs</a></li></ul>
 </main></body></html>
 """
 

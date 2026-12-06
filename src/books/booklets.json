@@ -1406,6 +1406,52 @@
    "pages": 30
   }
  },
+ "kpsc-kas": {
+  "kas24p1": {
+   "bytes": 1253272,
+   "file": "kpsc-kas-kas24p1-2536f54a74.bin",
+   "key": "bk-kpsc-kas-kas24p1",
+   "name": "LearnWithAnil-KPSC-KAS-Prelims-2024-re-exam-Paper-1-Question-Paper.pdf",
+   "pages": 74
+  },
+  "kas24p2": {
+   "bytes": 1185845,
+   "file": "kpsc-kas-kas24p2-35f296ed13.bin",
+   "key": "bk-kpsc-kas-kas24p2",
+   "name": "LearnWithAnil-KPSC-KAS-Prelims-2024-re-exam-Paper-2-Question-Paper.pdf",
+   "pages": 65
+  },
+  "kas26p1": {
+   "bytes": 1374950,
+   "file": "kpsc-kas-kas26p1-ea5db11a8e.bin",
+   "key": "bk-kpsc-kas-kas26p1",
+   "name": "LearnWithAnil-KPSC-KAS-Prelims-2026-Paper-1-Question-Paper.pdf",
+   "pages": 74
+  },
+  "kas26p2": {
+   "bytes": 1444663,
+   "file": "kpsc-kas-kas26p2-8b09336268.bin",
+   "key": "bk-kpsc-kas-kas26p2",
+   "name": "LearnWithAnil-KPSC-KAS-Prelims-2026-Paper-2-Question-Paper.pdf",
+   "pages": 71
+  },
+  "kasmk1a": {
+   "bytes": 1385223,
+   "file": "kpsc-kas-kasmk1a-0f8afc69ef.bin",
+   "key": "bk-kpsc-kas-kasmk1a",
+   "mock": "bk-kasmk-1a",
+   "name": "LearnWithAnil-Hampi-KAS-Test-1-Paper-I-Mock-Test.pdf",
+   "pages": 80
+  },
+  "kasmk1b": {
+   "bytes": 1353900,
+   "file": "kpsc-kas-kasmk1b-1cb066eb02.bin",
+   "key": "bk-kpsc-kas-kasmk1b",
+   "mock": "bk-kasmk-1b",
+   "name": "LearnWithAnil-Hampi-KAS-Test-1-Paper-II-Mock-Test.pdf",
+   "pages": 73
+  }
+ },
  "meghalaya-psc": {
   "c1": {
    "bytes": 8896739,

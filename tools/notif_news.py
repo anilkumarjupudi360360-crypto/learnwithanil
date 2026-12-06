@@ -1204,6 +1204,53 @@ NEW['ksp-constable-recruitment-2026.html'] = dict(   # Anil, 22 Nov 2026: Karnat
     ])
 ASOF_PAGE['ksp-constable-recruitment-2026.html'] = KP_ASOF
 
+KAS_ASOF = '6 December 2026'
+NEW['kpsc-kas-notification-2026.html'] = dict(   # Anil, 6 Dec 2026: KPSC KAS PYQs; status page. Facts from KPSC's answer-keys page (key charts 671/672, revised key, final key notice of 26-11-2026) and job-site reports (notification, dates, result)
+    exam='kpsc-kas', board='KPSC', site='kpsc.karnataka.gov.in', crumb='KPSC KAS 2026: notification and status', faq_asof=KAS_ASOF,
+    title='KPSC KAS Notification 2026 – 319 Gazetted Probationer Posts, Prelims 15 Nov, Key, Result, Pattern & Previous Papers | Learn with Anil',
+    desc='KPSC Gazetted Probationers (Group A & B) 2026-27, the KAS exam: 319 posts notified on 31 July 2026, prelims held on 15 November 2026, KPSC\'s provisional, '
+         'revised and final key answers, the provisional result, the exam pattern, and the prelims papers of 2026 and the December 2024 re-exam with answers in '
+         'Kannada and English.',
+    h1='KPSC KAS 2026: prelims over, Main examination next',
+    lede='The Karnataka Public Service Commission notified 319 Gazetted Probationer posts (Group A and B, the KAS exam) on 31 July 2026. The preliminary examination '
+         'was held on 15 November 2026 and KPSC published its final key answers on 26 November 2026. Below: the dates, the keys, the pattern, and the prelims papers '
+         'with answers.',
+    kn='ಕೆಪಿಎಸ್‌ಸಿ 2026-27ನೇ ಸಾಲಿನ ಗೆಜೆಟೆಡ್ ಪ್ರೊಬೇಷನರ್ಸ್ (ಗ್ರೂಪ್ ಎ ಮತ್ತು ಬಿ) 319 ಹುದ್ದೆಗಳು: ಪೂರ್ವಭಾವಿ ಪರೀಕ್ಷೆ 15.11.2026ರಂದು ನಡೆಯಿತು; ಅಂತಿಮ ಕೀ ಉತ್ತರಗಳು 26.11.2026ರಂದು ಪ್ರಕಟ. '
+       '2026 ಮತ್ತು 2024ರ ಮರು ಪರೀಕ್ಷೆಯ ಪತ್ರಿಕೆಗಳು ಕೀ ಉತ್ತರಗಳೊಂದಿಗೆ ಇಲ್ಲಿ ಅಭ್ಯಾಸಕ್ಕೆ ಲಭ್ಯ.',
+    pdf='https://kpsc.karnataka.gov.in/186/answer-keys/kn', pdfname='KPSC: key answers (Gazetted Probationers 2026-27, provisional, revised and final)',
+    more_src=[('https://kpsc.karnataka.gov.in/', 'Karnataka Public Service Commission')],
+    related=[],
+    sections=[
+      ('KAS 2026-27 at a glance', 'table', [
+        ('Notification', 'KPSCKA/EXA1/EXMF/9/2026-EXAM-1/I/251710/2026, dated 31 July 2026'),
+        ('Posts', '319 Gazetted Probationers: 297 for the rest of Karnataka and 22 Hyderabad-Karnataka (Kalyana Karnataka) posts; 117 Group A and 202 Group B, as reported'),
+        ('Online application', '1 August to 7 September 2026 (extended from 31 August), as reported'),
+        ('Preliminary examination', 'Sunday, 15 November 2026: Paper-I (subject code 671) 10 am to 12 noon, Paper-II (672) 2 to 4 pm'),
+        ('Provisional key answers', '16 November 2026; objections till 19 November, 10.30 am'),
+        ('Revised key answers', '21 November 2026'),
+        ('Provisional prelims result', '21 November 2026, as reported'),
+        ('Final key answers', '26 November 2026'),
+        ('Next stage', 'The Main examination; dates as announced by KPSC')]),
+      ('Prelims pattern', 'table+', (['Paper', 'What it has', 'Marks · time'], [
+        ('Paper-I General Studies', '40 questions of national and international importance and 60 on the humanities', '200 marks (100 questions) · 2 hours'),
+        ('Paper-II General Studies', '40 questions of state importance, 30 on general science & technology and environment & ecology, 30 on general mental ability (SSLC level)', '200 marks (100 questions) · 2 hours')])),
+      ('', 'note', 'Both papers are printed in Kannada and English. A quarter of the marks of a question is deducted for a wrong answer. The prelims only screens '
+                   'candidates for the Main examination; its marks do not count in the final merit, which is made from the Main examination (essay and four '
+                   'General Studies papers) and the personality test.'),
+      ('The 2023-24 recruitment (384 posts)', 'table', [
+        ('First prelims', '27 August 2024; held again after complaints about errors in the Kannada translation of the question paper'),
+        ('Prelims re-examination', '29 December 2024 (Paper-I code 589, Paper-II code 590)'),
+        ('Key answers', '15 January 2025; revised on 30 January 2025 after objections (notice of 3 February 2025)')]),
+    ],
+    faqs=[
+      ('How many posts are in KPSC KAS 2026?', '319 Gazetted Probationer posts (117 Group A and 202 Group B, as reported), notified on 31 July 2026.'),
+      ('When was the KAS prelims 2026 held?', 'On Sunday, 15 November 2026: Paper-I from 10 am to 12 noon and Paper-II from 2 to 4 pm.'),
+      ('Is the KPSC KAS 2026 final key out?', 'Yes. KPSC published the final key answers of Paper-I and Paper-II on 26 November 2026, after a provisional key (16 November) and a revised key (21 November).'),
+      ('What is the KAS prelims exam pattern?', 'Two objective papers of 100 questions and 200 marks each, 2 hours each, in Kannada and English, with a quarter of the marks deducted for a wrong answer.'),
+      ('Where can I practise KPSC KAS previous papers?', 'On Learn with Anil: Paper-I and Paper-II of the 2026 prelims and of the 29 December 2024 re-examination, with KPSC\'s key answers and explanations in Kannada and English, as 2-hour timed tests or subject-wise practice.'),
+    ])
+ASOF_PAGE['kpsc-kas-notification-2026.html'] = KAS_ASOF
+
 NEW['mpsc-group-c-notification-2026.html'] = dict(   # Anil, 15 Nov 2026: MPSC Group C (apply till 27 November; prelims 24 January 2027); facts from MPSC's own PDFs (in Marathi), read on 16 Nov 2026
     exam='mpsc-group-c', board='MPSC', site='mpsc.gov.in', crumb='MPSC Group C Notification 2026', faq_asof='16 November 2026',
     title='MPSC Group C Notification 2026: 16,717 Posts, Apply 13–27 November, Prelims 24 January 2027, Pattern & Previous Papers | Learn with Anil',
