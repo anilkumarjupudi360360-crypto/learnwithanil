@@ -9613,7 +9613,7 @@ PASS_UNTIL = {'ts-police-si': ('2026-11-30', 'TS Police SI Prelims on 29 Novembe
               'ts-police-constable': ('2026-12-21', 'TS Police Constable Prelims on 20 December 2026'),
               'appsc-group-1': ('2027-01-25', 'APPSC Group 1 screening test on 24 January 2027')}
 # mock-test packs on sale (Anil sets the price per exam)
-UKM_LIVE = 9   # UKPSC Lower PCS mocks released (Mocks 5-8 on 4 Dec 2026, Mock 9 on 6 Dec 2026)
+UKM_LIVE = 10   # UKPSC Lower PCS mocks released (Mocks 5-8 on 4 Dec 2026, Mocks 9-10 on 6 Dec 2026)
 EO_LIVE = 4   # APPSC EO Grade-III mocks released (each = Paper I + Paper II)
 MOCK_PACKS = {
   # Mission Khaki (SI): Prelims mocks mk-si-1..11 (released 27 Oct - 25 Nov 2026, Mock 1 free for registered students: Anil, 28 Oct 2026; FREE_MOCKS in
