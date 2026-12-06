@@ -26,11 +26,7 @@
   "generatorApp": "bubblewrap-cli",
   "webManifestUrl": "https://learnwithanil.in/manifest.webmanifest",
   "fallbackType": "customtabs",
-  "features": {
-    "playBilling": {
-      "enabled": true
-    }
-  },
+  "features": {},
   "alphaDependencies": {
     "enabled": false
   },
