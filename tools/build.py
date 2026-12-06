@@ -3813,6 +3813,17 @@ def exam_confs():
       dict(id='rrb-ntpc', dir='rrb-ntpc', src='rrb-ntpc', key='rrb-ntpc', name='RRB NTPC', short='RRB NTPC', seo='RRB NTPC',
            slugp='rrb-ntpc', papers=NTPC_PAPERS, subjects=NTPC_SUBJECTS, faq=FAQ_NTPC, board='RRB', l2=L2_HI, pb='/rrb-ntpc/',
            keyname="RRB's answer key", keyshort="RRB's answer key (as marked on the response sheets)",
+           notes_title='Study material for RRB NTPC',   # Anil, 6 Dec 2026: "upload them" (books ntpcma-en and ntpcga-en, the Made Easy editions)
+           notes_seo=('RRB NTPC Books 2026-27 – Mathematics Made Easy and General Awareness Made Easy with All Previous Questions (Free Sample PDFs) | Learn with Anil',
+                      'RRB NTPC Maths and GA books by Jupudi Anil Kumar: every shortcut and topic in plain English, all 492 maths and all 670 General Awareness '
+                      'questions of 16 recent RRB NTPC papers with RRB\'s answers, and 455 practice questions. Free sample PDFs.'),
+           notes_lede=('Two Made Easy books by Jupudi Anil Kumar for RRB NTPC CBT-1 and CBT-2, Graduate and Undergraduate, written so that anyone can follow them. '
+                       'Mathematics Made Easy: 18 chapters and 114 shortcuts, each explained in plain words with daily-life examples, then all 492 maths questions of '
+                       '16 recent RRB NTPC papers solved step by step with RRB\'s answer, and 230 practice questions. General Awareness Made Easy: 23 chapters and '
+                       '110 lessons on history, geography, polity, economy, science, computers, static GK and current affairs, each with one table of facts and a '
+                       'memory trick, all 670 General Awareness questions of the same papers with RRB\'s answer and a short why, and 225 practice questions.'),
+           notes_line='Mathematics Made Easy (all 492 RRB NTPC maths questions solved step by step) and General Awareness Made Easy (all 670 GA questions with RRB\'s answers), in plain English.',
+           notes_tile='2 Learn with Anil books: Mathematics Made Easy (492 RRB NTPC maths questions solved) and General Awareness Made Easy (670 GA questions with RRB\'s answers).',
            hi_name='आरआरबी एनटीपीसी', hi_paper='प्रश्न पत्र', subj_te=NTPC_SUBJ_HI,
            title=f"RRB NTPC Previous Year Question Papers with Answers – CBT 1 & CBT 2 {N['years']}, Graduate & Undergraduate, English & Hindi | Learn with Anil",
            h1='RRB NTPC previous year question papers <em>with answers.</em>',
