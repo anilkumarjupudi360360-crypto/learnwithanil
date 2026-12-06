@@ -6856,7 +6856,12 @@ def static_page(rel_depth, title, desc, canonical, h1, lede, body_html, crumbs, 
         foot = (f'Questions are from {board}\'s official question paper and answers from {conf["keyshort"]}. Explanations are by '
                 f'Jupudi Anil Kumar, Learn with Anil (Instagram: @{INSTAGRAM}). Not affiliated with {board}.')
     if PAY.get('on'):   # PYQ buttons (old .cta and the test rows' Attempt / PDF buttons) carry a lock; the small script at the end removes it once this device has a paid All-in-One Pass
-        body_html = re.sub(r'(<a class="(?:cta|mbtn go|mbtn mpdf)[^"]*" href="[^"]*\?(?:' + ('pdf' if conf and conf['id'] in FREE_PYQ else 'sec|practice|test|pdf') + r')=[^"]*">)',
+        if conf and conf['id'] in FREE_PYQ:   # free exam: only the PDFs, and the papers that are not free (FREE_PAPERS), carry the lock
+            locked = [p['id'] for p in conf['papers'] if not paper_free(conf['id'], p['id'])]
+            alt = 'pdf=[^"]*' + (''.join(f'|(?:practice|test)={re.escape(x)}(?:&amp;[^"]*)?' for x in locked))
+        else:
+            alt = '(?:sec|practice|test|pdf)=[^"]*'
+        body_html = re.sub(r'(<a class="(?:cta|mbtn go|mbtn mpdf)[^"]*" href="[^"]*\?(?:' + alt + r')">)',
                            r'\1<span class="lk" aria-hidden="true">🔒 </span>', body_html)
     ld = {"@context": "https://schema.org", "@type": "WebPage", "name": title, "description": desc, "url": canonical,
           "isPartOf": {"@type": "WebSite", "name": "Learn with Anil", "url": SITE_URL + '/'},
@@ -9395,6 +9400,18 @@ PRE_LIVE = None
 FREE_PYQ = {'ts-police-si', 'ts-police-constable'}   # free to attempt (Anil, 28 Oct 2026); under the pass for a few hours on 24 Nov 2026, then "ok unlock constable and SI of TG"
 FREE_PYQ_NOTE = ('Free: attempt every {seo} paper online, as a practice quiz or a timed test, with the correct answers and your score. '
                  'Register once (free); Mission Khaki Mock 1 is free too. The ₹{price} All-in-One Pass adds the explanations, the other Mission Khaki mocks, the PDF booklets and every other exam.')
+# Anil, 6 Dec 2026: "TG Si mains under pyqs pass now" (chose: only the Mains papers). An exam listed here has only these papers free;
+# its other papers need the All-in-One Pass. An exam in FREE_PYQ that is not listed here has every paper free.
+FREE_PAPERS = {'ts-police-si': {'s2022'}}
+# what the pages call the free papers and the locked ones
+FREE_PAPERS_TXT = {'ts-police-si': ('the Prelims 2022 paper', 'the Mains 2023 papers (Final Written Exam Paper III and Paper IV)', 'Prelims 2022 paper free', 'Mains papers')}
+FREE_PAPERS_NOTE = ('Free: attempt {free} online, as a practice quiz or a timed test, with the correct answers and your score. '
+                    'Register once (free); Mission Khaki Mock 1 is free too. The ₹{price} All-in-One Pass adds {locked}, the explanations, the other Mission Khaki mocks, the PDF booklets and every other exam.')
+
+
+def paper_free(exam_id, pid):
+    """Is this previous paper free to attempt (no All-in-One Pass needed)?"""
+    return exam_id in FREE_PYQ and (exam_id not in FREE_PAPERS or pid in FREE_PAPERS[exam_id])
 SAMPLE_N = 10        # public paper / question pages show every correct answer (since 25 Oct 2026) and the explanations of the first SAMPLE_N questions of each paper; the other explanations need the All-in-One Pass
 PUBLIC_PDFS = False  # Anil, 23 Oct 2026: no free PDF downloads (tools/pdfs.py makes nothing while this is False)
 if os.environ.get('PAY_TEST'):   # test builds only (test/pay_test.py): payments on, against a fake script address
@@ -10355,7 +10372,7 @@ def pay_data(conf):
     """What the app needs to show prices and sell passes for this exam."""
     pb = conf['pb']
     mk = MOCK_PACKS.get(conf['id'])
-    return dict(on=PAY['on'], api=PAY['api'], exam=conf['id'], freePyq=conf['id'] in FREE_PYQ, gid=PAY.get('gid', ''), ref=bool(PAY.get('ref')), otp=bool(PAY.get('otp')), prog=bool(PAY.get('prog')),
+    return dict(on=PAY['on'], api=PAY['api'], exam=conf['id'], freePyq=conf['id'] in FREE_PYQ, freePapers=(sorted(FREE_PAPERS[conf['id']]) if conf['id'] in FREE_PYQ and conf['id'] in FREE_PAPERS else None), gid=PAY.get('gid', ''), ref=bool(PAY.get('ref')), otp=bool(PAY.get('otp')), prog=bool(PAY.get('prog')),
                 pyq=dict(price=PAY['pyq_price'], valid=PYQ_VALID, exams=PAY['exams'], trial=TRIAL_DAYS),
                 mock=(dict(id=mk['id'], name=mk['name'], title=mk['title'], price=PAY['pyq_price'], n=mk['n'], live=mk['live'],
                            valid=pass_until_text(conf)[0].upper() + pass_until_text(conf)[1:],
@@ -10466,7 +10483,8 @@ def tiles_html(conf, papers, questions, extra_links, mains=()):
           f'<span class="etile-p">{n:,} questions from {conf.get("frompapers") or str(len(papers)) + " official paper" + ("s" if len(papers) > 1 else "")}, with answers and explanations, as quizzes and timed tests'
           f'{", and as PDFs to download" if BOOKLETS.get(conf["id"]) else ""}. '
           f'One pass for every exam.</span>'
-          + (f'<span class="etile-price">✓ Free to attempt · explanations with the ₹{PAY["pyq_price"]} All-in-One Pass</span></a>' if conf['id'] in FREE_PYQ else
+          + (f'<span class="etile-price">✓ {FREE_PAPERS_TXT[conf["id"]][2]} · {FREE_PAPERS_TXT[conf["id"]][3]} &amp; explanations with the ₹{PAY["pyq_price"]} All-in-One Pass</span></a>' if conf['id'] in FREE_PYQ and conf['id'] in FREE_PAPERS else
+             f'<span class="etile-price">✓ Free to attempt · explanations with the ₹{PAY["pyq_price"]} All-in-One Pass</span></a>' if conf['id'] in FREE_PYQ else
              f'<span class="etile-price" data-paidtxt="✓ Unlocked · your All-in-One Pass is active">🔒 ₹{PAY["pyq_price"]} once · every exam, mock &amp; book · 12 months</span></a>'))
     if mk and BB_URL and conf['id'] == 'appsc-group-2':
         # Anil, 8 Nov 2026: "in bahubali create 2 tiles...prelims and mains...and then in those tiles....pls add them"
@@ -10704,9 +10722,14 @@ def pyq_page(conf, papers, questions):
     extra = pass_only_papers(papers)
     ps = sorted(public_only(papers, questions)[0], key=lambda p: (-p['year'], p['id']))
     free = conf['id'] in FREE_PYQ
-    title = (f'{seo} Previous Papers – Free Online Tests with Answers (PYQs) | Learn with Anil' if free else
+    part = free and conf['id'] in FREE_PAPERS   # only some papers free (Anil, 6 Dec 2026: TS SI Mains papers in the pass)
+    ftx = FREE_PAPERS_TXT.get(conf['id'])
+    title = (f'{seo} Previous Papers with Answers – Prelims Free, Mains with the Pass (PYQs) | Learn with Anil' if part else
+             f'{seo} Previous Papers – Free Online Tests with Answers (PYQs) | Learn with Anil' if free else
              f'{seo} PYQs with Answers – Previous Papers as Quizzes & Timed Tests | Learn with Anil')
-    desc = (f'{seo} previous year question papers free: attempt all {len(papers)} official papers ({len(questions):,} questions) online as practice quizzes and timed tests, '
+    desc = (f'{seo} previous year question papers ({len(papers)} official papers, {len(questions):,} questions) with the correct answers in English and {l2["name"]}: '
+            f'{ftx[0]} is free to attempt online as a practice quiz and timed test; {ftx[1]}, the explanations and the Mission Khaki mock tests come with the ₹{PAY["pyq_price"]} All-in-One Pass.' if part else
+            f'{seo} previous year question papers free: attempt all {len(papers)} official papers ({len(questions):,} questions) online as practice quizzes and timed tests, '
             f'with the correct answers in English and {l2["name"]}. Explanations and Mission Khaki mock tests with the ₹{PAY["pyq_price"]} All-in-One Pass.' if free else
             f'{seo} previous year questions (PYQs): {len(questions):,} questions from {len(papers)} official papers with answers and explanations in English and {l2["name"]}, '
             f'as practice quizzes and timed tests, with one ₹{PAY["pyq_price"]} All-in-One Pass for every exam on the site.')
@@ -10741,16 +10764,18 @@ def pyq_page(conf, papers, questions):
               + (f'<h3>Also in the same ₹{PAY["pyq_price"]} pass</h3><p>Every paper of these exams, and of every exam added to the site later:</p>'
                  '<nav class="toc">' + ''.join(f'<a href="{h}pyqs.html">{esc(x)}</a>' for x, h in others) + '</nav>' if others else '')
               + '</section>')
-    banner = (f'<p class="card" style="padding:14px 16px;margin:0 0 16px;background:#E8F6EE;border:1px solid #9FD8B8;font-size:16px"><b>🎉 {esc(FREE_PYQ_NOTE.format(seo=seo, price=PAY["pyq_price"]))}</b></p>'
+    banner = (f'<p class="card" style="padding:14px 16px;margin:0 0 16px;background:#E8F6EE;border:1px solid #9FD8B8;font-size:16px"><b>🎉 {esc((FREE_PAPERS_NOTE.format(free=ftx[0], locked=ftx[1], price=PAY["pyq_price"]) if part else FREE_PYQ_NOTE.format(seo=seo, price=PAY["pyq_price"])))}</b></p>'
               if free else '')
     body = (banner + course + free_sample_html(conf, papers, questions, sample)
-            + '<h2>Practise by subject and topic</h2><p>' + ('Free' if free else 'With the All-in-One Pass') + ': pick a subject to build a quiz from every paper, or build your own topic-wise quiz.</p>'
+            + '<h2>Practise by subject and topic</h2><p>' + ((f'Free with {ftx[0]} (all papers with the All-in-One Pass)') if part else 'Free' if free else 'With the All-in-One Pass') + ': pick a subject to build a quiz from every paper, or build your own topic-wise quiz.</p>'
             + subjects_html(conf, questions) + features_html(pb, ('practice',))
             + f'<h2>Practise your mistakes</h2><p>{TOOLS_NOTE}</p>' + features_html(pb, ('mistakes',))
             + '<h2>Plans</h2>' + plans_html(conf)
             + f'<p><a class="cta alt" href="{pb}mock-test.html">Mock tests</a><a class="cta alt" href="{pb}sectional-tests.html">Sectional tests</a></p>'
             + (pdf_inline_js(conf) if BOOKLETS.get(conf['id']) else ''))
-    lede = esc(f'Every {seo} previous paper on Learn with Anil, free to attempt online as practice quizzes and timed tests, with the official answers. '
+    lede = esc(f'Every {seo} previous paper on Learn with Anil, with the official answers, as practice quizzes and timed tests. {ftx[0][0].upper() + ftx[0][1:]} is free to attempt; '
+               f'the ₹{PAY["pyq_price"]} All-in-One Pass adds {ftx[1]}, the explanations, the mock tests and every other exam for 12 months.' if part else
+               f'Every {seo} previous paper on Learn with Anil, free to attempt online as practice quizzes and timed tests, with the official answers. '
                f'The ₹{PAY["pyq_price"]} All-in-One Pass adds the explanations, the mock tests and every other exam for 12 months.' if free else
                (f'All the {seo} practice sets of real exam questions, with official answers and explanations, as practice quizzes and timed tests. ' if conf.get('frompapers') else
                 f'Every {seo} previous paper on Learn with Anil, with official answers and explanations, as practice quizzes and timed tests. ')

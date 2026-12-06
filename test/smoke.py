@@ -317,7 +317,9 @@ async def main():
                 if 'Free trial' in body or 'days free' in body.lower(): errors.append(f'{rel}: still offers a free trial')
                 free_ = rel.startswith(('ts-police-si/', 'ts-police-constable/'))   # TS Police papers are free to attempt (Anil, 28 Oct 2026; again from 24 Nov 2026)
                 if ('?sec=' in body or '?practice=' in body or '?test=' in body) and not free_ and 'class="lk"' not in body: errors.append(f'{rel}: PYQ buttons show no lock')
-                if free_ and rel.endswith('pyqs.html') and 'Free: attempt every' not in body: errors.append(f'{rel}: free TS Police papers not announced')
+                if free_ and rel.endswith('pyqs.html') and 'Free: attempt every' not in body and 'Free: attempt the Prelims 2022 paper' not in body: errors.append(f'{rel}: free TS Police papers not announced')
+                if rel == 'ts-police-si/pyqs.html' and ('href="/ts-police-si/?practice=s2023d"><span class="lk"' not in body or 'href="/ts-police-si/?practice=s2022"><span class="lk"' in body):   # Anil, 6 Dec 2026: SI Mains papers in the pass, Prelims free
+                    errors.append(f'{rel}: the Mains papers should carry a lock and the Prelims paper none')
                 if rel.endswith('pyqs.html') and ('Attempt as a timed test' in body or 'Practise question by question' in body or 'Attempt this paper</a>' not in body): errors.append(f'{rel}: papers should have one "Attempt this paper" button')
                 for h in _re.findall(r'href="(/[^"#:?]*)', open(os.path.join(SITE, rel), encoding='utf-8').read()):
                     f = os.path.join(SITE, h.lstrip('/'))
@@ -599,6 +601,9 @@ async def main():
         for path in ('ts-police-si/?test=s2022', 'ts-police-constable/?sec=ari'):   # TS Police papers: free without a pass
             await np.goto(URL + path); await np.wait_for_timeout(900)
             if not (await np.evaluate('location.pathname')).endswith('/quiz/'): errors.append(f'nopass: free {path} did not open')
+        for path in ('ts-police-si/?test=s2023d', 'ts-police-si/?practice=s2023c'):   # Anil, 6 Dec 2026: TS SI Mains papers need the All-in-One Pass
+            await np.goto(URL + path); await np.wait_for_timeout(900)
+            if (await np.evaluate('location.pathname')).endswith('/quiz/') or not await np.evaluate('!!document.querySelector("#payDlg[open]")'): errors.append(f'nopass: {path} (SI Mains) should open the All-in-One Pass checkout')
         for v in ('practice', 'mistakes'):
             await np.goto(URL + f'appsc-group-2/{v}/'); await np.wait_for_timeout(600)
             if 'Unlock' not in await np.inner_text('#view'): errors.append(f'nopass: {v} is open without a plan')
