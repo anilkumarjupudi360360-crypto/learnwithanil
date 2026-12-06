@@ -4890,9 +4890,9 @@ def main():
     open(os.path.join(DIST, 'site', 'help.html'), 'w', encoding='utf-8').write(help_page(loaded))
     open(os.path.join(DIST, 'site', 'privacy.html'), 'w', encoding='utf-8').write(privacy_page())
     open(os.path.join(DIST, 'site', 'terms.html'), 'w', encoding='utf-8').write(terms_page())
-    for fn, page in (('refund.html', refund_page), ('delivery.html', delivery_page), ('contact.html', contact_page)):
+    for fn, page in (('refund.html', refund_page), ('delivery.html', delivery_page), ('contact.html', contact_page), ('delete-account.html', delete_account_page)):
         open(os.path.join(DIST, 'site', fn), 'w', encoding='utf-8').write(page())
-    all_pages = {**all_pages, 'help.html': None, 'privacy.html': None, 'terms.html': None, 'refund.html': None, 'delivery.html': None, 'contact.html': None}
+    all_pages = {**all_pages, 'help.html': None, 'privacy.html': None, 'terms.html': None, 'refund.html': None, 'delivery.html': None, 'contact.html': None, 'delete-account.html': None}
     open(os.path.join(DIST, 'site', 'funders.html'), 'w', encoding='utf-8').write(funders_page(loaded))
     # Anil, 28 Oct 2026: tapping Practise / Start on the PYQs, mock-test and sectional pages felt slow on phones, because the app
     # page then downloads the exam's question data (0.2-2.3 MB). These pages are where students go next into the app, so they
@@ -4991,7 +4991,9 @@ def main():
     static = os.path.join(SRC, 'static')
     if os.path.isdir(static):
         for f in os.listdir(static):
-            shutil.copy(os.path.join(static, f), os.path.join(DIST, 'site', f))
+            sf = os.path.join(static, f)
+            if os.path.isdir(sf): shutil.copytree(sf, os.path.join(DIST, 'site', f), dirs_exist_ok=True)   # e.g. .well-known/assetlinks.json (Android app, 6 Dec 2026)
+            else: shutil.copy(sf, os.path.join(DIST, 'site', f))
     # sealed (encrypted) study books, part of the All-in-One Pass (tools/books_seal.py); keys only in Anil's private sheet
     os.makedirs(os.path.join(DIST, 'site', 'books'), exist_ok=True)
     for bid, bk in sealed.items(): shutil.copy(os.path.join(SRC, 'books', bk['file']), os.path.join(DIST, 'site', 'books', bk['file']))
@@ -6904,7 +6906,7 @@ def help_page(loaded):
     of the Consumer Protection (E-Commerce) Rules, 2020 (acknowledge within 48 hours, redress within one month)."""
     can = SITE_URL + '/help.html'
     exams = ''.join(f'<option value="{c["id"]}">{esc(c["name"])}</option>' for c, _, _ in loaded)
-    cats = ['Payment or All-in-One Pass', 'Mock test pack', 'A question or answer', 'Website not working', 'Refund', 'Other']
+    cats = ['Payment or All-in-One Pass', 'Mock test pack', 'A question or answer', 'Website not working', 'Refund', 'Delete my account', 'Other']
     faq = [
         ('I paid, but the All-in-One Pass or mock pack has not opened.',
          'Open any previous paper and tap "I have paid · check". The pass is linked to the mobile number and email you registered with, so use the same ones you paid with. One pass works on up to 3 phones or computers. If it still does not open, send the form below with the payment ID or order ID from your payment SMS or email (it starts with MOJO or LWA).'),
@@ -6967,6 +6969,8 @@ def privacy_page():
          'so that you can see your devices on the My Account page and log out of any of them. At most 3 devices stay logged in at a time.</li>'
          '<li><b>When you pay:</b> the payment is made on the secure page of our payment gateway (Instamojo or Cashfree Payments). We receive the payment ID, amount, date, and the name, phone and '
          'email given there. We never see or store your card, UPI or bank details.</li>'
+         '<li><b>When you buy in the Android app:</b> the payment is made through Google Play. Google tells us the order ID and that the pass was paid for; '
+         'we never see your payment details.</li>'
          '<li><b>Complaints:</b> what you send through the help form.</li>'
          '<li><b>Visits:</b> pages visited are counted with Google Analytics, which uses cookies.</li></ul>'),
         ('What stays on your own device',
@@ -6978,22 +6982,25 @@ def privacy_page():
          'We do not sell or rent your details, and we do not use them for advertising.</p>'),
         ('Where it is kept and who can see it',
          '<p>Your details are kept in a private Google Sheet in Learn with Anil\'s Google account, which only Learn with Anil can open. '
-         'They are shared only with the services that make the site work: Google (sign-in, storage and visit counts), Instamojo and Cashfree Payments (payments) and '
-         'GitHub Pages (which hosts the site), or with the authorities when the law requires it.</p>'),
+         'They are shared only with the services that make the site work: Google (sign-in, storage, visit counts and Google Play purchases in the Android app), Instamojo and Cashfree Payments (payments) and '
+         'GitHub Pages (which hosts the site), or with the authorities when the law requires it. All of it travels encrypted (HTTPS).</p>'),
         ('How long we keep it',
          '<p>For as long as you have an account or a pass, and after that only as long as needed for payment records and the law. '
          'A login ends after 12 months, or earlier when you log out.</p>'),
+        ('The Android app',
+         '<p>The Learn with Anil app on Google Play opens this website inside the app, so everything on this page applies to the app too. '
+         'The app itself does not read your contacts, photos, location or files.</p>'),
         ('Your choices',
          '<p>You can see your profile, devices and payments on the <a href="/#account">My Account</a> page, and log out of any device there. '
-         'To correct or delete your details or your account, write to the grievance officer below or use the <a href="/help.html">help form</a>; '
-         'we do it within 30 days. You can also remove Learn with Anil\'s access to your Google account at any time at '
+         'To correct your details, write to the grievance officer below or use the <a href="/help.html">help form</a>. To delete your account and its data, '
+         'use the <a href="/delete-account.html">delete my account</a> page (also linked from My Account in the website and the Android app); we do it within 30 days. You can also remove Learn with Anil\'s access to your Google account at any time at '
          '<a href="https://myaccount.google.com/connections" rel="nofollow">myaccount.google.com/connections</a>.</p>'),
         ('Contact',
          f'<p>Grievance officer: <b>{esc(GRIEVANCE_OFFICER)}</b>, Learn with Anil (learnwithanil.in)<br>Instagram: <a href="{CONTACT_IG}">'
          f'{CONTACT_EMAIL}</a><br>Phone / WhatsApp: <a href="tel:{CONTACT_PHONE.replace(" ", "")}">{CONTACT_PHONE}</a></p>'
          '<p class="muted">If we change this policy, the new version will be posted on this page with its date.</p>'),
     ]
-    body = '<p class="muted">Last updated: 4 November 2026</p>' + ''.join(f'<h2>{esc(h)}</h2>{t}' for h, t in sec)
+    body = '<p class="muted">Last updated: 6 December 2026</p>' + ''.join(f'<h2>{esc(h)}</h2>{t}' for h, t in sec)
     return static_page(0, 'Privacy Policy | Learn with Anil', 'What Learn with Anil (learnwithanil.in) collects when you register, sign in with Google or pay, why, where it is kept, and how to get it corrected or deleted.',
                        can, 'Privacy Policy', esc('What we collect when you register, sign in or pay, and what we do with it.'),
                        body, [('Home', SITE_URL + '/'), ('Privacy policy', can)], None, ename='every exam', at_root=True)
@@ -7015,7 +7022,8 @@ def terms_page():
         ('Passes and payments',
          f'<p>The All-in-One Pass costs ₹{PAY["pyq_price"]} and opens everything on the site (every previous paper with explanations, the mock '
          'test series and the study booklets, including exams added later) for 12 months from the date of payment. Some papers and '
-         'mocks are free for registered students, as marked on the site. Payments are made through our payment gateways, Instamojo and Cashfree Payments. If you have paid but '
+         'mocks are free for registered students, as marked on the site. Payments on the website are made through our payment gateways, Instamojo and Cashfree Payments; in the Android app they are made '
+         'through Google Play. A pass bought in either place works in both. If you have paid but '
          'your pass has not opened, use "Link my payment" on the My Account page or the <a href="/help.html">help page</a>.</p>'),
         ('Refunds',
          '<p>If you paid and the pass or test pack does not work, and we cannot fix it within 7 days of your complaint, you get the full '
@@ -7078,6 +7086,10 @@ def refund_page():
         ('How a refund is paid',
          '<p>To the same UPI ID, card or bank account you paid from, within 7 working days of our decision. Your bank may take a few more '
          'working days to show it.</p>'),
+        ('Purchases in the Android app',
+         '<p>A pass bought in the Learn with Anil app is paid through Google Play, and the refund goes back through Google Play. The same '
+         'promises apply: write to us as below and we refund it from Google Play. Google Play\'s own refund rules also apply '
+         '(<a href="https://support.google.com/googleplay/answer/2479637" rel="nofollow">Google Play refunds</a>).</p>'),
         ('How to ask',
          '<p>Use the <a href="/help.html">help form</a> (choose "Refund"), email or WhatsApp us with your registered phone number and the '
          'payment ID or order ID from your payment SMS or email. Every request gets a ticket number and a reply within 48 hours.</p>'
@@ -7116,6 +7128,49 @@ def contact_page():
          '<a href="/refund.html">refund and cancellation policy</a>, the <a href="/delivery.html">delivery policy</a>, the '
          '<a href="/terms.html">terms of use</a> and the <a href="/privacy.html">privacy policy</a>.</p>'),
     ])
+
+
+def delete_account_page():
+    """/delete-account.html: ask for your account and its data to be deleted (6 Dec 2026). Google Play requires apps with accounts to
+    offer this inside the app (My Account links here) and on a web page given in Play Console's Data safety form. The form files a
+    ticket in the grievances tab with category "Delete my account"; Anil deletes the rows by hand within 30 days."""
+    form = f"""<form id="dForm" class="buy" style="display:block" novalidate>
+<p><label>Your name<br><input name="name" required maxlength="80" autocomplete="name" style="width:100%;padding:9px;font-size:16px"></label></p>
+<p><label>Mobile number of the account<br><input name="phone" required inputmode="numeric" maxlength="14" autocomplete="tel" style="width:100%;padding:9px;font-size:16px"></label></p>
+<p><label>Email of the account (the Google account, if you log in with Google)<br><input name="email" type="email" maxlength="100" autocomplete="email" style="width:100%;padding:9px;font-size:16px"></label></p>
+<p><label>Anything we should know (optional)<br><textarea name="message" maxlength="1000" rows="3" style="width:100%;padding:9px;font-size:16px"></textarea></label></p>
+<p><label style="display:flex;gap:8px;align-items:flex-start"><input type="checkbox" name="sure" style="margin-top:4px"> <span>I understand that my account, my login on every device and my saved progress will be deleted, and that an active All-in-One Pass stops working.</span></label></p>
+<button class="cta" type="submit" style="border:0;cursor:pointer;font-size:16px;background:#B42318">Delete my account</button>
+<p id="dMsg" role="status" style="font-weight:600;margin:12px 0 0"></p>
+</form>
+<script>(function(){{var f=document.getElementById('dForm'),m=document.getElementById('dMsg');if(!f)return;
+try{{var st=JSON.parse(localStorage.getItem('lwa-appsc-g2-student-v1')||'{{}}');['name','phone','email'].forEach(function(k){{if(st[k])f.elements[k].value=st[k];}});}}catch(e){{}}
+f.addEventListener('submit',function(e){{e.preventDefault();var v={{}};['name','phone','email','message'].forEach(function(k){{v[k]=f.elements[k].value.trim();}});
+if(!v.name||!/^[6-9]\\d{{9}}$/.test(v.phone.replace(/\\D/g,'').slice(-10))){{m.textContent='Please give your name and the 10-digit mobile number of the account.';return;}}
+if(!f.elements.sure.checked){{m.textContent='Please tick the box to confirm.';return;}}
+var b=f.querySelector('button');b.disabled=true;m.textContent='Sending…';
+var body={{action:'grievance',exam:'site',category:'Delete my account',name:v.name,phone:v.phone,email:v.email,payment_id:'',message:'DELETE MY ACCOUNT. '+(v.message||'')}};
+fetch({json.dumps(PAY['api'])},{{method:'POST',headers:{{'Content-Type':'text/plain;charset=utf-8'}},body:JSON.stringify(body)}}).then(function(r){{return r.json();}}).then(function(r){{
+if(r&&r.ok){{f.reset();m.textContent='Received. Your request number is '+r.ticket+'. Your account will be deleted within 30 days, and we will confirm on your phone or email.';}}else{{m.textContent=(r&&r.error)||'Could not send. Please WhatsApp {CONTACT_PHONE}.';b.disabled=false;}}
+}}).catch(function(){{m.textContent='No connection. Please try again, or WhatsApp {CONTACT_PHONE}.';b.disabled=false;}});}});}})();</script>"""
+    return _policy_page('delete-account.html', 'Delete My Account',
+        'How to delete your Learn with Anil account (website and Android app) and what data is deleted or kept.',
+        'Delete My Account', 'Ask us to delete your Learn with Anil account and its data, on the website and in the Android app.', 'Delete my account', [
+        ('What is deleted',
+         '<ul><li>Your account: name, mobile number, email, district or city, and the Google account link.</li>'
+         '<li>Your logins on every phone and computer.</li>'
+         '<li>Your saved progress: My Mistakes, Daily 10 and exam date, and your invite code.</li></ul>'),
+        ('What is kept, and for how long',
+         '<p>Records of payments (amount, date, payment or order ID and the phone number it was made with) are kept for 8 years, because tax '
+         'and accounting law requires it, and then deleted. Complaints you sent us are kept for 1 year. An All-in-One Pass ends when the '
+         'account is deleted; it is not refunded unless the <a href="/refund.html">refund policy</a> says so.</p>'
+         '<p>Attempts and scores kept only on your phone or computer are removed when you log out and clear the site data '
+         '(in the Android app: Settings → Apps → Learn with Anil → Storage → Clear storage).</p>'),
+        ('Ask for deletion',
+         '<p>Fill in the form. We check that the request comes from the account holder (we may call or message the registered number) '
+         'and delete the account within 30 days.</p>' + form + _contact_html()),
+    ])
+
 
 def funders_page(loaded):
     """/funders.html: Fund Learn with Anil (Anil, 26 Oct 2026). Goal: 1 lakh PYQs of various government exams under one roof for ₹149;

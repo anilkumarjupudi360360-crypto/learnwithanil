@@ -1238,7 +1238,67 @@ function needPaid(){ if(paidOK()) return false; if(bonusOnly()) toast("PDF downl
 /* Anil, 28 Oct 2026: TS Police papers are free to attempt (DATA.pay.freePyq): every paper, practice and the question bank, with
    the answers and the score. Explanations (sealed, see exLoad), mocks from Mock 2, PDFs and the study tools stay in the All-in-One Pass. */
 const FREEPYQ = !!(PAYC && PAYC.freePyq);
-const pyqOpen = ()=> FREEPYQ || passOK("pyq");
+/* ---------- the Android app (Anil, 6 Dec 2026) ----------
+   The Play Store app "Learn with Anil" (in.learnwithanil.app) is this website in a Trusted Web Activity, opened at /?source=twa.
+   Inside the app Google Play's rules allow only Google Play Billing for the pass, so there the checkout goes through Google Play
+   (Digital Goods API + Payment Request) instead of Cashfree; the payments script checks the purchase with Google ('playbuy') and
+   records the same All-in-One Pass. Anil: "if they buy one place also...they can access both". The flag lives in sessionStorage,
+   which belongs to the app's own tab: the same phone's Chrome (which shares localStorage with the app) keeps the normal checkout. */
+const TWA = (()=>{ try{
+  if(new URLSearchParams(location.search).get("source")==="twa" || String(document.referrer).indexOf("android-app://in.learnwithanil.app")===0) sessionStorage.setItem("lwa-twa", "1");
+  return sessionStorage.getItem("lwa-twa")==="1";
+}catch(_){ return false; } })();
+if(TWA) document.documentElement.classList.add("twa");
+const PLAY = {method: "https://play.google.com/billing", sku: "all_in_one_pass"};
+let PLAYSVC = null, PLAYPRICE = "";
+async function playSvc(){
+  if(PLAYSVC || !TWA || !("getDigitalGoodsService" in window)) return PLAYSVC;
+  try{ PLAYSVC = await window.getDigitalGoodsService(PLAY.method); }catch(_){ PLAYSVC = null; }
+  return PLAYSVC;
+}
+async function playPrice(){   // Google Play's own price text for the pass, e.g. "₹149" (the in-app price must be the one Play shows)
+  if(PLAYPRICE) return PLAYPRICE;
+  const s = await playSvc(); if(!s) return "";
+  try{ const d = (await s.getDetails([PLAY.sku]))[0];
+       if(d && d.price) PLAYPRICE = new Intl.NumberFormat("en-IN", {style:"currency", currency:d.price.currency, maximumFractionDigits:0}).format(+d.price.value); }catch(_){}
+  return PLAYPRICE;
+}
+async function playSend(token){   // the payments script checks the purchase with Google and records the pass
+  let r = null;
+  try{ r = await payCall({action:"playbuy", exam:PAYC.exam, token, sku:PLAY.sku, name:ST.name, phone:ST.phone, email:ST.email||"", device:DEVICE}); }catch(_){}
+  if(r && r.ok){
+    if(!r.consumed){ try{ const s = await playSvc(); if(s) await s.consume(token); }catch(_){} }   // so the pass can be bought again next year
+    UI.passChecked = true; setPasses(r.passes);
+  }
+  return r;
+}
+async function playBuy(){
+  const s = await playSvc();
+  if(!s){ payRelease(); toast("Google Play purchases are not available in this copy of the app. Please update Learn with Anil from the Play Store."); return; }
+  let res = null;
+  try{ res = await new PaymentRequest([{supportedMethods: PLAY.method, data: {sku: PLAY.sku}}], {total: {label: "Total", amount: {currency: "INR", value: "0"}}}).show(); }
+  catch(e){ payRelease(); if(!e || e.name!=="AbortError") toast("Google Play could not open the payment. Please try again."); return; }
+  const token = res && res.details && res.details.purchaseToken;
+  toast("Checking your payment…");
+  const r = token ? await playSend(token) : null;
+  try{ await res.complete(r && r.ok ? "success" : "fail"); }catch(_){}
+  payRelease();
+  if(r && r.ok){ closePay(); track("purchase", {exam: PAYC.exam, via: "play"}); toast("Payment received. Unlocked!");
+                 const p = UI.payPending; UI.payPending = null; if(p) startQuiz(p.ids, p.title, p.mode, p.source, p.mins, p.tk); else render(); }
+  else if(r && r.pending) openPay("pyq", "pending");
+  else { track("payment_failed", {exam: PAYC.exam, kind: "pyq", status: "play"}); if(r && r.error) toast(r.error); openPay("pyq", r && r.used ? "failed" : "pending"); }
+}
+async function playRestore(){   // a Google Play purchase not recorded yet (no connection, the app was closed, or still pending): try again
+  if(!TWA || !PAYC || !PAYC.on || !PAYC.api || !ST.phone || paidOK()) return;
+  const s = await playSvc(); if(!s) return;
+  let list = []; try{ list = await s.listPurchases(); }catch(_){}
+  for(const p of list || []){
+    if(p.itemId!==PLAY.sku || !p.purchaseToken) continue;
+    const r = await playSend(p.purchaseToken);
+    if(r && r.ok){ toast("Your Google Play purchase is unlocked. All the best!"); render(); return; }
+  }
+}
+const pyqOpen =()=> FREEPYQ || passOK("pyq");
 function upsellCard(){   // after a free test: the All-in-One Pass for the explanations and the mocks
   if(!FREEPYQ || passOK("pyq") || !PAYC || !PAYC.on) return "";
   const price = PAYC.pyq.price;
@@ -1364,6 +1424,8 @@ function openPay(kind, note){
   if(!note && UI.justJoined && Date.now() - UI.justJoined < 30000) note = "joined";   // the first checkout after registering says so
   UI.justJoined = 0;
   const x = payInfo(kind), open = PAYC.on && PAYC.api, n = note && PAY_NOTE[note];
+  if(TWA){ x.btn = `Buy with Google Play · ₹${x.price}`; }
+  const how = TWA ? "Payment is made through Google Play." : "Pay by UPI, card or net banking on the secure payment page.";
   let d = document.getElementById("payDlg");
   if(!d){ d = document.createElement("dialog"); d.id = "payDlg"; d.className = "pay-dlg"; document.body.appendChild(d); d.addEventListener("click", e=>{ if(e.target===d) d.close(); }); }
   const buttons = `<div class="row"><button class="btn btn-primary" type="button" data-act="paybuy" data-kind="${kind}" autofocus>${esc(n && note!=="pending" && note!=="joined" ? "Try again · ₹"+x.price : x.btn)}</button><button class="btn btn-secondary" type="button" data-act="paycheck">I have paid · check</button><button class="btn btn-ghost" type="button" data-act="payclose">Close</button></div>`;
@@ -1372,18 +1434,23 @@ function openPay(kind, note){
     ? `<div class="pay-in"><div class="pay-note ${n.cls}" role="alert"><b>${esc(n.title)}</b><span>${esc(n.body)}</span>${n.l2[L2.code] ? `<span lang="${L2.code}">${esc(n.l2[L2.code])}</span>` : ""}</div>
       ${buttons}<p class="small"><a href="${payHelpLink(kind)}" target="_blank" rel="noopener">Need help? Message us on WhatsApp →</a></p>
       <h2>${esc(x.name)} · ₹${x.price}</h2><ul>${x.what.map(w=>`<li>${esc(w)}</li>`).join("")}</ul>
-      <p class="small"><b>${esc(x.valid)}.</b> The pass is linked to your registered phone and email${ST.phone? " ("+esc(ST.phone)+")" : ""}. Pay by UPI, card or net banking on the secure payment page.</p></div>`
+      <p class="small"><b>${esc(x.valid)}.</b> The pass is linked to your registered phone and email${ST.phone? " ("+esc(ST.phone)+")" : ""}. ${how}</p></div>`
     : `<div class="pay-in"><h2>${esc(x.name)}</h2><div class="price">₹${x.price}</div>
     <ul>${x.what.map(w=>`<li>${esc(w)}</li>`).join("")}</ul>
     <p class="small"><b>${esc(x.valid)}.</b>${!ST.name ? " Register once with your phone number, then pay." : ""}</p>
     ${kind==="pyq" && PAYC.sample && PAYC.pages && PAYC.pages.pyq ? `<p class="small"><a href="${PAYC.pages.pyq}#free-sample">Not sure yet? Try ${PAYC.sample} free questions first →</a></p>` : ""}
-    ${open ? `<p class="small">The pass is linked to your registered phone and email${ST.phone? " ("+esc(ST.phone)+")" : ""}, on up to 3 devices. Pay by UPI, card or net banking on the secure payment page.</p>
+    ${open ? `<p class="small">The pass is linked to your registered phone and email${ST.phone? " ("+esc(ST.phone)+")" : ""}, on up to 3 devices${TWA ? ", in this app and on learnwithanil.in" : ""}. ${how}</p>
       ${buttons}`
     : `<p class="small"><b>Online payment is being switched on.</b> Please check back shortly.</p><div class="row"><button class="btn btn-secondary" type="button" data-act="payclose">Close</button></div>`}<p class="small" style="margin-top:10px">Problem with a payment or your pass? <a href="/help.html">Help &amp; grievances</a> (reply within 48 hours).</p></div>`;
   if(d.showModal) d.showModal(); else d.setAttribute("open","");
   track("view_pay", {exam: PAYC.exam, note: note||""});   // payment window (with the meme) opened: counts how many students see it (Anil, 3 Nov 2026)
   d.scrollTop = 0;
-  if(open && note!=="pending") payWarm();   // the Instamojo link is made while the student reads the window (not while a payment is still being confirmed)
+  if(open && note!=="pending" && !TWA) payWarm();   // the Instamojo link is made while the student reads the window (not while a payment is still being confirmed)
+  if(open && TWA) playPrice().then(pp=>{   // in the app the price shown must be Google Play's own
+    if(!pp || pp==="₹"+x.price || !d.open) return;
+    d.querySelectorAll(".price").forEach(e=>{ e.textContent = pp; });
+    d.querySelectorAll('[data-act="paybuy"]').forEach(b=>{ if(!b.disabled) b.textContent = "Buy with Google Play · " + pp; });
+  });
 }
 function closePay(){ const d = document.getElementById("payDlg"); if(d){ if(d.close) d.close(); else d.removeAttribute("open"); } }
 /* One payment link per tap: while a link is being made (and while the browser is leaving for Instamojo) further taps
@@ -1418,6 +1485,7 @@ async function payBuy(kind){
   if(!ST.name){ UI.pendingBuy = kind; closePay(); go("join"); return; }
   if(payBusy) return;
   payBusy = true; payButtons(true);
+  if(TWA){ track("begin_checkout", {exam: PAYC.exam, kind, via: "play"}); playBuy(); return; }
   toast("Opening the secure payment page…"); track("begin_checkout", {exam: PAYC.exam, kind});
   try{ const pre = payPre();
        let r = pre ? await pre : null;   // the link made while the payment window was open (or still being made)
@@ -1455,7 +1523,9 @@ async function payResume(){   // back from Instamojo by the back button (no paym
   if(!payDone(s.kind)) openPay(s.kind, "back");
 }
 async function payCheck(){
-  await refreshPasses(true); closePay();
+  await refreshPasses(true);
+  if(TWA && !passOK("pyq")) await playRestore();   // a Google Play purchase that was not recorded yet
+  closePay();
   if(passOK("pyq")){ toast("Unlocked. All the best!"); const p = UI.payPending; UI.payPending = null; if(p) startQuiz(p.ids, p.title, p.mode, p.source, p.mins, p.tk); else render(); }
   else if(passOK("mock")){ toast("Your mock-test pass is active. All the best!"); render(); }   // old mock-only passes
   else toast("No payment found for " + (ST.phone||"this phone") + " yet. If you just paid, wait a minute and check again.");
@@ -1770,7 +1840,7 @@ function vAccount(){
       <p class="muted" style="margin:0 0 10px">${ST.session ? (ST.lm==="email" ? "Logged in with your email" : "Logged in with Google") + " · you stay logged in on this device for 12 months." : "Registered on this device with phone and email."}</p>
       <div class="row"><a class="btn btn-ghost btn-sm" href="#join">Edit details</a><button class="btn btn-ghost btn-sm" type="button" data-act="logoutme">Log out of this device</button></div></div>
     ${plan}${inviteCard()}${claim}${devs}${pays}
-    <p class="muted" style="font-size:14px">Problem with a payment? <a href="/help.html">Help &amp; grievances</a></p></div>`;
+    <p class="muted" style="font-size:14px">Problem with a payment? <a href="/help.html">Help &amp; grievances</a> · <a href="/delete-account.html">Delete my account</a></p></div>`;
 }
 async function claimSubmit(e){
   e.preventDefault();
@@ -2206,7 +2276,7 @@ let INSTALL = null;
 const STANDALONE = ()=> (window.matchMedia && matchMedia("(display-mode: standalone)").matches) || navigator.standalone===true;
 const IOS = /iPhone|iPad|iPod/.test(navigator.userAgent||"") && !INAPP;
 function installRow(){
-  if(STANDALONE() || !(INSTALL || IOS)) return "";
+  if(TWA || STANDALONE() || !(INSTALL || IOS)) return "";
   return `<div class="me-row"><span>📲 <b>Install Learn with Anil</b> <span class="muted">· opens from your home screen like an app</span></span>${INSTALL ? `<button class="btn btn-secondary btn-sm" type="button" data-act="install">Install app</button>` : `<span class="muted">iPhone: tap Share ⬆ then “Add to Home Screen”</span>`}</div>`;
 }
 function dailyRow(card){
@@ -3597,6 +3667,7 @@ function start(data){
   if(!QZ){ QZ = loadQZ(); if(QZ) setTimeout(()=>{ if(current==="quiz") toast("Welcome back: your test is just where you left it."); }, 400); }
   if(passOK("pyq")) setTimeout(exLoad, 0);   // a pass saved on this phone: open the paid explanations at once
   setTimeout(refreshPasses, 0);   // a pass bought (or ended) elsewhere shows here (at most every 30 minutes while a pass is live)
+  if(TWA) setTimeout(playRestore, 2000);   // in the Android app: a Google Play purchase that was not recorded yet
   { const a = askGet(); if(a.pending){ a.pending = null; askSet(a); } }   // a pop-up queued at registration by the old version is dropped
   refCapture();   // arrived through a friend's invite link (?ref=)
   if(ST.phone) setTimeout(async()=>{ await refJoin(); refMine(); }, 2500);
