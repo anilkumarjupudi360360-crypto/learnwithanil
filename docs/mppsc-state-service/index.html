@@ -26,7 +26,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&family=Source+Sans+3:wght@400;500;600;700&family=Noto+Sans+Telugu:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Noto+Sans+Kannada:wght@400;500;600;700&family=Noto+Sans+Gujarati:wght@400;500;600;700&family=Noto+Sans+Oriya:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="/shared/6c605f4c98a3.css">
+<link rel="stylesheet" href="/shared/385284d5cbbc.css">
 
 </head>
 <body>
@@ -1115,7 +1115,11 @@ function reviewCard(q, n, opts={}){
   </article>`;
 }
 function emptyHTML(title, body, actions){ return `<div class="card empty"><div class="bubbles" aria-hidden="true"><i></i><i class="f"></i><i></i><i></i></div><h3>${title}</h3><p>${body}</p>${actions?`<div class="row" style="justify-content:center">${actions}</div>`:""}</div>`; }
-function head(eyebrow, title, desc, right){ return `<div class="page-head"><div><p class="eyebrow">${eyebrow}</p><h1>${title}</h1>${desc?`<p>${desc}</p>`:""}</div>${right||""}</div>`; }
+function head(eyebrow, title, desc, right, hub){
+  // the exam's photo and its credit come from the home hero (#home-static), which is always in the page; hub: the start page's own views
+  var hs = hub ? null : document.querySelector("#home-static .hero"), ph = hs ? (hs.style.getPropertyValue("--hero-ph")||"").trim() : "", cr = ph ? hs.querySelector(".hero-cr") : null;
+  var crumbs = hub ? "" : `<nav class="pcrumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">›</span><a href="/mppsc-state-service/">${esc(DATA.exam||"")}</a></nav>`;
+  return `<div class="page-head${ph?" ph":""}"${ph?` style="--hero-ph:${ph.replace(/"/g,"")}"`:""}><div>${crumbs}<p class="eyebrow">${eyebrow}</p><h1>${title}</h1>${desc?`<p>${desc}</p>`:""}</div>${right||""}${cr?`<p class="hero-cr">${cr.innerHTML}</p>`:""}</div>`; }
 
 
 /* ---------- languages (one choice for the whole site) ----------
@@ -1257,7 +1261,7 @@ function vExam(){
           : `<div class="figure"><div class="v">${EXAMS.filter(x=>x.cat===e.cat).length}</div><div class="k">${esc(c.name)} exams listed</div></div>`}
     </div>`;
   return `<section class="wrap section">
-    ${head(c.name && c.name!==e.b ? `${esc(e.b)} · ${esc(c.name)}` : esc(e.b), esc(full), "Previous-year questions for this exam are being added, with official-key answers and explanations, in English and Telugu.", `<a class="btn btn-ghost btn-sm" href="/">← All exams</a>`)}
+    ${head(c.name && c.name!==e.b ? `${esc(e.b)} · ${esc(c.name)}` : esc(e.b), esc(full), "Previous-year questions for this exam are being added, with official-key answers and explanations, in English and Telugu.", `<a class="btn btn-ghost btn-sm" href="/">← All exams</a>`, true)}
     ${figs}
     <div class="card soon">
       <span class="pill warn" style="align-self:flex-start">Upcoming</span>

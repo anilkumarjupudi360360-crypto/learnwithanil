@@ -106,9 +106,22 @@ main{padding-block:28px 56px;display:flex;flex-direction:column;gap:28px}
 #hub-static:not([hidden]) ~ .boot{display:none}
 .boot .spin,.chk .spin{width:22px;height:22px;border-radius:50%;border:3px solid #D6DFEC;border-top-color:#1846C7;animation:lwaspin .8s linear infinite;flex:none}
 @keyframes lwaspin{to{transform:rotate(360deg)}}
-.page-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:12px 24px}
-.page-head h1{font-size:clamp(26px,4vw,34px);font-weight:800}
-.page-head p{color:var(--muted);max-width:62ch;margin-top:6px}
+/* Every view's heading is a band like the paper pages' (Anil, 6 Dec 2026: "no page in website should be left out without a design"):
+   the exam's photo from its home hero, a Home › exam path, white heading; full width through ::before, so the view keeps its column */
+.page-head{position:relative;isolation:isolate;display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:12px 24px;padding:20px 0 30px;color:var(--band-ink)}
+.page-head::before{content:"";position:absolute;z-index:-1;top:0;bottom:0;left:50%;width:100vw;transform:translateX(-50%);background:radial-gradient(circle at 88% 15%,rgba(111,149,255,.32),transparent 45%),linear-gradient(120deg,#0A1B57 0%,#0C2266 55%,#17399B 100%)}
+.page-head.ph::before{background:linear-gradient(90deg,rgba(9,22,72,.97) 0%,rgba(9,22,72,.9) 45%,rgba(9,22,72,.62) 78%,rgba(9,22,72,.45) 100%),var(--hero-ph) center/cover no-repeat,#0C2266}
+.view>.page-head:first-child{margin-top:-28px}
+main{overflow-x:clip}
+.page-head h1{font-size:clamp(26px,4vw,36px);font-weight:800;color:#fff;max-width:30ch}
+.page-head p{color:#D3DDF7;max-width:66ch;margin-top:8px}
+.page-head .eyebrow{color:#AFC1EE}
+.pcrumbs{display:flex;flex-wrap:wrap;align-items:center;gap:2px 8px;font-size:14px;color:#AFC1EE;margin:0 0 12px}
+.pcrumbs a{color:#DCE5FF;text-decoration:none;font-weight:600}.pcrumbs a:hover{text-decoration:underline}
+.page-head .btn-secondary,.page-head .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.45)}
+.page-head .btn-primary{background:#fff;color:#0C2266}
+.page-head .hero-cr{position:absolute;right:0;bottom:6px;margin:0;max-width:none;font-size:11px;line-height:1.4;color:rgba(255,255,255,.7)}.page-head .hero-cr a{color:inherit}
+@media (max-width:860px){.page-head .hero-cr{position:static;width:100%;text-align:right;margin-top:2px}}
 
 /* Buttons & controls */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:10px;padding:10px 18px;font-weight:700;font-size:15px;border:1.5px solid transparent;cursor:pointer;text-decoration:none;line-height:1.2;transition:background .15s,border-color .15s,transform .1s}
