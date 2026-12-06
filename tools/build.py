@@ -10144,14 +10144,15 @@ MOCK_PACKS = {
                            'Paper II Reasoning & Mental Ability and Mathematics (100 questions, 1½ hours) and Paper III English and Odia (200 questions, 2 hours), '
                            'with an explanation for every answer. Every subject can also be taken on its own as a sectional test.',
                    about=['New questions written by Learn with Anil for this series in OPSC\'s ASO pattern (direct, statement, pair-matching and "which is NOT" '
-                          'questions as OPSC sets them), not copied from coaching material or previous papers. Practise OPSC\'s real ASO papers on the '
-                          'previous-papers page.',
+                          'questions as OPSC sets them), not copied from coaching material or previous papers. From Test 9 on, every question is '
+                          'modelled on a question OPSC asked in its ASO papers of 2022 and 2025, and each explanation names that question. Practise '
+                          'OPSC\'s real ASO papers on the previous-papers page.',
                           'Paper I tests: History 14, Indian Polity 20, Geography & Environment 17, Economy 8, Science & Technology 7, Current Affairs 24 '
                           '(November 2025 onwards) and Odisha GK 10. Paper II tests: Reasoning & Mental Ability 50 (with figure questions) and Mathematics 50.',
                           'Papers I and II are in English, as OPSC prints them; Paper III has English and Odia sections. In the real exam a wrong answer costs '
                           '0.25 mark, so practise skipping blind guesses. Your score and subject-wise analysis come after each test.'],
                    mocks=[dict(id=f'bk-oasmk-{i}', name=f'Test {i} · Paper {"I" * (((i - 1) % 3) + 1)}',
-                               qn=(100, 100, 200)[(i - 1) % 3], mins=(90, 90, 120)[(i - 1) % 3], live=(i <= 8),   # Tests 1-2 on 17 Nov 2026, Tests 3-4 on 3 Dec 2026, Tests 5-8 on 4 Dec 2026
+                               qn=(100, 100, 200)[(i - 1) % 3], mins=(90, 90, 120)[(i - 1) % 3], live=(i <= 9),   # Tests 1-2 on 17 Nov 2026, Tests 3-4 on 3 Dec 2026, Tests 5-8 on 4 Dec 2026, Test 9+ (PYQ-based) from 6 Dec 2026
                                parts=([('his', 'History', ['his']), ('pol', 'Indian Polity', ['pol']), ('geo', 'Geography & Environment', ['geo']),
                                        ('eco', 'Indian Economy', ['eco']), ('sci', 'Science & Technology', ['sci']), ('cur', 'Current Affairs', ['cur']),
                                        ('odk', 'Odisha GK', ['odk'])],
