@@ -1387,6 +1387,100 @@ NEW['appsc-supervisor-notification-2026.html'] = dict(   # Anil, 6 Dec 2026: APP
     ])
 ASOF_PAGE['appsc-supervisor-notification-2026.html'] = '6 December 2026'
 
+NEW['appsc-fso-notification-2026.html'] = dict(   # Anil, 6 Dec 2026: APPSC FSO PYQs; facts from APPSC's detailed Notification 17/2026 of 16/10/2026 (psc.ap.gov.in)
+    exam='appsc-fso', board='APPSC', site='psc.ap.gov.in', crumb='APPSC Forest Section Officer Notification 2026', faq_asof='6 December 2026',
+    title='APPSC Forest Section Officer Notification 2026 – 26 FSO Posts, Qualification, Physical Standards, Exam Pattern & Previous Papers | Learn with Anil',
+    desc='APPSC Notification 17/2026 (16 October 2026): 26 Forest Section Officer posts in the A.P. Forest Subordinate Service in 16 districts, pay ₹32,670–1,01,970; '
+         'online applications 16 October to 5 November 2026; age 18–30; science or engineering degree; physical standards and walking test; Main Examination of '
+         'General Studies, Mathematics and General Forestry; and the 2025–26 FSO papers with answers.',
+    h1='APPSC Forest Section Officer notification 2026: 26 posts',
+    lede='The Andhra Pradesh Public Service Commission has notified 26 posts of Forest Section Officer in the A.P. Forest Subordinate Service, district-wise in 16 '
+         'districts (Notification No. 17/2026, 16 October 2026). Online applications ran from 16 October to 5 November 2026; the exam date will be announced by APPSC. '
+         'Below: posts, eligibility, physical standards, fee, the exam pattern and the previous papers with answers.',
+    te='ఏపీపీఎస్సీ ఫారెస్ట్ సెక్షన్ ఆఫీసర్ నోటిఫికేషన్ (నం. 17/2026): 16 జిల్లాల్లో 26 పోస్టులు; దరఖాస్తులు 16 అక్టోబర్ నుంచి 5 నవంబర్ 2026; వయసు 18–30; '
+       'సైన్స్/ఇంజనీరింగ్ డిగ్రీ; మెయిన్స్ పేపర్-1 జనరల్ స్టడీస్, పేపర్-2 గణితం, పేపర్-3 జనరల్ ఫారెస్ట్రీ; నడక పరీక్ష. 2025–26 పాత ప్రశ్నాపత్రాలు సమాధానాలతో ఇక్కడ.',
+    pdf='https://psc.ap.gov.in/Documents/NotificationDocuments/FSODetailedNotification_172026.pdf',
+    pdfname='APPSC Notification No. 17/2026 (Forest Section Officer, A.P. Forest Subordinate Service), 16 October 2026, psc.ap.gov.in',
+    more_src=[('https://psc.ap.gov.in/Documents/NotificationDocuments/Forest_Section_Officer_172026.pdf', 'APPSC brief notification, 15 September 2026'),
+              ('https://psc.ap.gov.in/Documents/NotificationDocuments/FSONotification_072025_22072025.pdf', 'APPSC Notification No. 07/2025 (Forest Section Officer)')],
+    related=[],
+    sections=[
+      ('Posts by district (Notification 17/2026)', 'table+', (['District', 'Posts'], [
+        ('Srikakulam', '1'), ('Vizianagaram', '1'), ('Visakhapatnam', '1'), ('Kakinada', '1'), ('East Godavari', '2'), ('Eluru', '4'), ('NTR', '2'), ('Palnadu', '2'),
+        ('Prakasam', '2'), ('S.P.S.R. Nellore', '1'), ('Tirupati', '1'), ('Annamayya', '2'), ('Y.S.R. Kadapa', '2'), ('Kurnool', '2'), ('Sri Satya Sai', '1'), ('Chittoor', '1'),
+        ('Total', '26 (pay ₹32,670 – 1,01,970)')])),
+      ('Key facts', 'table', [
+        ('Notification', 'No. 17/2026, dated 16 October 2026 (brief notification 15 September 2026); general recruitment; district posts'),
+        ('Online applications', '16 October to 5 November 2026, up to 11.59 pm, at psc.ap.gov.in (after One Time Profile Registration)'),
+        ('Age', '18 to 30 years as on 1 July 2026, with the usual relaxations'),
+        ('Qualification', "Bachelor's degree with Botany, Forestry, Horticulture, Zoology, Physics, Chemistry, Mathematics, Statistics, Geology or Agriculture as a subject, or B.E. in Chemical, Mechanical or Civil Engineering"),
+        ('Physical standards', 'Men: height 163 cm, chest 84 cm (5 cm expansion); women: height 150 cm, chest 79 cm (5 cm expansion); height relaxed by 5 cm for STs and the listed hill communities'),
+        ('Walking test', 'Men 25 km and women 16 km in 4 hours (qualifying), for candidates shortlisted 1:2 after the written test, plus a medical examination'),
+        ('Fee', '₹250 application processing fee + ₹80 examination fee; SC, ST, BC, ex-servicemen and white-card families are exempt from the ₹80 exam fee'),
+        ('Selection', 'Written examination (computer-based); date to be announced; then the walking test and medical examination')]),
+      ('Main examination', 'table+', (['Paper', 'Subject', 'Questions · time · marks'], [
+        ('Qualifying', 'General English (50) and General Telugu (50), SSC standard', '100 · 100 minutes · 100'),
+        ('Paper I', 'General Studies & Mental Ability', '150 · 150 minutes · 150'),
+        ('Paper II', 'Mathematics (SSC standard)', '150 · 150 minutes · 150'),
+        ('Paper III', 'General Forestry', '150 · 150 minutes · 150')])),
+      ('', 'note', 'A third of a mark is deducted for each wrong answer. In the last recruitment (Notification 07/2025) APPSC first held a Screening Test on 7 September 2025, '
+                   'then the Main Examination on 12 and 13 February 2026; all four papers are on this site with APPSC\'s answers.'),
+    ],
+    faqs=[
+      ('How many posts are in APPSC Forest Section Officer 2026?', '26 Forest Section Officer posts in the A.P. Forest Subordinate Service, district-wise in 16 districts (Notification 17/2026).'),
+      ('What is the age limit for APPSC FSO?', '18 to 30 years as on 1 July 2026, with the usual relaxations.'),
+      ('What is the APPSC FSO exam pattern?', 'A qualifying test in General English and Telugu, then three papers of 150 questions and 150 marks each: General Studies & Mental Ability, Mathematics (SSC standard) and General Forestry, followed by a walking test.'),
+      ('When is the APPSC FSO exam?', 'APPSC will announce the exam date; applications closed on 5 November 2026.'),
+      ('Where can I practise APPSC FSO previous papers?', "On Learn with Anil: the 2025 Screening Test and the 2026 Main Examination papers (GS & MA, Mathematics, General Forestry), with APPSC's answers and explanations in Telugu and English."),
+    ])
+ASOF_PAGE['appsc-fso-notification-2026.html'] = '6 December 2026'
+
+NEW['appsc-fbo-notification-2026.html'] = dict(   # Anil, 6 Dec 2026: APPSC FBO PYQs; facts from APPSC's detailed Notification 18/2026 of 16/10/2026 (psc.ap.gov.in)
+    exam='appsc-fbo', board='APPSC', site='psc.ap.gov.in', crumb='APPSC Forest Beat Officer Notification 2026', faq_asof='6 December 2026',
+    title='APPSC Forest Beat Officer Notification 2026 – 23 FBO Posts, Inter Qualification, Physical Standards, Exam Pattern & Previous Papers | Learn with Anil',
+    desc='APPSC Notification 18/2026 (16 October 2026): 23 Forest Beat Officer posts in the A.P. Forest Subordinate Service in 10 districts, pay ₹25,220–80,910; online '
+         'applications 16 October to 5 November 2026; age 18–30; Intermediate pass; physical standards and walking test; exam of General Studies and General Science & '
+         'Mathematics; and the 2025–26 FBO papers with answers.',
+    h1='APPSC Forest Beat Officer notification 2026: 23 posts',
+    lede='The Andhra Pradesh Public Service Commission has notified 23 posts of Forest Beat Officer in the A.P. Forest Subordinate Service, district-wide in 10 districts '
+         '(Notification No. 18/2026, 16 October 2026). Intermediate is the qualification. Online applications ran from 16 October to 5 November 2026; the exam date will '
+         'be announced by APPSC. Below: posts, eligibility, physical standards, fee, the exam pattern and the previous papers with answers.',
+    te='ఏపీపీఎస్సీ ఫారెస్ట్ బీట్ ఆఫీసర్ నోటిఫికేషన్ (నం. 18/2026): 10 జిల్లాల్లో 23 పోస్టులు; దరఖాస్తులు 16 అక్టోబర్ నుంచి 5 నవంబర్ 2026; వయసు 18–30; అర్హత ఇంటర్మీడియట్; '
+       'పేపర్-1 జనరల్ స్టడీస్ & మెంటల్ ఎబిలిటీ, పేపర్-2 జనరల్ సైన్స్ & జనరల్ మ్యాథమెటిక్స్; నడక పరీక్ష. 2025–26 పాత ప్రశ్నాపత్రాలు సమాధానాలతో ఇక్కడ.',
+    pdf='https://psc.ap.gov.in/Documents/NotificationDocuments/FBODetailedNotification_182026.pdf',
+    pdfname='APPSC Notification No. 18/2026 (Forest Beat Officer, A.P. Forest Subordinate Service), 16 October 2026, psc.ap.gov.in',
+    more_src=[('https://psc.ap.gov.in/Documents/NotificationDocuments/Forest_Beat_Officer_182026.pdf', 'APPSC brief notification, 15 September 2026'),
+              ('https://psc.ap.gov.in/Documents/NotificationDocuments/FBO_ABO_Notification_14072025.pdf', 'APPSC Notification No. 06/2025 (Forest Beat Officer and Assistant Beat Officer)')],
+    related=[],
+    sections=[
+      ('Posts by district (Notification 18/2026)', 'table+', (['District', 'Posts'], [
+        ('Alluri Sitharama Raju (Agency)', '3'), ('Anakapalli', '1'), ('Eluru (Agency)', '2'), ('Prakasam', '2'), ('Nellore', '1'), ('Nandyal', '4'), ('Tirupati', '3'),
+        ('Annamayya', '2'), ('Y.S.R. Kadapa', '3'), ('Chittoor', '2'), ('Total', '23 (pay ₹25,220 – 80,910)')])),
+      ('Key facts', 'table', [
+        ('Notification', 'No. 18/2026, dated 16 October 2026 (brief notification 15 September 2026); general recruitment; district-wide posts'),
+        ('Online applications', '16 October to 5 November 2026, up to 11.59 pm, at psc.ap.gov.in (after One Time Profile Registration)'),
+        ('Age', '18 to 30 years as on 1 July 2026, with the usual relaxations'),
+        ('Qualification', 'Intermediate examination or its equivalent'),
+        ('Physical standards', 'Men: height 163 cm, chest 84 cm (5 cm expansion); women: height 150 cm, chest 79 cm (5 cm expansion); relaxations for STs and the listed hill communities; normal eyesight'),
+        ('Walking test', 'Men 25 km and women 16 km in 4 hours (qualifying), plus a medical examination'),
+        ('Fee', '₹250 application processing fee + ₹80 examination fee; exemptions from the exam fee as in the notification'),
+        ('Selection', 'Written examination; date to be announced; then the walking test and medical examination')]),
+      ('Written examination', 'table+', (['Paper', 'Subject', 'Questions · time · marks'], [
+        ('Qualifying', 'Essay in English, Telugu or Urdu (descriptive)', '1 · 45 minutes · 50'),
+        ('Paper I', 'General Studies & Mental Ability', '100 · 100 minutes · 100'),
+        ('Paper II', 'General Science & General Mathematics (SSC standard)', '100 · 100 minutes · 100')])),
+      ('', 'note', 'A third of a mark is deducted for each wrong answer. In the last recruitment (Notification 06/2025, Forest Beat Officer and Assistant Beat Officer) APPSC '
+                   'first held a Screening Test on 7 September 2025, then the Main Examination on 9 and 10 February 2026; these papers are on this site with APPSC\'s answers.'),
+    ],
+    faqs=[
+      ('How many posts are in APPSC Forest Beat Officer 2026?', '23 Forest Beat Officer posts in the A.P. Forest Subordinate Service, district-wide in 10 districts (Notification 18/2026).'),
+      ('What is the qualification for APPSC FBO?', 'A pass in the Intermediate examination or its equivalent, with the physical standards and a walking test.'),
+      ('What is the APPSC FBO exam pattern?', 'A qualifying essay, then Paper I General Studies & Mental Ability and Paper II General Science & General Mathematics, each of 100 questions and 100 marks.'),
+      ('When is the APPSC FBO exam?', 'APPSC will announce the exam date; applications closed on 5 November 2026.'),
+      ('Where can I practise APPSC FBO previous papers?', "On Learn with Anil: the 2025 Screening Test and the 2026 Main Examination papers, with APPSC's answers and explanations in Telugu and English."),
+    ])
+ASOF_PAGE['appsc-fbo-notification-2026.html'] = '6 December 2026'
+
 NEW['mpsc-group-c-notification-2026.html'] = dict(   # Anil, 15 Nov 2026: MPSC Group C (apply till 27 November; prelims 24 January 2027); facts from MPSC's own PDFs (in Marathi), read on 16 Nov 2026
     exam='mpsc-group-c', board='MPSC', site='mpsc.gov.in', crumb='MPSC Group C Notification 2026', faq_asof='16 November 2026',
     title='MPSC Group C Notification 2026: 16,717 Posts, Apply 13–27 November, Prelims 24 January 2027, Pattern & Previous Papers | Learn with Anil',

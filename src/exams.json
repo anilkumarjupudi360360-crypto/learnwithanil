@@ -274,7 +274,8 @@
    "cat": "ap",
    "b": "APPSC",
    "t": "FBO",
-   "n": "Forest Beat Officer"
+   "n": "Forest Beat Officer",
+   "live": "appsc-forest-beat-officer/"
   },
   {
    "id": "appsc-fro",
@@ -289,7 +290,8 @@
    "cat": "ap",
    "b": "APPSC",
    "t": "FSO",
-   "n": "Forest Section Officer"
+   "n": "Forest Section Officer",
+   "live": "appsc-forest-section-officer/"
   },
   {
    "id": "appsc-amvi",

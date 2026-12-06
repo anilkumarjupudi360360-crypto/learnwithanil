@@ -619,6 +619,32 @@
    "pages": 39
   }
  },
+ "appsc-fbo": {
+  "fb25": {
+   "bytes": 31303142,
+   "file": "appsc-fbo-fb25-83d320af8f.bin",
+   "key": "bk-appsc-fbo-fb25",
+   "name": "LearnWithAnil-APPSC-FBO-Screening-Test-2025-Question-Paper.pdf",
+   "orig": 2,
+   "pages": 48
+  },
+  "fbm26a": {
+   "bytes": 17261860,
+   "file": "appsc-fbo-fbm26a-30e8cdb3be.bin",
+   "key": "bk-appsc-fbo-fbm26a",
+   "name": "LearnWithAnil-APPSC-FBO-Mains-2026-Paper-1-General-Studies-Mental-Ability-Question-Paper.pdf",
+   "orig": 2,
+   "pages": 32
+  },
+  "fbm26c": {
+   "bytes": 18815334,
+   "file": "appsc-fbo-fbm26c-23301effa5.bin",
+   "key": "bk-appsc-fbo-fbm26c",
+   "name": "LearnWithAnil-APPSC-FBO-Mains-2026-General-Science-General-Mathematics-Question-Paper.pdf",
+   "orig": 2,
+   "pages": 32
+  }
+ },
  "appsc-fro": {
   "f2020a": {
    "bytes": 472334,
@@ -684,6 +710,40 @@
    "mock": "bk-nlmk-1b",
    "name": "LearnWithAnil-Nallamala-FRO-Mock-1-General-Forestry-II-Mock-Test.pdf",
    "pages": 31
+  }
+ },
+ "appsc-fso": {
+  "fm26a": {
+   "bytes": 5844783,
+   "file": "appsc-fso-fm26a-e077ddd3f6.bin",
+   "key": "bk-appsc-fso-fm26a",
+   "name": "LearnWithAnil-APPSC-FSO-Mains-2026-Paper-1-General-Studies-Mental-Ability-Question-Paper.pdf",
+   "orig": 2,
+   "pages": 40
+  },
+  "fm26b": {
+   "bytes": 5731015,
+   "file": "appsc-fso-fm26b-994c9b9299.bin",
+   "key": "bk-appsc-fso-fm26b",
+   "name": "LearnWithAnil-APPSC-FSO-Mains-2026-Paper-2-Mathematics-Question-Paper.pdf",
+   "orig": 2,
+   "pages": 48
+  },
+  "fm26c": {
+   "bytes": 12933524,
+   "file": "appsc-fso-fm26c-19f841bd7f.bin",
+   "key": "bk-appsc-fso-fm26c",
+   "name": "LearnWithAnil-APPSC-FSO-Mains-2026-Paper-3-General-Forestry-Question-Paper.pdf",
+   "orig": 2,
+   "pages": 24
+  },
+  "fs25": {
+   "bytes": 21820461,
+   "file": "appsc-fso-fs25-f6907fb95e.bin",
+   "key": "bk-appsc-fso-fs25",
+   "name": "LearnWithAnil-APPSC-FSO-Screening-Test-2025-Question-Paper.pdf",
+   "orig": 2,
+   "pages": 32
   }
  },
  "appsc-group-1": {
