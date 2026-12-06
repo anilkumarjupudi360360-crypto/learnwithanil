@@ -2900,6 +2900,7 @@ function vJoin(){
         <label>Phone number<input name="phone" type="tel" inputmode="tel" autocomplete="tel" required maxlength="16" placeholder="10-digit mobile number" value="${esc(dv.phone||"")}"></label>
         <label>Email<input name="email" type="email" autocomplete="email" required maxlength="120" value="${esc(dv.email||"")}"></label>
         <label>District / City<input name="district" autocomplete="address-level2" required maxlength="60" value="${esc(dv.district||"")}"></label>
+        ${!fresh && ST.session ? `<label ${UI.jNeedPay ? "" : "hidden"} id="joinPayLbl">Payment ID (from your payment SMS or email)<input name="payment" maxlength="40" placeholder="MOJO… or LWA…" autocapitalize="characters"></label>` : ""}
       </div>
       <label><span>Anything you need help with? <span class="muted" style="font-weight:500">(optional)</span></span><textarea name="help" rows="3" maxlength="600" placeholder="For example: I find AP Economy hard to revise. How should I plan it?">${esc(dv.help||"")}</textarea></label>
       <label class="consent"><input type="checkbox" name="ok" ${s.name || (fresh && UI.draft) ?"checked":""}> <span>I agree to share these details and my test scores with Learn with Anil. They are not shown publicly.</span></label>
@@ -3567,6 +3568,23 @@ document.addEventListener("submit", async e=>{
   if(btn){ btn.disabled = true; btn.textContent = otp ? "Sending the code…" : "Saving…"; }
   try{
     if(otp){ const m = await otpStart({name, phone, email, district, help}); if(m && box.isConnected){ box.textContent = m; box.hidden = false; } }
+    else if(ST.session && ST.name && PAYC && PAYC.api && (phone!==ST.phone || name!==ST.name || district!==ST.district)){
+      /* Anil, 6 Dec 2026 ("while again login....she has to change her previous registered number to new"): a logged-in student's
+         new number under "Edit details" was saved only on the device; the account kept the old one, so the next login brought
+         it back and passes were checked on the old number. Now the account is changed first (same checks as the Google phone
+         step: a number linked to another account is refused, a number with a pass bought by another email needs the payment ID). */
+      const pay = f.elements.payment ? (f.elements.payment.value||"").trim() : "";
+      let r = null; try{ r = await payCall({action:"setphone", exam:PAYC.exam, phone, name, district, payment: pay}); }catch(_){}
+      if(!r || !r.ok){
+        const m = (r && r.relogin) ? "Your login on this device has ended. Please log in again (My account), then change the number." : (r && r.error) || "Could not save. Please check your internet and try again.";
+        if(r && r.needPayment){ UI.jNeedPay = true; const l = $("#joinPayLbl"); if(l) l.hidden = false; }
+        if(box.isConnected){ box.textContent = m; box.hidden = false; box.scrollIntoView({block:"nearest"}); }
+      } else {
+        UI.jNeedPay = false;
+        if(r.passes) setPasses(r.passes);
+        await finishJoin({name, phone, email, district, help}, "form");
+      }
+    }
     else await finishJoin({name, phone, email, district, help}, "form");
   } finally {
     joinBusy = false;

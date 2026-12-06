@@ -18,6 +18,8 @@ async def main():
         paid = dict(pyq='2027-11-02', paid=True, mock='2027-11-02') if st['claimed'] else {}
         a = b['action']
         if a == 'glogin': st['sessions'] += 1; r = dict(ok=True, session='a' * 64, account=acc)
+        elif a == 'setphone' and b['phone'] == '9000000001': r = dict(ok=False, error='This number is already linked to another Google account.')
+        elif a == 'setphone' and b['phone'] == '9000000002' and not b.get('payment'): r = dict(ok=False, needPayment=True, error='This number has a PYQ Pass bought with another email. Enter the payment ID.')
         elif a == 'setphone': st['phone'] = b['phone']; acc['phone'] = b['phone']; acc['district'] = b.get('district', ''); r = dict(ok=True, account=acc, passes=paid)
         elif a == 'passes': r = dict(ok=True, passes=paid)
         elif a == 'me': r = dict(ok=True, account=acc, passes=paid, devices=[dict(id='x1', name='Android phone · Chrome', since='2026-11-02', seen='2026-11-02', current=True), dict(id='x2', name='Windows computer · Chrome', since='2026-10-30', seen='', current=False)], payments=[])
@@ -55,9 +57,23 @@ async def main():
         await pg.goto(base + '/appsc-group-1/'); await pg.wait_for_timeout(1000)
         check((await pg.text_content('#navAcct')).strip() == 'My account', 'still logged in on another exam (no second login)')
         check(any(a == 'passes' and s for a, s in st['calls']), 'pass checks send the session')
+        # Anil, 6 Dec 2026: a logged-in student changes her number under Edit details -> the account changes too
+        st['setcalls'] = []
+        await pg.goto(base + '/appsc-group-1/join/'); await pg.wait_for_timeout(1000)
+        await pg.fill('#joinForm input[name=phone]', '9000000001'); await pg.click('#joinForm button[type=submit]'); await pg.wait_for_timeout(800)
+        check('another Google account' in (await pg.text_content('#joinErr')) and st['phone'] == '9959346357', 'Edit details: a number linked to another account is refused, old number kept')
+        await pg.fill('#joinForm input[name=phone]', '9000000002'); await pg.click('#joinForm button[type=submit]'); await pg.wait_for_timeout(800)
+        check(await pg.is_visible('#joinForm input[name=payment]') and st['phone'] == '9959346357', 'Edit details: a number with another email\'s pass asks for the payment ID')
+        await pg.fill('#joinForm input[name=phone]', '9876543210'); await pg.click('#joinForm button[type=submit]'); await pg.wait_for_timeout(1200)
+        stv = json.loads(await pg.evaluate("localStorage.getItem('lwa-appsc-g2-student-v1')"))
+        check(st['phone'] == '9876543210' and stv.get('phone') == '9876543210', 'Edit details: new number saved to the account and the device')
         await pg.goto(base + '/appsc-group-1/account/'); await pg.wait_for_timeout(1000)
         await pg.click('[data-act=logoutme]'); await pg.wait_for_timeout(800)
         check(await pg.eval_on_selector('#navAcct', 'a => !a.hidden') and (await pg.text_content('#navAcct')).strip() == 'Login', 'log out of this device')
+        await pg.goto(base + '/appsc-group-1/account/'); await pg.wait_for_timeout(1000)
+        await pg.click('.gfake'); await pg.wait_for_timeout(1500)
+        stv = json.loads(await pg.evaluate("localStorage.getItem('lwa-appsc-g2-student-v1')"))
+        check(stv.get('phone') == '9876543210', 'logging in again brings the new number, not the old one')
         check(not perr, 'no page errors: ' + '; '.join(perr[:3]))
         await br.close()
     srv.shutdown()
