@@ -1766,6 +1766,14 @@
    "name": "LearnWithAnil-Konark-ASO-Test-1-Paper-I-Mock-Test.pdf",
    "pages": 16
   },
+  "oasmk10": {
+   "bytes": 412076,
+   "file": "opsc-aso-oasmk10-56c89e5f8f.bin",
+   "key": "bk-opsc-aso-oasmk10",
+   "mock": "bk-oasmk-10",
+   "name": "LearnWithAnil-Konark-ASO-Test-10-Paper-I-Mock-Test.pdf",
+   "pages": 25
+  },
   "oasmk11": {
    "bytes": 580578,
    "file": "opsc-aso-oasmk11-0a9ad91789.bin",
@@ -1773,6 +1781,14 @@
    "mock": "bk-oasmk-11",
    "name": "LearnWithAnil-Konark-ASO-Test-11-Paper-II-Mock-Test.pdf",
    "pages": 21
+  },
+  "oasmk12": {
+   "bytes": 1147665,
+   "file": "opsc-aso-oasmk12-11b9aa628c.bin",
+   "key": "bk-opsc-aso-oasmk12",
+   "mock": "bk-oasmk-12",
+   "name": "LearnWithAnil-Konark-ASO-Test-12-Paper-III-Mock-Test.pdf",
+   "pages": 43
   },
   "oasmk2": {
    "bytes": 370885,
