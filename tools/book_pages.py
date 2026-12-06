@@ -21,6 +21,7 @@ SLUGS = {
     'kpsy-en': 'educational-psychology-karnataka-teacher-recruitment-gpstr-book',
     'kpsy-kn': 'educational-psychology-karnataka-teacher-recruitment-gpstr-book-kannada',
     'khve-en': 'health-value-education-karnataka-teacher-recruitment-gpstr-book',
+    'kgkca-en': 'gk-current-affairs-karnataka-teacher-recruitment-gpstr-cst-book',
     'khve-kn': 'health-value-education-karnataka-teacher-recruitment-gpstr-book-kannada',
     'ma-en': 'mental-ability-appsc-group-1-group-2-book',
     'g1pa-en': 'public-administration-governance-appsc-group-1-mains-book',
