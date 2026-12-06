@@ -375,6 +375,18 @@ NDA_PAPERS = [
        blurb='General Ability Test: Part A English and Part B General Knowledge: physics, chemistry, biology, history, geography, polity and current events (150 questions, 600 marks).'),
 ]
 
+# Anil, 6 Dec 2026 (screenshot of the NDA (I) 2025 GAT page): the four NDA papers of a year (and the six CDS ones) all had the same title and
+# heading ("UPSC NDA 2025 question paper with answers"), and the Hindi line under it named the CAPF exam. Each paper now has its own search
+# name (sitting + paper, as students type it: "nda 1 2025 gat question paper") and its own Hindi line.
+_DEF_HI = {'GAT': 'सामान्य योग्यता परीक्षा', 'Maths': 'गणित', 'English': 'अंग्रेज़ी', 'GK': 'सामान्य ज्ञान'}
+for _p in CDS_PAPERS + NDA_PAPERS:
+    _m = re.match(r'(CDS|NDA) (II|I) (\d{4}) · (\w+)$', _p['short'])
+    if not _m: continue
+    _ex, _sit, _yr, _pap = _m.groups()
+    _p.setdefault('kwname', f'UPSC {_ex} {2 if _sit == "II" else 1} {_yr} {_pap}')
+    _p.setdefault('hi_kw', ('यूपीएससी एनडीए और एनए' if _ex == 'NDA' else 'यूपीएससी सीडीएस') + f' ({_sit}) {_yr} '
+                  + ('प्रारंभिक गणित' if _ex == 'CDS' and _pap == 'Maths' else _DEF_HI.get(_pap, _pap)) + ' प्रश्न पत्र, उत्तर सहित')
+
 NDA_SUBJECTS = [
   ('alg' , 'Algebra', 'algebra', ['Sets, Relations & Functions', 'Complex Numbers', 'Quadratic Equations & Inequalities', 'Sequences & Series', 'Binomial Theorem', 'Permutations & Combinations', 'Binary Numbers & Logarithms']),
   ('mat' , 'Matrices & Determinants', 'matrices-determinants', ['Matrices', 'Determinants']),
@@ -2850,7 +2862,7 @@ def load_exam(conf):
         if nown:
             if nown == len(qs): pp['fmt'], pp['own'] = 'mcq', 1   # four options now (ours + APPSC's answer); still All-in-One Pass only
             else: print(f'  ! {conf["short"]} {p["id"]}: options for {nown} of {len(qs)} questions only; paper stays quick-recall')
-        for k in ('key', 'alt', 'te_paper', 'hi_paper', 'kn_paper', 'mr_paper', 'gu_paper', 'or_paper', 'bn_paper', 'en_only', 'held_line', 'page_title', 'page_desc', 'or_kw', 'kwname', 'mins', 'nokey', 'alabel', 'nsub', 'nbook', 'nch'):
+        for k in ('key', 'alt', 'te_paper', 'hi_paper', 'kn_paper', 'mr_paper', 'gu_paper', 'or_paper', 'bn_paper', 'en_only', 'held_line', 'page_title', 'page_desc', 'or_kw', 'hi_kw', 'kwname', 'mins', 'nokey', 'alabel', 'nsub', 'nbook', 'nch'):
             if p.get(k): pp[k] = p[k]
         pp['pdf'] = pdf_href(conf, p) if PUBLIC_PDFS else ''
         alt = paper_alt(conf, p)
@@ -5284,7 +5296,7 @@ def paper_alt(conf, p):
     if p.get('alt'): return '' if p['alt'] in p.get('kwname', '') else p['alt']   # AMVI: the name already says it
     if p['stage'].startswith('Screening'): return 'Screening Test'
     if p['stage'].startswith('Preliminary'): return 'Preliminary Written Test'
-    if conf['board'] == 'UPSC': return 'General Ability and Intelligence'
+    if conf['board'] == 'UPSC': return 'General Ability and Intelligence' if conf['id'] == 'upsc-capf' else ''   # CAPF's Paper I only (NDA Maths had been called that too)
     if conf['short'] == 'Group-I': return 'General Studies' if paper_no(p) == '1' else 'General Aptitude'
     return ''
 
@@ -5309,6 +5321,7 @@ def paper_kw_l2(conf, p):
     if conf.get('mr_name'):
         return f'{conf["mr_name"]} {p.get("mr_paper", "")} {p["year"]} प्रश्नपत्रिका उत्तरांसह'.replace('  ', ' ')
     if p.get('or_kw'): return p['or_kw']
+    if p.get('hi_kw'): return p['hi_kw']
     if conf.get('or_name'):
         return f'{conf["or_name"]} {p.get("or_paper", "")} {p["year"]} ପ୍ରଶ୍ନପତ୍ର ଉତ୍ତର ସହିତ'.replace('  ', ' ')
     if conf.get('gu_name'):
@@ -5319,6 +5332,7 @@ def paper_kw_l2(conf, p):
         g = 'గ్రూప్ 2' if conf['short'] == 'Group-II' else 'గ్రూప్ 1'
         stage = 'ప్రిలిమ్స్' if p['stage'].startswith(('Screening', 'Prelims')) else 'మెయిన్స్'
         return f'APPSC {g} {stage} {p["year"]}' + (f' పేపర్-{n}' if n else '') + ' ప్రశ్నపత్రం సమాధానాలతో'
+    if conf['id'] != 'upsc-capf': return ''   # (6 Dec 2026) NDA, CDS, JKSSB and Meghalaya pages had been getting this CAPF line
     return f'यूपीएससी सीएपीएफ (असिस्टेंट कमांडेंट) {p["year"]}' + (f' पेपर-{n}' if n else '') + ' प्रश्न पत्र, उत्तर कुंजी सहित'
 
 
@@ -5364,6 +5378,8 @@ def subject_l2_line(conf, s):
         g = 'గ్రూప్ 2' if conf['short'] == 'Group-II' else 'గ్రూప్ 1'
         return f'APPSC {g} {name} ప్రాక్టీస్ బిట్స్ — మునుపటి సంవత్సరం ప్రశ్నలు, సమాధానాలు, వివరణలతో.'
     if conf.get('hi_name'): return f'{conf["hi_name"]} {name} — पिछले वर्षों के प्रश्न, उत्तर और व्याख्या सहित।'
+    if conf['id'] in ('upsc-nda', 'upsc-cds'): return f'{"यूपीएससी एनडीए" if conf["id"] == "upsc-nda" else "यूपीएससी सीडीएस"} {name} — पिछले वर्षों के प्रश्न, उत्तर और व्याख्या सहित।'
+    if conf['id'] != 'upsc-capf': return ''   # (6 Dec 2026) not the CAPF line on other exams' subject pages
     return f'सीएपीएफ (एसी) {name} — पिछले वर्षों के प्रश्न, उत्तर और व्याख्या सहित।'
 
 
@@ -6795,8 +6811,7 @@ table.mtab tr.msoon td{color:var(--muted);background:var(--surface-2,#f1f5f9)}
 @media (prefers-color-scheme:dark){:root{--bg:#0A1020;--surface:#111A2E;--ink:#E5ECF8;--muted:#9AA8C3;--line:#26334F;--accent:#6F95FF;--accent-soft:#1A2A52;--accent-text:#9DB7FF;--band:#0F1F4E;--band-ink:#EEF3FF;--good:#41C080;--good-soft:#123426;color-scheme:dark}}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 a{color:var(--accent-text)}.wrap{max-width:860px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
-header{background:var(--band);color:var(--band-ink)}header .wrap{padding-block:14px;display:flex;overflow-wrap:anywhere;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center}
-header a{color:var(--band-ink);text-decoration:none;font-weight:700}header .hr{display:inline-flex;align-items:center;gap:12px;flex-wrap:wrap}header a.hsub{background:linear-gradient(135deg,#f59e0b,#f97316);color:#1f1300;padding:6px 12px;border-radius:999px;font-weight:800;font-size:14px;white-space:nowrap}header a.hsub[hidden]{display:none}h1,h2{font-family:Archivo,"Arial Narrow",system-ui,sans-serif;line-height:1.2;text-wrap:balance}
+h1,h2{font-family:Archivo,"Arial Narrow",system-ui,sans-serif;line-height:1.2;text-wrap:balance}
 h1{font-size:clamp(26px,4vw,36px);margin:28px 0 8px}h2{font-size:22px;margin:32px 0 10px}.lede{color:var(--muted);max-width:65ch}
 .cta{display:inline-block;background:var(--accent);color:#fff;padding:10px 16px;border-radius:10px;font-weight:700;text-decoration:none;margin:8px 8px 0 0}
 .cta.alt{background:transparent;color:var(--accent-text);border:1.5px solid var(--line)}
@@ -6841,11 +6856,183 @@ ol.clist li{border:1px solid var(--line);border-radius:12px;padding:12px 14px;ba
 .fgrid:has(> a:only-child){grid-template-columns:1fr}
 .fgrid a{display:block;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px;text-decoration:none;color:var(--ink)}
 .fgrid b{display:block;font-size:17px;margin-bottom:2px}.fgrid span{color:var(--muted);font-size:15px}
+/* Page shell (Anil, 6 Dec 2026: "very poor and students cannot go back to home page"): the app's top bar with the logo and menu,
+   a breadcrumb, and a photo band at the top of every page; the paper pages get facts, a subject chart, a question finder and a side column. */
+.tb{background:var(--surface);border-bottom:1px solid var(--line);position:relative;z-index:30}
+@media (min-width:761px){.tb{position:sticky;top:0}html{scroll-padding-top:78px}}
+.tb .wrap{max-width:1160px;display:flex;align-items:center;gap:6px 18px;flex-wrap:wrap;min-height:62px;padding-block:8px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);flex-shrink:0}
+.bm{width:36px;height:36px;border-radius:50%;border:2.5px solid var(--accent);display:grid;place-items:center;font:800 14px/1 Archivo,system-ui,sans-serif;color:var(--accent-text);background:var(--accent-soft);letter-spacing:-.02em}
+.bt{display:flex;flex-direction:column;line-height:1.1}.bt b{font:800 18px/1.15 Archivo,system-ui,sans-serif;letter-spacing:-.01em}
+.bt span{font:500 10.5px/1.4 "IBM Plex Mono",ui-monospace,monospace;color:var(--muted);letter-spacing:.06em;text-transform:uppercase}
+.tbn{display:flex;gap:2px;flex:1;min-width:0;overflow-x:auto;scrollbar-width:none;justify-content:flex-end}.tbn::-webkit-scrollbar{display:none}
+.tbn a{white-space:nowrap;text-decoration:none;color:var(--muted);font-weight:600;font-size:15px;padding:7px 10px;border-radius:8px}
+.tbn a:hover{color:var(--ink);background:var(--bg)}.tbn a[aria-current]{color:var(--accent-text);background:var(--accent-soft)}
+a.hsub{background:linear-gradient(135deg,#f59e0b,#f97316);color:#1f1300;padding:7px 14px;border-radius:999px;font-weight:800;font-size:14px;white-space:nowrap;text-decoration:none}a.hsub[hidden]{display:none}
+@media (max-width:760px){.tb .wrap{gap:2px 10px;min-height:0}.tbn{order:3;flex-basis:100%;justify-content:flex-start;margin:0 -8px}.tbn a{font-size:14.5px;padding:6px 8px}a.hsub{margin-left:auto;padding:6px 12px;font-size:13.5px}.bt b{font-size:16.5px}.bm{width:32px;height:32px;font-size:12.5px}}
+.wrap.wide{max-width:1160px}
+.sh{position:relative;background:linear-gradient(120deg,#0A1B57 0%,#0C2266 55%,#17399B 100%);color:#EEF3FF;overflow:hidden}
+.sh::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 88% 15%,rgba(111,149,255,.32),transparent 45%);pointer-events:none}
+.sh.ph{background:linear-gradient(90deg,rgba(9,22,72,.97) 0%,rgba(9,22,72,.9) 45%,rgba(9,22,72,.62) 78%,rgba(9,22,72,.45) 100%),var(--ph) center/cover no-repeat,#0C2266}.sh.ph::before{display:none}
+.sh .wrap{position:relative;padding-block:16px 30px}
+.crumbs{display:flex;flex-wrap:wrap;align-items:center;gap:2px 8px;font-size:14px;color:#AFC1EE;margin:0 0 14px}
+.crumbs a{color:#DCE5FF;text-decoration:none;font-weight:600}.crumbs a:hover{text-decoration:underline}.crumbs .sep{opacity:.55}
+.crumbs [aria-current]{max-width:42ch;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sh .ey{font:500 12.5px/1.4 "IBM Plex Mono",ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;color:#AFC1EE;margin:0 0 6px}
+.sh h1{color:#fff;margin:0 0 10px;font-size:clamp(26px,4.2vw,40px);max-width:28ch}
+.sh .lede{color:#D3DDF7;margin:0;max-width:68ch}.sh p[lang]{color:#E3EAFF;margin:8px 0 0!important}
+.sh .cta{margin:0;background:#fff;color:#0C2266;padding:11px 18px;border-radius:12px;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.sh .cta.alt{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.45);box-shadow:none}.sh .cta.alt:hover{background:rgba(255,255,255,.1)}
+.sh .hx{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}@media (max-width:560px){.sh .hx .cta{flex:1 1 100%;text-align:center}}.sh .passon{margin:16px 0 0;max-width:72ch}
+.sh-cr{position:absolute;right:10px;bottom:6px;margin:0;font-size:11px;color:#9FB2E6}.sh-cr a{color:#C9D6FA}
+@media (max-width:760px){.sh.ph{background:linear-gradient(180deg,rgba(9,22,72,.5) 0,rgba(9,22,72,.93) 170px,rgba(9,22,72,.97) 100%),var(--ph) center top/auto 220px no-repeat,#0C2266}.sh .wrap{padding-block:12px 22px}.sh-cr{position:static;padding:0 14px 8px;text-align:right}.crumbs{font-size:13px}.crumbs [aria-current]{max-width:24ch}}
+main.wrap{padding-top:6px}
+.pf{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 0;padding:0;list-style:none}
+.pf li{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.18);border-radius:10px;padding:6px 12px;line-height:1.3}
+.pf small{display:block;font:500 10.5px/1.5 "IBM Plex Mono",ui-monospace,monospace;letter-spacing:.07em;text-transform:uppercase;color:#AFC1EE}.pf b{font-size:15.5px;color:#fff}
+.pgrid{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:28px;align-items:start;margin-top:24px}
+.pside{align-self:stretch;display:flex;flex-direction:column;gap:14px}.pside .side-cta{position:sticky;top:80px}
+@media (max-width:960px){.pgrid{grid-template-columns:minmax(0,1fr)}.pside .side-cta{position:static}}
+.cta .lk{margin-right:5px}
+.pcard{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px 20px;margin:0 0 16px}.pside .pcard{margin:0}
+.pcard h2{margin:0 0 8px;font-size:21px}.pcard h3{margin:0 0 10px;font:800 16.5px/1.3 Archivo,system-ui,sans-serif}.pcard>p{margin:0 0 12px}
+.sbars{display:flex;flex-direction:column;gap:6px;margin-top:6px}
+.sbars a{display:grid;grid-template-columns:minmax(120px,210px) minmax(0,1fr) 40px;align-items:center;gap:12px;text-decoration:none;color:var(--ink);font-weight:600;font-size:15px;padding:3px 0}
+.sbars a:hover .sbn{color:var(--accent-text);text-decoration:underline}
+.sbb{height:10px;border-radius:999px;background:var(--accent-soft);overflow:hidden}.sbb i{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,var(--accent),#5B86F5)}
+.sbc{font:600 14px/1 "IBM Plex Mono",ui-monospace,monospace;color:var(--muted);text-align:right}
+@media (max-width:520px){.sbars a{grid-template-columns:minmax(0,1fr) 34px;gap:4px 10px}.sbb{grid-column:1/-1;grid-row:2}}
+.pfree{display:grid;grid-template-columns:1fr 1fr;padding:0;overflow:hidden}.pfree>div{padding:18px 20px}
+.pfree .pp{background:linear-gradient(160deg,var(--accent-soft),var(--surface) 75%);border-left:1px solid var(--line)}.pfree .cta{margin:4px 0 0}
+@media (max-width:640px){.pfree{grid-template-columns:1fr}.pfree .pp{border-left:0;border-top:1px solid var(--line)}}
+ul.ticks{list-style:none;padding:0;margin:0 0 12px;display:flex;flex-direction:column;gap:6px;font-size:15.5px}
+ul.ticks li{padding-left:26px;position:relative}ul.ticks li::before{content:"✓";position:absolute;left:2px;top:0;color:var(--good);font-weight:800}.pfree .pp ul.ticks li::before{color:var(--accent-text)}
+.qnav{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:14px 18px;margin:0 0 16px;scroll-margin-top:84px}
+.qnav>summary{cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:10px;font:800 16.5px/1.3 Archivo,system-ui,sans-serif;color:var(--ink)}
+.qnav>summary::-webkit-details-marker{display:none}.qnav>summary span{font:600 14px/1.3 "Source Sans 3",system-ui,sans-serif;color:var(--accent-text)}
+.qnav[open]>summary span::after{content:" ▲"}.qnav:not([open])>summary span::after{content:" ▼"}
+.qgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(40px,1fr));gap:6px;margin-top:12px}
+.qgrid a{display:grid;place-items:center;height:34px;border-radius:8px;border:1px solid var(--line);background:var(--bg);text-decoration:none;color:var(--ink);font:600 13.5px/1 "IBM Plex Mono",ui-monospace,monospace}
+.qgrid a:hover{border-color:var(--accent);color:var(--accent-text)}.qgrid a.fx{background:var(--good-soft);border-color:var(--good);color:var(--good)}
+.qleg{font-size:13.5px;color:var(--muted);margin:10px 0 0}.qleg i{display:inline-block;width:12px;height:12px;border-radius:3px;background:var(--good-soft);border:1px solid var(--good);vertical-align:-1px;margin-right:4px}
+.qhd{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;margin:26px 0 12px}.qhd h2{margin:0}
+.qv{display:inline-flex;border:1.5px solid var(--line);border-radius:999px;padding:2px;background:var(--surface)}
+.qv button{border:0;background:none;font:inherit;font-weight:700;font-size:13.5px;color:var(--muted);padding:5px 12px;border-radius:999px;cursor:pointer;line-height:1.3}
+.qv button[aria-pressed="true"]{background:var(--accent);color:#fff}
+html[data-qv="en"] .q .te{display:none}html[data-qv="l2"] .q:has(.te) .en{display:none}
+ol.qs{gap:16px}.q{border-radius:14px;padding:18px 20px;box-shadow:0 1px 2px rgba(13,24,48,.05);scroll-margin-top:84px}
+.q .meta{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;font:14px/1.4 "Source Sans 3",system-ui,sans-serif;margin-bottom:10px}
+.q .qn{display:inline-block;background:var(--accent);color:#fff;font:700 13px/1 "IBM Plex Mono",ui-monospace,monospace;padding:6px 11px;border-radius:999px;text-decoration:none}a.qn:hover{filter:brightness(1.12)}
+.q ol:not(.sopts){list-style:none;counter-reset:o;padding:0;margin:6px 0 10px;display:grid;gap:8px}
+.q ol:not(.sopts)>li{counter-increment:o;position:relative;padding:8px 12px 8px 46px;border:1px solid var(--line);border-radius:10px;background:var(--bg);min-height:42px}
+.q ol:not(.sopts)>li::before{content:counter(o);position:absolute;left:10px;top:8px;width:24px;height:24px;border-radius:50%;border:1.5px solid var(--line);background:var(--surface);display:grid;place-items:center;font:700 12.5px/1 "IBM Plex Mono",ui-monospace,monospace;color:var(--muted)}
+.q .te{background:var(--bg);border-left:3px solid var(--accent);border-radius:0 10px 10px 0;padding:10px 14px;margin:10px 0 4px}.q .te ol:not(.sopts)>li{background:var(--surface)}
+.q details{margin-top:12px}
+.q details>summary{display:inline-flex;align-items:center;gap:9px;list-style:none;padding:7px 16px;border-radius:999px;border:1.5px solid var(--accent);background:var(--surface);font-size:15px}
+.q details>summary::-webkit-details-marker{display:none}
+.q details>summary::before{content:"";width:7px;height:7px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(-45deg);margin-left:-2px}
+.q details[open]>summary{background:var(--accent-soft)}.q details[open]>summary::before{transform:rotate(45deg);margin-top:-4px}
+.q .ans{background:var(--good-soft);border-radius:10px;padding:9px 12px;margin:12px 0 6px}
+.lock{border:1px dashed var(--accent);background:var(--accent-soft)}
+.side-cta .cta{display:flex;justify-content:center;margin:0 0 8px;text-align:center}.side-cta .muted{color:var(--muted);font-size:14.5px}
+.plist{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:2px}
+.plist a{display:block;padding:7px 10px;border-radius:8px;text-decoration:none;color:var(--ink);font-size:15px;font-weight:600}
+.plist a:hover{background:var(--bg)}.plist a[aria-current]{background:var(--accent-soft);color:var(--accent-text)}.plist a[aria-current]::after{content:" · you are here";font-weight:400;font-size:13px}
+.pmore{display:inline-block;margin-top:8px;font-weight:700;text-decoration:none}
+.golinks{display:flex;flex-direction:column;gap:8px}.golinks a{display:flex;align-items:center;gap:8px;font-weight:700;text-decoration:none}
+.totop{position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;background:var(--accent);color:#fff;display:grid;place-items:center;text-decoration:none;font-size:20px;box-shadow:0 6px 18px rgba(24,70,199,.35);opacity:0;pointer-events:none;transition:opacity .2s;z-index:40}
+.totop.on{opacity:1;pointer-events:auto}
+.mbar{display:none}
+@media (max-width:760px){.totop{display:none}
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:40;display:flex;align-items:stretch;gap:4px;padding:7px max(8px,env(safe-area-inset-left,0px)) calc(7px + env(safe-area-inset-bottom,0px));background:var(--surface);border-top:1px solid var(--line);box-shadow:0 -6px 20px rgba(13,24,48,.1);transform:translateY(110%);transition:transform .2s}
+.mbar.on{transform:none}
+.mbar>a{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;text-decoration:none;color:var(--muted);font-size:11.5px;font-weight:700;padding:3px 2px;border-radius:10px}
+.mbar svg{width:20px;height:20px}
+.mbar>a.cta{flex:2.2;flex-direction:row;gap:4px;margin:0;padding:10px 8px;font-size:14px;color:#fff;background:var(--accent);border-radius:12px}
+body.has-mbar footer .wrap{padding-bottom:84px}body.has-mbar #lwa-sc{bottom:calc(76px + env(safe-area-inset-bottom,0px))}}
 """
 
 
-def static_page(rel_depth, title, desc, canonical, h1, lede, body_html, crumbs, conf=None, ename=None, at_root=False, foot_text=None, head_all=False, hero=None):
-    top_html = hero or f'<h1>{nw(h1)}</h1>\n<p class="lede">{lede}</p>'   # hero: a page's own branded top (e.g. the TS SI 2026 key page)
+# the label of an exam in the top bar (same as the app's top bar)
+TB_LABEL = {'appsc-group-1': 'APPSC Group-I', 'appsc-group-2': 'APPSC Group-II', 'upsc-epfo': 'UPSC EPFO', 'upsc-capf': 'UPSC CAPF (AC)', 'upsc-cds': 'UPSC CDS',
+            'upsc-nda': 'UPSC NDA', 'upsc-prelims': 'UPSC Prelims', 'upsc-cse': 'UPSC CSE', 'upsc-ifos': 'UPSC IFoS', 'karnataka-police-constable': 'Karnataka Constable'}
+
+
+def static_topbar(conf, head_all, cur=None):
+    """The top bar of every static page (Anil, 6 Dec 2026: students landing on a paper page from ChatGPT or Google could not get back to
+    the exam or the home page): the LA logo (→ all exams), the exam's own menu, and Subscribe."""
+    if conf and not head_all:
+        pb = conf['pb']
+        items = [('/', 'All Exams'), (pb, TB_LABEL.get(conf['id']) or conf.get('short') or conf.get('seo') or conf['name'])]
+        if 'papers' not in conf:   # the Mains-only hubs (UPSC CSE, IFoS, tools/upscmains.py) pass a small conf with their own menu item
+            if conf.get('nav'): items.append((conf['nav'][1], conf['nav'][0].rstrip(' →')))
+        else:
+            if not conf.get('mockonly'):
+                items += [(pb + 'papers/', 'Chapters' if conf.get('ncert') else 'Previous Papers'), (pb + 'practice/', 'Practice')]
+            if not conf.get('ncert'): items.append((pb + 'mock-test.html', 'Mock Tests'))
+    else:
+        pb = '/appsc-group-2/'
+        items = [('/', 'All Exams'), ('/exam-notifications.html', 'Notifications'), ('/study-material.html', 'Study Material'), ('/help.html', 'Help')]
+    nav = ''.join(f'<a href="{h}"{" aria-current=\"page\"" if h == cur else ""}>{esc(t)}</a>' for h, t in items)
+    return (f'<header class="tb"><div class="wrap"><a class="brand" href="/" aria-label="Learn with Anil, all exams"><span class="bm" aria-hidden="true">LA</span>'
+            f'<span class="bt"><b>Learn with Anil</b><span>{"MCQs for every class" if conf and conf.get("ncert") else "PYQs for every exam"}</span></span></a>'
+            f'<nav class="tbn" aria-label="Main">{nav}</nav>'
+            f'<a class="hsub" id="hsub" href="{pb}?buy=pyq" title="One ₹{PAY["pyq_price"]} payment opens every PYQ, mock test and book on the site for 12 months">Subscribe ₹{PAY["pyq_price"]}</a></div></header>')
+
+
+def static_crumbs(crumbs):
+    """The visible breadcrumb (Home › Exam › Page); the same list goes into the page's BreadcrumbList data."""
+    if not crumbs or len(crumbs) < 2: return ''
+    out = []
+    for i, (n, u) in enumerate(crumbs):
+        if i == len(crumbs) - 1: out.append(f'<span aria-current="page">{esc(n)}</span>')
+        else: out.append(f'<a href="{esc(u.replace(SITE_URL, "", 1) or "/")}">{esc(n)}</a>')
+    return '<nav class="crumbs" aria-label="Breadcrumb">' + '<span class="sep" aria-hidden="true">›</span>'.join(out) + '</nav>'
+
+
+def static_hero(conf, crumbs, inner, wide=False, photo=True, passon=''):
+    """The band at the top of a page: the exam's photo (the same as on its home page) behind the breadcrumb, heading and buttons."""
+    ph = exam_photo(conf['id'], 'h') if conf and photo else ''
+    return (f'<section class="sh{" ph" if ph else ""}"' + (f' style="--ph:url({ph})"' if ph else '') + f'><div class="wrap{" wide" if wide else ""}">'
+            + static_crumbs(crumbs) + inner + passon + '</div>'
+            + (f'<p class="sh-cr">{photo_credit(conf["id"])}</p>' if ph else '') + '</section>')
+
+
+PAGE_JS = """(function(){var d=document,h=d.documentElement,K="lwa-qview";
+function setv(v){h.setAttribute("data-qv",v);d.querySelectorAll(".qv button").forEach(function(b){b.setAttribute("aria-pressed",b.getAttribute("data-v")===v?"true":"false")});try{localStorage.setItem(K,v)}catch(e){}}
+try{var s=localStorage.getItem(K);if(s&&d.querySelector('.qv button[data-v="'+s+'"]'))setv(s)}catch(e){}
+d.addEventListener("click",function(e){var b=e.target.closest(".qv button");if(b)setv(b.getAttribute("data-v"));if(e.target.closest("[data-jump]")){var n=d.getElementById("qnav");if(n)n.open=true}});
+var n=d.getElementById("qnav");if(n&&window.matchMedia&&matchMedia("(min-width:961px)").matches)n.open=true;
+var hero=d.querySelector(".sh"),bar=d.querySelector(".mbar"),tp=d.querySelector(".totop");
+function sc(){var on=hero?hero.getBoundingClientRect().bottom<0:scrollY>400;if(bar)bar.classList.toggle("on",on);if(tp)tp.classList.toggle("on",on)}
+addEventListener("scroll",sc,{passive:true});sc()})();"""
+
+
+def lock_rx(conf):
+    """The PYQ buttons that carry a lock (removed by the page's script once the device has a paid All-in-One Pass)."""
+    if conf and conf['id'] in FREE_PYQ:   # free exam: only the PDFs, and the papers that are not free (FREE_PAPERS), carry the lock
+        locked = [p['id'] for p in conf['papers'] if not paper_free(conf['id'], p['id'])]
+        alt = 'pdf=[^"]*' + (''.join(f'|(?:practice|test)={re.escape(x)}(?:&amp;[^"]*)?' for x in locked))
+    else:
+        alt = '(?:sec|practice|test|pdf)=[^"]*'
+    return r'(<a class="(?:cta|mbtn go|mbtn mpdf)[^"]*" href="[^"]*\?(?:' + alt + r')">)'
+
+
+def static_page(rel_depth, title, desc, canonical, h1, lede, body_html, crumbs, conf=None, ename=None, at_root=False, foot_text=None, head_all=False, hero=None,
+                wide=False, eyebrow='', hero_extra='', after_main='', photo=True, nav_cur=None):
+    # hero: a page's own branded top (e.g. the TS SI 2026 key page), kept inside the page under the breadcrumb; every other page gets the
+    # photo band (static_hero) with the breadcrumb, heading, intro and hero_extra (buttons, facts)
+    passon = '<p class="passon" hidden></p>' if PAY.get('on') else ''
+    if PAY.get('on'):   # the Attempt buttons in the photo band and the phone bar carry the lock too (same rule as the page body below)
+        lk = lambda h: re.sub(lock_rx(conf), r'\1<span class="lk" aria-hidden="true">🔒 </span>', h)
+        hero_extra, after_main = lk(hero_extra), lk(after_main)
+    if hero:
+        band = static_hero(conf, crumbs, '', photo=False)
+        top_html = hero + passon
+    else:
+        band = static_hero(conf, crumbs, (f'<p class="ey">{eyebrow}</p>' if eyebrow else '') + f'<h1>{nw(h1)}</h1>\n' + (f'<p class="lede">{lede}</p>' if lede else '') + hero_extra,
+                           wide=wide, photo=photo, passon=passon)
+        top_html = ''
     ename = ename or (conf['name'] if conf else 'APPSC Group-II')
     if conf and 'data-tk="' in body_html: body_html += test_rows_js(conf)   # marks + Resume on the test rows (Anil, 17 Nov 2026)
     rootup = '' if at_root else '../' * (rel_depth + (1 if conf and conf.get('dir') else 0))
@@ -6864,13 +7051,7 @@ def static_page(rel_depth, title, desc, canonical, h1, lede, body_html, crumbs, 
         foot = (f'Questions are from {board}\'s official question paper and answers from {conf["keyshort"]}. Explanations are by '
                 f'Jupudi Anil Kumar, Learn with Anil (Instagram: @{INSTAGRAM}). Not affiliated with {board}.')
     if PAY.get('on'):   # PYQ buttons (old .cta and the test rows' Attempt / PDF buttons) carry a lock; the small script at the end removes it once this device has a paid All-in-One Pass
-        if conf and conf['id'] in FREE_PYQ:   # free exam: only the PDFs, and the papers that are not free (FREE_PAPERS), carry the lock
-            locked = [p['id'] for p in conf['papers'] if not paper_free(conf['id'], p['id'])]
-            alt = 'pdf=[^"]*' + (''.join(f'|(?:practice|test)={re.escape(x)}(?:&amp;[^"]*)?' for x in locked))
-        else:
-            alt = '(?:sec|practice|test|pdf)=[^"]*'
-        body_html = re.sub(r'(<a class="(?:cta|mbtn go|mbtn mpdf)[^"]*" href="[^"]*\?(?:' + alt + r')">)',
-                           r'\1<span class="lk" aria-hidden="true">🔒 </span>', body_html)
+        body_html = re.sub(lock_rx(conf), r'\1<span class="lk" aria-hidden="true">🔒 </span>', body_html)
     ld = {"@context": "https://schema.org", "@type": "WebPage", "name": title, "description": desc, "url": canonical,
           "isPartOf": {"@type": "WebSite", "name": "Learn with Anil", "url": SITE_URL + '/'},
           "author": {"@type": "Person", "name": "Jupudi Anil Kumar"},
@@ -6891,13 +7072,13 @@ def static_page(rel_depth, title, desc, canonical, h1, lede, body_html, crumbs, 
 {ICONS}{ga_tag()}
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
 </head>
-<body>
-<header><div class="wrap"><a href="{pb if conf else '/'}">Learn with Anil · {nw(ename) + (' MCQs' if conf and conf.get('ncert') else ' PYQs') if not head_all else 'PYQs for every exam'}</a><span class="hr"><a href="{'/' if head_all else (conf or {}).get('nav', ('', pb + 'practice/'))[1]}">{'All exams →' if head_all else (conf or {}).get('nav', ('Practise online →', ''))[0]}</a><a class="hsub" id="hsub" href="{pb}?buy=pyq" title="One ₹{PAY["pyq_price"]} payment opens every PYQ, mock test and book on the site for 12 months">Subscribe ₹{PAY["pyq_price"]}</a></span></div></header>
+<body{' class="has-mbar"' if 'class="mbar' in after_main else ''}>
+{static_topbar(conf, head_all, nav_cur)}
 <script>try{{var P=JSON.parse(localStorage.getItem("lwa-passes-v1")||"{{}}").all||{{}};if(P.paid&&P.pyq&&new Date(P.pyq+"T23:59:59+05:30")>=new Date())document.getElementById("hsub").hidden=true;}}catch(e){{}}</script>
-<main class="wrap">
-{top_html}
-{'<p class="passon" hidden></p>' if PAY.get('on') else ''}{body_html}
-</main>
+{band}
+<main class="wrap{' wide' if wide else ''}">
+{top_html}{body_html}
+</main>{after_main}
 <footer><div class="wrap"><p style="margin:0 0 8px"><b>Learn with Anil</b> · <a href="/">LearnWithAnil.in</a>: previous year questions with answers for every exam.</p><p style="margin:0 0 8px"><a href="/appsc-pyqs.html">All APPSC previous question papers (PYQs)</a> · <a href="/ts-police-pyqs.html">All TS Police previous question papers</a> · <a href="/ap-police-pyqs.html">All AP Police previous question papers</a> · <a href="/exam-notifications.html">All exam notifications 2026</a> · <a href="/appsc-group-2-notification-2026.html">APPSC Group 2 Notification 2026</a> · <a href="/appsc-group-1-notification-2026.html">Group 1 Notification 2026</a> · <a href="/appsc-group-1/">APPSC Group-I</a> · <a href="/appsc-group-2/">APPSC Group-II</a> · <a href="/upsc-prelims/">UPSC Prelims</a> · <a href="/upsc-cse/">UPSC Mains</a> · <a href="/upsc-capf/">UPSC CAPF (AC)</a> · <a href="/upsc-cds/">UPSC CDS</a> · <a href="/upsc-nda/">UPSC NDA</a> · <a href="/upsc-epfo/">UPSC EPFO (APFC)</a> · <a href="/ssc-cgl/">SSC CGL</a> · <a href="/ssc-mts/">SSC MTS</a> · <a href="/ssc-chsl/">SSC CHSL</a> · <a href="/ssc-gd-constable/">SSC GD Constable</a> · <a href="/rrb-ntpc/">RRB NTPC</a> · <a href="/rrb-group-d/">RRB Group D</a> · <a href="/rrb-ntpc-2026-notification.html">RRB NTPC 2026 Notification</a> · <a href="/ts-police-si/">TS Police SI</a> · <a href="/ts-police-constable/">TS Police Constable</a> · <a href="/ap-police-si/">AP Police SI</a> · <a href="/ap-police-constable/">AP Police Constable</a> · <a href="/ap-police-si-notification-2026.html">AP Police SI Notification 2026</a> · <a href="/ap-police-constable-notification-2026.html">AP Police Constable Notification 2026</a> · <a href="/rpf-si/">RPF SI</a> · <a href="/rpf-constable/">RPF Constable</a> · <a href="/tnpsc-group-4/">TNPSC Group 4</a> · <a href="/tnpsc-pyqs.html">All TNPSC previous question papers</a> · <a href="/tnpsc-group-4-notification-2026.html">TNPSC Group 4 Notification 2026</a> · <a href="/karnataka-fda-sda/">KEA FDA &amp; SDA (Karnataka)</a> · <a href="/kea-pyqs.html">All KEA previous question papers</a> · <a href="/kea-fda-sda-notification-2026.html">KEA FDA SDA Notification 2026</a> · <a href="/karnataka-fda-sda/faq.html">KEA FDA SDA exam FAQ</a> · <a href="/karnataka-gpstr/">Karnataka GPSTR (Teacher Recruitment)</a> · <a href="/karnataka-teacher-recruitment-notification-2026.html">Karnataka Teacher Recruitment 2026</a> · <a href="/karnataka-police-si/">Karnataka Police SI (KSP PSI)</a> · <a href="/karnataka-police-constable/">Karnataka Police Constable</a> · <a href="/karnataka-police-pyqs.html">All Karnataka Police previous question papers</a> · <a href="/kpsc-kas/">KPSC KAS (Gazetted Probationers)</a> · <a href="/kpsc-pyqs.html">All KPSC previous question papers</a> · <a href="/kpsc-kas-notification-2026.html">KPSC KAS Notification 2026</a> · <a href="/mpsc-group-c/">MPSC Group C (Maharashtra)</a> · <a href="/mpsc-pyqs.html">All MPSC previous question papers</a> · <a href="/mpsc-group-c-notification-2026.html">MPSC Group C Notification 2026</a> · <a href="/gsssb-cce/">GSSSB CCE (Gujarat)</a> · <a href="/gsssb-pyqs.html">All GSSSB previous question papers</a> · <a href="/gsssb-cce-notification-2026.html">GSSSB CCE Notification 2026</a> · <a href="/upsssc-inter-level/">UPSSSC Inter Level Mains</a> · <a href="/upsssc-pyqs.html">All UPSSSC previous question papers</a> · <a href="/upsssc-inter-level-notification-2026.html">UPSSSC Inter Level Notification 2026</a> · <a href="/uppsc-ro-aro/">UPPSC RO/ARO</a> · <a href="/uppsc-pyqs.html">All UPPSC previous question papers</a> · <a href="/uppsc-ro-aro-notification-2026.html">UPPSC RO/ARO Notification 2026</a> · <a href="/ukpsc-lower-pcs/">UKPSC Lower PCS (Uttarakhand)</a> · <a href="/ukpsc-pyqs.html">All UKPSC previous question papers</a> · <a href="/ukpsc-lower-pcs-notification-2026.html">UKPSC Lower PCS Notification 2026</a> · <a href="/cg-vyapam-group-2/">CG Vyapam Group 2 (Chhattisgarh)</a> · <a href="/cg-vyapam-pyqs.html">All CG Vyapam previous question papers</a> · <a href="/cg-vyapam-group-2-notification-2026.html">CG Vyapam Group 2 Notification 2026</a> · <a href="/mppsc-state-service/">MPPSC State Service (Madhya Pradesh)</a> · <a href="/mppsc-pyqs.html">All MPPSC previous question papers</a> · <a href="/opsc-aso/">OPSC ASO (Odisha)</a> · <a href="/opsc-pyqs.html">All OPSC previous question papers</a> · <a href="/opsc-aso-notification-2026.html">OPSC ASO Notification 2026</a> · <a href="/olm/">OLM &amp; Mission Shakti (Odisha)</a> · <a href="/osssc-lab-technician/">OSSSC Lab Technician (Odisha)</a> · <a href="/wbpsc-ido/">WBPSC IDO (West Bengal)</a> · <a href="/wbpsc-pyqs.html">All WBPSC previous question papers</a> · <a href="/wbpsc-ido-notification-2026.html">WBPSC IDO Notification 2026</a> · <a href="/dsssb/">DSSSB MTS &amp; JE (Delhi)</a> · <a href="/dsssb-pyqs.html">All DSSSB previous question papers</a> · <a href="/dsssb-mts-je-notification-2026.html">DSSSB MTS &amp; JE Notification 2026</a> · <a href="/jkssb-je-civil/">JKSSB JE Civil (J&amp;K)</a> · <a href="/jkssb-pyqs.html">All JKSSB previous question papers</a> · <a href="/jkssb-je-civil-notification-2026.html">JKSSB JE Civil Notification 2026</a> · <a href="/meghalaya-psc/">Meghalaya PSC</a> · <a href="/meghalaya-psc-pyqs.html">All Meghalaya PSC previous question papers</a> · <a href="/meghalaya-psc-notification-2026.html">Meghalaya PSC Notification 2026</a> · <a href="/rpf-pyqs.html">All RPF previous question papers</a> · <a href="/appsc-amvi/">APPSC AMVI</a> · <a href="/tgpsc-amvi/">TGPSC AMVI</a> · <a href="/tgpsc-group-1/">TGPSC Group-I</a> · <a href="/tgpsc-group-2/">TGPSC Group-II</a> · <a href="/tg-tet/">TG TET (TS TET)</a> · <a href="/appsc-endowment-officer/">APPSC Endowment Officer (EO Grade-III)</a> · <a href="/appsc-eo-grade-3-notification-2026.html">EO Grade-III Notification 2026</a> · <a href="/appsc-analyst-grade-2/">APPSC Analyst Grade-II</a> · <a href="/appsc-assistant-environmental-engineer/">APPSC Assistant Environmental Engineer</a> · <a href="/appsc-assistant-statistical-officer/">APPSC Assistant Statistical Officer (ASO)</a> · <a href="/appsc-forest-range-officer/">APPSC Forest Range Officer (FRO)</a> · <a href="/sbi-po/">SBI PO mock tests</a> · <a href="/ibps-so/">IBPS SO mock tests</a> · <a href="/study-material.html">Study material (books)</a> · <a href="/">All exams</a> · <a href="/help.html">Help &amp; grievances</a> · <a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a> · <a href="/refund.html">Refunds</a> · <a href="/delivery.html">Delivery</a> · <a href="/contact.html">Contact</a> · <a href="/funders.html">Fund this project</a></p>{foot} Visits are counted with Google Analytics.</div></footer>
 <script>try{{var c=(new URLSearchParams(location.search).get("ref")||"").toUpperCase(),st=JSON.parse(localStorage.getItem("lwa-appsc-g2-student-v1")||"{{}}")||{{}},rf=JSON.parse(localStorage.getItem("lwa-ref-from")||"null");
 if(/^[A-Z]{{6}}$/.test(c)&&!st.name&&!(rf&&rf.c&&Date.now()-rf.t<2592e6))localStorage.setItem("lwa-ref-from",JSON.stringify({{c:c,t:Date.now()}}))}}catch(e){{}}
@@ -6983,13 +7164,13 @@ def qtext_html(text):
 
 
 def q_html(q, paper_short, num_label, subj=SUBJ, l2=L2_TE, qhref=None, unlock=None):
-    label = f'<a href="{qhref}">{esc(num_label)}</a>' if qhref else esc(num_label)
-    parts = [f'<li class="q" id="q{q["n"]}"><div class="meta">{label} · {esc(subj[q["s"]][1])} · {esc(q["t"])}</div>',
-             qtext_html(q['q'])]
+    label = f'<a class="qn" href="{qhref}">{esc(num_label)}</a>' if qhref else f'<span class="qn">{esc(num_label)}</span>'
+    parts = [f'<li class="q" id="q{q["n"]}"><div class="meta">{label}<span>{esc(subj[q["s"]][1])} · {esc(q["t"])}</span></div>',
+             f'<div class="en">{qtext_html(q["q"])}</div>']   # .en: hidden by the page's English / Hindi / Both switch when the other language is chosen
     if q.get('img'):
         parts.append(f'<img src="{q["img"]}" alt="Figure for question {q["n"]}" loading="lazy">')
     if q.get('o'):
-        parts.append('<ol>' + ''.join(f'<li>{esc(o)}</li>' for o in q['o']) + '</ol>')
+        parts.append('<div class="en"><ol>' + ''.join(f'<li>{esc(o)}</li>' for o in q['o']) + '</ol></div>')
         if q.get('lwo'): parts.append('<p class="muted" style="font-size:13px;margin:4px 0 0">APPSC\'s key printed only the answer: the correct option is APPSC\'s, the other three are written by Learn with Anil.</p>')
         ans = ' / '.join(f'({i + 1}) {q["o"][i]}' for i in q['a'])
     else:
@@ -11345,6 +11526,112 @@ def pass_only_papers(papers):
     return []   # no paper is hidden from the public pages any more (see public_only)
 
 
+def paper_langs(conf, p, qs):
+    """Which languages a paper page really shows: English and the exam's second language only when the questions have it (the NDA and CDS
+    pages had said "English & Hindi" with English text only), the second language alone for the AP DSC Telugu-medium papers."""
+    l2 = conf['l2']
+    both = not p.get('en_only') and any(q.get('qt') and q['qt'] != q['q'] for q in qs)
+    if both:
+        return {'both': True, 'en_l2': f'English & {l2["name"]}', 'l2_en': f'{l2["name"]} & English', 'and': f'English and {l2["name"]}', 'label': f'English + {l2["label"]}'}
+    one = not p.get('en_only') and all(q.get('qt') and q['qt'] == q['q'] for q in qs)
+    n = l2['name'] if one else 'English'
+    return {'both': False, 'en_l2': n, 'l2_en': n, 'and': n, 'label': l2['label'] if one else 'English'}
+
+
+_SVG = lambda d: (f'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" '
+                  f'aria-hidden="true"><path d="{d}"/></svg>')
+
+
+def paper_page(conf, p, qs, papers, subj, subs, title, desc, can, kw, alt, pkey, fmt, home_crumbs, unl, base):
+    """One previous paper's public page. Redesigned 6 Dec 2026 (Anil, after landing on the NDA (I) 2025 GAT page from a ChatGPT link:
+    "it is very poor and students cannot go back to home page also....make some proper design for such pages for all exams"):
+    photo band with the breadcrumb, the paper's facts and the Attempt button; a subject chart; what is free and what the pass adds;
+    a question finder; English / second-language / both switch; a side column with the other papers of the exam and the way back
+    (exam home, all papers, all exams); on phones a bar at the bottom (Home, Questions, Top, Attempt)."""
+    pb, l2, n = conf['pb'], conf['l2'], len(qs)
+    ncert = conf.get('ncert')
+    langs = paper_langs(conf, p, qs)
+    if p.get('page_title'): title = p['page_title']
+    if p.get('page_desc'): desc = p['page_desc'].format(n=n)
+    price = PAY['pyq_price']
+    kl = pkey.lower()
+    keylab = ('Learn with Anil' if 'learn with anil' in kl else 'Provisional key' if ('provisional' in kl or 'preliminary key' in kl)
+              else 'Final key' if 'final' in kl else 'Official key')
+    mk = [int(x.replace(',', '')) for x in re.findall(r'(\d[\d,]*) marks\b(?!\s+(?:each|a question|per|for a))', p.get('blurb', ''))]   # the total: not "(30 marks each)", "3 marks a question"
+    facts = ([('Questions', str(n))] + ([('Marks', f'{max(mk):,}')] if mk else []) + ([('Time', f'{p["mins"]} min')] if p.get('mins') else [])
+             + ([] if ncert else [('Held on' if re.match(r'\d|[A-Z][a-z]+ \d{4}', p['held']) else 'From', p['held'])])
+             + [('Language', langs['label']), ('Answers', keylab)])
+    tmins = p.get('mins') or n
+    att = f'{pb}?practice={p["id"]}'
+    l2kw = paper_kw_l2(conf, p)
+    hero_extra = ((f'<p lang="{l2["code"]}">{esc(l2kw)}</p>' if l2kw else '')
+                  + '<ul class="pf">' + ''.join(f'<li><small>{k}</small><b>{esc(v)}</b></li>' for k, v in facts) + '</ul>'
+                  + f'<div class="hx"><a class="cta" href="{att}">Attempt this paper · {tmins} min timer</a>'
+                  + f'<a class="cta alt" href="#questions">See all {n} questions ↓</a></div>')
+    alt_s = alt_shown(alt, p['title'])
+    lede = esc(f'All {n} questions of the {p["title"]}{f" ({alt_s})" if alt_s else ""}, each with its correct answer and a short explanation by Learn with Anil.')
+    # about the paper: what it covers, when it was held, where the answers come from, which languages
+    if p.get('held_line'): held = p['held_line']
+    elif conf['board'] == 'APPSC': held = f'{p["notif"]}, held on {p["held"]}'
+    elif ncert: held = ''
+    else: held = f'Held on {p["held"]}' + ('' if re.search(r'key|Learn with Anil', p['notif'], re.I) else f' ({p["notif"].replace(" · ", ", ")})')
+    if p.get('own'): ks = fmt + '.'
+    elif kl.startswith(('answers', 'learn with anil')): ks = pkey[0].upper() + pkey[1:] + '.'
+    else: ks = f'Answers from {pkey}.'
+    ls = ((conf.get('l2_line') or f'Every question is shown in English and {l2["name"]}, as printed in the '
+           + ('question paper.' if 'CBT' in p['notif'] or 'CBRT' in p['notif'] else 'booklet.')) if langs['both']
+          else f'The questions are in {l2["name"]}, as printed.' if langs['label'] == l2['label'] else '')
+    about_t = ' '.join(x for x in (p['blurb'], held + '.' if held else '', ks, ls) if x)
+    mx = max(subs.values())
+    bars = ''.join(f'<a href="../subjects/{conf["slugp"]}-{subj[sid][2]}-pyqs.html"><span class="sbn">{esc(subj[sid][1])}</span>'
+                   f'<span class="sbb"><i style="width:{max(4, round(c * 100 / mx))}%"></i></span><span class="sbc">{c}</span></a>'
+                   for sid, c in sorted(subs.items(), key=lambda x: -x[1]))
+    about = (f'<section class="pcard"><h2>About this paper</h2><p>{esc(about_t)}</p>'
+             + (f'<h3>Subjects in this paper</h3><div class="sbars">{bars}</div>' if len(subs) > 1 else '') + '</section>')
+    # what is free here and what the pass adds
+    free_pyq = paper_free(conf['id'], p['id'])
+    nfree = sum(1 for q in qs if not unl(q))
+    li = lambda xs: ''.join(f'<li>{esc(x)}</li>' for x in xs)
+    free_items = ([f'All {n} questions' + (f' in English and {l2["name"]}' if langs['both'] else ''), 'The correct answer to every question']
+                  + ([f'Explanations of the first {nfree} questions' if nfree < n else 'Every explanation'] if nfree else [])
+                  + (['This paper as a timed practice test, with your score'] if free_pyq else []))
+    pass_items = ([f'All {n} explanations'] if nfree < n else []) + ([] if free_pyq else ['This paper as a timed test, with your score']) + \
+                 ['Topic-wise quizzes and your mistakes book', 'Every paper and mock test of every exam on the site, for 12 months']
+    pfree = (f'<section class="pcard pfree"><div><h3>Free on this page</h3><ul class="ticks">{li(free_items)}</ul></div>'
+             f'<div class="pp"><h3>With the All-in-One Pass · ₹{price}</h3><ul class="ticks">{li(pass_items)}</ul>'
+             f'<a class="cta" href="{pb}?buy=pyq">Get the pass · ₹{price}</a></div></section>') if PAY.get('on') else ''
+    # find a question; the questions; the language switch
+    grid = ''.join(f'<a href="#q{q["n"]}"' + (' class="fx"' if not unl(q) else '') + f'>{q["n"]}</a>' for q in qs)
+    qnav = (f'<details class="qnav" id="qnav"><summary>Jump to a question <span>Q{qs[0]["n"]}–Q{qs[-1]["n"]}</span></summary><div class="qgrid">{grid}</div>'
+            + ('<p class="qleg"><i></i>Explanation free on this page</p>' if 0 < nfree < n else '') + '</details>')
+    tog = (f'<div class="qv" role="group" aria-label="Show questions in"><button type="button" data-v="en" aria-pressed="false">English</button>'
+           f'<button type="button" data-v="l2" aria-pressed="false" lang="{l2["code"]}">{l2["label"]}</button>'
+           f'<button type="button" data-v="both" aria-pressed="true">Both</button></div>') if langs['both'] else ''
+    qlist = (f'<div class="qhd"><h2 id="questions">All {n} questions</h2>{tog}</div><ol class="qs">'
+             + ''.join(q_html(q, p['short'], f'Q{q["n"]}', subj, l2, f'{pb}q/{q["id"]}.html', unl(q)) for q in qs) + '</ol>')
+    # side column: practise, the exam's other papers, the way back
+    word = 'chapters' if ncert else 'papers'
+    show = papers if len(papers) <= 12 else (papers[:11] + ([p] if p not in papers[:11] else papers[11:12]))
+    plist = ''.join(f'<li><a href="{x["slug"]}.html"' + (' aria-current="page"' if x is p else '') + f'>{esc(x["short"])}</a></li>' for x in show)
+    side_cta = (f'<div class="pcard side-cta"><h3>Practise this {"chapter" if ncert else "paper"}</h3><p class="muted">With a {tmins}-minute timer, your score and an explanation for every answer.</p>'
+            f'<a class="cta" href="{att}">Attempt this {"chapter" if ncert else "paper"}</a><a class="cta alt" href="{pb}practice/">Topic-wise quiz</a>'
+            + ('' if ncert else f'<a class="cta alt" href="{pb}mock-test.html">Mock tests</a>') + '</div>')
+    side = ('<aside class="pside">'
+            + (f'<div class="pcard"><h3>More {esc(conf["name"])} {word}</h3><ul class="plist">{plist}</ul>'
+               + (f'<a class="pmore" href="{pb}papers/">All {len(papers)} {word} →</a>' if len(papers) > len(show) else '') + '</div>' if len(papers) > 1 else '')
+            + f'<div class="pcard golinks"><a href="{pb}">← {esc(conf["name"])} home</a><a href="{pb}papers/">All {esc(conf["name"])} {word}</a><a href="/">All exams on Learn with Anil</a></div>'
+            + side_cta + '</aside>')
+    body = f'<div class="pgrid"><div class="pmain">{about}{pfree}{qnav}{qlist}</div>{side}</div>'
+    after = (f'<nav class="mbar" aria-label="On this page"><a href="{pb}">{_SVG("M3 10.5 12 3l9 7.5V21h-6v-6H9v6H3z")}Home</a>'
+             f'<a href="#qnav" data-jump>{_SVG("M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z")}Questions</a>'
+             f'<a href="#top">{_SVG("M12 19V5M5 12l7-7 7 7")}Top</a><a class="cta" href="{att}">Attempt {"chapter" if ncert else "paper"}</a></nav>'
+             f'<a class="totop" href="#top" aria-label="Back to top">↑</a><script>{PAGE_JS}</script>')
+    crumbs = [('Home', SITE_URL + '/'), (conf['name'], SITE_URL + pb), ('Chapters' if ncert else 'Previous papers', SITE_URL + pb + 'papers/'), (p['title'], can)]
+    return static_page(1, title, desc, can, f'{kw} question paper with answers', lede, body, crumbs, conf, wide=True,
+                       eyebrow=f'{esc(conf["board"])} · {"Chapter MCQs" if ncert else "Previous year question paper"}', hero_extra=hero_extra,
+                       after_main=after, nav_cur=pb + 'papers/')
+
+
 def build_static(conf, papers, subjects, questions, subj):
     papers, questions = public_only(papers, questions)
     pages = {}
@@ -11366,36 +11653,24 @@ def build_static(conf, papers, subjects, questions, subj):
                else f'All four options with the answer from {pkey}' if p['fmt'] == 'mcq'
                else f'Each question with its official answer from {conf["keyname"]} (the key lists the correct answer only)')
         kw, alt = paper_kw(conf, p), paper_alt(conf, p)
+        langs = paper_langs(conf, p, qs)
         if p.get('nokey'):
-            title = f'{kw} Question Paper with Answers, English & Hindi | Learn with Anil'
+            title = f'{kw} Question Paper with Answers, {langs["en_l2"]} | Learn with Anil'
         elif conf['board'] in ('UPSC', 'SSC', 'RRB'):
-            title = f'{kw} Question Paper with Answer Key{f" ({alt})" if alt and conf["board"] == "SSC" else ""}, English & Hindi | Learn with Anil'
+            title = f'{kw} Question Paper with Answer Key{f" ({alt})" if alt and conf["board"] == "SSC" else ""}, {langs["en_l2"]} | Learn with Anil'
         else:
-            title = f'{kw} Question Paper with Answers{f" ({alt})" if alt else ""} – {"Preliminary Key" if "preliminary key" in pkey else "Final Key"}, {"English" if p.get("en_only") else conf["l2"]["name"] + " & English"} | Learn with Anil'
+            title = f'{kw} Question Paper with Answers{f" ({alt})" if alt else ""} – {"Preliminary Key" if "preliminary key" in pkey else "Final Key"}, {langs["l2_en"]} | Learn with Anil'
         kdesc = ("answers from APPSC's final key" if conf['board'] == 'APPSC' else 'compiled answers' if p.get('key', '').startswith('answers compiled')
                  else pkey if p.get('nokey')
                  else f'answers from {pkey}')
-        desc = (f'{kw} question paper{f" ({alt})" if alt else ""}, held {p["held"]}: all {len(qs)} questions in {"English" if p.get("en_only") else "English and " + conf["l2"]["name"]} '
+        desc = (f'{kw} question paper{f" ({alt})" if alt else ""}, held {p["held"]}: all {len(qs)} questions in {langs["and"]} '
                 f'with {kdesc} and explanations. Practise it online as a quiz or a timed mock test with the ₹149 All-in-One Pass.'
                 + (f' {conf["aka_short"]}.' if conf.get('aka_short') else ''))
         subs = {}
         for q in qs: subs.setdefault(q['s'], 0); subs[q['s']] += 1
         toc = '<nav class="toc">' + ''.join(
             f'<a href="../subjects/{slugp}-{subj[s][2]}-pyqs.html">{esc(subj[s][1])} ({c})</a>' for s, c in subs.items()) + '</nav>'
-        body = (f'<p lang="{conf["l2"]["code"]}" style="margin:0 0 6px">{esc(paper_kw_l2(conf, p))}</p>'
-                f'<a class="cta" href="{conf["pb"]}?practice={p["id"]}">Attempt this paper · {p.get("mins") or len(qs)} min timer</a>' +
-                f'<a class="cta alt" href="{conf["pb"]}practice/">Make a topic-wise quiz</a>'
-                f'<p class="note">The correct answer to every question is free on this page, and so are the explanations of the first {min(SAMPLE_N, len(qs))}. For all {len(qs)} explanations, practise the paper in the app '
-                f'with the ₹{PAY["pyq_price"]} All-in-One Pass, one payment for every exam on the site.</p>'
-                f'<h2>Subjects in this paper</h2>{toc}<h2>All {len(qs)} questions</h2><ol class="qs">'
-                + ''.join(q_html(q, p['short'], f'Q{q["n"]}', subj, conf['l2'], f'{conf["pb"]}q/{q["id"]}.html', unl(q)) for q in qs) + '</ol>')
-        held = p['held_line'] if p.get('held_line') else f'{p["notif"]}, held on {p["held"]}' if conf['board'] == 'APPSC' else f'Held on {p["held"]} ({p["notif"].replace(" · ", ", ")})'
-        if p.get('page_title'): title = p['page_title']
-        if p.get('page_desc'): desc = p['page_desc'].format(n=len(qs))
-        lede = esc(f'{p["title"]}{f" ({alt_shown(alt, p['title'])})" if alt_shown(alt, p['title']) else ""}. {p["blurb"]} {held}. {fmt}, plus a short explanation for every question (the first {SAMPLE_N} here, all of them in the app). '
-                   + ('' if p.get('en_only') else conf['l2_line'] if conf.get('l2_line') else f'Each question is shown in English and {conf["l2"]["name"]}, as printed in the ' + ('question paper.' if 'CBT' in p['notif'] or 'CBRT' in p['notif'] else 'booklet.')))
-        pages[rel] = static_page(1, title, desc, can, f'{kw} question paper with answers', lede, body,
-                                 home_crumbs + [(p['title'], can)], conf)
+        pages[rel] = paper_page(conf, p, qs, papers, subj, subs, title, desc, can, kw, alt, pkey, fmt, home_crumbs, unl, base)
     by_s = {}
     for q in questions: by_s.setdefault(q['s'], []).append(q)
     for s in subjects:
@@ -11408,7 +11683,9 @@ def build_static(conf, papers, subjects, questions, subj):
         desc = (f'{len(qs)} {seo} {s["name"]} previous year questions from {", ".join(paper_kw(conf, pmap[pid]).replace(seo + " ", "") for pid in dict.fromkeys(q["p"] for q in qs))}, '
                 f'topic-wise, with answers, explanations and {conf["l2"]["name"]} text. Practise them as a quiz or a timed test with the ₹149 All-in-One Pass.')
         l2l = subject_l2_line(conf, s)
-        body = ([f'<p lang="{conf["l2"]["code"]}" style="margin:0 0 6px">{esc(l2l)}</p>'] if l2l else []) + [f'<a class="cta" href="{conf["pb"]}practice/">Practise {esc(s["name"])} online</a>']
+        sx = ((f'<p lang="{conf["l2"]["code"]}">{esc(l2l)}</p>' if l2l else '')
+              + f'<div class="hx"><a class="cta" href="{conf["pb"]}practice/">Practise {esc(s["name"])} online</a><a class="cta alt" href="{conf["pb"]}papers/">All {esc(name)} papers</a></div>')
+        body = []
         tops = {}
         for q in qs: tops.setdefault(q['t'], []).append(q)
         body.append('<nav class="toc">' + ''.join(f'<a href="#t{i}">{esc(t)} ({len(tops[t])})</a>' for i, t in enumerate(s['topics']) if t in tops) + '</nav>')
@@ -11419,7 +11696,8 @@ def build_static(conf, papers, subjects, questions, subj):
         lede = esc(f'Every {s["name"]} question asked in the {name} papers on this site, grouped by topic. '
                    f'Answers come from {conf["keyshort"]}; each has a short explanation (free here for a sample, all of them in the practice app).')
         pages[rel] = static_page(1, title, desc, can, f'{seo} {s["name"]} previous year questions with answers', lede, ''.join(body),
-                                 home_crumbs + [(s['name'], can)], conf)
+                                 home_crumbs + [(s['name'], can)], conf, hero_extra=sx,
+                                 after_main=f'<a class="totop" href="#top" aria-label="Back to top">↑</a><script>{PAGE_JS}</script>')
     return pages
 
 
@@ -11466,7 +11744,7 @@ def question_pages(conf, papers, questions, subj):
             lede = esc(f'Question {q["n"]} of the {p["title"]} ({p["held"]}). '
                        + ('Try it first, then open the answer. The explanation is in the practice app with the All-in-One Pass.' if locked else 'Try it first, then open the answer and explanation.'))
             crumbs = [('Home', SITE_URL + '/'), (conf['name'], SITE_URL + pb), (p['title'], SITE_URL + paper_url), (f'Q{q["n"]}', can)]
-            page = static_page(depth, title, desc, can, f'{kw} · Question {q["n"]}', lede, body, crumbs, conf)
+            page = static_page(depth, title, desc, can, f'{kw} · Question {q["n"]}', lede, body, crumbs, conf, photo=False)
             if GOOGLE_SKIP_QPAGES: page = page.replace('<link rel="canonical"', '<meta name="googlebot" content="noindex,follow">\n<link rel="canonical"', 1)
             pages[rel] = page
     return pages
