@@ -46,7 +46,8 @@ SERIES = {'ap-police-si': {'a2023s1': 'A', 'a2023s2': 'C'}, 'ap-police-constable
 # just add our brand (at bottom of every page or something like that) on the original and upload... no need to use more energy for making new pdfs").
 # exam -> paper -> (question booklet, official key) under BOOKS_PRIV/originals/<exam>/ (never committed); brand_original() adds a Learn with Anil
 # footer strip under every page (the page itself is untouched) and appends the official answer key pages.
-ORIGINALS = {'mpsc-group-c': {pid: (f'{pid}-qp.pdf', f'{pid}-key.pdf') for pid in ('g25', 'g24', 'g23')},
+ORIGINALS = {'appsc-hwo': {pid: (f'{pid}-qp.pdf',) for pid in ('h26a', 'h26b')},   # APPSC's own final-key booklets (answers boxed), psc.ap.gov.in, 6 Dec 2026
+             'mpsc-group-c': {pid: (f'{pid}-qp.pdf', f'{pid}-key.pdf') for pid in ('g25', 'g24', 'g23')},
              'gsssb-cce': {pid: (f'{pid}-qp.pdf',) for pid in ('c01', 'c02', 'c71')},
              'uppsc-ro-aro': {'r25': ('r25-qp.pdf',)},   # UPPSC's own booklet with its key boxed; the 2021 papers are candidates' scans, so typeset (GSSSB's paper preview marks the final answers)
              'ukpsc-lower-pcs': {pid: (f'{pid}-qp.pdf', f'{pid}-key.pdf') for pid in ('l24', 'l21', 'r23')},   # UKPSC's own clean booklets + final keys
@@ -189,6 +190,7 @@ def time_marks(conf, p):
     if conf['id'] == 'karnataka-gpstr': return '2 Hours 30 Minutes', 150   # GPSTR 2022 Paper-1: 150 questions, 150 marks
     if conf['id'] == 'karnataka-police-constable': return '90 Minutes', 100   # KSP CPC / CAR-DAR 2026: 100 questions, 100 marks
     if conf['id'] == 'karnataka-police-si': return '90 Minutes', (100 if p['id'] == 'kpj24' else 150)   # PSI Paper-2: 100 questions, 150 marks (2024 re-exam: 100)
+    if conf['id'] == 'appsc-hwo': return '150 Minutes', 150   # HWO: each paper 150 questions, 150 marks
     if conf['id'] == 'tg-tet': return '150 Minutes', 150   # TG TET: each paper 150 questions, 150 marks, 2 h 30 min
     if conf['id'] == 'kpsc-kas': return '2 Hours', 200   # KAS prelims: each paper 100 questions, 200 marks, 2 hours
     if conf['id'] == 'karnataka-fda-sda': return '2 Hours', 100   # KEA FDA/SDA: each paper 100 questions, 100 marks, 2 hours

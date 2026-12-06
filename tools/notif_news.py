@@ -1299,6 +1299,49 @@ NEW['tg-tet-notification-2027.html'] = dict(   # Anil, 6 Dec 2026: TG TET PYQs; 
     ])
 ASOF_PAGE['tg-tet-notification-2027.html'] = '6 December 2026'
 
+NEW['appsc-hwo-notification-2026.html'] = dict(   # Anil, 6 Dec 2026: APPSC HWO PYQs; facts from APPSC's detailed Notification 25/2026 of 09/10/2026 (psc.ap.gov.in)
+    exam='appsc-hwo', board='APPSC', site='psc.ap.gov.in', crumb='APPSC Hostel Welfare Officer Notification 2026', faq_asof='6 December 2026',
+    title='APPSC Hostel Welfare Officer Notification 2026 – 97 HWO Grade-II Posts, Qualification, Fee, Exam Pattern & Previous Papers | Learn with Anil',
+    desc='APPSC Notification 25/2026 (9 October 2026): 97 Hostel Welfare Officer Grade-II posts in the A.P. Social Welfare (41), Tribal Welfare (23) and B.C. Welfare (33) '
+         'Subordinate Services, pay ₹37,640–1,15,500; online applications 9 to 29 October 2026; age 18–44; graduation with B.Ed.; computer-based test of two papers '
+         '(General Studies & Mental Ability, Education); and the 2026 HWO papers with answers.',
+    h1='APPSC Hostel Welfare Officer notification 2026: 97 posts',
+    lede='The Andhra Pradesh Public Service Commission has notified 97 posts of Hostel Welfare Officer Grade-II in the A.P. Social Welfare, Tribal Welfare and Backward '
+         'Classes Welfare Subordinate Services (Notification No. 25/2026, 9 October 2026). Online applications ran from 9 to 29 October 2026; the date of the '
+         'computer-based test will be announced by APPSC. Below: posts, eligibility, fee, the two-paper pattern and the 2026 papers with answers.',
+    te='ఏపీపీఎస్సీ హాస్టల్ వెల్ఫేర్ ఆఫీసర్ గ్రేడ్-II నోటిఫికేషన్ (నం. 25/2026): సాంఘిక సంక్షేమం 41, గిరిజన సంక్షేమం 23, బీసీ సంక్షేమం 33 — మొత్తం 97 పోస్టులు; '
+       'దరఖాస్తులు 9 నుంచి 29 అక్టోబర్ 2026; అర్హత డిగ్రీ + బి.ఎడ్.; పేపర్-1 జనరల్ స్టడీస్ & మెంటల్ ఎబిలిటీ, పేపర్-2 ఎడ్యుకేషన్. 2026 పాత ప్రశ్నాపత్రాలు సమాధానాలతో ఇక్కడ.',
+    pdf='https://psc.ap.gov.in/Documents/NotificationDocuments/HWO_252026.pdf', pdfname='APPSC Notification No. 25/2026 (Hostel Welfare Officer Grade-II), 9 October 2026, psc.ap.gov.in',
+    more_src=[('https://psc.ap.gov.in/Documents/NotificationDocuments/HostelWelfare_Grade_II_252026.pdf', 'APPSC brief notification, 15 September 2026'),
+              ('https://psc.ap.gov.in/Documents/NotificationDocuments/HWO_Notification_152025_16092025.pdf', 'APPSC Notification No. 15/2025 (HWO Grade-II (Women), B.C. Welfare)')],
+    related=[],
+    sections=[
+      ('Posts (Notification 25/2026)', 'table+', (['Post', 'Vacancies', 'Pay (₹ per month)'], [
+        ('Hostel Welfare Officer Grade-II, A.P. Social Welfare Subordinate Service', '41 (7 carried forward)', '37,640 – 1,15,500'),
+        ('Hostel Welfare Officer Grade-II, A.P. Tribal Welfare Subordinate Service', '23 (3 carried forward)', '37,640 – 1,15,500'),
+        ('Hostel Welfare Officer Grade-II, A.P. Backward Classes Welfare Subordinate Service', '33 (1 carried forward)', '37,640 – 1,15,500')])),
+      ('Key facts', 'table', [
+        ('Notification', 'No. 25/2026, dated 9 October 2026 (brief notification 15 September 2026); general and limited recruitment; district-wide posts'),
+        ('Online applications', '9 to 29 October 2026, up to 11.59 pm, at psc.ap.gov.in (after One Time Profile Registration)'),
+        ('Age', '18 to 44 years as on 1 July 2026, with the usual relaxations'),
+        ('Qualification', 'Social Welfare and B.C. Welfare: graduation with B.Ed. (or B.T.); Tribal Welfare: graduation with a Diploma in Education or B.Ed.'),
+        ('Fee', '₹250 application processing fee + ₹80 examination fee; SC, ST, BC, PBD, ex-servicemen and white-card families are exempt from the ₹80 exam fee'),
+        ('Selection', 'Written examination, online computer-based test (CBRT); date to be announced; a Computer Proficiency Test is also prescribed')]),
+      ('Written examination', 'table+', (['Paper', 'Subject', 'Questions · time · marks'], [
+        ('Paper I', 'General Studies & Mental Ability (degree standard)', '150 · 150 minutes · 150'),
+        ('Paper II', 'Education (degree standard): foundations of education, educational psychology, trends in education', '150 · 150 minutes · 150')])),
+      ('', 'note', 'A third of a mark is deducted for each wrong answer. The 2026 HWO papers on this site (Notification 15/2025: Paper I of 27 January 2026 and Paper II '
+                   'Education of 28 January 2026) follow the same pattern.'),
+    ],
+    faqs=[
+      ('How many posts are in APPSC Hostel Welfare Officer 2026?', '97 Hostel Welfare Officer Grade-II posts: 41 in Social Welfare, 23 in Tribal Welfare and 33 in B.C. Welfare (Notification 25/2026).'),
+      ('What is the qualification for APPSC HWO?', 'Graduation with B.Ed. (or B.T.) for Social Welfare and B.C. Welfare; graduation with a Diploma in Education or B.Ed. for Tribal Welfare.'),
+      ('What is the APPSC HWO exam pattern?', 'Two objective papers of 150 questions, 150 marks and 150 minutes each: General Studies & Mental Ability and Education, with a third of a mark deducted for each wrong answer.'),
+      ('When is the APPSC HWO exam?', 'APPSC will announce the date of the computer-based test; applications closed on 29 October 2026.'),
+      ('Where can I practise APPSC HWO previous papers?', 'On Learn with Anil: Paper II Education (28 January 2026) and Paper I General Studies & Mental Ability (27 January 2026), with APPSC\'s final-key answers and explanations in Telugu and English.'),
+    ])
+ASOF_PAGE['appsc-hwo-notification-2026.html'] = '6 December 2026'
+
 NEW['mpsc-group-c-notification-2026.html'] = dict(   # Anil, 15 Nov 2026: MPSC Group C (apply till 27 November; prelims 24 January 2027); facts from MPSC's own PDFs (in Marathi), read on 16 Nov 2026
     exam='mpsc-group-c', board='MPSC', site='mpsc.gov.in', crumb='MPSC Group C Notification 2026', faq_asof='16 November 2026',
     title='MPSC Group C Notification 2026: 16,717 Posts, Apply 13–27 November, Prelims 24 January 2027, Pattern & Previous Papers | Learn with Anil',
