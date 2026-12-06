@@ -39,7 +39,7 @@ BOARD_NAME_EXAM = {'rrb-group-d': 'RAILWAY RECRUITMENT BOARDS', 'olm': 'LEARN WI
 # booklet series of the papers transcribed from a known booklet (others show the Learn with Anil box)
 SERIES = {'ap-police-si': {'a2023s1': 'A', 'a2023s2': 'C'}, 'ap-police-constable': {'a2023pc': 'A'}, 'appsc-group-2': {'s2024': 'A', 'm2025p1': 'A', 'm2025p2': 'A'}, 'appsc-group-1': {'p2024a': 'A', 'p2024b': 'A'},
           'appsc-eo': {'e2025a': 'A', 'e2025b': 'A'}, 'tnpsc-group-4': {'t24': 'A', 't22': 'A'},
-          'karnataka-fda-sda': {'f11g': 'A1', 'f11k': 'A1', 's25g': 'B1', 's25k': 'A1', 'k22g': 'A1', 'k22k': 'A1'}, 'karnataka-gpstr': {'g22g': '1A'},
+          'karnataka-fda-sda': {'f11g': 'A1', 'f11k': 'A1', 's25g': 'B1', 's25k': 'A1', 'k22g': 'A1', 'k22k': 'A1', 'e26g': 'A1', 'e26k': 'A1', 'd21g': 'A1', 'd21k': 'A1', 'l23g': 'A1', 'l23k': 'A1'}, 'karnataka-gpstr': {'g22g': '1A'},
           'karnataka-police-si': {'kpc21': 'D', 'kpc20': 'A', 'kpc19': 'C', 'kpc17': 'B'},
           'kpsc-kas': {'kas26p1': 'H', 'kas26p2': 'N', 'kas24p1': 'B', 'kas24p2': 'P'}}
 # Papers whose PDF is the board's ORIGINAL booklet, not a typeset one (Anil, 16 Nov 2026: "no need to upload like this... upload the original ones...
@@ -59,6 +59,7 @@ ORIGINALS = {'mpsc-group-c': {pid: (f'{pid}-qp.pdf', f'{pid}-key.pdf') for pid i
              'meghalaya-psc': {pid: (f'{pid}-qp.pdf', f'{pid}-key.pdf') for pid in ('c1', 'c2', 'l25')},
              # KEA's own scanned booklets (version A1) + KEA's key; Civil PC: the key of 3 Aug 2026 + the revision notice of 7 Aug 2026 (22 Nov 2026)
              'karnataka-police-si': {pid: (f'{pid}-qp.pdf', f'{pid}-key.pdf') for pid in ('kpo24', 'kpj24')},
+             'karnataka-fda-sda': {pid: (f'{pid}-qp.pdf', f'{pid}-key.pdf') for pid in ('e26g', 'e26k', 'd21g', 'd21k', 'l23g', 'l23k')},   # 6 Dec 2026: KEA's own scans (A1) + its key / revised-key notices
              'karnataka-police-constable': {'kcr26': ('kcr26-qp.pdf', 'kcr26-key.pdf', 'kcr26-key-revised.pdf'), 'kck26': ('kck26-qp.pdf', 'kck26-key.pdf', 'kck26-key-revised.pdf'),
                                             'kar26': ('kar26-qp.pdf', 'kar26-key.pdf'), 'kak26': ('kak26-qp.pdf', 'kak26-key.pdf')}}   # MPSC's Series I booklets + its answer keys   # DSSSB's own question papers with answers (green ticks), from its Question Bank   # WBPSC's own booklets (m23 pages 18, 20 turned upright) + its keys   # OPSC's own scans + its keys (key pages of that paper)   # Vyapam's own booklets + final keys
 # Every released mock of every test series gets a booklet (Anil, 22 Nov 2026: "mocks uploaded should have pdf to get downloaded").

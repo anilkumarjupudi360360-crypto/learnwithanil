@@ -1114,6 +1114,38 @@
   }
  },
  "karnataka-fda-sda": {
+  "d21g": {
+   "bytes": 6354702,
+   "file": "karnataka-fda-sda-d21g-77b0fcf362.bin",
+   "key": "bk-karnataka-fda-sda-d21g",
+   "name": "LearnWithAnil-KEA-FDA-Kalyana-Karnataka-December-2025-General-Knowledge-Question-Paper.pdf",
+   "orig": 1,
+   "pages": 66
+  },
+  "d21k": {
+   "bytes": 3445747,
+   "file": "karnataka-fda-sda-d21k-da0d76e432.bin",
+   "key": "bk-karnataka-fda-sda-d21k",
+   "name": "LearnWithAnil-KEA-FDA-Kalyana-Karnataka-December-2025-Kannada-English-Computer-Question-Paper.pdf",
+   "orig": 1,
+   "pages": 42
+  },
+  "e26g": {
+   "bytes": 4618072,
+   "file": "karnataka-fda-sda-e26g-599b11691a.bin",
+   "key": "bk-karnataka-fda-sda-e26g",
+   "name": "LearnWithAnil-KEA-SDA-October-2026-General-Knowledge-Question-Paper.pdf",
+   "orig": 1,
+   "pages": 75
+  },
+  "e26k": {
+   "bytes": 2859523,
+   "file": "karnataka-fda-sda-e26k-7649e10924.bin",
+   "key": "bk-karnataka-fda-sda-e26k",
+   "name": "LearnWithAnil-KEA-SDA-October-2026-Kannada-English-Computer-Question-Paper.pdf",
+   "orig": 1,
+   "pages": 51
+  },
   "f11g": {
    "bytes": 625772,
    "file": "karnataka-fda-sda-f11g-52191fb1e0.bin",
@@ -1269,6 +1301,22 @@
    "mock": "bk-kfsmk-9b",
    "name": "LearnWithAnil-Vijaya-FDA-SDA-Mock-9-Paper-2-Kannada-English-Computer-Mock-Test.pdf",
    "pages": 18
+  },
+  "l23g": {
+   "bytes": 1794215,
+   "file": "karnataka-fda-sda-l23g-c1adcecbd4.bin",
+   "key": "bk-karnataka-fda-sda-l23g",
+   "name": "LearnWithAnil-Karnataka-Legislative-Council-Assistant-Junior-Assistant-2025-General-Knowledge-Question-Paper.pdf",
+   "orig": 1,
+   "pages": 49
+  },
+  "l23k": {
+   "bytes": 945885,
+   "file": "karnataka-fda-sda-l23k-e4e5e112b1.bin",
+   "key": "bk-karnataka-fda-sda-l23k",
+   "name": "LearnWithAnil-Karnataka-Legislative-Council-Assistant-Junior-Assistant-2025-Kannada-English-Computer-Question-Paper.pdf",
+   "orig": 1,
+   "pages": 25
   },
   "s25g": {
    "bytes": 707918,

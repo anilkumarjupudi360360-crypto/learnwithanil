@@ -905,23 +905,45 @@ KFS_BLURB1 = ('Paper-1 General Knowledge: 100 questions, 100 marks, 2 hours, in 
               'answer (and for a question left blank without shading the fifth circle).')
 KFS_BLURB2 = ('Paper-2 Kannada, English & Computer Knowledge: 100 questions (General Kannada, General English, Computer Knowledge), 100 marks, '
               '2 hours; a quarter mark is deducted for each wrong answer.')
-def _kfs(pid, level, cadre, paper, held, ver, code, notif, keydate, file_, slug):
+def _kfs(pid, level, cadre, paper, held, ver, code, notif, keydate, file_, slug, year=2026, label=None, short=None, stage=None, keyname=None, kw=None):
+    """label/short/stage/keyname/kw: for papers outside the 2025 various-departments recruitment (6 Dec 2026: KEA's own SDA posts Oct 2026,
+    the Kalyana Karnataka FDA-level papers of Dec 2025, the Legislative Council Assistant / Junior Assistant papers of March 2025)."""
     gk = paper == 1
     subj = 'General Knowledge' if gk else 'Kannada, English & Computer Knowledge'
     cad = ' (Kalyana Karnataka)' if cadre == 'KK' else ''
-    return dict(id=pid, file=file_, year=2026, stage=f'{level}-level Paper-{paper}', short=f'{level} {held.split()[1][:3]} 2026 · P{paper}',
-                title=f'KEA {level} 2026{cad} Paper-{paper}: {subj}', notif=f'{notif} · version {ver}' + (f', subject code {code}' if code else ''),
-                held=held, key=f"KEA's revised key ({keydate})", fmt='mcq', slug=slug, kwname=f'KEA {level} 2026{cad} {"General Knowledge" if gk else "Kannada English Computer"}',
+    label = label or f'KEA {level} {year}{cad}'
+    return dict(id=pid, file=file_, year=year, stage=stage or f'{level}-level Paper-{paper}', short=short or f'{level} {held.split()[1][:3]} {year} · P{paper}',
+                title=f'{label} Paper-{paper}: {subj}', notif=f'{notif} · version {ver}' + (f', subject code {code}' if code else ''),
+                held=held, key=keyname or f"KEA's revised key ({keydate})", fmt='mcq', slug=slug,
+                kwname=kw or f'{label} {"General Knowledge" if gk else "Kannada English Computer"}',
                 kn_paper=('ಸಾಮಾನ್ಯ ಜ್ಞಾನ ಪತ್ರಿಕೆ-1' if gk else 'ಕನ್ನಡ, ಇಂಗ್ಲಿಷ್, ಕಂಪ್ಯೂಟರ್ ಜ್ಞಾನ ಪತ್ರಿಕೆ-2'), blurb=KFS_BLURB1 if gk else KFS_BLURB2, mins=120)
 _N_RPC = 'KEA Various Departments Recruitment 2025 (RPC), Notification ED/KEA/ADMN/CR.04/2024-25'
 _N_KK = 'KEA Various Departments Recruitment 2025 (Kalyana Karnataka), Notification ED/KEA/ADMN/CR.05/2024-25'
+# 6 Dec 2026 (Anil: "add karnataka FDA/SDA PYQs of last 7 years"; chose KEA's own 2024-2026 booklets): six more papers, newest first.
+# KEA's own scans + keys from its archive (QP2026/QP2025/QP2024 pages; key notices on kearpcrec2026, vdptrechk2025, klc2024). Work files: /home/claude/kfs.
+_N_KEA26 = "KEA's own recruitment of Second Division Assistant posts in its parent cadre (RPC), Notification ED/KEA/07/Ne.Vi./2026 of 19 May 2026"
+_N_KLC = 'Karnataka Legislative Council Secretariat recruitment conducted by KEA, ED/KEA/ADMN/CR-03(02)/2024 (Assistant, Junior Assistant, Computer Operator, Junior Console Operator)'
 KFS_PAPERS = [
-  _kfs('f11g', 'FDA', 'RPC', 1, '11 January 2026', 'A1', 'GFRM11126', _N_RPC, '17 January 2026', 'kea-fda-2026-paper-1.txt', 'kea-fda-2026-general-knowledge-question-paper-with-answers'),
-  _kfs('f11k', 'FDA', 'RPC', 2, '11 January 2026', 'A1', 'KFRA11126', _N_RPC, '17 January 2026', 'kea-fda-2026-paper-2.txt', 'kea-fda-2026-kannada-english-computer-question-paper-with-answers'),
-  _kfs('s25g', 'SDA', 'RPC', 1, '25 January 2026', 'B1', '', _N_RPC, '30 January 2026', 'kea-sda-2026-paper-1.txt', 'kea-sda-2026-general-knowledge-question-paper-with-answers'),
-  _kfs('s25k', 'SDA', 'RPC', 2, '25 January 2026', 'A1', '', _N_RPC, '30 January 2026', 'kea-sda-2026-paper-2.txt', 'kea-sda-2026-kannada-english-computer-question-paper-with-answers'),
+  _kfs('e26g', 'SDA', 'RPC', 1, '26 October 2026', 'A1', 'NHKGS261026M', _N_KEA26, '4 November 2026', 'kea-sda-oct-2026-paper-1.txt', 'kea-sda-october-2026-general-knowledge-question-paper-with-answers',
+       label='KEA SDA Oct 2026 (KEA office posts)', short='SDA Oct 2026 · P1', kw='KEA SDA October 2026 General Knowledge'),
+  _kfs('e26k', 'SDA', 'RPC', 2, '27 October 2026', 'A1', 'NHKEC271026A', _N_KEA26, '4 November 2026', 'kea-sda-oct-2026-paper-2.txt', 'kea-sda-october-2026-kannada-english-computer-question-paper-with-answers',
+       label='KEA SDA Oct 2026 (KEA office posts)', short='SDA Oct 2026 · P2', kw='KEA SDA October 2026 Kannada English Computer'),
   _kfs('k22g', 'SDA', 'KK', 1, '22 February 2026', 'A1', 'GSKM22226', _N_KK, '2 March 2026', 'kea-sda-kk-2026-paper-1.txt', 'kea-sda-kalyana-karnataka-2026-general-knowledge-question-paper-with-answers'),
   _kfs('k22k', 'SDA', 'KK', 2, '22 February 2026', 'A1', 'KSKA22226', _N_KK, '2 March 2026', 'kea-sda-kk-2026-paper-2.txt', 'kea-sda-kalyana-karnataka-2026-kannada-english-computer-question-paper-with-answers'),
+  _kfs('s25g', 'SDA', 'RPC', 1, '25 January 2026', 'B1', '', _N_RPC, '30 January 2026', 'kea-sda-2026-paper-1.txt', 'kea-sda-2026-general-knowledge-question-paper-with-answers'),
+  _kfs('s25k', 'SDA', 'RPC', 2, '25 January 2026', 'A1', '', _N_RPC, '30 January 2026', 'kea-sda-2026-paper-2.txt', 'kea-sda-2026-kannada-english-computer-question-paper-with-answers'),
+  _kfs('f11g', 'FDA', 'RPC', 1, '11 January 2026', 'A1', 'GFRM11126', _N_RPC, '17 January 2026', 'kea-fda-2026-paper-1.txt', 'kea-fda-2026-general-knowledge-question-paper-with-answers'),
+  _kfs('f11k', 'FDA', 'RPC', 2, '11 January 2026', 'A1', 'KFRA11126', _N_RPC, '17 January 2026', 'kea-fda-2026-paper-2.txt', 'kea-fda-2026-kannada-english-computer-question-paper-with-answers'),
+  _kfs('d21g', 'FDA', 'KK', 1, '21 December 2025', 'A1', 'GFKM211225', _N_KK, '29 December 2025', 'kea-fda-kk-dec-2025-paper-1.txt', 'kea-fda-kalyana-karnataka-december-2025-general-knowledge-question-paper-with-answers',
+       year=2025, label='KEA FDA Dec 2025 (Kalyana Karnataka)', kw='KEA FDA Kalyana Karnataka December 2025 General Knowledge'),
+  _kfs('d21k', 'FDA', 'KK', 2, '21 December 2025', 'A1', '', _N_KK, '23 December 2025, unchanged on 29 December 2025', 'kea-fda-kk-dec-2025-paper-2.txt', 'kea-fda-kalyana-karnataka-december-2025-kannada-english-computer-question-paper-with-answers',
+       year=2025, label='KEA FDA Dec 2025 (Kalyana Karnataka)', keyname="KEA's key (23 December 2025; no change after objections, 29 December 2025)", kw='KEA FDA Kalyana Karnataka December 2025 Kannada English Computer'),
+  _kfs('l23g', 'Assistant', 'RPC', 1, '23 March 2025', 'A1', 'ACJM23325', _N_KLC, '', 'klc-assistant-2025-paper-1.txt', 'karnataka-legislative-council-assistant-junior-assistant-2025-general-knowledge-question-paper-with-answers',
+       year=2025, label='Karnataka Legislative Council Assistant & Jr Assistant 2025', short='KLC Mar 2025 · P1', stage='Assistant / Junior Assistant Paper-1',
+       keyname="KEA's final key (9 April 2025)", kw='Karnataka Legislative Council Assistant Junior Assistant 2025 General Knowledge'),
+  _kfs('l23k', 'Assistant', 'RPC', 2, '23 March 2025', 'A1', 'AJAE23325', _N_KLC, '', 'klc-assistant-2025-paper-2.txt', 'karnataka-legislative-council-assistant-junior-assistant-2025-kannada-english-computer-question-paper-with-answers',
+       year=2025, label='Karnataka Legislative Council Assistant & Jr Assistant 2025', short='KLC Mar 2025 · P2', stage='Assistant / Junior Assistant Paper-2',
+       keyname="KEA's final key (9 April 2025)", kw='Karnataka Legislative Council Assistant Junior Assistant 2025 Kannada English Computer'),
 ]
 KFS_SUBJECTS = [
   ('his', 'History & Culture', 'history-culture', ['Ancient India', 'Medieval India', 'Modern India & Freedom Struggle', 'Karnataka History', 'Art & Culture']),
@@ -951,14 +973,15 @@ def FAQ_KFS(total, npapers):
     T = kfs_text()
     return [
       ('Where can I get KEA FDA and SDA previous year question papers with answers?',
-       f'This page has {total} questions from {npapers} papers of KEA\'s Group-C competitive exams held on {T["held"]}: the FDA-level papers '
-       '(rest of Karnataka, 11 January 2026), the SDA-level papers (rest of Karnataka, 25 January 2026) and the Kalyana Karnataka SDA-level papers '
-       '(22 February 2026), each with Paper-1 General Knowledge and Paper-2 Kannada, English & Computer Knowledge. Every paper is KEA\'s own question '
-       'booklet, with the answer from KEA\'s revised key and an explanation in Kannada and English.'),
+       f'This page has {total} questions from {npapers} papers of KEA\'s FDA/SDA-grade (Group-C clerical) competitive exams from March 2025 to October 2026: '
+       'KEA\'s own SDA posts (26 and 27 October 2026); the Kalyana Karnataka SDA-level papers (22 February 2026); the SDA-level (25 January 2026) and FDA-level '
+       '(11 January 2026) papers for the rest of Karnataka; the Kalyana Karnataka FDA-level papers (21 December 2025); and the Karnataka Legislative Council '
+       'Secretariat Assistant and Junior Assistant papers (23 March 2025). Each has Paper-1 General Knowledge and Paper-2 Kannada, English & Computer Knowledge. '
+       'Every paper is KEA\'s own question booklet, with the answer from KEA\'s revised or final key and an explanation in Kannada and English.'),
       ('Are the answers official?',
-       'Yes. Every answer is from KEA\'s key answers as revised after candidates\' objections (KEA published the revised keys on 17 January, '
-       '30 January and 2 March 2026). Where KEA\'s revised key accepts two options, both are marked correct; questions KEA deleted (grace marks) '
-       'are left out. The explanations are written by Learn with Anil.'),
+       'Yes. Every answer is from KEA\'s key answers as revised after candidates\' objections (KEA\'s final key of 9 April 2025 for the Legislative '
+       'Council papers; revised keys of 29 December 2025, 17 January, 30 January, 2 March and 4 November 2026 for the others). Where KEA accepts two options, '
+       'both are marked correct; questions KEA deleted (grace marks) are left out. The explanations are written by Learn with Anil.'),
       ('What is the KEA FDA/SDA exam pattern?',
        'Two papers on OMR sheets: Paper-1 General Knowledge (100 questions, 100 marks, 2 hours) and Paper-2 General Kannada, General English and '
        'Computer Knowledge (100 questions, 100 marks, 2 hours). A quarter mark is deducted for each wrong answer, and also for a question left blank '
@@ -4323,16 +4346,17 @@ def exam_confs():
            slugp='kea-fda-sda', papers=KFS_PAPERS, subjects=KFS_SUBJECTS, faq=FAQ_KFS, faq_page='/karnataka-fda-sda/faq.html', board='KEA', l2=L2_KN, pb='/karnataka-fda-sda/',
            keyname="KEA's revised key", keyshort="KEA's revised (final) keys",
            kn_name='ಕೆಇಎ ಎಫ್‌ಡಿಎ ಎಸ್‌ಡಿಎ', subj_te=KFS_SUBJ_KN,
-           title="KEA FDA & SDA Previous Year Question Papers with Answers – 2026 (GK, Kannada, English, Computer), Kannada & English | Learn with Anil",
+           title="KEA FDA & SDA Previous Year Question Papers with Answers – 2025 & 2026 (GK, Kannada, English, Computer), Kannada & English | Learn with Anil",
            h1='KEA FDA &amp; SDA previous year question papers <em>with answers.</em>',
            aka=('Karnataka Examinations Authority (KEA) Group-C recruitment: First Division Assistant (FDA), Second Division Assistant (SDA) and equivalent posts '
-                '(Accounts Assistant, Junior Assistant, GP Secretary, Warden). Paper-1 General Knowledge and Paper-2 Kannada, English & Computer Knowledge, with KEA\'s revised key.'),
+                '(Accounts Assistant, Junior Assistant, GP Secretary, Warden), KEA\'s own SDA posts and the Legislative Council Secretariat\'s Assistant and Junior Assistant posts. '
+                'Paper-1 General Knowledge and Paper-2 Kannada, English & Computer Knowledge, with KEA\'s revised key.'),
            aka_short='KEA Group-C: First and Second Division Assistant and equivalent posts',
            l2line='ಕೆಇಎ ಎಫ್‌ಡಿಎ, ಎಸ್‌ಡಿಎ ಹಿಂದಿನ ವರ್ಷದ ಪ್ರಶ್ನೆಪತ್ರಿಕೆಗಳು ಅಂತಿಮ ಕೀ ಉತ್ತರಗಳೊಂದಿಗೆ — ಸಾಮಾನ್ಯ ಜ್ಞಾನ, ಸಾಮಾನ್ಯ ಕನ್ನಡ, ಇಂಗ್ಲಿಷ್, ಕಂಪ್ಯೂಟರ್ ಜ್ಞಾನ; ಕನ್ನಡ ಮತ್ತು ಇಂಗ್ಲಿಷ್‌ನಲ್ಲಿ ವಿವರಣೆಗಳು; ಎಲ್ಲಾ ಪರೀಕ್ಷೆಗಳಿಗೆ ಒಂದೇ ₹149 ಆಲ್-ಇನ್-ಒನ್ ಪಾಸ್.',
-           desc=lambda t: (f"KEA FDA and SDA previous year question papers with answers from KEA's revised key: the 2026 FDA-level, SDA-level and Kalyana Karnataka "
-                           f"papers, Paper-1 General Knowledge and Paper-2 Kannada, English & Computer Knowledge. {t:,} questions in Kannada and English with explanations; "
+           desc=lambda t: (f"KEA FDA and SDA previous year question papers with answers from KEA's revised key: the 2025 and 2026 FDA-level, SDA-level, Kalyana Karnataka "
+                           f"and Legislative Council Assistant papers, Paper-1 General Knowledge and Paper-2 Kannada, English & Computer Knowledge. {t:,} questions in Kannada and English with explanations; "
                            f"subject-wise practice and 2-hour timed mock tests for Karnataka FDA, SDA and Group-C aspirants."),
-           eyebrow='KEA · Karnataka Group-C: FDA & SDA · 2026',
+           eyebrow='KEA · Karnataka Group-C: FDA & SDA · 2025–2026',
            notes_title='Study material for KEA FDA & SDA',   # Anil, 16 Nov 2026: the Karnataka economy book ("pls upload it"); 2 Dec 2026: Computer Knowledge book (kacomp-en, "develop a book on it and upload in site")
            notes_seo=('KEA FDA SDA Books – Computer Knowledge (Paper 2), Karnataka History, Geography & Economy (Paper 1) with KEA 2026 Questions (Free Sample PDFs) | Learn with Anil',
                       'KEA FDA and SDA study material by Jupudi Anil Kumar: three books. Computer Knowledge for Paper-2 (all 90 KEA 2026 computer questions in English and Kannada, 15 chapters, 232 practice MCQs), Karnataka History, Culture & Geography (all 45 KEA 2026 questions) and Karnataka Economy, Co-operation, Panchayat Raj & Rural Development (all 59), with the official answers. Free sample chapters.'),
@@ -5397,7 +5421,7 @@ def exam_terms(e, cat):
     if e['id'] == 'sbi-po': words += ['sbi', 'state bank', 'state bank of india', 'po', 'probationary officer', 'bank po', 'banking', 'bank exam', 'sbi po mock test']
     if e['id'] == 'ibps-so': words += ['ibps', 'so', 'specialist officer', 'it officer', 'agriculture field officer', 'afo', 'hr officer', 'personnel officer', 'marketing officer', 'banking', 'bank exam', 'ibps so mock test']
     if e['id'] == 'ibps-rrb': words += ['ibps', 'rrb', 'regional rural bank', 'gramin bank', 'grameena bank', 'clerk', 'office assistant', 'multipurpose', 'rrb clerk', 'rrb po', 'officer scale', 'banking', 'bank exam', 'ibps rrb mock test', 'आरआरबी', 'क्लर्क']
-    if e['id'] == 'karnataka-fda-sda': words += ['kea', 'karnataka examinations authority', 'kpsc', 'fda', 'sda', 'first division assistant', 'second division assistant', 'fda sda', 'karnataka fda', 'karnataka sda', 'group c', 'group-c', 'junior assistant', 'gp secretary', 'accounts assistant', 'warden', 'karnataka', 'kannada', 'general kannada', 'kalyana karnataka', 'hyderabad karnataka', 'ಎಫ್‌ಡಿಎ', 'ಎಸ್‌ಡಿಎ', 'ಪ್ರಥಮ ದರ್ಜೆ ಸಹಾಯಕ', 'ದ್ವಿತೀಯ ದರ್ಜೆ ಸಹಾಯಕ', 'ಸಾಮಾನ್ಯ ಕನ್ನಡ']
+    if e['id'] == 'karnataka-fda-sda': words += ['kea', 'karnataka examinations authority', 'kpsc', 'fda', 'sda', 'first division assistant', 'second division assistant', 'fda sda', 'karnataka fda', 'karnataka sda', 'group c', 'group-c', 'junior assistant', 'gp secretary', 'accounts assistant', 'warden', 'karnataka', 'kannada', 'general kannada', 'kalyana karnataka', 'hyderabad karnataka', 'legislative council', 'vidhana parishat', 'klc', 'assistant', 'kea sda', 'kea fda 2025', 'ಎಫ್‌ಡಿಎ', 'ಎಸ್‌ಡಿಎ', 'ಪ್ರಥಮ ದರ್ಜೆ ಸಹಾಯಕ', 'ದ್ವಿತೀಯ ದರ್ಜೆ ಸಹಾಯಕ', 'ಸಾಮಾನ್ಯ ಕನ್ನಡ']
     # Karnataka exams added 16 Nov 2026 (upcoming): what students type for them
     KA_WORDS = {'kea-vao': ['vao', 'village accountant', 'village administrative officer', 'grama aadalitha adhikari', 'revenue department', 'ಗ್ರಾಮ ಆಡಳಿತ ಅಧಿಕಾರಿ', 'ಗ್ರಾಮ ಲೆಕ್ಕಿಗ'],
                 'kpsc-pdo': ['pdo', 'panchayat development officer', 'rdpr', 'gram panchayat', 'ಪಂಚಾಯತ್ ಅಭಿವೃದ್ಧಿ ಅಧಿಕಾರಿ'],
@@ -8030,15 +8054,15 @@ LANDINGS = {
   'kea-pyqs.html': dict(   # Anil, 15 Nov 2026: Karnataka exams, starting with KEA FDA/SDA
       board='KEA', ename='KEA', crumb='KEA PYQs', lang='kn',
       title='KEA Previous Year Question Papers with Answers – FDA & SDA PYQs (GK, Kannada, English, Computer), Kannada & English | Learn with Anil',
-      desc='KEA (Karnataka Examinations Authority) previous year question papers in one place: the 2026 FDA-level, SDA-level and Kalyana Karnataka Group-C papers, '
+      desc='KEA (Karnataka Examinations Authority) previous year question papers in one place: the 2025 and 2026 FDA-level, SDA-level, Kalyana Karnataka and Legislative Council Group-C papers, '
            'Paper-1 General Knowledge and Paper-2 Kannada, English & Computer Knowledge, {n} questions with KEA\'s revised key and explanations in Kannada and English. '
            'Practise them online with one ₹149 All-in-One Pass for every exam.',
       h1='KEA previous question papers with answers',
       lede="Every KEA question paper on Learn with Anil, {n} questions in all. Each is KEA's own question booklet with the answer from KEA's revised key, "
            "and every question has a short explanation in Kannada and English.",
-      intro='<p>Looking for the KEA FDA or SDA question paper 2026 with the key answer, General Kannada (ಸಾಮಾನ್ಯ ಕನ್ನಡ) previous questions, or a Karnataka FDA SDA mock test in Kannada? '
+      intro='<p>Looking for the KEA FDA or SDA question paper 2026 or 2025 with the key answer, General Kannada (ಸಾಮಾನ್ಯ ಕನ್ನಡ) previous questions, or a Karnataka FDA SDA mock test in Kannada? '
             'They are all here: open a paper to see its questions, or practise it online with answers and explanations.</p>'
-            '<p lang="kn">ಕೆಇಎ ಎಫ್‌ಡಿಎ, ಎಸ್‌ಡಿಎ ಹಿಂದಿನ ವರ್ಷದ ಪ್ರಶ್ನೆಪತ್ರಿಕೆಗಳು (2026) ಅಂತಿಮ ಕೀ ಉತ್ತರಗಳೊಂದಿಗೆ — ಸಾಮಾನ್ಯ ಜ್ಞಾನ, ಸಾಮಾನ್ಯ ಕನ್ನಡ, ಇಂಗ್ಲಿಷ್, ಕಂಪ್ಯೂಟರ್ ಜ್ಞಾನ; ಕನ್ನಡ ಮತ್ತು ಇಂಗ್ಲಿಷ್‌ನಲ್ಲಿ ವಿವರಣೆಗಳು; ಎಲ್ಲಾ ಪರೀಕ್ಷೆಗಳಿಗೆ ಒಂದೇ ₹149 ಆಲ್-ಇನ್-ಒನ್ ಪಾಸ್.</p>'
+            '<p lang="kn">ಕೆಇಎ ಎಫ್‌ಡಿಎ, ಎಸ್‌ಡಿಎ ಹಿಂದಿನ ವರ್ಷದ ಪ್ರಶ್ನೆಪತ್ರಿಕೆಗಳು (2025, 2026) ಅಂತಿಮ ಕೀ ಉತ್ತರಗಳೊಂದಿಗೆ — ಸಾಮಾನ್ಯ ಜ್ಞಾನ, ಸಾಮಾನ್ಯ ಕನ್ನಡ, ಇಂಗ್ಲಿಷ್, ಕಂಪ್ಯೂಟರ್ ಜ್ಞಾನ; ಕನ್ನಡ ಮತ್ತು ಇಂಗ್ಲಿಷ್‌ನಲ್ಲಿ ವಿವರಣೆಗಳು; ಎಲ್ಲಾ ಪರೀಕ್ಷೆಗಳಿಗೆ ಒಂದೇ ₹149 ಆಲ್-ಇನ್-ಒನ್ ಪಾಸ್.</p>'
             '<p class="note">KEA FDA &amp; SDA 2026: <a href="/kea-fda-sda-notification-2026.html">four notifications, 5,544 posts, exams 8–17 January 2027</a>. '
             'Full papers with a 2-hour timer: <a href="/karnataka-fda-sda/mock-test.html">KEA FDA SDA mock test</a>. '
             'Hall ticket, Kannada test, 5th circle rule, cut-off, salary: <a href="/karnataka-fda-sda/faq.html">questions students ask, answered</a>.</p>',
