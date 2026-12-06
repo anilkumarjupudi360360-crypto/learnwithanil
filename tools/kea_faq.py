@@ -250,12 +250,15 @@ def _sections(total, npapers, nmocks, price):
        f'ಈ ಪುಸ್ತಕಗಳು ಸದ್ಯ ಇಂಗ್ಲಿಷ್‌ನಲ್ಲಿವೆ. ನೋಡಿ: {notes_kn}.</li>'
        '<li>ಕರ್ನಾಟಕದ ಸುದ್ದಿಯನ್ನೂ ಒಳಗೊಂಡ ಒಂದು ಮಾಸಿಕ ಪ್ರಚಲಿತ ವಿದ್ಯಮಾನ ಮೂಲ.</li></ul>'),
       ('Where can I get previous papers with answers and explanations?',
-       f'<p>On our {pyq} page: all {npapers} papers of KEA\'s 2026 Group-C exams, the FDA level (11 January 2026), the SDA level (25 January 2026) '
-       f'and the Kalyana Karnataka SDA level (22 February 2026), Paper-1 and Paper-2 each. That is {total} questions, with answers from KEA\'s revised '
-       f'keys and explanations in Kannada and English. KEA\'s own scanned booklets and keys are on {kea} under previous question papers.</p>',
+       f'<p>On our {pyq} page: {npapers} papers of KEA\'s FDA/SDA-grade exams from March 2025 to October 2026, Paper-1 and Paper-2 each: '
+       f'KEA\'s own SDA posts (26–27 October 2026), the Kalyana Karnataka SDA level (22 February 2026), the SDA level (25 January 2026), the FDA level '
+       f'(11 January 2026), the Kalyana Karnataka FDA level (21 December 2025) and the Legislative Council Assistant / Junior Assistant posts (23 March 2025). '
+       f'That is {total} questions, with answers from KEA\'s revised or final keys and explanations in Kannada and English. KEA\'s own scanned booklets '
+       f'and keys are on {kea} under previous question papers.</p>',
        'ಉತ್ತರ ಮತ್ತು ವಿವರಣೆ ಸಹಿತ ಹಿಂದಿನ ಪ್ರಶ್ನೆಪತ್ರಿಕೆಗಳು ಎಲ್ಲಿ ಸಿಗುತ್ತವೆ?',
-       f'<p>ನಮ್ಮ {pyq_kn} ಪುಟದಲ್ಲಿ: ಕೆಇಎಯ 2026ರ ಗ್ರೂಪ್-ಸಿ ಪರೀಕ್ಷೆಗಳ ಎಲ್ಲ {npapers} ಪತ್ರಿಕೆಗಳು — ಎಫ್‌ಡಿಎ ಮಟ್ಟ (11 ಜನವರಿ 2026), ಎಸ್‌ಡಿಎ ಮಟ್ಟ (25 ಜನವರಿ 2026), '
-       f'ಕಲ್ಯಾಣ ಕರ್ನಾಟಕ ಎಸ್‌ಡಿಎ ಮಟ್ಟ (22 ಫೆಬ್ರವರಿ 2026), ಪ್ರತಿಯೊಂದರ ಪತ್ರಿಕೆ-1 ಮತ್ತು ಪತ್ರಿಕೆ-2. ಒಟ್ಟು {total} ಪ್ರಶ್ನೆಗಳು, ಕೆಇಎಯ ಪರಿಷ್ಕೃತ ಕೀ ಉತ್ತರ ಮತ್ತು '
+       f'<p>ನಮ್ಮ {pyq_kn} ಪುಟದಲ್ಲಿ: ಮಾರ್ಚ್ 2025ರಿಂದ ಅಕ್ಟೋಬರ್ 2026ರವರೆಗಿನ ಕೆಇಎಯ ಎಫ್‌ಡಿಎ/ಎಸ್‌ಡಿಎ ದರ್ಜೆಯ ಪರೀಕ್ಷೆಗಳ {npapers} ಪತ್ರಿಕೆಗಳು — ಕೆಇಎಯ ಸ್ವಂತ ಎಸ್‌ಡಿಎ ಹುದ್ದೆಗಳು (26–27 ಅಕ್ಟೋಬರ್ 2026), '
+       f'ಕಲ್ಯಾಣ ಕರ್ನಾಟಕ ಎಸ್‌ಡಿಎ ಮಟ್ಟ (22 ಫೆಬ್ರವರಿ 2026), ಎಸ್‌ಡಿಎ ಮಟ್ಟ (25 ಜನವರಿ 2026), ಎಫ್‌ಡಿಎ ಮಟ್ಟ (11 ಜನವರಿ 2026), ಕಲ್ಯಾಣ ಕರ್ನಾಟಕ ಎಫ್‌ಡಿಎ ಮಟ್ಟ (21 ಡಿಸೆಂಬರ್ 2025) '
+       f'ಮತ್ತು ವಿಧಾನ ಪರಿಷತ್ತಿನ ಸಹಾಯಕ / ಕಿರಿಯ ಸಹಾಯಕ ಹುದ್ದೆಗಳು (23 ಮಾರ್ಚ್ 2025), ಪ್ರತಿಯೊಂದರ ಪತ್ರಿಕೆ-1 ಮತ್ತು ಪತ್ರಿಕೆ-2. ಒಟ್ಟು {total} ಪ್ರಶ್ನೆಗಳು, ಕೆಇಎಯ ಪರಿಷ್ಕೃತ/ಅಂತಿಮ ಕೀ ಉತ್ತರ ಮತ್ತು '
        f'ಕನ್ನಡ-ಇಂಗ್ಲಿಷ್ ವಿವರಣೆಗಳೊಂದಿಗೆ. ಕೆಇಎಯ ಮೂಲ ಪ್ರಶ್ನೆಪುಸ್ತಿಕೆಗಳು ಮತ್ತು ಕೀ ಉತ್ತರಗಳು {kea} ನಲ್ಲಿ ಹಿಂದಿನ ಪ್ರಶ್ನೆಪತ್ರಿಕೆಗಳ ವಿಭಾಗದಲ್ಲಿವೆ.</p>'),
       ('Are there good mock tests, free or paid?',
        f'<p>{mock}: {nmocks} full mocks, each with Paper-1 and Paper-2 (100 questions and 2 hours each) in KEA\'s 2026 pattern, in Kannada and '
