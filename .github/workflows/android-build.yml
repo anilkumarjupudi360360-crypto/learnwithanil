@@ -1,0 +1,57 @@
+# Builds the Learn with Anil Android app (Trusted Web Activity of https://learnwithanil.in).
+# Runs on every push to the android-app branch. The unsigned release bundle (.aab), a debug APK
+# and the build log are force-pushed to the android-builds branch (one commit, no history).
+# The release bundle is signed outside GitHub with the private upload key (never in this repo).
+name: Android app build
+
+on:
+  push:
+    branches: [android-app]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: android-build
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Build release bundle and debug APK
+        working-directory: android
+        run: |
+          set -o pipefail
+          chmod +x gradlew
+          ./gradlew --no-daemon --stacktrace bundleRelease assembleDebug 2>&1 | tee ../build.log
+
+      - name: Publish outputs to the android-builds branch
+        if: always()
+        env:
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+          SHA: ${{ github.sha }}
+          STATUS: ${{ job.status }}
+        run: |
+          mkdir -p out
+          cp android/app/build/outputs/bundle/release/app-release.aab out/ 2>/dev/null || true
+          cp android/app/build/outputs/apk/debug/app-debug.apk out/ 2>/dev/null || true
+          tail -c 200000 build.log > out/build.log 2>/dev/null || true
+          printf '%s %s %s\n' "$SHA" "$STATUS" "$(date -u +%FT%TZ)" > out/STATUS
+          cd out
+          git init -q -b android-builds
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Android build of $SHA ($STATUS)"
+          git push -f "https://x-access-token:${TOKEN}@github.com/${REPO}.git" android-builds

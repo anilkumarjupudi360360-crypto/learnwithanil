@@ -1,0 +1,48 @@
+{
+  "packageId": "in.learnwithanil.app",
+  "host": "learnwithanil.in",
+  "name": "Learn with Anil",
+  "launcherName": "Learn with Anil",
+  "display": "standalone",
+  "themeColor": "#1846C7",
+  "themeColorDark": "#1846C7",
+  "navigationColor": "#FFFFFF",
+  "navigationColorDark": "#000000",
+  "navigationDividerColor": "#E3E8F2",
+  "navigationDividerColorDark": "#000000",
+  "backgroundColor": "#F3F6FB",
+  "enableNotifications": false,
+  "startUrl": "/?source=twa",
+  "iconUrl": "https://learnwithanil.in/icon-512.png",
+  "maskableIconUrl": "https://learnwithanil.in/icon-maskable-512.png",
+  "splashScreenFadeOutDuration": 300,
+  "signingKey": {
+    "path": "./upload.jks",
+    "alias": "upload"
+  },
+  "appVersionName": "1.0.0",
+  "appVersionCode": 1,
+  "shortcuts": [],
+  "generatorApp": "bubblewrap-cli",
+  "webManifestUrl": "https://learnwithanil.in/manifest.webmanifest",
+  "fallbackType": "customtabs",
+  "features": {
+    "playBilling": {
+      "enabled": true
+    }
+  },
+  "alphaDependencies": {
+    "enabled": false
+  },
+  "enableSiteSettingsShortcut": true,
+  "isChromeOSOnly": false,
+  "isMetaQuest": false,
+  "fullScopeUrl": "https://learnwithanil.in/",
+  "minSdkVersion": 24,
+  "orientation": "default",
+  "fingerprints": [],
+  "additionalTrustedOrigins": [],
+  "retainedBundles": [],
+  "displayOverride": [],
+  "appVersion": "1.0.0"
+}
