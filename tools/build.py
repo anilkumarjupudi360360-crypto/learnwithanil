@@ -6145,7 +6145,7 @@ def FAQ_EPFO(total, npapers):
         'Yes. Open the mock test page and take a real APFC or EO/AO paper with a timer, ' if eo else 'Yes. Open the mock test page and take the real 2023 paper with a timer, ')
        + 'or tap Create a quiz to choose subjects such as Labour Laws, Social Security or Accounting. You get your score, the ' + ('' if E['nokey'] else 'official ') + 'answer and an explanation for every question. '
        'For new questions, Sankalpa EPFO is our series of 11 full-length APFC mock tests in UPSC\'s pattern (120 questions, 2 hours, English and Hindi); '
-       'Mocks 1 to 10 are out (from Mock 2 on, every question is modelled on a question UPSC asked in its EPFO papers), with three Current Affairs tests (50 questions each, November 2025 to November 2026) from our EPFO Current Affairs 2026 book, '
+       'Mocks 1 to 11 are out (from Mock 2 on, every question is modelled on a question UPSC asked in its EPFO papers), with three Current Affairs tests (50 questions each, November 2025 to November 2026) from our EPFO Current Affairs 2026 book, '
        'and all of it is included in the same All-in-One Pass.'),
       ('Do I need to register?',
        'Only once, and it is free. Before your first quiz or test you enter your name, phone, email and district one time; after that one ₹149 All-in-One Pass opens the previous papers of every exam for 12 months. There is no password.'),
@@ -9814,7 +9814,7 @@ MOCK_PACKS = {
                            'Current Affairs tests: the 150 practice questions of our EPFO Current Affairs 2026 book (November 2025 to November 2026: '
                            'schemes, labour and social security, economy, international, reports, awards and sports, science and environment) as three '
                            'timed tests of 50 questions, in English, each chapter also as a short sectional.'],
-                    mocks=[dict(id=f'bk-epfomk-{i}', name=f'Mock {i}', track='full', qn=120, mins=120, live=(i <= 10),   # Mocks 9+ (PYQ-based) from 6 Dec 2026; Mocks 6-8 (PYQ-based) on 29-30 Nov 2026; Mock 1 on 16 Nov 2026; Mocks 2-4 (PYQ-based, Anil 22 Nov 2026) from 22 Nov 2026; Mock 5 on 26 Nov 2026 (Anil: 'make EPFO tests 14' -> 11 full mocks + 3 CA tests)
+                    mocks=[dict(id=f'bk-epfomk-{i}', name=f'Mock {i}', track='full', qn=120, mins=120, live=(i <= 11),   # Mocks 9+ (PYQ-based) from 6 Dec 2026; Mocks 6-8 (PYQ-based) on 29-30 Nov 2026; Mock 1 on 16 Nov 2026; Mocks 2-4 (PYQ-based, Anil 22 Nov 2026) from 22 Nov 2026; Mock 5 on 26 Nov 2026 (Anil: 'make EPFO tests 14' -> 11 full mocks + 3 CA tests)
                                 parts=[('eng', 'General English', ['eng']), ('ih', 'History & Freedom Struggle', ['ih']),
                                        ('cur', 'Current Events', ['cur']), ('pol', 'Indian Polity', ['pol']), ('eco', 'Indian Economy', ['eco']),
                                        ('acc', 'Accounting Principles', ['acc']), ('lab', 'Industrial Relations & Labour Laws', ['lab']),
