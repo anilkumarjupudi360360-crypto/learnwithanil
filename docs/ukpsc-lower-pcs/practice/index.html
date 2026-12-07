@@ -24,7 +24,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&family=Source+Sans+3:wght@400;500;600;700&family=Noto+Sans+Telugu:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Noto+Sans+Kannada:wght@400;500;600;700&family=Noto+Sans+Gujarati:wght@400;500;600;700&family=Noto+Sans+Oriya:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="/shared/385284d5cbbc.css">
+<link rel="stylesheet" href="/shared/3f7549f705cf.css">
 
 </head>
 <body>
@@ -195,6 +195,26 @@ function runRestore(tk){
   QZ = Object.assign(q, {t0: Date.now() - used*1000, pausedMs:0, timerOff:off, offAt: off ? Date.now() : 0, away:false}); delete QZ.used;
   UI.confirmSubmit = false; go("quiz"); setTimeout(()=>toast("Welcome back: your test is just where you left it."), 300); return true;
 }
+/* Past results (a student, 7 Dec 2026: "the Result Analysis cannot be seen after we write the test and exit"): the last 20 finished
+   tests and quizzes are kept on this device with their answers, so the result page, its topic-wise analysis and the solutions can be
+   opened again later from the test's row ("View result") or from "Your recent quizzes". */
+const RESK = "lwa-"+EKEY+"-results-v1";
+function resList(){ try{ const v = JSON.parse(localStorage.getItem(RESK)||"[]"); return Array.isArray(v) ? v : []; }catch(_){ return []; } }
+function resStore(res, tk){
+  const r = {tk:tk||"", title:res.title, mode:res.mode, source:res.source, ids:res.ids, total:res.total, ans:res.ans, secs:res.secs, c:res.c, w:res.w, k:res.k, at:res.at};
+  let L = resList().filter(x=>x.at!==r.at); L.unshift(r); L = L.slice(0, 20);
+  for(let n = L.length; n > 0; n--){ try{ localStorage.setItem(RESK, JSON.stringify(L.slice(0, n))); return; }catch(_){} }   // storage full: keep fewer
+}
+const resFind = (at, tk)=> resList().find(x=> at ? x.at===+at : x.tk===tk);
+async function openResult(at, tk){
+  const r = resFind(at, tk); if(!r){ toast("This result is not saved on this device."); return; }
+  let miss = r.ids.filter(id=>!QMAP[id]);
+  const mk = /^mock:([a-z0-9-]+)/.exec(r.tk||"");
+  if(miss.length && mk && PAYC && PAYC.mock && ST.name){ toast("Loading your result…"); try{ await loadMock(mk[1], true); }catch(_){} miss = r.ids.filter(id=>!QMAP[id]); }
+  if(miss.length){ toast(mk ? "Please log in with your pass on this device to see this result." : "This result's questions are not available here."); return; }
+  stopTimer(); QZ = null; UI.rFilter = "all";
+  LAST = Object.assign({added:0, mastered:0}, r, {past:true}); go("result"); window.scrollTo(0,0);
+}
 function tresSave(tk, res){
   S.tres = S.tres || {}; const o = S.tres[tk] || {}, r = {c:res.c, w:res.w, k:res.k, n:res.total, at:res.at, secs:res.secs, mode:res.mode};
   S.tres[tk] = {last:r, best:(!o.best || r.c > o.best.c) ? r : o.best, tries:(o.tries||0)+1};
@@ -210,6 +230,9 @@ function decorateTests(root){   // fill the marks column and show Resume on ever
     if(!mk) return;
     const v = mk.querySelector(".tmv"), sm = mk.querySelector(".tms");
     mk.classList.toggle("done", !!r); mk.classList.toggle("run", !r && !!run);
+    let vb = mk.querySelector(".tview"); const saved = r && resList().find(x=>tks.includes(x.tk));
+    if(saved && !vb){ vb = document.createElement("button"); vb.type = "button"; vb.className = "tview"; vb.dataset.act = "viewres"; vb.textContent = "📊 View result & analysis"; mk.appendChild(vb); }
+    if(vb){ vb.hidden = !saved; if(saved) vb.dataset.at = saved.at; }
     if(r){ const L = r.last, B = r.best; v.textContent = L.c+" / "+L.n; sm.textContent = (pct(L.c,L.n)||0)+"% · "+(L.mode==="test"?"timed test":"practice")+" · "+shortDate(L.at)+(r.tries>1 ? " · best "+B.c+"/"+B.n : "")+(run ? " · new attempt in progress" : ""); }
     else if(run){ v.textContent = "In progress"; sm.textContent = Object.keys(run.QZ.ans||{}).length+" of "+run.QZ.ids.length+" answered · "+shortDate(run.at); }
     else { v.textContent = "—"; sm.textContent = "Not attempted yet"; }
@@ -1370,7 +1393,7 @@ function renderHomeDynamic(){
   if(S.history.length){
     r.hidden=false;
     r.innerHTML = `<div class="section-title"><h2>Your recent quizzes</h2><a class="btn btn-ghost btn-sm" href="/ukpsc-lower-pcs/mistakes/">My Mistakes</a></div>
-      <ul class="card hist">${S.history.slice(0,5).map(h=>{ const p=pct(h.c,h.n), b=band(p); return `<li><div style="min-width:0"><div class="t">${esc(h.title)}</div><div class="d">${fmtDate(h.at)} · ${fmtTime(h.secs)}</div></div><span class="mono">${h.c}/${h.n}</span><span class="pill ${b==="none"?"":b}">${p}%</span></li>`; }).join("")}</ul>`;
+      <ul class="card hist">${S.history.slice(0,5).map(h=>{ const p=pct(h.c,h.n), b=band(p); const sv = resFind(h.at); return `<li${sv?` class="hres" data-act="viewres" data-at="${h.at}" role="button" tabindex="0" title="View result and analysis"`:""}><div style="min-width:0"><div class="t">${esc(h.title)}</div><div class="d">${fmtDate(h.at)} · ${fmtTime(h.secs)}</div></div><span class="mono">${h.c}/${h.n}</span><span class="pill ${b==="none"?"":b}">${p}%</span></li>`; }).join("")}</ul>`;
   } else { r.hidden=true; r.innerHTML=""; }
 }
 
@@ -1392,6 +1415,7 @@ function vSectionals(){
     <div class="sv">${svHTML(DATA.secHtml||"")}</div></div>`;
 }
 function linkAction(sp){   // a link to this exam with ?buy / ?pdf / ?mock / ?sec / ?practice / ?test: do it here (same as on page load)
+  const rs = sp.get("res"); if(rs){ openResult(0, rs); return true; }
   const bk = sp.get("buy"); if(bk==="pyq" || bk==="mock" || bk==="combo"){ openPay(bk); return true; }
   const pd = sp.get("pdf"); if(pd && (DATA.pdfs||{})[pd]){ paperPdf(pd); return true; }
   const mk = sp.get("mock"); if(mk && /^[a-z0-9-]+$/.test(mk)){ startMock(mk, sp.get("part")||"", sp.get("mode")||"", !!sp.get("resume")); return true; }
@@ -1673,6 +1697,7 @@ function finishQuiz(){
   if(QZ.source==="daily"){ S.daily = {d: dayIST(), c: res.c, n: res.ids.length}; res.streak = bumpStreak().n; track("daily_done", {exam: DATA.examShort||"", correct: res.c}); }
   if(QZ.source==="try") res.tryPaper = QZ.tryPaper;
   if(QZ.tk){ tresSave(QZ.tk, res); runDel(QZ.tk); }
+  resStore(res, QZ.tk);
   S.history.unshift({at:res.at,title:res.title,n:res.ids.length,c:res.c,w:res.w,k:res.k,secs:res.secs});
   S.history = S.history.slice(0,12);
   save(); progSave(); LAST = res; QZ = null; UI.rFilter="all";
@@ -1754,10 +1779,11 @@ function vResult(){
           <div class="g"><b>${r.c}</b><span>Correct</span></div><div class="r"><b>${r.w}</b><span>Wrong</span></div>
           <div class="s"><b>${r.k}</b><span>Skipped</span></div><div><b style="font-family:var(--f-mono);font-size:22px">${fmtTime(r.secs)}</b><span>Time taken</span></div>
         </div>
-        <p class="muted" style="font-size:15px">${r.total && r.total>n? `You answered ${n} of ${r.total} questions; the rest were not counted. `:""}${r.added?`<b style="color:var(--ink)">${r.added} question${r.added===1?"":"s"}</b> added to My Mistakes. `:""}${r.mastered? `<b style="color:var(--good)">${r.mastered}</b> cleared from My Mistakes after two correct answers in a row. `:""}${!r.added&&!r.mastered? "No new mistakes from this quiz.":""}</p>
+        <p class="muted" style="font-size:15px">${r.total && r.total>n? `You answered ${n} of ${r.total} questions; the rest were not counted. `:""}${r.added?`<b style="color:var(--ink)">${r.added} question${r.added===1?"":"s"}</b> added to My Mistakes. `:""}${r.mastered? `<b style="color:var(--good)">${r.mastered}</b> cleared from My Mistakes after two correct answers in a row. `:""}${!r.added&&!r.mastered&&!r.past? "No new mistakes from this quiz.":""}</p>
       </div>
     </section>
-    ${goodScore(r) ? happyCard(r) : ""}${rankLine(r)}${resultExtra(r)}
+    ${r.past ? `<p class="muted" style="margin:-6px 0 12px;font-size:14px">Saved result · ${esc(new Date(r.at).toLocaleString(undefined,{day:"numeric",month:"short",hour:"numeric",minute:"2-digit"}))}</p>` : ""}
+    ${goodScore(r) && !r.past ? happyCard(r) : ""}${rankLine(r)}${r.past ? "" : resultExtra(r)}
     ${upsellCard()}
     ${goodScore(r) ? "" : shareBlock()}
     <section class="card" style="overflow:hidden">
@@ -2506,6 +2532,7 @@ document.addEventListener("click", e=>{
     case "payclose": { closePay(); break; }
     case "paperpractice": { const p=PMAP[b.dataset.paper]; startQuiz(QS.filter(q=>q.p===p.id).map(q=>q.id), p.title, "practice", "paper", p.mins, "paper:"+p.id); break; }
     case "papertest": { const p=PMAP[b.dataset.paper]; startQuiz(QS.filter(q=>q.p===p.id && isMCQ(q)).map(q=>q.id), p.title+" · Timed test", "test", "paper", p.mins, "test:"+p.id); break; }
+    case "viewres": openResult(b.dataset.at); break;
     case "resumetest": { if(!runRestore(b.dataset.tk)) toast("That test could not be resumed. Please start it again."); break; }
     case "pick": { const id=QZ.ids[QZ.i]; const j=+b.dataset.i; delete QZ.chk[id]; if(QZ.ans[id]===j) delete QZ.ans[id]; else QZ.ans[id]=j; render(); break; }   // practice and test alike: answers are marked only after submit
     case "check": { const id=QZ.ids[QZ.i]; if(QZ.ans[id]===undefined) return; QZ.chk[id]=true; render(); break; }
@@ -2718,6 +2745,8 @@ function start(data){
     if(bk==="pyq" || bk==="mock" || bk==="combo"){ history.replaceState(null, "", location.pathname); syncLang(); render(); openPay(bk); return; }
     const pd = sp.get("pdf");   // ?pdf=<paper id>: that paper's booklet PDF (All-in-One Pass), from the PYQs page
     if(pd && (DATA.pdfs||{})[pd]){ history.replaceState(null, "", location.pathname); syncLang(); if(PAPERS.some(p=>p.id===pd)) go("papers"); else render(); setTimeout(()=>paperPdf(pd), 300); return; }
+    const rs = sp.get("res");   // ?res=<test key>: that test's last saved result (the "View result" link on the mock-test and PYQ pages)
+    if(rs){ history.replaceState(null, "", location.pathname); syncLang(); render(); openResult(0, rs); return; }
     const mk = sp.get("mock");  // ?mock=<mock id>[&part=ari|rea|gs]: a Mission Khaki mock or one of its sections
     if(mk && /^[a-z0-9-]+$/.test(mk)){ history.replaceState(null, "", location.pathname); syncLang(); render(); startMock(mk, sp.get("part")||"", sp.get("mode")||"", !!sp.get("resume")); return; }
     const sec = sp.get("sec");  // ?sec=<subject id>: a PYQ sectional test (every previous question from one subject)

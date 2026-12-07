@@ -35,6 +35,7 @@ table.mtab tr.msoon td{color:var(--muted);background:var(--surface-2,#f1f5f9)}
 .tml{font-size:11.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--muted,#55627C)}
 .tmv{font-size:22px;font-weight:800;color:var(--ink,#0D1830)}
 .tmk.done .tmv{color:#0E7A43}.tmk.run .tmv{color:#9A3412;font-size:17px}
+.tmk .tview{margin-top:6px;align-self:flex-start;border:1px solid #0E7A43;background:#fff;color:#0E7A43;font-size:13px;font-weight:700;padding:5px 10px;border-radius:8px;text-decoration:none}.tmk .tview:hover{background:#E9F7EF}
 .tms{font-size:12.5px;color:var(--muted,#55627C)}
 .tbtns{display:flex;flex-wrap:wrap;gap:6px}
 .mbtn.tres{background:#FFF1E6;border-color:#C2410C;color:#9A3412}.tres[hidden],.trow [hidden]{display:none!important}

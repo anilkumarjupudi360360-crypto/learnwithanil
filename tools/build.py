@@ -7184,6 +7184,7 @@ table.mtab tr.msoon td{color:var(--muted);background:var(--surface-2,#f1f5f9)}
 .tml{font-size:11.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--muted,#55627C)}
 .tmv{font-size:22px;font-weight:800;color:var(--ink,#0D1830)}
 .tmk.done .tmv{color:#0E7A43}.tmk.run .tmv{color:#9A3412;font-size:17px}
+.tmk .tview{margin-top:6px;align-self:flex-start;border:1px solid #0E7A43;background:#fff;color:#0E7A43;font-size:13px;font-weight:700;padding:5px 10px;border-radius:8px;text-decoration:none}.tmk .tview:hover{background:#E9F7EF}
 .tms{font-size:12.5px;color:var(--muted,#55627C)}
 .tbtns{display:flex;flex-wrap:wrap;gap:6px}
 .mbtn.tres{background:#FFF1E6;border-color:#C2410C;color:#9A3412}.tres[hidden],.trow [hidden]{display:none!important}
@@ -11656,6 +11657,7 @@ function d(t){var x=new Date(t);return x.toLocaleDateString(undefined,{day:'nume
 document.querySelectorAll('[data-tk]').forEach(function(el){var ks=el.getAttribute('data-tk').split(' '),r=null,rn=null;var rk='';ks.forEach(function(k){var x=(S.tres||{})[k];if(x&&(!r||x.last.at>r.last.at))r=x;if(!rn){rn=run(k);if(rn)rk=k}});
 var rb=el.querySelector('.tres'),g=el.querySelector('.mbtn.go,.go-start'),mk=el.querySelector('.tmk');if(rb)rb.hidden=!rn;if(rb&&rn&&/^(test|paper):/.test(rk)){rb.href=rb.getAttribute('href').replace(/\?(practice|test)=/,'?'+(rk.indexOf('test:')===0?'test':'practice')+'=')}if(g&&rn)g.innerHTML='↻ Start again';if(!mk)return;
 var v=mk.querySelector('.tmv'),s=mk.querySelector('.tms');
+if(r&&g&&g.getAttribute('href')){var R=[];try{R=JSON.parse(localStorage.getItem('lwa-'+E+'-results-v1')||'[]')||[]}catch(e){}var sv=null;R.forEach(function(x){if(!sv&&ks.indexOf(x.tk)>=0)sv=x});if(sv){var a=document.createElement('a');a.className='tview';a.href=g.getAttribute('href').split('?')[0]+'?res='+encodeURIComponent(sv.tk);a.textContent='📊 View result & analysis';mk.appendChild(a)}}
 if(r){var L=r.last;mk.classList.add('done');v.textContent=L.c+' / '+L.n;s.textContent=Math.round(100*L.c/(L.n||1))+'% · '+(L.mode==='test'?'timed test':'practice')+' · '+d(L.at)+(r.tries>1?' · best '+r.best.c+'/'+r.best.n:'')+(rn?' · new attempt in progress':'')}
 else if(rn){mk.classList.add('run');v.textContent='In progress';s.textContent=Object.keys(rn.QZ.ans||{}).length+' of '+rn.QZ.ids.length+' answered · '+d(rn.at)}})})();</script>""")
 

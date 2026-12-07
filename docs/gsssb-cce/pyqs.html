@@ -9,7 +9,7 @@
 <meta property="og:type" content="article"><meta property="og:title" content="GSSSB CCE PYQs with Answers – Previous Papers as Quizzes &amp; Timed Tests | Learn with Anil"><meta property="og:description" content="GSSSB CCE previous year questions (PYQs): 294 questions from 3 official papers with answers and explanations in English and Gujarati, as practice quizzes and timed tests, with one ₹149 All-in-One Pass for every exam on the site."><meta property="og:url" content="https://learnwithanil.in/gsssb-cce/pyqs.html">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=IBM+Plex+Mono:wght@400;500&family=Source+Sans+3:wght@400;600;700&family=Noto+Sans+Telugu:wght@400;600&family=Noto+Sans+Gujarati:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="/shared/7417aa046685.css">
+<link rel="stylesheet" href="/shared/25c1d498b15b.css">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -61,6 +61,7 @@ function d(t){var x=new Date(t);return x.toLocaleDateString(undefined,{day:'nume
 document.querySelectorAll('[data-tk]').forEach(function(el){var ks=el.getAttribute('data-tk').split(' '),r=null,rn=null;var rk='';ks.forEach(function(k){var x=(S.tres||{})[k];if(x&&(!r||x.last.at>r.last.at))r=x;if(!rn){rn=run(k);if(rn)rk=k}});
 var rb=el.querySelector('.tres'),g=el.querySelector('.mbtn.go,.go-start'),mk=el.querySelector('.tmk');if(rb)rb.hidden=!rn;if(rb&&rn&&/^(test|paper):/.test(rk)){rb.href=rb.getAttribute('href').replace(/\?(practice|test)=/,'?'+(rk.indexOf('test:')===0?'test':'practice')+'=')}if(g&&rn)g.innerHTML='↻ Start again';if(!mk)return;
 var v=mk.querySelector('.tmv'),s=mk.querySelector('.tms');
+if(r&&g&&g.getAttribute('href')){var R=[];try{R=JSON.parse(localStorage.getItem('lwa-'+E+'-results-v1')||'[]')||[]}catch(e){}var sv=null;R.forEach(function(x){if(!sv&&ks.indexOf(x.tk)>=0)sv=x});if(sv){var a=document.createElement('a');a.className='tview';a.href=g.getAttribute('href').split('?')[0]+'?res='+encodeURIComponent(sv.tk);a.textContent='📊 View result & analysis';mk.appendChild(a)}}
 if(r){var L=r.last;mk.classList.add('done');v.textContent=L.c+' / '+L.n;s.textContent=Math.round(100*L.c/(L.n||1))+'% · '+(L.mode==='test'?'timed test':'practice')+' · '+d(L.at)+(r.tries>1?' · best '+r.best.c+'/'+r.best.n:'')+(rn?' · new attempt in progress':'')}
 else if(rn){mk.classList.add('run');v.textContent='In progress';s.textContent=Object.keys(rn.QZ.ans||{}).length+' of '+rn.QZ.ids.length+' answered · '+d(rn.at)}})})();</script>
 </main>
