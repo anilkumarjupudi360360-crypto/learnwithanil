@@ -1,7 +1,111 @@
 {
   "about": "Daily exam news for the start-page pill and the 'Latest exam news' list on /exam-notifications.html. Not site updates. Refreshed every morning (scheduled task, Anil 17 Nov 2026). Newest first is not required; the build sorts by date. Fields: date (YYYY-MM-DD the news came out), tag (Notification, Admit card, Exam date, Result, Answer key, Last date, Correction window, Notice), short (pill text, under about 80 characters), text (one or two sentences for the list), url (the board's own website), via (news source used, if not the board's site), exam (site exam id, optional, for a Practise link).",
-  "updated": "2026-12-02",
+  "updated": "2026-12-07",
   "items": [
+    {
+      "date": "2026-12-07",
+      "tag": "Last date",
+      "short": "OSSSC MLT 2026 (380 posts): register by 10 Dec, apply by 17 Dec",
+      "text": "OSSSC's Medical Laboratory Technician recruitment has two deadlines: one-time registration closes on 10 Dec and the online application with fee on 17 Dec. The exam date has not been announced yet.",
+      "url": "https://www.osssc.gov.in/",
+      "via": "FreeJobAlert",
+      "exam": "osssc-mlt"
+    },
+    {
+      "date": "2026-12-07",
+      "tag": "Last date",
+      "short": "AP Police 2026: SI (378) and constable (1,156) applications close 16 Dec",
+      "text": "The last date to apply for the AP Police Sub-Inspector and Constable posts is 16 Dec, 5 pm. According to the SLPRB press note, the constable prelims are planned for 31 Jan 2027 and the SI prelims for 28 Feb 2027.",
+      "url": "https://slprb.ap.gov.in/",
+      "exam": "ap-police-constable"
+    },
+    {
+      "date": "2026-12-07",
+      "tag": "Last date",
+      "short": "TG TET January 2027: last date to pay the fee and apply is 10 Dec",
+      "text": "Online applications for the January 2027 session of TG TET close on 10 Dec. The computer-based test is scheduled from 3 to 15 Jan 2027; the hall ticket date is yet to be announced.",
+      "url": "https://tgtet.aptonline.in/",
+      "exam": "tg-tet"
+    },
+    {
+      "date": "2026-12-05",
+      "tag": "Result",
+      "short": "Kerala PSC: shortlists out for Confidential Assistant Gr II and more",
+      "text": "Kerala PSC published new shortlists this week, among them Confidential Assistant Gr II (state-wide and district lists), Police Constable (Band/Bugler/Drummer) and ICDS Supervisor. See the Shortlists section of the commission's website.",
+      "url": "https://www.keralapsc.gov.in/"
+    },
+    {
+      "date": "2026-12-04",
+      "tag": "Notice",
+      "short": "UPPSC PCS 2026: High Court won't stay prelims, but result put on hold",
+      "text": "The Allahabad High Court declined to stop the UPPSC PCS 2026 prelims scheduled for 6 Dec, but said the prelims result must not be declared until the pending appeals are decided. The case comes up again after four weeks.",
+      "url": "https://uppsc.up.nic.in/",
+      "via": "Careers360"
+    },
+    {
+      "date": "2026-12-04",
+      "tag": "Notification",
+      "short": "UP Police SI & Platoon Commander: 1,668 posts; apply 5 Dec – 4 Jan",
+      "text": "The UP Police Recruitment and Promotion Board has notified 1,668 posts of Sub-Inspector (Civil Police), Platoon Commander/SI (Armed Police, PAC) and Platoon Commander (Special Security Force). Applications run from 5 Dec 2026 to 4 Jan 2027; the exam date is not out yet.",
+      "url": "https://uppbpb.gov.in/",
+      "via": "Careers360"
+    },
+    {
+      "date": "2026-12-04",
+      "tag": "Notification",
+      "short": "TNPSC Combined Technical Services (non-interview): 1,166 posts notified",
+      "text": "TNPSC has issued Notification No. 14/2026 for Combined Technical Services (non-interview posts), covering Assistant Engineer, Assistant Accounts Officer and other technical posts with 1,166 tentative vacancies. Apply online from 8 Dec 2026 to 6 Jan 2027.",
+      "url": "https://www.tnpsc.gov.in/"
+    },
+    {
+      "date": "2026-12-03",
+      "tag": "Admit card",
+      "short": "MP Police Constable (GD) 2026: admit cards out; exam from 9 Dec",
+      "text": "MPESB has released admit cards for the MP Police Constable (GD) recruitment for 7,500 posts. Under the revised schedule the written exam begins on 9 Dec.",
+      "url": "https://esb.mp.gov.in/",
+      "via": "CareerIndia"
+    },
+    {
+      "date": "2026-12-03",
+      "tag": "Admit card",
+      "short": "CGSSB Assistant Grade-3 (LAG26): skill test admit cards out; test 9–10 Dec",
+      "text": "Candidates who qualified in the written exam for Assistant Grade-3 posts can download their skill test admit cards from the candidate profile. The skill test is on 9 and 10 Dec.",
+      "url": "https://cgssb.cgstate.gov.in/",
+      "via": "FreeJobAlert"
+    },
+    {
+      "date": "2026-12-02",
+      "tag": "Notification",
+      "short": "UPSC NDA & NA (I) and CDS (I) 2027 notified: apply by 22 Dec; exam 11 Apr",
+      "text": "UPSC has opened online applications for the NDA & NA Exam (I) 2027 and the CDS Exam (I) 2027. The last date is 22 Dec, 6 pm, and both written exams are on 11 April 2027.",
+      "url": "https://upsc.gov.in/",
+      "via": "Careers360",
+      "exam": "upsc-nda"
+    },
+    {
+      "date": "2026-12-02",
+      "tag": "Call letter",
+      "short": "IBPS PO/MT-XVI: interview call letters out; interviews from 8 Dec",
+      "text": "IBPS has released interview call letters for candidates shortlisted after the PO/MT-XVI mains. Interviews begin on 8 Dec; the letter can be downloaded from the IBPS website.",
+      "url": "https://www.ibps.in/",
+      "via": "CareerIndia"
+    },
+    {
+      "date": "2026-12-02",
+      "tag": "Result",
+      "short": "Kerala PSC: ranked lists for Sub Inspector of Police (Trainee) published",
+      "text": "Kerala PSC has published the ranked lists for Sub Inspector of Police (Trainee), Cat. Nos. 510, 511 and 512/2024 (open market, ministerial staff and constabulary streams). Ranked lists for High School Teacher posts in several districts came out the same day.",
+      "url": "https://www.keralapsc.gov.in/"
+    },
+    {
+      "date": "2026-12-01",
+      "tag": "Exam date",
+      "short": "GSSSB CCE 2.0 (1,237 posts): prelims CBT from 16 Dec",
+      "text": "GSSSB has announced that the computer-based prelims for Combined Competitive Exam 2.0 (Advt 468/2026-27) begin on 16 Dec. Call letters will be issued on OJAS; their date is not out yet.",
+      "url": "https://gsssb.gujarat.gov.in/",
+      "via": "FreeJobAlert",
+      "exam": "gsssb-cce"
+    },
     {
       "date": "2026-12-01",
       "tag": "Result",
@@ -425,24 +529,6 @@
       "url": "https://www.tnpsc.gov.in/",
       "via": "Careers360",
       "exam": "tnpsc-group-4"
-    },
-    {
-      "date": "2026-11-04",
-      "tag": "Answer key",
-      "short": "SSC CGL 2026 Tier-I: tentative answer key and response sheets out",
-      "text": "SSC published the tentative answer key and candidates' response sheets for the CGL 2026 Tier-I computer-based exam held from 30 September, with a short window to challenge answers. The Tier-I result is awaited.",
-      "url": "https://ssc.gov.in/",
-      "via": "Careers360",
-      "exam": "ssc-cgl"
-    },
-    {
-      "date": "2026-11-02",
-      "tag": "Exam date",
-      "short": "RRB NTPC (UG) typing skill test on 27 Nov for typist posts",
-      "text": "The RRBs have scheduled the computer-based typing skill test for candidates shortlisted for Accounts Clerk cum Typist and Junior Clerk cum Typist (CEN 07/2025) on 27 November (tentative). The exam city slip comes about 10 days earlier and the e-call letter about 4 days before the test.",
-      "url": "https://www.rrbcdg.gov.in/",
-      "via": "Physics Wallah",
-      "exam": "rrb-ntpc"
     }
   ]
 }
