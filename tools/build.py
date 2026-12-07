@@ -10773,7 +10773,7 @@ COMBO = dict(price=199, exams=('ts-police-si', 'ts-police-constable'), name='Mis
              title='Mission Khaki combo: TS Police SI + Constable mock tests',
              what='Both test series in one payment: Mission Khaki for the SI Prelims (10 mocks, 200 questions each) and Mission Khaki – Constable '
                   '(10 mocks, 200 questions each), in English and Telugu, with explanations and sectional tests. Each pack is valid till its exam.')
-MOCKS_WAITING_FOR_KEYS = ('ssc-gd', 'rrb-ntpc')   # 5 Dec 2026: sealed, published once Anil has added the key rows to the sheet's keys tab
+MOCKS_WAITING_FOR_KEYS = ()   # 7 Dec 2026: key rows for Mission GD / NTPC Mock 1 are in the sheet (added for Anil)
 for _k in MOCKS_WAITING_FOR_KEYS: MOCK_PACKS.pop(_k, None)
 for _mk in MOCK_PACKS.values():   # n / live / qn / sections for packs described by a 'mocks' list
     if 'mocks' in _mk:
