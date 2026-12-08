@@ -10828,7 +10828,7 @@ MOCK_PACKS = {
                                  'Polity 10, Economy 5, Science & Computers 15 and Current Affairs 10: 100 questions in 2 hours, with no negative marking, as '
                                  'in the real Paper I. Current affairs cover December 2025 onwards.',
                                  'Every question and explanation is in Hindi and English. Your score, accuracy and topic-wise analysis come after each mock.'],
-                          mocks=[dict(id=f'bk-mpmk-{i}', name=f'Mock {i}', qn=100, mins=120, live=(i <= 1),   # Mock 1 on 5 Dec 2026
+                          mocks=[dict(id=f'bk-mpmk-{i}', name=f'Mock {i}', qn=100, mins=120, live=(i <= 3),   # Mock 1 on 5 Dec 2026; Mocks 2-3 on 8 Dec 2026
                                       parts=[('mpg', 'Madhya Pradesh GK', ['mpg']), ('gs', 'General Studies', ['his', 'geo', 'pol', 'eco']),
                                              ('sci', 'Science & Computers', ['sci']), ('cur', 'Current Affairs', ['cur'])]) for i in range(1, 11)]),
   # Anil, 28 Nov 2026 (00:10 IST): "Karnataka GPSTR...add next 2 tests for it....TGPSC HMWSSB Manager..add 2 test." First mocks for both exams.

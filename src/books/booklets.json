@@ -1714,12 +1714,28 @@
    "pages": 35
   },
   "mpmk1": {
-   "bytes": 733982,
-   "file": "mppsc-state-service-mpmk1-96938e89f2.bin",
+   "bytes": 737392,
+   "file": "mppsc-state-service-mpmk1-848c10bbf8.bin",
    "key": "bk-mppsc-state-service-mpmk1",
    "mock": "bk-mpmk-1",
    "name": "LearnWithAnil-Narmada-MPPSC-Prelims-Mock-1-Mock-Test.pdf",
    "pages": 31
+  },
+  "mpmk2": {
+   "bytes": 1006102,
+   "file": "mppsc-state-service-mpmk2-8e86354adc.bin",
+   "key": "bk-mppsc-state-service-mpmk2",
+   "mock": "bk-mpmk-2",
+   "name": "LearnWithAnil-Narmada-MPPSC-Prelims-Mock-2-Mock-Test.pdf",
+   "pages": 44
+  },
+  "mpmk3": {
+   "bytes": 1047480,
+   "file": "mppsc-state-service-mpmk3-9055c85a0a.bin",
+   "key": "bk-mppsc-state-service-mpmk3",
+   "mock": "bk-mpmk-3",
+   "name": "LearnWithAnil-Narmada-MPPSC-Prelims-Mock-3-Mock-Test.pdf",
+   "pages": 45
   }
  },
  "mpsc-group-c": {
