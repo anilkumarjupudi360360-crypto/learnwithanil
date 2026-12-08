@@ -664,6 +664,14 @@
    "live": "tg-tet/"
   },
   {
+   "id": "tgprb-asi-fpb",
+   "cat": "tg",
+   "b": "TSLPRB / TGPRB",
+   "t": "ASI (FPB)",
+   "n": "Assistant Sub-Inspector, Fingerprint Bureau",
+   "live": "ts-police-asi-fpb/"
+  },
+  {
    "id": "ts-police-si",
    "cat": "tg",
    "b": "TSLPRB / TGPRB",

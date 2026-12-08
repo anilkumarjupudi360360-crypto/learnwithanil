@@ -2442,6 +2442,20 @@ TS_SI_PAPERS = [
        alt='Final Written Exam, General Studies', te_paper='ఫైనల్ రాత పరీక్ష పేపర్-4 (జనరల్ స్టడీస్)',
        blurb='Final Written Examination, Paper IV: General Studies (science, history, geography, polity, economy, current events, personality test and the Telangana movement), 200 questions, 200 marks, 3 hours.'),
 ]
+# TGPRB SCT Assistant Sub-Inspector, Fingerprint Bureau (Anil, 8 Dec 2026: Rc. No. 279/Rect./Rect-3/2026 of 29 July 2026, 23 posts;
+# "add these pyqs" -> "Build page now, send later"). FPB candidates write Paper I English (qualifying), Paper II Arithmetic & Test of
+# Reasoning / Mental Ability and Paper III Technical (computers). TSLPRB's 2023 Final Written Examination Arithmetic & Reasoning paper of
+# 8 April 2023 was common to SI (Civil), SI IT&CO, SI PTO and ASI FPB (TSLPRB press note of 9 April 2023), so it is copied here from
+# src/ts-police-si (paper id f2023a). The Technical paper booklets were given only to candidates; add them when Anil sends them.
+TGASI_PAPERS = [
+  dict(id='f2023a', file='tgprb-asi-fpb-2023-arithmetic-reasoning.txt', year=2023, stage='Final Written Examination: Arithmetic & Reasoning', short='ASI FPB 2023 Arithmetic & Reasoning',
+       kwname='TS Police ASI FPB 2023 Arithmetic and Reasoning',
+       title='TSLPRB SCT ASI (FPB) & SI Final Written Examination 2023: Arithmetic & Test of Reasoning / Mental Ability', notif='Common paper of SI (Civil), SI IT&CO, SI PTO & ASI FPB · booklet D', held='8 April 2023',
+       key="TSLPRB's final key", fmt='mcq', slug='ts-police-asi-fpb-2023-arithmetic-reasoning-question-paper-with-answers',
+       alt='Arithmetic & Reasoning', te_paper='అర్థమెటిక్ & రీజనింగ్ (ఫైనల్ రాత పరీక్ష 2023)',
+       blurb='Arithmetic and Test of Reasoning / Mental Ability, the common Final Written Examination paper of 8 April 2023 written by ASI (FPB), SI (Civil), SI IT&CO and SI PTO candidates: 200 questions, 3 hours, in English and Telugu.'),
+]
+
 TS_PC_PAPERS = [
   dict(id='p2022', file='ts-pc-2022-prelims.txt', year=2022, stage='Preliminary Written Test', short='PC Prelims 2022',
        title='TSLPRB Police Constable Preliminary Written Test 2022', notif='SCT PC (Civil) & equivalent · booklet A', held='28 August 2022',
@@ -4286,6 +4300,20 @@ def exam_confs():
                         "The sheets are from the answer-key stage, so SSC's final key may differ for a few questions; where SSC's key looks doubtful the explanation says so. "
                         "Each shift had a different paper. General Intelligence, Quantitative Aptitude and General Awareness are in English and Hindi as printed in SSC's "
                         "paper; English Language is in English only.")),
+      dict(id='tgprb-asi-fpb', dir='ts-police-asi-fpb', src='tgprb-asi-fpb', key='ts-asi', name='TS Police ASI (Fingerprint Bureau)', short='TS Police ASI FPB', seo='TS Police ASI FPB',
+           slugp='ts-police-asi-fpb', papers=TGASI_PAPERS, subjects=TS_SUBJECTS, faq=FAQ_TGASI, board='TSLPRB', l2=L2_TE, pb='/ts-police-asi-fpb/',
+           keyname="TSLPRB's final key", keyshort="TSLPRB's final key", bits=True,
+           te_name='తెలంగాణ పోలీస్ ఏఎస్ఐ (ఫింగర్ ప్రింట్ బ్యూరో)', te_paper='ఫైనల్ రాత పరీక్ష',
+           title='TS Police ASI FPB Previous Question Papers with Answers – TGPRB Assistant Sub-Inspector Fingerprint Bureau 2026, English & Telugu | Learn with Anil',
+           h1='TS Police ASI (Fingerprint Bureau) previous question papers <em>with answers.</em>',
+           l2line='తెలంగాణ పోలీస్ ఏఎస్ఐ (ఫింగర్ ప్రింట్ బ్యూరో) ఫైనల్ రాత పరీక్ష పాత ప్రశ్నాపత్రం సమాధానాలతో — తెలుగు, ఇంగ్లీష్‌లో; అన్ని పరీక్షలకు ఒకే ₹149 ఆల్-ఇన్-వన్ పాస్.',
+           aka='SCT Assistant Sub-Inspector (ASI), Fingerprint Bureau, in the Telangana Police, recruited by TGPRB (formerly TSLPRB); 23 posts in the 2026 notification.',
+           aka_short='TGPRB SCT ASI, Fingerprint Bureau (Telangana Police)',
+           desc=lambda t: (f"TS Police ASI Fingerprint Bureau (TGPRB SCT ASI FPB) previous question paper: the Arithmetic & Reasoning paper of the 8 April 2023 Final Written Examination, common to ASI FPB and SI candidates, "
+                           f"{t:,} questions with answers from TSLPRB's final key, in English and Telugu with explanations. Practice quizzes and timed mock tests with the ₹149 All-in-One Pass."),
+           eyebrow='TGPRB / TSLPRB · SCT ASI, Fingerprint Bureau · Final Written Examination',
+           papers_note="Answers come from TSLPRB's final key (booklet D) for the Arithmetic & Test of Reasoning / Mental Ability paper of the Final Written Examination held on 8 April 2023, which ASI (FPB) candidates wrote along with SI (Civil), SI IT&CO and SI PTO candidates. "
+                       "Questions the key deleted, and a few that cannot be read cleanly in the photographed booklet, are left out. Every question is in English and Telugu, as printed. The Technical paper will be added when available."),
       dict(id='ts-police-si', dir='ts-police-si', src='ts-police-si', key='ts-si', name='TS Police SI', short='TS Police SI', seo='TS Police SI',
            slugp='ts-police-si', papers=TS_SI_PAPERS, subjects=TS_SUBJECTS, faq=FAQ_TS('SI', T['si']), board='TSLPRB', l2=L2_TE, pb='/ts-police-si/',
            keyname="TSLPRB's final key", keyshort="TSLPRB's final key", bits=True,
@@ -5884,6 +5912,7 @@ def exam_terms(e, cat):
     if e['id'] == 'ap-dsc': words += ['dsc', 'ap dsc', 'mega dsc', 'trt', 'teacher recruitment', 'teacher', 'teachers', 'sgt', 'secondary grade teacher', 'school assistant', 'sa',
                                       'pet', 'physical education', 'b.ed', 'd.ed', 'tet', 'school education', 'డీఎస్సీ', 'టీచర్']
     if e['id'] == 'appsc-aso': words += ['aso', 'assistant statistical officer', 'statistical officer', 'statistics', 'economics', 'ecostats', 'economics and statistics', 'des', 'mpso', 'accountancy']
+    if e['id'] == 'tgprb-asi-fpb': words += ['asi', 'asi fpb', 'fingerprint bureau', 'finger print bureau', 'assistant sub inspector', 'ts police asi', 'tgprb', 'tslprb', 'fpb technical paper']
     if e['id'] == 'tgpsc-aee': words += ['aee', 'assistant executive engineer', 'executive engineer', 'civil engineering', 'tspsc aee', 'tgpsc aee', 'roads and buildings', 'r&b', 'rcc', 'soil mechanics', 'surveying']
     if e['id'] == 'appsc-aee': words += ['aee', 'assistant executive engineer', 'executive engineer', 'civil engineering', 'mechanical engineering', 'electrical engineering', 'rws', 'panchayat raj', 'water resources', 'strength of materials']
     if e['id'] == 'appsc-env-engineer': words += ['aee', 'assistant environmental engineer', 'environmental engineer', 'environmental engineering', 'pollution control board', 'appcb', 'common subject', 'fluid mechanics', 'eia']
@@ -7140,6 +7169,26 @@ def FAQ_EO(total, npapers):
        'Questions that APPSC deleted or ignored for all candidates are left out. APPSC\'s 2022 Screening Test key prints only the correct answer, so that paper is given as quick-recall questions (question and answer).'),
     ]
 
+
+def FAQ_TGASI(total, npapers):
+    return [
+      ('Where can I get TS Police ASI Fingerprint Bureau (FPB) previous question papers with answers?',
+       f'This page has {total:,} questions from the Arithmetic &amp; Test of Reasoning / Mental Ability paper of TSLPRB\'s Final Written Examination of 8 April 2023. '
+       'That paper was common to the ASI (FPB), SI (Civil), SI IT&amp;CO and SI PTO candidates, so it is a real ASI FPB previous paper. Every answer is from TSLPRB\'s final key (booklet D), '
+       'with a short explanation, in English and Telugu. The Technical paper (Paper III) booklets were given only to candidates and will be added when available.'),
+      ('What is the TGPRB ASI (FPB) 2026 exam pattern?',
+       'After PMT / PET, three written papers of 3 hours each: Paper I English (Part A 50 objective questions for 25 marks, Part B descriptive for 75 marks; qualifying only), '
+       'Paper II Arithmetic &amp; Test of Reasoning / Mental Ability (200 objective questions, 100 marks, in English with Telugu or Urdu) and Paper III Technical Paper (200 objective questions, 200 marks). '
+       'There is no preliminary written test. To qualify you need 40% in each paper (OC / EWS), 35% (BC) or 30% (SC / ST / Ex-Servicemen). Source: TGPRB notification Rc. No. 279/Rect./Rect-3/2026 of 29 July 2026.'),
+      ('What is in the ASI (FPB) Technical paper syllabus?',
+       'Computer hardware (computer fundamentals, PC assembling and troubleshooting, viruses, memory, RAID, peripherals), computer software (operating systems, DOS commands, Windows, '
+       'databases and RDBMS), MS Office (Word, Excel, PowerPoint, Access) and networking and security (LAN, MAN, WAN, topologies, firewalls, encryption, VPN, antivirus, internet and intranet).'),
+      ('Who can apply for TGPRB ASI (FPB) 2026?',
+       'A B.E. / B.Tech in Information Technology or Computer Science (including AI, AI &amp; ML, Data Science, Networks, Cyber Security or IoT specialisations), or a B.Sc in Computer Science '
+       'or Computer Applications, as on 29 July 2026. There are 23 posts of SCT ASI, Fingerprint Bureau, in the Telangana Police; check the notification for age, physical standards and dates.'),
+      ('Do I need to register?',
+       'Only once, and it is free. Before your first quiz or test you enter your name, phone, email and district one time; after that one ₹149 All-in-One Pass opens the previous papers of every exam for 12 months. There is no password.'),
+    ]
 
 def FAQ_TS(post, mains=()):
     si = post == 'SI'
