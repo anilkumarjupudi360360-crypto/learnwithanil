@@ -1,7 +1,23 @@
 {
   "about": "Daily exam news for the start-page pill and the 'Latest exam news' list on /exam-notifications.html. Not site updates. Refreshed every morning (scheduled task, Anil 17 Nov 2026). Newest first is not required; the build sorts by date. Fields: date (YYYY-MM-DD the news came out), tag (Notification, Admit card, Exam date, Result, Answer key, Last date, Correction window, Notice), short (pill text, under about 80 characters), text (one or two sentences for the list), url (the board's own website), via (news source used, if not the board's site), exam (site exam id, optional, for a Practise link).",
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "items": [
+    {
+      "date": "2026-12-08",
+      "tag": "Last date",
+      "short": "APPSC Group-II 2026: last date to apply online is 11 Dec (11.59 pm)",
+      "text": "Online applications for APPSC Group-II Services (Notification No. 37/2026) close on 11 December 2026 at 11.59 pm. The offline OMR screening test is set for 21 February 2027.",
+      "url": "https://portal-psc.ap.gov.in/Default.aspx",
+      "via": "Deccan Chronicle",
+      "exam": "appsc-group-2"
+    },
+    {
+      "date": "2026-12-07",
+      "tag": "Result",
+      "short": "Kerala PSC: ranked lists out for Driver Gr II (LDV) and Junior PHN Gr II",
+      "text": "Kerala PSC uploaded new ranked lists on 7 December, among them Driver Gr II (LDV) / Driver-cum-Office Attendant (LDV), Cat. Nos. 621 and 622/2024 (Thiruvananthapuram), and Junior Public Health Nurse Gr II, Cat. No. 520/2024 (Kollam). See the Ranked Lists section of the commission's website.",
+      "url": "https://www.keralapsc.gov.in/"
+    },
     {
       "date": "2026-12-07",
       "tag": "Last date",
