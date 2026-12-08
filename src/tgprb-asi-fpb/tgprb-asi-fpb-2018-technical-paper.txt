@@ -1,0 +1,1881 @@
+# TSLPRB SCT ASI (Finger Print Bureau), Notification 91/Rect./Admn-1/2018: Preliminary Written Test, Technical Paper, held 9 September 2018 (booklet B, series Y1).
+# Answers: TSLPRB's final key (TSLPRBT-2018 SCT ASI FPB PWT Final Key), booklet B column. Explanations by Learn with Anil.
+# Deleted in the final key: 31, 40, 123, 174. Two options accepted: 141 (1, 2), 162 (2, 4).
+
+Q 1 | net | Viruses & Malware
+Match the following terms with their correct descriptions:
+a) Trojan horse | i) Computers controlled by hackers using a backdoor program
+b) Stealth viruses | ii) Program that appears to be something useful or desirable but at the same time does something malicious in the background without your knowledge
+c) Worms | iii) Temporarily erase their code from the files where they reside and hide in the active
+d) Zombies | iv) Can run independently of host file execution
+The correct match is
+(1) a-i, b-iii, c-ii, d-iv
+(2) a-ii, b-iii, c-i, d-iv
+(3) a-i, b-ii, c-iii, d-iv
+(4) a-ii, b-iii, c-iv, d-i
+= 4
+~ A Trojan horse looks useful but acts maliciously in the background; stealth viruses hide their code (in memory) to avoid detection; worms run and spread on their own without a host file; zombies are computers remotely controlled through a backdoor (as part of a botnet).
+
+Q 2 | net | Network Types, Topologies & Devices
+Which of the following is the main benefit to implement a token ring topology?
+(1) IP addressing is eliminated
+(2) Workstations don't contend for network access
+(3) Token ring is always implemented in full duplex
+(4) Nodes are added without interrupting the network
+= 2
+~ In token ring only the station holding the token may transmit, so there are no collisions and no contention for the medium. Adding a node normally breaks the ring, so option (4) is wrong.
+
+Q 3 | chw | Memory, Storage & RAID
+How many minimum drives are needed for RAID 5?
+(1) One
+(2) Two
+(3) Three
+(4) Four
+= 3
+~ RAID 5 stripes data with distributed parity, which needs at least three disks (two for data and one worth of parity per stripe).
+
+Q 4 | dbm | DBMS & RDBMS Concepts
+Match the following terms to their appropriate descriptions:
+a) Data Integrity | i) Criteria used to ensure that data entered into the database is correct (or at least reasonable) and complete
+b) Validation rules | ii) Ensures that all fields defined as "required" have data entered into them
+c) Completeness check | iii) Compares the values of data in two or more fields to see if these values are reasonable
+d) Consistency check | iv) Data contained in the database is accurate and reliable
+The correct match is
+(1) a-iv, b-ii, c-iii, d-i
+(2) a-i, b-iii, c-iv, d-ii
+(3) a-ii, b-iv, c-iii, d-i
+(4) a-iv, b-i, c-ii, d-iii
+= 4
+~ Data integrity means the stored data is accurate and reliable; validation rules are the criteria that check entered data is correct and complete; a completeness check makes sure required fields are filled; a consistency check compares values across fields to see if they are reasonable together.
+
+Q 5 | mso | MS Word
+How to store a macro so that it is available to all new documents that are created?
+(1) My Documents
+(2) Quick Access
+(3) The Normal template
+(4) The Macro Gallery
+= 3
+~ In Word, every new blank document is based on the Normal template (Normal.dotm), so a macro stored there is available in all documents.
+
+Q 6 | mso | MS Excel
+Which tabs are Chart Tools command Tabs?
+(1) Design, Layout, Format
+(2) Styles, Shapes, Effects
+(3) Design, Shape, Layout
+(4) Layout, Format, Type
+= 1
+~ When a chart is selected in Excel 2007/2010, the Chart Tools contextual group shows the Design, Layout and Format tabs.
+
+Q 7 | chw | Memory, Storage & RAID
+In a processor, a read request takes 10 nano seconds on a cache hit and 25 nano seconds on a cache miss. If 80% of the processor's read request result in a cache hit, the average read access time in nano seconds is ..........
+(1) 10
+(2) 13
+(3) 12
+(4) 14
+= 2
+~ Average access time = 0.8 × 10 + 0.2 × 25 = 8 + 5 = 13 ns.
+
+Q 8 | net | Firewalls, Encryption & VPN
+Which of the following techniques that are used by VPN technology simultaneously to guarantee privacy?
+(1) IPSec, Tunneling
+(2) SSL, Tunneling
+(3) IPSec, Transport
+(4) IPSec, SSL
+= 1
+~ A VPN uses tunneling to carry private traffic across the public network and IPSec to encrypt and authenticate the tunnelled packets, together giving privacy.
+
+Q 9 | net | Viruses & Malware
+Which type of worm or virus is set to go off at a certain date and time?
+(1) Trojan Horse
+(2) Macro Virus
+(3) Multipartite Virus
+(4) Logic Bomb
+= 4
+~ A logic bomb (time bomb) is malicious code that stays dormant until a trigger condition, such as a particular date and time, is met.
+
+Q 10 | dbm | SQL, Keys & Normalisation
+The Union of a table of N rows and of a table of M rows (M<=N) has the following number of rows:
+(1) M+N
+(2) A number in the range N to M+N
+(3) N
+(4) A number in the range 0 to M
+= 2
+~ UNION removes duplicate rows, so the result has at least N rows (if every row of the smaller table is already in the larger one) and at most M+N rows (if no rows are common).
+
+Q 11 | chw | Computer Fundamentals & Architecture
+To access elements of an array stored in contiguous locations, which among the following is the best suitable addressing mode?
+(1) Relative Addressing Mode
+(2) Indexed Addressing Mode
+(3) Base Register Addressing Mode
+(4) Displacement Mode
+= 2
+~ In indexed addressing the effective address is a base address plus the contents of an index register; incrementing the index register steps through consecutive array elements.
+
+Q 12 | mso | MS Excel
+Which of the following command substitutes input values in one or more formulae?
+(1) Data table
+(2) Pivot Field
+(3) Pivot Table
+(4) Paste Special
+= 1
+~ A Data Table (What-If Analysis) substitutes a series of input values into one or more formulas and shows all the results together; pivot tables only summarise data.
+
+Q 13 | mso | MS PowerPoint
+Which of the below statements is NOT correct about motion paths?
+(1) Motion paths are an animation effect
+(2) A motion path defines the line of travel that an object can follow as part of an animation effect
+(3) Motion paths can only be added to graphic elements
+(4) Motion paths can be added using the Custom Animation task pane
+= 3
+~ Motion paths can be applied to any slide object, including text boxes and placeholders, not only graphics, so statement (3) is false; the others are true.
+
+Q 14 | chw | Memory, Storage & RAID
+The access times of Level 1 cache, Level 2 cache and main memory are 1ns, 10ns and 500ns, respectively in a 2 level cache system. The hit rates of Level 1 and Level 2 caches are 0.8 and 0.9, respectively. Ignoring the search time within the cache, what is the average access time in nano seconds?
+(1) 8.78
+(2) 12.6
+(3) 19.8
+(4) 10.4
+= 2
+~ Average time = 0.8 × 1 + 0.2 × (0.9 × 10 + 0.1 × 500) = 0.8 + 0.2 × 59 = 0.8 + 11.8 = 12.6 ns.
+
+Q 15 | osw | Windows & Utilities
+Which feature of Windows is used to keep a sound into a Word file?
+(1) Paste
+(2) Task Switching
+(3) OLE
+(4) Clipboard
+= 3
+~ OLE (Object Linking and Embedding) lets an object made by another program, such as a sound clip, be linked or embedded in a Word document.
+
+Q 16 | chw | Computer Fundamentals & Architecture
+Making the address bus accessible to any device enables the device to have access to .......
+(1) External data bus
+(2) Expansion slots
+(3) I/O addressing
+(4) RAM or memory
+= 4
+~ The address bus carries memory addresses, so a device that can drive the address bus can address RAM directly (as in bus mastering/DMA).
+
+Q 17 | chw | Memory, Storage & RAID
+Disk mirroring is also known as
+(1) RAID 0
+(2) RAID 1
+(3) RAID 2
+(4) RAID 3
+= 2
+~ RAID 1 writes identical copies of the data to two disks (mirroring); RAID 0 is striping without redundancy.
+
+Q 18 | net | Network Types, Topologies & Devices
+Match the following terms with their correct associated terms
+a) Network adapter | i) Sends data between different collision domains
+b) Router | ii) Decides where to send data based on the MAC address
+c) Bridge | iii) Enables computers to communicate on a network
+d) Switch | iv) Sends information between different networks
+The correct match is
+(1) a-iii, b-iv, c-ii, d-i
+(2) a-i, b-ii, c-iii, d-iv
+(3) a-iv, b-i, c-iii, d-ii
+(4) a-iii, b-iv, c-i, d-ii
+= 4
+~ A network adapter (NIC) lets a computer communicate on a network; a router forwards between different networks; a bridge joins and passes data between collision domains (segments); a switch forwards frames to ports using the MAC address.
+
+Q 19 | chw | Peripherals, Assembling & Troubleshooting
+A MIDI port:
+(1) Provides high-definition audio
+(2) Creates 3D sound
+(3) Allows you to connect electronic musical instruments to your computer
+(4) Uses radio waves to send data over short distances
+= 3
+~ MIDI (Musical Instrument Digital Interface) is the standard port and protocol for connecting electronic musical instruments such as keyboards and synthesizers to a computer.
+
+Q 20 | net | Protocols, Internet & Intranet
+Data is transmitted along the Internet using:
+(1) Packet switching
+(2) A POP
+(3) Telnet
+(4) Circuit switching
+= 1
+~ The Internet breaks data into packets that are routed independently and reassembled at the destination (packet switching); circuit switching is used by the traditional telephone network.
+
+Q 21 | net | Network Types, Topologies & Devices
+A disadvantage of a ring topology is that
+(1) Nodes must be connected in a point-to-point manner
+(2) A shorted bus will crash the network
+(3) The ring has to be opened to add a new node
+(4) It requires an excessive number of connections
+= 3
+~ To add a node to a ring, the ring must be broken and reconnected, which disrupts the network. A shorted bus is a bus-topology problem, and excessive connections describe mesh.
+
+Q 22 | chw | Peripherals, Assembling & Troubleshooting
+Which of the following is NOT a type of motherboard expansion slot?
+(1) ISA
+(2) PCI
+(3) AGP
+(4) ATX
+= 4
+~ ATX is a motherboard and power-supply form factor; ISA, PCI and AGP are expansion slot/bus types.
+
+Q 23 | chw | Computer Fundamentals & Architecture
+Which of the following takes control of the boot process from the system BIOS?
+(1) MBR
+(2) CMOS
+(3) Boot sector
+(4) POST
+= 1
+~ After POST, the BIOS loads the Master Boot Record from the first sector of the boot disk and hands control to its code, which then locates the active partition's boot sector.
+
+Q 24 | net | Protocols, Internet & Intranet
+What is the program a search engine uses to find new web sites to travel along Web links from page to page?
+(1) Hyperlink
+(2) Spider
+(3) Indexer
+(4) Meta searcher
+= 2
+~ A spider (web crawler or bot) follows links from page to page to find new pages; the indexer then catalogues what the spider collects.
+
+Q 25 | net | Network Types, Topologies & Devices
+Which network topology has bidirectional links between each possible node?
+(1) Tree
+(2) Ring
+(3) Mesh
+(4) Star
+= 3
+~ In a full mesh topology every node has a direct link to every other node (n(n−1)/2 links).
+
+Q 26 | net | Protocols, Internet & Intranet
+The data structure of internet packet consists of
+a) Source address
+b) Destination address
+c) Serial number of packets
+d) Message bytes
+e) Control bits for error checking
+f) Path identification bits
+(1) (a), (b), (c), (d) and (e) only
+(2) (a), (b), (c) and (d) only
+(3) (a), (b) and (c) only
+(4) (a), (b), (c), (d), (e) and (f) only
+= 1
+~ A packet holds the source and destination addresses, a sequence number, the data (message bytes) and error-checking bits (checksum). It has no fixed path bits because each packet is routed independently.
+
+Q 27 | net | Protocols, Internet & Intranet
+In the IPv4 addressing format, the number of networks allowed under Class C addresses is
+(1) 2^14
+(2) 2^21
+(3) 2^7
+(4) 2^24
+= 2
+~ A Class C address starts with the bits 110, leaving 24 − 3 = 21 bits for the network ID, so there are 2^21 Class C networks (2^14 is for Class B, 2^7 for Class A).
+
+Q 28 | mso | MS Excel
+In Auto Calculate which functions results can be displayed?
+(1) Sum and Average
+(2) Max and Look
+(3) Label and Max
+(4) Min and Blank
+= 1
+~ AutoCalculate shows results for selected cells in the status bar, such as Sum, Average, Count, Min and Max; "Look", "Label" and "Blank" are not AutoCalculate functions.
+
+Q 29 | mso | MS Excel
+How COUNTIFS is different from COUNTIF?
+(1) It sums two cells with multiple arguments
+(2) It counts cells with multiple criteria
+(3) It sum cells with values or labels
+(4) It counts blank and non-blank cells
+= 2
+~ COUNTIF counts cells that meet one condition; COUNTIFS counts cells that meet several criteria across one or more ranges.
+
+Q 30 | mso | MS Excel
+Which of these cell references is absolute?
+(1) A1
+(2) $A$1
+(3) $A1
+(4) A$1
+= 2
+~ $A$1 fixes both column and row, so it does not change when copied. $A1 and A$1 are mixed references and A1 is relative.
+
+Q 32 | mso | MS Excel
+Which of these statements about a shared workbook is false?
+(1) A shared workbook can be accessed by multiple users simultaneously
+(2) A shared workbook is usually located on a network drive
+(3) A shared workbook can be copied
+(4) A shared workbook has rows that cannot be deleted
+= 4
+~ Rows can still be deleted in a shared workbook (restricted actions are things like deleting worksheets or merging cells), so statement (4) is false; the other three are true.
+
+Q 33 | chw | Computer Fundamentals & Architecture
+A processor can support a maximum memory of 4 GB, where the memory is word-addressable (a word consists of two bytes). How many minimum bits are required for the address bus of the processor?
+(1) 16
+(2) 15
+(3) 32
+(4) 31
+= 4
+~ Number of words = 4 GB / 2 bytes = 2^32 / 2 = 2^31, so 31 address bits are needed.
+
+Q 34 | mso | MS Excel
+What happens if synchronous scrolling button is clicked to activate it?
+(1) Workbook windows move together
+(2) Workbook windows separate
+(3) Workbook windows are hidden
+(4) Workbook windows are unhidden
+= 1
+~ With View Side by Side, turning on Synchronous Scrolling makes both workbook windows scroll together.
+
+Q 35 | mso | MS Excel
+Besides being in place, where might the results of an advanced filter be placed?
+(1) Criteria Range
+(2) List Range
+(3) Named Range
+(4) Output Range
+= 4
+~ Advanced Filter can either filter the list in place or copy the results to another location, specified in the "Copy to" output range.
+
+Q 36 | net | Network Types, Topologies & Devices
+How many links will be there in a mesh topology with N nodes?
+(1) 1
+(2) N
+(3) N(N−1)/2
+(4) N (N+1)
+= 3
+~ In a full mesh each of the N nodes links to the other N − 1 nodes, and each link is shared by two nodes, giving N(N − 1)/2 links.
+
+Q 37 | net | Firewalls, Encryption & VPN
+Which of the following are true about a Proxy application gateway?
+a) Acts on behalf of all intranet users wanting to access internet securely
+b) Monitors all accesses to internet and allows access to only specified IP addresses
+c) Disallows use of certain protocols with security problems
+d) Disallows all internet users from accessing intranet
+(1) (a) and (b) only
+(2) (a), (b) and (c) only
+(3) (a), (b), (c) and (d) only
+(4) (b), (c) and (d) only
+= 2
+~ A proxy application gateway acts for intranet users, allows access only to permitted addresses and can block insecure protocols. It does not by itself stop all internet users from reaching the intranet, so (d) is excluded.
+
+Q 38 | dbm | SQL, Keys & Normalisation
+If Table A is on the left and Table B is on the right, a right outer join will include in its answer
+(1) Only the rows for which the values of the two tables' common attribute match exactly
+(2) All the rows from Table A, with the corresponding detail of Table B for those rows for which the values of the two tables' common attribute match exactly
+(3) All rows from both Table A and Table B
+(4) All the rows from Table B, with the corresponding detail of Table A for those rows for which the value of the two tables' common attribute match exactly
+= 4
+~ A right outer join keeps every row of the right table (B) and fills in matching A columns where the join attribute matches (NULLs otherwise). Option (2) describes a left outer join, and (1) an inner join.
+
+Q 39 | chw | Memory, Storage & RAID
+How many 64K×1 RAM chips are needed to provide a memory capacity of 256K-bytes?
+(1) 16
+(2) 32
+(3) 64
+(4) 128
+= 2
+~ Chips = (256K × 8 bits) / (64K × 1 bit) = 4 × 8 = 32.
+
+Q 41 | net | Viruses & Malware
+Which utility should be configured to verify whether a website is known to be fraudulent?
+(1) Pop-up Blocker
+(2) RSS Reader
+(3) Phishing Filter
+(4) Add - on Manager
+= 3
+~ A browser's phishing filter (SmartScreen Filter in Internet Explorer) checks visited sites against a list of known fraudulent/phishing sites and warns the user.
+
+Q 42 | dbm | SQL, Keys & Normalisation
+State whether the following statements are true or false
+A) A candidate key is a minimal super key
+B) A candidate key can also refer to as surrogate key
+(1) A-True, B-True
+(2) A-False, B-True
+(3) A-True, B-False
+(4) A-False, B-False
+= 1
+~ A is true: a candidate key is a super key with no redundant attribute (a minimal super key). TSLPRB treats B as true as well. Note: TSLPRB's key gives (1); by standard textbooks the answer appears to be (3) because a surrogate key is an artificial system-generated key (such as an auto-number) used in place of a natural key, not another name for a candidate key.
+
+Q 43 | net | Firewalls, Encryption & VPN
+Which of the following process, Firewalls use to assign internal IP addresses on a network?
+(1) Signature Referencing Transfer (SRT)
+(2) Routing Address Simulation (RAS)
+(3) Network Address Translation (NAT)
+(4) Packet Filtering (PaF)
+= 3
+~ Firewalls and routers use NAT to give hosts private internal IP addresses and translate them to a public address for internet traffic, which also hides the internal addresses. The other names are not real processes, apart from packet filtering, which does not assign addresses.
+
+Q 44 | osw | DOS Commands
+What is the DOS command that restores only the files modified since the last backup, from the drive A to the currently logged drive or directory?
+(1) RESTORE A:*.*/S
+(2) RESTORE A:*.*/M
+(3) RESTORE A:*.*/N
+(4) RESTORE A:*.*/L
+= 2
+~ In DOS RESTORE, /M restores only files modified (or deleted) since the last backup; /S includes subdirectories and /N restores only files that no longer exist on the target.
+
+Q 45 | mso | MS Excel
+Which of the following options will display text with the words in a vertical orientation reading from the bottom to the top of a row to fit as column title?
+(1) Horizontal
+(2) Rotate all text 90°
+(3) Rotate all text 270°
+(4) Stacked
+= 2
+~ Rotating text by 90° turns it so it reads from bottom to top; 270° reads from top to bottom, and Stacked puts the letters one below another without rotating them.
+
+Q 46 | mso | MS Excel
+Which feature of Excel displays average of data and forecasts data by plotting future approximate averages?
+(1) Legend
+(2) Tick mark
+(3) Gridline
+(4) Trendline
+= 4
+~ A trendline (for example a moving-average or linear trendline) shows the general trend of a chart series and can be extended forward to forecast future values.
+
+Q 47 | chw | Peripherals, Assembling & Troubleshooting
+Special device inside the computer, which translates analog audio signals from the microphone into digital codes the computer can store and process, is known as
+(1) sound card
+(2) sound recognizer
+(3) sound chip
+(4) sound recorder
+= 1
+~ The sound card's analog-to-digital converter digitises microphone input, and its digital-to-analog converter turns digital audio back into signals for the speakers.
+
+Q 48 | mso | MS Word
+A person wishes to number the Appendices in a draft with letters of the alphabet. He inserted a section break before the first Appendix and unlinked the Footer of the document from the previous section. However, when he inserts the new page numbering for the Appendices in the Footer, it starts at "P". What is the solution?
+(1) Needs to restart the numbering for the second section from the Format Page Numbers dialogue box by selecting "Start At" "A"
+(2) Needs to insert additional Section Breaks for every letter of the alphabet he wishes to insert
+(3) Needs to ensure the Appendices section of the document is not linked to the rest of the document by using "Link to Previous"
+(4) Needs to right click the letter "P" and then select "Set Value" "A"
+= 1
+~ Page numbering continues from the previous section (page 16 shows as "P") unless the Format Page Numbers dialog is set to "Start at" A for the new section. The footer is already unlinked, so (3) does not fix it.
+
+Q 49 | net | Firewalls, Encryption & VPN
+A hashing function for digital signature
+a) Must give a hashed message which is shorter than the original message
+b) Must be hardware implementable
+c) Two different messages should not give the same hashed message
+d) Is not essential for implementing digital signature
+(1) (a) and (b) only
+(2) (b) and (c) only
+(3) (a) and (c) only
+(4) (c) and (d) only
+= 3
+~ A hash for digital signatures produces a short fixed-length digest (shorter than the message, so signing is fast) and must be collision-resistant, so two different messages should not give the same digest. It need not be implemented in hardware.
+
+Q 50 | dbm | SQL, Keys & Normalisation
+Which of the following a HAVING clause will do?
+(1) Acts like a WHERE clause but is used for groups rather than rows
+(2) Acts like a WHERE clause but is used for rows rather than columns
+(3) Acts like a WHERE clause but is used for columns rather than groups
+(4) Acts EXACTLY like a WHERE clause
+= 1
+~ WHERE filters individual rows before grouping; HAVING filters the groups made by GROUP BY, usually with aggregate conditions such as HAVING COUNT(*) > 5.
+
+Q 51 | mso | MS Word
+Small programs that group a series of commands to run as a single command are called:
+(1) Functions
+(2) Macros
+(3) Templates
+(4) Wizards
+= 2
+~ A macro records or groups a series of commands and instructions so they can be run together as a single command, automating repetitive tasks. Templates and wizards help create documents; functions return values.
+
+Q 52 | mso | MS Access
+In a database, an object field is used for storing:
+(1) Fixed-length text and numbers
+(2) Variable-length text and numbers
+(3) Data about physical objects such as computers
+(4) Graphics and audio content
+= 4
+~ An OLE Object field (e.g. in MS Access) stores embedded or linked objects such as pictures, sound, video and other binary files. "Object" refers to these binary objects, not physical objects.
+
+Q 53 | net | Protocols, Internet & Intranet
+Which of the following function allows your computer to translate a URL to an IP address?
+(1) A DNS server
+(2) Cache
+(3) A POP
+(4) An ISP
+= 1
+~ The Domain Name System (DNS) server resolves a host/domain name in a URL into its numeric IP address. POP is a mail-retrieval protocol, and an ISP only provides the connection.
+
+Q 54 | net | Firewalls, Encryption & VPN
+A digital signature is required
+a) To tie an electronic message to the sender's identity
+b) For non repudiation of communication by a sender
+c) To prove that a message was sent by the sender in a court of law
+d) In all e-mail transactions
+(1) (a) and (b) only
+(2) (b), (c) and (d) only
+(3) (a), (b), (c) and (d) only
+(4) (a), (b) and (c) only
+= 4
+~ A digital signature binds a message to the sender's identity, gives non-repudiation, and can therefore serve as legal proof that the sender sent it. It is not required in all e-mail transactions, so (d) is wrong.
+
+Q 55 | dbm | DBMS & RDBMS Concepts
+Which relational algebra operator can be used to eliminate duplicate columns or filter out columns that are not needed based on the information request?
+(1) Locate
+(2) Project
+(3) Select
+(4) Join
+= 2
+~ The PROJECT (π) operator picks only the required columns (attributes) from a relation and drops the rest. SELECT (σ) filters rows, not columns.
+
+Q 56 | mso | MS Excel
+Which of the following function category includes DCOUNT and DAVERAGE?
+(1) Database
+(2) Logical
+(3) Math and Trig
+(4) Statistical
+= 1
+~ The D-functions (DCOUNT, DAVERAGE, DSUM, DMAX, DGET etc.) belong to Excel's Database category; they work on a list/database range using a criteria range.
+
+Q 57 | mso | MS Excel
+How can a highlight cells rule, format the selected range?
+(1) With fill and font color
+(2) With symbols and shapes
+(3) With shadows and images
+(4) With Smart Art Graphics and fill color
+= 1
+~ Conditional Formatting's Highlight Cells Rules apply a format such as "Light Red Fill with Dark Red Text", i.e. a fill colour and font colour. Symbols/shapes come from Icon Sets, a different conditional-format type.
+
+Q 58 | mso | MS Excel
+When you need to highlight information in a worksheet by setting different fill colors or font styles for selected cells, which Excel feature should be used?
+(1) Auto Format
+(2) Shade and Fill
+(3) Filter
+(4) Conditional formatting
+= 4
+~ Conditional formatting automatically applies fill colours, font styles, data bars etc. to cells that meet given conditions, highlighting the information. Filter only hides rows that do not match.
+
+Q 59 | chw | Memory, Storage & RAID
+Which of the following are necessary in a multi-level cache hierarchy, for inclusion to hold between two cache levels L1 and L2?
+a) L1 must be a write-through cache
+b) L2 must be a write through cache
+c) Associativity of L2 must be greater than L1
+d) L2 cache must be as large as L1 cache
+(1) (b) and (d) only
+(2) (a) and (d) only
+(3) (a), (b) and (d) only
+(4) (a), (b), (c) and (d) only
+= 2
+~ For inclusion (every block in L1 also present in L2), L2 must be at least as large as L1, and L1 should be write-through so L2 always holds the current copy of L1's data. L2 itself need not be write-through and its associativity need not be higher (this is GATE CS 2008 Q).
+
+Q 60 | mso | MS Excel
+Which of the following best describes a 3-D reference?
+(1) A formula that refers to cells in another worksheet in the same workbook
+(2) A formula that refers to cells in another part of the same worksheet
+(3) A formula that refers to workbooks in another folder
+(4) A formula that refers to worksheets in another workbook
+= 1
+~ A 3-D reference refers to the same cell or range across other worksheets of the same workbook, e.g. =SUM(Sheet1:Sheet3!B2). References to another workbook are external references, not 3-D references.
+
+Q 61 | mso | MS Excel
+Which chart type displays the frequency of multiple data series relative to a center point with an axis for each category?
+(1) Round
+(2) Target
+(3) Radar
+(4) Surface
+= 3
+~ A radar (spider) chart plots values of several data series relative to a centre point, with a separate axis radiating out for each category.
+
+Q 62 | mso | MS Access
+Which of the following statements about criteria in a query is NOT true?
+(1) Criteria can contain wildcard characters
+(2) Criteria in a query selects or excludes certain records
+(3) Criteria cannot be specified as an expression
+(4) Multiple criteria can be specified using AND, OR and relational operators
+= 3
+~ Query criteria are themselves expressions (e.g. >100, Between #1/1/2018# And Date()), so saying they cannot be expressions is false. The other statements are true: wildcards (*, ?) with Like, AND/OR and relational operators are allowed.
+
+Q 63 | mso | MS PowerPoint
+Which of the following is to be selected when the text does not fit inside a shape that was drawn?
+(1) Expand margins
+(2) Snap to grid
+(3) Wrap text
+(4) Shrink text on overflow
+= 4
+~ In PowerPoint's Format Shape > Text Box options, "Shrink text on overflow" automatically reduces the font size so the text fits inside the shape.
+
+Q 64 | osw | DOS Commands
+Which of the following command causes commands in a batch file to be hidden?
+(1) ECHO OFF
+(2) ECHO ON
+(3) PAUSE
+(4) PROMPT
+= 1
+~ ECHO OFF stops the batch file from displaying (echoing) each command as it runs (@ECHO OFF also hides that line itself). ECHO ON shows them; PAUSE waits for a key.
+
+Q 65 | dbm | SQL, Keys & Normalisation
+Which data base rule permits inserting a row without any specific value for a column?
+(1) Null rule
+(2) Unique column rule
+(3) Primary key rule
+(4) Referential integrity rule
+= 1
+~ The null rule allows a column to accept NULL, so a row may be inserted without giving a value for that column. Primary key and NOT NULL/unique constraints would require a value.
+
+Q 66 | dbm | SQL, Keys & Normalisation
+Normalization of database is essential to
+a) Avoid accidental deletion of required data when some data is deleted
+b) Eliminate inconsistencies when a data item is modified in the database
+c) Allows storage of data in a computer's disk
+d) Use a database management system
+(1) (a) and (c) only
+(2) (a) and (b) only
+(3) (b) and (c) only
+(4) (b) and (d) only
+= 2
+~ Normalization removes redundancy and so avoids deletion anomalies (a) and update anomalies/inconsistencies (b). It has nothing to do with being able to store data on disk or with using a DBMS.
+
+Q 67 | osw | Windows & Utilities
+You need to expand the disk space on your Windows 7 computer. You are considering using spanned volumes. Which of the following statements is/are true concerning spanned volumes?
+a) Spanned volumes can contain space from 2 to 32 physical drives
+b) Spanned volumes can contain space from 8 to 24 physical drives
+c) Spanned volumes can be formatted as FAT32 or NTFS partitions
+d) Spanned volumes can be formatted only as NTFS partitions
+(1) (a) and (b) only
+(2) (a) and (c) only
+(3) (a), (b), (c) and (d) only
+(4) (a), (b) and (c) only
+= 2
+~ On Windows 7 dynamic disks, a spanned volume combines free space from 2 up to 32 physical disks, and can be formatted as FAT32 or NTFS (per the MCTS 70-680 study guide this question comes from). Statements (b) and (d) contradict these.
+
+Q 68 | net | Network Types, Topologies & Devices
+Data in a ring topology network
+(1) Is received by all tokens on the ring
+(2) Flows in many directions
+(3) Can skip over broken computers in the network
+(4) Flows in one direction only
+= 4
+~ In a (single) ring topology data travels around the ring in one direction, passing from node to node until it reaches its destination. A broken node breaks the ring, so data cannot skip over it.
+
+Q 69 | net | Protocols, Internet & Intranet
+Dynamic addressing makes it more difficult for hackers to find likely victims because:
+(1) The IP address is protected by a firewall
+(2) The ISP assigns counterfeit IP addresses
+(3) The IP address changes each time a user logs on to their ISP
+(4) The ISP hides the IP addresses for computers on their network
+= 3
+~ With dynamic addressing the ISP gives a different IP address at each log-on, so a hacker cannot keep targeting the same fixed address. The addresses are real, not counterfeit.
+
+Q 70 | chw | Computer Fundamentals & Architecture
+Match the following terms to their correct descriptions:
+a) Bus Width | i) Expansion bus
+b) PCI | ii) Commands a specific CPU can execute
+c) Transistor | iii) Determines how many bits of data can be sent along a given bus at any one time
+d) Instruction Set | iv) Switch
+The correct match is
+(1) a-i, b-iii, c-ii, d-iv
+(2) a-iii, b-i, c-iv, d-ii
+(3) a-i, b-iii, c-iv, d-ii
+(4) a-ii, b-iii, c-iv, d-i
+= 2
+~ Bus width is the number of bits sent at once (iii); PCI is an expansion bus (i); a transistor acts as an electronic switch (iv); the instruction set is the set of commands a CPU can execute (ii).
+
+Q 71 | net | Network Types, Topologies & Devices
+A file server stands at the centre of most computer networks. Which of the following (if any) would normally be a function of a file server within a computer network?
+a) Store and manage data files and software
+b) Manage the use and availability of shared resources
+c) Provide network users with data, information and access to other network resources
+d) Regulate communications between network nodes
+(1) (a), (c) and (d) only
+(2) (b), (c) and (d) only
+(3) (a), (b), (c) and (d) only
+(4) (a), (b) and (c) only
+= 3
+~ In a client-server LAN the file server stores and manages files and software, manages shared resources, gives users access to data and other resources, and regulates communication between nodes, so all four are its functions.
+
+Q 72 | osw | Windows & Utilities
+Which of the following NTFS Permissions will allow a user to take ownership of a file or folder?
+(1) Read
+(2) Write
+(3) Full Control
+(4) Deny
+= 3
+~ Of the standard NTFS permissions, only Full Control includes the special "Take Ownership" (and Change Permissions) right. Read and Write do not, and Deny blocks access.
+
+Q 73 | osw | Windows & Utilities
+Which of the following is a special database that holds key information about your system including the device drivers?
+(1) CONFIG.SYS
+(2) BOOT.INI
+(3) REGISTRY
+(4) SYSTEM.INI
+= 3
+~ The Windows Registry is a hierarchical database storing configuration of hardware, device drivers, software and users. CONFIG.SYS and SYSTEM.INI are plain text configuration files from DOS/Windows 3.x, and BOOT.INI is the XP boot menu file.
+
+Q 74 | chw | Peripherals, Assembling & Troubleshooting
+Which of the following uses the soft power feature?
+(1) AT
+(2) ATX
+(3) Molex power supplies
+(4) SATA connectors
+= 2
+~ ATX power supplies support soft power: the motherboard (or OS) switches the PSU on/off through the PS_ON signal while a +5 V standby line stays live. AT supplies used a hard mains on/off switch.
+
+Q 75 | osw | Windows & Utilities
+Which log file tracks each piece of hardware as it is installed on Windows XP?
+(1) SETUPAPI.LOG
+(2) BOOTLOG.TXT
+(3) SETUPLOG.TXT
+(4) REGISTER.TXT
+= 1
+~ SETUPAPI.LOG (in %windir%) records each device and driver installation in Windows XP. SETUPLOG.TXT logs the Windows setup itself and BOOTLOG.TXT logs drivers loaded at boot.
+
+Q 76 | net | Network Types, Topologies & Devices
+The type of transmission medium used for connecting a DSL modem to the Internet is:
+(1) Coaxial cable
+(2) Twisted-pair wiring
+(3) Radio waves
+(4) Fiber optic waves
+= 2
+~ DSL runs over the ordinary copper telephone line, which is twisted-pair wiring. Coaxial cable is used by cable modems.
+
+Q 77 | mso | MS Excel
+Which of the following is an example of a valid formula in Excel?
+(1) = B1: B3
+(2) SUM(B1 : B3)
+(3) B1 + B2 + B3
+(4) = B2 + B1 + B3
+= 4
+~ An Excel formula must begin with "=" and produce a value; =B2+B1+B3 does. Options (2) and (3) lack the leading "=", and =B1:B3 is only a range, not a calculation.
+
+Q 78 | osw | DOS Commands
+Which DOS command is used to copy only files that have been modified on or after a specified date?
+(1) XCOPY/D : date
+(2) COPY/D : date
+(3) COPY/M
+(4) XCOPY/V
+= 1
+~ XCOPY /D:date copies only files changed on or after that date. COPY has no /D:date switch, and XCOPY /V only verifies each copied file.
+
+Q 79 | mso | MS Word
+In MS Word, Which of the following data sources are used for mail merge?
+(1) MS Excel
+(2) MS Access
+(3) Either Excel or Access or Plain text files with tab or field separation and newline for record separation
+(4) Plain text files with tab for field separation and newline for record separation
+= 3
+~ Word's mail merge can take its recipient list from an Excel worksheet, an Access table/query, or a delimited text file (fields separated by tabs/commas, records by new lines), so the option that lists all of them is correct.
+
+Q 80 | dbm | SQL, Keys & Normalisation
+Which rule in reference integrity ensures that all dependency rows are updated or deleted when data is updated or deleted?
+(1) Restrict
+(2) Set to null
+(3) Set to default
+(4) Cascade
+= 4
+~ ON UPDATE/ON DELETE CASCADE propagates the change to all dependent (child) rows. Restrict blocks the change, while Set to null/Set to default change the foreign key instead of deleting the rows.
+
+Q 81 | net | Protocols, Internet & Intranet
+Internet addresses must always have at least
+a) A country name or organization type
+b) Internet service provider's name
+c) Name of organization
+d) Name of individual
+(1) (a), (b) and (c) only
+(2) (b), (c) and (d) only
+(3) (a) and (c) only
+(4) (a), (b) and (d) only
+= 3
+~ A domain name needs at least the organisation name plus a top-level domain giving the organisation type or country (e.g. example.com, example.in). The ISP's name and an individual's name are not required.
+
+Q 82 | mso | MS PowerPoint
+Which of the below changes cannot be applied on a single part of a grouped object?
+(1) Its fill and outline color can be changed
+(2) Its orientation can be changed
+(3) Its size can be changed
+(4) It can be dragged outside the group's selection handles and remain connected
+= 4
+~ Within a group you can select one part and change its fill/outline, rotation or size, but if you drag a part outside the group's boundary the group simply expands; the part cannot sit outside the group's selection handles.
+
+Q 83 | mso | MS Word
+What happens to the macros, if a document has macros and it was not saved as a macro-enabled document?
+(1) They are removed
+(2) They are saved with the document
+(3) They are saved as a template
+(4) You cannot enable the keystrokes
+= 1
+~ A normal .docx file cannot store VBA macros; Word warns that the VB project cannot be saved in a macro-free document and the macros are removed. They are kept only in .docm/.dotm files.
+
+Q 84 | mso | MS Word
+To correct a two-column document which of the following has to be used when the columns are not even?
+(1) The spacebar
+(2) A page break
+(3) The Wrap Text option
+(4) A column break
+= 4
+~ Inserting a column break (Layout > Breaks > Column) forces the following text to the top of the next column, so the columns can be balanced. A page break moves text to a new page.
+
+Q 85 | mso | MS Access
+Which of the below options is true while importing data records from Excel?
+(1) The Excel file must have been created by the same user
+(2) The Excel file must contain the same number of fields as in the Access file
+(3) The first row of the Excel file must contain the same number of fields as in the Access table
+(4) The first row of the Excel file must contain the field names from the Access table
+= 4
+~ When appending Excel records to an existing Access table, the first row of the worksheet should contain the column headings matching the Access table's field names so each column maps to the right field.
+
+Q 86 | mso | MS Access
+When you select a primary key in two related tables, what type of relationship is created?
+(1) One-To-One
+(2) Indeterminate
+(3) One-To-Many
+(4) Many-To-Many
+= 1
+~ In Access, if both related fields are primary keys (or unique indexes), each record can match only one record in the other table, so a one-to-one relationship is created. One-to-many needs a primary key on one side only.
+
+Q 87 | dbm | DBMS & RDBMS Concepts
+Data independence allows
+a) No changes in application programs
+b) Change in database without affecting application programs
+c) Hardware to be changed without affecting application programs
+d) System software to be changed without affecting application programs
+(1) (a) and (b) only
+(2) (b), (c) and (d) only
+(3) (b) and (c) only
+(4) (a), (b) and (d) only
+= 2
+~ Data independence means the database structure, hardware or system software can be changed without having to change the application programs. It does not mean application programs can never change, so (a) is wrong.
+
+Q 88 | mso | MS Excel
+If a cell contains = ROUND(9.4568, 2), what value would be used in a formula that refers to that cell?
+(1) 9.45
+(2) 9.46
+(3) 9.458
+(4) 9.4568
+= 2
+~ ROUND gives the actual stored value rounded to 2 decimals: 9.4568 -> 9.46 (third decimal 6 ≥ 5 rounds up). Unlike number formatting, this rounded value is what other formulas use.
+
+Q 89 | mso | MS Word
+Which feature should be turned on to see line breaks, paragraph breaks, spaces, tabs and other formatting symbols?
+(1) Display/Cover
+(2) Visible/Hide
+(3) Reveal/Conceal
+(4) Show/Hide
+= 4
+~ Word's Show/Hide ¶ button (Ctrl+Shift+8) displays paragraph marks, spaces, tabs, line breaks and other hidden formatting symbols.
+
+Q 90 | osw | DOS Commands
+Which DOS command is used to undelete a group of files with extension TXT that were just deleted?
+(1) UNDELETE
+(2) UNDELETE/ALL
+(3) UNDELETE*.TXT
+(4) UNDELETE/LIST
+= 3
+~ UNDELETE with the wildcard *.TXT recovers only the deleted files with extension TXT. UNDELETE/ALL recovers all deleted files and UNDELETE/LIST only lists them.
+
+Q 91 | mso | MS Word
+What is needed in a mail merge document to fill the blank spaces?
+(1) Record Source
+(2) Picture
+(3) Chart
+(4) Equation
+= 1
+~ The merge fields (blanks) in the main document are filled from a record source (data source), with one record used for each merged copy.
+
+Q 92 | dbm | DBMS & RDBMS Concepts
+A DBMS has the following components
+a) A data definition language
+b) A query language
+c) A security system
+d) An audit trail
+(1) (a) and (b) only
+(2) (a), (b) and (c) only
+(3) (a), (b), (c) and (d) only
+(4) (a), (b) and (d) only
+= 3
+~ A DBMS provides a DDL to define data, a query language to retrieve/manipulate it, a security system for access control, and an audit trail (log) of changes, so all four are components.
+
+Q 93 | osw | Windows & Utilities
+Which file do you configure for Windows 7 to be the primary operating system on a dual – boot machine?
+(1) boot.ini
+(2) bcdedit
+(3) bcboot.ini
+(4) bcdboot
+= 2
+~ Windows 7 keeps boot settings in the Boot Configuration Data (BCD) store, edited with BCDEDIT (e.g. bcdedit /default). boot.ini was used up to Windows XP; bcdboot only copies boot files to set up a system partition.
+
+Q 94 | dbm | DBMS & RDBMS Concepts
+Which operator returns all tuples in one relation that are not found in the other relation?
+(1) Intersect
+(2) Product
+(3) Select
+(4) Difference
+= 4
+~ The set DIFFERENCE (R − S, MINUS/EXCEPT) returns tuples of R that do not appear in S. INTERSECT returns tuples common to both.
+
+Q 95 | dbm | SQL, Keys & Normalisation
+Which of the following include a thumb rule for choosing indexes for a relational database?
+(1) Be careful while indexing the attributes that have null values
+(2) Indexes are more useful for columns that do not appear frequently in the WHERE clause in queries
+(3) Do not specify a unique index for the primary key of each table
+(4) Indexes are more useful on smaller tables
+= 1
+~ A standard rule is to be careful when indexing attributes that may contain nulls, since many DBMSs do not index nulls. The other options reverse the real rules: index columns often used in WHERE, define a unique index on the primary key, and indexes help large tables most.
+
+Q 96 | net | Protocols, Internet & Intranet
+Match the following terms with their applicable definitions
+a) Web server | i) Provides dynamic addressing
+b) DHCP | ii) Computer that provides web space for Web pages and provides requested Web pages to clients
+c) FTP | iii) Runs on a remote computer to make it accessible to other computers
+d) Telnet | iv) Enables file sharing
+The correct match is
+(1) a-ii, b-iii, c-iv, d-i
+(2) a-ii, b-i, c-iv, d-iii
+(3) a-i, b-iv, c-iii, d-ii
+(4) a-iii, b-iv, c-i, d-ii
+= 2
+~ A web server hosts and serves web pages (ii); DHCP assigns IP addresses dynamically (i); FTP transfers/shares files (iv); Telnet gives remote login to a remote computer (iii).
+
+Q 97 | chw | Computer Fundamentals & Architecture
+A Register organized to allow to move to left or right operations is called a _______
+(1) Shift register
+(2) Counter register
+(3) Loader
+(4) Adder
+= 1
+~ A shift register is a chain of flip-flops whose stored bits can be moved one position left or right on each clock pulse. A counter counts pulses rather than shifting data.
+
+Q 98 | chw | Peripherals, Assembling & Troubleshooting
+What is the difference between AT and ATX power supplies?
+(1) AT uses P8 and P9 power connectors while ATX uses a single P1 connector
+(2) AT uses a single P1 power connector while ATX uses P8 and P9
+(3) They are identical except for their shape
+(4) AT power supplies run on 120V AC current while ATX uses 220V AC
+= 1
+~ AT power supplies connect to the motherboard through two 6-pin connectors, P8 and P9; ATX uses a single keyed 20/24-pin P1 connector (and adds soft power). Both can run on 120 V or 230 V mains.
+
+Q 99 | chw | Peripherals, Assembling & Troubleshooting
+What is the probable fault if Windows generates parity errors with the same addresses?
+(1) BIOS
+(2) Processor
+(3) Power supply
+(4) RAM
+= 4
+~ Parity errors that repeat at the same memory address point to a defective RAM module/chip at that location. Random parity errors at varying addresses suggest power or other problems instead.
+
+Q 100 | osw | Software & OS Concepts
+Which of the following uses a master file table?
+(1) FAT8
+(2) FAT16
+(3) FAT32
+(4) NTFS
+= 4
+~ NTFS keeps a Master File Table (MFT) with a record for every file and folder on the volume. FAT8/16/32 file systems use a File Allocation Table instead.
+
+Q 101 | mso | MS Word
+What happens if you cut or copy another selection when the Clipboard already contains 24 cut or copied items?
+(1) The top clipboard item is deleted
+(2) All clipboard items are deleted
+(3) The bottom clipboard item is deleted
+(4) The Clipboard task pane closes
+= 3
+~ The Office Clipboard holds at most 24 items with the newest at the top; when a 25th item is added, the oldest item (at the bottom of the list) is removed.
+
+Q 102 | mso | MS Word
+In which type of section break dóes the section follow the text before it without a page break?
+(1) Next page
+(2) Previous page
+(3) Continuous
+(4) Even page
+= 3
+~ A Continuous section break starts the new section on the same page, right after the preceding text; Next page and Even page breaks start a new page, and there is no "Previous page" break.
+
+Q 103 | mso | MS PowerPoint
+Which of the following is the best presentation tool for finding dictionary definitions and language translation?
+(1) Find and Replace window
+(2) Translation tab
+(3) Research pane
+(4) Custom dictionary
+= 3
+~ The Research task pane (Review tab) in PowerPoint/Office gives access to dictionaries, thesaurus and translation services in one place; there is no separate "Translation tab".
+
+Q 104 | osw | DOS Commands
+Which DOS program has to run to find the serial ports that are detected?
+(1) comdiag
+(2) serial.chk
+(3) command.com
+(4) MSD
+= 4
+~ MSD (Microsoft Diagnostics) reports the system's hardware, including the COM (serial) and LPT ports it detects; command.com is just the command interpreter.
+
+Q 105 | osw | DOS Commands
+For combining FILE1 and FILE2 into new file FILE3, which of the following DOS command is used?
+(1) COPY FILE3 FILE1+FILE2
+(2) COPY FILE1+FILE2 FILE3
+(3) COPY FILE1+ FILE2+FILE3
+(4) COPY FILE2 FILE1+FILE3
+= 2
+~ COPY joins source files with "+" and writes them to the destination named last: COPY FILE1+FILE2 FILE3. Option (3) would append FILE3's contents into FILE1 instead of creating a new file.
+
+Q 106 | net | Network Types, Topologies & Devices
+What is the network topology in which data travels in branching connections to reach intended host?
+(1) Tree
+(2) Daisy chain
+(3) Fully connected
+(4) Partly connected
+= 1
+~ In a tree (hierarchical) topology nodes hang off branches from a root, so data travels along the branching links to reach the intended host.
+
+Q 107 | dbm | SQL, Keys & Normalisation
+Which of the following is true for like predicates
+A. % matches zero or more characters
+B. _matches exactly one character
+(1) A only
+(2) B only
+(3) Both A and B
+(4) Neither A nor B
+= 3
+~ In SQL LIKE patterns, % matches any sequence of zero or more characters and _ matches exactly one character, so both statements are true.
+
+Q 108 | dbm | SQL, Keys & Normalisation
+Which of the following is NOT a valid deletion rule?
+(1) Delete:Restrict
+(2) Delete:Default
+(3) Delete:Cascade
+(4) Delete:Set Null
+= 2
+~ The referential-integrity deletion rules taught in standard texts are Restrict, Cascade and Set-to-Null; "Delete:Default" is not one of these listed rules.
+
+Q 109 | net | Network Types, Topologies & Devices
+While troubleshooting a network connectivity problem, you notice that the network card in your system is operating at 10Mbps in half-duplex mode. At what speed is the network link operating?
+(1) 10Mbps
+(2) 5Mbps
+(3) 2.5Mbps
+(4) 20Mbps
+= 1
+~ In half-duplex the link carries one direction at a time at the full rated speed, so it runs at 10 Mbps; only full-duplex could be described as 20 Mbps total (10 each way).
+
+Q 110 | net | Network Types, Topologies & Devices
+Which of the following contains a transceiver that is used to send and receive data frames on and off the network?
+(1) Gateway
+(2) Hub
+(3) Router
+(4) NIC
+= 4
+~ The network interface card (NIC) contains the transceiver that puts frames onto the medium and takes them off it for the host computer.
+
+Q 111 | chw | Peripherals, Assembling & Troubleshooting
+Which interface enables non-hard drive devices to connect to the PC via the ATA controllers?
+(1) ATA
+(2) ATAPI
+(3) EIDE
+(4) PATA
+= 2
+~ ATAPI (ATA Packet Interface) is the extension of ATA that lets CD/DVD drives, tape drives and other non-hard-disk devices use the ATA controller.
+
+Q 112 | chw | Computer Fundamentals & Architecture
+An interrupt is a
+(1) Message sent from the operating system to a peripheral device telling it to perform a task
+(2) Unique signal from a peripheral device indicating that it needs immediate action
+(3) User-initiated activity, such as clicking a mouse
+(4) Request from an application program to the operating system
+= 2
+~ A hardware interrupt is a signal (on its own IRQ line) from a device telling the processor it needs immediate attention; a request from a program to the OS is a system call, not an interrupt in this sense.
+
+Q 113 | dbm | SQL, Keys & Normalisation
+In SQL query that gets its data from two tables and where the keywords WHERE, GROUP, ORDER and HAVING appear, which operation is performed before the other ones?
+(1) Restriction on WHERE conditions
+(2) Restriction on HAVING conditions
+(3) Sort on GROUP BY
+(4) ORDER BY
+= 1
+~ Logical processing order is FROM/join → WHERE → GROUP BY → HAVING → SELECT → ORDER BY, so the WHERE restriction is applied before the others.
+
+Q 114 | dbm | SQL, Keys & Normalisation
+ON UPDATE CASCADE ensures which of the following?
+(1) Data integrity
+(2) Normalization
+(3) Materialized views
+(4) Data Integrity, Normalization and Materialized views
+= 1
+~ ON UPDATE CASCADE propagates a changed primary-key value to the matching foreign keys, preserving referential (data) integrity; it has nothing to do with normalization or materialized views.
+
+Q 115 | dbm | Transactions & Concurrency
+Concurrency control is important for which of the following reasons?
+(1) To ensure data integrity when updates occur to the database in a multiuser environment
+(2) To ensure data integrity when updates occur to the database in a single-user environment
+(3) To ensure data integrity while reading data occurs to the database in a multiuser enviornment
+(4) To ensure data integrity while reading data occurs to the database in a single-user enviornment
+= 1
+~ Concurrency control prevents lost updates and inconsistent data when several users update the database at the same time; it is not needed in a single-user setting, and reads alone do not corrupt data.
+
+Q 116 | chw | Memory, Storage & RAID
+Which one of the following statements is correct about Cache block (or Cache line) while designing a Cache system
+(1) A smaller block size implies a larger cache tag and hence lower cache hit time
+(2) A smaller block size implies a smaller cache tag and hence lower cache tag overhead
+(3) A smaller block size incurs a lower cache miss penalty
+(4) A smaller block size implies better spatial locality
+= 3
+~ On a miss the whole block must be fetched from memory, so a smaller block takes less time to transfer (lower miss penalty); smaller blocks actually mean more tags (higher overhead) and exploit spatial locality less.
+
+Q 117 | net | Protocols, Internet & Intranet
+Match each description of a Internet connection option to its appropriate name
+a) ADSL | i) High -speed telephone connection in which download and upload are the same speeds
+b) SDSL | ii) High-speed connection in which transmission occurs primarily on coaxial cable
+c) Cable | iii) Low-speed, inexpensive Internet connection
+d) Dialup | iv) High-speed telephone connection in which download is considerably faster than upload
+The correct match is
+(1) a-iv, b-i, c-ii, d-iii
+(2) a-iv, b-ii, c-i, d-iii
+(3) a-ii, b-iv, c-iii, d-i
+(4) a-iii, b-iv, c-i, d-ii
+= 1
+~ ADSL is asymmetric (faster download), SDSL is symmetric (equal speeds), cable Internet runs over coaxial cable, and dial-up is the slow, cheap option: a-iv, b-i, c-ii, d-iii.
+
+Q 118 | mso | MS Excel
+Which of the following attributes applies to linked workbooks?
+(1) They are the same size
+(2) They depend on one another
+(3) They are located in the same folder
+(4) They are signed by one worker
+= 2
+~ Linked workbooks contain external references, so the dependent workbook draws values from the source workbook; they need not be the same size, in the same folder or by the same person.
+
+Q 119 | mso | MS Access
+What happens when a user selects a record in a form and presses [Deleted]?
+(1) The record is neither deleted in the form, nor from its source table
+(2) The record is deleted in the form, but not from its source table
+(3) The record is deleted in the form and from its source table
+(4) The record is not deleted in the form, but is deleted from its source table
+= 3
+~ A bound Access form displays the table's records directly, so deleting a selected record (Delete key) removes it from the form and from the underlying table.
+
+Q 120 | mso | MS Access
+Which of the following statements regarding charts is incorrect?
+(1) It can be inserted into a form only
+(2) It can be designed as a stand-alone object
+(3) It can be linked to the object in which it is placed
+(4) It is a control linked to a data source
+= 1
+~ An Access chart can be placed in forms and in reports (and created stand-alone), so saying it can be inserted "into a form only" is the incorrect statement.
+
+Q 121 | mso | MS Word
+Which of the following option ensures that a graphic that is inserted in a document is not distorted when it is resized?
+(1) Retain proportions
+(2) Equalize
+(3) Lock aspect ratio
+(4) Distribute
+= 3
+~ "Lock aspect ratio" (Size dialog) keeps height and width in the same proportion when the picture is resized, so it is not stretched or squashed.
+
+Q 122 | mso | MS Word
+With which extension a template must be saved, in order for the macros to function in the template and in documents that you create based on the template?
+(1) .dotm
+(2) .dotx
+(3) .temc
+(4) .temx
+= 1
+~ .dotm is the macro-enabled Word template; a .dotx template cannot store macros, and .temc/.temx are not Word formats.
+
+Q 124 | net | Viruses & Malware
+Match each description with its appropriate name.
+a) SPAM | i) programs that are downloaded on your computer when you install other software, such as freeware
+b) Cookies | ii) programs that transmit information about you, such as your Internet surfing habits
+c) Adware | iii) Unwanted or junk email
+d) Spyware | iv) Small text files that some sites store on your hard drive
+The correct match is
+(1) a-iv, b-i, c-ii, d-iii
+(2) a-iv, b-ii, c-i, d-iii
+(3) a-iii, b-iv, c-i, d-ii
+(4) a-ii, b-iv, c-iii, d-i
+= 3
+~ Spam is junk email, cookies are small text files stored by websites, adware comes bundled with freeware, and spyware sends out information about your habits: a-iii, b-iv, c-i, d-ii.
+
+Q 125 | osw | DOS Commands
+Which redirector appends output of a program to an existing file and creates the file if it does not exist?
+(1) >
+(2) >>
+(3) |
+(4) <
+= 2
+~ ">>" appends output to the end of a file (creating it if needed); ">" overwrites the file, "|" pipes output to another command and "<" redirects input.
+
+Q 126 | net | Network Types, Topologies & Devices
+All of the following are true about a linear network topology EXCEPT
+(1) It is also known as a bus topology
+(2) Computers are connected on a single cable
+(3) It is most commonly used in peer-to-peer networks
+(4) It is more expensive than other topologies
+= 4
+~ A linear bus uses a single backbone cable and the least cabling, so it is cheaper, not more expensive, than other topologies.
+
+Q 127 | net | Network Types, Topologies & Devices
+Which of the following devices is used to pass data between different network access protocols?
+(1) Bridge
+(2) Router
+(3) Hub
+(4) Brouter
+= 2
+~ A router works at the network layer and can forward packets between networks that use different access methods and media (e.g. Ethernet to Token Ring or WAN links); a hub only repeats signals on one network.
+
+Q 128 | chw | Memory, Storage & RAID
+Which of the following is NOT a type of computer hard drive interface?
+(1) IDE
+(2) FDD
+(3) SCSI
+(4) EIDE
+= 2
+~ FDD means floppy disk drive, not a hard-drive interface; IDE, EIDE and SCSI are all hard-disk interfaces.
+
+Q 129 | osw | Software & OS Concepts
+Which of the following feature/s will characterize an OS as multiprogramming OS?
+a) More than one program may be loaded into main memory at the same time
+b) If a program waits for certain event another program is immediately scheduled
+c) If the execution of a program terminated, another program is immediately scheduled
+(1) (a) only
+(2) (a) and (b) only
+(3) (a) and (c) only
+(4) (a), (b) and (c) only
+= 2
+~ Multiprogramming keeps several programs in memory and switches the CPU to another one whenever the running program waits (e.g. for I/O); scheduling the next job only after one terminates is plain batch processing.
+
+Q 130 | osw | Windows & Utilities
+Which Recovery Console command displays the current drive letter mappings?
+(1) map
+(2) md
+(3) more
+(4) systemroot
+= 1
+~ In the Windows Recovery Console, MAP lists drive letters with their partitions/device names; md makes a directory, more displays a text file and systemroot changes to the Windows folder.
+
+Q 131 | net | Network Types, Topologies & Devices
+A bridge can use the _______ algorithm to create a loop less topology.
+(1) Binary tree
+(2) Spanning tree
+(3) Multiway tree
+(4) Unary tree
+= 2
+~ Bridges run the Spanning Tree Protocol/algorithm (IEEE 802.1D), which blocks redundant links so the bridged network has no loops.
+
+Q 132 | net | Protocols, Internet & Intranet
+How is e-mail sent to computer networks?
+(1) Using FTP on ports 20 and 21
+(2) Using HTTP on port 80 and HTTPS on port 443
+(3) Using HTTP on port 80 and HTTPS on port 1521
+(4) Using SMTP on port 25
+= 4
+~ Mail is sent/relayed between servers with SMTP, which uses TCP port 25; FTP and HTTP(S) are for file transfer and web pages.
+
+Q 133 | net | Protocols, Internet & Intranet
+Which PING is not part of troubleshooting network connectivity issues?
+(1) Ping IP address 127.0.0.1
+(2) Ping a standalone system
+(3) Ping the default gateway
+(4) Ping a remote host
+= 2
+~ The standard ping sequence is loopback (127.0.0.1), own IP, default gateway, then a remote host; a standalone system is not on the network, so pinging it plays no part.
+
+Q 134 | net | Firewalls, Encryption & VPN
+If 20 persons want to communicate using symmetric key cryptography for encryption/decryption, how many keys are needed?
+(1) 190
+(2) 20
+(3) 210
+(4) 19
+= 1
+~ Every pair needs its own shared secret key: n(n−1)/2 = 20×19/2 = 190 keys.
+
+Q 135 | net | Network Types, Topologies & Devices
+Which topology of LAN uses circuit switching?
+(1) Tree
+(2) Mesh
+(3) Star
+(4) Ring
+= 3
+~ In a star LAN every node connects to a central switching device (as in a PBX-based star), which sets up a dedicated circuit between the two stations communicating.
+
+Q 136 | net | Protocols, Internet & Intranet
+A URL specifies the following :
+a) Protocol used
+b) Domain name of server hosting web page
+c) Name of folder with required information
+d) Name of document formatted using HTML
+e) Name of ISP
+(1) (a), (c), (d) and (e) only
+(2) (a), (b), (c) and (d) only
+(3) (a), (c) and (d) only
+(4) (a), (b), (c) and (e) only
+= 2
+~ A URL such as http://www.site.com/folder/page.html gives the protocol, the server's domain name, the folder path and the document name; it does not name the user's ISP.
+
+Q 137 | dbm | SQL, Keys & Normalisation
+In relational database design, a primary key of one table that is also included in another table.
+(1) Usually indicates that someone made a mistake in deriving the tables and has added undesirable data redundancy into the database
+(2) Usually results in null values being introduced into the database
+(3) Usually uniquely and universally identifies each instance in both tables in which it is included
+(4) Usually establishes a connection between the tables so they can be linked to generate useful information
+= 4
+~ A primary key copied into another table is a foreign key; it is the deliberate link that relates the two tables so they can be joined.
+
+Q 138 | chw | Memory, Storage & RAID
+In associative memory which of the following searching is used?
+(1) Sequential Search
+(2) Binary Search
+(3) Parallel Search
+(4) Selection Search
+= 3
+~ Associative (content-addressable) memory compares the search key with all stored words simultaneously, i.e. a parallel search by content rather than by address.
+
+Q 139 | mso | MS Excel
+Which of these formulas in a 3-D reference?
+(1) 0
+(2) #REF!
+(3) #NAME?
+(4) =([Book1]:Sheet1!)
+= 4
+~ A 3-D/external reference names the workbook in square brackets and the sheet followed by "!", which only option (4) contains; the others are a value and error codes, not formulas.
+
+Q 140 | chw | Peripherals, Assembling & Troubleshooting
+What is the use of pin 1 indicator on the processor?
+(1) fixing the fan on the processor
+(2) fixing the processor in a socket
+(3) lock the processor
+(4) lock the fan on the processor
+= 2
+~ The pin-1 mark (triangle or dot) on the CPU must be lined up with the pin-1 mark on the socket so the processor is seated in the correct orientation.
+
+Q 141 | osw | Software & OS Concepts
+The file system used by Windows 2000 and XP
+(1) FAT
+(2) NTFS 5
+(3) AT32
+(4) HPFS
+= 1,2
+~ Windows 2000 and XP use NTFS version 5 as their native file system but also support FAT (FAT16/FAT32), so TSLPRB accepted both (1) and (2); HPFS belongs to OS/2.
+
+Q 142 | net | Network Types, Topologies & Devices
+The extra bit in modem is used for
+(1) error correction
+(2) error detection
+(3) noise
+(4) distortion
+= 2
+~ The extra (parity) bit added to each character in modem/serial transmission lets the receiver detect single-bit errors; it cannot correct them.
+
+Q 143 | mso | MS Access
+The view in which the field data types and field properties for a database table can be seen in Microsoft Access is called the....
+(1) Data sheet view
+(2) Design view
+(3) Field view
+(4) SQL view
+= 2
+~ Table Design view lists each field's name and data type and shows its properties; Datasheet view shows the records themselves.
+
+Q 144 | dbm | SQL, Keys & Normalisation
+When an equi-join is performed on a table of N rows and a table of M rows, the resulting table has how much number or rows?
+(1) M
+(2) N
+(3) The smaller of M or N
+(4) A number in the range 0 to M*N
+= 4
+~ An equi-join keeps only row pairs with equal join values: none may match (0 rows) and at most every pair matches (M×N rows, the Cartesian product).
+
+Q 145 | chw | Memory, Storage & RAID
+In which of the following method, the word is written in parallel in both main memory and cache?
+(1) Write through
+(2) Write Protected
+(3) Direct mapping
+(4) Write back
+= 1
+~ With write-through every write updates the cache and main memory together; write-back updates only the cache and writes the block to memory later when it is replaced.
+
+Q 146 | mso | MS Excel
+What are the arguments for the SUBSTITUTE function?
+(1) Old_text, Instance_num
+(2) Text, Instance_num
+(3) Old_text, New_text
+(4) Old_text, New_text, Instance_num
+= 4
+~ The syntax is =SUBSTITUTE(text, old_text, new_text, [instance_num]); of the choices only (4) lists old_text, new_text and instance_num.
+
+Q 147 | mso | MS Access
+Which view allows you to resize controls, adjust column widths, move columns and change labels while viewing the actual data in the report?
+(1) Design View
+(2) Layout View
+(3) Print Preview
+(4) Report View
+= 2
+~ Layout view lets you change the report's layout (sizes, column widths, labels) while real data is displayed; Design view shows only the structure, not the data.
+
+Q 148 | dbm | SQL, Keys & Normalisation
+Two tables were ćreated that have relationship of One-To-Many with referential rules applied. The first table has 3 records and the second has 8. How many records will the resulting record set have while using a right outer join?
+(1) 5
+(2) 8
+(3) 24
+(4) 21
+= 3
+~ Note: TSLPRB's key gives (3); by standard textbooks the answer appears to be (2) because with referential integrity each of the 8 "many"-side rows matches exactly one parent row, so a right outer join on the 8-row table returns 8 rows; 24 (3×8) would be a cross join.
+
+Q 149 | mso | MS Access
+Which of the following property has to be set in order to have Access evaluate the fields in the query and avoid including duplicated values?
+(1) Parameter
+(2) Filter
+(3) Match=Null
+(4) Unique Values
+= 4
+~ Setting the query's Unique Values property to Yes (SELECT DISTINCT) makes Access compare the output fields and drop duplicate rows.
+
+Q 150 | chw | Peripherals, Assembling & Troubleshooting
+Locking lever is used to lock the _________
+(1) FAN
+(2) Mother Board
+(3) Hard Disk
+(4) Processor
+= 4
+~ A ZIF CPU socket has a locking lever: it is raised to drop the processor in and lowered to clamp the processor's pins in place.
+
+Q 151 | osw | Windows & Utilities
+When the network operating system you are using reconnects a mapped drive at logon, what are you said to have?
+(1) Administrative connection
+(2) Authority connection
+(3) Constant connection
+(4) Persistent connection
+= 3
+~ A mapped drive that is automatically re-established every time you log on is one that stays connected across sessions. Note: TSLPRB's key gives (3); by standard textbooks the answer appears to be (4) because Windows/NOS documentation calls a mapped drive that is restored at every logon a "persistent connection" ("Reconnect at logon" / net use /persistent:yes).
+
+Q 152 | net | Viruses & Malware
+What type of attack do flooder hackers use when overwhelming a web site with service requests?
+(1) Spam
+(2) Virus
+(3) DoS
+(4) Worm
+= 3
+~ A Denial-of-Service (DoS) attack floods a server with so many requests that it cannot serve genuine users. Spam is unwanted mail, and viruses/worms are self-copying malicious programs, not request floods.
+
+Q 153 | net | Network Types, Topologies & Devices
+A network Port is also called
+(1) RJ-40 port
+(2) RJ-35 port
+(3) RJ-30 port
+(4) RJ-45 port
+= 4
+~ The Ethernet network port on a PC accepts an RJ-45 (8P8C) connector used with twisted-pair LAN cable. The other "RJ" numbers are not standard network connectors.
+
+Q 154 | chw | Peripherals, Assembling & Troubleshooting
+No. of beeps sounds we can hear for executing the processor exception
+(1) 5 beeps
+(2) 6 beeps
+(3) 7 beeps
+(4) 8 beeps
+= 3
+~ In the AMI BIOS POST beep codes, 7 beeps means a processor exception interrupt error (CPU fault). 5 beeps is a processor error, 6 beeps an 8042 gate A20 error and 8 beeps a display memory error.
+
+Q 155 | dbm | SQL, Keys & Normalisation
+Which of the following is true regarding the use of an outer join in SQL?
+(1) The outer join must be specified as a Left Join or a Right Join
+(2) The outer join must be specified in the PROJECT clause of an SQL statement
+(3) An outer join is also commonly called an Equi-Join
+(4) The outer join must be specified in the SELECT clause of an SQL statement
+= 1
+~ An outer join is written as LEFT (OUTER) JOIN or RIGHT (OUTER) JOIN (or FULL) in the FROM clause. An equi-join is a kind of inner join, and SQL has no PROJECT clause.
+
+Q 156 | dbm | DBMS & RDBMS Concepts
+When the referential integrity rule is enforced, which one is usually not a valid action in response to the deletion of a row that contains a primary key value referenced elsewhere?
+(1) Delete the related
+(2) Do not allow the deletion
+(3) Set the foreign keys of related rows to null
+(4) Accept the deletion without any other action
+= 4
+~ Valid responses are cascade delete, restrict (refuse the delete) or set null; simply deleting the parent row and doing nothing would leave orphan foreign keys, which is exactly what referential integrity forbids.
+
+Q 157 | mso | MS Excel
+What is the purpose of using a pointer in a data table?
+(1) It highlights the cell that matches the sources data
+(2) It allows the array formula to be repositioned
+(3) It highlights the first cell with a potential error
+(4) It resets the file location to a recognized folder
+= 1
+~ As keyed, the pointer (cell reference) in a data table points to and highlights the cell that matches the source data. The other options describe unrelated features (array formulas, error checking, file locations).
+
+Q 158 | dbm | SQL, Keys & Normalisation
+What does an inner join display?
+(1) Records from the second recordset and only records from the first recordset where the common fields are equal
+(2) Records from the first recordset and only records from the second recordset where the common fields are equal
+(3) Records that have the same value in the common field
+(4) Records from the first recordset only
+= 3
+~ An inner join returns only the rows whose join (common) field values match in both tables. Options (1) and (2) describe right and left outer joins.
+
+Q 159 | mso | MS Word
+Which of the following is not stored in a template?
+(1) Clipboard contents
+(2) Margins
+(3) Placeholder text
+(4) Styles
+= 1
+~ A template stores page setup (margins), styles, boilerplate/placeholder text, macros etc. The clipboard is temporary system memory and is never saved in a template.
+
+Q 160 | osw | DOS Commands
+Which command among the following displays the current value of path variable?
+(1) CLS% PATH%
+(2) PROMPT% PATH%
+(3) PAUSE% PATH%
+(4) ECHO% PATH%
+= 4
+~ ECHO %PATH% prints the value of the PATH environment variable. CLS clears the screen, PROMPT changes the prompt and PAUSE waits for a key press.
+
+Q 161 | osw | DOS Commands
+Which DOS command helps to debug a program and inspect values stored in variables?
+(1) DEBUG
+(2) DISKCOMP
+(3) DISKCOPY
+(4) DOSKEY
+= 1
+~ DEBUG is the DOS program-testing tool that lets you examine and change memory and registers and step through code. DISKCOMP compares disks, DISKCOPY copies disks and DOSKEY recalls commands.
+
+Q 162 | osw | Windows & Utilities
+User Manager for domains is used to
+(1) Add a workstation to the domain
+(2) Create user profiles and system policies
+(3) Change file permissions
+(4) Assign a log on script to a user or group of users
+= 2,4
+~ In Windows NT, User Manager for Domains manages domain user and group accounts, including their profile paths, policies and logon scripts. Workstations are added with Server Manager and file permissions are set in Explorer, so (1) and (3) are wrong.
+
+Q 163 | osw | Software & OS Concepts
+Network operating systems are used to
+(1) Co-ordinate communication between hardware components within a computer
+(2) Manage RAM on the server computer
+(3) Set communication protocols for a network
+(4) Provide access to application software
+= 3
+~ A network operating system governs how computers on a network communicate, setting the protocols and managing shared network resources and users. Coordinating hardware inside one computer and managing RAM are jobs of an ordinary operating system.
+
+Q 164 | net | Protocols, Internet & Intranet
+What protocol will allow a user to log onto a remote computer as if they were directly logged onto that computer?
+(1) Telnet
+(2) SMTP
+(3) SNMP
+(4) BGP
+= 1
+~ Telnet gives a remote terminal session, so the user works on the remote host as if logged on locally. SMTP sends mail, SNMP manages network devices and BGP is a routing protocol.
+
+Q 165 | net | Network Types, Topologies & Devices
+Which IEEE networking standard defines Token Ring?
+(1) 802.2
+(2) 802.3
+(3) 802.11
+(4) 802.5
+= 4
+~ IEEE 802.5 is Token Ring. 802.2 is Logical Link Control, 802.3 is Ethernet and 802.11 is Wireless LAN (Wi-Fi).
+
+Q 166 | net | Protocols, Internet & Intranet
+Which transition strategy should be used when two computers using IPv6 want to communicate but the packet must pass through an IPv4 region?
+(1) Header translation
+(2) Tunneling
+(3) Either Tunneling or header translation
+(4) Neither Tunneling nor header translation
+= 2
+~ In tunneling, the IPv6 packet is encapsulated inside an IPv4 packet to cross the IPv4 region and is unwrapped at the other end. Header translation is used when one end speaks only IPv4.
+
+Q 167 | dbm | DBMS & RDBMS Concepts
+Which of the following describes referential integrity?
+(1) A primary key of a relational table must not contain a null value
+(2) The value for a foreign key attribute must either be null or match one of the data values in the table in which the attribute is a primary key
+(3) One fact must not be in multiple places
+(4) Referential integrity is a principle that prevents the use of redundancy, avoids null values and creates a minimal database
+= 2
+~ Referential integrity requires every foreign key value to be either null or equal to an existing primary key value in the referenced table. Option (1) is entity integrity and (3) is the aim of normalisation.
+
+Q 168 | dbm | SQL, Keys & Normalisation
+The command to eliminate a table CUSTOMER from a database is
+(1) REMOVE TABLE CUSTOMER
+(2) DROP TABLE CUSTOMER
+(3) DELETE TABLE CUSTOMER
+(4) UPDATE TABLE CUSTOMER
+= 2
+~ DROP TABLE removes the table's structure and data from the database. DELETE only removes rows, UPDATE changes rows, and REMOVE TABLE is not an SQL command.
+
+Q 169 | dbm | Transactions & Concurrency
+Which of the following scenarios may lead to an irrecoverable error in a database system?
+(1) A transaction reads a data item after it is written by a committed transaction
+(2) A transaction reads a data item after it is read by an uncommitted transaction
+(3) A transaction writes a data item after it is read by an uncommitted transaction
+(4) A transaction reads a data item after it is written by an uncommitted transaction
+= 4
+~ Reading a value written by a transaction that has not yet committed is a dirty read; if the reader commits and the writer later aborts, the schedule cannot be recovered. Reading committed data is always safe.
+
+Q 170 | mso | MS Excel
+Which of these statements about macros is false?
+(1) A macro is a sequence of commands
+(2) A macro is stored in a macro-enabled workbook
+(3) A macro can contain viruses or malicious code
+(4) A macro name can include alphabetic and special characters
+= 4
+~ A macro name must begin with a letter and may contain only letters, numbers and underscores; spaces and special characters are not allowed. The other three statements are true.
+
+Q 171 | mso | MS Word
+When an existing document is saved as a template, there are two documents that are ____
+(1) Duplicates
+(2) Having same name but different extensions
+(3) Having different names with the same extensions
+(4) Having different names and different extensions
+= 2
+~ Saving Report.docx as a template creates Report.dotx (or .dot), so the original and the template share a name but differ in extension.
+
+Q 172 | mso | MS Word
+You bookmark an important conclusion in your paper. To make it easy for your reader to find it, you create a
+(1) Hyperlink
+(2) Reference marker
+(3) Emphasis header
+(4) Hanging Indent
+= 1
+~ In Word you can insert a hyperlink that points to a bookmark (Insert > Link > Place in This Document); clicking it jumps the reader straight to the bookmarked text.
+
+Q 173 | mso | MS Access
+In MS Access, by pressing which button a macro can be activated
+(1) Form
+(2) Report
+(3) Run
+(4) Table
+= 3
+~ A macro is executed with the Run (!) button on the Macro Design tab. Form, Report and Table are database objects, not commands that run a macro.
+
+Q 175 | net | Network Types, Topologies & Devices
+Which port is primarily used for network connectivity?
+(1) Serial
+(2) Fire Wire
+(3) Ethernet
+(4) Flash
+= 3
+~ The Ethernet (RJ-45) port connects a computer to a wired LAN. Serial and FireWire ports are for peripherals, and "flash" refers to memory cards/drives.
+
+Q 176 | net | Network Types, Topologies & Devices
+The network architecture of a peer-to-peer LAN is an appropriate network for
+(1) The Internet
+(2) A wide area network
+(3) A hotspot network
+(4) A home network
+= 4
+~ Peer-to-peer networks have no dedicated server and suit a small number of computers, such as a home or small office. The Internet and WANs are large networks that need servers and routing infrastructure.
+
+Q 177 | net | Network Types, Topologies & Devices
+A Person runs a company and had a problem with the accounts department to prepare sales reports. The person wants to share information between his 6 computers and one central printing area for reports. Which type of network is recommended to that person?
+(1) LAN
+(2) WAN
+(3) MAN
+(4) SAN
+= 1
+~ Six computers and a shared printer in one office form a Local Area Network. WAN and MAN cover cities or countries, and a SAN is a storage network.
+
+Q 178 | net | Network Types, Topologies & Devices
+Topology in which if a cable fails, only one node will be down is
+(1) Ring Topology
+(2) Star Topology
+(3) Mesh Topology
+(4) Bus Topology
+= 2
+~ In a star topology each node has its own cable to the central hub/switch, so a broken cable cuts off only that node. A break in a bus or (single) ring cable brings down the whole network.
+
+Q 179 | net | Firewalls, Encryption & VPN
+On what layers does the packet filter firewall filters the data?
+(1) Transport, Application
+(2) Network, Application
+(3) Transport, Network
+(4) Transport, Physical
+= 3
+~ A packet-filter firewall checks IP addresses (network layer) and TCP/UDP port numbers (transport layer) in packet headers. Filtering at the application layer is done by proxy/application gateways.
+
+Q 180 | dbm | DBMS & RDBMS Concepts
+A view in data base refers to
+(1) A virtual table that can be accessed via SQL commands
+(2) A virtual table that cannot be accessed via SQL commands
+(3) A base table that cannot be accessed via SQL commands
+(4) A base table that can be accessed via SQL commands
+= 1
+~ A view is a virtual table defined by a stored query; it holds no data of its own but can be queried with SQL like a table.
+
+Q 181 | dbm | SQL, Keys & Normalisation
+When is the wildcard in a WHERE clause is useful?
+(1) An exact match is necessary in a CREATE statement
+(2) An exact match is not possible in a CREATE statement
+(3) An exact match is not possible in a SELECT statement
+(4) An exact match is necessary in a SELECT statement
+= 3
+~ Wildcards (% and _ with LIKE) are used in a SELECT ... WHERE clause when you cannot give an exact value and need a pattern match instead.
+
+Q 182 | dbm | SQL, Keys & Normalisation
+Drop Table cannot be used to drop a Table referenced by ____
+a) Primary key constraint
+b) Sub key constraint
+c) Super key constraint
+d) Foreign key constraint
+(1) (a), (b) and (c) only
+(2) (a) only
+(3) (a) and (d) only
+(4) (d) only
+= 4
+~ If another table's foreign key constraint references the table, DROP TABLE is refused (unless the constraint is dropped first or CASCADE CONSTRAINTS is used). A table's own primary key does not prevent dropping it.
+
+Q 183 | mso | MS Access
+When a table is opened in Datasheet view, how Access uses the first field to sort the data records?
+(1) Alphabetically
+(2) In descending order
+(3) In ascending order
+(4) By most recent entry
+= 3
+~ When a table opens in Datasheet view, Access shows the records sorted in ascending order of the first field (normally the primary key).
+
+Q 184 | osw | Software & OS Concepts
+Match the following terms with their correct descriptions:
+a) Safe Mode | i) small program used to start a larger program
+b) Bootstrap Loader | ii) an index of all sector numbers in a table
+c) FAT | iii) useful for troubleshooting errors during start-up
+The correct match is
+(1) a-iii, b-i, c-ii
+(2) a-iii, b-ii, c-i
+(3) a-i, b-iii, c-ii
+(4) a-ii, b-i, c-iii
+= 1
+~ Safe Mode loads minimal drivers for troubleshooting start-up problems; the bootstrap loader is a small program that loads the larger operating system; the File Allocation Table indexes the sectors/clusters used by each file.
+
+Q 185 | net | Network Types, Topologies & Devices
+A network architecture in which each workstation (or PC) within the network has equivalent responsibilities and capabilities is normally known as ____
+(1) Peer to Peer Network
+(2) Local Area Network
+(3) Client Server Network
+(4) Wide Area Network
+= 1
+~ In a peer-to-peer network every computer is equal and can act as both client and server. In a client-server network a dedicated server has a different role from the clients.
+
+Q 186 | net | Viruses & Malware
+Which type of malware is considered self-replicating?
+(1) Boot Sector
+(2) Meme Virus
+(3) Script Virus
+(4) Worm
+= 4
+~ A worm is a standalone program that copies itself and spreads across networks without needing a host file or user action. Viruses need to attach to a host (boot sector, script or file) to spread.
+
+Q 187 | net | Viruses & Malware
+Match the following viruses with their definitions
+i) Web Scripting Virus | a) use two methods for their transmission
+ii) Polymorphic Virus | b) this virus mails copies of virus to friends
+iii) Multipartite Virus | c) change code everytime infected file's executed
+iv) Macro Virus | d) the codes provided by websites are exploited
+The correct match is
+(1) i-d, ii-c, iii-b, iv-a
+(2) i-d, ii-a, iii-c, iv-b
+(3) i-d, ii-c, iii-a, iv-b
+(4) i-d, ii-b, iii-a, iv-c
+= 3
+~ Web scripting viruses exploit website code; polymorphic viruses change their code on each infection; multipartite viruses spread in more than one way (boot sector and files); macro viruses such as Melissa mailed copies of themselves to contacts.
+
+Q 188 | chw | Peripherals, Assembling & Troubleshooting
+Which kind of port allows data to be transmitted in a "daisy chain" up to 7 devices?
+(1) SCSI
+(2) Parallel
+(3) Serial
+(4) USB
+= 1
+~ A standard (8-bit) SCSI bus has 8 IDs, one taken by the host adapter, so up to 7 devices can be daisy-chained. USB supports up to 127 devices through hubs.
+
+Q 189 | net | Firewalls, Encryption & VPN
+Match the following terms with their correct associated terms.
+a) Terminator | i) Amplifies a signal retransmits it
+b) Repeater | ii) Absorbs signals so that they're not reflected back onto parts of the network that have already received them
+c) Bastion host | iii) Process of examining incoming data packets to ensure they originated from or are authorized by valid users
+d) Packet screening | iv) Secured server located on a special perimeter network
+The correct match is
+(1) a-ii, b-iv, c-i, d-iii
+(2) a-iv, b-ii, c-i, d-iii
+(3) a-ii, b-i, c-iv, d-iii
+(4) a-iii, b-iv, c-i, d-ii
+= 3
+~ A terminator absorbs signals at the cable end; a repeater amplifies and retransmits; a bastion host is a hardened server on the perimeter network (DMZ); packet screening examines incoming packets to check their source/authorisation.
+
+Q 190 | mso | MS Access
+In Datasheet View, how are new records added to a table?
+(1) In alphabetical order
+(2) At the end of the table
+(3) At the beginning of the table
+(4) In numerical order
+= 2
+~ New records are typed in the blank new-record row (marked *) at the end of the datasheet.
+
+Q 191 | mso | MS Access
+How does Access store a "Yes" response for the Yes/No data type?
+(1) −2
+(2) −1
+(3) 0
+(4) 1
+= 2
+~ Access stores Yes/True as −1 and No/False as 0.
+
+Q 192 | mso | MS Word
+Which of the following options increase or decrease the line spacing by a specified percentage?
+(1) At Least
+(2) Exactly
+(3) Multiple
+(4) More than
+= 3
+~ "Multiple" sets spacing as a multiple of single spacing (e.g. 1.15 or 1.2 = 15% or 20% more). "Exactly" and "At least" use fixed point values.
+
+Q 193 | osw | Software & OS Concepts
+Match each description with its appropriate name
+i) Swap File | a) program that schedules print jobs
+ii) Spooler | b) temporary storage area on the hard drive used by virtual memory
+iii) Sector | c) storage unit on a disk
+(1) i-c, ii-a, iii-b
+(2) i-c, ii-b, iii-a
+(3) i-a, ii-c, iii-b
+(4) i-b, ii-a, iii-c
+= 4
+~ The swap file is the hard-disk area used as virtual memory; the spooler queues and schedules print jobs; a sector is the basic storage unit on a disk track.
+
+Q 194 | mso | MS Word
+Which text flow option in the Paragraph dialog box is commonly applied to titles so that they are not separated from the first paragraph that follows the title?
+(1) Keep lines together
+(2) Keep with next
+(3) Page break before
+(4) Page break after
+= 2
+~ "Keep with next" keeps a heading on the same page as the following paragraph. "Keep lines together" only stops a single paragraph from splitting across pages.
+
+Q 195 | osw | DOS Commands
+Which DOS command is used to sort a file SAMPLE in ascending order?
+(1) SORT SAMPLE
+(2) SORT < SMAPLE
+(3) SORT > SAMPLE
+(4) SORT | SAMPLE
+= 2
+~ SORT reads standard input, so the file is redirected into it with < (SORT < SAMPLE), giving ascending order by default. > would overwrite SAMPLE with output; the board's printed "SMAPLE" is a typo.
+
+Q 196 | mso | MS Excel
+Which function in Excel returns a number rounded down to given digits by discarding the trailing value even if it is greater than or equal to 5?
+(1) CEILING
+(2) FLOOR
+(3) ROUND
+(4) ROUND DOWN
+= 4
+~ =ROUNDDOWN(number, num_digits) always rounds towards zero to the given digits, e.g. =ROUNDDOWN(3.789,1) gives 3.7. ROUND would round 5 and above up, and FLOOR/CEILING round to a multiple of significance.
+
+Q 197 | dbm | SQL, Keys & Normalisation
+We can describe a link by observing that a ____
+(1) Primary key of one table appears again as a primary key in a related table
+(2) Foreign key of one table appears again as a foreign key in a related table
+(3) Primary key of one table appears again as a foreign key in a related table
+(4) Foreign key of one table appears again as a secondary key in a related table
+= 3
+~ Two tables are linked when the primary key of one table is placed in the related table as a foreign key.
+
+Q 198 | dbm | DBMS & RDBMS Concepts
+If there are two entities with a relationship between them and one of the entities is completely dependent on the other, then which of the following must exist?
+(1) Weak entity
+(2) Optional one cardinality
+(3) Multi-valued attribute
+(4) Derived attribute
+= 1
+~ An entity that cannot exist or be identified without its owner (strong) entity is a weak entity, e.g. a Dependent depending on an Employee.
+
+Q 199 | net | Network Types, Topologies & Devices
+Advantages of a token ring topology include all of the following EXCEPT:
+(1) It provides a fair allocation of resources
+(2) Additional computers do not adversely affect network performance
+(3) It is an active topology
+(4) Data uses a terminator
+= 4
+~ Token ring is a closed loop with no ends, so it needs no terminators (terminators are used on bus networks). Token passing gives every station a fair turn, and each active station regenerates the signal.
+
+Q 200 | net | Network Types, Topologies & Devices
+Which of the following keeps track of who is logging on to the network and which services on the network are available to each user?
+(1) Application servers
+(2) Authentication servers
+(3) File servers
+(4) Network operating systems
+= 2
+~ An authentication server verifies users at logon and records which network services each user is allowed to use. File and application servers only store files or run programs.
