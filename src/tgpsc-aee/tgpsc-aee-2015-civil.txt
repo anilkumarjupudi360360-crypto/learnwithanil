@@ -1,0 +1,1404 @@
+# TSPSC Assistant Executive Engineer (Civil), Notification 8/2015: Civil Engineering paper, computer-based test held 20 September 2015.
+# Answers: the options ticked as the key in TSPSC's master question paper (websitenew.tgpsc.gov.in, Old Question Papers, AEE-CIVIL). Explanations by Learn with Anil.
+# Where the ticked answer looks doubtful by standard textbooks, the explanation says so; the answer shown is always TSPSC's.
+
+Q 1 | bmc | Building Materials
+The main Constituent of cement which is responsible for initial setting of cement is
+(1) di-calcium Silicate
+(2) tri- calcium silicate
+(3) tri-calcium aluminate
+(4) tri-calcium alumino ferrite
+= 3
+~ Tri-calcium aluminate (C₃A) reacts with water fastest and is responsible for the flash/initial set of cement (gypsum is added to retard it). C₃S gives early strength and C₂S later strength.
+
+Q 2 | bmc | Building Materials
+Which of the following Cement is suitable for use in massive concrete structures such as large dams
+(1) ordinary Portland cement
+(2) low heat cement
+(3) rapid hardening cement
+(4) sulphate resisting cement
+= 2
+~ Low heat cement has less C₃A and C₃S, so it liberates less heat of hydration and reduces thermal cracking in mass concrete such as dams.
+
+Q 3 | bmc | Concrete Technology
+Mean target strength [ft] is given by
+(Where fck is 28 day Characteristic compressive strength and 'S' is Standards deviation.)
+(1) ft = fck + 0.65 S
+(2) ft = fck - 1.65 S
+(3) ft = fck + 1.65 S
+(4) ft = fck - 0.65 S
+= 3
+~ As per IS 10262, the target mean strength is f't = fck + 1.65 s, so that not more than 5% of test results fall below the characteristic strength.
+
+Q 4 | bmc | Building Materials
+In which of the following directions, the strength of timber is maximum?
+(1) parallel to grains
+(2) 45°
+(3) perpendicular to grains
+(4) same in all directions
+= 1
+~ Timber fibres run along the grain, so its strength (especially in tension and compression) is greatest parallel to the grain and much lower across it.
+
+Q 5 | bmc | Building Materials
+Hydraulic lime is obtained by
+(1) burning of limestone
+(2) burning of gravel
+(3) adding water to quicklime
+(4) calcination of pure clay
+= 1
+~ Hydraulic lime is produced by burning (calcining) limestone that contains clay impurities; the silica and alumina give it the ability to set under water. Adding water to quicklime only gives slaked lime.
+
+Q 6 | bmc | Building Materials
+Soundness of cement is tested by
+(1) Blaine's method
+(2) Le chatelier method
+(3) Autoclave method
+(4) Blains and Lechatelier methods
+= 4
+~ Soundness (freedom from undue expansion due to free lime and magnesia) is tested by the Le Chatelier apparatus and the autoclave test. Note: TSPSC's key gives (4); by standard textbooks the answer appears to be (2), because Blaine's air-permeability method tests fineness, not soundness.
+
+Q 7 | bmc | Building Materials
+Solvent commonly used for oil paints is
+(1) tar
+(2) petrol
+(3) acquaregia
+(4) turpentine
+= 2
+~ A solvent (thinner) makes the paint thin enough to spread and then evaporates. Note: TSPSC's key gives (2); by standard textbooks the answer appears to be (4), because turpentine is the solvent most commonly named for oil paints, with petrol and naphtha used as cheaper substitutes.
+
+Q 8 | bmc | Estimating & Costing
+Number of bricks required for one cubic metre of brick masonry is
+(1) 400
+(2) 450
+(3) 500
+(4) 550
+= 3
+~ With a standard modular brick (19 × 9 × 9 cm), the size with mortar is 20 × 10 × 10 cm = 0.002 m³, so 1/0.002 = 500 bricks per m³.
+
+Q 9 | bmc | Concrete Technology
+Admixtures which cause early setting and hardening of concrete are called
+(1) workability admixtures
+(2) accelerators
+(3) retarders
+(4) air entraining agents
+= 2
+~ Accelerators (e.g. calcium chloride) speed up hydration, so setting and early strength gain happen sooner. Retarders do the opposite.
+
+Q 10 | bmc | Building Materials
+Which of the following metamorphic rocks has the most weather resisting characteristics?
+(1) Marble
+(2) Quartzite
+(3) Slate
+(4) Lime stone
+= 2
+~ Quartzite is metamorphosed sandstone made of tightly interlocked silica grains. It is hard, dense and chemically inert, so it resists weathering best. Marble and limestone are calcareous and are attacked by acidic rain.
+
+Q 11 | som | Torsion, Springs & Cylinders
+The ratio of strength of a solid shaft to hollow shaft for same material, same weight and same length is
+(1) 1.44
+(2) 1.0
+(3) 0.694
+(4) 0.5
+= 3
+~ For a hollow shaft with Di = Do/2 and the same area as a solid shaft of diameter d: Do²(1 − 1/4) = d², so Do = 1.155d. Then T_hollow/T_solid = (1.155)³(1 − 1/16) = 1.44, so T_solid/T_hollow = 1/1.44 ≈ 0.694.
+
+Q 12 | som | Bending & Shear Stresses
+The ratio of the moment of inertia of a circular plate of diameter same as that of a side of a square plate is
+(1) less than one
+(2) more than one
+(3) equal to one
+(4) equal to 3π/16
+= 4
+~ I_circle/I_square = (πd⁴/64)/(d⁴/12) = 12π/64 = 3π/16 ≈ 0.589. (The value is also less than one, but the key accepts only the exact ratio 3π/16.)
+
+Q 13 | som | Torsion, Springs & Cylinders
+The maximum twisting moment, a shaft can resist, is the product of the permissible shear stress and
+(1) moment of inertia
+(2) polar moment of inertia
+(3) modulus of rigidly
+(4) polar modulus
+= 4
+~ From T/J = τ/R, T = τ × (J/R) = τ × Zp, where Zp is the polar modulus (torsional section modulus).
+
+Q 14 | som | Torsion, Springs & Cylinders
+The ratio or longitudinal stress to circumferential stress in the case of a thin cylindrical shell is
+(1) 1.5
+(2) 2
+(3) 1
+(4) 0.5
+= 4
+~ σ_L = pd/(4t) and σ_c = pd/(2t), so σ_L/σ_c = 1/2 = 0.5.
+
+Q 15 | som | Shear Force & Bending Moment
+The maximum bending moment for a simply supported beam subjected to uniformly varying load with zero intensity at the right end and w per meter length at the left end is
+(1) wl²/9
+(2) wl²/9√3
+(3) wl²/√3
+(4) wl²/2√3
+= 2
+~ For a triangular load with total wl/2, the shear force is zero at l/√3 from the zero-intensity end. There, M_max = wl²/(9√3) ≈ 0.064wl².
+
+Q 16 | sta | Determinacy & Indeterminate Structures
+The magnitude of fixed end moment for a span if one of the support sinks by δ is
+(1) 6EIδ/L²
+(2) 3EIδ/L²
+(3) 12EIδ/L²
+(4) EIδ/6L²
+= 1
+~ For a fixed-fixed beam with relative support settlement δ, each end develops a moment of 6EIδ/L². (It is 3EIδ/L² if the far end is hinged.)
+
+Q 17 | som | Bending & Shear Stresses
+For an eccentric load on a circular section, not to cause any tension in it, the eccentricity of loading should not exceed
+(1) d/3
+(2) d/4
+(3) d/6
+(4) d/8
+= 4
+~ The core (kern) of a solid circular section is a concentric circle of diameter d/4, so the eccentricity must not exceed d/8 from the centre.
+
+Q 18 | som | Stress, Strain & Elastic Constants
+A spherical ball of volume 10⁶ mm³ is subjected to a hydrostatic pressure of 90 Mpa. If the bulk modulus for the material is 180 kN/m², the change in the volume of the ball is
+(1) 50 mm³
+(2) 100 mm³
+(3) 250 mm³
+(4) 500 mm³
+= 4
+~ ΔV = pV/K. Taking K = 180 kN/mm² (= 180000 N/mm²; the printed "kN/m²" is a slip): ΔV = 90 × 10⁶/180000 = 500 mm³.
+
+Q 19 | som | Columns & Struts
+For a column of length 'L', fixed at both ends, and flexural rigidity EI, the critical load is given by
+(1) π²EI/L²
+(2) π²EI/(4L²)
+(3) 2π²EI/L²
+(4) 4π²EI/L²
+= 4
+~ For a column fixed at both ends, the effective length is L/2, so P_cr = π²EI/(L/2)² = 4π²EI/L².
+
+Q 20 | sta | Trusses, Arches & Cables
+The deflection at any point of a perfect frame can be obtained by applying a unit load at the joint in
+(1) vertical direction
+(2) horizontal direction
+(3) Inclined direction
+(4) the direction in which deflection is required
+= 4
+~ In the unit load (virtual work) method, the unit load is applied at the joint in the direction of the required deflection. Then δ = Σ PkL/(AE).
+
+Q 21 | som | Shear Force & Bending Moment
+A cantilever beam of 3 m long carries a point load of 5 kN at its free end and 5 kN at its middle. The bending moment at the middle of the cantilever beam is
+(1) 22.5 kN-metre
+(2) 30.0 kN-metre
+(3) 15.0 kN-metre
+(4) 7.5 kN-metre
+= 4
+~ At the middle, only the free-end load acts beyond the section: M = 5 × 1.5 = 7.5 kN·m. The load at the middle itself has zero lever arm.
+
+Q 22 | som | Stress, Strain & Elastic Constants
+When the body is subjected to three mutually perpendicular stresses of equal intensity, the ratio of direct stress to the corresponding volumetric strain is known as
+(1) modulus of elasticity
+(2) modulus of rigidity
+(3) bulk modulus
+(4) Poisson's ratio
+= 3
+~ Under equal all-round (hydrostatic) stress, K = σ/εv is defined as the bulk modulus.
+
+Q 23 | som | Columns & Struts
+Which one of the following pairs is not correctly matched?
+(1) Lame's constant : Thick cylinder
+(2) Macaulay's method : Deflection of beams
+(3) Euler's method : Theory of columns
+(4) Eddy's theorem : Torsion of shafts
+= 4
+~ Eddy's theorem relates to arches: the bending moment equals the intercept between the linear arch and the actual arch. It has nothing to do with torsion of shafts. The other three pairs are correct.
+
+Q 24 | som | Principal Stresses & Strain Energy
+A simply supported beam of span 'l' carries a unit load at its centre. The strain energy in the beam is (with usual notations)
+(1) l³/96EI
+(2) l³/48EI
+(3) l³/192EI
+(4) l²/96EI
+= 1
+~ U = ∫M²dx/(2EI) = 2∫₀^(l/2) (Wx/2)² dx/(2EI) = W²l³/(96EI). With W = 1 this gives l³/(96EI).
+
+Q 25 | sta | Determinacy & Indeterminate Structures
+The moment required to rotate the near end of a prismatic beam through unit angle, without translation, the far end being fixed is
+(with usual notations)
+(1) EI/L
+(2) 2EI/L
+(3) 3EI/L
+(4) 4EI/L
+= 4
+~ The stiffness of a member with the far end fixed is 4EI/L (half of it, 2EI/L, is carried over). With the far end hinged it is 3EI/L.
+
+Q 26 | som | Shear Force & Bending Moment
+A simply supported beam which carries a uniformly distributed load has two equal overhangs. To have maximum B.M. produced in the beam the least possible, the ratio of the length of the overhang to the total length of the beam is
+(1) 0.207
+(2) 0.508
+(3) 0.407
+(4) 0.307
+= 1
+~ Equating the hogging moment at the supports to the sagging moment at mid-span gives an overhang a = 0.207L, where L is the total length.
+
+Q 27 | som | Principal Stresses & Strain Energy
+A plane carrying normal stress accompanied by no shear stress is called
+(1) plane of no shear stress
+(2) principal plane
+(3) normal plane
+(4) shear plane
+= 2
+~ Principal planes are the planes on which the shear stress is zero. The normal stresses on them are the principal stresses.
+
+Q 28 | som | Torsion, Springs & Cylinders
+The ratio of strengths of solid to hollow shafts, both having outside diameter 'D' and hollow having inside diameter 'D/2', in torsion, is
+(1) 1/16
+(2) 1/4
+(3) 1/2
+(4) 15/16
+= 4
+~ T_hollow/T_solid = 1 − (Di/Do)⁴ = 1 − 1/16 = 15/16. Note: TSPSC's key gives (4); strictly, solid to hollow is 16/15 (not offered), and 15/16 is the hollow-to-solid ratio. (4) is the intended answer.
+
+Q 29 | sta | Determinacy & Indeterminate Structures
+A single-bay, single-storeyed portal frame ABCD has its column ends fixed. If axial deformation is neglected, the kinematic indeterminacy is
+(1) 3
+(2) 2
+(3) 6
+(4) 4
+= 1
+~ With the bases fixed and axial deformation neglected, the unknowns are the rotations at the two rigid joints B and C plus one sway, so Dk = 2 + 1 = 3.
+
+Q 30 | sta | Influence Lines & Moving Loads
+The maximum bending moment under a particular point load among a train of point loads crossing a simply supported girder occurs at the location when that load is at
+(1) at mid span
+(2) so placed that load point and the C.G of the train of loads coincides
+(3) at one-quarter span
+(4) so placed that load point and the C.G of the train of loads equi-distant from the mid span
+= 4
+~ The bending moment under a given load is greatest when the centre of span lies midway between that load and the resultant (C.G.) of the load train.
+
+Q 31 | som | Stress, Strain & Elastic Constants
+Elongation produced due to self weight in a bar of uniform cross sectional area 'A', length 'l', and weight 'W' having modulus of elasticity 'E', hung vertically at top end is
+(1) 2Wl/AE
+(2) 2WA/El
+(3) Wl/2AE
+(4) Wl/4AE
+= 3
+~ δ = γl²/(2E), and with W = γAl this becomes Wl/(2AE). This is half the elongation from the same load applied at the end.
+
+Q 32 | som | Shear Force & Bending Moment
+The point of contra flexure in a laterally loaded beam occurs where:
+(1) shear force changes its sign
+(2) shear force is minimum
+(3) shear force is maximum
+(4) bending moment changes its sign
+= 4
+~ A point of contraflexure is where the bending moment is zero and changes sign (from sagging to hogging). Where the shear force changes sign, the bending moment is maximum.
+
+Q 33 | sta | Determinacy & Indeterminate Structures
+Reaction at the level of prop at free end of a cantilever of span 'l' carrying a u.d.l. of 'W' per unit length is
+(1) Wl/8
+(2) Wl/4
+(3) 3Wl/8
+(4) 5Wl/8
+= 3
+~ For a propped cantilever with a UDL, compatibility (zero deflection at the prop) gives P = 3wl/8. The fixed end carries 5wl/8.
+
+Q 34 | som | Torsion, Springs & Cylinders
+Stress variation across the wall thickness of a thick cylinder is computed by using
+(1) Castigliano theorem
+(2) Clapeyron theorem
+(3) Maxwell's theorem
+(4) Lames theorem
+= 4
+~ Lame's equations, σr = A − B/r² and σθ = A + B/r², give how the radial and hoop stresses vary across the wall of a thick cylinder.
+
+Q 35 | som | Torsion, Springs & Cylinders
+The torsional rigidity of a tube of thickness 1.0 mm, diameter 200 mm, and rigidity modulus 100.0 GPa is
+(1) 314.1 GNmm²
+(2) 341.1 GNm²
+(3) 628.3 GNm²
+(4) 157.1 GNm²
+= 4
+~ For a thin tube, J = 2πr³t = 2π(100)³(1) = 6.283 × 10⁶ mm⁴, so GJ = 10⁵ N/mm² × 6.283 × 10⁶ = 6.283 × 10¹¹ N·mm² = 628.3 GN·mm². Note: TSPSC's key gives (4); by standard formulas the answer appears to be (3) (628.3, units misprinted). 157.1 results only from wrongly taking J = πr³t/2.
+
+Q 36 | rcc | RCC Design (Limit State & WSM)
+The maximum strain in the tension reinforcement in the section at failure shall not be less than (with usual notations)
+(1) 0.002 + (0.87 fy/Es)
+(2) 0.0035 + (0.87 fy/Es)
+(3) 0.0035 + (fy/1.15 Es)
+(4) 0.002 + (0.85 Es/fy)
+= 1
+~ IS 456 (cl. 38.1) requires the tensile steel strain at failure to be at least 0.87fy/Es + 0.002, so that the section fails in a ductile manner.
+
+Q 37 | rcc | RCC Design (Limit State & WSM)
+Partial safety factor of the material considered for concrete is
+(1) 1.15
+(2) 2.00
+(3) 1.50
+(4) 0.87
+= 3
+~ IS 456 gives γm = 1.5 for concrete and 1.15 for steel at the ultimate limit state.
+
+Q 38 | rcc | Steel Structures
+The maximum Deflection which can be allowed in gantry supporting manually operated crane, as per IS:800-2007 is
+(1) Span / 500
+(2) Span / 550
+(3) Span / 700
+(4) Span / 750
+= 1
+~ IS 800:2007 (Table 6) limits the vertical deflection of gantries for manually operated cranes to span/500. For electric overhead cranes the limits are span/750 (up to 50 t) and span/1000 (above 50 t).
+
+Q 39 | rcc | Steel Structures
+The main function of Column base is to
+(1) transmit the Column load to foundation block
+(2) resist the Deflections
+(3) resist lateral forces
+(4) reduce the effect of vibrations
+= 1
+~ A column base (slab or gusseted base plate) spreads the concentrated column load over a larger area so that it can be transferred safely to the concrete foundation block.
+
+Q 40 | rcc | Steel Structures
+The members carrying compressive forces in a roof truss are called
+(1) Girders
+(2) Ties
+(3) Struts
+(4) Purlins
+= 3
+~ In a truss, compression members are struts and tension members are ties. Purlins are beams that span between trusses.
+
+Q 41 | rcc | Steel Structures
+Battens provided for a compression member shall be designed to carry transverse shear equal to
+(1) 2.5% of axial force in member
+(2) 5% of axial force in member
+(3) 10% of axial force in member
+(4) 25% of axial force in member
+= 1
+~ By IS 800, battens (and lacing) are designed for a transverse shear of 2.5% of the axial force in the member.
+
+Q 42 | rcc | RCC Design (Limit State & WSM)
+For a singly reinforced over-reinforced section
+1. the lever arm will be less than for a balanced section,
+2. the maximum stress developed in concrete would be equal to the allowable stress,
+3. the maximum stress developed in steel would be equal to the allowed stress.
+Of these statements the correct ones are
+(1) 1 and 3
+(2) 1 and 2
+(3) 2 and 3
+(4) 1, 2 and 3
+= 2
+~ In an over-reinforced section the neutral axis is deeper than balanced, so the lever arm is smaller. Concrete reaches its permissible stress first, while the steel stays below its allowable stress.
+
+Q 43 | rcc | Steel Structures
+The effective length of a circular electrical pole of length 'l' and constant diameter erected on ground is, where 'l' is un supported length
+(1) 0.8 l
+(2) 1.2 l
+(3) 1.5 l
+(4) 2.0 l
+= 4
+~ A pole erected in the ground is fixed at the base and free at the top (a flagpole/cantilever column), so its effective length is 2l.
+
+Q 44 | rcc | Steel Structures
+When the column is effectively held in position and restrained against rotation at one end and at other end is neither held in position nor restrained against rotation, the effective length of column is 'k' times the unsupported length (L) of the column, where 'k' is equal to
+(1) 1.2
+(2) 2.0
+(3) 1.5
+(4) 0.8
+= 2
+~ This is a fixed–free column, so by the codal table the effective length is 2.0L.
+
+Q 45 | rcc | Steel Structures
+Match list 1 (column base) with list 2 (its application) and select correct answers using the code given below
+List 1
+(A) Grillage foundation | (1) Lightly axial loaded steel column
+(B) Gusseted base | (2) Heavy loaded steel column to be rested on weak soils
+(C) Slab base | (3) Eccentric loaded steel column
+(1) A-1, B-2, C-3
+(2) A-3, B-2, C-1
+(3) A-2, B-3, C-1
+(4) A-2, B-1, C-3
+= 3
+~ A grillage spreads heavy column loads onto weak soil. A gusseted base is used for heavy or eccentrically loaded columns. A slab base is used for lightly loaded axial columns.
+
+Q 46 | rcc | Steel Structures
+Which one of the sections is the most efficient for a simply supported gantry girder?
+(1) I - section with equal flanges
+(2) I - section with a channel attached to the top flange
+(3) I - section with a wide bottom flange
+(4) I - section with a heavy plate connected to the bottom flange
+= 2
+~ The compression (top) flange of a gantry girder must resist lateral surge and lateral-torsional buckling. A channel on the top flange increases its lateral stiffness and strength most efficiently.
+
+Q 47 | rcc | RCC Design (Limit State & WSM)
+The unit weight of Reinforced concrete made with sand and gravel or crushed natural stone aggregate may be taken as (in kN/m³)
+(1) 20
+(2) 23
+(3) 24
+(4) 25
+= 4
+~ IS 456 / IS 875 (Part 1) take the unit weight of reinforced concrete as 25 kN/m³ and of plain concrete as 24 kN/m³.
+
+Q 48 | gtk | Foundations & Slope Stability
+In an Isolated footing, when e>L/6 soil pressure at the base of farther edge from loading point is (with usual notations)
+(1) Infinity
+(2) Zero
+(3) Compressive in Nature
+(4) Tensile in Nature
+= 4
+~ The edge pressure is p = (P/A)(1 − 6e/L), which becomes negative (tensile) when e > L/6. Because soil cannot take tension, part of the base actually loses contact.
+
+Q 49 | rcc | Steel Structures
+Which one of the following is the most critical set for consideration in the design of rolled steel column carrying axial loads?
+(1) percent elongation at yield and net sectional area
+(2) critical bending strength and axial yield strength of the material
+(3) buckling strength based on the net area of the section and percent elongation at ultimate load
+(4) compressive strength based on slenderness ratio and gross sectional area of the section
+= 4
+~ Axially loaded steel columns are designed for the permissible compressive stress, which depends on the slenderness ratio, applied to the gross area of the section.
+
+Q 50 | rcc | Steel Structures
+Match list 1 with list 2 and select correct answer
+List 1 (Type of stress) | List 2 (permissible stress)
+(A) Bending stress | (1) 0.40 fy
+(B) Bearing stress | (2) 0.45 fy
+(C) Maximum shear stress | (3) 0.66 fy
+ | (4) 0.75fy
+(1) A-3, B-1, C-2
+(2) A-1, B-4, C-3
+(3) A-3, B-4, C-2
+(4) A-2, B-1, C-3
+= 3
+~ In working stress design (IS 800:1984), the permissible bending stress is 0.66fy, bearing stress 0.75fy, maximum shear stress 0.45fy and average shear stress 0.40fy.
+
+Q 51 | bmc | Building Materials
+Compared to mild steel plain bars, high yield strength deformed bars are?
+(1) Less ductile but more strong
+(2) More ductile but less strong
+(3) More ductile and more strong
+(4) Less ductile and less strong
+= 1
+~ HYSD (Fe 415/500) bars have a much higher yield strength than mild steel (Fe 250) but a lower elongation at failure, so they are stronger but less ductile.
+
+Q 52 | rcc | RCC Design (Limit State & WSM)
+Consider the following statements regarding the working stress design of under reinforced R.C. Section.
+1. The N.A. Depth will be > that of balance section,
+2. Stress in steel in tension will reach its maximum permissible value,
+3. The M.R. Will be < that of balanced section,
+4. The concrete on tension side is also to be considered for calculating the M.R. of section.
+Of these statements
+(1) 1 & 2 are correct
+(2) 1 & 4 are correct
+(3) 3 & 4 are correct
+(4) 2 & 3 are correct
+= 4
+~ In an under-reinforced section the neutral axis lies above the balanced (critical) NA, steel reaches its permissible stress first while concrete stays below its limit, so the moment of resistance is less than that of a balanced section. Concrete in tension is always ignored in WSM.
+
+Q 53 | rcc | RCC Design (Limit State & WSM)
+A T-beam behaves as a rectangular beam of width equal to its flange if its 'NA'. ?
+(1) coincides with centroid of reinforcement
+(2) coincides with centroid of T-Section
+(3) remains with in the flange
+(4) remains in the web
+= 3
+~ When the neutral axis lies within the flange, the concrete below it is in tension and ignored, so the compression zone is a rectangle of width bf and the beam is designed as a rectangular section of width bf.
+
+Q 54 | rcc | RCC Design (Limit State & WSM)
+In case of a isolated square concrete footing, match the location at which the stress resultant are to be checked?
+Stress resultant
+P. Bending moment
+Q. One way shear
+R. Punching shear
+Location
+1. at the face of column
+2. at d/2 from face of column
+3. at d from face of column
+(1) P-1, Q-2, R-2
+(2) P-3, Q-1, R-2
+(3) P-1, Q-3, R-2
+(4) P-1, Q-2, R-3
+= 1
+~ The bending moment is checked at the face of the column and punching (two-way) shear on a perimeter at d/2 from the column face. Note: TSPSC's key gives (1); by standard textbooks and IS 456 (Cl. 34.2.4.1) the answer appears to be (3) because one-way shear is checked at a distance d (not d/2) from the face of the column.
+
+Q 55 | rcc | RCC Design (Limit State & WSM)
+Match the list 1 with list 2 and using the codes given below
+List-1
+P. Flexure,
+Q. Shear,
+R. bond,
+S. Deflection
+List-2
+1. Minimum depth of section,
+2. Longitudinal steel reinforcement,
+3. Stirrups,
+4. Anchorage in support
+(1) P-3, Q-2, R-1, S-4
+(2) P-2, Q-2, R-1, S-4
+(3) P-3, Q-2, R-4, S-4
+(4) P-2, Q-3, R-4, S-1
+= 4
+~ Flexure is resisted by longitudinal steel, shear by stirrups, bond is ensured by anchorage (development length) at supports, and deflection is controlled by a minimum depth (span/depth ratio).
+
+Q 56 | flm | Kinematics & Dynamics
+A two dimensional flow is described by velocity components u = 2x and v = -2y. The discharge between the points (1,1) and (2,2) is equal to
+(1) 9 units
+(2) 8 units
+(3) 7 units
+(4) 6 units
+= 4
+~ The stream function is ψ = 2xy (u = ∂ψ/∂y = 2x, v = −∂ψ/∂x = −2y). Discharge = ψ(2,2) − ψ(1,1) = 8 − 2 = 6 units.
+
+Q 57 | flm | Open Channel Flow
+In a rectangular channel, the critical depth is given by
+(1) (q²/g)^(1/2)
+(2) (q²/g)^(1/3)
+(3) (q²/g)^(1/4)
+(4) (q³/g)^(1/3)
+= 2
+~ At critical flow in a rectangular channel Fr = 1, i.e. q² = g·yc³, giving yc = (q²/g)^(1/3), where q is the discharge per unit width.
+
+Q 58 | flm | Fluid Properties & Statics
+A Differential manometer measures
+(1) absolute pressure at a point
+(2) local atmospheric pressure
+(3) difference in total energy between two points
+(4) difference in pressure between two points
+= 4
+~ A differential manometer is connected to two points and measures the difference in pressure between them, not absolute or atmospheric pressure.
+
+Q 59 | flm | Pipe Flow & Boundary Layer
+The condition of "No slip" at rigid boundaries is applicable to
+(1) Flow of Newtonian fluids only
+(2) Flow of ideal fluids only
+(3) Flow of all read fluids
+(4) Flow of all non-Newtonian fluids
+= 3
+~ Every real (viscous) fluid, Newtonian or non-Newtonian, has zero velocity relative to a solid boundary in contact with it; only an ideal (inviscid) fluid can slip. ("read" is a misprint for "real".)
+
+Q 60 | flm | Kinematics & Dynamics
+The Bernoulli's equation is written with usual notation as p/w + v²/2g + z = constant. In this equation each of the terms represents
+(1) energy in Kg.m/Kg mass of fluid
+(2) energy in N.m/Kg mass of fluid
+(3) energy in N.m/N weight of fluid
+(4) power in kw/Kg mass of fluid
+= 3
+~ Each term has the unit of length (head), i.e. energy per unit weight of fluid, N·m/N.
+
+Q 61 | flm | Kinematics & Dynamics
+Pitot tube is used for measurement of
+(1) low pressures
+(2) flow of ideal fluids only
+(3) velocity at a point
+(4) discharge
+= 3
+~ A Pitot tube measures the stagnation (total) head at a point; the difference from the static head gives the velocity at that point, V = √(2gh).
+
+Q 62 | flm | Pipe Flow & Boundary Layer
+The lift force on a body is
+(1) due to buoyant force
+(2) the component of the resultant force in the vertical direction
+(3) the component of the resultant force in a direction normal to relative velocity
+(4) due to drag on the body
+= 3
+~ Lift is the component of the total fluid force on a body perpendicular to the direction of the relative (approach) velocity; the component parallel to it is drag.
+
+Q 63 | flm | Kinematics & Dynamics
+The difference between the total head line and the hydraulic grade line represents :
+(1) the velocity head
+(2) the piezometric head
+(3) the pressure head
+(4) the elevation head
+= 1
+~ TEL = p/w + z + V²/2g while HGL = p/w + z, so the vertical gap between them is the velocity head V²/2g.
+
+Q 64 | flm | Turbines & Pumps
+A water jet 0.015 m² in area has a velocity of 15 m/s. If this jet impinges normally on a plate which is moving at a velocity of 5 m/s in the direction of the jet, the force on the plate due to this impact is :
+(1) 3368 N
+(2) 2246 N
+(3) 1497 N
+(4) 14686 N
+= 3
+~ For a single moving flat plate F = ρa(V − u)² = 1000 × 0.015 × (15 − 5)² = 1500 N ≈ 1497 N (the small difference is from ρ ≈ 998 kg/m³).
+
+Q 65 | flm | Dimensional Analysis & Models
+Which of the following is not a dimension-less number:
+(1) Darcy- Weisbach friction factor f
+(2) Coefficient of drag C_D
+(3) Manning's coefficient n
+(4) Coefficient of Velocity C_v
+= 3
+~ From V = (1/n)R^(2/3)S^(1/2), Manning's n has dimensions T·L^(−1/3) (s/m^(1/3)); f, C_D and C_v are pure ratios.
+
+Q 66 | flm | Pipe Flow & Boundary Layer
+In a laminar flow between two parallel plates with a separation distance of 6 mm, the centre line Velocity is 1.8 m/s. The velocity at a distance of 1 mm from the boundary is:
+(1) 0.15 m/s
+(2) 1.0 m/s
+(3) 0.55 m/s
+(4) 0.75 m/s
+= 2
+~ The profile is parabolic: u = umax[1 − (r/h)²] with half-gap h = 3 mm. A point 1 mm from the wall is r = 2 mm from the centre, so u = 1.8 × (1 − 4/9) = 1.0 m/s.
+
+Q 67 | flm | Pipe Flow & Boundary Layer
+A laminar boundary layer has a velocity distribution given by u/U = y/δ. The displacement thickness δ* for this boundary layer is:
+(with usual notations)
+(1) δ
+(2) δ/2
+(3) δ/4
+(4) δ/6
+= 2
+~ δ* = ∫₀^δ (1 − u/U) dy = ∫₀^δ (1 − y/δ) dy = δ − δ/2 = δ/2.
+
+Q 68 | flm | Open Channel Flow
+In a hydraulic jump occurring in a horizontal rectangular channel the sequent depths are 0.25 m & 1.25 m. The energy loss in this jump is :
+(1) 0.25 m
+(2) 1.0m
+(3) 1.25m
+(4) 1.50m
+= 1
+~ Energy loss in a jump is EL = (y2 − y1)³/(4y1y2). Note: TSPSC's key gives (1); by standard textbooks the answer appears to be none of the options because EL = (1.25 − 0.25)³/(4 × 0.25 × 1.25) = 1/1.25 = 0.8 m.
+
+Q 69 | flm | Pipe Flow & Boundary Layer
+The frictional resistance of a pipe varies approximately with the ___ of the liquid
+(1) pressure
+(2) velocity
+(3) square of velocity
+(4) cube of velocity
+= 3
+~ By the Darcy–Weisbach equation hf = fLV²/(2gD), so in turbulent pipe flow the frictional resistance varies approximately as the square of the velocity.
+
+Q 70 | flm | Kinematics & Dynamics
+For subsonic-flow, if the area of flow increases:
+(1) velocity is constant
+(2) velocity increases
+(3) velocity decreases
+(4) velocity is infinity
+= 3
+~ From the area–velocity relation dA/A = (M² − 1)dV/V, for M < 1 an increase in area gives a decrease in velocity (a subsonic diffuser); the reverse holds for supersonic flow.
+
+Q 71 | flm | Kinematics & Dynamics
+The equation of motion for laminar flow of a real fluid is known as
+(1) Euler's equation
+(2) Bernoulli's equation
+(3) Navier-Stokes equation
+(4) Reynold's equation
+= 3
+~ The Navier–Stokes equations are the equations of motion including viscous forces (real fluids). Euler's equation neglects viscosity, and Reynolds' equations are for turbulent flow.
+
+Q 72 | flm | Kinematics & Dynamics
+The notch angle for maximum discharge over a triangular notch is
+(1) 30°
+(2) 60°
+(3) 90°
+(4) 120°
+= 3
+~ The right-angled (90°) V-notch is the standard choice; its discharge is Q = (8/15)Cd√(2g)·tan(θ/2)·H^(5/2) = 1.417H^(5/2) for Cd = 0.6. (Strictly, Q grows with tan(θ/2), so the key reflects the conventional textbook answer.)
+
+Q 73 | flm | Dimensional Analysis & Models
+Square root of the ratio of inertia force of flowing fluid to the gravity force is
+(1) Mach number
+(2) Weber number
+(3) Froude's number
+(4) Euler's number
+= 2
+~ Weber number is √(inertia force/surface tension force). Note: TSPSC's key gives (2); by standard textbooks the answer appears to be (3) because Froude number Fr = √(inertia force/gravity force) = V/√(gL).
+
+Q 74 | flm | Turbines & Pumps
+A centrifugal pump was manufactured to couple directly to a 15 HP electric motor running at 1500 rpm, delivering 50 lit./min. against a total head of 36 m. It is desired to replace the motor by a diesel engine with 1000 rpm and couple it directly to the pump. The head developed by the pump is likely to be
+(1) 41.4 m
+(2) 29.6 m
+(3) 20 m
+(4) 16 m
+= 4
+~ For the same pump H ∝ N², so H2 = 36 × (1000/1500)² = 16 m.
+
+Q 75 | flm | Pipe Flow & Boundary Layer
+A fluid (specific gravity = 0.9 and μ = 1.2 Pa.s) flows in a laminar regime between two parallel plates fixed 3 cm apart. If the discharge is 600 cm³/s/cm width of plate, the shear stress on the boundary, in Pa, is
+(1) 800
+(2) 640
+(3) 480
+(4) 240
+= 3
+~ q = 600 cm²/s = 0.06 m²/s, so mean velocity V = q/B = 0.06/0.03 = 2 m/s. Boundary shear τ0 = 6μV/B = 6 × 1.2 × 2/0.03 = 480 Pa.
+
+Q 76 | flm | Pipe Flow & Boundary Layer
+In the laminar flow of a liquid down an inclined plane, the surface velocity is found to be 30 cm/s. The average velocity of the flow, in cm/s is
+(1) 20
+(2) 30
+(3) 15
+(4) 10
+= 1
+~ For laminar flow down an inclined plane the profile is a half-parabola with the maximum at the free surface, and the mean velocity = (2/3) × surface velocity = (2/3) × 30 = 20 cm/s.
+
+Q 77 | flm | Pipe Flow & Boundary Layer
+The thickness of laminar sub layer 'd' is given by
+(with usual notations)
+(1) 11.6u*/ν
+(2) u*/(11.6ν)
+(3) 11.6ν/u*
+(4) ν/u*
+= 3
+~ The laminar sub-layer extends to u*y/ν ≈ 11.6, so δ' = 11.6ν/u*, where u* = √(τ0/ρ) is the shear velocity.
+
+Q 78 | flm | Kinematics & Dynamics
+In Isentropic flow between two points, the stagnation
+(1) pressure and stagnation temperature may vary
+(2) pressure would decrease in the direction of the flow
+(3) pressure and stagnation temperature would decrease with an increase in velocity
+(4) pressure, stagnation temperature and stagnation density would remain constant throughout the flow
+= 4
+~ Isentropic flow is adiabatic and frictionless, so stagnation temperature (no heat transfer) and stagnation pressure and density (no losses) stay constant along the flow.
+
+Q 79 | flm | Turbines & Pumps
+The ratio of power output of the pump to the power input to the pump is known as
+(1) mechanical efficiency
+(2) overall efficiency
+(3) manometric efficiency
+(4) Pump efficiency
+= 2
+~ Overall efficiency ηo = water power output (wQHm)/shaft power input; it equals manometric efficiency × mechanical efficiency.
+
+Q 80 | wre | Irrigation Engineering
+The relationship between specific gravity of soil (S), Field capacity (FC) and Permanent wilting print (PWP) exists to compute available water for plant per meter depth is
+(1) AW = S-FC-PWP
+(2) AW=S[FC-PWP]
+(3) AW=S[PWP-FC]
+(4) Relationship does not exist
+= 2
+~ Available moisture depth = (γd/γw)·d·(FC − PWP), i.e. per metre depth AW = S(FC − PWP), with S the dry (apparent) specific gravity of the soil and FC, PWP as moisture fractions.
+
+Q 81 | wre | Hydrology
+The observed runoff during 6 h storm with a uniform intensity of 15mm/h over a basin of area 300 km² is 21.6 million m³. The average infiltration rate during the storm is
+(1) 3 mm/h
+(2) 6 mm/h
+(3) 12 mm/h
+(4) 18 mm/h
+= 1
+~ Rainfall = 15 × 6 = 90 mm; runoff depth = 21.6 × 10⁶/(300 × 10⁶) = 0.072 m = 72 mm. Infiltration = 90 − 72 = 18 mm in 6 h = 3 mm/h.
+
+Q 82 | wre | Hydrology
+The upper limit on the area of the basin for the applicability of unit hydrograph is taken to be
+(1) 100 km²
+(2) 2500 km²
+(3) 5000 km²
+(4) 10000 km²
+= 3
+~ Unit hydrograph theory assumes uniform rainfall over the catchment, so it is generally limited to basins up to about 5000 km²; larger basins are split into sub-basins.
+
+Q 83 | wre | Hydrology
+A 4-hour unit hydrograph of a drainage basin is triangular in form with a height of 50 m³/s and a base of 15 hours. The area in km² of the drainage basin is
+(1) 110
+(2) 135
+(3) 147
+(4) 151
+= 2
+~ Runoff volume = ½ × 50 × 15 × 3600 = 1.35 × 10⁶ m³, which equals 1 cm of runoff over the basin: A = 1.35 × 10⁶/0.01 = 135 × 10⁶ m² = 135 km².
+
+Q 84 | wre | Hydrology
+For an annual flood series arranged in decreasing order of magnitude, the return period for a magnitude listed at position m in a total of N entries is
+(1) m/N
+(2) m/(N+1)
+(3) (N+1)/m
+(4) N/(m+1)
+= 3
+~ By Weibull's plotting position, the exceedance probability is P = m/(N + 1), so the return period T = 1/P = (N + 1)/m.
+
+Q 85 | wre | Hydraulic Structures & Dams
+The shape of the phreatic line is
+(1) Parabola
+(2) Straight line
+(3) Cylindrical
+(4) Circular
+= 1
+~ The phreatic (top flow) line in an earth dam is approximately a base parabola (Casagrande/Kozeny), corrected at entry and exit.
+
+Q 86 | wre | Irrigation Engineering
+If the regime velocity of flow in a Lacey's channel having hydraulic mean radius of 1 m is 0.4 m/s, the silt factor is
+(1) 0.5
+(2) 0.6
+(3) 0.4
+(4) 0.7
+= 3
+~ Lacey: R = 5V²/(2f), so f = 5V²/(2R) = 5 × 0.4²/(2 × 1) = 0.4.
+
+Q 87 | wre | Hydrology
+A drainage basin is
+(1) The length of long river
+(2) A lake or ocean into which river drains
+(3) The lower level a river erodes
+(4) Total area drained by river and its tributaries
+= 4
+~ A drainage basin (catchment) is the whole area whose runoff is drained by a river and its tributaries to a common outlet.
+
+Q 88 | wre | Hydrology
+Isohyet is a line joining points having
+(1) Equal evaporation rate
+(2) Equal Barometric pressure
+(3) Equal height above MSL
+(4) Equal rainfall depth of given duration
+= 4
+~ Isohyets join points of equal rainfall depth for a given duration. Equal pressure lines are isobars and equal elevation lines are contours.
+
+Q 89 | wre | Hydrology
+A unit Hydrograph has
+(1) One unit of peak discharge
+(2) One unit of rainfall duration
+(3) One unit of direct run off
+(4) One unit of time base of direct run off
+= 3
+~ A D-hour unit hydrograph is the direct runoff hydrograph from one unit (1 cm) of effective rainfall, so the area under it is one unit of direct runoff.
+
+Q 90 | env | Water Supply & Treatment
+In a sedimentation tank (length L, width B, depth D) the settling Velocity of a particle for a discharge Q is
+(1) Q/BD
+(2) Q/LD
+(3) Q/L
+(4) Q/BL
+= 4
+~ A particle is fully removed if its settling velocity equals the surface overflow rate, Vs = Q/(plan area) = Q/(BL). Q/BD is the horizontal flow velocity.
+
+Q 91 | env | Water Supply & Treatment
+When chlorine is added beyond the break-point the process of treating the water is known as
+(1) Plain chlorination
+(2) Super chlorination
+(3) Post chlorination
+(4) Dechlorination
+= 2
+~ Super chlorination is adding chlorine beyond the break point, so that a free residual of about 1–2 mg/l remains (usually during epidemics); the excess is later removed by dechlorination.
+
+Q 92 | env | Wastewater & Sanitation
+A waste water sample of 2 ml is made upto 300 ml in BOD bottle with distilled water. Initial DO of the sample is 8 mg/l and after 5 days it is 2 mg/l, its BOD is
+(1) 894 mg/l
+(2) 900 mg/l
+(3) 300 mg/l
+(4) 1200 mg/l
+= 2
+~ BOD5 = (DOi − DOf)/P, with dilution P = 2/300. BOD5 = (8 − 2) × 300/2 = 900 mg/l.
+
+Q 93 | env | Wastewater & Sanitation
+The detention period of a septic tank is of the order of
+(1) 2 - 6 hours
+(2) 2 - 4 hours
+(3) 12 - 36 hours
+(4) 4 - 8 hours
+= 3
+~ Septic tanks are designed for a detention period of 12–36 hours (usually 24 h), much longer than the 2–6 h of ordinary sedimentation tanks.
+
+Q 94 | wre | Hydrology
+The value of φ-index (phi index) for any basin area represents
+(1) separates the value of Rainfall and Runoff in a year
+(2) the depth of runoff at a basin
+(3) the depth of rainfall in a basin
+(4) a value that separates runoff and rainfall intensity for a particular storm
+= 4
+~ The φ-index is the average rainfall intensity of a particular storm above which the rainfall volume equals the runoff volume; it separates rainfall excess (runoff) from losses on the hyetograph.
+
+Q 95 | wre | Irrigation Engineering
+Which of the option is hygroscopic water
+(1) Water which represents the majority available for plant uptake
+(2) Water held tightly as film around individual soil particles and unavailable to plant
+(3) Water which ponds up on soil surface
+(4) Water which is available to drain through soil by gravity
+= 2
+~ Hygroscopic water is held as a thin film by adsorption on soil particles at very high tension and cannot be used by plants. Option 1 is capillary water and option 4 is gravity water.
+
+Q 96 | wre | Irrigation Engineering
+The duty of crop is 1500 hectares in base period is 120 days. The delta of crop is
+(1) 690 mm
+(2) 860 mm
+(3) 1100 mm
+(4) 1000 mm
+= 1
+~ Δ = 8.64B/D metres (B in days, D in ha/cumec) = 8.64 × 120/1500 = 0.691 m ≈ 690 mm.
+
+Q 97 | flm | Open Channel Flow
+A flood wave in a river is an example of
+(1) steady, non-uniform flow
+(2) unsteady, gradually varied flow
+(3) steady, spatially varied flow
+(4) unsteady, rapidly varied flow
+= 2
+~ A flood wave changes depth with time (unsteady) and the change along the river is gradual, so it is unsteady gradually varied flow. A surge or bore is unsteady rapidly varied flow.
+
+Q 98 | gtk | Permeability & Seepage
+Seepage through earthen dam can be computed by the following equation
+(with usual notations)
+(1) q = Kh[Nd × Nf]
+(2) q = Kh[Nd/Nf]
+(3) q = KH√(Nf/Nd)
+(4) q = Kh[Nf/Nd]
+= 4
+~ From a flow net, seepage per unit length q = kH·(Nf/Nd), where Nf is the number of flow channels and Nd the number of equipotential drops.
+
+Q 99 | wre | Irrigation Engineering
+Lacey's concept of design of canals is based on the
+(1) lined channels
+(2) unlined channels only
+(3) both lined and unlined channels
+(4) neither lined nor unlined channels
+= 2
+~ Lacey's regime theory applies to unlined canals in alluvium, which adjust their section, slope and silt load to reach regime. Lined canals are designed with Manning's formula.
+
+Q 100 | wre | Hydraulic Structures & Dams
+Under normal conditions of load and when reservoir is full, the critical stress will be acting on dam at
+(1) Toe
+(2) Heel
+(3) Middle third
+(4) Centre
+= 1
+~ With the reservoir full, the resultant moves downstream and the maximum (critical) compressive stress acts at the toe. With the reservoir empty, the maximum stress is at the heel.
+
+Q 101 | env | Water Supply & Treatment
+The rate of settling of a particle depends upon the
+(1) viscosity of water
+(2) specific gravity of particle
+(3) shape and size of particle
+(4) viscosity of water, specific gravity and shape and size of particles
+= 4
+~ By Stokes' law, settling velocity Vs = g(Gs − 1)d²/(18ν), so it depends on the particle's size and shape, its specific gravity and the viscosity of water, i.e. all the listed factors together.
+
+Q 102 | env | Air, Noise & Solid Waste
+During temperature inversion in atmosphere, air pollutants tend to
+(1) accumulate above inversion layer
+(2) accumulate below inversion layer
+(3) disperse laterally
+(4) disperse vertically
+= 4
+~ TSPSC keyed (4). Note: TSPSC's key gives (4); by standard textbooks the answer appears to be (2) because an inversion layer is very stable and acts as a lid, so vertical mixing stops and pollutants accumulate below the inversion layer instead of dispersing vertically.
+
+Q 103 | env | Wastewater & Sanitation
+A pollutant undergoes self purification in four distinct zones
+1. Zone of clear water
+2. Zone of active decomposition
+3. Zone of degradation
+4. Zone of recovery
+The correct sequence of these zones is
+(1) 4,3,2,1
+(2) 2,3,4,1
+(3) 2,4,3,1
+(4) 3,2,4,1
+= 4
+~ Downstream of a sewage outfall a stream passes through the zone of degradation, then active decomposition (DO lowest), then recovery, and finally the zone of clear water, i.e. 3, 2, 4, 1.
+
+Q 104 | env | Water Supply & Treatment
+Activated carbon is used to remove
+(1) Odour and taste
+(2) Hardness
+(3) Iron and manganese
+(4) Dissolved salts
+= 1
+~ Activated carbon adsorbs dissolved organics and gases that cause taste and odour. Hardness is removed by lime-soda or ion exchange, and iron and manganese by aeration and filtration.
+
+Q 105 | env | Wastewater & Sanitation
+The main constituents of gas generated during anaerobic digestion of sewage sludge are
+(1) CO₂ and CH₄
+(2) CH₄ and Ethane
+(3) CO₂ and CO
+(4) CO₂ and N₂
+= 1
+~ Sludge digester gas is mainly methane (about 65–70%) and carbon dioxide (about 25–30%), with small amounts of H₂S and N₂.
+
+Q 106 | wre | Hydraulic Structures & Dams
+Uplift pressure is considered in the analysis of gravity dams
+(1) Only when there is a drainage gallery in the dam
+(2) Only when there is tail water
+(3) Only where the reservoir is empty
+(4) In all situations having water in the reservoir
+= 4
+~ Water from the reservoir seeps through the foundation and dam body whenever the reservoir holds water, so uplift must always be included in that load case. Drainage galleries only reduce it.
+
+Q 107 | wre | Hydraulic Structures & Dams
+According to Khosla's theory, the undermining of the floor starts from the
+(1) Tail end
+(2) Starting end
+(3) Intermediate point
+(4) Foundation bed
+= 1
+~ Khosla showed that piping begins at the downstream (tail) end, where the exit gradient is highest. Soil is washed out there and the failure works back upstream, so a deep downstream cutoff is essential.
+
+Q 108 | wre | Hydraulic Structures & Dams
+A stream is discharging 400 cusecs of water and has a fall of 50m. The power potential of the hydel station would be
+(1) 1.962 × 10⁵ KW
+(2) 19.62 × 10⁵ KW
+(3) 1962 KW
+(4) 2.616 × 10⁵ KW
+= 1
+~ P = γQH = 9.81 × 400 × 50 = 196200 kW = 1.962 × 10⁵ kW. The keyed value treats the discharge as 400 m³/s (cumecs), although the question prints "cusecs".
+
+Q 109 | env | Water Supply & Treatment
+Which formula is used to measure velocity of water in water supply main
+(1) Hazen Williams
+(2) Manning's
+(3) Chezy's
+(4) Kutters
+= 1
+~ The Hazen-Williams formula, V = 0.849 C R^0.63 S^0.54, is the standard formula for flow in pressure water-supply mains. Manning's and Kutter's formulas are mainly used for open channels and sewers.
+
+Q 110 | env | Air, Noise & Solid Waste
+Acid rain is because of
+(1) SOx
+(2) COx
+(3) COH
+(4) H₂S
+= 1
+~ Sulphur oxides (and nitrogen oxides) combine with atmospheric moisture to form sulphuric and nitric acids, which come down as acid rain.
+
+Q 111 | trn | Pavement Materials & Design
+The Tie bars in cement concrete pavements are provided across
+(1) Longitudinal joint
+(2) Expansion joint
+(3) Contraction joint
+(4) Warping joint
+= 1
+~ Tie bars (deformed bars) are placed across longitudinal joints to hold adjacent slabs together and stop them separating. Dowel bars are used across transverse expansion and contraction joints to transfer load.
+
+Q 112 | trn | Pavement Materials & Design
+In general, the drainage layer facility is provided in which layer of the pavement
+(1) sub-grade
+(2) sub-base
+(3) base course
+(4) wearing course
+= 2
+~ In flexible pavements the granular sub-base (GSB) is designed to act as the drainage layer (IRC:37). It drains water away from the pavement and protects the subgrade.
+
+Q 113 | trn | Railways, Airports & Bridges
+In Indian Railways preferable sleeper density is normally kept as (M being rail length in metres)
+(1) M + 2 to M+10
+(2) M+2 to M+7
+(3) M+5 to M+10
+(4) M+2 to M+5
+= 2
+~ Indian Railways uses sleeper densities between about M+2 (light-traffic lines) and M+7 (main lines), where M is the rail length in metres.
+
+Q 114 | trn | Highway Planning & Geometric Design
+A Central Government, semi-official technical body known as Indian Roads Congress (IRC) was formed in the year
+(1) 1943
+(2) 1929
+(3) 1950
+(4) 1934
+= 4
+~ The Indian Roads Congress was set up in December 1934 on the recommendation of the Jayakar Committee (1927–28). 1943 is the year of the Nagpur Road Plan.
+
+Q 115 | trn | Highway Planning & Geometric Design
+What is the off-tracking while negotiating a horizontal curve on two lane highway with a mean radius of 30m (take length of wheel base is 6m)
+(1) 0.66 m
+(2) 1.0 m
+(3) 0.75 m
+(4) 1.20 m
+= 4
+~ The keyed value is the mechanical widening for a two-lane road, We = n l²/(2R) = 2 × 6²/(2 × 30) = 1.2 m. The off-tracking of a single vehicle would be l²/(2R) = 0.6 m.
+
+Q 116 | trn | Traffic Engineering
+Desire lines are plotted for these surveys
+(1) Origin & destination
+(2) Volume
+(3) Speed
+(4) Accident
+= 1
+~ Desire lines are straight lines joining origins to destinations, with thickness proportional to the number of trips. They show the results of origin-destination (O-D) surveys.
+
+Q 117 | trn | Pavement Materials & Design
+The following formula is used to calculate the Equivalent Axle load Factor (EALF) for single axle load (Kg) in vehicle damage factor analysis
+(1) EALF = (axle load/8760)⁴
+(2) EALF = (axle load/8160)⁴
+(3) EALF = (axle load/14968)⁴
+(4) EALF = (axle load/5100)⁴
+= 2
+~ Under the fourth-power law, the standard single axle load is 8160 kg (80 kN), so EALF = (axle load/8160)⁴. For tandem axles the standard is 14968 kg.
+
+Q 118 | trn | Railways, Airports & Bridges
+The composite sleeper index evolved is from a combination of these properties
+(1) Strength and toughness
+(2) Toughness and wear resistance
+(3) Strength and Hardness
+(4) Toughness and shear resistance
+= 3
+~ The composite sleeper index (CSI) for timber sleepers is CSI = (S + 10H)/20. Here S is the strength index and H the hardness index, both at 12% moisture content.
+
+Q 119 | trn | Highway Planning & Geometric Design
+The shape of transition curve suitable for highways as per IRC is
+(1) Spiral
+(2) Lemniscate
+(3) Cubic parabola
+(4) parabola
+= 1
+~ IRC recommends the spiral (clothoid) as the transition curve for highways. Its radius falls in inverse proportion to length, so centrifugal force builds up at a uniform rate.
+
+Q 120 | trn | Highway Planning & Geometric Design
+Find the compensated gradient at a horizontal curve of radius 50m with a hill road having ruling gradient of 5 percent is
+(1) 3.5%
+(2) 4.75%
+(3) 3.25%
+(4) 4.25%
+= 1
+~ Grade compensation = (30 + R)/R = 80/50 = 1.6%, which is limited to a maximum of 75/R = 1.5%. Compensated gradient = 5 − 1.5 = 3.5%. This is above the 4% minimum, so it is adopted.
+
+Q 121 | trn | Traffic Engineering
+Which is useful in estimation of highway user revenues, computation of accident rate, establishment of volume trends
+(1) Average Annual Daily Traffic (AADT)
+(2) Average Daily Traffic (ADT)
+(3) Average Weekday Traffic (AWT)
+(4) Peak Hour Traffic Volume (PHTV)
+= 1
+~ AADT is the year-round average, so it is used for revenue estimates, accident rates (accidents per vehicle-km) and long-term volume trends. Peak-hour volumes are used for geometric design.
+
+Q 122 | trn | Highway Planning & Geometric Design
+The maximum allowable width of any vehicle as per Indian Roads Congress
+(1) 3.5 m
+(2) 3.75 m
+(3) 2.50 m
+(4) 3.80 m
+= 3
+~ IRC limits the maximum width of a vehicle to 2.5 m. The other limits are a height of 3.8 m (4.75 m for double-deckers) and a length of 11 m for a single unit.
+
+Q 123 | trn | Pavement Materials & Design
+The relation between fatigue life and stress ratio (SR) (when 0.45 ≤ SR ≤ 0.55) is given to compute number of repetitions of axle loads
+(1) N = [4.2577/(SR − 0.5325)]^3.268
+(2) N = [5.2577/(SR − 0.4325)]^3.268
+(3) N = [4.2577/(SR − 0.3325)]^3.268
+(4) N = [4.2577/(SR − 0.4325)]^3.268
+= 4
+~ IRC:58 fatigue criterion for rigid pavements: for 0.45 ≤ SR ≤ 0.55, N = [4.2577/(SR − 0.4325)]^3.268. For SR > 0.55, log10 N = (0.9718 − SR)/0.0828, and for SR < 0.45, N is taken as unlimited.
+
+Q 124 | trn | Railways, Airports & Bridges
+The maximum values of cant deficiency for Broad Gauge and Meter Gauge prescribed by Indian Railways is
+(1) BG=75mm & MG = 50mm
+(2) BG=77mm & MG=40mm
+(3) BG=50mm & MG=40mm
+(4) BG=75mm & MG = 60mm
+= 1
+~ Indian Railways allows a maximum cant deficiency of 75 mm on BG and 50 mm on MG (100 mm on BG for high-speed routes with suitable rolling stock).
+
+Q 125 | trn | Railways, Airports & Bridges
+As per ICAO, the combined correction for an elevation and temperature should not exceed for runway design
+(1) 45 percent
+(2) 35 percent
+(3) 25 percent
+(4) 7 percent
+= 2
+~ ICAO increases the basic runway length by 7% per 300 m of elevation and by 1% per °C above the standard temperature. The combined elevation and temperature correction should not exceed 35%; if it does, special studies are required.
+
+Q 126 | gtk | Compaction & Consolidation
+What is the effect of increasing the compaction energy on compaction characteristics of a given soil. (with usual notation)
+(1) decreases MDD, increases OMC
+(2) decreases OMC, increases MDD
+(3) Increases OMC and MDD
+(4) decreases OMC & MDD
+= 2
+~ Greater compactive effort (e.g. modified Proctor instead of standard) moves the compaction curve up and to the left. Maximum dry density increases and the optimum moisture content decreases.
+
+Q 127 | gtk | Compaction & Consolidation
+The "square root of time" fitting method is used to determine
+(1) compression Index (Cc)
+(2) coefficient of consolidation (Cv)
+(3) coefficient of volume change (mv)
+(4) time factor (Tv)
+= 2
+~ Taylor's square-root-of-time method finds t90 from the dial reading versus √t plot. Then Cv = 0.848 d²/t90.
+
+Q 128 | gtk | Shear Strength & Earth Pressure
+In a UU Triaxial compression test on a Ø = 0 soil, failure was observed at a deviatoric stress of 60 kN/m² under a confining stress 50kN/m2 of the confining stress is increased to 100 kN/m², the deviatoric stress at failure is
+(1) 60 kN/m²
+(2) 110 kN/m²
+(3) 120 kN/m²
+(4) 160 kN/m²
+= 3
+~ TSPSC keyed (3). Note: TSPSC's key gives (3); by standard textbooks the answer appears to be (1) because in a UU test on a φ = 0 soil the Mohr circles all have the same diameter. The deviator stress at failure, 2cu = 60 kN/m², does not depend on the confining pressure.
+
+Q 129 | gtk | Compaction & Consolidation
+Which roller is most suitable for the compaction of a gravelly sand mixture with 25% fines?
+(1) Smooth-wheeled roller
+(2) Sheepsfoot roller
+(3) Vibrating roller
+(4) Heavy roller
+= 1
+~ TSPSC keys the smooth-wheeled roller, which is suited to compacting well-graded granular mixtures (sand-gravel with some fines) and to finishing base courses. Sheepsfoot rollers are meant for cohesive clays.
+
+Q 130 | gtk | Foundations & Slope Stability
+Clover leaf cofferdam belongs to
+(1) braced type
+(2) cellular type
+(3) sheet pile type
+(4) diaphragm type
+= 2
+~ Cellular cofferdams are built from interlocking steel sheet piles formed into cells. The two common forms are the circular type and the clover-leaf type.
+
+Q 131 | gtk | Foundations & Slope Stability
+What is the maximum value of water table correction factor in predicting bearing pressure based on Meyerhof's theory
+(1) 0.5
+(2) 0.75
+(3) 1.0
+(4) Not considered
+= 4
+~ TSPSC keys "Not considered", meaning Meyerhof's original bearing capacity equation has no separate water-table correction factor. In the IS:6403 form, the water-table factor W' ranges from 0.5 (water table at the base) to a maximum of 1.0 (water table deep).
+
+Q 132 | gtk | Shear Strength & Earth Pressure
+The effect of cohesion on the active and passive earth pressures is that
+(1) Both increase
+(2) Both decrease
+(3) Active earth pressure increases and passive earth pressure decreases
+(4) Active earth pressure decreases and passive earth pressure increases
+= 4
+~ By Bell's equations, pa = Ka γz − 2c√Ka and pp = Kp γz + 2c√Kp. Cohesion therefore reduces the active pressure and increases the passive pressure.
+
+Q 133 | gtk | Foundations & Slope Stability
+In Terazaghi's theory of bearing capacity of shallow foundation, which of the following zones is assumed to act as if it were part of the following
+(1) Zone of linear shear
+(2) Zone of radial shear
+(3) Zone of elastic equilibrium
+(4) Overburden Zone
+= 3
+~ In Terzaghi's theory, the wedge-shaped zone directly under a rough footing (zone I) stays in elastic equilibrium and moves down with the footing as if it were part of it. Below it come the radial shear zones and then the Rankine passive (linear shear) zones.
+
+Q 134 | gtk | Foundations & Slope Stability
+Which of the following type of sampler is preferred to collect an undisturbed sample (UDS) in cohesionless soils
+(1) thin wall tube samplers
+(2) split spoon samplers
+(3) piston samplers
+(4) augers
+= 3
+~ In loose or cohesionless soils the sample tends to slide out of an ordinary tube. A piston sampler creates suction above the sample and holds it in, so it is preferred for undisturbed sampling. Split-spoon samples are disturbed.
+
+Q 135 | gtk | Soil Properties & Classification
+Expansive soils are those which generally consists of
+(1) silica
+(2) feldspar
+(3) Mica
+(4) Montmorillonite
+= 4
+~ Montmorillonite has weak bonds between its layers that let water enter, which causes large swelling and shrinkage. It is the dominant clay mineral in expansive soils such as black cotton soil.
+
+Q 136 | gtk | Soil Properties & Classification
+For a clay, SL=20%, PL=40%. The total volume at PL & LL was 1.20 Vd and 1.50 Vd respectively wherein Vd = dry volume. Then, the plasticity Index PI of the soil is
+(1) 10
+(2) 20
+(3) 30
+(4) 40
+= 3
+~ Above the shrinkage limit, the volume change is proportional to the change in water content. From SL to PL, a rise of 20% in water content gives a volume increase of 0.20 Vd. From PL to LL the volume increases by 0.30 Vd, so the water content rises by 30%. LL = 70% and PI = 70 − 40 = 30%.
+
+Q 137 | gtk | Compaction & Consolidation
+The time required for a consolidating medium with double drainage to undergo 50% of its primary consolidation time was estimated as 8 years. All other conditions remaining same, estimate the time required if the medium has single drainage boundary
+(1) 4 years
+(2) 8 years
+(3) 16 years
+(4) 32 years
+= 4
+~ t = Tv d²/Cv, so t ∝ d². With single drainage the drainage path doubles (d = H instead of H/2), so t = 8 × 2² = 32 years.
+
+Q 138 | gtk | Shear Strength & Earth Pressure
+The coefficient of earth pressure in "At rest" condition is given by (with usual notations)
+(1) k₀ = (1 − sin θ)/(1 + sin θ)
+(2) k₀ = (1 + sin θ)/(1 − sin θ)
+(3) k₀ = μ/(1 − μ)
+(4) k₀ = (1 + cos θ)/(1 − cos θ)
+= 3
+~ For an elastic soil with no lateral strain, K₀ = μ/(1 − μ), where μ is Poisson's ratio. Options (1) and (2) are the Rankine active and passive coefficients.
+
+Q 139 | gtk | Compaction & Consolidation
+Calculate coefficient of permeability in m/sec, if the coefficient of consolidation and volume change are 4.8 mm²/min. and 1.02×10⁻³ m²/kN.
+(1) 4.8 × 10⁻⁸
+(2) 8.0 × 10⁻¹⁰
+(3) 1.02 × 10⁻⁹
+(4) 4.8 × 10⁻¹⁰
+= 2
+~ k = Cv mv γw. Cv = 4.8 mm²/min = 4.8 × 10⁻⁶/60 = 8 × 10⁻⁸ m²/s, so k = 8 × 10⁻⁸ × 1.02 × 10⁻³ × 9.81 ≈ 8.0 × 10⁻¹⁰ m/s.
+
+Q 140 | gtk | Foundations & Slope Stability
+Skempton's bearing capacity theory is valid for
+(1) clay soils
+(2) silt soils
+(3) sandy soils
+(4) gravel soils
+= 1
+~ Skempton's method gives qu = c Nc + γDf. Nc depends on the footing's shape and depth (from 5 to 9), and the method applies to saturated clays under undrained (φ = 0) conditions.
+
+Q 141 | bmc | Estimating & Costing
+Which one of the following is relatively more accurate estimating method for building
+(1) service unit
+(2) square meter of floor area
+(3) cubic meter of the building
+(4) elemental bill method
+= 4
+~ The elemental bill method prices each element of the building (foundations, walls, roof, etc.) separately, so it is the most accurate of the approximate methods. Service-unit, plinth-area and cubic-content rates are rough per-unit estimates.
+
+Q 142 | bmc | Estimating & Costing
+How much percentage of the estimated cost of the building works are usually provided in the estimate for electrification works
+(1) 10% of the estimated cost of the building
+(2) 5% of the estimated cost of the building
+(3) 8% of the estimated cost of the building
+(4) 12% of the estimated cost of the building
+= 3
+~ TSPSC keys 8%. Electrification (internal wiring) is usually provided as a lump-sum percentage of about 8% of the building cost, with water supply and sanitary works at a similar percentage.
+
+Q 143 | bmc | Construction Planning & Management
+The optimistic, most likely and pessimistic time estimates for an activity are 6, 16 and 22 days, what could be the probabilistic time estimate
+(1) 15.33 days
+(2) 30.66 days
+(3) 14.66 days
+(4) 29.33 days
+= 1
+~ PERT expected time te = (to + 4tm + tp)/6 = (6 + 64 + 22)/6 = 92/6 = 15.33 days.
+
+Q 144 | bmc | Estimating & Costing
+A document containing detailed description of all the items of work together with their current rates is called
+(1) Analysis of rates
+(2) Tender
+(3) Schedule of Rates
+(4) Cubic rate estimate
+= 3
+~ The Schedule of Rates (SOR) lists every item of work with its full description and current rate, and is used for preparing estimates. Analysis of rates is how each rate is worked out from materials, labour and overheads.
+
+Q 145 | srv | Chain, Compass & Levelling
+The working from whole to the part is done in surveying in order to ensure that
+(1) plotting is done more quickly
+(2) survey work is completed more quickly
+(3) errors and mistakes of one portion do not affect the remaining portion
+(4) number of errors is minimum
+= 3
+~ A framework of precise main control is laid first and then subdivided. Errors in the smaller parts are then confined to those parts instead of accumulating and spreading through the whole survey.
+
+Q 146 | srv | Chain, Compass & Levelling
+Match List I with List II and select the correct answer using the codes given below from the lists.
+List I
+(A) Correction for sag | (1) Tacheometer
+(B) Lease count 30' | (2) Aerial Photograph
+(C) Overlap | (3) Base line
+(D) Additive Constant | (4) Prismatic compass
+(1) A-4, B-3, C-2, D-1
+(2) A-3, B-4, C-2, D-1
+(3) A-1, B-2, C-3, D-4
+(4) A-3, B-4, C-1, D-2
+= 2
+~ Sag correction applies to tape measurement of a base line. A least count of 30′ is typical of a prismatic compass. Overlap is a feature of aerial photographs, and the additive constant (f + d) belongs to the tacheometer.
+
+Q 147 | srv | Chain, Compass & Levelling
+Dip of the magnetic needle at magnetic poles is
+(1) 0°
+(2) 45°
+(3) 60°
+(4) 90°
+= 1
+~ TSPSC keyed (1). Note: TSPSC's key gives (1); by standard textbooks the answer appears to be (4) because the dip is 0° at the magnetic equator and 90° at the magnetic poles, where the needle points vertically.
+
+Q 148 | srv | Chain, Compass & Levelling
+The datum adopted for India is
+(1) MSL at Bombay
+(2) MSL at Karachi
+(3) MSL at Madras
+(4) MSL at Calcutta
+= 2
+~ The Great Trigonometrical Survey fixed the datum for Indian levelling as mean sea level at Karachi. Heights of GTS benchmarks were referred to it, and textbooks still quote this. (After 1947 mean sea level at Bombay/Mumbai is commonly cited.)
+
+Q 149 | srv | Curves & Contours
+Overturning of the vehicles on a curve can be avoided by using
+(1) Compound curve
+(2) Transition curve
+(3) Vertical curve
+(4) Reverse curve
+= 2
+~ A transition curve brings in centrifugal force and superelevation gradually between the straight and the circular curve. This prevents the sudden lateral jerk that can overturn vehicles or make them skid.
+
+Q 150 | srv | Chain, Compass & Levelling
+Which one of the following is an obstacle to chaining but not to ranging?
+(1) River
+(2) Hill
+(3) Building
+(4) ground
+= 1
+~ Across a river or pond you can see from one end to the other, so ranging is possible but the chain cannot be stretched across. A hill obstructs ranging (vision), and a building obstructs both.

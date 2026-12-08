@@ -3387,6 +3387,23 @@ AEXE_PAPERS = [
        alt='Screening Test (Electrical)', te_paper='స్క్రీనింగ్ టెస్ట్ (ఎలక్ట్రికల్)', en_only=True,
        blurb='Screening Test 500E: Part A General Studies & Mental Ability (the same 50 as in 500C) and Part B Electrical Engineering (100).' + _AEXE_REC),
 ]
+
+# TGPSC (formerly TSPSC) Assistant Executive Engineer, Civil (Anil, 8 Dec 2026: "pls add these pyqs ... specially civil engineer exam").
+# Exam id tgpsc-aee (the start-page tile). Source: TSPSC's own master question paper of the AEE (Civil) computer-based test of
+# 20 September 2015 (Notification 8/2015), the "AEE-CIVIL" file under Old Question Papers on websitenew.tgpsc.gov.in, with the key
+# marked by ticks. Built in /home/claude/tgaee (SPEC.md, page scans pg/c15). The 2026 (01/G/RB/2026) and 2023 master papers are only
+# in candidates' logins, so they are not here yet.
+TGAEE_SUBJECTS = [s for s in AEXE_ENG_SUBJECTS if s[0] in ('som', 'sta', 'rcc', 'bmc', 'gtk', 'flm', 'wre', 'env', 'trn', 'srv', 'emc', 'mat')]
+TGAEE_PAPERS = [
+  dict(id='tc15', file='tgpsc-aee-2015-civil.txt', year=2015, stage='Civil Engineering Paper', short='AEE 2015 Civil Engineering',
+       kwname='TSPSC AEE 2015 Civil Engineering Paper',
+       title='TSPSC Assistant Executive Engineer (Civil) 2015: Civil Engineering Paper', notif='Notification 8/2015 · CBT', held='20 September 2015',
+       key="TSPSC's key (ticked on the master question paper)", fmt='mcq', alabel="Answer (TSPSC's key)",
+       slug='tspsc-aee-2015-civil-engineering-question-paper-with-answers',
+       alt='Civil Engineering', te_paper='సివిల్ ఇంజనీరింగ్ పేపర్', en_only=True,
+       blurb="Civil Engineering paper of the TSPSC AEE (Civil) computer-based test of 20 September 2015 (Notification 8/2015): 150 questions, 300 marks, 150 minutes, in English. Answers are the options ticked in TSPSC's master question paper."),
+]
+NOKEY_LABEL.update({p['id']: p['alabel'] for p in TGAEE_PAPERS if p.get('alabel')})
 AEXE_OFFICIAL = [   # APPSC's original key PDFs, served from the site root (src/static); (file, label)
   ('appsc-aee-2026-paper1-gsma-final-key-official.pdf', '2026 Paper I GS & MA (GS/CP/600, final key, 14.7 MB)'),
   ('appsc-aee-2026-paper2-civil-mechanical-final-key-official.pdf', '2026 Paper II Civil & Mechanical (final key, 6 MB)'),
@@ -4457,6 +4474,20 @@ def exam_confs():
                        "Questions APPSC ignored for all candidates are left out; where APPSC accepted more than one option, each accepted option is shown as correct. "
                        + ("Paper I is in English and Telugu as printed; Paper II (Common Subject) is in English only." if aee_p1() else
                           "Paper II (Common Subject) is set in English only. Paper I (General Studies & Mental Ability, English and Telugu) is being added next.")),
+      dict(id='tgpsc-aee', dir='tgpsc-assistant-executive-engineer', src='tgpsc-aee', key='tg-aee', name='TGPSC Assistant Executive Engineer (AEE) Civil',
+           short='TGPSC AEE', seo='TGPSC AEE Civil', slugp='tgpsc-aee', papers=TGAEE_PAPERS, subjects=TGAEE_SUBJECTS, faq=FAQ_TGAEE,
+           board='TGPSC', l2=L2_TE, pb='/tgpsc-assistant-executive-engineer/', keyname="TSPSC's key", keyshort="TSPSC's key", bits=True,
+           te_name='టీజీపీఎస్సీ అసిస్టెంట్ ఎగ్జిక్యూటివ్ ఇంజనీర్ (AEE) సివిల్', te_paper='రాత పరీక్ష', subj_te={},
+           title='TGPSC (TSPSC) AEE Civil Previous Question Papers with Answers – Assistant Executive Engineer Civil Engineering | Learn with Anil',
+           h1='TGPSC AEE Civil previous question papers <em>with answers.</em>',
+           l2line='టీజీపీఎస్సీ (టీఎస్‌పీఎస్సీ) అసిస్టెంట్ ఎగ్జిక్యూటివ్ ఇంజనీర్ (AEE) సివిల్ ఇంజనీరింగ్ పాత ప్రశ్నాపత్రాలు సమాధానాలతో; అన్ని పరీక్షలకు ఒకే ₹149 ఆల్-ఇన్-వన్ పాస్.',
+           aka='Assistant Executive Engineer (AEE, Civil) in the Telangana engineering departments such as Roads & Buildings, Panchayat Raj and Irrigation, recruited by TGPSC, formerly TSPSC.',
+           aka_short='TGPSC (TSPSC) Assistant Executive Engineer, Civil',
+           desc=lambda t: (f"TGPSC (TSPSC) AEE Civil previous question paper with answers: the Civil Engineering paper of the 20 September 2015 computer-based test (Notification 8/2015) from TSPSC's master question paper, "
+                           f"{t:,} questions with explanations on RCC, steel, soil mechanics, fluid mechanics, surveying, transportation and more. Practice quizzes and timed mock tests with the ₹149 All-in-One Pass."),
+           eyebrow='TGPSC · Assistant Executive Engineer · Civil Engineering',
+           papers_note="Answers are the options ticked as the key in TSPSC's master question paper of the 20 September 2015 computer-based test (Notification 8/2015). The paper is in English. "
+                       "The 2023 and 2026 master papers were released only in candidates' logins and will be added when available."),
       dict(id='appsc-aee', dir='appsc-assistant-executive-engineer', src='appsc-aee', key='ap-aee', name='APPSC Assistant Executive Engineer (AEE)',
            short='APPSC AEE', seo='APPSC AEE', slugp='appsc-aee', papers=AEXE_PAPERS, subjects=AEXE_SUBJECTS, faq=FAQ_AEXE,
            board='APPSC', l2=L2_TE, pb='/appsc-assistant-executive-engineer/', keyname="APPSC's final key", keyshort="APPSC's final keys", bits=True,
@@ -5853,6 +5884,7 @@ def exam_terms(e, cat):
     if e['id'] == 'ap-dsc': words += ['dsc', 'ap dsc', 'mega dsc', 'trt', 'teacher recruitment', 'teacher', 'teachers', 'sgt', 'secondary grade teacher', 'school assistant', 'sa',
                                       'pet', 'physical education', 'b.ed', 'd.ed', 'tet', 'school education', 'డీఎస్సీ', 'టీచర్']
     if e['id'] == 'appsc-aso': words += ['aso', 'assistant statistical officer', 'statistical officer', 'statistics', 'economics', 'ecostats', 'economics and statistics', 'des', 'mpso', 'accountancy']
+    if e['id'] == 'tgpsc-aee': words += ['aee', 'assistant executive engineer', 'executive engineer', 'civil engineering', 'tspsc aee', 'tgpsc aee', 'roads and buildings', 'r&b', 'rcc', 'soil mechanics', 'surveying']
     if e['id'] == 'appsc-aee': words += ['aee', 'assistant executive engineer', 'executive engineer', 'civil engineering', 'mechanical engineering', 'electrical engineering', 'rws', 'panchayat raj', 'water resources', 'strength of materials']
     if e['id'] == 'appsc-env-engineer': words += ['aee', 'assistant environmental engineer', 'environmental engineer', 'environmental engineering', 'pollution control board', 'appcb', 'common subject', 'fluid mechanics', 'eia']
     if e['id'] == 'appsc-analyst': words += ['analyst', 'analyst grade 2', 'analyst grade ii', 'pollution control board', 'appcb', 'chemistry', 'biochemistry', 'biology', 'environmental science']
@@ -6920,6 +6952,24 @@ def FAQ_TG2(total, npapers):
        "Questions TGPSC deleted in its final key are left out. Where the key accepted more than one option, each accepted option is shown as correct."),
     ]
 
+
+def FAQ_TGAEE(total, npapers):
+    return [
+      ('Where can I get TGPSC (TSPSC) AEE Civil previous question papers with answers?',
+       f'This page has {total:,} questions from the TSPSC Assistant Executive Engineer (Civil) computer-based test of 20 September 2015 (Notification 8/2015), Civil Engineering paper, '
+       "taken from TSPSC's own master question paper, where the key answer is ticked. Every question has a short explanation. "
+       'Practise the paper as a quiz or a timed mock test, or tap Create a quiz to pick subjects such as RCC, Soil Mechanics or Surveying, with one ₹149 All-in-One Pass for every exam.'),
+      ('What is the TGPSC AEE (Civil) exam pattern?',
+       'Two objective papers in computer-based mode: Paper I General Studies &amp; General Abilities (150 questions, 150 marks, 150 minutes) and Paper II Civil Engineering, degree standard '
+       '(150 questions, 300 marks, 150 minutes), 450 marks in all. Check the latest notification for the posts, eligibility and dates.'),
+      ('Will the 2026 and 2023 AEE Civil papers be added?',
+       'Yes, as soon as we have them. TGPSC published the master question papers of the 6–7 November 2026 exam (Notification 01/G/RB/2026) and of the 2023 exam only in candidates\' logins, '
+       'so they are not on the public website; they will be added here when they are available.'),
+      ('Is the paper in Telugu?',
+       'The Civil Engineering paper is printed in English only, so it is here in English.'),
+      ('Do I need to register?',
+       'Only once, and it is free. Before your first quiz or test you enter your name, phone, email and district one time; after that one ₹149 All-in-One Pass opens the previous papers of every exam for 12 months. There is no password.'),
+    ]
 
 def FAQ_AEXE(total, npapers):
     dl = ''.join(f'<li><a href="/{f}">{l}</a></li>' for f, l in AEXE_OFFICIAL)
