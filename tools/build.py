@@ -10194,6 +10194,20 @@ MOCK_PACKS = {
                    mocks=[dict(id=f'bk-ntpcmk-{i}', name=f'Mock {i}', qn=100, mins=90, live=(i == 1),   # Mock 1 sealed 5 Dec 2026
                                parts=[('qa', 'Mathematics', ['qa']), ('ga', 'General Awareness', ['ih', 'pol', 'geo', 'eco', 'sci', 'cur', 'comp']),
                                       ('rea', 'General Intelligence & Reasoning', ['rea'])]) for i in range(1, 11)]),
+  # Anil, 8 Dec 2026: "start test series for it ...only technical papers" / "add 1st test". TGPRB SCT ASI (FPB) Paper III Technical Paper:
+  # 200 questions, 3 hours, English. Built in /home/claude/fpbm on the 2018 FPB Technical Paper PYQs (src/tgprb-asi-fpb).
+  'tgprb-asi-fpb': dict(id='bk-fpbmk', name='Mission FPB', price=149, src='ts-asi-fpb-mocks', dir='ts-police-asi-fpb', langs='English',
+                 title='Mission FPB – TS Police ASI (Fingerprint Bureau) Technical Paper Mock Test Series',
+                 summary='10 full-length mock tests of the TGPRB ASI (FPB) Paper III Technical Paper, 200 questions in 3 hours each, in English, '
+                         'with an explanation for every answer. Each section can also be taken on its own as a sectional test.',
+                 about=['Every question is built on a real TSLPRB ASI (FPB) Technical Paper question (the 2018 paper on this site) or, where the paper has '
+                        'too few, on an item of the 2026 syllabus: the same concept and TSLPRB\'s style, freshly written, and its explanation names the PYQ it builds on.',
+                        'Each mock follows the Paper III syllabus: Computer Hardware 30, Operating Systems & Software 30, Database Management 30, MS Office 55 '
+                        '(Word, Excel, PowerPoint, Access) and Networking & Security 55: 200 questions, 200 marks, 3 hours.',
+                        'Your score, accuracy and topic-wise analysis come after each mock.'],
+                 mocks=[dict(id=f'bk-fpbmk-{i}', name=f'Mock {i}', qn=200, mins=180, live=(i == 1),
+                             parts=[('hw', 'Computer Hardware', ['chw']), ('os', 'Operating Systems & Software', ['osw']), ('db', 'Database Management', ['dbm']),
+                                    ('ms', 'MS Office', ['mso']), ('net', 'Networking & Security', ['net'])]) for i in range(1, 11)]),
   # packs with a 'mocks' list (several kinds of mock, each with its own parts and time limit): generic pages and app code
   'ssc-cgl': dict(id='mk-cgl', name='Mission CGL', price=149, src='mission-cgl', langs='English &amp; Hindi',   # Anil, 24 Oct 2026: ₹149, 10 Tier-I + 3 Tier-II
                   title='Mission CGL – SSC CGL Mock Test Series (Tier-I & Tier-II)',
@@ -10888,7 +10902,7 @@ COMBO = dict(price=199, exams=('ts-police-si', 'ts-police-constable'), name='Mis
              title='Mission Khaki combo: TS Police SI + Constable mock tests',
              what='Both test series in one payment: Mission Khaki for the SI Prelims (10 mocks, 200 questions each) and Mission Khaki – Constable '
                   '(10 mocks, 200 questions each), in English and Telugu, with explanations and sectional tests. Each pack is valid till its exam.')
-MOCKS_WAITING_FOR_KEYS = ()   # 7 Dec 2026: key rows for Mission GD / NTPC Mock 1 are in the sheet (added for Anil)
+MOCKS_WAITING_FOR_KEYS = ()   # 8 Dec 2026: Mission FPB Mock 1 key row added to the sheet
 for _k in MOCKS_WAITING_FOR_KEYS: MOCK_PACKS.pop(_k, None)
 for _mk in MOCK_PACKS.values():   # n / live / qn / sections for packs described by a 'mocks' list
     if 'mocks' in _mk:
