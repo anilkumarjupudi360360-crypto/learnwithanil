@@ -1520,6 +1520,14 @@
    "t": "UGC NET",
    "n": "Paper 1 (Teaching & Research Aptitude) and Political Science PYQs, 2022–2026",
    "live": "ugc-net/"
+  },
+  {
+   "id": "ctet",
+   "cat": "net",
+   "b": "CBSE",
+   "t": "CTET",
+   "n": "Central Teacher Eligibility Test (Paper I & II)",
+   "live": "ctet/"
   }
  ],
  "timers": [
