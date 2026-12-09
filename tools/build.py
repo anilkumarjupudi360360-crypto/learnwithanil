@@ -10496,7 +10496,7 @@ MOCK_PACKS = {
   # puzzles brute-force verified. Private source /home/claude/rrbm (container only); sealed files src/ibps-rrb-mocks/; ids "bk-" (All-in-One Pass).
   'ibps-rrb': dict(id='bk-ibpsrrb', name='IBPS RRB Clerk Prelims', price=149, src='ibps-rrb-mocks', dir='ibps-rrb', langs='English &amp; Hindi',
                    title='IBPS RRB Clerk (Office Assistant) Prelims Mock Test Series – CRP RRBs-XV Pattern',
-                   summary='10 full-length IBPS RRB Office Assistant (Clerk) Preliminary mock tests in the CRP RRBs-XV pattern, 80 questions in 45 minutes '
+                   summary='5 full-length IBPS RRB Office Assistant (Clerk) Preliminary mock tests in the CRP RRBs-XV pattern, 80 questions in 45 minutes '
                            '(Reasoning 40 in 25 minutes, Numerical Ability 40 in 20 minutes), in English and Hindi, with an explanation for every answer. '
                            'Each section can also be taken on its own with its real time limit.',
                    about=['New questions written by Learn with Anil for this series in the IBPS RRB Office Assistant Prelims pattern, not copied from coaching material, '
@@ -10506,9 +10506,9 @@ MOCK_PACKS = {
                           'five options per question; every puzzle is checked by computer to have exactly one solution.',
                           'The full mock runs on one 45-minute timer; take a section on its own for its real limit (Reasoning 25 minutes, Numerical Ability 20 minutes). '
                           'Every question, option and explanation is in English and Hindi.'],
-                   mocks=[dict(id=f'bk-ibpsrrb-{i}', name=f'Mock {i}', qn=80, mins=45, live=(i <= 5), pmins={'rea': 25, 'qa': 20},   # Mocks 3-5 on 29 Nov 2026 (Anil: "upload only 3 tests of IBPS RRB clerk mocks")
+                   mocks=[dict(id=f'bk-ibpsrrb-{i}', name=f'Mock {i}', qn=80, mins=45, live=(i <= 5), pmins={'rea': 25, 'qa': 20},   # Mocks 3-5 on 29 Nov 2026 (Anil: "upload only 3 tests of IBPS RRB clerk mocks"); series cut to 5 mocks (Anil, 9 Dec 2026)
                                parts=[('rea', 'Reasoning', ['rea']), ('qa', 'Numerical Ability', ['qa'])])
-                          for i in range(1, 11)]),
+                          for i in range(1, 6)]),
   # Anil, 16 Nov 2026: "start a test series for this exam (KEA FDA & SDA) ... and upload 1st test"; chose "all new questions" and the name
   # "Vijaya FDA-SDA". Each mock = Paper-1 General Knowledge (100) + Paper-2 Kannada 35, English 35, Computer 30 (100), 2 hours each, as in
   # KEA's 2026 pattern. New questions written for the series by writer agents and checked by separate checker agents (private source
@@ -10911,7 +10911,7 @@ MOCK_PACKS = {
   # (any paid All-in-One Pass holder; no payments-script change). Sealed files and figure PNGs: src/gsssb-cce-mocks/.
   'gsssb-cce': dict(id='bk-gccmk', name='Girnar CCE', price=149, src='gsssb-cce-mocks', dir='gsssb-cce', langs='English &amp; Gujarati',
                     title='Girnar CCE – GSSSB CCE 2.0 Prelims Mock Test Series (Gujarati & English)',
-                    summary='10 full-length GSSSB CCE 2.0 Preliminary mock tests in the new pattern, 150 questions in 120 minutes (Reasoning 60, '
+                    summary='2 full-length GSSSB CCE 2.0 Preliminary mock tests in the new pattern, 150 questions in 120 minutes (Reasoning 60, '
                             'Quantitative Aptitude 30, General Awareness & Current Affairs 30, English 15, Gujarati 15), in Gujarati and English, '
                             'with an explanation for every answer. Every section can also be taken on its own as a sectional test.',
                     about=['Built on GSSSB\'s own previous papers: every Reasoning, Quantitative Aptitude, English and Gujarati question follows a '
@@ -10924,10 +10924,10 @@ MOCK_PACKS = {
                            'Reasoning, Quantitative Aptitude and General Awareness are in Gujarati and English; the English section is in English only and '
                            'the Gujarati section in Gujarati only, as GSSSB prints them. Every answer has an explanation in Gujarati and English. In the real '
                            'exam a wrong answer costs 0.25 mark, so practise skipping blind guesses. Your score, accuracy and topic-wise analysis come after each mock.'],
-                    mocks=[dict(id=f'bk-gccmk-{i}', name=f'Mock {i}', qn=150, mins=120, live=(i <= 2),   # Mocks 1-2 on 22 Nov 2026
+                    mocks=[dict(id=f'bk-gccmk-{i}', name=f'Mock {i}', qn=150, mins=120, live=(i <= 2),   # Mocks 1-2 on 22 Nov 2026; series cut to 2 mocks (Anil, 9 Dec 2026)
                                 parts=[('rea', 'Reasoning', ['rea']), ('qa', 'Quantitative Aptitude', ['qa']),
                                        ('ga', 'General Awareness & Current Affairs', ['ga']), ('eng', 'English', ['eng']),
-                                       ('guj', 'Gujarati', ['guj'])]) for i in range(1, 11)]),
+                                       ('guj', 'Gujarati', ['guj'])]) for i in range(1, 3)]),
   # Anil, 24 Nov 2026 (21:51 IST): "create test series and add one mock test out of 10" for UKPSC Lower PCS Prelims (proposed 27 Dec 2026).
   # New questions, each built on a question UKPSC asked in its Lower PCS 2024/2021 or RO/ARO 2023 prelims (his rule); English & Hindi;
   # subject weights from those papers. Writers + independent blind checkers; private source /home/claude/ukm. Sealed files: src/ukpsc-lower-pcs-mocks/.
@@ -10985,7 +10985,7 @@ MOCK_PACKS = {
                                              ('hve', 'Health, Value Education & Computers', ['hve', 'cmp'])]) for i in range(1, 6)]),
   'tgpsc-hmwssb-manager': dict(id='bk-hmmk', name='Jaladhara HMWSSB', price=149, src='tgpsc-hmwssb-manager-mocks', dir='tgpsc-hmwssb-manager', langs='English &amp; Telugu',
                           title='Jaladhara HMWSSB – TGPSC HMWSSB Manager Paper 1 General Studies Mock Test Series (Telugu & English)',
-                          summary='10 full-length Paper 1 General Studies mock tests for TGPSC Manager (Engineering), HMWSSB, 150 questions in 150 minutes, '
+                          summary='5 full-length Paper 1 General Studies mock tests for TGPSC Manager (Engineering), HMWSSB, 150 questions in 150 minutes, '
                                   'in Telugu and English, with an explanation for every answer. Paper 1 is common to Civil, CSE and ECE candidates. '
                                   'Every section can also be taken on its own as a sectional test.',
                           about=['New questions written by Learn with Anil for this series, in the question types and level of the HMWSSB Manager 2015 '
@@ -10995,10 +10995,10 @@ MOCK_PACKS = {
                                  '150 questions, 150 marks, 150 minutes. Current affairs cover November 2025 onwards.',
                                  'Every question is in Telugu and English except the English section, which is in English only; every answer has an explanation '
                                  'in both. Your score, accuracy and topic-wise analysis come after each mock.'],
-                          mocks=[dict(id=f'bk-hmmk-{i}', name=f'Mock {i}', qn=150, mins=150, live=(i <= 4),   # Mocks 1-2 on 28 Nov 2026; Mock 3 (PYQ-based) on 2 Dec 2026; Mock 4 on 6 Dec 2026
+                          mocks=[dict(id=f'bk-hmmk-{i}', name=f'Mock {i}', qn=150, mins=150, live=(i <= 4),   # Mocks 1-2 on 28 Nov 2026; Mock 3 (PYQ-based) on 2 Dec 2026; Mock 4 on 6 Dec 2026; series cut to 5 mocks (Anil, 9 Dec 2026)
                                       parts=[('tg', 'Telangana', ['tg']), ('ih', 'History & Polity', ['ih', 'pol']), ('eco', 'Economy', ['eco']),
                                              ('geo', 'Geography & Environment', ['geo', 'env']), ('sci', 'General Science', ['sci']),
-                                             ('cur', 'Current Affairs', ['cur']), ('eng', 'English', ['eng']), ('rea', 'Reasoning', ['rea'])]) for i in range(1, 11)]),
+                                             ('cur', 'Current Affairs', ['cur']), ('eng', 'English', ['eng']), ('rea', 'Reasoning', ['rea'])]) for i in range(1, 6)]),
 }
 # SI + Constable together (the payments script records one mock pass for each exam)
 COMBO = dict(price=199, exams=('ts-police-si', 'ts-police-constable'), name='Mission Khaki SI + Constable combo',
