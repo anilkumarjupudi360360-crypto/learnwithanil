@@ -2688,6 +2688,8 @@ async function finishJoin(d, method){
     UI.pendingBook = null; UI.pendingPay = false;
     if(isNew){ UI.justJoined = Date.now(); }   // no "please share" pop-up after registering any more: it waits for a good score (Anil, 12 Nov 2026)
     const first = name.split(" ")[0];
+    { let ca = null; try{ ca = sessionStorage.getItem("lwa-ca-back"); if(ca) sessionStorage.removeItem("lwa-ca-back"); }catch(_){}   // came from the Current Affairs sign-in box (9 Dec 2026)
+      if(ca && /^\/current-affairs\//.test(ca) && !p && !UI.pendingBuy && !UI.pendingMock && !book && !UI.pendingPdf){ toast("Thanks, "+first+". Opening current affairs…"); location.href = ca; return; } }
     if(p){ leaveJoin(); toast("Thanks, "+first+"." + (trialMsg || " All the best!")); startQuiz(p.ids, p.title, p.mode, p.source, p.mins, p.tk); }
     else if(UI.pendingBuy){ UI.pendingBuy = null; leaveJoin(); openPay("pyq"); payBuy("pyq"); }   // they had already tapped Pay: straight on to Instamojo
     else if(UI.pendingMock){ const m = UI.pendingMock; UI.pendingMock = null; leaveJoin(); startMock(m.id, m.part, m.mode, m.resume); }

@@ -5523,6 +5523,8 @@ def main():
         open(os.path.join(DIST, 'site', rel), 'w', encoding='utf-8').write(notif_page(loaded, rel))
     open(os.path.join(DIST, 'site', NEWS_HUB), 'w', encoding='utf-8').write(news_hub_page(loaded, list(notifs)))   # every news page in one list (SEO, 4 Nov 2026)
     notifs[NEWS_HUB] = None
+    import current_affairs   # daily current affairs portal, /current-affairs/ (Anil, 9 Dec 2026)
+    notifs.update(current_affairs.build(static_page, DIST, SITE_URL))
     mocks = {}
     for c, ps, qs in loaded:
         if not any(p['fmt'] == 'mcq' for p in ps) and not c.get('mockonly'): continue
@@ -7490,7 +7492,7 @@ def static_topbar(conf, head_all, cur=None):
             if not conf.get('ncert'): items.append((pb + 'mock-test.html', 'Mock Tests'))
     else:
         pb = '/appsc-group-2/'
-        items = [('/', 'All Exams'), ('/exam-notifications.html', 'Notifications'), ('/study-material.html', 'Study Material'), ('/help.html', 'Help')]
+        items = [('/', 'All Exams'), ('/current-affairs/', 'Current Affairs'), ('/exam-notifications.html', 'Notifications'), ('/study-material.html', 'Study Material'), ('/help.html', 'Help')]
     nav = ''.join(f'<a href="{h}"{" aria-current=\"page\"" if h == cur else ""}>{esc(t)}</a>' for h, t in items)
     return (f'<header class="tb"><div class="wrap"><a class="brand" href="/" aria-label="Learn with Anil, all exams"><span class="bm" aria-hidden="true">LA</span>'
             f'<span class="bt"><b>Learn with Anil</b><span>{"MCQs for every class" if conf and conf.get("ncert") else "PYQs for every exam"}</span></span></a>'
