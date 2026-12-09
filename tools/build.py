@@ -6011,6 +6011,8 @@ def hero_new(n=4):
     pick.sort(key=lambda x: x['date'], reverse=True)
     rows = ''.join(f'<li><a href="/{NEWS_HUB}#{news_id(x)}"><span>{esc(x["tag"])}</span><em>{esc(x["short"])}</em></a></li>'
                    for x in pick)
+    # Daily current affairs (Anil, 9 Dec 2026: "where is the current affairs link"): first line of the box
+    rows = ('<li><a href="/current-affairs/"><span>Daily</span><em>Today’s current affairs: national + AP, Telangana, Karnataka, Maharashtra, Odisha</em></a></li>' + rows)
     return (f'<div class="hero-news-box" role="region" aria-label="Latest exam news"><div class="hnb-h"><b>Latest exam news</b>'
             f'<a href="/{NEWS_HUB}#latest">All news <span aria-hidden="true">→</span></a></div><ul>{rows}</ul></div>')
 
@@ -7490,6 +7492,7 @@ def static_topbar(conf, head_all, cur=None):
             if not conf.get('mockonly'):
                 items += [(pb + 'papers/', 'Chapters' if conf.get('ncert') else 'Previous Papers'), (pb + 'practice/', 'Practice')]
             if not conf.get('ncert'): items.append((pb + 'mock-test.html', 'Mock Tests'))
+            if not conf.get('ncert'): items.append(('/current-affairs/', 'Current Affairs'))
     else:
         pb = '/appsc-group-2/'
         items = [('/', 'All Exams'), ('/current-affairs/', 'Current Affairs'), ('/exam-notifications.html', 'Notifications'), ('/study-material.html', 'Study Material'), ('/help.html', 'Help')]
