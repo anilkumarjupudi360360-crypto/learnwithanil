@@ -5770,9 +5770,12 @@ def main():
     except OSError:
         pass
     _hashref = re.compile(r'(/shared/|data/)[\w.-]*?[0-9a-f]{10,}\.(?:js|css|json)|-[0-9a-f]{10}\.(?:js|css|bin|json)')
+    # the site-wide link list (footer, and its copy in the page script) grows whenever an exam is added, which made every page look
+    # changed on every build: on 9 Dec 2026, 3,681 of 3,705 sitemap URLs had lastmod = today. Leave it out of the comparison.
+    _sitelinks = re.compile(r'<a href="/appsc-pyqs\.html">All APPSC previous question papers.*?<a href="/funders\.html">Fund this project</a>', re.S)
     def _norm(fp):
         try:
-            return _hashref.sub('', open(fp, encoding='utf-8', errors='ignore').read())
+            return _sitelinks.sub('', _hashref.sub('', open(fp, encoding='utf-8', errors='ignore').read()))
         except OSError:
             return None
     for u in urls:
