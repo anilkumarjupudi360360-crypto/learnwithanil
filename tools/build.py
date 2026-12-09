@@ -4904,7 +4904,8 @@ def exam_confs():
            notes_title='Study material for KEA FDA & SDA',   # Anil, 16 Nov 2026: the Karnataka economy book ("pls upload it"); 2 Dec 2026: Computer Knowledge book (kacomp-en, "develop a book on it and upload in site")
            notes_seo=('KEA FDA SDA Books – Computer Knowledge (Paper 2), Karnataka History, Geography & Economy (Paper 1) with KEA 2026 Questions (Free Sample PDFs) | Learn with Anil',
                       'KEA FDA and SDA study material by Jupudi Anil Kumar: three books. Computer Knowledge for Paper-2 (all 90 KEA 2026 computer questions in English and Kannada, 15 chapters, 232 practice MCQs), Karnataka History, Culture & Geography (all 45 KEA 2026 questions) and Karnataka Economy, Co-operation, Panchayat Raj & Rural Development (all 59), with the official answers. Free sample chapters.'),
-           notes_lede='Three books by Jupudi Anil Kumar, written from the questions KEA actually asked in its 2026 FDA, SDA and Kalyana Karnataka papers, with KEA\'s official answers. Computer Knowledge (Paper-2): fundamentals, hardware, number systems, software, Windows and DOS, MS Office and Google Workspace, Internet, networking, cyber security and the IT Act, Nudi and Karnataka e-governance, with all 90 KEA computer questions in English and Kannada and three full practice tests. Karnataka History, Culture & Geography and Karnataka Economy, Co-operation, Panchayat Raj & Rural Development cover the Karnataka part of the General Knowledge paper (Paper-1).',
+           notes_lede='Three books by Jupudi Anil Kumar, written from the questions KEA actually asked in its 2026 FDA, SDA and Kalyana Karnataka papers, with KEA\'s official answers. Computer Knowledge (Paper-2): fundamentals, hardware, number systems, software, Windows and DOS, MS Office and Google Workspace, Internet, networking, cyber security and the IT Act, Nudi and Karnataka e-governance, with all 90 KEA computer questions in English and Kannada and three full practice tests. Karnataka History, Culture & Geography and Karnataka Economy, Co-operation, Panchayat Raj & Rural Development cover the Karnataka part of the General Knowledge paper (Paper-1). '
+                     'The chapter notes are also free to read online: open the Free notes tile on the KEA FDA & SDA page.',
            notes_line='Three books for KEA FDA & SDA: Computer Knowledge for Paper-2 (all 90 KEA 2026 computer questions, English & Kannada), Karnataka History, Culture & Geography (all 45 KEA 2026 questions) and Karnataka Economy & Panchayat Raj (all 59).',
            papers_note=("Every paper is KEA's own question booklet, with the answer from KEA's revised key. Paper-1 and the Computer Knowledge part of Paper-2 are printed "
                         "in Kannada and English, and both are shown here; General Kannada is in Kannada only and General English in English only. Questions KEA deleted "
@@ -5692,6 +5693,9 @@ def main():
     # built (old links keep working) but nothing links to them and they are left out of the sitemap. To bring it back: add the result
     # to notifs again (notifs.update(...)) and restore the menu links (git revert of the "Hide current affairs" commit).
     current_affairs.build(static_page, DIST, SITE_URL)
+    import kfs_notes   # free chapter notes from the KEA FDA & SDA books, /karnataka-fda-sda/notes/<slug>.html (Anil, 9 Dec 2026)
+    _kc = next((c for c, _, _ in loaded if c['id'] == 'karnataka-fda-sda'), None)
+    if _kc: notifs.update(kfs_notes.build(static_page, _kc, DIST, SITE_URL, esc))
     mocks = {}
     for c, ps, qs in loaded:
         if not any(p['fmt'] == 'mcq' for p in ps) and not c.get('mockonly'): continue
@@ -11452,6 +11456,16 @@ def extra_tiles(conf):
         cards.append(f'<a class="etile fx" href="#notes" data-v="notes">' + hd(6, bic, 'Books')
                      + f'<b>Books for {exam}</b><span class="etile-p">Learn with Anil books for this exam are being written. They will come with the same All-in-One Pass, at no extra cost.</span>'
                      '<span class="etile-price">Coming soon</span><span class="etile-btn">Open →</span></a>')
+    if conf['id'] == 'karnataka-fda-sda':
+        # Anil, 9 Dec 2026: "add one more tile in FDA sda exam section....and in that tile...u add this content" (the free chapter notes, tools/kfs_notes.py)
+        import kfs_notes
+        nch = len(kfs_notes.chapters())
+        if nch:
+            cards.append(f'<a class="etile fx" href="{pb}notes/free/">' + hd(7, '<path d="M2 4h7a4 4 0 0 1 3 1.5A4 4 0 0 1 15 4h7v15h-7a3 3 0 0 0-3 2 3 3 0 0 0-3-2H2z"/><path d="M12 6v15"/>', 'Free notes')
+                         + '<b>KEA FDA &amp; SDA free notes</b><span class="etile-p">'
+                         + f'{nch} chapters from our three FDA/SDA books, free to read: Karnataka history, culture and geography, economy and Panchayat Raj, '
+                         'and Computer Knowledge (Paper-2). Tables, quick revision and practice questions in every chapter.</span>'
+                         '<span class="etile-price">Free · no pass needed</span><span class="etile-btn">Read the notes →</span></a>')
     if conf['id'] == 'ts-police-si':
         # Anil, 29 Nov 2026 (exam day): our answer key "should be in pdf ready to download in the TG Police portal ... in main portal itself".
         # Free PDF made by tools/tssi_key26_pdf.py; the tile also opens the key page and the marks checker.
