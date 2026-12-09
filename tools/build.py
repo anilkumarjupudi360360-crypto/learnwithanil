@@ -5524,7 +5524,10 @@ def main():
     open(os.path.join(DIST, 'site', NEWS_HUB), 'w', encoding='utf-8').write(news_hub_page(loaded, list(notifs)))   # every news page in one list (SEO, 4 Nov 2026)
     notifs[NEWS_HUB] = None
     import current_affairs   # daily current affairs portal, /current-affairs/ (Anil, 9 Dec 2026)
-    notifs.update(current_affairs.build(static_page, DIST, SITE_URL))
+    # Anil, 9 Dec 2026: "hid that current affairs session for now ... keep it passive ... remind me after 2 months". The pages are still
+    # built (old links keep working) but nothing links to them and they are left out of the sitemap. To bring it back: add the result
+    # to notifs again (notifs.update(...)) and restore the menu links (git revert of the "Hide current affairs" commit).
+    current_affairs.build(static_page, DIST, SITE_URL)
     mocks = {}
     for c, ps, qs in loaded:
         if not any(p['fmt'] == 'mcq' for p in ps) and not c.get('mockonly'): continue
@@ -6011,8 +6014,6 @@ def hero_new(n=4):
     pick.sort(key=lambda x: x['date'], reverse=True)
     rows = ''.join(f'<li><a href="/{NEWS_HUB}#{news_id(x)}"><span>{esc(x["tag"])}</span><em>{esc(x["short"])}</em></a></li>'
                    for x in pick)
-    # Daily current affairs (Anil, 9 Dec 2026: "where is the current affairs link"): first line of the box
-    rows = ('<li><a href="/current-affairs/"><span>Daily</span><em>Today’s current affairs: national + AP, Telangana, Karnataka, Maharashtra, Odisha</em></a></li>' + rows)
     return (f'<div class="hero-news-box" role="region" aria-label="Latest exam news"><div class="hnb-h"><b>Latest exam news</b>'
             f'<a href="/{NEWS_HUB}#latest">All news <span aria-hidden="true">→</span></a></div><ul>{rows}</ul></div>')
 
@@ -7494,10 +7495,9 @@ def static_topbar(conf, head_all, cur=None):
             if not conf.get('mockonly'):
                 items += [(pb + 'papers/', 'Chapters' if conf.get('ncert') else 'Previous Papers'), (pb + 'practice/', 'Practice')]
             if not conf.get('ncert'): items.append((pb + 'mock-test.html', 'Mock Tests'))
-            if not conf.get('ncert'): items.append(('/current-affairs/', 'Current Affairs'))
     else:
         pb = '/appsc-group-2/'
-        items = [('/', 'All Exams'), ('/current-affairs/', 'Current Affairs'), ('/exam-notifications.html', 'Notifications'), ('/study-material.html', 'Study Material'), ('/help.html', 'Help')]
+        items = [('/', 'All Exams'), ('/exam-notifications.html', 'Notifications'), ('/study-material.html', 'Study Material'), ('/help.html', 'Help')]
     nav = ''.join(f'<a href="{h}"{" aria-current=\"page\"" if h == cur else ""}>{esc(t)}</a>' for h, t in items)
     return (f'<header class="tb"><div class="wrap"><a class="brand" href="/" aria-label="Learn with Anil, all exams"><span class="bm" aria-hidden="true">LA</span>'
             f'<span class="bt"><b>Learn with Anil</b><span>{"MCQs for every class" if conf and conf.get("ncert") else "PYQs for every exam"}</span></span></a>'

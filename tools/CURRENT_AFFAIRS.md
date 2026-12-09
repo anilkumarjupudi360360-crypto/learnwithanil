@@ -1,5 +1,8 @@
 # Daily current affairs: how each morning's issue is made
 
+PAUSED on 9 Dec 2026 (Anil: "hid that current affairs session for now ... donot add anymore current affairs for now ... remind me after 2 months").
+No new issues; menu links removed; pages not in the sitemap; the scheduled task is disabled; reminder set for 9 Feb 2027.
+
 Portal: https://learnwithanil.in/current-affairs/ (code: tools/current_affairs.py, called from tools/build.py).
 One file a day: src/current-affairs/YYYY-MM-DD.json, where the date is the day of publishing (IST) and `covers` is the day the news is from
 (normally the previous day). See the docstring of tools/current_affairs.py for the exact format; src/current-affairs/2026-12-09.json is the
