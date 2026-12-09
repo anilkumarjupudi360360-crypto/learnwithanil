@@ -6097,6 +6097,8 @@ BOARD_PHOTO = {   # free-licence photos from Wikimedia Commons, cropped to 640x2
     'dl': ('India Gate, New Delhi', 'Yann', 'CC BY-SA 3.0', 'https://commons.wikimedia.org/wiki/File:India_Gate,_New_Delhi.jpg', 'https://creativecommons.org/licenses/by-sa/3.0/'),   # Delhi (16 Nov 2026)
     'jk': ('Shikaras on Dal Lake near Hazratbal, Srinagar', 'Suhail Skindar Sofi', 'CC BY-SA 4.0', 'https://commons.wikimedia.org/wiki/File:Dal_Lake_Hazratbal_Srinagar.jpg', 'https://creativecommons.org/licenses/by-sa/4.0/'),   # Jammu & Kashmir (16 Nov 2026)
     'ml': ('Living root bridge, Meghalaya', 'Joydeep Chakraborty', 'CC BY-SA 4.0', 'https://commons.wikimedia.org/wiki/File:Living_root_bridge,_Maghalaya,_India1.jpg', 'https://creativecommons.org/licenses/by-sa/4.0/'),   # Meghalaya (16 Nov 2026)
+    'mp': ('Great Stupa, Sanchi', 'Bernard Gagnon', 'CC BY-SA 3.0', 'https://commons.wikimedia.org/wiki/File:Stupa_1,_Sanchi_02.jpg', 'https://creativecommons.org/licenses/by-sa/3.0/'),   # Madhya Pradesh (9 Dec 2026, Anil: "add pics to these exams")
+    'net': ('Main gate, Banaras Hindu University', 'Kuber Patel, Rosehub', 'CC BY-SA 4.0', 'https://commons.wikimedia.org/wiki/File:BHU_Main_Gate,_Banaras_Hindu_University.jpg', 'https://creativecommons.org/licenses/by-sa/4.0/'),   # UGC NET & Teaching (9 Dec 2026)
     'br': ('Bihar Legislature, Patna', 'Innocentbunny', 'CC BY-SA 3.0', 'https://commons.wikimedia.org/wiki/File:Bihar_Legislature_Building.jpg', 'https://creativecommons.org/licenses/by-sa/3.0/'),
 }
 
