@@ -1452,7 +1452,8 @@
    "cat": "br",
    "b": "BPSC",
    "t": "CCE",
-   "n": "Combined Competitive Exam"
+   "n": "Combined Competitive Exam (Prelims)",
+   "live": "bpsc-cce/"
   },
   {
    "id": "bpsc-tre",
