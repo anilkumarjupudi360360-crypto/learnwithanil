@@ -5443,6 +5443,22 @@ def main():
         home_subjects = ''.join(
             f'<button type="button" class="card subj-card" data-act="presubj" data-subj="{s["id"]}"><span>{esc(s["name"])}</span><span class="mono">{scount[s["id"]]} Q</span></button>'
             for s in subjects if scount.get(s['id']))
+        # Anil, 9 Dec 2026 ("pls do the seo"): the paper cards (with plain <a> links) left this template on 24 Nov, so an exam's hub, papers/ and
+        # pyqs.html pages had no crawlable link to its paper and subject pages (Search Console: 2,879 "discovered, not indexed", even busy hubs
+        # "crawled, not indexed"). A plain list of every paper and subject page, with descriptive anchor text, sits above the FAQ.
+        pyq_links = ''
+        if papers and not is_root and not conf.get('ncert'):
+            _pb = conf['pb']
+            _pl = ''.join(f'<li><a href="{_pb}papers/{p["slug"]}.html">{esc(p.get("kw") or p["title"])}</a> <span class="muted">· {p["count"]} questions</span></li>'
+                          for p in sorted(papers, key=lambda p: (-p['year'], p['id'])))
+            _sl = ''.join(f'<li><a href="{_pb}subjects/{conf["slugp"]}-{s["slug"]}-pyqs.html">{esc(conf.get("seo") or conf["short"])} {esc(s["name"])} previous year questions</a> '
+                          f'<span class="muted">· {scount[s["id"]]} questions</span></li>' for s in subjects if scount.get(s['id']))
+            _ml = (f'<p><a href="{_pb}mocks/">{esc(conf.get("seo") or conf["short"])} mock tests</a> · <a href="{_pb}pyqs.html">All {esc(conf.get("seo") or conf["short"])} PYQs on one page</a></p>'
+                   if MOCK_PACKS.get(conf['id']) else f'<p><a href="{_pb}pyqs.html">All {esc(conf.get("seo") or conf["short"])} PYQs on one page</a></p>')
+            pyq_links = (f'  <section class="wrap section" id="pyq-links">\n    <div class="section-title"><h2>{esc(conf.get("seo") or conf["short"])} question papers and subject-wise PYQs</h2></div>\n'
+                         f'    <div class="card" style="padding:16px 20px"><h3 style="margin:0 0 8px">Previous year question papers with answers</h3><ul style="margin:0 0 14px;padding-left:20px;line-height:1.8">{_pl}</ul>'
+                         + (f'<h3 style="margin:0 0 8px">Subject-wise previous year questions</h3><ul style="margin:0 0 14px;padding-left:20px;line-height:1.8">{_sl}</ul>' if _sl else '')
+                         + f'{_ml}</div>\n  </section>\n\n')
         faq = conf['faq'](total, len(papers))
         _nm, _mk = mock_total(conf['id']), MOCK_PACKS.get(conf['id'])   # Anil, 22 Nov 2026: the counts must show up when someone asks an AI search about the exam
         if _nm or total:
@@ -5490,7 +5506,7 @@ def main():
                               else f'Questions are from {conf["board"]}\'s official question paper; answers from {conf["keyshort"]}.')
                      .replace('{{FROMPAPERS}}', conf['frompapers'] if conf.get('frompapers') else (f'{len(papers)} official papers' if len(papers) > 1 else f'the official {papers[0]["year"]} {esc(papers[0]["stage"])} question paper') if papers else '')
                      .replace('{{PAPERSK}}', conf.get('papersk') or (f'Official {conf["board"]} paper' + ('s' if len(papers) > 1 else '')))
-                     .replace('{{HOME_PAPERS}}', home_papers).replace('{{PYQPAGE}}', conf['pb'] + 'pyqs.html').replace('{{HOME_SUBJECTS}}', home_subjects).replace('{{FAQ}}', faq_html)
+                     .replace('{{PYQ_LINKS}}', pyq_links).replace('{{HOME_PAPERS}}', home_papers).replace('{{PYQPAGE}}', conf['pb'] + 'pyqs.html').replace('{{HOME_SUBJECTS}}', home_subjects).replace('{{FAQ}}', faq_html)
                      .replace('{{DATA}}', data_json).replace('{{PHOTO}}', photo)
                      .replace('{{TOTAL}}', str(total)).replace('{{SITE}}', SITE_URL).replace('{{NPAPERS}}', str(len(papers)))
                      .replace('{{HUB_NOTES}}', '').replace('{{HOME_NOTES}}', '')   # Anil, 16 Nov 2026: "remove these strips or any other strips also in all exam boxs" (books: tile 06; Bahubali: G2 tile 02)
@@ -5868,6 +5884,42 @@ def shared_assets(site, min_pages=20, min_bytes=1000):
         n = rx.sub(lambda m: tag.get(m.group(0), m.group(0)), h)
         if n != h: saved += len(h) - len(n); open(p, 'w', encoding='utf-8').write(n)
     print(f'  shared assets: {len(common)} blocks moved to /shared/, pages {saved / 1048576:,.0f} MB smaller')
+    sitemap_lastmod_recheck()
+
+
+def sitemap_lastmod_recheck():
+    """The sitemap is written before the shared-asset pass above rewrites the pages, so its comparison with the deployed copy (already
+    rewritten) always saw a difference and dated every page today. Compare again now that dist/ is final; keep the deployed date for pages
+    whose content (less hashed asset names and the site-wide link list) is unchanged. (9 Dec 2026)"""
+    smp = os.path.join(DIST, 'site', 'sitemap.xml')
+    try:
+        old = {html.unescape(m.group(1)): m.group(2) for m in re.finditer(r'<loc>([^<]+)</loc><lastmod>([^<]+)</lastmod>',
+                                                                          open(os.path.join(ROOT, 'docs', 'sitemap.xml'), encoding='utf-8').read())}
+        sm = open(smp, encoding='utf-8').read()
+    except OSError:
+        return
+    hashref = re.compile(r'(/shared/|data/)[\w.-]*?[0-9a-f]{10,}\.(?:js|css|json)|-[0-9a-f]{10}\.(?:js|css|bin|json)')
+    links = re.compile(r'<a href="/appsc-pyqs\.html">All APPSC previous question papers.*?<a href="/funders\.html">Fund this project</a>', re.S)
+    def norm(fp):
+        try:
+            return links.sub('', hashref.sub('', open(fp, encoding='utf-8', errors='ignore').read()))
+        except OSError:
+            return None
+    kept = 0
+    def fix(m):
+        nonlocal kept
+        u = html.unescape(m.group(1)); d = m.group(2)
+        if u in old and old[u] != d:
+            rel = u[len(SITE_URL) + 1:]
+            rel = rel + 'index.html' if (rel == '' or rel.endswith('/')) else rel
+            a = norm(os.path.join(DIST, 'site', rel))
+            if a is not None and a == norm(os.path.join(ROOT, 'docs', rel)):
+                kept += 1
+                return f'<loc>{m.group(1)}</loc><lastmod>{old[u]}</lastmod>'
+        return m.group(0)
+    sm = re.sub(r'<loc>([^<]+)</loc><lastmod>([^<]+)</lastmod>', fix, sm)
+    open(smp, 'w', encoding='utf-8').write(sm)
+    print(f'  sitemap: kept the earlier lastmod for {kept} unchanged pages')
 
 
 def bahubali_promo(url):
