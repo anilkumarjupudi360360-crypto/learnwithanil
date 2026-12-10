@@ -1,0 +1,94 @@
+"""Short, hand-written <title>s for each exam's home page (Anil, 10 Dec 2026).
+
+Bing Webmaster Tools flagged "Title too long" (ChatGPT search leans on Bing). The exam home pages keep their long,
+detailed H1 and description; only the <title> tag is replaced here, as the last step of the build.
+Keep each title <= 65 characters, exam name first, in the words students type ("previous year question papers").
+"""
+import os
+import re
+import html
+
+EXAM_HOME_TITLES = {
+    'ap-dsc': 'AP DSC Previous Year Question Papers with Answers',
+    'ap-police-constable': 'AP Police Constable Previous Year Question Papers with Answers',
+    'ap-police-si': 'AP Police SI Previous Year Question Papers with Answers',
+    'appsc-amvi': 'APPSC AMVI Previous Year Question Papers with Answers',
+    'appsc-analyst-grade-2': 'APPSC Analyst Grade 2 Previous Year Question Papers with Answers',
+    'appsc-assistant-environmental-engineer': 'APPSC Assistant Environmental Engineer PYQs with Answers',
+    'appsc-assistant-executive-engineer': 'APPSC AEE Previous Year Question Papers with Answers',
+    'appsc-assistant-statistical-officer': 'APPSC ASO Previous Year Question Papers with Answers',
+    'appsc-endowment-officer': 'APPSC Endowment Officer Previous Year Question Papers',
+    'appsc-forest-beat-officer': 'APPSC Forest Beat Officer Previous Year Question Papers',
+    'appsc-forest-range-officer': 'APPSC FRO Previous Year Question Papers with Answers',
+    'appsc-forest-section-officer': 'APPSC Forest Section Officer Previous Year Question Papers',
+    'appsc-group-1': 'APPSC Group 1 Previous Year Question Papers with Answers',
+    'appsc-group-2': 'APPSC Group 2 Previous Year Question Papers with Answers',
+    'appsc-hostel-welfare-officer': 'APPSC Hostel Welfare Officer Previous Year Question Papers',
+    'appsc-supervisor': 'APPSC Supervisor Grade 1 Previous Year Question Papers',
+    'bpsc-cce': 'BPSC CCE Prelims Previous Year Question Papers with Answers',
+    'cg-vyapam-group-2': 'CG Vyapam Group 2 Previous Year Question Papers with Answers',
+    'ctet': 'CTET Previous Year Question Papers with Answers',
+    'dsssb': 'DSSSB Previous Year Question Papers with Answers',
+    'gsssb-cce': 'GSSSB CCE Previous Year Question Papers with Answers',
+    'jkssb-je-civil': 'JKSSB JE Civil Previous Year Question Papers with Answers',
+    'karnataka-cst': 'Karnataka CST Previous Year Questions with Answers',
+    'karnataka-fda-sda': 'KEA FDA SDA Previous Year Question Papers with Answers',
+    'karnataka-gpstr': 'Karnataka GPSTR Previous Year Question Papers with Answers',
+    'karnataka-police-constable': 'Karnataka Police Constable Previous Year Question Papers',
+    'karnataka-police-si': 'Karnataka PSI Previous Year Question Papers with Answers',
+    'kpsc-kas': 'KPSC KAS Previous Year Question Papers with Answers',
+    'meghalaya-psc': 'Meghalaya PSC Previous Year Question Papers with Answers',
+    'mppsc-state-service': 'MPPSC Previous Year Question Papers with Answers',
+    'mpsc-group-c': 'MPSC Group C Previous Year Question Papers with Answers',
+    'opsc-aso': 'OPSC ASO Previous Year Question Papers with Answers',
+    'osssc-lab-technician': 'OSSSC Lab Technician Previous Year Question Paper with Answers',
+    'rpf-constable': 'RPF Constable Previous Year Question Papers with Answers',
+    'rpf-si': 'RPF SI Previous Year Question Papers with Answers',
+    'rrb-group-d': 'RRB Group D Previous Year Question Papers with Answers',
+    'rrb-ntpc': 'RRB NTPC Previous Year Question Papers with Answers',
+    'ssc-cgl': 'SSC CGL Previous Year Question Papers with Answers',
+    'ssc-chsl': 'SSC CHSL Previous Year Question Papers with Answers',
+    'ssc-gd-constable': 'SSC GD Constable Previous Year Question Papers with Answers',
+    'ssc-mts': 'SSC MTS Previous Year Question Papers with Answers',
+    'tg-tet': 'TG TET Previous Year Question Papers with Answers',
+    'tgpsc-amvi': 'TGPSC AMVI Previous Year Question Papers with Answers',
+    'tgpsc-assistant-executive-engineer': 'TGPSC AEE Civil Previous Year Question Papers with Answers',
+    'tgpsc-group-1': 'TGPSC Group 1 Prelims Previous Year Question Papers with Answers',
+    'tgpsc-group-2': 'TGPSC Group 2 Previous Year Question Papers with Answers',
+    'tgpsc-hmwssb-manager': 'TGPSC HMWSSB Manager Previous Year Question Papers',
+    'tnpsc-group-4': 'TNPSC Group 4 Previous Year Question Papers with Answers',
+    'ts-police-asi-fpb': 'TS Police ASI FPB Previous Year Question Papers with Answers',
+    'ts-police-constable': 'TS Police Constable Previous Year Question Papers with Answers',
+    'ts-police-si': 'TS Police SI Previous Year Question Papers with Answers',
+    'ugc-net': 'UGC NET Previous Year Question Papers with Answers',
+    'ukpsc-lower-pcs': 'UKPSC Lower PCS Previous Year Question Papers with Answers',
+    'uppsc-ro-aro': 'UPPSC RO ARO Previous Year Question Papers with Answers',
+    'upsc-capf': 'UPSC CAPF AC Previous Year Question Papers with Answers',
+    'upsc-cds': 'UPSC CDS Previous Year Question Papers with Answers',
+    'upsc-epfo': 'UPSC EPFO Previous Year Question Papers with Answers',
+    'upsc-nda': 'UPSC NDA Previous Year Question Papers with Answers',
+    'upsc-prelims': 'UPSC Prelims Previous Year Question Papers with Answers',
+    'upsssc-inter-level': 'UPSSSC Inter Level Mains Previous Year Question Papers',
+    'wbpsc-ido': 'WBPSC IDO Previous Year Question Papers with Answers',
+}
+
+# Step 1 (10 Dec 2026): only these exams' home pages get the short title; the others follow after two weeks of Search Console data.
+STEP1 = ('bpsc-cce', 'karnataka-fda-sda')
+
+TITLE_RE = re.compile(r'<title>.*?</title>', re.S)
+
+
+def apply(site_dir):
+    n = 0
+    for d, t in EXAM_HOME_TITLES.items():
+        if d not in STEP1:
+            continue
+        fp = os.path.join(site_dir, d, 'index.html')
+        if not os.path.exists(fp):
+            continue
+        s = open(fp, encoding='utf-8').read()
+        s2 = TITLE_RE.sub('<title>' + html.escape(t, quote=False) + '</title>', s, count=1)
+        if s2 != s:
+            open(fp, 'w', encoding='utf-8').write(s2)
+            n += 1
+    print(f'  short titles: {n} exam home pages')

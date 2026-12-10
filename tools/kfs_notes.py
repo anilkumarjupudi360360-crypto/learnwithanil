@@ -104,7 +104,7 @@ def build(static_page, conf, dist, site_url, esc):
     body += ('<div class="kn-cta"><b>The full books</b> have every chapter with all practice MCQs and every KEA 2026 question with the official answer: '
              + ' · '.join(f'<a href="{BOOKS[k]["page"]}">{BOOKS[k]["name"]}</a>' for k in ORDER) + '.</div>')
     crumbs = [('Home', site_url + '/'), ('KEA FDA & SDA', site_url + '/karnataka-fda-sda/'), ('Free notes', lst_url)]
-    pg = static_page(2, 'KEA FDA SDA Free Notes 2026 – Karnataka History, Geography, Economy, Panchayat Raj & Computer Knowledge | Learn with Anil',
+    pg = static_page(2, 'KEA FDA SDA Free Notes 2026: Karnataka GK & Computer Knowledge',
                      f'Free chapter-wise notes for KEA FDA & SDA 2026: {len(chs)} chapters of Karnataka history, culture, geography, economy, Panchayat Raj and computer knowledge, with tables, quick revision and practice MCQs.',
                      lst_url, 'KEA FDA & SDA free notes', esc('Chapter-wise notes from the Learn with Anil FDA/SDA books, free to read.'), body, crumbs, conf)
     fp = os.path.join(dist, 'site', base + 'free', 'index.html')

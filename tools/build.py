@@ -14,6 +14,7 @@ import telegram_channels   # one Telegram channel per exam family (30 Nov 2026)
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, 'src')
 DIST = os.path.join(ROOT, 'dist')
+SHORT_TITLE_EXAMS = ('bpsc-cce', 'karnataka-fda-sda')   # short <title>s, step 1 (10 Dec 2026); see tools/short_titles.py
 SITE_URL = os.environ.get('SITE_URL', 'https://learnwithanil.in').rstrip('/')
 INSTAGRAM = 'learn_with_anil06'
 WHATSAPP = '919494792739'
@@ -12489,12 +12490,20 @@ def build_static(conf, papers, subjects, questions, subj):
             title = f'{kw} Question Paper with Answer Key{f" ({alt})" if alt and conf["board"] == "SSC" else ""}, {langs["en_l2"]} | Learn with Anil'
         else:
             title = f'{kw} Question Paper with Answers{f" ({alt})" if alt else ""} – {"Preliminary Key" if "preliminary key" in pkey else "Final Key"}, {langs["l2_en"]} | Learn with Anil'
+        if conf['id'] in SHORT_TITLE_EXAMS:
+            # short <title> (Anil, 10 Dec 2026: Bing flagged "Title too long"; key, languages and alt name stay in the description and on the page).
+            # Step 1 only for these exams; the rest follow if Search Console clicks hold for two weeks.
+            _kws = re.sub(r'\s*\([^()]*\)', '', kw).strip()
+            _tail = ' Question Paper with Answer Key' if conf['board'] in ('UPSC', 'SSC', 'RRB') and not p.get('nokey') else ' Question Paper with Answers'
+            title = kw + _tail if len(kw + _tail) <= 68 else _kws + _tail
         kdesc = ("answers from APPSC's final key" if conf['board'] == 'APPSC' else 'compiled answers' if p.get('key', '').startswith('answers compiled')
                  else pkey if p.get('nokey')
                  else f'answers from {pkey}')
         desc = (f'{kw} question paper{f" ({alt})" if alt else ""}, held {p["held"]}: all {len(qs)} questions in {langs["and"]} '
                 f'with {kdesc} and explanations. Practise it online as a quiz or a timed mock test with the ₹149 All-in-One Pass.'
                 + (f' {conf["aka_short"]}.' if conf.get('aka_short') else ''))
+        if len(desc) > 160 and conf['id'] in SHORT_TITLE_EXAMS:   # Bing: "Meta Description too long" (10 Dec 2026): keep the first sentence
+            desc = desc[:desc.index('explanations.') + len('explanations.')] if 'explanations.' in desc else desc
         subs = {}
         for q in qs: subs.setdefault(q['s'], 0); subs[q['s']] += 1
         toc = '<nav class="toc">' + ''.join(
@@ -12610,3 +12619,5 @@ def not_found_page(old_pdfs=None):
 
 if __name__ == '__main__':
     main()
+    import short_titles   # short hand-written <title> on each exam home page (Anil, 10 Dec 2026; Bing: "Title too long")
+    short_titles.apply(os.path.join(DIST, 'site'))
