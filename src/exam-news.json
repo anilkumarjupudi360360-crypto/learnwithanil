@@ -1,7 +1,55 @@
 {
   "about": "Daily exam news for the start-page pill and the 'Latest exam news' list on /exam-notifications.html. Not site updates. Refreshed every morning (scheduled task, Anil 17 Nov 2026). Newest first is not required; the build sorts by date. Fields: date (YYYY-MM-DD the news came out), tag (Notification, Admit card, Exam date, Result, Answer key, Last date, Correction window, Notice), short (pill text, under about 80 characters), text (one or two sentences for the list), url (the board's own website), via (news source used, if not the board's site), exam (site exam id, optional, for a Practise link).",
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "items": [
+    {
+      "date": "2026-12-09",
+      "tag": "Admit card",
+      "short": "CTET December 2026: admit cards out; exam on 12 and 13 December",
+      "text": "CBSE released the admit cards for the December 2026 CTET on 9 December. The offline test for Paper I and Paper II is on 12 and 13 December, so download the card from ctet.nic.in now and check your centre and shift.",
+      "url": "https://ctet.nic.in/",
+      "via": "Careers360",
+      "exam": "ctet"
+    },
+    {
+      "date": "2026-12-09",
+      "tag": "Answer key",
+      "short": "TS Police SI 2026 prelims: official key out; objections 10–12 Dec",
+      "text": "The preliminary key for the SCT SI (Civil) test held on 29 November is now on tgprb.in. Objections are accepted only online, through the candidate login with supporting documents, from 8 am on 10 December to 5 pm on 12 December.",
+      "url": "https://www.tgprb.in/",
+      "via": "NTV Telugu",
+      "exam": "ts-police-si"
+    },
+    {
+      "date": "2026-12-09",
+      "tag": "Answer key",
+      "short": "OPSC AEE (Civil): objections to questions and answers open till 21 Dec",
+      "text": "OPSC has invited objections and suggestions on the questions and answers of the Assistant Executive Engineer (Civil) exam, Advt. No. 07 of 2026-27. The online link stays open until 12 noon on 21 December.",
+      "url": "https://www.opsc.gov.in/"
+    },
+    {
+      "date": "2026-12-08",
+      "tag": "Exam date",
+      "short": "TNPSC 2027 planner out: Group I prelims 3 Oct, Group IV on 11 Dec 2027",
+      "text": "TNPSC has published its tentative exam planner for 2027. Group I prelims are set for 3 October 2027 (notification 14 July), Group IV for 11 December 2027 (notification 22 September) and Group II/IIA prelims for 8 January 2028 (notification 20 October).",
+      "url": "https://www.tnpsc.gov.in/",
+      "exam": "tnpsc-group-4"
+    },
+    {
+      "date": "2026-12-08",
+      "tag": "Answer key",
+      "short": "OSSC CGL Specialist 2025 prelims: tentative key out; objections till 11 Dec",
+      "text": "OSSC has put up the tentative answer key for the prelims of the Combined Graduate Level exam for Group-B and Group-C specialist posts (Advt. No. 5919/OSSC). Objections can be filed online until 11 December.",
+      "url": "https://www.ossc.gov.in/",
+      "via": "FreeJobAlert"
+    },
+    {
+      "date": "2026-12-08",
+      "tag": "Admit card",
+      "short": "TNPSC Combined Technical Services (interview posts): hall tickets out",
+      "text": "Hall tickets for the computer-based test of TNPSC's Combined Technical Services Examination (Interview Posts), Notification No. 08/2026, can now be downloaded from the commission's website.",
+      "url": "https://www.tnpsc.gov.in/"
+    },
     {
       "date": "2026-12-08",
       "tag": "Admit card",
@@ -556,24 +604,6 @@
       "url": "https://portal-psc.ap.gov.in/Default.aspx",
       "via": "Deccan Chronicle",
       "exam": "appsc-group-2"
-    },
-    {
-      "date": "2026-11-09",
-      "tag": "Admit card",
-      "short": "IBPS RRB PO (Officer Scale-I) prelims call letters out; exam 21-22 Nov",
-      "text": "IBPS has released the call letters for the RRB Officer Scale-I (PO) preliminary exam, to be held on 21 and 22 November 2026, on ibps.in.",
-      "url": "https://www.ibps.in/",
-      "via": "Careers360",
-      "exam": "ibps-rrb"
-    },
-    {
-      "date": "2026-11-09",
-      "tag": "Correction window",
-      "short": "TNPSC Group 4 2026: edit window 9–11 Nov; written exam on 10 Jan 2027",
-      "text": "TNPSC opened the correction window for Group 4 (Combined Civil Services Examination-IV) applications from 9 to 11 November. The written exam is scheduled for 10 January 2027, 9:30 am to 12:30 pm, and hall tickets are due about 10–14 days before it.",
-      "url": "https://www.tnpsc.gov.in/",
-      "via": "Careers360",
-      "exam": "tnpsc-group-4"
     }
   ]
 }
