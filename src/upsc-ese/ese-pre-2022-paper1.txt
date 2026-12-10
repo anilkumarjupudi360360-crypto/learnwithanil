@@ -1,0 +1,979 @@
+# UPSC Engineering Services (Preliminary) Examination 2022: Paper I, General Studies and Engineering Aptitude (Series A, booklet PKL-G-KBX), held 20 February 2022.
+# Source: the official UPSC question paper (upsc.gov.in). UPSC has not published an answer key for this paper on its website: answers worked out and checked by Learn with Anil. Explanations by Learn with Anil.
+
+Q 1 | qua | Quality Management
+Which of the following are the elements of TQM?
+1. Teamwork and Employee empowerment
+2. Feedback mechanisms
+3. Strong division of labour
+4. Result oriented management
+Select the correct answer using the code given below:
+(1) 1 and 2 only
+(2) 3 and 4 only
+(3) 2, 3 and 4 only
+(4) 1, 2, 3 and 4
+= 1
+~ Total Quality Management rests on customer focus, involvement and empowerment of every employee, teamwork across departments, continuous improvement, process thinking and fact-based decisions supported by feedback from customers and employees. So teamwork with empowerment (1) and feedback mechanisms (2) are core elements. A strong division of labour (3) is the Taylorist idea of narrow, fragmented jobs; TQM deliberately breaks down such walls and asks people to own the whole process. Result-oriented management (4) is also contrary to TQM, which is process-oriented: Deming argued that managing by results and numerical targets alone hides the causes of poor quality, and that the process must be improved so that good results follow. Hence only 1 and 2 are elements of TQM. Trap: "result oriented" sounds positive, but TQM's emphasis is on the process, not on output targets.
+
+Q 2 | qua | Quality Management
+The quality characteristics can be categorized in which of the following groupings?
+1. Sensory characteristics
+2. Structural characteristics
+3. Statistical characteristics
+4. Time oriented characteristics
+Select the correct answer using the code given below:
+(1) 1, 2, 3 and 4
+(2) 1 and 4 only
+(3) 2 and 3 only
+(4) 1, 2 and 4 only
+= 4
+~ Juran grouped quality characteristics into four families: structural (physical or technological features such as length, frequency, viscosity, strength), sensory (taste, appearance, beauty, feel), time-oriented (reliability, maintainability, durability) and ethical (courtesy, honesty of sales and service staff). Sensory, structural and time-oriented characteristics are therefore all valid groupings. "Statistical characteristics" is not a category of quality characteristic at all; statistics is the tool used to measure and control a characteristic, not a kind of characteristic. So the correct choice is 1, 2 and 4 only. Option (a) wrongly includes the statistical group, option (b) misses structural characteristics, and option (c) misses sensory and time-oriented ones while including the false statistical group. Tip: remember Juran's four as "Structural, Sensory, Time, Ethical".
+
+Q 3 | qua | Quality Management
+What are the major categories for quality costs?
+1. Prevention costs
+2. Appraisal costs
+3. Production costs
+4. Internal failure costs
+Select the correct answer using the code given below:
+(1) 1, 2 and 3 only
+(2) 1, 2 and 4 only
+(3) 3 and 4 only
+(4) 1, 2, 3 and 4
+= 2
+~ The cost of quality (PAF model) has four categories: prevention costs (training, quality planning, process design to stop defects arising), appraisal costs (inspection, testing, calibration to detect defects), internal failure costs (scrap, rework, re-inspection before the product reaches the customer) and external failure costs (warranty, returns, complaints, liability after delivery). Prevention, appraisal and internal failure costs given here all belong to the model. Ordinary production cost is the normal cost of making the product and is not a quality cost; it would be incurred even if every item were perfect. Hence 1, 2 and 4 only. Options (a), (c) and (d) all wrongly include production costs. Tip: quality costs are the costs of achieving quality (prevention, appraisal) plus the costs of not achieving it (internal and external failure).
+
+Q 4 | qua | Quality Management
+Consider the following statements regarding evaluating sampling plans:
+1. If rectifying inspection is conducted for lots rejected by the sampling plan is the average total inspection.
+2. The average number of items inspected for a series of lots in order to make a decision is the average sample number.
+3. The average quality level of a series of batches that leave the inspection station after coming in for inspection at a certain quality level is the average outgoing quality limit.
+Which of the above statements are correct?
+(1) 1 and 2 only
+(2) 2 and 3 only
+(3) 1 and 3 only
+(4) 1, 2 and 3
+= 1
+~ Sampling plans are judged by the OC curve, AOQ, AOQL, ATI and ASN. Average total inspection (ATI) is the average number of items inspected per lot when rectifying inspection is used, that is, when rejected lots are 100% screened; statement 1 describes it. Average sample number (ASN) is the average number of items inspected per lot to reach an accept or reject decision, which matters for double and sequential plans; statement 2 is correct. Statement 3 defines the average outgoing quality (AOQ): the average quality of lots leaving inspection for a given incoming quality. The average outgoing quality limit (AOQL) is a different quantity, the maximum value of the AOQ over all incoming quality levels, so statement 3 names the wrong measure. Hence 1 and 2 only. Trap: AOQ is a curve; AOQL is only its peak.
+
+Q 5 | qua | Quality Management
+Consider the following statements with reference to principal quality objectives:
+1. The organization should achieve and sustain the quantity of the product so as to continually meet the purchaser's stated or implied needs.
+2. The organization should provide confidence to its own management that the intended quality is being achieved and sustained.
+3. The organization should provide confidence to the purchaser that the intended quality is being, or will be, achieved in the delivered product.
+Which of the above statements are correct?
+(1) 1 and 2 only
+(2) 2 and 3 only
+(3) 1 and 3 only
+(4) 1, 2 and 3
+= 4
+~ ISO 9000 lists three principal quality objectives for an organization: it should achieve and sustain the quality of the product or service so as to continually meet the purchaser's stated or implied needs; it should give its own management confidence that the intended quality is being achieved and sustained; and it should give the purchaser confidence that the intended quality is being, or will be, achieved in the delivered product. Statements 2 and 3 are the second and third objectives word for word. Statement 1 is the first objective; the booklet prints "quantity", evidently a misprint for "quality", since the rest of the sentence (continually meeting the purchaser's stated or implied needs) is the standard wording of the quality objective. All three statements therefore describe the principal quality objectives, and the answer is 1, 2 and 3. Tip: the three objectives cover the product itself, the confidence of management (internal quality assurance) and the confidence of the purchaser (external quality assurance).
+
+Q 6 | qua | Quality Management
+Trial runs are recommended for which of the following reasons?
+1. Trial runs provide an opportunity to remedy the situation during the experiment.
+2. Trial runs provide a final chance to fine-tune levels of a factor.
+3. Trial runs provide a chance to make any needed changes in the experimental plan during the experiment.
+4. Trial runs can help considerably in estimating the time to complete a run, the logistical support required for level changes, and total time needed to complete an experiment.
+Select the correct answer using the code given below:
+(1) 1, 2, 3 and 4
+(2) 1 and 3 only
+(3) 2 and 4 only
+(4) 2, 3 and 4 only
+= 1
+~ In a designed experiment, a few trial (pilot) runs are carried out before the full run matrix. They reveal problems with measurement, equipment or procedure so that the situation can be remedied while the experiment is in progress (1). They give a last opportunity to adjust the chosen factor levels, for example if a level is too extreme or produces no response (2). They allow any needed changes in the experimental plan, such as run order or sample size, before resources are committed (3). They also show how long a run takes, what support is needed to change factor levels and hence how long the whole experiment will take, which helps in scheduling and budgeting (4). All four reasons are standard justifications given in design-of-experiments practice, so the answer is 1, 2, 3 and 4. Tip: in such "benefit" lists, every positive and plausible practical benefit is usually correct.
+
+Q 7 | qua | Quality Management
+Which one of the following is NOT a source of variation present in every process of construction?
+(1) The equipment
+(2) The material
+(3) The environment
+(4) The specifications
+= 4
+~ Variation in a process arises from its inputs and conditions, often summarised as man, machine, material, method, measurement and environment. In construction, the equipment (wear, setting, calibration), the materials (batch-to-batch differences in cement, aggregate, steel), the environment (temperature, humidity, wind, rain) and the workers all make the output vary from one unit to the next. The specification, however, is not a source of variation: it is the fixed requirement, with tolerances, against which the varying output is judged. It does not change during the process and does not cause the product to differ from one piece to another. Hence the specifications are the odd one out. Trap: specifications define acceptable limits of variation; they do not produce variation.
+
+Q 8 | env | Pollution & Degradation
+The international dispute about modern environmental movement began with the publication of Silent Spring by
+(1) Mary Daly
+(2) Rachel Carson
+(3) Carolyn Merchant
+(4) Maria Mies
+= 2
+~ Silent Spring (1962) was written by the American marine biologist Rachel Carson. It documented how the indiscriminate use of synthetic pesticides such as DDT accumulated in food chains, killed birds and fish and threatened human health. The book provoked fierce opposition from the chemical industry, public debate in the United States and abroad, and is widely regarded as the starting point of the modern environmental movement; it contributed to the later ban on DDT for agricultural use and to the creation of the US Environmental Protection Agency. The other names are feminist writers: Mary Daly wrote Gyn/Ecology, Carolyn Merchant wrote The Death of Nature, and Maria Mies co-wrote Ecofeminism with Vandana Shiva. Tip: "Silent Spring" refers to a spring without birdsong caused by pesticide poisoning.
+
+Q 9 | eth | Values & Responsibility
+Which one of the following is NOT a principle of CERES?
+(1) Controlled production
+(2) Energy conservation
+(3) Informing the public
+(4) Protection of the biosphere
+= 1
+~ The CERES Principles (originally the Valdez Principles, drawn up in 1989 after the Exxon Valdez oil spill) are ten commitments for corporate environmental conduct: protection of the biosphere, sustainable use of natural resources, reduction and disposal of wastes, energy conservation, risk reduction, safe products and services, environmental restoration, informing the public, management commitment, and audits and reports. Energy conservation, informing the public and protection of the biosphere are therefore all CERES principles. "Controlled production" is not one of the ten; the principles deal with how a company uses resources, handles risks and reports its impacts, not with limiting or controlling its output. Hence option (a). Tip: CERES (Coalition for Environmentally Responsible Economies) principles cover biosphere, resources, waste, energy, risk, products, restoration, public information, management and audit.
+
+Q 10 | env | Energy & Conservation
+The largest tidal range in the world is
+(1) Bay of Fundy
+(2) Ungava Bay
+(3) Bristol Channel
+(4) Turnagain Arm of Cook Inlet
+= 1
+~ The Bay of Fundy, between New Brunswick and Nova Scotia in Canada, has the highest tidal range in the world, reaching about 16 m at Minas Basin. Its length and depth make the natural oscillation period of the bay close to the 12.4-hour period of the semidiurnal tide, so the tide is amplified by resonance. Ungava Bay in northern Quebec has a range close to that of Fundy but slightly lower; the Bristol Channel (Severn estuary) in Britain has a range of about 14–15 m; and Turnagain Arm of Cook Inlet in Alaska has about 12 m with a well-known tidal bore. All three are large but smaller than Fundy. Tidal ranges matter for tidal power, whose output depends on the square of the range. Tip: in India, the Gulf of Khambhat and Gulf of Kutch have the largest ranges.
+
+Q 11 | env | Climate Change
+Kyoto Protocol operationalizes the UN framework convention on
+(1) sustainable development
+(2) renewable energy
+(3) climate change
+(4) soil erosion
+= 3
+~ The Kyoto Protocol, adopted in 1997 at COP-3 in Kyoto and in force from 2005, operationalises the United Nations Framework Convention on Climate Change (UNFCCC) of 1992. The Convention set the broad aim of stabilising greenhouse-gas concentrations; the Protocol gave it teeth by committing industrialised (Annex I) countries to binding emission-reduction targets, about 5% below 1990 levels in the first commitment period 2008–2012, and created market mechanisms: emissions trading, the Clean Development Mechanism and Joint Implementation. There is no UN framework convention on sustainable development, renewable energy or soil erosion; land degradation is covered by the separate UN Convention to Combat Desertification. Tip: Kyoto was later followed by the Paris Agreement (2015), also under the UNFCCC, which covers all countries through nationally determined contributions.
+
+Q 12 | eth | Values & Responsibility
+According to Carson, which one of the following approaches argues that nature has intrinsic value and we should protect it because of this value?
+(1) Instrumental approach
+(2) Axiological approach
+(3) Eco-critical approach
+(4) Anthropological approach
+= 2
+~ Environmental ethics distinguishes two ways of valuing nature. The instrumental approach values nature only as a means to human ends, such as resources, services or recreation, so protection is justified by human benefit. The axiological approach (from axiology, the theory of value) holds that nature has value in itself, intrinsic value, independent of its usefulness to humans, and that we should protect it because of that value. The question describes the second view, so the answer is the axiological approach. "Eco-critical" refers to a school of literary criticism that studies how texts portray nature, and "anthropological" refers to the study of human cultures; neither is the name of the intrinsic-value argument. Trap: "instrumental" is the direct opposite of intrinsic value, so it is the most tempting wrong choice.
+
+Q 13 | env | Climate Change
+The Gaia hypothesis, which suggested that the earth should be seen as a single organism, was devised by
+(1) James Lovelock
+(2) Francoise d' Eaubonne
+(3) Earnest Haeckel
+(4) Paul Ehrlich
+= 1
+~ The Gaia hypothesis was proposed by the British scientist James Lovelock in the 1970s and developed with the microbiologist Lynn Margulis. It holds that living organisms and the inorganic parts of the Earth (atmosphere, oceans, rocks) form a single self-regulating system that keeps conditions such as temperature, ocean salinity and atmospheric oxygen suitable for life, as if the planet were one organism. It is named after the Greek goddess of the Earth. Françoise d'Eaubonne coined the term "ecofeminism"; Ernst Haeckel coined the word "ecology" in 1866; Paul Ehrlich wrote The Population Bomb (1968) and the I = PAT equation. Tip: link each environmental thinker to one idea: Lovelock-Gaia, Haeckel-ecology, Carson-Silent Spring, Ehrlich-population, d'Eaubonne-ecofeminism.
+
+Q 14 | env | Energy & Conservation
+Energy used by man does NOT originate from which one of the following sources?
+(1) Radiant energy
+(2) Geothermal power
+(3) Frictional energy
+(4) Gravitational energy
+= 3
+~ All the energy that humans use comes from a few primary sources. Radiant energy from the Sun drives solar, wind, hydro, biomass and, over geological time, fossil fuels. Geothermal energy comes from the heat of the Earth's interior, produced by radioactive decay and left over from its formation. Gravitational energy of the Moon and Sun produces the tides that tidal power plants use, and gravity also gives water its potential energy in hydropower. Friction, on the other hand, is not a source: it is a dissipative process that converts useful mechanical energy into low-grade heat, which is usually a loss. No energy supply originates from friction. Hence option (c). Tip: primary sources are solar, geothermal, gravitational (tidal) and nuclear; friction only degrades energy.
+
+Q 15 | pm | Planning & Scheduling
+The term "Sacred Cow" is often used to denote a project that
+(1) a powerful, high-ranking official is advocating
+(2) facts are advocating
+(3) sound reasoning is advocating
+(4) less weaknesses are advocating
+= 1
+~ In project portfolio management, a "sacred cow" is a project that a powerful, high-ranking official, often the chief executive or a senior director, is advocating. Such a project is pushed through because of who supports it rather than because of facts, analysis or its fit with organisational strategy, and it is protected from scrutiny or cancellation. Project selection models and priority teams are recommended precisely to stop sacred cows and other political influences from distorting the portfolio. Projects backed by facts, sound reasoning or few weaknesses are simply well-justified projects, the opposite of a sacred cow. Hence option (a). Tip: the name comes from the idea of something that cannot be touched or questioned.
+
+Q 16 | pm | Cost & Contracts
+Which one of the following is NOT a condition for preferring Top-Down Time and Cost Estimates?
+(1) Strategic decision making
+(2) Cost and time important
+(3) High uncertainty
+(4) Internal, small project
+= 2
+~ Top-down estimates are rough figures derived by senior managers from analogy, ratios or experience; bottom-up estimates add up the detailed estimates of each work package. The standard comparison (Gray and Larson) prefers top-down estimates for strategic decision making, high uncertainty, internal small projects, and unstable scope. Bottom-up estimates are preferred when cost and time are important, for fixed-price contracts and when the customer wants details. When cost and time are important, an approximate top-down figure is too risky and detailed bottom-up estimates are needed. Hence "cost and time important" is not a condition for preferring top-down estimates. Tip: top-down is quick and cheap but rough; bottom-up is slow and costly but accurate.
+
+Q 17 | pm | CPM & PERT
+In Network Computation Process, which one of the following is correct for forward pass?
+(1) It starts with the first project activity(ies) and traces each path (chain of sequential activities) through the network to the last project activity(ies)
+(2) This is the longest path in the network, which will delay the project
+(3) It starts with the last project activity(ies) on the network
+(4) It starts with the last project activity(ies) and traces each path (chain of sequential activities) through the network to the first project activity(ies)
+= 1
+~ Network computation has two passes. The forward pass starts with the first project activity or activities and moves through each path to the last activity, calculating the earliest start and earliest finish times (ES, EF = ES + duration, taking the largest EF of predecessors at merge points). It gives the earliest project completion time. The backward pass starts with the last activity and moves back to the first, calculating latest finish and latest start times (taking the smallest LS of successors at burst points); options (c) and (d) describe the backward pass. Option (b) describes the critical path, the longest path whose delay delays the project, not the forward pass. Slack is found by combining both passes. Hence option (a). Tip: forward pass gives early times, backward pass gives late times.
+
+Q 18 | cur | Economy & Industry
+Consider the following statements regarding production:
+The major aspects of production that may lead to sickness are
+1. increase in the cost of production.
+2. decrease in the quantity of production.
+3. quality of product not meeting the standards/customer expectation.
+4. Producing more quantity than can be sold, leading to accumulation of stock.
+Which of the above statements are correct?
+(1) 1 and 2 only
+(2) 1, 2, 3 and 4
+(3) 2 and 3 only
+(4) 1, 3 and 4 only
+= 2
+~ An industrial unit becomes sick when it cannot generate enough surplus to meet its obligations, and production problems are among the main internal causes. Rising cost of production (from poor technology, wastage, high input or labour costs) squeezes margins (1). Falling output, caused by breakdowns, power or material shortages or labour trouble, leaves fixed costs spread over fewer units (2). Products that fail to meet standards or customer expectations lose market share and attract rejections (3). Overproduction beyond what can be sold locks working capital in unsold stock, raising interest and storage costs and causing a cash crunch (4). All four are recognised production aspects leading to sickness, so the answer is 1, 2, 3 and 4. Tip: sickness causes are usually grouped as production, marketing, finance and management factors.
+
+Q 19 | pm | Planning & Scheduling
+Which one of the following projects are those which are to be completed within a stipulated time, even at the cost of ending up with a higher project cost?
+(1) Normal projects
+(2) Business projects
+(3) Crash projects
+(4) Research projects
+= 3
+~ Projects are often classified by how time and cost are traded off. In a normal project, adequate time is allowed for each phase, and the aim is to finish at minimum cost without extra resources. A crash project must be completed within a stipulated, usually short, time, and extra cost is accepted for this: overtime, additional crews and equipment, and parallel working are used to compress the schedule. Disaster relief, defence and time-bound commercial launches are typical examples. "Business projects" and "research projects" are classifications by purpose, not by the time-cost priority described in the question. Hence crash projects. Tip: crashing an activity means reducing its duration by spending more; a crash project applies this to the whole project.
+
+Q 20 | cur | Economy & Industry
+Which one of the following policies is concerned with changing the supply of money stock and the rate of interest, for the purpose of stabilizing the economy at full potential output level?
+(1) Commercial policy
+(2) Fiscal policy
+(3) Monetary policy
+(4) Social policy
+= 3
+~ Monetary policy is the use by the central bank, in India the Reserve Bank of India, of tools that change the money supply and interest rates, such as the policy repo rate, cash reserve ratio, statutory liquidity ratio and open market operations. Its purpose is to keep prices stable while supporting growth, keeping the economy close to its full potential output. Fiscal policy instead uses government spending and taxation decided by the government through the budget. Commercial (trade) policy deals with exports, imports, tariffs and quotas, and social policy deals with welfare, health and education. Since the question refers to money stock and the rate of interest, the answer is monetary policy. Tip: money and interest rates means monetary; taxes and spending means fiscal.
+
+Q 21 | ms | Structure & Properties
+Which one of the following is NOT a classification of microscopic diffusion?
+(1) Inter-diffusion
+(2) Vacancy diffusion
+(3) Surface diffusion
+(4) Lattice diffusion
+= 1
+~ At the microscopic (atomic) level, diffusion is classified by the mechanism of atomic movement and by the path taken. By mechanism, atoms move by vacancy diffusion (jumping into a neighbouring vacant site) or by interstitial diffusion (small atoms moving between lattice sites). By path, diffusion occurs through the bulk crystal (lattice or volume diffusion), along grain boundaries, or along free surfaces (surface diffusion), with activation energy decreasing in that order. Inter-diffusion, by contrast, is a macroscopic description: it is the net mixing of two different metals placed in contact, observed as concentration profiles changing with time and described by Fick's laws, as in a Cu-Ni diffusion couple. It describes the overall result rather than an atomic mechanism or path. Hence inter-diffusion is not a microscopic classification. Tip: microscopic means how and where individual atoms jump.
+
+Q 22 | ms | Polymers, Ceramics & Composites
+Many bulk polymers that are crystallized from a melt, are semi crystalline and form which one of the following structures?
+(1) Spherolite structure
+(2) Spherelite structure
+(3) Spherulite structure
+(4) Spherilite structure
+= 3
+~ When a bulk polymer crystallises from the melt, it does not form a single crystal. Chain-folded crystalline lamellae, about 10 nm thick, grow outward radially from a central nucleus, with amorphous material between the lamellae. The resulting roughly spherical aggregate is called a spherulite, and the material is semicrystalline. Polyethylene, polypropylene and nylon show spherulites, which under polarised light display a Maltese-cross pattern. Spherulites are the polymer counterpart of grains in polycrystalline metals and ceramics, and their size affects toughness and transparency. The other options are misspellings of the same word, so the question tests correct spelling: "spherulite". Tip: remember "spherul-" as in "spherule", a small sphere.
+
+Q 23 | ms | Structure & Properties
+'Positive and negative ions by virtue of their net electrical charge, attract one another', these attractive bonding forces are
+(1) Coulombic
+(2) Magnetic
+(3) Electromagnetic
+(4) Non-magnetic
+= 1
+~ In ionic bonding, a metal atom gives up its valence electrons to a non-metal atom, producing positive and negative ions. These oppositely charged ions attract each other because of their net electrical charges, and the attractive force follows Coulomb's law: it is proportional to the product of the charges and inversely proportional to the square of the distance between them. Such forces are therefore called Coulombic forces, and the attractive energy varies as −A/r. Equilibrium spacing is reached where this attraction is balanced by the short-range repulsion of overlapping electron clouds. Ionic bonds are non-directional, which is why NaCl and MgO have high melting points and are hard and brittle. The forces are not magnetic, and "electromagnetic" or "non-magnetic" do not name the bond force. Hence Coulombic.
+
+Q 24 | ms | Structure & Properties
+The process by which plastic deformation is produced by dislocation motion is termed as
+(1) Plane slit
+(2) Seepage
+(3) Slip
+(4) Twinning
+= 3
+~ Plastic deformation of crystalline metals occurs mainly by the movement of dislocations. When an applied shear stress resolved on a slip plane reaches the critical resolved shear stress, dislocations glide along that plane, and one part of the crystal moves relative to the other by whole atomic spacings. This process is called slip, and the plane and direction involved (usually the most densely packed) form the slip system; FCC metals have 12 such systems. Twinning is a different deformation mechanism in which a region of the crystal shears into a mirror-image orientation; it does not need dislocation glide in the same way and is important in HCP metals and at low temperatures. "Seepage" is fluid flow through soil, and "plane slit" is not a term in materials science. Hence slip.
+
+Q 25 | ms | Polymers, Ceramics & Composites
+Stereoisomerism denotes the situation in which atoms are linked together
+(1) in the different order and also differ in their spatial arrangement
+(2) in the different order but same in their spatial arrangement
+(3) in the same order (head-to-tail) but differ in their spatial arrangement
+(4) in the same order (head-to-tail) and also same in their spatial arrangement
+= 3
+~ In polymers, isomerism means that molecules with the same composition have different structures. Stereoisomerism is the case where the atoms are linked together in the same order, head-to-tail, along the chain, but differ in their spatial arrangement. For a vinyl polymer with a side group R, the arrangement is isotactic when all R groups lie on the same side of the chain, syndiotactic when they alternate sides, and atactic when they are placed at random. These forms have the same bonding sequence but different tacticity, which strongly affects crystallinity; isotactic polypropylene crystallises, while atactic polypropylene does not. Linking in a different order is structural (constitutional) isomerism, so options (a) and (b) are wrong, and option (d) would describe identical molecules. Hence option (c).
+
+Q 26 | ms | Polymers, Ceramics & Composites
+Some of the complex thermoplastic chains become so stiff that they act as rigid rods, even when heated above the melting point. These materials are
+(1) Solid crystalline polymers
+(2) Semi solid crystalline polymers
+(3) Liquid crystalline polymers
+(4) Copolymers
+= 3
+~ Liquid crystal polymers (LCPs) have long, stiff, rod-like molecules, usually built from aromatic rings in the main chain. Because the chains are so rigid, they remain aligned and ordered even in the melt, above the melting point, instead of coiling randomly as ordinary thermoplastics do. This intermediate state between a crystalline solid and an isotropic liquid is the liquid crystalline state. On moulding, the aligned rods give very high strength and stiffness in the flow direction, excellent dimensional stability and low thermal expansion; aramid (Kevlar) fibres and Vectra are examples, used in electronics connectors and fibres. Solid or semicrystalline polymers lose their order on melting, and a copolymer is defined by having two kinds of repeat unit, not by chain stiffness. Hence liquid crystalline polymers.
+
+Q 27 | ict | Computer Networks
+Which one of the following are the well-known routing attacks on IoT?
+(1) Clone Id and Sybil attacks
+(2) Selective-reversing attacks
+(3) Packet reversing attacks
+(4) Frame selective wired attacks
+= 1
+~ IoT networks of low-power devices, often using routing protocols such as RPL, are vulnerable to well-known routing attacks. In a Sybil attack, one malicious node presents many fake identities to the network, gaining a disproportionate influence on routing and voting. In a Clone ID attack, an attacker copies the identity of a legitimate node onto other devices so that traffic intended for it can be captured. Other standard routing attacks are sinkhole, selective forwarding, wormhole, blackhole and hello-flood attacks. The other options are invented names: the real attack is "selective forwarding", in which a node drops some packets, not "selective-reversing"; there is no standard "packet reversing" or "frame selective wired" attack. Hence Clone ID and Sybil attacks. Trap: option (b) imitates the genuine "selective forwarding" attack.
+
+Q 28 | ict | Computer Networks
+Which one of the following layers in the OSI reference model is concerned with transmission of unstructured bit stream over physical medium; deals with the mechanical, electrical, functional, and procedural characteristics to access the physical medium?
+(1) Transport layer
+(2) Network layer
+(3) Data link layer
+(4) Physical layer
+= 4
+~ The physical layer, layer 1 of the OSI model, transmits a raw, unstructured stream of bits over the physical medium. It specifies the mechanical characteristics (connectors, pins, cables), electrical characteristics (voltage levels, signal timing), functional characteristics (what each circuit or pin does) and procedural characteristics (the sequence of events to send bits). Examples include RS-232, Ethernet physical signalling and fibre optic transceivers. The data link layer (layer 2) organises bits into frames and provides error detection and media access control; the network layer (layer 3) handles logical addressing and routing of packets; the transport layer (layer 4) provides end-to-end reliable delivery, segmentation and flow control. The words "unstructured bit stream" and "mechanical, electrical, functional and procedural" point directly to the physical layer.
+
+Q 29 | ict | Computing & Software
+Which one of the following systems is used when there are rigid time requirements on the operation of a processor or the flow of data, and thus is often used as a control device in a dedicated application?
+(1) A real-time system
+(2) A distributed system
+(3) A parallel system
+(4) A serial system
+= 1
+~ A real-time system has well-defined, fixed time constraints: processing must be completed within a stated deadline, or the system fails. It is therefore used where there are rigid time requirements on the operation of a processor or the flow of data, and it often serves as a control device in a dedicated application, such as industrial process control, anti-lock braking, medical imaging, flight control and weapon systems. Hard real-time systems guarantee that critical tasks finish on time; soft real-time systems give critical tasks priority. A distributed system spreads computation across networked computers, and a parallel (multiprocessor) system uses several processors to increase throughput; neither is defined by deadlines. "Serial system" is not a standard operating-system category. This definition is the classic textbook description of a real-time system.
+
+Q 30 | ict | Computer Networks
+Which one of the following servers is a tool that allows an information provider to prepare indexes of unstructured documents, and allows users to search these indexes with natural language questions?
+(1) Name server
+(2) Terminal server
+(3) Wide area information server
+(4) File server
+= 3
+~ WAIS (Wide Area Information Server) was an early Internet client-server text search system, developed around 1990 by Thinking Machines, Apple and Dow Jones. An information provider used WAIS to build full-text indexes of unstructured documents, and users could search these indexes over the network with natural-language questions, receiving results ranked by relevance. It was based on the Z39.50 standard and was later replaced by web search engines. A name server translates domain names to IP addresses (DNS); a terminal server connects terminals or remote users to a network or host; a file server stores and shares files. None of these indexes documents for natural-language search. Hence the wide area information server.
+
+Q 31 | ict | Computer Networks
+Which one of the following protocols is designed to provide privacy between two communicating applications viz a client and a server?
+(1) Data link layer protocol
+(2) Physical layer protocol
+(3) Secure socket layer protocol
+(4) Session layer protocol
+= 3
+~ Secure Sockets Layer (SSL), developed by Netscape and succeeded by Transport Layer Security (TLS), is designed to provide privacy and data integrity between two communicating applications, typically a client such as a web browser and a server. It sits between the transport layer (TCP) and the application layer. A handshake authenticates the server (and optionally the client) with certificates and agrees session keys using public-key cryptography; the data is then encrypted with symmetric ciphers and protected by message authentication codes. HTTPS is HTTP running over SSL/TLS. Data link and physical layer protocols deal with frames and bits on a link, not application-to-application privacy, and a session layer protocol manages dialogues and synchronisation, not encryption. Hence SSL.
+
+Q 32 | ict | Technology-based Education
+Which one of the following is an advantage of branched or Intrinsic programming type or style in ICT based teaching and learning process?
+(1) Large frames reduce the time of learning
+(2) There is a possibility of guess-work
+(3) It is very expensive to provide so many audio-visual aids
+(4) Revise/redesign at frequent intervals is difficult and expensive
+= 1
+~ Programmed instruction has two main styles. Linear programming (Skinner) uses very small frames that every learner works through in the same order. Branched or intrinsic programming (Crowder) presents larger frames of information followed by a multiple-choice question; the learner's answer decides the next frame, so correct answers lead ahead while wrong ones lead to remedial frames. Because frames are larger and able learners skip remedial material, the time of learning is reduced, which is its main advantage. The other options are disadvantages of branched programming: multiple-choice responses allow guess-work, preparing many branches with audio-visual aids is costly, and revising or redesigning such a complex programme is difficult and expensive. Hence option (a). Trap: the question asks for an advantage while three options are its known drawbacks.
+
+Q 33 | ict | Technology-based Education
+Which one of the following learnings is a teaching approach that engages students in sustained, collaborative real-world investigations?
+(1) Project-based learning
+(2) Cooperative learning
+(3) Collaborative learning
+(4) Outcome based learning
+= 1
+~ Project-based learning (PBL) is a teaching approach in which students work over an extended period, often weeks, on a complex, real-world question or problem, investigate it collaboratively and produce a public product or solution. The keywords "sustained", "collaborative" and "real-world investigations" together describe it. Cooperative learning organises students into small structured groups for a task, with defined roles and individual accountability, but does not require sustained real-world investigation. Collaborative learning is a broad term for learners working together to construct knowledge. Outcome-based learning designs curriculum and assessment around stated learning outcomes, not around a particular activity. Tip: project-based learning includes collaboration, but its distinguishing feature is the sustained inquiry into an authentic problem.
+
+Q 34 | ict | Computer Networks
+Which one of the following schemes is used for radio stations within the same region, where each radio station has its own frequency?
+(1) Space division multiplexing
+(2) Frequency division multiplexing
+(3) Time division multiplexing
+(4) Code division multiplexing
+= 2
+~ In frequency division multiplexing (FDM), the available bandwidth of a medium is divided into separate frequency bands, and each signal is modulated onto its own carrier frequency within its band, with guard bands between channels. All signals are transmitted at the same time. Radio broadcasting in a region works exactly this way: each AM or FM station is assigned its own carrier frequency, and a receiver selects a station by tuning to that frequency. Space division multiplexing reuses the same frequency in different areas or uses separate physical paths; time division multiplexing gives each user the whole bandwidth for a short time slot in turn; code division multiplexing lets all users share the same band at once using different spreading codes. Hence FDM.
+
+Q 35 | ict | Computer Networks
+The AES key expansion algorithm takes as input a 4-word (16-byte) key and produces a linear array of
+(1) 50 words (200 bytes)
+(2) 44 words (176 bytes)
+(3) 40 words (160 bytes)
+(4) 35 words (140 bytes)
+= 2
+~ AES-128 uses a 128-bit (4-word, 16-byte) cipher key and 10 rounds. Each round, and the initial AddRoundKey step before the first round, needs one 128-bit round key of 4 words. The number of round keys is therefore 10 + 1 = 11, and the key expansion must produce 11 × 4 = 44 words. Each word is 4 bytes, so the expanded key is 44 × 4 = 176 bytes. The first 4 words are the original key; each later word is formed by XORing the previous word with the word four positions back, with the RotWord, SubWord and round-constant step applied every fourth word. The other options do not equal (rounds + 1) × 4 words. Tip: for AES-192 (12 rounds) the schedule is 52 words, and for AES-256 (14 rounds) it is 60 words.
+
+Q 36 | eth | Professional Ethics
+Consider the following statements regarding engineers as responsible experimenters:
+1. It includes a conscientious commitment to live by moral values.
+2. It can be accountable for the results of the project.
+3. It restricts free-personal involvement in all steps of the project or product development.
+4. It includes constant awareness of the progress of the experiment and readiness to monitor the side effects, if any.
+Which of the above statements are correct?
+(1) 1 and 2 only
+(2) 3 and 4 only
+(3) 1, 2 and 4 only
+(4) 1, 2, 3 and 4
+= 3
+~ Martin and Schinzinger view engineering as social experimentation and describe the responsible experimenter by four features: a primary obligation to protect the safety of human subjects and respect their right of consent; constant awareness of the experimental nature of the project, forecasting its possible side effects and monitoring them; autonomous, personal involvement in all steps of the project; and accountability for the results. They also stress a conscientious commitment to live by moral values. Statements 1, 2 and 4 match these features. Statement 3 is the reverse of what is required: the responsible engineer exercises free, personal involvement in every step, rather than restricting it. Hence 1, 2 and 4 only. Trap: watch for a single negating verb ("restricts") inside a familiar list.
+
+Q 37 | eth | Values & Responsibility
+Which one of the following is NOT included in Nussbaum's basic human functional capabilities?
+(1) Being able to live a human life of normal length
+(2) Being able to use senses, imagine, think, and reason
+(3) Being able to laugh, play, and enjoy recreational activities
+(4) Being able to earn livelihood and live peacefully
+= 4
+~ Martha Nussbaum's capabilities approach lists ten central human functional capabilities: life (living a human life of normal length); bodily health; bodily integrity; senses, imagination and thought (using the senses, imagining, thinking and reasoning); emotions; practical reason; affiliation; other species; play (being able to laugh, play and enjoy recreational activities); and control over one's environment, both political and material. Options (a), (b) and (c) are taken directly from the life, senses-imagination-thought and play capabilities. "Being able to earn livelihood and live peacefully" is not one of the listed capabilities; material control over one's environment refers to holding property and seeking employment on an equal basis, but the list does not contain this wording. Hence option (d). Tip: Nussbaum's list starts with life and ends with control over one's environment.
+
+Q 38 | eth | Professional Ethics
+Which one of the following is NOT a type of virtue for responsible professionalism
+(1) Public-spirited virtue
+(2) Teamwork virtue
+(3) Self-realization virtue
+(4) Self-direction virtue
+= 3
+~ Martin and Schinzinger group the virtues of responsible professionalism into four types. Public-spirited virtues focus on the good of clients and the public, such as non-maleficence and beneficence. Proficiency virtues concern mastery of technical skills, such as competence and diligence. Teamwork virtues enable professionals to work with others, such as collegiality, loyalty and respect for authority. Self-direction (self-governance) virtues are needed to act on one's own moral understanding, such as courage, integrity, honesty and self-respect. Self-realization is not one of these categories; it belongs to discussions of personal fulfilment and self-realization ethics, not to the classification of professional virtues. Hence option (c). Tip: remember the four as "public, proficiency, team, self-direction".
+
+Q 39 | eth | Professional Ethics
+Which one of the following is NOT Davis' eight moral tests?
+(1) Harm test
+(2) Acceptability test
+(3) Virtue test
+(4) Professional test
+= 2
+~ Michael Davis proposed a seven-step guide for ethical decision making in which the proposed action is checked against eight tests: the harm test (does it do less harm than the alternatives?), the publicity test (would I want it published in the newspaper?), the defensibility test (could I defend it before a committee of peers?), the reversibility test (would I accept it if I were the one affected?), the virtue test (what would I become if I did this often?), the professional test (what would my professional body's ethics committee say?), the colleague test (what do my colleagues say?) and the organization test (what does the organisation's legal or ethics office say?). There is no "acceptability test" in Davis's list. Hence option (b). Tip: the eight tests are harm, publicity, defensibility, reversibility, virtue, professional, colleague and organization.
+
+Q 40 | eth | Values & Responsibility
+Arrange the following in hierarchical order as suggested by Carroll in the four-part model of corporate social responsibility?
+1. Economic
+2. Philanthropic
+3. Legal
+4. Ethical
+Select the correct answer using the code given below:
+(1) 2, 4, 3, 1
+(2) 4, 3, 1, 2
+(3) 2, 1, 3, 4
+(4) 1, 3, 4, 2
+= 4
+~ Archie Carroll's four-part model of corporate social responsibility (1979, drawn as a pyramid in 1991) orders a firm's responsibilities from the base upward. Economic responsibilities form the foundation: a business must be profitable to survive and serve society. Next come legal responsibilities, obeying the law, which is society's codification of acceptable conduct. Above them are ethical responsibilities, doing what is right, just and fair beyond legal requirements. At the top are philanthropic responsibilities, voluntary contributions to the community, which are desired but not required. The hierarchy is therefore Economic, Legal, Ethical, Philanthropic, that is 1, 3, 4, 2. Option (a) gives the same layers read from the top down, which is not the order in which Carroll arranges them; options (b) and (c) mix the layers. Tip: "be profitable, obey the law, be ethical, be a good corporate citizen".
+
+Q 41 | eth | Professional Ethics
+The Engineers for a Sustainable World (ESW) meant for using the professional talents to create a more sustainable world was founded in
+(1) 1999
+(2) 2000
+(3) 2001
+(4) 2002
+= 3
+~ Engineers for a Sustainable World (ESW) was founded in 2001 at Cornell University in Ithaca, New York. It began as Engineers Without Frontiers USA and took its present name in March 2004, after a dispute over the similarity of its name with Engineers Without Borders USA and to widen its focus to sustainability. ESW is a non-profit network of student and professional chapters that design and carry out sustainability projects (energy, water, food, the built environment) and run education outreach, so that engineers use their professional talents to build a more sustainable world. Engineering ethics texts cite it, with Engineers Without Borders, as an example of engineers accepting responsibility for the environment and for development. The years 1999, 2000 and 2002 are distractors close to the founding year; 2002 is a common error because some early reports date the group from its first full year of activity. Hence 2001.
+
+Q 42 | eth | Values & Responsibility
+Which one of the following is NOT covered under the International Labour Organization declaration on fundamental principles and rights at work (1998)?
+(1) Freedom of association and the right to collective bargaining
+(2) The elimination of forced and compulsory labour
+(3) The abolition of child labour
+(4) The global compact on migration
+= 4
+~ The ILO Declaration on Fundamental Principles and Rights at Work, adopted in 1998, commits all member states, whether or not they have ratified the related conventions, to respect four categories of principles: freedom of association and the effective recognition of the right to collective bargaining; the elimination of all forms of forced or compulsory labour; the effective abolition of child labour; and the elimination of discrimination in respect of employment and occupation. A fifth principle, a safe and healthy working environment, was added in 2022, after this exam. The Global Compact for Safe, Orderly and Regular Migration is a separate, non-binding UN agreement adopted in Marrakech in 2018; it is not part of the ILO declaration. Hence option (d).
+
+Q 43 | eth | Professional Ethics
+Which one of the following does NOT come under business ethics?
+(1) Avoid breaking the law
+(2) Avoid actions that are bad for one's image
+(3) Avoid action
+(4) Avoid conflict
+= 4
+~ In engineering ethics texts written from an industrial perspective, business ethics is described as being mainly concerned with three things: avoiding breaking the criminal law in work-related activity, avoiding action that could result in civil lawsuits against the company, and avoiding actions that are bad for the company's image. Options (a), (b) and (c) are shortened forms of these three concerns, with (c) standing for avoiding action that leads to legal suits. Avoiding conflict is not one of these concerns: business decisions often involve disagreement and conflicting interests, and ethics requires handling them honestly rather than simply avoiding them. Hence option (d). Tip: the three classic concerns of business ethics are law, lawsuits and image.
+
+Q 44 | eth | Values & Responsibility
+Which one of the following principles refers to whom may be affected by the actions of the company that affect health, safety, or the environment and refrain from taking reprisals against employees who report dangerous incidents to management or appropriate authorities?
+(1) Safe product and service
+(2) Informing the public
+(3) Environmental restoration
+(4) Risk reduction
+= 2
+~ Under the CERES Principles, the "Informing the Public" principle commits a company to inform, in a timely manner, everyone who may be affected by conditions caused by the company that might endanger health, safety or the environment. It also commits the company to regularly seek advice and counsel through dialogue with affected communities, and not to take any action against employees who report dangerous incidents or conditions to management or to appropriate authorities. The question paraphrases exactly this principle. "Safe products and services" concerns reducing harmful products and informing customers of their impacts; "environmental restoration" concerns correcting damage the company has caused; "risk reduction" concerns minimising environmental, health and safety risks through safe technologies and emergency preparedness. Hence option (b). Tip: whistle-blower protection belongs to the informing-the-public principle.
+
+Q 45 | cur | Science & Technology
+The Defence Research and Development Organization (DRDO) has successfully test-fired medium-range subsonic cruise missile Nirbhay from the Integrated Test Range (ITR) at
+(1) Chandipur, Odisha
+(2) Cuddalore, Tamil Nadu
+(3) Nellore, Andhra Pradesh
+(4) Digha, West Bengal
+= 1
+~ Nirbhay is India's indigenous long-range subsonic cruise missile developed by DRDO's Aeronautical Development Establishment, Bengaluru, with a range of about 1,000 km. It can fly at very low altitudes, follow terrain and loiter, and its test flights, including the successful one in 2021, were conducted from the Integrated Test Range (ITR) at Chandipur on the Odisha coast, with radars and telemetry stations tracking the flight. Chandipur in Balasore district, together with Dr A.P.J. Abdul Kalam Island (Wheeler Island), is DRDO's main missile test facility on the east coast. Cuddalore, Nellore and Digha do not host the ITR; Sriharikota in Nellore district is ISRO's launch centre, not a DRDO missile range. Hence Chandipur, Odisha.
+
+Q 46 | cur | National Development
+Which one of the following is NOT correct regarding the Khel Ratna Award?
+(1) The award was inaugurated in 1991-92
+(2) The award comprises a medallion, a certificate, and a cash prize of ₹15 lakh
+(3) The first recipient of the Khel Ratna was chess legend, Viswanathan Anand
+(4) The award renamed as Major Dhyan Chand Khel Ratna Award
+= 2
+~ The Khel Ratna, India's highest sporting honour, was instituted in 1991–92, and the first award went to chess grandmaster Viswanathan Anand. In August 2021 the Government renamed it from the Rajiv Gandhi Khel Ratna to the Major Dhyan Chand Khel Ratna Award, after the hockey legend. The award consists of a medallion, a certificate and a cash prize; the cash prize was raised from ₹7.5 lakh to ₹25 lakh in 2020. So the statement that the cash prize is ₹15 lakh is not correct, while options (a), (c) and (d) are correct. Hence option (b). Tip: for "NOT correct" questions, check the numbers in each option; changed figures are a common trap.
+
+Q 47 | cur | Economy & Industry
+How many Indian companies have found a place in 2021 Fortune's Global 500 list?
+(1) Three
+(2) Five
+(3) Seven
+(4) Nine
+= 3
+~ The Fortune Global 500 list for 2021, which ranks companies by revenue for the financial year ending on or before 31 March 2021, included seven Indian companies. Reliance Industries was the highest-ranked Indian company (at 155), followed by State Bank of India, Indian Oil Corporation, Oil and Natural Gas Corporation, Rajesh Exports, Tata Motors and Bharat Petroleum Corporation. The 2021 list was topped by Walmart, followed by State Grid and Amazon. The number of Indian companies fell from nine in the 2020 list, because some state-owned firms dropped out as revenues declined during the pandemic. Hence seven. Trap: nine was the figure for the previous year.
+
+Q 48 | cur | Economy & Industry
+Which one of the following is NOT important initiatives under EASE 4·0?
+(1) Smart lending for aspiring India
+(2) New age 24×7 banking with resilient technology
+(3) Collaborative banking for synergistic outcomes
+(4) Parameters of FI-Index
+= 4
+~ EASE (Enhanced Access and Service Excellence) is the public sector bank reform agenda prepared by the Ministry of Finance with the Indian Banks' Association. EASE 4.0, launched for 2021–22, focused on customer-centric digital banking with themes such as tech-enabled, simplified and collaborative banking: smart lending for aspiring India, new-age 24×7 banking with resilient technology, collaborative banking for synergistic outcomes, tech-enabled ease of banking, institutionalising prudent banking, and governance and outcome-centric HR. Options (a), (b) and (c) are among these themes. The FI-Index (Financial Inclusion Index) is an index published by the Reserve Bank of India to measure the extent of financial inclusion; its parameters (access, usage and quality) are not an EASE 4.0 initiative. Hence option (d).
+
+Q 49 | cur | Schemes & Policies
+Which one of the following statements is NOT correct regarding the Pension Fund Regulatory and Development Authority (PFRDA)?
+(1) It has increased the entry age for the National Pension System (NPS) from 60 years to 65 years
+(2) Earlier the eligible age to invest in NPS was 18-65 years which has now been revised to 18-70 years
+(3) As per the revised norms, any Indian Citizen, resident or non-resident and Overseas Citizen of India (OCI) between the age of 65-70 years can join NPS
+(4) Subscribers can continue or defer their NPS Account up to the age of 75 years
+= 1
+~ In August 2021 the PFRDA raised the maximum entry age for the National Pension System from 65 years to 70 years. The eligible age band was therefore revised from 18–65 years to 18–70 years, and any Indian citizen, resident or non-resident, and Overseas Citizen of India aged 65 to 70 can now join NPS. Those joining after 65 can continue or defer their NPS account up to the age of 75. Statements (b), (c) and (d) correctly describe these changes. Statement (a) wrongly says the entry age was increased from 60 to 65 years; the old upper limit was already 65 and the new limit is 70. Hence option (a). Tip: remember 70 to join and 75 to continue under the 2021 norms.
+
+Q 50 | cur | International
+World's largest star sapphire cluster has been found in
+(1) Rajkot, India
+(2) Ratnapura, Srilanka
+(3) Pretoria, South Africa
+(4) Brisbane, Australia
+= 2
+~ In 2021 a huge natural cluster of star sapphires weighing about 510 kg (around 2.5 million carats) was found in Ratnapura, Sri Lanka, by a man digging a well in his backyard. It was described as the world's largest star sapphire cluster and was named "Serendipity Sapphire", later also called "Queen of Asia", with an estimated value of up to about 100 million US dollars. Ratnapura, whose name means "city of gems" in Sinhala, is Sri Lanka's centre of gem mining and is famous for sapphires, rubies and cat's eyes. Rajkot, Pretoria and Brisbane are not associated with this find; Pretoria is associated with the Cullinan diamond mine. Hence Ratnapura, Sri Lanka.
+
+Q 51 | cur | International
+Consider the following statements regarding Cybersecurity Multi-Donor Trust Fund:
+1. The World Bank has launched a new 'Cybersecurity Multi-Donor Trust Fund', to better roll out cybersecurity development agenda in a systematic manner.
+2. The new fund has been developed as an associated trust fund under the broader Digital Development Partnership (DDP) umbrella program.
+3. World Bank has partnered with four countries, namely Estonia, Japan, Germany, and the Netherlands, to launch the fund.
+Which of the above statements are correct?
+(1) 1 and 2 only
+(2) 2 and 3 only
+(3) 1 and 3 only
+(4) 1, 2 and 3
+= 4
+~ In August 2021 the World Bank announced a new Cybersecurity Multi-Donor Trust Fund to roll out its cybersecurity development agenda in a more systematic and scaled-up way, helping developing countries build cyber resilience as they digitise (statement 1). The fund was set up as an associated trust fund under the broader Digital Development Partnership (DDP), the World Bank's umbrella programme for digital development (statement 2). It was launched with the support of four countries: Estonia, Japan, Germany and the Netherlands (statement 3). All three statements correctly describe the fund, so the answer is 1, 2 and 3. Tip: for current-affairs statement questions, the facts in each statement usually come straight from the official press release.
+
+Q 52 | cur | Science & Technology
+Consider the following statements regarding Hydrogen Breakthrough Ironmaking Technology:
+1. Swedish green steel venture HYBRIT, which had made the 'world's first' customer delivery of steel produced with using coal.
+2. The steel was made using Hydrogen Breakthrough Ironmaking Technology, which uses 100% fossil-free hydrogen instead of coal and coke.
+3. The venture has started delivering the fossil-free steel to the Volvo Group as part of its trial run.
+Which of the above statements is/are correct?
+(1) 1 only
+(2) 2 and 3 only
+(3) 1 and 3 only
+(4) 2 only
+= 2
+~ HYBRIT (Hydrogen Breakthrough Ironmaking Technology) is a Swedish joint venture of the steelmaker SSAB, the iron ore miner LKAB and the power company Vattenfall. In August 2021 it made the world's first customer delivery of steel produced without using coal. In the HYBRIT process, iron ore pellets are reduced with hydrogen produced by electrolysis using fossil-free electricity, instead of using coal and coke in a blast furnace; the by-product is water rather than CO₂ (statement 2). The first fossil-free steel was delivered to the Volvo Group for trial use in vehicles (statement 3). Statement 1 is wrong because it says the steel was produced using coal, which is the opposite of the venture's purpose. Hence 2 and 3 only.
+
+Q 53 | cur | Science & Technology
+US-based Ohmium International has started India's first green hydrogen electrolyzer manufacturing unit at
+(1) Pune, Maharashtra
+(2) Hyderabad, Telangana
+(3) Bengaluru, Karnataka
+(4) Noida, Uttar Pradesh
+= 3
+~ In 2021 the US-based company Ohmium International opened India's first green hydrogen electrolyser gigafactory in Bengaluru, Karnataka, with an initial capacity of about 500 MW per year and plans to expand it. Ohmium makes modular proton exchange membrane (PEM) electrolysers, which split water into hydrogen and oxygen using electricity; when that electricity comes from renewable sources such as solar or wind, the hydrogen is called "green hydrogen". Domestic manufacture of electrolysers supports India's National Hydrogen Mission, launched in 2021, which aims to make India a hub for green hydrogen production and export. Pune, Hyderabad and Noida were not the location of this plant. Hence Bengaluru, Karnataka.
+
+Q 54 | cur | Schemes & Policies
+Which one of the following ministries has repealed the Unmanned Aircraft Systems (UAS) Rules, 2021 and replaced the same with the liberalized Drone Rules, 2021?
+(1) Ministry of Home Affairs
+(2) Ministry of Defence
+(3) Ministry of Science and Technology
+(4) Ministry of Civil Aviation
+= 4
+~ Drones are regulated as aircraft under the Aircraft Act, 1934, which is administered by the Ministry of Civil Aviation through the Directorate General of Civil Aviation (DGCA). In August 2021 the Ministry of Civil Aviation repealed the Unmanned Aircraft Systems (UAS) Rules, 2021, issued only in March 2021, and replaced them with the liberalised Drone Rules, 2021. The new rules abolished many approvals, reduced the number of forms from 25 to 5 and the types of fees from 72 to 4, introduced the online Digital Sky platform with green, yellow and red airspace zones, and raised the coverage to drones of up to 500 kg. The Ministries of Home Affairs, Defence and Science and Technology were not the authorities that notified these rules. Hence the Ministry of Civil Aviation.
+
+Q 55 | cur | National Development
+Consider the following statements regarding Forum for Decarbonizing Transport:
+1. NITI Aayog and World Resources Institute (WRI), India, jointly launched the 'Forum for Decarbonizing Transport' in India.
+2. NITI Aayog is the implementing partner for India.
+3. The aim of the project is to bring down the peak level of GHG emissions (transport sector) in Asia (in line with a well below 2-degree pathway), resulting in problems like congestion and air pollution.
+Which of the above statements are correct?
+(1) 1 and 2 only
+(2) 2 and 3 only
+(3) 1 and 3 only
+(4) 1, 2 and 3
+= 4
+~ On 24 August 2021 NITI Aayog and World Resources Institute (WRI) India jointly launched the "Forum for Decarbonizing Transport" in India (statement 1). The forum is part of the NDC-Transport Initiative for Asia (NDC-TIA), a joint programme of seven organisations funded by Germany's International Climate Initiative and covering China, India and Vietnam. According to the government's press release, NITI Aayog is the implementing partner for the India component of the project (statement 2). The project aims to bring down the peak level of greenhouse gas emissions from the transport sector in Asia in line with a well-below-2°C pathway, which would also ease related problems such as congestion and air pollution (statement 3). All three statements reproduce the official description, so the answer is 1, 2 and 3.
+
+Q 56 | cur | National Development
+Which one of the following national parks has become the first national park in India to be equipped with satellite phones?
+(1) Kaziranga National Park in Assam
+(2) Sundarbans National Park in West Bengal
+(3) Desert National Park In Rajasthan
+(4) Indravati National Park in Chhattisgarh
+= 1
+~ In August 2021 Kaziranga National Park and Tiger Reserve in Assam became the first national park in India whose frontline staff were equipped with satellite phones, supplied through BSNL. The phones were given to forest officials and guards working in remote areas of the park, where mobile network coverage is weak or absent, to improve communication during anti-poaching operations and during the annual floods. Kaziranga, a UNESCO World Heritage Site, holds about two-thirds of the world's greater one-horned rhinoceros, which makes poaching control there a high priority. Sundarbans, Desert National Park and Indravati were not the first to receive satellite phones. Hence Kaziranga National Park.
+
+Q 57 | cur | International
+Which one of the following cities has been named as the world's safest city from among 60 global cities, in Safe Cities Index 2021, released by the Economist Intelligence Unit (EIU)?
+(1) Yangon
+(2) Copenhagen
+(3) New York
+(4) Toronto
+= 2
+~ The Safe Cities Index 2021 of the Economist Intelligence Unit ranked 60 cities on five pillars: digital security, health security, infrastructure security, personal security and, newly added in 2021, environmental security. Copenhagen, Denmark, was ranked the safest city overall, followed by Toronto and Singapore. Toronto was second, so it is a close but wrong option; New York was ranked lower in the top group, and Yangon in Myanmar was ranked last, the least safe of the 60 cities. Indian cities in the index, New Delhi and Mumbai, were ranked in the bottom half. Hence Copenhagen. Trap: Tokyo, which had topped earlier editions of the index, slipped to fifth place in 2021.
+
+Q 58 | cur | International
+The First-ever G20 Ministerial Conference on Women's Empowerment was held at
+(1) Vienna, Austria
+(2) Hamburg, Berlin
+(3) Geneva, Switzerland
+(4) Santa Margherita Ligure, Italy
+= 4
+~ The first-ever G20 Ministerial Conference on Women's Empowerment was held on 26 August 2021 at Santa Margherita Ligure, a town near Genoa in Italy, during Italy's G20 presidency. Ministers discussed gender equality and women's empowerment in areas such as STEM education, financial and digital literacy, the environment and sustainability, and labour and economic participation. India was represented by the Minister of Women and Child Development, Smriti Irani. Austria and Switzerland are not G20 members and did not host this meeting, and option (b) is itself incorrect because Hamburg and Berlin are separate German cities; Hamburg hosted the G20 summit of 2017. Hence Santa Margherita Ligure, Italy.
+
+Q 59 | cur | International
+Which one of the following countries did the Indian Navy participate in the U.S. Navy-led Southeast Asia Cooperation and Training (SEACAT) military exercise, to demonstrate its maritime manoeuvres?
+(1) Malaysia
+(2) Australia
+(3) Singapore
+(4) New Zealand
+= 3
+~ The Southeast Asia Cooperation and Training (SEACAT) exercise is a multilateral maritime exercise led by the US Navy to improve cooperation among regional navies against threats such as smuggling, piracy and illegal fishing. Its 20th edition, held in August 2021 with 21 partner nations, was conducted from Singapore, partly ashore and partly at sea, and the Indian Navy participated in it, demonstrating its maritime manoeuvres and information-sharing capabilities. The Indian Navy also conducted the bilateral SIMBEX exercise with Singapore at about the same time. Malaysia, Australia and New Zealand were not the location of this exercise. Hence Singapore.
+
+Q 60 | apt | Logical Reasoning
+Most serious students are happy students, and most serious students go to graduate school. Furthermore, all students who go to graduate school are overworked.
+Which one of the following can be properly inferred from the statements above?
+(1) Most overworked students are happy students
+(2) Some happy students are overworked
+(3) All overworked students are serious students
+(4) Some unhappy students go to graduate school
+= 2
+~ "Most" means more than half. If more than half of the serious students are happy and more than half go to graduate school, the two groups together exceed the total, so at least one serious student is both happy and goes to graduate school. Every student who goes to graduate school is overworked, so that student is also overworked. Hence at least some happy students are overworked, which is option (b). Option (a) cannot be inferred because we know nothing about the total number of overworked students. Option (c) reverses the direction: graduate students are overworked, but overworked students need not be serious. Option (d) need not hold; it is possible that every serious student who goes to graduate school is happy. Tip: two "most" statements about the same group always overlap.
+
+Q 61 | apt | Logical Reasoning
+Some environmentalists question the prudence of exploiting features of the environment, arguing that there are no economic benefits to be gained from forests, mountains, or wetlands that no longer exist. Many environmentalists claim that because nature has intrinsic value it would be wrong to destroy such features of the environment, even if the economic costs of doing so were outweighed by the economic costs of not doing so.
+Which one of the following can be logically inferred from the passage?
+(1) It is economically imprudent to exploit features of the environment.
+(2) Some environmentalists appeal to a noneconomic justification in questioning the defensibility of exploiting features of the environment.
+(3) Most environmentalists appeal to economic reasons in questioning the defensibility of exploiting features of the environment.
+(4) Many environmentalists provide only a noneconomic justification in questioning the defensibility of exploiting features of the environment.
+= 2
+~ The passage describes two groups. Some environmentalists use an economic argument (destroyed forests yield no further benefit), and many others argue from intrinsic value, saying destruction is wrong even when it is economically justified. The intrinsic-value argument is a noneconomic justification, and since "many" environmentalists make it, it certainly follows that "some" do, so option (b) is a valid inference. Option (a) is the view of some environmentalists, not a conclusion the passage establishes. Option (c) cannot be inferred because the passage gives no proportion showing that "most" use economic reasons. Option (d) goes too far with "only": the passage does not say that those who appeal to intrinsic value give no economic reason as well. Tip: in inference questions, prefer the cautious "some" statement over "most", "all" or "only".
+
+Q 62 | apt | Logical Reasoning
+Some argue that laws are instituted at least in part to help establish a particular moral fabric in society. But the primary function of law is surely to help order society so that its institutions, organizations, and citizenry can work together harmoniously, regardless of any further moral aims of the law. Indeed, the highest courts have on occasion treated moral beliefs based on conscience or religious faith as grounds for making exceptions in the application of laws.
+The statements above, if true, most strongly support which one of the following?
+(1) The manner in which laws are applied sometimes takes into account the beliefs of the people governed by those laws.
+(2) The law has as one of its functions the ordering of society but is devoid of moral aims.
+(3) Actions based on religious belief or on moral conviction tend to receive the protection of the highest courts.
+(4) The way a society is ordered by law should not reflect any moral convictions about the way society ought to be ordered.
+= 1
+~ The last sentence of the passage says that the highest courts have on occasion treated beliefs based on conscience or religious faith as grounds for making exceptions in applying laws. This directly supports option (a): the way laws are applied sometimes takes into account the beliefs of the people they govern. Option (b) is too strong; the passage says the primary function is ordering society "regardless of any further moral aims", which admits that the law may have moral aims, so "devoid of moral aims" is unsupported. Option (c) generalises "on occasion" into "tend to receive protection", which the passage does not establish. Option (d) is a normative claim about what law should be, which the passage never makes. Tip: "on occasion" supports "sometimes", not "tend to" or "always".
+
+Q 63 | apt | Logical Reasoning
+Unlike newspapers in the old days, today's newspapers and televised news programs are full of stories about murders and assaults in our city. One can only conclude from this change that violent crime is now out of control, and, to be safe from personal attack, one should not leave one's home except for absolute necessities.
+Which one of the following, if true, would cast the most serious doubt on the conclusion?
+(1) Newspapers and televised news programs have more comprehensive coverage of violent crime than newspapers did in the old days.
+(2) National data show that violent crime is out of control everywhere, not just in the author's city.
+(3) Police records show that people experience more violent crimes in their own neighborhoods than they do outside their neighborhoods.
+(4) Murder comprised a larger proportion of violent crimes in the old days than it does today.
+= 3
+~ The author concludes two things: that violent crime is out of control, and that one should stay at home to be safe from attack. The recommendation assumes that the danger lies outside the home and its surroundings. Option (c) says police records show people experience more violent crimes in their own neighbourhoods than outside them; if so, staying at home does not make one safer and may even increase exposure, which most seriously undermines the conclusion. Option (a) weakens only the inference about crime levels, suggesting more reporting rather than more crime, but it leaves open whether crime is high, so it is weaker as a challenge to the conclusion about staying home. Option (b) actually strengthens the claim that crime is out of control. Option (d) concerns the mix of crimes and is irrelevant. Hence option (c).
+
+Q 64 | apt | Logical Reasoning
+Fact 1: Jessica has four children.
+Fact 2: Two of the children have blue eyes and two of the children have brown eyes.
+Fact 3: Half of the children are girls.
+If the first three statements are facts, which of the following statements must also be a fact?
+I. At least one girl has blue eyes.
+II. Two of the children are boys.
+III. The boys have brown eyes.
+Select the correct answer using the code given below:
+(1) II only
+(2) I and III only
+(3) II and III only
+(4) None of the statements is a known fact
+= 1
+~ Jessica has four children, and half of them are girls, so there are 2 girls and therefore 2 boys. Statement II must be true. The facts do not link eye colour with sex. Both blue-eyed children could be boys, in which case no girl has blue eyes, so statement I need not be true. Equally, both boys could have blue eyes, or one boy could have blue eyes and one brown, so statement III ("the boys have brown eyes") need not be true either. Only statement II follows necessarily from the facts. Hence "II only". Tip: a "must be true" statement must hold in every arrangement consistent with the facts; one counter-example is enough to reject a statement.
+
+Q 65 | apt | Analytical Ability
+Children are in pursuit of a dog whose leash has broken. James is directly behind the dog. Ruby is behind James. Rachel is behind Ruby. Max is ahead of the dog walking down the street in the opposite direction. As the children and dog pass, Max turns around and joins the pursuit. He runs in behind Ruby. James runs faster and is alongside the dog on the left. Ruby runs faster and is alongside the dog on the right. Which child is directly behind the dog?
+(1) James
+(2) Ruby
+(3) Rachel
+(4) Max
+= 4
+~ Start with the order of the chase: Dog, James, Ruby, Rachel. Max turns around and runs in directly behind Ruby, so he slots between Ruby and Rachel: Dog, James, Ruby, Max, Rachel. Next, James speeds up and draws level with the dog on its left, and Ruby speeds up and draws level with the dog on its right. Both are now beside the dog, not behind it. The first child still behind the dog is Max, followed by Rachel. So Max is directly behind the dog. Trap: Rachel was originally behind Ruby, but Max placed himself behind Ruby and in front of Rachel before James and Ruby moved up.
+
+Q 66 | apt | Analytical Ability
+At the baseball game, Henry was sitting in seat 253. Marla was sitting to the right of Henry in seat 254. In the seat to the left of Henry was George. Inez was sitting to the left of George. Which seat is Inez sitting in?
+(1) 251
+(2) 254
+(3) 255
+(4) 256
+= 1
+~ Marla, to the right of Henry (253), is in seat 254, so seat numbers increase towards the right and decrease towards the left. George is in the seat to the left of Henry, which is 253 − 1 = 252. Inez is to the left of George, so she is in seat 252 − 1 = 251. The arrangement from left to right is Inez 251, George 252, Henry 253, Marla 254. Seat 254 is already Marla's, and 255 and 256 lie to the right of Henry, which contradicts the description. Hence seat 251. Tip: first fix the direction of numbering from the one given pair (Henry 253, Marla 254 on the right), then step along.
+
+Q 67 | apt | Quantitative Aptitude
+The difference between simple interest and compound interest on a sum for 2 years at 8% when the interest is compounded annually is ₹16. If the interest were compounded half yearly the difference in two interests would be nearly
+(1) ₹21·35
+(2) ₹24·64
+(3) ₹27·85
+(4) ₹29·94
+= 2
+~ For 2 years, CI − SI (annual compounding) = P(r/100)², so 16 = P × 0.08² = 0.0064P, giving P = ₹2500. Simple interest for 2 years at 8% = 2500 × 0.08 × 2 = ₹400. With half-yearly compounding the rate is 4% per half-year for 4 periods: amount = 2500 × 1.04⁴ = 2500 × 1.16985856 = ₹2924.65, so compound interest = ₹424.65. Difference = 424.65 − 400 = ₹24.65, that is about ₹24.64. Hence option (b). The other values do not come from any consistent calculation with P = 2500. Tip: memorise CI − SI = P(r/100)² for 2 years; it gives the principal in one step.
+
+Q 68 | apt | Quantitative Aptitude
+A library has two books each having three copies and three other books each having two copies. In how many ways can all these books be arranged in a shelf so that copies of the same book are not separated?
+(1) 80
+(2) 100
+(3) 120
+(4) 140
+= 3
+~ There are 2 + 3 = 5 different titles. Because copies of the same book must stay together, the copies of each title form one block, so we arrange 5 blocks in a row. Copies of the same book are identical, so arranging copies inside a block gives no new arrangement. The number of arrangements is therefore 5! = 5 × 4 × 3 × 2 × 1 = 120. The total number of copies (2 × 3 + 3 × 2 = 12) does not matter once blocks are formed. Hence 120. Trap: treating copies as distinct would multiply by (3!)² × (2!)³ = 288, a value that is not among the options, confirming that identical copies are intended.
+
+Q 69 | apt | Quantitative Aptitude
+21 mango trees, 42 apple trees and 56 orange trees have to be planted in rows such that each row contains the same number of trees of one variety only. Minimum number of rows in which the above trees may be planted is
+(1) 9
+(2) 12
+(3) 14
+(4) 17
+= 4
+~ Each row holds trees of one variety only, and every row must have the same number of trees. To minimise the number of rows, each row must be as long as possible, and that length must divide 21, 42 and 56 exactly. The largest such number is the HCF of 21, 42 and 56. Since 21 = 3 × 7, 42 = 2 × 3 × 7 and 56 = 2³ × 7, the HCF is 7. The number of rows is then 21/7 + 42/7 + 56/7 = 3 + 6 + 8 = 17. Hence 17 rows. Tip: "minimum number of rows with equal trees per row" is always total trees divided by the HCF.
+
+Q 70 | apt | Quantitative Aptitude
+A general wishes to draw up his 36562 soldiers in the form of a solid square. After arranging them, he found that some of them are left over. How many are left?
+(1) 81
+(2) 75
+(3) 61
+(4) 52
+= 1
+~ A solid square of soldiers needs a perfect-square number of men. The largest perfect square not exceeding 36562 is required. Since 190² = 36100 and 191² = 36481, while 192² = 36864 is too large, the largest square formation is 191 × 191 = 36481 soldiers. The number left over is 36562 − 36481 = 81. Hence 81 soldiers are left over. Tip: estimate the square root first (√36562 is a little over 191), then square the integer below to find the remainder; the long-division method of square roots gives the same remainder directly.
+
+Q 71 | apt | Quantitative Aptitude
+A tank can be filled by 20 buckets each of capacity 13·5 litres. If the capacity of each bucket be 9 litres, how many buckets will fill the same tank?
+(1) 30
+(2) 25
+(3) 20
+(4) 15
+= 1
+~ Capacity of the tank = 20 × 13.5 = 270 litres. With buckets of 9 litres each, the number of buckets needed is 270 ÷ 9 = 30. Alternatively, the number of buckets is inversely proportional to bucket capacity: 20 × 13.5/9 = 20 × 1.5 = 30. Hence 30 buckets. A smaller bucket must need more buckets, so options (c) and (d), which give 20 or fewer, can be rejected at once. Tip: in inverse-proportion problems, the product (number × capacity) stays constant.
+
+Q 72 | apt | Quantitative Aptitude
+One side of a rhombus is 10 cm and one of its diagonals is 12 cm. The area of the rhombus is
+(1) 24 sq. cm
+(2) 48 sq. cm
+(3) 72 sq. cm
+(4) 96 sq. cm
+= 4
+~ The diagonals of a rhombus bisect each other at right angles, so each side is the hypotenuse of a right triangle whose legs are half the diagonals. With side 10 cm and one diagonal 12 cm (half = 6 cm), the other half-diagonal is √(10² − 6²) = √64 = 8 cm, so the other diagonal is 16 cm. Area = ½ × d₁ × d₂ = ½ × 12 × 16 = 96 cm². Hence option (d). Option (b), 48, is the area of only half the rhombus, and option (a), 24, is the area of one of the four right triangles. Tip: the 6-8-10 triangle is a scaled 3-4-5 triangle.
+
+Q 73 | apt | Quantitative Aptitude
+Two boys begin together to write out a booklet containing 817 lines. The first boy starts with first line, writing at the rate of 200 lines an hour and the second boy starts with the last line. He writes line 817 and so on backwards proceeding at the rate of 150 lines an hour. At what line will they meet?
+(1) 469th
+(2) 467th
+(3) 465th
+(4) 463rd
+= 2
+~ Together the boys write 200 + 150 = 350 lines an hour, so the 817 lines are finished in 817/350 h. In that time the first boy writes 200 × 817/350 = 466.86 lines, and the second writes 150 × 817/350 = 350.14 lines. The first boy has completed 466 lines and is working on line 467 when they meet; the second boy has come back from line 817 to the same point (817 − 350 = 467). So they meet at the 467th line. Hence option (b). Tip: split the total in the ratio of speeds, 4 : 3, giving 466.9 : 350.1; the meeting line is the next line after the whole lines done by the first boy.
+
+Q 74 | apt | Quantitative Aptitude
+Rohith spends 40% of his monthly income on food items and 50% of the remaining on clothes and conveyance. He saves one-third of the remaining amount after spending on food, clothes and conveyance. If he saves ₹19,200 every year, what is his monthly income?
+(1) ₹32,000
+(2) ₹16,000
+(3) ₹12,000
+(4) ₹6,000
+= 2
+~ Let the monthly income be x. After spending 40% on food, 0.6x remains. Half of this is spent on clothes and conveyance, leaving 0.3x. He saves one-third of that: 0.3x/3 = 0.1x per month. Annual saving = 12 × 0.1x = 1.2x = ₹19,200, so x = ₹16,000. Check: food 6400, remaining 9600; clothes and conveyance 4800, remaining 4800; saving 1600 a month, which is 19,200 a year. Hence ₹16,000. Trap: treating ₹19,200 as a monthly saving gives ₹1,92,000, which is not an option; the saving must first be divided by 12.
+
+Q 75 | mat | Differential Equations
+The value of L⁻¹{(5s² + 8s − 1)/((s + 3)(s² + 1))} is
+(1) 2e⁻³ᵗ + 3 cos t − sin t
+(2) 2e⁻³ᵗ − 3 cos t + sin t
+(3) 3e⁻³ᵗ + 2 cos t − sin t
+(4) 3e⁻³ᵗ − 2 cos t + sin t
+= 1
+~ Use partial fractions: (5s² + 8s − 1)/((s + 3)(s² + 1)) = A/(s + 3) + (Bs + C)/(s² + 1). Putting s = −3: 45 − 24 − 1 = 20 = A(9 + 1), so A = 2. Comparing coefficients of s²: A + B = 5, so B = 3. Comparing constants: A + 3C = −1, so 2 + 3C = −1 and C = −1. The expression is 2/(s + 3) + 3s/(s² + 1) − 1/(s² + 1). Taking inverse transforms: L⁻¹{1/(s + 3)} = e⁻³ᵗ, L⁻¹{s/(s² + 1)} = cos t, L⁻¹{1/(s² + 1)} = sin t. So f(t) = 2e⁻³ᵗ + 3 cos t − sin t. Hence option (a). Check: at t = 0 the value is 2 + 3 = 5, which equals the limit of sF(s) as s → ∞, as the initial value theorem requires; options (b) and (d) give −1 and 1, and option (c), though it gives 5, has coefficients that contradict A = 2 and B = 3.
+
+Q 76 | mat | Differential Equations
+What is the Laplace transform of 2e³ᵗ(4 cos 2t − 5 sin 2t)?
+(1) (8s + 44)/(s² + 6s − 13)
+(2) (4s − 44)/(s² − 6s + 13)
+(3) (4s + 44)/(s² + 6s − 13)
+(4) (8s − 44)/(s² − 6s + 13)
+= 4
+~ First find L{4 cos 2t − 5 sin 2t} = 4s/(s² + 4) − 10/(s² + 4) = (4s − 10)/(s² + 4). Multiplying by e³ᵗ shifts s to s − 3 (first shifting theorem): (4(s − 3) − 10)/((s − 3)² + 4) = (4s − 22)/(s² − 6s + 13). Multiplying by 2 gives (8s − 44)/(s² − 6s + 13). Hence option (d). Options (a) and (c) have s² + 6s − 13, which comes from a wrong shift and a wrong sign; option (b) forgets to multiply the numerator by 2 in the s term. Tip: e^(at) multiplying f(t) replaces s by s − a in F(s); the denominator (s − 3)² + 4 = s² − 6s + 13 always has a positive constant.
+
+Q 77 | mat | Probability & Statistics
+A batch of 100 capacitors contains 73 which are within the required tolerance values, 17 which are below the required tolerance values, and the remaining are above the required tolerance values. What is the probability that when randomly selecting a capacitor and then a second capacitor, if both are within the required tolerance values when selecting with replacement?
+(1) 0·3319
+(2) 0·5329
+(3) 0·7239
+(4) 0·9249
+= 2
+~ The probability that one randomly chosen capacitor is within tolerance is 73/100 = 0.73. With replacement, the first capacitor is put back before the second is drawn, so the two selections are independent and the probability stays 0.73 for the second draw. Probability both are within tolerance = 0.73 × 0.73 = 0.5329. Hence option (b). Without replacement it would be (73/100)(72/99) = 0.5309, slightly lower. The numbers below (17) and above (10) the tolerance are not needed for this part. Tip: "with replacement" means multiply equal probabilities; "without replacement" means reduce both the favourable and total counts for the second draw.
+
+Q 78 | mat | Calculus
+The value of ∫₀⁴ √(16 − x²) dx is
+(1) π
+(2) 2π
+(3) 3π
+(4) 4π
+= 4
+~ The curve y = √(16 − x²) is the upper half of the circle x² + y² = 16 of radius 4. Integrating from x = 0 to x = 4 gives the area of the quarter-circle in the first quadrant: ¼πr² = ¼π × 16 = 4π. Analytically, ∫√(a² − x²) dx = (x/2)√(a² − x²) + (a²/2) sin⁻¹(x/a); from 0 to 4 with a = 4 this is 0 + 8 × sin⁻¹(1) − 0 = 8 × π/2 = 4π. Hence option (d). Tip: integrals of √(a² − x²) over 0 to a always equal πa²/4, the quarter-circle area.
+
+Q 79 | mat | Calculus
+The value of ∫₀² 3x/√(2x² + 1) dx is
+(take positive values of square roots only)
+(1) 1
+(2) 2
+(3) 3
+(4) 4
+= 3
+~ Substitute u = 2x² + 1, so du = 4x dx and x dx = du/4. The limits become u = 1 (at x = 0) and u = 9 (at x = 2). The integral becomes ∫₁⁹ 3/(4√u) du = (3/4) × [2√u]₁⁹ = (3/2)(√9 − √1) = (3/2)(3 − 1) = 3. Hence option (c). Equivalently, an antiderivative is (3/2)√(2x² + 1), which gives (3/2)(3 − 1) = 3. Tip: when the numerator is a multiple of the derivative of the expression under the root, ∫f′/√f dx = 2√f.
+
+Q 80 | mat | Calculus
+What is the radius of gyration of a rectangular lamina of length 40 mm and width 15 mm about an axis through one corner, perpendicular to the plane of the lamina?
+(1) 1·27 cm
+(2) 2·47 cm
+(3) 3·67 cm
+(4) 4·87 cm
+= 2
+~ For a rectangular lamina of sides a and b, the polar moment of inertia about a perpendicular axis through one corner is I = M(a² + b²)/3. (About the centroid it is M(a² + b²)/12; the parallel axis theorem adds M × (half-diagonal)² = M(a² + b²)/4, giving M(a² + b²)/3.) The radius of gyration is k = √(I/M) = √((a² + b²)/3). With a = 40 mm and b = 15 mm: a² + b² = 1600 + 225 = 1825, k² = 608.33 mm², and k = 24.66 mm ≈ 2.47 cm. Hence option (b). Trap: using the centroidal formula gives √(1825/12) = 12.3 mm = 1.23 cm, close to option (a); the axis here is at a corner.
+
+Q 81 | mat | Calculus
+By integration the area bounded by the three straight lines y = 4 − x, y = 3x and 3y = x is
+(1) 2 square units
+(2) 3 square units
+(3) 4 square units
+(4) 5 square units
+= 3
+~ Find the vertices first. y = 3x and 3y = x meet at the origin (0, 0). y = 3x and y = 4 − x meet where 3x = 4 − x, so x = 1, y = 3: (1, 3). 3y = x and y = 4 − x meet where x/3 = 4 − x, so x = 3, y = 1: (3, 1). Split the region at x = 1. From x = 0 to 1 the region lies between y = 3x (top) and y = x/3 (bottom): ∫₀¹ (3x − x/3) dx = ∫₀¹ (8x/3) dx = 4/3. From x = 1 to 3 it lies between y = 4 − x (top) and y = x/3 (bottom): ∫₁³ (4 − 4x/3) dx = [4x − (2/3)x²]₁³ = (12 − 6) − (4 − 2/3) = 8/3. Total area = 4/3 + 8/3 = 4 square units. Check with the triangle formula: ½|x₁y₂ − x₂y₁| = ½|1 × 1 − 3 × 3| = 4. Hence option (c). Tip: sketch the lines first to see which curve is on top in each interval.
+
+Q 82 | mat | Calculus
+The power series for ln((1 + x)/(1 − x)) is
+(1) (x + x³/3 + x⁵/5 + …)
+(2) 2(x − x³/3 + x⁵/5 − …)
+(3) 2(x + x³/3 + x⁵/5 + …)
+(4) (x − x³/3 + x⁵/5 − …)
+= 3
+~ Use ln((1 + x)/(1 − x)) = ln(1 + x) − ln(1 − x). The series are ln(1 + x) = x − x²/2 + x³/3 − x⁴/4 + x⁵/5 − … and ln(1 − x) = −x − x²/2 − x³/3 − x⁴/4 − x⁵/5 − …, valid for |x| < 1. Subtracting, the even powers cancel and the odd powers double: ln((1 + x)/(1 − x)) = 2(x + x³/3 + x⁵/5 + …), which is 2 tanh⁻¹x. Hence option (c). Option (a) misses the factor 2; options (b) and (d) have alternating signs, which belong to tan⁻¹x (option d) and its double. Tip: check with a small x, e.g. x = 0.1: ln(1.1/0.9) = 0.2007, and 2(0.1 + 0.00033) = 0.2007.
+
+Q 83 | mat | Calculus
+The mean value of y = 3x² + 4x + 1 between x = −1 and x = 2 is
+(1) 2
+(2) 4
+(3) 6
+(4) 8
+= 3
+~ The mean value of a function over [a, b] is (1/(b − a)) ∫ₐᵇ y dx. Here ∫₋₁² (3x² + 4x + 1) dx = [x³ + 2x² + x] from −1 to 2 = (8 + 8 + 2) − (−1 + 2 − 1) = 18 − 0 = 18. The interval length is 2 − (−1) = 3, so the mean value is 18/3 = 6. Hence option (c). Trap: averaging only the end values, y(−1) = 0 and y(2) = 21, gives 10.5, which is wrong because the function is not linear; the mean value needs the integral.
+
+Q 84 | mat | Calculus
+What is the length of the curve x = 2 cos³θ, y = 2 sin³θ between the points corresponding to θ = 0 and θ = π/2?
+(1) 2 units
+(2) 3 units
+(3) 4 units
+(4) 5 units
+= 2
+~ For a parametric curve, length = ∫√((dx/dθ)² + (dy/dθ)²) dθ. Here dx/dθ = −6 cos²θ sin θ and dy/dθ = 6 sin²θ cos θ. Then (dx/dθ)² + (dy/dθ)² = 36 sin²θ cos²θ (cos²θ + sin²θ) = 36 sin²θ cos²θ, so the integrand is 6 sin θ cos θ (positive in the first quadrant) = 3 sin 2θ. Length = ∫₀^(π/2) 3 sin 2θ dθ = 3 × [−cos 2θ/2]₀^(π/2) = 3 × (1/2 + 1/2) = 3 units. Hence option (b). This curve is an astroid of parameter a = 2, whose total perimeter is 6a = 12; one quarter of it is 3, confirming the result. Tip: astroid perimeter = 6a.
+
+Q 85 | mat | Numerical Methods
+What is the largest eigenvalue in modulus of the matrix A = [2 3 2; 4 3 5; 3 2 9] with an initial vector (1, 1, 1)ᵀ by power method?
+(1) 11·84
+(2) 12·84
+(3) 13·84
+(4) 14·84
+= 1
+~ In the power method, the vector is repeatedly multiplied by A and normalised by its largest component; that component converges to the dominant eigenvalue. Starting with x₀ = (1, 1, 1)ᵀ: Ax₀ = (7, 12, 14), so λ ≈ 14 and x₁ = (0.5, 0.857, 1). Ax₁ = (5.571, 9.571, 12.214), λ ≈ 12.21, x₂ = (0.456, 0.784, 1). Further iterations give λ ≈ 11.94, 11.86, 11.84, 11.837, converging to 11.835 with eigenvector about (0.436, 0.763, 1). A direct eigenvalue calculation confirms that the largest eigenvalue in modulus is 11.835 ≈ 11.84. Hence option (a). The other options correspond to stopping too early (after one or two iterations the estimate is 14 or 12.2). Tip: the trace (2 + 3 + 9 = 14) bounds the sum of eigenvalues, a quick sanity check.
+
+Q 86 | mat | Numerical Methods
+Reduce the matrix A = [1 3 4; 3 2 −1; 4 −1 1] to the tridiagonal form.
+(1) [1 −5 0; −5 2/5 1/5; 0 1/5 13/5]
+(2) [1 0 −5; −5 2/5 −1/5; 0 −13/5 1/5]
+(3) [1 −5 0; −5 −2/5 −13/5; 0 1/5 1/5]
+(4) [1 −5 0; −5 −2/5 1/5; 0 13/5 1/5]
+= 1
+~ Use Householder's method. For the first column below the diagonal, x = (3, 4), whose length is 5. Take v = (0, 3 + 5, 4) = (0, 8, 4) and P = I − 2vvᵀ/(vᵀv), which gives P = [1 0 0; 0 −3/5 −4/5; 0 −4/5 3/5]. Then PAP = [1 −5 0; −5 2/5 1/5; 0 1/5 13/5]. Check: a₂₂ = (9·2 + 2·12·(−1) + 16·1)/25 = (18 − 24 + 16)/25 = 10/25 = 2/5, a₃₃ = (16·2 − 2·12·(−1) + 9·1)/25 = (32 + 24 + 9)/25 = 65/25 = 13/5, and a₂₃ = 5/25 = 1/5. The result is symmetric and tridiagonal, and its trace 1 + 2/5 + 13/5 = 4 equals the trace of A. Options (b), (c) and (d) are not symmetric, so they cannot be similarity transforms of a symmetric matrix by an orthogonal matrix. Hence option (a).
+
+Q 87 | mat | Numerical Methods
+From the Taylor series for y(x), what is the value of y(0·1) correct to four decimal places if y(x) satisfies y′ = x − y² and y(0) = 1?
+(1) 0·9138
+(2) 0·7254
+(3) 0·5286
+(4) 0·3524
+= 1
+~ Find derivatives at x = 0 with y₀ = 1. y′ = x − y², so y′(0) = 0 − 1 = −1. y″ = 1 − 2yy′, so y″(0) = 1 − 2(1)(−1) = 3. y‴ = −2(y′² + yy″), so y‴(0) = −2(1 + 3) = −8. y⁗ = −2(3y′y″ + yy‴), so y⁗(0) = −2(−9 − 8) = 34. Taylor series: y(0.1) = 1 − 0.1 + (3/2)(0.01) − (8/6)(0.001) + (34/24)(0.0001) = 1 − 0.1 + 0.015 − 0.001333 + 0.000142 = 0.9138. A high-accuracy numerical solution gives 0.91379, confirming 0.9138. Hence option (a). Tip: since the slope at x = 0 is −1, y(0.1) must be close to 0.9, which rules out the other options at once.
+
+Q 88 | mat | Calculus
+What is the shape of the curve represented by x/5 = √(1 + (y/2)²)?
+(1) Hyperbola
+(2) Rectangular hyperbola
+(3) Parabola
+(4) Ellipse
+= 1
+~ Square both sides: x²/25 = 1 + y²/4, which gives x²/25 − y²/4 = 1. This is the standard form x²/a² − y²/b² = 1 of a hyperbola with a = 5 and b = 2 (the given equation with the positive root is its right-hand branch). It is not a rectangular hyperbola, which requires a = b (equal axes, asymptotes at right angles); here a ≠ b. A parabola would have only one squared variable, and an ellipse would have a plus sign between the squared terms. Hence the curve is a hyperbola. Tip: a minus sign between x² and y² terms with both on one side equal to 1 means a hyperbola; equal denominators make it rectangular.
+
+Q 89 | mat | Differential Equations
+What is the particular solution of the differential equation 5 dy/dx + 2x = 3 if the boundary conditions are y = 7/5 and x = 2?
+(1) y = 3x/5 − x²/5 + 1
+(2) y = 3x/5 + x²/5 − 2
+(3) y = 5x/3 − x²/3 + 1
+(4) y = 5x/3 + x²/3 − 2
+= 1
+~ Rearranging, dy/dx = (3 − 2x)/5. Integrating, y = 3x/5 − x²/5 + C. Applying y = 7/5 at x = 2: 7/5 = 6/5 − 4/5 + C = 2/5 + C, so C = 1. The particular solution is y = 3x/5 − x²/5 + 1. Hence option (a). Checking the others at x = 2: option (b) gives 6/5 + 4/5 − 2 = 0, option (c) gives 10/3 − 4/3 + 1 = 3, and option (d) gives 10/3 + 4/3 − 2 = 8/3; none equals 7/5. Their derivatives also fail the equation. Tip: check both the differential equation (by differentiating) and the boundary condition when choosing among given solutions.
+
+Q 90 | qua | Quality Management
+Which of the following factors are included in product realization process?
+1. Marketing functions to assess customer requirements
+2. Documentation of the design
+3. Legal requirements
+Select the correct answer using the code given below:
+(1) 1 and 2 only
+(2) 2 and 3 only
+(3) 1 and 3 only
+(4) 1, 2 and 3
+= 4
+~ In ISO 9001, product realisation covers all the processes that turn customer requirements into a delivered product: planning of realisation, customer-related processes, design and development, purchasing, production and service provision, and control of monitoring and measuring devices. Customer-related processes include determining customer requirements, often through the marketing function, and identifying statutory and regulatory (legal) requirements related to the product. Design and development require documented inputs, outputs, reviews, verification and validation, so documentation of the design is part of realisation. Hence marketing to assess customer requirements, documentation of the design and legal requirements are all included, and the answer is 1, 2 and 3. Tip: product realisation runs from understanding the customer to delivery, so any step on that path is included.
+
+Q 91 | des | Engineering Drawing
+In general, which one of the following is NOT included in the list of parts or the bill of materials in an engineering drawing sheet?
+(1) Part number
+(2) Material Name
+(3) Cost
+(4) Quantity
+= 3
+~ An assembly drawing carries a parts list, or bill of materials, usually placed above the title block. For each component it typically gives the part (item) number used to identify it on the drawing, the part name or description, the material, the quantity required per assembly and sometimes the standard specification or remarks. This information is needed for manufacture, purchase and assembly. Cost is not included in the parts list on an engineering drawing; costing is handled separately by the planning, purchasing or accounts departments, and prices change while the drawing remains valid. Hence option (c). Tip: a drawing describes what is to be made and from what, not what it costs.
+
+Q 92 | des | Engineering Drawing
+Continuous thin (narrow) with zigzags (straight) lines are generally used to represent
+(1) long-break line
+(2) hidden outline
+(3) visible outline
+(4) reference line
+= 1
+~ The Indian standard for lines on engineering drawings (SP 46 / IS 10714, following ISO 128) assigns each line type a meaning. A continuous thin line with zigzags (straight segments) is used for long break lines, showing that a long part has been shortened or broken off. A continuous thin freehand (wavy) line is used for short breaks. Visible outlines are continuous thick lines; hidden outlines are dashed lines; reference, dimension, projection and leader lines are continuous thin straight lines without zigzags. Hence long-break line. Tip: remember "zigzag for long breaks, freehand wavy for short breaks".
+
+Q 93 | des | Engineering Drawing
+When the receding lines are drawn to full size scale and the projectors inclined at an angle of 30° or 45° or 60° to the plane of projection, such oblique projection is known as
+(1) Cabinet projection
+(2) Vertical projection
+(3) Cavalier projection
+(4) Horizontal projection
+= 3
+~ In oblique projection, the front face of the object is drawn true shape and the receding lines are drawn at an angle, usually 30°, 45° or 60°, to the horizontal. When the receding lines are drawn to full size (true length), the drawing is called cavalier projection; it is easy to draw but the object looks too deep and distorted. When the receding lines are drawn to half size, it is called cabinet projection, which looks more realistic and is common for furniture drawings. "Vertical projection" and "horizontal projection" are not types of oblique projection. Hence cavalier projection. Tip: cabinet is "cut by half"; cavalier is "careless", full length.
+
+Q 94 | des | Engineering Drawing
+Which one of the following statements is correct about oblique projection?
+(1) The object is drawn with the reduced (about 82%) dimensions
+(2) All the faces of the object are distorted in the shape and size
+(3) Projectors from an object are parallel to each other and perpendicular to the plane of picture
+(4) The faces of object which are perpendicular to the plane of projection will be distorted in the shape and size
+= 4
+~ In oblique projection the projectors are parallel to one another but inclined (oblique) to the plane of projection. The face of the object kept parallel to the plane of projection appears in its true shape and size, while the faces perpendicular to the plane of projection (the receding faces) appear distorted in shape and size. Statement (d) is therefore correct. Statement (a) describes isometric drawing with the isometric scale, where lengths are reduced to about 82%. Statement (b) is wrong because the front face is not distorted. Statement (c) describes orthographic projection, where the projectors are perpendicular to the plane. Hence option (d). Tip: oblique drawings are chosen for objects with circles or irregular shapes on one face, because that face is drawn true.
+
+Q 95 | des | Engineering Drawing
+Which one of the following methods is used when the non-isometric lines or their ends lie in isometric planes?
+(1) Intersection method
+(2) Box method
+(3) Co-ordinate method
+(4) Offset method
+= 2
+~ Non-isometric lines are lines that are not parallel to the isometric axes, so their true lengths cannot be measured directly in an isometric view; they are drawn by locating their end points. In the box method, the object is imagined to be enclosed in a rectangular box, the box is drawn in isometric, and the end points of the non-isometric lines are located on the faces of the box; this is used when the non-isometric lines or their ends lie in isometric planes. The offset (co-ordinate) method is used when the ends do not lie in isometric planes: perpendicular offsets from isometric lines locate the points. "Intersection method" is a technique for finding lines of intersection of solids, not for isometric construction. Hence the box method.
+
+Q 96 | des | Engineering Drawing
+If a line is perpendicular to the V.P. and its V.T. coincides with its front view which is a point, then
+(1) V.T. is a point on H.P.
+(2) H.T. is a point on V.P.
+(3) it has no V.T.
+(4) it has no H.T.
+= 4
+~ The traces of a line are the points where the line, extended if necessary, meets the reference planes: the horizontal trace (H.T.) on the H.P. and the vertical trace (V.T.) on the V.P. A line perpendicular to the V.P. meets the V.P. at a point, so it has a V.T., which coincides with its front view (a point). Because the line is perpendicular to the V.P., it is parallel to the H.P., and a line parallel to a plane never meets it, so the line has no H.T. Option (c) is wrong because the V.T. exists; options (a) and (b) misplace the traces, since the V.T. lies on the V.P. and any H.T. would lie on the H.P. Hence option (d). Tip: a line has no trace on any plane to which it is parallel.
+
+Q 97 | des | Design Principles
+Directions: Each of the next Four (04) items consists of two statements, one labelled as the 'Statement (I)' and the other as 'Statement (II)'. You are to examine these two statements carefully and select the answers to these items using the codes given below:
+Statement (I): The drawings and machining processes can be automated using CAD/CAM change the primary function of these drawings and processes.
+Statement (II): The primary function is to provide information about the product to the designer and production people.
+(1) Both Statement (I) and Statement (II) are individually true and Statement (II) is the correct explanation of Statement (I)
+(2) Both Statement (I) and Statement (II) are individually true but Statement (II) is NOT the correct explanation of Statement (I)
+(3) Statement (I) is true but Statement (II) is false
+(4) Statement (I) is false but Statement (II) is true
+= 4
+~ CAD/CAM automates the preparation of drawings and the generation of machining instructions, for example by producing CNC part programs directly from the geometric model. This changes how drawings are made, stored and transmitted, and it improves speed and accuracy, but it does not change their primary function. The purpose of engineering drawings and process documents remains to convey complete and unambiguous information about the product (shape, size, tolerances, material, finish) to the designer and to production people. Statement (I), which claims that automation changes the primary function, is therefore false, while Statement (II), which states the primary function, is true. Hence option (d). Tip: automation changes the medium and the method, not the purpose, of technical communication.
+
+Q 98 | env | Pollution & Degradation
+Statement (I): Environmental pollution has become global problem.
+Statement (II): The rapidly growing human population, rapid urbanization, intensive agriculture and industrialization together with human activities resulted in the environmental pollution.
+(1) Both Statement (I) and Statement (II) are individually true and Statement (II) is the correct explanation of Statement (I)
+(2) Both Statement (I) and Statement (II) are individually true but Statement (II) is NOT the correct explanation of Statement (I)
+(3) Statement (I) is true but Statement (II) is false
+(4) Statement (I) is false but Statement (II) is true
+= 1
+~ Environmental pollution is now a global problem: air pollutants and greenhouse gases cross borders and change the climate, ozone-depleting substances thinned the stratospheric ozone layer, plastics and chemicals have spread through the oceans, and acid rain affects regions far from the source. Statement (I) is true. The main causes are the rapid growth of human population, rapid urbanisation, intensive agriculture with heavy use of fertilisers and pesticides, and industrialisation with its emissions and wastes, together with other human activities such as transport and deforestation. Statement (II) is true and gives the reason why pollution has grown to a global scale, so it correctly explains Statement (I). Hence option (a). Tip: when Statement (II) lists the causes of the condition in Statement (I), it is usually the correct explanation.
+
+Q 99 | ict | E-Governance & Digital India
+Statement (I): Content is the heart of any IT project.
+Statement (II): Implementation and maintenance of e-government projects through IT professional hired from the market is likely to result in failure of the project as the organization is bound to disown such outsiders.
+(1) Both Statement (I) and Statement (II) are individually true and Statement (II) is the correct explanation of Statement (I)
+(2) Both Statement (I) and Statement (II) are individually true but Statement (II) is NOT the correct explanation of Statement (I)
+(3) Statement (I) is true but Statement (II) is false
+(4) Statement (I) is false but Statement (II) is true
+= 2
+~ In e-governance, content (the information, services, data and processes delivered to citizens) is regarded as the heart of any IT project: hardware, software and networks are only the means, and a project succeeds only if useful, accurate and up-to-date content is delivered. Statement (I) is true. Experience of e-government projects also shows that if implementation and maintenance are left entirely to IT professionals hired from the market, the department does not develop ownership; staff tend to treat such outsiders as alien, knowledge leaves with them, and the project often fails, which is why capacity building within the department is stressed. Statement (II) is also true. However, Statement (II) is about who should implement the project, not about why content is central, so it does not explain Statement (I). Hence option (b).
+
+Q 100 | eth | Values & Responsibility
+Statement (I): Social involvement discourages additional government regulation and intervention.
+Statement (II): Social involvement can create a weakened international balance of payments situation.
+(1) Both Statement (I) and Statement (II) are individually true and Statement (II) is the correct explanation of Statement (I)
+(2) Both Statement (I) and Statement (II) are individually true but Statement (II) is NOT the correct explanation of Statement (I)
+(3) Statement (I) is true but Statement (II) is false
+(4) Statement (I) is false but Statement (II) is true
+= 2
+~ In the debate on corporate social responsibility, Keith Davis and other writers list arguments for and against business involvement in social issues. An argument for social involvement is that it discourages additional government regulation and intervention: if business solves social problems voluntarily, there is less pressure for new laws, and the firm keeps more freedom of decision. Statement (I) is true. An argument against social involvement is that its costs raise the prices of goods, which can make products less competitive abroad and weaken the country's international balance of payments. Statement (II) is also true. The two statements are on opposite sides of the debate, so Statement (II) does not explain Statement (I). Hence option (b). Tip: when one statement is an argument "for" and the other an argument "against", the second cannot explain the first.

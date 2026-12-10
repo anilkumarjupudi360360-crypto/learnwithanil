@@ -1,0 +1,1020 @@
+# UPSC Engineering Services (Preliminary) Examination 2024: Paper I, General Studies and Engineering Aptitude (Series A, booklet PNGE-U-GEA), held 18 February 2024.
+# Source: the official UPSC question paper (upsc.gov.in). UPSC has not published an answer key for this paper on its website: answers worked out and checked by Learn with Anil. Explanations by Learn with Anil.
+
+Q 1 | mat | Probability & Statistics
+The standard deviation of the exponential distribution of
+f_X(x) = λe^(−λx), x ≥ 0;  0, x < 0
+is
+(1) 1/λ
+(2) 2/λ²
+(3) 3/λ³
+(4) 2/λ³
+= 1
+~ For the exponential density, E[X] = ∫₀^∞ x·λe^(−λx) dx = 1/λ and E[X²] = ∫₀^∞ x²·λe^(−λx) dx = 2/λ². So the variance is E[X²] − (E[X])² = 2/λ² − 1/λ² = 1/λ², and the standard deviation is √(1/λ²) = 1/λ. The exponential distribution is the one standard case where the mean and the standard deviation are equal. Option (b), 2/λ², is the second raw moment E[X²], not a spread measure; it is the trap for anyone who forgets to subtract the square of the mean. Options (c) and (d) have the wrong dimensions altogether: λ has units of 1/time, so a standard deviation must have units of time, i.e. 1/λ, and λ³ in the denominator cannot be right. Tip: for the exponential law remember mean = SD = 1/λ and variance = 1/λ²; for the Poisson law, mean = variance = λ.
+
+Q 2 | mat | Probability & Statistics
+Suppose that 0·1% of the people in a certain area have a disease D and that a mass screening test is used to detect cases. The test gives either a positive or a negative result for each person. Ideally, the test would always give a positive result for a person who has D, and would never do so for a person who has not. In practice the test gives a positive result with probability 99·9% for a person who has D, and with probability 0·2% for a person who has not. What is the probability that a person for whom the test is positive actually has the disease?
+(1) 1/3
+(2) 5/3
+(3) 4/3
+(4) 2/3
+= 1
+~ Use Bayes' theorem. P(D) = 0·001, P(not D) = 0·999, P(+ | D) = 0·999 and P(+ | not D) = 0·002. Total probability of a positive result: P(+) = 0·999 × 0·001 + 0·002 × 0·999 = 0·999 × 0·003. Then P(D | +) = (0·999 × 0·001)/(0·999 × 0·003) = 1/3. So even with a very accurate test, only one in three positives actually has the disease, because healthy people vastly outnumber sick ones and 0·2% of a large healthy population is twice the number of true cases. Options (b) 5/3 and (c) 4/3 exceed 1 and can never be probabilities. Option (d) 2/3 is the probability that a positive person does NOT have the disease, the complement of the answer. Trap: confusing P(+ | D) = 99·9% with P(D | +); the low base rate (prevalence) is what drags the posterior down.
+
+Q 3 | mat | Probability & Statistics
+Let the random variables X and Y have joint density function given by
+f_X,Y(x, y) = c(1 − y), 0 ≤ x ≤ y ≤ 1;  0, otherwise
+Then the marginal density function for X is
+(1) f_X(x) = 6(1/2 − x − x²/2) for 0 ≤ x ≤ 1
+(2) f_X(x) = 6(1/2 + x + x²/2) for 0 ≤ x ≤ 1
+(3) f_X(x) = 6(1/2 + x − x²/2) for 0 ≤ x ≤ 1
+(4) f_X(x) = 6(1/2 − x + x²/2) for 0 ≤ x ≤ 1
+= 4
+~ First find c from normalisation: ∫₀¹ ∫ₓ¹ c(1 − y) dy dx = c ∫₀¹ (1 − x)²/2 dx = c/6 = 1, so c = 6. The marginal of X integrates out y over its allowed range x ≤ y ≤ 1: f_X(x) = 6 ∫ₓ¹ (1 − y) dy = 6[(1 − x) − (1 − x²)/2] = 6(1/2 − x + x²/2) = 3(1 − x)², for 0 ≤ x ≤ 1. Check: it is non-negative and ∫₀¹ 3(1 − x)² dx = 1. Option (a) becomes negative for x near 1 (at x = 1 it gives −6), so it is not a density. Options (b) and (c) integrate to more than 1 over [0, 1] (for (b) the integral is 6 × 7/6 = 7), so they fail normalisation. Tip: always draw the triangular support 0 ≤ x ≤ y ≤ 1 first; the limits of the inner integral come straight from it.
+
+Q 4 | mat | Complex & Vector Analysis
+The continuous-time signal f(t) = e^(−2ωt), where ω is a real constant, is sampled when t ≥ 0 at intervals T. What is the z transform of the resulting sequence of samples?
+(1) z/(z − e^(−2ωT))
+(2) z/(1 − e^(−2ωT))
+(3) z/(z − e^(−ωT))
+(4) z/(z − e^(2ωT))
+= 1
+~ Sampling at t = kT gives the sequence f[k] = e^(−2ωkT) = aᵏ with a = e^(−2ωT), k = 0, 1, 2, … Its z transform is a geometric series: F(z) = Σ aᵏ z^(−k) = 1/(1 − a z⁻¹) = z/(z − a) = z/(z − e^(−2ωT)), valid for |z| > |a|. Option (b) puts 1 in place of z in the denominator, so it is not even the sum of the series. Option (c) uses e^(−ωT), which would be the transform of e^(−ωt), dropping the factor 2 in the exponent. Option (d) has the wrong sign in the exponent and corresponds to the growing signal e^(+2ωt). Tip: Z{aᵏ u[k]} = z/(z − a) is the single most useful z-transform pair; for a sampled exponential e^(−αt), simply put a = e^(−αT).
+
+Q 5 | mat | Complex & Vector Analysis
+If Y(z) = z/(z² − z + 1), then the inverse z transform of Y(z) is
+(1) √(1/3) sin (1/3)kπ
+(2) 2√(1/3) sin (1/3)kπ
+(3) 2√(1/3) cos (1/3)kπ
+(4) 2√(1/3) sin kπ
+= 2
+~ Compare with the standard pair Z{sin(ak)} = z sin a/(z² − 2z cos a + 1). Here 2 cos a = 1, so a = π/3 and sin a = √3/2. Then Y(z) = z/(z² − z + 1) = (1/sin a) × z sin a/(z² − 2z cos a + 1) = (2/√3) Z{sin(kπ/3)}. Hence y[k] = (2/√3) sin(kπ/3) = 2√(1/3) sin(kπ/3). Check by long division: Y(z) = z⁻¹ + z⁻² + 0·z⁻³ − z⁻⁴ − z⁻⁵ + …, i.e. y = 0, 1, 1, 0, −1, −1, …, and (2/√3) sin(kπ/3) gives exactly 0, 1, 1, 0, −1, −1. Option (a) is half the correct amplitude (y[1] would be 1/2). Option (c) gives y[0] = 2/√3 ≠ 0, but the initial value theorem gives y[0] = lim Y(z) as z → ∞ = 0. Option (d) is zero for every integer k.
+
+Q 6 | mat | Calculus
+The temperature distribution T(x) at a distance x, measured from one end, along a bar of length L is given by T(x) = Kx(L − x)(0 ≤ x ≤ L), K = constant. A Fourier series expansion consisting of sine terms only for T(x) is
+(1) (8KL²/π³) Σ (n = 1 to ∞) [1/(2n − 1)³] sin [(2n − 1)πx/L]
+(2) (8KL²/π³) Σ (n = 1 to ∞) [1/(2n − 1)²] sin [(2n − 1)πx/L]
+(3) (8KL³/π³) Σ (n = 1 to ∞) [1/(2n − 1)³] sin [(2n − 1)πx/L]
+(4) (8KL³/π³) Σ (n = 1 to ∞) [1/(2n − 1)²] sin [(2n − 1)πx/L]
+= 1
+~ A sine-only (half-range) series uses bₙ = (2/L) ∫₀^L Kx(L − x) sin(nπx/L) dx. Integrating by parts twice gives bₙ = 4KL²[1 − (−1)ⁿ]/(n³π³), which is 8KL²/(n³π³) for odd n and 0 for even n. Writing n = 2m − 1: T(x) = (8KL²/π³) Σ sin[(2m − 1)πx/L]/(2m − 1)³, option (a). Dimension check: T has units of K × L², so the coefficient must contain L², ruling out (c) and (d) with L³. The coefficients of a smooth function that vanishes at both ends fall off as 1/n³, not 1/n², which rules out (b). Numerical check with K = L = 1: at x = 1/2 the series gives (8/π³)(1 + 1/27 + 1/125 + …) ≈ 0·25 = T(1/2). Tip: a parabola profile always gives 1/n³ coefficients.
+
+Q 7 | mat | Calculus
+Passing a sinusoidal voltage A sin ωt through a half-wave rectifier produces the clipped sine wave shown in the following figure.
+! img/ese24-q7.png
+A Fourier series expansion of the rectified wave is
+(1) f(t) = (A/π)[1 + (π/2) sin ωt + 2 Σ (n = 1 to ∞) cos 2nωt/(4n² − 1)]
+(2) f(t) = (A/π)[1 + (π/2) sin ωt − 2 Σ (n = 1 to ∞) cos 2nωt/(4n² − 1)]
+(3) f(t) = (A/π)[1 − (π/2) sin ωt − 2 Σ (n = 1 to ∞) cos 2nωt/(4n² − 1)]
+(4) f(t) = (A/π)[1 − (π/2) sin ωt + 2 Σ (n = 1 to ∞) cos 2nωt/(4n² − 1)]
+= 2
+~ The half-wave rectified sine (period 2π/ω) has average value A/π, a fundamental term (A/2) sin ωt, and only even cosine harmonics: f(t) = A/π + (A/2) sin ωt − (2A/π) Σ cos 2nωt/(4n² − 1). Factoring A/π gives option (b). Quick checks settle the signs. At t = 0, f = 0: the sum Σ 1/(4n² − 1) = 1/2, so (A/π)[1 + 0 − 2 × 1/2] = 0, which needs the minus sign before the sum (options (a) and (d) would give 2A/π). At ωt = π/2, f = A: the cosine terms give Σ (−1)ⁿ/(4n² − 1) = (2 − π)/4, so (A/π)[1 + π/2 − (2 − π)/2] = A, which needs +(π/2) sin ωt. Option (c) with −(π/2) sin ωt would make the output negative in the first half-cycle, the opposite of the figure. Tip: the DC value A/π is the first thing to check in any rectifier series.
+
+Q 8 | mat | Complex & Vector Analysis
+What is the contour integral ∫_C z² dz along the path C from −1 + j to 5 + 3j and composed of two straight line segments, the first from −1 + j to 5 + j and the second from 5 + j to 5 + 3j?
+(1) −4 + (196/3)j
+(2) −4 − (196/3)j
+(3) 4 − (196/3)j
+(4) 4 + (196/3)j
+= 1
+~ z² is analytic everywhere, so the integral is independent of path and equals F(end) − F(start) with F(z) = z³/3. (5 + 3j)³ = 125 + 3(25)(3j) + 3(5)(9j²) + 27j³ = 125 + 225j − 135 − 27j = −10 + 198j. (−1 + j)³ = (−1 + j)²(−1 + j) = (−2j)(−1 + j) = 2 + 2j. Difference: −12 + 196j. Dividing by 3: ∫_C z² dz = −4 + (196/3)j, option (a). The two-segment description of the path is a distractor: integrating along each segment separately gives the same total. Options (b), (c) and (d) are sign variants that come from mixing up the order of the limits or from an arithmetic slip in expanding the cubes. Tip: before parametrising a contour, check whether the integrand is analytic; if it is, just use the antiderivative at the end points.
+
+Q 9 | mat | Complex & Vector Analysis
+The image in the w plane of the circle |z + 3/4 + j| = 7/4 under the inversion mapping w = 1/z is
+(1) a circle centre (1/2, 2/3) and radius 7/6
+(2) a circle centre (1/2, −2/3) and radius 7/6
+(3) a circle centre (−1/2, 2/3) and radius 7/6
+(4) a circle centre (−1/2, −2/3) and radius 7/6
+= 2
+~ The circle has centre c = −3/4 − j and radius r = 7/4. |c|² = 9/16 + 1 = 25/16, which differs from r² = 49/16, so the circle does not pass through the origin and its image under w = 1/z is again a circle. For |z − c| = r, the image has centre c̄/(|c|² − r²) and radius r/||c|² − r²|. Here |c|² − r² = −24/16 = −3/2 and c̄ = −3/4 + j, so the centre is (−3/4 + j)/(−3/2) = 1/2 − (2/3)j, i.e. (1/2, −2/3), and the radius is (7/4)/(3/2) = 7/6. A numerical check of six points on the circle confirms every image lies at distance 7/6 from (1/2, −2/3). Options (a), (c), (d) have the right radius but a wrong sign in the centre. Trap: inversion conjugates the centre (1/z = z̄/|z|²), so the imaginary part changes sign.
+
+Q 10 | mat | Calculus
+The plane x = 1 intersects the paraboloid z = x² + y² in a parabola. The slope of the tangent line to the parabola at (1, 2, 5) is
+(1) 2
+(2) 6
+(3) 4
+(4) 5
+= 3
+~ In the plane x = 1 the curve is z = 1 + y², a parabola in the y–z plane. Its slope is the partial derivative ∂z/∂y = 2y, evaluated at y = 2: slope = 4. Option (a), 2, is ∂z/∂x = 2x at x = 1, the slope in the wrong direction (that would be the curve cut by the plane y = 2). Option (d), 5, is the z-coordinate of the point, not a slope. Option (b), 6, is the sum of the two partial derivatives, which has no geometric meaning here. Tip: the slope of the curve cut by a plane x = constant is ∂f/∂y; cut by y = constant it is ∂f/∂x. This is exactly the geometric meaning of a partial derivative.
+
+Q 11 | mat | Complex & Vector Analysis
+Suppose we do not know the path of a hang glider, but only its acceleration vector a(t) = −(3 cos t)i − (3 sin t)j + 2k. We also know that initially (at time t = 0) the glider departed from the point (4, 0, 0) with velocity v(0) = 3j. What is the glider's position as a function of t?
+(1) r(t) = (1 + 3 cos t)i − 3 sin t j + t²k
+(2) r(t) = (−1 + 3 cos t)i + 3 sin t j + t²k
+(3) r(t) = (1 − 3 cos t)i + 3 sin t j + t²k
+(4) r(t) = (1 + 3 cos t)i + 3 sin t j + t²k
+= 4
+~ Integrate twice and use the initial conditions. v(t) = ∫a dt = −3 sin t i + 3 cos t j + 2t k + C₁. At t = 0: v(0) = 3j + C₁ = 3j, so C₁ = 0. Then r(t) = ∫v dt = 3 cos t i + 3 sin t j + t² k + C₂. At t = 0: r(0) = 3i + C₂ = 4i, so C₂ = i. Hence r(t) = (1 + 3 cos t)i + 3 sin t j + t²k, option (d): a helix of radius 3 about the line x = 1, rising with z = t². Check the others at t = 0: (b) starts at (2, 0, 0) and (c) at (−2, 0, 0), both wrong. Option (a) starts correctly at (4, 0, 0) but its velocity at t = 0 is −3j, opposite to the given v(0). Tip: always check both r(0) and v(0) against each option.
+
+Q 12 | mat | Calculus
+What is the absolute minimum value of f(x, y) = 2 + 2x + 4y − x² − y² on the triangular region in the first quadrant bounded by the lines x = 0, y = 0, and y = 9 − x?
+(1) −11
+(2) −43
+(3) −61
+(4) −41
+= 3
+~ Interior critical point: fₓ = 2 − 2x = 0, f_y = 4 − 2y = 0 give (1, 2), where f = 7; this is the maximum, since f is a downward paraboloid. The minimum must lie on the boundary. On y = 0: f = 2 + 2x − x², 0 ≤ x ≤ 9, smallest at x = 9: f = 2 + 18 − 81 = −61. On x = 0: f = 2 + 4y − y², smallest at y = 9: f = −43. On y = 9 − x: f = −43 + 16x − 2x², a downward parabola whose smallest values are at the ends, −43 at (0, 9) and −61 at (9, 0). So the absolute minimum is −61 at (9, 0). A grid search over the triangle confirms −61. Option (b), −43, is only the minimum along x = 0. Trap: stopping at the interior critical point, which gives the maximum here.
+
+Q 13 | mat | Calculus
+What is the centroid (δ = 1) of the solid enclosed by the cylinder x² + y² = 4, bounded above by the paraboloid z = x² + y², and bounded below by the xy-plane?
+(1) (0, 0, 3/4)
+(2) (0, 0, 4/3)
+(3) (0, 0, 5/4)
+(4) (0, 0, 4/5)
+= 2
+~ By symmetry x̄ = ȳ = 0. Use cylindrical coordinates, 0 ≤ r ≤ 2, 0 ≤ z ≤ r². Volume V = ∫₀^2π ∫₀² r² · r dr dθ = 2π × 16/4 = 8π. Moment about the xy-plane M = ∫₀^2π ∫₀² (r⁴/2) · r dr dθ = 2π × (1/2)(64/6) = 32π/3. So z̄ = M/V = (32π/3)/(8π) = 4/3, giving (0, 0, 4/3), option (b). Sanity check: a vertical column of height h has its centroid at h/2, and the average column height is V/(area) = 8π/4π = 2, so z̄ must be a little above 1 because the taller outer columns carry more volume; 4/3 fits. Options (a) 3/4 and (d) 4/5 are reciprocals or slips of the right value, and (c) 5/4 comes from an error in the r-power of the moment integral. Tip: in cylindrical coordinates do not forget the Jacobian r in dV = r dr dθ dz.
+
+Q 14 | mat | Calculus
+What is the integral ∫₁² ∫_(1/y)^y √(y/x) e^(√(xy)) dx dy?
+(1) 2e(e + 2)
+(2) 2e(1 − e)
+(3) 2e(e − 2)
+(4) 2e(1 + e)
+= 3
+~ Substitute u = √(xy) in the inner integral with y fixed: x = u²/y, dx = (2u/y) du, and √(y/x) = y/u. The integrand becomes (y/u) e^u (2u/y) du = 2e^u du. Limits: x = 1/y gives u = 1 and x = y gives u = y. So the inner integral is 2(e^y − e). The outer integral: ∫₁² 2(e^y − e) dy = 2[(e² − e) − e] = 2e² − 4e = 2e(e − 2) ≈ 3·905. Numerical integration (scipy dblquad) gives 3·90498, matching. Option (b) is negative, impossible for a positive integrand. Options (a) ≈ 25·65 and (d) ≈ 20·2 are far too large: the integrand is at most 2e² ≈ 14·8 and the region has area 1·5 − ln 2 ≈ 0·81, so the integral must be below 12. Tip: when the exponent contains √(xy), try the substitution u = √(xy); it usually makes the inner integral elementary.
+
+Q 15 | mat | Calculus
+Fourier transform of
+f(t) = sin at, |t| ≤ π/a;  0, |t| > π/a
+is
+(1) 2j sin(πω/a)/(−a² − ω²)
+(2) j sin(πω/a)/(−a² − ω²)
+(3) j sin(πω/a)/(a² − ω²)
+(4) 2aj sin(πω/a)/(ω² − a²)
+= 4
+~ F(ω) = ∫ from −π/a to π/a of sin(at) e^(−jωt) dt. Since sin at is odd, the cosine part vanishes and F(ω) = −2j ∫₀^(π/a) sin(at) sin(ωt) dt. Using 2 sin A sin B = cos(A − B) − cos(A + B): ∫₀^(π/a) sin at sin ωt dt = (1/2)[sin((a − ω)π/a)/(a − ω) − sin((a + ω)π/a)/(a + ω)] = (1/2) sin(πω/a)[1/(a − ω) + 1/(a + ω)] = a sin(πω/a)/(a² − ω²). So F(ω) = −2aj sin(πω/a)/(a² − ω²) = 2aj sin(πω/a)/(ω² − a²), option (d). A numerical check with a = 2, ω = 1·3 gives −1·543j both ways. Options (a), (b), (c) lack the factor a (dimensionally wrong: F must have units of time) and (a), (b) have −a² − ω², which never produces the expected peak near ω = ±a. Trap: a sine pulse gives a purely imaginary, odd transform.
+
+Q 16 | apt | Logical Reasoning
+Brianna, Ryan, Tyler, and Ashley were recently elected as the new class officers (president, vice president, secretary, treasurer) of the sophomore class at Summit College. From the following clues, determine which position each holds.
+1. Ashley is younger than the president but older than the treasurer.
+2. Brianna and the secretary are both the same age, and they are the youngest members of the group.
+3. Tyler and the secretary are next door neighbors.
+(1) Tyler is the president, Ashley is the vice president, Ryan is the secretary, and Brianna is the treasurer.
+(2) Tyler is the president, Ashley is the vice president, Brianna is the secretary, and Ryan is the treasurer.
+(3) Tyler is the president, Ryan is the vice president, Ashley is the secretary, and Brianna is the treasurer.
+(4) Tyler is the president, Ryan is the vice president, Brianna is the secretary, and Ashley is the treasurer.
+= 1
+~ Clue 2 says Brianna and the secretary are two different people who are the youngest, so Brianna is not the secretary; this rules out options (b) and (d) at once. Clue 1 makes Ashley neither president nor treasurer. Ashley cannot be the secretary either: the treasurer is younger than Ashley, but the secretary is among the youngest, so nobody can be younger than the secretary. So Ashley is vice president, which rules out (c). Clue 3 says Tyler is not the secretary, and Brianna is not, so Ryan is the secretary. Brianna, being one of the youngest, cannot be the president (the president is older than Ashley), so Brianna is the treasurer and Tyler the president. Final: Tyler president, Ashley vice president, Ryan secretary, Brianna treasurer, option (a). Checking every assignment of the four posts by brute force leaves only this one. Tip: "X and the secretary" always means X is not the secretary.
+
+Q 17 | apt | Analytical Ability
+You need to buy groceries at the supermarket, deposit a cheque at the credit union, and purchase a book at the bookstore. You can complete the errands in any order; however, you must start and end at your home. The driving time, in minutes, between each of these locations is given in the following figure.
+! img/ese24-q17.png
+What is the route whose total driving time is less than 30 minutes?
+(1) home, bookstore, credit union, supermarket, home
+(2) home, supermarket, bookstore, credit union, home
+(3) home, bookstore, supermarket, credit union, home
+(4) home, supermarket, credit union, bookstore, home
+= 3
+~ From the figure: home–bookstore 7, home–credit union 8·5, home–supermarket 11, bookstore–credit union 6, bookstore–supermarket 4·5, credit union–supermarket 9. Add each route. (a) 7 + 6 + 9 + 11 = 33 min. (b) 11 + 4·5 + 6 + 8·5 = 30 min, which is not less than 30. (c) 7 + 4·5 + 9 + 8·5 = 29 min. (d) 11 + 9 + 6 + 7 = 33 min. Only route (c) is below 30 minutes. Note that (a) and (d) are the same circuit driven in opposite directions, which is why their totals match. With three errands there are only 3 distinct circuits (6 orders, each counted twice), and (c) is the shortest of them, a tiny travelling-salesman problem. Trap: option (b) gives exactly 30, which fails the strict condition "less than 30 minutes".
+
+Q 18 | apt | Logical Reasoning
+Each of four siblings (Anita, Tony, Maria and Jose) is given ₹5000 to invest in the stock market. Each chooses a different stock. One chooses a utility stock, another an automotive stock, another a technology stock, and the other an oil stock.
+1. Anita and the owner of the utility stock purchased their shares through an online brokerage, whereas Tony and the owner of the automotive stock did not.
+2. The gain in value of Maria's stock is twice the gain in value of the automotive stock.
+3. The technology stock is traded on NASDAQ, whereas the stock that Tony bought is traded on the New York Stock Exchange.
+From the above clues, match the name of the sibling and stock bought.
+(1) Maria: the utility stock; Jose: the automotive stock; Anita: the technology stock; Tony: the oil stock
+(2) Maria: the utility stock; Anita: the automotive stock; Jose: the technology stock; Tony: the oil stock
+(3) Maria: the utility stock; Tony: the automotive stock; Anita: the technology stock; Jose: the oil stock
+(4) Jose: the utility stock; Maria: the automotive stock; Anita: the technology stock; Tony: the oil stock
+= 1
+~ Clue 1: Anita is not the utility owner, and Tony is neither the utility nor the automotive owner. Also Anita used an online broker while the automotive owner did not, so Anita is not automotive. Clue 2: Maria is not automotive. Clue 3: Tony is not technology. So Tony, being none of utility, automotive or technology, owns oil. Anita, being none of utility, automotive or oil, owns technology. Maria is then utility (not automotive), and Jose is automotive. This is option (a). A brute-force check of all 24 assignments leaves only this one. Option (b) gives Anita the automotive stock, against clue 1. Option (c) gives Tony the automotive stock, against clue 1. Option (d) gives Maria the automotive stock, against clue 2. Tip: in matching puzzles, mark every "not" in a grid first; a row with three crosses fixes itself.
+
+Q 19 | apt | Quantitative Aptitude
+If six people greet each other at a meeting by shaking hands with one another, how many handshakes will take place?
+(1) 14
+(2) 16
+(3) 15
+(4) 18
+= 3
+~ Each handshake involves an unordered pair of people, so the count is the number of ways to choose 2 out of 6: ⁶C₂ = 6 × 5/2 = 15. Another way to see it: the first person shakes hands with 5 others, the second with 4 new people, then 3, 2, 1, giving 5 + 4 + 3 + 2 + 1 = 15. Option (d), 18, and the others come from counting wrongly; for example 6 × 5 = 30 counts each handshake twice (A with B and B with A), and halving is essential. In graph terms the answer is the number of edges in the complete graph K₆, which is n(n − 1)/2. Tip: handshakes, matches in a round-robin league and lines through n points (no three collinear) are all ⁿC₂.
+
+Q 20 | apt | Quantitative Aptitude
+Anuhya picks a number. She doubles the number, squares the result, divides the square by 3, subtracts 30 from the quotient, and gets 18. What are the possible numbers that Anuhya could have picked?
+(1) 6 or −6
+(2) 16 or −16
+(3) 26 or −26
+(4) 36 or −36
+= 1
+~ Let the number be x. Doubling gives 2x, squaring gives 4x², dividing by 3 gives 4x²/3, and subtracting 30 gives 4x²/3 − 30 = 18. So 4x²/3 = 48, x² = 36 and x = 6 or −6. Check with 6: 12, 144, 48, 18. Check with −6: −12, 144, 48, 18. Both work because squaring removes the sign. The other options fail at once: for 16, 4 × 256/3 − 30 ≈ 311, far from 18; 26 and 36 are even larger. Tip: work backwards through the steps: 18 + 30 = 48, 48 × 3 = 144, √144 = ±12, ±12/2 = ±6.
+
+Q 21 | apt | Quantitative Aptitude
+Nothing is known about the personal life of the ancient Greek mathematician Diophantus except for the information in the following:
+"Diophantus passed 1/6 of his life in childhood, 1/12 in youth, and 1/7 more as a bachelor. Five years after his marriage was born a son who died four years before his father, at 1/2 his father's (final) age." How old was Diophantus when he died?
+(1) 64
+(2) 54
+(3) 74
+(4) 84
+= 4
+~ Let L be his age at death. Childhood L/6, youth L/12, bachelorhood L/7, then 5 years to the son's birth, the son's life L/2, and finally 4 more years. So L/6 + L/12 + L/7 + 5 + L/2 + 4 = L. The LCM of 6, 12, 7, 2 is 84: (14 + 7 + 12 + 42)L/84 + 9 = L, i.e. 75L/84 + 9 = L, so 9L/84 = 9 and L = 84. Check: 14 + 7 + 12 + 5 + 42 + 4 = 84. A quicker route: L must be divisible by 6, 12, 7 and 2, so L is a multiple of 84, and of the options only 84 qualifies. Options 64, 54 and 74 are not divisible by 7 or 12, so the fractions of his life would not be whole years. Tip: in "fraction of life" puzzles, the LCM of the denominators usually is the answer or a strong hint.
+
+Q 22 | apt | Quantitative Aptitude
+Select a two-digit number between 50 and 100. Add 83 to your number. From this number form a new number by adding the digit in the hundreds place to the number formed by the other two digits (the digits in the tens place and the ones place). Now subtract this newly formed number from your original number, to arrive at the final result. What is the final result?
+(1) 16
+(2) 26
+(3) 36
+(4) 46
+= 1
+~ Let the number be n, 50 < n < 100. Then n + 83 lies between 134 and 182, so its hundreds digit is 1 and the last two digits form n + 83 − 100 = n − 17. The new number is 1 + (n − 17) = n − 16. Subtracting from the original: n − (n − 16) = 16, whatever n was chosen. Example: n = 75: 75 + 83 = 158, 1 + 58 = 59, 75 − 59 = 16. Checking every n from 51 to 99 in Python always gives 16. This is the classic "magic number" trick: adding 83 and then moving the hundreds digit is the same as subtracting 99 − 83 = 16 overall. Options 26, 36 and 46 never appear. Tip: for such "think of a number" puzzles, use algebra with n; the variable cancels and leaves the constant answer.
+
+Q 23 | apt | Quantitative Aptitude
+An activities director for a cruise ship has surveyed 240 passengers. Of the 240 passengers, 135 like swimming, 80 like swimming and dancing, 150 like dancing, 40 like swimming and games, 65 like games, 25 like dancing and games, 15 like all three activities. How many passengers like exactly two of the three types of activities?
+(1) 220
+(2) 20
+(3) 30
+(4) 100
+= 4
+~ The pairwise figures (80, 40, 25) each include the 15 who like all three. Exactly swimming and dancing only = 80 − 15 = 65; swimming and games only = 40 − 15 = 25; dancing and games only = 25 − 15 = 10. Total exactly two = 65 + 25 + 10 = 100, or in one step (80 + 40 + 25) − 3 × 15 = 100. For completeness: passengers liking at least one = 135 + 150 + 65 − 80 − 40 − 25 + 15 = 220, which is option (a), the trap answer for a different question. Option (b), 20, and (c), 30, are not supported by any combination of the data. Trap: subtracting the triple overlap only once (145 − 15 = 130) or forgetting it altogether (145). In a Venn diagram, always fill the centre first and work outwards.
+
+Q 24 | apt | Analytical Ability
+The following map shows the 10 bridges and 3 islands between the suburbs of North Bay and South Bay. During your morning workout, you decide to jog over each bridge exactly once. Which one of the following statements is correct?
+! img/ese24-q24.png
+(1) You want to start from North Bay and that your workout concludes after you jog over the 'D' bridge.
+(2) You want to start from North Bay and that your workout concludes after you jog over the 'E' bridge.
+(3) You want to start from North Bay and that your workout concludes after you jog over the 'H' bridge.
+(4) You want to start from North Bay and that your workout concludes after you jog over the 'G' bridge.
+= 2
+~ Treat each land mass as a vertex and each bridge as an edge. North Bay: J, I, H (degree 3). South Bay: A, B, C, D (4). Left island: J, A, B, F (4). Middle island: F, I, C, E, G (5). Right island: E, G, H, D (4). A route crossing every bridge exactly once is an Euler path; it exists only when exactly two vertices have odd degree, and it must start at one and end at the other. Here the odd vertices are North Bay and the middle island, so starting from North Bay the jog must end on the middle island, arriving over one of its bridges. E joins the right island to the middle island, so finishing over E is possible, e.g. J, A, B, F, I, H, D, C, G, E. Bridges D and H do not touch the middle island, so (a) and (c) are impossible. Tip: count bridge-ends on each land mass; the odd ones fix the start and finish.
+
+Q 25 | apt | Data Interpretation
+Fifty people were asked to rank their preferences of five varieties of chocolate candy, using 1 for their favorite and 5 for their least favorite. The results are shown in the table below.
+Rankings
+Caramel center | 5 | 4 | 4 | 4 | 2 | 4
+Vanilla center | 1 | 5 | 5 | 5 | 5 | 5
+Almond center | 2 | 3 | 2 | 1 | 3 | 3
+Toffee center | 4 | 1 | 1 | 3 | 4 | 2
+Solid chocolate | 3 | 2 | 3 | 2 | 1 | 1
+Number of voters | 17 | 11 | 9 | 8 | 3 | 2
+According to the table (see the column in grey), three voters ranked solid chocolate first, caramel centers second, almond centers third, toffee centers fourth, and vanilla centers fifth. According to this table, which variety of candy would win the taste test using the plurality voting system?
+(1) Almond centers
+(2) Vanilla centers
+(3) Toffee centers
+(4) Caramel centers
+= 3
+~ Plurality voting counts only first-place votes. Read the "1" in each column and add the voters: Vanilla is first in the column of 17 voters, so 17. Toffee is first in the columns of 11 and 9 voters, so 20. Almond is first in the column of 8 voters, so 8. Solid chocolate is first in the columns of 3 and 2 voters, so 5. Caramel is never first, so 0. Total 17 + 20 + 8 + 5 = 50, which checks. Toffee centers, with 20 first-place votes, win under plurality. Vanilla (17) is the trap: it has the single largest column, but toffee wins by combining two columns. Almond would do much better under a Borda count (it is ranked high by almost everyone), which shows that the winner depends on the voting method. Caramel has no first-place votes at all. Tip: plurality ignores everything except the top row of each ballot.
+
+Q 26 | apt | Data Interpretation
+The members of a club are going to elect a president from four nominees. In each first-place vote receives 4 points, each second-place vote receives 3 points, each third-place vote receives 2 points, and each last place vote receives 1 point. If the 100 members of the club mark their ballots as shown in the table below, who will be elected president?
+Rankings
+Avalon | 2 | 2 | 2 | 2 | 3 | 2
+Branson | 1 | 4 | 4 | 4 | 2 | 1
+Columbus | 3 | 3 | 1 | 3 | 1 | 3
+Dunkirk | 4 | 1 | 3 | 1 | 4 | 4
+Number of voters | 30 | 24 | 18 | 12 | 10 | 6
+(1) Avalon
+(2) Branson
+(3) Columbus
+(4) Dunkirk
+= 1
+~ This is the Borda count: points = 5 − rank. Avalon (ranks 2, 2, 2, 2, 3, 2): 3×30 + 3×24 + 3×18 + 3×12 + 2×10 + 3×6 = 90 + 72 + 54 + 36 + 20 + 18 = 290. Branson (1, 4, 4, 4, 2, 1): 4×30 + 1×24 + 1×18 + 1×12 + 3×10 + 4×6 = 228. Columbus (3, 3, 1, 3, 1, 3): 2×30 + 2×24 + 4×18 + 2×12 + 4×10 + 2×6 = 256. Dunkirk (4, 1, 3, 1, 4, 4): 1×30 + 4×24 + 2×18 + 4×12 + 1×10 + 1×6 = 226. Total 1000 = 100 voters × 10 points, a useful check. Avalon wins with 290 without a single first-place vote, because every voter ranks Avalon second or third. Branson has the most first-place votes (36) and would win under plurality, which is the trap here. Tip: the Borda count rewards broadly acceptable candidates.
+
+Q 27 | apt | Logical Reasoning
+Study the given information carefully and answer the question:
+There are seven books, one each of Psychology, Hindi, English, Sociology, Economics, Education and Accountancy lying on a table one above the other. Sociology is on the top of all books. Accountancy is immediately below Education which is immediate below Sociology. Economics is immediately above Psychology but not in the middle. Hindi is immediately below Psychology.
+Which three books are between Accountancy and Hindi?
+(1) English, Economics and Psychology
+(2) Economics, Psychology and Education
+(3) Economics, Psychology and Hindi
+(4) Cannot be determined
+= 1
+~ Number positions from the top. Sociology 1, Education 2, Accountancy 3. Economics, Psychology and Hindi must be consecutive in that order and fit in positions 4 to 7. The middle of seven is position 4, and Economics is not in the middle, so Economics cannot be 4; it must be 5, giving Psychology 6 and Hindi 7. English takes the only free place, 4. The stack is Sociology, Education, Accountancy, English, Economics, Psychology, Hindi. Between Accountancy (3) and Hindi (7) lie English, Economics and Psychology, option (a). Option (b) includes Education, which is above Accountancy. Option (c) includes Hindi itself. Option (d) is wrong because the "not in the middle" clue removes the only alternative arrangement. Tip: in stacking puzzles, place the fixed items first, then slide the linked block into the remaining gap.
+
+Q 28 | apt | Logical Reasoning
+Read the information given below and answer the question:
+There is a group of five girls. Hasini is second in height but younger than Madhavi. Pooja is taller than Pranati but younger in age. Madhavi and Pranati are of the same age but Madhavi is tallest among them. Neelam is taller than Pooja and elder to Madhavi.
+If they are arranged in the descending order of their ages who will be in fourth position?
+(1) Neelam
+(2) Hasini
+(3) Pranati
+(4) Data inadequate
+= 4
+~ Collect only the age clues. Neelam is elder to Madhavi. Madhavi and Pranati are of the same age. Hasini is younger than Madhavi. Pooja is younger than Pranati. So the order is: Neelam (oldest), then Madhavi and Pranati together, then Hasini and Pooja. The clues compare Hasini with Madhavi and Pooja with Pranati, but never Hasini with Pooja, so either could be older. Hence the fourth position could be Hasini or Pooja, and it cannot be fixed: data inadequate. Option (a) Neelam is first, not fourth. Option (c) Pranati shares the second-third block with Madhavi. Option (b) Hasini is only one of two possibilities. The height clues (Hasini second tallest, Madhavi tallest, and so on) are distractors for this question. Trap: assuming that "second in height" also says something about age.
+
+Q 29 | apt | Logical Reasoning
+Read the following information and answer the question:
+Seven students P, Q, R, S, T, U and V take a series of tests. No two students get similar marks. V always scores more than P. P always scores more than Q. Each time either R scores the highest and T gets the least, or alternatively S scores the highest and U or Q scores the least.
+If V is ranked fifth, which one of the following is correct?
+(1) S scores the highest
+(2) R is ranked second
+(3) T is ranked third
+(4) Q is ranked fourth
+= 1
+~ V > P > Q and V is fifth, so P and Q must take the only places below V: P sixth and Q seventh. Q is therefore the lowest scorer. Under the first alternative T would have to be last, which is impossible because Q is last; so the second alternative applies: S scores the highest and Q the least. Hence (a) is correct. Option (b) need not hold: positions 2 to 4 are shared by R, T and U in any order, so R being second is possible but not certain. Option (c) is similarly only possible, not certain. Option (d) is false because Q is seventh. Tip: when a chain like V > P > Q is pinned at one end, it often forces the bottom places and decides which alternative rule applies.
+
+Q 30 | apt | Quantitative Aptitude
+A man has a certain number of small boxes to pack into parcels. If he packs 3, 4, 5 or 6 in a parcel, he is left one, if he packs 7 in a parcel, none is left over. What is the number of boxes, he may have to pack?
+(1) 106
+(2) 301
+(3) 309
+(4) 400
+= 2
+~ Leaving 1 with 3, 4, 5 and 6 per parcel means N − 1 is divisible by LCM(3, 4, 5, 6) = 60, so N = 60k + 1: 61, 121, 181, 241, 301, … The extra condition is that N is divisible by 7. 61, 121, 181 and 241 are not, but 301 = 7 × 43, so N = 301 is the smallest such number (the next is 721). Check the options directly: 106 leaves remainder 1 with 3 and 5 but not with 4 (106 = 4 × 26 + 2). 309 is 3 × 103, remainder 0 with 3. 400 is divisible by 4 and 5. Only 301 satisfies every condition. Tip: "same remainder r for several divisors" means N = LCM × k + r; then test the remaining condition against that short list.
+
+Q 31 | ict | Computer Networks
+Which one of the following transmission media is/are used for the remote control communication for televisions, VCRs, and stereos etc.?
+(1) Fiber optics
+(2) Fiber cables
+(3) The electromagnetic spectrum
+(4) Unguided infrared and millimeter waves
+= 4
+~ Remote controls for TVs, VCRs and stereos use unguided (wireless) infrared signals. Infrared and millimetre waves are widely used for short-range communication: they are cheap, directional and easy to build, but cannot pass through walls. That last property is an advantage for remotes, since the remote in one room does not interfere with the TV in the next. Options (a) and (b), optical fibre, are guided media that need a physical cable, which a handheld remote obviously does not use. Option (c), "the electromagnetic spectrum", is far too general: radio, microwaves, infrared, visible light and X-rays are all part of it, so it does not identify the medium. Tip: in the classification of transmission media, guided media are twisted pair, coaxial cable and optical fibre; unguided media are radio waves, microwaves and infrared, and infrared is the one for very short line-of-sight links.
+
+Q 32 | ict | Computer Networks
+Which one of the following protocols is used to wrap IP packets with the additional feature of multiplexing and de-multiplexing processes using a single IP address?
+(1) User Datagram Protocol
+(2) Transport Control Protocol
+(3) Internet Protocol
+(4) Point-to-Point Protocol
+= 1
+~ UDP is a thin transport-layer protocol. It adds very little to IP: essentially a header with source and destination port numbers, a length and a checksum. The port numbers are what allow many processes on one host, sharing a single IP address, to send and receive datagrams; the transport layer multiplexes outgoing data from several processes and de-multiplexes incoming data to the right process. So UDP is IP plus process-to-process multiplexing, nothing more. Option (b) is misnamed (the real protocol is the Transmission Control Protocol); TCP also uses ports but adds much more, such as connection set-up, reliability, flow and congestion control, so it is not simply a wrapper. Option (c), IP, delivers packets host to host and has no notion of processes. Option (d), PPP, is a data-link protocol for point-to-point links. Tip: "connectionless, minimal, ports only" means UDP.
+
+Q 33 | ict | Computing & Software
+Which one of the following code modules is/are used where the browser fetches from a special directory on the disk and installs as an extension to itself?
+(1) Uniform Resource Locators
+(2) Browser
+(3) Plug-in
+(4) Client server
+= 3
+~ A plug-in is a third-party code module that the browser loads from a special directory on the disk and installs as an extension to itself. It runs inside the browser process and handles content types the browser cannot display on its own; historically PDF viewers and media players were provided this way. Because it runs inside the browser, it can access the current page and change its appearance. A helper application, by contrast, is a separate program that runs as its own process. Option (a), a URL, is just the address that names a web page; it is not code. Option (b), the browser, is the program that loads plug-ins, not the module itself. Option (d), client-server, is the overall architecture of the Web, not a code module. Tip: plug-in = runs inside the browser; helper application = separate program launched by the browser.
+
+Q 34 | ict | Computing & Software
+Which one of the following features is/are used when a website is complex, consisting of many pages produced by multiple authors working for the same company, often desirable to have a way to prevent a different page from having a different appearance?
+(1) Checkbox
+(2) Style sheets
+(3) Table
+(4) Forms
+= 2
+~ Style sheets (Cascading Style Sheets, CSS) separate the content of a page from its presentation. Fonts, colours, margins, heading styles and layout are defined once in a style sheet, and every page simply links to it. When many authors write pages for the same company site, using a common style sheet keeps all pages consistent, and changing the look of the whole site needs an edit in one file only. Option (a), a checkbox, is a form input element for user choices. Option (c), a table, arranges content in rows and columns but does nothing to enforce a uniform appearance across pages. Option (d), forms, collect input from users and send it to the server. Tip: HTML says what the content is (structure), CSS says how it looks (presentation); this separation is the core idea tested here.
+
+Q 35 | ict | Computing & Software
+Which one of the languages is used to develop the web pages in the structured and for automated processing?
+(1) eXtensible Markup Language
+(2) Hypertext Markup Language
+(3) eXtended Hyper Text Markup Language
+(4) Markup Language
+= 1
+~ XML (eXtensible Markup Language) describes web content in a structured way. The author defines tags that say what the data is (for example a book's title, author and price), not how it should look. Because the meaning of each item is marked up, programs can process XML documents automatically, for example to search, sort or exchange data between applications. HTML, option (b), is a presentation-oriented language with a fixed set of tags that tell the browser how to display content; it does not describe the meaning of the data, which makes automated processing hard. Option (c) is a garbled name for XHTML (eXtensible HyperText Markup Language), which is HTML rewritten under XML rules. Option (d), "Markup Language", is a generic term, not a specific language. Tip: HTML is for displaying data; XML is for describing and carrying data.
+
+Q 36 | ict | Computing & Software
+Which one of the following interfaces is used to allow web servers to talk to back-end programs and scripts that can accept input and generate HTML pages in response?
+(1) Application Programming Interface
+(2) User Interface
+(3) Application Interface Marker
+(4) Common Gateway Interface
+= 4
+~ The Common Gateway Interface (CGI) is a standardised interface that lets a web server pass a request, such as data from an HTML form, to a back-end program or script (written in Perl, Python, C and so on). The script processes the input, for example by querying a database, and writes an HTML page back to the server, which returns it to the browser. CGI was the original mechanism for dynamic web pages. Option (a), an API, is a general term for any programming interface between software components, not the specific web server to script interface asked about. Option (b), a user interface, is the part of a system a person interacts with. Option (c), "Application Interface Marker", is not a standard term. Tip: CGI scripts usually live in a cgi-bin directory on the server; later technologies such as PHP, JSP and ASP do the same job more efficiently.
+
+Q 37 | ict | Computer Networks
+Which one of the following status code responses gives the internal server error?
+(1) 200
+(2) 500
+(3) 100
+(4) 300
+= 2
+~ HTTP status codes are grouped by their first digit. 1xx: informational (e.g. 100 Continue). 2xx: success (200 OK). 3xx: redirection (300 Multiple Choices, 301 Moved Permanently). 4xx: client error (404 Not Found, 403 Forbidden). 5xx: server error, and 500 is specifically "Internal Server Error", meaning the server met an unexpected condition and could not complete the request. So 500 is the answer. Option (a), 200, is the normal success response. Option (c), 100, tells the client to continue sending its request. Option (d), 300, indicates that several representations are available and the client must choose. Tip: remember the first digit: 4xx means the client made a mistake (bad URL, no permission), 5xx means the server failed (bug, overload, gateway problem such as 502 or 503).
+
+Q 38 | eth | Professional Ethics
+Which of the following issues were addressed while establishing an IT Policy?
+1. Respect of the intellectual rights of others, including trade secrets, copyrights, patents, and trademarks
+2. Inappropriate use of IT resources, such as Web surfing, blogging, personal emailing, and other use of computers for purposes other than business
+3. The need to protect the security of IT resources through adherence to good security practices, such as not sharing user IDs and passwords, using hard-to-guess passwords, and frequently changing passwords.
+4. The use of the computer to intimidate, harass, or insult others through abusive language in emails and by other means.
+Select the correct answer using the code given below:
+(1) 1 and 3 only
+(2) 2 and 3 only
+(3) 2, 3 and 4 only
+(4) 1, 2, 3 and 4
+= 4
+~ An organisation's IT usage policy sets the rules for how employees may use computers, networks and data. A sound policy covers all four issues listed. (1) Respect for others' intellectual property, so that employees do not copy software, music or documents illegally or leak trade secrets. (2) Inappropriate use of company IT resources, such as personal web surfing, blogging and personal email during work. (3) Security of IT resources through good practice: not sharing IDs and passwords, using strong passwords and changing them often. (4) Use of computers to intimidate, harass or insult others, for example abusive emails, which can create legal liability for the employer. Since every statement describes a standard element of an IT policy, the answer is 1, 2, 3 and 4. The other options each leave out at least one item that such policies always address. Tip: an IT policy is about protecting the organisation legally, ethically and technically, so expect it to be broad.
+
+Q 39 | ict | Computer Networks
+Which one of the following is a harmful program that resides in the active memory of the computer and duplicates itself without human intervention, often sending copies of themselves to other computers by email?
+(1) Worms
+(2) Viruses
+(3) Bugs
+(4) Spam
+= 1
+~ A worm is a harmful program that resides in the active memory of a computer and duplicates itself without any human action, often sending copies of itself to other computers by email or across the network. The key difference from a virus, option (b), is independence: a virus attaches itself to a file or program and spreads only when a person runs that file or opens the infected attachment. Worms spread by themselves and can therefore infect huge numbers of machines very quickly; famous examples include Code Red, SQL Slammer and ILOVEYOU. Option (c), a bug, is an unintended error in software, not malicious code. Option (d), spam, is unsolicited bulk email, a nuisance rather than a self-replicating program. Tip: "self-propagating without human intervention" is the signature phrase for a worm.
+
+Q 40 | ict | Computer Networks
+Which one of the following attacks is one in which a malicious hacker takes over computers via the Internet and causes them to flood a target site with demands for data and other small tasks?
+(1) Rootkits
+(2) Distributed Denial-of-Service
+(3) Phishing
+(4) Smishing
+= 2
+~ In a distributed denial-of-service (DDoS) attack, the attacker first takes control of many computers over the Internet (the compromised machines are called zombies, and together they form a botnet). On command, all of them flood a target website with requests for data and other small tasks. The flood does not steal anything; it simply consumes the target's bandwidth and processing capacity so that legitimate users cannot be served. Option (a), a rootkit, is software that gives an intruder hidden administrator-level access to one computer. Option (c), phishing, uses fraudulent emails to trick people into revealing personal data. Option (d), smishing, is the same fraud carried out by SMS text messages. Tip: "distributed" means many attacking machines; "denial of service" means the goal is to make the service unavailable, not to steal data.
+
+Q 41 | ict | Computer Networks
+Which one of the following is a set of programs that enables its user to gain administrator-level access to a computer without the end user's consent or knowledge?
+(1) Distributed Denial-of-Service
+(2) Phishing
+(3) Smishing
+(4) Rootkit
+= 4
+~ A rootkit is a set of programs that lets its user gain administrator-level ("root") access to a computer without the owner's consent or knowledge. Once installed, typically through a hidden vulnerability or a trojan, the attacker can control the machine remotely, run programs, change settings and view files, and the rootkit hides its own presence from normal tools, which makes it very hard to detect and remove. Option (a), DDoS, is an attack that floods a target with traffic from many machines; it is an attack type, not a set of programs giving access. Option (b), phishing, tricks users into revealing data through fake emails or websites. Option (c), smishing, is phishing by SMS. Tip: the name says it: "root" is the administrator account in Unix and "kit" is a set of tools.
+
+Q 42 | ict | Computer Networks
+Which one of the following is software and/or hardware that monitor system and network resources and activities, and notify network security personnel when it detects network traffic that attempts to circumvent the security measures of a networked computer environment?
+(1) An intrusion detection system
+(2) A protection of evidence and activity logs system
+(3) A critical internet security threats system
+(4) An illusion detection system
+= 1
+~ An intrusion detection system (IDS) is software and/or hardware that monitors system and network resources and activities, and notifies network security staff when it detects traffic that tries to get around the security measures of the networked environment. It works either by matching known attack signatures or by spotting unusual behaviour compared with a normal baseline. An IDS detects and alerts; an intrusion prevention system (IPS) goes further and blocks the traffic. Options (b) and (c) describe other parts of security management, such as keeping logs as evidence or tracking threat lists, and are not the standard name of the monitoring tool. Option (d), "illusion detection system", is a distractor built to look like the right term. Tip: a firewall blocks traffic by rules at the boundary; an IDS watches traffic inside and raises an alarm.
+
+Q 43 | ict | Computer Networks
+Which one of the following involves for the examination of Internet records to track down the identity of someone who posted in a discussion forum on one Website might search for clues to the poster's identity on Facebook, Twitter, and other online sources?
+(1) Pornography
+(2) Internet filter
+(3) Doxing
+(4) Internet censorship
+= 3
+~ Doxing (from "docs", documents) is the practice of examining Internet records to uncover the identity and personal details of someone, for example tracking down an anonymous poster on one forum by searching for clues on Facebook, Twitter and other online sources, and then often publishing the information. It is a serious privacy and ethical issue because the exposed person can face harassment. Option (b), an Internet filter, is software that blocks access to certain websites or content. Option (d), Internet censorship, is the control or suppression of what can be published or viewed online, usually by a government. Option (a), pornography, is unrelated to identifying a person. Tip: doxing combines small, individually public clues (user names, photos, writing style) into an identity, which is why anonymity online is weaker than it appears.
+
+Q 44 | eth | Professional Ethics
+Which one of the following Acts mandates schools and libraries in India to use some form of technological protection to block computer access to obscene material, pornography, and anything else considered harmful to minors?
+(1) Telecommunications Act
+(2) Child Online Protection Act
+(3) Children's Internet Protection Act
+(4) Communications Decency Act
+= 3
+~ The Children's Internet Protection Act (CIPA), passed in 2000, requires schools and libraries that receive federal E-rate funding to use some form of technological protection (an Internet filter) to block computer access to obscene material, pornography and anything else harmful to minors. Unlike earlier laws it survived legal challenge, because it ties the requirement to funding rather than banning speech outright. (The Act is a United States law; the question's reference to India appears to be a slip in the paper.) Option (a), the Telecommunications Act 1996, was a broad overhaul of telecom law. Option (d), the Communications Decency Act, was part of that Act and tried to criminalise indecent online material; its main provisions were struck down. Option (b), the Child Online Protection Act 1998, aimed at commercial websites and was also blocked by courts. Tip: "schools and libraries" plus "filter" points to CIPA.
+
+Q 45 | eth | Professional Ethics
+Which of the following Acts is required for the commercial emailers in sending out messages that advertise a commercial product or service?
+(1) Controlling the Assault of Non-Solicited Pornography and Marketing Act
+(2) Communications Assistance for Law Enforcement Act
+(3) Communications Act of 1934
+(4) Communications Decency Act
+= 1
+~ The CAN-SPAM Act (Controlling the Assault of Non-Solicited Pornography and Marketing Act, 2003) sets the rules for commercial email that advertises a product or service. It requires accurate header and routing information, a subject line that is not deceptive, identification of the message as an advertisement, a valid physical postal address of the sender, and a working opt-out mechanism that must be honoured promptly. It also bans harvesting addresses and requires warning labels on sexually explicit email. Option (b), CALEA, requires telecom carriers to design their equipment so that law enforcement can carry out lawful wiretaps. Option (c), the Communications Act of 1934, created the Federal Communications Commission and regulates broadcasting and telephony. Option (d), the Communications Decency Act, dealt with indecent material online. Tip: CAN-SPAM does not ban bulk email; it regulates how commercial email must be sent.
+
+Q 46 | eth | Professional Ethics
+What are the three stages in the Development of Professional Identity?
+(1) Possessing Knowledge, Professional Services, Self-Defining or Integrated Professional
+(2) Independent Operator, Professional Services, Self-Defining or Integrated Professional
+(3) Possessing Knowledge, Team-Oriented Idealist, Self-Defining or Integrated Professional
+(4) Independent Operator, Team-Oriented Idealist, Self-Defining or Integrated Professional
+= 4
+~ Research on professional identity formation (used in engineering ethics texts) describes three stages. Stage 1, the Independent Operator: the newcomer sees the profession mainly as a set of tasks and rules and focuses on self-interest and doing the job correctly. Stage 2, the Team-Oriented Idealist: the person identifies with the group, adopts its ideals and wants to meet the expectations of colleagues and the profession. Stage 3, the Self-Defining or Integrated Professional: the person has internalised the profession's values, holds them as their own and can act on them independently, even against group pressure. Options (a) and (c) start with "Possessing Knowledge", and options (a) and (b) include "Professional Services"; these are features of a profession, not stages of identity. Only option (d) lists the three stages in order. Tip: the stages move from self, to team, to integrated self, similar to Kohlberg's pre-conventional, conventional and post-conventional levels.
+
+Q 47 | eth | Professional Ethics
+The first of the Fundamental Canons of the code of the National Society of Professional Engineers says that engineers shall hold
+(1) paramount the safety, health, and welfare of the public
+(2) devotion to clients as the first responsibility
+(3) devotion to his employer
+(4) devotion to the public
+= 1
+~ The NSPE Code of Ethics lists six Fundamental Canons. The first says that engineers, in the fulfilment of their professional duties, shall hold paramount the safety, health and welfare of the public. The others are: perform services only in areas of their competence; issue public statements only in an objective and truthful manner; act for each employer or client as faithful agents or trustees; avoid deceptive acts; and conduct themselves honourably, responsibly, ethically and lawfully so as to enhance the honour of the profession. Options (b) and (c) refer to clients and employers; the duty to them is the fourth canon ("faithful agents or trustees"), and it is explicitly subordinate to public safety. Option (d), "devotion to the public", is vague wording and not the text of the canon. Tip: the word "paramount" is the key: when duties conflict, public safety overrides loyalty to the employer or client.
+
+Q 48 | eth | Values & Responsibility
+A very compassionate man, Engineer Bernard Amadei in 2001 was profoundly affected by the poor living conditions in underdeveloped countries, such as the absence of clean water. He founded EWB-USA in 2001 for improving the living condition of the poor. Engineering students in EWB are responsible for many projects throughout the world that have enhanced human well-being. What is the full form of the term EWB?
+(1) Economically Water Boys
+(2) Engineers Well to do Boys
+(3) Engineers Without Borders
+(4) Engineers Water Boys
+= 3
+~ EWB stands for Engineers Without Borders. Bernard Amadei, a civil engineering professor at the University of Colorado Boulder, founded EWB-USA in 2001 after a visit to Belize, where he saw children carrying water instead of attending school. EWB-USA partners volunteer engineers and engineering students with communities in developing countries to build sustainable water supply, sanitation, energy, bridges and buildings. It is often cited in engineering ethics as an example of "aspirational" or positive ethics: going beyond avoiding harm to actively promoting human well-being. The name follows Médecins Sans Frontières (Doctors Without Borders). The other options, (a), (b) and (d), are invented expansions built from words in the question such as "water". Tip: engineering ethics textbooks contrast preventive ethics (avoiding wrongdoing) with aspirational ethics (doing good), and EWB is the standard example of the latter.
+
+Q 49 | eth | Values & Responsibility
+Consider the following statements:
+The philosopher W. D. Ross, who constructed a list of basic duties or obligations, which he called prima facie duties. His lists of prima facie duties are given below:
+1. Duties resting on previous acts
+2. Duties of gratitude, Duties of justice
+3. Duties of beneficence, Duties of self-improvement
+4. Duties to injure others, unexceptional to be widely practiced
+Which of the above statements are correct?
+(1) 1, 2 and 4
+(2) 1, 3 and 4
+(3) 1, 2 and 3
+(4) 2, 3 and 4
+= 3
+~ W. D. Ross listed prima facie duties, obligations that bind unless overridden by a stronger duty in a particular situation. His list: duties resting on previous acts of one's own (fidelity, i.e. keeping promises, and reparation for wrongs done); duties of gratitude; duties of justice; duties of beneficence; duties of self-improvement; and duties of non-maleficence, i.e. not to injure others. Statements 1, 2 and 3 therefore match his list. Statement 4 turns non-maleficence on its head: Ross's duty is NOT to injure others, and there is no duty to injure anyone. So the correct set is 1, 2 and 3, option (c). Options (a), (b) and (d) all include statement 4. Tip: Ross's approach is pluralistic: there is no single master principle, and when prima facie duties conflict, practical judgement decides which one is the actual duty in that case.
+
+Q 50 | eth | Values & Responsibility
+What are the types of Moral Judgments?
+(1) Permissible, Intent, Obligatory, Standpoint
+(2) Professional, Impermissible, Obligatory, Supererogatory
+(3) Permissible, Impermissible, Obligatory, Supererogatory
+(4) Professional, Impermissible, Obligatory, Standpoint
+= 3
+~ Moral judgements about actions fall into four types. Permissible: an action that is morally allowed, neither required nor forbidden. Impermissible: an action that is morally wrong and should not be done. Obligatory: an action that is morally required, so failing to do it is wrong. Supererogatory: an action that is good and praiseworthy but goes beyond what duty requires, such as an act of heroism or self-sacrifice. Option (c) lists exactly these four. "Intent" and "standpoint" in options (a) and (d) are not categories of moral judgement; intent relates to the agent's motive and standpoint to perspective. "Professional" in options (b) and (d) describes a field of application, not a type of judgement. Tip: in engineering ethics, meeting the code is obligatory, violating it impermissible, and going well beyond it (for instance volunteering expertise for disaster relief) is supererogatory.
+
+Q 51 | eth | Professional Ethics
+Which of the following tests are suggested by Philosopher Michael Davis that rely on our commonsense morality, but also reflect some of the concepts in moral theories or approaches?
+(1) Harm Test, Publicity Test, Defensibility Test, Reversibility Test, Virtue Test, Professional Test, Colleague Test and Organization Test
+(2) Defensibility Test, Reversibility Test, Virtue Test, Professional Test, Colleague Test, Heat Test, Organism Test and Purity Test
+(3) Purity Test, Defensibility Test, Reversibility Test, Professional Test, Colleague Test, Heat Test Organism and Virtue Test
+(4) Defensibility Test, Heat Test, Principal Test, Reversibility Test, Virtue Test, Professional Test, Organism Test and Colleague Test
+= 1
+~ Michael Davis proposed a set of quick tests for checking a proposed course of action. Harm test: does it do less harm than the alternatives? Publicity test: would I want it published in the newspaper? Defensibility test: could I defend it before a committee of peers? Reversibility test: would I still think it right if I were the one adversely affected? Virtue test: what would I become if I chose it often? Professional test: what would my profession's ethics committee say? Colleague test: what do my colleagues say when I describe the problem? Organization test: what would the organisation's ethics officer or legal counsel say? These reflect moral theories: the harm test is utilitarian, the reversibility test reflects respect for persons, and the virtue test reflects virtue ethics. Options (b), (c) and (d) contain invented tests such as "heat", "organism", "purity" and "principal". Tip: memorise the list as harm, publicity, defensibility, reversibility, virtue, professional, colleague, organisation.
+
+Q 52 | eth | Professional Ethics
+If a utilitarian approach requires that we maximize well-being, how should we go about determining the criteria we should use in seeking this maximization? One approach that has appeal from the engineering perspective is CBA, which holds that the course of action that produces the greatest benefit or utility relative to cost should be chosen. What is the full form of the term CBA?
+(1) Cost Benefit Approach
+(2) Competitive Benefit Approach
+(3) Competitive Benefit Analysis
+(4) Cost Benefit Analysis
+= 4
+~ CBA stands for Cost-Benefit Analysis. It is the utilitarian tool most familiar to engineers: list the expected benefits and costs of each option, express them in a common unit (usually money), and choose the option with the greatest net benefit or the best benefit-to-cost ratio. It is attractive in engineering because it is quantitative and systematic. Its ethical weaknesses are well known: it can be hard to put a money value on lives, health or the environment; it looks at totals and ignores how costs and benefits are distributed, so a minority can be sacrificed for a majority gain; and it may overlook options not considered. Option (a), "Cost Benefit Approach", is close in wording but is not the standard term. Options (b) and (c) replace "Cost" with "Competitive", which changes the meaning entirely. Tip: CBA is utilitarian in spirit; respect-for-persons thinking checks whether rights are violated along the way.
+
+Q 53 | eth | Professional Ethics
+Joshua B. Kardon presents "an engineer is not liable, or responsible, for damages for every error. Society has decided, through case law, that when you hire an engineer, you buy the engineers normal errors. However, if the error is shown to have been worse than a certain level of error, the engineer is liable". That level, the line between non-negligent and negligent error is called
+(1) Engineering Judgment
+(2) Normal Distribution
+(3) Standard of Care
+(4) Performance Relative Standard
+= 3
+~ The standard of care is the level of skill and diligence that a reasonably competent engineer, practising in the same field under similar circumstances, would exercise. As Joshua Kardon explains, an engineer is not liable for every error: clients buy the engineer's normal errors. An error becomes negligent, and the engineer liable for damages, only when it falls below this standard. So the standard of care is the line between non-negligent and negligent error. Courts usually decide it with the help of expert testimony from other engineers. Option (a), engineering judgement, is the professional decision-making that is being judged, not the yardstick. Option (b), the normal distribution, is a statistical concept. Option (d), "performance relative standard", is not the legal term. Tip: meeting the standard of care does not demand perfection; it demands what a reasonable, careful professional would do.
+
+Q 54 | eth | Professional Ethics
+According to Black's Law Dictionary, the law treats the corporation itself as a person which can
+(1) monitor
+(2) maintain
+(3) sue and be sued
+(4) give response
+= 3
+~ Black's Law Dictionary describes a corporation as an artificial person created by law, which can own property, make contracts, and sue and be sued in its own name, separately from its shareholders and officers. This legal personhood means the company, not just the individuals in it, can be held liable for damage caused by its products or decisions. In engineering ethics this matters when discussing corporate responsibility: whether a corporation can be morally as well as legally responsible for disasters such as a faulty product. Options (a) "monitor", (b) "maintain" and (d) "give response" are ordinary activities, not the defining legal capacities of a juristic person. Tip: the classic attributes of a corporation are separate legal entity, perpetual succession, a common seal, the ability to own property and the ability to sue and be sued in its own name.
+
+Q 55 | eth | Values & Responsibility
+Those who drive automobiles are familiar with blind spots. Applying this term to organizational and business arenas, Dennis Moberg draws an analogy between business blind spots and those we experience when driving. Blind Spot is one of the significant common impediments to responsibility. Which one of the following is NOT the method under Blind Spot?
+(1) Self-deception
+(2) Willful blindness
+(3) In-attentional blindness
+(4) Illusion of invulnerability of group
+= 4
+~ Moral blind spots are gaps in what we notice, so that ethically important features of a situation escape attention. Engineering ethics texts discuss them with self-deception (persuading oneself that something unpleasant is not so), wilful blindness (deliberately avoiding knowledge one suspects would be inconvenient) and inattentional blindness (failing to see something in plain view because attention is focused elsewhere, as in the famous "invisible gorilla" experiment). All three describe how an individual fails to see. The illusion of invulnerability, option (d), belongs to a different impediment, groupthink: Irving Janis listed it among the symptoms of a cohesive group that overrates its own safety and morality. It is a group decision-making failure, not a mechanism of an individual blind spot, so it is the odd one out. Tip: link "blind spot" with perception (not seeing) and "groupthink" with collective overconfidence.
+
+Q 56 | pm | Planning & Scheduling
+Which one of the following is NOT a factor for large scale diversification into unrelated areas by some of the industry Conglomerate in India?
+(1) Restriction in growth in the existing line of business
+(2) Policies with respect to imports, duties, pricing, and reservations
+(3) Opening up of newer areas of investments
+(4) Desire not to avail tax incentives
+= 4
+~ In the context of project identification and corporate strategy, Indian business groups diversified widely into unrelated fields for several reasons. Growth in the existing line of business was restricted (for example by licensing and monopoly regulations). Government policies on imports, duties, pricing and reservations made some industries more attractive than others. Newer areas of investment were opened up to the private sector. And firms wanted to avail tax incentives, such as concessions for new industries or backward areas. Option (d) reverses the last factor: firms diversified to obtain tax incentives, not out of a desire to avoid them, so it is NOT a factor. Options (a), (b) and (c) are genuine reasons. Tip: in "NOT a factor" questions, watch for an option that negates a familiar phrase; here "desire to avail tax incentives" has been turned into "desire not to avail".
+
+Q 57 | pm | Planning & Scheduling
+Boston Consulting Group, the BCG matrix classifies the various businesses in a firm's portfolio on the basis of
+(1) Relative Share and Relative Growth Rate
+(2) Relative Market Share and Substantial Market Share
+(3) Relative Market Share and Relative Market Growth Rate
+(4) Substantial Growth Rate and Relative Market Growth Rate
+= 3
+~ The BCG growth-share matrix places each business of a firm on two axes: relative market share (the firm's share compared with its largest competitor) on the horizontal axis, and market growth rate on the vertical axis. This gives four classes. Stars: high share, high growth; they need investment to keep growing. Cash cows: high share, low growth; they generate surplus cash. Question marks (problem children): low share, high growth; they need investment and a decision on whether to build or divest. Dogs: low share, low growth; candidates for divestment. Option (c) names both dimensions correctly. Option (a) omits "market", so it does not say what share or growth is meant. Options (b) and (d) introduce "substantial" share or growth, which are not BCG terms. Tip: the matrix is used to balance a portfolio: cash from cows funds stars and selected question marks.
+
+Q 58 | pm | Cost & Contracts
+What are the factors that contribute to decline in unit cost with respect to the accumulated volume of production?
+(1) Pioneering stage, Rapid growth stage, and Economies of scale stage
+(2) Learning effects, Technological improvements, and Economies of scale
+(3) Technological improvements stage, Maturity stage, and Decline stage
+(4) Pioneering stage, Rapid growth stage, and Decline stage
+= 2
+~ The experience curve says that unit cost falls by a roughly constant percentage each time the accumulated volume of production doubles. Three factors drive this decline. Learning effects: workers and managers become more efficient through repetition. Technological improvements: better processes, equipment and product designs are introduced as experience grows. Economies of scale: larger volumes spread fixed costs and allow more efficient plant and purchasing. Options (a), (c) and (d) mix in the stages of the product or industry life cycle (pioneering, rapid growth, maturity, decline), which describe how sales of a product evolve over time, not why cost falls with cumulative output. Tip: the experience curve is why firms with the largest cumulative output (often the market leader) tend to have the lowest costs, which links it to the logic of the BCG matrix.
+
+Q 59 | pm | Planning & Scheduling
+Consider the following statements:
+The broad areas of corporate appraisal and the few important aspects to be considered under them are
+1. Marketing and Distribution
+2. Production and Operation
+3. Research and Development
+4. Project Rating
+Which of the above statements are correct?
+(1) 1, 2, 3
+(2) 2, 3, 4
+(3) 1, 2, 4
+(4) 1, 3, 4
+= 1
+~ Corporate appraisal is a review of a firm's strengths and weaknesses that guides the search for new project ideas. Its broad areas are functional: marketing and distribution (market share, image, distribution network); production and operations (condition of plant, capacity, productivity, sources of materials); research and development (track record of innovation, technical staff); together with finance and accounting, personnel, and general management. Statements 1, 2 and 3 are therefore areas of corporate appraisal. Project rating, statement 4, belongs to a later step: once project ideas have been generated, a preliminary screening or rating index is used to compare and select them. It is not an area of appraising the corporation itself. So only option (a), 1, 2, 3, is correct. Tip: corporate appraisal looks inward at the firm (a SWOT-type exercise), whereas project rating looks at proposed projects.
+
+Q 60 | pm | Planning & Scheduling
+Which one of the following methods is an important qualitative method under demand forecasting?
+(1) Jury of Executive Method
+(2) Trend Projection Method
+(3) Chain Ratio Method
+(4) Bass Diffusion Method
+= 1
+~ Demand-forecasting methods are usually grouped into qualitative methods, time-series methods and causal methods. Qualitative methods rely on judgement and opinion: the main ones are the jury of executive opinion method, in which experienced managers pool their views on likely demand, and the Delphi method, which collects and refines expert opinion anonymously over several rounds. Option (b), trend projection, is a time-series method that fits a trend line (linear, exponential and so on) to past data. Option (c), the chain ratio method, estimates demand by multiplying a base figure by a chain of ratios; it is a causal or quantitative method. Option (d), the Bass diffusion model, is a mathematical model for the adoption of new products. Tip: when past data are scarce, for example for a completely new product, qualitative methods such as jury of executive opinion and Delphi are the natural choice.
+
+Q 61 | pm | Planning & Scheduling
+Why Delphi method of demand forecasting appeals to many organizations?
+(1) The biases underlying are subjective, and it seems to be more accurate and less expensive than the traditional face-to-face group meetings
+(2) It is intelligible to users, it is a fancy name, and it seems to be more accurate and less expensive than the traditional face-to-face group meetings
+(3) It has immense appeal, the biases underlying are subjective, and it seems to be more accurate and less expensive than the traditional face-to-face group meetings
+(4) It is an expedition's method, it has immense appeal, and it seems to be more accurate and less expensive than the traditional face-to-face group meetings
+= 2
+~ The Delphi method gathers forecasts from a panel of experts through anonymous questionnaires; a coordinator summarises the replies and sends them back for revision over several rounds until the views converge. Project appraisal texts give its appeal as: it is intelligible to users; it has a fancy name that attracts attention; and it seems to be more accurate and less expensive than traditional face-to-face group meetings, where dominant personalities and the bandwagon effect distort the result. Option (b) states these reasons. Options (a) and (c) include "the biases underlying are subjective", which is a criticism of judgemental forecasting, not a reason for its appeal. Option (d) includes "expedition's method", which means nothing here. Tip: anonymity, iteration with controlled feedback and statistical aggregation of replies are the three defining features of Delphi.
+
+Q 62 | ms | Structure & Properties
+Consider the following statements regarding metallic bonding:
+1. The metallic sharing changes with time and the bonding electrons resonate between different atoms.
+2. The metallic state can be visualized as an array of positive ions, with a common pool of electrons to which all the metal atoms have contributed their outer electrons.
+3. These electrons have freedom to move anywhere within the crystal and act like an all-pervasive, mobile glue holding the ion cores together.
+Which of the above statements are correct?
+(1) 1 and 2 only
+(2) 1 and 3 only
+(3) 2 and 3 only
+(4) 1, 2 and 3
+= 4
+~ In a metal each atom has many nearest neighbours (8 or 12) but only a few valence electrons, too few to form a fixed electron-pair bond with every neighbour. So the sharing is not fixed: it changes with time, and the bonding electrons resonate between different atoms (statement 1). Equivalently, the metal can be pictured as an array of positive ion cores sitting in a common pool, or "sea", of electrons to which every atom has contributed its outer electrons (statement 2). These electrons are free to move anywhere in the crystal and act like an all-pervasive mobile glue holding the ion cores together (statement 3). All three statements describe the same bond from slightly different angles, so the answer is 1, 2 and 3. The free electrons explain the high electrical and thermal conductivity, opacity and lustre of metals; the non-directional bond explains their ductility. Tip: metallic bonds are non-directional; covalent bonds are directional.
+
+Q 63 | ms | Structure & Properties
+Consider the following statements regarding phase diagram rules for the crystal:
+1. According to the Gibbs phase rule, the degree of freedom, (F) = Number of components (C) + Number of Phases (P) + 2.
+2. The tie-line rule is applied to determine the compositions of two co-existing phases in a binary phase diagram.
+3. In the lever rule, the tie-line at the temperature of interest is treated as a lever arm, with the fulcrum at the overall composition.
+Which of the above statements are correct?
+(1) 1 and 2 only
+(2) 1 and 3 only
+(3) 2 and 3 only
+(4) 1, 2 and 3
+= 3
+~ Statement 1 is wrong: the Gibbs phase rule is F = C − P + 2, so the number of phases is subtracted, not added. More phases in equilibrium means fewer independent variables (at constant pressure, F = C − P + 1). Statement 2 is correct: in a two-phase field, a horizontal tie line drawn at the temperature of interest meets the phase boundaries at the compositions of the two co-existing phases. Statement 3 is correct: the lever rule treats the tie line as a lever with its fulcrum at the overall alloy composition; the fraction of each phase equals the length of the opposite lever arm divided by the total tie-line length. So the answer is 2 and 3 only. Options (a), (b) and (d) all include the wrong form of the phase rule. Trap: getting the sign of P wrong; check with a pure metal at its melting point: C = 1, P = 2, F = 1 − 2 + 1 = 0 at fixed pressure, an invariant point.
+
+Q 64 | ms | Metals & Alloys
+Consider the following statements regarding effect of minor elements on steel properties:
+1. Sulphur is present in steel either as iron sulphide or manganese sulphide and during the rolling or forging of steel, iron sulphide present in steel gets cracked/teared.
+2. Silicon, in the form of ferro-silicon, is used widely as a deoxidant due to its low cost and high efficiency.
+3. Silicon opposes the presence of iron oxide (FeO) which is very much detrimental to properties of steel.
+Which of the above statements are correct?
+(1) 1 and 2 only
+(2) 1 and 3 only
+(3) 2 and 3 only
+(4) 1, 2 and 3
+= 4
+~ Statement 1 is correct: sulphur occurs as FeS or MnS. FeS forms a low-melting film at grain boundaries, so during hot rolling or forging the steel cracks and tears (hot shortness). This is why manganese is added: it forms MnS, which has a high melting point and appears as harmless inclusions. Statement 2 is correct: silicon, added as ferro-silicon, is a cheap and effective deoxidiser used widely in steelmaking. Statement 3 is correct: because silicon has a strong affinity for oxygen, it combines with oxygen and counteracts the formation of iron oxide (FeO), which would otherwise make the steel weak and brittle. All three statements are correct, option (d). Tip: the usual "minor element" effects are: S gives hot shortness (cured by Mn), P gives cold shortness, Si and Al deoxidise, and Mn both deoxidises and desulphurises.
+
+Q 65 | ms | Metals & Alloys
+Consider the following statements regarding cast iron:
+1. Gray cast irons can be classified depending on the shape of graphite that may be present in the form of either flakes or globules.
+2. A class of cast iron known as Malleable obtained by treating molten metal by calcium silicide.
+3. Meehanite cast irons have graphite nodules but are produced by heat treating white cast irons.
+Which of the above statements are NOT correct?
+(1) 1 and 2 only
+(2) 1 and 3 only
+(3) 2 and 3 only
+(4) 1, 2 and 3
+= 3
+~ Statement 1 is correct: graphitic (grey-type) cast irons are classified by the shape of the free graphite, which may be flakes (grey iron) or spheroids/globules (nodular or ductile iron). Statements 2 and 3 have swapped the processes. Meehanite is produced by inoculating molten iron with calcium silicide, which gives fine, uniformly distributed graphite and good strength; it is not made from white iron. Malleable cast iron is the one produced by heat treating (malleablising) white cast iron, which converts cementite into rosette-like nodules of temper carbon. So statement 2 (malleable by calcium silicide) and statement 3 (Meehanite by heat treating white iron) are both NOT correct, giving option (c). Tip: link the words: malleable with long annealing of white iron; Meehanite with calcium silicide inoculation; ductile (SG) iron with magnesium or cerium treatment.
+
+Q 66 | ms | Structure & Properties
+Consider the following statements regarding the characteristics of covalent compounds and covalent solids:
+1. Covalent compounds are soluble in paraffins.
+2. Covalent solids do not form closed-packet structures because the covalent bonds are very strong and rigid.
+3. The simplest covalent structure is that of diamond which is fairly open and empty and far from close-packed.
+Which of the above statements are correct?
+(1) 1 and 2 only
+(2) 1 and 3 only
+(3) 2 and 3 only
+(4) 1, 2 and 3
+= 4
+~ Statement 1: covalent compounds are typically non-polar, so they dissolve in non-polar organic solvents such as paraffins and benzene, while being poorly soluble in water ("like dissolves like"). Statement 2: covalent bonds are strong, rigid and directional, with fixed bond angles, so the atoms cannot simply pack as tightly as hard spheres; covalent solids therefore do not form close-packed structures. Statement 3: diamond, in which each carbon is bonded tetrahedrally to four others, is the simplest covalent crystal structure. Its packing fraction is only about 0·34, compared with 0·74 for FCC or HCP, so it is fairly open and far from close-packed. All three statements are correct, option (d). Tip: the number of neighbours in a covalent solid is fixed by the valence (8 − N rule, giving 4 for carbon), not by geometry, which is why such solids are open.
+
+Q 67 | ms | Metals & Alloys
+Consider the following statements regarding the gas carburizing:
+1. Case depth can be obtained accurately.
+2. More floor space is required than pack carburizing.
+3. Process is rapid as less time is required than in pack carburizing.
+Which of the above statements are correct?
+(1) 1 and 2 only
+(2) 1 and 3 only
+(3) 2 and 3 only
+(4) 1, 2 and 3
+= 2
+~ In gas carburising, steel parts are heated (about 900–950 °C) in a furnace atmosphere rich in carbon-bearing gas such as methane or propane, usually with a carrier gas. Its advantages over pack carburising are: case depth and carbon content can be controlled accurately by adjusting the gas composition, temperature and time (statement 1 correct); the process is faster, because there is no solid packing material to heat up and the carbon potential is available at once (statement 3 correct); it is cleaner and suits continuous, high-volume production; and it needs less floor space, since no boxes, packing compound or handling equipment are required. Statement 2 is therefore wrong. Answer: 1 and 3 only, option (b). Tip: the drawbacks of gas carburising are the cost of the equipment and the need to control the atmosphere carefully, not floor space.
+
+Q 68 | env | Energy & Conservation
+Which one of the following statements is NOT correct regarding thermal mass?
+(1) In solar buildings, it reduces temperature variations between day and night
+(2) It is useful in ordinary buildings as it serves as a reservoir or sink for both heating and cooling
+(3) It provides a means of storing the solar energy that enters through the windows
+(4) The heavier a material is available, then the less thermal mass is available
+= 4
+~ Thermal mass is the ability of a material to absorb, store and later release heat. It depends on density and specific heat, so heavy materials such as concrete, brick, stone and water have high thermal mass. Statement (d) reverses this: the heavier the material, the more thermal mass is available, so (d) is NOT correct. The other statements are correct. (a) In solar buildings, mass absorbs heat during the day and releases it at night, smoothing the swing between day and night temperatures. (b) In ordinary buildings it acts as a reservoir: it stores heat in winter and absorbs excess heat in summer, reducing heating and cooling loads. (c) In passive solar design it stores the solar gain entering through south-facing windows (in the northern hemisphere) for use after sunset. Tip: thermal mass is not insulation; insulation slows heat flow, while mass delays and stores it.
+
+Q 69 | env | Energy & Conservation
+Consider the following statements about ethanol:
+1. Ethanol is primarily produced from corn and sugarcane.
+2. Ethanol provides a major part of the liquid fuel requirement in Brazil.
+3. The production of ethanol accounts for around 90% of the production of biofuels in the world.
+Which of the above statements is/are correct?
+(1) 1, 2 and 3
+(2) 2 and 3 only
+(3) 3 only
+(4) 1 and 2 only
+= 1
+~ Statement 1 is correct: most of the world's fuel ethanol comes from corn (maize) in the United States and sugarcane in Brazil, the two largest producers. Statement 2 is correct: Brazil's ethanol programme is the oldest and largest of its kind; petrol is sold blended with a high share of ethanol and most new cars are flex-fuel, so ethanol meets a major part of the country's liquid (light-vehicle) fuel requirement. Statement 3 is the figure given in standard energy and environment texts, which state that ethanol accounts for around 90% of the world's biofuel production; ethanol has long been by far the largest biofuel. So all three statements are correct, option (a). Note: since the late 2010s biodiesel and renewable diesel have grown fast, and by volume ethanol's share of world biofuel output is now nearer two-thirds than 90%; the question follows the textbook figure. Tip: in India, the E20 roadmap targets 20% ethanol blending in petrol, with sugarcane molasses, cane juice and grains as the main feedstocks.
+
+Q 70 | env | Climate Change
+Which one of the following statements is NOT correct regarding carbon dioxide?
+(1) Carbon dioxide is given off when dead organisms and other organic materials decompose
+(2) When volcanoes erupt, they give off carbon dioxide that is stored in the mantle
+(3) Ocean water releases dissolved carbon dioxide into the atmosphere when water temperature rises
+(4) A good amount of carbon in the atmosphere is present as methane gas
+= 4
+~ Carbon in the atmosphere is overwhelmingly carbon dioxide, currently about 420 ppm. Methane is present at only about 1·9 ppm, so it is a tiny fraction of atmospheric carbon (even though it is a much stronger greenhouse gas per molecule). Statement (d) is therefore NOT correct. The others are correct parts of the carbon cycle. (a) Decomposition of dead organisms and organic matter by microbes releases CO₂ through respiration. (b) Volcanic eruptions release CO₂ that was stored in the Earth's mantle and crust, a slow geological flux. (c) The solubility of CO₂ in water falls as temperature rises, so warmer oceans release dissolved CO₂ to the air; this is a feedback in climate change. Tip: about 99% of carbon in the air is in CO₂; methane and carbon monoxide make up the small remainder.
+
+Q 71 | env | Pollution & Degradation
+Match the following lists:
+List I
+P. Lamarck
+Q. Lyell
+R. Malthus
+S. Wallace
+List II
+1. Evolutionary theory
+2. Gradual geological processes have gradually shaped Earth's surface
+3. Human population grow faster than the resources they depend on
+4. Inheritance of acquired characteristics
+Select the correct answer using the code given below:
+P Q R S
+(1) 2 1 4 3
+(2) 4 2 3 1
+(3) 1 4 3 2
+(4) 4 3 1 2
+= 2
+~ P. Jean-Baptiste Lamarck proposed the inheritance of acquired characteristics (organs strengthened by use are passed to offspring): 4. Q. Charles Lyell, in Principles of Geology, argued that slow, gradual geological processes acting over long periods shaped the Earth's surface (uniformitarianism): 2. R. Thomas Malthus, in his Essay on the Principle of Population (1798), argued that population grows faster than the food and resources it depends on: 3. S. Alfred Russel Wallace developed the theory of evolution by natural selection independently of Darwin: 1. So P-4, Q-2, R-3, S-1, which is option (b). Both Lyell's deep time and Malthus's struggle for limited resources influenced Darwin and Wallace. Tip: once Malthus is matched with population and Lamarck with acquired characteristics, only option (b) has R-3 with P-4.
+
+Q 72 | env | Pollution & Degradation
+What is Chaparral?
+(1) Chaparrals are plants that grow on other plants
+(2) Chaparral is a shrub forest biome dominated by densely-growing evergreen shrubs or small trees, such as scrub oak
+(3) Chaparrals are temperate biomes that consist mainly of grasses
+(4) Chaparrals are aquatic organisms that live on the surface below a body of water
+= 2
+~ Chaparral is a shrubland biome dominated by dense, evergreen, drought-resistant shrubs and small trees such as scrub oak, with small, tough, leathery leaves. It occurs in regions with a Mediterranean climate: hot, dry summers and mild, wet winters, for example in California, the Mediterranean basin, central Chile, the Cape region of South Africa and south-western Australia. Periodic fires are part of its ecology, and many plants resprout or have seeds that germinate after fire. Option (a) describes epiphytes, plants that grow on other plants. Option (c) describes temperate grasslands such as prairies and steppes. Option (d) is a garbled description of aquatic organisms such as plankton or benthos. Tip: chaparral = Mediterranean-climate scrub, called maquis in Europe and fynbos in South Africa.
+
+Q 73 | env | Climate Change
+The expression of the ability of surfaces to reflect sunlight is known as
+(1) the albedo effect
+(2) the greenhouse effect
+(3) the genshin effect
+(4) the permafrost
+= 1
+~ Albedo is the fraction of incoming sunlight that a surface reflects, from 0 (perfect absorber) to 1 (perfect reflector). Fresh snow and ice have high albedo (about 0·8–0·9), while oceans and forests have low albedo (about 0·06–0·15); the Earth's average is about 0·3. The albedo effect matters for climate: when snow and ice melt, darker land or water is exposed, which absorbs more heat and causes more melting, a positive feedback that amplifies warming in the Arctic. Option (b), the greenhouse effect, is the trapping of outgoing infrared radiation by gases such as CO₂ and water vapour, not the reflection of sunlight. Option (c), "genshin effect", is a made-up distractor. Option (d), permafrost, is ground that stays frozen for two or more years. Tip: albedo concerns incoming shortwave (solar) radiation; greenhouse gases act on outgoing longwave (infrared) radiation.
+
+Q 74 | qua | Quality Management
+Which one of the following refers to efforts to tailor thousands of items such as cars or hamburgers to specific customers' needs?
+(1) Miniaturization
+(2) Mass customization
+(3) Reactive mode
+(4) Fire-fighting
+= 2
+~ Mass customisation means producing goods or services tailored to individual customers' needs while keeping costs and lead times close to those of mass production. Examples include configuring a car's options online before it is built, ordering a burger made to your own choice of ingredients, or build-to-order computers. It relies on modular product design, flexible manufacturing and good information systems that capture each customer's specification. Option (a), miniaturisation, is making products smaller, as in electronics. Options (c) "reactive mode" and (d) "fire-fighting" describe a poor management style in which problems are dealt with only after they occur, rather than being prevented, which is the opposite of the proactive quality approach. Tip: the phrase combines two apparently contradictory ideas, the scale and low cost of "mass" production and the individual fit of "customisation".
+
+Q 75 | qua | Quality Management
+Which one of the following is associated with developing a qualitative and/or quantitative evaluation of how changes to system inputs affect system outputs?
+(1) Define
+(2) Measure
+(3) Analyze
+(4) Control
+= 3
+~ In the Six Sigma DMAIC cycle, each phase has a specific purpose. Define: fix the project scope, the customer requirements and the key output to improve. Measure: establish how the output is measured, check the measurement system and record the current performance (baseline). Analyse: develop a qualitative and/or quantitative evaluation of how changes to the system inputs affect the outputs, using tools such as cause-and-effect diagrams, regression and designed experiments, so as to identify the key input variables (the Y = f(X) relationship). Improve: change the inputs to achieve better outputs. Control: put systems in place to hold the gains. So the description matches Analyse, option (c). Option (b), Measure, quantifies the output but does not yet study how inputs drive it. Option (d), Control, comes at the end, after the improvement. Tip: Measure answers "how bad is it?", Analyse answers "what causes it?".
+
+Q 76 | qua | Quality Management
+Consider the following advantages of p-charting method:
+1. Requires only go-no-go data, intuitive.
+2. No requirement for pre-tested "standard" units.
+3. Accounts for all errors including systematic errors.
+Which of the above advantages is/are correct?
+(1) 1 only
+(2) 2 only
+(3) 1 and 2
+(4) 2 and 3
+= 1
+~ The question concerns ways of evaluating a measurement or inspection system. In the p-charting method, standard units whose true status is already known are inspected repeatedly and the fraction of wrong calls is plotted on a p-chart. Its advantage is statement 1: it needs only go/no-go (pass/fail) data and is intuitive. Statement 2 is the opposite of the truth: the method requires pre-tested "standard" units, usually a fairly large number of them, which is its main disadvantage; not needing standard units is the advantage of gauge R&R studies. Statement 3, accounting for all errors including systematic errors, is the advantage of comparison with standards using measured values, not of p-charting. So only statement 1 is a correct advantage, option (a). Tip: attribute (go/no-go) methods are simple and cheap per test but give less information than variables data, so they need more test units.
+
+Q 77 | qua | Quality Management
+Which one of the following is an example of discrete random variables?
+(1) Triangular Distribution
+(2) Normal Distribution
+(3) Central Limit Theorem
+(4) Negative Binomial Distribution
+= 4
+~ A discrete random variable takes countable values, such as 0, 1, 2, … The negative binomial distribution gives the number of trials (or failures) needed to obtain a fixed number of successes in independent Bernoulli trials, so its values are whole numbers and it is discrete. Other discrete distributions used in quality control are the binomial (number of defectives in a sample), Poisson (number of defects per unit) and hypergeometric (sampling without replacement). Option (a), the triangular distribution, is continuous, defined by a minimum, mode and maximum; it is common in risk analysis and PERT-like estimates. Option (b), the normal distribution, is the standard continuous distribution. Option (c), the central limit theorem, is not a distribution at all: it says that sample means tend towards a normal distribution as sample size grows. Tip: if the variable counts something, it is discrete; if it measures something, it is continuous.
+
+Q 78 | qua | Quality Management
+Almost all the quality control problems can be solved if the following conditions for manufacturing the product are met:
+1. The quality characteristics are within the appropriate specification tolerance limits determined based on customers' requirements.
+2. The variability of the quality characteristics is minimized as much as possible.
+3. The mean of each quality characteristic is as close as possible to the target value of the characteristic.
+Which of the above conditions are correct?
+(1) 1 and 2 only
+(2) 2 and 3 only
+(3) 1 and 3 only
+(4) 1, 2 and 3
+= 4
+~ All three conditions together define good quality of conformance. First, every quality characteristic must lie within specification limits that reflect what the customer needs. Second, the variability of the characteristic should be as small as possible, because a narrow spread leaves a margin inside the tolerance and makes products consistent. Third, the process mean should be as close as possible to the target (nominal) value, because a process that is centred off-target produces more parts near one limit even if the spread is small. This is the modern view of quality, expressed by Taguchi's quadratic loss function: any deviation from the target causes some loss, not only deviations beyond the limits. It is also captured by process capability indices: Cp measures spread against tolerance, and Cpk also accounts for centring. So the answer is 1, 2 and 3. Tip: "on target with minimum variation" summarises conditions 2 and 3.
+
+Q 79 | des | Design Principles
+The manufacturing cost of the components will decrease as a result of using the probabilistic relationship because
+(1) manufacturing cost decreases as the tolerance on the quality characteristic decreases
+(2) manufacturing cost decreases as the tolerance on the quality characteristic increases
+(3) manufacturing cost remains constant as the tolerance on the quality characteristic increases
+(4) manufacturing cost increases as the tolerance on the quality characteristic increases
+= 2
+~ When tolerances are combined statistically (the probabilistic or root-sum-square method) instead of by the worst-case method, the assembly tolerance is T = √(Σtᵢ²) rather than Σtᵢ. For the same required assembly tolerance, the individual component tolerances can therefore be made larger. Wider tolerances mean cheaper manufacture: less precise machines, fewer finishing operations, less inspection and fewer rejects. Manufacturing cost falls as the tolerance increases, which is why the probabilistic approach lowers cost. Option (a) is the reverse: tightening tolerances raises cost. Option (c) is wrong because cost does depend strongly on tolerance; the cost-tolerance curve rises steeply as tolerances become tight. Option (d) is again the reverse relationship. Tip: the price paid for the statistical method is a small, accepted risk (for example 0·27% at ±3σ) that an assembly falls outside the limit.
+
+Q 80 | des | Design Principles
+It is important to carefully identify the needs and expectations of the customer prior to beginning the design of mechanical device. One of the step in formulating usually quantitative statements of expected performance levels, environmental conditions in which the device must operate, limitations on space or weight, or available materials and components that may be used. These are part of which one of the following elements of design?
+(1) Functions
+(2) Evaluation criterias
+(3) Design requirements
+(4) Drawings
+= 3
+~ In the systematic design process, the designer first states the functions, then the design requirements, then the evaluation criteria. Functions describe what the device must do, usually in general, qualitative terms (for example "support the load" or "transmit power"). Design requirements are the detailed, usually quantitative statements of expected performance levels, environmental conditions in which the device must operate, limits on size and weight, and the materials and components that may be used. Evaluation criteria are the desirable qualitative features (safety, cost, reliability, appearance and so on) used to compare alternative design concepts. The description in the question therefore matches design requirements, option (c). Option (a) is too general and qualitative. Option (b) is used later to rank concepts. Option (d), drawings, are outputs of the design, not statements of what it must achieve. Tip: requirements usually carry numbers; functions usually carry verbs.
+
+Q 81 | des | Design Principles
+What are the functions of axles?
+(1) Support the weight of the mower. Permit easy, rolling movement. Provide for mounting on an axle. Ensure safe operation on flat or sloped lawn surfaces
+(2) Support, safely enclose, and protect operating components, including the blade and motor. Accommodate the attachment of two axles and a handle. Permit cut grass to exit the cutting area
+(3) Cut blades of grass and weeds while rotating at high speed. Facilitate connection to motor shaft. Operate safely when foreign objects are encountered, such as stones, sticks, or metal pieces
+(4) Transfer the weight of mower from the housing to the wheels. Allow rotation of the wheels. Maintain location of the wheels relative to the housing
+= 4
+~ The question uses the lawn-mower example from machine design, where the functions of each component are listed. An axle connects the wheels to the mower housing. Its functions are to transfer the weight of the mower from the housing to the wheels, to allow the wheels to rotate, and to keep the wheels in position relative to the housing. That is option (d). Option (a) lists the functions of the wheels: support the weight, permit easy rolling, mount on an axle and work safely on flat or sloping lawns. Option (b) lists the functions of the housing (deck): support, enclose and protect the blade and motor, provide attachment for the axles and handle, and let cut grass leave. Option (c) lists the functions of the blade: cut grass at high speed, connect to the motor shaft and stay safe when hitting stones. Tip: read each option and ask which part it describes.
+
+Q 82 | des | Engineering Drawing
+Which one of the following is/are used for drawing curves which cannot be drawn with a compass?
+(1) Scale
+(2) Protractor
+(3) French curves
+(4) Set square
+= 3
+~ French curves are thin templates of plastic or wood whose edges combine many curves of varying radius, such as parts of ellipses, spirals and parabolas. They are used to draw smooth, non-circular curves through a series of plotted points, for example ellipses, cycloids, involutes, cam profiles and graphs, which cannot be drawn with a compass because their radius of curvature keeps changing. The draughtsman matches a part of the French curve to three or four points at a time and draws through them, overlapping successive sections for smoothness. Option (a), a scale, is for measuring and transferring lengths. Option (b), a protractor, is for measuring and setting out angles. Option (d), set squares, are for drawing straight lines at 30°, 45°, 60° and 90°. Tip: a flexible curve (spline) does the same job for long curves.
+
+Q 83 | des | Engineering Drawing
+A plane, extended if necessary, will meet the reference planes in lines, unless it is parallel to any one of them. These lines are called
+(1) Projection lines
+(2) Traces of the plane
+(3) Dimension lines
+(4) Imaginary lines
+= 2
+~ In projections of planes, the line in which a plane (extended if necessary) meets the horizontal plane (HP) is its horizontal trace (HT), and the line in which it meets the vertical plane (VP) is its vertical trace (VT). These are the traces of the plane. A plane parallel to one reference plane has no trace on that plane; for example a plane parallel to the HP has only a VT, which is parallel to the reference line xy. Traces are very useful for locating and describing oblique planes. Option (a), projection lines (projectors), are lines drawn from points of the object perpendicular to the planes of projection. Option (c), dimension lines, show the extent of a dimension on a drawing. Option (d), "imaginary lines", is not a technical term here. Tip: for a line, the traces are points (where the line meets HP and VP); for a plane, the traces are lines.
+
+Q 84 | des | Engineering Drawing
+Which of the following are the methods for determining the line of intersection between surfaces of two interpenetrating solids?
+(1) Line method and cutting plane method
+(2) Line method and box method
+(3) Co-ordinate method and cutting plane method
+(4) Co-ordinate method and box method
+= 1
+~ Standard engineering drawing texts give two methods for finding the curve of intersection of two interpenetrating solids. In the line method, a number of lines (generators) are drawn on the surface of one solid, and the points where these lines cut the surface of the other solid are located; joining them gives the curve. In the cutting-plane method, the solids are cut by a series of section planes (horizontal, vertical or inclined) chosen so that each cuts both solids in simple shapes such as lines or circles; the points where these section outlines meet lie on the line of intersection. Option (a) names both. The box method and coordinate method, in options (b), (c) and (d), are techniques for drawing isometric and oblique views, not for intersections of solids. Tip: choose cutting planes that give the simplest sections: straight lines for prisms and pyramids, circles for cylinders and cones.
+
+Q 85 | des | Engineering Drawing
+Which one of the following is used for pyramids and cones in which the true length of the slant edge or the generator is used as radius?
+(1) Parallel-line development
+(2) Radial-line development
+(3) Triangulation development
+(4) Approximate method
+= 2
+~ In radial-line development, used for pyramids and cones, all the slant edges or generators meet at the apex. The development is drawn as a sector of a circle (for a cone) or a series of triangles (for a pyramid), with the apex as centre and the true length of the slant edge or generator as radius. For a right circular cone of base radius r and slant height L, the sector angle is θ = 360° × r/L. Option (a), parallel-line development, is used for prisms and cylinders, whose edges or generators are parallel to one another. Option (c), triangulation, is used for transition pieces and oblique surfaces, which are divided into triangles. Option (d), approximate development, is used for doubly-curved surfaces such as spheres, which cannot be developed exactly. Tip: parallel lines for prisms and cylinders, radial lines for pyramids and cones, triangles for transition pieces.
+
+Q 86 | cur | International
+Consider the following statements regarding the Global Peace Index 2023:
+1. Iceland has retained its position as the most peaceful country since the inaugural study in 2008.
+2. Five out of the top 10 most peaceful countries in the world are located in Europe.
+Which of the above statements is/are NOT correct?
+(1) Both 1 and 2
+(2) 1 only
+(3) 2 only
+(4) Neither 1 nor 2
+= 3
+~ The Global Peace Index is published each year by the Institute for Economics and Peace. In GPI 2023, Iceland remained the most peaceful country, a position it has held since the index began in 2008, so statement 1 is correct. The top ten in 2023 were Iceland, Denmark, Ireland, New Zealand, Austria, Singapore, Portugal, Slovenia, Japan and Switzerland. Seven of these, Iceland, Denmark, Ireland, Austria, Portugal, Slovenia and Switzerland, are in Europe, and the report itself said that seven of the ten most peaceful countries are in Europe. So statement 2, which says five, is NOT correct. The answer is 2 only, option (c). In the same report Afghanistan was the least peaceful country for the eighth year running, and India was ranked 126th. Tip: in "NOT correct" questions, the false statement is often a number changed slightly from the original report.
+
+Q 87 | cur | International
+Consider the following statements regarding Henley Passport Index 2023:
+1. Japan holds the title of the world's most powerful passport, granting visa-free access to 192 out of 227 global travel destinations.
+2. Three European countries, namely Germany, Italy, and Spain, share the second position, with visa-free access to 190 destinations.
+Which of the above statements are NOT correct?
+(1) Both 1 and 2
+(2) 1 only
+(3) 2 only
+(4) Neither 1 nor 2
+= 2
+~ In the Henley Passport Index released in July 2023, Singapore replaced Japan at the top, with visa-free access to 192 of 227 destinations. Germany, Italy and Spain shared second place with 190 destinations, so statement 2 is correct. Japan fell to third place (189 destinations, shared with Austria, Finland, France, Luxembourg, South Korea and Sweden), ending its five-year run at the top. Statement 1 is therefore NOT correct: the passport with access to 192 destinations was Singapore's, not Japan's. The answer is 1 only, option (b). India was ranked 80th in that edition, with visa-free access to 57 destinations. Tip: the index, based on data from the International Air Transport Association (IATA), is updated several times a year, so always tie the ranking to the specific release (here July 2023).
+
+Q 88 | cur | Economy & Industry
+Consider the following statements:
+1. India's Goods and Services Tax collection for the month of June 2023 reached ₹1·61 trillion, according to the Ministry of Finance.
+2. India received its highest-ever FDI inflow of US$83·57 billion in the fiscal year 2021-2022.
+3. The net direct tax collection in the current fiscal year has witnessed a significant growth of 16%, reaching ₹4·75 lakh crore, indicating a surge in economic activity.
+Which of the above statements are correct?
+(1) 1 and 2 only
+(2) 1 and 3 only
+(3) 2 and 3 only
+(4) 1, 2 and 3
+= 4
+~ All three statements match official figures released in 2022–23. Statement 1: the Ministry of Finance reported gross GST revenue of ₹1,61,497 crore for June 2023, i.e. about ₹1·61 lakh crore (₹1·61 trillion), 12% higher than June 2022. Statement 2: the Ministry of Commerce and Industry announced in May 2022 that India received its highest-ever annual FDI inflow of US$83·57 billion in 2021-22. Statement 3: the Income Tax Department reported in July 2023 that net direct tax collections for 2023-24 up to 9 July stood at ₹4·75 lakh crore, about 16% (15·87%) higher than in the same period of the previous year. Since every statement is correct, the answer is 1, 2 and 3, option (d). Tip: 1 lakh crore = 10¹² rupees = 1 trillion, so "₹1·61 trillion" and "₹1·61 lakh crore" are the same amount.
+
+Q 89 | cur | National Development
+Consider the following statements regarding Hemis Festival:
+1. The Hemis Festival in Ladakh is a renowned religious celebration.
+2. The Hemis Festival is dedicated to the birth anniversary of Lord Padmasambhava.
+3. Hemis Festival offers a mesmerizing experience of Tibetan Tantric Buddhism.
+Which of the above statements are correct?
+(1) 1 and 2 only
+(2) 1 and 3 only
+(3) 2 and 3 only
+(4) 1, 2 and 3
+= 4
+~ The Hemis Festival is held every year at Hemis Monastery, the largest monastery in Ladakh, on the 10th day of the fifth month of the Tibetan lunar calendar (around June–July). It is a major religious celebration (statement 1), dedicated to the birth anniversary of Guru Padmasambhava (Guru Rinpoche), who is credited with bringing Tantric Buddhism to Tibet (statement 2). Its highlight is the masked Cham dance performed by the lamas to the music of cymbals, drums and long horns, which depicts the victory of good over evil and gives visitors a vivid experience of Tibetan Tantric (Vajrayana) Buddhism (statement 3). Every twelve years, in the Tibetan year of the Monkey, a huge thangka of Padmasambhava is displayed. All three statements are correct, option (d). Tip: Hemis belongs to the Drukpa lineage of Tibetan Buddhism.
+
+Q 90 | cur | Science & Technology
+Ministry of Defence signed contract with which one of the following organizations for Upgraded Super Rapid Gun Mount (SRGM) and other equipment for around 3000 crores?
+(1) DRDO
+(2) BHEL
+(3) ISRO
+(4) BEL
+= 2
+~ In March 2023 the Ministry of Defence signed a contract worth about ₹2,956 crore with Bharat Heavy Electricals Limited (BHEL) for 11 upgraded Super Rapid Gun Mounts (SRGM) for the Indian Navy, with associated equipment, under the Buy (Indian) category. The 76/62 mm SRGM is a medium-calibre naval gun used against missiles, aircraft and surface targets, and is fitted on destroyers, frigates and corvettes. BHEL builds it at its Haridwar unit under licence and has upgraded it with a higher rate of fire and better accuracy. Option (a), DRDO, is the defence research organisation, not the supplier here. Option (c), ISRO, handles space programmes. Option (d), BEL, signed separate contracts in the same period for radars and electronic systems. Tip: BHEL is a heavy electrical company, but its Haridwar plant has long made naval guns, which surprises many candidates.
+
+Q 91 | cur | National Development
+Which of the following cities achieved the Guinness World Records by constructing Single Lane Bituminous Concrete Road and longest Double Decker Viaduct with Highway Flyover & Metro Rail?
+(1) Amravati and Nagpur
+(2) Mumbai and Ahmedabad
+(3) Hyderabad and Bangalore
+(4) Gautam Buddha Nagar and Ghaziabad
+= 1
+~ In June 2022 the National Highways Authority of India set a Guinness World Record by laying a 75 km continuous single-lane bituminous concrete road in about 105 hours on the Amravati–Akola section of NH-53 in Maharashtra. In December 2022 Maha Metro (Nagpur) earned a Guinness World Record for the longest double-decker viaduct (3·14 km) carrying a highway flyover and metro rail, on the Wardha Road in Nagpur, which had also earlier set records for the same structure. Both records are in Vidarbha, Maharashtra, so the answer is Amravati and Nagpur, option (a). Options (b), (c) and (d) name other cities with large infrastructure projects (Mumbai metro and coastal road, Hyderabad and Bengaluru flyovers, the Delhi–Meerut corridor) but not these two records. Tip: Nagpur's double-decker structure has the road flyover on the lower deck and the metro on the upper deck.
+
+Q 92 | cur | Science & Technology
+Which one of the following Institutions launched Centre of Data for Public Good (CDPG) for multidisciplinary research, bringing together experts from academia, industry, and Government to harness the power of data to benefit the public?
+(1) IISc
+(2) IIT Madras
+(3) DRDO
+(4) NITI Aayog
+= 1
+~ The Indian Institute of Science (IISc), Bengaluru, launched the Centre of Data for Public Good (CDPG) in 2023, building on its earlier work on the India Urban Data Exchange (IUDX). The centre brings together experts from academia, industry and government for multidisciplinary research on how data can be shared and used for public benefit, working on data exchange platforms, privacy, data governance and applications in areas such as urban mobility, agriculture, health and smart cities. Option (b), IIT Madras, has its own centres (for example on responsible AI) but did not launch the CDPG. Option (c), DRDO, focuses on defence research. Option (d), NITI Aayog, is the government's policy think tank, which runs its own data initiatives such as the National Data and Analytics Platform. Tip: IUDX, the open-source data exchange for smart cities developed with the Ministry of Housing and Urban Affairs, came from the same IISc team.
+
+Q 93 | cur | Science & Technology
+AstroSat space telescope has crossed a major milestone by detecting 600th Gamma-Ray Burst launched by which one of the following countries?
+(1) USA
+(2) Russia
+(3) China
+(4) India
+= 4
+~ AstroSat is India's first dedicated multi-wavelength space observatory, launched by ISRO on PSLV-C30 in September 2015. In November 2023 its Cadmium Zinc Telluride Imager (CZTI) detected its 600th gamma-ray burst (GRB), a major milestone for the mission. GRBs are the most energetic explosions in the universe, produced by the collapse of massive stars or the merger of neutron stars, and they last from milliseconds to minutes. AstroSat carries five instruments: the Ultraviolet Imaging Telescope, the Large Area X-ray Proportional Counter, the Soft X-ray Telescope, CZTI and a Scanning Sky Monitor, so it can observe the same source in ultraviolet, optical and X-ray bands at once. Options (a) USA, (b) Russia and (c) China have their own space telescopes (such as Swift and Fermi of the USA), but AstroSat is Indian. Tip: AstroSat made India one of very few countries with its own multi-wavelength space observatory.
+
+Q 94 | cur | Science & Technology
+Which one of the following ships does NOT come under Indian Navy's eight ASW Shallow Water Craft project?
+(1) Mahanav
+(2) Mahe
+(3) Malvan
+(4) Mangrol
+= 1
+~ Cochin Shipyard Ltd is building eight Anti-Submarine Warfare Shallow Water Craft (ASW SWC) for the Indian Navy, the Mahe class. On 30 November 2023 the first three, Mahe, Malvan and Mangrol, were launched together at Kochi, as announced by the Ministry of Defence. The ships are named after strategically important ports along India's coast. A parallel order of eight similar craft is being built by GRSE, Kolkata (the Arnala class). The craft, about 78 m long, are designed for anti-submarine operations, low-intensity maritime operations and mine-laying in coastal waters. "Mahanav" is not a ship of this project, so option (a) is the answer. Options (b), (c) and (d) are exactly the three craft launched in November 2023. Tip: the Mahe-class names all begin with "M" and the Arnala-class names all begin with "A", which helps with such questions.
+
+Q 95 | cur | Schemes & Policies
+Which Union Ministry announced '5G & Beyond Hackathon 2023' aimed at shortlisting India-focused cutting-edge ideas workable beyond products and solutions?
+(1) Ministry of Science and Technology
+(2) Ministry of Communication
+(3) Ministry of Micro, Small and Medium Enterprises
+(4) Ministry of Electronics and Information Technology
+= 2
+~ The 5G & Beyond Hackathon 2023 was launched by the Department of Telecommunications (DoT), which is part of the Ministry of Communications. It invited students, start-ups, academia and companies to propose India-specific ideas and solutions using 5G and future technologies, with prize money and mentoring for the best teams; the aim was to move from ideas to workable products. It follows the 2022 edition and supports the "Make in India" goals for telecom. Option (a), the Ministry of Science and Technology, runs research programmes through DST and DBT. Option (c), the MSME Ministry, supports small enterprises. Option (d), MeitY, is responsible for electronics, IT and the digital economy, but telecom policy and spectrum belong to the DoT. Tip: anything about spectrum, 5G/6G, Bharat 6G Vision or telecom licensing is handled by DoT under the Ministry of Communications.
+
+Q 96 | cur | Schemes & Policies
+"Scheme for Expansion and Modernization of Fire Services in the States" from the allocation of preparedness and Capacity Building Funding Window under the National Disaster Response Fund for strengthening fire services in the States was introduced by which Union Ministry?
+(1) Ministry of Family and Health Affairs
+(2) Ministry of Youth Affairs and Sports
+(3) Ministry of Defence
+(4) Ministry of Home Affairs
+= 4
+~ The Ministry of Home Affairs is the nodal ministry for disaster management in India, and it administers the National Disaster Response Fund (NDRF) and the National Disaster Mitigation Fund. In 2023 MHA introduced the "Scheme for Expansion and Modernization of Fire Services in the States", with an outlay of ₹5,000 crore drawn from the Preparedness and Capacity Building Funding Window of the NDRF. States receive funds for modern fire-fighting equipment, new fire stations and training, and must contribute a share themselves. The aim is to make fire services a multi-hazard response force. Option (a) (whose correct name is Health and Family Welfare), option (b) Youth Affairs and Sports and option (c) Defence have no role in the NDRF or state fire services. Tip: disaster management, NDRF, NDMA and civil defence and fire services all fall under the Ministry of Home Affairs.
+
+Q 97 | cur | International
+Aim of exercise 'Nomadic Elephant' is to build positive military relations, exchange best practices, develop interoperability, bonhomie, camaraderie and friendship between India and which one of the following countries?
+(1) Bangladesh
+(2) Mongolia
+(3) Botswana
+(4) South Africa
+= 2
+~ Nomadic Elephant is an annual joint military exercise between India and Mongolia. It is held alternately in the two countries; the 15th edition took place in Ulaanbaatar, Mongolia, in July 2023. Its aims are to build positive military relations, exchange best practices, develop interoperability, and promote bonhomie, camaraderie and friendship between the two armies, with a focus on counter-terrorism operations in mountainous terrain under a United Nations mandate. India and Mongolia also take part in the multinational peacekeeping exercise Khaan Quest. Option (a), Bangladesh, exercises with India as Sampriti. Options (c) Botswana and (d) South Africa have different defence engagements with India; there is no "Nomadic Elephant" with them. Tip: the "nomadic" in the name points to Mongolia's nomadic heritage, a handy memory hook.
+
+Q 98 | cur | Science & Technology
+Which one of the following is associated with 'SPRINT Challenges' aimed at giving a boost to the usage of 75 new indigenous technologies/products in collaboration with Innovations for Defence Excellence, NIIO and Technology Development Acceleration Cell?
+(1) Indian Coast Guard
+(2) Indian Air Force
+(3) Indian Army
+(4) Indian Navy
+= 4
+~ The SPRINT challenges (Supporting Pole-Vaulting in R&D through iDEX, NIIO and TDAC) were launched in July 2022 to induct at least 75 new indigenous technologies or products into the Indian Navy, as part of "Azadi Ka Amrit Mahotsav". NIIO is the Naval Innovation and Indigenisation Organisation, and TDAC is its Technology Development Acceleration Cell; iDEX (Innovations for Defence Excellence) is the Defence Ministry's start-up support programme. Under SPRINT, start-ups and MSMEs develop solutions to defined naval problem statements with financial support. Since NIIO and TDAC are naval bodies, the scheme belongs to the Indian Navy. Options (a), (b) and (c) have their own innovation programmes, but SPRINT is the Navy's. Tip: the number 75 links to the 75 years of Indian independence celebrated in 2022.
+
+Q 99 | cur | Schemes & Policies
+To increase the transparency and consumer awareness and handle the customer complaint a 'Centralised Receipt and Processing Centre' and 'Integrated Ombudsman Scheme' has been set up, these two schemes are related to which one of the following institutions?
+(1) NITI Aayog
+(2) DPIIT
+(3) ISRO
+(4) RBI
+= 4
+~ Both are Reserve Bank of India initiatives for customer protection. The Reserve Bank – Integrated Ombudsman Scheme, launched in November 2021, merged the earlier separate ombudsman schemes for banks, non-banking financial companies and digital transactions into one, on the principle of "One Nation, One Ombudsman". Customers can file complaints about deficiencies in service by regulated entities online through a single portal, by email or by post. The Centralised Receipt and Processing Centre (CRPC) at the RBI in Chandigarh receives these complaints, carries out the initial examination and sends them on for resolution. Option (a), NITI Aayog, is a policy think tank. Option (b), DPIIT, deals with industrial policy, start-ups and investment. Option (c), ISRO, is the space agency. Tip: a complaint can be taken to the RBI ombudsman if the bank does not reply within 30 days or rejects it.
+
+Q 100 | cur | Economy & Industry
+These days V-CIP is simple, safe and secure. You can complete your V-CIP from wherever you are in India, you only need your PAN card and Aadhaar card. Then, what is the full form of the term "V-CIP"?
+(1) Venture Capital Identification Process
+(2) Venture Capital Investment Process
+(3) Voice based Customer Identification Process
+(4) Video based Customer Identification Process
+= 4
+~ V-CIP stands for Video-based Customer Identification Process. The Reserve Bank of India allowed it in January 2020 in its Know Your Customer (KYC) Master Direction, so that banks and other regulated entities can complete KYC remotely. An official of the bank conducts a live, real-time video call with the customer, checks the original PAN card and Aadhaar-based details, captures a live photograph and confirms the customer's identity and location, with the session recorded and secured. This lets customers open accounts without visiting a branch. Option (c), "voice based", is wrong because the process needs live video to match the person to the documents. Options (a) and (b), with "venture capital", relate to start-up investment, not customer identification. Tip: V-CIP is treated as equivalent to face-to-face KYC, so an account opened this way is a full KYC account.

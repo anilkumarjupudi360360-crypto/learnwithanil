@@ -1,0 +1,1022 @@
+# UPSC Engineering Services (Preliminary) Examination 2026: Paper I, General Studies and Engineering Aptitude (Series A, booklet RSPV-O-GSAT), held 8 February 2026.
+# Source: the official UPSC question paper (upsc.gov.in). UPSC has not published an answer key for this paper on its website: answers worked out and checked by Learn with Anil. Explanations by Learn with Anil.
+# Dropped: 85 (left out because the question as printed contradicts its own figures: the cube and the net have their labels swapped)
+
+Q 1 | des | Engineering Drawing
+Consider the following statements regarding the projection of a point :
+1. The line joining the top view and the front view of a point is always perpendicular to xy. It is called a reference line.
+2. When a point is above the H.P., its front view is above xy; when it is below the H.P., the front view is below xy.
+3. When a point is in front of the V.P., its top view is below xy; when it is behind the V.P., the top view is above xy.
+4. As the point is below the H.P. and behind the V.P., its front view will be above xy and the top view is below xy.
+Which of the above statements are correct ?
+(1) 2 and 3
+(2) 1 and 4
+(3) 1 and 2
+(4) 2 and 4
+= 1
+~ In first-angle orthographic projection the height of a point above or below the HP decides where its front view falls (above or below xy), and its distance in front of or behind the VP decides where its top view falls (below or above xy). So statements 2 and 3 are correct. Statement 1 is wrong in its naming: the line joining the two views is perpendicular to xy, but it is called a projector; xy itself is the reference line. Statement 4 is reversed: a point below the HP and behind the VP lies in the third quadrant, where the front view is below xy and the top view is above xy. Hence only 2 and 3 are correct. Trap: the word "always perpendicular" in statement 1 is true, which tempts you to accept it, but the name "reference line" makes it false.
+
+Q 2 | des | Engineering Drawing
+Consider the following statements regarding the traces of a line :
+1. When a line is parallel to the HP and the VP, it has no trace.
+2. When a line is inclined to HP and parallel to VP, it has only the VT but no HT.
+3. A line PQ is perpendicular to the HP. Its HT coincides with its top view which is a point. It has no VT.
+4. A line RS is perpendicular to the VP. Its VT coincides with its front view which is a point. It has no HT.
+Which of the following statements are correct ?
+(1) 2, 3 and 4
+(2) 1, 3 and 4
+(3) 1, 2 and 3
+(4) 1, 2 and 4
+= 2
+~ A trace is the point where a line, extended if needed, meets a reference plane. A line parallel to both HP and VP never meets either plane, so it has no trace (statement 1 true). A line perpendicular to the HP meets the HP, so its HT coincides with its point top view, and being parallel to the VP it has no VT (statement 3 true). Likewise a line perpendicular to the VP has a VT that coincides with its point front view and no HT (statement 4 true). Statement 2 is reversed: a line inclined to the HP and parallel to the VP meets the HP (so it has an HT) but never meets the VP (so it has no VT). Answer: 1, 3 and 4. Tip: a line has no trace on any plane it is parallel to.
+
+Q 3 | des | Engineering Drawing
+Consider the following statements regarding the projections of planes :
+1. When a plane is perpendicular to both the reference planes, its traces lie on a straight line perpendicular to xy.
+2. When a plane is perpendicular to a reference plane, its projection on that plane is a straight line.
+3. When a plane is parallel to a reference plane, its projection on that plane shows its reduced shape and size.
+4. When a plane is parallel to the VP, beginning should be made with the front view and the top view projected from it.
+Which of the following statements are correct ?
+(1) 1, 3 and 4
+(2) 2, 3 and 4
+(3) 1, 2 and 3
+(4) 1, 2 and 4
+= 4
+~ A plane perpendicular to both HP and VP is a profile plane; its HT and VT lie in one straight line perpendicular to xy (statement 1 true). A plane perpendicular to a reference plane is seen edge-on by that plane, so its projection there is a straight line (statement 2 true). A plane parallel to a reference plane projects on that plane in its TRUE shape and size, not a reduced one, so statement 3 is false. When the plane is parallel to the VP, its front view shows the true shape, so the front view is drawn first and the top view (a line parallel to xy) is projected from it (statement 4 true). Answer: 1, 2 and 4. Tip: always start with the view that shows the true shape.
+
+Q 4 | des | Engineering Drawing
+Consider the following statements regarding the projections of solids :
+1. When the axis of a solid is perpendicular to a plane, its base will be parallel to that plane.
+2. The projection of a solid on the plane to which its axis is perpendicular, will show the true shape and size of its base.
+3. When the axis is perpendicular to the HP, the top view should be drawn first and the front view projected from it.
+4. A solid in simple position has its axis parallel to one reference plane and perpendicular to other.
+Which of the following statements are correct ?
+(1) 1, 2 and 3
+(2) 2, 3 and 4
+(3) 1 and 2 only
+(4) 3 and 4 only
+= 1
+~ For prisms, cylinders, pyramids and cones the base is at right angles to the axis, so an axis perpendicular to a plane means a base parallel to it (statement 1). That base then projects on that plane in true shape and size (statement 2). With the axis perpendicular to the HP, the top view shows the true base, so it is drawn first and the front view projected from it (statement 3). Statement 4 is incomplete as a definition: a solid is in a simple position when its axis is perpendicular to one reference plane OR parallel to both (for example, axis perpendicular to the profile plane). So statement 4 is not accepted, and the correct set is 1, 2 and 3. Trap: statement 4 describes one simple position, but not every simple position.
+
+Q 5 | des | Engineering Drawing
+Match the following lists :
+List I (Name of the curve) | List II (Eccentricity)
+P. Hyperbola | 1. e > 1
+Q. Ellipse | 2. e = 1
+R. Parabola | 3. e < 1
+Select the correct answer using the code given below :
+P Q R
+(1) 1 2 3
+(2) 1 3 2
+(3) 2 3 1
+(4) 2 1 3
+= 2
+~ Every conic is the locus of a point whose distance from a fixed point (focus) bears a constant ratio, the eccentricity e, to its distance from a fixed line (directrix). If e < 1 the curve closes on itself and is an ellipse; if e = 1 it is a parabola; if e > 1 it opens into two branches and is a hyperbola. So P (hyperbola) goes with 1 (e > 1), Q (ellipse) with 3 (e < 1) and R (parabola) with 2 (e = 1), giving the code 1, 3, 2. Option (a) wrongly pairs the ellipse with e = 1, and options (c) and (d) give the hyperbola e = 1, which belongs to the parabola. Tip: a circle is the limiting ellipse with e = 0.
+
+Q 6 | des | Design Principles
+Which one of the following statements comes under robust design in process design ?
+(1) A tennis racket that returns the ball just as well when hit near the rim as when hit in dead center
+(2) A hospital operating room that maintains lighting and life support systems when the electric power to the hospital is interrupted
+(3) An airplane that flies as well in stormy weather as in clear weather
+(4) A turning operation that produces a good surface finish throughout a wide range of cutting speeds
+= 4
+~ Robust design (Taguchi) means making the output insensitive to variation in conditions or "noise" factors. The question asks for robust design of a PROCESS. A turning operation that gives a good surface finish over a wide range of cutting speeds is a manufacturing process whose result does not depend critically on one process setting, so it is the example of robust process design. The tennis racket and the airplane are also robust, but they are robust PRODUCTS: their performance stays good under varying conditions of use. The hospital operating room that keeps its lights and life support running during a power failure is an example of redundancy or fail-safe design (back-up systems), not robustness. Tip: separate "product robust design" (performance in use) from "process robust design" (output quality despite variations in the process).
+
+Q 7 | qua | Maintenance & Reliability
+Which one of the following is used to show whether or not a characteristic or a property of the item complies with the stated specification under maintenance actions ?
+(1) Compliance test
+(2) Overhaul
+(3) Monitoring
+(4) Rebuilding
+= 1
+~ In maintenance terminology (EN 13306 / IEC 60050-192) a compliance test is the test used to show whether or not a characteristic or property of an item complies with the stated specification. Overhaul is a comprehensive set of examinations and actions carried out to keep or restore the required level of availability and safety, usually after a fixed interval. Monitoring is an activity, manual or automatic, to observe the actual state of an item, without judging it against a specification. Rebuilding is the action following dismantling of an item and repair or replacement of sub-items approaching the end of their life, so that the item gets a new useful life. Only the compliance test is defined by the idea of checking conformity with a specification. Tip: "test" plus "complies with specification" points to compliance test.
+
+Q 8 | qua | Maintenance & Reliability
+Action taken after maintenance actions to verify that the item is able to perform the required function, is known as
+(1) Fault diagnosis
+(2) Turnaround maintenance
+(3) Function check-out
+(4) Modification
+= 3
+~ Standard maintenance terminology (EN 13306) defines function check-out as the action taken after maintenance actions to verify that the item is able to perform the required function. Fault diagnosis is done before the repair, to identify and locate the fault and its cause, not to verify the item after work. Turnaround maintenance is planned work done during a scheduled shutdown of a plant or installation, with many items maintained together. Modification is a combination of technical and administrative actions intended to change a function of an item, which is a change of design and not a verification step. Hence the action that confirms the item works after maintenance is the function check-out. Tip: "after maintenance" plus "verify the required function" is the definition of check-out.
+
+Q 9 | qua | Maintenance & Reliability
+Consider the following statements regarding maintenance of machineries :
+1. Corrective maintenance actions are maintenance activities that are carried out after a failure has occurred.
+2. Corrective maintenance must be initiated immediately to restore critical systems to their functional state or can be deferred to a more convenient timing if the failure is not critical and does not need immediate action.
+3. Preventive maintenance must be initiated immediately to restore critical systems to their functional state or can be deferred to a more convenient timing if the failure is not critical and does not need immediate action.
+Which of the above statements is/are correct ?
+(1) 1 and 2
+(2) 2 only
+(3) 1 only
+(4) 1 and 3
+= 1
+~ Corrective maintenance is carried out after a failure has been recognised, to restore the item to a state in which it can perform its function, so statement 1 is correct. It is of two kinds: immediate corrective maintenance for critical systems, and deferred corrective maintenance when the failure is not critical and the work can wait for a convenient time, so statement 2 is correct. Statement 3 copies the wording of statement 2 but applies it to preventive maintenance, which is wrong: preventive maintenance is done before failure, at planned intervals or according to condition, to reduce the chance of failure. It does not "restore" a failed system. Hence 1 and 2 are correct. Trap: statement 3 is the same sentence with only one word changed.
+
+Q 10 | qua | Maintenance & Reliability
+Which one of the following technologies is used to monitor the condition of an object and to decide on maintenance based on the condition ?
+(1) Information and Communication Technology
+(2) Sensor Technology
+(3) Transit Technology
+(4) Risk based Technology
+= 2
+~ Condition-based maintenance decides when to maintain an item from its actual condition, measured while it runs. The measurement is done by sensors: vibration accelerometers, temperature sensors, oil-debris and particle counters, acoustic emission and ultrasonic sensors, current signature and so on. Sensor technology is therefore the technology that monitors the condition of an object and supports the maintenance decision. Information and communication technology carries and stores the data but does not sense the condition. "Transit technology" has no role in condition monitoring. Risk-based maintenance is a planning method that ranks items by risk; it uses condition data but is not the monitoring technology itself. Tip: condition monitoring = sensors + data analysis; the sensing part is the answer here.
+
+Q 11 | env | Energy & Conservation
+How much estimated amount of power can be derived from solid energy mineral of 1 kg of coal ?
+(1) 1 kWh power
+(2) 3 kWh power
+(3) 4 kWh power
+(4) 50,000 kWh power
+= 2
+~ The usual comparison of fuels says that 1 kg of firewood gives about 1 kWh of electricity, 1 kg of coal about 3 kWh, 1 kg of oil about 4 kWh, and 1 kg of uranium in a reactor about 50,000 kWh. A check: good coal has a calorific value of roughly 25 to 30 MJ/kg, which is about 7 to 8 kWh of heat; a thermal power station converts about 35 to 40 percent of it, giving close to 3 kWh of electrical energy. So 3 kWh is right for coal. 1 kWh is the figure for wood, 4 kWh for oil, and 50,000 kWh for nuclear fuel. Tip: remember the ladder wood 1, coal 3, oil 4, uranium 50,000 (kWh per kg).
+
+Q 12 | env | Energy & Conservation
+Which one of the following types of coal has high calorific value and lowest volatile content ?
+(1) anthracite
+(2) subbituminous
+(3) bituminous
+(4) lignite
+= 1
+~ Coal rank rises from peat to lignite, sub-bituminous, bituminous and anthracite. As rank increases, carbon content and calorific value rise, while moisture and volatile matter fall. Anthracite is the highest-rank coal: about 86 to 98 percent fixed carbon, very low volatile matter (under about 10 percent) and a high calorific value; it burns with a short, smokeless flame. Bituminous coal has more volatile matter (about 15 to 45 percent), which is why it is used for coking. Sub-bituminous coal and lignite have even higher moisture and volatile content and lower heating values; lignite (brown coal) is the lowest of the four. Tip: high rank = high carbon, high heat, low volatiles.
+
+Q 13 | env | Energy & Conservation
+A fuel cell in electric car generates electrical energy by combining
+(1) Carbon dioxide (CO₂) and Hydrogen (H₂)
+(2) Oxygen (O₂) and Hydrogen (H₂)
+(3) Sulphur dioxide (SO₂) and Hydrogen (H₂)
+(4) Carbon monoxide (CO) and Hydrogen (H₂)
+= 2
+~ A fuel-cell electric vehicle uses a proton exchange membrane fuel cell. Hydrogen from the tank is split at the anode into protons and electrons; the protons pass through the membrane, the electrons flow through the external circuit as current, and at the cathode they combine with oxygen from the air to form water. The overall reaction is 2H₂ + O₂ → 2H₂O + electrical energy + heat, so the only exhaust is water vapour. Carbon dioxide and sulphur dioxide are combustion products and cannot act as oxidants for hydrogen. Carbon monoxide is actually a poison for the platinum catalyst of a PEM cell. Hence the cell combines oxygen and hydrogen. Tip: fuel cell = controlled, flameless "burning" of hydrogen with oxygen.
+
+Q 14 | env | Energy & Conservation
+Electrical power generation usually links to the load demand by a common regional or national network, often called
+(1) Station
+(2) Embedded Generator
+(3) Grid
+(4) Distributor
+= 3
+~ Power stations feed their output into an interconnected transmission network that serves all loads in a region or the whole country; this common network is called the grid. In India the five regional grids were merged into one national grid (One Nation, One Grid, One Frequency). A station is a single generating plant, not the network. An embedded (distributed) generator is a small generator connected directly to the distribution network close to the load, such as a rooftop solar plant; it is a source, not the linking network. A distributor is a feeder or a utility that delivers power to consumers at the end of the chain. Hence the common network that matches generation to load is the grid.
+
+Q 15 | env | Energy & Conservation
+1 kg of Hydrogen fuel burns with 8 kg of oxygen to give the product as
+(1) 9 kg of hydrogen peroxide
+(2) 9 kg of water
+(3) 18 kg of hydrogen peroxide
+(4) 18 kg of water
+= 2
+~ The combustion reaction is 2H₂ + O₂ → 2H₂O. By mass: 4 kg of hydrogen + 32 kg of oxygen → 36 kg of water, that is 1 kg H₂ + 8 kg O₂ → 9 kg H₂O. Mass is conserved, so the product must weigh 1 + 8 = 9 kg, which rules out the 18 kg options straight away. Hydrogen peroxide (H₂O₂) would need 16 kg of oxygen per kg of hydrogen (H : O mass ratio 2 : 32), and it is not the product of burning hydrogen in any case. So 1 kg of hydrogen with 8 kg of oxygen gives 9 kg of water. Tip: the 1 : 8 mass ratio of H to O in water is worth remembering for combustion and air-fuel calculations.
+
+Q 16 | pm | Planning & Scheduling
+Consider the following statements regarding project :
+1. Temporary project has a beginning and an end.
+2. Project has predefined work assignments.
+3. Project produces a unique output or deliverable.
+Which of the above statements are correct ?
+(1) 1 and 2 only
+(2) 2 and 3 only
+(3) 1 and 3 only
+(4) 1, 2 and 3
+= 4
+~ A project is a temporary endeavour undertaken to create a unique product, service or result. Three features follow and all three appear in the statements. It is temporary: it has a definite beginning and a definite end (statement 1). It has predefined work assignments: the scope is broken down into defined tasks with set responsibilities, time and budget, unlike open-ended routine work (statement 2). It produces a unique output or deliverable that has not been produced in exactly the same form before (statement 3). These features distinguish a project from operations, which are ongoing and repetitive. Since each statement describes a recognised characteristic of a project, all three are correct. Tip: temporary, defined work, unique result are the core of any definition of a project.
+
+Q 17 | pm | Planning & Scheduling
+Which one of the following usually provides the resources, particularly the people who are involved in the project ?
+(1) Sponsor
+(2) Project Leader
+(3) Project Customer
+(4) Functional Manager
+= 4
+~ In most organisations, especially matrix organisations, the people who work on a project belong to functional departments such as design, production or finance. The functional manager heads such a department and assigns its staff and equipment to the project, so the functional manager is the usual provider of resources, particularly people. The sponsor champions the project, approves it and provides funding and high-level support, but does not normally supply the team members. The project leader (project manager) plans, directs and coordinates the work using the resources given to him. The customer receives the deliverable and states the requirements. Tip: in a matrix structure the project manager decides "what and when", while the functional manager decides "who and how".
+
+Q 18 | pm | CPM & PERT
+PERT calls for the following estimates to be provided for each activity :
+1. Pessimistic
+2. Optimistic
+3. Most Likely
+Which of the above estimates are correct ?
+(1) 1 and 2 only
+(2) 2 and 3 only
+(3) 1 and 3 only
+(4) 1, 2 and 3
+= 4
+~ PERT treats activity durations as uncertain and asks for three time estimates for each activity: the optimistic time tₒ (shortest time if everything goes well), the most likely time tₘ (the mode, the time needed under normal conditions) and the pessimistic time tₚ (longest time if things go badly, excluding catastrophes). Assuming a beta distribution, the expected time is tₑ = (tₒ + 4tₘ + tₚ)/6 and the variance is ((tₚ − tₒ)/6)². These are summed along the critical path to find the probability of meeting a target date. All three estimates are therefore needed, so options that leave out any one are incomplete. Tip: CPM uses a single deterministic time; PERT uses three.
+
+Q 19 | pm | Cost & Contracts
+Which one of the following means closing down a company and selling its assets ?
+(1) Liquidation
+(2) Revitalize
+(3) Resurrect
+(4) Enliven
+= 1
+~ Liquidation (winding up) is the process of closing down a company: its business is stopped, its assets are sold, the proceeds are used to pay creditors in the order fixed by law, any balance is distributed to shareholders, and the company is finally dissolved. It may be voluntary or ordered by a tribunal, for example under the Insolvency and Bankruptcy Code in India. The other three words mean the opposite. To revitalise is to give new life and vigour to a business, to resurrect is to bring something back after it has failed, and to enliven is to make it more lively. None of them involves closing the company and selling its assets. Tip: liquid assets are cash; liquidation turns all assets into cash and ends the company.
+
+Q 20 | pm | Cost & Contracts
+Which one of the following is NOT a step comprised in the completion of a project ?
+(1) Final inspection
+(2) Defects liability period
+(3) Maintenance retention sum
+(4) Problem identification
+= 4
+~ Completion of a construction project follows a set sequence. The work is checked in a final inspection, any snags are put right and a completion certificate is issued. A defects liability period, commonly 12 months, follows, in which the contractor must repair defects that appear. During this period part of the payment, the retention (maintenance) sum, is held back by the employer as security and released when the defects liability period ends and the final certificate is issued. Problem identification, on the other hand, belongs to the very start of a project, the initiation or conception phase, where a need is recognised and studied. So it is not part of completion. Tip: completion = inspection, handover, defects liability and release of retention.
+
+Q 21 | ms | Structure & Properties
+How many total number of lattice parameters are required to fully specify Rhombohedral crystal system ?
+(1) 2
+(2) 3
+(3) 4
+(4) 6
+= 1
+~ A unit cell has six lattice parameters: the edge lengths a, b, c and the interaxial angles α, β, γ. In the rhombohedral (trigonal) system all three edges are equal, a = b = c, and all three angles are equal but not 90°, α = β = γ ≠ 90°. Because of these equalities only two independent numbers are needed to describe the cell fully: one edge length a and one angle α. Cubic needs only one (a), tetragonal and hexagonal need two (a and c), orthorhombic needs three (a, b, c), monoclinic four and triclinic all six. Option (d), 6, is the count for triclinic. Trap: the six parameters always exist, but the question asks how many are needed to specify the cell, which is the number of independent ones.
+
+Q 22 | ms | Structure & Properties
+If a and c represent, respectively, the short and long unit cell dimensions for Hexagonal crystal, the ideal c/a ratio should be
+(1) 1·433
+(2) 1·633
+(3) 2·833
+(4) 4·533
+= 2
+~ In an ideal hexagonal close-packed structure the atoms are hard spheres of radius R, with a = 2R. The atom in the middle layer sits in the hollow of three atoms of the base layer, forming a regular tetrahedron of edge a. The height of this tetrahedron is a√(2/3), and the unit cell height c is twice this: c = 2a√(2/3). Hence c/a = √(8/3) = 1.633. Real HCP metals deviate from the ideal value: magnesium and cobalt are close to 1.62, titanium about 1.59, while zinc (1.86) and cadmium (1.89) are larger. The other options have no basis in the geometry of close packing. Tip: c/a = √(8/3) ≈ 1.633 is a standard number for HCP.
+
+Q 23 | ms | Structure & Properties
+In characteristics of cubic crystal, the planes and directions having the same indices are always at the angle of
+(1) 15° to one another
+(2) 30° to one another
+(3) 45° to one another
+(4) 90° to one another
+= 4
+~ In the cubic system the normal to the plane (hkl) is the direction [hkl]. A direction with the same indices as a plane is therefore parallel to the plane normal, which means the direction is perpendicular to the plane: the angle between them is 90°. For example, the direction [111] is perpendicular to the (111) plane and [100] is perpendicular to (100). This simple rule holds only for cubic crystals, where the axes are equal and mutually perpendicular; in other systems the direction [hkl] is generally not normal to (hkl). The angles 15°, 30° and 45° have no general meaning here. Tip: in cubic crystals, a plane and the direction with the same indices are always mutually perpendicular.
+
+Q 24 | ms | Structure & Properties
+Consider the following statements regarding Face Centered Cubic Crystal Structure :
+1. There are eight corner atoms, six face atoms and no interior atoms, then the number of atoms per unit are 6.
+2. Coordination Number is 12.
+3. Atomic packing factor is 0·74.
+4. Volume of unit cell is V = 16R³√2, where R is atomic radius.
+Which of the above statements are correct ?
+(1) 1, 2 and 3 only
+(2) 1, 3 and 4 only
+(3) 2, 3 and 4 only
+(4) 1, 2, 3 and 4
+= 3
+~ In FCC each corner atom is shared by 8 cells and each face atom by 2, so the atoms per cell are 8 × 1/8 + 6 × 1/2 = 1 + 3 = 4, not 6; statement 1 is false. Each atom touches 4 atoms in its own plane, 4 above and 4 below, giving a coordination number of 12 (statement 2 true). The atoms touch along the face diagonal, so 4R = a√2 and a = 2R√2. The cell volume is a³ = (2R√2)³ = 16R³√2 (statement 4 true). The packing factor is 4 × (4/3)πR³ / 16√2R³ = π/(3√2) = 0.74 (statement 3 true). Hence 2, 3 and 4 only. Trap: counting whole atoms (6 face atoms) instead of the fractions inside the cell.
+
+Q 25 | ms | Structure & Properties
+In crystal materials, the equilibrium number of vacancies in crystalline solid increases
+(1) linearly with temperature
+(2) exponentially with temperature
+(3) exponentially and then decreases with temperature
+(4) linearly and then exponentially with temperature
+= 2
+~ The equilibrium number of vacancies is Nᵥ = N exp(−Qᵥ/kT), where N is the number of atomic sites, Qᵥ the energy to form a vacancy, k Boltzmann's constant and T the absolute temperature. Because temperature appears inside an exponential (an Arrhenius-type relation), the vacancy count rises exponentially as T increases. In copper, for example, the vacancy fraction rises from almost nothing at room temperature to about 1 in 10,000 near the melting point. The relation is not linear at any stage, and it does not decrease at higher temperature, so options (a), (c) and (d) are wrong. Tip: vacancy concentration, diffusion coefficient and many rate processes all follow exp(−Q/kT).
+
+Q 26 | cur | Science & Technology
+Consider the following statements regarding quantum dots :
+1. A photon's polarization can be vertical or horizontal, or a superposition of both, and we can use this as a qubit.
+2. Neutral atoms can be trapped at low temperatures using a magneto optical trap, which uses magnetic fields and lasers to cool and trap the atoms.
+3. An electron can be bound to a small semiconductor device, similar to an electron bound to the nucleus of an atom. In these "artificial atoms", the spin of an electron, which can be "spin up" or "spin down", can be used as a qubit.
+Which of the above statements is/are correct ?
+(1) 1 only
+(2) 2 only
+(3) 3 only
+(4) 1, 2 and 3
+= 3
+~ The three statements describe three different physical ways to build a qubit. Statement 1 describes photonic qubits, where polarisation states carry the information. Statement 2 describes neutral-atom (cold atom) qubits held in a magneto-optical trap. Only statement 3 describes quantum dots: tiny semiconductor structures that confine an electron in all three dimensions, giving it discrete energy levels like an electron in an atom, which is why quantum dots are called artificial atoms. The spin of the trapped electron, up or down, serves as the qubit. Statements 1 and 2 are true facts about quantum computing, but they are not about quantum dots, so they do not answer the question. Trap: choosing "1, 2 and 3" because every sentence is true physics.
+
+Q 27 | ict | Computer Networks
+Five routers are to be connected in a point-to-point subnet. Between each pair of routers, the designers may put a high-speed line, a medium-speed line, a low-speed line, or no line. If it takes 100 ms of computer time to generate and inspect each topology, how long will it take to inspect all of them ?
+(1) 108,578·6 sec
+(2) 102,785·6 sec
+(3) 110,857·6 sec
+(4) 104,857·6 sec
+= 4
+~ Five routers form 5C2 = 10 distinct pairs. For each pair there are 4 choices (high, medium or low speed line, or no line). The total number of topologies is therefore 4¹⁰ = 1,048,576. Inspecting each takes 100 ms = 0.1 s, so the total time is 1,048,576 × 0.1 = 104,857.6 s, which is about 29 hours. The other options are digit rearrangements of this number. Tip: count the links first (n(n − 1)/2), then raise the number of choices per link to that power. This problem is a classic from Tanenbaum's Computer Networks, used to show why exhaustive topology design is impractical.
+
+Q 28 | ict | Computer Networks
+A group of N stations share a 56-kbps pure ALOHA channel. Each station outputs a 1000-bit frame on average once every 100 sec, even if the previous one has not yet been sent (e.g., the stations can buffer outgoing frames). What is the maximum value of N ?
+(1) 1003 stations
+(2) 1100 stations
+(3) 1010 stations
+(4) 1030 stations
+= 4
+~ The maximum throughput of pure ALOHA is 1/(2e) ≈ 18.4 percent of the channel capacity. Usable rate = 0.184 × 56,000 ≈ 10,300 bit/s. Each station sends 1000 bits every 100 s, that is 10 bit/s on average. Maximum number of stations N = 10,300 / 10 ≈ 1030. A precise working: 56,000 / (2e) = 10,300.6 bit/s, divided by 10 bit/s gives 1030.06, so N = 1030. Option (a) and (c) come from slips in the efficiency figure, and 1100 would need a throughput of about 19.6 percent, above the pure ALOHA limit. Tip: pure ALOHA peaks at 18.4 percent, slotted ALOHA at 36.8 percent (1/e).
+
+Q 29 | ict | Computer Networks
+Which one of the following protocols is suitable for IoT communication that though it was originally designed to support IEEE 802.15.4 low-power wireless networks in the 2.4-GHz bands ?
+(1) Routing Protocol for Low power and Lossy networks (RPL)
+(2) IPv4/IPv6
+(3) 6LoWPAN
+(4) MQTT
+= 3
+~ 6LoWPAN (IPv6 over Low-power Wireless Personal Area Networks) is an adaptation layer standardised by the IETF so that IPv6 packets can be carried over IEEE 802.15.4 radio links, which were designed for low-power networks mainly in the 2.4 GHz band with frames of only 127 bytes. It compresses IPv6 headers and fragments packets, and it has since been adapted to other links such as Bluetooth Low Energy, making it well suited to IoT devices. RPL is a routing protocol for low-power and lossy networks that runs above 6LoWPAN; it was not designed as the 802.15.4 adaptation. IPv4/IPv6 are general network-layer protocols, too heavy for 802.15.4 without adaptation. MQTT is an application-layer publish/subscribe messaging protocol over TCP. Tip: 802.15.4 + IPv6 = 6LoWPAN.
+
+Q 30 | ict | Computer Networks
+Which one of the following statements is related to key feature of ThreatRadar reputation to prevent DDoS attacks on cloud infrastructure ?
+(1) ThreatRadar reputation service keeps track of users who are attacking other websites. By using this information, it will filter off any request from those users and prevent them from getting into the cloud system
+(2) ThreatRadar reputation service helps to monitor and keep track of both user agents and DDoS attacks vectors
+(3) ThreatRadar reputation service helps to detect users who have the pattern of generating and sending HTTP requests with long response times
+(4) ThreatRadar reputation service has the capability to send a JavaScript challenge to users' browsers. The JavaScript challenge has the capacity to detect and block bots
+= 1
+~ ThreatRadar (Imperva) is a reputation service: it gathers intelligence about IP addresses and users that are known to be attacking other websites, such as known bot sources, anonymous proxies and malicious IPs. Its key feature is to use this reputation data to filter out requests from such sources before they reach the protected cloud system. Tracking user agents and attack vectors (option b) is the job of behavioural or signature-based monitoring. Detecting clients whose HTTP requests cause long response times (option c) is a feature of a separate anomaly-detection or "slow request" defence. Sending a JavaScript challenge to the browser to tell bots from humans (option d) is a bot-mitigation technique, not a reputation service. Tip: reputation = blocking based on the past behaviour of the source.
+
+Q 31 | ict | Computer Networks
+In an RSA system, the public key of a given user is e = 65, n = 2881. What is the private key of this user ?
+(1) 638
+(2) 725
+(3) 2031
+(4) 3031
+= 2
+~ First factorise n: 2881 = 43 × 67, so p = 43 and q = 67. Then φ(n) = (p − 1)(q − 1) = 42 × 66 = 2772. The private key d satisfies e × d ≡ 1 (mod φ(n)), that is 65d ≡ 1 (mod 2772). Using the extended Euclidean algorithm, d = 725. Check: 65 × 725 = 47,125 = 17 × 2772 + 1, so the remainder is 1. Option (d) 3031 is larger than φ(n) and cannot be a reduced private key, and 638 and 2031 do not satisfy the congruence (65 × 638 mod 2772 = 2662, 65 × 2031 mod 2772 = 1731). Tip: always factor n first; with small numbers, test the options directly using e × d mod φ(n) = 1.
+
+Q 32 | ict | Computer Networks
+What happens if a k value used in creating a Digital Signature Algorithm (DSA) signature is compromised ?
+(1) A user's public key is compromised if k is discovered
+(2) A user's private key is not compromised if k is discovered
+(3) A user's private key is compromised if k is discovered
+(4) A user's public key is not compromised if k is discovered
+= 3
+~ A DSA signature (r, s) is computed with a fresh secret random number k: r = (gᵏ mod p) mod q and s = k⁻¹(H(m) + x·r) mod q, where x is the private key. If an attacker learns k for a single signature, the equation can be solved for the private key: x = (s·k − H(m))·r⁻¹ mod q. Thus discovery of k exposes the user's private key, and the attacker can then forge any signature. The public key is public in any case, so "compromising" it has no meaning; option (d) is a true-sounding but irrelevant statement, and options (a) and (b) are wrong. The same weakness appears if k is reused for two messages, as in the well-known PlayStation 3 ECDSA break. Tip: in DSA, k must be secret, random and never reused.
+
+Q 33 | ict | Computing & Software
+Which one of the following is the time complexity of Iterative Deepening in Uninformed Search Strategies ?
+(1) O(bd)
+(2) O(bl)
+(3) O(bᵈ)
+(4) O(bˡ)
+= 3
+~ Iterative deepening search runs depth-limited search with limits 0, 1, 2, ... until the goal is found at depth d. Nodes at depth d are generated once, those at depth d − 1 twice, and so on, so the total is d·b + (d − 1)b² + ... + 1·bᵈ, which is O(bᵈ), where b is the branching factor. The repeated work adds only a small constant factor. Its space complexity is O(bd), which is option (a), a common confusion. O(bl) is the space of depth-limited search with limit l, and O(bˡ) is the time complexity of depth-limited search. Iterative deepening thus combines the O(bᵈ) time of breadth-first search with the linear memory of depth-first search, and is complete and optimal for unit step costs. Tip: time bᵈ, space bd.
+
+Q 34 | ict | Computing & Software
+Which one of the following algorithms is used in logic programming systems, which employ sophisticated compiler technology to provide very fast inference ?
+(1) Backward chaining
+(2) Forward chaining
+(3) Constraint Satisfaction problem
+(4) A* algorithm
+= 1
+~ Logic programming languages such as Prolog answer a query by backward chaining: they start from the goal and work backwards through the rules, trying to prove the conditions that would make the goal true, using depth-first search. Prolog systems use sophisticated compiler technology, such as the Warren Abstract Machine, to make this inference very fast, often millions of logical inferences per second. Forward chaining starts from known facts and applies rules to derive new facts; it is used in production systems and deductive databases, not in Prolog-style logic programming. Constraint satisfaction is a problem formulation, not the inference strategy of logic programming, and A* is a heuristic search algorithm for path finding. Tip: Prolog = goal-driven = backward chaining.
+
+Q 35 | ict | Computing & Software
+Which one of the following is a disadvantage of call-by-reference technique of passing arguments ?
+(1) Since arguments are not copied into the new variables, it provides greater time and space efficiency
+(2) The function can change the value of the argument and the change is reflected in the calling function
+(3) A function can return only one value. In case we need to return multiple values, we can pass those arguments by reference, so that the modified values are visible in the calling function
+(4) If inadvertent changes are caused to variables in called function then these changes would be reflected in calling function as original values would have been overwritten
+= 4
+~ In call by reference the function receives the address of the actual argument, so it works directly on the caller's variable. This has advantages: no copy is made, saving time and memory (option a); the function can deliberately update the caller's variable (option b); and several results can be returned through reference parameters, getting round the single return value (option c). The disadvantage is the other side of the same feature: if the called function changes a variable by mistake, the change also appears in the calling function, because the original value has been overwritten (option d). Such side effects make bugs harder to trace. Call by value avoids this, because the function only gets a copy. Tip: in C++ use const references to keep the speed but block accidental changes.
+
+Q 36 | ict | Computing & Software
+Which one of the following types of programming languages is NOT used to develop the large of contents dynamically for server side scripts ?
+(1) PHP (Hypertext Pre-processor)
+(2) Java Server Pages (JSP)
+(3) Active Server Page (ASP)
+(4) HTML
+= 4
+~ Server-side scripting means code that runs on the web server and builds the page content dynamically, for example by reading a database, before sending the result to the browser. PHP, Java Server Pages (JSP) and Microsoft's Active Server Pages (ASP, now ASP.NET) are all server-side technologies of this kind: the script is executed on the server and only its output reaches the user. HTML, by contrast, is a markup language. It only describes the structure of a page (headings, paragraphs, links, forms) and has no variables, loops or database access, so it cannot generate content dynamically. Server-side scripts usually produce HTML as their output, which the browser then displays. Tip: HTML is a markup language, not a programming or scripting language.
+
+Q 37 | ict | Computer Networks
+In which one of the following layers, the firewalls can be installed to keep good packets and bad packets out ?
+(1) Physical layer
+(2) Transport layer
+(3) Network layer
+(4) Application layer
+= 3
+~ Network security can be applied at several layers. In the physical layer, wiretapping is resisted by enclosing cables in sealed, pressurised tubes. In the data link layer, frames on a point-to-point link can be encrypted. In the network layer, firewalls can be installed to keep good packets in and bad packets out; IPsec also works in this layer. In the transport layer, whole connections can be encrypted end to end (TLS), and the application layer handles authentication and non-repudiation. A basic firewall is a packet filter that inspects each IP packet's source and destination addresses and ports and decides whether to pass or drop it, which is a network-layer function. Application gateways exist too, but the classic placement of the firewall is the network layer. Tip: this is the standard layer-by-layer security summary in Tanenbaum.
+
+Q 38 | ict | Computer Networks
+In cryptography, to construct an unbreakable cipher text, which one of the following logical operations is used in one-time pads ?
+(1) XOR
+(2) AND
+(3) NAND
+(4) XNOR
+= 1
+~ In a one-time pad the message bits are combined with a truly random key of the same length, used only once, by the exclusive-OR operation: C = P ⊕ K. Decryption applies XOR again with the same key: P = C ⊕ K, since K ⊕ K = 0. XOR is chosen because it is its own inverse and because, with a uniformly random key bit, the cipher bit is 0 or 1 with equal probability whatever the plaintext bit, so the ciphertext reveals nothing; this gives perfect secrecy in Shannon's sense. AND and NAND lose information (for example, if the key bit is 0, AND always gives 0) and cannot be reversed uniquely. XNOR is just the complement of XOR and is not the standard operation used. Tip: one-time pad = random key + XOR + key never reused.
+
+Q 39 | ict | Computer Networks
+Which one of the following digital certificate standards is used for certificate-based authentication security frame work that can be used for providing secure transaction processing and private information ?
+(1) X.502
+(2) X.501
+(3) X.510
+(4) X.509
+= 4
+~ X.509 is the ITU-T standard that defines the format of public-key certificates and certificate revocation lists. An X.509 certificate binds a public key to an identity and is signed by a certificate authority; this forms the basis of the public key infrastructure used for authentication in SSL/TLS (HTTPS), secure e-mail (S/MIME), code signing, VPNs and digital signatures, which together provide secure transaction processing and protection of private information. X.501 belongs to the same X.500 directory series but defines directory models, not the certificate framework. X.510 is a later specification on protocol aspects and X.502 is not a certificate standard. Tip: whenever "digital certificate" appears, think X.509 (now version 3).
+
+Q 40 | ict | Computer Networks
+Which one of the following IEEE standard protocols prescribes a data link-level security which is designed to make the security of a wireless LAN as well as that of a wired LAN ?
+(1) IEEE 802.11
+(2) IEEE 802.3
+(3) IEEE 802.1
+(4) IEEE 802.4
+= 1
+~ The IEEE 802.11 family (wireless LAN, Wi-Fi) prescribes a data link-level security protocol whose purpose is to make a wireless LAN as secure as a wired LAN. The original mechanism was WEP (Wired Equivalent Privacy), whose very name states the aim; it was later replaced by 802.11i (WPA2), which uses AES-based encryption. IEEE 802.3 is the standard for wired Ethernet, which does not need such a scheme because the cable itself limits who can listen. IEEE 802.1 covers bridging and network management (802.1X provides port-based access control used with Wi-Fi, but it is not the wireless LAN standard itself). IEEE 802.4 is the old token bus standard. Tip: WEP = Wired Equivalent Privacy, part of IEEE 802.11.
+
+Q 41 | eth | Professional Ethics
+Consider the following statements regarding ethics :
+1. Ethics is to provide us with moral principles or universal rules that tell us what to do.
+2. The fundamental question of ethics is not "What should I do ?" but "What kind of person should I be ?"
+Which of the above statements is/are correct ?
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 3
+~ The two statements describe the two complementary approaches to ethics. Principle-based theories, such as utilitarianism and Kant's duty ethics, hold that the purpose of ethics is to give us moral principles or universal rules that tell us what to do in a given situation (statement 1). Virtue ethics, going back to Aristotle, holds that the basic question of ethics is not "What should I do?" but "What kind of person should I be?", focusing on character traits such as honesty, courage, fairness and compassion (statement 2). Both are accepted descriptions of what ethics is about, and in engineering ethics they are used together: rules and codes guide actions, while virtues shape the professional who applies them. So both statements are correct. Tip: rules answer "what to do", virtues answer "who to be".
+
+Q 42 | eth | Professional Ethics
+Consider the following statements regarding Risk-Benefit Analysis :
+The major reason for the analysis of the risk benefit are
+1. to know risks and benefits and weigh them each.
+2. to decide on designs, advisability of product/project.
+3. to suggest and modify the design so that the risks are eliminated or reduced.
+Which of the above statements are correct ?
+(1) 1 and 2 only
+(2) 2 and 3 only
+(3) 1 and 3 only
+(4) 1, 2 and 3
+= 4
+~ Risk-benefit analysis is a method that helps engineers decide whether a product or project is acceptable by comparing its expected risks with its expected benefits. Its main purposes are: to identify the risks and the benefits and weigh each of them (statement 1); to decide on the design and on whether the product or project should be undertaken at all (statement 2); and to suggest changes in the design so that the risks are eliminated or reduced to an acceptable level (statement 3). All three reasons are listed in standard engineering ethics texts. Its limits are also known: risks and benefits are hard to express in money, and those who bear the risks may not be those who gain the benefits. Tip: weigh, decide, redesign.
+
+Q 43 | eth | Professional Ethics
+Consider the following regarding intellectual property rights :
+The agreements with World Trade Organization (WTO) and Trade-Related aspects of Intellectual Property System (TRIPS) establish norms and conditions for following instruments of intellectual properties :
+1. Patents
+2. Copyright
+3. Trademark
+4. Trade secret
+Which of the above instruments of intellectual properties are correct ?
+(1) 1 and 3 only
+(2) 1, 2 and 3 only
+(3) 2 and 3 only
+(4) 1, 2, 3 and 4
+= 4
+~ The TRIPS Agreement, administered by the World Trade Organization since 1995, sets minimum standards of protection that all member countries must provide for the main forms of intellectual property. It covers copyright and related rights, trademarks, geographical indications, industrial designs, patents, layout designs of integrated circuits, and undisclosed information, which includes trade secrets and test data (Article 39). Patents, copyright, trademarks and trade secrets are therefore all instruments for which TRIPS lays down norms and conditions. Options that leave out trade secrets or copyright are incomplete. Tip: TRIPS protects trade secrets under the heading "protection of undisclosed information", so look for that phrase in the agreement.
+
+Q 44 | eth | Values & Responsibility
+Consider the following statements regarding value education :
+1. Value education is that part of education which deals with understanding one's participation in the larger order, and thus ensuring it in living.
+2. The content of value education must be all encompassing, i.e., it must include all dimensions of a human being as well as all levels of human living.
+3. The process of value education is essentially a process of self-exploration (self-reflection and self-discovery). Self-exploration does not include self-verification at the level of natural acceptance and experiential validation in living.
+Which of the above statements are correct ?
+(1) 1 and 2 only
+(2) 2 and 3 only
+(3) 1 and 3 only
+(4) 1, 2 and 3
+= 1
+~ In the human values framework used in engineering courses, value education is the part of education that helps us understand our participation in the larger order (with ourselves, family, society and nature) and to live accordingly (statement 1). Its content must be universal and all-encompassing, covering every dimension of a human being (thought, behaviour, work and realisation) and every level of living, from the individual to the whole of nature (statement 2). The process is self-exploration, and self-exploration explicitly INCLUDES self-verification: each proposal is checked first against one's natural acceptance and then validated through experience in living. Statement 3 denies this, so it is false. Hence 1 and 2 only. Trap: statement 3 begins correctly and turns false only in its second sentence.
+
+Q 45 | qua | Quality Management
+Consider the following elements regarding quality characteristics :
+1. Physical
+2. Sensory
+3. Time based
+Which of the above elements are correct ?
+(1) 1 and 3 only
+(2) 2 and 3 only
+(3) 1 and 2 only
+(4) 1, 2 and 3
+= 4
+~ Quality characteristics are the properties that define the quality of a product or service, and they are commonly grouped by type. Physical (technological) characteristics are measurable properties such as length, weight, hardness, voltage or viscosity. Sensory characteristics are judged by the senses, such as taste, smell, colour, appearance and feel, as in food or textiles. Time-oriented characteristics relate to performance over time, such as reliability, durability, maintainability and warranty life. Some texts add ethical characteristics (courtesy, honesty of staff) for services. All three listed elements are therefore recognised types of quality characteristics, and the answer is 1, 2 and 3. Tip: physical, sensory, time-oriented, ethical form the usual classification.
+
+Q 46 | qua | Quality Management
+Consider the following methods regarding quality improvements in TQM :
+1. Robust design
+2. Taguchi loss function
+Which of the above methods is/are correct ?
+(1) 1 only
+(2) 2 only
+(3) Neither 1 nor 2
+(4) Both 1 and 2
+= 4
+~ Both are standard quality-improvement tools taught under TQM, and both come from Genichi Taguchi. Robust design makes a product or process insensitive to noise factors (variation in materials, environment, use), using designed experiments to choose parameter settings that keep performance on target; this improves quality without tightening tolerances. The Taguchi loss function, L = k(y − m)², expresses the idea that any deviation of a characteristic y from its target m causes a loss to society, rising with the square of the deviation, even inside the specification limits. It moves the focus from "within limits" to "on target with minimum variation". Since both are recognised quality-improvement methods, the answer is both. Tip: loss function defines the goal, robust design achieves it.
+
+Q 47 | qua | Quality Management
+Consider the following statements regarding variations in quality control tools :
+1. Common/Random/Chance variations are difficult to trace and difficult to control even under the best condition of operation.
+2. Assignable variations are of higher magnitude which can be easily traced and detected.
+Which of the above statements is/are correct ?
+(1) 1 only
+(2) 2 only
+(3) Neither 1 nor 2
+(4) Both 1 and 2
+= 4
+~ Statistical quality control separates variation into two kinds. Chance (common or random) causes are many small, natural causes always present in a process, such as slight changes in material, temperature or vibration. Each has a small effect, they cannot be traced individually, and they cannot be removed even under the best operating conditions; a process with only chance variation is "in statistical control". Assignable (special) causes, such as a worn tool, a wrong setting, a new operator or a bad batch of material, produce variation of larger magnitude that can be traced, detected (points beyond control limits or unusual patterns on a control chart) and corrected. Both statements are therefore correct. Tip: control charts exist to separate the assignable from the chance causes.
+
+Q 48 | eth | Values & Responsibility
+Consider the following statements regarding reverence :
+1. Reverence is the feeling of acceptance for excellence.
+2. If someone has achieved the state of excellence, we naturally have an acceptance for such a person. This feeling of acceptance for excellence is called reverence.
+Which of the above statements is/are correct ?
+(1) 1 only
+(2) 2 only
+(3) Neither 1 nor 2
+(4) Both 1 and 2
+= 4
+~ In the human values framework, reverence is one of the feelings in human relationships, along with trust, respect, affection, care, guidance, glory, gratitude and love. It is defined as the feeling of acceptance of excellence. When we see that someone has achieved excellence, meaning they have understood harmony at all levels and live accordingly, and are committed to help others reach the same, we naturally accept and value that person; this feeling is reverence. Statement 1 gives the short definition and statement 2 explains how the feeling arises, ending with the same definition, so the two are consistent and both correct. Reverence is followed by glory (feeling for someone who is making efforts for the excellence of others) and gratitude. Tip: reverence = acceptance of excellence.
+
+Q 49 | eth | Values & Responsibility
+Consider the following statements regarding fulfilment of relationship in human values :
+Fulfilment of relationship means
+1. ensuring the naturally acceptable feeling in oneself and sharing it with the other.
+2. living with responsibility with the other unconditionally.
+3. making effort for mutual development, i.e. development of one's own competence and being of help to the other in developing their competence.
+Which of the above statements are correct ?
+(1) 1 and 2 only
+(2) 2 and 3 only
+(3) 1 and 3 only
+(4) 1, 2 and 3
+= 4
+~ In the human values approach, a relationship already exists between one human being and another; our task is to recognise it and fulfil it. Fulfilment of relationship means first ensuring the right, naturally acceptable feelings (trust, respect and so on) within oneself and expressing them to the other (statement 1). It also means living with responsibility towards the other, unconditionally, without first demanding the same from them (statement 2). Finally it means making effort for mutual development: building one's own competence while helping the other to build theirs (statement 3). When these are ensured, both sides feel happy, and the relationship becomes a source of mutual happiness. All three statements describe parts of this idea, so the answer is 1, 2 and 3. Tip: feeling, responsibility and mutual development go together.
+
+Q 50 | eth | Values & Responsibility
+Consider the following characteristics regarding Harmony in the society-understanding universal human order :
+1. Behaviour with Human Being
+2. Continuous Happiness and Prosperity
+3. Work with Rest of Nature
+Which of the above statements are correct ?
+(1) 1 and 2 only
+(2) 2 and 3 only
+(3) 1 and 3 only
+(4) 1, 2 and 3
+= 4
+~ Harmony in society rests on understanding the universal human order. Every human being aspires to continuous happiness and prosperity, and the order that fulfils this aspiration rests on right human conduct, which shows itself in two ways: right behaviour with other human beings (based on feelings such as trust and respect, leading to justice and mutual happiness) and right work with the rest of nature (leading to mutual prosperity through production, preservation and enrichment of nature). The goal of continuous happiness and prosperity, and the two expressions of conduct, behaviour with human beings and work with the rest of nature, are therefore all characteristics of this harmony. So all three listed items are correct. Tip: behaviour gives mutual happiness, work gives mutual prosperity, and together they give continuous happiness and prosperity.
+
+Q 51 | eth | Professional Ethics
+Who suggested pre-conventional, conventional and post conventional levels of moral development ?
+(1) Kohlberg
+(2) A. I. Melden
+(3) John Locke
+(4) Gilligan
+= 1
+~ Lawrence Kohlberg, an American psychologist, proposed in 1958 that moral reasoning develops through three levels, each with two stages. At the pre-conventional level, right and wrong are judged by punishment and reward (self-interest). At the conventional level, people follow the norms of family, group and society to win approval and maintain order. At the post-conventional (principled) level, people judge by universal ethical principles that they accept for themselves. Carol Gilligan, his student, criticised the theory as biased towards an ethics of justice and proposed an "ethics of care" with her own levels. A. I. Melden wrote on rights-based ethics, and John Locke was the philosopher of natural rights. Tip: Kohlberg = justice; Gilligan = care.
+
+Q 52 | eth | Professional Ethics
+Which one of the following inquiries seeks to identify and justify the morally-desirable norms or standards that should guide individuals and group ?
+(1) Normative inquiry
+(2) Conceptual inquiry
+(3) Factual inquiry
+(4) Descriptive inquiry
+= 1
+~ Engineering ethics recognises three kinds of inquiry. Normative inquiry asks what ought to be: it seeks to identify and justify the morally desirable norms or standards that should guide individuals and groups, for example "when should an engineer blow the whistle?". Conceptual inquiry clarifies the meaning of key ideas and terms, such as "safety", "bribe" or "professional". Factual (descriptive) inquiry finds out facts relevant to moral issues using scientific methods, such as how often a product fails or what engineers actually do. Factual and descriptive are thus the same kind of inquiry here, and neither tells us what is right. Only normative inquiry deals with what should be done and why. Tip: normative = "ought"; factual = "is"; conceptual = "what does it mean".
+
+Q 53 | eth | Professional Ethics
+Duty ethics theory was proposed by
+(1) John Stuart Mill
+(2) Richard Brandt
+(3) Jeremy Bentham
+(4) Immanuel Kant
+= 4
+~ Duty ethics (deontology) was put forward by the German philosopher Immanuel Kant. It holds that actions are right if they follow from moral duties that apply to everyone, whatever the consequences. Kant's test is the categorical imperative: act only on a principle that you could will to become a universal law, and treat persons always as ends and never merely as means. Jeremy Bentham and John Stuart Mill are the founders of utilitarianism, which judges actions by their consequences, the greatest good for the greatest number. Richard Brandt is known for rule utilitarianism. W. D. Ross later modified duty ethics with his "prima facie duties". Tip: Kant = duty; Bentham and Mill = utility; Aristotle = virtue; Locke and Melden = rights.
+
+Q 54 | eth | Professional Ethics
+Who framed the ethical code for builders in 1758 ?
+(1) A. I. Melden
+(2) Aristotle
+(3) C. W. D. Ross
+(4) Hammurabi
+= 4
+~ The oldest known code bearing on the responsibility of builders is in the Code of Hammurabi, the Babylonian king, dated about 1758 BC (the question's year refers to this date). It made builders strictly liable for their work: if a house collapsed and killed its owner, the builder was to be put to death; if it killed the owner's son, the builder's son was to be put to death; damaged property had to be replaced at the builder's cost. Engineering ethics texts quote it as the earliest example of codified professional accountability. A. I. Melden (rights ethics), Aristotle (virtue ethics) and W. D. Ross (prima facie duties) are philosophers of much later times. Tip: Hammurabi's code is the starting point of the history of engineering codes.
+
+Q 55 | eth | Professional Ethics
+Cost-benefit analysis is an application of
+(1) Duty ethics
+(2) Utilitarianism
+(3) Human ethics
+(4) Virtue ethics
+= 2
+~ Utilitarianism judges an action by its consequences: the right action is the one that produces the greatest total good (benefit) for the greatest number of people. Cost-benefit analysis applies this idea in practice: all the costs and all the benefits of each option are estimated, usually in money terms, and the option with the largest net benefit is preferred. This is exactly the utilitarian calculation of maximising overall good. Duty ethics would ask whether the action respects duties and rights, regardless of the total benefit, so a large net benefit cannot justify, say, deceiving people. Virtue ethics looks at the character of the agent. "Human ethics" is not a distinct theory of this kind. Trap: cost-benefit analysis can ignore how costs and benefits are distributed, a known weakness of utilitarianism.
+
+Q 56 | mat | Linear Algebra
+Consider the following statements regarding cancellation laws :
+Let A, B, C be n×n matrices, then
+1. if rank A = n and AB = AC, then B = C.
+2. if rank A = n, then AB = 0 implies B = 0. Hence if AB = 0, but A ≠ 0 as well as B ≠ 0, then rank A < n and rank B < n.
+Which of the above statements is/are correct ?
+(1) 1 only
+(2) Both 1 and 2
+(3) 2 only
+(4) Neither 1 nor 2
+= 2
+~ If rank A = n, the square matrix A is non-singular and A⁻¹ exists. Then AB = AC gives A⁻¹AB = A⁻¹AC, so B = C: statement 1 holds. Similarly AB = 0 with A invertible gives B = A⁻¹·0 = 0. Now suppose AB = 0 with A ≠ 0 and B ≠ 0. If rank A were n, B would have to be 0, a contradiction, so rank A < n. Taking transposes, BᵀAᵀ = 0 with Aᵀ ≠ 0; if rank B were n, Bᵀ would be invertible and Aᵀ = 0, again a contradiction, so rank B < n. Both statements are therefore correct; these are the cancellation laws as stated in Kreyszig. Example: A = [1 0; 0 0], B = [0 0; 0 1] gives AB = 0 with both of rank 1. Tip: matrix cancellation needs a non-singular factor.
+
+Q 57 | apt | Quantitative Aptitude
+Match the following lists :
+List I | List II
+P. sin²θ cotθ secθ | 1. cotθ
+Q. (tanθ + secθ) / [secθ(1 + tanθ/secθ)] | 2. secθ − tanθ
+R. (1 + cotθ)/(1 + tanθ) | 3. sinθ
+S. √[(1 − sinθ)/(1 + sinθ)] | 4. 1
+Select the correct answer using the code given below :
+P Q R S
+(1) 3 1 4 2
+(2) 1 3 2 4
+(3) 3 4 1 2
+(4) 4 3 2 1
+= 3
+~ P: sin²θ · (cosθ/sinθ) · (1/cosθ) = sinθ → 3. Q: the denominator is secθ(1 + tanθ/secθ) = secθ + tanθ, which equals the numerator, so Q = 1 → 4. R: 1 + cotθ = (sinθ + cosθ)/sinθ and 1 + tanθ = (cosθ + sinθ)/cosθ, so the ratio is cosθ/sinθ = cotθ → 1. S: multiply inside the root by (1 − sinθ)/(1 − sinθ): √[(1 − sinθ)²/cos²θ] = (1 − sinθ)/cosθ = secθ − tanθ → 2 (for cosθ > 0). The code is P-3, Q-4, R-1, S-2, which is option (c). Option (a) gets Q and R wrong, and (b) and (d) mismatch P. Tip: in matching questions, solve the easiest item (here Q = 1) first to eliminate options.
+
+Q 58 | mat | Differential Equations
+The solution of differential equation y′ = (xy² − cos x sin x) / (y(1 − x²)), y(0) = 2 is
+(1) y²(1 + x²) − cos²x = 3
+(2) y²(1 − x²) + cos²x = 5
+(3) y²(1 − x²) + cos²x = 7
+(4) y²(1 − x²) − cos²x = 3
+= 4
+~ Write the equation as (xy² − sin x cos x)dx − y(1 − x²)dy = 0. Here M = xy² − sin x cos x and N = −y + x²y, with ∂M/∂y = 2xy = ∂N/∂x, so it is exact. Integrating M with respect to x: x²y²/2 − sin²x/2 + g(y). Its y-derivative x²y + g′(y) must equal N = x²y − y, so g = −y²/2. The solution is x²y²/2 − sin²x/2 − y²/2 = C, or y²(1 − x²) + sin²x = C₁. Using sin²x = 1 − cos²x: y²(1 − x²) − cos²x = C₂. At x = 0, y = 2: 4 − 1 = 3, so y²(1 − x²) − cos²x = 3. Options (b) and (c) have the wrong sign of cos²x, so they do not satisfy the differential equation, and (a) has 1 + x² in place of 1 − x². Tip: test exactness before trying other methods.
+
+Q 59 | mat | Differential Equations
+The solution of differential equation y″ + 4y′ + 3y = eᵗ; y(0) = 0, y′(0) = 2 is
+(1) y(t) = (eᵗ − 7e⁻³ᵗ)/8 + 3e⁻ᵗ/4
+(2) y(t) = (eᵗ − 5e⁻³ᵗ)/8 + 3e⁻ᵗ/4
+(3) y(t) = (eᵗ + 7e⁻³ᵗ)/8 − 3e⁻ᵗ/4
+(4) y(t) = (eᵗ + 7e⁻³ᵗ)/8 + 3e⁻ᵗ/4
+= 1
+~ Characteristic equation m² + 4m + 3 = 0 gives m = −1, −3, so the complementary function is Ae⁻ᵗ + Be⁻³ᵗ. For the particular integral try Keᵗ: K(1 + 4 + 3) = 1, so K = 1/8. Thus y = Ae⁻ᵗ + Be⁻³ᵗ + eᵗ/8. Conditions: y(0) = A + B + 1/8 = 0 and y′(0) = −A − 3B + 1/8 = 2. Adding: −2B + 1/4 = 2, so B = −7/8, and A = −1/8 + 7/8 = 3/4. Hence y = (eᵗ − 7e⁻³ᵗ)/8 + 3e⁻ᵗ/4. Check option (b): y(0) = (1 − 5)/8 + 3/4 = 1/4 ≠ 0. Options (c) and (d) give y(0) = 1 − 3/4 = 1/4 and 1 + 3/4 = 7/4, both non-zero. Tip: check y(0) on each option first; here it alone isolates the answer.
+
+Q 60 | mat | Linear Algebra
+Which one of the following statements is correct in the context of quadratic forms V = xᵀAx, where x = [x₁, x₂ ... xₙ]ᵀ ?
+(1) V < 0 for all vectors x except x = 0, if and only if all the eigenvalues of A are positive
+(2) V ≤ 0 for all vectors x and V = 0 for at least one vector x ≠ 0, if and only if all the eigenvalues of A are non-negative and at least one of the eigenvalues is zero
+(3) V is negative-definite if −V is positive-definite, with a corresponding condition on the eigenvalues of A
+(4) V is negative-semi definite if −V is positive-semi definite, with a corresponding condition on the eigenvalues of −A
+= 3
+~ For a real symmetric A, V = xᵀAx is positive definite (V > 0 for all x ≠ 0) if and only if all eigenvalues of A are positive, and positive semi-definite (V ≥ 0, with V = 0 for some x ≠ 0) if and only if all eigenvalues are non-negative with at least one zero. Options (a) and (b) state these eigenvalue conditions but with the inequality on V reversed, so they are false: V < 0 requires all eigenvalues negative. The negative cases are defined through −V: V is negative definite if −V is positive definite, and the corresponding condition is on the eigenvalues of A itself, namely all eigenvalues of A negative. Statement (c) gives exactly this textbook result. Statement (d) shifts the condition to −A, departing from the standard statement, which is framed in terms of the eigenvalues of A. Tip: negative definite ⇔ all eigenvalues of A < 0.
+
+Q 61 | mat | Probability & Statistics
+What is the expectation of the number of failures preceding the first success in an infinite series of independent trials with constant probability p of success in each trial ?
+(1) q/p²
+(2) q/p
+(3) q/(1 + p)
+(4) 1/(1 − q)
+= 2
+~ Let X be the number of failures before the first success. Then P(X = k) = qᵏp for k = 0, 1, 2, ..., where q = 1 − p; this is the geometric distribution. Its mean is E(X) = Σ k qᵏ p = p · q/(1 − q)² = p · q/p² = q/p. Option (a), q/p², is the variance of this distribution, a common mix-up. Option (d), 1/(1 − q) = 1/p, is the expected number of TRIALS up to and including the first success, which is one more than the number of failures: 1/p − 1 = q/p. Option (c) has no basis. Example: with a fair coin (p = q = 1/2) you expect 1 tail before the first head. Tip: mean q/p, variance q/p² for failures before the first success.
+
+Q 62 | mat | Probability & Statistics
+A deck of n numbered cards is thoroughly shuffled and the cards are inserted into n numbered cells one by one. If the card number i falls in the cell i, we count it as a match, otherwise not, then what is the variance of total number of such matches ?
+(1) 1
+(2) 0
+(3) 1/2
+(4) 3/4
+= 1
+~ Let Xᵢ = 1 if card i falls in cell i, else 0, and S = ΣXᵢ. P(Xᵢ = 1) = 1/n, so E(S) = n · 1/n = 1. Var(Xᵢ) = (1/n)(1 − 1/n). For i ≠ j, P(Xᵢ = 1, Xⱼ = 1) = 1/(n(n − 1)), so Cov(Xᵢ, Xⱼ) = 1/(n(n − 1)) − 1/n² = 1/(n²(n − 1)). Then Var(S) = n · (1/n)(1 − 1/n) + n(n − 1) · 1/(n²(n − 1)) = (1 − 1/n) + 1/n = 1. So both the mean and the variance of the number of matches equal 1, for every n ≥ 2. This is the classic matching (derangement) problem; for large n the number of matches is close to a Poisson distribution with mean 1, whose variance is also 1. Trap: ignoring the covariance terms gives 1 − 1/n, not among the options.
+
+Q 63 | mat | Probability & Statistics
+Let X₁ and X₂ be two independent random variables having variances k and 4 respectively. If the variance of Y = 3X₂ − X₁ is 49, then what is the value of k ?
+(1) 7
+(2) 13
+(3) 9
+(4) 11
+= 2
+~ For independent random variables, Var(aX + bY) = a²Var(X) + b²Var(Y); the covariance term vanishes and the sign of a coefficient does not matter because it is squared. Here Var(Y) = 3² · Var(X₂) + (−1)² · Var(X₁) = 9 × 4 + k = 36 + k. Setting 36 + k = 49 gives k = 13. Common errors: forgetting to square the 3 (3 × 4 + k = 49 gives 37, not an option), or subtracting the variances because of the minus sign (36 − k = 49 gives a negative value, impossible). Options 7, 9 and 11 do not satisfy 36 + k = 49. Tip: variances always add for independent variables, even when the variables are subtracted.
+
+Q 64 | mat | Probability & Statistics
+What is the value of P(X + Y < ½) for the joint probability density function of X and Y f(x, y) = 3(x + y); 0 ≤ x ≤ 1, 0 ≤ y ≤ 1; 0 ≤ x + y ≤ 1 ?
+(1) 1/16
+(2) 1/8
+(3) 1/12
+(4) 1/7
+= 2
+~ The density lives on the triangle x ≥ 0, y ≥ 0, x + y ≤ 1. (Check: ∫∫3(x + y) over the triangle = 1.) We need the integral over the smaller triangle x + y < 1/2. P = ∫₀^½ ∫₀^(½−x) 3(x + y) dy dx. The inner integral is 3[x(½ − x) + (½ − x)²/2] = (3/2)(¼ − x²). Integrating from 0 to ½: (3/2)[¼ · ½ − (1/3)(1/8)] = (3/2)(1/8 − 1/24) = (3/2)(1/12) = 1/8. A quicker way: put s = x + y; the strip of width ds at s has area s ds, so P(S < t) = ∫₀ᵗ 3s · s ds = t³. With t = ½ this gives 1/8. Tip: for densities that depend only on x + y over a triangle, use s = x + y.
+
+Q 65 | mat | Numerical Methods
+What is the value of ∫₀⁶ 1/(1 + 3x + x²) dx by applying Simpson's 3/8th rule by taking h = 1 ?
+(1) 0·8145
+(2) 0·0295
+(3) 0·5215
+(4) 0·6315
+= 1
+~ With h = 1 the nodes are x = 0 to 6. f(x) = 1/(1 + 3x + x²): f₀ = 1, f₁ = 1/5 = 0.2, f₂ = 1/11 = 0.090909, f₃ = 1/19 = 0.052632, f₄ = 1/29 = 0.034483, f₅ = 1/41 = 0.024390, f₆ = 1/55 = 0.018182. Simpson's 3/8 rule: I = (3h/8)[f₀ + f₆ + 3(f₁ + f₂ + f₄ + f₅) + 2f₃] = (3/8)[1.018182 + 3(0.349782) + 0.105263] = (3/8)(2.172791) = 0.8148, which matches 0.8145. The exact value is about 0.7265; the rule over-estimates because f changes very sharply between x = 0 and 1 and h = 1 is coarse. Tip: the 3/8 rule needs the number of intervals to be a multiple of 3 (here 6); multiply the f-values at nodes that are multiples of 3 by 2, others by 3.
+
+Q 66 | mat | Numerical Methods
+If yₓ is a polynomial for which fifth difference is constant and y₁ + y₇ = −496, y₂ + y₆ = 334, y₃ + y₅ = 962, then what is the value of y₄ ?
+(1) 571·25
+(2) 536·75
+(3) 596·50
+(4) 597·25
+= 3
+~ If the fifth differences are constant, the sixth difference is zero: Δ⁶y₁ = y₇ − 6y₆ + 15y₅ − 20y₄ + 15y₃ − 6y₂ + y₁ = 0. Grouping symmetric pairs: (y₁ + y₇) − 6(y₂ + y₆) + 15(y₃ + y₅) − 20y₄ = 0. Substituting: −496 − 6(334) + 15(962) − 20y₄ = 0, that is −496 − 2004 + 14,430 = 20y₄, so 11,930 = 20y₄ and y₄ = 596.5. The other options come from arithmetic slips in the binomial coefficients (1, 6, 15, 20, 15, 6, 1). Tip: whenever the data come in symmetric pairs about the unknown, use the vanishing (n + 1)th difference with binomial coefficients.
+
+Q 67 | mat | Probability & Statistics
+An unbiased coin is thrown n times. It is desired that the relative frequency of the appearance of heads should lie between 0·49 and 0·51. What is the smallest approximate value of n that will ensure this result with 90% confidence (z = 1·645) ?
+(1) 5648
+(2) 6765
+(3) 4989
+(4) 8785
+= 2
+~ The relative frequency of heads p̂ has mean 0.5 and standard error √(pq/n) = √(0.25/n) = 0.5/√n. We need P(|p̂ − 0.5| ≤ 0.01) = 0.90, so with the normal approximation 1.645 × 0.5/√n = 0.01. This gives √n = 1.645 × 0.5/0.01 = 82.25 and n = 82.25² = 6765.06, so n ≈ 6765. Option (a) 5648 would give only about 0.01/(0.5/√5648) = 1.50 standard errors (about 87 percent confidence), and 4989 even less; 8785 would correspond to about 1.87 standard errors (about 94 percent), more than needed. Tip: for a proportion, n = z²pq/E², with pq = 0.25 for a fair coin.
+
+Q 68 | mat | Calculus
+The value of integral ∫₀^√2 ∫ from −√(4 − 2y²) to √(4 − 2y²) y dx dy is
+(1) 3/8
+(2) 8/3
+(3) 5/8
+(4) 8/5
+= 2
+~ The inner integral is over x, and y is constant there: ∫ y dx from −√(4 − 2y²) to √(4 − 2y²) = 2y√(4 − 2y²). Then I = ∫₀^√2 2y√(4 − 2y²) dy. Put u = 4 − 2y², du = −4y dy, so 2y dy = −du/2. When y = 0, u = 4; when y = √2, u = 0. I = ∫ from 4 to 0 of √u (−du/2) = (1/2)∫₀⁴ u^(1/2) du = (1/2)(2/3)(4^(3/2)) = (1/3)(8) = 8/3. The region is the upper half of the ellipse x² + 2y² = 4, and the integral is the first moment of that area about the x-axis. Option (a) is the reciprocal; (c) and (d) have no basis. Tip: a substitution u = inside of the root is the fastest route here.
+
+Q 69 | mat | Calculus
+What is the value of ∫₀ᵃ ∫ from y²/a to y of y / ((a − x)√(ax − y²)) dx dy by changing the order of integration ?
+(1) 3πa/2
+(2) 5πa/4
+(3) πa/2
+(4) πa/4
+= 3
+~ The region is 0 ≤ y ≤ a, y²/a ≤ x ≤ y, which lies between the line y = x and the parabola y² = ax. For fixed x (0 to a), y runs from x up to √(ax). So I = ∫₀ᵃ [1/(a − x)] ∫ from x to √(ax) of y/√(ax − y²) dy dx. The inner integral is [−√(ax − y²)] from x to √(ax) = 0 + √(ax − x²) = √(x(a − x)). Hence I = ∫₀ᵃ √(x(a − x))/(a − x) dx = ∫₀ᵃ √(x/(a − x)) dx. Put x = a sin²θ, dx = 2a sinθ cosθ dθ: I = ∫₀^(π/2) (sinθ/cosθ)(2a sinθ cosθ) dθ = 2a ∫₀^(π/2) sin²θ dθ = 2a(π/4) = πa/2. A numerical check with a = 1 gives 1.5708. Tip: sketch the region first; the new limits come straight from the sketch.
+
+Q 70 | mat | Calculus
+What is the value of ∫₀ᵃ ∫₀^√(a² − y²) y²√(x² + y²) dy dx by changing into polar coordinates ?
+(1) πa³/20
+(2) 3πa⁵/20
+(3) 3πa³/20
+(4) πa⁵/20
+= 4
+~ The limits describe the quarter of the circle x² + y² = a² in the first quadrant (the printed limits are the standard ones for this region, with the inner variable bounded by the circle). In polar coordinates x = r cosθ, y = r sinθ, dx dy = r dr dθ, with 0 ≤ r ≤ a and 0 ≤ θ ≤ π/2. The integrand becomes y²√(x² + y²) = r² sin²θ · r. So I = ∫₀^(π/2) ∫₀ᵃ r² sin²θ · r · r dr dθ = ∫₀^(π/2) sin²θ dθ · ∫₀ᵃ r⁴ dr = (π/4)(a⁵/5) = πa⁵/20. Dimension check: y² (length²) × r (length) × area (length²) gives length⁵, which rules out options (a) and (c) with a³. Option (b) has an extra factor 3. Tip: do not forget the Jacobian r when changing to polar coordinates.
+
+Q 71 | apt | Analytical Ability
+What is the missing (?) value ?
+! img/ese26-q71.png
+(1) 6
+(2) 4
+(3) 5
+(4) 2
+= 3
+~ Look at each row of the cross-shaped figure: the middle number equals half the sum of the numbers on either side of it. Row 1: 7, 4, 1 gives (7 + 1)/2 = 4. Row 2: 8, 1, 7, 2, 3 gives (8 + 1 + 2 + 3)/2 = 14/2 = 7. Row 3: 1, 4, 3, 8, 5, 2, 1 gives (1 + 4 + 3 + 5 + 2 + 1)/2 = 16/2 = 8. Row 4: 2, 1, 4, 1, 4 gives (2 + 1 + 1 + 4)/2 = 8/2 = 4. The rule fits every complete row, so for row 5 (7, ?, 3) the missing middle number is (7 + 3)/2 = 5, option (c). The other values do not fit: 4 would need the outer pair to add to 8, 6 would need 12 and 2 would need 4, but the pair 7 and 3 adds to 10. Tip: in symmetric number figures, test the rule "centre = function of the numbers around it" row by row, and confirm it on every complete row before using it.
+
+Q 72 | apt | Quantitative Aptitude
+Consider a square of side 6 cm, a circle is inscribed inside the square. Another circle circumscribes the square. The ratio of the areas of the inscribed circle to the circumscribed circle is
+(1) 1 : π/4
+(2) 1 : π
+(3) 1 : 1·5
+(4) 1 : 2
+= 4
+~ The inscribed circle touches the four sides, so its diameter equals the side: r = 6/2 = 3 cm. The circumscribed circle passes through the four corners, so its diameter equals the diagonal: 6√2 cm, giving R = 3√2 cm. Area ratio = πr² : πR² = 9 : 18 = 1 : 2. The side length does not matter; for any square, R/r = √2, so the area ratio is always 1 : 2. The options with π cannot be right because π cancels in a ratio of two circle areas, and 1 : 1.5 would need R/r = √1.5. Tip: inscribed radius = a/2, circumscribed radius = a/√2 for a square of side a.
+
+Q 73 | apt | Analytical Ability
+What does this diagram demonstrate ?
+! img/ese26-q73.png
+(1) 1² + 2² + 3² + ... + n² = n(n + 1)(2n + 1)/6
+(2) 1 + 2 + 3 + ... + n = n(n + 1)/2
+(3) 2² + 4² + 6² + ... + (2n)² = 2n(n + 1)(2n + 1)/3
+(4) None of the above
+= 2
+~ The rectangle has n columns (8 in the figure) and each column is made of n + 1 equal strips (9 here). The diagonal line splits the rectangle into two identical staircases. The upper staircase has columns of 8, 7, 6, ..., 1 strips, and the lower one has 1, 2, ..., 8 strips, so each staircase contains 1 + 2 + ... + n unit strips. Together they fill the whole rectangle of n × (n + 1) strips. Hence 2(1 + 2 + ... + n) = n(n + 1), that is 1 + 2 + ... + n = n(n + 1)/2. This is the classic "proof without words" for the sum of the first n natural numbers. Sums of squares would need squares or cubes of unit blocks arranged in layers, which the figure does not show, so options (a) and (c) do not fit. Tip: two copies of a staircase making a rectangle always point to the triangular-number formula.
+
+Q 74 | apt | Logical Reasoning
+What is the missing (?) letter ?
+! img/ese26-q74.png
+(1) H
+(2) Z
+(3) L
+(4) Y
+= 2
+~ Go round the frame clockwise, side by side, using alphabet positions. Top side (after corner A): E, G, K = 5, 7, 11, steps +2, +4. Right side, top to bottom (after corner C): P, R, V = 16, 18, 22, again +2, +4. Bottom side, right to left (after corner D): F, J, O = 6, 10, 15, steps +4, +5. Left side, bottom to top (after corner B): Q, U, ? = 17, 21, ?, which must follow the same +4, +5 pattern as the bottom side, giving 21 + 5 = 26 = Z. So the missing letter is Z. H (8), L (12) and Y (25) do not fit the step pattern. The corners A, C, B, D are simply the starting letters of the frame. Tip: in letter frames, convert letters to numbers and look for equal step patterns on opposite or paired sides.
+
+Q 75 | apt | Analytical Ability
+Following figure represents a circle inside a square. What does the diagram establish ?
+! img/ese26-q75.png
+(1) π < 4
+(2) π > 3
+(3) π > 2
+(4) π ≥ 2√2
+= 1
+~ The circle is inscribed in the square, so if the radius is r, the side of the square is 2r. The circle lies entirely inside the square, so its area is less than the square's: πr² < (2r)² = 4r², which gives π < 4. Equally, the circumference is shorter than the perimeter: 2πr < 8r, again π < 4. The figure gives only an upper bound. To show π > 3 one needs an inscribed hexagon inside the circle (perimeter 6r < 2πr), and π > 2√2 would follow from an inscribed square (area 2r² < πr²); neither of these polygons is drawn. π > 2 is true but cannot be read from this figure either. Tip: a shape drawn outside the circle gives an upper bound for π; a shape drawn inside gives a lower bound.
+
+Q 76 | apt | Quantitative Aptitude
+A rectangular area of side 9 and 6 units is to be covered by square tiles of sides 1, 2 and 5 units. The minimum number of tiles needed for this is
+(1) 13
+(2) 11
+(3) 12
+(4) 15
+= 3
+~ Area = 9 × 6 = 54. Only one 5 × 5 tile can fit (two would need a width of at least 10 or a height of at least 10). Place it in a corner: it leaves a 4 × 6 strip on one side and a 5 × 1 strip under it. The 4 × 6 strip takes six 2 × 2 tiles, and the 5 × 1 strip takes five 1 × 1 tiles: 1 + 6 + 5 = 12 tiles. Without the 5 × 5 tile, at most twelve 2 × 2 tiles fit (since 9 is odd, one column of 1 × 1 tiles is needed), using 12 + 6 = 18 tiles. A computer search of all placements confirms that 12 is the minimum; 11 is impossible, and 13 and 15 are not minimal. Tip: place the largest tile first, then fill the leftovers with the next sizes, and check whether the odd dimension forces 1 × 1 tiles.
+
+Q 77 | apt | Logical Reasoning
+Nandini walks a distance of 1 km towards North. She then turns left and walks 1 km. Finally she turns right at an angle of 45° and starts walking. In which direction she is moving finally ?
+(1) South-West
+(2) North-West
+(3) North-East
+(4) South-East
+= 2
+~ She first walks North. A left turn from North makes her face West, and she walks 1 km West. Now she turns right through 45°: turning right from West moves her facing towards North, and a 45° turn sets her halfway between West and North, that is North-West. So she is finally moving towards the North-West. South-West would result from a 45° LEFT turn from West; North-East and South-East would need her to face East at some stage, which never happens. The distances (1 km each) are not needed to find the direction. Tip: track only the facing direction after each turn; a right turn is clockwise, a left turn anticlockwise.
+
+Q 78 | apt | Analytical Ability
+Read the following information and answer the question that follows :
+1. Six scientists A, B, C, D, E and F of the disciplines, Chemistry, Botany, Zoology, Physics, Mathematics and Geology but not necessarily in this order, want to demonstrate an integrated experiment based on inter-disciplinary approach.
+2. Each day only one scientist will perform the part of his discipline.
+3. The experiment will start on Monday and end on Sunday. One day will be the rest day, which otherwise is a part of the experiment.
+4. Chemistry will be on the very next day of Geology.
+5. A, who is a Mathematician, can perform either on a second day or the last day but should not be immediately preceded by Botany.
+6. C will demonstrate on the third day and Physics will be on the fifth day.
+7. E, who is a Zoologist, performs on the second day.
+8. B performs on Monday and the day after F's performance will be the rest day.
+Which one of the following is the correct sequence of scientists performing ?
+(1) DBCAFE
+(2) BEDCFA
+(3) BECDFA
+(4) CBEFDA
+= 3
+~ Number the days Monday = 1 to Sunday = 7. B is on day 1, E (Zoology) on day 2 and C on day 3. A (Mathematics) must be on day 2 or day 7; day 2 is taken, so A is on day 7. Days 4, 5 and 6 remain for D, F and the rest day. The day after F is the rest day. If F were on day 4, day 5 would be rest, but Physics is on day 5, so that fails. Hence F is on day 5 (Physics) and day 6 is the rest day, leaving D on day 4. Chemistry must follow Geology on the next day: the only consecutive pair left is days 3 and 4, so C is Geology and D is Chemistry, and B is Botany. A on day 7 is preceded by the rest day, not Botany, as required. Order: B, E, C, D, F, A. Options (a) and (d) do not start with B, and (b) puts C on day 4.
+
+Q 79 | apt | Logical Reasoning
+The following question is based on the alphabet series :
+ABCDEFGHIJKLMNOPQRSTUVWXYZ
+If every alternate letter starting from B of the given alphabet is written in small letters, rest all are written in capital letters, how will the month of 'September' be written ?
+(1) SEpteMbeR
+(2) SEptEMbEr
+(3) SEptembER
+(4) sePTemBeR
+= 2
+~ Every alternate letter starting from B means B, D, F, H, J, L, N, P, R, T, V, X, Z, that is, the letters in even positions of the alphabet. These are written small; the odd-position letters (A, C, E, G, ...) stay capital. Now check SEPTEMBER letter by letter: S (19, odd) capital, E (5) capital, P (16, even) small, T (20) small, E capital, M (13) capital, B (2) small, E capital, R (18) small. The result is SEptEMbEr. Option (a) writes M correctly but the later E small and R capital; option (c) makes M, b, E wrong; option (d) is almost the reverse pattern. Tip: convert to "even position = small" and check each letter rather than trying to read the whole word.
+
+Q 80 | apt | Logical Reasoning
+The question below has some statement / argument / report / passage, followed by a few alternative answer choices marked A, B, C and D, of which only one would be the best possible answer. Read the passage / statement / argument carefully and choose the best possible answer from the alternatives given.
+In an examination system of an institution, 100 students have been graded (from A–D in descending order) on the basis of the marks they received in the three terminal examinations, in which the pass-marks were 50%. Examiners are instructed to follow the following criteria :
+1. All students who scored between 90% and 100% in any two examinations could receive an A.
+2. Students who came in the top overall were to be awarded an A.
+3. Notwithstanding I and II, if any student failed a paper, the highest he or she could get was a B.
+4. The top 20 students in the whole year, when the overall examination percentages were averaged, could receive an A.
+On the basis of above criteria, which of the following would definitely not be permissible ?
+(1) Bikash, who got 95% in Chemistry and 92% in Biology, received a B
+(2) Suparna, who stood first in Physics and got 96% in Mathematics, received a B
+(3) Amitava failed in English, but because he ranked 9th overall out of 100 students was awarded an A grade
+(4) Bandana was given an A because she came 20th though she had failed to get above 90% in any of the three examinations
+= 3
+~ Criterion 3 overrides everything else: whatever a student's rank or marks, failing any paper caps the grade at B. Amitava failed English, so he cannot get an A even though he ranked 9th overall; awarding him an A is definitely not permissible. The other cases are allowed. Bikash's two scores above 90 percent mean he "could" receive an A, but criterion 1 does not force it, so a B is permissible. Suparna's case is similar: standing first in one subject and getting 96 percent in another only makes an A possible, not compulsory. Bandana came 20th overall, so criterion 4 permits an A even though she never crossed 90 percent in any paper. Tip: in such questions, note which rules say "could" (permission) and which say "notwithstanding" (overriding restriction).
+
+Q 81 | apt | Logical Reasoning
+A statement is given followed by three courses of action numbered 1, 2 and 3. Analyze the statement and decide which of the three courses of action logically follows and answer according to the alternative answers given along with the question.
+Statement : The army has been alerted in the district following floods triggered by incessant rains.
+Courses of action :
+1. Relief to flood affected people should be arranged.
+2. Supply of food articles should be arranged.
+3. Adequate medical facilities should be arranged.
+(1) Only 1 follows
+(2) Only 2 follows
+(3) Only 1 and 3 follow
+(4) All follow
+= 4
+~ The statement describes a serious flood, grave enough for the army to be alerted. A course of action follows if it is a practical, reasonable step that addresses the problem. Arranging relief for the affected people (1) is the immediate need. Floods cut off normal supplies and destroy stocks, so arranging food (2) is necessary. Floods also cause injuries and spread water-borne diseases such as cholera and diarrhoea, so adequate medical facilities (3) are needed as well. All three are direct, sensible responses to the situation and do not conflict with one another, so all of them follow. Options leaving out food or medical care ignore basic needs of flood victims. Tip: in course-of-action questions, accept actions that are practical and aimed at solving or reducing the stated problem.
+
+Q 82 | apt | Logical Reasoning
+Ramesh starts walking from point 'A'. He walks 12 km towards North from there he turns right and walks 4 km, then he again turns right and walks 9 km. How far and which direction he is from his starting point ?
+(1) 13 km East
+(2) 13 km South
+(3) 5 km North
+(4) 5 km North-East
+= 4
+~ Take A as the origin. He walks 12 km North to (0, 12). Turning right from North means facing East; 4 km East takes him to (4, 12). Turning right again means facing South; 9 km South brings him to (4, 3). His final position is 4 km East and 3 km North of A. Distance = √(4² + 3²) = √25 = 5 km, and since he is both north and east of A, the direction is North-East. Option (c) gives the right distance but ignores the eastward shift, and options (a) and (b) add the distances instead of taking the resultant. Tip: reduce every path to net North-South and East-West displacements, then use Pythagoras.
+
+Q 83 | apt | Logical Reasoning
+Indicate what will be the letter / numerical in the missing portion :
+! img/ese26-q83.png
+(1) R/9
+(2) P/11
+(3) Q/13
+(4) P/16
+= 2
+~ Outer ring, clockwise from D: D, F, I, K, N, ?, S, U, with positions 4, 6, 9, 11, 14, ?, 19, 21. The steps alternate +2, +3: 4, 6, 9, 11, 14, 16, 19, 21, so the missing letter is the 16th, P. Inner ring: each number is the position of the adjacent letter counted from Z (reverse order), that is 27 minus its position. D (4) → 23, F (6) → 21, I (9) → 18, K (11) → 16, N (14) → 13, S (19) → 8, U (21) → 6, all as shown. For P (16) the number is 27 − 16 = 11. So the missing pair is P/11. Option (d) uses P with its forward position 16, and the other letters break the +2, +3 pattern. Tip: when a letter and a number are paired, test the forward and reverse alphabet positions.
+
+Q 84 | apt | Logical Reasoning
+The question below you will find, instead of two pairs of words with more or less similar relationships between the first two words and the last two words, only first and fourth words are given and the second and the third words are replaced by numbers 1 and 2, for each of which four alternatives marked E, F, G, H and P, Q, R, S, respectively. Study the alternatives carefully and choose the best answer.
+Onomatology : 1 :: 2 : Language
+1. (E) Names (F) Races (G) Reality (H) Insects
+2. (P) Occultism (Q) Semantics (R) Concology (S) Ontology
+(1) FS
+(2) EQ
+(3) GP
+(4) HR
+= 2
+~ The relationship is "a branch of study : what it studies". Onomatology (onomastics) is the study of names and their origins, so the first blank is Names (E). The pattern then needs a branch of study whose subject is language: Semantics, the study of meaning in language, fits (Q). This gives Onomatology : Names :: Semantics : Language, that is EQ. Check the others: races are studied in ethnology, reality and being in ontology, and insects in entomology, so F, G and H do not suit onomatology. Occultism is belief in hidden powers, conchology is the study of shells, and ontology is the study of being, none of which study language. Tip: learn common "-ology" terms; they appear often in analogy questions.
+
+Q 86 | cur | National Development
+What is the name of the national digital framework launched at India Maritime Week 2025 to make Indian ports data-driven and AI-enabled ?
+(1) SmartPort Bharat
+(2) Sagarmitra
+(3) Digi Bandar
+(4) PortNet India
+= 3
+~ "Digi Bandar" (bandar means port) was launched during India Maritime Week 2025, held in Mumbai in October 2025, as a national framework to make all Indian ports data-driven, AI-enabled and interconnected. It uses artificial intelligence, the Internet of Things and blockchain for cargo tracking, vessel scheduling and coordination among port users, with the aim of cutting delays, raising efficiency and improving transparency. It fits into the wider digital push of the Ministry of Ports, Shipping and Waterways along with platforms such as the National Logistics Portal (Marine) and the "One Nation, One Port Process" reform. The names SmartPort Bharat, Sagarmitra and PortNet India are not the framework launched at the event. Tip: link "Bandar" (port) with the ports framework.
+
+Q 87 | cur | Economy & Industry
+According to the Reserve Bank of India's report, which two countries together accounted for over one-third of the total FDI in India ?
+(1) United States and Singapore
+(2) Mauritius and United Kingdom
+(3) Singapore and Netherlands
+(4) Japan and Germany
+= 1
+~ The RBI's Census on Foreign Liabilities and Assets of Indian Direct Investment Entities for 2024-25, released in late October 2025, showed that the United States and Singapore together accounted for more than one-third of the total foreign direct investment (FDI) stock in India at market value. The United States had the largest share, about one-fifth, followed by Singapore, with Mauritius, the United Kingdom and the Netherlands next. Manufacturing attracted the largest share of FDI, followed by information and communication and financial services. Mauritius was long the top source because of its tax treaty, but the treaty changes of 2016 reduced its role. Tip: in recent RBI and DPIIT data, Singapore and the US lead; Mauritius has slipped.
+
+Q 88 | cur | Schemes & Policies
+Which organization is responsible for implementing the National Beekeeping & Honey Mission (NBHM) ?
+(1) National Horticulture Board (NHB)
+(2) National Bee Board (NBB)
+(3) National Cooperative Development Corporation (NCDC)
+(4) Agricultural and Processed Food Products Export Development Authority (APEDA)
+= 2
+~ The National Beekeeping and Honey Mission is a central sector scheme of the Ministry of Agriculture and Farmers Welfare, launched in 2020 under the Atma Nirbhar Bharat package to promote scientific beekeeping and achieve the "Sweet Revolution". It is implemented through the National Bee Board (NBB), which handles registration of beekeepers, honey testing laboratories, the Madhukranti portal and training. The National Horticulture Board deals with horticulture development and was an earlier channel for beekeeping support, but not the NBHM implementing agency. NCDC finances cooperatives, and APEDA promotes exports of agricultural products including honey, but neither runs the mission. Tip: Bee mission → Bee Board.
+
+Q 89 | cur | National Development
+Laokhowa Wildlife Sanctuary is located in which state ?
+(1) Sikkim
+(2) Arunachal Pradesh
+(3) Assam
+(4) Manipur
+= 3
+~ Laokhowa Wildlife Sanctuary lies in Nagaon district of Assam, on the south bank of the Brahmaputra. It forms part of the Laokhowa-Burachapori ecosystem and is a buffer of Kaziranga National Park, providing a corridor for rhinos, wild buffalo, tigers and other animals. Its grasslands and wetlands were badly hit by poaching in the 1980s, when the rhino population was wiped out, and rhinos were later reintroduced under Indian Rhino Vision 2020. The sanctuary was in the news for eviction drives against encroachments and for rhino translocation. Sikkim, Arunachal Pradesh and Manipur have their own protected areas, such as Khangchendzonga, Namdapha and Keibul Lamjao, but Laokhowa is not among them. Tip: Burachapori-Laokhowa-Kaziranga form one landscape in Assam.
+
+Q 90 | cur | Economy & Industry
+Which state is home to India's first Silicon Carbide (SiC) semiconductor manufacturing plant ?
+(1) Odisha
+(2) Jharkhand
+(3) Bihar
+(4) Haryana
+= 1
+~ India's first commercial compound semiconductor (silicon carbide) fabrication unit was approved under the India Semiconductor Mission in August 2025: SiCSem Private Limited, in partnership with Clas-SiC Wafer Fab of the UK, is setting it up in Info Valley, Bhubaneswar, Odisha. The plant will make SiC devices used in electric vehicles, power electronics, railways, fast chargers, data centres and defence applications. Silicon carbide handles higher voltages, temperatures and switching frequencies than ordinary silicon, which is why it is key to efficient power conversion. Jharkhand, Bihar and Haryana do not host this plant. Tip: Odisha also has another semiconductor project (3D glass packaging) approved in the same round, making Bhubaneswar a new semiconductor hub.
+
+Q 91 | cur | International
+What is the name of the initiative launched by India and Denmark in November 2025 to enhance bilateral ties ?
+(1) Indo-Danish Economic Forum
+(2) India-Denmark Trade Partnership
+(3) Indo-Danish Business Council
+(4) India-Denmark Sustainability Initiative
+= 3
+~ In November 2025 India and Denmark launched the Indo-Danish Business Council to strengthen economic and business ties between the two countries. It is meant to bring together companies and industry bodies of both sides to expand trade and investment, especially in green energy, water, shipping, agriculture and digital technologies, in line with the India-Denmark Green Strategic Partnership signed in 2020. Danish companies such as Maersk, Vestas and Novo Nordisk already have a large presence in India. The other three names are plausible-sounding but were not the initiative launched at that time. Tip: link Denmark with the "Green Strategic Partnership" (2020) and the "Indo-Danish Business Council" (2025).
+
+Q 92 | cur | Science & Technology
+Which Ministry released the India AI Governance Guidelines in 2025 ?
+(1) Ministry of Science and Technology
+(2) Ministry of Electronics and Information Technology
+(3) Ministry of Corporate Affairs
+(4) Ministry of Education
+= 2
+~ The India AI Governance Guidelines were released in November 2025 by the Ministry of Electronics and Information Technology (MeitY), under the IndiaAI Mission, ahead of the India AI Impact Summit 2026. They set out a principle-based, light-touch framework for safe and trusted AI, built on seven guiding principles ("sutras") such as trust, people first, fairness and accountability. They rely mainly on existing laws (IT Act, Digital Personal Data Protection Act) rather than a new AI law, and propose institutions such as an AI Governance Group and an AI Safety Institute. The Ministries of Science and Technology, Corporate Affairs and Education were not the issuing ministry. Tip: AI policy in India is led by MeitY through the IndiaAI Mission.
+
+Q 93 | cur | Schemes & Policies
+Which organization developed the Online National Drugs Licensing System (ONDLS) portal ?
+(1) Centre for Development of Advanced Computing (CDAC)
+(2) National Health Authority (NHA)
+(3) Indian Pharmacopoeia Commission (IPC)
+(4) Drug Controller General of India (DCGI)
+= 1
+~ The Online National Drugs Licensing System (ONDLS) is a single national portal for applying for and granting drug manufacturing and sale licences, and related certificates, by state drug regulators. It was developed by the Centre for Development of Advanced Computing (CDAC) together with the Central Drugs Standard Control Organisation (CDSCO), to make licensing uniform, transparent and trackable across states. In 2025 its use was extended, including for compliance with the revised Schedule M good manufacturing practices. The DCGI heads CDSCO and is the regulator, not the software developer; the National Health Authority runs Ayushman Bharat, and the Indian Pharmacopoeia Commission sets drug standards. Tip: many government e-portals (e-Sanjeevani, ONDLS) are built by CDAC.
+
+Q 94 | cur | Economy & Industry
+Which institution released the report titled "India's Blue Economy : Strategy for Harnessing Deep-Sea and Offshore Fisheries" ?
+(1) Indian Council of Agricultural Research (ICAR)
+(2) NITI Aayog
+(3) Ministry of Earth Sciences
+(4) Reserve Bank of India
+= 2
+~ NITI Aayog released the report "India's Blue Economy: Strategy for Harnessing Deep-Sea and Offshore Fisheries" in October 2025. It notes that India has a large Exclusive Economic Zone of over 2 million sq km, yet its deep-sea fishery resources beyond the near-shore waters are hardly used. It recommends modernising the fishing fleet, building deep-sea vessels and infrastructure, a legal framework for fishing in the EEZ and high seas, better data and stock assessment, and sustainable management. ICAR institutes such as CMFRI do research on fisheries, and the Ministry of Earth Sciences runs the Deep Ocean Mission, but neither released this report; the RBI does not deal with fisheries strategy. Tip: NITI Aayog regularly publishes sector strategy reports on the blue economy.
+
+Q 95 | cur | Science & Technology
+The NE-SPARKS programme has been launched to promote awareness about which field among students of the North Eastern Region of India ?
+(1) Renewable Energy
+(2) Space Science and Technology
+(3) Digital literacy
+(4) Agriculture
+= 2
+~ NE-SPARKS (North East Students' Programme for Awareness, Reach and Knowledge on Space) is a joint initiative of the Ministry of Development of North Eastern Region (MDoNER) and the Indian Space Research Organisation (ISRO). It takes selected school students from the eight north-eastern states on exposure visits to ISRO centres, such as Sriharikota and Bengaluru, to see launch facilities and laboratories and interact with space scientists. The aim is to spark interest in space science and technology and encourage careers in science and engineering among students of the region. It is not about renewable energy, digital literacy or agriculture. Tip: the word "SPARKS" in this name stands for awareness on Space.
+
+Q 96 | cur | Science & Technology
+Which space organization launched the PUNCH Space Mission ?
+(1) Indian Space Research Organisation (ISRO)
+(2) National Aeronautics and Space Administration (NASA)
+(3) European Space Agency (ESA)
+(4) China National Space Administration (CNSA)
+= 2
+~ PUNCH (Polarimeter to Unify the Corona and Heliosphere) is a NASA Small Explorer mission launched in March 2025 on a SpaceX Falcon 9 rocket, sharing the ride with NASA's SPHEREx telescope. It consists of four suitcase-sized satellites in low Earth orbit that together image the Sun's outer corona and the solar wind in polarised light, to show how the corona turns into the solar wind and how coronal mass ejections travel towards Earth. ISRO's solar mission is Aditya-L1, ESA's recent solar missions include Solar Orbiter and Proba-3, and CNSA has its own solar observatories, but none of them is PUNCH. Tip: PUNCH studies the link between corona and heliosphere, as its name says.
+
+Q 97 | cur | National Development
+According to Environmental Accounting on forest 2025 report, which state showed the highest rise in Recorded Forest Area (RFA) share ?
+(1) Chhattisgarh
+(2) Odisha
+(3) Jharkhand
+(4) Uttarakhand
+= 4
+~ "Environmental Accounting on Forest 2025", released by the Ministry of Statistics and Programme Implementation (MoSPI) in September 2025, is India's first forest-focused environmental accounts report, prepared under the UN System of Environmental-Economic Accounting. It compares forest extent, condition and the value of forest services between 2010-11 and 2021-22. It reports that Uttarakhand recorded the highest increase in the share of Recorded Forest Area, about 6.3 percent. The report also notes a national rise in forest cover of about 17,444 sq km over the period, and the growing contribution of forests to the economy. Tip: RFA is land recorded as forest in government records, which differs from forest cover measured by satellite.
+
+Q 98 | cur | National Development
+Where were the Fast Patrol Vessels (FPVs) ICGS Ajit and ICGS Aparajit launched ?
+(1) Cochin Shipyard Limited
+(2) Mazagon Dock Shipbuilders
+(3) Goa Shipyard Limited
+(4) Hindustan Shipyard
+= 3
+~ The Indian Coast Guard's fast patrol vessels Ajit and Aparajit were launched together on 24 October 2025 at Goa Shipyard Limited (GSL), a defence public sector shipyard. They belong to the Adamya class of eight indigenous fast patrol vessels being built by GSL for the Coast Guard, each about 52 metres long, with controllable-pitch propellers and a high indigenous content, under Aatmanirbhar Bharat. These vessels are used for fisheries protection, coastal patrol, anti-smuggling and search and rescue operations. Cochin Shipyard, Mazagon Dock and Hindustan Shipyard build other naval and coast guard ships, but did not launch these two. Tip: the Adamya-class FPVs (Adamya, Akshar, Achal, Ajit, Aparajit ...) all come from Goa Shipyard.
+
+Q 99 | cur | International
+What is the theme of Global Media and Information Literacy (MIL) Week 2025 ?
+(1) Empowering Citizens through Media Literacy
+(2) Media Literacy for Peaceful Societies
+(3) Building Critical Thinkers in the Digital Age
+(4) Minds Over Artificial Intelligence (AI) — MIL in Digital Spaces
+= 4
+~ Global Media and Information Literacy Week is observed every year from 24 to 31 October under UNESCO. The 2025 edition had the theme "Minds Over AI: MIL in Digital Spaces". It focused on how media and information literacy can help people use artificial intelligence critically, recognise AI-generated misinformation and deepfakes, and keep human judgement at the centre of the digital information space. The other options are generic slogans about media literacy, peace and critical thinking that sound plausible but were not the 2025 theme. MIL Week is promoted by UNESCO together with partners in the Global MIL Alliance, and each year highlights one emerging challenge of the information ecosystem. Tip: recent MIL Week themes track current digital issues, and 2025 was about AI.
+
+Q 100 | cur | Schemes & Policies
+The Samriddh Gram Phygital Services Pilot Project was recently launched by which organization ?
+(1) Telecom Regulatory Authority of India (TRAI)
+(2) Bharat Sanchar Nigam Limited (BSNL)
+(3) Telecom Centres of Excellence (TCoE)
+(4) Ministry of Power
+= 3
+~ The Samriddh Gram Phygital Services Pilot Project was launched by Telecom Centres of Excellence (TCoE) India, set up under the Department of Telecommunications. Under agreements signed in October 2025, it is being rolled out with partner organisations in selected villages of three states. "Phygital" means a mix of physical and digital: village service centres, built on BharatNet connectivity, combine digital platforms with on-the-ground help to deliver telemedicine, education, agriculture advisory, e-commerce, financial and government services. TRAI is the telecom regulator and BSNL a service provider (BharatNet partner), but neither launched the pilot, and the Ministry of Power has no role. Tip: TCoE is DoT's industry-academia body for telecom innovation.

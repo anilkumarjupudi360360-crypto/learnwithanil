@@ -267,6 +267,44 @@ NEW = {
       ('Is there negative marking in UPSC CDS?', 'Yes, one-third of the question\'s marks for each wrong answer, in all three papers.'),
       ('Can women apply for UPSC CDS?', 'Yes, for the Officers\' Training Academy (OTA), and they pay no fee.'),
     ]),
+  'upsc-ese-2027-notification.html': dict(
+    exam='upsc-ese', board='UPSC', site='upsc.gov.in', crumb='ESE 2027 Notification',
+    title='UPSC ESE 2027 Notification (480 Vacancies), Prelims on 31 January 2027, Eligibility, Pattern & Previous Papers | Learn with Anil',
+    desc='UPSC Engineering Services (ESE/IES) 2027: Exam Notice 02/2027-ENGG of 16 September 2026, about 480 vacancies, applications closed 6 October 2026, '
+         'Prelims on Sunday 31 January 2027 and Mains on 18 June 2027. Eligibility, age limit, fee, the Prelims and Mains pattern and ESE Paper I previous papers with answers.',
+    h1='UPSC ESE 2027: Prelims on Sunday, 31 January 2027',
+    lede='UPSC issued the Engineering Services Examination 2027 notification (Exam Notice No. 02/2027-ENGG) on 16 September 2026 for about 480 vacancies in '
+         'Civil, Mechanical, Electrical, and Electronics & Telecommunication Engineering. Applications closed on 6 October 2026. The Preliminary (Stage-I) '
+         'examination is on Sunday, 31 January 2027, and the Mains (Stage-II) on 18 June 2027. Below: the dates, eligibility, the pattern and the ESE previous papers.',
+    hi='UPSC इंजीनियरिंग सेवा (ESE) 2027: प्रारंभिक परीक्षा रविवार, 31 जनवरी 2027 को; अधिसूचना 16 सितंबर 2026 (परीक्षा सूचना 02/2027-ENGG), लगभग 480 रिक्तियाँ।',
+    pdf='https://www.upsc.gov.in/uploads/2026/09/Notif-ESEP-2027-Engl-160926.pdf', pdfname='UPSC Exam Notice No. 02/2027-ENGG, Engineering Services (Preliminary) Examination 2027 (16 September 2026)',
+    more_src=[('https://www.upsc.gov.in/active-examinations/engineering-services-preliminary-examination-2027/', 'UPSC, ESE (Preliminary) 2027 page and time table'),
+              ('https://news.careers360.com/upsc-ese-notification-2027-out-application-closes-october-6-480-vacancy-eligibility-syllabus-exam-date-upsconline-nic-in', 'Careers360, ESE 2027 notification (480 vacancies)')],
+    related=['upsc-cse-2027-notification.html', 'upsc-capf-2027-notification.html'],
+    sections=[
+      ('Important dates', 'table', [
+        ('Notification (Exam Notice 02/2027-ENGG)', '16 September 2026'), ('Last date to apply', '6 October 2026, 6 PM (closed)'),
+        ('Preliminary (Stage-I) examination', 'Sunday, 31 January 2027 (time table issued 10 November 2026)'), ('Main (Stage-II) examination', '18 June 2027'),
+        ('Vacancies', 'About 480, including PwBD vacancies'), ('Official site', 'upsc.gov.in')]),
+      ('Who can apply (check the notification for the full rules)', 'list', [
+        'A degree in engineering from a recognised university, or an equivalent qualification listed in the notification; final-year students may apply.',
+        'Age: 21 to 30 years on 1 January 2027, with the usual relaxations (for example 5 years for SC/ST and 3 years for OBC).',
+        'Fee ₹200; women, SC, ST and PwBD candidates pay nothing.']),
+      ('Exam pattern', 'table+', (['Stage · paper', 'Questions · marks', 'Time'], [
+        ('Prelims Paper I: General Studies and Engineering Aptitude (all branches)', '100 · 200', '2 hours'),
+        ('Prelims Paper II: Civil, Mechanical, Electrical or E&T Engineering', '150 · 300', '3 hours'),
+        ('Mains Papers I and II: the branch subject (conventional)', '300 + 300', '3 hours each'),
+        ('Personality test', '200', '—')])),
+      ('', 'note', 'Negative marking in Prelims: one-third of the marks of a question for each wrong answer. Prelims marks count in the final merit along with Mains and the personality test.'),
+    ],
+    faqs=[
+      ('When is the UPSC ESE Prelims 2027 exam?', 'Sunday, 31 January 2027, as per UPSC\'s notification and time table.'),
+      ('How many vacancies are there in ESE 2027?', 'About 480, across Civil, Mechanical, Electrical, and Electronics & Telecommunication Engineering.'),
+      ('Can I still apply for ESE 2027?', 'No. Applications closed on 6 October 2026.'),
+      ('What is the age limit for UPSC ESE 2027?', '21 to 30 years on 1 January 2027, with relaxations for reserved categories.'),
+      ('Is there negative marking in UPSC ESE Prelims?', 'Yes, one-third of the question\'s marks for each wrong answer, in both papers.'),
+      ('Where can I practise ESE previous papers?', 'Learn with Anil has ESE Prelims Paper I (General Studies and Engineering Aptitude) from 2022 to 2026 with answers and explanations.'),
+    ]),
   'upsc-nda-2027-notification.html': dict(
     exam='upsc-nda', board='UPSC', site='upsc.gov.in', crumb='NDA & NA (I) 2027 Notification',
     title='UPSC NDA & NA (I) 2027 Notification (2 December 2026), Exam Date 11 April 2027, Age Limit, Pattern & Previous Papers | Learn with Anil',
@@ -610,7 +648,7 @@ NEW = {
 }
 
 
-ASOF_PAGE = {'ssc-mts-2026-notification.html': '15 November 2026', 'rrb-ntpc-2026-notification.html': '15 November 2026', 'upsc-cse-2027-notification.html': '11 November 2026', 'ssc-cgl-2026-notification.html': '11 November 2026', 'tgpsc-hmwssb-manager-notification-2026.html': '11 November 2026', 'appsc-eo-grade-3-notification-2026.html': '11 November 2026', 'appsc-fro-notification-2026.html': '11 November 2026', 'appsc-analyst-grade-2-notification-2026.html': '11 November 2026', 'ap-police-si-notification-2026.html': '11 November 2026', 'ap-police-constable-notification-2026.html': '11 November 2026', 'ts-police-si-exam-date-hall-ticket-2026.html': '29 November 2026', 'ts-police-constable-exam-date-hall-ticket-2026.html': '29 November 2026', 'appsc-assistant-environmental-engineer-notification-2026.html': '11 November 2026', 'appsc-group-1-notification-2026.html': '11 November 2026', 'appsc-group-2-notification-2026.html': '11 November 2026', 'upsc-capf-2027-notification.html': '11 November 2026', 'upsc-epfo-apfc-2026-notification.html': '11 November 2026', 'tgpsc-amvi-notification.html': '11 November 2026', 'appsc-amvi-notification-2026.html': '11 November 2026', 'ts-police-si-answer-key-2026.html': '29 November 2026', 'ts-police-si-key-2026-marks-checker.html': '29 November 2026', 'ts-police-constable-answer-key-2026.html': '29 November 2026', 'tgpsc-mpso-aso-notification-2026.html': '11 November 2026'}   # pages whose answers were re-checked later (scheduled checks, 11 Nov 2026)
+ASOF_PAGE = {'upsc-ese-2027-notification.html': '10 December 2026', 'ssc-mts-2026-notification.html': '15 November 2026', 'rrb-ntpc-2026-notification.html': '15 November 2026', 'upsc-cse-2027-notification.html': '11 November 2026', 'ssc-cgl-2026-notification.html': '11 November 2026', 'tgpsc-hmwssb-manager-notification-2026.html': '11 November 2026', 'appsc-eo-grade-3-notification-2026.html': '11 November 2026', 'appsc-fro-notification-2026.html': '11 November 2026', 'appsc-analyst-grade-2-notification-2026.html': '11 November 2026', 'ap-police-si-notification-2026.html': '11 November 2026', 'ap-police-constable-notification-2026.html': '11 November 2026', 'ts-police-si-exam-date-hall-ticket-2026.html': '29 November 2026', 'ts-police-constable-exam-date-hall-ticket-2026.html': '29 November 2026', 'appsc-assistant-environmental-engineer-notification-2026.html': '11 November 2026', 'appsc-group-1-notification-2026.html': '11 November 2026', 'appsc-group-2-notification-2026.html': '11 November 2026', 'upsc-capf-2027-notification.html': '11 November 2026', 'upsc-epfo-apfc-2026-notification.html': '11 November 2026', 'tgpsc-amvi-notification.html': '11 November 2026', 'appsc-amvi-notification-2026.html': '11 November 2026', 'ts-police-si-answer-key-2026.html': '29 November 2026', 'ts-police-si-key-2026-marks-checker.html': '29 November 2026', 'ts-police-constable-answer-key-2026.html': '29 November 2026', 'tgpsc-mpso-aso-notification-2026.html': '11 November 2026'}   # pages whose answers were re-checked later (scheduled checks, 11 Nov 2026)
 # ---------------------------------------------------------------- TGPSC MPSO / ASO (Anil, 8 Nov 2026: link to Notification 07/2026, "pls add pyqs for it in
 # telangana section"). The 2018 question booklets were not found online (only TSPSC's final keys), so Anil chose "start with what's available": this page,
 # with Paper I practice from TGPSC's General Studies & General Abilities papers already on the site. Add the 2018 papers as an exam when the booklets come.
