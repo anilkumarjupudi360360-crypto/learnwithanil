@@ -121,6 +121,11 @@
    "id": "rj",
    "name": "RSSB, RPSC & Rajasthan",
    "desc": "RSSB CET Graduation and Senior Secondary, Patwari, VDO, Rajasthan Police and RPSC exams"
+  },
+  {
+   "id": "hr",
+   "name": "HSSC & Haryana",
+   "desc": "HSSC CET Group D and Group C, Haryana Police and HTET"
   }
  ],
  "exams": [
@@ -1451,6 +1456,14 @@
    "t": "MCS & LDA",
    "n": "Meghalaya Civil Service Prelims and screening tests",
    "live": "meghalaya-psc/"
+  },
+  {
+   "id": "haryana-cet-group-d",
+   "cat": "hr",
+   "b": "HSSC",
+   "t": "CET Group D",
+   "n": "Common Eligibility Test, Group D (mock tests)",
+   "live": "haryana-cet-group-d/"
   },
   {
    "id": "rajasthan-cet",
