@@ -5549,6 +5549,9 @@ def main():
                      f'(Telangana police, TSLPRB / TGPRB), UPSC CAPF AC, UPSC EPFO (APFC, EO/AO), SSC CGL, TGPSC HMWSSB Manager, APPSC & TGPSC AMVI (Assistant Motor Vehicle Inspector), APPSC Endowment Officer (EO Grade-III), APPSC Analyst Grade-II and APPSC Forest Range Officer (FRO). {grand:,} questions from the official keys, with explanations in English, Telugu and Hindi. '
                      f'UPSC Civil Services Mains GS 1–4 (2019–2026), UPSC Anthropology optional Papers I & II and APPSC Group 1 Mains questions with model answers. One ₹149 All-in-One Pass for every exam.')
         home_title = conf['title']
+        if conf['id'] in SHORT_TITLE_EXAMS:   # the app sets document.title from homeTitle: keep it the same short title as the page's <title> (10 Dec 2026)
+            import short_titles
+            home_title = short_titles.EXAM_HOME_TITLES.get(conf['dir'].strip('/'), home_title)
         ptxt = (f'{len(papers)} official papers' if len(papers) > 1 else f'the official {papers[0]["year"]} {papers[0]["stage"]} question paper') if papers else ''
         home_desc = conf['desc'](total)
         if _nm: home_desc = home_desc.rstrip('. ') + f'. Plus {_nm:,} mock test questions ({_mk.get("name", "test series")}).'
