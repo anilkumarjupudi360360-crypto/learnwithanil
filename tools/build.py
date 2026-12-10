@@ -6447,6 +6447,8 @@ BOARD_PHOTO = {   # free-licence photos from Wikimedia Commons, cropped to 640x2
     'mp': ('Great Stupa, Sanchi', 'Bernard Gagnon', 'CC BY-SA 3.0', 'https://commons.wikimedia.org/wiki/File:Stupa_1,_Sanchi_02.jpg', 'https://creativecommons.org/licenses/by-sa/3.0/'),   # Madhya Pradesh (9 Dec 2026, Anil: "add pics to these exams")
     'net': ('Main gate, Banaras Hindu University', 'Kuber Patel, Rosehub', 'CC BY-SA 4.0', 'https://commons.wikimedia.org/wiki/File:BHU_Main_Gate,_Banaras_Hindu_University.jpg', 'https://creativecommons.org/licenses/by-sa/4.0/'),   # UGC NET & Teaching (9 Dec 2026)
     'br': ('Bihar Legislature, Patna', 'Innocentbunny', 'CC BY-SA 3.0', 'https://commons.wikimedia.org/wiki/File:Bihar_Legislature_Building.jpg', 'https://creativecommons.org/licenses/by-sa/3.0/'),
+    'rj': ('Hawa Mahal, Jaipur', 'Chainwit.', 'CC BY-SA 4.0', 'https://commons.wikimedia.org/wiki/File:Hawa_Mahal_east_facade_(14-07-2022).jpg', 'https://creativecommons.org/licenses/by-sa/4.0/'),   # Anil, 10 Dec 2026
+    'hr': ('Brahma Sarovar, Kurukshetra', 'आशीष भटनागर', 'CC BY-SA 3.0', 'https://commons.wikimedia.org/wiki/File:Brahma_Sarovar,_Kurukshetra.jpg', 'https://creativecommons.org/licenses/by-sa/3.0/'),   # Anil, 10 Dec 2026
 }
 
 
@@ -6592,6 +6594,8 @@ EXAM_PHOTO = {   # one free-licence photo per live exam (Wikimedia Commons; Anil
     'mpsc-group-b': ('Bombay High Court', 'Pinakpani', 'CC BY-SA 4.0', _CW + 'Mumbai_High_Court_Building_02.jpg'),
     'uppsc-pcs': ('Bara Imambara, Lucknow', 'Harsh13596', 'CC BY-SA 4.0', _CW + 'Imambara_of_Asaf-ud-daula_.jpg'),
     'bpsc-cce': ('Golghar, Patna', 'Deepak1408', 'CC BY-SA 4.0', _CW + 'Golghar_patna_Bihar_India.jpg'),
+    'rajasthan-cet': ('Hawa Mahal, Jaipur', 'Chainwit.', 'CC BY-SA 4.0', _CW + 'Hawa_Mahal_east_facade_(14-07-2022).jpg'),   # Rajasthan CET tile (Anil, 10 Dec 2026)
+    'haryana-cet-group-d': ('Brahma Sarovar, Kurukshetra', 'आशीष भटनागर', 'CC BY-SA 3.0', _CW + 'Brahma_Sarovar,_Kurukshetra.jpg'),   # Haryana CET Group D tile (Anil, 10 Dec 2026)
     'bpsc-tre': ('Sariputta Stupa, Nalanda Mahavihara', 'Sumitsurai', 'CC BY-SA 4.0', _CW + 'Temple_3_-_Sariputta_Stupa_-_Nalanda_Mahavihara_(10).jpg'),
     'dsssb': ('Arches of the Red Fort, Delhi', 'Syed Sajidul Islam', 'CC BY-SA 4.0', _CW + 'Red_Fort_-Delhi_-Delhi_-SSI_010.jpg'),   # DSSSB (16 Nov 2026)
     'wbpsc-ido': ('Howrah Bridge over the Hooghly, Kolkata', 'Ushnish Jana', 'CC BY-SA 4.0', _CW + 'Howrah_bridge_1.jpg'),   # WBPSC IDO (16 Nov 2026)
