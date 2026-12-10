@@ -6594,6 +6594,11 @@ EXAM_PHOTO = {   # one free-licence photo per live exam (Wikimedia Commons; Anil
     'mpsc-group-b': ('Bombay High Court', 'Pinakpani', 'CC BY-SA 4.0', _CW + 'Mumbai_High_Court_Building_02.jpg'),
     'uppsc-pcs': ('Bara Imambara, Lucknow', 'Harsh13596', 'CC BY-SA 4.0', _CW + 'Imambara_of_Asaf-ud-daula_.jpg'),
     'bpsc-cce': ('Golghar, Patna', 'Deepak1408', 'CC BY-SA 4.0', _CW + 'Golghar_patna_Bihar_India.jpg'),
+    'ctet': ('A classroom with blackboards', 'Rishav2014', 'CC BY-SA 4.0', _CW + 'BRKM_02022025_3.jpg'),   # tile photos filled in (Anil, 10 Dec 2026: "where ever tilles without pics are there pls fill them")
+    'mppsc-state-service': ('Madhya Pradesh Vidhan Sabha, Bhopal', 'Suyash Dwivedi', 'CC BY-SA 4.0', _CW + 'Madhyapradesh_Legislative_Assembly.jpg'),
+    'tgprb-asi-fpb': ('An inked fingerprint', 'Metrónomo', 'CC BY-SA 4.0', _CW + 'Fingerprint_right_little_finger.JPG'),
+    'mpesb-group-4': ('Upper Lake, Bhopal', 'Darkknight7213', 'CC BY-SA 4.0', _CW + 'Upper_lake,_bhopal_02.jpg'),
+    'mppsc-forest-service': ('Kanha forest, Madhya Pradesh', 'Aditya thaokar', 'CC BY-SA 3.0', _CW + 'Kanha_Forest,_India.JPG'),
     'rajasthan-cet': ('Hawa Mahal, Jaipur', 'Chainwit.', 'CC BY-SA 4.0', _CW + 'Hawa_Mahal_east_facade_(14-07-2022).jpg'),   # Rajasthan CET tile (Anil, 10 Dec 2026)
     'haryana-cet-group-d': ('Brahma Sarovar, Kurukshetra', 'आशीष भटनागर', 'CC BY-SA 3.0', _CW + 'Brahma_Sarovar,_Kurukshetra.jpg'),   # Haryana CET Group D tile (Anil, 10 Dec 2026)
     'bpsc-tre': ('Sariputta Stupa, Nalanda Mahavihara', 'Sumitsurai', 'CC BY-SA 4.0', _CW + 'Temple_3_-_Sariputta_Stupa_-_Nalanda_Mahavihara_(10).jpg'),
