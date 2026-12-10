@@ -27,7 +27,13 @@ CSS = ('<style>.kn-book{font-size:15px;color:var(--muted,#55627C);margin:0 0 14p
        '.kn-q ol{margin:8px 0 6px 22px;padding:0}.kn-q details{margin-top:6px}.kn-q summary{cursor:pointer;font-weight:600;color:var(--accent,#1d4ed8)}'
        '.kn-cta{border:2px solid var(--accent,#1d4ed8);border-radius:14px;padding:14px 16px;margin:18px 0;background:var(--accent-soft,#eef2ff)}'
        '.kn-cta a.btn{display:inline-block;margin:6px 8px 0 0}.kn-nav{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:20px 0}'
-       'table.rapid details summary{cursor:pointer;color:var(--accent,#1d4ed8)}.kn-list li{margin:6px 0}</style>')
+       'table.rapid details summary{cursor:pointer;color:var(--accent,#1d4ed8)}.kn-list li{margin:6px 0}'
+       '.kn-fig{margin:16px 0;border-radius:14px;overflow:hidden;background:var(--surface,#fff);border:1px solid var(--line,#e5e7eb);box-shadow:0 2px 10px rgba(0,0,0,.06)}'
+       '.kn-fig img{display:block;width:100%;height:auto;max-height:440px;object-fit:cover}.kn-fig figcaption{padding:9px 12px;font-size:14.5px;line-height:1.45}'
+       '.kn-fig .kn-cr{display:block;font-size:11.5px;color:var(--muted,#6b7280);margin-top:3px}.kn-fig .kn-cr a{color:inherit}'
+       '.kn-svg{background:transparent;border:0;box-shadow:none}.kn-svg svg{display:block}.kn-svg figcaption{text-align:center;color:var(--muted,#6b7280)}'
+       '.kn-figs{display:grid;grid-template-columns:1fr 1fr;gap:12px}.kn-figs .kn-fig{margin:6px 0}.kn-figs .kn-fig img{height:240px}'
+       '@media(max-width:640px){.kn-figs{grid-template-columns:1fr}.kn-figs .kn-fig img{height:auto}}</style>')
 
 
 def chapters(src='src/kfs-notes'):
