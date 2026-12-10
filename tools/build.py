@@ -212,7 +212,7 @@ ESE_PAPERS = [
        title=f'UPSC ESE {y} Prelims Paper I (General Studies & Engineering Aptitude)', notif='Answers by Learn with Anil (no UPSC key online)', held=ESE_HELD[y],
        key='answers worked out and checked by Learn with Anil (UPSC has not published a key for this paper on its website)', nokey=1,
        alabel='Answer by Learn with Anil (no official key)', fmt='mcq', slug=f'upsc-ese-{y}-prelims-paper-1-general-studies-engineering-aptitude-question-paper-with-answers',
-       kwname=f'UPSC ESE {y} Prelims Paper 1',
+       kwname=f'UPSC ESE {y} Prelims Paper 1', en_only=True,
        blurb='General Studies and Engineering Aptitude, common to all four branches: current issues, engineering aptitude and reasoning, engineering mathematics, design and safety, standards and quality, energy and environment, project management, material science, ICT and engineering ethics (100 questions, 200 marks, 2 hours).')
   for y in (2026, 2025, 2024, 2023, 2022)]
 
@@ -4470,7 +4470,7 @@ def exam_confs():
            papers_note="Every paper uses APPSC's official final key. The 2024 key shows all four options. The 2023 and 2019 keys print only the correct answer: there the answer is APPSC's and the other three options are written by Learn with Anil (inside the All-in-One Pass)."),
       dict(id='upsc-ese', dir='upsc-ese', src='upsc-ese', key='upsc-ese', name='UPSC ESE (IES)', short='ESE', seo='UPSC ESE',
            slugp='upsc-ese', papers=ESE_PAPERS, subjects=ESE_SUBJECTS, faq=FAQ_ESE, board='UPSC', l2=L2_HI, pb='/upsc-ese/',
-           keyname='answers by Learn with Anil', keyshort='answers worked out and checked by Learn with Anil (UPSC has no key online)',
+           keyname='answers by Learn with Anil', keyshort="Learn with Anil's own worked-out answers, each checked twice (UPSC has no key online)",
            title=f"UPSC ESE Prelims Previous Year Question Papers with Answers ({ese_text()['years']}): Paper 1 GS & Engineering Aptitude | Learn with Anil",
            h1='UPSC ESE Prelims previous year question papers <em>with answers.</em>',
            aka='Also known as the IES exam (Indian Engineering Services). PYQs of Prelims Paper 1, General Studies and Engineering Aptitude, subject-wise, with answers and explanations.',
