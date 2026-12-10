@@ -707,6 +707,14 @@
    "n": "Police Constable (Civil) & equivalent"
   },
   {
+   "id": "tg-lawcet",
+   "cat": "tg",
+   "b": "TGCHE",
+   "t": "TG LAWCET",
+   "n": "Law Common Entrance Test (3-year & 5-year LLB)",
+   "live": "tg-lawcet/"
+  },
+  {
    "id": "ssc-cgl",
    "cat": "ssc",
    "b": "SSC",
