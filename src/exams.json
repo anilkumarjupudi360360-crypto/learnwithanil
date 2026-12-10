@@ -393,6 +393,14 @@
    "live": "ap-police-si/"
   },
   {
+   "id": "ap-lawcet",
+   "cat": "ap",
+   "b": "APSCHE",
+   "t": "AP LAWCET",
+   "n": "Law Common Entrance Test (3-year & 5-year LLB)",
+   "live": "ap-lawcet/"
+  },
+  {
    "id": "ap-police-constable",
    "cat": "ap",
    "b": "APSLPRB",
