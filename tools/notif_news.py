@@ -91,7 +91,8 @@ FAQS = {
     ('Do the prelims marks count for selection?', 'No. The Preliminary Written Test is only qualifying (40% OC, 35% BC, 30% SC/ST). Selection is on the Final Written Examination.'),
   ],
   'ts-police-si-exam-date-hall-ticket-2026.html': [
-    ('Is the TS Police SI exam postponed?', 'No. TGPRB\'s press note of 20 November 2026 confirmed the Preliminary Written Test on Sunday, 29 November 2026, at nearly 335 centres across Telangana.'),
+    ('Is the TS SI 2026 preliminary key out?', 'Yes. TGPRB released it on 9 December 2026 on www.tgprb.in; objections from 8 am on 10 December to 5 pm on 12 December 2026, ₹500 per question, in the candidate login (see the answer-key page).'),
+    ('Was the TS Police SI exam held on 29 November?', 'Yes. The Preliminary Written Test was held on Sunday, 29 November 2026, at nearly 335 centres; 1,45,342 of 1,60,712 candidates wrote it (90.44%).'),
     ('When was the TS SI hall ticket 2026 released?', 'From 8 am on 22 November to 12 midnight on 28 November 2026, in the candidate login on www.tgprb.in (help: support@tslprb.in, 040-41895151).'),
     ('What is the TS SI exam timing?', '10 am to 1 pm. Candidates are let in one hour before the start; no one is admitted even one minute after 10 am.'),
     ('Is there negative marking in the TS SI prelims?', 'Yes. 0.2 of a mark is deducted for each wrong answer; an unanswered question gets zero.'),
@@ -100,11 +101,12 @@ FAQS = {
     ('Do the prelims marks count in the final selection?', 'No. The prelims only qualifies you for the physical tests; selection is on the Final Written Examination.'),
   ],
   'ts-police-si-answer-key-2026.html': [
-    ('Is the TS SI answer key 2026 out?', 'TGPRB\'s preliminary key is not out yet (29 November 2026, the exam day; the board says it will come soon on www.tgprb.in). The Learn with Anil key for booklet D, with all 200 answers and a reason for each, is on this page; candidates with booklets A, B or C can match the questions by their first words.'),
-    ('When will the official TS SI answer key 2026 come?', 'Not announced as of 29 November 2026. In 2022 the preliminary key came 5 days after the exam, so expect it in early December 2026 on www.tgprb.in (an estimate).'),
+    ('Is the TS SI answer key 2026 out?', 'Yes. TGPRB released its preliminary key on 9 December 2026 on www.tgprb.in. The Learn with Anil key for booklet D, with all 200 answers and a reason for each, is on this page; candidates with booklets A, B or C can match the questions by their first words.'),
+    ('What is the last date for TS SI key objections?', '5 pm on Friday, 12 December 2026. The window opened at 8 am on 10 December. Objections are online only, in the candidate login.'),
+    ('What is the objection fee for the TS SI key?', '₹500 per question, paid online. It is refunded if the expert committee accepts the objection. Upload supporting evidence as PDF or JPEG; one objection per question.'),
     ('How many candidates wrote the TS SI prelims 2026?', '1,45,342 of the 1,60,712 candidates (90.44%) wrote the test on 29 November 2026 at about 335 centres, as reported from the board\'s exam-day press release; it passed off peacefully.'),
     ('Which TS SI 2026 questions are doubtful?', 'In the Learn with Anil key, booklet D questions 91, 95, 155, 174 and 180 are marked as debatable; TGPRB may accept another answer or delete them after objections.'),
-    ('How do I raise an objection to the TS SI key?', 'In your candidate login on www.tgprb.in, question by question, during the objection window TGPRB announces with the key (three days in 2022).'),
+    ('How do I raise an objection to the TS SI key?', 'Log in on www.tgprb.in, open the objection web template, choose the question, give your reason, upload the evidence (PDF or JPEG) and pay ₹500 online. Manual or offline objections are not accepted.'),
     ('Is there a cut-off in the TS SI prelims?', 'No. Everyone who gets the qualifying mark of their category (60/50/40 out of 200) goes on to the physical tests.'),
     ('How many marks are needed to pass the TS SI prelims?', '60 for OC/EWS, 50 for BC, 40 for SC, ST and Ex-Servicemen, after the 0.2 negative mark.'),
     ('What was the highest score in the 2022 TS SI prelims?', '133 out of 200; the average was 47.25 and 46.8% of candidates qualified.'),
@@ -116,12 +118,13 @@ FAQS = {
     ('Is my score final?', 'No. The final score depends on TGPRB\'s final key, which may delete questions or accept two answers. These keys give a close estimate.'),
   ],
   'ts-police-constable-exam-date-hall-ticket-2026.html': [
-    ('Is the TS Police Constable exam postponed?', 'No postponement had been announced as of 29 November 2026. The Preliminary Written Test stays on Sunday, 20 December 2026, forenoon (tentative).'),
-    ('When will the TS Constable hall ticket 2026 come?', 'Not announced as of 29 November 2026. The SI hall tickets opened 7 days before the SI exam, and in 2022 the constable window opened 10 days before, so expect it around 10 to 13 December 2026 on www.tgprb.in (an estimate).'),
+    ('Is the TS Constable hall ticket 2026 out?', 'Yes, from 8 am on 12 December 2026 to 12 midnight on 19 December 2026, in the candidate login on www.tgprb.in (TGPRB, 10 December 2026). Help: 040-41895151.'),
+    ('Is the TS Police Constable exam postponed?', 'No. TGPRB confirmed the Preliminary Written Test on Sunday, 20 December 2026, from 10 am to 1 pm, at about 920 centres.'),
+    ('What is the TS Constable exam timing?', '10 am to 1 pm. Candidates are let in from one hour before; no one is admitted even one minute after 10 am.'),
     ('How many posts are there in TS Police Constable 2026?', '7,112, including 3,697 PC (Civil), 1,052 PC (AR), 1,380 TGSP constables and 751 Fire Fighters.'),
     ('Is there negative marking in the TS Constable exam?', 'Yes. 0.2 of a mark is deducted for each wrong answer.'),
     ('What are the qualifying marks for TS Constable prelims?', '60 out of 200 for OC/EWS, 50 for BC, 40 for SC, ST, Ex-Servicemen and Home Guards.'),
-    ('How many applied for TS Constable 2026?', 'About 3.9 lakh applications.'),
+    ('How many candidates are writing TS Constable 2026?', '3,89,246 candidates at about 920 centres across Telangana.'),
   ],
   'ts-police-constable-answer-key-2026.html': [
     ('When will the TS Constable answer key 2026 come?', 'After the exam on 20 December 2026. In 2022 the preliminary key came two days after the exam, so expect it a few days after 20 December on www.tgprb.in.'),
@@ -648,7 +651,7 @@ NEW = {
 }
 
 
-ASOF_PAGE = {'upsc-ese-2027-notification.html': '10 December 2026', 'ssc-mts-2026-notification.html': '15 November 2026', 'rrb-ntpc-2026-notification.html': '15 November 2026', 'upsc-cse-2027-notification.html': '11 November 2026', 'ssc-cgl-2026-notification.html': '11 November 2026', 'tgpsc-hmwssb-manager-notification-2026.html': '11 November 2026', 'appsc-eo-grade-3-notification-2026.html': '11 November 2026', 'appsc-fro-notification-2026.html': '11 November 2026', 'appsc-analyst-grade-2-notification-2026.html': '11 November 2026', 'ap-police-si-notification-2026.html': '11 November 2026', 'ap-police-constable-notification-2026.html': '11 November 2026', 'ts-police-si-exam-date-hall-ticket-2026.html': '29 November 2026', 'ts-police-constable-exam-date-hall-ticket-2026.html': '29 November 2026', 'appsc-assistant-environmental-engineer-notification-2026.html': '11 November 2026', 'appsc-group-1-notification-2026.html': '11 November 2026', 'appsc-group-2-notification-2026.html': '11 November 2026', 'upsc-capf-2027-notification.html': '11 November 2026', 'upsc-epfo-apfc-2026-notification.html': '11 November 2026', 'tgpsc-amvi-notification.html': '11 November 2026', 'appsc-amvi-notification-2026.html': '11 November 2026', 'ts-police-si-answer-key-2026.html': '29 November 2026', 'ts-police-si-key-2026-marks-checker.html': '29 November 2026', 'ts-police-constable-answer-key-2026.html': '29 November 2026', 'tgpsc-mpso-aso-notification-2026.html': '11 November 2026'}   # pages whose answers were re-checked later (scheduled checks, 11 Nov 2026)
+ASOF_PAGE = {'upsc-ese-2027-notification.html': '10 December 2026', 'ssc-mts-2026-notification.html': '15 November 2026', 'rrb-ntpc-2026-notification.html': '15 November 2026', 'upsc-cse-2027-notification.html': '11 November 2026', 'ssc-cgl-2026-notification.html': '11 November 2026', 'tgpsc-hmwssb-manager-notification-2026.html': '11 November 2026', 'appsc-eo-grade-3-notification-2026.html': '11 November 2026', 'appsc-fro-notification-2026.html': '11 November 2026', 'appsc-analyst-grade-2-notification-2026.html': '11 November 2026', 'ap-police-si-notification-2026.html': '11 November 2026', 'ap-police-constable-notification-2026.html': '11 November 2026', 'ts-police-si-exam-date-hall-ticket-2026.html': '11 December 2026', 'ts-police-constable-exam-date-hall-ticket-2026.html': '11 December 2026', 'appsc-assistant-environmental-engineer-notification-2026.html': '11 November 2026', 'appsc-group-1-notification-2026.html': '11 November 2026', 'appsc-group-2-notification-2026.html': '11 November 2026', 'upsc-capf-2027-notification.html': '11 November 2026', 'upsc-epfo-apfc-2026-notification.html': '11 November 2026', 'tgpsc-amvi-notification.html': '11 November 2026', 'appsc-amvi-notification-2026.html': '11 November 2026', 'ts-police-si-answer-key-2026.html': '11 December 2026', 'ts-police-si-key-2026-marks-checker.html': '29 November 2026', 'ts-police-constable-answer-key-2026.html': '11 December 2026', 'tgpsc-mpso-aso-notification-2026.html': '11 November 2026'}   # pages whose answers were re-checked later (scheduled checks, 11 Nov 2026)
 # ---------------------------------------------------------------- TGPSC MPSO / ASO (Anil, 8 Nov 2026: link to Notification 07/2026, "pls add pyqs for it in
 # telangana section"). The 2018 question booklets were not found online (only TSPSC's final keys), so Anil chose "start with what's available": this page,
 # with Paper I practice from TGPSC's General Studies & General Abilities papers already on the site. Add the 2018 papers as an exam when the booklets come.

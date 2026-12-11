@@ -9991,6 +9991,11 @@ TGPRB = 'https://www.tgprb.in/SI_PC_2026/'
 TS_SRC_1709 = (TGPRB + 'Press%20Note%20dated%2017-09-2026.pdf', 'TGPRB press note of 17 September 2026 (tentative exam dates)')
 TS_SRC_0809 = (TGPRB + 'Press%20Note%20dated%2008-09-2026.pdf', 'TGPRB press note of 8 September 2026')
 TS_SRC_2011 = (TGPRB + 'Press%20Note%20dated%2020-11-2026.pdf', 'TGPRB press note of 20 November 2026 (SI hall tickets, exam timing, 335 centres, exam-day rules)')
+TS_SRC_KEY_NTV = ('https://ntvtelugu.com/telangana-news/telangana-si-preliminary-answer-key-2026-objection-dates-1043346.html', 'NTV Telugu, 9 December 2026 (SI preliminary key out; objections 10–12 December, ₹500 per question)')
+TS_SRC_KEY_TV9 = ('https://tv9telugu.com/career-jobs/telangana-si-preliminary-answer-key-2026-released-check-objection-dates-and-fee-1977128.html', 'TV9 Telugu, 10 December 2026 (SI preliminary key and objection rules)')
+TS_SRC_PC_NT = ('https://www.ntnews.com/telangana/telangana-police-constable-preliminary-exam-scheduled-for-december-20-over-3-89-lakh-candidates-to-appear-2581371', 'Namasthe Telangana, 11 December 2026 (TGPRB statement of 10 December: PC hall tickets 12–19 December, exam 20 December 10 am–1 pm, 3,89,246 candidates, about 920 centres)')
+TS_SRC_PC_V6 = ('https://www.v6velugu.com/telangana-constable-preliminary-exam-on-december-20-hall-tickets-available-from-december-12-', 'V6 Velugu, 11 December 2026 (PC hall tickets from 12 December, 920 centres, exam-day rules)')
+TS_SRC_PC_NTV = ('https://ntvtelugu.com/telangana-news/hyderabad/telangana-police-constable-hall-tickets-2026-released-exam-on-december-20-1043737.html', 'NTV Telugu, 10 December 2026 (PC hall tickets and banned items)')
 TS_SRC_RES22 = ('https://tgprb.in/Pdfs/PressNoteDatedon2110022.pdf', 'TSLPRB press note of 21 October 2022 (2022 prelims results)')
 
 
@@ -10033,11 +10038,11 @@ NOTIFS.update({
     lede='The Telangana State Level Police Recruitment Board (TGPRB) holds the Preliminary Written Test for SCT SI (Civil) and equivalent posts '
          '(Notification Rc.No.225/2026, 275 posts) on Sunday, 29 November 2026, from 10 am to 1 pm, at nearly 335 test centres across the state, for 1,60,712 candidates '
          '(press note of 20 November 2026). Hall tickets could be downloaded from 8 am on 22 November to midnight on 28 November 2026. '
-         'The preliminary key comes next (see the related answer-key page below). Below: the hall ticket, exam-day rules, the pattern and qualifying marks, the posts, the salary and the physical tests.',
+         'TGPRB released the preliminary key on 9 December 2026, with objections until 5 pm on 12 December (see the answer-key page below). Below: the hall ticket, exam-day rules, the pattern and qualifying marks, the posts, the salary and the physical tests.',
     te='టీఎస్ పోలీస్ ఎస్ఐ ప్రిలిమినరీ రాత పరీక్ష 2026: ఆదివారం, 29 నవంబర్ 2026, ఉదయం 10 నుంచి మధ్యాహ్నం 1 గంట వరకు, రాష్ట్రవ్యాప్తంగా సుమారు 335 కేంద్రాలు, 1,60,712 మంది అభ్యర్థులు. హాల్ టికెట్ డౌన్‌లోడ్, పరీక్ష రోజు నియమాలు, పరీక్ష విధానం, అర్హత మార్కులు, జీతం, పాత ప్రశ్నాపత్రాలు.',
     pdf=TGPRB + 'SI%20(Civil%20et%20al)%202026%20Notification%20dated%2029-07-2026.pdf',
     pdfname='TGPRB Notification Rc.No.225/Rect./Rect-1/2026 (SCT SI Civil and equivalent posts), dated 29 July 2026',
-    more_src=[TS_SRC_2011, TS_SRC_1709, TS_SRC_0809, ('https://tgprb.in/Pdfs/PressNote29072022.pdf', 'TSLPRB hall-ticket press note of 29 July 2022 (exam-day instructions)'), TS_SRC_RES22],
+    more_src=[TS_SRC_2011, TS_SRC_KEY_NTV, TS_SRC_KEY_TV9, TS_SRC_1709, TS_SRC_0809, ('https://tgprb.in/Pdfs/PressNote29072022.pdf', 'TSLPRB hall-ticket press note of 29 July 2022 (exam-day instructions)'), TS_SRC_RES22],
     related=['ts-police-si-answer-key-2026.html', 'ts-police-si-key-2026-marks-checker.html', 'ts-police-constable-exam-date-hall-ticket-2026.html', 'ts-police-constable-answer-key-2026.html'],
     sections=[
       ('Important dates', 'table', [
@@ -10045,9 +10050,9 @@ NOTIFS.update({
         ('Online applications', '19 August to 16 September 2026 (closed)'),
         ('Preliminary Written Test', 'Sunday, 29 November 2026, 10 am to 1 pm (entry from one hour before the start)'),
         ('Hall ticket', '8 am on 22 November to 12 midnight on 28 November 2026 (closed)'),
-        ('Candidates', '1,60,712'),
+        ('Candidates', '1,60,712 (1,45,342 wrote the test, 90.44%, as reported from the board\'s exam-day press release)'),
         ('Exam centres', 'Nearly 335 test centres across Telangana'),
-        ('Preliminary key', 'Not released yet. In 2022 it came five days after the exam'),
+        ('Preliminary key', 'Released on 9 December 2026 on www.tgprb.in; objections from 8 am on 10 December to 5 pm on 12 December 2026, ₹500 per question, in the candidate login (as reported by NTV Telugu and TV9 Telugu)'),
         ('Help with the hall ticket', 'support@tslprb.in or 040-41895151'),
         ('Official website', 'www.tgprb.in')]),
       ('How to download the hall ticket', 'steps', [
@@ -10087,32 +10092,39 @@ NOTIFS.update({
     ]),
   'ts-police-si-answer-key-2026.html': dict(
     exam='ts-police-si', board='TGPRB', site='tgprb.in', crumb='SI Answer Key 2026',
-    title='TS Police SI Answer Key 2026 (29 November, Booklet D) – All 200 Answers with Reasons, Score Calculator, Official Key Date | Learn with Anil',
+    title='TS Police SI Answer Key 2026 Out – TGPRB Preliminary Key (9 December), Objections till 12 December, Booklet D Answers, Score Calculator | Learn with Anil',
     desc='TS Police SI Prelims answer key 2026 by Learn with Anil: all 200 answers of the 29 November paper (booklet D, set code Q) with a one-line reason for each, '
-         'a score calculator with the 0.2 negative mark, the qualifying marks (60/50/40 out of 200), and when TGPRB releases its preliminary key and takes objections.',
-    h1='TS Police SI answer key 2026 (booklet D): all 200 answers',
+         'a score calculator with the 0.2 negative mark, the qualifying marks (60/50/40 out of 200). TGPRB released its preliminary key on 9 December 2026; objections 10–12 December (till 5 pm), ₹500 per question.',
+    h1='TS Police SI answer key 2026: TGPRB preliminary key out, objections till 12 December',
     hero=tssi_key26.brand_hero,   # Anil, 29 Nov 2026: "make it ... branded page"
     lede='The TS Police SI Preliminary Written Test was held on Sunday, 29 November 2026, from 10 am to 1 pm, at about 335 centres, and passed off peacefully: '
          '1,45,342 of the 1,60,712 candidates wrote it (90.44%, as reported from the board\'s press release on the exam day). Below is the Learn with Anil key for booklet D (set code Q): all 200 answers, each with a one-line reason, worked out on the exam day. '
-         'TGPRB will publish its preliminary key on www.tgprb.in; its chairman said on the exam day that it will come soon, but no date or objection window has been announced yet (as of 29 November 2026). '
-         'Objections are taken question by question in the candidate login. Check your answers, then work out your score with the 0.2 negative mark.',
+         'TGPRB released its preliminary key on www.tgprb.in on 9 December 2026. Objections are taken online only, in the candidate login, from 8 am on 10 December to 5 pm on 12 December 2026: '
+         'one objection per question, ₹500 per question (refunded if the objection is upheld), with supporting evidence uploaded as PDF or JPEG; manual objections are not accepted (as reported by NTV Telugu and TV9 Telugu). '
+         'Check your answers, then work out your score with the 0.2 negative mark.',
     te='టీఎస్ పోలీస్ ఎస్ఐ ప్రిలిమ్స్ ఆన్సర్ కీ 2026 (పరీక్ష 29 నవంబర్, బుక్‌లెట్ D): లెర్న్ విత్ అనిల్ కీ — 200 ప్రశ్నలకు సమాధానాలు, ప్రతి దానికి చిన్న వివరణ; మీ స్కోర్ లెక్కించండి (తప్పు సమాధానానికి 0.2 మార్కు కోత), అర్హత మార్కులు.',
     pdf=TGPRB + 'SI%20(Civil%20et%20al)%202026%20Notification%20dated%2029-07-2026.pdf',
     pdfname='TGPRB Notification Rc.No.225/Rect./Rect-1/2026, dated 29 July 2026',
-    more_src=[TS_SRC_2011, ('https://ntvtelugu.com/telangana-news/tslprb-si-preliminary-exam-concludes-peacefully-attendance-details-1040144.html', 'NTV Telugu, 29 November 2026 (exam concluded; attendance 90.44% per the board)'),
+    more_src=[TS_SRC_KEY_NTV, TS_SRC_KEY_TV9, TS_SRC_2011, ('https://ntvtelugu.com/telangana-news/tslprb-si-preliminary-exam-concludes-peacefully-attendance-details-1040144.html', 'NTV Telugu, 29 November 2026 (exam concluded; attendance 90.44% per the board)'),
               ('https://www.thehansindia.com/telangana/telangana-si-preliminary-exam-begins-at-335-centres-1146864', 'The Hans India, 29 November 2026 (exam began at 335 centres)'),
               TS_SRC_1709, ('https://tgprb.in/Pdfs/PressNoteDatedon1408022.pdf', 'TSLPRB press note of 14 August 2022 (preliminary key and objections)'), TS_SRC_RES22],
     related=['ts-police-si-key-2026-marks-checker.html', 'ts-police-si-exam-date-hall-ticket-2026.html', 'ts-police-constable-answer-key-2026.html'],
     sections=[
       ('Learn with Anil answer key: booklet D (set code Q)', 'html', tssi_key26.key_html()),   # Anil, 29 Nov 2026: "prepare our key and upload in website"
       ('Calculate your score', 'html', score_calc('scsi', 200, TS_QUAL)),
-      ('When the key comes: what happened in 2022', 'table', [
+      ('TGPRB preliminary key 2026', 'table', [
+        ('Preliminary key', 'Released on 9 December 2026 on www.tgprb.in'),
+        ('Objections', 'From 8 am on 10 December to 5 pm on 12 December 2026, online in the candidate login only'),
+        ('Fee', '₹500 per question, paid online; refunded if the expert committee accepts the objection'),
+        ('How', 'One objection per question in the web template, with evidence uploaded as PDF or JPEG; objections without evidence are not considered; no manual or offline objections'),
+        ('Final key and results', 'Not announced yet')]),
+      ('', 'note', 'Source: TGPRB\'s announcement of 9 December 2026 as reported by NTV Telugu (9 December) and TV9 Telugu (10 December).'),
+      ('What happened in 2022', 'table', [
         ('Preliminary key', '12 August 2022, five days after the 7 August exam'),
         ('Objections', '13 to 15 August 2022, question by question, in the candidate login on the board\'s website'),
         ('Final key and results', '21 October 2022, with the qualified list; candidates could see their OMR sheet in the login'),
         ('2026 exam', 'Held on Sunday, 29 November 2026, 10 am to 1 pm, at about 335 centres; 1,45,342 of 1,60,712 candidates appeared (90.44%, as reported on the exam day)'),
-        ('2026 key', 'TGPRB will publish the preliminary key on www.tgprb.in \u2014 "soon", per the board chairman on 29 November; the key date and objection window are not announced yet. '
-                     'At the 2022 gap it would come around 4 December 2026 (an estimate, not a TGPRB date)')]),
+        ('2026 key', 'Preliminary key released 9 December 2026 (ten days after the exam); objections 10–12 December 2026')]),
       ('', 'note', 'TGPRB usually deletes a few questions (their marks are given to everyone) and accepts more than one answer for some, so your final score can differ slightly from the preliminary key.'),
       ('Qualifying marks', 'table+', (['Category', 'Minimum', 'Out of 200'], [
         ('OC (including EWS)', '30%', 60), ('BC', '25%', 50), ('SC, ST and Ex-Servicemen', '20%', 40)])),
@@ -10151,25 +10163,28 @@ NOTIFS.update({
     ]),
   'ts-police-constable-exam-date-hall-ticket-2026.html': dict(
     exam='ts-police-constable', board='TGPRB', site='tgprb.in', crumb='Constable Exam Date & Hall Ticket 2026',
-    title='TS Police Constable Exam Date 2026 (20 December) & Hall Ticket – Download, Exam Pattern, Qualifying Marks, Salary | Learn with Anil',
-    desc='TS Police Constable Preliminary Written Test 2026: Sunday 20 December 2026, forenoon (TGPRB, tentative). When and how to download the constable hall ticket, '
+    title='TS Police Constable Hall Ticket 2026 Out 12 December – Exam 20 December (10 am–1 pm), 3.89 Lakh Candidates, 920 Centres, Pattern | Learn with Anil',
+    desc='TS Police Constable Preliminary Written Test 2026: Sunday 20 December 2026, 10 am to 1 pm, at about 920 centres for 3,89,246 candidates. Hall tickets from 8 am on 12 December to midnight on 19 December on www.tgprb.in. How to download, '
          'exam-day rules, the 200-mark pattern with 0.2 negative marking, qualifying marks (30/25/20%), 7,112 posts, salary ₹24,280–72,850, PMT/PET and previous papers.',
-    h1='TS Police Constable exam date 2026: Sunday, 20 December',
-    lede='TGPRB will hold the Preliminary Written Test for SCT Police Constable (Civil) and equivalent posts (Notification Rc.No.189/2026, 7,112 posts) on Sunday, '
-         '20 December 2026, in the forenoon, at 15 to 18 centres including the 10 erstwhile district headquarters. The date is marked tentative (press note of 17 September 2026); '
-         'about 3.9 lakh applications were filed. Below: the hall ticket, exam-day rules, the pattern and qualifying marks, the posts, the salary and the physical tests.',
-    te='టీఎస్ పోలీస్ కానిస్టేబుల్ ప్రిలిమినరీ రాత పరీక్ష 2026: ఆదివారం, 20 డిసెంబర్ 2026 ఉదయం (తాత్కాలిక తేదీ). హాల్ టికెట్, పరీక్ష రోజు నియమాలు, పరీక్ష విధానం, అర్హత మార్కులు, జీతం, పాత ప్రశ్నాపత్రాలు.',
+    h1='TS Police Constable hall ticket 2026: download 12–19 December, exam on 20 December',
+    lede='TGPRB holds the Preliminary Written Test for SCT Police Constable (Civil) and equivalent posts (Notification Rc.No.189/2026, 7,112 posts) on Sunday, '
+         '20 December 2026, from 10 am to 1 pm, at about 920 centres across Telangana, for 3,89,246 candidates. Hall tickets can be downloaded in the candidate login on www.tgprb.in '
+         'from 8 am on 12 December to 12 midnight on 19 December 2026 (TGPRB statement of 10 December 2026, as reported by Namasthe Telangana, V6 Velugu and NTV Telugu). '
+         'Below: the hall ticket, exam-day rules, the pattern and qualifying marks, the posts, the salary and the physical tests.',
+    te='టీఎస్ పోలీస్ కానిస్టేబుల్ ప్రిలిమినరీ రాత పరీక్ష 2026: ఆదివారం, 20 డిసెంబర్ 2026, ఉదయం 10 నుంచి మధ్యాహ్నం 1 వరకు, సుమారు 920 కేంద్రాలు, 3,89,246 మంది అభ్యర్థులు. హాల్ టికెట్లు 12 డిసెంబర్ ఉదయం 8 నుంచి 19 డిసెంబర్ అర్ధరాత్రి వరకు www.tgprb.in లో.',
     pdf=TGPRB + 'PC%20(Civil%20et%20al)%202026%20Notification%20dated%2029-07-2026.pdf',
     pdfname='TGPRB Notification Rc.No.189/Rect./Rect-2/2026 (SCT PC Civil and equivalent posts), dated 29 July 2026',
-    more_src=[TS_SRC_1709, TS_SRC_0809, ('https://tgprb.in/Pdfs/PressNoteDatedon1708022.pdf', 'TSLPRB hall-ticket press note of 17 August 2022'), TS_SRC_RES22],
+    more_src=[TS_SRC_PC_NT, TS_SRC_PC_V6, TS_SRC_PC_NTV, TS_SRC_1709, TS_SRC_0809, ('https://tgprb.in/Pdfs/PressNoteDatedon1708022.pdf', 'TSLPRB hall-ticket press note of 17 August 2022'), TS_SRC_RES22],
     related=['ts-police-constable-answer-key-2026.html', 'ts-police-si-exam-date-hall-ticket-2026.html', 'ts-police-si-answer-key-2026.html'],
     sections=[
       ('Important dates', 'table', [
         ('Notification (Rc.No.189/2026)', '29 July 2026'),
         ('Online applications', '19 August to 16 September 2026 (closed)'),
-        ('Preliminary Written Test', 'Sunday, 20 December 2026, forenoon (tentative)'),
-        ('Hall ticket', 'Date not announced yet. The 2026 SI hall tickets opened seven days before the SI exam (22 November for 29 November); in 2022 the constable window opened 10 days before. So expect it between about 10 and 13 December 2026'),
-        ('Exam centres', '15 to 18 locations, including the 10 erstwhile district headquarters'),
+        ('Preliminary Written Test', 'Sunday, 20 December 2026, 10 am to 1 pm (entry from one hour before the start; no entry even one minute late)'),
+        ('Hall ticket', '8 am on 12 December to 12 midnight on 19 December 2026, in the candidate login on www.tgprb.in'),
+        ('Candidates', '3,89,246'),
+        ('Exam centres', 'About 920 centres across Telangana'),
+        ('Help with the hall ticket', '040-41895151 or support@tslprb.in'),
         ('Official website', 'www.tgprb.in')]),
       ('How to download the hall ticket', 'steps', [
         'Go to www.tgprb.in and open the hall-ticket link (it appears only when TGPRB opens the download window).',
@@ -10177,9 +10192,11 @@ NOTIFS.update({
         'Download the hall ticket and print it on A4 paper, preferably on both sides, so the ticket and the instructions fit on one sheet.',
         'Paste the passport photo you uploaded with the application in the box on page 1, using gum.',
         'Check your name, photo, exam centre and timing; visit the centre a day before the exam.']),
-      ('', 'note', 'In 2022 the constable hall tickets could be downloaded from 8 am on 18 August to midnight on 26 August for the exam on 28 August: the window closed two days before the exam. '
-                   'The 2022 exam ran from 10 am to 1 pm; TGPRB has not announced the 2026 timing yet.'),
-      ("Exam-day rules (TGPRB's hall-ticket instructions)", 'list', TS_RULES),
+      ('', 'note', 'Source: TGPRB\'s statement of Thursday, 10 December 2026, as reported by Namasthe Telangana and V6 Velugu (11 December) and NTV Telugu (10 December). '
+                   'In 2022 the constable hall tickets could be downloaded from 8 am on 18 August to midnight on 26 August for the exam on 28 August.'),
+      ("Exam-day rules (TGPRB, December 2026)", 'list', TS_RULES + [
+        'Smart or AI glasses are also banned.',
+        'Besides the photo and fingerprints, your signature is taken and Aadhaar facial authentication is done; do not cover your fingertips with mehendi or tattoos.']),
       ('Exam pattern', 'table+', (['Paper', 'Subjects', 'Questions · marks · time'], [
         ('Preliminary Written Test (objective, OMR)', 'English, Arithmetic, General Science, History of India and the National Movement, Geography, Polity and Economy, '
                                                       'Current Events, Reasoning / Mental Ability, and Telangana-specific topics', '200 · 200 · 3 hours')])),
@@ -10205,13 +10222,13 @@ NOTIFS.update({
     desc='TS Police Constable Prelims answer key 2026: when TGPRB releases the preliminary key and how to raise objections, a score calculator with the 0.2 negative mark, '
          'the qualifying marks (60/50/40 out of 200), the 2022 results in numbers, and the previous constable papers with answers.',
     h1='TS Police Constable answer key 2026',
-    lede='The TS Police Constable Preliminary Written Test is on Sunday, 20 December 2026 (tentative). In 2022 TSLPRB released the preliminary key two days after the exam and took '
+    lede='The TS Police Constable Preliminary Written Test is on Sunday, 20 December 2026, from 10 am to 1 pm, for 3,89,246 candidates at about 920 centres (TGPRB, 10 December 2026). In 2022 TSLPRB released the preliminary key two days after the exam and took '
          'objections in the candidate login; the final key came with the results. Work out your score below with the 0.2 negative mark and see whether you clear the qualifying mark. '
          'We will add the 2026 question paper with answers here once the paper is available.',
     te='టీఎస్ పోలీస్ కానిస్టేబుల్ ప్రిలిమ్స్ ఆన్సర్ కీ 2026 (పరీక్ష 20 డిసెంబర్): ప్రాథమిక కీ, అభ్యంతరాలు, మీ స్కోర్ లెక్కించండి (తప్పు సమాధానానికి 0.2 మార్కు కోత), అర్హత మార్కులు.',
     pdf=TGPRB + 'PC%20(Civil%20et%20al)%202026%20Notification%20dated%2029-07-2026.pdf',
     pdfname='TGPRB Notification Rc.No.189/Rect./Rect-2/2026, dated 29 July 2026',
-    more_src=[TS_SRC_1709, ('https://tgprb.in/Pdfs/PressNoteDatedon2808022.pdf', 'TSLPRB press note of 28 August 2022'), TS_SRC_RES22],
+    more_src=[TS_SRC_PC_NT, TS_SRC_PC_V6, TS_SRC_1709, ('https://tgprb.in/Pdfs/PressNoteDatedon2808022.pdf', 'TSLPRB press note of 28 August 2022'), TS_SRC_RES22],
     related=['ts-police-constable-exam-date-hall-ticket-2026.html', 'ts-police-si-answer-key-2026.html'],
     sections=[
       ('Calculate your score', 'html', score_calc('scpc', 200, [('OC (including EWS): 30%', 60), ('BC: 25%', 50), ('SC, ST, Ex-Servicemen, Home Guards: 20%', 40)])),
@@ -10219,7 +10236,7 @@ NOTIFS.update({
         ('Preliminary key', '30 August 2022, two days after the 28 August exam'),
         ('Objections', 'About three days, question by question, in the candidate login'),
         ('Final key and results', '21 October 2022, with the qualified list'),
-        ('2026', 'TGPRB will announce the dates; this page will be updated')]),
+        ('2026', 'Exam on 20 December 2026. For the SI exam of 29 November 2026 the preliminary key came on 9 December (ten days later), so the constable key date is open; TGPRB will announce it')]),
       ('Qualifying marks', 'table+', (['Category', 'Minimum', 'Out of 200'], [
         ('OC (including EWS)', '30%', 60), ('BC', '25%', 50), ('SC, ST, Ex-Servicemen and Home Guards', '20%', 40)])),
       ('Is there a cut-off?', 'p', 'Not in the prelims. Everyone who reaches the qualifying mark of their category goes on to the physical tests; the competition is decided in the Final Written Examination.'),
