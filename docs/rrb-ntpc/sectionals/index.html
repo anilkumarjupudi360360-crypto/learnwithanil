@@ -366,7 +366,7 @@ async function exLoad(){
     if(!txt){
       const KK = "lwa-exk-" + x.file;   // the bundle's key, saved on this phone after the first unlock (cleared if the pass ends)
       let k64 = ""; try{ k64 = localStorage.getItem(KK) || ""; }catch(_){}
-      const resP = fetch("/books/" + x.file);   // download the bundle while the key is fetched
+      const resP = fetch("https://raw.githubusercontent.com/anilkumarjupudi360360-crypto/learnwithanil/books/" + x.file);   // download the bundle while the key is fetched
       if(!k64){
         const r = await payCall({action:"mock", exam:PAYC.exam, id:x.key, phone:ST.phone, email:ST.email||"", device:DEVICE});
         if(!r || !r.ok || !r.key){ EXS = 3; if(r && r.need) markLocks(); return; }
@@ -614,7 +614,7 @@ async function bookDownload(id, btn){
   try{
     const r = await payCall({action:"mock", exam:PAYC.exam, id:"bk-"+id, phone:ST.phone, email:ST.email||"", device:DEVICE});
     if(!r || !r.ok){ if(r && r.need) openPay("pyq"); else toast((r && r.error) || "Could not get the book. Please try again."); return; }
-    const res = await fetch("/books/" + r.file); if(!res.ok) throw new Error("download");
+    const res = await fetch("https://raw.githubusercontent.com/anilkumarjupudi360360-crypto/learnwithanil/books/" + r.file); if(!res.ok) throw new Error("download");
     const blob = new Uint8Array(await res.arrayBuffer());
     const key = await crypto.subtle.importKey("raw", Uint8Array.from(atob(r.key), c=>c.charCodeAt(0)), "AES-GCM", false, ["decrypt"]);
     const pdf = await crypto.subtle.decrypt({name:"AES-GCM", iv: blob.slice(0,12), additionalData: new TextEncoder().encode("bk-"+id)}, key, blob.slice(12));
@@ -637,7 +637,7 @@ async function paperPdf(pid, btn){
     const kid = bk.key;
     const r = await payCall({action:"mock", exam:PAYC.exam, id:kid, phone:ST.phone, email:ST.email||"", device:DEVICE});
     if(!r || !r.ok){ if(r && r.need) openPay("pyq"); else toast((r && r.error) || "Could not get the PDF. Please try again."); return; }
-    const res = await fetch("/books/" + r.file); if(!res.ok) throw new Error("download");
+    const res = await fetch("https://raw.githubusercontent.com/anilkumarjupudi360360-crypto/learnwithanil/books/" + r.file); if(!res.ok) throw new Error("download");
     const blob = new Uint8Array(await res.arrayBuffer());
     const key = await crypto.subtle.importKey("raw", Uint8Array.from(atob(r.key), c=>c.charCodeAt(0)), "AES-GCM", false, ["decrypt"]);
     const pdf = await crypto.subtle.decrypt({name:"AES-GCM", iv: blob.slice(0,12), additionalData: new TextEncoder().encode(kid)}, key, blob.slice(12));

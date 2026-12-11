@@ -8,7 +8,9 @@ Free practice portal for APPSC Group-II previous year questions (Screening 2019 
 - `tools/app.html` – the app template
 - `src/static/` – files copied unchanged to the site root (e.g. Google Search Console verification)
 
-To publish a change: `SITE_URL=https://learnwithanil.in python3 tools/build.py && python3 tools/pdfs.py && python3 test/smoke.py && rm -rf docs && cp -r dist/site docs && rm -rf dist`, then commit and push.
+To publish a change: `SITE_URL=https://learnwithanil.in python3 tools/build.py && python3 tools/pdfs.py && python3 tools/books_branch.py && python3 test/smoke.py && rm -rf docs && cp -r dist/site docs && rm -rf dist`, then commit and push.
+
+The sealed (encrypted) paid files (books, booklets, explanations, Mains answers) are not in the site: the build writes them to `dist/books/` and `tools/books_branch.py` pushes them to the `books` branch, from which the app downloads them (`BOOKS_URL` in `tools/build.py`). Run it before the smoke test (which fails if a file of `dist/books/` is missing from the branch) and before pushing main. This keeps the GitHub Pages upload under its 1 GB limit (11 Dec 2026).
 - `tools/pdfs.py` – one PDF per paper (questions, answer key, explanations) into `dist/site/…/pdf/`; only changed papers are re-rendered (`tools/pdf-manifest.json`).
 
 ## Daily social posts (Telegram + Instagram)

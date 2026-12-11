@@ -165,8 +165,8 @@ def course_pages(B, code):
     conf = conf_for(B, C['exam']); full, unit = C['full'], C['unit']
     files = man.get('files') or {}
     if files:
-        os.makedirs(os.path.join(B.DIST, 'site', 'books'), exist_ok=True)
-        for f in files.values(): shutil.copy(os.path.join(B.SRC, 'books', f), os.path.join(B.DIST, 'site', 'books', f))
+        os.makedirs(os.path.join(B.DIST, 'books'), exist_ok=True)
+        for f in files.values(): shutil.copy(os.path.join(B.SRC, 'books', f), os.path.join(B.DIST, 'books', f))
     pb, price = conf['pb'], B.PAY['pyq_price']
     base = f'{B.SITE_URL}{pb}{DIR}/'
     crumbs0 = [('Home', B.SITE_URL + '/'), (conf['name'], B.SITE_URL + pb), (C['crumb'], base)]

@@ -1,8 +1,14 @@
-import asyncio, sys, os, threading, functools, json, re
+import subprocess, asyncio, sys, os, threading, functools, json, re
 from http.server import ThreadingHTTPServer, SimpleHTTPRequestHandler
 from playwright.async_api import async_playwright
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = os.path.join(ROOT, 'dist', 'site')
+BOOKS_DIR = os.path.join(ROOT, 'dist', 'books')   # sealed files: not in the site, pushed to the books branch (11 Dec 2026)
+BOOKS_URL = os.environ.get('BOOKS_URL', 'https://raw.githubusercontent.com/anilkumarjupudi360360-crypto/learnwithanil/books/')
+async def serve_books(route):   # the test serves the books branch from dist/books
+    f = os.path.join(BOOKS_DIR, os.path.basename(route.request.url.split('?')[0]))
+    if os.path.isfile(f): await route.fulfill(status=200, body=open(f, 'rb').read(), headers={'Access-Control-Allow-Origin': '*', 'Content-Type': 'application/octet-stream'})
+    else: await route.fulfill(status=404, body='not found', headers={'Access-Control-Allow-Origin': '*'})
 SHOTS = os.path.join(ROOT, 'test')
 
 # build.shared_assets (2 Dec 2026) moves inline <style>/<script> blocks repeated on many pages to /shared/; the text checks below read the
@@ -67,7 +73,7 @@ async def main():
         b = await p.chromium.launch()
         _new = b.new_page
         async def new_page(passes=PAID, share_ask=False, **kw):   # every page talks to a fake payments script: by default a student with the All-in-One Pass
-            pg = await _new(**kw); await pg.route(PAY_API, fake_pay(passes))
+            pg = await _new(**kw); await pg.route(PAY_API, fake_pay(passes)); await pg.route(BOOKS_URL + '**', serve_books)
             if not share_ask: await pg.add_init_script('try{localStorage.setItem("lwa_sa_last",String(Date.now()));sessionStorage.setItem("lwa_sc_x","1")}catch(e){}')   # the once-a-session share request (24 Nov 2026) stays out of the other checks
             return pg
         b.new_page = new_page
@@ -537,7 +543,10 @@ async def main():
                 t = _re.sub(r'<p class="why"[^>]*>.*?</p>', '', t, flags=_re.S)   # sample-question explanations can mention ₹ amounts (e.g. RPF SI arithmetic)
                 for bad in ('₹150', '₹45 All-in-One', '₹45 once', 'Subscribe ₹45', 'Pay ₹45', '₹199', '₹250 for', 'for ₹250', '₹250 once', '?buy=mock', '?buy=combo', 'myinstamojo.com/product', 'bought separately', 'sold separately'):
                     if bad in t: errors.append(f'{rel_}: still sells something separately ({bad})'); break
-        bks = os.path.join(SITE, 'books')
+        if os.path.isdir(os.path.join(SITE, 'books')) and os.listdir(os.path.join(SITE, 'books')): errors.append('dist/site/books/ is not empty: sealed files belong on the books branch (tools/books_branch.py), not in the site')
+        _bb = subprocess.run([sys.executable, os.path.join(ROOT, 'tools', 'books_branch.py'), '--check'], capture_output=True, text=True)
+        if _bb.returncode: errors.append('sealed files missing from the books branch, run tools/books_branch.py: ' + (_bb.stdout + _bb.stderr).strip()[-300:])
+        bks = BOOKS_DIR
         for f in (os.listdir(bks) if os.path.isdir(bks) else []):
             if b'%PDF' in open(os.path.join(bks, f), 'rb').read(2048): errors.append(f'books/{f} is not encrypted')
         if BOOKS and 'Disallow: /books/' not in open(os.path.join(SITE, 'robots.txt')).read(): errors.append('robots.txt does not keep /books/ out')
@@ -721,8 +730,8 @@ async def main():
                         d = await di.value
                         if open(await d.path(), 'rb').read(5) != b'%PDF-' or not d.suggested_filename.endswith('.pdf'): errors.append(f'{eid}: booklet download is not a PDF ({d.suggested_filename})')
                     await bp.close()
-            for f in os.listdir(os.path.join(SITE, 'books')):
-                if b'%PDF' in open(os.path.join(SITE, 'books', f), 'rb').read(4096): errors.append(f'books/{f} readable without a key')
+            for f in os.listdir(BOOKS_DIR):
+                if b'%PDF' in open(os.path.join(BOOKS_DIR, f), 'rb').read(4096): errors.append(f'books/{f} readable without a key')
             hp = await b.new_page(passes={}); await hp.goto(URL); await hp.wait_for_timeout(400)
             await hp.fill('#examSearch', 'group 1 paper 5'); await hp.wait_for_timeout(200)
             if not await hp.is_visible('#hubP5'): errors.append('hub: a Paper V search does not point to WhatsApp')
@@ -736,7 +745,7 @@ async def main():
         if os.path.exists(xm):
             man = json.load(open(xm, encoding='utf-8'))
             for ex in man.values():
-                if not os.path.exists(os.path.join(SITE, 'books', ex['file'])): errors.append(f'sealed explanations books/{ex["file"]} not published')
+                if not os.path.exists(os.path.join(BOOKS_DIR, ex['file'])): errors.append(f'sealed explanations books/{ex["file"]} not published')
             for dp, _, fs in os.walk(SITE):
                 for f in fs:
                     if not (os.path.basename(dp) == 'data' and f.endswith('.js')): continue
@@ -775,7 +784,7 @@ async def main():
                 for h in re.findall(r'href="([^"#?]+\.html)"', open(os.path.join(md_, f), encoding='utf-8').read()):
                     if '/' not in h and not os.path.isfile(os.path.join(md_, h)): errors.append(f'mains-pyqs/{f}: broken link {h}')
             for b in set(re.findall(r'g1m-ans-20\d\d-p\d-[0-9a-f]{10}\.bin', ''.join(open(os.path.join(md_, f), encoding='utf-8').read() for f in apg))):
-                if not os.path.isfile(os.path.join(SITE, 'books', b)): errors.append(f'mains-pyqs: sealed file {b} missing from /books/')
+                if not os.path.isfile(os.path.join(BOOKS_DIR, b)): errors.append(f'mains-pyqs: sealed file {b} missing from /books/')
             print(f'mains pyqs: {len(yp)} year pages, {nq} question cards, {len(apg)} answer pages ({nfree} free), {len(os.listdir(md_)) - len(yp) - len(apg) - 1} part pages')
         # UPSC CSE Mains GS (tools/upscmains.py): hub, 4 papers a year, one answer page per question, links resolve
         ud = os.path.join(SITE, 'upsc-cse', 'mains-pyqs')
@@ -794,7 +803,7 @@ async def main():
                 fr = 'Model answer · free' in h; lk = re.search(r'FILE="(upm-ans-20\d\d-gs[1-4]-[0-9a-f]{10}\.bin)"', h) if 'data-ans="' in h else None
                 nfree += bool(fr); nlock += bool(lk)
                 if bool(fr) == bool(lk): errors.append(f'upsc-cse/mains-pyqs/{f}: answer page is neither free nor sealed')
-                if lk and not os.path.isfile(os.path.join(SITE, 'books', lk.group(1))): errors.append(f'upsc-cse/mains-pyqs/{f}: sealed file {lk.group(1)} missing from /books/')
+                if lk and not os.path.isfile(os.path.join(BOOKS_DIR, lk.group(1))): errors.append(f'upsc-cse/mains-pyqs/{f}: sealed file {lk.group(1)} missing from /books/')
             if nfree > 2 * len(yp) or not nlock: errors.append(f'upsc mains: {nfree} free and {nlock} sealed answer pages (expected two free samples per paper, the rest sealed; since 24 Nov 2026)')
             print(f'upsc mains: {len(yp)} paper pages, {nq} question cards, {len(ap_)} answer pages ({nfree} free, {nlock} sealed)')
         # UPSC IFoS Mains (General English, General Knowledge): two free samples per paper, the rest sealed in books/ifm-ans-*.bin (24 Nov 2026)
@@ -808,7 +817,7 @@ async def main():
                 fr = 'Model answer · free' in h; lk = re.search(r'FILE="(ifm-ans-20\d\d-if[12]-[0-9a-f]{10}\.bin)"', h) if 'data-ans="' in h else None
                 nfree += bool(fr); nlock += bool(lk)
                 if bool(fr) == bool(lk): errors.append(f'upsc-ifos/mains-pyqs/{f}: answer page is neither free nor sealed')
-                if lk and not os.path.isfile(os.path.join(SITE, 'books', lk.group(1))): errors.append(f'upsc-ifos/mains-pyqs/{f}: sealed file {lk.group(1)} missing from /books/')
+                if lk and not os.path.isfile(os.path.join(BOOKS_DIR, lk.group(1))): errors.append(f'upsc-ifos/mains-pyqs/{f}: sealed file {lk.group(1)} missing from /books/')
             if nfree > 2 * len(yp) or not nlock: errors.append(f'ifos mains: {nfree} free and {nlock} sealed answer pages (expected two free samples per paper)')
             print(f'ifos mains: {len(yp)} paper pages, {len(ap_)} answer pages ({nfree} free, {nlock} sealed)')
         # UPSC Anthropology optional Papers I-II (tools/upscmains.py course 'an'): 2 papers a year, an answer page per part,
@@ -824,7 +833,7 @@ async def main():
                 h = open(os.path.join(ad, f), encoding='utf-8').read()
                 fr = 'Model answer · free' in h; lk = 'data-ans="' in h and re.search(r'FILE="(upa-ans-20\d\d-an[12]-[0-9a-f]{10}\.bin)"', h)
                 nfree += bool(fr); nlock += bool(lk)
-                if lk and not os.path.isfile(os.path.join(SITE, 'books', lk.group(1))): errors.append(f'anthropology/{f}: sealed file {lk.group(1)} missing from /books/')
+                if lk and not os.path.isfile(os.path.join(BOOKS_DIR, lk.group(1))): errors.append(f'anthropology/{f}: sealed file {lk.group(1)} missing from /books/')
             for f in os.listdir(ad):
                 for h in re.findall(r'href="([^"#?]+\.html)"', open(os.path.join(ad, f), encoding='utf-8').read()):
                     if '/' not in h and not os.path.isfile(os.path.join(ad, h)): errors.append(f'upsc-cse/anthropology-pyqs/{f}: broken link {h}')

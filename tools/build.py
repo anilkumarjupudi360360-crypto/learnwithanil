@@ -5734,7 +5734,7 @@ def main():
     global BB_URL
     BB_URL = bb_url
     photo_uri, photo_bytes = photo_data_uri()
-    tpl = open(os.path.join(ROOT, 'tools', 'app.html'), encoding='utf-8').read()
+    tpl = open(os.path.join(ROOT, 'tools', 'app.html'), encoding='utf-8').read().replace('"/books/"', json.dumps(BOOKS_URL))   # sealed files live on the books branch
     head, body = tpl.split('<!--BODY-->')
     live_names = [c['name'] for c, _, _ in loaded]
     # Anil, 22 Nov 2026: the board links (APPSC, TGPSC & TS Police, SSC, Railways, Banking) are "not needed": the start page's top bar
@@ -6200,11 +6200,11 @@ def main():
             if os.path.isdir(sf): shutil.copytree(sf, os.path.join(DIST, 'site', f), dirs_exist_ok=True)   # e.g. .well-known/assetlinks.json (Android app, 6 Dec 2026)
             else: shutil.copy(sf, os.path.join(DIST, 'site', f))
     # sealed (encrypted) study books, part of the All-in-One Pass (tools/books_seal.py); keys only in Anil's private sheet
-    os.makedirs(os.path.join(DIST, 'site', 'books'), exist_ok=True)
-    for bid, bk in sealed.items(): shutil.copy(os.path.join(SRC, 'books', bk['file']), os.path.join(DIST, 'site', 'books', bk['file']))
+    os.makedirs(os.path.join(DIST, 'books'), exist_ok=True)
+    for bid, bk in sealed.items(): shutil.copy(os.path.join(SRC, 'books', bk['file']), os.path.join(DIST, 'books', bk['file']))
     for ex in booklets.values():
-        for bk in ex.values(): shutil.copy(os.path.join(SRC, 'books', bk['file']), os.path.join(DIST, 'site', 'books', bk['file']))
-    for ex in exsealed.values(): shutil.copy(os.path.join(SRC, 'books', ex['file']), os.path.join(DIST, 'site', 'books', ex['file']))
+        for bk in ex.values(): shutil.copy(os.path.join(SRC, 'books', bk['file']), os.path.join(DIST, 'books', bk['file']))
+    for ex in exsealed.values(): shutil.copy(os.path.join(SRC, 'books', ex['file']), os.path.join(DIST, 'books', ex['file']))
     # sealed (encrypted) paid mocks: published as-is; the keys are only in Anil's private sheet (tools/mk_seal.py)
     for exam_dir, src_dir in [('ts-police-si', 'mission-khaki')] + [(v.get('dir', k), v['src']) for k, v in MOCK_PACKS.items() if v.get('src')]:
         mkdir_ = os.path.join(SRC, src_dir)
@@ -12429,6 +12429,10 @@ def part_links(pb, m):
 
 
 MOCK_INFO = {}   # exam dates removed at Anil's request (23 Oct 2026): no exam dates on the site
+# Sealed (encrypted) paid files: books, booklets, explanations, Mains answers. Anil, 11 Dec 2026: they made the GitHub Pages
+# upload 1.24 GB (limit 1 GB; publishing kept timing out), so they are no longer in the site. The build writes them to
+# dist/books/ and tools/books_branch.py pushes that folder to the "books" branch; the app downloads them from BOOKS_URL.
+BOOKS_URL = os.environ.get('BOOKS_URL', 'https://raw.githubusercontent.com/anilkumarjupudi360360-crypto/learnwithanil/books/')
 BOOKLETS = {}   # exam id -> paper id -> booklet PDF (key, file, name, pages); filled by main() from src/books/booklets.json
 
 
@@ -12459,7 +12463,7 @@ var s=J('lwa-appsc-g2-student-v1');if(!s||!s.name||!s.phone||!window.crypto||!cr
 e.preventDefault();if(a.getAttribute('aria-busy')==='true')return;var t0=Date.now(),os=a.parentNode.querySelector('a[download][href^="blob:"]');if(os)os.remove();var html=a.innerHTML,kid=a.getAttribute('data-pdf');a.setAttribute('aria-busy','true');a.textContent='Preparing your PDF…';
 fetch(API,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({action:'mock',exam:EXAM,id:kid,phone:s.phone,email:s.email||'',device:dev()})}).then(function(r){return r.json()}).then(function(r){
 if(!r||!r.ok){if(r&&r.need){location.href=a.href;return}throw new Error((r&&r.error)||'')}
-return fetch('/books/'+r.file).then(function(x){if(!x.ok)throw new Error('');return x.arrayBuffer()}).then(function(buf){var b=new Uint8Array(buf);
+return fetch(""" + json.dumps(BOOKS_URL) + """+r.file).then(function(x){if(!x.ok)throw new Error('');return x.arrayBuffer()}).then(function(buf){var b=new Uint8Array(buf);
 return crypto.subtle.importKey('raw',Uint8Array.from(atob(r.key),function(c){return c.charCodeAt(0)}),'AES-GCM',false,['decrypt']).then(function(k){return crypto.subtle.decrypt({name:'AES-GCM',iv:b.slice(0,12),additionalData:new TextEncoder().encode(kid)},k,b.slice(12))})}).then(function(pdf){
 var u=URL.createObjectURL(new Blob([pdf],{type:'application/pdf'})),nm=a.getAttribute('data-name')||'LearnWithAnil.pdf';setTimeout(function(){URL.revokeObjectURL(u)},1800000);if(Date.now()-t0>3000){var sv=document.createElement('a');sv.href=u;sv.download=nm;sv.className='mbtn mpdf';sv.style.cssText='background:#0E7A43;color:#fff;margin-top:6px';sv.textContent='⬇ Save PDF now';a.parentNode.insertBefore(sv,a.nextSibling);sv.addEventListener('click',function(){setTimeout(function(){sv.remove()},300);say(a,'✓ Your PDF is downloading (saved in Downloads). For your personal study only.')});say(a,'✓ Your PDF is ready. Click "Save PDF now" to save it.');return}var d=document.createElement('a');d.href=u;d.download=nm;document.body.appendChild(d);d.click();d.remove();
 try{if(window.gtag)gtag('event','paper_pdf_download',{paper:a.getAttribute('data-paper'),from:'pyqs_page'})}catch(_){}
