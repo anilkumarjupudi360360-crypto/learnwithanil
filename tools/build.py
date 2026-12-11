@@ -2924,6 +2924,14 @@ HM_PAPERS = [
        key="TSPSC's final key", fmt='mcq', slug='tgpsc-hmwssb-manager-2015-paper-1-general-studies-question-paper-with-answers',
        alt='General Studies', te_paper='పేపర్-1 జనరల్ స్టడీస్',
        blurb='Paper 1: General Studies (current affairs, science, environment, geography, history, Telangana, polity, economy, reasoning and data interpretation), 150 questions, 150 marks, 150 minutes, in English and Telugu.'),
+  # Anil, 11 Dec 2026: "TG HMWSSB exam pyqs of 2020...pls add them". TGPSC's site no longer has the 2020 booklets; Civil typed from a
+  # published copy (ACE, Series C order) with TSPSC's final key, Series C. The other 2020 papers: no complete copy found.
+  dict(id='m20b', file='tgpsc-hmwssb-manager-2020-paper2-civil.txt', year=2020, stage='Written Examination Paper II', short='Manager 2020 Paper 2 (Civil)',
+       kwname='TGPSC HMWSSB Manager 2020 Paper 2 Civil',
+       title='TSPSC Manager (Engineering), HMWSSB, 2020: Paper 2 (Civil Engineering)', notif='Notification 03/2020 · Series C', held='12 November 2020',
+       key="TSPSC's final key", fmt='mcq', slug='tgpsc-hmwssb-manager-2020-paper-2-civil-engineering-question-paper-with-answers',
+       alt='Civil Engineering', te_paper='పేపర్-2 సివిల్ ఇంజనీరింగ్', en_only=True,
+       blurb='Paper 2: Civil Engineering (paper code 20032) of the 12 November 2020 exam for 79 Civil posts: water supply and sewerage, hydraulics, irrigation, transportation, structures, geotechnical engineering and construction; 150 questions, 300 marks, 150 minutes, in English only.'),
   dict(id='m15b', file='tgpsc-hmwssb-manager-2015-paper2-civil.txt', year=2015, stage='Written Examination Paper II', short='Manager 2015 Paper 2 (Civil)',
        kwname='TGPSC HMWSSB Manager 2015 Paper 2 Civil',   # 8 Nov 2026: the ECE paper is also Paper 2
        title='TSPSC Manager (Engineering), HMWSSB, 2015: Paper 2 (Civil Engineering)', notif='Notification 13/2015 · Series A', held='1 November 2015',
@@ -4816,14 +4824,14 @@ def exam_confs():
            notes_line="Computer Science & IT (Paper II) book: all 16 syllabus units, TSPSC's 2015 CS & IT paper solved inside the chapters, 192 practice MCQs.",
            notes_tile="1 Learn with Anil book: Computer Science & IT for Paper II, with all 147 TSPSC 2015 CS & IT questions solved and 192 practice MCQs.",
            te_name='టీజీపీఎస్సీ జలమండలి (HMWSSB) మేనేజర్ (ఇంజనీరింగ్)', te_paper='రాత పరీక్ష', subj_te=HM_SUBJ_TE,
-           title='TGPSC HMWSSB Manager (Engineering) Previous Question Papers with Answers – GS, Civil, ECE & CSE, English & Telugu | Learn with Anil',
+           title='TGPSC HMWSSB Manager (Engineering) Previous Question Papers with Answers – 2015 & 2020, GS, Civil, ECE & CSE | Learn with Anil',
            h1='TGPSC HMWSSB Manager (Engineering) previous question papers <em>with answers.</em>',
            l2line='టీజీపీఎస్సీ జలమండలి (HMWSSB) మేనేజర్ (ఇంజనీరింగ్) పాత ప్రశ్నాపత్రాలు సమాధానాలతో — జనరల్ స్టడీస్ (తెలుగు, ఇంగ్లీష్), సివిల్ ఇంజనీరింగ్, ఎలక్ట్రానిక్స్ & కమ్యూనికేషన్ ఇంజనీరింగ్ (ECE), కంప్యూటర్ సైన్స్ & ఐటీ (CSE); అన్ని పరీక్షలకు ఒకే ₹149 ఆల్-ఇన్-వన్ పాస్.',
            aka='Manager (Engineering) in the Hyderabad Metropolitan Water Supply and Sewerage Board (HMWSSB, Jalamandali), recruited by TGPSC, formerly TSPSC.',
            aka_short='TGPSC (TSPSC) Manager (Engineering), Hyderabad Metro Water Board',
-           desc=lambda t: (f"TGPSC (TSPSC) HMWSSB Manager (Engineering) previous question papers: the 2015 Paper 1 General Studies (English and Telugu) "
-                           f"and Paper 2 Civil Engineering, Electronics & Communication Engineering (ECE) and Computer Science & IT (CSE) with answers from TSPSC's final key. {t:,} questions with explanations; practice quizzes and timed mock tests with the ₹149 All-in-One Pass."),
-           eyebrow='TGPSC (TSPSC) · Manager (Engineering), HMWSSB · Notification 13/2015',
+           desc=lambda t: (f"TGPSC (TSPSC) HMWSSB Manager (Engineering) previous question papers: the 2020 Paper 2 Civil Engineering, and the 2015 Paper 1 General Studies (English and Telugu) "
+                           f"and Paper 2 Civil Engineering, Electronics & Communication Engineering (ECE) and Computer Science & IT (CSE), with answers from TSPSC's final keys. {t:,} questions with explanations; practice quizzes and timed mock tests with the ₹149 All-in-One Pass."),
+           eyebrow='TGPSC (TSPSC) · Manager (Engineering), HMWSSB · Notifications 13/2015 and 03/2020',
            papers_note="Answers come from TSPSC's final key for booklet Series A (Notification 13/2015, written test held on 1 November 2015). Questions for which TSPSC gave the mark to every candidate are left out. Paper 1 is in English and Telugu as printed (its English-language questions in English only); the Paper 2 subject papers (Civil Engineering, Electronics & Communication Engineering, Computer Science & Information Technology) are in English only. Where the key accepted two options, both are shown as correct."),
       dict(id='appsc-amvi', dir='appsc-amvi', src='appsc-amvi', key='ap-amvi', name='APPSC AMVI (Assistant Motor Vehicle Inspector)',
            short='APPSC AMVI', seo='APPSC AMVI', slugp='appsc-amvi', papers=AMVI_AP_PAPERS, subjects=AMVI_AP_SUBJECTS, faq=FAQ_AMVI('AP'),
@@ -7418,8 +7426,8 @@ def FAQ_CHSL(total, npapers):
 def FAQ_HM(total, npapers):
     return [
       ('Where can I get TGPSC HMWSSB Manager (Engineering) previous question papers with answers?',
-       f'This page has {total} questions from the TSPSC Manager (Engineering) written test for HMWSSB, Notification 13/2015, held on 1 November 2015: '
-       'Paper 1 General Studies in English and Telugu, and Paper 2 in Civil Engineering, in Electronics & Communication Engineering (ECE) and in Computer Science & Information Technology (CSE). Every answer is taken from TSPSC\'s final key (Series A), and each question has a short explanation. '
+       f'This page has {total} questions from TSPSC\'s Manager (Engineering) written tests for HMWSSB. From Notification 03/2020 (held 12 November 2020): Paper 2 Civil Engineering, with answers from TSPSC\'s final key (Series C). '
+       'From Notification 13/2015 (held 1 November 2015): Paper 1 General Studies in English and Telugu, and Paper 2 in Civil Engineering, in Electronics & Communication Engineering (ECE) and in Computer Science & Information Technology (CSE), with answers from TSPSC\'s final key (Series A). Each question has a short explanation. '
        'You can practise each paper as a quiz or a timed mock test, with answers and explanations with one ₹149 All-in-One Pass for every exam.'),
       ('What is the TGPSC HMWSSB Manager (Engineering) 2026 exam pattern?',
        'Two objective papers: Paper 1 General Studies and General Abilities (150 questions, 150 marks, in English and Telugu) and Paper 2 in the candidate\'s engineering '

@@ -1,0 +1,1501 @@
+# TSPSC Manager (Engineering), HMWSSB, Notification 03/2020, Paper 2: Civil Engineering (paper code 20032), held 12 November 2020 (booklet Series C).
+# Answers: TSPSC final key, Series C. Questions typed from a published copy of the paper (TSPSC's booklet is no longer on its website); explanations by Learn with Anil.
+# Left out (deleted in the final key): 32, 64, 119, 129. Q37, Q90 and Q122: the final key accepts more than one option.
+
+Q 1 | wre | Irrigation Engineering
+Outlets which maintain a constant discharge irrespective of the fluctuations in the water supply channel and water course is known as
+(1) Semi modular outlet
+(2) Kennedy's gauge outlet
+(3) Rigid module
+(4) Non-modular outlet
+= 3
+~ A rigid module (for example Gibb's module) has a self-regulating device that keeps its discharge fixed whatever the water levels in the distributary and in the watercourse, within working limits. A semi-modular (flexible) outlet, such as Kennedy's gauge outlet, is independent of the watercourse level but still varies with the distributary level. A non-modular outlet, such as a plain pipe, depends on the head difference between both channels.
+
+Q 2 | wre | Irrigation Engineering
+The rate of seepage (q) through an earth dam obtained from a flow net is given by the following equation
+Where, k = coefficient of permeability of soil, h = total head causing the flow, Nf = total number of flow channels, Nd = total number of potential drops.
+(1) q = kh (Nf/Nd)
+(2) q = k (Nf/Nd)
+(3) q = kh (Nf × Nd)
+(4) q = h (Nf/Nd)
+= 1
+~ Each flow channel carries the same flow, and the head lost between adjacent equipotentials is h/Nd. For a square flow-net element, Darcy's law gives the flow per channel as Δq = k·(h/Nd), so the total seepage per unit length of the dam is q = kh·Nf/Nd. Option (2) drops the head, option (4) drops the permeability, and option (3) multiplies the channel and drop counts, which is dimensionally and physically wrong.
+
+Q 3 | wre | Irrigation Engineering
+Lacey's general regime flow equation is given by the following equation
+Where, S = bed slope, R = hydraulic mean radius in meter.
+(1) V = 35.5 (R/S)^(1/2) √(RS)
+(2) V = 10.8 R^(2/3) S^(1/2)
+(3) V = (1/6) R^(2/3) S^(1/2)
+(4) V = 1260 R²S
+= 2
+~ Lacey's regime flow equation has the form V = 10.8 R^(2/3) S^(1/3), with V in m/s and R in metres. Option (2) is the only one with Lacey's coefficient 10.8 and the R^(2/3) term, so TSPSC's key accepts it, although standard texts give the slope exponent as 1/3 rather than the 1/2 printed. Option (3) resembles Manning's formula, and the others are not Lacey's equations.
+
+Q 4 | wre | Hydrology
+Identify from the following which Indian code book is used for determination of evaporation from reservoirs.
+(1) 6966-1989
+(2) 6926-1973
+(3) 6939-1992
+(4) 6955-1973
+= 3
+~ IS 6939:1992 is titled "Methods for determination of evaporation from reservoirs". It covers estimating reservoir evaporation by pan measurements with pan coefficients, water-budget, energy-budget and mass-transfer methods. The other numbers are not the BIS code for reservoir evaporation, so (3) is the answer. Pan readings are converted to reservoir evaporation with a pan coefficient of about 0.7.
+
+Q 5 | wre | Irrigation Engineering
+Water is released at the rate of 12 cumec at the head of a canal. If duty at the field is 1250 hectares/cumec and loss of water in transmit is 0.25%. Find the area of the land that can be irrigated in hectares.
+(1) 1.125 × 10⁴
+(2) 1.125 × 10²
+(3) 1.125 × 10⁸
+(4) 1.125 × 10⁶
+= 1
+~ TSPSC's key takes the transit loss as a fraction 0.25, that is 25%. Water reaching the field = 12 × (1 − 0.25) = 9 cumec, and area = discharge × duty = 9 × 1250 = 11,250 ha = 1.125 × 10⁴ ha. If the loss were literally 0.25%, the area would be 12 × 0.9975 × 1250 ≈ 14,963 ha, which matches no option, so the printed "%" is evidently a slip. The other options are off by powers of ten.
+
+Q 6 | wre | Irrigation Engineering
+From which river the water has been lifting to Konda Pochamma reservoir?
+(1) Godavari
+(2) Musi
+(3) Kaleswaram
+(4) Krishna
+= 1
+~ Konda Pochamma Sagar in Siddipet district is a storage reservoir of the Kaleshwaram Lift Irrigation Project. Water is lifted from the Godavari at Medigadda and pumped in stages through Mallanna Sagar to Konda Pochamma. Kaleshwaram is the name of the project, not of a river. The Musi is a tributary of the Krishna, and neither the Musi nor the Krishna feeds this reservoir.
+
+Q 7 | evn | Water Supply
+The total hardness value obtained from the complete analysis of a water sample is found to be 117 mg/l. The analysis further showed that the concentrations of all the three principal cations causing hardness are numerically same. Value of the carbonate hardness is 57 mg/l. Calculate the value of non-carbonate hardness is
+(1) 6 mg/l
+(2) 117 mg/l
+(3) 50 mg/l
+(4) 60 mg/l
+= 4
+~ Total hardness is the sum of carbonate and non-carbonate hardness, so NCH = TH − CH = 117 − 57 = 60 mg/l (as CaCO₃). The information about the cation concentrations being equal is not needed for this step. 117 mg/l is the total hardness itself, and 6 or 50 mg/l do not come from any valid split.
+
+Q 8 | evn | Water Supply
+Units of turbidity is
+(1) Nephelometric turbidity units
+(2) Threshold number
+(3) Gram/l
+(4) Unit less
+= 1
+~ Turbidity is measured with a nephelometer, which records light scattered at 90° by suspended particles, and is reported in nephelometric turbidity units (NTU). Older practice used JTU or mg/l of silica scale, but NTU is the standard unit. Threshold number is used for odour, gram per litre is a concentration unit, and turbidity is not reported as unitless.
+
+Q 9 | evn | Water Supply
+Identify water distribution system among the following:
+(1) Reticulation system
+(2) Radial system
+(3) Combined gravity and pumping system
+(4) Tree system
+= 3
+~ TSPSC's key reads "distribution system" as the method of supplying water: gravity, pumping, or combined gravity and pumping. The combined system is the most common, because pumps lift water to elevated reservoirs and gravity then supplies consumers. Grid-iron (reticulation), radial and tree (dead-end) are layouts of the pipe network rather than methods of distribution, which is why the key does not choose them. ACE picked the radial system.
+
+Q 10 | wre | Irrigation Engineering
+During certain period the load on the hydel power plant varies from 15000 to 35000 kW. Calculate the load factor.
+(1) 0.510
+(2) 0.810
+(3) 0.620
+(4) 0.7143
+= 4
+~ Load factor = average load / peak load. Taking the average as the mean of the extremes, average load = (15000 + 35000)/2 = 25000 kW. The peak is 35000 kW, so load factor = 25000/35000 = 5/7 = 0.7143. The other values come from no consistent use of the given loads.
+
+Q 11 | wre | Irrigation Engineering
+A gate consists of two leaves of timber or steel hinged and sealed to the spillway crest is called as____
+(1) tainter gate
+(2) rolling gate
+(3) bear-trap gate
+(4) drum gate
+= 3
+~ A bear-trap gate has two leaves hinged to the crest, one upstream and one downstream, that overlap. Water admitted into the chamber under them raises the gate, and releasing it lowers the gate. A tainter (radial) gate is a curved segment rotating about a horizontal pin. A rolling gate is a steel cylinder rolled up inclined racks, and a drum gate is a single hollow drum sector hinged at the crest. ACE marked (1), but the description fits the bear-trap gate.
+
+Q 12 | evn | Water Supply
+Consider the following items
+A. Intakes
+B. Water treatment plant
+C. Service reservoirs
+D. Control valves
+E. Hydrants
+Choose the correct answer related to components of public water supply system:
+(1) A, B, C and D only
+(2) A, B, C, D and E only
+(3) A, B and C only
+(4) A, C and D only
+= 2
+~ A public water supply scheme runs from the source to the consumer. Intakes draw raw water and the treatment plant purifies it. Service reservoirs balance supply and demand, and the distribution network includes appurtenances such as control (sluice) valves and fire hydrants. All five items are therefore components of the system, and every other option leaves out at least one of them.
+
+Q 13 | evn | Water Supply
+The horizontal flow velocity in a sedimentation tank passing a discharge 'Q' and having length 'L', width 'B' and depth 'H' is given by
+(1) Q/(B × L)
+(2) Q/(L × H)
+(3) Q/(BH)
+(4) Q/(BL)
+= 3
+~ Water flows along the length of the tank, so the flow passes through the vertical cross-section of width B and depth H. The horizontal (flow-through) velocity is therefore Vh = Q/(B·H). Q/(B·L) is the surface loading or overflow rate, which governs settling of particles and is not a horizontal velocity. Q/(L·H) uses the wrong cross-section.
+
+Q 14 | evn | Solid Waste & Pollution
+Particulate matter (fly ash) carried in effluent gasses from the furnaces burning fossils fuels are better removed by
+(1) Cotton bag house filter
+(2) Electrostatic precipitator
+(3) Wet scrubber
+(4) Cyclone
+= 2
+~ Electrostatic precipitators charge the fine fly-ash particles in a corona field and collect them on earthed plates, with efficiencies above 99% even for sub-micron dust at high flue-gas temperatures. They are standard in coal-fired power plants. Cotton bag filters cannot stand hot flue gas, cyclones are poor for fine particles, and wet scrubbers create a sludge problem and cool the gas, so they are less suitable.
+
+Q 15 | evn | Solid Waste & Pollution
+Two primary air pollutants are
+(1) Sulphur oxide and hydrocarbons
+(2) Ozone and peroxyacety nitrate
+(3) Sulpher oxide and ozone
+(4) Nitrogen oxygen and peroxyace tylnitarte
+= 1
+~ Primary pollutants are emitted directly from sources. Sulphur oxides come from burning sulphur-bearing fuels, and hydrocarbons from vehicles and industry, so both are primary. Ozone and peroxyacetyl nitrate (PAN) are secondary pollutants formed in the air by photochemical reactions between NOx and hydrocarbons in sunlight. Every other option therefore contains at least one secondary pollutant.
+
+Q 16 | evn | Water Supply
+The design technique adopted in design of large water supply networks as an aid to supply and separate the smaller loops is
+(1) Circle method
+(2) Hardy cross method
+(3) Electric network analyzer method
+(4) Equivalent pipe method
+= 4
+~ TSPSC's key gives the equivalent pipe method. In this method a group of pipes in series or parallel within a large network is replaced by one hypothetical pipe with the same head loss for the same flow. This simplifies the network and separates out the smaller loops before the main analysis. The Hardy Cross method, which ACE chose, is the iterative balancing method used to analyse the loops themselves. The circle method is for sizing distribution mains, and the electric analyser is an analogue solver.
+
+Q 17 | evn | Water Supply
+Which valve is placed in a pumping main so that if pump fails or stops, water is prevented from flowing back to the pump and thus pumping equipment is saved from possible damage?
+(1) reflex valve
+(2) air relief value
+(3) sluice valve
+(4) pressure relief valve
+= 1
+~ A reflux (check or non-return) valve lets water flow only in one direction. When the pump stops, the reverse flow closes the flap, so water in the rising main cannot run back through the pump. An air relief valve releases trapped air at summits, and a sluice valve is used for isolating sections. A pressure relief valve releases excess pressure, but none of these stops backflow.
+
+Q 18 | evn | Water Supply
+Assertion (A): Slow sand filters are more efficient in removal of bacteria than rapid sand filters.
+Reason (R): The sand used in slow sand filters is finer than that in rapid sand filters.
+Select correct answer based on the coding system given below:
+(1) A is true but R is false
+(2) A is false but R is true
+(3) Both A and R are true and R is the correct explanation of A
+(4) Both A and R are true and R is not the correct explanation of A
+= 3
+~ Slow sand filters remove about 98–99% of bacteria, more than rapid sand filters, so A is true. They use finer sand (effective size about 0.2–0.3 mm compared with 0.45–0.7 mm), and R is true as well. The fine sand gives very slow filtration, and the biological layer (schmutzdecke) that forms on top strains out and destroys bacteria. The key therefore accepts R as the explanation of A.
+
+Q 19 | trn | Highway Engineering
+According to Indian Roads Congress, the maximum width of road vehicles is
+(1) 2.00 m
+(2) 3.8 m
+(3) 2.65 m
+(4) 2.44 m
+= 4
+~ TSPSC's key gives 2.44 m (8 ft), the maximum vehicle width in the older IRC and Motor Vehicles rules on which many textbooks are based. The current IRC:3 limit is 2.5 m, which is not offered, so 2.44 m is the intended answer. The other figures do not match the width limit: 3.8 m is the maximum height for single-deck vehicles, and 2.65 m and 2.00 m are not IRC limits.
+
+Q 20 | trn | Traffic Engineering
+In which year Motor Vehicle Act was brought into effect by Government of India to regulate the road traffic in the form of traffic laws, ordinances and regulations.
+(1) 1949
+(2) 1939
+(3) 1959
+(4) 1929
+= 2
+~ The Motor Vehicles Act of 1939 was India's first comprehensive law on licensing, registration and traffic rules. It was later replaced by the Motor Vehicles Act, 1988, which has since been amended, notably in 2019. The years 1929, 1949 and 1959 do not correspond to this enactment. The 1939 Act set out the rules of the road, driving licences, vehicle registration and permits.
+
+Q 21 | trn | Highway Engineering
+The second twenty year road development plan 1961-81 is also called as____
+(1) Bombay Road Plan
+(2) Nagpur Road Plan
+(3) Lucknow Road Plan
+(4) Delhi Road Plan
+= 1
+~ India's three twenty-year road plans were the Nagpur Plan (1943–63), the Bombay Plan (1961–81) and the Lucknow Plan (1981–2001). The second plan, which aimed at about 32 km of road per 100 km² of area, is therefore the Bombay Road Plan. There was no "Delhi Road Plan" in this series.
+
+Q 22 | evn | Solid Waste & Pollution
+What type of noise can be abated by providing lining on walls and ceiling with sound absorbing materials?
+(1) Reflection noise
+(2) Structural noise
+(3) Direct air borne noise
+(4) Source noise
+= 1
+~ Absorbent linings on walls and ceilings reduce sound reflected off room surfaces, which cuts down reverberant or reflected noise. Structure-borne noise travels through the building frame and needs isolation, such as resilient mounts or breaks. Direct airborne noise from a source reaches the listener without reflection and needs barriers or enclosures. Source noise is tackled at the machine itself.
+
+Q 23 | trn | Highway Engineering
+Read the following statements related to road alignment:
+A. Improper alignment would result in increase in construction cost
+B. Improper alignment would result in increase in maintenance cost
+C. Improper alignment would result in decrease in vehicle operation cost
+D. Improper alignment would result in increase in accident rate.
+Identify the WRONG statement:
+(1) C only
+(2) D only
+(3) A only
+(4) B only
+= 1
+~ A poor alignment brings steeper gradients, sharper curves and longer routes. It raises construction cost, maintenance cost, vehicle operating cost and accident rate. Statement C, which says vehicle operating cost would decrease, is therefore the wrong one. Statements A, B and D are all true, so (1) is the answer. ACE marked (3), but A is plainly a correct statement.
+
+Q 24 | trn | Highway Engineering
+The required camber of a pavement depends on
+A. the type of pavement surface
+B. the amount of rainfall
+C. longitudinal slope of the road
+D. traffic volume
+Identify the correct statement:
+(1) A and D only
+(2) A, B, C and D
+(3) A and B only
+(4) A and C only
+= 3
+~ Camber is the cross slope provided to drain rainwater off the carriageway. IRC values range from about 1.7% for cement concrete in light rainfall to 3% for gravel or WBM in heavy rainfall, so camber depends on the surface type and the rainfall intensity. It is not fixed by the longitudinal gradient or by traffic volume, so options including C or D are wrong.
+
+Q 25 | trn | Railways & Airports
+Indian railways is the world leader in the manufacture of which type of sleepers?
+(1) Concrete
+(2) Steel
+(3) Cast iron
+(4) Wooden
+= 1
+~ Indian Railways has switched almost entirely to prestressed concrete (PSC) mono-block sleepers, made in large numbers at many sleeper plants, and is among the world's largest producers and users. They are durable, heavy (giving good track stability) and suited to long welded rails. Steel, cast iron and wooden sleepers are now used only in small numbers or for special locations.
+
+Q 26 | trn | Railways & Airports
+Identify the correct formula for the calculation of safe speed on transitioned curves for broad gauge and meter gauge in km/h using the following equation.
+(1) V = 2.4 √(R − 70)
+(2) V = 4.4 √(R − 70)
+(3) V = 4.4 √(D − 70)
+(4) V = 2.4 √(D − 70)
+= 2
+~ Indian Railways' empirical rule for the safe speed on transitioned curves on broad and metre gauge is V = 4.4√(R − 70) km/h, with R the radius in metres. For narrow gauge the corresponding form is 3.65√(R − 6). The coefficient 2.4 is wrong. Options using D (degree of curve) misplace the variable, since the formula is written in terms of the radius.
+
+Q 27 | trn | Railways & Airports
+Wear on rails is more prominent at some locations. Study the following points related to this
+A. On sharp curves
+B. On steep gradients
+C. On approaches to railway stations
+D. In tunnels and coastal areas
+Identify the correct statement from the following
+(1) A, B, C and D only
+(2) A, C, and D only
+(3) A, B and C only
+(4) A, B and D only
+= 1
+~ Rail wear is heavy at all four locations. On sharp curves the flanges rub the outer rail. On steep gradients the wheels slip and brakes are applied. Near stations trains brake and accelerate often. In tunnels and coastal areas moisture, smoke and salt cause corrosion. Since all four locations apply, (1) is correct and the other combinations each leave out a valid location.
+
+Q 28 | trn | Highway Engineering
+Calculate the safe stopping distance for design speed of 36 kmph for two way traffic on a two lane road. Assume coefficient of friction as 0.25 and reaction time of driver as 2.5 seconds. Take g = 10 m2/sec
+(1) 45 m
+(2) 40 m
+(3) 20 m
+(4) 25 m
+= 1
+~ v = 36 km/h = 10 m/s. Lag distance = v·t = 10 × 2.5 = 25 m. Braking distance = v²/(2gf) = 100/(2 × 10 × 0.25) = 20 m. SSD = 25 + 20 = 45 m. On a two-lane road with two-way traffic the SSD is the same as for one direction; doubling applies only to a single-lane two-way road. Options (4) and (3) are the lag and braking parts alone.
+
+Q 29 | trn | Railways & Airports
+What is the maximum contact shear stress (F) at the contact point between the wheel and the rail is given by the empirical formula
+Where R is the radius of the fully worn out wheel in mm, P is the static wheel load.
+(1) 4.13 (R/P)^(1/2)
+(2) 2.13 (R/P)^(1/2)
+(3) 4.13 (P/R)^(1/2)
+(4) 2.13 (P/R)^(1/2)
+= 3
+~ The empirical relation used in Indian rail design gives the maximum shear stress at the wheel–rail contact as F = 4.13 (P/R)^(1/2), where P is the static wheel load and R the radius of the worn wheel. This makes physical sense: stress rises with heavier load and falls as a larger wheel spreads the contact. Options with R/P invert this dependence, and 2.13 is not the accepted coefficient.
+
+Q 30 | trn | Highway Engineering
+Calculate the rate of super-elevation for a horizontal highway curve of diameter 1000, and speed 50 kmph
+(1) 0.22
+(2) 0.0022
+(3) 0.25
+(4) 0.022
+= 4
+~ R = 1000/2 = 500 m. IRC's design superelevation for mixed traffic balances 75% of the design speed without friction: e = V²/(225R) = 50²/(225 × 500) = 2500/112500 = 0.0222. This is well below the 0.07 limit, so e = 0.022 is adopted. Using the full equilibrium value V²/(127R) would give 0.039, which is not offered. The other options are off by factors of ten.
+
+Q 31 | geot | Soil Mechanics
+The critical hydraulic gradient for a soil with a grain specific gravity 'G' and void ratio 'e' is given by the following equation.
+(1) (G − 1)/(1 + e)
+(2) (G + e)/(1 − e)
+(3) (G + e)/(1 + e)
+(4) (G + 1)/(1 + e)
+= 1
+~ Quick condition occurs when the upward seepage force equals the submerged weight, i·γw = γ′. Since γ′ = (G − 1)γw/(1 + e), the critical gradient is ic = (G − 1)/(1 + e), roughly 1.0 for typical sands. (G + e)/(1 + e) is the saturated unit weight divided by γw, not the critical gradient, and the other forms are not standard relations.
+
+Q 33 | geot | Soil Mechanics
+Match List-I with List-II and select correct answer using the codes given below the lists
+List-I (Term)
+A. Porosity
+B. Air content
+C. Void ratio
+D. Degree of saturation
+List II (Definition)
+P. Ratio of the volume of air void to the total volume of voids
+Q. Ratio of the volume of voids to the volume of solids
+R. Ratio of the volume of water in the voids to the volume of voids
+S. Ratio of volume of voids to the total volume of the soil mass
+Identify the correct match
+(1) A-S, B-P, C-R, D-Q
+(2) A-S, B-Q, C-P, D-R
+(3) A-S, B-Q, C-R, D-P
+(4) A-S, B-P, C-Q, D-R
+= 4
+~ Porosity n = Vv/V (S). Air content ac = Va/Vv (P). Void ratio e = Vv/Vs (Q). Degree of saturation Sr = Vw/Vv (R). This gives A-S, B-P, C-Q, D-R, option (4). Air content is measured against voids, which separates it from percentage air voids (Va/V). Every other code swaps at least two definitions.
+
+Q 34 | geot | Soil Mechanics
+If kx and kz are the permeabilities in the X and Z directions respectively in a two dimensional flow situation, the effective permeability ke is given by
+(1) kz/kx
+(2) kx + kz
+(3) √(kx·kz)
+(4) kx/kz
+= 3
+~ For anisotropic soil, the flow net is drawn on a transformed section with the horizontal scale multiplied by √(kz/kx). Seepage is then calculated with an equivalent isotropic permeability equal to the geometric mean, k′ = √(kx·kz). The ratio kz/kx (or its inverse) appears only in the scale factor, and the plain sum kx + kz has no physical basis here.
+
+Q 35 | geot | Soil Mechanics
+The stress at failure on the failure plane in cohesion less soil mass were: shear stress = 3 kN/m3, Normal stress = 4 kN/m2. Determine the resultant stress on the failure plane.
+(1) 4 kN/m2
+(2) 7 kN/m2
+(3) 3 kN/m2
+(4) 5 kN/m2
+= 4
+~ The normal and shear stresses act at right angles on the plane, so the resultant is their vector sum: σR = √(σ² + τ²) = √(4² + 3²) = √25 = 5 kN/m². (The shear stress unit "kN/m³" in the question is a misprint for kN/m².) Adding them gives 7, which is wrong because they are perpendicular, and 4 or 3 are just the individual components. The angle of obliquity tan⁻¹(3/4) ≈ 36.9° is φ for this sand.
+
+Q 36 | geot | Foundation Engineering
+Strap footing is also called
+(1) combined foundation
+(2) pile foundation
+(3) pump handle foundation
+(4) raft foundation
+= 3
+~ A strap (cantilever) footing joins an eccentrically loaded exterior footing to an interior footing with a rigid beam, the strap, that does not bear on the soil. The strap acts like a lever pivoting on the interior footing, which is why it is also called a pump-handle foundation. It is a special kind of combined footing, but the specific alternative name is pump handle. Pile and raft foundations are different systems.
+
+Q 37 | geot | Soil Mechanics
+The fine factor for a particular average degree of consolidation
+(1) is independent of the distribution of initial excess hydrostatic pressure
+(2) depends upon the distribution of initial excess hydrostatic pressure
+(3) depends upon the drainage path
+(4) depends upon the coefficient of consolidation
+= 2,3,4
+~ "Fine factor" means time factor, Tv = cv·t/d². The final key accepts (2), (3) and (4). Tv involves cv and the drainage path d directly, so (3) and (4) hold. The Tv–U relation also changes with the shape of the initial excess pore-pressure distribution (uniform, triangular and so on) when drainage is one-way. For example, U = 50% needs Tv = 0.197 for a uniform distribution but a different value for a triangular one, so (2) holds and (1) is false.
+
+Q 38 | geot | Soil Mechanics
+Read the following statements related to compaction of soil
+A. Compaction increases the dry density of soil
+B. Compaction increases it shear strength
+C. Compaction decrease the tendency for settlement of the soil
+D. Compaction brings high permeability of the soil
+Identify the correct statement from the following:
+(1) A and D only
+(2) A, B, C only
+(3) A, B and D only
+(4) A,C and D only
+= 2
+~ Compaction expels air and packs the particles closer. This raises dry density (A), increases shear strength (B) and reduces later settlement (C). Closer packing also shrinks the voids, so permeability goes down, not up. Statement D is false, so only A, B and C are correct and every option containing D is wrong.
+
+Q 39 | geot | Soil Mechanics
+A sand fill compacted to a bulk density of 20 kN/m3 is to be placed on a compressible saturated marsh deposit 3.5 m thick. The height of the sand fill is to be 3 m. If the volume compressibility of the deposit is 7 × 10⁻⁴ m2/kN. Estimate the final settlement of the soil
+(1) 14.70 mm
+(2) 1.47 mm
+(3) 147 mm
+(4) 1470 mm
+= 3
+~ The fill load on the deposit is Δσ = γH = 20 × 3 = 60 kN/m². Consolidation settlement is S = mv·H·Δσ = 7 × 10⁻⁴ × 3.5 × 60 = 0.147 m = 147 mm. The other options are the same digits with the decimal point misplaced. ACE's own working also gives 147 mm, although it marked (1).
+
+Q 40 | geot | Foundation Engineering
+In a semi-infinite homogenous isotropic material, the electrical resistivity is measured using the following equation
+Where D = distance between electrodes in m, E = potential drop between the inner electrodes (Volts) and I = current flowing between the outer electrodes (A).
+(1) 2πD I/E
+(2) πD I/E
+(3) 2πD E/I
+(4) πD E/I
+= 3
+~ In the Wenner arrangement four equally spaced electrodes (spacing D) are used. Current I flows through the outer pair and the potential drop E is read across the inner pair. For a homogeneous half-space the apparent resistivity is ρ = 2πD·E/I (ohm-m), since resistance E/I times the geometric factor 2πD gives resistivity. Options with I/E give conductance, not resistance, and the factor π alone is wrong for this set-up.
+
+Q 41 | geot | Soil Mechanics
+Who is the father of modern soil mechanics?
+(1) Newmark
+(2) Terzaghi
+(3) Rankin
+(4) Casssagrande
+= 2
+~ Karl Terzaghi founded modern soil mechanics. His 1925 book "Erdbaumechanik" introduced the effective stress principle and the one-dimensional consolidation theory. Newmark is known for his influence chart and Rankine for earth pressure theory. Casagrande devised the liquid-limit device and soil classification, but the title belongs to Terzaghi. Terzaghi also gave the bearing-capacity theory still used for shallow foundations.
+
+Q 42 | bmc | Construction & Estimation
+Working out the exact quantities of various items of work is known as
+(1) quantity surveying
+(2) valuation
+(3) estimating
+(4) mensuration
+= 1
+~ Quantity surveying is the working out of exact quantities of each item of work from the drawings, prepared as a bill of quantities. Multiplying these quantities by unit rates then gives the estimate of cost. Valuation finds the present worth of a property, and mensuration is only the geometry of measurement. Estimating covers costing as well, so quantity surveying is the precise term.
+
+Q 43 | bmc | Construction & Estimation
+The quantity of wood for the shutters of doors and windows is measured in
+(1) m3
+(2) lumpsum
+(3) m
+(4) m2
+= 4
+~ Under IS 1200, door and window shutters are measured by area in square metres, with their thickness stated in the description. Frames (chowkhats) are measured in cubic metres of wood, or as running metres for factory-made sections. Lump sum is not used for shutters, and m³ applies to the frame timber, not the shutter.
+
+Q 44 | geot | Soil Mechanics
+Newmark influence chart is applicable to the following soil mass.
+A. Semi-infinite
+B. Homogenous
+C. Isotropic
+D. Elastic
+Identify the correct statement:
+(1) A, C and D only
+(2) A, B, C and D
+(3) A, B and C only
+(4) A and B only
+= 2
+~ Newmark's influence chart is drawn from Boussinesq's solution for a point load. That solution assumes a semi-infinite, homogeneous, isotropic and linearly elastic soil mass. All four conditions therefore apply, and options leaving any of them out are incomplete. The chart gives the vertical stress under a uniformly loaded area of any shape by counting the influence units covered.
+
+Q 45 | geot | Soil Mechanics
+Rebhann's graphical method is based on
+(1) Culmann's theory
+(2) Coulomb's theory
+(3) Rankin's theory
+(4) Westergaard's theory
+= 2
+~ Rebhann's construction (1871) is a graphical way to locate the failure plane and find the active thrust from Coulomb's wedge theory, which allows wall friction, sloping backfill and an inclined wall face. Culmann's method is another graphical solution of Coulomb's theory, not the theory itself. Rankine's theory assumes a smooth wall and needs no wedge construction, and Westergaard's work concerns stress distribution.
+
+Q 46 | geot | Foundation Engineering
+The geophone is
+(1) an electromechanical device that detects vibrations and converts them into measurable electric signals.
+(2) to measure the magnitude of the velocity
+(3) useful for drawing a bore well lag
+(4) to measure the electrical resistivity of soil
+= 1
+~ In seismic refraction surveys, geophones are placed on the ground to pick up waves from a hammer blow or small explosion. A coil moving in a magnetic field turns the ground vibration into a voltage that is recorded against time, from which wave velocities and layer depths are worked out. It does not log boreholes or measure resistivity, which needs electrodes. Velocity is derived from the records rather than measured directly by the device.
+
+Q 47 | bmc | Construction & Estimation
+To determine the whole volume formed by given sections over a given length, the Prismidal formula can be applied
+(1) only when the number of sectional areas are even
+(2) only for the three sections at a time
+(3) irrespective of the number of sectional area being odd or even
+(4) only when the number of sectional areas are odd
+= 4
+~ The prismoidal formula V = (d/3)[A₁ + Aₙ + 4(even areas) + 2(remaining odd areas)] is Simpson's rule. It works on pairs of intervals, so it needs an even number of intervals and hence an odd number of sections. With an even number of sections, the last strip is handled separately, for example by the trapezoidal rule. The trapezoidal formula is the one that works for any number of sections.
+
+Q 48 | bmc | Construction & Estimation
+Read the following statements:
+A. Lead is the average horizontal distance between site of earthwork and the area of disposal
+B. Lift is the average vertical distance between level of excavation to the place of spreading or heaping
+C. Lift is the average horizontal distance between site of earthwork and the area of disposal
+D. Lead is the average vertical distance between level of excavation to the place of spreading or heaping
+Identify the correct statement:
+(1) A and C only
+(2) A and D only
+(3) A and B only
+(4) C and D only
+= 3
+~ In earthwork, lead is the horizontal distance over which excavated earth is carried (normally 30 m included in the rate). Lift is the vertical height through which it is raised (normally 1.5 m included). Statements A and B define these correctly. C and D swap the two terms and are wrong, so the answer is A and B only.
+
+Q 49 | bmc | Building Materials
+Identify the size of standard modular bricks in cms
+(1) 12 × 6 × 6
+(2) 12 × 12 × 6
+(3) 19 × 9 × 9
+(4) 19 × 19 × 9
+= 3
+~ The BIS modular brick (IS 1077) has an actual size of 190 × 90 × 90 mm, that is 19 × 9 × 9 cm. With a 10 mm mortar joint this gives a nominal size of 20 × 10 × 10 cm. The other sizes are not standard. 19 × 9 × 4 cm is the thinner modular variant, but it is not offered here.
+
+Q 50 | bmc | Construction & Estimation
+Estimate the cost of brickwork for a wall 4 m long, 3 m high and 30 cm thick. The rate of brick work is Rs 320/m3.
+(1) Rs. 115.2
+(2) Rs. 1,152
+(3) Rs. 1, 15, 200
+(4) Rs. 11,520
+= 2
+~ Volume of brickwork = 4 × 3 × 0.30 = 3.6 m³. Cost = 3.6 × 320 = Rs 1,152. The other options come from misplacing the decimal point, for example by using 30 for the thickness in place of 0.30 m. Brickwork is measured in cubic metres, so the volume is simply length × height × thickness. The cost is that volume times the rate.
+
+Q 51 | bmc | Construction & Estimation
+P, Q, R and S are four points at the corners of an excavation. The heights of the excavation at the four points are 3.21 m, 1.47 m, 2.15 m and 3.51 m. PS and QR are parallel sides of lengths 3 m and 7.5 m respectively. The vertical distance between PS and QR is 6m. Find the volume the excavation.
+(1) 81.42 m3
+(2) 814.2 m3
+(3) 8142 m3
+(4) 8.142 m3
+= 1
+~ The plan is a trapezium with area = ½(3 + 7.5) × 6 = 31.5 m². By the spot-height method, the mean depth is (3.21 + 1.47 + 2.15 + 3.51)/4 = 10.34/4 = 2.585 m. Volume = 31.5 × 2.585 = 81.43 m³, which is option (1). The other options are the same digits scaled by powers of ten.
+
+Q 52 | sur | Surveying
+A scale of 1 cm = 5 km is represented as a representative fraction is
+(1) 1 : 5000
+(2) 1 : 500000
+(3) 1 : 5000000
+(4) 1 : 500
+= 2
+~ The RF compares like units: 5 km = 5 × 1000 × 100 = 500,000 cm. So 1 cm on the map represents 500,000 cm on the ground, giving RF = 1 : 500,000. The other options come from converting kilometres to centimetres with the wrong number of zeros. A representative fraction has no units, so both sides must be in the same unit.
+
+Q 53 | sur | Surveying
+A 30 m chain was tested before a survey and found to have a length of 30.3 m. If the length of a line measured with this chain was 290 m, find the true length of the line.
+(1) 292.90 m
+(2) 290.30 m
+(3) 290.0 m
+(4) 287.70 m
+= 1
+~ The chain is too long, so each "30 m" laid out actually covers 30.3 m and the measured length is too short. True length = measured length × (actual chain length/nominal length) = 290 × 30.3/30 = 292.90 m. Option (4) applies the correction in the wrong direction, and (2) adds the error only once.
+
+Q 54 | sur | Surveying
+A prism square is used to
+(1) set an enlarged view of station marks
+(2) Marking of survey stations
+(3) check the alignment of survey lines
+(4) set a line at right angles to a survey line
+= 4
+~ The prism square, like the optical square, uses a pentagonal prism that deviates the line of sight by exactly 90°. It is used in chain surveying to set out offsets or lines at right angles to the chain line, without needing adjustment. It does not magnify, mark stations or check alignment. Ranging rods and a line ranger are used for alignment.
+
+Q 55 | sur | Surveying
+Identify WRONG statement from the following:
+(1) In Prismatic compass, reading are taken from the South end.
+(2) In surveyors compass, readings are taken from North end.
+(3) Prismatic compass measures whole circle bearings
+(4) Surveyors compass measures whole circle bearing
+= 4
+~ The surveyor's compass is graduated in quadrants (0° at N and S, 90° at E and W) and gives reduced or quadrantal bearings, not whole circle bearings. Statement (4) is therefore wrong. The prismatic compass ring is graduated clockwise from 0° at the south end, so the reading under the prism gives the whole circle bearing, which makes (1) and (3) true. In the surveyor's compass the reading is taken at the north end of the needle, so (2) is true.
+
+Q 56 | bmc | Construction & Estimation
+The formwork which is used for vertical structural member such as columns, RCC walls etc known as
+(1) formwork
+(2) shuttering
+(3) staging
+(4) centering
+= 2
+~ "Shuttering" is the common term for formwork to vertical members such as columns, walls and beam sides, since the panels shut the concrete in. Centering refers to formwork for horizontal or curved soffits such as slabs and arches. Staging is the system of props and scaffolding supporting the forms. "Formwork" is the general term for all of these, so it is not the specific answer.
+
+Q 57 | bmc | Construction & Estimation
+The joints of the brick work shall be raked out to a depth of 20 mm and the surface of the wall washed and cleaned and kept wet for two days. This process is known as
+(1) soiling
+(2) plastering
+(3) jointing
+(4) pointing
+= 4
+~ Pointing is the finishing of mortar joints in exposed masonry. The old joints are raked out about 20 mm deep, the surface is cleaned and wetted, and the joints are filled with rich mortar in the chosen profile (flush, recessed, weathered and so on). Plastering covers the whole surface. Jointing is finishing joints while the masonry is being laid, without raking out. Soiling is not a masonry finishing process.
+
+Q 58 | bmc | Construction & Estimation
+The following are related to units of measurements for various items and materials.
+Identify the WRONG pair:
+(1) Rock excavation – m3
+(2) Damp proof course – m3
+(3) Thin partition wall – m2
+(4) Sand filling – m3
+= 2
+~ A damp-proof course is laid to a specified thickness (for example 40 mm), so it is measured by area in m² with the thickness stated. Pairing it with m³ is therefore wrong. Rock excavation and sand filling are bulk items measured in m³. Thin partition walls (half-brick or less) are measured in m² because their thickness is fixed.
+
+Q 59 | sur | Surveying
+Match List – I with List – II and select correct answer using the codes given below the lists:
+List – I (Quadratic bearing)
+1. N 60°25′ E
+2. S 85° 30′ E
+3. S 64° 30′ W
+4. N 82° 45′ W
+List – II (Whole circle bearing)
+P. 94° 30′
+Q. 277° 15′
+R. 244° 30′
+S. 60° 25′
+Identify the correct match:
+(1) 1-S, 2-P, 3-R, 4-Q
+(2) 1-S, 2-Q, 3-R, 4-P
+(3) 1-S, 2-P, 3-Q, 4-R
+(4) 1-S, 2-Q, 3-P, 4-R
+= 1
+~ Convert each to WCB. N 60°25′ E = 60°25′ (S). S 85°30′ E = 180° − 85°30′ = 94°30′ (P). S 64°30′ W = 180° + 64°30′ = 244°30′ (R). N 82°45′ W = 360° − 82°45′ = 277°15′ (Q). This gives 1-S, 2-P, 3-R, 4-Q, which is option (1). The other codes swap the second-quadrant and fourth-quadrant values.
+
+Q 60 | sur | Surveying
+The daily variation of the position of the magnetic needle as it points to the North is called as
+(1) Diurnal variation
+(2) Annual variation
+(3) Irregular variation
+(4) Secular variation
+= 1
+~ The magnetic declination swings slightly over each day, by a few minutes of arc, and this daily cycle is the diurnal variation. Annual variation follows the earth's yearly orbit. Secular variation is the slow, long-period change over centuries, and irregular variation comes suddenly with magnetic storms. Only "diurnal" refers to the daily change.
+
+Q 61 | sur | Surveying
+Match List-I with List – II and select correct answer using the codes given below the lists:
+List – I (Terms)
+1. Telescope axis
+2. Line of Collimation
+3. Face left observation
+4. Changing face
+5. Centering
+List – II (Definitions)
+P. It is the line joining the intersection of the cross hairs to the optical centre of the object glass and its continuation
+Q. It is the operation of changing from free left to face right and vice versa
+R. It is the line joining the optical centre of the object glass to the centre of the eye piece
+S. Setting the theodolite exactly over the station mark
+T. It is the reading taken when the instrument is in the inverted or face right position.
+Identify the correct match:
+(1) 1-R, 2-P, 3-T, 4-Q, 5-S
+(2) 1-R, 2-P, 3-T, 4-S, 5-Q
+(3) 1-R, 2-P, 3-S, 4-T, 5-Q
+(4) 1-R, 2-P, 3-S, 4-Q, 5-T
+= 1
+~ Telescope axis joins the object-glass centre and the eyepiece centre (R). Line of collimation runs through the cross-hair intersection and the object-glass centre (P). Changing face is transiting from face left to face right (Q), and centering is setting the instrument over the station mark (S). That leaves T for item 3. Strictly, T describes a face-right reading, but option (1) is the only code that matches the other four correctly, so TSPSC's key gives it. ACE treated the question as having no correct option.
+
+Q 62 | sur | Surveying
+A total station can measure
+(1) horizontal angles only
+(2) vertical angles only
+(3) distances electrically only
+(4) horizontal and vertical angles and distances
+= 4
+~ A total station combines an electronic theodolite, which reads horizontal and vertical angles, with an EDM unit that measures slope distance. Its microprocessor then computes horizontal distance, height difference and coordinates. Because it measures all three quantities, the options limiting it to one of them are wrong. It also stores the readings electronically for later download.
+
+Q 63 | sur | Remote Sensing & GIS
+The number of satellites used in global positioning system operated by the US department of defence is
+(1) 30
+(2) 7
+(3) 18
+(4) 24
+= 4
+~ The GPS (NAVSTAR) constellation was designed with 24 satellites in six orbital planes at about 20,200 km altitude, so at least four are visible from any point at any time. This baseline figure of 24 is the textbook answer. More satellites (around 30) are now in orbit as spares, but the system is specified as 24. 18 and 7 are too few for global coverage.
+
+Q 65 | sur | Surveying
+A reverse curve is one
+(1) where the simple circular curve is set from the second tangent point in the reverse direction
+(2) having two simple circular curves with centres in opposite directions.
+(3) having circular and half cubic parabola as a compound curve.
+(4) with a simple circular curve and a transition curve.
+= 2
+~ A reverse (serpentine) curve is made of two circular arcs that bend in opposite directions and meet at a common tangent point. Their centres therefore lie on opposite sides of the curve. A compound curve has two arcs curving the same way with centres on the same side. Options (3) and (4) describe transitioned curves, and option (1) only describes a setting-out procedure.
+
+Q 66 | sur | Surveying
+Electromagnetic distance measurement measuring instruments are uses
+(1) radiation frequencies like X rays
+(2) radiation frequencies from visible light to microwaves
+(3) radio waves
+(4) radiation frequencies like gamma rays
+= 2
+~ EDM instruments use electromagnetic carrier waves from visible light and infrared (electro-optical instruments such as geodimeters and total stations) up to microwaves (tellurometers). Distance is found from the phase difference of the modulated signal. X-rays and gamma rays are never used. Option (3), radio waves, is too narrow because it leaves out the light and infrared instruments that are now most common.
+
+Q 67 | bmc | Building Materials
+Some of the minerals are listed below
+P. Talc
+Q. Gypsum
+R. Fluorite
+S. Quartz
+T. Diamon
+U. Calcite
+Identify correct sequence hardness of minerals from soft to hard
+(1) P, U, Q, R, S and T
+(2) P, Q, R, U, S and T
+(3) P, Q, U, R, S and T
+(4) P, Q, U, S, R and T
+= 3
+~ On Mohs' scale, talc = 1, gypsum = 2, calcite = 3, fluorite = 4, quartz = 7 and diamond = 10. From soft to hard the order is talc, gypsum, calcite, fluorite, quartz, diamond, that is P, Q, U, R, S, T. Option (1) puts calcite before gypsum, (2) puts fluorite before calcite, and (4) puts quartz before fluorite.
+
+Q 68 | bmc | Building Materials
+Identify the WRONG pair based on chemical characteristics of rock
+(1) Calcareous – principal component is lime
+(2) Calcareous – principal component is Clay
+(3) Argillaceous – principal constituent is clay
+(4) Silliceous – principal component is silica
+= 2
+~ In the chemical classification of rocks, calcareous rocks (limestone, marble) have calcium carbonate or lime as the main constituent. Argillaceous rocks (slate, laterite) are mainly clay, and siliceous rocks (granite, quartzite, sandstone) are mainly silica. Pairing calcareous with clay mixes up the calcareous and argillaceous groups, so (2) is the wrong pair.
+
+Q 69 | bmc | Building Materials
+Consider the following statements of preparation of brick earth.
+P. Digging
+Q. Weathering
+R. Tempering
+S. Moulding
+T. Blending
+U. Un-soiling
+Identify the correct sequence of these operations for preparation of brick earth
+(1) U, Q, P, T, R and S
+(2) U, P, T, Q, R and S
+(3) U, P, Q, T, R and S
+(4) U, P, Q, T, S and R
+= 3
+~ First the top soil is removed (unsoiling), then the clay is dug out. It is left exposed to weather for some weeks to soften and lose impurities. Next it is blended with other ingredients, and then tempered with water to a uniform plastic mass in pug mills. Only after this is it moulded. The order is U, P, Q, T, R, S. Moulding cannot come before tempering, and weathering follows digging.
+
+Q 70 | bmc | Building Materials
+What is efflorescence?
+(1) Formation of white patches on the brick surface due to insoluble salts in the brick clay
+(2) Impurities in the brick clay which show after burning
+(3) Swelling of brick due to presence of carbonaceous matter and gas
+(4) Deformation of brick due to exposure to rain
+= 1
+~ Efflorescence is the white, powdery deposit on brickwork. Salts in the brick (sulphates of sodium, potassium and magnesium) dissolve in water, migrate to the surface and crystallise as the water evaporates. Strictly the salts are soluble ones, but option (1) is the only one describing the white patches, so the key gives it. Swelling due to carbonaceous matter is bloating, and the other options describe unrelated defects.
+
+Q 71 | bmc | Building Materials
+What is the example for the stratified rock from the following?
+(1) Basalt
+(2) Laterite
+(3) Slate
+(4) Granite
+= 3
+~ Stratified rocks show distinct layers or planes along which they split easily. Slate, formed from shale, splits into thin sheets along its cleavage planes and is a standard example in building-materials texts, along with sandstone and limestone. Granite and basalt are igneous, unstratified rocks with a massive crystalline structure. Laterite is a weathering product, not a layered rock.
+
+Q 72 | bmc | Building Materials
+The percentage bulking for fine aggregate is calculated using the following formula.
+(1) (Bulked volume − Dry volume)/Bulked Volume × 100
+(2) Dry volume/Bulked volume × 100
+(3) (Bulked volume − Dry volume)/Dry volume × 100
+(4) Bulked volume/Dry volume × 100
+= 3
+~ Bulking is the increase in volume of moist sand compared with its dry (or inundated) volume, expressed as a percentage of the dry volume. So % bulking = (bulked volume − dry volume)/dry volume × 100. Option (1) uses the wrong base. Options (2) and (4) are plain ratios, not percentage increases. Bulking can reach 20–40% at about 4–6% moisture content.
+
+Q 73 | bmc | Building Materials
+The difference in 7 days compressive strength of cubes/cylinders prepared with impure and pure waters should not differ by more than
+(1) 8%
+(2) 15%
+(3) 12%
+(4) 10%
+= 4
+~ IS 456 judges the water for concrete by comparing cubes made with it against identical cubes made with distilled water. The mean strength must not fall below 90% of the distilled-water cubes, that is, the difference must not exceed 10%. This is why option (4) is correct and the other percentages are not the specified limit. The same code also sets a ±30 minute limit on the change in initial setting time.
+
+Q 74 | bmc | Building Materials
+The upper limit of suspended particles in water for the preparation of concrete is
+(1) 2000 rpm
+(2) 200 rpm
+(3) 2500 rpm
+(4) 500 rpm
+= 1
+~ IS 456 (Table 1) allows at most 2000 mg/l of suspended matter in mixing water, which is 2000 ppm ("rpm" in the options is a misprint). The same table sets 200 mg/l for organic solids, 3000 mg/l for inorganic solids, 500 mg/l for sulphates and 2000 mg/l of chlorides for plain concrete (500 for RCC). 200, 500 and 2500 are not the limits for suspended matter.
+
+Q 75 | bmc | Building Materials
+The operations involved in obtaining minerals are called as
+(1) Mining
+(2) Excavation
+(3) Wedging
+(4) Quarrying
+= 1
+~ Mining is the general term for operations that extract minerals and ores from the earth, either underground or from open pits. Quarrying is the related term for taking building stone from an open face. Excavation is simply digging earth, and wedging is one method of splitting stone in a quarry. For minerals, the proper term is mining.
+
+Q 76 | bmc | Building Materials
+The Ordinary Porland Cement (OPC) has been classified into the following types of cement
+(1) OPC33, OPC 43 and OPC53 only
+(2) OPC33, OPC43, OPC53 and OPC63 only
+(3) OPC33 only
+(4) OPC33 and OPC43 only
+= 1
+~ BIS (IS 269:2015, which merged the earlier IS 269, 8112 and 12269) classifies OPC into three grades by 28-day mortar strength: 33, 43 and 53 MPa. There was no OPC 63 grade in the Indian standard when this paper was set, and the other options leave out grades. So the answer is OPC 33, 43 and 53.
+
+Q 77 | bmc | Building Materials
+Identify correct pair from the following:
+Chemical component of OPC – Function
+(1) Fe₂O₃ – Responsible for quick setting
+(2) SiO₂ – Imparts colour
+(3) CaO – Controls strength and soundness
+(4) Al₂O₃ – Gives colour
+= 3
+~ Lime (CaO) is the main constituent, about 60–65% of cement. It controls strength, and an excess makes the cement unsound, so it controls soundness as well. Iron oxide gives cement its grey colour and acts as a flux, so (1) is wrong. Silica imparts strength through calcium silicates, not colour. Alumina causes quick setting, not colour. The functions in options (1), (2) and (4) are therefore mixed up.
+
+Q 78 | bmc | Building Materials
+Match List-I with List-II and select correct answer using the codes given below the lists:
+List – I (Admixtures)
+1. Water reducing admixture
+2. Air entering agent
+3. Super plasticizer
+4. Accelerator
+List – II (Chemicals)
+P. Sulphonated melanin
+Q. Calcium chloride
+R. Lingosulphonate
+S. Neutralised Vinsol resin
+Identify the correct match:
+(1) 1-R, 2-S, 3-P, 4-Q
+(2) 1-R, 2-S, 3-Q, 4-P
+(3) 1-Q, 2-S, 3-P, 4-R
+(4) 1-P, 2-R, 3-S, 4-Q
+= 1
+~ Lignosulphonates are the classic plasticisers or water-reducers (1-R). Neutralised Vinsol resin is a standard air-entraining agent (2-S). Sulphonated melamine formaldehyde is a superplasticiser (3-P), and calcium chloride is the common accelerator (4-Q). This gives 1-R, 2-S, 3-P, 4-Q, option (1). The other codes mismatch the accelerator or the superplasticiser. Superplasticisers allow large water reductions (20–30%) compared with ordinary plasticisers (5–10%).
+
+Q 79 | bmc | Building Materials
+The maturity of concrete is defined as
+(1) the product of time and temperature
+(2) the product of time and curing time
+(3) the summation of product of time and temperature
+(4) the summation of time and temperature
+= 3
+~ Maturity = Σ(time interval × temperature), with temperature measured above a datum of about −11 °C. It is expressed in °C-hours and summed over the curing period because the temperature changes over time. Concrete of the same mix and the same maturity has about the same strength, as in Plowman's relation. A single product ignores this variation. "Time × curing time" and "time + temperature" have no meaning here.
+
+Q 80 | bmc | Building Materials
+Read the following statements related to concrete:
+P. A round spherical or cubical shaped aggregate when computed contains less voids and higher strength than an irregular aggregate of the same nominal size.
+Q. High strength concrete gives lower strength as compared to lean concrete if larger size aggregate is used.
+R. The larger aggregates have lower total surface area and require lower water to cement ratio resulting in higher strength
+S. Large size aggregates give heterogeneous concrete causing non-uniform distribution of load when stressed.
+Identify the correct statement:
+(1) P, Q and S only
+(2) P, Q, R, and S
+(3) P, Q and R only
+(4) P and Q only
+= 2
+~ Rounded or cubical particles pack with fewer voids (P). Larger aggregate has less surface area, so less water is needed and the w/c ratio and strength improve (R). In rich, high-strength mixes, however, large aggregate weakens the bond and makes the mix heterogeneous with stress concentrations. That is why high-strength concrete loses strength with big aggregate while lean concrete gains (Q, S). All four statements are accepted, so (2).
+
+Q 81 | bmc | Building Materials
+What is the characteristic compressive strength of 150 mm cube at 28 days for M40 grade
+(1) 40 N/cm2
+(2) 40 kN/m2
+(3) 40 N/mm2
+(4) 40 N/m2
+= 3
+~ In IS 456 grade designations, the number after "M" is the characteristic compressive strength of 150 mm cubes at 28 days in N/mm² (MPa). So M40 means fck = 40 N/mm², below which not more than 5% of results are expected to fall. The other units are smaller by factors of 100 to 10⁶ and would describe an absurdly weak material.
+
+Q 82 | som | Strength of Materials
+Identify FALSE statement from the following:
+(1) Modulus of resilience is defined as the proof resilience of a matter per unit volume
+(2) Modulus of resilience is calculated using σ²/4E equation, where σ = stress induced in the body
+(3) The total strain energy stored in a body is commonly known as resilience
+(4) The maximum strain energy stored in a body is known as proof resilience
+= 2
+~ Strain energy per unit volume under a gradually applied stress σ is ½·σ·ε = σ²/(2E). At the elastic limit this is the modulus of resilience, so σ²/4E in (2) is wrong. Resilience is the total strain energy stored (3). Proof resilience is the maximum strain energy up to the elastic limit (4), and the modulus of resilience is proof resilience per unit volume (1). These three statements are correct.
+
+Q 83 | som | Strength of Materials
+A rod is 2 m long at a temperature of 10°C and temperature is raised to 80°C. If expansion is prevented, find the stress induced in the material of the rod. Take E = 1.0 × 10⁵ MN/m2 and α = 0.000012 per degree centigrade.
+(1) 96 N/mm2
+(2) 84 MN/mm2
+(3) 84 N/cm2
+(4) 84 N/mm2
+= 4
+~ When expansion is fully prevented, the thermal stress is σ = E·α·ΔT, independent of length. ΔT = 80 − 10 = 70 °C. E = 1.0 × 10⁵ MN/m² = 1.0 × 10⁵ N/mm². σ = 1.0 × 10⁵ × 12 × 10⁻⁶ × 70 = 84 N/mm² (compressive). Options (2) and (3) have the right number with the wrong unit, and 96 would need ΔT = 80 °C.
+
+Q 84 | som | Strength of Materials
+Identify the correct pair from the following?
+(1) Factor of safety: Ratio between ultimate stress to shear stress
+(2) Lateral strain: Ratio of increase in the length to the length of the body
+(3) Poisson's ratio: Ratio of lateral strain to the longitudinal strain
+(4) Pascal's law: The relationship between stress and strain for a unidirectional stress.
+= 3
+~ Poisson's ratio is lateral strain divided by longitudinal strain, about 0.25–0.33 for metals, so (3) is correct. Factor of safety is ultimate (or yield) stress divided by working stress, not shear stress. The change in length per unit length is longitudinal strain, not lateral strain. The stress–strain relation for uniaxial stress is Hooke's law. Pascal's law is about fluid pressure.
+
+Q 85 | som | Strength of Materials
+The modulus of elasticity (E) and modulus of rigidity (C) are related by
+Where 1/m = Poisson's ratio
+(1) C = 3(m − 2)/(mE)
+(2) C = 2(m + 1)/(mE)
+(3) C = mE/(3(m − 2))
+(4) C = mE/(3(m + 1))
+= 4
+~ The standard relation is E = 2C(1 + μ), and with μ = 1/m this becomes E = 2C(m + 1)/m, so C = mE/[2(m + 1)]. TSPSC's key gives (4), the only option of the form mE/[k(m + 1)]. The "3" in its denominator in this copy appears to be a typing slip for 2. Options (1) and (2) are inverted. Option (3), with 3(m − 2), belongs to the bulk-modulus relation K = mE/[3(m − 2)].
+
+Q 86 | som | Strength of Materials
+For a given material, Young's modulus is 1.5 × 10⁵ N/mm2 and Poisson's ration is 1/4 . Calculate the Bulk modulus
+(1) 1 × 10⁵ N/mm2
+(2) 0.8 × 10⁵ N/mm2
+(3) 1 × 10⁵ N/cm2
+(4) 0.5 × 10⁵ N/mm2
+= 1
+~ E = 3K(1 − 2μ), so K = E/[3(1 − 2μ)] = 1.5 × 10⁵/[3 × (1 − 0.5)] = 1.5 × 10⁵/1.5 = 1 × 10⁵ N/mm². Option (3) has the right number with the wrong unit. 0.5 × 10⁵ would follow from wrongly using 3(1 + 2μ), and 0.8 × 10⁵ does not come from any valid relation.
+
+Q 87 | som | Strength of Materials
+A cantilever beam of length 2 m carries a uniformly distributed load of 2 kN/m over the whole length and a point load of 3 kN at the free end. Calculate the maximum shear force and bending moment.
+(1) 7 N and 10 N-m
+(2) 7 N and 10 kN-m
+(3) 7 kN and 10 kN-m
+(4) 7 kN and 10 N-m
+= 3
+~ For a cantilever, both maxima occur at the fixed end. Shear force = 3 + 2 × 2 = 7 kN. Bending moment = 3 × 2 + (2 × 2) × (2/2) = 6 + 4 = 10 kN·m (hogging). Only option (3) has both in consistent kN units. The others give the right numbers with wrong units.
+
+Q 88 | som | Strength of Materials
+Read the following statements and identify the WRONG statement from the following. These are related to theory of simple bending with assumptions
+(1) Each layer of the beam is free to expand or contract.
+(2) The transverse sections which were plane before bending remain plane after bending also
+(3) The material of the beam is homogeneous and isotropic.
+(4) The value of Young's modulus of elasticity is not equal in tension and compression.
+= 4
+~ Simple bending theory (σ/y = M/I = E/R) assumes the same Young's modulus in tension and compression. That keeps the neutral axis at the centroid and the stress linear across the depth, so statement (4) contradicts the theory. The other assumptions do belong to the theory: layers expand and contract independently, plane sections remain plane, and the material is homogeneous and isotropic.
+
+Q 89 | som | Strength of Materials
+Match List-I with List-II and select correct answer using the codes given below the lists:
+List – I (Cross section)
+1. Rectangular
+2. Circular
+3. Hollow Rectangular
+4. Hollow Circular
+List – II (Section Modulus)
+P. (1/6D)(BD³ − bd³)
+Q. (π/32D)(D⁴ − d⁴)
+R. (BD²/6)
+S. (πD³/32)
+Where 'D' is outer diameter and 'd' is the inner diameter.
+(1) 1-R, 2-S, 3-P, 4-Q
+(2) 1-R, 2-P, 3-S, 4-Q
+(3) 1-R, 2-P, 3-Q, 4-S
+(4) 1-R, 2-S, 3-Q, 4-P
+= 1
+~ Section modulus Z = I/ymax. Rectangle: (BD³/12)/(D/2) = BD²/6 (R). Solid circle: (πD⁴/64)/(D/2) = πD³/32 (S). Hollow rectangle: [(BD³ − bd³)/12]/(D/2) = (BD³ − bd³)/(6D) (P). Hollow circle: [π(D⁴ − d⁴)/64]/(D/2) = π(D⁴ − d⁴)/(32D) (Q). This gives 1-R, 2-S, 3-P, 4-Q, option (1). Hollow sections cannot be found by subtracting section moduli; the moments of inertia must be subtracted first.
+
+Q 90 | som | Strength of Materials
+Read the following:
+1. Polar modulus is defined as the ratio of the polar moment of inertia to radius of the shaft
+2. Polar modulus is also called as section modulus
+3. Polar modulus of a solid circular shaft is calculated using (π/16)D³ formula
+4. Polar modulus of a hollow circular shaft is calculated using (π/16D)(D⁴ − d⁴)
+Identify the correct statement from the following:
+(1) 2 and 3 only
+(2) 1 and 4 only
+(3) 1 and 2 only
+(4) 1 and 3 only
+= 2,4
+~ Polar modulus Zp = J/R (statement 1 true). Solid shaft: (πD⁴/32)/(D/2) = πD³/16 (3 true). Hollow shaft: [π(D⁴ − d⁴)/32]/(D/2) = π(D⁴ − d⁴)/(16D) (4 true). Statement 2 is false, because section modulus I/y relates to bending while polar modulus relates to torsion. No option lists 1, 3 and 4 together, so the final key accepts both (2) "1 and 4" and (4) "1 and 3", each containing only true statements.
+
+Q 91 | som | Strength of Materials
+Identify the correct pair from the following:
+(1) Maximum slope of a simply supported beam carrying a UDL of W/unit length over the entire span – WL³/34EI
+(2) Maximum deflection of a simply supported beam carrying a UDL of W/unit length over the entire span 5WL⁴/284EI
+(3) Slope at the supports of a simply supported beam (length = L carrying a point load (W) at the center – WL²/64EI
+(4) Deflection at the center of a simply supported beam (length = L) carrying a point load (W) at the center – WL³/48EI
+= 4
+~ For a simply supported beam with a central point load W, the central deflection is WL³/(48EI), so (4) is right. The other pairs carry wrong coefficients. For a UDL w per unit length, the end slope is wL³/(24EI), not /34EI, and the maximum deflection is 5wL⁴/(384EI), not /284EI. For the central point load, the end slope is WL²/(16EI), not /64EI.
+
+Q 92 | som | Strength of Materials
+A leaf spring carries a central load of 3000 N. The leaf spring is to be made of 10 steel plates each 5 cm wide and 6 mm thick. Length of the spring is 600 mm and E = 2 × 10⁵ N/mm2. If the bearing stress is limited to 150 N/mm2. Determine the deflection at the center of the spring.
+(1) 11.25 mm
+(2) 1.25 mm
+(3) 12.25 mm
+(4) 15.25 mm
+= 1
+~ For a semi-elliptic (quarter-elliptic pair) leaf spring with central load W, the central deflection is δ = 3WL³/(8Enbt³). δ = 3 × 3000 × 600³/(8 × 2 × 10⁵ × 10 × 50 × 6³) = 1.944 × 10¹²/(1.728 × 10¹¹) = 11.25 mm. The stress limit is not needed for the deflection. The other options do not satisfy this formula.
+
+Q 93 | som | Strength of Materials
+The cripping load for a column by Euler's formula for different end conditions is given. Identify the correct pair from the following pairs
+(1) When one end is fixed and the other is free – 4π²EI/l²
+(2) When one end is fixed and the other is hinged – When both the ends are hinged – π²EI/2l²
+(3) When both the ends are hinged – π²EI/l²
+(4) When both the ends are fixed – π²EI/4l²
+= 3
+~ Euler's load is P = π²EI/Le². With both ends hinged Le = l, so P = π²EI/l² and (3) is correct. Fixed–free has Le = 2l, giving π²EI/(4l²), but (1) shows 4π²EI/l², which is the fixed–fixed value. Fixed–fixed has Le = l/2, giving 4π²EI/l², whereas (4) shows the fixed–free value. Fixed–hinged gives 2π²EI/l², not π²EI/(2l²).
+
+Q 94 | som | Structural Analysis
+Read the following with respect to the analysis of frames:
+1. If the number of members in a frame is less than (2j-3) then the frame is known as deficient frame.
+2. If the number of members in a frame is more than (2j-3) then the frame is known as redundant frame.
+3. If the number of members in a frame is equal to (2j–3) then the frame is known as perfect frame.
+Identify the correct statement from the following:
+(1) 1 and 3 only
+(2) 2 and 3 only
+(3) 1, 2 and 3
+(4) 1 and 2 only
+= 3
+~ A plane pin-jointed frame with j joints needs m = 2j − 3 members to be just rigid, or perfect. With fewer members (m < 2j − 3) it is deficient, a mechanism. With more members (m > 2j − 3) it is redundant, which makes it statically indeterminate. All three statements are correct, so (3), and the options leaving one out are incomplete.
+
+Q 95 | som | Strength of Materials
+Identify the expression useful for the calculation of circumferential stress for a given thin cylinder.
+Where p = internal pressure, d = internal diameter of the cylinder, t = thickness of the wall of the cylinder
+(1) pd/2t
+(2) pd/6t
+(3) pd/8t
+(4) pd/4t
+= 1
+~ Consider half of a unit length of cylinder. The bursting force p·d is resisted by two walls of area t each: p·d = 2·σc·t, so σc = pd/(2t). The longitudinal stress is pd/(4t), option (4), which is half the hoop stress. pd/6t and pd/8t are not standard thin-shell results. The hoop stress governs the design of the wall thickness.
+
+Q 96 | som | Strength of Materials
+Identify the equations for the calculations of radial pressure (Px) and hoop stress (σx) at any radius 'x' in case of a thick cylinder are
+(1) Px = b/x² − 2a, σx = b/x² + 2a
+(2) Px = b/x² − 2a, σx = b/x² − 2a
+(3) Px = b/x² − a, σx = b/x² + a
+(4) Px = b/x² + a, σx = b/x² − a
+= 3
+~ Lamé's equations for a thick cylinder give the radial pressure px = b/x² − a and the hoop stress σx = b/x² + a. The constants a and b come from the boundary pressures at the inner and outer radii. The hoop stress is greatest at the inner surface. Options with 2a do not satisfy equilibrium with constant longitudinal strain, and option (4) has the signs reversed.
+
+Q 97 | som | Structural Analysis
+Muller Breslau's principle for obtaining influence lines is applied to
+1. Statically determinate beams and frames
+2. Statically indeterminate structures
+3. Statically indeterminate structures, the material of which is elastic and follows Hook's law.
+Identify the correct statement
+(1) 1 and 3 only
+(2) 2 and 3 only
+(3) 1, 2 and 3
+(4) 1 and 2 only
+= 1
+~ Müller-Breslau's principle says the influence line for a reaction or internal force is the deflected shape obtained by releasing that restraint and giving a unit displacement. For determinate structures the shape is made of straight lines, so (1) holds. For indeterminate structures it relies on Maxwell–Betti reciprocity, so it applies only when the material is linearly elastic and obeys Hooke's law, which is (3). The unqualified statement (2) is therefore not accepted.
+
+Q 98 | som | Strength of Materials
+The ratio of the actual length of a column to the least radius of gyration of the column is known as
+(1) Slenderness ratio
+(2) Section modulus
+(3) Cripping stress
+(4) Polar modulus
+= 1
+~ Slenderness ratio = length/least radius of gyration (strictly the effective length is used in design). It decides whether a column fails by crushing or by buckling. Section modulus is I/y for bending, polar modulus is J/R for torsion, and crippling stress is the buckling load divided by area. None of these is a ratio of length to radius of gyration.
+
+Q 99 | som | Strength of Materials
+A mild steel bar of 706 mm2 area and length 2.4 m is subjected to a tensile load of 90 kN. Find the strain energy stored in the bar, if the load is applied gradually.
+(1) 68.838 Nm
+(2) 688.3 J
+(3) 68838.5 Nm
+(4) 6883.85 Nmm
+= 1
+~ For a gradually applied load, U = P²L/(2AE). Taking E = 2 × 10⁵ N/mm²: U = (90 × 10³)² × 2400/(2 × 706 × 2 × 10⁵) = 68,838 N·mm = 68.838 N·m. Option (3) uses the N·mm figure with N·m units, and (2) and (4) shift the decimal point by a factor of ten.
+
+Q 100 | som | Structural Analysis
+Read the following statements related to continuous beams:
+1. Clapeyron's theorem of three moment's method is used for the analysis of continuous beams.
+2. The moment distribution method is an iterative technique and is very useful in analysing continuous beams
+3. Continuous beams have to be designed for much less bending moments than those in the case of simply supported beams.
+4. Maximum bending moment is generally over the supports.
+Identify the correct statements
+(1) 1, 2 and 3 only
+(2) 1, 2, 3 and 4 only
+(3) 1 only
+(4) 1 and 2 only
+= 1
+~ Clapeyron's three-moment equation and Hardy Cross's iterative moment distribution are both standard methods for continuous beams, so statements 1 and 2 hold. Continuity reduces span moments, which supports 3. TSPSC's key leaves out statement 4. Hogging moments over interior supports are often the largest, but whether the support or the span governs depends on the spans and the load pattern, so the key does not accept it as a general rule. ACE accepted all four statements.
+
+Q 101 | rcd | RCC Design
+A compression member may be considered as short when both slenderness ratios lex/D and ley/b are less than
+Where lex = effective length in respect of the major axis, ley = effective length in respect of the minor axis, D = depth in respect of the major axis, b = width of the member.
+(1) 12
+(2) 14
+(3) 10
+(4) 6
+= 1
+~ IS 456 (cl. 25.1.2) treats a column as short when both lex/D and ley/b are less than 12. Otherwise it is slender, and additional moments from lateral deflection must be considered. Values of 6, 10 and 14 are not the code's limit. A separate rule limits unsupported length to 60 times the least lateral dimension.
+
+Q 102 | bmc | Building Materials
+Match List-I with List-II and select correct answer using the codes given below the lists:
+List-I
+A. Fineness
+B. Consistency
+C. Final Setting
+D. Soundness
+List-II
+P. Indicates the degree or stiffness of cement
+Q. It is the stage when the paste completely loses its property
+R. It refers to the ability of the cement paste to retain its volume after setting
+S. The overall particles size distribution of cement
+Identify the correct match
+(1) A-S, B-P, C-R, D-Q
+(2) A-S, B-R, C-Q, D-P
+(3) A-S, B-R, C-P, D-Q
+(4) A-S, B-P, C-Q, D-R
+= 4
+~ Fineness describes the particle size of cement, measured by specific surface (S). Consistency is the degree of wetness or stiffness of the paste, found with the Vicat plunger (P). Final setting is when the paste completely loses its plasticity (Q). Soundness is the ability to keep its volume without undue expansion after setting, tested with Le Chatelier or autoclave tests (R). This gives A-S, B-P, C-Q, D-R, option (4).
+
+Q 103 | rcd | RCC Design
+Assuming that the concrete is uncracked, compute the bending stress in the extreme fibers of the beam having a size of 600 mm × 300 mm for a bending moment of 60 kNm
+(1) 33.3 MPa
+(2) 3.33 MPa
+(3) 0.33 MPa
+(4) 333 MPa
+= 2
+~ For an uncracked section the whole gross section resists bending. Taking width 300 mm and depth 600 mm, Z = bD²/6 = 300 × 600²/6 = 18 × 10⁶ mm³. f = M/Z = 60 × 10⁶/(18 × 10⁶) = 3.33 N/mm² (MPa). The other options misplace the decimal point.
+
+Q 104 | rcd | RCC Design
+The maximum strain in the tension reinforcement in the section at failure shall not be less than
+fy = characteristic strength of steel, Es = Modulus of elasticity of steel
+(1) 1.15fy/Es + 0.002
+(2) fy/(1.15Es) + 0.0002
+(3) equal to 0.0035
+(4) fy/(1.15Es) + 0.002
+= 4
+~ IS 456 (cl. 38.1 (f)) requires the tension steel strain at failure to be at least fy/(1.15Es) + 0.002. This is the design yield strain, with γm = 1.15, plus 0.002, so the steel yields well before the concrete crushes and the failure is ductile. Option (1) places 1.15 wrongly and (2) has 0.0002. The value 0.0035 is the ultimate strain of concrete in compression.
+
+Q 105 | rcd | RCC Design
+Which Indian code book is used for the design of water tanks (storage of liquids)
+(1) IS 456
+(2) IS 13920
+(3) IS 3370-2
+(4) IS 1786
+= 3
+~ IS 3370 is the code for concrete structures for the storage of liquids, and Part 2 covers reinforced concrete structures such as water tanks, with crack-width and permeability control. IS 456 is the general RCC code. IS 13920 covers ductile detailing for seismic loads, and IS 1786 covers high-strength deformed reinforcing bars.
+
+Q 106 | rcd | RCC Design
+Equivalent shear shall be calculated for shear and tension by using the following formula:
+Where, Ve = equivalent shear, Vu = shear, Tu = torsional moment, b = breadth of beam.
+(1) Ve = Vu + 1.6 Tu/b
+(2) Ve = 1.6 Tu/b
+(3) Ve = Vu + Tu/b
+(4) Ve = 1.6 Vu + Tu/b
+= 1
+~ IS 456 (cl. 41.3.1) combines shear and torsion into an equivalent shear Ve = Vu + 1.6Tu/b. This is then checked as τve = Ve/(bd) against τc and τc,max. The factor 1.6 multiplies the torsion term, not the shear. Option (2) leaves out the actual shear, and (3) leaves out the 1.6 factor.
+
+Q 107 | rcd | RCC Design
+The minimum thickness of braced wall as per IS 456 is
+(1) 120 mm
+(2) 80 mm
+(3) 250 mm
+(4) 100 mm
+= 4
+~ IS 456 (cl. 32.5) specifies a minimum thickness of 100 mm for reinforced concrete walls, braced or unbraced. Walls are also limited in slenderness, effective height/thickness ≤ 30 for braced walls. 80 mm and 120 mm are not the code's minimum, and 250 mm is far above it. Thinner walls are hard to concrete properly and cannot hold two layers of steel with cover.
+
+Q 108 | rcd | RCC Design
+Lap splices shall not be used for bars larger than
+(1) 46 mm
+(2) 36 mm
+(3) 38 mm
+(4) 40 mm
+= 2
+~ IS 456 (cl. 26.2.5.1) states that lap splices shall not be used for bars larger than 36 mm in diameter. Such bars are spliced by welding or mechanical couplers, because very long laps in heavy bars cause congestion and splitting. 36 mm is therefore correct, and 38, 40 and 46 mm are not the code limit.
+
+Q 109 | rcd | RCC Design
+Development length of bars can be calculated using the following formula
+where φ = nominal diameter of the bar, σs = stress in the bar at the section considered at design load, τbd = design bond stress.
+(1) σs/(4τbd)
+(2) φσs/(2τbd)
+(3) φσs/τbd
+(4) φσs/(4τbd)
+= 4
+~ Equating the bar force to the bond force over length Ld gives (πφ²/4)·σs = (πφ)·Ld·τbd, so Ld = φσs/(4τbd) (IS 456 cl. 26.2.1). Option (1) has no diameter and so is not even a length. Options (2) and (3) have the wrong factor, giving lengths two or four times too large.
+
+Q 110 | rcd | RCC Design
+In case of RCC footings, the minimum cover should be
+(1) 40 mm
+(2) 50 mm
+(3) 60 mm
+(4) 25 mm
+= 2
+~ IS 456 (cl. 26.4.2.2) requires a minimum cover of 50 mm to the main reinforcement in footings, because they are cast against or in contact with soil. 25 mm is typical for slabs and beams in mild exposure, and 40 mm applies to columns. 60 mm is more than the code minimum.
+
+Q 111 | rcd | RCC Design
+Side face reinforcement shall be provided on both sides if the depth of the beam exceeds in mm
+(1) 650
+(2) 400
+(3) 750
+(4) 500
+= 3
+~ IS 456 (cl. 26.5.1.3) requires side face reinforcement when the depth of the web exceeds 750 mm. It is provided as 0.1% of the web area, split equally on the two faces, with spacing not exceeding 300 mm or the web thickness. It controls shrinkage and temperature cracking on deep faces. 400, 500 and 650 mm are not the code threshold.
+
+Q 112 | rcd | RCC Design
+The shape of the stress-strain curve of concrete up to a strain 0.002 is
+(1) parabolic
+(2) hyperbolic
+(3) exponential
+(4) linear
+= 1
+~ In IS 456's design stress–strain curve for concrete in flexural compression (Fig. 21), stress rises parabolically from zero to 0.446fck at a strain of 0.002. It then stays constant up to the ultimate strain of 0.0035. The initial portion is therefore parabolic, not linear, hyperbolic or exponential. The design curve also includes the partial safety factor of 1.5 on concrete strength.
+
+Q 113 | rcd | Prestressed Concrete
+Which method is used for calculating the loss of pre-stress due to creep of concrete?
+(1) Pre-stress coefficient method
+(2) Magnitude coefficient method
+(3) Creep coefficient method
+(4) Coefficient method
+= 3
+~ Creep loss is calculated either by the ultimate creep strain method or by the creep coefficient method. In the latter, loss = φ·fc·Es/Ec = φ·m·fc, where φ is the creep coefficient (about 1.6 at 28 days' loading in IS 1343) and fc is the concrete stress at the steel level. The other names are not recognised methods.
+
+Q 114 | rcd | Prestressed Concrete
+Concrete in which pre-stress is imparted to concrete through bond between the tendons and surrounding concrete is known as
+(1) limited pre-stressing
+(2) pre-tensioning
+(3) bonded pre-stressed concrete
+(4) full-pre-stressing
+= 3
+~ The question uses IS 1343's definition of bonded prestressed concrete almost word for word. That term covers pre-tensioned work and also post-tensioned work where the ducts are grouted. TSPSC's key therefore gives (3), not (2), which ACE chose. Pre-tensioning describes how the tendons are stressed before casting, whereas the definition here is about how the prestress is held. Full and limited prestressing refer to the allowed tensile stress, not to bond.
+
+Q 115 | rcd | Steel Design
+What is the unit mass of steel?
+(1) 7850 kg/m3
+(2) 6850 kg/m3
+(3) 9850 kg/m3
+(4) 8850 kg/m3
+= 1
+~ IS 800 and IS 875 take the unit mass of structural steel as 7850 kg/m³, giving a unit weight of about 78.5 kN/m³. This is also the basis of the familiar bar-weight formula d²/162 kg/m. The other figures do not correspond to steel; about 8900 kg/m³ is copper, for example.
+
+Q 116 | rcd | RCC Design
+The minimum number of longitudinal steel bars in helically reinforced RCC columns must be
+(1) 4
+(2) 10
+(3) 6
+(4) 8
+= 3
+~ IS 456 (cl. 26.5.3.1 b) requires at least 6 longitudinal bars in circular columns, which is where helical reinforcement is normally used. Rectangular columns need at least 4, so option (1) is the rectangular-column value. 8 and 10 are not the code minimum. Six bars allow the helix to confine the core evenly around the circle.
+
+Q 117 | rcd | RCC Design
+According to IS 456, the thickness of RCC footing on soils at its edges is kept not less than
+(1) 175 mm
+(2) 300 mm
+(3) 100 mm
+(4) 150 mm
+= 4
+~ IS 456 (cl. 34.1.2) states that the thickness at the edge of a reinforced concrete footing resting on soil shall not be less than 150 mm. For footings on piles the edge thickness must be at least 300 mm. 100 and 175 mm are not the code values. The thickness then increases towards the column face to resist bending and shear.
+
+Q 118 | rcd | RCC Design
+Which code book gives guidelines for concrete mix design proportioning
+(1) IS 13920:1993
+(2) IS 1893:2002
+(3) IS 10262:2009
+(4) IS 4326:1993
+= 3
+~ IS 10262 ("Concrete mix proportioning – Guidelines", 2009 edition, revised 2019) gives the procedure for mix design. IS 13920 deals with ductile detailing for seismic forces. IS 1893 gives criteria for earthquake-resistant design, and IS 4326 covers earthquake-resistant construction of buildings. None of these three deals with mix design. IS 10262 sets the target mean strength as fck + 1.65s for this design.
+
+Q 120 | rcd | Steel Design
+Match List-I with List-II and select correct answer using the codes given below the lists:
+List-I (Member)
+A. A member carrying compressive loads resulting from dead loads and imposed loads
+B. Compression flange of a beam against lateral torsional buckling
+C. Member always under tension
+D. A member normally acting as a tie in a roof truss
+List-II (Max. effective slenderness ratio)
+P. 400
+Q. 350
+R. 300
+S. 180
+Identify the correct match
+(1) A-S, B-R, C-Q, D-P
+(2) A-S, B-Q, C-R, D-P
+(3) A-S, B-Q, C-P, D-R
+(4) A-S, B-R, C-P, D-Q
+= 4
+~ IS 800:2007 (Table 3) gives these limits. A compression member under dead and imposed loads is limited to 180 (S). The compression flange of a beam against lateral-torsional buckling is limited to 300 (R). A member always under tension, other than pre-tensioned members, is limited to 400 (P). A tie in a roof truss subject to reversal from wind or earthquake is limited to 350 (Q). This gives A-S, B-R, C-P, D-Q, option (4).
+
+Q 121 | rcd | Steel Design
+In bolted/riveted construction, the minimum width of lacing bars shall be ________ times the diameter of the end bolt/rivet.
+(1) two
+(2) four
+(3) one
+(4) three
+= 4
+~ IS 800 (cl. 7.6.5) specifies that in bolted or riveted construction, the minimum width of lacing bars shall be about three times the nominal diameter of the end bolt or rivet. This gives enough edge distance around the hole. The thickness of the lacing must also be at least 1/40 (single) or 1/60 (double) of its effective length. Two, one and four times are not the specified ratio.
+
+Q 122 | rcd | Steel Design
+Column bases are mainly subjected to and designed for
+(1) bearing and compression
+(2) bending and compression
+(3) bearing and tension
+(4) compression and tension
+= 1,2
+~ The final key accepts both (1) and (2). A column base spreads the column's axial compression over the concrete so that the bearing pressure stays within its design bearing strength, which supports (1). The base plate also cantilevers beyond the column face under that upward pressure, and its thickness is fixed by the resulting bending. Bases may also carry column moments, so "bending and compression" (2) is equally valid. Tension is not the main design action.
+
+Q 123 | fm | Fluid Mechanics
+In case of a turbulent flow, which of the following statement is correct:
+(1) independent of the nature of the surface in contact
+(2) proportional to the square root of the velocity
+(3) proportional to the velocity of flow
+(4) independent of the pressure
+= 4
+~ The statements refer to frictional resistance in turbulent flow, as in Froude's experiments. The resistance is roughly proportional to V² (between V^1.75 and V²), depends strongly on surface roughness and is independent of the pressure in the fluid. So (4) is correct. Option (1) is false, because roughness matters. Option (3), resistance proportional to V, describes laminar flow, and option (2) is not a known law.
+
+Q 124 | fm | Hydraulics & Hydraulic Machines
+In a pressure penstock 4500 km long water is flowing at 4.0 m/sec. If the velocity of the pressure wave travelling in the pipe due to sudden complete closure of a valve at the downstream end is given as 1500 m/sec. Find the maximum pressure rise and the period of oscillation
+(1) 600 N/m2 and 6 seconds
+(2) 6 MN/m2 and 6 seconds
+(3) 60 MN/m2 and 6 seconds
+(4) 60 N/m2 and 6 seconds
+= 2
+~ For sudden closure, the water-hammer pressure rise is Δp = ρCV = 1000 × 1500 × 4 = 6 × 10⁶ N/m² = 6 MN/m². The time for the wave to travel to the reservoir and back is 2L/C = 2 × 4500/1500 = 6 s, taking the length as 4500 m (the "km" is evidently a misprint). Option (3), which ACE chose, is ten times too large. The 600 and 60 N/m² values are far too small.
+
+Q 125 | fm | Fluid Mechanics
+At a certain point in castor oil the shear stress is 0.316 N/m2 and the velocity gradient is 0.316 sec–1. Identify the correct dynamic viscosity from the following
+(1) 10 Ns/m2
+(2) 0.001 Ns/m2
+(3) 0.1 Ns/m2
+(4) 1.0 Ns/m2
+= 4
+~ By Newton's law of viscosity, τ = μ·(du/dy), so μ = τ/(du/dy) = 0.316/0.316 = 1.0 N·s/m², which is 10 poise. This is close to castor oil's real viscosity of about 1 Pa·s at room temperature. 0.001 N·s/m² is roughly water's viscosity, and 0.1 and 10 do not satisfy the given ratio.
+
+Q 126 | fm | Fluid Mechanics
+The pressure at any point in a fluid at rest has the same magnitude in all directions. This law is know as
+(1) Pascal's law
+(2) Stoke's law
+(3) Newton's law
+(4) Darcy's law
+= 1
+~ Pascal's law states that at a point in a static fluid the pressure is the same in every direction, because no shear stress exists. Stokes' law gives the drag on a small sphere settling slowly, and Newton's law of viscosity relates shear stress to velocity gradient. Darcy's law governs flow through porous media.
+
+Q 127 | fm | Fluid Mechanics
+The value of kinetic energy correction factor and momentum correction factor for laminar flow in pipes is
+(1) 2.2 & 1.5
+(2) 2.0 & 1.333
+(3) 2.0 & 1.4
+(4) 2.0 & 1.5
+= 2
+~ For the parabolic velocity profile of laminar pipe flow, integrating u³ and u² over the section gives a kinetic-energy correction factor α = 2.0 and a momentum correction factor β = 4/3 ≈ 1.333. For turbulent flow both are close to 1 (α ≈ 1.03–1.1, β ≈ 1.01–1.04). The other pairs do not match the laminar profile.
+
+Q 128 | fm | Hydraulics & Hydraulic Machines
+According to the studies of US Bureau of Reclamation, depending upon the valve of Froude Number of the incoming flow, there are various types of hydraulic jump which may occur on a horizontal flow.
+Consider the following statements.
+A. For Froude Number 1.0 to 1.7, the jump is called as undular jump.
+B. For Froude Number 1.7 to 2.5, the jump is called as weak jump.
+C. For Froude Number 2.5 to 4.5, the jump is called as oscillating jump.
+D. For Froude Number 4.5 to 7.0. the jump is called as steady jump.
+E. For Froude Number 9.0 and more, the jump is called strong jump.
+Choose the option in which all the statements are correct
+(1) A, B and D only
+(2) A, B, C and E only
+(3) A, B, C, D and E
+(4) A, B, C and D only
+= 2
+~ The USBR classification is: undular jump for Fr₁ = 1–1.7, weak for 1.7–2.5, oscillating for 2.5–4.5, steady for 4.5–9.0, and strong (choppy) for 9 and above. A, B, C and E match this. D gives the steady range only as 4.5–7.0 instead of 4.5–9.0, so it is not correct. Any option including D is therefore rejected, leaving (2).
+
+Q 130 | fm | Hydraulics & Hydraulic Machines
+Determine the number of the impellers required for multistage pump to lift 4200 liters/minute against a total head of 186 m, at a speed of 750 rpm. The specific speed is not to exceed 700. The manometric head available per stage is 18.6 m
+(1) 1
+(2) 7
+(3) 10
+(4) 100
+= 3
+~ With 18.6 m per stage, the number of impellers in series = total head/head per stage = 186/18.6 = 10. As a check, the specific speed per stage is Ns = N√Q/H^(3/4) = 750 × √(0.07)/18.6^0.75 ≈ 22 (SI units, Q = 4200/60000 = 0.07 m³/s), well within the 700 limit. One impeller would need 186 m in a single stage, and 7 or 100 stages do not fit the given head per stage.
+
+Q 131 | fm | Fluid Mechanics
+Water at 15°C flow at 4 m/sec in a 150 mm pipe. At what velocity must oil at 300°C flow in a 75 mm pipe for the two flows to be dynamically similar? Take kinematic viscosity for water at 15°C as 2.0 × 10⁻⁶ m2/sec and that for oil at 30°C as 3.0 × 10⁻⁶ m2/sec.
+(1) 12 m/sec
+(2) 1.2 m/sec
+(3) 120 m/sec
+(4) 1200 m/sec
+= 1
+~ In pipe flow, viscous forces dominate, so dynamic similarity needs equal Reynolds numbers: V₁D₁/ν₁ = V₂D₂/ν₂. This gives 4 × 0.15/(2 × 10⁻⁶) = V₂ × 0.075/(3 × 10⁻⁶), so V₂ = 4 × (0.15/0.075) × (3/2) = 12 m/s. The oil temperature is given as 30 °C in the data, so "300 °C" is a misprint. The other options are wrong by powers of ten.
+
+Q 132 | fm | Fluid Mechanics
+In the boundary layer, the flow separation depends on
+A. The curvature of the surface
+B. The Reynolds number of flow
+C. The roughness of the surface
+Consider the above statements and identify the correct option from the following
+(1) A, B and C
+(2) A and C only
+(3) A only
+(4) A and B only
+= 1
+~ Separation is driven by an adverse pressure gradient, which comes from the curvature or divergence of the surface (A). Whether and where the boundary layer separates also depends on its state: a turbulent layer, at higher Reynolds number, resists separation better, as the drag crisis of a sphere shows (B). Roughness triggers transition to turbulence and so shifts separation (C). TSPSC's key therefore accepts all three. ACE chose A only.
+
+Q 133 | fm | Fluid Mechanics
+Von Karman momentum integral equation is applicable to
+(1) transition boundary layer only
+(2) both laminar and turbulent boundary layer
+(3) laminar boundary layer only
+(4) turbulent boundary layer only
+= 2
+~ Von Kármán's momentum integral equation, τ₀/(ρU²) = dθ/dx, comes from applying the momentum principle to a control volume in the boundary layer. It makes no assumption about whether the flow is laminar or turbulent. It applies to both kinds once a suitable velocity profile, such as polynomial or 1/7th-power, and wall shear law are supplied. The options restricting it to one type are wrong.
+
+Q 134 | fm | Fluid Mechanics
+The concept of boundary layer was first introduced by
+(1) J. Boussinesq
+(2) Nikurade
+(3) Hagen-Poiseuille
+(4) L.Prandtl
+= 4
+~ Ludwig Prandtl introduced the boundary layer concept in 1904. He showed that viscous effects are confined to a thin layer next to a surface, while the outer flow behaves as nearly inviscid. Boussinesq proposed the eddy-viscosity idea, Nikuradse ran pipe-roughness experiments, and Hagen and Poiseuille worked on laminar pipe flow.
+
+Q 135 | fm | Fluid Mechanics
+The equation of a velocity distribution over a plate is given by u = 2y – y² + 20. Assuming μ = 8.00 poise, the shear stress at the boundary and shear stress at a point 15 cm from the boundary in N/m2.
+(1) 36 at the boundary and 24.6 at 15 cm from the boundary
+(2) 18 at the boundary and 14.6 at 15 cm from the boundary
+(3) 16 at the boundary and 13.6 at 15 cm from the boundary
+(4) 26 at the boundary and 20.6 at 15 cm from the boundary
+= 3
+~ du/dy = 2 − 2y. With μ = 8 poise = 0.8 N·s/m² and y in metres, τ at y = 0 is 0.8 × 2 = 1.6 N/m², and at y = 0.15 m it is 0.8 × 1.7 = 1.36 N/m². Option (3) gives these values ×10, which follows if μ is taken as 8 N·s/m². TSPSC's key picks (3), the only option with the right ratio of the two stresses, 2 : 1.7. The other options do not satisfy this ratio.
+
+Q 136 | fm | Hydraulics & Hydraulic Machines
+Consider the following statements:
+A. Pelton wheel is a tangential flow impulse turbine.
+B. Francise turbine is an axial flow reaction turbine.
+C. Kaplan turbine is radial flow reaction turbine.
+D. Draft tube is used in a reaction turbine to convert residual kinetic energy into pressure energy.
+Which of the above statements are NOT correct?
+(1) B and D only
+(2) A and C only
+(3) A and D only
+(4) B and C only
+= 4
+~ A and D are correct. The Pelton wheel is a tangential-flow impulse turbine, and a draft tube recovers exit kinetic energy as pressure in reaction turbines. B and C have the flow types swapped: the modern Francis turbine is a radial (mixed) inward-flow reaction turbine, and the Kaplan is an axial-flow reaction turbine. The incorrect pair is therefore B and C, option (4). ACE marked (3), which names the two correct statements.
+
+Q 137 | fm | Hydraulics & Hydraulic Machines
+The correct sequence of the centrifugal pump components through which the fluid flow is
+(1) Foot valve & strainer, impeller, suction pipe and delivery pipe
+(2) Strainer & foot valve, suction pipe, impeller and delivery pipe
+(3) Suction pipe, delivery pipe, impeller and foot valve & strainer
+(4) Suction pipe, foot valve & strainer, impeller and delivery pipe
+= 2
+~ Water first enters through the strainer and foot valve at the lower end of the suction pipe. It then rises through the suction pipe to the eye of the impeller, which gives it energy, and leaves through the casing into the delivery pipe. The order is strainer and foot valve → suction pipe → impeller → delivery pipe. The other sequences put the impeller before the suction pipe or the strainer in the middle.
+
+Q 138 | fm | Hydraulics & Hydraulic Machines
+A Pelton wheel has to be designed for the following data. Power to be developed is 6000 kW, net head available is 300 m, speed is 550 rpm, discharge is 3 m3/sec, ratio of jet diameter to wheel diameter is 1/10. Find the overall efficiency of the turbine. Take specific weight of water as 10000 N/m3.
+(1) 56.67%
+(2) 50%
+(3) 66.67%
+(4) 60%
+= 3
+~ Water power = γQH = 10000 × 3 × 300 = 9 × 10⁶ W = 9000 kW. Overall efficiency = shaft power/water power = 6000/9000 = 0.6667 = 66.67%. The speed and jet ratio are design data not needed for this step. The other percentages do not follow from the given power, head and discharge.
+
+Q 139 | wre | Hydrology
+Raingauge station 'X' did not function for a part of a month during which a storm occurred. The storm produced rainfalls of 80, 90 and 100 mm at three surrounding stations A, B and C respectively. The normal annual rainfalls at the stations X, A, B and C are respectively 880, 800, 880 and 1000 mm. Estimate the missing storm rainfall at station X.
+(1) 86.67 mm
+(2) 86.87 mm
+(3) 98.67 mm
+(4) 88.87 mm
+= 4
+~ Station C's normal (1000 mm) differs from X's (880 mm) by more than 10%, so the normal-ratio method is used. Px = (Nx/3)(PA/NA + PB/NB + PC/NC) = (880/3)(80/800 + 90/880 + 100/1000) = 293.33 × 0.30227 = 88.67 mm. TSPSC's key gives 88.87 mm, the nearest option, which differs only by a typing slip in the decimal. A simple arithmetic mean would give 90 mm.
+
+Q 140 | wre | Hydrology
+Identify standard non-recording raingauge among the following raingauge used for measuring rainfall which was prescribed by IMD
+(1) Symons raingauge
+(2) Floating type with siphon arrangement
+(3) Tipping bucket type
+(4) Weighing bucket type
+= 1
+~ The Symons gauge (in India the IMD standard non-recording gauge, IS 4989) collects rain in a funnel and bottle, and it is read manually with a measuring glass once a day. The float-siphon (natural syphon), tipping-bucket and weighing-bucket gauges are all recording or self-registering types. They produce a continuous record of rainfall against time.
+
+Q 141 | wre | Hydrology
+The observed annual runoff from a basin of area 100 km2 is 600 mm3 and the corresponding annual rainfall over the basin during the same year is 1500 mm. What is the runoff coefficient?
+(1) 0.45
+(2) 0.40
+(3) 0.50
+(4) 0.60
+= 2
+~ The runoff is evidently meant as a depth of 600 mm over the basin (the "mm³" is a misprint). Runoff coefficient = runoff depth/rainfall depth = 600/1500 = 0.40, regardless of the basin area. Equivalently, runoff volume = 0.6 m × 100 × 10⁶ m² = 60 × 10⁶ m³ out of 150 × 10⁶ m³ of rain. The other coefficients do not match this ratio.
+
+Q 142 | fm | Fluid Mechanics
+Laminar sublayer exits in
+(1) turbulent boundary layer region
+(2) between laminar boundary layer region and transition boundary layer region
+(3) laminar boundary layer region
+(4) transition boundary layer region
+= 1
+~ Within a turbulent boundary layer, the turbulence is damped right next to a smooth wall. This leaves a very thin layer where viscous shear dominates and the velocity varies linearly, called the laminar (viscous) sublayer. It exists only in the turbulent region, so (1) is correct. A laminar boundary layer is entirely laminar and has no separate sublayer, and the transition zone is not where it is defined.
+
+Q 143 | fm | Fluid Mechanics
+A control volume refers to
+(1) a reversible process only
+(2) a specified mass
+(3) a fixed region in space
+(4) a closed system
+= 3
+~ A control volume is a chosen region in space, bounded by a control surface, through which fluid can flow in and out. It is the basis of the Eulerian approach used in the continuity, momentum and energy equations. A fixed quantity of mass is a system, or control mass, which is the closed-system view. "Reversible process" has nothing to do with the definition.
+
+Q 144 | fm | Fluid Mechanics
+Navier-Stokes equation is useful in the analysis of
+(1) viscous flow
+(2) both non-viscous and turbulent flows
+(3) non viscous flows
+(4) turbulent flows
+= 1
+~ The Navier–Stokes equations are momentum equations for a viscous (Newtonian) fluid, including pressure, gravity, inertia and viscous terms. Dropping the viscous terms gives Euler's equation for non-viscous flow, so (3) is wrong. Turbulent flow is a viscous flow and is analysed through time-averaged (Reynolds) forms. The general answer is viscous flow.
+
+Q 145 | sur | Surveying
+The whole circle bearing of the lines of a closed traverse are given below:
+Line AB: 78°40′20″, BC: 152°31′40″, CD: 251°18′40″, DA: 3°44′15″
+Find the included angles of the traverse:
+(1) 78°40′20″, 152°31′40″, 251°18′40″ and 3°44′15″
+(2) 105°03′55″, 106°08′40″, 91°13′10″ and 67°34′25″
+(3) 105°03′55″, 106°08′40″, 61°13′10″ and 67°34′25″
+(4) 105°03′55″, 106°08′40″, 81°13′10″ and 67°34′25″
+= 4
+~ Interior angle = back bearing of the previous line − fore bearing of the next line. A = (3°44′15″ + 180°) − 78°40′20″ = 105°03′55″. B = 258°40′20″ − 152°31′40″ = 106°08′40″. C = 332°31′40″ − 251°18′40″ = 81°13′00″. D = 71°18′40″ − 3°44′15″ = 67°34′25″. The sum is 360°, as required for (n − 2) × 180°. Option (4) matches except for a 10″ slip at C, and option (1) merely repeats the bearings.
+
+Q 146 | wre | Hydrology
+Which of the following formations doesn't contain any groundwater?
+(1) Aquifer
+(2) Aquitard
+(3) Aquifuge
+(4) Aquiclude
+= 3
+~ An aquifuge, such as massive unfractured granite, neither holds nor transmits water. An aquifer stores and readily yields water. An aquiclude, such as clay, holds water but cannot transmit it in useful amounts. An aquitard holds water and leaks it slowly. Only the aquifuge contains no groundwater. Groundwater can only be stored where there are interconnected pores or fractures.
+
+Q 147 | wre | Hydrology
+Darcy's law for groundwater movement states that the velocity is proportional to
+(1) the reciprocal of the hydraulic gradient
+(2) the square of the hydraulic gradient
+(3) the logarithm of hydraulic gradient
+(4) the hydraulic gradient
+= 4
+~ Darcy's law, V = K·i, says the (discharge) velocity through a porous medium is directly proportional to the hydraulic gradient i, with the hydraulic conductivity K as the constant. The law is linear and holds for laminar flow, roughly Re < 1–10. It does not involve the square, reciprocal or logarithm of the gradient.
+
+Q 148 | wre | Hydrology
+Flow duration curve is the graph drawn between
+(1) the accumulated discharge and time
+(2) the discharge and the percent of the time such discharge is equaled or exceeded
+(3) cumulative volume of flow and time
+(4) the discharge in the stream and time
+= 2
+~ A flow-duration curve plots stream discharge against the percentage of time that flow is equalled or exceeded. It is made by ranking the recorded flows. It shows dependable flow, for example Q₉₀ for hydropower. Cumulative volume against time is the mass curve, used for reservoir sizing, and discharge against time is the hydrograph.
+
+Q 149 | wre | Hydrology
+Isohyets are defined as
+(1) line joining points of equal relative humidity
+(2) line joining points of equal amount rainfall
+(3) line joining points of equal rainfall intensity
+(4) line joining points of equal storm duration
+= 2
+~ An isohyet is a contour line joining points of equal rainfall depth over a given period. The isohyetal method uses these lines to find the average rainfall over a basin. Lines of equal humidity or storm duration are not called isohyets. The term refers to total rainfall amount, not intensity.
+
+Q 150 | wre | Hydrology
+The basic principles of unit hydrograph are based on
+(1) linearity and time variance
+(2) linearity and time invariance
+(3) non linear time variance and linearity
+(4) non-linearity and time invariance
+= 2
+~ Unit hydrograph theory treats the catchment as a linear, time-invariant system. Linearity means ordinates scale with the excess rainfall and responses superpose. Time invariance means the same storm always gives the same response, whenever it occurs. Options with time variance or non-linearity contradict these assumptions. These two assumptions allow S-curves and unit hydrographs of other durations to be derived.
