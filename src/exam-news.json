@@ -1,7 +1,15 @@
 {
   "about": "Daily exam news for the start-page pill and the 'Latest exam news' list on /exam-notifications.html. Not site updates. Refreshed every morning (scheduled task, Anil 17 Nov 2026). Newest first is not required; the build sorts by date. Fields: date (YYYY-MM-DD the news came out), tag (Notification, Admit card, Exam date, Result, Answer key, Last date, Correction window, Notice), short (pill text, under about 80 characters), text (one or two sentences for the list), url (the board's own website), via (news source used, if not the board's site), exam (site exam id, optional, for a Practise link).",
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "items": [
+    {
+      "date": "2026-12-10",
+      "tag": "Notification",
+      "short": "UP Police Constable: 2,954 posts notified; apply online 11 Dec – 10 Jan",
+      "text": "UPPRPB has notified 2,954 constable posts: 2,060 in the Civil Police and 894 in the Special Security Force (men only). Online applications and fee payment run from 11 December 2026 to 10 January 2027; the written test has 150 questions for 300 marks.",
+      "url": "https://uppbpb.gov.in/",
+      "via": "KollegeApply"
+    },
     {
       "date": "2026-12-09",
       "tag": "Admit card",
@@ -10,6 +18,15 @@
       "url": "https://ctet.nic.in/",
       "via": "Careers360",
       "exam": "ctet"
+    },
+    {
+      "date": "2026-12-09",
+      "tag": "Exam date",
+      "short": "UPSC EPFO APFC 2026: test on 20 Dec, 11.30 am–1.30 pm; time table out",
+      "text": "UPSC has issued the time table for the recruitment test for Assistant Provident Fund Commissioner (EPFO). The test is on Sunday, 20 December 2026, from 11.30 am to 1.30 pm; e-admit cards are expected about a week before the test.",
+      "url": "https://upsc.gov.in/",
+      "via": "Career Power",
+      "exam": "upsc-epfo"
     },
     {
       "date": "2026-12-09",
@@ -23,9 +40,33 @@
     {
       "date": "2026-12-09",
       "tag": "Answer key",
+      "short": "SSC JE (Telecom) 2026 Paper-I: tentative key out; objections till 11 Dec",
+      "text": "SSC has published the tentative answer key and response sheets for the Junior Engineer (Telecommunication) Paper-I held on 30 November and 1 December. Objections can be raised online through the candidate login until 11 December, at ₹50 per question.",
+      "url": "https://ssc.gov.in/",
+      "via": "FreeJobAlert"
+    },
+    {
+      "date": "2026-12-09",
+      "tag": "Admit card",
+      "short": "J&K Police Constable (Executive): admit cards out; OMR test on 13 Dec",
+      "text": "JKSSB has opened admit card downloads for the Constable (Executive) written test under Advertisement 12 of 2025 (1,815 posts). The OMR-based test is on 13 December; log in at jkssb.nic.in using the OTP sent to your registered mobile and e-mail.",
+      "url": "https://jkssb.nic.in/",
+      "via": "Business Standard"
+    },
+    {
+      "date": "2026-12-09",
+      "tag": "Answer key",
       "short": "OPSC AEE (Civil): objections to questions and answers open till 21 Dec",
       "text": "OPSC has invited objections and suggestions on the questions and answers of the Assistant Executive Engineer (Civil) exam, Advt. No. 07 of 2026-27. The online link stays open until 12 noon on 21 December.",
       "url": "https://www.opsc.gov.in/"
+    },
+    {
+      "date": "2026-12-09",
+      "tag": "Last date",
+      "short": "Meghalaya PSC Advt 01/2026-27 (20 posts): apply by 12 Dec; ARO date extended",
+      "text": "Applications for the 20 posts under Meghalaya PSC Advertisement 01/2026-27 (Assistant Engineer, Assistant Research Officer, coaches and journalists) close on 12 December. A notice of 9 December extends the last date for Assistant Research Officer to 12 January 2027.",
+      "url": "https://mpsc.meghalaya.gov.in/",
+      "via": "KollegeApply"
     },
     {
       "date": "2026-12-08",
@@ -90,6 +131,15 @@
     },
     {
       "date": "2026-12-07",
+      "tag": "Admit card",
+      "short": "TGPSC AEE (Electrical), R&B: hall tickets out for the 13 Dec CBT",
+      "text": "TGPSC has released hall tickets for the Assistant Executive Engineer (Electrical) computer-based test in the Roads and Buildings Department. The test is on 13 December in forenoon and afternoon sessions, and the ticket can be downloaded until 12 December.",
+      "url": "https://websitenew.tgpsc.gov.in/",
+      "via": "Adda247",
+      "exam": "tgpsc-aee"
+    },
+    {
+      "date": "2026-12-07",
       "tag": "Result",
       "short": "Kerala PSC: ranked lists out for Driver Gr II (LDV) and Junior PHN Gr II",
       "text": "Kerala PSC uploaded new ranked lists on 7 December, among them Driver Gr II (LDV) / Driver-cum-Office Attendant (LDV), Cat. Nos. 621 and 622/2024 (Thiruvananthapuram), and Junior Public Health Nurse Gr II, Cat. No. 520/2024 (Kollam). See the Ranked Lists section of the commission's website.",
@@ -119,6 +169,15 @@
       "text": "Online applications for the January 2027 session of TG TET close on 10 Dec. The computer-based test is scheduled from 3 to 15 Jan 2027; the hall ticket date is yet to be announced.",
       "url": "https://tgtet.aptonline.in/",
       "exam": "tg-tet"
+    },
+    {
+      "date": "2026-12-05",
+      "tag": "Exam date",
+      "short": "AP DSC 2026: CBT now starts 26 Dec instead of 20 Dec; full schedule awaited",
+      "text": "The AP DSC (APTRT-2026) convenor has moved the start of the computer-based tests for the 2,721 teacher posts from 20 to 26 December 2026. The subject-wise timetable and the hall ticket date will be announced separately.",
+      "url": "https://tet2dsc.apcfss.in/",
+      "via": "FreeJobAlert",
+      "exam": "ap-dsc"
     },
     {
       "date": "2026-12-05",
@@ -595,15 +654,6 @@
       "url": "https://upsc.gov.in/",
       "via": "Business Today",
       "exam": "upsc-cse"
-    },
-    {
-      "date": "2026-11-10",
-      "tag": "Notification",
-      "short": "APPSC Group-II 2026: detailed notification out, apply online now",
-      "text": "APPSC has published the detailed notification for Group-II Services (Notification No. 37/2026) and opened online applications. Reports put the screening test on 21 February 2027; check the notification for the posts and the last date.",
-      "url": "https://portal-psc.ap.gov.in/Default.aspx",
-      "via": "Deccan Chronicle",
-      "exam": "appsc-group-2"
     }
   ]
 }
