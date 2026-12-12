@@ -1,7 +1,56 @@
 {
   "about": "Daily exam news for the start-page pill and the 'Latest exam news' list on /exam-notifications.html. Not site updates. Refreshed every morning (scheduled task, Anil 17 Nov 2026). Newest first is not required; the build sorts by date. Fields: date (YYYY-MM-DD the news came out), tag (Notification, Admit card, Exam date, Result, Answer key, Last date, Correction window, Notice), short (pill text, under about 80 characters), text (one or two sentences for the list), url (the board's own website), via (news source used, if not the board's site), exam (site exam id, optional, for a Practise link).",
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "items": [
+    {
+      "date": "2026-12-12",
+      "tag": "Admit card",
+      "short": "TS Police Constable 2026: hall tickets out; written test on 20 Dec, 10 am–1 pm",
+      "text": "TGPRB opened hall-ticket downloads for the constable (civil and equivalent posts) preliminary written test at 8 am on 12 December; the link stays open till midnight on 19 December. About 3.89 lakh candidates take the test on Sunday, 20 December, at nearly 920 centres, and a passport photo must be pasted on the hall ticket.",
+      "url": "https://www.tgprb.in/",
+      "exam": "ts-police-constable"
+    },
+    {
+      "date": "2026-12-12",
+      "tag": "Last date",
+      "short": "UPSC NDA & NA (I) and CDS (I) 2027: last date to apply is 22 Dec, 6 pm",
+      "text": "Only ten days remain to apply online for UPSC's NDA & NA Exam (I) 2027 and CDS Exam (I) 2027. The window closes at 6 pm on 22 December, and both written exams are on 11 April 2027.",
+      "url": "https://upsc.gov.in/",
+      "exam": "upsc-cds"
+    },
+    {
+      "date": "2026-12-11",
+      "tag": "Result",
+      "short": "IBPS RRB PO (Officer Scale-I) 2026: prelims result out; mains next",
+      "text": "IBPS declared the result of the Officer Scale-I preliminary exam under CRP RRBs-XV (held in November) on 11 December. Log in with your registration number and password on the IBPS site to see whether you have qualified for the mains.",
+      "url": "https://www.ibps.in/",
+      "via": "Careers360",
+      "exam": "ibps-rrb"
+    },
+    {
+      "date": "2026-12-11",
+      "tag": "Admit card",
+      "short": "UPSC EPFO APFC 2026: e-admit cards out for the 20 Dec test",
+      "text": "UPSC has issued e-admit cards for the Assistant Provident Fund Commissioner recruitment test, which is on 20 December from 11.30 am to 1.30 pm. Download yours from upsconline; if your photo on it is unclear, bring two passport photos and an original photo ID.",
+      "url": "https://upsc.gov.in/",
+      "via": "Physics Wallah",
+      "exam": "upsc-epfo"
+    },
+    {
+      "date": "2026-12-11",
+      "tag": "Result",
+      "short": "Kerala PSC: ranked lists for Driver Gr II (HDV), Ayah and more out",
+      "text": "Kerala PSC uploaded new ranked lists on 11 December, among them Driver Gr II (HDV) / Driver-cum-Office Attendant for Ernakulam, Tracer in Soil Survey (Thrissur), Ayah (Alappuzha) and special-recruitment Last Grade Servants lists for Wayanad and Kollam. Shortlists for Stenographer / Confidential Assistant (Cat. 434/2024) and Women Civil Excise Officer (Kottayam) also came out.",
+      "url": "https://www.keralapsc.gov.in/"
+    },
+    {
+      "date": "2026-12-11",
+      "tag": "Last date",
+      "short": "Meghalaya PSC: Junior Athletic and Archery Coach deadline extended to 26 Dec",
+      "text": "A notice of 11 December extends the last date to apply for Junior Athletic Coach and Junior Archery Coach (post codes 03 and 04 of Advt 01/2026-27) to 26 December 2026. Applications are made online through the state's recruitment portal.",
+      "url": "https://mpsc.meghalaya.gov.in/",
+      "exam": "meghalaya-psc"
+    },
     {
       "date": "2026-12-10",
       "tag": "Notification",
@@ -645,15 +694,6 @@
       "url": "https://ssc.gov.in/",
       "via": "CareerIndia",
       "exam": "ssc-gd"
-    },
-    {
-      "date": "2026-11-11",
-      "tag": "Last date",
-      "short": "UPSC CSE 2026 Mains qualifiers: fill the DAF-II by 25 Nov (6 PM)",
-      "text": "Candidates who cleared the Civil Services (Main) Examination 2026 must complete the Detailed Application Form-II on the UPSC online portal; the window runs from 11 November to 25 November, 6 PM. It must be submitted even if no details have changed.",
-      "url": "https://upsc.gov.in/",
-      "via": "Business Today",
-      "exam": "upsc-cse"
     }
   ]
 }
