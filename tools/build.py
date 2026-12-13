@@ -11605,7 +11605,7 @@ MOCK_PACKS = {
                                  '100 marks, 1 hour 45 minutes. Haryana GK and current affairs (December 2025 onwards) are checked against official and news sources.',
                                  'In the real exam there is no penalty for a wrong answer, but a question left blank costs one mark unless you fill the fifth circle '
                                  '("not attempted"). Your score, accuracy and topic-wise analysis come after each mock.'],
-                          mocks=[dict(id=f'bk-hdmk-{i}', name=f'Mock {i}', qn=100, mins=105, live=(i <= 1),   # Mock 1 on 10 Dec 2026
+                          mocks=[dict(id=f'bk-hdmk-{i}', name=f'Mock {i}', qn=100, mins=105, live=(i <= 2),   # Mock 1 on 10 Dec 2026, Mock 2 on 13 Dec 2026
                                       parts=[('har', 'Haryana GK', ['har']), ('ga', 'General Awareness', ['ga']), ('sci', 'General Science', ['sci']),
                                              ('mat', 'Maths', ['mat']), ('rea', 'Reasoning', ['rea']), ('hin', 'Hindi', ['hin']), ('eng', 'English', ['eng'])]) for i in range(1, 11)]),
   # Anil, 10 Dec 2026: Rajasthan CET Graduation Level mock series. Writers + independent checkers; private source /home/claude/rcm. Sealed files: src/rajasthan-cet-mocks/.

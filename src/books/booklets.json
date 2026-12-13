@@ -1171,6 +1171,24 @@
    "pages": 60
   }
  },
+ "haryana-cet-group-d": {
+  "hdmk1": {
+   "bytes": 439601,
+   "file": "haryana-cet-group-d-hdmk1-52e0e93916.bin",
+   "key": "bk-haryana-cet-group-d-hdmk1",
+   "mock": "bk-hdmk-1",
+   "name": "LearnWithAnil-Kurukshetra-CET-Group-D-Mock-1-Mock-Test.pdf",
+   "pages": 16
+  },
+  "hdmk2": {
+   "bytes": 961018,
+   "file": "haryana-cet-group-d-hdmk2-acdeba9244.bin",
+   "key": "bk-haryana-cet-group-d-hdmk2",
+   "mock": "bk-hdmk-2",
+   "name": "LearnWithAnil-Kurukshetra-CET-Group-D-Mock-2-Mock-Test.pdf",
+   "pages": 35
+  }
+ },
  "ibps-rrb": {
   "ibpsrrb1": {
    "bytes": 408993,
