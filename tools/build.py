@@ -27,11 +27,12 @@ URGENT_STYLE = ('background:rgba(37,211,102,.08);border:1px solid rgba(37,211,10
 
 
 def urgent_note(item, tag='p'):
-    """'Not uploaded yet. If you need it urgently, message Anil on WhatsApp and it will be uploaded within a week.'"""
+    """'Not uploaded yet. If you need it urgently, message the Learn with Anil team on WhatsApp and it will be uploaded within a week.'
+    Anil, 13 Dec 2026: the note names the Learn with Anil team, not Anil."""
     import urllib.parse
-    wa = f'https://wa.me/{WHATSAPP}?text=' + urllib.parse.quote(f'Hi Anil sir, I urgently need {item} on Learn with Anil. Please upload within a week.')
+    wa = f'https://wa.me/{WHATSAPP}?text=' + urllib.parse.quote(f'Hi Learn with Anil team, I urgently need {item} on Learn with Anil. Please upload within a week.')
     return (f'<{tag} class="urgent-note" style="{URGENT_STYLE}"><b>Not uploaded yet.</b> If you need it urgently, '
-            f'<a href="{wa.replace("&", "&amp;")}" target="_blank" rel="noopener" style="font-weight:700">message Anil on WhatsApp</a> '
+            f'<a href="{wa.replace("&", "&amp;")}" target="_blank" rel="noopener" style="font-weight:700">message the Learn with Anil team on WhatsApp</a> '
             f'and it will be uploaded within a week.</{tag}>')
 
 
