@@ -529,6 +529,7 @@ async def main():
         if 'Mission Khaki Mains' not in _t or '?mock=bk-mkm-1-p4' not in _t or '?mock=mk-si-11' not in _t or 'id="mains-tests"' not in _t: errors.append('ts-police-si/mock-test.html: should show Mission Khaki Mains Test 1 Paper IV and the 11 Prelims mocks')
         if not any(f.startswith('bk-mkm-1-p4-') and f.endswith('.bin') for f in os.listdir(os.path.join(SITE, 'ts-police-si', 'mk'))): errors.append('ts-police-si/mk: sealed bk-mkm-1-p4 missing')
         if '?mock=bk-mkm-2-p4' not in _t or not any(f.startswith('bk-mkm-2-p4-') and f.endswith('.bin') for f in os.listdir(os.path.join(SITE, 'ts-police-si', 'mk'))): errors.append('ts-police-si: Mission Khaki Mains Test 2 Paper IV (bk-mkm-2-p4) should be live with its sealed file')
+        if '?mock=bk-mkm-2-p3' not in _t or not any(f.startswith('bk-mkm-2-p3-') and f.endswith('.bin') for f in os.listdir(os.path.join(SITE, 'ts-police-si', 'mk'))): errors.append('ts-police-si: Mission Khaki Mains Test 2 Paper III (bk-mkm-2-p3) should be live with its sealed file')
         _h = open(os.path.join(SITE, 'ts-police-si', 'index.html'), encoding='utf-8').read()
         if 'etile-dual' not in _h or '/ts-police-si/mocks/#mains-tests' not in _h: errors.append('ts-police-si home: the Mock tests tile should have Prelims and Mains parts')
         g1m = open(os.path.join(SITE, 'appsc-group-1', 'mock-test.html'), encoding='utf-8').read()   # Gandiva Group-I (APPSC Group-I Screening Test), live since 22 Nov 2026

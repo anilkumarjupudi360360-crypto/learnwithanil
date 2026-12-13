@@ -100,6 +100,8 @@ MOCK_NOTE_ID = {   # single mocks built differently from the rest of their serie
     # Mission Khaki Mains Test 2 Paper IV (13 Dec 2026): models from the newest TGPRB papers
     'bk-mkm-2-p4': 'New questions written by Learn with Anil, each modelled on a real TGPRB/TSLPRB question (SI Prelims 2026 and 2022 first, then the '
                    'Constable Final Written Exams; the explanation names that previous question)',
+    'bk-mkm-2-p3': 'New questions written by Learn with Anil, each modelled on a real TGPRB/TSLPRB question (SI Prelims 2026 and 2022 first, then the '
+                   'SI Final Written Exam 2023 Paper III; the explanation names that previous question)',
     # Bahubali Prelims Mock 9 (2 Dec 2026): Indian Society is real TGPSC questions too
     'bk-g2mk-9': 'History, Geography, Indian Society and Mental Ability are real questions from APPSC\'s other papers, TGPSC papers and the police exams '
                  'with the official answers; Current Affairs are new questions written by Learn with Anil',
