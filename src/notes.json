@@ -1630,5 +1630,48 @@
   "title": "General Awareness Made Easy for RRB NTPC",
   "title_en": "General Awareness Made Easy for RRB NTPC",
   "vol": null
+ },
+ {
+  "badge": "APPSC ASO",
+  "buy": "",
+  "chapters": [
+   "Economic Concepts",
+   "International Economics",
+   "Indian Economy",
+   "Financial Accounting",
+   "Basics of Computers",
+   "Introduction to Statistics: Data, Sampling, Probability & Diagrams",
+   "Measures of Central Tendency",
+   "Dispersion, Skewness & the Normal Distribution",
+   "Correlation",
+   "Time Series & Index Numbers"
+  ],
+  "chapters_label": "10 chapters, one per syllabus unit · 48 lessons · all 297 APPSC ASO Paper II questions of 2025 and 2022 with APPSC's final-key answers · 136 practice questions",
+  "cover": "notes-aso2-en-cover.jpg",
+  "exams": [
+   "appsc-aso"
+  ],
+  "free": "/LearnWithAnil-APPSC-ASO-Paper-2-Made-Easy-Free-Sample.pdf",
+  "id": "aso2-en",
+  "lang": "en",
+  "medium": "English Medium",
+  "medium_en": "English Medium",
+  "pages": 144,
+  "price": 45,
+  "product": "APPSC ASO Paper II Made Easy – Economics, Accounting, Computers & Statistics, 2026-27 (English Medium)",
+  "product_en": "APPSC ASO Paper II Made Easy – Economics, Accounting, Computers & Statistics, 2026-27 (English Medium)",
+  "pyqs": 297,
+  "samples": [
+   "notes-aso2-en-p1.jpg",
+   "notes-aso2-en-p2.jpg"
+  ],
+  "series": "APPSC Assistant Statistical Officer · Paper II (Subject)",
+  "subject": "Economics, Accounting, Computers & Statistics",
+  "subject_label": "Economics, Accounting, Computers & Statistics (Paper II)",
+  "subtitle": "All 10 units of the ASO Paper II syllabus told in plain English, from demand, money and banking, the Indian economy and financial accounting to number systems, Excel, sampling, averages, dispersion, correlation, time series and index numbers, with a worked example for every formula, a memory trick per lesson, every one of APPSC's 297 questions of the 2025 and 2022 Paper II solved inside the lessons with the final-key answer, and 136 practice questions",
+  "syllabus": "APPSC Assistant Statistical Officer (A.P. Economics & Statistical Subordinate Service) · Paper II Subject, 150 questions, 150 marks, 150 minutes",
+  "title": "APPSC ASO Paper II Made Easy: Economics, Accounting, Computers & Statistics",
+  "title_en": "APPSC ASO Paper II Made Easy: Economics, Accounting, Computers & Statistics",
+  "vol": null
  }
 ]

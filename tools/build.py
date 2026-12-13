@@ -4972,6 +4972,18 @@ def exam_confs():
       dict(id='appsc-aso', dir='appsc-assistant-statistical-officer', src='appsc-aso', key='ap-aso', name='APPSC Assistant Statistical Officer (ASO)',
            short='APPSC ASO', seo='APPSC ASO', slugp='appsc-aso', papers=ASO_PAPERS, subjects=ASO_SUBJECTS, faq=FAQ_ASO,
            board='APPSC', l2=L2_TE, pb='/appsc-assistant-statistical-officer/', keyname="APPSC's final key", keyshort="APPSC's final keys", bits=True,
+           notes_title='Study material for APPSC Assistant Statistical Officer',   # Anil, 13 Dec 2026: "develop this material...and upload in website" (book aso2-en)
+           notes_seo=('APPSC ASO Paper II Book – Economics, Accounting, Computers & Statistics Made Easy with 297 APPSC Questions Solved (Free Sample PDF) | Learn with Anil',
+                      "APPSC Assistant Statistical Officer Paper II Made Easy by Jupudi Anil Kumar: all 10 units of the Paper II syllabus (economics, financial accounting, basics of computers "
+                      "and statistics) in plain English, a worked example for every formula, every one of APPSC's 297 questions of the 2025 and 2022 Paper II solved from the final keys "
+                      "and 136 practice questions. Free sample chapter."),
+           notes_lede=("Paper II (Subject) decides the ASO merit list, and half of it is statistics. This book by Jupudi Anil Kumar follows APPSC's ten syllabus units, one chapter each: "
+                       "economic concepts, international economics, the Indian economy, financial accounting, basics of computers, and in statistics the collection and presentation of data, "
+                       "central tendency, dispersion and skewness, correlation, and time series and index numbers. Every lesson starts from daily life, gives one table of facts or formulas "
+                       "with a worked example and a memory trick, and then solves APPSC's own questions: all 297 questions of the 2025 and 2022 Paper II with the final-key answer and a short reason, "
+                       "followed by 136 practice questions."),
+           notes_line="Paper II Made Easy book: all 10 syllabus units in plain English, all 297 APPSC ASO Paper II questions solved inside the lessons, 136 practice questions.",
+           notes_tile="1 Learn with Anil book: Paper II Made Easy (economics, accounting, computers and statistics), with all 297 APPSC questions solved and 136 practice questions.",
            te_name='ఏపీపీఎస్సీ అసిస్టెంట్ స్టాటిస్టికల్ ఆఫీసర్ (ASO)', te_paper='రాత పరీక్ష', subj_te=ASO_SUBJ_TE,
            title=f'APPSC ASO Previous Question Papers with Answers – Assistant Statistical Officer {aso_years()} Paper 2 Statistics & Economics | Learn with Anil',
            h1='APPSC Assistant Statistical Officer (ASO) previous question papers <em>with answers.</em>',
@@ -7743,6 +7755,11 @@ def FAQ_ASO(total, npapers):
        'In Notification 12/2024 the age limit was 18 to 42 years (with the usual relaxations) and the pay scale ₹37,640 – ₹1,15,500.'),
       ('Which questions are left out?',
        'Questions that APPSC ignored for all candidates are left out (' + ' and '.join(left) + ').'),
+      ('Is there a book for APPSC ASO Paper II?',   # book aso2-en, 13 Dec 2026
+       'Yes: <a href="/study-material/appsc-aso-paper-2-economics-accounting-computers-statistics-book.html">APPSC ASO Paper II Made Easy</a> by Jupudi Anil Kumar '
+       '(144 pages, English): one chapter for each of the 10 units of the Paper II syllabus (economics, financial accounting, basics of computers and statistics), told in plain English '
+       'with a worked example for every formula, and every one of APPSC\'s 297 questions of the 2025 and 2022 Paper II solved inside the lessons from the final keys, plus 136 practice questions. '
+       'A free sample chapter (measures of central tendency) is on the Study Material tab, and the full book is included in the ₹149 All-in-One Pass.'),
     ]
 
 def FAQ_DSC(total, npapers):
