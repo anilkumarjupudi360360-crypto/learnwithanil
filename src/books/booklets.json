@@ -292,6 +292,22 @@
    "mock": "bk-appcmk-5",
    "name": "LearnWithAnil-Mission-Khaki-AP-Constable-Mock-5-Mock-Test.pdf",
    "pages": 56
+  },
+  "appcmk6": {
+   "bytes": 1598833,
+   "file": "ap-police-constable-appcmk6-4c7c0a281a.bin",
+   "key": "bk-ap-police-constable-appcmk6",
+   "mock": "bk-appcmk-6",
+   "name": "LearnWithAnil-Mission-Khaki-AP-Constable-Mock-6-Mock-Test.pdf",
+   "pages": 76
+  },
+  "appcmk7": {
+   "bytes": 1637543,
+   "file": "ap-police-constable-appcmk7-652494b22c.bin",
+   "key": "bk-ap-police-constable-appcmk7",
+   "mock": "bk-appcmk-7",
+   "name": "LearnWithAnil-Mission-Khaki-AP-Constable-Mock-7-Mock-Test.pdf",
+   "pages": 80
   }
  },
  "ap-police-si": {

@@ -10973,14 +10973,15 @@ MOCK_PACKS = {
                                'Each section can also be taken on its own as a sectional test.',
                        about=['Built on real police exam questions: Telangana Police (TSLPRB) Constable papers with their official final keys and '
                               'Learn with Anil\'s own Mission Khaki mock questions, plus new questions on Andhra Pradesh geography, economy and '
-                              'schemes. Each real question\'s explanation says which paper it came from. Nothing Telangana-specific is asked.',
+                              'schemes. Each real question\'s explanation says which paper it came from. Nothing Telangana-specific is asked. '
+                              'Mocks 6 and 7 are all-new questions written for this series in SLPRB\'s pattern and subject weightage.',
                               'Each mock: English 30 (in English only, as in the real exam), Arithmetic 23, Reasoning & Mental Ability 22, General '
                               'Science 30, Indian History 20, Andhra Pradesh 15, Geography 10, Indian Polity 15, Indian Economy 10 and Current '
                               'Affairs 25 (2025–26), as in SLPRB\'s 2023 Constable Preliminary Written Test, at Intermediate level.',
                               'Every other question is in English and Telugu, with a 100–200-word explanation in both. Your score, accuracy and '
                               'topic-wise analysis come after each mock. Mock 1 is free: register once and take it. Writing the SI exam too? '
                               'Mission Khaki AP (SI) is in the same All-in-One Pass.'],
-                       mocks=[dict(id=f'bk-appcmk-{i}', name=f'Mock {i}', qn=200, mins=180, live=(i <= 5), free=(i == 1),   # Mock 1 on 22 Nov 2026; Mock 2 (PYQ-based: AP PC 2023 / TS PC questions) on 23 Nov 2026; Mock 3 (PYQ-based) on 3 Dec 2026
+                       mocks=[dict(id=f'bk-appcmk-{i}', name=f'Mock {i}', qn=200, mins=180, live=(i <= 7), free=(i == 1),   # Mocks 6-7 all-new questions (13 Dec 2026); Mock 1 on 22 Nov 2026; Mock 2 (PYQ-based: AP PC 2023 / TS PC questions) on 23 Nov 2026; Mock 3 (PYQ-based) on 3 Dec 2026
                                    parts=[('eng', 'English', ['eng']), ('ari', 'Arithmetic', ['ari']), ('rea', 'Reasoning', ['rea']),
                                           ('gs', 'General Studies', ['sci', 'ih', 'ap', 'geo', 'pol', 'eco', 'cur'])]) for i in range(1, 11)]),
   # Anil, 8 Nov 2026: EO Grade-III test series from the site's own previous questions (tools/eo_mocks.py), full-length and sectional.
