@@ -249,7 +249,7 @@ def course_pages(B, code):
                                (f'Q{L[i + 1]["qno"]}', apage(L[i + 1]), short(L[i + 1]['text'], 70)) if i + 1 < len(L) else None)
             sibbox = (f'<section class="osec"><h2>The other part{"s" if len(sib) > 1 else ""} of Q{num}</h2><ol class="qrows">'
                       + ''.join(card(x, man, parts=parts) for x in sib) + '</ol></section>' if sib else '')
-            who = D.author_box('/upsc-prelims/about/', acan, q['text']) if q['id'] in free else ''
+            who = D.author_box('/about.html', acan, q['text']) if q['id'] in free else ''
             body = CSS + wrap(p, qbox + abox + who + nav + sibbox + ('' if q['id'] in free and not allfree else buy)) + ('' if q['id'] in free else js)   # no unlock script on free answers
             title = f'{short(q["text"].replace(chr(10), " "), 70)} – {C["seo"]} {y} {pl_} Q{q["qno"]} Model Answer | Learn with Anil'
             desc = short(f'{C["seo"]} {y} {pl_} Q{q["qno"]}: {q["text"].replace(chr(10), " ")} Model answer with key words, points and diagrams by Learn with Anil.', 300)

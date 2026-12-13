@@ -315,8 +315,11 @@ async def main():
         for sub in ('ts-police-si', 'ts-police-constable', 'appsc-group-2', 'appsc-group-1', 'upsc-capf', 'upsc-cds', 'upsc-ese', 'upsc-nda', 'upsc-epfo', 'ssc-cgl', 'ssc-mts', 'ssc-chsl', 'rrb-ntpc', 'ssc-gd-constable', 'tnpsc-group-4', 'karnataka-fda-sda', 'karnataka-gpstr', 'karnataka-cst', 'karnataka-police-si', 'karnataka-police-constable', 'kpsc-kas', 'mpsc-group-c', 'gsssb-cce', 'upsssc-inter-level', 'ugc-net', 'uppsc-ro-aro', 'ukpsc-lower-pcs', 'cg-vyapam-group-2', 'opsc-aso', 'osssc-lab-technician', 'olm', 'wbpsc-ido', 'dsssb', 'jkssb-je-civil', 'meghalaya-psc', 'tgpsc-hmwssb-manager', 'tgpsc-group-1', 'tgpsc-group-2', 'appsc-amvi', 'tgpsc-amvi', 'appsc-endowment-officer', 'appsc-analyst-grade-2', 'appsc-assistant-environmental-engineer', 'appsc-assistant-executive-engineer', 'appsc-assistant-statistical-officer', 'appsc-forest-range-officer', 'ap-police-si', 'ap-police-constable', 'rpf-si', 'rpf-constable', 'ap-dsc', 'tg-tet', 'appsc-hostel-welfare-officer', 'appsc-supervisor', 'appsc-forest-section-officer', 'appsc-forest-beat-officer'):
             for rel in (f'{sub}/pyqs.html', f'{sub}/mock-test.html', f'{sub}/sectional-tests.html'):
                 if not os.path.isfile(os.path.join(SITE, rel)): errors.append(f'missing {rel}'); continue
-                if f'/{rel}</loc>' not in smx: errors.append(f'{rel} not in sitemap')
                 body = open(os.path.join(SITE, rel), encoding='utf-8').read()
+                if rel.endswith('sectional-tests.html'):   # SEO roadmap, 13 Dec 2026: Google skips the sectional lists; they leave the sitemap
+                    if f'/{rel}</loc>' in smx: errors.append(f'{rel} still in sitemap')
+                    if '<meta name="googlebot" content="noindex,follow">' not in body: errors.append(f'{rel}: no googlebot noindex')
+                elif f'/{rel}</loc>' not in smx: errors.append(f'{rel} not in sitemap')
                 if 'Payments open soon' in body or 'stays free' in body or 'Read with answers (free)' in body or 'download>PDF' in body:
                     errors.append(f'{rel}: says something is free or offers a free PDF')
                 if '<h2>Plans</h2>' not in body or 'All-in-One Pass' not in body: errors.append(f'{rel}: no plans table')
@@ -846,6 +849,13 @@ async def main():
         qp = os.path.join(SITE, 'upsc-capf', 'q', 'c2026a-3.html')
         if '<meta name="googlebot" content="noindex,follow">' not in open(qp, encoding='utf-8').read(): errors.append('question pages: no googlebot noindex')
         if re.search(r'<loc>[^<]*/q/[^<]*</loc>', smx): errors.append('question pages are still in the sitemap')
+        # SEO roadmap (13 Dec 2026): the practice (quiz builder) views are noindex and out of the sitemap; /about.html is the crawlable About page
+        if re.search(r'<loc>[^<]*/practice/</loc>', smx): errors.append('practice views are still in the sitemap')
+        if 'noindex' not in open(os.path.join(SITE, 'appsc-group-2', 'practice', 'index.html'), encoding='utf-8').read(): errors.append('practice view: no noindex')
+        if '/about.html</loc>' not in smx: errors.append('about.html not in sitemap')
+        ab_ = open(os.path.join(SITE, 'about.html'), encoding='utf-8').read()
+        if '<h1>' not in ab_ or 'Mains answer copies evaluated' not in ab_ or '"ProfilePage"' not in ab_: errors.append('about.html: heading, facts or ProfilePage data missing')
+        if 'href="https://learnwithanil.in/about.html"' not in open(os.path.join(SITE, 'appsc-group-2', 'about', 'index.html'), encoding='utf-8').read(): errors.append('about view: canonical is not /about.html')
         for rel in ('upsc-cse/mains-pyqs/2025-gs1-q1.html', 'appsc-group-1/mains-pyqs/2025-paper-2-q1a.html', 'upsc-cse/anthropology-pyqs/2025-paper-1-q1a.html'):
             if f'/{rel}</loc>' not in smx: errors.append(f'{rel} not in sitemap')
             h_ = open(os.path.join(SITE, rel), encoding='utf-8').read()

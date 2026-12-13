@@ -5942,7 +5942,7 @@ def main():
         home_desc = conf['desc'](total)
         if _nm: home_desc = home_desc.rstrip('. ') + f'. Plus {_nm:,} mock test questions ({_mk.get("name", "test series")}).'
         pb = conf['pb']; basedir = '/' + prefix
-        person = {"@context":"https://schema.org","@type":"Person","name":"Jupudi Anil Kumar","jobTitle":"Faculty and Mentor","telephone":"+91-94947-92739","url":SITE_URL+'/appsc-group-2/about/',"image":SITE_URL+'/anil.jpg',"sameAs":[f"https://www.instagram.com/{INSTAGRAM}/","https://www.youtube.com/@learn_with_anil06"]}
+        person = {"@context":"https://schema.org","@type":"Person","name":"Jupudi Anil Kumar","jobTitle":"Faculty and Mentor","telephone":"+91-94947-92739","url":SITE_URL+'/about.html',"image":SITE_URL+'/anil.jpg',"sameAs":[f"https://www.instagram.com/{INSTAGRAM}/","https://www.youtube.com/@learn_with_anil06"]}
         website = {"@context":"https://schema.org","@type":"WebSite","name":"Learn with Anil","alternateName":["LearnWithAnil","learnwithanil.in","Learn with Anil PYQs"],"url":SITE_URL+'/'}
         org = {"@context":"https://schema.org","@type":"Organization","name":"Learn with Anil","url":SITE_URL+'/',"logo":SITE_URL+'/icon-512.png',"alternateName":["LearnWithAnil","learnwithanil.in","Learn with Anil PYQs"],"founder":{"@type":"Person","name":"Jupudi Anil Kumar"},"sameAs":[f"https://www.instagram.com/{INSTAGRAM}/","https://t.me/learn_with_anil06","https://www.youtube.com/@learn_with_anil06"]}
         faqld = {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":qq,"acceptedAnswer":{"@type":"Answer","text":aa}} for qq,aa in faq]}
@@ -5954,12 +5954,12 @@ def main():
                      f'practise {"each paper" if len(papers) > 1 else "it"} online as a quiz or a timed mock test, with answers and explanations, with the ₹149 All-in-One Pass.', pb + 'papers/', True),
           'practice': (f'{seo_name} Mock Test & Topic-wise Quiz from Previous Papers | Learn with Anil',
                        f'{seo_name} mock test and topic-wise quiz made from {total:,} real previous year questions{" (practice bits)" if conf["board"] == "APPSC" or conf.get("bits") else ""}: '
-                       f'choose papers, subjects and topics, then practise with answers or take a timed test.', pb + 'practice/', True),
+                       f'choose papers, subjects and topics, then practise with answers or take a timed test.', pb + 'practice/', False),   # noindex since 13 Dec 2026 (SEO roadmap): a quiz builder, same crawlable text as the exam home
           'notes': ((conf['notes_seo'][0], conf['notes_seo'][1], pb + 'notes/', True) if conf.get('notes_seo') else
                     ('Study Material 2026-27 – Crisp Notes by Jupudi Anil Kumar | Learn with Anil',
                      'Exam-focused study material by Jupudi Anil Kumar: Crisp Notes on AP Economy and Science & Technology for APPSC Mains, with the latest 2026 data.', '/appsc-group-2/notes/', True)),
           'about': ('About Jupudi Anil Kumar – Learn with Anil',
-                    'Jupudi Anil Kumar is a civil-services educator with 2.5 years of teaching and mentorship for UPSC, APPSC and TGPSC aspirants. He built Learn with Anil to make previous-year questions easy and affordable to practise for every aspirant.', '/appsc-group-2/about/', True),
+                    'Jupudi Anil Kumar is a civil-services educator with 2.5 years of teaching and mentorship for UPSC, APPSC and TGPSC aspirants. He built Learn with Anil to make previous-year questions easy and affordable to practise for every aspirant.', '/about.html', True),   # the app view points to the crawlable /about.html (13 Dec 2026)
           'mistakes': (f'My Mistakes – {seo_name} | Learn with Anil', 'Your wrong answers, saved to practise again and again.', pb + 'mistakes/', False),
           'mocks': (f'{seo_name} Mock Tests | Learn with Anil', f'{seo_name} mock tests with a timer, answers and explanations.', pb + 'mocks/', False),
           'sectionals': (f'{seo_name} Sectional Tests | Learn with Anil', f'{seo_name} subject-wise sectional tests with a timer.', pb + 'sectionals/', False),
@@ -5971,7 +5971,7 @@ def main():
             views['papers'] = (f'{seo_name} Chapter-wise MCQs – All Subjects and Chapters | Learn with Anil',
                                f'Every chapter of the NCERT Class {conf["cls"]} textbooks with MCQs on Learn with Anil, subject by subject: practise a chapter or take it as a timed test.', pb + 'papers/', True)
             views['practice'] = (f'{seo_name} MCQ Quiz – Make Your Own Chapter-wise Test | Learn with Anil',
-                                 f'Build an NCERT Class {conf["cls"]} quiz from {total:,} chapter-wise MCQs: choose chapters and subjects, then practise with answers or take a timed test.', pb + 'practice/', True)
+                                 f'Build an NCERT Class {conf["cls"]} quiz from {total:,} chapter-wise MCQs: choose chapters and subjects, then practise with answers or take a timed test.', pb + 'practice/', False)
             views.pop('mocks', None); views.pop('sectionals', None)
         if conf.get('mockonly'):   # SBI PO / IBPS SO: no previous papers, so only the mock tests, sectional tests and the general pages
             views = {k: v for k, v in views.items() if k in ('about', 'mocks', 'sectionals', 'account', 'mistakes', 'join')}   # My Mistakes too (16 Nov 2026)
@@ -6092,8 +6092,10 @@ def main():
         if c.get('ncert'): continue   # NCERT: the class page lists the chapters itself
         for fn in ((mock_page, sectional_page) if c.get('mockonly') else (pyq_page, mock_page, sectional_page)):
             rel, html_ = fn(c, ps, qs)
+            if fn is sectional_page and GOOGLE_SKIP_SECTIONALS:   # SEO roadmap, 13 Dec 2026: a list of locked tests, kept out of Google (Bing, ChatGPT and visitors still see it)
+                html_ = html_.replace('<link rel="canonical"', '<meta name="googlebot" content="noindex,follow">\n<link rel="canonical"', 1)
             open(os.path.join(DIST, 'site', rel), 'w', encoding='utf-8').write(html_)
-            mocks[rel] = None
+            if not (fn is sectional_page and GOOGLE_SKIP_SECTIONALS): mocks[rel] = None
         if c['id'] == 'ap-dsc':   # one page per AP DSC post (Anil, 17 Nov 2026)
             for post in DSC_POSTS:
                 rel, html_ = dsc_post_page(c, ps, qs, post)
@@ -6112,6 +6114,8 @@ def main():
         open(os.path.join(DIST, 'site', fn), 'w', encoding='utf-8').write(page())
     all_pages = {**all_pages, 'help.html': None, 'privacy.html': None, 'terms.html': None, 'refund.html': None, 'delivery.html': None, 'contact.html': None, 'delete-account.html': None}
     open(os.path.join(DIST, 'site', 'funders.html'), 'w', encoding='utf-8').write(funders_page(loaded))
+    open(os.path.join(DIST, 'site', 'about.html'), 'w', encoding='utf-8').write(about_page(loaded))   # 13 Dec 2026
+    all_pages = {**all_pages, 'about.html': None}
     # Anil, 28 Oct 2026: tapping Practise / Start on the PYQs, mock-test and sectional pages felt slow on phones, because the app
     # page then downloads the exam's question data (0.2-2.3 MB). These pages are where students go next into the app, so they
     # ask the browser to fetch that file quietly in the background (low priority, used from the cache on the next page).
@@ -8215,7 +8219,7 @@ def static_page(rel_depth, title, desc, canonical, h1, lede, body_html, crumbs, 
         body_html = re.sub(lock_rx(conf), r'\1<span class="lk" aria-hidden="true">🔒 </span>', body_html)
     ld = {"@context": "https://schema.org", "@type": "WebPage", "name": title, "description": desc, "url": canonical,
           "isPartOf": {"@type": "WebSite", "name": "Learn with Anil", "url": SITE_URL + '/'},
-          "author": {"@type": "Person", "name": "Jupudi Anil Kumar"},
+          "author": {"@type": "Person", "name": "Jupudi Anil Kumar", "url": SITE_URL + '/about.html'},
           "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [
               {"@type": "ListItem", "position": i + 1, "name": c[0], "item": c[1]} for i, c in enumerate(crumbs)]}}
     return f"""<!doctype html>
@@ -8240,7 +8244,7 @@ def static_page(rel_depth, title, desc, canonical, h1, lede, body_html, crumbs, 
 <main class="wrap{' wide' if wide else ''}">
 {top_html}{body_html}
 </main>{after_main}
-<footer><div class="wrap"><p style="margin:0 0 8px"><b>Learn with Anil</b> · <a href="/">LearnWithAnil.in</a>: previous year questions with answers for every exam.</p><p style="margin:0 0 8px"><a href="/appsc-pyqs.html">All APPSC previous question papers (PYQs)</a> · <a href="/ts-police-pyqs.html">All TS Police previous question papers</a> · <a href="/ap-police-pyqs.html">All AP Police previous question papers</a> · <a href="/exam-notifications.html">All exam notifications 2026</a> · <a href="/appsc-group-2-notification-2026.html">APPSC Group 2 Notification 2026</a> · <a href="/appsc-group-1-notification-2026.html">Group 1 Notification 2026</a> · <a href="/appsc-group-1/">APPSC Group-I</a> · <a href="/appsc-group-2/">APPSC Group-II</a> · <a href="/upsc-prelims/">UPSC Prelims</a> · <a href="/upsc-cse/">UPSC Mains</a> · <a href="/upsc-capf/">UPSC CAPF (AC)</a> · <a href="/upsc-cds/">UPSC CDS</a> · <a href="/upsc-ese/">UPSC ESE (IES) Prelims</a> · <a href="/upsc-nda/">UPSC NDA</a> · <a href="/upsc-epfo/">UPSC EPFO (APFC)</a> · <a href="/ssc-cgl/">SSC CGL</a> · <a href="/ssc-mts/">SSC MTS</a> · <a href="/ssc-chsl/">SSC CHSL</a> · <a href="/ssc-gd-constable/">SSC GD Constable</a> · <a href="/rrb-ntpc/">RRB NTPC</a> · <a href="/rrb-group-d/">RRB Group D</a> · <a href="/rrb-ntpc-2026-notification.html">RRB NTPC 2026 Notification</a> · <a href="/ts-police-si/">TS Police SI</a> · <a href="/ts-police-constable/">TS Police Constable</a> · <a href="/ap-police-si/">AP Police SI</a> · <a href="/ap-police-constable/">AP Police Constable</a> · <a href="/ap-police-si-notification-2026.html">AP Police SI Notification 2026</a> · <a href="/ap-police-constable-notification-2026.html">AP Police Constable Notification 2026</a> · <a href="/rpf-si/">RPF SI</a> · <a href="/rpf-constable/">RPF Constable</a> · <a href="/tnpsc-group-4/">TNPSC Group 4</a> · <a href="/tnpsc-pyqs.html">All TNPSC previous question papers</a> · <a href="/tnpsc-group-4-notification-2026.html">TNPSC Group 4 Notification 2026</a> · <a href="/karnataka-fda-sda/">KEA FDA &amp; SDA (Karnataka)</a> · <a href="/kea-pyqs.html">All KEA previous question papers</a> · <a href="/kea-fda-sda-notification-2026.html">KEA FDA SDA Notification 2026</a> · <a href="/karnataka-fda-sda/faq.html">KEA FDA SDA exam FAQ</a> · <a href="/karnataka-gpstr/">Karnataka GPSTR (Teacher Recruitment)</a> · <a href="/karnataka-cst/">Karnataka CST (Computer Science Teacher)</a> · <a href="/karnataka-teacher-recruitment-notification-2026.html">Karnataka Teacher Recruitment 2026</a> · <a href="/karnataka-police-si/">Karnataka Police SI (KSP PSI)</a> · <a href="/karnataka-police-constable/">Karnataka Police Constable</a> · <a href="/karnataka-police-pyqs.html">All Karnataka Police previous question papers</a> · <a href="/kpsc-kas/">KPSC KAS (Gazetted Probationers)</a> · <a href="/kpsc-pyqs.html">All KPSC previous question papers</a> · <a href="/kpsc-kas-notification-2026.html">KPSC KAS Notification 2026</a> · <a href="/mpsc-group-c/">MPSC Group C (Maharashtra)</a> · <a href="/mpsc-pyqs.html">All MPSC previous question papers</a> · <a href="/mpsc-group-c-notification-2026.html">MPSC Group C Notification 2026</a> · <a href="/gsssb-cce/">GSSSB CCE (Gujarat)</a> · <a href="/gsssb-pyqs.html">All GSSSB previous question papers</a> · <a href="/gsssb-cce-notification-2026.html">GSSSB CCE Notification 2026</a> · <a href="/upsssc-inter-level/">UPSSSC Inter Level Mains</a> · <a href="/upsssc-pyqs.html">All UPSSSC previous question papers</a> · <a href="/upsssc-inter-level-notification-2026.html">UPSSSC Inter Level Notification 2026</a> · <a href="/uppsc-ro-aro/">UPPSC RO/ARO</a> · <a href="/uppsc-pyqs.html">All UPPSC previous question papers</a> · <a href="/uppsc-ro-aro-notification-2026.html">UPPSC RO/ARO Notification 2026</a> · <a href="/ukpsc-lower-pcs/">UKPSC Lower PCS (Uttarakhand)</a> · <a href="/ukpsc-pyqs.html">All UKPSC previous question papers</a> · <a href="/ukpsc-lower-pcs-notification-2026.html">UKPSC Lower PCS Notification 2026</a> · <a href="/cg-vyapam-group-2/">CG Vyapam Group 2 (Chhattisgarh)</a> · <a href="/cg-vyapam-pyqs.html">All CG Vyapam previous question papers</a> · <a href="/cg-vyapam-group-2-notification-2026.html">CG Vyapam Group 2 Notification 2026</a> · <a href="/mppsc-state-service/">MPPSC State Service (Madhya Pradesh)</a> · <a href="/mppsc-pyqs.html">All MPPSC previous question papers</a> · <a href="/mpesb-group-4/">MPESB Group-4 (Assistant Grade-3)</a> · <a href="/ap-lawcet/">AP LAWCET (LLB entrance)</a> · <a href="/tg-lawcet/">TG LAWCET (TS LAWCET)</a> · <a href="/bpsc-cce/">BPSC CCE (Bihar)</a> · <a href="/bpsc-pyqs.html">All BPSC previous question papers</a> · <a href="/rajasthan-cet/">Rajasthan CET (Graduation Level)</a> · <a href="/rssb-pyqs.html">All RSSB previous question papers</a> · <a href="/haryana-cet-group-d/">Haryana CET Group D mock tests</a> · <a href="/opsc-aso/">OPSC ASO (Odisha)</a> · <a href="/opsc-pyqs.html">All OPSC previous question papers</a> · <a href="/opsc-aso-notification-2026.html">OPSC ASO Notification 2026</a> · <a href="/olm/">OLM &amp; Mission Shakti (Odisha)</a> · <a href="/osssc-lab-technician/">OSSSC Lab Technician (Odisha)</a> · <a href="/wbpsc-ido/">WBPSC IDO (West Bengal)</a> · <a href="/wbpsc-pyqs.html">All WBPSC previous question papers</a> · <a href="/wbpsc-ido-notification-2026.html">WBPSC IDO Notification 2026</a> · <a href="/dsssb/">DSSSB MTS &amp; JE (Delhi)</a> · <a href="/dsssb-pyqs.html">All DSSSB previous question papers</a> · <a href="/dsssb-mts-je-notification-2026.html">DSSSB MTS &amp; JE Notification 2026</a> · <a href="/jkssb-je-civil/">JKSSB JE Civil (J&amp;K)</a> · <a href="/jkssb-pyqs.html">All JKSSB previous question papers</a> · <a href="/jkssb-je-civil-notification-2026.html">JKSSB JE Civil Notification 2026</a> · <a href="/meghalaya-psc/">Meghalaya PSC</a> · <a href="/meghalaya-psc-pyqs.html">All Meghalaya PSC previous question papers</a> · <a href="/meghalaya-psc-notification-2026.html">Meghalaya PSC Notification 2026</a> · <a href="/rpf-pyqs.html">All RPF previous question papers</a> · <a href="/appsc-amvi/">APPSC AMVI</a> · <a href="/tgpsc-amvi/">TGPSC AMVI</a> · <a href="/tgpsc-group-1/">TGPSC Group-I</a> · <a href="/tgpsc-group-2/">TGPSC Group-II</a> · <a href="/tg-tet/">TG TET (TS TET)</a> · <a href="/ctet/">CTET (Central TET)</a> · <a href="/appsc-endowment-officer/">APPSC Endowment Officer (EO Grade-III)</a> · <a href="/appsc-eo-grade-3-notification-2026.html">EO Grade-III Notification 2026</a> · <a href="/appsc-analyst-grade-2/">APPSC Analyst Grade-II</a> · <a href="/appsc-assistant-environmental-engineer/">APPSC Assistant Environmental Engineer</a> · <a href="/appsc-assistant-statistical-officer/">APPSC Assistant Statistical Officer (ASO)</a> · <a href="/appsc-forest-range-officer/">APPSC Forest Range Officer (FRO)</a> · <a href="/appsc-hostel-welfare-officer/">APPSC Hostel Welfare Officer (HWO)</a> · <a href="/appsc-supervisor/">APPSC Supervisor Grade-I</a> · <a href="/appsc-forest-section-officer/">APPSC Forest Section Officer (FSO)</a> · <a href="/appsc-forest-beat-officer/">APPSC Forest Beat Officer (FBO)</a> · <a href="/sbi-po/">SBI PO mock tests</a> · <a href="/ibps-so/">IBPS SO mock tests</a> · <a href="/study-material.html">Study material (books)</a> · <a href="/">All exams</a> · <a href="/help.html">Help &amp; grievances</a> · <a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a> · <a href="/refund.html">Refunds</a> · <a href="/delivery.html">Delivery</a> · <a href="/contact.html">Contact</a> · <a href="/funders.html">Fund this project</a></p>{foot} Visits are counted with Google Analytics.</div></footer>
+<footer><div class="wrap"><p style="margin:0 0 8px"><b>Learn with Anil</b> · <a href="/">LearnWithAnil.in</a>: previous year questions with answers for every exam.</p><p style="margin:0 0 8px"><a href="/appsc-pyqs.html">All APPSC previous question papers (PYQs)</a> · <a href="/ts-police-pyqs.html">All TS Police previous question papers</a> · <a href="/ap-police-pyqs.html">All AP Police previous question papers</a> · <a href="/exam-notifications.html">All exam notifications 2026</a> · <a href="/appsc-group-2-notification-2026.html">APPSC Group 2 Notification 2026</a> · <a href="/appsc-group-1-notification-2026.html">Group 1 Notification 2026</a> · <a href="/appsc-group-1/">APPSC Group-I</a> · <a href="/appsc-group-2/">APPSC Group-II</a> · <a href="/upsc-prelims/">UPSC Prelims</a> · <a href="/upsc-cse/">UPSC Mains</a> · <a href="/upsc-capf/">UPSC CAPF (AC)</a> · <a href="/upsc-cds/">UPSC CDS</a> · <a href="/upsc-ese/">UPSC ESE (IES) Prelims</a> · <a href="/upsc-nda/">UPSC NDA</a> · <a href="/upsc-epfo/">UPSC EPFO (APFC)</a> · <a href="/ssc-cgl/">SSC CGL</a> · <a href="/ssc-mts/">SSC MTS</a> · <a href="/ssc-chsl/">SSC CHSL</a> · <a href="/ssc-gd-constable/">SSC GD Constable</a> · <a href="/rrb-ntpc/">RRB NTPC</a> · <a href="/rrb-group-d/">RRB Group D</a> · <a href="/rrb-ntpc-2026-notification.html">RRB NTPC 2026 Notification</a> · <a href="/ts-police-si/">TS Police SI</a> · <a href="/ts-police-constable/">TS Police Constable</a> · <a href="/ap-police-si/">AP Police SI</a> · <a href="/ap-police-constable/">AP Police Constable</a> · <a href="/ap-police-si-notification-2026.html">AP Police SI Notification 2026</a> · <a href="/ap-police-constable-notification-2026.html">AP Police Constable Notification 2026</a> · <a href="/rpf-si/">RPF SI</a> · <a href="/rpf-constable/">RPF Constable</a> · <a href="/tnpsc-group-4/">TNPSC Group 4</a> · <a href="/tnpsc-pyqs.html">All TNPSC previous question papers</a> · <a href="/tnpsc-group-4-notification-2026.html">TNPSC Group 4 Notification 2026</a> · <a href="/karnataka-fda-sda/">KEA FDA &amp; SDA (Karnataka)</a> · <a href="/kea-pyqs.html">All KEA previous question papers</a> · <a href="/kea-fda-sda-notification-2026.html">KEA FDA SDA Notification 2026</a> · <a href="/karnataka-fda-sda/faq.html">KEA FDA SDA exam FAQ</a> · <a href="/karnataka-gpstr/">Karnataka GPSTR (Teacher Recruitment)</a> · <a href="/karnataka-cst/">Karnataka CST (Computer Science Teacher)</a> · <a href="/karnataka-teacher-recruitment-notification-2026.html">Karnataka Teacher Recruitment 2026</a> · <a href="/karnataka-police-si/">Karnataka Police SI (KSP PSI)</a> · <a href="/karnataka-police-constable/">Karnataka Police Constable</a> · <a href="/karnataka-police-pyqs.html">All Karnataka Police previous question papers</a> · <a href="/kpsc-kas/">KPSC KAS (Gazetted Probationers)</a> · <a href="/kpsc-pyqs.html">All KPSC previous question papers</a> · <a href="/kpsc-kas-notification-2026.html">KPSC KAS Notification 2026</a> · <a href="/mpsc-group-c/">MPSC Group C (Maharashtra)</a> · <a href="/mpsc-pyqs.html">All MPSC previous question papers</a> · <a href="/mpsc-group-c-notification-2026.html">MPSC Group C Notification 2026</a> · <a href="/gsssb-cce/">GSSSB CCE (Gujarat)</a> · <a href="/gsssb-pyqs.html">All GSSSB previous question papers</a> · <a href="/gsssb-cce-notification-2026.html">GSSSB CCE Notification 2026</a> · <a href="/upsssc-inter-level/">UPSSSC Inter Level Mains</a> · <a href="/upsssc-pyqs.html">All UPSSSC previous question papers</a> · <a href="/upsssc-inter-level-notification-2026.html">UPSSSC Inter Level Notification 2026</a> · <a href="/uppsc-ro-aro/">UPPSC RO/ARO</a> · <a href="/uppsc-pyqs.html">All UPPSC previous question papers</a> · <a href="/uppsc-ro-aro-notification-2026.html">UPPSC RO/ARO Notification 2026</a> · <a href="/ukpsc-lower-pcs/">UKPSC Lower PCS (Uttarakhand)</a> · <a href="/ukpsc-pyqs.html">All UKPSC previous question papers</a> · <a href="/ukpsc-lower-pcs-notification-2026.html">UKPSC Lower PCS Notification 2026</a> · <a href="/cg-vyapam-group-2/">CG Vyapam Group 2 (Chhattisgarh)</a> · <a href="/cg-vyapam-pyqs.html">All CG Vyapam previous question papers</a> · <a href="/cg-vyapam-group-2-notification-2026.html">CG Vyapam Group 2 Notification 2026</a> · <a href="/mppsc-state-service/">MPPSC State Service (Madhya Pradesh)</a> · <a href="/mppsc-pyqs.html">All MPPSC previous question papers</a> · <a href="/mpesb-group-4/">MPESB Group-4 (Assistant Grade-3)</a> · <a href="/ap-lawcet/">AP LAWCET (LLB entrance)</a> · <a href="/tg-lawcet/">TG LAWCET (TS LAWCET)</a> · <a href="/bpsc-cce/">BPSC CCE (Bihar)</a> · <a href="/bpsc-pyqs.html">All BPSC previous question papers</a> · <a href="/rajasthan-cet/">Rajasthan CET (Graduation Level)</a> · <a href="/rssb-pyqs.html">All RSSB previous question papers</a> · <a href="/haryana-cet-group-d/">Haryana CET Group D mock tests</a> · <a href="/opsc-aso/">OPSC ASO (Odisha)</a> · <a href="/opsc-pyqs.html">All OPSC previous question papers</a> · <a href="/opsc-aso-notification-2026.html">OPSC ASO Notification 2026</a> · <a href="/olm/">OLM &amp; Mission Shakti (Odisha)</a> · <a href="/osssc-lab-technician/">OSSSC Lab Technician (Odisha)</a> · <a href="/wbpsc-ido/">WBPSC IDO (West Bengal)</a> · <a href="/wbpsc-pyqs.html">All WBPSC previous question papers</a> · <a href="/wbpsc-ido-notification-2026.html">WBPSC IDO Notification 2026</a> · <a href="/dsssb/">DSSSB MTS &amp; JE (Delhi)</a> · <a href="/dsssb-pyqs.html">All DSSSB previous question papers</a> · <a href="/dsssb-mts-je-notification-2026.html">DSSSB MTS &amp; JE Notification 2026</a> · <a href="/jkssb-je-civil/">JKSSB JE Civil (J&amp;K)</a> · <a href="/jkssb-pyqs.html">All JKSSB previous question papers</a> · <a href="/jkssb-je-civil-notification-2026.html">JKSSB JE Civil Notification 2026</a> · <a href="/meghalaya-psc/">Meghalaya PSC</a> · <a href="/meghalaya-psc-pyqs.html">All Meghalaya PSC previous question papers</a> · <a href="/meghalaya-psc-notification-2026.html">Meghalaya PSC Notification 2026</a> · <a href="/rpf-pyqs.html">All RPF previous question papers</a> · <a href="/appsc-amvi/">APPSC AMVI</a> · <a href="/tgpsc-amvi/">TGPSC AMVI</a> · <a href="/tgpsc-group-1/">TGPSC Group-I</a> · <a href="/tgpsc-group-2/">TGPSC Group-II</a> · <a href="/tg-tet/">TG TET (TS TET)</a> · <a href="/ctet/">CTET (Central TET)</a> · <a href="/appsc-endowment-officer/">APPSC Endowment Officer (EO Grade-III)</a> · <a href="/appsc-eo-grade-3-notification-2026.html">EO Grade-III Notification 2026</a> · <a href="/appsc-analyst-grade-2/">APPSC Analyst Grade-II</a> · <a href="/appsc-assistant-environmental-engineer/">APPSC Assistant Environmental Engineer</a> · <a href="/appsc-assistant-statistical-officer/">APPSC Assistant Statistical Officer (ASO)</a> · <a href="/appsc-forest-range-officer/">APPSC Forest Range Officer (FRO)</a> · <a href="/appsc-hostel-welfare-officer/">APPSC Hostel Welfare Officer (HWO)</a> · <a href="/appsc-supervisor/">APPSC Supervisor Grade-I</a> · <a href="/appsc-forest-section-officer/">APPSC Forest Section Officer (FSO)</a> · <a href="/appsc-forest-beat-officer/">APPSC Forest Beat Officer (FBO)</a> · <a href="/sbi-po/">SBI PO mock tests</a> · <a href="/ibps-so/">IBPS SO mock tests</a> · <a href="/study-material.html">Study material (books)</a> · <a href="/">All exams</a> · <a href="/about.html">About Jupudi Anil Kumar</a> · <a href="/help.html">Help &amp; grievances</a> · <a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a> · <a href="/refund.html">Refunds</a> · <a href="/delivery.html">Delivery</a> · <a href="/contact.html">Contact</a> · <a href="/funders.html">Fund this project</a></p>{foot} Visits are counted with Google Analytics.</div></footer>
 <script>try{{var c=(new URLSearchParams(location.search).get("ref")||"").toUpperCase(),st=JSON.parse(localStorage.getItem("lwa-appsc-g2-student-v1")||"{{}}")||{{}},rf=JSON.parse(localStorage.getItem("lwa-ref-from")||"null");
 if(/^[A-Z]{{6}}$/.test(c)&&!st.name&&!(rf&&rf.c&&Date.now()-rf.t<2592e6))localStorage.setItem("lwa-ref-from",JSON.stringify({{c:c,t:Date.now()}}))}}catch(e){{}}
 try{{var a=(JSON.parse(localStorage.getItem("lwa-passes-v1")||"{{}}").all)||{{}},L=function(d){{return!!d&&new Date(d+"T23:59:59+05:30")>=new Date()}};
@@ -8257,8 +8261,10 @@ var b=document.querySelector(".passon");if(b){{b.textContent="✓ Your All-in-On
 
 
 def lock_html(unlock):
-    return (f'<p class="lock">Explanation: <a href="{unlock}">open it in the practice app</a>. '
-            f'It needs the ₹{PAY["pyq_price"]} All-in-One Pass: one payment for every exam on the site.</p>')
+    # SEO roadmap (13 Dec 2026, claude/seo-roadmap.md): one short line per locked explanation. The page's own "Free on this page /
+    # With the All-in-One Pass" box explains the pass once; the old sentence about the pass was repeated under every locked question
+    # (about 133 times on a 150-question paper), which search engines read as boilerplate.
+    return f'<p class="lock"><a href="{unlock}" rel="nofollow">🔒 Explanation in the practice app</a></p>'
 
 
 def ex_hash(w, wt=''):
@@ -8448,7 +8454,7 @@ def llms_txt(loaded, grand):
         if any(c['board'] == X['board'] for c in exams): L.append(f'- [{X["title"].split(" | ")[0]}]({SITE_URL}/{rel})')
     for rel, N in NOTIFS.items():
         if not N.get('exam') or any(c['id'] == N['exam'] for c in exams): L.append(f'- [{re.sub("<[^>]+>", "", N["h1"])}]({SITE_URL}/{rel})')
-    L += ['', '## About', f'- [About Jupudi Anil Kumar]({SITE_URL}/appsc-group-2/about/): civil-services educator, 2.5 years of UPSC, APPSC and TGPSC teaching and mentorship.',
+    L += ['', '## About', f'- [About Jupudi Anil Kumar]({SITE_URL}/about.html): civil-services educator, 2.5 years of UPSC, APPSC and TGPSC teaching and mentorship.',
           f'- [Fund Learn with Anil]({SITE_URL}/funders.html): a one-person project built to be student-friendly and to democratise learning, with the goal of 1 lakh PYQs of various government exams under one roof for ₹149; Anil needs help from funders, which in turn helps him help the students.',
           f'- Instagram: https://www.instagram.com/{INSTAGRAM}/ · Telegram: https://t.me/learn_with_anil06 · YouTube: https://www.youtube.com/@learn_with_anil06', f'- Sitemap: {SITE_URL}/sitemap.xml', '']
     return '\n'.join(L)
@@ -8725,6 +8731,47 @@ if(r&&r.ok){{f.reset();m.textContent='Received. Your request number is '+r.ticke
     ])
 
 
+def about_page(loaded):
+    """/about.html: who is behind Learn with Anil, as a crawlable page (SEO roadmap, 13 Dec 2026). The app's About view
+    (/appsc-group-2/about/ and the same view in every exam) draws this with JavaScript, so a crawler that does not run scripts saw the
+    exam home's text there. Same wording as the app's About view (tools/app.html vAbout); the app views now point here (canonical)."""
+    can = SITE_URL + '/about.html'
+    nq, nex = sum(len(qs) for _, _, qs in loaded), len(loaded)
+    price = PAY['pyq_price']
+    person = {"@context": "https://schema.org", "@type": "ProfilePage", "url": can, "mainEntity": {
+        "@type": "Person", "name": "Jupudi Anil Kumar", "jobTitle": "Faculty and Mentor", "url": can, "image": SITE_URL + '/anil.jpg',
+        "knowsAbout": ["Indian Polity", "Governance", "Ethics", "UPSC Civil Services", "APPSC Group 1", "APPSC Group 2", "TGPSC"],
+        "worksFor": {"@type": "Organization", "name": "Learn with Anil", "url": SITE_URL + '/'},
+        "sameAs": [f"https://www.instagram.com/{INSTAGRAM}/", "https://www.youtube.com/@learn_with_anil06", "https://t.me/learn_with_anil06"]}}
+    facts = [('2.5 yrs', 'UPSC, APPSC &amp; TGPSC teaching and mentorship'), ('2,000+', 'Mains answer copies evaluated'),
+             ('70+', 'APPSC Group-1 mock interviews'), ('25', 'UPSC CSE mock interviews, Delhi'), ('250+', 'YouTube &amp; educational videos')]
+    body = (f'<script type="application/ld+json">{json.dumps(person, ensure_ascii=False)}</script>'
+            '<section class="pcard" style="display:flex;gap:18px;align-items:center;flex-wrap:wrap">'
+            '<img src="/anil.jpg" alt="Jupudi Anil Kumar" width="150" height="150" style="border-radius:50%;object-fit:cover" loading="lazy" decoding="async">'
+            '<div style="min-width:0;flex:1"><h2 style="margin:0 0 4px">Jupudi Anil Kumar</h2><p class="muted" style="margin:0 0 10px">Faculty &amp; Mentor · Founder, Learn with Anil</p>'
+            '<ul class="pf" style="margin:0">' + ''.join(f'<li><small>{k}</small><b>{v}</b></li>' for v, k in facts) + '</ul></div></section>'
+            '<h2>Teaching and mentoring</h2>'
+            '<p>I am a civil-services educator with 2.5 years of teaching and mentorship for UPSC, APPSC and TGPSC aspirants. Alongside my classes in '
+            'Indian Polity, Governance and Ethics, I have evaluated more than 2,000 Mains answer copies.</p>'
+            '<p>As faculty and mentor, I plan the Group-1 and Group-2 programmes and their test series, coordinate the UPSC mock interview programme in Delhi, '
+            'and mentor Group-1, Group-2 and UPSC aspirants. I have headed several Prelims and Mains test series.</p>'
+            '<p><b>Subjects I teach:</b> Indian Polity, Governance, Ethics. <b>Aspirants I mentor:</b> UPSC CSE, APPSC Group-1, APPSC Group-2, TGPSC.</p>'
+            '<h2>Why I built Learn with Anil</h2>'
+            f'<p>So that every aspirant can practise the real previous questions of their exam, topic by topic, as practice quizzes or timed tests in English and '
+            f'their own language, and see clearly where they are losing marks. Today the site has {nq:,} previous questions of {nex} exams, with answers from the '
+            f'official keys. One ₹{price} All-in-One Pass opens every exam on the site for 12 months: less than the price of one guide book.</p>'
+            '<p>The goal is 1 lakh previous questions of government exams under one roof, with a mock test series for every exam, all in the same pass. '
+            'I am building it alone, one exam at a time. If you would like to help, see <a href="/funders.html">Fund this project</a>.</p>'
+            '<h2>Contact and follow</h2>' + _contact_html()
+            + f'<p>Daily current affairs on Instagram: <a href="https://www.instagram.com/{INSTAGRAM}/">@{INSTAGRAM}</a> · Videos on '
+            '<a href="https://www.youtube.com/@learn_with_anil06">YouTube</a> · <a href="https://t.me/learn_with_anil06">Telegram</a></p>'
+            '<p><a class="cta" href="/">See all exams</a></p>')
+    return static_page(0, 'About Jupudi Anil Kumar – Founder of Learn with Anil (LearnWithAnil.in)',
+                       'Jupudi Anil Kumar, Polity, Governance and Ethics faculty and mentor for UPSC, APPSC and TGPSC aspirants, founder of Learn with Anil.',
+                       can, 'About Jupudi Anil Kumar', esc('Faculty and mentor for UPSC, APPSC and TGPSC aspirants, and the person behind Learn with Anil.'),
+                       body, [('Home', SITE_URL + '/'), ('About', can)], None, ename='every exam', at_root=True)
+
+
 def funders_page(loaded):
     """/funders.html: Fund Learn with Anil (Anil, 26 Oct 2026). Goal: 1 lakh PYQs of various government exams under one roof for ₹149;
     Anil is the only person developing the site and needs help from funders, which in turn helps him help the students.
@@ -8930,7 +8977,7 @@ def funders_page(loaded):
           "keywords": "fund education India, sponsor students, support free exam preparation, government exam PYQs, Learn with Anil, democratise learning",
           "about": {"@type": "EducationalOrganization", "name": "Learn with Anil", "url": SITE_URL + '/', "founder": {"@type": "Person", "name": "Jupudi Anil Kumar"}},
           "isPartOf": {"@type": "WebSite", "name": "Learn with Anil", "url": SITE_URL + '/'},
-          "author": {"@type": "Person", "name": "Jupudi Anil Kumar", "url": SITE_URL + '/appsc-group-2/about/'},
+          "author": {"@type": "Person", "name": "Jupudi Anil Kumar", "url": SITE_URL + '/about.html'},
           "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [
               {"@type": "ListItem", "position": 1, "name": "Home", "item": SITE_URL + '/'},
               {"@type": "ListItem", "position": 2, "name": "Fund Learn with Anil", "item": can}]}}
@@ -8995,7 +9042,7 @@ def funders_page(loaded):
       <p class="bigstat">{t('reachV', 'b')}{t('bigL', 'span')}</p>
       <div class="row"><a class="btn btn-primary" href="{wa}" target="_blank" rel="noopener">{t('wa')}</a><a class="btn btn-secondary" href="{mail}">{t('mail')}</a></div>
     </div>
-    <a class="mentor" href="/appsc-group-2/about/" style="color:inherit;text-decoration:none">
+    <a class="mentor" href="/about.html" style="color:inherit;text-decoration:none">
       <span class="ph"><img src="/anil.jpg" alt="Jupudi Anil Kumar" width="210" height="210"></span>
       <span><b>Jupudi Anil Kumar</b>{t('mentor')}</span>
     </a>
@@ -9085,7 +9132,7 @@ def funders_page(loaded):
 
   <section class="wrap section">
     <div class="section-title">{t('aboutT', 'h2')}</div>
-    <div class="card fund-box"><p>{t('aboutP')} <a href="/appsc-group-2/about/">{t('aboutL')}</a></p></div>
+    <div class="card fund-box"><p>{t('aboutP')} <a href="/about.html">{t('aboutL')}</a></p></div>
   </section>
 </main>
 <footer class="foot">
@@ -13063,6 +13110,9 @@ def build_static(conf, papers, subjects, questions, subj):
 # (meta googlebot noindex; they stay open to Bing, which ChatGPT uses, and to visitors) not to index them, and leave the sitemap, so Google
 # judges the site on its exam, paper, subject, notification and Mains model-answer pages.
 GOOGLE_SKIP_QPAGES = True
+# Same for the sectional-tests pages (13 Dec 2026, claude/seo-roadmap.md in the project): lists of locked subject tests with the same
+# template on every exam, so Google is asked to skip them and they leave the sitemap.
+GOOGLE_SKIP_SECTIONALS = True
 
 
 def question_pages(conf, papers, questions, subj):
