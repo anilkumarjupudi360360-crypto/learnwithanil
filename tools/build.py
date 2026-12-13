@@ -11018,16 +11018,16 @@ MOCK_PACKS = {
                           '(2024, 2023 and 2019), at UPSC Prelims standard: statement, match-the-following, assertion-reason and chronology questions '
                           'as APPSC sets them. Practise the real papers themselves on the previous-papers page.',
                           'Paper I: History & Culture, Polity & International Relations, Indian & AP Economy and Geography, 30 each. Paper II: Mental Ability '
-                          'with Administrative & Psychological Abilities 60, Science & Technology 30 and Current Affairs 30 (November 2025 to November 2026, '
+                          'with Administrative & Psychological Abilities 60, Science & Technology 30 and Current Affairs 30 (November 2025 to December 2026, '
                           'with Andhra Pradesh news).',
                           'Every question is in English and Telugu, with an explanation in both. Facts were checked against official sources, and every answer '
                           'was solved again by a separate checker. Your score, accuracy and topic-wise analysis come after each paper '
                           '(the real exam cuts one-third of a mark for a wrong answer).'],
                    mocks=[m for i in range(1, 11) for m in (
-                       dict(id=f'bk-g1mk-{i}a', name=f'Test {i} · Paper I (General Studies)', group=f'Test {i}', qn=120, mins=120, live=(i <= 5),   # Test 1 on 22 Nov 2026; Tests 2-3 on 24 Nov 2026; Test 4 on 25 Nov 2026; Test 5 on 26 Nov 2026
+                       dict(id=f'bk-g1mk-{i}a', name=f'Test {i} · Paper I (General Studies)', group=f'Test {i}', qn=120, mins=120, live=(i <= 7),   # Test 1 on 22 Nov 2026; Tests 2-3 on 24 Nov 2026; Test 4 on 25 Nov 2026; Test 5 on 26 Nov 2026; Tests 6-7 on 13 Dec 2026 (Anil: "add 2 tests for group-1 exam")
                             parts=[('ih', 'History & Culture', ['ih']), ('pol', 'Polity, Social Justice & IR', ['pol']),
                                    ('eco', 'Indian & AP Economy', ['eco']), ('geo', 'Geography', ['geo'])]),
-                       dict(id=f'bk-g1mk-{i}b', name=f'Test {i} · Paper II (General Aptitude)', group=f'Test {i}', qn=120, mins=120, live=(i <= 5),
+                       dict(id=f'bk-g1mk-{i}b', name=f'Test {i} · Paper II (General Aptitude)', group=f'Test {i}', qn=120, mins=120, live=(i <= 7),
                             parts=[('men', 'Mental Ability & Aptitude', ['men', 'apt']), ('sci', 'Science & Technology', ['sci']),
                                    ('cur', 'Current Affairs', ['cur'])]))]),
   # Anil, 8 Nov 2026: "start group-2 prelims test series ... suggest a name, no of exams ... add few exams"; "add info from our existing
