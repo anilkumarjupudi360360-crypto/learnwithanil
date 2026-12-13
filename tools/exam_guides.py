@@ -36,6 +36,10 @@ def _pct(a, b):
     return f'{(100.0 * a / b):.1f}%' if b else '–'
 
 
+def _count(n):
+    return 'only' if n == 1 else str(n)   # "the only ... paper", not "the 1 ... paper"
+
+
 def _ands(xs):
     return ', '.join(xs[:-1]) + ' and ' + xs[-1] if len(xs) > 1 else (xs[0] if xs else '')
 
@@ -67,7 +71,7 @@ def _summary_line(G, name, label, W):
     if not W['total']: return ''
     top = [f'{s[1]} {_pct(n, W["total"])}' for s, n in W['rows'][:3]]
     n = len(W['papers'])
-    return (f'In the {n} {label} paper{"s" if n > 1 else ""} on this site ({_years(W["papers"])}, {W["total"]:,} questions), the biggest subjects were '
+    return (f'In the {_count(n)} {label} paper{"s" if n > 1 else ""} on this site ({_years(W["papers"])}, {W["total"]:,} questions), the biggest subjects were '
             f'{_ands(top)} of all questions.')
 
 
@@ -147,7 +151,7 @@ def page(B, conf, papers, questions, G):
             (s, n) = W['rows'][0]
             tt = W['topics'][0] if W['topics'] else None
             faqs.append((f'Which subject has the most questions in the {G["name"]} {label}?',
-                         f'{s[1]}: {n} of {W["total"]:,} questions ({_pct(n, W["total"])}) in the {len(W["papers"])} {label} paper{"s" if len(W["papers"]) > 1 else ""} on Learn with Anil ({_years(W["papers"])}).'
+                         f'{s[1]}: {n} of {W["total"]:,} questions ({_pct(n, W["total"])}) in the {_count(len(W["papers"]))} {label} paper{"s" if len(W["papers"]) > 1 else ""} on Learn with Anil ({_years(W["papers"])}).'
                          + (f' The most-asked single topic was {tt[0][1]} ({tt[1]} questions).' if tt else '')))
     if faqs:
         body.append('<h2 id="faq">Questions students ask</h2>'
