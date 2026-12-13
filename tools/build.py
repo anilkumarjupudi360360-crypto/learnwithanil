@@ -10852,7 +10852,7 @@ MOCK_PACKS = {
                               'and each test\'s sections can also be taken on their own as sectional tests.'],
                        mocks=[dict(id=f'bk-mkm-{i}-p{p}', name=f'Mains Test {i} · Paper {"III (Arithmetic & Reasoning)" if p == 3 else "IV (General Studies)"}',
                                    group=f'Mains Test {i}', track='mains-tests', series='Mission Khaki Mains', extra=True, qn=200, mins=180,
-                                   live=(i == 1),   # Test 1 Paper IV on 2 Dec 2026, Paper III on 3 Dec 2026 (private source /home/claude/mkm)
+                                   live=(i == 1 or (i == 2 and p == 4)),   # Test 1 Paper IV on 2 Dec 2026, Paper III on 3 Dec 2026 (private source /home/claude/mkm); Test 2 Paper IV on 13 Dec 2026 (/home/claude/mkm2)
                                    parts=([('ari', 'Arithmetic', ['ari']), ('rea', 'Reasoning & Mental Ability', ['rea'])] if p == 3 else
                                           [('sci', 'General Science', ['sci']), ('cur', 'Current Affairs', ['cur']), ('geo', 'Geography', ['geo']),
                                            ('ih', 'History & Culture', ['ih']), ('pe', 'Polity & Economy', ['pol', 'eco']),
