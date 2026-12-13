@@ -858,6 +858,22 @@ async def main():
         ab_ = open(os.path.join(SITE, 'about.html'), encoding='utf-8').read()
         if '<h1>' not in ab_ or 'Mains answer copies evaluated' not in ab_ or '"ProfilePage"' not in ab_: errors.append('about.html: heading, facts or ProfilePage data missing')
         if 'href="https://learnwithanil.in/about.html"' not in open(os.path.join(SITE, 'appsc-group-2', 'about', 'index.html'), encoding='utf-8').read(): errors.append('about view: canonical is not /about.html')
+        # ChatGPT traffic roadmap W2 (13 Dec 2026): exam guide pages /<exam>/syllabus-exam-pattern.html from src/exam-guides.json
+        _gd = json.load(open(os.path.join(ROOT, 'src', 'exam-guides.json'), encoding='utf-8'))['guides']
+        _llms = open(os.path.join(SITE, 'llms.txt'), encoding='utf-8').read()
+        for g_ in _gd:
+            grel = f'{g_["exam"]}/syllabus-exam-pattern.html'
+            gp = os.path.join(SITE, grel)
+            if not os.path.exists(gp): errors.append(f'{grel}: guide page missing'); continue
+            gh = open(gp, encoding='utf-8').read()
+            if 'href="/"' not in gh: errors.append(f'{grel}: no home link')
+            if 'href="/about.html"' not in gh or 'Updated ' not in gh: errors.append(f'{grel}: byline or Updated date missing')
+            if 'questions per subject' not in gh or '"FAQPage"' not in gh: errors.append(f'{grel}: weightage table or FAQ data missing')
+            if f'/{grel}</loc>' not in smx: errors.append(f'{grel} not in sitemap')
+            if f'/{grel})' not in _llms: errors.append(f'{grel} not in llms.txt')
+            if f'/{grel}"' not in open(os.path.join(SITE, g_['exam'], 'pyqs.html'), encoding='utf-8').read(): errors.append(f'{grel}: not linked from pyqs.html')
+            if f'/{grel}"' not in open(os.path.join(SITE, g_['exam'], 'index.html'), encoding='utf-8').read(): errors.append(f'{grel}: not linked from the exam home')
+        if 'ts-police-constable/syllabus-exam-pattern.html"' not in open(os.path.join(SITE, 'ts-police-constable-answer-key-2026.html'), encoding='utf-8').read(): errors.append('TS PC answer-key page: no link to the guide')
         for rel in ('upsc-cse/mains-pyqs/2025-gs1-q1.html', 'appsc-group-1/mains-pyqs/2025-paper-2-q1a.html', 'upsc-cse/anthropology-pyqs/2025-paper-1-q1a.html'):
             if f'/{rel}</loc>' in smx: errors.append(f'{rel} still in sitemap (single answer pages left it on 13 Dec 2026)')
             h_ = open(os.path.join(SITE, rel), encoding='utf-8').read()

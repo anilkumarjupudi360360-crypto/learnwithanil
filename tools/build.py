@@ -14,6 +14,8 @@ import telegram_channels   # one Telegram channel per exam family (30 Nov 2026)
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, 'src')
 DIST = os.path.join(ROOT, 'dist')
+import exam_guides   # exam guide pages /<exam>/syllabus-exam-pattern.html (ChatGPT traffic roadmap W2, 13 Dec 2026)
+GUIDES = exam_guides.load(SRC)
 SHORT_TITLE_EXAMS = ('bpsc-cce', 'karnataka-fda-sda')   # short <title>s, step 1 (10 Dec 2026); see tools/short_titles.py
 SITE_URL = os.environ.get('SITE_URL', 'https://learnwithanil.in').rstrip('/')
 INSTAGRAM = 'learn_with_anil06'
@@ -5855,6 +5857,8 @@ def main():
                           f'<span class="muted">· {scount[s["id"]]} questions</span></li>' for s in subjects if scount.get(s['id']))
             _ml = (f'<p><a href="{_pb}mocks/">{esc(conf.get("seo") or conf["short"])} mock tests</a> · <a href="{_pb}pyqs.html">All {esc(conf.get("seo") or conf["short"])} PYQs on one page</a></p>'
                    if MOCK_PACKS.get(conf['id']) else f'<p><a href="{_pb}pyqs.html">All {esc(conf.get("seo") or conf["short"])} PYQs on one page</a></p>')
+            if conf['id'] in GUIDES:   # the exam's guide page (ChatGPT traffic roadmap W2, 13 Dec 2026)
+                _ml += f'<p><a href="/{exam_guides.rel_of(conf)}">{esc(GUIDES[conf["id"]]["name"])} syllabus &amp; exam pattern, with topic weightage from previous papers</a></p>'
             pyq_links = (f'  <section class="wrap section" id="pyq-links">\n    <div class="section-title"><h2>{esc(conf.get("seo") or conf["short"])} question papers and subject-wise PYQs</h2></div>\n'
                          f'    <div class="card" style="padding:16px 20px"><h3 style="margin:0 0 8px">Previous year question papers with answers</h3><ul style="margin:0 0 14px;padding-left:20px;line-height:1.8">{_pl}</ul>'
                          + (f'<h3 style="margin:0 0 8px">Subject-wise previous year questions</h3><ul style="margin:0 0 14px;padding-left:20px;line-height:1.8">{_sl}</ul>' if _sl else '')
@@ -6098,6 +6102,7 @@ def main():
     import kfs_notes   # free chapter notes from the KEA FDA & SDA books, /karnataka-fda-sda/notes/<slug>.html (Anil, 9 Dec 2026)
     _kc = next((c for c, _, _ in loaded if c['id'] == 'karnataka-fda-sda'), None)
     if _kc: notifs.update(kfs_notes.build(static_page, _kc, DIST, SITE_URL, esc))
+    notifs.update(exam_guides.build(sys.modules[__name__], loaded, DIST))   # syllabus & exam pattern guides (ChatGPT roadmap W2)
     mocks = {}
     for c, ps, qs in loaded:
         if not any(p['fmt'] == 'mcq' for p in ps) and not c.get('mockonly'): continue
@@ -8470,6 +8475,8 @@ def llms_txt(loaded, grand):
     if bl: L += ['', '## Study material (PDF books by Jupudi Anil Kumar)'] + bl
     nc = _ncert().llms_lines(sys.modules[__name__], loaded)   # NCERT Class 11 & 12 chapter-wise MCQs (Anil, 16 Nov 2026)
     if nc: L += ['', '## NCERT Class 11 and 12 chapter-wise MCQs (written by Learn with Anil)'] + nc
+    gl = exam_guides.llms_lines(sys.modules[__name__], loaded)
+    if gl: L += ['', '## Exam guides: syllabus, exam pattern and topic weightage from previous papers'] + gl
     L += ['', '## Pages for each recruiting board']
     for rel, X in LANDINGS.items():
         if any(c['board'] == X['board'] for c in exams): L.append(f'- [{X["title"].split(" | ")[0]}]({SITE_URL}/{rel})')
@@ -10687,6 +10694,8 @@ def notif_page(loaded, rel):
     if N.get('related'):   # other pages for the same exam (hall ticket, answer key, syllabus, salary…)
         body.append('<h2>More on this exam</h2><ul>' + ''.join(f'<li><a href="/{r}">{esc(re.sub("<[^>]+>", "", NOTIFS[r]["h1"]))}</a></li>'
                                                             for r in N['related'] if r in NOTIFS and r != rel) + '</ul>')
+    if conf and conf['id'] in GUIDES:   # every news / key page of the exam links its guide (ChatGPT roadmap W3, 13 Dec 2026)
+        body.append(f'<p class="note"><b>Syllabus, exam pattern and topic weightage:</b> <a href="/{exam_guides.rel_of(conf)}">{esc(GUIDES[conf["id"]]["title"])}</a></p>')
     if conf and conf.get('mockonly'):
         if not N.get('no_practice'):
             body.append(f'<h2>Practise with mock tests</h2><p>{esc(board)} does not publish its question papers, so Learn with Anil writes its own full-length '
@@ -12367,7 +12376,9 @@ def pyq_page(conf, papers, questions):
               + '</section>')
     banner = (f'<p class="card" style="padding:14px 16px;margin:0 0 16px;background:#E8F6EE;border:1px solid #9FD8B8;font-size:16px"><b>🎉 {esc((FREE_PAPERS_NOTE.format(free=ftx[0], locked=ftx[1], price=PAY["pyq_price"]) if part else FREE_PYQ_NOTE.format(seo=seo, price=PAY["pyq_price"])))}</b></p>'
               if free else '')
-    body = (banner + course + free_sample_html(conf, papers, questions, sample)
+    guide = (f'<p class="note"><b>Syllabus, exam pattern and topic weightage:</b> <a href="/{exam_guides.rel_of(conf)}">{esc(GUIDES[conf["id"]]["name"])} syllabus &amp; exam pattern, with the questions per subject in these papers</a></p>'
+             if conf['id'] in GUIDES else '')   # ChatGPT roadmap W2 (13 Dec 2026)
+    body = (banner + guide + course + free_sample_html(conf, papers, questions, sample)
             + '<h2>Practise by subject and topic</h2><p>' + ((f'Free with {ftx[0]} (all papers with the All-in-One Pass)') if part else 'Free' if free else 'With the All-in-One Pass') + ': pick a subject to build a quiz from every paper, or build your own topic-wise quiz.</p>'
             + subjects_html(conf, questions) + features_html(pb, ('practice',))
             + f'<h2>Practise your mistakes</h2><p>{TOOLS_NOTE}</p>' + features_html(pb, ('mistakes',))

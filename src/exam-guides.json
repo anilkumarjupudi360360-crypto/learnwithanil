@@ -1,0 +1,268 @@
+{
+  "_about": "Exam guide pages, /<exam>/syllabus-exam-pattern.html (ChatGPT traffic roadmap W2, 13 Dec 2026). Read by tools/exam_guides.py. Facts only from the official notification named in 'source'; the topic weightage is counted by the build from the site's own subject tags (groups -> paper ids). Never add cut-offs, dates or numbers that the board did not publish.",
+  "guides": [
+    {
+      "exam": "ts-police-constable",
+      "updated": "13 December 2026",
+      "name": "TS Police Constable",
+      "title": "TS Police Constable Syllabus & Exam Pattern 2026 (Topic Weightage from PYQs)",
+      "desc": "TS Police Constable 2026 syllabus and exam pattern from TGPRB's notification Rc.No.189/2026: 200-question prelims (3 hours, 0.2 negative mark), PMT/PET, final exam, age limit, Intermediate qualification, pay ₹24,280–72,850, and subject-wise topic weightage counted from {n} previous TSLPRB papers.",
+      "h1": "TS Police Constable syllabus and exam pattern 2026, with topic weightage from previous papers",
+      "lede": "The TS Police Constable Preliminary Written Test is one objective OMR paper of 200 questions for 200 marks in 3 hours, with 0.2 of a mark cut for each wrong answer, on English, Arithmetic, Reasoning, General Science, History, Geography, Polity and Economy, current events and Telangana (TGPRB notification Rc.No.189/2026 of 29 July 2026). The 2026 prelims is on Sunday, 20 December 2026, 10 am to 1 pm (TGPRB, 10 December 2026).",
+      "pattern_head": ["Stage", "What it is", "Questions · marks · time", "To qualify"],
+      "pattern": [
+        ["1. Preliminary Written Test", "One objective paper on an OMR sheet, in English–Telugu or English–Urdu", "200 · 200 · 3 hours", "30% for OC and EWS (60 marks), 25% for BC (50), 20% for SC, ST, Ex-Servicemen and Home Guards (40). Qualifying only"],
+        ["2. Physical Measurement & Efficiency Tests", "Height; a 1,600 m run (men) or 800 m run (women); long jump; shot put", "–", "Qualifying. For AR, SAR CPL and SPF constable posts the run is scored"],
+        ["3. Final Written Examination", "One objective paper on an OMR sheet, same languages; the prelims subjects plus a Personality Test", "3 hours · 200 marks (PC Civil, Fire Fighter, Warder) or 100 marks (AR, SAR CPL, SPF)", "40% for OC and EWS, 35% for BC, 30% for SC, ST and Ex-Servicemen. These marks decide the merit"]
+      ],
+      "pattern_note": "Negative marking in the prelims: 20% of a question's mark (0.2) is deducted for each wrong answer; an unanswered question gets zero. If a question is deleted, its marks are shared out in proportion. The English questions are printed in English only, even in the Telugu and Urdu versions.",
+      "syllabus_intro": "TGPRB's syllabus (Annexure II of the notification) is set at Intermediate standard. The board says it is not bound by any textbook. In plain words, the prelims covers:",
+      "syllabus": [
+        ["English", "Grammar, vocabulary and comprehension. These questions are asked in English only."],
+        ["Arithmetic", "Numbers, percentages, ratio, interest, time and work, speed and distance, mensuration and simple data."],
+        ["Reasoning / Mental Ability", "Series, analogies, coding, directions, blood relations, puzzles and picture-based questions."],
+        ["General Science", "Everyday physics, chemistry and biology, health, and science and technology."],
+        ["History of India, Indian culture and the Indian National Movement", "Ancient, medieval and modern India, art and culture, and the freedom struggle."],
+        ["Geography", "Principles of geography and the geography of India."],
+        ["Indian Polity and Economy", "The Constitution, government and courts, local bodies, and basic economics, banking and schemes."],
+        ["Current events", "Events of national and international importance."],
+        ["Telangana", "Topics specific to Telangana: history, culture, the Telangana movement, geography, economy and schemes."]
+      ],
+      "syllabus_note": "The Final Written Examination has the same subjects plus a Personality Test: ethics, sensitivity to gender and weaker sections, social awareness and emotional intelligence (Annexure III).",
+      "eligibility": [
+        ["Qualification", "Intermediate (10+2) or an equivalent examination recognised by the State, passed on or before 29 July 2026. A higher qualification is also fine."],
+        ["Age", "At least 18 and below 22 on 1 July 2026. G.O.Ms.No.87 of 18 May 2026 adds 5 years to the upper limit for uniformed services, so below 27 for open-category candidates."],
+        ["Age relaxation", "SC, ST, BC and EWS: 5 more years. Ex-Servicemen: 3 years plus their service. Telangana government employees: their regular service, up to 5 years. NCC instructors: 3 years plus NCC service. Home Guards: below 40."],
+        ["Date of birth", "Taken only from the SSC (Class 10) certificate."]
+      ],
+      "pay": "Pay scale ₹24,280 – ₹72,850 a month for every post in this notification; a stipend is paid during training. TGPRB puts the starting annual pay of a constable at about ₹4.21 lakh to ₹4.59 lakh including HRA (press note of 8 September 2026).",
+      "selection": [
+        "Preliminary Written Test: qualifying only; there is no cut-off beyond the qualifying marks.",
+        "Physical Measurement Test: height at least 167.6 cm for men and 152.5 cm for women (160 cm and 150 cm for ST candidates of the notified agency areas).",
+        "Physical Efficiency Test: 1,600 m in 7 min 15 s for men (9 min 30 s for Ex-Servicemen) or 800 m in 5 min 20 s for women; long jump (4 m men, 2.5 m women) and shot put (6 m men, 4 m women) are qualifying.",
+        "Final Written Examination: decides the merit (for AR, SAR CPL and SPF posts the scored run counts too).",
+        "Certificate verification, then provisional selection subject to medical fitness and a check of antecedents, then training. 95% of the posts go to local candidates; a tie goes to the older candidate."
+      ],
+      "groups": [
+        {"label": "Preliminary Written Test", "papers": ["p2022", "p2018", "p2016"]},
+        {"label": "Final Written Examination", "papers": ["p2023", "p2019f", "p2016f"]}
+      ],
+      "faqs": [
+        ["What is the syllabus for the TS Police Constable exam 2026?", "English, Arithmetic, Reasoning / Mental Ability, General Science, History of India, Indian culture and the National Movement, Geography, Indian Polity and Economy, current events, and Telangana topics, at Intermediate standard (TGPRB notification Rc.No.189/2026). The final exam adds a Personality Test."],
+        ["How many questions are there in the TS Police Constable prelims?", "200 objective questions for 200 marks in 3 hours, with 0.2 of a mark cut for each wrong answer."],
+        ["Can I write the TS Constable exam in Telugu?", "Yes. The question booklet is in English–Telugu or English–Urdu, but the English-language questions are printed in English only."],
+        ["What is the qualification for TS Police Constable 2026?", "A pass in Intermediate (10+2) or an equivalent examination on or before 29 July 2026."],
+        ["What is the age limit for TS Police Constable 2026?", "At least 18 and below 22 on 1 July 2026, plus 5 years for uniformed services under G.O.Ms.No.87 (below 27), with 5 more years for SC, ST, BC and EWS candidates."]
+      ],
+      "links": [
+        ["TS Police Constable hall ticket and exam date 2026", "/ts-police-constable-exam-date-hall-ticket-2026.html"],
+        ["TS Police Constable answer key 2026 and score calculator", "/ts-police-constable-answer-key-2026.html"]
+      ],
+      "source": ["https://www.tgprb.in/SI_PC_2026/PC%20(Civil%20et%20al)%202026%20Notification%20dated%2029-07-2026.pdf", "TGPRB Notification Rc.No.189/Rect./Rect-2/2026 (SCT PC Civil and equivalent posts), dated 29 July 2026"],
+      "more_src": [
+        ["https://www.tgprb.in/SI_PC_2026/Press%20Note%20dated%2008-09-2026.pdf", "TGPRB press note of 8 September 2026 (starting pay)"],
+        ["https://www.ntnews.com/telangana/telangana-police-constable-preliminary-exam-scheduled-for-december-20-over-3-89-lakh-candidates-to-appear-2581371", "Namasthe Telangana, 11 December 2026 (TGPRB statement of 10 December: exam on 20 December, 10 am–1 pm)"]
+      ],
+      "site": "tgprb.in",
+      "board": "TGPRB"
+    },
+    {
+      "exam": "ts-police-si",
+      "updated": "13 December 2026",
+      "name": "TS Police SI",
+      "title": "TS Police SI Syllabus & Exam Pattern 2026 (Topic Weightage from PYQs)",
+      "desc": "TS Police SI 2026 syllabus and exam pattern from TGPRB's notification Rc.No.225/2026: 200-question prelims (Arithmetic & Reasoning 100, General Studies 100), PMT/PET, four final papers, degree and age 21–25 (+5), pay ₹42,300–1,15,270, and topic weightage from {n} previous TSLPRB papers.",
+      "h1": "TS Police SI syllabus and exam pattern 2026, with topic weightage from previous papers",
+      "lede": "The TS Police SI Preliminary Written Test is one OMR paper of 200 questions for 200 marks in 3 hours: Part A Arithmetic and Reasoning / Mental Ability (100 questions) and Part B General Studies (100 questions), with 0.2 of a mark cut for each wrong answer. Selection is decided by the Final Written Examination: Paper III Arithmetic & Reasoning and Paper IV General Studies, 200 marks each (TGPRB notification Rc.No.225/2026 of 29 July 2026).",
+      "pattern_head": ["Stage", "What it is", "Questions · marks · time", "To qualify"],
+      "pattern": [
+        ["1. Preliminary Written Test", "Part A Arithmetic and Test of Reasoning / Mental Ability (100 questions); Part B General Studies (100 questions); OMR, English–Telugu or English–Urdu", "200 · 200 · 3 hours", "30% for OC and EWS (60 marks), 25% for BC (50), 20% for SC, ST and Ex-Servicemen (40). Qualifying only"],
+        ["2. Physical Measurement & Efficiency Tests", "Height; a 1,600 m run (men) or 800 m run (women); long jump; shot put", "–", "Qualifying only for SI (Civil)"],
+        ["3. Final Written Examination, Paper I", "English: Part A objective (25 marks) and Part B descriptive (75 marks)", "100 marks", "Qualifying; not counted in the merit"],
+        ["Paper II", "Telugu or Urdu, in the same form as Paper I", "100 marks", "Qualifying; not counted in the merit"],
+        ["Paper III", "Arithmetic and Test of Reasoning / Mental Ability", "200 · 200", "Counted in the merit"],
+        ["Paper IV", "General Studies, with a Personality Test part", "200 · 200", "Counted in the merit"]
+      ],
+      "pattern_note": "In every final paper you need 40% (OC, EWS), 35% (BC) or 30% (SC, ST, Ex-Servicemen). The final merit for SI (Civil) is the total of Papers III and IV only. In the prelims, 0.2 of a mark is cut for each wrong answer and an unanswered question gets zero.",
+      "syllabus_intro": "TGPRB's syllabus is in Annexure II (prelims) and Annexure III (final exam) of the notification. In plain words:",
+      "syllabus": [
+        ["Part A: Arithmetic", "Number system, simple and compound interest, time and work, mensuration and other school-level arithmetic."],
+        ["Part A: Reasoning / Mental Ability", "Analogies, series, coding, spatial visualisation, visual memory and logical puzzles."],
+        ["Part B: General Science", "Everyday physics, chemistry and biology, and science and technology."],
+        ["Part B: Current events", "Events of national and international importance."],
+        ["Part B: History of India", "Including the Indian National Movement."],
+        ["Part B: Geography", "India and the world."],
+        ["Part B: Indian Polity and Economy", "The Constitution, government and courts, and the Indian economy."],
+        ["Part B: Telangana Movement and State Formation", "The history of the movement and how the State was formed."]
+      ],
+      "syllabus_note": "Paper III of the final exam has the same Arithmetic and Reasoning syllabus in more depth; Paper IV has the General Studies subjects plus a Personality Test.",
+      "eligibility": [
+        ["Qualification", "A degree from a university in India, or an equivalent qualification, held on or before 29 July 2026 (a provisional certificate issued by that date is accepted; a distance-education degree needs UGC/AICTE/DEC recognition)."],
+        ["Age", "At least 21 and below 25 on 1 July 2026. G.O.Ms.No.87 of 18 May 2026 adds 5 years to the upper limit for uniformed services, so below 30 for open-category candidates."],
+        ["Age relaxation", "SC, ST, BC and EWS: 5 more years. Ex-Servicemen: 3 years plus their service. Telangana government employees: their regular service, up to 5 years. NCC instructors: 3 years plus NCC service."]
+      ],
+      "pay_table": [
+        ["SCT SI (Civil); SI, Special Protection Force", "₹42,300 – ₹1,15,270"],
+        ["Station Fire Officer; Deputy Jailor", "₹38,890 – ₹1,12,510"]
+      ],
+      "pay": "A stipend is paid during training. TGPRB puts the starting annual pay of an SI (Police / SPF) at about ₹7.34 lakh to ₹8.0 lakh including HRA (press note of 8 September 2026).",
+      "selection": [
+        "Preliminary Written Test: qualifying only.",
+        "Physical Measurement Test: height at least 167.6 cm for men and 152.5 cm for women.",
+        "Physical Efficiency Test: 1,600 m in 7 min 15 s for men or 800 m in 5 min 20 s for women; long jump and shot put; all qualifying for SI (Civil).",
+        "Final Written Examination: Papers I and II qualifying; the total of Papers III and IV decides the merit.",
+        "Certificate verification, then provisional selection subject to medical fitness and antecedents. 95% of the posts in each zone go to its local candidates; a tie goes to the older candidate."
+      ],
+      "groups": [
+        {"label": "Preliminary Written Test", "papers": ["s2022"]},
+        {"label": "Final Written Examination, Paper III (Arithmetic & Reasoning)", "papers": ["s2023c"]},
+        {"label": "Final Written Examination, Paper IV (General Studies)", "papers": ["s2023d"]}
+      ],
+      "faqs": [
+        ["What is the syllabus for the TS SI prelims 2026?", "Part A Arithmetic and Reasoning / Mental Ability (100 questions) and Part B General Studies (100 questions): General Science, current events, History of India including the National Movement, Geography, Indian Polity and Economy, and the Telangana Movement and State Formation (TGPRB notification Rc.No.225/2026)."],
+        ["Do TS SI prelims marks count in the final selection?", "No. The prelims is qualifying only. The merit for SI (Civil) is the total of Final Written Examination Papers III and IV."],
+        ["What is the qualification for TS SI 2026?", "A degree from a recognised university in India, held on or before 29 July 2026."],
+        ["What is the age limit for TS SI 2026?", "At least 21 and below 25 on 1 July 2026, plus 5 years for uniformed services under G.O.Ms.No.87 (below 30), with 5 more years for SC, ST, BC and EWS candidates."],
+        ["Are the English and Telugu papers counted in TS SI?", "No. Paper I English and Paper II Telugu or Urdu are qualifying only: you need the minimum mark in each, but they are not added to the merit."]
+      ],
+      "links": [
+        ["TS Police SI answer key 2026 (prelims of 29 November)", "/ts-police-si-answer-key-2026.html"],
+        ["TS SI 2026 marks checker", "/ts-police-si-key-2026-marks-checker.html"],
+        ["TS Police SI exam date and hall ticket 2026", "/ts-police-si-exam-date-hall-ticket-2026.html"]
+      ],
+      "source": ["https://www.tgprb.in/SI_PC_2026/SI%20(Civil%20et%20al)%202026%20Notification%20dated%2029-07-2026.pdf", "TGPRB Notification Rc.No.225/Rect./Rect-1/2026 (SCT SI Civil and equivalent posts), dated 29 July 2026"],
+      "more_src": [
+        ["https://www.tgprb.in/SI_PC_2026/Press%20Note%20dated%2008-09-2026.pdf", "TGPRB press note of 8 September 2026 (starting pay)"]
+      ],
+      "site": "tgprb.in",
+      "board": "TGPRB"
+    },
+    {
+      "exam": "upsc-epfo",
+      "updated": "13 December 2026",
+      "name": "UPSC EPFO APFC",
+      "title": "UPSC EPFO APFC Syllabus & Exam Pattern 2026 (Topic Weightage from PYQs)",
+      "desc": "UPSC EPFO APFC 2026 syllabus and exam pattern from Special Advertisement No. 52/2026: 2-hour objective test (300 marks, 1/3 negative), interview 100, merit 75:25, nine syllabus areas, age and degree, Level 10 pay, and subject-wise weightage counted from {n} previous UPSC EPFO papers.",
+      "h1": "UPSC EPFO APFC syllabus and exam pattern 2026, with topic weightage from previous papers",
+      "lede": "The UPSC EPFO Assistant Provident Fund Commissioner (APFC) Recruitment Test is a 2-hour objective paper of 300 marks in English and Hindi, with one-third of a question's marks cut for each wrong answer, followed by a 100-mark interview; the final merit is Test 75% : Interview 25% (UPSC Special Advertisement No. 52/2026). The test for the 80 posts of 2026 is on Sunday, 20 December 2026.",
+      "pattern_head": ["Stage", "What it is", "Marks", "Rule"],
+      "pattern": [
+        ["1. Recruitment Test", "Objective multiple-choice questions, 2 hours, pen and paper, English and Hindi. All questions carry equal marks; the 2023 and 2025 tests had 120 questions of 2.5 marks each", "300", "One-third of a question's marks is cut for each wrong answer; a blank answer loses nothing. UPSC fixes the minimum mark to be called for the interview"],
+        ["2. Interview", "Personality test by a UPSC board", "100", "Minimum 50 for UR, 45 for OBC, 40 for SC, ST and PwBD"],
+        ["Final merit", "Recruitment Test and interview combined", "Test 75% : Interview 25%", "You must reach your category's minimum in both stages"]
+      ],
+      "pattern_note": "The number of questions is not fixed in the advertisement. The 2023 APFC and 2025 APFC & EO/AO tests on this site each had 120 questions.",
+      "syllabus_intro": "The advertisement lists nine areas for the Recruitment Test, word for word below, each with a plain-words note:",
+      "syllabus": [
+        ["General English", "Grammar, vocabulary, sentence arrangement and reading comprehension."],
+        ["Indian Culture, Heritage and Freedom Movements", "Art, architecture and culture of India, and the freedom struggle."],
+        ["Developmental Issues and Present Trends in Indian Economy", "Growth, inflation, budget and taxes, banking, poverty, employment and government schemes."],
+        ["Governance and Constitution of India", "The Constitution, Parliament, courts, federalism and constitutional bodies."],
+        ["General Science and Basic Knowledge of Computer Applications", "Everyday science and the basics of computers and software."],
+        ["Elementary Mathematics, Statistics and General Mental Ability", "Arithmetic, simple statistics, data and reasoning."],
+        ["Industrial Relations, Labour Codes and Social Security in India", "The four labour codes, trade unions, disputes, EPF, ESI, pensions and social security schemes."],
+        ["Principles of Accountancy, Auditing and Insurance", "Book-keeping, financial statements, depreciation, audit and insurance basics."],
+        ["Current Events of National and International Importance", "Recent national and world events, reports and appointments."]
+      ],
+      "syllabus_note": "The 2026 list adds Auditing and Insurance to accountancy and names the Labour Codes; the older papers on this site were set on the earlier list, which had the same subjects otherwise.",
+      "eligibility": [
+        ["Qualification", "A degree of a recognised university or equivalent. A diploma in Company Law, Labour Laws or Public Administration is desirable."],
+        ["Age", "Not more than 35 years for UR and EWS, 38 for OBC and 40 for SC and ST, on the closing date for applications."],
+        ["Age relaxation", "Persons with benchmark disabilities: up to 10 more years (maximum 56). EPFO employees: up to 5 years."]
+      ],
+      "pay": "Level 10 of the Pay Matrix (7th Central Pay Commission); the starting basic pay at Level 10 is ₹56,100 a month, plus allowances.",
+      "selection": [
+        "Apply online on UPSC's ORA portal (the 2026 window closed in September 2026).",
+        "Write the Recruitment Test (Sunday, 20 December 2026 for the 2026 posts).",
+        "Candidates above UPSC's minimum in the test are called for the interview.",
+        "Final merit: Recruitment Test 75% and interview 25%, with the category minimums in both."
+      ],
+      "groups": [
+        {"label": "APFC and EO/AO Recruitment Tests (2017–2025)", "papers": ["epfo25", "apfc23", "eoao23", "eoao21", "eoao17"]}
+      ],
+      "faqs": [
+        ["What is the syllabus of UPSC EPFO APFC 2026?", "Nine areas: General English; Indian Culture, Heritage and Freedom Movements; Developmental Issues and Present Trends in Indian Economy; Governance and Constitution of India; General Science and Basic Knowledge of Computer Applications; Elementary Mathematics, Statistics and General Mental Ability; Industrial Relations, Labour Codes and Social Security in India; Principles of Accountancy, Auditing and Insurance; and Current Events (Special Advertisement No. 52/2026)."],
+        ["Is there negative marking in the UPSC EPFO exam?", "Yes. One-third of the marks of a question is deducted for each wrong answer. An unanswered question loses nothing."],
+        ["What is the weightage of the interview in UPSC APFC?", "25%. The Recruitment Test (300 marks) carries 75% and the interview (100 marks) 25% in the final merit."],
+        ["What is the age limit for UPSC APFC 2026?", "35 years for UR and EWS, 38 for OBC and 40 for SC and ST on the closing date for applications, with up to 10 more years for persons with benchmark disabilities."],
+        ["Is the EPFO test in Hindi?", "Yes. The Recruitment Test is set in English and Hindi."]
+      ],
+      "links": [
+        ["UPSC EPFO APFC 2026: exam on 20 December, 80 posts", "/upsc-epfo-apfc-2026-notification.html"]
+      ],
+      "source": ["https://upsc.gov.in/sites/default/files/AdvtNo-52-2026-Special-Engl-210826.pdf", "UPSC Special Advertisement No. 52/2026 (Assistant Provident Fund Commissioner, EPFO), August 2026"],
+      "more_src": [],
+      "site": "upsc.gov.in",
+      "board": "UPSC"
+    },
+    {
+      "exam": "karnataka-fda-sda",
+      "updated": "13 December 2026",
+      "name": "KEA FDA & SDA",
+      "title": "KEA FDA SDA Syllabus & Exam Pattern 2026 (Topic Weightage from PYQs)",
+      "desc": "KEA FDA and SDA 2026 syllabus and exam pattern from KEA's notifications of 29 October 2026: Paper-1 General Knowledge and Paper-2 Kannada, English & Computer (100 questions each, 1/4 negative), Kannada test, age 18–40, pay, and subject-wise topic weightage counted from {n} previous KEA papers.",
+      "h1": "KEA FDA and SDA syllabus and exam pattern 2026, with topic weightage from previous papers",
+      "lede": "The KEA FDA and SDA competitive exam has two OMR papers of 100 questions and 100 marks, 2 hours each: Paper-1 General Knowledge and Paper-2 General Kannada, General English and Computer Knowledge, with a quarter mark cut for each wrong answer and at least 35% needed (KEA notifications of 29 October 2026). The Kannada language test is on 8 January 2027; FDA-level papers are on 9 and 10 January and SDA-level papers on 16 and 17 January 2027.",
+      "pattern_head": ["Paper", "Subjects", "Questions · marks · time", "Rule"],
+      "pattern": [
+        ["Paper-1", "General Knowledge", "100 · 100 · 2 hours (10.30 am to 12.30 pm)", "Objective, OMR, four options"],
+        ["Paper-2", "General Kannada, General English and Computer Knowledge", "100 · 100 · 2 hours (2.30 to 4.30 pm)", "Objective, OMR, four options"],
+        ["Kannada language test", "SSLC first-language Kannada standard", "150 marks", "Qualifying only: at least 50 marks. Not needed if you are exempt"]
+      ],
+      "pattern_note": "A quarter mark is cut for each wrong answer. A question left blank also loses a quarter mark unless you shade its fifth (\"not attempted\") circle, for which 5 extra minutes are given. You need at least 35% in the competitive exam; selection is on its total marks.",
+      "syllabus_intro": "KEA's notifications give the subjects of each paper. In plain words:",
+      "syllabus": [
+        ["Paper-1: Current events", "Karnataka, national and international events."],
+        ["Paper-1: General science and environment", "Everyday science, technology and the environment."],
+        ["Paper-1: Geography", "India and Karnataka."],
+        ["Paper-1: History", "Indian and Karnataka history and culture."],
+        ["Paper-1: Indian Constitution and public administration", "The Constitution, government, courts and administration."],
+        ["Paper-1: Karnataka economy, rural development and Panchayat Raj", "Karnataka's economy, co-operation, rural development and local government."],
+        ["Paper-1: Land reforms and social change in Karnataka", "Land reform laws and social reform movements of Karnataka."],
+        ["Paper-1: IT in governance and mental ability", "e-governance, plus arithmetic and reasoning questions."],
+        ["Paper-2: General Kannada", "Kannada grammar, vocabulary and literature."],
+        ["Paper-2: General English", "English grammar, vocabulary and usage."],
+        ["Paper-2: Computer Knowledge", "Computer basics, MS Office, internet and security."]
+      ],
+      "syllabus_note": "Candidates who studied Kannada as a first or second language at SSLC or above, studied in Kannada medium, or passed the compulsory Kannada test earlier are exempt from the Kannada language test.",
+      "eligibility": [
+        ["Qualification", "FDA level (notifications 14 and 15): a degree; some posts need a specific degree (for example B.Com, BBM or BBA for Accounts Assistant). SDA level (notifications 16 and 17): II PUC or an equivalent."],
+        ["Age", "At least 18; at most 40 for General Merit, 43 for Categories 2A, 2B, 3A and 3B, and 45 for SC, ST and Category-1, on the last date fixed for applications. These limits include the one-time five-year relaxation of the Government order of 29 January 2026."],
+        ["Age relaxation", "Persons with disabilities, widows and Karnataka government employees get further relaxation."]
+      ],
+      "pay_table": [
+        ["SDA, Junior Assistant and equal posts", "₹34,100 – ₹67,600"],
+        ["FDA, Accounts Assistant, Warden, Hostel Superintendent, GP Secretary Grade-1 and equal posts", "₹44,425 – ₹83,700"]
+      ],
+      "pay": "A few FDA-level posts pay more, as listed in KEA's notification (for example Assistant ₹49,050 – ₹92,500).",
+      "selection": [
+        "Kannada language test (only if you are not exempt): qualifying, at least 50 of 150 marks.",
+        "Competitive exam: Paper-1 and Paper-2; at least 35% needed.",
+        "Merit list on the total marks, by reservation.",
+        "KEA's online counselling (post options) and document verification."
+      ],
+      "groups": [
+        {"label": "Paper-1 General Knowledge", "papers": ["e26g", "k22g", "s25g", "f11g", "d21g", "l23g", "b29g"]},
+        {"label": "Paper-2 Kannada, English & Computer Knowledge", "papers": ["e26k", "k22k", "s25k", "f11k", "d21k", "l23k", "b29k"]}
+      ],
+      "faqs": [
+        ["What is the KEA FDA SDA syllabus 2026?", "Paper-1 General Knowledge: current events, general science, geography, Indian and Karnataka history, the Constitution and public administration, Karnataka economy, rural development and Panchayat Raj, land reforms and social change, IT in governance, environment and mental ability. Paper-2: General Kannada, General English and Computer Knowledge."],
+        ["Is the FDA and SDA syllabus the same?", "Yes, the subjects and pattern are the same. FDA-level and SDA-level candidates write separate papers on different days, and FDA posts need a degree while SDA posts need II PUC."],
+        ["Is there negative marking in KEA FDA SDA?", "Yes. A quarter mark is cut for each wrong answer, and a blank answer also loses a quarter mark unless you shade the fifth circle."],
+        ["What is the minimum mark to pass KEA FDA SDA?", "At least 35% in the competitive exam, and at least 50 of 150 in the Kannada language test if you have to write it."],
+        ["What is the age limit for KEA FDA SDA 2026?", "18 to 40 for General Merit, 43 for 2A/2B/3A/3B and 45 for SC, ST and Category-1, on the last date fixed for applications."]
+      ],
+      "links": [
+        ["KEA FDA SDA notification 2026: 5,544 posts", "/kea-fda-sda-notification-2026.html"],
+        ["KEA FDA SDA exam: questions students ask, answered", "/karnataka-fda-sda/faq.html"],
+        ["KEA FDA SDA free notes (Karnataka GK and computers)", "/karnataka-fda-sda/notes/free/"]
+      ],
+      "source": ["https://cetonline.karnataka.gov.in/kea/gpcfdasdarpc2026", "KEA notifications ED/KEA/14 and 16/Recruitment/2026 (rest of Karnataka), 29 October 2026"],
+      "more_src": [
+        ["https://cetonline.karnataka.gov.in/kea/gpcfdasdakk2026", "KEA notifications ED/KEA/15 and 17/Recruitment/2026 (Kalyana Karnataka), 29 October 2026"]
+      ],
+      "site": "cetonline.karnataka.gov.in/kea",
+      "board": "KEA"
+    }
+  ]
+}
