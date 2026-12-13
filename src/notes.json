@@ -905,6 +905,92 @@
   "free": "/LearnWithAnil-Indian-Economy-Short-Notes-KEA-FDA-SDA-Free-Sample.pdf"
  },
  {
+  "id": "kgsci-en",
+  "lang": "en",
+  "vol": null,
+  "series": "KEA FDA & SDA · Paper 1 General Knowledge",
+  "subject": "General Science",
+  "title": "General Science – Short Notes for KEA FDA & SDA",
+  "title_en": "General Science – Short Notes for KEA FDA & SDA",
+  "subtitle": "Short, crisp exam notes built on KEA's own questions: motion and force, heat, sound and light, electricity, matter and metals, chemistry in daily life, cells, plants and animals, the human body and health, and science in the news, with all 94 KEA science questions of 2025–26 and KEA's official answers",
+  "medium": "English Medium",
+  "medium_en": "English Medium",
+  "product": "General Science – Short Notes for KEA FDA & SDA, 2026-27 (English Medium)",
+  "pages": 33,
+  "chapters": [
+   "Motion, Force, Work & Pressure",
+   "Heat, Sound & Light",
+   "Electricity, Instruments & Discoveries",
+   "Matter, Reactions & Metals",
+   "Chemistry in Everyday Life",
+   "Cells, Plants & Animals",
+   "Human Body, Health & Biotechnology",
+   "Science & Technology in the News"
+  ],
+  "pyqs": 94,
+  "price": 45,
+  "syllabus": "KEA FDA & SDA · Paper 1 General Knowledge (physics, chemistry, biology, science and technology) · also KPSC Group-C, VAO, PDO and other Karnataka exams",
+  "badge": "KEA FDA & SDA",
+  "subject_label": "General Science (short notes)",
+  "chapters_label": "8 short chapters · all 94 KEA science questions (2025–26) with official answers · ★ marks every fact KEA has asked · 40 practice MCQs",
+  "product_en": "General Science – Short Notes for KEA FDA & SDA, 2026-27 (English Medium)",
+  "cover": "notes-kgsci-en-cover.jpg",
+  "samples": [
+   "notes-kgsci-en-p1.jpg",
+   "notes-kgsci-en-p2.jpg"
+  ],
+  "buy": "",
+  "exams": [
+   "karnataka-fda-sda"
+  ],
+  "free": "/LearnWithAnil-General-Science-Short-Notes-KEA-FDA-SDA-Free-Sample.pdf"
+ },
+ {
+  "id": "kgeng-en",
+  "lang": "en",
+  "vol": null,
+  "series": "KEA FDA & SDA · Paper 2 General English",
+  "subject": "General English",
+  "title": "General English – Short Notes for KEA FDA & SDA",
+  "title_en": "General English – Short Notes for KEA FDA & SDA",
+  "subtitle": "Short, crisp exam notes built on KEA's own questions: parts of speech, articles, tenses, agreement and question tags, prepositions, voice and speech, error spotting, sentence rearrangement, vocabulary, idioms and reading passages, with all 210 KEA English questions of 2025–26 and KEA's official answers",
+  "medium": "English",
+  "medium_en": "English",
+  "product": "General English – Short Notes for KEA FDA & SDA, 2026-27",
+  "pages": 59,
+  "chapters": [
+   "Parts of Speech, Noun Forms & Kinds of Sentences",
+   "Articles & Determiners",
+   "Tenses & Conditionals",
+   "Agreement & Question Tags",
+   "Prepositions, Conjunctions & Comparison",
+   "Voice & Reported Speech",
+   "Error Spotting & Punctuation",
+   "Sentence Rearrangement",
+   "Synonyms, Antonyms & the Right Word",
+   "One-word Substitutes, Spelling & Word-building",
+   "Idioms, Phrasal Verbs & Figures of Speech",
+   "Cloze Tests & Reading Passages"
+  ],
+  "pyqs": 210,
+  "price": 45,
+  "syllabus": "KEA FDA & SDA · Paper 2 General English (grammar, vocabulary, usage, comprehension) · also KPSC Group-C, VAO, PDO and other Karnataka exams",
+  "badge": "KEA FDA & SDA",
+  "subject_label": "General English (short notes)",
+  "chapters_label": "12 short chapters · all 210 KEA English questions (2025–26) with official answers · ★ marks every rule KEA has asked · 60 practice MCQs",
+  "product_en": "General English – Short Notes for KEA FDA & SDA, 2026-27",
+  "cover": "notes-kgeng-en-cover.jpg",
+  "samples": [
+   "notes-kgeng-en-p1.jpg",
+   "notes-kgeng-en-p2.jpg"
+  ],
+  "buy": "",
+  "exams": [
+   "karnataka-fda-sda"
+  ],
+  "free": "/LearnWithAnil-General-English-Short-Notes-KEA-FDA-SDA-Free-Sample.pdf"
+ },
+ {
   "id": "cst-en",
   "lang": "en",
   "vol": null,
