@@ -959,6 +959,9 @@ _N_KK = 'KEA Various Departments Recruitment 2025 (Kalyana Karnataka), Notificat
 # KEA's own scans + keys from its archive (QP2026/QP2025/QP2024 pages; key notices on kearpcrec2026, vdptrechk2025, klc2024). Work files: /home/claude/kfs.
 _N_KEA26 = "KEA's own recruitment of Second Division Assistant posts in its parent cadre (RPC), Notification ED/KEA/07/Ne.Vi./2026 of 19 May 2026"
 _N_KLC = 'Karnataka Legislative Council Secretariat recruitment conducted by KEA, ED/KEA/ADMN/CR-03(02)/2024 (Assistant, Junior Assistant, Computer Operator, Junior Console Operator)'
+_N_B23 = ("KEA recruitment 2023 for boards and corporations (KSEDC / KFCSC / KBOCWWB / MSIL): Junior Assistant (Karnataka Food & Civil Supplies Corporation), "
+          "Second Division Assistant (Building & Other Construction Workers' Welfare Board) and Welfare Organiser (Sainik Welfare) · question text from a "
+          "candidate's copy of KEA's booklet")
 KFS_PAPERS = [
   _kfs('e26g', 'SDA', 'RPC', 1, '26 October 2026', 'A1', 'NHKGS261026M', _N_KEA26, '4 November 2026', 'kea-sda-oct-2026-paper-1.txt', 'kea-sda-october-2026-general-knowledge-question-paper-with-answers',
        label='KEA SDA Oct 2026 (KEA office posts)', short='SDA Oct 2026 · P1', kw='KEA SDA October 2026 General Knowledge'),
@@ -980,6 +983,19 @@ KFS_PAPERS = [
   _kfs('l23k', 'Assistant', 'RPC', 2, '23 March 2025', 'A1', 'AJAE23325', _N_KLC, '', 'klc-assistant-2025-paper-2.txt', 'karnataka-legislative-council-assistant-junior-assistant-2025-kannada-english-computer-question-paper-with-answers',
        year=2025, label='Karnataka Legislative Council Assistant & Jr Assistant 2025', short='KLC Mar 2025 · P2', stage='Assistant / Junior Assistant Paper-2',
        keyname="KEA's final key (9 April 2025)", kw='Karnataka Legislative Council Assistant Junior Assistant 2025 Kannada English Computer'),
+  # 13 Dec 2026 (Anil: add the older FDA/SDA papers; chose KEA 2023 first, online only for papers taken from coaching sites): the SDA /
+  # Junior Assistant papers of KEA's 2023 recruitment for boards and corporations (29 October 2023). KEA never published these booklets;
+  # the text is a candidate's copy (version B3 / C3) as scanned on adda247.com, the answers KEA's final keys of 14 February 2024
+  # (202308GK3, 202308KEC2, karrec23). That copy prints Paper-2's Computer questions (Q71-100) in Kannada only: the English is ours.
+  # The FDA-level papers of 28 October 2023 are only behind Testbook's paywall, so they are not here. No PDF booklet. Work files: /home/claude/k23.
+  _kfs('b29g', 'SDA', 'RPC', 1, '29 October 2023', 'B3', '202308GK3', _N_B23, '', 'kea-boards-sda-2023-paper-1.txt',
+       'kea-sda-junior-assistant-2023-general-knowledge-question-paper-with-answers',
+       year=2023, label='KEA SDA / Junior Assistant 2023 (boards & corporations)', short='SDA Oct 2023 · P1', stage='SDA / Junior Assistant Paper-1',
+       keyname="KEA's final key (14 February 2024)", kw='KEA SDA Junior Assistant 2023 General Knowledge'),
+  _kfs('b29k', 'SDA', 'RPC', 2, '29 October 2023', 'C3', '202308KEC2', _N_B23 + ' (its Computer questions are printed in Kannada only; the English is our translation)', '', 'kea-boards-sda-2023-paper-2.txt',
+       'kea-sda-junior-assistant-2023-kannada-english-computer-question-paper-with-answers',
+       year=2023, label='KEA SDA / Junior Assistant 2023 (boards & corporations)', short='SDA Oct 2023 · P2', stage='SDA / Junior Assistant Paper-2',
+       keyname="KEA's final key (14 February 2024)", kw='KEA SDA Junior Assistant 2023 Kannada English Computer'),
 ]
 KFS_SUBJECTS = [
   ('his', 'History & Culture', 'history-culture', ['Ancient India', 'Medieval India', 'Modern India & Freedom Struggle', 'Karnataka History', 'Art & Culture']),
@@ -1009,14 +1025,16 @@ def FAQ_KFS(total, npapers):
     T = kfs_text()
     return [
       ('Where can I get KEA FDA and SDA previous year question papers with answers?',
-       f'This page has {total} questions from {npapers} papers of KEA\'s FDA/SDA-grade (Group-C clerical) competitive exams from March 2025 to October 2026: '
+       f'This page has {total} questions from {npapers} papers of KEA\'s FDA/SDA-grade (Group-C clerical) competitive exams from October 2023 to October 2026: '
        'KEA\'s own SDA posts (26 and 27 October 2026); the Kalyana Karnataka SDA-level papers (22 February 2026); the SDA-level (25 January 2026) and FDA-level '
        '(11 January 2026) papers for the rest of Karnataka; the Kalyana Karnataka FDA-level papers (21 December 2025); and the Karnataka Legislative Council '
-       'Secretariat Assistant and Junior Assistant papers (23 March 2025). Each has Paper-1 General Knowledge and Paper-2 Kannada, English & Computer Knowledge. '
-       'Every paper is KEA\'s own question booklet, with the answer from KEA\'s revised or final key and an explanation in Kannada and English.'),
+       'Secretariat Assistant and Junior Assistant papers (23 March 2025); and the SDA / Junior Assistant papers of KEA\'s 2023 recruitment for boards and '
+       'corporations (29 October 2023). Each has Paper-1 General Knowledge and Paper-2 Kannada, English & Computer Knowledge. '
+       'The 2025 and 2026 papers are KEA\'s own question booklets; the 2023 papers are a candidate\'s copy (KEA has not published them). Every answer is from '
+       'KEA\'s revised or final key, with an explanation in Kannada and English.'),
       ('Are the answers official?',
-       'Yes. Every answer is from KEA\'s key answers as revised after candidates\' objections (KEA\'s final key of 9 April 2025 for the Legislative '
-       'Council papers; revised keys of 29 December 2025, 17 January, 30 January, 2 March and 4 November 2026 for the others). Where KEA accepts two options, '
+       'Yes. Every answer is from KEA\'s key answers as revised after candidates\' objections (KEA\'s final keys of 14 February 2024 for the 2023 papers and '
+       '9 April 2025 for the Legislative Council papers; revised keys of 29 December 2025, 17 January, 30 January, 2 March and 4 November 2026 for the others). Where KEA accepts two options, '
        'both are marked correct; questions KEA deleted (grace marks) are left out. The explanations are written by Learn with Anil.'),
       ('What is the KEA FDA/SDA exam pattern?',
        'Two papers on OMR sheets: Paper-1 General Knowledge (100 questions, 100 marks, 2 hours) and Paper-2 General Kannada, General English and '
@@ -1025,7 +1043,8 @@ def FAQ_KFS(total, npapers):
        'second language at SSLC or above also take a qualifying Kannada language test (150 marks, at least 50 to pass; it does not count for the rank).'),
       ('Is the KEA FDA/SDA question paper available in Kannada?',
        'Yes. Tap ಕನ್ನಡ at the top of the page. Paper-1 and the Computer Knowledge part of Paper-2 are shown in Kannada exactly as KEA printed them; '
-       'General Kannada is in Kannada only and General English in English only, as in the exam. The explanations are in Kannada and English.'),
+       'General Kannada is in Kannada only and General English in English only, as in the exam. (In the 2023 Paper-2 copy the Computer questions are printed '
+       'in Kannada only, so their English text is our translation.) The explanations are in Kannada and English.'),
       ('Is there a KEA FDA/SDA mock test?',
        'Yes. Every paper here can be taken as a full 100-question mock test with the real 2-hour limit and negative marking, and the sectional tests take '
        'all the previous questions of one subject, such as General Kannada or Computer Knowledge. Answers and explanations open with the ₹149 '
@@ -5176,26 +5195,28 @@ def exam_confs():
            slugp='kea-fda-sda', papers=KFS_PAPERS, subjects=KFS_SUBJECTS, faq=FAQ_KFS, faq_page='/karnataka-fda-sda/faq.html', board='KEA', l2=L2_KN, pb='/karnataka-fda-sda/',
            keyname="KEA's revised key", keyshort="KEA's revised (final) keys",
            kn_name='ಕೆಇಎ ಎಫ್‌ಡಿಎ ಎಸ್‌ಡಿಎ', subj_te=KFS_SUBJ_KN,
-           title="KEA FDA & SDA Previous Year Question Papers with Answers – 2025 & 2026 (GK, Kannada, English, Computer), Kannada & English | Learn with Anil",
+           title="KEA FDA & SDA Previous Year Question Papers with Answers – 2023 to 2026 (GK, Kannada, English, Computer), Kannada & English | Learn with Anil",
            h1='KEA FDA &amp; SDA previous year question papers <em>with answers.</em>',
            aka=('Karnataka Examinations Authority (KEA) Group-C recruitment: First Division Assistant (FDA), Second Division Assistant (SDA) and equivalent posts '
-                '(Accounts Assistant, Junior Assistant, GP Secretary, Warden), KEA\'s own SDA posts and the Legislative Council Secretariat\'s Assistant and Junior Assistant posts. '
+                '(Accounts Assistant, Junior Assistant, GP Secretary, Warden), KEA\'s own SDA posts, the Legislative Council Secretariat\'s Assistant and Junior Assistant posts '
+                'and the 2023 SDA / Junior Assistant posts of boards and corporations. '
                 'Paper-1 General Knowledge and Paper-2 Kannada, English & Computer Knowledge, with KEA\'s revised key.'),
            aka_short='KEA Group-C: First and Second Division Assistant and equivalent posts',
            l2line='ಕೆಇಎ ಎಫ್‌ಡಿಎ, ಎಸ್‌ಡಿಎ ಹಿಂದಿನ ವರ್ಷದ ಪ್ರಶ್ನೆಪತ್ರಿಕೆಗಳು ಅಂತಿಮ ಕೀ ಉತ್ತರಗಳೊಂದಿಗೆ — ಸಾಮಾನ್ಯ ಜ್ಞಾನ, ಸಾಮಾನ್ಯ ಕನ್ನಡ, ಇಂಗ್ಲಿಷ್, ಕಂಪ್ಯೂಟರ್ ಜ್ಞಾನ; ಕನ್ನಡ ಮತ್ತು ಇಂಗ್ಲಿಷ್‌ನಲ್ಲಿ ವಿವರಣೆಗಳು; ಎಲ್ಲಾ ಪರೀಕ್ಷೆಗಳಿಗೆ ಒಂದೇ ₹149 ಆಲ್-ಇನ್-ಒನ್ ಪಾಸ್.',
-           desc=lambda t: (f"KEA FDA and SDA previous year question papers with answers from KEA's revised key: the 2025 and 2026 FDA-level, SDA-level, Kalyana Karnataka "
-                           f"and Legislative Council Assistant papers, Paper-1 General Knowledge and Paper-2 Kannada, English & Computer Knowledge. {t:,} questions in Kannada and English with explanations; "
+           desc=lambda t: (f"KEA FDA and SDA previous year question papers with answers from KEA's revised key: the 2023 to 2026 FDA-level, SDA-level, Kalyana Karnataka, "
+                           f"Legislative Council Assistant and SDA / Junior Assistant papers, Paper-1 General Knowledge and Paper-2 Kannada, English & Computer Knowledge. {t:,} questions in Kannada and English with explanations; "
                            f"subject-wise practice and 2-hour timed mock tests for Karnataka FDA, SDA and Group-C aspirants."),
-           eyebrow='KEA · Karnataka Group-C: FDA & SDA · 2025–2026',
+           eyebrow='KEA · Karnataka Group-C: FDA & SDA · 2023–2026',
            notes_title='Study material for KEA FDA & SDA',   # Anil, 16 Nov 2026: the Karnataka economy book ("pls upload it"); 2 Dec 2026: Computer Knowledge book (kacomp-en, "develop a book on it and upload in site"); 13 Dec 2026: Indian Polity, Indian History, Geography, Indian Economy, General Science, General English short notes (kpol-en, kihis-en, kgeo-en, kieco-en, kgsci-en, kgeng-en, "finish one book at a time and publish it")
            notes_seo=('KEA FDA SDA Books – Polity, History, Geography, Economy, Science & General English Notes, Computer Knowledge (Paper 2), Karnataka History, Geography & Economy (Paper 1) with KEA Questions (Free Sample PDFs) | Learn with Anil',
                       'KEA FDA and SDA study material by Jupudi Anil Kumar: nine books. Indian Polity short notes (all 76 KEA Polity questions of 2025–26), Indian History short notes (all 77 KEA Indian history questions), Geography & Environment short notes (all 70), Indian Economy short notes (all 58), General Science short notes (all 94), General English short notes for Paper-2 (all 210 KEA English questions), Computer Knowledge for Paper-2 (all 90 KEA 2026 computer questions in English and Kannada, 15 chapters, 232 practice MCQs), Karnataka History, Culture & Geography (all 45 KEA 2026 questions) and Karnataka Economy, Co-operation, Panchayat Raj & Rural Development (all 59), with the official answers. Free sample chapters.'),
            notes_lede='Nine books by Jupudi Anil Kumar, written from the questions KEA actually asked in its 2025–26 FDA, SDA and Kalyana Karnataka papers, with KEA\'s official answers. Indian Polity – Short Notes (Paper-1): the Constitution, rights, amendments, Parliament, Centre–State relations, judiciary and Panchayat Raj with the Karnataka Act, in short tables built on all 76 KEA Polity questions. Indian History – Short Notes (Paper-1): prehistory to the freedom struggle, with art and culture, built on all 77 KEA Indian history questions. Geography & Environment – Short Notes (Paper-1): India, the world, ecology, pollution and conservation, built on all 70 KEA questions. Indian Economy – Short Notes (Paper-1): national income, banking, budget and GST, rural development and schemes, built on all 58 KEA economy questions. General Science – Short Notes (Paper-1): physics, chemistry and biology of daily life, built on all 94 KEA science questions. General English – Short Notes (Paper-2): parts of speech, articles, tenses, agreement and question tags, voice and speech, error spotting, vocabulary, idioms and reading passages, built on all 210 KEA English questions. Computer Knowledge (Paper-2): fundamentals, hardware, number systems, software, Windows and DOS, MS Office and Google Workspace, Internet, networking, cyber security and the IT Act, Nudi and Karnataka e-governance, with all 90 KEA computer questions in English and Kannada and three full practice tests. Karnataka History, Culture & Geography and Karnataka Economy, Co-operation, Panchayat Raj & Rural Development cover the Karnataka part of the General Knowledge paper (Paper-1). '
                      'The chapter notes are also free to read online: open the Free notes tile on the KEA FDA & SDA page.',
            notes_line='Nine books for KEA FDA & SDA: Indian Polity short notes (all 76 KEA Polity questions), Indian History short notes (all 77), Geography & Environment short notes (all 70), Indian Economy short notes (all 58), General Science short notes (all 94), General English short notes (all 210), Computer Knowledge for Paper-2 (all 90 KEA 2026 computer questions, English & Kannada), Karnataka History, Culture & Geography (all 45 KEA 2026 questions) and Karnataka Economy & Panchayat Raj (all 59).',
-           papers_note=("Every paper is KEA's own question booklet, with the answer from KEA's revised key. Paper-1 and the Computer Knowledge part of Paper-2 are printed "
-                        "in Kannada and English, and both are shown here; General Kannada is in Kannada only and General English in English only. Questions KEA deleted "
-                        "(grace marks) are left out; where KEA accepted two options, both are marked correct.")),
+           papers_note=("The 2025 and 2026 papers are KEA's own question booklets; the October 2023 papers are a candidate's copy (KEA has not published them). Every answer "
+                        "is from KEA's revised or final key. Paper-1 and the Computer Knowledge part of Paper-2 are printed in Kannada and English, and both are shown here "
+                        "(the 2023 copy has its Computer questions in Kannada only, so their English is our translation); General Kannada is in Kannada only and General "
+                        "English in English only. Questions KEA deleted (grace marks) are left out; where KEA accepted two options, both are marked correct.")),
       dict(id='karnataka-gpstr', dir='karnataka-gpstr', src='karnataka-gpstr', key='ka-gps', name='Karnataka GPSTR (Teacher Recruitment)', short='Karnataka GPSTR', seo='GPSTR',
            slugp='gpstr', papers=GPS_PAPERS, subjects=GPS_SUBJECTS, faq=FAQ_GPS, board='Karnataka School Education', l2=L2_KN, pb='/karnataka-gpstr/',
            keyname="the department's key answers", keyshort="the School Education Department's key answers",
@@ -9169,15 +9190,15 @@ LANDINGS = {
   'kea-pyqs.html': dict(   # Anil, 15 Nov 2026: Karnataka exams, starting with KEA FDA/SDA
       board='KEA', ename='KEA', crumb='KEA PYQs', lang='kn',
       title='KEA Previous Year Question Papers with Answers – FDA & SDA PYQs (GK, Kannada, English, Computer), Kannada & English | Learn with Anil',
-      desc='KEA (Karnataka Examinations Authority) previous year question papers in one place: the 2025 and 2026 FDA-level, SDA-level, Kalyana Karnataka and Legislative Council Group-C papers, '
+      desc='KEA (Karnataka Examinations Authority) previous year question papers in one place: the 2023 to 2026 FDA-level, SDA-level, Kalyana Karnataka, Legislative Council and boards-and-corporations Group-C papers, '
            'Paper-1 General Knowledge and Paper-2 Kannada, English & Computer Knowledge, {n} questions with KEA\'s revised key and explanations in Kannada and English. '
            'Practise them online with one ₹149 All-in-One Pass for every exam.',
       h1='KEA previous question papers with answers',
-      lede="Every KEA question paper on Learn with Anil, {n} questions in all. Each is KEA's own question booklet with the answer from KEA's revised key, "
+      lede="Every KEA question paper on Learn with Anil, {n} questions in all, each with the answer from KEA's revised or final key (the 2025 and 2026 papers are KEA's own booklets), "
            "and every question has a short explanation in Kannada and English.",
-      intro='<p>Looking for the KEA FDA or SDA question paper 2026 or 2025 with the key answer, General Kannada (ಸಾಮಾನ್ಯ ಕನ್ನಡ) previous questions, or a Karnataka FDA SDA mock test in Kannada? '
+      intro='<p>Looking for the KEA FDA or SDA question paper 2026, 2025 or 2023 with the key answer, General Kannada (ಸಾಮಾನ್ಯ ಕನ್ನಡ) previous questions, or a Karnataka FDA SDA mock test in Kannada? '
             'They are all here: open a paper to see its questions, or practise it online with answers and explanations.</p>'
-            '<p lang="kn">ಕೆಇಎ ಎಫ್‌ಡಿಎ, ಎಸ್‌ಡಿಎ ಹಿಂದಿನ ವರ್ಷದ ಪ್ರಶ್ನೆಪತ್ರಿಕೆಗಳು (2025, 2026) ಅಂತಿಮ ಕೀ ಉತ್ತರಗಳೊಂದಿಗೆ — ಸಾಮಾನ್ಯ ಜ್ಞಾನ, ಸಾಮಾನ್ಯ ಕನ್ನಡ, ಇಂಗ್ಲಿಷ್, ಕಂಪ್ಯೂಟರ್ ಜ್ಞಾನ; ಕನ್ನಡ ಮತ್ತು ಇಂಗ್ಲಿಷ್‌ನಲ್ಲಿ ವಿವರಣೆಗಳು; ಎಲ್ಲಾ ಪರೀಕ್ಷೆಗಳಿಗೆ ಒಂದೇ ₹149 ಆಲ್-ಇನ್-ಒನ್ ಪಾಸ್.</p>'
+            '<p lang="kn">ಕೆಇಎ ಎಫ್‌ಡಿಎ, ಎಸ್‌ಡಿಎ ಹಿಂದಿನ ವರ್ಷದ ಪ್ರಶ್ನೆಪತ್ರಿಕೆಗಳು (2023–2026) ಅಂತಿಮ ಕೀ ಉತ್ತರಗಳೊಂದಿಗೆ — ಸಾಮಾನ್ಯ ಜ್ಞಾನ, ಸಾಮಾನ್ಯ ಕನ್ನಡ, ಇಂಗ್ಲಿಷ್, ಕಂಪ್ಯೂಟರ್ ಜ್ಞಾನ; ಕನ್ನಡ ಮತ್ತು ಇಂಗ್ಲಿಷ್‌ನಲ್ಲಿ ವಿವರಣೆಗಳು; ಎಲ್ಲಾ ಪರೀಕ್ಷೆಗಳಿಗೆ ಒಂದೇ ₹149 ಆಲ್-ಇನ್-ಒನ್ ಪಾಸ್.</p>'
             '<p class="note">KEA FDA &amp; SDA 2026: <a href="/kea-fda-sda-notification-2026.html">four notifications, 5,544 posts, exams 8–17 January 2027</a>. '
             'Full papers with a 2-hour timer: <a href="/karnataka-fda-sda/mock-test.html">KEA FDA SDA mock test</a>. '
             'Hall ticket, Kannada test, 5th circle rule, cut-off, salary: <a href="/karnataka-fda-sda/faq.html">questions students ask, answered</a>.</p>',
