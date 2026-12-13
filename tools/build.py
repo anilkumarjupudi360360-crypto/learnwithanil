@@ -11391,7 +11391,7 @@ MOCK_PACKS = {
                             'Direct concept, statement, match-the-list and assertion–reason questions with short numericals, at diploma level, in English as '
                             'APPSC sets Paper II. Your score, accuracy and topic-wise analysis come after each mock. In the real exam a wrong answer costs '
                             'one-third of a mark, so practise skipping blind guesses.'],
-                     mocks=[dict(id=f'bk-amvimk-{i}', name=f'Mock {i}', qn=150, mins=150, live=(i == 1),   # Mock 1 on 22 Nov 2026
+                     mocks=[dict(id=f'bk-amvimk-{i}', name=f'Mock {i}', qn=150, mins=150, live=(i <= 2),   # Mock 1 on 22 Nov 2026, Mock 2 on 13 Dec 2026
                                  parts=[('eng', 'IC Engines, Fuels & Emissions', ['ice']),
                                         ('chs', 'Chassis & Transmission', ['chs']),
                                         ('thm', 'Thermodynamics, Mechanics & Materials', ['thm', 'mec', 'mfg', 'flu']),
