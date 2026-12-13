@@ -44,6 +44,7 @@ SLUGS = {
     'kpol-en': 'indian-polity-short-notes-kea-fda-sda-book',   # 13 Dec 2026
     'kihis-en': 'indian-history-short-notes-kea-fda-sda-book',   # 13 Dec 2026
     'kgeo-en': 'geography-environment-short-notes-kea-fda-sda-book',   # 13 Dec 2026
+    'kieco-en': 'indian-economy-short-notes-kea-fda-sda-book',   # 13 Dec 2026
     'ntpcma-en': 'rrb-ntpc-mathematics-made-easy-book',
     'ntpcga-en': 'rrb-ntpc-general-awareness-made-easy-book',
 }
