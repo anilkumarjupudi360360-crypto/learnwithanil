@@ -9095,7 +9095,7 @@ LANDINGS = {
       intro='<p>Looking for AP Group 2 or AP Group 1 previous papers, APPSC AMVI (Assistant Motor Vehicle Inspector) or Endowment Officer (EO Grade-III) previous papers, APPSC old question papers with the key, or an APPSC mock test? '
             'They are all here: open a paper to see its questions, or practise it online with answers and explanations.</p>'
             '<p lang="te">APPSC గ్రూప్ 1, గ్రూప్ 2 మునుపటి సంవత్సరం ప్రశ్నపత్రాలు (పాత ప్రశ్నాపత్రాలు) అధికారిక ఫైనల్ కీ సమాధానాలు, వివరణలతో — ప్రాక్టీస్ క్విజ్‌లు, మాక్ టెస్ట్‌లు; అన్ని పరీక్షలకు ఒకే ₹149 ఆల్-ఇన్-వన్ పాస్.</p>'
-            '<p class="note">New: <a href="/appsc-group-2-notification-2026.html">APPSC Group 2 Notification 2026</a> (720 posts, apply till 11 December, screening test 21 February 2027) and '
+            '<p class="note">New: <a href="/appsc-group-2-notification-2026.html">APPSC Group 2 Notification 2026</a> (720 posts, last date extended to 21 December, screening test 21 February 2027) and '
             '<a href="/appsc-group-1-notification-2026.html">APPSC Group 1 Notification 2026</a> (166 posts, applications closed, screening test 24 January 2027) and '
             '<a href="/appsc-eo-grade-3-notification-2026.html">APPSC EO Grade-III Notification 2026</a> (104 Endowments Executive Officer posts, last date extended to 12 November), '
             '<a href="/appsc-analyst-grade-2-notification-2026.html">Analyst Grade-II Notification 2026</a> (18 Pollution Control Board posts; last date 2 November, reported extended to 12 November) and '
@@ -9491,16 +9491,20 @@ NOTIFS = {
     # 11 Nov 2026: detailed notification issued 10 Nov 2026 — 720 posts (471 executive + 249 non-executive), apply 10 Nov – 11 Dec 2026 11:59 pm,
     # screening test 21 Feb 2027 (offline OMR), Mains online (date later). Sources: Sakshi (Telugu + Education, 10–11 Nov) and The Hans India (11 Nov).
     # psc.ap.gov.in is not readable by our tools; fee/age figures only on coaching sites so far — kept labelled.
-    title='APPSC Group 2 Notification 2026 Out – 720 Posts, Apply till 11 December, Screening Test 21 February 2027, Salary, Exam Pattern & Previous Papers | Learn with Anil',
+    # 13 Dec 2026: last date extended 11 Dec → 21 Dec 2026 11:59 pm (APPSC web note, reported 12 Dec by Namasthe Telangana, Vaartha, ap7am; Sakshi Education + Eenadu headlines).
+    title='APPSC Group 2 Last Date Extended to 21 December 2026 – 720 Posts, Screening Test 21 February 2027, Fee, Exam Pattern & Previous Papers | Learn with Anil',
     desc='APPSC Group 2 detailed notification 2026 (No. 37/2026), issued 10 November 2026: 720 posts (471 executive, 249 non-executive) including 203 Deputy Tahsildar and 176 Deputy MPDO posts; '
-         'apply online from 10 November to 11 December 2026; screening test (offline, OMR) on 21 February 2027. Posts, pay scales, how to apply, exam pattern and Group 2 previous papers with answers.',
-    h1='APPSC Group 2 Notification 2026: 720 posts, apply by 11 December, screening test on 21 February 2027',
+         'last date extended from 11 December to 21 December 2026 (11:59 pm); screening test (offline, OMR) on 21 February 2027. Posts, pay scales, how to apply, exam pattern and Group 2 previous papers with answers.',
+    h1='APPSC Group 2 2026: last date extended to 21 December, screening test on 21 February 2027',
     lede='APPSC issued the detailed Group-II notification (No. 37/2026) on 10 November 2026, raising the posts from 686 in the October brief notification to 720 '
-         '(471 executive, 249 non-executive, now including 31 Junior Office Assistant posts). Online applications opened on 10 November and close on 11 December 2026 at 11:59 pm. '
-         'The screening test is on 21 February 2027. Here are the posts, the dates, the exam pattern, and the Group 2 previous papers to practise in the next fifteen weeks.',
-    te='APPSC గ్రూప్ 2 వివరణాత్మక నోటిఫికేషన్ (నం. 37/2026) విడుదల: 720 పోస్టులు — ఆన్‌లైన్ దరఖాస్తులు డిసెంబర్ 11 వరకు. స్క్రీనింగ్ టెస్ట్ 2027 ఫిబ్రవరి 21న (OMR). పరీక్ష విధానం, పాత ప్రశ్నాపత్రాలు సమాధానాలతో.',
+         '(471 executive, 249 non-executive, now including 31 Junior Office Assistant posts). Online applications opened on 10 November; the last date, 11 December, was extended on 12 December to 21 December 2026 (11:59 pm) at candidates\' requests. '
+         'The screening test stays on 21 February 2027. Here are the posts, the dates, the exam pattern, and the Group 2 previous papers to practise in the next ten weeks.',
+    te='APPSC గ్రూప్ 2 (నం. 37/2026): 720 పోస్టులు — దరఖాస్తు గడువు డిసెంబర్ 21 వరకు పొడిగింపు (రాత్రి 11:59 వరకు). స్క్రీనింగ్ టెస్ట్ 2027 ఫిబ్రవరి 21న (OMR). పరీక్ష విధానం, పాత ప్రశ్నాపత్రాలు సమాధానాలతో.',
     pdf='https://psc.ap.gov.in/Documents/NotificationDocuments/Group_II_372026.pdf', pdfname='APPSC brief notification No. 37/2026, dated 13 October 2026 (the detailed notification of 10 November 2026 is on psc.ap.gov.in)',
-    more_src=[('https://www.sakshi.com/telugu-news/andhra-pradesh/appsc-group-2-notification-2026-released-2957271', 'Sakshi, 11 November 2026: detailed notification, 720 posts (471 executive + 249 non-executive), applications until 11 December'),
+    more_src=[('https://www.ntnews.com/notifications/appsc-group-2-application-deadline-extended-opportunity-available-until-december-21-2582653', 'Namasthe Telangana, 12 December 2026: last date (11 December) extended to 21 December 2026'),
+              ('https://vaartha.com/job-alerts/appsc-group-2-application-deadline-extended/818688/', 'Vaartha, 12 December 2026: deadline extended to 21 December at candidates\' requests'),
+              ('https://www.ap7am.com/tn/889924/ap-group-2-jobs-application-deadline-extended', 'ap7am, 12 December 2026: applications till 11:59 pm on 21 December; screening test 21 February 2027'),
+              ('https://www.sakshi.com/telugu-news/andhra-pradesh/appsc-group-2-notification-2026-released-2957271', 'Sakshi, 11 November 2026: detailed notification, 720 posts (471 executive + 249 non-executive), applications until 11 December'),
               ('https://www.thehansindia.com/news/cities/amaravati/appsc-releases-group-2-notification-for-720-vacancies-1140993', 'The Hans India, 11 November 2026: 720 posts, apply by 11 December 11:59 pm, screening test 21 February 2027 (OMR), Mains online'),
               ('https://education.sakshi.com/en/group-2/education-news/appsc-group-2-screening-test-2026-date-released-check-exam-pattern-syllabus-202374', 'Sakshi Education, 11 November 2026: screening test 21 February 2027, pattern'),
               ('https://psc.ap.gov.in/Documents/NotificationDocuments/SelectionNotification_112023_28012026.pdf', 'APPSC final selection notification for Group-II (No. 11/2023), 28 January 2026')],
@@ -9509,7 +9513,7 @@ NOTIFS = {
       ('Important dates', 'table', [
         ('Brief notification (No. 37/2026)', '13 October 2026 (686 posts)'),
         ('Detailed notification', '10 November 2026 (720 posts)'),
-        ('Online applications', '10 November to 11 December 2026 (till 11:59 pm) — later than the 30 November in the brief notification'),
+        ('Online applications', '10 November to 21 December 2026 (till 11:59 pm) — extended on 12 December from 11 December (the brief notification had said 30 November)'),
         ('Screening test (prelims)', 'Sunday 21 February 2027, offline (OMR answer sheet)'),
         ('Mains', 'Online (computer-based); APPSC will announce the date separately'),
         ('Official website', 'psc.ap.gov.in')]),
@@ -9526,12 +9530,12 @@ NOTIFS = {
       ('Who can apply', 'p', 'A bachelor\'s degree from a recognised university. Some posts need a particular degree: Assistant Section Officer (Finance) a degree in '
                           'mathematics, economics or commerce; Assistant Section Officer (Law) a law degree; Senior and Junior Accountant a degree in commerce, '
                           'economics or mathematics plus a computer qualification. Check the age limit and the post-wise qualification in the detailed notification before you pay.'),
-      ('How to apply online (10 November to 11 December 2026)', 'steps', [
+      ('How to apply online (10 November to 21 December 2026)', 'steps', [
         'Register once for the One Time Profile Registration (OTPR) on psc.ap.gov.in, or update your old OTPR: your details, education, community and photo. Note your OTPR ID (AP followed by 10 digits).',
         'If you have never set a password, create one on the APPSC candidate login page with your OTPR ID and mobile number.',
         'Log in, choose Notification No. 37/2026 (Group-II Services) and fill in the form; pick your exam centre.',
         'Pay the fee online (net banking, debit or credit card, UPI), submit, and save the PDF of your application.',
-        'Do not wait for 11 December: near the Group 1 last date in October the website slowed down and many candidates could not pay. Apply early.']),
+        'Do not wait for 21 December: near the Group 1 last date in October the website slowed down and many candidates could not pay. Apply early.']),
       ('Fee and age limit', 'list', [
         'News reports of the detailed notification (Sakshi, The Hans India) do not give the fee or the age limit, and we could not read APPSC\'s PDF yet, so check them on psc.ap.gov.in.',
         'Coaching websites quoting the detailed notification give: fee ₹250 application processing + ₹80 examination fee (exam fee waived for SC, ST, BC, PwBD, ex-service, white-card and unemployed AP candidates); '
@@ -10038,7 +10042,7 @@ NOTIFS.update({
     lede='The Telangana State Level Police Recruitment Board (TGPRB) holds the Preliminary Written Test for SCT SI (Civil) and equivalent posts '
          '(Notification Rc.No.225/2026, 275 posts) on Sunday, 29 November 2026, from 10 am to 1 pm, at nearly 335 test centres across the state, for 1,60,712 candidates '
          '(press note of 20 November 2026). Hall tickets could be downloaded from 8 am on 22 November to midnight on 28 November 2026. '
-         'TGPRB released the preliminary key on 9 December 2026, with objections until 5 pm on 12 December (see the answer-key page below). Below: the hall ticket, exam-day rules, the pattern and qualifying marks, the posts, the salary and the physical tests.',
+         'TGPRB released the preliminary key on 9 December 2026, with objections until 5 pm on 12 December, now closed (see the answer-key page below). Below: the hall ticket, exam-day rules, the pattern and qualifying marks, the posts, the salary and the physical tests.',
     te='టీఎస్ పోలీస్ ఎస్ఐ ప్రిలిమినరీ రాత పరీక్ష 2026: ఆదివారం, 29 నవంబర్ 2026, ఉదయం 10 నుంచి మధ్యాహ్నం 1 గంట వరకు, రాష్ట్రవ్యాప్తంగా సుమారు 335 కేంద్రాలు, 1,60,712 మంది అభ్యర్థులు. హాల్ టికెట్ డౌన్‌లోడ్, పరీక్ష రోజు నియమాలు, పరీక్ష విధానం, అర్హత మార్కులు, జీతం, పాత ప్రశ్నాపత్రాలు.',
     pdf=TGPRB + 'SI%20(Civil%20et%20al)%202026%20Notification%20dated%2029-07-2026.pdf',
     pdfname='TGPRB Notification Rc.No.225/Rect./Rect-1/2026 (SCT SI Civil and equivalent posts), dated 29 July 2026',
@@ -10092,15 +10096,15 @@ NOTIFS.update({
     ]),
   'ts-police-si-answer-key-2026.html': dict(
     exam='ts-police-si', board='TGPRB', site='tgprb.in', crumb='SI Answer Key 2026',
-    title='TS Police SI Answer Key 2026 Out – TGPRB Preliminary Key (9 December), Objections till 12 December, Booklet D Answers, Score Calculator | Learn with Anil',
+    title='TS Police SI Answer Key 2026 – TGPRB Preliminary Key (9 December), Objections Closed 12 December, Final Key Next, Booklet D Answers, Score Calculator | Learn with Anil',
     desc='TS Police SI Prelims answer key 2026 by Learn with Anil: all 200 answers of the 29 November paper (booklet D, set code Q) with a one-line reason for each, '
-         'a score calculator with the 0.2 negative mark, the qualifying marks (60/50/40 out of 200). TGPRB released its preliminary key on 9 December 2026; objections 10–12 December (till 5 pm), ₹500 per question.',
-    h1='TS Police SI answer key 2026: TGPRB preliminary key out, objections till 12 December',
+         'a score calculator with the 0.2 negative mark, the qualifying marks (60/50/40 out of 200). TGPRB released its preliminary key on 9 December 2026; objections (₹500 per question) closed at 5 pm on 12 December; the final key date is not announced.',
+    h1='TS Police SI answer key 2026: TGPRB preliminary key out, objections closed on 12 December',
     hero=tssi_key26.brand_hero,   # Anil, 29 Nov 2026: "make it ... branded page"
     lede='The TS Police SI Preliminary Written Test was held on Sunday, 29 November 2026, from 10 am to 1 pm, at about 335 centres, and passed off peacefully: '
          '1,45,342 of the 1,60,712 candidates wrote it (90.44%, as reported from the board\'s press release on the exam day). Below is the Learn with Anil key for booklet D (set code Q): all 200 answers, each with a one-line reason, worked out on the exam day. '
-         'TGPRB released its preliminary key on www.tgprb.in on 9 December 2026. Objections are taken online only, in the candidate login, from 8 am on 10 December to 5 pm on 12 December 2026: '
-         'one objection per question, ₹500 per question (refunded if the objection is upheld), with supporting evidence uploaded as PDF or JPEG; manual objections are not accepted (as reported by NTV Telugu and TV9 Telugu). '
+         'TGPRB released its preliminary key on www.tgprb.in on 9 December 2026. Objections were taken online only, in the candidate login, from 8 am on 10 December to 5 pm on 12 December 2026, and have now closed (no extension had been reported as of 13 December): '
+         'one objection per question, ₹500 per question (refunded if the objection is upheld), with supporting evidence uploaded as PDF or JPEG; manual objections were not accepted (as reported by NTV Telugu and TV9 Telugu). TGPRB has not announced when the final key will come. '
          'Check your answers, then work out your score with the 0.2 negative mark.',
     te='టీఎస్ పోలీస్ ఎస్ఐ ప్రిలిమ్స్ ఆన్సర్ కీ 2026 (పరీక్ష 29 నవంబర్, బుక్‌లెట్ D): లెర్న్ విత్ అనిల్ కీ — 200 ప్రశ్నలకు సమాధానాలు, ప్రతి దానికి చిన్న వివరణ; మీ స్కోర్ లెక్కించండి (తప్పు సమాధానానికి 0.2 మార్కు కోత), అర్హత మార్కులు.',
     pdf=TGPRB + 'SI%20(Civil%20et%20al)%202026%20Notification%20dated%2029-07-2026.pdf',
@@ -10114,7 +10118,7 @@ NOTIFS.update({
       ('Calculate your score', 'html', score_calc('scsi', 200, TS_QUAL)),
       ('TGPRB preliminary key 2026', 'table', [
         ('Preliminary key', 'Released on 9 December 2026 on www.tgprb.in'),
-        ('Objections', 'From 8 am on 10 December to 5 pm on 12 December 2026, online in the candidate login only'),
+        ('Objections', 'From 8 am on 10 December to 5 pm on 12 December 2026, online in the candidate login only — closed'),
         ('Fee', '₹500 per question, paid online; refunded if the expert committee accepts the objection'),
         ('How', 'One objection per question in the web template, with evidence uploaded as PDF or JPEG; objections without evidence are not considered; no manual or offline objections'),
         ('Final key and results', 'Not announced yet')]),
@@ -11703,7 +11707,7 @@ UPCOMING_PACKS = {   # (UPSC EPFO moved to MOCK_PACKS as Sankalpa EPFO on 16 Nov
 
 
 EXAM_CLOCK = {   # exam id: (exam name, date or None, where the date comes from) — the countdown under the exam tiles
-  'appsc-group-2': ('APPSC Group 2 Screening Test', '2027-02-21', 'APPSC detailed notification 37/2026 of 10 November 2026, as reported by Sakshi and The Hans India; applications till 11 December 2026.'),
+  'appsc-group-2': ('APPSC Group 2 Screening Test', '2027-02-21', 'APPSC detailed notification 37/2026 of 10 November 2026, as reported by Sakshi and The Hans India; applications till 21 December 2026 (extended from 11 December).'),
   'appsc-group-1': ('APPSC Group 1 Screening Test', '2027-01-24', 'APPSC Notification 07/2026.'),
   'ts-police-si': ('TS Police SI Preliminary Written Test', '2026-11-29', 'Tentative, TGPRB press note of 17 September 2026.'),
   'ts-police-constable': ('TS Police Constable Preliminary Written Test', '2026-12-20', 'Tentative, TGPRB press note of 17 September 2026.'),
