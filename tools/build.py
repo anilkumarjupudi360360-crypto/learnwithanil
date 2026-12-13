@@ -6958,7 +6958,7 @@ def lang_fills():
     chip = (f'      <button type="button" class="lang-soon" data-act="langsoon" title="Coming soon: {esc(", ".join(soon))}" '
             f'aria-label="More languages coming soon: {esc(", ".join(soon))}">+{len(soon)}</button>\n') if soon else ''
     return {'{{SITE_LANGS}}': js, '{{LANGS_EN}}': and_, '{{LANGS_DOT}}': ' · '.join(live), '{{NLANGS}}': str(len(live)),
-            '{{LANGS_LIST}}': ', '.join(live), '{{LANGS_SOON_DOT}}': ' · '.join(soon), '{{LANGS_SOON_LIST}}': ', '.join(soon), '{{LANG_SOON_BTN}}': chip}
+            '{{LANGS_LIST}}': ', '.join(live), '{{LANGS_CHIPS}}': ''.join(f'<i>{esc(n)}</i>' for n in live), '{{LANGS_SOON_DOT}}': ' · '.join(soon), '{{LANGS_SOON_LIST}}': ', '.join(soon), '{{LANG_SOON_BTN}}': chip}
 
 
 NAV_FUND = ('      <a class="nav-fund" href="/funders.html" title="Fund this project" data-hubonly><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">'
