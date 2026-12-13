@@ -851,13 +851,15 @@ async def main():
         if re.search(r'<loc>[^<]*/q/[^<]*</loc>', smx): errors.append('question pages are still in the sitemap')
         # SEO roadmap (13 Dec 2026): the practice (quiz builder) views are noindex and out of the sitemap; /about.html is the crawlable About page
         if re.search(r'<loc>[^<]*/practice/</loc>', smx): errors.append('practice views are still in the sitemap')
+        for rel in ('upsc-cse/mains-pyqs/2025-gs1.html', 'appsc-group-1/mains-pyqs/2025-paper-2.html'):   # the year pages stay in the sitemap
+            if f'/{rel}</loc>' not in smx: errors.append(f'{rel} not in sitemap')
         if 'noindex' not in open(os.path.join(SITE, 'appsc-group-2', 'practice', 'index.html'), encoding='utf-8').read(): errors.append('practice view: no noindex')
         if '/about.html</loc>' not in smx: errors.append('about.html not in sitemap')
         ab_ = open(os.path.join(SITE, 'about.html'), encoding='utf-8').read()
         if '<h1>' not in ab_ or 'Mains answer copies evaluated' not in ab_ or '"ProfilePage"' not in ab_: errors.append('about.html: heading, facts or ProfilePage data missing')
         if 'href="https://learnwithanil.in/about.html"' not in open(os.path.join(SITE, 'appsc-group-2', 'about', 'index.html'), encoding='utf-8').read(): errors.append('about view: canonical is not /about.html')
         for rel in ('upsc-cse/mains-pyqs/2025-gs1-q1.html', 'appsc-group-1/mains-pyqs/2025-paper-2-q1a.html', 'upsc-cse/anthropology-pyqs/2025-paper-1-q1a.html'):
-            if f'/{rel}</loc>' not in smx: errors.append(f'{rel} not in sitemap')
+            if f'/{rel}</loc>' in smx: errors.append(f'{rel} still in sitemap (single answer pages left it on 13 Dec 2026)')
             h_ = open(os.path.join(SITE, rel), encoding='utf-8').read()
             if 'noindex' in h_: errors.append(f'{rel} has noindex')
             if 'class="abox"' not in h_ or '"@type": "Article"' not in h_: errors.append(f'{rel}: no author box / Article data')   # 3 Nov 2026

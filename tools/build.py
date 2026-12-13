@@ -6184,7 +6184,11 @@ def main():
 
     # sitemap + robots (site only)
     today = date.today().isoformat()
-    urls = [SITE_URL + '/'] + [SITE_URL + '/' + rel for rel in all_pages]
+    # SEO roadmap, 13 Dec 2026 (Anil: "do what u think is the best...i just need results"): the single Mains answer pages (UPSC GS,
+    # Anthropology, IFoS, APPSC Group 1; ~1,730 URLs) leave the sitemap. Google had not crawled them in six weeks, so the sitemap now
+    # points its small crawl budget at exam homes, papers and subjects. The pages stay live and indexable, linked from their year pages,
+    # and IndexNow still sends them to Bing. Reversible: set SITEMAP_SKIP_ANSWER_PAGES = False.
+    urls = [SITE_URL + '/'] + [SITE_URL + '/' + rel for rel in all_pages if not (SITEMAP_SKIP_ANSWER_PAGES and ANSWER_PAGE_RX.search('/' + rel))]
     sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     # lastmod = the day the page's content last changed (Anil, 3 Dec 2026: "pls update seo"). Search engines ignore a lastmod that is
     # today on every URL, so compare each page with the deployed copy in docs/ (ignoring hashed asset names, which change on most builds)
@@ -13130,6 +13134,9 @@ GOOGLE_SKIP_QPAGES = True
 # Same for the sectional-tests pages (13 Dec 2026, claude/seo-roadmap.md in the project): lists of locked subject tests with the same
 # template on every exam, so Google is asked to skip them and they leave the sitemap.
 GOOGLE_SKIP_SECTIONALS = True
+# Single Mains answer pages stay out of the sitemap (13 Dec 2026, claude/seo-roadmap.md open check 6); their year pages stay in it.
+SITEMAP_SKIP_ANSWER_PAGES = True
+ANSWER_PAGE_RX = re.compile(r'/(?:mains-pyqs|anthropology-pyqs)/[^/]+-q\d+[a-z]?\.html$')
 
 
 def question_pages(conf, papers, questions, subj):
