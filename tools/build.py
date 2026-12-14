@@ -11969,6 +11969,12 @@ def live_text(mk):
     return f'{now} available now; {later} coming soon (included in the price)'
 
 
+def soon_series(mk):
+    """The series whose next mocks are still to come, for the 'Not uploaded yet' note: Jaladhara CSE inside the HMWSSB pack (14 Dec 2026),
+    Mission Khaki Mains inside the SI pack; otherwise the pack's own name."""
+    return next((m.get('series') or mk['name'] for m in mk.get('mocks', []) if not m['live']), mk['name'])
+
+
 def series_text(mk):
     """Packs with a second series inside (Mission Khaki Mains in the SI pack, 2 Dec 2026): 'Mission Khaki Mains: Mains Test 1 · Paper IV (General Studies)
     is available now; the other 19 papers are coming soon'. '' for other packs."""
@@ -12499,10 +12505,11 @@ def sectional_page(conf, papers, questions):
              f'{cnt[s[0]]} previous questions · all in one test · one minute per question', tk='sec:' + s[0],
              start=f'{pb}?sec={s[0]}', start_label='Attempt this sectional') for s in subs) + '</div>'
     secrows = sec_mock_rows(conf, mk) if mk else ''
-    mock_part = (f'<h2>{esc(mk["name"])} sectional mocks</h2>{secrows}<p>Each {esc(mk["name"])} mock\'s sections — '
+    _pl = (mk['dual']['name'].replace(' Test Series', '') if mk.get('dual') else mk['name']) if mk else ''   # 'Jaladhara': both HMWSSB series (14 Dec 2026)
+    mock_part = (f'<h2>{esc(_pl)} sectional mocks</h2>{secrows}<p>Each {esc(_pl)} mock\'s sections — '
                  + ', '.join(esc(x) for x in mk['sections']) + ' — open as separate timed tests as the mocks are released '
                  f'({live_text(mk)}{"; " + esc(series_text(mk)) if series_text(mk) else ""}). {INCL}.</p>'
-                 + (urgent_note(f'the next {mk["name"]} sectional mocks for {seo}') if 'Coming soon' in secrows else '')
+                 + (urgent_note(f'the next {soon_series(mk)} sectional mocks for {seo}') if 'Coming soon' in secrows else '')
                  if mk else (f'<h2>Sectional mocks</h2><p>Sectional mocks will come with the {esc(UPCOMING_PACKS[conf["id"]]["name"])} '
                              f'(coming soon, {INCL.lower()}).</p>' if conf['id'] in UPCOMING_PACKS else
                              f'<h2>Sectional mocks</h2><p>Sectional mocks open with this exam\'s mock test pack, coming soon and {INCL.lower()}.</p>')
@@ -12739,7 +12746,7 @@ def mock_parts(conf, papers, app=False):
         else:
             tabs = mock_table(conf, mk['mocks'], app)
         pack = (f'<h2>{esc(mk["title"])}</h2>' + buy_box(conf, 'mock') + tabs
-                + (urgent_note(f'the next {mk["name"]} mock tests for {seo}') if any(not m['live'] for m in mk['mocks']) and conf['id'] != 'ap-dsc' else '')
+                + (urgent_note(f'the next {soon_series(mk)} mock tests for {seo}') if any(not m['live'] for m in mk['mocks']) and conf['id'] != 'ap-dsc' else '')
                 + '<ul>' + ''.join(f'<li>{esc(x)}</li>' for x in mk['about']) + '</ul>'
                 + (f'<p class="note"><b>Bahubali Mains:</b> writing the Mains too? The same pass opens 24 full-length Group-II Mains tests '
                    f'(12 for Paper I, 12 for Paper II). <a href="{BB_URL}#mains">Open Bahubali Mains →</a></p>' if BB_URL and conf['id'] == 'appsc-group-2' else '')
