@@ -206,14 +206,24 @@ def course_pages(B, code):
         n, long_ = n_of(p), pname(p)
         rel = f'{DIR}/{y}-{C["pp"]}{n}.html'
         can = f'{B.SITE_URL}{pb}{rel}'
+        # short titles and descriptions (seo-roadmap, 14 Dec 2026): exam and year first, title <= 65, description <= 155; long H1 kept
+        pay_ = payline.replace(f'the ₹{price} ', 'the ')
         if code == 'if':
-            title = f'{C["seo"]} {y} {PAPERS[p][1]} Paper (Paper {n}) Questions with Model Answers | Learn with Anil'
-            desc = (f'All {len(L)} questions of the UPSC Indian Forest Service (Main) {y} {PAPERS[p][1]} paper ({PAPERS[p][2]}), each with a model answer on its own page '
-                    f'by Learn with Anil. {payline}')
+            title = D.fit(65, f'{C["seo"]} {y} {PAPERS[p][1]} Paper with Model Answers', f'{C["seo"]} {y} {PAPERS[p][1]} with Model Answers')
+            desc = D.fit(155, f'All {len(L)} questions of the UPSC IFoS (Main) {y} {PAPERS[p][1]} paper ({PAPERS[p][2]}), each with a model answer. {pay_}',
+                         f'All {len(L)} questions of the UPSC IFoS (Main) {y} {PAPERS[p][1]} paper ({PAPERS[p][2]}), each with a model answer by Learn with Anil.',
+                         f'All {len(L)} questions of the UPSC IFoS (Main) {y} {PAPERS[p][1]} paper, each with a model answer by Learn with Anil. {pay_}',
+                         f'All {len(L)} questions of the UPSC IFoS (Main) {y} {PAPERS[p][1]} paper, each with a model answer. {pay_}',
+                         f'All {len(L)} questions of the UPSC IFoS (Main) {y} {PAPERS[p][1]} paper, each with a model answer by Learn with Anil.')
         else:
-            title = f'{C["seo"]} {y} {"GS " if code == "gs" else ""}Paper {n} Questions with Model Answers ({PAPERS[p][2]}) | Learn with Anil'
-            desc = (f'All {len(L)} questions of the UPSC Civil Services (Main) {y} {C["subj"]} Paper {n} ({PAPERS[p][2]}), each with a model answer on its own page '
-                    f'by Learn with Anil. {payline}')
+            pl = f'{"GS " if code == "gs" else ""}Paper {n}'
+            title = D.fit(65, f'{C["seo"]} {y} {pl} Questions with Model Answers', f'{C["seo"]} {y} {pl} Questions & Model Answers',
+                          f'{C["seo"]} {y} {pl} with Model Answers')
+            desc = D.fit(155, f'All {len(L)} questions of the UPSC Civil Services (Main) {y} {C["subj"]} Paper {n} ({PAPERS[p][2]}), each with a model answer. {pay_}',
+                         f'All {len(L)} questions of UPSC Mains {y} {C["subj"]} Paper {n} ({PAPERS[p][2]}), each with a model answer by Learn with Anil.',
+                         f'All {len(L)} questions of UPSC Mains {y} {C["subj"]} Paper {n} ({PAPERS[p][2]}), each with a model answer.',
+                         f'All {len(L)} questions of UPSC Mains {y} {C["subj"]} Paper {n}, each with a model answer by Learn with Anil. {pay_}',
+                         f'All {len(L)} questions of UPSC Mains {y} {C["subj"]} Paper {n}, each with a model answer by Learn with Anil.')
         lede = esc(f'{full} Examination {y}, {long_}. {len(L)} {unit}, {C["marks"]} marks. Tap a question for its model answer.')
         sw = ('<div class="msw"><span class="lbl">Year</span>'
               + D.chips([(str(yy), f'{yy}-{C["pp"]}{n}.html', yy == y) for yy in years if (yy, p) in by_yp])

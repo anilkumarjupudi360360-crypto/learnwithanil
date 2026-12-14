@@ -943,6 +943,18 @@ async def main():
                         # the topic list is shown when another paper on the site asked the same topics (the only ECE or CS paper of an exam has none)
                         if 'Explanations: <a href="/about.html">' not in h_ or (('were also asked in the other' in h_) != ('Topics of this paper asked again' in h_)):
                             errors.append(f'{f_}: insight byline missing, or the repeated-topics line and list do not match')
+        # descriptive Mains year pages (APPSC G1, UPSC GS, Anthropology, IFoS, TGPSC G1; 14 Dec 2026): title <= 65, description <= 155
+        _nmy = 0
+        for dp_, _, fs_ in os.walk(SITE):
+            if not dp_.endswith((os.sep + 'mains-pyqs', os.sep + 'anthropology-pyqs')): continue
+            for f_ in fs_:
+                if not re.match(r'\d{4}-(gs\d|paper-\d)\.html$', f_): continue
+                _nmy += 1
+                h_ = open(os.path.join(dp_, f_), encoding='utf-8').read()
+                t_ = re.search(r'<title>(.*?)</title>', h_, re.S); d_ = re.search(r'<meta name="description" content="(.*?)"', h_)
+                if not t_ or len(__import__('html').unescape(t_.group(1))) > 65: errors.append(f'{dp_[len(SITE):]}/{f_}: Mains title missing or longer than 65 characters')
+                if not d_ or len(__import__('html').unescape(d_.group(1))) > 155: errors.append(f'{dp_[len(SITE):]}/{f_}: Mains description missing or longer than 155 characters')
+        if _nmy < 80: errors.append(f'Mains year pages: only {_nmy} found (expected 83)')
         _pim = [k for k in _pin if '/mains-' in k]   # descriptive Mains year pages (tools/g1mains.py mains_insight(), 14 Dec 2026)
         if _ins != len(_pin) - len(_pim): errors.append(f'paper insights: {_ins} pages show them, {len(_pin) - len(_pim)} paper entries in src/paper-insights.json')
         for k_ in _pim:

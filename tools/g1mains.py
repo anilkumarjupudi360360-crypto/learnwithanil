@@ -255,15 +255,19 @@ def pages(B, conf):
         E = p == ESSAY
         rel = f'{DIR}/{y}-paper-{n}.html'
         can = f'{B.SITE_URL}{pb}{rel}'
+        # short titles and descriptions (seo-roadmap, 14 Dec 2026): exam and year first, title <= 65, description <= 155; long H1 kept
         if E:
-            title = f'APPSC Group 1 Mains {y} Paper I Essay Topics (General Essay Question Paper) | Learn with Anil'
-            desc = (f'All 9 essay topics of the APPSC Group 1 Mains {y} Paper I (General Essay), held {HELD[y]}, section-wise, '
-                    f'with each topic\'s syllabus theme. Free to read.')
+            title = D.fit(65, f'APPSC Group 1 Mains {y} Paper 1 Essay Topics (Question Paper)', f'APPSC Group 1 Mains {y} Paper 1 Essay Topics')
+            desc = D.fit(155, f'All 9 essay topics of the APPSC Group 1 Mains {y} Paper 1 (General Essay), held {HELD[y]}, section-wise, with each topic\'s syllabus theme. Free to read.',
+                         f'All 9 essay topics of the APPSC Group 1 Mains {y} Paper 1 (General Essay), held {HELD[y].split(" (")[0]}, section-wise, with each topic\'s theme. Free to read.')
             lede = esc(f'Held in {HELD[y]}. Three sections of three topics each; candidates write one essay from each section.')
         else:
-            title = f'APPSC Group 1 Mains {y} Paper {p} Questions with Model Answers ({pname}) | Learn with Anil'
-            desc = (f'All {len(L)} questions of the APPSC Group 1 Mains {y} Paper {p} ({pname}), held {HELD[y]}, each with a model answer on its own page by Learn with Anil. '
-                    + ('Questions and model answers free.' if y in FREE_YEARS else f'Questions free; answers with the ₹{price} All-in-One Pass.'))
+            title = D.fit(65, f'APPSC Group 1 Mains {y} Paper {n} Questions with Model Answers', f'APPSC Group 1 Mains {y} Paper {n} Questions with Answers')
+            pay = 'Questions and model answers free.' if y in FREE_YEARS else 'Questions free; answers with the All-in-One Pass.'
+            desc = D.fit(155, f'All {len(L)} questions of the APPSC Group 1 Mains {y} Paper {n} ({pname}), held {HELD[y]}, each with a model answer. {pay}',
+                         f'All {len(L)} questions of the APPSC Group 1 Mains {y} Paper {n} ({pname}), held {HELD[y].split(" (")[0]}, each with a model answer. {pay}',
+                         f'All {len(L)} questions of the APPSC Group 1 Mains {y} Paper {n}, held {HELD[y].split(" (")[0]}, each with a model answer. {pay}',
+                         f'All {len(L)} questions of the APPSC Group 1 Mains {y} Paper {n}, held {HELD[y].split(" (")[0]}, each with a model answer by Learn with Anil.')
             lede = esc(f'Held in {HELD[y]}. 15 questions with an internal choice (a) or (b), 10 marks each, so 30 questions in all. Tap a question for its model answer.')
         sw = ('<div class="msw"><span class="lbl">Year</span>'
               + D.chips([(str(yy), f'{yy}-paper-{n}.html', yy == y) for yy in YEARS if (yy, p) in by_yp])

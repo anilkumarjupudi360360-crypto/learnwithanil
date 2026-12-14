@@ -191,9 +191,15 @@ def pages(B, conf):
                 + f'<p style="margin-top:22px"><a href="./">All TGPSC Group-I Mains questions, year-wise and subject-wise</a> · '
                   f'<a href="{pb}pyqs.html">Group-I Prelims papers with answers</a></p>')
         what = 'essay topics' if E else 'questions'
-        title = f'TGPSC Group 1 Mains {y} Paper {ROMAN[p]} {PAPERS[p]} Question Paper ({"Essay Topics" if E else "Questions"}, English & Telugu) | Learn with Anil'
-        desc = (f'The TGPSC (TSPSC) Group-I Mains {y} Paper {ROMAN[p]} ({PAPERS[p]}) question paper, held on {HELD[y][p]} ({NOTIF[y]}): all {nalt} {what} '
-                f'in English and Telugu, section by section with the internal choices. Free to read.')
+        # short titles and descriptions (seo-roadmap, 14 Dec 2026): exam and year first, title <= 65, description <= 155; long H1 kept
+        fit = lambda lim, *vs: next((v for v in vs if len(v) <= lim), vs[-1][:lim].rsplit(' ', 1)[0])
+        title = fit(65, f'TGPSC Group 1 Mains {y} Paper {p} {PAPERS[p]} Question Paper', f'TGPSC Group 1 Mains {y} Paper {p} {"Essay " if E else ""}Question Paper, English & Telugu',
+                    f'TGPSC Group 1 Mains {y} Paper {p} Question Paper, English & Telugu', f'TGPSC Group 1 Mains {y} Paper {p} Question Paper')
+        desc = fit(155, f'The TGPSC (TSPSC) Group-I Mains {y} Paper {ROMAN[p]} ({PAPERS[p]}) question paper, held on {HELD[y][p]} ({NOTIF[y]}): all {nalt} {what} '
+                        f'in English and Telugu, section by section with the internal choices. Free to read.',
+                   f'TGPSC Group 1 Mains {y} Paper {p} ({PAPERS[p]}), held on {HELD[y][p]}: all {nalt} {what} in English and Telugu, with the internal choices. Free to read.',
+                   f'TGPSC Group 1 Mains {y} Paper {p} ({PAPERS[p]}), held on {HELD[y][p]}: all {nalt} {what} in English and Telugu. Free to read.',
+                   f'TGPSC Group 1 Mains {y} Paper {p}, held on {HELD[y][p]}: all {nalt} {what} in English and Telugu. Free to read.')
         lede = esc(f'Held on {HELD[y][p]} ({NOTIF[y]}), 3 hours, 150 marks. {nq} {"essay questions" if E else "questions"} in {len(G)} sections'
                    + (f' ({nalt} counting the internal choices)' if nalt != nq else '') + ', in English and Telugu.')
         out[rel] = B.static_page(1, title, desc, can, f'TGPSC Group 1 Mains {y} Paper {ROMAN[p]}: {PAPERS[p]}', lede, body,

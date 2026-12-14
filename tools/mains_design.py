@@ -12,6 +12,15 @@ import html, re
 
 esc = lambda s: html.escape(str(s), quote=True)
 
+
+def fit(limit, *variants):
+    """The first variant of at most `limit` characters (seo-roadmap short titles, 14 Dec 2026: Mains year-page titles <= 65,
+    descriptions <= 155); the last variant is cut at a word if none fits."""
+    for v in variants:
+        if len(v) <= limit: return v
+    v = variants[-1]
+    return v[:limit].rsplit(' ', 1)[0].rstrip(',;:(')
+
 LIC = {'CC BY-SA 4.0': 'https://creativecommons.org/licenses/by-sa/4.0/',
        'CC0': 'https://creativecommons.org/publicdomain/zero/1.0/',
        'FAL': 'https://artlibre.org/licence/lal/en/',
