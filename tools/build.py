@@ -13188,6 +13188,9 @@ def exam_insight(conf):
         if len(mem) == 1:
             mem += sorted([(c2, p2) for c2, ps2, _ in fam if c2['id'] != conf['id'] for p2 in ps2 if _stage_key(p2) == sk], key=lambda x: -int(x[1]['year']))
         mem = [(c2, p2) for c2, p2 in mem if tq.get((c2['id'], p2['id']))]
+        if not mem: continue
+        _s0 = set(sq[(mem[0][0]['id'], mem[0][1]['id'])])   # same kind, same subjects: HMWSSB's Paper 2 Civil is not compared with Paper 2 ECE
+        mem = [(c2, p2) for c2, p2 in mem if len(_s0 & set(sq[(c2['id'], p2['id'])])) * 2 >= len(_s0 | set(sq[(c2['id'], p2['id'])]))]
         if len(mem) < 2: continue
         (c0, p0), (c1, p1) = mem[0], mem[1]
         T0 = tq[(c0['id'], p0['id'])]

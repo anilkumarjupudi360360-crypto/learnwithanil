@@ -169,5 +169,13 @@
   "kpsc-kas/home": {
     "notes": ["The 2024 papers are from KPSC's re-exam of December 2024."],
     "updated": "14 Dec 2026"
+  },
+  "tgpsc-hmwssb-manager/home": {
+    "notes": ["Questions for which TSPSC gave the mark to every candidate are left out of these counts. The Civil Paper 2 is compared only with the other Civil Paper 2: the ECE and CS & IT papers have subjects of their own."],
+    "updated": "14 Dec 2026"
+  },
+  "upsc-capf/home": {
+    "notes": [],
+    "updated": "14 Dec 2026"
   }
 }
