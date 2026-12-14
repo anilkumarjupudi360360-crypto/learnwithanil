@@ -9,7 +9,8 @@ in the student's language answers those questions directly. Each page listed in 
   - a few of the latest questions in the official Telugu text with the official answer (no explanations: paid model);
   - an FAQ in Telugu (FAQPage data) answered from the counts;
   - hreflang both ways with the English /<exam>/pyqs.html (pyq_page adds the same links there), llms.txt lines, sitemap.
-A new page is a new entry in the JSON file. Kannada and Hindi pages can follow with their own words in WORDS.
+A new page is a new entry in the JSON file. Since 14 Dec 2026 (W6 batch 5) the sentences are in WORDS, one set per language: Telugu ('te') and
+Kannada ('kn', /kn/<exam>/pyqs.html for the Karnataka exams); Hindi can follow with its own set.
 """
 import json
 import os
@@ -20,7 +21,69 @@ SAMPLE = 15          # latest questions shown in the page's language
 PER_PAPER = 3        # at most this many from one paper, so the sample spans papers and subjects
 MONTHS_TE = ['జనవరి', 'ఫిబ్రవరి', 'మార్చి', 'ఏప్రిల్', 'మే', 'జూన్', 'జూలై', 'ఆగస్టు', 'సెప్టెంబర్', 'అక్టోబర్', 'నవంబర్', 'డిసెంబర్']
 MONTHS_EN = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']
-SCRIPT = {'te': r'[ఀ-౿]'}
+MONTHS_KN = ['ಜನವರಿ', 'ಫೆಬ್ರವರಿ', 'ಮಾರ್ಚ್', 'ಏಪ್ರಿಲ್', 'ಮೇ', 'ಜೂನ್', 'ಜುಲೈ', 'ಆಗಸ್ಟ್', 'ಸೆಪ್ಟೆಂಬರ್', 'ಅಕ್ಟೋಬರ್', 'ನವೆಂಬರ್', 'ಡಿಸೆಂಬರ್']
+SCRIPT = {'te': r'[ఀ-౿]', 'kn': r'[ಀ-೿]'}
+# The sentences of the PYQs page in each language (W6, 14 Dec 2026: Telugu first, then Kannada for the Karnataka exams). Numbers come in already formatted.
+WORDS = {
+  'te': dict(
+    lang_name='Telugu', native='తెలుగు', in_='తెలుగులో:', months=MONTHS_TE, suffix=' ప్రశ్నపత్రం సమాధానాలతో', upd='అప్‌డేట్',
+    lede='Learn with Anil లో {name} {n} అధికారిక పాత ప్రశ్నపత్రాలు ఉన్నాయి ({span}, మొత్తం {Q} ప్రశ్నలు), {board} అధికారిక కీ ప్రకారం సరైన సమాధానాలతో; '
+         'వీటిలో {k} ప్రశ్నలు {board} ఇచ్చిన అధికారిక తెలుగు పాఠంతో ఉన్నాయి. ',
+    free_part=('ప్రతి ప్రశ్న, దాని అధికారిక సమాధానం పేపర్ పేజీలలో ఉచితంగా చదవవచ్చు; కొన్ని పేపర్లను ఆన్‌లైన్ టెస్ట్‌గా కూడా ఉచితంగా రాయవచ్చు. '
+               'మిగతా పేపర్లను టెస్టులుగా రాయడం, అన్ని వివరణలు, మాక్ టెస్టులు ₹{price} ఆల్-ఇన్-వన్ పాస్‌తో.'),
+    free_all=('ప్రతి పేపర్‌ను ఆన్‌లైన్‌లో క్విజ్‌గా, టైమ్డ్ టెస్ట్‌గా ఉచితంగా రాయవచ్చు; ప్రతి ప్రశ్న, దాని అధికారిక సమాధానం పేపర్ పేజీలలో ఉచితం. '
+              'వివరణలు, మాక్ టెస్టులు ₹{price} ఆల్-ఇన్-వన్ పాస్‌తో.'),
+    free_none=('ప్రతి ప్రశ్న, దాని అధికారిక సమాధానం పేపర్ పేజీలలో ఉచితంగా చదవవచ్చు (ప్రతి పేపర్‌లో మొదటి కొన్ని వివరణలు కూడా). '
+               'పేపర్లను క్విజ్‌లుగా, టైమ్డ్ టెస్టులుగా రాయడం, అన్ని వివరణలు, మాక్ టెస్టులు ₹{price} ఆల్-ఇన్-వన్ పాస్‌తో.'),
+    by='రచన: <a href="/about.html">జూపూడి అనిల్ కుమార్</a>, Learn with Anil · అప్‌డేట్: {upd} · ప్రశ్నలు, సమాధానాలు {board} అధికారిక ప్రశ్నపత్రాలు, కీల నుండి. ',
+    all_h='{name} అన్ని {n} పాత ప్రశ్నపత్రాలు సమాధానాలతో',
+    all_p='పేపర్‌పై నొక్కితే ప్రతి ప్రశ్న అధికారిక సమాధానంతో కనిపిస్తుంది. తెలుగు, ఇంగ్లీష్ రెండూ ఉన్న పేపర్లలో పేజీ పైన "తెలుగు" ఎంచుకుంటే ప్రశ్నలు తెలుగులో వస్తాయి.',
+    th=('సంవత్సరం', 'పేపర్', 'పరీక్ష తేదీ', 'ప్రశ్నలు'),
+    subj_h='సబ్జెక్టుల వారీగా ప్రశ్నలు',
+    subj_p='ఈ {n} పేపర్లలో ఏ సబ్జెక్టు నుండి ఎన్ని ప్రశ్నలు వచ్చాయో (Learn with Anil సబ్జెక్టు ట్యాగుల ప్రకారం). సబ్జెక్టుపై నొక్కితే ఆ సబ్జెక్టు పాత ప్రశ్నలన్నీ ఒకే చోట.',
+    sth=('సబ్జెక్టు', 'ప్రశ్నలు', 'శాతం', 'మొత్తం'),
+    q_ref='{paper}, ప్రశ్న {n}',
+    latest_h='తాజా పేపర్ల నుండి కొన్ని ప్రశ్నలు, అధికారిక సమాధానాలతో',
+    latest_p='{m} ప్రశ్నలు {board} అధికారిక తెలుగు పాఠంలో; సరైన సమాధానం (✓) {board} కీ ప్రకారం. వివరణలు యాప్‌లో, ₹{price} ఆల్-ఇన్-వన్ పాస్‌తో.',
+    mock='{seo} మాక్ టెస్టులు', more_h='ఇంకా చూడండి',
+    faq_n_q='{name} పాత ప్రశ్నపత్రాలు ఎన్ని ఉన్నాయి?', faq_n_a='Learn with Anil లో {n} అధికారిక పేపర్లు ఉన్నాయి{yrs}, మొత్తం {Q} ప్రశ్నలు.',
+    yrs2=' ({a} నుండి {b} వరకు)', yrs1=' ({a})',
+    faq_off_q='{name} పాత పేపర్ల సమాధానాలు అధికారికమైనవేనా?', faq_off_a='అవును. సరైన సమాధానాలు {board} విడుదల చేసిన అధికారిక ఆన్సర్ కీ ప్రకారం ఇచ్చాం.',
+    faq_lang_q='{name} ప్రశ్నలు తెలుగులో ఉన్నాయా?',
+    faq_lang_a='అవును. మొత్తం {Q} ప్రశ్నల్లో {k} ప్రశ్నలు {board} ఇచ్చిన అధికారిక తెలుగు పాఠంతో ఉన్నాయి; తెలుగు, ఇంగ్లీష్ రెండూ ఉన్న పేపర్లలో పేజీ పైన "తెలుగు" ఎంచుకుంటే అవి తెలుగులో కనిపిస్తాయి.',
+    faq_free_q='{name} పాత ప్రశ్నపత్రాలు ఉచితమా?',
+    faq_top_q='{name} పేపర్లలో ఏ సబ్జెక్టు నుండి ఎక్కువ ప్రశ్నలు వచ్చాయి?', faq_top_a='{s}: మొత్తం {Q} ప్రశ్నల్లో {c} ({pct}), Learn with Anil లోని {n} పేపర్లలో.',
+    faq_h='విద్యార్థులు అడిగే ప్రశ్నలు', crumb='తెలుగు PYQs', eyebrow='తెలుగు · అప్‌డేట్ {upd}'),
+  'kn': dict(
+    lang_name='Kannada', native='ಕನ್ನಡ', in_='ಕನ್ನಡದಲ್ಲಿ:', months=MONTHS_KN, suffix=' ಪ್ರಶ್ನೆಪತ್ರಿಕೆ ಉತ್ತರಗಳೊಂದಿಗೆ', upd='ಅಪ್‌ಡೇಟ್',
+    lede='Learn with Anil ನಲ್ಲಿ {name} ಪರೀಕ್ಷೆಯ {n} ಅಧಿಕೃತ ಹಳೆಯ ಪ್ರಶ್ನೆಪತ್ರಿಕೆಗಳಿವೆ ({span}, ಒಟ್ಟು {Q} ಪ್ರಶ್ನೆಗಳು), {board} ಅಧಿಕೃತ ಕೀ ಪ್ರಕಾರ ಸರಿಯಾದ ಉತ್ತರಗಳೊಂದಿಗೆ; '
+         'ಇವುಗಳಲ್ಲಿ {k} ಪ್ರಶ್ನೆಗಳು {board} ನೀಡಿದ ಅಧಿಕೃತ ಕನ್ನಡ ಪಠ್ಯದಲ್ಲಿವೆ. ',
+    free_part=('ಪ್ರತಿ ಪ್ರಶ್ನೆ ಮತ್ತು ಅದರ ಅಧಿಕೃತ ಉತ್ತರವನ್ನು ಪೇಪರ್ ಪುಟಗಳಲ್ಲಿ ಉಚಿತವಾಗಿ ಓದಬಹುದು; ಕೆಲವು ಪೇಪರ್‌ಗಳನ್ನು ಆನ್‌ಲೈನ್ ಟೆಸ್ಟ್ ಆಗಿಯೂ ಉಚಿತವಾಗಿ ಬರೆಯಬಹುದು. '
+               'ಉಳಿದ ಪೇಪರ್‌ಗಳನ್ನು ಟೆಸ್ಟ್ ಆಗಿ ಬರೆಯುವುದು, ಎಲ್ಲಾ ವಿವರಣೆಗಳು ಮತ್ತು ಮಾಕ್ ಟೆಸ್ಟ್‌ಗಳು ₹{price} ಆಲ್-ಇನ್-ಒನ್ ಪಾಸ್‌ನೊಂದಿಗೆ.'),
+    free_all=('ಪ್ರತಿ ಪೇಪರ್ ಅನ್ನು ಆನ್‌ಲೈನ್‌ನಲ್ಲಿ ಕ್ವಿಜ್ ಆಗಿ ಮತ್ತು ಸಮಯಮಿತಿಯ ಟೆಸ್ಟ್ ಆಗಿ ಉಚಿತವಾಗಿ ಬರೆಯಬಹುದು; ಪ್ರತಿ ಪ್ರಶ್ನೆ ಮತ್ತು ಅದರ ಅಧಿಕೃತ ಉತ್ತರ ಪೇಪರ್ ಪುಟಗಳಲ್ಲಿ ಉಚಿತ. '
+              'ವಿವರಣೆಗಳು ಮತ್ತು ಮಾಕ್ ಟೆಸ್ಟ್‌ಗಳು ₹{price} ಆಲ್-ಇನ್-ಒನ್ ಪಾಸ್‌ನೊಂದಿಗೆ.'),
+    free_none=('ಪ್ರತಿ ಪ್ರಶ್ನೆ ಮತ್ತು ಅದರ ಅಧಿಕೃತ ಉತ್ತರವನ್ನು ಪೇಪರ್ ಪುಟಗಳಲ್ಲಿ ಉಚಿತವಾಗಿ ಓದಬಹುದು (ಪ್ರತಿ ಪೇಪರ್‌ನ ಮೊದಲ ಕೆಲವು ವಿವರಣೆಗಳೂ ಉಚಿತ). '
+               'ಪೇಪರ್‌ಗಳನ್ನು ಕ್ವಿಜ್ ಮತ್ತು ಸಮಯಮಿತಿಯ ಟೆಸ್ಟ್ ಆಗಿ ಬರೆಯುವುದು, ಎಲ್ಲಾ ವಿವರಣೆಗಳು ಮತ್ತು ಮಾಕ್ ಟೆಸ್ಟ್‌ಗಳು ₹{price} ಆಲ್-ಇನ್-ಒನ್ ಪಾಸ್‌ನೊಂದಿಗೆ.'),
+    by='ಲೇಖಕರು: <a href="/about.html">ಜೂಪೂಡಿ ಅನಿಲ್ ಕುಮಾರ್</a>, Learn with Anil · ಅಪ್‌ಡೇಟ್: {upd} · ಪ್ರಶ್ನೆಗಳು ಮತ್ತು ಉತ್ತರಗಳು {board} ಅಧಿಕೃತ ಪ್ರಶ್ನೆಪತ್ರಿಕೆಗಳು ಮತ್ತು ಕೀಗಳಿಂದ. ',
+    all_h='{name}: ಎಲ್ಲಾ {n} ಹಳೆಯ ಪ್ರಶ್ನೆಪತ್ರಿಕೆಗಳು ಉತ್ತರಗಳೊಂದಿಗೆ',
+    all_p='ಪೇಪರ್ ಮೇಲೆ ಒತ್ತಿದರೆ ಪ್ರತಿ ಪ್ರಶ್ನೆ ಅದರ ಅಧಿಕೃತ ಉತ್ತರದೊಂದಿಗೆ ಕಾಣುತ್ತದೆ. ಕನ್ನಡ ಮತ್ತು ಇಂಗ್ಲಿಷ್ ಎರಡೂ ಇರುವ ಪೇಪರ್‌ಗಳಲ್ಲಿ ಪುಟದ ಮೇಲ್ಭಾಗದಲ್ಲಿ "ಕನ್ನಡ" ಆಯ್ಕೆ ಮಾಡಿದರೆ ಪ್ರಶ್ನೆಗಳು ಕನ್ನಡದಲ್ಲಿ ಬರುತ್ತವೆ.',
+    th=('ವರ್ಷ', 'ಪೇಪರ್', 'ಪರೀಕ್ಷೆಯ ದಿನಾಂಕ', 'ಪ್ರಶ್ನೆಗಳು'),
+    subj_h='ವಿಷಯವಾರು ಪ್ರಶ್ನೆಗಳು',
+    subj_p='ಈ {n} ಪೇಪರ್‌ಗಳಲ್ಲಿ ಯಾವ ವಿಷಯದಿಂದ ಎಷ್ಟು ಪ್ರಶ್ನೆಗಳು ಬಂದಿವೆ (Learn with Anil ವಿಷಯ ಟ್ಯಾಗ್‌ಗಳ ಪ್ರಕಾರ). ವಿಷಯದ ಮೇಲೆ ಒತ್ತಿದರೆ ಆ ವಿಷಯದ ಎಲ್ಲಾ ಹಳೆಯ ಪ್ರಶ್ನೆಗಳು ಒಂದೇ ಕಡೆ.',
+    sth=('ವಿಷಯ', 'ಪ್ರಶ್ನೆಗಳು', 'ಶೇಕಡಾ', 'ಒಟ್ಟು'),
+    q_ref='{paper}, ಪ್ರಶ್ನೆ {n}',
+    latest_h='ಇತ್ತೀಚಿನ ಪೇಪರ್‌ಗಳಿಂದ ಕೆಲವು ಪ್ರಶ್ನೆಗಳು, ಅಧಿಕೃತ ಉತ್ತರಗಳೊಂದಿಗೆ',
+    latest_p='{m} ಪ್ರಶ್ನೆಗಳು {board} ಅಧಿಕೃತ ಕನ್ನಡ ಪಠ್ಯದಲ್ಲಿ; ಸರಿಯಾದ ಉತ್ತರ (✓) {board} ಕೀ ಪ್ರಕಾರ. ವಿವರಣೆಗಳು ಆ್ಯಪ್‌ನಲ್ಲಿ, ₹{price} ಆಲ್-ಇನ್-ಒನ್ ಪಾಸ್‌ನೊಂದಿಗೆ.',
+    mock='{seo} ಮಾಕ್ ಟೆಸ್ಟ್‌ಗಳು', more_h='ಇನ್ನಷ್ಟು ನೋಡಿ',
+    faq_n_q='{name} ಹಳೆಯ ಪ್ರಶ್ನೆಪತ್ರಿಕೆಗಳು ಎಷ್ಟಿವೆ?', faq_n_a='Learn with Anil ನಲ್ಲಿ {n} ಅಧಿಕೃತ ಪೇಪರ್‌ಗಳಿವೆ{yrs}, ಒಟ್ಟು {Q} ಪ್ರಶ್ನೆಗಳು.',
+    yrs2=' ({a} ರಿಂದ {b} ರವರೆಗೆ)', yrs1=' ({a})',
+    faq_off_q='{name} ಹಳೆಯ ಪೇಪರ್‌ಗಳ ಉತ್ತರಗಳು ಅಧಿಕೃತವೇ?', faq_off_a='ಹೌದು. ಸರಿಯಾದ ಉತ್ತರಗಳನ್ನು {board} ಬಿಡುಗಡೆ ಮಾಡಿದ ಅಧಿಕೃತ ಉತ್ತರ ಕೀ ಪ್ರಕಾರ ನೀಡಲಾಗಿದೆ.',
+    faq_lang_q='{name} ಪ್ರಶ್ನೆಗಳು ಕನ್ನಡದಲ್ಲಿ ಇವೆಯೇ?',
+    faq_lang_a='ಹೌದು. ಒಟ್ಟು {Q} ಪ್ರಶ್ನೆಗಳಲ್ಲಿ {k} ಪ್ರಶ್ನೆಗಳು {board} ನೀಡಿದ ಅಧಿಕೃತ ಕನ್ನಡ ಪಠ್ಯದಲ್ಲಿವೆ; ಕನ್ನಡ ಮತ್ತು ಇಂಗ್ಲಿಷ್ ಎರಡೂ ಇರುವ ಪೇಪರ್‌ಗಳಲ್ಲಿ ಪುಟದ ಮೇಲ್ಭಾಗದಲ್ಲಿ "ಕನ್ನಡ" ಆಯ್ಕೆ ಮಾಡಿದರೆ ಅವು ಕನ್ನಡದಲ್ಲಿ ಕಾಣುತ್ತವೆ.',
+    faq_free_q='{name} ಹಳೆಯ ಪ್ರಶ್ನೆಪತ್ರಿಕೆಗಳು ಉಚಿತವೇ?',
+    faq_top_q='{name} ಪೇಪರ್‌ಗಳಲ್ಲಿ ಯಾವ ವಿಷಯದಿಂದ ಹೆಚ್ಚು ಪ್ರಶ್ನೆಗಳು ಬಂದಿವೆ?', faq_top_a='{s}: ಒಟ್ಟು {Q} ಪ್ರಶ್ನೆಗಳಲ್ಲಿ {c} ({pct}), Learn with Anil ನಲ್ಲಿರುವ {n} ಪೇಪರ್‌ಗಳಲ್ಲಿ.',
+    faq_h='ವಿದ್ಯಾರ್ಥಿಗಳು ಕೇಳುವ ಪ್ರಶ್ನೆಗಳು', crumb='ಕನ್ನಡ PYQs', eyebrow='ಕನ್ನಡ · ಅಪ್‌ಡೇಟ್ {upd}'),
+}
 CSS = ('<style>.lp-by{font-size:15px;color:var(--muted,#55627C);margin:0 0 12px}.lp-w{overflow-x:auto;margin:8px 0 14px}'
        '.lp-w td.n,.lp-w th.n{text-align:right;white-space:nowrap}.lp-en{display:block;font-size:13px;color:var(--muted,#55627C)}'
        '.lp-q{border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:10px 0;background:var(--surface)}.lp-q p{margin:0 0 6px}'
@@ -53,9 +116,9 @@ def en_rel(conf):
     return conf['pb'].strip('/') + '/pyqs.html'
 
 
-def date_te(d):
-    """'14 December 2026' -> '14 డిసెంబర్ 2026'."""
-    for en, te in zip(MONTHS_EN, MONTHS_TE): d = d.replace(en, te)
+def date_te(d, lang='te'):
+    """'14 December 2026' -> '14 డిసెంబర్ 2026' (or the Kannada month with lang='kn')."""
+    for en, te in zip(MONTHS_EN, WORDS[lang]['months']): d = d.replace(en, te)
     return d
 
 
@@ -85,7 +148,7 @@ def en_link_html(B, conf):
     lang = (e or g)['lang']
     links = ([f'<a href="/{rel_of(conf, e["lang"])}" hreflang="{e["lang"]}">{B.esc(e["h1"])}</a>'] if e else []) + \
             ([f'<a href="/{guide_rel(B, conf, g["lang"])}" hreflang="{g["lang"]}">{B.esc(g["h1"])}</a>'] if g else [])
-    return f'<p class="note" lang="{lang}"><b>తెలుగులో:</b> ' + ' · '.join(links) + '</p>'
+    return f'<p class="note" lang="{lang}"><b>{WORDS[lang]["in_"]}</b> ' + ' · '.join(links) + '</p>'
 
 
 def guide_rel(B, conf, lang='te'):
@@ -110,12 +173,12 @@ def guide_en_note(B, conf):
     """The line on the English guide that links its Telugu version."""
     g = GUIDES.get(conf['id'])
     if not g: return ''
-    return f'<p class="note" lang="{g["lang"]}"><b>తెలుగులో:</b> <a href="/{guide_rel(B, conf, g["lang"])}" hreflang="{g["lang"]}">{B.esc(g["h1"])}</a></p>'
+    return f'<p class="note" lang="{g["lang"]}"><b>{WORDS[g["lang"]]["in_"]}</b> <a href="/{guide_rel(B, conf, g["lang"])}" hreflang="{g["lang"]}">{B.esc(g["h1"])}</a></p>'
 
 
-def te_paper(B, conf, p):
+def te_paper(B, conf, p, lang='te'):
     s = B.paper_kw_l2(conf, p) or ''
-    s = s.replace(' ప్రశ్నపత్రం సమాధానాలతో', '').strip()
+    s = s.replace(WORDS[lang]['suffix'], '').strip()
     return s or p['title']
 
 
@@ -145,45 +208,39 @@ def sample(conf, papers, questions, lang):
     return out
 
 
-def free_te(free, part, price):
-    if part:
-        return (f'ప్రతి ప్రశ్న, దాని అధికారిక సమాధానం పేపర్ పేజీలలో ఉచితంగా చదవవచ్చు; కొన్ని పేపర్లను ఆన్‌లైన్ టెస్ట్‌గా కూడా ఉచితంగా రాయవచ్చు. '
-                f'మిగతా పేపర్లను టెస్టులుగా రాయడం, అన్ని వివరణలు, మాక్ టెస్టులు ₹{price} ఆల్-ఇన్-వన్ పాస్‌తో.')
-    if free:
-        return (f'ప్రతి పేపర్‌ను ఆన్‌లైన్‌లో క్విజ్‌గా, టైమ్డ్ టెస్ట్‌గా ఉచితంగా రాయవచ్చు; ప్రతి ప్రశ్న, దాని అధికారిక సమాధానం పేపర్ పేజీలలో ఉచితం. '
-                f'వివరణలు, మాక్ టెస్టులు ₹{price} ఆల్-ఇన్-వన్ పాస్‌తో.')
-    return (f'ప్రతి ప్రశ్న, దాని అధికారిక సమాధానం పేపర్ పేజీలలో ఉచితంగా చదవవచ్చు (ప్రతి పేపర్‌లో మొదటి కొన్ని వివరణలు కూడా). '
-            f'పేపర్లను క్విజ్‌లుగా, టైమ్డ్ టెస్టులుగా రాయడం, అన్ని వివరణలు, మాక్ టెస్టులు ₹{price} ఆల్-ఇన్-వన్ పాస్‌తో.')
+def free_te(free, part, price, lang='te'):
+    w = WORDS[lang]
+    return (w['free_part'] if part else w['free_all'] if free else w['free_none']).format(price=price)
 
 
 def page(B, conf, papers, questions, E):
     esc, SITE_URL, price = B.esc, B.SITE_URL, B.PAY['pyq_price']
     lang = E['lang']
+    w = WORDS[lang]   # the page's sentences in its language (Telugu or Kannada)
     rel = rel_of(conf, lang)
     can = f'{SITE_URL}/{rel}'
     base = '/' + (conf['dir'] + '/' if conf['dir'] else '')
-    name, board = E['name'], conf['board']
+    name, board = E['name'], E.get('board') or conf['board']   # 'board': whose papers and keys, when it is not one board (Karnataka PSI: KEA for 2024, KSP before)
     free = conf['id'] in B.FREE_PYQ
     part = free and conf['id'] in B.FREE_PAPERS
     n, Q, span = len(papers), len(questions), _span(papers)
     k = sum(1 for q in questions if _has(lang, q.get('qt')))
-    upd = date_te(E['updated'])
-    lede = (f'Learn with Anil లో {name} {n} అధికారిక పాత ప్రశ్నపత్రాలు ఉన్నాయి ({span}, మొత్తం {Q:,} ప్రశ్నలు), {board} అధికారిక కీ ప్రకారం సరైన సమాధానాలతో; '
-            f'వీటిలో {k:,} ప్రశ్నలు {board} ఇచ్చిన అధికారిక తెలుగు పాఠంతో ఉన్నాయి. ' + free_te(free, part, price))
-    body = [CSS, f'<p class="lp-by">రచన: <a href="/about.html">జూపూడి అనిల్ కుమార్</a>, Learn with Anil · అప్‌డేట్: {esc(upd)} · '
-                 f'ప్రశ్నలు, సమాధానాలు {esc(board)} అధికారిక ప్రశ్నపత్రాలు, కీల నుండి. '
+    upd = date_te(E['updated'], lang)
+    lede = w['lede'].format(name=name, n=n, span=span, Q=f'{Q:,}', board=board, k=f'{k:,}') + free_te(free, part, price, lang)
+    body = [CSS, '<p class="lp-by">' + w['by'].format(upd=esc(upd), board=esc(board)) +
                  f'<a href="/{en_rel(conf)}" hreflang="en" lang="en">Read this page in English</a></p>']
     # 1. every paper
     rows = ''
     for p in sorted(papers, key=lambda p: (-p['year'], p['id'])):
-        rows += (f'<tr><td>{p["year"]}</td><td><a href="{base}papers/{p["slug"]}.html">{esc(te_paper(B, conf, p))}</a>'
+        rows += (f'<tr><td>{p["year"]}</td><td><a href="{base}papers/{p["slug"]}.html">{esc(te_paper(B, conf, p, lang))}</a>'
                  f'<span class="lp-en" lang="en">{esc(p["title"])}</span></td><td lang="en">{esc(p.get("held", ""))}</td><td class="n">{p["count"]}</td></tr>')
-    body.append(f'<h2 id="all-papers">{esc(name)} అన్ని {n} పాత ప్రశ్నపత్రాలు సమాధానాలతో</h2>'
-                f'<p>పేపర్‌పై నొక్కితే ప్రతి ప్రశ్న అధికారిక సమాధానంతో కనిపిస్తుంది. తెలుగు, ఇంగ్లీష్ రెండూ ఉన్న పేపర్లలో పేజీ పైన "తెలుగు" ఎంచుకుంటే ప్రశ్నలు తెలుగులో వస్తాయి.</p>'
-                f'<div class="lp-w"><table class="facts"><tr><th>సంవత్సరం</th><th>పేపర్</th><th>పరీక్ష తేదీ</th><th class="n">ప్రశ్నలు</th></tr>{rows}</table></div>')
+    th = w['th']
+    body.append(f'<h2 id="all-papers">{esc(w["all_h"].format(name=name, n=n))}</h2>'
+                f'<p>{w["all_p"]}</p>'
+                f'<div class="lp-w"><table class="facts"><tr><th>{th[0]}</th><th>{th[1]}</th><th>{th[2]}</th><th class="n">{th[3]}</th></tr>{rows}</table></div>')
     # 2. questions per subject
     tot = Counter(q['s'] for q in questions)
-    ste = conf.get('subj_te') or {}
+    ste = conf.get('subj_te') or {}   # the exam's subject names in its second language (Telugu or Kannada)
     srows, top = '', None
     for s in sorted((s for s in conf['subjects'] if tot.get(s[0])), key=lambda s: -tot[s[0]]):
         nm = ste.get(s[0]) if isinstance(ste, dict) else None
@@ -191,46 +248,45 @@ def page(B, conf, papers, questions, E):
         srows += (f'<tr><th scope="row"><a href="{base}subjects/{conf["slugp"]}-{s[2]}-pyqs.html">{esc(nm or s[1])}</a>' + (f'<span class="lp-en" lang="en">{esc(s[1])}</span>' if nm else '')
                   + f'</th><td class="n">{tot[s[0]]}</td><td class="n">{100.0 * tot[s[0]] / Q:.1f}%</td></tr>')
     if srows:
-        body.append(f'<h2 id="subjects">సబ్జెక్టుల వారీగా ప్రశ్నలు</h2><p>ఈ {n} పేపర్లలో ఏ సబ్జెక్టు నుండి ఎన్ని ప్రశ్నలు వచ్చాయో (Learn with Anil సబ్జెక్టు ట్యాగుల ప్రకారం). '
-                    f'సబ్జెక్టుపై నొక్కితే ఆ సబ్జెక్టు పాత ప్రశ్నలన్నీ ఒకే చోట.</p>'
-                    f'<div class="lp-w"><table class="facts"><tr><th>సబ్జెక్టు</th><th class="n">ప్రశ్నలు</th><th class="n">శాతం</th></tr>{srows}'
-                    f'<tr><th scope="row">మొత్తం</th><td class="n"><b>{Q:,}</b></td><td class="n">100%</td></tr></table></div>')
-    # 3. latest questions in Telugu with the official answer
+        st = w['sth']
+        body.append(f'<h2 id="subjects">{w["subj_h"]}</h2><p>{esc(w["subj_p"].format(n=n))}</p>'
+                    f'<div class="lp-w"><table class="facts"><tr><th>{st[0]}</th><th class="n">{st[1]}</th><th class="n">{st[2]}</th></tr>{srows}'
+                    f'<tr><th scope="row">{st[3]}</th><td class="n"><b>{Q:,}</b></td><td class="n">100%</td></tr></table></div>')
+    # 3. latest questions in the page's language with the official answer
     S = sample(conf, papers, questions, lang)
     if S:
         items = ''
         for p, q, idx in S:
             opts = ''.join(f'<li{" class=ok" if i in idx else ""}>{esc(_plain(o))}{" ✓" if i in idx else ""}</li>' for i, o in enumerate(q['ot']))
             items += (f'<div class="lp-q"><p>{esc(_plain(q["qt"]))}</p><ol>{opts}</ol>'
-                      f'<small><a href="{conf["pb"]}q/{q["id"]}.html">{esc(te_paper(B, conf, p))}, ప్రశ్న {q["n"]}</a></small></div>')
-        body.append(f'<h2 id="latest">తాజా పేపర్ల నుండి కొన్ని ప్రశ్నలు, అధికారిక సమాధానాలతో</h2>'
-                    f'<p>{len(S)} ప్రశ్నలు {board} అధికారిక తెలుగు పాఠంలో; సరైన సమాధానం (✓) {board} కీ ప్రకారం. వివరణలు యాప్‌లో, ₹{price} ఆల్-ఇన్-వన్ పాస్‌తో.</p>' + items)
+                      f'<small><a href="{conf["pb"]}q/{q["id"]}.html">{esc(w["q_ref"].format(paper=te_paper(B, conf, p, lang), n=q["n"]))}</a></small></div>')
+        body.append(f'<h2 id="latest">{w["latest_h"]}</h2>'
+                    f'<p>{esc(w["latest_p"].format(m=len(S), board=board, price=price))}</p>' + items)
     # 4. more
     more = [(f'/{en_rel(conf)}', f'{conf["seo"]} PYQs with answers (English)')]
-    if conf['id'] in GUIDES: more.insert(0, (f'/{guide_rel(B, conf, lang)}', GUIDES[conf['id']]['h1']))
+    if conf['id'] in GUIDES: more.insert(0, (f'/{guide_rel(B, conf, GUIDES[conf["id"]]["lang"])}', GUIDES[conf['id']]['h1']))
     if conf['id'] in B.GUIDES: more.append((f'/{B.exam_guides.rel_of(conf)}', f'{B.GUIDES[conf["id"]]["name"]} syllabus & exam pattern, topic weightage (English)'))
-    more.append((f'{conf["pb"]}mock-test.html', f'{conf["seo"]} మాక్ టెస్టులు'))
-    others = [(c, x) for c, x in getattr(build, 'made', []) if c['id'] != conf['id']]
-    body.append('<h2 id="more">ఇంకా చూడండి</h2><ul>' + ''.join(f'<li><a href="{esc(u)}">{esc(t)}</a></li>' for u, t in more)
+    more.append((f'{conf["pb"]}mock-test.html', w['mock'].format(seo=conf['seo'])))
+    others = [(c, x) for c, x in getattr(build, 'made', []) if c['id'] != conf['id'] and x['lang'] == lang]   # the other pages in the same language
+    body.append(f'<h2 id="more">{w["more_h"]}</h2><ul>' + ''.join(f'<li><a href="{esc(u)}">{esc(t)}</a></li>' for u, t in more)
                 + ''.join(f'<li><a href="/{rel_of(c, x["lang"])}">{esc(x["h1"])}</a></li>' for c, x in others) + '</ul>')
     # FAQ
     ys = sorted({p['year'] for p in papers})
-    faqs = [(f'{name} పాత ప్రశ్నపత్రాలు ఎన్ని ఉన్నాయి?',
-             f'Learn with Anil లో {n} అధికారిక పేపర్లు ఉన్నాయి' + (f' ({ys[0]} నుండి {ys[-1]} వరకు)' if len(ys) > 1 else f' ({ys[0]})') + f', మొత్తం {Q:,} ప్రశ్నలు.'),
-            (f'{name} పాత పేపర్ల సమాధానాలు అధికారికమైనవేనా?', f'అవును. సరైన సమాధానాలు {board} విడుదల చేసిన అధికారిక ఆన్సర్ కీ ప్రకారం ఇచ్చాం.'),
-            (f'{name} ప్రశ్నలు తెలుగులో ఉన్నాయా?', f'అవును. మొత్తం {Q:,} ప్రశ్నల్లో {k:,} ప్రశ్నలు {board} ఇచ్చిన అధికారిక తెలుగు పాఠంతో ఉన్నాయి; తెలుగు, ఇంగ్లీష్ రెండూ ఉన్న పేపర్లలో పేజీ పైన "తెలుగు" ఎంచుకుంటే అవి తెలుగులో కనిపిస్తాయి.'),
-            (f'{name} పాత ప్రశ్నపత్రాలు ఉచితమా?', free_te(free, part, price))]
-    if top: faqs.append((f'{name} పేపర్లలో ఏ సబ్జెక్టు నుండి ఎక్కువ ప్రశ్నలు వచ్చాయి?',
-                         f'{top[0]}: మొత్తం {Q:,} ప్రశ్నల్లో {top[1]} ({100.0 * top[1] / Q:.1f}%), Learn with Anil లోని {n} పేపర్లలో.'))
+    yrs = w['yrs2'].format(a=ys[0], b=ys[-1]) if len(ys) > 1 else w['yrs1'].format(a=ys[0])
+    faqs = [(w['faq_n_q'].format(name=name), w['faq_n_a'].format(n=n, yrs=yrs, Q=f'{Q:,}')),
+            (w['faq_off_q'].format(name=name), w['faq_off_a'].format(board=board)),
+            (w['faq_lang_q'].format(name=name), w['faq_lang_a'].format(Q=f'{Q:,}', k=f'{k:,}', board=board)),
+            (w['faq_free_q'].format(name=name), free_te(free, part, price, lang))]
+    if top: faqs.append((w['faq_top_q'].format(name=name), w['faq_top_a'].format(s=top[0], Q=f'{Q:,}', c=top[1], pct=f'{100.0 * top[1] / Q:.1f}%', n=n)))
     faqs += [tuple(x) for x in E.get('faqs', [])]
-    body.append('<h2 id="faq">విద్యార్థులు అడిగే ప్రశ్నలు</h2>'
+    body.append(f'<h2 id="faq">{w["faq_h"]}</h2>'
                 + ''.join(f'<details class="qa"{" open" if i < 3 else ""}><summary>{esc(q)}</summary><p>{esc(a)}</p></details>' for i, (q, a) in enumerate(faqs))
                 + '<script type="application/ld+json">' + json.dumps({'@context': 'https://schema.org', '@type': 'FAQPage', 'inLanguage': lang, 'mainEntity': [
                     {'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in faqs]}, ensure_ascii=False) + '</script>')
     title = E['title'].replace('{n}', str(n)).replace('{years}', span)
     desc = E['desc'].replace('{n}', str(n)).replace('{years}', span).replace('{q}', f'{Q:,}')
-    crumbs = [('Home', SITE_URL + '/'), (conf['name'], SITE_URL + conf['pb']), ('తెలుగు PYQs', can)]
-    html = B.static_page(1 if conf['dir'] else 2, title, desc, can, E['h1'], esc(lede), ''.join(body), crumbs, conf, eyebrow=f'తెలుగు · అప్‌డేట్ {esc(upd)}')
+    crumbs = [('Home', SITE_URL + '/'), (conf['name'], SITE_URL + conf['pb']), (w['crumb'], can)]
+    html = B.static_page(1 if conf['dir'] else 2, title, desc, can, E['h1'], esc(lede), ''.join(body), crumbs, conf, eyebrow=w['eyebrow'].format(upd=esc(upd)))
     html = html.replace('<html lang="en">', f'<html lang="{lang}">', 1)
     return rel, add_alternates(B, conf, html), title
 
@@ -249,7 +305,7 @@ def build(B, loaded, dist):
         out[rel] = None
         build.titles[conf['id']] = title
         made.append(rel)
-    if out: print(f'  regional-language PYQs pages: {len(out)} pages')
+    if out: print(f'  regional-language PYQs pages: {len(out)} pages (' + ', '.join(f'{lg}: {sum(1 for _, x in build.made if x["lang"] == lg)}' for lg in WORDS) + ')')
     gtodo = [(c, ps, qs) for c, ps, qs in loaded if c['id'] in GUIDES and c['id'] in B.GUIDES]   # Telugu guides need the English guide's groups and sources
     build.gmade = [(c, GUIDES[c['id']]) for c, _, _ in gtodo]
     for conf, papers, questions in gtodo:
@@ -389,8 +445,10 @@ def guide_page(B, conf, papers, questions, E, G):
 build.made, build.titles, build.gmade = [], {}, []
 
 
-def llms_lines(B):
-    return ([f'- [{build.titles.get(c["id"], e["h1"])}]({B.SITE_URL}/{rel_of(c, e["lang"])}): {c["seo"]} previous papers in Telugu: every paper, questions per subject, '
-             f'the latest questions in the official Telugu text with the official answers, and an FAQ.' for c, e in build.made]
-            + [f'- [{e["title"]}]({B.SITE_URL}/{guide_rel(B, c, e["lang"])}): {c["seo"]} syllabus and exam pattern in Telugu: pattern, syllabus, eligibility, selection and the source '
-               f'notification, plus questions per subject and the most-asked topics counted from the official papers.' for c, e in build.gmade])
+def llms_lines(B, lang='te'):
+    """llms.txt lines of one language's pages (build.py writes one section per language)."""
+    ln = WORDS[lang]['lang_name']
+    return ([f'- [{build.titles.get(c["id"], e["h1"])}]({B.SITE_URL}/{rel_of(c, e["lang"])}): {c["seo"]} previous papers in {ln}: every paper, questions per subject, '
+             f'the latest questions in the official {ln} text with the official answers, and an FAQ.' for c, e in build.made if e['lang'] == lang]
+            + [f'- [{e["title"]}]({B.SITE_URL}/{guide_rel(B, c, e["lang"])}): {c["seo"]} syllabus and exam pattern in {ln}: pattern, syllabus, eligibility, selection and the source '
+               f'notification, plus questions per subject and the most-asked topics counted from the official papers.' for c, e in build.gmade if e['lang'] == lang])

@@ -8514,8 +8514,9 @@ def llms_txt(loaded, grand):
     if gl: L += ['', '## Exam guides: syllabus, exam pattern and topic weightage from previous papers'] + gl
     tl = topic_pages.llms_lines(sys.modules[__name__])
     if tl: L += ['', '## Topic-wise previous year questions: the most repeated topics across exams'] + tl
-    ll = lang_pages.llms_lines(sys.modules[__name__])
-    if ll: L += ['', '## Previous year question papers and exam guides in Telugu (తెలుగు)'] + ll
+    for lg_ in lang_pages.WORDS:   # one section per language (Telugu since 14 Dec 2026, Kannada since W6 batch 5)
+        ll = lang_pages.llms_lines(sys.modules[__name__], lg_)
+        if ll: L += ['', f'## Previous year question papers and exam guides in {lang_pages.WORDS[lg_]["lang_name"]} ({lang_pages.WORDS[lg_]["native"]})'] + ll
     L += ['', '## Pages for each recruiting board']
     for rel, X in LANDINGS.items():
         if any(c['board'] == X['board'] for c in exams): L.append(f'- [{X["title"].split(" | ")[0]}]({SITE_URL}/{rel})')
