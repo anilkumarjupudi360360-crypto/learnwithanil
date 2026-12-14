@@ -28,16 +28,20 @@ CSS = ('<style>.lp-by{font-size:15px;color:var(--muted,#55627C);margin:0 0 12px}
        '.qa{border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:8px 0;background:var(--surface)}.qa summary{font-weight:700;cursor:pointer}'
        '.qa p{margin:8px 0 2px}</style>')
 PAGES = {}           # exam id -> entry, read by pyq_page (hreflang + link) and the exam home
+GUIDES = {}          # exam id -> Telugu guide entry (/te/<exam>/syllabus-exam-pattern.html), read by the English guide (hreflang + link)
 
 
 def load(src):
     p = os.path.join(src, 'lang-pages.json')
     if not os.path.exists(p): return {}
     cfg = json.load(open(p, encoding='utf-8'))
-    PAGES.clear()
+    PAGES.clear(); GUIDES.clear()
     for e in cfg['pages']:
         e.setdefault('updated', cfg['updated'])
         PAGES[e['exam']] = e
+    for e in cfg.get('guides', []):   # Telugu versions of the W2 exam guides (14 Dec 2026)
+        e.setdefault('updated', cfg['updated'])
+        GUIDES[e['exam']] = e
     return PAGES
 
 
@@ -75,10 +79,38 @@ def add_alternates(B, conf, html):
 
 
 def en_link_html(B, conf):
-    """The note on the English PYQs page (and the exam home) that links the Telugu page."""
-    e = PAGES.get(conf['id'])
-    if not e: return ''
-    return (f'<p class="note" lang="{e["lang"]}"><b>తెలుగులో:</b> <a href="/{rel_of(conf, e["lang"])}" hreflang="{e["lang"]}">{B.esc(e["h1"])}</a></p>')
+    """The note on the English PYQs page (and the exam home) that links the Telugu page(s): PYQs and, where there is one, the guide."""
+    e, g = PAGES.get(conf['id']), GUIDES.get(conf['id'])
+    if not e and not g: return ''
+    lang = (e or g)['lang']
+    links = ([f'<a href="/{rel_of(conf, e["lang"])}" hreflang="{e["lang"]}">{B.esc(e["h1"])}</a>'] if e else []) + \
+            ([f'<a href="/{guide_rel(B, conf, g["lang"])}" hreflang="{g["lang"]}">{B.esc(g["h1"])}</a>'] if g else [])
+    return f'<p class="note" lang="{lang}"><b>తెలుగులో:</b> ' + ' · '.join(links) + '</p>'
+
+
+def guide_rel(B, conf, lang='te'):
+    return f'{lang}/' + B.exam_guides.rel_of(conf)
+
+
+def guide_alternates(B, conf):
+    """hreflang links for the English guide and its Telugu version, or '' when the exam has no Telugu guide."""
+    g = GUIDES.get(conf['id'])
+    if not g: return ''
+    en, te = f'{B.SITE_URL}/{B.exam_guides.rel_of(conf)}', f'{B.SITE_URL}/{guide_rel(B, conf, g["lang"])}'
+    return (f'<link rel="alternate" hreflang="en" href="{en}"><link rel="alternate" hreflang="{g["lang"]}" href="{te}">'
+            f'<link rel="alternate" hreflang="x-default" href="{en}">\n')
+
+
+def add_guide_alternates(B, conf, html):
+    alt = guide_alternates(B, conf)
+    return html.replace('<link rel="canonical"', alt + '<link rel="canonical"', 1) if alt else html
+
+
+def guide_en_note(B, conf):
+    """The line on the English guide that links its Telugu version."""
+    g = GUIDES.get(conf['id'])
+    if not g: return ''
+    return f'<p class="note" lang="{g["lang"]}"><b>తెలుగులో:</b> <a href="/{guide_rel(B, conf, g["lang"])}" hreflang="{g["lang"]}">{B.esc(g["h1"])}</a></p>'
 
 
 def te_paper(B, conf, p):
@@ -175,6 +207,7 @@ def page(B, conf, papers, questions, E):
                     f'<p>{len(S)} ప్రశ్నలు {board} అధికారిక తెలుగు పాఠంలో; సరైన సమాధానం (✓) {board} కీ ప్రకారం. వివరణలు యాప్‌లో, ₹{price} ఆల్-ఇన్-వన్ పాస్‌తో.</p>' + items)
     # 4. more
     more = [(f'/{en_rel(conf)}', f'{conf["seo"]} PYQs with answers (English)')]
+    if conf['id'] in GUIDES: more.insert(0, (f'/{guide_rel(B, conf, lang)}', GUIDES[conf['id']]['h1']))
     if conf['id'] in B.GUIDES: more.append((f'/{B.exam_guides.rel_of(conf)}', f'{B.GUIDES[conf["id"]]["name"]} syllabus & exam pattern, topic weightage (English)'))
     more.append((f'{conf["pb"]}mock-test.html', f'{conf["seo"]} మాక్ టెస్టులు'))
     others = [(c, x) for c, x in getattr(build, 'made', []) if c['id'] != conf['id']]
@@ -217,12 +250,147 @@ def build(B, loaded, dist):
         build.titles[conf['id']] = title
         made.append(rel)
     if out: print(f'  regional-language PYQs pages: {len(out)} pages')
+    gtodo = [(c, ps, qs) for c, ps, qs in loaded if c['id'] in GUIDES and c['id'] in B.GUIDES]   # Telugu guides need the English guide's groups and sources
+    build.gmade = [(c, GUIDES[c['id']]) for c, _, _ in gtodo]
+    for conf, papers, questions in gtodo:
+        rel, html, title = guide_page(B, conf, papers, questions, GUIDES[conf['id']], B.GUIDES[conf['id']])
+        fp = os.path.join(dist, 'site', rel)
+        os.makedirs(os.path.dirname(fp), exist_ok=True)
+        open(fp, 'w', encoding='utf-8').write(html)
+        out[rel] = None
+    if gtodo: print(f'  Telugu exam guides: {len(gtodo)} pages')
     return out
 
 
-build.made, build.titles = [], {}
+# ---------- Telugu exam guides: /te/<exam>/syllabus-exam-pattern.html (W6 batch 3, 14 Dec 2026) ----------
+# The official rules (pattern, syllabus, eligibility, pay, selection, FAQ) are written in Telugu in the 'guides' entries of src/lang-pages.json,
+# translated only from the English guide's entry in src/exam-guides.json (whose sources are shown on both pages). The topic weightage is counted
+# here from the same paper groups as the English guide, with Telugu subject names ('subj' in the entry, else the exam's subj_te).
+
+def _pct(a, b):
+    return f'{(100.0 * a / b):.1f}%' if b else '–'
+
+
+def _yrs(ps):
+    ys = sorted({p['year'] for p in ps})
+    return f'{ys[0]}–{ys[-1]}' if len(ys) > 1 else (str(ys[0]) if ys else '')
+
+
+def _papers_te(n, label, loc=False):
+    """'3 <label> పేపర్లు' / 'ఒకే ఒక్క <label> పేపర్'; loc=True gives the 'in' form (పేపర్లలో / పేపర్‌లో)."""
+    if n == 1: return f'ఒకే ఒక్క {label} పేపర్' + ('\u200cలో' if loc else '')
+    return f'{n} {label} పేపర్' + ('లలో' if loc else 'లు')
+
+
+def guide_page(B, conf, papers, questions, E, G):
+    esc, SITE_URL, price = B.esc, B.SITE_URL, B.PAY['pyq_price']
+    lang = E['lang']
+    rel = guide_rel(B, conf, lang)
+    can = f'{SITE_URL}/{rel}'
+    base = '/' + (conf['dir'] + '/' if conf.get('dir') else '')
+    name = E['name']
+    labels = E.get('labels', {})
+    ste = dict(conf.get('subj_te') or {}); ste.update(E.get('subj', {}))
+    sname = lambda s: ste.get(s[0]) or s[1]
+    Ws = [(labels.get(g['label'], g['label']), g['label'], B.exam_guides.weightage(conf, papers, questions, g)) for g in G['groups']]
+    npapers = len({p['id'] for _, _, W in Ws for p in W['papers']})
+    upd = date_te(E['updated'])
+    src_url, src_name = G['source']
+    body = [CSS, B.exam_guides.CSS,
+            f'<p class="lp-by">రచన: <a href="/about.html">జూపూడి అనిల్ కుమార్</a>, Learn with Anil · అప్‌డేట్: {esc(upd)} · '
+            f'నియమాలు <a href="{esc(src_url)}" rel="nofollow" lang="en">{esc(src_name)}</a> నుండి; ప్రశ్నల లెక్కలు ఈ సైట్‌లోని '
+            + ('ఒకే ఒక్క అధికారిక పేపర్' if npapers == 1 else f'{npapers} అధికారిక {esc(G["board"])} పేపర్ల') + ' నుండి. '
+            f'<a href="/{B.exam_guides.rel_of(conf)}" hreflang="en" lang="en">Read this guide in English</a></p>']
+    first = next((x for x in Ws if x[2]['total']), None)
+    if first:
+        lb, _, W = first
+        top = [f'{sname(s)} {_pct(n, W["total"])}' for s, n in W['rows'][:3]]
+        body.append(f'<div class="gd-sum"><p><b>పాత పేపర్ల నుండి:</b> ఈ సైట్‌లోని {esc(_papers_te(len(W["papers"]), lb, True))} ({_yrs(W["papers"])}, {W["total"]:,} ప్రశ్నలు) '
+                    f'ఎక్కువ ప్రశ్నలు వచ్చిన సబ్జెక్టులు: {esc(", ".join(top))}. పూర్తి పట్టికలు కింద ఉన్నాయి.</p></div>')
+    # pattern, syllabus, eligibility, pay, selection: the official rules in Telugu
+    body.append(f'<h2 id="pattern">{esc(name)} పరీక్ష విధానం</h2><div class="gd-w">' + B.facts_table(E['pattern'], E['pattern_head']) + '</div>')
+    if E.get('pattern_note'): body.append(f'<p class="note">{esc(E["pattern_note"])}</p>')
+    body.append(f'<h2 id="syllabus">{esc(name)} సిలబస్</h2><p>{esc(E["syllabus_intro"])}</p>' + B.facts_table(E['syllabus']))
+    if E.get('syllabus_note'): body.append(f'<p class="note">{esc(E["syllabus_note"])}</p>')
+    body.append('<h2 id="eligibility">అర్హత, వయోపరిమితి</h2>' + B.facts_table(E['eligibility']))
+    if E.get('pay_table') or E.get('pay'):   # left out when the source gives no pay (never guessed)
+        body.append('<h2 id="salary">జీతం (పే స్కేల్)</h2>')
+        if E.get('pay_table'): body.append(B.facts_table(E['pay_table'], E.get('pay_head') or ['పోస్టు', 'పే స్కేల్ (నెలకు)']))
+        if E.get('pay'): body.append(f'<p>{esc(E["pay"])}</p>')
+    body.append('<h2 id="selection">ఎంపిక విధానం</h2><ol>' + ''.join(f'<li>{esc(x)}</li>' for x in E['selection']) + '</ol>')
+    # topic weightage, counted from the site's own subject tags
+    body.append(f'<h2 id="weightage">{esc(name)} పాత పేపర్ల నుండి టాపిక్ వెయిటేజ్</h2>'
+                f'<p>ఈ సైట్‌లోని {"ఒకే ఒక్క అధికారిక పేపర్‌లో" if npapers == 1 else str(npapers) + " అధికారిక పేపర్లలో"} ప్రతి ప్రశ్నకు సబ్జెక్టు, టాపిక్ ట్యాగ్ ఉంది. '
+                f'ఏ సబ్జెక్టు నుండి ఎన్ని ప్రశ్నలు వచ్చాయి, మొత్తంలో ఎంత శాతం, ఎక్కువగా అడిగిన టాపిక్‌లు ఏవో ఈ పట్టికలు చూపిస్తాయి. '
+                f'చదువుకునే సమయాన్ని ఎక్కడ పెట్టాలో నిర్ణయించుకోవడానికి వీటిని వాడండి. సబ్జెక్టుపై నొక్కితే ఆ సబ్జెక్టు పాత ప్రశ్నలు ఒకే చోట.</p>')
+    subjd = {s[0]: s for s in conf['subjects']}
+    for lb, _, W in Ws:
+        if not W['total']: continue
+        many = len(W['papers']) > 1
+        head = ''.join(f'<th class="n" title="{esc(p["title"])}" lang="en">{esc(p["short"])}</th>' for p in W['papers']) if many else ''
+        mx = max(n for _, n in W['rows'])
+        rows = ''
+        for s, n in W['rows']:
+            nm = sname(s)
+            link = f'<a href="{base}subjects/{conf["slugp"]}-{s[2]}-pyqs.html">{esc(nm)}</a>' + (f'<span class="lp-en" lang="en">{esc(s[1])}</span>' if nm != s[1] else '')
+            cells = ''.join(f'<td class="n">{W["per"][p["id"]].get(s[0], 0)}</td>' for p in W['papers']) if many else ''
+            bar = f'<span class="gd-bar" style="width:{max(4, round(60 * n / mx))}px" aria-hidden="true"></span>'
+            rows += f'<tr><th scope="row">{link}</th>{cells}<td class="n">{n}</td><td class="n">{bar}{_pct(n, W["total"])}</td></tr>'
+        foot = ''.join(f'<td class="n"><b>{sum(W["per"][p["id"]].values())}</b></td>' for p in W['papers']) if many else ''
+        trows = ''
+        for (s, t), n in W['topics']:
+            trows += (f'<tr><td lang="en">{esc(t)}</td><td>{esc(sname(subjd[s])) if s in subjd else esc(s)}</td><td class="n">{n}</td><td class="n">{_pct(n, W["total"])}</td>'
+                      + (f'<td class="n">{len(W["tpapers"][(s, t)])} / {len(W["papers"])}</td>' if many else '') + '</tr>')
+        body.append(f'<h3>{esc(lb)}: సబ్జెక్టుల వారీగా ప్రశ్నలు</h3><p class="note">{esc(_papers_te(len(W["papers"]), lb))} ({_yrs(W["papers"])}), మొత్తం {W["total"]:,} ప్రశ్నలు.</p>'
+                    f'<div class="gd-w"><table class="facts"><tr><th>సబ్జెక్టు</th>{head}<th class="n">{"మొత్తం" if many else "ప్రశ్నలు"}</th><th class="n">శాతం</th></tr>{rows}'
+                    f'<tr><th scope="row">అన్ని సబ్జెక్టులు</th>{foot}<td class="n"><b>{W["total"]}</b></td><td class="n">100%</td></tr></table></div>'
+                    f'<h3>{esc(lb)}: ఎక్కువగా అడిగిన 10 టాపిక్‌లు</h3>'
+                    f'<div class="gd-w"><table class="facts"><tr><th>టాపిక్</th><th>సబ్జెక్టు</th><th class="n">ప్రశ్నలు</th><th class="n">శాతం</th>'
+                    + ('<th class="n">ఎన్ని పేపర్లలో</th>' if many else '') + f'</tr>{trows}</table></div>')
+    body.append('<p class="note">లెక్కలు Learn with Anil లోని అధికారిక ప్రశ్నపత్రాల నుండి; సబ్జెక్టు, టాపిక్ ట్యాగులు జూపూడి అనిల్ కుమార్ ఇచ్చినవి. '
+                'తర్వాతి పేపర్‌లో సబ్జెక్టుల వాటా మారవచ్చు; బోర్డు సిలబస్సే అసలు నియమం.</p>')
+    # links
+    more = []
+    if conf['id'] in PAGES: more.append((f'/{rel_of(conf, lang)}', PAGES[conf['id']]['h1']))
+    more += [(f'/{B.exam_guides.rel_of(conf)}', f'{G["name"]} syllabus & exam pattern (English)'),
+             (f'/{en_rel(conf)}', f'{conf["seo"]} PYQs with answers (English)'), (f'{conf["pb"]}mock-test.html', f'{conf["seo"]} మాక్ టెస్టులు')]
+    more += [tuple(x[::-1]) for x in E.get('links', [])]
+    others = [(c, x) for c, x in getattr(build, 'gmade', []) if c['id'] != conf['id']]
+    body.append(f'<h2 id="practise">{esc(name)} పాత పేపర్లు ప్రాక్టీస్ చేయండి</h2>'
+                f'<p>ప్రతి పేపర్ పేజీలో ప్రతి ప్రశ్న అధికారిక సమాధానంతో ఉచితంగా ఉంటుంది. ఉచిత నమూనా తర్వాతి వివరణలు, టైమ్డ్ టెస్టులు ₹{price} ఆల్-ఇన్-వన్ పాస్‌తో.</p><ul>'
+                + ''.join(f'<li><a href="{esc(u)}">{esc(t)}</a></li>' for u, t in more)
+                + ''.join(f'<li><a href="/{guide_rel(B, c, x["lang"])}">{esc(x["h1"])}</a></li>' for c, x in others) + '</ul>')
+    # FAQ: the entry's own questions, then one answered from the counts per group (the English guide's auto_faq groups)
+    faqs = [tuple(x) for x in E.get('faqs', [])]
+    auto = G.get('auto_faq')
+    for lb, en_lb, W in Ws:
+        if auto is not None and en_lb not in auto: continue
+        if W['total'] and W['rows']:
+            s, n = W['rows'][0]
+            tt = W['topics'][0] if W['topics'] else None
+            faqs.append((f'{name} {lb}లో ఏ సబ్జెక్టు నుండి ఎక్కువ ప్రశ్నలు వస్తాయి?',
+                         f'{sname(s)}: Learn with Anil లోని {_papers_te(len(W["papers"]), lb, True)} ({_yrs(W["papers"])}) మొత్తం {W["total"]:,} ప్రశ్నల్లో {n} ({_pct(n, W["total"])}).'
+                         + (f' ఎక్కువగా అడిగిన ఒక్క టాపిక్: {tt[0][1]} ({tt[1]} ప్రశ్నలు).' if tt else '')))
+    body.append('<h2 id="faq">విద్యార్థులు అడిగే ప్రశ్నలు</h2>'
+                + ''.join(f'<details class="qa"{" open" if i < 3 else ""}><summary>{esc(q)}</summary><p>{esc(a)}</p></details>' for i, (q, a) in enumerate(faqs))
+                + '<script type="application/ld+json">' + json.dumps({'@context': 'https://schema.org', '@type': 'FAQPage', 'inLanguage': lang, 'mainEntity': [
+                    {'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in faqs]}, ensure_ascii=False) + '</script>')
+    srcs = ''.join(f'; <a href="{esc(u)}" rel="nofollow" lang="en">{esc(n)}</a>' for u, n in G.get('more_src', []))
+    body.append(f'<p class="note">ఆధారం: <a href="{esc(src_url)}" rel="nofollow" lang="en">{esc(src_name)}</a>{srcs}. కొరిజెండం లేదా కొత్త నోటిఫికేషన్‌తో నియమాలు మారవచ్చు; '
+                f'అధికారిక వెబ్‌సైట్ {esc(G["site"])} లో ఎప్పుడూ సరిచూసుకోండి. Learn with Anil కు {esc(G["board"])} తో ఎలాంటి సంబంధం లేదు.'
+                + (f' {esc(E["src_note"])}' if E.get('src_note') else '') + '</p>')
+    title, desc = E['title'], E['desc'].replace('{n}', str(npapers))
+    crumbs = [('Home', SITE_URL + '/'), (conf['name'], SITE_URL + conf['pb']), ('తెలుగు: సిలబస్, పరీక్ష విధానం', can)]
+    html = B.static_page(1 if conf.get('dir') else 2, title, desc, can, E['h1'], esc(E['lede']), ''.join(body), crumbs, conf, eyebrow=f'తెలుగు గైడ్ · అప్‌డేట్ {esc(upd)}')
+    html = html.replace('<html lang="en">', f'<html lang="{lang}">', 1)
+    return rel, add_guide_alternates(B, conf, html), title
+
+
+build.made, build.titles, build.gmade = [], {}, []
 
 
 def llms_lines(B):
-    return [f'- [{build.titles.get(c["id"], e["h1"])}]({B.SITE_URL}/{rel_of(c, e["lang"])}): {c["seo"]} previous papers in Telugu: every paper, questions per subject, '
-            f'the latest questions in the official Telugu text with the official answers, and an FAQ.' for c, e in build.made]
+    return ([f'- [{build.titles.get(c["id"], e["h1"])}]({B.SITE_URL}/{rel_of(c, e["lang"])}): {c["seo"]} previous papers in Telugu: every paper, questions per subject, '
+             f'the latest questions in the official Telugu text with the official answers, and an FAQ.' for c, e in build.made]
+            + [f'- [{e["title"]}]({B.SITE_URL}/{guide_rel(B, c, e["lang"])}): {c["seo"]} syllabus and exam pattern in Telugu: pattern, syllabus, eligibility, selection and the source '
+               f'notification, plus questions per subject and the most-asked topics counted from the official papers.' for c, e in build.gmade])

@@ -117,6 +117,8 @@ def page(B, conf, papers, questions, G):
           f'Rules from <a href="{esc(src_url)}" rel="nofollow">{esc(src_name)}</a>; question counts from the '
           + (f'only official {esc(G["board"])} paper' if npapers == 1 else f'{npapers} official {esc(G["board"])} papers') + ' on this site.</p>')
     body = [CSS, by]
+    tel = getattr(B, 'lang_pages', None)
+    if tel: body.append(tel.guide_en_note(B, conf))   # the Telugu version of this guide, where there is one (ChatGPT roadmap W6, 14 Dec 2026)
     if sline: body.append(f'<div class="gd-sum"><p><b>From the previous papers:</b> {esc(sline)} Full tables below.</p></div>')
     # 2. pattern
     body.append(f'<h2 id="pattern">{esc(G["name"])} exam pattern</h2>')
@@ -172,6 +174,7 @@ def page(B, conf, papers, questions, G):
     desc = G['desc'].replace('{n}', str(npapers))
     html = B.static_page(0 if conf.get('dir') else 1, G['title'], desc, can, G['h1'], esc(G['lede']), ''.join(body), crumbs, conf,
                          eyebrow=f'Exam guide · Updated {esc(G["updated"])}')
+    if tel: html = tel.add_guide_alternates(B, conf, html)   # hreflang en / te / x-default
     return rel, html
 
 

@@ -950,6 +950,24 @@ async def main():
             eh_ = open(os.path.join(SITE, pb_, 'pyqs.html'), encoding='utf-8').read()
             if f'hreflang="{e_["lang"]}" href="https://learnwithanil.in/{lrel}"' not in eh_ or f'href="/{lrel}"' not in eh_: errors.append(f'{pb_}/pyqs.html: no hreflang or link to {lrel}')
             if f'href="/{lrel}"' not in open(os.path.join(SITE, pb_, 'index.html') if e_['exam'] != 'appsc-group-2' else os.path.join(SITE, 'appsc-group-2', 'index.html'), encoding='utf-8').read(): errors.append(f'{lrel}: not linked from the exam home')
+        # W6 batch 3 (14 Dec 2026): Telugu exam guides /te/<exam>/syllabus-exam-pattern.html ('guides' in src/lang-pages.json), hreflang both ways with the English guide
+        for e_ in json.load(open(os.path.join(ROOT, 'src', 'lang-pages.json'), encoding='utf-8')).get('guides', []):
+            grel_ = f'{e_["exam"]}/syllabus-exam-pattern.html'
+            lrel = f'{e_["lang"]}/{grel_}'
+            lp_ = os.path.join(SITE, lrel)
+            if not os.path.exists(lp_): errors.append(f'{lrel}: Telugu guide missing'); continue
+            lh_ = open(lp_, encoding='utf-8').read()
+            if f'<html lang="{e_["lang"]}">' not in lh_: errors.append(f'{lrel}: html lang not set')
+            if 'href="/"' not in lh_: errors.append(f'{lrel}: no home link')
+            if 'href="/about.html"' not in lh_ or 'అప్‌డేట్' not in lh_: errors.append(f'{lrel}: byline or date missing')
+            if 'id="pattern"' not in lh_ or 'id="weightage"' not in lh_ or 'సబ్జెక్టుల వారీగా ప్రశ్నలు' not in lh_ or '"FAQPage"' not in lh_: errors.append(f'{lrel}: pattern, weightage table or FAQ data missing')
+            if f'hreflang="en" href="https://learnwithanil.in/{grel_}"' not in lh_: errors.append(f'{lrel}: no hreflang to the English guide')
+            if f'/{lrel}</loc>' not in smx: errors.append(f'{lrel} not in sitemap')
+            if f'/{lrel})' not in _llms: errors.append(f'{lrel} not in llms.txt')
+            gh_ = open(os.path.join(SITE, grel_), encoding='utf-8').read()
+            if f'hreflang="{e_["lang"]}" href="https://learnwithanil.in/{lrel}"' not in gh_ or f'href="/{lrel}"' not in gh_: errors.append(f'{grel_}: no hreflang or link to {lrel}')
+            for src_ in (f'{e_["exam"]}/pyqs.html', f'{e_["exam"]}/index.html', f'{e_["lang"]}/{e_["exam"]}/pyqs.html'):
+                if os.path.exists(os.path.join(SITE, src_)) and f'href="/{lrel}"' not in open(os.path.join(SITE, src_), encoding='utf-8').read(): errors.append(f'{lrel}: not linked from {src_}')
         # SEO roadmap (14 Dec 2026): short titles (<= 65 characters) on every exam home and paper page; "What this paper tells you" on the money pages
         for rel in ('ts-police-si/index.html', 'appsc-group-2/index.html', 'ts-police-si/papers/ts-police-si-mains-2023-paper-3-arithmetic-reasoning-question-paper-with-answers.html',
                     'papers/appsc-group-2-mains-2025-paper-2-question-paper-with-answers.html', 'rrb-ntpc/index.html'):
