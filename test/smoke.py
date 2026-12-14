@@ -866,7 +866,8 @@ async def main():
         # ChatGPT traffic roadmap W2 (13 Dec 2026): exam guide pages /<exam>/syllabus-exam-pattern.html from src/exam-guides.json
         _gd = json.load(open(os.path.join(ROOT, 'src', 'exam-guides.json'), encoding='utf-8'))['guides']
         _llms = open(os.path.join(SITE, 'llms.txt'), encoding='utf-8').read()
-        _gdir = {'appsc-fso': 'appsc-forest-section-officer', 'appsc-fbo': 'appsc-forest-beat-officer'}   # exams whose folder is not their id (W2 batch 8, 14 Dec 2026)
+        _gdir = {'appsc-fso': 'appsc-forest-section-officer', 'appsc-fbo': 'appsc-forest-beat-officer',   # exams whose folder is not their id (W2 batch 8, 14 Dec 2026)
+                 'appsc-aee': 'appsc-assistant-executive-engineer', 'appsc-eo': 'appsc-endowment-officer', 'appsc-fro': 'appsc-forest-range-officer'}   # + W2 batch 12 (15 Dec 2026)
         for g_ in _gd:
             g_ = dict(g_, exam=_gdir.get(g_['exam'], g_['exam']))
             grel = f'{g_["exam"]}/syllabus-exam-pattern.html'
@@ -900,11 +901,19 @@ async def main():
         # W2 batch 9 (14 Dec 2026, month fast-track): UPPSC RO/ARO, GSSSB CCE, DSSSB MTS & JE, UPSC Prelims; notification pages link the guides; UPSC's two paper groups
         for np_, ge_ in (('uppsc-ro-aro-notification-2026.html', 'uppsc-ro-aro'), ('gsssb-cce-notification-2026.html', 'gsssb-cce'),
                          ('dsssb-mts-je-notification-2026.html', 'dsssb'), ('upsc-cse-2027-notification.html', 'upsc-prelims'),
-                         ('ssc-chsl-2026-notification.html', 'ssc-chsl'), ('ssc-cgl-2026-notification.html', 'ssc-cgl')):   # + SSC CHSL and CGL (W2 batch 10)
+                         ('ssc-chsl-2026-notification.html', 'ssc-chsl'), ('ssc-cgl-2026-notification.html', 'ssc-cgl'),   # + SSC CHSL and CGL (W2 batch 10)
+                         ('upsc-cds-2027-notification.html', 'upsc-cds'), ('upsc-nda-2027-notification.html', 'upsc-nda'), ('upsc-capf-2027-notification.html', 'upsc-capf'),   # + UPSC CDS, NDA and CAPF (W2 batch 11)
+                         ('appsc-aee-notification-2026.html', 'appsc-assistant-executive-engineer'), ('appsc-amvi-notification-2026.html', 'appsc-amvi'),
+                         ('appsc-eo-grade-3-notification-2026.html', 'appsc-endowment-officer'), ('appsc-fro-notification-2026.html', 'appsc-forest-range-officer')):   # + APPSC AEE, AMVI, EO, FRO (W2 batch 12)
             if f'{ge_}/syllabus-exam-pattern.html"' not in open(os.path.join(SITE, np_), encoding='utf-8').read(): errors.append(f'{np_}: no link to the {ge_} guide')
         _ug = open(os.path.join(SITE, 'upsc-prelims', 'syllabus-exam-pattern.html'), encoding='utf-8').read()
         for lb_ in ('General Studies Paper I', 'CSAT Paper II'):
             if f'{lb_}: questions per subject' not in _ug: errors.append(f'upsc-prelims guide: no {lb_} weightage table')
+        for ge_, lbs_ in (('upsc-cds', ('English', 'General Knowledge', 'Elementary Mathematics')), ('upsc-nda', ('Mathematics', 'General Ability Test')),   # W2 batch 11 (15 Dec 2026)
+                          ('appsc-assistant-executive-engineer', ('Paper I General Studies &amp; Mental Ability', 'Paper II Civil &amp; Mechanical Engineering', 'Paper III Civil Engineering', 'Paper III Mechanical Engineering'))):   # W2 batch 12
+            _dg = open(os.path.join(SITE, ge_, 'syllabus-exam-pattern.html'), encoding='utf-8').read()
+            for lb_ in lbs_:
+                if f'{lb_}: questions per subject' not in _dg: errors.append(f'{ge_} guide: no {lb_} weightage table')
         _cg = open(os.path.join(SITE, 'ssc-cgl', 'syllabus-exam-pattern.html'), encoding='utf-8').read()
         for lb_ in ('Tier-I', 'Tier-II Paper I'):
             if f'{lb_}: questions per subject' not in _cg: errors.append(f'ssc-cgl guide: no {lb_} weightage table')
@@ -969,12 +978,13 @@ async def main():
             grel_ = f'{e_["exam"]}/syllabus-exam-pattern.html'
             lrel = f'{e_["lang"]}/{grel_}'
             lp_ = os.path.join(SITE, lrel)
-            if not os.path.exists(lp_): errors.append(f'{lrel}: Telugu guide missing'); continue
+            if not os.path.exists(lp_): errors.append(f'{lrel}: regional guide missing'); continue
             lh_ = open(lp_, encoding='utf-8').read()
             if f'<html lang="{e_["lang"]}">' not in lh_: errors.append(f'{lrel}: html lang not set')
             if 'href="/"' not in lh_: errors.append(f'{lrel}: no home link')
-            if 'href="/about.html"' not in lh_ or 'అప్‌డేట్' not in lh_: errors.append(f'{lrel}: byline or date missing')
-            if 'id="pattern"' not in lh_ or 'id="weightage"' not in lh_ or 'సబ్జెక్టుల వారీగా ప్రశ్నలు' not in lh_ or '"FAQPage"' not in lh_: errors.append(f'{lrel}: pattern, weightage table or FAQ data missing')
+            if 'href="/about.html"' not in lh_ or {'te': 'అప్‌డేట్', 'kn': 'ಅಪ್‌ಡೇಟ್'}[e_['lang']] not in lh_: errors.append(f'{lrel}: byline or date missing')   # Kannada guides since W6 batch 6 (15 Dec 2026)
+            if 'id="pattern"' not in lh_ or 'id="weightage"' not in lh_ or {'te': 'సబ్జెక్టుల వారీగా ప్రశ్నలు', 'kn': 'ವಿಷಯವಾರು ಪ್ರಶ್ನೆಗಳು'}[e_['lang']] not in lh_ or '"FAQPage"' not in lh_: errors.append(f'{lrel}: pattern, weightage table or FAQ data missing')
+            if e_['lang'] == 'kn' and re.search(r'[\u0C00-\u0C7F]', lh_): errors.append(f'{lrel}: Kannada guide has Telugu text')
             if f'hreflang="en" href="https://learnwithanil.in/{grel_}"' not in lh_: errors.append(f'{lrel}: no hreflang to the English guide')
             if f'/{lrel}</loc>' not in smx: errors.append(f'{lrel} not in sitemap')
             if f'/{lrel})' not in _llms: errors.append(f'{lrel} not in llms.txt')
