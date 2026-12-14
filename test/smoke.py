@@ -912,6 +912,8 @@ async def main():
         # W2 batch 16 (15 Dec 2026): TG LAWCET guide, both LLB groups, and the answer line naming TGCHE's preliminary key
         _tl = open(os.path.join(SITE, 'tg-lawcet', 'syllabus-exam-pattern.html'), encoding='utf-8').read()
         if 'LLB (3-year): questions per subject' not in _tl or 'preliminary key' not in _tl: errors.append('tg-lawcet guide: no 3-year LLB weightage table or key line')
+        _al = open(os.path.join(SITE, 'ap-lawcet', 'syllabus-exam-pattern.html'), encoding='utf-8').read()   # + AP LAWCET (W2 batch 17)
+        if 'LLB (5-year): questions per subject' not in _al or "APSCHE&#x27;s preliminary key" not in _al: errors.append('ap-lawcet guide: no 5-year LLB weightage table or key line')
         _ug = open(os.path.join(SITE, 'upsc-prelims', 'syllabus-exam-pattern.html'), encoding='utf-8').read()
         for lb_ in ('General Studies Paper I', 'CSAT Paper II'):
             if f'{lb_}: questions per subject' not in _ug: errors.append(f'upsc-prelims guide: no {lb_} weightage table')
