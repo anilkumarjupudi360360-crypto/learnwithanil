@@ -263,6 +263,230 @@
       ],
       "site": "cetonline.karnataka.gov.in/kea",
       "board": "KEA"
+    },
+    {
+      "exam": "rrb-ntpc",
+      "updated": "14 December 2026",
+      "name": "RRB NTPC",
+      "title": "RRB NTPC Syllabus & Exam Pattern 2026 (Topic Weightage from PYQs)",
+      "desc": "RRB NTPC 2026 syllabus and exam pattern (CEN 06/2026 graduate, CEN 07/2026 undergraduate): CBT-1 100 questions in 90 minutes, CBT-2 120 questions, 1/3 negative mark, age 18–33 / 18–30, pay Level 2–6, and subject-wise topic weightage counted from {n} previous RRB NTPC shift papers.",
+      "h1": "RRB NTPC syllabus and exam pattern 2026, with topic weightage from previous papers",
+      "lede": "RRB NTPC CBT-1 is a 90-minute computer-based test of 100 questions (General Awareness 40, Mathematics 30, General Intelligence & Reasoning 30) with one-third of a mark cut for each wrong answer; CBT-2 has 120 questions (50, 35 and 35) in 90 minutes and decides the merit (CEN 06/2026 for graduates, CEN 07/2026 for Class 12 pass). RRB's tentative schedule puts the graduate CBT-1 on 23, 24 and 28–31 December 2026 and the undergraduate CBT-1 from 2 January 2027.",
+      "pattern_head": ["Stage", "Subjects", "Questions · time", "Rule"],
+      "pattern": [
+        ["1. CBT-1 (first stage)", "General Awareness 40, Mathematics 30, General Intelligence & Reasoning 30", "100 questions · 90 minutes", "Screening only: its marks do not count in the final merit"],
+        ["2. CBT-2 (second stage)", "General Awareness 50, Mathematics 35, General Intelligence & Reasoning 35", "120 questions · 90 minutes", "Decides the merit. About 15 times the vacancies are called from CBT-1"],
+        ["3. Document verification and medical examination", "Certificates, then the medical standard of the post", "–", "Called in the ratio 1 : 1 to the vacancies, by merit"]
+      ],
+      "pattern_note": "One-third of a mark is cut for each wrong answer in both CBTs; an unanswered question gets zero. To be considered you need at least 40% (UR and EWS), 30% (OBC non-creamy layer and SC) or 25% (ST). The CBTs are offered in English, Hindi and 13 regional languages.",
+      "syllabus_intro": "The CEN gives the same three CBT subjects for graduate and undergraduate posts; CBT-2 is set at a higher level. In plain words:",
+      "syllabus": [
+        ["Mathematics", "Number system, decimals and fractions, LCM and HCF, ratio and proportion, percentage, mensuration, time and work, time and distance, simple and compound interest, profit and loss, elementary algebra, geometry and trigonometry, elementary statistics."],
+        ["General Intelligence & Reasoning", "Analogies, number and letter series, coding-decoding, mathematical operations, relationships, syllogism, Venn diagrams, puzzles, data sufficiency, statements and conclusions, decision making, maps and graphs."],
+        ["General Awareness", "Current events, games and sports, art and culture of India, Indian history and the freedom struggle, geography of India and the world, Indian polity and the economy, general science up to Class 10, space and nuclear programmes, environment, basics of computers, transport in India, important organisations, schemes and personalities."]
+      ],
+      "syllabus_note": "There is no English or Hindi language section in the NTPC CBTs; general awareness carries the most marks in both stages.",
+      "eligibility": [
+        ["Graduate posts (CEN 06/2026)", "A degree from a recognised university. Candidates still waiting for their final results cannot apply. Age 18 to 33 years on 1 January 2027 (UR and EWS: born between 2 January 1994 and 1 January 2009)."],
+        ["Undergraduate posts (CEN 07/2026)", "Class 12 (10+2) or an equivalent examination. Age 18 to 30 years on 1 January 2027. The marks and typing conditions of each post are in the CEN."],
+        ["Age relaxation", "OBC (non-creamy layer) 3 years, SC and ST 5 years; persons with disabilities, ex-servicemen and some other groups get more, as listed in the CEN."]
+      ],
+      "pay_head": ["Post (vacancies)", "Pay level · starting basic pay"],
+      "pay_table": [
+        ["Chief Commercial cum Ticket Supervisor, graduate (127)", "Level 6 · ₹35,400"],
+        ["Goods Train Manager, graduate (2,750)", "Level 5 · ₹29,200"],
+        ["Junior Accounts Assistant cum Typist, graduate (300)", "Level 5 · ₹29,200"],
+        ["Senior Clerk cum Typist, graduate (371)", "Level 5 · ₹29,200"],
+        ["Commercial cum Ticket Clerk, undergraduate (700)", "Level 3 · ₹21,700"],
+        ["Accounts Clerk cum Typist, Junior Clerk cum Typist and Trains Clerk, undergraduate (200, 600 and 188)", "Level 2 · ₹19,900"]
+      ],
+      "pay": "Basic pay of the 7th Pay Commission matrix; allowances are paid on top. Vacancies are provisional: 3,548 graduate and 1,688 undergraduate posts in all.",
+      "selection": ["Apply online once, to one RRB (the 2026 windows closed in November 2026).", "CBT-1: a screening test; you need the category minimum to be counted.", "CBT-2: about 15 times the vacancies are called from the CBT-1 results; CBT-2 marks decide the merit.", "Document verification and medical examination for as many candidates as there are vacancies, by merit; the medical standard depends on the post."],
+      "groups": [
+        {"label": "Graduate CBT-1", "papers": ["g2616", "g2617", "g2619", "g2622", "g2625", "g2627"]},
+        {"label": "Graduate CBT-2", "papers": ["c2610", "c2513"]},
+        {"label": "Undergraduate CBT-1", "papers": ["u2607", "u2608", "u2609", "u2614", "u2616", "u2618", "u2501"]},
+        {"label": "Undergraduate CBT-2", "papers": ["uc2617"]}
+      ],
+      "faqs": [
+        ["What is the RRB NTPC exam pattern 2026?", "CBT-1: 100 questions in 90 minutes (General Awareness 40, Mathematics 30, General Intelligence & Reasoning 30). CBT-2: 120 questions in 90 minutes (50, 35 and 35). One-third of a mark is cut for each wrong answer in both."],
+        ["Do RRB NTPC CBT-1 marks count in the final merit?", "No. CBT-1 is a screening test. The merit list is drawn from CBT-2, and about 15 times the vacancies are called to CBT-2."],
+        ["Is there English in RRB NTPC?", "No. The NTPC CBTs have no English language section: only General Awareness, Mathematics and General Intelligence & Reasoning. The paper itself can be taken in English, Hindi or one of 13 regional languages."],
+        ["What is the age limit for RRB NTPC 2026?", "18 to 33 years for graduate posts (CEN 06/2026) and 18 to 30 years for undergraduate posts (CEN 07/2026), both on 1 January 2027, with 3 more years for OBC (non-creamy layer) and 5 more for SC and ST."],
+        ["When is the RRB NTPC 2026 exam?", "RRB's tentative schedule puts the graduate CBT-1 (CEN 06/2026) on 23, 24 and 28–31 December 2026 and the undergraduate CBT-1 (CEN 07/2026) on 2, 4–9 and 11 January 2027. Your exam city slip comes about 10 days and your e-call letter about 4 days before your date."]
+      ],
+      "links": [
+        ["RRB NTPC 2026 notification: posts, dates, fee and age", "/rrb-ntpc-2026-notification.html"]
+      ],
+      "source": ["https://www.rrbcdg.gov.in/", "RRB Centralised Employment Notices CEN 06/2026 (NTPC Graduate) and CEN 07/2026 (NTPC Undergraduate), on rrbcdg.gov.in and every regional RRB website"],
+      "more_src": [
+        ["https://linkingsky.com/Docs/rrb-ntpc-cen-06-2026-ad.pdf", "Summary of CEN 06/2026 (posts, pay, age, CBT pattern, qualifying marks)"],
+        ["https://www.pw.live/railway/exams/rrb-ntpc-2026-notification", "Physics Wallah: post-wise vacancies and pay of CEN 06/2026 and 07/2026"],
+        ["https://www.careerindia.com/news/rrb-ntpc-2026-recruitment-apply-online-ug-graduate-posts-dates-eligibility-011-67119.html", "CareerIndia: dates and age limits"]
+      ],
+      "src_note": "The CBT dates are RRB's tentative schedule as reported in December 2026 (graduate: Careers360 and FreeJobAlert; undergraduate: Shiksha and KollegeApply).",
+      "site": "rrbcdg.gov.in and the regional RRB websites",
+      "board": "RRB"
+    },
+    {
+      "exam": "kpsc-kas",
+      "updated": "14 December 2026",
+      "name": "KPSC KAS",
+      "title": "KPSC KAS Syllabus & Exam Pattern 2026 (Topic Weightage from PYQs)",
+      "desc": "KPSC KAS (Gazetted Probationers Group A & B) 2026 syllabus and exam pattern: two 200-mark prelims papers (1/4 negative), the 1,250-mark Main exam, 25-mark personality test, age 21–40, degree, 319 posts, and subject-wise topic weightage counted from {n} previous KPSC prelims papers.",
+      "h1": "KPSC KAS syllabus and exam pattern 2026, with topic weightage from previous papers",
+      "lede": "The KPSC KAS (Gazetted Probationers Group A and B) preliminary exam has two objective papers of 100 questions and 200 marks, 2 hours each, in Kannada and English, with a quarter of a question's marks cut for each wrong answer; it only screens candidates for the Main exam of an essay and four General Studies papers (250 marks each) and a 25-mark personality test (KPSC notification of 31 July 2026, 319 posts). The 2026 prelims was held on 15 November 2026; the Main exam is next.",
+      "pattern_head": ["Stage", "What it is", "Marks · time", "Rule"],
+      "pattern": [
+        ["1. Preliminary, Paper-I", "General Studies: 40 questions of national and international importance and 60 on the humanities", "100 questions · 200 marks · 2 hours", "Objective, Kannada and English. Screening only"],
+        ["Preliminary, Paper-II", "General Studies: 40 questions of state importance, 30 on general science & technology and environment & ecology, 30 on general mental ability (SSLC level)", "100 questions · 200 marks · 2 hours", "Objective, Kannada and English. Screening only"],
+        ["2. Main exam, qualifying papers", "Kannada and English", "150 marks each", "At least 35% in each; not counted in the merit"],
+        ["Main exam, merit papers", "Paper 1 Essay; Papers 2–5 General Studies 1 to 4; no optional subject", "250 marks each, 1,250 in all · 3 hours each", "Descriptive; counted in the merit"],
+        ["3. Personality test", "Interview by KPSC", "25 marks", "Called in the ratio 1 : 3 to the vacancies"]
+      ],
+      "pattern_note": "In the prelims a quarter of a question's marks is deducted for each wrong answer. About 15 candidates per post, category-wise, are called from the prelims to the Main exam. The final merit is out of 1,275 (Main 1,250 + personality test 25).",
+      "syllabus_intro": "KPSC's prelims syllabus has five areas across the two papers. In plain words, with the subject tags used on this site:",
+      "syllabus": [
+        ["Paper-I: national and international importance (40 questions)", "Current events of India and the world: government, economy, science, sports, awards and international bodies."],
+        ["Paper-I: humanities (60 questions)", "History and culture of India and Karnataka, the freedom struggle, Indian and world geography, the Constitution and governance, and the economy."],
+        ["Paper-II: state importance (40 questions)", "Karnataka: its history, geography, economy, administration, schemes and current events."],
+        ["Paper-II: general science & technology, environment & ecology (30 questions)", "Everyday physics, chemistry and biology, health, technology, and environment, biodiversity and climate change."],
+        ["Paper-II: general mental ability (30 questions)", "Arithmetic, reasoning, data interpretation and reading comprehension, at SSLC (Class 10) level."]
+      ],
+      "syllabus_note": "The Main exam has its own syllabus for the essay and the four General Studies papers, given in the notification; the counts on this page are for the prelims only.",
+      "eligibility": [
+        ["Qualification", "A bachelor's or master's degree from a university established by law in India, or an equivalent qualification. Candidates waiting for their results may write the prelims but must show the degree when they apply for the Main exam."],
+        ["Age", "At least 21. At most 40 for General Merit, 43 for Categories 2A, 2B, 3A and 3B, and 45 for SC, ST and Category-1."],
+        ["Age relaxation", "Persons with disabilities: 10 more years. Ex-servicemen get relaxation as in the rules."]
+      ],
+      "selection": ["Preliminary exam: Paper-I and Paper-II on the same day; screening only.", "Main exam: about 15 times the vacancies, category-wise, from the prelims; Kannada and English qualifying, then the essay and four General Studies papers (1,250 marks).", "Personality test (25 marks): candidates called in the ratio 1 : 3 to the vacancies, from the Main exam merit.", "Final merit on the Main exam and personality test (1,275 marks); posts are allotted by rank and reservation."],
+      "groups": [
+        {"label": "Prelims Paper-I", "papers": ["kas26p1", "kas24p1"]},
+        {"label": "Prelims Paper-II", "papers": ["kas26p2", "kas24p2"]}
+      ],
+      "faqs": [
+        ["What is the KPSC KAS prelims syllabus?", "Paper-I: 40 questions on current events of national and international importance and 60 on the humanities (history, geography, polity, economy). Paper-II: 40 questions of Karnataka (state) importance, 30 on general science & technology and environment & ecology, and 30 on general mental ability at SSLC level."],
+        ["Do KAS prelims marks count in the final selection?", "No. The prelims only screens candidates for the Main exam. The final merit is made from the Main exam (1,250 marks) and the personality test (25 marks)."],
+        ["Is there negative marking in KPSC KAS prelims?", "Yes. A quarter of the marks of a question is deducted for each wrong answer."],
+        ["Can I write KPSC KAS in Kannada?", "Yes. The prelims papers are printed in Kannada and English, so you can read every question in Kannada."],
+        ["What is the age limit for KPSC KAS 2026?", "21 to 40 years for General Merit, up to 43 for Categories 2A, 2B, 3A and 3B, and up to 45 for SC, ST and Category-1, with 10 more years for persons with disabilities."]
+      ],
+      "links": [
+        ["KPSC KAS 2026: notification, prelims key and what comes next", "/kpsc-kas-notification-2026.html"]
+      ],
+      "source": ["https://kpsc.kar.nic.in/GP%202026-27%20Final%20Notification%20with%20PH%20Schedules%20HOSTED%20ON%2031-07-2026.pdf", "KPSC notification No. KPSCKA/EXA1/EXMF/9/2026-EXAM-1/I/251710/2026 (Gazetted Probationers Group A and B, 2026-27), dated 31 July 2026"],
+      "more_src": [
+        ["https://kpsc.karnataka.gov.in/186/answer-keys/kn", "KPSC key answers (prelims 2026 and the 2024 re-exam)"],
+        ["https://www.freejobalert.com/articles/kpsc-kas-gazetted-probationers-recruitment-2026-3061131", "FreeJobAlert: summary of the notification (age, qualification, Main exam scheme)"],
+        ["https://www.karmasandhan.com/kpsc-kas-recruitment-2026-27/", "Karmasandhan: summary of the notification (age, Main exam total, personality test)"]
+      ],
+      "src_note": "Our tools could not open KPSC's PDF, so the age limits and the Main exam scheme were checked on the two summaries above, which agree.",
+      "site": "kpsc.karnataka.gov.in",
+      "board": "KPSC"
+    },
+    {
+      "exam": "mpsc-group-c",
+      "updated": "14 December 2026",
+      "name": "MPSC Group C",
+      "title": "MPSC Group C Syllabus & Exam Pattern 2026 (Topic Weightage from PYQs)",
+      "desc": "MPSC Group C 2026 syllabus and exam pattern from Advt. No. 017/2026: one 100-question General Ability Test in Marathi and English (1 hour, 1/4 negative), main exams by cadre, age 19–38 (43 for backward classes), 16,717 posts, and subject-wise topic weightage counted from {n} previous MPSC prelims papers.",
+      "h1": "MPSC Group C syllabus and exam pattern 2026, with topic weightage from previous papers",
+      "lede": "The MPSC Group-C Combined Preliminary Exam is one objective OMR paper, the General Ability Test (सामान्य क्षमता चाचणी): 100 questions for 100 marks in 1 hour, in Marathi and English, with a quarter mark cut for each wrong answer; it only shortlists candidates for the main exams (MPSC Advt. No. 017/2026 and its corrigenda). The 2026 prelims, for 16,717 posts in 27 cadres, is on Sunday, 24 January 2027.",
+      "pattern_head": ["Stage", "What it is", "Marks", "Rule"],
+      "pattern": [
+        ["1. Combined Prelims (all cadres)", "General Ability Test: 100 objective questions in Marathi and English, 1 hour, offline on an OMR sheet", "100", "A quarter mark is cut for each wrong answer. Shortlisting only"],
+        ["2. Combined Main exam", "One main exam for the administrative cadres that need a general degree (Clerk-Typist, Tax Assistant, Talathi and others)", "400", "Decides the merit for these cadres"],
+        ["Separate main exams", "Technical cadres (such as Assistant Motor Vehicle Inspector and Assistant Fisheries Development Officer) take their own main exam on their subject", "By cadre (AMVI 300)", "Decides the merit for that cadre"]
+      ],
+      "pattern_note": "The 2026 prelims was first advertised as a computer-based test; MPSC's corrigendum of 16 July 2026 made it an offline OMR exam, and the corrigendum of 6 November 2026 moved it to 24 January 2027.",
+      "syllabus_intro": "MPSC's prelims syllabus for the General Ability Test, in plain words, with the subject tags used on this site:",
+      "syllabus": [
+        ["Current affairs", "Events in Maharashtra, India and the world."],
+        ["History", "The history of India, especially modern India, and of Maharashtra, including its social reformers."],
+        ["Geography", "The geography of India and of Maharashtra, and the environment."],
+        ["Indian Constitution and polity", "The Constitution, government, courts and local self-government (Panchayat Raj)."],
+        ["Economy", "The Indian and Maharashtra economy, banking, budget and government schemes."],
+        ["General science", "Physics, chemistry, biology and everyday science."],
+        ["Intelligence test and arithmetic", "Reasoning, series, puzzles and school-level arithmetic."]
+      ],
+      "syllabus_note": "The main exams have their own syllabus by cadre, given in the advertisement; the counts on this page are for the prelims only.",
+      "eligibility": [
+        ["Qualification", "Indian citizen with a knowledge of Marathi. Most cadres need a degree from a recognised university; others need their own qualification (for example a diploma for AMVI and Industry Inspector, or the nursing, engineering or trade qualification of Staff Nurse, Civil Engineering Assistant and Craft Instructor), as listed in the corrigendum of 6 November 2026."],
+        ["Typing (Clerk-Typist and Tax Assistant)", "At least 30 words a minute in Marathi and 40 in English (government commercial certificate or an equivalent computer typing course); some reserved categories get two years after appointment to pass it."],
+        ["Age", "On 1 October 2026: at least 19 (18 for Tax Assistant); at most 38 for the open category and 43 for backward classes, EWS and orphans, with more for sportspersons, ex-servicemen and persons with disabilities. A government resolution of 5 November 2026 adds one more year to the upper limit."]
+      ],
+      "selection": ["Combined Prelims (General Ability Test, 24 January 2027): shortlisting only.", "Main exam: the combined main exam (400 marks) for the administrative cadres, or the cadre's own main exam for technical cadres.", "Merit list by cadre from the main exam marks, by reservation and the cadre options you gave in your application."],
+      "groups": [
+        {"label": "Combined Prelims", "papers": ["g25", "g24", "g23"]}
+      ],
+      "faqs": [
+        ["What is the MPSC Group C prelims syllabus?", "One General Ability Test on current affairs, history (especially modern India and Maharashtra), geography of India and Maharashtra, the Indian Constitution and polity, the economy, general science, and intelligence test and arithmetic."],
+        ["Is the MPSC Group C exam in Marathi?", "Yes. Every question of the General Ability Test is printed in Marathi and English."],
+        ["Is there negative marking in MPSC Group C?", "Yes. A quarter mark is cut for each wrong answer in the prelims."],
+        ["Do MPSC Group C prelims marks count in the final selection?", "No. The prelims only shortlists candidates for the main exams; the final selection is on the main exam marks."],
+        ["What is the age limit for MPSC Group C 2026?", "19 to 38 years for the open category and up to 43 for backward classes, EWS and orphans, on 1 October 2026 (18 is the minimum for Tax Assistant), plus the one-year relaxation of 5 November 2026."]
+      ],
+      "links": [
+        ["MPSC Group C notification 2026: 16,717 posts, prelims on 24 January 2027", "/mpsc-group-c-notification-2026.html"]
+      ],
+      "source": ["https://mpsc.gov.in/adv_notification/8", "MPSC Advt. No. 017/2026 (Maharashtra Group-C Services Combined Preliminary Examination 2026), 25 June 2026, and its corrigenda of 16 July, 22 July, 1 August, 9 September, 6 November and 13 November 2026"],
+      "more_src": [
+        ["https://mpsc.gov.in/prev_que_papers/9", "MPSC previous question papers"],
+        ["https://mpsc.gov.in/answer_keys_of_examinations/45", "MPSC final answer keys"]
+      ],
+      "site": "mpsc.gov.in",
+      "board": "MPSC"
+    },
+    {
+      "exam": "rrb-group-d",
+      "updated": "14 December 2026",
+      "name": "RRB Group D",
+      "title": "RRB Group D Syllabus & Exam Pattern 2026 (Topic Weightage from PYQs)",
+      "desc": "RRB Group D syllabus and exam pattern (CEN 09/2025, 22,195 Level-1 posts): one 100-question CBT in 90 minutes (Science 25, Maths 25, Reasoning 30, GK 20, 1/3 negative), PET standards, age 18–33, Class 10 or ITI, pay ₹18,000, and topic weightage counted from {n} previous RRB Group D shift papers.",
+      "h1": "RRB Group D syllabus and exam pattern 2026, with topic weightage from previous papers",
+      "lede": "The RRB Group D exam is one computer-based test of 100 questions for 100 marks in 90 minutes: General Science 25, Mathematics 25, General Intelligence & Reasoning 30 and General Awareness & Current Affairs 20, with one-third of a mark cut for each wrong answer; those shortlisted from it take the Physical Efficiency Test (CEN 09/2025, 22,195 Level-1 posts). The CEN 09/2025 CBT result came on 12 November 2026, and the PET is the next stage.",
+      "pattern_head": ["Stage", "What it is", "Questions · marks · time", "Rule"],
+      "pattern": [
+        ["1. Computer-based test (CBT)", "General Science 25, Mathematics 25, General Intelligence & Reasoning 30, General Awareness & Current Affairs 20", "100 · 100 · 90 minutes (120 minutes for eligible PwBD candidates with a scribe)", "One-third of a mark cut for each wrong answer. Decides who is called for the PET"],
+        ["2. Physical Efficiency Test (PET)", "Lift and carry a weight, and a 1,000 m run", "–", "Qualifying only"],
+        ["3. Document verification and medical examination", "Certificates, then the medical standard of the post", "–", "For candidates who pass the PET, by merit"]
+      ],
+      "pattern_note": "Each question carries one mark and an unanswered question gets zero. The CBT is held in many shifts; each RRB publishes its shortlist and cut-off marks zone-wise and category-wise, in normalised marks.",
+      "syllabus_intro": "The four CBT sections, in plain words:",
+      "syllabus": [
+        ["General Science", "Physics, chemistry and life sciences up to Class 10 level."],
+        ["Mathematics", "Number system, BODMAS, decimals and fractions, LCM and HCF, ratio and proportion, percentage, mensuration, time and work, time and distance, simple and compound interest, profit and loss, algebra, geometry, trigonometry and elementary statistics."],
+        ["General Intelligence & Reasoning", "Analogies, series, coding-decoding, mathematical operations, relationships, syllogism, Venn diagrams, data interpretation, statements and conclusions, classification and directions."],
+        ["General Awareness & Current Affairs", "Current events in science and technology, sports, culture, personalities, the economy and politics, and other subjects of importance."]
+      ],
+      "syllabus_note": "There is no English language section; reasoning carries the most questions (30).",
+      "eligibility": [
+        ["Qualification", "Class 10 pass, or ITI, or the National Apprenticeship Certificate (NAC) granted by NCVT; the post-wise details are in the notification."],
+        ["Age (CEN 09/2025)", "18 to 33 years on 1 January 2026."],
+        ["Age relaxation", "OBC (non-creamy layer) 3 years, SC and ST 5 years, and more for persons with disabilities and ex-servicemen."]
+      ],
+      "pay": "Level 1 of the 7th Pay Commission pay matrix: starting basic pay ₹18,000 a month, plus allowances.",
+      "selection": ["Computer-based test (CBT), in many shifts.", "Physical Efficiency Test (PET), qualifying: men lift and carry 35 kg for 100 metres in 2 minutes and run 1,000 metres in 4 minutes 15 seconds; women lift and carry 20 kg for 100 metres in 2 minutes and run 1,000 metres in 5 minutes 40 seconds; one chance each.", "Document verification and medical examination.", "Final panel by merit, zone-wise; posts include Track Maintainer Grade-IV, Pointsman-B and Assistants in various departments."],
+      "groups": [
+        {"label": "CBT", "papers": ["n27s1", "n27s2", "n27s3", "f09s1", "f09s2", "f09s3"]}
+      ],
+      "faqs": [
+        ["What is the RRB Group D exam pattern?", "One computer-based test of 100 questions for 100 marks in 90 minutes: General Science 25, Mathematics 25, General Intelligence & Reasoning 30 and General Awareness & Current Affairs 20, with one-third of a mark cut for each wrong answer."],
+        ["What is the RRB Group D syllabus?", "General Science up to Class 10, school-level Mathematics, General Intelligence & Reasoning, and General Awareness & Current Affairs. There is no English section."],
+        ["What is the RRB Group D PET?", "Men: lift and carry 35 kg for 100 metres in 2 minutes and run 1,000 metres in 4 minutes 15 seconds. Women: 20 kg for 100 metres in 2 minutes and 1,000 metres in 5 minutes 40 seconds. One chance each; it is qualifying only."],
+        ["What is the qualification for RRB Group D?", "Class 10 pass, or ITI, or the National Apprenticeship Certificate (NAC) granted by NCVT."],
+        ["What is the RRB Group D salary?", "Level 1 of the 7th Pay Commission pay matrix: a starting basic pay of ₹18,000 a month, plus allowances."]
+      ],
+      "links": [
+        ["RRB Group D result 2026 (CEN 09/2025), PET and cut-offs", "/rrb-group-d-result-2026.html"]
+      ],
+      "source": ["https://rrb.indianrailways.gov.in/", "RRB Centralised Employment Notice CEN 09/2025 (Level-1 posts), detailed notice of 30 January 2026, on every regional RRB website"],
+      "more_src": [
+        ["https://testbook.com/news/railway-rrb-group-d-result-2026-date/", "Testbook, 14 November 2026: CEN 09/2025 result and scorecards"],
+        ["https://www.oliveboard.in/rrb-group-d-result/", "Oliveboard: CEN 09/2025 result for 22,195 vacancies"]
+      ],
+      "site": "rrb.indianrailways.gov.in and your regional RRB website",
+      "board": "RRB"
     }
   ]
 }

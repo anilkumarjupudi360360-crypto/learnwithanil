@@ -29,7 +29,8 @@ def load(src):
 
 
 def rel_of(conf):
-    return (conf['dir'] + '/' if conf.get('dir') else '') + FILE
+    # an exam with no folder of its own (APPSC Group-II) keeps its pages under its pb path (/appsc-group-2/), like pyqs.html and mock-test.html
+    return (conf['dir'] + '/' if conf.get('dir') else conf['pb'].strip('/') + '/') + FILE
 
 
 def _pct(a, b):
@@ -126,9 +127,10 @@ def page(B, conf, papers, questions, G):
     if G.get('syllabus_note'): body.append(f'<p class="note">{esc(G["syllabus_note"])}</p>')
     # 4. eligibility, 5. pay, 6. selection
     body.append(f'<h2 id="eligibility">Eligibility and age limit</h2>' + B.facts_table(G['eligibility']))
-    body.append('<h2 id="salary">Pay scale</h2>')
-    if G.get('pay_table'): body.append(B.facts_table(G['pay_table'], ['Post', 'Pay scale (per month)']))
-    if G.get('pay'): body.append(f'<p>{esc(G["pay"])}</p>')
+    if G.get('pay_table') or G.get('pay'):   # left out when the source gives no pay (never guessed)
+        body.append('<h2 id="salary">Pay scale</h2>')
+        if G.get('pay_table'): body.append(B.facts_table(G['pay_table'], G.get('pay_head') or ['Post', 'Pay scale (per month)']))
+        if G.get('pay'): body.append(f'<p>{esc(G["pay"])}</p>')
     body.append('<h2 id="selection">Selection process</h2><ol>' + ''.join(f'<li>{esc(x)}</li>' for x in G['selection']) + '</ol>')
     # 7-8. topic weightage (counted from the site's own subject tags)
     body.append(f'<h2 id="weightage">Topic weightage from {esc(G["name"])} previous papers</h2>'
@@ -161,7 +163,8 @@ def page(B, conf, papers, questions, G):
     # 10. source
     more = ''.join(f'; <a href="{esc(u)}" rel="nofollow">{esc(n)}</a>' for u, n in G.get('more_src', []))
     body.append(f'<p class="note">Source: <a href="{esc(src_url)}" rel="nofollow">{esc(src_name)}</a>{more}. Rules can change with a corrigendum or a new notification; '
-                f'always check the official website {esc(G["site"])}. Learn with Anil is not connected with {esc(G["board"])}.</p>')
+                f'always check the official website {esc(G["site"])}. Learn with Anil is not connected with {esc(G["board"])}.'
+                + (f' {esc(G["src_note"])}' if G.get('src_note') else '') + '</p>')
     crumbs = [('Home', SITE_URL + '/'), (conf['name'], SITE_URL + conf['pb']), ('Syllabus & exam pattern', can)]
     desc = G['desc'].replace('{n}', str(npapers))
     html = B.static_page(0 if conf.get('dir') else 1, G['title'], desc, can, G['h1'], esc(G['lede']), ''.join(body), crumbs, conf,
@@ -189,6 +192,6 @@ def llms_lines(B, loaded):
     for conf, papers, questions in loaded:
         G = B.GUIDES.get(conf['id'])
         if not G: continue
-        L.append(f'- [{G["title"]}]({B.SITE_URL}/{rel_of(conf)}): pattern, syllabus, eligibility, pay and selection from {G["source"][1]}, '
+        L.append(f'- [{G["title"]}]({B.SITE_URL}/{rel_of(conf)}): pattern, syllabus, eligibility, {"pay and " if (G.get("pay") or G.get("pay_table")) else "and "}selection from {G["source"][1]}, '
                  f'plus questions per subject and the most-asked topics counted from the official {G["board"]} papers on the site.')
     return L

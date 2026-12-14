@@ -879,6 +879,12 @@ async def main():
             if f'/{grel}"' not in open(os.path.join(SITE, g_['exam'], 'pyqs.html'), encoding='utf-8').read(): errors.append(f'{grel}: not linked from pyqs.html')
             if f'/{grel}"' not in open(os.path.join(SITE, g_['exam'], 'index.html'), encoding='utf-8').read(): errors.append(f'{grel}: not linked from the exam home')
         if 'ts-police-constable/syllabus-exam-pattern.html"' not in open(os.path.join(SITE, 'ts-police-constable-answer-key-2026.html'), encoding='utf-8').read(): errors.append('TS PC answer-key page: no link to the guide')
+        # W2 batch 2 (14 Dec 2026): RRB NTPC, KPSC KAS, MPSC Group C, RRB Group D; each notification page links its guide; NTPC counts all four CBT groups
+        for np_, ge_ in (('rrb-ntpc-2026-notification.html', 'rrb-ntpc'), ('kpsc-kas-notification-2026.html', 'kpsc-kas'), ('mpsc-group-c-notification-2026.html', 'mpsc-group-c'), ('rrb-group-d-result-2026.html', 'rrb-group-d')):
+            if f'{ge_}/syllabus-exam-pattern.html"' not in open(os.path.join(SITE, np_), encoding='utf-8').read(): errors.append(f'{np_}: no link to the {ge_} guide')
+        _ng = open(os.path.join(SITE, 'rrb-ntpc', 'syllabus-exam-pattern.html'), encoding='utf-8').read()
+        for lb_ in ('Graduate CBT-1', 'Graduate CBT-2', 'Undergraduate CBT-1', 'Undergraduate CBT-2'):
+            if f'{lb_}: questions per subject' not in _ng: errors.append(f'rrb-ntpc guide: no {lb_} weightage table')
         for rel in ('upsc-cse/mains-pyqs/2025-gs1-q1.html', 'appsc-group-1/mains-pyqs/2025-paper-2-q1a.html', 'upsc-cse/anthropology-pyqs/2025-paper-1-q1a.html'):
             if f'/{rel}</loc>' in smx: errors.append(f'{rel} still in sitemap (single answer pages left it on 13 Dec 2026)')
             h_ = open(os.path.join(SITE, rel), encoding='utf-8').read()
