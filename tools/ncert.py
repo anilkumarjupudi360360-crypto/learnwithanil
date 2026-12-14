@@ -451,6 +451,51 @@ def hero(conf, papers, questions):
     return hp, fig
 
 
+CH_SHORT = {   # chapter names too long for a 65-character title: the shortest form that keeps the topic (14 Dec 2026)
+    'The Theory of the Firm under Perfect Competition': 'Theory of the Firm', 'Sexual Reproduction in Flowering Plants': 'Reproduction in Flowering Plants',
+    'Mahatma Gandhi and the Nationalist Movement: Civil Disobedience and Beyond': 'Mahatma Gandhi', 'Chemical Bonding and Molecular Structure': 'Chemical Bonding',
+    'System of Particles and Rotational Motion': 'System of Particles', 'Challenges to and Restoration of the Congress System': 'Challenges to the Congress System',
+    'Environment and Sustainable Development': 'Sustainable Development', 'Planning and Sustainable Development in Indian Context': 'Sustainable Development',
+    'Composition and Structure of Atmosphere': 'Structure of Atmosphere', 'Indian Economy on the Eve of Independence': 'On the Eve of Independence',
+    'Change and Development in Rural Society': 'Rural Society', 'Change and Development in Industrial Society': 'Industrial Society',
+    'Some Aspects of Indo-Islamic Architecture': 'Indo-Islamic Architecture', 'Terms, Concepts and their Use in Sociology': 'Terms and Concepts',
+    'The Bengal School and Cultural Nationalism': 'The Bengal School', 'The Mughal School of Miniature Painting': 'The Mughal School',
+}
+
+
+def short_ch_title(cls, sshort, nch, ch, used, book='', limit=65):
+    """Short <title> of a chapter page (seo-roadmap open check 2, 14 Dec 2026): class, subject and chapter first, at most 65 characters,
+    different from the other chapter titles of the class. Longer names lose "with Answers", then "Chapter" becomes "Ch" and "and" "&", then the
+    chapter number goes, then the name is cut at its colon, and only then at a word. Two books with the same chapter name get the book's name."""
+    amp = lambda x: x.replace(' and ', ' & ')
+    head, heada = f'NCERT Class {cls} {sshort}', f'NCERT Class {cls} {amp(sshort)}'
+    names = [ch] + ([ch.split(':')[0].strip()] if ':' in ch else [])
+    names += [x[4:] for x in names if x.startswith('The ')] + ([CH_SHORT[ch]] if ch in CH_SHORT else [])
+    cand = []
+    for x in names:
+        cand += [f'{head} Chapter {nch} {x} MCQs with Answers', f'{head} Chapter {nch} {x} MCQs', f'{head} Ch {nch} {x} MCQs',
+                 f'{heada} Ch {nch} {amp(x)} MCQs', f'{heada} {amp(x)} MCQs']
+    if book: cand += [f'{heada} Ch {nch} {amp(x)} MCQs ({amp(book)})' for x in names] + [f'{heada} {amp(x)} MCQs ({amp(book)})' for x in names]
+    pick = next((c for c in cand if len(c) <= limit and c not in used), None)
+    if not pick:
+        w = amp(names[-1]).split(' ')
+        while w and len(f'{heada} Ch {nch} {" ".join(w)} MCQs') > limit: w.pop()
+        while w and w[-1].lower().strip(',:;') in ('of', 'in', 'and', '&', 'the', 'a', 'an', 'to', 'for', 'with', 'on', 'from', 'its', 'their'): w.pop()   # no dangling "of"
+        pick = f'{heada} Ch {nch} {" ".join(w).rstrip(",:;&-–")} MCQs'
+        if pick in used or not w: pick = f'{heada} Ch {nch} MCQs ({amp(book)})'[:limit]
+    used.add(pick)
+    return pick
+
+
+def short_ch_desc(n, cls, sname, stage, nch, ch, limit=155):
+    for d in (f'{n} MCQs on NCERT Class {cls} {sname} Chapter {nch}, {ch} ({stage}), with answers and explanations, for UPSC, state PSC and SSC.',
+              f'{n} MCQs on NCERT Class {cls} {sname} Chapter {nch}, {ch}, with answers and explanations, for UPSC, state PSC and SSC.',
+              f'{n} MCQs on NCERT Class {cls} {sname} Chapter {nch}, {ch}, with answers and explanations.',
+              f'{n} MCQs on NCERT Class {cls} {sname} Chapter {nch}, with answers and explanations, for UPSC, state PSC and SSC.'):
+        if len(d) <= limit: return d
+    return f'{n} MCQs on NCERT Class {cls} {sname} Chapter {nch}, with answers and explanations.'
+
+
 def static_pages(B, conf, papers, subjects_, questions, subj):
     """One crawlable page per chapter (all its questions; every answer free, explanations of the first SAMPLE_N free) and one per subject."""
     pages = {}
@@ -464,15 +509,15 @@ def static_pages(B, conf, papers, subjects_, questions, subj):
     unl = lambda q: None if q['id'] in free else f'{pb}?q={q["id"]}'
     order = [p['id'] for p in chapters(cls)]
     papers = sorted(papers, key=lambda p: order.index(p['id']))
+    used_t = set()
     for idx, p in enumerate(papers):
         qs = by_p[p['id']]
         sname, sshort = SN[p['nsub']][1], SN[p['nsub']][3]
         ch = p['short'].split('. ', 1)[1]
         rel = f'papers/{p["slug"]}.html'
         can = base + rel
-        title = f'NCERT Class {cls} {sshort} Chapter {p["nch"]} {ch} MCQs with Answers ({p["stage"]}) | Learn with Anil'
-        desc = (f'{len(qs)} MCQs on NCERT Class {cls} {sname}, {p["stage"]}, Chapter {p["nch"]}: {ch}, with answers and explanations, '
-                f'for UPSC, state PSC and SSC preparation. Practise them online as a quiz or a timed test.')
+        title = short_ch_title(cls, sshort, p['nch'], ch, used_t, p['stage'])   # <= 65 characters (seo-roadmap open check 2, 14 Dec 2026); book name stays in the H1
+        desc = short_ch_desc(len(qs), cls, sname, p['stage'], p['nch'], ch)   # <= 155 characters (open check 3)
         prev_p = papers[idx - 1] if idx and papers[idx - 1]['stage'] == p['stage'] else None
         next_p = papers[idx + 1] if idx + 1 < len(papers) and papers[idx + 1]['stage'] == p['stage'] else None
         nav = ('<nav class="toc">' + (f'<a href="{prev_p["slug"]}.html">← Chapter {prev_p["nch"]}</a>' if prev_p else '')

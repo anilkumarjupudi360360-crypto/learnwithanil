@@ -28,5 +28,35 @@
     "printed": 150,
     "notes": ["Paper II of the Group-II Mains (23 February 2025) has two halves of 75 marks each: Indian & Andhra Pradesh Economy, and Science & Technology. Environment & Ecology alone gave 51 of the 150 questions, more than a third of the paper, while the four 2019 papers on this site asked 15 questions on it between them. AP Economy gave 23."],
     "updated": "14 Dec 2026"
+  },
+  "appsc-group-2/s2024": {
+    "printed": 150,
+    "missing": "APPSC deleted the first five in its final key; Q147 and Q148 are picture puzzles, and the only copy (APPSC's key booklet) shows the answer marked on the picture.",
+    "notes": ["The Screening Test of 25 February 2024 had five sections of 30 marks each: Indian History, Geography, Indian Society, Current Affairs and Mental Ability. Modern India alone gave 20 of the 143 questions here. Indian Society (24 questions) is a full section now, but the four 2019 papers on this site, set under the old pattern, asked only 18 questions on it between them, so prepare it from this paper and the syllabus."],
+    "updated": "14 Dec 2026"
+  },
+  "appsc-group-1/p2024a": {
+    "printed": 120,
+    "missing": "APPSC deleted them in its final key.",
+    "notes": ["Paper I (General Studies) of 17 March 2024 had four parts of 30 questions each: History & Culture, Polity, Economy and Geography, so each part needs equal time. One change from earlier years: industry and infrastructure gave 8 economy questions here, against 1 in the 2023 and 2019 Paper I together."],
+    "updated": "14 Dec 2026"
+  },
+  "appsc-group-1/p2023b": {
+    "printed": 120,
+    "missing": "APPSC deleted four of them (Q16, Q34, Q52, Q78) in its final key; the other four rest on a figure, or their answer cannot be worked out from the printed question.",
+    "notes": ["In Paper II (General Aptitude) of 8 January 2023, Mental Ability & Reasoning gave 48 of the 112 questions here, 24 of them arithmetic, so daily timed practice pays most. Current Affairs had 10 questions on Andhra Pradesh affairs, more than the 2024 and 2019 Paper II together (4)."],
+    "updated": "14 Dec 2026"
+  },
+  "karnataka-fda-sda/f11g": {
+    "printed": 100,
+    "missing": "KEA deleted it in its revised key (grace mark).",
+    "notes": ["The FDA-level Paper-1 of 11 January 2026 (rest of Karnataka) had more arithmetic than any other KEA General Knowledge paper on this site: 12 questions, out of 15 on mental ability. Questions on Karnataka itself (its history, geography, economy and co-operation, Panchayat Raj, rural schemes and news) came to 14, the fewest of the four KEA Paper-1s of 2026 on this site; modern India and the freedom struggle gave 9."],
+    "updated": "14 Dec 2026"
+  },
+  "karnataka-fda-sda/s25g": {
+    "printed": 100,
+    "missing": "KEA deleted it in its revised key (grace mark).",
+    "notes": ["The SDA-level Paper-1 of 25 January 2026 (rest of Karnataka) leaned on Karnataka: 27 of the 99 questions here were on its history, geography, economy and co-operation, Panchayat Raj, rural schemes and news, the most of the four KEA Paper-1s of 2026 on this site. Mental ability had only 9 questions, against 15 in the FDA paper of 11 January."],
+    "updated": "14 Dec 2026"
   }
 }

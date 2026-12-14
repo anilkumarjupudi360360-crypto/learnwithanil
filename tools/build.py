@@ -2349,10 +2349,10 @@ OML_PAPERS = [
        key="answers compiled by Learn with Anil, with OSSSC's published revisions of 7, 16 and 25 March 2022 applied",
        fmt='mcq', slug='osssc-lab-technician-2021-question-paper-with-answers', kwname='OSSSC Lab Technician 2021',
        blurb=OML_BLURB, mins=120, en_only=True, or_paper='ଲାବୋରେଟୋରୀ ଟେକ୍ନିସିଆନ',
-       page_title='OSSSC Lab Technician 2021 Question Paper with Answers & Explanations (Held 6 Feb 2022) | Learn with Anil',
-       page_desc=('OSSSC Laboratory Technician-2021 question paper (written test of 6 February 2022, Series A): {n} questions on arithmetic, English, '
-                  'biochemistry, microbiology, histopathology, anatomy and lab practice, with answers and explanations; OSSSC\'s revised answers applied. '
-                  'Practise for OSSSC Medical Laboratory Technician 2026.')),
+       # short title and description (seo-roadmap open checks 2 and 3, 14 Dec 2026: <= 65 and <= 155 characters, exam and year first)
+       page_title='OSSSC Lab Technician 2021 Question Paper with Answers (Feb 2022)',
+       page_desc=('OSSSC Lab Technician 2021 question paper (held 6 February 2022): all {n} questions with answers and explanations, '
+                  'OSSSC\'s revised answers applied.')),
 ]
 OML_SUBJECTS = [
   ('ari', 'Arithmetic', 'arithmetic', ['Arithmetic']),
@@ -2400,25 +2400,27 @@ OLM_BLURB = ('OLM CBT 2026: one paper of 100 multiple-choice questions in 90 min
              'SHGs, rural development, financial inclusion…) and a common part; 1 mark a question, 0.33 cut for each wrong answer.')
 _OLM_NOT = 'Practice set of real questions from official exam papers (UPSC, APPSC, KEA, KSP, RRB and other boards)'
 _OLM_KEY = "each board's official answer key"
-def _olm(pid, no, subj, short_subj, slug):
+def _olm(pid, no, subj, short_subj, slug, ptitle, dsubj):
     return dict(id=pid, file=f'olm-pyq-set-{no}.txt', year=2026, stage='Practice set', short=f'Set {no} · {short_subj}',
                 title=f'OLM PYQ Set {no}: {subj} – Real Exam Questions with Answers', notif=_OLM_NOT, held='official papers of 2019–2026',
                 key=_OLM_KEY, fmt='mcq', slug=f'olm-pyq-set-{no}-{slug}-questions-with-answers', kwname=f'OLM PYQ Set {no} {short_subj}',
                 blurb=OLM_BLURB, mins=45, en_only=True,
                 held_line=('Real questions from official exam papers of 2019–2026 (UPSC, APPSC, KEA, Karnataka Police, RRB and other boards); the source exam is '
                            'printed in brackets before each question. OLM has never published its own question paper'),
-                page_title=f'OLM & Mission Shakti PYQ Set {no}: {subj} – Real Exam Questions with Answers | Learn with Anil',
-                page_desc=(f'OLM (Odisha Livelihoods Mission) and Mission Shakti practice set {no}: {{n}} real exam questions on {subj.replace("&", "and")} '
-                           'from official papers, each with the official answer, its source exam and an explanation. For the OLM CBT 2026 (Block Manager, '
-                           'BMM, Block Accountant). Practise it as a quiz or a timed test.'),
+                # short title and description (seo-roadmap open checks 2 and 3, 14 Dec 2026: <= 65 and <= 155 characters)
+                page_title=ptitle,
+                page_desc=f'OLM PYQ set {no}: {{n}} real exam questions on {dsubj}, each with the official answer and an explanation.',
                 or_kw=f'ଓଡ଼ିଶା ଜୀବିକା ମିଶନ (OLM) ଅଭ୍ୟାସ ସେଟ୍ {no}: ସରକାରୀ ପରୀକ୍ଷାର ପ୍ରକୃତ ପ୍ରଶ୍ନ, ଉତ୍ତର ସହିତ')
 OLM_PAPERS = [
-  _olm('o1', 1, 'SHGs, NRLM, Mission Shakti & Livelihoods', 'SHGs, NRLM, Mission Shakti & Livelihoods', 'shg-nrlm-mission-shakti-livelihoods'),
-  _olm('o2', 2, 'Rural Development, Panchayati Raj & Financial Inclusion', 'Rural Development, Panchayati Raj & Financial Inclusion', 'rural-development-panchayati-raj-financial-inclusion'),
+  _olm('o1', 1, 'SHGs, NRLM, Mission Shakti & Livelihoods', 'SHGs, NRLM, Mission Shakti & Livelihoods', 'shg-nrlm-mission-shakti-livelihoods',
+       'OLM PYQ Set 1: SHGs, NRLM & Mission Shakti Questions with Answers', 'SHGs, NRLM, Mission Shakti and livelihoods'),
+  _olm('o2', 2, 'Rural Development, Panchayati Raj & Financial Inclusion', 'Rural Development, Panchayati Raj & Financial Inclusion', 'rural-development-panchayati-raj-financial-inclusion',
+       'OLM PYQ Set 2: Rural Development & Panchayati Raj with Answers', 'rural development, Panchayati Raj and financial inclusion'),
   # Anil, 23 Nov 2026 ("ok" to adding OSSSC 2026 papers): Set 3 = the Odisha, Mission Shakti, scheme and rural questions of OSSSC's own
   # Forester / Forest Guard / Excise Constable CBT (CRE-2025 II, 16 Apr - 3 May 2026), read from candidates' official response sheets
   # (the option OSSSC's key marks correct is shown in green). Work files: /home/claude/osssc.
-  dict(_olm('o3', 3, 'Odisha GK, Mission Shakti & Odisha Schemes (OSSSC 2026)', 'Odisha GK, Mission Shakti & Odisha Schemes', 'odisha-gk-mission-shakti-odisha-schemes-osssc-2026'),
+  dict(_olm('o3', 3, 'Odisha GK, Mission Shakti & Odisha Schemes (OSSSC 2026)', 'Odisha GK, Mission Shakti & Odisha Schemes', 'odisha-gk-mission-shakti-odisha-schemes-osssc-2026',
+            'OLM PYQ Set 3: Odisha GK & Mission Shakti Questions (OSSSC 2026)', 'Odisha GK, Mission Shakti and Odisha schemes'),
        notif="Real questions from OSSSC's Forester, Forest Guard & Excise Constable CBT, 16 April - 3 May 2026 (11 shifts)",
        key="OSSSC's answer key (as marked on the candidates' response sheets)",
        held='OSSSC CBT, 16 April – 3 May 2026', mins=70,
@@ -13094,7 +13096,7 @@ def paper_insight(conf, p, qs, subj, subs):
     printed = int(e['printed']) if e.get('printed') else 0
     if printed > n:
         miss = sorted(set(range(1, printed + 1)) - {q['n'] for q in qs})
-        msg = (f'{printed - n} of the {printed} printed questions are not on this page'
+        msg = (f'{printed - n} of the {printed} printed questions {"is" if printed - n == 1 else "are"} not on this page'
                + (f' (Q{", Q".join(str(x) for x in miss)})' if len(miss) == printed - n and len(miss) <= 12 else ''))
         lines.append(msg + (f': {esc(e["missing"])}' if e.get('missing') else '.'))
     paras = ''.join(f'<p>{x}</p>' for x in lines) + ''.join(f'<p>{esc(x)}</p>' for x in e.get('notes', []))

@@ -926,6 +926,10 @@ async def main():
             for f_ in fs_:
                 if f_.endswith('.html') and os.sep + 'papers' in dp_ and f_ != 'index.html':
                     h_ = open(os.path.join(dp_, f_), encoding='utf-8').read()
+                    # every paper and NCERT chapter page (14 Dec 2026, open checks 2 and 3): title <= 65, description <= 155 characters
+                    t_ = re.search(r'<title>(.*?)</title>', h_, re.S); d_ = re.search(r'<meta name="description" content="(.*?)"', h_)
+                    if not t_ or len(__import__('html').unescape(t_.group(1))) > 65: errors.append(f'{f_}: title missing or longer than 65 characters')
+                    if not d_ or len(__import__('html').unescape(d_.group(1))) > 155: errors.append(f'{f_}: description missing or longer than 155 characters')
                     if 'What this paper tells you' in h_:
                         _ins += 1
                         if 'Explanations: <a href="/about.html">' not in h_ or 'Topics of this paper asked again' not in h_: errors.append(f'{f_}: insight byline or topic table missing')
