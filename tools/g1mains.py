@@ -335,14 +335,21 @@ def pages(B, conf):
         can = f'{B.SITE_URL}{pb}{rel}'
         topics = {}
         for q in L: topics.setdefault(q['topic'], []).append(q)
+        # seo-roadmap (14 Dec 2026, money pages left item 2): subject-wise part pages get short titles (<= 65) and descriptions (<= 155) too
         if E:
-            title = f'APPSC Group 1 Mains Essay Topics on {part} (Paper I, 2020–2025) | Learn with Anil'
-            desc = (f'{len(L)} APPSC Group 1 Mains Paper I essay topic{"s" if len(L) > 1 else ""} on {part}, from the 2020, 2023 and 2025 papers, grouped by theme. Free to read.')
+            title = D.part_title(65, ['APPSC Group 1 Mains Essay Topics on', 'APPSC Group 1 Mains Essays on', 'APPSC G1 Mains Essays:'], part, ['(2020–2025)', ''])
+            desc = D.fit(155, f'{len(L)} APPSC Group 1 Mains Paper I essay topic{"s" if len(L) > 1 else ""} on {part}, from the 2020, 2023 and 2025 papers, grouped by theme. Free to read.',
+                         f'{len(L)} APPSC Group 1 Mains essay topic{"s" if len(L) > 1 else ""} on {part} (Paper I), 2020–2025, by theme. Free to read.')
             lede = esc(f'Every APPSC Group-I Mains essay topic on {part} (Paper I) from the 2020, 2023 and 2025 papers: {len(L)} topic{"s" if len(L) > 1 else ""}, newest first.')
         else:
-            title = f'APPSC Group 1 Mains {part} Questions with Answers (Paper {p}, 2020–2025) | Learn with Anil'
-            desc = (f'{len(L)} APPSC Group 1 Mains Paper {p} previous questions on {part}, from the 2020, 2023 and 2025 papers, grouped by topic, '
-                    f'each with a model answer by Learn with Anil. ' + ('Questions and model answers free.' if ALL_FREE else f'Questions free; answers with the ₹{price} All-in-One Pass.'))
+            title = D.part_title(65, ['APPSC Group 1 Mains', 'APPSC G1 Mains'], part,
+                                 [f'Questions with Answers (Paper {p})', 'Questions with Answers', 'Questions & Answers', 'PYQs with Answers', 'PYQs'])
+            pay_ = 'Questions and model answers free.' if ALL_FREE else f'Questions free; answers with the ₹{price} All-in-One Pass.'
+            desc = D.fit(155, f'{len(L)} APPSC Group 1 Mains Paper {p} previous questions on {part}, from the 2020, 2023 and 2025 papers, grouped by topic, '
+                              f'each with a model answer by Learn with Anil. ' + pay_,
+                         f'{len(L)} APPSC Group 1 Mains Paper {p} questions on {part} (2020, 2023, 2025), by topic, each with a model answer. ' + pay_,
+                         f'{len(L)} APPSC Group 1 Mains Paper {p} questions on {part}, 2020–2025, with model answers. ' + pay_.replace(f'the ₹{price} ', 'the '),
+                         f'{len(L)} APPSC Group 1 Mains Paper {p} questions on {part}, 2020–2025, with model answers.')
             lede = esc(f'Every APPSC Group-I Mains question on {part} (Paper {p}) from the 2020, 2023 and 2025 papers: {len(L)} questions in {len(topics)} topics, '
                        f'newest first. Tap a question for its model answer.')
         sibs = [(nm, f'{s}.html', s == ps) for (pp, _), (nm, s) in sorted(parts.items(), key=lambda x: x[0][1]) if pp == p]

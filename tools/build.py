@@ -5880,7 +5880,7 @@ def main():
             if conf['id'] in GUIDES:   # the exam's guide page (ChatGPT traffic roadmap W2, 13 Dec 2026)
                 _ml += f'<p><a href="/{exam_guides.rel_of(conf)}">{esc(GUIDES[conf["id"]]["name"])} syllabus &amp; exam pattern, with topic weightage from previous papers</a></p>'
             _ml += lang_pages.en_link_html(sys.modules[__name__], conf)   # the Telugu PYQs page (ChatGPT roadmap W6, 14 Dec 2026)
-            pyq_links = (f'  <section class="wrap section" id="pyq-links">\n    <div class="section-title"><h2>{esc(conf.get("seo") or conf["short"])} question papers and subject-wise PYQs</h2></div>\n'
+            pyq_links = exam_insight(conf) + (f'  <section class="wrap section" id="pyq-links">\n    <div class="section-title"><h2>{esc(conf.get("seo") or conf["short"])} question papers and subject-wise PYQs</h2></div>\n'
                          f'    <div class="card" style="padding:16px 20px"><h3 style="margin:0 0 8px">Previous year question papers with answers</h3><ul style="margin:0 0 14px;padding-left:20px;line-height:1.8">{_pl}</ul>'
                          + (f'<h3 style="margin:0 0 8px">Subject-wise previous year questions</h3><ul style="margin:0 0 14px;padding-left:20px;line-height:1.8">{_sl}</ul>' if _sl else '')
                          + f'{_ml}</div>\n  </section>\n\n')
@@ -13146,6 +13146,86 @@ def paper_insight(conf, p, qs, subj, subs):
     cut_h = (f'<h3>Official cut-off</h3><p>{esc(cut["text"])} Source: <a href="{esc(cut["src"])}" rel="noopener" target="_blank">{esc(cut["src_name"])}</a>.</p>') if cut else ''
     return (f'<section class="pcard pinsight"><h2>What this paper tells you</h2>{paras}{table}{cut_h}'
             f'<p class="muted" style="font-size:14px">Explanations: <a href="/about.html">Jupudi Anil Kumar</a> · Updated {esc(e.get("updated", ""))}</p></section>')
+
+
+def _stage_key(p):
+    """The kind of paper, without the year or 're-exam' ('Prelims re-exam 2024 · Paper-I' and 'Prelims 2026 · Paper-I' are one kind)."""
+    s = re.sub(r'\b(19|20)\d\d\b|\bre-?exam\b', ' ', p.get('stage') or '', flags=re.I)
+    return re.sub(r'\s+', ' ', re.sub(r'\s*·\s*', ' · ', s)).strip(' ·')
+
+
+def exam_insight(conf):
+    """'What the <exam> previous papers tell you' on an exam home (seo-roadmap Phase 1, exam homes; 14 Dec 2026), only for exams with an
+    '<exam id>/home' entry in src/paper-insights.json. Counted from the topic tag of every question: for each kind of paper with at least
+    two papers on the site (when the exam has only one paper of that kind, the papers of an exam with the same topic list join it, e.g.
+    TS SI + TS Constable Prelims), how many of the latest paper's topics were asked in every one of those papers, which topics were new in
+    it, and which subjects grew or shrank most against the paper before it; then the papers whose page says 'What this paper tells you',
+    the entry's own notes (official facts only) and the byline. Not repeated here: the subject-by-year weightage of the exam guides."""
+    from collections import Counter
+    e = INSIGHTS.get(f'{conf["id"]}/home')
+    fam = FAMILY.get(id(conf['subjects'])) or []
+    own = next(((ps, qs) for c2, ps, qs in fam if c2['id'] == conf['id']), None)
+    if not e or not own or not own[0]: return ''
+    subj = {s[0]: s for s in conf['subjects']}
+    pb, sn = conf['pb'], esc(conf.get('seo') or conf['short'])
+    tq, sq = {}, {}
+    for c2, ps2, qs2 in fam:
+        for q in qs2:
+            k = (c2['id'], q['p'])
+            tq.setdefault(k, Counter())[(q['s'], q.get('t'))] += 1
+            sq.setdefault(k, Counter())[q['s']] += 1
+    def name(c2, p2): return re.sub(r'\s*\([^()]*\)\s*$', '', paper_kw(c2, p2)).strip()   # 'TS Police Constable Prelims 2022'
+    def link(c2, p2): return f'<a href="{c2["pb"]}papers/{p2["slug"]}.html">{esc(name(c2, p2))}</a>'
+    def tlink(sid, t):
+        ti = subj[sid][3].index(t) if sid in subj and t in subj[sid][3] else -1
+        return (f'<a href="{pb}subjects/{conf["slugp"]}-{subj[sid][2]}-pyqs.html' + (f'#t{ti}' if ti >= 0 else '') + f'">{esc(t)}</a>') if sid in subj else esc(t)
+    lis, seen = [], []
+    for p in own[0]:
+        sk = _stage_key(p)
+        if not sk or sk in seen: continue
+        seen.append(sk)
+        mem = [(conf, p2) for p2 in own[0] if _stage_key(p2) == sk]
+        if len(mem) == 1:
+            mem += sorted([(c2, p2) for c2, ps2, _ in fam if c2['id'] != conf['id'] for p2 in ps2 if _stage_key(p2) == sk], key=lambda x: -int(x[1]['year']))
+        mem = [(c2, p2) for c2, p2 in mem if tq.get((c2['id'], p2['id']))]
+        if len(mem) < 2: continue
+        (c0, p0), (c1, p1) = mem[0], mem[1]
+        T0 = tq[(c0['id'], p0['id'])]
+        rest = [set(tq[(c2['id'], p2['id'])]) for c2, p2 in mem[1:]]
+        every = [k for k in T0 if all(k in r for r in rest)]
+        new = sorted([(k, c) for k, c in T0.items() if not any(k in r for r in rest)], key=lambda x: -x[1])
+        n0, n1 = esc(name(c0, p0)), esc(name(c1, p1))
+        txt = (f'<b>{esc(sk)}</b> ({len(mem)} papers: ' + ', '.join(link(c2, p2) for c2, p2 in mem) + '). '
+               + (f'All {len(T0)} topics of {n0} were asked in every one of these papers. ' if len(every) == len(T0)
+                  else f'{len(every)} of the {len(T0)} topics of {n0} were asked in every one of these papers. '))
+        tnames = Counter(t for s_ in conf['subjects'] for t in s_[3])
+        def tl(sid, t, c, first):
+            sub = f'{esc(subj[sid][1])}, ' if tnames.get(t, 0) > 1 and sid in subj else ''
+            return f'{tlink(sid, t)} ({sub}{c}{" question" + ("s" if c > 1 else "") if first else ""})'
+        if new:
+            nl = [tl(sid, t, c, i == 0) for i, ((sid, t), c) in enumerate(new[:4])]
+            txt += (f'New in {n0}: ' + (', '.join(nl[:-1]) + ' and ' + nl[-1] if len(nl) > 1 else nl[0])
+                    + (f', and {len(new) - 4} more topic{"s" if len(new) > 5 else ""}' if len(new) > 4 else '') + '. ')
+        elif len(every) < len(T0):
+            txt += f'No topic of {n0} was new: each had been asked in one of the other papers. '
+        S0, S1 = sq[(c0['id'], p0['id'])], sq[(c1['id'], p1['id'])]
+        d = sorted(((S0.get(s, 0) - S1.get(s, 0), s) for s in set(S0) | set(S1) if s in subj), key=lambda x: x[0])
+        ch = ([f'{d[-1][0]} more {esc(subj[d[-1][1]][1])} questions'] if d and d[-1][0] >= 3 else []) + ([f'{-d[0][0]} fewer {esc(subj[d[0][1]][1])} questions'] if d and d[0][0] <= -3 else [])
+        if ch: txt += f'Compared with {n1}, it had ' + ' and '.join(ch) + '.'
+        lis.append(f'<li>{txt.strip()}</li>')
+        if len(lis) == 4: break
+    told = [p for p in own[0] if f'{conf["id"]}/{p["id"]}' in INSIGHTS]
+    paras = ''.join(f'<p>{esc(x)}</p>' for x in e.get('notes', []))
+    body = ((f'<h3 style="margin:0 0 8px">Paper by paper, what changed</h3><ul style="margin:0 0 12px;padding-left:20px;line-height:1.6">{"".join(lis)}</ul>'
+             '<p class="muted" style="font-size:14px;margin:0 0 12px">Counted from the topic of every question on this site. A topic opens all its questions.</p>') if lis else '')
+    body += paras
+    if told:
+        body += ('<p style="margin:0 0 8px">What each paper tells you (its biggest subjects, its topics asked again, the questions left out of the key): '
+                 + ', '.join(link(conf, p) for p in told) + '.</p>')
+    if not body: return ''
+    return (f'  <section class="wrap section" id="pyq-insight">\n    <div class="section-title"><h2>What the {sn} previous papers tell you</h2></div>\n'
+            f'    <div class="card" style="padding:16px 20px">{body}<p class="muted" style="font-size:14px;margin:0">Explanations: <a href="/about.html">Jupudi Anil Kumar</a> · '
+            f'Updated {esc(e.get("updated", ""))}</p></div>\n  </section>\n\n')
 
 
 def paper_page(conf, p, qs, papers, subj, subs, title, desc, can, kw, alt, pkey, fmt, home_crumbs, unl, base,

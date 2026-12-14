@@ -21,6 +21,25 @@ def fit(limit, *variants):
     v = variants[-1]
     return v[:limit].rsplit(' ', 1)[0].rstrip(',;:(')
 
+
+def part_title(limit, prefixes, part, suffixes):
+    """A subject-wise part page title of at most `limit` characters (seo-roadmap, 14 Dec 2026): the first prefix + part + suffix that fits;
+    if none fits, the part is cut at a natural break (before a colon, a comma, " and " or a bracket) so the title still reads as a whole."""
+    for pre in prefixes:
+        for suf in suffixes:
+            t = f'{pre} {part} {suf}'.strip()
+            if len(t) <= limit: return t
+    if len(f'{prefixes[-1]} {part}') <= limit: return f'{prefixes[-1]} {part}'   # the whole part name beats a cut one
+    cuts = ([part.split(':')[0]] if ':' in part else []) + [part[:m.start()] for m in reversed(list(re.finditer(r',| and | \(| –', part)))]
+    for c in cuts:
+        c = c.strip().rstrip(',;:')
+        if len(c) < 8: continue
+        for pre in prefixes:
+            for suf in suffixes[-1:]:
+                t = f'{pre} {c} {suf}'.strip()
+                if len(t) <= limit: return t
+    return fit(limit, f'{prefixes[-1]} {part} {suffixes[-1]}'.strip())
+
 LIC = {'CC BY-SA 4.0': 'https://creativecommons.org/licenses/by-sa/4.0/',
        'CC0': 'https://creativecommons.org/publicdomain/zero/1.0/',
        'FAL': 'https://artlibre.org/licence/lal/en/',

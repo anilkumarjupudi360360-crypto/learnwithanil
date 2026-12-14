@@ -276,9 +276,15 @@ def course_pages(B, code):
         can = f'{B.SITE_URL}{pb}{rel}'
         topics = {}
         for q in sorted(L, key=lambda q: (-q['year'], qkey(q))): topics.setdefault(q['topic'], []).append(q)
-        title = f'{C["seo"]} {part} Questions with Answers ({C["plabel"]} {n}, {years[-1]}–{years[0]}) | Learn with Anil'
-        desc = (f'{len(L)} {full} {C["plabel"]} {n} previous questions on {part}, {years[-1]}–{years[0]}, grouped by topic, '
-                f'each with a model answer by Learn with Anil. {payline}')
+        # seo-roadmap (14 Dec 2026, money pages left item 2): subject-wise part pages get short titles (<= 65) and descriptions (<= 155) too
+        title = D.part_title(65, [C['seo']] + (['UPSC Anthropology'] if C['seo'].startswith('UPSC Anthropology ') else []), part,
+                             [f'Questions with Answers ({C["pfx"]} {n})', 'Questions with Answers', 'Questions & Answers', 'PYQs with Answers', 'PYQs'])
+        _yr = f'{years[-1]}–{years[0]}'
+        desc = D.fit(155, f'{len(L)} {full} {C["plabel"]} {n} previous questions on {part}, {_yr}, grouped by topic, each with a model answer by Learn with Anil. {payline}',
+                     f'{len(L)} {C["seo"]} {C["plabel"]} {n} questions on {part}, {_yr}, grouped by topic, each with a model answer. {payline}',
+                     f'{len(L)} {C["seo"]} {C["plabel"]} {n} questions on {part}, {_yr}, each with a model answer. {payline.replace(f"the ₹{price} ", "the ")}',
+                     f'{len(L)} {C["seo"]} questions on {part}, {_yr}, with model answers. {payline.replace(f"the ₹{price} ", "the ")}',
+                     f'{len(L)} {C["seo"]} questions on {part}, {_yr}, with model answers.')
         lede = esc(f'Every {C["seo"]} question on {part} ({C["plabel"]} {n}) from {years[-1]} to {years[0]}: {len(L)} questions in {len(topics)} topics, newest first.')
         sw = (f'<div class="msw"><span class="lbl">{tag_of(C, p)} parts</span>'
               + D.chips([(nm, f'{s}.html', s == ps) for (pp, _), (nm, s) in sorted(parts.items(), key=lambda x: x[0][1]) if pp == p]) + '</div>')

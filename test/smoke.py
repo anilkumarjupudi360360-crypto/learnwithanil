@@ -1000,8 +1000,34 @@ async def main():
                 if not t_ or len(__import__('html').unescape(t_.group(1))) > 65: errors.append(f'{dp_[len(SITE):]}/{f_}: Mains title missing or longer than 65 characters')
                 if not d_ or len(__import__('html').unescape(d_.group(1))) > 155: errors.append(f'{dp_[len(SITE):]}/{f_}: Mains description missing or longer than 155 characters')
         if _nmy < 80: errors.append(f'Mains year pages: only {_nmy} found (expected 83)')
+        # Mains subject-wise part pages (APPSC G1 41, UPSC GS 22, Anthropology 28, IFoS 11; 14 Dec 2026): title <= 65, description <= 155, titles unique
+        _nmp, _mpt = 0, {}
+        for dp_, _, fs_ in os.walk(SITE):
+            if not dp_.endswith((os.sep + 'mains-pyqs', os.sep + 'anthropology-pyqs')) or 'tgpsc-group-1' in dp_: continue
+            for f_ in fs_:
+                if not re.match(r'(gs\d|paper-\d)-[a-z0-9-]+\.html$', f_) or re.search(r'-q\d+[a-z]?\.html$', f_): continue
+                _nmp += 1
+                h_ = open(os.path.join(dp_, f_), encoding='utf-8').read()
+                t_ = re.search(r'<title>(.*?)</title>', h_, re.S); d_ = re.search(r'<meta name="description" content="(.*?)"', h_)
+                if not t_ or len(__import__('html').unescape(t_.group(1))) > 65: errors.append(f'{dp_[len(SITE):]}/{f_}: Mains part title missing or longer than 65 characters')
+                if not d_ or len(__import__('html').unescape(d_.group(1))) > 155: errors.append(f'{dp_[len(SITE):]}/{f_}: Mains part description missing or longer than 155 characters')
+                if t_:
+                    if t_.group(1) in _mpt: errors.append(f'{dp_[len(SITE):]}/{f_}: same title as {_mpt[t_.group(1)]}')
+                    _mpt[t_.group(1)] = f_
+        if _nmp < 100: errors.append(f'Mains part pages: only {_nmp} found (expected 102)')
         _pim = [k for k in _pin if '/mains-' in k]   # descriptive Mains year pages (tools/g1mains.py mains_insight(), 14 Dec 2026)
-        if _ins != len(_pin) - len(_pim): errors.append(f'paper insights: {_ins} pages show them, {len(_pin) - len(_pim)} paper entries in src/paper-insights.json')
+        _pih = [k for k in _pin if k.endswith('/home')]   # exam homes (build.py exam_insight(), 14 Dec 2026)
+        if _ins != len(_pin) - len(_pim) - len(_pih): errors.append(f'paper insights: {_ins} pages show them, {len(_pin) - len(_pim) - len(_pih)} paper entries in src/paper-insights.json')
+        for k_ in _pih:
+            f_ = os.path.join(SITE, k_.split('/')[0], 'index.html')
+            h_ = open(f_, encoding='utf-8').read() if os.path.exists(f_) else ''
+            if h_.count('id="pyq-insight"') != 1 or 'previous papers tell you</h2>' not in h_ or 'Explanations: <a href="/about.html">' not in h_:
+                errors.append(f'{k_}: exam home missing, or no "What the … previous papers tell you" box with the byline')
+            elif 'id="pyq-links"' not in h_ or h_.index('id="pyq-insight"') > h_.index('id="pyq-links"'):
+                errors.append(f'{k_}: the insight box should sit just above the papers and subject-wise PYQs block')
+        _hb = sum(os.path.exists(os.path.join(SITE, d_, 'index.html')) and 'id="pyq-insight"' in open(os.path.join(SITE, d_, 'index.html'), encoding='utf-8').read()
+                  for d_ in os.listdir(SITE) if os.path.isdir(os.path.join(SITE, d_)))
+        if _hb != len(_pih): errors.append(f'exam-home insights: {_hb} exam homes show them, {len(_pih)} home entries in src/paper-insights.json')
         for k_ in _pim:
             ex_, rest_ = k_.split('/', 1)
             f_ = os.path.join(SITE, ex_, 'mains-pyqs', rest_[len('mains-'):] + '.html')
