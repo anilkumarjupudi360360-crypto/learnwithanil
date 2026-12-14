@@ -11728,6 +11728,25 @@ MOCK_PACKS = {
                                       parts=[('har', 'Haryana GK', ['har']), ('ga', 'General Awareness', ['ga']), ('sci', 'General Science', ['sci']),
                                              ('mat', 'Maths', ['mat']), ('rea', 'Reasoning', ['rea']), ('hin', 'Hindi', ['hin']), ('eng', 'English', ['eng'])]) for i in range(1, 11)]),
   # Anil, 10 Dec 2026: Rajasthan CET Graduation Level mock series. Writers + independent checkers; private source /home/claude/rcm. Sealed files: src/rajasthan-cet-mocks/.
+  # Anil, 14 Dec 2026: "start tamilnadu ... upload 2 exams". TNPSC Group 4 (exam 10 Jan 2027): Vaigai Group 4 series, 200 questions / 3 hours
+  # like the real paper. Private source /home/claude/tnm; sealed files src/tnpsc-group-4-mocks/ (tools/mk_seal.py scheme), ids "bk-" (All-in-One Pass).
+  'tnpsc-group-4': dict(id='bk-tn4mk', name='Vaigai Group 4', price=149, src='tnpsc-group-4-mocks', dir='tnpsc-group-4', langs='Tamil &amp; English',
+                          title='Vaigai Group 4 – TNPSC Group 4 (CCSE-IV) 2026 Mock Test Series (Tamil & English)',
+                          summary='Full-length TNPSC Group 4 mock tests, 200 questions in 3 hours like the real paper, General Tamil plus General Studies '
+                                  'and Aptitude in Tamil and English, with an explanation for every answer. Every part can also be taken on its own as a sectional test.',
+                          about=['New questions written by Learn with Anil for this series, each built on a question TNPSC asked in Group 4 2025, 2024 or '
+                                 '2022 (the explanation names that previous question): the same topic and style, with a different fact. Those three papers '
+                                 'are on the previous-papers page, in the same pass.',
+                                 'Each mock follows the TNPSC Group 4 pattern: Part A General Tamil 100 questions; Part B General Studies 75 (Tamil Nadu '
+                                 'history, culture and development administration, national movement, polity, science, geography, history, economy and '
+                                 'current events) and Aptitude & Mental Ability 25: 200 questions, 300 marks, 3 hours, no negative marking. Current events '
+                                 'cover December 2025 onwards.',
+                                 'Part A is in Tamil; Part B is in Tamil and English. Your score, accuracy and topic-wise analysis come after each mock.'],
+                          mocks=[dict(id=f'bk-tn4mk-{i}', name=f'Mock {i}', qn=200, mins=180, live=(i <= 2),   # Mocks 1-2 on 14 Dec 2026
+                                      parts=[('tam', 'General Tamil (Part A)', ['tam']),
+                                             ('tn', 'Tamil Nadu: History, Culture & Development', ['tnh', 'tnd']),
+                                             ('gs', 'National Movement, Polity, History, Geography & Economy', ['inm', 'pol', 'ih', 'geo', 'eco']),
+                                             ('sci', 'Science & Current Events', ['sci', 'cur']), ('apt', 'Aptitude & Mental Ability', ['apt'])]) for i in range(1, 6)]),
   'rajasthan-cet': dict(id='bk-rjmk', name='Marudhara CET', price=149, src='rajasthan-cet-mocks', dir='rajasthan-cet', langs='Hindi &amp; English',
                           title='Marudhara CET – Rajasthan CET Graduation Level 2026 Mock Test Series (Hindi & English)',
                           summary='10 full-length Rajasthan CET (Graduation Level) mock tests, 150 questions in 3 hours, in Hindi and English, with an '
