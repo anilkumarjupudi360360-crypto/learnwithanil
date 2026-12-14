@@ -141,7 +141,7 @@ def page(B, T, rows, updated):
     groups = repeats(uniq)
     lede = (f'{name}: {len(uniq):,} different questions in the official papers of {len(exams)} exams on Learn with Anil ({span}); '
             f'most often in {_ands(top)}. '
-            f'Below: how often each exam asked it, year by year, ' + (f'{len(groups)} questions asked again in a later year, ' if groups else '')
+            f'Below: how often each exam asked it, year by year, ' + (f'{len(groups)} question{"s" if len(groups) > 1 else ""} asked again in a later year, ' if groups else '')
             + f'and the {min(LATEST, len(uniq))} latest questions with the official answers.')
     body = [B.exam_guides.CSS,
             f'<p class="gd-by">By <a href="/about.html">Jupudi Anil Kumar</a>, Learn with Anil · Updated {esc(updated)} · Counted from the official papers and keys on this site '
@@ -202,7 +202,7 @@ def page(B, T, rows, updated):
     if groups:
         g = sorted(groups[0], key=lambda r: int(r['p']['year']))
         faqs.append((f'Which {name} questions are repeated?',
-                     f'{len(groups)} questions were asked again in a later year with the same answer, for example "{_plain(g[-1]["q"]["q"])[:160]}" ({"; ".join(_src(B, r) for r in g)}).'))
+                     (f'{len(groups)} questions were' if len(groups) > 1 else 'One question was') + f' asked again in a later year with the same answer, for example "{_plain(g[-1]["q"]["q"])[:160]}" ({"; ".join(_src(B, r) for r in g)}).'))
     faqs.append((f'Where can I practise {name} previous year questions?',
                  f'On the subject page of each exam listed above (every question with the official answer), and as topic-wise quizzes in the practice app with the ₹{B.PAY["pyq_price"]} All-in-One Pass.'))
     body.append('<h2 id="faq">Questions students ask</h2>'

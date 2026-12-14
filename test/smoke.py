@@ -930,6 +930,23 @@ async def main():
         _ng = open(os.path.join(SITE, 'rrb-ntpc', 'syllabus-exam-pattern.html'), encoding='utf-8').read()
         for lb_ in ('Graduate CBT-1', 'Graduate CBT-2', 'Undergraduate CBT-1', 'Undergraduate CBT-2'):
             if f'{lb_}: questions per subject' not in _ng: errors.append(f'rrb-ntpc guide: no {lb_} weightage table')
+        # W6 (14 Dec 2026): Telugu PYQs pages /te/<exam>/pyqs.html from src/lang-pages.json, hreflang both ways, linked from the English PYQs page and the exam home
+        for e_ in json.load(open(os.path.join(ROOT, 'src', 'lang-pages.json'), encoding='utf-8'))['pages']:
+            pb_ = 'appsc-group-2' if e_['exam'] == 'appsc-group-2' else e_['exam']
+            lrel = f'{e_["lang"]}/{pb_}/pyqs.html'
+            lp_ = os.path.join(SITE, lrel)
+            if not os.path.exists(lp_): errors.append(f'{lrel}: Telugu page missing'); continue
+            lh_ = open(lp_, encoding='utf-8').read()
+            if f'<html lang="{e_["lang"]}">' not in lh_: errors.append(f'{lrel}: html lang not set')
+            if 'href="/"' not in lh_: errors.append(f'{lrel}: no home link')
+            if 'href="/about.html"' not in lh_ or 'అప్‌డేట్' not in lh_: errors.append(f'{lrel}: byline or date missing')
+            if 'id="all-papers"' not in lh_ or '"FAQPage"' not in lh_ or '✓' not in lh_: errors.append(f'{lrel}: papers table, answers or FAQ data missing')
+            if f'hreflang="en" href="https://learnwithanil.in/{pb_}/pyqs.html"' not in lh_: errors.append(f'{lrel}: no hreflang to the English page')
+            if f'/{lrel}</loc>' not in smx: errors.append(f'{lrel} not in sitemap')
+            if f'/{lrel})' not in _llms: errors.append(f'{lrel} not in llms.txt')
+            eh_ = open(os.path.join(SITE, pb_, 'pyqs.html'), encoding='utf-8').read()
+            if f'hreflang="{e_["lang"]}" href="https://learnwithanil.in/{lrel}"' not in eh_ or f'href="/{lrel}"' not in eh_: errors.append(f'{pb_}/pyqs.html: no hreflang or link to {lrel}')
+            if f'href="/{lrel}"' not in open(os.path.join(SITE, pb_, 'index.html') if e_['exam'] != 'appsc-group-2' else os.path.join(SITE, 'appsc-group-2', 'index.html'), encoding='utf-8').read(): errors.append(f'{lrel}: not linked from the exam home')
         # SEO roadmap (14 Dec 2026): short titles (<= 65 characters) on every exam home and paper page; "What this paper tells you" on the money pages
         for rel in ('ts-police-si/index.html', 'appsc-group-2/index.html', 'ts-police-si/papers/ts-police-si-mains-2023-paper-3-arithmetic-reasoning-question-paper-with-answers.html',
                     'papers/appsc-group-2-mains-2025-paper-2-question-paper-with-answers.html', 'rrb-ntpc/index.html'):

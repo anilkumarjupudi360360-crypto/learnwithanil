@@ -19,6 +19,8 @@ GUIDES = exam_guides.load(SRC)
 import pyq_w1   # answer-first PYQs pages /<exam>/pyqs.html (ChatGPT traffic roadmap W1, 14 Dec 2026)
 PYQW1 = pyq_w1.load(SRC)
 import topic_pages   # topic pages across exams /topics/<slug>-pyqs.html (ChatGPT traffic roadmap W4, 14 Dec 2026)
+import lang_pages   # Telugu (later Kannada, Hindi) PYQs pages /te/<exam>/pyqs.html with hreflang both ways (ChatGPT traffic roadmap W6, 14 Dec 2026)
+LANGP = lang_pages.load(SRC)
 # What each money paper page offers that other sites don't (seo-roadmap Phase 1, 14 Dec 2026): src/paper-insights.json, keyed
 # '<exam id>/<paper id>', read by paper_insight() and shown under "About this paper". The numbers are counted from the site's own
 # questions at build time; the JSON holds only the hand-written lines (from the official paper, key or notification).
@@ -5877,6 +5879,7 @@ def main():
                    if MOCK_PACKS.get(conf['id']) else f'<p><a href="{_pb}pyqs.html">All {esc(conf.get("seo") or conf["short"])} PYQs on one page</a></p>')
             if conf['id'] in GUIDES:   # the exam's guide page (ChatGPT traffic roadmap W2, 13 Dec 2026)
                 _ml += f'<p><a href="/{exam_guides.rel_of(conf)}">{esc(GUIDES[conf["id"]]["name"])} syllabus &amp; exam pattern, with topic weightage from previous papers</a></p>'
+            _ml += lang_pages.en_link_html(sys.modules[__name__], conf)   # the Telugu PYQs page (ChatGPT roadmap W6, 14 Dec 2026)
             pyq_links = (f'  <section class="wrap section" id="pyq-links">\n    <div class="section-title"><h2>{esc(conf.get("seo") or conf["short"])} question papers and subject-wise PYQs</h2></div>\n'
                          f'    <div class="card" style="padding:16px 20px"><h3 style="margin:0 0 8px">Previous year question papers with answers</h3><ul style="margin:0 0 14px;padding-left:20px;line-height:1.8">{_pl}</ul>'
                          + (f'<h3 style="margin:0 0 8px">Subject-wise previous year questions</h3><ul style="margin:0 0 14px;padding-left:20px;line-height:1.8">{_sl}</ul>' if _sl else '')
@@ -5885,7 +5888,8 @@ def main():
             _sn = esc(conf.get('seo') or conf['short'])
             pyq_links = (f'  <section class="wrap section" id="pyq-links">\n    <div class="section-title"><h2>{_sn} syllabus, exam pattern and PYQs</h2></div>\n'
                          f'    <div class="card" style="padding:16px 20px"><p style="margin:0 0 8px"><a href="/{exam_guides.rel_of(conf)}">{esc(GUIDES[conf["id"]]["name"])} syllabus &amp; exam pattern, '
-                         f'with topic weightage from previous papers</a></p><p style="margin:0"><a href="{conf["pb"]}pyqs.html">All {_sn} PYQs on one page</a></p></div>\n  </section>\n\n')
+                         f'with topic weightage from previous papers</a></p><p style="margin:0"><a href="{conf["pb"]}pyqs.html">All {_sn} PYQs on one page</a></p>'
+                         + lang_pages.en_link_html(sys.modules[__name__], conf) + '</div>\n  </section>\n\n')   # + the Telugu PYQs page (W6, 14 Dec 2026)
         faq = conf['faq'](total, len(papers))
         _nm, _mk = mock_total(conf['id']), MOCK_PACKS.get(conf['id'])   # Anil, 22 Nov 2026: the counts must show up when someone asks an AI search about the exam
         if _nm or total:
@@ -6128,6 +6132,7 @@ def main():
     if _kc: notifs.update(kfs_notes.build(static_page, _kc, DIST, SITE_URL, esc))
     notifs.update(exam_guides.build(sys.modules[__name__], loaded, DIST))   # syllabus & exam pattern guides (ChatGPT roadmap W2)
     notifs.update(topic_pages.build(sys.modules[__name__], loaded, DIST, SRC))   # most repeated topics across exams (ChatGPT roadmap W4); before the PYQs pages, which link them
+    notifs.update(lang_pages.build(sys.modules[__name__], loaded, DIST))   # Telugu PYQs pages /te/<exam>/pyqs.html (ChatGPT roadmap W6, 14 Dec 2026)
     mocks = {}
     for c, ps, qs in loaded:
         if not any(p['fmt'] == 'mcq' for p in ps) and not c.get('mockonly'): continue
@@ -8509,6 +8514,8 @@ def llms_txt(loaded, grand):
     if gl: L += ['', '## Exam guides: syllabus, exam pattern and topic weightage from previous papers'] + gl
     tl = topic_pages.llms_lines(sys.modules[__name__])
     if tl: L += ['', '## Topic-wise previous year questions: the most repeated topics across exams'] + tl
+    ll = lang_pages.llms_lines(sys.modules[__name__])
+    if ll: L += ['', '## Previous year question papers in Telugu (తెలుగు)'] + ll
     L += ['', '## Pages for each recruiting board']
     for rel, X in LANDINGS.items():
         if any(c['board'] == X['board'] for c in exams): L.append(f'- [{X["title"].split(" | ")[0]}]({SITE_URL}/{rel})')
@@ -12452,7 +12459,7 @@ def pyq_page(conf, papers, questions):
     banner = (f'<p class="card" style="padding:14px 16px;margin:0 0 16px;background:#E8F6EE;border:1px solid #9FD8B8;font-size:16px"><b>🎉 {esc((FREE_PAPERS_NOTE.format(free=ftx[0], locked=ftx[1], price=PAY["pyq_price"]) if part else FREE_PYQ_NOTE.format(seo=seo, price=PAY["pyq_price"])))}</b></p>'
               if free else '')
     guide = (f'<p class="note"><b>Syllabus, exam pattern and topic weightage:</b> <a href="/{exam_guides.rel_of(conf)}">{esc(GUIDES[conf["id"]]["name"])} syllabus &amp; exam pattern, with the questions per subject in these papers</a></p>'
-             if conf['id'] in GUIDES else '') + topic_pages.pyq_links_html(sys.modules[__name__], conf)   # ChatGPT roadmap W2 (13 Dec) and W4 (14 Dec 2026)
+             if conf['id'] in GUIDES else '') + topic_pages.pyq_links_html(sys.modules[__name__], conf) + lang_pages.en_link_html(sys.modules[__name__], conf)   # ChatGPT roadmap W2 (13 Dec), W4 and W6 (14 Dec 2026)
     body = (banner + guide + course + free_sample_html(conf, papers, questions, sample)
             + '<h2>Practise by subject and topic</h2><p>' + ((f'Free with {ftx[0]} (all papers with the All-in-One Pass)') if part else 'Free' if free else 'With the All-in-One Pass') + ': pick a subject to build a quiz from every paper, or build your own topic-wise quiz.</p>'
             + subjects_html(conf, questions) + features_html(pb, ('practice',))
@@ -12474,8 +12481,8 @@ def pyq_page(conf, papers, questions):
         lede = esc(pyq_w1.lede(sys.modules[__name__], conf, papers, questions, free, part, ftx))
         body = (pyq_w1.top_html(sys.modules[__name__], conf, papers, questions, W) + body
                 + pyq_w1.faq_html(sys.modules[__name__], pyq_w1.faqs(sys.modules[__name__], conf, papers, questions, W, free, part, ftx)))
-    return rel, static_page(0 if conf['dir'] else 1, title, desc, can, h1, lede, body,
-                            [('Home', SITE_URL + '/'), (conf['name'], SITE_URL + pb), ('PYQs', can)], conf, eyebrow=eyebrow)
+    return rel, lang_pages.add_alternates(sys.modules[__name__], conf, static_page(0 if conf['dir'] else 1, title, desc, can, h1, lede, body,
+                            [('Home', SITE_URL + '/'), (conf['name'], SITE_URL + pb), ('PYQs', can)], conf, eyebrow=eyebrow))   # hreflang with the Telugu page (W6)
 
 
 def sec_label(name):
