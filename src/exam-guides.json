@@ -742,6 +742,70 @@
       "source": ["https://slprb.ap.gov.in/2026_PDFS/SLPRB_AP_PC_Notification_2026.pdf", "SLPRB AP Notification Rc.No.91/SLPRB/Rect.2/2026 (SCT PC Civil and AR, Firemen and Warders), dated 16 September 2026"],
       "site": "slprb.ap.gov.in",
       "board": "SLPRB AP"
+    },
+    {
+      "exam": "ukpsc-lower-pcs",
+      "updated": "14 December 2026",
+      "name": "UKPSC Lower PCS",
+      "title": "UKPSC Lower PCS Syllabus & Exam Pattern 2026 (Topic Weightage from PYQs)",
+      "desc": "UKPSC Lower PCS 2026 (Advt. A-1/E-2/DR/LSS/2026-27, 54 posts) syllabus and exam pattern: 150-mark prelims (1/4 negative), 600-mark Mains, 75-mark interview, age 21–42, pay levels, and topic weightage counted from {n} previous UKPSC prelims papers.",
+      "h1": "UKPSC Lower PCS syllabus and exam pattern 2026, with topic weightage from previous papers",
+      "lede": "The UKPSC Lower PCS prelims is one objective paper, General Studies & General Aptitude Test, of 150 questions for 150 marks in 2 hours, in Hindi and English, with a quarter of a question's marks cut for each wrong answer; it only selects candidates for the Mains of four written papers (General Hindi, Essay and two General Studies papers, 600 marks) and a 75-mark interview (Advt. A-1/E-2/DR/LSS/2026-27, 6 November 2026, 54 posts such as Nayab Tehsildar and Excise Inspector). Applications closed on 26 November 2026.",
+      "pattern_head": ["Stage", "Paper", "Questions · marks · time", "Rule"],
+      "pattern": [
+        ["1. Preliminary exam (objective, OMR)", "General Studies & General Aptitude Test", "150 questions · 150 marks · 2 hours", "Screening only; 1/4 of a question's marks cut for each wrong answer"],
+        ["2. Main exam (written)", "Paper I General Hindi", "100 marks · 2 hours", "At least 35% needed"],
+        ["Main exam (written)", "Paper II Essay", "100 marks · 2 hours", "Counted in the merit"],
+        ["Main exam (written)", "Papers III and IV General Studies", "200 marks each · 3 hours each", "Counted in the merit"],
+        ["3. Personality test", "Interview by UKPSC", "75 marks", "Counted in the merit"]
+      ],
+      "pattern_note": "The prelims marks only decide who writes the Mains. The Mains has 600 marks (General Hindi 100, Essay 100, two General Studies papers of 200 each) and the interview 75. The prelims paper is printed in Hindi and English.",
+      "syllabus_intro": "The prelims paper has two parts: General Studies and General Aptitude. In plain words, with the subject tags used on this site:",
+      "syllabus": [
+        ["Uttarakhand", "History and culture, geography and economy, and the polity, schemes and current affairs of Uttarakhand."],
+        ["History and the national movement", "Ancient, medieval and modern India and the Indian national movement."],
+        ["Indian polity", "The Constitution and the system of government."],
+        ["Geography and environment", "Indian and world geography, environment and ecology."],
+        ["Indian economy", "The economy of India."],
+        ["General science and technology", "Everyday science and technology."],
+        ["Current affairs", "National and international events, sports and awards."],
+        ["General Aptitude", "Reasoning and basic mathematics."]
+      ],
+      "syllabus_note": "The full syllabus of the prelims and of the four Mains papers is in the UKPSC advertisement on psc.uk.gov.in. The counts on this page are from the Lower PCS prelims of 2024 and 2021 and the RO/ARO prelims of 2023, which has the same General Studies & General Aptitude paper.",
+      "eligibility": [
+        ["Qualification", "A bachelor's degree from a university established by law in India, or an equivalent qualification. Cane Development Inspector and Senior Cane Development Inspector need a bachelor's degree in agriculture; Supply and Marketing Inspector also need good Hindi in Devanagari script."],
+        ["Age", "21 to 42 years as on 1 July 2026 (born between 2 July 1984 and 1 July 2005)."],
+        ["Age relaxation", "Uttarakhand's SC, ST and OBC candidates and dependents of freedom fighters: 5 years; persons with disabilities of Uttarakhand: 10 years; ex-servicemen as in the rules."],
+        ["Fee", "₹166.36 for UR, OBC and EWS candidates (the application fee plus a processing fee of ₹16.36); ₹76.36 for SC, ST and persons with disabilities; no fee for orphan children in Uttarakhand's homes."],
+        ["Applications", "Online from 6 to 26 November 2026; corrections from 3 to 12 December 2026."]
+      ],
+      "pay_head": ["Post", "Pay (7th Pay Commission)"],
+      "pay_table": [
+        ["Nayab Tehsildar (13 posts), Excise Inspector (4)", "Level 7: ₹44,900 – 1,42,400"],
+        ["Marketing Inspector (20), Supply Inspector (2), Labour Enforcement Officer (5), Tax Officer, Zila Panchayat (5), Senior Cane Development Inspector (1)", "Level 6: ₹35,400 – 1,12,400"],
+        ["Cane Development Inspector (4)", "Level 5: ₹29,200 – 92,300"]
+      ],
+      "selection": ["Preliminary exam (one objective paper): screening only.", "Main exam: four written papers for 600 marks; at least 35% is needed in General Hindi.", "Personality test (interview), 75 marks.", "Final merit on the Main exam and the interview; posts are filled by merit and the rules of reservation."],
+      "groups": [
+        {"label": "General Studies & General Aptitude prelims", "papers": ["l24", "l21", "r23"]}
+      ],
+      "faqs": [
+        ["Is there negative marking in the UKPSC Lower PCS prelims?", "Yes. A quarter of a question's marks is deducted for each wrong answer (and for marking more than one answer)."],
+        ["What is the age limit for UKPSC Lower PCS 2026?", "21 to 42 years as on 1 July 2026, with 5 years' relaxation for Uttarakhand's SC, ST and OBC candidates and 10 years for persons with disabilities of Uttarakhand."],
+        ["How many posts are in UKPSC Lower PCS 2026?", "54: Marketing Inspector 20, Nayab Tehsildar 13, Labour Enforcement Officer 5, Tax Officer (Zila Panchayat) 5, Excise Inspector 4, Cane Development Inspector 4, Supply Inspector 2 and Senior Cane Development Inspector 1 (Advt. A-1/E-2/DR/LSS/2026-27). The number may change."],
+        ["Do the UKPSC Lower PCS prelims marks count?", "No. The prelims only selects candidates for the Mains. The merit is on the Mains (600 marks) and the interview (75 marks)."]
+      ],
+      "links": [
+        ["UKPSC Lower PCS mock tests", "/ukpsc-lower-pcs/mock-test.html"]
+      ],
+      "source": ["https://psc.uk.gov.in/", "UKPSC Advt. No. A-1/E-2/DR/LSS/2026-27 (Combined State Civil / Lower Subordinate Services Examination 2026), 6 November 2026, on psc.uk.gov.in"],
+      "more_src": [
+        ["https://www.freejobalert.com/articles/ukpsc-lower-pcs-recruitment-2026-3079327", "FreeJobAlert: summary of the advertisement (posts, age, qualification, fee, pattern, pay levels)"],
+        ["https://www.adda247.com/exams/uttarakhand/ukpsc-lower-pcs-recruitment-2026/", "Adda247: posts, age, fee, prelims and Mains pattern, pay levels"]
+      ],
+      "src_note": "UKPSC's advertisement PDF was not read for this page, so the posts, age limit, qualifications, fee, Mains scheme and pay levels are from two summaries of the advertisement that agree with each other (FreeJobAlert, Adda247). UKPSC will publish the prelims date and the admit cards on psc.uk.gov.in.",
+      "site": "psc.uk.gov.in",
+      "board": "UKPSC"
     }
   ]
 }
