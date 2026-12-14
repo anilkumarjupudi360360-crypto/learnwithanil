@@ -10,6 +10,7 @@ import html
 
 EXAM_HOME_TITLES = {
     'ap-dsc': 'AP DSC Previous Year Question Papers with Answers',
+    'ap-lawcet': 'AP LAWCET Previous Year Question Papers with Answers',
     'ap-police-constable': 'AP Police Constable Previous Year Question Papers with Answers',
     'ap-police-si': 'AP Police SI Previous Year Question Papers with Answers',
     'appsc-amvi': 'APPSC AMVI Previous Year Question Papers with Answers',
@@ -30,6 +31,9 @@ EXAM_HOME_TITLES = {
     'ctet': 'CTET Previous Year Question Papers with Answers',
     'dsssb': 'DSSSB Previous Year Question Papers with Answers',
     'gsssb-cce': 'GSSSB CCE Previous Year Question Papers with Answers',
+    'haryana-cet-group-d': 'Haryana CET Group D Mock Test 2026 (HSSC CET Group D)',
+    'ibps-rrb': 'IBPS RRB Clerk Mock Test 2026 – Prelims Mocks, English & Hindi',
+    'ibps-so': 'IBPS SO Mock Test 2026 – Prelims Mocks, English & Hindi',
     'jkssb-je-civil': 'JKSSB JE Civil Previous Year Question Papers with Answers',
     'karnataka-cst': 'Karnataka CST Previous Year Questions with Answers',
     'karnataka-fda-sda': 'KEA FDA SDA Previous Year Question Papers with Answers',
@@ -38,18 +42,25 @@ EXAM_HOME_TITLES = {
     'karnataka-police-si': 'Karnataka PSI Previous Year Question Papers with Answers',
     'kpsc-kas': 'KPSC KAS Previous Year Question Papers with Answers',
     'meghalaya-psc': 'Meghalaya PSC Previous Year Question Papers with Answers',
+    'mpesb-group-4': 'MPESB Group 4 Previous Year Question Papers with Answers',
     'mppsc-state-service': 'MPPSC Previous Year Question Papers with Answers',
     'mpsc-group-c': 'MPSC Group C Previous Year Question Papers with Answers',
+    'ncert-class-11': 'NCERT Class 11 MCQs Chapter-wise with Answers',
+    'ncert-class-12': 'NCERT Class 12 MCQs Chapter-wise with Answers',
+    'olm': 'OLM & Mission Shakti Previous Year Questions with Answers',
     'opsc-aso': 'OPSC ASO Previous Year Question Papers with Answers',
     'osssc-lab-technician': 'OSSSC Lab Technician Previous Year Question Paper with Answers',
+    'rajasthan-cet': 'Rajasthan CET Previous Year Question Papers with Answers',
     'rpf-constable': 'RPF Constable Previous Year Question Papers with Answers',
     'rpf-si': 'RPF SI Previous Year Question Papers with Answers',
     'rrb-group-d': 'RRB Group D Previous Year Question Papers with Answers',
     'rrb-ntpc': 'RRB NTPC Previous Year Question Papers with Answers',
+    'sbi-po': 'SBI PO Mock Test 2026 – Prelims Mock Tests, English & Hindi',
     'ssc-cgl': 'SSC CGL Previous Year Question Papers with Answers',
     'ssc-chsl': 'SSC CHSL Previous Year Question Papers with Answers',
     'ssc-gd-constable': 'SSC GD Constable Previous Year Question Papers with Answers',
     'ssc-mts': 'SSC MTS Previous Year Question Papers with Answers',
+    'tg-lawcet': 'TG LAWCET Previous Year Question Papers with Answers',
     'tg-tet': 'TG TET Previous Year Question Papers with Answers',
     'tgpsc-amvi': 'TGPSC AMVI Previous Year Question Papers with Answers',
     'tgpsc-assistant-executive-engineer': 'TGPSC AEE Civil Previous Year Question Papers with Answers',
@@ -66,14 +77,16 @@ EXAM_HOME_TITLES = {
     'upsc-capf': 'UPSC CAPF AC Previous Year Question Papers with Answers',
     'upsc-cds': 'UPSC CDS Previous Year Question Papers with Answers',
     'upsc-epfo': 'UPSC EPFO Previous Year Question Papers with Answers',
+    'upsc-ese': 'UPSC ESE Prelims Previous Year Question Papers with Answers',
     'upsc-nda': 'UPSC NDA Previous Year Question Papers with Answers',
     'upsc-prelims': 'UPSC Prelims Previous Year Question Papers with Answers',
     'upsssc-inter-level': 'UPSSSC Inter Level Mains Previous Year Question Papers',
     'wbpsc-ido': 'WBPSC IDO Previous Year Question Papers with Answers',
 }
 
-# Step 1 (10 Dec 2026): only these exams' home pages get the short title; the others follow after two weeks of Search Console data.
-STEP1 = ('bpsc-cce', 'karnataka-fda-sda')
+# Step 1 (10 Dec 2026): only bpsc-cce and karnataka-fda-sda; step 2 (14 Dec 2026, fast-tracked by Anil, claude/seo-roadmap.md open check 2):
+# every exam home. To go back to step 1, set STEP1 = ('bpsc-cce', 'karnataka-fda-sda') here and SHORT_TITLE_EXAMS to the same tuple in build.py.
+STEP1 = tuple(EXAM_HOME_TITLES)
 
 TITLE_RE = re.compile(r'<title>.*?</title>', re.S)
 

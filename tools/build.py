@@ -16,7 +16,18 @@ SRC = os.path.join(ROOT, 'src')
 DIST = os.path.join(ROOT, 'dist')
 import exam_guides   # exam guide pages /<exam>/syllabus-exam-pattern.html (ChatGPT traffic roadmap W2, 13 Dec 2026)
 GUIDES = exam_guides.load(SRC)
-SHORT_TITLE_EXAMS = ('bpsc-cce', 'karnataka-fda-sda')   # short <title>s, step 1 (10 Dec 2026); see tools/short_titles.py
+# What each money paper page offers that other sites don't (seo-roadmap Phase 1, 14 Dec 2026): src/paper-insights.json, keyed
+# '<exam id>/<paper id>', read by paper_insight() and shown under "About this paper". The numbers are counted from the site's own
+# questions at build time; the JSON holds only the hand-written lines (from the official paper, key or notification).
+_ipath = os.path.join(SRC, 'paper-insights.json')
+INSIGHTS = {k: v for k, v in json.load(open(_ipath, encoding='utf-8')).items() if not k.startswith('_')} if os.path.exists(_ipath) else {}
+FAMILY = {}   # id(conf['subjects']) -> [(conf, papers, questions)]: exams tagged with the same subjects and topics (TS SI + TS Constable)
+SHORT_TITLE_EXAMS = 'all'   # short <title>s: step 1 (10 Dec 2026) bpsc-cce and karnataka-fda-sda; step 2 (14 Dec 2026, claude/seo-roadmap.md
+                            # open check 2, fast-tracked) every exam home and paper page. See tools/short_titles.py and short_paper_titles().
+
+
+def short_on(conf):
+    return SHORT_TITLE_EXAMS == 'all' or conf['id'] in SHORT_TITLE_EXAMS
 SITE_URL = os.environ.get('SITE_URL', 'https://learnwithanil.in').rstrip('/')
 INSTAGRAM = 'learn_with_anil06'
 WHATSAPP = '919494792739'
@@ -5721,6 +5732,8 @@ def main():
         # mock-only exams (SBI PO, IBPS SO): live once their mock series has a released mock
         if questions or (c.get('mockonly') and any(m['live'] for m in MOCK_PACKS.get(c['id'], {}).get('mocks', []))):
             loaded.append((c, papers, questions))
+    for c, ps_, qs_ in loaded:   # paper_insight(): topics asked again across the papers of exams that share one subject/topic list
+        if not c.get('ncert'): FAMILY.setdefault(id(c['subjects']), []).append((c, *public_only(ps_, qs_)))
     # only exams whose papers are built (an exam configured before its paper sources are added, e.g. AMVI, stays out of the lists and links)
     PAY['exams'] = ', '.join(c['seo'] for c, _, _ in loaded)   # the All-in-One Pass covers every one of these
     PAY['exam_links'] = [(c['seo'], c['pb']) for c, _, _ in loaded if not c.get('ncert')]   # NCERT classes have no PYQs page
@@ -5952,9 +5965,9 @@ def main():
                      f'(Telangana police, TSLPRB / TGPRB), UPSC CAPF AC, UPSC EPFO (APFC, EO/AO), SSC CGL, TGPSC HMWSSB Manager, APPSC & TGPSC AMVI (Assistant Motor Vehicle Inspector), APPSC Endowment Officer (EO Grade-III), APPSC Analyst Grade-II and APPSC Forest Range Officer (FRO). {grand:,} questions from the official keys, with explanations in English, Telugu and Hindi. '
                      f'UPSC Civil Services Mains GS 1–4 (2019–2026), UPSC Anthropology optional Papers I & II and APPSC Group 1 Mains questions with model answers. One ₹149 All-in-One Pass for every exam.')
         home_title = conf['title']
-        if conf['id'] in SHORT_TITLE_EXAMS:   # the app sets document.title from homeTitle: keep it the same short title as the page's <title> (10 Dec 2026)
+        if short_on(conf):   # the app sets document.title from homeTitle: keep it the same short title as the page's <title> (10 Dec 2026)
             import short_titles
-            home_title = short_titles.EXAM_HOME_TITLES.get(conf['dir'].strip('/'), home_title)
+            home_title = short_titles.EXAM_HOME_TITLES.get(conf['pb'].strip('/'), home_title)
         ptxt = (f'{len(papers)} official papers' if len(papers) > 1 else f'the official {papers[0]["year"]} {papers[0]["stage"]} question paper') if papers else ''
         home_desc = conf['desc'](total)
         if _nm: home_desc = home_desc.rstrip('. ') + f'. Plus {_nm:,} mock test questions ({_mk.get("name", "test series")}).'
@@ -13028,6 +13041,67 @@ _SVG = lambda d: (f'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" s
                   f'aria-hidden="true"><path d="{d}"/></svg>')
 
 
+def paper_insight(conf, p, qs, subj, subs):
+    """'What this paper tells you' (seo-roadmap Phase 1, 14 Dec 2026), only for papers listed in src/paper-insights.json: which subjects
+    carried the marks, which of its topics were asked again in the other papers on the site (same exam, or exams tagged with the same
+    topics, e.g. TS SI and TS Constable), what is left out and why, the official cut-off when the board published one, and a byline."""
+    e = INSIGHTS.get(f'{conf["id"]}/{p["id"]}')
+    if not e or not qs: return ''
+    n = len(qs)
+    fam = FAMILY.get(id(conf['subjects'])) or [(conf, [p], qs)]
+    others = [(c2, p2, [q for q in qs2 if q['p'] == p2['id']]) for c2, ps2, qs2 in fam for p2 in ps2 if not (c2['id'] == conf['id'] and p2['id'] == p['id'])]
+    names = esc(' and '.join(dict.fromkeys(c2['name'] for c2, _, _ in fam)))
+    # subjects: the biggest ones until they make up half the paper (at most three)
+    top, cum = [], 0
+    for sid, c in sorted(subs.items(), key=lambda x: -x[1]):
+        top.append((sid, c)); cum += c
+        if cum * 3 >= n * 2 or len(top) == 3: break
+    sub_l = [f'{esc(subj[sid][1])} ({c} of the {n} questions, {round(c * 100 / n)}%)' if i == 0 else f'{esc(subj[sid][1])} ({c}, {round(c * 100 / n)}%)'
+             for i, (sid, c) in enumerate(top)]
+    lines = [('All the questions here were on ' if cum == n else 'The biggest subjects were ' if len(top) > 1 else 'The biggest subject was ')
+             + (', '.join(sub_l[:-1]) + ' and ' + sub_l[-1] if len(sub_l) > 1 else sub_l[0]) + '.']
+    # topics asked again in the other papers
+    tc = {}
+    for q in qs: tc[(q['s'], q['t'])] = tc.get((q['s'], q['t']), 0) + 1
+    rows = []
+    for (sid, t), c in tc.items():
+        hits = [(c2, p2, sum(1 for q in oq if q['s'] == sid and q['t'] == t)) for c2, p2, oq in others]
+        hits = sorted([h for h in hits if h[2]], key=lambda h: (-h[2], -h[1]['year']))
+        rows.append((sid, t, c, hits))
+    rep = [r for r in rows if r[3]]
+    if others:
+        nq = sum(r[2] for r in rep)
+        lines.append((f'All {len(rows)} of its topics' if len(rep) == len(rows) else f'{len(rep)} of its {len(rows)} topics')
+                     + f' ({nq} of the {n} questions) were also asked in the other {len(others)} {names} papers on this site, so those papers, solved topic by topic, are the best practice for it.')
+    printed = int(e['printed']) if e.get('printed') else 0
+    if printed > n:
+        miss = sorted(set(range(1, printed + 1)) - {q['n'] for q in qs})
+        msg = (f'{printed - n} of the {printed} printed questions are not on this page'
+               + (f' (Q{", Q".join(str(x) for x in miss)})' if len(miss) == printed - n and len(miss) <= 12 else ''))
+        lines.append(msg + (f': {esc(e["missing"])}' if e.get('missing') else '.'))
+    paras = ''.join(f'<p>{x}</p>' for x in lines) + ''.join(f'<p>{esc(x)}</p>' for x in e.get('notes', []))
+    rep.sort(key=lambda r: (-r[2], -len(r[3])))
+    def plink(c2, p2):
+        href = f'{p2["slug"]}.html' if c2['id'] == conf['id'] else f'{c2["pb"]}papers/{p2["slug"]}.html'
+        nm = p2['short'] if c2['id'] == conf['id'] else paper_kw(c2, p2)
+        return f'<a href="{href}">{esc(nm)}</a>'
+    lis = ''
+    for sid, t, c, hits in rep[:int(e.get('rows', 8))]:   # a list, not a table: most visitors read on phones (14 Dec 2026)
+        ti = subj[sid][3].index(t) if t in subj[sid][3] else -1
+        href = f'../subjects/{conf["slugp"]}-{subj[sid][2]}-pyqs.html' + (f'#t{ti}' if ti >= 0 else '')
+        tot = sum(k for _, _, k in hits)
+        most = ', '.join(f'{plink(c2, p2)} ({k})' for c2, p2, k in hits[:2])
+        lis += (f'<li><a href="{href}"><b>{esc(t)}</b></a> <small class="muted">{esc(subj[sid][1])}</small><br>'
+                f'{c} question{"s" if c > 1 else ""} here; {tot} more in {len(hits)} other paper{"s" if len(hits) > 1 else ""}'
+                + (f', most in {most}' if len(hits) > 1 else f', in {most}') + '</li>')
+    table = ('<h3>Topics of this paper asked again</h3><ul style="padding-left:20px;line-height:1.55">' + lis + '</ul>'
+             '<p class="muted" style="font-size:14px">Counted from the topic of every question on this site. A topic opens all its questions, from every paper.</p>') if lis else ''
+    cut = e.get('cutoff')
+    cut_h = (f'<h3>Official cut-off</h3><p>{esc(cut["text"])} Source: <a href="{esc(cut["src"])}" rel="noopener" target="_blank">{esc(cut["src_name"])}</a>.</p>') if cut else ''
+    return (f'<section class="pcard pinsight"><h2>What this paper tells you</h2>{paras}{table}{cut_h}'
+            f'<p class="muted" style="font-size:14px">Explanations: <a href="/about.html">Jupudi Anil Kumar</a> · Updated {esc(e.get("updated", ""))}</p></section>')
+
+
 def paper_page(conf, p, qs, papers, subj, subs, title, desc, can, kw, alt, pkey, fmt, home_crumbs, unl, base,
                h1=None, lede=None, about_text=None, facts_pre=(), more_title=None, last_crumb=None):
     """One previous paper's public page. Redesigned 6 Dec 2026 (Anil, after landing on the NDA (I) 2025 GAT page from a ChatGPT link:
@@ -13108,7 +13182,8 @@ def paper_page(conf, p, qs, papers, subj, subs, title, desc, can, kw, alt, pkey,
                + (f'<a class="pmore" href="{pb}papers/">All {len(papers)} {word} →</a>' if len(papers) > len(show) else '') + '</div>' if len(papers) > 1 else '')
             + f'<div class="pcard golinks"><a href="{pb}">← {esc(conf["name"])} home</a><a href="{pb}papers/">All {esc(conf["name"])} {word}</a><a href="/">All exams on Learn with Anil</a></div>'
             + side_cta + '</aside>')
-    body = f'<div class="pgrid"><div class="pmain">{about}{pfree}{qnav}{qlist}</div>{side}</div>'
+    insight = '' if ncert else paper_insight(conf, p, qs, subj, subs)   # seo-roadmap Phase 1 (14 Dec 2026)
+    body = f'<div class="pgrid"><div class="pmain">{about}{insight}{pfree}{qnav}{qlist}</div>{side}</div>'
     after = (f'<nav class="mbar" aria-label="On this page"><a href="{pb}">{_SVG("M3 10.5 12 3l9 7.5V21h-6v-6H9v6H3z")}Home</a>'
              f'<a href="#qnav" data-jump>{_SVG("M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z")}Questions</a>'
              f'<a href="#top">{_SVG("M12 19V5M5 12l7-7 7 7")}Top</a><a class="cta" href="{att}">Attempt {"chapter" if ncert else "paper"}</a></nav>'
@@ -13117,6 +13192,72 @@ def paper_page(conf, p, qs, papers, subj, subs, title, desc, can, kw, alt, pkey,
     return static_page(1, title, desc, can, h1 or f'{kw} question paper with answers', lede, body, crumbs, conf, wide=True,
                        eyebrow=f'{esc(conf["board"])} · {"Chapter MCQs" if ncert else "Previous year question paper"}', hero_extra=hero_extra,
                        after_main=after, nav_cur=pb + 'papers/')
+
+
+_TITLE_ABBR = [   # used only when a paper's title would pass 65 characters (14 Dec 2026)
+    ('General Studies & Mental Ability', 'GS & Mental Ability'), ('General Studies & General Abilities', 'GS & General Abilities'),
+    ('General Studies', 'GS'), ('Undergraduate', 'UG'), ('Mathematics', 'Maths'), ('Assistant Environmental Engineer', 'Asst. Environmental Engineer'),
+    ('Hostel Welfare Officer', 'HWO'),
+    ('Legislative Council Assistant Junior Assistant', 'Legislative Council JA'), ('General Science & General Maths', 'General Science & Maths'),
+    ('General Knowledge', 'GK'), ('Technical Paper', 'Technical'), ('SSC GD Constable', 'SSC GD'), ('Kalyana Karnataka', 'KK'), (' and ', ' & '),
+    ('January', 'Jan'), ('February', 'Feb'), ('September', 'Sept'), ('October', 'Oct'), ('November', 'Nov'), ('December', 'Dec'),
+]
+_STRIP_PAREN = re.compile(r'\s*\([^()]*\)')
+
+
+def short_paper_titles(conf, papers, limit=65):
+    """Short <title> for every paper page of one exam (seo-roadmap open check 2, step 2, 14 Dec 2026): exam and year first, then the paper,
+    then "Question Paper with Answers" (UPSC / SSC / RRB: "with Answer Key"), at most 65 characters. Longer names first lose their bracket
+    (only if no other paper of the exam has the same name without it), then common words are shortened (General Studies -> GS, months), then the
+    tail becomes "Question Paper", and only then is the name cut at a word. Every title stays different from the exam's other paper titles."""
+    key_boards = conf['board'] in ('UPSC', 'SSC', 'RRB')
+    def abbr(x):
+        for a, b in _TITLE_ABBR: x = x.replace(a, b)
+        return x
+    bases = {p['id']: paper_kw(conf, p) for p in papers}
+    def forms(kw):
+        f = [kw, _STRIP_PAREN.sub('', kw).strip(), abbr(kw), abbr(_STRIP_PAREN.sub('', kw).strip())]
+        m = re.match(r'(.*?\bPaper [0-9IVX]+)\b', kw)   # "APPSC EO Grade 3 Mains 2023 Paper 2" (the subject stays in the H1 and description)
+        if m: f.append(m.group(1))
+        return list(dict.fromkeys(f))
+    cand, full = {}, {}
+    for p in papers:
+        tails = ([' Question Paper with Answer Key'] if key_boards and not p.get('nokey') else []) + [' Question Paper with Answers', ' Question Paper']
+        cand[p['id']] = [b + t for t in tails for b in forms(bases[p['id']])]
+        full[p['id']] = {bases[p['id']] + t for t in tails}
+    all_full = set().union(*full.values()) if full else set()
+    for p in papers:   # no paper takes another paper's full name in a shortened form
+        cand[p['id']] = [c for c in cand[p['id']] if c in full[p['id']] or c not in all_full]
+    out, used = {}, set()
+    for p in papers:   # a shortened form is allowed only if no other paper of the exam could produce it (shifts, regions)
+        others = {c for q in papers if q is not p for c in cand[q['id']]}
+        pick = next((c for c in cand[p['id']] if len(c) <= limit and c not in used and (c in full[p['id']] or c not in others)), None)
+        if not pick:   # drop words from the end of the shortened name, never the year
+            w = abbr(bases[p['id']]).split(' '); t = ' Question Paper'
+            while len(' '.join(w) + t) > limit:
+                i = next((j for j in range(len(w) - 1, 1, -1) if not re.fullmatch(r'\(?\d{4}\)?', w[j])), None)
+                if i is None: break
+                del w[i]
+            pick = ' '.join(w).rstrip(',&–-: ') + t
+            if pick in used: pick = (abbr(bases[p['id']]) + t)[:limit]
+        used.add(pick); out[p['id']] = pick
+    return out
+
+
+def short_paper_desc(kw, alt, held, n, langs_and, kdesc, fallback, limit=155):
+    """<= 155 characters, the key facts first (seo-roadmap open check 3, 14 Dec 2026)."""
+    alt_s = f' ({alt})' if alt else ''
+    for d in (f'{kw} question paper{alt_s}, held {held}: all {n} questions in {langs_and} with {kdesc} and explanations.',
+              f'{kw} question paper, held {held}: all {n} questions in {langs_and} with {kdesc} and explanations.',
+              f'{kw} question paper, held {held}: all {n} questions in {langs_and} with {kdesc}.',
+              f'{kw} question paper, held {held}: all {n} questions in {langs_and} with official answers and explanations.',
+              f'{kw} question paper, held {held}: all {n} questions in {langs_and} with official answers.',
+              f'{kw} question paper: all {n} questions in {langs_and} with {kdesc}.',
+              f'{kw} question paper: all {n} questions with {kdesc}.',
+              f'{kw} question paper: all {n} questions in {langs_and} with official answers.',
+              f'{kw} question paper: all {n} questions with official answers.'):
+        if len(d) <= limit: return d
+    return fallback[:limit - 1].rsplit(' ', 1)[0] + '…'
 
 
 def build_static(conf, papers, subjects, questions, subj):
@@ -13130,6 +13271,7 @@ def build_static(conf, papers, subjects, questions, subj):
     name, seo, slugp = conf['name'], conf['seo'], conf['slugp']
     free = sample_ids(questions)
     unl = lambda q: None if q['id'] in free else f'{conf["pb"]}?q={q["id"]}'
+    short_t = short_paper_titles(conf, papers) if short_on(conf) else {}
     for p in papers:
         qs = by_p[p['id']]
         rel = f'papers/{p["slug"]}.html'
@@ -13147,20 +13289,18 @@ def build_static(conf, papers, subjects, questions, subj):
             title = f'{kw} Question Paper with Answer Key{f" ({alt})" if alt and conf["board"] == "SSC" else ""}, {langs["en_l2"]} | Learn with Anil'
         else:
             title = f'{kw} Question Paper with Answers{f" ({alt})" if alt else ""} – {"Preliminary Key" if "preliminary key" in pkey else "Final Key"}, {langs["l2_en"]} | Learn with Anil'
-        if conf['id'] in SHORT_TITLE_EXAMS:
+        if short_on(conf):
             # short <title> (Anil, 10 Dec 2026: Bing flagged "Title too long"; key, languages and alt name stay in the description and on the page).
-            # Step 1 only for these exams; the rest follow if Search Console clicks hold for two weeks.
-            _kws = re.sub(r'\s*\([^()]*\)', '', kw).strip()
-            _tail = ' Question Paper with Answer Key' if conf['board'] in ('UPSC', 'SSC', 'RRB') and not p.get('nokey') else ' Question Paper with Answers'
-            title = kw + _tail if len(kw + _tail) <= 68 else _kws + _tail
+            # Step 1 (10 Dec) for two exams; step 2 (14 Dec 2026, fast-tracked) for every exam: <= 65 characters, see short_paper_titles().
+            title = short_t[p['id']]
         kdesc = ("answers from APPSC's final key" if conf['board'] == 'APPSC' else 'compiled answers' if p.get('key', '').startswith('answers compiled')
                  else pkey if p.get('nokey')
                  else f'answers from {pkey}')
         desc = (f'{kw} question paper{f" ({alt})" if alt else ""}, held {p["held"]}: all {len(qs)} questions in {langs["and"]} '
                 f'with {kdesc} and explanations. Practise it online as a quiz or a timed mock test with the ₹149 All-in-One Pass.'
                 + (f' {conf["aka_short"]}.' if conf.get('aka_short') else ''))
-        if len(desc) > 160 and conf['id'] in SHORT_TITLE_EXAMS:   # Bing: "Meta Description too long" (10 Dec 2026): keep the first sentence
-            desc = desc[:desc.index('explanations.') + len('explanations.')] if 'explanations.' in desc else desc
+        if short_on(conf):   # Bing: "Meta Description too long" (10 Dec 2026); <= 155 characters, key facts first (14 Dec 2026, roadmap open check 3)
+            desc = short_paper_desc(kw, alt, p['held'], len(qs), langs['and'], kdesc, desc)
         subs = {}
         for q in qs: subs.setdefault(q['s'], 0); subs[q['s']] += 1
         toc = '<nav class="toc">' + ''.join(

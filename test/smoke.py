@@ -885,6 +885,21 @@ async def main():
         _ng = open(os.path.join(SITE, 'rrb-ntpc', 'syllabus-exam-pattern.html'), encoding='utf-8').read()
         for lb_ in ('Graduate CBT-1', 'Graduate CBT-2', 'Undergraduate CBT-1', 'Undergraduate CBT-2'):
             if f'{lb_}: questions per subject' not in _ng: errors.append(f'rrb-ntpc guide: no {lb_} weightage table')
+        # SEO roadmap (14 Dec 2026): short titles (<= 65 characters) on every exam home and paper page; "What this paper tells you" on the money pages
+        for rel in ('ts-police-si/index.html', 'appsc-group-2/index.html', 'ts-police-si/papers/ts-police-si-mains-2023-paper-3-arithmetic-reasoning-question-paper-with-answers.html',
+                    'papers/appsc-group-2-mains-2025-paper-2-question-paper-with-answers.html', 'rrb-ntpc/index.html'):
+            t_ = re.search(r'<title>(.*?)</title>', open(os.path.join(SITE, rel), encoding='utf-8').read(), re.S)
+            if not t_ or len(__import__('html').unescape(t_.group(1))) > 65: errors.append(f'{rel}: title missing or longer than 65 characters')
+        _pin = {k: v for k, v in json.load(open(os.path.join(ROOT, 'src', 'paper-insights.json'), encoding='utf-8')).items() if not k.startswith('_')}
+        _ins = 0
+        for dp_, _, fs_ in os.walk(SITE):
+            for f_ in fs_:
+                if f_.endswith('.html') and os.sep + 'papers' in dp_ and f_ != 'index.html':
+                    h_ = open(os.path.join(dp_, f_), encoding='utf-8').read()
+                    if 'What this paper tells you' in h_:
+                        _ins += 1
+                        if 'Explanations: <a href="/about.html">' not in h_ or 'Topics of this paper asked again' not in h_: errors.append(f'{f_}: insight byline or topic table missing')
+        if _ins != len(_pin): errors.append(f'paper insights: {_ins} pages show them, {len(_pin)} in src/paper-insights.json')
         for rel in ('upsc-cse/mains-pyqs/2025-gs1-q1.html', 'appsc-group-1/mains-pyqs/2025-paper-2-q1a.html', 'upsc-cse/anthropology-pyqs/2025-paper-1-q1a.html'):
             if f'/{rel}</loc>' in smx: errors.append(f'{rel} still in sitemap (single answer pages left it on 13 Dec 2026)')
             h_ = open(os.path.join(SITE, rel), encoding='utf-8').read()
