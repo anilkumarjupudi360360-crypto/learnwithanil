@@ -58,5 +58,39 @@
     "missing": "KEA deleted it in its revised key (grace mark).",
     "notes": ["The SDA-level Paper-1 of 25 January 2026 (rest of Karnataka) leaned on Karnataka: 27 of the 99 questions here were on its history, geography, economy and co-operation, Panchayat Raj, rural schemes and news, the most of the four KEA Paper-1s of 2026 on this site. Mental ability had only 9 questions, against 15 in the FDA paper of 11 January."],
     "updated": "14 Dec 2026"
+  },
+  "karnataka-fda-sda/f11k": {
+    "printed": 100,
+    "missing": "KEA deleted them in its revised key (grace marks).",
+    "notes": ["Paper-2 of 11 January 2026 came in three fixed blocks: General Kannada (Q1–35), General English (Q36–70) and Computer Knowledge (Q71–100), and its 100 marks count exactly like Paper-1's. Grammar led both language blocks (19 Kannada and 13 English questions here), and English vocabulary gave 12, the most of the four KEA Paper-2s of 2026 on this site."],
+    "updated": "14 Dec 2026"
+  },
+  "karnataka-fda-sda/s25k": {
+    "printed": 100,
+    "notes": ["Paper-2 of 25 January 2026 came in KEA's three fixed blocks: General Kannada (Q1–35), General English (Q36–70) and Computer Knowledge (Q71–100). KEA deleted none of its 100 questions, and for Q29, Q43 and Q85 it accepted two options. English grammar gave 18 of the 35 English questions, the most of the seven KEA Paper-2s on this site, while vocabulary gave only 8."],
+    "updated": "14 Dec 2026"
+  },
+  "karnataka-fda-sda/k22g": {
+    "printed": 100,
+    "missing": "KEA deleted them in its revised key (grace marks).",
+    "notes": ["This SDA-level Paper-1 of 22 February 2026 was set for the Kalyana Karnataka posts. Its 21 general science questions are the most of the seven KEA Paper-1s on this site (biology and chemistry 7 each, physics 5), and Q76–80 were five questions in a row on Panchayat Raj and local bodies, again the most of any KEA Paper-1 here."],
+    "updated": "14 Dec 2026"
+  },
+  "karnataka-fda-sda/k22k": {
+    "printed": 100,
+    "notes": ["This Paper-2 of 22 February 2026 (Kalyana Karnataka posts) kept KEA's three fixed blocks: General Kannada (Q1–35), General English (Q36–70) and Computer Knowledge (Q71–100). General Kannada had 16 questions on word meaning and usage, the most of the seven KEA Paper-2s on this site, besides 17 on grammar; for Q13 and Q19 KEA accepted two options."],
+    "updated": "14 Dec 2026"
+  },
+  "kpsc-kas/kas26p1": {
+    "printed": 100,
+    "missing": "KPSC deleted them in its final key (grace marks).",
+    "notes": ["The prelims only decides who goes on to the Main examination; its marks do not count in the final merit. Against the December 2024 re-exam Paper-I, world geography fell from 12 questions to 4 and Karnataka history rose from 1 to 6, while current affairs stayed the largest part (30 questions here, 26 then). For Q11, Q66 and Q70 KPSC accepted two options."],
+    "updated": "14 Dec 2026"
+  },
+  "kpsc-kas/kas26p2": {
+    "printed": 100,
+    "missing": "KPSC deleted them in its final key (grace marks).",
+    "notes": ["Paper-II of 15 November 2026 asked 24 questions on Karnataka current affairs, against 17 in the December 2024 re-exam Paper-II, so the state's news of the past year is worth real marks. Mental ability changed shape too: 8 reasoning, 8 arithmetic, 6 data interpretation and 3 reading comprehension here, against 22 reasoning and 8 arithmetic in December 2024. For Q2 KPSC accepted two options."],
+    "updated": "14 Dec 2026"
   }
 }
