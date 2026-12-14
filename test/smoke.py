@@ -867,7 +867,8 @@ async def main():
         _gd = json.load(open(os.path.join(ROOT, 'src', 'exam-guides.json'), encoding='utf-8'))['guides']
         _llms = open(os.path.join(SITE, 'llms.txt'), encoding='utf-8').read()
         _gdir = {'appsc-fso': 'appsc-forest-section-officer', 'appsc-fbo': 'appsc-forest-beat-officer',   # exams whose folder is not their id (W2 batch 8, 14 Dec 2026)
-                 'appsc-aee': 'appsc-assistant-executive-engineer', 'appsc-eo': 'appsc-endowment-officer', 'appsc-fro': 'appsc-forest-range-officer'}   # + W2 batch 12 (15 Dec 2026)
+                 'appsc-aee': 'appsc-assistant-executive-engineer', 'appsc-eo': 'appsc-endowment-officer', 'appsc-fro': 'appsc-forest-range-officer',   # + W2 batch 12 (15 Dec 2026)
+                 'ssc-gd': 'ssc-gd-constable'}   # + W2 batch 13 (15 Dec 2026)
         for g_ in _gd:
             g_ = dict(g_, exam=_gdir.get(g_['exam'], g_['exam']))
             grel = f'{g_["exam"]}/syllabus-exam-pattern.html'
@@ -904,7 +905,8 @@ async def main():
                          ('ssc-chsl-2026-notification.html', 'ssc-chsl'), ('ssc-cgl-2026-notification.html', 'ssc-cgl'),   # + SSC CHSL and CGL (W2 batch 10)
                          ('upsc-cds-2027-notification.html', 'upsc-cds'), ('upsc-nda-2027-notification.html', 'upsc-nda'), ('upsc-capf-2027-notification.html', 'upsc-capf'),   # + UPSC CDS, NDA and CAPF (W2 batch 11)
                          ('appsc-aee-notification-2026.html', 'appsc-assistant-executive-engineer'), ('appsc-amvi-notification-2026.html', 'appsc-amvi'),
-                         ('appsc-eo-grade-3-notification-2026.html', 'appsc-endowment-officer'), ('appsc-fro-notification-2026.html', 'appsc-forest-range-officer')):   # + APPSC AEE, AMVI, EO, FRO (W2 batch 12)
+                         ('appsc-eo-grade-3-notification-2026.html', 'appsc-endowment-officer'), ('appsc-fro-notification-2026.html', 'appsc-forest-range-officer'),   # + APPSC AEE, AMVI, EO, FRO (W2 batch 12)
+                         ('ugc-net-december-2026-notification.html', 'ugc-net'), ('ssc-gd-constable-2027-notification.html', 'ssc-gd-constable')):   # + UGC NET and SSC GD (W2 batch 13)
             if f'{ge_}/syllabus-exam-pattern.html"' not in open(os.path.join(SITE, np_), encoding='utf-8').read(): errors.append(f'{np_}: no link to the {ge_} guide')
         _ug = open(os.path.join(SITE, 'upsc-prelims', 'syllabus-exam-pattern.html'), encoding='utf-8').read()
         for lb_ in ('General Studies Paper I', 'CSAT Paper II'):
@@ -914,6 +916,15 @@ async def main():
             _dg = open(os.path.join(SITE, ge_, 'syllabus-exam-pattern.html'), encoding='utf-8').read()
             for lb_ in lbs_:
                 if f'{lb_}: questions per subject' not in _dg: errors.append(f'{ge_} guide: no {lb_} weightage table')
+        # W2 batch 13 (15 Dec 2026): a group of more than 8 papers gets one column per year (UGC NET Paper 1: 12 papers, 4 years), none if all are from one year (SSC GD: 42 shifts of 2025)
+        _ug2 = open(os.path.join(SITE, 'ugc-net', 'syllabus-exam-pattern.html'), encoding='utf-8').read()
+        for lb_ in ('Paper 1 (Teaching &amp; Research Aptitude)', 'Political Science (Paper 2)'):
+            if f'{lb_}: questions per subject' not in _ug2: errors.append(f'ugc-net guide: no {lb_} weightage table')
+        if 'title="2 papers of 2026">2026</th>' not in _ug2: errors.append('ugc-net guide: Paper 1 table has no year columns')
+        _gg = open(os.path.join(SITE, 'ssc-gd-constable', 'syllabus-exam-pattern.html'), encoding='utf-8').read()
+        if 'Computer Based Exam: questions per subject' not in _gg or '<th class="n" title=' in _gg or ' of 42</td>' not in _gg: errors.append('ssc-gd guide: weightage table should have no per-shift columns and "of 42" topic counts')
+        for ge_, lb_ in (('bpsc-cce', 'Prelims General Studies'), ('rajasthan-cet', 'Graduation Level')):   # W2 batch 14 (15 Dec 2026): exams with no notification page of their own
+            if f'{lb_}: questions per subject' not in open(os.path.join(SITE, ge_, 'syllabus-exam-pattern.html'), encoding='utf-8').read(): errors.append(f'{ge_} guide: no {lb_} weightage table')
         _cg = open(os.path.join(SITE, 'ssc-cgl', 'syllabus-exam-pattern.html'), encoding='utf-8').read()
         for lb_ in ('Tier-I', 'Tier-II Paper I'):
             if f'{lb_}: questions per subject' not in _cg: errors.append(f'ssc-cgl guide: no {lb_} weightage table')

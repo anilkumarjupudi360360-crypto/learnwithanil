@@ -2129,6 +2129,236 @@
       "src_note": "The facts are as read from APPSC's notification for our notification page (November 2026); the plain-words syllabus shortens APPSC's.",
       "site": "psc.ap.gov.in",
       "board": "APPSC"
+    },
+    {
+      "exam": "ugc-net",
+      "updated": "15 December 2026",
+      "name": "UGC NET",
+      "title": "UGC NET Syllabus & Exam Pattern 2026 (Topic Weightage from PYQs)",
+      "desc": "UGC NET December 2026 syllabus and exam pattern: Paper 1 (50 questions, 100 marks) and Paper 2 (100 questions, 200 marks) in one 3-hour test with no negative marking, 55% Master's, JRF age 30, and topic weightage from {n} NTA papers.",
+      "h1": "UGC NET syllabus and exam pattern (December 2026), with topic weightage from previous papers",
+      "lede": "UGC NET is one computer-based test of 3 hours with no break: Paper 1 (teaching and research aptitude, the same for every subject) has 50 questions for 100 marks, and Paper 2 (your subject) has 100 questions for 200 marks; every question carries 2 marks and there is no negative marking. You need a Master's degree with at least 55% marks (50% for OBC-NCL, SC, ST, PwD and third gender), and for JRF you must be 30 or younger on 1 December 2026 (NTA's Information Bulletin for UGC-NET December 2026; the exam runs from 14 December 2026, in 87 subjects).",
+      "pattern_head": ["Paper", "What it tests", "Questions · marks"],
+      "pattern": [
+        ["Paper 1 (common to all subjects)", "Teaching and research aptitude: reasoning, reading comprehension, divergent thinking and general awareness", "50 · 100"],
+        ["Paper 2", "The subject you choose (for example Political Science, code 02)", "100 · 200"],
+        ["Total", "One sitting of 3 hours (180 minutes), no break between the papers", "150 · 300"]
+      ],
+      "pattern_note": "Every question carries 2 marks. There is no negative marking, and a question left blank gets no marks. Both papers are set in English and Hindi, except the language papers. The test is computer-based only.",
+      "syllabus_intro": "Paper 1 follows UGC's ten units; Paper 2 follows the syllabus of your subject. In plain words, with the units used to tag the papers on this site:",
+      "syllabus": [
+        ["Paper 1: teaching and research", "Levels of teaching, what learners are like, teaching methods and evaluation; the meaning, types, steps and ethics of research, and thesis writing."],
+        ["Paper 1: comprehension and communication", "A passage with questions; types and barriers of communication, and mass media and society."],
+        ["Paper 1: reasoning and data", "Number series, coding and arithmetic; arguments, analogies, Venn diagrams and Indian logic (pramanas); reading data from tables and graphs."],
+        ["Paper 1: ICT, environment and higher education", "Computer and internet terms and digital initiatives; development and environment, pollution, disasters and environmental agreements; ancient and modern higher learning, institutions, policies and value education."],
+        ["Paper 2: Political Science (code 02)", "Political theory, Western and Indian political thought, comparative politics, international relations, India's foreign policy, political institutions and processes in India, public administration, and governance and public policy."]
+      ],
+      "syllabus_note": "The counts below are from NTA's own question papers held from October 2022 to January 2026, with the answers matched to NTA's final keys. Paper 2 is counted for Political Science, the one Paper 2 subject on this site.",
+      "eligibility": [
+        ["Education", "A Master's degree (or equivalent) with at least 55% marks for General / Unreserved / General-EWS, and at least 50% for OBC-NCL, SC, ST, PwD and third gender candidates, without rounding off. Final-year students and those awaiting results may apply, but must pass with these marks within two years of the NET result (one year for PhD admission only)."],
+        ["Four-year degree", "Holders of a four-year bachelor's degree need at least 75% (with a 5% relaxation for some categories). They can qualify for JRF and PhD admission, but not for Assistant Professor."],
+        ["Age for JRF", "Not more than 30 years on 1 December 2026. Up to 5 years more for OBC-NCL, SC, ST, PwD, third gender and women; up to 5 years for research experience in the subject, 3 years for LL.M. holders and up to 5 years for armed-forces service, but never more than 5 years in all."],
+        ["Age for Assistant Professor and PhD", "No upper age limit."],
+        ["Fee", "₹1,150 General / Unreserved; ₹600 General-EWS and OBC-NCL; ₹325 SC, ST, PwD and third gender."],
+        ["Applications", "8 to 28 October 2026, with a late fee until 31 October (closed); corrections 2 to 4 November 2026."]
+      ],
+      "selection": ["There is no interview in UGC NET itself. NTA declares the result in three categories: Category 1, JRF with eligibility for Assistant Professor and PhD admission; Category 2, Assistant Professor and PhD admission; Category 3, PhD admission only.", "Which category you reach depends on your marks in Paper 1 and Paper 2 taken together.", "For PhD admission under Categories 2 and 3, the NET marks carry 70% weight and the university's interview 30%; these NET marks are valid for one year."],
+      "groups": [
+        {"label": "Paper 1 (Teaching & Research Aptitude)", "papers": ["n26a", "n26b", "n25a", "n25b", "n23e", "n23f", "n23c", "n23d", "n23a", "n23b", "n22a", "n22b"]},
+        {"label": "Political Science (Paper 2)", "papers": ["s26a", "s25a", "s24a", "s24b", "s23e", "s23c", "s23d", "s23a", "s23b", "s22a", "s22b"]}
+      ],
+      "faqs": [
+        ["What is the UGC NET exam pattern?", "Paper 1 (50 questions, 100 marks) and Paper 2 (100 questions, 200 marks) in one 3-hour computer-based sitting with no break; every question carries 2 marks and there is no negative marking."],
+        ["Is there negative marking in UGC NET?", "No. A wrong answer loses nothing and a blank gets no marks, so it pays to attempt every question."],
+        ["What is the age limit for UGC NET JRF?", "Not more than 30 years on 1 December 2026 for the December 2026 exam, with up to 5 years more for OBC-NCL, SC, ST, PwD, third gender and women. There is no upper age limit for Assistant Professor or PhD admission."],
+        ["How many marks do I need in my Master's for UGC NET?", "At least 55% for General / Unreserved / General-EWS, and at least 50% for OBC-NCL, SC, ST, PwD and third gender candidates, without rounding off."],
+        ["Is UGC NET Paper 1 the same for all subjects?", "Yes. Paper 1 is common to every subject, so its previous papers help every candidate."]
+      ],
+      "links": [
+        ["UGC NET December 2026: dates, fee and pattern", "/ugc-net-december-2026-notification.html"],
+        ["UGC NET mock test (full papers with the real timer)", "/ugc-net/mock-test.html"]
+      ],
+      "source": ["https://ugcnet.nta.nic.in", "NTA Information Bulletin, UGC-NET December 2026 (8 October 2026)"],
+      "more_src": [
+        ["https://www.careerindia.com/features/ugc-net-december-2026-eligibility-jrf-age-limits-and-document-guide-011-67003.html", "CareerIndia, 13 October 2026 (eligibility and JRF age)"],
+        ["https://www.karmasandhan.com/ugc-net-december-2026/", "Karmasandhan, 28 October 2026 (the three categories and the age relaxations)"]
+      ],
+      "src_note": "Eligibility, age, categories and pattern are as read from a copy of NTA's Information Bulletin (ugcnet.nta.nic.in itself could not be opened from here) and agree with the two summaries listed; the fee and application dates are as on our UGC NET December 2026 page. Check your own exam date and shift on your admit card.",
+      "site": "ugcnet.nta.nic.in",
+      "board": "NTA"
+    },
+    {
+      "exam": "ssc-gd",
+      "updated": "15 December 2026",
+      "name": "SSC GD Constable",
+      "title": "SSC GD Constable Syllabus & Exam Pattern 2026 (Topic Weightage from PYQs)",
+      "desc": "SSC GD Constable syllabus and exam pattern: 80 questions for 160 marks in 60 minutes with 0.25 negative, Class 10, age 18–23, pay Level 3, PET/PST, and topic weightage from {n} SSC GD 2025 shift papers.",
+      "h1": "SSC GD Constable syllabus and exam pattern, with topic weightage from previous papers",
+      "lede": "The SSC GD Constable computer-based exam has 80 questions for 160 marks in 60 minutes: General Intelligence & Reasoning, General Knowledge & General Awareness, Elementary Mathematics, and English or Hindi, 20 questions each, with 0.25 mark cut for each wrong answer. As of 15 December 2026 SSC has not issued the GD 2027 notice (its calendar listed it for 30 September 2026, with the exam in January–March 2027), so these are the rules of the GD 2026 notice of 1 December 2025 (25,487 posts).",
+      "pattern_head": ["Part · subject", "Questions · marks"],
+      "pattern": [
+        ["A · General Intelligence & Reasoning", "20 · 40"],
+        ["B · General Knowledge & General Awareness", "20 · 40"],
+        ["C · Elementary Mathematics", "20 · 40"],
+        ["D · English or Hindi", "20 · 40"],
+        ["Total (60 minutes)", "80 · 160"]
+      ],
+      "pattern_note": "Each right answer gets 2 marks and 0.25 mark is cut for each wrong answer. The paper is set in English, Hindi and 13 regional languages (Telugu included). Those who qualify take the Physical Efficiency Test and Physical Standard Test, then a detailed medical examination and document verification.",
+      "syllabus_intro": "SSC's notice names the four parts. In plain words, with the topics used to tag the papers on this site:",
+      "syllabus": [
+        ["General Intelligence & Reasoning", "Analogy and classification, series, coding-decoding, blood relations and directions, arrangements and puzzles, statements, mathematical operations and non-verbal (figure) questions."],
+        ["General Knowledge & General Awareness", "History and culture, Indian polity, geography, the Indian economy, general science, and current affairs and static GK (sports, awards, books and persons)."],
+        ["Elementary Mathematics", "Number system and simplification, HCF and LCM, percentage, profit, loss and discount, ratio, average, simple and compound interest, time and work, time, speed and distance, and mensuration."],
+        ["English or Hindi", "Basic language: vocabulary, idioms and one-word substitution, spelling, error spotting and sentence improvement, fill in the blanks, cloze test and comprehension. You answer Part D in either English or Hindi."]
+      ],
+      "syllabus_note": "The counts below are from the shift papers of SSC GD 2025 (4 to 25 February 2025), SSC's own question papers with SSC's answer key marked on the candidates' response sheets. Part D is counted from the English version.",
+      "eligibility": [
+        ["Education", "Class 10 (matriculation) pass from a recognised board."],
+        ["Age", "18 to 23 years on the cut-off date (1 January 2026 for GD 2026); 3 years more for OBC and 5 for SC and ST."],
+        ["Fee", "₹100; women, SC, ST and ex-servicemen pay nothing."],
+        ["Posts", "Constable (GD) in the BSF, CISF, CRPF, ITBP, SSB and SSF, Rifleman (GD) in the Assam Rifles, and Sepoy in the NCB."]
+      ],
+      "pay": "Pay Level 3: ₹21,700 – ₹69,100 a month (GD 2026 notice).",
+      "selection": ["Computer-based exam (160 marks, 0.25 mark cut for each wrong answer).", "Physical Efficiency Test (PET) and Physical Standard Test (PST), held by the CAPFs (for GD 2026 the CRPF was the nodal force).", "Detailed medical examination and document verification."],
+      "groups": [
+        {"label": "Computer Based Exam", "papers": ["g25d04s1", "g25d04s2", "g25d04s3", "g25d05s1", "g25d05s2", "g25d05s3", "g25d06s1", "g25d07s1", "g25d10s1", "g25d11s1", "g25d12s1", "g25d13s1", "g25d17s1", "g25d18s1", "g25d19s1", "g25d20s1", "g25d21s1", "g25d25s1", "g25d06s2", "g25d06s3", "g25d07s2", "g25d07s3", "g25d10s2", "g25d10s3", "g25d11s2", "g25d11s3", "g25d12s2", "g25d12s3", "g25d13s2", "g25d13s3", "g25d17s2", "g25d17s3", "g25d18s2", "g25d18s3", "g25d19s2", "g25d19s3", "g25d20s2", "g25d20s3", "g25d21s2", "g25d21s3", "g25d25s2", "g25d25s3"]}
+      ],
+      "auto_faq": [],
+      "faqs": [
+        ["What is the SSC GD exam pattern?", "80 questions for 160 marks in 60 minutes: Reasoning, General Knowledge & General Awareness, Elementary Mathematics, and English or Hindi, 20 questions (40 marks) each."],
+        ["Is there negative marking in SSC GD?", "Yes. 0.25 mark is cut for each wrong answer; each right answer gets 2 marks."],
+        ["Is the SSC GD 2027 notification out?", "Not as of 15 December 2026. SSC's calendar listed it for 30 September 2026, with the computer-based exam in January–March 2027 (tentative). Watch ssc.gov.in."],
+        ["What is the SSC GD age limit?", "18 to 23 years on the cut-off date (1 January 2026 for GD 2026), with 3 years more for OBC and 5 for SC and ST."],
+        ["Can I write the SSC GD exam in Telugu?", "Yes. The paper is set in English, Hindi and 13 regional languages, Telugu included."],
+        ["What is the SSC GD Constable salary?", "Pay Level 3: ₹21,700 – ₹69,100 a month."]
+      ],
+      "links": [
+        ["SSC GD Constable 2027 notification: status, GD 2026 result and PET/PST", "/ssc-gd-constable-2027-notification.html"],
+        ["SSC GD mock test (full papers with the real timer)", "/ssc-gd-constable/mock-test.html"]
+      ],
+      "source": ["https://ssc.gov.in", "SSC Constable (GD) 2026 notice (1 December 2025)"],
+      "more_src": [
+        ["https://www.pw.live/ssc/exams/ssc-gd-2027-notification", "Physics Wallah, 7 December 2026 (GD 2027 notice not yet out)"],
+        ["https://competition.careers360.com/articles/ssc-gd-constable-2027", "Careers360, November 2026 (GD 2027 notice to be announced; exam January–March 2027)"]
+      ],
+      "src_note": "The rules are as read from SSC's GD 2026 notice for our GD 2027 status page (November 2026); the plain-words syllabus follows the topics used to tag the papers on this site.",
+      "site": "ssc.gov.in",
+      "board": "SSC"
+    },
+    {
+      "exam": "bpsc-cce",
+      "updated": "15 December 2026",
+      "name": "BPSC CCE",
+      "title": "BPSC CCE Syllabus & Exam Pattern 2026 (Topic Weightage from PYQs)",
+      "desc": "BPSC 72nd CCE syllabus and exam pattern: Prelims of 150 questions in 2 hours with 1/3 negative (17 January 2027 in BPSC's calendar), Mains, interview, age limits, and topic weightage from {n} BPSC CCE Prelims papers.",
+      "h1": "BPSC 72nd CCE syllabus and exam pattern, with topic weightage from previous Prelims papers",
+      "lede": "The BPSC 72nd CCE Prelims is one General Studies paper of 150 objective questions for 150 marks in 2 hours, with a third of a mark cut for each wrong answer; it only screens candidates for the Mains. BPSC's exam calendar of 20 November 2026 puts it on 17 January 2027 (tentative), after two postponements (from 26 July and from 25 October 2026); the notification of 5 May 2026 has 1,186 posts.",
+      "pattern_head": ["Stage", "Paper", "Marks · time"],
+      "pattern": [
+        ["Prelims (objective)", "General Studies: 150 questions", "150 · 2 hours"],
+        ["Mains (written)", "General Hindi (qualifying: 30% needed)", "100 · 3 hours"],
+        ["Mains (written)", "General Studies Paper I", "300 · 3 hours"],
+        ["Mains (written)", "General Studies Paper II", "300 · 3 hours"],
+        ["Mains (written)", "Essay", "300 · 3 hours"],
+        ["Mains", "Optional subject (objective; must be passed, not counted in the merit)", "100"],
+        ["Interview", "Personality test", "120"]
+      ],
+      "pattern_note": "In the Prelims a third of a mark is cut for each wrong answer, and the Prelims marks are not added to the final merit. The merit list is made on General Studies Papers I and II and the Essay (900 marks) and the interview (120 marks).",
+      "syllabus_intro": "The Prelims paper covers general studies with a focus on Bihar. In plain words, with the subjects used to tag the papers on this site:",
+      "syllabus": [
+        ["Bihar", "The history and culture of Bihar, its geography and economy, and its polity, schemes and current affairs."],
+        ["History & national movement", "Ancient and medieval India, modern India and the national movement."],
+        ["Geography & environment", "Indian and world geography, and environment and ecology."],
+        ["Polity & economy", "The Constitution and the political system of India, and the Indian economy."],
+        ["Science & computers", "Everyday physics, chemistry and biology, and basic computers and technology."],
+        ["Current affairs", "National and international events, sports and awards."],
+        ["Mental ability", "Reasoning, mental ability, mathematics and data interpretation."]
+      ],
+      "syllabus_note": "The counts below are from BPSC's own booklets of the 68th to 71st CCE Prelims (2023–2025), with BPSC's final answer keys.",
+      "eligibility": [
+        ["Education", "A bachelor's degree from a recognised university by the last date of application; a few posts (such as CDPO and Financial Administrative Officer) need particular subjects."],
+        ["Age (on 1 August 2026)", "Up to 37 years for unreserved men; 40 for unreserved women and for BC and EBC men and women; 42 for SC and ST men and women. The minimum is 20 to 22 years, depending on the post."],
+        ["Fee", "₹100 for every candidate, of any category."],
+        ["Applications", "7 to 31 May 2026, online (closed)."]
+      ],
+      "selection": ["Prelims (150 marks): a screening test, not counted in the final merit.", "Mains: General Hindi and the optional paper must be passed; General Studies Papers I and II and the Essay (900 marks) count for the merit.", "Interview (120 marks). The final merit is made on the Mains and interview marks, with the rules of reservation."],
+      "groups": [
+        {"label": "Prelims General Studies", "papers": ["c71", "c70", "c69", "c68"]}
+      ],
+      "faqs": [
+        ["When is the BPSC 72nd Prelims exam?", "17 January 2027, as per BPSC's exam calendar of 20 November 2026 (tentative). It was earlier set for 26 July and then 25 October 2026, and postponed both times, so check bpsc.bihar.gov.in and your admit card."],
+        ["What is the BPSC Prelims exam pattern?", "One General Studies paper of 150 objective questions for 150 marks in 2 hours. A third of a mark is cut for each wrong answer."],
+        ["Do BPSC Prelims marks count in the final merit?", "No. The Prelims only screens candidates for the Mains; the final merit is made on the Mains papers counted for merit and the interview."],
+        ["What is the age limit for BPSC 72nd CCE?", "On 1 August 2026: up to 37 years for unreserved men, 40 for unreserved women and BC/EBC candidates, and 42 for SC and ST candidates."],
+        ["How many posts are in BPSC 72nd CCE?", "1,186, as in the notification of 5 May 2026 and its corrigendum of 6 May 2026."]
+      ],
+      "links": [
+        ["BPSC CCE mock test (full papers with the real timer)", "/bpsc-cce/mock-test.html"],
+        ["All BPSC previous question papers", "/bpsc-pyqs.html"]
+      ],
+      "source": ["https://bpsc.bihar.gov.in", "BPSC 72nd Combined Competitive Examination notification (5 May 2026) and BPSC's exam calendar (20 November 2026)"],
+      "more_src": [
+        ["https://www.freejobalert.com/articles/bpsc-72nd-cce-notification-2026-3047824", "FreeJobAlert, 5 May 2026 (posts, age, fee, pattern)"],
+        ["https://news.careers360.com/bpsc-72nd-cce-prelims-2026-registration-starts-for-1186-posts-eligibility-age-limit-selection-process-pattern-vacancy-details", "Careers360, 7 May 2026 (posts, age, Mains)"],
+        ["https://www.careerindia.com/news/bpsc-exam-calendar-2027-released-72nd-cce-prelims-on-january-17-068953.html", "CareerIndia, 21 November 2026 (Prelims on 17 January 2027)"],
+        ["https://www.drishtiias.com/blog/bpsc-exam-calendar-2027-72nd-bpsc-prelims-date", "Drishti IAS, 21 November 2026 (BPSC calendar of 20 November)"]
+      ],
+      "src_note": "BPSC's own PDFs could not be opened from here, so the posts, age, fee and pattern are as given by FreeJobAlert and Careers360, which agree (some summaries describe the Mains essay and optional papers differently; we follow these two), and the Prelims date is from BPSC's calendar as reported by CareerIndia and Drishti IAS.",
+      "site": "bpsc.bihar.gov.in",
+      "board": "BPSC"
+    },
+    {
+      "exam": "rajasthan-cet",
+      "updated": "15 December 2026",
+      "name": "Rajasthan CET",
+      "title": "Rajasthan CET Syllabus & Exam Pattern 2026 (Topic Weightage from PYQs)",
+      "desc": "Rajasthan CET Graduation Level 2026 syllabus and exam pattern: 150 questions for 300 marks in 3 hours, 1/3 negative and the option E rule, 40% to qualify, age 18–40, fee, and topic weightage from {n} RSSB CET papers.",
+      "h1": "Rajasthan CET Graduation Level syllabus and exam pattern 2026, with topic weightage from previous papers",
+      "lede": "Rajasthan CET (Graduation Level) is one OMR paper of 150 questions for 300 marks in 3 hours, with a third of the marks cut for each wrong answer; every question has a fifth option, E, to darken if you leave it. You need 40% to qualify (SC and ST get up to 5% relaxation), and the score lets you apply for the main exams of posts such as Patwari, Junior Accountant and Village Development Officer for 3 years (RSSB Advertisement No. 09/2026; applications closed on 2 August 2026).",
+      "pattern_head": ["Paper", "Questions · marks", "Time"],
+      "pattern": [
+        ["Common Eligibility Test (Graduation Level): objective, on an OMR sheet, in Hindi and English", "150 · 300", "3 hours"]
+      ],
+      "pattern_note": "Every question carries the same marks (2), and a third of them is cut for each wrong answer. If you leave a question, darken option E. A question with no circle darkened also loses a third of its marks, and a candidate who leaves more than 10% of the questions with no circle darkened is disqualified.",
+      "syllabus_intro": "RSSB's advertisement lists the subjects below. In plain words, with the subjects used to tag the papers on this site:",
+      "syllabus": [
+        ["Rajasthan", "The history, art, culture, literature and traditions of Rajasthan; its geography, economy and polity."],
+        ["India", "The history, geography, polity and economy of India."],
+        ["Science & computers", "General science and technology, public health, and basic computer knowledge."],
+        ["Reasoning & mathematics", "Logical reasoning, mental ability and basic mathematics."],
+        ["Languages", "General Hindi and General English."],
+        ["Current affairs", "Current events and civic duty."]
+      ],
+      "syllabus_note": "The counts below are from all eight shifts of the CET Graduation Level 2024 and 2022, RSSB's own master papers with its final answer keys.",
+      "eligibility": [
+        ["Education", "A graduation degree or equivalent. Final-year students may apply, but must hold the degree as the service rules require before the final selection."],
+        ["Age", "18 to 40 years on 1 January 2027, with 5 years more for general women and for SC, ST, OBC, MBC and EWS men of Rajasthan, 10 years more for SC, ST, OBC, MBC and EWS women of Rajasthan, and more for persons with disabilities."],
+        ["Fee (one-time registration)", "₹600 for general and creamy-layer OBC/MBC candidates; ₹400 for non-creamy-layer OBC/MBC, EWS, SC and ST candidates of Rajasthan and for persons with disabilities. Those who have already paid the one-time fee need not pay again."],
+        ["Applications", "4 July to 2 August 2026, on the SSO portal (closed)."]
+      ],
+      "selection": ["The CET is a qualifying test: you need at least 40% (SC and ST get up to 5% relaxation) to apply for the main recruitment exams that use it.", "The score is valid for 3 years from the result.", "Posts that use the Graduation Level score include Patwari, Junior Accountant, Tehsil Revenue Accountant, Village Development Officer (Gram Vikas Adhikari), Supervisor (Women Empowerment and ICDS), Sub-Jailor, Hostel Superintendent Grade-II and Platoon Commander (Home Guard). Each main exam has its own notification with the vacancies.", "Check the exam date in RSSB's latest schedule on rssb.rajasthan.gov.in and on your admit card."],
+      "groups": [
+        {"label": "Graduation Level", "papers": ["r24a", "r24b", "r24c", "r24d", "r22a", "r22b", "r22c", "r22d"]}
+      ],
+      "faqs": [
+        ["What is the Rajasthan CET Graduation Level exam pattern?", "One OMR paper of 150 objective questions for 300 marks in 3 hours, in Hindi and English, with a third of the marks cut for each wrong answer."],
+        ["What is the option E rule in Rajasthan CET?", "Every question has a fifth option, E, for a question you leave. Darken E for it. A question with no circle darkened loses a third of its marks, and leaving more than 10% of the questions with no circle darkened disqualifies you."],
+        ["What are the qualifying marks for Rajasthan CET?", "At least 40%, with up to 5% relaxation for SC and ST candidates. Only those who qualify can apply for the main exams that use the CET."],
+        ["How long is the Rajasthan CET score valid?", "3 years from the date of the result."],
+        ["What is the age limit for Rajasthan CET Graduation Level 2026?", "18 to 40 years on 1 January 2027, with relaxation for women, reserved categories of Rajasthan and persons with disabilities."]
+      ],
+      "links": [
+        ["Rajasthan CET mock test (full papers with the real timer)", "/rajasthan-cet/mock-test.html"],
+        ["All RSSB previous question papers", "/rssb-pyqs.html"]
+      ],
+      "source": ["https://rssb.rajasthan.gov.in/storage/advertisement_item/1782966142.pdf", "RSSB Advertisement No. 09/2026, Common Eligibility Test (Graduation Level) 2026 (1 July 2026)"],
+      "more_src": [
+        ["https://www.karmasandhan.com/rajasthan-rssb-cet-graduation-level-2026/", "Karmasandhan, 2 July 2026"],
+        ["https://www.freejobalert.com/articles/rajasthan-rssb-cet-graduation-level-2026-notification-out-apply-online-3056276", "FreeJobAlert, 2 July 2026"]
+      ],
+      "src_note": "RSSB's PDF could not be opened from here, so the facts are as given by Karmasandhan and FreeJobAlert, which agree; the plain-words syllabus follows the subjects used to tag the papers on this site.",
+      "site": "rssb.rajasthan.gov.in",
+      "board": "RSSB"
     }
   ]
 }

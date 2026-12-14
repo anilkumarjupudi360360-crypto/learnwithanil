@@ -81,25 +81,31 @@ def _weight_html(B, conf, label, W):
     if not W['total']: return ''
     base = '/' + (conf['dir'] + '/' if conf.get('dir') else '')
     subjd = {s[0]: s for s in conf['subjects']}
-    head = ''.join(f'<th class="n" title="{esc(p["title"])}">{esc(p["short"])}</th>' for p in W['papers'])
-    many = len(W['papers']) > 1
+    cols = [(p['short'], p['title'], [p['id']]) for p in W['papers']]
+    if len(cols) > 8:   # 15 Dec 2026 (SSC GD: 42 shifts; UGC NET Paper 1: 12): one column per year instead of per paper, none if all are from one year
+        ys = sorted({p['year'] for p in W['papers']}, reverse=True)
+        cols = [(str(y), f'{sum(1 for p in W["papers"] if p["year"] == y)} papers of {y}', [p['id'] for p in W['papers'] if p['year'] == y]) for y in ys]
+        if len(cols) == 1: cols = []
+    head = ''.join(f'<th class="n" title="{esc(t)}">{esc(c)}</th>' for c, t, _ in cols)
+    many = len(cols) > 1
+    multi = len(W['papers']) > 1   # the topics table's "Asked in N of M papers" column
     body = ''
     mx = max(n for _, n in W['rows'])
     for s, n in W['rows']:
         link = f'<a href="{base}subjects/{conf["slugp"]}-{s[2]}-pyqs.html">{esc(s[1])}</a>'
-        cells = ''.join(f'<td class="n">{W["per"][p["id"]].get(s[0], 0)}</td>' for p in W['papers']) if many else ''
+        cells = ''.join(f'<td class="n">{sum(W["per"][i].get(s[0], 0) for i in ids)}</td>' for _, _, ids in cols) if many else ''
         bar = f'<span class="gd-bar" style="width:{max(4, round(60 * n / mx))}px" aria-hidden="true"></span>'
         body += f'<tr><th scope="row">{link}</th>{cells}<td class="n">{n}</td><td class="n">{bar}{_pct(n, W["total"])}</td></tr>'
-    foot = ''.join(f'<td class="n"><b>{sum(W["per"][p["id"]].values())}</b></td>' for p in W['papers']) if many else ''
+    foot = ''.join(f'<td class="n"><b>{sum(sum(W["per"][i].values()) for i in ids)}</b></td>' for _, _, ids in cols) if many else ''
     table = (f'<div class="gd-w"><table class="facts"><tr><th>Subject</th>{head if many else ""}<th class="n">{"Total" if many else "Questions"}</th><th class="n">Share</th></tr>'
              f'{body}<tr><th scope="row">All subjects</th>{foot}<td class="n"><b>{W["total"]}</b></td><td class="n">100%</td></tr></table></div>')
     trows = ''
     for (s, t), n in W['topics']:
         np_ = len(W['tpapers'][(s, t)])
         trows += (f'<tr><td>{esc(t)}</td><td>{esc(subjd[s][1]) if s in subjd else esc(s)}</td><td class="n">{n}</td><td class="n">{_pct(n, W["total"])}</td>'
-                  + (f'<td class="n">{np_} of {len(W["papers"])}</td>' if many else '') + '</tr>')
+                  + (f'<td class="n">{np_} of {len(W["papers"])}</td>' if multi else '') + '</tr>')
     ttable = (f'<div class="gd-w"><table class="facts"><tr><th>Topic</th><th>Subject</th><th class="n">Questions</th><th class="n">Share</th>'
-              + ('<th class="n">Asked in</th>' if many else '') + f'</tr>{trows}</table></div>')
+              + ('<th class="n">Asked in</th>' if multi else '') + f'</tr>{trows}</table></div>')
     return (f'<h3>{esc(label)}: questions per subject</h3>{table}'
             f'<h3>{esc(label)}: the 10 most-asked topics</h3>{ttable}')
 
