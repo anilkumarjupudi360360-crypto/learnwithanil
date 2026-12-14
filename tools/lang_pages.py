@@ -10,7 +10,8 @@ in the student's language answers those questions directly. Each page listed in 
   - an FAQ in Telugu (FAQPage data) answered from the counts;
   - hreflang both ways with the English /<exam>/pyqs.html (pyq_page adds the same links there), llms.txt lines, sitemap.
 A new page is a new entry in the JSON file. Since 14 Dec 2026 (W6 batch 5) the sentences are in WORDS, one set per language: Telugu ('te') and
-Kannada ('kn', /kn/<exam>/pyqs.html for the Karnataka exams); Hindi can follow with its own set.
+Kannada ('kn', /kn/<exam>/pyqs.html for the Karnataka exams); since 15 Dec 2026 (W6 batch 7) Hindi ('hi', /hi/<exam>/pyqs.html for UPSC and the
+Hindi-belt exams; subject names from the exam's subj_te, which holds the Hindi names there). Hindi guides would need GW['hi'] first.
 """
 import json
 import os
@@ -22,7 +23,8 @@ PER_PAPER = 3        # at most this many from one paper, so the sample spans pap
 MONTHS_TE = ['జనవరి', 'ఫిబ్రవరి', 'మార్చి', 'ఏప్రిల్', 'మే', 'జూన్', 'జూలై', 'ఆగస్టు', 'సెప్టెంబర్', 'అక్టోబర్', 'నవంబర్', 'డిసెంబర్']
 MONTHS_EN = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']
 MONTHS_KN = ['ಜನವರಿ', 'ಫೆಬ್ರವರಿ', 'ಮಾರ್ಚ್', 'ಏಪ್ರಿಲ್', 'ಮೇ', 'ಜೂನ್', 'ಜುಲೈ', 'ಆಗಸ್ಟ್', 'ಸೆಪ್ಟೆಂಬರ್', 'ಅಕ್ಟೋಬರ್', 'ನವೆಂಬರ್', 'ಡಿಸೆಂಬರ್']
-SCRIPT = {'te': r'[ఀ-౿]', 'kn': r'[ಀ-೿]'}
+MONTHS_HI = ['जनवरी', 'फ़रवरी', 'मार्च', 'अप्रैल', 'मई', 'जून', 'जुलाई', 'अगस्त', 'सितंबर', 'अक्टूबर', 'नवंबर', 'दिसंबर']
+SCRIPT = {'te': r'[ఀ-౿]', 'kn': r'[ಀ-೿]', 'hi': r'[ऀ-ॿ]'}
 # The sentences of the PYQs page in each language (W6, 14 Dec 2026: Telugu first, then Kannada for the Karnataka exams). Numbers come in already formatted.
 WORDS = {
   'te': dict(
@@ -83,6 +85,36 @@ WORDS = {
     faq_free_q='{name} ಹಳೆಯ ಪ್ರಶ್ನೆಪತ್ರಿಕೆಗಳು ಉಚಿತವೇ?',
     faq_top_q='{name} ಪೇಪರ್‌ಗಳಲ್ಲಿ ಯಾವ ವಿಷಯದಿಂದ ಹೆಚ್ಚು ಪ್ರಶ್ನೆಗಳು ಬಂದಿವೆ?', faq_top_a='{s}: ಒಟ್ಟು {Q} ಪ್ರಶ್ನೆಗಳಲ್ಲಿ {c} ({pct}), Learn with Anil ನಲ್ಲಿರುವ {n} ಪೇಪರ್‌ಗಳಲ್ಲಿ.',
     faq_h='ವಿದ್ಯಾರ್ಥಿಗಳು ಕೇಳುವ ಪ್ರಶ್ನೆಗಳು', crumb='ಕನ್ನಡ PYQs', eyebrow='ಕನ್ನಡ · ಅಪ್‌ಡೇಟ್ {upd}'),
+  # Hindi (W6 batch 7, 15 Dec 2026): /hi/<exam>/pyqs.html for UPSC and the Hindi-belt exams. paper_kw_l2 ends the Hindi paper name in one of two ways.
+  'hi': dict(
+    lang_name='Hindi', native='हिंदी', in_='हिंदी में:', months=MONTHS_HI, suffix=(' प्रश्न पत्र, उत्तर कुंजी सहित', ' प्रश्न पत्र, उत्तर सहित'), upd='अपडेट',
+    lede='Learn with Anil पर {name} के {n} आधिकारिक पिछले प्रश्न पत्र हैं ({span}, कुल {Q} प्रश्न), {board} की आधिकारिक उत्तर कुंजी के अनुसार सही उत्तरों के साथ; '
+         'इनमें से {k} प्रश्न {board} द्वारा दिए गए आधिकारिक हिंदी पाठ में हैं। ',
+    free_part=('हर प्रश्न और उसका आधिकारिक उत्तर पेपर पेजों पर मुफ़्त पढ़ सकते हैं; कुछ पेपर ऑनलाइन टेस्ट के रूप में भी मुफ़्त दे सकते हैं। '
+               'बाकी पेपरों को टेस्ट के रूप में देना, सभी व्याख्याएँ और मॉक टेस्ट ₹{price} के ऑल-इन-वन पास के साथ।'),
+    free_all=('हर पेपर को ऑनलाइन क्विज़ और समयबद्ध टेस्ट के रूप में मुफ़्त दे सकते हैं; हर प्रश्न और उसका आधिकारिक उत्तर पेपर पेजों पर मुफ़्त है। '
+              'व्याख्याएँ और मॉक टेस्ट ₹{price} के ऑल-इन-वन पास के साथ।'),
+    free_none=('हर प्रश्न और उसका आधिकारिक उत्तर पेपर पेजों पर मुफ़्त पढ़ सकते हैं (हर पेपर की पहली कुछ व्याख्याएँ भी)। '
+               'पेपरों को क्विज़ और समयबद्ध टेस्ट के रूप में देना, सभी व्याख्याएँ और मॉक टेस्ट ₹{price} के ऑल-इन-वन पास के साथ।'),
+    by='लेखक: <a href="/about.html">जुपुडी अनिल कुमार</a>, Learn with Anil · अपडेट: {upd} · प्रश्न और उत्तर {board} के आधिकारिक प्रश्न पत्रों और उत्तर कुंजियों से। ',
+    all_h='{name} के सभी {n} पिछले प्रश्न पत्र उत्तर सहित',
+    all_p='पेपर पर क्लिक करें, हर प्रश्न अपने आधिकारिक उत्तर के साथ दिखेगा। जिन पेपरों में हिंदी और अंग्रेज़ी दोनों हैं, उनमें पेज के ऊपर "हिंदी" चुनें तो प्रश्न हिंदी में दिखेंगे।',
+    th=('वर्ष', 'पेपर', 'परीक्षा तिथि', 'प्रश्न'),
+    subj_h='विषयवार प्रश्न',
+    subj_p='इन {n} पेपरों में किस विषय से कितने प्रश्न आए (Learn with Anil के विषय टैग के अनुसार)। विषय पर क्लिक करें, उस विषय के सभी पिछले प्रश्न एक ही जगह।',
+    sth=('विषय', 'प्रश्न', 'प्रतिशत', 'कुल'),
+    q_ref='{paper}, प्रश्न {n}',
+    latest_h='हाल के पेपरों से कुछ प्रश्न, आधिकारिक उत्तरों के साथ',
+    latest_p='{m} प्रश्न {board} के आधिकारिक हिंदी पाठ में; सही उत्तर (✓) {board} की उत्तर कुंजी के अनुसार। व्याख्याएँ ऐप में, ₹{price} के ऑल-इन-वन पास के साथ।',
+    mock='{seo} मॉक टेस्ट', more_h='और देखें',
+    faq_n_q='{name} के कितने पिछले प्रश्न पत्र हैं?', faq_n_a='Learn with Anil पर {n} आधिकारिक पेपर हैं{yrs}, कुल {Q} प्रश्न।',
+    yrs2=' ({a} से {b} तक)', yrs1=' ({a})',
+    faq_off_q='क्या {name} के पिछले पेपरों के उत्तर आधिकारिक हैं?', faq_off_a='हाँ। सही उत्तर {board} द्वारा जारी आधिकारिक उत्तर कुंजी के अनुसार दिए गए हैं।',
+    faq_lang_q='क्या {name} के प्रश्न हिंदी में हैं?',
+    faq_lang_a='हाँ। कुल {Q} प्रश्नों में से {k} प्रश्न {board} द्वारा दिए गए आधिकारिक हिंदी पाठ में हैं; जिन पेपरों में हिंदी और अंग्रेज़ी दोनों हैं, उनमें पेज के ऊपर "हिंदी" चुनें तो वे हिंदी में दिखेंगे।',
+    faq_free_q='क्या {name} के पिछले प्रश्न पत्र मुफ़्त हैं?',
+    faq_top_q='{name} के पेपरों में किस विषय से सबसे ज़्यादा प्रश्न आए?', faq_top_a='{s}: कुल {Q} प्रश्नों में से {c} ({pct}), Learn with Anil के {n} पेपरों में।',
+    faq_h='छात्रों के सवाल', crumb='हिंदी PYQs', eyebrow='हिंदी · अपडेट {upd}'),
 }
 CSS = ('<style>.lp-by{font-size:15px;color:var(--muted,#55627C);margin:0 0 12px}.lp-w{overflow-x:auto;margin:8px 0 14px}'
        '.lp-w td.n,.lp-w th.n{text-align:right;white-space:nowrap}.lp-en{display:block;font-size:13px;color:var(--muted,#55627C)}'
@@ -177,8 +209,13 @@ def guide_en_note(B, conf):
 
 
 def te_paper(B, conf, p, lang='te'):
+    if lang == 'hi' and p.get('hi_paper'):   # Hindi: the paper's own name (the exam's name is in the heading; some names already hold the year)
+        y = str(p['year'])
+        return date_te(p['hi_paper'] if y in p['hi_paper'] else f'{p["hi_paper"]} {y}', 'hi')   # RRB / SSC names carry English months
     s = B.paper_kw_l2(conf, p) or ''
-    s = s.replace(WORDS[lang]['suffix'], '').strip()
+    suf = WORDS[lang]['suffix']
+    for x in ((suf,) if isinstance(suf, str) else suf): s = s.replace(x, '')   # Hindi has two endings (with the official key / with answers)
+    s = s.strip()
     return s or p['title']
 
 
@@ -226,7 +263,8 @@ def page(B, conf, papers, questions, E):
     n, Q, span = len(papers), len(questions), _span(papers)
     k = sum(1 for q in questions if _has(lang, q.get('qt')))
     upd = date_te(E['updated'], lang)
-    lede = w['lede'].format(name=name, n=n, span=span, Q=f'{Q:,}', board=board, k=f'{k:,}') + free_te(free, part, price, lang)
+    kn_ = E.get('key_note', '')   # e.g. UPSC Prelims 2026: answers from the provisional key (as on the English page)
+    lede = w['lede'].format(name=name, n=n, span=span, Q=f'{Q:,}', board=board, k=f'{k:,}') + (kn_ + ' ' if kn_ else '') + free_te(free, part, price, lang)
     body = [CSS, '<p class="lp-by">' + w['by'].format(upd=esc(upd), board=esc(board)) +
                  f'<a href="/{en_rel(conf)}" hreflang="en" lang="en">Read this page in English</a></p>']
     # 1. every paper
@@ -274,7 +312,7 @@ def page(B, conf, papers, questions, E):
     ys = sorted({p['year'] for p in papers})
     yrs = w['yrs2'].format(a=ys[0], b=ys[-1]) if len(ys) > 1 else w['yrs1'].format(a=ys[0])
     faqs = [(w['faq_n_q'].format(name=name), w['faq_n_a'].format(n=n, yrs=yrs, Q=f'{Q:,}')),
-            (w['faq_off_q'].format(name=name), w['faq_off_a'].format(board=board)),
+            (w['faq_off_q'].format(name=name), w['faq_off_a'].format(board=board) + (' ' + kn_ if kn_ else '')),
             (w['faq_lang_q'].format(name=name), w['faq_lang_a'].format(Q=f'{Q:,}', k=f'{k:,}', board=board)),
             (w['faq_free_q'].format(name=name), free_te(free, part, price, lang))]
     if top: faqs.append((w['faq_top_q'].format(name=name), w['faq_top_a'].format(s=top[0], Q=f'{Q:,}', c=top[1], pct=f'{100.0 * top[1] / Q:.1f}%', n=n)))

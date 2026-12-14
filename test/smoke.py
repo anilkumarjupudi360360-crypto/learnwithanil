@@ -974,8 +974,10 @@ async def main():
             lh_ = open(lp_, encoding='utf-8').read()
             if f'<html lang="{e_["lang"]}">' not in lh_: errors.append(f'{lrel}: html lang not set')
             if 'href="/"' not in lh_: errors.append(f'{lrel}: no home link')
-            if 'href="/about.html"' not in lh_ or {'te': 'అప్‌డేట్', 'kn': 'ಅಪ್‌ಡೇಟ್'}[e_['lang']] not in lh_: errors.append(f'{lrel}: byline or date missing')   # Kannada pages since W6 batch 5 (14 Dec 2026)
+            if 'href="/about.html"' not in lh_ or {'te': 'అప్‌డేట్', 'kn': 'ಅಪ್‌ಡೇಟ್', 'hi': 'अपडेट'}[e_['lang']] not in lh_: errors.append(f'{lrel}: byline or date missing')   # Kannada pages since W6 batch 5 (14 Dec 2026), Hindi since W6 batch 7 (15 Dec)
             if e_['lang'] == 'kn' and ('ಹಳೆಯ ಪ್ರಶ್ನೆಪತ್ರಿಕೆ' not in lh_ or 'తెలుగు' in lh_): errors.append(f'{lrel}: Kannada page has no Kannada heading, or Telugu text')
+            if e_['lang'] == 'hi' and ('पिछले प्रश्न पत्र उत्तर सहित' not in lh_ or 'विषयवार प्रश्न' not in lh_ or 'जुपुडी अनिल कुमार' not in lh_
+                                       or re.search(r'[\u0C00-\u0CFF]', re.sub(r'<script.*?</script>|<style.*?</style>', '', lh_, flags=re.S))): errors.append(f'{lrel}: Hindi page has no Hindi heading or byline, or Telugu / Kannada text')   # the shared app script has Telugu words
             if 'id="all-papers"' not in lh_ or '"FAQPage"' not in lh_ or '✓' not in lh_: errors.append(f'{lrel}: papers table, answers or FAQ data missing')
             if f'hreflang="en" href="https://learnwithanil.in/{pb_}/pyqs.html"' not in lh_: errors.append(f'{lrel}: no hreflang to the English page')
             if f'/{lrel}</loc>' not in smx: errors.append(f'{lrel} not in sitemap')
@@ -985,6 +987,8 @@ async def main():
             if f'href="/{lrel}"' not in open(os.path.join(SITE, pb_, 'index.html') if e_['exam'] != 'appsc-group-2' else os.path.join(SITE, 'appsc-group-2', 'index.html'), encoding='utf-8').read(): errors.append(f'{lrel}: not linked from the exam home')
         if any(x_['lang'] == 'kn' for x_ in json.load(open(os.path.join(ROOT, 'src', 'lang-pages.json'), encoding='utf-8'))['pages']) and '## Previous year question papers and exam guides in Kannada (ಕನ್ನಡ)' not in _llms:
             errors.append('llms.txt: no Kannada section')
+        if any(x_['lang'] == 'hi' for x_ in json.load(open(os.path.join(ROOT, 'src', 'lang-pages.json'), encoding='utf-8'))['pages']) and '## Previous year question papers and exam guides in Hindi (हिंदी)' not in _llms:
+            errors.append('llms.txt: no Hindi section')   # W6 batch 7 (15 Dec 2026)
         # W6 batch 3 (14 Dec 2026): Telugu exam guides /te/<exam>/syllabus-exam-pattern.html ('guides' in src/lang-pages.json), hreflang both ways with the English guide
         for e_ in json.load(open(os.path.join(ROOT, 'src', 'lang-pages.json'), encoding='utf-8')).get('guides', []):
             grel_ = f'{e_["exam"]}/syllabus-exam-pattern.html'
