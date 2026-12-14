@@ -1630,6 +1630,120 @@
       "src_note": "The dates are from UPSC's Calendar 2027; the eligibility, attempts, fee and pattern are the CSE 2026 rules as recorded on our CSE 2027 notification page, and the 2027 notification will confirm them. The syllabus is UPSC's own wording, shortened.",
       "site": "upsc.gov.in",
       "board": "UPSC"
+    },
+    {
+      "exam": "ssc-chsl",
+      "updated": "14 December 2026",
+      "name": "SSC CHSL",
+      "title": "SSC CHSL Syllabus & Exam Pattern 2026 (Topic Weightage from PYQs)",
+      "desc": "SSC CHSL 2026 (10+2) syllabus and exam pattern: Tier-I of 100 questions for 200 marks in 60 minutes with a 15-minute timer per section and 0.5 negative, Tier-II, age 18–27, fee, pay Levels 2–5, and topic weightage from {n} SSC CHSL papers.",
+      "h1": "SSC CHSL syllabus and exam pattern 2026, with topic weightage from previous papers",
+      "lede": "SSC CHSL 2026 Tier-I is one computer-based test of 100 questions for 200 marks in 60 minutes: English, General Intelligence, Quantitative Aptitude and General Awareness, 25 questions each, with its own 15-minute timer for every section (new in 2026) and half a mark cut for each wrong answer. Tier-I only screens; Tier-II decides the merit list (SSC CHSL 2026 notice of 7 September 2026: 2,536 tentative LDC/JSA and DEO vacancies; Tier-I from 30 November to 31 December 2026).",
+      "pattern_head": ["Section (Tier-I)", "Questions · marks", "Time"],
+      "pattern": [
+        ["English Language (Basic Knowledge)", "25 · 50", "15 minutes"],
+        ["General Intelligence", "25 · 50", "15 minutes"],
+        ["Quantitative Aptitude (Basic Arithmetic Skill)", "25 · 50", "15 minutes"],
+        ["General Awareness", "25 · 50", "15 minutes"],
+        ["Total", "100 · 200", "60 minutes"]
+      ],
+      "pattern_note": "Half a mark (0.5) is cut for each wrong answer. Each section has its own 15-minute timer, so time cannot be moved between sections. Tier-II: Session I has Mathematics, Reasoning, English, General Awareness and Computer Knowledge, with 1 mark cut for each wrong answer; Session II is the skill or typing test.",
+      "syllabus_intro": "SSC's notice names the Tier-I sections. In plain words, with the topics used to tag the papers on this site:",
+      "syllabus": [
+        ["English Language", "Vocabulary, idioms and one-word substitution, spelling, error spotting and sentence improvement, fill in the blanks and cloze test, voice and narration, and reading comprehension."],
+        ["General Intelligence", "Analogy and classification, series, coding-decoding, blood relations and directions, arrangements and puzzles, syllogism, and non-verbal reasoning."],
+        ["Quantitative Aptitude", "Number system, percentage, profit and interest, ratio and average, time, work, speed and distance, algebra, geometry, mensuration, trigonometry and data interpretation."],
+        ["General Awareness", "History and culture, polity, geography, economy, general science and current affairs."]
+      ],
+      "syllabus_note": "The counts below are from four SSC CHSL 2025 Tier-I shift papers (13, 14, 18 and 25 November 2025), SSC's own question papers with SSC's answer key marked on the candidates' response sheets.",
+      "eligibility": [
+        ["Education", "Class 12 (10+2) or equivalent; DEO Grade 'A' needs Class 12 Science with Mathematics."],
+        ["Age", "18 to 27 years on 1 August 2026, with relaxation for SC, ST, OBC, persons with disabilities and ex-servicemen as per the rules."],
+        ["Fee", "₹100; no fee for women, SC, ST, persons with disabilities and ex-servicemen."],
+        ["Applications", "7 September to 7 October 2026 (closed); correction window 14–16 October 2026."]
+      ],
+      "pay_head": ["Post", "Pay level"],
+      "pay_table": [
+        ["Lower Divisional Clerk (LDC) / Junior Secretariat Assistant (JSA)", "Level 2 (₹19,900 – 63,200)"],
+        ["Data Entry Operator (DEO)", "Level 4 (₹25,500 – 81,100) and Level 5 (₹29,200 – 92,300)"],
+        ["Data Entry Operator Grade 'A'", "Level 4 (₹25,500 – 81,100)"]
+      ],
+      "selection": ["Tier-I (computer-based, 200 marks): a screening test; 30 November to 31 December 2026, your date and shift are on your admit card.", "Tier-II Session I (Mathematics, Reasoning, English, General Awareness and Computer Knowledge; 1 mark cut for each wrong answer) decides the merit list.", "Tier-II Session II: the skill test (DEO) or typing test (LDC/JSA), qualifying.", "Posts are given by merit, preference and the reservation rules; the 2,536 vacancies are tentative."],
+      "groups": [
+        {"label": "Tier-I", "papers": ["n25s3", "n18s1", "n14s3", "n13s2"]}
+      ],
+      "auto_faq": [],
+      "faqs": [
+        ["What is the SSC CHSL 2026 Tier-1 exam pattern?", "100 questions for 200 marks in 60 minutes: English, General Intelligence, Quantitative Aptitude and General Awareness, 25 questions each, with a 15-minute timer for each section and 0.5 mark cut for each wrong answer."],
+        ["Is there a sectional time limit in SSC CHSL 2026?", "Yes. From this cycle each of the four Tier-I sections has its own 15-minute timer, so time cannot be moved between sections."],
+        ["Do SSC CHSL Tier-1 marks count in the final merit?", "No. Tier-I is a screening test; the merit list is made on Tier-II Session I, and the skill or typing test is qualifying."],
+        ["What is the age limit for SSC CHSL 2026?", "18 to 27 years on 1 August 2026, with the usual relaxation for reserved categories."],
+        ["What is the SSC CHSL salary?", "LDC/JSA: Level 2 (₹19,900 – 63,200). DEO: Level 4 (₹25,500 – 81,100) or Level 5 (₹29,200 – 92,300). DEO Grade 'A': Level 4."]
+      ],
+      "links": [
+        ["SSC CHSL 2026: dates, posts, eligibility and pattern", "/ssc-chsl-2026-notification.html"],
+        ["SSC CHSL mock test (full papers with the real timer)", "/ssc-chsl/mock-test.html"]
+      ],
+      "source": ["https://ssc.gov.in", "SSC CHSL 2026 notice (7 September 2026) and the Tier-I schedule"],
+      "src_note": "The facts are as read from SSC's notice for our CHSL 2026 page (16 November 2026); the plain-words syllabus follows the topics used to tag the papers on this site.",
+      "site": "ssc.gov.in",
+      "board": "SSC"
+    },
+    {
+      "exam": "ssc-cgl",
+      "updated": "14 December 2026",
+      "name": "SSC CGL",
+      "title": "SSC CGL Syllabus & Exam Pattern 2026 (Topic Weightage from PYQs)",
+      "desc": "SSC CGL 2026 syllabus and exam pattern: Tier-I of 100 questions for 200 marks in 60 minutes (qualifying, 0.5 negative), Tier-II Paper I with 3 marks a question and 1 negative, Papers II and III, age limits by post, fee, and topic weightage from {n} SSC CGL papers.",
+      "h1": "SSC CGL syllabus and exam pattern 2026, with topic weightage from previous papers",
+      "lede": "SSC CGL Tier-I is a qualifying computer-based test of 100 questions for 200 marks in 60 minutes: Reasoning, General Awareness, Quantitative Aptitude and English, 25 each, with half a mark cut for each wrong answer. The merit is on Tier-II, whose Paper I (for all posts) has Mathematics 30 and Reasoning 30, English 45 and General Awareness 25, and Computer 20 (qualifying), at 3 marks a question with 1 mark cut for each wrong answer (SSC CGL 2026 notice of 21 May 2026; Tier-I held from 30 September to 30 October 2026).",
+      "pattern_head": ["Stage", "What it has", "Negative marking"],
+      "pattern": [
+        ["Tier-I (qualifying)", "Reasoning, General Awareness, Quantitative Aptitude, English: 25 questions each, 100 questions, 200 marks, 60 minutes", "0.5 per wrong answer"],
+        ["Tier-II Paper I (all posts)", "Mathematics 30 + Reasoning 30; English 45 + General Awareness 25; Computer 20 (qualifying); 3 marks a question", "1 per wrong answer"],
+        ["Tier-II Session II", "Data Entry Speed Test, 15 minutes", "qualifying"],
+        ["Tier-II Paper II / III", "Statistics (JSO) / General Studies – Finance & Economics (AAO)", "0.5 per wrong answer"]
+      ],
+      "pattern_note": "Tier-I only qualifies you for Tier-II; its marks do not count in the final merit, which is on Tier-II.",
+      "syllabus_intro": "SSC's notice sets the sections of each tier. In plain words, with the topics used to tag the papers on this site:",
+      "syllabus": [
+        ["General Intelligence & Reasoning", "Analogy and classification, series, coding-decoding, blood relations and directions, arrangements and puzzles, syllogism and statements, mathematical operations, and non-verbal reasoning."],
+        ["Quantitative Aptitude", "Number system and simplification; percentage, profit and interest; ratio, average and mixtures; time, work, speed and distance; algebra, geometry, mensuration, trigonometry and heights; data interpretation and statistics."],
+        ["English Comprehension", "Vocabulary, idioms and one-word substitution, spelling, error spotting and sentence improvement, fill in the blanks and cloze test, voice and narration, sentence arrangement and reading comprehension."],
+        ["General Awareness", "History and culture, Indian polity, geography and environment, Indian economy, general science, and current affairs and static GK."],
+        ["Computer Knowledge (Tier-II)", "Computer basics and hardware, software and operating systems, internet, networking and security, and MS Office."]
+      ],
+      "syllabus_note": "The counts below are from the SSC CGL papers on this site: seven Tier-I shift papers of 2023, 2024 and 2025 and the Tier-II Paper I of 2024 and 2025 (held in January 2025 and January 2026), SSC's own question papers with SSC's answer key marked on the candidates' response sheets.",
+      "eligibility": [
+        ["Education", "A bachelor's degree. Junior Statistical Officer (JSO) needs 60% in Class 12 Mathematics or Statistics as a subject in the degree; Statistical Investigator Grade-II needs Statistics as a subject in the degree."],
+        ["Age", "On 1 August 2026, by post: 18–27, 18–30, 20–30 or 18–32 years."],
+        ["Age relaxation", "3 years for OBC, 5 for SC and ST, 10 for persons with disabilities."],
+        ["Fee", "₹100; women, SC, ST, persons with disabilities and ex-servicemen pay nothing."]
+      ],
+      "selection": ["Tier-I (computer-based, 200 marks): qualifying only.", "Tier-II Paper I for every post (with the qualifying Computer module and the Data Entry Speed Test); Paper II (Statistics) also for JSO and Paper III (Finance & Economics) also for AAO.", "The final merit is on Tier-II marks; posts are given by merit, the post preferences and the reservation rules.", "SSC CGL 2026 has about 10,731 tentative vacancies (12,256 at the notification)."],
+      "groups": [
+        {"label": "Tier-I", "papers": ["c25s1", "c25s2", "c25s3", "c24s1", "c24s2", "c24s3", "c23s1"]},
+        {"label": "Tier-II Paper I", "papers": ["c25t2", "c24t2"]}
+      ],
+      "auto_faq": ["Tier-II Paper I"],
+      "faqs": [
+        ["What is the SSC CGL Tier-1 exam pattern?", "100 questions for 200 marks in 60 minutes: Reasoning, General Awareness, Quantitative Aptitude and English, 25 each, with 0.5 mark cut for each wrong answer. Tier-I is qualifying."],
+        ["Do SSC CGL Tier-1 marks count in the final merit?", "No. Tier-I only qualifies you for Tier-II; the final merit is on Tier-II."],
+        ["Is there negative marking in SSC CGL Tier-2?", "Yes. In Tier-II Paper I each question carries 3 marks and 1 mark is cut for each wrong answer; Papers II and III cut 0.5."],
+        ["What is the SSC CGL age limit?", "It depends on the post: 18–27, 18–30, 20–30 or 18–32 years on 1 August 2026, with 3 more years for OBC, 5 for SC and ST and 10 for persons with disabilities."],
+        ["Who has to write SSC CGL Tier-2 Paper 2 and Paper 3?", "Paper II (Statistics) is for Junior Statistical Officer candidates and Paper III (General Studies – Finance & Economics) for Assistant Audit Officer candidates; everyone writes Paper I."]
+      ],
+      "links": [
+        ["SSC CGL 2026: status, vacancies, pattern and age limits", "/ssc-cgl-2026-notification.html"],
+        ["SSC CGL mock test (full papers with the real timer)", "/ssc-cgl/mock-test.html"]
+      ],
+      "source": ["https://ssc.gov.in", "SSC CGL 2026 notice of 21 May 2026 and the Tier-I schedule notice of 12 September 2026"],
+      "more_src": [
+        ["https://testbook.com/news/ssc-cgl-vacancy-2026-27-out/", "Testbook, revised vacancies"]
+      ],
+      "src_note": "The facts are as read from SSC's notices for our SSC CGL 2026 page (November 2026); the revised vacancy count is as reported. The plain-words syllabus follows the topics used to tag the papers on this site.",
+      "site": "ssc.gov.in",
+      "board": "SSC"
     }
   ]
 }

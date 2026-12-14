@@ -899,11 +899,15 @@ async def main():
             if f'{ge_}/syllabus-exam-pattern.html"' not in open(os.path.join(SITE, np_), encoding='utf-8').read(): errors.append(f'{np_}: no link to the {ge_} guide')
         # W2 batch 9 (14 Dec 2026, month fast-track): UPPSC RO/ARO, GSSSB CCE, DSSSB MTS & JE, UPSC Prelims; notification pages link the guides; UPSC's two paper groups
         for np_, ge_ in (('uppsc-ro-aro-notification-2026.html', 'uppsc-ro-aro'), ('gsssb-cce-notification-2026.html', 'gsssb-cce'),
-                         ('dsssb-mts-je-notification-2026.html', 'dsssb'), ('upsc-cse-2027-notification.html', 'upsc-prelims')):
+                         ('dsssb-mts-je-notification-2026.html', 'dsssb'), ('upsc-cse-2027-notification.html', 'upsc-prelims'),
+                         ('ssc-chsl-2026-notification.html', 'ssc-chsl'), ('ssc-cgl-2026-notification.html', 'ssc-cgl')):   # + SSC CHSL and CGL (W2 batch 10)
             if f'{ge_}/syllabus-exam-pattern.html"' not in open(os.path.join(SITE, np_), encoding='utf-8').read(): errors.append(f'{np_}: no link to the {ge_} guide')
         _ug = open(os.path.join(SITE, 'upsc-prelims', 'syllabus-exam-pattern.html'), encoding='utf-8').read()
         for lb_ in ('General Studies Paper I', 'CSAT Paper II'):
             if f'{lb_}: questions per subject' not in _ug: errors.append(f'upsc-prelims guide: no {lb_} weightage table')
+        _cg = open(os.path.join(SITE, 'ssc-cgl', 'syllabus-exam-pattern.html'), encoding='utf-8').read()
+        for lb_ in ('Tier-I', 'Tier-II Paper I'):
+            if f'{lb_}: questions per subject' not in _cg: errors.append(f'ssc-cgl guide: no {lb_} weightage table')
         _og = open(os.path.join(SITE, 'opsc-aso', 'syllabus-exam-pattern.html'), encoding='utf-8').read()
         for lb_ in ('Paper I General Awareness', 'Paper II Reasoning &amp; Mathematics', 'Paper III English &amp; Odia'):
             if f'{lb_}: questions per subject' not in _og: errors.append(f'opsc-aso guide: no {lb_} weightage table')
