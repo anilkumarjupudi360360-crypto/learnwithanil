@@ -886,6 +886,13 @@ async def main():
         for np_, ge_ in (('appsc-group-2-notification-2026.html', 'appsc-group-2'), ('ap-dsc-2026-notification.html', 'ap-dsc'),
                          ('ap-police-si-notification-2026.html', 'ap-police-si'), ('ap-police-constable-notification-2026.html', 'ap-police-constable')):
             if f'{ge_}/syllabus-exam-pattern.html"' not in open(os.path.join(SITE, np_), encoding='utf-8').read(): errors.append(f'{np_}: no link to the {ge_} guide')
+        # W2 batch 5 (14 Dec 2026, month fast-track): TGPSC Group 1 and 2, HMWSSB Manager, KSP Police Constable; their notification / status pages link the guides
+        for np_, ge_ in (('tgpsc-group-1-notification-2026.html', 'tgpsc-group-1'), ('tgpsc-group-2-notification-2026.html', 'tgpsc-group-2'),
+                         ('tgpsc-hmwssb-manager-notification-2026.html', 'tgpsc-hmwssb-manager'), ('ksp-constable-recruitment-2026.html', 'karnataka-police-constable')):
+            if f'{ge_}/syllabus-exam-pattern.html"' not in open(os.path.join(SITE, np_), encoding='utf-8').read(): errors.append(f'{np_}: no link to the {ge_} guide')
+        _hg = open(os.path.join(SITE, 'tgpsc-hmwssb-manager', 'syllabus-exam-pattern.html'), encoding='utf-8').read()
+        for lb_ in ('Paper I General Studies', 'Paper II Civil Engineering', 'Paper II Computer Science &amp; IT', 'Paper II Electronics &amp; Communication'):
+            if f'{lb_}: questions per subject' not in _hg: errors.append(f'hmwssb guide: no {lb_} weightage table')
         _dg = open(os.path.join(SITE, 'ap-dsc', 'syllabus-exam-pattern.html'), encoding='utf-8').read()
         for lb_ in ('School Assistant Social Studies', 'Secondary Grade Teacher (SGT)', 'School Assistant Mathematics', 'Physical Education Teacher (PET)'):
             if f'{lb_}: questions per subject' not in _dg: errors.append(f'ap-dsc guide: no {lb_} weightage table')
