@@ -151,7 +151,7 @@ def page(B, conf, papers, questions, G):
                 'A future paper can be balanced differently; the board\'s syllabus is the rule.</p>')
     # 9. links
     body.append(f'<h2 id="practise">Practise {esc(G["name"])} previous papers</h2>'
-                f'<p>Each paper page shows every question with the official answer. Explanations after the free sample, the timed tests and the PDF booklets come with the '
+                f'<p>{esc(G.get("answer_line", "Each paper page shows every question with the official answer."))} Explanations after the free sample, the timed tests and the PDF booklets come with the '
                 f'₹149 All-in-One Pass.</p>' + B.practice_links(conf, papers, questions))
     if G.get('links'):
         body.append(f'<h2>More on {esc(G["name"])}</h2><ul>' + ''.join(f'<li><a href="{esc(u)}">{esc(t)}</a></li>' for t, u in G['links']) + '</ul>')

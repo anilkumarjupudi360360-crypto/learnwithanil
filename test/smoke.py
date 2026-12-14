@@ -906,7 +906,8 @@ async def main():
                          ('upsc-cds-2027-notification.html', 'upsc-cds'), ('upsc-nda-2027-notification.html', 'upsc-nda'), ('upsc-capf-2027-notification.html', 'upsc-capf'),   # + UPSC CDS, NDA and CAPF (W2 batch 11)
                          ('appsc-aee-notification-2026.html', 'appsc-assistant-executive-engineer'), ('appsc-amvi-notification-2026.html', 'appsc-amvi'),
                          ('appsc-eo-grade-3-notification-2026.html', 'appsc-endowment-officer'), ('appsc-fro-notification-2026.html', 'appsc-forest-range-officer'),   # + APPSC AEE, AMVI, EO, FRO (W2 batch 12)
-                         ('ugc-net-december-2026-notification.html', 'ugc-net'), ('ssc-gd-constable-2027-notification.html', 'ssc-gd-constable')):   # + UGC NET and SSC GD (W2 batch 13)
+                         ('ugc-net-december-2026-notification.html', 'ugc-net'), ('ssc-gd-constable-2027-notification.html', 'ssc-gd-constable'),   # + UGC NET and SSC GD (W2 batch 13)
+                         ('upsc-ese-2027-notification.html', 'upsc-ese')):   # + UPSC ESE (W2 batch 15)
             if f'{ge_}/syllabus-exam-pattern.html"' not in open(os.path.join(SITE, np_), encoding='utf-8').read(): errors.append(f'{np_}: no link to the {ge_} guide')
         _ug = open(os.path.join(SITE, 'upsc-prelims', 'syllabus-exam-pattern.html'), encoding='utf-8').read()
         for lb_ in ('General Studies Paper I', 'CSAT Paper II'):

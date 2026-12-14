@@ -2359,6 +2359,64 @@
       "src_note": "RSSB's PDF could not be opened from here, so the facts are as given by Karmasandhan and FreeJobAlert, which agree; the plain-words syllabus follows the subjects used to tag the papers on this site.",
       "site": "rssb.rajasthan.gov.in",
       "board": "RSSB"
+    },
+    {
+      "exam": "upsc-ese",
+      "updated": "15 December 2026",
+      "name": "UPSC ESE",
+      "title": "UPSC ESE Syllabus & Exam Pattern 2027 (Topic Weightage from PYQs)",
+      "desc": "UPSC ESE (IES) 2027 syllabus and exam pattern: Prelims Paper I (100 questions, 200 marks) and Paper II (150 questions, 300 marks) with 1/3 negative on 31 January 2027, Mains, personality test, age 21–30, and topic weightage from {n} ESE Paper I papers.",
+      "h1": "UPSC ESE (IES) 2027 syllabus and exam pattern, with topic weightage from previous Paper I papers",
+      "lede": "UPSC ESE 2027 Prelims has two objective papers on one day: Paper I, General Studies and Engineering Aptitude, the same for every branch (100 questions, 200 marks, 2 hours), and Paper II in your branch (150 questions, 300 marks, 3 hours), with a third of a question's marks cut for each wrong answer; Prelims marks count in the final merit. The Prelims is on Sunday, 31 January 2027 and the Mains on 18 June 2027 (UPSC Exam Notice No. 02/2027-ENGG of 16 September 2026, about 480 vacancies in Civil, Mechanical, Electrical and E&T Engineering).",
+      "pattern_head": ["Stage · paper", "Questions · marks", "Time"],
+      "pattern": [
+        ["Prelims Paper I: General Studies and Engineering Aptitude (all branches)", "100 · 200", "2 hours"],
+        ["Prelims Paper II: Civil, Mechanical, Electrical or E&T Engineering", "150 · 300", "3 hours"],
+        ["Mains Papers I and II: your branch subject (written, conventional)", "300 + 300", "3 hours each"],
+        ["Personality test", "200", "–"],
+        ["Total for merit", "1,300", ""]
+      ],
+      "pattern_note": "In both Prelims papers a third of a question's marks is cut for each wrong answer. Unlike UPSC's civil services exam, the ESE Prelims marks are added to the Mains and personality test marks for the final merit.",
+      "syllabus_intro": "UPSC's notice lists ten topics for Prelims Paper I. In plain words, with the subjects used to tag the papers on this site:",
+      "syllabus": [
+        ["Current issues", "National and international issues of social, economic and industrial development."],
+        ["Engineering aptitude", "Logical reasoning and analytical ability."],
+        ["Engineering mathematics", "Engineering mathematics and numerical analysis."],
+        ["Design, drawing and safety", "General principles of design and drawing, and the importance of safety."],
+        ["Standards and quality", "Standards and quality practices in production, construction, maintenance and services."],
+        ["Energy and environment", "Conservation, environmental pollution and degradation, climate change and environmental impact assessment."],
+        ["Project management", "The basics of project management."],
+        ["Material science", "The basics of material science and engineering."],
+        ["ICT", "Information and communication technology tools and their use in engineering, such as networking, e-governance and technology-based education."],
+        ["Ethics", "Ethics and values in the engineering profession."]
+      ],
+      "syllabus_note": "The counts below are from UPSC's own ESE Prelims Paper I papers of 2022 to 2026 (UPSC has no answer key online, so the answers on this site are worked out by Learn with Anil and checked twice). Paper II depends on your branch and is not counted here.",
+      "eligibility": [
+        ["Education", "A degree in engineering from a recognised university, or an equivalent qualification listed in the notification; final-year students may apply."],
+        ["Age", "21 to 30 years on 1 January 2027, with the usual relaxations (for example 5 years for SC and ST and 3 years for OBC)."],
+        ["Fee", "₹200; women, SC, ST and PwBD candidates pay nothing."],
+        ["Applications", "Closed on 6 October 2026, 6 PM."]
+      ],
+      "selection": ["Stage I, Prelims (500 marks): Papers I and II, objective, on 31 January 2027.", "Stage II, Mains (600 marks): two written papers in your branch, on 18 June 2027.", "Stage III, personality test (200 marks). The final merit adds all three stages."],
+      "groups": [
+        {"label": "Prelims Paper I", "papers": ["ese26", "ese25", "ese24", "ese23", "ese22"]}
+      ],
+      "faqs": [
+        ["When is the UPSC ESE Prelims 2027 exam?", "Sunday, 31 January 2027, as per UPSC's notification and time table. The Mains is on 18 June 2027."],
+        ["What is the UPSC ESE Prelims exam pattern?", "Paper I, General Studies and Engineering Aptitude (100 questions, 200 marks, 2 hours), and Paper II in your branch (150 questions, 300 marks, 3 hours)."],
+        ["Is there negative marking in UPSC ESE?", "Yes. In both Prelims papers a third of a question's marks is cut for each wrong answer."],
+        ["Do ESE Prelims marks count in the final merit?", "Yes. The final merit adds the Prelims (500), Mains (600) and personality test (200) marks."],
+        ["What is the age limit for UPSC ESE 2027?", "21 to 30 years on 1 January 2027, with relaxations for reserved categories."]
+      ],
+      "links": [
+        ["UPSC ESE 2027 notification: dates, vacancies and eligibility", "/upsc-ese-2027-notification.html"],
+        ["UPSC ESE mock test (full papers with the real timer)", "/upsc-ese/mock-test.html"]
+      ],
+      "source": ["https://upsc.gov.in", "UPSC Engineering Services Examination 2027, Exam Notice No. 02/2027-ENGG (16 September 2026), and UPSC's time table (10 November 2026)"],
+      "src_note": "The facts are as read from UPSC's notice for our ESE 2027 page; the plain-words syllabus shortens UPSC's Paper I syllabus.",
+      "answer_line": "Each paper page shows every question with Learn with Anil's worked-out answer, checked twice (UPSC has no answer key online).",
+      "site": "upsc.gov.in",
+      "board": "UPSC"
     }
   ]
 }
