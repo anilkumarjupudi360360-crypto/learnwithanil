@@ -5870,6 +5870,7 @@ def main():
             faq = list(faq) + [(f'How many previous-year questions and mock test questions does Learn with Anil have for {_ex}?',
                                 (f'{0 if conf.get("mockonly") else total:,} previous-year questions (PYQs) with answers' if not conf.get('mockonly') and total else 'No previous-year questions (the recruiting body does not publish its papers)')
                                 + (f', and {_nm:,} mock test questions in the {_mk.get("name", "")} test series' + (f' ({_mk["n"]} full-length mocks of {_mk["qn"]} questions each)' if 'mocks' not in _mk else f' ({len(_mk["mocks"])} mocks)' if not any(m.get('series') for m in _mk['mocks'])
+                                   else f' ({_mk["n"]} Paper 1 mocks and {sum(1 for m in _mk["mocks"] if m.get("series"))} Paper 2 {_mk["dual"]["seo_what"].replace("Paper 2 ", "")} mocks)' if _mk.get('dual')
                                    else f' ({_mk["n"]} Prelims mocks and {sum(1 for m in _mk["mocks"] if m.get("series"))} Mains papers)') + (', counting the mocks still to be released' if not ('mocks' in _mk and all(m.get('live') for m in _mk['mocks'])) else '') if _nm else '')
                                 + '. All of it is included in the one ₹149 All-in-One Pass.')]
         faq_html = ''.join(f'<details><summary>{esc(qq)}</summary><p>{esc(aa)}</p></details>' for qq, aa in faq)
@@ -7483,6 +7484,11 @@ def FAQ_HM(total, npapers):
        'Yes. Paper 1 (General Studies) is printed in English and Telugu, apart from its English-language questions, and every question is here exactly as printed. Tap తెలుగు at the top of the page to practise in Telugu. The Paper 2 subject papers (Civil Engineering, ECE and Computer Science & IT) are printed in English only.'),
       ('Is there a HMWSSB Manager mock test?',
        'Yes. Open the mock test page and take a real 2015 paper with a timer, or tap Create a quiz to choose subjects such as Environmental Engineering, Computer Networks or Telangana History. You get your score, the official answer and an explanation for every question.'),
+      ('Is there a HMWSSB Manager CSE (Computer Science) mock test for Paper 2?',
+       'Yes. Jaladhara CSE is a series of 5 full-length Paper 2 Computer Science & IT mock tests, 150 questions in 150 minutes in English, as in the real Paper 2. '
+       'Every question is newly written and built on a question of TSPSC\'s 2015 CS & IT paper (the explanation names it), with numericals and code worked step by step. '
+       + series_text(MOCK_PACKS['tgpsc-hmwssb-manager']).split('. ')[0].replace('Jaladhara CSE: ', '') + '. '
+       'It is included in the ₹149 All-in-One Pass, with the 5 Jaladhara HMWSSB Paper 1 mocks and every previous paper.'),
       ('Do I need to register?',
        'Only once, and it is free. Before your first quiz or test you enter your name, phone, email and district one time; after that one ₹149 All-in-One Pass opens the previous papers of every exam for 12 months. There is no password.'),
       ('Which questions are left out?',
@@ -11742,22 +11748,46 @@ MOCK_PACKS = {
                                              ('gk', 'General Knowledge & Mental Ability', ['gk', 'apt']),
                                              ('psy', 'Educational Psychology & Pedagogy', ['psy']),
                                              ('hve', 'Health, Value Education & Computers', ['hve', 'cmp'])]) for i in range(1, 6)]),
+  # Anil, 14 Dec 2026: "start test series for HMWSSB computer science exam....5 mocks total...add 1st test" -> Jaladhara CSE (his pick: the same
+  # family as Jaladhara HMWSSB), Paper II Computer Science Engineering & IT: 150 questions, 300 marks, 150 minutes, English only, as in the real
+  # Paper II. Every question built on a question of TSPSC's 2015 Paper 2 CS & IT (code 502); three on Data Warehousing & Mining, a 2026 syllabus
+  # unit the 2015 paper did not have. Writer + independent blind-checker helpers; private source /home/claude/hmcs. Ids start with "bk-" (any paid
+  # All-in-One Pass holder). extra=True: not counted as Paper 1 mocks; series= names their covers; dual= the exam tile with both series.
   'tgpsc-hmwssb-manager': dict(id='bk-hmmk', name='Jaladhara HMWSSB', price=149, src='tgpsc-hmwssb-manager-mocks', dir='tgpsc-hmwssb-manager', langs='English &amp; Telugu',
-                          title='Jaladhara HMWSSB – TGPSC HMWSSB Manager Paper 1 General Studies Mock Test Series (Telugu & English)',
+                          title='Jaladhara HMWSSB – TGPSC HMWSSB Manager Mock Test Series: Paper 1 General Studies & Paper 2 Computer Science (CSE & IT)',
                           summary='5 full-length Paper 1 General Studies mock tests for TGPSC Manager (Engineering), HMWSSB, 150 questions in 150 minutes, '
-                                  'in Telugu and English, with an explanation for every answer. Paper 1 is common to Civil, CSE and ECE candidates. '
-                                  'Every section can also be taken on its own as a sectional test.',
-                          about=['New questions written by Learn with Anil for this series, in the question types and level of the HMWSSB Manager 2015 '
-                                 'Paper 1 (on the previous-papers page, in the same pass): direct, statement-based, match-the-following, assertion–reason and chronology.',
-                                 'Each mock keeps the weightage of the 2015 paper: Telangana history, culture, movement and schemes 29, Modern India 11, Polity 16, '
+                                  'in Telugu and English, and Jaladhara CSE: 5 full-length Paper 2 Computer Science & IT mock tests, 150 questions in 150 minutes, '
+                                  'with an explanation for every answer. Every section can also be taken on its own as a sectional test.',
+                          tracks=[('cse-tests', 'Jaladhara CSE · Paper 2 Computer Science & IT · 150 questions · 150 minutes · English'),
+                                  ('gs-tests', 'Jaladhara HMWSSB · Paper 1 General Studies · 150 questions · 150 minutes · Telugu & English')],
+                          dual=dict(name='Jaladhara Test Series', p='Paper 1 General Studies (Telugu &amp; English) and Paper 2 Computer Science &amp; IT (English), '
+                                    '150 questions in every test, with explanations.',
+                                    subs=[('Paper 2 · CS &amp; IT · New', 'cse-tests'), ('Paper 1 · General Studies', 'gs-tests')],
+                                    seo_title='Jaladhara Paper 1 GS & Paper 2 CSE Test Series', seo_what='Paper 2 Computer Science & IT', seo_other='Paper 1 General Studies'),
+                          series_unit='mocks',
+                          about=['Jaladhara CSE (Paper 2, Computer Science Engineering & Information Technology): new questions written by Learn with Anil, each built '
+                                 'on a question TSPSC asked in its 2015 Paper 2 CS & IT (the explanation names that question), in the same subject mix: computer '
+                                 'networks, discrete mathematics, algorithms, theory of computation and compilers, computer organisation, operating systems, '
+                                 'databases and data mining, programming, engineering mathematics, software engineering, digital logic, data structures and web '
+                                 'technologies. 150 questions, 300 marks, 150 minutes, in English as in the real Paper 2; numericals and code are worked step by step.',
+                                 'Jaladhara HMWSSB (Paper 1, General Studies): new questions written by Learn with Anil for this series, in the question types and '
+                                 'level of the HMWSSB Manager 2015 Paper 1 (on the previous-papers page, in the same pass): direct, statement-based, match-the-following, '
+                                 'assertion–reason and chronology.',
+                                 'Each Paper 1 mock keeps the weightage of the 2015 paper: Telangana history, culture, movement and schemes 29, Modern India 11, Polity 16, '
                                  'Economy 8, Geography 25, General Science 15, Environment 2, Current Affairs 14, English 15 and Reasoning & Data Interpretation 15: '
-                                 '150 questions, 150 marks, 150 minutes. Current affairs cover November 2025 onwards.',
-                                 'Every question is in Telugu and English except the English section, which is in English only; every answer has an explanation '
+                                 '150 questions, 150 marks, 150 minutes. Current affairs cover November 2025 onwards. Paper 1 is common to Civil, CSE and ECE candidates.',
+                                 'Paper 1 questions are in Telugu and English except the English section, which is in English only; every answer has an explanation '
                                  'in both. Your score, accuracy and topic-wise analysis come after each mock.'],
-                          mocks=[dict(id=f'bk-hmmk-{i}', name=f'Mock {i}', qn=150, mins=150, live=(i <= 5),   # Mocks 1-2 on 28 Nov 2026; Mock 3 (PYQ-based) on 2 Dec 2026; Mock 4 on 6 Dec 2026; series cut to 5 mocks and Mock 5 on 9 Dec 2026 (Anil)
+                          mocks=[dict(id=f'bk-hmmk-{i}', name=f'Mock {i}', track='gs-tests', qn=150, mins=150, live=(i <= 5),   # Mocks 1-2 on 28 Nov 2026; Mock 3 (PYQ-based) on 2 Dec 2026; Mock 4 on 6 Dec 2026; series cut to 5 mocks and Mock 5 on 9 Dec 2026 (Anil)
                                       parts=[('tg', 'Telangana', ['tg']), ('ih', 'History & Polity', ['ih', 'pol']), ('eco', 'Economy', ['eco']),
                                              ('geo', 'Geography & Environment', ['geo', 'env']), ('sci', 'General Science', ['sci']),
-                                             ('cur', 'Current Affairs', ['cur']), ('eng', 'English', ['eng']), ('rea', 'Reasoning', ['rea'])]) for i in range(1, 6)]),
+                                             ('cur', 'Current Affairs', ['cur']), ('eng', 'English', ['eng']), ('rea', 'Reasoning', ['rea'])]) for i in range(1, 6)]
+                               + [dict(id=f'bk-hmcs-{i}', name=f'Mock {i} · CS & IT', group=f'Mock {i}', track='cse-tests', series='Jaladhara CSE', extra=True,
+                                       qn=150, mins=150, live=(i <= 1),   # Mock 1 on 14 Dec 2026
+                                       parts=[('math', 'Discrete & Engineering Mathematics', ['dms', 'emt']), ('hw', 'Digital Logic & Computer Organisation', ['dld', 'coa']),
+                                              ('prog', 'Programming, Data Structures & Algorithms', ['prg', 'dst', 'alg']), ('toc', 'Theory of Computation & Compilers', ['toc']),
+                                              ('os', 'Operating Systems', ['ops']), ('db', 'Databases & Data Mining', ['dbm']), ('cn', 'Computer Networks', ['cnw']),
+                                              ('se', 'Software Engineering & Web', ['swe', 'wit'])]) for i in range(1, 6)]),
 }
 # SI + Constable together (the payments script records one mock pass for each exam)
 COMBO = dict(price=199, exams=('ts-police-si', 'ts-police-constable'), name='Mission Khaki SI + Constable combo',
@@ -11948,7 +11978,7 @@ def series_text(mk):
         on = [m['name'] for m in ms if m['live']]
         if not on: out.append(f'{sr}: coming soon'); continue
         out.append(f'{sr}: {" and ".join(on)} {"is" if len(on) == 1 else "are"} available now'
-                   + (f'; the other {len(ms) - len(on)} papers are coming soon' if len(ms) > len(on) else ''))
+                   + (f'; the other {len(ms) - len(on)} {mk.get("series_unit", "papers")} are coming soon' if len(ms) > len(on) else ''))
     return '. '.join(out)
 
 
@@ -12107,6 +12137,19 @@ def tiles_html(conf, papers, questions, extra_links, mains=()):
               f'<span>{len(mk["mocks"])} Screening mocks · {n_on} live · Mock 1 free</span><span class="etile-btn">Open →</span></a>'
               f'<a class="etile-sub" href="{BB_URL}#mains"><b>Mains</b>'
               f'<span>{2 * bahubali.TESTS_PER_PAPER} tests · Paper I &amp; II · {bb_n} live</span><span class="etile-btn">Open →</span></a></span>'
+              f'<span class="etile-price" data-paidtxt="✓ Included in your All-in-One Pass">🔒 {INCL}</span></div>')
+    elif mk and mk.get('dual'):
+        # Anil, 14 Dec 2026: Jaladhara CSE (HMWSSB Paper 2) next to Jaladhara HMWSSB (Paper 1), like the Mission Khaki Prelims / Mains tile
+        d = mk['dual']
+        def _sub(lbl, track):
+            ms = [m for m in mk['mocks'] if m.get('track') == track]
+            on = [m for m in ms if m['live']]
+            st = (f'all {len(on)} live' if len(on) == len(ms) else
+                  ', '.join(m.get('group') or m['name'] for m in on) + ' live' if len(on) <= 2 and on else f'{len(on)} live' if on else 'coming soon')
+            return (f'<a class="etile-sub" href="{pb}mocks/#{track}"><b>{lbl}</b><span>{len(ms)} full mocks · {esc(st)}'
+                    f'{" · Mock 1 free" if any(m.get("free") for m in ms) else ""}</span><span class="etile-btn">Open →</span></a>')
+        t2 = (f'<div class="etile fx etile-dual"><span class="etile-k">02 · Mock tests</span><b>{esc(d["name"])}</b>'
+              f'<span class="etile-p">{d["p"]}</span><span class="etile-two">' + ''.join(_sub(l, t) for l, t in d['subs']) + '</span>'
               f'<span class="etile-price" data-paidtxt="✓ Included in your All-in-One Pass">🔒 {INCL}</span></div>')
     elif mk and any(m.get('series') for m in mk.get('mocks', [])):
         # Anil, 2 Dec 2026: Mission Khaki Mains (SI Final Written Exam) next to the Prelims mocks, like the Bahubali Prelims / Mains tile
@@ -12892,7 +12935,16 @@ def mock_page(conf, papers, questions):
                 + (f' ({qn} questions each' if qn else ' (') + ', ' + mk.get('langs', f'English & {l2["name"]}').replace('&amp;', '&') + ', every answer explained)'
                 + (f' + {len(mcq)} real previous paper{"s" if len(mcq) > 1 else ""} as timed tests' if mcq else '')
                 + f'. ₹{PAY["pyq_price"]} All-in-One Pass.')
-        if series_text(mk):   # Mission Khaki Mains inside the SI pack (2 Dec 2026)
+        if mk.get('dual'):   # Jaladhara CSE (Paper 2) inside the HMWSSB pack (14 Dec 2026)
+            d = mk['dual']
+            _sr = next(m['series'] for m in mk['mocks'] if m.get('series'))
+            _on = [m for m in mk['mocks'] if m.get('series') == _sr and m['live']]
+            title = f'{tseo} Mock Test 2026 – {d["seo_title"]}, Previous Papers with Timer | Learn with Anil'
+            desc = (f'{tseo} mock test 2026: {_sr} for {d["seo_what"]}'
+                    + (f' ({", ".join(m.get("group") or m["name"] for m in _on)} live now)' if _on else ' (coming soon)')
+                    + f' and {mk["name"]} for {d["seo_other"]} – {on} of {alln} full-length mocks, 150 questions each, every answer explained. '
+                    f'₹{PAY["pyq_price"]} All-in-One Pass.')
+        elif series_text(mk):   # Mission Khaki Mains inside the SI pack (2 Dec 2026)
             _sr = next(m['series'] for m in mk['mocks'] if m.get('series'))
             _on = [m for m in mk['mocks'] if m.get('series') == _sr and m['live']]
             title = f'{tseo} Mock Test 2026 – {mk["name"]} Prelims & Mains Test Series, Previous Papers with Timer | Learn with Anil'

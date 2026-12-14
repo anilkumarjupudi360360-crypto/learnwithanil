@@ -2395,6 +2395,14 @@
   }
  },
  "tgpsc-hmwssb-manager": {
+  "hmcs1": {
+   "bytes": 606635,
+   "file": "tgpsc-hmwssb-manager-hmcs1-da4f89114c.bin",
+   "key": "bk-tgpsc-hmwssb-manager-hmcs1",
+   "mock": "bk-hmcs-1",
+   "name": "LearnWithAnil-Jaladhara-CSE-Mock-1-CS-IT-Mock-Test.pdf",
+   "pages": 34
+  },
   "hmmk1": {
    "bytes": 752012,
    "file": "tgpsc-hmwssb-manager-hmmk1-3011ec617c.bin",

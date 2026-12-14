@@ -102,6 +102,9 @@ MOCK_NOTE_ID = {   # single mocks built differently from the rest of their serie
                    'Constable Final Written Exams; the explanation names that previous question)',
     'bk-mkm-2-p3': 'New questions written by Learn with Anil, each modelled on a real TGPRB/TSLPRB question (SI Prelims 2026 and 2022 first, then the '
                    'SI Final Written Exam 2023 Paper III; the explanation names that previous question)',
+    # Jaladhara CSE (HMWSSB Paper 2 Computer Science & IT, 14 Dec 2026): every question built on TSPSC's 2015 CS & IT paper
+    **{f'bk-hmcs-{i}': 'New questions written by Learn with Anil, each built on a question TSPSC asked in the HMWSSB Manager 2015 Paper 2 '
+                       'Computer Science & IT (the explanation names that previous question), in the subject mix of the real paper' for i in range(1, 6)},
     # Bahubali Prelims Mock 9 (2 Dec 2026): Indian Society is real TGPSC questions too
     'bk-g2mk-9': 'History, Geography, Indian Society and Mental Ability are real questions from APPSC\'s other papers, TGPSC papers and the police exams '
                  'with the official answers; Current Affairs are new questions written by Learn with Anil',
@@ -273,12 +276,23 @@ h2{position:relative;z-index:1;font:800 13pt Archivo,sans-serif;margin:0 0 3mm;p
 """
 
 
+CODE_PRE = ('<pre class="code" style="font:8.4pt/1.35 \'DejaVu Sans Mono\',Menlo,Consolas,monospace;white-space:pre-wrap;background:#f3f5f9;'
+            'border:.5pt solid #c9cfdb;border-radius:1mm;padding:1.2mm 2mm;margin:1mm 0">{}</pre>')   # inline style: booklets without code keep their hash
+
+
 def text(t):
-    """One line per statement; 'a. X    I. Y' match-list lines as two aligned columns."""
-    out = []
+    """One line per statement; 'a. X    I. Y' match-list lines as two aligned columns. Lines between two ``` lines are code,
+    printed as they are in a monospaced box (Jaladhara CSE, 14 Dec 2026; no earlier booklet has code, so their hashes stay)."""
+    out, code = [], None
     for ln in str(t).split('\n'):
+        if ln.strip() == '```':
+            if code is None: code = []
+            else: out.append(CODE_PRE.format(esc(chr(10).join(code)))); code = None
+            continue
+        if code is not None: code.append(ln); continue
         m = re.match(r'^(.+?)\s{2,}(.+)$', ln)
         out.append(f'<div class="ml"><span>{esc(m.group(1))}</span><span>{esc(m.group(2))}</span></div>' if m else f'<div>{esc(ln)}</div>')
+    if code: out.append(CODE_PRE.format(esc(chr(10).join(code))))
     return ''.join(out)
 
 

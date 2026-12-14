@@ -535,6 +535,11 @@ async def main():
         if '?mock=bk-mkm-2-p3' not in _t or not any(f.startswith('bk-mkm-2-p3-') and f.endswith('.bin') for f in os.listdir(os.path.join(SITE, 'ts-police-si', 'mk'))): errors.append('ts-police-si: Mission Khaki Mains Test 2 Paper III (bk-mkm-2-p3) should be live with its sealed file')
         _h = open(os.path.join(SITE, 'ts-police-si', 'index.html'), encoding='utf-8').read()
         if 'etile-dual' not in _h or '/ts-police-si/mocks/#mains-tests' not in _h: errors.append('ts-police-si home: the Mock tests tile should have Prelims and Mains parts')
+        _t = open(os.path.join(SITE, 'tgpsc-hmwssb-manager', 'mock-test.html'), encoding='utf-8').read()   # Jaladhara CSE (HMWSSB Paper 2 CS & IT), 14 Dec 2026
+        if 'Jaladhara CSE' not in _t or 'id="cse-tests"' not in _t or 'id="gs-tests"' not in _t or '?mock=bk-hmmk-5' not in _t: errors.append('tgpsc-hmwssb-manager/mock-test.html: should show the Jaladhara CSE box and the 5 Paper 1 mocks')
+        if '?mock=bk-hmcs-1' not in _t or not any(f.startswith('bk-hmcs-1-') and f.endswith('.bin') for f in os.listdir(os.path.join(SITE, 'tgpsc-hmwssb-manager', 'mk'))): errors.append('tgpsc-hmwssb-manager: Jaladhara CSE Mock 1 (bk-hmcs-1) should be live with its sealed file')
+        _h = open(os.path.join(SITE, 'tgpsc-hmwssb-manager', 'index.html'), encoding='utf-8').read()
+        if 'etile-dual' not in _h or '/tgpsc-hmwssb-manager/mocks/#cse-tests' not in _h: errors.append('tgpsc-hmwssb-manager home: the Mock tests tile should have Paper 1 and Paper 2 CSE parts')
         g1m = open(os.path.join(SITE, 'appsc-group-1', 'mock-test.html'), encoding='utf-8').read()   # Gandiva Group-I (APPSC Group-I Screening Test), live since 22 Nov 2026
         if 'Gandiva Group-I' not in g1m or '?buy=mock' in g1m: errors.append('appsc-group-1/mock-test.html: should show the Gandiva Group-I series in the All-in-One Pass')
         for _m in ('bk-g1mk-1a', 'bk-g1mk-1b'):
