@@ -891,6 +891,12 @@ async def main():
                          ('tgpsc-hmwssb-manager-notification-2026.html', 'tgpsc-hmwssb-manager'), ('ksp-constable-recruitment-2026.html', 'karnataka-police-constable'),
                          ('tnpsc-group-4-notification-2026.html', 'tnpsc-group-4'), ('tg-tet-notification-2027.html', 'tg-tet')):   # + TNPSC Group 4 and TG TET guides (exams in January 2027)
             if f'{ge_}/syllabus-exam-pattern.html"' not in open(os.path.join(SITE, np_), encoding='utf-8').read(): errors.append(f'{np_}: no link to the {ge_} guide')
+        # W2 batch 7 (14 Dec 2026, month fast-track): CG Vyapam Group 2 (exam 10 Jan 2027) and OPSC ASO (17 Jan 2027); notification pages link the guides; OPSC's three paper groups
+        for np_, ge_ in (('cg-vyapam-group-2-notification-2026.html', 'cg-vyapam-group-2'), ('opsc-aso-notification-2026.html', 'opsc-aso')):
+            if f'{ge_}/syllabus-exam-pattern.html"' not in open(os.path.join(SITE, np_), encoding='utf-8').read(): errors.append(f'{np_}: no link to the {ge_} guide')
+        _og = open(os.path.join(SITE, 'opsc-aso', 'syllabus-exam-pattern.html'), encoding='utf-8').read()
+        for lb_ in ('Paper I General Awareness', 'Paper II Reasoning &amp; Mathematics', 'Paper III English &amp; Odia'):
+            if f'{lb_}: questions per subject' not in _og: errors.append(f'opsc-aso guide: no {lb_} weightage table')
         _hg = open(os.path.join(SITE, 'tgpsc-hmwssb-manager', 'syllabus-exam-pattern.html'), encoding='utf-8').read()
         for lb_ in ('Paper I General Studies', 'Paper II Civil Engineering', 'Paper II Computer Science &amp; IT', 'Paper II Electronics &amp; Communication'):
             if f'{lb_}: questions per subject' not in _hg: errors.append(f'hmwssb guide: no {lb_} weightage table')
@@ -919,6 +925,7 @@ async def main():
             if f'/{trel}</loc>' not in smx: errors.append(f'{trel} not in sitemap')
             if f'/{trel})' not in _llms: errors.append(f'{trel} not in llms.txt')
         if not os.path.exists(os.path.join(SITE, 'topics', 'index.html')) or '/topics/</loc>' not in smx: errors.append('topics hub missing or not in sitemap')
+        if '/topics/ancient-indian-history-pyqs.html"' not in open(os.path.join(SITE, 'topics', 'index.html'), encoding='utf-8').read(): errors.append('topics hub: no link to the W4 batch 3 pages')   # W4 batch 3 (14 Dec 2026)
         if '/topics/environment-ecology-pyqs.html"' not in open(os.path.join(SITE, 'appsc-group-2', 'pyqs.html'), encoding='utf-8').read(): errors.append('appsc-group-2/pyqs.html: no link to the topic pages')
         _ng = open(os.path.join(SITE, 'rrb-ntpc', 'syllabus-exam-pattern.html'), encoding='utf-8').read()
         for lb_ in ('Graduate CBT-1', 'Graduate CBT-2', 'Undergraduate CBT-1', 'Undergraduate CBT-2'):

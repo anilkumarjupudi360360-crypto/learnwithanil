@@ -12,6 +12,12 @@
     {"tag": "Disaster Management", "slug": "disaster-management", "name": "Disaster Management"},
     {"tag": "Andhra History", "slug": "andhra-pradesh-history", "name": "Andhra Pradesh History"},
     {"tag": "AP Geography", "slug": "andhra-pradesh-geography", "name": "Andhra Pradesh Geography"},
-    {"tag": "Telangana History & Culture", "slug": "telangana-history-culture", "name": "Telangana History & Culture"}
+    {"tag": "Telangana History & Culture", "slug": "telangana-history-culture", "name": "Telangana History & Culture"},
+    {"tag": "Science & Technology", "slug": "science-technology", "name": "Science & Technology"},
+    {"tag": "Ancient India", "slug": "ancient-indian-history", "name": "Ancient Indian History"},
+    {"tag": "Medieval India", "slug": "medieval-indian-history", "name": "Medieval Indian History"},
+    {"tag": "World Geography", "slug": "world-geography", "name": "World Geography"},
+    {"tag": "Biology & Health", "slug": "biology-health", "name": "Biology & Health"},
+    {"tag": "Governance & Schemes", "slug": "governance-government-schemes", "name": "Governance & Government Schemes"}
   ]
 }

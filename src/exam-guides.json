@@ -1173,6 +1173,119 @@
       "src_note": "The facts are as read from the notification for our TG TET notification page; the full syllabus is in the department's Information Bulletin.",
       "site": "tgtet.aptonline.in",
       "board": "Telangana School Education Department"
+    },
+    {
+      "exam": "cg-vyapam-group-2",
+      "updated": "14 December 2026",
+      "name": "CG Vyapam Group 2",
+      "title": "CG Vyapam Group 2 Syllabus & Exam Pattern 2026 (Topic Weightage from PYQs)",
+      "desc": "CG Vyapam (CGSSB) Group 2 syllabus and exam pattern from the advertisement of 5 November 2026 (G20227, 1,703 posts): 100 questions in 2 hours with a quarter-mark negative, qualifying marks, who can apply, the exam on 10 January 2027, and topic weightage from {n} Vyapam papers.",
+      "h1": "CG Vyapam Group 2 syllabus and exam pattern 2026, with topic weightage from previous papers",
+      "lede": "The CG Vyapam (CGSSB) Group 2 exam on 10 January 2027 is one objective paper of 100 one-mark questions in 2 hours, in Hindi and English: Computer 20, General Studies 20, Chhattisgarh GK 20, Mental Ability 10, Maths 10, Hindi 10 and English 10, with a quarter mark cut for each wrong answer. To qualify you need 33% (23% for reserved categories and persons with disabilities) (CGSSB advertisement of 5 November 2026, exam code G20227, 1,703 posts including 1,206 Assistant Grade-3).",
+      "pattern_head": ["Part", "Subject", "Questions (marks)"],
+      "pattern": [
+        ["Part 1", "General knowledge of computers", "20"],
+        ["Part 2", "(a) General Studies and (b) General knowledge of Chhattisgarh", "20 + 20"],
+        ["Part 3", "General Mental Ability", "10"],
+        ["Part 4", "General Mathematics", "10"],
+        ["Part 5", "General Hindi", "10"],
+        ["Part 6", "General English", "10"],
+        ["Total", "One objective paper, 2 hours, in Hindi and English (each language part in its own language)", "100"]
+      ],
+      "pattern_note": "Each question carries 1 mark and a quarter of a mark is cut for each wrong answer. To qualify you need at least 33% (unreserved) or 23% (reserved categories and persons with disabilities). For the Home (Police) Department posts such as ASI-A, 15 times the vacancies are also called to a qualifying physical measurement test.",
+      "syllabus_intro": "CGSSB's advertisement gives the syllabus of each part. In plain words, with the topics used to tag the papers on this site:",
+      "syllabus": [
+        ["Computer knowledge (20)", "Computer fundamentals, MS Office, internet and networking, software and operating systems."],
+        ["General Studies (20)", "Indian history and culture, Indian polity, geography and environment, economy, science and technology, and current affairs."],
+        ["Chhattisgarh GK (20)", "History and culture, geography and economy, and the polity, schemes and current affairs of Chhattisgarh."],
+        ["General Mental Ability (10)", "Verbal and non-verbal reasoning."],
+        ["General Mathematics (10)", "Arithmetic, and basic algebra and geometry."],
+        ["General Hindi (10)", "Hindi grammar, vocabulary and usage."],
+        ["General English (10)", "English grammar, vocabulary, comprehension and usage."]
+      ],
+      "syllabus_note": "The counts below are from Vyapam's own 2021 papers on this site: VDAG21 and AGDO21 (Assistant Grade-3 and Data Entry Operator, 200-question papers) and the general paper of SGST21 (Stenographer, 150 questions); questions Vyapam deleted are left out. They have the same six parts as the 2027 exam but more questions, so look at each subject's share rather than the raw numbers.",
+      "eligibility": [
+        ["Qualification", "A bachelor's degree with a one-year computer diploma, or 10+2 with the Modern Office Management (MOM) diploma of a Chhattisgarh polytechnic, plus the skill certificate of the Chhattisgarh Shorthand-Typing-Computer Skill Test Council that the post needs (for example typing at 5,000 key depressions an hour for Assistant Grade-3, Registration Clerk and ASI; shorthand at 100 words a minute for the stenographers)."],
+        ["Age", "At least 21 years on 1 January 2026. The upper age limit and its relaxations follow the state's rules, and no one may be over 45 after all relaxations. The police posts follow the Home (Police) Department's own age rules and physical standards."],
+        ["Fee", "Rs. 350 general, Rs. 250 OBC, Rs. 200 SC, ST and persons with disabilities. Candidates domiciled in Chhattisgarh who sit the exam get the fee back."],
+        ["Applications", "Online on cgssb.cgstate.gov.in from 5 to 27 November 2026, with corrections from 28 to 30 November 2026 (both closed)."]
+      ],
+      "selection": ["Written exam (one objective paper of 100 questions) on Sunday, 10 January 2027, 10:00 am to 12:15 pm, at the five divisional headquarters; admit cards are expected on 4 January 2027.", "For the Home (Police) Department posts: a qualifying physical measurement test for 15 times the vacancies.", "Final allotment on the written marks, the post and department preferences given in the online form (they cannot be changed later) and the reservation rules."],
+      "groups": [
+        {"label": "Written Exam", "papers": ["vd", "ag", "sg"]}
+      ],
+      "faqs": [
+        ["What is the CG Vyapam Group 2 exam pattern?", "One objective paper of 100 one-mark questions in 2 hours: Computer 20, General Studies 20, Chhattisgarh GK 20, Mental Ability 10, Maths 10, Hindi 10 and English 10."],
+        ["Is there negative marking in CG Vyapam Group 2?", "Yes. A quarter of a mark is cut for each wrong answer."],
+        ["What are the qualifying marks in CG Vyapam Group 2?", "33% for unreserved candidates and 23% for reserved categories and persons with disabilities."],
+        ["When is the CG Vyapam Group 2 exam?", "On Sunday, 10 January 2027, from 10:00 am to 12:15 pm, at the five divisional headquarters; admit cards are expected on 4 January 2027."],
+        ["Is the CG Vyapam Group 2 paper in Hindi and English?", "Yes. The paper is in Hindi and English, except the General Hindi part (in Hindi) and the General English part (in English)."]
+      ],
+      "links": [
+        ["CG Vyapam Group 2 notification 2026: posts, dates and fee", "/cg-vyapam-group-2-notification-2026.html"],
+        ["All CG Vyapam previous question papers", "/cg-vyapam-pyqs.html"]
+      ],
+      "source": ["https://cgssb.cgstate.gov.in", "CGSSB detailed advertisement No. SSB/Pariksha F-20/2026 of 5 November 2026 (G20227)"],
+      "src_note": "The facts are as read from CGSSB's detailed advertisement, press note and syllabus of 5 November 2026 for our notification page (16 November 2026); the plain-words syllabus follows the topics used to tag the papers on this site.",
+      "site": "cgssb.cgstate.gov.in",
+      "board": "CG Vyapam"
+    },
+    {
+      "exam": "opsc-aso",
+      "updated": "14 December 2026",
+      "name": "OPSC ASO",
+      "title": "OPSC ASO Syllabus & Exam Pattern 2026 (Topic Weightage from PYQs)",
+      "desc": "OPSC ASO 2026 (Advt. No. 15 of 2026-27, 340 posts) syllabus and exam pattern: three objective papers for 400 marks with 0.25 negative, a qualifying computer skill test, age 21–42, pay Rs. 35,400 (Level 9), the exam on 17 January 2027, and topic weightage from {n} OPSC ASO papers.",
+      "h1": "OPSC ASO syllabus and exam pattern 2026, with topic weightage from previous papers",
+      "lede": "The OPSC ASO written exam on 17 January 2027 has three objective papers for 400 marks: Paper I General Awareness (100 questions, 1½ hours), Paper II Reasoning & Mental Ability 50 and Mathematics 50 (1½ hours), and Paper III English 100 and Odia 100 (2 hours), with 0.25 marks cut for each wrong answer. A qualifying 50-mark computer skill test follows, and the final merit is on the 400 written marks (OPSC Advt. No. 15 of 2026-27, 340 Assistant Section Officer posts in the Odisha Secretariat).",
+      "pattern_head": ["Paper", "Subjects", "Questions (marks) · time"],
+      "pattern": [
+        ["Paper I", "General Awareness", "100 · 1½ hours"],
+        ["Paper II", "(A) Reasoning & Mental Ability 50, (B) Mathematics (Class 10 level) 50", "100 · 1½ hours"],
+        ["Paper III", "(A) English 100, (B) Odia 100", "200 · 2 hours"],
+        ["Computer skill test", "Computer application (practical), qualifying: 40% needed", "50"]
+      ],
+      "pattern_note": "All written questions are multiple choice, 1 mark each, with 0.25 marks cut for each wrong answer. You need a minimum in each paper: 35% (UR and SEBC), 30% (SC and ST) or 28% (persons with disabilities). About 1.5 times the vacancies are called to the skill test, and the final merit is on the 400 written marks.",
+      "syllabus_intro": "OPSC's advertisement gives the syllabus of each paper. In plain words, with the topics used to tag the papers on this site:",
+      "syllabus": [
+        ["Paper I General Awareness", "History and the national movement, Indian polity, geography and environment, Indian economy, general science and technology, current affairs, and Odisha GK (its geography, economy, polity and schemes)."],
+        ["Paper II (A) Reasoning & Mental Ability", "Verbal and non-verbal reasoning."],
+        ["Paper II (B) Mathematics", "Class 10 level arithmetic, algebra and geometry, and data interpretation."],
+        ["Paper III (A) English", "Grammar, vocabulary, comprehension and usage."],
+        ["Paper III (B) Odia", "Odia grammar, vocabulary and usage, literature and comprehension."]
+      ],
+      "syllabus_note": "The counts below are from all three papers of OPSC's ASO exams of 9 November 2025 (Office of the Advocate General, Advt. 02 of 2025-26) and 27 August 2022 (Odisha Secretariat, Advt. 26 of 2021-22), OPSC's own booklets with its keys.",
+      "eligibility": [
+        ["Qualification", "A bachelor's degree in any discipline with adequate knowledge of computer application."],
+        ["Odia", "You must be able to speak, read and write Odia: Odia at Middle School or Class VII level, Odia-medium Matriculation, or the Middle English School standard Odia test."],
+        ["Age", "21 to 42 years on 1 January 2026 (born between 2 January 1984 and 1 January 2005)."],
+        ["Age relaxation", "5 years for SEBC, SC, ST, women and ex-servicemen; 10 years for persons with disabilities (15 for those who are also SEBC, SC or ST)."],
+        ["Fee", "Rs. 700 online; no fee for SC, ST and persons with disabilities. The fee is refunded to candidates who sit the written exam."],
+        ["Applications", "Online on opsc.gov.in from 9 to 30 November 2026 (closed)."]
+      ],
+      "pay": "Rs. 35,400 a month at Level 9 of the ORSP Rules, 2017, with allowances (Advt. No. 15 of 2026-27).",
+      "selection": ["Written exam (Papers I, II and III, 400 marks) on Sunday, 17 January 2027; OPSC notifies the schedule and centres.", "A minimum in each paper: 35% for UR and SEBC, 30% for SC and ST, 28% for persons with disabilities.", "About 1.5 times the vacancies are called to the computer skill test (50 marks; 40% needed to qualify).", "Final merit on the 400 written marks; the 340 posts (144 UR, 38 SEBC, 81 SC, 77 ST; 114 of them for women) are filled by merit and the reservation rules."],
+      "groups": [
+        {"label": "Paper I General Awareness", "papers": ["a1", "s1"]},
+        {"label": "Paper II Reasoning & Mathematics", "papers": ["a2", "s2"]},
+        {"label": "Paper III English & Odia", "papers": ["a3", "s3"]}
+      ],
+      "auto_faq": ["Paper I General Awareness", "Paper II Reasoning & Mathematics"],
+      "faqs": [
+        ["What is the OPSC ASO exam pattern?", "Three objective papers for 400 marks: General Awareness 100, Reasoning & Mental Ability 50 + Mathematics 50, and English 100 + Odia 100, then a qualifying 50-mark computer skill test."],
+        ["Is there negative marking in OPSC ASO?", "Yes. 0.25 marks are cut for each wrong answer in the written papers."],
+        ["What is the minimum qualifying mark in each OPSC ASO paper?", "35% for UR and SEBC candidates, 30% for SC and ST candidates and 28% for persons with disabilities."],
+        ["Does the OPSC ASO computer skill test count in the merit?", "No. It is qualifying (40% of 50 marks needed); the final merit is on the 400 written marks."],
+        ["What is the OPSC ASO salary?", "Rs. 35,400 a month at Level 9 of the ORSP Rules, 2017, with allowances."]
+      ],
+      "links": [
+        ["OPSC ASO notification 2026: posts, dates, age and fee", "/opsc-aso-notification-2026.html"],
+        ["OPSC ASO mock test (full papers with the real timer)", "/opsc-aso/mock-test.html"]
+      ],
+      "source": ["https://www.opsc.gov.in", "OPSC Advt. No. 15 of 2026-27 (notice and advertisement of 5 November 2026)"],
+      "src_note": "The facts are as read from OPSC's notice and advertisement for our notification page (16 November 2026); the plain-words syllabus follows the topics used to tag the papers on this site.",
+      "site": "opsc.gov.in",
+      "board": "OPSC"
     }
   ]
 }
