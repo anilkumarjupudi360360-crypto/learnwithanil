@@ -92,5 +92,34 @@
     "missing": "KPSC deleted them in its final key (grace marks).",
     "notes": ["Paper-II of 15 November 2026 asked 24 questions on Karnataka current affairs, against 17 in the December 2024 re-exam Paper-II, so the state's news of the past year is worth real marks. Mental ability changed shape too: 8 reasoning, 8 arithmetic, 6 data interpretation and 3 reading comprehension here, against 22 reasoning and 8 arithmetic in December 2024. For Q2 KPSC accepted two options."],
     "updated": "14 Dec 2026"
+  },
+  "tgpsc-hmwssb-manager/m15a": {
+    "printed": 150,
+    "notes": ["Paper 1 (General Studies) of 1 November 2015 carried 150 marks; the engineering Paper 2 carried 300. Telangana gave the most questions: 29 on its history and the Telangana movement and 12 on its geography, 41 of the 150 together, while English grammar gave 15."],
+    "updated": "14 Dec 2026"
+  },
+  "tgpsc-hmwssb-manager/m15b": {
+    "printed": 150,
+    "missing": "TSPSC gave the mark to every candidate for them in its final key.",
+    "notes": ["Paper 2 (Civil Engineering) of 1 November 2015 carried 300 marks, 2 a question, twice the weight of the General Studies paper. Building materials and construction gave only 2 questions here but 26 in the 2020 Civil paper, so do not skip it."],
+    "updated": "14 Dec 2026"
+  },
+  "tgpsc-hmwssb-manager/m15e": {
+    "printed": 150,
+    "missing": "TSPSC gave the mark to every candidate for them in its final key.",
+    "notes": ["Paper 2 (Electronics & Communication Engineering) of 1 November 2015 carried 300 marks, 2 a question, twice the weight of the General Studies paper. It is the only ECE paper of this exam on the site, and each of its ten subjects gave between 6 questions (control systems) and 30 (digital electronics and microprocessors), so no area can be skipped."],
+    "updated": "14 Dec 2026"
+  },
+  "tgpsc-hmwssb-manager/m15cs": {
+    "printed": 150,
+    "missing": "TSPSC gave the mark to every candidate for them in its final key.",
+    "notes": ["Paper 2 (Computer Science & IT) of 1 November 2015 carried 300 marks, 2 a question, twice the weight of the General Studies paper. It is the only CS & IT paper of this exam on the site: programming in C, C++ and Java gave 10 questions and data structures only 4, while compiler design alone gave 9. For Q2 TSPSC accepted two options."],
+    "updated": "14 Dec 2026"
+  },
+  "upsc-capf/c2026a": {
+    "printed": 125,
+    "missing": "UPSC dropped it in its answer key.",
+    "notes": ["Paper I of 19 July 2026 had 125 questions of 2 marks each (250 marks). General science again gave 37 questions, as in 2025, and polity rose to 14 from 5 in 2025. The answers are from UPSC's provisional key, so a few may change in the final key."],
+    "updated": "14 Dec 2026"
   }
 }

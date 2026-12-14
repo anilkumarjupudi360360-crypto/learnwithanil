@@ -13089,7 +13089,7 @@ def paper_insight(conf, p, qs, subj, subs):
         hits = sorted([h for h in hits if h[2]], key=lambda h: (-h[2], -h[1]['year']))
         rows.append((sid, t, c, hits))
     rep = [r for r in rows if r[3]]
-    if others:
+    if others and rep:   # a paper whose topics no other paper on the site asked (e.g. the only ECE paper of an exam) gets no such line
         nq = sum(r[2] for r in rep)
         lines.append((f'All {len(rows)} of its topics' if len(rep) == len(rows) else f'{len(rep)} of its {len(rows)} topics')
                      + f' ({nq} of the {n} questions) were also asked in the other {len(others)} {names} papers on this site, so those papers, solved topic by topic, are the best practice for it.')

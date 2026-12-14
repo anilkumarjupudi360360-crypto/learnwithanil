@@ -932,7 +932,9 @@ async def main():
                     if not d_ or len(__import__('html').unescape(d_.group(1))) > 155: errors.append(f'{f_}: description missing or longer than 155 characters')
                     if 'What this paper tells you' in h_:
                         _ins += 1
-                        if 'Explanations: <a href="/about.html">' not in h_ or 'Topics of this paper asked again' not in h_: errors.append(f'{f_}: insight byline or topic table missing')
+                        # the topic list is shown when another paper on the site asked the same topics (the only ECE or CS paper of an exam has none)
+                        if 'Explanations: <a href="/about.html">' not in h_ or (('were also asked in the other' in h_) != ('Topics of this paper asked again' in h_)):
+                            errors.append(f'{f_}: insight byline missing, or the repeated-topics line and list do not match')
         if _ins != len(_pin): errors.append(f'paper insights: {_ins} pages show them, {len(_pin)} in src/paper-insights.json')
         for rel in ('upsc-cse/mains-pyqs/2025-gs1-q1.html', 'appsc-group-1/mains-pyqs/2025-paper-2-q1a.html', 'upsc-cse/anthropology-pyqs/2025-paper-1-q1a.html'):
             if f'/{rel}</loc>' in smx: errors.append(f'{rel} still in sitemap (single answer pages left it on 13 Dec 2026)')
