@@ -909,6 +909,9 @@ async def main():
                          ('ugc-net-december-2026-notification.html', 'ugc-net'), ('ssc-gd-constable-2027-notification.html', 'ssc-gd-constable'),   # + UGC NET and SSC GD (W2 batch 13)
                          ('upsc-ese-2027-notification.html', 'upsc-ese')):   # + UPSC ESE (W2 batch 15)
             if f'{ge_}/syllabus-exam-pattern.html"' not in open(os.path.join(SITE, np_), encoding='utf-8').read(): errors.append(f'{np_}: no link to the {ge_} guide')
+        # W2 batch 16 (15 Dec 2026): TG LAWCET guide, both LLB groups, and the answer line naming TGCHE's preliminary key
+        _tl = open(os.path.join(SITE, 'tg-lawcet', 'syllabus-exam-pattern.html'), encoding='utf-8').read()
+        if 'LLB (3-year): questions per subject' not in _tl or 'preliminary key' not in _tl: errors.append('tg-lawcet guide: no 3-year LLB weightage table or key line')
         _ug = open(os.path.join(SITE, 'upsc-prelims', 'syllabus-exam-pattern.html'), encoding='utf-8').read()
         for lb_ in ('General Studies Paper I', 'CSAT Paper II'):
             if f'{lb_}: questions per subject' not in _ug: errors.append(f'upsc-prelims guide: no {lb_} weightage table')
