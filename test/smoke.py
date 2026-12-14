@@ -866,7 +866,9 @@ async def main():
         # ChatGPT traffic roadmap W2 (13 Dec 2026): exam guide pages /<exam>/syllabus-exam-pattern.html from src/exam-guides.json
         _gd = json.load(open(os.path.join(ROOT, 'src', 'exam-guides.json'), encoding='utf-8'))['guides']
         _llms = open(os.path.join(SITE, 'llms.txt'), encoding='utf-8').read()
+        _gdir = {'appsc-fso': 'appsc-forest-section-officer', 'appsc-fbo': 'appsc-forest-beat-officer'}   # exams whose folder is not their id (W2 batch 8, 14 Dec 2026)
         for g_ in _gd:
+            g_ = dict(g_, exam=_gdir.get(g_['exam'], g_['exam']))
             grel = f'{g_["exam"]}/syllabus-exam-pattern.html'
             gp = os.path.join(SITE, grel)
             if not os.path.exists(gp): errors.append(f'{grel}: guide page missing'); continue
@@ -892,7 +894,8 @@ async def main():
                          ('tnpsc-group-4-notification-2026.html', 'tnpsc-group-4'), ('tg-tet-notification-2027.html', 'tg-tet')):   # + TNPSC Group 4 and TG TET guides (exams in January 2027)
             if f'{ge_}/syllabus-exam-pattern.html"' not in open(os.path.join(SITE, np_), encoding='utf-8').read(): errors.append(f'{np_}: no link to the {ge_} guide')
         # W2 batch 7 (14 Dec 2026, month fast-track): CG Vyapam Group 2 (exam 10 Jan 2027) and OPSC ASO (17 Jan 2027); notification pages link the guides; OPSC's three paper groups
-        for np_, ge_ in (('cg-vyapam-group-2-notification-2026.html', 'cg-vyapam-group-2'), ('opsc-aso-notification-2026.html', 'opsc-aso')):
+        for np_, ge_ in (('cg-vyapam-group-2-notification-2026.html', 'cg-vyapam-group-2'), ('opsc-aso-notification-2026.html', 'opsc-aso'),
+                         ('appsc-fso-notification-2026.html', 'appsc-forest-section-officer'), ('appsc-fbo-notification-2026.html', 'appsc-forest-beat-officer')):   # + APPSC FSO and FBO (W2 batch 8)
             if f'{ge_}/syllabus-exam-pattern.html"' not in open(os.path.join(SITE, np_), encoding='utf-8').read(): errors.append(f'{np_}: no link to the {ge_} guide')
         _og = open(os.path.join(SITE, 'opsc-aso', 'syllabus-exam-pattern.html'), encoding='utf-8').read()
         for lb_ in ('Paper I General Awareness', 'Paper II Reasoning &amp; Mathematics', 'Paper III English &amp; Odia'):

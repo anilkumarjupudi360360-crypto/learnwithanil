@@ -1286,6 +1286,120 @@
       "src_note": "The facts are as read from OPSC's notice and advertisement for our notification page (16 November 2026); the plain-words syllabus follows the topics used to tag the papers on this site.",
       "site": "opsc.gov.in",
       "board": "OPSC"
+    },
+    {
+      "exam": "appsc-fso",
+      "updated": "14 December 2026",
+      "name": "APPSC Forest Section Officer",
+      "title": "APPSC FSO Syllabus & Exam Pattern 2026 (Topic Weightage from PYQs)",
+      "desc": "APPSC Forest Section Officer (FSO) 2026 syllabus and exam pattern from Notification 17/2026 (26 posts): qualifying English & Telugu test, three 150-mark papers with 1/3 negative, age 18–30, physical standards, walking test, pay, and topic weightage from {n} APPSC FSO papers.",
+      "h1": "APPSC Forest Section Officer syllabus and exam pattern 2026, with topic weightage from previous papers",
+      "lede": "The APPSC Forest Section Officer exam has a qualifying test in General English and General Telugu (100 questions) and three computer-based papers of 150 questions and 150 marks each, in 150 minutes: Paper I General Studies & Mental Ability, Paper II Mathematics (SSC standard) and Paper III General Forestry, with a third of a mark cut for each wrong answer. Then a qualifying walking test (men 25 km, women 16 km in 4 hours) and a medical test (APPSC Notification 17/2026, 16 October 2026, 26 posts; pay ₹32,670–1,01,970).",
+      "pattern_head": ["Paper", "Subject", "Questions · time · marks"],
+      "pattern": [
+        ["Qualifying test", "General English (50) and General Telugu (50), SSC standard", "100 · 100 minutes · 100"],
+        ["Paper I", "General Studies & Mental Ability", "150 · 150 minutes · 150"],
+        ["Paper II", "Mathematics (SSC standard)", "150 · 150 minutes · 150"],
+        ["Paper III", "General Forestry", "150 · 150 minutes · 150"]
+      ],
+      "pattern_note": "A third of a mark is deducted for each wrong answer. Candidates shortlisted 1:2 after the written test take the qualifying walking test and a medical examination. In the last recruitment (Notification 07/2025) APPSC first held a Screening Test on 7 September 2025 and then the Main Examination on 12 and 13 February 2026; all four papers are on this site.",
+      "syllabus_intro": "APPSC's notification gives the full syllabus. In plain words, with the topics used to tag the papers on this site:",
+      "syllabus": [
+        ["Paper I: General Studies", "Current affairs (national, international, Andhra Pradesh), general science and technology, history and culture of India and Andhra Pradesh, geography and environment, Indian polity and governance, the Indian and AP economy, and AP reorganisation issues."],
+        ["Paper I: Mental Ability", "Reasoning, arithmetic and data interpretation."],
+        ["Paper II: Mathematics (SSC standard)", "Arithmetic, number theory and logarithms, algebra, trigonometry, geometry, mensuration and statistics."],
+        ["Paper III: General Forestry", "Plant sciences, soils and geology, silviculture and agroforestry, ecosystems, wildlife and biodiversity, forest protection, forest utilization and NTFPs, forest mensuration and remote sensing, forest economics, policy and law, natural resources and water, environmental science, and survey and first aid."]
+      ],
+      "syllabus_note": "The counts below are from APPSC's FSO papers of the last recruitment (Notification 07/2025): the Screening Test of 7 September 2025 and the three Main Examination papers of 13 February 2026 (answers from APPSC's keys, as on each paper page).",
+      "eligibility": [
+        ["Qualification", "A bachelor's degree with Botany, Forestry, Horticulture, Zoology, Physics, Chemistry, Mathematics, Statistics, Geology or Agriculture as a subject, or B.E. in Chemical, Mechanical or Civil Engineering."],
+        ["Age", "18 to 30 years as on 1 July 2026, with the usual relaxations."],
+        ["Physical standards", "Men: height 163 cm, chest 84 cm with 5 cm expansion. Women: height 150 cm, chest 79 cm with 5 cm expansion. Height relaxed by 5 cm for STs and the listed hill communities."],
+        ["Fee", "₹250 application processing fee + ₹80 examination fee; SC, ST, BC, ex-servicemen and white-card families do not pay the ₹80 examination fee."],
+        ["Applications", "Online at psc.ap.gov.in from 16 October to 5 November 2026 (closed); district-wise posts in 16 districts."]
+      ],
+      "pay": "₹32,670 – 1,01,970 (Notification 17/2026).",
+      "selection": ["Written examination (computer-based): the qualifying English & Telugu test and Papers I, II and III; APPSC will announce the date.", "Walking test for candidates shortlisted 1:2 after the written test: men 25 km and women 16 km in 4 hours (qualifying).", "Medical examination, then selection by merit and the rules of reservation, district-wise."],
+      "groups": [
+        {"label": "Screening Test", "papers": ["fs25"]},
+        {"label": "Main Paper I General Studies & Mental Ability", "papers": ["fm26a"]},
+        {"label": "Main Paper II Mathematics", "papers": ["fm26b"]},
+        {"label": "Main Paper III General Forestry", "papers": ["fm26c"]}
+      ],
+      "auto_faq": ["Main Paper I General Studies & Mental Ability", "Main Paper III General Forestry"],
+      "faqs": [
+        ["What is the APPSC Forest Section Officer exam pattern?", "A qualifying test in General English and Telugu, then three papers of 150 questions and 150 marks each: General Studies & Mental Ability, Mathematics (SSC standard) and General Forestry, followed by a walking test."],
+        ["Is there negative marking in APPSC FSO?", "Yes. A third of a mark is deducted for each wrong answer."],
+        ["What is the age limit for APPSC FSO 2026?", "18 to 30 years as on 1 July 2026, with the usual relaxations."],
+        ["What is the APPSC FSO walking test?", "Men must walk 25 km and women 16 km in 4 hours. It is qualifying, for candidates shortlisted 1:2 after the written test."],
+        ["What is the APPSC FSO salary?", "The pay scale is ₹32,670 – 1,01,970 (Notification 17/2026)."]
+      ],
+      "links": [
+        ["APPSC Forest Section Officer notification 2026: posts, physical standards and fee", "/appsc-fso-notification-2026.html"]
+      ],
+      "source": ["https://psc.ap.gov.in/Documents/NotificationDocuments/FSODetailedNotification_172026.pdf", "APPSC Notification No. 17/2026 (Forest Section Officer, A.P. Forest Subordinate Service), 16 October 2026"],
+      "more_src": [
+        ["https://psc.ap.gov.in/Documents/NotificationDocuments/FSONotification_072025_22072025.pdf", "APPSC Notification No. 07/2025 (Forest Section Officer)"]
+      ],
+      "src_note": "The facts are as read from APPSC's notification for our notification page (6 December 2026); the plain-words syllabus follows the topics used to tag the papers on this site.",
+      "site": "psc.ap.gov.in",
+      "board": "APPSC"
+    },
+    {
+      "exam": "appsc-fbo",
+      "updated": "14 December 2026",
+      "name": "APPSC Forest Beat Officer",
+      "title": "APPSC FBO Syllabus & Exam Pattern 2026 (Topic Weightage from PYQs)",
+      "desc": "APPSC Forest Beat Officer (FBO) 2026 syllabus and exam pattern from Notification 18/2026 (23 posts): qualifying essay, two 100-mark papers with 1/3 negative, Intermediate qualification, age 18–30, physical standards, walking test, pay, and topic weightage from {n} APPSC FBO papers.",
+      "h1": "APPSC Forest Beat Officer syllabus and exam pattern 2026, with topic weightage from previous papers",
+      "lede": "The APPSC Forest Beat Officer exam has a qualifying essay (English, Telugu or Urdu, 50 marks) and two papers of 100 questions and 100 marks each, in 100 minutes: Paper I General Studies & Mental Ability and Paper II General Science & General Mathematics (SSC standard), with a third of a mark cut for each wrong answer. Then a qualifying walking test (men 25 km, women 16 km in 4 hours) and a medical test (APPSC Notification 18/2026, 16 October 2026, 23 posts; Intermediate pass; pay ₹25,220–80,910).",
+      "pattern_head": ["Paper", "Subject", "Questions · time · marks"],
+      "pattern": [
+        ["Qualifying", "Essay in English, Telugu or Urdu (descriptive)", "1 · 45 minutes · 50"],
+        ["Paper I", "General Studies & Mental Ability", "100 · 100 minutes · 100"],
+        ["Paper II", "General Science & General Mathematics (SSC standard)", "100 · 100 minutes · 100"]
+      ],
+      "pattern_note": "A third of a mark is deducted for each wrong answer. In the last recruitment (Notification 06/2025, Forest Beat Officer and Assistant Beat Officer) APPSC first held a Screening Test on 7 September 2025 and then the Main Examination on 9 and 10 February 2026; those papers are on this site.",
+      "syllabus_intro": "APPSC's notification gives the full syllabus. In plain words, with the topics used to tag the papers on this site:",
+      "syllabus": [
+        ["Paper I: General Studies", "Current affairs (national, international, Andhra Pradesh), general science and technology, history and culture of India and Andhra Pradesh, geography and environment, Indian polity and governance, the Indian and AP economy, and AP reorganisation issues."],
+        ["Paper I: Mental Ability", "Reasoning, arithmetic and data interpretation."],
+        ["Paper II: General Science", "School-level physics, chemistry and biology, health, and science and technology."],
+        ["Paper II: General Mathematics (SSC standard)", "Arithmetic, number theory and logarithms, algebra, trigonometry, geometry, mensuration and statistics."]
+      ],
+      "syllabus_note": "The counts below are from APPSC's FBO papers of the last recruitment (Notification 06/2025): the Screening Test of 7 September 2025 and the two Main Examination papers of February 2026 (answers from APPSC's keys, as on each paper page).",
+      "eligibility": [
+        ["Qualification", "A pass in the Intermediate examination or its equivalent."],
+        ["Age", "18 to 30 years as on 1 July 2026, with the usual relaxations."],
+        ["Physical standards", "Men: height 163 cm, chest 84 cm with 5 cm expansion. Women: height 150 cm, chest 79 cm with 5 cm expansion. Relaxations for STs and the listed hill communities; normal eyesight."],
+        ["Fee", "₹250 application processing fee + ₹80 examination fee; exemptions from the examination fee as in the notification."],
+        ["Applications", "Online at psc.ap.gov.in from 16 October to 5 November 2026 (closed); district-wide posts in 10 districts."]
+      ],
+      "pay": "₹25,220 – 80,910 (Notification 18/2026).",
+      "selection": ["Written examination: the qualifying essay and Papers I and II; APPSC will announce the date.", "Walking test: men 25 km and women 16 km in 4 hours (qualifying).", "Medical examination, then selection by merit and the rules of reservation, district-wide."],
+      "groups": [
+        {"label": "Screening Test", "papers": ["fb25"]},
+        {"label": "Main Paper I General Studies & Mental Ability", "papers": ["fbm26a"]},
+        {"label": "Main Paper II General Science & Mathematics", "papers": ["fbm26c"]}
+      ],
+      "auto_faq": ["Main Paper I General Studies & Mental Ability", "Main Paper II General Science & Mathematics"],
+      "faqs": [
+        ["What is the APPSC Forest Beat Officer exam pattern?", "A qualifying essay, then Paper I General Studies & Mental Ability and Paper II General Science & General Mathematics, each of 100 questions and 100 marks in 100 minutes, followed by a walking test."],
+        ["What is the qualification for APPSC FBO?", "A pass in the Intermediate examination or its equivalent, with the physical standards and the walking test."],
+        ["Is there negative marking in APPSC FBO?", "Yes. A third of a mark is deducted for each wrong answer."],
+        ["What is the age limit for APPSC FBO 2026?", "18 to 30 years as on 1 July 2026, with the usual relaxations."],
+        ["What is the APPSC FBO salary?", "The pay scale is ₹25,220 – 80,910 (Notification 18/2026)."]
+      ],
+      "links": [
+        ["APPSC Forest Beat Officer notification 2026: posts, physical standards and fee", "/appsc-fbo-notification-2026.html"]
+      ],
+      "source": ["https://psc.ap.gov.in/Documents/NotificationDocuments/FBODetailedNotification_182026.pdf", "APPSC Notification No. 18/2026 (Forest Beat Officer, A.P. Forest Subordinate Service), 16 October 2026"],
+      "more_src": [
+        ["https://psc.ap.gov.in/Documents/NotificationDocuments/FBO_ABO_Notification_14072025.pdf", "APPSC Notification No. 06/2025 (Forest Beat Officer and Assistant Beat Officer)"]
+      ],
+      "src_note": "The facts are as read from APPSC's notification for our notification page (6 December 2026); the plain-words syllabus follows the topics used to tag the papers on this site.",
+      "site": "psc.ap.gov.in",
+      "board": "APPSC"
     }
   ]
 }
