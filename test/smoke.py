@@ -882,6 +882,14 @@ async def main():
         # W2 batch 2 (14 Dec 2026): RRB NTPC, KPSC KAS, MPSC Group C, RRB Group D; each notification page links its guide; NTPC counts all four CBT groups
         for np_, ge_ in (('rrb-ntpc-2026-notification.html', 'rrb-ntpc'), ('kpsc-kas-notification-2026.html', 'kpsc-kas'), ('mpsc-group-c-notification-2026.html', 'mpsc-group-c'), ('rrb-group-d-result-2026.html', 'rrb-group-d')):
             if f'{ge_}/syllabus-exam-pattern.html"' not in open(os.path.join(SITE, np_), encoding='utf-8').read(): errors.append(f'{np_}: no link to the {ge_} guide')
+        # W2 batch 3 (14 Dec 2026): APPSC Group 2 (folder-less home: its own link spot), AP DSC, AP Police SI and Constable; notification pages link the guides
+        for np_, ge_ in (('appsc-group-2-notification-2026.html', 'appsc-group-2'), ('ap-dsc-2026-notification.html', 'ap-dsc'),
+                         ('ap-police-si-notification-2026.html', 'ap-police-si'), ('ap-police-constable-notification-2026.html', 'ap-police-constable')):
+            if f'{ge_}/syllabus-exam-pattern.html"' not in open(os.path.join(SITE, np_), encoding='utf-8').read(): errors.append(f'{np_}: no link to the {ge_} guide')
+        _dg = open(os.path.join(SITE, 'ap-dsc', 'syllabus-exam-pattern.html'), encoding='utf-8').read()
+        for lb_ in ('School Assistant Social Studies', 'Secondary Grade Teacher (SGT)', 'School Assistant Mathematics', 'Physical Education Teacher (PET)'):
+            if f'{lb_}: questions per subject' not in _dg: errors.append(f'ap-dsc guide: no {lb_} weightage table')
+        if _dg.count('"@type": "Question"') != 8: errors.append('ap-dsc guide: expected 8 FAQ entries (5 written + 3 counted)')
         # W1 (14 Dec 2026): answer-first PYQs pages from src/pyq-pages.json (exact-match title, byline + Updated, table of every paper, FAQPage)
         for e_ in json.load(open(os.path.join(ROOT, 'src', 'pyq-pages.json'), encoding='utf-8'))['pages']:
             prel = f'{e_}/pyqs.html'

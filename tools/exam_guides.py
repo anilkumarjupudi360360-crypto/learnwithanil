@@ -114,7 +114,8 @@ def page(B, conf, papers, questions, G):
     sline = _summary_line(G, G['name'], first[0], first[1]) if first else ''
     src_url, src_name = G['source']
     by = (f'<p class="gd-by">By <a href="/about.html">Jupudi Anil Kumar</a>, Learn with Anil · Updated {esc(G["updated"])} · '
-          f'Rules from <a href="{esc(src_url)}" rel="nofollow">{esc(src_name)}</a>; question counts from the {npapers} official {esc(G["board"])} papers on this site.</p>')
+          f'Rules from <a href="{esc(src_url)}" rel="nofollow">{esc(src_name)}</a>; question counts from the '
+          + (f'only official {esc(G["board"])} paper' if npapers == 1 else f'{npapers} official {esc(G["board"])} papers') + ' on this site.</p>')
     body = [CSS, by]
     if sline: body.append(f'<div class="gd-sum"><p><b>From the previous papers:</b> {esc(sline)} Full tables below.</p></div>')
     # 2. pattern
@@ -134,7 +135,7 @@ def page(B, conf, papers, questions, G):
     body.append('<h2 id="selection">Selection process</h2><ol>' + ''.join(f'<li>{esc(x)}</li>' for x in G['selection']) + '</ol>')
     # 7-8. topic weightage (counted from the site's own subject tags)
     body.append(f'<h2 id="weightage">Topic weightage from {esc(G["name"])} previous papers</h2>'
-                f'<p>Every question of the {npapers} official papers on this site is tagged with its subject and topic. The tables count those tags: how many questions each '
+                f'<p>Every question of the {"only official paper" if npapers == 1 else str(npapers) + " official papers"} on this site is tagged with its subject and topic. The tables count those tags: how many questions each '
                 f'subject got in each paper, its share of all questions, and the topics asked most. Use them to decide where your study hours go. '
                 f'Tap a subject to practise its previous questions.</p>')
     for label, W in Ws: body.append(_weight_html(B, conf, label, W))
@@ -148,7 +149,9 @@ def page(B, conf, papers, questions, G):
         body.append(f'<h2>More on {esc(G["name"])}</h2><ul>' + ''.join(f'<li><a href="{esc(u)}">{esc(t)}</a></li>' for t, u in G['links']) + '</ul>')
     # FAQ: the questions students ask; the last ones are answered from the counts above
     faqs = [tuple(x) for x in G.get('faqs', [])]
+    auto = G.get('auto_faq')   # optional list of group labels that get the counted FAQ (14 Dec 2026: AP DSC has 10 groups; one FAQ each would repeat itself)
     for label, W in Ws:
+        if auto is not None and label not in auto: continue
         if W['total'] and W['rows']:
             (s, n) = W['rows'][0]
             tt = W['topics'][0] if W['topics'] else None

@@ -5879,6 +5879,11 @@ def main():
                          f'    <div class="card" style="padding:16px 20px"><h3 style="margin:0 0 8px">Previous year question papers with answers</h3><ul style="margin:0 0 14px;padding-left:20px;line-height:1.8">{_pl}</ul>'
                          + (f'<h3 style="margin:0 0 8px">Subject-wise previous year questions</h3><ul style="margin:0 0 14px;padding-left:20px;line-height:1.8">{_sl}</ul>' if _sl else '')
                          + f'{_ml}</div>\n  </section>\n\n')
+        elif papers and is_root and conf['id'] in GUIDES:   # APPSC Group-II (folder-less exam): its home links its guide too (ChatGPT roadmap W2, 14 Dec 2026)
+            _sn = esc(conf.get('seo') or conf['short'])
+            pyq_links = (f'  <section class="wrap section" id="pyq-links">\n    <div class="section-title"><h2>{_sn} syllabus, exam pattern and PYQs</h2></div>\n'
+                         f'    <div class="card" style="padding:16px 20px"><p style="margin:0 0 8px"><a href="/{exam_guides.rel_of(conf)}">{esc(GUIDES[conf["id"]]["name"])} syllabus &amp; exam pattern, '
+                         f'with topic weightage from previous papers</a></p><p style="margin:0"><a href="{conf["pb"]}pyqs.html">All {_sn} PYQs on one page</a></p></div>\n  </section>\n\n')
         faq = conf['faq'](total, len(papers))
         _nm, _mk = mock_total(conf['id']), MOCK_PACKS.get(conf['id'])   # Anil, 22 Nov 2026: the counts must show up when someone asks an AI search about the exam
         if _nm or total:

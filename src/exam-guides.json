@@ -487,6 +487,261 @@
       ],
       "site": "rrb.indianrailways.gov.in and your regional RRB website",
       "board": "RRB"
+    },
+    {
+      "exam": "appsc-group-2",
+      "updated": "14 December 2026",
+      "name": "APPSC Group 2",
+      "title": "APPSC Group 2 Syllabus & Exam Pattern 2026 (Topic Weightage from PYQs)",
+      "desc": "APPSC Group 2 2026 (Notification 37/2026, 720 posts) syllabus and exam pattern: 150-mark screening test, two 150-mark Mains papers (1/3 negative), age 18–44, pay scales, and subject-wise topic weightage counted from {n} previous APPSC Group 2 papers.",
+      "h1": "APPSC Group 2 syllabus and exam pattern 2026, with topic weightage from previous papers",
+      "lede": "APPSC Group 2 starts with a screening test of 150 questions for 150 marks in 150 minutes (Indian History, Geography, Indian Society, Current Affairs and Mental Ability, 30 marks each), then two computer-based Mains papers of 150 questions and 150 marks each: Paper I on the social and cultural history of Andhra Pradesh and the Indian Constitution, Paper II on the Indian and AP economy and science and technology. One-third of a mark is cut for each wrong answer, and the selection is on the Mains marks (APPSC Notification 37/2026, 720 posts; screening test on 21 February 2027).",
+      "pattern_head": ["Stage", "What it covers", "Questions · marks · time", "Rule"],
+      "pattern": [
+        ["1. Screening test (offline, OMR)", "Indian History, Geography, Indian Society, Current Affairs and Mental Ability, 30 marks each", "150 questions · 150 marks · 150 min", "Qualifying only: 50 candidates per vacancy go to the Mains"],
+        ["2. Mains Paper I (online, CBRT)", "Social and cultural history of Andhra Pradesh; general overview of the Indian Constitution", "150 questions · 150 marks · 150 min", "Counted in the merit"],
+        ["Mains Paper II (online, CBRT)", "Indian and Andhra Pradesh economy; science and technology", "150 questions · 150 marks · 150 min", "Counted in the merit"],
+        ["3. Computer Proficiency Test", "Office automation with computers and related software, for the candidates shortlisted after the Mains", "100 marks · 60 min", "Qualifying: OC 40, BC 35, SC, ST and PwBD 30 marks"]
+      ],
+      "pattern_note": "One-third of a question's marks is deducted for each wrong answer, in the screening test and in both Mains papers. The screening marks only decide who writes the Mains; the final merit is on Mains Papers I and II (300 marks). The pattern is the same as in the previous recruitment (Notification 11/2023), so the 2024 screening test and the 2025 Mains papers on this site are the closest practice you can get.",
+      "syllabus_intro": "APPSC's syllabus has five screening subjects and four Mains sections. In plain words, with the subject tags used on this site:",
+      "syllabus": [
+        ["Screening: Indian History (30 marks)", "Ancient, medieval and modern India, including the freedom struggle."],
+        ["Screening: Geography (30 marks)", "Geography of India and Andhra Pradesh, and general world geography."],
+        ["Screening: Indian Society (30 marks)", "The structure of Indian society, social issues, and welfare policies for weaker sections."],
+        ["Screening: Current Affairs (30 marks)", "Major events and issues of Andhra Pradesh, India and the world."],
+        ["Screening: Mental Ability (30 marks)", "Logical reasoning, analytical ability and data interpretation."],
+        ["Mains Paper I", "Social and cultural history of Andhra Pradesh, and a general overview of the Indian Constitution (rights, the union and state governments, federalism, local government)."],
+        ["Mains Paper II", "The Indian economy and the economy of Andhra Pradesh, and science and technology (including health and biotechnology, and environment and ecology)."]
+      ],
+      "syllabus_note": "The full topic-wise syllabus is in the APPSC notification on psc.ap.gov.in. The counts below are from the official papers on this site; the 2019 papers are of the old pattern (Notification 25/2018), so they are shown separately.",
+      "eligibility": [
+        ["Qualification", "A bachelor's degree from a recognised university. Assistant Section Officer (Finance) needs a degree in mathematics, economics or commerce; Assistant Section Officer (Law) a law degree; Senior and Junior Accountant a degree plus a computer qualification."],
+        ["Age", "18 to 44 years as on 1 July 2026. Prohibition and Excise Sub-Inspector: 18 to 30. Municipal Commissioner Grade-III: 21 to 44. Sub-Registrar Grade-II: 20 to 44."],
+        ["Age relaxation", "5 years for SC, ST, BC and EWS; 10 years for persons with disabilities; 3 years plus their service for ex-servicemen; up to 5 years for regular AP government employees."],
+        ["Fee", "₹250 application processing fee + ₹80 examination fee. AP's SC, ST and BC candidates, persons with disabilities, ex-servicemen, white-card holders and unemployed youth pay only the ₹250."],
+        ["Last date", "Online applications until 21 December 2026, 11:59 pm (extended from 11 December)."]
+      ],
+      "pay_head": ["Post", "Pay scale (₹ per month)"],
+      "pay_table": [
+        ["Municipal Commissioner Grade-III, Deputy Mandal Parishad Development Officer, Assistant Registrar of Co-operative Societies", "45,830 – 1,30,580"],
+        ["Deputy Tahsildar, Sub-Registrar Grade-II", "44,570 – 1,27,480"],
+        ["Prohibition and Excise Sub-Inspector, Assistant Section Officer", "40,970 – 1,24,380"],
+        ["Senior Accountant", "34,580 – 1,07,210"],
+        ["Junior Accountant, Junior Office Assistant", "25,220 – 80,910"]
+      ],
+      "pay": "The pay of the GST Officer post is given differently in different summaries of the notification, so check it in the notification itself.",
+      "selection": ["Screening test (offline, OMR) on 21 February 2027: qualifying only; candidates are admitted to the Mains in the ratio of 50 to each vacancy.", "Mains Papers I and II (computer-based, 300 marks in all): the merit list is made from these marks.", "Computer Proficiency Test (100 marks, qualifying) for the candidates provisionally shortlisted after the Mains.", "Posts are allotted by Mains merit and the rules of reservation."],
+      "groups": [
+        {"label": "Screening Test", "papers": ["s2024"]},
+        {"label": "Mains Paper I", "papers": ["m2025p1"]},
+        {"label": "Mains Paper II", "papers": ["m2025p2"]},
+        {"label": "Old-pattern Screening Test", "papers": ["s2019"]},
+        {"label": "Old-pattern Mains", "papers": ["m2019p1", "m2019p2", "m2019p3"]}
+      ],
+      "auto_faq": ["Screening Test", "Mains Paper I", "Mains Paper II"],
+      "faqs": [
+        ["What is the APPSC Group 2 screening test syllabus?", "Five subjects of 30 marks each: Indian History, Geography, Indian Society, Current Affairs and Mental Ability, 150 questions in 150 minutes, on an OMR sheet."],
+        ["Is there negative marking in APPSC Group 2?", "Yes. One-third of a question's marks is deducted for each wrong answer, in the screening test and in both Mains papers."],
+        ["Do the APPSC Group 2 screening marks count for the final selection?", "No. The screening test only shortlists candidates for the Mains, 50 for each vacancy. The final merit is on Mains Papers I and II (300 marks)."],
+        ["What is the age limit for APPSC Group 2 2026?", "18 to 44 years as on 1 July 2026 for most posts; 18 to 30 for Prohibition and Excise Sub-Inspector, 21 to 44 for Municipal Commissioner Grade-III and 20 to 44 for Sub-Registrar Grade-II, with 5 years' relaxation for SC, ST, BC and EWS and 10 years for persons with disabilities."],
+        ["When is the APPSC Group 2 screening test?", "On 21 February 2027, offline on an OMR sheet, for the 720 posts of Notification 37/2026. APPSC will announce the Mains date later."]
+      ],
+      "links": [
+        ["APPSC Group 2 notification 2026: 720 posts, last date 21 December", "/appsc-group-2-notification-2026.html"],
+        ["APPSC Group 2 mock tests (Bahubali Test Series)", "/appsc-group-2/mocks/"]
+      ],
+      "source": ["https://psc.ap.gov.in/Documents/NotificationDocuments/Group_II_372026.pdf", "APPSC Notification No. 37/2026 (Group-II Services): brief notification of 13 October 2026 and detailed notification of 10 November 2026"],
+      "more_src": [
+        ["https://www.freejobalert.com/articles/appsc-group-ii-recruitment-2026-3073316", "FreeJobAlert: summary of the detailed notification (age, fee, qualifications, pattern, Mains ratio, Computer Proficiency Test, pay scales)"],
+        ["https://www.projobalert.com/appsc-group-2-recruitment-2026-apply-online-for-720-executive-non-executive-posts/", "ProJobAlert: summary of the detailed notification (age, fee, qualifications, Mains pattern, Computer Proficiency Test, pay scales)"],
+        ["https://education.sakshi.com/en/group-2/education-news/appsc-group-2-screening-test-2026-date-released-check-exam-pattern-syllabus-202374", "Sakshi Education, 11 November 2026: screening test 21 February 2027, pattern"],
+        ["https://www.thehansindia.com/news/cities/amaravati/appsc-releases-group-2-notification-for-720-vacancies-1140993", "The Hans India, 11 November 2026: 720 posts, screening test (OMR) and Mains (online)"],
+        ["https://www.ntnews.com/notifications/appsc-group-2-application-deadline-extended-opportunity-available-until-december-21-2582653", "Namasthe Telangana, 12 December 2026: last date extended to 21 December 2026"]
+      ],
+      "src_note": "APPSC's own PDF could not be opened from our tools, so the age limits, fee, qualifications, Mains ratio, Computer Proficiency Test marks and pay scales are taken from two summaries of the detailed notification that agree with each other (FreeJobAlert, ProJobAlert); the pattern and dates also from Sakshi Education and The Hans India.",
+      "site": "psc.ap.gov.in",
+      "board": "APPSC"
+    },
+    {
+      "exam": "ap-dsc",
+      "updated": "14 December 2026",
+      "name": "AP DSC",
+      "title": "AP DSC Syllabus & Exam Pattern 2026 (Topic Weightage from PYQs)",
+      "desc": "AP DSC 2026 (APTRT) syllabus and exam pattern for SGT, School Assistant and PET: 160 questions for 80 marks in 2 h 30 min, no negative marking, 80% test + 20% TET, age 18–44, and topic weightage counted from {n} Mega DSC 2025 papers.",
+      "h1": "AP DSC 2026 syllabus and exam pattern, with topic weightage from previous papers",
+      "lede": "The AP DSC 2026 Teacher Recruitment Test is a computer-based test: for SGT and School Assistant posts it has 160 questions for 80 marks in 2 hours 30 minutes (half a mark each, no negative marking), and your final marks are 80% from this test and 20% from your TET score; School Assistant (Physical Education) has 200 questions for 100 marks in 3 hours, with no TET weightage (School Education Notification No.01/DSC-TRC-1/2026, 5 November 2026, 2,721 posts). The test begins on 26 December 2026; the subject-wise timetable is on tet2dsc.apcfss.in.",
+      "pattern_head": ["Post", "Parts of the test", "Questions · marks · time", "TET weightage"],
+      "pattern": [
+        ["Secondary Grade Teacher (SGT)", "GK & current affairs 16, perspectives in education 8, educational psychology 16, then 16 content + 8 methodology questions each for Language-I (Telugu), English, Mathematics, Science and Social Studies", "160 questions · 80 marks · 2 h 30 min", "20% (80% test + 20% TET)"],
+        ["School Assistant (languages and subjects)", "GK & current affairs 20, perspectives in education 10, classroom implications of educational psychology 10, subject content 80, subject methodology 40", "160 questions · 80 marks · 2 h 30 min", "20% (80% test + 20% TET)"],
+        ["School Assistant (Physical Education)", "GK & current affairs 10, perspectives in education 10, physical education pedagogy 40, physical education content 140", "200 questions · 100 marks · 3 hours", "None: test marks only"],
+        ["SA and SGT (Special Education)", "The special-education syllabus 2026", "160 questions · 80 marks · 2 h 30 min", "20%"],
+        ["TGT (residential societies)", "English proficiency test (qualifying, non-language posts) + Paper II", "160 questions · 80 marks · 2 h 30 min", "20%"],
+        ["PGT (residential societies)", "English proficiency test (qualifying, non-language posts) + Paper II: GK 20, perspectives 20, psychology 20, content 100, methodology 40", "200 questions · 100 marks · 3 hours", "None"],
+        ["Principal, Physical Director and PET (societies)", "Principal: English proficiency test (100 questions, qualifying) + Paper II", "200 questions · 100 marks · 3 hours", "None"]
+      ],
+      "pattern_note": "Each question carries half a mark and there is no negative marking. The English proficiency test is only a qualifying test (60 marks for OC, BC and EWS; 50 for SC, ST, PwBD and ex-servicemen): if you do not clear it, Paper II is not valued. The 2025 papers counted below had the same parts and question numbers for SGT, School Assistant and Physical Education.",
+      "syllabus_intro": "Every DSC paper has the same general parts, then the content and the teaching methods of your subject. In plain words, with the subject tags used on this site:",
+      "syllabus": [
+        ["General Knowledge & Current Affairs (all posts)", "Current events of India, the world and Andhra Pradesh, and general knowledge: history and culture, geography and environment, polity and economy, science and technology."],
+        ["Perspectives in Education", "History of education and educational thinkers, the teacher's professional growth, present-day concerns in education, and the acts, rights, commissions and policies on education, including inclusive education."],
+        ["Educational Psychology", "Growth and development of children, learning and its theories, intelligence and individual differences, motivation and personality, and child-centred teaching and assessment."],
+        ["Content: SGT", "Language-I (Telugu), English, Mathematics, Science and Social Studies, at the level of Classes III to VIII."],
+        ["Content: School Assistant", "Your subject (Telugu, Hindi, English, Mathematics, Physical Science, Biological Science or Social Studies) from Class VI to Intermediate level."],
+        ["Methodology", "How to teach your subject in class: its teaching methods, planning and evaluation."],
+        ["Physical Education (SA PE and PET)", "Physical education pedagogy and content: history and the Olympic movement, anatomy and physiology, health and sports injuries, training and officiating, organisation and management."]
+      ],
+      "syllabus_note": "The subject-wise DSC-2026 syllabus PDFs are on tet2dsc.apcfss.in. The counts on this page are from the Mega DSC 2025 papers on Learn with Anil (12 papers of 2025).",
+      "eligibility": [
+        ["Age", "18 to 44 years as on 1 July 2026; up to 49 for SC, ST, BC and EWS candidates and 54 for persons with benchmark disabilities. Ex-servicemen deduct their armed-forces service plus three years."],
+        ["SGT qualification", "Intermediate with 50% (45% for SC, ST, BC and PwBD) and a two-year D.Ed / D.El.Ed (or B.El.Ed)."],
+        ["School Assistant qualification", "A degree in the subject with 50% (45%) and a B.Ed with that methodology (as in 2025; check the post-wise qualification table of the notification)."],
+        ["TET", "An APTET or CTET pass is needed for SGT and School Assistant posts (except Physical Education): 90 of 150 for OC and EWS, 75 for BC, 60 for SC, ST, PwBD and ex-servicemen. The Special TET of August 2026 for in-service teachers cannot be used; the regular AP TET of June 2026 can."],
+        ["Qualifying date", "Qualifications must be held as on 5 November 2026, the date of the detailed notification."],
+        ["Fee", "₹1,000 for each post applied for (applications closed on 30 November 2026)."]
+      ],
+      "selection": ["Computer-based test for your post, in sessions from 26 December 2026 (subject-wise timetable on tet2dsc.apcfss.in).", "Initial key on the 2nd day after the last exam; objections within 7 days; final key 7 days after the last date for objections.", "Merit list (marks) 7 days after the final key: 80% test marks + 20% TET weightage for SGT and School Assistant posts (except Physical Education); test marks only for School Assistant (Physical Education).", "Minimum aggregate to be considered: 40% for OC and EWS, 35% for BC, 30% for SC, ST and PwBD.", "Selection is district-wise for government, ZP, MPP and municipal schools (society-wise for the residential societies), by merit and the rules of reservation."],
+      "groups": [
+        {"label": "School Assistant Social Studies", "papers": ["sass25", "sass25b", "sass25c"]},
+        {"label": "Secondary Grade Teacher (SGT)", "papers": ["sgt25a"]},
+        {"label": "School Assistant Mathematics", "papers": ["samat25"]},
+        {"label": "School Assistant Physical Science", "papers": ["saps25"]},
+        {"label": "School Assistant Biological Science", "papers": ["sabs25"]},
+        {"label": "School Assistant English", "papers": ["saeng25"]},
+        {"label": "School Assistant Telugu", "papers": ["satel25"]},
+        {"label": "School Assistant Hindi", "papers": ["sahin25"]},
+        {"label": "School Assistant Physical Education", "papers": ["sape25"]},
+        {"label": "Physical Education Teacher (PET)", "papers": ["pet25"]}
+      ],
+      "auto_faq": ["School Assistant Social Studies", "School Assistant Mathematics", "School Assistant Physical Education"],
+      "faqs": [
+        ["Is there negative marking in AP DSC 2026?", "No. Each question carries half a mark and no marks are cut for wrong answers."],
+        ["How are AP DSC final marks calculated?", "For SGT and School Assistant posts (except Physical Education): 80% from the DSC computer-based test and 20% from your TET score. For School Assistant (Physical Education), the merit is on the test marks only."],
+        ["What is the age limit for AP DSC 2026?", "18 to 44 years as on 1 July 2026; up to 49 for SC, ST, BC and EWS candidates and up to 54 for persons with benchmark disabilities."],
+        ["Is TET compulsory for AP DSC 2026?", "Yes for SGT and School Assistant posts (except Physical Education): you need an APTET or CTET pass (90 of 150 for OC and EWS, 75 for BC, 60 for SC, ST, PwBD and ex-servicemen). The Special TET of August 2026 for in-service teachers cannot be used."],
+        ["When does the AP DSC 2026 exam start?", "The computer-based test begins on 26 December 2026 (moved from 20 December, as the DSC convener announced on 5 December 2026). The subject-wise timetable and the hall tickets are on tet2dsc.apcfss.in."]
+      ],
+      "links": [
+        ["AP DSC 2026 notification: 2,721 posts, district-wise vacancies and dates", "/ap-dsc-2026-notification.html"],
+        ["AP DSC SGT 2026: pattern, 2025 paper and mock tests", "/ap-dsc/sgt.html"],
+        ["AP DSC School Assistant Social Studies 2026: papers and mock tests", "/ap-dsc/sa-social-studies.html"],
+        ["AP DSC mock tests (Akshara DSC test series)", "/ap-dsc/mock-test.html"]
+      ],
+      "source": ["https://tet2dsc.apcfss.in/DSC2026/notifications/School%20Education%20Notification.pdf", "School Education Notification No.01/DSC-TRC-1/2026 (DSC-2026), dated 5 November 2026, with its Information Bulletin"],
+      "more_src": [
+        ["https://tet2dsc.apcfss.in/DSC2026/DSC-2026%20Press%20Note%20English.pdf", "School Education Department press note on DSC-2026, 13 October 2026"],
+        ["https://tet2dsc.apcfss.in/DSC2026/notifications/DSC-2026%20Socities%20Notification.pdf", "Brief Notification No.3/DSC-2026 (residential societies)"],
+        ["https://tet2dsc.apcfss.in/DSC-PDF/Syllabus-2026/Special%20Education%20DSC%20-%202026.pdf", "Special Education DSC syllabus 2026"],
+        ["https://www.andhrajyothy.com/2026/andhra-pradesh/ap-dsc-2026-exam-schedule-changed-from-december-26-1582609.html", "Andhra Jyothy, 5 December 2026: DSC-2026 exams from 26 December (convener M.V. Krishna Reddy)"],
+        ["https://tv9telugu.com/career-jobs/ap-dsc-2026-exams-postponed-new-exam-dates-announced-check-latest-schedule-update-1974210.html", "TV9 Telugu, 6 December 2026: exams to begin 26 December"]
+      ],
+      "site": "tet2dsc.apcfss.in",
+      "board": "AP School Education Department"
+    },
+    {
+      "exam": "ap-police-si",
+      "updated": "14 December 2026",
+      "name": "AP Police SI",
+      "title": "AP Police SI Syllabus & Exam Pattern 2026 (Topic Weightage from PYQs)",
+      "desc": "AP Police SI 2026 (SLPRB AP, 378 posts) syllabus and exam pattern: two 100-mark prelims papers, the Final Written Examination, no negative marking, age 21–27, height and PET standards, and topic weightage counted from {n} previous SLPRB SI papers.",
+      "h1": "AP Police SI syllabus and exam pattern 2026, with topic weightage from previous papers",
+      "lede": "The AP Police SI exam starts with a Preliminary Written Test of two objective papers, Arithmetic & Reasoning and General Studies, of 100 questions and 100 marks each in 3 hours each, with no negative marking; it only qualifies you for the physical tests and the Final Written Examination, where SI (Civil) selection is on Papers III (Arithmetic & Reasoning) and IV (General Studies), 200 marks each (SLPRB AP notification Rc.No.81/2026, 16 September 2026, 378 posts). SLPRB will announce the application and exam dates in a press note.",
+      "pattern_head": ["Stage", "Paper", "Questions · marks · time", "Rule"],
+      "pattern": [
+        ["1. Preliminary Written Test", "Paper I: Arithmetic (SSC standard) and Test of Reasoning / Mental Ability", "100 questions · 100 marks · 3 hours", "Qualifying"],
+        ["Preliminary Written Test", "Paper II: General Studies (degree standard)", "100 questions · 100 marks · 3 hours", "Qualifying"],
+        ["2. PMT and PET", "Height and chest (women: height and weight); 1,600 m run, 100 m run, long jump", "—", "Qualifying for SI (Civil); the PET carries 100 marks for RSI (AR) and SPF"],
+        ["3. Final Written Examination", "Paper I English and Paper II Telugu or Urdu (descriptive)", "100 + 100 marks", "Qualifying"],
+        ["Final Written Examination", "Paper III Arithmetic & Reasoning and Paper IV General Studies (objective, 200 questions each)", "200 + 200 marks", "Counted for selection"]
+      ],
+      "pattern_note": "No marks are deducted for wrong answers. Each paper must be qualified: 40% for OC (and EWS), 35% for BC, 30% for SC and ST. SI (Civil) selection is on Papers III and IV of the Final Written Examination; for RSI (AR) and SPF the PET marks are added.",
+      "syllabus_intro": "SLPRB's syllabus for the written tests has three parts. In plain words, with the subject tags used on this site:",
+      "syllabus": [
+        ["Arithmetic (SSC standard)", "Number system, simple and compound interest, ratio and proportion, average, percentage, profit and loss, time and work, work and wages, time and distance, clocks and calendars, partnership, mensuration."],
+        ["Test of Reasoning / Mental Ability", "Verbal and non-verbal reasoning, analogies, similarities and differences, spatial visualisation and orientation, problem solving, analysis, judgement, decision making, visual memory."],
+        ["General Studies (degree standard)", "General science and recent developments in science, technology and the environment; current events of national and international importance; history of India and the Indian National Movement; geography of India; Indian polity and economy, including rural development, planning and economic reforms."],
+        ["English and Telugu or Urdu (final exam)", "Descriptive language papers of the Final Written Examination: they must be passed, but SI (Civil) selection is on Papers III and IV."]
+      ],
+      "syllabus_note": "Syllabus from the SLPRB AP notification of 16 September 2026. The counts on this page are from the 2023 Preliminary Written Test papers.",
+      "eligibility": [
+        ["Qualification", "A degree from a university recognised in India, as on 1 July 2026. SC and ST candidates who passed Intermediate and studied a degree are also eligible."],
+        ["Age", "21 to 27 years as on 1 July 2026 (born between 2 July 1999 and 1 July 2005), relaxed by up to 5 years for SC, ST, BC and EWS candidates and for AP government employees."],
+        ["Fee", "₹600; ₹300 for SC and ST candidates of AP (non-local candidates pay ₹600 as open category)."],
+        ["Height and chest", "Men: height at least 167.6 cm and chest 86.3 cm with 5 cm expansion. Women: height 152.5 cm and weight 40 kg. Lower heights for Aboriginal ST candidates of the agency areas."],
+        ["Physical test (PET)", "1,600 m run in 8 minutes (women 10 min 30 s), 100 m in 15 seconds (women 18 s), long jump 3.80 m (women 2.75 m). SI (Civil): the 1,600 m run and one of the other two; RSI (AR) and SPF: all three."]
+      ],
+      "selection": ["Preliminary Written Test (Papers I and II): qualifying only; each paper must be passed (40% for OC and EWS, 35% for BC, 30% for SC and ST).", "Physical measurement test (PMT) and physical efficiency test (PET): qualifying for SI (Civil); for RSI (AR) and SPF the PET carries 100 marks.", "Final Written Examination: Papers I (English) and II (Telugu or Urdu) qualifying; Papers III and IV, 200 marks each.", "Merit: SI (Civil) on Papers III and IV; RSI (AR) and SPF on Papers III and IV plus the PET marks. SI (Civil) and RSI (AR) posts are filled zone-wise, by merit and the rules of reservation."],
+      "groups": [
+        {"label": "Preliminary Written Test, Paper I (Arithmetic & Reasoning)", "papers": ["a2023s1"]},
+        {"label": "Preliminary Written Test, Paper II (General Studies)", "papers": ["a2023s2"]}
+      ],
+      "faqs": [
+        ["Is there negative marking in the AP Police SI exam?", "No. SLPRB AP does not deduct marks for wrong answers in the written tests."],
+        ["Do AP Police SI prelims marks count in the final selection?", "No. The Preliminary Written Test only qualifies you for the physical tests and the Final Written Examination. SI (Civil) merit is on Final Papers III (Arithmetic & Reasoning) and IV (General Studies), 200 marks each."],
+        ["What is the age limit for AP Police SI 2026?", "21 to 27 years as on 1 July 2026 (born between 2 July 1999 and 1 July 2005), with up to 5 years' relaxation for SC, ST, BC and EWS candidates and AP government employees."],
+        ["What are the qualifying marks in the AP Police SI exam?", "40% for OC and EWS, 35% for BC and 30% for SC and ST, in each paper."],
+        ["How many AP Police SI posts are there in 2026?", "378: 253 SCT SI (Civil), 116 SCT Reserve SI (AR) and 9 SI in the Special Protection Force (SLPRB AP notification of 16 September 2026)."]
+      ],
+      "links": [
+        ["AP Police SI notification 2026: 378 posts, eligibility and pattern", "/ap-police-si-notification-2026.html"],
+        ["AP Police SI mock tests", "/ap-police-si/mock-test.html"]
+      ],
+      "source": ["https://slprb.ap.gov.in/2026_PDFS/SLPRB_AP_SI_Notification_2026.pdf", "SLPRB AP Notification Rc.No.81/SLPRB/Rect.1/2026 (SCT SI Civil, RSI AR and SI SPF), dated 16 September 2026"],
+      "site": "slprb.ap.gov.in",
+      "board": "SLPRB AP"
+    },
+    {
+      "exam": "ap-police-constable",
+      "updated": "14 December 2026",
+      "name": "AP Police Constable",
+      "title": "AP Police Constable Syllabus & Exam Pattern 2026 (Topic Weightage from PYQs)",
+      "desc": "AP Police Constable 2026 (SLPRB AP, 1,156 posts) syllabus and exam pattern: 200-mark preliminary and final written tests, no negative marking, age 18–24, height and PET standards, and topic weightage counted from the official SLPRB prelims paper.",
+      "h1": "AP Police Constable syllabus and exam pattern 2026, with topic weightage from the previous paper",
+      "lede": "The AP Police Constable exam has a Preliminary Written Test of 200 objective questions for 200 marks in 3 hours, at Intermediate standard, with no negative marking; it only qualifies you for the physical tests, and the merit is made from the Final Written Examination of 200 marks on the same syllabus (for PC (AR) the final test is of 100 marks and the PET adds 100) (SLPRB AP notification Rc.No.91/2026, 16 September 2026, 1,156 posts). SLPRB will announce the application and exam dates in a press note.",
+      "pattern_head": ["Stage", "Paper", "Questions · marks · time", "Rule"],
+      "pattern": [
+        ["1. Preliminary Written Test", "One objective paper, Intermediate standard", "200 questions · 200 marks · 3 hours", "Qualifying only"],
+        ["2. PMT and PET", "Height and chest (women: height and weight); 1,600 m run, 100 m run, long jump", "—", "Qualifying; the PET carries 100 marks for PC (AR)"],
+        ["3. Final Written Examination", "One objective paper, same syllabus", "200 questions · 200 marks (PC (AR): 100) · 3 hours", "Counted for selection"]
+      ],
+      "pattern_note": "No marks are deducted for wrong answers. Qualifying marks in each written test: 40% for OC (and EWS), 35% for BC, 30% for SC and ST. Preliminary marks do not count for selection.",
+      "syllabus_intro": "The syllabus is the same for the preliminary and the final written test. In plain words, with the subject tags used on this site:",
+      "syllabus": [
+        ["English", "Questions on English, printed in English even in the Telugu and Urdu versions of the paper."],
+        ["Arithmetic", "Arithmetic at SSC (Class 10) standard."],
+        ["Test of Reasoning / Mental Ability", "Reasoning and mental ability questions."],
+        ["General Science", "Everyday science."],
+        ["History and culture", "History of India, Indian culture and the Indian National Movement."],
+        ["Geography, polity and economy", "Indian geography, polity and economy."],
+        ["Current events", "Current events of national and international importance."]
+      ],
+      "syllabus_note": "Syllabus from the SLPRB AP notification of 16 September 2026. The counts on this page are from the 2023 Preliminary Written Test, the only official AP constable paper on the site so far.",
+      "eligibility": [
+        ["Qualification", "Intermediate or an equivalent examination passed as on 1 July 2026. SC and ST candidates who passed SSC and studied and appeared for both years of Intermediate are also eligible."],
+        ["Age", "SCT PC (Civil) and (AR): 18 to 24 years as on 1 July 2026 (born between 2 July 2002 and 1 July 2008), with the usual relaxations (Home Guards up to 32)."],
+        ["Fee", "₹300; half that for SC and ST candidates of AP (non-local candidates pay ₹300 as open category)."],
+        ["Height and chest", "Men: height at least 167.6 cm and chest 86.3 cm with 5 cm expansion. Women: height 152.5 cm and weight 40 kg. Lower heights for Aboriginal ST candidates of the agency areas."],
+        ["Physical test (PET)", "1,600 m run in 8 minutes (women 10 min 30 s), 100 m in 15 seconds (women 18 s), long jump 3.80 m (women 2.75 m). PC (Civil), Firemen and Warders: the 1,600 m run and one of the other two; PC (AR): all three."]
+      ],
+      "selection": ["Preliminary Written Test (200 marks): qualifying only (40% for OC and EWS, 35% for BC, 30% for SC and ST).", "Physical measurement test (PMT) and physical efficiency test (PET): qualifying; for PC (AR) the PET carries 100 marks.", "Final Written Examination: 200 marks (PC (AR): 100 marks).", "Merit on the final written marks (PC (AR): final written + PET marks); PC (Civil) posts are filled district-wise, by merit and the rules of reservation."],
+      "groups": [
+        {"label": "Preliminary Written Test", "papers": ["a2023pc"]}
+      ],
+      "faqs": [
+        ["Is there negative marking in the AP Police Constable exam?", "No. No marks are deducted for wrong answers in the written tests."],
+        ["Do AP Police Constable prelims marks count?", "No. The Preliminary Written Test only qualifies you for the physical tests; selection is on the Final Written Examination (plus the PET marks for PC (AR))."],
+        ["What is the age limit for AP Police Constable 2026?", "18 to 24 years as on 1 July 2026 for SCT PC (Civil) and (AR) (born between 2 July 2002 and 1 July 2008), with the usual relaxations; Home Guards up to 32."],
+        ["How many AP Police Constable posts are there in 2026?", "1,156: 542 SCT PC (Civil), 285 SCT PC (AR), 158 Firemen, 150 Warders (Men) and 21 Warders (Women) (SLPRB AP notification of 16 September 2026)."],
+        ["What is the qualification for AP Police Constable?", "Intermediate or an equivalent pass as on 1 July 2026; SC and ST candidates who passed SSC and studied and appeared for both years of Intermediate are also eligible."]
+      ],
+      "links": [
+        ["AP Police Constable notification 2026: 1,156 posts, eligibility and pattern", "/ap-police-constable-notification-2026.html"],
+        ["AP Police Constable mock tests", "/ap-police-constable/mock-test.html"]
+      ],
+      "source": ["https://slprb.ap.gov.in/2026_PDFS/SLPRB_AP_PC_Notification_2026.pdf", "SLPRB AP Notification Rc.No.91/SLPRB/Rect.2/2026 (SCT PC Civil and AR, Firemen and Warders), dated 16 September 2026"],
+      "site": "slprb.ap.gov.in",
+      "board": "SLPRB AP"
     }
   ]
 }
