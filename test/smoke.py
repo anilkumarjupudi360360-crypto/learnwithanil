@@ -882,6 +882,28 @@ async def main():
         # W2 batch 2 (14 Dec 2026): RRB NTPC, KPSC KAS, MPSC Group C, RRB Group D; each notification page links its guide; NTPC counts all four CBT groups
         for np_, ge_ in (('rrb-ntpc-2026-notification.html', 'rrb-ntpc'), ('kpsc-kas-notification-2026.html', 'kpsc-kas'), ('mpsc-group-c-notification-2026.html', 'mpsc-group-c'), ('rrb-group-d-result-2026.html', 'rrb-group-d')):
             if f'{ge_}/syllabus-exam-pattern.html"' not in open(os.path.join(SITE, np_), encoding='utf-8').read(): errors.append(f'{np_}: no link to the {ge_} guide')
+        # W1 (14 Dec 2026): answer-first PYQs pages from src/pyq-pages.json (exact-match title, byline + Updated, table of every paper, FAQPage)
+        for e_ in json.load(open(os.path.join(ROOT, 'src', 'pyq-pages.json'), encoding='utf-8'))['pages']:
+            prel = f'{e_}/pyqs.html'
+            ph_ = open(os.path.join(SITE, prel), encoding='utf-8').read()
+            if not re.search(r'<title>[^<]* Previous Year Question Papers with Answers \(\d{4}–\d{4}\)</title>', ph_): errors.append(f'{prel}: no exact-match title')
+            if 'href="/"' not in ph_: errors.append(f'{prel}: no home link')
+            if 'href="/about.html"' not in ph_ or 'Updated ' not in ph_: errors.append(f'{prel}: byline or Updated date missing')
+            if 'id="all-papers"' not in ph_ or '"FAQPage"' not in ph_: errors.append(f'{prel}: papers table or FAQ data missing')
+            if f'/{prel}</loc>' not in smx: errors.append(f'{prel} not in sitemap')
+        # W4 (14 Dec 2026): topic pages across exams from src/topic-pages.json, the /topics/ hub, and the PYQs pages linking them
+        for t_ in json.load(open(os.path.join(ROOT, 'src', 'topic-pages.json'), encoding='utf-8'))['list']:
+            trel = f'topics/{t_["slug"]}-pyqs.html'
+            tp_ = os.path.join(SITE, trel)
+            if not os.path.exists(tp_): errors.append(f'{trel}: topic page missing'); continue
+            th_ = open(tp_, encoding='utf-8').read()
+            if 'href="/"' not in th_: errors.append(f'{trel}: no home link')
+            if 'href="/about.html"' not in th_ or 'Updated ' not in th_: errors.append(f'{trel}: byline or Updated date missing')
+            if 'questions in each exam' not in th_ or '"FAQPage"' not in th_ or '✓' not in th_: errors.append(f'{trel}: exam table, answers or FAQ data missing')
+            if f'/{trel}</loc>' not in smx: errors.append(f'{trel} not in sitemap')
+            if f'/{trel})' not in _llms: errors.append(f'{trel} not in llms.txt')
+        if not os.path.exists(os.path.join(SITE, 'topics', 'index.html')) or '/topics/</loc>' not in smx: errors.append('topics hub missing or not in sitemap')
+        if '/topics/environment-ecology-pyqs.html"' not in open(os.path.join(SITE, 'appsc-group-2', 'pyqs.html'), encoding='utf-8').read(): errors.append('appsc-group-2/pyqs.html: no link to the topic pages')
         _ng = open(os.path.join(SITE, 'rrb-ntpc', 'syllabus-exam-pattern.html'), encoding='utf-8').read()
         for lb_ in ('Graduate CBT-1', 'Graduate CBT-2', 'Undergraduate CBT-1', 'Undergraduate CBT-2'):
             if f'{lb_}: questions per subject' not in _ng: errors.append(f'rrb-ntpc guide: no {lb_} weightage table')

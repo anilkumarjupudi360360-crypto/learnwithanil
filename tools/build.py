@@ -16,6 +16,9 @@ SRC = os.path.join(ROOT, 'src')
 DIST = os.path.join(ROOT, 'dist')
 import exam_guides   # exam guide pages /<exam>/syllabus-exam-pattern.html (ChatGPT traffic roadmap W2, 13 Dec 2026)
 GUIDES = exam_guides.load(SRC)
+import pyq_w1   # answer-first PYQs pages /<exam>/pyqs.html (ChatGPT traffic roadmap W1, 14 Dec 2026)
+PYQW1 = pyq_w1.load(SRC)
+import topic_pages   # topic pages across exams /topics/<slug>-pyqs.html (ChatGPT traffic roadmap W4, 14 Dec 2026)
 # What each money paper page offers that other sites don't (seo-roadmap Phase 1, 14 Dec 2026): src/paper-insights.json, keyed
 # '<exam id>/<paper id>', read by paper_insight() and shown under "About this paper". The numbers are counted from the site's own
 # questions at build time; the JSON holds only the hand-written lines (from the official paper, key or notification).
@@ -6117,6 +6120,7 @@ def main():
     _kc = next((c for c, _, _ in loaded if c['id'] == 'karnataka-fda-sda'), None)
     if _kc: notifs.update(kfs_notes.build(static_page, _kc, DIST, SITE_URL, esc))
     notifs.update(exam_guides.build(sys.modules[__name__], loaded, DIST))   # syllabus & exam pattern guides (ChatGPT roadmap W2)
+    notifs.update(topic_pages.build(sys.modules[__name__], loaded, DIST, SRC))   # most repeated topics across exams (ChatGPT roadmap W4); before the PYQs pages, which link them
     mocks = {}
     for c, ps, qs in loaded:
         if not any(p['fmt'] == 'mcq' for p in ps) and not c.get('mockonly'): continue
@@ -8496,6 +8500,8 @@ def llms_txt(loaded, grand):
     if nc: L += ['', '## NCERT Class 11 and 12 chapter-wise MCQs (written by Learn with Anil)'] + nc
     gl = exam_guides.llms_lines(sys.modules[__name__], loaded)
     if gl: L += ['', '## Exam guides: syllabus, exam pattern and topic weightage from previous papers'] + gl
+    tl = topic_pages.llms_lines(sys.modules[__name__])
+    if tl: L += ['', '## Topic-wise previous year questions: the most repeated topics across exams'] + tl
     L += ['', '## Pages for each recruiting board']
     for rel, X in LANDINGS.items():
         if any(c['board'] == X['board'] for c in exams): L.append(f'- [{X["title"].split(" | ")[0]}]({SITE_URL}/{rel})')
@@ -12439,7 +12445,7 @@ def pyq_page(conf, papers, questions):
     banner = (f'<p class="card" style="padding:14px 16px;margin:0 0 16px;background:#E8F6EE;border:1px solid #9FD8B8;font-size:16px"><b>🎉 {esc((FREE_PAPERS_NOTE.format(free=ftx[0], locked=ftx[1], price=PAY["pyq_price"]) if part else FREE_PYQ_NOTE.format(seo=seo, price=PAY["pyq_price"])))}</b></p>'
               if free else '')
     guide = (f'<p class="note"><b>Syllabus, exam pattern and topic weightage:</b> <a href="/{exam_guides.rel_of(conf)}">{esc(GUIDES[conf["id"]]["name"])} syllabus &amp; exam pattern, with the questions per subject in these papers</a></p>'
-             if conf['id'] in GUIDES else '')   # ChatGPT roadmap W2 (13 Dec 2026)
+             if conf['id'] in GUIDES else '') + topic_pages.pyq_links_html(sys.modules[__name__], conf)   # ChatGPT roadmap W2 (13 Dec) and W4 (14 Dec 2026)
     body = (banner + guide + course + free_sample_html(conf, papers, questions, sample)
             + '<h2>Practise by subject and topic</h2><p>' + ((f'Free with {ftx[0]} (all papers with the All-in-One Pass)') if part else 'Free' if free else 'With the All-in-One Pass') + ': pick a subject to build a quiz from every paper, or build your own topic-wise quiz.</p>'
             + subjects_html(conf, questions) + features_html(pb, ('practice',))
@@ -12454,8 +12460,15 @@ def pyq_page(conf, papers, questions):
                (f'All the {seo} practice sets of real exam questions, with official answers and explanations, as practice quizzes and timed tests. ' if conf.get('frompapers') else
                 f'Every {seo} previous paper on Learn with Anil, with official answers and explanations, as practice quizzes and timed tests. ')
                + f'One ₹{PAY["pyq_price"]} All-in-One Pass opens every exam on the site for 12 months.')
-    return rel, static_page(0 if conf['dir'] else 1, title, desc, can, f'{seo} PYQs with answers', lede, body,
-                            [('Home', SITE_URL + '/'), (conf['name'], SITE_URL + pb), ('PYQs', can)], conf)
+    h1, eyebrow = f'{seo} PYQs with answers', ''
+    W = PYQW1.get(conf['id'])
+    if W:   # ChatGPT roadmap W1 (14 Dec 2026): exact-match title, answer-first lede, byline + Updated, table of every paper, FAQ
+        title, h1, eyebrow = pyq_w1.title(conf, papers), f'{seo} previous year question papers with answers', f'Updated {esc(W["updated"])}'
+        lede = esc(pyq_w1.lede(sys.modules[__name__], conf, papers, questions, free, part, ftx))
+        body = (pyq_w1.top_html(sys.modules[__name__], conf, papers, questions, W) + body
+                + pyq_w1.faq_html(sys.modules[__name__], pyq_w1.faqs(sys.modules[__name__], conf, papers, questions, W, free, part, ftx)))
+    return rel, static_page(0 if conf['dir'] else 1, title, desc, can, h1, lede, body,
+                            [('Home', SITE_URL + '/'), (conf['name'], SITE_URL + pb), ('PYQs', can)], conf, eyebrow=eyebrow)
 
 
 def sec_label(name):

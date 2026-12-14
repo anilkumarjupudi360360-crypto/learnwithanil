@@ -1,0 +1,27 @@
+{
+  "_about": "Answer-first PYQs pages /<exam>/pyqs.html (ChatGPT traffic roadmap W1, 14 Dec 2026). Read by tools/pyq_w1.py. Each listed exam gets an exact-match title, an answer-first lede, a byline with 'Updated', a table of every paper and an FAQ (FAQPage); the counts, years, keys and languages come from the site's own paper data. 'faqs' adds the exam's own questions; answer them only from official sources or the site's data.",
+  "pages": {
+    "appsc-group-2": {
+      "updated": "14 December 2026",
+      "faqs": [
+        ["Which APPSC Group 2 papers follow the current exam pattern?", "The Screening Test 2024 and the Mains 2025 Papers I and II (Notification 11/2023). The 2026 recruitment (Notification 37/2026) keeps that pattern: a 150-question screening test, then two 150-question Mains papers. The 2019 papers (Notification 25/2018) are of the old pattern."],
+        ["When is the APPSC Group 2 screening test?", "On 21 February 2027, offline on an OMR sheet, for the 720 posts of Notification 37/2026, as announced with the detailed notification of 10 November 2026."]
+      ]
+    },
+    "appsc-group-1": {
+      "updated": "14 December 2026",
+      "faqs": [
+        ["What is the APPSC Group 1 prelims pattern?", "Two objective papers on the same day: Paper I General Studies and Paper II General Aptitude, 120 questions and 120 marks in 120 minutes each, with one-third of a mark cut for each wrong answer. The screening marks only decide who goes to the Mains."],
+        ["When is the APPSC Group 1 screening test 2027?", "Tentatively on 24 January 2027, with Paper I and Paper II on the same day (Notification 07/2026, 166 posts)."],
+        ["Where are the APPSC Group 1 Mains previous questions?", "On the APPSC Group 1 Mains page of Learn with Anil (/appsc-group-1/mains-pyqs/): every Mains question of 2020, 2023 and 2025, paper by paper, with model answers. This page has the Prelims (screening test) papers."]
+      ]
+    },
+    "ts-police-si": {
+      "updated": "14 December 2026",
+      "faqs": [
+        ["Which TS SI papers count for the final selection?", "The prelims is qualifying only. The merit for SI (Civil) is the total of Final Written Examination Papers III (Arithmetic and Reasoning) and IV (General Studies), the two Mains 2023 papers on this page (TGPRB notification Rc.No.225/2026)."],
+        ["Is the TS SI 2026 prelims answer key on Learn with Anil?", "Yes. The prelims of 29 November 2026 has its own answer-key page and a marks checker on Learn with Anil."]
+      ]
+    }
+  }
+}

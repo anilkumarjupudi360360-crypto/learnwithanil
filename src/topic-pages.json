@@ -1,0 +1,11 @@
+{
+  "_about": "Topic pages across exams, /topics/<slug>-pyqs.html (ChatGPT traffic roadmap W4, 14 Dec 2026). Read by tools/topic_pages.py. 'tag' is the topic tag used in the exams' question data (the question's 't'); the build counts every question with that tag in every exam on the site. Topics picked by count across the AP, TG and Karnataka exams (14 Dec 2026). A page needs at least 30 questions.",
+  "updated": "14 December 2026",
+  "list": [
+    {"tag": "Environment & Ecology", "slug": "environment-ecology", "name": "Environment & Ecology"},
+    {"tag": "Modern India & Freedom Struggle", "slug": "modern-india-freedom-struggle", "name": "Modern India & Freedom Struggle"},
+    {"tag": "Indian Geography", "slug": "indian-geography", "name": "Indian Geography"},
+    {"tag": "Constitution & Rights", "slug": "indian-constitution-rights", "name": "Indian Constitution & Rights"},
+    {"tag": "AP Economy", "slug": "andhra-pradesh-economy", "name": "Andhra Pradesh Economy"}
+  ]
+}
