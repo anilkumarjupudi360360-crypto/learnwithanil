@@ -1,5 +1,5 @@
 {
-  "_about": "seo-roadmap Phase 1 (claude/seo-roadmap.md in the project). One entry per money paper page: '<exam id>/<paper id>'. tools/build.py paper_insight() counts subjects and repeated topics from the site's questions; here only what the official paper, key or notification says, in plain words. 'printed' = questions printed in the booklet (from the paper's blurb); 'missing' = why the others are left out (the exam's papers_note); 'cutoff' only when the board published one: {text, src, src_name}. Never estimates.",
+  "_about": "seo-roadmap Phase 1 (claude/seo-roadmap.md in the project). One entry per money paper page: '<exam id>/<paper id>'. tools/build.py paper_insight() counts subjects and repeated topics from the site's questions; here only what the official paper, key or notification says, in plain words. 'printed' = questions printed in the booklet (from the paper's blurb); 'missing' = why the others are left out (the exam's papers_note); 'cutoff' only when the board published one: {text, src, src_name}. Never estimates. Keys 'appsc-group-1/mains-<year>-paper-<n>' are the descriptive Mains year pages, read by tools/g1mains.py mains_insight() (only 'notes' and 'updated'; the topic counts come from src/appsc-group-1/mains-pyqs/questions.json).",
   "ts-police-si/s2023c": {
     "printed": 200,
     "missing": "TSLPRB's final key deleted them or accepted three or four options for them, or they could not be read cleanly in the booklet copy.",
@@ -120,6 +120,34 @@
     "printed": 125,
     "missing": "UPSC dropped it in its answer key.",
     "notes": ["Paper I of 19 July 2026 had 125 questions of 2 marks each (250 marks). General science again gave 37 questions, as in 2025, and polity rose to 14 from 5 in 2025. The answers are from UPSC's provisional key, so a few may change in the final key."],
+    "updated": "14 Dec 2026"
+  },
+  "upsc-capf/c2025a": {
+    "printed": 125,
+    "missing": "it had no correct option and is reported as dropped by UPSC.",
+    "notes": ["Paper I of 3 August 2025 had 125 questions of 2 marks each (250 marks). History had a bigger share than in the other two CAPF papers on this site (15 questions in 2024, 14 in 2026), with 7 on modern India and 6 on art and culture, while polity gave only 5. UPSC has not published its answer key for this paper, so the answers here were compiled by Learn with Anil from three published keys and checked; where the sources differ (Q16, Q37, Q62, Q108, Q123), the explanation says so."],
+    "updated": "14 Dec 2026"
+  },
+  "upsc-capf/c2024a": {
+    "printed": 125,
+    "missing": "UPSC dropped it in its official answer key.",
+    "notes": ["Paper I of 4 August 2024 had 125 questions of 2 marks each (250 marks). Arithmetic alone gave 18 questions, three times the 6 of 2025 and of 2026, and public finance and taxation gave 9. The answers are from UPSC's official key (Series A); for Q97 and Q105 UPSC accepted two options, and both are shown as correct."],
+    "updated": "14 Dec 2026"
+  },
+  "appsc-group-1/mains-2025-paper-2": {
+    "notes": ["The 2025 Paper II had 15 questions of 10 marks each (150 marks), each with an (a) or (b) choice, so 30 questions in all. Its spread over the syllabus was almost the same as in 2023 and 2020: four questions each on medieval India, British rule and the freedom struggle, ancient and medieval Andhra, farming and industry, and wildlife and disasters. The one change: united Andhra Pradesh and the 2014 split rose to 4 (2 in 2023 and 2020), and modern Andhra and its freedom movement fell to 2 (4 before)."],
+    "updated": "14 Dec 2026"
+  },
+  "appsc-group-1/mains-2025-paper-3": {
+    "notes": ["The 2025 Paper III had 15 questions of 10 marks each (150 marks), each with an (a) or (b) choice, so 30 questions in all. Ethics for public servants gave 8 of the 30 and administration, policies and civil services 6, exactly as in 2023 and 2020, so these two parts make up almost half the paper every year. The Constitution and our rights rose to 3 (1 in 2023)."],
+    "updated": "14 Dec 2026"
+  },
+  "appsc-group-1/mains-2025-paper-4": {
+    "notes": ["The 2025 Paper IV had 15 questions of 10 marks each (150 marks), each with an (a) or (b) choice, so 30 questions in all. Inclusive growth gave 6 of the 30, twice its 3 in 2023 and 2020, and the Union Budget and Centre–State money 4 (2 before), while Andhra Pradesh's finances and the bifurcation fell to 2 from 4. Farming gave 5 or 6 questions in every year."],
+    "updated": "14 Dec 2026"
+  },
+  "appsc-group-1/mains-2025-paper-5": {
+    "notes": ["The 2025 Paper V had 15 questions of 10 marks each (150 marks), each with an (a) or (b) choice, so 30 questions in all. Biotechnology and health gave 9 of the 30 (8 in 2020, 5 in 2023), while space, defence and nuclear technology fell to 2 from 5 in 2023, and environmental laws, EIA and disaster management rose to 3 from 1."],
     "updated": "14 Dec 2026"
   }
 }

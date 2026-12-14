@@ -171,6 +171,43 @@ def card(q, man, parts, show_year=False, show_part=True):
     return D.qrow(q['id'], badge, small, q['text'], href, meta, btn)
 
 
+def mains_insight(B, conf, y, p, L, qs, parts, tidx):
+    """'What this paper tells you' on a Mains year page (seo-roadmap Phase 1 item 12, 14 Dec 2026), only for the pages listed in
+    src/paper-insights.json as '<exam id>/mains-<year>-paper-<n>': the JSON's notes (from the site's own counts), how many of the paper's
+    topics the other years of the same paper also asked, a list of the biggest repeated topics (each linked to its place on the
+    subject-wise part page) and the byline."""
+    n = PAPERS[p][0]
+    e = getattr(B, 'INSIGHTS', {}).get(f'{conf["id"]}/mains-{y}-paper-{n}')
+    if not e or not L: return ''
+    oth = [q for q in qs if q['paper'] == p and q['year'] != y]
+    oys = sorted({q['year'] for q in oth}, reverse=True)
+    tc = {}
+    for q in L: tc[(q['part_no'], q['topic'])] = tc.get((q['part_no'], q['topic']), 0) + 1
+    rows = []
+    for (pno, t), c in tc.items():
+        hits = [(yy, sum(1 for q in oth if q['year'] == yy and q['part_no'] == pno and q['topic'] == t)) for yy in oys]
+        rows.append((pno, t, c, [h for h in hits if h[1]]))
+    rep = [r for r in rows if r[3]]
+    yrs = ' and '.join(str(x) for x in oys)
+    paras = ''.join(f'<p>{esc(x)}</p>' for x in e.get('notes', []))
+    if rep and oys:
+        nq = sum(r[2] for r in rep)
+        paras += (f'<p>{"All " + str(len(rows)) + " of its topics" if len(rep) == len(rows) else f"{len(rep)} of its {len(rows)} topics"} '
+                  f'({nq} of the {len(L)} questions) were also asked in the {yrs} Paper {p}, so those questions, read topic by topic, are the best practice for it.</p>')
+    rep.sort(key=lambda r: (-r[2], -sum(k for _, k in r[3])))
+    lis = ''
+    for pno, t, c, hits in rep[:8]:   # a list, not a table: most visitors read on phones
+        part, ps = parts[(p, pno)]
+        tot = sum(k for _, k in hits)
+        lis += (f'<li><a href="{ps}.html#t{tidx[(p, pno, t)]}"><b>{esc(t)}</b></a> <small class="muted">{esc(part)}</small><br>'
+                f'{c} question{"s" if c > 1 else ""} here; {tot} in the other years: '
+                + ', '.join(f'<a href="{yy}-paper-{n}.html">{yy}</a> ({k})' for yy, k in hits) + '</li>')
+    table = ('<h3>Topics of this paper asked again</h3><ul style="padding-left:20px;line-height:1.55">' + lis + '</ul>'
+             '<p class="muted" style="font-size:14px">Counted from the syllabus topic of every question on these pages. A topic opens all its questions, from every year.</p>') if lis else ''
+    return (f'<section class="mbox pinsight"><h2 style="margin:0 0 6px">What this paper tells you</h2>{paras}{table}'
+            f'<p class="muted" style="font-size:14px">Model answers: <a href="/about.html">Jupudi Anil Kumar</a> · Updated {esc(e.get("updated", ""))}</p></section>')
+
+
 def pages(B, conf):
     """{path under the exam folder: html} for the Mains PYQ pages; copies the sealed answers into /books/."""
     qs, man = load(B.SRC)
@@ -208,6 +245,10 @@ def pages(B, conf):
     by_yp = {}
     for q in qs: by_yp.setdefault((q['year'], q['paper']), []).append(q)
     for L in by_yp.values(): L.sort(key=qkey)
+    tidx = {}   # (paper, part_no, topic) -> its anchor number on the subject-wise part page (#t<k>), same order as the part pages below
+    for q in qs:
+        k = (q['paper'], q['part_no'])
+        tidx.setdefault(k + (q['topic'],), sum(1 for x in tidx if x[:2] == k))
     # one page per paper per year: every question as a numbered row
     for (y, p), L in by_yp.items():
         n, pname = PAPERS[p]
@@ -231,7 +272,8 @@ def pages(B, conf):
         head = (f'<div class="chead" style="display:flex;flex-wrap:wrap;gap:8px 16px;align-items:end;justify-content:space-between;margin:22px 0 0">'
                 f'<div><h2 style="margin:0">Paper {p}: {esc(pname)}</h2><p class="qm" style="margin:2px 0 0">{len(L)} {"essay topics, 50 marks each" if E else "questions, 10 marks each"}</p></div>'
                 + ('' if E or y in FREE_YEARS else passbtn.replace('class="cta"', 'class="cta" style="margin:0"')) + '</div>')
-        body = (CSS + wrap(p, sw + (howto_e if E else howto) + head + '<ol class="qrows">' + ''.join(card(q, man, parts) for q in L) + '</ol>'
+        ins = '' if E else mains_insight(B, conf, y, p, L, qs, parts, tidx)   # seo-roadmap Phase 1 item 12 (14 Dec 2026)
+        body = (CSS + wrap(p, sw + (howto_e if E else howto) + ins + head + '<ol class="qrows">' + ''.join(card(q, man, parts) for q in L) + '</ol>'
                            + f'<p><a href="./">All Mains PYQs, year-wise and subject-wise</a></p>' + ('' if E else buy + flip_js())))
         page = B.static_page(1, title, desc, can, f'APPSC Group 1 Mains {y} Paper I essay topics' if E else f'APPSC Group 1 Mains {y} Paper {p} with model answers',
                              lede, body, crumbs0 + [(f'{y} Paper {p}', can)], conf)
@@ -304,7 +346,7 @@ def pages(B, conf):
         sec = []
         for t, TL in topics.items():
             TL.sort(key=lambda q: (-q['year'], qkey(q)))
-            sec.append(f'<h3 class="tsec">{esc(t)} <span>· asked {len(TL)} time{"s" if len(TL) > 1 else ""}</span></h3>'
+            sec.append(f'<h3 class="tsec" id="t{tidx[(p, pno, t)]}">{esc(t)}<span>· asked {len(TL)} time{"s" if len(TL) > 1 else ""}</span></h3>'
                        f'<ol class="qrows">' + ''.join(card(q, man, parts, show_year=True, show_part=False) for q in TL) + '</ol>')
         yc = {y: sum(q['year'] == y for q in L) for y in YEARS}
         head = (f'<div style="display:flex;flex-wrap:wrap;gap:8px 16px;align-items:end;justify-content:space-between;margin:22px 0 0">'
