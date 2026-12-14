@@ -1400,6 +1400,236 @@
       "src_note": "The facts are as read from APPSC's notification for our notification page (6 December 2026); the plain-words syllabus follows the topics used to tag the papers on this site.",
       "site": "psc.ap.gov.in",
       "board": "APPSC"
+    },
+    {
+      "exam": "uppsc-ro-aro",
+      "updated": "14 December 2026",
+      "name": "UPPSC RO/ARO",
+      "title": "UPPSC RO/ARO Syllabus & Exam Pattern 2026 (Topic Weightage from PYQs)",
+      "desc": "UPPSC RO/ARO 2026 (Advt. A-4/E-1/2026, 501 posts) syllabus and exam pattern: a 200-question prelims (General Studies 140, General Hindi 60) in 3 hours with 1/3 negative, the Mains, age 21–40, fee, pay Levels 5–8, and topic weightage from {n} UPPSC RO/ARO papers.",
+      "h1": "UPPSC RO/ARO syllabus and exam pattern 2026, with topic weightage from previous papers",
+      "lede": "The UPPSC RO/ARO 2026 prelims is one objective paper of 200 questions in 3 hours: General Studies 140 and General Hindi 60, 1 mark each, with a third of a mark cut for each wrong answer. About fifteen times the vacancies go on to the written Mains, and the final selection is on the Mains marks (UPPSC Advt. No. A-4/E-1/2026 of 26 October 2026, 501 Samiksha Adhikari, Sahayak Samiksha Adhikari and other posts; age 21–40).",
+      "pattern_head": ["Stage", "Paper", "Questions (marks) · time"],
+      "pattern": [
+        ["Prelims (screening)", "One objective paper: General Studies 140 questions and General Hindi 60 questions", "200 (200) · 3 hours"],
+        ["Mains (written)", "The papers set out in UPPSC's advertisement; the final selection is on the total Mains marks", "as notified"]
+      ],
+      "pattern_note": "Each prelims question has four options and carries 1 mark; one third of a mark is cut for each wrong answer. General Studies is set in Hindi and English, General Hindi in Hindi. The prelims only screens: about fifteen times the vacancies are called to the Mains.",
+      "syllabus_intro": "UPPSC's advertisement lists the prelims topics. In plain words, with the topics used to tag the papers on this site:",
+      "syllabus": [
+        ["General Studies: science", "General science: everyday physics, chemistry and biology."],
+        ["General Studies: history", "History of India (ancient, medieval and modern) and the Indian national movement."],
+        ["General Studies: polity, economy and culture", "Indian polity, economy and culture; agriculture, commerce and trade."],
+        ["General Studies: geography and society", "World and Indian geography; population, ecology and urbanisation."],
+        ["General Studies: current events and Uttar Pradesh", "Current events of national and international importance, and the history, culture, geography, economy and schemes of Uttar Pradesh."],
+        ["General Studies: general intelligence", "Reasoning and basic mathematics."],
+        ["General Hindi", "Opposites, synonyms, one-word substitution, sentence correction, words of similar use, and nouns and adjectives."]
+      ],
+      "syllabus_note": "The counts below are from UPPSC's prelims of 27 July 2025 (one 200-question paper, booklet UNHSIV-01, with UPPSC's answer key) and of 5 December 2021 (the General Studies and General Hindi booklets, with UPPSC's key sheets of 8 December 2021).",
+      "eligibility": [
+        ["Qualification", "A bachelor's degree. Sahayak Samiksha Adhikari posts also need a computer qualification (such as NIELIT's 'O' Level) and Hindi typing at 25 words a minute; the Account posts need a B.Com. with accountancy. The exact qualification of each post is in the advertisement."],
+        ["Age", "21 to 40 years on 1 July 2026 (born between 2 July 1986 and 1 July 2005)."],
+        ["Age relaxation", "5 years for SC, ST and OBC candidates of Uttar Pradesh; 15 years for persons with disabilities; ex-servicemen as in the rules."],
+        ["Fee", "Rs. 125 for unreserved, EWS and OBC; Rs. 65 for SC, ST and ex-servicemen; Rs. 25 for persons with disabilities (each includes the Rs. 25 online processing fee)."],
+        ["Applications", "Online on uppsc.up.nic.in, with a One Time Registration (OTR) number, from 26 October to 26 November 2026 (closed); corrections till 3 December 2026."]
+      ],
+      "pay": "From Rs. 29,200–64,700 (Level 5) to Rs. 47,600–1,51,100 (Level 8) a month, depending on the post (UPPSC Advt. No. A-4/E-1/2026).",
+      "selection": ["Prelims: one objective paper of 200 questions (General Studies 140, General Hindi 60) in 3 hours; it only screens.", "About fifteen times the vacancies are called from the prelims to the Mains.", "Mains (written): the final selection is on the total marks of the Mains.", "Posts are filled by merit and the reservation rules; UPPSC says the number of vacancies may change before the prelims result."],
+      "groups": [
+        {"label": "Prelims", "papers": ["r25", "g21", "h21"]}
+      ],
+      "faqs": [
+        ["What is the UPPSC RO/ARO prelims exam pattern?", "One objective paper of 200 questions for 200 marks in 3 hours: General Studies 140 and General Hindi 60, with one third of a mark cut for each wrong answer."],
+        ["Is there negative marking in UPPSC RO/ARO?", "Yes. One third of the question's mark is cut for each wrong answer in the prelims."],
+        ["How many candidates are called to the UPPSC RO/ARO Mains?", "About fifteen times the number of vacancies, from the prelims merit. The final selection is on the total marks of the Mains."],
+        ["Is Hindi typing needed for UPPSC ARO?", "Yes, for the Sahayak Samiksha Adhikari posts: the advertisement asks for Hindi typing at 25 words a minute and a computer qualification such as NIELIT's 'O' Level."],
+        ["What is the age limit for UPPSC RO/ARO 2026?", "21 to 40 years on 1 July 2026, with 5 more years for SC, ST and OBC candidates of Uttar Pradesh and 15 more for persons with disabilities."],
+        ["When is the UPPSC RO/ARO 2026 prelims?", "The advertisement does not give the date; UPPSC announces it on uppsc.up.nic.in."]
+      ],
+      "links": [
+        ["UPPSC RO/ARO notification 2026: posts, dates, age and fee", "/uppsc-ro-aro-notification-2026.html"],
+        ["UPPSC RO/ARO mock test (full papers with the real timer)", "/uppsc-ro-aro/mock-test.html"],
+        ["All UPPSC previous question papers", "/uppsc-pyqs.html"]
+      ],
+      "source": ["https://uppsc.up.nic.in", "UPPSC Advt. No. A-4/E-1/2026 of 26 October 2026"],
+      "src_note": "The facts are as read from UPPSC's advertisement for our notification page (16 November 2026); the plain-words syllabus follows the topics used to tag the papers on this site.",
+      "site": "uppsc.up.nic.in",
+      "board": "UPPSC"
+    },
+    {
+      "exam": "gsssb-cce",
+      "updated": "14 December 2026",
+      "name": "GSSSB CCE",
+      "title": "GSSSB CCE Syllabus & Exam Pattern 2026 (Topic Weightage from PYQs)",
+      "desc": "GSSSB CCE 2.0 (Advt. No. 468/2026-27, 1,237 Class-III posts) syllabus and exam pattern: a 150-mark prelims in 120 minutes with 0.25 negative, the Group-A and Group-B main exams, age 20–35, fee, fixed pay, and topic weightage from {n} GSSSB CCE papers.",
+      "h1": "GSSSB CCE 2.0 syllabus and exam pattern 2026, with topic weightage from previous papers",
+      "lede": "The GSSSB CCE 2.0 prelims is one computer-based test of 150 objective questions for 150 marks in 120 minutes: Reasoning 60, Quantitative Aptitude 30, General Awareness & Current Affairs 30, English 15 and Gujarati 15, with 0.25 mark cut for each wrong answer. It only screens: about seven times the posts go on to a descriptive main exam for Group-A (350 marks) or an objective one for Group-B Junior Clerk (200 marks) (GSSSB Advt. No. 468/2026-27, 1,237 posts).",
+      "pattern_head": ["Stage", "Paper", "Marks · time"],
+      "pattern": [
+        ["Preliminary (Group-A and Group-B together)", "150 objective questions: Reasoning 60, Quantitative Aptitude 30, General Awareness & Current Affairs 30, English 15, Gujarati 15", "150 · 120 minutes"],
+        ["Main exam, Group-A (descriptive)", "Paper I Gujarati Language Skill 100, Paper II English Language Skill 100, Paper III General Studies 150", "350 · 3 hours each"],
+        ["Main exam, Group-B (objective)", "Constitution 20, Economy 20, Public Administration 20, Ethics 10, Government Schemes 30, Current Affairs 30, History & Geography of Gujarat 20, Cultural Heritage of Gujarat 10, Gujarati & English 20, Science, Environment & IT 20", "200 · 120 minutes"]
+      ],
+      "pattern_note": "0.25 mark is cut for each wrong answer in the prelims. The prelims marks are not counted for the final list; Group-A and Group-B have separate lists, about seven times the posts in each category are called to the main exam, and the minimum qualifying mark is 40% in each stage. GSSSB's earlier CCE prelims (Advt. 212/2023-24, April–May 2024) had 100 questions in 60 minutes and no General Awareness section.",
+      "syllabus_intro": "GSSSB's advertisement sets the prelims sections. In plain words, with the topics used to tag the papers on this site:",
+      "syllabus": [
+        ["Reasoning (60 questions)", "Verbal and non-verbal reasoning, puzzles and arrangements, and data interpretation."],
+        ["Quantitative Aptitude (30)", "Number system and simplification, arithmetic, and algebra, geometry and mensuration."],
+        ["General Awareness & Current Affairs (30)", "New in CCE 2.0 (the 2024 papers had no such section): general awareness and current affairs."],
+        ["English (15)", "Grammar, vocabulary, usage and sentence correction, and comprehension."],
+        ["Gujarati (15)", "Gujarati grammar, vocabulary and usage, literature and writers, and translation and comprehension."]
+      ],
+      "syllabus_note": "The counts below are from GSSSB's own CCE Preliminary question papers No. 1, 2 and 71 of the 71 computer-based shifts of 2024 (Advt. No. 212/2023-24), which GSSSB published with the final answers. That exam had no General Awareness section, so the tables show only Reasoning, Quantitative Aptitude, English and Gujarati.",
+      "eligibility": [
+        ["Qualification", "A graduate degree from a recognised university, a basic knowledge of computers (as in the Gujarat Civil Services rules of 1967) and an adequate knowledge of Gujarati or Hindi or both."],
+        ["Age", "20 to 35 years on 30 November 2026."],
+        ["Age relaxation", "5 years for women of the general category and for men of the reserved categories; 10 years for women of the reserved categories and for men with disabilities; up to an upper age of 45. Ex-servicemen get their service period plus 3 years."],
+        ["Fee", "Rs. 500 for the unreserved category; Rs. 400 for all women, SEBC, SC, ST, EWS, persons with disabilities and ex-servicemen. GSSSB refunds the fee to candidates who appear in the exam."],
+        ["Applications", "Online on ojas.gujarat.gov.in from 5 to 30 November 2026 (closed); the fee by 2 December 2026."]
+      ],
+      "pay_head": ["Post (Class-III)", "Fixed pay for the first five years (per month)"],
+      "pay_table": [
+        ["Sub Registrar Grade-1, Office Superintendent, Assistant Tribal Development Officer", "Rs. 49,600"],
+        ["Sub Registrar Grade-2, Social Welfare Inspector, Head Clerk", "Rs. 40,800"],
+        ["Senior Clerk, Office Assistant, Junior Clerk", "Rs. 26,000"]
+      ],
+      "selection": ["Preliminary exam (computer-based, 150 marks): a screening test only; its marks are not counted for the final list.", "About seven times the posts in each category are called to the main exam; Group-A and Group-B have separate lists.", "Main exam: descriptive for Group-A (350 marks), objective for Group-B Junior Clerk (200 marks).", "The minimum qualifying mark is 40% in each stage; the final lists come from the main exam."],
+      "groups": [
+        {"label": "Preliminary", "papers": ["c01", "c02", "c71"]}
+      ],
+      "faqs": [
+        ["What is the GSSSB CCE 2.0 prelims exam pattern?", "One computer-based test of 150 questions for 150 marks in 120 minutes: Reasoning 60, Quantitative Aptitude 30, General Awareness & Current Affairs 30, English 15 and Gujarati 15, with 0.25 mark cut for each wrong answer."],
+        ["What changed from the 2024 GSSSB CCE prelims?", "The 2024 prelims (Advt. 212/2023-24) had 100 questions in 60 minutes: Reasoning 40, Quantitative Aptitude 30, English 15 and Gujarati 15. CCE 2.0 has 20 more Reasoning questions, a new 30-question General Awareness & Current Affairs section and 120 minutes."],
+        ["Do GSSSB CCE prelims marks count in the final merit?", "No. The prelims is only a screening test: about seven times the posts are called to the main exam, and the final lists come from the main exam."],
+        ["What is the GSSSB CCE Group-B main exam pattern?", "An objective test of 200 marks in 120 minutes: Constitution 20, Economy 20, Public Administration 20, Ethics 10, Government Schemes 30, Current Affairs 30, History & Geography of Gujarat 20, Cultural Heritage of Gujarat 10, Gujarati & English 20, and Science, Environment & IT 20."],
+        ["What is the age limit for GSSSB CCE 2.0?", "20 to 35 years on 30 November 2026, with relaxations for women, reserved categories, persons with disabilities and ex-servicemen up to an upper age of 45."]
+      ],
+      "links": [
+        ["GSSSB CCE 2.0 notification 2026: posts, dates, age and fee", "/gsssb-cce-notification-2026.html"],
+        ["GSSSB CCE mock test (full papers with the real timer)", "/gsssb-cce/mock-test.html"],
+        ["All GSSSB previous question papers", "/gsssb-pyqs.html"]
+      ],
+      "source": ["https://gsssb.gujarat.gov.in", "GSSSB Advt. No. 468/2026-27 (CCE 2.0)"],
+      "more_src": [
+        ["https://ojas.gujarat.gov.in", "OJAS, the Gujarat government application site"]
+      ],
+      "src_note": "The facts are as read from GSSSB's own advertisement PDFs (in Gujarati) for our notification page (16 November 2026); the plain-words syllabus follows the topics used to tag the papers on this site.",
+      "site": "gsssb.gujarat.gov.in",
+      "board": "GSSSB"
+    },
+    {
+      "exam": "dsssb",
+      "updated": "14 December 2026",
+      "name": "DSSSB MTS & JE",
+      "title": "DSSSB MTS & JE Syllabus & Exam Pattern 2026 (Topic Weightage from PYQs)",
+      "desc": "DSSSB MTS and JE (Electrical) 2026 syllabus and exam pattern from Advt. No. 06/2026 (1,260 posts): the 200-question MTS test, JE Tier-I and Tier-II, 0.25 negative, age 18–27, fee, pay, and topic weightage from {n} DSSSB papers.",
+      "h1": "DSSSB MTS and JE syllabus and exam pattern 2026, with topic weightage from previous papers",
+      "lede": "The DSSSB MTS 2026 exam is one 2-hour test of 200 questions for 200 marks: General Awareness, Reasoning, Arithmetic, Hindi and English, 40 each. Junior Engineer (Electrical) candidates take Tier-I (the same five parts, 20 each, plus 100 Electrical Engineering questions) and then Tier-II (Electrical Engineering, 200 marks), and the merit is on Tier-II; wrong answers cost 0.25 mark (DSSSB Advt. No. 06/2026 of 6 November 2026: 1,075 MTS and 185 JE posts).",
+      "pattern_head": ["Exam", "What it has", "Questions (marks) · time"],
+      "pattern": [
+        ["MTS (one tier)", "General Awareness, General Intelligence & Reasoning, Arithmetical & Numerical Ability, Hindi, English: 40 each", "200 (200) · 2 hours"],
+        ["JE Tier-I", "Section A: the same five general parts, 20 each; Section B: 100 Electrical Engineering questions", "200 (200) · 2 hours"],
+        ["JE Tier-II", "Electrical Engineering: Part I 100 one-mark questions, Part II 50 two-mark application questions", "150 (200) · 2½ hours"]
+      ],
+      "pattern_note": "Wrong answers cost 0.25 mark (0.50 for a two-mark question). Questions are in Hindi and English, except the language parts. For JE, Tier-I only shortlists candidates for Tier-II, and the final merit list is on Tier-II marks.",
+      "syllabus_intro": "DSSSB's advertisement names the parts of each test. In plain words, with the topics used to tag the papers on this site:",
+      "syllabus": [
+        ["General Awareness", "History and culture, polity and governance, geography and environment, economy, general science and current affairs."],
+        ["General Intelligence & Reasoning", "Verbal and non-verbal reasoning."],
+        ["Arithmetical & Numerical Ability", "Arithmetic, basic algebra and geometry, and data interpretation."],
+        ["Hindi", "Hindi grammar, vocabulary and usage, and comprehension."],
+        ["English", "English grammar, vocabulary, comprehension and usage."],
+        ["Electrical Engineering (JE only)", "Basic science and engineering drawing, circuits and electromagnetism, electrical machines, power systems and utilisation, measurements and instruments, and electronics and power electronics."]
+      ],
+      "syllabus_note": "No DSSSB MTS paper is on the site yet. The counts below are from two DSSSB papers that have the same five general parts (20 questions each): Junior Engineer (Electrical) of 22 June 2022, with 100 Electrical Engineering questions, and Patwari of 20 August 2022, with Computer 40 and Delhi 60; both are DSSSB's own question papers with answers.",
+      "eligibility": [
+        ["MTS: qualification and age", "Matriculation (Class 10) pass; 18 to 27 years."],
+        ["JE: qualification and age", "A degree or diploma in Electrical Engineering (some departments ask for 2 years' experience with the diploma); 18 to 27 years (18 to 32 for the NDMC posts)."],
+        ["Age relaxation", "For reserved categories, persons with disabilities, ex-servicemen and Delhi government employees, as given in the advertisement."],
+        ["Fee", "Rs. 100 through SBI e-pay; no fee for women, SC, ST, persons with disabilities and ex-servicemen."],
+        ["Applications", "Online on dsssbonline.nic.in from 12 November to 11 December 2026 (closed)."]
+      ],
+      "pay_head": ["Post", "Pay"],
+      "pay_table": [
+        ["MTS, MTS-Aaya, MTS (General Duty)", "Level 1 (Rs. 18,000 – 56,900)"],
+        ["Junior Engineer (Electric/Electrical)", "Level 6 (Rs. 35,400 – 1,12,400); Delhi Transco posts Level 8"]
+      ],
+      "selection": ["MTS: a single objective test (one tier) of 200 questions and 200 marks.", "JE: Tier-I (200 marks) only shortlists candidates for Tier-II.", "JE: Tier-II (Electrical Engineering, 200 marks); the final merit list is on Tier-II marks.", "Posts are filled by merit and the reservation rules; the vacancies are tentative, as reported by the departments."],
+      "groups": [
+        {"label": "Junior Engineer (Electrical)", "papers": ["j22"]},
+        {"label": "Patwari", "papers": ["p22"]}
+      ],
+      "auto_faq": [],
+      "faqs": [
+        ["What is the DSSSB MTS exam pattern?", "One 2-hour test of 200 questions for 200 marks: General Awareness, Reasoning, Arithmetic, Hindi and English, 40 each, with 0.25 mark cut for each wrong answer."],
+        ["What is the DSSSB JE Electrical exam pattern?", "Tier-I: 200 questions in 2 hours (the five general parts, 20 each, and 100 Electrical Engineering questions). Tier-II: 150 Electrical Engineering questions for 200 marks in 2½ hours. Tier-I only shortlists; the merit is on Tier-II."],
+        ["Is there negative marking in DSSSB exams?", "Yes. 0.25 mark is cut for each wrong answer (0.50 for a two-mark question in JE Tier-II)."],
+        ["Is the DSSSB question paper in Hindi?", "Yes. Questions are in Hindi and English, except the Hindi and English language parts."],
+        ["What is the age limit for DSSSB MTS and JE 2026?", "18 to 27 years for both (18 to 32 for the NDMC JE posts), with relaxation for reserved categories as given in the advertisement."]
+      ],
+      "links": [
+        ["DSSSB MTS & JE notification 2026: posts, dates, age and fee", "/dsssb-mts-je-notification-2026.html"],
+        ["DSSSB mock test (full papers with the real timer)", "/dsssb/mock-test.html"],
+        ["All DSSSB previous question papers", "/dsssb-pyqs.html"]
+      ],
+      "source": ["https://dsssb.delhi.gov.in", "DSSSB Vacancy Notice / Advt. No. 06/2026 of 6 November 2026"],
+      "src_note": "The facts are as read from DSSSB's advertisement for our notification page (16 November 2026); the plain-words syllabus follows the topics used to tag the papers on this site.",
+      "site": "dsssb.delhi.gov.in",
+      "board": "DSSSB"
+    },
+    {
+      "exam": "upsc-prelims",
+      "updated": "14 December 2026",
+      "name": "UPSC Prelims",
+      "title": "UPSC Prelims Syllabus & Exam Pattern 2027 (Topic Weightage from PYQs)",
+      "desc": "UPSC Civil Services Prelims 2027 (23 May 2027) syllabus and exam pattern: GS Paper I and CSAT, 200 marks each, 1/3 negative, CSAT qualifying at 33%, age 21–32, attempts, and topic weightage from {n} UPSC Prelims papers (2019–2026).",
+      "h1": "UPSC Prelims syllabus and exam pattern 2027, with topic weightage from previous papers",
+      "lede": "The UPSC Civil Services Prelims has two objective papers of 200 marks and 2 hours each: General Studies Paper I (100 questions), whose marks decide who goes to the Mains, and CSAT, Paper II (80 questions), which you only need to pass with 33%; one third of a question's marks is cut for each wrong answer. UPSC's Calendar 2027 puts the Prelims on Sunday, 23 May 2027, with the notification due on 13 January 2027 and applications until 2 February 2027.",
+      "pattern_head": ["Stage", "Paper", "Questions · marks · time"],
+      "pattern": [
+        ["Prelims Paper I", "General Studies (counts for the Prelims cut-off)", "100 · 200 · 2 hours"],
+        ["Prelims Paper II (CSAT)", "Comprehension, reasoning, decision making and basic numeracy (qualifying: 33%)", "80 · 200 · 2 hours"],
+        ["Mains", "Essay, GS I–IV and Optional Papers I–II (250 each), plus two qualifying language papers", "1,750"],
+        ["Interview (Personality Test)", "", "275"]
+      ],
+      "pattern_note": "One third of the marks of a question is cut for each wrong answer in both Prelims papers, including CSAT. The final merit is on the Mains (1,750) and the interview (275): 2,025 marks.",
+      "syllabus_intro": "UPSC's notification gives the Prelims syllabus. In plain words:",
+      "syllabus": [
+        ["Paper I General Studies", "Current events of national and international importance; history of India and the Indian national movement; Indian and world geography (physical, social and economic); Indian polity and governance (Constitution, political system, Panchayati Raj, public policy, rights issues); economic and social development (sustainable development, poverty, inclusion, demographics, social sector initiatives); general issues on environmental ecology, biodiversity and climate change, which need no special study of the subject; and general science."],
+        ["Paper II CSAT", "Comprehension; interpersonal skills including communication skills; logical reasoning and analytical ability; decision making and problem solving; general mental ability; basic numeracy (numbers and their relations, orders of magnitude) and data interpretation (charts, graphs, tables, data sufficiency), both at Class 10 level."]
+      ],
+      "syllabus_note": "The counts below are from all 16 Prelims papers on this site: GS Paper I and CSAT of every year from 2019 to 2026 (Series A, with UPSC's official answer keys; 2026 with UPSC's provisional key).",
+      "eligibility": [
+        ["Qualification", "A bachelor's degree from a recognised university. Final-year students may apply for the Prelims but must pass before they apply for the Mains."],
+        ["Age", "21 to 32 years on 1 August of the exam year."],
+        ["Age relaxation", "5 years for SC and ST, 3 for OBC (non-creamy layer) and 10 for persons with benchmark disabilities."],
+        ["Attempts", "6 for General and EWS, 9 for OBC and persons with benchmark disabilities, no limit for SC and ST up to the upper age limit."],
+        ["Fee", "₹100; women, SC, ST and persons with benchmark disabilities pay nothing."]
+      ],
+      "selection": ["Prelims (Sunday, 23 May 2027 as per the calendar): GS Paper I decides the Prelims cut-off; CSAT must be passed with 33% (66 of 200).", "Mains (from 20 August 2027 as per the calendar): Essay, GS I–IV and two optional papers for 1,750 marks, plus two qualifying language papers.", "Interview (personality test): 275 marks.", "Final merit on the Mains and the interview: 2,025 marks."],
+      "groups": [
+        {"label": "General Studies Paper I", "papers": ["gs2026", "gs2025", "gs2024", "gs2023", "gs2022", "gs2021", "gs2020", "gs2019"]},
+        {"label": "CSAT Paper II", "papers": ["csat2026", "csat2025", "csat2024", "csat2023", "csat2022", "csat2021", "csat2020", "csat2019"]}
+      ],
+      "faqs": [
+        ["When will the UPSC CSE 2027 notification come?", "UPSC's Calendar 2027 schedules it for 13 January 2027, with applications until 2 February 2027 and the Prelims on Sunday, 23 May 2027. The eligibility rules on this page are those of CSE 2026; the 2027 notification will confirm them."],
+        ["Is CSAT counted in the UPSC Prelims cut-off?", "No. CSAT (Paper II) is qualifying: you need 33% (66 of 200). The Prelims cut-off is on General Studies Paper I alone."],
+        ["Is there negative marking in UPSC Prelims?", "Yes. One third of the question's marks is cut for each wrong answer, in both GS Paper I and CSAT."],
+        ["How many attempts are allowed in UPSC CSE?", "6 for General and EWS, 9 for OBC and persons with benchmark disabilities, and no limit for SC and ST up to the upper age limit."],
+        ["What is the age limit for UPSC CSE?", "21 to 32 years on 1 August of the exam year, with 5 more years for SC and ST, 3 for OBC and 10 for persons with benchmark disabilities."]
+      ],
+      "links": [
+        ["UPSC CSE 2027 notification: dates, eligibility and pattern", "/upsc-cse-2027-notification.html"],
+        ["UPSC Prelims mock test (full papers with the real timer)", "/upsc-prelims/mock-test.html"],
+        ["UPSC Mains GS 1–4 previous questions with model answers", "/upsc-cse/mains-pyqs/"]
+      ],
+      "source": ["https://upsc.gov.in/sites/default/files/Calendar-Year-2027-Engl-200526.pdf", "UPSC Calendar of Examinations 2027 and the Civil Services Examination notification (scheme and syllabus)"],
+      "more_src": [
+        ["https://upsc.gov.in", "UPSC, upsc.gov.in"]
+      ],
+      "src_note": "The dates are from UPSC's Calendar 2027; the eligibility, attempts, fee and pattern are the CSE 2026 rules as recorded on our CSE 2027 notification page, and the 2027 notification will confirm them. The syllabus is UPSC's own wording, shortened.",
+      "site": "upsc.gov.in",
+      "board": "UPSC"
     }
   ]
 }
