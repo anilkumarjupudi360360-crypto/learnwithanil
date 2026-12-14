@@ -984,7 +984,7 @@ async def main():
             if 'href="/"' not in lh_: errors.append(f'{lrel}: no home link')
             if 'href="/about.html"' not in lh_ or {'te': 'అప్‌డేట్', 'kn': 'ಅಪ್‌ಡೇಟ್'}[e_['lang']] not in lh_: errors.append(f'{lrel}: byline or date missing')   # Kannada guides since W6 batch 6 (15 Dec 2026)
             if 'id="pattern"' not in lh_ or 'id="weightage"' not in lh_ or {'te': 'సబ్జెక్టుల వారీగా ప్రశ్నలు', 'kn': 'ವಿಷಯವಾರು ಪ್ರಶ್ನೆಗಳು'}[e_['lang']] not in lh_ or '"FAQPage"' not in lh_: errors.append(f'{lrel}: pattern, weightage table or FAQ data missing')
-            if e_['lang'] == 'kn' and re.search(r'[\u0C00-\u0C7F]', lh_): errors.append(f'{lrel}: Kannada guide has Telugu text')
+            if e_['lang'] == 'kn' and re.search(r'[\u0C00-\u0C7F]', re.sub(r'<script.*?</script>|<style.*?</style>', '', lh_, flags=re.S)): errors.append(f'{lrel}: Kannada guide has Telugu text')   # the shared app script has Telugu words
             if f'hreflang="en" href="https://learnwithanil.in/{grel_}"' not in lh_: errors.append(f'{lrel}: no hreflang to the English guide')
             if f'/{lrel}</loc>' not in smx: errors.append(f'{lrel} not in sitemap')
             if f'/{lrel})' not in _llms: errors.append(f'{lrel} not in llms.txt')
