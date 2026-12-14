@@ -2,7 +2,8 @@
 
 Anil, 13 Dec 2026: "need more people to visit from chatgpt". ChatGPT cites other sites for "<exam> previous year question papers with answers"
 for some big exams (APPSC Group-I and Group-II, TS Police SI ...). For each exam listed in src/pyq-pages.json the PYQs page gets:
-  - an exact-match title "<Exam> Previous Year Question Papers with Answers (<first year>–<last year>)" and an answer-first heading and lede
+  - a title "<Exam> PYQs with Answers: All <n> Papers (<first year>–<last year>)" (the exam home has the "Previous Year Question Papers with
+    Answers" title) and an answer-first heading and lede
     (how many papers, which years, how many questions, whose key, which languages, what is free);
   - a byline (link to /about.html) with "Updated <date>";
   - one table of every paper (year, paper, held on, questions, languages, answer key, link to the page with the questions and answers);
@@ -34,7 +35,9 @@ def _span(papers):
 
 
 def title(conf, papers):
-    return f'{conf["seo"]} Previous Year Question Papers with Answers ({_span(papers)})'
+    # 14 Dec 2026: the exam home now carries "<Exam> Previous Year Question Papers with Answers" (SEO short titles, step 2), so the PYQs page
+    # takes the other phrase students type, "<Exam> PYQs", with the number of papers and the years, instead of a near-copy of the home title
+    return f'{conf["seo"]} PYQs with Answers: All {len(papers)} Papers ({_span(papers)})'
 
 
 def key_name(conf):

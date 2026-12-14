@@ -886,7 +886,7 @@ async def main():
         for e_ in json.load(open(os.path.join(ROOT, 'src', 'pyq-pages.json'), encoding='utf-8'))['pages']:
             prel = f'{e_}/pyqs.html'
             ph_ = open(os.path.join(SITE, prel), encoding='utf-8').read()
-            if not re.search(r'<title>[^<]* Previous Year Question Papers with Answers \(\d{4}–\d{4}\)</title>', ph_): errors.append(f'{prel}: no exact-match title')
+            if not re.search(r'<title>[^<]* PYQs with Answers: All \d+ Papers \(\d{4}(–\d{4})?\)</title>', ph_): errors.append(f'{prel}: no W1 title')
             if 'href="/"' not in ph_: errors.append(f'{prel}: no home link')
             if 'href="/about.html"' not in ph_ or 'Updated ' not in ph_: errors.append(f'{prel}: byline or Updated date missing')
             if 'id="all-papers"' not in ph_ or '"FAQPage"' not in ph_: errors.append(f'{prel}: papers table or FAQ data missing')
