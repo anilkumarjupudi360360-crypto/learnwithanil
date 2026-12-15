@@ -983,6 +983,9 @@ async def main():
             if not os.path.exists(tp4): continue   # reported above
             if t_.get('note') and 'Which questions count' not in open(tp4, encoding='utf-8').read(): errors.append(f'topics/{t_["slug"]}-pyqs.html: no note on which questions count')
             if f'/topics/{t_["slug"]}-pyqs.html"' not in _th4: errors.append(f'topics hub: no link to {t_["slug"]}')
+        # W4 batch 5 (15 Dec 2026): Physics, Chemistry, Computer Awareness, Parliament, Supreme Court pages; Biology & Health and Modern India now count their sibling tags
+        if '/topics/computer-awareness-pyqs.html"' not in open(os.path.join(SITE, 'karnataka-fda-sda', 'pyqs.html'), encoding='utf-8').read(): errors.append('karnataka-fda-sda/pyqs.html: no link to the Computer Awareness topic page')
+        if 'href="/upsc-cds/subjects/' not in open(os.path.join(SITE, 'topics', 'biology-health-pyqs.html'), encoding='utf-8').read(): errors.append('topics/biology-health-pyqs.html: the Biology tag (UPSC CDS) is not counted')
         # W1 batches 4-7 (15 Dec 2026): every W1 title within 65 characters ('name' in the entry where the site name is long), stage_text in the lede
         for e_ in json.load(open(os.path.join(ROOT, 'src', 'pyq-pages.json'), encoding='utf-8'))['pages']:
             t1_ = re.search(r'<title>([^<]*)</title>', open(os.path.join(SITE, _gdir.get(e_, e_), 'pyqs.html'), encoding='utf-8').read())
