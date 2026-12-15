@@ -25,6 +25,7 @@ EXAM_HOME_TITLES = {
     'appsc-group-1': 'APPSC Group 1 Previous Year Question Papers with Answers',
     'appsc-group-2': 'APPSC Group 2 Previous Year Question Papers with Answers',
     'appsc-hostel-welfare-officer': 'APPSC Hostel Welfare Officer Previous Year Question Papers',
+    'appsc-panchayat-secretary': 'APPSC Panchayat Secretary Previous Year Question Papers',
     'appsc-supervisor': 'APPSC Supervisor Grade 1 Previous Year Question Papers',
     'bpsc-cce': 'BPSC CCE Prelims Previous Year Question Papers with Answers',
     'cg-vyapam-group-2': 'CG Vyapam Group 2 Previous Year Question Papers with Answers',
