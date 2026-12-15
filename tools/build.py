@@ -11789,7 +11789,7 @@ MOCK_PACKS = {
                                  'Every question is in Hindi and English (language questions in their own language). In the real exam a third of the marks '
                                  'is cut for each wrong answer, and option (E) "Question not attempted" must be marked for a question you skip. Your score, '
                                  'accuracy and topic-wise analysis come after each mock.'],
-                          mocks=[dict(id=f'bk-rjmk-{i}', name=f'Mock {i}', qn=150, mins=180, live=(i <= 1),   # Mock 1 on 10 Dec 2026
+                          mocks=[dict(id=f'bk-rjmk-{i}', name=f'Mock {i}', qn=150, mins=180, live=(i <= 10),   # Mock 1 on 10 Dec 2026, Mocks 2-10 on 15 Dec 2026
                                       parts=[('raj', 'Rajasthan GK', ['raj']), ('gs', 'History, Geography, Polity & Economy', ['his', 'geo', 'pol', 'eco']),
                                              ('sci', 'Science, Computer & Current Affairs', ['sci', 'comp', 'cur']), ('apt', 'Reasoning & Maths', ['apt']),
                                              ('hin', 'General Hindi', ['hin']), ('eng', 'General English', ['eng'])]) for i in range(1, 11)]),
