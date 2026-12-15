@@ -7828,7 +7828,7 @@ def FAQ_DSC(total, npapers):
        'School Assistant (Physical Education) is on the test marks alone. The minimum aggregate to qualify is 40% for OC and EWS, 35% for BC and 30% for SC, ST and PwBD.'),
       ('When is the AP DSC 2026 exam?',
        'The detailed notification (No.01/DSC-TRC-1/2026, 5 November 2026) gave online applications from 11 to 30 November 2026 and a computer-based test from 20 December 2026 to 13 January 2027. '
-       'On 5 December 2026 the convener moved the start to 26 December 2026; the hall-ticket date and subject-wise timetable will be announced on tet2dsc.apcfss.in. See the <a href="/ap-dsc-2026-notification.html">AP DSC 2026 notification page</a> for posts, district-wise vacancies, fee and age.'),
+       'On 5 December 2026 the convener moved the start to 26 December 2026. Hall tickets were reported released on 14 December 2026 on tet2dsc.apcfss.in (Manabadi, Adda247); the hall ticket shows each candidate\'s exam date, session and centre. See the <a href="/ap-dsc-2026-notification.html">AP DSC 2026 notification page</a> for posts, district-wise vacancies, fee and age.'),
       ('Is there an AP DSC 2026 mock test series?',   # Akshara DSC, 17 Nov 2026
        'Yes: <a href="/ap-dsc/mock-test.html">Akshara DSC</a>, Learn with Anil\'s AP DSC 2026 test series with new questions in the latest pattern: full-length SGT and '
        'School Assistant Social Studies mocks of 160 questions in 150 minutes, in English and Telugu with explanations, each subject also as a sectional test. '
@@ -10402,16 +10402,17 @@ NOTIFS.update({
 APDSC = 'https://tet2dsc.apcfss.in/DSC2026/'
 NOTIFS['ap-dsc-2026-notification.html'] = dict(
     exam='ap-dsc', ename='AP DSC 2026', board='the School Education Department, Andhra Pradesh', site='tet2dsc.apcfss.in', crumb='AP DSC 2026 Notification',
-    title='AP DSC 2026 Exam Date Revised – CBT from 26 December (not 20 December), Hall Ticket Date, Mock Test, 2,721 Posts | Learn with Anil',
+    title='AP DSC 2026 Hall Ticket (14 December) & Exam Date – CBT from 26 December, tet2dsc.apcfss.in Download, Mock Test, 2,721 Posts | Learn with Anil',
     desc='AP DSC 2026 (APTRT-2026): 2,721 teacher posts, with 906 School Assistant, 1,205 SGT, 350 special-education and 260 residential-school posts; '
-         'district-wise, society-wise and subject-wise vacancies; applications closed on 30 November 2026; exam rescheduled: the CBT now begins on 26 December 2026 instead of 20 December (convener’s note of 5 December); hall-ticket date and subject-wise timetable to be announced; online mock test from 5 December. Fee ₹1,000 per post, age 18–44 as on 1 July 2026.',
-    h1='AP DSC 2026 exam date revised: CBT begins 26 December 2026',
+         'district-wise, society-wise and subject-wise vacancies; applications closed on 30 November 2026; exam rescheduled: the CBT now begins on 26 December 2026 instead of 20 December (convener’s note of 5 December); hall tickets reported released on 14 December 2026 on tet2dsc.apcfss.in; online mock test from 5 December. Fee ₹1,000 per post, age 18–44 as on 1 July 2026.',
+    h1='AP DSC 2026 hall ticket: download from tet2dsc.apcfss.in, CBT begins 26 December 2026',
     lede='The Andhra Pradesh School Education Department issued brief notifications on 13 October 2026 for 2,721 teacher posts (DSC-2026): 2,111 School Assistant and SGT posts '
          'in government, ZP, MPP and municipal schools, 350 special-education posts, and 260 posts in residential societies and model schools. The detailed School Education notification '
          '(No.01/DSC-TRC-1/2026, dated 5 November 2026) is on tet2dsc.apcfss.in. Fee payment and online applications ran from 11 to 30 November 2026 (₹1,000 for each post); no extension had been '
          'announced as of 1 December 2026, so applications are now closed. On 5 December 2026 the DSC-2026 convener, M.V. Krishna Reddy, announced that the computer-based test (CBT) '
          'will begin on 26 December 2026 instead of 20 December, to avoid a clash with APPSC exams (TV9 Telugu reports APPSC screening tests for Assistant Professor and RGUKT lecturer posts on 20–24 December). The full '
-         'subject-wise timetable, the end date and the hall-ticket date (14 December in the original schedule) will be put on tet2dsc.apcfss.in. The online mock test opened on 5 December.',
+         'subject-wise timetable and the end date were to be put on tet2dsc.apcfss.in. Hall tickets were released on 14 December 2026, as reported by Manabadi and Adda247 (14 December), on tet2dsc.apcfss.in; '
+         'each hall ticket shows the candidate\'s exam date, session and centre. The online mock test opened on 5 December.',
     te='ఏపీ డీఎస్సీ 2026: 2,721 టీచర్ పోస్టులు — స్కూల్ అసిస్టెంట్ 906, ఎస్జీటీ 1,205, స్పెషల్ ఎడ్యుకేషన్ 350, గురుకులాలు/మోడల్ స్కూళ్లు 260. జిల్లాల వారీ ఖాళీలు, తేదీలు, అర్హత, పరీక్ష విధానం.',
     pdf=APDSC + 'notifications/School%20Education%20Notification.pdf', pdfname='Detailed notification No.01/DSC-TRC-1/2026 (School Education), 5 November 2026: schedule, fee, age, TET rules and subject-wise posts',
     more_src=[(APDSC + 'DSC-2026%20Press%20Note%20English.pdf', 'School Education Department press note on DSC-2026 with district-wise and society-wise vacancies (13 October 2026)'),
@@ -10424,21 +10425,23 @@ NOTIFS['ap-dsc-2026-notification.html'] = dict(
               ('https://education.sakshi.com/en/ap-dsc/education-news/ap-dsc-2026-notification-released-2721-teacher-vacanciescheck-category-wise-and-society-wise-vacancies-202150', 'Sakshi Education, 5 November 2026: applications from 11 November'),
               ('https://tv9telugu.com/career-jobs/ap-dsc-2026-application-deadline-for-2721-teacher-jobs-ends-on-november-30-1969621.html', 'TV9 Telugu, 30 November 2026: last date for applications 30 November, exam schedule unchanged'),
               ('https://www.andhrajyothy.com/2026/andhra-pradesh/ap-dsc-2026-exam-schedule-changed-from-december-26-1582609.html', 'Andhra Jyothy, 5 December 2026: DSC-2026 exams from 26 December (convener M.V. Krishna Reddy)'),
-              ('https://tv9telugu.com/career-jobs/ap-dsc-2026-exams-postponed-new-exam-dates-announced-check-latest-schedule-update-1974210.html', 'TV9 Telugu, 6 December 2026: exams to begin 26 December; APPSC screening tests on 20–24 December')],
+              ('https://tv9telugu.com/career-jobs/ap-dsc-2026-exams-postponed-new-exam-dates-announced-check-latest-schedule-update-1974210.html', 'TV9 Telugu, 6 December 2026: exams to begin 26 December; APPSC screening tests on 20–24 December'),
+              ('https://www.manabadi.co.in/entrance-exams/ap-dsc-hall-ticket-2026', 'Manabadi, 14 December 2026: AP DSC 2026 hall tickets released on tet2dsc.apcfss.in'),
+              ('https://www.adda247.com/teaching-jobs-exam/ap-dsc-admit-card-2026-out/', 'Adda247, 14 December 2026: AP DSC admit card 2026 released')],
     sections=[
       ('Important dates', 'table', [
         ('Brief notifications (Nos. 1, 2 and 3/DSC-2026)', '13 October 2026'),
         ('Detailed notification and Information Bulletin', '5 November 2026 (Notification No.01/DSC-TRC-1/2026, under G.O.Ms.No.52 of 4 November 2026)'),
         ('Fee payment and online application', '11 November to 30 November 2026 — closed (no extension announced as of 1 December 2026)'),
         ('Online mock test', 'From 5 December 2026 (on tet2dsc.apcfss.in)'),
-        ('Hall tickets', 'Date to be announced (14 December 2026 in the original schedule)'),
-        ('Exam (CBT)', 'From 26 December 2026 (revised on 5 December; originally 20 December 2026 to 13 January 2027). End date and subject-wise timetable to be announced'),
+        ('Hall tickets', '14 December 2026 — released on tet2dsc.apcfss.in (as reported by Manabadi and Adda247; no official end date seen)'),
+        ('Exam (CBT)', 'From 26 December 2026 (revised on 5 December; originally 20 December 2026 to 13 January 2027). End date and subject-wise timetable not yet seen in an official note; each candidate\'s exam date and session are on the hall ticket'),
         ('Initial key', 'On the 2nd day after the last exam'),
         ('Objections', 'Within 7 days of the initial key'),
         ('Final key', '7 days after the last date for objections'),
         ('Merit list (marks)', '7 days after the final key'),
         ('Official website', 'tet2dsc.apcfss.in')]),
-      ('', 'note', 'Revised start date as reported on 5–6 December 2026 (Andhra Jyothy, TV9 Telugu) from the convener\'s statement; key and merit-list steps are from the detailed notification\'s schedule and count from the last exam day. All dates are tentative; check tet2dsc.apcfss.in for the hall tickets and the subject-wise timetable.'),
+      ('', 'note', 'Revised start date as reported on 5–6 December 2026 (Andhra Jyothy, TV9 Telugu) from the convener\'s statement; hall-ticket release as reported on 14 December 2026 by Manabadi and Adda247 (the official web note could not be read); key and merit-list steps are from the detailed notification\'s schedule and count from the last exam day. All dates are tentative; check tet2dsc.apcfss.in for the hall tickets and the subject-wise timetable.'),
       ('Posts', 'table+', (['Post', 'Where', 'Posts'], [
         ('School Assistant (SA)', 'Government, ZP, MPP and municipal schools', 906),
         ('Secondary Grade Teacher (SGT)', 'Government, ZP, MPP and municipal schools', 1205),
@@ -11949,7 +11952,7 @@ EXAM_CLOCK = {   # exam id: (exam name, date or None, where the date comes from)
   'appsc-supervisor': ('APPSC Supervisor Grade-I computer-based test (Notification 13/2026)', None, 'APPSC Notification 13/2026 (16 October 2026): 31 posts, women only; applications closed 5 November 2026; the exam date will be announced by APPSC.'),
   'appsc-hwo': ('APPSC Hostel Welfare Officer computer-based test (Notification 25/2026)', None, 'APPSC Notification 25/2026 (9 October 2026): 97 posts; applications closed 29 October 2026; the exam date will be announced by APPSC.'),
   'tg-tet': ('TG TET January 2027 computer-based test (first day)', '2027-01-03', 'Notification Rc.No.555/TGTET-January-2027/2026 of 13 November 2026: CBT between 3 and 15 January 2027 (detailed schedule to follow); applications 16 November to 10 December 2026.'),
-  'ap-dsc': ('AP DSC 2026 computer-based test (first day)', '2026-12-26', 'School Education Notification No.01/DSC-TRC-1/2026 (5 November 2026); on 5 December 2026 the convener moved the CBT start from 20 to 26 December 2026. Hall-ticket date and subject-wise timetable to be announced.'),
+  'ap-dsc': ('AP DSC 2026 computer-based test (first day)', '2026-12-26', 'School Education Notification No.01/DSC-TRC-1/2026 (5 November 2026); on 5 December 2026 the convener moved the CBT start from 20 to 26 December 2026. Hall tickets reported released on 14 December 2026 (Manabadi, Adda247).'),
   'rpf-si': ('Next RPF SI recruitment (by SSC)', None, 'From the next cycle the SSC conducts RPF recruitment (RPF Amendment Rules, 17 October 2025); no notification as of 15 November 2026.'),
   'rpf-constable': ('Next RPF Constable recruitment (by SSC)', None, 'From the next cycle the SSC conducts RPF recruitment (RPF Amendment Rules, 17 October 2025); no notification as of 15 November 2026.'),
   'rrb-group-d': ('Next RRB Group D CBT', None, 'CEN 09/2025 (22,195 posts): CBT held 3–25 August 2026, result declared 12 November 2026, PET next. RRB has not announced the next Group D notification yet.'),
