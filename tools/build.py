@@ -22,6 +22,8 @@ import topic_pages   # topic pages across exams /topics/<slug>-pyqs.html (ChatGP
 import gk_pages   # state GK fact pages /gk/<state>/<fact>.html (ChatGPT traffic roadmap W5, 15 Dec 2026)
 import elig_tool   # exam eligibility checker /tools/exam-eligibility-checker.html (ChatGPT traffic roadmap W9, 15 Dec 2026)
 elig_tool.load(SRC)   # fills elig_tool.EXAMS before the guides and PYQs pages link the checker (ChatGPT roadmap W9, 15 Dec 2026)
+import marks_calc   # marks calculator with negative marking /tools/marks-calculator.html (ChatGPT traffic roadmap W9 batch 2, 15 Dec 2026)
+marks_calc.load(SRC)   # fills marks_calc.EXAMS before the guides, PYQs and answer-key pages link the calculator
 import lang_pages   # Telugu (later Kannada, Hindi) PYQs pages /te/<exam>/pyqs.html with hreflang both ways (ChatGPT traffic roadmap W6, 14 Dec 2026)
 LANGP = lang_pages.load(SRC)
 # What each money paper page offers that other sites don't (seo-roadmap Phase 1, 14 Dec 2026): src/paper-insights.json, keyed
@@ -6254,6 +6256,7 @@ def main():
     notifs.update(topic_pages.build(sys.modules[__name__], loaded, DIST, SRC))   # most repeated topics across exams (ChatGPT roadmap W4); before the PYQs pages, which link them
     notifs.update(gk_pages.build(sys.modules[__name__], loaded, DIST, SRC))   # state GK lists from official sources with the PYQs on them (ChatGPT roadmap W5, 15 Dec 2026); before the PYQs pages, which link them
     notifs.update(elig_tool.build(sys.modules[__name__], loaded, DIST, SRC))   # which exams am I eligible for: age and education rules of the exams with guides (ChatGPT roadmap W9, 15 Dec 2026)
+    notifs.update(marks_calc.build(sys.modules[__name__], loaded, DIST, SRC))   # marks calculator with negative marking, from the guides' exam patterns (ChatGPT roadmap W9 batch 2, 15 Dec 2026)
     notifs.update(lang_pages.build(sys.modules[__name__], loaded, DIST))   # Telugu PYQs pages /te/<exam>/pyqs.html (ChatGPT roadmap W6, 14 Dec 2026)
     mocks = {}
     for c, ps, qs in loaded:
@@ -8643,6 +8646,8 @@ def llms_txt(loaded, grand):
     if gkl: L += ['', '## State GK lists from official sources, with the exam questions asked on each'] + gkl
     ell = elig_tool.llms_lines(sys.modules[__name__])   # ChatGPT roadmap W9 (15 Dec 2026)
     if ell: L += ['', '## Tools: exam eligibility and age-limit checker'] + ell
+    mcl = marks_calc.llms_lines(sys.modules[__name__])   # ChatGPT roadmap W9 batch 2 (15 Dec 2026)
+    if mcl: L += ['', '## Tools: marks calculator with negative marking'] + mcl
     for lg_ in lang_pages.WORDS:   # one section per language (Telugu since 14 Dec 2026, Kannada since W6 batch 5)
         ll = lang_pages.llms_lines(sys.modules[__name__], lg_)
         if ll: L += ['', f'## Previous year question papers and exam guides in {lang_pages.WORDS[lg_]["lang_name"]} ({lang_pages.WORDS[lg_]["native"]})'] + ll
@@ -10868,6 +10873,8 @@ def notif_page(loaded, rel):
                                                             for r in N['related'] if r in NOTIFS and r != rel) + '</ul>')
     if conf and conf['id'] in GUIDES:   # every news / key page of the exam links its guide (ChatGPT roadmap W3, 13 Dec 2026)
         body.append(f'<p class="note"><b>Syllabus, exam pattern and topic weightage:</b> <a href="/{exam_guides.rel_of(conf)}">{esc(GUIDES[conf["id"]]["title"])}</a></p>')
+    if conf and conf['id'] in marks_calc.EXAMS and ('answer-key' in rel or 'marks-checker' in rel):   # answer-key pages link the marks calculator (ChatGPT roadmap W9 batch 2, 15 Dec 2026)
+        body.append(f'<p class="note"><b>Work out your marks:</b> <a href="/{marks_calc.REL}#{conf["id"]}">Marks calculator with negative marking: type your right and wrong answers</a></p>')
     if conf and conf.get('mockonly'):
         if not N.get('no_practice'):
             body.append(f'<h2>Practise with mock tests</h2><p>{esc(board)} does not publish its question papers, so Learn with Anil writes its own full-length '
@@ -12612,7 +12619,7 @@ def pyq_page(conf, papers, questions):
     banner = (f'<p class="card" style="padding:14px 16px;margin:0 0 16px;background:#E8F6EE;border:1px solid #9FD8B8;font-size:16px"><b>🎉 {esc((FREE_PAPERS_NOTE.format(free=ftx[0], locked=ftx[1], price=PAY["pyq_price"]) if part else FREE_PYQ_NOTE.format(seo=seo, price=PAY["pyq_price"])))}</b></p>'
               if free else '')
     guide = (f'<p class="note"><b>Syllabus, exam pattern and topic weightage:</b> <a href="/{exam_guides.rel_of(conf)}">{esc(GUIDES[conf["id"]]["name"])} syllabus &amp; exam pattern, with the questions per subject in these papers</a></p>'
-             if conf['id'] in GUIDES else '') + topic_pages.pyq_links_html(sys.modules[__name__], conf) + gk_pages.pyq_links_html(sys.modules[__name__], conf) + elig_tool.link_html(sys.modules[__name__], conf) + lang_pages.en_link_html(sys.modules[__name__], conf)   # ChatGPT roadmap W2 (13 Dec), W4 and W6 (14 Dec 2026), W5 (15 Dec)
+             if conf['id'] in GUIDES else '') + topic_pages.pyq_links_html(sys.modules[__name__], conf) + gk_pages.pyq_links_html(sys.modules[__name__], conf) + elig_tool.link_html(sys.modules[__name__], conf) + marks_calc.link_html(sys.modules[__name__], conf) + lang_pages.en_link_html(sys.modules[__name__], conf)   # ChatGPT roadmap W2 (13 Dec), W4 and W6 (14 Dec 2026), W5 (15 Dec)
     body = (banner + guide + course + free_sample_html(conf, papers, questions, sample)
             + '<h2>Practise by subject and topic</h2><p>' + ((f'Free with {ftx[0]} (all papers with the All-in-One Pass)') if part else 'Free' if free else 'With the All-in-One Pass') + ': pick a subject to build a quiz from every paper, or build your own topic-wise quiz.</p>'
             + subjects_html(conf, questions) + features_html(pb, ('practice',))

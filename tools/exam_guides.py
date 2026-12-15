@@ -72,6 +72,9 @@ def _summary_line(G, name, label, W):
     if not W['total']: return ''
     top = [f'{s[1]} {_pct(n, W["total"])}' for s, n in W['rows'][:3]]
     n = len(W['papers'])
+    if len(W['rows']) > 1 and len({c for _, c in W['rows']}) == 1:   # every subject the same size by design (SSC CHSL, CTET): no "biggest" (15 Dec 2026)
+        return (f'In the {_count(n)} {label} paper{"s" if n > 1 else ""} on this site ({_years(W["papers"])}, {W["total"]:,} questions), the questions were split equally: '
+                f'{_ands([s[1] for s, _ in W["rows"]])} each had {_pct(W["rows"][0][1], W["total"])} of them.')
     return (f'In the {_count(n)} {label} paper{"s" if n > 1 else ""} on this site ({_years(W["papers"])}, {W["total"]:,} questions), the biggest subjects were '
             f'{_ands(top)} of all questions.')
 
@@ -130,6 +133,8 @@ def page(B, conf, papers, questions, G):
     body.append(f'<h2 id="pattern">{esc(G["name"])} exam pattern</h2>')
     body.append('<div class="gd-w">' + B.facts_table(G['pattern'], G['pattern_head']) + '</div>')
     if G.get('pattern_note'): body.append(f'<p class="note">{esc(G["pattern_note"])}</p>')
+    _mc = getattr(B, 'marks_calc', None)   # the cross-exam marks calculator (ChatGPT roadmap W9 batch 2, 15 Dec 2026)
+    if _mc: body.append(_mc.link_html(B, conf))
     # 3. syllabus
     body.append(f'<h2 id="syllabus">{esc(G["name"])} syllabus</h2><p>{esc(G["syllabus_intro"])}</p>')
     body.append(B.facts_table(G['syllabus']))

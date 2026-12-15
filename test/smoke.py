@@ -1072,6 +1072,28 @@ async def main():
                 for ex_ in ('upsc-prelims', 'ts-police-si'):
                     for rel_ in (f'{ex_}/pyqs.html', f'{ex_}/syllabus-exam-pattern.html'):
                         if f'href="/{_elr}"' not in open(os.path.join(SITE, rel_), encoding='utf-8').read(): errors.append(f'{rel_}: does not link the eligibility checker')
+        # W9 batch 2 (15 Dec 2026): the marks calculator /tools/marks-calculator.html from src/marks-calc.json (rules table, calculator, guessing table, FAQ)
+        _mcp = os.path.join(ROOT, 'src', 'marks-calc.json')
+        if os.path.exists(_mcp):
+            _mcc = json.load(open(_mcp, encoding='utf-8'))['list']
+            _mcr = 'tools/marks-calculator.html'
+            _mcf = os.path.join(SITE, _mcr)
+            if not os.path.exists(_mcf): errors.append(f'{_mcr}: marks calculator missing')
+            else:
+                h_ = open(_mcf, encoding='utf-8').read()
+                if 'href="/"' not in h_: errors.append(f'{_mcr}: no home link')
+                if 'href="/about.html"' not in h_ or 'Updated ' not in h_: errors.append(f'{_mcr}: byline or Updated missing')
+                _rt = h_.split('id="rules"', 1)[1].split('</table>', 1)[0] if 'id="rules"' in h_ else ''
+                if _rt.count('<tr>') != len(_mcc) + 1: errors.append(f'{_mcr}: the rules table should have {len(_mcc)} papers')
+                if 'id="mcgo"' not in h_ or 'id="mcp"' not in h_ or 'id="guessing"' not in h_: errors.append(f'{_mcr}: the calculator or the guessing table is missing')
+                if '"FAQPage"' not in h_: errors.append(f'{_mcr}: FAQPage data missing')
+                if f'/{_mcr}</loc>' not in smx: errors.append(f'{_mcr} not in sitemap')
+                if f'/{_mcr})' not in _llms: errors.append(f'{_mcr} not in llms.txt')
+                _t = re.search(r'<title>(.*?)</title>', h_, re.S)
+                if not _t or len(__import__('html').unescape(_t.group(1))) > 65: errors.append(f'{_mcr}: title missing or longer than 65 characters')
+                for rel_ in ('ts-police-constable/pyqs.html', 'ts-police-constable/syllabus-exam-pattern.html', 'upsc-prelims/syllabus-exam-pattern.html',
+                             'ts-police-constable-answer-key-2026.html', 'ts-police-si-key-2026-marks-checker.html'):
+                    if f'href="/{_mcr}#' not in open(os.path.join(SITE, rel_), encoding='utf-8').read(): errors.append(f'{rel_}: does not link the marks calculator')
         # SEO roadmap (14 Dec 2026): short titles (<= 65 characters) on every exam home and paper page; "What this paper tells you" on the money pages
         for rel in ('ts-police-si/index.html', 'appsc-group-2/index.html', 'ts-police-si/papers/ts-police-si-mains-2023-paper-3-arithmetic-reasoning-question-paper-with-answers.html',
                     'papers/appsc-group-2-mains-2025-paper-2-question-paper-with-answers.html', 'rrb-ntpc/index.html'):

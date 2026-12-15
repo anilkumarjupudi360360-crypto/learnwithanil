@@ -435,6 +435,8 @@ GW = {   # the sentences of the regional exam guide (W6: Telugu since 14 Dec 202
     papers_one='एकमात्र आधिकारिक पेपर', papers_many='{n} आधिकारिक {board} पेपरों',
     sum=('<b>पिछले पेपरों से:</b> इस साइट के {pp} ({yrs}, {total} प्रश्न) '
          'सबसे ज़्यादा प्रश्न इन विषयों से आए: {top}। पूरी तालिकाएँ नीचे हैं।'),
+    sum_eq=('<b>पिछले पेपरों से:</b> इस साइट के {pp} ({yrs}, {total} प्रश्न) सभी विषयों को बराबर प्रश्न मिले: '
+            '{all}, हर एक को {pct}। पूरी तालिकाएँ नीचे हैं।'),   # every subject the same size by design (SSC CHSL, CTET), 15 Dec 2026
     pattern_h='{name} परीक्षा पैटर्न', syll_h='{name} सिलेबस (पाठ्यक्रम)', elig_h='पात्रता और आयु सीमा', pay_h='वेतन (पे स्केल)',
     pay_head=['पद', 'वेतन (प्रति माह)'], sel_h='चयन प्रक्रिया', wt_h='{name}: पिछले पेपरों से टॉपिक वेटेज',
     wt_one='एकमात्र आधिकारिक पेपर के', wt_many='{n} आधिकारिक पेपरों के',
@@ -487,7 +489,11 @@ def guide_page(B, conf, papers, questions, E, G):
     if first:
         lb, _, W = first
         top = [f'{sname(s)} {_pct(n, W["total"])}' for s, n in W['rows'][:3]]
-        body.append('<div class="gd-sum"><p>' + w['sum'].format(pp=esc(_papers_te(len(W['papers']), lb, True, lang)), yrs=_yrs(W['papers']), total=f'{W["total"]:,}', top=esc(', '.join(top))) + '</p></div>')
+        if w.get('sum_eq') and len(W['rows']) > 1 and len({c for _, c in W['rows']}) == 1:
+            body.append('<div class="gd-sum"><p>' + w['sum_eq'].format(pp=esc(_papers_te(len(W['papers']), lb, True, lang)), yrs=_yrs(W['papers']), total=f'{W["total"]:,}',
+                                                                      all=esc(', '.join(sname(s) for s, _ in W['rows'])), pct=_pct(W['rows'][0][1], W['total'])) + '</p></div>')
+        else:
+            body.append('<div class="gd-sum"><p>' + w['sum'].format(pp=esc(_papers_te(len(W['papers']), lb, True, lang)), yrs=_yrs(W['papers']), total=f'{W["total"]:,}', top=esc(', '.join(top))) + '</p></div>')
     # pattern, syllabus, eligibility, pay, selection: the official rules in the page's language
     body.append(f'<h2 id="pattern">{w["pattern_h"].format(name=esc(name))}</h2><div class="gd-w">' + B.facts_table(E['pattern'], E['pattern_head']) + '</div>')
     if E.get('pattern_note'): body.append(f'<p class="note">{esc(E["pattern_note"])}</p>')
