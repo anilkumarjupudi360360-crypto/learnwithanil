@@ -136,6 +136,8 @@ def page(B, conf, papers, questions, G):
     if G.get('syllabus_note'): body.append(f'<p class="note">{esc(G["syllabus_note"])}</p>')
     # 4. eligibility, 5. pay, 6. selection
     body.append(f'<h2 id="eligibility">Eligibility and age limit</h2>' + B.facts_table(G['eligibility']))
+    _el = getattr(B, 'elig_tool', None)   # the cross-exam age and education checker (ChatGPT roadmap W9, 15 Dec 2026)
+    if _el: body.append(_el.link_html(B, conf))
     if G.get('pay_table') or G.get('pay'):   # left out when the source gives no pay (never guessed)
         body.append('<h2 id="salary">Pay scale</h2>')
         if G.get('pay_table'): body.append(B.facts_table(G['pay_table'], G.get('pay_head') or ['Post', 'Pay scale (per month)']))

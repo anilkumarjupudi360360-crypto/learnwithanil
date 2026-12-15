@@ -1050,6 +1050,28 @@ async def main():
             if not _t or len(__import__('html').unescape(_t.group(1))) > 65: errors.append(f'{rel_}: title missing or longer than 65 characters')
             ex_ = e_['qids'][0].split('/')[0] if e_.get('qids') else None
             if ex_ and f'href="/{rel_}"' not in open(os.path.join(SITE, _gdir.get(ex_, ex_), 'pyqs.html'), encoding='utf-8').read(): errors.append(f'{rel_}: not linked from {ex_} pyqs.html')
+        # W9 (15 Dec 2026): the exam eligibility checker /tools/exam-eligibility-checker.html from src/eligibility.json (rules table, checker, FAQ)
+        _elp = os.path.join(ROOT, 'src', 'eligibility.json')
+        if os.path.exists(_elp):
+            _elc = json.load(open(_elp, encoding='utf-8'))['list']
+            _elr = 'tools/exam-eligibility-checker.html'
+            _elf = os.path.join(SITE, _elr)
+            if not os.path.exists(_elf): errors.append(f'{_elr}: eligibility checker missing')
+            else:
+                h_ = open(_elf, encoding='utf-8').read()
+                if 'href="/"' not in h_: errors.append(f'{_elr}: no home link')
+                if 'href="/about.html"' not in h_ or 'Updated ' not in h_: errors.append(f'{_elr}: byline or Updated missing')
+                _rt = h_.split('id="rules"', 1)[1].split('</table>', 1)[0] if 'id="rules"' in h_ else ''
+                if _rt.count('<tr>') != len(_elc) + 1: errors.append(f'{_elr}: the rules table should have {len(_elc)} exams')
+                if 'id="ecgo"' not in h_ or 'id="ecdob"' not in h_: errors.append(f'{_elr}: the checker form is missing')
+                if '"FAQPage"' not in h_: errors.append(f'{_elr}: FAQPage data missing')
+                if f'/{_elr}</loc>' not in smx: errors.append(f'{_elr} not in sitemap')
+                if f'/{_elr})' not in _llms: errors.append(f'{_elr} not in llms.txt')
+                _t = re.search(r'<title>(.*?)</title>', h_, re.S)
+                if not _t or len(__import__('html').unescape(_t.group(1))) > 65: errors.append(f'{_elr}: title missing or longer than 65 characters')
+                for ex_ in ('upsc-prelims', 'ts-police-si'):
+                    for rel_ in (f'{ex_}/pyqs.html', f'{ex_}/syllabus-exam-pattern.html'):
+                        if f'href="/{_elr}"' not in open(os.path.join(SITE, rel_), encoding='utf-8').read(): errors.append(f'{rel_}: does not link the eligibility checker')
         # SEO roadmap (14 Dec 2026): short titles (<= 65 characters) on every exam home and paper page; "What this paper tells you" on the money pages
         for rel in ('ts-police-si/index.html', 'appsc-group-2/index.html', 'ts-police-si/papers/ts-police-si-mains-2023-paper-3-arithmetic-reasoning-question-paper-with-answers.html',
                     'papers/appsc-group-2-mains-2025-paper-2-question-paper-with-answers.html', 'rrb-ntpc/index.html'):
