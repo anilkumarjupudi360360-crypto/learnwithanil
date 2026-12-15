@@ -119,7 +119,7 @@ def hub(B, made, updated):
             f'with the official answers.</p>{li}')
     lede = esc(f'{len(made)} state GK lists for {", ".join(states)}, each from its official source, with the previous year questions asked on it.')
     html = B.static_page(0, 'State GK Lists with Previous Year Questions (AP, Telangana, Karnataka) | Learn with Anil',
-                         'State GK lists for Andhra Pradesh, Telangana and Karnataka from official sources (MoEFCC, the state Forest Departments), each with the exam questions asked on it and the official answers.',
+                         'State GK lists for Andhra Pradesh, Telangana and Karnataka from official sources (MoEFCC, the state Forest Departments, the Indian Bureau of Mines), each with the exam questions asked on it and the official answers.',
                          can, 'State GK lists, from official sources, with the questions asked in exams', lede, body,
                          [('Home', SITE_URL + '/'), ('State GK', can)], None, ename='State GK', at_root=True, head_all=True,
                          foot_text='Facts from the official sources named on each page; questions and answers from the official papers and keys of each board; compiled by Jupudi Anil Kumar, Learn with Anil.',

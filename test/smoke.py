@@ -1046,6 +1046,8 @@ async def main():
             if f'/{rel_}</loc>' not in smx: errors.append(f'{rel_} not in sitemap')
             if f'/{rel_})' not in _llms: errors.append(f'{rel_} not in llms.txt')
             if f'href="/{rel_}"' not in _gkhub: errors.append(f'{rel_}: not linked from /gk/')
+            _t = re.search(r'<title>(.*?)</title>', h_, re.S)
+            if not _t or len(__import__('html').unescape(_t.group(1))) > 65: errors.append(f'{rel_}: title missing or longer than 65 characters')
             ex_ = e_['qids'][0].split('/')[0] if e_.get('qids') else None
             if ex_ and f'href="/{rel_}"' not in open(os.path.join(SITE, _gdir.get(ex_, ex_), 'pyqs.html'), encoding='utf-8').read(): errors.append(f'{rel_}: not linked from {ex_} pyqs.html')
         # SEO roadmap (14 Dec 2026): short titles (<= 65 characters) on every exam home and paper page; "What this paper tells you" on the money pages
