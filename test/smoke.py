@@ -1009,6 +1009,7 @@ async def main():
             errors.append('llms.txt: no Hindi section')   # W6 batch 7 (15 Dec 2026)
         # W6 batch 3 (14 Dec 2026): Telugu exam guides /te/<exam>/syllabus-exam-pattern.html ('guides' in src/lang-pages.json), hreflang both ways with the English guide
         for e_ in json.load(open(os.path.join(ROOT, 'src', 'lang-pages.json'), encoding='utf-8')).get('guides', []):
+            e_ = dict(e_, exam=_gdir.get(e_['exam'], e_['exam']))   # ssc-gd -> ssc-gd-constable (W6 batch 13, 15 Dec 2026)
             grel_ = f'{e_["exam"]}/syllabus-exam-pattern.html'
             lrel = f'{e_["lang"]}/{grel_}'
             lp_ = os.path.join(SITE, lrel)
@@ -1027,6 +1028,26 @@ async def main():
             if f'hreflang="{e_["lang"]}" href="https://learnwithanil.in/{lrel}"' not in gh_ or f'href="/{lrel}"' not in gh_: errors.append(f'{grel_}: no hreflang or link to {lrel}')
             for src_ in (f'{e_["exam"]}/pyqs.html', f'{e_["exam"]}/index.html', f'{e_["lang"]}/{e_["exam"]}/pyqs.html'):
                 if os.path.exists(os.path.join(SITE, src_)) and f'href="/{lrel}"' not in open(os.path.join(SITE, src_), encoding='utf-8').read(): errors.append(f'{lrel}: not linked from {src_}')
+        # W5 (15 Dec 2026): state GK pages /gk/<state>/<slug>.html from src/gk-pages.json (official tables, "As of", the PYQs on the facts, FAQ), hub /gk/
+        _gkp = os.path.join(ROOT, 'src', 'gk-pages.json')
+        _gkc = json.load(open(_gkp, encoding='utf-8'))['list'] if os.path.exists(_gkp) else []
+        _gkhub = open(os.path.join(SITE, 'gk', 'index.html'), encoding='utf-8').read() if os.path.exists(os.path.join(SITE, 'gk', 'index.html')) else ''
+        if _gkc and (not _gkhub or '/gk/</loc>' not in smx or 'href="/"' not in _gkhub): errors.append('gk/: state GK hub missing, without home link or not in sitemap')
+        for e_ in _gkc:
+            rel_ = f'gk/{e_["state"]}/{e_["slug"]}.html'
+            p_ = os.path.join(SITE, rel_)
+            if not os.path.exists(p_): errors.append(f'{rel_}: GK page missing'); continue
+            h_ = open(p_, encoding='utf-8').read()
+            if 'href="/"' not in h_: errors.append(f'{rel_}: no home link')
+            if 'href="/about.html"' not in h_ or 'Updated ' not in h_ or 'As of ' not in h_: errors.append(f'{rel_}: byline, Updated or As of missing')
+            if h_.count('<table class="facts">') < len(e_['tables']): errors.append(f'{rel_}: a table is missing')
+            if e_.get('qids') and ('id="asked"' not in h_ or h_.count(' ✓</b>') < len(e_['qids'])): errors.append(f'{rel_}: "Asked in exams" box or an official answer missing')
+            if e_.get('faqs') and '"FAQPage"' not in h_: errors.append(f'{rel_}: FAQPage data missing')
+            if f'/{rel_}</loc>' not in smx: errors.append(f'{rel_} not in sitemap')
+            if f'/{rel_})' not in _llms: errors.append(f'{rel_} not in llms.txt')
+            if f'href="/{rel_}"' not in _gkhub: errors.append(f'{rel_}: not linked from /gk/')
+            ex_ = e_['qids'][0].split('/')[0] if e_.get('qids') else None
+            if ex_ and f'href="/{rel_}"' not in open(os.path.join(SITE, _gdir.get(ex_, ex_), 'pyqs.html'), encoding='utf-8').read(): errors.append(f'{rel_}: not linked from {ex_} pyqs.html')
         # SEO roadmap (14 Dec 2026): short titles (<= 65 characters) on every exam home and paper page; "What this paper tells you" on the money pages
         for rel in ('ts-police-si/index.html', 'appsc-group-2/index.html', 'ts-police-si/papers/ts-police-si-mains-2023-paper-3-arithmetic-reasoning-question-paper-with-answers.html',
                     'papers/appsc-group-2-mains-2025-paper-2-question-paper-with-answers.html', 'rrb-ntpc/index.html'):
