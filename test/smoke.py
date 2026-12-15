@@ -946,7 +946,7 @@ async def main():
         if _dg.count('"@type": "Question"') != 8: errors.append('ap-dsc guide: expected 8 FAQ entries (5 written + 3 counted)')
         # W1 (14 Dec 2026): answer-first PYQs pages from src/pyq-pages.json (exact-match title, byline + Updated, table of every paper, FAQPage)
         for e_ in json.load(open(os.path.join(ROOT, 'src', 'pyq-pages.json'), encoding='utf-8'))['pages']:
-            prel = f'{e_}/pyqs.html'
+            prel = f'{_gdir.get(e_, e_)}/pyqs.html'   # ssc-gd lives in /ssc-gd-constable/ (W1 batch 5, 15 Dec 2026)
             ph_ = open(os.path.join(SITE, prel), encoding='utf-8').read()
             if not re.search(r'<title>[^<]* PYQs with Answers: All \d+ Papers \(\d{4}(–\d{4})?\)</title>', ph_): errors.append(f'{prel}: no W1 title')
             if 'href="/"' not in ph_: errors.append(f'{prel}: no home link')
@@ -966,13 +966,26 @@ async def main():
             if f'/{trel})' not in _llms: errors.append(f'{trel} not in llms.txt')
         if not os.path.exists(os.path.join(SITE, 'topics', 'index.html')) or '/topics/</loc>' not in smx: errors.append('topics hub missing or not in sitemap')
         if '/topics/ancient-indian-history-pyqs.html"' not in open(os.path.join(SITE, 'topics', 'index.html'), encoding='utf-8').read(): errors.append('topics hub: no link to the W4 batch 3 pages')   # W4 batch 3 (14 Dec 2026)
+        # W4 batch 4 (15 Dec 2026): topics from several tags ('tags') or finer than a tag ('match'), with their 'note' on which questions count
+        _th4 = open(os.path.join(SITE, 'topics', 'index.html'), encoding='utf-8').read()
+        for t_ in json.load(open(os.path.join(ROOT, 'src', 'topic-pages.json'), encoding='utf-8'))['list']:
+            if not (t_.get('tags') or t_.get('match')): continue
+            tp4 = os.path.join(SITE, 'topics', f'{t_["slug"]}-pyqs.html')
+            if not os.path.exists(tp4): continue   # reported above
+            if t_.get('note') and 'Which questions count' not in open(tp4, encoding='utf-8').read(): errors.append(f'topics/{t_["slug"]}-pyqs.html: no note on which questions count')
+            if f'/topics/{t_["slug"]}-pyqs.html"' not in _th4: errors.append(f'topics hub: no link to {t_["slug"]}')
+        # W1 batches 4-7 (15 Dec 2026): every W1 title within 65 characters ('name' in the entry where the site name is long), stage_text in the lede
+        for e_ in json.load(open(os.path.join(ROOT, 'src', 'pyq-pages.json'), encoding='utf-8'))['pages']:
+            t1_ = re.search(r'<title>([^<]*)</title>', open(os.path.join(SITE, _gdir.get(e_, e_), 'pyqs.html'), encoding='utf-8').read())
+            if t1_ and len(t1_.group(1).replace('&amp;', '&')) > 65: errors.append(f'{e_}/pyqs.html: W1 title longer than 65 characters')
+        if 'English (7 papers), General Knowledge (7)' not in open(os.path.join(SITE, 'upsc-cds', 'pyqs.html'), encoding='utf-8').read(): errors.append('upsc-cds/pyqs.html: stage_text not used')
         if '/topics/environment-ecology-pyqs.html"' not in open(os.path.join(SITE, 'appsc-group-2', 'pyqs.html'), encoding='utf-8').read(): errors.append('appsc-group-2/pyqs.html: no link to the topic pages')
         _ng = open(os.path.join(SITE, 'rrb-ntpc', 'syllabus-exam-pattern.html'), encoding='utf-8').read()
         for lb_ in ('Graduate CBT-1', 'Graduate CBT-2', 'Undergraduate CBT-1', 'Undergraduate CBT-2'):
             if f'{lb_}: questions per subject' not in _ng: errors.append(f'rrb-ntpc guide: no {lb_} weightage table')
         # W6 (14 Dec 2026): Telugu PYQs pages /te/<exam>/pyqs.html from src/lang-pages.json, hreflang both ways, linked from the English PYQs page and the exam home
         for e_ in json.load(open(os.path.join(ROOT, 'src', 'lang-pages.json'), encoding='utf-8'))['pages']:
-            pb_ = 'appsc-group-2' if e_['exam'] == 'appsc-group-2' else e_['exam']
+            pb_ = 'appsc-group-2' if e_['exam'] == 'appsc-group-2' else _gdir.get(e_['exam'], e_['exam'])   # ssc-gd -> ssc-gd-constable (W6 batch 9, 15 Dec 2026)
             lrel = f'{e_["lang"]}/{pb_}/pyqs.html'
             lp_ = os.path.join(SITE, lrel)
             if not os.path.exists(lp_): errors.append(f'{lrel}: regional-language page missing'); continue

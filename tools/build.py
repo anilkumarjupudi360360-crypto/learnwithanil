@@ -12497,8 +12497,8 @@ def pyq_page(conf, papers, questions):
     h1, eyebrow = f'{seo} PYQs with answers', ''
     W = PYQW1.get(conf['id'])
     if W:   # ChatGPT roadmap W1 (14 Dec 2026): exact-match title, answer-first lede, byline + Updated, table of every paper, FAQ
-        title, h1, eyebrow = pyq_w1.title(conf, papers), f'{seo} previous year question papers with answers', f'Updated {esc(W["updated"])}'
-        lede = esc(pyq_w1.lede(sys.modules[__name__], conf, papers, questions, free, part, ftx))
+        title, h1, eyebrow = pyq_w1.title(conf, papers, W), f'{seo} previous year question papers with answers', f'Updated {esc(W["updated"])}'
+        lede = esc(pyq_w1.lede(sys.modules[__name__], conf, papers, questions, free, part, ftx, W))
         body = (pyq_w1.top_html(sys.modules[__name__], conf, papers, questions, W) + body
                 + pyq_w1.faq_html(sys.modules[__name__], pyq_w1.faqs(sys.modules[__name__], conf, papers, questions, W, free, part, ftx)))
     return rel, lang_pages.add_alternates(sys.modules[__name__], conf, static_page(0 if conf['dir'] else 1, title, desc, can, h1, lede, body,

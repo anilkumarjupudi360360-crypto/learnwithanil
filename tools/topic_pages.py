@@ -6,6 +6,7 @@ carries the topic tag (src/topic-pages.json names the tags), counted by exam and
 correct answer, nearly the same wording), and the latest questions with their official answers. Explanations stay in the app (paid model).
 /topics/ lists the topic pages; each exam's PYQs page links the topic pages it has questions in.
 """
+import datetime
 import json
 import os
 import re
@@ -56,15 +57,21 @@ def _plain(t):
     return re.sub(r'\s+', ' ', str(t).replace('```', ' ')).strip()
 
 
-def collect(B, loaded, tag):
-    """Every question with this topic tag, with its exam and paper."""
+def collect(B, loaded, T):
+    """Every question with this topic tag, with its exam and paper. 15 Dec 2026 (W4 batch 4): an entry may give 'tags' (several tag names: the same
+    topic is tagged differently in different exams, e.g. 'Panchayati Raj', 'Local Government', 'Panchayat Raj & Local Bodies') and 'match' (a regular
+    expression the question's own words must contain, for a topic finer than the tags, e.g. Fundamental Rights inside the polity tags)."""
+    T = {'tag': T} if isinstance(T, str) else T
+    tags = set(T.get('tags') or [T['tag']])
+    rx = re.compile(T['match'], re.I) if T.get('match') else None
     rows = []
     for conf, papers, questions in loaded:
         if conf.get('ncert') or conf.get('mockonly'): continue
         pm = {p['id']: p for p in papers}
         subj = {s[0]: s for s in conf['subjects']}
         for q in questions:
-            if (q.get('t') or '').strip() != tag or q['p'] not in pm: continue
+            if (q.get('t') or '').strip() not in tags or q['p'] not in pm: continue
+            if rx and not rx.search(_plain(q['q'])): continue
             if any('img' in k or 'fig' in k for k in q): continue   # figure questions need their picture; they stay on the paper pages
             rows.append(dict(conf=conf, p=pm[q['p']], q=q, s=subj.get(q['s'])))
     return rows
@@ -89,6 +96,7 @@ def repeats(rows, limit=12):
     """Questions asked again: same correct answer and at least 60% of the same words, in different papers."""
     items = []
     for r in rows:
+        if r['conf'].get('frompapers'): continue   # 15 Dec 2026: OLM's practice sets are copies of other boards' questions, not a new asking (W4 batch 4)
         right = [_plain(x).lower() for x in _right(r['q'])]
         if not right: continue
         items.append((r, _words(_plain(r['q']['q'])), right[0]))
@@ -145,7 +153,7 @@ def page(B, T, rows, updated):
             + f'and the {min(LATEST, len(uniq))} latest questions with the official answers.')
     body = [B.exam_guides.CSS,
             f'<p class="gd-by">By <a href="/about.html">Jupudi Anil Kumar</a>, Learn with Anil · Updated {esc(updated)} · Counted from the official papers and keys on this site '
-            f'(topic tags by Jupudi Anil Kumar).</p>']
+            f'(topic tags by Jupudi Anil Kumar).</p>'] + ([f'<p class="note">{esc(T["note"])}</p>'] if T.get('note') else [])
     # 1. by exam
     trs = ''
     for rs in exams:
@@ -248,10 +256,10 @@ def build(B, loaded, dist, src):
     out, made = {}, []
     LINKS.clear()
     for T in cfg['list']:
-        rows = collect(B, loaded, T['tag'])
+        rows = collect(B, loaded, T)
         if len(rows) < MIN_Q: continue
         for r in rows: r['conf_total'] = totals[r['conf']['id']]
-        rel, html, m = page(B, T, rows, cfg['updated'])
+        rel, html, m = page(B, T, rows, T.get('updated') or cfg['updated'])   # an entry's own date (15 Dec 2026), so older pages keep theirs
         fp = os.path.join(dist, 'site', rel)
         os.makedirs(os.path.dirname(fp), exist_ok=True)
         open(fp, 'w', encoding='utf-8').write(html)
@@ -260,7 +268,7 @@ def build(B, loaded, dist, src):
         for eid, n in m['by_exam'].items():
             if n >= 5: LINKS.setdefault(eid, []).append((m['name'], m['url'], n))
     if made:
-        rel, html = hub(B, made, cfg['updated'])
+        rel, html = hub(B, made, max([cfg['updated']] + [T['updated'] for T in cfg['list'] if T.get('updated')], key=lambda d: datetime.datetime.strptime(d, '%d %B %Y')))
         open(os.path.join(dist, 'site', rel), 'w', encoding='utf-8').write(html)
         out[f'{DIR}/'] = None
         print(f'  topic pages (most repeated questions): {len(made)} pages + hub')

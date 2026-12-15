@@ -34,10 +34,12 @@ def _span(papers):
     return f'{a}–{b}' if a != b else str(a)
 
 
-def title(conf, papers):
+def title(conf, papers, W=None):
+    # 15 Dec 2026 (W1 batch 6): optional 'name' in the JSON entry keeps the title within 65 characters (UGC NET's site name is
+    # "UGC NET Paper 1 & Political Science")
     # 14 Dec 2026: the exam home now carries "<Exam> Previous Year Question Papers with Answers" (SEO short titles, step 2), so the PYQs page
     # takes the other phrase students type, "<Exam> PYQs", with the number of papers and the years, instead of a near-copy of the home title
-    return f'{conf["seo"]} PYQs with Answers: All {len(papers)} Papers ({_span(papers)})'
+    return f'{(W or {}).get("name") or conf["seo"]} PYQs with Answers: All {len(papers)} Papers ({_span(papers)})'
 
 
 def key_name(conf):
@@ -46,6 +48,12 @@ def key_name(conf):
 
 def _ands(xs):
     return ', '.join(xs[:-1]) + ' and ' + xs[-1] if len(xs) > 1 else (xs[0] if xs else '')
+
+
+def stages(papers, W=None):
+    """The entry's own 'stage_text' where the stage names are one per paper (CDS, NDA: 'CDS (II) 2026 · English' …) or only repeat the year
+    (CTET 'February 2026'); otherwise stage_list()."""
+    return (W or {}).get('stage_text') or stage_list(papers)
 
 
 def stage_list(papers):
@@ -73,10 +81,10 @@ def free_text(conf, papers, free, part, ftx, price):
             f'Practising the papers as quizzes and timed tests, all the explanations and the mock tests come with the ₹{price} All-in-One Pass.')
 
 
-def lede(B, conf, papers, questions, free, part, ftx):
+def lede(B, conf, papers, questions, free, part, ftx, W=None):
     lg = langs_all(B, conf, papers, questions)
     return (f'Learn with Anil has {len(papers)} {conf["seo"]} previous year question papers ({_span(papers)}, {len(questions):,} questions) '
-            f'with the answers from {key_name(conf)}' + (f', in {lg}' if lg else '') + f': {stage_list(papers)}. '
+            f'with the answers from {key_name(conf)}' + (f', in {lg}' if lg else '') + f': {stages(papers, W)}. '
             + free_text(conf, papers, free, part, ftx, B.PAY['pyq_price']))
 
 
@@ -106,7 +114,7 @@ def faqs(B, conf, papers, questions, W, free, part, ftx):
     lg = langs_all(B, conf, papers, questions)
     out = [(f'How many {seo} previous year question papers are on Learn with Anil?',
             f'{len(papers)} official papers' + (f' from {_years(papers)[0]} to {_years(papers)[1]}' if _years(papers)[0] != _years(papers)[1] else f' of {_years(papers)[0]}')
-            + f', {len(questions):,} questions in all: {stage_list(papers)}.'),
+            + f', {len(questions):,} questions in all: {stages(papers, W)}.'),
            (f'Are the answers to the {seo} previous papers official?',
             f'Yes. The answers follow {key_name(conf)}.'
             + (f' For the {_ands(sorted({str(p["year"]) for p in papers if p.get("own")}))} papers, {conf["board"]} printed only the answers, so the other three '
