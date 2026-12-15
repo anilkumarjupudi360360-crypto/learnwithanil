@@ -5887,7 +5887,8 @@ def main():
                          + f'{_ml}</div>\n  </section>\n\n')
         elif papers and is_root and conf['id'] in GUIDES:   # APPSC Group-II (folder-less exam): its home links its guide too (ChatGPT roadmap W2, 14 Dec 2026)
             _sn = esc(conf.get('seo') or conf['short'])
-            pyq_links = (f'  <section class="wrap section" id="pyq-links">\n    <div class="section-title"><h2>{_sn} syllabus, exam pattern and PYQs</h2></div>\n'
+            _ei = exam_insight(conf)   # seo-roadmap (15 Dec 2026): shown on /appsc-group-2/ only; site_doc() strips it from the site root page
+            pyq_links = (('<!--pyq-insight-->' + _ei + '<!--/pyq-insight-->') if _ei else '') + (f'  <section class="wrap section" id="pyq-links">\n    <div class="section-title"><h2>{_sn} syllabus, exam pattern and PYQs</h2></div>\n'
                          f'    <div class="card" style="padding:16px 20px"><p style="margin:0 0 8px"><a href="/{exam_guides.rel_of(conf)}">{esc(GUIDES[conf["id"]]["name"])} syllabus &amp; exam pattern, '
                          f'with topic weightage from previous papers</a></p><p style="margin:0"><a href="{conf["pb"]}pyqs.html">All {_sn} PYQs on one page</a></p>'
                          + lang_pages.en_link_html(sys.modules[__name__], conf) + '</div>\n  </section>\n\n')   # + the Telugu PYQs page (W6, 14 Dec 2026)
@@ -6058,6 +6059,7 @@ def main():
                    '<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">\n'
                    + fill(head, up + 'anil.jpg', title, seo, desc).replace('<meta name="claude:viewport-fit-sides" content="cover">\n', '')
                    + '\n</head>\n<body>\n' + fill(body_, up + 'anil.jpg', title, seo, desc) + '\n</body>\n</html>\n')
+            if canon_path == '/': doc = re.sub(r'<!--pyq-insight-->.*?<!--/pyq-insight-->', '', doc, flags=re.S)   # no hidden exam-home box on the start page (15 Dec 2026)
             return site_links(doc.replace('href="{{HUBHREF}}"', 'href="/"').replace(f'href="{hubhref}"', 'href="/"'), pb)
 
         if not enotes: views.pop('notes', None)   # no study-material page outside APPSC Group 1 / Group 2
@@ -13180,18 +13182,30 @@ def exam_insight(conf):
             tq.setdefault(k, Counter())[(q['s'], q.get('t'))] += 1
             sq.setdefault(k, Counter())[q['s']] += 1
     def name(c2, p2): return re.sub(r'\s*\([^()]*\)\s*$', '', paper_kw(c2, p2)).strip()   # 'TS Police Constable Prelims 2022'
-    def link(c2, p2): return f'<a href="{c2["pb"]}papers/{p2["slug"]}.html">{esc(name(c2, p2))}</a>'
+    def sdir(c2): return '/' + (c2['dir'] + '/' if c2['dir'] else '')   # where the static paper and subject pages live (APPSC Group 2: the site root)
+    def link(c2, p2): return f'<a href="{sdir(c2)}papers/{p2["slug"]}.html">{esc(name(c2, p2))}</a>'
     def tlink(sid, t):
         ti = subj[sid][3].index(t) if sid in subj and t in subj[sid][3] else -1
-        return (f'<a href="{pb}subjects/{conf["slugp"]}-{subj[sid][2]}-pyqs.html' + (f'#t{ti}' if ti >= 0 else '') + f'">{esc(t)}</a>') if sid in subj else esc(t)
-    lis, seen = [], []
-    for p in own[0]:
-        sk = _stage_key(p)
-        if not sk or sk in seen: continue
-        seen.append(sk)
-        mem = [(conf, p2) for p2 in own[0] if _stage_key(p2) == sk]
-        if len(mem) == 1:
-            mem += sorted([(c2, p2) for c2, ps2, _ in fam if c2['id'] != conf['id'] for p2 in ps2 if _stage_key(p2) == sk], key=lambda x: -int(x[1]['year']))
+        return (f'<a href="{sdir(conf)}subjects/{conf["slugp"]}-{subj[sid][2]}-pyqs.html' + (f'#t{ti}' if ti >= 0 else '') + f'">{esc(t)}</a>') if sid in subj else esc(t)
+    kinds, seen = [], []   # (label, [(conf, paper), …] newest first)
+    if e.get('groups'):   # hand-picked comparisons when the board renamed its papers (APPSC Group 2: 2019 Mains Paper II = 2025 Mains Paper I)
+        pm = {p['id']: p for p in own[0]}
+        kinds = [(g['label'], [(conf, pm[i]) for i in g['papers'] if i in pm]) for g in e['groups']]
+    else:
+        for p in own[0]:
+            sk = _stage_key(p)
+            if not sk or sk in seen: continue
+            seen.append(sk)
+            mem = [(conf, p2) for p2 in own[0] if _stage_key(p2) == sk]
+            if len(mem) == 1:
+                mem += sorted([(c2, p2) for c2, ps2, _ in fam if c2['id'] != conf['id'] for p2 in ps2 if _stage_key(p2) == sk], key=lambda x: -int(x[1]['year']))
+            mem = [(c2, p2) for c2, p2 in mem if tq.get((c2['id'], p2['id']))]
+            if not mem: continue
+            _s0 = set(sq[(mem[0][0]['id'], mem[0][1]['id'])])   # same kind, same subjects: HMWSSB's Paper 2 Civil is not compared with Paper 2 ECE
+            mem = [(c2, p2) for c2, p2 in mem if len(_s0 & set(sq[(c2['id'], p2['id'])])) * 2 >= len(_s0 | set(sq[(c2['id'], p2['id'])]))]
+            kinds.append((sk, mem))
+    lis = []
+    for sk, mem in kinds:
         mem = [(c2, p2) for c2, p2 in mem if tq.get((c2['id'], p2['id']))]
         if len(mem) < 2: continue
         (c0, p0), (c1, p1) = mem[0], mem[1]
@@ -13214,8 +13228,14 @@ def exam_insight(conf):
         elif len(every) < len(T0):
             txt += f'No topic of {n0} was new: each had been asked in one of the other papers. '
         S0, S1 = sq[(c0['id'], p0['id'])], sq[(c1['id'], p1['id'])]
-        d = sorted(((S0.get(s, 0) - S1.get(s, 0), s) for s in set(S0) | set(S1) if s in subj), key=lambda x: x[0])
-        ch = ([f'{d[-1][0]} more {esc(subj[d[-1][1]][1])} questions'] if d and d[-1][0] >= 3 else []) + ([f'{-d[0][0]} fewer {esc(subj[d[0][1]][1])} questions'] if d and d[0][0] <= -3 else [])
+        so = {s_[0]: i for i, s_ in enumerate(conf['subjects'])}   # ties: every tied subject, in the exam's subject order, so each build says the same
+        d = {s: S0.get(s, 0) - S1.get(s, 0) for s in set(S0) | set(S1) if s in subj}
+        def side(v, word):
+            ss = sorted((s for s in d if d[s] == v), key=lambda s: so.get(s, 99))[:3]
+            nm = [esc(subj[s][1]) for s in ss]
+            return f'{abs(v)} {word} {nm[0]} questions' if len(nm) == 1 else f'{abs(v)} {word} questions each in ' + ', '.join(nm[:-1]) + ' and ' + nm[-1]
+        hi, lo = (max(d.values()), min(d.values())) if d else (0, 0)
+        ch = ([side(hi, 'more')] if hi >= 3 else []) + ([side(lo, 'fewer')] if lo <= -3 else [])
         if ch: txt += f'Compared with {n1}, it had ' + ' and '.join(ch) + '.'
         lis.append(f'<li>{txt.strip()}</li>')
         if len(lis) == 4: break

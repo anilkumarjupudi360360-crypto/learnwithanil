@@ -169,5 +169,18 @@
   "kpsc-kas/home": {
     "notes": ["The 2024 papers are from KPSC's re-exam of December 2024."],
     "updated": "14 Dec 2026"
+  },
+  "tgpsc-hmwssb-manager/home": {
+    "notes": ["Questions for which TSPSC gave the mark to every candidate are left out of these counts. The Civil Paper 2 is compared only with the other Civil Paper 2: the ECE and CS & IT papers have subjects of their own."],
+    "updated": "15 Dec 2026"
+  },
+  "upsc-capf/home": {
+    "notes": [],
+    "updated": "15 Dec 2026"
+  },
+  "appsc-group-2/home": {
+    "groups": [{"label": "Screening Test", "papers": ["s2024", "s2019"]}, {"label": "Mains: AP social and cultural history and the Constitution", "papers": ["m2025p1", "m2019p2"]}, {"label": "Mains: economy (with science and technology since 2025)", "papers": ["m2025p2", "m2019p3"]}],
+    "notes": ["The 2024 Screening Test and the 2025 Mains are from Notification 11/2023; the 2019 papers are from Notification 25/2018, the old pattern, when the Mains had three papers. The new Mains Paper I covers what the old Paper II did (AP social and cultural history and the Constitution), and the new Paper II what the old Paper III did (the economy), now with science and technology; the old Paper I (General Studies and Mental Ability) has no match in the new Mains."],
+    "updated": "15 Dec 2026"
   }
 }

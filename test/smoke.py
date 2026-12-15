@@ -1108,6 +1108,8 @@ async def main():
         _hb = sum(os.path.exists(os.path.join(SITE, d_, 'index.html')) and 'id="pyq-insight"' in open(os.path.join(SITE, d_, 'index.html'), encoding='utf-8').read()
                   for d_ in os.listdir(SITE) if os.path.isdir(os.path.join(SITE, d_)))
         if _hb != len(_pih): errors.append(f'exam-home insights: {_hb} exam homes show them, {len(_pih)} home entries in src/paper-insights.json')
+        if 'id="pyq-insight"' in open(os.path.join(SITE, 'index.html'), encoding='utf-8').read():   # APPSC Group 2's box: /appsc-group-2/ only (15 Dec 2026)
+            errors.append('index.html: the start page should not carry the APPSC Group 2 exam-home insight box (hidden view)')
         for k_ in _pim:
             ex_, rest_ = k_.split('/', 1)
             f_ = os.path.join(SITE, ex_, 'mains-pyqs', rest_[len('mains-'):] + '.html')
