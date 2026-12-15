@@ -868,7 +868,8 @@ async def main():
         _llms = open(os.path.join(SITE, 'llms.txt'), encoding='utf-8').read()
         _gdir = {'appsc-fso': 'appsc-forest-section-officer', 'appsc-fbo': 'appsc-forest-beat-officer',   # exams whose folder is not their id (W2 batch 8, 14 Dec 2026)
                  'appsc-aee': 'appsc-assistant-executive-engineer', 'appsc-eo': 'appsc-endowment-officer', 'appsc-fro': 'appsc-forest-range-officer',   # + W2 batch 12 (15 Dec 2026)
-                 'ssc-gd': 'ssc-gd-constable'}   # + W2 batch 13 (15 Dec 2026)
+                 'ssc-gd': 'ssc-gd-constable',   # + W2 batch 13 (15 Dec 2026)
+                 'appsc-group-3': 'appsc-panchayat-secretary'}   # + W1 APPSC Panchayat Secretary PYQs page (15 Dec 2026)
         for g_ in _gd:
             g_ = dict(g_, exam=_gdir.get(g_['exam'], g_['exam']))
             grel = f'{g_["exam"]}/syllabus-exam-pattern.html'
@@ -907,8 +908,12 @@ async def main():
                          ('appsc-aee-notification-2026.html', 'appsc-assistant-executive-engineer'), ('appsc-amvi-notification-2026.html', 'appsc-amvi'),
                          ('appsc-eo-grade-3-notification-2026.html', 'appsc-endowment-officer'), ('appsc-fro-notification-2026.html', 'appsc-forest-range-officer'),   # + APPSC AEE, AMVI, EO, FRO (W2 batch 12)
                          ('ugc-net-december-2026-notification.html', 'ugc-net'), ('ssc-gd-constable-2027-notification.html', 'ssc-gd-constable'),   # + UGC NET and SSC GD (W2 batch 13)
-                         ('upsc-ese-2027-notification.html', 'upsc-ese')):   # + UPSC ESE (W2 batch 15)
+                         ('upsc-ese-2027-notification.html', 'upsc-ese'),   # + UPSC ESE (W2 batch 15)
+                         ('karnataka-psi-notification-2026.html', 'karnataka-police-si')):   # + Karnataka PSI (W2 batch 19, 15 Dec 2026)
             if f'{ge_}/syllabus-exam-pattern.html"' not in open(os.path.join(SITE, np_), encoding='utf-8').read(): errors.append(f'{np_}: no link to the {ge_} guide')
+        # W2 batch 19 (15 Dec 2026): Karnataka PSI guide, one weightage group of the six Paper-2s (2017-2024), the source note, and a link from the Kannada PYQs page's English twin
+        _kps = open(os.path.join(SITE, 'karnataka-police-si', 'syllabus-exam-pattern.html'), encoding='utf-8').read()
+        if 'Paper-2 General Studies: questions per subject' not in _kps or '0.375' not in _kps or 'at least two of them' not in _kps: errors.append('karnataka-police-si guide: no Paper-2 weightage table, wrong-answer note or source note')
         # W2 batch 16 (15 Dec 2026): TG LAWCET guide, both LLB groups, and the answer line naming TGCHE's preliminary key
         _tl = open(os.path.join(SITE, 'tg-lawcet', 'syllabus-exam-pattern.html'), encoding='utf-8').read()
         if 'LLB (3-year): questions per subject' not in _tl or 'preliminary key' not in _tl: errors.append('tg-lawcet guide: no 3-year LLB weightage table or key line')

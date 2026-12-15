@@ -77,6 +77,9 @@ def free_text(conf, papers, free, part, ftx, price):
     if free:
         return (f'Every paper is free to attempt online as a quiz and timed test, and every question with its official answer is free to read on the paper pages. '
                 f'The explanations and the mock tests come with the ₹{price} All-in-One Pass.')
+    if papers and all(p['fmt'] != 'mcq' for p in papers):   # answer-only keys (APPSC Panchayat Secretary, 15 Dec 2026): recall cards, no timed tests
+        return (f'Every question with its official answer is free to read on the paper pages, with the first explanations of each paper. '
+                f'Practising the papers as recall cards in the app and all the explanations come with the ₹{price} All-in-One Pass.')
     return (f'Every question with its official answer is free to read on the paper pages, with the first explanations of each paper. '
             f'Practising the papers as quizzes and timed tests, all the explanations and the mock tests come with the ₹{price} All-in-One Pass.')
 
@@ -102,8 +105,10 @@ def top_html(B, conf, papers, questions, W):
     by = (f'<p class="w1-by">By <a href="/about.html">Jupudi Anil Kumar</a>, Learn with Anil · Updated {esc(W["updated"])} · '
           f'Questions and answers from the official {esc(conf["board"])} papers and {esc(key_name(conf))}.</p>')
     table = (f'<h2 id="all-papers">All {len(papers)} {esc(conf["seo"])} previous year question papers with answers</h2>'
-             f'<p>Open a paper to read every question with its official answer. Each paper is also in the course below as a quiz and a timed test.</p>'
-             f'<div class="w1-w"><table class="facts"><tr><th>Year</th><th>Paper</th><th>Held on</th><th class="n">Questions</th><th>Languages</th><th>Answers</th></tr>'
+             f'<p>Open a paper to read every question with its official answer. '
+             + ('Each paper is also in the course below as quick-recall cards: the question first, then the official answer.</p>'
+                if papers and all(p['fmt'] != 'mcq' for p in papers) else 'Each paper is also in the course below as a quiz and a timed test.</p>')
+             + f'<div class="w1-w"><table class="facts"><tr><th>Year</th><th>Paper</th><th>Held on</th><th class="n">Questions</th><th>Languages</th><th>Answers</th></tr>'
              f'{rows}</table></div>')
     return CSS + by + table
 

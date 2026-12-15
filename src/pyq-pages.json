@@ -186,6 +186,14 @@
         ["Has the AP LAWCET 2027 notification come out?", "Not when we checked on 15 December 2026, so the latest official rules are APSCHE's (the 2026 notification came on 10 February 2026 and the test was on 4 May 2026): 120 questions, 1 mark each, in 90 minutes."],
         ["What percentage is needed for AP LAWCET?", "45% for OC, 42% for BC and 40% for SC/ST candidates: in the degree for the 3-year LLB and in Intermediate (10+2) for the 5-year LLB (APSCHE's AP LAWCET Instructions Booklet). To qualify in the test you need 35% (42 of 120); SC and ST candidates need no minimum."]
       ]
+    },
+    "appsc-group-3": {
+      "updated": "15 December 2026",
+      "faqs": [
+        ["Is there a new APPSC Panchayat Secretary notification?", "Not as of 15 December 2026. APPSC's last Panchayat Secretary (Grade-IV) recruitment is Group-III Services, Notification 13/2018 (1,051 posts); its Screening Test (21 April 2019) and Main Examination (26 August 2019) papers are on this page."],
+        ["What was the APPSC Panchayat Secretary exam pattern?", "Under Notification 13/2018 there was an offline (OMR) Screening Test of 150 questions, Part A General Studies & Mental Ability (Q1–75) and Part B Rural Development and Problems in Rural Areas with special reference to A.P. (Q76–150), then a computer-based Main Examination of two papers of 150 questions each: Paper I General Studies & Mental Ability (Shift 1) and Paper II Rural Development (Shift 2), both on 26 August 2019."],
+        ["Why do these papers have no options?", "APPSC's final keys for these three papers print each question with only its correct answer (the Mains keys are master papers showing just the ticked option), so the site shows them as question-and-answer cards, exactly as APPSC published them."]
+      ]
     }
   }
 }
