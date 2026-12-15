@@ -8653,7 +8653,7 @@ def llms_txt(loaded, grand):
     mcl = marks_calc.llms_lines(sys.modules[__name__])   # ChatGPT roadmap W9 batch 2 (15 Dec 2026)
     if mcl: L += ['', '## Tools: marks calculator with negative marking'] + mcl
     for lg_ in lang_pages.WORDS:   # one section per language (Telugu since 14 Dec 2026, Kannada since W6 batch 5)
-        ll = lang_pages.llms_lines(sys.modules[__name__], lg_)
+        ll = lang_pages.llms_lines(sys.modules[__name__], lg_) + topic_pages.llms_lang_lines(sys.modules[__name__], lg_)   # + topic pages in that language (15 Dec 2026)
         if ll: L += ['', f'## Previous year question papers and exam guides in {lang_pages.WORDS[lg_]["lang_name"]} ({lang_pages.WORDS[lg_]["native"]})'] + ll
     L += ['', '## Pages for each recruiting board']
     for rel, X in LANDINGS.items():

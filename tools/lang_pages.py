@@ -320,6 +320,7 @@ def page(B, conf, papers, questions, E):
     if conf['id'] in GUIDES: more.insert(0, (f'/{guide_rel(B, conf, GUIDES[conf["id"]]["lang"])}', GUIDES[conf['id']]['h1']))
     if conf['id'] in B.GUIDES: more.append((f'/{B.exam_guides.rel_of(conf)}', f'{B.GUIDES[conf["id"]]["name"]} syllabus & exam pattern, topic weightage (English)'))
     if any(p['fmt'] == 'mcq' for p in papers): more.append((f'{conf["pb"]}mock-test.html', w['mock'].format(seo=conf['seo'])))   # answer-only exams have no mock-test page
+    more += [(u, t) for t, u, _ in B.topic_pages.lang_links(conf, lang)]   # topic pages in this language with ≥5 questions of this exam (15 Dec 2026)
     others = [(c, x) for c, x in getattr(build, 'made', []) if c['id'] != conf['id'] and x['lang'] == lang]   # the other pages in the same language
     body.append(f'<h2 id="more">{w["more_h"]}</h2><ul>' + ''.join(f'<li><a href="{esc(u)}">{esc(t)}</a></li>' for u, t in more)
                 + ''.join(f'<li><a href="/{rel_of(c, x["lang"])}">{esc(x["h1"])}</a></li>' for c, x in others) + '</ul>')
