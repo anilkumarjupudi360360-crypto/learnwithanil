@@ -11442,7 +11442,7 @@ MOCK_PACKS = {
   # (any paid All-in-One Pass holder; no payments-script change). Sealed files: src/mpsc-group-c-mocks/.
   'mpsc-group-c': dict(id='bk-mgcmk', name='Sahyadri Group-C', price=149, src='mpsc-group-c-mocks', dir='mpsc-group-c', langs='English &amp; Marathi',
                    title='Sahyadri Group-C – MPSC Group C Prelims Mock Test Series',
-                   summary='10 full-length MPSC Group-C prelims mock tests in the latest pattern, 100 questions in 1 hour each, in Marathi and '
+                   summary='11 full-length MPSC Group-C prelims mock tests in the latest pattern, 100 questions in 1 hour each, in Marathi and '
                            'English, with an explanation for every answer. Every subject can also be taken on its own as a sectional test.',
                    about=['Questions written by Learn with Anil for this series in MPSC\'s Group-C prelims pattern (statement, pair-matching '
                           'and "which is incorrect" questions as MPSC sets them). From Mock 2, every question is built on one of MPSC\'s own '
@@ -11453,12 +11453,12 @@ MOCK_PACKS = {
                           'real exam (where a wrong answer costs ¼ mark, so practise skipping blind guesses).',
                           'Every question and every explanation is in Marathi and English. Your score, accuracy and topic-wise analysis come '
                           'after each mock.'],
-                   mocks=[dict(id=f'bk-mgcmk-{i}', name=f'Mock {i}', qn=100, mins=60, live=(i <= 8),   # Mock 1 on 16 Nov 2026; Mocks 2-3 (PYQ-based) on 22 Nov 2026; Mocks 4-5 on 26 Nov 2026; Mocks 6-7 on 3 Dec 2026; Mock 8+ on 6 Dec 2026
+                   mocks=[dict(id=f'bk-mgcmk-{i}', name=f'Mock {i}', qn=100, mins=60, live=(i <= 11),   # Mock 1 on 16 Nov 2026; Mocks 2-3 (PYQ-based) on 22 Nov 2026; Mocks 4-5 on 26 Nov 2026; Mocks 6-7 on 3 Dec 2026; Mock 8+ on 6 Dec 2026
                                parts=[('his', 'History', ['his']), ('geo', 'Geography & Environment', ['geo']),
                                       ('pol', 'Indian Constitution & Polity', ['pol']), ('eco', 'Economy', ['eco']),
                                       ('sci', 'General Science', ['sci']), ('cur', 'Current Affairs', ['cur']),
                                       ('apt', 'Intelligence Test & Arithmetic', ['apt'])])
-                          for i in range(1, 11)]),
+                          for i in range(1, 12)]),
   # Anil, 16 Nov 2026: "start epfo test series and add one test"; chose all new questions (writer + checker helper agents) and the
   # Sanskrit name "Sankalpa EPFO" (was the "coming soon" UPSC EPFO Mock Test Series in UPCOMING_PACKS). APFC Recruitment Test pattern:
   # 120 questions, 2 hours, 2.5 marks each, 1/3 negative, Hindi + English (General English in English only). Private source
