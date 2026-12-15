@@ -371,7 +371,7 @@ def _yrs(ps):
 
 
 Z = '‌'
-GW = {   # the sentences of the regional exam guide (W6: Telugu since 14 Dec 2026; Kannada since 15 Dec 2026)
+GW = {   # the sentences of the regional exam guide (W6: Telugu since 14 Dec 2026; Kannada and Hindi since 15 Dec 2026)
   'te': dict(
     pp_one='ఒకే ఒక్క {label} పేపర్', pp_one_loc='ఒకే ఒక్క {label} పేపర్' + Z + 'లో', pp_many='{n} {label} పేపర్లు', pp_many_loc='{n} {label} పేపర్లలో',
     pp_one_gen='ఒకే ఒక్క {label} పేపర్' + Z + 'లో', pp_many_gen='{n} {label} పేపర్లలో',
@@ -427,6 +427,33 @@ GW = {   # the sentences of the regional exam guide (W6: Telugu since 14 Dec 202
     src=('ಆಧಾರ: {src}{more}. ತಿದ್ದುಪಡಿ ಅಥವಾ ಹೊಸ ಅಧಿಸೂಚನೆಯಿಂದ ನಿಯಮಗಳು ಬದಲಾಗಬಹುದು; '
          'ಅಧಿಕೃತ ವೆಬ್' + Z + 'ಸೈಟ್ {site} ನಲ್ಲಿ ಯಾವಾಗಲೂ ಪರಿಶೀಲಿಸಿ. Learn with Anil ಗೂ {board} ಗೂ ಯಾವುದೇ ಸಂಬಂಧವಿಲ್ಲ.'),
     crumb='ಕನ್ನಡ: ಪಠ್ಯಕ್ರಮ, ಪರೀಕ್ಷಾ ವಿಧಾನ', eyebrow='ಕನ್ನಡ ಗೈಡ್ · ಅಪ್' + Z + 'ಡೇಟ್ {upd}'),
+  'hi': dict(
+    pp_one='एकमात्र {label} पेपर', pp_one_loc='एकमात्र {label} पेपर में', pp_many='{n} {label} पेपर', pp_many_loc='{n} {label} पेपरों में',
+    pp_one_gen='एकमात्र {label} पेपर के', pp_many_gen='{n} {label} पेपरों के',
+    by=('लेखक: <a href="/about.html">जुपुडी अनिल कुमार</a>, Learn with Anil · अपडेट: {upd} · '
+        'नियम {src} से; प्रश्नों की गिनती इस साइट के {papers} से। '),
+    papers_one='एकमात्र आधिकारिक पेपर', papers_many='{n} आधिकारिक {board} पेपरों',
+    sum=('<b>पिछले पेपरों से:</b> इस साइट के {pp} ({yrs}, {total} प्रश्न) '
+         'सबसे ज़्यादा प्रश्न इन विषयों से आए: {top}। पूरी तालिकाएँ नीचे हैं।'),
+    pattern_h='{name} परीक्षा पैटर्न', syll_h='{name} सिलेबस (पाठ्यक्रम)', elig_h='पात्रता और आयु सीमा', pay_h='वेतन (पे स्केल)',
+    pay_head=['पद', 'वेतन (प्रति माह)'], sel_h='चयन प्रक्रिया', wt_h='{name}: पिछले पेपरों से टॉपिक वेटेज',
+    wt_one='एकमात्र आधिकारिक पेपर के', wt_many='{n} आधिकारिक पेपरों के',
+    wt_p=('इस साइट के {np} हर प्रश्न पर विषय और टॉपिक का टैग है। '
+          'ये तालिकाएँ दिखाती हैं कि किस विषय से कितने प्रश्न आए, कुल का कितना प्रतिशत, और कौन-से टॉपिक सबसे ज़्यादा पूछे गए। '
+          'पढ़ाई का समय कहाँ लगाना है, यह तय करने में इनका उपयोग करें। किसी विषय पर टैप करें तो उस विषय के सारे पिछले प्रश्न एक जगह मिलेंगे।'),
+    subj_h='{lb}: विषयवार प्रश्न', subj_note='{pp} ({yrs}), कुल {total} प्रश्न।',
+    th_subj='विषय', th_total='कुल', th_q='प्रश्न', th_pct='प्रतिशत', all_subj='सभी विषय',
+    top_h='{lb}: सबसे ज़्यादा पूछे गए 10 टॉपिक', th_topic='टॉपिक', th_np='कितने पेपरों में',
+    count_note=('गिनती Learn with Anil पर मौजूद आधिकारिक प्रश्न पत्रों से; विषय और टॉपिक के टैग जुपुडी अनिल कुमार ने लगाए हैं। '
+                'अगले पेपर में विषयों का हिस्सा बदल सकता है; बोर्ड का सिलेबस ही अंतिम नियम है।'),
+    mock='{seo} मॉक टेस्ट', prac_h='{name} के पिछले पेपरों का अभ्यास करें',
+    prac_p='हर पेपर पेज पर हर प्रश्न आधिकारिक उत्तर के साथ मुफ़्त है। मुफ़्त नमूने के बाद की व्याख्याएँ और समयबद्ध टेस्ट ₹{price} के ऑल-इन-वन पास के साथ।',
+    faq_q='{name} ({lb}) में किस विषय से सबसे ज़्यादा प्रश्न आते हैं?',
+    faq_a='{s}: Learn with Anil पर {pp} ({yrs}) कुल {total} प्रश्नों में से {n} ({pct})।', faq_t=' सबसे ज़्यादा पूछा गया एक टॉपिक: {t} ({c} प्रश्न)।',
+    faq_h='छात्र जो प्रश्न पूछते हैं',
+    src=('स्रोत: {src}{more}। शुद्धिपत्र या नई अधिसूचना से नियम बदल सकते हैं; '
+         'आधिकारिक वेबसाइट {site} पर हमेशा जाँच लें। Learn with Anil का {board} से कोई संबंध नहीं है।'),
+    crumb='हिंदी: सिलेबस, परीक्षा पैटर्न', eyebrow='हिंदी गाइड · अपडेट {upd}'),
 }
 
 
@@ -520,7 +547,7 @@ def guide_page(B, conf, papers, questions, E, G):
             s, n = W['rows'][0]
             tt = W['topics'][0] if W['topics'] else None
             faqs.append((w['faq_q'].format(name=name, lb=lb),
-                         w['faq_a'].format(s=sname(s), pp=_papers_te(len(W['papers']), lb, True, lang, form=('gen' if lang == 'kn' else None)), yrs=_yrs(W['papers']),
+                         w['faq_a'].format(s=sname(s), pp=_papers_te(len(W['papers']), lb, True, lang, form=('gen' if lang in ('kn', 'hi') else None)), yrs=_yrs(W['papers']),
                                            total=f'{W["total"]:,}', n=n, pct=_pct(n, W['total']))
                          + (w['faq_t'].format(t=tt[0][1], c=tt[1]) if tt else '')))
     body.append(f'<h2 id="faq">{w["faq_h"]}</h2>'
