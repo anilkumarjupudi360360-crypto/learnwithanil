@@ -914,6 +914,10 @@ async def main():
         # W2 batch 19 (15 Dec 2026): Karnataka PSI guide, one weightage group of the six Paper-2s (2017-2024), the source note, and a link from the Kannada PYQs page's English twin
         _kps = open(os.path.join(SITE, 'karnataka-police-si', 'syllabus-exam-pattern.html'), encoding='utf-8').read()
         if 'Paper-2 General Studies: questions per subject' not in _kps or '0.375' not in _kps or 'at least two of them' not in _kps: errors.append('karnataka-police-si guide: no Paper-2 weightage table, wrong-answer note or source note')
+        # 15 Dec 2026: an answer-only exam (APPSC Panchayat Secretary) has no mock-test page, so no page links one; its Telugu PYQs page shows answer-only questions
+        for f_ in ('appsc-panchayat-secretary/pyqs.html', 'te/appsc-panchayat-secretary/pyqs.html', 'appsc-panchayat-secretary/papers/appsc-panchayat-secretary-screening-test-2019-questions-with-answers.html'):
+            if '/appsc-panchayat-secretary/mock-test.html' in open(os.path.join(SITE, f_), encoding='utf-8').read(): errors.append(f'{f_}: links a mock-test page the answer-only exam does not have')
+        if '<p class="ok">✓ ' not in open(os.path.join(SITE, 'te', 'appsc-panchayat-secretary', 'pyqs.html'), encoding='utf-8').read(): errors.append('te/appsc-panchayat-secretary/pyqs.html: no answer-only sample question')
         # W2 batch 16 (15 Dec 2026): TG LAWCET guide, both LLB groups, and the answer line naming TGCHE's preliminary key
         _tl = open(os.path.join(SITE, 'tg-lawcet', 'syllabus-exam-pattern.html'), encoding='utf-8').read()
         if 'LLB (3-year): questions per subject' not in _tl or 'preliminary key' not in _tl: errors.append('tg-lawcet guide: no 3-year LLB weightage table or key line')

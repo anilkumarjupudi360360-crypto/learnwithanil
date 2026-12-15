@@ -5859,6 +5859,7 @@ def main():
         # mock-only exams (SBI PO, IBPS SO): live once their mock series has a released mock
         if questions or (c.get('mockonly') and any(m['live'] for m in MOCK_PACKS.get(c['id'], {}).get('mocks', []))):
             loaded.append((c, papers, questions))
+    RECALL_ONLY.update(c['id'] for c, ps_, _ in loaded if ps_ and not c.get('mockonly') and not any(p['fmt'] == 'mcq' for p in ps_))
     for c, ps_, qs_ in loaded:   # paper_insight(): topics asked again across the papers of exams that share one subject/topic list
         if not c.get('ncert'): FAMILY.setdefault(id(c['subjects']), []).append((c, *public_only(ps_, qs_)))
     # only exams whose papers are built (an exam configured before its paper sources are added, e.g. AMVI, stays out of the lists and links)
@@ -8311,6 +8312,9 @@ TB_LABEL = {'appsc-group-1': 'APPSC Group-I', 'appsc-group-2': 'APPSC Group-II',
             'upsc-nda': 'UPSC NDA', 'upsc-prelims': 'UPSC Prelims', 'upsc-cse': 'UPSC CSE', 'upsc-ifos': 'UPSC IFoS', 'karnataka-police-constable': 'Karnataka Constable'}
 
 
+RECALL_ONLY = set()   # exams whose every paper is answer-only (no mock-test or sectional pages; filled in main(); APPSC Panchayat Secretary, 15 Dec 2026)
+
+
 def static_topbar(conf, head_all, cur=None):
     """The top bar of every static page (Anil, 6 Dec 2026: students landing on a paper page from ChatGPT or Google could not get back to
     the exam or the home page): the LA logo (→ all exams), the exam's own menu, and Subscribe."""
@@ -8322,7 +8326,7 @@ def static_topbar(conf, head_all, cur=None):
         else:
             if not conf.get('mockonly'):
                 items += [(pb + 'papers/', 'Chapters' if conf.get('ncert') else 'Previous Papers'), (pb + 'practice/', 'Practice')]
-            if not conf.get('ncert'): items.append((pb + 'mock-test.html', 'Mock Tests'))
+            if not conf.get('ncert') and conf['id'] not in RECALL_ONLY: items.append((pb + 'mock-test.html', 'Mock Tests'))   # answer-only exams have no mock-test page
     else:
         pb = '/appsc-group-2/'
         items = [('/', 'All Exams'), ('/exam-notifications.html', 'Notifications'), ('/study-material.html', 'Study Material'), ('/help.html', 'Help')]
@@ -12625,7 +12629,7 @@ def pyq_page(conf, papers, questions):
             + subjects_html(conf, questions) + features_html(pb, ('practice',))
             + f'<h2>Practise your mistakes</h2><p>{TOOLS_NOTE}</p>' + features_html(pb, ('mistakes',))
             + '<h2>Plans</h2>' + plans_html(conf)
-            + f'<p><a class="cta alt" href="{pb}mock-test.html">Mock tests</a><a class="cta alt" href="{pb}sectional-tests.html">Sectional tests</a></p>'
+            + ('' if conf['id'] in RECALL_ONLY else f'<p><a class="cta alt" href="{pb}mock-test.html">Mock tests</a><a class="cta alt" href="{pb}sectional-tests.html">Sectional tests</a></p>')
             + (pdf_inline_js(conf) if BOOKLETS.get(conf['id']) else ''))
     lede = esc(f'Every {seo} previous paper on Learn with Anil, with the official answers, as practice quizzes and timed tests. {ftx[0][0].upper() + ftx[0][1:]} is free to attempt; '
                f'the ₹{PAY["pyq_price"]} All-in-One Pass adds {ftx[1]}, the explanations, the mock tests and every other exam for 12 months.' if part else
@@ -13461,7 +13465,7 @@ def paper_page(conf, p, qs, papers, subj, subs, title, desc, can, kw, alt, pkey,
     plist = ''.join(f'<li><a href="{x["slug"]}.html"' + (' aria-current="page"' if x is p else '') + f'>{esc(x["short"])}</a></li>' for x in show)
     side_cta = (f'<div class="pcard side-cta"><h3>Practise this {"chapter" if ncert else "paper"}</h3><p class="muted">With a {tmins}-minute timer, your score and an explanation for every answer.</p>'
             f'<a class="cta" href="{att}">Attempt this {"chapter" if ncert else "paper"}</a><a class="cta alt" href="{pb}practice/">Topic-wise quiz</a>'
-            + ('' if ncert else f'<a class="cta alt" href="{pb}mock-test.html">Mock tests</a>') + '</div>')
+            + ('' if ncert or conf['id'] in RECALL_ONLY else f'<a class="cta alt" href="{pb}mock-test.html">Mock tests</a>') + '</div>')   # answer-only exams have no mock-test page (15 Dec 2026)
     side = ('<aside class="pside">'
             + (f'<div class="pcard"><h3>{esc(more_title or "More " + conf["name"] + " " + word)}</h3><ul class="plist">{plist}</ul>'
                + (f'<a class="pmore" href="{pb}papers/">All {len(papers)} {word} →</a>' if len(papers) > len(show) else '') + '</div>' if len(papers) > 1 else '')

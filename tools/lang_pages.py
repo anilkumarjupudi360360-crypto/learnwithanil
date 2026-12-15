@@ -35,6 +35,8 @@ WORDS = {
                'మిగతా పేపర్లను టెస్టులుగా రాయడం, అన్ని వివరణలు, మాక్ టెస్టులు ₹{price} ఆల్-ఇన్-వన్ పాస్‌తో.'),
     free_all=('ప్రతి పేపర్‌ను ఆన్‌లైన్‌లో క్విజ్‌గా, టైమ్డ్ టెస్ట్‌గా ఉచితంగా రాయవచ్చు; ప్రతి ప్రశ్న, దాని అధికారిక సమాధానం పేపర్ పేజీలలో ఉచితం. '
               'వివరణలు, మాక్ టెస్టులు ₹{price} ఆల్-ఇన్-వన్ పాస్‌తో.'),
+    free_rec=('ప్రతి ప్రశ్న, దాని అధికారిక సమాధానం పేపర్ పేజీలలో ఉచితంగా చదవవచ్చు (ప్రతి పేపర్‌లో మొదటి కొన్ని వివరణలు కూడా). '
+              'యాప్‌లో ప్రశ్న-సమాధానం కార్డులుగా సాధన, అన్ని వివరణలు ₹{price} ఆల్-ఇన్-వన్ పాస్‌తో.'),
     free_none=('ప్రతి ప్రశ్న, దాని అధికారిక సమాధానం పేపర్ పేజీలలో ఉచితంగా చదవవచ్చు (ప్రతి పేపర్‌లో మొదటి కొన్ని వివరణలు కూడా). '
                'పేపర్లను క్విజ్‌లుగా, టైమ్డ్ టెస్టులుగా రాయడం, అన్ని వివరణలు, మాక్ టెస్టులు ₹{price} ఆల్-ఇన్-వన్ పాస్‌తో.'),
     by='రచన: <a href="/about.html">జూపూడి అనిల్ కుమార్</a>, Learn with Anil · అప్‌డేట్: {upd} · ప్రశ్నలు, సమాధానాలు {board} అధికారిక ప్రశ్నపత్రాలు, కీల నుండి. ',
@@ -227,15 +229,22 @@ def _plain(t):
     return re.sub(r'\s+', ' ', str(t).replace('```', ' ')).strip()
 
 
-def sample(conf, papers, questions, lang):
-    """A few of the latest questions that carry the official text in the page's language, at most PER_PAPER per paper."""
+def sample(conf, papers, questions, lang, recall=False):
+    """A few of the latest questions that carry the official text in the page's language, at most PER_PAPER per paper.
+    recall=True (entry "recall": an exam whose official keys print only the answer, e.g. APPSC Panchayat Secretary, 15 Dec 2026): answer-only
+    questions count too, shown with the official answer (idx None) instead of options."""
     out = []
     for p in sorted(papers, key=lambda p: (-p['year'], p['id'])):
-        if p['fmt'] != 'mcq' or p.get('own'): continue
+        if p.get('own'): continue
+        if p['fmt'] != 'mcq' and not (recall and p['fmt'] == 'recall'): continue
         took, subj = 0, set()
         for q in sorted((q for q in questions if q['p'] == p['id']), key=lambda q: q['n']):
             if took >= PER_PAPER or len(out) >= SAMPLE: break
             if any('img' in k or 'fig' in k for k in q) or q['s'] in subj: continue
+            if p['fmt'] == 'recall':
+                if _has(lang, q.get('qt')) and q.get('at') and len(_plain(q['qt'])) <= 420:
+                    out.append((p, q, None)); took += 1; subj.add(q['s'])
+                continue
             ot, a = q.get('ot'), q.get('a')
             idx = a if isinstance(a, list) else ([a] if isinstance(a, int) else [])
             if not (_has(lang, q.get('qt')) and isinstance(ot, list) and len(ot) >= 2 and idx and all(isinstance(i, int) and 0 <= i < len(ot) for i in idx)): continue
@@ -245,8 +254,9 @@ def sample(conf, papers, questions, lang):
     return out
 
 
-def free_te(free, part, price, lang='te'):
+def free_te(free, part, price, lang='te', rec=False):
     w = WORDS[lang]
+    if rec and w.get('free_rec'): return w['free_rec'].format(price=price)   # answer-only papers: no quizzes or timed tests (15 Dec 2026)
     return (w['free_part'] if part else w['free_all'] if free else w['free_none']).format(price=price)
 
 
@@ -260,11 +270,12 @@ def page(B, conf, papers, questions, E):
     name, board = E['name'], E.get('board') or conf['board']   # 'board': whose papers and keys, when it is not one board (Karnataka PSI: KEA for 2024, KSP before)
     free = conf['id'] in B.FREE_PYQ
     part = free and conf['id'] in B.FREE_PAPERS
+    rec = bool(E.get('recall')) and not any(p['fmt'] == 'mcq' for p in papers)   # every paper is answer-only (APPSC Panchayat Secretary)
     n, Q, span = len(papers), len(questions), _span(papers)
     k = sum(1 for q in questions if _has(lang, q.get('qt')))
     upd = date_te(E['updated'], lang)
     kn_ = E.get('key_note', '')   # e.g. UPSC Prelims 2026: answers from the provisional key (as on the English page)
-    lede = w['lede'].format(name=name, n=n, span=span, Q=f'{Q:,}', board=board, k=f'{k:,}') + (kn_ + ' ' if kn_ else '') + free_te(free, part, price, lang)
+    lede = w['lede'].format(name=name, n=n, span=span, Q=f'{Q:,}', board=board, k=f'{k:,}') + (kn_ + ' ' if kn_ else '') + free_te(free, part, price, lang, rec)
     body = [CSS, '<p class="lp-by">' + w['by'].format(upd=esc(upd), board=esc(board)) +
                  f'<a href="/{en_rel(conf)}" hreflang="en" lang="en">Read this page in English</a></p>']
     # 1. every paper
@@ -291,10 +302,14 @@ def page(B, conf, papers, questions, E):
                     f'<div class="lp-w"><table class="facts"><tr><th>{st[0]}</th><th class="n">{st[1]}</th><th class="n">{st[2]}</th></tr>{srows}'
                     f'<tr><th scope="row">{st[3]}</th><td class="n"><b>{Q:,}</b></td><td class="n">100%</td></tr></table></div>')
     # 3. latest questions in the page's language with the official answer
-    S = sample(conf, papers, questions, lang)
+    S = sample(conf, papers, questions, lang, recall=bool(E.get('recall')))
     if S:
         items = ''
         for p, q, idx in S:
+            if idx is None:   # answer-only key: the question and the official answer
+                items += (f'<div class="lp-q"><p>{esc(_plain(q["qt"]))}</p><p class="ok">✓ {esc(_plain(q["at"]))}</p>'
+                          f'<small><a href="{conf["pb"]}q/{q["id"]}.html">{esc(w["q_ref"].format(paper=te_paper(B, conf, p, lang), n=q["n"]))}</a></small></div>')
+                continue
             opts = ''.join(f'<li{" class=ok" if i in idx else ""}>{esc(_plain(o))}{" ✓" if i in idx else ""}</li>' for i, o in enumerate(q['ot']))
             items += (f'<div class="lp-q"><p>{esc(_plain(q["qt"]))}</p><ol>{opts}</ol>'
                       f'<small><a href="{conf["pb"]}q/{q["id"]}.html">{esc(w["q_ref"].format(paper=te_paper(B, conf, p, lang), n=q["n"]))}</a></small></div>')
@@ -304,7 +319,7 @@ def page(B, conf, papers, questions, E):
     more = [(f'/{en_rel(conf)}', f'{conf["seo"]} PYQs with answers (English)')]
     if conf['id'] in GUIDES: more.insert(0, (f'/{guide_rel(B, conf, GUIDES[conf["id"]]["lang"])}', GUIDES[conf['id']]['h1']))
     if conf['id'] in B.GUIDES: more.append((f'/{B.exam_guides.rel_of(conf)}', f'{B.GUIDES[conf["id"]]["name"]} syllabus & exam pattern, topic weightage (English)'))
-    more.append((f'{conf["pb"]}mock-test.html', w['mock'].format(seo=conf['seo'])))
+    if any(p['fmt'] == 'mcq' for p in papers): more.append((f'{conf["pb"]}mock-test.html', w['mock'].format(seo=conf['seo'])))   # answer-only exams have no mock-test page
     others = [(c, x) for c, x in getattr(build, 'made', []) if c['id'] != conf['id'] and x['lang'] == lang]   # the other pages in the same language
     body.append(f'<h2 id="more">{w["more_h"]}</h2><ul>' + ''.join(f'<li><a href="{esc(u)}">{esc(t)}</a></li>' for u, t in more)
                 + ''.join(f'<li><a href="/{rel_of(c, x["lang"])}">{esc(x["h1"])}</a></li>' for c, x in others) + '</ul>')
@@ -314,7 +329,7 @@ def page(B, conf, papers, questions, E):
     faqs = [(w['faq_n_q'].format(name=name), w['faq_n_a'].format(n=n, yrs=yrs, Q=f'{Q:,}')),
             (w['faq_off_q'].format(name=name), w['faq_off_a'].format(board=board) + (' ' + kn_ if kn_ else '')),
             (w['faq_lang_q'].format(name=name), w['faq_lang_a'].format(Q=f'{Q:,}', k=f'{k:,}', board=board)),
-            (w['faq_free_q'].format(name=name), free_te(free, part, price, lang))]
+            (w['faq_free_q'].format(name=name), free_te(free, part, price, lang, rec))]
     if top: faqs.append((w['faq_top_q'].format(name=name), w['faq_top_a'].format(s=top[0], Q=f'{Q:,}', c=top[1], pct=f'{100.0 * top[1] / Q:.1f}%', n=n)))
     faqs += [tuple(x) for x in E.get('faqs', [])]
     body.append(f'<h2 id="faq">{w["faq_h"]}</h2>'
