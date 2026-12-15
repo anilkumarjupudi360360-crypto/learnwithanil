@@ -34,7 +34,7 @@ BOARD_NAME = {'TSLPRB': 'TELANGANA STATE LEVEL POLICE RECRUITMENT BOARD', 'APPSC
               'UPSSSC': 'UTTAR PRADESH SUBORDINATE SERVICES SELECTION COMMISSION', 'UPPSC': 'UTTAR PRADESH PUBLIC SERVICE COMMISSION',
               'UKPSC': 'UTTARAKHAND PUBLIC SERVICE COMMISSION', 'CG Vyapam': 'CHHATTISGARH VYAPAM (CHHATTISGARH KARMCHARI CHAYAN MANDAL)',
               'OPSC': 'ODISHA PUBLIC SERVICE COMMISSION', 'OSSSC': 'ODISHA SUB-ORDINATE STAFF SELECTION COMMISSION', 'WBPSC': 'PUBLIC SERVICE COMMISSION, WEST BENGAL', 'DSSSB': 'DELHI SUBORDINATE SERVICES SELECTION BOARD', 'JKSSB': 'JAMMU & KASHMIR SERVICES SELECTION BOARD', 'Meghalaya PSC': 'MEGHALAYA PUBLIC SERVICE COMMISSION',
-              'Karnataka School Education': 'DEPARTMENT OF SCHOOL EDUCATION, GOVERNMENT OF KARNATAKA', 'TG TET': 'COMMISSIONER & DIRECTOR OF SCHOOL EDUCATION, GOVERNMENT OF TELANGANA', 'KPSC': 'KARNATAKA PUBLIC SERVICE COMMISSION'}
+              'Karnataka School Education': 'DEPARTMENT OF SCHOOL EDUCATION, GOVERNMENT OF KARNATAKA', 'NTA': 'NATIONAL TESTING AGENCY (UGC NET)', 'TG TET': 'COMMISSIONER & DIRECTOR OF SCHOOL EDUCATION, GOVERNMENT OF TELANGANA', 'KPSC': 'KARNATAKA PUBLIC SERVICE COMMISSION'}
 BOARD_NAME_EXAM = {'rrb-group-d': 'RAILWAY RECRUITMENT BOARDS', 'olm': 'LEARN WITH ANIL · PRACTICE SET FOR THE ODISHA LIVELIHOODS MISSION (OLM) CBT'}   # an exam whose board line differs from its board's (RRB: RPF papers also use 'RRB')
 # booklet series of the papers transcribed from a known booklet (others show the Learn with Anil box)
 SERIES = {'ap-police-si': {'a2023s1': 'A', 'a2023s2': 'C'}, 'ap-police-constable': {'a2023pc': 'A'}, 'appsc-group-2': {'s2024': 'A', 'm2025p1': 'A', 'm2025p2': 'A'}, 'appsc-group-1': {'p2024a': 'A', 'p2024b': 'A'},
@@ -331,7 +331,8 @@ def ans_html(q, l2):
 
 def paper_doc(conf, p, qs, mock=None):
     l2 = conf['l2']
-    board = BOARD_NAME_EXAM.get(conf['id']) or BOARD_NAME.get(conf['board'], conf['board'])
+    brd = ORIG_BOARD.get(conf['id'], conf['board'])   # Karnataka CST: the papers are NTA's UGC NET papers (typeset ones too, 15 Dec 2026)
+    board = BOARD_NAME_EXAM.get(conf['id']) or BOARD_NAME.get(brd, brd)
     time_allowed, marks = time_marks(conf, p)
     m = re.search(r'booklet ([A-Z])\b', p.get('notif', '')) or (re.match(r'([A-Z]\d?)$', SERIES.get(conf['id'], {}).get(p['id'], '')))
     series = ((f'<div class="s">VERSION<b>{m.group(1)}</b>CODE</div>' if len(m.group(1)) > 1 else f'<div class="s">BOOKLET<b>{m.group(1)}</b>SERIES</div>')   # KEA booklets carry a version code (A1, B1 ...)
@@ -354,9 +355,10 @@ def paper_doc(conf, p, qs, mock=None):
                ('<div class="note">OLM has never published a question paper. These are real questions on OLM\'s subjects from official papers of other boards '
                 '(the source exam is in brackets before each question), with each board\'s official answer. The answer key and answers with explanations '
                 'are at the end of this booklet.</div>') if conf['id'] == 'olm' else
-               f'<div class="note">Questions as printed in {esc(conf["board"])}\'s official {"question paper of this shift" if conf["board"] == "RRB" else "booklet"} (English'
+               f'<div class="note">Questions as printed in {esc(brd)}\'s official {"question paper of this shift" if brd in ("RRB", "NTA") else "booklet"} (English'
                + (f' &amp; <span lang="{l2["code"]}">{esc(l2["label"])}</span>' if l2name and l2.get('label') else (f' &amp; {esc(l2name)}' if l2name else ''))
-               + f'); answers from {esc(key)}. Questions deleted by {esc(conf["board"])} are left out. '
+               + f'); answers from {esc(key)}. Questions {"dropped" if brd == "NTA" else "deleted"} by {esc(brd)} are left out. '
+               + ('This is a UGC NET Computer Science paper, given for Karnataka CST Paper-2 practice because the two follow the same syllabus. ' if conf['id'] == 'karnataka-cst' else '')
                + (f'{esc(conf["board"])}\'s key for this paper printed only the correct answer and the original options were never published, '
                   'so in every question the other three options are written by Learn with Anil (the correct answer is always APPSC\'s). ' if p.get('own') else '')
                + 'The answer key and answers with explanations are at the end of this booklet.</div>'))

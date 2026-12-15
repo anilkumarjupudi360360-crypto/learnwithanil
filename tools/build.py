@@ -1157,11 +1157,25 @@ CST_PAPERS = [
        held='2 January 2026', key="NTA's final answer key", fmt='mcq', slug='ugc-net-computer-science-2-january-2026-shift-1-question-paper-for-karnataka-cst',
        kwname='UGC NET Computer Science 2 January 2026 Shift 1', kn_paper='ಯುಜಿಸಿ ನೆಟ್ ಕಂಪ್ಯೂಟರ್ ಸೈನ್ಸ್ (ಪತ್ರಿಕೆ-2 ಅಭ್ಯಾಸ)', en_only=True,
        alt='Computer Science (UGC NET Paper II)', blurb=CST_BLURB, mins=120),
+  # Added 15 Dec 2026 (Anil relayed a student's request for more CST practice). Question order = NTA's Question ID order, which matches NTA's final key
+  # line by line; text from Prepp's typed copy, checked. Work files: /home/claude/cst2 (raw/, tools/merge.py, papers.py, e25*.txt, e24*.txt).
+  dict(id='cs25a', file='ugc-net-computer-science-26-june-2025-shift-1.txt', year=2025, stage='UGC NET Paper II Computer Science',
+       short='UGC NET CS · 26 Jun 2025 S1', title='UGC NET Computer Science Question Paper, 26 June 2025 (Shift 1), with Answers – for Karnataka CST Paper-2',
+       notif="UGC NET June 2025 cycle (NTA) · Paper II Computer Science and Applications (code 87) · held 26 June 2025, Shift 1",
+       held='26 June 2025', key="NTA's final answer key", fmt='mcq', slug='ugc-net-computer-science-26-june-2025-shift-1-question-paper-for-karnataka-cst',
+       kwname='UGC NET Computer Science 26 June 2025 Shift 1', kn_paper='ಯುಜಿಸಿ ನೆಟ್ ಕಂಪ್ಯೂಟರ್ ಸೈನ್ಸ್ (ಪತ್ರಿಕೆ-2 ಅಭ್ಯಾಸ)', en_only=True,
+       alt='Computer Science (UGC NET Paper II)', blurb=CST_BLURB, mins=120),
+  dict(id='cs24a', file='ugc-net-computer-science-23-august-2024-shift-1.txt', year=2024, stage='UGC NET Paper II Computer Science',
+       short='UGC NET CS · 23 Aug 2024 S1', title='UGC NET Computer Science Question Paper, 23 August 2024 (Shift 1), with Answers – for Karnataka CST Paper-2',
+       notif="UGC NET June 2024 cycle, re-exam (NTA) · Paper II Computer Science and Applications (code 87) · held 23 August 2024, Shift 1",
+       held='23 August 2024', key="NTA's final answer key", fmt='mcq', slug='ugc-net-computer-science-23-august-2024-shift-1-question-paper-for-karnataka-cst',
+       kwname='UGC NET Computer Science 23 August 2024 Shift 1', kn_paper='ಯುಜಿಸಿ ನೆಟ್ ಕಂಪ್ಯೂಟರ್ ಸೈನ್ಸ್ (ಪತ್ರಿಕೆ-2 ಅಭ್ಯಾಸ)', en_only=True,
+       alt='Computer Science (UGC NET Paper II)', blurb=CST_BLURB, mins=120),
 ]
 CST_SUBJECTS = [
-  ('dsm', 'Discrete Structures & Optimization', 'discrete-structures', ['Logic & Sets', 'Algebraic Structures', 'Graph Theory', 'Boolean Algebra', 'Optimization']),
-  ('arch', 'Computer System Architecture', 'computer-architecture', ['CPU & Memory', 'Input-Output Organization']),
-  ('pl', 'Programming Languages & Computer Graphics', 'programming-languages', ['C & C++', 'Object-Oriented Programming & Java', 'Computer Graphics']),
+  ('dsm', 'Discrete Structures & Optimization', 'discrete-structures', ['Logic & Sets', 'Algebraic Structures', 'Graph Theory', 'Boolean Algebra', 'Combinatorics & Probability', 'Optimization']),
+  ('arch', 'Computer System Architecture', 'computer-architecture', ['Digital Logic & Number Systems', 'CPU & Memory', 'Input-Output Organization']),
+  ('pl', 'Programming Languages & Computer Graphics', 'programming-languages', ['C & C++', 'Object-Oriented Programming & Java', 'Web Programming', 'Computer Graphics']),
   ('db', 'Database Management Systems', 'dbms', ['Data Models & ER', 'SQL & Relational Algebra', 'Normalization & Transactions', 'Data Warehousing & Mining']),
   ('os', 'System Software & Operating Systems', 'operating-systems', ['System Software', 'Processes & Scheduling', 'Memory & Storage']),
   ('se', 'Software Engineering', 'software-engineering', ['Process Models', 'Requirements & Design', 'Testing & Quality', 'Project Management']),

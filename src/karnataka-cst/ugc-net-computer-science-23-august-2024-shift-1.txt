@@ -1,0 +1,1289 @@
+# UGC NET June 2024 cycle (re-exam): Paper II Computer Science and Applications (subject code 87), held 23 August 2024, Shift 1 (computer-based test by NTA).
+# Placed on the Karnataka CST page because CST Paper-2 (Computer Science) follows the UGC NET Computer Science syllabus almost word for word; no earlier Karnataka CST paper exists (CST is a new post in the 2026 recruitment).
+# Question order and answers: NTA's final answer key on which the result was compiled (UGC NET June 2024, exam date 23.08.2024, shift 1), Paper II Question IDs 5330723726-5330723827 in order.
+# Question text: typed copy of the paper (Prepp), checked question by question. Explanations by Learn with Anil (15 Dec 2026).
+# Left out: dropped by NTA: 34, 45, 63, 68.
+
+Q 1 | toc | Compilers
+Consider the Grammar :
+S → A
+A → B | id
+B → B, A | A
+If I₀ = CLOSURE ({[S → .A]}) then, how many items be in the set for GOTO(I₀, $)
+(1) 3
+(2) 4
+(3) 5
+(4) 6
+= 3
+~ NTA's final key gives 5 (option 3). Build the closure I₀ = CLOSURE({S → .A}) for the grammar S → A, A → B | id, B → B, A | A. Start with S → .A. The dot is before A, so add both A-items: A → .B and A → .id. The dot is now before B, so add both B-items: B → .B, A and B → .A. The A-items are already present, so the closure stops. I₀ therefore has 5 items: S → .A, A → .B, A → .id, B → .B, A and B → .A. GOTO(I₀, $) as printed would be empty, because $ is the end marker and is never shifted; the key's answer of 5 matches the number of items in I₀ itself, which is clearly what the question intends. (Official key; some sources differ.) Closure rule to remember: whenever the dot stands before a non-terminal X, add X → .γ for every production of X.
+
+Q 2 | toc | Compilers
+Consider the Grammar :
+T → Qx
+Q → RS
+R → y | ε
+S → z | ε
+Here x, y, z are terminals and T, Q, R, S are non terminals.
+What will be the follow set of the non terminal R ?
+(1) {x, y}
+(2) {y, z}
+(3) {z, x}
+(4) {ε}
+= 3
+~ FOLLOW(R) is the set of terminals that can appear immediately after R in some sentential form. R appears only in Q → RS, followed by S. So FOLLOW(R) includes FIRST(S) without ε, which is {z}. Because S can derive ε (S → ε), whatever follows Q can also follow R, so FOLLOW(R) also includes FOLLOW(Q). Q appears in T → Qx, followed by x, so FOLLOW(Q) = {x}. Hence FOLLOW(R) = {z} ∪ {x} = {z, x}, option 3. Option 2 wrongly includes y, which is in FIRST(R), not FOLLOW(R). Option 4 is impossible because ε never belongs to a FOLLOW set. Rules to remember: for A → αBβ, add FIRST(β) − {ε} to FOLLOW(B); if β can derive ε, add FOLLOW(A) as well.
+
+Q 3 | toc | Automata & Languages
+If L₁ and L₂ are context free languages, which of the following is True about L₁∩L₂ ?
+(1) L₁∩L₂ is context free
+(2) L₁∩L₂ is Regular
+(3) L₁∩L₂ is Recursively Enumerable
+(4) L₁∩L₂ is Finite
+= 3
+~ Context-free languages are not closed under intersection. The classic example: L₁ = {aⁿbⁿcᵐ} and L₂ = {aᵐbⁿcⁿ} are both context-free, but L₁ ∩ L₂ = {aⁿbⁿcⁿ}, which is not context-free. So option 1 is not always true, and options 2 and 4 are false in general. What is always true? Every context-free language is decidable (recursive), and recursive languages are closed under intersection, so L₁ ∩ L₂ is always recursive and therefore recursively enumerable. Option 3 is correct. Related closure facts: CFLs are closed under union, concatenation, Kleene star and intersection with a regular language, but not under intersection or complement.
+
+Q 4 | ds | Data Structures
+__________ is a Self Balancing binary search tree, where the path from the root to the furthest leaf is no more than twice as long as the path from the root to nearest leaf.
+(1) Expression tree
+(2) Game tree
+(3) Red-Black tree
+(4) Threaded tree
+= 3
+~ A red-black tree is a self-balancing binary search tree in which each node is coloured red or black, the root and the NIL leaves are black, a red node has no red child, and every path from a node down to its NIL leaves has the same number of black nodes. These rules mean that the longest path from the root to a leaf (alternating red and black) is at most twice as long as the shortest path (all black), so the height stays O(log n). Option 3. The other options are not balanced search trees: an expression tree represents an arithmetic expression, a game tree represents moves in a game, and a threaded tree uses empty child pointers to point to in-order neighbours.
+
+Q 5 | pl | C & C++
+#include<stdio.h>
+void main()
+{
+int arr[]={1, 2, 3, 4, 5};
+int *p=arr;
+printf("%d", *p++);
+printf("%d", *(p+1));
+}
+Find the output of the above code?
+(1) 1, 2
+(2) 1, 3
+(3) 2, 3
+(4) 1, 4
+= 2
+~ p points to arr[0]. In printf("%d", *p++), the postfix ++ has higher precedence than *, but it increments p only after its old value has been used, so *p++ means "take *p, then move p". It prints arr[0] = 1, and p now points to arr[1] (the value 2). The next statement prints *(p + 1), the element one beyond p, which is arr[2] = 3. The output is therefore 1 and 3 (printed together as 13), option 2. Option 3 (2, 3) wrongly assumes ++ acts first, as in *++p. Learn the three forms: *p++ uses the value and then moves the pointer, *++p moves first and then uses, and (*p)++ increments the value itself.
+
+Q 6 | pl | C & C++
+Consider the following C code :
+#include<stdio.h>
+int temp=0;
+int fun(int x, int y)
+{
+int z; temp++;
+if (y==3) return(x*x*x);
+else {
+z=fun(x, y/3);
+return(z*z*z);
+}
+}
+int main()
+{
+fun(4, 81);
+printf("%d", temp);
+}
+What will be the output of the above code ?
+(1) 3
+(2) 4
+(3) 5
+(4) 6
+= 2
+~ temp counts how many times fun is called. fun(4, 81): temp = 1, y ≠ 3, so it calls fun(4, 27): temp = 2, calls fun(4, 9): temp = 3, calls fun(4, 3): temp = 4, and now y == 3, so it returns 4³ = 64 without calling again. So fun is called 4 times and printf prints 4, option 2. The values returned (64, then 64³, and so on) do not affect temp, and main ignores the return value. The pattern is that y is divided by 3 each call: 81 → 27 → 9 → 3, which is log₃ 81 = 4 calls. The trap options count only the recursive calls (3) or one extra level (5).
+
+Q 7 | pl | C & C++
+#include<iostream.h>
+using namespace std;
+void swap(int &x, int &y)
+{
+int temp=x;
+x=y;
+y=temp;
+}
+int main()
+{
+int a=5, b=10;
+swap(a,b);
+swap(a,b);
+cout<<a<<" "<<b;
+return 0;
+}
+What will be the output of above code ?
+(1) 5, 10
+(2) 10, 5
+(3) 5, 5
+(4) 10, 10
+= 1
+~ In C++, int &x is a reference parameter: x and y become other names for the caller's variables a and b, so the swap changes the originals. The first swap(a, b) exchanges the values, so a = 10 and b = 5. The second swap(a, b) exchanges them again, so a = 5 and b = 10 once more. The output is 5 and 10 (printed as "5 10"), option 1. If the function had taken its parameters by value (int x, int y), neither call would change a or b, and the output would still be 5 10, for a different reason. Two swaps always cancel out. (iostream.h with "using namespace std" is old-style C++; modern compilers use <iostream>.)
+
+Q 8 | pl | C & C++
+Consider the function in C code :
+Cal(a, b) {
+if (b != 1) {
+if (a != 1) {
+printf("*");
+Cal(a/2, b);
+}
+else {
+b=b-1;
+Cal(10, b);
+}
+}}
+How many times * is going to be printed, if the function is called with Cal(10, 10); ?
+(1) 25
+(2) 23
+(3) 24
+(4) 27
+= 4
+~ Trace the pattern. With b fixed, a is halved (integer division) and a star is printed each time a ≠ 1: a = 10 prints *, a = 5 prints *, a = 2 prints *, and a = 1 does not print. So each round prints 3 stars. When a reaches 1, b is decreased by 1 and the function restarts with a = 10. The rounds run while b ≠ 1: b = 10, 9, 8, 7, 6, 5, 4, 3, 2 is 9 rounds. When b becomes 1, the outer if fails and the recursion stops. Total stars = 9 × 3 = 27, option 4. The traps are 24 (8 rounds) and 25. In such questions, first find the stars per inner pass, then count how many passes the outer variable allows.
+
+Q 9 | se | Project Management
+In Software configuration management, what is the primary purpose of version control ?
+(1) To control the changes made to software
+(2) To document user requirements
+(3) To estimate project cost
+(4) To design the software architecture
+= 1
+~ Version control is a core activity of software configuration management (SCM). Its main purpose is to control and track the changes made to software: it keeps every version of the source code and documents, records who changed what and when, allows teams to work in parallel (branches and merges) and makes it possible to go back to an earlier version. So option 1. Documenting user requirements is part of requirements engineering, estimating project cost belongs to project planning (COCOMO, function points), and designing the architecture belongs to software design. The other SCM activities are configuration identification, change control, configuration auditing and status reporting. Git, Subversion (SVN) and Mercurial are common version-control tools.
+
+Q 10 | se | Project Management
+If a software project has 2000 lines of code (LOC) and the average productivity rate is 10 LOC per person-hour, how many person-hours are required to complete the project ?
+(1) 100
+(2) 150
+(3) 200
+(4) 250
+= 3
+~ Effort in person-hours = size ÷ productivity. The project has 2000 lines of code and the team produces 10 LOC per person-hour, so effort = 2000 ÷ 10 = 200 person-hours, option 3. Check the units: LOC ÷ (LOC per person-hour) leaves person-hours. Productivity is defined as size per unit of effort (here LOC per person-hour), so dividing size by productivity always gives effort. In UGC NET, a series of such quick calculations often follows: effort ÷ team size gives calendar time, and effort × cost per person-hour gives cost. LOC-based estimates are simple but depend on language and coding style, which is why function points are also used.
+
+Q 11 | se | Project Management
+Given a project that uses the COCOMO model with an estimated effort of 2000 person-months and a productivity rate of 5 person-month per KLOC, what is the estimated size of the project in KLOC ?
+(1) 200
+(2) 400
+(3) 100
+(4) 50
+= 2
+~ The question defines productivity as 5 person-months per KLOC, that is, each thousand lines of code needs 5 person-months of effort. Size = total effort ÷ effort per KLOC = 2000 person-months ÷ 5 person-months per KLOC = 400 KLOC, option 2. Check: 400 KLOC × 5 PM/KLOC = 2000 PM. Option 1 (200) would come from wrongly using 10, and option 4 (50) from dividing the wrong way round. Normally productivity is expressed as KLOC per person-month, the inverse of what is given, so read the units carefully. In basic COCOMO the relation between effort and size is not linear (E = a × KLOCᵇ), but this question simply uses the given ratio.
+
+Q 12 | se | Project Management
+Given a project with an estimated effort of 1500 person-hours and a team of 5 people, how many days will it take to complete the project, if each person works 8 hours a day ?
+(1) 30
+(2) 37.5
+(3) 40
+(4) 45.5
+= 2
+~ Total effort is 1500 person-hours. The team has 5 people, each working 8 hours a day, so the team supplies 5 × 8 = 40 person-hours every day. Days needed = 1500 ÷ 40 = 37.5 days, option 2. Check: 37.5 × 40 = 1500. Option 3 (40) rounds up too far, and options 1 and 4 come from wrong products. This assumes perfect division of work with no communication overhead; in real projects adding people does not shorten the schedule in proportion (Brooks's law: "adding manpower to a late software project makes it later"). The question also ignores holidays and weekends, so the answer is in working days.
+
+Q 13 | net | Network Models & Protocols
+Consider the three way hand shaking process followed during TCP connection establishment between two hosts A and B. Let S and R be two random 32-bit starting sequence numbers chosen by A and B, respectively. Suppose A sends a TCP segment having SYN bit = 1, SEQ number = S and ACK bit = 0 and B accepts the connection request.
+Which one of the following choices represents the information present in the TCP segment header that is sent by B to A ?
+(1) SYN bit = 1, SEQ number = S + 1, ACK bit = 0, ACK number = R, FiN bit = 0
+(2) SYN bit = 0, SEQ number = R, ACK bit = 1, ACK number = S + 1, FiN bit = 0
+(3) SYN bit = 1, SEQ number = R, ACK bit = 1, ACK number = S + 1, FiN bit = 0
+(4) SYN bit = 1, SEQ number = R, ACK bit = 1, ACK number = S, FiN bit = 0
+= 3
+~ In the TCP three-way handshake, A sends SYN = 1, SEQ = S, ACK = 0. B accepts and replies with a SYN-ACK segment: SYN = 1 (B also opens its side and chooses its own initial sequence number R), SEQ = R, ACK bit = 1 (it acknowledges A's SYN) and acknowledgement number = S + 1, because a SYN consumes one sequence number and B now expects byte S + 1 from A. FIN = 0, since nobody is closing the connection. So option 3. Option 4 uses ACK number S, forgetting that the SYN uses up one number. Option 2 has SYN = 0, which would not open B's side. In the third step A sends SYN = 0, ACK = 1, SEQ = S + 1, ACK number = R + 1.
+
+Q 14 | net | Network Models & Protocols
+Two computers A and B are configured as follows : A has IP address 203.197.2.53 and subnet mask 255.255.128.0, B has IP address 203.197.75.201 and subnet mask 255.255.192.0. What one of the following statement is true ?
+(1) A and B both assume they are on the same network
+(2) B assumes, A is on same network, A assumes B is on different network
+(3) A assumes, B is on same network, but B assumes, A is on a different network
+(4) A and B both assume they are on different network
+= 3
+~ Each host decides "same network or not" using its own subnet mask. A's mask is 255.255.128.0 (/17). A's network: 203.197.2.53 AND mask = 203.197.0.0. B's address under A's mask: 203.197.75.201 AND 255.255.128.0 = 203.197.0.0 (75 is below 128). Same, so A thinks B is on its network. B's mask is 255.255.192.0 (/18). B's network: 75 AND 192 = 64, so 203.197.64.0. A's address under B's mask: 2 AND 192 = 0, so 203.197.0.0, which differs. So B thinks A is on a different network. Hence option 3: A assumes B is on the same network, but B assumes A is on a different network. This GATE-style question shows that mismatched masks can break communication in one direction.
+
+Q 15 | net | Network Models & Protocols
+A class B network on the Internet has a subnet mask of 255.255.248.0, what is the maximum number of hosts per subnet ?
+(1) 1022
+(2) 1023
+(3) 2046
+(4) 2047
+= 3
+~ The mask 255.255.248.0 in binary is 11111111.11111111.11111000.00000000, which has 21 ones (a /21 mask). So the host part has 32 − 21 = 11 bits. The number of addresses per subnet is 2¹¹ = 2048, but two of them cannot be given to hosts: the all-zeros host address (the subnet's network address) and the all-ones host address (its broadcast address). Maximum hosts per subnet = 2048 − 2 = 2046, option 3. Option 4 (2047) subtracts only one, and option 1 (1022) uses 10 host bits. Since it is a class B network (default /16), the 5 extra mask bits create 2⁵ = 32 subnets. Formula to remember: usable hosts = 2ʰ − 2, where h is the number of host bits.
+
+Q 16 | net | Network Models & Protocols
+In a token ring network the transmission speed is 10⁷ bps and the propagation speed is 200 m/μs. The 1-bit delay in this network is equivalent to ________.
+(1) 20 m
+(2) 30 m
+(3) 50 m
+(4) 40 m
+= 1
+~ The 1-bit delay is the length of cable that one bit occupies, or equivalently the distance a signal travels during one bit time. Bit time = 1 ÷ transmission speed = 1 ÷ 10⁷ s = 0.1 μs. In 0.1 μs the signal travels 200 m/μs × 0.1 μs = 20 metres. So a 1-bit delay is equivalent to 20 m of cable, option 1. This matters in token rings because the ring must be long enough (in bits) to hold the whole token; if it is too short, extra bit delays are added at the monitor station. The general formula is length per bit = propagation speed ÷ data rate. Options 2, 3 and 4 do not follow from the given figures.
+
+Q 17 | net | Network Models & Protocols
+Consider a CSMA/CD network that transmits data at the rate of 100 Mbps over a 1 Kilometre cable with no repeater. If the minimum frame size required for this network is 1250 bytes, what is the signal speed (km/sec) in the cable.
+(1) 8000
+(2) 16000
+(3) 12000
+(4) 20000
+= 4
+~ In CSMA/CD, a station must still be transmitting when news of a collision comes back, so the frame transmission time must be at least twice the propagation delay: T_frame ≥ 2 × T_prop. The minimum frame is 1250 bytes = 10,000 bits. At 100 Mbps, T_frame = 10,000 ÷ 10⁸ = 10⁻⁴ s = 100 μs. So 2 × T_prop = 100 μs and T_prop = 50 μs. The cable is 1 km, so the signal speed = distance ÷ time = 1 km ÷ (50 × 10⁻⁶ s) = 20,000 km/s, option 4. Option 1 (8000) and the others come from forgetting the factor 2 or mixing up units. The relation L_min = 2 × d × B ÷ v is worth remembering; it is a GATE classic.
+
+Q 18 | pl | C & C++
+Consider the following code :
+#include<stdio.h>
+void f1(char *x, char *y) {
+char *t₁; t₁=x; x=y; y=t₁;}
+void f2(char **x, char **y) {
+char *t₁; t₁=*x; *x=*y; *y=t₁;}
+int main()
+{
+char *a="ONE", *b="TWO";
+f1(a, b); printf("%s %s", a, b);
+f2(&a, &b); printf("%s %s", a, b);
+return 0;
+}
+What will be the output of the above code?
+(1) ONE TWO TWO ONE
+(2) TWO ONE ONE TWO
+(3) ONE TWO ONE TWO
+(4) TWO ONE TWO ONE
+= 1
+~ C passes all arguments by value, including pointers. f1(a, b) receives copies of the pointers a and b; swapping the copies x and y inside f1 does not change a and b in main. So the first printf prints "ONE TWO". f2(&a, &b) receives the addresses of a and b themselves (pointers to pointers); *x = *y and *y = t₁ change the actual pointers in main, so a now points to "TWO" and b to "ONE". The second printf prints "TWO ONE". The full output is ONE TWO TWO ONE, option 1. This is the standard lesson: to change a variable inside a function in C, pass its address. To change a pointer, pass the address of the pointer (a double pointer).
+
+Q 19 | pl | C & C++
+Consider following C program :
+#include<stdio.h>
+int main()
+{
+int x[]={2, 4, 6, 8, 10};
+int a, b=0, *y=x+4;
+for(a=0; a<5; a++)
+{
+b=b+(*y-a)-*(y-a);
+}
+printf("%d\n", b);
+return 0;
+}
+What will be the output of the above C program ?
+(1) 4
+(2) 6
+(3) 8
+(4) 10
+= 4
+~ y = x + 4 points to the last element, so *y = 10 throughout (y never changes). The loop adds (*y − a) − *(y − a) to b. a = 0: (10 − 0) − x[4] = 10 − 10 = 0. a = 1: (10 − 1) − x[3] = 9 − 8 = 1. a = 2: 8 − x[2] = 8 − 6 = 2. a = 3: 7 − x[1] = 7 − 4 = 3. a = 4: 6 − x[0] = 6 − 2 = 4. So b = 0 + 1 + 2 + 3 + 4 = 10, option 4. The two parts of the expression look alike but are different: *y − a subtracts a from the value 10, while *(y − a) moves the pointer back a places and reads that element. Brackets change pointer arithmetic completely.
+
+Q 20 | pl | C & C++
+Which of the following is correct way to declare a functional pointer in C ?
+(1) int *func (int, int);
+(2) int (*func) (int, int);
+(3) int (func*) (int, int);
+(4) int *func* (int, int);
+= 2
+~ A pointer to a function is declared with the pointer name in brackets: int (*func)(int, int); declares func as a pointer to a function that takes two int arguments and returns int, option 2. The brackets are essential. Without them, int *func(int, int); (option 1) declares a function named func that returns a pointer to int, because () binds more tightly than *. Options 3 and 4 are not valid C syntax. Usage example: int add(int a, int b) { return a + b; } then func = add; and func(2, 3) or (*func)(2, 3) both call add. Function pointers are used for callbacks, such as the comparison function passed to qsort.
+
+Q 21 | pl | C & C++
+What will be the output of the following C code?
+#include<stdio.h>
+void main()
+{
+int arr[5] = {10, 20, 30, 40, 50};
+int *p = (int*) (&arr + 1);
+printf("%d%d", *(arr + 1), *(p - 1));
+}
+(1) 10 50
+(2) 20 50
+(3) 30 40
+(4) 20 40
+= 2
+~ *(arr + 1) is arr[1] = 20. The tricky part is p. arr is an array of 5 ints, so &arr is a pointer to the whole array (type int (*)[5]), and &arr + 1 points just past the entire array, 5 ints further on. Casting it to int* gives p pointing one place beyond arr[4]. Then *(p − 1) steps back one int and reads arr[4] = 50. printf("%d%d") prints the two values together: 2050, that is 20 and 50, option 2. The trap is to treat &arr + 1 like arr + 1, which would point to arr[1]. Remember: arr and &arr have the same address value but different types, so adding 1 moves by one element or by the whole array.
+
+Q 22 | pl | Object-Oriented Programming & Java
+What is the output of code given below :
+#include<iostream.h>
+using namespace std;
+class Base {
+public:
+Base(){
+cout<<"Base Const";
+}
+virtual ~Base()
+{
+cout<<"Base dest";
+}
+};
+class Derived : public Base {
+public:
+Derived() {
+cout<<"Derived Const";
+}
+~Derived() {
+cout<<"Derived dest";
+}
+};
+int main()
+{
+Base *b=new Derived();
+delete b;
+return 0;
+}
+(1) Base Const Derived Const Derived dest Base dest
+(2) Base Const Derived Const Base dest Derived dest
+(3) Derived Const Base Const Base dest Derived dest
+(4) Base Const Derived Const Base dest
+= 1
+~ When a Derived object is created, the base-class constructor runs first and then the derived-class constructor, so "Base Const" then "Derived Const" are printed. When delete b is called through a Base pointer, the destructor is virtual, so the call is dispatched to the actual object type: the Derived destructor runs first, then the Base destructor automatically. Output: Base Const Derived Const Derived dest Base dest, option 1. If ~Base() were not virtual, only "Base dest" would print (option 4), and the Derived part would not be cleaned up, which is undefined behaviour. Rule: construction goes base → derived, destruction goes derived → base, and any class meant to be deleted through a base pointer needs a virtual destructor.
+
+Q 23 | pl | Object-Oriented Programming & Java
+Which of the following C++ statements correctly declares an abstract class ?
+(1) class A { virtual void show()=0; };
+(2) class A { void show()=0; };
+(3) class A { void show() { } ; };
+(4) class A { show()=0; };
+= 1
+~ In C++ a class becomes abstract when it has at least one pure virtual function, written with the keyword virtual and the "= 0" specifier: class A { virtual void show() = 0; }; is option 1. An abstract class cannot be instantiated; derived classes must override show() to become concrete. Option 2 is invalid, because "= 0" is allowed only on virtual functions. Option 3 declares an ordinary member function with an empty body, so A is a normal class. Option 4 has no return type, which is not allowed for an ordinary member function. A pure virtual function may still have a definition outside the class, and a pure virtual destructor must have one. In Java the same idea uses the abstract keyword.
+
+Q 24 | db | Normalization & Transactions
+Fifth normal form is concerned with :
+(1) Join Dependency
+(2) Domain-Key
+(3) Multivalued dependency
+(4) Functional dependency
+= 1
+~ Fifth normal form (5NF), also called project-join normal form (PJNF), deals with join dependencies. A relation is in 5NF if every non-trivial join dependency in it is implied by its candidate keys, so it cannot be split into smaller relations and joined back losslessly unless the split follows keys. So option 1. Each normal form handles one kind of dependency: 2NF and 3NF deal with partial and transitive functional dependencies, BCNF with all functional dependencies, 4NF with multivalued dependencies (option 3) and 5NF with join dependencies. Domain-key normal form (DKNF, option 2) is a separate ideal form based on domain and key constraints. Most real designs stop at 3NF or BCNF.
+
+Q 25 | db | Data Models & ER
+How does a relational database ensure data integrity ?
+(1) By encrypting all data stored
+(2) By enforcing rules defined in the schema
+(3) By compressing data for efficient storage
+(4) By allowing unrestricted access to all users
+= 2
+~ A relational database keeps its data accurate and consistent by enforcing the rules (constraints) defined in the schema, option 2. These include domain constraints (data types, CHECK conditions), entity integrity (a primary key must be unique and not NULL), referential integrity (a foreign key must match an existing primary key or be NULL), NOT NULL and UNIQUE constraints, and triggers and assertions for more complex rules. The DBMS rejects any insert, update or delete that would break a rule. Encryption (option 1) protects confidentiality, compression (option 3) saves storage, and unrestricted access (option 4) would weaken security. Transactions with ACID properties also help keep data consistent when many users work at once.
+
+Q 26 | db | SQL & Relational Algebra
+What is SQL primarily used for in the context of relational databases ?
+(1) To design user interfaces
+(2) To create and manipulate databases
+(3) To display data on web pages
+(4) To format printed reports
+= 2
+~ SQL (Structured Query Language) is the standard language for creating and manipulating relational databases, option 2. Its parts are DDL (CREATE, ALTER, DROP: defining tables and other objects), DML (SELECT, INSERT, UPDATE, DELETE: querying and changing data), DCL (GRANT, REVOKE: permissions) and TCL (COMMIT, ROLLBACK, SAVEPOINT: transaction control). SQL is declarative: you say what result you want and the query optimiser decides how to get it. Designing user interfaces, showing data on web pages and formatting reports are done by application programs, HTML/CSS or reporting tools, which may send SQL queries but are not SQL's main purpose. SQL was developed at IBM (System R) and is standardised by ANSI and ISO.
+
+Q 27 | db | Data Models & ER
+Which of the following best describes the structure of a relational database ?
+(1) Data organized into tables with rows and columns
+(2) Data organized into files and folders
+(3) Data organized into a hierarchical tree structure
+(4) Data organized into a network of interconnected nodes
+= 1
+~ In the relational model, proposed by E. F. Codd in 1970, data is organised into tables (relations) made of rows (tuples) and columns (attributes), option 1. Each row is one record, each column has a name and a domain, and every table has a key that identifies rows uniquely; tables are linked through foreign keys. Option 2 describes a file system, option 3 the hierarchical model (as in IBM's IMS, where records form a parent–child tree) and option 4 the network model (CODASYL, where records are linked in a graph). The relational model's strengths are its simple table structure, data independence and a mathematical base (relational algebra and calculus), which made SQL possible.
+
+Q 28 | db | Normalization & Transactions
+Consider a schema R(P,Q,R,S) and the following functional dependencies P→Q, Q→R, R→S, S→Q.
+Then decomposition of R₁ (P,Q), R₂ (Q,R) and R₃ (Q,S) is :
+(1) Dependency Preserving and lossless join
+(2) Lossless Join but not dependency preserving
+(3) Dependency preserving but not lossless Join
+(4) Not dependency preserving and not lossless join
+= 1
+~ Lossless join: join R₁(P, Q) and R₂(Q, R) on Q. Q → R holds, so Q is a key of R₂ and the join is lossless, giving (P, Q, R). Join that with R₃(Q, S) on Q: Q → R → S, so Q → S and Q is a key of R₃; this join is lossless too. So the decomposition is lossless. Dependency preservation: P → Q lies in R₁ and Q → R lies in R₂. In R₃ we have Q → S and S → Q. R → S is not inside any one relation, but it can be derived: R → Q holds in R₂ (since R → S → Q), and Q → S holds in R₃, so R → S follows. S → Q is in R₃. All dependencies are preserved. Hence dependency preserving and lossless join, option 1. Always check derivable dependencies before saying one is lost.
+
+Q 29 | db | Normalization & Transactions
+Consider a relation schema R = (U, V, W, X, Y, Z), on which the following functional dependencies hold :
+{U→V, VW→X, Y→W; X→U}
+The candidate keys of R are :
+(1) UY, VY
+(2) UY, VY, XY
+(3) UYZ, VYZ, VWZ
+(4) UYZ, VYZ, XYZ
+= 4
+~ Y and Z never appear on the right-hand side of {U → V, VW → X, Y → W, X → U}, so every candidate key must contain Y and Z. (YZ)⁺ = {Y, Z, W}, which is not everything, so add one more attribute. UYZ: U → V gives V, Y → W gives W, VW → X gives X, so all six attributes: a key. VYZ: W from Y, X from VW, U from X: a key. XYZ: U from X, V from U, W from Y: a key. WYZ is not a key, because W is already in the closure of YZ and adds nothing. None of UYZ, VYZ, XYZ has a smaller subset that is a key (YZ alone fails). So the candidate keys are UYZ, VYZ and XYZ, option 4. Options 1 and 2 forget Z.
+
+Q 30 | db | Normalization & Transactions
+Which of the following relations can not be decomposed in to BCNF with a lossless join and dependency-preserving decomposition ?
+(1) R (V, W, X, Y, Z) {VW→X, WX→V, VX→W, W→Y, Y→Z}
+(2) R (V, W, X, Y) {VW→W, X→Y}
+(3) R (V, W, X, Y) {VW→X, X→VY}
+(4) R (V, W, X, Y, Z) {VW→X, X→Y, Y→Z}
+= 3
+~ Test option 3, R(V, W, X, Y) with VW → X and X → VY. The keys are VW and WX (X → V, so WX → V and then X). X → VY violates BCNF because X is not a superkey. Decompose on X: R₁(X, V, Y) and R₂(X, W). Now VW → X spans two relations and cannot be checked within either one, so it is lost. Any other BCNF decomposition loses a dependency too, because V and W are never together with X. So option 3 cannot be put into BCNF while keeping both lossless join and dependency preservation. Options 2 and 4 decompose cleanly (for option 4: (X, Y), (Y, Z), (V, W, X)), and option 1's split (W, Y), (Y, Z), (V, W, X) keeps everything. This is the classic pattern AB → C, C → A.
+
+Q 31 | db | Normalization & Transactions
+In a schema R(A, B, C, D, E, F, G, H), each field of R contains only atomic values.
+F = {CH→G, A→BC, B→CFH, E→A, F→EG} is a set of functional dependencies so that F⁺ is exactly the set of FDs that holds R. The relation R is :
+(1) In 1NF, but not in 2NF
+(2) In 2NF, but not in 3NF
+(3) In 3NF, but not in BCNF
+(4) In BCNF
+= 1
+~ D appears in no dependency, so it is in every key. A⁺ = {A, B, C, F, H, E, G}: A → BC, B → CFH, F → EG. With D added this gives every attribute, so AD is a key, and likewise BD, ED and FD (B → F → E → A, E → A, F → E → A). The prime attributes are A, B, D, E and F; the non-prime ones are C, G and H. Now check 2NF: A → BC is in F, so the non-prime attribute C depends on A, a proper part of the key AD. That is a partial dependency, so R is not in 2NF. All values are atomic, so R is in 1NF. Hence "in 1NF, but not in 2NF", option 1. This is a GATE question; the trick is noticing that D must belong to every key.
+
+Q 32 | db | Normalization & Transactions
+Consider the transactions T₁, T₂, T₃ and the schedules S₁ and S₂ given below.
+T₁ : r₁(x); r₁(z); w₁(z)
+T₂ : r₂(y); r₂(z); w₂(z)
+T₃ : r₃(y); r₃(x); w₃(y)
+S₁ : r₁(x); r₃(y); r₃(x); r₂(y); r₂(z); w₃(y); w₃(z);
+r₁(z); w₁(x); w₁(z)
+S₂ : r₁(x); r₃(y); r₂(y); r₃(x); r₁(z); r₂(z); w₃(y);
+w₁(x); w₂(z); w₁(z)
+Which one of the following statements about the schedules is TRUE ?
+(1) Only S₁ is conflict-serializable
+(2) Only S₂ is conflict-serializable
+(3) Both S₁ and S₂ are conflict-serializable
+(4) Neither S₁ nor S₂ is conflict-serializable
+= 1
+~ This is GATE 2014's question (the schedules as given here have small slips: S₁'s w₃(z) is w₂(z), and T₁ also writes x). Build precedence graphs from conflicting pairs (same item, different transactions, at least one write). S₁: r₁(x) and r₃(x) come before w₁(x), giving T₃ → T₁; r₃(y) before w₃(y) and r₂(y) before w₃(y), giving T₂ → T₃; r₂(z), w₂(z) before r₁(z), w₁(z), giving T₂ → T₁. Edges T₂ → T₃ → T₁ and T₂ → T₁: no cycle, so S₁ is conflict serializable (order T₂, T₃, T₁). S₂: r₁(z) before w₂(z) gives T₁ → T₂; r₂(z) before w₁(z) gives T₂ → T₁; that is a cycle, so S₂ is not conflict serializable. Hence only S₁, option 1. Rule: a schedule is conflict serializable exactly when its precedence graph has no cycle.
+
+Q 33 | dsm | Graph Theory
+Let G(V, E) be an undirected graph with l edges. Then the sum of degree of all vertices is equal to ________.
+(1) 2 l
+(2) l/2
+(3) l²
+(4) √l
+= 1
+~ This is the handshaking lemma: in any undirected graph, the sum of the degrees of all vertices equals twice the number of edges, Σ deg(v) = 2|E|. Each edge has two ends and adds 1 to the degree of each end vertex, so it is counted exactly twice. With l edges, the sum of degrees is 2l, option 1. A self-loop adds 2 to the degree of its vertex, so the formula still holds. Two useful corollaries: the sum of degrees is always even, and the number of vertices with odd degree is always even. For a directed graph, the sum of in-degrees equals the sum of out-degrees, and each equals the number of edges.
+
+Q 35 | dsm | Logic & Sets
+Let P be “It is hot day” and q be “The temperature is 48°C”. Write in simple sentences the meaning of ~p∧~q.
+(1) It is hot day or temprature is 48°C
+(2) It is cold day or temprature is 48°C
+(3) It is neither a hot day nor temperature is 48°C
+(4) It is not a hot day
+= 3
+~ p is "It is a hot day" and q is "The temperature is 48°C". ~p is "It is not a hot day" and ~q is "The temperature is not 48°C". The connective ∧ means "and", so ~p ∧ ~q reads "It is not a hot day and the temperature is not 48°C", which in plain English is "It is neither a hot day nor is the temperature 48°C", option 3. Options 1 and 2 use "or" and drop the negations; option 4 states only ~p. By De Morgan's law, ~p ∧ ~q is the same as ~(p ∨ q): "It is not the case that it is hot or 48°C". "Neither … nor" is always the AND of two negations.
+
+Q 36 | dsm | Logic & Sets
+Let L (x, y) be the statement “x loves y” where the domain for both x and y consists of all people in the world. Use quantifiers to express “Joy is loved by everyone”.
+(1) ∀x L(x, Joy)
+(2) ∀y L(Joy, y)
+(3) ∃y∀x L(x, y)
+(4) ∃x¬ L(Joy, x)
+= 1
+~ L(x, y) means "x loves y". "Joy is loved by everyone" means every person x loves Joy, so Joy must be the second argument (the one being loved): ∀x L(x, Joy), option 1. Option 2, ∀y L(Joy, y), says "Joy loves everyone", which swaps the roles. Option 3, ∃y ∀x L(x, y), says "there is someone whom everybody loves"; it is true if Joy is loved by everyone, but it does not name Joy, so it is a weaker statement. Option 4, ∃x ¬L(Joy, x), says "there is someone Joy does not love". In translation questions, first decide which argument position the named person takes, then pick the quantifier for "everyone" (∀) or "someone" (∃).
+
+Q 37 | dsm | Logic & Sets
+Translate ∀x∃y(x<y) in English. Consider domain as a real number for both the variables.
+(1) For all real numbers x, there exists a real number y such that x is less than y
+(2) For every real numbers y, there exists a real number x such that x is less than y
+(3) For some real numbers x, there exists a real number y such that x is less than y
+(4) For each and every real numbers x and y, x is less than y
+= 1
+~ Read the quantifiers in order from left to right: ∀x ∃y (x < y) says "for every real number x, there exists a real number y such that x is less than y", option 1. In simple words, there is no largest real number. The statement is true, because for any x you can take y = x + 1. The order of the quantifiers matters: ∃y ∀x (x < y) would mean "there is one real number larger than every real number", which is false. Option 2 swaps the roles of x and y, option 3 changes "for all" into "for some", and option 4 says every x is less than every y, which is false (take x = y). Nested-quantifier questions are among the most frequent in the discrete mathematics part.
+
+Q 38 | arch | CPU & Memory
+A multi processor system with 16 processors is used to execute a parallelizable task. If the serial portion of the task takes 200 clock cycles and the parallel portion take 800 clock cycles. When all 16 processor are used how many total clock cycles are required to complete the task ?
+(1) 250
+(2) 300
+(3) 400
+(4) 450
+= 1
+~ The serial part cannot be shared among processors, so it still takes 200 cycles. The parallel part, 800 cycles of work, is divided equally among the 16 processors: 800 ÷ 16 = 50 cycles. Total time = 200 + 50 = 250 clock cycles, option 1. Compared with 1000 cycles on one processor, the speedup is 1000 ÷ 250 = 4, although 16 processors are used. This is Amdahl's law in action: with a serial fraction s = 0.2, speedup = 1 ÷ (s + (1 − s)/N) = 1 ÷ (0.2 + 0.8/16) = 4, and even with infinitely many processors it could never exceed 1 ÷ 0.2 = 5. The serial part limits parallel speedup.
+
+Q 39 | arch | CPU & Memory
+A CPU has a 5-stage pipeline with the following stages Fetch (F), Decode (D), Execute (E), Memory (M) and Write-back (W). Each stage takes one clock cycle to complete. Assume there are no pipeline stalls and the pipeline is initially empty. How many clock cycles are required to complete the execution of 10 instructions ?
+(1) 10
+(2) 14
+(3) 15
+(4) 19
+= 2
+~ In a k-stage pipeline with no stalls, the first instruction needs k cycles to pass through all stages, and after that one instruction completes every cycle. So n instructions take k + (n − 1) cycles. Here k = 5 and n = 10: 5 + 9 = 14 clock cycles, option 2. Without pipelining, the same work would take 5 × 10 = 50 cycles, so the speedup is 50 ÷ 14 ≈ 3.57, approaching 5 (the number of stages) as n grows very large. Option 1 (10) forgets the time to fill the pipeline, and option 4 (19) adds the stages twice. Remember the formula T = (k + n − 1) × cycle time; hazards and stalls only add cycles to it.
+
+Q 40 | arch | CPU & Memory
+A vector processor with 16 lanes can perform an operation on 1024 elements with each operation taking 5 clock cycles. How many cycles are needed to complete the operation ?
+(1) 64
+(2) 80
+(3) 100
+(4) 128
+= 1
+~ NTA's key gives 64 (option 1). With 16 lanes, the 1024 elements are processed 16 at a time, so 1024 ÷ 16 = 64 groups, and the key counts one cycle per group. If each operation really takes 5 cycles and the lanes do not overlap successive groups, the time would be 64 × 5 = 320 cycles; if the lanes are fully pipelined, it would be about 64 + 5 − 1 = 68 cycles. Neither 320 nor 68 is among the options, which shows the setters intended the simple count of 1024 ÷ 16 = 64 steps. (Official key; some sources differ.) Learn the idea behind the question: a vector processor with L lanes handles L elements per step, so n elements need n ÷ L steps, and pipelining hides the operation latency after the first group.
+
+Q 41 | db | Data Models & ER
+Arrange the following phases of database design in the correct order :
+(A) Physical Design
+(B) Conceptual Design
+(C) Logical Design
+(D) Requirement Analysis
+Choose the correct answer from the options given below :
+(1) (B), (D), (A), (C)
+(2) (C), (A), (B), (D)
+(3) (D), (B), (C), (A)
+(4) (A), (D), (C), (B)
+= 3
+~ Database design proceeds from the users' needs down to storage details. First requirement analysis collects what data the users need and how they will use it (D). Then conceptual design builds a high-level model independent of any DBMS, usually an ER diagram (B). Then logical design turns the conceptual model into a schema for the chosen data model, for example relational tables with keys, followed by normalisation (C). Finally physical design decides storage structures, indexes, partitioning and access paths for the specific DBMS (A). So the order is D, B, C, A, option 3. Each step is more detailed and more system-specific than the one before, which is what gives data independence between the levels.
+
+Q 42 | arch | Digital Logic & Number Systems
+Out the following steps in the proper sequence for simplifying a Boolean function using a Karnaugh map (K-map).
+(A) Identify and group the largest possible cluster of 1’s
+(B) Draw the K-map for the given Boolean function
+(C) Write the simplified Boolean expression from the grouped clusters
+(D) Transfer the truth table values to the K-map
+Choose the correct answer from the options given below :
+(1) (B), (D), (A), (C)
+(2) (D), (B), (A), (C)
+(3) (B), (A), (D), (C)
+(4) (A), (B), (C), (D)
+= 1
+~ To simplify a Boolean function with a Karnaugh map: first draw the K-map with the right number of cells, 2ⁿ for n variables, labelled in Gray-code order (B). Then transfer the values from the truth table into the cells (D). Next form groups of adjacent 1s, as large as possible and in sizes that are powers of 2 (1, 2, 4, 8), allowing wrap-around and overlapping groups (A). Finally write one product term for each group, keeping only the variables that stay constant within the group, and OR the terms together (C). So B, D, A, C, option 1. Don't-care cells may be included in a group if that makes it larger. For more than five or six variables, the Quine–McCluskey method is used instead.
+
+Q 43 | arch | Input-Output Organization
+Arrange the given steps required for a Direct Memory Access (DMA) transfer in the correct order.
+(A) Initiate DMA transfer request
+(B) Transfer data directly between peripheral and memory
+(C) Processor grants DMA control over the system bus
+(D) DMA controller completes data transfer and signals completion
+Choose the correct answer from the options given below :
+(1) (C), (A), (B), (D)
+(2) (A), (C), (B), (D)
+(3) (A), (B), (C), (D)
+(4) (C), (B), (A), (D)
+= 2
+~ In a DMA transfer, the device (through the DMA controller) first sends a DMA request to the processor (A). The processor finishes its current bus cycle, sends back a DMA acknowledge (bus grant) and gives control of the address and data buses to the DMA controller (C). The DMA controller then transfers the data directly between the peripheral and memory, without the CPU handling each word (B). When the whole block has been transferred, the controller releases the buses and signals completion, usually with an interrupt to the CPU (D). So A, C, B, D, option 2. The CPU's only work is to set up the transfer (starting address, word count, direction) before the request and to handle the completion interrupt.
+
+Q 44 | pl | C & C++
+Arrange the following steps of file handling in C in the correct order :
+(A) Close the file
+(B) Read from or write to the file
+(C) Open the file
+(D) Check for error
+Choose the correct answer from the options given below :
+(1) (A), (C), (D), (B)
+(2) (D), (B), (C), (A)
+(3) (C), (D), (B), (A)
+(4) (B), (D), (A), (C)
+= 3
+~ File handling in C follows a fixed order. First open the file with fopen(), giving the name and mode, such as "r" or "w" (C). Then check for an error: fopen returns NULL if the file could not be opened, and the program must check this before using the file pointer (D). Then read from or write to the file with functions such as fscanf, fprintf, fgets, fputs, fread or fwrite (B). Finally close the file with fclose(), which flushes the buffers and releases the file (A). So C, D, B, A, option 3. Forgetting to close a written file can lose data still sitting in the buffer, and using a NULL file pointer usually crashes the program.
+
+Q 46 | se | Process Models
+Arrange the following phases of the Agile process in the correct sequence :
+(A) Design
+(B) Release
+(C) Testing
+(D) Development
+(E) Planning
+Choose the correct answer from the options given below :
+(1) (A), (B), (D), (E), (C)
+(2) (A), (D), (E), (B), (C)
+(3) (E), (A), (D), (C), (B)
+(4) (E), (D), (A), (C), (B)
+= 3
+~ A typical Agile iteration follows the order: planning (E) – decide the features (user stories) for the iteration; design (A) – a simple design for those features; development (D) – write the code; testing (C) – test the new increment, often with automated tests written alongside the code; release (B) – deliver the working increment to the customer and collect feedback for the next iteration. So E, A, D, C, B, option 3. The key Agile ideas from the Agile Manifesto are short iterations, working software over documentation, customer collaboration and responding to change. Because each iteration repeats these steps, feedback from one release goes into the planning of the next.
+
+Q 47 | se | Process Models
+Arrange the following steps of Feature Drive Development (FDD) process in the correct sequence :
+(A) Develop an overall model
+(B) Build by feature
+(C) Plan by feature
+(D) Design by feature
+(E) Build a feature list
+Choose the correct answer from the options given below :
+(1) (A), (C), (B), (E), (D)
+(2) (A), (E), (C), (D), (B)
+(3) (B), (A), (D), (E), (C)
+(4) (A), (B), (C), (E), (D)
+= 2
+~ Feature Driven Development (FDD), created by Jeff De Luca and Peter Coad, has five processes in this order: develop an overall model of the domain (A), build a features list (E), plan by feature (C), design by feature (D) and build by feature (B). So A, E, C, D, B, option 2. The first three are done once at the start of the project; the last two, design by feature and build by feature, are repeated in short iterations (about two weeks) for each group of features. A "feature" in FDD is a small, client-valued function written in the form <action> <result> <object>, for example "calculate the total of a sale". FDD is one of the Agile methods, along with Scrum, XP and DSDM.
+
+Q 48 | ds | Algorithm Design & Complexity
+Arrange the following steps in the correct order to solve the Knapsack problem using Dynamic Programming.
+(A) Define the base case when the capacity is zero (0) or no items are left to consider
+(B) Compute the maximum value that can be obtained using items up to the i-th item and a knapsack capacity of 0
+(C) Identify subproblems and their dependencies based on items weights and values
+(D) Initialize a table to store results of subproblems
+(E) Iterate through each item and each possible Capacity to fill the table
+Choose the correct answer from the options given below :
+(1) (C), (D), (A), (E), (B)
+(2) (D), (C), (A), (E), (B)
+(3) (A), (C), (D), (E), (B)
+(4) (D), (A), (C), (E), (B)
+= 3
+~ NTA's key orders the steps A, C, D, E, B (option 3). First define the base case: with zero capacity or no items left, the best value is 0 (A). Then identify the subproblems: the best value using the first i items with capacity w, which depends on the subproblems with i − 1 items (C). Then set up a table K[i][w] to store their results (D). Then fill the table by iterating through each item and each capacity, using K[i][w] = max(K[i−1][w], vᵢ + K[i−1][w − wᵢ]) when the item fits (E). Finally read the answer, the maximum value for all the items and the full capacity, from the last cell (B; the printed "capacity of 0" should read for the full capacity W). The table takes O(nW) time, so 0/1 knapsack is pseudo-polynomial.
+
+Q 49 | ds | Algorithm Design & Complexity
+Arrange the following recurrence relations in increasing order of their time capacity.
+(A) T(n) = T(n/2) + 1
+(B) T(n) = 2T(n/2) + n
+(C) T(n) = 3T(n/3) + n
+(D) T(n) = 2T(n/2) + √n
+(E) T(n) = T(n − 1) + 1
+Choose the correct answer from the options given below :
+(1) (E), (A), (B), (D), (C)
+(2) (A), (E), (D), (B), (C)
+(3) (E), (A), (D), (B), (C)
+(4) (A), (B), (D), (E), (C)
+= 2
+~ Solve each recurrence. (A) T(n) = T(n/2) + 1 is Θ(log n), as in binary search. (E) T(n) = T(n − 1) + 1 is Θ(n). (D) T(n) = 2T(n/2) + √n: n^(log₂ 2) = n grows faster than √n, so by Master theorem case 1, Θ(n). (B) T(n) = 2T(n/2) + n is Θ(n log n), as in merge sort. (C) T(n) = 3T(n/3) + n is also Θ(n log n), since n^(log₃ 3) = n matches f(n) = n. Increasing order: A (log n), then E and D (both n), then B and C (both n log n). Option 2, A, E, D, B, C, is the only option that respects this order, so it is the key's answer. Note that E and D (and likewise B and C) have the same growth rate, so their relative order cannot be strictly decided.
+
+Q 50 | toc | Automata & Languages
+Arrange the following stages of a Turing Machine (TM) operation in the correct order as they occur during computation.
+(A) Writing a symbol on the tape
+(B) Moving the tape head left to right
+(C) Reading a symbol from the tape
+(D) Transitioning to a new state based on the current state and symbol read
+(E) Halting and accepting or rejecting the input
+Choose the correct answer from the options given below :
+(1) (C), (A), (B), (D), (E)
+(2) (C), (B), (A), (D), (E)
+(3) (C), (D), (A), (B), (E)
+(4) (C), (D), (B), (A), (E)
+= 3
+~ A Turing machine works step by step. In each step it reads the symbol under the tape head (C), uses the current state and that symbol to choose a transition and moves to the new state (D), writes a symbol on the current cell (A) and moves the head one cell left or right (B). These steps repeat until the machine enters a halting state, where it accepts or rejects the input (E). So C, D, A, B, E, option 3. In the formal definition all of this is one transition, δ(q, a) = (p, b, L or R): from state q reading a, go to state p, write b and move left or right. A Turing machine may also never halt, which is why some languages are only recursively enumerable.
+
+Q 51 | toc | Compilers
+Arrange the following stages of parsing in the correct order as they typically occur in the compilation process.
+(A) Lexical Analysis
+(B) Sematic Analysis
+(C) Syntax Analysis
+(D) Intermediate Code Generation
+(E) Code Optimization
+Choose the correct answer from the options given below :
+(1) (A), (B), (C), (D), (E)
+(2) (A), (C), (B), (D), (E)
+(3) (A), (D), (B), (C), (E)
+(4) (A), (C), (D), (B), (E)
+= 2
+~ The phases of a compiler run in this order: lexical analysis (A) breaks the source into tokens; syntax analysis, or parsing (C), checks the token sequence against the grammar and builds a parse tree or syntax tree; semantic analysis (B) checks meaning, such as type checking and declarations, and annotates the tree; intermediate code generation (D) produces code like three-address code; and code optimisation (E) improves that intermediate code. Final code generation then produces the target machine code. So A, C, B, D, E, option 2. The symbol table and the error handler work alongside all phases. The front end (analysis) covers lexical, syntax and semantic analysis; the back end (synthesis) covers optimisation and code generation.
+
+Q 52 | toc | Automata & Languages
+Arrange the following Language Classes in ascending order according to their expressive power, as defined by Chomsky hierarchy :
+(A) Context-free languages
+(B) Context-sensitive languages
+(C) Regular languages
+(D) Unrestricted Grammars
+Choose the correct answer from the options given below :
+(1) (C), (A), (B), (D)
+(2) (C), (A), (D), (B)
+(3) (A), (C), (B), (D)
+(4) (A), (D), (B), (C)
+= 1
+~ The Chomsky hierarchy, from least to most expressive: regular languages (type 3, finite automata) ⊂ context-free languages (type 2, pushdown automata) ⊂ context-sensitive languages (type 1, linear bounded automata) ⊂ languages of unrestricted grammars, the recursively enumerable languages (type 0, Turing machines). So the ascending order is C, A, B, D, option 1. Each class strictly contains the one before: {aⁿbⁿ} is context-free but not regular, {aⁿbⁿcⁿ} is context-sensitive but not context-free, and there are recursively enumerable languages that are not context-sensitive. A related fact: recursive (decidable) languages lie between the context-sensitive and the recursively enumerable classes. So every context-sensitive language is decidable.
+
+Q 53 | net | Network Models & Protocols
+Arrange the following steps in a proper sequence for the typical process of a DNS query :
+(A) Query authoritative DNS Server
+(B) Query local DNS Server
+(C) Local DNS Server Check Cache
+(D) Query root DNS Server
+(E) Query TLD DNS Server
+Choose the correct answer from the options given below :
+(1) (A), (C), (E), (B), (D)
+(2) (E), (A), (C), (B), (D)
+(3) (A), (B), (C), (D), (E)
+(4) (B), (C), (D), (E), (A)
+= 4
+~ A typical DNS lookup: the client sends its query to the local DNS server (resolver) (B). The local server first checks its cache (C); if the answer is there, it replies at once. If not, it queries a root DNS server (D), which refers it to the right top-level-domain server, for example the .com or .in server. The local server then queries the TLD DNS server (E), which refers it to the domain's authoritative server. Finally it queries the authoritative DNS server (A), which returns the IP address. The local server caches the answer and passes it to the client. So B, C, D, E, A, option 4. The client's query to the resolver is recursive, while the resolver's queries to the root, TLD and authoritative servers are iterative.
+
+Q 54 | ai | Machine Learning & Neural Networks
+Arrange the following steps in a proper sequence for the process of training a neural network.
+(A) Weight initialization
+(B) Feed forward
+(C) Back Propagation
+(D) Loss Calculation
+(E) Weight Update
+Choose the correct answer from the options given below :
+(1) (A), (B), (D), (C), (E)
+(2) (D), (B), (A), (C), (E)
+(3) (A), (C), (D), (B), (E)
+(4) (E), (C), (B), (D), (A)
+= 1
+~ Training a neural network follows this cycle. First initialise the weights, usually with small random values (A). Then do a forward pass (feed forward): inputs pass through the layers to produce an output (B). Calculate the loss, the error between the output and the target, for example mean squared error or cross-entropy (D). Back-propagate the error: use the chain rule to compute the gradient of the loss with respect to every weight, from the output layer backwards (C). Update the weights in the direction that reduces the loss, w = w − η × gradient (E). So A, B, D, C, E, option 1. Steps B to E repeat for many batches and epochs until the loss stops falling. Back propagation computes the gradients; the update rule (gradient descent) uses them.
+
+Q 55 | ai | Machine Learning & Neural Networks
+Arrange the following steps in proper sequence involved in a Genetic Algorithm :
+(A) Selection
+(B) Initialization
+(C) Crossover
+(D) Mutation
+(E) Evaluation
+Choose the correct answer from the options given below :
+(1) (A), (B), (C), (D), (E)
+(2) (E), (A), (B), (D), (C)
+(3) (B), (E), (A), (C), (D)
+(4) (A), (C), (B), (D), (E)
+= 3
+~ A genetic algorithm starts by creating an initial population of candidate solutions, usually at random (B). Each individual is then evaluated with the fitness function (E). Based on fitness, parents are selected, for example by roulette wheel or tournament (A). Crossover combines pairs of parents to produce offspring (C), and mutation makes small random changes to the offspring (D). The new generation is evaluated again, and the cycle repeats until a stopping condition is met. So B, E, A, C, D, option 3. Initialisation happens only once; evaluation, selection, crossover and mutation repeat every generation. Elitism (copying the best individuals unchanged into the next generation) is often added so the best solution is never lost.
+
+Q 56 | toc | Automata & Languages
+Which of the following are context free language ?
+(A) {wⁱ xʲ yᵏ zˡ | i + k = j + l, where i, j, k, l ≥ 0}
+(B) {wⁱ xʲ yᵏ zˡ | i = j and k = l, where i, j, k, l ≥ 0}
+(C) {wⁱ xʲ yᵏ zˡ | i = j = k and k ≠ l, where i, j, k, l ≥ 0}
+(D) {wⁱ xʲ yᵏ zˡ | i = j = k + l, where i, j, k, l ≥ 0}
+(E) {wⁱ xʲ yᵏ zˡ | i = j = l and k ≠ l, where i, j, k, l ≥ 0}
+Choose the correct answer from the options given below :
+(1) (A), (B) Only
+(2) (B), (C) Only
+(3) (C), (D) Only
+(4) (D), (E) Only
+= 1
+~ A pushdown automaton has one stack, so it can check one nested or counted match but not two independent equalities that overlap. (A) i + k = j + l: push for w's and y's and pop for x's and z's; this can be done with one stack (count up for w, down for x, up for y, down for z), so it is context-free. (B) i = j and k = l: match w with x, then separately y with z, one after the other; context-free. (C) i = j = k needs three equal counts, so it is not context-free. (D) i = j = k + l needs i = j and also i = k + l, two overlapping equalities on the same count, so it is not context-free. (E) i = j = l likewise needs three equal counts, not context-free. So only (A) and (B), option 1.
+
+Q 57 | dsm | Combinatorics & Probability
+A coin is tossed successively three times. Find the Probability (P), Event (E), Sample space (S) of getting exactly one head or two heads, where n is number of occurrence.
+(A) n(S) = 8 and n(E) = 4
+(B) n(E) = 6 and n(S) = 8
+(C) P(E) = 3/4
+(D) P(E) = 1/2
+Choose the correct answer from the options given below :
+(1) (A), (B), (C) and (D)
+(2) (B) and (C) Only
+(3) (A) and (D) Only
+(4) (C) and (D) Only
+= 2
+~ Tossing a coin three times gives 2³ = 8 equally likely outcomes, so n(S) = 8. Exactly one head: HTT, THT, TTH (3 outcomes). Exactly two heads: HHT, HTH, THH (3 outcomes). The event "exactly one or exactly two heads" therefore has n(E) = 6 outcomes, so statement (B) is true and (A) is false. P(E) = 6/8 = 3/4, so (C) is true and (D) is false. The answer is (B) and (C) only, option 2. A quicker way is by complement: the only outcomes not in E are HHH and TTT, so P(E) = 1 − 2/8 = 3/4. Counting the outcomes of n tosses with k heads uses ⁿCₖ: here ³C₁ + ³C₂ = 3 + 3 = 6.
+
+Q 58 | arch | Digital Logic & Number Systems
+Consider the given number (45)_y where y is the base of the number. Some of the possible values of y are given below.
+(A) 5
+(B) 6
+(C) 7
+(D) 8
+Choose the correct answer from the options given below :
+(1) (A), (B) and (C) Only
+(2) (B), (C) and (D) Only
+(3) (A), (C) and (D) Only
+(4) (A), (B), (C) and (D)
+= 2
+~ In base y, the digits allowed are 0 to y − 1. The number (45)ᵧ uses the digit 5, so y − 1 must be at least 5, which means y ≥ 6. Base 5 (A) is impossible because base 5 has only the digits 0 to 4. Bases 6, 7 and 8 (B, C, D) are all possible: (45)₆ = 4 × 6 + 5 = 29, (45)₇ = 4 × 7 + 5 = 33 and (45)₈ = 4 × 8 + 5 = 37 in decimal. So (B), (C) and (D) only, option 2. Rule to remember: the base must be greater than the largest digit in the number. The same rule settles questions such as "find the smallest possible base of (1234)ₓ", whose answer is 5.
+
+Q 59 | arch | CPU & Memory
+Consider the following statement regarding special purpose registers.
+(A) Program Counter (PC) keeps the track of next instruction executed
+(B) Instruction register holds the address of first instruction to be executed
+(C) Accumulator holds the output of ALU
+(D) Program Counter (PC) keeps the track of only first instruction of the program
+Choose the correct answer from the options given below :
+(1) (A) and (C) Only
+(2) (A) and (D) Only
+(3) (B) and (D) Only
+(4) (A), (B) and (C) Only
+= 1
+~ (A) is true: the program counter holds the address of the next instruction to be fetched and executed, and it is updated after every fetch or by jumps and branches. (C) is true: the accumulator is the register that receives the result (output) of the ALU in an accumulator-based CPU. (B) is false: the instruction register holds the current instruction being decoded and executed, not the address of the first instruction. (D) is false: the PC tracks every next instruction throughout the program, not only the first one. So (A) and (C) only, option 1. Other special-purpose registers in Mano's basic computer: the address register (AR) holds memory addresses, the data register (DR) holds an operand, and the temporary register (TR) holds intermediate data.
+
+Q 60 | os | Processes & Scheduling
+Which of the following statements are TRUE about Process Control Block (PCB) ?
+(A) The PCB contains information about the process state, such as whether it is running, waiting or terminated
+(B) The PCB includes the program code and data segments of the process
+(C) The PCB stores the process’s memory management information, such as page tables and segment tables
+(D) The PCB is used to track process scheduling information and CPU registers for process execution
+Choose the correct answer from the options given below :
+(1) (A), (B) and (C) Only
+(2) (B), (C) and (D) Only
+(3) (A), (C) and (D) Only
+(4) (A) and (B) Only
+= 3
+~ The Process Control Block (PCB) is the operating system's record of a process. It holds the process state (new, ready, running, waiting, terminated), so (A) is true. It holds memory-management information such as base and limit registers, page tables or segment tables, so (C) is true. It holds CPU-scheduling information (priority, pointers to scheduling queues) and the saved CPU registers and program counter used during a context switch, so (D) is true. (B) is false: the PCB does not contain the program code and data themselves; those are in the process's address space in memory, and the PCB only points to them. So (A), (C) and (D) only, option 3. The PCB also stores accounting information and I/O status, such as the list of open files.
+
+Q 61 | os | System Software
+Which of the following statements are TRUE about Privileged Instructions ?
+(A) It can only be executed by the Operating System kernel and not by user applications.
+(B) It is designed to perform operations that can directly affect the hardware or system state such as I/O operations or changing memory management setting.
+(C) User applications can execute privileged instructions if they have to correct permissions, set by the Operating System.
+(D) It usually executed in user mode to ensure the safety and security of the system.
+Choose the correct answer from the options given below :
+(1) (A) and (B) Only
+(2) (A), (B) and (C) Only
+(3) (B) and (C) Only
+(4) (B), (C) and (D) Only
+= 1
+~ Privileged instructions are instructions that can cause harm if misused, such as I/O instructions, changing memory-management registers, setting the timer, disabling interrupts or halting the CPU. They can be executed only in kernel (supervisor) mode by the operating system, not by user programs, so (A) is true. They are designed to directly affect the hardware or the system state, so (B) is true. (C) is false: a user application can never execute privileged instructions directly, whatever permissions it has; it must ask the OS through a system call. (D) is false: they run only in kernel mode; if one is tried in user mode, the hardware raises a trap to the OS. So (A) and (B) only, option 1.
+
+Q 62 | os | Processes & Scheduling
+Which of the following statements are TRUE about mutual exclusion in concurrent programming ?
+(A) Mutual exclusion ensures that only one process can be in a critical section at any given time.
+(B) Mutual exclusion are designed to prevent conflicts and ensure that only one process can access shared resources at a time.
+(C) Mutual exclusion can use various algorithms to ensure that processes do not enter the critical section simultaneously.
+(D) Mutual exclusion allows multiple processes to access the critical section simultaneously to improve performance.
+Choose the correct answer from the options given below :
+(1) (A), (B), (C) Only
+(2) (B), (C), (D) Only
+(3) (B), (D), (A) Only
+(4) (A), (C), (D) Only
+= 1
+~ Mutual exclusion is the requirement that at most one process can be in its critical section at any time, so (A) is true. Its purpose is to prevent conflicts (race conditions) when processes share resources such as variables, files or devices, so (B) is true. It can be achieved by many methods: software algorithms (Peterson's, Dekker's, the bakery algorithm), hardware instructions (test-and-set, compare-and-swap), semaphores, mutex locks and monitors, so (C) is true. (D) is false: allowing several processes into the critical section at once is exactly what mutual exclusion forbids; it would cause race conditions. So (A), (B) and (C) only, option 1. A correct critical-section solution also needs progress and bounded waiting.
+
+Q 64 | net | Network Models & Protocols
+(A) In IPv4 addressing, a block of address can be define as x.y.z.t/n in which x.y.z.t define one of the address and /n define the mask
+(B) The first address in the block can be found by setting the rightmost 32-n bits to 0s
+(C) Address of class C is used for multicast communication
+(D) There are five classes in IPv4 address
+(E) Supernetting combine several networks into one large network
+Choose the correct answer from the options given below :
+(1) (A), (B) and (C) Only
+(2) (A), (B), (D) and (E) Only
+(3) (A), (C), (D) and (E) Only
+(4) (C), (D) and (E) Only
+= 2
+~ (A) is true: in classless (CIDR) addressing, a block is written x.y.z.t/n, where x.y.z.t is one address of the block and n is the number of bits in the mask (prefix length). (B) is true: the first address of the block is found by setting the rightmost 32 − n bits to 0 (and the last address by setting them to 1). (D) is true: classful IPv4 addressing has five classes, A, B, C, D and E. (E) is true: supernetting combines several smaller networks (for example, contiguous class C blocks) into one larger block, the opposite of subnetting. (C) is false: multicast uses class D addresses (224.0.0.0 to 239.255.255.255), while class C is for small unicast networks. So (A), (B), (D) and (E) only, option 2.
+
+Q 65 | net | Network Models & Protocols
+Host A (on TCP/IPv4 Networks) send an IP Datagram D to host B (also on TCP/IPv4 network). Assume that no error occured during transmission of D, when D reaches B. Which of following header field may differ from that of original datagram D ?
+(A) TTL
+(B) Checksum
+(C) Fragment offset
+(D) Source IP
+(E) Destination IP
+Choose the correct answer from the options given below :
+(1) (A) and (B) Only
+(2) (A), (B) and (C) Only
+(3) (A), (B), (C) and (D) Only
+(4) (A), (B), (C) and (E) Only
+= 2
+~ As a datagram passes through routers, some header fields change. TTL (time to live) is decreased by at least 1 at every router, so it may differ (A). Because the header changes, the header checksum is recalculated at each router, so it may differ (B). If the datagram has to be fragmented on a network with a smaller MTU, the fragments carry different fragment-offset values (and flags and total length), so the fragment offset may differ (C). The source IP and destination IP addresses stay the same from end to end on an ordinary path (ignoring NAT), so (D) and (E) do not differ. Hence (A), (B) and (C) only, option 2. This is a GATE 2014 question. With IP options such as record route, the option field changes too.
+
+Q 66 | toc | Automata & Languages
+Which of the following properties correctly describe a Regular Grammar ?
+(A) All production rules are of the form A→xB or A→x, where A and B are non terminal symbols and x is a terminal symbol.
+(B) Regular grammars are more powerful than context-free grammars and can express any type of language.
+(C) There is a direct correspondence between regular grammar and finite automata.
+(D) Regular grammars can generate languages that are not recognised by any type of automata.
+Choose the correct answer from the options given below :
+(1) (A) and (B) Only
+(2) (B) and (C) Only
+(3) (C) and (D) Only
+(4) (A) and (C) Only
+= 4
+~ (A) is true: a regular (right-linear) grammar has rules of the form A → xB or A → x, where A and B are non-terminals and x is a terminal (A → ε is also allowed in many definitions). (C) is true: there is a direct correspondence between regular grammars and finite automata; each non-terminal becomes a state and each rule A → xB becomes a transition from A to B on x, so both describe exactly the regular languages. (B) is false: regular grammars are less powerful than context-free grammars; for example they cannot generate {aⁿbⁿ}. (D) is false: every language generated by a regular grammar is recognised by a finite automaton. So (A) and (C) only, option 4. Left-linear grammars (A → Bx | x) also generate exactly the regular languages.
+
+Q 67 | toc | Compilers
+Which of the following tasks could be attained using syntax trees in compiler design ?
+(A) Type Checking
+(B) Code Generation
+(C) Code Optimization
+(D) Error Handling
+Choose the correct answer from the options given below :
+(1) (A), (B), (C) Only
+(2) (B), (C), (D) Only
+(3) (A), (C), (D) Only
+(4) (A), (B), (D) Only
+= 1
+~ A syntax tree (abstract syntax tree) is the main data structure used by the later phases of a compiler. Type checking (A) walks the syntax tree to find the types of expressions and check that operators and operands fit. Code generation (B), whether of intermediate or target code, traverses the tree in postorder to produce instructions. Code optimisation (C) can work on the tree, for example by folding constants or finding common subexpressions when the tree is turned into a DAG. Error handling (D) is not a task attained using the syntax tree: most errors are detected by the lexer and parser while the tree is being built, and the error handler works with every phase. So (A), (B) and (C) only, option 1, matching NTA's key.
+
+Q 69 | se | Process Models
+Which of the following are typical activities in the software process lifecycle ?
+(A) Requirement Analysis
+(B) System Design
+(C) Code Refactoring
+(D) Deployment
+(E) Substructure
+Choose the correct answer from the options given below :
+(1) (A), (B), (C) Only
+(2) (B), (C), (D) Only
+(3) (A), (B), (D) Only
+(4) (A), (D), (E) Only
+= 3
+~ Software process life-cycle activities, such as those of the SDLC, include requirement analysis (A), system design (B), implementation (coding), testing, deployment (D) and maintenance. So (A), (B) and (D) are typical activities, option 3. "Substructure" (E) is not a life-cycle activity. Code refactoring (C), improving the internal structure of code without changing its behaviour, is a good practice used during coding and maintenance (especially in Agile and XP), but it is not one of the standard life-cycle phases, which is why the key leaves it out. Pressman's generic process framework has five framework activities: communication, planning, modelling, construction (coding and testing) and deployment.
+
+Q 70 | se | Process Models
+Which of the following are Agile Process Models ?
+(A) Extreme Programming (XP)
+(B) Waterfall
+(C) Scrum
+(D) Spiral
+(E) Incremental
+Choose the correct answer from the options given below :
+(1) (A) and (C) Only
+(2) (B) and (C) Only
+(3) (A) and (D) Only
+(4) (B) and (E) Only
+= 1
+~ Agile process models deliver software in short iterations with close customer collaboration. Extreme Programming (XP) (A), with pair programming, test-driven development and continuous integration, and Scrum (C), with sprints, a product backlog and daily stand-ups, are both Agile models. So (A) and (C) only, option 1. Waterfall (B) is a linear, plan-driven model in which each phase is finished before the next begins. Spiral (D), proposed by Boehm, is a risk-driven evolutionary model. Incremental (E) delivers the system in increments, but it is a traditional plan-driven model rather than an Agile method. Other Agile methods: Feature Driven Development, Crystal, DSDM, Kanban and Lean software development.
+
+Q 71 | pl | C & C++
+Which of the following statements about pointers in C are TRUE.
+(A) Pointers can be used to access array elements
+(B) Pointers can store the address of another pointer
+(C) Pointers are automatically deferenced in expression
+(D) Pointers cannot be used to access structure members
+Choose the correct answer from the options given below :
+(1) (A) and (C) Only
+(2) (A) and (B) Only
+(3) (B) and (C) Only
+(4) (C) and (D) Only
+= 2
+~ (A) is true: array elements can be accessed through pointers, since a[i] is the same as *(a + i). (B) is true: a pointer can store the address of another pointer; this is a pointer to a pointer, declared as int **pp. (C) is false: pointers are never dereferenced automatically in C; you must use * or ->. (D) is false: pointers are commonly used to access structure members with the arrow operator, p->member, which means (*p).member. So (A) and (B) only, option 2. ("Deferenced" in the question is a typing slip for dereferenced.) In C++, references behave like automatically dereferenced pointers, which may be the source of statement (C), but C has no references.
+
+Q 72 | pl | Object-Oriented Programming & Java
+Which of the following are TRUE about constructors in C++ ?
+(A) A constructor can be overloaded.
+(B) A constructor does not have a return type.
+(C) A constructor must be declared as a friend function.
+(D) A constructor is called when an object is destroyed.
+Choose the correct answer from the options given below :
+(1) (B), (C), (D) Only
+(2) (B), (C) Only
+(3) (A), (B), (C) Only
+(4) (A), (B) Only
+= 4
+~ (A) is true: constructors can be overloaded, so a class may have several constructors with different parameter lists (a default constructor, a parameterised constructor, a copy constructor). (B) is true: a constructor has no return type, not even void, and it has the same name as the class. (C) is false: a constructor is a member function of its own class; it does not have to be a friend function (and a friend is not a member at all). (D) is false: the constructor runs when an object is created; when an object is destroyed, the destructor (~ClassName) is called. So (A) and (B) only, option 4. Also remember: constructors cannot be virtual in C++, while destructors can and often should be.
+
+Q 73 | arch | Digital Logic & Number Systems
+Consider the following statements regarding combinational and sequential circuits.
+(A) Output of combinational circuits depends on the only current input.
+(B) Output of combinational circuit depends on the both current input and previous output.
+(C) Output of sequential circuit depends on the current input.
+(D) Output of sequential circuit depends on both current input and previous output.
+Choose the correct answer from the options given below :
+(1) (A) and (C) Only
+(2) (A) and (D) Only
+(3) (B) and (D) Only
+(4) (B) and (C) Only
+= 2
+~ In a combinational circuit (adders, multiplexers, decoders), the output depends only on the current inputs, so (A) is true and (B) is false. A combinational circuit has no memory. In a sequential circuit (flip-flops, registers, counters), the output depends on the current inputs and also on the stored state, that is, on past inputs or previous outputs fed back through memory elements, so (D) is true. (C) says the output of a sequential circuit depends on the current input, leaving out the past state, which misses the defining feature, so it is not chosen. Hence (A) and (D) only, option 2. Sequential circuits are synchronous (clocked) or asynchronous, and they are modelled as Mealy or Moore finite-state machines.
+
+Q 74 | dsm | Logic & Sets
+Consider the following relations on {1, 2, 3, 4}. Which of the following relations are reflexive ?
+(A) R₁ = {(1, 1), (1, 2), (2, 1), (2, 2), (3, 4), (4, 1), (4, 4)}
+(B) R₂ = {(1, 1), (1, 2), (2, 1)}
+(C) R₃ = {(1, 1), (1, 2), (1, 4), (2, 1), (2, 2), (3, 3), (4, 1), (4, 4)}
+(D) R₄ = {(2, 1), (3, 1), (3, 2), (4, 1), (4, 2), (4, 3)}
+(E) R₅ = {(1, 1), (1, 2), (1, 3), (1, 4), (2, 2), (2, 3), (2, 4), (3, 3), (3, 4), (4, 4)}
+Choose the correct answer from the options given below :
+(1) (A), (B) and (C) Only
+(2) (A), (D) and (E) Only
+(3) (D) and (E) Only
+(4) (C) and (E) Only
+= 4
+~ A relation on {1, 2, 3, 4} is reflexive only if it contains all four pairs (1, 1), (2, 2), (3, 3) and (4, 4). R₁ lacks (3, 3), so it is not reflexive. R₂ lacks (3, 3) and (4, 4). R₃ contains (1, 1), (2, 2), (3, 3) and (4, 4), so it is reflexive. R₄ contains none of the diagonal pairs, so it is irreflexive. R₅ contains (1, 1), (2, 2), (3, 3) and (4, 4), so it is reflexive (it is also antisymmetric and transitive, so R₅ is a partial order, "less than or equal to"). So only (C) and (E), option 4. This is Rosen's standard example. A useful check: R₃ is also symmetric, and R₄ is the "greater than" relation, which is irreflexive and transitive.
+
+Q 75 | dsm | Logic & Sets
+Consider the following if p and q are two statements.
+(A) ~(p∧q) ≡ ~p∨~q
+(B) ~(p∨q) ≡ ~p∧~q
+(C) p∧~p ≡ T
+(D) ~(p⇒q) ≡ p∧~q
+(E) p∨q ≡ ~p∨~q
+Choose the correct answer from the options given below :
+(1) (A), (B) and (D) Only
+(2) (A), (C) and (D) Only
+(3) (C), (D) and (E) Only
+(4) (A), (B) and (C) Only
+= 1
+~ (A) ~(p ∧ q) ≡ ~p ∨ ~q is De Morgan's first law; true. (B) ~(p ∨ q) ≡ ~p ∧ ~q is De Morgan's second law; true. (D) ~(p ⇒ q) ≡ p ∧ ~q is true: p ⇒ q is false only when p is true and q is false, so its negation is p ∧ ~q. (C) is false: p ∧ ~p is a contradiction, always false (F), not a tautology T; it is p ∨ ~p that is always true. (E) is false: p ∨ q is not equivalent to ~p ∨ ~q (take p and q both true: the left side is T, the right side is F). So (A), (B) and (D) only, option 1. The identity p ⇒ q ≡ ~p ∨ q is the key to most implication questions.
+
+Q 76 | dsm | Combinatorics & Probability
+Match List - I with List - II.
+List - I (Queries) | List - II (Probability)
+(A) A bag contains 6 white and 4 red balls. Two balls are drawn at random. What is the chance, they will be the same colour ? | (I) 3/68
+(B) In a pack of 52 cards, one card is drawn at random, what is the probability that it is either a king or a queen ? | (II) 14/68
+(C) A bag contains 6 red, 4 white and 8 blue balls. If three balls are drawn at random, find the probability of 1 red and 2 white balls ? | (III) 2/13
+(D) A bag contains 6 red, 4 white and 8 blue balls. If three balls are drawn at random. Find the probability of 2 blue and 1 red balls ? | (IV) 7/15
+Choose the correct answer from the options given below :
+(1) (A)-(III), (B)-(IV), (C)-(I), (D)-(II)
+(2) (A)-(III), (B)-(IV), (C)-(II), (D)-(I)
+(3) (A)-(IV), (B)-(III), (C)-(II), (D)-(I)
+(4) (A)-(IV), (B)-(III), (C)-(I), (D)-(II)
+= 4
+~ (A) Same colour from 6 white and 4 red (10 balls), two drawn: [⁶C₂ + ⁴C₂] ÷ ¹⁰C₂ = (15 + 6) ÷ 45 = 21/45 = 7/15, so A–IV. (B) King or queen from 52 cards: (4 + 4) ÷ 52 = 8/52 = 2/13, so B–III. For (C) and (D), the bag has 6 red, 4 white and 8 blue, 18 balls, and three are drawn: ¹⁸C₃ = 816 ways. (C) 1 red and 2 white: 6 × ⁴C₂ = 6 × 6 = 36, so 36/816 = 3/68, C–I. (D) 2 blue and 1 red: ⁸C₂ × 6 = 28 × 6 = 168, so 168/816 = 14/68, D–II. That gives A-IV, B-III, C-I, D-II, option 4. Tip: write the total ⁿCᵣ once and reuse it.
+
+Q 77 | dsm | Graph Theory
+A graph G with number of vertices greater and equal than three i.e. (n ≥ 3) is a Hamiltonian graph, if the degree of each vertex is greater and equal to . . . .
+(1) Equal to number of vertices
+(2) Double of number of vertices
+(3) Half of number of vertices
+(4) Four times of number of vertices
+= 3
+~ This is Dirac's theorem: a simple graph with n ≥ 3 vertices is Hamiltonian (it has a cycle that visits every vertex exactly once) if every vertex has degree at least n/2, that is, at least half the number of vertices. So option 3. Ore's theorem is a stronger version: if deg(u) + deg(v) ≥ n for every pair of non-adjacent vertices u and v, the graph is Hamiltonian. Both give sufficient conditions, not necessary ones: a simple cycle Cₙ is Hamiltonian although every vertex has degree only 2. Option 1 is impossible in a simple graph, because a vertex can have at most n − 1 neighbours. For Euler circuits, by contrast, the condition is that every vertex has even degree.
+
+Q 78 | ds | Algorithm Design & Complexity
+Match List - I with List - II.
+List - I (Recurrence Relations) | List - II (Complexity)
+(A) T(n) = 2T(n/2) + n | (I) T(n) = θ(n logn) {exact solution}
+(B) T(n) = T(n/2) + 1 | (II) O(n²)
+(C) T(n) = 2T(n/2) + 1 | (III) T(n) = θ(n) {exact solution}
+(D) T(n) = T(n − 1) + 1 | (IV) O(n)
+Choose the correct answer from the options given below :
+(1) (A)-(I), (B)-(IV), (C)-(III), (D)-(II)
+(2) (A)-(IV), (B)-(II), (C)-(I), (D)-(III)
+(3) (A)-(I), (B)-(III), (C)-(IV), (D)-(II)
+(4) (A)-(III), (B)-(I), (C)-(IV), (D)-(II)
+= 3
+~ NTA's final key gives option 3 (A-I, B-III, C-IV, D-II). The exact solutions are: (A) T(n) = 2T(n/2) + n = Θ(n log n), clearly A–I. (B) T(n) = T(n/2) + 1 = Θ(log n). (C) T(n) = 2T(n/2) + 1 = Θ(n). (D) T(n) = T(n − 1) + 1 = Θ(n). By these results, (C) has the exact solution θ(n) (III), (B) is bounded by O(n) (IV) and (D) by O(n²) (II), which is option 1, the answer some coaching sources give. The key instead matches (B) with θ(n) and (C) with O(n). (Official key; some sources differ.) What matters in the exam is solving each recurrence correctly: halving with constant work gives log n, two halves with constant work give n, and subtracting 1 with constant work gives n.
+
+Q 79 | net | Network Models & Protocols
+Match List - I with List - II.
+List - I (IP Address) | List - II (Class)
+(A) 10.20.30.40 | (I) Class E
+(B) 210.20.30.3 | (II) Class B
+(C) 180.30.100.10 | (III) Class A
+(D) 252.5.15.11 | (IV) Class C
+Choose the correct answer from the options given below :
+(1) (A)-(II), (B)-(III), (C)-(I), (D)-(IV)
+(2) (A)-(I), (B)-(IV), (C)-(II), (D)-(III)
+(3) (A)-(I), (B)-(II), (C)-(IV), (D)-(III)
+(4) (A)-(III), (B)-(IV), (C)-(II), (D)-(I)
+= 4
+~ Find the class from the first octet. Class A: 0–127, so 10.20.30.40 is class A, A–III. Class B: 128–191, so 180.30.100.10 is class B, C–II. Class C: 192–223, so 210.20.30.3 is class C, B–IV. Class D (multicast): 224–239. Class E (reserved, experimental): 240–255, so 252.5.15.11 is class E, D–I. That gives A-III, B-IV, C-II, D-I, option 4. In binary the classes start with 0 (A), 10 (B), 110 (C), 1110 (D) and 1111 (E). Note that 10.0.0.0/8 is also a private address range, along with 172.16.0.0/12 and 192.168.0.0/16. The default masks are /8 for class A, /16 for B and /24 for C.
+
+Q 80 | arch | Digital Logic & Number Systems
+Match List - I with List - II.
+List - I (Counter) | List - II (uses/working)
+(A) N-bit Ring Counter | (I) Uses universal clock
+(B) Synchronous Counter | (II) Counts exactly N states
+(C) Asynchronous Counter | (III) Counts 0 to 9
+(D) Decimal Counter | (IV) Main clock is applied to first flip-flop only
+Choose the correct answer from the options given below :
+(1) (A)-(II), (B)-(IV), (C)-(I), (D)-(III)
+(2) (A)-(IV), (B)-(II), (C)-(III), (D)-(I)
+(3) (A)-(II), (B)-(I), (C)-(IV), (D)-(III)
+(4) (A)-(IV), (B)-(I), (C)-(II), (D)-(III)
+= 3
+~ An N-bit ring counter is a shift register whose output is fed back to its input, with a single 1 circulating; it counts exactly N states, A–II. In a synchronous counter, all flip-flops receive the same (universal) clock pulse at the same time, B–I. In an asynchronous (ripple) counter, the main clock is applied only to the first flip-flop, and each later flip-flop is clocked by the output of the one before it, C–IV. A decimal (decade, BCD) counter counts from 0 to 9 and then resets, D–III. That gives A-II, B-I, C-IV, D-III, option 3. Ripple counters are simpler but slower, because the propagation delays add up; a Johnson (twisted-ring) counter with N flip-flops has 2N states.
+
+Q 81 | arch | Digital Logic & Number Systems
+Match List - I with List - II.
+List - I (computing systems) | List - II (working/output)
+(A) Half Adder | (I) Has n input and 2ⁿ output
+(B) Decoder | (II) CPU Storage Unit
+(C) Register | (III) Used to store program at runtime
+(D) Main memory | (IV) 2-bit addition circuit
+Choose the correct answer from the options given below :
+(1) (A)-(II), (B)-(III), (C)-(IV), (D)-(I)
+(2) (A)-(IV), (B)-(II), (C)-(III), (D)-(I)
+(3) (A)-(IV), (B)-(I), (C)-(II), (D)-(III)
+(4) (A)-(II), (B)-(IV), (C)-(III), (D)-(I)
+= 3
+~ A half adder adds two bits and produces a sum and a carry, so it is the 2-bit addition circuit, A–IV. A decoder has n inputs and 2ⁿ outputs, exactly one of which is active for each input combination, B–I. A register is a small, fast storage unit inside the CPU, made of flip-flops, C–II. Main memory (RAM) holds the program and its data while the program runs, D–III. That gives A-IV, B-I, C-II, D-III, option 3. A half adder is built from one XOR gate (sum) and one AND gate (carry); a full adder adds three bits, including an incoming carry. An encoder does the reverse of a decoder, with 2ⁿ inputs and n outputs.
+
+Q 82 | ai | Machine Learning & Neural Networks
+Match List - I with List - II.
+List - I | List - II
+(A) The activation function | (I) is called the delta rule.
+(B) The learning method of perceptron | (II) is one of the key components of the perceptron as in the most common neural network architecture.
+(C) Areas of application of artificial neural network include | (III) is always boolean like a switch.
+(D) The output of the perceptron | (IV) system identification and control.
+Choose the correct answer from the options given below :
+(1) (A)-(II), (B)-(IV), (C)-(III), (D)-(I)
+(2) (A)-(IV), (B)-(III), (C)-(II), (D)-(I)
+(3) (A)-(II), (B)-(I), (C)-(IV), (D)-(III)
+(4) (A)-(III), (B)-(IV), (C)-(II), (D)-(I)
+= 3
+~ The activation (transfer) function is one of the key components of the perceptron, as in most neural network architectures: it converts the weighted sum into an output, A–II. The perceptron's learning method, adjusting the weights in proportion to the error (target − output) times the input, is known as the delta rule (or the perceptron learning rule), B–I. Areas of application of artificial neural networks include system identification and control, along with pattern recognition, forecasting and so on, C–IV. The output of a perceptron with a step (threshold) activation is always Boolean, like a switch: 1 or 0, D–III. That gives A-II, B-I, C-IV, D-III, option 3. A single perceptron can learn only linearly separable functions, so it cannot learn XOR.
+
+Q 83 | ai | Search & Knowledge Representation
+Match List - I with List - II.
+List - I | List - II
+(A) Natural language processing | (I) A method of training algorithm by rewarding desired behaviour and/or punishing undesired one.
+(B) Reinforcement learning | (II) System designed to emulate the decision making abilities of a human expert.
+(C) Support vector machine | (III) A branch of AI focused on understanding and generating human language.
+(D) Expert system | (IV) A machine learning technique that finds the hyper plane that best separates different class in a feature space.
+Choose the correct answer from the options given below :
+(1) (A)-(I), (B)-(II), (C)-(IV), (D)-(III)
+(2) (A)-(III), (B)-(II), (C)-(I), (D)-(IV)
+(3) (A)-(III), (B)-(I), (C)-(IV), (D)-(II)
+(4) (A)-(II), (B)-(IV), (C)-(III), (D)-(I)
+= 3
+~ Natural language processing is the branch of AI focused on understanding and generating human language, A–III. Reinforcement learning trains an agent by rewarding desired behaviour and punishing undesired behaviour, so the agent learns a policy that maximises total reward, B–I. A support vector machine is a machine-learning method that finds the hyperplane that best separates the classes, the one with the maximum margin, C–IV. An expert system is designed to emulate the decision-making ability of a human expert, using a knowledge base of rules and an inference engine, D–II. That gives A-III, B-I, C-IV, D-II, option 3. Classic expert systems include MYCIN (medical diagnosis) and DENDRAL (chemistry).
+
+Q 84 | net | Network Models & Protocols
+Match List - I with List - II.
+List - I | List - II
+(A) Representation of bits | (I) Transport layer
+(B) Physical Address | (II) Physical layer
+(C) Logical Address | (III) Network layer
+(D) Segmentation and reassembly | (IV) Data link layer
+Choose the correct answer from the options given below :
+(1) (A)-(I), (B)-(II), (C)-(III), (D)-(IV)
+(2) (A)-(II), (B)-(IV), (C)-(III), (D)-(I)
+(3) (A)-(III), (B)-(II), (C)-(IV), (D)-(I)
+(4) (A)-(I), (B)-(IV), (C)-(III), (D)-(II)
+= 2
+~ Match each item with its OSI layer. The physical layer deals with the representation of bits as signals (voltage levels, light pulses, encoding), A–II. The data link layer uses physical (MAC) addresses for delivery from node to node on the same link, B–IV. The network layer uses logical (IP) addresses for delivery from source host to destination host across networks, C–III. The transport layer does segmentation and reassembly of messages, plus process-to-process delivery using port numbers, D–I. That gives A-II, B-IV, C-III, D-I, option 2. Remember the addresses by layer: physical (MAC) address – data link; logical (IP) address – network; port address – transport; specific addresses such as URLs and email addresses – application.
+
+Q 85 | ds | Graph Algorithms
+Match List - I with List - II.
+List - I | List - II
+(A) Dijkstra’s Algorithms | (I) Find the shortest path between all pairs of vertices in a graph with positive or negative edge weights.
+(B) Floyd-Warshall Algorithms | (II) Finds the shortest path in a weighted graph with non-negative edge weights.
+(C) Bellman-frod Algorithms | (III) Grows a spanning tree by repeatedly adding the smallest edge to a neighboring vertex.
+(D) Prim’s Algorithms | (IV) Finds the shortest paths from a single source in a directed graph with negative edge weights.
+Choose the correct answer from the options given below :
+(1) (A)-(II), (B)-(I), (C)-(III), (D)-(IV)
+(2) (A)-(II), (B)-(I), (C)-(IV), (D)-(III)
+(3) (A)-(I), (B)-(II), (C)-(III), (D)-(IV)
+(4) (A)-(III), (B)-(II), (C)-(IV), (D)-(I)
+= 2
+~ Dijkstra's algorithm finds shortest paths from one source in a weighted graph with non-negative edge weights, A–II. Floyd–Warshall finds the shortest paths between all pairs of vertices and works with positive or negative edge weights, as long as there is no negative cycle, B–I. Bellman–Ford finds single-source shortest paths in a directed graph that may have negative edge weights, and it can also detect negative cycles, C–IV. Prim's algorithm grows a minimum spanning tree by repeatedly adding the smallest edge that connects the tree to a new vertex, D–III. That gives A-II, B-I, C-IV, D-III, option 2. Running times: Dijkstra O((V + E) log V) with a binary heap, Bellman–Ford O(VE), Floyd–Warshall O(V³) and Prim O(E log V).
+
+Q 86 | se | Requirements & Design
+Match List - I with List - II.
+List - I (software design principles) | List - II (Definition)
+(A) Cohesion | (I) Degree to which one module relies on another module.
+(B) Coupling | (II) Dividing a software system into distinct modules.
+(C) Abstration | (III) Degree to which elements of a module belong together.
+(D) Modularity | (IV) Simplifying complex reality by modeling classes appropriate to the problem.
+Choose the correct answer from the options given below :
+(1) (A)-(I), (B)-(III), (C)-(II), (D)-(IV)
+(2) (A)-(II), (B)-(III), (C)-(IV), (D)-(I)
+(3) (A)-(III), (B)-(I), (C)-(IV), (D)-(II)
+(4) (A)-(III), (B)-(IV), (C)-(II), (D)-(I)
+= 3
+~ Cohesion is the degree to which the elements of a module belong together, A–III; high cohesion is good. Coupling is the degree to which one module relies on another, B–I; low coupling is good. Abstraction means simplifying complex reality by modelling only the essential features, for example classes appropriate to the problem, C–IV. Modularity means dividing a software system into distinct modules that can be developed, tested and changed separately, D–II. That gives A-III, B-I, C-IV, D-II, option 3. A good design aims for high cohesion and low coupling, because such modules are easier to understand, reuse and maintain. ("Abstration" in the question is a typing slip for abstraction.)
+
+Q 87 | se | Testing & Quality
+Match List - I with List - II.
+List - I (Testing Type) | List - II (Description)
+(A) Unit testing | (I) Testing individual components of the software.
+(B) Integrating testing | (II) Testing the interaction between integrated components.
+(C) System testing | (III) Testing to verify the system meets business needs.
+(D) Acceptance testing | (IV) Testing the complete system to ensure it meets requirements.
+Choose the correct answer from the options given below :
+(1) (A)-(I), (B)-(II), (C)-(III), (D)-(IV)
+(2) (A)-(I), (B)-(II), (C)-(IV), (D)-(III)
+(3) (A)-(I), (B)-(III), (C)-(II), (D)-(IV)
+(4) (A)-(I), (B)-(IV), (C)-(II), (D)-(III)
+= 2
+~ Unit testing tests individual components (functions, classes, modules) in isolation, A–I. Integration testing tests the interaction between integrated components, especially their interfaces, B–II. System testing tests the complete, integrated system to make sure it meets the specified requirements, functional and non-functional, C–IV. Acceptance testing verifies that the system meets the business needs of the customer, who decides whether to accept it, D–III. That gives A-I, B-II, C-IV, D-III, option 2. The trap is mixing up system and acceptance testing: system testing checks against the specification and is done by the testing team, while acceptance testing checks against the business needs and is done by or for the customer (alpha and beta tests).
+
+Q 88 | os | Memory & Storage
+Match List - I with List - II.
+List - I (operating system concepts) | List - II (characteristics)
+(A) Paging | (I) Evicts least recently used process
+(B) LRU (Least Recently Used) | (II) Extends physical memory
+(C) C-SCAN | (III) Logical to physical mapping
+(D) Virtual Memory | (IV) Circular disk access
+Choose the correct answer from the options given below :
+(1) (A)-(III), (B)-(IV), (C)-(I), (D)-(II)
+(2) (A)-(III), (B)-(I), (C)-(IV), (D)-(II)
+(3) (A)-(I), (B)-(III), (C)-(IV), (D)-(II)
+(4) (A)-(I), (B)-(IV), (C)-(III), (D)-(II)
+= 2
+~ Paging is the scheme that maps logical (virtual) page numbers to physical frame numbers through a page table, so it gives logical-to-physical mapping, A–III. LRU (least recently used) is a replacement policy that evicts the page (the question says process) that has not been used for the longest time, B–I. C-SCAN is a disk-scheduling algorithm in which the head serves requests in one direction and then returns to the start, giving circular disk access, C–IV. Virtual memory extends the apparent physical memory by keeping parts of programs on disk and bringing them in on demand, D–II. That gives A-III, B-I, C-IV, D-II, option 2. LRU is a good approximation of the optimal replacement algorithm and does not suffer from Belady's anomaly, unlike FIFO.
+
+Q 89 | pl | Web Programming
+Match List - I with List - II.
+List - I | List - II
+(A) HTML | (I) Allow for dynamic and interactive web pages.
+(B) DHTML | (II) Defines the structure of web pages.
+(C) XML | (III) Object-oriented programming language for web applications.
+(D) JAVA | (IV) Used for data storage and transport.
+Choose the correct answer from the options given below :
+(1) (A)-(I), (B)-(III), (C)-(II), (D)-(IV)
+(2) (A)-(II), (B)-(III), (C)-(IV), (D)-(I)
+(3) (A)-(II), (B)-(I), (C)-(IV), (D)-(III)
+(4) (A)-(III), (B)-(I), (C)-(IV), (D)-(II)
+= 3
+~ HTML (HyperText Markup Language) defines the structure and content of web pages, A–II. DHTML (Dynamic HTML) combines HTML, CSS, JavaScript and the DOM to make web pages dynamic and interactive without reloading them, B–I. XML (Extensible Markup Language) is used to store and transport data in a self-describing format with user-defined tags, C–IV. Java is an object-oriented programming language used for web applications, through applets in the past and servlets and JSP on the server side, D–III. That gives A-II, B-I, C-IV, D-III, option 3. A common exam point: HTML is about displaying data and has predefined tags, while XML is about carrying data and lets users define their own tags.
+
+Q 90 | os | Processes & Scheduling
+Match List - I with List - II.
+List - I (Algorithms) | List - II (Characteristics)
+(A) First Come First Served (FCFS) | (I) Each process is assigned a priority.
+(B) Shortest Job First (SJF) | (II) Ensures fair allocation of CPU time by assigning time slice.
+(C) Round Robin (RR) | (III) Processes are executed in the order they arrive.
+(D) Priority Scheduling | (IV) Select the process for execution with smallest next Burst time.
+Choose the correct answer from the options given below :
+(1) (A)-(II), (B)-(III), (C)-(IV), (D)-(I)
+(2) (A)-(II), (B)-(IV), (C)-(III), (D)-(I)
+(3) (A)-(III), (B)-(IV), (C)-(II), (D)-(I)
+(4) (A)-(III), (B)-(IV), (C)-(I), (D)-(II)
+= 3
+~ FCFS (first come, first served) executes processes in the order they arrive, A–III. SJF (shortest job first) selects the process with the smallest next CPU burst, B–IV. Round robin gives each process a fixed time slice (quantum) in turn, which ensures a fair share of CPU time, C–II. Priority scheduling assigns each process a priority and runs the highest-priority one first, D–I. That gives A-III, B-IV, C-II, D-I, option 3. Points often asked: SJF gives the minimum average waiting time but needs to know burst lengths in advance; FCFS can suffer from the convoy effect; priority scheduling can cause starvation, which is solved by aging; and round robin's performance depends on the size of the quantum.
+
+Q 91 | ai | Machine Learning & Neural Networks
+Read the below passage and answer the questions .
+Artificial Neural Networks (ANNs) are computational models inspired by the human brain’s neural networks. They consist of inter-connected nodes, or neurons, organized into layers : an input layers, one or more hidden layers and an output layers. Each connection between neurons has a weight that adjusts as learning progresses allowing the network to adopt and improve its performance. ANNs are particularly effective in recognizing patterns making them valuable for tasks such as image and speech recognition, Natural language processing and predictive analytics. Learning in ANNs typically involves training algorithms like back propagation, which minimize the error by adjusting the weights. As a subset of machine learning, ANNs have revolutionized the field of Artificial Intelligence by providing solutions to complex problems that traditional algorithms struggle with.
+What is the role of Back Propagation Algorithm ?
+(1) To reduce error
+(2) To secure network
+(3) To control speed of data
+(4) To add different layers
+= 1
+~ The passage says that learning in ANNs typically uses training algorithms like back propagation, which minimise the error by adjusting the weights. So the role of back propagation is to reduce the error, option 1. In more detail, back propagation computes how much each weight contributed to the error at the output (the gradient, found with the chain rule, layer by layer from the output back to the input), and then gradient descent changes each weight a little in the direction that lowers the error. Repeated over many training examples, the network's predictions improve. Back propagation has nothing to do with securing the network, controlling data speed or adding layers, so options 2, 3 and 4 are distractors.
+
+Q 92 | ai | Machine Learning & Neural Networks
+Read the below passage and answer the questions .
+Artificial Neural Networks (ANNs) are computational models inspired by the human brain’s neural networks. They consist of inter-connected nodes, or neurons, organized into layers : an input layers, one or more hidden layers and an output layers. Each connection between neurons has a weight that adjusts as learning progresses allowing the network to adopt and improve its performance. ANNs are particularly effective in recognizing patterns making them valuable for tasks such as image and speech recognition, Natural language processing and predictive analytics. Learning in ANNs typically involves training algorithms like back propagation, which minimize the error by adjusting the weights. As a subset of machine learning, ANNs have revolutionized the field of Artificial Intelligence by providing solutions to complex problems that traditional algorithms struggle with.
+Artificial Neural Networks (ANNs) are inspired by :
+(1) Quantum mechanics
+(2) Human brain’s neural network
+(3) Computer Hardware architecture
+(4) Genetic algorithm
+= 2
+~ The passage opens by saying that artificial neural networks are computational models inspired by the human brain's neural networks, option 2. Each artificial neuron imitates a biological neuron: it receives inputs (like dendrites), combines them with weights (like synapse strengths), applies an activation function and sends an output (like the axon) to other neurons. The first mathematical model of a neuron was given by McCulloch and Pitts in 1943, and Rosenblatt's perceptron followed in 1958. Quantum mechanics, computer hardware architecture and genetic algorithms did not inspire ANNs; genetic algorithms are a different soft-computing technique, inspired by natural evolution rather than the brain.
+
+Q 93 | ai | Machine Learning & Neural Networks
+Read the below passage and answer the questions .
+Artificial Neural Networks (ANNs) are computational models inspired by the human brain’s neural networks. They consist of inter-connected nodes, or neurons, organized into layers : an input layers, one or more hidden layers and an output layers. Each connection between neurons has a weight that adjusts as learning progresses allowing the network to adopt and improve its performance. ANNs are particularly effective in recognizing patterns making them valuable for tasks such as image and speech recognition, Natural language processing and predictive analytics. Learning in ANNs typically involves training algorithms like back propagation, which minimize the error by adjusting the weights. As a subset of machine learning, ANNs have revolutionized the field of Artificial Intelligence by providing solutions to complex problems that traditional algorithms struggle with.
+Which of the following layers may be more than one in number ?
+(1) Input layer
+(2) Hidden layer
+(3) Output layer
+(4) Physical layer
+= 2
+~ According to the passage, an ANN is organised into an input layer, one or more hidden layers and an output layer. So the hidden layer is the one that may be more than one in number, option 2. A network has exactly one input layer, which receives the features, and one output layer, which gives the result, but it can have many hidden layers in between; networks with many hidden layers are called deep neural networks, the basis of deep learning. Each hidden layer learns more abstract features of the input. "Physical layer" (option 4) belongs to the OSI networking model, not to neural networks. A single-layer perceptron has no hidden layer, which is why it cannot solve XOR.
+
+Q 94 | ai | Machine Learning & Neural Networks
+Read the below passage and answer the questions .
+Artificial Neural Networks (ANNs) are computational models inspired by the human brain’s neural networks. They consist of inter-connected nodes, or neurons, organized into layers : an input layers, one or more hidden layers and an output layers. Each connection between neurons has a weight that adjusts as learning progresses allowing the network to adopt and improve its performance. ANNs are particularly effective in recognizing patterns making them valuable for tasks such as image and speech recognition, Natural language processing and predictive analytics. Learning in ANNs typically involves training algorithms like back propagation, which minimize the error by adjusting the weights. As a subset of machine learning, ANNs have revolutionized the field of Artificial Intelligence by providing solutions to complex problems that traditional algorithms struggle with.
+What is the role of weights in an ANN ?
+(1) To store data
+(2) To adjust and improve network performance
+(3) To control the speed
+(4) To secure the network
+= 2
+~ The passage says that each connection between neurons has a weight that adjusts as learning progresses, allowing the network to adapt and improve its performance. So weights exist to adjust and improve network performance, option 2. A weight decides how strongly one neuron's output affects the next neuron: a large positive weight strengthens the signal, a negative weight inhibits it and a weight near zero almost ignores it. Learning in a neural network simply means finding good values for all the weights (and biases), usually by back propagation and gradient descent. What the network has learned is stored in its weights, but weights are not a store of raw data, so option 1 is not their role.
+
+Q 95 | ai | Machine Learning & Neural Networks
+Read the below passage and answer the questions .
+Artificial Neural Networks (ANNs) are computational models inspired by the human brain’s neural networks. They consist of inter-connected nodes, or neurons, organized into layers : an input layers, one or more hidden layers and an output layers. Each connection between neurons has a weight that adjusts as learning progresses allowing the network to adopt and improve its performance. ANNs are particularly effective in recognizing patterns making them valuable for tasks such as image and speech recognition, Natural language processing and predictive analytics. Learning in ANNs typically involves training algorithms like back propagation, which minimize the error by adjusting the weights. As a subset of machine learning, ANNs have revolutionized the field of Artificial Intelligence by providing solutions to complex problems that traditional algorithms struggle with.
+Which of the following is/are the application area(s) of ANN ?
+(A) Natural Language Processing
+(B) Image Processing
+(C) Pattern Recognition
+(D) Speech Recognition
+Choose the correct answer from the options given below :
+(1) (A) and (B) Only
+(2) (B) and (C) Only
+(3) (A), (B) and (C) Only
+(4) (A), (B), (C) and (D)
+= 4
+~ The passage says ANNs are particularly effective at recognising patterns, which makes them valuable for image and speech recognition, natural language processing and predictive analytics. So natural language processing (A), image processing (B), pattern recognition (C) and speech recognition (D) are all application areas of ANNs, option 4. Each of these involves finding complex patterns in large amounts of data, which is what neural networks do best. Convolutional neural networks are used mainly for images, while recurrent networks and transformers are used for speech and language. Other applications include medical diagnosis, fraud detection, recommendation systems, self-driving cars and, as another question in this paper mentions, system identification and control.
+
+Q 96 | os | Processes & Scheduling
+Read the below passage and answer the questions .
+The Banker’s Algorithm is a critical deadlock avoidance method in operating systems, designed to facilitate resource allocation without causing deadlock. It operates by maintaining information about the maximum resources. Each process may require, the current allocated resources and the available resources in the system. The algorithm checks each resource request to determine, if granting it would leave the system in a safe state, meaning that there is always a sequence in which all processes can complete their execution without getting stuck due to resource unavailability. Each process must specify its maximum demand for each resource type before it starts execution. When a process requests additional resources, the algorithm checks if granting the request will keep the system in a safe state. If so, the resources are allocated otherwise the process must wait until its request can be safely fulfilled.
+What information is used to determine if a resource request can be granted ?
+(1) Available resources and current allocation of each process
+(2) CPU utilization of each process
+(3) Number of processes waiting for resources
+(4) Arrival time of each process
+= 1
+~ The passage says the Banker's algorithm maintains information about the maximum resources each process may require, the resources currently allocated to each process and the resources available in the system; with this it checks whether granting a request would leave the system in a safe state. So the information used is the available resources and the current allocation of each process (together with each process's maximum claim), option 1. In practice the algorithm first checks that the request does not exceed the process's remaining need and the available resources, then pretends to grant it and runs the safety algorithm. CPU utilisation, the number of waiting processes and arrival times play no part in the decision.
+
+Q 97 | os | Processes & Scheduling
+Read the below passage and answer the questions .
+The Banker’s Algorithm is a critical deadlock avoidance method in operating systems, designed to facilitate resource allocation without causing deadlock. It operates by maintaining information about the maximum resources. Each process may require, the current allocated resources and the available resources in the system. The algorithm checks each resource request to determine, if granting it would leave the system in a safe state, meaning that there is always a sequence in which all processes can complete their execution without getting stuck due to resource unavailability. Each process must specify its maximum demand for each resource type before it starts execution. When a process requests additional resources, the algorithm checks if granting the request will keep the system in a safe state. If so, the resources are allocated otherwise the process must wait until its request can be safely fulfilled.
+What is the primary goal of the Banker’s Algorithm ?
+(1) To allocate resources optimally
+(2) To prevent processes from requesting resources
+(3) To detect and recover from deadlocks
+(4) To maximise CPU utilization
+= 1
+~ The Banker's algorithm is a deadlock-avoidance algorithm. Its primary goal is to allocate resources in such a way that the system always remains in a safe state, so that every process can eventually finish; in the key's words, to allocate resources optimally, option 1. It does not stop processes from requesting resources (option 2). Detecting and recovering from deadlocks (option 3) is a different strategy, deadlock detection, which lets deadlocks happen and then breaks them. Maximising CPU utilisation (option 4) is the aim of CPU scheduling, not of resource allocation. The four ways of handling deadlock are prevention, avoidance (the Banker's algorithm), detection with recovery, and ignoring the problem.
+
+Q 98 | os | Processes & Scheduling
+Read the below passage and answer the questions .
+The Banker’s Algorithm is a critical deadlock avoidance method in operating systems, designed to facilitate resource allocation without causing deadlock. It operates by maintaining information about the maximum resources. Each process may require, the current allocated resources and the available resources in the system. The algorithm checks each resource request to determine, if granting it would leave the system in a safe state, meaning that there is always a sequence in which all processes can complete their execution without getting stuck due to resource unavailability. Each process must specify its maximum demand for each resource type before it starts execution. When a process requests additional resources, the algorithm checks if granting the request will keep the system in a safe state. If so, the resources are allocated otherwise the process must wait until its request can be safely fulfilled.
+Which of the following is NOT a requirement for Banker’s algorithm to grant a resource request ?
+(1) The requested resources must be available.
+(2) The system must be in a safe state after granting the request.
+(3) The request must not exceed the maximum resources the process can request.
+(4) The process must be the only one requesting resources.
+= 4
+~ For the Banker's algorithm to grant a request, three conditions must hold: the request must not exceed the process's declared maximum (its remaining need), option 3; the requested resources must be available right now, option 1; and the system must still be in a safe state after the resources are given, option 2. If any condition fails, the process waits. Nothing requires that the process be the only one requesting resources: many processes can make requests, and each request is checked separately. So the condition that is NOT required is option 4. The algorithm's name comes from a banker who never lends money in a way that would leave him unable to meet all customers' needs.
+
+Q 99 | os | Processes & Scheduling
+Read the below passage and answer the questions .
+The Banker’s Algorithm is a critical deadlock avoidance method in operating systems, designed to facilitate resource allocation without causing deadlock. It operates by maintaining information about the maximum resources. Each process may require, the current allocated resources and the available resources in the system. The algorithm checks each resource request to determine, if granting it would leave the system in a safe state, meaning that there is always a sequence in which all processes can complete their execution without getting stuck due to resource unavailability. Each process must specify its maximum demand for each resource type before it starts execution. When a process requests additional resources, the algorithm checks if granting the request will keep the system in a safe state. If so, the resources are allocated otherwise the process must wait until its request can be safely fulfilled.
+What is the significance of the Banker’s algorithm in terms of resource management ?
+(1) It enures that all processes can finish their execution without deadlock.
+(2) It eliminates the need for processes to request resources.
+(3) It accelerates the execution of critical sections in processes.
+(4) It minimizes the number of context switches between processes.
+= 1
+~ The significance of the Banker's algorithm is that it keeps the system in a safe state at all times, which ensures there is always some order in which all processes can complete their execution without deadlock, option 1. It does this by refusing (delaying) any request that could lead to an unsafe state. Its drawbacks are often asked: each process must declare its maximum needs in advance, the number of processes and resources must be fixed, and the safety check costs O(m × n²) time for m resource types and n processes. It does not remove the need to request resources (option 2), speed up critical sections (option 3) or reduce context switches (option 4).
+
+Q 100 | os | Processes & Scheduling
+Read the below passage and answer the questions .
+The Banker’s Algorithm is a critical deadlock avoidance method in operating systems, designed to facilitate resource allocation without causing deadlock. It operates by maintaining information about the maximum resources. Each process may require, the current allocated resources and the available resources in the system. The algorithm checks each resource request to determine, if granting it would leave the system in a safe state, meaning that there is always a sequence in which all processes can complete their execution without getting stuck due to resource unavailability. Each process must specify its maximum demand for each resource type before it starts execution. When a process requests additional resources, the algorithm checks if granting the request will keep the system in a safe state. If so, the resources are allocated otherwise the process must wait until its request can be safely fulfilled.
+Which data structure does the Banker’s Algorithm use to maintain the state of available, maximum and allocated resources ?
+(1) Priority Queue
+(2) Hash table
+(3) Wait-for-Graph
+(4) Matrices and Vectors
+= 4
+~ The Banker's algorithm keeps its state in vectors and matrices. With n processes and m resource types it uses: Available, a vector of length m giving the free instances of each resource type; Max, an n × m matrix of each process's maximum demand; Allocation, an n × m matrix of what each process currently holds; and Need, an n × m matrix where Need = Max − Allocation. The safety algorithm also uses a Work vector and a Finish vector. So the answer is matrices and vectors, option 4. A wait-for graph (option 3) is used in deadlock detection when there is a single instance of each resource type, and priority queues and hash tables are not part of the Banker's algorithm.
