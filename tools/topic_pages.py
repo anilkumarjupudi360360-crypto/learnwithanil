@@ -270,7 +270,7 @@ def build(B, loaded, dist, src):
     for L in cfg.get('lang', []):
         T = bys.get(L['of'])
         if not T: raise SystemExit(f'topic-pages.json: lang entry for unknown topic {L["of"]}')
-        rows = [r for r in collect(B, loaded, T) if _in_lang(r['q'], L['lang'])]
+        rows = [r for r in collect(B, loaded, T) if _in_lang(r['q'], L['lang']) and _official(r, L['lang'])]
         if len(rows) < MIN_Q: continue
         for r in rows: r['conf_total'] = totals[r['conf']['id']]
         lrows[(L['of'], L['lang'])] = (L, rows)
@@ -293,7 +293,7 @@ def build(B, loaded, dist, src):
     lmade = []
     build.lmade = [dict(lang=lg, url='/' + lang_rel(slug, lg), h1=L['h1']) for (slug, lg), (L, _) in lrows.items()]   # every regional topic page links the others
     for (slug, lg), (L, rows) in lrows.items():
-        rel, html, m = lang_page(B, bys[slug], L, rows, ens[slug], L.get('updated') or cfg['updated'])
+        rel, html, m = lang_page(B, bys[slug], L, rows, ens[slug], L.get('updated') or cfg['updated'], langs=[l_ for l_, _ in alts[slug]])   # hreflang to every language version (16 Dec 2026)
         fp = os.path.join(dist, 'site', rel)
         os.makedirs(os.path.dirname(fp), exist_ok=True)
         open(fp, 'w', encoding='utf-8').write(html)
@@ -329,7 +329,7 @@ def pyq_links_html(B, conf):
 # SLPRB AP and the other AP / TG boards print every question in English and Telugu), counted by exam and year, the ones asked again, and the latest
 # ones in the official Telugu text with the official answer. Entries: the 'lang' list of src/topic-pages.json (of = the English slug, lang, name,
 # title, desc with {n} {exams} {years}, h1, optional updated). Every count is the site's own data; nothing is translated except the page's sentences.
-SCRIPT = {'te': re.compile(r'[ఀ-౿]')}
+SCRIPT = {'te': re.compile(r'[ఀ-౿]'), 'kn': re.compile(r'[ಀ-೿]'), 'hi': re.compile(r'[ऀ-ॿ]')}   # Kannada and Hindi added 16 Dec 2026
 LANG_LINKS = {}      # exam id -> {lang: [(h1, url, questions of that exam)]}, read by the regional PYQs pages (tools/lang_pages.py)
 LAT_PER_PAPER = 6    # the latest questions span papers: at most this many from one paper
 LW = {
@@ -371,6 +371,86 @@ LW = {
                 'ప్రాక్టీస్ యాప్‌లో టాపిక్ వారీ క్విజ్‌లుగా ₹{price} ఆల్-ఇన్-వన్ పాస్‌తో.'),
     crumb='తెలుగు', eyebrow='తెలుగు · టాపిక్ వారీ PYQs · అప్‌డేట్ {upd}',
     foot='ప్రశ్నలు, సమాధానాలు ఆయా బోర్డుల అధికారిక ప్రశ్నపత్రాలు, కీల నుండి; టాపిక్ ట్యాగులు, లెక్కలు జూపూడి అనిల్ కుమార్, Learn with Anil.'),
+  # Kannada (16 Dec 2026): the questions of KEA (FDA, SDA), KPSC (KAS) and Karnataka Police (PSI, constable) papers that carry the board's own Kannada text
+  'kn': dict(
+    in_='ಕನ್ನಡದಲ್ಲಿ:', native='ಕನ್ನಡ', lang_name='Kannada',
+    hub_h='ಕನ್ನಡದಲ್ಲಿ ಟಾಪಿಕ್‌ವಾರು ಹಳೆಯ ಪ್ರಶ್ನೆಗಳು',
+    hub_p='ಕರ್ನಾಟಕದ ಪರೀಕ್ಷಾ ಮಂಡಳಿಗಳು ನೀಡಿದ ಅಧಿಕೃತ ಕನ್ನಡ ಪಠ್ಯವಿರುವ ಪ್ರಶ್ನೆಗಳು ಮಾತ್ರ, ಅಧಿಕೃತ ಉತ್ತರಗಳೊಂದಿಗೆ.',
+    lede=('{name}: Learn with Anil ನಲ್ಲಿರುವ {E} ಪರೀಕ್ಷೆಗಳ ಅಧಿಕೃತ ಪ್ರಶ್ನೆಪತ್ರಿಕೆಗಳಲ್ಲಿ {N} ಬೇರೆ ಬೇರೆ ಪ್ರಶ್ನೆಗಳು ಮಂಡಳಿ ನೀಡಿದ ಅಧಿಕೃತ ಕನ್ನಡ ಪಠ್ಯದಲ್ಲಿವೆ ({span}); '
+          'ಹೆಚ್ಚು ಪ್ರಶ್ನೆಗಳು: {top}. ಕೆಳಗೆ: ಯಾವ ಪರೀಕ್ಷೆಯಲ್ಲಿ ಎಷ್ಟು ಪ್ರಶ್ನೆಗಳು, ವರ್ಷವಾರು ಎಣಿಕೆ, {rep}ಇತ್ತೀಚಿನ {L} ಪ್ರಶ್ನೆಗಳು ಅಧಿಕೃತ ಉತ್ತರಗಳೊಂದಿಗೆ.'),
+    rep_many='ಮತ್ತೆ ಕೇಳಲಾದ {R} ಪ್ರಶ್ನೆಗಳು, ', rep_one='ಮತ್ತೆ ಕೇಳಲಾದ ಒಂದು ಪ್ರಶ್ನೆ, ',
+    by=('ಲೇಖಕರು: <a href="/about.html">ಜೂಪೂಡಿ ಅನಿಲ್ ಕುಮಾರ್</a>, Learn with Anil · ಅಪ್‌ಡೇಟ್: {upd} · ಪ್ರಶ್ನೆಗಳು ಮತ್ತು ಉತ್ತರಗಳು ಆಯಾ ಮಂಡಳಿಗಳ ಅಧಿಕೃತ '
+        'ಪ್ರಶ್ನೆಪತ್ರಿಕೆಗಳು ಮತ್ತು ಕೀಗಳಿಂದ; ಟಾಪಿಕ್ ಟ್ಯಾಗ್‌ಗಳು ಮತ್ತು ಎಣಿಕೆಗಳು ಜೂಪೂಡಿ ಅನಿಲ್ ಕುಮಾರ್. '),
+    en_link='Read this page in English',
+    note_some=('ಯಾವ ಪ್ರಶ್ನೆಗಳನ್ನು ಎಣಿಸಲಾಗಿದೆ: ಈ ಸೈಟ್‌ನಲ್ಲಿ {en} ಟಾಪಿಕ್‌ನ {NE} ಪ್ರಶ್ನೆಗಳಿವೆ ({EE} ಪರೀಕ್ಷೆಗಳು; ಇಂಗ್ಲಿಷ್ ಪುಟ). ಅವುಗಳಲ್ಲಿ ಮಂಡಳಿ '
+               'ಅಧಿಕೃತ ಕನ್ನಡ ಪಠ್ಯ ನೀಡಿದ {N} ಪ್ರಶ್ನೆಗಳನ್ನು ({boards} ಪೇಪರ್‌ಗಳು) ಮಾತ್ರ ಈ ಪುಟದಲ್ಲಿ ಎಣಿಸಲಾಗಿದೆ.'),
+    note_all=('ಯಾವ ಪ್ರಶ್ನೆಗಳನ್ನು ಎಣಿಸಲಾಗಿದೆ: ಈ ಸೈಟ್‌ನಲ್ಲಿರುವ {en} ಟಾಪಿಕ್‌ನ ಎಲ್ಲಾ ಪ್ರಶ್ನೆಗಳೂ ({N}) ಮಂಡಳಿ ನೀಡಿದ ಅಧಿಕೃತ ಕನ್ನಡ ಪಠ್ಯದಲ್ಲಿವೆ, '
+              'ಆದ್ದರಿಂದ ಇಂಗ್ಲಿಷ್ ಪುಟದ ಎಣಿಕೆಗಳೇ ಇಲ್ಲಿಯೂ ಇವೆ.'),
+    ex_h='{name}: ಯಾವ ಪರೀಕ್ಷೆಯಲ್ಲಿ ಎಷ್ಟು ಪ್ರಶ್ನೆಗಳು',
+    ex_p='ಪರೀಕ್ಷೆಯ ಮೇಲೆ ಒತ್ತಿದರೆ ಆ ಪರೀಕ್ಷೆಯಲ್ಲಿ ಈ ವಿಷಯದ ಎಲ್ಲಾ ಹಳೆಯ ಪ್ರಶ್ನೆಗಳು ಒಂದೇ ಕಡೆ, ಕನ್ನಡ ಮತ್ತು ಇಂಗ್ಲಿಷ್ ಎರಡರಲ್ಲೂ, ಅಧಿಕೃತ ಉತ್ತರಗಳೊಂದಿಗೆ.',
+    th_ex=('ಪರೀಕ್ಷೆ', 'ಪ್ರಶ್ನೆಗಳು', 'ಪೇಪರ್‌ಗಳು', 'ವರ್ಷಗಳು'), all_ex='ಎಲ್ಲಾ ಪರೀಕ್ಷೆಗಳು',
+    yr_h='{name}: ವರ್ಷವಾರು ಪ್ರಶ್ನೆಗಳು', th_yr=('ವರ್ಷ', 'ಪ್ರಶ್ನೆಗಳು', 'ಪೇಪರ್‌ಗಳು'),
+    rep_h='{name}: ಮತ್ತೆ ಕೇಳಲಾದ ಪ್ರಶ್ನೆಗಳು',
+    rep_p='ಒಂದೇ ವಿಷಯವನ್ನು, ಅದೇ ಉತ್ತರದೊಂದಿಗೆ, ಬಹುತೇಕ ಅದೇ ಪದಗಳಲ್ಲಿ ಇನ್ನೊಂದು ವರ್ಷದ ಪೇಪರ್‌ನಲ್ಲಿ ಮತ್ತೆ ಕೇಳಲಾಗಿದೆ. ಇವು ಖಚಿತ ಅಂಕಗಳು: ಮೊದಲು ಇವನ್ನು ಕಲಿಯಿರಿ.',
+    ans='ಉತ್ತರ: {a}', rep_where='{k} ಬೇರೆ ಬೇರೆ ವರ್ಷಗಳಲ್ಲಿ ಕೇಳಲಾಗಿದೆ: ', q_ref='{paper}, ಪ್ರಶ್ನೆ {n}',
+    lat_h='ಇತ್ತೀಚಿನ {L} {name} ಪ್ರಶ್ನೆಗಳು, ಅಧಿಕೃತ ಉತ್ತರಗಳೊಂದಿಗೆ',
+    lat_p=('ಮಂಡಳಿ ನೀಡಿದ ಅಧಿಕೃತ ಕನ್ನಡ ಪಠ್ಯದಲ್ಲಿ; ಸರಿಯಾದ ಆಯ್ಕೆ ದಪ್ಪ ಅಕ್ಷರದಲ್ಲಿ ✓ ಜೊತೆಗೆ, ಅಧಿಕೃತ ಕೀ ಪ್ರಕಾರ. ಒಂದು ಪೇಪರ್‌ನಿಂದ ಗರಿಷ್ಠ {pp}. '
+           'ವಿವರಣೆಗಳು ಪ್ರಾಕ್ಟೀಸ್ ಆ್ಯಪ್‌ನಲ್ಲಿ ₹{price} ಆಲ್-ಇನ್-ಒನ್ ಪಾಸ್‌ನೊಂದಿಗೆ (ಪ್ರತಿ ಪೇಪರ್‌ನಲ್ಲಿ ಮೊದಲ ಕೆಲವು ಉಚಿತ).'),
+    more_h='ಇನ್ನಷ್ಟು ನೋಡಿ', en_more='{name}: questions asked in all exams (English)', hub_link='All topic-wise previous year question pages (English)',
+    faq_h='ವಿದ್ಯಾರ್ಥಿಗಳು ಕೇಳುವ ಪ್ರಶ್ನೆಗಳು',
+    faq_n_q='{name} ಪ್ರಶ್ನೆಗಳು ಪರೀಕ್ಷೆಗಳಲ್ಲಿ ಎಷ್ಟು ಬಂದಿವೆ?',
+    faq_n_a=('ಅಧಿಕೃತ ಕನ್ನಡ ಪಠ್ಯದೊಂದಿಗೆ {N} ಬೇರೆ ಬೇರೆ ಪ್ರಶ್ನೆಗಳು, Learn with Anil ನಲ್ಲಿರುವ {E} ಪರೀಕ್ಷೆಗಳ ಪೇಪರ್‌ಗಳಲ್ಲಿ {yrs}. '
+             'ಎಲ್ಲಾ ಪರೀಕ್ಷೆಗಳು, ಎಲ್ಲಾ ಭಾಷೆಗಳು ಸೇರಿ {NE} ಪ್ರಶ್ನೆಗಳು ({EE} ಪರೀಕ್ಷೆಗಳು; ಇಂಗ್ಲಿಷ್ ಪುಟ ನೋಡಿ).'),
+    yrs2='({a} ರಿಂದ {b} ರವರೆಗೆ)', yrs1='({a})',
+    faq_top_q='{name} ಪ್ರಶ್ನೆಗಳು ಯಾವ ಪರೀಕ್ಷೆಯಲ್ಲಿ ಹೆಚ್ಚಾಗಿ ಬರುತ್ತವೆ?', faq_top_one='{exam}: ಅದರ ಒಟ್ಟು {T} ಪ್ರಶ್ನೆಗಳಲ್ಲಿ {k} ({pct})',
+    faq_rep_q='{name} ಪ್ರಶ್ನೆಗಳನ್ನು ಮತ್ತೆ ಮತ್ತೆ ಕೇಳುತ್ತಾರೆಯೇ?',
+    faq_rep_many='ಹೌದು. {R} ಪ್ರಶ್ನೆಗಳನ್ನು ನಂತರದ ವರ್ಷಗಳಲ್ಲಿ ಅದೇ ಉತ್ತರದೊಂದಿಗೆ ಮತ್ತೆ ಕೇಳಲಾಗಿದೆ, ಉದಾಹರಣೆಗೆ "{q}" ({refs}).',
+    faq_rep_one='ಹೌದು. ಒಂದು ಪ್ರಶ್ನೆಯನ್ನು ನಂತರದ ವರ್ಷದಲ್ಲಿ ಅದೇ ಉತ್ತರದೊಂದಿಗೆ ಮತ್ತೆ ಕೇಳಲಾಗಿದೆ: "{q}" ({refs}).',
+    faq_prac_q='{name} ಹಳೆಯ ಪ್ರಶ್ನೆಗಳನ್ನು ಕನ್ನಡದಲ್ಲಿ ಎಲ್ಲಿ ಅಭ್ಯಾಸ ಮಾಡಬಹುದು?',
+    faq_prac_a=('ಮೇಲಿನ ಪಟ್ಟಿಯಲ್ಲಿರುವ ಪ್ರತಿ ಪರೀಕ್ಷೆಯ ವಿಷಯ ಪುಟದಲ್ಲಿ (ಪ್ರತಿ ಪ್ರಶ್ನೆ ಕನ್ನಡ ಮತ್ತು ಇಂಗ್ಲಿಷ್ ಎರಡರಲ್ಲೂ, ಅಧಿಕೃತ ಉತ್ತರದೊಂದಿಗೆ), ಮತ್ತು '
+                'ಪ್ರಾಕ್ಟೀಸ್ ಆ್ಯಪ್‌ನಲ್ಲಿ ಟಾಪಿಕ್‌ವಾರು ಕ್ವಿಜ್‌ಗಳಾಗಿ ₹{price} ಆಲ್-ಇನ್-ಒನ್ ಪಾಸ್‌ನೊಂದಿಗೆ.'),
+    crumb='ಕನ್ನಡ', eyebrow='ಕನ್ನಡ · ಟಾಪಿಕ್‌ವಾರು PYQs · ಅಪ್‌ಡೇಟ್ {upd}',
+    foot='ಪ್ರಶ್ನೆಗಳು ಮತ್ತು ಉತ್ತರಗಳು ಆಯಾ ಮಂಡಳಿಗಳ ಅಧಿಕೃತ ಪ್ರಶ್ನೆಪತ್ರಿಕೆಗಳು ಮತ್ತು ಕೀಗಳಿಂದ; ಟಾಪಿಕ್ ಟ್ಯಾಗ್‌ಗಳು ಮತ್ತು ಎಣಿಕೆಗಳು ಜೂಪೂಡಿ ಅನಿಲ್ ಕುಮಾರ್, Learn with Anil.'),
+  # Hindi (16 Dec 2026): UPSC, SSC, RRB and the Hindi-belt boards print their papers in Hindi and English; Marathi papers (MPSC), also in Devanagari, do not count
+  'hi': dict(
+    in_='हिंदी में:', native='हिंदी', lang_name='Hindi',
+    hub_h='हिंदी में टॉपिक-वार पिछले वर्ष के प्रश्न',
+    hub_p='केवल वे प्रश्न जिनका आधिकारिक हिंदी पाठ परीक्षा बोर्ड ने दिया है, बोर्ड की उत्तर कुंजी के अनुसार सही उत्तरों के साथ।',
+    lede=('{name}: Learn with Anil पर {E} परीक्षाओं के आधिकारिक प्रश्न पत्रों में {N} अलग-अलग प्रश्न बोर्ड के आधिकारिक हिंदी पाठ में हैं ({span}); '
+          'सबसे अधिक प्रश्न: {top}। नीचे: किस परीक्षा में कितने प्रश्न, वर्ष-वार गिनती, {rep}नवीनतम {L} प्रश्न आधिकारिक उत्तरों के साथ।'),
+    rep_many='फिर से पूछे गए {R} प्रश्न, ', rep_one='फिर से पूछा गया एक प्रश्न, ',
+    by=('लेखक: <a href="/about.html">जुपुडी अनिल कुमार</a>, Learn with Anil · अपडेट: {upd} · प्रश्न और उत्तर संबंधित बोर्डों के आधिकारिक प्रश्न पत्रों और '
+        'उत्तर कुंजियों से; टॉपिक टैग और गिनती जुपुडी अनिल कुमार द्वारा। '),
+    en_link='Read this page in English',
+    note_some=('कौन-से प्रश्न गिने गए: इस साइट पर {en} टॉपिक के {NE} प्रश्न हैं ({EE} परीक्षाएँ; अंग्रेज़ी पेज)। इनमें से वे {N} प्रश्न ही इस पेज पर गिने गए हैं '
+               'जिनका आधिकारिक हिंदी पाठ बोर्ड ने दिया है और जिनका उत्तर बोर्ड की उत्तर कुंजी से है ({boards} के पेपर)।'),
+    note_all=('कौन-से प्रश्न गिने गए: इस साइट पर {en} टॉपिक के सभी प्रश्न ({N}) बोर्ड के आधिकारिक हिंदी पाठ में हैं, '
+              'इसलिए अंग्रेज़ी पेज की गिनती ही यहाँ भी है।'),
+    ex_h='{name}: किस परीक्षा में कितने प्रश्न',
+    ex_p='परीक्षा पर टैप करें: उस परीक्षा में इस विषय के सभी पिछले प्रश्न एक जगह, हिंदी और अंग्रेज़ी दोनों में, उत्तरों के साथ।',
+    th_ex=('परीक्षा', 'प्रश्न', 'पेपर', 'वर्ष'), all_ex='सभी परीक्षाएँ',
+    yr_h='{name}: वर्ष-वार प्रश्न', th_yr=('वर्ष', 'प्रश्न', 'पेपर'),
+    rep_h='{name}: फिर से पूछे गए प्रश्न',
+    rep_p='एक ही बात, उसी उत्तर के साथ, लगभग उन्हीं शब्दों में किसी दूसरे वर्ष के पेपर में फिर से पूछी गई। ये पक्के अंक हैं: पहले इन्हें याद करें।',
+    ans='उत्तर: {a}', rep_where='{k} अलग-अलग वर्षों में पूछा गया: ', q_ref='{paper}, प्रश्न {n}',
+    lat_h='नवीनतम {L} {name} प्रश्न, आधिकारिक उत्तरों के साथ',
+    lat_p=('बोर्ड के आधिकारिक हिंदी पाठ में; सही विकल्प मोटे अक्षरों में ✓ के साथ, बोर्ड की उत्तर कुंजी के अनुसार। एक पेपर से अधिकतम {pp}। '
+           'व्याख्याएँ प्रैक्टिस ऐप में ₹{price} के ऑल-इन-वन पास के साथ (हर पेपर की पहली कुछ मुफ़्त)।'),
+    more_h='और देखें', en_more='{name}: questions asked in all exams (English)', hub_link='All topic-wise previous year question pages (English)',
+    faq_h='छात्र अक्सर पूछते हैं',
+    faq_n_q='{name} के कितने प्रश्न परीक्षाओं में आए हैं?',
+    faq_n_a=('आधिकारिक हिंदी पाठ वाले {N} अलग-अलग प्रश्न, Learn with Anil पर {E} परीक्षाओं के पेपरों में {yrs}। '
+             'सभी परीक्षाएँ और सभी भाषाएँ मिलाकर {NE} प्रश्न ({EE} परीक्षाएँ; अंग्रेज़ी पेज देखें)।'),
+    yrs2='({a} से {b} तक)', yrs1='({a})',
+    faq_top_q='{name} के प्रश्न किस परीक्षा में सबसे ज़्यादा आते हैं?', faq_top_one='{exam}: उसके कुल {T} प्रश्नों में से {k} ({pct})',
+    faq_rep_q='क्या {name} के प्रश्न बार-बार पूछे जाते हैं?',
+    faq_rep_many='हाँ। {R} प्रश्न बाद के वर्षों में उसी उत्तर के साथ फिर से पूछे गए, जैसे "{q}" ({refs})।',
+    faq_rep_one='हाँ। एक प्रश्न बाद के वर्ष में उसी उत्तर के साथ फिर से पूछा गया: "{q}" ({refs})।',
+    faq_prac_q='{name} के पिछले प्रश्न हिंदी में कहाँ अभ्यास करें?',
+    faq_prac_a=('ऊपर की तालिका में हर परीक्षा के विषय पेज पर (हर प्रश्न हिंदी और अंग्रेज़ी दोनों में, उत्तर के साथ), और प्रैक्टिस ऐप में '
+                'टॉपिक-वार क्विज़ के रूप में ₹{price} के ऑल-इन-वन पास के साथ।'),
+    crumb='हिंदी', eyebrow='हिंदी · टॉपिक-वार PYQs · अपडेट {upd}',
+    foot='प्रश्न और उत्तर संबंधित बोर्डों के आधिकारिक प्रश्न पत्रों और उत्तर कुंजियों से; टॉपिक टैग और गिनती जुपुडी अनिल कुमार, Learn with Anil।'),
 }
 
 
@@ -396,7 +476,16 @@ def _in_lang(q, lang):
     return bool(ix) and all(0 <= i < len(ot) for i in ix)
 
 
-def lang_page(B, T, L, rows, en, updated):
+def _official(r, lang):
+    """16 Dec 2026 (Hindi topic pages): the exam's second language is this language (MPSC's Marathi is also Devanagari), and the answer is the board's
+    own key (papers marked nokey, e.g. UPSC EPFO 2025 and 2017, have answers by Learn with Anil, and the regional pages say "official answers")."""
+    c, p = r['conf'], r['p']
+    if c.get('l2', {}).get('code') != lang: return False
+    if lang != 'hi': return True   # the Telugu and Kannada pages of 15 Dec are kept as they were
+    return not (p.get('nokey') or 'Learn with Anil' in (p.get('alabel') or '') or 'Learn with Anil' in (c.get('keyname') or ''))
+
+
+def lang_page(B, T, L, rows, en, updated, langs=None):
     esc, SITE_URL, price = B.esc, B.SITE_URL, B.PAY['pyq_price']
     lg = L['lang']
     w = LW[lg]
@@ -497,7 +586,7 @@ def lang_page(B, T, L, rows, en, updated):
     crumbs = [('Home', SITE_URL + '/'), ('Topic-wise PYQs', SITE_URL + f'/{DIR}/'), (T['name'], f'{SITE_URL}/{DIR}/{T["slug"]}-pyqs.html'), (w['crumb'], can)]
     html = B.static_page(0, title, desc, can, L['h1'], esc(lede), ''.join(body), crumbs, None, ename='Topic-wise PYQs', at_root=True, head_all=True,
                          foot_text=w['foot'], eyebrow=w['eyebrow'].format(upd=esc(upd)))
-    html = html.replace('<html lang="en">', f'<html lang="{lg}">', 1).replace('<link rel="canonical"', _alternates(B, T['slug'], [lg]) + '<link rel="canonical"', 1)
+    html = html.replace('<html lang="en">', f'<html lang="{lg}">', 1).replace('<link rel="canonical"', _alternates(B, T['slug'], langs or [lg]) + '<link rel="canonical"', 1)
     return rel, html, dict(lang=lg, url='/' + rel, h1=L['h1'], title=title, n=N, exams=E, span=span, name=name, by_exam={rs[0]['conf']['id']: len(rs) for rs in exams})
 
 

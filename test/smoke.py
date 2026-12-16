@@ -988,6 +988,9 @@ async def main():
         if 'href="/upsc-cds/subjects/' not in open(os.path.join(SITE, 'topics', 'biology-health-pyqs.html'), encoding='utf-8').read(): errors.append('topics/biology-health-pyqs.html: the Biology tag (UPSC CDS) is not counted')
         # W6 for the topic pages (15 Dec 2026): /te/topics/<slug>-pyqs.html ('lang' in src/topic-pages.json), the questions with the board's own Telugu text
         _tl = json.load(open(os.path.join(ROOT, 'src', 'topic-pages.json'), encoding='utf-8')).get('lang', [])
+        _TLW = {'te': ('అప్‌డేట్', r'[ఀ-౿]', '[ಀ-೿ऀ-ॣ०-ॿ]'), 'kn': ('ಅಪ್‌ಡೇಟ್', r'[ಀ-೿]', '[ఀ-౿ऀ-ॣ०-ॿ]'), 'hi': ('अपडेट', r'[ऀ-ॿ]', '[ఀ-౿ಀ-೿]')}
+        _tlangs = {}
+        for L_ in _tl: _tlangs.setdefault(L_['of'], []).append(L_['lang'])
         for L_ in _tl:
             lrel_, erel_ = f'{L_["lang"]}/topics/{L_["of"]}-pyqs.html', f'topics/{L_["of"]}-pyqs.html'
             lp_ = os.path.join(SITE, lrel_)
@@ -995,10 +998,13 @@ async def main():
             lh_ = open(lp_, encoding='utf-8').read()
             lb_ = re.sub(r'<script.*?</script>|<style.*?</style>', '', lh_, flags=re.S)
             if f'<html lang="{L_["lang"]}">' not in lh_ or 'href="/"' not in lh_: errors.append(f'{lrel_}: html lang or home link missing')
-            if 'href="/about.html"' not in lh_ or 'అప్‌డేట్' not in lh_: errors.append(f'{lrel_}: byline or date missing')
-            if 'id="exams"' not in lh_ or 'id="latest"' not in lh_ or '"FAQPage"' not in lh_ or '"inLanguage": "te"' not in lh_: errors.append(f'{lrel_}: exam table, latest questions or FAQ data missing')
-            if lb_.count('✓</b>') < 10 or len(re.findall(r'[ఀ-౿]', lb_)) < 2000: errors.append(f'{lrel_}: fewer than 10 answered questions, or little Telugu text')
-            if re.search('[ಀ-೿ऀ-ॣ०-ॿ]', lb_): errors.append(f'{lrel_}: Kannada or Hindi text on a Telugu page')   # the dandas (U+0964, U+0965) are shared punctuation: TS papers write Telugu "కీ॥శ॥"
+            _lw = _TLW[L_['lang']]   # date word, own script, other scripts (Kannada added 16 Dec 2026)
+            if 'href="/about.html"' not in lh_ or _lw[0] not in lh_: errors.append(f'{lrel_}: byline or date missing')
+            if 'id="exams"' not in lh_ or 'id="latest"' not in lh_ or '"FAQPage"' not in lh_ or f'"inLanguage": "{L_["lang"]}"' not in lh_: errors.append(f'{lrel_}: exam table, latest questions or FAQ data missing')
+            if lb_.count('✓</b>') < 10 or len(re.findall(_lw[1], lb_)) < 2000: errors.append(f'{lrel_}: fewer than 10 answered questions, or little text in the page language')
+            if re.search(_lw[2], lb_): errors.append(f'{lrel_}: text in another Indian script')   # the dandas (U+0964, U+0965) are shared punctuation: TS papers write Telugu "కీ॥శ॥"
+            for o_ in _tlangs.get(L_['of'], []):   # hreflang to every other language version of the same topic
+                if o_ != L_['lang'] and f'hreflang="{o_}" href="https://learnwithanil.in/{o_}/topics/{L_["of"]}-pyqs.html"' not in lh_: errors.append(f'{lrel_}: no hreflang to its {o_} version')
             if f'hreflang="en" href="https://learnwithanil.in/{erel_}"' not in lh_ or f'href="/{erel_}"' not in lh_: errors.append(f'{lrel_}: no hreflang or link to the English topic page')
             eh_ = open(os.path.join(SITE, erel_), encoding='utf-8').read()
             if f'hreflang="{L_["lang"]}" href="https://learnwithanil.in/{lrel_}"' not in eh_ or f'href="/{lrel_}"' not in eh_: errors.append(f'{erel_}: no hreflang or link to {lrel_}')
@@ -1007,6 +1013,14 @@ async def main():
             if f'href="/{lrel_}"' not in _th4: errors.append(f'topics hub: no link to {lrel_}')
         if any(L_['of'] == 'andhra-pradesh-economy' for L_ in _tl) and 'href="/te/topics/andhra-pradesh-economy-pyqs.html"' not in open(os.path.join(SITE, 'te', 'appsc-group-2', 'pyqs.html'), encoding='utf-8').read():
             errors.append('te/appsc-group-2/pyqs.html: no link to the Telugu AP Economy topic page')
+        if any(L_['of'] == 'computer-awareness' and L_['lang'] == 'kn' for L_ in _tl) and 'href="/kn/topics/computer-awareness-pyqs.html"' not in open(os.path.join(SITE, 'kn', 'karnataka-fda-sda', 'pyqs.html'), encoding='utf-8').read():
+            errors.append('kn/karnataka-fda-sda/pyqs.html: no link to the Kannada Computer Awareness topic page')   # Kannada topic pages (16 Dec 2026)
+        if any(L_['of'] == 'indian-geography' and L_['lang'] == 'hi' for L_ in _tl) and 'href="/hi/topics/indian-geography-pyqs.html"' not in open(os.path.join(SITE, 'hi', 'rrb-ntpc', 'pyqs.html'), encoding='utf-8').read():
+            errors.append('hi/rrb-ntpc/pyqs.html: no link to the Hindi Indian Geography topic page')   # Hindi topic pages (16 Dec 2026)
+        for L_ in _tl:   # Hindi topic pages count no Marathi (MPSC) question and no paper whose answers are Learn with Anil's own (16 Dec 2026)
+            if L_['lang'] == 'hi' and os.path.exists(os.path.join(SITE, 'hi', 'topics', f'{L_["of"]}-pyqs.html')):
+                _hh = open(os.path.join(SITE, 'hi', 'topics', f'{L_["of"]}-pyqs.html'), encoding='utf-8').read()
+                if re.search(r'href="/mpsc-group-c/(subjects|q)/', _hh): errors.append(f'hi/topics/{L_["of"]}-pyqs.html: counts Marathi (MPSC) questions')   # the footer links the MPSC home on every page
         if any(L_['of'] == 'telangana-history-culture' for L_ in _tl) and 'href="/te/topics/telangana-history-culture-pyqs.html"' not in open(os.path.join(SITE, 'te', 'ts-police-constable', 'pyqs.html'), encoding='utf-8').read():
             errors.append('te/ts-police-constable/pyqs.html: no link to the Telugu Telangana History topic page')
         # W1 batches 4-7 (15 Dec 2026): every W1 title within 65 characters ('name' in the entry where the site name is long), stage_text in the lede
