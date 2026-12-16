@@ -195,9 +195,13 @@ def page(B, T, rows, updated, alt=None):
         right = set(_ans(q))
         ol = ''.join(f'<li>{"<b>" if i in right else ""}{esc(_plain(o))}{" ✓</b>" if i in right else ""}</li>' for i, o in enumerate(opts))
         li += (f'<li><p><b>{esc(_plain(q["q"]))}</b></p>' + (f'<ol type="a">{ol}</ol>' if ol else '')
-               + f'<p class="sm">' + '; '.join(f'<a href="{_qurl(x)}">{esc(_src(B, x))}</a>' for x in r['also']) + '</p></li>')
+               + f'<p class="sm">' + '; '.join(f'<a href="{_qurl(x)}">{esc(_src(B, x))}</a>' for x in r['also'])
+               + (f' · {esc(r["p"].get("alabel") or "Answer by Learn with Anil (no official key)")}' if _nokey(r) else '') + '</p></li>')   # 16 Dec 2026: say whose answer it is
+    own = any(_nokey(r) for r in latest)
     body.append(f'<h2 id="latest">The latest {len(latest)} {esc(name)} questions, with the official answers</h2>'
-                f'<p>The correct option is in bold with ✓, as in the official key. Explanations are in the practice app with the ₹{B.PAY["pyq_price"]} All-in-One Pass '
+                f'<p>The correct option is in bold with ✓, as in the official key'
+                + (" (a paper whose board has published no key carries Learn with Anil's answer, marked under the question)" if own else '')
+                + f'. Explanations are in the practice app with the ₹{B.PAY["pyq_price"]} All-in-One Pass '
                 f'(the first few of every paper are free).</p><ol class="lq">{li}</ol>')
     body.append('<style>.rep li,.lq>li{margin:0 0 14px}.rep p,.lq p{margin:4px 0}.sm{font-size:14px;color:var(--muted,#55627C)}</style>')
     # 5. FAQ from the counts
@@ -479,10 +483,15 @@ def _in_lang(q, lang):
 def _official(r, lang):
     """16 Dec 2026 (Hindi topic pages): the exam's second language is this language (MPSC's Marathi is also Devanagari), and the answer is the board's
     own key (papers marked nokey, e.g. UPSC EPFO 2025 and 2017, have answers by Learn with Anil, and the regional pages say "official answers")."""
-    c, p = r['conf'], r['p']
-    if c.get('l2', {}).get('code') != lang: return False
+    if r['conf'].get('l2', {}).get('code') != lang: return False
     if lang != 'hi': return True   # the Telugu and Kannada pages of 15 Dec are kept as they were
-    return not (p.get('nokey') or 'Learn with Anil' in (p.get('alabel') or '') or 'Learn with Anil' in (c.get('keyname') or ''))
+    return not _nokey(r)
+
+
+def _nokey(r):
+    """The paper has no official key on the site: its answers are Learn with Anil's own (UPSC EPFO 2025 and 2017, UPSC ESE)."""
+    c, p = r['conf'], r['p']
+    return bool(p.get('nokey') or 'Learn with Anil' in (p.get('alabel') or '') or 'Learn with Anil' in (c.get('keyname') or ''))
 
 
 def lang_page(B, T, L, rows, en, updated, langs=None):
