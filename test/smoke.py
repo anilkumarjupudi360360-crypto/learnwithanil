@@ -1023,6 +1023,21 @@ async def main():
                 if re.search(r'href="/mpsc-group-c/(subjects|q)/', _hh): errors.append(f'hi/topics/{L_["of"]}-pyqs.html: counts Marathi (MPSC) questions')   # the footer links the MPSC home on every page
         if any(L_['of'] == 'telangana-history-culture' for L_ in _tl) and 'href="/te/topics/telangana-history-culture-pyqs.html"' not in open(os.path.join(SITE, 'te', 'ts-police-constable', 'pyqs.html'), encoding='utf-8').read():
             errors.append('te/ts-police-constable/pyqs.html: no link to the Telugu Telangana History topic page')
+        # W4 batch 9 (17 Dec 2026): state topic pages (Telangana movement, AP Reorganisation Act, Karnataka history, geography and economy, Telangana economy);
+        # the Telangana History & Culture page now counts TGPSC Group 1 and 2, the AP History page APPSC Group 2
+        _tsl = {t_['slug'] for t_ in json.load(open(os.path.join(ROOT, 'src', 'topic-pages.json'), encoding='utf-8'))['list']}
+        if 'telangana-movement-state-formation' in _tsl and 'href="/topics/telangana-movement-state-formation-pyqs.html"' not in open(os.path.join(SITE, 'tgpsc-group-2', 'pyqs.html'), encoding='utf-8').read():
+            errors.append('tgpsc-group-2/pyqs.html: no link to the Telangana Movement topic page')
+        if 'karnataka-history' in _tsl and 'href="/topics/karnataka-history-pyqs.html"' not in open(os.path.join(SITE, 'karnataka-fda-sda', 'pyqs.html'), encoding='utf-8').read():
+            errors.append('karnataka-fda-sda/pyqs.html: no link to the Karnataka History topic page')
+        if 'href="/tgpsc-group-1/subjects/' not in open(os.path.join(SITE, 'topics', 'telangana-history-culture-pyqs.html'), encoding='utf-8').read():
+            errors.append('topics/telangana-history-culture-pyqs.html: TGPSC Group 1 questions are not counted')
+        if 'href="/subjects/appsc-group-2-' not in open(os.path.join(SITE, 'topics', 'andhra-pradesh-history-pyqs.html'), encoding='utf-8').read():
+            errors.append('topics/andhra-pradesh-history-pyqs.html: APPSC Group 2 questions are not counted')
+        for f_ in __import__('glob').glob(os.path.join(SITE, '*', 'topics', '*-pyqs.html')):   # 17 Dec 2026: the latest questions of a regional topic page (shown with options) include none whose other options are Learn with Anil's
+            _lt = open(f_, encoding='utf-8').read().split('id="latest"', 1)[-1].split('id="faq"', 1)[0]   # the "asked again" list shows only the answer, so it may name them
+            if re.search(r'href="/(appsc-group-2/)?q/[sm]2019|href="/appsc-group-1/q/p20(19|23)', _lt):
+                errors.append(f'{os.path.relpath(f_, SITE)}: a latest question is an APPSC 2019 / 2023 one whose other options are by Learn with Anil')
         # W1 batches 4-7 (15 Dec 2026): every W1 title within 65 characters ('name' in the entry where the site name is long), stage_text in the lede
         for e_ in json.load(open(os.path.join(ROOT, 'src', 'pyq-pages.json'), encoding='utf-8'))['pages']:
             t1_ = re.search(r'<title>([^<]*)</title>', open(os.path.join(SITE, _gdir.get(e_, e_), 'pyqs.html'), encoding='utf-8').read())

@@ -187,7 +187,8 @@ def page(B, T, rows, updated, alt=None):
         body.append(f'<h2 id="repeated">{esc(name)} questions asked again</h2><p>The same fact was asked again, with the same answer and nearly the same words, '
                     f'in another paper. These are the surest marks: learn them first.</p><ol class="rep">{li}</ol>')
     # 4. latest questions with answers
-    latest = sorted(uniq, key=lambda r: (-int(r['p']['year']), r['conf']['seo'], int(re.sub(r'\D', '', str(r['q']['n'])) or 0)))[:LATEST]
+    # 17 Dec 2026: questions whose other three options are Learn with Anil's ('lwo': APPSC's 2019 keys printed only the answer) come last, and say so
+    latest = sorted(uniq, key=lambda r: (bool(r['q'].get('lwo')), -int(r['p']['year']), r['conf']['seo'], int(re.sub(r'\D', '', str(r['q']['n'])) or 0)))[:LATEST]
     li = ''
     for r in latest:
         q = r['q']
@@ -196,7 +197,8 @@ def page(B, T, rows, updated, alt=None):
         ol = ''.join(f'<li>{"<b>" if i in right else ""}{esc(_plain(o))}{" ✓</b>" if i in right else ""}</li>' for i, o in enumerate(opts))
         li += (f'<li><p><b>{esc(_plain(q["q"]))}</b></p>' + (f'<ol type="a">{ol}</ol>' if ol else '')
                + f'<p class="sm">' + '; '.join(f'<a href="{_qurl(x)}">{esc(_src(B, x))}</a>' for x in r['also'])
-               + (f' · {esc(r["p"].get("alabel") or "Answer by Learn with Anil (no official key)")}' if _nokey(r) else '') + '</p></li>')   # 16 Dec 2026: say whose answer it is
+               + (f' · {esc(r["p"].get("alabel") or "Answer by Learn with Anil (no official key)")}' if _nokey(r) else '')   # 16 Dec 2026: say whose answer it is
+               + (f' · {esc(r["conf"]["board"])}\'s key printed only the answer; the other three options are by Learn with Anil' if q.get('lwo') else '') + '</p></li>')
     own = any(_nokey(r) for r in latest)
     body.append(f'<h2 id="latest">The latest {len(latest)} {esc(name)} questions, with the official answers</h2>'
                 f'<p>The correct option is in bold with ✓, as in the official key'
@@ -522,7 +524,7 @@ def lang_page(B, T, L, rows, en, updated, langs=None):
     latest, per = [], Counter()
     for r in sorted(uniq, key=lambda r: (-int(r['p']['year']), r['conf']['seo'], r['p']['id'], int(re.sub(r'\D', '', str(r['q']['n'])) or 0))):
         k = (r['conf']['id'], r['p']['id'])
-        if per[k] >= LAT_PER_PAPER or len(_plain(r['q']['qt'])) > 600: continue
+        if per[k] >= LAT_PER_PAPER or len(_plain(r['q']['qt'])) > 600 or r['q'].get('lwo'): continue   # 17 Dec 2026: no question whose other options are Learn with Anil's
         latest.append(r); per[k] += 1
         if len(latest) >= LATEST: break
     lede = w['lede'].format(name=name, E=E, N=f'{N:,}', span=span, top=top, rep=rep, L=len(latest))
