@@ -715,23 +715,31 @@ function refBought_(phone, pid) {
 // My Mistakes on every device (Anil, 8 Nov 2026: "1 to 8" — mistakes saved to the student's login so they follow the student).
 // A logged-in student's mistakes, Daily 10 and exam date for one exam: one row per Google account and exam in the 'progress' tab.
 const PROG_HEAD = ['email', 'exam', 'data', 'updated'];
+// 18 Dec 2026: the rows now also carry attempts, test marks, saved results and unfinished tests, so a row is found with a TextFinder
+// on the email column instead of reading the whole tab (3,600+ rows) on every call, and the script lock is held only to add a new row.
+function progRows_(sh, email) {   // [{row, exam, data}] of this account, oldest first
+  const last = sh.getLastRow(); if (last < 2 || !email) return [];
+  const hits = sh.getRange(2, 1, last - 1, 1).createTextFinder(email).matchEntireCell(true).matchCase(false).findAll();
+  return hits.map(h => { const r = h.getRow(), v = sh.getRange(r, 1, 1, 3).getValues()[0]; return {row: r, email: String(v[0]).toLowerCase(), exam: String(v[1]), data: v[2]}; })
+             .filter(x => x.email === String(email).toLowerCase()).sort((a, b) => a.row - b.row);
+}
 function progGet(S, exam) {
-  const v = sheet('progress', PROG_HEAD).getDataRange().getValues();
-  for (let i = v.length - 1; i >= 1; i--) {
-    if (String(v[i][0]) !== S.email || String(v[i][1]) !== exam) continue;
-    let d = null; try { d = JSON.parse(String(v[i][2] || 'null')); } catch (e) {}
-    return {ok: true, data: d};
-  }
-  return {ok: true, data: null};
+  const rows = progRows_(sheet('progress', PROG_HEAD), S.email).filter(x => x.exam === exam);
+  if (!rows.length) return {ok: true, data: null};
+  let d = null; try { d = JSON.parse(String(rows[rows.length - 1].data || 'null')); } catch (e) {}
+  return {ok: true, data: d};
 }
 function progPut(S, exam, data) {
   const s = JSON.stringify(data && typeof data === 'object' ? data : {});
   if (s.length > 45000) return {ok: false, error: 'Too much to save.'};
+  const sh = sheet('progress', PROG_HEAD);
+  let rows = progRows_(sh, S.email).filter(x => x.exam === exam);
+  if (rows.length) { sh.getRange(rows[rows.length - 1].row, 3, 1, 2).setValues([[s, new Date()]]); return {ok: true}; }
   const lock = LockService.getScriptLock(); lock.waitLock(20000);
-  try {
-    const sh = sheet('progress', PROG_HEAD), v = sh.getDataRange().getValues();
-    for (let i = 1; i < v.length; i++) if (String(v[i][0]) === S.email && String(v[i][1]) === exam) { sh.getRange(i + 1, 3, 1, 2).setValues([[s, new Date()]]); return {ok: true}; }
-    sh.appendRow([S.email, exam, s, new Date()]);
+  try {   // first save for this account and exam: look again inside the lock, so two devices saving at once make one row
+    rows = progRows_(sh, S.email).filter(x => x.exam === exam);
+    if (rows.length) sh.getRange(rows[rows.length - 1].row, 3, 1, 2).setValues([[s, new Date()]]);
+    else sh.appendRow([S.email, exam, s, new Date()]);
     return {ok: true};
   } finally { lock.releaseLock(); }
 }

@@ -24,7 +24,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&family=Source+Sans+3:wght@400;500;600;700&family=Noto+Sans+Telugu:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Noto+Sans+Kannada:wght@400;500;600;700&family=Noto+Sans+Gujarati:wght@400;500;600;700&family=Noto+Sans+Oriya:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="/shared/ca0679460540.css">
+<link rel="stylesheet" href="/shared/15969a2d9a98.css">
 
 </head>
 <body>
@@ -189,9 +189,12 @@ function loadQZ(){ try{ const v = JSON.parse(localStorage.getItem(QKEY)||"null")
 // (QZ.tk: "mock:<id>", "mock:<id>:<part>", "test:<paper>", "paper:<paper>"); its run is saved under lwa-<exam>-run-<key> (14 days) so it can be
 // resumed later, and its result goes to S.tres[key] = {last, best, tries}. Mocks too: on Resume the mock is loaded again and the run restored.
 const RUNP = "lwa-"+EKEY+"-run-";
-function runSave(){ if(!QZ || !QZ.tk) return; try{ const q = Object.assign({}, QZ, {used: qzSecs()}); localStorage.setItem(RUNP+QZ.tk, JSON.stringify({QZ:q, at:Date.now()})); }catch(_){} }
+const RUNPREV = {};   // the last run written per test: a render that changes nothing does not count as a change (and is not sent again)
+function runSave(){ if(!QZ || !QZ.tk) return; try{ const q = Object.assign({}, QZ, {used: Math.round(qzSecs())}), js = JSON.stringify(q);
+  if(RUNPREV[QZ.tk]===undefined){ const v = runGet(QZ.tk); RUNPREV[QZ.tk] = v ? JSON.stringify(v.QZ) : ""; }   // after a reload: the saved copy, so its time is kept
+  if(RUNPREV[QZ.tk]===js) return; RUNPREV[QZ.tk] = js; localStorage.setItem(RUNP+QZ.tk, JSON.stringify({QZ:q, at:Date.now()})); }catch(_){} progDirty(); }
 function runGet(tk){ try{ const v = JSON.parse(localStorage.getItem(RUNP+tk)||"null"); if(v && v.QZ && Date.now()-v.at < 14*864e5) return v; }catch(_){} return null; }
-function runDel(tk){ try{ localStorage.removeItem(RUNP+tk); }catch(_){} }
+function runDel(tk){ delete RUNPREV[tk]; try{ localStorage.removeItem(RUNP+tk); }catch(_){} S.rdel = S.rdel || {}; S.rdel[tk] = Date.now(); save(); }   // remembered so the run does not come back from another device
 const runLive = v => !!(v && v.QZ && (Object.keys(v.QZ.ans||{}).length || v.QZ.i>0));
 function runRestore(tk){
   const v = runGet(tk); if(!runLive(v) || !v.QZ.ids.every(id=>QMAP[id])) return false;
@@ -872,11 +875,12 @@ function vAccount(){
   const me = UI.me;
   const devs = ST.session
     ? `<div class="card pad"><h2 class="acct-h">Logged-in devices <span class="muted" style="font-weight:500">(up to 3)</span></h2>${me ? `<ul class="devs">${(me.devices||[]).map(d=>`<li><span><b>${esc(d.name)}</b>${d.current ? ' <span class="pill blue">This device</span>' : ""}<br><span class="muted">Since ${esc(d.since)}${d.seen ? " · last used " + esc(d.seen) : ""}</span></span>${d.current ? "" : `<button class="btn btn-ghost btn-sm" type="button" data-act="logoutdev" data-id="${esc(d.id)}">Log out</button>`}</li>`).join("")}</ul>` : `<p class="muted" style="margin:0">Loading…</p>`}</div>`
-    : gBlock("Link your Google account once: then you log in on a new phone with one tap, stay logged in for 12 months, and can see and remove your devices here.");
+    : gBlock("Link your Google account once: your marks, test results with their analysis, My Mistakes and progress then show on every phone, laptop and the app where you log in with it. You also log in on a new phone with one tap, stay logged in for 12 months, and can see and remove your devices here.");
   const pays = me && (me.payments||[]).length ? `<div class="card pad"><h2 class="acct-h">Payments</h2><ul class="devs">${me.payments.map(x=>`<li><span><b>${esc(x.what)}</b> · ${esc(x.on)}${x.amount ? " · ₹" + esc(String(x.amount)) : ""}<br><span class="muted">${esc(x.id)} · valid till ${esc(fmtDayY(x.until))}</span></span></li>`).join("")}</ul></div>` : "";
   return `<div class="wrap view">${head("My account", esc(ST.name), "")}
     <div class="card pad acct"><p style="margin:0 0 8px"><b>${esc(ST.name)}</b><br>📱 ${esc(ST.phone||"")}<br>✉️ ${esc(ST.email||"")}${ST.district ? `<br>📍 ${esc(ST.district)}` : ""}</p>
-      <p class="muted" style="margin:0 0 10px">${ST.session ? (ST.lm==="email" ? "Logged in with your email" : "Logged in with Google") + " · you stay logged in on this device for 12 months." : "Registered on this device with phone and email."}</p>
+      <p class="muted" style="margin:0 0 10px">${ST.session ? (ST.lm==="email" ? "Logged in with your email" : "Logged in with Google") + " · you stay logged in on this device for 12 months." : "Registered on this device with phone and email. Your marks and progress are kept on this device only."}</p>
+      ${progOn() ? `<p class="muted acct-sync" style="margin:0 0 10px">✓ Your marks, test results with analysis, My Mistakes and progress in ${esc(DATA.examShort||DATA.exam||"this exam")} are saved to this login: they show on every phone, laptop and the app where you log in with ${ST.gmail ? `<b>${esc(ST.gmail)}</b>` : "it"}.${progLast ? ` Last synced ${esc(new Date(progLast).toLocaleTimeString(undefined,{hour:"numeric",minute:"2-digit"}))}.` : ""} <button class="btn btn-ghost btn-sm" type="button" data-act="syncnow">Sync now</button></p>` : ""}
       <div class="row"><a class="btn btn-ghost btn-sm" href="/rrb-ntpc/join/">Edit details</a><button class="btn btn-ghost btn-sm" type="button" data-act="logoutme">Log out of this device</button></div></div>
     ${plan}${inviteCard()}${claim}${devs}${pays}
     <p class="muted" style="font-size:14px">Problem with a payment? <a href="/help.html">Help &amp; grievances</a> · <a href="/delete-account.html">Delete my account</a></p></div>`;
@@ -972,7 +976,7 @@ function route(){
 function render(){
   const bt = document.getElementById("boot"); if(bt) bt.remove();
   const v = route(); const changed = v!==current, prevView = current; current = v;
-  if(QZ){ if(v==="quiz"){ if(awayResume() && prevView!=="quiz") setTimeout(()=>toast("Welcome back. The timer was paused while you were away."), 300); } else if(prevView==="quiz") awayPause(); }
+  if(QZ){ if(v==="quiz"){ if(awayResume() && prevView!=="quiz") setTimeout(()=>toast("Welcome back. The timer was paused while you were away."), 300); } else if(prevView==="quiz"){ awayPause(); if(QZ.tk) progSave(); } }
   if(v!=="join") UI.pending = null;
   if(v!=="quiz") stopTimer();
   const hubCtx = v==="exams" || v==="exam";
@@ -1361,11 +1365,102 @@ function renderMe(){
    Daily 10 and exam date with the login (payments script actions progget / progput), so they follow the student to any phone.
    A question cleared on one device is remembered (S.gone) so it does not come back from another. ---------- */
 const progOn = ()=> !!(PAYC && PAYC.on && PAYC.prog && PAYC.api && ST.session && PAYC.exam);   // PAYC.prog: switched on once the script version with progget/progput is deployed
+/* Everything else follows the login too (a student, 18 Dec 2026: "the progress shows different on both the devices … I tried some
+   questions on laptop and want to analyse on mobile but it doesn't show"). Since then the same row also carries, in a compact form:
+   the questions attempted (qs: paper progress, accuracy, topics), the marks of every test row (t), "Your recent quizzes" (h), the
+   last saved results with their answers (r: "View result & analysis" on any device) and unfinished tests (u: Resume on any device).
+   The whole row stays under the payments script's 45,000-character limit: the newest things go first. */
+const PROG_MAX = 44000;
+function idsEnc(ids){   // ["s2024-1", …, "s2024-150", "x-9"] -> "s2024-1~150,x-9"; null if an id cannot be written this way
+  if(!Array.isArray(ids) || ids.some(id=>typeof id!=="string" || !id || /[,~]/.test(id))) return null;
+  const out = []; let pre = null, a = 0, b = 0;
+  const flush = ()=>{ if(pre!==null) out.push(a===b ? pre+a : pre+a+"~"+b); pre = null; };
+  for(const id of ids){ const m = /^(.*-)(\d+)$/.exec(id);
+    if(m && String(+m[2])===m[2]){ const n = +m[2]; if(pre===m[1] && n===b+1){ b = n; continue; } flush(); pre = m[1]; a = b = n; }
+    else { flush(); out.push(id); } }
+  flush(); return out.join(",");
+}
+function idsDec(s){
+  if(Array.isArray(s)) return s.filter(x=>typeof x==="string");
+  const out = [];
+  for(const t of String(s||"").split(",")){ if(!t) continue; const m = /^(.*-)(\d+)~(\d+)$/.exec(t);
+    if(m){ const a = +m[2], b = +m[3]; if(b < a || b - a > 3000) continue; for(let n = a; n <= b; n++) out.push(m[1]+n); } else out.push(t); }
+  return out;
+}
+function ansEnc(ids, ans){   // one character per question: 0–9 the option picked, R/W self-marked, "-" not answered; null if anything else
+  let s = ""; ans = ans || {};
+  for(const id of ids){ const a = ans[id];
+    if(a===undefined || a===null) s += "-"; else if(Number.isInteger(a) && a >= 0 && a <= 9) s += a; else if(a==="R" || a==="W") s += a; else return null; }
+  return s;
+}
+function ansDec(ids, s){
+  if(s && typeof s==="object") return Object.assign({}, s);
+  const o = {}; s = String(s||"");
+  ids.forEach((id, i)=>{ const c = s[i]; if(c===undefined || c==="-") return; o[id] = /\d/.test(c) ? +c : c; });
+  return o;
+}
+function flagEnc(ids, q){ return ids.map(id=> String((q.chk&&q.chk[id]?1:0) | (q.rev&&q.rev[id]?2:0) | (q.mark&&q.mark[id]?4:0))).join(""); }
+function flagDec(ids, s, q){ q.chk = {}; q.rev = {}; q.mark = {}; s = String(s||""); ids.forEach((id, i)=>{ const f = +s[i]||0; if(f&1) q.chk[id] = true; if(f&2) q.rev[id] = true; if(f&4) q.mark[id] = true; }); }
+function resPack(r){
+  const i = idsEnc(r.ids), a = i!==null ? ansEnc(r.ids, r.ans) : null;
+  return {tk:r.tk||"", ti:r.title||"", mo:r.mode||"", so:r.source||"", i: i!==null ? i : r.ids, a: a!==null ? a : (r.ans||{}), n:r.total||r.ids.length, s:r.secs||0, c:r.c||0, w:r.w||0, k:r.k||0, at:r.at};
+}
+function resUnpack(x){
+  if(!x || !x.at) return null;
+  const ids = idsDec(x.i); if(!ids.length) return null;
+  return {tk:String(x.tk||""), title:String(x.ti||""), mode:String(x.mo||""), source:String(x.so||""), ids, total:+x.n||ids.length, ans:ansDec(ids, x.a), secs:+x.s||0, c:+x.c||0, w:+x.w||0, k:+x.k||0, at:+x.at};
+}
+function resPut(L){ L = L.slice(0, 20); for(let n = L.length; n > 0; n--){ try{ localStorage.setItem(RESK, JSON.stringify(L.slice(0, n))); return; }catch(_){} } }
+function runList(){   // this device's unfinished tests: [{tk, at, QZ}], newest first
+  const L = []; try{ for(let i = 0; i < localStorage.length; i++){ const k = localStorage.key(i); if(!k || k.indexOf(RUNP)!==0) continue; const tk = k.slice(RUNP.length), v = runGet(tk); if(runLive(v)) L.push({tk, at:v.at, QZ:v.QZ}); } }catch(_){}
+  return L.sort((a,b)=>b.at-a.at);
+}
+function runPack(x){
+  const q = x.QZ, i = idsEnc(q.ids), a = i!==null ? ansEnc(q.ids, q.ans) : null; if(i===null || a===null) return null;
+  return {tk:x.tk, at:x.at, ti:q.title||"", mo:q.mode||"", so:q.source||"", i, a, f:flagEnc(q.ids, q), x:q.i||0, u:Math.round(+q.used||0), l:q.limit||0, off:(q.timerOff && !q.away)?1:0, ov:q.overtime?1:0, tp:q.tryPaper||""};
+}
+function runUnpack(x){
+  const ids = idsDec(x.i); if(!ids.length) return null;
+  const q = {title:String(x.ti||""), mode:String(x.mo||""), source:String(x.so||""), ids, i:Math.min(+x.x||0, ids.length-1), ans:ansDec(ids, x.a), t0:0, limit:+x.l||ids.length*60, tryPaper:String(x.tp||""), tk:String(x.tk), timerOff:!!x.off, offAt:0, pausedMs:0, away:false, used:+x.u||0};
+  if(x.ov) q.overtime = true; flagDec(ids, x.f, q); return q;
+}
+function qsPack(budget){   // questions attempted, grouped by paper: {"s2024-": "12c,13w,14c2.1.0"} (newest first while it fits)
+  const all = Object.entries(S.qs||{}).filter(([id, x])=> x && typeof id==="string" && !/[,|]/.test(id)).sort((a,b)=>(b[1].at||0)-(a[1].at||0));
+  const g = {}, qx = {}; let used = 0;
+  for(const [id, x] of all){
+    const c = x.c||0, w = x.w||0, k = x.k||0, L = /^[cwk]$/.test(x.last||"") ? x.last : "";
+    const one = c+w+k===1 && L && x[L]===1, m = /^(.*-)(\d+)$/.exec(id), code = (one ? L : L + c+"."+w+"."+k);
+    if(m && String(+m[2])===m[2]){ const e = m[2]+code; used += e.length + 1 + (g[m[1]] ? 0 : m[1].length + 6); if(used > budget) break; g[m[1]] = g[m[1]] ? g[m[1]]+","+e : e; }
+    else { used += id.length + 20; if(used > budget) break; qx[id] = [c, w, k, L]; }
+  }
+  return {g, qx};
+}
+function qsMergeOne(id, c, w, k, L){
+  if(!id || typeof id!=="string") return false;
+  const x = S.qs[id];
+  if(!x){ if(c+w+k < 1) return false; S.qs[id] = {c, w, k, last:L||undefined, at:0}; if(!L) delete S.qs[id].last; return true; }
+  const tot = (x.c||0)+(x.w||0)+(x.k||0), rt = c+w+k; let ch = false;
+  if(c > (x.c||0)){ x.c = c; ch = true; } if(w > (x.w||0)){ x.w = w; ch = true; } if(k > (x.k||0)){ x.k = k; ch = true; }
+  if(rt > tot && L && x.last!==L){ x.last = L; ch = true; }
+  return ch;
+}
 function progPack(){
   const m = {}, gone = {}, cut = Date.now() - 90*864e5;
   for(const id in S.mistakes){ if(!QMAP[id]) continue; const x = S.mistakes[id]; m[id] = [x.miss||1, x.recall||0, Math.round((x.added||0)/60000)]; }
   for(const id in (S.gone||{})) if(S.gone[id] > cut) gone[id] = Math.round(S.gone[id]/60000);
-  return {v:1, m, gone, d: S.daily||null, ed: P.examDate||""};
+  const o = {v:2, m, gone, d: S.daily||null, ed: P.examDate||""};
+  const size = ()=> JSON.stringify(o).length;
+  const t = {}; for(const tk in (S.tres||{})){ const e = S.tres[tk]; if(!e || !e.last) continue;
+    const arr = r=> [r.c||0, r.w||0, r.k||0, r.n||0, +r.at||0, r.secs||0, r.mode||""];
+    t[tk] = [e.tries||1, arr(e.last), (e.best && e.best.at!==e.last.at) ? arr(e.best) : 0]; }
+  o.t = t; o.h = (S.history||[]).slice(0, 12).map(h=>[+h.at||0, h.title||"", h.n||0, h.c||0, h.w||0, h.k||0, h.secs||0]);
+  const rd = {}, rcut = Date.now() - 14*864e5; for(const tk in (S.rdel||{})) if(S.rdel[tk] > rcut) rd[tk] = S.rdel[tk];
+  o.rd = rd;
+  if(size() > PROG_MAX){ o.h = []; o.t = {}; return o; }   // a huge mistakes book (rare): keep at least that, as before
+  o.u = []; for(const x of runList().slice(0, 3)){ const p = runPack(x); if(!p) continue; o.u.push(p); if(size() > PROG_MAX - 6000){ o.u.pop(); break; } }
+  o.r = []; for(const x of resList().slice(0, 8)){ o.r.push(resPack(x)); if(size() > PROG_MAX - 4000){ o.r.pop(); break; } }
+  const q = qsPack(PROG_MAX - size() - 200); o.qs = q.g; if(Object.keys(q.qx).length) o.qx = q.qx;
+  return o;
 }
 function progMerge(d){
   if(!d || typeof d!=="object") return false;
@@ -1379,15 +1474,95 @@ function progMerge(d){
   for(const id in S.mistakes) if((S.gone[id]||0) > (S.mistakes[id].added||0)){ delete S.mistakes[id]; ch = true; }
   if(d.d && d.d.d && (!S.daily || d.d.d > S.daily.d)){ S.daily = d.d; ch = true; }
   if(d.ed && !P.examDate){ P.examDate = d.ed; savePrefs(); ch = true; }
+  try{   // the parts added on 18 Dec 2026 (an older page sends none of them)
+    if(d.qs && typeof d.qs==="object") for(const pre in d.qs){ for(const e of String(d.qs[pre]||"").split(",")){
+      const m = /^(\d+)([cwk]?)(?:(\d+)\.(\d+)\.(\d+))?$/.exec(e); if(!m) continue;
+      const L = m[2], c = m[3]!==undefined ? +m[3] : (L==="c"?1:0), w = m[3]!==undefined ? +m[4] : (L==="w"?1:0), k = m[3]!==undefined ? +m[5] : (L==="k"?1:0);
+      if(qsMergeOne(pre+m[1], c, w, k, L)) ch = true; } }
+    if(d.qx && typeof d.qx==="object") for(const id in d.qx){ const a = d.qx[id]; if(Array.isArray(a) && qsMergeOne(id, +a[0]||0, +a[1]||0, +a[2]||0, /^[cwk]$/.test(a[3]||"") ? a[3] : "")) ch = true; }
+    if(d.t && typeof d.t==="object"){ S.tres = S.tres || {};
+      const un = a=> Array.isArray(a) ? {c:+a[0]||0, w:+a[1]||0, k:+a[2]||0, n:+a[3]||0, at:+a[4]||0, secs:+a[5]||0, mode:String(a[6]||"")} : null;
+      for(const tk in d.t){ const a = d.t[tk]; if(!Array.isArray(a)) continue; const last = un(a[1]); if(!last) continue; const best = un(a[2]) || last, o = S.tres[tk];
+        if(!o || !o.last){ S.tres[tk] = {last, best, tries:+a[0]||1}; ch = true; continue; }
+        if(last.at > (+o.last.at||0)){ o.last = last; ch = true; }
+        if(!o.best || best.c > o.best.c){ o.best = best; ch = true; }
+        if((+a[0]||1) > (o.tries||1)){ o.tries = +a[0]; ch = true; } } }
+    if(Array.isArray(d.h) && d.h.length){
+      const have = new Set((S.history||[]).map(h=>+h.at)), add = [];
+      for(const a of d.h){ if(!Array.isArray(a) || !+a[0] || have.has(+a[0])) continue; have.add(+a[0]); add.push({at:+a[0], title:String(a[1]||""), n:+a[2]||0, c:+a[3]||0, w:+a[4]||0, k:+a[5]||0, secs:+a[6]||0}); }
+      if(add.length){ S.history = (S.history||[]).concat(add).sort((a,b)=>b.at-a.at).slice(0, 12); ch = true; } }
+    S.rdel = S.rdel || {};
+    if(d.rd && typeof d.rd==="object") for(const tk in d.rd){ const t = +d.rd[tk]||0; if(t > (S.rdel[tk]||0)) S.rdel[tk] = t; }
+    if(Array.isArray(d.r) && d.r.length){
+      const L = resList(), have = new Set(L.map(x=>+x.at)); let n = 0;
+      for(const x of d.r){ if(!x || have.has(+x.at)) continue; const r = resUnpack(x); if(!r) continue; have.add(r.at); L.push(r); n++; }
+      if(n){ L.sort((a,b)=>b.at-a.at); resPut(L); ch = true;
+        // the history row for a result made on another device, if that history entry was not sent (older pages)
+        const hv = new Set((S.history||[]).map(h=>+h.at));
+        for(const r of L.slice(0, 12)) if(!hv.has(+r.at)) S.history.push({at:r.at, title:r.title, n:r.ids.length, c:r.c, w:r.w, k:r.k, secs:r.secs});
+        S.history = S.history.sort((a,b)=>b.at-a.at).slice(0, 12); } }
+    if(Array.isArray(d.u)) for(const x of d.u){
+      if(!x || !x.tk || !/^[a-z]+:[A-Za-z0-9:_.-]+$/.test(String(x.tk)) || Date.now() - (+x.at||0) > 14*864e5) continue;
+      const tk = String(x.tk), at = +x.at;
+      if(QZ && QZ.tk===tk) continue;   // the test open on this screen right now wins
+      const tr = S.tres && S.tres[tk]; if(tr && tr.last && tr.last.at >= at) continue;   // finished after that, somewhere
+      if((S.rdel[tk]||0) >= at) continue;   // started again or thrown away after that
+      const mine = runGet(tk); if(mine && mine.at >= at) continue;
+      const q = runUnpack(x); if(!q) continue;
+      try{ localStorage.setItem(RUNP+tk, JSON.stringify({QZ:q, at})); ch = true; }catch(_){}
+    }
+    for(const x of runList()){   // a test left half-way here but finished (or started again) on another device: no longer "in progress" here
+      const tk = x.tk, tr = S.tres && S.tres[tk];
+      if(!((tr && tr.last && tr.last.at >= x.at) || (S.rdel[tk]||0) > x.at)) continue;
+      if(QZ && QZ.tk===tk){ if(current==="quiz") continue; QZ = null; try{ localStorage.removeItem(QKEY); }catch(_){} }
+      delete RUNPREV[tk]; try{ localStorage.removeItem(RUNP+tk); }catch(_){} ch = true;
+    }
+  }catch(_){}
   if(ch) save();
   return ch;
 }
-let progT = null;
-function progSave(){ if(!progOn()) return; clearTimeout(progT); progT = setTimeout(()=>{ payCall({action:"progput", exam:PAYC.exam, data:progPack()}).catch(()=>{}); }, 1500); }
-async function progLoad(){
-  if(!progOn()) return;
-  try{ const r = await payCall({action:"progget", exam:PAYC.exam}); if(r && r.ok){ if(progMerge(r.data)) render(); progSave(); } }catch(_){}
+// Saving: a short wait after each change, then read the account's copy, merge, and write back only if something is new. When the page
+// is hidden (another app, phone locked, laptop tab changed) unsaved changes are sent at once. Coming back after a minute or more reads again.
+let progT = null, progBusy = null, progAgain = false, progGen = 0, progDone = 0, progAt = 0, progLast = 0;
+function progSave(){ if(!progOn()) return; progGen++; clearTimeout(progT); progT = setTimeout(()=>progSync(), 1500); }
+function progDirty(){ if(progOn()) progGen++; }   // a change that waits for the next save (an answer in a running test)
+async function progSync(){
+  if(!progOn()) return false;
+  if(progBusy){ progAgain = true; return progBusy; }
+  clearTimeout(progT);
+  progBusy = (async()=>{
+    let ok = false;
+    try{
+      const r = await payCall({action:"progget", exam:PAYC.exam});
+      if(!r || !r.ok) return false;
+      progAt = Date.now();
+      if(progMerge(r.data) && current!=="quiz") render();
+      const gen = progGen, mine = progPack();
+      if(gen!==progDone || JSON.stringify(mine)!==JSON.stringify(r.data||null)){
+        const w = await payCall({action:"progput", exam:PAYC.exam, data:mine});
+        if(w && w.ok){ if(progDone < gen) progDone = gen; ok = true; }
+      } else ok = true;
+      if(ok) progLast = Date.now();
+    }catch(_){}
+    return ok;
+  })();
+  const ok = await progBusy; progBusy = null;
+  if(progAgain){ progAgain = false; progSync(); }
+  return ok;
 }
+const progLoad = ()=> progSync();
+function progFlush(){   // the page is going out of sight: send unsaved changes now, without waiting for an answer
+  if(!progOn() || progGen===progDone) return;
+  clearTimeout(progT);
+  const gen = progGen, body = JSON.stringify({action:"progput", exam:PAYC.exam, data:progPack(), session:ST.session});
+  const send = ka=> fetch(PAYC.api, {method:"POST", headers:{"Content-Type":"text/plain;charset=utf-8"}, body, keepalive:ka});
+  try{ send(true).catch(()=>send(false)).then(()=>{ if(progDone < gen) progDone = gen; progLast = Date.now(); }).catch(()=>{}); }catch(_){}
+}
+document.addEventListener("visibilitychange", ()=>{
+  if(document.hidden) progFlush();
+  else if(progOn() && Date.now() - progAt > 60e3) progSync();
+});
+addEventListener("pagehide", progFlush);
 const goneMark = id=>{ S.gone = S.gone || {}; S.gone[id] = Date.now(); };
 function renderHomeDynamic(){
   renderMe();
@@ -1762,6 +1937,10 @@ function resultExtra(r){
     return `<section class="card trycta"><p><b>You tried 10 questions of ${esc(p.short||p.title)}.</b> ${(passOK("pyq") || paperFree(p.id)) ? "Attempt the full paper now." : `Register once and get the ₹${PAYC ? PAYC.pyq.price : 149} All-in-One Pass to attempt all ${p.count} questions, with explanations, and every other paper.`}</p><button class="btn btn-primary" type="button" data-act="paperpractice" data-paper="${p.id}">${(passOK("pyq") || paperFree(p.id)) ? "Attempt the full paper" : "Unlock the full paper"}</button></section>`; }
   return "";
 }
+function syncTip(){   // a registered student without a Google login keeps results on this device only (18 Dec 2026)
+  if(!ST.name || ST.session || !GID || !(PAYC && PAYC.prog)) return "";
+  return `<p class="sync-tip">📱💻 This result is saved on this device only. To see your marks, test analysis and progress on your phone, laptop and the app, log in with the same Google account on each one: <a href="#account">My account → Continue with Google</a>.</p>`;
+}
 function vResult(){
   const r = LAST, n = r.ids.length, acc = pct(r.c, n) || 0;
   const C = 2*Math.PI*54, dash = (acc/100)*C;
@@ -1787,7 +1966,7 @@ function vResult(){
         <p class="muted" style="font-size:15px">${r.total && r.total>n? `You answered ${n} of ${r.total} questions; the rest were not counted. `:""}${r.added?`<b style="color:var(--ink)">${r.added} question${r.added===1?"":"s"}</b> added to My Mistakes. `:""}${r.mastered? `<b style="color:var(--good)">${r.mastered}</b> cleared from My Mistakes after two correct answers in a row. `:""}${!r.added&&!r.mastered&&!r.past? "No new mistakes from this quiz.":""}</p>
       </div>
     </section>
-    ${r.past ? `<p class="muted" style="margin:-6px 0 12px;font-size:14px">Saved result · ${esc(new Date(r.at).toLocaleString(undefined,{day:"numeric",month:"short",hour:"numeric",minute:"2-digit"}))}</p>` : ""}
+    ${r.past ? `<p class="muted" style="margin:-6px 0 12px;font-size:14px">Saved result · ${esc(new Date(r.at).toLocaleString(undefined,{day:"numeric",month:"short",hour:"numeric",minute:"2-digit"}))}</p>` : ""}${syncTip()}
     ${goodScore(r) && !r.past ? happyCard(r) : ""}${rankLine(r)}${r.past ? "" : resultExtra(r)}
     ${upsellCard()}
     ${goodScore(r) ? "" : shareBlock()}
@@ -2539,6 +2718,7 @@ document.addEventListener("click", e=>{
     case "paperpractice": { const p=PMAP[b.dataset.paper]; startQuiz(QS.filter(q=>q.p===p.id).map(q=>q.id), p.title, "practice", "paper", p.mins, "paper:"+p.id); break; }
     case "papertest": { const p=PMAP[b.dataset.paper]; startQuiz(QS.filter(q=>q.p===p.id && isMCQ(q)).map(q=>q.id), p.title+" · Timed test", "test", "paper", p.mins, "test:"+p.id); break; }
     case "viewres": openResult(b.dataset.at); break;
+    case "syncnow": { b.disabled = true; toast("Syncing…"); progSync().then(ok=>{ toast(ok ? "Done: this device is up to date." : "Could not sync. Please check your internet and try again."); if(current==="account") render(); }); break; }
     case "resumetest": { if(!runRestore(b.dataset.tk)) toast("That test could not be resumed. Please start it again."); break; }
     case "pick": { const id=QZ.ids[QZ.i]; const j=+b.dataset.i; delete QZ.chk[id]; if(QZ.ans[id]===j) delete QZ.ans[id]; else QZ.ans[id]=j; render(); break; }   // practice and test alike: answers are marked only after submit
     case "check": { const id=QZ.ids[QZ.i]; if(QZ.ans[id]===undefined) return; QZ.chk[id]=true; render(); break; }

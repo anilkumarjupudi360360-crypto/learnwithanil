@@ -8,7 +8,13 @@ function makeEnv() {
     const rows = [];
     return {rows, appendRow: r => rows.push(r.slice()), setFrozenRows: () => {},
       getDataRange: () => ({getValues: () => rows.map(r => r.slice())}),
-      getRange: (r, c, nr, nc) => ({setValue: v => { rows[r - 1][c - 1] = v; }, setValues: vs => { vs[0].forEach((v, k) => { rows[r - 1][c - 1 + k] = v; }); }})};
+      getLastRow: () => rows.length,
+      getRange: (r, c, nr, nc) => ({setValue: v => { rows[r - 1][c - 1] = v; }, setValues: vs => { vs[0].forEach((v, k) => { rows[r - 1][c - 1 + k] = v; }); },
+        getValues: () => rows.slice(r - 1, r - 1 + (nr || 1)).map(x => x.slice(c - 1, c - 1 + (nc || 1))),
+        createTextFinder: t => { const f = {cell: false, cs: true, matchEntireCell: x => { f.cell = x; return f; }, matchCase: x => { f.cs = x; return f; },
+          findAll: () => { const out = []; for (let i = r - 1; i < r - 1 + (nr || 1) && i < rows.length; i++) for (let j = c - 1; j < c - 1 + (nc || 1); j++) {
+            const a = String(rows[i][j] == null ? '' : rows[i][j]), b = String(t), A = f.cs ? a : a.toLowerCase(), B = f.cs ? b : b.toLowerCase();
+            if (f.cell ? A === B : A.indexOf(B) >= 0) out.push({getRow: () => i + 1}); } return out; }}; return f; }})};
   }
   const props = {SHEET_ID: 'x', INSTAMOJO_CLIENT_ID: 'id', INSTAMOJO_CLIENT_SECRET: 'sec', INSTAMOJO_SALT: 'salt', GOOGLE_CLIENT_ID: 'gid.apps'};
   const im = {payments: {}}, tokens = {}, cache = new Map(), mail = {quota: 100, sent: [], fail: false};
@@ -61,6 +67,12 @@ const passRow = (phone, email, pid) => [new Date(), phone, 'all', 'pyq', '2027-1
   ok(E.call({action: 'progget', session: o}).data === null, "another account cannot read it");
   ok(!E.call({action: 'progput', session: a, data: {m: {x: 'y'.repeat(46000)}}}).ok, 'too large is refused');
   ok(E.sheets.progress.rows.length === 2, 'one row per account and exam');
+  // 18 Dec 2026: rows are found with a text finder; other accounts' rows in between do not get in the way
+  E.sheets.progress.rows.push(['someone@x.com', 'appsc-group-2', '{"m":{}}', new Date()]);
+  ok(E.call({action: 'progput', session: a, exam: 'ts-police-si', data: {v: 2, qs: {'s2024-': '1c,2w'}}}).ok, 'a second exam for the same account');
+  ok(E.call({action: 'progget', session: b, exam: 'ts-police-si'}).data.qs['s2024-'] === '1c,2w', 'second exam read back on device 2');
+  ok(E.call({action: 'progput', session: a, data: {v: 2, r: [{at: 1}]}}).ok && E.call({action: 'progget', session: b}).data.r[0].at === 1, 'first exam updated in place');
+  ok(E.sheets.progress.rows.length === 4, 'still one row per account and exam');
 }
 { // new student: Google, phone, no pass
   const E = makeEnv();
