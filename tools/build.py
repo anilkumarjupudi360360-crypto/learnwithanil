@@ -11396,7 +11396,7 @@ MOCK_PACKS = {
                               'Every other question is in English and Telugu, with a 100–200-word explanation in both. Your score, accuracy and '
                               'topic-wise analysis come after each mock. Mock 1 is free: register once and take it. Writing the SI exam too? '
                               'Mission Khaki AP (SI) is in the same All-in-One Pass.'],
-                       mocks=[dict(id=f'bk-appcmk-{i}', name=f'Mock {i}', qn=200, mins=180, live=(i <= 9), free=(i == 1),   # Mocks 8-9 all-new (18 Dec 2026); Mocks 6-7 all-new questions (13 Dec 2026); Mock 1 on 22 Nov 2026; Mock 2 (PYQ-based: AP PC 2023 / TS PC questions) on 23 Nov 2026; Mock 3 (PYQ-based) on 3 Dec 2026
+                       mocks=[dict(id=f'bk-appcmk-{i}', name=f'Mock {i}', qn=200, mins=180, live=(i <= 10), free=(i == 1),   # Mocks 8-10 all-new (18 Dec 2026); Mocks 6-7 all-new questions (13 Dec 2026); Mock 1 on 22 Nov 2026; Mock 2 (PYQ-based: AP PC 2023 / TS PC questions) on 23 Nov 2026; Mock 3 (PYQ-based) on 3 Dec 2026
                                    parts=[('eng', 'English', ['eng']), ('ari', 'Arithmetic', ['ari']), ('rea', 'Reasoning', ['rea']),
                                           ('gs', 'General Studies', ['sci', 'ih', 'ap', 'geo', 'pol', 'eco', 'cur'])]) for i in range(1, 11)]),
   # Anil, 8 Nov 2026: EO Grade-III test series from the site's own previous questions (tools/eo_mocks.py), full-length and sectional.
