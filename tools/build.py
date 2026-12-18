@@ -11962,7 +11962,7 @@ MOCK_PACKS = {
                                     seo_title='Jaladhara Paper 1 GS & Paper 2 CSE Test Series', seo_what='Paper 2 Computer Science & IT', seo_other='Paper 1 General Studies'),
                           series_unit='mocks',
                           about=['Jaladhara CSE (Paper 2, Computer Science Engineering & Information Technology): new questions written by Learn with Anil, each built '
-                                 'on a question TSPSC asked in its 2015 Paper 2 CS & IT (the explanation names that question), in the same subject mix: computer '
+                                 'on a question TSPSC asked in its 2015 Paper 2 CS & IT (the explanation names that question), in the same subject mix. From Mock 2 the questions are set at GATE CS level, in the style of recent all-India CS exams (GATE, ISRO Scientist/Engineer, UGC-NET CS), including newer topics such as IPv6, QUIC and TLS 1.3, RISC-V and NoSQL. Subjects: computer '
                                  'networks, discrete mathematics, algorithms, theory of computation and compilers, computer organisation, operating systems, '
                                  'databases and data mining, programming, engineering mathematics, software engineering, digital logic, data structures and web '
                                  'technologies. 150 questions, 300 marks, 150 minutes, in English as in the real Paper 2; numericals and code are worked step by step.',
@@ -11979,7 +11979,7 @@ MOCK_PACKS = {
                                              ('geo', 'Geography & Environment', ['geo', 'env']), ('sci', 'General Science', ['sci']),
                                              ('cur', 'Current Affairs', ['cur']), ('eng', 'English', ['eng']), ('rea', 'Reasoning', ['rea'])]) for i in range(1, 6)]
                                + [dict(id=f'bk-hmcs-{i}', name=f'Mock {i} · CS & IT', group=f'Mock {i}', track='cse-tests', series='Jaladhara CSE', extra=True,
-                                       qn=150, mins=150, live=(i <= 1),   # Mock 1 on 14 Dec 2026
+                                       qn=150, mins=150, live=(i <= 3),   # Mock 1 on 14 Dec 2026; Mocks 2-3 (GATE-level) on 18 Dec 2026 (Anil)
                                        parts=[('math', 'Discrete & Engineering Mathematics', ['dms', 'emt']), ('hw', 'Digital Logic & Computer Organisation', ['dld', 'coa']),
                                               ('prog', 'Programming, Data Structures & Algorithms', ['prg', 'dst', 'alg']), ('toc', 'Theory of Computation & Compilers', ['toc']),
                                               ('os', 'Operating Systems', ['ops']), ('db', 'Databases & Data Mining', ['dbm']), ('cn', 'Computer Networks', ['cnw']),
