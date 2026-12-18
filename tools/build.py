@@ -11364,7 +11364,7 @@ MOCK_PACKS = {
                        about=['Built on real police exam questions: Telangana Police (TSLPRB) SI papers with their official final keys, '
                               'Learn with Anil\'s own Mission Khaki mock questions and APPSC questions on Andhra history, plus new questions on '
                               'Andhra Pradesh geography, economy and schemes. Each real question\'s explanation says which paper it came from. '
-                              'Nothing Telangana-specific is asked. Mocks 6, 7 and 8 are all-new questions written for this series in SLPRB\'s '
+                              'Nothing Telangana-specific is asked. Mocks 6 to 9 are all-new questions written for this series in SLPRB\'s '
                               'pattern and subject weightage.',
                               'Paper I: Arithmetic 55 and Reasoning & Mental Ability 45. Paper II: General Science 18, Current Affairs 25 '
                               '(2025–26), Indian History 15, Andhra Pradesh 8, Indian Polity 12, Indian Economy 9 and Geography 13, as in SLPRB\'s '
@@ -11374,10 +11374,10 @@ MOCK_PACKS = {
                               'previous-papers page.'],
                        mocks=[m for i in range(1, 11) for m in (
                            dict(id=f'bk-apsimk-{i}a', name=f'Mock {i} · Paper I (Arithmetic & Reasoning)', group=f'Mock {i}', qn=100, mins=180,
-                                live=(i <= 8), free=(i == 1),   # Mock 8 (all-new questions) on 18 Dec 2026, Anil: "upload one test at a time"; Mocks 6-7 (all-new questions, Anil 13 Dec 2026: "prepare new questions"); Mocks 4-5 on 8 Dec 2026 (from TS SI/PC Mission Khaki + APPSC Group mock questions); Mock 1 on 22 Nov 2026; Mock 2 (PYQ-based: AP SI 2023 / TS SI questions) on 23 Nov 2026; Mock 3 (same, PYQ-based) on 3 Dec 2026
+                                live=(i <= 9), free=(i == 1),   # Mock 9 (all-new) on 18 Dec 2026; Mock 8 (all-new questions) on 18 Dec 2026, Anil: "upload one test at a time"; Mocks 6-7 (all-new questions, Anil 13 Dec 2026: "prepare new questions"); Mocks 4-5 on 8 Dec 2026 (from TS SI/PC Mission Khaki + APPSC Group mock questions); Mock 1 on 22 Nov 2026; Mock 2 (PYQ-based: AP SI 2023 / TS SI questions) on 23 Nov 2026; Mock 3 (same, PYQ-based) on 3 Dec 2026
                                 parts=[('ari', 'Arithmetic', ['ari']), ('rea', 'Reasoning & Mental Ability', ['rea'])]),
                            dict(id=f'bk-apsimk-{i}b', name=f'Mock {i} · Paper II (General Studies)', group=f'Mock {i}', qn=100, mins=180,
-                                live=(i <= 8), free=(i == 1),
+                                live=(i <= 9), free=(i == 1),
                                 parts=[('sci', 'General Science', ['sci']), ('cur', 'Current Affairs', ['cur']), ('his', 'History & Andhra Pradesh', ['ih', 'ap']),
                                        ('pol', 'Indian Polity', ['pol']), ('eco', 'Indian Economy', ['eco']), ('geo', 'Geography', ['geo'])]))]),
   'ap-police-constable': dict(id='bk-appcmk', name='Mission Khaki AP – Constable', price=149, src='ap-police-constable-mocks', dir='ap-police-constable',
