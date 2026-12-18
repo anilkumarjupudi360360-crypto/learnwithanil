@@ -77,6 +77,7 @@ NO_BOOKLET = {'kea-ao-aao': {'a17s'}}
 MOCK_NOTE = {   # series not made of new questions only: what the booklet's note says instead
     'ukpsc-lower-pcs': 'New questions written by Learn with Anil, each built on a question UKPSC asked in its Lower PCS Prelims 2024 and 2021 or RO/ARO Prelims 2023 papers (the explanation names that previous question), in the weightage of the real paper',
     'mppsc-state-service': 'New questions written by Learn with Anil, each built on a question MPPSC asked in its State Service Prelims 2024, 2025 and 2026 Paper I (the explanation names that previous question), in Hindi and English',
+    'kea-ao-aao': 'New questions written by Learn with Anil, each built on a question of the Agricultural Officer 2017 Specific Paper (the explanation names that previous question), in the subject mix of the real paper',
     'olm': 'New questions written by Learn with Anil, each built on a real previous question from an official exam paper (the explanation names that question), in our pattern for the OLM CBT',
     'appsc-eo': 'Built from real APPSC questions (EO Grade-III, AMVI and other APPSC papers) with APPSC\'s official answers, mixed in the proportions APPSC asks',
     'appsc-group-2': 'History, Geography and Mental Ability are real questions from APPSC\'s other papers with the official answers; Indian Society and Current Affairs are new questions written by Learn with Anil',

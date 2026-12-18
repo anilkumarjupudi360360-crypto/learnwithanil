@@ -1342,6 +1342,11 @@ def FAQ_KAO(total, npapers):
       ('How many posts are there?',
        'KEA\'s revised notification of 17 December 2026 for the rest of Karnataka (RPC) lists 1,082 posts: Agriculture Officer 71 + 2 backlog (85%) and 13 (15%); '
        'Assistant Agriculture Officer 847 (85%) and 149 (15%). Kalyana Karnataka posts are notified separately. Online applications run until 31 December 2026.'),
+      ('Is there a KEA AO & AAO mock test series?',   # Annadata AO-AAO, 18 Dec 2026
+       'Yes: <a href="/kea-ao-aao/mock-test.html">Annadata AO-AAO</a>, Learn with Anil\'s test series for the 2027 written exam. Mock 1 is a full-length '
+       'Paper-2 Specific Paper for the 85% posts (B.Sc Agriculture): 100 new questions in 2 hours, 300 marks with 0.75 cut for a wrong answer, in English, '
+       'with an explanation for every answer. Every question is built on a question of the Agricultural Officer 2017 Specific Paper on this page, and every '
+       'subject can also be taken as a sectional test. It is in the same ₹149 All-in-One Pass.'),
       ('Do I need to register?',
        'Only once, and it is free. Before your first quiz or test you enter your name, phone, email and district one time; after that one ₹149 '
        'All-in-One Pass opens the previous papers of every exam for 12 months. There is no password.'),
@@ -11565,6 +11570,32 @@ MOCK_PACKS = {
                        dict(id=f'bk-kasmk-{i}b', name=f'Test {i} · Paper-II', group=f'Test {i}', qn=100, mins=120, live=(i <= 1),
                             parts=[('gs', 'General Studies (Karnataka & current affairs)', ['cur', 'his', 'geo', 'eco', 'pol']),
                                    ('sci', 'Science, Technology & Environment', ['sci', 'env']), ('apt', 'General Mental Ability', ['apt'])]))]),
+  # Anil, 18 Dec 2026 (a student's request): "upload pyqs first...then start test series and add 1st test" (KEA AO & AAO). Name "Annadata AO-AAO" (his pick;
+  # ಅನ್ನದಾತ, the one who gives food: the farmer). Mock 1 = Paper-2 Specific Paper for the 85% posts (B.Sc Agriculture), his pick: 100 questions, 2 hours,
+  # 300 marks, 0.75 negative, English (the Specific Paper is printed in English). Slot n is built on Q n of the Agricultural Officer 2017 Specific Paper
+  # (slots 6, 10, 23, 87, whose 2017 question is not on the site, on the same topic); writer + independent blind-checker helper agents; answers 25 per
+  # option. Ids start with "bk-" (any paid All-in-One Pass holder; no payments-script change). Private source /home/claude/kao/mock (plan, chk/, secret/).
+  'kea-ao-aao': dict(id='bk-andmk', name='Annadata AO-AAO', price=149, src='kea-ao-aao-mocks', dir='kea-ao-aao', langs='English',
+                   title='Annadata AO-AAO – KEA Agriculture Officer & Assistant Agriculture Officer Mock Test Series',
+                   summary='Full-length KEA AO & AAO mock tests for the 24 January 2027 written exam, starting with Paper-2 Specific Paper (B.Sc Agriculture, '
+                           '85% posts): 100 questions in 2 hours, in English, with an explanation for every answer. Every subject can also be taken on its '
+                           'own as a sectional test.',
+                   about=['Every question is built on a question of the Agricultural Officer Specific Paper of 30 July 2017 (the last AO exam, conducted by '
+                          'KEA): the same subject and topic from a new angle, freshly written, and its explanation names the 2017 question it builds on. '
+                          'About one question in four is in KEA\'s newer styles (statements, match the following, arrange in order). Practise the real '
+                          'papers on the previous-papers page.',
+                          'Each Paper-2 mock follows the 2017 paper\'s subject mix: soil science, horticulture, agronomy, plant pathology, agricultural '
+                          'engineering, economics, entomology, genetics and plant breeding, extension, microbiology, crop physiology, biotechnology, animal '
+                          'science, seed science and the rest of the 85% syllabus. 300 marks in 2 hours; the real exam deducts 0.75 for a wrong answer, so '
+                          'skip blind guesses.',
+                          'Questions and explanations are in English, as the Specific Paper is. Your score, accuracy and topic-wise analysis come after each mock.'],
+                   mocks=[dict(id=f'bk-andmk-{i}', name=f'Mock {i} · Paper-2 Specific Paper', qn=100, mins=120, live=(i <= 1),   # Mock 1 on 18 Dec 2026
+                               parts=[('agro', 'Agronomy & General Agriculture', ['agro', 'gagr']), ('soil', 'Soil Science & Microbiology', ['soil', 'micro']),
+                                      ('hort', 'Horticulture & Forestry', ['hort', 'fors']), ('prot', 'Entomology, Pathology & Apiculture', ['ento', 'path', 'api']),
+                                      ('gpb', 'Genetics, Breeding, Seed, Biotechnology & Physiology', ['gpb', 'seed', 'biot', 'phys']),
+                                      ('econ', 'Economics, Statistics & Extension', ['aeco', 'amkt', 'stat', 'extn']),
+                                      ('eng', 'Agricultural Engineering', ['aeng']), ('anim', 'Animal Science & Food Science', ['anim', 'food', 'seri'])])
+                          for i in range(1, 11)]),
   # Anil, 23 Nov 2026: "start mock test series for karnataka SI based on pyqs.... Name the test series.... And add one test".
   # Name "Rakshaka PSI" (ರಕ್ಷಕ, protector). KSP PSI (Civil) Paper-2 pattern: 100 questions, 90 minutes, 150 marks, 0.375 negative, Kannada +
   # English. Subject mix = the average of KSP's six real Paper-2s on the site (595 PYQs); every question is built on one of those PYQs
@@ -12381,7 +12412,7 @@ EXAM_NOTIF = {
     'ssc-gd': 'ssc-gd-constable-2027-notification.html', 'rrb-ntpc': 'rrb-ntpc-2026-notification.html',
     'rpf-si': 'rpf-si-notification-2026.html', 'rpf-constable': 'rpf-constable-notification-2026.html',
     'tnpsc-group-4': 'tnpsc-group-4-notification-2026.html', 'karnataka-fda-sda': 'kea-fda-sda-notification-2026.html',
-    'karnataka-gpstr': 'karnataka-teacher-recruitment-notification-2026.html', 'karnataka-cst': 'karnataka-teacher-recruitment-notification-2026.html', 'karnataka-police-si': 'karnataka-psi-notification-2026.html', 'kpsc-kas': 'kpsc-kas-notification-2026.html', 'karnataka-police-constable': 'ksp-constable-recruitment-2026.html', 'mpsc-group-c': 'mpsc-group-c-notification-2026.html', 'gsssb-cce': 'gsssb-cce-notification-2026.html',
+    'karnataka-gpstr': 'karnataka-teacher-recruitment-notification-2026.html', 'karnataka-cst': 'karnataka-teacher-recruitment-notification-2026.html', 'kea-ao-aao': 'kea-ao-aao-notification-2026.html', 'karnataka-police-si': 'karnataka-psi-notification-2026.html', 'kpsc-kas': 'kpsc-kas-notification-2026.html', 'karnataka-police-constable': 'ksp-constable-recruitment-2026.html', 'mpsc-group-c': 'mpsc-group-c-notification-2026.html', 'gsssb-cce': 'gsssb-cce-notification-2026.html',
     'uppsc-ro-aro': 'uppsc-ro-aro-notification-2026.html', 'upsssc-inter-level': 'upsssc-inter-level-notification-2026.html',
     'ugc-net': 'ugc-net-december-2026-notification.html',
     'ukpsc-lower-pcs': 'ukpsc-lower-pcs-notification-2026.html', 'cg-vyapam-group-2': 'cg-vyapam-group-2-notification-2026.html',

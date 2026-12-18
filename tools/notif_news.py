@@ -1202,6 +1202,53 @@ NEW['karnataka-psi-notification-2026.html'] = dict(   # Anil, 22 Nov 2026: Karna
     ])
 ASOF_PAGE['karnataka-psi-notification-2026.html'] = KP_ASOF
 
+KAO_ASOF = '18 December 2026'
+NEW['kea-ao-aao-notification-2026.html'] = dict(   # Anil, 18 Dec 2026: KEA AO & AAO PYQs + Annadata AO-AAO mocks. Facts from KEA's revised notifications of 17 Dec 2026 (RPC ED/KEA/08/NV/2026, KK ED/KEA/09/NV/2026) and its time table, read 18 Dec 2026
+    exam='kea-ao-aao', board='KEA', site='cetonline.karnataka.gov.in/kea', crumb='KEA AO & AAO 2026 notification', faq_asof=KAO_ASOF,
+    title='KEA AO & AAO Notification 2026 (Revised) – 1,386 Agriculture Officer Posts, Exam on 24 January 2027, Pattern & Previous Papers | Learn with Anil',
+    desc='KEA\'s revised notification of 17 December 2026 for Agriculture Officer (AO) and Assistant Agriculture Officer (AAO) posts of the Karnataka Department of '
+         'Agriculture: 1,082 posts for the rest of Karnataka and 304 for Kalyana Karnataka, online applications till 31 December 2026, written exam on 24 January '
+         '2027, the pattern, eligibility, age limits, and previous papers with answers to practise.',
+    h1='KEA AO & AAO 2026: revised notification out, exam on 24 January 2027',
+    lede='The Karnataka Examinations Authority (KEA) re-issued the Agriculture Officer (AO) and Assistant Agriculture Officer (AAO) recruitment on 17 December 2026, '
+         'after withdrawing the notifications of 30 May 2026 on 7 August 2026, just before their written tests. There are 1,386 Group-B posts in all: 1,082 for the '
+         'rest of Karnataka (RPC) and 304 for Kalyana Karnataka (KK). Below: the posts, dates, pattern, eligibility, and the closest real papers to practise.',
+    kn='ಕೆಇಎ ಕೃಷಿ ಅಧಿಕಾರಿ (AO) ಮತ್ತು ಸಹಾಯಕ ಕೃಷಿ ಅಧಿಕಾರಿ (AAO) ನೇಮಕಾತಿ: 17.12.2026ರ ಪರಿಷ್ಕೃತ ಅಧಿಸೂಚನೆ — ಉಳಿಕೆ ಮೂಲ ವೃಂದ 1,082 ಮತ್ತು ಕಲ್ಯಾಣ-ಕರ್ನಾಟಕ 304 ಹುದ್ದೆಗಳು; '
+       'ಆನ್‌ಲೈನ್ ಅರ್ಜಿ 31.12.2026ರವರೆಗೆ; ಲಿಖಿತ ಪರೀಕ್ಷೆ 24.01.2027. ಹಿಂದಿನ ಪ್ರಶ್ನೆಪತ್ರಿಕೆಗಳು ಕೀ ಉತ್ತರಗಳೊಂದಿಗೆ ಇಲ್ಲಿ ಅಭ್ಯಾಸಕ್ಕೆ ಲಭ್ಯ.',
+    pdf='https://cetonline.karnataka.gov.in/kea/', pdfname='KEA (Karnataka Examinations Authority): recruitment notifications and time tables',
+    more_src=[],
+    related=['kea-fda-sda-notification-2026.html'],
+    sections=[
+      ('Status (as of 18 December 2026)', 'table', [
+        ('Revised notifications', '17 December 2026: ED/KEA/08/NV/2026 for the rest of Karnataka (RPC) and ED/KEA/09/NV/2026 for Kalyana Karnataka (KK)'),
+        ('Online application', '17 to 31 December 2026; fee payable till 1 January 2027'),
+        ('Written exam', 'Sunday, 24 January 2027: Paper-1 General Paper 10.30 am to 12.30 pm, Paper-2 Specific Paper 2.30 to 4.30 pm'),
+        ('Kannada language test', '25 January 2027, 3 to 5 pm (only for those who need it)'),
+        ('Earlier notification', 'Of 30 May 2026; withdrawn on 7 August 2026 on the Agriculture Department\'s letter of 6 August 2026, and the written tests of 8 and 9 August 2026 were postponed')]),
+      ('Posts', 'table+', (['Post (pay scale ₹)', 'Rest of Karnataka (RPC)', 'Kalyana Karnataka (KK)'], [
+        ('Agriculture Officer, 85% (B.Sc Agriculture) · 69,250–1,34,200', '71 + 2 backlog', '32 + 8 backlog'),
+        ('Agriculture Officer, 15% (other agri degrees) · 69,250–1,34,200', '13', '6'),
+        ('Assistant Agriculture Officer, 85% · 65,950–1,24,900', '847', '213 + 8 backlog'),
+        ('Assistant Agriculture Officer, 15% · 65,950–1,24,900', '149', '37'),
+        ('Total', '1,082', '304')])),
+      ('Exam pattern', 'table+', (['Paper', 'What it has', 'Marks · time'], [
+        ('Paper-1 General Paper', 'General knowledge, in Kannada and English', '300 marks · 2 hours'),
+        ('Paper-2 Specific Paper', 'The degree subjects: the B.Sc Agriculture syllabus for the 85% posts, a separate syllabus for the 15% posts', '300 marks · 2 hours')])),
+      ('', 'note', 'OMR answer sheets: 0.75 mark is deducted for every wrong answer and for every question where neither an answer nor the fifth ("not attempted") circle is shaded. You need at least 35% to qualify.'),
+      ('Eligibility', 'table', [
+        ('85% posts', 'B.Sc Agriculture or B.Sc (Hons.) Agriculture from an agricultural university recognised by the ICAR, or an affiliated college'),
+        ('15% posts', 'B.Tech (Food Science and Technology / Food Technology), B.Sc (Agri Marketing and Co-operation), B.Sc (Hons.) Agri Business Management, B.Sc (Agri Biotechnology) / B.Tech (Biotechnology), or B.Sc / B.Tech (Agricultural Engineering)'),
+        ('Age', 'At least 18 on the last date. Upper limit, with the one-time 5-year relaxation of the order of 29 January 2026: 40 (general merit), 43 (Categories 2A, 2B, 3A, 3B), 45 (SC, ST, Category-1)')]),
+    ],
+    faqs=[
+      ('Is the KEA AO & AAO notification 2026 out?', 'Yes. KEA issued revised notifications on 17 December 2026 for 1,386 posts (1,082 RPC and 304 Kalyana Karnataka). Online applications are open till 31 December 2026.'),
+      ('When is the KEA AO & AAO exam?', 'On Sunday, 24 January 2027: Paper-1 General Paper from 10.30 am to 12.30 pm and Paper-2 Specific Paper from 2.30 to 4.30 pm. The Kannada language test is on 25 January 2027.'),
+      ('What is the KEA AO & AAO exam pattern?', 'Two OMR papers of 300 marks and 2 hours each: Paper-1 General Paper and Paper-2 Specific Paper. 0.75 mark is cut for a wrong answer and for a question left without shading the "not attempted" circle; 35% is the minimum.'),
+      ('Why was the earlier AO & AAO notification withdrawn?', 'The Agriculture Department asked KEA on 6 August 2026 to withdraw the 30 May 2026 notifications; KEA did so on 7 August 2026 and postponed the written tests. The posts were re-notified on 17 December 2026 under the amended Karnataka Agriculture Services recruitment rules.'),
+      ('Where can I practise KEA AO & AAO previous papers?', 'On Learn with Anil: the Agricultural Officer 2017 Specific Paper and KEA\'s 2026 Horticulture Department General Knowledge and Specific papers, with official keys and explanations, and the Annadata AO-AAO mock tests.'),
+    ])
+ASOF_PAGE['kea-ao-aao-notification-2026.html'] = KAO_ASOF
+
 NEW['ksp-constable-recruitment-2026.html'] = dict(   # Anil, 22 Nov 2026: Karnataka Police Constable PYQs; status page. Facts from KEA's CPC/CAR-DAR pages (cpcrpc2026, cpckk2026, apcrpc, apckk) and news reports, 22 Nov 2026
     exam='karnataka-police-constable', board='KEA', site='ksp.karnataka.gov.in and cetonline.karnataka.gov.in/kea', crumb='KSP Constable 2026: status', faq_asof=KP_ASOF,
     title='KSP Police Constable 2026 – Civil (3,991 Posts) & CAR/DAR: Exam Dates, Keys, PET Stage, Pattern & Previous Papers | Learn with Anil',
