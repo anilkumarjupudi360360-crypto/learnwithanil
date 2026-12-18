@@ -11589,7 +11589,7 @@ MOCK_PACKS = {
                           'science, seed science and the rest of the 85% syllabus. 300 marks in 2 hours; the real exam deducts 0.75 for a wrong answer, so '
                           'skip blind guesses.',
                           'Questions and explanations are in English, as the Specific Paper is. Your score, accuracy and topic-wise analysis come after each mock.'],
-                   mocks=[dict(id=f'bk-andmk-{i}', name=f'Mock {i} · Paper-2 Specific Paper', qn=100, mins=120, live=(i <= 1),   # Mock 1 on 18 Dec 2026
+                   mocks=[dict(id=f'bk-andmk-{i}', name=f'Mock {i} · Paper-2 Specific Paper', group=f'Mock {i}', qn=100, mins=120, live=(i <= 1),   # Mock 1 on 18 Dec 2026
                                parts=[('agro', 'Agronomy & General Agriculture', ['agro', 'gagr']), ('soil', 'Soil Science & Microbiology', ['soil', 'micro']),
                                       ('hort', 'Horticulture & Forestry', ['hort', 'fors']), ('prot', 'Entomology, Pathology & Apiculture', ['ento', 'path', 'api']),
                                       ('gpb', 'Genetics, Breeding, Seed, Biotechnology & Physiology', ['gpb', 'seed', 'biot', 'phys']),
