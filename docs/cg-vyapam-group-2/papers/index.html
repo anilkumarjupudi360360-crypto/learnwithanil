@@ -24,7 +24,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&family=Source+Sans+3:wght@400;500;600;700&family=Noto+Sans+Telugu:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Noto+Sans+Kannada:wght@400;500;600;700&family=Noto+Sans+Gujarati:wght@400;500;600;700&family=Noto+Sans+Oriya:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="/shared/15969a2d9a98.css">
+<link rel="stylesheet" href="/shared/facc50f61e91.css">
 
 </head>
 <body>
@@ -178,6 +178,29 @@ function misCopy(id, m){   // keep a copy of a mock question with its mistake (n
   if(Object.values(S.mistakes).filter(x=>x && x.q).length >= MIS_COPIES) return;
   const q = QMAP[id], p = PMAP[q.p];
   m.q = q; if(p) m.pp = {id:p.id, short:p.short, title:p.title||p.short};
+}
+/* ---------- Saved questions (a student, Vishnu, 18 Dec 2026: "save question option"). S.bm[id] = time saved (true on old devices),
+   or {at, q, pp} for a mock-test question, which keeps its own copy like My Mistakes does. S.bmgone[id] = time removed, so a
+   question unsaved on one device does not come back from another. Shown on My Mistakes → Saved questions. ---------- */
+const BM_COPIES = 250;
+S.bm = (S.bm && typeof S.bm==="object") ? S.bm : {}; S.bmgone = (S.bmgone && typeof S.bmgone==="object") ? S.bmgone : {};
+const bmAt = id=>{ const v = S.bm[id]; return v===true ? 1 : typeof v==="number" ? v : (v && v.at) || 0; };
+(()=>{ for(const [id, v] of Object.entries(S.bm)){ if(!v || typeof v!=="object" || !v.q || QMAP[id]) continue;
+  QMAP[id] = v.q;
+  if(v.pp && !PMAP[v.pp.id]) PMAP[v.pp.id] = Object.assign({fmt:"mcq", paid:true}, v.pp);
+  if(!PMAP[v.q.p]) PMAP[v.q.p] = {id:v.q.p, short:"Mock test", title:"Mock test", fmt:"mcq", paid:true};
+  if(!SUBJ[v.q.s]) SUBJ[v.q.s] = {id:v.q.s, name:v.q.sn||v.q.s, topics:[]}; } })();
+function bmToggle(id){
+  S.bm = S.bm || {}; S.bmgone = S.bmgone || {};
+  if(S.bm[id]){ delete S.bm[id]; S.bmgone[id] = Date.now(); }
+  else {
+    const now = Date.now(); delete S.bmgone[id];
+    if(!BASEQ.has(id) && QMAP[id] && Object.values(S.bm).filter(x=>x && typeof x==="object").length < BM_COPIES){
+      const q = QMAP[id], p = PMAP[q.p]; S.bm[id] = {at:now, q}; if(p) S.bm[id].pp = {id:p.id, short:p.short, title:p.title||p.short};
+    } else S.bm[id] = now;
+  }
+  save(); try{ progSave(); }catch(_){}
+  return !!S.bm[id];
 }
 let P = readLS(PKEY, {papers:null, topics:null, count:10, mode:"practice", recall:true, lang:"en"});
 try{ const gl = localStorage.getItem("lwa-lang"); if(gl && ["en","hi","te","ta","kn","mr","gu","or","bn"].includes(gl)) P.lang = gl; }catch(_){}
@@ -703,7 +726,12 @@ const pct = (a,b)=>b? Math.round(100*a/b) : null;
 const fmtTime = s=>{ s=Math.max(0,Math.round(s)); const h=Math.floor(s/3600), m=Math.floor((s%3600)/60), r=s%60; return (h? h+":"+String(m).padStart(2,"0") : m)+":"+String(r).padStart(2,"0"); };
 const fmtDate = t=>new Date(t).toLocaleDateString(undefined,{day:"numeric",month:"short"})+", "+new Date(t).toLocaleTimeString(undefined,{hour:"numeric",minute:"2-digit"});
 const mistakeIds = ()=>Object.keys(S.mistakes).filter(id=>QMAP[id]);
-const bmIds = ()=>Object.keys(S.bm).filter(id=>QMAP[id] && S.bm[id]);
+function bmCount(){   // card 04 on the exam page: My Mistakes, and the saved questions with it
+  const n = Object.keys(QMAP).length ? misAll().length : 0, k = Object.keys(QMAP).length ? n : Object.keys(S.mistakes||{}).length;   // (My Mistakes left the top bar, 16 Nov 2026)
+  const op = gateOK("mistakes"), sv = Object.keys(S.bm||{}).filter(id=>S.bm[id]).length;   // My Mistakes comes with any plan (anyPlan)
+  document.querySelectorAll("[data-mis]").forEach(e=>{ e.textContent = (op ? "" : "🔒 With the All-in-One Pass · ") + (k ? `${k} question${k===1?"":"s"} to practise again` : (op ? (sv ? "No mistakes yet" : "Empty for now · it fills up as you practise") : "fills up as you practise")) + (sv ? ` · ⭐ ${sv} saved` : ""); });
+}
+const bmIds = ()=>Object.keys(S.bm||{}).filter(id=>QMAP[id] && S.bm[id]).sort((a,b)=>bmAt(b)-bmAt(a));   // newest saved first
 const isCorrect = (q,a)=> isMCQ(q) ? (a!==undefined && q.a.includes(a)) : a==="R";
 function toast(msg){ const t=$("#toast"); t.textContent=msg; t.hidden=false; clearTimeout(toast._t); toast._t=setTimeout(()=>{t.hidden=true;},Math.min(8000, Math.max(2400, msg.length*55))); }
 const ICON = {
@@ -970,7 +998,8 @@ function route(){
   }
   if(v==="result" && !LAST) v="home";
   // Anil, 8 Nov 2026: Question Bank and My Revision removed ("no need at all"); the Smart Quiz is now on My Mistakes
-  if(v==="smart" || v==="bank" || v==="bookmarks" || v==="heatmap"){ v = v==="smart" ? "mistakes" : "papers"; history.replaceState(null, "", PATHMODE ? pathOf(v) : "#" + v); }
+  if(v==="bookmarks"){ UI.mTab = "saved"; v = "mistakes"; history.replaceState(null, "", PATHMODE ? pathOf(v) : "#" + v); }   // old links to Bookmarks: My Mistakes → Saved questions
+  if(v==="smart" || v==="bank" || v==="heatmap"){ v = v==="smart" ? "mistakes" : "papers"; history.replaceState(null, "", PATHMODE ? pathOf(v) : "#" + v); }
   return v;
 }
 function render(){
@@ -984,9 +1013,7 @@ function render(){
   document.querySelectorAll("#nav a").forEach(a=>{ const on = a.dataset.v===v || (a.dataset.rev!==undefined && REV.includes(v)) || (v==="exam"&&a.dataset.v==="exams") || ((v==="quiz"||v==="result")&&a.dataset.v==="practice"); if(on || (v==="join"&&a.dataset.v==="practice"&&UI.pending)) a.setAttribute("aria-current","page"); else a.removeAttribute("aria-current"); });
   { const m = $("#navMis"), tm = $("#tbMis"), n = Object.keys(QMAP).length ? misAll().length : 0;
     if(m){ m.hidden = !n; m.textContent = n; } if(tm){ tm.hidden = !n; tm.textContent = n; }
-    { const k = Object.keys(QMAP).length ? n : Object.keys(S.mistakes||{}).length;   // card 04 on the exam page (My Mistakes left the top bar, 16 Nov 2026)
-      const op = gateOK("mistakes");   // My Mistakes comes with any plan (anyPlan)
-      document.querySelectorAll("[data-mis]").forEach(e=>{ e.textContent = (op ? "" : "🔒 With the All-in-One Pass · ") + (k ? `${k} question${k===1?"":"s"} to practise again` : (op ? "Empty for now · it fills up as you practise" : "fills up as you practise")); }); }
+    bmCount();
     const tb = $("#tabbar"); if(tb){ const on = !hubCtx && v!=="quiz"; tb.hidden = !on; document.body.classList.toggle("tabbar-on", on);
       tb.querySelectorAll("a[data-v]").forEach(a=>{ if(a.dataset.v===v || ((v==="result")&&a.dataset.v==="practice")) a.setAttribute("aria-current","page"); else a.removeAttribute("aria-current"); }); }
     $(".topbar").classList.remove("menu-open"); const mb = document.querySelector('#tabbar [data-act="more"]'); if(mb) mb.setAttribute("aria-expanded","false"); }
@@ -1076,7 +1103,9 @@ function jumpPending(){ const j = UI.jump; if(!j) return; if(Date.now() > j.unti
   const el = document.getElementById(j.id); if(el){ UI.jump = null; setTimeout(()=>el.scrollIntoView({block:"start"}), 0); } }
 
 /* ---------- shared pieces ---------- */
-function bmBtn(id){ return ""; }   // bookmarks removed (Anil, 8 Nov 2026)
+function bmBtn(id){   // ☆ Save on every question (bookmarks came back as "Saved questions", 18 Dec 2026)
+  const on = !!(S.bm||{})[id];
+  return `<button class="iconbtn bmb${on?" on":""}" type="button" data-act="bm" data-id="${esc(id)}" aria-pressed="${on}" title="${on?"Saved: tap to remove from Saved questions":"Save this question to revise later"}"><span aria-hidden="true">${on?"★":"☆"}</span><span>${on?"Saved":"Save"}</span></button>`; }
 function tags(q){ const p=PMAP[q.p]; return `<span class="pill blue">${esc(p.short)}</span><span class="pill">${esc(SUBJ[q.s].name)}</span><span class="pill">${esc(q.t)}</span>${isMCQ(q)?"":'<span class="pill warn">Quick recall</span>'}${q.lwo?'<span class="pill" title="APPSC\'s key printed only the correct answer. That answer is the official one; the other three options are written by Learn with Anil.">Answer: APPSC key · options: Learn with Anil</span>':""}${P.lang===L2.code&&!q.qt?'<span class="pill en-only">English only</span>':""}`; }
 /* Question text; runs of two or more pipe-typed rows ("Trade receivables | 25,00,000 |", header row first) become a table. */
 function tblRow(l){ const t=l.trim(); return t.includes("|") && (t.includes(" | ") || t.startsWith("| ") || t.endsWith(" |") || t==="|"); }
@@ -1456,6 +1485,10 @@ function progPack(){
   o.t = t; o.h = (S.history||[]).slice(0, 12).map(h=>[+h.at||0, h.title||"", h.n||0, h.c||0, h.w||0, h.k||0, h.secs||0]);
   const rd = {}, rcut = Date.now() - 14*864e5; for(const tk in (S.rdel||{})) if(S.rdel[tk] > rcut) rd[tk] = S.rdel[tk];
   o.rd = rd;
+  // Saved questions (18 Dec 2026): {id: minute saved}; a mock question shows on another device only once its copy is there; removals are kept 90 days
+  const b = {}, bg = {}; for(const id in (S.bm||{})){ if(!S.bm[id] || /[,|]/.test(id)) continue; b[id] = Math.round(bmAt(id)/60000); }
+  for(const id in (S.bmgone||{})) if(S.bmgone[id] > cut) bg[id] = Math.round(S.bmgone[id]/60000);
+  o.b = b; o.bg = bg;
   if(size() > PROG_MAX){ o.h = []; o.t = {}; return o; }   // a huge mistakes book (rare): keep at least that, as before
   o.u = []; for(const x of runList().slice(0, 3)){ const p = runPack(x); if(!p) continue; o.u.push(p); if(size() > PROG_MAX - 6000){ o.u.pop(); break; } }
   o.r = []; for(const x of resList().slice(0, 8)){ o.r.push(resPack(x)); if(size() > PROG_MAX - 4000){ o.r.pop(); break; } }
@@ -1474,6 +1507,12 @@ function progMerge(d){
   for(const id in S.mistakes) if((S.gone[id]||0) > (S.mistakes[id].added||0)){ delete S.mistakes[id]; ch = true; }
   if(d.d && d.d.d && (!S.daily || d.d.d > S.daily.d)){ S.daily = d.d; ch = true; }
   if(d.ed && !P.examDate){ P.examDate = d.ed; savePrefs(); ch = true; }
+  try{   // Saved questions (18 Dec 2026): the newest of "saved" and "removed" wins on every device
+    S.bm = S.bm || {}; S.bmgone = S.bmgone || {};
+    for(const id in (d.bg||{})){ const t = (+d.bg[id]||0)*60000; if(t > (S.bmgone[id]||0)) S.bmgone[id] = t; }
+    for(const id in (d.b||{})){ const t = (+d.b[id]||0)*60000; if(!QMAP[id] || S.bm[id] || (S.bmgone[id]||0) >= t) continue; S.bm[id] = t || 1; ch = true; }
+    for(const id in S.bm) if((S.bmgone[id]||0) > bmAt(id)){ delete S.bm[id]; ch = true; }
+  }catch(_){}
   try{   // the parts added on 18 Dec 2026 (an older page sends none of them)
     if(d.qs && typeof d.qs==="object") for(const pre in d.qs){ for(const e of String(d.qs[pre]||"").split(",")){
       const m = /^(\d+)([cwk]?)(?:(\d+)\.(\d+)\.(\d+))?$/.exec(e); if(!m) continue;
@@ -1656,14 +1695,74 @@ function vPapers(){
 }
 
 /* ---------- builder ---------- */
-function selPapers(){ const all = PAPERS.map(p=>p.id); if(!Array.isArray(P.papers)) return new Set(FREEP && !passOK("pyq") ? all.filter(id=>FREEP.has(id)) : all); return new Set(P.papers.filter(id=>all.includes(id))); }
+/* A student, 18 Dec 2026 ("when I select 20 questions only 5 are coming"): the quiz has only as many questions as match the papers and
+   topics ticked, so the summary now says so and offers one-tap fixes. The choice also remembers which papers and topics existed when it
+   was made (P.pAll, P.tAll): a paper or topic added later is ticked by itself, and a saved list whose topics were all renamed means "all". */
+const freeQuiet = ids=>{ if(!FREEP || passOK("pyq")) return ids; const f = ids.filter(qFree); return f.length ? f : ids; };   // freeOnly() without its toast
+function defPapers(){ const all = PAPERS.map(p=>p.id); return FREEP && !passOK("pyq") ? all.filter(id=>FREEP.has(id)) : all; }
+function selPapers(){ const all = PAPERS.map(p=>p.id); if(!Array.isArray(P.papers)) return new Set(defPapers());
+  const s = new Set(P.papers.filter(id=>all.includes(id)));
+  if(Array.isArray(P.pAll)){ const known = new Set(P.pAll), def = new Set(defPapers()); all.forEach(id=>{ if(!known.has(id) && def.has(id)) s.add(id); }); }
+  return s; }
+function setPapers(a){ P.papers = a; P.pAll = Array.isArray(a) ? PAPERS.map(p=>p.id) : undefined; }
 function allTopicKeys(){ return SUBJECTS.flatMap(s=>s.topics.map(t=>s.id+"|"+t)); }
-function curTopics(){ const all = allTopicKeys(); if(!Array.isArray(P.topics)) return new Set(all); return new Set(P.topics.filter(k=>all.includes(k))); }
-function paperPool(){ const ps=selPapers(); return QS.filter(q=>ps.has(q.p) && (P.recall || isMCQ(q))); }
-function pool(){ const tops=curTopics(); let pl = paperPool().filter(q=>tops.has(tkey(q))); if(P.mode==="test") pl = pl.filter(isMCQ); return pl; }
+function curTopics(){ const all = allTopicKeys(); if(!Array.isArray(P.topics)) return new Set(all);
+  const s = new Set(P.topics.filter(k=>all.includes(k)));
+  if(P.topics.length && !s.size) return new Set(all);   // every saved topic was renamed or removed
+  if(Array.isArray(P.tAll)){ const known = new Set(P.tAll); all.forEach(k=>{ if(!known.has(k)) s.add(k); }); }
+  return s; }
+function setTopics(a){ P.topics = a; P.tAll = Array.isArray(a) ? allTopicKeys() : undefined; }
+function paperPool(ps){ ps = ps || selPapers(); return QS.filter(q=>ps.has(q.p) && (P.recall || isMCQ(q))); }
+function pool(ps, tops){ tops = tops || curTopics(); let pl = paperPool(ps).filter(q=>tops.has(tkey(q))); if(P.mode==="test") pl = pl.filter(isMCQ); return pl; }
+const poolN = (ps, tops)=> freeQuiet(pool(ps, tops).map(q=>q.id)).length;   // what a quiz can really have
+function countPick(){   // 10 / 20 / 50 / All, or any number typed in
+  const c = P.count==="all" ? "all" : Math.max(1, Math.min(9999, Math.round(+P.count)||10));
+  return `<div class="row">${[10,20,50,"all"].map(x=>`<button type="button" class="chip" data-act="count" data-count="${x}" aria-pressed="${c===x}">${x==="all"?"All matching":x+" questions"}</button>`).join("")}
+    <label class="row" style="gap:6px;font-size:14px"><span class="muted">or type:</span><input class="cnum" id="cntIn" type="number" inputmode="numeric" min="1" max="9999" placeholder="e.g. 30" value="${c!=="all" && ![10,20,50].includes(c) ? c : ""}" aria-label="Number of questions"></label></div>`;
+}
+/* Subject-wise test (a student, Vishnu, 18 Dec 2026: "subject wise test ... any number of questions ... random from all previous papers"):
+   one subject (or all), any number of questions, picked at random from every previous paper; questions never attempted come first. */
+function swPool(){
+  const open = passOK("pyq") || !FREEP, mode = P.swM==="test" ? "test" : "practice";
+  return QS.filter(q=>(open || FREEP.has(q.p)) && (mode==="test" ? isMCQ(q) : (P.recall!==false || isMCQ(q))) && (!P.swS || P.swS==="all" || q.s===P.swS));
+}
+function swPick(){
+  const pl = swPool().map(q=>q.id), fresh = shuffle(pl.filter(id=>!S.qs[id])), seen = shuffle(pl.filter(id=>S.qs[id]));
+  const all = fresh.concat(seen), n = P.swN==="all" ? all.length : Math.min(+P.swN||25, all.length);
+  return {ids: shuffle(all.slice(0, n)), fresh: fresh.length, total: all.length};
+}
+function swBox(){
+  if(DATA.ncert || !SUBJECTS.length) return "";
+  const open = passOK("pyq") || !FREEP, mode = P.swM==="test" ? "test" : "practice";
+  const base = QS.filter(q=>(open || FREEP.has(q.p)) && (mode==="test" ? isMCQ(q) : (P.recall!==false || isMCQ(q))));
+  const cnt = {}; base.forEach(q=>{ cnt[q.s] = (cnt[q.s]||0)+1; });
+  const subs = SUBJECTS.filter(x=>cnt[x.id]);
+  if(!subs.length) return "";
+  if(P.swS && P.swS!=="all" && !cnt[P.swS]) P.swS = "all";
+  const sj = P.swS || "all", nOpt = P.swN===undefined ? 25 : P.swN, papersN = new Set(base.map(q=>q.p)).size;
+  const tot = sj==="all" ? base.length : cnt[sj], n = nOpt==="all" ? tot : Math.min(+nOpt||25, tot);
+  const fresh = base.filter(q=>(sj==="all" || q.s===sj) && !S.qs[q.id]).length;
+  return `<section class="card step swbox" id="subjtest">
+    <div class="step-h"><div><h2>🎯 Subject-wise test</h2><p>Questions at random from ${papersN === PAPERS.length ? "all" : papersN} previous paper${papersN===1?"":"s"}${open ? "" : " (the free papers; the rest open with the All-in-One Pass)"}. Ones you have not attempted come first.</p></div></div>
+    <div class="row"><button type="button" class="chip" data-act="sws" data-s="all" aria-pressed="${sj==="all"}">All subjects <span class="n">${base.length}</span></button>${subs.map(x=>`<button type="button" class="chip" data-act="sws" data-s="${esc(x.id)}" aria-pressed="${sj===x.id}">${esc(x.name)} <span class="n">${cnt[x.id]}</span></button>`).join("")}</div>
+    <div class="row"><span class="muted" style="font-size:14px">How many:</span>${[10,25,50,100,"all"].map(c=>`<button type="button" class="chip" data-act="swn" data-count="${c}" aria-pressed="${nOpt===c}">${c==="all" ? "All " + tot : c}</button>`).join("")}
+      <label class="row" style="gap:6px;font-size:14px"><span class="muted">or type:</span><input class="cnum" id="swIn" type="number" inputmode="numeric" min="1" max="9999" placeholder="e.g. 40" value="${nOpt!=="all" && ![10,25,50,100].includes(nOpt) ? nOpt : ""}" aria-label="Number of questions in the subject-wise test"></label></div>
+    <div class="seg" role="group" aria-label="Subject-wise test mode"><button type="button" data-act="swm" data-m="practice" aria-pressed="${mode==="practice"}">Practice</button><button type="button" data-act="swm" data-m="test" aria-pressed="${mode==="test"}">Timed test</button></div>
+    <div class="swgo"><span><b class="mono" style="font-size:20px">${n}</b> <span class="muted">question${n===1?"":"s"}${nOpt!=="all" && +nOpt > tot ? ` (only ${tot} in ${sj==="all" ? "these papers" : esc(SUBJ[sj].name)})` : ""} · ${mode==="test" ? n + " min" : "practice"} · ${fresh} not attempted yet</span></span><button class="btn btn-primary" type="button" data-act="swgo" ${n?"":"disabled"}>▶ Start subject-wise test</button></div>
+  </section>`;
+}
 function vPractice(){
-  const ps = selPapers(), tops = curTopics(), base = paperPool(), pl = pool();
-  const n = P.count==="all"? pl.length : Math.min(P.count, pl.length);
+  const ps = selPapers(), tops = curTopics(), base = paperPool(), pl = pool(), real = poolN();
+  const n = P.count==="all"? real : Math.min(P.count, real);
+  // fewer questions than asked for: say so, and offer the fixes that really add questions
+  const allPs = new Set(PAPERS.map(p=>p.id)), allTs = new Set(allTopicKeys());
+  const withPs = ps.size < allPs.size ? poolN(passOK("pyq") || !FREEP ? allPs : new Set(defPapers()), tops) : real, withTs = poolN(ps, allTs) , withAll = poolN(passOK("pyq") || !FREEP ? allPs : new Set(defPapers()), allTs);
+  const short = P.count!=="all" && real < P.count;
+  const fix = [];
+  if(withPs > real) fix.push(`<button class="btn btn-secondary btn-sm" type="button" data-act="fixpapers">Add all papers → ${Math.min(withPs, P.count)} questions</button>`);
+  if(withTs > real) fix.push(`<button class="btn btn-secondary btn-sm" type="button" data-act="fixtopics">Select all topics → ${Math.min(withTs, P.count)} questions</button>`);
+  if(withAll > Math.max(withPs, withTs)) fix.push(`<button class="btn btn-secondary btn-sm" type="button" data-act="fixall">All papers &amp; topics → ${Math.min(withAll, P.count)} questions</button>`);
+  const warn = short && real ? `<div class="qwarn" role="status"><span>⚠️ <b>Only ${real} question${real===1?"":"s"} match${real===1?"es":""}</b> the ${ps.size===1?"paper":"papers"} and topics you ticked, not ${P.count}.${FREEP && !passOK("pyq") ? " Without the pass, only the free papers count." : ""}${fix.length ? " To get more:" : " That is every question there is for this choice."}</span>${fix.length ? `<div class="row">${fix.join("")}</div>` : ""}</div>` : "";
   const cnt = {}; base.forEach(q=>{ const k=tkey(q); cnt[k]=(cnt[k]||0)+1; });
   const subjBlock = s=>{
     const keys = s.topics.map(t=>s.id+"|"+t).filter(k=>cnt[k]);
@@ -1677,6 +1776,7 @@ function vPractice(){
   const hasRecallSel = PAPERS.some(p=>ps.has(p.id) && p.fmt==="recall");
   return `<div class="wrap view">
     ${head("Practice","Build your own quiz",DATA.ncert?"Choose chapters, subjects and books. Questions are drawn at random from what you select.":"Choose papers and topics. Questions are drawn at random from what you select.")}
+    ${swBox()}${swBox() ? `<h2 style="font-size:19px;font-weight:800;margin:22px 0 10px">Or build your own quiz from papers and topics</h2>` : ""}
     <div class="builder">
       <div style="display:flex;flex-direction:column;gap:16px;min-width:0">
         <section class="card step">
@@ -1690,7 +1790,7 @@ function vPractice(){
         </section>
         <section class="card step">
           <div class="step-h"><h2>Questions &amp; mode</h2></div>
-          <div class="row">${[10,20,50,"all"].map(c=>`<button type="button" class="chip" data-act="count" data-count="${c}" aria-pressed="${P.count===c}">${c==="all"?"All matching":c+" questions"}</button>`).join("")}</div>
+          ${countPick()}
           <div class="seg" role="group" aria-label="Mode">
             <button type="button" data-act="mode" data-mode="practice" aria-pressed="${P.mode==="practice"}">Practice</button>
             <button type="button" data-act="mode" data-mode="test" aria-pressed="${P.mode==="test"}">Timed test</button>
@@ -1702,13 +1802,14 @@ function vPractice(){
         <p class="eyebrow">Your quiz</p>
         <div><span class="big">${n}</span> <span class="muted">question${n===1?"":"s"}</span></div>
         <dl>
-          <dt>Matching questions</dt><dd class="mono">${pl.length}</dd>
+          <dt>Asked for</dt><dd class="mono">${P.count==="all" ? "All" : P.count}</dd>
+          <dt>Matching questions</dt><dd class="mono">${real}</dd>
           <dt>Papers</dt><dd class="mono">${ps.size}</dd>
           <dt>Topics selected</dt><dd class="mono">${[...tops].filter(k=>cnt[k]).length}</dd>
           <dt>Mode</dt><dd>${P.mode==="practice"?"Practice":"Timed test"}</dd>
           ${P.mode==="test"?`<dt>Time allowed</dt><dd class="mono">${n} min</dd>`:""}
         </dl>
-        <button class="btn btn-primary" type="button" data-act="start" ${n?"":"disabled"}>Start quiz</button>
+        ${warn}<button class="btn btn-primary" type="button" data-act="start" ${n?"":"disabled"}>Start quiz · ${n} question${n===1?"":"s"}</button>
         ${n?"":`<p class="muted" style="font-size:14px">Select at least one paper and topic with questions to start.</p>`}
       </aside>
     </div>
@@ -2069,9 +2170,36 @@ async function misPractise(p){   // one paper's or mock's mistakes; a mock's que
   if(!ids.length){ toast("These questions could not be found. Please try again later."); return; }
   startQuiz(shuffle(ids), "My Mistakes · " + misSrcInfo(p).title, "practice", "smart");
 }
+function mTabs(){
+  const nm = misAll().length, ns = bmIds().length, sv = UI.mTab==="saved";
+  return `<div class="mtabs" role="group" aria-label="My Mistakes"><button type="button" data-act="mtab" data-t="" aria-pressed="${!sv}">❌ Wrong answers · ${nm}</button><button type="button" data-act="mtab" data-t="saved" aria-pressed="${sv}">⭐ Saved questions · ${ns}</button></div>`;
+}
+function vSaved(){   // My Mistakes → Saved questions (18 Dec 2026)
+  const ids = bmIds();
+  const hd = head("My Mistakes", "Saved questions", "Tap ☆ Save on any question, in practice, timed tests, previous papers, mock tests or your results, and it comes here to revise and practise again.");
+  if(!ids.length) return `<div class="wrap view">${hd}${mTabs()}${emptyHTML("No saved questions yet","While you practise, tap <b>☆ Save</b> at the top of any question you want to revise later. It will appear here.",DATA.mockonly ? `<a class="btn btn-primary" href="#mocks">Open the mock tests</a>` : `<a class="btn btn-primary" href="/cg-vyapam-group-2/practice/">Start a practice quiz</a><a class="btn btn-secondary" href="/cg-vyapam-group-2/papers/">Previous papers</a>`)}</div>`;
+  const subs = [...new Set(ids.map(id=>QMAP[id].s))];
+  if(!UI.bFilter || (UI.bFilter!=="all" && !subs.includes(UI.bFilter))) UI.bFilter = "all";
+  if(UI.bCount===undefined) UI.bCount = "all";
+  const pick = ids.filter(id=>UI.bFilter==="all" || QMAP[id].s===UI.bFilter);
+  const n = UI.bCount==="all" ? pick.length : Math.min(UI.bCount, pick.length), mcqN = pick.filter(id=>isMCQ(QMAP[id])).length;
+  return `<div class="wrap view">${hd}${mTabs()}
+    <section class="card mis-go">
+      <h2 style="font-size:19px;font-weight:800">⭐ ${ids.length} saved question${ids.length===1?"":"s"}</h2>
+      <div class="row"><button type="button" class="chip" data-act="bfilter" data-f="all" aria-pressed="${UI.bFilter==="all"}">All subjects <span class="n">${ids.length}</span></button>${subs.map(sj=>`<button type="button" class="chip" data-act="bfilter" data-f="${esc(sj)}" aria-pressed="${UI.bFilter===sj}">${esc((SUBJ[sj]||{name:sj}).name)} <span class="n">${ids.filter(id=>QMAP[id].s===sj).length}</span></button>`).join("")}</div>
+      <div class="mis-run"><div class="row" style="gap:8px"><span class="muted" style="font-size:14px">How many:</span>${[10,25,"all"].map(c=>`<button type="button" class="chip" data-act="bcount" data-count="${c}" aria-pressed="${UI.bCount===c}">${c==="all"?"All "+pick.length:c}</button>`).join("")}</div>
+      <div class="row" style="gap:8px"><button class="btn btn-primary" type="button" data-act="bmquiz" data-mode="practice" ${n?"":"disabled"}>▶ Practise ${n} saved</button>${mcqN ? `<button class="btn btn-secondary" type="button" data-act="bmquiz" data-mode="test" ${n?"":"disabled"}>⏱ Timed test</button>` : ""}</div></div>
+      <p class="muted" style="font-size:13.5px;margin:0">Newest saved first. Tap <b>★ Saved</b> on a question to remove it. ${progOn() ? "✓ Saved with your login, so they follow you to any phone." : PAYC && PAYC.on && PAYC.prog && GID ? `Saved on this phone. <a href="#account">Log in with Google</a> to keep them on every device.` : "Saved on this phone."}</p>
+    </section>
+    <div class="list">${pick.map(id=>{ const q = QMAP[id], at = bmAt(id);
+      const extra = `<div class="row" style="gap:8px"><span class="pill">${esc(misSrcInfo(q.p).title)}</span>${at>1 ? `<span class="pill">Saved ${esc(shortDate(at))}</span>` : ""}${S.mistakes[id] ? `<span class="pill bad">Also in your mistakes</span>` : ""}</div>`;
+      return reviewCard(q, q.n, {hideAnswer:true, extra}); }).join("")}</div>
+  </div>`;
+}
 function vMistakes(){   // Anil, 8 Nov 2026: "i want wrong questions to be separated for the student and need to practice them again and again ... in that same exam pages"
+  if(UI.mTab==="saved") return vSaved();
   const all = misAll(), ids = mistakeIds();
-  if(!all.length) return `<div class="wrap view">${head("My Mistakes","Your wrong answers, ready to practise","Every question you answer wrongly in this exam, in previous papers and mock tests, is saved here automatically, so you can practise it again and again.")}${DATA.mockonly ? emptyHTML("No mistakes yet","Take a mock test or a sectional test. Every question you get wrong will appear here, ready to practise again.",`<a class="btn btn-primary" href="#mocks">Open the mock tests</a><a class="btn btn-secondary" href="#sectionals">Sectional tests</a>`) : emptyHTML("No mistakes yet","Take a previous paper, a mock test or a practice quiz. Every question you get wrong will appear here, ready to practise again.",`<a class="btn btn-primary" href="/cg-vyapam-group-2/papers/">Open previous papers</a><a class="btn btn-secondary" href="#mocks">Mock tests</a>`)}</div>`;
+  if(!all.length) return `<div class="wrap view">${head("My Mistakes","Your wrong answers, ready to practise","Every question you answer wrongly in this exam, in previous papers and mock tests, is saved here automatically, so you can practise it again and again.")}${mTabs()}${DATA.mockonly ? emptyHTML("No mistakes yet","Take a mock test or a sectional test. Every question you get wrong will appear here, ready to practise again.",`<a class="btn btn-primary" href="#mocks">Open the mock tests</a><a class="btn btn-secondary" href="#sectionals">Sectional tests</a>`) : emptyHTML("No mistakes yet","Take a previous paper, a mock test or a practice quiz. Every question you get wrong will appear here, ready to practise again.",`<a class="btn btn-primary" href="/cg-vyapam-group-2/papers/">Open previous papers</a><a class="btn btn-secondary" href="#mocks">Mock tests</a>`)}</div>`;
   const groups = misGroups();
   if(UI.mPaper && !groups.some(G=>G.p===UI.mPaper)) UI.mPaper = "";
   const inP = id=>!UI.mPaper || misSrc(id)===UI.mPaper;
@@ -2082,7 +2210,7 @@ function vMistakes(){   // Anil, 8 Nov 2026: "i want wrong questions to be separ
   const n = UI.smartCount==="all"? pick.length : Math.min(UI.smartCount, pick.length);
   const away = all.length - ids.length;
   return `<div class="wrap view">
-    ${head("My Mistakes", all.length+" question"+(all.length===1?"":"s")+" to practise again", "Every question you answer wrongly, in previous papers and mock tests, is saved here. Practise them again and again: a question leaves this list once you get it right twice in a row.")}
+    ${head("My Mistakes", all.length+" question"+(all.length===1?"":"s")+" to practise again", "Every question you answer wrongly, in previous papers and mock tests, is saved here. Practise them again and again: a question leaves this list once you get it right twice in a row.")}${mTabs()}
     <section class="section"><div class="section-title"><h2>By paper and mock test</h2><span class="muted" style="font-size:14px">${groups.length} test${groups.length===1?"":"s"}</span></div>
       <div class="tlist">${groups.map(misRow).join("")}</div></section>
     <section class="card mis-go">
@@ -2683,7 +2811,12 @@ document.addEventListener("click", e=>{
   const b = e.target.closest("[data-act]"); if(!b || b.disabled) return;
   const act = b.dataset.act;
   switch(act){
-    case "bm": { const id=b.dataset.id; if(S.bm[id]) delete S.bm[id]; else S.bm[id]=true; save(); toast(S.bm[id]?"Saved to bookmarks":"Removed from bookmarks"); render(); break; }
+    case "bm": { const id=b.dataset.id, on=bmToggle(id);
+      track("q_save", {on: on?1:0, exam: DATA.examShort||""});
+      toast(on ? "⭐ Saved. Find it in My Mistakes → Saved questions." : "Removed from Saved questions.");
+      if(current==="mistakes" && UI.mTab==="saved"){ render(); break; }
+      document.querySelectorAll('[data-act="bm"]').forEach(x=>{ if(x.dataset.id===id) x.outerHTML = bmBtn(id); });   // in place: the quiz, its timer and the page stay as they are
+      bmCount(); break; }
     case "excat": {   // a board tile opens that board's exams; "All exam boards" (or the phone's back button) returns to the tiles
       e.preventDefault(); const c = b.dataset.cat, cur = UI.exCat||"all";
       if(c==="all" && history.state && history.state.lwaBoard){ history.back(); break; }
@@ -2700,17 +2833,28 @@ document.addEventListener("click", e=>{
     case "otpback": if(UI.otp){ UI.draft = UI.otp; UI.otp = null; render(); } break;
     case "logoutdev": payCall({action:"logout", exam:PAYC.exam, target:b.dataset.id}).then(()=>{ UI.me = null; render(); toast("That device was logged out."); }).catch(()=>{}); break;
     case "openpay": openPay(b.dataset.kind==="mock" || (b.dataset.kind==="combo" && PAYC && PAYC.combo) ? b.dataset.kind : "pyq"); break;
-    case "presubj": { const s=SUBJ[b.dataset.subj]; P.papers=null; P.topics=s.topics.map(t=>s.id+"|"+t); P.recall=true; savePrefs(); go("practice"); break; }
-    case "paper": { const ps=selPapers(), id=b.dataset.paper; ps.has(id)?ps.delete(id):ps.add(id); P.papers=[...ps]; savePrefs(); render(); break; }
-    case "allpapers": P.papers=null; savePrefs(); render(); break;
-    case "nopapers": P.papers=[]; savePrefs(); render(); break;
+    case "presubj": { const s=SUBJ[b.dataset.subj]; setPapers(null); setTopics(s.topics.map(t=>s.id+"|"+t)); P.recall=true; savePrefs(); go("practice"); break; }
+    case "paper": { const ps=selPapers(), id=b.dataset.paper; ps.has(id)?ps.delete(id):ps.add(id); setPapers([...ps]); savePrefs(); render(); break; }
+    case "allpapers": setPapers(null); savePrefs(); render(); break;
+    case "nopapers": setPapers([]); savePrefs(); render(); break;
+    case "sws": P.swS = b.dataset.s; savePrefs(); render(); break;
+    case "swn": P.swN = b.dataset.count==="all" ? "all" : +b.dataset.count; savePrefs(); render(); break;
+    case "swm": P.swM = b.dataset.m==="test" ? "test" : "practice"; savePrefs(); render(); break;
+    case "swgo": { const r = swPick(); if(!r.ids.length) break; const sj = P.swS && P.swS!=="all" ? SUBJ[P.swS].name : "All subjects";
+      track("subject_test", {exam: DATA.examShort||"", subject: P.swS||"all", n: r.ids.length, mode: P.swM||"practice"});
+      startQuiz(r.ids, "Subject-wise test · " + sj, P.swM==="test" ? "test" : "practice", "custom"); break; }
+    case "fixpapers": setPapers(passOK("pyq") || !FREEP ? null : defPapers()); savePrefs(); render(); toast("All papers added."); break;
+    case "fixtopics": setTopics(null); savePrefs(); render(); toast("All topics selected."); break;
+    case "fixall": setPapers(passOK("pyq") || !FREEP ? null : defPapers()); setTopics(null); savePrefs(); render(); toast("All papers and topics selected."); break;
     case "recalltoggle": P.recall = b.checked; savePrefs(); render(); break;
-    case "topic": { const t=curTopics(), k=b.dataset.key; t.has(k)?t.delete(k):t.add(k); P.topics=[...t]; savePrefs(); render(); break; }
-    case "alltopics": P.topics=null; savePrefs(); render(); break;
-    case "notopics": P.topics=[]; savePrefs(); render(); break;
+    case "topic": { const t=curTopics(), k=b.dataset.key; t.has(k)?t.delete(k):t.add(k); setTopics([...t]); savePrefs(); render(); break; }
+    case "alltopics": setTopics(null); savePrefs(); render(); break;
+    case "notopics": setTopics([]); savePrefs(); render(); break;
     case "count": P.count = b.dataset.count==="all"? "all" : +b.dataset.count; savePrefs(); render(); break;
     case "mode": P.mode=b.dataset.mode; savePrefs(); render(); break;
-    case "start": { const pl=shuffle(freeOnly(pool().map(q=>q.id))); const n=P.count==="all"?pl.length:Math.min(P.count,pl.length); startQuiz(pl.slice(0,n), quizTitle(), P.mode, "custom"); break; }
+    case "start": { const pl=shuffle(freeOnly(pool().map(q=>q.id))); const n=P.count==="all"?pl.length:Math.min(P.count,pl.length);
+      if(P.count!=="all" && n < P.count) toast(`This quiz has ${n} question${n===1?"":"s"}: that is all that match your papers and topics.`);
+      startQuiz(pl.slice(0,n), quizTitle(), P.mode, "custom"); break; }
     case "paybuy": { payBuy(b.dataset.kind); break; }
     case "twalogin": { closePay(); go(GID ? "account" : "join"); break; }
     case "paycheck": { payCheck(); break; }
@@ -2757,7 +2901,11 @@ document.addEventListener("click", e=>{
         .sort((a,b2)=>(S.mistakes[b2].miss||1)-(S.mistakes[a].miss||1) || (S.mistakes[a].recall||0)-(S.mistakes[b2].recall||0));
       const n = UI.smartCount==="all"? avail.length : Math.min(UI.smartCount, avail.length);
       startQuiz(shuffle(avail.slice(0,n)), "My Mistakes · "+(UI.mPaper ? misSrcInfo(UI.mPaper).title+" · " : "")+(UI.mFilter==="all"?"All subjects":SUBJ[UI.mFilter].name), "practice", "smart"); break; }
-    case "bmquiz": startQuiz(shuffle(bmIds()), "Bookmarked questions", "practice", "bookmarks"); break;
+    case "bmquiz": { const ids = bmIds().filter(id=>UI.bFilter==="all" || !UI.bFilter || QMAP[id].s===UI.bFilter), n = UI.bCount==="all" || !UI.bCount ? ids.length : Math.min(UI.bCount, ids.length);
+      startQuiz(shuffle(ids).slice(0, n), "Saved questions · " + (!UI.bFilter || UI.bFilter==="all" ? "All subjects" : SUBJ[UI.bFilter].name), b.dataset.mode==="test" ? "test" : "practice", "bookmarks"); break; }
+    case "mtab": UI.mTab = b.dataset.t==="saved" ? "saved" : ""; render(); break;
+    case "bfilter": UI.bFilter = b.dataset.f; render(); break;
+    case "bcount": UI.bCount = b.dataset.count==="all" ? "all" : +b.dataset.count; render(); break;
     case "topicquiz": { const k=b.dataset.key; const ids=freeOnly(QS.filter(q=>tkey(q)===k).map(q=>q.id)); startQuiz(shuffle(ids), SUBJ[k.split("|")[0]].name+" · "+k.split("|")[1], "practice", "topic"); break; }
     case "bankmore": bankLimit+=20; { const box=$("#bankResults"); if(box) box.innerHTML=bankResults(); } break;
     case "bankclear": UI.bankQ=""; UI.bankPaper="all"; UI.bankSubj="all"; UI.bankTopic="all"; bankLimit=20; render(); break;
@@ -2866,7 +3014,10 @@ window.addEventListener("online", flushRecords);
 setTimeout(flushRecords, 1500);
 document.addEventListener("change", e=>{
   const t=e.target;
-  if(t.matches('[data-act="subjall"]')){ const s=SUBJ[t.dataset.subj], set=curTopics(); s.topics.forEach(x=>{ const k=s.id+"|"+x; if(t.checked) set.add(k); else set.delete(k); }); P.topics=[...set]; savePrefs(); render(); }
+  if(t.matches('[data-act="subjall"]')){ const s=SUBJ[t.dataset.subj], set=curTopics(); s.topics.forEach(x=>{ const k=s.id+"|"+x; if(t.checked) set.add(k); else set.delete(k); }); setTopics([...set]); savePrefs(); render(); }
+  // typed number of questions: redraw after the box has finished losing focus (a redraw inside "change" removes the box mid-event)
+  if(t.id==="cntIn"){ const v = Math.min(9999, Math.round(+t.value)); if(v >= 1 && v!==P.count){ P.count = v; savePrefs(); setTimeout(render, 0); } }
+  if(t.id==="swIn"){ const v = Math.min(9999, Math.round(+t.value)); if(v >= 1 && v!==P.swN){ P.swN = v; savePrefs(); setTimeout(render, 0); } }
   if(t.id==="meDate"){ P.examDate = t.value; savePrefs(); progSave(); renderMe(); track("exam_date_set", {exam: DATA.examShort||""}); }
   if(t.id==="bankPaper"){ UI.bankPaper=t.value; bankLimit=20; render(); }
   if(t.id==="bankSubj"){ UI.bankSubj=t.value; UI.bankTopic="all"; bankLimit=20; render(); }
@@ -2941,7 +3092,7 @@ function start(data){
     if(sec && SUBJ[sec]){ history.replaceState(null, "", location.pathname); syncLang(); render();
       startQuiz(shuffle(freeOnly(QS.filter(q=>q.s===sec && isMCQ(q)).map(q=>q.id))), SUBJ[sec].name+" · PYQ sectional", "test", "sectional"); return; }
     const sj = sp.get("subj");   // ?subj=<subject id>: the quiz builder with that subject picked (from the PYQs page)
-    if(sj && SUBJ[sj]){ history.replaceState(null, "", location.pathname); const s=SUBJ[sj]; P.papers=null; P.topics=s.topics.map(t=>s.id+"|"+t); P.recall=true; savePrefs(); syncLang(); go("practice"); return; }
+    if(sj && SUBJ[sj]){ history.replaceState(null, "", location.pathname); const s=SUBJ[sj]; setPapers(null); setTopics(s.topics.map(t=>s.id+"|"+t)); P.recall=true; savePrefs(); syncLang(); go("practice"); return; }
     const pp = sp.get("practice");   // ?practice=<paper id>: that paper as a practice quiz, one question at a time with the answer
     if(pp && PMAP[pp]){ history.replaceState(null, "", location.pathname); syncLang(); render(); if(sp.get("resume") && runRestore("paper:"+pp)) return; startQuiz(QS.filter(q=>q.p===pp).map(q=>q.id), PMAP[pp].title, "practice", "paper", PMAP[pp].mins, "paper:"+pp); return; }
     const tp = sp.get("test");   // ?test=<paper id>: start that paper as a full timed mock test
