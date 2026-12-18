@@ -1043,6 +1043,14 @@ async def main():
             t1_ = re.search(r'<title>([^<]*)</title>', open(os.path.join(SITE, _gdir.get(e_, e_), 'pyqs.html'), encoding='utf-8').read())
             if t1_ and len(t1_.group(1).replace('&amp;', '&')) > 65: errors.append(f'{e_}/pyqs.html: W1 title longer than 65 characters')
         if 'English (7 papers), General Knowledge (7)' not in open(os.path.join(SITE, 'upsc-cds', 'pyqs.html'), encoding='utf-8').read(): errors.append('upsc-cds/pyqs.html: stage_text not used')
+        # W1 (18 Dec 2026): entries with 'own_answers' (answers partly or wholly Learn with Anil's) never say "its official answer", and their
+        # "Are the answers official?" FAQ is the entry's own 'answers' text, not "Yes. The answers follow ..."
+        for e_, w_ in json.load(open(os.path.join(ROOT, 'src', 'pyq-pages.json'), encoding='utf-8'))['pages'].items():
+            if not w_.get('own_answers'): continue
+            oh_ = open(os.path.join(SITE, _gdir.get(e_, e_), 'pyqs.html'), encoding='utf-8').read()
+            if 'its official answer' in oh_: errors.append(f'{e_}/pyqs.html: says "its official answer" although some answers are Learn with Anil\'s')
+            if 'Yes. The answers follow' in oh_ or (w_.get('answers') and json.dumps(w_['answers'], ensure_ascii=False)[1:40] not in oh_):
+                errors.append(f'{e_}/pyqs.html: "Are the answers official?" FAQ is not the entry\'s own answer')
         if '/topics/environment-ecology-pyqs.html"' not in open(os.path.join(SITE, 'appsc-group-2', 'pyqs.html'), encoding='utf-8').read(): errors.append('appsc-group-2/pyqs.html: no link to the topic pages')
         _ng = open(os.path.join(SITE, 'rrb-ntpc', 'syllabus-exam-pattern.html'), encoding='utf-8').read()
         for lb_ in ('Graduate CBT-1', 'Graduate CBT-2', 'Undergraduate CBT-1', 'Undergraduate CBT-2'):

@@ -70,17 +70,20 @@ def langs_all(B, conf, papers, questions):
     return seen.pop() if len(seen) == 1 else None
 
 
-def free_text(conf, papers, free, part, ftx, price):
+def free_text(conf, papers, free, part, ftx, price, W=None):
+    # 18 Dec 2026: an entry with 'own_answers' (UPSC ESE: every answer is Learn with Anil's; UPSC EPFO: two of six) says "its answer",
+    # not "its official answer"
+    off = '' if (W or {}).get('own_answers') else 'official '
     if part:
-        return (f'Every question with its official answer is free to read on the paper pages; {ftx[0]} is also free to attempt online as a quiz and timed test. '
+        return (f'Every question with its {off}answer is free to read on the paper pages; {ftx[0]} is also free to attempt online as a quiz and timed test. '
                 f'Attempting {ftx[1]} as tests, all the explanations and the mock tests come with the ₹{price} All-in-One Pass.')
     if free:
-        return (f'Every paper is free to attempt online as a quiz and timed test, and every question with its official answer is free to read on the paper pages. '
+        return (f'Every paper is free to attempt online as a quiz and timed test, and every question with its {off}answer is free to read on the paper pages. '
                 f'The explanations and the mock tests come with the ₹{price} All-in-One Pass.')
     if papers and all(p['fmt'] != 'mcq' for p in papers):   # answer-only keys (APPSC Panchayat Secretary, 15 Dec 2026): recall cards, no timed tests
-        return (f'Every question with its official answer is free to read on the paper pages, with the first explanations of each paper. '
+        return (f'Every question with its {off}answer is free to read on the paper pages, with the first explanations of each paper. '
                 f'Practising the papers as recall cards in the app and all the explanations come with the ₹{price} All-in-One Pass.')
-    return (f'Every question with its official answer is free to read on the paper pages, with the first explanations of each paper. '
+    return (f'Every question with its {off}answer is free to read on the paper pages, with the first explanations of each paper. '
             f'Practising the papers as quizzes and timed tests, all the explanations and the mock tests come with the ₹{price} All-in-One Pass.')
 
 
@@ -88,7 +91,7 @@ def lede(B, conf, papers, questions, free, part, ftx, W=None):
     lg = langs_all(B, conf, papers, questions)
     return (f'Learn with Anil has {len(papers)} {conf["seo"]} previous year question papers ({_span(papers)}, {len(questions):,} questions) '
             f'with the answers from {key_name(conf)}' + (f', in {lg}' if lg else '') + f': {stages(papers, W)}. '
-            + free_text(conf, papers, free, part, ftx, B.PAY['pyq_price']))
+            + free_text(conf, papers, free, part, ftx, B.PAY['pyq_price'], W))
 
 
 def top_html(B, conf, papers, questions, W):
@@ -105,7 +108,7 @@ def top_html(B, conf, papers, questions, W):
     by = (f'<p class="w1-by">By <a href="/about.html">Jupudi Anil Kumar</a>, Learn with Anil · Updated {esc(W["updated"])} · '
           f'Questions and answers from the official {esc(conf["board"])} papers and {esc(key_name(conf))}.</p>')
     table = (f'<h2 id="all-papers">All {len(papers)} {esc(conf["seo"])} previous year question papers with answers</h2>'
-             f'<p>Open a paper to read every question with its official answer. '
+             f'<p>Open a paper to read every question with its {"" if W.get("own_answers") else "official "}answer. '
              + ('Each paper is also in the course below as quick-recall cards: the question first, then the official answer.</p>'
                 if papers and all(p['fmt'] != 'mcq' for p in papers) else 'Each paper is also in the course below as a quiz and a timed test.</p>')
              + f'<div class="w1-w"><table class="facts"><tr><th>Year</th><th>Paper</th><th>Held on</th><th class="n">Questions</th><th>Languages</th><th>Answers</th></tr>'
@@ -121,13 +124,13 @@ def faqs(B, conf, papers, questions, W, free, part, ftx):
             f'{len(papers)} official papers' + (f' from {_years(papers)[0]} to {_years(papers)[1]}' if _years(papers)[0] != _years(papers)[1] else f' of {_years(papers)[0]}')
             + f', {len(questions):,} questions in all: {stages(papers, W)}.'),
            (f'Are the answers to the {seo} previous papers official?',
-            f'Yes. The answers follow {key_name(conf)}.'
+            W['answers'] if W.get('answers') else f'Yes. The answers follow {key_name(conf)}.'
             + (f' For the {_ands(sorted({str(p["year"]) for p in papers if p.get("own")}))} papers, {conf["board"]} printed only the answers, so the other three '
                f'options of each question are written by Learn with Anil, and the page says so.' if any(p.get('own') for p in papers) else ''))]
     l2 = conf['l2']['name']
     if lg and l2 in lg:
         out.append((f'Are the {seo} previous papers available in {l2}?', f'Yes. Every question and its answer is shown in {lg}.'))
-    out.append((f'Are the {seo} previous year papers free?', free_text(conf, papers, free, part, ftx, price)))
+    out.append((f'Are the {seo} previous year papers free?', free_text(conf, papers, free, part, ftx, price, W)))
     if B.BOOKLETS.get(conf['id']):
         out.append((f'Can I download the {seo} previous papers as PDF?',
                     f'Yes, with the ₹{price} All-in-One Pass: each paper has a PDF to download. There are no free PDFs; every question and answer can be read free on the paper pages.'))

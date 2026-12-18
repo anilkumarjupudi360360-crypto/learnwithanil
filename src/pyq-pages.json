@@ -1,5 +1,5 @@
 {
-  "_about": "Answer-first PYQs pages /<exam>/pyqs.html (ChatGPT traffic roadmap W1, 14 Dec 2026). Read by tools/pyq_w1.py. Each listed exam gets a title '<Exam> PYQs with Answers: All <n> Papers (<years>)', an answer-first lede, a byline with 'Updated', a table of every paper and an FAQ (FAQPage); the counts, years, keys and languages come from the site's own paper data. 'faqs' adds the exam's own questions; answer them only from official sources or the site's data.",
+  "_about": "Answer-first PYQs pages /<exam>/pyqs.html (ChatGPT traffic roadmap W1, 14 Dec 2026). Read by tools/pyq_w1.py. Each listed exam gets a title '<Exam> PYQs with Answers: All <n> Papers (<years>)', an answer-first lede, a byline with 'Updated', a table of every paper and an FAQ (FAQPage); the counts, years, keys and languages come from the site's own paper data. 'faqs' adds the exam's own questions; answer them only from official sources or the site's data. Optional (18 Dec 2026): 'own_answers': true where some or all answers are Learn with Anil's (the lede and the free FAQ then say 'its answer', not 'its official answer'), and 'answers' replaces the answer to 'Are the answers official?'.",
   "pages": {
     "appsc-group-2": {
       "updated": "14 December 2026",
@@ -99,7 +99,9 @@
       ]
     },
     "upsc-cds": {
-      "updated": "15 December 2026",
+      "updated": "18 December 2026",
+      "own_answers": true,
+      "answers": "For 11 of the 20 papers, yes: CDS (I) 2026 follows UPSC's provisional answer key, and CDS (I) 2024 and both 2023 exams UPSC's official keys. UPSC has not published its key for CDS (II) 2026, CDS (I) 2025 or CDS (II) 2024, so those nine papers have answers worked out and checked by Learn with Anil, and their pages say so.",
       "stage_text": "English (7 papers), General Knowledge (7) and Elementary Mathematics (6), from the CDS (I) and CDS (II) exams",
       "faqs": [
         ["Is the UPSC CDS (I) 2027 notification out?", "Yes. UPSC issued it on 2 December 2026 for 451 vacancies (IMA 100, INA 26, AFA 32, OTA 275 men and 18 women). Apply online at upsconline.nic.in by 6 PM on 22 December 2026; the exam is on Sunday, 11 April 2027."],
@@ -107,7 +109,9 @@
       ]
     },
     "upsc-nda": {
-      "updated": "15 December 2026",
+      "updated": "18 December 2026",
+      "own_answers": true,
+      "answers": "For 5 of the 16 papers, yes: the NDA & NA (I) 2026 General Ability Test follows UPSC's provisional answer key, and the four papers of 2023 UPSC's official keys. UPSC has not published its key for the other 11 papers (2024, 2025, NDA & NA (II) 2026 and the NDA & NA (I) 2026 Mathematics paper), so their answers are worked out and checked by Learn with Anil, and their pages say so.",
       "stage_text": "Mathematics (8 papers) and the General Ability Test (8), from the NDA & NA (I) and NDA & NA (II) exams",
       "faqs": [
         ["Is the UPSC NDA (I) 2027 notification out?", "Yes. UPSC issued Notice No. 3/2027 NDA-I on 2 December 2026 for 394 vacancies, 24 of them for women. Apply online at upsconline.nic.in by 6 PM on 22 December 2026; the exam is on Sunday, 11 April 2027."],
@@ -115,7 +119,9 @@
       ]
     },
     "upsc-capf": {
-      "updated": "15 December 2026",
+      "updated": "18 December 2026",
+      "own_answers": true,
+      "answers": "For two of the three, yes: Paper I 2026 follows UPSC's provisional answer key and Paper I 2024 UPSC's official key. UPSC has not published its key for Paper I 2025, so its answers are compiled by Learn with Anil from three published keys, and its page says so.",
       "faqs": [
         ["Are UPSC CAPF Paper II questions on this page?", "No. Paper II (General Studies, Essay and Comprehension, 200 marks, 3 hours) is descriptive. The papers here are Paper I, General Ability and Intelligence: 125 objective questions for 250 marks in 2 hours, with one third of a question's marks cut for each wrong answer."],
         ["When is the UPSC CAPF 2027 exam?", "On Sunday, 4 July 2027, as per UPSC's Calendar 2027. The notification is scheduled for 17 February 2027, with applications until 9 March 2027."]
@@ -215,6 +221,8 @@
     },
     "upsc-epfo": {
       "updated": "18 December 2026",
+      "own_answers": true,
+      "answers": "For four of the six papers, yes: the PA test 2024, the APFC test 2023 and the EO/AO tests 2023 and 2021 follow UPSC's official answer keys. UPSC has published no key for the common APFC & EO/AO test 2025 or the EO/AO test 2017, so their answers are worked out and checked by Learn with Anil, and those paper pages say so.",
       "faqs": [
         ["Which EPFO papers are closest to the APFC test of 20 December 2026?", "The APFC Recruitment Test 2023 and the common APFC & EO/AO Recruitment Test 2025, 120 questions each. The 2026 APFC test is a 2-hour objective paper of 300 marks in English and Hindi, with one-third of a question's marks cut for each wrong answer (UPSC Special Advertisement No. 52/2026). The EO/AO tests of 2023, 2021 and 2017 and the PA test of 2024 are UPSC's other EPFO recruitment tests."],
         ["When is the UPSC EPFO APFC 2026 test?", "On Sunday, 20 December 2026, for the 80 APFC posts of Special Advertisement No. 52/2026. Candidates above UPSC's minimum in the test are called for a 100-mark interview; the final merit is test 75% and interview 25%."]
@@ -270,6 +278,78 @@
       "faqs": [
         ["Which AP Police SI papers are on Learn with Anil?", "Both papers of SLPRB's Preliminary Written Test of 19 February 2023: Paper I Arithmetic & Reasoning and Paper II General Studies, 100 questions each. Paper I follows SLPRB's final key; Paper II follows SLPRB's preliminary key, as the final key could not be found."],
         ["What is the AP Police SI 2026 prelims pattern?", "Two objective papers again, Arithmetic & Reasoning and General Studies, of 100 questions and 100 marks each, 3 hours each, with no negative marking; each paper must be qualified: 40% for OC and EWS, 35% for BC, 30% for SC and ST (SLPRB AP notification Rc.No.81/2026 of 16 September 2026)."]
+      ]
+    },
+    "rpf-constable": {
+      "updated": "18 December 2026",
+      "faqs": [
+        ["Who will conduct the next RPF Constable exam?", "The Staff Selection Commission (SSC), not the Railway Recruitment Boards. The Railway Protection Force (Amendment) Rules, 2025 (G.S.R. 766(E), 17 October 2025) say direct recruitment of Sub-Inspectors and Constables (Executive) follows the SSC's procedure for the Central Armed Police Forces, and set a new age limit of 18 to 23 years for Constables. The papers on this page are from the last exam, held by the RRBs (CEN RPF 02/2024)."],
+        ["What was the pattern of the last RPF Constable exam?", "120 questions for 120 marks in 90 minutes: General Awareness 50, Arithmetic 35 and General Intelligence & Reasoning 35, at 10th-class level, with one-third of a mark cut for each wrong answer (CEN RPF 02/2024, computer-based test held from 2 to 18 March 2025). Those who qualified took the Physical Efficiency Test and the Physical Measurement Test."]
+      ]
+    },
+    "mppsc-state-service": {
+      "updated": "18 December 2026",
+      "faqs": [
+        ["Which MPPSC papers are on Learn with Anil?", "Both prelims papers, Paper I General Studies and Paper II General Aptitude Test, of the MPPSC State Service Prelims 2026 (26 April 2026), 2025 (16 February 2025) and 2024 (30 June 2024), in English and Hindi, with MPPSC's final answer keys."],
+        ["Is the MPPSC State Service 2027 notification out?", "Not when this page was updated on 18 December 2026. MPPSC published its Exam Calendar 2027 on 12 December 2026, with the State Service exam among 25 recruitment tests (Free Press Journal, CareerIndia), but the State Service advertisement itself had not appeared. Watch mppsc.mp.gov.in."]
+      ]
+    },
+    "ukpsc-lower-pcs": {
+      "updated": "18 December 2026",
+      "faqs": [
+        ["Why is a UKPSC RO/ARO paper listed with the Lower PCS papers?", "UKPSC's RO/ARO Prelims 2023 is the same kind of paper as the Lower PCS prelims, a General Studies & General Aptitude paper printed in Hindi and English, so the site gives it with the Lower PCS Prelims 2024 (held on 11 May 2025) and 2021."],
+        ["What is the UKPSC Lower PCS 2026 prelims pattern?", "One objective paper, General Studies & General Aptitude Test, of 150 questions for 150 marks in 2 hours, in Hindi and English, with a quarter of a question's marks cut for each wrong answer. It only selects candidates for the Mains (600 marks) and the interview (75 marks) (Advt. A-1/E-2/DR/LSS/2026-27 of 6 November 2026, 54 posts)."]
+      ]
+    },
+    "uppsc-ro-aro": {
+      "updated": "18 December 2026",
+      "faqs": [
+        ["Why are the 2021 UPPSC RO/ARO papers in two parts?", "In 2021 UPPSC printed General Studies and General Hindi as separate booklets; the 2025 prelims came as one booklet of 200 questions. The 2026 prelims is one paper of 200 questions in 3 hours, General Studies 140 and General Hindi 60, with a third of a mark cut for each wrong answer (UPPSC Advt. No. A-4/E-1/2026, 501 posts)."],
+        ["In which language are the UPPSC RO/ARO papers?", "General Studies is set in Hindi and English, and General Hindi in Hindi only, as in UPPSC's papers and the 2026 advertisement."]
+      ]
+    },
+    "rajasthan-cet": {
+      "updated": "18 December 2026",
+      "faqs": [
+        ["Which Rajasthan CET papers are on Learn with Anil?", "All eight shifts of the Graduation Level CET: four of the 2024 CET (27 and 28 September 2024) and four of the 2022 CET (held on 7 and 8 January 2023), 150 questions each, in Hindi and English, with RSSB's final answer keys."],
+        ["What is the Rajasthan CET 2026 pattern?", "One OMR paper of 150 questions for 300 marks in 3 hours, with a third of the marks cut for each wrong answer and a fifth option, E, to darken for a question you leave; you need 40% to qualify (SC and ST get up to 5% relaxation), and the score is valid for 3 years (RSSB Advertisement No. 09/2026)."]
+      ]
+    },
+    "cg-vyapam-group-2": {
+      "updated": "18 December 2026",
+      "faqs": [
+        ["Which CG Vyapam papers are these?", "Vyapam's own papers of three 2021 exams: Data Entry Operator & Assistant Grade-3 (VDAG21), Assistant Grade-3 & Data Entry Operator (AGDO21) and the general paper of the Stenographer & Stenotypist exam (SGST21), in Hindi and English, with Vyapam's final answer keys."],
+        ["When is the CG Vyapam Group 2 exam?", "On Sunday, 10 January 2027, from 10:00 am to 12:15 pm: one objective paper of 100 one-mark questions in 2 hours (Computer 20, General Studies 20, Chhattisgarh GK 20, Mental Ability 10, Maths 10, Hindi 10 and English 10), with a quarter mark cut for each wrong answer (CGSSB advertisement of 5 November 2026, exam code G20227, 1,703 posts)."]
+      ]
+    },
+    "opsc-aso": {
+      "updated": "18 December 2026",
+      "faqs": [
+        ["Which OPSC ASO papers are on Learn with Anil?", "All three written papers of the ASO exams of 9 November 2025 and 27 August 2022: Paper I General Awareness, Paper II Reasoning & Mental Ability and Mathematics, and Paper III English and Odia. The 2025 papers follow OPSC's final key (17 January 2026), the 2022 papers OPSC's key published with the result (9 January 2024)."],
+        ["When is the OPSC ASO 2027 exam?", "On 17 January 2027, with the same three papers: General Awareness (100 questions), Reasoning & Mental Ability 50 and Mathematics 50, and English 100 and Odia 100, 400 marks in all, with 0.25 marks cut for each wrong answer (OPSC Advt. No. 15 of 2026-27, 340 posts)."]
+      ]
+    },
+    "tgpsc-hmwssb-manager": {
+      "updated": "18 December 2026",
+      "faqs": [
+        ["Which HMWSSB Manager papers are on Learn with Anil?", "Paper 1 General Studies of 2015, Paper 2 of 2015 in Civil, Electronics & Communication, and Computer Science & IT, and Paper 2 Civil of 2020, all with TSPSC's final keys."],
+        ["What is the HMWSSB Manager 2026 exam pattern?", "Two objective papers of 150 minutes each: Paper I General Studies & General Abilities (150 questions, 150 marks, in English and Telugu) and Paper II in your engineering branch (150 questions, 300 marks, in English), 450 marks in all, with no interview (TGPSC Notification No. 04/OG/HM/2026, 130 posts). The notification puts the exam tentatively in December 2026."]
+      ]
+    },
+    "upsc-ese": {
+      "updated": "18 December 2026",
+      "own_answers": true,
+      "answers": "No. UPSC has published no ESE answer key on its website, so every answer here is worked out and checked by Learn with Anil, and each paper page says so.",
+      "faqs": [
+        ["Why are only ESE Prelims Paper I papers here?", "Paper I, General Studies and Engineering Aptitude, is the same for every branch, so its five papers of 2022–2026 are here; Paper II is set for each branch. UPSC has no ESE answer key online, so the answers are Learn with Anil's own, worked out and checked twice."],
+        ["When is UPSC ESE Prelims 2027?", "On Sunday, 31 January 2027. Paper I has 100 questions for 200 marks in 2 hours and Paper II 150 questions for 300 marks in 3 hours, with a third of a question's marks cut for each wrong answer; the Prelims marks count in the final merit (UPSC Exam Notice No. 02/2027-ENGG of 16 September 2026)."]
+      ]
+    },
+    "gsssb-cce": {
+      "updated": "18 December 2026",
+      "faqs": [
+        ["Which GSSSB CCE papers are these?", "GSSSB's question papers 1, 2 and 71 of the CCE prelims of April–May 2024 (Advt. 212/2023-24), in English and Gujarati, with GSSSB's final answers. That prelims had 100 questions in 60 minutes: Reasoning 40, Quantitative Aptitude 30, English 15 and Gujarati 15."],
+        ["How is the GSSSB CCE 2.0 prelims different?", "It has 150 questions for 150 marks in 120 minutes: Reasoning 60, Quantitative Aptitude 30, a new General Awareness & Current Affairs section of 30, English 15 and Gujarati 15, with 0.25 mark cut for each wrong answer; it only screens candidates for the main exam (GSSSB Advt. No. 468/2026-27, 1,237 posts)."]
       ]
     }
   }
