@@ -93,7 +93,7 @@ MOCK_NOTE_ID = {   # single mocks built differently from the rest of their serie
           'the explanation names that previous question), in SLPRB\'s pattern' for m in ('bk-apsimk-3a', 'bk-apsimk-3b', 'bk-appcmk-3')},
     # Mission Khaki AP Mocks 6-7 (SI and Constable, 13 Dec 2026): all-new questions
     **{m: 'New questions written by Learn with Anil for this series, in SLPRB Andhra Pradesh\'s pattern and subject weightage'
-       for m in ('bk-apsimk-6a', 'bk-apsimk-6b', 'bk-apsimk-7a', 'bk-apsimk-7b', 'bk-appcmk-6', 'bk-appcmk-7')},
+       for m in ('bk-apsimk-6a', 'bk-apsimk-6b', 'bk-apsimk-7a', 'bk-apsimk-7b', 'bk-apsimk-8a', 'bk-apsimk-8b', 'bk-appcmk-6', 'bk-appcmk-7')},
     # Mission Khaki Mains Test 1 Paper III (3 Dec 2026)
     'bk-mkm-1-p3': 'New questions written by Learn with Anil, each modelled on a real TSLPRB question (SI Final Written Exam 2023 Paper III first, then the SI '
                    'Prelims 2022; the explanation names that previous question)',

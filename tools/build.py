@@ -7710,10 +7710,10 @@ def FAQ_AP(post):
            + 'Practise each paper as a quiz or a timed mock test with one ₹149 All-in-One Pass for every exam.'),
           (f'How many posts are in the AP Police {"SI" if si else "Constable"} 2026 notification?',
            ('SLPRB AP notification Rc.No.81/SLPRB/Rect.1/2026 of 16 September 2026 has 378 posts: 253 SCT SI (Civil), 116 SCT RSI (AR) and 9 SI in the Special Protection Force; '
-            'a separate notification has 50 SI (Communications) and 10 SI (PTO) posts. SLPRB will announce the application and exam dates in a press note.'
+            'a separate notification has 50 SI (Communications) and 10 SI (PTO) posts. SLPRB\'s press note of 26 November 2026: online applications from 27 November to 16 December 2026 (5 PM); Preliminary Written Test on 28 February 2027 (Paper I 10 AM–1 PM, Paper II 2:30–5:30 PM).'
             if si else
             'SLPRB AP notification Rc.No.91/SLPRB/Rect.2/2026 of 16 September 2026 has 1,156 posts: 542 SCT PC (Civil), 285 SCT PC (AR), 158 Firemen, 150 Warders (Men) and 21 Warders (Women); '
-            'separate notifications have 200 PC (Communications) and 213 PC (Mechanics and Drivers) posts. SLPRB will announce the application and exam dates in a press note.')),
+            'separate notifications have 200 PC (Communications) and 213 PC (Mechanics and Drivers) posts. SLPRB\'s press note of 26 November 2026: online applications from 27 November to 16 December 2026 (5 PM); Preliminary Written Test on 31 January 2027 (10 AM–1 PM).')),
           (f'What is the {name} Preliminary Written Test pattern?',
            ('Two objective papers of 100 questions each, 3 hours each: Paper I Arithmetic (SSC standard) and Test of Reasoning / Mental Ability, and Paper II General Studies (degree standard). '
             'You must qualify in each paper: 40% for OC (and EWS), 35% for BC, 30% for SC and ST. Qualified candidates take the PMT/PET and then the Final Written Examination of four papers.'
@@ -9410,7 +9410,7 @@ LANDINGS = {
             'or an AP police mock test? They are all here: open a paper to see its questions, or practise it online with answers and explanations.</p>'
             '<p lang="te">ఏపీ పోలీస్ ఎస్ఐ, కానిస్టేబుల్ పాత ప్రశ్నాపత్రాలు (మునుపటి ప్రశ్నపత్రాలు) SLPRB కీ సమాధానాలు, వివరణలతో — తెలుగు, ఇంగ్లీష్‌లో; అన్ని పరీక్షలకు ఒకే ₹149 ఆల్-ఇన్-వన్ పాస్.</p>'
             '<p class="note">New: <a href="/ap-police-si-notification-2026.html">AP Police SI Notification 2026</a> (378 posts) and '
-            '<a href="/ap-police-constable-notification-2026.html">AP Police Constable Notification 2026</a> (1,156 posts); SLPRB will announce the application dates in a press note.</p>',
+            '<a href="/ap-police-constable-notification-2026.html">AP Police Constable Notification 2026</a> (1,156 posts). Preliminary Written Test: Constable on 31 January 2027, SI on 28 February 2027 (SLPRB press note of 26 November 2026).</p>',
       te={'AP Police SI': 'ఏపీ పోలీస్ ఎస్ఐ ప్రశ్నాపత్రాలు', 'AP Constable': 'ఏపీ పోలీస్ కానిస్టేబుల్ ప్రశ్నాపత్రాలు'},
       order=lambda c: 0 if c['id'] == 'ap-police-si' else 1),
   'rpf-pyqs.html': dict(   # Anil, 15 Nov 2026: RPF SI + Constable
@@ -10127,14 +10127,14 @@ NOTIFS = {
          'Written Test pattern and syllabus, PMT/PET standards, and AP Police SI previous question papers with answers.',
     h1='AP Police SI Notification 2026: 378 Sub-Inspector posts',
     lede='The State Level Police Recruitment Board, Andhra Pradesh notified 378 Sub-Inspector posts on 16 September 2026: 253 SCT SI (Civil), 116 SCT Reserve SI (AR) and 9 SI in the Special Protection Force. '
-         'SLPRB will announce the online application dates and the Preliminary Written Test date in a press note. Below: posts, eligibility, the exam pattern and syllabus, and the previous papers to start practising.',
+         'By SLPRB\'s press note of 26 November 2026, online applications ran from 27 November to 16 December 2026 and the Preliminary Written Test is on 28 February 2027. Below: posts, eligibility, the exam pattern and syllabus, and the previous papers to start practising.',
     te='ఏపీ పోలీస్ ఎస్ఐ నోటిఫికేషన్ 2026 (SLPRB AP, 16 సెప్టెంబర్ 2026): 378 పోస్టులు — SCT ఎస్ఐ (సివిల్) 253, ఆర్ఎస్ఐ (AR) 116, ఎస్ఐ (SPF) 9. దరఖాస్తు, ప్రిలిమినరీ పరీక్ష తేదీలు త్వరలో ప్రెస్ నోట్ ద్వారా. అర్హత, పరీక్ష విధానం, సిలబస్, పాత ప్రశ్నాపత్రాలు సమాధానాలతో కింద.',
     pdf='https://slprb.ap.gov.in/2026_PDFS/SLPRB_AP_SI_Notification_2026.pdf', pdfname='SLPRB AP Notification Rc.No.81/SLPRB/Rect.1/2026, dated 16 September 2026',
     sections=[
       ('Important dates', 'table', [
         ('Notification', '16 September 2026 (Rc.No.81/SLPRB/Rect.1/2026)'),
-        ('Online applications (Stage I)', 'Dates to be announced by SLPRB in a press note'),
-        ('Preliminary Written Test', 'Date to be announced'),
+        ('Online applications (Stage I)', '27 November to 16 December 2026, 5 PM (SLPRB press note, 26 November 2026)'),
+        ('Preliminary Written Test', '28 February 2027: Paper I 10 AM–1 PM, Paper II 2:30–5:30 PM'),
         ('Official website', 'slprb.ap.gov.in')]),
       ('Posts', 'table', [
         ('SCT Sub-Inspectors of Police (Civil) (Men & Women), post code 11', '253 (zone-wise)'),
@@ -10170,14 +10170,14 @@ NOTIFS = {
          'the Preliminary and Final Written Examination pattern and syllabus, PMT/PET standards, and AP Police Constable previous question papers with answers.',
     h1='AP Police Constable Notification 2026: 1,156 posts',
     lede='The State Level Police Recruitment Board, Andhra Pradesh notified 1,156 posts on 16 September 2026: 542 SCT Police Constables (Civil), 285 SCT Police Constables (AR), 158 Firemen, '
-         '150 Warders (Men) and 21 Warders (Women). SLPRB will announce the online application dates and the Preliminary Written Test date in a press note. Below: posts, eligibility, the exam pattern and syllabus, and the previous paper to start practising.',
+         '150 Warders (Men) and 21 Warders (Women). By SLPRB\'s press note of 26 November 2026, online applications ran from 27 November to 16 December 2026 and the Preliminary Written Test is on 31 January 2027. Below: posts, eligibility, the exam pattern and syllabus, and the previous paper to start practising.',
     te='ఏపీ పోలీస్ కానిస్టేబుల్ నోటిఫికేషన్ 2026 (SLPRB AP, 16 సెప్టెంబర్ 2026): 1,156 పోస్టులు — SCT పీసీ (సివిల్) 542, పీసీ (AR) 285, ఫైర్‌మెన్ 158, వార్డర్లు 171. దరఖాస్తు, ప్రిలిమినరీ పరీక్ష తేదీలు త్వరలో ప్రెస్ నోట్ ద్వారా. అర్హత, పరీక్ష విధానం, సిలబస్, పాత ప్రశ్నాపత్రం సమాధానాలతో కింద.',
     pdf='https://slprb.ap.gov.in/2026_PDFS/SLPRB_AP_PC_Notification_2026.pdf', pdfname='SLPRB AP Notification Rc.No.91/SLPRB/Rect.2/2026, dated 16 September 2026',
     sections=[
       ('Important dates', 'table', [
         ('Notification', '16 September 2026 (Rc.No.91/SLPRB/Rect.2/2026)'),
-        ('Online applications (Stage I)', 'Dates to be announced by SLPRB in a press note'),
-        ('Preliminary Written Test', 'Date to be announced'),
+        ('Online applications (Stage I)', '27 November to 16 December 2026, 5 PM (SLPRB press note, 26 November 2026)'),
+        ('Preliminary Written Test', '31 January 2027, 10 AM–1 PM'),
         ('Official website', 'slprb.ap.gov.in')]),
       ('Posts', 'table', [
         ('SCT Police Constables (Civil) (Men & Women), post code 21', '542 (district-wise)'),
@@ -11213,7 +11213,7 @@ MOCK_PACKS = {
                        about=['Built on real police exam questions: Telangana Police (TSLPRB) SI papers with their official final keys, '
                               'Learn with Anil\'s own Mission Khaki mock questions and APPSC questions on Andhra history, plus new questions on '
                               'Andhra Pradesh geography, economy and schemes. Each real question\'s explanation says which paper it came from. '
-                              'Nothing Telangana-specific is asked. Mocks 6 and 7 are all-new questions written for this series in SLPRB\'s '
+                              'Nothing Telangana-specific is asked. Mocks 6, 7 and 8 are all-new questions written for this series in SLPRB\'s '
                               'pattern and subject weightage.',
                               'Paper I: Arithmetic 55 and Reasoning & Mental Ability 45. Paper II: General Science 18, Current Affairs 25 '
                               '(2025–26), Indian History 15, Andhra Pradesh 8, Indian Polity 12, Indian Economy 9 and Geography 13, as in SLPRB\'s '
@@ -11223,10 +11223,10 @@ MOCK_PACKS = {
                               'previous-papers page.'],
                        mocks=[m for i in range(1, 11) for m in (
                            dict(id=f'bk-apsimk-{i}a', name=f'Mock {i} · Paper I (Arithmetic & Reasoning)', group=f'Mock {i}', qn=100, mins=180,
-                                live=(i <= 7), free=(i == 1),   # Mocks 6-7 (all-new questions, Anil 13 Dec 2026: "prepare new questions"); Mocks 4-5 on 8 Dec 2026 (from TS SI/PC Mission Khaki + APPSC Group mock questions); Mock 1 on 22 Nov 2026; Mock 2 (PYQ-based: AP SI 2023 / TS SI questions) on 23 Nov 2026; Mock 3 (same, PYQ-based) on 3 Dec 2026
+                                live=(i <= 8), free=(i == 1),   # Mock 8 (all-new questions) on 18 Dec 2026, Anil: "upload one test at a time"; Mocks 6-7 (all-new questions, Anil 13 Dec 2026: "prepare new questions"); Mocks 4-5 on 8 Dec 2026 (from TS SI/PC Mission Khaki + APPSC Group mock questions); Mock 1 on 22 Nov 2026; Mock 2 (PYQ-based: AP SI 2023 / TS SI questions) on 23 Nov 2026; Mock 3 (same, PYQ-based) on 3 Dec 2026
                                 parts=[('ari', 'Arithmetic', ['ari']), ('rea', 'Reasoning & Mental Ability', ['rea'])]),
                            dict(id=f'bk-apsimk-{i}b', name=f'Mock {i} · Paper II (General Studies)', group=f'Mock {i}', qn=100, mins=180,
-                                live=(i <= 7), free=(i == 1),
+                                live=(i <= 8), free=(i == 1),
                                 parts=[('sci', 'General Science', ['sci']), ('cur', 'Current Affairs', ['cur']), ('his', 'History & Andhra Pradesh', ['ih', 'ap']),
                                        ('pol', 'Indian Polity', ['pol']), ('eco', 'Indian Economy', ['eco']), ('geo', 'Geography', ['geo'])]))]),
   'ap-police-constable': dict(id='bk-appcmk', name='Mission Khaki AP – Constable', price=149, src='ap-police-constable-mocks', dir='ap-police-constable',
@@ -12081,8 +12081,8 @@ EXAM_CLOCK = {   # exam id: (exam name, date or None, where the date comes from)
   'appsc-aee': ('APPSC Assistant Executive Engineer written examination (CBRT)', None, 'Applications for 503 posts (Notification 27/2026) closed on 22 November 2026; APPSC has not announced the exam date yet.'),
   'appsc-env-engineer': ('APPSC Assistant Environmental Engineer written examination', None, 'Applications closed on 9 November 2026 (Notification 08/2026, extended from 27 October); APPSC has not announced the exam date yet.'),
   'appsc-fro': ('APPSC Forest Range Officer written examination', None, 'Applications 16 October to 12 November 2026 (Notification 16/2026, extended); APPSC has not announced the exam date yet.'),
-  'ap-police-si': ('AP Police SI Preliminary Written Test', None, 'SLPRB AP notified 378 SI posts on 16 September 2026; the application and exam dates will be announced in a press note.'),
-  'ap-police-constable': ('AP Police Constable Preliminary Written Test', None, 'SLPRB AP notified 1,156 posts on 16 September 2026; the application and exam dates will be announced in a press note.'),
+  'ap-police-si': ('AP Police SI Preliminary Written Test', '2027-02-28', 'SLPRB AP press note of 26 November 2026: Paper I 10 AM–1 PM and Paper II 2:30–5:30 PM on 28 February 2027; online applications closed on 16 December 2026.'),
+  'ap-police-constable': ('AP Police Constable Preliminary Written Test', '2027-01-31', 'SLPRB AP press note of 26 November 2026: Preliminary Written Test on 31 January 2027, 10 AM–1 PM; online applications closed on 16 December 2026.'),
   'tgpsc-hmwssb-manager': ('TGPSC HMWSSB Manager (Engineering)', None, 'Tentatively December 2026; TGPSC has not announced the exact date yet.'),
   'appsc-fbo': ('APPSC Forest Beat Officer examination (Notification 18/2026)', None, 'APPSC Notification 18/2026 (16 October 2026): 23 posts; applications closed 5 November 2026; the exam date will be announced by APPSC.'),
   'appsc-fso': ('APPSC Forest Section Officer examination (Notification 17/2026)', None, 'APPSC Notification 17/2026 (16 October 2026): 26 posts; applications closed 5 November 2026; the exam date will be announced by APPSC.'),
