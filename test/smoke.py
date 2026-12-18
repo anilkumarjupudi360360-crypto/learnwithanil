@@ -909,7 +909,9 @@ async def main():
                          ('appsc-eo-grade-3-notification-2026.html', 'appsc-endowment-officer'), ('appsc-fro-notification-2026.html', 'appsc-forest-range-officer'),   # + APPSC AEE, AMVI, EO, FRO (W2 batch 12)
                          ('ugc-net-december-2026-notification.html', 'ugc-net'), ('ssc-gd-constable-2027-notification.html', 'ssc-gd-constable'),   # + UGC NET and SSC GD (W2 batch 13)
                          ('upsc-ese-2027-notification.html', 'upsc-ese'),   # + UPSC ESE (W2 batch 15)
-                         ('karnataka-psi-notification-2026.html', 'karnataka-police-si')):   # + Karnataka PSI (W2 batch 19, 15 Dec 2026)
+                         ('karnataka-psi-notification-2026.html', 'karnataka-police-si'),   # + Karnataka PSI (W2 batch 19, 15 Dec 2026)
+                         ('ssc-mts-2026-notification.html', 'ssc-mts'), ('rpf-si-notification-2026.html', 'rpf-si'),
+                         ('rpf-constable-notification-2026.html', 'rpf-constable'), ('kea-ao-aao-notification-2026.html', 'kea-ao-aao')):   # + SSC MTS, RPF SI, RPF Constable, KEA AO & AAO (W2, month fast-track, 18 Dec 2026)
             if f'{ge_}/syllabus-exam-pattern.html"' not in open(os.path.join(SITE, np_), encoding='utf-8').read(): errors.append(f'{np_}: no link to the {ge_} guide')
         # W2 batch 19 (15 Dec 2026): Karnataka PSI guide, one weightage group of the six Paper-2s (2017-2024), the source note, and a link from the Kannada PYQs page's English twin
         _kps = open(os.path.join(SITE, 'karnataka-police-si', 'syllabus-exam-pattern.html'), encoding='utf-8').read()
