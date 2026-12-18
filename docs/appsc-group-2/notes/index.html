@@ -481,7 +481,7 @@ function openPay(kind, note){
   if(!note && UI.justJoined && Date.now() - UI.justJoined < 30000) note = "joined";   // the first checkout after registering says so
   UI.justJoined = 0;
   const x = payInfo(kind), open = PAYC.on && PAYC.api, n = note && PAY_NOTE[note];
-  const how = "Pay by UPI, card or net banking on the secure payment page.";
+  const how = "<b style=\"color:#b42318\">UPI payments are not working right now (a problem at the payment company).</b> Please pay by <b>debit/credit card or net banking</b> on the secure payment page. <span lang=\"te\">ప్రస్తుతం UPI పని చేయడం లేదు. దయచేసి డెబిట్/క్రెడిట్ కార్డ్ లేదా నెట్ బ్యాంకింగ్‌తో చెల్లించండి.</span>";   // TEMPORARY (Anil, 18 Dec 2026): Cashfree on KYC hold, Instamojo UPI down. Restore the line above when UPI works.
   let d = document.getElementById("payDlg");
   if(!d){ d = document.createElement("dialog"); d.id = "payDlg"; d.className = "pay-dlg"; document.body.appendChild(d); d.addEventListener("click", e=>{ if(e.target===d) d.close(); }); }
   const buttons = `<div class="row"><button class="btn btn-primary" type="button" data-act="paybuy" data-kind="${kind}" autofocus>${esc(n && note!=="pending" && note!=="joined" ? "Try again · ₹"+x.price : x.btn)}</button><button class="btn btn-secondary" type="button" data-act="paycheck">I have paid · check</button><button class="btn btn-ghost" type="button" data-act="payclose">Close</button></div>`;
