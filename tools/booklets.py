@@ -65,9 +65,13 @@ ORIGINALS = {'karnataka-cst': {'cs26a': ('cs26a-qp.pdf', 'cs26a-key.pdf')},   # 
              'meghalaya-psc': {pid: (f'{pid}-qp.pdf', f'{pid}-key.pdf') for pid in ('c1', 'c2', 'l25')},
              # KEA's own scanned booklets (version A1) + KEA's key; Civil PC: the key of 3 Aug 2026 + the revision notice of 7 Aug 2026 (22 Nov 2026)
              'karnataka-police-si': {pid: (f'{pid}-qp.pdf', f'{pid}-key.pdf') for pid in ('kpo24', 'kpj24')},
-             'karnataka-fda-sda': {pid: (f'{pid}-qp.pdf', f'{pid}-key.pdf') for pid in ('e26g', 'e26k', 'd21g', 'd21k', 'l23g', 'l23k')},   # 6 Dec 2026: KEA's own scans (A1) + its key / revised-key notices
+             'karnataka-fda-sda': {pid: (f'{pid}-qp.pdf', f'{pid}-key.pdf') for pid in ('e26g', 'e26k', 'd21g', 'd21k', 'l23g', 'l23k')},
+             # KEA's own 2026 Horticulture Department booklets (A1) + KEA's key and revised-key notices, for the KEA AO & AAO page (18 Dec 2026)
+             'kea-ao-aao': {pid: (f'{pid}-qp.pdf', f'{pid}-key.pdf') for pid in ('h26a', 'h26o', 'h26s', 'h26g', 'h26k')},   # 6 Dec 2026: KEA's own scans (A1) + its key / revised-key notices
              'karnataka-police-constable': {'kcr26': ('kcr26-qp.pdf', 'kcr26-key.pdf', 'kcr26-key-revised.pdf'), 'kck26': ('kck26-qp.pdf', 'kck26-key.pdf', 'kck26-key-revised.pdf'),
                                             'kar26': ('kar26-qp.pdf', 'kar26-key.pdf'), 'kak26': ('kak26-qp.pdf', 'kak26-key.pdf')}}   # MPSC's Series I booklets + its answer keys   # DSSSB's own question papers with answers (green ticks), from its Question Bank   # WBPSC's own booklets (m23 pages 18, 20 turned upright) + its keys   # OPSC's own scans + its keys (key pages of that paper)   # Vyapam's own booklets + final keys
+# Papers taken from a copy outside the board's own site: online practice only, no PDF (Anil, 13 Dec 2026)
+NO_BOOKLET = {'kea-ao-aao': {'a17s'}}
 # Every released mock of every test series gets a booklet (Anil, 22 Nov 2026: "mocks uploaded should have pdf to get downloaded").
 # The list comes from build.MOCK_PACKS (live mocks only); the private keys of the sealed mocks are in BOOKS_PRIV/mock-keys.json.
 MOCK_NOTE = {   # series not made of new questions only: what the booklet's note says instead
@@ -455,6 +459,7 @@ def main(exams, mocks_only=False):
         for p in papers:
             pq = [q for q in qs if q['p'] == p['id']]
             if not pq or p.get('fmt') == 'recall': continue   # answer-only papers without options: no booklet
+            if p['id'] in NO_BOOKLET.get(eid, ()): continue   # copies found outside the board's site: online practice only
             out = os.path.join(OUTDIR, f'{eid}-{p["id"]}.pdf')
             if p['id'] in ORIGINALS.get(eid, {}):   # the board's own booklet with our footer (no typesetting)
                 brand_original(conf, p, ORIGINALS[eid][p['id']], out)

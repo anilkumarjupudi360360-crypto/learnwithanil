@@ -37,6 +37,7 @@ EXAM_HOME_TITLES = {
     'ibps-so': 'IBPS SO Mock Test 2026 – Prelims Mocks, English & Hindi',
     'jkssb-je-civil': 'JKSSB JE Civil Previous Year Question Papers with Answers',
     'karnataka-cst': 'Karnataka CST Previous Year Questions with Answers',
+    'kea-ao-aao': 'KEA AO & AAO Previous Year Questions with Answers',
     'karnataka-fda-sda': 'KEA FDA SDA Previous Year Question Papers with Answers',
     'karnataka-gpstr': 'Karnataka GPSTR Previous Year Question Papers with Answers',
     'karnataka-police-constable': 'Karnataka Police Constable Previous Year Question Papers',
