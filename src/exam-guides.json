@@ -2502,7 +2502,7 @@
       ],
       "groups": [
         {
-          "label": "Computer-based exam",
+          "label": "SSC MTS 2024",
           "papers": [
             "mts24a",
             "mts24b",
@@ -2946,6 +2946,397 @@
       "src_note": "The facts are as read for our KEA AO & AAO notification page (18 December 2026); the plain-words syllabus follows the subjects used to tag the papers on this site.",
       "site": "cetonline.karnataka.gov.in/kea",
       "board": "KEA"
+    },
+    {
+      "exam": "appsc-analyst",
+      "updated": "19 December 2026",
+      "name": "APPSC Analyst Grade-II",
+      "title": "APPSC Analyst Grade 2 Syllabus & Exam Pattern 2026 (Topic Weightage from PYQs)",
+      "desc": "APPSC Analyst Grade-II (AP Pollution Control Board) syllabus and exam pattern under Notification 21/2026: Paper I General Studies and Paper II Common Paper (Chemistry, Biochemistry, Biology, Environmental Science), 150 questions each, one-third negative marking, eligibility, pay, and topic weightage from {n} APPSC papers.",
+      "h1": "APPSC Analyst Grade-II syllabus and exam pattern 2026, with topic weightage from previous papers",
+      "lede": "The APPSC Analyst Grade-II exam (Notification 21/2026, 18 posts in the AP Pollution Control Board) has two computer-based papers of 150 questions, 150 marks and 150 minutes each: Paper I General Studies & Mental Ability and Paper II, one Common Paper covering Chemistry, Biochemistry, Biology and Environmental Science. One-third of a mark is cut for a wrong answer, and selection is on the 300 written marks after a qualifying Computer Proficiency Test.",
+      "pattern_head": [
+        "Paper",
+        "Subject",
+        "Questions · marks · time"
+      ],
+      "pattern": [
+        [
+          "Paper I (degree standard)",
+          "General Studies & Mental Ability",
+          "150 · 150 · 150 minutes"
+        ],
+        [
+          "Paper II (degree standard)",
+          "Common Paper: Chemistry, Biochemistry, Biology, Environmental Science",
+          "150 · 150 · 150 minutes"
+        ],
+        [
+          "Computer Proficiency Test",
+          "Office automation with computers",
+          "qualifying"
+        ]
+      ],
+      "pattern_note": "Both papers are objective and computer-based (CBRT). One-third of a mark is deducted for each wrong answer. The exam date was not announced as of 11 November 2026.",
+      "syllabus_intro": "APPSC's notification gives the syllabus for both papers. In plain words:",
+      "syllabus": [
+        [
+          "Paper I: General Studies & Mental Ability",
+          "Current events (international, national, Andhra Pradesh), general science and technology, history of India with a focus on AP and the national movement, geography of India and AP, polity and governance, economy and planning, sustainable development and environment, disaster management, logical reasoning and data analysis."
+        ],
+        [
+          "Paper II: Chemistry",
+          "Non-transition elements, photochemistry, spectroscopy and the Beer–Lambert law, chromatography (TLC, paper, column, gas-liquid, HPLC), terpenoids, amino acids and proteins, green synthesis, furan and pyrrole."
+        ],
+        [
+          "Paper II: Biochemistry",
+          "Enzymes and coenzymes, immunology and ELISA, blood and lymph, nervous, excretory and endocrine systems, nutrition and vitamins, and clinical biochemistry (liver, kidney and other function tests)."
+        ],
+        [
+          "Paper II: Biology",
+          "Bacteria and viruses, plant and animal cells, mitosis and meiosis, Mendelian genetics and mutations, evolution and the Hardy–Weinberg law, DNA, RNA and protein synthesis."
+        ],
+        [
+          "Paper II: Environmental Science",
+          "Ecology and ecosystems, natural resources, air, water and soil pollution and waste management, global warming and the ozone hole, environmental assessment and land-use planning."
+        ]
+      ],
+      "syllabus_note": "The counts below are from APPSC's last Analyst Grade-II exam (Notification 02/2024, computer-based test of March 2025), with APPSC's final keys. In 2025 Paper II was set separately for each degree subject; from 2026 it is one Common Paper with all four, so practise all four.",
+      "eligibility": [
+        [
+          "Education",
+          "A bachelor's degree in Chemistry, Biochemistry, Biology or Environmental Sciences from a recognised university in India; first-class graduates are preferred."
+        ],
+        [
+          "Age",
+          "18 to 44 years as on 1 July 2026, with the usual relaxations for reserved categories."
+        ],
+        [
+          "Fee",
+          "₹250 application processing fee plus ₹80 examination fee; SC, ST, BC, PwBD and ex-service candidates, white-card families and unemployed youth of AP do not pay the ₹80."
+        ],
+        [
+          "Applications",
+          "13 October to 2 November 2026 under Notification 21/2026 (one website reported an extension to 12 November, not confirmed by APPSC)."
+        ]
+      ],
+      "pay_head": [
+        "Post",
+        "Pay scale"
+      ],
+      "pay_table": [
+        [
+          "Analyst Grade-II, A.P. Pollution Control Board",
+          "₹48,440 – ₹1,37,220"
+        ]
+      ],
+      "selection": [
+        "Written exam: Paper I and Paper II (300 marks), computer-based.",
+        "Computer Proficiency Test (qualifying).",
+        "Selection on the 300 written marks, under the reservation rules."
+      ],
+      "groups": [
+        {
+          "label": "Paper I",
+          "papers": [
+            "n2025a"
+          ]
+        },
+        {
+          "label": "Paper II",
+          "papers": [
+            "n2025c",
+            "n2025b",
+            "n2025g",
+            "n2025e"
+          ]
+        }
+      ],
+      "faqs": [
+        [
+          "What is the APPSC Analyst Grade-II exam pattern?",
+          "Two computer-based papers of 150 questions, 150 marks and 150 minutes each: Paper I General Studies & Mental Ability and Paper II Common Paper (Chemistry, Biochemistry, Biology and Environmental Science), plus a qualifying Computer Proficiency Test."
+        ],
+        [
+          "Is there negative marking in APPSC Analyst Grade-II?",
+          "Yes. One-third of a mark is deducted for each wrong answer."
+        ],
+        [
+          "Who can apply for APPSC Analyst Grade-II?",
+          "Those with a bachelor's degree in Chemistry, Biochemistry, Biology or Environmental Sciences, aged 18 to 44 on 1 July 2026 (with relaxations)."
+        ],
+        [
+          "What is the APPSC Analyst Grade-II salary?",
+          "The pay scale is ₹48,440 – ₹1,37,220."
+        ]
+      ],
+      "links": [
+        [
+          "APPSC Analyst Grade-II Notification 2026: dates, eligibility, syllabus",
+          "/appsc-analyst-grade-2-notification-2026.html"
+        ],
+        [
+          "APPSC previous papers",
+          "/appsc-pyqs.html"
+        ]
+      ],
+      "answer_line": "Each paper page shows every question with the answer from APPSC's final key.",
+      "source": [
+        "https://psc.ap.gov.in/Documents/NotificationDocuments/Analyst_Grade_II_21_2026.pdf",
+        "APPSC Notification No. 21/2026, dated 13 October 2026"
+      ],
+      "src_note": "The facts are as read for our APPSC Analyst Grade-II notification page (11 November 2026).",
+      "site": "psc.ap.gov.in",
+      "board": "APPSC"
+    },
+    {
+      "exam": "tgprb-asi-fpb",
+      "updated": "19 December 2026",
+      "name": "TS Police ASI (FPB)",
+      "title": "TS Police ASI FPB Syllabus & Exam Pattern 2026 (Topic Weightage from PYQs)",
+      "desc": "TGPRB ASI (Fingerprint Bureau) 2026 syllabus and exam pattern: after PMT/PET, three 3-hour papers (English qualifying, Arithmetic & Reasoning 100 marks, Technical Paper 200 marks), no prelims, qualifying marks, eligibility, and topic weightage from {n} TSLPRB papers.",
+      "h1": "TS Police ASI (Fingerprint Bureau) syllabus and exam pattern 2026, with topic weightage from previous papers",
+      "lede": "Under TGPRB notification Rc. No. 279/Rect./Rect-3/2026 (29 July 2026, 23 posts), ASI (FPB) candidates first take the PMT/PET and then three written papers of 3 hours each: Paper I English (qualifying), Paper II Arithmetic & Reasoning / Mental Ability (200 questions, 100 marks) and Paper III Technical Paper (200 questions, 200 marks). There is no preliminary written test this time.",
+      "pattern_head": [
+        "Paper",
+        "What it has",
+        "Marks"
+      ],
+      "pattern": [
+        [
+          "Paper I: English",
+          "Part A 50 objective questions (25 marks) + Part B descriptive (75 marks)",
+          "100 · qualifying only"
+        ],
+        [
+          "Paper II: Arithmetic & Test of Reasoning / Mental Ability",
+          "200 objective questions, in English with Telugu or Urdu",
+          "100"
+        ],
+        [
+          "Paper III: Technical Paper",
+          "200 objective questions on computers",
+          "200"
+        ]
+      ],
+      "pattern_note": "Each paper is 3 hours. To qualify you need 40% in each paper (OC / EWS), 35% (BC) or 30% (SC / ST / ex-servicemen). The written papers come after the PMT / PET.",
+      "syllabus_intro": "TGPRB's notification gives the Technical Paper syllabus; Paper II is the common Arithmetic & Reasoning paper. In plain words:",
+      "syllabus": [
+        [
+          "Technical Paper: computer hardware",
+          "Computer fundamentals, PC assembling and troubleshooting, viruses, memory, RAID and peripherals."
+        ],
+        [
+          "Technical Paper: computer software",
+          "Operating systems, DOS commands, Windows, databases and RDBMS."
+        ],
+        [
+          "Technical Paper: MS Office",
+          "Word, Excel, PowerPoint and Access."
+        ],
+        [
+          "Technical Paper: networking and security",
+          "LAN, MAN and WAN, topologies, firewalls, encryption, VPN, antivirus, internet and intranet."
+        ],
+        [
+          "Arithmetic & Reasoning / Mental Ability",
+          "Arithmetic (numbers, percentages, ratio, time and work, interest, mensuration) and reasoning (series, coding, analogies, directions, puzzles)."
+        ]
+      ],
+      "syllabus_note": "The counts below are from TSLPRB's ASI (FPB) Technical Paper of the 2018 Preliminary Written Test (9 September 2018) and the Arithmetic & Reasoning paper of the 2023 Final Written Examination (8 April 2023), which ASI (FPB) candidates wrote with SI candidates. Answers are from TSLPRB's final keys.",
+      "eligibility": [
+        [
+          "Education",
+          "B.E. / B.Tech in Information Technology or Computer Science (including AI, AI & ML, Data Science, Networks, Cyber Security or IoT specialisations), or a B.Sc in Computer Science or Computer Applications, as on 29 July 2026."
+        ],
+        [
+          "Posts",
+          "23 posts of SCT ASI, Fingerprint Bureau, in the Telangana Police."
+        ],
+        [
+          "Age, physical standards and dates",
+          "As given in the TGPRB notification of 29 July 2026; check tgprb.in."
+        ]
+      ],
+      "selection": [
+        "PMT / PET (physical measurement and efficiency tests).",
+        "Final written exam: Paper I (qualifying), Paper II and Paper III.",
+        "Final selection as laid down in the TGPRB notification and the reservation rules."
+      ],
+      "groups": [
+        {
+          "label": "Technical Paper",
+          "papers": [
+            "f2018p"
+          ]
+        },
+        {
+          "label": "Arithmetic & Reasoning paper",
+          "papers": [
+            "f2023a"
+          ]
+        }
+      ],
+      "faqs": [
+        [
+          "What is the TS Police ASI FPB exam pattern 2026?",
+          "After the PMT / PET, three written papers of 3 hours each: Paper I English (qualifying), Paper II Arithmetic & Reasoning / Mental Ability (200 questions, 100 marks) and Paper III Technical Paper (200 questions, 200 marks). There is no preliminary written test."
+        ],
+        [
+          "What is the qualifying mark for TS ASI FPB?",
+          "40% in each paper for OC / EWS, 35% for BC and 30% for SC / ST / ex-servicemen."
+        ],
+        [
+          "Who can apply for TS Police ASI FPB?",
+          "Those with a B.E. / B.Tech in IT or Computer Science (with the listed specialisations) or a B.Sc in Computer Science or Computer Applications."
+        ],
+        [
+          "How many ASI FPB posts are there in 2026?",
+          "23 posts of SCT ASI, Fingerprint Bureau, under TGPRB notification Rc. No. 279/Rect./Rect-3/2026."
+        ]
+      ],
+      "links": [
+        [
+          "TS Police ASI FPB previous papers with answers",
+          "/ts-police-asi-fpb/pyqs.html"
+        ]
+      ],
+      "answer_line": "Each paper page shows every question with the answer from TSLPRB's final key.",
+      "source": [
+        "https://www.tgprb.in",
+        "TGPRB notification Rc. No. 279/Rect./Rect-3/2026, dated 29 July 2026"
+      ],
+      "src_note": "The facts are as read for our TS Police ASI (FPB) exam pages; the plain-words syllabus follows the notification and the topics used to tag the papers on this site.",
+      "site": "tgprb.in",
+      "board": "TGPRB"
+    },
+    {
+      "exam": "mppsc-state-service",
+      "updated": "19 December 2026",
+      "name": "MPPSC State Service",
+      "title": "MPPSC Prelims Syllabus & Exam Pattern 2027 (Topic Weightage from PYQs)",
+      "desc": "MPPSC State Service prelims syllabus and exam pattern: two 100-question, 2-hour papers with no negative marking (Paper I General Studies decides the Mains list, Paper II CSAT is qualifying), the 24 January 2027 date in MPPSC's calendar, eligibility, and topic weightage from {n} MPPSC papers.",
+      "h1": "MPPSC State Service prelims syllabus and exam pattern, with topic weightage from previous papers",
+      "lede": "The MPPSC State Service prelims has two objective papers on the same day, each of 100 questions in 2 hours with no negative marking: Paper I General Studies, whose marks decide who goes to the Mains, and Paper II General Aptitude Test (CSAT), which only needs 33% (30% for reserved categories). MPPSC's calendar of 20 November 2026 proposes the 2027 prelims on 24 January 2027.",
+      "pattern_head": [
+        "Paper",
+        "Questions · time",
+        "Role"
+      ],
+      "pattern": [
+        [
+          "Paper I: General Studies",
+          "100 questions · 2 hours",
+          "Its marks decide who qualifies for the Mains"
+        ],
+        [
+          "Paper II: General Aptitude Test (CSAT)",
+          "100 questions · 2 hours",
+          "Qualifying: 33% (30% for reserved categories)"
+        ]
+      ],
+      "pattern_note": "No negative marking in either paper. The booklet is printed in Hindi and English. After the prelims come the Mains (written) and the interview.",
+      "syllabus_intro": "In plain words, with the subjects used to tag the papers on this site:",
+      "syllabus": [
+        [
+          "Madhya Pradesh GK",
+          "MP's history and culture, geography and economy, polity, schemes and tribes: the largest single part of Paper I."
+        ],
+        [
+          "History & National Movement",
+          "Ancient, medieval and modern India and the national movement."
+        ],
+        [
+          "Geography & Environment",
+          "Indian and world geography, environment and ecology."
+        ],
+        [
+          "Indian Polity and Economy",
+          "The Constitution and polity, and the Indian economy."
+        ],
+        [
+          "General Science & Computers",
+          "General science, computers and technology."
+        ],
+        [
+          "Current Affairs",
+          "National and international events, sports, awards and the like."
+        ],
+        [
+          "General Aptitude (Paper II)",
+          "Comprehension, reasoning and mental ability, mathematics and data interpretation, and Hindi language."
+        ]
+      ],
+      "syllabus_note": "The counts below are from MPPSC's own Set A booklets of the State Service Prelims of 2026 (26 April 2026), 2025 (16 February 2025) and 2024 (30 June 2024), with MPPSC's final answer keys.",
+      "eligibility": [
+        [
+          "Education",
+          "A bachelor's degree from a recognised university."
+        ],
+        [
+          "Age (SSE 2026)",
+          "21 to 40 years for non-uniformed posts and 21 to 33 years for uniformed posts such as DSP, as on 1 January 2026, with relaxations for reserved categories (as reported from MPPSC's SSE 2026 notification)."
+        ],
+        [
+          "Next prelims",
+          "24 January 2027 (State Service and State Forest Service 2027), and a special State Service prelims on 2 May 2027, as proposed in MPPSC's calendar of 20 November 2026; tentative until admit cards come."
+        ]
+      ],
+      "selection": [
+        "Preliminary exam: Paper I and Paper II (objective, same day).",
+        "Main exam (written).",
+        "Interview; the final list follows the Mains and interview marks."
+      ],
+      "groups": [
+        {
+          "label": "Paper I (General Studies)",
+          "papers": [
+            "m26a",
+            "m25a",
+            "m24a"
+          ]
+        },
+        {
+          "label": "Paper II (CSAT)",
+          "papers": [
+            "m26b",
+            "m25b",
+            "m24b"
+          ]
+        }
+      ],
+      "faqs": [
+        [
+          "What is the MPPSC prelims exam pattern?",
+          "Two objective papers on the same day, each of 100 questions in 2 hours, with no negative marking: Paper I General Studies decides who qualifies for the Mains, and Paper II General Aptitude Test (CSAT) is qualifying at 33% (30% for reserved categories)."
+        ],
+        [
+          "When is the MPPSC prelims 2027?",
+          "MPPSC's calendar of 20 November 2026 proposes 24 January 2027 for the State Service and State Forest Service prelims 2027, and 2 May 2027 for a special State Service prelims. The dates are tentative."
+        ],
+        [
+          "Is there negative marking in MPPSC prelims?",
+          "No. Neither paper of the MPPSC State Service prelims has negative marking."
+        ],
+        [
+          "Which subject has the most questions in MPPSC Paper I?",
+          "Madhya Pradesh GK: about 37 to 40 of the 100 questions in each of the 2024, 2025 and 2026 Paper I booklets."
+        ]
+      ],
+      "links": [
+        [
+          "MPPSC previous papers with answers",
+          "/mppsc-pyqs.html"
+        ]
+      ],
+      "answer_line": "Each paper page shows every question with the answer from MPPSC's final answer key.",
+      "source": [
+        "https://mppsc.mp.gov.in",
+        "MPPSC State Service Preliminary Exam booklets and final keys (2024–2026); MPPSC exam calendar of 20 November 2026"
+      ],
+      "src_note": "Pattern and dates are as read for our MPPSC exam pages; the SSE 2026 age limits are as reported by Adda247 and StudyIQ from MPPSC's notification.",
+      "site": "mppsc.mp.gov.in",
+      "board": "MPPSC"
     }
   ]
 }

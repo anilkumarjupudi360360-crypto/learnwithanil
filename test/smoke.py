@@ -869,7 +869,8 @@ async def main():
         _gdir = {'appsc-fso': 'appsc-forest-section-officer', 'appsc-fbo': 'appsc-forest-beat-officer',   # exams whose folder is not their id (W2 batch 8, 14 Dec 2026)
                  'appsc-aee': 'appsc-assistant-executive-engineer', 'appsc-eo': 'appsc-endowment-officer', 'appsc-fro': 'appsc-forest-range-officer',   # + W2 batch 12 (15 Dec 2026)
                  'ssc-gd': 'ssc-gd-constable',   # + W2 batch 13 (15 Dec 2026)
-                 'appsc-group-3': 'appsc-panchayat-secretary'}   # + W1 APPSC Panchayat Secretary PYQs page (15 Dec 2026)
+                 'appsc-group-3': 'appsc-panchayat-secretary',
+                 'appsc-analyst': 'appsc-analyst-grade-2', 'tgprb-asi-fpb': 'ts-police-asi-fpb'}   # + W2 guides (19 Dec 2026)   # + W1 APPSC Panchayat Secretary PYQs page (15 Dec 2026)
         for g_ in _gd:
             g_ = dict(g_, exam=_gdir.get(g_['exam'], g_['exam']))
             grel = f'{g_["exam"]}/syllabus-exam-pattern.html'
@@ -911,7 +912,8 @@ async def main():
                          ('upsc-ese-2027-notification.html', 'upsc-ese'),   # + UPSC ESE (W2 batch 15)
                          ('karnataka-psi-notification-2026.html', 'karnataka-police-si'),   # + Karnataka PSI (W2 batch 19, 15 Dec 2026)
                          ('ssc-mts-2026-notification.html', 'ssc-mts'), ('rpf-si-notification-2026.html', 'rpf-si'),
-                         ('rpf-constable-notification-2026.html', 'rpf-constable'), ('kea-ao-aao-notification-2026.html', 'kea-ao-aao')):   # + SSC MTS, RPF SI, RPF Constable, KEA AO & AAO (W2, month fast-track, 18 Dec 2026)
+                         ('rpf-constable-notification-2026.html', 'rpf-constable'), ('kea-ao-aao-notification-2026.html', 'kea-ao-aao'),
+                         ('appsc-analyst-grade-2-notification-2026.html', 'appsc-analyst-grade-2')):   # + APPSC Analyst Grade-II (19 Dec 2026)   # + SSC MTS, RPF SI, RPF Constable, KEA AO & AAO (W2, month fast-track, 18 Dec 2026)
             if f'{ge_}/syllabus-exam-pattern.html"' not in open(os.path.join(SITE, np_), encoding='utf-8').read(): errors.append(f'{np_}: no link to the {ge_} guide')
         # W2 batch 19 (15 Dec 2026): Karnataka PSI guide, one weightage group of the six Paper-2s (2017-2024), the source note, and a link from the Kannada PYQs page's English twin
         _kps = open(os.path.join(SITE, 'karnataka-police-si', 'syllabus-exam-pattern.html'), encoding='utf-8').read()
