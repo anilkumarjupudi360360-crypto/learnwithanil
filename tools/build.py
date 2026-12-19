@@ -12775,7 +12775,7 @@ def pyq_page(conf, papers, questions):
         note = (" · answers from APPSC's key; APPSC printed no options, so the other three options are by Learn with Anil" if p.get('own')
                 else " · official key gives the answer only: quick-recall cards" if recall else "")
         pdf = (f'<a class="mbtn mpdf" href="{pb}?pdf={p["id"]}"{pdf_attrs(conf, p["id"])}>⬇ PDF · {BOOKLETS[conf["id"]][p["id"]]["pages"]} pages</a>'
-               if p['id'] in BOOKLETS.get(conf['id'], {}) else '')
+               if p['id'] in BOOKLETS.get(conf['id'], {}) else '') + ex_pdf_link(conf, p['id'], 'mbtn mpdf')
         return trow(tcover('pyq', conf['short'], p['year'], pyq_label(p), tc_hue(conf['key'] + 'pyq')),
                     paper_kw(conf, p) + (f' ({paper_alt(conf, p)})' if paper_alt(conf, p) else ''),
                     f'{esc(p["held"])} · {p["count"]} questions · {p.get("mins") or p["count"]}-minute timer{esc(note)}', tk=f'paper:{p["id"]} test:{p["id"]}', start=f'{pb}?practice={p["id"]}',
@@ -12792,9 +12792,11 @@ def pyq_page(conf, papers, questions):
               f'<div class="cbuy"><a class="cta" href="{pb}?buy=pyq">Get everything for ₹{PAY["pyq_price"]}</a>'
               + (f'<a class="try" href="#free-sample">Try {len(sample)} free questions first ↓</a>' if sample else '') + '</div></div>'
               + (f'<p style="margin:10px 0;padding:10px 12px;border-radius:10px;background:#E8F6EE;border:1px solid #9FD8B8"><b>📄 New: download every paper as a PDF</b> — '
-                 + (f'{esc(conf["board"])}\'s original question paper, as printed, with {esc(conf["board"])}\'s final answers marked on it.' if all(v.get('orig') == 2 for v in BOOKLETS[conf['id']].values()) else
-                    f'{esc(conf["board"])}\'s original question booklet, as printed, with {esc(conf["board"])}\'s final answer key at the end.' if all(v.get('orig') for v in BOOKLETS[conf['id']].values()) else
+                 + (f'{esc(conf["board"])}\'s original question paper, as printed, with {esc(conf["board"])}\'s final answers marked on it.' if all(v.get('orig') == 2 for v in paper_bks(conf)) else
+                    f'{esc(conf["board"])}\'s original question booklet, as printed, with {esc(conf["board"])}\'s final answer key at the end.' if all(v.get('orig') for v in paper_bks(conf)) else
+                    f'{esc(conf["board"])}\'s original question booklet with its answer key, or an exam-booklet style PDF with the answer key and explanations where the original is not available.' if any(v.get('orig') for v in paper_bks(conf)) else
                     f'exam-booklet style, English &amp; {esc(l2["name"])}, with the official answer key and explanations.')
+                 + (' Every original booklet also has an <b>Answers &amp; explanations</b> PDF: each question with its answer and explanation.' if any(v.get('ex') for v in BOOKLETS[conf['id']].values()) else '')
                  + ' Tap <b>⬇ Download PDF</b> under any paper below (with the All-in-One Pass).</p>'
                  if BOOKLETS.get(conf['id']) else '') +
               f'<h3>{esc(seo)} papers in this course ({len(allp)} papers, {len(questions):,} questions)</h3><div class="tlist">' + ''.join(row(p) for p in allp) + '</div>'
@@ -12982,6 +12984,18 @@ def mock_pdf_link(conf, mock_id):
     """' · 🔒 PDF' link for a released mock that has a booklet PDF (All-in-One Pass), else ''."""
     hit = [k for k, v in BOOKLETS.get(conf['id'], {}).items() if v.get('mock') == mock_id]
     return f' · <a href="{conf["pb"]}?pdf={hit[0]}"{pdf_attrs(conf, hit[0])}><span class="lk" aria-hidden="true">🔒 </span>Download PDF</a>' if hit else ''
+
+
+def paper_bks(conf):
+    """The booklets of an exam's previous papers themselves (not the mocks' booklets or the Answers & explanations PDFs)."""
+    return [v for v in BOOKLETS.get(conf['id'], {}).values() if not v.get('mock') and not v.get('ex')]
+
+
+def ex_pdf_link(conf, pid, cls, style=''):
+    """'⬇ Answers & explanations PDF' link of a paper whose own PDF is the board's original scan (booklets.EX_PDF, 19 Dec 2026), else ''."""
+    x = f'{pid}-ex'
+    b = BOOKLETS.get(conf['id'], {}).get(x)
+    return f'<a class="{cls}"{style} href="{conf["pb"]}?pdf={x}"{pdf_attrs(conf, x)}>⬇ Answers &amp; explanations PDF · {b["pages"]} pages</a>' if b else ''
 
 
 def pdf_attrs(conf, pid):
@@ -13287,6 +13301,7 @@ def dsc_post_page(conf, papers, questions, post):
             f'<a class="cta alt" href="{pb}?test={p["id"]}">Take it as a mock test</a>'
             + (f'<a class="cta" style="background:#0E7A43;border-color:#0E7A43;color:#fff" href="{pb}?pdf={p["id"]}"{pdf_attrs(conf, p["id"])}>⬇ Download PDF · {BOOKLETS[conf["id"]][p["id"]]["pages"]} pages</a>'
                if p['id'] in BOOKLETS.get(conf['id'], {}) else '')
+            + ex_pdf_link(conf, p['id'], 'cta', ' style="background:#0E7A43;border-color:#0E7A43;color:#fff"')
             + f'<a class="cta alt" href="{base}papers/{p["slug"]}.html">Read the paper</a></div></li>' for p in ps) + '</ol>'
             + f'<p class="muted">Every answer is from the final key of the School Education Department, Andhra Pradesh, with an explanation in English and Telugu.</p>')
     else:

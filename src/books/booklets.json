@@ -1841,6 +1841,13 @@
   }
  },
  "kea-ao-aao": {
+  "a17s": {
+   "bytes": 340888,
+   "file": "kea-ao-aao-a17s-ea8ae9c1ae.bin",
+   "key": "bk-kea-ao-aao-a17s",
+   "name": "LearnWithAnil-Karnataka-Agricultural-Officer-2017-Specific-Paper-Question-Paper.pdf",
+   "pages": 21
+  },
   "andmk1": {
    "bytes": 377679,
    "file": "kea-ao-aao-andmk1-2c1112946d.bin",
@@ -1857,6 +1864,14 @@
    "orig": 1,
    "pages": 44
   },
+  "h26a-ex": {
+   "bytes": 455568,
+   "ex": "h26a",
+   "file": "kea-ao-aao-h26a-ex-7e83519688.bin",
+   "key": "bk-kea-ao-aao-h26a-ex",
+   "name": "LearnWithAnil-KEA-Assistant-Director-of-Horticulture-2026-Specific-Paper-Answers-and-Explanations.pdf",
+   "pages": 26
+  },
   "h26g": {
    "bytes": 30257404,
    "file": "kea-ao-aao-h26g-6b215cdf9f.bin",
@@ -1864,6 +1879,14 @@
    "name": "LearnWithAnil-KEA-Horticulture-2026-General-Knowledge-Paper-1-Question-Paper.pdf",
    "orig": 1,
    "pages": 84
+  },
+  "h26g-ex": {
+   "bytes": 1024681,
+   "ex": "h26g",
+   "file": "kea-ao-aao-h26g-ex-7aa4966e08.bin",
+   "key": "bk-kea-ao-aao-h26g-ex",
+   "name": "LearnWithAnil-KEA-Horticulture-2026-General-Knowledge-Paper-1-Answers-and-Explanations.pdf",
+   "pages": 51
   },
   "h26k": {
    "bytes": 28596060,
@@ -1873,6 +1896,14 @@
    "orig": 1,
    "pages": 76
   },
+  "h26k-ex": {
+   "bytes": 1054879,
+   "ex": "h26k",
+   "file": "kea-ao-aao-h26k-ex-d830714e80.bin",
+   "key": "bk-kea-ao-aao-h26k-ex",
+   "name": "LearnWithAnil-KEA-Horticulture-Kalyana-Karnataka-2026-General-Knowledge-Paper-1-Answers-and-Explanations.pdf",
+   "pages": 52
+  },
   "h26o": {
    "bytes": 11638628,
    "file": "kea-ao-aao-h26o-30a036d4ef.bin",
@@ -1881,6 +1912,14 @@
    "orig": 1,
    "pages": 44
   },
+  "h26o-ex": {
+   "bytes": 430137,
+   "ex": "h26o",
+   "file": "kea-ao-aao-h26o-ex-db34b7f606.bin",
+   "key": "bk-kea-ao-aao-h26o-ex",
+   "name": "LearnWithAnil-KEA-Assistant-Horticulture-Officer-2026-Specific-Paper-Answers-and-Explanations.pdf",
+   "pages": 25
+  },
   "h26s": {
    "bytes": 12814058,
    "file": "kea-ao-aao-h26s-407de93084.bin",
@@ -1888,6 +1927,14 @@
    "name": "LearnWithAnil-KEA-Assistant-Director-of-Horticulture-Kalyana-Karnataka-2026-Specific-Paper-Question-Paper.pdf",
    "orig": 1,
    "pages": 44
+  },
+  "h26s-ex": {
+   "bytes": 464077,
+   "ex": "h26s",
+   "file": "kea-ao-aao-h26s-ex-6069925625.bin",
+   "key": "bk-kea-ao-aao-h26s-ex",
+   "name": "LearnWithAnil-KEA-Assistant-Director-of-Horticulture-Kalyana-Karnataka-2026-Specific-Paper-Answers-and-Explanations.pdf",
+   "pages": 27
   }
  },
  "kpsc-kas": {

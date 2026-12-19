@@ -70,8 +70,15 @@ ORIGINALS = {'karnataka-cst': {'cs26a': ('cs26a-qp.pdf', 'cs26a-key.pdf')},   # 
              'kea-ao-aao': {pid: (f'{pid}-qp.pdf', f'{pid}-key.pdf') for pid in ('h26a', 'h26o', 'h26s', 'h26g', 'h26k')},   # 6 Dec 2026: KEA's own scans (A1) + its key / revised-key notices
              'karnataka-police-constable': {'kcr26': ('kcr26-qp.pdf', 'kcr26-key.pdf', 'kcr26-key-revised.pdf'), 'kck26': ('kck26-qp.pdf', 'kck26-key.pdf', 'kck26-key-revised.pdf'),
                                             'kar26': ('kar26-qp.pdf', 'kar26-key.pdf'), 'kak26': ('kak26-qp.pdf', 'kak26-key.pdf')}}   # MPSC's Series I booklets + its answer keys   # DSSSB's own question papers with answers (green ticks), from its Question Bank   # WBPSC's own booklets (m23 pages 18, 20 turned upright) + its keys   # OPSC's own scans + its keys (key pages of that paper)   # Vyapam's own booklets + final keys
-# Papers taken from a copy outside the board's own site: online practice only, no PDF (Anil, 13 Dec 2026)
-NO_BOOKLET = {'kea-ao-aao': {'a17s'}}
+# Papers taken from a copy outside the board's own site: online practice only, no PDF (Anil, 13 Dec 2026).
+# KEA AO 2017 Specific Paper taken off this list (Anil, 19 Dec 2026: students need the PYQs "& their explanation" as PDF): typeset booklet.
+NO_BOOKLET = {}
+# Papers whose PDF is the board's original scan (no explanations): also an "Answers & explanations" PDF of their own, booklet id
+# "<paper id>-ex" (Anil, 19 Dec 2026, KEA AO & AAO: "studnets need to dowload.....pyqs & their explanation also"; his pick: a separate PDF).
+EX_PDF = {'kea-ao-aao': ('h26a', 'h26o', 'h26s', 'h26g', 'h26k')}
+# ONLY=<booklet id>,<booklet id> (e.g. ONLY=a17s,h26a-ex): make just these booklets and keep every other entry of booklets.json as it is
+# (for a workspace without the private originals or keys of the others).
+ONLY = {x.strip() for x in os.environ.get('ONLY', '').split(',') if x.strip()}
 # Every released mock of every test series gets a booklet (Anil, 22 Nov 2026: "mocks uploaded should have pdf to get downloaded").
 # The list comes from build.MOCK_PACKS (live mocks only); the private keys of the sealed mocks are in BOOKS_PRIV/mock-keys.json.
 MOCK_NOTE = {   # series not made of new questions only: what the booklet's note says instead
@@ -381,6 +388,37 @@ def paper_doc(conf, p, qs, mock=None):
             'For your personal study.</div></body></html>')
 
 
+def ex_doc(conf, p, qs):
+    """'Answers & explanations' PDF of a paper whose booklet is the board's original scan: for every question its text, the
+    correct answer and the explanation, numbered as in the board's booklet (EX_PDF)."""
+    l2 = conf['l2']; brd = ORIG_BOARD.get(conf['id'], conf['board'])
+    board = BOARD_NAME_EXAM.get(conf['id']) or BOARD_NAME.get(brd, brd)
+    key = p.get('key') or conf.get('keyname') or 'the official key'
+    title = re.sub(r'^(KEA|APPSC|KPSC|TSPSC|TGPSC)\s+', '', p['title'])
+    sub = re.sub(r'\s*·\s*booklet [A-Z]\b.*$', '', p.get('notif', ''))
+    mcq = [q for q in qs if q.get('o')]
+    def one(q):
+        first = text(q['q']); same = q.get('qt') == q['q']
+        two = f'<div class="l2" lang="{l2["code"]}">{text(q["qt"])}</div>' if q.get('qt') and not same else ''
+        sl = script_lang(q['q'])
+        return (f'<div class="q"><div class="en"{f' lang="{sl}"' if sl else ""}><span class="n">{q["n"]}.</span>{first}</div>{two}'
+                + ans_html(q, l2['code']).replace(f'<b>{q["n"]}. ', '<b>Answer: ', 1) + '</div>')
+    keygrid = ''.join(f'<span>{q["n"]}-({",".join(str(i + 1) for i in q["a"])})</span>' for q in mcq)
+    return (f'<!doctype html><html lang="en"><head><meta charset="utf-8"><title>{esc(p.get("kw") or p["title"])} · Answers &amp; explanations | Learn with Anil</title>'
+            f'<meta name="author" content="Jupudi Anil Kumar, Learn with Anil"><style>{P.font_css()}{CSS}</style></head><body>'
+            f'<div class="wm"><div><img src="{LOGO}" alt=""><b>learnwithanil.in</b></div></div>'
+            f'<div class="hd"><img src="{LOGO}" alt="Learn with Anil"><div class="t"><b>{esc(board)}</b><span>{esc(title)} · Answers &amp; explanations</span>'
+            f'<i>{esc(sub)}</i></div><div class="s lwa">LEARN<br>WITH<br>ANIL</div></div>'
+            f'<div class="meta"><span>Questions: {len(mcq)}</span><span>Answers: {esc(key)}</span><span></span></div>'
+            f'<div class="note">Answers and explanations for {esc(brd)}\'s original question booklet of this paper (its own PDF on learnwithanil.in), '
+            f'numbered as in that booklet. For every question: the question, the correct answer from {esc(key)}, and an explanation by Learn with Anil. '
+            f'Questions deleted by {esc(brd)} are left out.</div>'
+            f'<h2>Answer key ({esc(key)})</h2><div class="key">{keygrid}</div>'
+            f'<h2>Questions, answers and explanations</h2><div class="cols">{"".join(one(q) for q in mcq)}</div>'
+            f'<div class="end">Explanations by Jupudi Anil Kumar, Learn with Anil (learnwithanil.in). Not affiliated with {esc(brd)}. '
+            'For your personal study.</div></body></html>')
+
+
 FOOTER = ('<div style="width:100%;font:7.6px \'Source Sans 3\',sans-serif;color:#333;padding:0 12mm;display:flex;justify-content:space-between;align-items:center">'
           '<span><b>Learn with Anil</b> · learnwithanil.in</span><span style="font:800 10px sans-serif;color:#111" class="pageNumber"></span></div>')
 
@@ -461,6 +499,11 @@ def main(exams, mocks_only=False):
             pq = [q for q in qs if q['p'] == p['id']]
             if not pq or p.get('fmt') == 'recall': continue   # answer-only papers without options: no booklet
             if p['id'] in NO_BOOKLET.get(eid, ()): continue   # copies found outside the board's site: online practice only
+            if p['id'] in EX_PDF.get(eid, ()) and (not ONLY or f'{p["id"]}-ex' in ONLY):   # + an Answers & explanations PDF
+                px = dict(p, id=f'{p["id"]}-ex', kw=f'{p.get("kw") or p["title"]} Answers and Explanations', ex=p['id'])
+                xo = os.path.join(OUTDIR, f'{eid}-{px["id"]}.pdf'); doc = ex_doc(conf, p, pq)
+                jobs.append((xo, doc)); todo.append((eid, conf, px, xo, hashlib.sha256(doc.encode()).hexdigest()[:10]))
+            if ONLY and p['id'] not in ONLY: continue
             out = os.path.join(OUTDIR, f'{eid}-{p["id"]}.pdf')
             if p['id'] in ORIGINALS.get(eid, {}):   # the board's own booklet with our footer (no typesetting)
                 brand_original(conf, p, ORIGINALS[eid][p['id']], out)
@@ -469,6 +512,7 @@ def main(exams, mocks_only=False):
             jobs.append((out, doc))
             todo.append((eid, conf, p, out, hashlib.sha256(doc.encode()).hexdigest()[:10]))
         for mid, pack, mname, mins, qn in released_mocks(eid):   # every released mock: decrypt the sealed file with its private key
+            if ONLY and mock_pid(mid) not in ONLY: continue
             from cryptography.hazmat.primitives.ciphers.aead import AESGCM as _A
             f = sealed_mock(mid)
             if not f or mid not in mkeys: print('  no sealed file or key for', mid); continue
@@ -499,8 +543,8 @@ def main(exams, mocks_only=False):
                 if f.startswith(f'{eid}-{p["id"]}-') and f.endswith('.bin'): os.remove(os.path.join(SEALED, f))
             iv = os.urandom(12)
             open(os.path.join(SEALED, name), 'wb').write(iv + AESGCM(base64.b64decode(keys[kid])).encrypt(iv, pdf, kid.encode()))
-        dl = re.sub(r'[^A-Za-z0-9]+', '-', f'LearnWithAnil {p.get("kw") or p["title"]} {"Mock Test" if p.get("key") == "Learn with Anil" else "Question Paper"}').strip('-') + '.pdf'
-        manifest.setdefault(eid, {})[p['id']] = dict(key=kid, file=name, name=dl, pages=pages, bytes=len(pdf), **({'mock': p['mock']} if p.get('mock') else {}),
+        dl = re.sub(r'[^A-Za-z0-9]+', '-', f'LearnWithAnil {p.get("kw") or p["title"]}{"" if p.get("ex") else " Mock Test" if p.get("key") == "Learn with Anil" else " Question Paper"}').strip('-') + '.pdf'
+        manifest.setdefault(eid, {})[p['id']] = dict(key=kid, file=name, name=dl, pages=pages, bytes=len(pdf), **({'mock': p['mock']} if p.get('mock') else {}), **({'ex': p['ex']} if p.get('ex') else {}),
                                                      **({'orig': 1 if len(ORIGINALS[eid][p['id']]) > 1 else 2} if p['id'] in ORIGINALS.get(eid, {}) else {}))
         rows.append('\t'.join([kid, keys[kid], name, today]))
         print(f'  {kid}: {pages} pages, {len(pdf) // 1024} KB -> src/books/{name}')

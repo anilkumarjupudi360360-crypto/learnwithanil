@@ -1688,12 +1688,13 @@ function vPapers(){
         <button class="btn btn-primary btn-sm go" type="button" data-act="paperpractice" data-paper="${p.id}">${passOK("pyq")?"✓ ":paperFree(p.id)?"Free · ":"🔒 "}Attempt this paper · ${p.mins||p.count} min timer</button>
         ${(passOK("pyq") || paperFree(p.id)) ? "" : `<button class="btn btn-secondary btn-sm" type="button" data-act="trypaper" data-paper="${p.id}">Try 10 questions free</button>`}
         ${p.bk ? `<button class="btn btn-good btn-sm" type="button" data-act="paperpdf" data-paper="${p.id}">${passOK("pyq")?"⬇ ":"🔒 "}Download PDF · ${p.bk.pages} pages</button>` : ""}
+        ${(DATA.pdfs||{})[p.id+"-ex"] ? `<button class="btn btn-good btn-sm" type="button" data-act="paperpdf" data-paper="${p.id}-ex">${passOK("pyq")?"⬇ ":"🔒 "}Answers &amp; explanations PDF · ${DATA.pdfs[p.id+"-ex"].pages} pages</button>` : ""}
       </div>
     </article>`;
   };
   return `<div class="wrap view">
     ${head("Previous papers", esc(DATA.examSeo||DATA.exam||"APPSC Group-II")+" previous year question papers", esc(DATA.papersNote||""))}
-    ${PAPERS.some(p=>p.bk) ? `<p class="card" style="padding:12px 14px;background:var(--good-soft,#E8F6EE)"><b>📄 Every paper as a PDF:</b> ${PAPERS.every(p=>!p.bk||p.bk.orig) ? (PAPERS.some(p=>p.bk&&p.bk.orig===2) ? "the original question paper, as printed, with the official answers marked on it" : "the original question booklet, as printed, with the official answer key at the end") : "exam-booklet style with the official answer key and explanations"}. Tap <b>Download PDF</b> under any paper${passOK("pyq") ? "." : " (with the ₹" + (PAYC ? PAYC.pyq.price : 149) + " All-in-One Pass)."}</p>` : ""}
+    ${PAPERS.some(p=>p.bk) ? `<p class="card" style="padding:12px 14px;background:var(--good-soft,#E8F6EE)"><b>📄 Every paper as a PDF:</b> ${PAPERS.every(p=>!p.bk||p.bk.orig) ? (PAPERS.some(p=>p.bk&&p.bk.orig===2) ? "the original question paper, as printed, with the official answers marked on it" : "the original question booklet, as printed, with the official answer key at the end") : PAPERS.some(p=>p.bk&&p.bk.orig) ? "the original question booklet with its answer key, or an exam-booklet style PDF with the answer key and explanations where the original is not available" : "exam-booklet style with the official answer key and explanations"}.${PAPERS.some(p=>(DATA.pdfs||{})[p.id+"-ex"]) ? " Every original booklet also has an <b>Answers &amp; explanations</b> PDF: each question with its answer and explanation." : ""} Tap <b>Download PDF</b> under any paper${passOK("pyq") ? "." : " (with the ₹" + (PAYC ? PAYC.pyq.price : 149) + " All-in-One Pass)."}</p>` : ""}
     ${years.map(y=>`<section class="section"><div class="section-title"><h2>${y}</h2></div><div class="papers">${PAPERS.filter(p=>p.year===y).map(card).join("")}</div></section>`).join("")}
   </div>`;
 }
