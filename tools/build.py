@@ -11816,7 +11816,7 @@ MOCK_PACKS = {
                  # Anil, 19 Dec 2026 (a student, Aruna: SA Biology "only shows SGT things"; her five parts as separate tests): SA Biological Science,
                  # 2 mocks (Anil: "upload 2 tests and stop"), published one at a time. Private source /home/claude/dsbio. Pattern of the Mega DSC 2025 SA Biology paper.
                  + [dict(id=f'bk-dscmk-sabs-{i}', name=f'Mock {i} · SA Biological Science', group=f'Mock {i}', track='sa-biological-science', qn=160, mins=150,
-                         live=(i <= 1),   # Mock 1 on 19 Dec 2026
+                         live=(i <= 2),   # Mocks 1 and 2 on 19 Dec 2026
                          parts=[('gk', 'GK & Current Affairs', ['gk']), ('pie', 'Perspectives in Education', ['pie']),
                                 ('psy', 'Educational Psychology', ['psy']),
                                 ('bio', 'Biology Content (Class 6 to Inter)', ['bio'], ['Plant Biology', 'Animal Biology & Human Body', 'Cell Biology, Genetics & Evolution',
