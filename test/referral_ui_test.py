@@ -41,6 +41,7 @@ async def main():
         await pg.goto(f'{base}/ts-police-si/#join'); await pg.wait_for_timeout(900)
         for k, v in (('name', 'New Friend'), ('phone', '9123456780'), ('email', 'nf@example.com'), ('district', 'Warangal')):
             await pg.fill(f'#joinForm [name="{k}"]', v)
+        await pg.select_option('#joinForm [name="state"]', 'Telangana')
         await pg.check('#joinForm [name="ok"]'); await pg.click('#joinForm [type="submit"]'); await pg.wait_for_timeout(2500)
         check(len(st['joins']) == 1 and st['joins'][0]['code'] == 'ABCDEF' and st['joins'][0]['phone'] == '9123456780', 'registering sends the invite once: ' + json.dumps(st['joins']))
         check('ref' in st['calls'] and st['calls'].index('ref') > st['calls'].index('refjoin'), 'own code is asked for only after the invite was sent')

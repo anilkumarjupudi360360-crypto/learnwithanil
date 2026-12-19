@@ -149,7 +149,7 @@ async def main():
                 assert (await pg.evaluate('location.pathname')).endswith('/join/'), 'the first quiz should ask for registration'
                 await pg.screenshot(path=f'{SHOTS}/join.png')
                 await pg.fill('[name=name]', 'Test Student'); await pg.fill('[name=phone]', '9876543210'); await pg.fill('[name=email]', 'test@example.com')
-                await pg.fill('[name=district]', 'Guntur'); await pg.check('[name=ok]'); await pg.click('#joinForm button[type=submit]'); await pg.wait_for_timeout(500)
+                await pg.fill('[name=district]', 'Guntur'); await pg.select_option('[name=state]', 'Andhra Pradesh'); await pg.check('[name=ok]'); await pg.click('#joinForm button[type=submit]'); await pg.wait_for_timeout(500)
                 assert (await pg.evaluate('location.pathname')).endswith('/quiz/'), 'after registering, the quiz should start'
                 for i in range(3):
                     await pg.click('[data-act="pick"][data-i="0"]')
@@ -437,6 +437,7 @@ async def main():
         if await jp.locator('#joinForm').count():
             for k, v in (('name', 'Share Test'), ('phone', '9123456700'), ('email', 'st@example.com'), ('district', 'Guntur')):
                 await jp.fill(f'#joinForm [name="{k}"]', v)
+            await jp.select_option('#joinForm [name="state"]', 'Andhra Pradesh')
             await jp.check('#joinForm [name="ok"]'); await jp.click('#joinForm [type="submit"]'); await jp.wait_for_timeout(6000)
             if await jp.locator('#askshare').count(): errors.append('registering still opens the "please share" pop-up')
         await jp.close()

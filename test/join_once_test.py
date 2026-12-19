@@ -37,6 +37,7 @@ async def main():
         await pg.goto(url + 'ts-police-si/?test=s2022'); await pg.wait_for_timeout(900)
         for k, v in (('name', 'New Student'), ('phone', '9123456780'), ('email', 'n@example.com'), ('district', 'Warangal')):
             await pg.fill(f'#joinForm [name="{k}"]', v)
+        await pg.select_option('#joinForm [name="state"]', 'Telangana')
         await pg.check('#joinForm [name="ok"]')
         btn = pg.locator('#joinForm [type="submit"]')
         await btn.click()
@@ -64,7 +65,7 @@ async def main():
         # 3. Changes the district: one "Updated details" row
         n = len(rows)
         await pg.goto(url + 'ts-police-si/#join'); await pg.wait_for_timeout(900)
-        await pg.fill('#joinForm [name="district"]', 'Hanamkonda')
+        await pg.fill('#joinForm [name="district"]', 'Hanamkonda'); await pg.select_option('#joinForm [name="state"]', 'Telangana')
         await pg.click('#joinForm [type="submit"]'); await pg.wait_for_timeout(200)
         await pg.evaluate("()=>{ const f=document.getElementById('joinForm'); if(f) f.requestSubmit(); }")
         await pg.wait_for_timeout(3500)

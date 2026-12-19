@@ -26,7 +26,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&family=Source+Sans+3:wght@400;500;600;700&family=Noto+Sans+Telugu:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Noto+Sans+Kannada:wght@400;500;600;700&family=Noto+Sans+Gujarati:wght@400;500;600;700&family=Noto+Sans+Oriya:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="/shared/facc50f61e91.css">
+<link rel="stylesheet" href="/shared/90f6103e1c3f.css">
 
 </head>
 <body>
@@ -789,6 +789,11 @@ async function onGoogle(resp){
   if(a.phone && a.district && a.name) await finishJoin({name:a.name, phone:a.phone, email:a.email, district:a.district, help:""}, "google");
   else { UI.gacc = a; UI.gErr = ""; if(curRoute()!=="join") go("join"); else render(); }
 }
+const STATES = ["Andhra Pradesh","Telangana","Karnataka","Tamil Nadu","Kerala","Maharashtra","Odisha","Uttar Pradesh","Bihar","West Bengal","Madhya Pradesh","Rajasthan","Gujarat","Delhi","Haryana","Punjab","Jharkhand","Chhattisgarh","Uttarakhand","Himachal Pradesh","Jammu & Kashmir","Assam","Goa","Puducherry","Other / Outside India"];
+function splitDS(v){ v = v || ""; const i = v.lastIndexOf(", "); if(i > 0 && STATES.includes(v.slice(i+2))) return [v.slice(0,i), v.slice(i+2)]; return [v, ""]; }
+function dsFields(v){ const [d, st] = splitDS(v);
+  return `<label>District / City<input name="district" autocomplete="address-level2" required maxlength="40" value="${esc(d)}"></label>
+      <label>State<select name="state" required><option value="">Choose your state</option>${STATES.map(x=>`<option${x===st?" selected":""}>${esc(x)}</option>`).join("")}</select></label>`; }
 function gPhoneStep(){
   const a = UI.gacc || {};
   return `<form class="card join" id="gPhoneForm" novalidate>
@@ -796,7 +801,7 @@ function gPhoneStep(){
     <div class="join-grid">
       <label>Full name<input name="name" autocomplete="name" required maxlength="80" value="${esc(a.name||"")}"></label>
       <label>Phone number<input name="phone" type="tel" inputmode="tel" autocomplete="tel" required maxlength="16" placeholder="10-digit mobile number" value="${esc(a.phone||"")}"></label>
-      <label>District / City<input name="district" autocomplete="address-level2" required maxlength="60" value="${esc(a.district||"")}"></label>
+      ${dsFields(a.district)}
       <label ${UI.gNeedPay ? "" : "hidden"}>Payment ID (from your payment SMS or email)<input name="payment" maxlength="40" placeholder="MOJO… or LWA…" autocapitalize="characters"></label>
     </div>
     <label class="consent"><input type="checkbox" name="ok" checked> <span>I agree to share these details and my test scores with Learn with Anil. They are not shown publicly.</span></label>
@@ -808,10 +813,10 @@ function gPhoneStep(){
 async function gPhoneSubmit(e){
   e.preventDefault();
   const f = e.target, val = n=> ((f.elements[n] && f.elements[n].value) || "").trim();
-  const name = val("name").replace(/\s+/g," "), district = val("district").replace(/\s+/g," "), payment = val("payment");
+  const name = val("name").replace(/\s+/g," "), dist0 = val("district").replace(/\s+/g," "), state = val("state"), district = state ? dist0 + ", " + state : dist0, payment = val("payment");
   let phone = val("phone").replace(/\D/g,""); if(phone.length>10) phone = phone.slice(-10);
   const err = name.length<2 ? "Please enter your full name." : !/^[6-9]\d{9}$/.test(phone) ? "Please enter a valid 10-digit mobile number."
-    : district.length<2 ? "Please enter your district or city." : !f.elements.ok.checked ? "Please tick the box to agree to share your details." : "";
+    : dist0.length<2 ? "Please enter your district or city." : !state ? "Please choose your state." : !f.elements.ok.checked ? "Please tick the box to agree to share your details." : "";
   if(err){ UI.gErr = err; render(); return; }
   const btn = f.querySelector('button[type="submit"]'); if(btn){ btn.disabled = true; btn.textContent = "Saving…"; }
   let r = null; try{ r = await payCall({action:"setphone", exam:PAYC.exam, phone, name, district, payment}); }catch(_){}
@@ -2301,7 +2306,7 @@ function vJoin(){
         <label>Full name<input name="name" autocomplete="name" required maxlength="80" value="${esc(dv.name||"")}"></label>
         <label>Phone number<input name="phone" type="tel" inputmode="tel" autocomplete="tel" required maxlength="16" placeholder="10-digit mobile number" value="${esc(dv.phone||"")}"></label>
         <label>Email<input name="email" type="email" autocomplete="email" required maxlength="120" value="${esc(dv.email||"")}"></label>
-        <label>District / City<input name="district" autocomplete="address-level2" required maxlength="60" value="${esc(dv.district||"")}"></label>
+        ${dsFields(dv.district)}
         ${!fresh && ST.session ? `<label ${UI.jNeedPay ? "" : "hidden"} id="joinPayLbl">Payment ID (from your payment SMS or email)<input name="payment" maxlength="40" placeholder="MOJO… or LWA…" autocapitalize="characters"></label>` : ""}
       </div>
       <label><span>Anything you need help with? <span class="muted" style="font-weight:500">(optional)</span></span><textarea name="help" rows="3" maxlength="600" placeholder="For example: I find AP Economy hard to revise. How should I plan it?">${esc(dv.help||"")}</textarea></label>
@@ -2980,12 +2985,13 @@ document.addEventListener("submit", async e=>{
   e.preventDefault();
   if(joinBusy) return;
   const f = e.target, val = n=> (f.elements[n].value||"").trim();
-  const name = val("name").replace(/\s+/g," "), email = val("email"), district = val("district").replace(/\s+/g," "), help = val("help");
+  const name = val("name").replace(/\s+/g," "), email = val("email"), dist0 = val("district").replace(/\s+/g," "), state = val("state"), district = state ? dist0 + ", " + state : dist0, help = val("help");
   let phone = val("phone").replace(/\D/g,""); if(phone.length>10 && (phone.startsWith("91")||phone.startsWith("0"))) phone = phone.slice(-10);
   const err = name.length<2? "Please enter your full name."
     : !/^[6-9]\d{9}$/.test(phone)? "Please enter a valid 10-digit mobile number."
     : !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)? "Please enter a valid email address."
-    : district.length<2? "Please enter your district or city."
+    : dist0.length<2? "Please enter your district or city."
+    : !state? "Please choose your state."
     : !f.elements.ok.checked? "Please tick the box to agree to share your details." : "";
   const box = $("#joinErr");
   if(err){ box.textContent = err; box.hidden = false; box.scrollIntoView({block:"nearest"}); return; }

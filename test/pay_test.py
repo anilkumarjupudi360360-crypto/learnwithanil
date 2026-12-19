@@ -86,6 +86,7 @@ async def main():
         if not await pg.locator('#joinForm').count(): errors.append('no registration form for a new visitor')
         else:
             for k, v in (('name', 'New Student'), ('phone', '9123456780'), ('email', 'n@example.com'), ('district', 'Warangal')): await pg.fill(f'#joinForm [name="{k}"]', v)
+            await pg.select_option('#joinForm [name="state"]', 'Telangana')
             await pg.check('#joinForm [name="ok"]'); await pg.click('#joinForm [type="submit"]'); await pg.wait_for_timeout(1500)
             if (await pg.evaluate('location.pathname')).endswith('/quiz/'): errors.append(f'PYQ test opened without payment (calls {state["calls"]})')
             elif (await pg.evaluate('location.pathname')).endswith('/join/'): errors.append('the checkout opened over the registration form (26 Oct 2026)')
@@ -233,6 +234,7 @@ async def main():
             return q
         async def register(q):
             for k, v in (('name', 'Ravi Kumar'), ('phone', '9876501234'), ('email', 'ravi@example.com'), ('district', 'Guntur')): await q.fill(f'#joinForm [name="{k}"]', v)
+            await q.select_option('#joinForm [name="state"]', 'Andhra Pradesh')
             await q.check('#joinForm [name="ok"]'); await q.click('#joinForm [type="submit"]'); await q.wait_for_timeout(1500)
         state.update(mock=False, pyq=False, trial='expired', calls=[], kind='')
         pg = await fresh_page()

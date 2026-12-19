@@ -32,7 +32,7 @@ async def run(br, base, mode):
     await pg.click('text=Register with phone & email'); await pg.wait_for_timeout(600)
     async def fill(email):
         await pg.fill('#joinForm input[name=name]', 'Ravi Kumar'); await pg.fill('#joinForm input[name=phone]', '9959346357')
-        await pg.fill('#joinForm input[name=email]', email); await pg.fill('#joinForm input[name=district]', 'Guntur')
+        await pg.fill('#joinForm input[name=email]', email); await pg.fill('#joinForm input[name=district]', 'Guntur'); await pg.select_option('#joinForm select[name=state]', 'Andhra Pradesh')
         if not await pg.is_checked('#joinForm input[name=ok]'): await pg.check('#joinForm input[name=ok]')
         await pg.click('#joinForm button[type=submit]'); await pg.wait_for_timeout(900)
     stv = lambda: pg.evaluate("JSON.parse(localStorage.getItem('lwa-appsc-g2-student-v1')||'{}')")

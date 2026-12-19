@@ -42,7 +42,7 @@ async def main():
         check(await pg.locator('.gfake').count() == 1, 'account page shows the Google button')
         await pg.click('.gfake'); await pg.wait_for_timeout(800)
         check(await pg.locator('#gPhoneForm').count() == 1, 'after Google: the one-time phone step')
-        await pg.fill('#gPhoneForm input[name=phone]', '9959346357'); await pg.fill('#gPhoneForm input[name=district]', 'Guntur')
+        await pg.fill('#gPhoneForm input[name=phone]', '9959346357'); await pg.fill('#gPhoneForm input[name=district]', 'Guntur'); await pg.select_option('#gPhoneForm select[name=state]', 'Andhra Pradesh')
         await pg.click('#gPhoneForm button[type=submit]'); await pg.wait_for_timeout(1200)
         check(await pg.eval_on_selector('#navAcct', 'a => !a.hidden') and (await pg.text_content('#navAcct')).strip() == 'My account', 'logged in: top bar says My account, no name (Anil, 6 Dec 2026)')
         check(await pg.locator('footer a[href$="/account/"]').count() >= 1, 'footer links My account')

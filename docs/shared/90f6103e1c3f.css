@@ -493,8 +493,8 @@ div.feature:hover{border-color:var(--line)}
 .legend i{width:12px;height:12px;border-radius:50%;display:inline-block;border:2px solid var(--line)}
 .join{padding:22px;display:flex;flex-direction:column;gap:16px;max-width:760px}
 .join label{display:flex;flex-direction:column;gap:6px;font-weight:600;font-size:15px;min-width:0}
-.join input:not([type=checkbox]),.join textarea{font:inherit;font-weight:500;font-size:16px;color:var(--ink);background:var(--surface);border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;width:100%;min-width:0}
-.join input:focus,.join textarea:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
+.join input:not([type=checkbox]),.join textarea,.join select{font:inherit;font-weight:500;font-size:16px;color:var(--ink);background:var(--surface);border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;width:100%;min-width:0}
+.join input:focus,.join textarea:focus,.join select:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
 .join textarea{resize:vertical}
 .join-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
 .join .consent{flex-direction:row;align-items:flex-start;gap:10px;font-weight:500;cursor:pointer}
