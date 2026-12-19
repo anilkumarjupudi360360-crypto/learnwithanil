@@ -11,11 +11,12 @@ SUB={'cur':['National','International','Telangana Affairs','Sports & Awards','Re
 try: en=open(f'/home/claude/g2016/out/{b}.en.txt').read()
 except Exception as e: print('missing en'); sys.exit(1)
 blocks=[x for x in re.split(r'\n(?=Q \d+ \|)','\n'+en) if x.strip().startswith('Q ')]
-ns=[]
+ns=[]; engq=set()
 for bl in blocks:
     L=bl.strip().split('\n'); m=re.match(r'Q (\d+) \| (\w+) \| (.+)$',L[0])
     if not m: errs.append('bad header '+L[0]); continue
     n=int(m.group(1)); ns.append(n)
+    if m.group(2)=='eng': engq.add(n)
     if m.group(2) not in SUB or m.group(3) not in SUB[m.group(2)]: errs.append(f'Q{n} bad subject/topic {m.group(2)}/{m.group(3)}')
     opts=[l for l in L if re.match(r'^\([1-4]\) ',l)]; ans=[l for l in L if l.startswith('= ')]; ex=[l for l in L if l.startswith('~ ')]
     if len(opts)!=4: errs.append(f'Q{n} {len(opts)} options')
@@ -34,7 +35,7 @@ for bl in tb:
     L=bl.strip().split('\n'); n=int(L[0].split()[1]); tn.append(n)
     if len([l for l in L if re.match(r'^\([1-4]\) ',l)])!=4: errs.append(f'te Q{n} options')
     if not re.search('[\u0c00-\u0c7f]','\n'.join(L[1:])): errs.append(f'te Q{n} no Telugu')
-if tn!=live: errs.append(f'te numbers {tn} != live')
+if tn!=[q for q in live if q not in engq]: errs.append(f'te numbers {tn} != live minus English-section {sorted(engq)}')
 try:
     tx=json.load(open(f'/home/claude/g2016/out/{b}.tex.json'))
     want=[f'g16p{P}-{n}' for n in live]
