@@ -15,7 +15,7 @@
 <script src="/shared/fe0c507dd100.js"></script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-PN0QCDCJBL"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-PN0QCDCJBL");</script>
-<script src="/shared/1bd2900f845c.js"></script>
+<script src="/shared/d69badb088ec.js"></script>
 <link rel="canonical" href="https://learnwithanil.in/ap-lawcet/notes/">
 <meta name="robots" content="noindex,follow">
 <meta property="og:type" content="website"><meta property="og:site_name" content="Learn with Anil"><meta property="og:title" content="Books for AP LAWCET | Learn with Anil"><meta property="og:description" content="Learn with Anil books for AP LAWCET are being written; they will come with the All-in-One Pass."><meta property="og:url" content="https://learnwithanil.in/ap-lawcet/notes/"><meta property="og:image" content="https://learnwithanil.in/anil.jpg"><meta name="twitter:card" content="summary">
@@ -1715,10 +1715,10 @@ function setTopics(a){ P.topics = a; P.tAll = Array.isArray(a) ? allTopicKeys() 
 function paperPool(ps){ ps = ps || selPapers(); return QS.filter(q=>ps.has(q.p) && (P.recall || isMCQ(q))); }
 function pool(ps, tops){ tops = tops || curTopics(); let pl = paperPool(ps).filter(q=>tops.has(tkey(q))); if(P.mode==="test") pl = pl.filter(isMCQ); return pl; }
 const poolN = (ps, tops)=> freeQuiet(pool(ps, tops).map(q=>q.id)).length;   // what a quiz can really have
-function countPick(){   // 10 / 20 / 50 / All, or any number typed in
+function countPick(){   // 10 / 20 / 30 / 50 / All (30 added 19 Dec 2026, a DSC student), or any number typed in
   const c = P.count==="all" ? "all" : Math.max(1, Math.min(9999, Math.round(+P.count)||10));
-  return `<div class="row">${[10,20,50,"all"].map(x=>`<button type="button" class="chip" data-act="count" data-count="${x}" aria-pressed="${c===x}">${x==="all"?"All matching":x+" questions"}</button>`).join("")}
-    <label class="row" style="gap:6px;font-size:14px"><span class="muted">or type:</span><input class="cnum" id="cntIn" type="number" inputmode="numeric" min="1" max="9999" placeholder="e.g. 30" value="${c!=="all" && ![10,20,50].includes(c) ? c : ""}" aria-label="Number of questions"></label></div>`;
+  return `<div class="row">${[10,20,30,50,"all"].map(x=>`<button type="button" class="chip" data-act="count" data-count="${x}" aria-pressed="${c===x}">${x==="all"?"All matching":x+" questions"}</button>`).join("")}
+    <label class="row" style="gap:6px;font-size:14px"><span class="muted">or type:</span><input class="cnum" id="cntIn" type="number" inputmode="numeric" min="1" max="9999" placeholder="e.g. 30" value="${c!=="all" && ![10,20,30,50].includes(c) ? c : ""}" aria-label="Number of questions"></label></div>`;
 }
 /* Subject-wise test (a student, Vishnu, 18 Dec 2026: "subject wise test ... any number of questions ... random from all previous papers"):
    one subject (or all), any number of questions, picked at random from every previous paper; questions never attempted come first. */
@@ -1728,7 +1728,7 @@ function swPool(){
 }
 function swPick(){
   const pl = swPool().map(q=>q.id), fresh = shuffle(pl.filter(id=>!S.qs[id])), seen = shuffle(pl.filter(id=>S.qs[id]));
-  const all = fresh.concat(seen), n = P.swN==="all" ? all.length : Math.min(+P.swN||25, all.length);
+  const all = fresh.concat(seen), n = P.swN==="all" ? all.length : Math.min(+P.swN||20, all.length);
   return {ids: shuffle(all.slice(0, n)), fresh: fresh.length, total: all.length};
 }
 function swBox(){
@@ -1739,14 +1739,14 @@ function swBox(){
   const subs = SUBJECTS.filter(x=>cnt[x.id]);
   if(!subs.length) return "";
   if(P.swS && P.swS!=="all" && !cnt[P.swS]) P.swS = "all";
-  const sj = P.swS || "all", nOpt = P.swN===undefined ? 25 : P.swN, papersN = new Set(base.map(q=>q.p)).size;
+  const sj = P.swS || "all", nOpt = P.swN===undefined ? 20 : P.swN, papersN = new Set(base.map(q=>q.p)).size;
   const tot = sj==="all" ? base.length : cnt[sj], n = nOpt==="all" ? tot : Math.min(+nOpt||25, tot);
   const fresh = base.filter(q=>(sj==="all" || q.s===sj) && !S.qs[q.id]).length;
   return `<section class="card step swbox" id="subjtest">
     <div class="step-h"><div><h2>🎯 Subject-wise test</h2><p>Questions at random from ${papersN === PAPERS.length ? "all" : papersN} previous paper${papersN===1?"":"s"}${open ? "" : " (the free papers; the rest open with the All-in-One Pass)"}. Ones you have not attempted come first.</p></div></div>
     <div class="row"><button type="button" class="chip" data-act="sws" data-s="all" aria-pressed="${sj==="all"}">All subjects <span class="n">${base.length}</span></button>${subs.map(x=>`<button type="button" class="chip" data-act="sws" data-s="${esc(x.id)}" aria-pressed="${sj===x.id}">${esc(x.name)} <span class="n">${cnt[x.id]}</span></button>`).join("")}</div>
-    <div class="row"><span class="muted" style="font-size:14px">How many:</span>${[10,25,50,100,"all"].map(c=>`<button type="button" class="chip" data-act="swn" data-count="${c}" aria-pressed="${nOpt===c}">${c==="all" ? "All " + tot : c}</button>`).join("")}
-      <label class="row" style="gap:6px;font-size:14px"><span class="muted">or type:</span><input class="cnum" id="swIn" type="number" inputmode="numeric" min="1" max="9999" placeholder="e.g. 40" value="${nOpt!=="all" && ![10,25,50,100].includes(nOpt) ? nOpt : ""}" aria-label="Number of questions in the subject-wise test"></label></div>
+    <div class="row"><span class="muted" style="font-size:14px">How many:</span>${[10,20,30,50,100,"all"].map(c=>`<button type="button" class="chip" data-act="swn" data-count="${c}" aria-pressed="${nOpt===c}">${c==="all" ? "All " + tot : c}</button>`).join("")}
+      <label class="row" style="gap:6px;font-size:14px"><span class="muted">or type:</span><input class="cnum" id="swIn" type="number" inputmode="numeric" min="1" max="9999" placeholder="e.g. 40" value="${nOpt!=="all" && ![10,20,30,50,100].includes(nOpt) ? nOpt : ""}" aria-label="Number of questions in the subject-wise test"></label></div>
     <div class="seg" role="group" aria-label="Subject-wise test mode"><button type="button" data-act="swm" data-m="practice" aria-pressed="${mode==="practice"}">Practice</button><button type="button" data-act="swm" data-m="test" aria-pressed="${mode==="test"}">Timed test</button></div>
     <div class="swgo"><span><b class="mono" style="font-size:20px">${n}</b> <span class="muted">question${n===1?"":"s"}${nOpt!=="all" && +nOpt > tot ? ` (only ${tot} in ${sj==="all" ? "these papers" : esc(SUBJ[sj].name)})` : ""} · ${mode==="test" ? n + " min" : "practice"} · ${fresh} not attempted yet</span></span><button class="btn btn-primary" type="button" data-act="swgo" ${n?"":"disabled"}>▶ Start subject-wise test</button></div>
   </section>`;

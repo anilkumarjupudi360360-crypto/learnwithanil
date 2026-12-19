@@ -4538,7 +4538,7 @@ DSC_POST_GROUPS = [
     dict(slug='sa-english', name='School Assistant English', short='SA English', te='స్కూల్ అసిస్టెంట్ ఇంగ్లీష్', papers=['saeng25'], posts='87', pat=_DSC_PAT['sa']('English'), subj=['gk', 'pie', 'psy', 'eng']),
     dict(slug='sa-maths', name='School Assistant Mathematics', short='SA Maths', te='స్కూల్ అసిస్టెంట్ గణితం', papers=['samat25'], posts='41', pat=_DSC_PAT['sa']('Mathematics'), subj=['gk', 'pie', 'psy', 'mat']),
     dict(slug='sa-physical-science', name='School Assistant Physical Science', short='SA Physical Science', te='స్కూల్ అసిస్టెంట్ భౌతిక శాస్త్రం', papers=['saps25'], posts='45', pat=_DSC_PAT['sa']('Physical Science'), subj=['gk', 'pie', 'psy', 'phs']),
-    dict(slug='sa-biological-science', name='School Assistant Biological Science', short='SA Biology', te='స్కూల్ అసిస్టెంట్ జీవ శాస్త్రం', papers=['sabs25'], posts='151', pat=_DSC_PAT['sa']('Biological Science'), subj=['gk', 'pie', 'psy', 'bio']),
+    dict(slug='sa-biological-science', name='School Assistant Biological Science', short='SA Biology', te='స్కూల్ అసిస్టెంట్ జీవ శాస్త్రం', papers=['sabs25'], track='sa-biological-science', posts='151', pat=_DSC_PAT['sa']('Biological Science'), subj=['gk', 'pie', 'psy', 'bio']),
     dict(slug='sa-social-studies', name='School Assistant Social Studies', short='SA Social Studies', te='స్కూల్ అసిస్టెంట్ సాంఘిక శాస్త్రం', papers=['sass25', 'sass25b', 'sass25c'], track='sa-social-studies', posts='160',
          pat=_DSC_PAT['sa']('Social Studies') + ' Social Studies content: Class VI to Intermediate.', subj=['gk', 'pie', 'psy', 'soc']),
     dict(slug='sa-physical-education', name='School Assistant Physical Education', short='SA Physical Education', te='స్కూల్ అసిస్టెంట్ వ్యాయామ విద్య', papers=['sape25'], posts='110', pat=_DSC_PAT['pe'], subj=['gk', 'pie', 'ped'])]),
@@ -11784,17 +11784,20 @@ MOCK_PACKS = {
   # section in Telugu only, the English section in English only). Private source /home/claude/dscmk; ids start with "bk-" (any paid
   # All-in-One Pass holder; no payments-script change). Sealed files: src/ap-dsc-mocks/.
   'ap-dsc': dict(id='bk-dscmk', name='Akshara DSC', price=149, src='ap-dsc-mocks', dir='ap-dsc', langs='English &amp; Telugu',
-                 tracks=[('sgt', 'SGT (Secondary Grade Teacher)'), ('sa-social-studies', 'School Assistant Social Studies')],   # one box per post (Anil, 17 Nov 2026: "make seperate tiles for it")
-                 title='Akshara DSC – AP DSC 2026 Mock Test Series (SGT & School Assistant Social Studies)',
-                 summary='Full-length AP DSC 2026 mock tests in the latest CBT pattern, 160 questions in 150 minutes, for SGT and School Assistant '
-                         'Social Studies, in English and Telugu, with an explanation for every answer. Every subject can also be taken on its own as a sectional test.',
+                 tracks=[('sgt', 'SGT (Secondary Grade Teacher)'), ('sa-social-studies', 'School Assistant Social Studies'), ('sa-biological-science', 'School Assistant Biological Science')],   # one box per post (Anil, 17 Nov 2026: "make seperate tiles for it")
+                 title='Akshara DSC – AP DSC 2026 Mock Test Series (SGT, School Assistant Social Studies & Biological Science)',
+                 summary='Full-length AP DSC 2026 mock tests in the latest CBT pattern, 160 questions in 150 minutes, for SGT, School Assistant '
+                         'Social Studies and School Assistant Biological Science, in English and Telugu, with an explanation for every answer. Every subject can also be taken on its own as a sectional test.',
                  about=['Based on the real Mega DSC 2025 papers: every mock follows the topics, question types (statement, match-the-following, '
                         'assertion–reason and classroom-situation questions) and difficulty of the 2025 papers, with new questions written by Learn with Anil, '
                         'not copied from coaching material or previous papers. The real AP DSC 2025 papers are on the previous-papers page, in the same pass.',
                         'SGT mocks: General Knowledge & Current Affairs 16, Perspectives in Education 8, Educational Psychology 16, then Telugu, English, '
                         'Mathematics, Science and Social Studies, 16 content + 8 methodology questions each (content of Classes III–VIII). '
                         'SA Social Studies mocks: General Knowledge & Current Affairs 20, Perspectives 10, Educational Psychology 10, Social Studies content 80 '
-                        '(Class VI to Intermediate) and methodology 40.',
+                        '(Class VI to Intermediate) and methodology 40. '
+                        'SA Biological Science mocks (new, December 2026): General Knowledge & Current Affairs 20, Perspectives 10, Educational Psychology 10, '
+                        'Biology content 80 (Class VI to Intermediate Botany and Zoology) and Biology methodology 40, as in the Mega DSC 2025 SA Biology paper; '
+                        'each of the five parts can also be taken as its own sectional test.',
                         'Every question is in English and Telugu (the Telugu section in Telugu only and the English section in English only, as in the real '
                         'exam), with an explanation in both. Current affairs cover November 2025 to November 2026, with Andhra Pradesh news. Your score, '
                         'accuracy and topic-wise analysis come after each mock.'],
@@ -11809,7 +11812,16 @@ MOCK_PACKS = {
                           parts=[('gk', 'GK & Current Affairs', ['gk']), ('pie', 'Perspectives in Education', ['pie']),
                                  ('psy', 'Educational Psychology', ['psy']),
                                  ('soc', 'Social Studies Content (Class 6 to Inter)', ['soc'], ['History', 'Geography', 'Polity', 'Economics']),
-                                 ('socm', 'Social Studies Methodology', ['soc'], ['Methodology'])]))]),
+                                 ('socm', 'Social Studies Methodology', ['soc'], ['Methodology'])]))]
+                 # Anil, 19 Dec 2026 (a student, Aruna: SA Biology "only shows SGT things"; her five parts as separate tests): SA Biological Science,
+                 # 2 mocks (Anil: "upload 2 tests and stop"), published one at a time. Private source /home/claude/dsbio. Pattern of the Mega DSC 2025 SA Biology paper.
+                 + [dict(id=f'bk-dscmk-sabs-{i}', name=f'Mock {i} · SA Biological Science', group=f'Mock {i}', track='sa-biological-science', qn=160, mins=150,
+                         live=(i <= 1),   # Mock 1 on 19 Dec 2026
+                         parts=[('gk', 'GK & Current Affairs', ['gk']), ('pie', 'Perspectives in Education', ['pie']),
+                                ('psy', 'Educational Psychology', ['psy']),
+                                ('bio', 'Biology Content (Class 6 to Inter)', ['bio'], ['Plant Biology', 'Animal Biology & Human Body', 'Cell Biology, Genetics & Evolution',
+                                                                                     'Microbes, Health & Diseases', 'Ecology & Environment']),
+                                ('biom', 'Biology Methodology', ['bio'], ['Methodology'])]) for i in range(1, 3)]),
   # Anil, 17 Nov 2026: "pls start test sereis for odisha exam...and 2 tests live". Chose Test 1 = Paper I, Test 2 = Paper II (English, as OPSC
   # prints them) and the name "Konark ASO". OPSC ASO written exam 17 Jan 2027 (Advt. 15 of 2026-27): P-I GA 100 (1½ h), P-II Reasoning 50 +
   # Maths 50 (1½ h), P-III English 100 + Odia 100 (2 h); 0.25 cut per wrong answer. Writer + checker agents, private source /home/claude/oasm;
