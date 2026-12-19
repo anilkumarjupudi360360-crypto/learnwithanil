@@ -3107,6 +3107,31 @@ TG2_PAPERS = [
   _tg2(4, '16 December 2024', 'Telangana Movement & State Formation', 'తెలంగాణ ఉద్యమం, రాష్ట్ర ఆవిర్భావం',
        'Paper IV: Telangana Movement & State Formation (the idea of Telangana 1948–1970, the mobilisation phase 1971–1990, and towards the formation of Telangana 1991–2014).'),
 ]
+# 2016 written exam (Notification 20/2015 & 17/2016, 1,032 posts), Anil 18 Dec 2026. Transcribed from the booklets TSPSC's keys cover:
+# Papers I–III series AB, Paper IV series BC. Keys: TSPSC's revised final keys (14 Apr 2017) as changed by its "final key as per
+# High Court orders" of 28 Oct 2018 (W.P. 18834/2017, 12 Oct 2018): 19 of 600 questions deleted, one answer changed.
+def _tg2_16(n, held, sub, te_sub, series, live, blurb):
+    r = 'I' * n if n < 4 else 'IV'
+    return dict(id=f'g16p{n}', file=f'tgpsc-group-2-2016-paper{n}.txt', year=2016, stage=f'Paper {r}', short=f'Group-II 2016 Paper {n}',
+                kwname=f'TSPSC Group 2 Paper {n} 2016 {sub}', title=f'TSPSC Group-II 2016: Paper {r} ({sub})',
+                notif=f'Notification 20/2015 & 17/2016 · booklet series {series}', held=held,
+                key="TSPSC's final key (as per the High Court's orders, Oct 2018)", fmt='mcq',
+                slug=f'tspsc-group-2-2016-paper-{n}-' + sub.lower().replace(' & ', '-').replace(', ', '-').replace(' ', '-') + '-question-paper-with-answers',
+                alt=sub, te_paper=f'పేపర్-{n} {te_sub}',
+                blurb=blurb + f' 150 questions, 150 marks, 150 minutes; {live} here in English and Telugu (the ones the final key deleted are left out).')
+TG2_PAPERS += [
+  _tg2_16(1, '11 November 2016', 'General Studies & General Abilities', 'జనరల్ స్టడీస్ & జనరల్ ఎబిలిటీస్', 'AB', 145,
+          'Paper I of the first Group-II exam held by TSPSC: General Studies & General Abilities (current affairs of 2015–16, Telangana and Indian history, '
+          'geography, polity, economy, science and environment, and mental ability).'),
+  _tg2_16(2, '11 November 2016', 'History, Polity & Society', 'చరిత్ర, రాజకీయ వ్యవస్థ, సమాజం', 'AB', 146,
+          'Paper II: History, Polity & Society (socio-cultural history of India and Telangana, the Indian Constitution and politics, social structure, issues and policies).'),
+  _tg2_16(3, '13 November 2016', 'Economy & Development', 'ఆర్థిక వ్యవస్థ, అభివృద్ధి', 'AB', 147,
+          'Paper III: Economy & Development (Indian economy, Telangana economy, and issues of development and change).'),
+  _tg2_16(4, '13 November 2016', 'Telangana Movement & State Formation', 'తెలంగాణ ఉద్యమం, రాష్ట్ర ఆవిర్భావం', 'BC', 143,
+          'Paper IV: Telangana Movement & State Formation (the idea of Telangana 1948–1970, the mobilisation phase 1971–1990 and the movement towards statehood 1991–2014).'),
+]
+TG2_PAPERS = [p for p in TG2_PAPERS if p['year'] != 2016 or os.path.exists(os.path.join(SRC, 'tgpsc-group-2', p['file']))]   # a 2016 paper goes live with its file
+TG2_16 = any(p['year'] == 2016 for p in TG2_PAPERS)
 
 # ---------- TGPSC (formerly TSPSC): Manager (Engineering) in HMWSSB, Hyderabad's water board ----------
 HM_PAPERS = [
@@ -5074,18 +5099,22 @@ def exam_confs():
            short='TGPSC Group-II', seo='TGPSC Group 2', slugp='tgpsc-group-2', papers=TG2_PAPERS, subjects=TGG_SUBJECTS, faq=FAQ_TG2,
            board='TGPSC', l2=L2_TE, pb='/tgpsc-group-2/', keyname="TGPSC's final key", keyshort="TGPSC's final keys", bits=True,
            te_name='టీజీపీఎస్సీ గ్రూప్-2 సర్వీసెస్', te_paper='రాత పరీక్ష', subj_te=TGG_SUBJ_TE,
-           title='TGPSC Group 2 Previous Question Papers with Answers – 2024 Papers I, II, III & IV, English & Telugu | Learn with Anil',
+           title=('TGPSC Group 2 Previous Question Papers with Answers – 2024 & 2016 Papers I, II, III & IV, English & Telugu | Learn with Anil' if TG2_16 else
+                  'TGPSC Group 2 Previous Question Papers with Answers – 2024 Papers I, II, III & IV, English & Telugu | Learn with Anil'),
            h1='TGPSC Group 2 previous question papers <em>with answers.</em>',
-           l2line='టీజీపీఎస్సీ (టీఎస్‌పీఎస్సీ) గ్రూప్-2 పాత ప్రశ్నాపత్రాలు సమాధానాలతో — 2024 పేపర్-1, 2, 3, 4, తెలుగు, ఇంగ్లీష్‌లో; అన్ని పరీక్షలకు ఒకే ₹149 ఆల్-ఇన్-వన్ పాస్.',
+           l2line=f'టీజీపీఎస్సీ (టీఎస్‌పీఎస్సీ) గ్రూప్-2 పాత ప్రశ్నాపత్రాలు సమాధానాలతో — {"2024, 2016" if TG2_16 else "2024"} పేపర్-1, 2, 3, 4, తెలుగు, ఇంగ్లీష్‌లో; అన్ని పరీక్షలకు ఒకే ₹149 ఆల్-ఇన్-వన్ పాస్.',
            aka='Also known as TSPSC Group 2 or Telangana Group-II Services. Old question papers and PYQs with the final key.',
            aka_short='TGPSC (TSPSC) Group-II Services, Telangana',
-           desc=lambda t: (f"TGPSC (TSPSC) Group 2 previous question papers with answers from TGPSC's final key: the December 2024 Paper I General Studies & General Abilities, "
+           desc=lambda t: (f"TGPSC (TSPSC) Group 2 previous question papers with answers from the final keys: the {'December 2024 and November 2016' if TG2_16 else 'December 2024'} Paper I General Studies & General Abilities, "
                            f"Paper II History, Polity & Society, Paper III Economy & Development and Paper IV Telangana Movement & State Formation. {t:,} questions in English and Telugu "
                            f"with explanations; practice quizzes and timed mock tests with the ₹149 All-in-One Pass."),
-           eyebrow='TGPSC (TSPSC) · Group-II Services · Papers I–IV · 2024',
+           eyebrow='TGPSC (TSPSC) · Group-II Services · Papers I–IV · ' + ('2024 · 2016' if TG2_16 else '2024'),
            papers_note="Answers come from TGPSC's final key on the master booklets of the written examination held on 15 and 16 December 2024 (Notification 28/2022). "
                        "Questions the key deleted are left out; where the key accepted more than one option, each accepted option is shown as correct. "
-                       "Every question is in English and Telugu, as printed in the booklet (the English-language questions of Paper I in English only)."),
+                       "Every question is in English and Telugu, as printed in the booklet (the English-language questions of Paper I in English only)."
+                       + (" The 2016 papers (written examination of 11 and 13 November 2016, Notification 20/2015 & 17/2016) are from the booklets of series AB (Papers I–III) "
+                          "and BC (Paper IV), with TSPSC's final key as revised on the Telangana High Court's orders of 12 October 2018: 19 of the 600 questions were deleted "
+                          "and one answer was changed." if TG2_16 else '')),
       dict(id='tgpsc-hmwssb-manager', dir='tgpsc-hmwssb-manager', src='tgpsc-hmwssb-manager', key='tg-hmws', name='TGPSC HMWSSB Manager (Engineering)',
            short='HMWSSB Manager', seo='TGPSC HMWSSB Manager', slugp='tgpsc-hmwssb-manager', papers=HM_PAPERS, subjects=HM_SUBJECTS, faq=FAQ_HM,
            board='TGPSC', l2=L2_TE, pb='/tgpsc-hmwssb-manager/', keyname="TSPSC's final key", keyshort="TSPSC's final key", bits=True,
