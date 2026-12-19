@@ -5698,6 +5698,18 @@ def exam_confs():
                            f"Group-B & C Combined Prelims 2023 (General Ability Test). {t:,} questions in Marathi and English with explanations; subject-wise practice "
                            f"and 1-hour timed mock tests for MPSC Clerk-Typist, Tax Assistant, Talathi and other Group-C aspirants."),
            eyebrow='MPSC · Maharashtra Group-C Combined Prelims',
+           notes_title='Study material for MPSC Group C',   # Anil, 19 Dec 2026: a student asked for MPSC Group C books "within a week"; "try to make option 3 & 4" (GK + Current Affairs)
+           notes_seo=('MPSC Group C Books – General Knowledge and Current Affairs 2026 with All MPSC Group-C GK Questions Solved (Free Sample PDF) | Learn with Anil',
+                      "MPSC Group C study material by Jupudi Anil Kumar: General Knowledge for MPSC Group C 2026 (history, geography, polity, economy and science of India and "
+                      "Maharashtra, with all 193 GK questions of MPSC's 2023, 2024 and 2025 Group-C papers solved and 220 practice questions) and Current Affairs 2026 for "
+                      "MPSC Group C (Maharashtra, India and the world, January to December 2026, with 43 real MPSC questions and 120 practice MCQs). Free sample chapters."),
+           notes_lede=("Two books by Jupudi Anil Kumar for the General Ability Test of the MPSC Group-C Combined Prelims (24 January 2027), written from the questions MPSC "
+                       "actually asked. General Knowledge for MPSC Group C 2026: eleven chapters on modern India, Maharashtra's history and social reformers, geography of India "
+                       "and Maharashtra, the Constitution, government and Panchayat Raj, the economy and schemes, and general science, with every one of MPSC's 193 GK questions "
+                       "of 2023–2025 solved inside the chapters from MPSC's final key and 220 practice questions. Current Affairs 2026 for MPSC Group C: the year in "
+                       "Maharashtra, India and the world, from January to mid-December 2026, with the 43 current-affairs questions MPSC asked in 2023–2025 and 120 practice MCQs."),
+           notes_line="Two books: General Knowledge for MPSC Group C 2026 (all 193 MPSC GK questions solved, 220 practice questions) and Current Affairs 2026 (January to December 2026, 120 practice MCQs).",
+           notes_tile="2 Learn with Anil books: General Knowledge for MPSC Group C 2026 (all 193 MPSC GK questions solved) and Current Affairs 2026 (Maharashtra, India, world).",
            papers_note=("Every paper is MPSC's own question booklet (set A), with the answer from MPSC's final answer key. Every question is printed in Marathi and English, "
                         "and both are shown here. Questions MPSC cancelled in its final key are left out.")),
       dict(id='gsssb-cce', dir='gsssb-cce', src='gsssb-cce', key='gj-cce', name='GSSSB CCE', short='GSSSB CCE', seo='GSSSB CCE',
