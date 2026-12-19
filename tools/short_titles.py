@@ -65,6 +65,7 @@ EXAM_HOME_TITLES = {
     'tg-lawcet': 'TG LAWCET Previous Year Question Papers with Answers',
     'tg-tet': 'TG TET Previous Year Question Papers with Answers',
     'tgpsc-amvi': 'TGPSC AMVI Previous Year Question Papers with Answers',
+    'tgpsc-fro': 'TGPSC FRO Previous Year Question Papers with Answers',
     'tgpsc-assistant-executive-engineer': 'TGPSC AEE Civil Previous Year Question Papers with Answers',
     'tgpsc-group-1': 'TGPSC Group 1 Prelims Previous Year Question Papers with Answers',
     'tgpsc-group-2': 'TGPSC Group 2 Previous Year Question Papers with Answers',

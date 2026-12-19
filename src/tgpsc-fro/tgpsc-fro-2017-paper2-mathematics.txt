@@ -1,0 +1,910 @@
+# TSPSC Forest Range Officer (Forest Department), Notification 46/2017, Paper II: Mathematics (SSC standard, qualifying), OMR test held 11 November 2017, Series C booklet (code 46200).
+# TGPSC no longer publishes this exam's papers or keys: typed from a scan of the Series C booklet found online. Answers worked out by Learn with Anil and re-solved independently. Explanations by Learn with Anil.
+
+Q 1 | men | Area & Perimeter
+The diameters of two circles are in the ratio 3 : 4. The ratio of their areas is :
+(1) 3:4
+(2) 4:3
+(3) 9:16
+(4) 16:9
+= 3
+~ Area of a circle = πr², so areas are in the ratio of the squares of the radii (or of the diameters, since r = d/2). Diameters are 3 : 4, so radii are also 3 : 4. Ratio of areas = 3² : 4² = 9 : 16. The tempting option 3 : 4 is the ratio of diameters (or circumferences), not of areas, and 16 : 9 is the ratio reversed. Answer: 9 : 16. Rule: for similar figures, the ratio of areas = (ratio of lengths)².
+
+Q 2 | men | Area & Perimeter
+The area of a square is 256 cm². Then its diagonal is
+(1) 16√3 cm
+(2) 16√2 cm
+(3) 10√2 cm
+(4) 15√3 cm
+= 2
+~ Area of square = side² = 256, so side = √256 = 16 cm. The diagonal of a square splits it into two right triangles with legs equal to the side, so by Pythagoras diagonal = √(16² + 16²) = √512 = 16√2 cm. (Alternatively, area = d²/2, so d² = 512 and d = 16√2.) Options with √3 belong to an equilateral triangle or a cube's diagonal, not a square. Answer: 16√2 cm. Rule: diagonal of a square = side × √2, and area = (diagonal)² ÷ 2.
+
+Q 3 | men | Area & Perimeter
+A horse is placed for grazing inside a square field 50 m × 50 m and is tethered to one corner by a rope 14 m long. How much area can it graze?
+(1) 154 sq.m.
+(2) 269 sq.m.
+(3) 300 sq.m.
+(4) 400 sq.m.
+= 1
+~ The horse is tied at a corner of the square, and the corner angle is 90°. The rope (14 m) is shorter than the side (50 m), so the horse can graze a quarter circle of radius 14 m. Area = (90/360) × πr² = (1/4) × (22/7) × 14 × 14 = (1/4) × 616 = 154 sq.m. A common mistake is to use the full circle (616 sq.m), but the field's two walls at the corner allow only one quarter. Answer: 154 sq.m. Rule: area of a sector = (θ/360°) × πr²; at a corner of a square or rectangle θ = 90°.
+
+Q 4 | men | Area & Perimeter
+The diameter of a wheel of a car is 35 cm. The number of times the wheel rotate in a journey of 8800 metres is :
+(1) 4000 rotations
+(2) 4400 rotations
+(3) 8000 rotations
+(4) 1200 rotations
+= 3
+~ In one rotation the wheel covers a distance equal to its circumference. Circumference = πd = (22/7) × 35 = 110 cm. Convert the journey to the same unit: 8800 m = 8800 × 100 = 880000 cm. Number of rotations = 880000 ÷ 110 = 8000. If you forget to convert metres to centimetres you get 80, which is not an option; using the radius in πd by mistake gives a wrong circumference. Answer: 8000 rotations. Rule: number of revolutions = distance travelled ÷ circumference (2πr or πd), with both in the same unit.
+
+Q 5 | men | Surface Area & Volume
+A cube with side 9 cm is melted and small cubes of sides 3 cm each are formed. The number of such cubes formed are:
+(1) 9
+(2) 18
+(3) 27
+(4) 36
+= 3
+~ When a solid is melted and recast, its volume stays the same. Volume of the big cube = 9³ = 729 cm³. Volume of one small cube = 3³ = 27 cm³. Number of small cubes = 729 ÷ 27 = 27. Another way: each edge of 9 cm holds 9 ÷ 3 = 3 small cubes, so the count is 3 × 3 × 3 = 27. The tempting answer 3 (or 9) comes from dividing lengths or areas instead of volumes. Answer: 27. Rule: number of pieces after recasting = volume of original solid ÷ volume of one piece.
+
+Q 6 | men | Area & Perimeter
+The dimensions of triangular shaped card-board are 12 cm, 9 cm, 15 cm respectively. The area of the card-board is
+(1) 51 cm²
+(2) 52 cm²
+(3) 53 cm²
+(4) 54 cm²
+= 4
+~ Check the sides 9, 12, 15: 9² + 12² = 81 + 144 = 225 = 15², so it is a right triangle with legs 9 cm and 12 cm. Area = (1/2) × base × height = (1/2) × 9 × 12 = 54 cm². Heron's formula gives the same: s = (12 + 9 + 15)/2 = 18, area = √(18 × 6 × 9 × 3) = √2916 = 54 cm². Answer: 54 cm². Rule: first test whether the sides form a Pythagorean triple (3-4-5 family); if not, use Heron's formula √(s(s−a)(s−b)(s−c)).
+
+Q 7 | men | Area & Perimeter
+A rhombus shaped field has green grass for 18 cows to graze. If each side of the rhombus is 30 m and its longer diagonal is 48m, then the area of grass for 1 cow is:
+(1) 45 m²
+(2) 48 m²
+(3) 54 m²
+(4) 84 m²
+= 2
+~ The diagonals of a rhombus bisect each other at right angles. Half of the longer diagonal = 48/2 = 24 m. With side 30 m, half of the other diagonal = √(30² − 24²) = √(900 − 576) = √324 = 18 m, so the shorter diagonal = 36 m. Area of rhombus = (1/2) × d1 × d2 = (1/2) × 48 × 36 = 864 m². Area per cow = 864 ÷ 18 = 48 m². Do not use side × side (900), which is the area of a square, not a rhombus. Answer: 48 m². Rule: area of rhombus = (1/2) × product of diagonals; diagonals bisect at 90°.
+
+Q 8 | men | Surface Area & Volume
+A joker's cap is in the form of right circular cone of base radius 7 cm and slant height 25 cm. How much sheet is required to make such 5 caps?
+(1) 27.5 m²
+(2) 0.275 m²
+(3) 2.75 m²
+(4) 2750 m²
+= 2
+~ A cap has no base, so the sheet needed is the curved surface area of the cone = πrl = (22/7) × 7 × 25 = 550 cm² per cap. For 5 caps: 5 × 550 = 2750 cm². Now convert to square metres: 1 m² = 100 cm × 100 cm = 10000 cm², so 2750 cm² = 2750 ÷ 10000 = 0.275 m². The option 2750 m² is the right number with the wrong unit, and 27.5 or 2.75 come from dividing by 100 instead of 10000. Answer: 0.275 m². Rule: curved surface area of a cone = πrl; 1 m² = 10⁴ cm².
+
+Q 9 | men | Surface Area & Volume
+A well 14 m inside diameter is dug 12 m deep. Earth taken out is spread all around to a width of 14 m to form an embankment. Then, the height of embankment is :
+(1) 1.5 m
+(2) 5 m
+(3) 2.5 m
+(4) 3 m
+= 1
+~ Volume of earth dug out = volume of the well (a cylinder) = πr²h = π × 7² × 12 = 588π m³. The embankment is a ring around the well: inner radius 7 m, width 14 m, so outer radius = 7 + 14 = 21 m. Its volume = π(21² − 7²) × H = π(441 − 49)H = 392πH. Equate: 392πH = 588π, so H = 588 ÷ 392 = 1.5 m. A common slip is taking the outer radius as 14 m (forgetting to add the well's radius). Answer: 1.5 m. Rule: earth dug = earth spread; ring (hollow cylinder) volume = π(R² − r²)h.
+
+Q 10 | men | Surface Area & Volume
+If the diameter of cricket ball is 7 cm, then surface area and volume of ball are respectively:
+(1) 164 cm², 196 cm³
+(2) 154 cm², 179 2/3 cm³
+(3) 196 cm², 179 1/3 cm³
+(4) 154 cm², 196 1/3 cm³
+= 2
+~ Diameter 7 cm, so radius r = 3.5 cm = 7/2 cm. Surface area of a sphere = 4πr² = 4 × (22/7) × (7/2) × (7/2) = 154 cm². Volume = (4/3)πr³ = (4/3) × (22/7) × (7/2)³ = (4/3) × (22/7) × 343/8 = 539/3 = 179 2/3 cm³. Option 4 has the right area but a wrong volume, and option 3 has 179 1/3 instead of 179 2/3, so check the fraction carefully. Answer: 154 cm², 179 2/3 cm³. Rule: sphere: surface area = 4πr², volume = (4/3)πr³; always halve the diameter first.
+
+Q 11 | men | Surface Area & Volume
+A Hemisphere is cut out from the one face of cubical wooden block, such that the diameter 4 cm of the hemisphere is equal to the edge of the cube. The total surface area of remaining solid is:
+(1) (64 + 4π) cm²
+(2) (72 + 4π) cm²
+(3) (96 + 4π) cm²
+(4) (96 − 12π) cm²
+= 3
+~ The cube has edge 4 cm, so its total surface area = 6 × 4² = 96 cm². The hemisphere has diameter 4 cm, radius r = 2 cm. Cutting it out removes a circular patch of the top face, area πr² = 4π, but adds the inner curved surface of the hemisphere, area 2πr² = 8π. New total = 96 − 4π + 8π = (96 + 4π) cm². Option (96 − 12π) wrongly subtracts both; the surface does not shrink, it grows, because the bowl's curved area is larger than the flat circle removed. Answer: (96 + 4π) cm². Rule: TSA after cutting a hemisphere = 6a² − πr² + 2πr² = 6a² + πr².
+
+Q 12 | alg | Polynomials & Exponents
+The value of (aᵐ × aⁿ × aˡ)² / (aᵐ⁺ⁿ × aⁿ⁺ˡ × aˡ⁺ᵐ) is
+(1) 1
+(2) 0
+(3) 2
+(4) 3
+= 1
+~ Numerator: aᵐ × aⁿ × aˡ = aᵐ⁺ⁿ⁺ˡ, and squaring gives a²ᵐ⁺²ⁿ⁺²ˡ. Denominator: aᵐ⁺ⁿ × aⁿ⁺ˡ × aˡ⁺ᵐ = a^((m+n)+(n+l)+(l+m)) = a²ᵐ⁺²ⁿ⁺²ˡ. So the expression = a²ᵐ⁺²ⁿ⁺²ˡ ÷ a²ᵐ⁺²ⁿ⁺²ˡ = a⁰ = 1 (for a ≠ 0). The option 0 is a trap: equal powers divided give 1, not 0. Answer: 1. Rules: a^p × a^q = a^(p+q), (a^p)^q = a^(pq), a^p ÷ a^q = a^(p−q), and a⁰ = 1.
+
+Q 13 | alg | Polynomials & Exponents
+If y²⁰¹⁷ + 17 is divided by (y+1), then the remainder is
+(1) 16
+(2) 17
+(3) 18
+(4) 19
+= 1
+~ By the Remainder Theorem, when p(y) is divided by (y + 1), i.e. (y − (−1)), the remainder is p(−1). Here p(y) = y²⁰¹⁷ + 17. Since 2017 is odd, (−1)²⁰¹⁷ = −1. So remainder = −1 + 17 = 16. The tempting answer 18 comes from wrongly taking (−1)²⁰¹⁷ = +1, and 17 from ignoring the power term. Answer: 16. Rule: the remainder when p(x) is divided by (x − a) is p(a); (−1)^odd = −1 and (−1)^even = +1.
+
+Q 14 | men | Area & Perimeter
+Arc AB and arc CD are respectively arcs of two concentric circles of radii 14 cm, 7 cm and the centre O. If ∠AOB = 90°, find the area of the region covered by these arcs.
+(1) 115.5 cm²
+(2) 120.5 cm²
+(3) 125.5 cm²
+(4) 110.5 cm²
+= 1
+! img/f17m-q14.png
+~ The region between the two arcs is the quarter of a big circle (r = 14) minus the quarter of the small circle (r = 7), since ∠AOB = 90° = 1/4 of 360°. Big sector = (1/4) × (22/7) × 14 × 14 = 154 cm². Small sector = (1/4) × (22/7) × 7 × 7 = 38.5 cm². Shaded region = 154 − 38.5 = 115.5 cm². Equivalently (1/4) × (22/7) × (14² − 7²) = (1/4) × (22/7) × 147 = 115.5. Do not take only the big sector (154). Answer: 115.5 cm². Rule: area between concentric arcs = (θ/360°) × π(R² − r²).
+
+Q 15 | alg | Polynomials & Exponents
+Degree of the term (1/2)x² y³ z⁴ is
+(1) 9
+(2) 24
+(3) 4.5
+(4) 1
+= 1
+~ The degree of a term (monomial) is the sum of the exponents of all its variables; the numerical coefficient does not matter. In (1/2)x² y³ z⁴ the exponents are 2, 3 and 4, so the degree = 2 + 3 + 4 = 9. The option 24 multiplies the exponents (2 × 3 × 4), 4.5 wrongly involves the coefficient 1/2, and 4 is just the highest single exponent. Answer: 9. Rule: degree of a monomial = sum of the powers of its variables; degree of a polynomial = highest degree among its terms.
+
+Q 16 | alg | Polynomials & Exponents
+If 3ˣ . 3ʸ . 3ᶻ = 729, then the average of x, y, z will be
+(1) 2
+(2) 3
+(3) 4
+(4) 5
+= 1
+~ Multiply powers with the same base by adding exponents: 3ˣ × 3ʸ × 3ᶻ = 3ˣ⁺ʸ⁺ᶻ. Write 729 as a power of 3: 3⁶ = 729. So 3ˣ⁺ʸ⁺ᶻ = 3⁶, which gives x + y + z = 6. Average of x, y, z = (x + y + z) ÷ 3 = 6 ÷ 3 = 2. The tempting answer 3 confuses the base with the average, and 6 (not offered) would be the sum, not the average. Answer: 2. Rules: a^p × a^q = a^(p+q); if a^p = a^q (a > 0, a ≠ 1) then p = q; average = sum ÷ count.
+
+Q 17 | alg | Quadratic Equations
+The equation whose roots are (3+2√2) and (3−2√2) is
+(1) x² − 6x + 1 = 0
+(2) x² − 5x + 1 = 0
+(3) x² + 6x − 1 = 0
+(4) x² + √3x + 1 = 0
+= 1
+~ A quadratic with roots α and β is x² − (α + β)x + αβ = 0. Sum of roots = (3 + 2√2) + (3 − 2√2) = 6. Product = (3 + 2√2)(3 − 2√2) = 3² − (2√2)² = 9 − 8 = 1. So the equation is x² − 6x + 1 = 0. Option x² + 6x − 1 = 0 has the signs wrong: the coefficient of x is minus the sum. Answer: x² − 6x + 1 = 0. Rule: x² − (sum of roots)x + (product of roots) = 0; conjugate surds a ± √b give a rational sum and product (a² − b).
+
+Q 18 | alg | Quadratic Equations
+If sum of the squares of two consecutive even numbers is 52, then the numbers are respectively:
+(1) 4, 6
+(2) 2, 4
+(3) 8, 10
+(4) 6, 8
+= 1
+~ Let the consecutive even numbers be x and x + 2. Then x² + (x + 2)² = 52, so 2x² + 4x + 4 = 52, i.e. x² + 2x − 24 = 0, which factors as (x + 6)(x − 4) = 0. So x = 4 (or −6). Taking the positive value, the numbers are 4 and 6. Check: 16 + 36 = 52. (The negative pair −6, −4 also works but is not among the options.) Other options fail: 2² + 4² = 20, 6² + 8² = 100, 8² + 10² = 164. Answer: 4, 6. Rule: take consecutive even (or odd) numbers as x and x + 2, and verify by substituting back.
+
+Q 19 | alg | Polynomials & Exponents
+If p(x) = x³ − 3x² + 4x + k is exactly divisible by (x − 2), then the value of 'k' is
+(1) 4
+(2) −4
+(3) 5
+(4) −5
+= 2
+~ By the Factor Theorem, (x − 2) divides p(x) exactly when p(2) = 0. p(2) = 2³ − 3(2²) + 4(2) + k = 8 − 12 + 8 + k = 4 + k. Setting 4 + k = 0 gives k = −4. The tempting option 4 is the value of p(2) without k, with the sign not changed. Check: x³ − 3x² + 4x − 4 at x = 2 gives 8 − 12 + 8 − 4 = 0. Answer: −4. Rule: (x − a) is a factor of p(x) if and only if p(a) = 0.
+
+Q 20 | gem | Quadrilaterals & Circles
+ABCD is a rectangle. Its diagonals intersect each other. If OA = 5x + 1 and OB = 2x + 4, then the value of 'x' is
+(1) 10
+(2) 5
+(3) 1
+(4) 16
+= 3
+! img/f17m-q20.png
+~ In a rectangle the diagonals are equal and bisect each other, so the four half-diagonals from O to the vertices are all equal. Hence OA = OB: 5x + 1 = 2x + 4, so 3x = 3 and x = 1. Check: OA = 6 and OB = 6. (In the figure the vertices are labelled so that A and B are adjacent corners and the diagonals are AD and BC, but either way O is equidistant from all four vertices.) Answer: 1. Rule: rectangle: diagonals are equal and bisect each other, so OA = OB = OC = OD; in a general parallelogram only opposite halves are equal.
+
+Q 21 | alg | Linear Equations & Graphs
+The graph of a pair of linear equations such that a1/a2 = b1/b2 = c1/c2 in two variables is represented by
+(1) Intersecting lines
+(2) Parallel lines
+(3) Coincident lines
+(4) Circles
+= 3
+~ For a1x + b1y + c1 = 0 and a2x + b2y + c2 = 0: if a1/a2 ≠ b1/b2 the lines intersect (one solution); if a1/a2 = b1/b2 ≠ c1/c2 they are parallel (no solution); if a1/a2 = b1/b2 = c1/c2 one equation is a multiple of the other, so the lines coincide (infinitely many solutions). Here all three ratios are equal, so the graph is a pair of coincident lines. 'Parallel lines' is the trap: that needs the c-ratio to be different. Linear equations never give circles. Answer: Coincident lines. Rule: all three ratios equal means coincident, dependent and consistent, with infinitely many solutions.
+
+Q 22 | alg | Polynomials & Exponents
+Common factor of x² + 5x + 6 and x² + 3x + 2 is
+(1) x + 3
+(2) x + 2
+(3) x + 1
+(4) x + 4
+= 2
+~ Factorise each quadratic by splitting the middle term. x² + 5x + 6: numbers with product 6 and sum 5 are 2 and 3, so it equals (x + 2)(x + 3). x² + 3x + 2: numbers with product 2 and sum 3 are 1 and 2, so it equals (x + 1)(x + 2). The factor appearing in both is (x + 2). x + 3 divides only the first, x + 1 only the second. Check: putting x = −2 makes both expressions zero (4 − 10 + 6 = 0, 4 − 6 + 2 = 0). Answer: x + 2. Rule: common factor (HCF) of polynomials = product of the factors common to all, found by factorising each.
+
+Q 23 | alg | Polynomials & Exponents
+Find the perimeter of triangle whose sides are 4x² + y² − 6xy, 3y² + 12x² + 8xy and 6x² + 8y² + 6xy
+(1) 22x² + 12y² + 8xy
+(2) 22x² + 12y² + 20xy
+(3) 13x² + 21y² + 20xy
+(4) 22x² + 19y² + 8xy
+= 1
+~ Perimeter = sum of the three sides. Add like terms. x² terms: 4x² + 12x² + 6x² = 22x². y² terms: y² + 3y² + 8y² = 12y². xy terms: −6xy + 8xy + 6xy = 8xy. Perimeter = 22x² + 12y² + 8xy. The option with 20xy comes from ignoring the minus sign of −6xy (6 + 8 + 6 = 20), and the one with 19y² miscounts the y² terms. Answer: 22x² + 12y² + 8xy. Rule: when adding polynomials, combine only like terms and keep each sign with its term.
+
+Q 24 | alg | Linear Equations & Graphs
+For what value of k, the system of linear equations 3x + 4y + 7 = 0 and kx + 3y − 5 = 0 has no solutions?
+(1) 3/4
+(2) 4/9
+(3) 5/4
+(4) 9/4
+= 4
+~ A pair of linear equations has no solution when the lines are parallel: a1/a2 = b1/b2 ≠ c1/c2. Here a1 = 3, b1 = 4, c1 = 7 and a2 = k, b2 = 3, c2 = −5. So 3/k = 4/3, giving 4k = 9 and k = 9/4. Check the c-ratio: c1/c2 = 7/(−5), which is not equal to 4/3, so the lines are truly parallel and not coincident. Option 3/4 or 4/9 comes from inverting a ratio. Answer: 9/4. Rule: no solution means a1/a2 = b1/b2 ≠ c1/c2; unique solution means a1/a2 ≠ b1/b2.
+
+Q 25 | alg | Linear Equations & Graphs
+If the cost of 3 chairs and 1 table is ₹900 and that of 5 chairs and 3 tables is ₹2100, then the cost of 3 chairs and 2 tables is
+(1) ₹1050
+(2) ₹1350
+(3) ₹1500
+(4) ₹1600
+= 2
+~ Let a chair cost ₹c and a table ₹t. Then 3c + t = 900 ... (1) and 5c + 3t = 2100 ... (2). Multiply (1) by 3: 9c + 3t = 2700. Subtract (2): 4c = 600, so c = 150. Then t = 900 − 3 × 150 = 450. Cost of 3 chairs and 2 tables = 3 × 150 + 2 × 450 = 450 + 900 = ₹1350. Check (2): 5 × 150 + 3 × 450 = 750 + 1350 = 2100. Answer: ₹1350. Rule: form one equation per condition, eliminate one variable, and always verify the values in both original equations before answering the asked combination.
+
+Q 26 | alg | Quadratic Equations
+If the curve of y = ax² + bx + c meets the x-axis exactly at one point, then the roots are :
+(1) Real and distinct
+(2) Real and equal
+(3) No real roots
+(4) Infinite roots
+= 2
+~ The points where y = ax² + bx + c meets the x-axis are the real roots of ax² + bx + c = 0. Two crossing points mean two real distinct roots (discriminant b² − 4ac > 0); no meeting point means no real roots (b² − 4ac < 0); touching the x-axis at exactly one point (the vertex) means b² − 4ac = 0, so the roots are real and equal, both equal to −b/2a. A quadratic can never have infinitely many roots. Answer: Real and equal. Rule: number of x-axis points of the parabola = number of distinct real roots, decided by the sign of the discriminant.
+
+Q 27 | alg | Linear Equations & Graphs
+A line 2x + 3y = 6 cuts the X-axis at
+(1) (3, 0)
+(2) (0, 3)
+(3) (0, 2)
+(4) (2, 0)
+= 1
+~ Every point on the X-axis has y = 0. Put y = 0 in 2x + 3y = 6: 2x = 6, so x = 3. The line cuts the X-axis at (3, 0). Putting x = 0 instead gives 3y = 6, y = 2, i.e. (0, 2), which is where it cuts the Y-axis, the tempting wrong option. (0, 3) and (2, 0) swap the numbers. Answer: (3, 0). Rule: x-intercept: put y = 0; y-intercept: put x = 0. In intercept form x/3 + y/2 = 1, the intercepts are 3 and 2 directly.
+
+Q 28 | alg | Linear Equations & Graphs
+Equation of a line passing through Origin is
+(1) y = mx + c
+(2) y = 0
+(3) y = mx
+(4) x/a + y/b = 1
+= 3
+~ A line passes through the origin when (0, 0) satisfies it. In y = mx + c, putting x = 0 gives y = c, so it passes through the origin only if c = 0, which leaves y = mx. The intercept form x/a + y/b = 1 never passes through (0, 0), since 0 ≠ 1. Strictly, y = 0 (the X-axis) also passes through the origin, but it is just the special case m = 0 of y = mx. The question asks for the general equation of a line through the origin, and the standard exam answer is y = mx. Answer: y = mx. Rule: a line through the origin has no constant term: y = mx (or ax + by = 0).
+
+Q 29 | alg | Polynomials & Exponents
+Sum of the zeros of cubic polynomial 3x³ − 6x² + 14x + 8 is
+(1) 14
+(2) 8
+(3) 2
+(4) 5
+= 3
+~ For a cubic ax³ + bx² + cx + d, the sum of the zeros α + β + γ = −b/a. Here a = 3, b = −6, c = 14, d = 8. Sum of zeros = −(−6)/3 = 6/3 = 2. The option 14 is just the coefficient c, and 8 is the constant d; neither is the sum. (For reference, the sum of products taken two at a time = c/a = 14/3, and the product of zeros = −d/a = −8/3.) Answer: 2. Rule: cubic ax³ + bx² + cx + d: sum = −b/a, sum of pairwise products = c/a, product = −d/a.
+
+Q 30 | alg | Polynomials & Exponents
+If x + 1/x = 12, then x − 1/x = ____
+(1) ±√140
+(2) ±√85
+(3) ±√144
+(4) ±√142
+= 1
+~ Use the identity (x − 1/x)² = (x + 1/x)² − 4, which comes from (x + 1/x)² = x² + 2 + 1/x² and (x − 1/x)² = x² − 2 + 1/x². Here (x − 1/x)² = 12² − 4 = 144 − 4 = 140. So x − 1/x = ±√140 (= ±2√35). Both signs are possible, because x and 1/x can be swapped. The option ±√144 forgets to subtract 4, and ±√142 subtracts only 2. Answer: ±√140. Rule: (x − 1/x)² = (x + 1/x)² − 4 and (x + 1/x)² = (x − 1/x)² + 4.
+
+Q 31 | alg | Linear Equations & Graphs
+For x<0 and y>0, the set of solutions (x, y) lies in
+(1) Q1 (Quadrant 1)
+(2) Q2 (Quadrant 2)
+(3) Q3 (Quadrant 3)
+(4) Q4 (Quadrant 4)
+= 2
+~ The coordinate axes divide the plane into four quadrants, numbered anticlockwise from the top right. Q1: x > 0, y > 0. Q2: x < 0, y > 0. Q3: x < 0, y < 0. Q4: x > 0, y < 0. Here x is negative (left of the Y-axis) and y is positive (above the X-axis), which is the top-left region, the second quadrant. Q4 is the trap, with the signs the other way round (x > 0, y < 0). Answer: Q2 (Quadrant 2). Rule: signs of (x, y) in Q1, Q2, Q3, Q4 are (+, +), (−, +), (−, −), (+, −).
+
+Q 32 | alg | Linear Equations & Graphs
+Which one of the following points lies inside the region of 2x + y ≥ 3?
+(1) (1, 3)
+(2) (−1, 1)
+(3) (0, 0)
+(4) (1, −1)
+= 1
+~ Substitute each point in 2x + y and check whether the value is at least 3. (1, 3): 2 + 3 = 5 ≥ 3, true. (−1, 1): −2 + 1 = −1, false. (0, 0): 0, false; so the origin is not in the region, which tells us the region lies on the side of the line 2x + y = 3 away from the origin. (1, −1): 2 − 1 = 1, false. Only (1, 3) satisfies the inequality. Answer: (1, 3). Rule: to test a point against a linear inequality, substitute it; the origin test quickly shows which side of the boundary line is shaded.
+
+Q 33 | alg | Quadratic Equations
+The discriminant of quadratic equation x² + 10x − 13 = 0 is
+(1) 100
+(2) −48
+(3) 48
+(4) 152
+= 4
+~ For ax² + bx + c = 0 the discriminant is D = b² − 4ac. Here a = 1, b = 10, c = −13. D = 10² − 4 × 1 × (−13) = 100 + 52 = 152. The trap is the sign of c: taking c = +13 gives 100 − 52 = 48, and option 100 is only b². Since D = 152 > 0 (not a perfect square), the equation has two distinct irrational real roots. Answer: 152. Rule: D = b² − 4ac; D > 0 two distinct real roots, D = 0 equal roots, D < 0 no real roots; keep the sign of c.
+
+Q 34 | sta | Statistics
+Number of times an observation occurs in a data is called:
+(1) Frequency
+(2) Mode
+(3) Median
+(4) Class Interval
+= 1
+~ The frequency of an observation is the number of times it occurs in the data. For example, in 2, 3, 3, 5, 3 the value 3 has frequency 3. The other options are related but different: the mode is the observation with the highest frequency (here 3), the median is the middle value of the arranged data, and a class interval is a group such as 10–20 used to tabulate data. Answer: Frequency. Rule: frequency = count of an observation; the sum of all frequencies = total number of observations (n).
+
+Q 35 | sta | Statistics
+Mean of first 'n' natural numbers is
+(1) n(n+1)/2
+(2) (n+1)/2
+(3) n²/2
+(4) (n−1)/2
+= 2
+~ Mean = sum of observations ÷ number of observations. The sum of the first n natural numbers is 1 + 2 + ... + n = n(n + 1)/2. Dividing by n gives mean = [n(n + 1)/2] ÷ n = (n + 1)/2. Check with n = 5: (1 + 2 + 3 + 4 + 5)/5 = 15/5 = 3, and (5 + 1)/2 = 3. The tempting option n(n + 1)/2 is the sum, not the mean. Answer: (n + 1)/2. Rule: sum of first n natural numbers = n(n + 1)/2; their mean = (n + 1)/2, which is also the average of the first and last terms.
+
+Q 36 | sta | Statistics
+Median of grouped data, Median (M) = L + ((n/2 − c.f.)/f) × h, where c.f. stands for
+(1) Frequency of Median class
+(2) Cumulative frequency of Median class
+(3) Cumulative frequency of class preceding the median class
+(4) Cumulative frequency of class succeeding the Median class
+= 3
+~ In the median formula M = L + ((n/2 − c.f.)/f) × h: L is the lower boundary of the median class, n is the total frequency, f is the frequency of the median class, h is the class width, and c.f. is the cumulative frequency of the class just before (preceding) the median class. It counts how many observations lie below L, so n/2 − c.f. tells how far into the median class the middle value lies. Option 1 describes f, and the c.f. of the median class itself would already include that class, so it is wrong. Answer: Cumulative frequency of the class preceding the median class. Rule: median class is the first class whose c.f. is at least n/2.
+
+Q 37 | sta | Statistics
+A Histogram consists of
+(1) Sectors
+(2) Circles
+(3) Rectangles
+(4) Triangles
+= 3
+~ A histogram represents a grouped frequency distribution by drawing adjacent rectangles (bars with no gaps) on the class intervals. The width of each rectangle is the class width and its height (more exactly, its area) is proportional to the class frequency. Sectors belong to a pie chart, not a histogram, and circles or triangles are not used. A frequency polygon can be drawn by joining the mid-points of the tops of these rectangles. Answer: Rectangles. Rule: histogram = adjacent rectangles on continuous class intervals; bar graph = separated bars for discrete categories; pie chart = sectors.
+
+Q 38 | sta | Statistics
+The mean of marks secured by 10 students in X class is 16.3. On verification of data it was found that one of the IX class student marks 10 were posted. What is correct Mean mark of X class?
+(1) 17
+(2) 18
+(3) 19
+(4) 16.3
+= 1
+~ The wording is odd, but the meaning is: the mean 16.3 was worked out over 10 entries, and one entry (marks 10) actually belonged to a class IX student who should not have been included. Total of the 10 entries = 10 × 16.3 = 163. Remove the wrong entry: 163 − 10 = 153, and now there are 9 genuine class X students. Correct mean = 153 ÷ 9 = 17. Keeping the divisor as 10 (153 ÷ 10 = 15.3) is the usual mistake; 16.3 ignores the correction. Answer: 17. Rule: correct mean = (n × wrong mean − wrong values + correct values) ÷ correct number of observations.
+
+Q 39 | sta | Statistics
+The frequency polygon is one drawn using:
+(1) Mid-point of classes and frequencies
+(2) Upper boundaries of classes and less than cumulative frequency
+(3) Lower boundaries of classes and greater than cumulative frequency
+(4) Limits and frequencies
+= 1
+~ A frequency polygon is drawn by plotting points whose x-coordinate is the mid-point (class mark) of each class and whose y-coordinate is that class's frequency, then joining them with straight lines (usually closed off at the mid-points of imaginary classes at both ends). Options 2 and 3 describe the less-than and more-than ogives (cumulative frequency curves), which use class boundaries, not mid-points. Option 4 with class limits is not standard. Answer: Mid-points of classes and frequencies. Rule: class mark = (lower limit + upper limit) ÷ 2; frequency polygon uses (class mark, frequency); ogives use (boundary, cumulative frequency).
+
+Q 40 | sta | Statistics
+The price rate per kg of onions in a week are ₹5.00, ₹4.80, ₹5.35, ₹4.80, ₹3.9, ₹4.20 and ₹4.90. What is the modal price rate per kg of onions in a week?
+(1) ₹5.00
+(2) ₹3.90
+(3) ₹5.35
+(4) ₹4.80
+= 4
+~ The mode is the value that occurs most often. List the prices: ₹5.00, ₹4.80, ₹5.35, ₹4.80, ₹3.90, ₹4.20, ₹4.90. Every price appears once except ₹4.80, which appears twice (on the second and fourth days). So the modal price is ₹4.80. Do not confuse it with the highest price (₹5.35), the lowest (₹3.90), or the first value listed (₹5.00). For comparison, the median after sorting (3.90, 4.20, 4.80, 4.80, 4.90, 5.00, 5.35) is also ₹4.80, but that is a coincidence. Answer: ₹4.80. Rule: mode = most frequent observation.
+
+Q 41 | sta | Statistics
+If Mean and Median of grouped data are respectively 12.5 and 16.5, then find Mode of the data.
+(1) 24.5
+(2) 30.5
+(3) 29
+(4) 25
+= 1
+~ Use the empirical relation between mean, median and mode for a moderately skewed distribution: Mode = 3 Median − 2 Mean. Here Mode = 3 × 16.5 − 2 × 12.5 = 49.5 − 25 = 24.5. A common slip is to swap mean and median (3 × 12.5 − 2 × 16.5 = 4.5) or to use 2 Median − 3 Mean. Answer: 24.5. Rule: Mode = 3 Median − 2 Mean (equivalently, Mean − Mode = 3(Mean − Median)); it is an approximate empirical formula, used directly in exams.
+
+Q 42 | sta | Statistics
+Who is the 'Father of statistics'?
+(1) Srinivasa Ramanujan
+(2) Sir Ronald A Fisher
+(3) Aryabhatta
+(4) Euclid
+= 2
+~ Sir Ronald A. Fisher (1890–1962), the British statistician and geneticist, is widely called the 'Father of (modern) statistics'. He developed the analysis of variance (ANOVA), the design of experiments, maximum likelihood estimation and much of modern statistical inference. Srinivasa Ramanujan was a number theorist, Aryabhatta an ancient Indian astronomer-mathematician, and Euclid is called the father of geometry. (Some books give the title to Gottfried Achenwall, who coined the word 'statistics', but he is not an option.) In India, P. C. Mahalanobis is called the father of Indian statistics. Answer: Sir Ronald A Fisher.
+
+Q 43 | tri | Trigonometry
+If 5 tanθ = 12 then the value of (4 sinθ + 3 cosθ)/(5 cosθ − 2 sinθ) is equal to
+(1) 60
+(2) 52
+(3) 49
+(4) 63
+= 4
+~ 5 tanθ = 12 gives tanθ = 12/5. Divide the numerator and denominator by cosθ so that everything is in terms of tanθ: (4 sinθ + 3 cosθ)/(5 cosθ − 2 sinθ) = (4 tanθ + 3)/(5 − 2 tanθ) = (4 × 12/5 + 3)/(5 − 2 × 12/5) = (48/5 + 15/5)/(25/5 − 24/5) = (63/5)/(1/5) = 63. Alternatively, sinθ = 12/13 and cosθ = 5/13 (5-12-13 triangle) give (48 + 15)/(25 − 24) = 63. Answer: 63. Rule: when tanθ is given and the expression is homogeneous in sinθ and cosθ, divide through by cosθ.
+
+Q 44 | sta | Statistics
+The given pie chart shows the marks secured by Rohit in different subjects. If he scored 68 in chemistry, find the marks scored in Mathematics.
+(1) 80
+(2) 100
+(3) 120
+(4) 60
+= 1
+! img/f17m-q44.png
+~ In a pie chart each subject's marks are proportional to its sector angle. The angles 75° + 85° + 100° + 100° = 360°, so the chart is complete. Chemistry: 85° corresponds to 68 marks, so 1° = 68 ÷ 85 = 0.8 marks. Mathematics has 100°, so its marks = 100 × 0.8 = 80. (Total marks = 360 × 0.8 = 288.) The option 100 wrongly reads the angle as the marks. Answer: 80. Rule: value of a sector = (sector angle ÷ 360°) × total; between two sectors, values are in the ratio of their angles: Maths/Chemistry = 100/85.
+
+Q 45 | tri | Trigonometry
+ABC is a right angled triangle and right angle at B. If sinθ = p/h and cosθ = b/h then tanθ =
+(1) p/h
+(2) b/h
+(3) p/b
+(4) h/p
+= 3
+~ Here p is the perpendicular (side opposite θ), b the base (side adjacent to θ) and h the hypotenuse. sinθ = p/h and cosθ = b/h. Since tanθ = sinθ ÷ cosθ = (p/h) ÷ (b/h) = p/b, tanθ is opposite over adjacent. Option p/h is sinθ, b/h is cosθ and h/p is cosecθ. Answer: p/b. Rule: tanθ = sinθ/cosθ = opposite/adjacent; remember sin = p/h, cos = b/h, tan = p/b and their reciprocals cosec = h/p, sec = h/b, cot = b/p.
+
+Q 46 | gem | Lines, Angles & Triangles
+What is the angle between the minute hand and hours hand of a clock at 4.00 pm?
+(1) 45°
+(2) 90°
+(3) 120°
+(4) 60°
+= 3
+~ A clock face of 360° is divided into 12 hour divisions, so each division is 360 ÷ 12 = 30°. At 4:00 the minute hand points at 12 and the hour hand points exactly at 4, which is 4 divisions away. Angle = 4 × 30° = 120°. Using the general formula θ = |30H − 5.5M| with H = 4, M = 0 gives |120 − 0| = 120°. The option 90° would be 3:00 and 60° would be 2:00. Answer: 120°. Rule: angle between the hands = |30H − (11/2)M| degrees; if it exceeds 180°, take 360° minus it.
+
+Q 47 | tri | Heights & Distances
+A vertical pole is 8 m high. The length of the shadow is 8√3 m. What is the angle of elevation of the sun rays with the pole?
+(1) 30°
+(2) 45°
+(3) 60°
+(4) 90°
+= 1
+~ The pole (8 m) and its shadow (8√3 m) form a right triangle with the sun's ray as the hypotenuse. The angle of elevation of the sun is the angle the ray makes with the ground at the tip of the shadow: tanθ = height ÷ shadow = 8 ÷ 8√3 = 1/√3, so θ = 30°. The question says 'with the pole', which is loose wording: strictly the ray makes 90° − 30° = 60° with the pole itself, but 'angle of elevation' always means the angle above the horizontal, and the standard exam answer is 30°. Answer: 30°. Rule: angle of elevation of the sun: tanθ = height of object ÷ length of shadow.
+
+Q 48 | tri | Heights & Distances
+A circus artist is climbing a 20 m long rope, which is tightly stretched and tied from the top of a vertical pole to the ground and angle made by the rope with the ground level is 30°. Find the height of the pole.
+(1) 5 m
+(2) 10 m
+(3) 15 m
+(4) 20 m
+= 2
+~ The rope, the pole and the ground form a right triangle: the rope (20 m) is the hypotenuse, the pole is the side opposite the 30° angle at the ground. So sin 30° = height ÷ rope, giving height = 20 × sin 30° = 20 × 1/2 = 10 m. Using cos 30° by mistake gives 10√3 ≈ 17.3 m (not an option), and 20 m treats the rope as vertical. Answer: 10 m. Rule: opposite side = hypotenuse × sinθ, adjacent side = hypotenuse × cosθ; sin 30° = 1/2, cos 30° = √3/2.
+
+Q 49 | tri | Trigonometry
+If secθ + 1/secθ = 3, then sec²θ + 1/sec²θ =
+(1) 3
+(2) 7
+(3) 8
+(4) 9
+= 2
+~ Square both sides of secθ + 1/secθ = 3: (secθ + 1/secθ)² = sec²θ + 2 × secθ × (1/secθ) + 1/sec²θ = sec²θ + 2 + 1/sec²θ = 9. So sec²θ + 1/sec²θ = 9 − 2 = 7. The option 9 forgets to subtract the middle term 2, and 3 assumes squaring changes nothing. (Note 1/secθ = cosθ, so this is sec²θ + cos²θ.) Answer: 7. Rule: if x + 1/x = k, then x² + 1/x² = k² − 2.
+
+Q 50 | tri | Trigonometry
+√(1 + cosθ) . √(1 − cosθ) . cotθ = ____
+(1) cosθ
+(2) sinθ
+(3) tanθ
+(4) cotθ
+= 1
+~ Combine the roots: √(1 + cosθ) × √(1 − cosθ) = √(1 − cos²θ) = √(sin²θ) = sinθ (taking θ acute, so sinθ > 0). Then multiply by cotθ = cosθ/sinθ: sinθ × cosθ/sinθ = cosθ. The tempting answer sinθ stops before using cotθ. Answer: cosθ. Rule: (1 + cosθ)(1 − cosθ) = 1 − cos²θ = sin²θ, and cotθ = cosθ/sinθ; in exam problems θ is taken acute unless stated, so √(sin²θ) = sinθ.
+
+Q 51 | tri | Trigonometry
+Find the value of cos² 30° + sin² 60° + √3 tan60°.
+(1) 1
+(2) 2.5
+(3) 3
+(4) 4.5
+= 4
+~ Use the standard values: cos 30° = √3/2, sin 60° = √3/2, tan 60° = √3. Then cos² 30° = (√3/2)² = 3/4 and sin² 60° = 3/4. Also √3 × tan 60° = √3 × √3 = 3. Adding: 3/4 + 3/4 + 3 = 1.5 + 3 = 4.5. So the answer is option 4, 4.5. A common slip is to treat cos² 30° + sin² 60° as 1 (as in sin² θ + cos² θ = 1), giving 4; that identity needs the same angle, and here the angles differ (they are complementary, so both squares equal 3/4). Rule: memorise the table sin 30° = 1/2, sin 60° = √3/2, cos 30° = √3/2, tan 60° = √3.
+
+Q 52 | gem | Quadrilaterals & Circles
+In the given figure ∠ACB = 50°, value of x° is ____
+(1) 50°
+(2) 100°
+(3) 260°
+(4) 310°
+= 3
+! img/f17m-q52.png
+~ ∠ACB = 50° is an angle at the circumference standing on arc AB (the minor arc, since C is on the other side). The angle at the centre on the same arc is double: ∠AOB = 2 × 50° = 100°. But the figure marks x° on the C side of O, i.e. the reflex angle AOB, which is the rest of the full turn: x = 360° − 100° = 260°. So the answer is option 3. Option 2 (100°) is the tempting wrong answer: it is the non-reflex angle at O, not the one marked x. Rule: angle at centre = 2 × angle at circumference on the same arc; reflex angle = 360° − angle.
+
+Q 53 | gem | Lines, Angles & Triangles
+Complementary angle of 60° is
+(1) 50°
+(2) 90°
+(3) 180°
+(4) 30°
+= 4
+~ Two angles are complementary when their sum is 90°. So the complement of 60° is 90° − 60° = 30°, option 4. Do not confuse this with supplementary angles, whose sum is 180°: the supplement of 60° would be 120°, which is not among the options. Options 2 and 3 (90° and 180°) are just the totals for complementary and supplementary pairs, not answers. Rule: complement of θ = 90° − θ; supplement of θ = 180° − θ.
+
+Q 54 | tri | Trigonometry
+Tan35°/Cot55° = ____
+(1) 1
+(2) 0
+(3) 2
+(4) Not defined
+= 1
+~ 35° and 55° are complementary (35° + 55° = 90°). Using cot(90° − θ) = tan θ, we get cot 55° = cot(90° − 35°) = tan 35°. Therefore tan 35° / cot 55° = tan 35° / tan 35° = 1, option 1. You do not need the decimal values of tan 35° or cot 55°. The ratio is defined because tan 35° is a finite non-zero number. Rule: for complementary angles, sin θ = cos(90° − θ), tan θ = cot(90° − θ), sec θ = cosec(90° − θ).
+
+Q 55 | gem | Quadrilaterals & Circles
+An equilateral triangle is inscribed in a circle of radius 6 cm. Then side of triangle is
+(1) 6√3 cm
+(2) 5√3 cm
+(3) 6√2 cm
+(4) 5√2 cm
+= 1
+~ For an equilateral triangle inscribed in a circle, the centre of the circle is also the centroid, and the circumradius is R = a/√3, where a is the side. So a = R√3 = 6√3 cm, option 1. Check another way: each side subtends 120° at the centre, so by the chord formula a = 2R sin(120°/2) = 2 × 6 × sin 60° = 12 × √3/2 = 6√3 cm. Rule: for an equilateral triangle, circumradius R = a/√3 and inradius r = a/(2√3), so a = R√3.
+
+Q 56 | gem | Quadrilaterals & Circles
+Longest chord of circle is called
+(1) Diameter
+(2) Radius
+(3) Sector
+(4) Segment
+= 1
+~ A chord is a line segment joining two points on a circle. The farther a chord is from the centre, the shorter it is (length = 2√(r² − d²), where d is its distance from the centre). It is longest when d = 0, i.e. when it passes through the centre, and that chord is the diameter, length 2r. So the answer is option 1. A radius is not a chord (one end is the centre), and a sector and a segment are regions of the circle, not line segments. Rule: the diameter is the longest chord of a circle.
+
+Q 57 | gem | Lines, Angles & Triangles
+The book "The Elements" is written by
+(1) Euclid
+(2) Ramachandra Kaprekar
+(3) Napier
+(4) John Venn
+= 1
+~ "The Elements" is the famous geometry text written by the Greek mathematician Euclid of Alexandria around 300 BC. It collects definitions, axioms (postulates) and theorems in 13 books, and is the basis of the school subject called Euclidean geometry. So the answer is option 1. The others are known for different things: D. R. Kaprekar (Indian, Kaprekar constant 6174), John Napier (logarithms) and John Venn (Venn diagrams). Rule to remember: Euclid, The Elements, father of geometry.
+
+Q 58 | gem | Lines, Angles & Triangles
+In an obtuse angled triangle, the number of obtuse angles is
+(1) 4
+(2) 3
+(3) 2
+(4) 1
+= 4
+~ An obtuse angle is greater than 90°. The three angles of a triangle add up to 180°. If a triangle had two obtuse angles, those two alone would already exceed 90° + 90° = 180°, leaving nothing (actually a negative amount) for the third angle, which is impossible. So a triangle can have at most one obtuse angle, and an obtuse angled triangle has exactly one, option 4. The other two angles are always acute. Options 1 to 3 are impossible for the same reason. Rule: angle sum of a triangle = 180°, so at most one angle can be 90° or more.
+
+Q 59 | gem | Lines, Angles & Triangles
+The point of intersection of altitudes of a triangle is called :
+(1) Incentre
+(2) Excentre
+(3) Orthocentre
+(4) Circumcentre
+= 3
+~ An altitude is the perpendicular from a vertex to the opposite side. The three altitudes of a triangle meet at one point called the orthocentre, option 3. Compare the other centres: the incentre is where the angle bisectors meet (centre of the inscribed circle); the circumcentre is where the perpendicular bisectors of the sides meet (centre of the circumscribed circle); an excentre is where one internal and two external angle bisectors meet. The centroid, where the medians meet, is not among the options. Rule: altitudes, orthocentre; medians, centroid; angle bisectors, incentre; perpendicular bisectors, circumcentre.
+
+Q 60 | gem | Lines, Angles & Triangles
+The angles of a triangle are in the ratio 2 : 3 : 4. The angles are :
+(1) 40°, 60°, 70°
+(2) 40°, 50°, 80°
+(3) 40°, 60°, 80°
+(4) 20°, 30°, 40°
+= 3
+~ Let the angles be 2k, 3k and 4k. Their sum is 180°, so 9k = 180° and k = 20°. The angles are 2 × 20° = 40°, 3 × 20° = 60° and 4 × 20° = 80°, option 3. Check: 40 + 60 + 80 = 180. Option 1 (40°, 60°, 70°) adds to 170°, option 2 adds to 170° and is not in the ratio 2 : 3 : 4, and option 4 (20°, 30°, 40°) is in the right ratio but adds to only 90°. Rule: for angles in ratio a : b : c, each angle = (its part ÷ (a + b + c)) × 180°.
+
+Q 61 | gem | Lines, Angles & Triangles
+In a triangle, the line segment from vertex to mid-point of opposite side is called:
+(1) Angle bi-sector
+(2) Perpendicular bi-sector
+(3) Median
+(4) Altitude
+= 3
+~ The segment joining a vertex of a triangle to the mid-point of the opposite side is a median, option 3. Every triangle has three medians, and they meet at the centroid, which divides each median in the ratio 2 : 1 from the vertex. Do not confuse it with an altitude (perpendicular from a vertex to the opposite side), an angle bisector (splits the vertex angle into two equal parts) or a perpendicular bisector (passes through the mid-point of a side at right angles, but need not go through the vertex). In an equilateral triangle all of these coincide. Rule: median = vertex to mid-point of opposite side.
+
+Q 62 | gem | Lines, Angles & Triangles
+In the given figure the value of x° is, if ∠AOC = 3x° + 1°, ∠COD = 2x° − 19° and ∠BOD = x°
+(1) 30°
+(2) 32°
+(3) 33°
+(4) 40°
+= 3
+! img/f17m-q62.png
+~ AOB is a straight line, so the three angles on one side of it, ∠AOC, ∠COD and ∠BOD, add up to 180° (angles on a straight line). So (3x + 1) + (2x − 19) + x = 180. Simplify: 6x − 18 = 180, so 6x = 198 and x = 33°, option 3. Check: ∠AOC = 100°, ∠COD = 47°, ∠BOD = 33°, total 180°. Option 1 (30°) comes from forgetting the +1 and −19 terms (6x = 180). Rule: angles at a point on one side of a straight line add up to 180°.
+
+Q 63 | gem | Lines, Angles & Triangles
+The areas of two similar triangles are 64 cm² and 49 cm² respectively. The ratio of their corresponding heights is
+(1) 8 : 7
+(2) 3 : 7
+(3) 7 : 8
+(4) 3 : 5
+= 1
+~ For similar triangles, the ratio of areas equals the square of the ratio of any corresponding lengths (sides, heights, medians, etc.). So (h1/h2)² = 64/49, which gives h1/h2 = √64/√49 = 8/7. The ratio of corresponding heights is 8 : 7, option 1. Option 3 (7 : 8) is the same pair reversed; the first triangle (64 cm²) is the larger one, so its height is larger. Rule: in similar figures, area ratio = (length ratio)², so length ratio = √(area ratio).
+
+Q 64 | gem | Lines, Angles & Triangles
+In the given figure ΔABC, DE || BC and AD/DB = 3/5. If AC = 5.6 then AE = ____
+(1) 7.2 cm
+(2) 2.1 cm
+(3) 4.6 cm
+(4) 8.2 cm
+= 2
+! img/f17m-q64.png
+~ Since DE || BC, by the Basic Proportionality Theorem (Thales) AD/DB = AE/EC = 3/5. So AC is split into 3 + 5 = 8 equal parts, and AE takes 3 of them: AE = (3/8) × AC = (3/8) × 5.6 = 2.1 cm, option 2. A common error is to use AE = (3/5) × 5.6 = 3.36, which treats AC as if it were EC; remember AC = AE + EC. (EC = 3.5 cm, and 2.1 + 3.5 = 5.6.) Rule: if DE || BC then AD/DB = AE/EC, and AE/AC = AD/AB.
+
+Q 65 | gem | Lines, Angles & Triangles
+In the given figure AB || CD and BC || ED and ∠CDE = 150°. Then ∠ABC is equal to
+(1) 20°
+(2) 30°
+(3) 40°
+(4) 150°
+= 2
+! img/f17m-q65.png
+~ Work in two steps. (1) BC || ED, with the lower line CD as transversal: ∠BCD and ∠CDE are co-interior (same-side interior) angles, so ∠BCD = 180° − 150° = 30°. (2) AB || CD, with BC as transversal: ∠ABC and ∠BCD are alternate interior angles, so ∠ABC = ∠BCD = 30°, option 2. Option 4 (150°) is the tempting wrong choice: it is ∠CDE itself, but ∠ABC is the acute angle between BA and BC, not the obtuse one. Rule: with parallel lines, alternate angles are equal and co-interior angles add up to 180°.
+
+Q 66 | tri | Heights & Distances
+A vertical stick 20 m long casts a shadow 10 m long on the ground. At the same time a tower casts a shadow 50 m long on the ground. The height of the tower is
+(1) 100 m
+(2) 200 m
+(3) 300 m
+(4) 400 m
+= 1
+~ At the same time of day the sun's rays make the same angle with the ground, so the stick and its shadow, and the tower and its shadow, form similar right triangles. Hence height/shadow is the same for both: 20/10 = h/50. So h = 50 × 20/10 = 50 × 2 = 100 m, option 1. Here the stick is twice as tall as its shadow, so the tower is twice its 50 m shadow. (The Telugu text calls it a flag pole; the working is the same.) Rule: same time means same sun elevation, so object height ÷ shadow length is constant.
+
+Q 67 | gem | Quadrilaterals & Circles
+Two concentric circles with radii 5 cm and 13 cm are drawn. Find the length of the chord of the larger circle which touches the smaller circle.
+(1) 24 cm
+(2) 18 cm
+(3) 8 cm
+(4) 20 cm
+= 1
+~ The chord of the larger circle touches the smaller circle, so it is a tangent to the smaller circle. The radius of the smaller circle to the point of contact (5 cm) is perpendicular to the chord, and a perpendicular from the centre bisects a chord. In the right triangle formed by the centre, the point of contact and one end of the chord, the hypotenuse is the larger radius 13 cm. Half chord = √(13² − 5²) = √(169 − 25) = √144 = 12 cm. Full chord = 2 × 12 = 24 cm, option 1. Rule: chord length = 2√(R² − d²), where d is its distance from the centre.
+
+Q 68 | gem | Quadrilaterals & Circles
+The common point of a tangent and a circle is called:
+(1) Intersection point
+(2) Point of contact
+(3) End point
+(4) Centre
+= 2
+~ A tangent is a line that meets a circle at exactly one point. That single common point is called the point of contact, option 2. The radius drawn to the point of contact is perpendicular to the tangent. An "intersection point" is the term for where a secant cuts a circle (a secant meets it at two points), so option 1 is not the standard name; the centre is not on the tangent at all, and a tangent line has no end point. Rule: tangent meets the circle at one point, the point of contact, and is perpendicular to the radius there.
+
+Q 69 | gem | Lines, Angles & Triangles
+From the given figure, the value of y° = ____
+(1) 51°
+(2) 73°
+(3) 49°
+(4) 65°
+= 1
+! img/f17m-q69.png
+~ The ray from A to the left is parallel to CB, and AB is a transversal, so y° (between the ray and AB) equals ∠ABC as alternate interior angles. So the three angles of triangle ABC are ∠B = y, ∠A = y + 3 and ∠C = y + 24. Angle sum: y + (y + 3) + (y + 24) = 180, so 3y + 27 = 180, 3y = 153 and y = 51°, option 1. Check: angles 51°, 54°, 75° add to 180°. Also, at A the exterior angle (between the ray and extended CA) equals ∠C = 75° by corresponding angles. Rule: a line through a vertex parallel to the opposite side turns the triangle's angles into alternate angles; angle sum = 180°.
+
+Q 70 | num | Numbers & Simplification
+What is the least odd composite number?
+(1) 7
+(2) 9
+(3) 5
+(4) 3
+= 2
+~ A composite number has a factor other than 1 and itself. Going through the odd numbers: 1 is neither prime nor composite; 3, 5 and 7 are prime; 9 = 3 × 3 is composite. So the least odd composite number is 9, option 2. Options 1, 3 and 4 (7, 5, 3) are all primes, so they are wrong. Note that the least composite number overall is 4, but it is even. Rule: smallest composite = 4, smallest odd composite = 9, smallest prime = 2, smallest odd prime = 3.
+
+Q 71 | num | Numbers & Simplification
+If the number 245p6q is exactly divisible by 3 and 5, then maximum value of p+q is
+(1) 13
+(2) 14
+(3) 15
+(4) 16
+= 1
+~ Divisible by 5 means the last digit q is 0 or 5. Divisible by 3 means the digit sum 2 + 4 + 5 + p + 6 + q = 17 + p + q is a multiple of 3. If q = 5: 22 + p must be a multiple of 3, so p = 2, 5 or 8; the largest gives p + q = 8 + 5 = 13. If q = 0: 17 + p must be a multiple of 3, so p = 1, 4 or 7, giving at most 7. So the maximum p + q is 13, option 1. (15 would need p = 10, not a digit.) Rule: divisibility by 15 = last digit 0 or 5 and digit sum divisible by 3.
+
+Q 72 | gem | Quadrilaterals & Circles
+If diagonals of a quadrilateral are equal and perpendicular to each other, then the quadrilateral is a
+(1) Rectangle
+(2) Square
+(3) Rhombus
+(4) Trapezium
+= 2
+~ Recall the diagonal properties of the standard quadrilaterals: a rectangle has equal diagonals that bisect each other, but they are not perpendicular in general; a rhombus has perpendicular bisecting diagonals, but they are not equal in general; a square has both, equal and perpendicular bisecting diagonals. So the intended answer is square, option 2. Strictly, the question should also say the diagonals bisect each other: a quadrilateral with equal, perpendicular diagonals that do not bisect each other (for example a kite-like shape) is not a square. In the exam sense, "equal and perpendicular diagonals" points to the square. Rule: square = rectangle (equal diagonals) + rhombus (perpendicular diagonals).
+
+Q 73 | gem | Quadrilaterals & Circles
+In a quadrilateral ABCD, ∠A + ∠B = 192° and ∠B + ∠C = 150°. If ∠D = 100°, find the sum of least and greatest angles of ABCD.
+(1) 178°
+(2) 360°
+(3) 192°
+(4) 210°
+= 1
+~ The angles of a quadrilateral add up to 360°. Since ∠D = 100°, ∠A + ∠B + ∠C = 260°. Using ∠B + ∠C = 150°, we get ∠A = 260° − 150° = 110°. Using ∠A + ∠B = 192°, we get ∠C = 260° − 192° = 68°. Then ∠B = 192° − 110° = 82°. So the angles are 110°, 82°, 68° and 100° (check: total 360°). The least is 68° and the greatest is 110°, and their sum is 178°, option 1. Option 2 (360°) is the sum of all four angles, and option 3 (192°) is just the given ∠A + ∠B. Rule: angle sum of a quadrilateral = 360°.
+
+Q 74 | gem | Lines, Angles & Triangles
+In ΔABC and ΔDEF, AB = DE, AC = EF and BC = DF. Then ΔABC ≅ ____
+(1) ΔDEF
+(2) ΔDFE
+(3) ΔFED
+(4) ΔEDF
+= 4
+~ The triangles are congruent by SSS, but the order of letters must match corresponding vertices. Find each vertex from the two sides that meet there. A is the common vertex of AB and AC, which match DE and EF; their common vertex is E, so A ↔ E. B is common to AB and BC, which match DE and DF; common vertex D, so B ↔ D. C is common to AC and BC, which match EF and DF; common vertex F, so C ↔ F. Hence ΔABC ≅ ΔEDF, option 4. Option 1 (ΔDEF) would need AB = DE, BC = EF, AC = DF, which is not what is given. Rule: in a congruence statement, letters in the same position must be corresponding vertices.
+
+Q 75 | num | Numbers & Simplification
+Half of 2¹⁰⁰ is
+(1) 2⁹⁹
+(2) 2⁵⁰
+(3) 2⁴⁹
+(4) 2⁵¹
+= 1
+~ Half of 2¹⁰⁰ means 2¹⁰⁰ ÷ 2 = 2¹⁰⁰ ÷ 2¹ = 2^(100 − 1) = 2⁹⁹, option 1. The tempting wrong answer is 2⁵⁰, which comes from halving the exponent; but halving the exponent gives the square root (√(2¹⁰⁰) = 2⁵⁰), not half of the number. Rule: aᵐ ÷ aⁿ = a^(m − n); dividing by 2 lowers the power of 2 by one, while taking a square root halves the exponent.
+
+Q 76 | num | Numbers & Simplification
+((−1)²⁰¹⁷ + 1²⁰¹⁸)/2019 = ____
+(1) 0
+(2) 1
+(3) −1
+(4) −2
+= 1
+~ (−1) raised to an odd power is −1, and 2017 is odd, so (−1)²⁰¹⁷ = −1. Any power of 1 is 1, so 1²⁰¹⁸ = 1. The numerator is −1 + 1 = 0, and 0 ÷ 2019 = 0. So the answer is 0, option 1. Options 2 and 3 come from mixing up the signs or forgetting to add the two terms. Rule: (−1)ⁿ = 1 if n is even and −1 if n is odd; 1ⁿ = 1; 0 ÷ (non-zero number) = 0.
+
+Q 77 | num | Numbers & Simplification
+How many numbers are there in between (352)² and (353)²?
+(1) 354
+(2) 704
+(3) 706
+(4) 705
+= 2
+~ Between n² and (n + 1)² there are (n + 1)² − n² − 1 = 2n numbers (natural numbers strictly in between). Here n = 352, so the count is 2 × 352 = 704, option 2. Check: 352² = 123904 and 353² = 124609; the numbers from 123905 to 124608 are 124608 − 123905 + 1 = 704. Option 4 (705) is the difference 353² − 352² = 2n + 1, which wrongly counts one of the end squares. Rule: there are 2n non-square numbers between n² and (n + 1)².
+
+Q 78 | num | Numbers & Simplification
+If x = (√3 + √2)/(√3 − √2), then x + 1/x = ____
+(1) 10
+(2) 15
+(3) 25
+(4) 45
+= 1
+~ Rationalise: multiply top and bottom by (√3 + √2). x = (√3 + √2)² / (3 − 2) = 3 + 2 + 2√6 = 5 + 2√6. Its reciprocal is 1/x = (√3 − √2)/(√3 + √2) = (√3 − √2)² / 1 = 5 − 2√6. So x + 1/x = (5 + 2√6) + (5 − 2√6) = 10, option 1; the √6 terms cancel. Quick method: x + 1/x = [(√3 + √2)² + (√3 − √2)²]/(3 − 2) = 2(3 + 2)/1 = 10. Rule: (a + b)² + (a − b)² = 2(a² + b²), and (√a + √b)(√a − √b) = a − b.
+
+Q 79 | num | Numbers & Simplification
+If the product of GCD and LCM of two numbers is 4165 and one of the numbers is 85. The other number is
+(1) 72
+(2) 60
+(3) 49
+(4) 50
+= 3
+~ For any two numbers, GCD × LCM = product of the two numbers. So 85 × (other number) = 4165, giving the other number = 4165 ÷ 85 = 49, option 3. Check: 85 = 5 × 17 and 49 = 7² have no common factor, so GCD = 1 and LCM = 4165, and 1 × 4165 = 4165. Rule: HCF × LCM = first number × second number (true for two numbers only).
+
+Q 80 | num | Numbers & Simplification
+What is the smallest number by which 3645 must be multiplied to get a perfect square?
+(1) 2
+(2) 3
+(3) 4
+(4) 5
+= 4
+~ Find the prime factorisation: 3645 = 5 × 729 = 5 × 3⁶. In a perfect square every prime must appear with an even power. Here 3⁶ is already a square (= 27²), but 5 appears only once. Multiplying by 5 gives 5² × 3⁶ = (5 × 27)² = 135² = 18225. So the smallest multiplier is 5, option 4. Multiplying by 3 would make 3⁷, which is odd again, so option 2 is wrong. Rule: to make a perfect square, multiply by each prime that has an odd exponent.
+
+Q 81 | num | Logarithms
+x^(log y − log z) × y^(log z − log x) × z^(log x − log y) =
+(1) 1
+(2) 0
+(3) log x
+(4) ∞
+= 1
+~ Let the whole expression be P and take log of it. log P = (log y − log z) log x + (log z − log x) log y + (log x − log y) log z. Expand: log x log y − log x log z + log y log z − log x log y + log x log z − log y log z = 0. Every term cancels with another. So log P = 0, which means P = 1, option 1. Option 2 (0) is wrong: 0 is log P, not P. Rule: if log P = 0 then P = 1; use log(a^b) = b log a to bring the exponents down.
+
+Q 82 | num | Logarithms
+½ log 625 − 2 log 20 + log 16 = ____
+(1) 1
+(2) 2
+(3) 3
+(4) 0
+= 4
+~ Use the power rule n log a = log(aⁿ) on each term. ½ log 625 = log 625^(1/2) = log 25. 2 log 20 = log 20² = log 400. So the expression is log 25 − log 400 + log 16 = log(25 × 16 / 400) = log(400/400) = log 1 = 0, option 4. This works for any base. A common slip is to compute ½ log 625 as log 312.5; the ½ is a power (square root), not a multiplier inside the log. Rule: n log a = log aⁿ, log a + log b = log ab, log a − log b = log(a/b), log 1 = 0.
+
+Q 83 | num | Numbers & Simplification
+The number in units place in (259)⁴⁸ is
+(1) 1
+(2) 3
+(3) 9
+(4) 7
+= 1
+~ The units digit of 259⁴⁸ depends only on the units digit 9, so look at powers of 9: 9¹ ends in 9, 9² = 81 ends in 1, 9³ ends in 9, 9⁴ ends in 1, and so on. The pattern repeats with cycle 2: odd powers end in 9, even powers end in 1. Since 48 is even, 259⁴⁸ ends in 1, option 1. Option 3 (9) would be the answer for an odd exponent. Rule: units digit of a number ending in 9 is 9 for odd powers and 1 for even powers (similarly 4: 4 odd, 6 even).
+
+Q 84 | num | Numbers & Simplification
+Number of positive divisors of 2160 is
+(1) 20
+(2) 30
+(3) 40
+(4) 50
+= 3
+~ Write the prime factorisation: 2160 = 2⁴ × 3³ × 5¹ (check: 16 × 27 × 5 = 2160). If N = p^a × q^b × r^c, the number of positive divisors is (a + 1)(b + 1)(c + 1), because each divisor chooses a power of 2 from 0 to 4, a power of 3 from 0 to 3, and a power of 5 from 0 to 1. So the count is (4 + 1)(3 + 1)(1 + 1) = 5 × 4 × 2 = 40, option 3. A common slip is to multiply the exponents themselves (4 × 3 × 1 = 12) or forget the +1. Rule: number of divisors = product of (each exponent + 1).
+
+Q 85 | num | Numbers & Simplification
+Which of the following triplets is a Pythagorean triplet?
+(1) (2, 3, 4)
+(2) (9, 10, 11)
+(3) (3, 4, 5)
+(4) (1, 2, 3)
+= 3
+~ A Pythagorean triplet (a, b, c) satisfies a² + b² = c². Test each option: (2, 3, 4): 4 + 9 = 13, not 16. (9, 10, 11): 81 + 100 = 181, not 121. (3, 4, 5): 9 + 16 = 25 = 5², yes. (1, 2, 3): 1 + 4 = 5, not 9. So the answer is (3, 4, 5), option 3. Rule: check the sum of squares of the two smaller numbers against the square of the largest; for any m > 1, (2m, m² − 1, m² + 1) is a triplet (m = 2 gives 4, 3, 5).
+
+Q 86 | num | Numbers & Simplification
+If √225 = 15, then the value of 25 × √0.000225 is equal to:
+(1) 0.375
+(2) 3.75
+(3) 37.5
+(4) 375
+= 1
+~ 0.000225 = 225/1000000 = 225/10⁶. So √0.000225 = √225 / √10⁶ = 15/1000 = 0.015. Then 25 × 0.015 = 0.375, option 1. Shortcut for decimal places: the number of decimal places in a square root is half of that in the number (0.000225 has 6 decimal places, so the root has 3: 0.015). Option 2 (3.75) comes from wrongly taking the root as 0.15. Rule: √(a/10^(2k)) = √a / 10^k; check by squaring: 0.015² = 0.000225.
+
+Q 87 | num | Logarithms
+If logₓ 256 = 8/5, then x =
+(1) 4
+(2) 16
+(3) 32
+(4) 64
+= 3
+~ Convert the log to exponential form: logₓ 256 = 8/5 means x^(8/5) = 256. Write 256 = 2⁸. Then x^(8/5) = 2⁸, so x = (2⁸)^(5/8) = 2⁵ = 32, option 3. Check: 32^(8/5) = (32^(1/5))⁸ = 2⁸ = 256. Option 2 (16) would give 16^(8/5) = 2^(32/5), not 256. Rule: log_b N = k means b^k = N; write both sides as powers of the same base and compare.
+
+Q 88 | ari | Time, Work & Distance
+Pipe A can fill an empty tank in 6 hours and pipe B can fill in 8 hours. If both the pipes are opened, after 2 hours pipe A is closed. How much time B will take to fill the remaining tank?
+(1) 3 1/3 hours
+(2) 2 1/3 hours
+(3) 3 1/2 hours
+(4) 2 1/2 hours
+= 1
+~ Per hour, A fills 1/6 and B fills 1/8 of the tank. Together they fill 1/6 + 1/8 = 4/24 + 3/24 = 7/24 per hour. In 2 hours: 2 × 7/24 = 7/12 of the tank. Remaining = 1 − 7/12 = 5/12. B alone fills 1/8 per hour, so time = (5/12) ÷ (1/8) = (5/12) × 8 = 40/12 = 10/3 = 3 1/3 hours, option 1. Note the question asks for the extra time B takes after A is closed, not the total time (which would be 5 1/3 hours). Rule: work done = rate × time; rates of pipes add when they work together.
+
+Q 89 | num | Numbers & Simplification
+If 2 = x + 1/(1 + 1/(3 + 1/4)), then the value of x is ____
+(1) 21/17
+(2) 18/17
+(3) 12/17
+(4) 13/17
+= 1
+~ Simplify the continued fraction from the bottom up. 3 + 1/4 = 13/4. Then 1/(13/4) = 4/13. Next 1 + 4/13 = 17/13. Then 1/(17/13) = 13/17. So the equation is 2 = x + 13/17, giving x = 2 − 13/17 = 34/17 − 13/17 = 21/17, option 1. Option 4 (13/17) is the value of the fraction part itself, not x. Rule: in a continued fraction always start from the innermost (lowest) part and work upwards, flipping each time.
+
+Q 90 | num | Numbers & Simplification
+(2017)²⁰¹⁷ − (2009)²⁰¹⁷ is divisible by
+(1) 8
+(2) 6
+(3) 17
+(4) 9
+= 1
+~ For any positive integer n, aⁿ − bⁿ is divisible by a − b. Here a − b = 2017 − 2009 = 8, so 2017²⁰¹⁷ − 2009²⁰¹⁷ is divisible by 8, option 1. Checking the others: mod 3, 2017 ≡ 1 and 2009 ≡ 2, so the difference ≡ 1 − 2²⁰¹⁷ ≡ 1 − 2 ≡ 2 (mod 3), not divisible by 3, hence not by 6 or 9. It is not divisible by 17 either (remainder 8). (a + b = 4026 divides aⁿ + bⁿ only for odd n, which is not this case.) Rule: a − b always divides aⁿ − bⁿ; a + b divides aⁿ − bⁿ when n is even.
+
+Q 91 | ari | Time, Work & Distance
+A car travels at the average speed of 50 km/hr. How much distance would it travel in 12 minutes?
+(1) 12 km
+(2) 24 km
+(3) 10 km
+(4) 25 km
+= 3
+~ Convert the time to hours: 12 minutes = 12/60 hour = 1/5 hour = 0.2 hour. Distance = speed × time = 50 × 1/5 = 10 km, option 3. Option 1 (12 km) just repeats the 12 minutes, and option 4 (25 km) is the distance in half an hour (30 minutes), not 12 minutes. Another way: 50 km in 60 minutes means 50/60 = 5/6 km per minute, so in 12 minutes 12 × 5/6 = 10 km. Rule: distance = speed × time, with time in the same unit as the speed (hours for km/hr).
+
+Q 92 | ari | Time, Work & Distance
+120 soldiers in a fort had enough food for 200 days. After 5 days, 30 soldiers were transferred to other fort. How long will the remaining food last?
+(1) 250 days
+(2) 260 days
+(3) 300 days
+(4) 400 days
+= 2
+~ After 5 days, the food left is enough for 120 soldiers for 200 − 5 = 195 days. That is 120 × 195 = 23400 soldier-days of food. Now 120 − 30 = 90 soldiers remain, so the food lasts 23400 ÷ 90 = 260 days, option 2. Do not forget to subtract the 5 days already used: 120 × 200 ÷ 90 = 266.7 days is wrong. Also, the answer is not 195 + 5 or 200 + 50; only the remaining 195 days of food is shared by fewer soldiers. Rule: for fixed food, men × days = constant (inverse proportion): M1 × D1 = M2 × D2, using the remaining days.
+
+Q 93 | ari | Ratio, Percentage & Profit
+8.4% of 'a' is 42 m. Then, the value of 'a' is
+(1) 500 cm
+(2) 5000 cm
+(3) 50,000 cm
+(4) 50 cm
+= 3
+~ 8.4% of a = 42 m means (8.4/100) × a = 42. So a = 42 × 100 / 8.4 = 4200/8.4 = 500 m. The options are in centimetres, and 1 m = 100 cm, so a = 500 × 100 = 50,000 cm, option 3. Option 1 (500 cm) is the trap: it is the right number but in the wrong unit (500 m, not 500 cm). Rule: if p% of a = b, then a = b × 100/p; always check the units of the options.
+
+Q 94 | ari | Ratio, Percentage & Profit
+By selling a towel for ₹126.90, a shopper loses 6%. For how much should he sell the towel to gain 4%?
+(1) ₹120.50
+(2) ₹140.40
+(3) ₹135.90
+(4) ₹300.00
+= 2
+~ A 6% loss means selling price = 94% of cost price. So CP = 126.90 × 100/94 = ₹135. For a 4% gain, SP = 104% of CP = 135 × 104/100 = ₹140.40, option 2. Shortcut: new SP = 126.90 × 104/94 = 140.40. Option 3 (₹135.90) is just the old price plus 9 rupees, and ₹135 is the cost price, not the required selling price. Rule: SP = CP × (100 − loss%)/100 or CP × (100 + gain%)/100; always go back to CP first.
+
+Q 95 | ari | Ratio, Percentage & Profit
+The population of a village is 20,000. If the annual death rate is 4% and the annual birth rate is 8%, then after 2 years population of the village will be
+(1) 21,632
+(2) 20,808
+(3) 21,016
+(4) 22,000
+= 1
+~ The net growth rate per year is birth rate − death rate = 8% − 4% = 4%. Population grows like compound interest: P = 20000 × (1 + 4/100)² = 20000 × 1.04 × 1.04 = 20000 × 1.0816 = 21,632, option 1. Option 2 (20,808) is 20000 × 1.02², i.e. wrongly using 2%; option 4 (22,000) is simple growth of 5% a year. Simple (non-compound) growth at 4% would give 21,600, which is not offered. Rule: population after n years = P(1 + r/100)ⁿ, with r = birth rate − death rate.
+
+Q 96 | men | Area & Perimeter
+If side of an equilateral triangle is 5√3 cm then its altitude is
+(1) 5.5 cm
+(2) 6.5 cm
+(3) 7.5 cm
+(4) 8.5 cm
+= 3
+~ The altitude of an equilateral triangle of side a is h = (√3/2) × a (from Pythagoras: h² = a² − (a/2)² = 3a²/4). With a = 5√3 cm, h = (√3/2) × 5√3 = (5 × 3)/2 = 15/2 = 7.5 cm, option 3. The √3 × √3 = 3 step is what makes the answer a neat decimal. Rule: in an equilateral triangle, altitude = (√3/2) a and area = (√3/4) a².
+
+Q 97 | men | Area & Perimeter
+Find the perimeter of a Rectangle, whose area is 6 cm² and diagonal is 2√5 cm
+(1) 8√2 cm
+(2) 7√2 cm
+(3) 8√5 cm
+(4) 7√5 cm
+= 1
+~ Let the sides be l and b. Area gives lb = 6. The diagonal gives l² + b² = (2√5)² = 20. Then (l + b)² = l² + b² + 2lb = 20 + 12 = 32, so l + b = √32 = 4√2. Perimeter = 2(l + b) = 2 × 4√2 = 8√2 cm, option 1. You do not need to find l and b separately. Do not forget to square 2√5 correctly: (2√5)² = 4 × 5 = 20, not 10. Rule: (l + b)² = l² + b² + 2lb, with l² + b² = diagonal² and lb = area.
+
+Q 98 | ari | Ratio, Percentage & Profit
+Find the mean proportional between a²b + 2ab² + b³ and 1/b.
+(1) a + b
+(2) a − b
+(3) (a+b)(a−b)
+(4) a²
+= 1
+~ The mean proportional of x and y is √(xy). Factor the first expression: a²b + 2ab² + b³ = b(a² + 2ab + b²) = b(a + b)². Multiply by 1/b: b(a + b)² × 1/b = (a + b)². So the mean proportional is √((a + b)²) = a + b, option 1. Option 3, (a + b)(a − b) = a² − b², comes from using the wrong identity. Rule: if x : m = m : y then m² = xy, so m = √(xy); a² + 2ab + b² = (a + b)².
+
+Q 99 | num | Numbers & Simplification
+(0.125 + 0.027)/(0.5 × 0.5 + 0.09 − 0.15) =
+(1) 1
+(2) 0.8
+(3) 0.08
+(4) 0.2
+= 2
+~ Spot the identity a³ + b³ = (a + b)(a² − ab + b²). Here 0.125 = 0.5³ and 0.027 = 0.3³, so a = 0.5, b = 0.3. The denominator 0.5 × 0.5 + 0.09 − 0.15 is a² + b² − ab, since 0.09 = 0.3² and 0.15 = 0.5 × 0.3. So the fraction = (a + b)(a² − ab + b²)/(a² − ab + b²) = a + b = 0.5 + 0.3 = 0.8, option 2. Direct check: 0.152 ÷ 0.19 = 0.8. Option 4 (0.2) is a − b, which would be the answer for a³ − b³ over a² + ab + b². Rule: (a³ + b³)/(a² − ab + b²) = a + b.
+
+Q 100 | num | Numbers & Simplification
+Pair of integers 1860 and 155 satisfies Euclid division lemma. 1860 = 155 × 12 + 0. Then HCF is
+(1) 1860
+(2) 155
+(3) 12
+(4) 0
+= 2
+~ Euclid's division lemma: a = bq + r with 0 ≤ r < b, and HCF(a, b) = HCF(b, r). The algorithm keeps dividing until the remainder is 0; the divisor at that step is the HCF. Here 1860 = 155 × 12 + 0, so the remainder is already 0 and the divisor 155 is the HCF, option 2. Indeed 155 divides 1860 exactly, so HCF(1860, 155) = 155. Option 3 (12) is the quotient and option 4 (0) is the remainder; neither is the HCF. Rule: in Euclid's algorithm, the last non-zero remainder (the divisor when the remainder becomes 0) is the HCF.

@@ -3305,6 +3305,33 @@ AMVI_TG_PAPERS = [
 ]
 NOKEY_LABEL.update({p['id']: p['alabel'] for p in AMVI_TG_PAPERS if p.get('alabel')})
 
+# TGPSC (TSPSC) Forest Range Officer (Anil, 19 Dec 2026: a student asked for TGPSC FRO previous papers). The only FRO recruitment so
+# far is Notification 46/2017 (67 posts; written test 11 & 12 Nov 2017, OMR): Paper I General English, Paper II Mathematics (SSC),
+# Paper III General Studies, Paper IV optional. TGPSC no longer hosts the papers or keys, so Paper II is typed from a scan of the
+# Series-C booklet found online, and the answers are Learn with Anil's, re-solved independently (online only, no PDF: Anil's rule).
+FRO_TG_SUBJECTS = [
+  ('men', 'Mensuration', 'mensuration', ['Area & Perimeter', 'Surface Area & Volume']),
+  ('alg', 'Algebra', 'algebra', ['Polynomials & Exponents', 'Quadratic Equations', 'Linear Equations & Graphs']),
+  ('gem', 'Geometry', 'geometry', ['Lines, Angles & Triangles', 'Quadrilaterals & Circles']),
+  ('tri', 'Trigonometry', 'trigonometry', ['Trigonometry', 'Heights & Distances']),
+  ('sta', 'Statistics', 'statistics', ['Statistics']),
+  ('num', 'Number System & Logarithms', 'number-system', ['Numbers & Simplification', 'Logarithms']),
+  ('ari', 'Arithmetic', 'arithmetic', ['Ratio, Percentage & Profit', 'Time, Work & Distance']),
+]
+FRO_TG_SUBJ_TE = {'men': 'క్షేత్రమితి', 'alg': 'బీజగణితం', 'gem': 'జ్యామితి', 'tri': 'త్రికోణమితి', 'sta': 'సాంఖ్యక శాస్త్రం',
+                  'num': 'సంఖ్యా వ్యవస్థ, సంవర్గమానాలు', 'ari': 'అంకగణితం'}
+FRO_TG_PAPERS = [
+  dict(id='f2017m', file='tgpsc-fro-2017-paper2-mathematics.txt', year=2017, stage='Written Examination Paper II', short='FRO 2017 Paper 2 (Mathematics)',
+       kwname='TGPSC FRO 2017 Paper 2 Mathematics',
+       title='TSPSC Forest Range Officer 2017: Paper II (Mathematics, SSC standard)', notif='Notification 46/2017 · OMR · Series C', held='11 November 2017',
+       key="answers worked out and checked by Learn with Anil (TSPSC's 2017 key is no longer published)", nokey=1,
+       alabel='Answer by Learn with Anil (no official key online)', fmt='mcq',
+       slug='tgpsc-fro-2017-paper-2-mathematics-question-paper-with-answers',
+       alt='Mathematics (SSC standard)', te_paper='పేపర్-2 గణితం (ఎస్ఎస్సీ స్థాయి)',
+       blurb="Paper II: Mathematics (SSC standard, qualifying), OMR, 100 questions, in English and Telugu, typed from the Series C booklet. TSPSC's key for this exam is no longer online, so every answer is worked out by Learn with Anil and checked a second time independently."),
+]
+NOKEY_LABEL.update({p['id']: p['alabel'] for p in FRO_TG_PAPERS if p.get('alabel')})
+
 # APPSC Executive Officer Grade-III, A.P. Endowments Subordinate Service (Anil, 28 Oct 2026: Notification 23/2026, 104 posts,
 # apply 16 Oct to 5 Nov 2026). Paper I General Studies & Mental Ability + Paper II Hindu Philosophy & Temple System, 150 Q each.
 EO_HP_SUBJECTS = [
@@ -5165,6 +5192,19 @@ def exam_confs():
                            f"with answers from TSPSC's preliminary key. {t:,} questions with explanations; practice quizzes and timed mock tests with the ₹149 All-in-One Pass."),
            eyebrow='TGPSC (TSPSC) · Assistant Motor Vehicles Inspector · Notification 31/2022',
            papers_note="Answers come from TSPSC's preliminary key on the master question papers of the computer-based test held on 28 June 2023 (Notification 31/2022). TSPSC released its final key on 7 February 2024 only on candidates' individual response sheets, so a few answers may differ from the final key; doubtful ones are marked in the explanations. Paper I is in English and Telugu as printed; Paper II (Automobile Engineering) is in English only."),
+      dict(id='tgpsc-fro', dir='tgpsc-fro', src='tgpsc-fro', key='tg-fro', name='TGPSC FRO (Forest Range Officer)',
+           short='TGPSC FRO', seo='TGPSC FRO', slugp='tgpsc-fro', papers=FRO_TG_PAPERS, subjects=FRO_TG_SUBJECTS, faq=FAQ_FRO_TG,
+           board='TGPSC', l2=L2_TE, pb='/tgpsc-fro/', keyname="Learn with Anil's own answer key (TSPSC's key is not online)", keyshort="Learn with Anil's own answer key", bits=True,
+           te_name='టీజీపీఎస్సీ ఫారెస్ట్ రేంజ్ ఆఫీసర్ (FRO)', te_paper='రాత పరీక్ష', subj_te=FRO_TG_SUBJ_TE,
+           title='TGPSC (TSPSC) FRO Previous Question Papers with Answers – Forest Range Officer 2017 Mathematics Paper | Learn with Anil',
+           h1='TGPSC FRO previous question papers <em>with answers.</em>',
+           l2line='టీజీపీఎస్సీ (టీఎస్‌పీఎస్సీ) ఫారెస్ట్ రేంజ్ ఆఫీసర్ (FRO) 2017 ప్రశ్నాపత్రం సమాధానాలు, వివరణలతో',
+           aka='Forest Range Officer (FRO) in the Telangana Forest Department, recruited by TGPSC, formerly TSPSC.',
+           aka_short='TGPSC (TSPSC) Forest Range Officer (Telangana Forest Department)',
+           desc=lambda t: (f"TGPSC (TSPSC) FRO (Forest Range Officer) previous question paper: the 2017 Paper II Mathematics (SSC standard) in English and Telugu, "
+                           f"with worked answers and explanations. {t:,} questions; practice quizzes and timed mock tests with the ₹149 All-in-One Pass."),
+           eyebrow='TGPSC (TSPSC) · Forest Range Officer · Notification 46/2017',
+           papers_note="TSPSC held the Forest Range Officer written test on 11 and 12 November 2017 (Notification 46/2017, 67 posts) in four papers: General English, Mathematics, General Studies and an optional subject. TGPSC no longer publishes these papers or their keys, so the Mathematics paper is typed from a scan of the Series C booklet, and every answer is worked out by Learn with Anil and re-checked independently. The other papers will be added as soon as a copy of the booklet is found."),
       dict(id='appsc-eo', dir='appsc-endowment-officer', src='appsc-eo', key='ap-eo', name='APPSC Executive Officer Grade-III (Endowments)',
            short='APPSC EO Grade-III', seo='APPSC EO Grade 3', slugp='appsc-eo-grade-3', papers=EO_PAPERS, subjects=EO_SUBJECTS, faq=FAQ_EO,
            board='APPSC', l2=L2_TE, pb='/appsc-endowment-officer/', keyname="APPSC's final key", keyshort="APPSC's final keys", bits=True,
@@ -7835,6 +7875,25 @@ def FAQ_HM(total, npapers):
        'TSPSC\'s final key gave the mark to every candidate for five questions of Paper 2 Civil (Q3, 37, 64, 95 and 128 in Series A), five of Paper 2 ECE (Q38, 47, 53, 123 and 134) and three of Paper 2 Computer Science & IT (Q72, 96 and 106); they are left out. For CSE Q2 the key accepts option 1 or 4, so both are shown as correct. The Mechanical and Electrical papers are not on the site yet.'),
     ]
 
+
+
+def FAQ_FRO_TG(total, npapers):
+    return [
+      ('Where can I get TGPSC FRO previous year question papers with answers?',
+       f'This page has {total:,} questions of the TSPSC (now TGPSC) Forest Range Officer written test of 11 November 2017 (Notification 46/2017): Paper II Mathematics (SSC standard), '
+       'in English and Telugu as printed in the Series C booklet. TGPSC no longer publishes this exam\'s papers or keys, so every answer is worked out by Learn with Anil and checked a second time, '
+       'and each question has a step-by-step explanation. You can practise it as a quiz or a timed mock test with one ₹149 All-in-One Pass for every exam.'),
+      ('What was the TGPSC FRO exam pattern in 2017?',
+       'Four objective papers on 11 and 12 November 2017: Paper I General English (qualifying), Paper II Mathematics (SSC standard, qualifying, English and Telugu), '
+       'Paper III General Studies (English and Telugu) and Paper IV an optional subject chosen from 21 (Forestry, Agriculture, Botany, Zoology, the engineering branches and others). '
+       'Check the next notification for the current pattern, posts and dates.'),
+      ('Are the questions available in Telugu?',
+       'Yes. The Mathematics paper was printed in English and Telugu, and every question is here in both; tap తెలుగు at the top of the page to practise in Telugu.'),
+      ('Will the General Studies and Forestry papers be added?',
+       'Yes, as soon as a copy of the 2017 booklets is found. If you have the TSPSC FRO 2017 General Studies, General English or Forestry question paper, please send it to Learn with Anil.'),
+      ('Do I need to register?',
+       'Only once, and it is free. Before your first quiz or test you enter your name, phone, email and district one time; after that one ₹149 All-in-One Pass opens the previous papers of every exam for 12 months. There is no password.'),
+    ]
 
 
 def FAQ_AMVI(state):
