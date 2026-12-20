@@ -12465,7 +12465,7 @@ MOCK_PACKS = {
                                              ('geo', 'Geography & Environment', ['geo', 'env']), ('sci', 'General Science', ['sci']),
                                              ('cur', 'Current Affairs', ['cur']), ('eng', 'English', ['eng']), ('rea', 'Reasoning', ['rea'])]) for i in range(1, 6)]
                                + [dict(id=f'bk-hmcs-{i}', name=f'Mock {i} · CS & IT', group=f'Mock {i}', track='cse-tests', series='Jaladhara CSE', extra=True,
-                                       qn=150, mins=150, live=(i <= 3),   # Mock 1 on 14 Dec 2026; Mocks 2-3 (GATE-level) on 18 Dec 2026 (Anil)
+                                       qn=150, mins=150, live=(i <= 5),   # Mock 1 on 14 Dec 2026; Mocks 2-3 (GATE-level) on 18 Dec 2026; Mocks 4-5 (GATE-level) on 20 Dec 2026 (Anil)
                                        parts=[('math', 'Discrete & Engineering Mathematics', ['dms', 'emt']), ('hw', 'Digital Logic & Computer Organisation', ['dld', 'coa']),
                                               ('prog', 'Programming, Data Structures & Algorithms', ['prg', 'dst', 'alg']), ('toc', 'Theory of Computation & Compilers', ['toc']),
                                               ('os', 'Operating Systems', ['ops']), ('db', 'Databases & Data Mining', ['dbm']), ('cn', 'Computer Networks', ['cnw']),
