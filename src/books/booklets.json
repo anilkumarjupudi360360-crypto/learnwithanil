@@ -2627,6 +2627,24 @@
    "pages": 26
   }
  },
+ "tgpsc-mpso-aso": {
+  "gnmk1a": {
+   "bytes": 1390857,
+   "file": "tgpsc-mpso-aso-gnmk1a-80d37c540f.bin",
+   "key": "bk-tgpsc-mpso-aso-gnmk1a",
+   "mock": "bk-gnmk-1a",
+   "name": "LearnWithAnil-Ganana-MPSO-ASO-Mock-1-Paper-I-GS-General-Abilities-Mock-Test.pdf",
+   "pages": 69
+  },
+  "gnmk1b": {
+   "bytes": 1298693,
+   "file": "tgpsc-mpso-aso-gnmk1b-2a5d8bac8e.bin",
+   "key": "bk-tgpsc-mpso-aso-gnmk1b",
+   "mock": "bk-gnmk-1b",
+   "name": "LearnWithAnil-Ganana-MPSO-ASO-Mock-1-Paper-II-Statistics-Mock-Test.pdf",
+   "pages": 64
+  }
+ },
  "tnpsc-group-4": {
   "t22": {
    "bytes": 937242,

@@ -504,18 +504,12 @@
    "n": "Divisional Accounts Officer"
   },
   {
-   "id": "tgpsc-aso",
+   "id": "tgpsc-mpso-aso",
    "cat": "tg",
    "b": "TGPSC",
-   "t": "ASO",
-   "n": "Assistant Statistical Officer"
-  },
-  {
-   "id": "tgpsc-mpso",
-   "cat": "tg",
-   "b": "TGPSC",
-   "t": "MPSO",
-   "n": "Mandal Planning & Statistical Officer"
+   "t": "MPSO / ASO",
+   "n": "Mandal Planning & Statistical Officer / Asst. Statistical Officer (mock tests)",
+   "live": "tgpsc-mpso-aso/"
   },
   {
    "id": "tgpsc-amvi",

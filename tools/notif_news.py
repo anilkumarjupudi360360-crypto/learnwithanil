@@ -673,8 +673,8 @@ def _aso_practice():
             '<p>All APPSC ASO papers, subject-wise practice and timed tests: <a href="/appsc-assistant-statistical-officer/">APPSC Assistant Statistical Officer previous papers</a>.</p>')
 
 
-NEW['tgpsc-mpso-aso-notification-2026.html'] = dict(
-    exam=None, ename='TGPSC MPSO / ASO', board='TGPSC', site='websitenew.tgpsc.gov.in', crumb='MPSO / ASO Notification 2026', faq_asof='11 November 2026',
+NEW['tgpsc-mpso-aso-notification-2026.html'] = dict(   # exam set 20 Dec 2026: Ganana MPSO-ASO mock series live at /tgpsc-mpso-aso/
+    exam='tgpsc-mpso-aso', ename='TGPSC MPSO / ASO', board='TGPSC', site='websitenew.tgpsc.gov.in', crumb='MPSO / ASO Notification 2026', faq_asof='11 November 2026',
     title='TGPSC MPSO / ASO Notification 2026 – 102 Posts, Apply by 27 November, Exam January 2027, Syllabus, Pattern & Previous Papers | Learn with Anil',
     desc='TGPSC Notification 07/G/ES/2026: 102 Mandal Planning and Statistical Officer / Assistant Statistical Officer posts in the Directorate of Economics & '
          'Statistics. Apply online 30 October to 27 November 2026; exam January 2027. Eligibility (degree with Statistics), age 18–44, fee, pay ₹36,750–1,06,990, '
@@ -752,11 +752,17 @@ NEW['tgpsc-mpso-aso-notification-2026.html'] = dict(
       ('Is there negative marking in MPSO / ASO?', 'The notification does not mention negative marking.'),
       ('Is there an interview?', 'No. Selection is on the 300 marks of the written exam (Paper I and Paper II).'),
       ('When was the last MPSO / ASO exam?', 'On 3 September 2018, under TSPSC Notification 12/2018 for 474 posts.'),
+      ('Are there TGPSC MPSO / ASO mock tests?', 'Yes. Learn with Anil\'s Ganana MPSO-ASO mock tests have Paper I (General Studies & General Abilities) and '
+                                               'Paper II (Statistics), 150 questions each in TGPSC\'s pattern, in English and Telugu with an explanation for every answer, '
+                                               'in the ₹149 All-in-One Pass: see /tgpsc-mpso-aso/.'),
       ('Where can I practise MPSO / ASO Statistics previous questions?', 'TSPSC has not published the 2018 question booklets online. The APPSC Assistant Statistical Officer '
                                                                          'Paper II papers have the same statistics topics (with economics, accountancy and computers), in English and Telugu with APPSC\'s final key: '
                                                                          'see the Paper II practice list on this page.'),
     ],
-    tail_html='<h2>Practise Paper I with TGPSC\'s General Studies papers</h2><p>Paper I (General Studies &amp; General Abilities) follows the same syllabus as '
+    tail_html='<h2>Ganana MPSO-ASO mock tests</h2><p>Full-length mock tests in this exam\'s pattern: Paper I General Studies &amp; General Abilities and '
+              'Paper II Statistics, 150 questions each, in English and Telugu with an explanation for every answer. '
+              '<a href="/tgpsc-mpso-aso/">Open the TGPSC MPSO / ASO mock tests</a>.</p>'
+              '<h2>Practise Paper I with TGPSC\'s General Studies papers</h2><p>Paper I (General Studies &amp; General Abilities) follows the same syllabus as '
               'the Paper I of other TGPSC posts. These papers have every question with the official key and a short explanation in English and Telugu:</p><ul>'
               '<li><a href="/tgpsc-amvi/papers/tgpsc-amvi-2023-paper-1-general-studies-question-paper-with-answers.html">TGPSC AMVI 2023 Paper I: General Studies &amp; '
               'General Abilities (150 questions)</a></li>'
