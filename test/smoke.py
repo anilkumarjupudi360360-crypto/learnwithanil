@@ -342,6 +342,7 @@ async def main():
             if sub == 'ts-police-si' and not await pg.locator('#home-static .etile-hd.eh7 ~ .etile-acts a[href="/ts-police-si-answer-key-2026-booklet-d.pdf"]').count(): errors.append('ts-police-si: no answer-key PDF tile')
             # Anil, 20 Dec 2026: the same tile for the TS Police Constable key (booklet B)
             if sub == 'ts-police-constable' and not await pg.locator('#home-static .etile-hd.eh7 ~ .etile-acts a[href="/ts-police-constable-answer-key-2026-booklet-b.pdf"]').count(): errors.append('ts-police-constable: no answer-key PDF tile')
+            if sub == 'upsc-epfo' and not await pg.locator('#home-static .etile-hd.eh7 ~ .etile-acts a[href="/upsc-epfo-apfc-answer-key-2026-series-b.pdf"]').count(): errors.append('upsc-epfo: no answer-key PDF tile')   # 20 Dec 2026
             if not await pg.locator('#home-static .etile-hd.eh4').count(): errors.append(f'{sub}: no My Mistakes card')
             if not await pg.locator('#home-static .etile-hd.eh5').count(): errors.append(f'{sub}: no Notification card')   # every exam has one (16 Nov 2026)
             if nt != want: errors.append(f'{sub}: {nt} main tiles on the exam home, expected {want}')

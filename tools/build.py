@@ -11,6 +11,7 @@ import tssi_key26   # Learn with Anil key for the TS SI prelims of 29 Nov 2026 (
 import tssi_checker26   # marks checker across institute keys for the same exam (29 Nov 2026)
 import tspc_key26   # Learn with Anil key for the TS Constable prelims of 20 Dec 2026 (booklet B)
 import tspc_checker26   # marks checker across institute keys for the TS Constable prelims (20 Dec 2026)
+import epfo_key26   # Learn with Anil provisional key for the UPSC EPFO APFC test of 20 Dec 2026 (Series B)
 import telegram_channels   # one Telegram channel per exam family (30 Nov 2026)
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -10878,6 +10879,30 @@ NOTIFS.update({
         ('Qualified, PC Civil and equivalent', '1,84,861 of 5,88,891 (31.4%)'),
         ('Average score', '41.16 out of 200'), ('Highest score', '141 out of 200')]),
     ]),
+  'upsc-epfo-apfc-answer-key-2026.html': dict(   # Anil, 20 Dec 2026: "ya pls" (provisional key), then "pls upload it"
+    exam='upsc-epfo', board='UPSC', site='upsc.gov.in', crumb='EPFO APFC Answer Key 2026',
+    title='UPSC EPFO APFC Answer Key 2026 (20 December) – Learn with Anil Provisional Key, Series B, All 120 Answers with Reasons, Free PDF | Learn with Anil',
+    desc='UPSC EPFO APFC 2026 answer key by Learn with Anil: all 120 answers of the 20 December Recruitment Test (Series B, ALTN-A-GTA) with a one-line reason for each, '
+         'a free PDF and a score calculator with the one-third negative mark (2.5 marks a question, 300 in all). UPSC usually publishes its own key only after the final result.',
+    h1='UPSC EPFO APFC answer key 2026: Learn with Anil key for Series B',
+    hero=epfo_key26.brand_hero,
+    lede='UPSC held the EPFO Recruitment Test for 80 Assistant Provident Fund Commissioner posts (Special Advt. 52/2026) on Sunday, 20 December 2026, from 11:30 am to 1:30 pm, on OMR sheets. '
+         'Below is the Learn with Anil provisional key for Test Booklet Series B: all 120 answers, each with a one-line reason, worked out on the exam day. '
+         'UPSC usually publishes its official key only after the final result, so use this key to estimate your score: 2.5 marks for a right answer and one-third of that cut for a wrong one.',
+    hi='UPSC EPFO APFC उत्तर कुंजी 2026 (परीक्षा 20 दिसंबर, सीरीज़ B): लर्न विद अनिल की अनंतिम कुंजी — सभी 120 उत्तर, हर उत्तर का छोटा कारण; मुफ़्त PDF; अपने अंक निकालें (सही उत्तर 2.5 अंक, ग़लत उत्तर पर एक-तिहाई कटौती)।',
+    pdf='https://upsc.gov.in/sites/default/files/AdvtNo-52-2026-Special-Engl-210826.pdf', pdfname='UPSC Special Advertisement No. 52/2026 (APFC, EPFO), August 2026',
+    more_src=[('https://prepp.in/news/e-774-upsc-apfc-2026-question-paper-and-answer-key-pdf-dec-20-2026', 'Prepp, 20 December 2026 (Series B question paper)')],
+    related=['upsc-epfo-apfc-2026-notification.html'],
+    sections=[
+      ('Learn with Anil answer key: Series B', 'html', epfo_key26.key_html()),
+      ('Calculate your score', 'html', epfo_key26.score_calc()),
+      ('After the test', 'table', [
+        ('Recruitment Test', 'Held on Sunday, 20 December 2026, 11:30 am to 1:30 pm (pen and paper, OMR)'),
+        ('Marking', '120 questions of 2.5 marks (300 in all); one-third of a question\'s marks is cut for a wrong answer; a blank loses nothing'),
+        ('Next stage', 'Candidates above UPSC\'s minimum are called for a 100-mark interview; the final merit weighs the test 75% and the interview 25%'),
+        ('UPSC\'s official key', 'Usually published only after the whole recruitment is over (the EPFO PA 2024 key came in September 2026)')]),
+      ('', 'note', 'UPSC sometimes drops a question or accepts two answers in its final key, so your final score can differ slightly from any key, ours included.'),
+    ]),
   'ts-police-constable-key-2026-marks-checker.html': dict(   # as the SI checker (Anil, 29 Nov 2026); constable exam of 20 Dec 2026
     exam='ts-police-constable', board='TGPRB', site='tgprb.in', crumb='Constable 2026 Marks Checker (All Keys)',
     title='TS Police Constable Answer Key 2026: Check Your Marks in Every Institute Key – Marks Calculator, Booklet A B C D | Learn with Anil',
@@ -12757,6 +12782,14 @@ def extra_tiles(conf):
                      '<span class="etile-price">Free · no pass needed</span><span class="etile-acts">'
                      '<a class="etile-btn" href="/ts-police-constable-answer-key-2026-booklet-b.pdf" download>⬇ Download PDF</a>'
                      '<a class="etile-btn alt" href="/ts-police-constable-key-2026-marks-checker.html">Check my marks →</a></span></div>')
+    if conf['id'] == 'upsc-epfo':
+        # Anil, 20 Dec 2026: our provisional key for the APFC test, as the police key tiles. Free PDF made by tools/epfo_key26_pdf.py.
+        cards.append('<div class="etile fx etile-cv"><a class="etile-cover" href="/upsc-epfo-apfc-answer-key-2026.html" aria-label="Open the UPSC EPFO APFC answer key 2026"></a>' + hd(7, '<path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M9 15l2 2 4-4"/>', 'Answer key 2026')
+                     + '<b>APFC 2026 answer key</b><span class="etile-p">Learn with Anil provisional key for the 20 December paper (Series B): all 120 answers with a reason for each, '
+                     'as a free PDF, and a score calculator with the one-third negative mark.</span>'
+                     '<span class="etile-price">Free · no pass needed</span><span class="etile-acts">'
+                     '<a class="etile-btn" href="/upsc-epfo-apfc-answer-key-2026-series-b.pdf" download>⬇ Download PDF</a>'
+                     '<a class="etile-btn alt" href="/upsc-epfo-apfc-answer-key-2026.html#scepfo">Work out my marks →</a></span></div>')
     if conf['id'] in telegram_channels.FAMILY:
         # Anil, 30 Nov 2026: bring SI and Constable students to our channel (a channel: followers never see each other's numbers).
         # WhatsApp channel when the family has one (Telegram Web would not log in that day), else Telegram.

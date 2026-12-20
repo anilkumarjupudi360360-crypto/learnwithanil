@@ -117,6 +117,12 @@ FAQS = {
     ('I wrote booklet A, B or C. Can I use it?', 'Yes. The questions are the same in every booklet, in a different order. Until your booklet\'s order is added, each question is shown by its first words, so you find it in your booklet and tap the option you marked.'),
     ('Is my score final?', 'No. The final score depends on TGPRB\'s final key, which may delete questions or accept two answers. These keys give a close estimate.'),
   ],
+  'upsc-epfo-apfc-answer-key-2026.html': [
+    ('Is the UPSC EPFO APFC 2026 answer key out?', 'The Learn with Anil provisional key for Series B is on this page: all 120 answers of the 20 December 2026 paper, each with a reason, and as a free PDF. UPSC\'s official key is not out; UPSC usually publishes it only after the final result.'),
+    ('How are marks counted in the UPSC EPFO APFC test?', 'Each of the 120 questions carries 2.5 marks (300 in all). One-third of that, about 0.83, is cut for each wrong answer; a question left blank loses nothing.'),
+    ('Which EPFO APFC 2026 questions are doubtful?', 'In the Learn with Anil key, Series B questions 12, 15, 20, 29, 56, 85, 96, 115 and 119 are marked as debatable; the note under each gives the other possible answer.'),
+    ('I wrote Series A, C or D. Can I use this key?', 'Yes. The questions are the same in every series, in a different order. Find each question by its first words and check the answer text, not only the option letter.'),
+  ],
   'ts-police-constable-key-2026-marks-checker.html': [
     ('How do I check my TS Constable 2026 marks?', 'Register once on this page, mark the options you gave in the 20 December paper (tap them or type them as digits), and tap Show my marks. You see your score in every answer key on the page, with the 0.2 negative mark.'),
     ('Which answer keys are compared?', 'The Learn with Anil key for booklet B, and the keys of other institutes as they publish them, each with a link to its source. The official TGPRB preliminary key will be added when it comes out.'),
@@ -368,7 +374,7 @@ NEW = {
     pdf='https://upsc.gov.in/sites/default/files/AdvtNo-52-2026-Special-Engl-210826.pdf', pdfname='UPSC Special Advertisement No. 52/2026 (APFC, EPFO), August 2026',
     more_src=[('https://www.freepressjournal.in/education/upsc-epfo-apfc-recruitment-2026-notification-out-for-80-posts-at-upscgovin-apply-from-august-22', 'Free Press Journal, APFC 2026 (80 posts)'),
               ('https://prepp.in/upsc-epfo-exam', 'Prepp, EPFO 2026 dates and the EO/AO status')],
-    related=['upsc-cse-2027-notification.html', 'upsc-capf-2027-notification.html'],
+    related=['upsc-epfo-apfc-answer-key-2026.html', 'upsc-cse-2027-notification.html', 'upsc-capf-2027-notification.html'],
     sections=[
       ('Important dates', 'table', [
         ('Advertisement', 'Special Advt. No. 52/2026, August 2026'), ('Online applications', '22 August to 14 September 2026 (extended from 11 September; closed)'),
