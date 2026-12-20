@@ -4734,7 +4734,7 @@ def FAQ_GNM(total, npapers):
        'TGPSC\'s notification says the exam will be held tentatively in January 2027, by OMR or computer-based test, with hall tickets about 7 days '
        'before. The exact date has not been announced yet (as of 20 December 2026).'),
       ('What are the Ganana MPSO-ASO mock tests built on?',
-       'Paper I is built on TSPSC\'s AMVI 2023 Paper I, the same General Studies and General Abilities paper TGPSC uses for its technical posts, with '
+       'Paper I is built on TSPSC\'s own General Studies papers (AMVI 2023 Paper I for Mock 1, HMWSSB Manager 2015 Paper I for Mock 2), with '
        'new questions on current affairs of 2026, Telangana history, movement, economy and schemes, polity, geography, science, reasoning and English. '
        'Paper II is built on APPSC\'s Assistant Statistical Officer Paper II of 2022 and 2025 and covers every unit of the MPSO / ASO Statistics syllabus.'),
       ('Are the mock tests in Telugu?',
@@ -12297,8 +12297,8 @@ MOCK_PACKS = {
                                  'Abilities (150 questions, 150 minutes) and Paper II Statistics (150 questions, 150 minutes), in English and Telugu, with an '
                                  'explanation for every answer. Every section can also be taken on its own as a sectional test.',
                          about=['New questions written by Learn with Anil for this series. TSPSC\'s 2018 MPSO / ASO booklets are not online, so Paper I is built on '
-                                'TSPSC\'s AMVI 2023 Paper I (the same General Studies & General Abilities paper) and Paper II on APPSC\'s Assistant Statistical '
-                                'Officer Paper II of 2022 and 2025; each explanation names the question it is built on.',
+                                'TSPSC\'s own General Studies papers (AMVI 2023 Paper I for Mock 1, HMWSSB Manager 2015 Paper I for Mock 2) and Paper II on APPSC\'s '
+                                'Assistant Statistical Officer Paper II of 2022 and 2025; each explanation names the question it is built on.',
                                 'Paper I: current affairs (2026), science, environment, geography, Indian history, Telangana history and movement, polity, economy, '
                                 'reasoning and English, in the subject mix of TSPSC\'s paper. Paper II: collection and presentation of data, central tendency, '
                                 'dispersion, probability and distributions, estimation and tests, correlation and regression, time series and index numbers, '
@@ -12307,12 +12307,12 @@ MOCK_PACKS = {
                                 'Your score, accuracy and topic-wise analysis come after each paper. No negative marking is mentioned in the notification.'],
                          mocks=[m for i in range(1, 11) for m in (
                              dict(id=f'bk-gnmk-{i}a', name=f'Mock {i} · Paper I (GS & General Abilities)', group=f'Mock {i}', qn=150, mins=150,
-                                  live=(i <= 1),   # Mock 1 on 20 Dec 2026
+                                  live=(i <= 2),   # Mock 1 and Mock 2 on 20 Dec 2026 (Mock 2: Paper I built on HMWSSB Manager 2015 Paper I)
                                   parts=[('cur', 'Current Affairs', ['cur']), ('sci', 'Science & Environment', ['sci', 'env']), ('geo', 'Geography', ['geo']),
                                          ('his', 'Indian History & Telangana', ['ih', 'tg']), ('pol', 'Polity & Economy', ['pol', 'eco']),
                                          ('rea', 'Reasoning & Data Interpretation', ['rea']), ('eng', 'English', ['eng'])]),
                              dict(id=f'bk-gnmk-{i}b', name=f'Mock {i} · Paper II (Statistics)', group=f'Mock {i}', qn=150, mins=150,
-                                  live=(i <= 1),
+                                  live=(i <= 2),
                                   parts=[('dat', 'Data, Averages & Dispersion', ['dat', 'mct', 'dsp']), ('prb', 'Probability & Distributions', ['prb', 'dst']),
                                          ('inf', 'Estimation & Tests', ['inf']), ('cor', 'Correlation, Time Series & Index Numbers', ['cor', 'tsi']),
                                          ('smp', 'Sampling', ['smp']), ('cmp', 'Basics of Computers', ['cmp'])]))]),

@@ -527,7 +527,7 @@ async def main():
                 if not any(f.startswith(_m + '-') and f.endswith('.bin') for f in os.listdir(os.path.join(SITE, _d, 'mk'))): errors.append(f'{_d}/mk: sealed {_m} missing')
         _t = open(os.path.join(SITE, 'tgpsc-mpso-aso', 'mock-test.html'), encoding='utf-8').read()   # Ganana MPSO-ASO (TGPSC MPSO / ASO), mock-only, live since 20 Dec 2026
         if 'Ganana MPSO-ASO' not in _t or '?buy=mock' in _t: errors.append('tgpsc-mpso-aso/mock-test.html: should show the Ganana MPSO-ASO series in the All-in-One Pass')
-        for _m in ('bk-gnmk-1a', 'bk-gnmk-1b'):
+        for _m in ('bk-gnmk-1a', 'bk-gnmk-1b', 'bk-gnmk-2a', 'bk-gnmk-2b'):
             if f'?mock={_m}' not in _t: errors.append(f'tgpsc-mpso-aso/mock-test.html: no link to {_m}')
             if not any(f.startswith(_m + '-') and f.endswith('.bin') for f in os.listdir(os.path.join(SITE, 'tgpsc-mpso-aso', 'mk'))): errors.append(f'tgpsc-mpso-aso/mk: sealed {_m} missing')
         for _d, _ids in (('ap-police-si', ('bk-apsimk-1a', 'bk-apsimk-1b')), ('ap-police-constable', ('bk-appcmk-1',))):   # Mission Khaki AP, live since 22 Nov 2026 (Mock 1 free)

@@ -90,7 +90,7 @@ MOCK_NOTE = {   # series not made of new questions only: what the booklet's note
     'appsc-group-2': 'History, Geography and Mental Ability are real questions from APPSC\'s other papers with the official answers; Indian Society and Current Affairs are new questions written by Learn with Anil',
     'appsc-amvi': 'New questions written by Learn with Anil, each built on a concept APPSC asked in its AMVI Paper II papers of 2019, 2023 and 2026 (the explanation names that previous question)',
     'ap-police-si': 'Built from real police exam questions (Telangana Police SI papers with TSLPRB\'s official keys, Learn with Anil\'s Mission Khaki questions and APPSC questions on Andhra history) plus new Andhra Pradesh questions, in SLPRB AP\'s pattern',
-    'tgpsc-mpso-aso': 'New questions written by Learn with Anil: Paper I built on TSPSC\'s AMVI 2023 Paper I (General Studies & General Abilities), Paper II on APPSC\'s Assistant Statistical Officer Paper II of 2022 and 2025 (the explanation names that previous question), in TGPSC\'s MPSO / ASO pattern',
+    'tgpsc-mpso-aso': 'New questions written by Learn with Anil: Paper I built on TSPSC\'s General Studies papers (AMVI 2023, HMWSSB Manager 2015), Paper II on APPSC\'s Assistant Statistical Officer Paper II of 2022 and 2025 (the explanation names that previous question), in TGPSC\'s MPSO / ASO pattern',
     'ap-police-constable': 'Built from real police exam questions (Telangana Police Constable papers with TSLPRB\'s official keys and Learn with Anil\'s Mission Khaki questions) plus new Andhra Pradesh questions, in SLPRB AP\'s pattern',
 }
 
