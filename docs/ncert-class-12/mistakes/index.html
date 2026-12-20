@@ -1451,7 +1451,8 @@ function planRow(pp){
 function renderMe(){
   const box = $("#me-card"), dc = $("#daily-card"); if(!box || !dc) return;
   const o = overall(), returning = o.att > 0 || S.history.length > 0 || !!QZ;
-  dc.hidden = returning; dc.innerHTML = returning ? "" : dailyRow(true) + (installRow() ? `<div class="card pad" style="margin-top:12px">${installRow().replace('class="me-row"','class="me-row" style="border:0;padding:0"')}</div>` : "");
+  const nodaily = !QS.some(q=>isMCQ(q) && !q.img && !q.lwo);   // mock-only exams (no previous papers): no "Today's 10" card, it would open an empty quiz (20 Dec 2026)
+  dc.hidden = returning || (nodaily && !installRow()); dc.innerHTML = returning ? "" : (nodaily ? "" : dailyRow(true)) + (installRow() ? `<div class="card pad" style="margin-top:12px">${installRow().replace('class="me-row"','class="me-row" style="border:0;padding:0"')}</div>` : "");
   // Anil, 18 Nov 2026 (screenshot of this card): "remove this thing" — the "Welcome back" card (progress ring, Continue, Weakest,
   // Today's 10, exam date, Install app, three shortcuts) is no longer shown on the exam home. Tests keep their own Resume and marks.
   box.hidden = true; box.innerHTML = ""; return;
@@ -1696,7 +1697,7 @@ function vMocks(){
 }
 function vSectionals(){
   const x = esc(DATA.examSeo||DATA.examShort||"");
-  return `<div class="wrap view">${head("Sectional tests", x+" sectional tests", DATA.mockonly ? "Practise one section of a mock at a time, with the real 20-minute limit." : "Practise one subject or one section at a time, with a timer.")}
+  return `<div class="wrap view">${head("Sectional tests", x+" sectional tests", DATA.mockonly ? ((PAYC && PAYC.mock && (PAYC.mock.mocks||[]).some(m => m.pmins)) ? "Practise one section of a mock at a time, with the real 20-minute limit." : "Practise one section of a mock at a time, with a timer.") : "Practise one subject or one section at a time, with a timer.")}
     <div class="sv">${svHTML(DATA.secHtml||"")}</div></div>`;
 }
 function linkAction(sp){   // a link to this exam with ?buy / ?pdf / ?mock / ?sec / ?practice / ?test: do it here (same as on page load)
