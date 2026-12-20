@@ -117,6 +117,12 @@ FAQS = {
     ('I wrote booklet A, B or C. Can I use it?', 'Yes. The questions are the same in every booklet, in a different order. Until your booklet\'s order is added, each question is shown by its first words, so you find it in your booklet and tap the option you marked.'),
     ('Is my score final?', 'No. The final score depends on TGPRB\'s final key, which may delete questions or accept two answers. These keys give a close estimate.'),
   ],
+  'ts-police-constable-key-2026-marks-checker.html': [
+    ('How do I check my TS Constable 2026 marks?', 'Register once on this page, mark the options you gave in the 20 December paper (tap them or type them as digits), and tap Show my marks. You see your score in every answer key on the page, with the 0.2 negative mark.'),
+    ('Which answer keys are compared?', 'The Learn with Anil key for booklet B, and the keys of other institutes as they publish them, each with a link to its source. The official TGPRB preliminary key will be added when it comes out.'),
+    ('I wrote booklet A, C or D. Can I use it?', 'Yes. The questions are the same in every booklet, in a different order. Until your booklet\'s order is added, each question is shown by its first words, so you find it in your booklet and tap the option you marked.'),
+    ('Is my score final?', 'No. The final score depends on TGPRB\'s final key, which may delete questions or accept two answers. These keys give a close estimate.'),
+  ],
   'ts-police-constable-exam-date-hall-ticket-2026.html': [
     ('Is the TS Constable hall ticket 2026 out?', 'Yes, from 8 am on 12 December 2026 to 12 midnight on 19 December 2026, in the candidate login on www.tgprb.in (TGPRB, 10 December 2026). Help: 040-41895151.'),
     ('Is the TS Police Constable exam postponed?', 'No. TGPRB confirmed the Preliminary Written Test on Sunday, 20 December 2026, from 10 am to 1 pm, at about 920 centres.'),
@@ -127,7 +133,10 @@ FAQS = {
     ('How many candidates are writing TS Constable 2026?', '3,89,246 candidates at about 920 centres across Telangana.'),
   ],
   'ts-police-constable-answer-key-2026.html': [
-    ('When will the TS Constable answer key 2026 come?', 'After the exam on 20 December 2026. In 2022 the preliminary key came two days after the exam, so expect it a few days after 20 December on www.tgprb.in.'),
+    ('Is the TS Constable answer key 2026 out?', 'The Learn with Anil key for booklet B is on this page: all 200 answers of the 20 December 2026 paper, each with a reason, and as a free PDF. TGPRB\'s official preliminary key is not out yet.'),
+    ('When will the official TS Constable key come?', 'TGPRB has not announced a date. For the SI exam of 29 November 2026 the preliminary key came on 9 December, ten days later; in 2022 the constable key came two days after the exam. It will be on www.tgprb.in.'),
+    ('Which TS Constable 2026 questions are doubtful?', 'In the Learn with Anil key, booklet B questions 19, 26, 33, 55, 79, 81, 87, 158, 170, 176, 193 and 198 are marked as debatable; TGPRB may accept another answer or delete some of them after objections.'),
+    ('I wrote booklet A, C or D. Can I use this key?', 'Yes. The questions are the same in every booklet, in a different order. Find each question by its first words in the list and check the answer text, not only the option number.'),
     ('Is there a cut-off in the TS Constable prelims?', 'No. Everyone who reaches the qualifying mark (60/50/40 out of 200) goes on to the physical tests.'),
     ('What was the highest score in the 2022 TS Constable prelims?', '141 out of 200; the average was 41.16 and 31.4% qualified.'),
   ],

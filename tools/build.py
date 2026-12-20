@@ -9,6 +9,8 @@ from datetime import date, timedelta
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import tssi_key26   # Learn with Anil key for the TS SI prelims of 29 Nov 2026 (booklet D)
 import tssi_checker26   # marks checker across institute keys for the same exam (29 Nov 2026)
+import tspc_key26   # Learn with Anil key for the TS Constable prelims of 20 Dec 2026 (booklet B)
+import tspc_checker26   # marks checker across institute keys for the TS Constable prelims (20 Dec 2026)
 import telegram_channels   # one Telegram channel per exam family (30 Nov 2026)
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -10845,25 +10847,29 @@ NOTIFS.update({
     ]),
   'ts-police-constable-answer-key-2026.html': dict(
     exam='ts-police-constable', board='TGPRB', site='tgprb.in', crumb='Constable Answer Key 2026',
-    title='TS Police Constable Answer Key 2026 (Prelims, 20 December) – Preliminary Key, Objections, Score Calculator, Qualifying Marks | Learn with Anil',
-    desc='TS Police Constable Prelims answer key 2026: when TGPRB releases the preliminary key and how to raise objections, a score calculator with the 0.2 negative mark, '
-         'the qualifying marks (60/50/40 out of 200), the 2022 results in numbers, and the previous constable papers with answers.',
-    h1='TS Police Constable answer key 2026',
-    lede='The TS Police Constable Preliminary Written Test is on Sunday, 20 December 2026, from 10 am to 1 pm, for 3,89,246 candidates at about 920 centres (TGPRB, 10 December 2026). In 2022 TSLPRB released the preliminary key two days after the exam and took '
-         'objections in the candidate login; the final key came with the results. Work out your score below with the 0.2 negative mark and see whether you clear the qualifying mark. '
-         'We will add the 2026 question paper with answers here once the paper is available.',
-    te='టీఎస్ పోలీస్ కానిస్టేబుల్ ప్రిలిమ్స్ ఆన్సర్ కీ 2026 (పరీక్ష 20 డిసెంబర్): ప్రాథమిక కీ, అభ్యంతరాలు, మీ స్కోర్ లెక్కించండి (తప్పు సమాధానానికి 0.2 మార్కు కోత), అర్హత మార్కులు.',
+    title='TS Police Constable Answer Key 2026 (20 December) – Learn with Anil Key, Booklet B, All 200 Answers with Reasons, Free PDF, Score Calculator | Learn with Anil',
+    desc='TS Police Constable Prelims answer key 2026 by Learn with Anil: all 200 answers of the 20 December paper (booklet B) with a one-line reason for each, a free PDF, '
+         'a marks checker for every institute key, a score calculator with the 0.2 negative mark and the qualifying marks (60/50/40 out of 200). TGPRB\'s preliminary key is not out yet.',
+    h1='TS Police Constable answer key 2026: Learn with Anil key for booklet B',
+    hero=tspc_key26.brand_hero,   # Anil, 20 Dec 2026: "today we have constable exam..pls prepare key" (branded like the SI key page)
+    lede='The TS Police Constable Preliminary Written Test was held on Sunday, 20 December 2026, from 10 am to 1 pm, for 3,89,246 candidates at about 920 centres (TGPRB, 10 December 2026). '
+         'Below is the Learn with Anil key for booklet B: all 200 answers, each with a one-line reason, worked out on the exam day. TGPRB has not released its preliminary key yet; '
+         'for the SI exam of 29 November 2026 it came ten days later, on 9 December. Check your answers, then work out your score with the 0.2 negative mark.',
+    te='టీఎస్ పోలీస్ కానిస్టేబుల్ ప్రిలిమ్స్ ఆన్సర్ కీ 2026 (పరీక్ష 20 డిసెంబర్, బుక్‌లెట్ B): లెర్న్ విత్ అనిల్ కీ — 200 ప్రశ్నలకు సమాధానాలు, ప్రతి దానికి చిన్న వివరణ; ఉచిత PDF; మీ స్కోర్ లెక్కించండి (తప్పు సమాధానానికి 0.2 మార్కు కోత), అర్హత మార్కులు.',
     pdf=TGPRB + 'PC%20(Civil%20et%20al)%202026%20Notification%20dated%2029-07-2026.pdf',
     pdfname='TGPRB Notification Rc.No.189/Rect./Rect-2/2026, dated 29 July 2026',
-    more_src=[TS_SRC_PC_NT, TS_SRC_PC_V6, TS_SRC_1709, ('https://tgprb.in/Pdfs/PressNoteDatedon2808022.pdf', 'TSLPRB press note of 28 August 2022'), TS_SRC_RES22],
-    related=['ts-police-constable-exam-date-hall-ticket-2026.html', 'ts-police-si-answer-key-2026.html'],
+    more_src=[('https://education.sakshi.com/police-exams/education-news/telangana-police-constable-prelims-question-paper-key-2026-204032', 'Sakshi Education, 20 December 2026 (booklet B question paper)'),
+              TS_SRC_PC_NT, TS_SRC_PC_V6, TS_SRC_1709, ('https://tgprb.in/Pdfs/PressNoteDatedon2808022.pdf', 'TSLPRB press note of 28 August 2022'), TS_SRC_RES22],
+    related=['ts-police-constable-key-2026-marks-checker.html', 'ts-police-constable-exam-date-hall-ticket-2026.html', 'ts-police-si-answer-key-2026.html'],
     sections=[
+      ('Learn with Anil answer key: booklet B', 'html', tspc_key26.key_html()),   # Anil, 20 Dec 2026: "pls prepare key" ... "pls publish it"
       ('Calculate your score', 'html', score_calc('scpc', 200, [('OC (including EWS): 30%', 60), ('BC: 25%', 50), ('SC, ST, Ex-Servicemen, Home Guards: 20%', 40)])),
-      ('When the key comes: what happened in 2022', 'table', [
-        ('Preliminary key', '30 August 2022, two days after the 28 August exam'),
-        ('Objections', 'About three days, question by question, in the candidate login'),
-        ('Final key and results', '21 October 2022, with the qualified list'),
-        ('2026', 'Exam on 20 December 2026. For the SI exam of 29 November 2026 the preliminary key came on 9 December (ten days later), so the constable key date is open; TGPRB will announce it')]),
+      ('When the official key comes', 'table', [
+        ('2026 exam', 'Held on Sunday, 20 December 2026, 10 am to 1 pm, at about 920 centres for 3,89,246 candidates'),
+        ('TGPRB preliminary key', 'Not released yet; it will be on www.tgprb.in, with objections in the candidate login'),
+        ('SI exam of 2026', 'Exam 29 November; preliminary key 9 December (ten days later); objections 10–12 December at ₹500 per question'),
+        ('2022 constable exam', 'Exam 28 August 2022; preliminary key 30 August (two days later); objections for about three days; final key and results 21 October 2022')]),
+      ('', 'note', 'TGPRB usually deletes a few questions (their marks are given to everyone) and accepts more than one answer for some, so your final score can differ slightly from any key, ours included.'),
       ('Qualifying marks', 'table+', (['Category', 'Minimum', 'Out of 200'], [
         ('OC (including EWS)', '30%', 60), ('BC', '25%', 50), ('SC, ST, Ex-Servicemen and Home Guards', '20%', 40)])),
       ('Is there a cut-off?', 'p', 'Not in the prelims. Everyone who reaches the qualifying mark of their category goes on to the physical tests; the competition is decided in the Final Written Examination.'),
@@ -10871,6 +10877,31 @@ NOTIFS.update({
         ('Attended (constable-level posts)', '6,03,955 of 6,61,198 (91.3%)'),
         ('Qualified, PC Civil and equivalent', '1,84,861 of 5,88,891 (31.4%)'),
         ('Average score', '41.16 out of 200'), ('Highest score', '141 out of 200')]),
+    ]),
+  'ts-police-constable-key-2026-marks-checker.html': dict(   # as the SI checker (Anil, 29 Nov 2026); constable exam of 20 Dec 2026
+    exam='ts-police-constable', board='TGPRB', site='tgprb.in', crumb='Constable 2026 Marks Checker (All Keys)',
+    title='TS Police Constable Answer Key 2026: Check Your Marks in Every Institute Key – Marks Calculator, Booklet A B C D | Learn with Anil',
+    desc='TS Police Constable prelims 2026 (20 December): mark your answers once and see your score with the 0.2 negative mark in every answer key: '
+         'Learn with Anil and other institutes\' keys side by side, the questions where the keys disagree, and whether you clear 60/50/40. Free, register once.',
+    h1='TS Police Constable 2026: check your marks in every answer key',
+    lede='Wrote the TS Police Constable Preliminary Written Test on 20 December 2026? Mark the answers you gave once, and see your score in every answer key on one screen: '
+         'the Learn with Anil key and the keys of other institutes as they are published, with 1 mark for a right answer and −0.2 for a wrong one. '
+         'You also see the questions where the keys disagree and whether you clear the qualifying mark of your category. It is free; you register once.',
+    te='టీఎస్ పోలీస్ కానిస్టేబుల్ 2026 (20 డిసెంబర్): మీ సమాధానాలు ఒకసారి గుర్తించండి — అన్ని ఇన్‌స్టిట్యూట్ కీల ప్రకారం మీ మార్కులు ఒకే చోట చూడండి (తప్పుకు 0.2 కోత). ఉచితం, ఒకసారి నమోదు చేసుకోండి.',
+    pdf=TGPRB + 'PC%20(Civil%20et%20al)%202026%20Notification%20dated%2029-07-2026.pdf',
+    pdfname='TGPRB Notification Rc.No.189/Rect./Rect-2/2026, dated 29 July 2026',
+    more_src=[TS_SRC_PC_NT],
+    related=['ts-police-constable-answer-key-2026.html', 'ts-police-constable-exam-date-hall-ticket-2026.html'],
+    sections=[
+      ('', 'html', tspc_checker26.checker_html()[0]),
+      ('Keys compared on this page', 'html', tspc_checker26.keys_table(tspc_checker26.data()[0])),
+      ('', 'note', 'Other institutes\' keys are copied exactly as each institute published them, with a link to the source. More keys are added through the evening and the next days; '
+                   'your answers stay saved on your phone, so open this page again to see your marks in the new keys.'),
+      ('How the marks are counted', 'list', [
+        'Right answer: 1 mark. Wrong answer: −0.2 marks. Blank: 0. That is the TGPRB rule for the Preliminary Written Test.',
+        'Where a key accepts two answers for a question, either one counts as right. Where a key gives no answer, that question is left out of that key\'s total.',
+        'Qualifying marks: 60 out of 200 for OC and EWS, 50 for BC, 40 for SC, ST, Ex-Servicemen and Home Guards. There is no cut-off in the prelims.',
+        'Booklets A, C and D have the same questions as booklet B in a different order. Until your booklet\'s order is on the site, you mark each answer against the question shown.']),
     ]),
 })
 
@@ -12718,6 +12749,14 @@ def extra_tiles(conf):
                      '<span class="etile-price">Free · no pass needed</span><span class="etile-acts">'
                      '<a class="etile-btn" href="/ts-police-si-answer-key-2026-booklet-d.pdf" download>⬇ Download PDF</a>'
                      '<a class="etile-btn alt" href="/ts-police-si-key-2026-marks-checker.html">Check my marks →</a></span></div>')   # the whole tile opens the key page (Anil, 29 Nov 2026)
+    if conf['id'] == 'ts-police-constable':
+        # Anil, 20 Dec 2026 (exam day): our key, published like the SI key tile above. Free PDF made by tools/tspc_key26_pdf.py.
+        cards.append('<div class="etile fx etile-cv"><a class="etile-cover" href="/ts-police-constable-answer-key-2026.html" aria-label="Open the TS Police Constable answer key 2026"></a>' + hd(7, '<path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M9 15l2 2 4-4"/>', 'Answer key 2026')
+                     + '<b>Constable Prelims 2026 answer key</b><span class="etile-p">Learn with Anil key for the 20 December paper (booklet B): all 200 answers with a reason for each, '
+                     'as a free PDF. Then check your marks in every institute\'s key.</span>'
+                     '<span class="etile-price">Free · no pass needed</span><span class="etile-acts">'
+                     '<a class="etile-btn" href="/ts-police-constable-answer-key-2026-booklet-b.pdf" download>⬇ Download PDF</a>'
+                     '<a class="etile-btn alt" href="/ts-police-constable-key-2026-marks-checker.html">Check my marks →</a></span></div>')
     if conf['id'] in telegram_channels.FAMILY:
         # Anil, 30 Nov 2026: bring SI and Constable students to our channel (a channel: followers never see each other's numbers).
         # WhatsApp channel when the family has one (Telegram Web would not log in that day), else Telegram.
