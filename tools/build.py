@@ -10850,24 +10850,28 @@ NOTIFS.update({
     exam='ts-police-constable', board='TGPRB', site='tgprb.in', crumb='Constable Answer Key 2026',
     title='TS Police Constable Answer Key 2026 (20 December) – Learn with Anil Key, Booklet B, All 200 Answers with Reasons, Free PDF, Score Calculator | Learn with Anil',
     desc='TS Police Constable Prelims answer key 2026 by Learn with Anil: all 200 answers of the 20 December paper (booklet B) with a one-line reason for each, a free PDF, '
-         'a marks checker for every institute key, a score calculator with the 0.2 negative mark and the qualifying marks (60/50/40 out of 200). TGPRB\'s preliminary key is not out yet.',
+         'a marks checker for every institute key, a score calculator with the 0.2 negative mark and the qualifying marks (60/50/40 out of 200). 91.51% attended; TGPRB\'s preliminary key is not out yet.',
     h1='TS Police Constable answer key 2026: Learn with Anil key for booklet B',
     hero=tspc_key26.brand_hero,   # Anil, 20 Dec 2026: "today we have constable exam..pls prepare key" (branded like the SI key page)
-    lede='The TS Police Constable Preliminary Written Test was held on Sunday, 20 December 2026, from 10 am to 1 pm, for 3,89,246 candidates at about 920 centres (TGPRB, 10 December 2026). '
-         'Below is the Learn with Anil key for booklet B: all 200 answers, each with a one-line reason, worked out on the exam day. TGPRB has not released its preliminary key yet; '
-         'for the SI exam of 29 November 2026 it came ten days later, on 9 December. Check your answers, then work out your score with the 0.2 negative mark.',
+    lede='The TS Police Constable Preliminary Written Test was held peacefully on Sunday, 20 December 2026, from 10 am to 1 pm: 3,56,201 of the 3,89,246 candidates wrote it (91.51%), '
+         'with the highest attendance in Vikarabad (94.77%) and the lowest in Rangareddy (88.34%), as reported by NTV Telugu and Disha Daily from the board\'s figures. '
+         'Below is the Learn with Anil key for booklet B: all 200 answers, each with a one-line reason, worked out on the exam day. TGPRB says its preliminary key will be on www.tgprb.in in a few days; '
+         'no date or objection window has been announced yet (in 2022 the key came two days after the exam; for the SI exam of 29 November 2026 it came ten days later). Check your answers, then work out your score with the 0.2 negative mark.',
     te='టీఎస్ పోలీస్ కానిస్టేబుల్ ప్రిలిమ్స్ ఆన్సర్ కీ 2026 (పరీక్ష 20 డిసెంబర్, బుక్‌లెట్ B): లెర్న్ విత్ అనిల్ కీ — 200 ప్రశ్నలకు సమాధానాలు, ప్రతి దానికి చిన్న వివరణ; ఉచిత PDF; మీ స్కోర్ లెక్కించండి (తప్పు సమాధానానికి 0.2 మార్కు కోత), అర్హత మార్కులు.',
     pdf=TGPRB + 'PC%20(Civil%20et%20al)%202026%20Notification%20dated%2029-07-2026.pdf',
     pdfname='TGPRB Notification Rc.No.189/Rect./Rect-2/2026, dated 29 July 2026',
     more_src=[('https://education.sakshi.com/police-exams/education-news/telangana-police-constable-prelims-question-paper-key-2026-204032', 'Sakshi Education, 20 December 2026 (booklet B question paper)'),
+              ('https://ntvtelugu.com/news/constable-prelims-exam-2026-attendance-details-1046937.html', 'NTV Telugu, 20 December 2026 (exam held; 91.51% attendance; key on tgprb.in in a few days)'),
+              ('https://www.dishadaily.com/telangana/constable-prelims-conclude-in-telangana-610010', 'Disha Daily, 20 December 2026 (exam concluded; 91.51% attendance)'),
               TS_SRC_PC_NT, TS_SRC_PC_V6, TS_SRC_1709, ('https://tgprb.in/Pdfs/PressNoteDatedon2808022.pdf', 'TSLPRB press note of 28 August 2022'), TS_SRC_RES22],
     related=['ts-police-constable-key-2026-marks-checker.html', 'ts-police-constable-exam-date-hall-ticket-2026.html', 'ts-police-si-answer-key-2026.html'],
     sections=[
       ('Learn with Anil answer key: booklet B', 'html', tspc_key26.key_html()),   # Anil, 20 Dec 2026: "pls prepare key" ... "pls publish it"
       ('Calculate your score', 'html', score_calc('scpc', 200, [('OC (including EWS): 30%', 60), ('BC: 25%', 50), ('SC, ST, Ex-Servicemen, Home Guards: 20%', 40)])),
       ('When the official key comes', 'table', [
-        ('2026 exam', 'Held on Sunday, 20 December 2026, 10 am to 1 pm, at about 920 centres for 3,89,246 candidates'),
-        ('TGPRB preliminary key', 'Not released yet; it will be on www.tgprb.in, with objections in the candidate login'),
+        ('2026 exam', 'Held peacefully on Sunday, 20 December 2026, 10 am to 1 pm, at about 920 centres'),
+        ('Attendance', '3,56,201 of 3,89,246 candidates (91.51%); highest Vikarabad 94.77%, lowest Rangareddy 88.34% (as reported on 20 December)'),
+        ('TGPRB preliminary key', 'Not released yet (20 December). The board says it will be on www.tgprb.in in a few days; no date or objection window announced. Objections will be in the candidate login'),
         ('SI exam of 2026', 'Exam 29 November; preliminary key 9 December (ten days later); objections 10–12 December at ₹500 per question'),
         ('2022 constable exam', 'Exam 28 August 2022; preliminary key 30 August (two days later); objections for about three days; final key and results 21 October 2022')]),
       ('', 'note', 'TGPRB usually deletes a few questions (their marks are given to everyone) and accepts more than one answer for some, so your final score can differ slightly from any key, ours included.'),
