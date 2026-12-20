@@ -4650,6 +4650,10 @@ RRB_OA_SUBJECTS = [   # IBPS RRB Office Assistant (Clerk) Prelims: Reasoning 40 
 BANK_SUBJ_HI = {'eng': 'अंग्रेज़ी भाषा', 'qa': 'संख्यात्मक अभियोग्यता', 'rea': 'तर्कशक्ति', 'pkit': 'व्यावसायिक ज्ञान: आईटी अधिकारी',
                 'pkag': 'व्यावसायिक ज्ञान: कृषि क्षेत्र अधिकारी', 'pkhr': 'व्यावसायिक ज्ञान: मानव संसाधन अधिकारी', 'pkmk': 'व्यावसायिक ज्ञान: विपणन अधिकारी'}
 MOCKONLY = {'sbi-po', 'ibps-so', 'ibps-rrb', 'haryana-cet-group-d', 'tgpsc-mpso-aso'}   # exams with a mock series and no previous papers on the site
+def mo_nopub(conf):   # why a mock-only exam has no previous papers (conf 'nopub'; default: the board does not publish them), 20 Dec 2026
+    return conf.get('nopub') or f"{conf['board']} does not publish its question papers, and the memory-based papers online are coaching institutes' write-ups"
+def mo_sec_limit(mk):   # sectional tests: the real section limit where the pack has one (bank exams: pmins), else a share of the full time
+    return 'with the real 20-minute limit' if any(m.get('pmins') for m in mk.get('mocks', [])) else 'with its share of the full time'
 
 
 # ---------- Haryana CET Group D (HSSC), mock tests only ----------
@@ -5273,6 +5277,7 @@ def exam_confs():
                            '150 questions each in TGPSC\'s Notification 07/G/ES/2026 pattern, new questions in English and Telugu with an explanation for every answer, '
                            'for the exam of January 2027, in the ₹149 All-in-One Pass.'),
            eyebrow='TGPSC · Mandal Planning & Statistical Officer / Assistant Statistical Officer · Notification 07/G/ES/2026',
+           nopub="TSPSC held this exam only once, in 2018, and its question booklets are not online (TGPSC publishes only the final keys)",
            foot=('Mock tests written by Learn with Anil for the TGPSC MPSO / ASO exam (TSPSC\'s 2018 question booklets are not online). Explanations are by '
                  'Jupudi Anil Kumar, Learn with Anil (Instagram: @learn_with_anil06). Not affiliated with TGPSC.'),
            papers_note='The 2018 TSPSC MPSO / ASO question booklets are not online (only the final keys), so this page has Learn with Anil\'s own mock tests, not previous papers.'),
@@ -6362,7 +6367,7 @@ def main():
             _mk = MOCK_PACKS[conf['id']]
             _live = list(dict.fromkeys(m.get('group', m['name']) for m in _mk['mocks'] if m['live']))
             _all = list(dict.fromkeys(m.get('group', m['name']) for m in _mk['mocks']))
-            HERO_P = (f'<p>{esc(_mk["title"])}: new questions by Learn with Anil in the real exam pattern, with an explanation for every answer, in English and Hindi. '
+            HERO_P = (f'<p>{esc(_mk["title"])}: new questions by Learn with Anil in the real exam pattern, with an explanation for every answer, in English and {esc(conf["l2"]["name"])}. '
                       f'{esc(conf["papers_note"])} Take a full mock or one section at a time, with one ₹149 All-in-One Pass for every exam on the site.</p>')
             FIG12 = (f'      <div class="figure"><div class="v">{len(_live)}/{len(_all)}</div><div class="k">Mock tests released</div></div>\n'
                      f'      <div class="figure"><div class="v">{len(_mk["mocks"][0]["parts"])}</div><div class="k">Sections, each also as a sectional test</div></div>\n')
@@ -11224,8 +11229,8 @@ def notif_page(loaded, rel):
         body.append(f'<p class="note"><b>Work out your marks:</b> <a href="/{marks_calc.REL}#{conf["id"]}">Marks calculator with negative marking: type your right and wrong answers</a></p>')
     if conf and conf.get('mockonly'):
         if not N.get('no_practice'):
-            body.append(f'<h2>Practise with mock tests</h2><p>{esc(board)} does not publish its question papers, so Learn with Anil writes its own full-length '
-                        f'{esc(conf["seo"])} mock tests in the real pattern, in English and Hindi, with the answer and a short explanation for every question. '
+            body.append(f'<h2>Practise with mock tests</h2><p>{esc(conf.get("nopub") or board + " does not publish its question papers")}, so Learn with Anil writes its own full-length '
+                        f'{esc(conf["seo"])} mock tests in the real pattern, in English and {esc(conf["l2"]["name"])}, with the answer and a short explanation for every question. '
                         f'Take a full mock with the real timer, or one section at a time; every question you get wrong is saved in My Mistakes.</p>'
                         f'<p><a href="{conf["pb"]}mock-test.html">{esc(conf["seo"])} mock tests</a> · <a href="{conf["pb"]}sectional-tests.html">Sectional tests</a> · '
                         f'<a href="{conf["pb"]}">{esc(conf["name"])} home</a></p>')
@@ -12815,10 +12820,10 @@ def tiles_html(conf, papers, questions, extra_links, mains=()):
         return t[:-4] + f'<span class="etile-btn">{btn}</span></a>' if t.endswith('</a>') else t
     if conf.get('mockonly'):   # SBI PO / IBPS SO: tile 1 says why there are no previous papers and what there is instead
         t1 = (f'<a class="etile" href="{pb}mocks/"><span class="etile-k">01 · Previous papers</span><b>No official papers to publish</b>'
-              f'<span class="etile-p">{esc(conf["board"])} does not publish its question papers, and the memory-based papers online are coaching institutes\' write-ups. '
+              f'<span class="etile-p">{esc(mo_nopub(conf))}. '
               f'So Learn with Anil wrote its own mocks in the real pattern instead.</span><span class="etile-price">→ Take the mock tests</span></a>')
         t3 = (f'<a class="etile" href="{pb}sectionals/"><span class="etile-k">03 · Sectional tests</span><b>Section-wise tests</b>'
-              f'<span class="etile-p">Each section of every {esc(mk["name"])} mock as its own test, with the real 20-minute limit.</span>'
+              f'<span class="etile-p">Each section of every {esc(mk["name"])} mock as its own test, {mo_sec_limit(mk)}.</span>'
               f'<span class="etile-price" data-paidtxt="✓ Unlocked · your All-in-One Pass is active">🔒 With the All-in-One Pass</span></a>')
     t1, t2, t3 = fx(t1), fx(t2), fx(t3)
     if conf.get('mockonly'): t1 = t1.replace('Open the PYQs →', 'See the mock tests →')
@@ -13136,10 +13141,10 @@ def sectional_page(conf, papers, questions):
         soon = list(dict.fromkeys(m.get('group', m['name']) for m in mk['mocks'] if not m['live']))
         secrows = sec_mock_rows(conf, mk)
         title = f'{seo} Sectional Tests – Section-wise Mock Tests with the Real Time Limit | Learn with Anil'
-        desc = f'{seo} sectional tests: each section of the {mk["name"]} mocks as its own timed test, in English and Hindi, with explanations. {INCL}.'
+        desc = f'{seo} sectional tests: each section of the {mk["name"]} mocks as its own timed test, in English and {conf["l2"]["name"]}, with explanations. {INCL}.'
         body = (f'<h2>{esc(mk["name"])} sectional mocks</h2>{secrows}'
                 + (urgent_note(f'the next {mk["name"]} sectional mocks for {seo}') if soon else '')
-                + f'<p>Every section of each mock opens as a separate test with the real 20-minute limit, in exam mode or practice mode. {INCL}.</p>'
+                + f'<p>Every section of each mock opens as a separate test {mo_sec_limit(mk)}, in exam mode or practice mode. {INCL}.</p>'
                 + buy_box(conf, 'pyq') + '<h2>Plans</h2>' + plans_html(conf))
         lede = esc(f'Practise {seo} one section at a time with the real time limit: the sections of every {mk["name"]} mock.')
         return rel, static_page(0 if conf['dir'] else 1, title, desc, can, f'{seo} sectional tests', lede, body,
