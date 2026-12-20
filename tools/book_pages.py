@@ -32,6 +32,8 @@ SLUGS = {
     'stfull-te': 'science-technology-appsc-group-1-group-2-mains-book-telugu',
     'eohp-en': 'hindu-philosophy-temple-system-appsc-eo-grade-3-book',
     'eohp-te': 'hindu-philosophy-temple-system-appsc-eo-grade-3-book-telugu',
+    'eogs-en': 'general-studies-short-notes-appsc-eo-grade-3-paper-1-book',   # 20 Dec 2026
+    'eoca-en': 'current-affairs-2026-appsc-eo-grade-3-book',   # 20 Dec 2026
     'kaeco-en': 'karnataka-economy-panchayat-raj-kea-fda-sda-book',
     'kahis-en': 'karnataka-history-culture-geography-kea-fda-sda-book',
     'cst-en': 'computer-skill-test-practical-opsc-aso-odisha-book',
