@@ -5273,6 +5273,8 @@ def exam_confs():
                            '150 questions each in TGPSC\'s Notification 07/G/ES/2026 pattern, new questions in English and Telugu with an explanation for every answer, '
                            'for the exam of January 2027, in the ₹149 All-in-One Pass.'),
            eyebrow='TGPSC · Mandal Planning & Statistical Officer / Assistant Statistical Officer · Notification 07/G/ES/2026',
+           foot=('Mock tests written by Learn with Anil for the TGPSC MPSO / ASO exam (TSPSC\'s 2018 question booklets are not online). Explanations are by '
+                 'Jupudi Anil Kumar, Learn with Anil (Instagram: @learn_with_anil06). Not affiliated with TGPSC.'),
            papers_note='The 2018 TSPSC MPSO / ASO question booklets are not online (only the final keys), so this page has Learn with Anil\'s own mock tests, not previous papers.'),
       dict(id='tgpsc-fro', dir='tgpsc-fro', src='tgpsc-fro', key='tg-fro', name='TGPSC FRO (Forest Range Officer)',
            short='TGPSC FRO', seo='TGPSC FRO', slugp='tgpsc-fro', papers=FRO_TG_PAPERS, subjects=FRO_TG_SUBJECTS, faq=FAQ_FRO_TG,
@@ -8739,6 +8741,9 @@ def static_page(rel_depth, title, desc, canonical, h1, lede, body_html, crumbs, 
         foot = foot_text
     elif conf and conf.get('foot'):
         foot = conf['foot']
+    elif conf and conf.get('mockonly'):   # mock-only exams: no official papers on the page (20 Dec 2026)
+        foot = (f'Mock tests written by Learn with Anil ({board} does not publish its question papers). Explanations are by '
+                f'Jupudi Anil Kumar, Learn with Anil (Instagram: @{INSTAGRAM}). Not affiliated with {board}.')
     elif board == 'APPSC':
         foot = (f'Questions and answers are taken from APPSC\'s official final keys. Explanations are by Jupudi Anil Kumar, '
                 f'Learn with Anil (Instagram: @{INSTAGRAM}). Not affiliated with APPSC.')
@@ -13586,7 +13591,7 @@ def mock_page(conf, papers, questions):
                     + f' and {mk["name"]} Prelims – {on} of {alln} full-length mocks, 200 questions each, English & {l2["name"]}, every answer explained. ₹{PAY["pyq_price"]} All-in-One Pass.')
     pack, rows, info = mock_parts(conf, papers)
     if conf.get('mockonly'):   # SBI PO / IBPS SO: the mock series only
-        title = f'{seo} Mock Test 2026 – {mk["title"]}, English & Hindi | Learn with Anil'
+        title = f'{seo} Mock Test 2026 – {mk["title"]}, English & {l2["name"]} | Learn with Anil'   # l2: Hindi for the banking/HSSC series, Telugu for Ganana MPSO-ASO (20 Dec 2026)
         desc = f'{mk["title"]} by Learn with Anil: {mk["summary"]} {INCL}.'
         body = (pack + '<h2>How the mock test works</h2><ul>'
                 f'<li>Questions appear in English and {esc(l2["name"])} (the English Language section in English only). Switch language with the buttons at the top.</li>'
