@@ -121,6 +121,7 @@ FAQS = {
     ('Is the UPSC EPFO APFC 2026 answer key out?', 'The Learn with Anil provisional key for Series B is on this page: all 120 answers of the 20 December 2026 paper, each with a reason, and as a free PDF. UPSC\'s official key is not out; UPSC usually publishes it only after the final result.'),
     ('How are marks counted in the UPSC EPFO APFC test?', 'Each of the 120 questions carries 2.5 marks (300 in all). One-third of that, about 0.83, is cut for each wrong answer; a question left blank loses nothing.'),
     ('Which EPFO APFC 2026 questions are doubtful?', 'In the Learn with Anil key, Series B questions 12, 15, 20, 29, 56, 85, 96, 115 and 119 are marked as debatable; the note under each gives the other possible answer.'),
+    ('What is the expected cut-off for UPSC EPFO APFC 2026?', 'Our estimate is about 180–195 out of 300 for UR, 175–190 for EWS and OBC, 155–170 for SC and 150–165 for ST. In 2023, with 159 posts, UPSC\'s cut-off was 178.33 for UR; 2026 has only 80 posts. This is our estimate, not UPSC\'s.'),
     ('I wrote Series A, C or D. Can I use this key?', 'Yes. The questions are the same in every series, in a different order. Find each question by its first words and check the answer text, not only the option letter.'),
   ],
   'ts-police-constable-key-2026-marks-checker.html': [
@@ -146,6 +147,7 @@ FAQS = {
     ('I wrote booklet A, C or D. Can I use this key?', 'Yes. The questions are the same in every booklet, in a different order. Find each question by its first words in the list and check the answer text, not only the option number.'),
     ('Is there a cut-off in the TS Constable prelims?', 'No. Everyone who reaches the qualifying mark (60/50/40 out of 200) goes on to the physical tests.'),
     ('What was the highest score in the 2022 TS Constable prelims?', '141 out of 200; the average was 41.16 and 31.4% qualified.'),
+    ('What is the expected cut-off for the TS Police Constable prelims 2026?', 'The prelims cut-off is the qualifying mark: 60 of 200 for OC and EWS, 50 for BC and 40 for SC, ST, Ex-Servicemen and Home Guards. There is no merit cut-off. By our key, 15 marks more than your minimum (75, 65 or 55) is safe even if all 12 debatable questions go against you.'),
   ],
 }
 

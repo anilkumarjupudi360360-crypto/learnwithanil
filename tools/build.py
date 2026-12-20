@@ -10868,6 +10868,12 @@ NOTIFS.update({
     sections=[
       ('Learn with Anil answer key: booklet B', 'html', tspc_key26.key_html()),   # Anil, 20 Dec 2026: "pls prepare key" ... "pls publish it"
       ('Calculate your score', 'html', score_calc('scpc', 200, [('OC (including EWS): 30%', 60), ('BC: 25%', 50), ('SC, ST, Ex-Servicemen, Home Guards: 20%', 40)])),
+      # Anil, 20 Dec 2026: "add expected cutoff of these exams"
+      ('Expected cut-off 2026', 'table+', (['Category', 'Cut-off in the prelims', 'Safe score by our key'], [
+        ('OC (including EWS)', '60 of 200 (30%)', '75 or more'), ('BC', '50 of 200 (25%)', '65 or more'),
+        ('SC, ST, Ex-Servicemen and Home Guards', '40 of 200 (20%)', '55 or more')])),
+      ('', 'note', 'The prelims has no merit cut-off: TGPRB sends everyone who reaches the qualifying mark of their category to the physical tests, and the competition is decided in the Final Written Examination. '
+                   'The "safe score" is our own margin, not TGPRB\'s: our key has 12 debatable questions, which can lower a score by at most 12 × 1.2 = 14.4 marks, so 15 marks above your minimum stays safe even if every one of them goes against you.'),
       ('When the official key comes', 'table', [
         ('2026 exam', 'Held peacefully on Sunday, 20 December 2026, 10 am to 1 pm, at about 920 centres'),
         ('Attendance', '3,56,201 of 3,89,246 candidates (91.51%); highest Vikarabad 94.77%, lowest Rangareddy 88.34% (as reported on 20 December)'),
@@ -10875,9 +10881,6 @@ NOTIFS.update({
         ('SI exam of 2026', 'Exam 29 November; preliminary key 9 December (ten days later); objections 10–12 December at ₹500 per question'),
         ('2022 constable exam', 'Exam 28 August 2022; preliminary key 30 August (two days later); objections for about three days; final key and results 21 October 2022')]),
       ('', 'note', 'TGPRB usually deletes a few questions (their marks are given to everyone) and accepts more than one answer for some, so your final score can differ slightly from any key, ours included.'),
-      ('Qualifying marks', 'table+', (['Category', 'Minimum', 'Out of 200'], [
-        ('OC (including EWS)', '30%', 60), ('BC', '25%', 50), ('SC, ST, Ex-Servicemen and Home Guards', '20%', 40)])),
-      ('Is there a cut-off?', 'p', 'Not in the prelims. Everyone who reaches the qualifying mark of their category goes on to the physical tests; the competition is decided in the Final Written Examination.'),
       ('The 2022 constable prelims in numbers', 'table', [
         ('Attended (constable-level posts)', '6,03,955 of 6,61,198 (91.3%)'),
         ('Qualified, PC Civil and equivalent', '1,84,861 of 5,88,891 (31.4%)'),
@@ -10895,11 +10898,20 @@ NOTIFS.update({
          'UPSC usually publishes its official key only after the final result, so use this key to estimate your score: 2.5 marks for a right answer and one-third of that cut for a wrong one.',
     hi='UPSC EPFO APFC उत्तर कुंजी 2026 (परीक्षा 20 दिसंबर, सीरीज़ B): लर्न विद अनिल की अनंतिम कुंजी — सभी 120 उत्तर, हर उत्तर का छोटा कारण; मुफ़्त PDF; अपने अंक निकालें (सही उत्तर 2.5 अंक, ग़लत उत्तर पर एक-तिहाई कटौती)।',
     pdf='https://upsc.gov.in/sites/default/files/AdvtNo-52-2026-Special-Engl-210826.pdf', pdfname='UPSC Special Advertisement No. 52/2026 (APFC, EPFO), August 2026',
-    more_src=[('https://prepp.in/news/e-774-upsc-apfc-2026-question-paper-and-answer-key-pdf-dec-20-2026', 'Prepp, 20 December 2026 (Series B question paper)')],
+    more_src=[('https://prepp.in/news/e-774-upsc-apfc-2026-question-paper-and-answer-key-pdf-dec-20-2026', 'Prepp, 20 December 2026 (Series B question paper)'),
+              ('https://upsc.gov.in/recruitment/recruitment-test/cutoff/archives', 'UPSC cut-off marks archive: Advt. 51/2023, 159 APFC posts, uploaded 27 August 2024'),
+              ('https://www.ixambee.com/exams/upsc-epfo-apfc-previous-year-cut-off', 'ixamBee: APFC 2023 cut-off marks by category, as published by UPSC')],
     related=['upsc-epfo-apfc-2026-notification.html'],
     sections=[
       ('Learn with Anil answer key: Series B', 'html', epfo_key26.key_html()),
       ('Calculate your score', 'html', epfo_key26.score_calc()),
+      # Anil, 20 Dec 2026: "add expected cutoff of these exams"
+      ('Expected cut-off 2026', 'table+', (['Category', '2023 cut-off (UPSC, 159 posts)', '2026 expected (our estimate, 80 posts)'], [
+        ('UR', '178.33', '180–195'), ('EWS', '176.68', '175–190'), ('OBC', '178.33', '175–190'), ('SC', '156.68', '155–170'), ('ST', '151.68', '150–165')])),
+      ('', 'note', 'Marks out of 300 in the Recruitment Test, needed to be called for the interview. The 2023 figures are UPSC\'s cut-off for Special Advt. 51/2023 (APFC, test of 2 July 2023). '
+                   'Our 2026 range starts from 2023 and goes a little higher because there are about half as many posts (80 against 159); it is our estimate, not UPSC\'s. '
+                   '180 marks is 72 questions\' worth of net marks (for example 80 right and 24 wrong). Our key has 9 debatable questions, worth at most 9 × 3.33 = 30 marks either way, so check them before you judge your score. '
+                   'In the interview you need at least 50 (UR, EWS), 45 (OBC) or 40 (SC, ST, PwBD) out of 100; the final merit weighs the test 75% and the interview 25%.'),
       ('After the test', 'table', [
         ('Recruitment Test', 'Held on Sunday, 20 December 2026, 11:30 am to 1:30 pm (pen and paper, OMR)'),
         ('Marking', '120 questions of 2.5 marks (300 in all); one-third of a question\'s marks is cut for a wrong answer; a blank loses nothing'),
