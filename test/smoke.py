@@ -1259,6 +1259,23 @@ async def main():
                     if t_.group(1) in _mpt: errors.append(f'{dp_[len(SITE):]}/{f_}: same title as {_mpt[t_.group(1)]}')
                     _mpt[t_.group(1)] = f_
         if _nmp < 100: errors.append(f'Mains part pages: only {_nmp} found (expected 102)')
+        # mock-test pages (/<exam>/mock-test.html and /ap-dsc/<post>-mock-test.html; 21 Dec 2026): title <= 65, description <= 155, titles unique and not the exam home's
+        _nmt, _mtt = 0, {}
+        for d_e in os.listdir(SITE):
+            if not os.path.isdir(os.path.join(SITE, d_e)): continue
+            for f_ in os.listdir(os.path.join(SITE, d_e)):
+                if not f_.endswith('mock-test.html'): continue
+                _nmt += 1
+                h_ = open(os.path.join(SITE, d_e, f_), encoding='utf-8').read()
+                t_ = re.search(r'<title>(.*?)</title>', h_, re.S); d_ = re.search(r'<meta name="description" content="(.*?)"', h_)
+                if not t_ or len(__import__('html').unescape(t_.group(1))) > 65: errors.append(f'{d_e}/{f_}: mock-test title missing or longer than 65 characters')
+                if not d_ or len(__import__('html').unescape(d_.group(1))) > 155: errors.append(f'{d_e}/{f_}: mock-test description missing or longer than 155 characters')
+                if t_:
+                    if t_.group(1) in _mtt: errors.append(f'{d_e}/{f_}: same title as {_mtt[t_.group(1)]}')
+                    _mtt[t_.group(1)] = f'{d_e}/{f_}'
+                    _hm = os.path.join(SITE, d_e, 'index.html')
+                    if os.path.exists(_hm) and f'<title>{t_.group(1)}</title>' in open(_hm, encoding='utf-8').read(): errors.append(f'{d_e}/{f_}: same title as the exam home')
+        if _nmt < 80: errors.append(f'mock-test pages: only {_nmt} found (expected 84)')
         _pim = [k for k in _pin if '/mains-' in k]   # descriptive Mains year pages (tools/g1mains.py mains_insight(), 14 Dec 2026)
         _pih = [k for k in _pin if k.endswith('/home')]   # exam homes (build.py exam_insight(), 14 Dec 2026)
         if _ins != len(_pin) - len(_pim) - len(_pih): errors.append(f'paper insights: {_ins} pages show them, {len(_pin) - len(_pim) - len(_pih)} paper entries in src/paper-insights.json')

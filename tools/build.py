@@ -13543,6 +13543,16 @@ def dsc_mock_tiles(conf, papers, app=False):
     return out + dsc_photo_credits()
 
 
+def short_mock_title(name, series, papers=True, limit=65):
+    """<title> of a mock-test page, at most 65 characters, exam first (seo-roadmap open check 2, 21 Dec 2026: 84 pages had 84-173 characters)."""
+    from mains_design import fit
+    sr = series.split(' – ')[0] if series else ''   # 'Mission Khaki – Constable' -> 'Mission Khaki'
+    if sr:
+        return fit(limit, *([f'{name} Mock Test 2026 – {sr} Test Series & PYQs'] if papers else []), f'{name} Mock Test 2026 – {sr} Test Series',
+                   f'{name} Mock Test 2026 – {sr}', f'{name} Mock Test 2026 with Answers', f'{name} Mock Test 2026')
+    return fit(limit, f'{name} Mock Test – Previous Papers with Timer', f'{name} Mock Test – Previous Papers', f'{name} Mock Test')
+
+
 def dsc_mock_post_page(conf, papers, post):
     """/ap-dsc/<slug>-mock-test.html: one AP DSC post's test series — its Akshara DSC mocks (full and sectional), its Mega DSC 2025 papers
     as timed mock tests and its subject-wise sectionals (Anil, 17 Nov 2026: "if they click on it...new page should come")."""
@@ -13553,10 +13563,13 @@ def dsc_mock_post_page(conf, papers, post):
     mname = mk.get('name', 'Akshara DSC')
     ms, live, ps = dsc_post_tests(post, papers)
     name, short = post['name'], post['short']
-    title = (f'AP DSC {short} Mock Test 2026 – {mname} Test Series' + (' & 2025 Papers as Mock Tests' if ps else '') + ' (English & Telugu) | Learn with Anil')
-    desc = (f'AP DSC 2026 {name} mock tests: ' + (f'{mname} full mocks and sectional tests in the 2026 pattern' if live else f'{mname} mock tests coming soon')
-            + (f', and the Mega DSC 2025 {short} paper{"s" if len(ps) > 1 else ""} as timed tests' if ps else '')
-            + f', in English and Telugu with explanations. One ₹{PAY["pyq_price"]} All-in-One Pass for every test.')
+    from mains_design import fit
+    title = short_mock_title(f'AP DSC {short}', mname, papers=bool(ps))
+    _d0 = f'AP DSC 2026 {name} mock tests: ' + (f'{mname} full mocks and sectional tests' if live else f'{mname} mock tests coming soon')
+    _d1 = f'AP DSC {short} mock tests 2026: ' + (f'{mname} full mocks and sectionals' if live else f'{mname} mocks coming soon')
+    _dp = f' + Mega DSC 2025 paper{"s" if len(ps) > 1 else ""} as timed tests' if ps else ''
+    _de = f'. ₹{PAY["pyq_price"]} All-in-One Pass.'
+    desc = fit(155, _d0 + _dp + ', English & Telugu, answers explained' + _de, _d1 + _dp + ', English & Telugu, answers explained' + _de, _d1 + _dp + ', English & Telugu' + _de, _d1 + _dp + _de)
     ph = dsc_photo(post['slug'])
     body = ('<div style="display:flex;flex-wrap:wrap;gap:12px 16px;align-items:center;margin:0 0 16px;padding:10px;border:1px solid #D6DFEC;border-radius:14px;background:#fff">'
             + (f'<img src="{ph}" alt="" width="240" height="90" style="width:240px;max-width:100%;height:auto;aspect-ratio:8/3;object-fit:cover;border-radius:10px">' if ph else '')
@@ -13663,38 +13676,34 @@ def mock_page(conf, papers, questions):
     l2 = conf['l2']
     mk = MOCK_PACKS.get(conf['id'])
     tseo = seo.replace('TS Police', 'TS (Telangana) Police') if conf['id'].startswith('ts-police') else seo
-    title = (f'{tseo} Mock Test 2026 – {mk["name"]} Test Series & Previous Papers with Timer | Learn with Anil' if mk else
-             f'{seo} Mock Test – Full Previous Papers with Timer, English & {l2["name"]} | Learn with Anil')
-    desc = ((f'{mk["title"]}: {mk["summary"]} {INCL}. ' if mk else f'{seo} mock tests online: ')
-            + f'Take the real {", ".join(paper_kw(conf, p).replace(seo + " ", "") for p in mcq)} question paper{"s" if len(mcq) > 1 else ""} as timed tests, '
-            f'in English and {l2["name"]}, with your score, official answers and an explanation for every question.')
-    if mk:   # Anil, 23 Nov 2026 ("update seo"): a short description that search results show in full, with how many mocks are live now
+    from mains_design import fit
+    title = short_mock_title(tseo, mk['name'] if mk else '', papers=bool(mcq) and conf['id'] != 'olm')   # OLM: practice sets, not its own previous papers
+    _pp = f'{len(mcq)} previous paper{"s" if len(mcq) != 1 else ""}' if conf['id'] != 'olm' else f'{len(mcq)} practice sets of real exam questions'
+    _pp += ' as timed tests' if len(mcq) != 1 else ' as a timed test'
+    _pass = f'. ₹{PAY["pyq_price"]} All-in-One Pass.'
+    if mk:   # Anil, 23 Nov 2026 ("update seo"): a short description that search results show in full, with how many mocks are live now (at most 155 characters since 21 Dec 2026)
         on, alln = live_count(mk)
         qn = (mk['mocks'][0].get('qn') if 'mocks' in mk else mk.get('qn')) or ''
-        desc = (f'{tseo} mock test 2026: {mk["name"]} – {on} of {alln} full-length mocks live now'
-                + (f' ({qn} questions each' if qn else ' (') + ', ' + mk.get('langs', f'English & {l2["name"]}').replace('&amp;', '&') + ', every answer explained)'
-                + (f' + {len(mcq)} real previous paper{"s" if len(mcq) > 1 else ""} as timed tests' if mcq else '')
-                + f'. ₹{PAY["pyq_price"]} All-in-One Pass.')
+        _lg = mk.get('langs', f'English & {l2["name"]}').replace('&amp;', '&')
+        _sn = mk['name'].split(' – ')[0]
         if mk.get('dual'):   # Jaladhara CSE (Paper 2) inside the HMWSSB pack (14 Dec 2026)
-            d = mk['dual']
-            _sr = next(m['series'] for m in mk['mocks'] if m.get('series'))
-            _on = [m for m in mk['mocks'] if m.get('series') == _sr and m['live']]
-            title = f'{tseo} Mock Test 2026 – {d["seo_title"]}, Previous Papers with Timer | Learn with Anil'
-            desc = (f'{tseo} mock test 2026: {_sr} for {d["seo_what"]}'
-                    + (f' ({", ".join(m.get("group") or m["name"] for m in _on)} live now)' if _on else ' (coming soon)')
-                    + f' and {mk["name"]} for {d["seo_other"]} – {on} of {alln} full-length mocks, 150 questions each, every answer explained. '
-                    f'₹{PAY["pyq_price"]} All-in-One Pass.')
+            _sn, qn, title = 'Paper 1 GS and Paper 2 CSE', '150', fit(65, f'{tseo} Mock Test 2026 – Paper 1 GS & Paper 2 CSE', title)
         elif series_text(mk):   # Mission Khaki Mains inside the SI pack (2 Dec 2026)
-            _sr = next(m['series'] for m in mk['mocks'] if m.get('series'))
-            _on = [m for m in mk['mocks'] if m.get('series') == _sr and m['live']]
-            title = f'{tseo} Mock Test 2026 – {mk["name"]} Prelims & Mains Test Series, Previous Papers with Timer | Learn with Anil'
-            desc = (f'{tseo} mock test 2026: {_sr} for the SI Final Written Exam'
-                    + (f' ({", ".join(re.sub(r"^Mains ", "", m["name"]).split(" (")[0] for m in _on)} live now)' if _on else ' (coming soon)')
-                    + f' and {mk["name"]} Prelims – {on} of {alln} full-length mocks, 200 questions each, English & {l2["name"]}, every answer explained. ₹{PAY["pyq_price"]} All-in-One Pass.')
+            _sn, qn, title = f'{mk["name"]} Prelims & Mains', '200', fit(65, f'{tseo} Mock Test 2026 – Prelims & Mains Tests', title)
+        _q = f'{qn} questions each, ' if qn else ''
+        _p = f' + {_pp}' if mcq else ''
+        desc = fit(155, *[f'{nm} mock test 2026: {_sn} – {on} of {alln} full-length mocks live{x}{_p}{_pass}' for nm in dict.fromkeys((tseo, seo))
+                          for x in (f' ({_q}{_lg}, every answer explained)', f' ({_q}{_lg}, answers explained)', f' ({_q}{_lg})', f' ({_lg})', '')])
+    else:
+        desc = fit(155, f'{seo} mock tests online: take {_pp}, in English and {l2["name"]}, and see your score with an answer and explanation for every question.',
+                   f'{seo} mock tests online: {_pp}, in English and {l2["name"]}, with your score, answers and explanations.',
+                   f'{seo} mock tests: {_pp}, with your score, answers and explanations.')
     pack, rows, info = mock_parts(conf, papers)
     if conf.get('mockonly'):   # SBI PO / IBPS SO: the mock series only
-        title = f'{seo} Mock Test 2026 – {mk["title"]}, English & {l2["name"]} | Learn with Anil'   # l2: Hindi for the banking/HSSC series, Telugu for Ganana MPSO-ASO (20 Dec 2026)
-        desc = f'{mk["title"]} by Learn with Anil: {mk["summary"]} {INCL}.'
+        # not the exam home's title ('… Mock Test 2026 – …', tools/short_titles.py); l2: Hindi for the banking/HSSC series, Telugu for Ganana MPSO-ASO (20 Dec 2026)
+        title = fit(65, f'{seo} Mock Test Series 2026 – Full-length Mocks with Answers', f'{seo} Mock Test Series 2026 – Full-length Mocks', f'{seo} Mock Test Series 2026')
+        desc = fit(155, f'{seo} mock test series 2026: {on} of {alln} full-length mocks live, in English and {l2["name"]}, with a score and an explanation for every answer{_pass}',
+                   f'{seo} mock test series 2026: {on} of {alln} full-length mocks live, in English and {l2["name"]}, every answer explained{_pass}')
         body = (pack + '<h2>How the mock test works</h2><ul>'
                 f'<li>Questions appear in English and {esc(l2["name"])} (the English Language section in English only). Switch language with the buttons at the top.</li>'
                 '<li><b>Start</b> is the exam-style test: answer, mark for review, and see your score with every answer and explanation when you submit.</li>'
@@ -13792,7 +13801,7 @@ def paper_insight(conf, p, qs, subj, subs):
     if others and rep:   # a paper whose topics no other paper on the site asked (e.g. the only ECE paper of an exam) gets no such line
         nq = sum(r[2] for r in rep)
         lines.append((f'All {len(rows)} of its topics' if len(rep) == len(rows) else f'{len(rep)} of its {len(rows)} topics')
-                     + f' ({nq} of the {n} questions) were also asked in the other {len(others)} {names} papers on this site, so those papers, solved topic by topic, are the best practice for it.')
+                     + (f' (all {n} questions)' if nq == n else f' ({nq} of the {n} questions)') + f' were also asked in the other {len(others)} {names} papers on this site, so those papers, solved topic by topic, are the best practice for it.')
     printed = int(e['printed']) if e.get('printed') else 0
     if printed > n:
         miss = sorted(set(range(1, printed + 1)) - {q['n'] for q in qs})
@@ -13801,9 +13810,12 @@ def paper_insight(conf, p, qs, subj, subs):
         lines.append(msg + (f': {esc(e["missing"])}' if e.get('missing') else '.'))
     paras = ''.join(f'<p>{x}</p>' for x in lines) + ''.join(f'<p>{esc(x)}</p>' for x in e.get('notes', []))
     rep.sort(key=lambda r: (-r[2], -len(r[3])))
+    shorts = [p2['short'] for c2, p2, _ in others if c2['id'] == conf['id']] + [p['short']]
     def plink(c2, p2):
         href = f'{p2["slug"]}.html' if c2['id'] == conf['id'] else f'{c2["pb"]}papers/{p2["slug"]}.html'
         nm = p2['short'] if c2['id'] == conf['id'] else paper_kw(c2, p2)
+        if c2['id'] == conf['id'] and shorts.count(nm) > 1:   # three shifts, one short name (AP DSC SA Social Studies 2025): add '(16 June Shift 1)'
+            m = re.search(r'\([^()]*\)\s*$', paper_kw(c2, p2)); nm += ' ' + m.group(0).strip() if m else ''
         return f'<a href="{href}">{esc(nm)}</a>'
     lis = ''
     for sid, t, c, hits in rep[:int(e.get('rows', 8))]:   # a list, not a table: most visitors read on phones (14 Dec 2026)
@@ -13848,7 +13860,9 @@ def exam_insight(conf):
             k = (c2['id'], q['p'])
             tq.setdefault(k, Counter())[(q['s'], q.get('t'))] += 1
             sq.setdefault(k, Counter())[q['s']] += 1
-    def name(c2, p2): return re.sub(r'\s*\([^()]*\)\s*$', '', paper_kw(c2, p2)).strip()   # 'TS Police Constable Prelims 2022'
+    def bare(c2, p2): return re.sub(r'\s*\([^()]*\)\s*$', '', paper_kw(c2, p2)).strip()   # 'TS Police Constable Prelims 2022'
+    nb = Counter((c2['id'], bare(c2, p2)) for c2, ps2, _ in fam for p2 in ps2)
+    def name(c2, p2): return bare(c2, p2) if nb[(c2['id'], bare(c2, p2))] < 2 else paper_kw(c2, p2)   # shift papers keep '(27 March Shift 1)' (RRB NTPC, 21 Dec 2026)
     def sdir(c2): return '/' + (c2['dir'] + '/' if c2['dir'] else '')   # where the static paper and subject pages live (APPSC Group 2: the site root)
     def link(c2, p2): return f'<a href="{sdir(c2)}papers/{p2["slug"]}.html">{esc(name(c2, p2))}</a>'
     def tlink(sid, t):
@@ -13881,7 +13895,13 @@ def exam_insight(conf):
         every = [k for k in T0 if all(k in r for r in rest)]
         new = sorted([(k, c) for k, c in T0.items() if not any(k in r for r in rest)], key=lambda x: -x[1])
         n0, n1 = esc(name(c0, p0)), esc(name(c1, p1))
-        txt = (f'<b>{esc(sk)}</b> ({len(mem)} papers: ' + ', '.join(link(c2, p2) for c2, p2 in mem) + '). '
+        # shift papers: '27 March Shift 1' in the list (with the year when the papers are of several years), not the same name six times
+        shifts, yrs = [re.search(r'\(([^()]*) Shift (\d+)\)\s*$', paper_kw(c2, p2)) for c2, p2 in mem], {p2['year'] for _, p2 in mem}
+        links = [link(c2, p2) for c2, p2 in mem]
+        if all(shifts):
+            links = [f'<a href="{sdir(c2)}papers/{p2["slug"]}.html">{esc(m.group(1))}{" " + str(p2["year"]) if len(yrs) > 1 else ""} Shift {m.group(2)}</a>'
+                     for m, (c2, p2) in zip(shifts, mem)]
+        txt = (f'<b>{esc(sk)}</b> ({len(mem)} papers: ' + ', '.join(links) + '). '
                + (f'All {len(T0)} topics of {n0} were asked in every one of these papers. ' if len(every) == len(T0)
                   else f'{len(every)} of the {len(T0)} topics of {n0} were asked in every one of these papers. '))
         tnames = Counter(t for s_ in conf['subjects'] for t in s_[3])
