@@ -1011,6 +1011,7 @@ async def main():
             if e_ in ('appsc-group-2', 'karnataka-fda-sda', 'rrb-ntpc', 'ts-police-constable', 'ssc-cgl') and 'id="top-topics"' not in top_: errors.append(f'{_pd}/papers/: no list of the most asked topics')
             if e_ == 'ctet' and (n_ != 20 or any(top_.count(x_) < 5 for x_ in ('21 January 2024', '7 July 2024', '14 December 2024', '7 February 2026'))): errors.append(f'{_pd}/papers/: the 20 papers of four CTET sessions are not all in the table')   # 21 Dec 2026
             if e_ == 'kpsc-kas' and (n_ != 8 or '20 August 2017' not in top_ or '19 April 2015' not in top_): errors.append(f'{_pd}/papers/: the 8 KAS prelims papers of 2026, 2024, 2017 and 2015 are not all in the table')   # 21 Dec 2026
+            if e_ == 'kpsc-kas' and 'the 2015 papers: answers by Learn with Anil' not in top_: errors.append(f'{_pd}/papers/: the top does not say that the 2015 answers are not KPSC\'s')
             if e_ == 'rrb-ntpc' and (n_ != 20 or '28 December 2020' not in top_): errors.append(f'{_pd}/papers/: the 20 RRB NTPC shifts are not all in the table')
             if e_ == 'ugc-net' and (n_ != 26 or '8 July 2018' not in top_): errors.append(f'{_pd}/papers/: the 26 UGC NET papers are not all in the table')
             if e_ == 'ssc-gd' and (n_ != 45 or top_.count('20 February 2024') < 3): errors.append(f'{_pd}/papers/: the 45 SSC GD shifts, with the three of 20 February 2024, are not all in the table')

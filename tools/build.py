@@ -1567,7 +1567,8 @@ def _kas_old(pid, year, paper, code, series, held, key, recruit):   # the prelim
     return dict(id=pid, file=f'kas-prelims-{year}-paper-{paper}.txt', year=year, stage=f'Prelims {year} · Paper-{pp}', short=f'{year} · P-{pp}',
                 title=f'KPSC KAS Prelims {year} Paper-{pp}: {t}', notif=f'{recruit} · Paper-{pp}' + (f', subject code {code}' if code else '') + f' · booklet series {series}', held=held, key=key, fmt='mcq',
                 slug=f'kpsc-kas-prelims-{year}-paper-{paper}-question-paper-with-answers', kwname=f'KPSC KAS Prelims {year} Paper {paper}', kn_paper=f'ಪತ್ರಿಕೆ-{paper} ({year})',
-                blurb=f'Paper-{pp} General Studies: 100 questions, 200 marks (2 each), 2 hours, in Kannada and English. A quarter of the marks is deducted for a wrong answer.', mins=120)
+                blurb=f'Paper-{pp} General Studies: 100 questions, 200 marks (2 each), 2 hours, in Kannada and English. A quarter of the marks is deducted for a wrong answer.', mins=120,
+                **({} if code else dict(nokey=1, alabel="Answer by Learn with Anil (KPSC's key not found)")))   # 2015: no key found, so the pages say whose answers these are
 def _kas(pid, year, paper, code, series, held, key, recruit):
     pp = 'I' if paper == 1 else 'II'
     if year < 2024: return _kas_old(pid, year, paper, code, series, held, key, recruit)
@@ -3158,7 +3159,7 @@ TS_PC_PAPERS = [
        alabel="Answer (TSLPRB's preliminary key)",
        blurb='Preliminary Written Test of the 2015–16 recruitment (SCT PCs Civil/AR/SAR CPL/TSSP, constables in SPF and firemen): English, Arithmetic, Reasoning and General Studies, 200 questions, 200 marks, 3 hours. Answers are from TSLPRB\'s preliminary key; the final key may differ for a few questions.'),
 ]
-NOKEY_LABEL = {p['id']: p['alabel'] for p in EPFO_PAPERS + TS_PC_PAPERS if p.get('alabel')}   # answer label on papers without an official final key
+NOKEY_LABEL = {p['id']: p['alabel'] for p in EPFO_PAPERS + TS_PC_PAPERS + KAS_PAPERS if p.get('alabel')}   # answer label on papers without an official final key
 # ---------- TGPSC (formerly TSPSC): Group-I Services (Preliminary Test) and Group-II Services ----------
 # Anil, 8 Nov 2026: "add tg group-1prelims(multiple time cancelled papers also) and mains....Tg group-2 Pyqs also" (Mains: questions
 # only for now). Answers from the commission's final keys on the master booklets: Group-I Prelims of 9 June 2024 (Notification 02/2024),
@@ -5884,7 +5885,7 @@ def exam_confs():
                         "are shown here. Questions KEA deleted (grace marks) are left out; where KEA accepted two options, both are marked correct.")),
       dict(id='kpsc-kas', dir='kpsc-kas', src='kpsc-kas', key='ka-kas', name='KPSC KAS (Gazetted Probationers)', short='KPSC KAS', seo='KPSC KAS',
            slugp='kpsc-kas', papers=KAS_PAPERS, subjects=KAS_SUBJECTS, faq=FAQ_KAS, board='KPSC', l2=L2_KN, pb='/kpsc-kas/',
-           keyname="KPSC's final key answers", keyshort="KPSC's final and revised key answers", bits=True,
+           keyname="KPSC's final key answers", keyshort="KPSC's final and revised key answers (the 2015 papers: answers by Learn with Anil, as KPSC's key could not be obtained)", bits=True,
            kn_name='ಕೆಎಎಸ್', subj_te=KAS_SUBJ_KN,
            title="KPSC KAS Previous Year Question Papers with Answers – Gazetted Probationers Prelims 2026 & 2024 Paper 1, Paper 2, Kannada & English | Learn with Anil",
            h1='KPSC KAS previous year question papers <em>with answers.</em>',
@@ -5969,7 +5970,7 @@ def exam_confs():
                         "as printed. Questions for which UPSSSC gave full marks to everyone are left out.")),
       dict(id='ugc-net', dir='ugc-net', src='ugc-net', key='ugc-net', name='UGC NET', short='UGC NET',
            seo='UGC NET Paper 1 & Political Science', slugp='ugc-net', papers=UGN_PAPERS, subjects=UGN_SUBJECTS, faq=FAQ_UGN, board='NTA', l2=L2_HI,
-           pb='/ugc-net/', keyname="NTA's final answer key", keyshort="NTA's final answer key",
+           pb='/ugc-net/', keyname="NTA's final answer key", keyshort="the final answer keys of NTA and CBSE",
            hi_name='यूजीसी नेट (पेपर-1 एवं राजनीति विज्ञान)', hi_paper='प्रश्न पत्र', subj_te=UGN_SUBJ_HI,
            title="UGC NET Previous Year Question Papers with Answers – Paper 1 & Political Science (2022–2026), Hindi & English | Learn with Anil",
            h1='UGC NET Paper 1 &amp; Political Science previous papers <em>with answers.</em>',
