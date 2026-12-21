@@ -2853,6 +2853,10 @@ DSB_BLURB_J = ('DSSSB one-tier objective test: 200 questions, 200 marks, 2 hours
                'Arithmetic, English and Hindi (20 each) and 100 Electrical Engineering questions.')
 DSB_BLURB_P = ('DSSSB one-tier objective test: 200 questions, 200 marks, 2 hours, ¼ mark cut for each wrong answer — Mental Ability, General Awareness, '
                'Arithmetic, English and Hindi (20 each), Computer (40) and Delhi (60).')
+DSB_BLURB_A = ('DSSSB online test of 200 questions for 200 marks in 2 hours: Reasoning, General Awareness, Arithmetic, English and Hindi, 40 questions each, '
+               'the same five parts of 40 as the DSSSB MTS 2026 exam.')
+DSB_BLURB_L = ('DSSSB one-tier objective test: 200 questions, 200 marks, 2 hours, ¼ mark cut for each wrong answer — Mental Ability, General Awareness, '
+               'Arithmetic, English and Hindi (20 each), Physics and Chemistry (40 each), and 20 questions of an optional subject (Mathematics or Biology), which is not on this page.')
 DSB_PAPERS = [
   dict(id='j22', file='dsssb-je-electrical-2022-paper.txt', year=2022, stage='Written', short='JE (Electrical) 2022 · 22 June',
        title='DSSSB Junior Engineer (Electrical) / Section Officer Exam 2022 (22 June, Shift 1) Question Paper', notif='DSSSB Post Code 802/2022 · Shift 1',
@@ -2862,6 +2866,15 @@ DSB_PAPERS = [
        title='DSSSB Patwari Exam 2022 (20 August, Shift 1) Question Paper', notif='DSSSB Post Code 48/21 · Shift 1',
        held='20 August 2022', key="DSSSB's answer key (question paper with answers)", fmt='mcq', slug='dsssb-patwari-2022-question-paper-with-answers',
        kwname='DSSSB Patwari 2022', hi_paper='पटवारी', blurb=DSB_BLURB_P, mins=120),
+  # 21 Dec 2026 (ChatGPT traffic, five exams at a time): two more of DSSSB's own papers with answers, copies found on Google Drive (claude/official-paper-sources.md)
+  dict(id='jsa22', file='dsssb-junior-secretariat-assistant-2022-paper.txt', year=2022, stage='Written', short='Junior Secretariat Assistant 2022 · 1 April',
+       title='DSSSB Junior Secretariat Assistant Exam 2022 (1 April, Shift 2) Question Paper', notif='DSSSB Post Code 44/21 · Shift 2',
+       held='1 April 2022', key="DSSSB's answer key (question paper with answers)", fmt='mcq', slug='dsssb-junior-secretariat-assistant-2022-question-paper-with-answers',
+       kwname='DSSSB Junior Secretariat Assistant 2022', hi_paper='जूनियर सचिवालय सहायक', blurb=DSB_BLURB_A, mins=120),
+  dict(id='lab22', file='dsssb-laboratory-attendant-2022-paper.txt', year=2022, stage='Written', short='Laboratory Attendant 2022 · 22 March',
+       title='DSSSB Laboratory Attendant Exam 2022 (22 March, Shift 2) Question Paper', notif='DSSSB Post Code 12/21 · Shift 2',
+       held='22 March 2022', key="DSSSB's answer key (question paper with answers)", fmt='mcq', slug='dsssb-laboratory-attendant-2022-question-paper-with-answers',
+       kwname='DSSSB Laboratory Attendant 2022', hi_paper='प्रयोगशाला परिचर', blurb=DSB_BLURB_L, mins=120),
 ]
 DSB_SUBJECTS = [
   ('ga', 'General Awareness', 'general-awareness', ['History & Culture', 'Polity & Governance', 'Geography & Environment', 'Economy', 'General Science', 'Current Affairs']),
@@ -2873,17 +2886,21 @@ DSB_SUBJECTS = [
   ('comp', 'Computer Knowledge', 'computer', ['Computer Fundamentals', 'MS Office', 'Internet & Networking', 'Software & Operating Systems']),
   ('ee', 'Electrical Engineering', 'electrical-engineering', ['Basic Science & Engineering Drawing', 'Circuits & Electromagnetism', 'Electrical Machines',
                                                               'Power Systems & Utilisation', 'Measurements & Instruments', 'Electronics & Power Electronics']),
+  ('sci', 'Physics & Chemistry', 'physics-chemistry', ['Physics', 'Chemistry']),
 ]
 DSB_SUBJ_HI = {'ga': 'सामान्य जागरूकता', 'rea': 'मानसिक योग्यता (रीजनिंग)', 'math': 'अंकगणित', 'eng': 'सामान्य अंग्रेज़ी', 'hin': 'सामान्य हिंदी',
-               'dl': 'दिल्ली सामान्य ज्ञान', 'comp': 'कंप्यूटर ज्ञान', 'ee': 'इलेक्ट्रिकल इंजीनियरिंग'}
+               'dl': 'दिल्ली सामान्य ज्ञान', 'comp': 'कंप्यूटर ज्ञान', 'ee': 'इलेक्ट्रिकल इंजीनियरिंग', 'sci': 'भौतिकी और रसायन विज्ञान'}
 
 
 def FAQ_DSB(total, npapers):
     return [
       ('Where can I get DSSSB MTS and JE previous year question papers with answers?',
-       f'This page has {total} questions from {npapers} DSSSB papers: the Junior Engineer (Electrical) / Section Officer exam of 22 June 2022 and the Patwari '
-       'exam of 20 August 2022 — DSSSB\'s own question papers with answers from its Question Bank, in Hindi and English, each with an explanation. Both '
-       'papers have the same five general parts as the 2026 MTS exam and JE Tier-I Section A.'),
+       f'This page has {total} questions from {npapers} DSSSB papers: the Junior Secretariat Assistant exam of 1 April 2022 (the same five parts of 40 questions as the 2026 MTS '
+       'exam), the Junior Engineer (Electrical) / Section Officer exam of 22 June 2022, the Patwari exam of 20 August 2022 and the Laboratory Attendant exam of 22 March 2022: '
+       'DSSSB\'s own question papers with answers, in Hindi and English, each question with an explanation. All four have the same five general parts as the 2026 MTS exam and JE Tier-I Section A.'),
+      ('Is there a DSSSB MTS previous year question paper?',
+       'DSSSB\'s own MTS paper is not on this page. The nearest one is the Junior Secretariat Assistant paper of 1 April 2022: it has exactly the parts of the MTS 2026 exam '
+       '(General Awareness, Reasoning, Arithmetic, Hindi and English, 40 questions each). The other three papers have the same five parts with 20 questions each.'),
       ('Are the answers official?',
        'Yes. Every answer is the one DSSSB marked in its published question paper with answers. Where an answer looks doubtful, the explanation says so. '
        'The explanations, in English and Hindi, are written by Learn with Anil.'),
@@ -6294,18 +6311,20 @@ def exam_confs():
            hi_name='डीएसएसएसबी', hi_paper='प्रश्न पत्र', subj_te=DSB_SUBJ_HI,
            title="DSSSB Previous Year Question Papers with Answers – MTS & JE 2026 Practice (Hindi & English) | Learn with Anil",
            h1='DSSSB previous year question papers <em>with answers.</em>',
-           aka=('Delhi Subordinate Services Selection Board (DSSSB) online exams: Junior Engineer (Electrical) and Patwari papers of 2022 with DSSSB\'s own answers, '
+           aka=('Delhi Subordinate Services Selection Board (DSSSB) online exams: Junior Secretariat Assistant, Junior Engineer (Electrical), Patwari and Laboratory Attendant papers of 2022 with DSSSB\'s own answers, '
                 'for the DSSSB MTS and JE 2026 exams (Advt. No. 06/2026).'),
            aka_short='DSSSB Multi-Tasking Staff (MTS) and Junior Engineer (Electrical), Delhi',
            l2line='दिल्ली अधीनस्थ सेवा चयन बोर्ड (DSSSB) के पिछले प्रश्न पत्र — बोर्ड की उत्तर कुंजी और हिंदी व अंग्रेज़ी में व्याख्या सहित; MTS व JE 2026 की तैयारी के लिए।',
-           desc=lambda t: (f"DSSSB previous year question papers with answers: JE (Electrical) 2022 and Patwari 2022 (DSSSB's own papers with answers), {t:,} "
+           desc=lambda t: (f"DSSSB previous year question papers with answers: Junior Secretariat Assistant, JE (Electrical), Patwari and Laboratory Attendant 2022 (DSSSB's own papers with answers), {t:,} "
                            f"questions in Hindi and English with explanations; Reasoning, General Awareness, Arithmetic, Hindi, English, Delhi GK and Electrical "
                            f"practice and 2-hour mock tests for DSSSB MTS and JE 2026 (Advt. 06/2026)."),
            eyebrow='DSSSB · Multi-Tasking Staff & Junior Engineer (Delhi)',
-           papers_note=("Each paper is DSSSB's own question paper with answers from the online exam (published in DSSSB's Question Bank), with every answer "
+           papers_note=("Each paper is DSSSB's own question paper with answers from the online exam (from DSSSB's Question Bank, or copies of the same sheet), with every answer "
                         "as DSSSB marked it. Questions are in Hindi and English, except the English section (English only) and the Hindi section (Hindi "
-                        "only). Both 2022 papers start with the same five general parts that make up the 2026 MTS exam and JE Tier-I Section A; the JE "
-                        "paper then has 100 Electrical Engineering questions and the Patwari paper Computer and Delhi questions.")),
+                        "only). All four papers of 2022 have the same five general parts that make up the 2026 MTS exam and JE Tier-I Section A: the Junior Secretariat "
+                        "Assistant paper has only these, 40 questions each, as in MTS; the JE paper then has 100 Electrical Engineering questions, the Patwari paper Computer "
+                        "and Delhi questions, and the Laboratory Attendant paper Physics and Chemistry (its optional subject, Mathematics or Biology, is not on the site). "
+                        "Reading passages of the Junior Secretariat Assistant and Laboratory Attendant papers are not reproduced.")),
       dict(id='jkssb-je-civil', dir='jkssb-je-civil', src='jkssb-je-civil', key='jk-jec', name='JKSSB JE Civil', short='JKSSB JE Civil', seo='JKSSB JE Civil',
            slugp='jkssb-je-civil', papers=JKC_PAPERS, subjects=JKC_SUBJECTS, faq=FAQ_JKC, board='JKSSB', l2=L2_HI, pb='/jkssb-je-civil/',
            keyname="JKSSB's answer key", keyshort="JKSSB's key",
@@ -10186,13 +10205,13 @@ LANDINGS = {
   'dsssb-pyqs.html': dict(   # Anil, 16 Nov 2026: Delhi DSSSB MTS & JE
       board='DSSSB', ename='DSSSB', crumb='DSSSB PYQs', lang='hi',
       title='DSSSB Previous Year Question Papers with Answers – JE Electrical 2022 & Patwari 2022 (Hindi & English) for MTS & JE 2026 | Learn with Anil',
-      desc='DSSSB (Delhi Subordinate Services Selection Board) previous year question papers in one place: JE (Electrical) 2022 and Patwari 2022, {n} questions '
+      desc='DSSSB (Delhi Subordinate Services Selection Board) previous year question papers in one place: Junior Secretariat Assistant, JE (Electrical), Patwari and Laboratory Attendant 2022, {n} questions '
            'with DSSSB\'s own answers and explanations in Hindi and English, for DSSSB MTS and JE 2026. Practise them online with one ₹149 All-in-One Pass for every exam.',
       h1='DSSSB previous question papers with answers',
       lede="Every DSSSB question paper on Learn with Anil, {n} questions in all, each with DSSSB's answer and a short explanation in Hindi and English.",
       intro='<p>Looking for the DSSSB MTS question paper with answers, DSSSB JE Electrical previous questions, or a DSSSB mock test? '
             'They are all here: open a paper to see its questions, or practise it online with answers and explanations.</p>'
-            '<p lang="hi">दिल्ली अधीनस्थ सेवा चयन बोर्ड (DSSSB) के जेई (इलेक्ट्रिकल) 2022 व पटवारी 2022 प्रश्न पत्र — बोर्ड के उत्तर तथा हिंदी व अंग्रेज़ी में व्याख्या सहित।</p>'
+            '<p lang="hi">दिल्ली अधीनस्थ सेवा चयन बोर्ड (DSSSB) के जूनियर सचिवालय सहायक, जेई (इलेक्ट्रिकल), पटवारी व प्रयोगशाला परिचर 2022 प्रश्न पत्र — बोर्ड के उत्तर तथा हिंदी व अंग्रेज़ी में व्याख्या सहित।</p>'
             '<p class="note">DSSSB MTS &amp; JE 2026: <a href="/dsssb-mts-je-notification-2026.html">1,260 posts (Advt. No. 06/2026), apply by 11 December 2026</a>. '
             'Full papers with the real timer: <a href="/dsssb/mock-test.html">DSSSB mock test</a>.</p>',
       te={'DSSSB': 'डीएसएसएसबी प्रश्न पत्र'},
