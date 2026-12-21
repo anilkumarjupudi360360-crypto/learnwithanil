@@ -966,7 +966,7 @@ async def main():
             if f'{lb_}: questions per subject' not in _ug2: errors.append(f'ugc-net guide: no {lb_} weightage table')
         if 'title="2 papers of 2026">2026</th>' not in _ug2: errors.append('ugc-net guide: Paper 1 table has no year columns')
         _gg = open(os.path.join(SITE, 'ssc-gd-constable', 'syllabus-exam-pattern.html'), encoding='utf-8').read()
-        if 'Computer Based Exam: questions per subject' not in _gg or '<th class="n" title=' in _gg or ' of 42</td>' not in _gg: errors.append('ssc-gd guide: weightage table should have no per-shift columns and "of 42" topic counts')
+        if 'Computer Based Exam: questions per subject' not in _gg or ' of 45</td>' not in _gg: errors.append('ssc-gd guide: weightage table should have "of 45" topic counts')
         for ge_, lb_ in (('bpsc-cce', 'Prelims General Studies'), ('rajasthan-cet', 'Graduation Level')):   # W2 batch 14 (15 Dec 2026): exams with no notification page of their own
             if f'{lb_}: questions per subject' not in open(os.path.join(SITE, ge_, 'syllabus-exam-pattern.html'), encoding='utf-8').read(): errors.append(f'{ge_} guide: no {lb_} weightage table')
         _cg = open(os.path.join(SITE, 'ssc-cgl', 'syllabus-exam-pattern.html'), encoding='utf-8').read()
@@ -1009,7 +1009,8 @@ async def main():
             if f'/{_pd}/papers/</loc>' not in smx: errors.append(f'{_pd}/papers/ not in sitemap')
             if 'id="top-topics"' in top_ and (top_.count('<li><b>') != 10 or 'Which topics are asked most' not in lh_): errors.append(f'{_pd}/papers/: ten most asked topics or their FAQ missing')
             if e_ in ('appsc-group-2', 'karnataka-fda-sda', 'rrb-ntpc', 'ts-police-constable', 'ssc-cgl') and 'id="top-topics"' not in top_: errors.append(f'{_pd}/papers/: no list of the most asked topics')
-            if e_ == 'ctet' and (n_ != 15 or any(top_.count(x_) < 5 for x_ in ('7 July 2024', '14 December 2024', '7 February 2026'))): errors.append(f'{_pd}/papers/: the 15 papers of three CTET sessions are not all in the table')   # 21 Dec 2026
+            if e_ == 'ctet' and (n_ != 20 or any(top_.count(x_) < 5 for x_ in ('21 January 2024', '7 July 2024', '14 December 2024', '7 February 2026'))): errors.append(f'{_pd}/papers/: the 20 papers of four CTET sessions are not all in the table')   # 21 Dec 2026
+            if e_ == 'ssc-gd' and (n_ != 45 or top_.count('20 February 2024') < 3): errors.append(f'{_pd}/papers/: the 45 SSC GD shifts, with the three of 20 February 2024, are not all in the table')
             if e_ == 'appsc-group-2' and top_.count('Notification 11/2023') < 3: errors.append(f'{_pd}/papers/: the notification is not shown under the papers')
             if w_.get('own_answers') and ('its official answer' in lh_[:lh_.index('id="home-static"')] or 'Yes. The answers follow' in lh_[:lh_.index('id="home-static"')]): errors.append(f'{_pd}/papers/: calls the answers official although some are Learn with Anil\'s')
         for f_, x_ in (('ts-police-constable-answer-key-2026.html', 'ts-police-constable'), ('upsc-epfo-apfc-answer-key-2026.html', 'upsc-epfo'), ('rrb-ntpc-2026-notification.html', 'rrb-ntpc')):   # key and notification pages link the PYQs page too (21 Dec 2026)

@@ -769,12 +769,14 @@ def ntpc_text():
 # sat). The 2024 sheets print every question as a low-resolution picture, so 2024 was left for later. Work: /home/claude/gd.
 GD_BLURB = ('Part A General Intelligence & Reasoning, Part B General Knowledge & General Awareness, Part C Elementary Mathematics and '
             'Part D English (or Hindi), 20 questions each: 80 questions, 160 marks, 60 minutes, 0.25 mark cut for a wrong answer.')
-def _gd(pid, day, shift, time_, file_):
-    return dict(id=pid, file=file_, year=2025, stage='Computer Based Examination', short=f'GD 2025 · {day} S{shift}',
-                title=f'SSC GD Constable 2025, {day} 2025, Shift {shift}', notif=f'Shift {shift} ({time_}) · SSC key', held=f'{day} 2025',
+GD_BLURB24 = ('Part A General Intelligence & Reasoning, Part B General Knowledge & General Awareness, Part C Elementary Mathematics and '
+              'Part D English (or Hindi), 20 questions each: 80 questions, 160 marks, 60 minutes.')
+def _gd(pid, day, shift, time_, file_, y=2025):
+    return dict(id=pid, file=file_, year=y, stage='Computer Based Examination', short=f'GD {y} · {day} S{shift}',
+                title=f'SSC GD Constable {y}, {day} {y}, Shift {shift}', notif=f'Shift {shift} ({time_}) · SSC key', held=f'{day} {y}',
                 key="SSC's answer key as marked on the candidate's response sheet", fmt='mcq',
-                slug=f'ssc-gd-constable-2025-{day.lower().replace(" ", "-")}-shift-{shift}-question-paper-with-answers',
-                alt='CBE', kwname=f'SSC GD Constable 2025 ({day} Shift {shift})', hi_paper=f'({day.replace("February", "फ़रवरी")}, पाली {shift})', blurb=GD_BLURB, mins=60)
+                slug=f'ssc-gd-constable-{y}-{day.lower().replace(" ", "-")}-shift-{shift}-question-paper-with-answers',
+                alt='CBE', kwname=f'SSC GD Constable {y} ({day} Shift {shift})', hi_paper=f'({day.replace("February", "फ़रवरी")}, पाली {shift})', blurb=GD_BLURB if y != 2024 else GD_BLURB24, mins=60)
 GD_PAPERS = [
   _gd('g25d04s1', '4 February', 1, '9:00 AM', 'gd-2025-04feb-shift1.txt'),
   _gd('g25d04s2', '4 February', 2, '12:00 PM', 'gd-2025-04feb-shift2.txt'),
@@ -821,6 +823,11 @@ GD_PAPERS = [
   _gd('g25d21s3', '21 February', 3, '3:00 PM', 'gd-2025-21feb-shift3.txt'),
   _gd('g25d25s2', '25 February', 2, '12:00 PM', 'gd-2025-25feb-shift2.txt'),
   _gd('g25d25s3', '25 February', 3, '3:00 PM', 'gd-2025-25feb-shift3.txt'),
+  # 21 Dec 2026 (ChatGPT traffic, task 5): the three shifts of 20 February 2024 (the GD 2024 exam's first day), read question by question from SSC's
+  # own response sheets (copies via PW's Drive; every question is a picture there). Hindi of Parts A-C by Learn with Anil, as for 2025.
+  _gd('g24d20s1', '20 February', 1, '9:00 AM', 'gd-2024-20feb-shift1.txt', 2024),
+  _gd('g24d20s2', '20 February', 2, '11:30 AM', 'gd-2024-20feb-shift2.txt', 2024),
+  _gd('g24d20s3', '20 February', 3, '2:30 PM', 'gd-2024-20feb-shift3.txt', 2024),
 ]
 GD_SUBJECTS = [
   ('rea', 'General Intelligence & Reasoning', 'reasoning', ['Analogy & Classification', 'Series', 'Coding-Decoding', 'Blood Relations & Directions', 'Arrangement & Puzzles', 'Syllogism & Statements', 'Mathematical Operations', 'Non-verbal Reasoning', 'Miscellaneous Reasoning']),
@@ -874,11 +881,14 @@ def gd_text():
     years = sorted({p['year'] for p in have}) or [2025]
     yr = f'{years[0]}–{years[-1]}' if len(years) > 1 else str(years[0])
     import datetime as _dt
-    days = sorted({p['held'] for p in have}, key=lambda d: _dt.datetime.strptime(d, '%d %B %Y'))
-    dl = [d.replace(' 2025', '') for d in days]
-    dtxt = (' and '.join(dl) if len(dl) <= 2 else f"{dl[0].split()[0]} to {dl[-1]}") + ' 2025' if days else '2025'   # 14 exam days from 4 Dec 2026
+    dt = []
+    for y in sorted({p['year'] for p in have}, reverse=True):   # 14 exam days of 2025 from 4 Dec 2026; one of 2024 from 21 Dec 2026
+        days = sorted({p['held'] for p in have if p['year'] == y}, key=lambda d: _dt.datetime.strptime(d, '%d %B %Y'))
+        dl = [d.replace(f' {y}', '') for d in days]
+        dt.append((' and '.join(dl) if len(dl) <= 2 else f"{dl[0].split()[0]} to {dl[-1]}") + f' {y}')
+    dtxt = ' and '.join(dt) or '2025'
     return dict(n=len(have), years=yr, days=dtxt,
-                what=f'{len(have)} shift paper{"s" if len(have) != 1 else ""} of the {yr} exam')
+                what=f'{len(have)} shift paper{"s" if len(have) != 1 else ""} of the ' + (' and '.join(str(y) for y in years[::-1]) + ' exams' if len(years) > 1 else f'{yr} exam'))
 
 
 # ---------- TNPSC Group 4 (Combined Civil Services Examination-IV, Group-IV Services) ----------
@@ -2193,6 +2203,7 @@ def FAQ_MPS(total, npapers):
 # 21 Dec 2026 (ChatGPT traffic, task 5): the 20th CTET of 14 December 2024 added the same way from ctet.nic.in > Archive > Question Paper Dec 2024: Paper I
 # Set H and Paper II Set D, with CBSE's final keys. Questions where CBSE gave the mark to all candidates (Paper I Q64, Paper II Q118) are left out.
 # Also the 19th CTET of 7 July 2024 (Archive > Question Paper July 2024: Paper I Set A, Paper II Set I); left out: Paper I Q35 and Q48, Social Studies Q65.
+# And the 18th CTET of 21 January 2024 (Archive > Question Paper January 2024: Paper I Set I, Paper II Set M); left out: Paper I Q80.
 CTT_SUBJECTS = [
   ('cdp', 'Child Development & Pedagogy', 'child-development-pedagogy', ['Child Development', 'Learning & Pedagogy', 'Inclusive Education & Assessment']),
   ('math', 'Mathematics', 'mathematics', ['Number System & Arithmetic', 'Algebra', 'Geometry & Measurement', 'Data Handling & Patterns', 'Pedagogy of Mathematics']),
@@ -2209,6 +2220,7 @@ def _ctt(pid, file, short, title, hi, slug, blurb, mins, set_, year=2026, sess='
                 held=held, key=f"CBSE's final answer key (CTET {sess})", fmt='mcq', slug=slug, kwname=f'CTET {short}', hi_paper=hi, blurb=blurb, mins=mins)
 _CTT24 = dict(year=2024, sess='December 2024', no='20th', held='14 December 2024')
 _CTT24J = dict(year=2024, sess='July 2024', no='19th', held='7 July 2024')
+_CTT24A = dict(year=2024, sess='January 2024', no='18th', held='21 January 2024')
 _CTT_P1 = ('Paper I (Classes I–V): 150 questions, 150 marks, 2½ hours, no negative marking: Child Development & Pedagogy 30, Mathematics 30, '
            'Environmental Studies 30, Language I 30 and Language II 30. ')
 _CTT_P2 = ('Paper II (Classes VI–VIII): 150 questions, 150 marks, 2½ hours, no negative marking: Child Development & Pedagogy 30, Mathematics & Science 60 '
@@ -2244,13 +2256,23 @@ CTT_PAPERS = [
        'ctet-july-2024-paper-2-social-studies-question-paper-with-answers', _CTT_P2 + 'This test is the Social Studies part (Q31–90); Child Development and the languages are in the Maths & Science test. Q65 is left out: CBSE gave its mark to all candidates.', 60, 'Set I', **_CTT24J),
   _ctt('t24j2l', 'ctet-july-2024-paper-2-languages.txt', 'Paper II Languages · July 2024', 'CTET July 2024 Paper II: Language I Hindi and Language II English', 'सीटीईटी जुलाई 2024 प्रश्न पत्र II — भाषा',
        'ctet-july-2024-paper-2-hindi-english-language-question-paper', _CTT_P2 + 'This test has the other language order: Language I Hindi (Q91–120) and Language II English (Q121–150).', 60, 'Set I', **_CTT24J),
+  _ctt('t24a1', 'ctet-jan-2024-paper-1.txt', 'Paper I · Jan 2024', 'CTET January 2024 Paper I Question Paper (Classes I–V) with Answers', 'सीटीईटी जनवरी 2024 प्रश्न पत्र I',
+       'ctet-january-2024-paper-1-question-paper-with-answers', _CTT_P1 + 'This test has Language I English and Language II Hindi; the other order is a separate test. Q80 is left out: CBSE gave its mark to all candidates.', 150, 'Set I', **_CTT24A),
+  _ctt('t24a1l', 'ctet-jan-2024-paper-1-languages.txt', 'Paper I Languages · Jan 2024', 'CTET January 2024 Paper I: Language I Hindi and Language II English', 'सीटीईटी जनवरी 2024 प्रश्न पत्र I — भाषा',
+       'ctet-january-2024-paper-1-hindi-english-language-question-paper', _CTT_P1 + 'This test has the other language order: Language I Hindi (Q91–120) and Language II English (Q121–150).', 60, 'Set I', **_CTT24A),
+  _ctt('t24ams', 'ctet-jan-2024-paper-2-maths-science.txt', 'Paper II Maths & Science · Jan 2024', 'CTET January 2024 Paper II (Maths & Science) Question Paper with Answers', 'सीटीईटी जनवरी 2024 प्रश्न पत्र II (गणित व विज्ञान)',
+       'ctet-january-2024-paper-2-maths-science-question-paper-with-answers', _CTT_P2 + 'This test has Child Development, Mathematics & Science, Language I English and Language II Hindi.', 150, 'Set M', **_CTT24A),
+  _ctt('t24ass', 'ctet-jan-2024-paper-2-social-studies.txt', 'Paper II Social Studies · Jan 2024', 'CTET January 2024 Paper II Social Studies Question Paper with Answers', 'सीटीईटी जनवरी 2024 प्रश्न पत्र II (सामाजिक अध्ययन)',
+       'ctet-january-2024-paper-2-social-studies-question-paper-with-answers', _CTT_P2 + 'This test is the Social Studies part (Q31–90); Child Development and the languages are in the Maths & Science test.', 60, 'Set M', **_CTT24A),
+  _ctt('t24a2l', 'ctet-jan-2024-paper-2-languages.txt', 'Paper II Languages · Jan 2024', 'CTET January 2024 Paper II: Language I Hindi and Language II English', 'सीटीईटी जनवरी 2024 प्रश्न पत्र II — भाषा',
+       'ctet-january-2024-paper-2-hindi-english-language-question-paper', _CTT_P2 + 'This test has the other language order: Language I Hindi (Q91–120) and Language II English (Q121–150).', 60, 'Set M', **_CTT24A),
 ]
 
 
 def FAQ_CTT(total, npapers):
     return [
       ('Where can I get CTET previous year question papers with answers?',
-       f'This page has {total} questions from CBSE\'s own CTET booklets of February 2026, December 2024 and July 2024: Paper I (Classes I–V) and Paper II (Classes VI–VIII, both Maths & Science '
+       f'This page has {total} questions from CBSE\'s own CTET booklets of February 2026, December 2024, July 2024 and January 2024: Paper I (Classes I–V) and Paper II (Classes VI–VIII, both Maths & Science '
        'and Social Studies), with the English and Hindi language parts. Every answer is from CBSE\'s final answer key, with an explanation in English and Hindi.'),
       ('When was CTET December 2026?',
        'The 22nd CTET was held on 12 and 13 December 2026, the dates in CBSE\'s public notice of 14 September 2026. CBSE puts the question papers and the answer key on ctet.nic.in.'),
@@ -5994,15 +6016,15 @@ def exam_confs():
            title="CTET Previous Year Question Papers with Answers – Feb 2026 Paper 1 & Paper 2, Hindi & English | Learn with Anil",
            h1='CTET previous year question papers <em>with answers.</em>',
            aka=('Central Teacher Eligibility Test (CTET) of CBSE: Paper I for teachers of Classes I–V, Paper II for Classes VI–VIII. '
-                'CBSE\'s own booklets of February 2026, December 2024 and July 2024 with its final answer keys.'),
+                'CBSE\'s own booklets of February 2026, December 2024, July 2024 and January 2024 with its final answer keys.'),
            aka_short='CTET (Central Teacher Eligibility Test), CBSE',
-           l2line='सीटीईटी फरवरी 2026, दिसंबर 2024 और जुलाई 2024 प्रश्न पत्र I और II — सीबीएसई की अंतिम उत्तर कुंजी के साथ; बाल विकास व शिक्षाशास्त्र, गणित, पर्यावरण अध्ययन, विज्ञान, सामाजिक अध्ययन, हिंदी व अंग्रेज़ी भाषा; हिंदी और अंग्रेज़ी में व्याख्या।',
-           desc=lambda t: (f"CTET previous year question papers with answers: CBSE's February 2026, December 2024 and July 2024 Paper I and Paper II (Maths & Science, Social Studies) booklets, "
+           l2line='सीटीईटी फरवरी 2026, दिसंबर 2024, जुलाई 2024 और जनवरी 2024 प्रश्न पत्र I और II — सीबीएसई की अंतिम उत्तर कुंजी के साथ; बाल विकास व शिक्षाशास्त्र, गणित, पर्यावरण अध्ययन, विज्ञान, सामाजिक अध्ययन, हिंदी व अंग्रेज़ी भाषा; हिंदी और अंग्रेज़ी में व्याख्या।',
+           desc=lambda t: (f"CTET previous year question papers with answers: CBSE's February 2026, December 2024, July 2024 and January 2024 Paper I and Paper II (Maths & Science, Social Studies) booklets, "
                            f"{t:,} questions in Hindi and English with CBSE's final key and explanations; subject-wise practice and timed mock tests."),
            eyebrow='CTET · Central Teacher Eligibility Test (CBSE) · Paper I &amp; Paper II',
-           papers_note=("Each paper is CBSE's own booklet (ctet.nic.in, February 2026, December 2024 and July 2024), with every answer from CBSE's final answer key; where CBSE accepted two "
+           papers_note=("Each paper is CBSE's own booklet (ctet.nic.in, February 2026, December 2024, July 2024 and January 2024), with every answer from CBSE's final answer key; where CBSE accepted two "
                         "options, both are shown correct. The general parts are in English and Hindi as printed (CBSE treats the English as final); each "
-                        "language part is in its own language. Five questions of 2024 are left out because CBSE gave their marks to all candidates. Paper II's Social Studies part and the other language order are separate tests, so no question repeats.")),
+                        "language part is in its own language. Six questions of 2024 are left out because CBSE gave their marks to all candidates. Paper II's Social Studies part and the other language order are separate tests, so no question repeats.")),
       dict(id='bpsc-cce', dir='bpsc-cce', src='bpsc-cce', key='br-cce', name='BPSC CCE', short='BPSC', seo='BPSC',
            slugp='bpsc', papers=BPC_PAPERS, subjects=BPC_SUBJECTS, faq=FAQ_BPC, board='BPSC', l2=L2_HI, pb='/bpsc-cce/',
            keyname="BPSC's final answer key", keyshort="BPSC's final key",
