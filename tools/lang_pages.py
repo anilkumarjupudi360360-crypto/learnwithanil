@@ -178,11 +178,12 @@ def add_alternates(B, conf, html):
 def en_link_html(B, conf):
     """The note on the English PYQs page (and the exam home) that links the Telugu page(s): PYQs and, where there is one, the guide."""
     e, g = PAGES.get(conf['id']), GUIDES.get(conf['id'])
-    if not e and not g: return ''
+    gk = B.kannada_pages.link_html(conf)   # General Kannada by topic, for KEA FDA & SDA and GPSTR (21 Dec 2026)
+    if not e and not g: return gk
     lang = (e or g)['lang']
     links = ([f'<a href="/{rel_of(conf, e["lang"])}" hreflang="{e["lang"]}">{B.esc(e["h1"])}</a>'] if e else []) + \
             ([f'<a href="/{guide_rel(B, conf, g["lang"])}" hreflang="{g["lang"]}">{B.esc(g["h1"])}</a>'] if g else [])
-    return f'<p class="note" lang="{lang}"><b>{WORDS[lang]["in_"]}</b> ' + ' · '.join(links) + '</p>'
+    return f'<p class="note" lang="{lang}"><b>{WORDS[lang]["in_"]}</b> ' + ' · '.join(links) + '</p>' + gk
 
 
 def guide_rel(B, conf, lang='te'):
@@ -275,7 +276,7 @@ def page(B, conf, papers, questions, E):
     k = sum(1 for q in questions if _has(lang, q.get('qt')))
     upd = date_te(E['updated'], lang)
     kn_ = E.get('key_note', '')   # e.g. UPSC Prelims 2026: answers from the provisional key (as on the English page)
-    lede = w['lede'].format(name=name, n=n, span=span, Q=f'{Q:,}', board=board, k=f'{k:,}') + (kn_ + ' ' if kn_ else '') + free_te(free, part, price, lang, rec)
+    lede = (E.get('lede') or w['lede']).format(name=name, n=n, span=span, Q=f'{Q:,}', board=board, k=f'{k:,}') + (kn_ + ' ' if kn_ else '') + (E['first'] + ' ' if E.get('first') else '') + free_te(free, part, price, lang, rec)   # 'first': which papers these are (KEA AO & AAO, 21 Dec 2026)
     body = [CSS, '<p class="lp-by">' + w['by'].format(upd=esc(upd), board=esc(board)) +
                  f'<a href="/{en_rel(conf)}" hreflang="en" lang="en">Read this page in English</a></p>']
     # 1. every paper
@@ -321,6 +322,7 @@ def page(B, conf, papers, questions, E):
     if conf['id'] in B.GUIDES: more.append((f'/{B.exam_guides.rel_of(conf)}', f'{B.GUIDES[conf["id"]]["name"]} syllabus & exam pattern, topic weightage (English)'))
     if any(p['fmt'] == 'mcq' for p in papers): more.append((f'{conf["pb"]}mock-test.html', w['mock'].format(seo=conf['seo'])))   # answer-only exams have no mock-test page
     more += [(u, t) for t, u, _ in B.topic_pages.lang_links(conf, lang)]   # topic pages in this language with ≥5 questions of this exam (15 Dec 2026)
+    if lang == 'kn' and conf['id'] == 'karnataka-fda-sda': more.insert(0, (f'/{B.kannada_pages.REL}', B.kannada_pages.H1))   # General Kannada by grammar topic (21 Dec 2026)
     others = [(c, x) for c, x in getattr(build, 'made', []) if c['id'] != conf['id'] and x['lang'] == lang]   # the other pages in the same language
     body.append(f'<h2 id="more">{w["more_h"]}</h2><ul>' + ''.join(f'<li><a href="{esc(u)}">{esc(t)}</a></li>' for u, t in more)
                 + ''.join(f'<li><a href="/{rel_of(c, x["lang"])}">{esc(x["h1"])}</a></li>' for c, x in others) + '</ul>')

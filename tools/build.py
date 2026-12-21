@@ -29,6 +29,7 @@ import elig_tool   # exam eligibility checker /tools/exam-eligibility-checker.ht
 elig_tool.load(SRC)   # fills elig_tool.EXAMS before the guides and PYQs pages link the checker (ChatGPT roadmap W9, 15 Dec 2026)
 import marks_calc   # marks calculator with negative marking /tools/marks-calculator.html (ChatGPT traffic roadmap W9 batch 2, 15 Dec 2026)
 marks_calc.load(SRC)   # fills marks_calc.EXAMS before the guides, PYQs and answer-key pages link the calculator
+import kannada_pages   # General Kannada PYQs by grammar topic, in Kannada (ChatGPT traffic roadmap, Next phase item 2, 21 Dec 2026)
 import lang_pages   # Telugu (later Kannada, Hindi) PYQs pages /te/<exam>/pyqs.html with hreflang both ways (ChatGPT traffic roadmap W6, 14 Dec 2026)
 LANGP = lang_pages.load(SRC)
 # What each money paper page offers that other sites don't (seo-roadmap Phase 1, 14 Dec 2026): src/paper-insights.json, keyed
@@ -6594,6 +6595,7 @@ def main():
     notifs.update(gk_pages.build(sys.modules[__name__], loaded, DIST, SRC))   # state GK lists from official sources with the PYQs on them (ChatGPT roadmap W5, 15 Dec 2026); before the PYQs pages, which link them
     notifs.update(elig_tool.build(sys.modules[__name__], loaded, DIST, SRC))   # which exams am I eligible for: age and education rules of the exams with guides (ChatGPT roadmap W9, 15 Dec 2026)
     notifs.update(marks_calc.build(sys.modules[__name__], loaded, DIST, SRC))   # marks calculator with negative marking, from the guides' exam patterns (ChatGPT roadmap W9 batch 2, 15 Dec 2026)
+    notifs.update(kannada_pages.build(sys.modules[__name__], loaded, DIST, SRC))   # /kn/karnataka-fda-sda/general-kannada-pyqs.html (ChatGPT roadmap, Next phase item 2, 21 Dec 2026)
     notifs.update(lang_pages.build(sys.modules[__name__], loaded, DIST))   # Telugu PYQs pages /te/<exam>/pyqs.html (ChatGPT roadmap W6, 14 Dec 2026)
     mocks = {}
     for c, ps, qs in loaded:
@@ -9013,7 +9015,7 @@ def llms_txt(loaded, grand):
     mcl = marks_calc.llms_lines(sys.modules[__name__])   # ChatGPT roadmap W9 batch 2 (15 Dec 2026)
     if mcl: L += ['', '## Tools: marks calculator with negative marking'] + mcl
     for lg_ in lang_pages.WORDS:   # one section per language (Telugu since 14 Dec 2026, Kannada since W6 batch 5)
-        ll = lang_pages.llms_lines(sys.modules[__name__], lg_) + topic_pages.llms_lang_lines(sys.modules[__name__], lg_)   # + topic pages in that language (15 Dec 2026)
+        ll = lang_pages.llms_lines(sys.modules[__name__], lg_) + topic_pages.llms_lang_lines(sys.modules[__name__], lg_) + (kannada_pages.llms_lines(sys.modules[__name__]) if lg_ == 'kn' else [])   # + topic pages in that language (15 Dec 2026), General Kannada (21 Dec 2026)
         if ll: L += ['', f'## Previous year question papers and exam guides in {lang_pages.WORDS[lg_]["lang_name"]} ({lang_pages.WORDS[lg_]["native"]})'] + ll
     L += ['', '## Pages for each recruiting board']
     for rel, X in LANDINGS.items():
@@ -11305,7 +11307,8 @@ def notif_page(loaded, rel):
         body.append('<h2>More on this exam</h2><ul>' + ''.join(f'<li><a href="/{r}">{esc(re.sub("<[^>]+>", "", NOTIFS[r]["h1"]))}</a></li>'
                                                             for r in N['related'] if r in NOTIFS and r != rel) + '</ul>')
     if conf and conf['id'] in GUIDES:   # every news / key page of the exam links its guide (ChatGPT roadmap W3, 13 Dec 2026)
-        body.append(f'<p class="note"><b>Syllabus, exam pattern and topic weightage:</b> <a href="/{exam_guides.rel_of(conf)}">{esc(GUIDES[conf["id"]]["title"])}</a></p>')
+        body.append(f'<p class="note"><b>Syllabus, exam pattern and topic weightage:</b> <a href="/{exam_guides.rel_of(conf)}">{esc(GUIDES[conf["id"]]["title"])}</a>'
+                    + (f' · <a href="{conf["pb"]}pyqs.html">All {esc(conf["seo"])} PYQs with answers</a>' if conf['id'] in PYQW1 else '') + '</p>')   # + the PYQs page (ChatGPT roadmap, exam-day pages, 21 Dec 2026)
     if conf and conf['id'] in marks_calc.EXAMS and ('answer-key' in rel or 'marks-checker' in rel):   # answer-key pages link the marks calculator (ChatGPT roadmap W9 batch 2, 15 Dec 2026)
         body.append(f'<p class="note"><b>Work out your marks:</b> <a href="/{marks_calc.REL}#{conf["id"]}">Marks calculator with negative marking: type your right and wrong answers</a></p>')
     if conf and conf.get('mockonly'):
@@ -14157,6 +14160,7 @@ def build_static(conf, papers, subjects, questions, subj):
                 f'topic-wise, with answers, explanations and {conf["l2"]["name"]} text. Practise them as a quiz or a timed test with the ₹149 All-in-One Pass.')
         l2l = subject_l2_line(conf, s)
         sx = ((f'<p lang="{conf["l2"]["code"]}">{esc(l2l)}</p>' if l2l else '')
+              + (kannada_pages.link_html(conf) if s['id'] == 'kan' else '')   # General Kannada by grammar topic (21 Dec 2026)
               + f'<div class="hx"><a class="cta" href="{conf["pb"]}practice/">Practise {esc(s["name"])} online</a><a class="cta alt" href="{conf["pb"]}papers/">All {esc(name)} papers</a></div>')
         body = []
         tops = {}

@@ -1,0 +1,26 @@
+{
+  "_about": "General Kannada questions of KEA FDA & SDA Paper-2 (seven papers, 2023-2026) and GPSTR 2022 Paper-1, sorted by hand into grammar topics (21 Dec 2026). Read by tools/kannada_pages.py, which writes /kn/karnataka-fda-sda/general-kannada-pyqs.html. When a new Paper-2 is added, put each of its General Kannada questions under one topic; the build stops if one is missing.",
+  "updated": "21 December 2026",
+  "topics": [
+    {"id": "sandhi", "kn": "ಸಂಧಿ (ಕನ್ನಡ ಮತ್ತು ಸಂಸ್ಕೃತ ಸಂಧಿಗಳು)", "en": "Sandhi", "q": ["e26k-1", "e26k-2", "k22k-3", "k22k-4", "k22k-19", "s25k-8", "f11k-13", "f11k-14", "f11k-15", "f11k-16", "f11k-17", "f11k-35", "d21k-12", "d21k-13", "d21k-14", "d21k-15", "d21k-16", "l23k-2", "l23k-4", "l23k-5", "l23k-27", "b29k-5", "b29k-23", "g22g-5"]},
+    {"id": "samasa", "kn": "ಸಮಾಸ", "en": "Samasa (compound words)", "q": ["k22k-27", "k22k-28", "s25k-34", "d21k-30", "l23k-3", "l23k-7", "l23k-32", "g22g-6"]},
+    {"id": "alankara", "kn": "ಅಲಂಕಾರ, ಛಂದಸ್ಸು ಮತ್ತು ರಸ", "en": "Figures of speech, prosody and rasa", "q": ["e26k-25", "e26k-29", "k22k-5", "s25k-4", "s25k-5", "f11k-10", "f11k-25", "d21k-27", "l23k-31", "b29k-11", "b29k-24", "g22g-22", "g22g-23"]},
+    {"id": "varna", "kn": "ವರ್ಣಮಾಲೆ: ಸ್ವರ, ವ್ಯಂಜನ, ಉಚ್ಚಾರಣೆ", "en": "Letters and sounds", "q": ["e26k-3", "e26k-4", "e26k-6", "s25k-21", "s25k-29", "f11k-7", "f11k-8", "f11k-33", "l23k-17", "l23k-26", "g22g-1"]},
+    {"id": "nama", "kn": "ನಾಮಪದ, ಸರ್ವನಾಮ, ಗುಣ ಮತ್ತು ಸಂಖ್ಯಾವಾಚಕ", "en": "Nouns, pronouns and adjectives", "q": ["e26k-7", "e26k-8", "k22k-15", "k22k-16", "s25k-7", "s25k-10", "s25k-11", "s25k-12", "s25k-13", "f11k-18", "f11k-19", "f11k-20", "d21k-7", "d21k-9", "b29k-28", "g22g-2", "g22g-3"]},
+    {"id": "linga", "kn": "ಲಿಂಗ, ವಚನ ಮತ್ತು ವಿಭಕ್ತಿ", "en": "Gender, number and case", "q": ["e26k-9", "e26k-10", "e26k-11", "k22k-29", "k22k-30", "k22k-31", "s25k-31", "s25k-35", "f11k-1", "f11k-2", "f11k-27", "d21k-17", "d21k-18", "d21k-28", "d21k-29", "l23k-10", "l23k-28", "g22g-4", "g22g-21"]},
+    {"id": "kriya", "kn": "ಕ್ರಿಯಾಪದ, ಧಾತು ಮತ್ತು ಕಾಲ", "en": "Verbs, roots and tense", "q": ["e26k-14", "e26k-15", "e26k-16", "s25k-9", "s25k-28", "f11k-21", "f11k-26", "f11k-31", "d21k-6", "d21k-8", "d21k-33", "l23k-1", "l23k-6", "l23k-20", "l23k-21", "b29k-2", "b29k-22", "b29k-33", "g22g-16", "g22g-17"]},
+    {"id": "avyaya", "kn": "ಅವ್ಯಯ, ದ್ವಿರುಕ್ತಿ ಮತ್ತು ಜೋಡುನುಡಿ", "en": "Indeclinables, reduplication and word pairs", "q": ["e26k-12", "e26k-13", "e26k-18", "e26k-30", "k22k-14", "s25k-17", "s25k-27", "d21k-24", "l23k-22", "b29k-27", "g22g-7", "g22g-8", "g22g-10"]},
+    {"id": "vakya", "kn": "ವಾಕ್ಯ ರಚನೆ ಮತ್ತು ವಾಕ್ಯ ಜೋಡಣೆ", "en": "Sentence structure and jumbled sentences", "q": ["e26k-23", "e26k-27", "e26k-28", "e26k-31", "k22k-35", "s25k-22", "s25k-23", "f11k-5", "d21k-35", "l23k-11", "l23k-16", "g22g-12"]},
+    {"id": "chihne", "kn": "ಲೇಖನ ಚಿಹ್ನೆಗಳು", "en": "Punctuation", "q": ["e26k-24", "k22k-1", "k22k-2", "s25k-18", "f11k-23", "d21k-10", "d21k-11", "l23k-25", "l23k-34", "g22g-18"]},
+    {"id": "tatsama", "kn": "ತತ್ಸಮ–ತದ್ಭವ, ದೇಶ್ಯ ಮತ್ತು ಅನ್ಯದೇಶ್ಯ ಪದಗಳು", "en": "Tatsama–tadbhava, native and loan words", "q": ["k22k-20", "k22k-21", "s25k-16", "s25k-26", "f11k-30", "d21k-4", "d21k-31", "d21k-32", "l23k-12", "l23k-30", "g22g-11"]},
+    {"id": "artha", "kn": "ಸಮಾನಾರ್ಥ ಮತ್ತು ಪದಗಳ ಅರ್ಥ", "en": "Synonyms and word meanings", "q": ["e26k-17", "e26k-20", "e26k-35", "k22k-8", "k22k-9", "s25k-14", "s25k-32", "s25k-33", "f11k-12", "f11k-34", "d21k-1", "d21k-2", "l23k-18", "l23k-23", "l23k-24", "l23k-29", "b29k-1", "b29k-6", "b29k-7", "b29k-10", "b29k-31", "g22g-13", "g22g-15"]},
+    {"id": "viruddha", "kn": "ವಿರುದ್ಧ ಪದಗಳು", "en": "Antonyms", "q": ["k22k-6", "k22k-7", "k22k-22", "k22k-23", "s25k-6", "f11k-29", "d21k-3", "l23k-19", "g22g-14"]},
+    {"id": "gade", "kn": "ಗಾದೆ, ನುಡಿಗಟ್ಟು ಮತ್ತು ಒಗಟು", "en": "Proverbs, idioms and riddles", "q": ["e26k-21", "e26k-22", "k22k-10", "k22k-11", "k22k-12", "s25k-24", "s25k-25", "s25k-30", "f11k-4", "d21k-19", "d21k-20", "d21k-25", "d21k-26", "l23k-8", "l23k-9", "l23k-35", "b29k-13", "b29k-32", "g22g-9", "g22g-25"]},
+    {"id": "shuddha", "kn": "ಪದಗಳ ಸರಿಯಾದ ರೂಪ (ಶಬ್ದ ಶುದ್ಧಿ)", "en": "Correct spelling", "q": ["e26k-33", "k22k-17", "k22k-18", "s25k-1", "s25k-3", "f11k-11", "f11k-32", "d21k-5", "g22g-20"]},
+    {"id": "gramya", "kn": "ಗ್ರಾಮ್ಯ ಮತ್ತು ಗ್ರಾಂಥಿಕ ರೂಪಗಳು", "en": "Colloquial and standard forms", "q": ["e26k-32", "e26k-34", "k22k-24", "k22k-25", "s25k-19", "s25k-20", "f11k-22", "g22g-19"]},
+    {"id": "patra", "kn": "ಪತ್ರ ಲೇಖನ", "en": "Letter writing", "q": ["e26k-5", "k22k-32", "k22k-33", "f11k-9", "b29k-14"]},
+    {"id": "anki", "kn": "ಕನ್ನಡ ಅಂಕಿಗಳು", "en": "Kannada numerals", "q": ["e26k-26", "k22k-34", "f11k-6", "d21k-34"]},
+    {"id": "sahitya", "kn": "ಕನ್ನಡ ಸಾಹಿತ್ಯ: ಕವಿಗಳು ಮತ್ತು ಕೃತಿಗಳು", "en": "Kannada literature: writers and works", "q": ["e26k-19", "k22k-13", "k22k-26", "s25k-2", "s25k-15", "f11k-24", "d21k-21", "d21k-22", "d21k-23", "l23k-13", "l23k-14", "l23k-15", "l23k-33", "b29k-3", "b29k-12", "b29k-16", "b29k-19", "b29k-20", "b29k-21", "b29k-26", "b29k-35", "g22g-24"]},
+    {"id": "gk", "kn": "ಕರ್ನಾಟಕ ಸಾಮಾನ್ಯ ಜ್ಞಾನ (ಕನ್ನಡ ವಿಭಾಗದಲ್ಲಿ ಕೇಳಿದವು)", "en": "Karnataka general knowledge asked in the Kannada part", "q": ["b29k-4", "b29k-8", "b29k-9", "b29k-15", "b29k-17", "b29k-18", "b29k-25", "b29k-29", "b29k-30", "b29k-34"]}
+  ]
+}

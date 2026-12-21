@@ -89,8 +89,9 @@ def free_text(conf, papers, free, part, ftx, price, W=None):
 
 def lede(B, conf, papers, questions, free, part, ftx, W=None):
     lg = langs_all(B, conf, papers, questions)
-    return (f'Learn with Anil has {len(papers)} {conf["seo"]} previous year question papers ({_span(papers)}, {len(questions):,} questions) '
-            f'with the answers from {key_name(conf)}' + (f', in {lg}' if lg else '') + f': {stages(papers, W)}. '
+    # 'what' / 'first' (21 Dec 2026): the papers are not that exam's own (KEA AO & AAO: KEA's 2026 horticulture papers and the 2017 AO paper)
+    return (f'Learn with Anil has {len(papers)} {(W or {}).get("what") or conf["seo"] + " previous year question papers"} ({_span(papers)}, {len(questions):,} questions) '
+            f'with the answers from {key_name(conf)}' + (f', in {lg}' if lg else '') + f': {stages(papers, W)}. ' + ((W or {}).get('first', '') + ' ' if (W or {}).get('first') else '')
             + free_text(conf, papers, free, part, ftx, B.PAY['pyq_price'], W))
 
 

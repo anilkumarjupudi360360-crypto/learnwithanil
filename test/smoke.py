@@ -1008,6 +1008,16 @@ async def main():
             if '"FAQPage"' not in lh_[:lh_.index('<body>')]: errors.append(f'{_pd}/papers/: no FAQPage data')
             if f'/{_pd}/papers/</loc>' not in smx: errors.append(f'{_pd}/papers/ not in sitemap')
             if w_.get('own_answers') and ('its official answer' in lh_[:lh_.index('id="home-static"')] or 'Yes. The answers follow' in lh_[:lh_.index('id="home-static"')]): errors.append(f'{_pd}/papers/: calls the answers official although some are Learn with Anil\'s')
+        for f_, x_ in (('ts-police-constable-answer-key-2026.html', 'ts-police-constable'), ('upsc-epfo-apfc-answer-key-2026.html', 'upsc-epfo'), ('rrb-ntpc-2026-notification.html', 'rrb-ntpc')):   # key and notification pages link the PYQs page too (21 Dec 2026)
+            if f'href="/{x_}/pyqs.html"' not in open(os.path.join(SITE, f_), encoding='utf-8').read(): errors.append(f'{f_}: no link to the PYQs page')
+        # General Kannada by grammar topic, in Kannada (21 Dec 2026, tools/kannada_pages.py, src/kannada-topics.json)
+        _kr = 'kn/karnataka-fda-sda/general-kannada-pyqs.html'
+        _kh = open(os.path.join(SITE, _kr), encoding='utf-8').read(); _kj = json.load(open(os.path.join(ROOT, 'src', 'kannada-topics.json'), encoding='utf-8'))['topics']
+        if '<html lang="kn">' not in _kh or 'href="/"' not in _kh or 'href="/about.html"' not in _kh or 'ಅಪ್‌ಡೇಟ್' not in _kh: errors.append(f'{_kr}: lang, home link, byline or date missing')
+        if f'>{sum(len(t["q"]) for t in _kj)}</b></td><td class="n">100%' not in _kh or _kh.count('<h3 id="') != len(_kj) or _kh.count(' ✓</li>') < 2 * len(_kj) or '"FAQPage"' not in _kh: errors.append(f'{_kr}: topic table, questions or FAQ data missing')
+        if f'/{_kr}</loc>' not in smx or f'/{_kr})' not in _llms: errors.append(f'{_kr} not in sitemap or llms.txt')
+        for f_ in ('karnataka-fda-sda/pyqs.html', 'karnataka-fda-sda/papers/index.html', 'kn/karnataka-fda-sda/pyqs.html', 'karnataka-fda-sda/subjects/kea-fda-sda-general-kannada-pyqs.html'):
+            if not os.path.exists(os.path.join(SITE, f_)) or f'/{_kr}"' not in open(os.path.join(SITE, f_), encoding='utf-8').read(): errors.append(f'{f_}: no link to the General Kannada page')
         # W4 (14 Dec 2026): topic pages across exams from src/topic-pages.json, the /topics/ hub, and the PYQs pages linking them
         for t_ in json.load(open(os.path.join(ROOT, 'src', 'topic-pages.json'), encoding='utf-8'))['list']:
             trel = f'topics/{t_["slug"]}-pyqs.html'
