@@ -487,6 +487,7 @@ def _official(r, lang):
     own key (papers marked nokey, e.g. UPSC EPFO 2025 and 2017, have answers by Learn with Anil, and the regional pages say "official answers")."""
     if r['conf'].get('l2', {}).get('code') != lang: return False
     if lang != 'hi': return True   # the Telugu and Kannada pages of 15 Dec are kept as they were
+    if any(p.get('hi_own') and p['id'] == r['p']['id'] for p in r['conf']['papers']): return False   # the Hindi of these papers is Learn with Anil's translation, not the board's text (21 Dec 2026)
     return not _nokey(r)
 
 

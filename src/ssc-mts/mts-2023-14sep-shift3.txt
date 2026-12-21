@@ -1,0 +1,867 @@
+# SSC MTS and Havaldar Examination 2023, 14 September 2023, Shift 3 (4:00 PM). 90 questions in two sessions.
+# Source: SSC's own question paper as candidates print it from SSC's portal (the response sheet, copy via Physics Wallah's Drive); answers are the options SSC marked correct on that sheet (answer-key stage). The sheet was in English; the Hindi is Learn with Anil's translation. Explanations by Learn with Anil.
+
+Q 1 | qa | Mensuration
+A square and a rhombus have the same base and the rhombus is inclined at 45°, then what will be the ratio of the area of the square to the area of the rhombus?
+(1) √3 : 1
+(2) 1 : √3
+(3) √2 : √3
+(4) √2 : 1
+= 4
+~ Let the common base be a. The square has side a, so its area is a × a = a^2. A rhombus also has all four sides equal to a, but it leans at 45°, so its height is less than a. The height is a × sin 45° = a/√2. Area of the rhombus = base × height = a × a/√2 = a^2/√2. The ratio of the area of the square to that of the rhombus is a^2 : a^2/√2 = 1 : 1/√2. Multiplying both sides by √2 gives √2 : 1. A root like √3 would come in only if the angle were 60°, because sin 60° = √3/2; the ratio would then be 2 : √3, which is not among the options.
+
+Q 2 | qa | Ratio, Average & Mixtures
+If A : B : C = 3 : 4 : 5, then √(A^2 + B^2) : √(C^2 − B^2) is:
+(1) 3 : 2
+(2) 4 : 5
+(3) 5 : 3
+(4) 3 : 5
+= 3
+~ Let A = 3k, B = 4k and C = 5k. First part: A^2 + B^2 = 9k^2 + 16k^2 = 25k^2, and its square root is 5k. Second part: C^2 − B^2 = 25k^2 − 16k^2 = 9k^2, and its square root is 3k. So the required ratio is 5k : 3k = 5 : 3. A quick way is to notice that 3, 4, 5 is a Pythagorean triplet, so the first root is simply C and the second root is simply A. Hence the ratio is C : A = 5 : 3. The option 3 : 5 is the same ratio written in the wrong order.
+
+Q 3 | qa | Ratio, Average & Mixtures
+The ratio of two numbers is 3 : 4. If the sum of these two numbers is 70, then what is their LCM?
+(1) 120
+(2) 96
+(3) 108
+(4) 84
+= 1
+~ Let the two numbers be 3x and 4x. Their sum is 3x + 4x = 7x, and this is given as 70. So x = 70 ÷ 7 = 10. The numbers are 3 × 10 = 30 and 4 × 10 = 40. Since 3 and 4 have no common factor, the HCF of the two numbers is x = 10, and the LCM is 3 × 4 × 10 = 120. Check: 120 ÷ 30 = 4 and 120 ÷ 40 = 3, so 120 is divisible by both. The other options, 96, 108 and 84, are not divisible by 30 or by 40, so none of them can be the LCM.
+
+Q 4 | qa | Percentage, Profit & Interest
+What is the amount (in ₹) due on a sum of money ₹12,500 after one year if the compound interest is payable half-yearly at 12% per annum?
+(1) 14,450
+(2) 14,540
+(3) 15,440
+(4) 14,045
+= 4
+~ When interest is compounded half-yearly, the rate is halved and the number of periods is doubled. So the rate is 12 ÷ 2 = 6% for each half-year, and one year has 2 periods. After the first half-year, interest = 6% of 12,500 = ₹750, so the amount becomes ₹13,250. In the second half-year, interest = 6% of 13,250 = ₹795, so the amount becomes 13,250 + 795 = ₹14,045. The formula gives the same value: 12,500 × (1.06)^2 = 12,500 × 1.1236 = ₹14,045. With yearly compounding it would be only ₹14,000, so half-yearly compounding gives ₹45 more.
+
+Q 5 | qa | Percentage, Profit & Interest
+A sum at simple interest of 5.5% per annum amounts to ₹7,503 in 4 years. Find the sum (in ₹).
+(1) 5,350
+(2) 6,150
+(3) 5,980
+(4) 5,520
+= 2
+~ In simple interest the interest is the same every year and is always worked out on the original sum. In 4 years the total interest is 5.5% × 4 = 22% of the sum. The amount is the sum plus the interest, so it is 100% + 22% = 122% of the sum. We are given 122% of the sum = ₹7,503. Therefore the sum = 7,503 × 100 ÷ 122 = ₹6,150. Check: 22% of 6,150 = 1,353, and 6,150 + 1,353 = 7,503, which matches the given amount. So the sum is ₹6,150.
+
+Q 6 | qa | Ratio, Average & Mixtures
+In what ratio should rice worth ₹140 per kg and ₹90 per kg be mixed so that a mixture of two qualities of rice may become worth ₹110 per kg?
+(1) 2 : 3
+(2) 1 : 3
+(3) 3 : 2
+(4) 1 : 2
+= 1
+~ Use the rule of alligation. The dearer rice costs ₹140, the cheaper rice costs ₹90 and the mixture costs ₹110 per kg. Quantity of ₹140 rice : quantity of ₹90 rice = (110 − 90) : (140 − 110) = 20 : 30 = 2 : 3. Check: take 2 kg at ₹140, which costs ₹280, and 3 kg at ₹90, which costs ₹270. The total is ₹550 for 5 kg, and 550 ÷ 5 = ₹110 per kg, as needed. The option 3 : 2 is the ratio in the reverse order. It would give a price of ₹120 per kg, so it is wrong.
+
+Q 7 | qa | Time, Work, Speed & Distance
+30 men can complete a work in 10 days. They started working and after six days, 10 more men joined them. In how many days will the total work be completed?
+(1) 8
+(2) 9
+(3) 6
+(4) 7
+= 2
+~ Measure the work in man-days. The total work is 30 × 10 = 300 man-days. In the first six days, 30 men finish 30 × 6 = 180 man-days of work. The work left is 300 − 180 = 120 man-days. Now 10 more men join, so there are 30 + 10 = 40 men. They need 120 ÷ 40 = 3 days for the remaining work. The question asks for the time of the total work, so we add both parts: 6 + 3 = 9 days. Do not stop at 3 days, because that is only the time taken after the new men joined.
+
+Q 8 | qa | Number System & Simplification
+What is the value of the following expression?
+([27 − (6 ÷ 3) × 4] + 18)/(84 − 8 ÷ 4 × 8 − 2)
+(1) 37/66
+(2) 33/7
+(3) 29/20
+(4) 8/9
+= 1
+~ Follow the BODMAS rule: brackets first, then division and multiplication from left to right, and then addition and subtraction. Numerator: 6 ÷ 3 = 2, and 2 × 4 = 8. Then 27 − 8 = 19, and 19 + 18 = 37. Denominator: 8 ÷ 4 = 2, and 2 × 8 = 16. Then 84 − 16 − 2 = 66. So the value of the expression is 37/66. The number 37 is prime and does not divide 66, so the fraction cannot be reduced further. A common mistake in the denominator is to multiply 4 × 8 first; division comes first here because it is on the left.
+
+Q 9 | qa | Ratio, Average & Mixtures
+In what ratio should coffee powder costing ₹500 per kg be mixed with coffee powder costing ₹750 per kg so that the cost of the mixture is ₹600 per kg?
+(1) 5 : 2
+(2) 4 : 3
+(3) 3 : 2
+(4) 3 : 1
+= 3
+~ Use the rule of alligation. The cheaper powder costs ₹500, the dearer powder costs ₹750 and the mixture costs ₹600 per kg. Quantity of ₹500 powder : quantity of ₹750 powder = (750 − 600) : (600 − 500) = 150 : 100 = 3 : 2. Check: 3 kg at ₹500 costs ₹1,500 and 2 kg at ₹750 costs ₹1,500. The total is ₹3,000 for 5 kg, and 3,000 ÷ 5 = ₹600 per kg, which is the required price. The price ₹600 is nearer to ₹500, so more of the cheaper powder is needed, and 3 : 2 agrees with this.
+
+Q 10 | qa | Ratio, Average & Mixtures
+The salaries of P and Q together amount to ₹6,40,000. P and Q save 60% and 40%, respectively, of their individual salaries. If their expenditures are the same, then what is the ratio of P's salary to Q's salary?
+(1) 4 : 3
+(2) 2 : 3
+(3) 3 : 2
+(4) 3 : 4
+= 3
+~ Expenditure is the part of the salary left after saving. P saves 60%, so P spends 100 − 60 = 40% of his salary. Q saves 40%, so Q spends 100 − 40 = 60% of his salary. The expenditures are equal, so 40% of P = 60% of Q. This gives P/Q = 60/40 = 3/2, so the ratio of the salaries is 3 : 2. The total ₹6,40,000 is not needed for the ratio, but we can use it to check: P = ₹3,84,000 and Q = ₹2,56,000. 40% of 3,84,000 and 60% of 2,56,000 are both ₹1,53,600.
+
+Q 11 | qa | Time, Work, Speed & Distance
+A 228 m long train is running at 125 km/h. In what time (in seconds), will it pass a man running at 17 km/h in the same direction in which the train is going?
+(1) 9.2
+(2) 7.6
+(3) 6.2
+(4) 8.5
+= 2
+~ The train and the man move in the same direction, so we subtract their speeds. Relative speed = 125 − 17 = 108 km/h. To change km/h into m/s, multiply by 5/18: 108 × 5/18 = 30 m/s. To pass a man, the train has to cover only its own length, which is 228 m, because the width of a man is not counted. Time = distance ÷ speed = 228 ÷ 30 = 7.6 seconds. If the man were running towards the train, we would add the speeds, but here the direction is the same, so subtraction is correct.
+
+Q 12 | qa | Ratio, Average & Mixtures
+Find the fourth proportional of 12^35, 3^12 and 4^12.
+(1) 12^(−23)
+(2) 3^24
+(3) 12^(−11)
+(4) 4^24
+= 1
+~ If x is the fourth proportional of a, b and c, then a : b = c : x, and so x = (b × c) ÷ a. Here a = 12^35, b = 3^12 and c = 4^12. First multiply b and c. The powers are the same, so 3^12 × 4^12 = (3 × 4)^12 = 12^12. Now divide by 12^35. The bases are the same, so we subtract the powers: 12^12 ÷ 12^35 = 12^(12 − 35) = 12^(−23). So the fourth proportional is 12^(−23). The value is a very small number, because the first term 12^35 is far bigger than the product of the other two terms.
+
+Q 13 | qa | Time, Work, Speed & Distance
+Smita is faster than Pihu. Smita and Pihu each walk 48 km. The sum of their speeds is 14 km/hr, and the sum of times taken by them is 28 hours. What is Smita's speed?
+(1) 12.5 km/hr
+(2) 12 km/hr
+(3) 8 km/hr
+(4) 10 km/hr
+= 2
+~ Let Smita's speed be x km/hr. Then Pihu's speed is (14 − x) km/hr. The sum of their times is 48/x + 48/(14 − x) = 28. Adding the fractions, 48 × 14 ÷ [x(14 − x)] = 28, so x(14 − x) = 672 ÷ 28 = 24. We need two numbers whose sum is 14 and whose product is 24. These are 12 and 2. Smita is faster, so her speed is 12 km/hr and Pihu's speed is 2 km/hr. Check: 48 ÷ 12 = 4 hours and 48 ÷ 2 = 24 hours, and 4 + 24 = 28 hours, as given.
+
+Q 14 | qa | Time, Work, Speed & Distance
+Arin alone can do a piece of work in 6 days and Selvi alone can do the same in 8 days. Arin and Selvi undertook to do it for ₹7,200. With the help of Kevin, they completed the work in 3 days. How much is to be paid to Kevin?
+(1) ₹900
+(2) ₹700
+(3) ₹800
+(4) ₹600
+= 1
+~ The money is shared according to the part of the work each person does. In 3 days Arin does 3 × 1/6 = 1/2 of the work. In 3 days Selvi does 3 × 1/8 = 3/8 of the work. Together they do 1/2 + 3/8 = 7/8 of the work. The whole work was finished in these 3 days, so Kevin did the rest: 1 − 7/8 = 1/8 of the work. Kevin's share = 1/8 × 7,200 = ₹900. Check: Arin gets ₹3,600, Selvi gets ₹2,700 and Kevin gets ₹900, and the total is ₹7,200.
+
+Q 15 | qa | Time, Work, Speed & Distance
+A man goes from his house to a vegetable market at the speed of 15 km/h and walked back at the speed of 10 km/h. If the whole journey took 2 hours 30 minutes, find the distance from his house to the vegetable market (in km).
+(1) 15
+(2) 20
+(3) 12
+(4) 18
+= 1
+~ Let the distance from the house to the market be d km. Time to go = d/15 hours and time to come back = d/10 hours. The total time is 2 hours 30 minutes = 5/2 hours. So d/15 + d/10 = 5/2. The LCM of 15 and 10 is 30, so (2d + 3d)/30 = 5d/30 = d/6. Then d/6 = 5/2, which gives d = 15 km. Check: 15 km at 15 km/h takes 1 hour and 15 km at 10 km/h takes 1.5 hours. The total is 2.5 hours, which is correct. Note that the question asks for the one-way distance, not the total of 30 km.
+
+Q 16 | qa | Mensuration
+A closed wooden box measures externally 10 cm long, 8 cm broad and 6 cm high. If the thickness of the wood is 0.5 cm, then the volume of wood required is:
+(1) 165 cm^3
+(2) 300 cm^3
+(3) 230 cm^3
+(4) 150 cm^3
+= 1
+~ Volume of wood = outer volume − inner volume. The outer volume is 10 × 8 × 6 = 480 cm^3. The box is closed, so there is wood on both sides in every direction. Each inner measurement is therefore less by 2 × 0.5 = 1 cm. The inner length is 9 cm, the inner breadth is 7 cm and the inner height is 5 cm. The inner volume is 9 × 7 × 5 = 315 cm^3. Volume of wood = 480 − 315 = 165 cm^3. If the box were open at the top, the height would be reduced only by 0.5 cm, but here the box is closed, so all three measurements are reduced by 1 cm.
+
+Q 17 | qa | Percentage, Profit & Interest
+A factory owner earns 12% on the product manufactured by him. The shopkeeper earns 10% profit on the same item. If shopkeeper sells the product for ₹98.56, then the cost price of the product for the factory owner is ₹ _______.
+(1) 88
+(2) 90
+(3) 84
+(4) 80
+= 4
+~ Work backwards from the last price. The shopkeeper sells at 10% profit, so his selling price is 110% of what he paid. His cost price = 98.56 ÷ 1.10 = ₹89.60. This is also the price at which the factory owner sold the product. The factory owner earned 12%, so ₹89.60 is 112% of his own cost price. His cost price = 89.60 ÷ 1.12 = ₹80. Check: 80 × 1.12 = 89.60, and 89.60 × 1.10 = 98.56. Adding the two rates as 22% would be wrong, because the second profit is counted on a different, higher cost price.
+
+Q 18 | qa | Data Interpretation & Statistics
+Study the given graph and answer the question that follows.
+How many students obtained more than 125 marks?
+(1) 19
+(2) 17
+(3) 15
+(4) 23
+= 4
+! img/mts23c-q18.png
+~ The height of each bar shows how many students got the marks written below it. From the graph: 125 marks – 1 student, 130 marks – 3, 135 marks – 2, 140 marks – 8, 145 marks – 5, 150 marks – 4 and 160 marks – 1. "More than 125" means the bar at 125 is not counted, and all the bars after it are counted. So the number of students is 3 + 2 + 8 + 5 + 4 + 1 = 23. Another way: the total number of students is 24, and only 1 student got 125 marks, so 24 − 1 = 23 students got more than 125 marks.
+
+Q 19 | qa | Data Interpretation & Statistics
+The Pie chart below shows the expenditures (in lakh ₹) of a country on various sports during a particular year. Study the graph carefully and answer the questions given below it.
+The total expenditure on tennis, football and cricket taken together is what per cent (rounded off to 1 decimal place) more or less than the total expenditure on golf, swimming and basketball taken together?
+(1) More, 29.6%
+(2) less, 48.3%
+(3) Less, 29.6%
+(4) More, 48.3%
+= 4
+! img/mts23c-q19.png
+~ Read the values (in lakh ₹) from the chart: tennis 85, football 70, golf 48, swimming 45, cricket 60 and basketball 52. Tennis + football + cricket = 85 + 70 + 60 = 215. Golf + swimming + basketball = 48 + 45 + 52 = 145. The first total is bigger, so the answer is "more". The difference is 215 − 145 = 70. The comparison is made with the second total, so we divide by 145: (70 ÷ 145) × 100 = 48.27..., which is 48.3% after rounding off. So the expenditure is 48.3% more. Dividing by 215 instead gives about 32.6%, which is the wrong base.
+
+Q 20 | qa | Percentage, Profit & Interest
+If a loss is 1/8th of the selling price, then the loss percentage is:
+(1) 11 1/9%
+(2) 7 4/9%
+(3) 10 1/9%
+(4) 8 5/9%
+= 1
+~ Let the selling price be ₹8. The loss is 1/8 of the selling price, so the loss is ₹1. When there is a loss, cost price = selling price + loss = 8 + 1 = ₹9. Loss per cent is always worked out on the cost price, so loss % = (1 ÷ 9) × 100 = 100/9 = 11 1/9%. The common mistake is to take 1/8 directly as the answer, which gives 12.5%. That is the loss as a part of the selling price, not of the cost price. So the correct loss percentage is 11 1/9%.
+
+Q 21 | rea | Non-verbal Reasoning
+Which figure should replace the question mark (?) if the following figure series were to be continued?
+(1) Figure 1
+(2) Figure 2
+(3) Figure 3
+(4) Figure 4
+= 3
+! img/mts23c-q21.png
+~ Two moves are used by turns. In move 1 (figure 1 to 2, and 3 to 4) the four corner symbols change places and the middle symbol stays. In move 2 (figure 2 to 3) the top-left symbol goes to the middle, the top-right symbol comes to the top-left, the two bottom symbols exchange places, the old middle symbol (Y) is dropped and a new symbol comes at the top-right. The next change, figure 4 to 5, is move 2 again. So = goes to the middle, B comes to the top-left, the triangle goes to the bottom-left, the arrow to the bottom-right, 6 is dropped and a new symbol C comes at the top-right. This is figure 3. Figures 2 and 4 wrongly keep 6.
+
+Q 22 | rea | Series
+Select the combination of letters that when sequentially placed in the blanks of the given series, will complete the series.
+W _ X _ XXW _ X _ _ X
+(1) XWWXW
+(2) WWXWX
+(3) XWXWX
+(4) WXWXW
+= 3
+~ The series has 12 places, so try groups of three letters: W _ X / _ X X / W _ X / _ _ X. The second group ends in XX and the first and third groups begin with W, so the repeating group must be WXX. Filling the blanks one by one gives X, W, X, W, X, that is XWXWX. The full series is WXX / WXX / WXX / WXX, the same group four times. Option 1 would give WXX / WXX / WWX / XWX, and options 2 and 4 make the first group WWX, so none of them gives a regular repetition.
+
+Q 23 | rea | Series
+What should come in place of '?' in the given series?
+19 40 103 292 859 ?
+(1) 2536
+(2) 2560
+(3) 2490
+(4) 2508
+= 2
+~ Look at the differences between the terms: 40 − 19 = 21, 103 − 40 = 63, 292 − 103 = 189 and 859 − 292 = 567. Each difference is 3 times the one before it: 21 × 3 = 63, 63 × 3 = 189, 189 × 3 = 567. So the next difference is 567 × 3 = 1701, and the missing term is 859 + 1701 = 2560. There is another way to check it: every term is 3 times the previous term minus 17, for example 19 × 3 − 17 = 40, and 859 × 3 − 17 = 2577 − 17 = 2560. Both ways give option 2.
+
+Q 24 | rea | Series
+What should come in place of '?' in the given series?
+18 41 110 ? 938 2801 8390
+(1) 291
+(2) 317
+(3) 325
+(4) 339
+= 2
+~ Find the differences that are known: 41 − 18 = 23, 110 − 41 = 69, 2801 − 938 = 1863 and 8390 − 2801 = 5589. Here 69 = 23 × 3 and 5589 = 1863 × 3, so each difference is 3 times the previous one. The difference after 69 is 69 × 3 = 207, so the missing term is 110 + 207 = 317. Check with the next term: the next difference is 207 × 3 = 621, and 317 + 621 = 938, which is given in the series. The other options do not lead to 938 by this rule, so 317 is correct.
+
+Q 25 | rea | Analogy & Classification
+14 is related to 57 following a certain logic. Following the same logic, 22 is related to 89. To which of the following is 52 related to, following the same logic?
+(1) 209
+(2) 208
+(3) 206
+(4) 204
+= 1
+~ Find a rule that works for both given pairs. 14 × 4 = 56 and 56 + 1 = 57. In the same way, 22 × 4 = 88 and 88 + 1 = 89. So the second number is 4 times the first number plus 1. Applying this to 52: 52 × 4 = 208 and 208 + 1 = 209, so the answer is 209. Option 2, 208, is only 52 × 4; it is the answer you get if you forget to add 1. The numbers 206 and 204 are smaller than 4 times 52 and do not follow the rule at all.
+
+Q 26 | rea | Series
+What should come in place of ? in the given series based on the English alphabetical order?
+BSL, EUM, HWN, KYO, ?
+(1) MBP
+(2) MBQ
+(3) NBR
+(4) NAP
+= 4
+~ Take the letters of each place separately. The first letters are B, E, H, K: each moves 3 places forward, so the next is N. The second letters are S, U, W, Y: each moves 2 places forward, and after Y comes Z and then A, so the next is A. The third letters are L, M, N, O: each moves 1 place forward, so the next is P. The missing cluster is NAP. Options 1 and 2 begin with M, which is only 2 places after K, and option 3 has B and R in place of A and P.
+
+Q 27 | rea | Analogy & Classification
+BNFT is related to FRJX in a certain way based on the English alphabetical order. In the same way, JOEA is related to NSIE. To which of the following is HERK related to, following the same logic?
+(1) LJVP
+(2) JHVP
+(3) LIVO
+(4) KHUN
+= 3
+~ Compare the letters place by place. In BNFT and FRJX: B + 4 = F, N + 4 = R, F + 4 = J and T + 4 = X. In JOEA and NSIE: J + 4 = N, O + 4 = S, E + 4 = I and A + 4 = E. So every letter moves 4 places forward in the alphabet. Applying this to HERK: H + 4 = L, E + 4 = I, R + 4 = V and K + 4 = O, which gives LIVO. In LJVP the second and fourth letters are 5 places ahead, in KHUN all the letters are only 3 places ahead, and JHVP does not have a fixed gap.
+
+Q 28 | rea | Syllogism & Statements
+Read the given statements and conclusions carefully. You have to take the given statements to be true even if they seem to be at variance from commonly known facts. You have to decide which conclusion/s logically follow/s from the given statements.
+Statements: All buckets are plastic. Some plastic are spoons. All spoons are forks.
+Conclusion I: Some plastic are buckets.
+Conclusion II: Some plastics are forks.
+(1) Only conclusion (II) is follow.
+(2) Both conclusions (I) and (II) are follow.
+(3) Only conclusion (I) is follow.
+(4) Neither conclusion (I) nor (II) is follow.
+= 2
+~ Conclusion I: all buckets are plastic, so the circle of buckets lies inside the circle of plastic. The part of plastic that is covered by buckets shows that some plastic are buckets, so conclusion I follows. Conclusion II: some plastic are spoons, and all spoons are forks. The plastic things that are spoons must also be forks, so some plastics are forks, and conclusion II also follows. Both conclusions are therefore true in every possible diagram, and option 2 is correct. The options that accept only one conclusion, or neither of them, are wrong.
+
+Q 29 | rea | Series
+What should come in place of '?' in the given series?
+20 104 524 2624 13124 ?
+(1) 65282
+(2) 64586
+(3) 65624
+(4) 63457
+= 3
+~ Each term is 5 times the previous term plus 4. Check it: 20 × 5 + 4 = 104, 104 × 5 + 4 = 524, 524 × 5 + 4 = 2624 and 2624 × 5 + 4 = 13124. So the next term is 13124 × 5 + 4 = 65620 + 4 = 65624. The differences confirm it: they are 84, 420, 2100 and 10500, each 5 times the one before, so the next difference is 52500 and 13124 + 52500 = 65624. The other options do not fit this rule. A quick hint is that every term after the first ends in 4, and among the options only 65624 does.
+
+Q 30 | rea | Series
+What should come in place of ? in the given series based on the English alphabetical order?
+ZHS, YER, XBQ, WYP, ?
+(1) VWO
+(2) WVN
+(3) WWN
+(4) VVO
+= 4
+~ Take the letters of each place separately. The first letters are Z, Y, X, W: each moves 1 place back, so the next is V. The second letters are H, E, B, Y: each moves 3 places back (B goes back through A and Z to Y), so the next is Y − 3 = V. The third letters are S, R, Q, P: each moves 1 place back, so the next is O. The missing cluster is VVO. VWO has W as the second letter, which is only 2 places before Y, and options 2 and 3 repeat W as the first letter.
+
+Q 31 | rea | Arrangement & Puzzles
+Meena, Saroj, Goldy, Priti, Poonam and Baby are sitting around a circular table facing the centre.
+Meena sits to the immediate left of Saroj. Goldy sits 3rd to the right of Saroj. Priti sits 2nd to the left of Goldy. Poonam sits to the immediate right of Goldy.
+Who sits 2nd to the left of Baby?
+(1) Saroj
+(2) Goldy
+(3) Priti
+(4) Poonam
+= 1
+~ Give Saroj seat 0 and number the seats 1, 2, 3, 4, 5 going to her right. Meena is to the immediate left of Saroj, so she is on seat 5. Goldy is 3rd to the right of Saroj, so seat 3. Priti is 2nd to the left of Goldy, so seat 1. Poonam is to the immediate right of Goldy, so seat 4. Only seat 2 is left for Baby. Going to the right, the order is Saroj, Priti, Baby, Goldy, Poonam, Meena. The person 2nd to the left of Baby is on seat 0, which is Saroj. Priti is 1st to the left of Baby, Goldy is 1st to the right and Poonam is 2nd to the right.
+
+Q 32 | rea | Analogy & Classification
+5 is related to 20 following a certain logic. Following the same logic, 7 is related to 26. To which of the following is 2 related to, following the same logic?
+(1) 11
+(2) 13
+(3) 10
+(4) 12
+= 1
+~ Find one rule for both pairs. When the first number goes up by 2 (from 5 to 7), the second number goes up by 6 (from 20 to 26), so the first number is multiplied by 3. Then 5 × 3 = 15 and 15 + 5 = 20; also 7 × 3 = 21 and 21 + 5 = 26. The rule is: 3 times the number plus 5. For 2 we get 2 × 3 + 5 = 6 + 5 = 11, so the answer is 11. The numbers 13, 10 and 12 do not fit this rule. Always test a rule on both given pairs, because 5 × 4 = 20 alone would mislead you.
+
+Q 33 | rea | Miscellaneous Reasoning
+If 11th June 1987 is Thursday, then what will be the day of the week on 4th Dec 1989?
+(1) Tuesday
+(2) Monday
+(3) Saturday
+(4) Wednesday
+= 2
+~ Count the odd days (days left after full weeks). From 11 June 1987 to 11 June 1988 there are 366 days, because 29 February 1988 falls in between; this gives 2 odd days. From 11 June 1988 to 11 June 1989 there are 365 days, which gives 1 odd day. From 11 June 1989 to 4 December 1989 the days are 19 + 31 + 31 + 30 + 31 + 30 + 4 = 176, and 176 = 7 × 25 + 1, so 1 odd day. The total is 2 + 1 + 1 = 4 odd days. Thursday + 4 days = Monday. If you miss the leap day of 1988, you will get Sunday, which is wrong.
+
+Q 34 | rea | Coding-Decoding
+In a certain code language, 'how are you' is coded as 'aj ts el' and 'show them how' is coded as 'wn el pd'. How is 'how' coded in the given language?
+(1) pd
+(2) el
+(3) aj
+(4) wn
+= 2
+~ Look for the word that is common to both sentences and the code that is common to both codes. The sentences 'how are you' and 'show them how' have only one common word, 'how'. The codes 'aj ts el' and 'wn el pd' have only one common code word, 'el'. So 'how' is coded as 'el'. The code 'aj' belongs to 'are' or 'you' because it comes only in the first sentence, and 'pd' and 'wn' belong to 'show' or 'them' because they come only in the second. The code words need not be in the same order as the words.
+
+Q 35 | rea | Non-verbal Reasoning
+Select the correct mirror image of the given figure when the mirror is placed at MN as shown below.
+(1) Figure 1
+(2) Figure 2
+(3) Figure 3
+(4) Figure 4
+= 2
+! img/mts23c-q35.png
+~ The mirror MN stands upright to the right of the figure, so left and right are exchanged while top and bottom stay the same. The figure R p 7 F 2 b a will be read in the opposite order, a b 2 F 7 p R, and each character will also be turned from left to right. So b looks like d, p looks like q, and a, 2, F, 7 and R are seen reversed. Only figure 2 has all of these. In figure 1 the letters a and R are not reversed. In figure 3 the letter a is not reversed, and 2 and F are turned upside down. In figure 4 the 7 is not reversed and p is shown as d.
+
+Q 36 | rea | Mathematical Operations
+What will come in the place of '?' in the following equation, if '+' and '−' are interchanged and '×' and '÷' are interchanged?
+37 − 18 ÷ 6 + 325 × 25 = ?
+(1) 132
+(2) 152
+(3) 142
+(4) 122
+= 1
+~ First change the signs: − becomes +, ÷ becomes ×, + becomes − and × becomes ÷. The equation 37 − 18 ÷ 6 + 325 × 25 becomes 37 + 18 × 6 − 325 ÷ 25. Now use the BODMAS order. Division: 325 ÷ 25 = 13. Multiplication: 18 × 6 = 108. Then 37 + 108 − 13 = 145 − 13 = 132. So the answer is 132, option 1. The other options, 152, 142 and 122, differ from it by tens and come only from a slip in adding or subtracting, so do the last step carefully.
+
+Q 37 | rea | Mathematical Operations
+What will come in place of '?' in the following equation, if '−' and '×' are interchanged and '+' and '÷' are interchanged?
+7 + 7 × 3 − 4 ÷ 5 = ?
+(1) −1
+(2) −6
+(3) −2
+(4) −4
+= 2
+~ First change the signs: + becomes ÷, × becomes −, − becomes × and ÷ becomes +. The equation 7 + 7 × 3 − 4 ÷ 5 becomes 7 ÷ 7 − 3 × 4 + 5. Now use the BODMAS order. Division: 7 ÷ 7 = 1. Multiplication: 3 × 4 = 12. Then 1 − 12 + 5 = −11 + 5 = −6. So the answer is −6, option 2. Take care in the last step: work from left to right. If you add 12 and 5 first and then subtract, you get −16, which is wrong and is not among the options.
+
+Q 38 | rea | Syllogism & Statements
+Read the given statement(s) and conclusions carefully. Assuming that the information given in the statements is true, even if it appears to be at variance with commonly known facts, decide which of the given conclusions logically follow(s) from the statement(s).
+Statements: All the trucks are flies. Some scooters are flies.
+Conclusions:
+(I) All trucks are scooters.
+(II) Some scooters are trucks.
+(1) Neither conclusion (I) nor (II) is follows.
+(2) Only conclusion (I) is follows.
+(3) Both conclusions (I) and (II) are follows.
+(4) Only conclusion (II) is follows.
+= 1
+~ Trucks lie fully inside flies, and scooters share some part with flies. But the scooters that are flies may be in the part of flies that has no trucks. So there is no fixed link between trucks and scooters. Conclusion I says all trucks are scooters; this is not certain. Conclusion II says some scooters are trucks; this is possible, but it is not certain either. A conclusion follows only if it is true in every possible diagram, so neither conclusion follows. In terms of rules, the common term 'flies' is not taken fully in either of the two statements, so no conclusion can be drawn.
+
+Q 39 | rea | Coding-Decoding
+In a certain code language, 'FLOWERY' is coded as 'FYREWOL' and 'LINGUIST' is coded as 'LTSIUGNI'. What is the code for 'MANIFEST' in the given code language?
+(1) MTSEFINA
+(2) TESFINAM
+(3) SEFINAMT
+(4) MSTEGJMA
+= 1
+~ In FLOWERY the first letter F stays in its place and the remaining letters LOWERY are written in reverse order, YREWOL, so the code is FYREWOL. In the same way, in LINGUIST the letter L stays and INGUIST becomes TSIUGNI, giving LTSIUGNI. For MANIFEST, keep M and reverse ANIFEST: T, S, E, F, I, N, A. The code is MTSEFINA. Options 2 and 3 do not begin with M, so they are out at once. Option 4 begins with M, but it has the letters G and J, which are not in MANIFEST, while this code only changes the order of the letters.
+
+Q 40 | rea | Non-verbal Reasoning
+Select the option figure in which the given figure (X) is embedded as its part (rotation is NOT allowed).
+(1) Figure 1
+(2) Figure 2
+(3) Figure 3
+(4) Figure 4
+= 3
+! img/mts23c-q40.png
+~ Figure (X) has two parts joined together: three-quarters of a circle with its top-right quarter cut out, and a broad arrow with one head that starts from the corner of the cut and points to the top-right. We need the option that has this same shape in the same position. In figure 3 the three-quarter circle and the one-headed broad arrow are present exactly like this, with the ovals and lines drawn over them. In figure 1 the shaft of the arrow is a single line. In figure 2 the arrow has two heads and is away from the cut circle. In figure 4 the arrow has two heads and passes through the circle.
+
+Q 41 | cur | Awards, Books & Persons
+Which of the following Indian playback singers received the Bharat Ratna in 2001?
+(1) KS Chithra
+(2) Geeta Dutt
+(3) Lata Mangeshkar
+(4) Asha Bhosle
+= 3
+~ Lata Mangeshkar, called the Nightingale of India, received the Bharat Ratna, India's highest civilian award, in 2001. The shehnai player Ustad Bismillah Khan received it in the same year. She had already been given the Dadasaheb Phalke Award for 1989. Asha Bhosle, her younger sister, who died in April 2026, received the Dadasaheb Phalke Award and the Padma Vibhushan, but not the Bharat Ratna in 2001. KS Chithra is a leading singer of South Indian films and received the Padma Bhushan in 2021. Geeta Dutt was a famous Hindi film singer of the 1950s who died in 1972.
+
+Q 42 | cur | Awards, Books & Persons
+Which of the following cricket players wrote the autobiography ‘Playing It My Way’?
+(1) Yuvraj Singh
+(2) Sourav Ganguly
+(3) Sachin Tendulkar
+(4) Kiran More
+= 3
+~ 'Playing It My Way' is the autobiography of Sachin Tendulkar. It came out in November 2014, about a year after he retired, and was written with the sports historian Boria Majumdar. It tells the story of his childhood in Mumbai, his 24-year career and his hundred international centuries. Yuvraj Singh's book is 'The Test of My Life', about his fight with cancer. Sourav Ganguly's book is 'A Century Is Not Enough'. Kiran More is a former wicketkeeper of the Indian team and did not write this book.
+
+Q 43 | cur | Static GK & Culture
+In which city is the India Gate situated?
+(1) Delhi
+(2) Ahmedabad
+(3) Lucknow
+(4) Mumbai
+= 1
+~ India Gate stands in New Delhi, at the eastern end of Kartavya Path (earlier Rajpath). It is a war memorial for the soldiers of the British Indian Army who died in the First World War and the Third Anglo-Afghan War. It was designed by Edwin Lutyens; the foundation stone was laid in 1921 and it was inaugurated in 1931. Do not mix it up with the Gateway of India, which is on the sea front in Mumbai. Lucknow is known for the Rumi Darwaza and Ahmedabad for the Teen Darwaza.
+
+Q 44 | ih | Modern India
+Who authored the book ‘Poverty and Un-British Rule in India’ in 1901, which was highly critical of the economic impact of British Rule?
+(1) Pherozeshah Mehta
+(2) Dadabhai Naoroji
+(3) WC Bonnerji
+(4) Badruddin Tyabji
+= 2
+~ Dadabhai Naoroji, the Grand Old Man of India, wrote 'Poverty and Un-British Rule in India' in 1901. In it he explained the 'drain of wealth': a part of India's income went to Britain every year as salaries, pensions, profits and other payments, and India got nothing in return. He was President of the Congress in 1886, 1893 and 1906, and was also elected to the British Parliament in 1892. WC Bonnerji was the first Congress President (1885), Badruddin Tyabji was President in 1887, and Pherozeshah Mehta in 1890; none of them wrote this book.
+
+Q 45 | ih | Art & Culture
+The efforts of Malayalam poet Vallathol Narayana Menon and dancer and guru Kalyanikutty Amma brought back and gave a new life to the dance form _______.
+(1) Bharatanatyam
+(2) Kuchipudi
+(3) Mohiniyattam
+(4) Kathakali
+= 3
+~ Mohiniyattam, the graceful classical dance of Kerala performed mostly by women, had almost died out by the early twentieth century. The poet Vallathol Narayana Menon set up the Kerala Kalamandalam in 1930 and gave the dance a place there. Kalamandalam Kalyanikutty Amma then shaped its training and repertoire and is called the mother of modern Mohiniyattam. Bharatanatyam is from Tamil Nadu, and its revival is linked with E. Krishna Iyer and Rukmini Devi Arundale. Kuchipudi is from Andhra Pradesh. Kathakali is also from Kerala and was helped by Vallathol, but Kalyanikutty Amma's work was for Mohiniyattam.
+
+Q 46 | ih | Modern India
+Where was All Indian Muslim League formed in 1906?
+(1) Agra
+(2) Dhaka
+(3) Lahore
+(4) Delhi
+= 2
+~ The All India Muslim League was formed at Dhaka on 30 December 1906, at the end of a meeting of the Muhammadan Educational Conference. Nawab Salimullah of Dhaka took the lead, and Aga Khan III became its first permanent president. Its early aims were to protect the political rights of Muslims and to stay loyal to the British government. Lahore is known for the League session of March 1940, which passed the resolution demanding separate Muslim states. Agra and Delhi were not the places where the party was founded.
+
+Q 47 | cur | Awards, Books & Persons
+Which of the following writers wrote the autobiography ‘Truth, Love and a Little Malice’?
+(1) Khushwant Singh
+(2) Chetan Bhagat
+(3) Pratibha Ray
+(4) Amrita Pritam
+= 1
+~ 'Truth, Love and a Little Malice' is the autobiography of Khushwant Singh, the well-known writer and journalist. It was published in 2002. He also wrote the novel 'Train to Pakistan' on the Partition and 'A History of the Sikhs', and he edited The Illustrated Weekly of India. Chetan Bhagat writes popular novels such as 'Five Point Someone'. Pratibha Ray is an Odia writer known for 'Yajnaseni', the story of Draupadi, and has received the Jnanpith Award. Amrita Pritam was a Punjabi writer whose autobiography is 'Rasidi Ticket' (The Revenue Stamp).
+
+Q 48 | cur | Sports
+In 2023, a three-day All-India Taekwondo Championship was organized in _______ to mark 50 years of Korea-India diplomatic relations.
+(1) Kolkata
+(2) Bengaluru
+(3) Mizoram
+(4) New Delhi
+= 4
+~ The three-day All-India Taekwondo Championship of 2023 was held in New Delhi to mark 50 years of diplomatic relations between India and the Republic of Korea. The two countries set up full diplomatic relations in December 1973, so 2023 was the golden jubilee year, and many cultural and sports events were held. Taekwondo was chosen because it is a Korean martial art, known for its fast kicks; it has been a full Olympic medal sport since Sydney 2000. Kolkata, Bengaluru and Mizoram were not the venue of this championship.
+
+Q 49 | eco | Money, Banking & Finance
+The outward remittances under the Reserve Bank of India’s _______ made a strong comeback in the first quarter of FY23 as Indians increased spending on international travel, maintenance of close relatives and gifts.
+(1) Liberalised Remittance Scheme
+(2) Regular Remittance Scheme
+(3) Liquid Remittances Scheme
+(4) Foreign Remittances Scheme
+= 1
+~ The Liberalised Remittance Scheme (LRS) of the Reserve Bank of India was started in 2004. It allows a resident individual, including a minor, to send up to 2,50,000 US dollars abroad in one financial year without special permission. The money can be used for travel, studies, medical treatment, gifts, maintenance of close relatives, and buying shares or property abroad. When Covid restrictions ended, foreign travel rose again, so the money sent out under LRS jumped in April-June 2022. Regular, Liquid and Foreign Remittances Scheme are made-up names; the RBI has no such schemes.
+
+Q 50 | eco | Schemes & Welfare
+The Pradhan Mantri MUDRA Yojana (PMMY) scheme provide loans up to _______ to the non-corporate, non-farm small and micro entrepreneurs. (As of April 2023).
+(1) 5 lakh
+(2) 10 lakh
+(3) 2.5 lakh
+(4) 1 lakh
+= 2
+~ The Pradhan Mantri MUDRA Yojana was launched on 8 April 2015 to give loans without collateral to small non-corporate, non-farm businesses such as shopkeepers, artisans and small workshops. As of April 2023 the upper limit was Rs 10 lakh, in three groups: Shishu up to Rs 50,000, Kishore above Rs 50,000 and up to Rs 5 lakh, and Tarun above Rs 5 lakh and up to Rs 10 lakh. So Rs 5 lakh is only the Kishore limit, and 2.5 lakh and 1 lakh are not limits of the scheme. Later, in 2024, a Tarun Plus group raised the limit to Rs 20 lakh.
+
+Q 51 | geo | Indian Geography
+What is the primary cause for the highest precipitation in India?
+(1) West Garo Hills
+(2) South-West Monsoon
+(3) North-East Monsoon
+(4) East Khasi Hills
+= 2
+~ The South-West Monsoon, from June to September, brings about three-fourths of India's yearly rainfall. Its winds come from the Arabian Sea and the Bay of Bengal full of moisture. When the Bay of Bengal branch strikes the hills of Meghalaya, the air rises, cools and gives very heavy rain; Mawsynram and Cherrapunji get the highest rainfall in the country. The East Khasi Hills and the West Garo Hills are places in Meghalaya where the rain falls, not its main cause. The North-East Monsoon gives rain from October to December, mainly to Tamil Nadu and nearby coasts.
+
+Q 52 | ih | Art & Culture
+The _______ maestros who revived the art form in the late 1940s include Kelucharan Mohapatra and Raghunath Dutta.
+(1) Sattriya
+(2) Odissi
+(3) Manipuri
+(4) Chhau
+= 2
+~ Kelucharan Mohapatra and Raghunath Dutta were gurus of Odissi, the classical dance of Odisha. The dance grew out of the Mahari tradition of temple dancers and the Gotipua tradition of young boys dressed as girls, and had become weak under British rule. From the late 1940s, gurus such as Kelucharan Mohapatra, Pankaj Charan Das, Deba Prasad Das and Raghunath Dutta rebuilt it, and it was recognised as a classical dance. Sattriya is from the Vaishnava monasteries of Assam and was started by Sankaradeva. Manipuri is from Manipur. Chhau is a folk dance with martial movements, from Odisha, Jharkhand and West Bengal.
+
+Q 53 | cur | Awards, Books & Persons
+The Guru Kelucharan Mohapatra Award 2022 was conferred upon Guru Niranjan Rout and Guru Ramahari Das for their contribution to the fields of _______ dance and music.
+(1) Sattriya
+(2) Kuchipudi
+(3) Kathak
+(4) Odissi
+= 4
+~ The Guru Kelucharan Mohapatra Award is named after the great Odissi guru and is given by Srjan, the Odissi institution he founded in Bhubaneswar. For 2022 it went to Guru Niranjan Rout for Odissi dance and Guru Ramahari Das for Odissi music. The name of the award itself is a good hint, because Kelucharan Mohapatra spent his life rebuilding and teaching Odissi. Sattriya is the classical dance of Assam, Kuchipudi is from Andhra Pradesh and Kathak is the classical dance of North India, so they do not match these two gurus of Odisha.
+
+Q 54 | eco | Planning, Growth & Budget
+Which of the following is true about disposable income in relation to personal income?
+(1) Disposable income is equal to personal income.
+(2) Disposable income is always less than personal income.
+(3) Disposable income is always greater than personal income.
+(4) Disposable income can be greater or less than personal income, depending on taxes and deductions.
+= 2
+~ Personal income is all the income that people actually receive in a year from every source. Disposable income is what remains after they pay direct taxes, such as income tax, and fines and fees to the government: Disposable income = Personal income − Direct taxes and other payments. Because something is taken away, SSC marks disposable income as less than personal income. It can never be greater, so options 3 and 4 are wrong. The word 'always' is a little too strong, because for a person who pays no direct tax the two are equal. Many textbooks therefore say 'less than or equal to'. (SSC key; some sources differ.)
+
+Q 55 | sci | Physics
+Which of the following best describes the process of calorimetry?
+(1) Measuring the amount of compressive strength
+(2) Measuring the amount of force
+(3) Measuring the amount of electricity
+(4) Measuring the amount of heat energy transferred
+= 4
+~ Calorimetry is the measurement of the heat given out or taken in during a physical change or a chemical reaction. It is done in an insulated vessel called a calorimeter. It uses the rule that heat lost by the hot body = heat gained by the cold body, if no heat escapes. The heat is found from Q = m × c × ΔT, where m is mass, c is specific heat and ΔT is the change in temperature. Compressive strength is tested with a compression testing machine, force is measured with a spring balance or dynamometer, and electric current with an ammeter.
+
+Q 56 | pol | Constitution & Rights
+Which Article of the Constitution of India provides early childhood care and education for all children until they complete the age of six years?
+(1) Article 38
+(2) Article 39
+(3) Article 45
+(4) Article 40
+= 3
+~ Article 45, a Directive Principle, says that the State shall try to provide early childhood care and education for all children until they complete the age of six years. This wording was put in by the 86th Constitutional Amendment Act, 2002. The same amendment added Article 21A, which makes free and compulsory education a Fundamental Right for children from 6 to 14 years. Article 38 asks the State to build a just social order and reduce inequality. Article 39 lists policies such as equal pay for equal work. Article 40 is about organising village panchayats.
+
+Q 57 | pol | Judiciary & Constitutional Bodies
+Which of the following is NOT a constitutional body?
+(1) Election Commission
+(2) Finance Commission
+(3) Union Public Service Commission
+(4) NITI Aayog
+= 4
+~ A constitutional body is one that is set up by an Article of the Constitution itself. The Election Commission comes under Article 324, the Finance Commission under Article 280 and the Union Public Service Commission under Article 315, so these three are constitutional bodies. NITI Aayog is not mentioned in the Constitution. It was formed on 1 January 2015 by a resolution of the Union Cabinet, in place of the Planning Commission. It works as a policy think tank with the Prime Minister as its Chairperson. As it was not created by a law of Parliament either, it is neither a constitutional nor a statutory body.
+
+Q 58 | sci | Biology
+Which nutritional disorder is caused by the deficiency of vitamin B1, giving rise to problems of the peripheral nerves and wasting?
+(1) Xerophthalmia
+(2) Pernicious anaemia
+(3) Beriberi
+(4) Rickets
+= 3
+~ Beriberi is caused by a lack of vitamin B1 (thiamine). In dry beriberi the peripheral nerves are damaged, the hands and feet become weak or numb, and the muscles waste away. In wet beriberi the heart is affected and the body swells. It is seen where people live mainly on polished rice, because the vitamin is lost with the outer layer of the grain. Whole grains, pulses and nuts prevent it. Xerophthalmia (dryness of the eyes) comes from lack of vitamin A, pernicious anaemia from lack of vitamin B12, and rickets (soft bones in children) from lack of vitamin D.
+
+Q 59 | eco | Planning, Growth & Budget
+According to the National Multidimensional Poverty Index of NITI Aayog 2021, which of the following states has less than 1% multidimensionally Poor of its total population?
+(1) Maharashtra
+(2) Punjab
+(3) Telangana
+(4) Kerala
+= 4
+~ In NITI Aayog's first National Multidimensional Poverty Index report (2021), Kerala had the lowest poverty among the states: only 0.71% of its people were multidimensionally poor. Punjab was at about 5.6%, while Telangana and Maharashtra were both above 10%. Bihar had the highest share, about 52%, followed by Jharkhand and Uttar Pradesh. The index does not look at income alone. It covers three equal areas, health, education and standard of living, through 12 indicators such as nutrition, years of schooling, cooking fuel, toilets, drinking water, housing and bank account. The 2021 report used the data of NFHS-4 (2015-16).
+
+Q 60 | cur | Static GK & Culture
+According to the Hindu calendar, Holi is celebrated on _______.
+(1) Chaitra Purnima
+(2) Pausa Purnima
+(3) Phalguna Purnima
+(4) Magha Purnima
+= 3
+~ Holi, the festival of colours, is linked with the full moon (Purnima) of the month of Phalguna, which falls in February-March. Holika Dahan, the bonfire, is lit on the evening of Phalguna Purnima, and people play with colours the next day. The festival recalls the story of Prahlada and Holika, the victory of good over evil, and marks the coming of spring. Chaitra Purnima is known for Hanuman Jayanti in many parts of India. Pausa Purnima and Magha Purnima are days of holy bathing, and Guru Ravidas Jayanti falls on Magha Purnima.
+
+Q 61 | cur | Static GK & Culture
+Who was the music director of the famous song “Aye Mere Watan Ke Logon” sung by Lata Mangeshkar?
+(1) Kishore Kumar
+(2) Rajesh Roshan
+(3) C Ramchandra
+(4) Anand Raaj Anand
+= 3
+~ C Ramchandra composed the music of 'Aye Mere Watan Ke Logon', and Kavi Pradeep wrote its words. The song honours the Indian soldiers who died in the war with China in 1962. Lata Mangeshkar sang it in New Delhi on 27 January 1963 in the presence of Prime Minister Jawaharlal Nehru, who is said to have been moved to tears. Kishore Kumar is remembered mainly as a playback singer and actor. Rajesh Roshan, who gave the music for 'Julie', and Anand Raaj Anand became composers many years after this song was made.
+
+Q 62 | geo | Environment & Ecology
+In which type of forests are wild asses and camels found in India?
+(1) Tropical evergreen forests
+(2) Montane forests
+(3) Thorn forests and scrubs
+(4) Mangrove forests
+= 3
+~ Thorn forests and scrubs grow where the yearly rainfall is less than about 70 cm, as in Gujarat, Rajasthan and the dry parts of Madhya Pradesh, Haryana and Punjab. Acacia, palms, euphorbias and cacti grow here, with deep roots and small or thick leaves that save water. Wild asses live in the Rann of Kachchh and camels in the Thar Desert, both in this dry belt. Tropical evergreen forests need heavy rain and have animals such as elephants, monkeys and deer. Montane forests are in the hills and have animals such as the snow leopard and yak. Mangroves grow in tidal deltas like the Sundarbans, home of the Royal Bengal tiger.
+
+Q 63 | cur | Sports
+Which Indian sprinter bagged two gold medals, one each in the men's 100 and 200-metre races at the Flanders Cup 2023 athletics meet?
+(1) Mohammed Afsal P
+(2) Amlan Borgohain
+(3) Tejas Shirse
+(4) Jinson Johnson
+= 2
+~ Amlan Borgohain, a sprinter from Assam, won the men's 100 m and 200 m gold medals at the Flanders Cup 2023 athletics meet in Belgium. He is known for these two short races and set a national record of 20.52 seconds in the 200 m in 2022. The other three do not run these races. Mohammed Afsal P is an 800 m runner. Tejas Shirse is a 110 m hurdler. Jinson Johnson is a middle-distance runner who won the 1500 m gold medal at the 2018 Asian Games. So only Amlan Borgohain fits the word 'sprinter' in the question.
+
+Q 64 | cur | Sports
+Who became the first Indian javelin ace to win the gold at the Zurich Diamond League?
+(1) Sahil Silwal
+(2) Shivpal Yadav
+(3) Neeraj Chopra
+(4) Rohit Yadav
+= 3
+~ Neeraj Chopra won the Diamond League Final at Zurich, Switzerland, in September 2022 with a throw of 88.44 metres and became the first Indian to win the Diamond League trophy. He had already won the Olympic gold medal at Tokyo 2020 (held in 2021), India's first Olympic gold in athletics. In August 2023 he also became world champion at Budapest. Sahil Silwal, Shivpal Yadav and Rohit Yadav are Indian javelin throwers too, and Shivpal also took part in the Tokyo Olympics, but none of them has won at the Zurich Diamond League.
+
+Q 65 | eco | Planning, Growth & Budget
+Which curve examines the relationship between the rate of unemployment and the rate of money wage changes?
+(1) Phillips curve
+(2) Indifference curve
+(3) Supply curve
+(4) Demand curve
+= 1
+~ The Phillips curve is named after the economist A. W. Phillips. In 1958 he studied British data and showed that when unemployment is low, money wages rise fast, and when unemployment is high, wages rise slowly. So the curve slopes downward. Later economists used price inflation in place of wages, and the curve came to show the trade-off between inflation and unemployment. An indifference curve shows combinations of two goods that give the consumer equal satisfaction. The supply curve links price with the quantity supplied, and the demand curve links price with the quantity demanded.
+
+Q 66 | eng | Error Spotting & Sentence Improvement
+The following sentence has been split into four segments. Identify the segment that contains a grammatical error.
+When I was in high school / I participated in several extracurricular activities / such as the debate team and the school newspaper / which help me developed my communication and writing skills.
+(1) When I was in high school
+(2) which help me developed my communication and writing skills
+(3) such as the debate team and the school newspaper
+(4) I participated in several extracurricular activities
+= 2
+~ The error is in the last segment. The verb 'help' is followed by an object and then the base form of the verb, with or without 'to': help me develop, help me to develop. So 'help me developed' is wrong. The sentence also speaks of school days in the past ('was', 'participated'), so the verb should be 'helped'. The correct form is 'which helped me develop my communication and writing skills'. The other three segments are correct: 'When I was in high school' sets the past time, 'participated in' takes the right preposition, and 'such as' correctly introduces examples.
+
+Q 67 | eng | Error Spotting & Sentence Improvement
+Select the most appropriate option that can substitute the underlined segment in the given sentence.
+The rise in temperature is playing havoc with India's 'rainfall which is pertinent' for India's agriculture sector.
+(1) rainfall who is pertinent
+(2) rainfall which is significant
+(3) rainfall which is decant
+(4) rainfall which was mendicant
+= 2
+~ 'Pertinent' means relevant to the matter being discussed and is normally followed by 'to', so it does not suit rainfall and farming here. The sentence wants to say that rainfall is very important for agriculture, and 'significant for' gives exactly this sense. So 'rainfall which is significant' is the best replacement. Option 1 is wrong because 'who' is used for persons, not for rainfall. 'Decant' is a verb that means to pour a liquid from one container into another, so it cannot describe rainfall. 'Mendicant' means a beggar or living by begging, and 'was' also breaks the present tense.
+
+Q 68 | eng | Idioms & One-word Substitution
+Select the most appropriate idiom to fill in the blank.
+Sameera has been in _______ since she got selected for a highly paid job at a multinational company.
+(1) seventh heaven
+(2) all the rage
+(3) the dark
+(4) a cold day in July
+= 1
+~ 'To be in seventh heaven' means to be extremely happy. Sameera has been selected for a highly paid job at a multinational company, so great joy is the natural feeling, and the idiom also fits after 'has been in'. 'All the rage' means very popular or fashionable at a particular time, and it is not used after 'in'. 'In the dark' means not knowing about something, which has no link with getting a good job. 'A cold day in July' refers to something that is very unlikely to happen, so it does not describe a person's feelings.
+
+Q 69 | eng | Idioms & One-word Substitution
+Select the most appropriate meaning of the underlined segment in the given sentence.
+I hope you 'break a leg' at your performance tonight!
+(1) Give up
+(2) Make a mistake
+(3) Perform well
+(4) Hurt yourself
+= 3
+~ 'Break a leg' is an idiom used to wish someone good luck, especially an actor, singer or dancer just before going on stage. So 'I hope you break a leg at your performance tonight' means 'I hope you perform well tonight'. The idiom must not be taken word for word, so 'Hurt yourself' is wrong; nobody would hope for that. 'Give up' means to stop trying and 'Make a mistake' means to do something wrong. Both are bad wishes, while the speaker is clearly encouraging the performer.
+
+Q 70 | eng | Idioms & One-word Substitution
+Select the most appropriate option to fill in the blank.
+Winning the championship was a dream come true for the team, but being awarded the MVP trophy was _______.
+(1) the silver lining
+(2) the bird in the bush
+(3) a cold turkey
+(4) the icing on the cake
+= 4
+~ 'The icing on the cake' means something extra that makes a good thing even better. The team had already won the championship, which was a dream come true, and the MVP (most valuable player) trophy was an added joy on top of it. So this idiom fits. 'The silver lining' is a hopeful side of a bad situation, but nothing bad has happened here. 'The bird in the bush' comes from a proverb and stands for something uncertain that one does not yet have. 'Cold turkey' refers to giving up a bad habit suddenly and completely.
+
+Q 71 | eng | Vocabulary
+Select the most appropriate ANTONYM of the underlined word.
+We requested grandmother to 'extend' her visit.
+(1) Imperil
+(2) Curtail
+(3) Assail
+(4) Bewail
+= 2
+~ To 'extend' a visit means to make it longer. Its opposite is 'curtail', which means to cut short or reduce, as in 'He had to curtail his holiday because of urgent work.' So 'Curtail' is the correct antonym. 'Imperil' means to put someone or something in danger. 'Assail' means to attack someone strongly, either physically or with words. 'Bewail' means to express great sorrow or to complain loudly about something. None of these three has anything to do with the length of a visit, so they cannot be the opposite of 'extend'.
+
+Q 72 | eng | Idioms & One-word Substitution
+Select the most appropriate option that can substitute the underlined segment in the given sentence.
+Simon 'is afraid of closed space'.
+(1) has xenophobia
+(2) has ecophobia
+(3) has claustrophobia
+(4) has hydrophobia
+= 3
+~ The one word for an extreme fear of closed or narrow spaces, such as a lift or a small room without windows, is 'claustrophobia'. So 'Simon has claustrophobia' says the same thing as 'Simon is afraid of closed space'. In these words the ending 'phobia' means a strong fear, and the first part tells us what is feared. 'Xenophobia' is a fear or dislike of foreigners or strangers. 'Hydrophobia' is a fear of water and is also a name for rabies. 'Ecophobia' is usually explained as a fear of one's home or surroundings. None of these refers to closed space.
+
+Q 73 | eng | Vocabulary
+Select the most appropriate synonym of the given word.
+Magnificent
+(1) Justify
+(2) Glorious
+(3) Highest
+(4) Modest
+= 2
+~ 'Magnificent' means extremely beautiful, grand or impressive, as in 'a magnificent palace'. 'Glorious' means splendid, very beautiful or worthy of great praise, so it is the closest in meaning. 'Justify' is a verb meaning to show that something is right or reasonable, so it is not even the same part of speech. 'Highest' only tells us about height or rank and does not carry the idea of beauty or splendour. 'Modest' means humble, simple or not very large, which is nearly the opposite of 'magnificent'.
+
+Q 74 | eng | Spelling
+The sentence given below contains some spelling errors. Select the option that has the correct spellings.
+Appliications of subjects like Physiks and chemmistry in our dayly life also have higher visibelity than those of Biology.
+(1) Applicasions of subjects like Physiks and Cemistry in our dayly life also have higher visibility than those of Biology.
+(2) Appliications of subjects like Physics and chemistry in our dayly life also have higher visibelity than those of Biology.
+(3) Applications of subjects like Physics and Chemistry in our daily life also have higher visibility than those of Biology.
+(4) Applicacions of subjects like Physics and chemmistry in our daily life also have higher visibilety than those of Biology.
+= 3
+~ The correct spellings are applications, Physics, Chemistry, daily and visibility, and only option 3 has all five right. Remember that 'day' changes its 'y' to 'i' in 'daily', and 'visible' becomes 'visibility' with the ending '-ility'. Option 1 is wrong in 'Applicasions', 'Physiks', 'Cemistry' and 'dayly'. Option 2 corrects Physics and chemistry but keeps 'Appliications', 'dayly' and 'visibelity'. Option 4 has 'Applicacions', 'chemmistry' and 'visibilety'. In such questions, check one word at a time and strike out every option in which it is misspelt.
+
+Q 75 | eng | Error Spotting & Sentence Improvement
+Parts of the given sentence have been underlined. One of them contains an error. The underlined parts are given as options with some changes. Select the option that correctly rectifies the error.
+The weather 'is' 'cold' tonight than 'it' 'was' yesterday.
+(1) its
+(2) are
+(3) were
+(4) colder
+= 4
+~ The sentence compares the weather of tonight with that of yesterday, and the word 'than' shows this. With 'than' we need the comparative degree of the adjective, so 'cold' must become 'colder': 'The weather is colder tonight than it was yesterday.' The other underlined parts are already right. 'Weather' is singular, so 'is' is correct and 'are' would be wrong. 'It' stands for the weather as the subject, so the possessive 'its' cannot replace it. 'It' is singular and the time is yesterday, so 'was' is correct and 'were' is not needed.
+
+Q 76 | eng | Spelling
+Select the option that correctly rectifies the underlined spelling error in the given sentence.
+Little children are afraid to go to school because of the 'agrassive' seniors who tend to bully them.
+(1) Aggresive
+(2) Aggressive
+(3) Agrresive
+(4) Agrressive
+= 2
+~ The correct spelling is 'aggressive', with double 'g', a single 'r' and double 's': a-g-g-r-e-s-s-i-v-e. It means ready to attack or behaving in an angry and threatening way, which suits seniors who bully little children. Option 1, 'Aggresive', has only one 's' in the middle. Option 3, 'Agrresive', has a single 'g', a double 'r' and only one 's'. Option 4, 'Agrressive', gets the double 's' right but doubles 'r' in place of 'g'. The related words 'aggression' and 'aggressor' also have double 'g' and double 's'.
+
+Q 77 | eng | Fill in the Blanks & Cloze Test
+Select the most appropriate option to fill in the blank.
+The scratches on her hands were clear signs of domestic violence, _______ and said that she got scratched by barbed wire fencing.
+(1) and poverty
+(2) yet she lied
+(3) which was enough evidence
+(4) done a while ago
+= 2
+~ The first part says that the scratches clearly showed domestic violence, but the last part says she gave a different reason, barbed wire fencing. So the blank needs a word of contrast and also a subject and verb to go with 'and said'. 'Yet she lied' gives both: 'yet she lied and said that she got scratched by barbed wire fencing'. With 'and poverty', 'which was enough evidence' or 'done a while ago', the verb 'said' has no proper subject, because there is no 'she' before it. These options also fail to show the contrast between the truth and her statement.
+
+Q 78 | eng | Voice & Narration
+Select the most appropriate option that can substitute the underlined segment in the given sentence.
+Rahul's sister says that 'my brother is the best dancer in the city'.
+(1) her brother is the best dancer in the city
+(2) my brother was the best dancer in the city
+(3) her brother was the best dancer in the city
+(4) his brother was the best dancer in the city
+= 1
+~ The word 'that' after 'says' shows that this is reported (indirect) speech. In reported speech, a first person pronoun changes according to the subject of the reporting verb. The speaker is Rahul's sister, so 'my' becomes 'her'. The reporting verb 'says' is in the present tense, so the tense inside the clause does not change and 'is' stays 'is'. This gives 'her brother is the best dancer in the city'. Option 2 keeps 'my' and changes the tense, option 3 wrongly uses 'was', and option 4 uses 'his', which does not refer to the sister, along with 'was'.
+
+Q 79 | eng | Error Spotting & Sentence Improvement
+Select the most appropriate option that can substitute the underlined segment in the given sentence. If there is no need to substitute it, select 'No improvement required'.
+A wonder in the plant kingdom, the Great Banyan Tree of the AJC Bose Botanical Garden at Shibpur in Howrah, 'occupies a unique position in' the world records.
+(1) occupying a unique position in
+(2) occupies an unique position in
+(3) No improvement required
+(4) being occupied a unique position of
+= 3
+~ The sentence is already correct. The subject 'the Great Banyan Tree' is singular and needs a main verb, and 'occupies' in the simple present is right for a fact that is true now. 'Unique' begins with a 'yoo' sound, which is a consonant sound, so the article is 'a', not 'an'. This makes option 2 wrong. In option 1, 'occupying' is only a participle, so the sentence would be left without a main verb. Option 4, 'being occupied a unique position of', has the same fault, and 'position of' is also wrong because the correct phrase is 'a position in'.
+
+Q 80 | eng | Error Spotting & Sentence Improvement
+Parts of the following sentence have been given as options. Select the option that contains an error.
+The cholera is a frightful disease.
+(1) is
+(2) The cholera
+(3) frightful disease
+(4) a
+= 2
+~ Names of diseases such as cholera, malaria, typhoid and cancer do not normally take an article when we speak of them in general. So 'The cholera' is wrong, and the sentence should be 'Cholera is a frightful disease.' The other parts are correct. 'Is' agrees with the singular noun 'cholera'. 'Disease' is a singular countable noun, so it needs an article, and 'a' is right because 'frightful' begins with a consonant sound. 'Frightful disease' is a correct adjective and noun pair, meaning a disease that causes fear.
+
+Q 81 | eng | Spelling
+The sentence given below has spelling errors. Select the sentence without spelling errors.
+Knowledge and awareness about my own self has to preceede my knowledge of things other than me.
+(1) Knowledge and awareness about my own self has to preceede my knowledge of things other then me.
+(2) Knowledge and awareness about my own self has to precede my knowledge of things other than me.
+(3) Knowlegde and awareness about my own self has to preceede my knowlegde of things other than me.
+(4) Knowledge and awarenes about my own self has to preceede my knowledge of things other than me.
+= 2
+~ The misspelt word in the sentence is 'preceede'. The correct spelling is 'precede', which means to come before something in time or order. Only option 2 writes it correctly and keeps all the other words right. Option 1 still has 'preceede' and also uses 'then' in place of 'than'; the phrase is 'other than'. Option 3 has 'Knowlegde' in two places along with 'preceede'. Option 4 has 'awarenes' with one 's' and again 'preceede'. Remember the pattern: precede, recede and concede end in '-cede', while proceed, exceed and succeed end in '-ceed'.
+
+Q 82 | eng | Idioms & One-word Substitution
+Select the most appropriate idiom to fill in the blank.
+If Peter said he would get that book for you, he will do it. He always _______.
+(1) keeps under his hat
+(2) keeps him at arm's length
+(3) keeps his word
+(4) keeps his shirt on
+= 3
+~ 'To keep one's word' means to do what one has promised. The first sentence says that if Peter said he would get the book, he will surely do it, so 'He always keeps his word' completes the idea. 'To keep something under one's hat' means to keep it secret, and it needs an object such as 'it'. 'To keep someone at arm's length' means to avoid being too close or friendly with that person. 'To keep one's shirt on' means to stay calm and not lose one's temper. None of these is about fulfilling a promise.
+
+Q 83 | eng | Error Spotting & Sentence Improvement
+Select the most appropriate option that can substitute the underlined segment in the given sentence.
+It 'has raining' very hard and he has a very large umbrella to keep off the rain-drops.
+(1) shall rain
+(2) is raining
+(3) will be rainy
+(4) rained
+= 2
+~ 'Has raining' is not a correct verb form. After 'has' we need a past participle ('has rained') or 'been' with the '-ing' form ('has been raining'). The second part, 'he has a very large umbrella to keep off the rain-drops', shows that the rain is falling now, so the present continuous 'is raining' is right. 'Shall rain' and 'will be rainy' refer to the future, and 'will be rainy very hard' is also wrong because 'very hard' cannot follow the adjective 'rainy'. 'Rained' is in the past tense and does not match 'has' in the second part.
+
+Q 84 | eng | Vocabulary
+Select the most appropriate synonym of the underlined word in the given sentence.
+Shiya had more 'grit' than her other siblings.
+(1) power
+(2) level
+(3) gap
+(4) courage
+= 4
+~ In this sentence 'grit' means courage and strength of mind that help a person to keep going in spite of difficulty. So 'courage' is the closest synonym: Shiya was braver and more determined than her brothers and sisters. 'Power' means strength, control or authority over others, and a powerful person need not have firmness of mind, so it is not as close. 'Level' means a height, stage or flat surface, and 'gap' means an empty space or a difference between two things. These two have no link in meaning with 'grit'. The word 'grit' can also mean tiny pieces of stone or sand, but that sense does not fit here.
+
+Q 85 | eng | Error Spotting & Sentence Improvement
+The following sentence has been divided into four parts. Identify the part that contains an error.
+(A) The twins are / (B) often told that / (C) they are resembling / (D) each other.
+(1) C
+(2) A
+(3) B
+(4) D
+= 1
+~ The error is in part C. 'Resemble' is a stative verb: it tells us about a state, not an action, so it is not normally used in the continuous tense. We should say 'they resemble each other', not 'they are resembling each other'. Other verbs of this kind are know, belong, own, contain and seem. The other parts are correct. 'The twins are often told that' is a proper passive form with a plural subject and plural verb. 'Each other' is right for two persons, and no preposition is needed because 'resemble' takes a direct object; 'resemble with' or 'resemble to' would be wrong.
+
+Q 86 | eng | Fill in the Blanks & Cloze Test
+In the following passage some words have been deleted. Fill in the blanks with the help of the alternatives given. Select the most appropriate option for each number.
+Each essay is set (1)_______ against its background and made simpler by providing (2)_______ summary and critical commentary, short notes on textual issues, and (3)_______ of important critical and theoretical issues under the heading essay topics. (4)_______ of the most commonly used terms in the literature is given at the end and meant to serve as ready reference. This book will cater the (5)_______ of students of literature and teachers teaching this course.
+Select the most appropriate option to fill in blank number 1.
+(1) in
+(2) at
+(3) on
+(4) off
+= 4
+~ The phrasal verb 'set off' has a special meaning when it is followed by 'against': to place something beside a different thing so that it stands out clearly. 'Each essay is set off against its background' therefore means that every essay is shown clearly in relation to its background. The word 'against' after the blank is the clue. 'Set in' is said of a season, disease or bad weather that begins and seems likely to continue. 'Set on' can mean to attack someone or to be determined about something. 'Set at' is used for fixing a price, rate or level. None of these fits before 'against its background'.
+
+Q 87 | eng | Fill in the Blanks & Cloze Test
+In the following passage some words have been deleted. Fill in the blanks with the help of the alternatives given. Select the most appropriate option for each number.
+Each essay is set (1)_______ against its background and made simpler by providing (2)_______ summary and critical commentary, short notes on textual issues, and (3)_______ of important critical and theoretical issues under the heading essay topics. (4)_______ of the most commonly used terms in the literature is given at the end and meant to serve as ready reference. This book will cater the (5)_______ of students of literature and teachers teaching this course.
+Select the most appropriate option to fill in blank number 2.
+(1) there
+(2) its
+(3) that
+(4) this
+= 2
+~ The blank comes before the noun 'summary', and the summary belongs to the essay. So we need a possessive word that stands for 'each essay'. 'Each essay' is singular and is a thing, so the right word is 'its': 'by providing its summary and critical commentary'. The same word is used earlier in the sentence in 'its background'. 'There' is an adverb of place and cannot come before 'summary' as a possessive; even 'their' would be plural. 'That' and 'this' only point to one particular summary, and no summary has been mentioned before, so they do not connect it with each essay.
+
+Q 88 | eng | Fill in the Blanks & Cloze Test
+In the following passage some words have been deleted. Fill in the blanks with the help of the alternatives given. Select the most appropriate option for each number.
+Each essay is set (1)_______ against its background and made simpler by providing (2)_______ summary and critical commentary, short notes on textual issues, and (3)_______ of important critical and theoretical issues under the heading essay topics. (4)_______ of the most commonly used terms in the literature is given at the end and meant to serve as ready reference. This book will cater the (5)_______ of students of literature and teachers teaching this course.
+Select the most appropriate option to fill in blank number 3.
+(1) mindset
+(2) chats
+(3) discussions
+(4) thinking
+= 3
+~ The sentence lists what the book provides: a summary, critical commentary, short notes and one more thing about 'important critical and theoretical issues'. Serious issues are treated in 'discussions', so 'discussions of important critical and theoretical issues' is right in meaning, and the plural noun also matches 'short notes'. 'Chats' are light and informal talks, so the word does not suit an academic book. 'Mindset' means a person's fixed way of thinking, and a book cannot provide a 'mindset of issues'. 'Thinking' is a mental activity, not something printed under a heading, and we say 'thinking about' or 'thinking on' an issue.
+
+Q 89 | eng | Fill in the Blanks & Cloze Test
+In the following passage some words have been deleted. Fill in the blanks with the help of the alternatives given. Select the most appropriate option for each number.
+Each essay is set (1)_______ against its background and made simpler by providing (2)_______ summary and critical commentary, short notes on textual issues, and (3)_______ of important critical and theoretical issues under the heading essay topics. (4)_______ of the most commonly used terms in the literature is given at the end and meant to serve as ready reference. This book will cater the (5)_______ of students of literature and teachers teaching this course.
+Select the most appropriate option to fill in blank number 4.
+(1) figures
+(2) glossary
+(3) grammar
+(4) data
+= 2
+~ A 'glossary' is a list of special or difficult words with their meanings, usually placed at the end of a book. The passage gives all these clues: 'the most commonly used terms', 'given at the end' and 'ready reference'. So 'glossary' is the right word, and being singular it also agrees with the verb 'is given'. 'Figures' means numbers or diagrams and is plural, so it does not agree with 'is'. 'Grammar' is the set of rules of a language, not a list of terms. 'Data' means facts or information collected for study, and we do not speak of the 'data of terms' for looking up meanings.
+
+Q 90 | eng | Fill in the Blanks & Cloze Test
+In the following passage some words have been deleted. Fill in the blanks with the help of the alternatives given. Select the most appropriate option for each number.
+Each essay is set (1)_______ against its background and made simpler by providing (2)_______ summary and critical commentary, short notes on textual issues, and (3)_______ of important critical and theoretical issues under the heading essay topics. (4)_______ of the most commonly used terms in the literature is given at the end and meant to serve as ready reference. This book will cater the (5)_______ of students of literature and teachers teaching this course.
+Select the most appropriate option to fill in blank number 5.
+(1) desires
+(2) whims
+(3) feelings
+(4) needs
+= 4
+~ The common expression is 'to cater to the needs of someone', which means to provide what people require. A study book gives students and teachers the help they require for their course, so 'needs' is the right word. 'Desires' are strong wishes, and a reference book is written for study requirements, not for wishes. 'Whims' are sudden and often unreasonable wishes, so the word does not suit a serious book. 'Feelings' are emotions, and a book with summaries, notes and a glossary is not meant to serve emotions. Note that careful English uses 'cater to' or 'cater for'; the passage as printed leaves out this preposition.

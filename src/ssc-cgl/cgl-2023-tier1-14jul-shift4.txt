@@ -1,0 +1,1004 @@
+# SSC Combined Graduate Level Examination 2023, Tier-I, held 14 July 2023, Shift 4 (5:15 PM). 100 questions, 200 marks, 60 minutes.
+# Source: SSC's own question paper as candidates print it from SSC's portal (the response sheet, copy via Physics Wallah's Drive); answers are the options SSC marked correct on that sheet (answer-key stage). The sheet was in English; the Hindi is Learn with Anil's translation. Explanations by Learn with Anil.
+
+Q 1 | rea | Mathematical Operations
+Which two signs should be interchanged to make the given equation correct?
+60 × 4 + 9 ÷ 3 − 8 = 34
+(1) + and −
+(2) ÷ and +
+(3) + and ×
+(4) ÷ and ×
+= 4
+~ Test each pair and solve by BODMAS. Interchanging ÷ and × gives 60 ÷ 4 + 9 × 3 − 8 = 15 + 27 − 8 = 34, which is the right-hand side, so this pair is correct. With + and − the left side is 60 × 4 − 9 ÷ 3 + 8 = 240 − 3 + 8 = 245. With ÷ and + it is 60 × 4 ÷ 9 + 3 − 8, which is not even a whole number. With + and × it is 60 + 4 × 9 ÷ 3 − 8 = 60 + 12 − 8 = 64. Only ÷ and × gives 34.
+
+Q 2 | rea | Miscellaneous Reasoning
+Select the Venn diagram that best illustrates the relationship between the following classes.
+Leafy Vegetables, Salad, Food
+Leafy Vegetables = L
+Salad = S
+Food = F
+(1) Figure 1
+(2) Figure 2
+(3) Figure 3
+(4) Figure 4
+= 3
+! img/c23s4-q2.png
+~ All leafy vegetables are eaten as food and every salad is also food, so both circles L and S must lie completely inside the big circle F. Some leafy vegetables, such as lettuce, are used in salads, but others are cooked, and a salad can also be made of things that are not leafy vegetables, such as cucumber or fruit. So L and S overlap only partly. Figure 3 shows exactly this. Figure 1 wrongly puts all leafy vegetables inside salad, and Figures 2 and 4 leave a part of the classes outside food.
+
+Q 3 | rea | Analogy & Classification
+Select the set in which the numbers are related in the same way as are the numbers of the following sets.
+(NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding /Subtracting/multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed)
+(49, 63, 441)
+(7, 14, 14)
+(1) (7, 28, 35)
+(2) (14, 28, 56)
+(3) (7, 14, 45)
+(4) (12, 18, 324)
+= 2
+~ In both given sets the third number is the product of the first two divided by 7. Check: 49 × 63 ÷ 7 = 7 × 63 = 441, and 7 × 14 ÷ 7 = 14. Now test the options. (14, 28, 56): 14 × 28 ÷ 7 = 2 × 28 = 56, so it follows the rule. (7, 28, 35): 7 × 28 ÷ 7 = 28, not 35. (7, 14, 45): 7 × 14 ÷ 7 = 14, not 45. (12, 18, 324): 12 × 18 = 216, which is not even divisible by 7, so 324 cannot come. Only option 2 fits.
+
+Q 4 | rea | Series
+Which of the following numbers will replace the question mark (?) in the given series?
+15, ?, 27, 39, 55, 75
+(1) 19
+(2) 20
+(3) 21
+(4) 18
+= 1
+~ Look at the differences between the known neighbours: 39 − 27 = 12, 55 − 39 = 16 and 75 − 55 = 20. The differences are multiples of 4 that increase by 4 each time. Going backwards, the two earlier differences must be 8 and 4. So the missing number is 27 − 8 = 19, and the check is 15 + 4 = 19. The full series is 15, 19, 27, 39, 55, 75 with differences 4, 8, 12, 16, 20. The numbers 18, 20 and 21 break this pattern.
+
+Q 5 | rea | Non-verbal Reasoning
+Which of the answer figures is the exact mirror image of the given problem figure when the mirror is held at the right side?
+Problem figure:
+(1) Figure 1
+(2) Figure 2
+(3) Figure 3
+(4) Figure 4
+= 4
+! img/c23s4-q5.png
+~ When the mirror is on the right side, left and right change places, while top and bottom stay the same. So the top right item of the problem figure (black arrow pointing left with a white diamond) comes to the top left as a black arrow pointing right with a white diamond below its head. The white arrow of the top left comes to the top right and points left with a black diamond. In the lower row the white arrow comes to the left, pointing right, and the black arrow goes to the right, pointing left, both with black diamonds above. Only Figure 4 shows all four items like this.
+
+Q 6 | rea | Coding-Decoding
+In a certain code language, ‘MANAGE’ is written as ‘HJDQDP’ and ‘LITTLE’ is written as ‘HOWWLO’. How will ‘POLICY’ be written in that language?
+(1) CPMDOZ
+(2) QPMJDZ
+(3) YCILOP
+(4) BFLORS
+= 4
+~ The word is first written in reverse order and then every letter is moved 3 places forward. MANAGE reversed is EGANAM; adding 3 to each letter gives H, J, D, Q, D, P = HJDQDP. LITTLE reversed is ELTTIL; adding 3 gives H, O, W, W, L, O = HOWWLO. In the same way POLICY reversed is YCILOP. Now Y+3 = B, C+3 = F, I+3 = L, L+3 = O, O+3 = R and P+3 = S. The code is BFLORS. Option 3, YCILOP, is only the reversed word, without the +3 step.
+
+Q 7 | rea | Series
+Select the figure from among the given options that can replace the question mark (?) in the following series.
+(1) Figure 1
+(2) Figure 2
+(3) Figure 3
+(4) Figure 4
+= 2
+! img/c23s4-q7.png
+~ The triangle turns by 180° at every step. The first figure is an upright triangle with its left half black. After a half turn it becomes an inverted triangle with its right half black, which is the second figure. The third figure is the same as the first and the fourth is the same as the second. So the figures repeat after every two steps, and the fifth must be the same as the first and third: an upright triangle with the left half black. That is Figure 2. Figure 3 has the wrong half black, Figure 1 is fully black and Figure 4 has no shading.
+
+Q 8 | rea | Analogy & Classification
+Select the option that is related to the third word in the same way as the second word is related to the first word.
+(The words must be considered as meaningful English words and must NOT be related to each other based on the number of letters/number of consonants/vowels in the word)
+Ophthalmology : Eyes :: Dermatology : ?
+(1) Nerves
+(2) Skin
+(3) Bones
+(4) Brain
+= 2
+~ The first word is a branch of medicine and the second word is the part of the body it deals with. Ophthalmology is the study and treatment of the eyes. In the same way, dermatology is the study and treatment of the skin; the Greek word "derma" means skin. The other options belong to other branches: nerves and the brain are treated in neurology, and bones in orthopaedics (the study of bones is called osteology). So the pair is completed by Skin.
+
+Q 9 | rea | Analogy & Classification
+Select the set in which the numbers are related in the same way as the numbers of the given sets. (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding /subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.)
+(4, 6, 8)
+(6, 8, 10)
+(1) (2, 12, 8)
+(2) (8, 12, 16)
+(3) (5, 30, 10)
+(4) (18, 18, 16)
+= 2
+~ In each given set the middle number is the average of the first and the third number. For (4, 6, 8): (4 + 8) ÷ 2 = 6. For (6, 8, 10): (6 + 10) ÷ 2 = 8. Now test the options. (8, 12, 16): (8 + 16) ÷ 2 = 12, so the rule holds. (2, 12, 8): (2 + 8) ÷ 2 = 5, not 12. (5, 30, 10): (5 + 10) ÷ 2 = 7.5, not 30. (18, 18, 16): (18 + 16) ÷ 2 = 17, not 18. Only option 2 has its three numbers equally spaced like the given sets.
+
+Q 10 | rea | Analogy & Classification
+Select the option that is related to the third word in the same way as the second word is related to the first word.
+(The words must be considered as meaningful English words and must not be related to each other based on the number of letters/number of consonants/vowels in the word.)
+Tortoise : Hatchling :: Rabbit : ?
+(1) Shoat
+(2) Kitten
+(3) Piglet
+(4) Calf
+= 2
+~ The second word is the name of the young one of the animal in the first word. A baby tortoise that has just come out of the egg is called a hatchling. In the same way, a baby rabbit is called a kitten (also a kit), so Kitten is correct, even though most people use this word only for a young cat. A shoat is a young pig that has been weaned, a piglet is a baby pig, and a calf is the young one of a cow, elephant or whale. None of these is used for a rabbit.
+
+Q 11 | rea | Analogy & Classification
+Select the set in which the numbers are related in the same way as are the numbers of the following sets. (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding /subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.)
+(15, 20, 4)
+(30, 30, 3)
+(1) (44, 187, 44)
+(2) (30, 190, 15)
+(3) (35, 120, 19)
+(4) (60, 400, 20)
+= 4
+~ The middle number is the product of the first and the third number divided by 3. For (15, 20, 4): 15 × 4 ÷ 3 = 60 ÷ 3 = 20. For (30, 30, 3): 30 × 3 ÷ 3 = 30. Now test the options. (60, 400, 20): 60 × 20 ÷ 3 = 1200 ÷ 3 = 400, so the rule holds. (30, 190, 15): 30 × 15 ÷ 3 = 150, not 190. For (44, 187, 44) the product 1936 and for (35, 120, 19) the product 665 are not divisible by 3, so a whole number cannot come in the middle. Only option 4 is right.
+
+Q 12 | rea | Coding-Decoding
+In a certain code language, “PENDANT” is written as “QFOEBOU” and “LAWFUL” is written as “MBXGVM”. How will “IMPOSE” be written in that language?
+(1) JNQPTF
+(2) INPQSG
+(3) KMPRSF
+(4) IMQQSG
+= 1
+~ Every letter is replaced by the next letter of the alphabet (+1). In PENDANT: P→Q, E→F, N→O, D→E, A→B, N→O, T→U, which gives QFOEBOU. In LAWFUL: L→M, A→B, W→X, F→G, U→V, L→M, which gives MBXGVM. Now code IMPOSE in the same way: I→J, M→N, P→Q, O→P, S→T, E→F. The code is JNQPTF. The first letter alone settles it, because I must become J, and the other three options begin with I or K.
+
+Q 13 | rea | Blood Relations & Directions
+‘P @ Q’ means ‘P is the wife of Q’.
+‘P # Q’ means ‘P is the brother of Q’.
+‘P $ Q’ means ‘P is the father of Q’.
+‘P – Q’ means ‘P is the daughter of Q’.
+If Z – B $ D $ G, then how is Z related to G?
+(1) Z is the mother of G
+(2) Z is the sister of G
+(3) Z is the father’s sister of G
+(4) Z is the daughter of G
+= 3
+~ Read the expression in parts. Z – B means Z is the daughter of B. B $ D means B is the father of D. D $ G means D is the father of G. So Z and D are both children of B, which makes Z the sister of D. As D is the father of G, Z is the sister of G's father, that is, G's paternal aunt (bua). Z is one generation above G, so she cannot be the sister or the daughter of G, and G's parent is D, not Z, so "mother" is also wrong.
+
+Q 14 | rea | Non-verbal Reasoning
+Select the option figure in which the given figure is embedded (rotation is NOT allowed).
+(1) Figure 1
+(2) Figure 2
+(3) Figure 3
+(4) Figure 4
+= 4
+! img/c23s4-q14.png
+~ The given figure has four sides: a short vertical side on the left, a long side sloping down to the right from its top, a short side sloping down to the right from its bottom, and a last side joining these two on the right. Look for it a little to the right of the centre of each square. In Figure 4 all four of these lines are present. In Figure 1 the long sloping side is broken, because its first part is missing. In Figure 2 the vertical side stops too early. In Figure 3 the lower left sloping side is missing. So the figure is embedded only in Figure 4.
+
+Q 15 | rea | Non-verbal Reasoning
+Select the option figure which is embedded in the given figure (rotation is NOT allowed).
+(1) Figure 1
+(2) Figure 2
+(3) Figure 3
+(4) Figure 4
+= 3
+! img/c23s4-q15.png
+~ Look at the upper part of the given figure, to the left of the curved line. There is a closed shape with a flat top, two vertical sides (the right one a little longer) and two sloping lines that meet in a point at the bottom. This is exactly the five-sided shape of Figure 3, in the same position. The other options cannot be found without turning or changing them: the given figure has no half circle crossed by two horizontal lines as in Figure 1; the upper triangle of Figure 2 has straight sides, but the part at that place is closed by the curve; and no four-sided shape is joined to the right of the left-pointing triangle as in Figure 4. So Figure 3 is embedded.
+
+Q 16 | rea | Analogy & Classification
+The second number in the given number pairs is obtained by performing certain mathematical operation(s) on the first number. The same operation(s) are followed in all the number pairs, EXCEPT one. Find that odd number pair.
+(1) (87, 522)
+(2) (84, 672)
+(3) (92, 552)
+(4) (64, 384)
+= 2
+~ Divide the second number of each pair by the first. 522 ÷ 87 = 6, 552 ÷ 92 = 6 and 384 ÷ 64 = 6, so in three pairs the second number is 6 times the first. But 672 ÷ 84 = 8, so in this pair the second number is 8 times the first. If (84, _) followed the same rule, its second number would be 84 × 6 = 504. Therefore (84, 672) is the odd number pair.
+
+Q 17 | rea | Analogy & Classification
+Three of the following four letter-clusters are alike in a certain way and one is different. Pick the odd one out.
+(1) JQM
+(2) DWG
+(3) BXE
+(4) AZD
+= 3
+~ Use the positions of the letters in the alphabet. In three clusters the first two letters are opposite letters, that is, their positions add up to 27: J (10) + Q (17) = 27, D (4) + W (23) = 27 and A (1) + Z (26) = 27. In BXE, B (2) + X (24) = 26; the opposite of B is Y, not X. The third letter is 3 places after the first in all four clusters (J→M, D→G, B→E, A→D), so it does not separate them. BXE is therefore the odd one.
+
+Q 18 | rea | Miscellaneous Reasoning
+Select the Venn diagram that best illustrates the relationship between the following classes.
+Women, Professor, Players
+(1) Figure 1
+(2) Figure 2
+(3) Figure 3
+(4) Figure 4
+= 3
+! img/c23s4-q18.png
+~ Take the classes two at a time. Some women are professors, and some professors are men. Some women are players, and some players are men. A professor can also be a player. So every two of these classes have some common members, and a woman can be both a professor and a player, which means that all three also have a common part. This needs three circles that cut one another, as in Figure 3. In Figure 1 one class is fully separate, in Figure 2 two classes lie wholly inside the third, and in Figure 4 the first and the last circle do not meet.
+
+Q 19 | rea | Analogy & Classification
+Select the option that is related to the fifth number in the same way as the second number is related to the first number and the fourth number is related to the third number.
+175 : 210 :: 310 : 372 :: 295 : ?
+(1) 362
+(2) 354
+(3) 348
+(4) 340
+= 2
+~ The second number is the first number plus one-fifth of it, that is, the first number × 6/5. For 175: one-fifth is 35 and 175 + 35 = 210. For 310: one-fifth is 62 and 310 + 62 = 372. Now for 295: one-fifth is 295 ÷ 5 = 59 and 295 + 59 = 354. The same answer comes from 295 × 6/5 = 59 × 6 = 354. The numbers 362, 348 and 340 would need an increase of 67, 53 and 45, and none of these is one-fifth of 295.
+
+Q 20 | rea | Series
+Select the figure that will replace the question mark (?) in the following figure series.
+(1) Figure 1
+(2) Figure 2
+(3) Figure 3
+(4) Figure 4
+= 2
+! img/c23s4-q20.png
+~ Follow how the places change. The change from the first to the second figure is repeated from the third to the fourth, so the change from the second to the third must be repeated from the fourth to the fifth. In that change the symbol at the top left goes to the bottom middle, top middle to bottom left, top right to the centre, centre to bottom right, bottom left to top middle, bottom middle to top left and bottom right to top right. Applying this to the fourth figure: P goes to the bottom middle, V to the bottom left, D to the centre, 8 to the bottom right, Z to the top middle, the square to the top left and 6 to the top right. This is Figure 2.
+
+Q 21 | rea | Miscellaneous Reasoning
+Select the option that represents the correct order of the given words as they would appear in an English dictionary.
+1. Tertiary
+2. Terrace
+3. Terrain
+4. Termite
+5. Territory
+6. Terminate
+(1) 4, 6, 3, 2, 5, 1
+(2) 4, 6, 2, 3, 1, 5
+(3) 6, 4, 2, 3, 5, 1
+(4) 6, 4, 3, 2, 5, 1
+= 3
+~ All the words begin with Ter, so compare the fourth letter: m comes first, then r, then t. Words with m are Terminate and Termite; both have Termi, and n comes before t, so Terminate (6) is before Termite (4). Words with r are Terrace, Terrain and Territory; a comes before i, and between Terrace and Terrain c comes before i, so the order is Terrace (2), Terrain (3), Territory (5). Tertiary (1), with t, is last. The order is 6, 4, 2, 3, 5, 1.
+
+Q 22 | rea | Non-verbal Reasoning
+Three different positions of the same dice are shown. Find the number on the face opposite the face showing ‘5’.
+(1) 2
+(2) 3
+(3) 4
+(4) 1
+= 4
+! img/c23s4-q22.png
+~ Faces that are seen together are next to each other, so they cannot be opposite. The number 5 is seen in all three positions. In Figure 1 it is seen with 3 and 6, in Figure 2 with 4 and 6, and in Figure 3 with 2 and 3. So 2, 3, 4 and 6 are the four faces touching 5. A dice has six faces, numbered 1 to 6, and the only number left is 1. Therefore 1 is on the face opposite 5. Options 2, 3 and 4 are ruled out because each of them is seen beside 5.
+
+Q 23 | rea | Series
+Select the combination of letters that when sequentially placed in the blanks of the given series will complete the series.
+A _ M P S A C _ P S A C O _ S A C P P _
+(1) S M P A
+(2) S C A N
+(3) C M A S
+(4) C N P S
+= 4
+~ The series has 20 places, so divide it into four groups of five: A _ M P S / A C _ P S / A C O _ S / A C P P _. Each group has A, C, a changing middle letter, P and S. The middle letter moves one step forward: M, N, O, P. So the first blank is C, the second is N, the third is P and the fourth is S. The full series is ACMPS, ACNPS, ACOPS, ACPPS. The letters to be placed are C N P S; the other options do not give this repeating pattern.
+
+Q 24 | rea | Series
+Which of the following terms will replace the question mark (?) in the given series?
+OTLN, MSJM, KRHL, IQFK, ?
+(1) HPDK
+(2) GQDJ
+(3) GPDJ
+(4) GPDK
+= 3
+~ Study each place separately. First letters: O, M, K, I go back by 2, so the next is G. Second letters: T, S, R, Q go back by 1, so the next is P. Third letters: L, J, H, F go back by 2, so the next is D. Fourth letters: N, M, L, K go back by 1, so the next is J. The missing term is GPDJ. HPDK has a wrong first and last letter, GQDJ repeats Q in the second place, and GPDK repeats K in the last place.
+
+Q 25 | rea | Mathematical Operations
+Which two signs should be interchanged to make the given equation correct?
+117 ÷ 13 + 16 × 540 − 40 = 644
+(1) ÷ and +
+(2) + and ×
+(3) − and +
+(4) ÷ and −
+= 2
+~ Test each pair by BODMAS. Interchanging + and × gives 117 ÷ 13 × 16 + 540 − 40 = 9 × 16 + 540 − 40 = 144 + 500 = 644, which matches the right-hand side. With ÷ and + the left side is 117 + 13 ÷ 16 × 540 − 40 = 515.75. With − and + it is 117 ÷ 13 − 16 × 540 + 40, a large negative number. With ÷ and − it is 117 − 13 + 16 × 540 ÷ 40 = 104 + 216 = 320. So only + and × makes the equation correct.
+
+Q 26 | ih | Ancient India
+Which Chinese traveller visited India during the reign of Harshavardhana?
+(1) Hsuan Tsang
+(2) Etsing
+(3) Faxian
+(4) Ibn Battuta
+= 1
+~ Hsuan Tsang (also written Xuanzang or Hiuen Tsang) was a Chinese Buddhist monk who travelled in India in the first half of the seventh century, when Harshavardhana ruled from Kannauj. He studied at Nalanda, met Harsha and left a detailed account of his travels, the Si-yu-ki. Faxian (Fa-Hien) came much earlier, in the time of the Gupta king Chandragupta II. Etsing (I-Tsing) was also Chinese, but he came in the later part of the seventh century, after Harsha's death. Ibn Battuta was not Chinese at all; he was a Moroccan traveller who came in the fourteenth century during the reign of Muhammad bin Tughluq.
+
+Q 27 | cur | Sports
+Thomas Cup is a/an _______.
+(1) annual event
+(2) biennial event
+(3) quarterly event
+(4) triennial event
+= 2
+~ The Thomas Cup is the world team championship of men's badminton, and it is now held once every two years, so it is a biennial event. The matching team championship for women is the Uber Cup, and both are played together. When the Thomas Cup began in 1948-49 it was held every three years, so "triennial" was true only for the early editions; the two-year cycle has been followed since the 1980s. It has never been an annual or a quarterly event. India won the Thomas Cup for the first time in 2022 at Bangkok, beating Indonesia 3-0 in the final.
+
+Q 28 | cur | Sports
+'Penalty Corner' is related to which of the following sports?
+(1) Chess
+(2) Tennis
+(3) Badminton
+(4) Hockey
+= 4
+~ A penalty corner is a set piece in field hockey. The umpire gives it mainly when a defender commits a foul inside the shooting circle that does not stop a likely goal, or commits a deliberate foul outside the circle but within the 23-metre area. An attacker pushes the ball in from the back line, a teammate stops it outside the circle and another player takes the shot, often a drag flick. Other hockey terms are penalty stroke, bully and dribble. Chess uses terms such as checkmate and castling, tennis uses deuce, ace and volley, and badminton uses smash, drop and shuttle, so none of them has a penalty corner.
+
+Q 29 | sci | Biology
+Which is the only living representative of Sphenopsida that has an underground, creeping and perennial rhizome that gives off aerial as well as underground branches?
+(1) Adiantum
+(2) Dryopteris
+(3) Selaginella
+(4) Equisetum
+= 4
+~ Pteridophytes are divided into four classes: Psilopsida, Lycopsida, Sphenopsida and Pteropsida. Equisetum, commonly called horsetail, is the only living genus of Sphenopsida; the other members are known only as fossils. Its main stem is an underground, creeping, perennial rhizome that sends up jointed aerial shoots and also gives off underground branches. The spores are produced in cones (strobili) at the tips of the shoots. Selaginella belongs to Lycopsida, along with Lycopodium. Adiantum (the maidenhair or walking fern) and Dryopteris (the male shield fern) are true ferns and belong to Pteropsida, so they do not fit the question.
+
+Q 30 | sci | Chemistry
+Trichloromethane is better known as:
+(1) chloroform
+(2) butanes
+(3) LPG
+(4) laughing gas
+= 1
+~ Trichloromethane has the formula CHCl3. The name tells us the structure: three hydrogen atoms of methane (CH4) are replaced by three chlorine atoms. Its common name is chloroform. It is a colourless, sweet-smelling liquid that was once used as an anaesthetic and is now used mainly as a solvent and in making other chemicals. In air and light it slowly forms poisonous phosgene, so it is kept in dark, filled bottles. Butane is a hydrocarbon, C4H10. LPG is a mixture mainly of propane and butane used as cooking fuel. Laughing gas is nitrous oxide, N2O.
+
+Q 31 | pol | Constitution & Rights
+Which Constitutional Amendment added Fundamental Duties in the Constitution?
+(1) Forty-Second Amendment Act, 1976
+(2) Forty-Seventh Amendment, 1984
+(3) Forty-Fourth Amendment Act 1978
+(4) Fifty-Second Amendment, 1985
+= 1
+~ The Forty-Second Amendment Act, 1976 added Part IVA with Article 51A, which lists the Fundamental Duties of citizens. It was done on the recommendation of the Swaran Singh Committee. Ten duties were added then, and the eleventh, on giving children of 6 to 14 years opportunities for education, came by the Eighty-Sixth Amendment Act, 2002. The Forty-Fourth Amendment Act, 1978 removed the right to property from the Fundamental Rights. The Forty-Seventh Amendment, 1984 put more land reform laws in the Ninth Schedule. The Fifty-Second Amendment, 1985 added the Tenth Schedule, the anti-defection law.
+
+Q 32 | geo | Indian Geography
+Match the columns.
+States | Hills
+1. Kerala | a. Anaimalai Hills
+2. Meghalaya | b. Garo Hills
+3. Mizoram | c. Lushai Hills
+(1) 1-a, 2-b, 3-c
+(2) 1-b, 2-c, 3-a
+(3) 1-b, 2-a, 3-c
+(4) 1-c, 2-b, 3-a
+= 1
+~ The Anaimalai Hills lie in the southern part of the Western Ghats, on the border of Kerala and Tamil Nadu, and Anamudi (2,695 m), the highest peak of South India, is in this region of Kerala. So 1-a. The Garo Hills form the western part of Meghalaya; the Khasi and Jaintia Hills lie to their east. So 2-b. The Lushai Hills, now usually called the Mizo Hills, are in Mizoram, which was earlier known as the Lushai Hills district of Assam. So 3-c. The correct match is 1-a, 2-b, 3-c. Every other option puts at least two of these hills in the wrong state.
+
+Q 33 | ih | Medieval India
+Vijayanagara emperor Krishnadeva Raya founded a suburban township near Vijayanagara called Nagalapuram after his _______.
+(1) father
+(2) teacher
+(3) sister
+(4) mother
+= 4
+~ Krishnadeva Raya (1509-1529) was the greatest ruler of the Tuluva dynasty of Vijayanagara. He founded a suburban township near the capital and called it Nagalapuram after his mother, Nagala Devi. The NCERT history book also gives this fact, along with the fine temples and impressive gopurams he added to many South Indian temples. His father was Tuluva Narasa Nayaka, so a town named after the father would not have this name. The "teacher" and "sister" options do not fit either, because the name Nagalapuram comes directly from Nagala. Krishnadeva Raya also wrote the Telugu work Amuktamalyada.
+
+Q 34 | pol | Government & Parliament
+How many nominated members are there in the Legislative Assembly of Telangana?
+(1) Four
+(2) One
+(3) Two
+(4) Three
+= 2
+~ Under Article 333 the Governor of a state could nominate one member of the Anglo-Indian community to the Legislative Assembly if that community was not adequately represented. The Telangana Assembly had 119 elected members and one such nominated member, making 120, so SSC's answer is One. Article 333 allowed only one member, so two, three and four are wrong. Remember the change: the 104th Amendment Act, 2019 did not extend this provision beyond 25 January 2020, though a sitting assembly could keep its member till it was dissolved. So the assembly elected in December 2023 has 119 elected members and no nominated member.
+
+Q 35 | eco | Schemes & Welfare
+On International Women's Day 2022, the Ministry of MSME launched an entrepreneurship drive for women by which of the following names?
+(1) SAMARTH
+(2) NIRBHAYA
+(3) SWADHAR
+(4) UJJAWALA
+= 1
+~ In March 2022, on the occasion of International Women's Day, the Ministry of Micro, Small and Medium Enterprises launched SAMARTH, a special entrepreneurship promotion drive for women. It aimed to give women skill training and market support so that they could start and run their own enterprises, and it kept 20 per cent of the seats in the ministry's free skill development programmes for women. The other names are different: the Nirbhaya Fund supports projects for the safety of women, Swadhar Greh gives shelter and help to women in difficult circumstances, and Ujjawala is a scheme to prevent trafficking and to rescue and rehabilitate victims.
+
+Q 36 | geo | World & Physical Geography
+What are the main energy sources for earth's internal heat engine?
+(1) Radiogenic heat and oceanic tide heat
+(2) Heat from volcanoes and solar heat
+(3) Solar heat and oceanic tide heat
+(4) Radiogenic heat and primordial heat
+= 4
+~ The heat inside the earth comes from two main sources. Radiogenic heat is released by the decay of radioactive elements, mainly uranium, thorium and potassium-40, in the mantle and crust. Primordial heat is the heat left over from the time when the earth was formed by the collision and joining of smaller bodies and when heavy iron sank to make the core. This internal heat drives mantle convection, plate movement, volcanoes and earthquakes. Solar heat works only on the surface and the atmosphere, tidal heating is very small, and volcanoes are a result of the internal heat, not its source.
+
+Q 37 | cur | Awards, Books & Persons
+Select the correct statement about the achievements of Sruti Bandopadhay, an eminent Manipuri dancer.
+(1) She received Padma Shri for the year 2020.
+(2) She received Sangeet Natak Akademi Award for the year 2020.
+(3) She received Kalidas Samman for the year 2020.
+(4) She received Padma Vibhushan for the year 2020.
+= 2
+~ Sruti Bandopadhay is a well-known performer, teacher and scholar of Manipuri dance from West Bengal. She was selected for the Sangeet Natak Akademi Award for the year 2020 in the field of Manipuri dance. The Akademi announced its awards for 2019, 2020 and 2021 together in November 2022, which is why the 2020 award was in the news later. The Sangeet Natak Akademi Award is the main national honour for performing artists in music, dance and drama. Padma Shri and Padma Vibhushan are civilian awards given by the Government of India, and the Kalidas Samman is given by the Madhya Pradesh government; these are not the honour in question.
+
+Q 38 | ih | Art & Culture
+Which of the given personalities is NOT associated with Carnatic Music?
+(1) Kalyani Varadarajan
+(2) MS Subbulakshmi
+(3) Vishnu Narayan Bhatkhande
+(4) Subramania Bharathiyar
+= 3
+~ Vishnu Narayan Bhatkhande (1860-1936) is linked with Hindustani music, not Carnatic music. He grouped the ragas of Hindustani music under ten thaats and wrote important books on its theory, and the music institute at Lucknow that he helped to start is now named after him. MS Subbulakshmi was one of the greatest Carnatic singers and the first musician to receive the Bharat Ratna, in 1998. Kalyani Varadarajan was a twentieth-century composer of Carnatic songs. Subramania Bharathiyar was the great Tamil poet of the freedom movement, and many of his songs are set to Carnatic ragas and sung in concerts.
+
+Q 39 | eco | Money, Banking & Finance
+Which of the following Acts was introduced to regulate Foreign Exchange in India in 1973?
+(1) FERA
+(2) FEMA
+(3) FRBM
+(4) SARFESI
+= 1
+~ FERA is the Foreign Exchange Regulation Act, passed in 1973 and in force from 1 January 1974. It put strict control on dealings in foreign exchange at a time when India had very little of it, and breaking it was a criminal offence. After the 1991 reforms it was replaced by FEMA, the Foreign Exchange Management Act, 1999, which came into force in June 2000 and treats violations as civil offences. The FRBM Act, 2003 deals with the government's fiscal deficit and debt. The SARFAESI Act, 2002 (printed here as SARFESI) helps banks recover bad loans by taking over the secured assets.
+
+Q 40 | ih | Art & Culture
+Which of the following dances is performed by the Santhal tribe of Jharkhand?
+(1) Jhika Dasain
+(2) Kolkali
+(3) Ghumar
+(4) Koli
+= 1
+~ Jhika Dasain is a dance of the Santhal tribe of Jharkhand. It is linked with Dasain, the Santhal observance around the time of Durga Puja or Dussehra, when groups of men go from village to village singing and dancing. The other three belong to other states. Kolkali is a folk dance of the Malabar region of Kerala, in which the dancers move in a circle and strike small sticks. Ghumar is the well-known women's dance of Rajasthan with graceful whirling steps. Koli is the dance of the Koli fishing community of Maharashtra, and it shows rowing and the life of the sea.
+
+Q 41 | sci | Biology
+Which of the following cell organelles is made up of ribosomal RNA and protein?
+(1) Ribosome
+(2) Nucleus
+(3) Golgi body
+(4) Lysosome
+= 1
+~ Ribosomes are small granules made of ribosomal RNA (rRNA) and proteins. They have no membrane around them and are found in both prokaryotic cells (70S type) and eukaryotic cells (80S type in the cytoplasm). They are the place where proteins are made, so they are called the protein factories of the cell. The nucleus is bounded by a double membrane and holds the DNA of the cell. The Golgi body is a stack of flat membrane sacs that packs and sends out materials. A lysosome is a membrane bag full of digestive enzymes, often called the suicide bag of the cell.
+
+Q 42 | cur | Sports
+Shri Sagar Kailas Ovhalkar was in news for being conferred with Arjuna Award 2022 for his outstanding contribution in which of the following sports?
+(1) Kabaddi
+(2) Chess
+(3) Judo
+(4) Mallakhamb
+= 4
+~ Sagar Kailas Ovhalkar received the Arjuna Award 2022 for Mallakhamb, the traditional Indian sport in which the player performs gymnastic and yoga postures on a vertical wooden pole or a rope. He is from Maharashtra, the state most closely linked with this sport, and his award gave national attention to an indigenous game. The National Sports Awards 2022 were given by President Droupadi Murmu at Rashtrapati Bhavan on 30 November 2022. In the same list, the Arjuna Award for chess went to R Praggnanandhaa and Bhakti Kulkarni, for judo to Sushila Devi and for kabaddi to Sakshi Kumari, so those options do not fit him.
+
+Q 43 | eco | Planning, Growth & Budget
+Who among the following was the first person to discuss poverty line in pre-independent India?
+(1) Dadabhai Naoroji
+(2) Mahalanobis
+(3) Dr. BR Ambedkar
+(4) RK Shanmukham Chetty
+= 1
+~ Dadabhai Naoroji was the first to discuss the idea of a poverty line in India before independence. He used the menu given to prisoners and the prices of the time to work out the "jail cost of living", and from it he estimated the minimum a person needed to live. He also explained the drain of wealth in his book Poverty and Un-British Rule in India. PC Mahalanobis was a statistician known for the model used in the Second Five Year Plan. Dr. BR Ambedkar was the chairman of the Drafting Committee and wrote on the rupee problem. RK Shanmukham Chetty was independent India's first Finance Minister.
+
+Q 44 | geo | Indian Geography
+Identify the group of states that are covered in the Sardar Sarovar Project.
+(1) Maharashtra, Madhya Pradesh, Chhattisgarh and Jharkhand
+(2) Maharashtra, Madhya Pradesh, Gujarat and Rajasthan
+(3) Gujarat, Punjab, Haryana, Rajasthan
+(4) Gujarat, Rajasthan, Karnataka and Telangana
+= 2
+~ The Sardar Sarovar Project is a multipurpose project on the Narmada river, with its dam near Kevadia (Ekta Nagar) in Gujarat. It is a joint project of four states: Gujarat, Madhya Pradesh, Maharashtra and Rajasthan. Gujarat and Rajasthan get irrigation and drinking water from it, while Madhya Pradesh and Maharashtra get most of the electricity. The foundation stone was laid by Jawaharlal Nehru in 1961, and the dam was dedicated to the nation in September 2017. Chhattisgarh, Jharkhand, Punjab, Haryana, Karnataka and Telangana are not partners in this project, so the other three options are wrong.
+
+Q 45 | sci | Chemistry
+Which German chemist and physicist proposed that an aromatic compound must have an odd number of pairs of electrons,Which can mathematically be written as 4n+2 (n = 0,1,2,3, etc.) in 1931?
+(1) Friedrich Kekule
+(2) Rosalind Franklin
+(3) Erich Huckel
+(4) Antoine Lavoisier
+= 3
+~ Erich Huckel, a German chemist and physicist, gave this rule in 1931. By Huckel's rule, a flat ring compound with a complete ring of overlapping p orbitals is aromatic if it has 4n+2 pi electrons, where n = 0, 1, 2, 3 and so on. That gives 2, 6, 10 or 14 pi electrons, which means an odd number of electron pairs (1, 3, 5, 7). Benzene has 6 pi electrons (n = 1), so it is aromatic. Friedrich Kekule proposed the ring structure of benzene in 1865. Rosalind Franklin is known for X-ray pictures of DNA, and Antoine Lavoisier, a French chemist, for the law of conservation of mass.
+
+Q 46 | ih | Modern India
+Under whom was CP Ilbert a law member of the council?
+(1) Lord Lytton
+(2) Lord Cornwallis
+(3) Lord Ripon
+(4) Lord Curzon
+= 3
+~ Sir Courtenay Peregrine Ilbert was the law member of the Viceroy's Council under Lord Ripon, who was Viceroy from 1880 to 1884. In 1883 he introduced the Ilbert Bill, which would have allowed Indian judges in the districts to try Europeans in criminal cases. Europeans in India protested strongly, and the bill was passed in 1884 only in a weakened form. Lord Lytton (1876-1880) is remembered for the Vernacular Press Act of 1878, Lord Cornwallis for the Permanent Settlement of 1793 and Lord Curzon for the partition of Bengal in 1905, so none of them fits.
+
+Q 47 | cur | Awards, Books & Persons
+Who among the following is the author of the book 'The Buddha and his Dhamma', which appeared in 1957 after the death of its author?
+(1) Subhas Chandra Bose
+(2) BR Ambedkar
+(3) Mahatma Gandhi
+(4) Motilal Nehru
+= 2
+~ The Buddha and His Dhamma was the last major work of Dr BR Ambedkar. It explains the life and teaching of the Buddha in simple language. Ambedkar embraced Buddhism at Nagpur on 14 October 1956 and died on 6 December 1956, and the book was published in 1957, after his death. His other well-known works are Annihilation of Caste and The Problem of the Rupee. Subhas Chandra Bose wrote The Indian Struggle and an unfinished autobiography, An Indian Pilgrim. Mahatma Gandhi wrote Hind Swaraj and The Story of My Experiments with Truth. Motilal Nehru is known for the Nehru Report of 1928, not for this book.
+
+Q 48 | cur | Static GK & Culture
+Nag Panchami is celebrated in which month of Hindu Calendar?
+(1) Shravan
+(2) Kartik
+(3) Sharad
+(4) Asadh
+= 1
+~ Nag Panchami is celebrated on the fifth day (Panchami) of the bright half of the month of Shravan, which usually falls in July or August. On this day people worship snakes and offer them milk and flowers, and wrestling matches are held in many villages. Asadh is the month just before Shravan; Rath Yatra and Guru Purnima fall in it. Kartik comes later, around October and November, and has festivals such as Diwali and Chhath. Sharad is not a month at all; it is the name of the autumn season in the Hindu calendar, so it cannot be the answer.
+
+Q 49 | cur | Sports
+_______ became the first swimmer from India to breach the Olympic Qualification Time (A cut) in swimming as he capped the qualification period with an outstanding performance in the Sette Colli Trophy in Rome, Italy in June 2021.
+(1) Sajan Prakash
+(2) Srihari Nataraj
+(3) Anand Anilkumar Shylaja
+(4) Virdhawal Khade
+= 1
+~ Sajan Prakash of Kerala swam the men's 200 m butterfly in 1 minute 56.38 seconds at the Sette Colli Trophy in Rome in June 2021. The Olympic Qualification Time (A cut) was 1:56.48, so he became the first Indian swimmer to go below it and qualify directly for the Tokyo Olympics. Srihari Nataraj reached the A standard in the 100 m backstroke soon after, so he was the second. Virdhawal Khade is a sprint swimmer who won a 50 m butterfly bronze at the 2010 Asian Games, and Anand Anilkumar Shylaja is also a sprint swimmer; neither of them made the A cut for Tokyo.
+
+Q 50 | eco | Money, Banking & Finance
+Who is the regulator of Micro Finance Institutions in India?
+(1) SEBI
+(2) RBI
+(3) NABARD
+(4) SBI
+= 2
+~ The Reserve Bank of India (RBI) regulates micro finance institutions. After the Malegam Committee report, the RBI created a separate class of non-banking financial companies called NBFC-MFIs in 2011, and in 2022 it issued a common set of rules for microfinance loans given by all its regulated lenders. A microfinance loan is a small loan without collateral to a low-income household. SEBI regulates the share market and mutual funds. NABARD is the development bank for agriculture and rural areas; it supports self-help groups through the bank linkage programme but is not the regulator. SBI is a commercial bank, itself regulated by the RBI.
+
+Q 51 | qa | Data Interpretation & Statistics
+Study the given bar-graph and answer the question that follows.
+The bar graph shows the sales of cycles (in 1000 numbers) from four different companies during 2018.
+What is the average sales of all the companies (in 1000 numbers) for the year 2018?
+(1) 45,000
+(2) 34,000
+(3) 54,000
+(4) 24,000
+= 1
+! img/c23s4-q51.png
+~ Read the four bars first: A = 25, B = 30, C = 55 and D = 70. Every value is in thousands of cycles. The total sale is 25 + 30 + 55 + 70 = 180 thousand. Average = total ÷ number of companies = 180 ÷ 4 = 45 thousand. Because each unit on the graph stands for 1000 cycles, 45 thousand means 45 × 1000 = 45,000 cycles. As a quick check, the values below 45 fall short by 20 + 15 = 35 and the values above 45 exceed it by 10 + 25 = 35, so the two sides balance and 45 is the correct average.
+
+Q 52 | qa | Ratio, Average & Mixtures
+The ratio of the number of boys to that of the girls in a school is 11 : 15. If there are 200 more girls than boys in the school, what is the number of boys in that school?
+(1) 550
+(2) 750
+(3) 506
+(4) 605
+= 1
+~ Let the number of boys be 11x and the number of girls be 15x. The girls are more than the boys by 15x − 11x = 4x. This difference is given as 200, so 4x = 200 and x = 50. The number of boys = 11 × 50 = 550. The number of girls = 15 × 50 = 750, and 750 − 550 = 200, which matches the question. Option 2, 750, is the number of girls, so do not mark it by mistake. The other two options do not give a difference of 200 with the ratio 11 : 15.
+
+Q 53 | qa | Data Interpretation & Statistics
+The following table shows the number of sweets manufactured by six factories.
+Year | Factory P | Q | R | S | T | U
+1996 | 196 | 145 | 254 | 169 | 291 | 220
+1997 | 172 | 233 | 141 | 125 | 167 | 189
+1998 | 178 | 240 | 150 | 130 | 177 | 192
+1999 | 180 | 260 | 160 | 140 | 188 | 195
+What is the respective ratio of sweets manufactured by factories P, Q and R together in the year 1998, to the sweets manufactured by factories S,T and U together in the same year?
+(1) 568 : 499
+(2) 61 : 72
+(3) 61 : 42
+(4) 40 : 51
+= 1
+~ Use only the row of the year 1998. Factories P, Q and R together made 178 + 240 + 150 = 568 sweets. Factories S, T and U together made 130 + 177 + 192 = 499 sweets. So the required ratio is 568 : 499. The number 499 is prime and does not divide 568, so the ratio cannot be made simpler. We can also reject options quickly: the first total is a little more than the second, so the ratio must be slightly above 1. Options 61 : 72 and 40 : 51 are below 1, and 61 : 42 is about 1.45, which is too large.
+
+Q 54 | qa | Percentage, Profit & Interest
+The ratio between the monthly income and the expenditure of Vaidic is 8 : 5. If his income increases by 20% and his expenditure increases by 30%, then find the percentage increase or decrease in his monthly savings.
+(1) 5 2/3% increase
+(2) 5 2/3% decrease
+(3) 3 1/3% increase
+(4) 3 1/3% decrease
+= 3
+~ Take the income as 800 and the expenditure as 500. Savings = income − expenditure = 800 − 500 = 300. The new income after a 20% increase is 800 + 160 = 960. The new expenditure after a 30% increase is 500 + 150 = 650. The new savings are 960 − 650 = 310. So the savings go up by 310 − 300 = 10. Percentage increase = (10 ÷ 300) × 100 = 10/3 = 3 1/3%. The savings have become larger, so it is an increase and not a decrease. Always divide by the old savings, 300, and not by the new savings.
+
+Q 55 | qa | Number System & Simplification
+Simplify the following expression.
+(2 × 7 − 5 + 9 ÷ 3 ) ÷ (4 + 2)^2 × 2
+(1) 2
+(2) 3/2
+(3) 2/3
+(4) 1.5
+= 3
+~ Follow the BODMAS order: brackets first, then powers, then division and multiplication from left to right. In the first bracket, 2 × 7 = 14 and 9 ÷ 3 = 3, so it becomes 14 − 5 + 3 = 12. The second bracket is 4 + 2 = 6, and 6^2 = 36. The expression is now 12 ÷ 36 × 2. Working from left to right, 12 ÷ 36 = 1/3 and 1/3 × 2 = 2/3. A common mistake is to multiply 36 × 2 first, which gives 12 ÷ 72 = 1/6, and that is wrong. The answer is 2/3.
+
+Q 56 | qa | Percentage, Profit & Interest
+If ₹72 amounts to ₹104.4 in 3 years, what will ₹120 amount to in 5 years at the same rate percent per annum?
+(1) ₹450
+(2) ₹330
+(3) ₹210
+(4) ₹215
+= 3
+~ No compounding is mentioned, so use simple interest. In the first case the interest is 104.4 − 72 = ₹32.4 for 3 years, which is ₹10.8 for one year. The rate = (32.4 × 100) ÷ (72 × 3) = 3240 ÷ 216 = 15% per annum. In the second case the principal is ₹120, the time is 5 years and the rate is 15%. The interest = (120 × 15 × 5) ÷ 100 = ₹90. Amount = principal + interest = 120 + 90 = ₹210. Remember that the question asks for the amount and not only the interest, so the principal must be added.
+
+Q 57 | qa | Geometry
+In the given figure, 'G' is the centre of the circle. Find the angle ACB when ∠AGB = 132°.
+(1) 62°
+(2) 66°
+(3) 64°
+(4) 60°
+= 2
+! img/c23s4-q57.png
+~ G is the centre, so ∠AGB is the angle that the arc AB makes at the centre. The point C lies on the remaining part of the circle, so ∠ACB is the angle made by the same arc AB on the circle. The rule is that the angle at the centre is double the angle at the circle for the same arc. So ∠AGB = 2 × ∠ACB, which gives 132° = 2 × ∠ACB and ∠ACB = 132° ÷ 2 = 66°. The other options, when doubled, give 124°, 128° and 120°, and none of these is equal to 132°.
+
+Q 58 | qa | Percentage, Profit & Interest
+Three successive discounts of 15%, 20% and 25% are given. What will be the net discount in percentage?
+(1) 52%
+(2) 49%
+(3) 46%
+(4) 40%
+= 2
+~ Let the marked price be ₹100. After the first discount of 15%, the price is 100 − 15 = ₹85. The second discount of 20% is taken on ₹85, so 17 is cut and the price becomes ₹68. The third discount of 25% is taken on ₹68, so 17 is cut again and the price becomes ₹51. The buyer pays ₹51 in place of ₹100, so the net discount is 100 − 51 = 49%. Do not simply add 15 + 20 + 25 = 60%, because each new discount is given on the reduced price and not on the marked price.
+
+Q 59 | qa | Time, Work, Speed & Distance
+Pipe A can fill an empty tank in 18 hours and pipe B can fill the same empty tank in 24 hours. If both the pipes are opened simultaneously, how much time (in hours) will they take to fill the empty tank?
+(1) 11 3/7
+(2) 10 1/7
+(3) 10 2/7
+(4) 11 2/7
+= 3
+~ Take the capacity of the tank as the LCM of 18 and 24, which is 72 units. Pipe A fills 72 ÷ 18 = 4 units in one hour and pipe B fills 72 ÷ 24 = 3 units in one hour. When both are open, they fill 4 + 3 = 7 units in one hour. Time to fill 72 units = 72 ÷ 7 = 10 2/7 hours, because 7 × 10 = 70 and 2 units are left. The same result comes from the formula (18 × 24) ÷ (18 + 24) = 432 ÷ 42 = 72/7. So the pipes take 10 2/7 hours.
+
+Q 60 | qa | Ratio, Average & Mixtures
+In a mixture of 55 litres, fruit juice and water are in the ratio of 4 : 1. How much water (in litres) must be added to make the mixture ratio 2 : 1?
+(1) 9
+(2) 22
+(3) 11
+(4) 12
+= 3
+~ The ratio 4 : 1 has 5 parts in all, so one part is 55 ÷ 5 = 11 litres. Fruit juice = 4 × 11 = 44 litres and water = 11 litres. Only water is added, so the juice stays 44 litres. In the new mixture juice : water = 2 : 1, so the water must be half of the juice, that is 44 ÷ 2 = 22 litres. Water to be added = 22 − 11 = 11 litres. Check: 44 : 22 = 2 : 1. Option 2, 22 litres, is the total water in the new mixture and not the water that is added.
+
+Q 61 | qa | Mensuration
+Ranu carries water to school in a cylindrical flask with diameter 12 cm and height 21 cm. Determine the amount of water that she can carry in the flask. (Use π = 22/7)
+(1) 2372 cm^3
+(2) 2370 cm^3
+(3) 2376 cm^3
+(4) 2374 cm^3
+= 3
+~ The water that the flask can hold is equal to the volume of the cylinder, V = πr^2h. The diameter is 12 cm, so the radius is r = 12 ÷ 2 = 6 cm, and the height is h = 21 cm. V = 22/7 × 6 × 6 × 21. Here 21 ÷ 7 = 3, so V = 22 × 36 × 3 = 22 × 108 = 2376 cm^3. A common mistake is to use the diameter 12 in place of the radius, which gives a volume four times as big. The volume here must also be divisible by 11, and among the options only 2376 = 11 × 216 is.
+
+Q 62 | qa | Time, Work, Speed & Distance
+A policeman follows a thief, who is 1250 m ahead of him. The policeman and the thief run at the speed of 10 km/h and 8 km/h, respectively. The distance (in km) run by the thief before he is nabbed by the policeman is:
+(1) 7
+(2) 4
+(3) 5
+(4) 6
+= 3
+~ Both run in the same direction, so the policeman comes closer at the relative speed 10 − 8 = 2 km/h. The gap to be covered is 1250 m = 1.25 km. Time taken to catch the thief = 1.25 ÷ 2 = 0.625 hour. In this time the thief runs 8 × 0.625 = 5 km. Check: the policeman runs 10 × 0.625 = 6.25 km, and 6.25 − 5 = 1.25 km, which is exactly the starting gap. The question asks for the distance run by the thief and not by the policeman, so the answer is 5 km.
+
+Q 63 | qa | Trigonometry & Heights
+If secθ + tanθ = 5, (θ ≠ 0), then secθ is equal to:
+(1) (5 + 1/5)
+(2) 1/2(3 + 1/3)
+(3) 1/2(5 + 1/5)
+(4) (3 + 1/3)
+= 3
+~ Use the identity sec^2 θ − tan^2 θ = 1. It can be written as (secθ + tanθ)(secθ − tanθ) = 1. The first factor is given as 5, so secθ − tanθ = 1/5. Now add the two equations: (secθ + tanθ) + (secθ − tanθ) = 5 + 1/5. The tanθ terms cancel and we get 2 secθ = 5 + 1/5. Therefore secθ = 1/2(5 + 1/5) = 13/5. Option 1 is the value of 2 secθ, because the division by 2 is left out. Check: tanθ = 5 − 13/5 = 12/5, and (13/5)^2 − (12/5)^2 = 25/25 = 1.
+
+Q 64 | qa | Geometry
+In a circle, a 14 cm long chord is at 24 cm from the centre of the circle. Find the length of the radius of the circle.
+(1) 30 cm
+(2) 25 cm
+(3) 50 cm
+(4) 27 cm
+= 2
+~ The perpendicular drawn from the centre of a circle to a chord cuts the chord into two equal parts. So half of the chord is 14 ÷ 2 = 7 cm, and the distance from the centre is 24 cm. The radius joins the centre to one end of the chord and becomes the hypotenuse of a right triangle with sides 7 cm and 24 cm. By Pythagoras, r^2 = 7^2 + 24^2 = 49 + 576 = 625, so r = √625 = 25 cm. Option 3, 50 cm, is the diameter of the circle and not its radius.
+
+Q 65 | qa | Time, Work, Speed & Distance
+A man takes 15 minutes to row 16 km downstream, which is 25% less than the time he takes to row the same distance upstream. How many kilometres can the man row in an hour in still water? (Rounded off to nearest whole number)
+(1) 56
+(2) 60
+(3) 58
+(4) 54
+= 1
+~ The downstream time is 15 minutes and it is 25% less than the upstream time, so it is 75% of the upstream time. Upstream time = 15 ÷ 0.75 = 20 minutes. Downstream speed = 16 km in 15 minutes = 16 × 4 = 64 km/h. Upstream speed = 16 km in 20 minutes = 16 × 3 = 48 km/h. Speed in still water = (downstream speed + upstream speed) ÷ 2 = (64 + 48) ÷ 2 = 56 km/h. So the man rows 56 km in one hour in still water. Do not add 25% to 15 minutes; that gives 18.75 minutes, which is wrong because the 25% is taken on the upstream time.
+
+Q 66 | qa | Time, Work, Speed & Distance
+To do a certain work, Ajay and Bharat work on alternate days, with Bharat starting the work on the first day. Ajay can finish the work alone in 32 days. If the work gets completed in exactly 8 days, then Bharat alone can finish 7 times the same work in _______ days.
+(1) 28/8
+(2) 4
+(3) 32/7
+(4) 32
+= 4
+~ The two men work on alternate days and the work ends in exactly 8 days, so each of them works for 4 days. Ajay does 1/32 of the work in one day, so in 4 days he does 4/32 = 1/8 of it. The remaining 1 − 1/8 = 7/8 of the work is done by Bharat in his 4 days. So Bharat needs 4 ÷ (7/8) = 32/7 days for the whole work once. For 7 times the same work he needs 7 × 32/7 = 32 days. Option 3, 32/7, is the time for doing the work only once.
+
+Q 67 | qa | Trigonometry & Heights
+If sec θ + cos θ = 32, then sec^2 θ + cos^2 θ is _______.
+(1) 1000
+(2) 1022
+(3) 1024
+(4) 1020
+= 2
+~ Square both sides of the given equation: (sec θ + cos θ)^2 = 32^2 = 1024. The left side opens as sec^2 θ + cos^2 θ + 2 sec θ cos θ. Since sec θ = 1/cos θ, the product sec θ × cos θ = 1, so the middle term is just 2. This gives sec^2 θ + cos^2 θ + 2 = 1024, and so sec^2 θ + cos^2 θ = 1024 − 2 = 1022. It is the same pattern as x + 1/x = 32, where x^2 + 1/x^2 = 32^2 − 2. Option 3, 1024, comes when we forget to subtract the 2.
+
+Q 68 | qa | Time, Work, Speed & Distance
+A, B and C can separately complete a work in 12, 15 and 20 days, respectively. They worked together 4 days. What will be the remaining work?
+(1) 1/2
+(2) 1/5
+(3) 1/6
+(4) 1/8
+= 2
+~ Take the total work as the LCM of 12, 15 and 20, which is 60 units. In one day A does 60 ÷ 12 = 5 units, B does 60 ÷ 15 = 4 units and C does 60 ÷ 20 = 3 units. Together they do 5 + 4 + 3 = 12 units in a day. In 4 days they do 12 × 4 = 48 units. Work left = 60 − 48 = 12 units, and as a part of the whole it is 12/60 = 1/5. Check with fractions: in one day they do 1/5 of the work, in 4 days 4/5, so 1 − 4/5 = 1/5 remains.
+
+Q 69 | qa | Algebra
+If x > 0, and x^4 + 1/x^4 = 254, what is the value of x^5 + 1/x^5?
+(1) 717√2
+(2) 723√2
+(3) 720√2
+(4) 726√2
+= 1
+~ Go down step by step. (x^2 + 1/x^2)^2 = 254 + 2 = 256, so x^2 + 1/x^2 = 16. Next, (x + 1/x)^2 = 16 + 2 = 18, and since x > 0, x + 1/x = √18 = 3√2. Then x^3 + 1/x^3 = (3√2)^3 − 3 × 3√2 = 54√2 − 9√2 = 45√2. Now use (x^2 + 1/x^2)(x^3 + 1/x^3) = x^5 + 1/x^5 + x + 1/x. So x^5 + 1/x^5 = 16 × 45√2 − 3√2 = 720√2 − 3√2 = 717√2. Option 3, 720√2, comes if the last subtraction of 3√2 is forgotten, and option 2 comes if 3√2 is added.
+
+Q 70 | qa | Percentage, Profit & Interest
+A shopkeeper gains 20% in place of 16% loss if the selling price of an article is increased by ₹324. The cost price of the article is:
+(1) ₹900
+(2) ₹750
+(3) ₹1,350
+(4) ₹60
+= 1
+~ Let the cost price be 100%. With a loss of 16% the selling price is 84% of the cost price, and with a gain of 20% it is 120% of the cost price. The difference is 120% − 84% = 36% of the cost price, and this is equal to ₹324. So the cost price = (324 × 100) ÷ 36 = ₹900. Check: the selling price at 16% loss is ₹756 and the selling price at 20% gain is ₹1,080, and 1080 − 756 = ₹324. When a loss changes into a gain, the two percentages are added (16 + 20) and not subtracted.
+
+Q 71 | qa | Trigonometry & Heights
+Simplify the following.
+(sin^3 α + cos^3 α)/(sin α + cos α)
+(1) 1 + sin α cos α
+(2) tan α
+(3) 1 - sin α cos α
+(4) sec α
+= 3
+~ Use the formula a^3 + b^3 = (a + b)(a^2 − ab + b^2) with a = sin α and b = cos α. The numerator becomes (sin α + cos α)(sin^2 α − sin α cos α + cos^2 α). The factor (sin α + cos α) is the same as the denominator, so it cancels. What is left is sin^2 α + cos^2 α − sin α cos α. Since sin^2 α + cos^2 α = 1, the answer is 1 − sin α cos α. The middle term has a minus sign for a sum of cubes; the plus sign in option 1 would come for the difference (sin^3 α − cos^3 α)/(sin α − cos α).
+
+Q 72 | qa | Geometry
+If Δ XYZ ≅ Δ LMR, then m + x + p = _______.
+(1) 7
+(2) 6
+(3) 9
+(4) 13
+= 3
+! img/c23s4-q72.png
+~ In congruent triangles the matching sides are equal, and the order of the letters tells us which sides match: X ↔ L, Y ↔ M and Z ↔ R. So XY = LM, YZ = MR and XZ = LR. From XY = LM, 2m + 1 = 5, so m = 2. From YZ = MR, 2p + 2 = 8, so p = 3. From XZ = LR, 7 = 2x − 1, so x = 4. Hence m + x + p = 2 + 4 + 3 = 9. Match the sides by the order of the letters and not by how the triangles look, because the second triangle is drawn in a turned position.
+
+Q 73 | qa | Algebra
+If a = 17, b = 13, then find the value of the expression (a^3 - b^3 - 3a^2 b + 3ab^2).
+(1) − 64
+(2) − 27000
+(3) 27000
+(4) 64
+= 4
+~ The expression is the full expansion of a cube: (a − b)^3 = a^3 − 3a^2 b + 3ab^2 − b^3. The given terms are the same, only written in a different order. So the value is (a − b)^3 = (17 − 13)^3 = 4^3 = 64. There is no need to work out the big cubes one by one. Option 1, − 64, would be the value of (b − a)^3. Option 3, 27000, is (17 + 13)^3 = 30^3, which is the value of a different expression in which all the signs are plus.
+
+Q 74 | qa | Number System & Simplification
+Simplify the given expression.
+18 ÷ 3 of 2 × 5 + 72 ÷ 18 of 2 × 3 - 4 ÷ 8 × 2
+(1) 20
+(2) 20/3
+(3) 25/3
+(4) 25
+= 1
+~ In BODMAS, "of" is worked out before division and multiplication. So 3 of 2 = 6 and 18 of 2 = 36. The expression becomes 18 ÷ 6 × 5 + 72 ÷ 36 × 3 − 4 ÷ 8 × 2. Now do division and multiplication from left to right in each part. First part: 18 ÷ 6 × 5 = 3 × 5 = 15. Second part: 72 ÷ 36 × 3 = 2 × 3 = 6. Third part: 4 ÷ 8 × 2 = 1/2 × 2 = 1. Finally, 15 + 6 − 1 = 20. If "of" is treated as an ordinary multiplication sign, the answer goes wrong.
+
+Q 75 | qa | Ratio, Average & Mixtures
+The ages of Gyanendra and Arbind are in the ratio 6 : 5. If the sum of their ages is 55 years, then what will be the ratio of their ages after seven years from now?
+(1) 5 : 6
+(2) 37 : 32
+(3) 32 : 37
+(4) 6 : 5
+= 2
+~ Let the present ages be 6x and 5x years. Their sum is 11x = 55, so x = 5. Gyanendra is 6 × 5 = 30 years old and Arbind is 5 × 5 = 25 years old. After seven years Gyanendra will be 30 + 7 = 37 years and Arbind will be 25 + 7 = 32 years. So the ratio will be 37 : 32. Option 3 has the same numbers in the wrong order; the question names Gyanendra first, so his age comes first. The ratio does not stay 6 : 5, because adding the same number to both ages changes the ratio.
+
+Q 76 | eng | Error Spotting & Sentence Improvement
+The following sentence has been divided into parts. One of them may contain an error. Select the part that contains the error from the given options. If you don't find any error, mark 'No error' as your answer.
+The availability of funds will be / ensured if they all tried to / submit the proposals on time.
+(1) The availability of funds will be
+(2) No error
+(3) submit the proposals on time
+(4) ensured if they all tried to
+= 4
+~ The error is in 'ensured if they all tried to'. The main clause has 'will be ensured', so this is a first conditional sentence about a real future possibility. In such sentences the if-clause takes the simple present, not the simple past. The correct form is: 'The availability of funds will be ensured if they all try to submit the proposals on time.' If we kept 'tried', the main clause would need 'would be ensured'. The first part, 'The availability of funds will be', is correct for a future result, and 'submit the proposals on time' is also correct after 'to', so 'No error' does not fit.
+
+Q 77 | eng | Idioms & One-word Substitution
+Select the option that can be used as a one-word substitute for the given group of words.
+A person who does not believe that God or Gods exist.
+(1) Irreverent
+(2) Atheist
+(3) Profane
+(4) Blasphemous
+= 2
+~ An 'atheist' is a person who believes that there is no God or gods. The word comes from Greek 'a-' (without) and 'theos' (god). The other three words describe disrespect, not disbelief. 'Irreverent' means showing no respect for things that people usually treat as serious or holy. 'Profane' means showing disrespect for sacred things, or not connected with religion. 'Blasphemous' describes speech or writing that insults God or religion. They are also adjectives, while the question needs a noun for a person. Do not confuse 'atheist' with 'agnostic', a person who thinks we cannot know whether God exists.
+
+Q 78 | eng | Idioms & One-word Substitution
+Select the most appropriate meaning of the given idiom.
+Sharp practice
+(1) Dishonesty
+(2) Frequently
+(3) Briefly
+(4) Nearby
+= 1
+~ 'Sharp practice' means clever but dishonest behaviour, especially in business, where a person cheats others while often staying just inside the law. So 'dishonesty' is the right meaning. Example: 'The dealer was accused of sharp practice when he hid the defects of the car.' Here 'sharp' does not mean pointed or quick; it means cunning. 'Frequently' means often, 'briefly' means for a short time or in a few words, and 'nearby' means close in distance. None of these is connected with cheating, and all three are adverbs, while the idiom works as a noun phrase.
+
+Q 79 | eng | Sentence Arrangement
+Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph.
+A. But the question that perturbs Ruskin's mind is what social pressure can be exercised against a dishonest person.
+B. The merchant, for instance, must supply perfect and pure things to the people.
+C. Ruskin believes that in every civilised society there exist five intellectual professions, namely the soldier, the pastor, the physician, the lawyer and the merchant.
+D. Persons belonging to these professions are expected to perform their duty honestly.
+(1) BACD
+(2) DABC
+(3) CDBA
+(4) ABDC
+= 3
+~ Sentence C must come first because it introduces Ruskin and names the five professions. D follows, as 'these professions' points back to the list in C and says that such persons must do their duty honestly. B comes next, because 'for instance' gives an example of this honest duty through the merchant, who was named in C. A closes the paragraph: 'But' brings a contrast and asks what can be done about a dishonest person. This gives C-D-B-A. The other orders begin with B, D or A, which use 'for instance', 'these professions' or 'But' before anything has been introduced.
+
+Q 80 | eng | Sentence Arrangement
+Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph.
+A. But she has no idea an aunt and uncle are waiting for her.
+B. 'The Strange Child' is the story of a young girl who believes she is the only one on the planet.
+C. Her parents simply vanished into thin air one day.
+D. She travels the world in search of Nevada because she aspires to reside in the Mojave Desert.
+(1) DABC
+(2) BDAC
+(3) BACD
+(4) BCDA
+= 4
+~ B opens the paragraph because it names the story and introduces the young girl; all the other sentences use 'she' or 'her' for this girl. C comes next and gives the reason why she thinks she is alone: her parents vanished one day. D then tells what she does after that, travelling in search of Nevada. A ends the paragraph with a contrast: 'But she has no idea' that an aunt and uncle are waiting for her. So the order is B-C-D-A. Option 1 begins with D, where 'she' has not been introduced. In options 2 and 3 the 'But' sentence comes too early and the vanishing of the parents is misplaced.
+
+Q 81 | eng | Voice & Narration
+Select the option that expresses the given sentence in passive voice.
+Did you not buy the return tickets to Dehradun?
+(1) Was the return tickets to Dehradun not bought by you?
+(2) Were the return tickets to Dehradun not being bought by you?
+(3) Had the return tickets to Dehradun not bought by you?
+(4) Were the return tickets to Dehradun not bought by you?
+= 4
+~ The active sentence is a negative question in the simple past ('Did you not buy'). For the passive, the object 'the return tickets' becomes the subject, and the pattern is was/were + subject + not + past participle + by + agent. As 'tickets' is plural, we use 'were': 'Were the return tickets to Dehradun not bought by you?' Option 1 uses the singular 'was' with a plural subject. Option 2 uses 'being bought', which is the past continuous passive. Option 3 uses 'had', which changes the tense, and it also leaves out 'been', so it is not a correct passive at all.
+
+Q 82 | eng | Spelling
+In the following sentence, four words are underlined, out of which one word is incorrectly spelt. Identify the INCORRECTLY spelt word.
+Seema was a 'timid' girl. She did not talk to people who were not 'familiar' to her. She was an 'introvert' since 'adolosense'.
+(1) introvert
+(2) timid
+(3) adolosense
+(4) familiar
+= 3
+~ The wrongly spelt word is 'adolosense'. The correct spelling is 'adolescence' (a-d-o-l-e-s-c-e-n-c-e), which means the period of life between childhood and adulthood. Note the 'e' after 'l', the silent 'c' in 'sc', and the ending '-ence'. The related word 'adolescent' means a young person in this period, and it has the same 'sc'. The other three words are spelt correctly: 'introvert' means a quiet person who prefers to be alone or with a few people, 'timid' means shy and easily frightened, and 'familiar' means well known to someone.
+
+Q 83 | eng | Idioms & One-word Substitution
+Select the most appropriate idiom/phrase that can substitute the underlined segment in the given sentence.
+Vennela 'made a big fuss about a small problem'.
+(1) Get a taste of your own medicine
+(2) Barking up the wrong tree
+(3) Add insult to injury
+(4) A storm in a teacup
+= 4
+~ 'A storm in a teacup' means a lot of anger, worry or excitement about something that is not important. This matches 'made a big fuss about a small problem'. The American form of this idiom is 'a tempest in a teapot'. 'Get a taste of your own medicine' means to receive the same bad treatment that you have given to others. 'Barking up the wrong tree' means following a mistaken idea or blaming the wrong person. 'Add insult to injury' means to make a bad situation even worse for someone. None of these three speaks of a small matter made to look big.
+
+Q 84 | eng | Voice & Narration
+Describe how you will tell your parents that Mahesh and his team were helping the fire and rescue team in passive voice.
+(1) The fire and rescue team helped by Mahesh and his team.
+(2) The fire and rescue team was being helped by Mahesh and his team.
+(3) The fire and rescue team being help by Mahesh and his team.
+(4) Mahesh and his team were been helping the fire and rescue team.
+= 2
+~ The active sentence is 'Mahesh and his team were helping the fire and rescue team', in the past continuous tense. Its passive pattern is object + was/were + being + past participle + by + agent. The object 'the fire and rescue team' is taken as one unit, so we get 'was being helped by Mahesh and his team'. Option 1 has no helping verb, so it is not a complete passive sentence. Option 3 leaves out 'was' and uses 'help' in place of 'helped'. Option 4 keeps the active order, and 'were been helping' is not a correct verb form in English.
+
+Q 85 | eng | Error Spotting & Sentence Improvement
+Select the grammatically correct statement from among the given options.
+A. It is a nice party. I am enjoying the party.
+B. It is a party. I am enjoying an party.
+C. It is party. I am enjoying a party.
+D. It is the party. I am enjoying an party.
+(1) D
+(2) C
+(3) B
+(4) A
+= 4
+~ This question tests articles. When we mention a singular countable noun for the first time we use 'a' or 'an', and when we mention the same thing again we use 'the'. Statement A follows this rule: 'It is a nice party. I am enjoying the party.' Statements B and D use 'an party', which is wrong because 'party' begins with a consonant sound and can take only 'a'. Statement C says 'It is party', where the article before a singular countable noun is missing, and then uses 'a party' for a party already mentioned. So only A is correct, which is option 4.
+
+Q 86 | eng | Idioms & One-word Substitution
+Select the option that can be used as a one-word substitute for the given group of words.
+A book or set of books giving information about all areas of knowledge
+(1) Encyclopedia
+(2) Dictionary
+(3) Volume
+(4) Anthology
+= 1
+~ An 'encyclopedia' is a book or a set of books that gives information about all areas of knowledge, or about many parts of one subject, usually arranged in alphabetical order. The spelling 'encyclopaedia' is also used in British English. A 'dictionary' lists the words of a language and gives their meanings, spelling and pronunciation. A 'volume' is a single book, often one of a set, and the word tells us nothing about its content. An 'anthology' is a collection of poems, stories or other writings by different authors. So only 'encyclopedia' fits the given description.
+
+Q 87 | eng | Vocabulary
+Select the most appropriate synonym of the given word.
+Peruse
+(1) Check
+(2) Draw
+(3) Pursue
+(4) Narrate
+= 1
+~ 'Peruse' means to read or examine something carefully, as in 'She perused the agreement before signing it.' Among the options, 'check' is the nearest in meaning, because to check something is to examine it closely to see that it is correct. 'Draw' means to make a picture or to pull. 'Pursue' looks and sounds a little like 'peruse', but it means to chase or to follow an aim, and it is placed here to confuse you. 'Narrate' means to tell a story. Other useful synonyms of 'peruse' are 'study', 'examine' and 'scrutinise'.
+
+Q 88 | eng | Sentence Arrangement
+Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph.
+A. We often make all things around us the way we want them.
+B. Even during our pilgrimages, we have begun to look for whatever makes our heart happy, gives comfort to our body and peace to the mind.
+C. Our mind is resourceful enough to find shortcuts in simple and easy ways.
+D. It is as if external solutions will fulfil our needs, and we do not want to make any special efforts even in our spiritual search.
+(1) CABD
+(2) ADBC
+(3) ABDC
+(4) DABC
+= 1
+~ C gives the general idea with which the paragraph opens: our mind is clever at finding shortcuts. A carries this forward by saying that we shape the things around us as we want them. B then gives a strong example with 'Even during our pilgrimages', where too we look for comfort. D comments on this example: 'It is as if external solutions will fulfil our needs', and its words 'our spiritual search' refer back to the pilgrimages in B. So B must come just before D, and C must open the paragraph, which gives C-A-B-D. Options 2 and 4 place D before B, and option 3 ends with the general statement C, which breaks the flow.
+
+Q 89 | eng | Vocabulary
+Select the most appropriate ANTONYM of the underlined word in the given sentence.
+The Emperor was considered as a 'wicked' man.
+(1) Virtuous
+(2) Savage
+(3) Fierce
+(4) Vile
+= 1
+~ 'Wicked' means morally bad, evil or cruel. Its opposite is 'virtuous', which means having high moral standards and doing what is right. The noun is 'virtue', as in 'Honesty is a virtue.' 'Vile' means extremely bad or unpleasant, so it is a synonym of 'wicked', not an antonym. 'Savage' means cruel, violent or wild, and 'fierce' means violent, aggressive or very strong; both are closer to 'wicked' than to its opposite. In antonym questions, first remove the words that share the same negative sense, and the only positive word left here is 'virtuous'.
+
+Q 90 | eng | Sentence Arrangement
+Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph.
+A. It's because the 'practical people' in society boast of having a practical approach to life.
+B. It is very likely for youngsters to seek advice from their elders.
+C. Emphasising upon the times that prevailed, the youth very much get their queries answered systematically.
+D. In the similar context even the elders are, in most likelihood, expected to give their advice as a word of guidance.
+(1) BDCA
+(2) CDAB
+(3) ACDB
+(4) DCAB
+= 1
+~ B introduces the subject: youngsters usually seek advice from their elders. D follows, as 'In the similar context even the elders' turns to the other side, the elders, who are expected to give that advice. C comes next and gives the result: the youth get their queries answered, with stress on the times that the elders have seen. A gives the reason at the end with 'It's because the practical people in society boast of having a practical approach to life'. This gives B-D-C-A. The other options begin with C, A or D, but 'their queries', 'It's because' and 'In the similar context' all need an earlier sentence to refer to.
+
+Q 91 | eng | Vocabulary
+Select the most appropriate synonym of the given word.
+Matching
+(1) Appointing
+(2) Distinguishing
+(3) Adoring
+(4) Resembling
+= 4
+~ 'Matching' means being the same as or similar to something else, as in 'a blue shirt with a matching tie'. 'Resembling' means looking like or being similar to someone or something, so it is the nearest synonym. 'Distinguishing' means showing or noticing the difference between things, so it is almost the opposite of 'matching'. 'Appointing' means choosing a person for a job or fixing a time for something. 'Adoring' means loving someone very much. Neither of these last two has any link with likeness. Other synonyms of 'matching' are 'similar', 'corresponding' and 'identical'.
+
+Q 92 | eng | Vocabulary
+Select the most appropriate ANTONYM of the given word.
+Derision
+(1) Disintegration
+(2) Termination
+(3) Admiration
+(4) Estimation
+= 3
+~ 'Derision' means unkind laughter or remarks that show you think someone or something is foolish; it is close to 'mockery', 'ridicule' and 'scorn'. The opposite feeling is 'admiration', which means respect and warm approval. Example: 'His plan was first met with derision, but later it won admiration.' The verb is 'deride', meaning to mock. 'Disintegration' means breaking into small parts, 'termination' means the ending of something, and 'estimation' means a judgement or a rough calculation of value. They share the ending '-tion' with 'admiration' but have no link in meaning with 'derision'.
+
+Q 93 | eng | Vocabulary
+Select the most appropriate synonym of the word given in brackets to fill in the blank.
+He was offered a _______ (moderate) price for his bungalow.
+(1) sustainable
+(2) considerable
+(3) respectable
+(4) reasonable
+= 4
+~ When we speak of a price, 'moderate' means neither too high nor too low. 'Reasonable' has the same sense, that is, fair and not extreme, so 'He was offered a reasonable price for his bungalow' is correct. 'Considerable' means large in amount, so 'a considerable price' would mean a high price, not a moderate one. 'Sustainable' means able to continue for a long time without harm, and it is used with growth, development or energy. 'Respectable' means decent, socially approved or fairly good; it praises the amount and does not mean that it is moderate.
+
+Q 94 | eng | Vocabulary
+Select the most appropriate synonym of the underlined word.
+The salesman 'yielded' to the demands of his corrupt boss.
+(1) Conceded
+(2) Courted
+(3) Hounded
+(4) Trended
+= 1
+~ 'Yield to' means to give in, that is, to accept what someone wants after some pressure. 'Conceded' has this sense too, because to concede is to give way or to admit something unwillingly. So the sentence means that the salesman gave in to the demands of his boss. 'Courted' means tried to win someone's favour or love. 'Hounded' means chased or troubled someone again and again. 'Trended' means moved in a general direction, or became popular on social media. None of these three means giving in. 'Yield' can also mean to produce, as in 'The field yields wheat', but that sense does not fit here.
+
+Q 95 | eng | Spelling
+Select the INCORRECTLY spelt word.
+(1) Deceived
+(2) Reciept
+(3) Resistance
+(4) Postponed
+= 2
+~ The wrongly spelt word is 'Reciept'. The correct spelling is 'receipt' (r-e-c-e-i-p-t), which means a written proof that money or goods have been received. The common rule helps here: 'i' before 'e' except after 'c', when the sound is long 'ee'. So we write 'receive', 'deceive', 'ceiling' and 'receipt'. The letter 'p' in 'receipt' is silent. 'Deceived' follows the same rule and is correct. 'Resistance' is correct with the ending '-ance', not '-ence'. 'Postponed', the past form of 'postpone', is also correct and means moved to a later time.
+
+Q 96 | eng | Fill in the Blanks & Cloze Test
+In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.
+Learning a new language can be challenging, but it's also (1) _______. It can open up new opportunities for communication and cultural exchange. When learning a new language, it's important to be patient and (2) _______ yourself time to progress. One way to make language learning easier is to (3) _______ to it every day, even if it's just for a few minutes. This helps in building consistency and reinforces what you're learning. Practising speaking and listening is also important, not just reading and writing. By immersing yourself in the language and culture, you can accelerate your (4) _______ and gain a deeper understanding of the language. Learning a new language is not only practical, but it's also (5) _______ and can be a fun experience.
+Select the most appropriate option to fill in blank no. 1.
+(1) insignificant
+(2) rewarding
+(3) pointless
+(4) customising
+= 2
+~ The word 'but' shows a contrast with 'challenging', so the blank needs a positive word. 'Rewarding' means giving satisfaction or benefit, and the next sentence supports it by speaking of new opportunities for communication and cultural exchange. So the sentence reads 'Learning a new language can be challenging, but it's also rewarding.' 'Insignificant' means not important and 'pointless' means having no purpose; both are negative and go against the rest of the passage. 'Customising' means changing something to suit a person's needs, and it makes no sense as a description of learning a language here.
+
+Q 97 | eng | Fill in the Blanks & Cloze Test
+In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.
+Learning a new language can be challenging, but it's also (1) _______. It can open up new opportunities for communication and cultural exchange. When learning a new language, it's important to be patient and (2) _______ yourself time to progress. One way to make language learning easier is to (3) _______ to it every day, even if it's just for a few minutes. This helps in building consistency and reinforces what you're learning. Practising speaking and listening is also important, not just reading and writing. By immersing yourself in the language and culture, you can accelerate your (4) _______ and gain a deeper understanding of the language. Learning a new language is not only practical, but it's also (5) _______ and can be a fun experience.
+Select the most appropriate option to fill in blank no. 2.
+(1) give
+(2) neglect
+(3) rush
+(4) force
+= 1
+~ The phrase is 'give yourself time', which means to allow yourself enough time to do something. The verb 'give' takes two objects here, 'yourself' and 'time'. It also goes well with 'be patient', because a patient learner does not expect quick results. 'Neglect' means to fail to take care of something, which is the opposite of the advice given. 'Rush' means to hurry, and it goes against being patient. 'Force' means to make someone do something against their will. 'Neglect yourself time', 'rush yourself time' and 'force yourself time' are also not correct in grammar, so only 'give' fits.
+
+Q 98 | eng | Fill in the Blanks & Cloze Test
+In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.
+Learning a new language can be challenging, but it's also (1) _______. It can open up new opportunities for communication and cultural exchange. When learning a new language, it's important to be patient and (2) _______ yourself time to progress. One way to make language learning easier is to (3) _______ to it every day, even if it's just for a few minutes. This helps in building consistency and reinforces what you're learning. Practising speaking and listening is also important, not just reading and writing. By immersing yourself in the language and culture, you can accelerate your (4) _______ and gain a deeper understanding of the language. Learning a new language is not only practical, but it's also (5) _______ and can be a fun experience.
+Select the most appropriate option to fill in blank no. 3.
+(1) hesitate
+(2) commit
+(3) forget
+(4) procrastinate
+= 2
+~ 'Commit to' something means to decide firmly to give time and effort to it. The words 'every day, even if it's just for a few minutes' and 'building consistency' show that regular practice is meant, so 'commit to it every day' is correct. 'Hesitate' means to pause because you are unsure. 'Forget' means to fail to remember. 'Procrastinate' means to keep putting off work that should be done now. All three would make language learning harder, not easier, and they do not fit before 'to it' in this sentence. Only 'commit' takes the preposition 'to' with a noun or pronoun in this sense.
+
+Q 99 | eng | Fill in the Blanks & Cloze Test
+In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.
+Learning a new language can be challenging, but it's also (1) _______. It can open up new opportunities for communication and cultural exchange. When learning a new language, it's important to be patient and (2) _______ yourself time to progress. One way to make language learning easier is to (3) _______ to it every day, even if it's just for a few minutes. This helps in building consistency and reinforces what you're learning. Practising speaking and listening is also important, not just reading and writing. By immersing yourself in the language and culture, you can accelerate your (4) _______ and gain a deeper understanding of the language. Learning a new language is not only practical, but it's also (5) _______ and can be a fun experience.
+Select the most appropriate option to fill in blank no. 4.
+(1) pitch
+(2) complacency
+(3) progress
+(4) stamina
+= 3
+~ 'Accelerate' means to make something happen faster, and the thing that becomes faster when you live with a language and its culture is your 'progress'. The passage has already used the idea in 'time to progress', and 'accelerate your progress' is a common phrase. 'Pitch' means how high or low a sound is, or a sports ground, so it does not fit. 'Complacency' means being too satisfied with yourself and making no more effort, which would be harmful to a learner. 'Stamina' means the strength to keep doing something for a long time; we build or increase stamina, we do not accelerate it.
+
+Q 100 | eng | Fill in the Blanks & Cloze Test
+In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.
+Learning a new language can be challenging, but it's also (1) _______. It can open up new opportunities for communication and cultural exchange. When learning a new language, it's important to be patient and (2) _______ yourself time to progress. One way to make language learning easier is to (3) _______ to it every day, even if it's just for a few minutes. This helps in building consistency and reinforces what you're learning. Practising speaking and listening is also important, not just reading and writing. By immersing yourself in the language and culture, you can accelerate your (4) _______ and gain a deeper understanding of the language. Learning a new language is not only practical, but it's also (5) _______ and can be a fun experience.
+Select the most appropriate option to fill in blank no 5.
+(1) daunting
+(2) arduous
+(3) intimidating
+(4) enjoyable
+= 4
+~ The pattern 'not only practical, but it's also ...' adds one good quality to another, so the blank needs a positive word. The words that follow, 'and can be a fun experience', point clearly to 'enjoyable', which means giving pleasure. 'Daunting' means making you feel worried because something looks very difficult. 'Arduous' means needing a lot of hard effort and being tiring. 'Intimidating' means making you feel afraid or less confident. These three words are all negative and close to one another in meaning, so they cannot be joined with 'practical' and 'fun' in this closing sentence of the passage.

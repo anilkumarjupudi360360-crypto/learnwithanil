@@ -235,8 +235,10 @@ def sample(conf, papers, questions, lang, recall=False):
     recall=True (entry "recall": an exam whose official keys print only the answer, e.g. APPSC Panchayat Secretary, 15 Dec 2026): answer-only
     questions count too, shown with the official answer (idx None) instead of options."""
     out = []
+    ours = {p['id'] for p in conf['papers'] if p.get('hi_own')}
+    some = any(p['id'] not in ours for p in papers)   # the board's own Hindi first; only an exam with none of it (SSC GD) shows ours, and says so
     for p in sorted(papers, key=lambda p: (-p['year'], p['id'])):
-        if p.get('own'): continue
+        if p.get('own') or (some and p['id'] in ours): continue
         if p['fmt'] != 'mcq' and not (recall and p['fmt'] == 'recall'): continue
         took, subj = 0, set()
         for q in sorted((q for q in questions if q['p'] == p['id']), key=lambda q: q['n']):
@@ -261,6 +263,18 @@ def free_te(free, part, price, lang='te', rec=False):
     return (w['free_part'] if part else w['free_all'] if free else w['free_none']).format(price=price)
 
 
+def own_words(w, k, ko, board):
+    """Hindi pages of exams with hi_own papers (SSC MTS, CGL and GD, 21 Dec 2026): say how many questions have the board's own Hindi and how many ours."""
+    ours = f'{ko:,} प्रश्नों का हिंदी अनुवाद Learn with Anil का है, क्योंकि उन पेपरों की शीट अंग्रेज़ी में थी। '
+    if k: return dict(lede=w['lede'] + ours, faq_lang_a=w['faq_lang_a'] + ' ' + ours.strip())
+    ours = f'{ko:,} प्रश्न हिंदी में भी हैं; यह हिंदी अनुवाद Learn with Anil का है ({board} के हिंदी पेपर के शब्द अलग हो सकते हैं)। '
+    a, b = '; इनमें से {k} प्रश्न {board} द्वारा दिए गए आधिकारिक हिंदी पाठ में हैं। ', '{k} प्रश्न {board} द्वारा दिए गए आधिकारिक हिंदी पाठ में हैं; '
+    c = '{m} प्रश्न {board} के आधिकारिक हिंदी पाठ में; '
+    lede, faq, lat = w['lede'].replace('के साथ; इनमें', 'के साथ' + '; इनमें'), w['faq_lang_a'], w['latest_p']
+    assert a in lede and 'कुल {Q} प्रश्नों में से ' + b in faq and c in lat
+    return dict(lede=lede.replace(a, '। ' + ours), faq_lang_a=faq.replace('कुल {Q} प्रश्नों में से ' + b, ours), latest_p=lat.replace(c, '{m} प्रश्न हिंदी में (अनुवाद: Learn with Anil); '))
+
+
 def page(B, conf, papers, questions, E):
     esc, SITE_URL, price = B.esc, B.SITE_URL, B.PAY['pyq_price']
     lang = E['lang']
@@ -273,7 +287,10 @@ def page(B, conf, papers, questions, E):
     part = free and conf['id'] in B.FREE_PAPERS
     rec = bool(E.get('recall')) and not any(p['fmt'] == 'mcq' for p in papers)   # every paper is answer-only (APPSC Panchayat Secretary)
     n, Q, span = len(papers), len(questions), _span(papers)
-    k = sum(1 for q in questions if _has(lang, q.get('qt')))
+    own_ = {p['id'] for p in conf['papers'] if p.get('hi_own')}   # papers whose sheet had no Hindi: the Hindi is Learn with Anil's translation, not the board's (21 Dec 2026)
+    k = sum(1 for q in questions if _has(lang, q.get('qt')) and q['p'] not in own_)
+    ko = sum(1 for q in questions if _has(lang, q.get('qt')) and q['p'] in own_)
+    if ko: w = dict(w, **own_words(w, k, ko, board))
     upd = date_te(E['updated'], lang)
     kn_ = E.get('key_note', '')   # e.g. UPSC Prelims 2026: answers from the provisional key (as on the English page)
     lede = (E.get('lede') or w['lede']).format(name=name, n=n, span=span, Q=f'{Q:,}', board=board, k=f'{k:,}') + (kn_ + ' ' if kn_ else '') + (E['first'] + ' ' if E.get('first') else '') + free_te(free, part, price, lang, rec)   # 'first': which papers these are (KEA AO & AAO, 21 Dec 2026)

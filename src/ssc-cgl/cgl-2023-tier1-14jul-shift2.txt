@@ -1,0 +1,998 @@
+# SSC Combined Graduate Level Examination 2023, Tier-I, held 14 July 2023, Shift 2 (11:45 AM). 100 questions, 200 marks, 60 minutes.
+# Source: SSC's own question paper as candidates print it from SSC's portal (the response sheet, copy via Physics Wallah's Drive); answers are the options SSC marked correct on that sheet (answer-key stage). The sheet was in English; the Hindi is Learn with Anil's translation. Explanations by Learn with Anil.
+
+Q 1 | rea | Series
+Select the option that represents the letters that, when sequentially placed from left to right in the blanks below, will complete the letter series.
+MN _ _ SM _ PO _ _ N _ OSM _ P _ S
+(1) PONSMPNO
+(2) PNOSMPNO
+(3) PONMSPNO
+(4) PONSNOMP
+= 1
+~ The series has 20 places, so try blocks of 5 letters. The first block is M N _ _ S and the second is M _ P O _. Reading them together, the repeating block must be MNPOS. Now fill the blanks: MN(P)(O)S | M(N)PO(S) | (M)N(P)OS | M(N)P(O)S. The letters placed in order are P, O, N, S, M, P, N, O, that is, PONSMPNO. The other options break the block: PNOSMPNO gives MNPNS at the start, PONMSPNO gives MNPOM as the second block, and PONSNOMP gives NNOOS as the third block. So option 1 is correct.
+
+Q 2 | rea | Non-verbal Reasoning
+Select the option figure in which the given figure is embedded (rotation is NOT allowed).
+(1) Figure 1
+(2) Figure 2
+(3) Figure 3
+(4) Figure 4
+= 1
+! img/c23s2-q2.png
+~ The given figure has five sides: a top corner, a slanting line going down to the right corner, a short line coming back to an inner notch, a straight vertical line going down to the bottom corner, and two lines closing the left side. In Figure 1 all these lines are present in the centre, in the same position and direction. In Figure 2 a single long line crosses the centre, so there is no notch or vertical line. In Figure 3 the inner lines meet at different places, so the notch has another shape. In Figure 4 the slanting line from the top corner to the right corner is missing. So Figure 1 is correct.
+
+Q 3 | rea | Non-verbal Reasoning
+Select the figure that will replace the question mark (?) in the following figure series.
+(1) Figure 1
+(2) Figure 2
+(3) Figure 3
+(4) Figure 4
+= 4
+! img/c23s2-q3.png
+~ Two kinds of movement come one after the other. The change from the 1st to the 2nd figure is repeated from the 3rd to the 4th, so the change from the 2nd to the 3rd must be repeated from the 4th to the 5th. In that change the top row moves one place to the right (the right end comes to the left end), bottom-left goes to upper middle, upper middle to bottom-right, bottom-right to bottom-left, and the lower middle and bottom centre symbols change places. Doing this with the 4th figure gives the top row 6, circle, heart; upper middle F; lower middle T; and bottom row 3, A, square. Only Figure 4 has this arrangement.
+
+Q 4 | rea | Series
+Which number should replace the question mark (?) in the following number series?
+39, 42, 48, 57, 69, ?, 102
+(1) 87
+(2) 79
+(3) 81
+(4) 84
+= 4
+~ Find the differences between the numbers: 42 − 39 = 3, 48 − 42 = 6, 57 − 48 = 9 and 69 − 57 = 12. The differences are multiples of 3 and grow by 3 each time, so the next difference must be 15. The missing number is 69 + 15 = 84. Check with the last term: the difference after 15 is 18, and 84 + 18 = 102, which is the number given. With 87, 79 or 81 the last two differences would be 18 and 15, 10 and 23, or 12 and 21, which do not follow the pattern.
+
+Q 5 | rea | Analogy & Classification
+Select the set in which the numbers are related in the same way as are the numbers of the following sets.
+(NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding / subtracting / multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is NOT allowed)
+(8, 44, 3)
+(12, 60, 3)
+(1) (12, 68, 5)
+(2) (8, 50, 2)
+(3) (17, 56, 9)
+(4) (23, 98, 5)
+= 1
+~ In each given set the middle number is 4 times the sum of the first and third numbers. Check: (8 + 3) × 4 = 11 × 4 = 44 and (12 + 3) × 4 = 15 × 4 = 60. Now test the options. Option 1: (12 + 5) × 4 = 17 × 4 = 68, which matches. Option 2: (8 + 2) × 4 = 40, not 50. Option 3: (17 + 9) × 4 = 104, not 56. Option 4: (23 + 5) × 4 = 112, not 98. Only (12, 68, 5) follows the same rule, so option 1 is correct.
+
+Q 6 | rea | Series
+Which of the following numbers will replace the question mark (?) in the given series?
+33, 80, 108, ?, 183, 230, 258
+(1) 160
+(2) 155
+(3) 143
+(4) 138
+= 2
+~ Look at the differences: 80 − 33 = 47 and 108 − 80 = 28. At the other end, 230 − 183 = 47 and 258 − 230 = 28. So the numbers 47 and 28 are added one after the other. After +47 and +28 the next step must be +47, so the missing number is 108 + 47 = 155. Check the next step: 155 + 28 = 183, which is the number given in the series. With 160, 143 or 138 the steps on the two sides of the blank would not be 47 and 28. So 155 is correct.
+
+Q 7 | rea | Non-verbal Reasoning
+A paper is folded and cut as shown below. How will it appear when unfolded?
+(1) Figure 1
+(2) Figure 2
+(3) Figure 3
+(4) Figure 4
+= 2
+! img/c23s2-q7.png
+~ The right half is first folded over the left half, and then the upper half is folded down over the lower half. The cuts are made in the lower-left part: an upright triangle, an arrow pointing left and a pentagon. Open the paper in reverse order. When the upper part is opened upward, the cuts are reflected top to bottom, so the upper triangle points down while the arrow still points left. When the right half is opened, everything is reflected left to right, so the arrows there point right and the triangles match those on the left. Only Figure 2 shows two inverted triangles above and two upright triangles below. The other figures have both left triangles upright.
+
+Q 8 | rea | Mathematical Operations
+Select the correct combination of mathematical signs to sequentially replace the * signs and to balance the given equation.
+150 * 3 * 10 * 2 * 7 * 46
+(1) ÷, +, −, ×, =
+(2) −, ×, +, ÷, =
+(3) +, −, ÷, ×, =
+(4) ×, +, ÷, −, =
+= 1
+~ Put the signs of each option in place of * and solve by the BODMAS rule. Option 1: 150 ÷ 3 + 10 − 2 × 7 = 50 + 10 − 14 = 46, which is equal to the right side. Option 2: 150 − 3 × 10 + 2 ÷ 7 = 120 + 2/7, which is not 46. Option 3: 150 + 3 − 10 ÷ 2 × 7 = 153 − 35 = 118, not 46. Option 4: 150 × 3 + 10 ÷ 2 − 7 = 450 + 5 − 7 = 448, not 46. Only the signs of option 1 balance the equation, so it is the correct answer.
+
+Q 9 | rea | Analogy & Classification
+Select the set in which the number are related in the same way as the numbers of the given sets. (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding /subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.)
+(31, 47, 35)
+(51, 67, 55)
+(1) (33, 47, 35)
+(2) (32, 39, 27)
+(3) (13, 29, 17)
+(4) (21, 36, 35)
+= 3
+~ In each given set the second number is 16 more than the first and the third number is 4 more than the first. Check: 31 + 16 = 47 and 31 + 4 = 35; 51 + 16 = 67 and 51 + 4 = 55. Now test the options. Option 3: 13 + 16 = 29 and 13 + 4 = 17, so it matches. Option 1: 33 + 16 = 49, not 47. Option 2: 32 + 16 = 48, not 39. Option 4: 21 + 16 = 37, not 36, and 21 + 4 = 25, not 35. So only (13, 29, 17) is related in the same way.
+
+Q 10 | rea | Non-verbal Reasoning
+Select the correct mirror image of the given combination when the mirror is placed at MN as shown below.
+(1) Figure 1
+(2) Figure 2
+(3) Figure 3
+(4) Figure 4
+= 1
+! img/c23s2-q10.png
+~ The mirror MN is vertical and stands to the right of the combination 2 4 r g d a n W. In such a mirror left and right change places but top and bottom stay the same. So the order is reversed and the image begins with W and ends with the reversed 2: W, n, a, d, g, r, 4, 2, each letter turned left to right (d looks like b). Figure 1 shows exactly this. In Figure 2 the last character is not the proper mirror image of 2. In Figure 3 the g and the r are turned upside down. In Figure 4 the n looks like u and the r is upside down, which happens in a water image, not here. So Figure 1 is correct.
+
+Q 11 | rea | Analogy & Classification
+Select the option that is related to the third word in the same way as the second word is related to the first word. (The words must be considered as meaningful English words and must not be related to each other based on the number of letters/number of consonants/vowels in the word)
+Orthopaedic : Bone :: Cardiologist : ?
+(1) Kidney
+(2) Heart
+(3) Lungs
+(4) Brain
+= 2
+~ The first word is a type of doctor and the second word is the part of the body that this doctor treats. An orthopaedic doctor treats bones. In the same way, a cardiologist treats the heart ("cardio" means related to the heart). So the answer is Heart. The other options belong to other specialists: the kidney is treated by a nephrologist, the lungs by a pulmonologist, and the brain by a neurologist. So these three do not have the needed relation with "Cardiologist".
+
+Q 12 | rea | Series
+Select the option that represents the letters that, when placed from left to right in the following blanks, will complete the letter-series.
+_ V J R W B _ _ R W B V L _ _ B V _ _ W
+(1) A V K R W M R
+(2) A W K R X N R
+(3) B V K R W M R
+(4) B W K R W M R
+= 3
+~ The series has 20 places, so divide it into 4 blocks of 5 letters: _VJRW | B__RW | BVL__ | BV__W. In every block the first letter is B, the second is V, the fourth is R and the fifth is W. Only the third letter changes, and it moves one place forward: J, K, L, M. So the full series is BVJRW, BVKRW, BVLRW, BVMRW. The missing letters in order are B, V, K, R, W, M, R. Options 1 and 2 begin with A, which breaks the first block, and option 4 puts W in place of V in the second block. So option 3 is correct.
+
+Q 13 | rea | Syllogism & Statements
+Three statements are given, followed by four conclusions numbered I, II, III and IV. Assuming the statements to be true, even if they seem to be at variance with commonly known facts, decide which of the conclusions logically follow(s) from the statements.
+Statements:
+Some coolers are mixers.
+Some mixers are scissors.
+Some scissors are knives.
+Conclusions:
+I. Some knives are mixers.
+II. Some scissors are coolers.
+III. Some knives are coolers.
+IV. No knife is a mixer.
+(1) Only conclusions III and IV follow
+(2) Only conclusions I and III follow
+(3) None of the conclusions follow
+(4) Only conclusions II and IV follow
+= 3
+~ All three statements are of the "some" type, and two "some" statements never give a definite conclusion about the two end terms. The scissors that are knives may be different from the scissors that are mixers, so I is not certain. The mixers that are scissors may be different from the mixers that are coolers, so II is not certain. Knives and coolers are even further apart, so III is not certain. IV is also not certain, because some knives may well be mixers. I and IV form an "either-or" pair, but no option offers "either I or IV", and neither follows by itself. So none of the conclusions follows and option 3 is correct.
+
+Q 14 | rea | Analogy & Classification
+Select the option that is related to the fifth letter-cluster in the same way as the second letter-cluster is related to the first letter-cluster and the fourth letter-cluster is related to the third letter-cluster.
+NHT : PEX : : KDF : MAJ :: UMR : ?
+(1) WJV
+(2) VJW
+(3) WPN
+(4) XIW
+= 1
+~ Compare the letters of the first two clusters: N + 2 = P, H − 3 = E, T + 4 = X. The second pair follows the same rule: K + 2 = M, D − 3 = A, F + 4 = J. Apply it to UMR: U + 2 = W, M − 3 = J, R + 4 = V. This gives WJV, which is option 1. VJW has V in the first place, which is only U + 1. WPN has P in the second place, which is M + 3 instead of M − 3. XIW starts with X, which is U + 3. So only WJV follows the rule.
+
+Q 15 | rea | Miscellaneous Reasoning
+Which of the following is a leap year?
+(1) 1076
+(2) 1675
+(3) 1354
+(4) 1998
+= 1
+~ A year that is not a century year is a leap year if it is exactly divisible by 4. It is enough to divide the last two digits by 4. For 1076, 76 ÷ 4 = 19 with no remainder, so 1076 is a leap year. For 1675, 75 ÷ 4 leaves remainder 3. For 1354, 54 ÷ 4 leaves remainder 2. For 1998, 98 ÷ 4 leaves remainder 2. So these three are ordinary years of 365 days. (A century year such as 1900 must be divisible by 400, but no century year is given here.) The correct answer is 1076.
+
+Q 16 | rea | Blood Relations & Directions
+Pointing to Suresha, I said, “She is the daughter of the brother of the son of my wife.” How am I related to Suresha?
+(1) Grandmother
+(2) Grand aunt
+(3) Grandfather
+(4) Grand uncle
+= 3
+~ Solve the sentence from the end. "The son of my wife" is my son. "The brother of the son" is also my son. "The daughter of the brother" is therefore the daughter of my son, that is, my granddaughter. So Suresha is my granddaughter. The speaker says "my wife", so the speaker is a man, and he is Suresha's grandfather. Grandmother and grand aunt are wrong because the speaker is male. Grand uncle would be right only if Suresha were the granddaughter of the speaker's brother or sister. So option 3 is correct.
+
+Q 17 | rea | Non-verbal Reasoning
+Three different positions of the same dice are shown. Find the number on the face opposite the face showing ‘4’.
+(1) 6
+(2) 5
+(3) 1
+(4) 2
+= 2
+! img/c23s2-q17.png
+~ Compare Figure 1 and Figure 2. Figure 1 shows 1, 5 and 3, and Figure 2 shows 1, 3 and 4. The numbers 1 and 3 are common to both. When two faces are the same in two positions, the third faces are opposite to each other, so 5 is opposite 4. Check by another way: in Figure 2 the number 4 is next to 1 and 3, and in Figure 3 it is next to 6 and 2. So 1, 3, 6 and 2 are all neighbours of 4 and cannot be opposite to it. The only number left is 5. So the answer is 5.
+
+Q 18 | rea | Coding-Decoding
+Select the option that is related to the fifth letter-cluster in the same way as the second letter-cluster is related to the first letter-cluster and the fourth letter-cluster is related to the third letter-cluster.
+WOODLAND : ZIRXOUQX :: PERIODIC : SYUCRXLW :: MAGAZINE : ?
+(1) HERDWBMO
+(2) LPWXSYCZ
+(3) NSCAQOLP
+(4) PUJUCCQY
+= 4
+~ Compare WOODLAND with ZIRXOUQX: W + 3 = Z, O − 6 = I, O + 3 = R, D − 6 = X, L + 3 = O, A − 6 = U, N + 3 = Q, D − 6 = X. So letters in odd places move 3 forward and letters in even places move 6 back. PERIODIC gives SYUCRXLW by the same rule. Now MAGAZINE: M + 3 = P, A − 6 = U, G + 3 = J, A − 6 = U, Z + 3 = C, I − 6 = C, N + 3 = Q, E − 6 = Y. The result is PUJUCCQY, which is option 4. The other options do not even begin with P, so they are wrong.
+
+Q 19 | rea | Analogy & Classification
+Three of the following four triads are alike in a certain way as they are formed by performing same mathematical operations among themselves and thus form a group. Which triad does NOT belong to that group?
+(1) 36 : 13 : 7
+(2) 16 : 9 : 5
+(3) 72 : 16 : 8
+(4) 1 : 3 : 2
+= 3
+~ In three triads the first number is the square of the difference between the second and third numbers. Option 1: 13 − 7 = 6 and 6^2 = 36. Option 2: 9 − 5 = 4 and 4^2 = 16. Option 4: 3 − 2 = 1 and 1^2 = 1. In option 3, 16 − 8 = 8 and 8^2 = 64, but the first number is 72, so the rule fails. Another way to see it: 36, 16 and 1 are perfect squares, but 72 is not. So 72 : 16 : 8 does not belong to the group and option 3 is the answer.
+
+Q 20 | rea | Mathematical Operations
+Which two signs should be interchanged to make the given equation correct?
+294 + 14 × 4 ÷ 16 - 67 = 33
+(1) + and ÷
+(2) × and ÷
+(3) + and -
+(4) - and ÷
+= 1
+~ Interchange the signs of each option and solve by the BODMAS rule. Option 1 (+ and ÷): 294 ÷ 14 × 4 + 16 − 67 = 21 × 4 + 16 − 67 = 84 + 16 − 67 = 33, which is the right side. Option 2 (× and ÷): 294 + 14 ÷ 4 × 16 − 67 = 294 + 56 − 67 = 283. Option 3 (+ and −): 294 − 14 × 4 ÷ 16 + 67 = 294 − 3.5 + 67 = 357.5. Option 4 (− and ÷): 294 + 14 × 4 − 16 ÷ 67 is a little less than 350. Only option 1 gives 33, so + and ÷ should be interchanged.
+
+Q 21 | rea | Analogy & Classification
+Three of the following four letter-clusters are alike in a certain way and one is different. Pick the odd one out.
+(1) KPH
+(2) GTD
+(3) DWA
+(4) EVC
+= 4
+~ Use the place values of the letters. In every cluster the first two letters are opposite letters of the alphabet, because their places add up to 27: K (11) + P (16), G (7) + T (20), D (4) + W (23), E (5) + V (22). So the difference must be in the third letter. In KPH, K − 3 = H. In GTD, G − 3 = D. In DWA, D − 3 = A. In EVC, C is only E − 2; by the rule the third letter should be B. So EVC is different from the other three and option 4 is the odd one out.
+
+Q 22 | rea | Analogy & Classification
+Select the set in which the numbers are related in the same way as are the numbers of the given sets.
+(NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding /Subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is NOT allowed)
+(14, 378, 9)
+(18, 432, 8)
+(1) (5, 125, 8)
+(2) (15, 405, 9)
+(3) (15, 305, 7)
+(4) (11, 265, 8)
+= 2
+~ In each given set the middle number is 3 times the product of the first and third numbers. Check: 14 × 9 = 126 and 126 × 3 = 378; 18 × 8 = 144 and 144 × 3 = 432. Now test the options. Option 1: 5 × 8 × 3 = 120, not 125. Option 2: 15 × 9 × 3 = 135 × 3 = 405, which matches. Option 3: 15 × 7 × 3 = 315, not 305. Option 4: 11 × 8 × 3 = 264, not 265. Only (15, 405, 9) follows the same rule, so option 2 is correct.
+
+Q 23 | rea | Non-verbal Reasoning
+Select the figure from the options that can replace the question mark (?) and complete the given pattern.
+(1) Figure 1
+(2) Figure 2
+(3) Figure 3
+(4) Figure 4
+= 2
+! img/c23s2-q23.png
+~ Two kinds of movement come one after the other. The change from the 1st to the 2nd figure is repeated from the 3rd to the 4th, so the change from the 2nd to the 3rd is repeated from the 4th to the 5th. In that change the centre symbol stays in its place and the four corner symbols move one corner clockwise: top-left to top-right, top-right to bottom-right, bottom-right to bottom-left and bottom-left to top-left. In the 4th figure D is top-left, the star is top-right, S is bottom-right, V is bottom-left and U is in the centre. After the movement D is top-right, the star is bottom-right, S is bottom-left, V is top-left and U stays in the centre. Only Figure 2 shows this.
+
+Q 24 | rea | Syllogism & Statements
+Three statements are given followed by three conclusions numbered I, II and III. Assuming the statements to be true, even if they seem to be at variance with commonly known facts, decide which of the conclusions logically follow(s) from the statements.
+Statements:
+All rice are grains.
+All pulses are grains.
+All grains are edibles.
+Conclusions:
+I. All rice are edibles.
+II. All pulses are edible.
+III. Some edibles are grains.
+(1) All conclusions follow
+(2) Only conclusions II and III follow
+(3) Only conclusions I and II follow
+(4) Only conclusions I and III follow
+= 1
+~ Think of circles one inside another. The circle of rice and the circle of pulses are both inside the circle of grains, and the circle of grains is inside the circle of edibles. Since rice is inside grains and grains are inside edibles, all rice are edibles, so I follows. In the same way all pulses are edibles, so II follows. Since all grains are edibles, turning the statement round gives "some edibles are grains", so III also follows. All three conclusions follow, so option 1 is correct. The other options each leave out one conclusion that is true.
+
+Q 25 | rea | Miscellaneous Reasoning
+Select the option that represents the correct order of the given words as they would appear in an English dictionary.
+1. Strident
+2. Student
+3. Shirking
+4. Stuffy
+5. Spider
+6. Spawn
+(1) 3, 6, 5, 1, 2, 4
+(2) 3, 5, 6, 1, 2, 4
+(3) 3, 6, 5, 1, 4, 2
+(4) 3, 5, 6, 1, 4, 2
+= 1
+~ All the words begin with S, so compare the second letters: h comes first (Shirking), then p (Spider, Spawn), then t (Strident, Student, Stuffy). Between Spawn and Spider, the third letter a comes before i, so Spawn is first. Among the t words, the third letter r comes before u, so Strident is first. Student and Stuffy both have u, so look at the fourth letter: d comes before f, so Student is before Stuffy. The order is Shirking, Spawn, Spider, Strident, Student, Stuffy, that is, 3, 6, 5, 1, 2, 4. Options 2 and 4 put Spider before Spawn, and options 3 and 4 put Stuffy before Student.
+
+Q 26 | ih | Art & Culture
+Which of the following musical instruments were played by the musicians such as Shakoor Khan and Pandit Ram Narayan?
+(1) Sarangi
+(2) Shehnai
+(3) Guitar
+(4) Veena
+= 1
+~ Ustad Shakoor Khan and Pandit Ram Narayan were both sarangi players. The sarangi is a short-necked string instrument of Hindustani music that is played with a bow, and its sound is said to be very close to the human voice. For a long time it was used mainly to accompany singers; Pandit Ram Narayan made it famous as a solo concert instrument in India and abroad. The shehnai is a wind instrument linked with Ustad Bismillah Khan. The guitar and the veena are plucked string instruments, and neither of these two musicians is known for them.
+
+Q 27 | eco | Agriculture, Industry & Trade
+According to IBEF 2021, the Indian pharmaceutical industry ranks _______ in the world on the basis of volume.
+(1) 9th
+(2) 5th
+(3) 11th
+(4) 3rd
+= 4
+~ IBEF stands for India Brand Equity Foundation, a trust set up by the Ministry of Commerce and Industry that publishes reports on Indian industries. According to IBEF, the Indian pharmaceutical industry is the third largest in the world by volume, that is, by the quantity of medicines produced. By value its rank is much lower, around 13th or 14th, because India mostly makes low-priced generic medicines. India is a leading supplier of generic drugs and vaccines and is often called the 'pharmacy of the world'. So 5th, 9th and 11th are not the ranks given for volume.
+
+Q 28 | sci | Chemistry
+When did Linus Carl Pauling receive the Nobel Prize in Chemistry for 'his research into the nature of the chemical bond and its applications to the elucidation of the structure of complex substances'?
+(1) 1954
+(2) 1950
+(3) 1956
+(4) 1958
+= 1
+~ Linus Pauling, an American chemist, received the Nobel Prize in Chemistry in 1954 for his work on the nature of the chemical bond and its use in finding the structure of complex substances. He developed the ideas of hybridisation and resonance, gave the well-known Pauling scale of electronegativity, and wrote the famous book 'The Nature of the Chemical Bond'. He later received the Nobel Peace Prize for 1962 for his campaign against nuclear weapon tests. He is the only person to have won two unshared Nobel Prizes. The years 1950, 1956 and 1958 are therefore wrong.
+
+Q 29 | ih | Art & Culture
+Daskathia of _______ is the tribal dance performed by two males depicting the historic and Puranic events.
+(1) Uttar Pradesh
+(2) Gujarat
+(3) Goa
+(4) Odisha
+= 4
+~ Daskathia (also written Dasakathia) is a folk performance of Odisha, popular especially in the Ganjam region. It is presented by two men: one is the main singer and the other is his assistant, who supports him in the singing and the dialogue. They tell stories from the epics, the Puranas and history through song, dance and acting. The name comes from the 'dasakathi', a pair of small wooden clappers played to keep the rhythm. The other options have different folk forms: Uttar Pradesh is known for Nautanki, Gujarat for Garba and Goa for Fugdi.
+
+Q 30 | pol | Constitution & Rights
+KA Najeeb Vs Union of India case deals with violation of rights under _______.
+(1) Article 16
+(2) Article 21
+(3) Article 14
+(4) Article 19
+= 2
+~ In Union of India v. K.A. Najeeb (2021) the Supreme Court considered bail for an accused who had been in jail for years under the Unlawful Activities (Prevention) Act (UAPA) while his trial was not finished. The Court held that the strict bail conditions of this Act do not stop constitutional courts from granting bail when a long delay in trial violates the fundamental right to life and personal liberty. This right is in Article 21, and the right to a speedy trial is part of it. Article 14 gives equality before law, Article 16 equal opportunity in public employment, and Article 19 freedoms such as speech and movement.
+
+Q 31 | sci | Biology
+Which of the following is the red algae?
+(1) Rhodophyceae
+(2) Chlorophyceae
+(3) Liverwort
+(4) Phaeophyceae
+= 1
+~ Rhodophyceae is the class of red algae; 'rhodo' means red in Greek. Their colour comes from the red pigment r-phycoerythrin, which hides the green of chlorophyll. Most of them live in the sea, and examples are Polysiphonia, Porphyra and Gracilaria; agar is obtained from Gelidium and Gracilaria. Chlorophyceae are the green algae, such as Chlamydomonas and Spirogyra. Phaeophyceae are the brown algae, such as Laminaria and Fucus, coloured by the pigment fucoxanthin. A liverwort is not an alga at all: it is a bryophyte, and Marchantia is a common example.
+
+Q 32 | sci | Chemistry
+What will be the atomic number of an element X which is placed in period 2 and group 17?
+(1) 8
+(2) 7
+(3) 10
+(4) 9
+= 4
+~ The period number tells the number of electron shells, so an element of period 2 has two shells, K and L. For groups 13 to 18, the number of valence electrons is the group number minus 10, so an element of group 17 has 17 − 10 = 7 valence electrons. The K shell is full with 2 electrons and the L shell has 7, so the total is 2 + 7 = 9. The atomic number of X is 9, and X is fluorine, the first halogen. Atomic number 7 is nitrogen (group 15), 8 is oxygen (group 16) and 10 is neon (group 18), all in period 2.
+
+Q 33 | cur | National
+In which two consecutive years was there no chief guest at the Republic Day celebrations of India?
+(1) 2021 and 2022
+(2) 2019 and 2020
+(3) 2020 and 2021
+(4) 2018 and 2019
+= 1
+~ India held its Republic Day parades of 2021 and 2022 without a foreign chief guest because of the COVID-19 pandemic. For 2021 the British Prime Minister Boris Johnson had been invited, but he cancelled his visit as cases rose in the United Kingdom. In 2022 also no foreign leader attended because of the pandemic. The other pairs are wrong because there were guests in those years: leaders of the ten ASEAN countries in 2018, South African President Cyril Ramaphosa in 2019 and Brazilian President Jair Bolsonaro in 2020. In 2023 the chief guest was Egyptian President Abdel Fattah el-Sisi.
+
+Q 34 | eco | Money, Banking & Finance
+Fisher's quantity theory is explained by his famous equation given as _______.
+(1) MP = VT
+(2) MV = PT
+(3) MT = PV
+(4) PV = MV
+= 2
+~ The American economist Irving Fisher explained the quantity theory of money through the equation of exchange, MV = PT. Here M is the quantity of money in circulation, V is its velocity (how many times a unit of money is spent in a period), P is the general price level and T is the volume of transactions. MV is the total money spent and PT is the total value of goods and services bought, so the two sides must be equal. If V and T stay constant, the price level rises in the same proportion as the money supply. The other options put the letters in the wrong places.
+
+Q 35 | eco | Agriculture, Industry & Trade
+Before the rise of the modern industrial system, Indian exports consisted chiefly of manufactures like _______.
+(1) electricals
+(2) chemicals
+(3) light machinery
+(4) cotton and silk fabrics
+= 4
+~ Before modern factories came up, India was famous all over the world for its handicrafts, above all for handwoven textiles. Cotton and silk fabrics such as the fine muslin of Dhaka, calicoes and Banaras silk were its chief manufactured exports. After the Industrial Revolution, cheap machine-made cloth from Britain and unfair British tariff policies ruined these crafts, and India became mainly an exporter of raw materials like raw cotton, indigo and jute and an importer of finished goods. Electricals, chemicals and light machinery are products of the modern industrial age, so they could not have been India's main exports before it.
+
+Q 36 | geo | Indian Geography
+The Kanchenjunga peak is located in which sub-division of Himalaya from the following?
+(1) Kashmir Himalayas
+(2) Darjeeling and Sikkim Himalayas
+(3) Himachal and Uttaranchal Himalayas
+(4) Arunachal Himalayas
+= 2
+~ Kanchenjunga lies on the border of Sikkim and Nepal, so it belongs to the Darjeeling and Sikkim Himalayas. This small section lies between the Nepal Himalayas in the west and the Bhutan Himalayas in the east, and the Tista is its main river. Kanchenjunga is about 8,586 metres high and is the third highest peak in the world, after Mount Everest and K2. The Kashmir Himalayas contain ranges such as the Zaskar and Pir Panjal. The Himachal and Uttaranchal Himalayas contain peaks such as Nanda Devi. The Arunachal Himalayas lie east of Bhutan, with peaks such as Kangto.
+
+Q 37 | ih | Art & Culture
+Guru Bipin Singh, a Nrityacharya awardee, Sangeet Natak Akademi awardee and Kalidas Samman awardee, was renowned for promoting which classical dance form?
+(1) Manipuri
+(2) Kuchipudi
+(3) Odissi
+(4) Kathak
+= 1
+~ Guru Bipin Singh (1918-2000) was a dancer, choreographer and teacher of Manipuri, the classical dance of Manipur. He studied its old traditions, brought it to the modern stage and trained many dancers, the best known being the Jhaveri Sisters of Mumbai. Manipuri is a soft and graceful dance linked with Vaishnava devotion, and its best-known theme is the Ras Leela of Radha and Krishna. The other forms have different masters: Kuchipudi, from Andhra Pradesh, is linked with Vempati Chinna Satyam, Odissi, from Odisha, with Kelucharan Mohapatra, and Kathak, from North India, with Birju Maharaj.
+
+Q 38 | pol | Judiciary & Constitutional Bodies
+Who holds the authority of transferring judges from one High court to another High Court?
+(1) The senior most judge of Supreme Court
+(2) The chief justice of India
+(3) The President of India
+(4) The law minister of India
+= 3
+~ Article 222 of the Constitution gives the power to transfer a judge from one High Court to another to the President of India, who acts after consulting the Chief Justice of India. In practice the proposal comes from the Supreme Court collegium, which is headed by the Chief Justice, and the order is then issued in the name of the President. So the Chief Justice is consulted and recommends, but does not hold the formal authority. The Constitution gives no such power to the senior most judge of the Supreme Court or to the law minister, although the law ministry processes the papers.
+
+Q 39 | sci | Chemistry
+_______ is the process of complete or incomplete oxidation or hydrolysis of fats and oils when exposed to air, light, moisture, or bacterial action that spoils food.
+(1) Rancidification
+(2) Hydrogenation
+(3) Auto-oxidation
+(4) Auto reduction
+= 1
+~ Rancidification, or rancidity, is the spoiling of fats and oils by oxidation or hydrolysis when they are exposed to air, light, moisture or bacteria. The food gets a bad smell and taste, as in old chips or butter. It can be slowed by adding antioxidants, by using airtight containers, by refrigeration, or by filling packets with nitrogen gas. Hydrogenation is the addition of hydrogen, which turns vegetable oils into solid fats such as vanaspati ghee. Auto-oxidation is only the slow reaction of a substance with oxygen of the air; it is one cause of rancidity but does not cover hydrolysis. Auto reduction is not a process of food spoilage.
+
+Q 40 | cur | Static GK & Culture
+Which of the following is a Tibeto-Burmese language?
+(1) Odia
+(2) Tripuri
+(3) Assamese
+(4) Tulu
+= 2
+~ Tripuri, also called Kokborok, is the language of the Tripuri people of Tripura. It belongs to the Tibeto-Burman branch of the Sino-Tibetan family, like Bodo, Garo and Manipuri (Meitei), which are also spoken in the North-East. Odia and Assamese are Indo-Aryan languages, a branch of the Indo-European family, and both are in the Eighth Schedule of the Constitution. Assamese can mislead because it is spoken in the North-East, but it is related to Bengali and not to Tripuri. Tulu is a Dravidian language spoken in coastal Karnataka and the Kasaragod area of Kerala.
+
+Q 41 | ih | Ancient India
+Who among the following was the author of the play 'Mrichchhakatika'?
+(1) Kalidasa
+(2) Amarasimha
+(3) Shudraka
+(4) Bhasa
+= 3
+~ 'Mrichchhakatika', which means 'The Little Clay Cart', is a Sanskrit play by Shudraka. It is set in Ujjayini (Ujjain) and tells the love story of Charudatta, a generous but poor Brahmin merchant, and Vasantasena, a rich courtesan. It is valued because it shows the life of ordinary people and not only of kings and gods. Kalidasa wrote plays such as Abhijnanashakuntalam and Malavikagnimitram. Amarasimha wrote the Amarakosha, a famous Sanskrit dictionary of synonyms. Bhasa wrote Svapnavasavadatta and also a play called Charudatta on the same story, which is why his name can confuse students.
+
+Q 42 | geo | World & Physical Geography
+Select the FALSE statement from the given options.
+(1) Baikal rocks are formed from the dissolved materials that precipitate from the solution.
+(2) The sedimentary rocks are formed by the deposition and subsequent cementation of that material within bodies of water and at the surface of the earth.
+(3) Metamorphic rocks may be formed simply by being deep beneath the Earth's surface, subjected to high temperatures and the great pressure of the rock layers above it.
+(4) Igneous rock is formed through the cooling and solidification of magma or lava.
+= 1
+~ Statement 1 is false. Rocks formed when dissolved materials precipitate from a solution are called chemical sedimentary rocks, for example rock salt and gypsum; 'Baikal rocks' is not the name of this group. Baikal is the name of a very deep lake in Siberia, Russia. The other three statements correctly describe the three main types of rock. Sedimentary rocks, such as sandstone, form when sediments are deposited and cemented. Metamorphic rocks, such as marble and slate, form when older rocks are changed by great heat and pressure. Igneous rocks, such as granite and basalt, form when magma or lava cools and becomes solid.
+
+Q 43 | ih | Modern India
+Pathans in North-West India organised the society of Khudai Khidmatgars, popularly known as Red Shirt, under whose leadership?
+(1) Muhammad Ali
+(2) MA Ansari
+(3) Khan Abdul Ghaffar Khan
+(4) Hasrat Mohani
+= 3
+~ Khan Abdul Ghaffar Khan, known as Frontier Gandhi and Badshah Khan, founded the Khudai Khidmatgar ('Servants of God') movement among the Pathans of the North-West Frontier Province around 1929. Its members wore red-coloured shirts, so they were called Red Shirts. They followed non-violence and took a leading part in the Civil Disobedience Movement of 1930 in and around Peshawar. Muhammad Ali was a leader of the Khilafat Movement with his brother Shaukat Ali. Dr MA Ansari was a Congress leader linked with Jamia Millia Islamia. Hasrat Mohani was a poet who is credited with the slogan 'Inquilab Zindabad'.
+
+Q 44 | cur | Sports
+In which of the following States/Union Territories were the 36th National Games held?
+(1) Rajasthan
+(2) New Delhi
+(3) Gujarat
+(4) Kerala
+= 3
+~ The 36th National Games were held in Gujarat in September and October 2022. Prime Minister Narendra Modi opened them at the Narendra Modi Stadium in Ahmedabad on 29 September 2022, and events took place in Ahmedabad, Gandhinagar, Surat, Vadodara, Rajkot and Bhavnagar. The Games returned after a gap of seven years, because the 35th National Games had been held in Kerala in 2015; that is why Kerala is given as an option. Rajasthan and New Delhi were not the hosts of this edition. The 37th National Games were held in Goa in 2023.
+
+Q 45 | ih | Modern India
+Which of the following was established in Bombay in 1875?
+(1) Satyashodhak Samaj
+(2) Aligarh movement
+(3) Brahma Samaj
+(4) Arya Samaj
+= 4
+~ Swami Dayanand Saraswati founded the Arya Samaj in Bombay in April 1875. It opposed idol worship, child marriage and caste based on birth, and it accepted the Vedas as the highest authority; his call was 'Go back to the Vedas'. The Satyashodhak Samaj was founded by Jyotirao Phule in Pune in 1873. The Brahmo Samaj grew out of the Brahmo Sabha started by Raja Ram Mohan Roy in Calcutta in 1828. The Aligarh movement was led by Sir Syed Ahmad Khan; his school at Aligarh also began in 1875, but it was in Aligarh and not in Bombay.
+
+Q 46 | pol | Constitution & Rights
+Which of the following options conveys the meaning of the word 'Republic' in the Indian Constitution?
+(1) Elected head
+(2) Nominated head
+(3) Subordinate head
+(4) Hereditary head
+= 1
+~ The word 'Republic' in the Preamble means that the head of the state is elected and does not get the post by birth. In India the head of the state is the President, who is elected indirectly for a term of five years by an electoral college of elected members of Parliament and of the Legislative Assemblies. It also means that power rests with the people and that every citizen can aim for any public office. In a monarchy such as the United Kingdom the head is hereditary, a king or queen. A nominated or a subordinate head does not fit the idea of a republic.
+
+Q 47 | ih | Medieval India
+Who among the following was defeated in the battle of Chanderi in 1528?
+(1) Shershah Suri
+(2) Babur
+(3) Sikandar Lodi
+(4) Medini Rai
+= 4
+~ In the battle of Chanderi in January 1528, Babur defeated Medini Rai, the Rajput ruler of Chanderi in Malwa. Medini Rai was an ally of Rana Sanga of Mewar, whom Babur had beaten at Khanwa in 1527. Babur is therefore the winner of this battle and not the loser. Sikandar Lodi had died in 1517, before Babur's rule in India; it was his son Ibrahim Lodi who was defeated by Babur in the first battle of Panipat in 1526. Shershah Suri became powerful later and defeated Babur's son Humayun at Chausa in 1539 and at Kannauj in 1540.
+
+Q 48 | cur | Sports
+The venue of the 2020 Olympic Games was _______.
+(1) Sydney
+(2) Rio
+(3) Tokyo
+(4) Los Angeles
+= 3
+~ The 2020 Summer Olympic Games were given to Tokyo, the capital of Japan. Because of the COVID-19 pandemic they were postponed by one year and held from 23 July to 8 August 2021, but the name 'Tokyo 2020' was kept. India won 7 medals there, including the javelin gold of Neeraj Chopra, India's first Olympic gold in athletics. Sydney hosted the Games in 2000 and Rio de Janeiro in 2016. Los Angeles hosted them in 1932 and 1984 and has been chosen for 2028. The 2024 Games were held in Paris.
+
+Q 49 | cur | International
+When was the International Day of the Girl Child 2021 celebrated?
+(1) 14 October
+(2) 12 October
+(3) 13 October
+(4) 11 October
+= 4
+~ The International Day of the Girl Child is observed every year on 11 October, so in 2021 also it was on 11 October. The United Nations General Assembly declared the day in December 2011 and it was first observed in 2012. Its purpose is to draw attention to the rights of girls and to problems such as child marriage, lack of schooling and violence. The theme for 2021 was 'Digital generation. Our generation.' Do not mix it up with India's National Girl Child Day, which falls on 24 January. The other dates, 12, 13 and 14 October, are not the dates of this day.
+
+Q 50 | eco | Schemes & Welfare
+In January 2022, which State Government has extended its integrated initiative for the empowerment of persons with disabilities (PwDs) — the Bhima Bhoi Bhinnakhyama Samarthya Abhiyan (BBSA) – for the next five years?
+(1) Odisha
+(2) Manipur
+(3) Jharkhand
+(4) West Bengal
+= 1
+~ The Bhima Bhoi Bhinnakhyama Samarthya Abhiyan (BBSA) is a scheme of the Odisha government, which extended it in January 2022 for the next five years. Under it, camps are held where persons with disabilities can get services at one place, such as disability certificates, aids and appliances, and help in joining welfare schemes. The name itself is a clue: Bhima Bhoi was a 19th-century saint-poet of Odisha linked with Mahima Dharma, and he is traditionally believed to have been blind. Manipur, Jharkhand and West Bengal have their own programmes for persons with disabilities, but BBSA is not theirs.
+
+Q 51 | qa | Time, Work, Speed & Distance
+In a race around a circular cycling track of 75 km, two cyclists are riding at a speed of 30 km/h and 25 km/h. After what time (in hours) will they meet at the point from where they started their journey?
+(1) 16
+(2) 7
+(3) 14
+(4) 15
+= 4
+~ First find the time each cyclist needs for one full round of the 75 km track. The first cyclist takes 75 ÷ 30 = 5/2 hours and the second takes 75 ÷ 25 = 3 hours. Each one is at the starting point only after a whole number of his own rounds, so both are there together after a time that is a common multiple of 5/2 and 3. The LCM of 5/2 and 3/1 = LCM of 5 and 3 ÷ HCF of 2 and 1 = 15 ÷ 1 = 15 hours. Check: in 15 hours the first makes 6 rounds and the second makes 5 rounds. So the answer is 15.
+
+Q 52 | qa | Time, Work, Speed & Distance
+P is two times more efficient than Q. P is able to complete a piece of work in 40 days less than Q. Working together, the whole number of days taken by them to complete the work is:
+(Round off to the nearest integer)
+(1) 26
+(2) 25
+(3) 27
+(4) 28
+= 3
+~ Here "two times more efficient" means that P works twice as fast as Q, so P needs half the time that Q needs. Let P take x days; then Q takes 2x days. The difference is 2x − x = 40, so x = 40. P alone takes 40 days and Q alone takes 80 days. In one day together they do 1/40 + 1/80 = 3/80 of the work. The time taken together is 80 ÷ 3 = 26.67 days. Rounded off to the nearest integer, this is 27 days. Option 26 comes from cutting off the decimal part instead of rounding it.
+
+Q 53 | qa | Percentage, Profit & Interest
+In an election, 2% persons enrolled in the voter list did not participate and 500 votes were invalid. Two candidates A and B fought the election, and A defeated B by 200 votes. If 43% of the persons enrolled in the voter list casted their votes in favour of A, then what is the number of the total casted votes?
+(1) 2450
+(2) 2800
+(3) 3000
+(4) 3250
+= 1
+~ Let the number of persons in the voter list be x. As 2% did not vote, the votes cast are 98% of x = 0.98x. Out of these 500 were invalid, so the valid votes are 0.98x − 500. A got 0.43x votes and B got 200 votes less, that is 0.43x − 200. The valid votes are the votes of A and B together: 0.43x + 0.43x − 200 = 0.98x − 500. This gives 0.12x = 300, so x = 2500. The question asks for the votes cast, not for the voter list, so the answer is 98% of 2500 = 2450. Check: A = 1075, B = 875, valid = 1950, and 1950 + 500 = 2450.
+
+Q 54 | qa | Trigonometry & Heights
+Evaluate the following.
+sin 25° sin 65° – cos 25° cos 65°.
+(1) 40
+(2) 4
+(3) 0
+(4) 1
+= 3
+~ The angles 25° and 65° add up to 90°, so they are complementary and sin (90° − θ) = cos θ can be used. sin 65° = sin (90° − 25°) = cos 25°, and cos 65° = cos (90° − 25°) = sin 25°. Put these in the expression: sin 25° × cos 25° − cos 25° × sin 25° = 0. The same result comes from the formula cos (A + B) = cos A cos B − sin A sin B: the given expression is −cos (25° + 65°) = −cos 90° = 0. So the value is 0.
+
+Q 55 | qa | Data Interpretation & Statistics
+Study the given pie chart and answer the question that follows.
+The population of village D in 2020 was 10,500. What was the population of village A in 2020? Total population of these six villages is 100%.
+(1) 15,570
+(2) 15,750
+(3) 17,550
+(4) 7,875
+= 2
+! img/c23s2-q55.png
+~ The pie chart gives the share of each village in the total population: A 12%, B 13%, C 32%, D 8%, E 17% and F 18%, which add up to 100%. Village D has 8% of the total, and this equals 10,500 persons. So 1% of the total = 10,500 ÷ 8 = 1312.5. Village A has 12% of the total, so its population = 12 × 1312.5 = 15,750. A shorter way is to use the ratio of the shares: A : D = 12 : 8 = 3 : 2, so A = 10,500 × 3/2 = 15,750.
+
+Q 56 | qa | Algebra
+What is the value of 64x^3 + 38x^2y + 20xy^2 + y^3, when x = 3 and y = −4?
+(1) 1236
+(2) 488
+(3) 536
+(4) 1256
+= 4
+~ This expression is not a perfect cube, so put the values directly and take care of the signs. With x = 3 and y = −4: x^3 = 27, x^2 = 9, y^2 = 16 and y^3 = −64. First term: 64 × 27 = 1728. Second term: 38 × 9 × (−4) = −1368. Third term: 20 × 3 × 16 = 960. Fourth term: −64. Add them: 1728 − 1368 + 960 − 64 = 360 + 896 = 1256. The square of a negative number is positive but its cube is negative, and most mistakes in this question come from there. So the value is 1256.
+
+Q 57 | qa | Time, Work, Speed & Distance
+X and Y can complete a work in 9 days and 36 days, respectively. X begins to do the work and they work alternately one at a time for one day each. The whole work will be complete in:
+(1) 12 1/2 days
+(2) 14 1/4 days
+(3) 13 1/3 days
+(4) 15 1/5 days
+= 2
+~ Take the total work as 36 units, the LCM of 9 and 36. X does 36 ÷ 9 = 4 units a day and Y does 36 ÷ 36 = 1 unit a day. They work on alternate days, so in every 2 days they finish 4 + 1 = 5 units. In 7 such pairs, that is 14 days, they finish 7 × 5 = 35 units. One unit is left. On the 15th day it is the turn of X, who does 4 units a day, so he needs 1/4 day for it. Total time = 14 + 1/4 = 14 1/4 days.
+
+Q 58 | qa | Percentage, Profit & Interest
+A shopkeeper uses 940 gm weight in place of one kg weight. He sells it at 4% profit. What will be the actual profit percentage? (rounded off to two decimal places)
+(1) 9.25%
+(2) 10.32%
+(3) 10.64%
+(4) 10.96%
+= 3
+~ Suppose the cost price is ₹1 per gram, so 1 kg costs ₹1000. With 4% profit the shopkeeper charges ₹1040 for "1 kg". But he really gives only 940 grams, and these cost him ₹940. So his real profit is 1040 − 940 = ₹100 on a cost of ₹940. Actual profit percentage = 100/940 × 100 = 10.638..., which is 10.64% after rounding off to two decimal places. The profit must be worked out on the real cost of ₹940 and not on ₹1000, otherwise the answer comes out wrong.
+
+Q 59 | qa | Geometry
+If D is the midpoint of BC in △ABC and ∠A = 90°, then AD = _______.
+(1) BC/4
+(2) 2BC
+(3) BC/2
+(4) BC
+= 3
+~ The angle A is 90°, so BC is the hypotenuse of the right triangle ABC. D is the midpoint of BC, so AD is the median drawn to the hypotenuse. In a right triangle the midpoint of the hypotenuse is at the same distance from all three vertices. The reason is that the angle in a semicircle is 90°, so the circle drawn on BC as diameter passes through A, and D is its centre. Then AD, BD and CD are all radii of this circle, and AD = BD = CD = BC/2. For example, in a 6, 8, 10 triangle the median to the side 10 is 5.
+
+Q 60 | qa | Ratio, Average & Mixtures
+In what ratio must water be mixed with milk, costing ₹32 per litre, in order to get a mixture costing ₹28 per litre?
+(1) 8 : 1
+(2) 1 : 7
+(3) 1 : 8
+(4) 7 : 1
+= 2
+~ Water costs nothing, so its price is ₹0 per litre. Milk costs ₹32 per litre and the mixture costs ₹28 per litre. By the rule of alligation, water : milk = (price of milk − price of mixture) : (price of mixture − price of water) = (32 − 28) : (28 − 0) = 4 : 28 = 1 : 7. Check: 7 litres of milk cost 7 × 32 = ₹224; with 1 litre of water there are 8 litres, and 224 ÷ 8 = ₹28 per litre. The question asks for water to milk, so the ratio is 1 : 7 and not 7 : 1.
+
+Q 61 | qa | Time, Work, Speed & Distance
+5 women and 9 girls earn a total of ₹18,720 in 9 days, while 9 women and 16 girls earn a total of ₹52,080 in 14 days. How much will 12 women and 7 girls together earn (in ₹) in 13 days?
+(1) 42510
+(2) 41990
+(3) 42380
+(4) 42120
+= 4
+~ Let a woman earn ₹w and a girl earn ₹g in one day. In one day 5 women and 9 girls earn 18,720 ÷ 9 = ₹2080, so 5w + 9g = 2080. In one day 9 women and 16 girls earn 52,080 ÷ 14 = ₹3720, so 9w + 16g = 3720. Multiply the first equation by 9 and the second by 5: 45w + 81g = 18,720 and 45w + 80g = 18,600. Subtract to get g = 120. Then 5w = 2080 − 1080 = 1000, so w = 200. In one day 12 women and 7 girls earn 2400 + 840 = ₹3240, and in 13 days they earn 3240 × 13 = ₹42,120.
+
+Q 62 | qa | Percentage, Profit & Interest
+An electronic store owner allows two successive discounts of 20% and 25% on each item. The store has a reward points scheme which enables a customer to get free shopping worth ₹0.10 on every 1 reward point credited to the customer’s account on previous purchases from the store. A customer decides to buy a laptop that is marked at ₹72,000. What will be its net selling price if he has 2850 reward points to his credit?
+(1) ₹43,200
+(2) ₹42,915
+(3) ₹42,215
+(4) ₹42,942
+= 2
+~ First take off the two discounts one after the other. After 20% discount the price is 80% of 72,000 = ₹57,600. The second discount of 25% is given on this reduced price, so the price becomes 75% of 57,600 = ₹43,200. Now use the reward points: each point is worth ₹0.10, so 2850 points are worth 2850 × 0.10 = ₹285. The customer gets this much free shopping, so the net selling price is 43,200 − 285 = ₹42,915. The option ₹43,200 is the price before the reward points are used.
+
+Q 63 | qa | Algebra
+What is the value of a^3 + b^3 + c^3 if (a + b + c) = 0?
+(1) a^2 + b^2 + c^2 − 3abc
+(2) 0
+(3) 3abc
+(4) a^2 + b^2 + c^2 − ab − bc − ca
+= 3
+~ Use the identity a^3 + b^3 + c^3 − 3abc = (a + b + c)(a^2 + b^2 + c^2 − ab − bc − ca). Here a + b + c = 0, so the whole right side becomes 0. This leaves a^3 + b^3 + c^3 − 3abc = 0, that is a^3 + b^3 + c^3 = 3abc. Check with numbers: take a = 1, b = 2 and c = −3, whose sum is 0. The cubes add up to 1 + 8 − 27 = −18, and 3abc = 3 × 1 × 2 × (−3) = −18. Both are equal, so the value is 3abc. The value is 0 only when one of the numbers is also 0.
+
+Q 64 | qa | Trigonometry & Heights
+Evaluate the following:
+cos(36° + A).cos(36° − A) + cos(54° + A).cos(54° − A)
+(1) sin 2A
+(2) cos A
+(3) sin A
+(4) cos 2A
+= 4
+~ Change the second product into sines with cos θ = sin (90° − θ). cos (54° + A) = sin (90° − 54° − A) = sin (36° − A), and cos (54° − A) = sin (90° − 54° + A) = sin (36° + A). The expression becomes cos (36° + A) cos (36° − A) + sin (36° + A) sin (36° − A). This has the form cos X cos Y + sin X sin Y = cos (X − Y), with X = 36° + A and Y = 36° − A. So its value is cos (36° + A − 36° + A) = cos 2A. Quick check: for A = 0 it is cos^2 36° + cos^2 54° = cos^2 36° + sin^2 36° = 1, and cos 0° = 1.
+
+Q 65 | qa | Data Interpretation & Statistics
+Study the given pie-chart and answer the question that follows.
+The pie-chart shows the expenditure incurred in the preparation of a book by a publisher, under various heads.
+What is the difference between the angle of pie-chart showing the expenditure incurred on binding and printing?
+(1) 15°
+(2) 20°
+(3) 18°
+(4) 22°
+= 3
+! img/c23s2-q65.png
+~ A full pie chart has an angle of 360° at the centre and it stands for 100% of the expenditure. So 1% of the expenditure is shown by 360° ÷ 100 = 3.6°. From the chart, binding is 30% and printing is 25%. The angle for binding is 30 × 3.6° = 108° and the angle for printing is 25 × 3.6° = 90°. The difference is 108° − 90° = 18°. It is quicker to take the difference of the percentages first: 30% − 25% = 5%, and 5 × 3.6° = 18°.
+
+Q 66 | qa | Mensuration
+If the total surface area of a cube is 24 sq.units, then what is the volume of the cube?
+(1) 8 cu.units
+(2) 16 cu.units
+(3) 10 cu.units
+(4) 4 cu.units
+= 1
+~ A cube has 6 equal square faces, so its total surface area is 6a^2, where a is the length of an edge. Here 6a^2 = 24, so a^2 = 24 ÷ 6 = 4 and a = 2 units. The volume of a cube is a^3 = 2 × 2 × 2 = 8 cubic units. The option 4 is only the area of one face (a^2), not the volume. So the volume of the cube is 8 cu.units.
+
+Q 67 | qa | Number System & Simplification
+Find the simplified value of the given expression.
+4 4/5 ÷ 3/5 of 5 + 4/5 × 3/10 − 1/5
+(1) 1 4/5
+(2) 5
+(3) 1 16/25
+(4) 6
+= 3
+~ Follow the BODMAS order: "of" first, then division and multiplication, then addition and subtraction. First, 3/5 of 5 = 3. Next, 4 4/5 ÷ 3 = 24/5 × 1/3 = 8/5. Then 4/5 × 3/10 = 12/50 = 6/25. The expression is now 8/5 + 6/25 − 1/5. With the common denominator 25 it is 40/25 + 6/25 − 5/25 = 41/25 = 1 16/25. The usual mistake is to divide by 3/5 first and then multiply by 5; "of" must be worked out before the division sign.
+
+Q 68 | qa | Geometry
+Let ABC, PQR be two congruent triangles such that angle A = angle P = 90°. If BC = 13cm, PR = 5cm, find AB.
+(1) 12 cm
+(2) 8 cm
+(3) 10 cm
+(4) 5 cm
+= 1
+~ Triangle ABC is congruent to triangle PQR, so the vertices match in order: A with P, B with Q and C with R. Matching sides are equal, so AC = PR = 5 cm. In triangle ABC the angle A is 90°, so BC = 13 cm is the hypotenuse. By the Pythagoras theorem, AB^2 = BC^2 − AC^2 = 13^2 − 5^2 = 169 − 25 = 144, so AB = 12 cm. The numbers 5, 12, 13 form a well-known Pythagorean triplet. The value 5 cm is the side AC and not AB.
+
+Q 69 | qa | Ratio, Average & Mixtures
+The mean proportion between 7 and 112 is:
+(1) 42
+(2) 28
+(3) 21
+(4) 14
+= 2
+~ If x is the mean proportion between two numbers a and b, then a : x = x : b, which gives x^2 = a × b and x = √(ab). Here x = √(7 × 112). As 112 = 7 × 16, the product is 7 × 7 × 16 = 784. So x = √784 = 7 × 4 = 28. Check: 7 : 28 = 1 : 4 and 28 : 112 = 1 : 4, so both ratios are equal. The mean proportion is therefore 28.
+
+Q 70 | qa | Time, Work, Speed & Distance
+4 women or 6 boys can finish a work in the same number of days. A man can finish it in 60 days. In how many days can 5 women finish the work, working together every day?
+(1) 4
+(2) 10
+(3) 8
+(4) 6
+= 3
+~ The question gives no link between a man and the women or boys, so as printed it cannot be solved. SSC's answer comes when "a man" is read as "a boy", which looks like a printing mistake. Then one boy takes 60 days, so 6 boys take 60 ÷ 6 = 10 days. 4 women take the same time as 6 boys, so 4 women also take 10 days. The whole work is 4 × 10 = 40 woman-days. So 5 women will finish it in 40 ÷ 5 = 8 days, which is SSC's option. Remember that more workers need fewer days, so the answer must be less than 10.
+
+Q 71 | qa | Geometry
+A 15 cm long perpendicular is drawn from the centre of a circle to its 40 cm long chord. Find the radius of the circle.
+(1) 25 cm
+(2) 27 cm
+(3) 22 cm
+(4) 20 cm
+= 1
+~ The perpendicular drawn from the centre of a circle to a chord cuts the chord into two equal parts. So half of the chord is 40 ÷ 2 = 20 cm. The perpendicular (15 cm), the half chord (20 cm) and the radius make a right triangle in which the radius is the hypotenuse. By the Pythagoras theorem, r^2 = 15^2 + 20^2 = 225 + 400 = 625, so r = √625 = 25 cm. These sides are 5 times the triplet 3, 4, 5. The value 20 cm is only half of the chord, and the radius must be longer than that.
+
+Q 72 | qa | Trigonometry & Heights
+What is the value of sec^2 54° − cot^2 36° + 3/2 sin^2 37° × sec^2 53° + 2/√3 tan 60°?
+(1) 5/2
+(2) 9/2
+(3) 3/2
+(4) 7/2
+= 2
+~ Use complementary angles. sec 54° = cosec 36°, so sec^2 54° − cot^2 36° = cosec^2 36° − cot^2 36° = 1. Next, sec 53° = cosec 37°, so sin^2 37° × sec^2 53° = sin^2 37° × cosec^2 37° = 1, and this part is 3/2 × 1 = 3/2. Last, tan 60° = √3, so 2/√3 × √3 = 2. Now add the three parts: 1 + 3/2 + 2 = 9/2. The identities used are cosec^2 θ − cot^2 θ = 1 and sin θ × cosec θ = 1. So the value is 9/2.
+
+Q 73 | qa | Percentage, Profit & Interest
+If the simple interest at the same interest rate on ₹500 for 4 years and ₹700 for 2 years, combined together, is ₹280, then what is the rate of interest?
+(1) 9 3/17 %
+(2) 6 5/17 %
+(3) 8 4/17 %
+(4) 7 3/17 %
+= 3
+~ Simple interest = P × R × T ÷ 100. Let the rate be R% a year. The interest on ₹500 for 4 years is 500 × 4 × R ÷ 100 = 20R. The interest on ₹700 for 2 years is 700 × 2 × R ÷ 100 = 14R. Together they are 20R + 14R = 34R, and this is given as ₹280. So R = 280 ÷ 34 = 140/17 = 8 4/17. The rate of interest is 8 4/17 % a year, which is about 8.24%. Check: 34 × 140/17 = 2 × 140 = 280, as given.
+
+Q 74 | qa | Time, Work, Speed & Distance
+A thief steals a van at 3:00 a.m. and drives it at a speed of 57 km/h. The thief is discovered at 4:00 a.m. and the owner starts the chase with another van at a speed of 76 km/h. At what time will he catch the thief?
+(1) 7:30 a.m.
+(2) 7:00 p.m.
+(3) 7:00 a.m.
+(4) 6:00 a.m.
+= 3
+~ The thief drives for 1 hour, from 3:00 a.m. to 4:00 a.m., before the owner starts, so he is 57 km ahead. Both move in the same direction, so the owner comes closer at 76 − 57 = 19 km in every hour. The time needed to cover the gap is 57 ÷ 19 = 3 hours. The owner started at 4:00 a.m., so he catches the thief at 4:00 + 3 hours = 7:00 a.m. Check: by 7:00 a.m. the thief has driven 4 × 57 = 228 km and the owner 3 × 76 = 228 km. Note that 7:00 p.m. is a trap option.
+
+Q 75 | qa | Algebra
+The present age of Rahim is five times the present age of his daughter, Savita. Seven years from now, Rahim will be three times as old as Savita. What is the present age (in years) of Rahim?
+(1) 45
+(2) 35
+(3) 40
+(4) 30
+= 2
+~ Let the present age of Savita be x years. Then the present age of Rahim is 5x years. After seven years Savita will be x + 7 and Rahim will be 5x + 7 years old. At that time Rahim will be three times as old as Savita, so 5x + 7 = 3(x + 7) = 3x + 21. This gives 2x = 14, so x = 7. The present age of Rahim is 5 × 7 = 35 years. Check: after seven years they will be 42 and 14 years old, and 42 = 3 × 14.
+
+Q 76 | eng | Error Spotting & Sentence Improvement
+Select the most appropriate option to substitute the underlined segment in the given sentence.
+The boys and the teacher 'wants to win'.
+(1) wants to won
+(2) want to won
+(3) want win
+(4) want to win
+= 4
+~ Two subjects joined by "and" make a plural subject. "The boys and the teacher" means more than one person, so the verb must be plural: "want", not "wants". After "want" we use "to" with the first form of the verb, so "to win" is correct. The full sentence is "The boys and the teacher want to win." In "wants to won" and "want to won", the past form "won" is wrong after "to". In "want win" the word "to" is missing, so it is not correct English either.
+
+Q 77 | eng | Vocabulary
+Select the most appropriate ANTONYM of the underlined word.
+He was 'compelled' by everyone to join the group.
+(1) Demur
+(2) Obscured
+(3) Confessed
+(4) Induced
+= 4
+~ "Compelled" means forced to do something against one's wish. SSC's answer is "Induced", which means led or persuaded to do something; the only contrast here is force against gentle persuasion. "Obscured" means hidden or made unclear, and "Confessed" means admitted a fault, so these two have no link with the word. "Demur" means to object or show unwillingness; it is about resisting pressure, though it is not in the past form like the other words. The key is doubtful, because many thesauruses list "induce" close to "compel" as a word of similar meaning, not as its opposite, so by meaning "Demur" can be defended as the better contrast. (SSC key; some sources differ.)
+
+Q 78 | eng | Idioms & One-word Substitution
+Select the most appropriate meaning of the given idiom.
+To kick the bucket
+(1) To be ill
+(2) Be sad
+(3) Be happy
+(4) To die
+= 4
+~ "To kick the bucket" is an informal idiom that means to die. For example, "The old miser kicked the bucket and left all his money behind." It is used in a light or joking way, so it is not suitable when we speak to a family in mourning. The words "kick" and "bucket" do not carry their ordinary meaning here. "To be ill" would be expressed by an idiom such as "under the weather", "be sad" by "down in the dumps", and "be happy" by "on cloud nine", so those options do not fit.
+
+Q 79 | eng | Spelling
+Identify and correct the INCORRECTLY spelt word in the given sentence.
+The Collector paid floral tributes to the statue of Mahatma Gandhi after hosting the flag.
+(1) floaral
+(2) stateu
+(3) trebutes
+(4) hoisting
+= 4
+~ The wrong word in the sentence is "hosting". "To host" means to receive guests or to conduct an event, but a flag is raised, and the verb for raising a flag is "hoist". So "hosting the flag" must be "hoisting the flag". The other words, "floral", "statue" and "tributes", are already spelt correctly in the sentence. The first three options, "floaral", "stateu" and "trebutes", replace a correct spelling with a wrong one, so they cannot be the correction. Remember the pair: host a party, hoist a flag.
+
+Q 80 | eng | Vocabulary
+Select the most appropriate ANTONYM of the underlined word.
+Do you know the old 'adage' 'the show must go on'?
+(1) Misconstruction
+(2) Rebuke
+(3) Dare
+(4) Addiction
+= 1
+~ An "adage" is an old, well-known saying that states a general truth, such as "the show must go on". Its synonyms are proverb, maxim and saying. A word like this has no exact opposite, so we pick the option that stands farthest from the idea of an accepted truth. "Misconstruction" means a wrong understanding or false interpretation of something, and that is the contrast SSC wants. "Rebuke" means a sharp scolding, "Dare" means a challenge or having the courage to do something, and "Addiction" means a harmful habit that is hard to give up. None of these three has any connection with a true saying.
+
+Q 81 | eng | Fill in the Blanks & Cloze Test
+Select the most appropriate option to fill in the blank.
+She reminds me always that I _______ to be a little more careful.
+(1) had
+(2) have
+(3) must
+(4) has
+= 2
+~ The sentence needs a verb that shows duty and can be followed by "to be". "Have to" means must, and it goes with the subject "I" in the present tense: "I have to be a little more careful." The main verb "reminds" is in the present, so "had to", which is past, does not match. "Must" is followed by the plain verb without "to" ("I must be"), so "must to be" is wrong. "Has" goes with he, she, it or a singular noun, never with "I". So "have" is the only correct choice.
+
+Q 82 | eng | Vocabulary
+Select the most appropriate ANTONYM of the word given in brackets to fill in the blank.
+Mr. Khanna is quite _______ (callous) towards the victims of earthquake.
+(1) rationalistic
+(2) unsympathetic
+(3) sympathetic
+(4) nondiplomatic
+= 3
+~ "Callous" means hard-hearted, that is, not caring about the pain of others. Its opposite is "sympathetic", which means feeling and showing kindness for people in trouble. The sentence then reads, "Mr. Khanna is quite sympathetic towards the victims of earthquake." "Unsympathetic" means without pity, so it is a synonym of "callous", not an antonym; it is the trap in this question. "Rationalistic" means based on reason, and "nondiplomatic" means not connected with diplomacy or not tactful, so neither of them is an opposite of "callous".
+
+Q 83 | eng | Sentence Arrangement
+Sentences of a paragraph are given below. While the first and the last sentences (S1 and S6) are in the correct order, the sentences in between are jumbled up and named P, Q, R, S. Arrange the sentences in the correct order to form a meaningful and coherent paragraph.
+(S1) Newspapers, especially of the popular variety, aim to do two things: to inform and to entertain.
+(P) Entertainment may be principally found in the centre pages of the newspaper in some of the feature articles and in some local news stories.
+(Q) The principal aim of the short news report on the front pages is to inform.
+(R) Most newspapers are published daily, and the news reporters must make sure that they have up-to-the minute news.
+(S) In their news reports they will aim to create a sense of immediacy, to convey the impression that they have 'rushed' the news to the reader and 'that the information contained is the very latest.'
+(S6) Reporters also wish to create a sense of authenticity, that is, that their news is accurate and genuine.
+(1) Q, S, R, P
+(2) R, P, S, Q
+(3) S, R, P, Q
+(4) P, Q, R, S
+= 4
+~ S1 gives two aims of newspapers: to inform and to entertain. P picks up the last word and says where entertainment is found. Q then takes the other aim, to inform, and moves to the news reports. R says that reporters must have up-to-the minute news. S continues with "their news reports they", where "they" means the reporters named in R, and speaks of a sense of immediacy. S6 begins "Reporters also wish to create a sense of authenticity", and "also" follows naturally after the sense of immediacy in S. So the order must end with R, S. Only P, Q, R, S does this; the other three options end with P or Q.
+
+Q 84 | eng | Vocabulary
+Select the most appropriate synonym of the given word from the sentence.
+Ready
+She was preparing dinner in an organised manner using well-equipped tools while listening to the radio.
+(1) Preparing
+(2) Listening
+(3) Organised
+(4) Equipped
+= 1
+~ "Ready" means prepared for use or action, and as a verb "to ready" means to prepare something. In the sentence, "preparing dinner" means getting the dinner ready, so "preparing" is the word closest in meaning. "Listening" means paying attention to sound. "Organised" means arranged in a neat and planned way; a thing may be organised and still not be ready. "Equipped" means supplied with the needed tools or things; it comes a little near, but here it only describes the tools. The word that carries the idea of making something ready is "preparing".
+
+Q 85 | eng | Voice & Narration
+Identify how you will ask everyone if the children were not reading the books in passive voice.
+(1) Were the books being read by the children?
+(2) Were the books not being read by the children?
+(3) Were the book not being read by the children?
+(4) Were the children reading the books?
+= 2
+~ The active question is "Were the children not reading the books?" It is in the past continuous tense and is negative. The passive form of this tense is was/were + being + third form of the verb. The object "the books" becomes the subject, and as it is plural we use "were": "Were the books not being read by the children?" The first option leaves out "not", so the meaning changes. The third option uses the singular "book" with "were", which is wrong and also changes the noun. The fourth option is in the active voice and also has no "not".
+
+Q 86 | eng | Vocabulary
+Select the most appropriate synonym of the given word.
+Hostile
+(1) Pleasant
+(2) Hospitable
+(3) Empathetic
+(4) Unfriendly
+= 4
+~ "Hostile" means behaving like an enemy, that is, showing dislike or opposition. "Unfriendly" has the same sense, so it is the synonym. For example, "The visitors faced a hostile crowd" means the crowd was unfriendly and angry. "Pleasant" means nice or enjoyable. "Hospitable" means warm and generous to guests; it looks a little like "hostile", but its meaning is the opposite. "Empathetic" means able to understand and share the feelings of others. These three words are positive and friendly in tone, so they are nearer to antonyms of "hostile".
+
+Q 87 | eng | Error Spotting & Sentence Improvement
+Select the most appropriate option that can substitute the underlined segment in the given sentence.
+The fact that God created man in his 'personal view' by giving him an intellectual spirit elevates him above the beasts of the field.
+(1) own glory
+(2) own capacity
+(3) own image
+(4) own idea
+= 3
+~ The fixed expression is "to create someone in one's own image", which means to make someone similar to oneself. It comes from the Bible, where God is said to have created man in his own image. The sentence says that God gave man an intellectual spirit, that is, a quality like his own, so "own image" suits the meaning and the usage. "In his personal view" would mean "in his opinion", which makes no sense here. "Own glory", "own capacity" and "own idea" are not used with "created man in his", and they do not carry the idea of likeness.
+
+Q 88 | eng | Sentence Arrangement
+Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph.
+A. During the summer, I noticed that the leaves of the tree were beginning to wither.
+B. I am especially proud of it, not only because it has survived several winters, but because it occasionally produces luscious peaches.
+C. The tree had grown against a warm wall on a sheltered side of the house.
+D. Last summer, I spent many days in the garden watching thousands of ants crawling up the trunk of my prize peach tree.
+(1) DCBA
+(2) ABCD
+(3) CDBA
+(4) BDAC
+= 1
+~ D opens the paragraph because it introduces the time, the place and "my prize peach tree". C comes next: "The tree" with "the" points back to the peach tree of D and tells where it grew. B says "I am especially proud of it", where "it" is this same tree, and gives the reasons, its survival through winters and its peaches. A closes with the new problem: during the summer the leaves began to wither. This gives DCBA. The orders ABCD, CDBA and BDAC begin with "the tree" or "it" before the peach tree has been introduced, so they do not read well.
+
+Q 89 | eng | Voice & Narration
+Select the option that expresses the given sentence in active voice.
+Was the bag packed by Mary?
+(1) Was Mary pack the bag?
+(2) Is Mary packing the bag?
+(3) Do Mary pack the bag?
+(4) Did Mary pack the bag?
+= 4
+~ The given question has "was" + third form "packed", so it is a simple past passive question. In the active voice, a simple past question is made with "Did" + subject + first form of the verb + object. The doer "Mary" becomes the subject and "the bag" becomes the object: "Did Mary pack the bag?" "Was Mary pack the bag?" is wrong grammar, because "was" cannot be used with the plain verb "pack". "Is Mary packing the bag?" is in the present continuous tense. "Do Mary pack the bag?" is in the present tense, and "do" does not agree with the singular subject Mary.
+
+Q 90 | eng | Vocabulary
+Select the most appropriate ANTONYM of the word 'Optimistic' from the given sentence.
+After the incident, Radha prepared herself to stay positive even in gloomy days.
+(1) stay
+(2) incident
+(3) positive
+(4) gloomy
+= 4
+~ "Optimistic" means hopeful, that is, expecting good things to happen. The word of opposite meaning in the sentence is "gloomy", which means dark, sad and without hope. "Positive" means hopeful and confident, so it is a synonym of "optimistic" and the trap in this question. "Stay" is a verb that means to remain, and "incident" is a noun that means an event; neither of them can be the opposite of "optimistic". The sentence itself shows the contrast: Radha wants to stay positive even in gloomy days.
+
+Q 91 | eng | Error Spotting & Sentence Improvement
+The following sentence has been divided into parts. One of them may contain an error. Select the part that contains the error from the given options. If you don't find any error, mark 'No error' as your answer.
+After knowing truth, / the jury took the right decision / in the case.
+(1) The jury took the right decision
+(2) In the case
+(3) After knowing truth
+(4) No error
+= 3
+~ The error is in the first part. The jury came to know the particular truth about this case, so the noun "truth" needs the definite article: "After knowing the truth". We also say "tell the truth", "know the truth" and "learn the truth" with "the". The second part, "the jury took the right decision", is correct, because "the jury" is a known body and "took" is the proper past form with "decision". The third part, "in the case", is also correct. As there is an error, "No error" cannot be the answer. The correct sentence is "After knowing the truth, the jury took the right decision in the case."
+
+Q 92 | eng | Spelling
+In the following sentence, four words are underlined, out of which one word is incorrectly spelt. Identify the INCORRECTLY spelt word.
+A lot of 'spontanity' is required from the speaker in an 'extempore' speech. The speaker is expected to 'brainstorm' ideas and give speech 'instantaneously'.
+(1) instantaneously
+(2) extempore
+(3) brainstorm
+(4) spontanity
+= 4
+~ The wrong spelling is "spontanity"; the correct word is "spontaneity", with "e" before "ity". It comes from the adjective "spontaneous", which means done naturally without planning, so the letters "spontane" must stay in the noun. "Extempore" means spoken without preparation, "brainstorm" means to think of many ideas quickly, and "instantaneously" means at once; all three are spelt correctly. A useful way to remember it is: spontaneous gives spontaneity, just as simultaneous gives simultaneity.
+
+Q 93 | eng | Idioms & One-word Substitution
+Select the option that can be used as a one-word substitute for the given group of words.
+A person who believes that laws and governments are not necessary.
+(1) Antagonist
+(2) Antichrist
+(3) Anarchist
+(4) Adversary
+= 3
+~ An "anarchist" is a person who believes in anarchy, that is, a society without government or enforced laws. The word comes from Greek, where "an" means without and "arkhos" means ruler. An "antagonist" is a person who opposes someone, or the character who stands against the hero in a story. "Antichrist" is the great enemy of Christ in Christian belief. An "adversary" is an opponent or enemy in a fight, debate or contest. None of these three words says anything about laws and governments being unnecessary, so "Anarchist" is the right substitute.
+
+Q 94 | eng | Idioms & One-word Substitution
+Select the most appropriate meaning of the given idiom.
+Miss the boat
+(1) Missing a good opportunity
+(2) Missing your medium of travel
+(3) Missing good moments of your life
+(4) Being too late
+= 1
+~ "Miss the boat" means to lose a good opportunity because one did not act in time. For example, "The sale ended yesterday, so you have missed the boat." The boat stands for the chance that has gone. "Missing your medium of travel" takes the words in their literal sense, and an idiom should not be read that way. "Missing good moments of your life" speaks of happy times, not of a chance to gain something. "Being too late" is only the cause of the loss; it does not mention the opportunity, so it gives the meaning only in part. The first option is complete.
+
+Q 95 | eng | Sentence Arrangement
+Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph.
+A. The outcome is much more likely to be favourable if there is substantial international aid than if there is not.
+B. Many of the underdeveloped countries will promote the growth of their economies in one way or the other, no matter whether they receive substantial outside aid in the process or not.
+C. By substantial aid I mean not only large amounts of technical assistance but also of capital.
+D. The character of that development, however, is likely to be strongly influenced by the types of and amounts of aid available.
+(1) BDAC
+(2) ABDC
+(3) DABC
+(4) DBCA
+= 1
+~ B is the opening sentence, because it introduces the topic: underdeveloped countries will promote growth with or without outside aid. D follows with "that development, however"; "that" points back to the growth in B, and "however" adds that aid will still shape its character. A then says that the outcome is more likely to be favourable if there is "substantial international aid". C comes last, as it explains what the writer means by "substantial aid", a phrase used just before it in A. This gives BDAC. ABDC begins with "the outcome" before any process has been named, while DABC and DBCA begin with "that development", which has nothing to refer to.
+
+Q 96 | eng | Fill in the Blanks & Cloze Test
+In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.
+The Sun is the star at the center of (1) _______ Solar System. It is a nearly perfect ball of hot plasma. The Sun has inspired us since ancient times. It's central to mythology and religion in (2) _______ around the world. It keeps our planet warm enough for living things to grow. It gives us light so we can see. It is by far the most important (3) _______ of energy for life on Earth. It is about a hundred times as wide (4) _______ the Earth. If there were no sun, many things wouldn't occur like photosynthesis or the presence of oxygen, which would have caused no (5) _______ of life.
+Select the most appropriate option to fill in blank number 1.
+(1) typical
+(2) huge
+(3) the
+(4) a
+= 3
+~ "Solar System" here is the name of one particular system, the one in which we live, so it takes the definite article: "the star at the center of the Solar System". "A Solar System" would mean any one of many systems, but the passage speaks of the Sun and the Earth, so the system is fixed. "Typical" and "huge" are adjectives, and a singular countable noun after them would still need an article in front, such as "a huge system"; "at the center of huge Solar System" is not correct. So "the" is the only word that fits.
+
+Q 97 | eng | Fill in the Blanks & Cloze Test
+In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.
+The Sun is the star at the center of (1) _______ Solar System. It is a nearly perfect ball of hot plasma. The Sun has inspired us since ancient times. It's central to mythology and religion in (2) _______ around the world. It keeps our planet warm enough for living things to grow. It gives us light so we can see. It is by far the most important (3) _______ of energy for life on Earth. It is about a hundred times as wide (4) _______ the Earth. If there were no sun, many things wouldn't occur like photosynthesis or the presence of oxygen, which would have caused no (5) _______ of life.
+Select the most appropriate option to fill in blank number 2.
+(1) cultures
+(2) processes
+(3) scenes
+(4) types
+= 1
+~ The sentence says that the Sun is central to mythology and religion in something that is found "around the world". Mythology and religion belong to the way of life of different peoples, that is, to their "cultures". So "in cultures around the world" is the natural phrase. "Processes" are series of actions, such as steps in making a product, and they do not have a religion. "Scenes" are views or parts of a play or film. "Types" means kinds and would need "of" something after it to make sense. Only "cultures" goes with mythology and religion.
+
+Q 98 | eng | Fill in the Blanks & Cloze Test
+In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.
+The Sun is the star at the center of (1) _______ Solar System. It is a nearly perfect ball of hot plasma. The Sun has inspired us since ancient times. It's central to mythology and religion in (2) _______ around the world. It keeps our planet warm enough for living things to grow. It gives us light so we can see. It is by far the most important (3) _______ of energy for life on Earth. It is about a hundred times as wide (4) _______ the Earth. If there were no sun, many things wouldn't occur like photosynthesis or the presence of oxygen, which would have caused no (5) _______ of life.
+Select the most appropriate option to fill in blank number 3.
+(1) gesture
+(2) source
+(3) control
+(4) symbol
+= 2
+~ A "source" is the place or thing from which something comes. Heat and light on Earth come from the Sun, so it is "the most important source of energy for life on Earth". "Source of energy" is also a common fixed phrase in English. A "gesture" is a movement of the hand or head that shows a feeling, so it has no place here. "Control" means the power to direct something, and "control of energy" does not match the idea that the Sun supplies energy. A "symbol" only stands for something else, but the Sun really gives energy, so "symbol" is also wrong.
+
+Q 99 | eng | Fill in the Blanks & Cloze Test
+In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.
+The Sun is the star at the center of (1) _______ Solar System. It is a nearly perfect ball of hot plasma. The Sun has inspired us since ancient times. It's central to mythology and religion in (2) _______ around the world. It keeps our planet warm enough for living things to grow. It gives us light so we can see. It is by far the most important (3) _______ of energy for life on Earth. It is about a hundred times as wide (4) _______ the Earth. If there were no sun, many things wouldn't occur like photosynthesis or the presence of oxygen, which would have caused no (5) _______ of life.
+Select the most appropriate option to fill in blank number 4.
+(1) about
+(2) as
+(3) like
+(4) than
+= 2
+~ The words before the blank are "a hundred times as wide". When we compare with the pattern "as + adjective", the second part must also be "as": "as wide as the Earth". So the correct sentence is "It is about a hundred times as wide as the Earth." "Than" is used after a comparative form, for example "wider than the Earth", but the passage has "as wide", not "wider". "Like" cannot complete the pair "as ... as". "About" means nearly or concerning, and it has already been used before "a hundred times", so it does not fit here.
+
+Q 100 | eng | Fill in the Blanks & Cloze Test
+In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.
+The Sun is the star at the center of (1) _______ Solar System. It is a nearly perfect ball of hot plasma. The Sun has inspired us since ancient times. It's central to mythology and religion in (2) _______ around the world. It keeps our planet warm enough for living things to grow. It gives us light so we can see. It is by far the most important (3) _______ of energy for life on Earth. It is about a hundred times as wide (4) _______ the Earth. If there were no sun, many things wouldn't occur like photosynthesis or the presence of oxygen, which would have caused no (5) _______ of life.
+Select the most appropriate option to fill in blank number 5.
+(1) skill
+(2) end
+(3) enhancement
+(4) existence
+= 4
+~ The sentence tells what would happen without the Sun: there would be no photosynthesis and no oxygen, and so life could not be present on Earth. "Existence" means the state of being or living, so "no existence of life" gives this meaning. "No end of life" would mean that life never stops, which is the opposite of what the writer wants to say. "Enhancement" means improvement; without the Sun life would not just fail to improve, it would not be there at all. "Skill" means the ability to do something well, and "skill of life" has no sense in this passage.

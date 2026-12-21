@@ -1693,7 +1693,7 @@
     },
     {
       "exam": "ssc-cgl",
-      "updated": "14 December 2026",
+      "updated": "21 December 2026",
       "name": "SSC CGL",
       "title": "SSC CGL Syllabus & Exam Pattern 2026 (Topic Weightage from PYQs)",
       "desc": "SSC CGL 2026 syllabus and exam pattern: Tier-I of 100 questions for 200 marks in 60 minutes (qualifying, 0.5 negative), Tier-II Paper I with 3 marks a question and 1 negative, Papers II and III, age limits by post, fee, and topic weightage from {n} SSC CGL papers.",
@@ -1715,7 +1715,7 @@
         ["General Awareness", "History and culture, Indian polity, geography and environment, Indian economy, general science, and current affairs and static GK."],
         ["Computer Knowledge (Tier-II)", "Computer basics and hardware, software and operating systems, internet, networking and security, and MS Office."]
       ],
-      "syllabus_note": "The counts below are from the SSC CGL papers on this site: seven Tier-I shift papers of 2023, 2024 and 2025 and the Tier-II Paper I of 2024 and 2025 (held in January 2025 and January 2026), SSC's own question papers with SSC's answer key marked on the candidates' response sheets.",
+      "syllabus_note": "The counts below are from the SSC CGL papers on this site: twelve Tier-I shift papers of 2023, 2024 and 2025 and the Tier-II Paper I of 2024 and 2025 (held in January 2025 and January 2026), SSC's own question papers with SSC's answer key marked on the candidates' response sheets.",
       "eligibility": [
         ["Education", "A bachelor's degree. Junior Statistical Officer (JSO) needs 60% in Class 12 Mathematics or Statistics as a subject in the degree; Statistical Investigator Grade-II needs Statistics as a subject in the degree."],
         ["Age", "On 1 August 2026, by post: 18–27, 18–30, 20–30 or 18–32 years."],
@@ -1724,7 +1724,7 @@
       ],
       "selection": ["Tier-I (computer-based, 200 marks): qualifying only.", "Tier-II Paper I for every post (with the qualifying Computer module and the Data Entry Speed Test); Paper II (Statistics) also for JSO and Paper III (Finance & Economics) also for AAO.", "The final merit is on Tier-II marks; posts are given by merit, the post preferences and the reservation rules.", "SSC CGL 2026 has about 10,731 tentative vacancies (12,256 at the notification)."],
       "groups": [
-        {"label": "Tier-I", "papers": ["c25s1", "c25s2", "c25s3", "c24s1", "c24s2", "c24s3", "c23s1"]},
+        {"label": "Tier-I", "papers": ["c25s1", "c25s2", "c25s3", "c25d13s2", "c25d14s3", "c24s1", "c24s2", "c24s3", "c23s1", "c23s2", "c23s3", "c23s4"]},
         {"label": "Tier-II Paper I", "papers": ["c25t2", "c24t2"]}
       ],
       "auto_faq": ["Tier-II Paper I"],
@@ -2426,7 +2426,7 @@
     {"exam": "karnataka-police-si", "updated": "15 December 2026", "name": "Karnataka PSI", "title": "Karnataka PSI Syllabus & Exam Pattern 2026 (Topic Weightage from PYQs)", "desc": "Karnataka Police SI (KSP PSI Civil) syllabus and exam pattern: Paper-1 descriptive (50 marks) and Paper-2 with 100 questions for 150 marks in 90 minutes, endurance and physical tests, a degree, age 21–30 (General Merit), pay ₹37,900–70,850, and topic weightage from {n} Paper-2s of 2017–2024.", "h1": "Karnataka PSI syllabus and exam pattern, with topic weightage from previous papers", "lede": "The Karnataka State Police Sub-Inspector (Civil) written exam has two papers: Paper-1 is descriptive (essay, précis and translation, 50 marks, 90 minutes) and Paper-2 has 100 objective questions on general knowledge, current affairs and mental ability for 150 marks in 90 minutes, printed in Kannada and English; an endurance test and a physical standard test complete the selection (the 402-post recruitment notified in 2021, whose written exam KEA held on 3 October 2024). As of 15 December 2026 KSP has not issued a new PSI notification, so these are the latest rules.", "pattern_head": ["Stage", "What it is", "Questions · marks · time", "Rule"], "pattern": [["Paper-1 (descriptive)", "Essay, précis writing and translation (Kannada ↔ English)", "– · 50 · 90 minutes", "Written answers; not on this site"], ["Paper-2 (objective)", "General knowledge, current affairs and mental ability, printed in Kannada and English", "100 · 150 · 90 minutes", "1.5 marks a question"], ["Endurance test (ET)", "A run, a jump and the shot put", "–", "Qualifying"], ["Physical standard test (PST)", "Height and chest (men); height and weight (women)", "–", "Qualifying"]], "pattern_note": "KSP's own Paper-2s of 2017–2021 on this site cut 0.375 marks (a quarter of a question's 1.5 marks) for each wrong answer; KEA set the 2024 papers, so check the rule in the next notification. The 545-post re-examination of 23 January 2024 had the same Paper-2 form: 100 questions in 90 minutes.", "syllabus_intro": "KSP describes Paper-2 as general knowledge, current affairs and mental ability. In plain words, with what the six Paper-2s on this site actually asked:", "syllabus": [["Paper-1: essay, précis and translation", "Write an essay, shorten a passage into a précis, and translate a passage from Kannada into English and from English into Kannada. This paper tests writing, so it is not on this site."], ["General knowledge", "History and culture, geography and environment, the Indian Constitution and polity, the economy, general science and technology, and a few questions on computers."], ["Current affairs", "Recent events in Karnataka, India and the world."], ["Mental ability", "Reasoning, number series, puzzles and simple arithmetic."]], "syllabus_note": "The weightage table below shows how many questions each subject had in each of the six Paper-2s.", "eligibility": [["Qualification", "A bachelor's degree in any subject from a recognised university."], ["Age", "21 to 30 years for General Merit candidates in the 2021 notification, with higher upper limits for the reserved categories and for in-service candidates, as set in the notification."], ["Physical standards", "Men: height at least 168 cm and chest at least 86 cm fully expanded, with at least 5 cm expansion. Women: height at least 157 cm and weight at least 45 kg."], ["Fee", "Rs. 500 for General Merit and Categories 2A, 2B, 3A and 3B; Rs. 250 for SC, ST and Category-1 candidates (2021)."]], "pay": "Pay scale ₹37,900 – ₹70,850 a month (2021 notification).", "selection": ["Written exam: Paper-1 (50 marks) and Paper-2 (150 marks).", "Endurance test: men run 1,600 m in 7 minutes and women 400 m in 2 minutes; then a long jump (men 3.80 m, women 2.50 m) or a high jump (men 1.20 m, women 0.90 m), and the shot put (men 7.26 kg to 5.60 m, women 4 kg to 3.75 m), three chances each. Ex-servicemen take the women's standards. The call letter gives the exact rule.", "Physical standard test: the height, chest and weight given above.", "Interview: Amar Ujala, Republic World, Oliveboard and Testbook name only the written exam, the endurance test and the physical standard test (Testbook says there is no interview); CareerIndia also lists an interview. The next notification will settle it.", "Status: KSP has not issued a new PSI notification as of 15 December 2026 (our Karnataka PSI page, checked 22 November 2026; Testbook, updated 13 December 2026, still calls the next cycle expected)."], "groups": [{"label": "Paper-2 General Studies", "papers": ["kpo24", "kpj24", "kpc21", "kpc20", "kpc19", "kpc17"]}], "faqs": [["Is there a Karnataka PSI notification in 2026?", "Not as of 15 December 2026. The last recruitment is the 402-post one notified in 2021, whose written exam KEA held on 3 October 2024 (final score list 14 November 2024); its rules, on this page, are the best guide to the next one. Watch ksp.karnataka.gov.in and cetonline.karnataka.gov.in/kea."], ["What is the Karnataka PSI exam pattern?", "Two papers: Paper-1 descriptive (essay, précis and translation, 50 marks, 90 minutes) and Paper-2 objective (100 questions, 150 marks, 90 minutes, in Kannada and English), then the endurance test and the physical standard test."], ["What is the age limit for Karnataka PSI?", "In the 2021 notification, 21 to 30 years for General Merit candidates, with higher upper limits for the reserved categories and for in-service candidates."], ["What is the height for Karnataka PSI?", "At least 168 cm for men (chest 86 cm fully expanded, with 5 cm expansion) and 157 cm for women (weight at least 45 kg)."], ["What is the Karnataka PSI salary?", "The 2021 notification gave the pay scale ₹37,900 – ₹70,850 a month."], ["Is there negative marking in the Karnataka PSI exam?", "KSP's Paper-2s of 2017–2021 on this site cut 0.375 marks, a quarter of a question's 1.5 marks, for each wrong answer. KEA set the 2024 papers, so check the rule in the next notification."]], "links": [["Karnataka PSI 2026: notification status, the 2024 exams and keys", "/karnataka-psi-notification-2026.html"], ["ಕರ್ನಾಟಕ ಪಿಎಸ್‌ಐ ಹಳೆಯ ಪ್ರಶ್ನೆಪತ್ರಿಕೆಗಳು (ಕನ್ನಡದಲ್ಲಿ)", "/kn/karnataka-police-si/pyqs.html"]], "source": ["https://cetonline.karnataka.gov.in/kea/PSIREC2024.aspx", "KEA: KSP Police Sub-Inspector (Civil) recruitment, 402 posts (written exam of 3 October 2024, keys and results)"], "more_src": [["https://www.careerindia.com/news/ksp-psi-recruitment-2021-for-402-police-sub-inspectors-civil-extended-ksp-psi-notification-download-029651.html", "CareerIndia (17 June 2021): the 402-post notification (posts, qualification, age, fee, pay)"], ["https://results.amarujala.com/jobs/karnataka-state-police-sub-inspector-recruitment-2021-last-date-extended-check-eligibility-exam-details-here", "Amar Ujala: qualification, age, fee, pay, endurance and physical tests"], ["https://www.republicworld.com/education/karnataka-police-recruitment-2021-apply-now-for-402-sub-inspector-posts-for-graduates", "Republic World (30 April 2021): qualification, age, pay, selection"], ["https://testbook.com/ksp-si/selection-process", "Testbook (updated 13 December 2026): endurance and physical tests, no interview, next cycle expected"], ["https://www.oliveboard.in/karnataka-psi/notification", "Oliveboard: age, fee and the three tests"], ["https://cetonline.karnataka.gov.in/kea/PSI2023.aspx", "KEA: PSI (Civil) 545-post re-examination of 23 January 2024"]], "src_note": "Our tools could not open KSP's notification PDF, so the qualification, age, fee, pay and physical tests were checked on the summaries above; every figure on this page is given by at least two of them. The written-exam pattern is as on KEA's 2024 papers and our Karnataka PSI page; the wrong-answer cut is from KSP's own Paper-2s of 2017–2021 on this site.", "site": "ksp.karnataka.gov.in and cetonline.karnataka.gov.in/kea", "board": "KEA / KSP"},
     {
       "exam": "ssc-mts",
-      "updated": "18 December 2026",
+      "updated": "21 December 2026",
       "name": "SSC MTS",
       "title": "SSC MTS Syllabus & Exam Pattern 2026 (Topic Weightage from PYQs)",
       "desc": "SSC MTS & Havaldar syllabus and exam pattern: one computer-based exam of 90 questions in two 45-minute sessions (270 marks), negative marking only in Session II, Class 10 eligibility, age 18–25 / 18–27, fee, and topic weightage from {n} SSC MTS papers.",
@@ -2474,7 +2474,7 @@
           "Vocabulary, idioms and one-word substitution, spelling, error spotting and sentence improvement, fill in the blanks and cloze test, and reading comprehension."
         ]
       ],
-      "syllabus_note": "The counts below are from four SSC MTS 2024 shift papers (30 September 2024, Shifts 1–3, and 1 October 2024, Shift 1): SSC's own question papers with the answer SSC marked as correct on the candidates' response sheets.",
+      "syllabus_note": "The counts below are from ten SSC MTS shift papers: seven in today's two-session pattern (14 September 2023, Shifts 1–3; 30 September 2024, Shifts 1–3; 1 October 2024, Shift 1) and three in the older 100-question pattern (7 July 2022, Shifts 1–3, the exam SSC calls MTS 2021). They are SSC's own question papers with the answer SSC marked as correct on the candidates' response sheets.",
       "eligibility": [
         [
           "Education",
@@ -2504,12 +2504,23 @@
       ],
       "groups": [
         {
-          "label": "SSC MTS 2024",
+          "label": "Computer Based Examination",
           "papers": [
             "mts24a",
             "mts24b",
             "mts24c",
-            "mts24d"
+            "mts24d",
+            "mts23a",
+            "mts23b",
+            "mts23c"
+          ]
+        },
+        {
+          "label": "Old-Pattern Examination",
+          "papers": [
+            "mts22a",
+            "mts22b",
+            "mts22c"
           ]
         }
       ],

@@ -657,22 +657,29 @@ CGL_T1_BLURB = ('Tier-I: General Intelligence & Reasoning, General Awareness, Qu
                 '25 questions each: 100 questions, 200 marks, 60 minutes, −0.50 for a wrong answer.')
 CGL_T2_BLURB = ('Tier-II Paper I: Mathematical Abilities (30) and Reasoning & General Intelligence (30); English Language & Comprehension (45) '
                 'and General Awareness (25); Computer Knowledge (20, qualifying). 3 marks a question, −1 for a wrong answer.')
-def _cgl_t1(pid, year, day, shift, time_, file_):
+def _cgl_t1(pid, year, day, shift, time_, file_, **kw):
     return dict(id=pid, file=file_, year=year, stage='Tier-I', short=f'Tier-I {year} · {day} S{shift}',
                 title=f'SSC CGL {year} Tier-I, {day} {year}, Shift {shift}', notif=f'Shift {shift} ({time_}) · SSC key', held=f'{day} {year}',
                 key="SSC's answer key as marked on the candidate's response sheet", fmt='mcq',
                 slug=f'ssc-cgl-{year}-tier-1-{day.lower().replace(" ", "-")}-shift-{shift}-question-paper-with-answers',
-                alt='Prelims', kwname=f'SSC CGL {year} Tier 1 ({day} Shift {shift})', hi_paper=f'टियर-1 ({day}, पाली {shift})', blurb=CGL_T1_BLURB, mins=60)
+                alt='Prelims', kwname=f'SSC CGL {year} Tier 1 ({day} Shift {shift})', hi_paper=f'टियर-1 ({day}, पाली {shift})', blurb=CGL_T1_BLURB, mins=60, **kw)
 CGL_PAPERS = [
   _cgl_t1('c25s1', 2025, '18 September', 1, '9:00 AM', 'cgl-2025-tier1-18sep-shift1.txt'),
   _cgl_t1('c25s2', 2025, '18 September', 2, '12:30 PM', 'cgl-2025-tier1-18sep-shift2.txt'),
   _cgl_t1('c25s3', 2025, '18 September', 3, '4:00 PM', 'cgl-2025-tier1-18sep-shift3.txt'),
+  # 21 Dec 2026 (ChatGPT traffic, task 5): two more 2025 shifts (SSC's own Hindi) and the other three shifts of 14 July 2023, read from SSC's own response
+  # sheets (copies via PW's Drive). hi_own: the sheet had no Hindi, so the Hindi of that paper is Learn with Anil's translation.
+  _cgl_t1('c25d13s2', 2025, '13 September', 2, '12:30 PM', 'cgl-2025-tier1-13sep-shift2.txt'),
+  _cgl_t1('c25d14s3', 2025, '14 September', 3, '4:00 PM', 'cgl-2025-tier1-14sep-shift3.txt'),
   dict(id='c25t2', file='cgl-2025-tier2-paper1.txt', year=2025, stage='Tier-II Paper I', short='Tier-II 2025 · Paper I',
        title='SSC CGL 2025 Tier-II, Paper I', notif='Held 19 January 2026 · SSC key', held='19 January 2026',
        key="SSC's answer key as marked on the candidate's response sheet", fmt='mcq', slug='ssc-cgl-2025-tier-2-paper-1-question-paper-with-answers',
        alt='Mains', kwname='SSC CGL 2025 Tier 2 Paper 1', hi_paper='टियर-2 पेपर-1', blurb=CGL_T2_BLURB, mins=135),
   _cgl_t1('c24s1', 2024, '9 September', 1, '9:00 AM', 'cgl-2024-tier1-09sep-shift1.txt'),
   _cgl_t1('c23s1', 2023, '14 July', 1, '9:00 AM', 'cgl-2023-tier1-14jul-shift1.txt'),
+  _cgl_t1('c23s2', 2023, '14 July', 2, '11:45 AM', 'cgl-2023-tier1-14jul-shift2.txt', hi_own=True),
+  _cgl_t1('c23s3', 2023, '14 July', 3, '2:30 PM', 'cgl-2023-tier1-14jul-shift3.txt', hi_own=True),
+  _cgl_t1('c23s4', 2023, '14 July', 4, '5:15 PM', 'cgl-2023-tier1-14jul-shift4.txt', hi_own=True),
   _cgl_t1('c24s2', 2024, '9 September', 2, '12:30 PM', 'cgl-2024-tier1-09sep-shift2.txt'),
   _cgl_t1('c24s3', 2024, '9 September', 3, '4:00 PM', 'cgl-2024-tier1-09sep-shift3.txt'),
   dict(id='c24t2', file='cgl-2024-tier2-paper1.txt', year=2024, stage='Tier-II Paper I', short='Tier-II 2024 · Paper I',
@@ -776,7 +783,7 @@ def _gd(pid, day, shift, time_, file_, y=2025):
                 title=f'SSC GD Constable {y}, {day} {y}, Shift {shift}', notif=f'Shift {shift} ({time_}) · SSC key', held=f'{day} {y}',
                 key="SSC's answer key as marked on the candidate's response sheet", fmt='mcq',
                 slug=f'ssc-gd-constable-{y}-{day.lower().replace(" ", "-")}-shift-{shift}-question-paper-with-answers',
-                alt='CBE', kwname=f'SSC GD Constable {y} ({day} Shift {shift})', hi_paper=f'({day.replace("February", "फ़रवरी")}, पाली {shift})', blurb=GD_BLURB if y != 2024 else GD_BLURB24, mins=60)
+                alt='CBE', kwname=f'SSC GD Constable {y} ({day} Shift {shift})', hi_paper=f'({day.replace("February", "फ़रवरी")}, पाली {shift})', blurb=GD_BLURB if y != 2024 else GD_BLURB24, mins=60, hi_own=True)
 GD_PAPERS = [
   _gd('g25d04s1', '4 February', 1, '9:00 AM', 'gd-2025-04feb-shift1.txt'),
   _gd('g25d04s2', '4 February', 2, '12:00 PM', 'gd-2025-04feb-shift2.txt'),
@@ -847,17 +854,28 @@ GD_SUBJECTS = [
 MTS_BLURB = ('One computer-based exam in two sessions of 45 minutes each. Session I: Numerical & Mathematical Ability (20) and Reasoning Ability & '
              'Problem Solving (20), no negative marking. Session II: General Awareness (25) and English Language & Comprehension (25), −1 for a wrong '
              'answer. 90 questions, 3 marks each, 270 marks.')
-def _mts(pid, day, shift, time_, file_):
-    return dict(id=pid, file=file_, year=2024, stage='Computer Based Examination', short=f'MTS 2024 · {day} S{shift}',
-                title=f'SSC MTS 2024, {day} 2024, Shift {shift}', notif=f'Shift {shift} ({time_}) · SSC key', held=f'{day} 2024',
+# 21 Dec 2026 (ChatGPT traffic, task 5): the three shifts of 7 July 2022 (SSC's "MTS Examination 2021", the older pattern) and of 14 September 2023, read from
+# SSC's own response sheets (copies via PW's Drive). The sheets are in English, so the Hindi of these six papers is Learn with Anil's translation (hi_own).
+MTS_BLURB22 = ('One computer-based paper: General English, General Intelligence & Reasoning, Numerical Aptitude and General Awareness, 25 questions each: '
+               '100 questions, 100 marks, 90 minutes, −0.25 for a wrong answer (the pattern before 2023).')
+def _mts(pid, day, shift, time_, file_, y=2024, **kw):
+    ex = 'SSC MTS 2021 (held in 2022)' if y == 2022 else f'SSC MTS {y}'
+    return dict(id=pid, file=file_, year=y, stage='Computer Based Examination', short=f'MTS {y} · {day} S{shift}',
+                title=f'{ex}, {day} {y}, Shift {shift}', notif=('MTS Examination 2021 · ' if y == 2022 else '') + f'Shift {shift} ({time_}) · SSC key', held=f'{day} {y}',
                 key="SSC's answer key as marked on the candidate's response sheet", fmt='mcq',
-                slug=f'ssc-mts-2024-{day.lower().replace(" ", "-")}-shift-{shift}-question-paper-with-answers',
-                kwname=f'SSC MTS 2024 ({day} Shift {shift})', hi_paper=f'({day}, पाली {shift})', blurb=MTS_BLURB, mins=90)
+                slug=f'ssc-mts-{y}-{day.lower().replace(" ", "-")}-shift-{shift}-question-paper-with-answers',
+                kwname=f'SSC MTS {y} ({day} Shift {shift})', hi_paper=f'({day}, पाली {shift})', blurb=MTS_BLURB22 if y == 2022 else MTS_BLURB, mins=90, **kw)
 MTS_PAPERS = [
   _mts('mts24a', '30 September', 1, '9:00 AM', 'mts-2024-30sep-shift1.txt'),
   _mts('mts24b', '30 September', 2, '12:30 PM', 'mts-2024-30sep-shift2.txt'),
   _mts('mts24c', '30 September', 3, '4:00 PM', 'mts-2024-30sep-shift3.txt'),
   _mts('mts24d', '1 October', 1, '9:00 AM', 'mts-2024-01oct-shift1.txt'),
+  _mts('mts23a', '14 September', 1, '9:00 AM', 'mts-2023-14sep-shift1.txt', 2023, hi_own=True),
+  _mts('mts23b', '14 September', 2, '12:30 PM', 'mts-2023-14sep-shift2.txt', 2023, hi_own=True),
+  _mts('mts23c', '14 September', 3, '4:00 PM', 'mts-2023-14sep-shift3.txt', 2023, hi_own=True),
+  _mts('mts22a', '7 July', 1, '9:00 AM', 'mts-2022-07jul-shift1.txt', 2022, hi_own=True),
+  _mts('mts22b', '7 July', 2, '1:00 PM', 'mts-2022-07jul-shift2.txt', 2022, hi_own=True),
+  _mts('mts22c', '7 July', 3, '5:00 PM', 'mts-2022-07jul-shift3.txt', 2022, hi_own=True),
 ]
 MTS_SUBJECTS = [
   ('qa',  'Numerical & Mathematical Ability', 'maths', ['Number System & Simplification', 'Percentage, Profit & Interest', 'Ratio, Average & Mixtures', 'Time, Work, Speed & Distance', 'Algebra', 'Geometry', 'Mensuration', 'Trigonometry & Heights', 'Data Interpretation & Statistics']),
@@ -2976,11 +2994,15 @@ MTS_SUBJ_HI = {'qa': 'संख्यात्मक और गणितीय �
 def mts_text():
     """Wording for the SSC MTS page that depends on which papers are on the site."""
     have = [p for p in MTS_PAPERS if p['id'] in have_src('ssc-mts', MTS_PAPERS)]
-    days = []
-    for p in have:
-        d = p['held'].replace(' 2024', '')
-        if d not in days: days.append(d)
-    return dict(n=len(have), days=' and '.join(days) or '30 September', what=f'{len(have)} shift paper{"s" if len(have) != 1 else ""}')
+    dt = []; years = sorted({p['year'] for p in have}) or [2024]
+    for y in years[::-1]:
+        dl = []
+        for p in have:
+            d = p['held'].replace(f' {y}', '')
+            if p['year'] == y and d not in dl: dl.append(d)
+        dt.append(' and '.join(dl) + f' {y}')
+    return dict(n=len(have), days=', '.join(dt) or '30 September 2024', years=f'{years[0]}–{years[-1]}' if len(years) > 1 else str(years[0]),
+                what=f'{len(have)} shift paper{"s" if len(have) != 1 else ""}')
 
 
 # ---------- SSC CHSL (Combined Higher Secondary Level, 10+2): Tier-I 2025 shift papers from SSC's own response sheets ----------
@@ -5068,7 +5090,10 @@ def exam_confs():
            eyebrow=f"SSC · Combined Graduate Level · Tier-I &amp; Tier-II · {G['years']}",
            papers_note=("Every paper is SSC's own question paper as candidates print it from SSC's portal (the response sheet), with the answer SSC marked as correct. "
                         "The Tier-I sheets are from the answer-key stage, so SSC's final key may differ for a few questions. "
-                        "Each shift had a different paper. English Comprehension is in English only; every other question is in English and Hindi, as printed.")),
+                        "Each shift had a different paper. English Comprehension is in English only; every other question is in English and Hindi, as printed, "
+                        "except that the Hindi of Shifts 2, 3 and 4 of 14 July 2023 is Learn with Anil's translation. Questions 3 to 6 of 14 September 2025 Shift 3 are missing from the sheet and are left out."),
+           l2_line=("Questions are shown in English and in Hindi, as printed in SSC's papers (Shifts 2, 3 and 4 of 14 July 2023: Hindi translation by Learn with Anil). "
+                    "English Comprehension is in English only.")),
       dict(id='rrb-ntpc', dir='rrb-ntpc', src='rrb-ntpc', key='rrb-ntpc', name='RRB NTPC', short='RRB NTPC', seo='RRB NTPC',
            slugp='rrb-ntpc', papers=NTPC_PAPERS, subjects=NTPC_SUBJECTS, faq=FAQ_NTPC, board='RRB', l2=L2_HI, pb='/rrb-ntpc/',
            keyname="RRB's answer key", keyshort="RRB's answer key (as marked on the response sheets)",
@@ -5144,14 +5169,18 @@ def exam_confs():
                 'maths, reasoning, general awareness and English.'),
            aka_short='SSC Multi-Tasking Staff (MTS) and Havaldar',
            l2line='एसएससी एमटीएस और हवलदार परीक्षा के पिछले वर्षों के प्रश्न पत्र, एसएससी की उत्तर कुंजी सहित — हिंदी और अंग्रेज़ी में; गणित, रीजनिंग, सामान्य जागरूकता और अंग्रेज़ी।',
-           desc=lambda t: (f"SSC MTS previous year question papers with SSC's answer key and explanations: MTS & Havaldar 2024, {mts_text()['what']} ({mts_text()['days']} 2024), "
+           desc=lambda t: (f"SSC MTS previous year question papers with SSC's answer key and explanations: MTS & Havaldar, {mts_text()['what']} ({mts_text()['days']}), "
                            f"from SSC's own response sheets. {t:,} questions in English and Hindi on maths, reasoning, general awareness and English; "
                            f"subject-wise practice and 90-minute timed mock tests."),
-           eyebrow='SSC · Multi-Tasking (Non-Technical) Staff &amp; Havaldar · 2024',
+           eyebrow=f"SSC · Multi-Tasking (Non-Technical) Staff &amp; Havaldar · {mts_text()['years']}",
            papers_note=("Every paper is SSC's own question paper as candidates print it from SSC's portal (the response sheet), with the answer SSC marked as correct. "
                         "The sheets are from the answer-key stage, so SSC's final key may differ for a few questions. Each shift had a different paper. "
-                        "The English Language section is in English only; the other questions are in English and Hindi as printed in SSC's Hindi paper, except a few "
-                        "that could not be read on the Hindi sheet. Two questions of 30 September Shift 1 are cut off on the sheet and are left out.")),
+                        "The three papers of 7 July 2022 are of the exam SSC calls MTS 2021, in the older pattern of 100 questions. "
+                        "The English section is in English only; the other 2024 questions are in English and Hindi as printed in SSC's Hindi paper, except a few "
+                        "that could not be read on the Hindi sheet. The Hindi of the 2022 and 2023 papers is Learn with Anil's translation, and a few questions that SSC printed "
+                        "only in Hindi on those sheets are given with an English translation. Two questions of 30 September 2024 Shift 1 are cut off on the sheet and are left out."),
+           l2_line=("Questions are shown in English and in Hindi: the 2024 papers as printed in SSC's Hindi paper, the 2022 and 2023 papers in Learn with Anil's Hindi translation. "
+                    "The English section is in English only.")),
       dict(id='ssc-chsl', dir='ssc-chsl', src='ssc-chsl', key='ssc-chsl', name='SSC CHSL', short='SSC CHSL', seo='SSC CHSL',
            slugp='ssc-chsl', papers=CHSL_PAPERS, subjects=CHSL_SUBJECTS, faq=FAQ_CHSL, board='SSC', l2=L2_HI, pb='/ssc-chsl/',
            keyname="SSC's answer key", keyshort="SSC's answer key (as marked on the response sheets)",
@@ -7877,7 +7906,7 @@ def FAQ_CGL(total, npapers):
       ('Why are there so many SSC CGL papers for one year?',
        'SSC holds Tier-I over many days and several shifts a day, and every shift gets a different question paper. This page gives whole shifts, so you can take each one as a real 60-minute test.'),
       ('Is the SSC CGL question paper available in Hindi?',
-       'Yes. Tap हिंदी at the top of the page to see every question and option in Hindi, as printed in SSC\'s paper, with the explanation in Hindi. English Comprehension questions are in English only.'),
+       'Yes. Tap हिंदी at the top of the page to see every question and option in Hindi, as printed in SSC\'s paper, with the explanation in Hindi. For Shifts 2, 3 and 4 of 14 July 2023 the sheet was in English only, so their Hindi is Learn with Anil\'s translation. English Comprehension questions are in English only.'),
       ('Is there an SSC CGL mock test?',
        'Yes. Every shift paper here can be taken as a timed mock test with the real time limit. Mission CGL, Learn with Anil\'s series of new full-length Tier-I and Tier-II mock tests in English and Hindi, is included in the same ₹149 All-in-One Pass.'),
     ]
@@ -7964,7 +7993,7 @@ def FAQ_MTS(total, npapers):
     M = mts_text()
     return [
       ('Where can I get SSC MTS previous year question papers with answers?',
-       f'This page has {total} questions from {M["what"]} of the SSC Multi-Tasking (Non-Technical) Staff and Havaldar Examination 2024 (held on {M["days"]} 2024). '
+       f'This page has {total} questions from {M["what"]} of the SSC Multi-Tasking (Non-Technical) Staff and Havaldar Examination (held on {M["days"]}). '
        'Each is SSC\'s own question paper as candidates print it from SSC\'s portal, with the answer SSC marked as correct, and every question has a short explanation. '
        'Take a whole shift as a timed mock test, or practise by subject and topic.'),
       ('Are the answers official?',
@@ -7973,10 +8002,12 @@ def FAQ_MTS(total, npapers):
       ('What is the SSC MTS exam pattern?',
        'One computer-based exam in two sessions on the same day, 45 minutes each. Session I has Numerical & Mathematical Ability (20 questions) and Reasoning '
        'Ability & Problem Solving (20) with no negative marking. Session II has General Awareness (25) and English Language & Comprehension (25), and one mark '
-       'is cut for each wrong answer. Each question carries 3 marks: 90 questions, 270 marks. Havaldar candidates also take a PET/PST.'),
+       'is cut for each wrong answer. Each question carries 3 marks: 90 questions, 270 marks. Havaldar candidates also take a PET/PST. The papers of 7 July 2022 follow the older pattern: '
+       'one paper of 100 questions (English, Reasoning, Numerical Aptitude and General Awareness, 25 each) for 100 marks in 90 minutes, with 0.25 mark cut for a wrong answer.'),
       ('Is the SSC MTS question paper available in Hindi?',
-       'Yes. Tap हिंदी at the top of the page to see the question and options in Hindi, as printed in SSC\'s Hindi paper, with the explanation in Hindi. The '
-       'English Language section is in English only, and a few questions whose Hindi copy was not readable on the sheet show in English.'),
+       'Yes. Tap हिंदी at the top of the page to see the question and options in Hindi, with the explanation in Hindi. The Hindi of the 2024 papers is as printed in SSC\'s '
+       'Hindi paper; the 2022 and 2023 sheets were in English, so their Hindi is Learn with Anil\'s translation. The English section is in English only, and a few '
+       '2024 questions whose Hindi copy was not readable on the sheet show in English.'),
       ('Who can apply for SSC MTS, and what is the salary?',
        'Anyone who has passed Class 10 (matriculation). In the last cycle the age limit was 18–25 years for most MTS posts and 18–27 years for Havaldar and some MTS posts, '
        'with the usual relaxation for reserved categories. MTS and Havaldar are Group C posts in Pay Level 1 (₹18,000–56,900) plus allowances.'),

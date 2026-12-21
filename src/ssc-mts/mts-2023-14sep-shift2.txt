@@ -1,0 +1,877 @@
+# SSC MTS and Havaldar Examination 2023, 14 September 2023, Shift 2 (12:30 PM). 90 questions in two sessions.
+# Source: SSC's own question paper as candidates print it from SSC's portal (the response sheet, copy via Physics Wallah's Drive); answers are the options SSC marked correct on that sheet (answer-key stage). The sheet was in English; the Hindi is Learn with Anil's translation. Explanations by Learn with Anil.
+
+Q 1 | qa | Ratio, Average & Mixtures
+The price of a T-shirt is ₹450, and the price of a jeans is ₹1,650. If you buy three T-shirts and two jeans, what is the average cost of each item?
+(1) ₹900
+(2) ₹920
+(3) ₹910
+(4) ₹930
+= 4
+~ The average cost is the total money spent divided by the number of items bought. Three T-shirts cost 3 × 450 = ₹1,350 and two jeans cost 2 × 1,650 = ₹3,300. The total cost is 1,350 + 3,300 = ₹4,650. The number of items is 3 + 2 = 5. So the average cost is 4,650 ÷ 5 = ₹930. Do not simply take the average of the two prices, (450 + 1,650) ÷ 2 = ₹1,050, because the numbers of T-shirts and jeans are not equal. The average must be nearer to ₹450, since more T-shirts are bought.
+
+Q 2 | qa | Number System & Simplification
+On comparing the following two numeric expressions, we find that _______.
+[(2 7/9)^(2 1/2)]^(3/5) and [(1 2/3)^5]^(3/5)
+(1) both the expressions are equal
+(2) the first expression is smaller than the second
+(3) the first expression is larger than the second
+(4) the given two expressions cannot be compared
+= 1
+~ Change the mixed fractions first. 2 7/9 = 25/9 = (5/3)^2, and 1 2/3 = 5/3. The power 2 1/2 is 5/2. In the first expression the inner part is (25/9)^(5/2) = [(5/3)^2]^(5/2) = (5/3)^5, because powers are multiplied: 2 × 5/2 = 5. The outer power 3/5 then gives (5/3)^(5 × 3/5) = (5/3)^3 = 125/27. In the second expression, [(5/3)^5]^(3/5) = (5/3)^3 = 125/27. Both have the same value, 125/27, so the two expressions are equal and neither is smaller or larger.
+
+Q 3 | qa | Percentage, Profit & Interest
+By selling an article for ₹5,280, Geeta lost 12%. For what amount should she sell it to make a profit of 12%?
+(1) ₹6,820
+(2) ₹7,150
+(3) ₹5,780
+(4) ₹6,720
+= 4
+~ A loss of 12% means that the selling price is 100% − 12% = 88% of the cost price. So 88% of the cost price = ₹5,280, and the cost price = 5,280 × 100/88 = ₹6,000. For a profit of 12%, the selling price must be 112% of the cost price: 6,000 × 112/100 = ₹6,720. A short way is new price = 5,280 × 112/88 = 60 × 112 = ₹6,720. Check: the loss was 6,000 − 5,280 = ₹720 and the profit is 6,720 − 6,000 = ₹720, both equal to 12% of ₹6,000.
+
+Q 4 | qa | Percentage, Profit & Interest
+Praveen sells a study table to Zoya at a loss of 10%, and Zoya sells the study table to Aadarsh at a profit of 25%. If Aadarsh purchased the study table for ₹2,250, then what was the cost (in ₹) of the study table for Praveen?
+(1) 2,000
+(2) 2,100
+(3) 1,800
+(4) 1,900
+= 1
+~ Let Praveen's cost price be ₹x. He sells at a loss of 10%, so Zoya pays 90% of x = 0.9x. Zoya sells at a profit of 25%, so Aadarsh pays 125% of 0.9x = 1.25 × 0.9x = 1.125x. This is given as ₹2,250, so x = 2,250 ÷ 1.125 = ₹2,000. Check by going forward: 2,000 less 10% is ₹1,800, and 1,800 plus 25% is 1,800 + 450 = ₹2,250, which matches. Note that ₹1,800 is the price paid by Zoya, not the cost for Praveen.
+
+Q 5 | qa | Percentage, Profit & Interest
+Suresh could save 20% of his income. But 4 years later, when his income increased by 40%, he could save the same amount only as before. By how much percentage did his expenditure increase?
+(1) 23%
+(2) 50%
+(3) 22%
+(4) 45%
+= 2
+~ Let the old income be ₹100. The saving is 20% of 100 = ₹20, so the old expenditure is 100 − 20 = ₹80. After four years the income rises by 40% and becomes ₹140. The saving is the same amount as before, ₹20, so the new expenditure is 140 − 20 = ₹120. The increase in expenditure is 120 − 80 = ₹40. Percentage increase = (40/80) × 100 = 50%. The increase must be compared with the old expenditure of ₹80, not with the income. The number of years, 4, is not needed in the calculation.
+
+Q 6 | qa | Time, Work, Speed & Distance
+If Mohit, Nitu and Soma can complete a piece of work in 5 days, 6 days and 8 days, respectively, then in how many days will the work be completed if they work on alternate days starting with Mohit on first day, then Nitu on second day, then Soma on third day, then Mohit on fourth day and so on.
+(1) 5 7/12
+(2) 7 1/60
+(3) 4 7/15
+(4) 6 1/12
+= 4
+~ Take the total work as 120 units, the LCM of 5, 6 and 8. In one day Mohit does 120 ÷ 5 = 24 units, Nitu does 120 ÷ 6 = 20 units and Soma does 120 ÷ 8 = 15 units. They work one after another, so in one round of 3 days they finish 24 + 20 + 15 = 59 units. In two rounds, that is 6 days, they finish 2 × 59 = 118 units. The work left is 120 − 118 = 2 units. On the seventh day it is Mohit's turn, and he needs 2/24 = 1/12 day. So the total time is 6 + 1/12 = 6 1/12 days.
+
+Q 7 | qa | Geometry
+A triangle has its sides 5 cm, 12 cm and 13 cm. What will be the area of the triangle formed by joining the mid point of the three sides?
+(1) 7 1/2 cm^2
+(2) 19 1/2 cm^2
+(3) 13 1/2 cm^2
+(4) 15 cm^2
+= 1
+~ Since 5^2 + 12^2 = 25 + 144 = 169 = 13^2, the given triangle is right-angled, with 5 cm and 12 cm as the sides that make the right angle. Its area is 1/2 × 5 × 12 = 30 cm^2. By the mid-point theorem, each side of the triangle formed by joining the mid points is half of a side of the big triangle, so its area is one-fourth of the big area: 30 ÷ 4 = 7.5 = 7 1/2 cm^2. Check: the small triangle has sides 2.5 cm, 6 cm and 6.5 cm, and its area is 1/2 × 2.5 × 6 = 7.5 cm^2.
+
+Q 8 | qa | Percentage, Profit & Interest
+A sum of ₹800 amounts to ₹1,040 in 3 years at simple interest. If the interest rate is increased by 3%, find the amount.
+(1) ₹1,102
+(2) ₹1,212
+(3) ₹1,112
+(4) ₹1,012
+= 3
+~ The simple interest at the old rate is 1,040 − 800 = ₹240 for 3 years. The old rate = (240 × 100)/(800 × 3) = 10% a year. If the rate goes up by 3 percentage points, the new rate is 13% a year. The new interest = (800 × 13 × 3)/100 = ₹312, so the new amount = 800 + 312 = ₹1,112. Short method: only the extra interest is needed, which is 3% of 800 for 3 years = 24 × 3 = ₹72. Add it to the old amount: 1,040 + 72 = ₹1,112.
+
+Q 9 | qa | Time, Work, Speed & Distance
+If a person walks at 18 km/hr instead of 12 km/hr, he would have walked 24 km more. What is the actual distance travelled by him?
+(1) 52 km
+(2) 60 km
+(3) 55 km
+(4) 48 km
+= 4
+~ The time of walking is the same in both cases. At 18 km/hr the person covers 18 − 12 = 6 km more in every hour than at 12 km/hr. He covers 24 km more in all, so the time is 24 ÷ 6 = 4 hours. The actual speed is 12 km/hr, so the actual distance is 12 × 4 = 48 km. Check: at 18 km/hr he would cover 18 × 4 = 72 km in the same 4 hours, and 72 − 48 = 24 km, as given. With 60 km the time would be 5 hours and the extra distance would be 30 km, so it does not fit.
+
+Q 10 | qa | Ratio, Average & Mixtures
+If A : B = 2 : 1 and B : C = 1 : 3, then C : A is:
+(1) 3 : 1
+(2) 2 : 3
+(3) 3 : 2
+(4) 1 : 3
+= 3
+~ In both ratios the value of B is the same, 1 part, so the two ratios can be joined directly: A : B : C = 2 : 1 : 3. From this, C : A = 3 : 2. We can also multiply the fractions: A/C = A/B × B/C = 2/1 × 1/3 = 2/3, and turning it over gives C/A = 3/2. The order asked in the question is important here. 2 : 3 is the ratio A : C, not C : A. Similarly, 3 : 1 is the ratio C : B and 1 : 3 is the ratio B : C, so these options do not answer the question.
+
+Q 11 | qa | Number System & Simplification
+Find the smallest three digit number which when added to 5 is exactly divisible by 12, 14 and 18.
+(1) 240
+(2) 225
+(3) 245
+(4) 247
+= 4
+~ A number that is exactly divisible by 12, 14 and 18 must be a multiple of their LCM. 12 = 2^2 × 3, 14 = 2 × 7 and 18 = 2 × 3^2, so the LCM = 2^2 × 3^2 × 7 = 252. The required number plus 5 must be a multiple of 252. The smallest such multiple is 252 itself, so the number is 252 − 5 = 247, which has three digits. Check: 252 ÷ 12 = 21, 252 ÷ 14 = 18 and 252 ÷ 18 = 14, all exact. The other options give 245, 230 and 250 after adding 5, and none of them is divisible by 12.
+
+Q 12 | qa | Time, Work, Speed & Distance
+A, B and C working separately can do a piece of work in 11 days, 20 days and 55 days, respectively. If they work together, then the time taken to complete the work is:
+(1) 6 2/7 days
+(2) 5 1/7 days
+(3) 4 1/7 days
+(4) 1/7 days
+= 1
+~ Take the total work as 220 units, the LCM of 11, 20 and 55. In one day A does 220 ÷ 11 = 20 units, B does 220 ÷ 20 = 11 units and C does 220 ÷ 55 = 4 units. Working together, they do 20 + 11 + 4 = 35 units in a day. The time needed is 220 ÷ 35 = 44/7 = 6 2/7 days. By fractions, 1/11 + 1/20 + 1/55 = 35/220 = 7/44 of the work in one day, which again gives 44/7 days. The answer is less than 11 days, the time of the fastest worker, as it should be.
+
+Q 13 | qa | Ratio, Average & Mixtures
+The weight of a cube varies directly as the product of its volume and its density. The ratio of densities of the materials of the first cube and second cube is 27 : 16. If the weight of the first cube is 4 times the weight of the second cube, then what is the ratio of the edges of the first cube and second cube?
+(1) 2 : 3
+(2) 3 : 2
+(3) 3 : 4
+(4) 4 : 3
+= 4
+~ Let the edges be a and b, so the volumes are a^3 and b^3. Weight is proportional to volume × density, so the ratio of the weights is (a^3 × 27)/(b^3 × 16). The first cube weighs 4 times the second, so this ratio is 4/1. Therefore a^3/b^3 = 4 × 16/27 = 64/27. Taking the cube root of both sides, a/b = 4/3, because 4^3 = 64 and 3^3 = 27. So the edges are in the ratio 4 : 3. Check: 64 × 27 = 1,728 and 27 × 16 = 432, and 1,728 ÷ 432 = 4, as given. The ratio 3 : 4 is the reverse order.
+
+Q 14 | qa | Mensuration
+The height of a right circular cone is 20 cm, and its base diameter is 30 cm. What is the curved surface area and the total surface area of the right circular cone, respectively?
+(1) 335π cm^2 and 525π cm^2
+(2) 390π cm^2 and 475π cm^2
+(3) 450π cm^2 and 625π cm^2
+(4) 375π cm^2 and 600π cm^2
+= 4
+~ The base diameter is 30 cm, so the radius r = 15 cm. The height h = 20 cm. The slant height l = √(r^2 + h^2) = √(225 + 400) = √625 = 25 cm. The curved surface area of a cone is πrl = π × 15 × 25 = 375π cm^2. The area of the circular base is πr^2 = 225π cm^2. The total surface area is the curved area plus the base: 375π + 225π = 600π cm^2. In the correct option the two areas must differ by the base area, 225π, and only 375π and 600π do so. Remember to use the radius, not the diameter.
+
+Q 15 | qa | Data Interpretation & Statistics
+Study the given table and answer the question that follows.
+The table gives the percentage of marks obtained by five students in five different subjects.
+Subjects (Max Marks = 100)
+Students | Mathematics | Physics | Chemistry | English | Hindi
+Rahul | 60 | 80 | 75 | 70 | 80
+Vijay | 80 | 90 | 80 | 75 | 85
+Nani | 70 | 80 | 70 | 70 | 80
+Ganesh | 80 | 75 | 60 | 60 | 65
+Rohit | 70 | 70 | 50 | 50 | 75
+What is the average marks obtained by all the five students in Mathematics?
+(1) 70
+(2) 75
+(3) 72
+(4) 65
+= 3
+~ Only the Mathematics column is needed. The marks are Rahul 60, Vijay 80, Nani 70, Ganesh 80 and Rohit 70. Each subject has maximum marks of 100, so the percentage is the same as the marks. The total is 60 + 80 + 70 + 80 + 70 = 360. There are five students, so the average is 360 ÷ 5 = 72 marks. A quick check is to take 70 as the base: the differences are −10 for Rahul, 0 for Nani and Rohit, and +10 each for Vijay and Ganesh, so the net sum is +10, and 70 + 10/5 = 72.
+
+Q 16 | qa | Data Interpretation & Statistics
+The following bar graph indicates the enrolment of boys and girls in a school during the years 2006-2009. Study the bar graph carefully and answer the question.
+Find the ratio of the total number of boys to girls enrolled in all the years 2006 to 2009.
+(1) 3 : 4
+(2) 3 : 5
+(3) 5 : 3
+(4) 5 : 4
+= 4
+! img/mts23b-q16.png
+~ Read the length of each bar on the scale at the bottom. The number of boys is 400 in 2006, 600 in 2007, 700 in 2008 and 800 in 2009, so the total is 400 + 600 + 700 + 800 = 2,500. The number of girls is 300 in 2006, 600 in 2007, 500 in 2008 and 600 in 2009, so the total is 300 + 600 + 500 + 600 = 2,000. The ratio of boys to girls is 2,500 : 2,000 = 5 : 4. As the boys are more in total, 3 : 4 and 3 : 5 cannot be right, and 5 : 3 would need only 1,500 girls.
+
+Q 17 | qa | Percentage, Profit & Interest
+Money is doubled in a bank account in 7 years, when the interest is compounded annually. What time in years is needed to make an amount 8 times in the bank?
+(1) 21
+(2) 14
+(3) 35
+(4) 28
+= 1
+~ In compound interest, the money is multiplied by the same number in every equal period of time. Here it becomes 2 times in 7 years. In the next 7 years the doubled amount doubles again, so it is 2 × 2 = 4 times after 14 years, and 2 × 2 × 2 = 8 times after 21 years. In short, 8 = 2^3, so the time is 3 × 7 = 21 years. In 14 years the money is only 4 times, and in 28 years it becomes 16 times. With simple interest the answer would be different (49 years), so note the word compounded in the question.
+
+Q 18 | qa | Time, Work, Speed & Distance
+A car travels 200 km at a speed of 50 km/h and then travels another 200 km at a speed of 80 km/h. What is the average speed of the car for the entire journey? (round to two places of decimals)
+(1) 59.75 km/h
+(2) 60.24 km/h
+(3) 61.54 km/h
+(4) 62.53 km/h
+= 3
+~ Average speed is the total distance divided by the total time. The first 200 km takes 200 ÷ 50 = 4 hours and the next 200 km takes 200 ÷ 80 = 2.5 hours. The total distance is 400 km and the total time is 6.5 hours. So the average speed is 400 ÷ 6.5 = 61.538..., which is 61.54 km/h to two decimal places. As the two distances are equal, the formula 2xy/(x + y) also works: 2 × 50 × 80 ÷ 130 = 8,000 ÷ 130 = 61.54 km/h. The simple average of 50 and 80, which is 65 km/h, is wrong because the car spends more time at the lower speed.
+
+Q 19 | qa | Time, Work, Speed & Distance
+A thief noticed a policeman from a distance of 300 m and started to run at a speed of 12 km/h. The policeman chased at a speed of 13 km/h and he caught the thief. What was the distance run by the thief?
+(1) 7200 m
+(2) 4800 m
+(3) 1800 m
+(4) 3600 m
+= 4
+~ Both run in the same direction, so the policeman comes nearer at the relative speed 13 − 12 = 1 km/h. The gap to be covered is 300 m = 0.3 km. The time needed to catch the thief is 0.3 ÷ 1 = 0.3 hour, which is 18 minutes. In this time the thief runs 12 × 0.3 = 3.6 km = 3600 m. Check: the policeman runs 13 × 0.3 = 3.9 km = 3900 m, which is exactly 300 m more than the thief. A short way is distance run by the thief = gap × thief's speed ÷ difference of speeds = 300 × 12 ÷ 1 = 3600 m.
+
+Q 20 | qa | Ratio, Average & Mixtures
+S gets 65, 74, 62, 68 and 68 marks in Hindi, English, Mathematics, Physics and Chemistry, respectively. His average marks in Mathematics, Hindi and English are _______ more than the average marks in Mathematics, Physics and Chemistry.
+(1) 0.5
+(2) 1.33
+(3) 1.67
+(4) 1
+= 4
+~ The marks are Hindi 65, English 74, Mathematics 62, Physics 68 and Chemistry 68. The average of Mathematics, Hindi and English is (62 + 65 + 74) ÷ 3 = 201 ÷ 3 = 67. The average of Mathematics, Physics and Chemistry is (62 + 68 + 68) ÷ 3 = 198 ÷ 3 = 66. The difference is 67 − 66 = 1. A quicker way is to leave out Mathematics, because it is common to both groups. Hindi + English = 139 and Physics + Chemistry = 136. The difference is 3 marks, and divided over 3 subjects it is 3 ÷ 3 = 1.
+
+Q 21 | rea | Series
+What should come in place of ? in the given series?
+41 43 47 53 61 ?
+(1) 73
+(2) 74
+(3) 71
+(4) 72
+= 3
+~ Find the difference between neighbouring terms: 43 − 41 = 2, 47 − 43 = 4, 53 − 47 = 6 and 61 − 53 = 8. The differences are 2, 4, 6, 8, so they grow by 2 each time and the next difference must be 10. The missing number is 61 + 10 = 71, which is option 3. The other options 72, 73 and 74 would need differences of 11, 12 and 13, and these do not continue the even-number pattern 2, 4, 6, 8, 10. So 71 is the only number that fits.
+
+Q 22 | rea | Non-verbal Reasoning
+Which figure should replace the question mark (?) if the following figure series were to be continued?
+(1) Figure 1
+(2) Figure 2
+(3) Figure 3
+(4) Figure 4
+= 4
+! img/mts23b-q22.png
+~ Two kinds of movement are used by turns: the change from figure 1 to figure 2 is repeated from figure 3 to figure 4, and the change from figure 2 to figure 3 must be repeated from figure 4 to figure 5. From figure 2 to 3 the moves are: top middle goes to the centre, top right goes to middle right, middle left goes to bottom left, the centre goes to bottom middle, middle right goes to middle left, bottom left goes to top right, and bottom middle goes to top middle. Apply this to figure 4: R comes to the centre, S to middle right, C to bottom left, the heart to bottom middle, E to middle left, O to top right and 2 to top middle. This is figure 4 of the options. Options 1 and 3 have C in the centre, and option 2 has E at the top right.
+
+Q 23 | rea | Series
+Find out the correct alternative that when filled in the blanks in the same sequence will make the series logically complete.
+B_KPBN_R_OKTB_KVBQK_
+(1) SJORN
+(2) MKBPX
+(3) JFIEH
+(4) MFHID
+= 2
+~ The series has 20 places, so divide it into five groups of four: B_KP, BN_R, _OKT, B_KV, BQK_. In every group the first letter is B and the third letter is K. The second letters move one step forward: M, N, O, P, Q. The fourth letters move two steps forward: P, R, T, V, X. So the blanks are M, K, B, P and X, and the series becomes BMKP, BNKR, BOKT, BPKV, BQKX. The letters in order are MKBPX, which is option 2. The other options do not give K in the second blank and B in the third blank, so they break the pattern.
+
+Q 24 | rea | Mathematical Operations
+What will come in place of '?' in the following equation, if '+' and '÷' are interchanged and '×' and '−' are interchanged?
+12 − 6 ÷ 3 + 3 × 7 = ?
+(1) 66
+(2) 14
+(3) 11
+(4) 33
+= 1
+~ Change every sign as told: '−' becomes '×', '÷' becomes '+', '+' becomes '÷' and '×' becomes '−'. The equation 12 − 6 ÷ 3 + 3 × 7 now becomes 12 × 6 + 3 ÷ 3 − 7. Use the BODMAS rule and do division and multiplication first: 3 ÷ 3 = 1 and 12 × 6 = 72. Now we have 72 + 1 − 7. Adding gives 73, and 73 − 7 = 66. So the answer is 66, option 1. The values 14, 11 and 33 do not come from the correct working after the signs are changed.
+
+Q 25 | rea | Coding-Decoding
+In a certain code language, 'DIAL' is coded as '1326' and 'IDLE' is coded as '6183'. What is the code for 'E' in the given code language?
+(1) 1
+(2) 8
+(3) 3
+(4) 6
+= 2
+~ Compare the letters and the digits of the two words. DIAL and IDLE have three letters in common: D, I and L. Their codes 1326 and 6183 have three digits in common: 1, 3 and 6. So 1, 3 and 6 stand for D, I and L in some order. In IDLE the only letter that is not in DIAL is E, and in 6183 the only digit that is not in 1326 is 8. So the code for E is 8, option 2. In the same way the code for A is 2. The options 1, 3 and 6 belong to the common letters D, I and L, so they cannot be the code for E.
+
+Q 26 | rea | Mathematical Operations
+If F means '−,' C means '×,' D means '÷,' B means '+,' then what will come in place of the question mark (?) in the following equation?
+44 F 18 C 3 B 108 D 6 = ?
+(1) 8
+(2) 18
+(3) 6
+(4) 16
+= 1
+~ Put the signs in place of the letters: F is −, C is ×, B is + and D is ÷. The expression 44 F 18 C 3 B 108 D 6 becomes 44 − 18 × 3 + 108 ÷ 6. By the BODMAS rule, do division and multiplication first: 108 ÷ 6 = 18 and 18 × 3 = 54. Now the expression is 44 − 54 + 18. Add 44 and 18 to get 62, and then 62 − 54 = 8. So the answer is 8, option 1. The number 18 is only the value of 108 ÷ 6, not the final answer, and 6 and 16 do not come from the correct working.
+
+Q 27 | rea | Non-verbal Reasoning
+Select the option figure in which the given figure (X) is embedded as its part (rotation is NOT allowed).
+(1) Figure 1
+(2) Figure 2
+(3) Figure 3
+(4) Figure 4
+= 4
+! img/mts23b-q27.png
+~ Figure X has a double arch like a rainbow with its flat side below. The top three points of a star stand above the arch, and one small point hangs down from the middle of the flat side. We must find the same shape in the same position, because rotation is not allowed. In option 4 the arch opens downward, the three star points are above it and one small triangle is below the line, exactly as in X. In option 1 the arch is upside down and lies below a star. In option 2 the arch is above and the larger part of the star is below it. In option 3 the arch lies inside a full star, and the lower part of the star also shows three points. So option 4 is correct.
+
+Q 28 | rea | Series
+What should come in place of ? in the given series based on the English alphabetical order?
+HPA, KTD, NXG, QBJ, ?
+(1) UEM
+(2) TFM
+(3) SEN
+(4) SFN
+= 2
+~ Look at the three places separately. First letters: H, K, N, Q move 3 steps forward each time, so the next letter is Q + 3 = T. Second letters: P, T, X, B move 4 steps forward each time (after Z we start again from A, so X + 4 = B), and the next letter is B + 4 = F. Third letters: A, D, G, J move 3 steps forward each time, so the next letter is J + 3 = M. The missing term is TFM, option 2. UEM has a wrong first and second letter, SEN is wrong in all three places, and SFN is wrong in the first and third places.
+
+Q 29 | rea | Analogy & Classification
+In the following number-pairs, the second number is obtained by applying certain mathematical operations to the first number. Select the set in which the numbers are related in the same way as are the numbers of the following sets.
+(NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding / subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed)
+7, 50
+15, 226
+(1) 21, 445
+(2) 11, 131
+(3) 14, 162
+(4) 17, 290
+= 4
+~ In the given pairs the second number is the square of the first number plus 1: 7^2 + 1 = 49 + 1 = 50 and 15^2 + 1 = 225 + 1 = 226. Now test the options with the same rule. For 21, 21^2 + 1 = 441 + 1 = 442, but 445 is given. For 11, 11^2 + 1 = 121 + 1 = 122, but 131 is given. For 14, 14^2 + 1 = 196 + 1 = 197, but 162 is given. For 17, 17^2 + 1 = 289 + 1 = 290, which matches the pair. So only 17, 290 follows the rule, and option 4 is correct.
+
+Q 30 | rea | Syllogism & Statements
+Read the given statements and conclusions carefully. You have to take the given statements to be true even if they seem to be at variance from commonly known facts. You have to decide which conclusion/s logically follow/s from the given statements.
+Statements: Some schools are big. All big are malls. No mall is cheap.
+Conclusion I: All big are schools.
+Conclusion II: Some malls are big.
+(1) Both conclusions (I) and (II) are follow.
+(2) Only conclusion (II) is follow.
+(3) Only conclusion (I) is follow.
+(4) Neither conclusion (I) nor (II) is follow.
+= 2
+~ Conclusion I says all big are schools. The statement only tells us that some schools are big, which means some big are schools. There may be other big things that are not schools, so "all big are schools" is not certain and conclusion I does not follow. Conclusion II says some malls are big. The statement "All big are malls" means the whole circle of big lies inside the circle of malls, so the part of malls covered by big is surely big. This makes "some malls are big" true, and conclusion II follows. The third statement about cheap is not needed. So only conclusion II follows, option 2.
+
+Q 31 | rea | Syllogism & Statements
+Read the given statements and conclusions carefully. You have to take the given statements to be true even if they seem to be at variance from commonly known facts. You have to decide which conclusion/s logically follow/s from the given statements.
+Statements: All trash are rags. Some rags are big. All big are crabs.
+Conclusion I: All big are rags.
+Conclusion II: Some crabs are rags.
+(1) Both conclusions (I) and (II) are follow.
+(2) Only conclusion (I) is follow.
+(3) Neither conclusion (I) nor (II) is follow.
+(4) Only conclusion (II) is follow.
+= 4
+~ Conclusion I says all big are rags. The statement only says some rags are big, so we know that some big are rags, but some other big things may lie outside rags. So conclusion I is not certain and does not follow. Conclusion II says some crabs are rags. Some rags are big, and all big are crabs. So the things that are both rags and big are also crabs. This means some things are rags and crabs together, so "some crabs are rags" is surely true. The statement about trash is not needed here. Only conclusion II follows, which is option 4.
+
+Q 32 | rea | Analogy & Classification
+OE 13 is related to MC 17 in a certain way. In the same way, FL 16 is related to DJ 20. To which of the following is RD 15 related to following the same logic?
+(1) SF 18
+(2) QE 18
+(3) PB 19
+(4) PC 19
+= 3
+~ See how the first term changes into the second. In OE 13 to MC 17, O moves 2 steps back to M, E moves 2 steps back to C, and 13 + 4 = 17. In FL 16 to DJ 20, F moves 2 steps back to D, L moves 2 steps back to J, and 16 + 4 = 20. So the rule is −2, −2 for the letters and +4 for the number. Apply it to RD 15: R − 2 = P, D − 2 = B and 15 + 4 = 19. The answer is PB 19, option 3. PC 19 has the wrong second letter, while SF 18 and QE 18 have wrong letters and a wrong number.
+
+Q 33 | rea | Analogy & Classification
+In the following number-pairs, the second number is obtained by applying certain mathematical operations to the first number. Select the set in which the numbers are related in the same way as are the numbers of the following sets.
+(NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding /deleting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed)
+3 : 7
+5 : 23
+(1) 6 : 34
+(2) 8 : 64
+(3) 9 : 80
+(4) 4 : 18
+= 1
+~ In the given pairs the second number is the square of the first number minus 2: 3^2 − 2 = 9 − 2 = 7 and 5^2 − 2 = 25 − 2 = 23. Check each option with this rule. For 6, 6^2 − 2 = 36 − 2 = 34, which matches. For 8, 8^2 − 2 = 64 − 2 = 62, but 64 is given. For 9, 9^2 − 2 = 81 − 2 = 79, but 80 is given. For 4, 4^2 − 2 = 16 − 2 = 14, but 18 is given. So only the pair 6 : 34 follows the same rule, and option 1 is correct.
+
+Q 34 | rea | Series
+What should come in place of ? in the given series?
+16 17 20 21 24 ?
+(1) 30
+(2) 25
+(3) 28
+(4) 27
+= 2
+~ Find the differences between neighbouring terms: 17 − 16 = 1, 20 − 17 = 3, 21 − 20 = 1 and 24 − 21 = 3. So 1 and 3 are added by turns: +1, +3, +1, +3. The next step must be +1, and 24 + 1 = 25. This is option 2. We can also check it with alternate terms: 16, 20, 24 go up by 4, and 17, 21, 25 also go up by 4. The other options 27, 28 and 30 would need +3, +4 and +6 at this step, and that does not fit the pattern.
+
+Q 35 | rea | Miscellaneous Reasoning
+If 3rd Oct 2011 is Monday, then what will be the day of the week on 4th Nov 2021?
+(1) Friday
+(2) Tuesday
+(3) Thursday
+(4) Monday
+= 3
+~ First go from 3 October 2011 to 3 October 2021, which is 10 years. The 29 February days in this period are in 2012, 2016 and 2020, so there are 3 leap days. An ordinary year gives 1 odd day, so the odd days are 10 + 3 = 13, and 13 ÷ 7 leaves 6. Monday + 6 days = Sunday, so 3 October 2021 is a Sunday. Now go from 3 October to 4 November 2021: 28 days are left in October and 4 days come in November, in all 32 days. 32 ÷ 7 leaves 4, and Sunday + 4 days = Thursday. So the answer is Thursday, option 3.
+
+Q 36 | rea | Non-verbal Reasoning
+Select the correct mirror image of the given figure when the mirror is placed at MN as shown below.
+(1) Figure 1
+(2) Figure 2
+(3) Figure 3
+(4) Figure 4
+= 2
+! img/mts23b-q36.png
+~ The mirror MN stands on the right side of 'R k h 2 9 a'. In such a mirror, left and right change places but top and bottom stay the same. So the character nearest to the mirror, 'a', comes first, and the order becomes a, 9, 2, h, k, R, with every character turned left to right. Option 2 shows this order and every character is reversed correctly. In option 1 the 9 and the h are not reversed. In option 3 the order is wrong and 9, a, k and h are not reversed. In option 4 the characters are upside down, which does not happen in a mirror kept at the side. So option 2 is correct.
+
+Q 37 | rea | Series
+What should come in place of '?' in the given series?
+13 34 76 160 328 ?
+(1) 625
+(2) 664
+(3) 672
+(4) 638
+= 2
+~ Find the differences: 34 − 13 = 21, 76 − 34 = 42, 160 − 76 = 84 and 328 − 160 = 168. Each difference is double the one before it: 21, 42, 84, 168. So the next difference is 168 × 2 = 336, and the missing number is 328 + 336 = 664, option 2. We can check it in another way: each term is twice the previous term plus 8. For example, 13 × 2 + 8 = 34 and 34 × 2 + 8 = 76, so 328 × 2 + 8 = 664. The numbers 625, 638 and 672 do not satisfy either of these rules.
+
+Q 38 | rea | Coding-Decoding
+In a certain code language, 'ENTER' is coded as 'FOTGT' and 'DICEY' is coded as 'EJCGA'. What is the code for 'CHILD' in the given code language?
+(1) DIINF
+(2) DHIME
+(3) EJJNE
+(4) EHIMF
+= 1
+~ Compare each letter with its code. In ENTER to FOTGT: E + 1 = F, N + 1 = O, T stays T, E + 2 = G and R + 2 = T. In DICEY to EJCGA: D + 1 = E, I + 1 = J, C stays C, E + 2 = G and Y + 2 = A (after Z we start again from A). So the rule is +1, +1, 0, +2, +2. Apply it to CHILD: C + 1 = D, H + 1 = I, I stays I, L + 2 = N and D + 2 = F. The code is DIINF, option 1. DHIME and EHIMF do not change H to I, and EJJNE changes the middle letter, so they break the rule.
+
+Q 39 | rea | Arrangement & Puzzles
+Six people, Kajal, Neetu, Lovey, Omar, Meenu and Jay are sitting in a straight line, facing north.
+Lovey sits 3rd from the left end. Neetu sits 2nd to the right of Lovey. Omar sits to the immediate right of Neetu. Meenu sits 2nd to the left of Omar. Kajal sits 2nd to the left of Meenu.
+Who sits to the immediate left of Lovey?
+(1) Kajal
+(2) Meenu
+(3) Omar
+(4) Jay
+= 1
+~ Number the seats 1 to 6 from the left. All face north, so left and right are the same as ours. Lovey is in seat 3. Neetu is 2nd to the right of Lovey, so she is in seat 5. Omar is just to the right of Neetu, in seat 6. Meenu is 2nd to the left of Omar, in seat 4. Kajal is 2nd to the left of Meenu, in seat 2. Jay takes the only empty seat, seat 1. The order is Jay, Kajal, Lovey, Meenu, Neetu, Omar. The person just to the left of Lovey is Kajal, option 1. Meenu sits just to the right of Lovey, and Jay and Omar are at the two ends.
+
+Q 40 | rea | Series
+Select the combination of letters that when sequentially placed in the blanks of the given series, will complete the series.
+C _ D _ DD _ _ DC _ D
+(1) DDCCD
+(2) DCCDD
+(3) CCDCC
+(4) DCDCD
+= 2
+~ The series has 12 places, so divide it into four groups of three: C_D, _DD, _ _D, C_D. If the repeating group is CDD, every group can be filled in the same way. The first group needs D, the second group needs C, the third group needs C and D, and the fourth group needs D. The complete series is CDD CDD CDD CDD. The letters used in order are D, C, C, D, D, that is DCCDD, option 2. With option 1 the second group becomes DDD, with option 3 the first group becomes CCD and the second CDD, and with option 4 the third group becomes DCD, so the same group does not repeat.
+
+Q 41 | ih | Modern India
+Swami Dayanand Saraswati founded a reform organisation in 1875 that attempted to reform Hinduism. What was it called?
+(1) Arya Samaj
+(2) Prarthna Samaj
+(3) Satyashodhak Samaj
+(4) Brahmo Samaj
+= 1
+~ Swami Dayanand Saraswati founded the Arya Samaj at Bombay in 1875. He wanted Hindus to return to the Vedas, and he opposed idol worship, child marriage and caste by birth, while supporting widow remarriage and the education of girls. His main book is Satyarth Prakash. The other bodies had different founders: the Prarthana Samaj was started in Bombay in 1867 by Atmaram Pandurang, the Satyashodhak Samaj was set up by Jyotirao Phule at Pune in 1873 to fight caste oppression, and the Brahmo Samaj grew out of the Brahmo Sabha that Raja Ram Mohan Roy began in Calcutta in 1828.
+
+Q 42 | ih | Medieval India
+The Brihadeswara Temple at Tanjavur built by:
+(1) Rajaraja II
+(2) Samudragupta
+(3) Rajendra Chola
+(4) Rajaraja I
+= 4
+~ The Brihadeswara Temple at Thanjavur in Tamil Nadu was built by the Chola king Rajaraja I and was completed around 1010 CE. It is dedicated to Shiva, is also called Rajarajeswaram, and is part of the UNESCO site "Great Living Chola Temples". Rajendra Chola, his son, built the similar temple at Gangaikonda Cholapuram, which is why option 3 often misleads students. Rajaraja II built the Airavatesvara temple at Darasuram, the third temple of the same UNESCO site. Samudragupta was a Gupta ruler of the 4th century CE in north India and has no link with this temple.
+
+Q 43 | sci | Biology
+Which diseases result from a deficiency of Vitamin B due to its insufficient intake?
+(1) Colour blindness
+(2) Rickets
+(3) Beri Beri
+(4) Scurvy
+= 3
+~ Beri beri is caused by a lack of Vitamin B1 (thiamine). It weakens the nerves and muscles and can also affect the heart. It is common where people eat mostly polished rice, because the outer layer that holds thiamine is removed. Whole grains, pulses and nuts are good sources of this vitamin. Rickets, in which children's bones become soft and bent, comes from a lack of Vitamin D. Scurvy, with bleeding gums, comes from a lack of Vitamin C. Colour blindness is not a deficiency disease in this sense; it is usually inherited through a gene on the X chromosome.
+
+Q 44 | pol | Constitution & Rights
+What is the minimum voting age for the citizens of India?
+(1) 18 years
+(2) 21 years
+(3) 30 years
+(4) 25 years
+= 1
+~ Every citizen of India who is at least 18 years old can vote. Article 326 of the Constitution provides for elections to the Lok Sabha and the State Assemblies on the basis of adult suffrage. The voting age was 21 years at first, and the 61st Constitutional Amendment Act, 1988 lowered it to 18 years. The other ages in the options are linked with contesting elections: 21 years is the minimum age to contest panchayat and municipal elections, 25 years for the Lok Sabha and Legislative Assembly, and 30 years for the Rajya Sabha and Legislative Council.
+
+Q 45 | cur | Awards, Books & Persons
+Who among the following singers had a Guinness World Record for recording 28 songs in a single day? (As of December 2022.)
+(1) Sonu Nigam
+(2) Udit Narayan
+(3) Kumar Sanu
+(4) Arijit Singh
+= 3
+~ Kumar Sanu, whose real name is Kedarnath Bhattacharya, is credited with a Guinness World Record for recording 28 songs in a single day in 1993. He was one of the leading playback singers of Hindi films in the 1990s and won the Filmfare Award for Best Male Playback Singer five years in a row, beginning with the film Aashiqui. He later received the Padma Shri. Sonu Nigam, Udit Narayan and Arijit Singh are also famous playback singers, but this one-day recording record is not associated with any of them.
+
+Q 46 | cur | Awards, Books & Persons
+'Anandamath' is a famous _______ novel which was written by Bankim Chandra Chatterjee.
+(1) Gujarati
+(2) Rajasthani
+(3) Punjabi
+(4) Bengali
+= 4
+~ Anandamath is a Bengali novel by Bankim Chandra Chatterjee, published in 1882. Its story is set against the Sannyasi rebellion of the late 18th century in Bengal. The song Vande Mataram, which became the national song of India, appears in this novel, so the book had a great influence on the freedom movement. Bankim Chandra wrote in Bengali and is remembered as one of the makers of the modern Bengali novel; Durgeshnandini, Kapalkundala and Devi Chaudhurani are some of his other works. Gujarati, Rajasthani and Punjabi are therefore wrong, since the novel reached readers of those languages only through translation.
+
+Q 47 | ih | Art & Culture
+The four Nattuvanars namely Ponaiyah, Vadivelu, Sivanandam and Chinnaiya, who are renowned as Tanjaore Bandhu shaped up the modern day _______.
+(1) Bharatanatyam
+(2) Kuchipudi
+(3) Kodiattam
+(4) Kathakali
+= 1
+~ The four brothers Ponnaiyah, Vadivelu, Sivanandam and Chinnaiyah are known as the Thanjavur Quartet. They worked at the Maratha court of Thanjavur in the early 19th century and arranged the dance items into the order still used in a Bharatanatyam recital, such as alarippu, jatiswaram, shabdam, varnam, padam and tillana. A nattuvanar is the teacher who conducts the dance with cymbals and spoken syllables. The other options come from different traditions: Kuchipudi is from Andhra Pradesh, Koodiyattam is the old Sanskrit theatre of Kerala, and Kathakali is the dance-drama of Kerala known for its heavy make-up and costumes.
+
+Q 48 | eco | Schemes & Welfare
+In February 2023, Uttar Pradesh government launched a/an _______ called Family ID-One Family One Identity.
+(1) Portal
+(2) News letter
+(3) WhatsApp Group
+(4) Email Id
+= 1
+~ In February 2023 the Uttar Pradesh government launched a portal called "Family ID - One Family One Identity". Each family gets a unique identity number, so the government can see which welfare schemes a family already receives and which eligible families are left out. For families that have a ration card under the food security scheme, the ration card number itself works as the family ID; families without a ration card can register on the portal. A newsletter, a WhatsApp group or an email id cannot register families and keep their records in this way, so these options do not fit.
+
+Q 49 | geo | World & Physical Geography
+Which of the following statements is best related to the 'pacific ring of fire'?
+(1) Known for thermal power station
+(2) Known for volcano and earthquakes
+(3) Known for only glacial formations
+(4) Known for tropical rainforests
+= 2
+~ The Pacific Ring of Fire is a long horseshoe-shaped belt around the edges of the Pacific Ocean. Here oceanic plates slide under other plates (subduction), and this movement produces most of the world's earthquakes and a very large share of its active volcanoes. Japan, Indonesia, the Philippines, New Zealand, Alaska and the west coast of the Americas lie on this belt; Mount Fuji in Japan is a well-known volcano of the region. The word "fire" refers to volcanoes, not to thermal power stations. Glaciers and tropical rainforests are found in some places along the belt, but it is not known for them.
+
+Q 50 | eco | Planning, Growth & Budget
+Why are intermediate goods NOT included in the calculation of national income?
+(1) Including intermediate goods would result in double counting.
+(2) Intermediate goods are not produced within the country's borders.
+(3) Including intermediate goods would decrease the value of national income.
+(4) Intermediate goods are not important for measuring economic activity.
+= 1
+~ Intermediate goods are goods used up in making other goods, and their value is already included in the price of the final product. For example, if flour worth ₹70 is used to make bread worth ₹100, the ₹100 already contains the flour. Adding ₹70 and ₹100 would count the flour twice. This mistake is called double counting, and it is avoided by counting only final goods or only the value added at each stage. Option 3 is wrong because double counting would raise national income, not lower it. Option 2 is wrong since many intermediate goods are made in the country, and option 4 is wrong because they matter in production.
+
+Q 51 | eco | Planning, Growth & Budget
+According to the Global Multidimensional Poverty Index (MPI) 2021,India's rank is _______ out of 109 countries.
+(1) 66th
+(2) 71st
+(3) 59th
+(4) 63rd
+= 1
+~ In the Global Multidimensional Poverty Index 2021, India was placed 66th among 109 countries. The index is prepared by the United Nations Development Programme (UNDP) and the Oxford Poverty and Human Development Initiative (OPHI). It does not look only at income; it measures poverty in three dimensions, namely health, education and standard of living, through ten indicators such as nutrition, years of schooling, drinking water, electricity and housing. The figures 71st, 59th and 63rd do not match India's place in the 2021 index. In India, NITI Aayog is the nodal agency for this index and also brings out a separate National MPI.
+
+Q 52 | cur | Awards, Books & Persons
+The tribal dancer and singer, Arjun Singh Dhurve from _______ has been conferred with 'Padma Shri' in the year 2022.
+(1) Karnataka
+(2) Tamil Nadu
+(3) Madhya Pradesh
+(4) Andhra Pradesh
+= 3
+~ Arjun Singh Dhurve belongs to Madhya Pradesh. He is a folk artist of the Baiga tribe from Dindori district and has spent many years performing and popularising the traditional dances and songs of the Baiga people. He received the Padma Shri in 2022 in the field of art. The Padma Shri is India's fourth highest civilian award, after the Bharat Ratna, Padma Vibhushan and Padma Bhushan. The Baigas live mainly in Madhya Pradesh and Chhattisgarh, in central India, so Karnataka, Tamil Nadu and Andhra Pradesh in the south do not fit.
+
+Q 53 | eco | Money, Banking & Finance
+What is the main purpose of a bank statement?
+(1) To track income and expenses
+(2) To transfer funds to another account
+(3) To advertise new banking products
+(4) To have locker facility in the bank
+= 1
+~ A bank statement is a record of all the transactions in an account during a given period. It shows the opening balance, every deposit and withdrawal with its date, charges and interest, and the closing balance. With it the customer can track income and expenses, check for wrong or unknown entries, and show proof of income, for example when asking for a loan. Money is transferred to another account through NEFT, RTGS, IMPS, UPI or a cheque, not through a statement. Advertising new products and giving a locker are separate activities of a bank, and a locker is taken on rent under its own agreement.
+
+Q 54 | cur | Static GK & Culture
+The Konark Dance Festival (KDF) has been held at Konark since 1986 between _______ every year.
+(1) 1st and 5th October
+(2) 1st and 5th August
+(3) 1st and 5th January
+(4) 1st and 5th December
+= 4
+~ The Konark Dance Festival is held every year from 1 to 5 December at Konark in Puri district of Odisha. Dancers perform classical forms such as Odissi, Bharatanatyam, Kathak, Kuchipudi and Manipuri in an open-air auditorium, with the Sun Temple in the background. The Sun Temple was built in the 13th century by King Narasimhadeva I of the Eastern Ganga dynasty and is a UNESCO World Heritage Site. December suits an open-air event because the weather is dry and pleasant, while August falls in the monsoon. October and January are not the months of this festival.
+
+Q 55 | geo | Indian Geography
+Identify the southernmost range of the Himalaya from the following.
+(1) Shiwaliks Range
+(2) Trans Himalaya Range
+(3) Lesser Himalaya Range
+(4) Greater Himalaya Range
+= 1
+~ The Shiwaliks are the outermost and southernmost range of the Himalaya, next to the northern plains. They are the lowest and youngest of the parallel ranges and are made of loose sediments brought down by rivers from the higher mountains. The flat valleys between the Shiwaliks and the Lesser Himalaya are called duns, for example Dehradun. From north to south the order is Trans Himalaya, Greater Himalaya (Himadri), Lesser Himalaya (Himachal) and Shiwaliks. So the Trans Himalaya is the northernmost of these, the Greater Himalaya has the highest peaks, and the Lesser Himalaya lies between the Greater Himalaya and the Shiwaliks.
+
+Q 56 | pol | Constitution & Rights
+Which of the following statements about the Directive Principles of State Policy is NOT correct?
+(1) To ensure suitable employment and a clean working environment for men, women and children
+(2) To provide adequate means of livelihood for both women and men
+(3) To ensure equal pay for equal work for men only
+(4) To reorganise the economic system to prevent the concentration of wealth in a few hands
+= 3
+~ The Directive Principles of State Policy are in Part IV of the Constitution, Articles 36 to 51. Article 39(d) asks the State to secure equal pay for equal work for both men and women, so the statement "for men only" is not correct, and it is the answer. The other statements follow the spirit of this Part. Article 39(a) speaks of an adequate means of livelihood for men and women equally. Article 39(c) asks that the economic system should not lead to the concentration of wealth to the common harm. Articles 39(e), 39(f) and 42 deal with the health of workers, the protection of children, and just and humane conditions of work.
+
+Q 57 | ih | Modern India
+Which of the following events took place in 1919?
+(1) Renewal of the Charter Act
+(2) The Representation of the People Act was passed
+(3) The Thuggee and Dacoity Suppression Act was passed
+(4) Satyagraha against the Rowlatt Act
+= 4
+~ The Rowlatt Act was passed in March 1919. It allowed the government to keep people in jail without trial, so Mahatma Gandhi called for a satyagraha and an all-India hartal in April 1919. The Jallianwala Bagh massacre at Amritsar took place in the same period, on 13 April 1919. The other events belong to other times. The Charter Act of the East India Company was renewed in 1793, 1813, 1833 and 1853. India's Representation of the People Acts were passed in 1950 and 1951. The Acts to suppress thuggee and dacoity were passed in the first half of the 19th century, beginning in 1836.
+
+Q 58 | cur | Awards, Books & Persons
+The novel 'Train to Pakistan' was written by _______.
+(1) Khushwant Singh
+(2) Nawaz Sharif
+(3) Zakir Hussain
+(4) Imran Khan
+= 1
+~ Train to Pakistan is a historical novel by the Indian writer and journalist Khushwant Singh, published in 1956. It is set in the imaginary border village of Mano Majra in Punjab during the Partition of 1947 and shows how Sikhs and Muslims who had lived together in peace were caught in the violence. Khushwant Singh also wrote A History of the Sikhs and edited The Illustrated Weekly of India. Nawaz Sharif and Imran Khan are politicians who served as Prime Ministers of Pakistan. Zakir Hussain is the name of a famous tabla player and also of the third President of India; neither wrote this novel.
+
+Q 59 | cur | Awards, Books & Persons
+Popular Bollywood actor Kriti Sanon is a trained _______ dancer.
+(1) Kuchipudi
+(2) Kathak
+(3) Odissi
+(4) Bharatanatyam
+= 2
+~ Kriti Sanon is a trained Kathak dancer. She studied engineering before entering films and won the National Film Award for Best Actress for the film Mimi, an award she shared with Alia Bhatt. Kathak is a classical dance of north India. Its name comes from katha, meaning story, and it is known for quick footwork, spins (chakkars) and expression; Lucknow, Jaipur and Banaras are its main gharanas. The other three are also classical dances but come from different states: Kuchipudi from Andhra Pradesh, Odissi from Odisha and Bharatanatyam from Tamil Nadu. She is not known as a trained dancer of these forms.
+
+Q 60 | cur | Sports
+In which of the following cities was the final match of the 2022 Vijay Hazare Trophy held?
+(1) Ahmedabad
+(2) Raipur
+(3) Lucknow
+(4) Ranchi
+= 1
+~ The final of the 2022 Vijay Hazare Trophy was played at the Narendra Modi Stadium in Ahmedabad on 2 December 2022. Saurashtra beat Maharashtra by five wickets to win the title. Ruturaj Gaikwad scored a century for Maharashtra, and Sheldon Jackson replied with an unbeaten century for Saurashtra. The Vijay Hazare Trophy is India's domestic one-day (50-over) cricket tournament for state teams and is named after the former India captain Vijay Hazare. Raipur, Lucknow and Ranchi also have large cricket stadiums, but the final of this season was not held in any of them.
+
+Q 61 | sci | Chemistry
+Who started the chemical revolution in the 18th century by naming oxygen and helping to organize chemical nomenclature?
+(1) Dame Kathleen Lonsdale
+(2) Svante August Arrhenius
+(3) Joseph Priestley
+(4) Antoine-Laurent Lavoisier
+= 4
+~ The French scientist Antoine-Laurent Lavoisier gave oxygen its name and showed that burning is a reaction with oxygen, which ended the old phlogiston theory. In 1787 he and his colleagues published a new system for naming chemical substances. He is called the father of modern chemistry and is also linked with the law of conservation of mass. Joseph Priestley discovered the gas in 1774 but called it "dephlogisticated air", so he did not name it oxygen. Svante Arrhenius worked on ions in solutions and won the Nobel Prize in 1903, and Kathleen Lonsdale studied crystals with X-rays in the 20th century.
+
+Q 62 | cur | Sports
+Aman Sehrawat became the first Indian to win a gold medal in World Wrestling Championship in which category?
+(1) U-15
+(2) U-20
+(3) U-23
+(4) U-25
+= 3
+~ Aman Sehrawat won the gold medal in the 57 kg freestyle event at the Under-23 World Wrestling Championships held at Pontevedra in Spain in October 2022. With this he became the first Indian to win a gold medal at the Under-23 World Championships. He comes from Haryana, trained at the Chhatrasal Stadium in Delhi, and later won a bronze medal at the Paris Olympics in 2024. The record is not for the U-20 level, where other Indians such as Deepak Punia and Antim Panghal have won world titles. The U-15 and U-25 options do not match this medal.
+
+Q 63 | cur | Static GK & Culture
+Independence Day is celebrated every year in Pakistan on _______.
+(1) 30 January
+(2) 14 August
+(3) 31 December
+(4) 23 March
+= 2
+~ Pakistan celebrates its Independence Day on 14 August every year, one day before India's Independence Day on 15 August. Both countries came into being through the partition of British India in August 1947 under the Indian Independence Act, 1947. The other dates have different meanings. 23 March is Pakistan Day, which recalls the Lahore Resolution of 1940 and the day Pakistan became a republic in 1956, so it is the option that confuses most students. 30 January is observed in India as Martyrs' Day, the day Mahatma Gandhi was killed in 1948, and 31 December is simply the last day of the year.
+
+Q 64 | ih | Art & Culture
+Which of the following Indian musicians was called 'Mallika-e-Ghazal'?
+(1) Prabha Bharti
+(2) Begum Akhtar
+(3) Chitra Singh
+(4) Farida Khanum
+= 2
+~ Begum Akhtar (1914 to 1974) is remembered as Mallika-e-Ghazal, the queen of ghazal. She was born at Faizabad in Uttar Pradesh, was earlier known as Akhtari Bai Faizabadi, and was a great singer of ghazal, dadra and thumri. She received the Sangeet Natak Akademi Award and, after her death, the Padma Bhushan. Farida Khanum is also a famous ghazal singer and is sometimes given the same title, but she belongs to Pakistan, while the question asks about an Indian musician. Chitra Singh is known for the ghazals she sang with her husband Jagjit Singh, and Prabha Bharti is not known by this title.
+
+Q 65 | cur | Sports
+The word 'yorker' is related to which sport?
+(1) Kho Kho
+(2) Cricket
+(3) Basketball
+(4) Kabaddi
+= 2
+~ A yorker is a type of delivery in cricket. The bowler pitches the ball right at the batter's feet, near the popping crease, so that it is very hard to hit and may go under the bat to the stumps. Fast bowlers such as Lasith Malinga and Jasprit Bumrah are famous for it, especially in the last overs of an innings. The other games have their own terms: Kho Kho has chasers, runners and poles, basketball has dribble, dunk and rebound, and kabaddi has raid, tackle and bonus line. The word yorker is not used in any of them.
+
+Q 66 | eng | Fill in the Blanks & Cloze Test
+Select the most appropriate option to fill in the blank.
+I wish we had _______ come here.
+(1) right
+(2) clear
+(3) never
+(4) agreed
+= 3
+~ 'I wish' followed by the past perfect ('had' + third form) shows regret about something that has already happened. The verb here is 'had come', and the word placed between 'had' and 'come' must be an adverb that suits this regret. 'Never' fits: 'I wish we had never come here' means we did come, and now we are sorry about it. 'Right' and 'clear' do not make sense between 'had' and 'come'. 'Agreed' is itself a third form, so it would need 'to' after it ('had agreed to come here'); without 'to' the sentence is wrong.
+
+Q 67 | eng | Vocabulary
+Select the most appropriate ANTONYM of the given word.
+Carnal
+(1) Material
+(2) Spiritual
+(3) Temporal
+(4) Somatic
+= 2
+~ 'Carnal' means connected with the body and its physical desires, as in 'carnal pleasures'. It comes from a Latin word for flesh. The opposite is 'spiritual', which means connected with the spirit or soul and not with the body. The other three words stand on the same side as 'carnal'. 'Material' means related to physical things and possessions, 'temporal' means worldly or limited by time, and 'somatic' means relating to the body, so it is close to a synonym. The question asks for the antonym, therefore a word near in meaning such as 'somatic' must not be chosen.
+
+Q 68 | eng | Idioms & One-word Substitution
+Select the option that can be used as a one-word substitute for the given group of words.
+Fail to function normally
+(1) Maltreat
+(2) Mangle
+(3) Manipulate
+(4) Malfunction
+= 4
+~ 'Malfunction' means to fail to work in the normal way, as in 'The lift malfunctioned and stopped between two floors'. The prefix 'mal-' means bad or badly, so mal + function gives 'to function badly'. 'Maltreat' has the same prefix, but it means to treat a person or an animal cruelly. 'Mangle' means to crush or twist something so badly that it is spoiled. 'Manipulate' means to handle something with skill, or to control a person in a clever and often unfair way. None of these three says that a machine or system is not working properly.
+
+Q 69 | eng | Idioms & One-word Substitution
+Select the most appropriate meaning of the given phrase.
+All of a sudden
+(1) Intentionally
+(2) Quickly and unexpectedly
+(3) Quickly and Expectedly
+(4) Accidently
+= 2
+~ 'All of a sudden' means suddenly, that is, something happens quickly and without any warning: 'All of a sudden the lights went out.' So both ideas, quick and not expected, must be present, and only option 2 has both. Option 3 is the trap, because it says 'expectedly', which is just the opposite of the second idea. 'Intentionally' means on purpose, with a plan, and the phrase says nothing about planning. 'Accidentally' (printed here as 'Accidently') means by chance or by mistake; a sudden event need not be a mistake, so the meaning is different.
+
+Q 70 | eng | Error Spotting & Sentence Improvement
+The following sentence has been split into four segments. Identify the segment that contains a grammatical error.
+My daughter was / invited to lunch / hosted by the Governor / at his residence.
+(1) at his residence
+(2) invited to lunch
+(3) hosted by the Governor
+(4) My daughter was
+= 2
+~ The error is in 'invited to lunch'; it should be 'invited to a lunch'. Names of meals such as breakfast, lunch and dinner usually take no article when we speak of them in a general way: 'We have lunch at one.' But when the meal is a particular event, or is described by some words, an article is needed. Here the lunch is a formal one 'hosted by the Governor', so we say 'a lunch hosted by the Governor'. The other parts are correct: 'My daughter was' is singular and passive, 'hosted by the Governor' describes the lunch, and 'at his residence' uses the right preposition.
+
+Q 71 | eng | Spelling
+Select the INCORRECTLY spelt word.
+(1) Resist
+(2) Rectifie
+(3) Recruit
+(4) Repulse
+= 2
+~ 'Rectifie' is wrong; the correct spelling is 'rectify', which means to correct something, as in 'Please rectify this mistake'. Verbs of this group end in '-ify': notify, clarify, justify, purify. The letter y changes to 'ie' when -s or -d is added, as in 'rectifies' and 'rectified', and this is why the wrong form looks familiar. The other three words are correctly spelt: 'resist' means to oppose or to hold oneself back, 'recruit' means to take someone into a job or force, and 'repulse' means to drive back or to cause strong dislike.
+
+Q 72 | eng | Spelling
+Select the option that rectifies the spelling of the underlined word in the given sentence.
+The 'maintenence' department did a fabulous job.
+(1) mainteanance
+(2) maintenance
+(3) maintenannce
+(4) meintenance
+= 2
+~ The correct spelling is 'maintenance', which means the work of keeping something in good condition. It comes from the verb 'maintain', but the spelling changes in the middle: 'maintain' has 'tain', while the noun has 'ten' followed by '-ance'. So the word is main + ten + ance. In the sentence it was written with '-ence' at the end, and that is the error. Option 1 puts an extra 'a' after 'te', option 3 has a double 'n' before 'ce', and option 4 begins with 'mein' in place of 'main'. Only option 2 is right in every part.
+
+Q 73 | eng | Vocabulary
+Select the most appropriate synonym of the bracketed word in the following sentence to fill in the blank.
+The novel's intricate plot and rich character development kept readers _______ (committed) from the beginning to the end.
+(1) engaged
+(2) secluded
+(3) detached
+(4) dismantled
+= 1
+~ In this sentence 'committed' means that the readers stayed fully involved in the story. 'Engaged' has the same sense: when a book keeps you engaged, it holds your interest and attention. An intricate plot and rich characters are good reasons for this, so the sentence is complete and natural. 'Secluded' means kept away from other people, as in 'a secluded place'. 'Detached' means separated or not emotionally involved, which is the opposite of the meaning we need. 'Dismantled' means taken apart piece by piece, and it is used for machines, buildings or systems, not for readers.
+
+Q 74 | eng | Idioms & One-word Substitution
+Select the most appropriate meaning of the underlined idiom.
+These things are very 'hard to swallow'.
+(1) difficult to resist
+(2) difficult to speak
+(3) difficult to believe
+(4) difficult to eat
+= 3
+~ The idiom 'hard to swallow' means difficult to believe or accept, as in 'His story about the lost ticket was hard to swallow.' Here 'swallow' is not used for food; it means to accept what someone tells you. Option 4, 'difficult to eat', is the trap, because it takes the words in their plain meaning, while the question asks for the meaning of the idiom. 'Difficult to resist' is used for something very attractive, so it gives a different idea. 'Difficult to speak' is about saying words, not about trusting them. Hence 'difficult to believe' is the right choice.
+
+Q 75 | eng | Idioms & One-word Substitution
+Select the most appropriate idiom to fill in the blank.
+The decision to go on a trip after my vacations was the _______.
+(1) ice on the cake
+(2) icing on the cake
+(3) apple on the cake
+(4) icing on the brownie
+= 2
+~ The fixed idiom is 'the icing on the cake'. It means something extra that makes a good thing even better, just as a layer of sweet icing makes a cake nicer. The vacations were already enjoyable, and the trip after them was an added pleasure, so the idiom suits the sentence. The words of an idiom cannot be changed freely. 'Ice on the cake', 'apple on the cake' and 'icing on the brownie' look similar, but they are not the accepted idiom; each one replaces a word of the original phrase with another. So only option 2 is correct.
+
+Q 76 | eng | Error Spotting & Sentence Improvement
+The following sentence has been split into four segments. Identify the segment that contains a grammatical error.
+The new software / consists from / several features / and tools.
+(1) consists from
+(2) several features
+(3) and tools
+(4) The new software
+= 1
+~ The verb 'consist' takes the preposition 'of' when we name the parts of something, so 'consists from' must be 'consists of'. The correct sentence is: 'The new software consists of several features and tools.' Remember that 'consist of' is never used in the passive; we do not say 'is consisted of'. The other parts are right. 'The new software' is a singular subject and it agrees with 'consists'. 'Several features' has a plural noun after 'several', as it should. 'And tools' simply joins a second plural noun to the first. A similar expression is 'is composed of', which also takes 'of'.
+
+Q 77 | eng | Idioms & One-word Substitution
+Select the most appropriate idiom to fill in the blank.
+It's easy to say that you'll start exercising every day, but it is _______.
+(1) like fish out of water
+(2) easier said than done
+(3) crying wolf
+(4) going the extra mile
+= 2
+~ 'Easier said than done' means that it is simple to talk about something but much harder to actually do it. The sentence gives this very contrast: it is easy to say that you will exercise daily, 'but' doing it is difficult. So option 2 fits exactly. 'Like a fish out of water' describes a person who feels uncomfortable in a strange place or situation. 'Crying wolf' means raising a false alarm again and again, so that nobody believes you when there is real danger. 'Going the extra mile' means making more effort than is expected. None of these shows the gap between words and action.
+
+Q 78 | eng | Spelling
+Select the INCORRECTLY spelt word.
+(1) Paralycis
+(2) Lyricist
+(3) Indigestion
+(4) Patron
+= 1
+~ 'Paralycis' is wrong; the correct spelling is 'paralysis', with an 's' and not a 'c' after the 'y'. It means the loss of the power to move a part of the body. Many nouns that came from Greek end in '-sis', for example analysis, basis, crisis and thesis, and this helps in remembering the spelling. The other words are correct. A 'lyricist' is a person who writes the words of songs, and there the 'c' is right because the word is built on 'lyric'. 'Indigestion' is trouble in digesting food, and a 'patron' is a person who supports an artist, a cause or an institution.
+
+Q 79 | eng | Vocabulary
+Select the most appropriate ANTONYM of the word given in brackets to fill in the blank.
+Uncle Joe is _______ (reputable) for spending 10 years of his youth in prison due to armed robbery.
+(1) mournful
+(2) anxious
+(3) well-known
+(4) notorious
+= 4
+~ 'Reputable' means having a good name and being respected. Its opposite must show a bad name. 'Notorious' means famous for something bad, and it is normally followed by 'for', as in 'notorious for spending 10 years in prison'. A man jailed for armed robbery is known for a bad reason, so the word suits both the grammar and the meaning. 'Well-known' is the trap: it only means known to many people and does not say that the reason is bad, so it is not an antonym of 'reputable'. 'Mournful' means very sad and 'anxious' means worried; these are feelings and have nothing to do with reputation.
+
+Q 80 | eng | Error Spotting & Sentence Improvement
+Parts of the following sentence have been given as options. Select the option that contains an error.
+If you work hard, you secure good marks.
+(1) good marks
+(2) If you
+(3) work hard
+(4) you secure
+= 4
+~ This is a first conditional sentence, which speaks of a likely result in the future. In it, the 'if' part is in the simple present and the main part takes 'will' + first form of the verb. So 'you secure' should be 'you will secure': 'If you work hard, you will secure good marks.' The other parts are correct. 'If you' begins the condition, 'work hard' is rightly in the simple present, and 'good marks' is the right object. The present tense in both parts is used only for facts that are always true, as in 'If you heat ice, it melts'; getting good marks is a likely result, not such a fixed fact.
+
+Q 81 | eng | Idioms & One-word Substitution
+Select the option that can be used as a one-word substitute for the given group of words.
+A person who is skilled in making maps
+(1) Calligrapher
+(2) Curator
+(3) Cacographer
+(4) Cartographer
+= 4
+~ A 'cartographer' is a person who draws or makes maps, and the art of making maps is called 'cartography'. Think of 'carto' as chart or map and '-grapher' as one who writes or draws. The other words look or sound similar but have different meanings. A 'calligrapher' is skilled in beautiful handwriting. A 'cacographer' is just the opposite, a person with bad handwriting or bad spelling. A 'curator' is the person in charge of the objects kept in a museum or an art gallery. Since the given words speak of making maps, only option 4 is right.
+
+Q 82 | eng | Idioms & One-word Substitution
+Select the option that can be used as a one-word substitute for the underlined group of words.
+Sita loves her 'glass container in which she has many fish.'
+(1) aquarium
+(2) cannister
+(3) planetarium
+(4) museum
+= 1
+~ An 'aquarium' is a glass tank filled with water in which fish and other water animals are kept. The word is built on 'aqua', the Latin word for water. A building where people go to see such fish is also called an aquarium. A 'canister' (printed here as 'cannister') is a small, usually metal, box with a lid, used for keeping things like tea or for holding gas. A 'planetarium' is a building where the movements of stars and planets are shown on a dome-shaped ceiling. A 'museum' is a place where objects of historical, scientific or artistic value are kept and shown to the public.
+
+Q 83 | eng | Error Spotting & Sentence Improvement
+Select the most appropriate option that can rectify the underlined segment in the given sentence. If there is no need to rectify it, select 'no rectification needed'.
+His claim to be the 'smartly' kid in the school was a bit hyperbole!
+(1) no rectification needed
+(2) smartest
+(3) smarter
+(4) smart
+= 2
+~ 'Smartly' is an adverb, but the word before the noun 'kid' must be an adjective. The article 'the' and the phrase 'in the school' show that one child is being compared with all the others, so the superlative form is needed: 'the smartest kid in the school'. 'Smarter' is the comparative form and is used when only two are compared, usually with 'than'. 'Smart' is a plain adjective; 'the smart kid in the school' makes no comparison, so the claim would not be a hyperbole, that is, an exaggeration. As 'smartly' is wrong, 'no rectification needed' cannot be the answer.
+
+Q 84 | eng | Idioms & One-word Substitution
+Select the option that can be used as a one-word substitute for the given group of words.
+Easily set on fire
+(1) Innocuous
+(2) Ingrained
+(3) Inflammable
+(4) Inimical
+= 3
+~ 'Inflammable' means easily set on fire, as petrol and cooking gas are. The word is related to 'inflame', which means to set on fire. Be careful with it: here 'in-' does not mean 'not', so 'inflammable' and 'flammable' mean the same thing, and the opposite is 'non-flammable'. The other options also begin with 'in' but have different meanings. 'Innocuous' means harmless. 'Ingrained' is used for a habit or belief that is deeply fixed and hard to change. 'Inimical' means unfriendly or harmful, as in 'conditions inimical to growth'. None of these three has anything to do with catching fire.
+
+Q 85 | eng | Error Spotting & Sentence Improvement
+The following sentence has been split into four segments. Identify the segment that contains an error.
+She has / bought / a car / two years ago.
+(1) She has
+(2) bought
+(3) two years ago
+(4) a car
+= 1
+~ The words 'two years ago' name a finished time in the past. With such time words (ago, yesterday, last week, in 2010) we use the simple past, not the present perfect. So 'has' must be removed, and the correct sentence is: 'She bought a car two years ago.' The error is therefore in the segment 'She has'. 'Bought' is right, because it is also the simple past form of 'buy'. 'A car' has the correct article, and 'two years ago' is a correct time phrase. The present perfect would be right only without a finished time, as in 'She has bought a car.'
+
+Q 86 | eng | Fill in the Blanks & Cloze Test
+In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.
+Students put their heart and soul into studies while (1) _______ for examinations. They prepare the syllabus by giving many revisions, making important points on flash cards, preparing notes throughout the year. They read reference books in order to score good marks in the examination. This is the demanding (2) _______ of all the students who are appearing in the examinations. But, most students feel tensed on the day before an examination. Everyone is in a state of (3) _______ as to what questions would be asked in the paper and whether they could write their answers properly to get good marks. Such overthinking is the cause of (4) _______ which definitely affects their performance. They should revise the subject regularly and should not keep their doubts pending. This will not create a (5) _______ of backlog and they will get sufficient time to resolve their problem.
+Select the most appropriate option to fill in blank number 1.
+(1) calculating
+(2) guiding
+(3) producing
+(4) preparing
+= 4
+~ The usual expression is 'prepare for an examination'. The blank is followed by 'for examinations', and the next sentences describe revising the syllabus, making flash cards and writing notes, which are all parts of preparation. So 'while preparing for examinations' is correct in both grammar and meaning. 'Calculating' means working out with numbers or judging something, and it does not describe study for a test. 'Guiding' means showing someone the way; that is what a teacher does, not what students do for their own examinations. 'Producing' means making something and needs an object after it, so 'producing for examinations' gives no sense.
+
+Q 87 | eng | Fill in the Blanks & Cloze Test
+In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.
+Students put their heart and soul into studies while (1) _______ for examinations. They prepare the syllabus by giving many revisions, making important points on flash cards, preparing notes throughout the year. They read reference books in order to score good marks in the examination. This is the demanding (2) _______ of all the students who are appearing in the examinations. But, most students feel tensed on the day before an examination. Everyone is in a state of (3) _______ as to what questions would be asked in the paper and whether they could write their answers properly to get good marks. Such overthinking is the cause of (4) _______ which definitely affects their performance. They should revise the subject regularly and should not keep their doubts pending. This will not create a (5) _______ of backlog and they will get sufficient time to resolve their problem.
+Select the most appropriate option to fill in blank number 2.
+(1) principle
+(2) method
+(3) routine
+(4) habit
+= 3
+~ 'This' points back to the things just described: many revisions, flash cards, notes throughout the year and reference books. A set of activities that a person does regularly is called a 'routine', and 'a demanding routine' is a natural phrase for a daily plan that needs a lot of time and effort. So 'the demanding routine of all the students' fits best. A 'principle' is a rule or belief that guides a person, not a set of tasks. A 'method' is one particular way of doing something. A 'habit' is a single thing done often, almost without thinking, and we do not usually call a habit 'demanding'.
+
+Q 88 | eng | Fill in the Blanks & Cloze Test
+In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.
+Students put their heart and soul into studies while (1) _______ for examinations. They prepare the syllabus by giving many revisions, making important points on flash cards, preparing notes throughout the year. They read reference books in order to score good marks in the examination. This is the demanding (2) _______ of all the students who are appearing in the examinations. But, most students feel tensed on the day before an examination. Everyone is in a state of (3) _______ as to what questions would be asked in the paper and whether they could write their answers properly to get good marks. Such overthinking is the cause of (4) _______ which definitely affects their performance. They should revise the subject regularly and should not keep their doubts pending. This will not create a (5) _______ of backlog and they will get sufficient time to resolve their problem.
+Select the most appropriate option to fill in blank number 3.
+(1) confidence
+(2) hesitation
+(3) assurance
+(4) uncertainty
+= 4
+~ The sentence before says that most students feel tensed on the day before an examination. They do not know what questions will be asked or whether they can write the answers properly. Not being sure about something is 'uncertainty', and 'a state of uncertainty as to what...' is a natural expression. 'Confidence' and 'assurance' both mean feeling sure, which is the opposite of what the passage says. 'Hesitation' is the closest trap, but it means pausing before you do or say something. Here the students are not pausing before an action; they simply do not know what will come in the paper.
+
+Q 89 | eng | Fill in the Blanks & Cloze Test
+In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.
+Students put their heart and soul into studies while (1) _______ for examinations. They prepare the syllabus by giving many revisions, making important points on flash cards, preparing notes throughout the year. They read reference books in order to score good marks in the examination. This is the demanding (2) _______ of all the students who are appearing in the examinations. But, most students feel tensed on the day before an examination. Everyone is in a state of (3) _______ as to what questions would be asked in the paper and whether they could write their answers properly to get good marks. Such overthinking is the cause of (4) _______ which definitely affects their performance. They should revise the subject regularly and should not keep their doubts pending. This will not create a (5) _______ of backlog and they will get sufficient time to resolve their problem.
+Select the most appropriate option to fill in blank number 4.
+(1) anxiety
+(2) agitation
+(3) peace
+(4) comfort
+= 1
+~ The passage speaks of 'such overthinking', and says that its result 'definitely affects their performance'. Overthinking about an examination makes students worried and nervous, and the word for this worried feeling about what may happen is 'anxiety'. 'Peace' and 'comfort' are pleasant states; overthinking does not cause them, and they would not harm the performance. 'Agitation' is the nearest wrong option. It means a disturbed or restless state that shows in a person's behaviour, and it is also used for a public protest. For the quiet worry that comes before an examination, 'anxiety' is the more exact and usual word, so option 1 is the best choice.
+
+Q 90 | eng | Fill in the Blanks & Cloze Test
+In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.
+Students put their heart and soul into studies while (1) _______ for examinations. They prepare the syllabus by giving many revisions, making important points on flash cards, preparing notes throughout the year. They read reference books in order to score good marks in the examination. This is the demanding (2) _______ of all the students who are appearing in the examinations. But, most students feel tensed on the day before an examination. Everyone is in a state of (3) _______ as to what questions would be asked in the paper and whether they could write their answers properly to get good marks. Such overthinking is the cause of (4) _______ which definitely affects their performance. They should revise the subject regularly and should not keep their doubts pending. This will not create a (5) _______ of backlog and they will get sufficient time to resolve their problem.
+Select the most appropriate option to fill in blank number 5.
+(1) burden
+(2) mass
+(3) weight
+(4) power
+= 1
+~ 'Backlog' means work that has piled up because it was not done in time. Such pending work feels like a load on the student, and the natural phrase is 'a burden of backlog'. The passage says that if students revise regularly and clear their doubts, this burden will not be created and they will get enough time. 'Mass' means a large quantity of matter, and 'weight' means how heavy a thing is; both are used mainly for physical things and do not go well with 'create' and 'backlog' here. 'Power' means strength or control, and pending work gives no power to anyone, so it does not suit the sentence.

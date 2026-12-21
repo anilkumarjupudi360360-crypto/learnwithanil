@@ -1,0 +1,878 @@
+# SSC Multi-Tasking (Non-Technical) Staff and Havaldar (CBIC & CBN) Examination 2023, held 14 September 2023, Shift 1 (9:00 AM). 90 questions in two sessions: Session I Numerical & Mathematical Ability (Q1–20) and Reasoning (Q21–40); Session II General Awareness (Q41–65) and English (Q66–90).
+# Source: SSC's own question paper as candidates print it from SSC's portal (the response sheet, copy via Physics Wallah's Drive); answers are the options SSC marked correct on that sheet (answer-key stage). The sheet was in English; the Hindi is Learn with Anil's translation. Explanations by Learn with Anil.
+
+Q 1 | qa | Time, Work, Speed & Distance
+A and B can do a piece of work in 30 days and 40 days, respectively. They began the work together but after a certain time, A leaves off and B completed the remaining work in 25 days. After how many days did A leave?
+(1) 6 3/7
+(2) 5 3/7
+(3) 5 2/7
+(4) 6 1/7
+= 1
+~ Take the total work as 120 units, the LCM of 30 and 40. A does 120 ÷ 30 = 4 units a day and B does 120 ÷ 40 = 3 units a day. In the last 25 days B works alone and finishes 25 × 3 = 75 units. So the work done by A and B together before A left is 120 − 75 = 45 units. Together they do 4 + 3 = 7 units a day, so the time is 45 ÷ 7 = 6 3/7 days. Hence A left after 6 3/7 days. Check: 45/7 × 7 + 75 = 120 units, the whole work.
+
+Q 2 | qa | Time, Work, Speed & Distance
+6 skilled workers can complete a work in 4 days. After three days 3 more skilled workers joined them. How many days will they now take to complete the remaining work?
+(1) 2/3
+(2) 1/2
+(3) 1/3
+(4) 3/4
+= 1
+~ Measure the work in worker-days. The total work is 6 × 4 = 24 worker-days. In the first three days, 6 workers complete 6 × 3 = 18 worker-days of work. The work left is 24 − 18 = 6 worker-days. Now 3 more workers join, so there are 6 + 3 = 9 workers. The time they need is 6 ÷ 9 = 2/3 day. We can check it another way: 6 workers would need 1 more day, and with 9 workers the time becomes 1 × 6/9 = 2/3 day. So the remaining work takes 2/3 day.
+
+Q 3 | qa | Ratio, Average & Mixtures
+In a class of boys and girls, the number of girls is twice the number of boys. If 20 more boys join the class, the ratio of girls and boys is 1 : 1. How many total students were there in the class initially?
+(1) 60
+(2) 75
+(3) 45
+(4) 90
+= 1
+~ Let the number of boys at first be x. Then the number of girls is 2x. When 20 more boys join, the boys become x + 20, while the girls stay 2x. The new ratio is 1 : 1, which means the two numbers are equal: 2x = x + 20, so x = 20. Therefore there were 20 boys and 2 × 20 = 40 girls at the start, and the class had 20 + 40 = 60 students. Check: after 20 boys join there are 40 boys and 40 girls, which is 1 : 1. The total 80 after joining is not asked.
+
+Q 4 | qa | Percentage, Profit & Interest
+Atul sells goods to a customer at a profit of P%. If the cost price of the goods for the customer is ₹1,50,000 and Atul makes a profit of ₹30,000, then what is the value of P?
+(1) 22
+(2) 25
+(3) 20
+(4) 28
+= 2
+~ The price the customer pays is Atul's selling price, so SP = ₹1,50,000. Atul's profit is ₹30,000, so his own cost price is 1,50,000 − 30,000 = ₹1,20,000. Profit per cent is always worked out on the cost price of the seller: P = (30,000 ÷ 1,20,000) × 100 = 1/4 × 100 = 25. So P = 25. The common mistake is to divide the profit by ₹1,50,000, which gives 20. That is the profit on the selling price, not on the cost price, so 20 is only a trap option.
+
+Q 5 | qa | Ratio, Average & Mixtures
+Mixture 1 with a volume of 8 litres has 80% milk and Mixture 2 with a volume of 6 litres has 60% milk. Both the mixtures are mixed. Find the percentage of milk in the final mixture.
+(1) 600/7
+(2) 500/9
+(3) 500/7
+(4) 800/9
+= 3
+~ Find the milk in each mixture first. Milk in Mixture 1 = 80% of 8 = 6.4 litres. Milk in Mixture 2 = 60% of 6 = 3.6 litres. Total milk = 6.4 + 3.6 = 10 litres. Total volume = 8 + 6 = 14 litres. So the percentage of milk = (10 ÷ 14) × 100 = 1000/14 = 500/7, which is about 71.4%. The answer must lie between 60% and 80%, and nearer to 80% because Mixture 1 has more volume. 600/7 (about 85.7%) and 800/9 (about 88.9%) are above 80%, and 500/9 (about 55.6%) is below 60%, so they cannot be right.
+
+Q 6 | qa | Data Interpretation & Statistics
+Study the given table and answer the question that follows.
+The table shows the number of students appeared and passed in different fields in a University.
+Years | Medical Appeared | Medical Passed | Engineering Appeared | Engineering Passed | Commerce Appeared | Commerce Passed | Management Appeared | Management Passed
+2010 | 300 | 250 | 460 | 256 | 380 | 352 | 365 | 322
+2011 | 345 | 320 | 440 | 365 | 401 | 354 | 314 | 314
+2012 | 280 | 240 | 384 | 327 | 460 | 400 | 378 | 344
+2013 | 310 | 230 | 390 | 290 | 430 | 392 | 387 | 353
+2014 | 450 | 380 | 415 | 358 | 388 | 352 | 270 | 227
+2015 | 380 | 286 | 486 | 456 | 366 | 315 | 290 | 257
+What percentage of total students appearing in 2011, appeared in the medical field?
+(1) 23%
+(2) 21%
+(3) 20%
+(4) 25%
+= 1
+~ Use only the 'Appeared' columns of the row for 2011. Medical = 345, Engineering = 440, Commerce = 401 and Management = 314. Total students who appeared in 2011 = 345 + 440 + 401 + 314 = 1500. The share of the medical field = (345 ÷ 1500) × 100 = 345 ÷ 15 = 23%. So the answer is 23%. Be careful not to use the 'Passed' columns or the row of another year. A quick check: 20% of 1500 is 300 and 25% of 1500 is 375, so 345 must lie between them, and 3% more than 20% is 45 more, which gives 345 exactly.
+
+Q 7 | qa | Time, Work, Speed & Distance
+A thief is spotted by a policeman from a distance of 250 m. When the policeman starts chase, the thief also starts running. Assuming that the speed of the thief is 10 km/h and that of the policeman is 12.5 km/h. How far will have the thief run before he is caught?
+(1) 3 km
+(2) 1 km
+(3) 4 km
+(4) 2 km
+= 2
+~ Both run in the same direction, so the gap closes at the difference of their speeds: 12.5 − 10 = 2.5 km/h. The gap is 250 m = 0.25 km. Time taken to catch the thief = 0.25 ÷ 2.5 = 0.1 hour, which is 6 minutes. In this time the thief runs 10 × 0.1 = 1 km. So the thief will have run 1 km before he is caught. Check: the policeman runs 12.5 × 0.1 = 1.25 km in the same time, which is 1 km plus the 0.25 km gap at the start. Remember to change metres into kilometres before dividing.
+
+Q 8 | qa | Number System & Simplification
+Simplify: 6 4/5 ÷ [4 1/4 ÷ {5 1/3 × 3/8 + (3 1/2 + 2/3) × 4/5}]
+(1) 8 8/15
+(2) 7 8/25
+(3) 8 8/25
+(4) 7 8/15
+= 1
+~ Follow BODMAS and open the innermost bracket first. 3 1/2 + 2/3 = 7/2 + 2/3 = 21/6 + 4/6 = 25/6. Then 25/6 × 4/5 = 100/30 = 10/3. Next, 5 1/3 × 3/8 = 16/3 × 3/8 = 2. The curly bracket becomes 2 + 10/3 = 16/3. The square bracket is 4 1/4 ÷ 16/3 = 17/4 × 3/16 = 51/64. Finally, 6 4/5 ÷ 51/64 = 34/5 × 64/51. Since 34/51 = 2/3, this is (2 × 64)/(5 × 3) = 128/15 = 8 8/15. So the answer is 8 8/15.
+
+Q 9 | qa | Time, Work, Speed & Distance
+Amit drove for 6 hours at a speed of 60 miles per hour and for 6 hours at 40 miles per hour. What was his average speed (in miles per hour) for the whole journey?
+(1) 48
+(2) 44
+(3) 46
+(4) 50
+= 4
+~ Average speed = total distance ÷ total time. Distance in the first part = 60 × 6 = 360 miles. Distance in the second part = 40 × 6 = 240 miles. Total distance = 360 + 240 = 600 miles and total time = 6 + 6 = 12 hours. So the average speed = 600 ÷ 12 = 50 miles per hour. When the two times are equal, the average speed is simply the mean of the two speeds: (60 + 40)/2 = 50. The formula 2xy/(x + y), which gives 48, is used only when the two distances are equal, so 48 is a trap here.
+
+Q 10 | qa | Percentage, Profit & Interest
+A jewel was sold passing through 3 hands and on the whole, its price is raised by 80%. The first seller earns 20% profit and the second seller earns 25% profit, respectively. Find the percentage of profit earned by the third seller.
+(1) 20%
+(2) 10%
+(3) 15%
+(4) 5%
+= 1
+~ Let the first price of the jewel be ₹100. The whole rise is 80%, so the final price is ₹180. The first seller earns 20%, so he sells it at 100 × 120/100 = ₹120. The second seller earns 25% on ₹120, so he sells it at 120 × 125/100 = ₹150. The third seller buys it at ₹150 and sells it at ₹180, so his profit is ₹30. Profit per cent = (30 ÷ 150) × 100 = 20%. Check: 1.2 × 1.25 × 1.2 = 1.8, which is a rise of 80%. We cannot just subtract 20 + 25 from 80, because each profit is on a new cost price.
+
+Q 11 | qa | Percentage, Profit & Interest
+A certain sum is invested at a simple interest rate of 12% per annum for a certain period of time. If the sum becomes four times the principal at the end of the period, what is the duration of the investment?
+(1) 22 years
+(2) 24 years
+(3) 25 years
+(4) 20 years
+= 3
+~ Let the principal be P. The amount at the end is 4P, so the simple interest is 4P − P = 3P. The formula is SI = (P × R × T)/100. Putting the values, 3P = (P × 12 × T)/100. P cancels, so T = 300 ÷ 12 = 25 years. A quick way to see it: the interest needed is 300% of the principal and each year brings 12%, so the time is 300 ÷ 12 = 25 years. The common mistake is to take the interest as 4P instead of 3P, forgetting that the amount already includes the principal.
+
+Q 12 | qa | Percentage, Profit & Interest
+Mr. Kalra borrowed ₹1,35,000 to meet the expenses of his son's education. If the rate of interest is 12% per annum compounded annually, then how much amount will he have to make after 2 years and 3 months to settle the account?
+(1) ₹1,74,424.32
+(2) ₹1,50,640.40
+(3) ₹1,49,920.32
+(4) ₹1,74,760
+= 1
+~ Interest is compounded for the 2 full years, and for the remaining 3 months simple interest is charged on the amount reached. After 1 year: 1,35,000 × 1.12 = ₹1,51,200. After 2 years: 1,51,200 × 1.12 = ₹1,69,344. Three months is 3/12 = 1/4 year, so the rate for this part is 12 ÷ 4 = 3%. Interest for 3 months = 3% of 1,69,344 = ₹5,080.32. Total amount = 1,69,344 + 5,080.32 = ₹1,74,424.32. The two options near ₹1,50,000 are too small, because the amount crosses ₹1,51,000 after the first year itself.
+
+Q 13 | qa | Number System & Simplification
+The ratio of two numbers is 7 : 11 and their LCM is 462. What is the difference between these two numbers?
+(1) 24
+(2) 26
+(3) 30
+(4) 28
+= 1
+~ Let the two numbers be 7x and 11x, where x is their HCF. As 7 and 11 have no common factor, the LCM of the numbers is 7 × 11 × x = 77x. We are given 77x = 462, so x = 462 ÷ 77 = 6. The numbers are 7 × 6 = 42 and 11 × 6 = 66. Their difference is 66 − 42 = 24, which is also (11 − 7) × 6 = 24. Check: 42 = 2 × 3 × 7 and 66 = 2 × 3 × 11, so the LCM is 2 × 3 × 7 × 11 = 462. The difference must be a multiple of 4, so 26 and 30 are not possible.
+
+Q 14 | qa | Mensuration
+The diameter of the base of a cylindrical vessel is 30 cm and its height is 56 cm. Find its curved surface area (in cm^2).
+(1) 6080
+(2) 6280
+(3) 5280
+(4) 5080
+= 3
+~ The curved surface area of a cylinder is 2πrh. As 2r is the diameter d, this is the same as πdh. Here d = 30 cm and h = 56 cm. Taking π = 22/7, the curved surface area = 22/7 × 30 × 56. Since 56 ÷ 7 = 8, it becomes 22 × 30 × 8 = 5280 cm^2. With the radius 15 cm we get the same result: 2 × 22/7 × 15 × 56 = 5280. Only the curved part is asked, so the area of the circular base is not added. A common mistake is to use 30 cm as the radius, which doubles the answer.
+
+Q 15 | qa | Mensuration
+The length, breadth and height of a cuboid are in the ratio of 6 : 4 : 3. If the total surface area of the cuboid is 972 cm^2, what is the length (in cm) of the diagonal of the cuboid?
+(1) 5√65
+(2) 3√61
+(3) 3√65
+(4) 5√61
+= 2
+~ Let the length, breadth and height be 6x, 4x and 3x. Total surface area = 2(lb + bh + hl) = 2(24x^2 + 12x^2 + 18x^2) = 2 × 54x^2 = 108x^2. So 108x^2 = 972, which gives x^2 = 9 and x = 3. The sides are 18 cm, 12 cm and 9 cm. The diagonal of a cuboid = √(l^2 + b^2 + h^2) = √(324 + 144 + 81) = √549 = √(9 × 61) = 3√61 cm. A shorter way: the diagonal = x√(36 + 16 + 9) = x√61, and with x = 3 it is 3√61 cm.
+
+Q 16 | qa | Ratio, Average & Mixtures
+Three numbers are in the ratio 1 : 2 : 3. By adding 5 to each of the numbers then the ratio changes to 2 : 3 : 4. The smallest number is:
+(1) 5
+(2) 15
+(3) 12
+(4) 20
+= 1
+~ Let the numbers be x, 2x and 3x. After adding 5 to each, they become x + 5, 2x + 5 and 3x + 5, and their ratio is 2 : 3 : 4. Take the first two: (x + 5)/(2x + 5) = 2/3. Cross-multiplying, 3x + 15 = 4x + 10, so x = 5. The numbers are 5, 10 and 15, and the smallest is 5. Check: adding 5 gives 10, 15 and 20, and 10 : 15 : 20 = 2 : 3 : 4, which matches the question. The option 15 is the largest of the three numbers, not the smallest, so read the last line with care.
+
+Q 17 | qa | Data Interpretation & Statistics
+The following pie-charts show the distribution of students of graduate and post-graduate levels in five different institutes in a city.
+What is the total number of students from institutes A, C and E at the graduate level and from institutes B and D at the post-graduate level?
+(1) 390000
+(2) 300900
+(3) 300090
+(4) 309000
+= 4
+! img/mts23a-q17.png
+~ Read the shares from the two pie charts. At the graduate level the total is 284000, and A, C and E have 35%, 25% and 15%. Their joint share is 35 + 25 + 15 = 75%, so their students are 75% of 284000 = 213000. At the post-graduate level the total is 240000, and B and D have 18% and 22%. Their joint share is 18 + 22 = 40%, so their students are 40% of 240000 = 96000. The required total = 213000 + 96000 = 309000. Adding the percentages first saves time. The other options use nearly the same digits in a different order, so write the zeros with care.
+
+Q 18 | qa | Time, Work, Speed & Distance
+The distance between two towns is covered in 9 hours at a speed of 60 kmph. By how much should the speed (in km/h) be increased so that 1 hour of the travelling time is saved?
+(1) 7.5
+(2) 10
+(3) 15
+(4) 12.5
+= 1
+~ First find the distance between the towns: distance = speed × time = 60 × 9 = 540 km. To save 1 hour, the journey must be finished in 9 − 1 = 8 hours. The speed needed is 540 ÷ 8 = 67.5 km/h. So the speed must be increased by 67.5 − 60 = 7.5 km/h. We can also see it by ratio: the time changes in the ratio 9 : 8, so the speed changes in the ratio 8 : 9, and 60 × 9/8 = 67.5. The question asks for the increase and not for the new speed, so the answer is 7.5.
+
+Q 19 | qa | Time, Work, Speed & Distance
+A man decided to cover 7.5 km in 72 minutes. He decided to cover two thirds of the distance at 5 km/h and the remaining at some different speed. Find the speed after two third distance has been covered.
+(1) 14.3 km/h
+(2) 15.5 km/h
+(3) 12.5 km/h
+(4) 10 km/h
+= 3
+~ Two thirds of the distance is 7.5 × 2/3 = 5 km. At 5 km/h this part takes 5 ÷ 5 = 1 hour, that is 60 minutes. The distance left is 7.5 − 5 = 2.5 km and the time left is 72 − 60 = 12 minutes = 12/60 = 1/5 hour. So the speed needed for the remaining part is 2.5 ÷ 1/5 = 2.5 × 5 = 12.5 km/h. Check: at 12.5 km/h, 2.5 km takes 2.5 ÷ 12.5 = 0.2 hour = 12 minutes, and 60 + 12 = 72 minutes in all. At 10 km/h it would take 15 minutes, which is too long.
+
+Q 20 | qa | Percentage, Profit & Interest
+Rickey spends 35% of his salary on groceries, 15% on loans, 14% on electricity bills and 6% on miscellaneous. If his savings at the end of a month are ₹2,400, then his salary per month (in ₹) is:
+(1) 8,000
+(2) 5,828
+(3) 4,000
+(4) 6,000
+= 1
+~ All the percentages are taken on the same salary, so they can be added directly. Total spending = 35 + 15 + 14 + 6 = 70% of the salary. The savings are therefore 100 − 70 = 30% of the salary. We are given that 30% of the salary = ₹2,400. So 1% of the salary = 2,400 ÷ 30 = ₹80, and the full salary = 80 × 100 = ₹8,000. Check: 70% of ₹8,000 is ₹5,600, and 8,000 − 5,600 = ₹2,400, which is the given saving. With ₹6,000 the saving would be only ₹1,800, so that option does not fit.
+
+Q 21 | rea | Syllogism & Statements
+Read the given statements and conclusions carefully. You have to take the given statements to be true even if they seem to be at variance from commonly known facts. You have to decide which conclusion/s logically follow/s from the given statements.
+Statements: All trucks are bikes. All bikes are carts. Some carts are pens.
+Conclusion I: Some trucks are carts.
+Conclusion II: No bikes are pens.
+(1) Only conclusion (II) is follow.
+(2) Both conclusions (I) and (II) are follow.
+(3) Neither conclusion (I) nor (II) is follow.
+(4) Only conclusion (I) is follow.
+= 4
+~ All trucks are bikes and all bikes are carts, so the circle of trucks lies inside bikes, and bikes lies inside carts. This means all trucks are carts, and so "Some trucks are carts" is also true. Conclusion I follows. The third statement only says that some carts are pens. Those carts may or may not be bikes, because nothing is said about bikes and pens together. So "No bikes are pens" is only a possibility and not a certainty, and Conclusion II does not follow. Only Conclusion I follows, which is option 4.
+
+Q 22 | rea | Mathematical Operations
+What will come in the place of '?' in the following equation, if '+' and '−' are interchanged and '×' and '÷' are interchanged?
+357 × 7 + 19 ÷ 2 − 38 = ?
+(1) 51
+(2) 71
+(3) 61
+(4) 41
+= 1
+~ First change the signs as told: × becomes ÷, + becomes −, ÷ becomes ×, and − becomes +. The equation 357 × 7 + 19 ÷ 2 − 38 now reads 357 ÷ 7 − 19 × 2 + 38. By the BODMAS rule, do division and multiplication first: 357 ÷ 7 = 51 and 19 × 2 = 38. The expression becomes 51 − 38 + 38. Subtracting 38 and then adding 38 cancel each other, so the value is 51. Hence option 1 is correct, and 71, 61 and 41 do not match the result.
+
+Q 23 | rea | Analogy & Classification
+RN 12 is related to PL 16 in a certain way. In the same way, EJ 17 is related to CH 21. To which of the following is FL 15 related to following the same logic?
+(1) DJ 19
+(2) HN 18
+(3) CI 20
+(4) DK 19
+= 1
+~ Compare the two given pairs. In RN 12 → PL 16, R goes 2 places back to P, N goes 2 places back to L, and the number goes up by 4 (12 + 4 = 16). In EJ 17 → CH 21, E − 2 = C, J − 2 = H and 17 + 4 = 21, so the rule is the same. Apply it to FL 15: F − 2 = D, L − 2 = J and 15 + 4 = 19. The answer is DJ 19. DK 19 has a wrong second letter, CI 20 moves the letters 3 places back, and HN 18 moves them forward.
+
+Q 24 | rea | Non-verbal Reasoning
+Which figure should replace the question mark (?) if the following figure series were to be continued?
+(1) Figure 1
+(2) Figure 2
+(3) Figure 3
+(4) Figure 4
+= 3
+! img/mts23a-q24.png
+~ The changes repeat in turn: the move from figure 1 to 2 is the same as from figure 3 to 4, so the move from figure 4 to 5 must be the same as from figure 2 to 3. From figure 2 to 3 the symbols move like this: top left → bottom middle, top right → bottom right, centre → top right, bottom left → centre, bottom middle → top left, bottom right → bottom left. Do this to figure 4: 9 goes to bottom middle, X to bottom right, B to top right, T to the centre, the star to top left and L to bottom left. This is Figure 3.
+
+Q 25 | rea | Series
+Select the combination of letters that when sequentially placed in the blanks of the given series will make it logically complete.
+PYJ_ S_LM _YNM YY_M B_RM
+(1) PMGHY
+(2) HAPPY
+(3) MHAPV
+(4) MYVPY
+= 4
+~ The series has five groups of four letters. Look at the letters place by place. First letters: P, S, _, Y, B move 3 places forward each time, so the missing one is V (P, S, V, Y, B). Second letters: Y, _, Y, Y, _ are always Y. Third letters: J, L, N, _, R move 2 places forward, so the missing one is P. Fourth letters are always M. The complete series is PYJM SYLM VYNM YYPM BYRM. The blanks in order are M, Y, V, P, Y, that is MYVPY, option 4. The other options break the pattern at the first or second blank.
+
+Q 26 | rea | Series
+What should come in place of '?' in the given series?
+3 21 111 561 2811 ?
+(1) 12952
+(2) 13468
+(3) 14061
+(4) 12786
+= 3
+~ Each number is multiplied by 5 and then 6 is added. Check: 3 × 5 + 6 = 21, 21 × 5 + 6 = 111, 111 × 5 + 6 = 561 and 561 × 5 + 6 = 2811. So the next number is 2811 × 5 + 6 = 14055 + 6 = 14061. The differences show the same thing: 18, 90, 450 and 2250 are each 5 times the one before, so the next difference is 11250, and 2811 + 11250 = 14061. The correct answer is option 3.
+
+Q 27 | rea | Series
+Select the combination of letters that when sequentially placed in the blanks of the given series, will complete the series.
+_ FFEF _ _ FF _ F _
+(1) EEEFE
+(2) EFFEF
+(3) EFEEF
+(4) EFFEE
+= 3
+~ The series has 12 places, so try dividing it into groups of three: _FF, EF_, _FF, _F_. The second group begins with E and the first and third groups end with FF, so the repeating group is EFF. Fill the blanks: the first is E (EFF), the second is F (EFF), the third is E (EFF), and the fourth and fifth are E and F (EFF). The complete series is EFF EFF EFF EFF. The letters used in order are E, F, E, E, F, that is EFEEF, option 3. With the other options the group EFF does not repeat all through.
+
+Q 28 | rea | Syllogism & Statements
+Read the given statements and conclusions carefully. You have to take the given statements to be true even if they seem to be at variance from commonly known facts. You have to decide which conclusion/s logically follow/s from the given statements.
+Statements: Some chargers are metal. All metal are hard. Some hard are stools.
+Conclusion I: All chargers are metal.
+Conclusion II: Some stools are hard.
+(1) Both conclusions (I) and (II) are follow.
+(2) Neither conclusion (I) nor (II) is follow.
+(3) Only conclusion (I) is follow.
+(4) Only conclusion (II) is follow.
+= 4
+~ The first statement says only that some chargers are metal. From "some" we cannot say "all", because there may be chargers that are not metal. So Conclusion I does not follow. The third statement says some hard things are stools. A "some" statement can always be turned round: if some hard are stools, then some stools are hard. So Conclusion II follows directly. The second statement, all metal are hard, is not needed for either conclusion. Hence only Conclusion II follows, which is option 4.
+
+Q 29 | rea | Arrangement & Puzzles
+Kiran, Pihu, Siya, Leena, Reena and Jiya are sitting around a circular table facing the centre.
+Kiran sits 3rd to the right of Pihu. Siya sits 2nd to the right of Kiran. Leena sits 3rd to the left of Siya. Reena is an immediate neighbour of Leena.
+Who sits to the immediate left of Jiya?
+(1) Leena
+(2) Siya
+(3) Pihu
+(4) Kiran
+= 4
+~ When people face the centre, the right side is anticlockwise. Number the six seats 1 to 6 anticlockwise and put Pihu on seat 1. Kiran is 3rd to her right, so seat 4. Siya is 2nd to the right of Kiran, so seat 6. Leena is 3rd to the left of Siya, so seat 3. Reena sits next to Leena, on seat 2 or 4; seat 4 is taken by Kiran, so Reena is on seat 2. The seat left is 5, for Jiya. The left side is clockwise, so the immediate left of seat 5 is seat 4, which is Kiran. Siya is on Jiya's immediate right.
+
+Q 30 | rea | Mathematical Operations
+If 'I' stands for '+', 'J' stands for '×', 'K' stands for '÷' and 'L' stands for '−', what will come in place of the question mark (?) in the following equation?
+(95 K 19) J 7 L 15 I (10 J 4) = ?
+(1) 50
+(2) 40
+(3) 70
+(4) 60
+= 4
+~ Put the signs in place of the letters: K is ÷, J is ×, L is − and I is +. The equation becomes (95 ÷ 19) × 7 − 15 + (10 × 4). Solve the brackets first: 95 ÷ 19 = 5 and 10 × 4 = 40. Now it is 5 × 7 − 15 + 40. Multiply next: 5 × 7 = 35. Then 35 − 15 = 20 and 20 + 40 = 60. So the value is 60, option 4. The other options, 50, 40 and 70, come only if a step or a sign is taken wrongly.
+
+Q 31 | rea | Non-verbal Reasoning
+Select the option figure in which the given figure (X) is embedded as its part (rotation is NOT allowed).
+(1) Figure 1
+(2) Figure 2
+(3) Figure 3
+(4) Figure 4
+= 2
+! img/mts23a-q31.png
+~ Figure (X) is a square standing on its corner with a bent, two-headed arrow inside it. One arrow head fits into the top corner and the other into the left corner, and no part of the arrow goes outside the square. In Figure 2 the same square and arrow lie in the middle of the lines, in the same position and direction, so (X) is embedded there. In Figure 1 the arrow heads come out of the square. In Figure 3 the arrow is turned to another direction. In Figure 4 the arrow is shifted down and cuts the lower left side. So option 2 is correct.
+
+Q 32 | rea | Analogy & Classification
+428 is related to 317 following a certain logic. Following the same logic, 285 is related to 174. To which of the following is 597 related to, following the same logic?
+(1) 386
+(2) 368
+(3) 468
+(4) 486
+= 4
+~ Find the difference in each given pair: 428 − 317 = 111 and 285 − 174 = 111. So the second number is 111 less than the first, which also means every digit goes down by 1 (4, 2, 8 becomes 3, 1, 7). Apply the same rule to 597: 597 − 111 = 486. The answer is 486, option 4. Check the others: 597 − 386 = 211, 597 − 368 = 229 and 597 − 468 = 129, so none of them keeps the difference of 111.
+
+Q 33 | rea | Analogy & Classification
+Select the set in which the numbers are related in the same way as are the numbers of the following sets.
+(NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding / subtracting / multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed)
+(14, 42, 7)
+(12, 34, 5)
+(1) 43, 144, 29
+(2) 17, 102, 5
+(3) 25, 131, 2
+(4) 36, 702, 2
+= 1
+~ In the given sets the middle number is twice the sum of the first and third numbers. (14 + 7) × 2 = 21 × 2 = 42 and (12 + 5) × 2 = 17 × 2 = 34. Now test the options. Option 1: (43 + 29) × 2 = 72 × 2 = 144, which matches. Option 2: (17 + 5) × 2 = 44, not 102. Option 3: (25 + 2) × 2 = 54, not 131. Option 4: (36 + 2) × 2 = 76, not 702. Only the set 43, 144, 29 follows the same rule, so option 1 is correct.
+
+Q 34 | rea | Miscellaneous Reasoning
+If 5th May 2010 is Wednesday, then what will be the day of the week on 5th June 2022?
+(1) Tuesday
+(2) Monday
+(3) Wednesday
+(4) Sunday
+= 4
+~ Count the odd days, that is, the days left over after full weeks. From 5 May 2010 to 5 May 2022 there are 12 years. Each year gives 1 odd day, and the leap days of 29 February 2012, 2016 and 2020 give 3 more, so the total is 12 + 3 = 15. Dividing 15 by 7 leaves 1, so 5 May 2022 is one day after Wednesday, that is Thursday. From 5 May to 5 June there are 31 days, and 31 leaves 3 when divided by 7. Thursday + 3 days = Sunday. So 5 June 2022 is a Sunday, option 4.
+
+Q 35 | rea | Series
+What should come in place of the question mark (?) in the given series based on the English alphabetical order?
+YFD, VJA, SNX, PRU, ?
+(1) MXS
+(2) MVR
+(3) NWS
+(4) NWR
+= 2
+~ Look at each letter place separately. First letters: Y, V, S, P go 3 places back each time, so the next is M. Second letters: F, J, N, R go 4 places forward each time, so the next is V. Third letters: D, A, X, U go 3 places back each time (from A, three back is X, going round from the start to Z), so the next is R. Together they make MVR, option 2. MXS has the first letter right but the other two wrong, while NWS and NWR begin with N in place of M.
+
+Q 36 | rea | Series
+What should come in place of ? in the given series?
+26 37 59 92 136 ?
+(1) 192
+(2) 191
+(3) 190
+(4) 193
+= 2
+~ Find the differences between the numbers next to each other: 37 − 26 = 11, 59 − 37 = 22, 92 − 59 = 33 and 136 − 92 = 44. The differences are 11, 22, 33 and 44, the multiples of 11 in order. So the next difference is 55, and the missing number is 136 + 55 = 191. This is option 2. The numbers 192, 190 and 193 are close to it, but they would need differences of 56, 54 and 57, which are not multiples of 11.
+
+Q 37 | rea | Non-verbal Reasoning
+Select the correct mirror image of the given figure when the mirror is placed at MN as shown below.
+(1) Figure 1
+(2) Figure 2
+(3) Figure 3
+(4) Figure 4
+= 4
+! img/mts23a-q37.png
+~ The mirror MN stands upright on the right side of K g 4 b 2 a. In such a mirror left and right change places, but top and bottom stay as they are. So the order turns round, with "a" coming first and "K" last, and each letter or digit is also reversed sideways: b looks like d, and 2 and 4 face the other way. Only Figure 4 shows all of this correctly. In Figure 1 the b still looks like b. In Figure 2 the b looks like q, which means it has been turned upside down. In Figure 3 the 2 is not reversed. So option 4 is correct.
+
+Q 38 | rea | Series
+What should come in place of '?' in the given series?
+14 85 511 3067 18403 ?
+(1) 110279
+(2) 110581
+(3) 110119
+(4) 110419
+= 4
+~ Each number is multiplied by 6 and then 1 is added. Check: 14 × 6 + 1 = 85, 85 × 6 + 1 = 511, 511 × 6 + 1 = 3067 and 3067 × 6 + 1 = 18403. So the next number is 18403 × 6 + 1 = 110418 + 1 = 110419. This is option 4. The differences also support it: 71, 426, 2556 and 15336 are each 6 times the one before, so the next difference is 92016, and 18403 + 92016 = 110419.
+
+Q 39 | rea | Coding-Decoding
+In a certain code language, 'NAIL' is coded as '2637' and 'LANE' is coded as '3278'. What is the code for 'E' in the given code language?
+(1) 8
+(2) 7
+(3) 2
+(4) 3
+= 1
+~ Compare the letters of the two words and the digits of the two codes. NAIL and LANE have three letters in common: N, A and L. The codes 2637 and 3278 also have three digits in common: 2, 3 and 7. So 2, 3 and 7 stand for N, A and L in some order. The letter left in NAIL is I and the digit left in 2637 is 6, so I = 6. The letter left in LANE is E and the digit left in 3278 is 8, so E = 8. Hence option 1 is correct; 7, 2 and 3 belong to N, A and L.
+
+Q 40 | rea | Coding-Decoding
+In a certain code language, 'MENTOR' is coded as 'EMOUPS' and 'OCTAGON' is coded as 'COUBHPO'. What is the code for 'PENCIL' in the given code language?
+(1) EPLICN
+(2) LINCENP
+(3) PLICNE
+(4) EPODJM
+= 4
+~ In MENTOR → EMOUPS, the first two letters M and E change places to give EM, and each of the other letters moves one place forward: N→O, T→U, O→P, R→S. OCTAGON → COUBHPO follows the same rule: OC becomes CO, and T→U, A→B, G→H, O→P, N→O. Now code PENCIL: PE becomes EP, and N→O, C→D, I→J, L→M. The code is EPODJM, option 4. The other options only use the letters of PENCIL again in a mixed order, and the letters are not moved forward.
+
+Q 41 | sci | Physics
+Identify the vector quantity among these listed physical quantities?
+(1) Energy
+(2) Mass
+(3) Density
+(4) Gravitational Intensity
+= 4
+~ A vector quantity has both magnitude and direction, while a scalar quantity has only magnitude. Gravitational intensity at a point is the gravitational force acting on a unit mass placed there. Force is a vector, so force divided by mass is also a vector; it points towards the body that causes the field, and its unit is newton per kilogram. Energy, mass and density are fully described by a number and a unit. Energy is measured in joules, mass in kilograms, and density is mass divided by volume, that is, one scalar divided by another. So these three are scalars.
+
+Q 42 | cur | Awards, Books & Persons
+‘The Palace of Illusions’, a rendition of the Hindu epic ‘Mahabharata’, was written by which of the following novelists?
+(1) Chitra Banerjee Divakaruni
+(2) Pratibha Ray
+(3) Devi Yesodharan
+(4) Indu Sundaresan
+= 1
+~ ‘The Palace of Illusions’, published in 2008, is a novel by the Indian-American writer Chitra Banerjee Divakaruni. It retells the Mahabharata from the point of view of Draupadi, who is called Panchaali in the book. The same author wrote ‘The Mistress of Spices’ and ‘The Forest of Enchantments’, which retells the Ramayana through Sita. Pratibha Ray is an Odia writer whose novel ‘Yajnaseni’ is also about Draupadi, so this option can confuse students. Devi Yesodharan wrote ‘Empire’, a novel set in the Chola period. Indu Sundaresan is known for ‘The Twentieth Wife’, a novel about Nur Jahan.
+
+Q 43 | cur | National
+G Krishnakumar was appointed chairman of which of the following in 2023?
+(1) Oil and Natural Gas Corporation Limited
+(2) Indian Oil Corporation Limited
+(3) Bharat Petroleum Corporation Limited
+(4) Hindustan Petroleum Corporation Limited
+= 3
+~ G Krishnakumar took charge as Chairman and Managing Director of Bharat Petroleum Corporation Limited (BPCL) in March 2023. Before this he was an executive director in the same company, where he had worked for more than three decades. BPCL is a public sector oil refining and marketing company under the Ministry of Petroleum and Natural Gas, with its head office in Mumbai. The other three options are also public sector companies of the oil and gas sector: ONGC mainly explores and produces crude oil and natural gas, while Indian Oil and Hindustan Petroleum refine and sell petroleum products. He was not appointed to head any of these three.
+
+Q 44 | ih | Modern India
+_______ was the first Indian woman to write an autobiography and also the first to do so in Bengali in her book titled ‘Aamar Jiban’, which was published in 1876.
+(1) Rassundari Devi
+(2) Manikuntala Sen
+(3) Sarala Devi Chaudhurani
+(4) Santisudha Ghosh
+= 1
+~ Rassundari Devi wrote ‘Aamar Jiban’ (My Life), published in 1876. It is regarded as the first full-length autobiography in the Bengali language. She lived in an orthodox household in East Bengal where girls were not taught to read, so she learnt to read secretly in her kitchen, and later learnt to write too. Her book describes the daily life and hard work of women in such homes. Sarala Devi Chaudhurani founded the Bharat Stree Mahamandal in 1910; her autobiography ‘Jibaner Jharapata’ came much later. Manikuntala Sen was a communist leader of Bengal, and Santisudha Ghosh was a freedom fighter and writer; both belong to the twentieth century.
+
+Q 45 | cur | Static GK & Culture
+Where is the Vivekanand Rock Memorial situated?
+(1) Port Blair
+(2) Vishakhapatnam
+(3) Kanyakumari
+(4) Chennai
+= 3
+~ The Vivekananda Rock Memorial stands on a rocky islet in the sea, a short distance from the shore at Kanyakumari in Tamil Nadu, the southern tip of the Indian mainland. Swami Vivekananda is said to have meditated on this rock in December 1892, before he went to Chicago for the Parliament of Religions in 1893. The memorial was opened in 1970, and Eknath Ranade led the work of building it. The tall statue of the Tamil poet Thiruvalluvar stands on the rock next to it. Port Blair is known for the Cellular Jail, Visakhapatnam is a port city of Andhra Pradesh, and Chennai is the capital of Tamil Nadu.
+
+Q 46 | ih | Modern India
+Under which Act was the rule of British Crown established over India?
+(1) Government of India Act 1833
+(2) Charter Act of 1813
+(3) Regulating Act of 1773
+(4) Government of India Act 1858
+= 4
+~ After the Revolt of 1857, the British Parliament passed the Government of India Act 1858. It ended the rule of the East India Company and transferred the government of India to the British Crown. A Secretary of State for India, helped by a council of 15 members, was put in charge in London, and the Governor-General also got the title of Viceroy; Lord Canning was the first. The other Acts came while the Company was still ruling. The Regulating Act of 1773 was the first step to control the Company, the Act of 1813 ended its monopoly of trade with India except in tea and trade with China, and the Act of 1833 ended its trading work.
+
+Q 47 | geo | Indian Geography
+The Kolar region of Karnataka is famous for which mineral from the following?
+(1) Coal
+(2) Gold
+(3) Petroleum
+(4) Copper
+= 2
+~ Kolar district in south-eastern Karnataka is famous for the Kolar Gold Fields (KGF), which were among the deepest gold mines in the world. Large-scale mining began there in the 1880s under the British firm John Taylor and Sons, and the mines were closed in 2001 because the cost of mining had become too high. Karnataka is still the leading gold-producing state of India, mainly because of the Hutti mines in Raichur district. Coal comes mainly from states such as Jharkhand, Odisha and Chhattisgarh. Petroleum is found in Assam, Gujarat, Rajasthan and Mumbai High. Copper is mined at Khetri in Rajasthan and Malanjkhand in Madhya Pradesh.
+
+Q 48 | ih | Art & Culture
+Match the following performances of Indian naatya, which were presented by the means of variegated components:
+1) Angika (a) costumes and make-up
+2) Vachika (b) depiction of mental or psychological states
+3) Aharya (c) spoken words
+4) Sattvika (d) gestures and other bodily movements
+(1) 1-c, 2-b, 3-d, 4-a
+(2) 1-a, 2-b, 3-d, 4-c
+(3) 1-d, 2-c, 3-a, 4-b
+(4) 1-c, 2-a, 3-b, 4-d
+= 3
+~ Bharata's Natyashastra describes four kinds of abhinaya, that is, four ways in which an actor or dancer conveys meaning to the audience. Angika comes from ‘anga’ (body) and uses gestures and movements of the body, so 1-d. Vachika comes from ‘vak’ or ‘vachan’ (speech) and uses spoken words, dialogue and song, so 2-c. Aharya is the external part, that is, costumes, ornaments, make-up and stage setting, so 3-a. Sattvika shows inner mental and emotional states through signs such as tears, trembling and change of voice, so 4-b. The correct set is therefore 1-d, 2-c, 3-a, 4-b, and no other option has all four pairs right.
+
+Q 49 | cur | Sports
+In Fencing, a contest between the two fencers is known as:
+(1) bout
+(2) remise
+(3) parry
+(4) riposte
+= 1
+~ In fencing, a contest between two fencers is called a bout. It is fought on a long narrow strip called the piste, with one of three weapons: foil, epee or sabre. The other three options are names of actions within a bout. A parry is a defensive action in which the fencer blocks the opponent's blade with his or her own. A riposte is the attack made by a fencer immediately after a successful parry. A remise is a second attack made at once, without drawing back the arm, after the first attack has missed or has been parried. So only ‘bout’ means the contest itself.
+
+Q 50 | cur | Sports
+In which year has the Government of India instituted Arjuna Award to recognise outstanding achievement in national sports events?
+(1) 1961
+(2) 1963
+(3) 1964
+(4) 1962
+= 1
+~ The Arjuna Award was instituted by the Government of India in 1961 to honour outstanding performance in sports. It is named after Arjuna, the great archer of the Mahabharata, and is given every year by the Ministry of Youth Affairs and Sports. The winner receives a statuette of Arjuna, a certificate and a cash prize. The years 1962, 1963 and 1964 are therefore wrong. Other national sports honours came later: the Dronacharya Award for coaches began in 1985, and the highest sports award, now named after Major Dhyan Chand and earlier called the Rajiv Gandhi Khel Ratna, began in 1991-92.
+
+Q 51 | cur | Static GK & Culture
+‘Atla Taddi’, a festival celebrated by married and unmarried women alike to seek the blessings of Devi Gauri for a long and happy married life and a suitable groom, respectively, is celebrated in _______.
+(1) Andhra Pradesh
+(2) Kerala
+(3) Chhattisgarh
+(4) Odisha
+= 1
+~ Atla Taddi is a traditional festival of Telugu women, so among the given states it belongs to Andhra Pradesh; it is also kept in Telangana. It falls on the third day after the full moon in the Telugu month of Ashwayuja, around October. Married women fast for the long life and good health of their husbands, and unmarried girls pray to Goddess Gauri for a good husband. The name comes from ‘atlu’, the small dosas that are offered to the goddess and shared, and ‘taddi’, the third day. It is often compared with Karva Chauth of North India. It is not a traditional festival of Kerala, Chhattisgarh or Odisha.
+
+Q 52 | cur | Sports
+PT Usha was elected as the president of which association in December 2022?
+(1) Indian Olympic Association
+(2) Haryana Olympic Association
+(3) National Rifle Association of India
+(4) Badminton Association of India
+= 1
+~ PT Usha was elected unopposed as president of the Indian Olympic Association (IOA) in December 2022. She became the first woman to hold this post. The IOA is the body that selects and sends Indian teams to the Olympic, Asian and Commonwealth Games. PT Usha, the athlete from Kerala known as the ‘Payyoli Express’, missed a bronze medal in the 400 metres hurdles at the 1984 Los Angeles Olympics by one-hundredth of a second. She was also nominated to the Rajya Sabha in 2022. The Haryana Olympic Association is only a state body, while the National Rifle Association and the Badminton Association each look after a single sport.
+
+Q 53 | eco | Schemes & Welfare
+According to NITI Aayog's first Multidimensional Poverty Index (MPI) 2021 report, which state ranks first in India?
+(1) Jharkhand
+(2) Chhattisgarh
+(3) Bihar
+(4) Uttar Pradesh
+= 3
+~ NITI Aayog released India's first national Multidimensional Poverty Index report in November 2021. It was based on the National Family Health Survey of 2015-16 and measured poverty in three areas: health, education and standard of living. Bihar had the highest share of multidimensionally poor people, 51.91 per cent of its population, so it stood first, which here means the poorest. Jharkhand came second with 42.16 per cent and Uttar Pradesh third with 37.79 per cent. Chhattisgarh had a lower share, a little under 30 per cent. Kerala had the lowest poverty, only 0.71 per cent. Remember that the first rank in this list is not a good rank.
+
+Q 54 | pol | Judiciary & Constitutional Bodies
+What is the full form of UPSC?
+(1) United Public Security Commission
+(2) United Power & Security Commission
+(3) Union Private Service Committee
+(4) Union Public Service Commission
+= 4
+~ UPSC stands for Union Public Service Commission. It is a constitutional body; Articles 315 to 323 of the Constitution deal with the public service commissions of the Union and the states. It conducts examinations for appointment to the services of the Union, such as the IAS, IPS and IFS, and advises the government on recruitment and disciplinary matters. Its chairman and members are appointed by the President of India. A public service commission was first set up in October 1926. The other options are made-up names: the letter U stands for Union and not United, S stands for Service and not Security, and C stands for Commission and not Committee.
+
+Q 55 | ih | Art & Culture
+To which of the state does Sattriya classical dance belong?
+(1) Maharashtra
+(2) Madhya Pradesh
+(3) Karnataka
+(4) Assam
+= 4
+~ Sattriya is a classical dance of Assam. It grew out of the Vaishnava bhakti movement of the saint and reformer Srimanta Sankardev in the fifteenth and sixteenth centuries. It takes its name from the ‘sattras’, the Vaishnava monasteries of Assam, where monks performed it as part of worship. The Sangeet Natak Akademi recognised it as a classical dance in 2000. Maharashtra is known for Lavani, a folk dance, and Karnataka for Yakshagana, a form of dance-drama. Madhya Pradesh has several folk and tribal dances, and Khajuraho in that state holds a famous dance festival, but none of the recognised classical dances is named as belonging to it.
+
+Q 56 | ih | Art & Culture
+Who among the following was a renowned dancer and the first person from Odisha to receive ‘Padma Vibhushan’ in 2000?
+(1) Prabhat Swain
+(2) Gangadhar Pradhan
+(3) Mayadhar Raut
+(4) Kelucharan Mohapatra
+= 4
+~ Guru Kelucharan Mohapatra (1926-2004) was the great Odissi dancer and teacher who helped to revive this classical dance and make it popular in the twentieth century. He received the Padma Vibhushan in 2000 and is described as the first person from Odisha to get this award. He had earlier received the Padma Shri and the Padma Bhushan. Sanjukta Panigrahi, Sonal Mansingh and Madhavi Mudgal were among his well-known students. Mayadhar Raut and Gangadhar Pradhan were also respected Odissi gurus, and both received the Padma Shri, but not the Padma Vibhushan. Prabhat Swain is not known as a winner of this award either.
+
+Q 57 | ih | Art & Culture
+Which musical instrument does N Rajam play?
+(1) Sitar
+(2) Violin
+(3) Santoor
+(4) Guitar
+= 2
+~ N Rajam is a famous Indian violinist who plays Hindustani classical music. She is known for bringing the ‘gayaki ang’, the singing style, to the violin, so that the instrument sounds like a human voice. She learnt music from her father A Narayana Iyer and from Pandit Omkarnath Thakur, and taught at Banaras Hindu University. She has received the Padma Shri and the Padma Bhushan. The other instruments are linked with other artists: the sitar with Pandit Ravi Shankar and Vilayat Khan, the santoor with Pandit Shivkumar Sharma, and the guitar in Indian classical music with Brij Bhushan Kabra and Vishwa Mohan Bhatt.
+
+Q 58 | eco | Money, Banking & Finance
+Which of the following is NOT a function of money?
+(1) Barter system
+(2) Store of value
+(3) Unit of account
+(4) Medium of exchange
+= 1
+~ The barter system is the direct exchange of goods for goods without using money, for example rice for cloth. It is a system that existed before money, so it cannot be a function of money. It worked only when each person wanted what the other had, which is called the double coincidence of wants, and money removed this difficulty. The other three options are real functions of money. As a medium of exchange, money is accepted in buying and selling. As a unit of account, it measures the value of all goods in one common unit. As a store of value, it lets people save purchasing power for the future.
+
+Q 59 | geo | Indian Geography
+According to the Census of India 2011, what was the population density recorded in Bihar?
+(1) 1106 persons/km^2
+(2) 980 persons/km^2
+(3) 1050persons/km^2
+(4) 1320 persons/km^2
+= 1
+~ Population density is the number of people living in one square kilometre; it is found by dividing the total population by the area. According to the Census of 2011, Bihar had a density of 1106 persons per square kilometre, the highest among all the states of India. West Bengal came next with 1028, followed by Kerala with 860. The average for India was 382. Arunachal Pradesh had the lowest density, only 17. If the union territories are included, Delhi was the most crowded, with more than 11,000 persons per square kilometre. The figures 980, 1050 and 1320 are not the census density of Bihar.
+
+Q 60 | sci | Biology
+Carbohydrates are utilised by the human body in the form of:
+(1) glucose
+(2) nucleotides
+(3) fibre
+(4) amino acids
+= 1
+~ Digestion breaks carbohydrates such as starch and sugar into simple sugars, mainly glucose. Glucose passes from the small intestine into the blood and reaches the cells, where it is broken down in respiration to release energy. Extra glucose is stored in the liver and muscles as glycogen, and the hormone insulin helps to control its level in the blood. The other options do not fit. Amino acids are the units into which proteins are broken down. Nucleotides are the building units of DNA and RNA. Fibre, such as cellulose, is a carbohydrate that the human body cannot digest; it does not give glucose but helps food to move through the bowel.
+
+Q 61 | ih | Art & Culture
+Which Indian musician is associated with the tabla?
+(1) Ustad Bismillah Khan
+(2) Zakir Hussain
+(3) Pandit Ravishankar
+(4) Ilaiyaraja
+= 2
+~ Zakir Hussain (1951-2024) was a world-famous tabla player and the son of another tabla master, Ustad Alla Rakha. He made the tabla popular across the world by playing with Indian classical artists as well as Western musicians, for example in the group Shakti. He received the Padma Vibhushan in 2023 and also won Grammy Awards. The other musicians are linked with other fields. Ustad Bismillah Khan played the shehnai and received the Bharat Ratna in 2001. Pandit Ravi Shankar was a sitar player and received the Bharat Ratna in 1999. Ilaiyaraaja is a composer of film music, mainly in Tamil and other South Indian languages.
+
+Q 62 | ih | Modern India
+On whose advice did Gandhiji spend a year travelling around British India to know the people of India?
+(1) Krishnashankar Pandya
+(2) Mohammad Ali Jinnah
+(3) Shrimad Rajchandra
+(4) Gopal Krishna Gokhale
+= 4
+~ Mahatma Gandhi returned to India from South Africa in January 1915. Gopal Krishna Gokhale, whom he regarded as his political guru, advised him to spend a year travelling around British India to know the land and its people before taking part in politics. Gandhiji followed this advice; his first major public appearance was at the opening of Banaras Hindu University in February 1916, and the Champaran Satyagraha followed in 1917. Shrimad Rajchandra was a Jain thinker who guided Gandhiji in spiritual matters, but he had died in 1901. Mohammad Ali Jinnah was a political leader of that time and did not give this advice, and neither did Krishnashankar Pandya.
+
+Q 63 | eco | Planning, Growth & Budget
+Which deficit indicates the borrowing requirements of the government?
+(1) Capital deficit
+(2) Revenue deficit
+(3) Primary deficit
+(4) Fiscal deficit
+= 4
+~ Fiscal deficit is the total expenditure of the government minus its total receipts other than borrowings. It is the gap that the government has to fill by borrowing, so it shows its total borrowing requirement for the year. Revenue deficit is the excess of revenue expenditure over revenue receipts; it shows that the government's regular income does not cover its day-to-day spending. Primary deficit is fiscal deficit minus interest payments, so it shows the borrowing needed for purposes other than paying interest on old loans. Capital deficit is not one of the standard deficit measures shown in the Union Budget. In the Budget, fiscal deficit is usually stated as a percentage of GDP.
+
+Q 64 | pol | Constitution & Rights
+Which of the following fundamental duties was added to the Indian Constitution by the 86th Constitutional Amendment Act, 2002?
+(1) To abide by the Constitution and respect its ideals and institutions, the National Flag and the National Anthem
+(2) To protect and to improve the natural environment including forests, lakes, rivers and wildlife, and to have compassion for living creatures
+(3) To provide opportunities for education to his/her child or, as the case may be, ward between the age of six and fourteen years
+(4) To cherish and follow the noble ideals which inspired our national struggle for freedom
+= 3
+~ The 86th Amendment Act of 2002 added the eleventh fundamental duty as clause (k) of Article 51A. It asks every parent or guardian to provide opportunities for education to a child or ward between six and fourteen years of age. The same amendment inserted Article 21A, which makes free and compulsory education a fundamental right for children of this age group, and changed Article 45 to cover early childhood care. The other three options are among the first ten duties, which were added by the 42nd Amendment in 1976 on the recommendation of the Swaran Singh Committee: respect for the Constitution is clause (a), the ideals of the freedom struggle clause (b), and protection of the environment clause (g).
+
+Q 65 | geo | World & Physical Geography
+Which of the following rocks is formed during rock metamorphism?
+(1) Slate
+(2) Conglomerate
+(3) Sandstone
+(4) Basalt
+= 1
+~ Metamorphic rocks are formed when existing rocks are changed by great heat and pressure inside the Earth without melting completely. Slate is a metamorphic rock formed from shale or clay, and it splits easily into thin flat sheets, which is why it is used for roofing. Other examples are marble, formed from limestone, and quartzite, formed from sandstone. Conglomerate and sandstone are sedimentary rocks: conglomerate is made of rounded pebbles cemented together, and sandstone of sand grains cemented together. Basalt is an igneous rock formed when lava cools quickly at the surface; the Deccan Traps of India are made mainly of it. So only slate is formed by metamorphism.
+
+Q 66 | eng | Fill in the Blanks & Cloze Test
+Select the most appropriate option to fill in the blank.
+Dr. APJ Abdul Kalam was a great man with a high level of _______.
+(1) intelligent humour
+(2) wise boredom
+(3) intellect
+(4) clever fatigue
+= 3
+~ The phrase 'a high level of' needs a noun that names a quality which can be high or low and which suits a great man. 'Intellect' means the power to think, reason and understand, so 'a high level of intellect' is natural and praises Dr. Kalam as a scientist and thinker. 'Wise boredom' and 'clever fatigue' join words that do not belong together, because boredom and tiredness cannot be wise or clever and are not reasons to call someone great. 'Intelligent humour' is a possible phrase, but it speaks of a style of joking, not of the quality that made him great, so it does not suit the sentence.
+
+Q 67 | eng | Spelling
+The following sentence contains some errors. Select the option that correctly rectifies the error.
+The forses that genarate conditions conduciive to crime and riiots are stronger in urban communities than in rurral areas.
+(1) The forsec that genarate conditions conduciive to crime and riots are stronger in urban communities than in rurall areas.
+(2) The forces that genereta conditions conducieve to crime and riotts are stronger in urban communities than in rural areas.
+(3) The forces that generate conditions conducive to crime and riots are stronger in urban communities than in rural areas.
+(4) The forces that genarete conditions conduciive to crime and riots are stronger in urban communities than in ruraal areas.
+= 3
+~ The sentence has five spelling errors: 'forses', 'genarate', 'conduciive', 'riiots' and 'rurral'. The correct spellings are forces, generate, conducive, riots and rural, and only option 3 has all five right. Option 1 still has 'forsec', 'genarate', 'conduciive' and 'rurall'. Option 2 corrects 'forces' and 'rural' but writes 'genereta', 'conducieve' and 'riotts'. Option 4 has 'genarete', 'conduciive' and 'ruraal'. 'Conducive to' means helping something to happen. In such questions, check one difficult word at a time and strike off each option where it is wrong; here 'generate' alone is enough to leave only option 3.
+
+Q 68 | eng | Idioms & One-word Substitution
+Select the most appropriate option that can substitute the underlined segment in the given sentence.
+I found my teacher's points 'casual and informal' in the group discussion.
+(1) flesh and blood
+(2) free and easy
+(3) foot the bill
+(4) fair and square
+= 2
+~ The idiom 'free and easy' means relaxed, casual and informal, not bound by strict rules, so it can replace 'casual and informal' without changing the meaning. 'Flesh and blood' means one's close family, or human nature with its weaknesses. 'Foot the bill' means to pay for something, usually for other people as well, and being a verb phrase it does not even fit the grammar here. 'Fair and square' means honestly and according to the rules, as in 'We won the match fair and square'. It looks tempting because it could describe a teacher's points, but it says nothing about being informal.
+
+Q 69 | eng | Idioms & One-word Substitution
+Select the word which means the same as the group of words given.
+One who is all powerful.
+(1) Omnipresent
+(2) Omnipotent
+(3) Optimist
+(4) Omniscient
+= 2
+~ 'Omnipotent' means having unlimited power, able to do anything. It comes from the Latin 'omni' (all) and 'potent' (powerful), so it is the exact word for 'one who is all powerful'. The other two 'omni' words are the usual traps: 'omnipresent' means present everywhere at the same time, and 'omniscient' means knowing everything ('scient' is linked with knowing, as in science). An 'optimist' is a person who always looks at the bright side and expects good results. It only begins with the same letter and has nothing to do with power.
+
+Q 70 | eng | Error Spotting & Sentence Improvement
+Select the most appropriate option that can substitute the underlined segment in the given sentence.
+Ramesh 'is owning' a beautiful house in Noida.
+(1) did owned
+(2) owns
+(3) has owning
+(4) was owned
+= 2
+~ 'Own' is a stative verb: it shows possession, which is a state and not an action in progress. Such verbs (own, have, belong, know, believe, like) are normally not used in the continuous form, so 'is owning' is wrong. The simple present is needed for a present fact, and with the singular subject 'Ramesh' the verb takes -s: 'Ramesh owns a beautiful house in Noida.' 'Did owned' is wrong because 'did' is followed by the base form 'own'. 'Has owning' is wrong because 'has' needs a past participle. 'Was owned' is passive and would mean that somebody owned Ramesh.
+
+Q 71 | eng | Error Spotting & Sentence Improvement
+Parts of the following sentence have been given as options. Select the option that contains an error.
+When Nisha will have finished her task?
+(1) have
+(2) When Nisha will
+(3) finished
+(4) her task
+= 2
+~ This is a direct question, so the helping verb must come before the subject. The order is: question word + helping verb + subject + main verb. The part 'When Nisha will' keeps the order of a statement, so the error lies there; it should be 'When will Nisha'. The correct sentence is 'When will Nisha have finished her task?' The other parts are right: 'have' and the past participle 'finished' together with 'will' make the future perfect tense, and 'her task' is the correct object. In the future perfect only the first helping verb, 'will', moves before the subject; 'have' stays after it.
+
+Q 72 | eng | Error Spotting & Sentence Improvement
+Select the most appropriate option that can substitute the underlined segment in the given sentence.
+He 'push the bushes' aside and went a little farther.
+(1) pushed with bush
+(2) pushing the bush
+(3) pushes in bush
+(4) pushed the bushes
+= 4
+~ Two actions joined by 'and' and done one after the other by the same person should be in the same tense. The second verb is 'went', which is past, so the first must also be past: 'He pushed the bushes aside and went a little farther.' 'Push' is wrong anyway, because the singular subject 'He' cannot take it in the present tense. 'Pushed with bush' has the right tense, but the 'with' and the missing article spoil the meaning. 'Pushing the bush' has no helping verb, so it cannot act as the main verb. 'Pushes in bush' is in the present tense and also adds a wrong preposition.
+
+Q 73 | eng | Idioms & One-word Substitution
+Select the option that can be used as a one-word substitute for the given group of words.
+Copying someone else's work and trying to submit it as your own
+(1) Plagiarism
+(2) Polygamy
+(3) Preamble
+(4) Extempore
+= 1
+~ 'Plagiarism' means taking another person's words, ideas or work and presenting them as one's own, which is exactly what the given phrase says. The verb is 'plagiarise' and the person who does it is a 'plagiarist'. 'Polygamy' is the custom of having more than one wife or husband at the same time. A 'preamble' is an introduction to a document or speech, such as the Preamble to the Constitution of India. 'Extempore' describes a speech or performance given without any preparation. None of these three has any link with copying, so option 1 is the only answer.
+
+Q 74 | eng | Idioms & One-word Substitution
+Select the most appropriate meaning of the given idiom.
+Beauty of it
+(1) Make things worse
+(2) Cause for dispute
+(3) Quite ordinary
+(4) Good points
+= 4
+~ When we say 'the beauty of it is that...', we point out what is especially good or useful about something. For example, 'The beauty of it is that you can work from home' means that this is its great advantage. So 'good points' is the closest meaning. 'Make things worse' is the sense of idioms such as 'add fuel to the fire'. 'Cause for dispute' is the sense of 'a bone of contention' or 'an apple of discord'. 'Quite ordinary' is the sense of 'run of the mill', and it is almost the opposite of a special quality that one praises.
+
+Q 75 | eng | Vocabulary
+Select the most appropriate synonym of the underlined word.
+The girl was 'manacled' and locked in the room.
+(1) unfastened
+(2) liberated
+(3) fettered
+(4) unbinded
+= 3
+~ 'Manacles' are metal bands or chains used to fasten a person's hands or feet, so 'manacled' means chained or handcuffed. 'Fettered' has the same sense: 'fetters' are chains put on the feet, and 'to fetter' means to chain or restrain someone. The other three options are all opposite in meaning. 'Unfastened' means opened or untied, 'liberated' means set free, and 'unbinded' is meant to say released from a tie (the correct form is 'unbound'). The sentence also gives a clue: the girl was locked in the room, so the word must show that she was tied up and not freed.
+
+Q 76 | eng | Vocabulary
+Select the most appropriate ANTONYM of the underlined word.
+Addiction of drugs proved 'detrimental' for his health.
+(1) Impartial
+(2) Potential
+(3) Beneficial
+(4) Differential
+= 3
+~ 'Detrimental' means harmful or causing damage, as in 'Smoking is detrimental to health'. Its opposite is 'beneficial', which means helpful or producing good results. 'Impartial' means fair and not taking sides; its own opposite is 'partial' or 'biased'. 'Potential' means possible, or able to develop in the future; its opposite is 'actual'. 'Differential' means showing or depending on a difference. These three words only share the ending '-ial' with the answer and have no link with harm or benefit. The question asks for the ANTONYM, so a word like 'harmful' would be wrong even if it were given.
+
+Q 77 | eng | Vocabulary
+Select the most appropriate synonym of the given word.
+Plunge
+(1) Transgress
+(2) Dive
+(3) Rush
+(4) Fly
+= 2
+~ 'Plunge' means to jump or fall suddenly and with force, especially into water, as in 'She plunged into the river to save the child'. 'Dive' means to go down head first into water or to drop steeply, so it is the closest synonym. Both words are also used for a sudden fall, as in 'Prices plunged' or 'Prices dived'. 'Transgress' means to break a law or a moral rule. 'Rush' means to move or act in a hurry; it has the idea of speed but not of going downwards. 'Fly' means to move through the air, usually upwards or across, so it does not fit.
+
+Q 78 | eng | Spelling
+Select the INCORRECTLY spelt word.
+(1) Tomatos
+(2) Weather
+(3) Vehicle
+(4) Professor
+= 1
+~ The plural of 'tomato' is 'tomatoes', with -es, so 'Tomatos' is the wrongly spelt word. Many nouns ending in a consonant + o take -es in the plural: potatoes, heroes, echoes, mangoes. Some others take only -s, such as photos, pianos and radios, so these have to be learnt. The other three words are correct. 'Weather' (the condition of the air, sun and rain) should not be mixed up with 'whether' (if). 'Vehicle' has an 'h' that many speakers do not sound. 'Professor' has a single 'f' and a double 's', which is where most mistakes happen.
+
+Q 79 | eng | Error Spotting & Sentence Improvement
+Select the most appropriate option that can rectify the underlined segment in the given sentence. If there is no need to rectify it, select 'no rectification needed'.
+I used a variety of sources to find the 'more cheap' flight.
+(1) no rectification needed
+(2) cheaper
+(3) cheapest
+(4) cheap
+= 3
+~ 'Cheap' is a one-syllable adjective, so its forms are cheap, cheaper, cheapest; 'more cheap' is not standard. The speaker looked through many sources to pick one flight out of all those available, and the article 'the' stands before the adjective, so the superlative is needed: 'to find the cheapest flight'. 'Cheaper' is the comparative and is used when only two things are compared, or with 'than', which is missing here. 'Cheap' after 'the' would only describe one known flight and would lose the idea of comparison. As 'more cheap' is itself wrong, 'no rectification needed' cannot be the answer.
+
+Q 80 | eng | Spelling
+Select the INCORRECTLY spelt word in the given sentence.
+All the members of my family are planning to visit Jammu and Kashmir this Novembur.
+(1) Novembur
+(2) Planning
+(3) Visit
+(4) Members
+= 1
+~ The name of the eleventh month is spelt 'November', with -er at the end, so 'Novembur' is the wrong word. September, October, November and December all end in -ber. The other words are correct. 'Planning' doubles the 'n' because 'plan' is a one-syllable word that ends in a single vowel followed by a single consonant, and the last consonant is doubled before -ing (run, running; stop, stopping). 'Visit' does not double anything here and would become 'visiting', since the stress is on the first syllable. 'Members' is the regular plural of 'member', also with -er.
+
+Q 81 | eng | Error Spotting & Sentence Improvement
+Parts of the following sentence have been given as options. Select the option that contains an error.
+Ravi will go to the England.
+(1) the England
+(2) will
+(3) Ravi
+(4) go to
+= 1
+~ The names of most countries are proper nouns and take no article: England, India, Japan, France. So 'the England' is the wrong part and the sentence should be 'Ravi will go to England.' We use 'the' with a country mainly when its name contains a common noun such as kingdom, states or republic, or is plural, as in the United Kingdom, the United States and the Netherlands. The other parts are correct: 'Ravi' is the subject, 'will' with the base verb 'go' makes the simple future, and 'to' is the right preposition after 'go' for a place.
+
+Q 82 | eng | Fill in the Blanks & Cloze Test
+Select the most appropriate response in the given situation of the eve of a battle to fill in the blank.
+The commander: "Honourable Emperor, all the troops have lined up for the battle and are awaiting your orders." Emperor Chandragupta Maurya: "_______."
+(1) We will march at dawn.
+(2) You should learn how to talk to an emperor.
+(3) We will be playing cards.
+(4) We are ready for the pilgrimage.
+= 1
+~ The commander reports that the troops are ready and are waiting for orders, and it is the eve of the battle, that is, the evening or day before it. The proper reply is an order about when the army should move, and 'We will march at dawn' gives exactly that. 'You should learn how to talk to an emperor' does not fit, because the commander has spoken with full respect, calling him 'Honourable Emperor'. 'We will be playing cards' is careless and has nothing to do with a battle. 'We are ready for the pilgrimage' speaks of a religious journey, while the soldiers have lined up for war.
+
+Q 83 | eng | Idioms & One-word Substitution
+Select the most appropriate meaning of the underlined idiom.
+We prefer going to movies 'once in a blue moon.'
+(1) Very rarely
+(2) Very amazingly
+(3) Very diligently
+(4) Very often
+= 1
+~ 'Once in a blue moon' means very rarely. A 'blue moon' is commonly the name for a second full moon in the same calendar month, which happens only about once in two or three years, so the phrase is used for things that hardly ever happen. The sentence means that they go to the movies very seldom. 'Very often' is the exact opposite and is given as a trap. 'Very amazingly' speaks of surprise and 'very diligently' means with great care and hard work; neither tells us how many times something happens, which is what this idiom does.
+
+Q 84 | eng | Error Spotting & Sentence Improvement
+The following sentence has been split into four segments. Identify the segment that contains an error.
+My father told me / that in his childhood / he was walking / to school every day.
+(1) he was walking
+(2) that in his childhood
+(3) My father told me
+(4) to school every day
+= 1
+~ The words 'in his childhood' and 'every day' show a regular habit of the past. A past habit is expressed with 'used to' + base verb or with the simple past, not with the past continuous, which shows an action going on at a particular moment. So 'he was walking' is wrong and should be 'he used to walk' or 'he walked': 'My father told me that in his childhood he used to walk to school every day.' The other parts are correct: 'told' takes the object 'me' without 'to', 'in his childhood' is the right phrase, and 'every day' is rightly written as two words.
+
+Q 85 | eng | Idioms & One-word Substitution
+Select the most appropriate meaning of the underlined idiom in the given sentence.
+Today's question paper felt 'like a cakewalk'.
+(1) Very sweet
+(2) Very tasty
+(3) Very easy
+(4) Very difficult
+= 3
+~ A 'cakewalk' is a task that is very easy to do or a contest that is won without effort, so a question paper that felt like a cakewalk was very easy. 'A piece of cake' and 'child's play' have the same meaning. 'Very sweet' and 'very tasty' take the word 'cake' in its literal sense, which is the usual trap in idiom questions; an examination paper cannot be sweet or tasty. 'Very difficult' is the opposite and would be expressed by phrases such as 'a tough nut to crack' or 'an uphill task'.
+
+Q 86 | eng | Fill in the Blanks & Cloze Test
+In the following passage some words have been deleted. Fill in the blanks with the help of the alternatives given. Select the most appropriate option for each number.
+Modern football (1) _______ in Britain in the 19th century. Since before medieval times, 'folk football' games had been played in towns and villages according to local customs and with a (2) _______ of rules. Industrialisation and (3) _______, which reduced the amount of leisure time and space available to the working class, combined with a history of legal prohibitions against particularly (4) _______ and destructive forms of folk football to undermine the game's status from the early 19th century onward. However, football was taken up as a winter game between residence houses at public (independent) schools such as Winchester, Charterhouse and Eton. Each school had its own rules; some allowed limited handling of the ball and others did not. The (5) _______ in rules made it difficult for public schoolboys entering university to continue playing except with former schoolmates.
+Select the most appropriate option to fill in blank no. 1.
+(1) terminated
+(2) culminated
+(3) originated
+(4) fragmented
+= 3
+~ The passage tells how modern football began: it first speaks of the older 'folk football' and then of the way the game grew in the public schools. So blank 1 needs a verb that means 'began', and 'originated' (had its start) fits: 'Modern football originated in Britain in the 19th century.' 'Terminated' means ended, which cannot be true, as football is still played and the passage goes on to describe its growth. 'Culminated' means reached its highest point or final result, and it is normally followed by 'in' + a result, not a country. 'Fragmented' means broke into pieces, and nothing in the opening sentence suggests that.
+
+Q 87 | eng | Fill in the Blanks & Cloze Test
+In the following passage some words have been deleted. Fill in the blanks with the help of the alternatives given. Select the most appropriate option for each number.
+Modern football (1) _______ in Britain in the 19th century. Since before medieval times, 'folk football' games had been played in towns and villages according to local customs and with a (2) _______ of rules. Industrialisation and (3) _______, which reduced the amount of leisure time and space available to the working class, combined with a history of legal prohibitions against particularly (4) _______ and destructive forms of folk football to undermine the game's status from the early 19th century onward. However, football was taken up as a winter game between residence houses at public (independent) schools such as Winchester, Charterhouse and Eton. Each school had its own rules; some allowed limited handling of the ball and others did not. The (5) _______ in rules made it difficult for public schoolboys entering university to continue playing except with former schoolmates.
+Select the most appropriate option to fill in blank no. 2.
+(1) optimum
+(2) variance
+(3) minimum
+(4) maximum
+= 3
+~ Folk football was played 'according to local customs', which means that there were very few fixed rules. 'With a minimum of rules' means with as few rules as possible, so 'minimum' fits both the grammar and the sense. 'Maximum' gives the opposite idea: a game with a great many rules would not be left to local customs, nor become as violent and destructive as the passage later says. 'Optimum' means the best or most suitable level, and 'an optimum' would need the article 'an', not 'a'. 'Variance' means difference, and we say 'variance in rules', not 'a variance of rules'; that word belongs to blank 5.
+
+Q 88 | eng | Fill in the Blanks & Cloze Test
+In the following passage some words have been deleted. Fill in the blanks with the help of the alternatives given. Select the most appropriate option for each number.
+Modern football (1) _______ in Britain in the 19th century. Since before medieval times, 'folk football' games had been played in towns and villages according to local customs and with a (2) _______ of rules. Industrialisation and (3) _______, which reduced the amount of leisure time and space available to the working class, combined with a history of legal prohibitions against particularly (4) _______ and destructive forms of folk football to undermine the game's status from the early 19th century onward. However, football was taken up as a winter game between residence houses at public (independent) schools such as Winchester, Charterhouse and Eton. Each school had its own rules; some allowed limited handling of the ball and others did not. The (5) _______ in rules made it difficult for public schoolboys entering university to continue playing except with former schoolmates.
+Select the most appropriate option to fill in blank no. 3.
+(1) normalisation
+(2) urbanisation
+(3) standardisation
+(4) implementation
+= 2
+~ The word in blank 3 is joined to 'Industrialisation' by 'and', and together they 'reduced the amount of leisure time and space available to the working class'. Industrialisation took away free time because people worked long hours in factories, and 'urbanisation', the growth of towns and cities, took away open space for play. So 'urbanisation' fits well. 'Normalisation' means bringing something back to a normal state. 'Standardisation' means making things follow one common standard, which would not reduce space for workers. 'Implementation' means putting a plan into action, and the sentence would then have to say what was implemented.
+
+Q 89 | eng | Fill in the Blanks & Cloze Test
+In the following passage some words have been deleted. Fill in the blanks with the help of the alternatives given. Select the most appropriate option for each number.
+Modern football (1) _______ in Britain in the 19th century. Since before medieval times, 'folk football' games had been played in towns and villages according to local customs and with a (2) _______ of rules. Industrialisation and (3) _______, which reduced the amount of leisure time and space available to the working class, combined with a history of legal prohibitions against particularly (4) _______ and destructive forms of folk football to undermine the game's status from the early 19th century onward. However, football was taken up as a winter game between residence houses at public (independent) schools such as Winchester, Charterhouse and Eton. Each school had its own rules; some allowed limited handling of the ball and others did not. The (5) _______ in rules made it difficult for public schoolboys entering university to continue playing except with former schoolmates.
+Select the most appropriate option to fill in blank no. 4.
+(1) traces
+(2) undercurrents
+(3) calm
+(4) violent
+= 4
+~ Blank 4 comes after the adverb 'particularly' and is joined by 'and' to the adjective 'destructive', so it needs an adjective of a similar kind. Both words describe the forms of folk football that the law had forbidden. 'Violent' fits in grammar and in meaning: rough and harmful games are the ones likely to be banned. 'Calm' is also an adjective, but its meaning is the opposite of 'destructive', and nobody would make a law against a calm game. 'Traces' (small signs or marks) and 'undercurrents' (hidden feelings or flows) are nouns here and cannot be joined with 'destructive' to describe 'forms'.
+
+Q 90 | eng | Fill in the Blanks & Cloze Test
+In the following passage some words have been deleted. Fill in the blanks with the help of the alternatives given. Select the most appropriate option for each number.
+Modern football (1) _______ in Britain in the 19th century. Since before medieval times, 'folk football' games had been played in towns and villages according to local customs and with a (2) _______ of rules. Industrialisation and (3) _______, which reduced the amount of leisure time and space available to the working class, combined with a history of legal prohibitions against particularly (4) _______ and destructive forms of folk football to undermine the game's status from the early 19th century onward. However, football was taken up as a winter game between residence houses at public (independent) schools such as Winchester, Charterhouse and Eton. Each school had its own rules; some allowed limited handling of the ball and others did not. The (5) _______ in rules made it difficult for public schoolboys entering university to continue playing except with former schoolmates.
+Select the most appropriate option to fill in blank no. 5.
+(1) grouse
+(2) grunt
+(3) variance
+(4) control
+= 3
+~ The sentence just before the blank gives the clue: 'Each school had its own rules; some allowed limited handling of the ball and others did not.' So the rules were different from school to school, and 'variance', which means difference or variation, is the right word. Because of this variance, boys from different schools could not easily play together at university and could continue only with their former schoolmates. 'Grouse' means a complaint (or a kind of bird) and 'grunt' is a short, low sound; neither goes with 'in rules'. 'Control' would suggest that the rules were strict or common to all, which is not what caused the difficulty.
