@@ -1,0 +1,962 @@
+# SSC Combined Graduate Level Examination 2025, Tier-I, held 17 September 2025, Shift 2 (12:30 PM). 100 questions, 200 marks, 60 minutes. Q95 is left out: it is missing from the sheet.
+# Source: SSC's own question paper as candidates print it from SSC's portal (the response sheet, copy via Physics Wallah's Drive); answers are the options SSC marked correct on that sheet (answer-key stage). Explanations by Learn with Anil.
+
+Q 1 | rea | Coding-Decoding
+If each letter is coded as its position in reverse (Z=1, Y=2,...A=26), what is ROAD?
+(1) 10, 12, 25, 23
+(2) 9, 12, 25, 23
+(3) 9, 13, 25, 23
+(4) 9, 12, 26, 23
+= 4
+~ When the alphabet is counted from the end, the code of a letter is 27 minus its normal position. R is the 18th letter, so its code is 27 − 18 = 9. O is the 15th letter, so its code is 27 − 15 = 12. A is the 1st letter, so its code is 27 − 1 = 26, as the question itself says. D is the 4th letter, so its code is 27 − 4 = 23. So ROAD is 9, 12, 26, 23. The other three options all give 25 for A, which is the code of B, so they are wrong at once.
+
+Q 2 | rea | Miscellaneous Reasoning
+Choose the address that is exactly the same as the one given below.
+A-5, Lotus Enclave, Patliputra Colony, Patna, Bihar – 800013
+(1) A-5, Lotus Enclave, Patliputra Colony, Patna, Biharr – 800013
+(2) A-5, Lotus Enclave, Patliputra Colony, Patna, Bihar – 800013
+(3) A5, Lotus Enclave, Patliputra Colony, Patna, Bihar – 800013
+(4) A-5, Lotus Enclave, Patliputra Colonny, Patna, Bihar – 800013
+= 2
+~ Compare each option with the given address part by part: house number, building, colony, city, state and PIN code. Option 1 has "Biharr" with a double r at the end, so the state name does not match. Option 3 has "A5" without the hyphen, while the given address has "A-5". Option 4 has "Colonny" with a double n in place of "Colony". Option 2 has the same house number, spellings, commas and PIN code 800013, so it is exactly the same as the given address. In such questions check small marks such as hyphens and doubled letters first.
+
+Q 3 | rea | Series
+Select the letter-cluster from among the given options that can replace the question mark (?) in the following series.
+DAC, GWH, JSM, MOR, ?
+(1) PKW
+(2) QKV
+(3) PWK
+(4) PJV
+= 1
+~ Look at the letters in the same place in each cluster. First letters: D, G, J, M move 3 places forward each time, so the next is P. Second letters: A, W, S, O move 4 places backward each time (A goes back to W through Z, Y, X), so the next is K. Third letters: C, H, M, R move 5 places forward each time, so the next is W. Joining them gives PKW. QKV has a wrong first and third letter, PWK has the last two letters in the wrong order, and PJV has a wrong second and third letter.
+
+Q 4 | rea | Series
+Select the letter-cluster from among the given options that can replace the question mark (?) in the following series:
+DAPR, FESU, HIVX, JMYA ?
+(1) ZBCX
+(2) QCTR
+(3) PYSB
+(4) LQBD
+= 4
+~ Study each place separately. First letters: D, F, H, J go 2 places forward each time, so the next is L. Second letters: A, E, I, M go 4 places forward, so the next is Q. Third letters: P, S, V, Y go 3 places forward, so the next is B (Y, then Z, A, B). Fourth letters: R, U, X, A also go 3 places forward (X, then Y, Z, A), so the next is D. The missing cluster is LQBD. The first letter alone is enough to decide here, because no other option begins with L.
+
+Q 5 | rea | Mathematical Operations
+Find the two signs to interchange to correct the equation.
+30 – 12 ÷ 3 × 2 + 4 = 122
+(1) ÷ and –
+(2) – and ×
+(3) × and +
+(4) ÷ and +
+= 2
+~ Try each exchange and use BODMAS (division and multiplication first, then addition and subtraction). Interchanging − and × gives 30 × 12 ÷ 3 − 2 + 4 = 30 × 4 − 2 + 4 = 120 − 2 + 4 = 122, which is the required value. Now the others: ÷ and − give 30 ÷ 12 − 3 × 2 + 4 = 2.5 − 6 + 4 = 0.5. × and + give 30 − 12 ÷ 3 + 2 × 4 = 30 − 4 + 8 = 34. ÷ and + give 30 − 12 + 3 × 2 ÷ 4 = 30 − 12 + 1.5 = 19.5. So only the second option makes the equation correct.
+
+Q 6 | rea | Blood Relations & Directions
+X is the daughter of Y. Y is the son of Z. W is the wife of Z. How is W related to X?
+(1) Mother
+(2) Grandmother
+(3) Aunt
+(4) Sister
+= 2
+~ Go up the family step by step. X is the daughter of Y, so Y is a parent of X. Y is called a son, so Y is male, that is, the father of X. Y is the son of Z, and W is the wife of Z, so Z is Y's father and W is Y's mother. The mother of X's father is X's grandmother (paternal grandmother, dadi in Hindi). W is two generations above X. A mother or an aunt would be only one generation above X, and a sister would be in the same generation, so these options do not fit.
+
+Q 7 | rea | Series
+Find the missing term: 7, 22, 89, _______, 2677, 18740
+(1) 446
+(2) 436
+(3) 448
+(4) 457
+= 1
+~ Each term is multiplied by the next whole number, starting with 3, and then 1 is added. 7 × 3 + 1 = 22. 22 × 4 + 1 = 89. 89 × 5 + 1 = 446. To check, continue with the later terms: 446 × 6 + 1 = 2677 and 2677 × 7 + 1 = 18740, both of which are given in the series. So the missing term is 446. If we take 436, 448 or 457, multiplying by 6 and adding 1 gives 2617, 2689 or 2743, not 2677, so those options break the pattern.
+
+Q 8 | rea | Analogy & Classification
+Find the odd one out:
+(1) 6 # 2 = 12
+(2) 5 # 3 = 15
+(3) 4 # 4 = 16
+(4) 7 # 1 = 21
+= 4
+~ See what the sign # does to the two numbers. In the first option 6 × 2 = 12, in the second 5 × 3 = 15, and in the third 4 × 4 = 16. So in three options # simply means multiplication. In the fourth option 7 × 1 = 7, but the value written is 21, so it does not follow the rule. Adding does not help either: the sum of the two numbers is 8 in every option, so the sum cannot separate them. Hence 7 # 1 = 21 is the odd one out.
+
+Q 9 | rea | Syllogism & Statements
+Instruction: Identify the assumptions that must hold for the statement to be valid, then choose the correct option.
+Statement: The discovery of gravitational waves has provided strong evidence for Einstein's theory of general relativity, but it also opens up new possibilities for understanding the universe's most extreme phenomena, such as black holes and neutron stars.
+Assumptions:
+I. Gravitational waves offer new insights into the nature of the universe.
+II. Einstein's theory of general relativity has been conclusively proven by the discovery of gravitational waves.
+III. The study of gravitational waves will lead to new breakthroughs in astrophysics.
+(1) Only I and II are implicit
+(2) Only II and III are implicit
+(3) Only I is implicit
+(4) All I, II, and III are implicit
+= 1
+~ The statement says the discovery "opens up new possibilities for understanding" black holes and neutron stars. This makes sense only if gravitational waves give new insights into the universe, so I is implicit. III says that breakthroughs will surely come; the statement speaks only of possibilities, so III is not implicit. SSC also takes II as implicit, reading "strong evidence for Einstein's theory" as proof of the theory. This is doubtful, because strong evidence is not the same as conclusive proof, and the statement never claims final proof. By strict logic only I is implicit, which is option 3, and many solvers would choose that. (SSC key; some sources differ.)
+
+Q 10 | rea | Syllogism & Statements
+Read the following statement carefully and identify the conclusion that follows.
+Statement: Fewer people applied for teaching posts this year.
+Conclusions:
+I. Teaching is losing popularity.
+II. Applicants may be seeking better-paying jobs.
+(1) Only Conclusion I follows
+(2) Only Conclusion II follows
+(3) Both I and II follow
+(4) Neither I nor II follows
+= 3
+~ SSC treats both conclusions as reasonable results of the statement. If fewer people apply for teaching posts than before, interest in teaching seems to have gone down, so I is taken to follow. The drop also suggests that people may be looking at other work, such as better-paying jobs; the word "may" makes II only a possibility, so it is accepted too. In strict logic the statement gives only a number for one year and no reason for the fall; there may have been fewer posts or stricter rules. For this reason some solvers would mark that neither conclusion definitely follows. (SSC key; some sources differ.)
+
+Q 11 | rea | Analogy & Classification
+Find the group of letters that best completes the analogy based on the given letter transformation pattern.
+CIRCLE : DJSFMD :: SQUARE : ?
+(1) YTUBN
+(2) TRVDSD
+(3) CVBGF
+(4) QWERTY
+= 2
+~ Compare CIRCLE with DJSFMD letter by letter. C to D is +1, I to J is +1, R to S is +1, C to F is +3, L to M is +1 and E to D is −1. So the pattern is +1, +1, +1, +3, +1, −1. Apply the same steps to SQUARE: S + 1 = T, Q + 1 = R, U + 1 = V, A + 3 = D, R + 1 = S and E − 1 = D. This gives TRVDSD. YTUBN and CVBGF have only five letters, while the answer needs six. QWERTY has six letters, but it starts with Q and not with T, so it does not follow the pattern.
+
+Q 12 | rea | Syllogism & Statements
+Read the following statement carefully and identify the conclusion that follows.
+Statement:
+All plants are living beings. Some living beings are animals.
+Conclusions:
+I. Some plants are animals.
+II. All animals are plants.
+(1) Only I follows
+(2) Only II follows
+(3) Both I and II follow
+(4) Neither I nor II follows
+= 4
+~ Draw a big circle for living beings and put the whole circle of plants inside it. The circle of animals must overlap the circle of living beings in some part, but nothing tells us that this part touches the circle of plants. The common term "living beings" is not fully covered in either statement, so no definite link between plants and animals can be made. So "Some plants are animals" is not certain. "All animals are plants" is a still stronger claim and has no support at all. The two conclusions are also not an either-or pair. Hence neither I nor II follows.
+
+Q 13 | rea | Miscellaneous Reasoning
+Find the word which is between the 1st and 4th letters of the following word as per the English alphabet series.
+CUTE
+(1) F
+(2) D
+(3) V
+(4) Z
+= 2
+~ The letters of CUTE are C (1st), U (2nd), T (3rd) and E (4th). So we need the letter that lies between C and E in the English alphabet. The order is A, B, C, D, E, so only one letter, D, comes between them. F comes just after E, so it is outside the range. V and Z are near the end of the alphabet and have nothing to do with C and E. The English question says "word", but it clearly means "letter", as the Hindi version and the single-letter options show.
+
+Q 14 | rea | Series
+Complete the series.
+A1, C2, E3, G4, ?
+(1) J5
+(2) K5
+(3) H5
+(4) I5
+= 4
+~ Take the letters and numbers separately. The letters A, C, E, G are the 1st, 3rd, 5th and 7th letters of the alphabet, so each letter is 2 places ahead of the one before it. The next letter is the 9th letter, which is I. The numbers 1, 2, 3, 4 go up by 1, so the next number is 5. Together the next term is I5. All four options have 5, so the letter decides the answer: H is only 1 place after G, J is 3 places after G, and K is 4 places after G, so they do not fit.
+
+Q 15 | rea | Analogy & Classification
+Find the odd one out from the given alternatives:
+(1) Monopoly
+(2) Oligopoly
+(3) Barter
+(4) Duopoly
+= 3
+~ Monopoly, oligopoly and duopoly are all names of market structures, that is, they tell us how many sellers control a market. In a monopoly there is only one seller, in a duopoly there are two sellers, and in an oligopoly there are a few large sellers. Barter is different: it is a way of exchange in which goods or services are given directly for other goods or services without using money. It tells us nothing about the number of sellers in a market. So barter is the odd one out.
+
+Q 16 | rea | Coding-Decoding
+In a certain code language, each letter is assigned a unique digit. Based on the given codes for specific words, determine the code for the target word using the same logic. If MOUSE is coded as 45291 and RAT as 786, how is STORE coded?
+(1) 96571
+(2) 97653
+(3) 98345
+(4) 96278
+= 1
+~ Match each letter with the digit in the same place. From MOUSE = 45291 we get M = 4, O = 5, U = 2, S = 9 and E = 1. From RAT = 786 we get R = 7, A = 8 and T = 6. Now write STORE with these digits: S = 9, T = 6, O = 5, R = 7, E = 1, which gives 96571. In the other options, 97653 has 7 in place of T, 98345 has 8 in place of T, and 96278 has 2 in place of O, so none of them follows the code.
+
+Q 17 | rea | Mathematical Operations
+If 4 @ 3 = 19 and 2 @ 5 = 9, then 5 @ 2 = ?
+(1) 21
+(2) 23
+(3) 25
+(4) 27
+= 4
+~ We have to find the rule behind @ that fits both given results. Try the square of the first number plus the second number. For 4 @ 3: 4^2 + 3 = 16 + 3 = 19, which is correct. For 2 @ 5: 2^2 + 5 = 4 + 5 = 9, which is also correct. So the rule is a @ b = a^2 + b. Then 5 @ 2 = 5^2 + 2 = 25 + 2 = 27. The value 25 is only the square of 5 with the second number left out, and 23 comes from subtracting 2 in place of adding it, so these are wrong.
+
+Q 18 | rea | Coding-Decoding
+In a code language, 'FLOW' is written as 'G#3X', and 'WOLF' is written as 'X3#G'. How is 'FOWL' written?
+(1) G#X3
+(2) XG3#
+(3) G3X#
+(4) X#G3
+= 3
+~ Each letter has a fixed symbol, so match them place by place. From FLOW = G#3X we get F = G, L = #, O = 3 and W = X. The second word confirms this: WOLF = X3#G gives W = X, O = 3, L = # and F = G. Now write FOWL in order: F = G, O = 3, W = X, L = #, so the code is G3X#. In G#X3 the symbols of O and L have changed places, so it stands for FLWO. XG3# and X#G3 start with X, which is the code of W, so they cannot be FOWL.
+
+Q 19 | rea | Mathematical Operations
+If 2 $ 2 = 16 and 3 $ 3 = 36, what is 4 $ 4?
+(1) 48
+(2) 64
+(3) 72
+(4) 80
+= 2
+~ Find a rule that gives both results. If we add the two numbers and square the sum, 2 $ 2 = (2 + 2)^2 = 4^2 = 16 and 3 $ 3 = (3 + 3)^2 = 6^2 = 36, and both match. So 4 $ 4 = (4 + 4)^2 = 8^2 = 64. Another way to see it is that the product of the numbers is multiplied by 4: 2 × 2 × 4 = 16, 3 × 3 × 4 = 36 and 4 × 4 × 4 = 64, which gives the same answer. The values 48, 72 and 80 do not come from either form of the rule.
+
+Q 20 | rea | Miscellaneous Reasoning
+In a 40 L solution, the ratio of acid to water is 5:3. How much water must be added to make it 1:1?
+(1) 5 L
+(2) 6 L
+(3) 17 L
+(4) 10 L
+= 4
+~ The ratio 5:3 has 5 + 3 = 8 parts. One part is 40 ÷ 8 = 5 L. So acid = 5 × 5 = 25 L and water = 3 × 5 = 15 L. Only water is added, so the acid stays 25 L. For the ratio 1:1 the water must also be 25 L. Water to be added = 25 − 15 = 10 L. Check: after adding 10 L, acid : water = 25 : 25 = 1:1. If 5 L is added, water becomes only 20 L and the ratio is 5:4. With 6 L the water is 21 L, and with 17 L it is 32 L, so these are wrong too.
+
+Q 21 | rea | Blood Relations & Directions
+X + Y means X is the mother of Y, X – Y means X is the brother of Y, X * Y means X is the sister of Y. Then what does A – B + C mean?
+(1) A is brother-in-law of C
+(2) A is maternal uncle of C
+(3) A is brother of C
+(4) A is father of C
+= 2
+~ Break the expression into two parts. A – B means A is the brother of B. B + C means B is the mother of C. So A is the brother of C's mother. The brother of one's mother is the maternal uncle (mama in Hindi), so A is the maternal uncle of C. A is one generation above C, so he cannot be C's brother. He is the brother of C's mother and not her husband, so he is not C's father. Brother-in-law is a relation through marriage in the same generation, so that is wrong too.
+
+Q 22 | rea | Mathematical Operations
+If 'M' means '+', 'N' means '−', 'O' means '×', and 'P' means '÷'
+what is the value of the following expression?
+18 P 3 M 5 O 2=?
+(1) 16
+(2) 22
+(3) 28
+(4) 8
+= 1
+~ Put the real signs in place of the letters: P is ÷, M is + and O is ×. The expression 18 P 3 M 5 O 2 becomes 18 ÷ 3 + 5 × 2. By BODMAS, division and multiplication are done before addition. 18 ÷ 3 = 6 and 5 × 2 = 10. Then 6 + 10 = 16. If someone works from left to right without BODMAS, he gets (6 + 5) × 2 = 22, which is given as option 2 to trap careless students. The letter N (−) is not used in this expression. So the correct value is 16.
+
+Q 23 | rea | Mathematical Operations
+If 'P' = ×, 'Q' = ÷, 'R' = +, 'S' = −, which equation is correct?
+(1) 18 R 2 P 4 S 2 Q 1 = 15
+(2) 12 P 3 S 4 Q 2 R 1 = 13
+(3) 20 Q 5 R 2 P 3 S 1 = 9
+(4) 30 S 5 R 2 Q 1 P 3 = 32
+= 3
+~ Change the letters into signs and solve each option by BODMAS. Option 1: 18 + 2 × 4 − 2 ÷ 1 = 18 + 8 − 2 = 24, not 15. Option 2: 12 × 3 − 4 ÷ 2 + 1 = 36 − 2 + 1 = 35, not 13. Option 3: 20 ÷ 5 + 2 × 3 − 1 = 4 + 6 − 1 = 9, which matches the value given. Option 4: 30 − 5 + 2 ÷ 1 × 3 = 30 − 5 + 6 = 31, not 32. So only the third equation is correct. Do division and multiplication first in each line, then addition and subtraction.
+
+Q 24 | rea | Mathematical Operations
+If $ = −, % = ×, # = +, then 18 % 2 $ 3 # 1 = ?
+(1) 33
+(2) 34
+(3) 32
+(4) 35
+= 2
+~ Replace the symbols with the signs they stand for: % is ×, $ is − and # is +. So 18 % 2 $ 3 # 1 becomes 18 × 2 − 3 + 1. Multiply first: 18 × 2 = 36. Then work from left to right: 36 − 3 = 33 and 33 + 1 = 34. So the answer is 34. The value 33 comes if the last + 1 is forgotten. The value 32 comes if 3 + 1 = 4 is wrongly added first and then taken away from 36. Addition and subtraction have the same rank, so they must be done from left to right.
+
+Q 25 | rea | Miscellaneous Reasoning
+In a class of 80 students, 60% are girls. If 75% of the girls passed, how many girls failed?
+(1) 12
+(2) 15
+(3) 18
+(4) 20
+= 1
+~ First find the number of girls: 60% of 80 = 60/100 × 80 = 48. Out of these, 75% passed, so the girls who failed are 100% − 75% = 25% of the girls. 25% of 48 = 48 ÷ 4 = 12. Check: girls who passed = 75% of 48 = 36, and 48 − 36 = 12. So 12 girls failed. Remember that 75% is taken on the number of girls and not on the whole class; if 25% of all 80 students is taken by mistake, the answer comes to 20, which is wrong.
+
+Q 26 | ih | Art & Culture
+Which of the following is a notable architectural feature of Notre Dame des Anges Church in Puducherry?
+(1) Shikhara with amalaka
+(2) Transparent enclosure with piers
+(3) Minaret with balcony
+(4) Corbelled arch with lattice work
+= 2
+~ Notre Dame des Anges (Our Lady of Angels) is a French-period church in Puducherry, built in 1855 in the Greco-Roman style to the design of Louis Guerre. Its walls are divided by classical pilasters and round arches, and coloured glass windows bring light into the hall, so the enclosure with piers is the only option that suits it. A shikhara with an amalaka is the curved tower and ribbed stone disc of a Nagara Hindu temple. A minaret with a balcony belongs to a mosque. Corbelled arches with lattice work are seen in early Indo-Islamic and older Indian buildings. The wording of option 2 is unusual, but the other three clearly belong to other building traditions.
+
+Q 27 | ih | Art & Culture
+Which of the following best captures the cultural and historical essence of Uttarakhand's Bissu Mela?
+(1) A three-day martial arts event by Gorkha settlers in Garhwal to worship Lord Kartikeya as the harvest god.
+(2) A week-long Jaunsari tribal fair in Chakrata, thanking for harvest and honoring Santoora Devi, a Durga form.
+(3) A pilgrimage where Pandavas are worshipped at stone altars through Himachali Brahmin rituals.
+(4) A fasting-based fair restricting women from dancing due to ancestral customs.
+= 2
+~ Bissu Mela is the harvest fair of the Jaunsari tribe, held for about a week in the Chakrata block of Dehradun district, Uttarakhand. People thank Santoora Devi, regarded as a form of Goddess Durga, for a good harvest and pray at her temple. Men and women, dressed in colourful traditional clothes, sing and dance together to folk music. So option 4, which says women may not dance, is wrong. It is not a Gorkha martial arts event for Kartikeya, and it is not a Himachali Brahmin pilgrimage. The Jaunsaris do link their origin with the Pandavas, but the fair itself is a harvest thanksgiving to the goddess.
+
+Q 28 | ih | Ancient India
+In the context of Gupta dynasty's taxation, which pair is correct?
+(1) Adeya – penalty for libellous speech
+(2) Bhaga – king’s share of produce
+(3) Hiranya – forced labour
+(4) Dhanya – gold bullion fee
+= 2
+~ Bhaga was the king's customary share of the farm produce, usually about one-sixth of the crop, and it was the main source of income of the Gupta state. The other pairs are mismatched. Hiranya literally means gold and refers to a tax taken in cash; forced or unpaid labour was called vishti. Dhanya means grain, so it was a levy in grain and not a fee on gold bullion. Adeya was not a penalty for libellous speech. Another term worth remembering is bhoga, the regular supply of fruits, firewood, flowers and similar things given to the king by villagers.
+
+Q 29 | ih | Art & Culture
+Which of the following best describes Achal and Chal swaras in Indian classical music?
+(1) All swaras have fixed pitch in both systems
+(2) Sa and Pa are fixed; others have variants like Komal or Teevra
+(3) Komal and Teevra swaras are used only in Carnatic music
+(4) Ga and Ni are always sung in Shuddha form in all styles
+= 2
+~ Achal means "that which does not move" and chal means "movable". Of the seven swaras, Sa (Shadja) and Pa (Pancham) are achal: they have only one form and never become komal or teevra. The other five are chal. Re, Ga, Dha and Ni can be lowered to give their komal (flat) forms, and Ma can be raised to give teevra Ma. With 7 shuddha and 5 altered notes, a saptak has 12 notes. Option 1 is wrong because five swaras do vary. Option 3 is wrong because komal and teevra are terms of Hindustani music. Option 4 is wrong because many ragas use komal Ga and komal Ni.
+
+Q 30 | cur | Sports
+Which of the following is true about "en passant" in chess?
+(1) Only after a pawn moves two squares and waits a turn.
+(2) Can be done within two moves after the pawn's advance.
+(3) Must be done immediately after the pawn moves two squares.
+(4) Only if the capturing pawn is on a dark square.
+= 3
+~ En passant is French for "in passing". It is a special pawn capture. When a pawn moves two squares forward from its starting position and lands right beside an enemy pawn, that enemy pawn may capture it as if it had moved only one square. This can be done only on the very next move; if the player makes any other move, the right is lost. So waiting a turn (option 1) or capturing within two moves (option 2) is not allowed. The colour of the square has no role, so option 4 is wrong. The capturing pawn has to be on its fifth rank.
+
+Q 31 | ih | Medieval India
+Match the dynasties listed in Column A with their respective founders mentioned in Column B:
+Column A: Dynasty | Column B: Founder
+A. Tomaras | 1. Bahlul Lodi
+B. Khalji Dynasty | 2. Ananga Pala
+C. Sayyid Dynasty | 3. Jalaluddin Khalji
+D. Lodi Dynasty | 4. Khizr Khan
+(1) A → 2, B → 3, C → 4, D → 1
+(2) A → 3, B → 2, C → 4, D → 1
+(3) A → 4, B → 3, C → 2, D → 1
+(4) A → 1, B → 3, C → 4, D → 2
+= 1
+~ The Tomaras were a Rajput dynasty of the Delhi region, and tradition names Ananga Pala (Anangpal) as their founder, so A goes with 2. Jalaluddin Khalji founded the Khalji dynasty in 1290 after the end of the Mamluk (Slave) rule, so B goes with 3. Khizr Khan, who took Delhi in 1414 after the Tughlaqs, founded the Sayyid dynasty, so C goes with 4. Bahlul Lodi, an Afghan chief, took the throne in 1451 and founded the Lodi dynasty, the last of the Delhi Sultanate, so D goes with 1. The full match is A-2, B-3, C-4, D-1, which is option 1. The other options give at least two dynasties a wrong founder.
+
+Q 32 | cur | Sports
+In which Olympic Games did Leander Paes make his debut before winning India’s first Olympic tennis medal in the following edition?
+(1) Barcelona Olympic Games
+(2) Atlanta Olympic Games
+(3) Sydney Olympic Games
+(4) New Delhi Olympic Games
+= 1
+~ Leander Paes first played at the Olympics in Barcelona in 1992. In the next edition, Atlanta 1996, he won the bronze medal in men's singles by beating Fernando Meligeni of Brazil. It was India's first Olympic medal in tennis and the country's first individual medal since K. D. Jadhav's wrestling bronze in 1952. So Atlanta is where he won the medal, not where he made his debut. Sydney hosted the 2000 Games, after his medal. New Delhi has never hosted the Olympic Games; it hosted the Asian Games in 1951 and 1982 and the Commonwealth Games in 2010. Paes went on to play in seven Olympics, from 1992 to 2016.
+
+Q 33 | cur | International
+At which BIMSTEC Summit was the agreement to set up the Technology Transfer Facility in Colombo signed?
+(1) Third Summit
+(2) Fourth Summit
+(3) Fifth Summit
+(4) Sixth Summit
+= 3
+~ The Memorandum of Association for setting up the BIMSTEC Technology Transfer Facility in Colombo was signed at the Fifth BIMSTEC Summit, hosted by Sri Lanka on 30 March 2022 in virtual mode. The BIMSTEC Charter was also signed at the same summit. The facility is meant to help member countries share technology in fields such as biotechnology, agriculture, food processing, energy and health. The Third Summit was held at Nay Pyi Taw, Myanmar, in 2014, the Fourth at Kathmandu, Nepal, in 2018, and the Sixth at Bangkok, Thailand, in April 2025. BIMSTEC has seven members: Bangladesh, Bhutan, India, Myanmar, Nepal, Sri Lanka and Thailand.
+
+Q 34 | cur | Awards, Books & Persons
+Who wrote 'An Era of Darkness: The British Empire in India'?
+(1) Shashi Tharoor
+(2) Vikram Seth
+(3) Pavan Varma
+(4) Romila Thapar
+= 1
+~ "An Era of Darkness: The British Empire in India" (2016) was written by Shashi Tharoor, a Member of Parliament and former UN Under-Secretary-General. It argues that British rule drained India's wealth and harmed its industries and people. The book grew out of his 2015 Oxford Union speech on reparations, was published in Britain as "Inglorious Empire", and won the Sahitya Akademi Award for English in 2019. Vikram Seth is the novelist who wrote "A Suitable Boy". Pavan Varma, a former diplomat, wrote "The Great Indian Middle Class". Romila Thapar is a historian of ancient India known for "Asoka and the Decline of the Mauryas".
+
+Q 35 | cur | National
+A key appointment in India's disaster management sector was made in 2024. Which Indian Police Service (IPS) officer took charge as the "Director General of the National Disaster Response Force", leading the nation's primary disaster relief efforts?
+(1) Piyush Anand
+(2) Atul Karwal
+(3) Rajeev Kapoor
+(4) Pradeep Kumar
+= 1
+~ Piyush Anand, a 1991-batch IPS officer of the Uttar Pradesh cadre, was appointed Director General of the National Disaster Response Force (NDRF) in March 2024 and took charge on 1 April 2024. Before this he was Special Director General in the Central Industrial Security Force (CISF). Atul Karwal is a close option because he was the previous Director General, whom Piyush Anand replaced. Rajeev Kapoor and Pradeep Kumar did not hold this post in 2024. The NDRF was set up in 2006 under the Disaster Management Act, 2005, works under the Ministry of Home Affairs and has its headquarters in New Delhi.
+
+Q 36 | sci | Science & Technology
+Gaganyaan is planned to orbit Earth at approximately what altitude?
+(1) 100 km
+(2) 400 km
+(3) 1000 km
+(4) 36,000 km
+= 2
+~ Gaganyaan is India's first human spaceflight programme. ISRO plans to send a crew of 3 members to an orbit of about 400 km for a 3-day mission and bring them back safely with a landing in the sea. The launch vehicle is the human-rated LVM3 (HLVM3). An orbit of about 400 km is a low Earth orbit, close to the height of the International Space Station. A height of 100 km is only the Kármán line, commonly taken as the edge of space, and is too low for a stable orbit. A height of 1000 km is not the planned orbit. About 36,000 km is the geostationary orbit used by communication satellites.
+
+Q 37 | geo | World & Physical Geography
+Which of the following is unrelated to the components of population change?
+(1) Births
+(2) Deaths
+(3) Migration
+(4) Employment
+= 4
+~ The population of a place changes through only three processes: births, deaths and migration. Births add people, deaths reduce the number, and migration adds people when they come in (immigration) and reduces the number when they leave (emigration). So change in population = (births − deaths) + (immigration − emigration). The difference between the birth rate and the death rate is called the natural growth rate. Employment is an economic feature of the people. It may influence a person's decision to move to another place, but by itself it neither adds nor removes anyone, so it is not a component of population change.
+
+Q 38 | cur | Sports
+With reference to the All India Inter-Club U21 Men & Women Water Polo League – 2025, which of the following statements are accurate?
+1. The tournament was hosted at Mayo College in Ajmer, Rajasthan.
+2. It was organized under the aegis of the Western Naval Command.
+3. The event took place from 14 to 18 April 2025.
+(1) 1 and 2 only
+(2) 2 and 3 only
+(3) 1 and 3 only
+(4) 1, 2 and 3
+= 3
+~ The All India Inter-Club Under-21 Men and Women Water Polo League 2025 was held at Mayo College, Ajmer, Rajasthan, from 14 to 18 April 2025, so statements 1 and 3 are correct. Statement 2 is wrong. The event was a civilian club competition connected with the Swimming Federation of India, the national body for swimming, diving and water polo, and the entry fees went to the Rajasthan Swimming Association. The Western Naval Command, based in Mumbai, is a command of the Indian Navy and did not run it. Options 1, 2 and 4 all include statement 2, so only "1 and 3 only" remains.
+
+Q 39 | geo | Indian Geography
+Which state among the following is a major contributor to India’s iron ore reserves?
+(1) Maharashtra
+(2) Andhra Pradesh
+(3) Karnataka
+(4) Tamil Nadu
+= 3
+~ Karnataka is one of the leading iron ore states of India. According to the Indian Bureau of Mines (position as on 1 April 2020), it has about 12% of the country's hematite and nearly 70% of its magnetite resources. Important areas are Ballari-Hosapete-Sandur, Chitradurga, Chikkamagaluru (Baba Budan hills and Kudremukh). The other big hematite states are Odisha (about 39%), Jharkhand and Chhattisgarh. Among the given options, Andhra Pradesh has about 13% of the magnetite but under 2% of the hematite, Tamil Nadu has about 5% of the magnetite, and Maharashtra has only a small share. So Karnataka is far ahead of the other three.
+
+Q 40 | sci | Biology
+Which of these is an odd one out?
+(1) ATP
+(2) Glucose
+(3) DNA
+(4) NADH
+= 3
+~ The grouping is by the work each molecule does in the cell. Glucose is the fuel that is broken down in respiration. NADH is a coenzyme that carries high-energy electrons from this breakdown. ATP (adenosine triphosphate) is the energy currency that cells spend. All three take part directly in energy metabolism. DNA (deoxyribonucleic acid) is different: it stores hereditary information and passes it on, and it is not used as an energy source or carrier. So DNA is the odd one out. If one looked only at chemical structure, glucose could seem different, because the other three contain nucleotides, but SSC has used function as the basis.
+
+Q 41 | pol | Constitution & Rights
+Through which Constitutional Amendment was Article 21A introduced, mandating free and compulsory education as a Fundamental Right for children between 6 and 14 years of age?
+(1) 42nd Amendment Act
+(2) 86th Amendment Act
+(3) 93rd Amendment Act
+(4) 44th Amendment Act
+= 2
+~ The 86th Constitutional Amendment Act, 2002 inserted Article 21A, which makes free and compulsory education for children of 6 to 14 years a Fundamental Right. The same Act changed Article 45 (early childhood care and education up to six years) and added the eleventh Fundamental Duty, Article 51A(k), for parents and guardians. The Right to Education Act, 2009 put it into effect from 1 April 2010. The 42nd Amendment (1976) added the Fundamental Duties and the words Socialist, Secular and Integrity to the Preamble. The 44th (1978) removed the right to property from the Fundamental Rights. The 93rd (2005) added Article 15(5) on reservation in educational institutions.
+
+Q 42 | sci | Physics
+What happens when an ideal fluid flows through a narrowing horizontal pipe?
+(1) Speed decreases, Pressure increases
+(2) Speed increases, Pressure decreases
+(3) Both Speed and Pressure increases
+(4) Both speed and pressure decreases
+= 2
+~ Two rules decide this. By the equation of continuity, A1v1 = A2v2, the same volume of fluid must pass every section each second, so when the area of the pipe becomes smaller, the speed becomes greater. By Bernoulli's principle for a horizontal pipe, P + (1/2)ρv^2 = constant, because the height does not change. So when the speed rises, the pressure must fall. Hence in the narrow part speed increases and pressure decreases. Option 1 describes a widening pipe. Options 3 and 4 are not possible, because in a horizontal pipe speed and pressure change in opposite directions. The venturimeter works on this idea.
+
+Q 43 | eco | Agriculture, Industry & Trade
+Which of the following best describes the purpose of the National Single Window System (NSWS) portal launched by the Ministry of Commerce & Industry?
+(1) To streamline pension disbursal mechanisms for unorganized workers
+(2) To facilitate industrial clearances and approvals through a single digital platform
+(3) To monitor school enrollments across states using Aadhaar linkage
+(4) To centralize water quality testing across urban and rural regions
+= 2
+~ The National Single Window System (NSWS) is an online portal launched in September 2021 by the Ministry of Commerce and Industry. It is a single digital platform where an investor can find out which approvals a business needs, apply for clearances from central ministries and state governments, and track the applications, without visiting many offices. Its aim is to improve the ease of doing business. The other options describe work outside this ministry's portal: pensions for unorganised workers come under schemes such as PM Shram Yogi Maandhan, school enrolment data is collected through UDISE+, and water quality testing is part of drinking water programmes such as the Jal Jeevan Mission.
+
+Q 44 | ih | Art & Culture
+Consider the statements about Tippani :
+1. Originated among Saurashtra women tamping lime floors with wooden rods.
+2. Male drummers provide dhol–nagara accompaniment.
+Which is/are correct?
+(1) Only 1 correct
+(2) Only 2 correct
+(3) Both 1 & 2 correct
+(4) Neither 1 nor 2 correct
+= 3
+~ Tippani is a folk dance of the Saurashtra region of Gujarat, linked with the Chorwad and Veraval area. It grew out of work: women labourers beat the wet lime floor of a new house or terrace with long wooden rods called tippani to make it hard and level, and they sang and moved in rhythm to make the work lighter. So statement 1 is correct. The dance is performed by women, while the musicians give the beat on drums such as the dhol and nagara, along with instruments like shehnai and manjira. SSC accepts statement 2 also as correct, so the answer is both 1 and 2.
+
+Q 45 | eco | Planning, Growth & Budget
+Read the below statements marked as Assertion (A) and Reason (R). Mark the correct options:
+Assertion (A): Human Development Index (HDI) in India improved significantly post-2010.
+Reason (R): The methodology was revised globally to include inequality-adjusted Human Development Index (HDI).
+(1) Both A and R are true, and R is the correct explanation of A.
+(2) Both A and R are true, but R is not the correct explanation of A.
+(3) A is true, but R is false.
+(4) A is false, but R is true.
+= 2
+~ India's HDI has risen clearly since 2010, apart from a small dip in the Covid years; UNDP's 2025 report puts it at 0.685 for 2023, with rank 130 out of 193 countries. So A is true. In its 2010 Human Development Report, UNDP revised the method and introduced the Inequality-adjusted HDI (IHDI), so R is also true. But R does not explain A. India's HDI rose because of longer life expectancy, more years of schooling and higher income per person. The IHDI is a separate measure that lowers the HDI value according to the inequality in a country, so adding it cannot raise India's score. Hence both are true, but R is not the correct explanation of A.
+
+Q 46 | geo | Environment & Ecology
+Why are the Western Ghats considered globally significant according to UNESCO?
+(1) They categorize urban rivers based on their economic contribution to the city.
+(2) They influence the Indian monsoon and are among the world's top biodiversity hotspots.
+(3) They are located near the equator and host polar species.
+(4) They form the only volcanic plateau in peninsular India with desert flora.
+= 2
+~ UNESCO added the Western Ghats to the World Heritage List in 2012 as a natural site made up of 39 parts in Kerala, Karnataka, Tamil Nadu and Maharashtra. UNESCO notes that these mountains are older than the Himalayas, that they influence the Indian monsoon weather pattern by checking the rain-bearing south-west winds, and that they are one of the world's eight "hottest hotspots" of biological diversity, with many species found nowhere else. Option 1 has nothing to do with mountains. Option 3 is wrong because polar species do not live in this tropical region. Option 4 is wrong because the Ghats have evergreen and other forests, not desert flora.
+
+Q 47 | pol | Government & Parliament
+Article 312 provides for creation of new _______ by Parliament.
+(1) Union Territories
+(2) Constitutional Amendments
+(3) All India Services
+(4) Finance Commissions
+= 3
+~ Article 312 allows Parliament to create new All India Services common to the Union and the States. First the Rajya Sabha must pass a resolution, supported by at least two-thirds of the members present and voting, that it is necessary in the national interest; then Parliament makes the law. The IAS and IPS are treated as services created under this article, and the Indian Forest Service was added in 1966. The article also mentions an all-India judicial service. The other options come under different articles: new Union Territories and States under Articles 2 and 3, constitutional amendments under Article 368, and the Finance Commission, set up by the President, under Article 280.
+
+Q 48 | eco | Planning, Growth & Budget
+Read the following Assertion (A) and Reason (R) carefully and choose the correct option.
+Assertion (A): Self-reliance was a major objective of India's early planning era.
+Reason (R): India sought to reduce dependence on foreign aid and imports post-independence.
+(1) Both A and R are true and R is the correct explanation of A.
+(2) Both A and R are true but R is not the correct explanation of A.
+(3) A is true but R is false.
+(4) A is false but R is true.
+= 1
+~ The goals of India's Five Year Plans were growth, modernisation, self-reliance and equity, so A is true. After independence India depended on other countries for food, machines, technology and aid, and leaders feared that this could affect its freedom to decide its own policies. So the country tried to cut imports and foreign aid by making goods at home, through heavy industries in the public sector and the policy of import substitution. So R is also true. This wish to reduce dependence is exactly why self-reliance was made a goal of planning, so R correctly explains A. That rules out option 2, and options 3 and 4 fail because both statements are true.
+
+Q 49 | sci | Science & Technology
+What is India's first successful interplanetary mission?
+(1) Chandrayaan-1
+(2) Mangalyaan
+(3) Gaganyaan
+(4) Aditya-L1
+= 2
+~ Mangalyaan, officially the Mars Orbiter Mission (MOM), was India's first interplanetary mission. ISRO launched it on 5 November 2013 by PSLV-C25 from Sriharikota, and it entered the orbit of Mars on 24 September 2014. India became the first country to reach Mars orbit in its first attempt. Chandrayaan-1 (2008) went to the Moon, which is the Earth's satellite and not another planet, so it is a lunar mission. Gaganyaan is the human spaceflight programme, which will stay in a low Earth orbit. Aditya-L1, launched in September 2023, studies the Sun from the L1 point about 15 lakh km from the Earth and does not visit any planet.
+
+Q 50 | pol | Judiciary & Constitutional Bodies
+Consider the following statements:
+1. Article 262 empowers Parliament to set up tribunals for river disputes.
+2. The Supreme Court has appellate jurisdiction in such disputes.
+Which of the above is/are correct?
+(1) Only 1
+(2) Only 2
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 1
+~ Article 262(1) lets Parliament make a law for settling disputes about the waters of inter-State rivers. Using it, Parliament passed the Inter-State River Water Disputes Act, 1956, under which the Centre sets up tribunals such as those for the Cauvery and Krishna. So statement 1 is correct. Article 262(2) allows Parliament to bar the Supreme Court and other courts from such disputes, and Section 11 of the 1956 Act does so. The law gives no regular appeal to the Supreme Court, so statement 2 is taken as wrong. In the Cauvery case the Court did hear pleas by special leave under Article 136, but that is a special power and not an appeal provided by Article 262.
+
+Q 51 | qa | Number System & Simplification
+Simplify: (2.4 + 3.125) × 0.25 − (0.75 ÷ 0.3)
+(1) −1.11875
+(2) 1.11875
+(3) 2.8756
+(4) −2.8756
+= 1
+~ Work out the brackets first, then multiply, and subtract at the end. First bracket: 2.4 + 3.125 = 5.525. Second bracket: 0.75 ÷ 0.3 = 7.5 ÷ 3 = 2.5. Now 5.525 × 0.25 is one-fourth of 5.525, that is 1.38125. So the expression becomes 1.38125 − 2.5 = −1.11875. The answer must be negative because 2.5 is larger than 1.38125, so 1.11875 and 2.8756 cannot be right. The value −2.8756 does not come from any correct order of working. Always check the sign in such sums, because the same number with the opposite sign is given as a trap.
+
+Q 52 | qa | Ratio, Average & Mixtures
+If 20% of (P + Q) = 50% of (P − Q), then find the ratio P: Q.
+(1) 3 : 7
+(2) 7 : 3
+(3) 2 : 5
+(4) 5 : 2
+= 2
+~ The percent sign is on both sides, so it cancels: 20(P + Q) = 50(P − Q). Divide both sides by 10: 2(P + Q) = 5(P − Q). Open the brackets: 2P + 2Q = 5P − 5Q. Bring like terms together: 2Q + 5Q = 5P − 2P, so 7Q = 3P. Hence P/Q = 7/3 and P : Q = 7 : 3. Check with P = 7 and Q = 3: 20% of 10 = 2 and 50% of 4 = 2, so both sides are equal. The option 3 : 7 is the reverse ratio, and it would make P − Q negative.
+
+Q 53 | qa | Percentage, Profit & Interest
+A shopkeeper mixes two varieties of pulses – one costing ₹80 per kg and the other costing ₹100 per kg, in the ratio 3 : 1. If he sells the mixed variety at ₹91.80 per kg, find his gain or loss percent.
+(1) 8% Loss
+(2) 10% Gain
+(3) 8% Gain
+(4) 10% Loss
+= 3
+~ Find the cost price of 1 kg of the mixture first. Take 3 kg of the ₹80 variety and 1 kg of the ₹100 variety. Total cost = 3 × 80 + 1 × 100 = 240 + 100 = ₹340 for 4 kg. So the cost price per kg = 340 ÷ 4 = ₹85. The selling price is ₹91.80 per kg, which is more than the cost, so there is a gain. Gain = 91.80 − 85 = ₹6.80 per kg. Gain percent = (6.80 ÷ 85) × 100 = 8%. So the shopkeeper gains 8%. Both loss options are ruled out because the selling price is above the cost price.
+
+Q 54 | qa | Ratio, Average & Mixtures
+A and B invest ₹45,000 and ₹60,000 respectively. A remains in business for 8 months, B for 6 months. If the total profit is ₹36,000, what is A’s share?
+(1) ₹16,000
+(2) ₹18,000
+(3) ₹20,000
+(4) ₹24,000
+= 2
+~ In a partnership, profit is shared in the ratio of capital × time. For A: 45,000 × 8 = 3,60,000. For B: 60,000 × 6 = 3,60,000. So the ratio of their shares is 3,60,000 : 3,60,000 = 1 : 1. A put in less money but kept it for a longer time, so both have equal shares. Total profit is ₹36,000, therefore A's share = 36,000 ÷ 2 = ₹18,000, and B also gets ₹18,000. If the time is ignored, the ratio of capital 45 : 60 = 3 : 4 would give a wrong share, so months must be used here.
+
+Q 55 | qa | Ratio, Average & Mixtures
+The average weight of 30 students is 60 kg. If one student is removed, the average drops to 59.5 kg. What is the weight of the removed student?
+(1) 74.5 kg
+(2) 84.5 kg
+(3) 70.5 kg
+(4) 16.5 kg
+= 1
+~ Total weight = average × number of students. For 30 students the total is 30 × 60 = 1800 kg. After one student is removed, 29 students remain and their average is 59.5 kg, so their total is 29 × 59.5 = 1725.5 kg. Weight of the removed student = 1800 − 1725.5 = 74.5 kg. Short method: the average of the other 29 students fell by 0.5 kg each, so the removed student weighed 60 + 29 × 0.5 = 60 + 14.5 = 74.5 kg. The average dropped, so the student must be heavier than 60 kg, which rules out 16.5 kg.
+
+Q 56 | qa | Ratio, Average & Mixtures
+In a group of 40 boys, the average height was initially determined to be 160 cm. However, it was later discovered that the height of one boy was incorrectly recorded as 165 cm when it should have been 156 cm. Calculate the accurate average height.
+(1) 129.675 cm
+(2) 150.845 cm
+(3) 159.775 cm
+(4) 179.275 cm
+= 3
+~ The wrong total height = 40 × 160 = 6400 cm. One boy was recorded as 165 cm in place of 156 cm, so the total was too large by 165 − 156 = 9 cm. The correct total = 6400 − 9 = 6391 cm. The correct average = 6391 ÷ 40 = 159.775 cm. Short method: the extra 9 cm is spread over 40 boys, so the average falls by 9 ÷ 40 = 0.225 cm, and 160 − 0.225 = 159.775 cm. An error of only 9 cm in 40 boys can change the average very little, so the other three options are far too low or too high.
+
+Q 57 | qa | Percentage, Profit & Interest
+If ₹5000 amounts to ₹6050 over 2 years with compound interest, what is the annual interest rate?
+(1) 10%
+(2) 9%
+(3) 8%
+(4) 11%
+= 1
+~ For compound interest, Amount = P × (1 + r/100)^n. Here P = 5000, Amount = 6050 and n = 2 years. So (1 + r/100)^2 = 6050 ÷ 5000 = 1.21. Taking the square root, 1 + r/100 = 1.1, so r/100 = 0.1 and r = 10%. Check: after the first year 5000 becomes 5500, and after the second year 5500 + 10% of 5500 = 5500 + 550 = ₹6050, which matches the question. With 9% the amount would be 5000 × 1.1881 = ₹5940.50 and with 11% it would be 5000 × 1.2321 = ₹6160.50, so they do not fit.
+
+Q 58 | qa | Percentage, Profit & Interest
+A fruit vendor sells 15 kg of apples for ₹750, thereby gaining the cost price of 5 kg of apples. What is his profit percentage?
+(1) 28.65%
+(2) 33.33%
+(3) 26.32%
+(4) 31.56%
+= 2
+~ Let the cost price of 1 kg of apples be ₹x. He sells 15 kg, so the cost price of the apples sold is 15x. His gain is the cost price of 5 kg, that is 5x. Profit percent = (gain ÷ cost price) × 100 = (5x ÷ 15x) × 100 = 1/3 × 100 = 33.33%. The amount ₹750 is not needed for the answer, but it can be used to check: selling price = 15x + 5x = 20x = 750, so x = 37.50. The cost of 15 kg = ₹562.50 and the gain = 750 − 562.50 = ₹187.50, which is one-third of 562.50.
+
+Q 59 | qa | Percentage, Profit & Interest
+An oven has a marked price of ₹ 12,000. It is sold with two successive discounts. If the second discount is 20% and the final selling price is ₹ 8,400, what is the percentage of the first discount?
+(1) 10%
+(2) 12%
+(3) 12.5%
+(4) 15%
+= 3
+~ Let the price after the first discount be ₹y. The second discount is 20%, so the buyer pays 80% of y. Therefore 0.80 × y = 8,400, which gives y = 8,400 ÷ 0.80 = ₹10,500. The first discount brought the price from ₹12,000 to ₹10,500, so the first discount = 12,000 − 10,500 = ₹1,500. As a percentage of the marked price it is (1,500 ÷ 12,000) × 100 = 12.5%. Check: 12,000 less 12.5% is 10,500, and 10,500 less 20% is 8,400. Note that the total discount is 30%, but the first one is not simply 30 − 20 = 10%, because the second discount is taken on the reduced price.
+
+Q 60 | qa | Ratio, Average & Mixtures
+A barrel contains a mixture of alcohol and water in the ratio 7:4 respectively. If 12 litres of water are added to it, the ratio of alcohol to water becomes 7:6. Find the initial total quantity of the mixture in the barrel.
+(1) 33 litres
+(2) 44 litres
+(3) 55 litres
+(4) 66 litres
+= 4
+~ Let the alcohol be 7x litres and the water 4x litres. Only water is added, so the alcohol stays 7x. After adding 12 litres the water is 4x + 12. The new ratio is 7 : 6, so 7x ÷ (4x + 12) = 7 ÷ 6. This gives 6x = 4x + 12, so 2x = 12 and x = 6. The initial mixture = 7x + 4x = 11x = 11 × 6 = 66 litres. Check: alcohol 42 litres and water 24 litres; after adding 12 litres the water is 36 litres, and 42 : 36 = 7 : 6. In short, the alcohol part is 7 in both ratios, so 2 parts of water = 12 litres and 11 parts = 66 litres.
+
+Q 61 | qa | Percentage, Profit & Interest
+A furniture store marks its items at 80% above the cost price. They offer a discount of 30% on the marked price. If a customer receives an additional loyalty discount of ₹250, and the store still makes a 12% profit on the cost price, what is the cost price of the furniture item?
+(1) ₹1,785.71
+(2) ₹2,585.36
+(3) ₹1,528.24
+(4) ₹2,879.45
+= 1
+~ Let the cost price be ₹C. The marked price is 80% above cost, so it is 1.80C. After a 30% discount the price is 70% of 1.80C = 1.26C. A further ₹250 is taken off, so the final selling price = 1.26C − 250. The store still earns a 12% profit, so the selling price is also 1.12C. Therefore 1.26C − 250 = 1.12C, which gives 0.14C = 250 and C = 250 ÷ 0.14 = ₹1,785.71 (approximately). Check: 1.26 × 1,785.71 = ₹2,250, less ₹250 is ₹2,000, and 1.12 × 1,785.71 is also ₹2,000. So option 1 is right.
+
+Q 62 | qa | Mensuration
+A spherical ball is submerged in water in a cylindrical container. The radius of the cylindrical container is 5 cm, and the height is 30 cm. What is the volume of water displaced by the ball if its radius is 4 cm?
+(1) 640/3 π cm^3
+(2) 320/3 π cm^3
+(3) 160/3 π cm^3
+(4) 256/3 π cm^3
+= 4
+~ A body that is fully under water displaces water equal to its own volume. So the volume of water displaced = volume of the ball. Volume of a sphere = 4/3 × π × r^3. With r = 4 cm, r^3 = 64, so the volume = 4/3 × π × 64 = 256/3 π cm^3. The size of the container (radius 5 cm and height 30 cm) is extra information. It only tells us that the ball of diameter 8 cm fits inside the vessel of diameter 10 cm. It would be needed if the rise in water level were asked: 256/3 ÷ 25 = 3.41 cm approximately.
+
+Q 63 | qa | Mensuration
+A hemispherical dome covers a circular area of diameter 20 m. What is the approximate curved surface area of this dome?
+(1) 628 m^2
+(2) 514 m^2
+(3) 408 m^2
+(4) 762 m^2
+= 1
+~ The dome is a hemisphere, and its base is the circular area of diameter 20 m. So the radius r = 20 ÷ 2 = 10 m. The curved surface area of a hemisphere is 2πr^2. Therefore the area = 2 × 3.14 × 10 × 10 = 2 × 314 = 628 m^2 approximately. The flat circular floor under the dome is not a part of the curved surface, so πr^2 = 314 m^2 is not added. Two common mistakes are using the diameter 20 in place of the radius, and using 3πr^2, which is the total surface area of a solid hemisphere (942 m^2).
+
+Q 64 | qa | Mensuration
+A hollow hemisphere has uniform thickness. Its inner radius is r, and outer radius is R. If R=2r, find the ratio of outer to inner curved surface areas.
+(1) 4 : 1
+(2) 7:4
+(3) 6:5
+(4) 2:5
+= 1
+~ The curved surface area of a hemisphere is 2π × (radius)^2. The outer curved surface area = 2πR^2 and the inner curved surface area = 2πr^2. Their ratio = 2πR^2 : 2πr^2 = R^2 : r^2. Now R = 2r, so R^2 = 4r^2, and the ratio = 4r^2 : r^2 = 4 : 1. In general, areas of similar shapes are in the ratio of the squares of their lengths, so when the radius is doubled the surface area becomes 4 times. The option 2:5 is not possible at all, because the outer surface must be larger than the inner one.
+
+Q 65 | qa | Mensuration
+A square pyramid has lateral surface area equal to twice the base area. If base side = 6 cm, find slant height.
+(1) 6 cm
+(2) 5 cm
+(3) 4 cm
+(4) 2 cm
+= 1
+~ The base is a square of side 6 cm, so the base area = 6 × 6 = 36 cm^2. The lateral surface area is twice this, that is 2 × 36 = 72 cm^2. For a pyramid, lateral surface area = 1/2 × perimeter of base × slant height. The perimeter of the base = 4 × 6 = 24 cm. So 1/2 × 24 × l = 72, which gives 12l = 72 and l = 6 cm. Check: each of the four triangular faces has area 1/2 × 6 × 6 = 18 cm^2, and 4 × 18 = 72 cm^2. In such a pyramid the slant height is always equal to the base side.
+
+Q 66 | qa | Mensuration
+A circular garden has a diameter of 28 m. If a gardener wants to fence 75% of the garden's circumference, what length of fencing is needed? (Use π= 22/7)
+(1) 56 m
+(2) 66 m
+(3) 64 m
+(4) 62 m
+= 2
+~ The circumference of a circle = π × diameter. Here it is 22/7 × 28 = 22 × 4 = 88 m. Only 75% of the circumference has to be fenced, and 75% = 3/4. So the length of fencing needed = 3/4 × 88 = 66 m. The remaining one-fourth, that is 22 m, is left open. A common mistake is to take 28 m as the radius; then the circumference would come to 176 m and 75% of it would be 132 m, which is not among the options. So the correct answer is 66 m.
+
+Q 67 | qa | Geometry
+In an equilateral triangle with side length 'a', what is the ratio of the circumradius to the inradius?
+(1) 2:1
+(2) 3:1
+(3) 4:1
+(4) 1:2
+= 1
+~ In an equilateral triangle the centroid, circumcentre and incentre are the same point, and it lies on the median. The centroid divides the median in the ratio 2 : 1 from the vertex. The longer part, from the centre to the vertex, is the circumradius R, and the shorter part, from the centre to the side, is the inradius r. So R : r = 2 : 1. By formula, R = a/√3 and r = a/(2√3), so R ÷ r = 2. The ratio does not depend on the value of a. The option 1:2 is the ratio of the inradius to the circumradius, which is the reverse.
+
+Q 68 | qa | Geometry
+A triangle ABC is inscribed in a circle. A tangent is drawn to the circle at point A, intersecting the extension of side BC at D. If AD=6 cm and CD=4 cm, what is the length of side BC?
+(1) 5 cm
+(2) 6 cm
+(3) 7 cm
+(4) 8 cm
+= 1
+~ DA is a tangent to the circle and DCB is a secant from the same outside point D. By the tangent-secant theorem, DA^2 = DC × DB. Here AD = 6 cm and CD = 4 cm, so 6^2 = 4 × DB, that is 36 = 4 × DB and DB = 9 cm. The point C lies between D and B, so DB = DC + BC. Therefore BC = 9 − 4 = 5 cm. The theorem comes from the similar triangles DAC and DBA, because the angle between the tangent and the chord AC is equal to angle ABC. Remember that 9 cm is the whole length DB, not the side BC.
+
+Q 69 | qa | Geometry
+In a trapezoid ABCD with AB parallel to CD, the diagonals AC and BD intersect at E. What is the ratio of the area of △ABE to the area of △CDE?
+(1) The ratio of AB to CD squared.
+(2) The ratio of AB to CD.
+(3) The ratio of the perimeter of △ABE to the perimeter of △CDE.
+(4) The ratio of the area of △ABC to the area of △BCD.
+= 1
+~ AB is parallel to CD, so angle EAB = angle ECD and angle EBA = angle EDC (alternate angles). Hence △ABE and △CDE are similar, with AB matching CD. Areas of similar triangles are in the ratio of the squares of their matching sides, so area △ABE : area △CDE = AB^2 : CD^2 = (AB/CD)^2, which is the ratio of AB to CD squared. The ratio AB : CD without the square is the ratio of the sides, and also of the perimeters, so options 2 and 3 are not right. △ABC and △BCD have the same height, so their areas are only in the ratio AB : CD.
+
+Q 70 | qa | Geometry
+A circle with radius x touches another circle with radius 2x externally. What is the length of a direct common tangent?
+(1) 2x
+(2) 3x
+(3) 2x√2
+(4) 3x√2
+= 3
+~ When two circles touch externally, the distance between their centres is the sum of the radii: d = x + 2x = 3x. The length of a direct common tangent = √(d^2 − (R − r)^2). Here R − r = 2x − x = x. So the length = √((3x)^2 − x^2) = √(9x^2 − x^2) = √(8x^2) = 2√2 x, which is written as 2x√2. For circles that touch externally there is also a short formula: length = 2√(R × r) = 2√(2x × x) = 2x√2, the same result. The value 3x is the distance between the centres, not the length of the tangent.
+
+Q 71 | qa | Geometry
+Two circles with radii 6 cm and 2 cm have their centers 10 cm apart. How many common tangents can be drawn between them, and what type(s) of tangents are they?
+(1) 4 tangents: 2 direct and 2 transverse
+(2) 3 tangents: 2 direct and 1 transverse
+(3) 2 tangents: only direct tangents
+(4) 0 tangents: the larger circle completely contains the smaller one
+= 1
+~ Compare the distance between the centres with the sum of the radii. The sum of the radii = 6 + 2 = 8 cm, and the distance between the centres is 10 cm. As 10 > 8, the two circles lie completely apart and do not touch. Two separate circles have 4 common tangents: 2 direct and 2 transverse. There would be 3 tangents if the circles touched externally (distance 8 cm), 2 direct tangents if they cut each other (distance between 4 cm and 8 cm), and no common tangent if the smaller circle lay inside the larger one without touching it (distance less than 4 cm).
+
+Q 72 | qa | Geometry
+Two chords AB and CD intersect at a point P inside a circle. If AP = 6 cm, PB = 8 cm, and CP = 4 cm, what is the length of PD?
+(1) 10 cm
+(2) 12 cm
+(3) 16 cm
+(4) 18 cm
+= 2
+~ When two chords of a circle cut each other at a point inside the circle, the product of the two parts of one chord is equal to the product of the two parts of the other chord. So AP × PB = CP × PD. Putting the values, 6 × 8 = 4 × PD, so 48 = 4 × PD and PD = 48 ÷ 4 = 12 cm. This rule comes from the similar triangles APC and DPB, whose angles standing on the same arc are equal. Check: 6 × 8 = 48 and 4 × 12 = 48, so both products match. The other options give 40, 64 and 72, which are not equal to 48.
+
+Q 73 | qa | Geometry
+In a circle, a chord AB is 12 cm long and is at a distance of 4 cm from the center. What is the radius of the circle?
+(1) √52 cm
+(2) √65 cm
+(3) 8 cm
+(4) None of these
+= 1
+~ The perpendicular from the centre of a circle to a chord cuts the chord into two equal parts. So half of the chord AB = 12 ÷ 2 = 6 cm. The distance of the chord from the centre is 4 cm. The radius, this distance and half of the chord form a right-angled triangle in which the radius is the hypotenuse. So r^2 = 6^2 + 4^2 = 36 + 16 = 52, and r = √52 cm, which is about 7.2 cm. The option 8 cm would need r^2 = 64 and √65 cm would need r^2 = 65, so they do not fit. As √52 is given, "None of these" is also wrong.
+
+Q 74 | qa | Number System & Simplification
+What is the value of (0.02^3 + 0.004^3) ÷ (0.2^3 + 0.04^3)?
+(1) 0.002
+(2) 0.0045
+(3) 0.0102
+(4) 0.001
+= 4
+~ Look at the numbers of the two brackets: 0.02 is one-tenth of 0.2, and 0.004 is one-tenth of 0.04. So 0.02^3 = (0.1 × 0.2)^3 = 0.001 × 0.2^3, and 0.004^3 = 0.001 × 0.04^3. The first bracket therefore equals 0.001 × (0.2^3 + 0.04^3). When it is divided by (0.2^3 + 0.04^3), the common bracket cancels and 0.001 is left. Check by direct working: 0.000008 + 0.000000064 = 0.000008064 and 0.008 + 0.000064 = 0.008064, and their quotient is 0.001. Finding the common factor saves the long decimal calculation.
+
+Q 75 | qa | Number System & Simplification
+What is the value of (0.4×0.4×0.4 + 0.02×0.02×0.02) ÷ (1.2×1.2×1.2 + 0.06×0.06×0.06)?
+(1) 1/27
+(2) 5/27
+(3) 11/67
+(4) 41/27
+= 1
+~ Write the products as cubes: (0.4^3 + 0.02^3) ÷ (1.2^3 + 0.06^3). Now 1.2 = 3 × 0.4 and 0.06 = 3 × 0.02. So 1.2^3 = 27 × 0.4^3 and 0.06^3 = 27 × 0.02^3. The second bracket is therefore 27 × (0.4^3 + 0.02^3). The common bracket cancels and the value left is 1/27. Check by direct working: 0.064 + 0.000008 = 0.064008 and 1.728 + 0.000216 = 1.728216, and 0.064008 × 27 = 1.728216. The value must be much smaller than 1, so 41/27 cannot be right.
+
+Q 76 | eng | Vocabulary
+Select the most appropriate synonym of the given word: HAPHAZARD
+(1) Organized
+(2) Intentional
+(3) Random
+(4) Planned
+= 3
+~ Haphazard means done without any plan, order or system, as in "The books were kept in a haphazard way." Random means happening or chosen without a definite plan or pattern, so it is the closest in meaning. The other three words are opposites in sense: organized means arranged in a proper order, intentional means done on purpose, and planned means decided or arranged beforehand. A quick clue is that three options point to order and purpose, and only one points to the lack of them.
+
+Q 77 | eng | Vocabulary
+Select the most appropriate antonym of the given word. Reverence
+(1) Respect
+(2) Devotion
+(3) Contempt
+(4) Worship
+= 3
+~ Reverence is a noun that means deep respect mixed with admiration, as in "People spoke of the saint with reverence." Its opposite is contempt, the feeling that a person or thing deserves no respect at all. The other options lie on the same side as reverence: respect means high regard, devotion means strong love or loyalty, and worship means showing honour to a god or a greatly admired person. These three are near synonyms, so they cannot be the antonym.
+
+Q 78 | eng | Idioms & One-word Substitution
+Choose the correct meaning of idiom:
+Not fit to hold a candle to
+(1) Excellent in comparison
+(2) Similar in ability
+(3) Greatly inferior to
+(4) Superior to in some aspects
+= 3
+~ If a person is not fit to hold a candle to someone, he is much worse than that person and cannot be compared with him. The idea comes from the time when an assistant held a candle so that a skilled worker could see; someone not fit even for this small job was very inferior. Example: "As a singer, he is not fit to hold a candle to his sister." "Excellent in comparison" and "superior to in some aspects" give the opposite sense, and "similar in ability" means equal, which the idiom denies.
+
+Q 79 | eng | Vocabulary
+Select the most appropriate antonym of the given word. Incandescent
+(1) Dusky
+(2) Resplendent
+(3) Glistening
+(4) Fulgent
+= 1
+~ Incandescent means glowing or shining very brightly, especially because of great heat, as in an incandescent bulb. The opposite idea is lack of light, and dusky means dim, shadowy or dark in colour, so it is the antonym. The other three all speak of brightness: resplendent means shining and splendid in appearance, glistening means shining with a sparkling or wet light, and fulgent, a rare literary word, means very bright or dazzling. They are close in meaning to incandescent, not opposite to it.
+
+Q 80 | eng | Spelling
+Spot the 'correct spelling' of a lab toxicity assay term.
+(1) Cytotoxisity
+(2) Cytotoxicity
+(3) Cytotoxicety
+(4) Cytotoxcity
+= 2
+~ The correct spelling is cytotoxicity, which means the quality of being harmful to living cells. Break the word into parts: cyto (cell) + toxic (poisonous) + ity (a noun ending). Since the adjective toxic ends in c, the noun keeps that c and simply adds -ity, just as electric gives electricity. Cytotoxisity wrongly changes c to s, cytotoxicety has e in place of i in the ending, and cytotoxcity drops the i between x and c. Only the second option keeps every part of the word.
+
+Q 81 | eng | Idioms & One-word Substitution
+Choose the correct 'one-word substitute' for: 'A person who is indifferent to pain or pleasure'.
+(1) Apathetic
+(2) Stoic
+(3) Ascetic
+(4) Hedonist
+= 2
+~ A stoic is a person who bears pain and pleasure alike without showing or being moved by feeling. The word comes from the Stoics, a school of philosophers in ancient Greece who taught self-control. Apathetic is an adjective meaning showing no interest or concern in general; it does not name a person and does not speak of pain and pleasure. An ascetic gives up comforts and lives a very simple life, usually for religious reasons. A hedonist believes that pleasure is the most important thing in life, which is nearly the opposite.
+
+Q 82 | eng | Idioms & One-word Substitution
+Choose the correct 'one-word substitute' for: 'One who pretends to have knowledge or skills'.
+(1) Savante
+(2) Charlatan
+(3) Virtuoso
+(4) Connoisseur
+= 2
+~ A charlatan is a person who falsely claims to have special knowledge or skill, for example a fake doctor who sells useless medicines. The main point is the pretence. The other options name people whose knowledge or skill is real. A savant (printed here as savante) is a very learned person, a virtuoso is a person with outstanding skill, especially in playing music, and a connoisseur is an expert judge in matters of taste such as art, food or wine. So only charlatan fits the words "one who pretends".
+
+Q 83 | eng | Fill in the Blanks & Cloze Test
+Select the correct phrasal verb:
+We need to _______ the old files before moving the new ones.
+(1) clean out
+(2) clear off
+(3) wipe over
+(4) go over
+= 1
+~ To clean out a place or a set of things means to empty it by removing what is old or not needed. Before new files are moved in, the old ones must be removed, so "clean out" suits the sentence. "Clear off" is used for removing things from a surface such as a table, or for telling someone to go away. "Wipe over" means to pass a cloth across a surface, and "go over" means to check or examine something carefully. Checking the old files would not make room for the new ones.
+
+Q 84 | eng | Fill in the Blanks & Cloze Test
+Select the correct option:
+In light of recent discoveries, the theory has been subject to rigorous _______ and reinterpretation.
+(1) scrutiny
+(2) sanction
+(3) insinuation
+(4) subversion
+= 1
+~ Scrutiny means careful and detailed examination. New discoveries make scholars examine an old theory closely and explain it afresh, so "rigorous scrutiny and reinterpretation" makes good sense, and "rigorous scrutiny" is a common word pair. Sanction means official permission or a penalty, which has no link with discoveries here. Insinuation is an unpleasant hint made in an indirect way, so it cannot be rigorous. Subversion means trying to weaken or overthrow a system or authority from within, which does not go with reinterpreting a theory.
+
+Q 85 | eng | Error Spotting & Sentence Improvement
+Find the part of the sentence that contains an error:
+Much efforts have been made (1)/ by the development team (2)/ to reduce the application's loading time (3)/ without compromising features. (4)/
+(1) (1)
+(2) (2)
+(3) (3)
+(4) (4)
+= 1
+~ The error is in part (1). "Much" is used with uncountable nouns, such as much water or much time, while "efforts" is a plural countable noun and needs "many". The correct sentence is "Many efforts have been made by the development team to reduce the application's loading time without compromising features." "Much effort has been made" is also correct, because effort is then used as an uncountable noun with a singular verb. In the other parts, "by" for the doer, "to reduce" for purpose and "without" followed by an -ing form are all right.
+
+Q 86 | eng | Voice & Narration
+Change the following from active to passive:
+The professor could have been explaining differential topology for hours.
+(1) Differential topology could have be being explained for hours by the professor.
+(2) Differential topology could have explained for hours by the professor.
+(3) Differential topology could have been being explained for hours by the professor.
+(4) Differential topology could have had been been explained for hours by the professor.
+= 3
+~ The active verb is "could have been explaining", that is, modal + have been + -ing form. To make it passive, the object "differential topology" becomes the subject and "being" is added before the past participle: could have been being explained. This form is rare in everyday English, but it is the regular passive of the pattern. Option 1 wrongly has "have be being", because "have" must be followed by the past participle "been". Option 2 has no form of "be", so it is still active. Option 4, "have had been been explained", is not a possible verb form.
+
+Q 87 | eng | Error Spotting & Sentence Improvement
+Find the part of the sentence that contains an error:
+Rarely if ever have there been a time (1)/ when dissent was met (2)/ with such institutional disregard (3)/ as in the present administration. (4)
+(1) (1)
+(2) (2)
+(3) (3)
+(4) (4)
+= 1
+~ The error is in part (1). When a sentence begins with a negative word such as rarely, seldom or never, the helping verb comes before the subject, so the inverted order is right. But the verb must agree with the noun after "there", and here that noun is "a time", which is singular. So "have there been a time" should be "has there been a time": "Rarely if ever has there been a time when dissent was met with such institutional disregard as in the present administration." The pair "such ... as" is correct, and the other parts have no error.
+
+Q 88 | eng | Vocabulary
+Select the sentence containing the homonym of the highlighted word:
+The ancient 'sconce' held a flickering torch along the corridor.
+(1) The thief smashed the wall sconce and fled.
+(2) The student was sconced for violating tradition.
+(3) The bronze sconce was engraved with floral motifs.
+(4) The hallway featured a new LED sconce.
+= 2
+~ Homonyms are words that have the same spelling or sound but different meanings. In the given sentence, sconce is a noun for a holder fixed to a wall that carries a candle, torch or lamp. In options 1, 3 and 4 the word has this same meaning: a wall sconce, a bronze sconce and an LED sconce are all light holders. In option 2, "sconced" is a verb from the old custom at Oxford University of making a student pay a forfeit, often a drink, for breaking the rules of behaviour at dinner. The meaning is different, so this is the homonym.
+
+Q 89 | eng | Voice & Narration
+Convert the sentence provided below from its passive voice structure to an active voice structure:
+The documents had been submitted by the assistant before the deadline.
+(1) The assistant submits the documents before the deadline.
+(2) The assistant had submitted the documents before the deadline.
+(3) The assistant was submitting the documents before the deadline.
+(4) The assistant is submitting the documents before the deadline.
+= 2
+~ The passive verb "had been submitted" is in the past perfect tense. In the active voice the doer "the assistant" becomes the subject, "the documents" becomes the object, and the tense stays the same: had + past participle, so "The assistant had submitted the documents before the deadline." Option 1 uses the simple present, option 3 the past continuous and option 4 the present continuous. A change of voice never changes the tense, so these three are wrong. Their passive forms would be "are submitted", "were being submitted" and "are being submitted".
+
+Q 90 | eng | Error Spotting & Sentence Improvement
+Choose the most suitable option to replace the highlighted part of the sentence:
+She 'is senior than' me in college.
+(1) is more senior than
+(2) is senior from
+(3) is elder than
+(4) is senior to
+= 4
+~ Some comparative adjectives that come from Latin and end in -or, such as senior, junior, superior, inferior and prior, take "to" and not "than". So the correct sentence is "She is senior to me in college." "Is more senior than" is wrong too, because senior already carries a comparative sense and still needs "to". "Is senior from" has the wrong preposition. "Is elder than" is wrong because elder is not used with than; we say "older than". It would also change the meaning from rank in college to age.
+
+Q 91 | eng | Error Spotting & Sentence Improvement
+Choose the most suitable option to replace the highlighted part of the sentence:
+He did not know 'where was the book kept.'
+(1) where the book was kept
+(2) where was the book
+(3) where did the book kept
+(4) where the book has kept
+= 1
+~ "Where the book was kept" is an indirect question inside a larger sentence. In an indirect question the order is that of a statement: question word + subject + verb. So the subject "the book" must come before "was kept": "He did not know where the book was kept." Option 2 keeps the order of a direct question and also drops "kept". Option 3 uses "did" with "kept", though did needs the base form of the verb. Option 4, "the book has kept", is active, as if the book itself kept something, and its tense does not match "did not know".
+
+Q 92 | eng | Reading Comprehension
+Read the following passage and answer the questions based on the passage:
+While financial inclusion is often praised as a driver of equitable growth, its implementation in rural India presents a paradox. On paper, schemes such as the Pradhan Mantri Jan Dhan Yojana (PMJDY), Aadhaar-enabled payment systems, and mobile banking have revolutionized access. Yet, in practice, access does not necessarily translate into utility. A significant number of rural account holders remain dormant users, often constrained by digital illiteracy, infrastructural limitations, and deeply entrenched socio-cultural barriers. In numerous villages, banking correspondents (BCs)—the foot soldiers of India’s rural financial architecture—are overburdened, undertrained, and often unsupported by robust technological infrastructure. The notion that a biometric fingerprint or a one-time password could substitute for financial literacy is naïve at best. Many beneficiaries, especially women, face systemic exclusion, not just due to lack of documentation, but because patriarchal norms often discourage or control women’s interactions with banking services. Moreover, while financial inclusion aims to integrate the rural poor into the formal economy, the informal credit system continues to flourish. This coexistence is not accidental but symptomatic of a trust deficit and functional inefficiencies within formal institutions. Local moneylenders, albeit exploitative, offer immediacy and familiarity, elements often absent in bureaucratic banking processes. The digital push, accelerated post-2016 demonetization and COVID-19, has undoubtedly expanded the ecosystem. However, digital penetration without digital comprehension can widen the exclusion gap. Without focused digital education, grievance redressal mechanisms, and gender-sensitive outreach, financial inclusion may remain more rhetorical than real. In essence, true inclusion cannot be measured merely by the number of accounts opened but must reflect active participation, trust, and accessibility across gender, literacy, and regional lines. Until then, the dream of a financially empowered rural India will remain aspirational.
+According to the passage, what is the main paradox of financial inclusion in rural India?
+(1) Lack of infrastructure
+(2) Overreliance on technology
+(3) Access without actual usage
+(4) Excess of digital banking
+= 3
+~ A paradox is a situation in which two opposite things are true together. The passage says that schemes such as PMJDY, Aadhaar-enabled payments and mobile banking "have revolutionized access", yet "access does not necessarily translate into utility", and many rural account holders "remain dormant users". So people have accounts but do not really use them: access without actual usage. Lack of infrastructure is only one of the causes named, not the paradox itself. The passage criticises depending on fingerprints and passwords in place of literacy, but as a side point, and it never says that there is too much digital banking.
+
+Q 93 | eng | Reading Comprehension
+Read the following passage and answer the questions based on the passage:
+While financial inclusion is often praised as a driver of equitable growth, its implementation in rural India presents a paradox. On paper, schemes such as the Pradhan Mantri Jan Dhan Yojana (PMJDY), Aadhaar-enabled payment systems, and mobile banking have revolutionized access. Yet, in practice, access does not necessarily translate into utility. A significant number of rural account holders remain dormant users, often constrained by digital illiteracy, infrastructural limitations, and deeply entrenched socio-cultural barriers. In numerous villages, banking correspondents (BCs)—the foot soldiers of India’s rural financial architecture—are overburdened, undertrained, and often unsupported by robust technological infrastructure. The notion that a biometric fingerprint or a one-time password could substitute for financial literacy is naïve at best. Many beneficiaries, especially women, face systemic exclusion, not just due to lack of documentation, but because patriarchal norms often discourage or control women’s interactions with banking services. Moreover, while financial inclusion aims to integrate the rural poor into the formal economy, the informal credit system continues to flourish. This coexistence is not accidental but symptomatic of a trust deficit and functional inefficiencies within formal institutions. Local moneylenders, albeit exploitative, offer immediacy and familiarity, elements often absent in bureaucratic banking processes. The digital push, accelerated post-2016 demonetization and COVID-19, has undoubtedly expanded the ecosystem. However, digital penetration without digital comprehension can widen the exclusion gap. Without focused digital education, grievance redressal mechanisms, and gender-sensitive outreach, financial inclusion may remain more rhetorical than real. In essence, true inclusion cannot be measured merely by the number of accounts opened but must reflect active participation, trust, and accessibility across gender, literacy, and regional lines. Until then, the dream of a financially empowered rural India will remain aspirational.
+Why do informal credit systems persist despite formal financial inclusion efforts?
+(1) Due to strict documentation
+(2) Trust and familiarity of local lenders
+(3) Higher interest rates attract borrowers
+(4) Government incentives are unavailable
+= 2
+~ The passage says that informal credit continues to flourish because of "a trust deficit and functional inefficiencies within formal institutions", and that local moneylenders, though exploitative, "offer immediacy and familiarity", which banks often lack. This matches "trust and familiarity of local lenders". Lack of documentation is mentioned only as one reason for the exclusion of many beneficiaries, especially women, not as the reason for informal credit. High interest would drive borrowers away, not attract them, and the passage calls the lenders exploitative. Government incentives are not discussed anywhere in the passage.
+
+Q 94 | eng | Reading Comprehension
+Read the following passage and answer the questions based on the passage:
+While financial inclusion is often praised as a driver of equitable growth, its implementation in rural India presents a paradox. On paper, schemes such as the Pradhan Mantri Jan Dhan Yojana (PMJDY), Aadhaar-enabled payment systems, and mobile banking have revolutionized access. Yet, in practice, access does not necessarily translate into utility. A significant number of rural account holders remain dormant users, often constrained by digital illiteracy, infrastructural limitations, and deeply entrenched socio-cultural barriers. In numerous villages, banking correspondents (BCs)—the foot soldiers of India’s rural financial architecture—are overburdened, undertrained, and often unsupported by robust technological infrastructure. The notion that a biometric fingerprint or a one-time password could substitute for financial literacy is naïve at best. Many beneficiaries, especially women, face systemic exclusion, not just due to lack of documentation, but because patriarchal norms often discourage or control women’s interactions with banking services. Moreover, while financial inclusion aims to integrate the rural poor into the formal economy, the informal credit system continues to flourish. This coexistence is not accidental but symptomatic of a trust deficit and functional inefficiencies within formal institutions. Local moneylenders, albeit exploitative, offer immediacy and familiarity, elements often absent in bureaucratic banking processes. The digital push, accelerated post-2016 demonetization and COVID-19, has undoubtedly expanded the ecosystem. However, digital penetration without digital comprehension can widen the exclusion gap. Without focused digital education, grievance redressal mechanisms, and gender-sensitive outreach, financial inclusion may remain more rhetorical than real. In essence, true inclusion cannot be measured merely by the number of accounts opened but must reflect active participation, trust, and accessibility across gender, literacy, and regional lines. Until then, the dream of a financially empowered rural India will remain aspirational.
+Which factor does 'not' contribute to dormant rural bank accounts, as per the passage?
+(1) Patriarchal social norms
+(2) Digital illiteracy
+(3) Mobile network expansion
+(4) Lack of financial literacy
+= 3
+~ The question asks for the factor that is not a cause. The passage says that rural users remain dormant because of "digital illiteracy, infrastructural limitations, and deeply entrenched socio-cultural barriers", so option 2 is a cause. Patriarchal norms that discourage or control women's dealings with banks are one of these social barriers, so option 1 is also a cause. The passage adds that a fingerprint or a one-time password cannot take the place of financial literacy, which points to option 4. Mobile network expansion is never named as a problem; a wider network would in fact help people to use their accounts.
+
+Q 96 | eng | Reading Comprehension
+Read the following passage and answer the questions based on the passage:
+While financial inclusion is often praised as a driver of equitable growth, its implementation in rural India presents a paradox. On paper, schemes such as the Pradhan Mantri Jan Dhan Yojana (PMJDY), Aadhaar-enabled payment systems, and mobile banking have revolutionized access. Yet, in practice, access does not necessarily translate into utility. A significant number of rural account holders remain dormant users, often constrained by digital illiteracy, infrastructural limitations, and deeply entrenched socio-cultural barriers. In numerous villages, banking correspondents (BCs)—the foot soldiers of India’s rural financial architecture—are overburdened, undertrained, and often unsupported by robust technological infrastructure. The notion that a biometric fingerprint or a one-time password could substitute for financial literacy is naïve at best. Many beneficiaries, especially women, face systemic exclusion, not just due to lack of documentation, but because patriarchal norms often discourage or control women’s interactions with banking services. Moreover, while financial inclusion aims to integrate the rural poor into the formal economy, the informal credit system continues to flourish. This coexistence is not accidental but symptomatic of a trust deficit and functional inefficiencies within formal institutions. Local moneylenders, albeit exploitative, offer immediacy and familiarity, elements often absent in bureaucratic banking processes. The digital push, accelerated post-2016 demonetization and COVID-19, has undoubtedly expanded the ecosystem. However, digital penetration without digital comprehension can widen the exclusion gap. Without focused digital education, grievance redressal mechanisms, and gender-sensitive outreach, financial inclusion may remain more rhetorical than real. In essence, true inclusion cannot be measured merely by the number of accounts opened but must reflect active participation, trust, and accessibility across gender, literacy, and regional lines. Until then, the dream of a financially empowered rural India will remain aspirational.
+What is implied about women’s financial inclusion in rural India?
+(1) They benefit more from informal lenders
+(2) Lack of Aadhaar is the main barrier
+(3) Cultural factors hinder their financial agency
+(4) They lead financial decisions at home
+= 3
+~ The passage states that many beneficiaries, especially women, face systemic exclusion "not just due to lack of documentation, but because patriarchal norms often discourage or control women's interactions with banking services". This means that social and cultural customs limit women's freedom to handle their own money, which is what option 3 says; agency here means the power to act and decide for oneself. Option 2 is wrong because documentation is called only a part of the problem, and Aadhaar is not named as a barrier. Nothing says that women gain more from informal lenders, and option 4 goes against the passage.
+
+Q 97 | eng | Voice & Narration
+Select the correct option for the Direct Speech conversion of the sentence below.
+The composer explained that, were the leitmotif transposed an octave higher, the tension might dissipate prematurely.
+(1) The composer said, "If the leitmotif was transposed an octave higher, the tension will dissipate prematurely."
+(2) The composer said, "Were the leitmotif transposed an octave higher, the tension might dissipate prematurely."
+(3) The composer said, "The tension will dissipate prematurely if the leitmotif had been transposed an octave higher."
+(4) The composer said, "Had the leitmotif been transposed an octave higher, the tension must have dissipated prematurely."
+= 2
+~ "Were the leitmotif transposed" is an imagined condition, the same as "if the leitmotif were transposed". Such unreal conditions with "were" and "might" do not change their verbs between direct and indirect speech, so the direct form keeps the same words: "Were the leitmotif transposed an octave higher, the tension might dissipate prematurely." Option 1 mixes "was transposed" with "will", which breaks the condition pattern. Option 3 joins "will" with "had been transposed", again a wrong match of tenses. Option 4 turns it into a past condition and changes "might" to "must have", so the meaning is no longer the same.
+
+Q 98 | eng | Voice & Narration
+A sentence is provided in direct speech. From the four given options, choose the one that most accurately conveys the sentence in its corresponding indirect speech.
+He said, “I have seen that movie already.”
+(1) He said that he saw that movie already.
+(2) He said that he had seen that movie already.
+(3) He said that he have seen that movie already.
+(4) He said that he was seeing that movie already.
+= 2
+~ When the reporting verb is in the past (said), the tense inside the quotation moves one step back. The present perfect "have seen" becomes the past perfect "had seen", and the pronoun "I" becomes "he" because the speaker is "he". So the sentence is "He said that he had seen that movie already." Option 1 uses the simple past "saw", which drops the perfect form and so does not match "have seen". Option 3 keeps "have", which is also wrong with the subject "he". Option 4 uses the past continuous, which would come from "I am seeing".
+
+Q 99 | eng | Sentence Arrangement
+Rearrange the following sentences to form a coherent paragraph:
+1. The most prevalent of these is the peer review process, where a manuscript is evaluated by other experts in the same field.
+2. The integrity of scientific publications is upheld by a series of rigorous checks and balances.
+3. The goal of this process is to validate the methodology, findings, and conclusions of the research before it is made public.
+4. This external scrutiny helps to ensure that only high-quality, credible research is disseminated to the scientific community.
+(1) 2, 1, 3, 4
+(2) 1, 2, 3, 4
+(3) 3, 4, 1, 2
+(4) 4, 3, 2, 1
+= 1
+~ Sentence 2 opens the paragraph because it brings in the topic, the checks and balances behind scientific publications, and does not refer to anything earlier. Sentence 1 follows, since "the most prevalent of these" points back to the checks and balances and names peer review. Sentence 3 speaks of "the goal of this process", that is, the peer review process. Sentence 4 closes with the result: "this external scrutiny" sums up the review by outside experts. So the order is 2, 1, 3, 4. The other options begin with sentences 1, 3 or 4, whose words "these" and "this" would then refer to nothing.
+
+Q 100 | eng | Sentence Arrangement
+Rearrange the following sentences to form a coherent paragraph:
+1. This allows them to navigate and perform tasks with a high degree of precision in various environments, from factory floors to surgical theaters.
+2. Robotics is an interdisciplinary field of engineering and computer science that deals with the design, construction, and operation of robots.
+3. The core of a modern robot is its programming, which utilizes sophisticated algorithms and sensors to process information.
+4. These machines are designed to assist humans by automating tasks that are either repetitive, hazardous, or require a level of accuracy beyond human capability.
+(1) 2, 4, 3, 1
+(2) 4, 3, 1, 2
+(3) 3, 1, 2, 4
+(4) 2, 3, 4, 1
+= 1
+~ Sentence 2 comes first because it defines robotics and ends with the word "robots". Sentence 4 follows, since "these machines" refers to those robots and tells us their purpose. Sentence 3 then explains how a modern robot works, through programming, algorithms and sensors. Sentence 1 comes last: "This allows them to navigate" points to the processing of information described in sentence 3. So the order is 2, 4, 3, 1. Options 2 and 3 do not begin with the definition. Option 4 puts sentence 4 between 3 and 1, which breaks the link between the programming and what it allows robots to do.

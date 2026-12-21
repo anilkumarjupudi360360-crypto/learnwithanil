@@ -1,0 +1,980 @@
+# SSC Combined Graduate Level Examination 2025, Tier-I, held 15 September 2025, Shift 1 (9:00 AM). 100 questions, 200 marks, 60 minutes.
+# Source: SSC's own question paper as candidates print it from SSC's portal (the response sheet, copy via Physics Wallah's Drive); answers are the options SSC marked correct on that sheet (answer-key stage). Explanations by Learn with Anil.
+
+Q 1 | rea | Miscellaneous Reasoning
+Sentence: "The quantum universe expands silently into infinity." If the 3rd letter of every 2nd word is written in order, what word is formed?
+(1) tufe
+(2) tule
+(3) apf
+(4) apt
+= 4
+~ Number the words: The (1), quantum (2), universe (3), expands (4), silently (5), into (6), infinity (7). Every 2nd word means the 2nd, 4th and 6th words: quantum, expands and into. Their 3rd letters are q-u-a = a, e-x-p = p and i-n-t = t. Written in order they give "apt", which is also a real English word meaning suitable. There are only three such words, so a four-letter answer like tufe or tule is impossible, and apf has a wrong last letter.
+
+Q 2 | rea | Series
+Select the letter-cluster from among the given options that can replace the question mark (?) in the following series.
+GEA, IJH, KOO, MTV ?
+(1) OYC
+(2) OYD
+(3) OYB
+(4) PZD
+= 1
+~ Look at each position separately. First letters: G, I, K, M go up by 2 each time, so the next is O. Second letters: E, J, O, T go up by 5 each time, so the next is Y. Third letters: A, H, O, V go up by 7 each time; V is 22 and 22 + 7 = 29, and 29 − 26 = 3, which is C. The missing cluster is OYC. OYD and OYB have a wrong third letter, and PZD is wrong in all three places.
+
+Q 3 | rea | Series
+Select the letter-cluster from among the given options that can replace the question mark (?) in the following series:
+H L P T, H O U A, H R Z H, H U E O, ?
+(1) H X J V
+(2) H X I T
+(3) H W J T
+(4) H V K U
+= 1
+~ Take each position on its own. The first letter is always H. Second letters: L, O, R, U rise by 3, so the next is X. Third letters: P, U, Z, E rise by 5 (after Z the count starts again from A), so E + 5 = J. Fourth letters: T, A, H, O rise by 7, so O + 7 = V. The missing cluster is H X J V. Option 2 has wrong third and fourth letters, while options 3 and 4 already fail at the second letter, which must be X.
+
+Q 4 | rea | Mathematical Operations
+If 'P' denotes 'addition', 'D' denotes 'subtraction', 'S' denotes 'multiplication', and 'V' denotes 'division', then what will be the value of the following expression?
+5 (7 S 3) D 3 (8 P 6) V 7 D 11 (3 S 13 S 2) P 2 (41 S 9)
+(1) 96
+(2) 42
+(3) −21
+(4) 21
+= 3
+~ Put the real signs in place of the letters: 5(7 × 3) − 3(8 + 6) ÷ 7 − 11(3 × 13 × 2) + 2(41 × 9). Solve the brackets first: 7 × 3 = 21, 8 + 6 = 14, 3 × 13 × 2 = 78 and 41 × 9 = 369. The expression becomes 5 × 21 − 3 × 14 ÷ 7 − 11 × 78 + 2 × 369 = 105 − 6 − 858 + 738. Now 105 + 738 = 843 and 6 + 858 = 864, so the value is 843 − 864 = −21. Option 4 (21) has the right number but the wrong sign.
+
+Q 5 | rea | Series
+What will come at the place of question mark? 1, 2, 6, 21, 88, ?
+(1) 445
+(2) 441
+(3) 443
+(4) 440
+= 1
+~ Each term is multiplied by the next counting number and then the same number is added. 1 × 1 + 1 = 2, 2 × 2 + 2 = 6, 6 × 3 + 3 = 21, 21 × 4 + 4 = 88. The next step is × 5 + 5, so 88 × 5 + 5 = 440 + 5 = 445. Option 4 (440) is what we get if we multiply by 5 but forget to add 5, and 441 and 443 come from adding 1 or 3, which breaks the pattern. The missing term is 445.
+
+Q 6 | rea | Syllogism & Statements
+Instruction: Identify the assumptions that must hold for the statement to be valid, then choose the correct option.
+Statement: The advancement of biotechnology has the potential to revolutionize medicine by allowing for the development of personalized treatments, but it also raises ethical questions regarding genetic manipulation and the potential for inequality in access to these treatments.
+Assumptions:
+I. Biotechnology has the power to create personalized medical treatments.
+II. The ethical implications of biotechnology need to be addressed to prevent misuse.
+III. Biotechnology will be accessible to everyone, ensuring equality in treatment access.
+(1) Only I and II are implicit
+(2) Only II and III are implicit
+(3) Only I is implicit
+(4) All assumptions are implicit
+= 1
+~ An assumption is something the speaker takes for granted. The statement says biotechnology can change medicine by allowing personalized treatments, so it takes for granted that biotechnology can create them: I is implicit. It raises ethical questions about genetic manipulation as a matter of concern, which makes sense only if such issues need attention: II is implicit. Assumption III says everyone will have equal access, but the statement itself warns of possible inequality in access, so III goes against it and is not implicit. Hence only I and II are implicit.
+
+Q 7 | rea | Syllogism & Statements
+Read the following statement carefully and identify the conclusion that follows.
+Statement: The economy grew by 8% this year, the highest in a decade.
+Conclusions:
+I. Economic reforms have been successful.
+II. Growth in previous years was below 8%.
+(1) Only Conclusion I follows
+(2) Only Conclusion II follows
+(3) Both I and II follow
+(4) Neither I nor II follows
+= 2
+~ The statement gives one fact: growth this year was 8%, the highest in ten years. If 8% is the highest of the decade, growth in the earlier years of that decade must have been lower than 8%, so Conclusion II follows directly. Conclusion I gives a reason for the growth, namely successful economic reforms. The statement does not mention reforms at all, and growth can rise for many other reasons such as good rain, higher exports or a low base, so I cannot be concluded. Only Conclusion II follows.
+
+Q 8 | rea | Miscellaneous Reasoning
+How many meaningful four-letter English words can be formed using the first, second, third, and fourth letters of the word "CAMERA" (when counted from left to right), using each letter only once in each word?
+(1) One
+(2) Four
+(3) Two
+(4) Three
+= 4
+~ In CAMERA the first four letters from the left are C, A, M and E. Using all four letters once each, we can make these common English words: CAME (past tense of come), MACE (a heavy club, also a spice) and ACME (the highest point of something). Other arrangements such as MEAC, EMAC or CEMA are not regular dictionary words. That gives three meaningful words. Many students find only CAME and MACE and mark "Two"; ACME is the word that is easily missed.
+
+Q 9 | rea | Miscellaneous Reasoning
+Which of the following is/are identical to the address given: Vill: Sangrur, PO: Sangrur, PS: Patiala, Dist: Punjab – 148001
+1. Vill: Sangrur, PO: Sangrur, PS: Patiala, Dist: Punjab – 148001
+2. Vill: Sangrur, PO: Sangrur, PS: Patiala, Dist: Punjab – 148002
+3. Vill: Sangrur, PO: Sangrur, PS: Patiala, Dist: Punjab – 148003
+4. Vill: Sangrur, PO: Sangrur, PS: Patiala, Dist: Punjab – 148004
+(1) 1 Only
+(2) 3 Only
+(3) 4 Only
+(4) 2 Only
+= 1
+~ In address matching, every part must be the same: village, post office, police station, district and PIN code. In all four addresses the village (Sangrur), post office (Sangrur), police station (Patiala) and district (Punjab) are written exactly as in the given address, so the only place to check is the PIN code. The given PIN is 148001. Address 1 has 148001, address 2 has 148002, address 3 has 148003 and address 4 has 148004. Only address 1 matches completely, so the answer is "1 Only".
+
+Q 10 | rea | Analogy & Classification
+In the following question, a pair of letters is given, followed by its corresponding product of alphabetical positions (A = 1, B = 2, ..., Z = 26). A second pair of letters is given without its product. Identify the correct product for the second pair that maintains the same relationship as the first.
+B×D : 2×4 :: G×J : ?
+(1) 6×11
+(2) 7×10
+(3) 8×9
+(4) 5×12
+= 2
+~ Each letter is replaced by its place in the alphabet. B is the 2nd letter and D is the 4th, so B×D becomes 2×4. In the same way count for the second pair: A1, B2, C3, D4, E5, F6, G7, H8, I9, J10. So G = 7 and J = 10, and G×J becomes 7×10. The other options stand for different letters: 6×11 is F×K, 8×9 is H×I and 5×12 is E×L. Hence 7×10 is correct.
+
+Q 11 | rea | Series
+If a geometric progression (GP) starts at 3.6 and the common ratio (CR) = 1.5, what is the 3rd term?
+(1) 7.2
+(2) 8.1
+(3) 6.0
+(4) 6.6
+= 2
+~ In a geometric progression each term is the previous term multiplied by the common ratio. First term = 3.6. Second term = 3.6 × 1.5 = 5.4. Third term = 5.4 × 1.5 = 8.1. The formula gives the same result: nth term = a × r^(n − 1), so the 3rd term = 3.6 × 1.5^2 = 3.6 × 2.25 = 8.1. The option 6.6 comes from adding 1.5 twice (3.6 + 1.5 + 1.5), which would be an arithmetic progression, and 7.2 is just double the first term.
+
+Q 12 | rea | Analogy & Classification
+Find the odd one out from the given alternatives:
+(1) Lok Sabha
+(2) Rajya Sabha
+(3) Vidhan Sabha
+(4) Supreme Court
+= 4
+~ Lok Sabha, Rajya Sabha and Vidhan Sabha are all law-making houses, that is, parts of the legislature. The Lok Sabha is the lower house and the Rajya Sabha the upper house of Parliament, while the Vidhan Sabha is the Legislative Assembly of a state. The Supreme Court is different: it is the highest court of India and belongs to the judiciary, which interprets the law and settles disputes. So the Supreme Court is the odd one out.
+
+Q 13 | rea | Series
+Which term is wrong in the series: 2, 5, 10, 17, 26, 36
+(1) 5
+(2) 10
+(3) 36
+(4) 26
+= 3
+~ Check the differences: 5 − 2 = 3, 10 − 5 = 5, 17 − 10 = 7, 26 − 17 = 9. These are consecutive odd numbers, so the next difference must be 11 and the last term should be 26 + 11 = 37, not 36. The terms can also be written as squares plus 1: 1^2 + 1 = 2, 2^2 + 1 = 5, 3^2 + 1 = 10, 4^2 + 1 = 17, 5^2 + 1 = 26 and 6^2 + 1 = 37. Both ways show that 36 is the wrong term, while 5, 10 and 26 fit.
+
+Q 14 | rea | Blood Relations & Directions
+Rani said, "The man in the photo is my mother's son-in-law." Who is the man to Rani?
+(1) Husband
+(2) Father
+(3) Uncle
+(4) Cousin
+= 1
+~ A son-in-law is the husband of one's daughter. Rani is her mother's daughter, so her mother's son-in-law is Rani's husband. If Rani had a sister, the man could also be the sister's husband, that is, Rani's brother-in-law, but that relation is not given among the options. Father is the husband of Rani's mother, an uncle is a brother of her mother or father, and a cousin is the child of an uncle or aunt; none of them is the mother's son-in-law. So the answer is Husband.
+
+Q 15 | rea | Mathematical Operations
+Evaluate (2 + 3) × (7 − 4)^2 = ?
+(1) 45
+(2) 75
+(3) 40
+(4) 30
+= 1
+~ Follow the BODMAS order: brackets first, then powers, then multiplication. The brackets give 2 + 3 = 5 and 7 − 4 = 3. Next the power: 3^2 = 9. Now multiply: 5 × 9 = 45. A common mistake is to treat 3^2 as 3 × 2 = 6, which gives 5 × 6 = 30 (option 4). Another mistake is to square the 5 in place of the 3, which gives 25 × 3 = 75 (option 2). The correct value is 45.
+
+Q 16 | rea | Mathematical Operations
+If 4 # 2 = 10 and 6 # 3 = 21, what is 8 # 4?
+(1) 36
+(2) 40
+(3) 44
+(4) 48
+= 1
+~ Find what # does in the two given cases. 4 × 2 = 8 and 8 + 2 = 10. 6 × 3 = 18 and 18 + 3 = 21. So the rule is a # b = a × b + b: multiply the two numbers and add the second number. This is the same as (a + 1) × b, since 5 × 2 = 10 and 7 × 3 = 21. Now 8 # 4 = 8 × 4 + 4 = 32 + 4 = 36. The value 40 would come from adding the first number, 8, but that rule fails for 4 # 2, because 8 + 4 = 12, not 10.
+
+Q 17 | rea | Mathematical Operations
+A person buys 4 apples at ₹18 each and 2 melons at ₹35 each. What is the total cost?
+(1) ₹142
+(2) ₹128
+(3) ₹144
+(4) ₹150
+= 1
+~ Find the cost of each fruit separately and then add. Cost of apples = 4 × ₹18 = ₹72. Cost of melons = 2 × ₹35 = ₹70. Total cost = ₹72 + ₹70 = ₹142. A quick check on the last digit helps here: 4 × 18 ends in 2 and 2 × 35 ends in 0, so the total must end in 2. Only ₹142 among the options ends in 2, so ₹128, ₹144 and ₹150 can be ruled out at once.
+
+Q 18 | rea | Coding-Decoding
+If 'MANGO' is coded as 'NZOHQ', how is 'PEACH' written?
+(1) QFBDI
+(2) QDBDJ
+(3) PFBID
+(4) FBIDP
+= 2
+~ Compare each letter with its code. M → N is +1, A → Z is −1, N → O is +1, G → H is +1 and O → Q is +2. So the pattern by position is +1, −1, +1, +1, +2. Apply it to PEACH: P + 1 = Q, E − 1 = D, A + 1 = B, C + 1 = D and H + 2 = J. The code is QDBDJ. QFBDI is the trap: it moves every letter forward by 1, but in the given example the second letter goes back by 1 and the last letter goes forward by 2.
+
+Q 19 | rea | Coding-Decoding
+If FLOWER is written as GNQXFS, how is GARDEN written in that code?
+(1) HBSEFO
+(2) HBSDFO
+(3) HASEFO
+(4) HCTEFO
+= 4
+~ Compare the letters one by one. F → G is +1, L → N is +2, O → Q is +2, W → X is +1, E → F is +1 and R → S is +1. So the pattern is +1, +2, +2, +1, +1, +1. Apply it to GARDEN: G + 1 = H, A + 2 = C, R + 2 = T, D + 1 = E, E + 1 = F and N + 1 = O. The code is HCTEFO. HBSEFO is the trap, because it moves every letter by 1, while the second and third letters must move by 2.
+
+Q 20 | rea | Mathematical Operations
+"If the given symbols mean:
+'+' means 'divided by'
+'−' means 'multiplied by'
+'×' means 'minus'
+'÷' means 'plus'
+Then, find the value of the following expressions: 7 × 3 ÷ 4 + 20 − 5 = ?
+(1) 7
+(2) 9
+(3) 5
+(4) 11
+= 3
+~ Replace each sign by its given meaning: 7 × 3 ÷ 4 + 20 − 5 becomes 7 − 3 + 4 ÷ 20 × 5. By BODMAS, do division and multiplication first, from left to right: 4 ÷ 20 = 1/5 and 1/5 × 5 = 1. The expression is now 7 − 3 + 1 = 4 + 1 = 5. Be careful not to multiply 20 × 5 before dividing, because division and multiplication have equal rank and are done in the order in which they come. The value is 5.
+
+Q 21 | rea | Blood Relations & Directions
+A is the brother of B. C is the father of A. D is the brother of C. E is the son of D. How is E related to B?
+(1) Cousin
+(2) Nephew
+(3) Uncle
+(4) Brother-in-law
+= 1
+~ A and B are brother or sister, and C is the father of A, so C is the father of B as well. D is the brother of C, so D is the uncle (father's brother) of B. E is the son of D, so E is the son of B's uncle, which makes E a cousin of B. E and B belong to the same generation. A nephew would be one generation below B and an uncle one generation above, so those options do not fit, and brother-in-law needs a relation by marriage.
+
+Q 22 | rea | Mathematical Operations
+If '×' means '−', '−' means '+', '/' means '×', and '+' means '÷', which of the following is correct?
+(1) 20 + 4 − 2 × 5 = 10
+(2) 15 − 3 + 6 / 2 = 12
+(3) 48 / 8 + 3 − 5 × 1 = 15
+(4) 10 × 2 − 4 + 8 / 2 = 9
+= 2
+~ SSC's answer sheet marks option 2, but the working does not support it. Changing the signs: option 1 is 20 ÷ 4 + 2 − 5 = 2, not 10. Option 2 is 15 + 3 ÷ 6 × 2 = 15 + 1 = 16, not 12. Option 3 is 48 × 8 ÷ 3 + 5 − 1 = 128 + 4 = 132, not 15. Option 4 is 10 − 2 + 4 ÷ 8 × 2 = 8 + 1 = 9, which is exactly the value given. So by BODMAS only option 4 is a correct equation, and the marked key looks like an error. In practice, solve such questions by the working shown here, which leads to option 4. (SSC key; some sources differ.)
+
+Q 23 | rea | Mathematical Operations
+If '+' means '÷', '−' means '×', '×' means '+', and '÷' means '−', then 18 + 6 − 2 × 3 = ?
+(1) 9
+(2) 6
+(3) 5
+(4) 15
+= 1
+~ Replace every sign by its meaning: 18 + 6 − 2 × 3 becomes 18 ÷ 6 × 2 + 3. Division and multiplication come before addition and are done from left to right: 18 ÷ 6 = 3 and 3 × 2 = 6. Then 6 + 3 = 9. Option 2 (6) is what is left if we forget to add the final 3. Option 4 (15) comes from adding 2 + 3 first, that is 3 × 5, which breaks the BODMAS order. The correct value is 9.
+
+Q 24 | rea | Syllogism & Statements
+Statements: No circles are squares. Some squares are triangles. Conclusions: I. Some triangles are not circles. II. No triangle is a circle.
+(1) Only I follows
+(2) Only II follows
+(3) Both I and II follow
+(4) Neither I nor II follows
+= 1
+~ Some squares are triangles, so there are some triangles that are also squares. No circle is a square, so these triangles, being squares, cannot be circles. Hence "Some triangles are not circles" is definitely true and Conclusion I follows. Conclusion II speaks about all triangles. We know nothing about the triangles that are not squares; some of them may be circles, and a diagram with triangles overlapping circles still satisfies both statements. So "No triangle is a circle" is only possible, not certain, and II does not follow. Only I follows.
+
+Q 25 | rea | Mathematical Operations
+If # = +, @ = ×, % = −, then (5 # 2) @ 3 % 4 = ?
+(1) 20
+(2) 17
+(3) 18
+(4) 21
+= 2
+~ Put the real signs in place of the symbols: (5 # 2) @ 3 % 4 becomes (5 + 2) × 3 − 4. Solve the bracket first: 5 + 2 = 7. Then multiply: 7 × 3 = 21. Finally subtract: 21 − 4 = 17. Option 4 (21) is the value before the last step, when the 4 has not yet been subtracted, so it is a common trap for those who stop early. Following the BODMAS order of bracket, multiplication and subtraction gives 17.
+
+Q 26 | ih | Art & Culture
+How many pairs of decorative wheels are found on the Konark Sun Temple chariot?
+(1) 10 pairs
+(2) 11 pairs
+(3) 12 pairs
+(4) 13 pairs
+= 3
+~ The Sun Temple at Konark in Odisha is built in the shape of a huge stone chariot of the Sun God, Surya. The chariot has 24 finely carved wheels, 12 on each side, so there are 12 pairs. They are often linked with the 12 months of the year, and the spokes of some wheels work like a sundial. Seven horses are shown pulling the chariot. King Narasimhadeva I of the Eastern Ganga dynasty built the temple in the 13th century, and it became a UNESCO World Heritage Site in 1984. The figures 10, 11 and 13 pairs do not match the 24 wheels.
+
+Q 27 | ih | Art & Culture
+Which of the following best captures the cultural essence and rituals of Baran’s Dol Mela in Rajasthan?
+(1) The fair opens with Dev Viman stunts by akhada artists and concludes with an Amavasya night immersion across the city.
+(2) Lord Shreeji and Raghunathji’s processions on Jaljhulani Gyaras attract traders from several states.
+(3) Known as Annapurna Gyaras, Baran’s Dol Mela is celebrated only in Madhya Pradesh after the monsoon harvest.
+(4) Held between Shravan and Ashwin, the event is led by monks in caves, separate from temple traditions.
+= 2
+~ The Dol Mela of Baran in Rajasthan begins on Jaljhulani Gyaras, the eleventh day of the bright half of Bhadrapada. On this day idols from the temples of the city are taken out in decorated Dev Vimans (dols), and devotees gather to see the vimans of Shreeji and Raghunathji. Akhada players show their feats in the procession. The fair then goes on for about two weeks, and traders come from Madhya Pradesh and Uttar Pradesh as well. So option 2 is right. Option 1 is wrong about an Amavasya night ending, option 3 places the fair in Madhya Pradesh, and option 4 cuts it off from the temples, which are its very centre.
+
+Q 28 | ih | Ancient India
+Which of the following correctly describes the 'Sarthavaha' in Gupta dynasty's administration?
+(1) Chief artisan overseeing temples and sculpture guilds.
+(2) Officer-in-charge of military recruitment.
+(3) Head of the trading guilds representing various trading communities.
+(4) Official supervising irrigation and waterworks.
+= 3
+~ In the Gupta period the district (vishaya) was run by an officer called the vishayapati, who was helped by a council of leading local people. Its members were the nagarashreshthi (chief banker or merchant of the town), the sarthavaha (leader of the caravan traders), the prathamakulika (chief artisan) and the prathamakayastha (chief scribe). The word sarthavaha means the leader of a trading caravan, so he spoke for the trading community and option 3 is the right description. Option 1 is close to the prathamakulika, not the sarthavaha. Options 2 and 4 speak of army recruitment and irrigation, which were not the work of this merchant leader.
+
+Q 29 | ih | Art & Culture
+Which of the following best reflects Kerala’s musical instrument heritage?
+(1) Ravana-Hatta originated in Kerala and spread northward
+(2) Kerala’s music uses only wind instruments like Turi and Kombu
+(3) Kerala’s instruments are recent and mostly Western-influenced
+(4) Drums like Timila and Maddalam are mentioned in Silappadikaram and still used today
+= 4
+~ Kerala is known for its temple drums. The timila is an hourglass-shaped drum and the maddalam is a heavy barrel-shaped drum, and both are played today in the Panchavadyam ensemble along with the idakka, ilathalam (cymbals) and kombu (horn). SSC's option links them with the Silappadikaram, the old Tamil epic by Ilango Adigal, which speaks at length about music and dance. So option 4 shows an old tradition that is still alive. Option 1 is wrong because the ravanahatha is a bowed folk instrument mainly of Rajasthan and Gujarat. Option 2 is wrong because drums, not only wind instruments, lead Kerala's music. Option 3 is wrong because these instruments are old and Indian.
+
+Q 30 | cur | Sports
+Why is fiberglass preferred over metal for making high jump bars?
+(1) Metal is too flexible for accurate performance
+(2) Fibreglass is light, flexible, and safer on impact
+(3) Metal bends permanently; fibreglass is rigid
+(4) Fibreglass is cheaper and easier to shape
+= 2
+~ In the high jump the athlete often hits the crossbar and may land on it. A fibreglass bar is light, bends a little when it is struck, returns to its shape and falls off easily, so the chance of injury is small. A metal bar would be heavier and harder, could hurt the jumper and could stay bent after a hit. The rules of athletics also say that the crossbar should be of fibreglass or other suitable material, but not metal. Option 1 is wrong because metal is stiffer, not too flexible. Option 3 calls fibreglass rigid, but its flexibility is the very reason for using it. Option 4 gives cost and shaping, which are not the main reason; safety is.
+
+Q 31 | ih | Medieval India
+Arrange the following rulers of the Delhi Sultanate in the correct chronological order of their reigns, starting from the earliest:
+1. Razia Sultan
+2. Ghiyas ud din Balban
+3. Qutb al-Din Aibak
+4. Iltutmish
+(1) 3 – 4 – 1 – 2
+(2) 4 – 3 – 1 – 2
+(3) 3 – 1 – 4 – 2
+(4) 1 – 3 – 4 – 2
+= 1
+~ All four belong to the first dynasty of the Delhi Sultanate, called the Slave or Mamluk dynasty. Qutb al-Din Aibak started it and ruled from 1206 to 1210. Iltutmish, his son-in-law, ruled from 1211 to 1236. Razia Sultan, the daughter of Iltutmish, ruled from 1236 to 1240 and was the only woman to sit on the throne of Delhi. Ghiyas ud din Balban became Sultan much later, in 1266, and ruled till 1287. So the order is Aibak, Iltutmish, Razia, Balban, that is 3 – 4 – 1 – 2. Option 2 puts Iltutmish before Aibak, option 3 puts Razia before her father, and option 4 starts with Razia, so they are wrong.
+
+Q 32 | cur | Sports
+What is a “brace” in football?
+(1) Two consecutive wins
+(2) Two yellow cards
+(3) Scoring two goals in a match
+(4) Saving two penalties
+= 3
+~ The word brace means a pair. In football a player is said to score a brace when he or she scores two goals in the same match. If the same player scores three goals in a match, it is called a hat-trick. So option 3 is right. Two wins in a row are simply called consecutive wins or a winning run. Two yellow cards to the same player in one match lead to a red card, and the player is sent off the field. Saving two penalties is good work by a goalkeeper, but it has no special name like brace.
+
+Q 33 | cur | International
+What is the primary purpose of the BRICS Startup Knowledge Hub launched in 2025?
+(1) Financial trade platform
+(2) Startup knowledge repository
+(3) Cultural archive
+(4) Capital control system
+= 2
+~ The BRICS Startup Knowledge Hub was launched on 31 January 2025 as part of the BRICS Startup Forum, an effort in which India's Department for Promotion of Industry and Internal Trade (DPIIT) and Startup India took part. Startup India calls it the first BRICS startup knowledge repository. It is an online gateway that brings together information on the startup systems of the member countries, so that startups, investors and incubators can learn from each other and work together. So option 2 is right. It is not a platform for financial trading, it does not store cultural records, and it has nothing to do with controlling the flow of capital between countries.
+
+Q 34 | cur | Awards, Books & Persons
+Who wrote the novel Sahela Re?
+(1) Vasanti Muzumdar
+(2) Mrinal Pande
+(3) Priyanka Sarkar
+(4) Shubhangi Tiwari
+= 2
+~ Sahela Re is a Hindi novel by Mrinal Pande, a well-known writer and journalist who has also edited the Hindi daily Hindustan. The story looks back at the world of Hindustani classical music, its singers and its patrons. HarperCollins brought out the English translation in 2023, and that translation was done by Priyanka Sarkar. This is why Priyanka Sarkar is given as an option, but she is the translator and not the author. Vasanti Muzumdar and Shubhangi Tiwari did not write this novel. So the correct answer is Mrinal Pande. In such questions, read carefully whether the author or the translator is asked.
+
+Q 35 | cur | Sports
+Read the following Assertion (A) and Reason (R) carefully about-The Khelo India Youth Games (Table Tennis Doubles Finals) and choose the correct option:
+Assertion (A): Kavya Bhatt and Divyanshi Bhowmick dropped only one game in the girls’ doubles tournament.
+Reason (R): They beat Subhankrita Datta and Avisha Karmakar 3–0 in the final.
+(1) Both A and R are true, and R is the correct explanation of A.
+(2) Both A and R are true, but R is not the correct explanation of A.
+(3) A is false, but R is true.
+(4) A is tue, butR is false.
+= 3
+~ At the Khelo India Youth Games 2025, held in Bihar in May 2025, Kavya Bhatt and Divyanshi Bhowmick of Maharashtra won the girls' doubles title in table tennis by beating the Bengal pair Subhankrita Datta and Avisha Karmakar without losing a game in the final. SSC takes the 3–0 score in R as true and treats A, that they lost one game in the event, as false, so its answer is option 3. Kavya also won the singles gold, where she did lose the opening game of the final before winning 4–1, so do not mix up the two events. A Patna news report gives the doubles final as 4–0 instead of 3–0. (SSC key; some sources differ.)
+
+Q 36 | cur | Awards, Books & Persons
+Who was honoured with the Padma Shri in 2025 for empowering women by teaching traditional Bengali folk percussion?
+(1) Gokul Chandra Das
+(2) Farooq Ahmad Mir
+(3) Shyam Bihari Agrawal
+(4) Sheen Kaaf Nizam
+= 1
+~ Gokul Chandra Das of West Bengal received the Padma Shri in 2025 in the field of art. He is a dhaki, a player of the dhak, the large drum heard during Durga Puja in Bengal. Playing the dhak was earlier seen as men's work, but he trained a large number of women to play it and earn from it. The other three also received the Padma Shri in 2025, but for different work: Farooq Ahmad Mir of Jammu and Kashmir for art (Kani shawl weaving), Shyam Bihari Agrawal of Uttar Pradesh for art (painting), and Sheen Kaaf Nizam of Rajasthan for literature and education, as an Urdu poet.
+
+Q 37 | geo | Indian Geography
+India's land area covers what percentage of the world's total area?
+(1) 1.4%
+(2) 2.4%
+(3) 3.4%
+(4) 4.4%
+= 2
+~ India has an area of about 3.28 million square kilometres. This is about 2.4 per cent of the total geographical (land) area of the world, which is the figure given in the NCERT geography book. By area India is the seventh largest country, after Russia, Canada, China, the United States, Brazil and Australia. In contrast, India has more than 17 per cent of the world's people, so the pressure of population on its land is high. The other figures, 1.4%, 3.4% and 4.4%, do not match India's area. So option 2 is correct.
+
+Q 38 | sci | Science & Technology
+What is the orbital regime of the NISAR (NASA–ISRO Synthetic Aperture Radar) satellite?
+(1) GEO
+(2) HEO
+(3) LEO
+(4) SSO
+= 4
+~ NISAR is an Earth observation satellite made jointly by NASA and ISRO. It was launched on 30 July 2025 by GSLV-F16 from Sriharikota into a sun-synchronous orbit (SSO) about 747 km high. In this near-polar orbit the satellite passes over a place at about the same local time on every visit, so its pictures can be compared easily. It carries two radars, the L-band of NASA and the S-band of ISRO, and maps the Earth every 12 days. GEO is about 36,000 km high and suits communication satellites, and HEO is a long oval or very high orbit. An SSO at 747 km does lie within the low Earth orbit range, but SSO is the exact name of NISAR's orbit, so option 4 is the best answer.
+
+Q 39 | geo | Indian Geography
+Which of the following district–state combinations is correctly matched with respect to iron ore reserves in India?
+(1) Singhbhum – Jharkhand
+(2) Mayurbhanj – Uttar Pradesh
+(3) Sundargarh – Meghalaya
+(4) Keonjhar – Rajasthan
+= 1
+~ Singhbhum in Jharkhand is one of the oldest and richest iron ore areas of India, with mines such as Noamundi in West Singhbhum. So option 1 is correctly matched. The other three districts are also famous for iron ore, but all of them are in Odisha: Mayurbhanj, Sundargarh and Keonjhar (Kendujhar). They have been wrongly paired with Uttar Pradesh, Meghalaya and Rajasthan. The Odisha and Jharkhand areas together form a continuous iron ore belt, and the ore found here is mostly good quality hematite. Steel plants such as Jamshedpur and Rourkela were set up near this belt because of the ore.
+
+Q 40 | sci | Biology
+Which of these biomolecules is an essential component of the plasma membrane?
+(1) Cellulose
+(2) Phospholipids
+(3) DNA
+(4) Glycogen
+= 2
+~ The plasma membrane is the thin outer covering of the living cell. It is made mainly of two layers of phospholipids with proteins placed in them, as explained by the fluid mosaic model of Singer and Nicolson. Each phospholipid has a head that likes water and two tails that keep away from water, so the molecules arrange themselves in a double layer and control what goes in and out. So option 2 is right. Cellulose forms the cell wall of plants, which lies outside the membrane. DNA carries genetic information and is found mainly in the nucleus. Glycogen is the form in which animals store carbohydrate, mostly in the liver and muscles.
+
+Q 41 | pol | Constitution & Rights
+Which Constitutional Amendment Act is often referred to as the “Mini-Constitution” due to the extensive changes it introduced to the Indian Constitution?
+(1) 44th Amendment Act, 1978
+(2) 52nd Amendment Act, 1985
+(3) 42nd Amendment Act, 1976
+(4) 86th Amendment Act, 2002
+= 3
+~ The 42nd Amendment Act, 1976 was passed during the Emergency and changed so many parts of the Constitution that it is called the Mini-Constitution. It added the words Socialist, Secular and Integrity to the Preamble, added Part IV-A with the Fundamental Duties, and moved five subjects, including education and forests, from the State List to the Concurrent List. The 44th Amendment, 1978 undid many of these changes and made the right to property a legal right instead of a Fundamental Right. The 52nd Amendment, 1985 added the Tenth Schedule against defection. The 86th Amendment, 2002 made education a Fundamental Right for children aged 6 to 14 under Article 21A.
+
+Q 42 | sci | Physics
+Why is it generally more severe to be burnt by steam at 100°C than by boiling water at 100°C?
+(1) Steam is hotter than boiling water.
+(2) Steam contains more latent heat of vaporization.
+(3) Steam has a higher specific heat capacity.
+(4) Steam molecules are moving faster.
+= 2
+~ When water at 100°C turns into steam at 100°C, it takes in a large amount of heat without any rise in temperature. This hidden heat is the latent heat of vaporization, about 2260 kJ for each kilogram. When steam touches the skin it condenses into water and gives out all this extra heat, and then the hot water also cools and gives more heat. Boiling water gives only the second part, so steam burns more severely. Option 1 is wrong because both are at 100°C. Option 3 is wrong because the specific heat capacity of steam is less than that of water. Option 4 is wrong because at the same temperature the average kinetic energy of the molecules is the same.
+
+Q 43 | eco | Schemes & Welfare
+Consider the following statements about the eSanjeevani initiative:
+Statement 1: eSanjeevani OPD enables remote doctor consultations for citizens via online mode.
+Statement 2: eSanjeevani AB-HWC connects citizens with Ayushman Bharat Health and Wellness Centers (AB-HWC).
+Which of the above is/are correct?
+(1) Only Statement 1 is correct
+(2) Only Statement 2 is correct
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 3
+~ eSanjeevani is the national telemedicine service of the Ministry of Health and Family Welfare, and it has two parts. eSanjeevani OPD lets a person talk to a doctor from home by video through a phone or computer, so Statement 1 is correct. It began in April 2020 during the COVID-19 lockdown. In eSanjeevani AB-HWC, a patient goes to a nearby Ayushman Bharat Health and Wellness Centre, and the health worker there connects the patient with a doctor or specialist sitting at a bigger hospital. So people are served through these centres and Statement 2 is also correct. As both statements are correct, options 1, 2 and 4 do not fit. These centres are now called Ayushman Arogya Mandirs.
+
+Q 44 | ih | Art & Culture
+Consider the statements about Jhora:
+1. It is danced in Kumaon by mixed circles of men and women during spring fairs.
+2. The dance is accompanied primarily by the Hurka drum.
+Which is/are correct?
+(1) Only 1 correct
+(2) Only 2 correct
+(3) Both 1 & 2 correct
+(4) Neither 1 nor 2 correct
+= 3
+~ Jhora (also written Jhoda) is a folk dance of the Kumaon region of Uttarakhand. Men and women hold each other's arms, form a circle and move together with slow, bending steps while singing. It is danced mostly in spring, at fairs and also at weddings, and people of all castes join in the same circle. So Statement 1 is correct. The beat is given mainly by the hurka, a small hourglass-shaped drum of the hills, and its player often leads the song from inside the circle; flute and cymbals may also be used. So Statement 2 is correct too. As both statements are correct, option 3 is the answer.
+
+Q 45 | eco | Agriculture, Industry & Trade
+Read the below statements marked as Assertion (A) and Reason (R). Mark the correct options:
+Assertion (A): Global Ease of Doing Business (EoDB) indicators excluded informal sectors.
+Reason (R): Informal enterprises are difficult to measure consistently across nations.
+(1) Both A and R are true, and R is the correct explanation of A.
+(2) Both A and R are true, but R is not the correct explanation of A.
+(3) A is true, but R is false.
+(4) A is false, but R is true.
+= 1
+~ The Ease of Doing Business ranking came from the World Bank's Doing Business report. It studied the rules that apply to registered, formal firms, using a standard model company in each country, and the report itself said that it did not show the reality of the informal sector. So A is true. Informal units are not registered, keep few records and differ widely from country to country, so they cannot be measured in the same way everywhere. So R is true, and it explains why they were left out. Hence option 1. The World Bank stopped this report in 2021 after problems were found in its data, and later brought in the B-READY report.
+
+Q 46 | geo | Environment & Ecology
+How is Indian Railways cutting carbon emissions?
+(1) Return to coal
+(2) Shift to road freight
+(3) Electrify broad gauge & use renewables
+(4) End passenger services
+= 3
+~ Indian Railways has set the aim of becoming a net zero carbon emitter by 2030. Its two main steps are running trains on electricity instead of diesel and getting more of that electricity from solar and wind power. More than 99 per cent of the broad gauge network has now been electrified. So option 3 is right. Going back to coal would increase carbon emissions, so option 1 is wrong. Moving goods from rail to road would also increase emissions, because trucks burn more fuel than trains for the same load. Ending passenger services is not a plan at all; it would only push people to cars and buses.
+
+Q 47 | eco | Planning, Growth & Budget
+Read the following Assertion (A) and Reason (R) carefully and choose the correct option.
+Assertion (A): The Mahalanobis strategy prioritized heavy industries and capital goods.
+Reason (R): It was believed that investing in such industries would create long-term capacity for growth.
+(1) Both A and R are true and R is the correct explanation of A.
+(2) Both A and R are true but R is not the correct explanation of A.
+(3) A is true but R is false.
+(4) A is false but R is true.
+= 1
+~ The Mahalanobis strategy was named after the statistician P. C. Mahalanobis and was the base of the Second Five Year Plan (1956–61). It gave first place to heavy industries such as steel, machine building and other capital goods, so A is true. The idea was that a country which makes its own machines and steel can later produce more of everything, depend less on imports and grow faster in the long run, even if consumer goods are fewer at first. So R is also true and it gives the reason for A. This makes option 1 correct. The public sector steel plants at Bhilai, Rourkela and Durgapur belong to this period.
+
+Q 48 | pol | Constitution & Rights
+Under which Article of the Indian Constitution is Hindi in Devanagari script declared as the official language of the Union?
+(1) Article 348
+(2) Article 343
+(3) Article 344
+(4) Article 351
+= 2
+~ Article 343(1) says that the official language of the Union shall be Hindi in Devanagari script, and that the numerals used for official purposes shall be the international form of Indian numerals. It also allowed English to continue for 15 years from the start of the Constitution, and later the Official Languages Act, 1963 let English go on after that. Article 344 deals with a Commission and a Committee of Parliament on official language. Article 348 deals with the language of the Supreme Court, the High Courts, and Acts and Bills. Article 351 gives the Union the duty to promote the spread and growth of Hindi. All these are in Part XVII of the Constitution.
+
+Q 49 | geo | World & Physical Geography
+Match the geological feature with its primary plate boundary type:
+1. Mid-ocean ridge
+2. Mariana Trench
+3. San Andreas Fault
+(1) 1-Divergent, 2-Convergent, 3-Transform
+(2) 1-Convergent, 2-Divergent, 3-Transform
+(3) 1-Transform, 2-Convergent, 3-Divergent
+(4) 1-Divergent, 2-Transform, 3-Convergent
+= 1
+~ At a mid-ocean ridge two plates move away from each other, and hot magma rises to form new ocean floor, so it is a divergent boundary. The Mariana Trench in the western Pacific, the deepest part of the oceans, is formed where the Pacific Plate goes down under the Mariana Plate, so it is a convergent boundary. At the San Andreas Fault in California the Pacific Plate and the North American Plate slide past each other, so it is a transform boundary. Hence the match is 1-Divergent, 2-Convergent, 3-Transform, which is option 1. The other options change the place of at least two of these types.
+
+Q 50 | pol | Government & Parliament
+Consider the following statements:
+1. Parliament can create All India Services with approval of Rajya Sabha.
+2. Article 312 mentions 'Security Services' as part of All India Services.
+Which of the above statements is/are correct?
+(1) Only 1
+(2) Only 2
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 1
+~ Under Article 312, Parliament can make a law to create a new All India Service, but only after the Rajya Sabha passes a resolution that it is necessary in the national interest. The resolution needs the support of at least two-thirds of the members present and voting. So Statement 1 is correct. Article 312 names the Indian Administrative Service and the Indian Police Service, and it also speaks of an all-India judicial service. It does not mention any 'Security Services', so Statement 2 is wrong. At present there are three All India Services: IAS, IPS and the Indian Forest Service, which was started in 1966. So the answer is Only 1.
+
+Q 51 | qa | Ratio, Average & Mixtures
+If A : B = 7 : 5, B : C = 2 : 3, and C : D = 4 : 5, find the ratio A : D.
+(1) 14 : 25
+(2) 28 : 25
+(3) 56 : 75
+(4) 75 : 56
+= 3
+~ When ratios are linked in a chain, multiply them as fractions so that the middle terms cancel: A/D = (A/B) × (B/C) × (C/D). Put in the values: A/D = 7/5 × 2/3 × 4/5. Numerator: 7 × 2 × 4 = 56. Denominator: 5 × 3 × 5 = 75. So A : D = 56 : 75. The option 75 : 56 is the same ratio turned upside down, that is D : A. The option 14 : 25 comes if the terms are not all multiplied. Since 56 is less than 75, A is a little smaller than D.
+
+Q 52 | qa | Number System & Simplification
+Simplify: (7/5 ÷ 14/15) × (10/7 ÷ 5/3)
+(1) 9/7
+(2) 5/7
+(3) 6/7
+(4) 8/7
+= 1
+~ To divide by a fraction, multiply by its reciprocal, and solve each bracket first. First bracket: 7/5 ÷ 14/15 = 7/5 × 15/14 = 105/70 = 3/2. Second bracket: 10/7 ÷ 5/3 = 10/7 × 3/5 = 30/35 = 6/7. Now multiply the two results: 3/2 × 6/7 = 18/14 = 9/7. So the answer is 9/7. The option 6/7 is only the value of the second bracket, so a student who forgets to multiply by the first bracket would pick it by mistake.
+
+Q 53 | qa | Number System & Simplification
+Simplify: (1.5 + 3/8)^3 − (9/5 × 1.25)
+(1) 4.3418
+(2) 5.3418
+(3) 6.5526
+(4) 7.5526
+= 1
+~ Change the fractions to decimals and solve the brackets first. 3/8 = 0.375, so 1.5 + 0.375 = 1.875. Its square is 1.875 × 1.875 = 3.515625, and its cube is 3.515625 × 1.875 = 6.591796875. Second bracket: 9/5 × 1.25 = 1.8 × 1.25 = 2.25. Subtract: 6.5918 − 2.25 = 4.3418 (approximately). A quick check by fractions: 1.875 = 15/8, and (15/8)^3 = 3375/512, which is about 6.59, so the answer must be a little more than 4.3. Only 4.3418 fits.
+
+Q 54 | qa | Number System & Simplification
+Simplify: ((1.5 + 3/4) ÷ (2.25 − 1/2)) + 0.6
+(1) 1.8857
+(2) 2.8857
+(3) 3.8857
+(4) 4.8857
+= 1
+~ Follow the order of operations: inner brackets first, then division, then addition. First bracket: 1.5 + 3/4 = 1.5 + 0.75 = 2.25. Second bracket: 2.25 − 1/2 = 2.25 − 0.5 = 1.75. Now divide: 2.25 ÷ 1.75 = 225/175 = 9/7 = 1.2857 (approximately). Add 0.6: 1.2857 + 0.6 = 1.8857. The options differ only in the whole-number part, so a rough estimate is enough: 2.25 ÷ 1.75 is a little more than 1, and adding 0.6 gives a number a little below 2.
+
+Q 55 | qa | Ratio, Average & Mixtures
+A container holds a mixture of three liquids A, B, and C in ratio 2 : 3 : 5. If 6 liters of liquid A, 12 liters of liquid B, and a certain amount of liquid C are added to the container, the new ratio of liquids A, B, and C becomes 3 : 5 : 8. Find the quantity (in liters) of liquid C added.
+(1) 15 liters
+(2) 16 liters
+(3) 18 liters
+(4) 20 liters
+= 3
+~ Let the liquids at first be 2x, 3x and 5x liters. After adding, A = 2x + 6 and B = 3x + 12, and their ratio is 3 : 5. So 5(2x + 6) = 3(3x + 12), that is 10x + 30 = 9x + 36, which gives x = 6. At first A = 12, B = 18 and C = 30 liters. Now A = 18 and B = 30, so one part of the new ratio is 18 ÷ 3 = 6 liters. New C = 8 × 6 = 48 liters. Liquid C added = 48 − 30 = 18 liters. Check: 18 : 30 : 48 = 3 : 5 : 8.
+
+Q 56 | qa | Ratio, Average & Mixtures
+Gautam started a business with a sum of ₹ 60,000. Jatin joined him 8 months later with a sum of ₹ 35,000. At what respective ratio will the two share the profit after two years?
+(1) 18:7
+(2) 15:7
+(3) 12:7
+(4) 5:7
+= 1
+~ In a partnership the profit is shared in the ratio of (capital × time). The total time is two years = 24 months. Gautam's money works for all 24 months: 60,000 × 24 = 14,40,000. Jatin joined 8 months later, so his money works for 24 − 8 = 16 months: 35,000 × 16 = 5,60,000. Ratio = 1440 : 560 = 144 : 56 = 18 : 7. If the time is ignored, the ratio of capitals alone is 12 : 7, which is the trap option. So Gautam and Jatin share the profit in the ratio 18 : 7.
+
+Q 57 | qa | Ratio, Average & Mixtures
+The average weight of 12 people is 65 kg. If one person leaves and the new average becomes 64.5 kg, what is the weight of the person who left?
+(1) 70.5
+(2) 80.5
+(3) 90.5
+(4) 60.5
+= 1
+~ Total = average × number of people. Total weight of 12 people = 12 × 65 = 780 kg. After one person leaves, 11 people remain and their total weight = 11 × 64.5 = 709.5 kg. The weight of the person who left = 780 − 709.5 = 70.5 kg. Short way: the average of the remaining 11 people fell by 0.5 kg each, so the person who left was heavier than the old average by 11 × 0.5 = 5.5 kg, and 65 + 5.5 = 70.5 kg. The average fell, so the weight must be above 65, which rules out 60.5.
+
+Q 58 | qa | Data Interpretation & Statistics
+Table – Monthly Sales (in ₹000)
+Salesperson | Jan | Feb | Mar | Apr
+P | 50 | 60 | 70 | 55
+Q | 65 | 68 | 62 | 64
+What are the average monthly sales of Q?
+(1) ₹63.5
+(2) ₹64.75
+(3) ₹65.75
+(4) ₹65
+= 2
+~ Read only the row of Q: January 65, February 68, March 62 and April 64. Total sales = 65 + 68 + 62 + 64 = 259. There are 4 months, so the average = 259 ÷ 4 = 64.75. The heading says the sales are in ₹000, so this means ₹64.75 thousand, or ₹64,750 per month; the options simply leave out the word thousand. Quick check: taking 65 as a base, the differences are 0, +3, −3 and −1, whose sum is −1, so the average = 65 − 1/4 = 64.75. The row of P is not needed.
+
+Q 59 | qa | Percentage, Profit & Interest
+In how many years will ₹50,000 become ₹66,550 at 10% compound interest per annum?
+(1) 4
+(2) 5
+(3) 6
+(4) 3
+= 4
+~ For compound interest, Amount = P(1 + r/100)^n. Here 66,550 = 50,000 × (1 + 10/100)^n = 50,000 × (1.1)^n. So (1.1)^n = 66,550 ÷ 50,000 = 1.331. Since 1.1 × 1.1 × 1.1 = 1.331, n = 3 years. You can check it year by year: after 1 year the amount is ₹55,000, after 2 years ₹60,500, and after 3 years ₹66,550. For 4 years the amount would already be ₹73,205, so the options 4, 5 and 6 are too large.
+
+Q 60 | qa | Percentage, Profit & Interest
+The ratio of the profit to the cost price of a product is 2: 7. What is the ratio of its selling price to its profit?
+(1) 9:2
+(2) 9:10
+(3) 5:15
+(4) 6:17
+= 1
+~ Let the profit be 2 units and the cost price 7 units. Selling price = cost price + profit = 7 + 2 = 9 units. So selling price : profit = 9 : 2. When there is a profit, the selling price is always more than the profit itself, so the first number of the ratio must be the bigger one. The options 9:10, 5:15 and 6:17 all have a smaller first number, so they cannot be right. Example: if the cost price is ₹70, the profit is ₹20, the selling price is ₹90, and 90 : 20 = 9 : 2.
+
+Q 61 | qa | Percentage, Profit & Interest
+A sweet shop owner buys 10 boxes of sweets for the price of 8 boxes from a wholesaler. If he sells each box at a 2% discount on its marked price, what is his profit percentage?
+(1) 20%
+(2) 24.36%
+(3) 22.5%
+(4) 25.86%
+= 3
+~ Let the marked price of one box be ₹100. He gets 10 boxes for the price of 8 boxes, so the cost of 10 boxes = 8 × 100 = ₹800. He sells each box at a 2% discount, that is for ₹98, so the selling price of 10 boxes = 10 × 98 = ₹980. Profit = 980 − 800 = ₹180. Profit % = 180/800 × 100 = 22.5%. Without any discount the profit would be 200/800 × 100 = 25%, and the 2% discount brings it down to 22.5%. So 25.86% is not possible.
+
+Q 62 | qa | Percentage, Profit & Interest
+A book publisher offers a novel to a bookstore at a 30% discount on the cover price. However, they charge an additional 5% on the discounted price for shipping. The bookstore sells the novel for ₹1620 more, earning a profit of 40%. What was the original cover price of the novel?
+(1) ₹5,510.20
+(2) ₹19,254.62
+(3) ₹18,181.82
+(4) ₹20,654.67
+= 1
+~ Let the cover price be ₹x. Price after 30% discount = 0.70x. Adding 5% for shipping, the bookstore's cost price = 0.70x × 1.05 = 0.735x. The bookstore sells the novel for ₹1620 more than its cost, so its profit is ₹1620, and this is 40% of the cost price. So cost price = 1620 × 100/40 = ₹4050. Now 0.735x = 4050, which gives x = 4050 ÷ 0.735 = ₹5,510.20 (approximately). Check: 70% of 5,510.20 is about 3,857.14, and with 5% more it becomes about ₹4,050. The other options are far too large.
+
+Q 63 | qa | Ratio, Average & Mixtures
+A cistern contains 100 liters of pure syrup. 10 liters of syrup are drawn out and replaced by water. Then, 10 liters of the mixture are drawn out and replaced by water again. What is the ratio of syrup to water in the final mixture?
+(1) 18:1
+(2) 89:14
+(3) 81:19
+(4) 18:17
+= 3
+~ Each time 10 liters out of 100 liters are taken out, 1/10 of the syrup goes and 9/10 stays. After the first replacement, syrup = 100 × 9/10 = 90 liters. After the second replacement, syrup = 90 × 9/10 = 81 liters. The total is always 100 liters, so water = 100 − 81 = 19 liters. Ratio of syrup to water = 81 : 19. The second time only 9 liters of syrup go out, because the 10 liters drawn contain 9 liters of syrup and 1 liter of water. The formula is: quantity left = 100 × (1 − 10/100)^2.
+
+Q 64 | qa | Mensuration
+A metal sphere having a radius of 10 centimeters is melted down and molded into 8 identical smaller solid spheres. What is the ratio of the surface area of the original sphere to the total surface area of all 8 smaller spheres?
+(1) 1:2
+(2) 2:1
+(3) 1:4
+(4) 1:1
+= 1
+~ On melting, the volume stays the same. So 4/3 × π × 10^3 = 8 × 4/3 × π × r^3, which gives r^3 = 1000/8 = 125 and r = 5 cm. Surface area of the original sphere = 4π × 10^2 = 400π sq cm. Total surface area of the 8 small spheres = 8 × 4π × 5^2 = 800π sq cm. Ratio = 400π : 800π = 1 : 2. The volume does not change, but cutting a solid into smaller pieces increases the total surface, so 2:1 and 1:1 cannot be right.
+
+Q 65 | qa | Mensuration
+How many hemispheres with a radius of 3 cm can be produced by melting down a hemisphere with a radius of 12 cm?
+(1) 32
+(2) 64
+(3) 12
+(4) 54
+= 2
+~ Volume of a hemisphere = 2/3 × π × r^3. When the big hemisphere is melted, its volume is shared equally among the small ones. Number of small hemispheres = (2/3 × π × 12^3) ÷ (2/3 × π × 3^3). The factor 2/3 × π cancels, so the number = (12/3)^3 = 4^3 = 64. In figures, 12^3 = 1728, 3^3 = 27, and 1728 ÷ 27 = 64. Remember that the number depends on the cube of the ratio of radii: the radius is 4 times, so the volume is 64 times.
+
+Q 66 | qa | Mensuration
+A cylinder and hemisphere have the same radius. Their combined height is 30 cm. If the cylinder and hemisphere have equal volumes, find the radius.
+(1) 12cm
+(2) 15cm
+(3) 16cm
+(4) 18cm
+= 4
+~ Let the common radius be r and the height of the cylinder be h. The height of a hemisphere is equal to its radius r. Equal volumes: πr^2h = 2/3 × πr^3, so h = 2r/3. Combined height: h + r = 30, so 2r/3 + r = 5r/3 = 30, and r = 30 × 3/5 = 18 cm. The height of the cylinder is then 12 cm. Check: 12 + 18 = 30, and 12 is 2/3 of 18. The option 12cm is the height of the cylinder, not the radius, so read the question carefully before marking.
+
+Q 67 | qa | Mensuration
+A pyramid has a base area of 60 cm^2 and height 9 cm. What is its volume?
+(1) 180 cm^3
+(2) 280 cm^3
+(3) 240 cm^3
+(4) 160 cm^3
+= 1
+~ Volume of a pyramid = 1/3 × area of base × height. The shape of the base does not matter, only its area. Here volume = 1/3 × 60 × 9 = 60 × 3 = 180 cm^3. A prism with the same base and height would have a volume of 60 × 9 = 540 cm^3, and a pyramid is exactly one-third of it, 180 cm^3. The same factor of 1/3 is used for a cone, because a cone is like a pyramid with a circular base. So the first option is right and 160, 240 and 280 do not fit the formula.
+
+Q 68 | qa | Mensuration
+A circular disc of radius 7 cm is inscribed inside an equilateral triangle. What is the approximate area of the remaining portion of the triangle?
+(1) 100.66 cm^2
+(2) 148.2 cm^2
+(3) 200.3 cm^2
+(4) 155.6 cm^2
+= 1
+~ In an equilateral triangle of side a, the radius of the inscribed circle is a/(2√3). So 7 = a/(2√3) and a = 14√3 cm. Area of the triangle = √3/4 × a^2 = √3/4 × 588 = 147√3, which is about 147 × 1.732 = 254.60 cm^2. Area of the disc = π × 7^2 = 49π, which is about 153.94 cm^2. Remaining area = 254.60 − 153.94 = 100.66 cm^2 (approximately). If π is taken as 22/7, the disc is 154 cm^2 and the answer is about 100.6 cm^2, still nearest to the first option.
+
+Q 69 | qa | Geometry
+In triangle ABC, medians AD, BE, and CF intersect at the centroid G. What is the ratio of the area of triangle GAB to the area of triangle ABC?
+(1) 1:2
+(2) 1:3
+(3) 2:3
+(4) 1:4
+= 2
+~ The centroid G divides each median in the ratio 2 : 1 from the vertex. Take the median CF, where F is on AB. Then GF = 1/3 of CF. The triangles GAB and CAB stand on the same base AB, and their heights are in the ratio GF : CF = 1 : 3. So area of GAB : area of ABC = 1 : 3. In the same way the triangles GBC and GCA are each one-third of the whole triangle, so the centroid cuts the triangle into three equal parts. The three medians together make six small triangles of equal area.
+
+Q 70 | qa | Geometry
+In △ABC, a line segment DE is parallel to BC, with D on AB and E on AC. If the ratio of the area of △ADE to the area of the trapezoid DECB is 4:21, what is the ratio of AD to DB?
+(1) 2:3
+(2) 2:5
+(3) 3:5
+(4) 4:5
+= 1
+~ DE is parallel to BC, so △ADE is similar to △ABC. Let the area of △ADE be 4 units and the area of the trapezoid 21 units. Then the area of △ABC = 4 + 21 = 25 units. The areas of similar triangles are in the ratio of the squares of their sides, so (AD/AB)^2 = 4/25 and AD/AB = 2/5. If AD = 2 parts and AB = 5 parts, then DB = 5 − 2 = 3 parts. So AD : DB = 2 : 3. The option 2:5 is the ratio AD : AB, which is a common slip here.
+
+Q 71 | qa | Geometry
+A right triangle has sides 3, 4, and 5. A smaller triangle is drawn inside it with its vertices on the sides of the larger triangle, such that it is similar to the larger triangle. If its perimeter is 6, what is its area?
+(1) 1.5
+(2) 2.4
+(3) 3
+(4) 6
+= 1
+~ Perimeter of the larger triangle = 3 + 4 + 5 = 12, and its area = 1/2 × 3 × 4 = 6. The smaller triangle is similar to it and has perimeter 6, so the ratio of sides = 6/12 = 1/2. The areas of similar triangles are in the ratio of the squares of their sides, so area ratio = (1/2)^2 = 1/4. Area of the smaller triangle = 6 × 1/4 = 1.5. Direct check: its sides are 1.5, 2 and 2.5, and 1/2 × 1.5 × 2 = 1.5. The option 3 comes from halving the area instead of taking one-fourth.
+
+Q 72 | qa | Geometry
+Two circles have radii of 12 cm and 4 cm. If the length of a direct common tangent is 15 cm, what is the distance between their centers?
+(1) 15 cm
+(2) 17 cm
+(3) 18 cm
+(4) 20 cm
+= 2
+~ Let d be the distance between the centers. The length of a direct common tangent = √(d^2 − (R − r)^2), where R and r are the radii. Here R − r = 12 − 4 = 8 cm and the tangent is 15 cm. So 15^2 = d^2 − 8^2, which gives d^2 = 225 + 64 = 289 and d = √289 = 17 cm. The distance between the centers is the hypotenuse of a right triangle with sides 8 and 15, and 8, 15, 17 is a well-known Pythagorean triplet. For a transverse common tangent we would use R + r in place of R − r.
+
+Q 73 | qa | Geometry
+The distance between the centers of two circles is d. The lengths of their direct and transverse common tangents are L and M, respectively. If L^2 + M^2 = 200 and the sum of the squares of their radii is 100, what is the value of d?
+(1) 10
+(2) 10√2
+(3) 5√2
+(4) 20
+= 2
+~ For circles of radii R and r, the direct common tangent gives L^2 = d^2 − (R − r)^2 and the transverse common tangent gives M^2 = d^2 − (R + r)^2. Add them: L^2 + M^2 = 2d^2 − [(R − r)^2 + (R + r)^2] = 2d^2 − 2(R^2 + r^2). Put in the values: 200 = 2d^2 − 2 × 100, so 2d^2 = 400 and d^2 = 200. So d = √200 = 10√2. The option 10 comes if the radii term is left out and only 2d^2 = 200 is used, which is wrong.
+
+Q 74 | qa | Geometry
+There are two parallel chords measuring 16 cm and 12 cm, both situated on the same side of the center of a circle. The space between the two chords is 2 cm. What is the radius of the circle?
+(1) 8 cm
+(2) 10 cm
+(3) 12 cm
+(4) 15 cm
+= 2
+~ A perpendicular from the center cuts a chord into two equal halves, so the half chords are 8 cm and 6 cm. The longer chord is nearer to the center. Let its distance from the center be x cm; then the shorter chord is x + 2 cm away. The radius is the same for both: x^2 + 8^2 = (x + 2)^2 + 6^2. So x^2 + 64 = x^2 + 4x + 4 + 36, which gives 4x = 24 and x = 6. Then r^2 = 6^2 + 8^2 = 100 and r = 10 cm. Check with the other chord: 8^2 + 6^2 = 100.
+
+Q 75 | qa | Mensuration
+What is the area of the segment formed by a chord in a circle of radius 12 cm, if the angle subtended at the center is 150°?
+(1) 60π−36
+(2) 36π−36
+(3) 60π−72
+(4) 36π−72
+= 1
+~ Area of a segment = area of the sector − area of the triangle formed by the two radii and the chord. Area of the sector = 150/360 × π × 12^2 = 5/12 × 144π = 60π. Area of the triangle = 1/2 × r^2 × sin 150° = 1/2 × 144 × 1/2 = 36, because sin 150° = sin 30° = 1/2. So the area of the (minor) segment = 60π − 36 sq cm. The option 60π−72 comes if the factor 1/2 in the area of the triangle is forgotten, which is a common mistake.
+
+Q 76 | eng | Vocabulary
+Select the most appropriate synonym of the given word: 'NONCHALANT'
+(1) Anxious
+(2) Tense
+(3) Worried
+(4) Carefree
+= 4
+~ 'Nonchalant' describes a person who is calm and relaxed and does not seem to worry about anything, as in 'He gave a nonchalant shrug when he heard the result'. The nearest word among the options is 'carefree', which means free from worry. 'Anxious' (uneasy about what may happen), 'tense' (nervous and unable to relax) and 'worried' (troubled by a problem) all describe the opposite state of mind, so they are antonyms and not synonyms of the given word.
+
+Q 77 | eng | Idioms & One-word Substitution
+Choose the correct meaning of idiom:
+'Keep at bay'
+(1) To monitor closely
+(2) To keep away or at a safe distance
+(3) To defeat completely
+(4) To take advantage of
+= 2
+~ To 'keep something at bay' means to stop something harmful or unpleasant from coming near you, that is, to keep it away or at a safe distance: 'Regular exercise helps to keep illness at bay.' The danger is held back, but it is not finished, so 'to defeat completely' goes too far. 'To monitor closely' means to watch carefully, as in the idiom 'keep an eye on'. 'To take advantage of' means to use a person or a chance for one's own benefit, which has no link with this idiom.
+
+Q 78 | eng | Vocabulary
+Select the most appropriate antonym of the given word. 'Quixotic'
+(1) Romantic
+(2) Visionary
+(3) Pragmatic
+(4) Idealistic
+= 3
+~ 'Quixotic' means having noble but impractical ideas that are unlikely to succeed. The word comes from Don Quixote, the hero of the Spanish novel by Cervantes, who followed romantic dreams without looking at reality. Its opposite is 'pragmatic', which means practical and guided by facts and results. 'Romantic', 'visionary' and 'idealistic' all describe someone led by dreams, imagination or high ideals more than by practical sense. They are close in meaning to 'quixotic', so none of them can be the antonym.
+
+Q 79 | eng | Spelling
+Identify the 'misspelt' word
+(1) Apothegm
+(2) Esoterica
+(3) Onomatopiea
+(4) Sesquipedalian
+= 3
+~ The misspelt word is 'Onomatopiea'. The correct spelling is 'onomatopoeia' (o-n-o-m-a-t-o-p-o-e-i-a), which ends in '-poeia'. It means the use of words that sound like the thing they name, such as 'buzz', 'hiss' and 'cuckoo'. The other three words are spelt correctly. 'Apothegm' is a short, wise saying, 'esoterica' means things known or understood by only a small group of people, and 'sesquipedalian' describes a very long word or a style that uses many long words.
+
+Q 80 | eng | Spelling
+Spot the 'correct spelling' of adjective 'relating to the muscular tissue of the heart'.
+(1) Myocardiac
+(2) Myocordial
+(3) Myocardial
+(4) Myocardiol
+= 3
+~ The correct adjective is 'myocardial', formed from the noun 'myocardium', the muscular tissue of the heart. It is built from 'myo-' (muscle) and 'cardi-' (heart) with the adjective ending '-al', as in 'myocardial infarction', the medical name for a heart attack. 'Myocordial' has a wrong 'o' in place of 'a' in the 'card' part, and 'Myocardiol' ends in '-ol' in place of '-al'. 'Myocardiac' mixes the word up with 'cardiac' and is not the standard spelling of this adjective.
+
+Q 81 | eng | Idioms & One-word Substitution
+Choose the correct 'one-word substitution' for: 'An act of intentionally setting fire to property'.
+(1) Burglary
+(2) Vandalism
+(3) Arson
+(4) Sabotage
+= 3
+~ 'Arson' is the crime of deliberately setting fire to property such as a house, a shop or a vehicle, and a person who does it is an arsonist. 'Burglary' is entering a building illegally in order to steal. 'Vandalism' is the deliberate damaging of public or private property, but by any means and not only by fire. 'Sabotage' is secretly damaging or spoiling equipment, work or plans in order to stop an opponent from succeeding. Only 'arson' contains the idea of fire, so it is the right word.
+
+Q 82 | eng | Idioms & One-word Substitution
+Choose the correct 'one-word substitute' for: 'Fear of public speaking.'
+(1) Glossophobia
+(2) Sociophobia
+(3) Anthophobia
+(4) Ergophobia
+= 1
+~ 'Glossophobia' is the fear of public speaking. It comes from the Greek 'glossa' (tongue) and 'phobos' (fear). 'Sociophobia' is the nearest trap: it is a wider fear of social situations and of being judged by other people, and is not limited to speaking before an audience. 'Anthophobia' is the fear of flowers, from Greek 'anthos' (flower). 'Ergophobia' is the fear of work, from Greek 'ergon' (work). Learning these Greek roots makes it easy to separate the words that end in '-phobia'.
+
+Q 83 | eng | Fill in the Blanks & Cloze Test
+Select the correct option:
+Not until the data was independently verified _______ accepted by the journal.
+(1) it was
+(2) was it
+(3) did it
+(4) had it
+= 2
+~ When a sentence begins with a negative expression such as 'Not until ...', the main clause takes inversion, which means the helping verb comes before the subject. The main clause here is passive ('it was accepted by the journal'), so after inversion it becomes 'was it accepted by the journal'. 'It was' keeps the normal order and is wrong after 'Not until'. 'Did it' must be followed by the base form 'accept', not 'accepted'. 'Had it accepted' would be active, and would wrongly mean that the data accepted something.
+
+Q 84 | eng | Fill in the Blanks & Cloze Test
+Select the correct option:
+Though the board remained divided on procedural issues, the chairperson, _______ authority was rarely contested, pushed the resolution through.
+(1) whose
+(2) whom
+(3) who's
+(4) which
+= 1
+~ The blank stands before the noun 'authority' and shows that the authority belongs to the chairperson, so we need the possessive relative pronoun 'whose': 'the chairperson, whose authority was rarely contested'. 'Whom' is used as the object of a verb or preposition and cannot stand before a noun to show possession. 'Who's' is the short form of 'who is' or 'who has', and is often confused with 'whose' because both sound alike. 'Which' is used for things and does not show possession.
+
+Q 85 | eng | Error Spotting & Sentence Improvement
+Find the part of the sentence that contains an error:
+The spokesperson refused to comment (1)/ until the investigation would be completed (2)/ to avoid jeopardising (3)/ ongoing proceedings. (4)/
+(1) (1)
+(2) (2)
+(3) (3)
+(4) (4)
+= 2
+~ The error is in part (2). After time words such as 'until', 'when', 'before' and 'after', we do not use 'will' or 'would' to talk about a future event. As the main verb 'refused' is in the past, the time clause takes the simple past or the past perfect: 'until the investigation was completed' or 'until the investigation had been completed'. Part (1) is correct because 'refuse' takes 'to' + verb. Part (3) is correct because 'avoid' is followed by the '-ing' form, 'jeopardising'. Part (4) has no error.
+
+Q 86 | eng | Voice & Narration
+Change the following from active to passive:
+Did the council approve the comprehensive zoning plan?
+(1) Has the comprehensive zoning plan been approved by the council?
+(2) Is the comprehensive zoning plan being approved by the council?
+(3) Was the comprehensive zoning plan being approved by the council?
+(4) Was the comprehensive zoning plan approved by the council?
+= 4
+~ The active question uses 'Did + subject + base verb', which is the simple past tense. In the passive, a simple past question takes the form 'Was/Were + object + past participle + by + subject'. The object 'the comprehensive zoning plan' is singular, so we use 'was': 'Was the comprehensive zoning plan approved by the council?' Option 1 is in the present perfect, option 2 is in the present continuous and option 3 is in the past continuous. A change of voice must not change the tense, so these three are wrong.
+
+Q 87 | eng | Error Spotting & Sentence Improvement
+Find the part of the sentence that contains an error:
+Were he to have responded promptly (1)/ the crisis could have been (2)/ averted far earlier than it ultimately was (3)/ saving valuable diplomatic capital. (4)
+(1) (1)
+(2) (2)
+(3) (3)
+(4) (4)
+= 1
+~ The error is in part (1). The result clause 'the crisis could have been averted' shows an unreal situation in the past, which is the third conditional. The condition must then be in the past perfect: 'If he had responded promptly' or, with inversion, 'Had he responded promptly'. The pattern 'Were he to respond' is used for an imagined present or future event, so 'Were he to have responded' does not fit here. Parts (2) and (3) correctly give 'could have been averted' and a proper comparison, and in part (4) 'saving' correctly shows the result.
+
+Q 88 | eng | Vocabulary
+Select the sentence containing the homonym of the highlighted word:
+She placed a 'compact' mirror in her purse.
+(1) The team formed a compact defensive unit.
+(2) He compacted the soil using a roller.
+(3) They signed a compact to maintain peace.
+(4) The book was written in a compact style.
+= 3
+~ Homonyms are words with the same spelling and sound but different, unrelated meanings. In the given sentence 'compact' is an adjective meaning small and taking up little space. In option 3, 'compact' is a noun meaning a formal agreement between people or states, which is a different meaning, so this is the homonym. In option 1 it means closely packed together, in option 2 'compacted' means pressed firmly together, and in option 4 it means short and concise. These three all share the same basic idea of being pressed or packed into a small space.
+
+Q 89 | eng | Voice & Narration
+Convert the sentence provided below from its passive voice structure to an active voice structure:
+The accused was believed to have been hiding in the hills before being captured.
+(1) The accused believed he was hiding in the hills.
+(2) Someone believed the accused had hidden in the hills.
+(3) It was believed that the accused had been hiding in the hills.
+(4) Authorities believed the accused was hiding in the hills.
+= 4
+~ The passive 'was believed' does not name who believed, so the active sentence needs a suitable subject. 'Authorities' fits well, because they are the ones who look for an accused person: 'Authorities believed the accused was hiding in the hills.' It also keeps the continuous idea of 'hiding'. Option 1 makes the accused the one who believed, which changes the meaning. Option 2 uses 'had hidden' and loses the continuous sense. Option 3 still has 'It was believed', which is passive. No option keeps the words 'before being captured', so option 4 is the closest choice, not a word-for-word change.
+
+Q 90 | eng | Reading Comprehension
+Read the following passage and answer the questions based on the passage :
+To bifurcate life into immutable dichotomies of joy and sorrow is to misread its most intrinsic rhythm. Human existence unfolds not as a linear progression of happiness or despair, but as a dynamic interplay where each emotion deepens the resonance of the other. The ecstasy of triumph is never as poignant as when preceded by failure; likewise, the pang of loss finds contour only because we have once cherished the presence of what is now absent. Joy and sorrow, then, are not adversaries but co-authors of the same narrative. From antiquity to modernity, philosophical traditions have acknowledged this existential polarity. The Stoics embraced the inevitability of suffering as a precursor to tranquility, while Eastern philosophies like Buddhism anchor themselves in the impermanence of all experiences. In both frameworks, the pursuit of enduring happiness necessitates an acceptance of transience. Without sorrow, joy would be indistinct—a flat and shallow sensation lacking contrast or value. This interdependence is vividly manifest in the mundane. The delight of spring is intensified by the memory of a harsh winter; the serenity of solitude is meaningful only to one who has tasted the cacophony of crowds. Even our personal growth often emerges from crucibles of pain—grief chisels depth into our emotional landscape, refining our capacity for empathy, resilience, and gratitude. To demand unbroken happiness is to seek a monochromatic life—an existence devoid of emotional texture. The beauty of being lies not in circumventing sorrow, but in embracing it as a necessary foil to joy. These twin sentiments coalesce to form the chiaroscuro of consciousness, rendering our lives more vivid, more intricate, more human.
+Which of the following best completes the analogy: Joy is to presence as sorrow is to — ?
+(1) Freedom
+(2) Anticipation
+(3) Absence
+(4) Stagnation
+= 3
+~ The passage says that 'the pang of loss finds contour only because we have once cherished the presence of what is now absent'. This means we feel joy when something dear is present and sorrow when the same thing is gone. The opposite of 'presence' is 'absence', so the analogy is: joy is to presence as sorrow is to absence. 'Freedom' is not discussed in the passage. 'Anticipation' means looking forward to something, and 'stagnation' means a state of no movement or growth. Neither is the opposite of 'presence', and the author in fact links pain with growth.
+
+Q 91 | eng | Reading Comprehension
+Read the following passage and answer the questions based on the passage :
+To bifurcate life into immutable dichotomies of joy and sorrow is to misread its most intrinsic rhythm. Human existence unfolds not as a linear progression of happiness or despair, but as a dynamic interplay where each emotion deepens the resonance of the other. The ecstasy of triumph is never as poignant as when preceded by failure; likewise, the pang of loss finds contour only because we have once cherished the presence of what is now absent. Joy and sorrow, then, are not adversaries but co-authors of the same narrative. From antiquity to modernity, philosophical traditions have acknowledged this existential polarity. The Stoics embraced the inevitability of suffering as a precursor to tranquility, while Eastern philosophies like Buddhism anchor themselves in the impermanence of all experiences. In both frameworks, the pursuit of enduring happiness necessitates an acceptance of transience. Without sorrow, joy would be indistinct—a flat and shallow sensation lacking contrast or value. This interdependence is vividly manifest in the mundane. The delight of spring is intensified by the memory of a harsh winter; the serenity of solitude is meaningful only to one who has tasted the cacophony of crowds. Even our personal growth often emerges from crucibles of pain—grief chisels depth into our emotional landscape, refining our capacity for empathy, resilience, and gratitude. To demand unbroken happiness is to seek a monochromatic life—an existence devoid of emotional texture. The beauty of being lies not in circumventing sorrow, but in embracing it as a necessary foil to joy. These twin sentiments coalesce to form the chiaroscuro of consciousness, rendering our lives more vivid, more intricate, more human.
+Based on the passage, what can be reasonably inferred about the author's perspective on human emotions?
+(1) Life should be devoid of emotional pain
+(2) Emotions exist in strict binaries
+(3) Sorrow deepens the meaning of joy
+(4) Joy is an artificial construct
+= 3
+~ The author says that 'each emotion deepens the resonance of the other' and that without sorrow, joy would be 'a flat and shallow sensation lacking contrast or value'. So we can infer that sorrow deepens the meaning of joy. Option 1 is the opposite of the author's view, because the passage says the beauty of life lies in embracing sorrow and not in avoiding it. Option 2 is rejected in the very first sentence, which says that dividing life into fixed opposites is to misread it. Option 4 is not supported, as the author treats joy as a real feeling.
+
+Q 92 | eng | Reading Comprehension
+Read the following passage and answer the questions based on the passage :
+To bifurcate life into immutable dichotomies of joy and sorrow is to misread its most intrinsic rhythm. Human existence unfolds not as a linear progression of happiness or despair, but as a dynamic interplay where each emotion deepens the resonance of the other. The ecstasy of triumph is never as poignant as when preceded by failure; likewise, the pang of loss finds contour only because we have once cherished the presence of what is now absent. Joy and sorrow, then, are not adversaries but co-authors of the same narrative. From antiquity to modernity, philosophical traditions have acknowledged this existential polarity. The Stoics embraced the inevitability of suffering as a precursor to tranquility, while Eastern philosophies like Buddhism anchor themselves in the impermanence of all experiences. In both frameworks, the pursuit of enduring happiness necessitates an acceptance of transience. Without sorrow, joy would be indistinct—a flat and shallow sensation lacking contrast or value. This interdependence is vividly manifest in the mundane. The delight of spring is intensified by the memory of a harsh winter; the serenity of solitude is meaningful only to one who has tasted the cacophony of crowds. Even our personal growth often emerges from crucibles of pain—grief chisels depth into our emotional landscape, refining our capacity for empathy, resilience, and gratitude. To demand unbroken happiness is to seek a monochromatic life—an existence devoid of emotional texture. The beauty of being lies not in circumventing sorrow, but in embracing it as a necessary foil to joy. These twin sentiments coalesce to form the chiaroscuro of consciousness, rendering our lives more vivid, more intricate, more human.
+What is the author’s primary purpose in writing this passage?
+(1) To highlight philosophical traditions
+(2) To argue that sorrow should be embraced as essential to experiencing true joy
+(3) To lament the fragility of happiness
+(4) To critique modern emotional detachment
+= 2
+~ The whole passage builds one argument: joy and sorrow depend on each other, and sorrow must be accepted because it gives joy its value. The author states it clearly near the end: the beauty of being lies in embracing sorrow 'as a necessary foil to joy'. Option 2 says exactly this. The Stoics and Buddhism are mentioned only as support for the argument, so option 1 is a detail and not the main purpose. The author does not lament, that is, express grief over, the short life of happiness, and modern emotional detachment is never discussed, so options 3 and 4 are wrong.
+
+Q 93 | eng | Reading Comprehension
+Read the following passage and answer the questions based on the passage :
+To bifurcate life into immutable dichotomies of joy and sorrow is to misread its most intrinsic rhythm. Human existence unfolds not as a linear progression of happiness or despair, but as a dynamic interplay where each emotion deepens the resonance of the other. The ecstasy of triumph is never as poignant as when preceded by failure; likewise, the pang of loss finds contour only because we have once cherished the presence of what is now absent. Joy and sorrow, then, are not adversaries but co-authors of the same narrative. From antiquity to modernity, philosophical traditions have acknowledged this existential polarity. The Stoics embraced the inevitability of suffering as a precursor to tranquility, while Eastern philosophies like Buddhism anchor themselves in the impermanence of all experiences. In both frameworks, the pursuit of enduring happiness necessitates an acceptance of transience. Without sorrow, joy would be indistinct—a flat and shallow sensation lacking contrast or value. This interdependence is vividly manifest in the mundane. The delight of spring is intensified by the memory of a harsh winter; the serenity of solitude is meaningful only to one who has tasted the cacophony of crowds. Even our personal growth often emerges from crucibles of pain—grief chisels depth into our emotional landscape, refining our capacity for empathy, resilience, and gratitude. To demand unbroken happiness is to seek a monochromatic life—an existence devoid of emotional texture. The beauty of being lies not in circumventing sorrow, but in embracing it as a necessary foil to joy. These twin sentiments coalesce to form the chiaroscuro of consciousness, rendering our lives more vivid, more intricate, more human.
+What tone does the author primarily adopt throughout the passage?
+(1) Whimsical
+(2) Philosophical
+(3) Satirical
+(4) Indifferent
+= 2
+~ The tone is philosophical because the author thinks deeply about life, joy, sorrow and human existence, and refers to the Stoics and to Buddhism to support the ideas. The language is serious and reflective, as in 'Joy and sorrow, then, are not adversaries but co-authors of the same narrative'. 'Whimsical' means playful or fanciful, which does not suit such a serious subject. 'Satirical' means using humour to mock faults, but nobody is mocked here. 'Indifferent' means showing no interest, while the author clearly cares about the subject and argues for a definite view.
+
+Q 94 | eng | Reading Comprehension
+Read the following passage and answer the questions based on the passage :
+To bifurcate life into immutable dichotomies of joy and sorrow is to misread its most intrinsic rhythm. Human existence unfolds not as a linear progression of happiness or despair, but as a dynamic interplay where each emotion deepens the resonance of the other. The ecstasy of triumph is never as poignant as when preceded by failure; likewise, the pang of loss finds contour only because we have once cherished the presence of what is now absent. Joy and sorrow, then, are not adversaries but co-authors of the same narrative. From antiquity to modernity, philosophical traditions have acknowledged this existential polarity. The Stoics embraced the inevitability of suffering as a precursor to tranquility, while Eastern philosophies like Buddhism anchor themselves in the impermanence of all experiences. In both frameworks, the pursuit of enduring happiness necessitates an acceptance of transience. Without sorrow, joy would be indistinct—a flat and shallow sensation lacking contrast or value. This interdependence is vividly manifest in the mundane. The delight of spring is intensified by the memory of a harsh winter; the serenity of solitude is meaningful only to one who has tasted the cacophony of crowds. Even our personal growth often emerges from crucibles of pain—grief chisels depth into our emotional landscape, refining our capacity for empathy, resilience, and gratitude. To demand unbroken happiness is to seek a monochromatic life—an existence devoid of emotional texture. The beauty of being lies not in circumventing sorrow, but in embracing it as a necessary foil to joy. These twin sentiments coalesce to form the chiaroscuro of consciousness, rendering our lives more vivid, more intricate, more human.
+In the context of the passage, what does the word 'chiaroscuro' most likely mean?
+(1) Emotional paralysis
+(2) A blend of light and shadow
+(3) A musical variation
+(4) A specific type of sorrow
+= 2
+~ 'Chiaroscuro' is an art term from Italian, formed from 'chiaro' (light, clear) and 'oscuro' (dark). It means the use of strong contrast between light and shade in a picture. In the passage the author says that the 'twin sentiments', joy and sorrow, 'coalesce to form the chiaroscuro of consciousness'. Joy is like the light and sorrow is like the shadow, and together they give life its depth. 'Emotional paralysis' does not fit, because our lives become 'more vivid'. The word has no link with music, and it covers both emotions, not only a type of sorrow.
+
+Q 95 | eng | Error Spotting & Sentence Improvement
+Choose the most suitable option to replace the highlighted part of the sentence:
+She 'do not knows' the answer to this question.
+(1) do not knew
+(2) does not know
+(3) is not knowing
+(4) do not know
+= 2
+~ The subject 'She' is third person singular, so a negative sentence in the simple present takes 'does not' followed by the base form of the verb: 'She does not know the answer to this question.' The '-s' ending is carried by 'does', so the main verb stays 'know' and not 'knows'. 'Do not know' is used with I, we, you and they. 'Do not knew' is wrong because 'do' is never followed by a past form. 'Is not knowing' is wrong because 'know' is a stative verb, which is not normally used in the continuous tense.
+
+Q 96 | eng | Error Spotting & Sentence Improvement
+Choose the most suitable option to replace the highlighted part of the sentence:
+He is 'senior than me in age'.
+(1) more senior than me
+(2) senior to me by age
+(3) senior to me in age
+(4) elder to me
+= 3
+~ Adjectives that end in '-ior', such as 'senior', 'junior', 'superior', 'inferior' and 'prior', take the preposition 'to' and not 'than'. To show the respect in which one person is senior, we say 'in age', 'in rank' or 'in service'. So the correct sentence is 'He is senior to me in age.' Option 1 is wrong because 'senior' is already comparative in sense and does not take 'more ... than' here. Option 2 uses 'by age', which is not the usual phrase in this pattern. Option 4 is wrong because 'elder' is used before a noun for family members, as in 'my elder brother', and not in this pattern.
+
+Q 97 | eng | Voice & Narration
+A sentence is provided in direct speech. From the four given options, choose the one that most accurately conveys the sentence in its corresponding indirect speech.
+I said, “He will be here by noon.”
+(1) I said he will be there by noon.
+(2) I said that he would be here by noon.
+(3) I said that he would be there by noon.
+(4) I said he shall be there by noon.
+= 3
+~ The reporting verb 'said' is in the past, so the tense inside the quotation moves back and 'will' changes to 'would'. Words of nearness also change to words of distance, so 'here' becomes 'there'. The pronoun 'he' stays the same because it is third person, and 'that' joins the two parts: 'I said that he would be there by noon.' Option 1 keeps 'will' unchanged. Option 2 changes the verb but keeps 'here', which goes against the usual rule for a change of place. Option 4 uses 'shall', which is not the past form needed here.
+
+Q 98 | eng | Voice & Narration
+A sentence is provided in indirect speech. From the four given options, choose the one that most accurately conveys the sentence in its corresponding direct speech.
+The assistant said that she was not feeling well and would leave early.
+(1) “I am not feeling well and will leave early,” the assistant said.
+(2) “I was not feeling well and would leave early,” said the assistant.
+(3) “I’m not well and am leaving,” she said.
+(4) “I am not well and I leave now,” said the assistant.
+= 1
+~ To change indirect speech into direct speech, we give back the speaker's own words. The pronoun 'she' becomes 'I', the past continuous 'was not feeling' goes back to the present continuous 'am not feeling', and 'would leave' goes back to 'will leave'. This gives: “I am not feeling well and will leave early,” the assistant said. Option 2 changes the pronoun but keeps the past forms 'was' and 'would'. Option 3 drops 'early' and changes the speaker's name to 'she'. Option 4 uses 'leave now' in place of 'will leave early', so the meaning changes.
+
+Q 99 | eng | Sentence Arrangement
+Rearrange the following sentences to form a coherent paragraph:
+1. This is particularly challenging in industries such as steel and cement production, where emissions are an integral part of the manufacturing process.
+2. As a result, carbon capture and storage (CCS) technologies have emerged as a crucial component of strategies aimed at reducing industrial greenhouse gas emissions.
+3. Achieving carbon neutrality requires a significant reduction in emissions across all economic sectors.
+4. These technologies capture carbon dioxide at the source, preventing its release into the atmosphere and either utilizing it or storing it permanently underground.
+(1) 1, 2, 3, 4
+(2) 3, 1, 2, 4
+(3) 2, 1, 3, 4
+(4) 4, 3, 1, 2
+= 2
+~ Sentence 3 opens the paragraph because it gives the general idea, that carbon neutrality needs lower emissions in all sectors, and does not refer back to anything. In sentence 1, 'This' points to that reduction and says it is hard in steel and cement production. Sentence 2 begins with 'As a result' and brings in carbon capture and storage as the answer to this difficulty. Sentence 4 begins with 'These technologies', which refers to the CCS technologies in sentence 2, and explains how they work. The order is 3, 1, 2, 4. The other options begin with a sentence that needs something before it.
+
+Q 100 | eng | Sentence Arrangement
+Rearrange the following sentences to form a coherent paragraph:
+1. This allows a programmer to specify the structure and behavior of an object-oriented program.
+2. Object-Oriented Programming (OOP) is a programming paradigm based on the concept of "objects," which can contain data and code.
+3. A central tenet of OOP is the concept of a "class," which acts as a blueprint for creating objects.
+4. The key advantage of this approach is that it models real-world entities, making complex systems easier to manage and debug.
+(1) 2, 3, 1, 4
+(2) 4, 3, 2, 1
+(3) 3, 1, 4, 2
+(4) 1, 2, 3, 4
+= 1
+~ Sentence 2 comes first because it introduces the topic and gives the full form and meaning of OOP. Sentence 3 follows with a central idea of OOP, the 'class', which is a blueprint for the objects already mentioned. In sentence 1, 'This' refers to the class, which lets the programmer fix the structure and behaviour of the program. Sentence 4 closes the paragraph with the key advantage of 'this approach'. The order is 2, 3, 1, 4. Sentences 1 and 4 cannot open the paragraph because 'This' and 'this approach' need something before them, and sentence 3 uses the short form OOP before it is explained.
