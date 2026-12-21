@@ -725,7 +725,7 @@ NTPC_CBT1_BLURB = ('CBT-1: General Awareness 40, Mathematics 30, General Intelli
 NTPC_CBT2_BLURB = ('CBT-2: General Awareness 50, Mathematics 35, General Intelligence & Reasoning 35: '
                    '120 questions, 120 marks, 90 minutes, −1/3 mark for a wrong answer. CBT-2 marks decide the merit list.')
 NTPC_KEY = "RRB's answer key as marked on the candidate's response sheet"
-def _ntpc(pid, level, cbt, year, day, shift, time_, file_, cen):
+def _ntpc(pid, level, cbt, year, day, shift, time_, file_, cen, **kw):
     lv = 'Graduate' if level == 'g' else 'Undergraduate'
     lvh = 'स्नातक' if level == 'g' else 'स्नातक-पूर्व (12वीं स्तर)'
     return dict(id=pid, file=file_, year=year, stage=f'{lv} CBT-{cbt}', short=f'{"Graduate" if level == "g" else "UG"} CBT-{cbt} · {day} S{shift}',
@@ -734,7 +734,12 @@ def _ntpc(pid, level, cbt, year, day, shift, time_, file_, cen):
                 slug=f'rrb-ntpc-{lv.lower()}-cbt-{cbt}-{year}-{day.lower().replace(" ", "-")}-shift-{shift}-question-paper-with-answers',
                 alt=f'CBT {cbt}', kwname=f'RRB NTPC {lv} CBT {cbt} {year} ({day} Shift {shift})',
                 hi_paper=f'{lvh} CBT-{cbt} ({day}, पाली {shift})', blurb=NTPC_CBT2_BLURB if cbt == 2 else NTPC_CBT1_BLURB,
-                mins=90, cen=cen)
+                mins=90, cen=cen, **kw)
+def _ntpc19(pid, year, day, shift, time_, file_):   # CEN 01/2019 (held 28 December 2020 to 31 July 2021): one CBT-1 for graduate and undergraduate posts together
+    return dict(id=pid, file=file_, year=year, stage='CBT-1 (CEN 01/2019)', short=f'CBT-1 · {day} {year} S{shift}',
+                title=f'RRB NTPC CBT-1, {day} {year}, Shift {shift}', notif=f'CEN 01/2019 (graduate and undergraduate posts) · Shift {shift} ({time_}) · RRB key', held=f'{day} {year}',
+                key=NTPC_KEY, fmt='mcq', slug=f'rrb-ntpc-cbt-1-{year}-{day.lower().replace(" ", "-")}-shift-{shift}-question-paper-with-answers',
+                alt='CBT 1', kwname=f'RRB NTPC CBT 1 {year} ({day} Shift {shift})', hi_paper=f'CBT-1 ({day}, पाली {shift})', blurb=NTPC_CBT1_BLURB, mins=90, cen='CEN 01/2019', hi_own=True)
 NTPC_PAPERS = [
   _ntpc('g2616', 'g', 1, 2026, '16 March', 1, '9:00 AM', 'rrb-ntpc-graduate-2026-cbt1-16mar-shift1.txt', 'CEN 06/2025'),
   _ntpc('g2627', 'g', 1, 2026, '27 March', 1, '9:00 AM', 'rrb-ntpc-graduate-2026-cbt1-27mar-shift1.txt', 'CEN 06/2025'),
@@ -755,6 +760,12 @@ NTPC_PAPERS = [
   _ntpc('u2618', 'u', 1, 2026, '18 June', 1, '9:00 AM', 'rrb-ntpc-undergraduate-2026-cbt1-18jun-shift1.txt', 'CEN 07/2025'),
   _ntpc('c2610', 'g', 2, 2026, '10 July', 1, '', 'rrb-ntpc-graduate-2026-cbt2-10jul-shift1.txt', 'CEN 06/2025'),
   _ntpc('uc2617', 'u', 2, 2026, '17 September', 1, '', 'rrb-ntpc-undergraduate-2026-cbt2-17sep-shift1.txt', 'CEN 07/2025'),
+  # 21 Dec 2026 (ChatGPT traffic, five exams at a time): RRB's own response sheets found on Google Drive (claude/official-paper-sources.md). The sheets are
+  # in English, so the Hindi of these four papers is Learn with Anil's translation (hi_own).
+  _ntpc('g2618', 'g', 1, 2026, '18 March', 1, '9:00 AM', 'rrb-ntpc-graduate-2026-cbt1-18mar-shift1.txt', 'CEN 06/2025', hi_own=True),
+  _ntpc('g2624', 'g', 1, 2026, '24 March', 1, '9:00 AM', 'rrb-ntpc-graduate-2026-cbt1-24mar-shift1.txt', 'CEN 06/2025', hi_own=True),
+  _ntpc19('a2101', 2021, '8 January', 1, '10:30 AM', 'rrb-ntpc-2021-cbt1-08jan-shift1.txt'),
+  _ntpc19('a2012', 2020, '28 December', 1, '10:30 AM', 'rrb-ntpc-2020-cbt1-28dec-shift1.txt'),
 ]
 NTPC_SUBJECTS = [(k, 'Mathematics' if k == 'qa' else n, 'mathematics' if k == 'qa' else slug, t) for k, n, slug, t in CGL_SUBJECTS if k != 'eng']
 NTPC_SUBJ_HI = dict(CGL_SUBJ_HI, qa='गणित')
@@ -765,12 +776,14 @@ def ntpc_text():
     have = [p for p in NTPC_PAPERS if p['id'] in have_src('rrb-ntpc', NTPC_PAPERS)]
     g1 = [p for p in have if p['stage'] == 'Graduate CBT-1']; g2 = [p for p in have if p['stage'] == 'Graduate CBT-2']
     u1 = [p for p in have if p['stage'] == 'Undergraduate CBT-1']; u2 = [p for p in have if p['stage'] == 'Undergraduate CBT-2']
+    c19 = [p for p in have if p['stage'] == 'CBT-1 (CEN 01/2019)']
     years = sorted({p['year'] for p in have}) or [2026]
     yr = f'{years[0]}–{years[-1]}' if len(years) > 1 else str(years[0])
     parts = [x for x in (f'{len(g1)} Graduate CBT-1 shift paper{"s" if len(g1) != 1 else ""}' if g1 else '',
                          f'{len(g2)} Graduate CBT-2 paper{"s" if len(g2) != 1 else ""}' if g2 else '',
                          f'{len(u1)} Undergraduate CBT-1 paper{"s" if len(u1) != 1 else ""}' if u1 else '',
-                         f'{len(u2)} Undergraduate CBT-2 paper{"s" if len(u2) != 1 else ""}' if u2 else '') if x]
+                         f'{len(u2)} Undergraduate CBT-2 paper{"s" if len(u2) != 1 else ""}' if u2 else '',
+                         f'{len(c19)} CBT-1 paper{"s" if len(c19) != 1 else ""} of CEN 01/2019' if c19 else '') if x]
     what = (', '.join(parts[:-1]) + ' and ' + parts[-1]) if len(parts) > 1 else (parts[0] if parts else '')
     return dict(n=len(have), years=yr, what=what, g2=bool(g2), u1=bool(u1))
 # ---------- SSC GD Constable (Constable (GD) in CAPFs, SSF, Rifleman (GD) in Assam Rifles, Sepoy in NCB) ----------
@@ -1549,8 +1562,15 @@ KAS_BLURB1 = ('Paper-I General Studies: 100 questions, 200 marks (2 each), 2 hou
 KAS_BLURB2 = ('Paper-II General Studies: 100 questions, 200 marks (2 each), 2 hours, in Kannada and English: 40 questions of state (Karnataka) importance, '
               '30 on general science & technology and environment & ecology, and 30 on general mental ability (SSLC level). A quarter of the marks is '
               'deducted for a wrong answer.')
+def _kas_old(pid, year, paper, code, series, held, key, recruit):   # the prelims of 2017 and 2015 (21 Dec 2026): booklets from Google Drive (claude/official-paper-sources.md)
+    pp = 'I' if paper == 1 else 'II'; t = 'General Studies & Humanities' if paper == 1 else 'General Studies, Science & Mental Ability'
+    return dict(id=pid, file=f'kas-prelims-{year}-paper-{paper}.txt', year=year, stage=f'Prelims {year} · Paper-{pp}', short=f'{year} · P-{pp}',
+                title=f'KPSC KAS Prelims {year} Paper-{pp}: {t}', notif=f'{recruit} · Paper-{pp}' + (f', subject code {code}' if code else '') + f' · booklet series {series}', held=held, key=key, fmt='mcq',
+                slug=f'kpsc-kas-prelims-{year}-paper-{paper}-question-paper-with-answers', kwname=f'KPSC KAS Prelims {year} Paper {paper}', kn_paper=f'ಪತ್ರಿಕೆ-{paper} ({year})',
+                blurb=f'Paper-{pp} General Studies: 100 questions, 200 marks (2 each), 2 hours, in Kannada and English. A quarter of the marks is deducted for a wrong answer.', mins=120)
 def _kas(pid, year, paper, code, series, held, key, recruit):
     pp = 'I' if paper == 1 else 'II'
+    if year < 2024: return _kas_old(pid, year, paper, code, series, held, key, recruit)
     sitting = 'Prelims 2026' if year == 2026 else 'Prelims re-exam 2024'
     t = 'General Studies & Humanities' if paper == 1 else 'General Studies, Science & Mental Ability'
     tag = '2026' if year == 2026 else '2024-re-exam'
@@ -1567,6 +1587,11 @@ KAS_PAPERS = [
   _kas('kas26p2', 2026, 2, 672, 'N', '15 November 2026', "KPSC's final key answers (26 November 2026)", _KAS26),
   _kas('kas24p1', 2024, 1, 589, 'B', '29 December 2024', "KPSC's key answers as revised on 30 January 2025", _KAS24),
   _kas('kas24p2', 2024, 2, 590, 'P', '29 December 2024', "KPSC's key answers as revised on 30 January 2025", _KAS24),
+  # 21 Dec 2026 (ChatGPT traffic): 2017 with KPSC's own key chart and its revised key; for 2015 no key could be obtained, so those answers are ours.
+  _kas('kas17p1', 2017, 1, 261, 'A', '20 August 2017', "KPSC's key answers with the changes of its revised key", 'KPSC Gazetted Probationers (Group A & B), preliminary examination of 2017'),
+  _kas('kas17p2', 2017, 2, 262, 'A', '20 August 2017', "KPSC's key answers with the changes of its revised key", 'KPSC Gazetted Probationers (Group A & B), preliminary examination of 2017'),
+  _kas('kas15p1', 2015, 1, 0, 'A', '19 April 2015', "answers worked out and checked by Learn with Anil (KPSC's key of this paper could not be obtained)", 'KPSC Gazetted Probationers (Group A & B) of the 2014 notification, 440 posts, preliminary examination'),
+  _kas('kas15p2', 2015, 2, 0, 'A', '19 April 2015', "answers worked out and checked by Learn with Anil (KPSC's key of this paper could not be obtained)", 'KPSC Gazetted Probationers (Group A & B) of the 2014 notification, 440 posts, preliminary examination'),
 ]
 KAS_SUBJECTS = [
   ('his', 'History & Culture', 'history-culture', ['Ancient India', 'Medieval India', 'Modern India & Freedom Struggle', 'Karnataka History', 'Art & Culture']),
@@ -1587,11 +1612,12 @@ def FAQ_KAS(total, npapers):
     return [
       ('Where can I get KPSC KAS previous year question papers with answers?',
        f'This page has {total} questions from {npapers} papers of the KPSC Gazetted Probationers (Group A & B) Preliminary Examination, popularly called the '
-       'KAS Prelims: Paper-I and Paper-II of the 2026-27 prelims held on 15 November 2026 and of the 2023-24 re-examination held on 29 December 2024. Every '
-       'question is in Kannada and English, with KPSC\'s official answer and an explanation in both languages.'),
+       'KAS Prelims: Paper-I and Paper-II of the 2026-27 prelims held on 15 November 2026, of the 2023-24 re-examination held on 29 December 2024, and of the '
+       'prelims of 20 August 2017 and 19 April 2015. Every question is in Kannada and English, with the answer and an explanation in both languages.'),
       ('Are the answers official?',
-       'Yes. The 2026 answers are from KPSC\'s final key answers of 26 November 2026, and the December 2024 answers from KPSC\'s key answers as revised on '
-       '30 January 2025. Questions KPSC deleted (grace marks) are left out, and where KPSC accepted two or three options, all of them are marked correct. '
+       'Yes, for three of the four exams. The 2026 answers are from KPSC\'s final key answers of 26 November 2026, the December 2024 answers from KPSC\'s key answers as revised on '
+       '30 January 2025, and the 2017 answers from KPSC\'s key chart with the changes of its revised key. KPSC\'s key for the April 2015 papers could not be obtained, so those answers are worked out '
+       'by Learn with Anil and checked a second time, and doubtful ones are marked. Questions KPSC deleted (grace marks) are left out, and where KPSC accepted two or three options, all of them are marked correct. '
        'Where the final key changed the provisional answer, the explanation says so. The explanations are written by Learn with Anil.'),
       ('What is the KAS prelims exam pattern?',
        'The preliminary examination has two objective papers on the same day, each with 100 questions, 200 marks and 2 hours. Paper-I has 40 questions of '
@@ -1839,6 +1865,13 @@ def _ugn(pid, paper, held, shift):
                 title=f'UGC NET Political Science Question Paper {dd} (Shift {shift}) with Answers – {cyc}', notif=f'UGC NET {cyc} · held {dd}, Shift {shift}',
                 held=dd, key="NTA's final answer key", fmt='mcq', slug=f'ugc-net-political-science-question-paper-{slugd}-with-answers',
                 kwname=f'UGC NET Political Science {dd} Shift {shift}', hi_paper=f'राजनीति विज्ञान ({hi_d}, पाली {shift})', blurb=PS_BLURB, mins=120)
+def _ugo(pid, held, cycle, keydate, nq, time_):   # the paper-and-pen papers of 2017 and 2018, conducted by CBSE: one Paper I for the whole country (21 Dec 2026)
+    d, mon, y = held.split(); slugd = f'{d}-{mon.lower()}-{y}'
+    return dict(id=pid, file=f'ugc-net-paper-1-{slugd}.txt', year=int(y), stage='Paper I', short=f'Paper I · {d} {mon[:3]} {y}',
+                title=f'UGC NET Paper 1 Question Paper {held} with Answers – {cycle}', notif=f'UGC NET {cycle} · conducted by CBSE · held {held}',
+                held=held, key=f"CBSE's final answer key ({keydate})", fmt='mcq', slug=f'ugc-net-paper-1-question-paper-{slugd}-with-answers',
+                kwname=f'UGC NET Paper 1 {held}', hi_paper=f'पेपर-1 ({d} {dict(January="जनवरी", July="जुलाई", November="नवंबर")[mon]} {y})',
+                blurb=f'Paper I (General Paper on Teaching & Research Aptitude), conducted by CBSE on paper: {nq}, 100 marks, two marks each, no negative marking, {time_}.', mins=60)
 UGN_PAPERS = [
   _ugn('n26a', 1, '6 January 2026', 1), _ugn('n26b', 1, '7 January 2026', 1), _ugn('s26a', 2, '6 January 2026', 1),
   _ugn('n25a', 1, '26 June 2025', 1), _ugn('n25b', 1, '26 June 2025', 2), _ugn('s25a', 2, '26 June 2025', 2),
@@ -1847,6 +1880,9 @@ UGN_PAPERS = [
   _ugn('n23c', 1, '15 June 2023', 1), _ugn('n23d', 1, '15 June 2023', 2), _ugn('s23c', 2, '15 June 2023', 1), _ugn('s23d', 2, '15 June 2023', 2),
   _ugn('n23a', 1, '6 March 2023', 1), _ugn('n23b', 1, '6 March 2023', 2), _ugn('s23a', 2, '6 March 2023', 1), _ugn('s23b', 2, '6 March 2023', 2),
   _ugn('n22a', 1, '11 October 2022', 1), _ugn('n22b', 1, '11 October 2022', 2), _ugn('s22a', 2, '11 October 2022', 1), _ugn('s22b', 2, '11 October 2022', 2),
+  _ugo('n18a', '8 July 2018', 'July 2018', '31 July 2018', '50 questions', '1 hour'),
+  _ugo('n17b', '5 November 2017', 'November 2017', '29 December 2017', '50 questions', '1 hour 15 minutes'),
+  _ugo('n17a', '22 January 2017', 'January 2017', '25 May 2017', '60 questions, of which candidates answered any 50', '1 hour 15 minutes'),
 ]
 UGN_SUBJECTS = [
   ('tap', 'Teaching Aptitude', 'teaching-aptitude', ['Teaching: Concepts & Levels', 'Learner Characteristics', 'Teaching Methods & Support Systems', 'Evaluation Systems']),
@@ -1879,14 +1915,14 @@ UGN_SUBJ_HI = {'tap': 'शिक्षण अभिवृत्ति', 'res': '
 def FAQ_UGN(total, npapers):
     return [
       ('Where can I get UGC NET previous year question papers with answers?',
-       f'This page has {total} questions from {npapers} UGC NET shift papers of the last five years (October 2022 to January 2026): Paper I '
-       '(Teaching & Research Aptitude) from 12 shifts and Paper II Political Science from 11 shifts, each in English and Hindi with the answer and '
-       'an explanation.'),
+       f'This page has {total} questions from {npapers} UGC NET papers: Paper I (Teaching & Research Aptitude) from 12 shifts of October 2022 to January 2026 '
+       'and from CBSE\'s three papers of January 2017, November 2017 and July 2018, and Paper II Political Science from 11 shifts, each in English and Hindi '
+       'with the answer and an explanation.'),
       ('Are the answers official?',
        "Yes, wherever it could be checked: NTA publishes a final answer key that lists each question's ID and the correct option. NTA does not "
        'publish the shift papers as documents, so each paper here comes from a candidate\'s copy, and most questions were matched to the final key '
        'by their Question ID. The rest were checked question by question. Questions NTA dropped are left out; where NTA accepted two options, '
-       'both are marked correct.'),
+       'both are marked correct. The 2017 and 2018 papers are CBSE\'s own booklets with the answers of CBSE\'s final keys.'),
       ('What is the UGC NET exam pattern?',
        'UGC NET is a computer-based test of 3 hours with two papers and no break: Paper I (General Paper on Teaching and Research Aptitude), 50 questions '
        'for 100 marks, and Paper II (the subject), 100 questions for 200 marks. Every question carries 2 marks and there is no negative marking.'),
@@ -5130,7 +5166,8 @@ def exam_confs():
            eyebrow=f"Railway Recruitment Boards · NTPC · CBT-1 &amp; CBT-2 · {N['years']}",
            papers_note=("Every paper is RRB's own question paper as candidates print it from the RRB portal (the response sheet released with the answer key), with the answer RRB marked as correct. "
                         "RRB does not publish a separate final key for NTPC, so a few answers may have changed after objections. "
-                        "Each shift had a different paper. Every question is in English and Hindi, from RRB's English and Hindi papers of the same shift.")),
+                        "Each shift had a different paper. Every question is in English and Hindi, from RRB's English and Hindi papers of the same shift; for the shifts of "
+                        "18 and 24 March 2026, 8 January 2021 and 28 December 2020 only the English paper was found, so their Hindi is Learn with Anil's translation.")),
       dict(id='rrb-group-d', dir='rrb-group-d', src='rrb-group-d', key='rrb-d', name='RRB Group D', short='RRB Group D', seo='RRB Group D',
            slugp='rrb-group-d', papers=RRBD_PAPERS, subjects=RRBD_SUBJECTS, faq=FAQ_RRBD, board='RRB', l2=L2_HI, pb='/rrb-group-d/',
            keyname="RRB's answer key", keyshort="RRB's answer key (as marked on its question papers)",
@@ -5852,19 +5889,21 @@ def exam_confs():
            title="KPSC KAS Previous Year Question Papers with Answers – Gazetted Probationers Prelims 2026 & 2024 Paper 1, Paper 2, Kannada & English | Learn with Anil",
            h1='KPSC KAS previous year question papers <em>with answers.</em>',
            aka=('Also known as the KAS exam: the Karnataka Public Service Commission\'s Gazetted Probationers (Group A & B) competitive examination for the Karnataka '
-                'Administrative Service, DySP, Commercial Tax and other Group A and B posts. Prelims Paper-I and Paper-II of 15 November 2026 and of the '
-                're-examination of 29 December 2024.'),
+                'Administrative Service, DySP, Commercial Tax and other Group A and B posts. Prelims Paper-I and Paper-II of 15 November 2026, of the '
+                're-examination of 29 December 2024, of 20 August 2017 and of 19 April 2015.'),
            aka_short='Karnataka Administrative Service: Gazetted Probationers (Group A & B)',
-           l2line='ಕೆಪಿಎಸ್‌ಸಿ ಗೆಜೆಟೆಡ್ ಪ್ರೊಬೇಷನರ್ಸ್ (ಗ್ರೂಪ್ ಎ ಮತ್ತು ಬಿ) ಕೆಎಎಸ್ ಪೂರ್ವಭಾವಿ ಪರೀಕ್ಷೆಯ ಹಿಂದಿನ ವರ್ಷದ ಪ್ರಶ್ನೆಪತ್ರಿಕೆಗಳು — 2026 (15 ನವೆಂಬರ್) ಮತ್ತು 2024ರ ಮರು ಪರೀಕ್ಷೆ (29 ಡಿಸೆಂಬರ್) ಪತ್ರಿಕೆ-1, ಪತ್ರಿಕೆ-2, ಕೆಪಿಎಸ್‌ಸಿ ಕೀ ಉತ್ತರಗಳೊಂದಿಗೆ; ಕನ್ನಡ ಮತ್ತು ಇಂಗ್ಲಿಷ್‌ನಲ್ಲಿ ವಿವರಣೆಗಳು; ಎಲ್ಲಾ ಪರೀಕ್ಷೆಗಳಿಗೆ ಒಂದೇ ₹149 ಆಲ್-ಇನ್-ಒನ್ ಪಾಸ್.',
-           desc=lambda t: (f"KPSC KAS previous year question papers with answers from KPSC's key answers: Gazetted Probationers Prelims 2026 (15 November) and the "
-                           f"2024 re-exam (29 December), Paper-I and Paper-II. {t:,} questions in Kannada and English with explanations; subject-wise practice "
+           l2line='ಕೆಪಿಎಸ್‌ಸಿ ಗೆಜೆಟೆಡ್ ಪ್ರೊಬೇಷನರ್ಸ್ (ಗ್ರೂಪ್ ಎ ಮತ್ತು ಬಿ) ಕೆಎಎಸ್ ಪೂರ್ವಭಾವಿ ಪರೀಕ್ಷೆಯ ಹಿಂದಿನ ವರ್ಷದ ಪ್ರಶ್ನೆಪತ್ರಿಕೆಗಳು — 2026 (15 ನವೆಂಬರ್), 2024ರ ಮರು ಪರೀಕ್ಷೆ (29 ಡಿಸೆಂಬರ್), 2017 ಮತ್ತು 2015 ಪತ್ರಿಕೆ-1, ಪತ್ರಿಕೆ-2, ಉತ್ತರಗಳೊಂದಿಗೆ; ಕನ್ನಡ ಮತ್ತು ಇಂಗ್ಲಿಷ್‌ನಲ್ಲಿ ವಿವರಣೆಗಳು; ಎಲ್ಲಾ ಪರೀಕ್ಷೆಗಳಿಗೆ ಒಂದೇ ₹149 ಆಲ್-ಇನ್-ಒನ್ ಪಾಸ್.',
+           desc=lambda t: (f"KPSC KAS previous year question papers with answers: Gazetted Probationers Prelims 2026, the 2024 re-exam, 2017 (with KPSC's keys) "
+                           f"and 2015, Paper-I and Paper-II. {t:,} questions in Kannada and English with explanations; subject-wise practice "
                            f"and 2-hour timed mock tests with the ₹149 All-in-One Pass."),
-           eyebrow='KPSC · Gazetted Probationers (Group A &amp; B) · Prelims 2024–2026',
+           eyebrow='KPSC · Gazetted Probationers (Group A &amp; B) · Prelims 2015–2026',
            papers_note=("KPSC publishes the key answers but not the question booklets, so the questions are read from scans of the candidates' booklets: 2026 "
                         "Paper-I series H, 2026 Paper-II series N, and the December 2024 Paper-I series B and Paper-II series P, with the answers from KPSC's key "
                         "for that series. Every question is printed in Kannada and English, and both are shown here (for 2026 Paper-I only the Kannada pages "
                         "were scanned, so its English text was checked against the Kannada). Questions KPSC deleted (grace marks) are left out; where KPSC "
-                        "accepted more than one option, all of them are marked correct.")),
+                        "accepted more than one option, all of them are marked correct. The 2017 papers (20 August 2017, series A) follow KPSC's key chart with the eight changes "
+                        "of its revised key. KPSC's key for the papers of 19 April 2015 could not be obtained: those answers are worked out by Learn with Anil and checked a second "
+                        "time, doubtful ones are marked, and Q89 of Paper-II is left out because no source settles it. Reading passages of 2017 and 2015 are not reproduced.")),
       dict(id='mpsc-group-c', dir='mpsc-group-c', src='mpsc-group-c', key='mh-gc', name='MPSC Group C', short='MPSC Group C', seo='MPSC Group C',
            slugp='mpsc-group-c', papers=MGC_PAPERS, subjects=MGC_SUBJECTS, faq=FAQ_MGC, board='MPSC', l2=L2_MR, pb='/mpsc-group-c/',
            keyname="MPSC's final answer key", keyshort="MPSC's final answer keys",
@@ -5936,17 +5975,18 @@ def exam_confs():
            h1='UGC NET Paper 1 &amp; Political Science previous papers <em>with answers.</em>',
            aka=('University Grants Commission National Eligibility Test (UGC NET), conducted by the National Testing Agency (NTA) for Assistant Professor, '
                 'Junior Research Fellowship and PhD admission: Paper I (Teaching & Research Aptitude) and Paper II Political Science, '
-                'shift papers from October 2022 to January 2026.'),
+                'shift papers from October 2022 to January 2026, and CBSE\'s Paper I of 2017 and 2018.'),
            aka_short='UGC NET (NTA): Paper I and Political Science',
            l2line='यूजीसी नेट पेपर-1 (शिक्षण एवं शोध अभिवृत्ति) और राजनीति विज्ञान के पिछले पाँच वर्षों के प्रश्न पत्र — हिंदी और अंग्रेज़ी में, उत्तर एवं व्याख्या सहित।',
            desc=lambda t: (f"UGC NET previous year question papers with answers: Paper 1 (Teaching & Research Aptitude) and Political Science, {t:,} questions "
-                           f"from 2022–2026 shifts in Hindi and English, matched to NTA's final answer key, with explanations, unit-wise practice and mock tests "
+                           f"from papers of 2017–2026 in Hindi and English, with the final answer key of NTA or CBSE, explanations, unit-wise practice and mock tests "
                            f"for UGC NET December 2026."),
            eyebrow='NTA · UGC NET · Paper I & Political Science',
            papers_note=("NTA does not publish the shift question papers as documents. Each paper here was taken from a candidate's copy, and its answers were "
                         "matched to NTA's final answer key by Question ID wherever the shift's paper could be read; the remaining answers were checked question "
                         "by question. Every question is in English and Hindi. Reading-comprehension passages are not reproduced, and questions NTA dropped are "
-                        "left out; where NTA accepted two options, both are marked correct.")),
+                        "left out; where NTA accepted two options, both are marked correct. The Paper I booklets of January 2017, November 2017 and July 2018 are "
+                        "CBSE's own (CBSE conducted UGC NET until July 2018), with CBSE's final keys; one question of November 2017 for which CBSE gave marks to all is left out.")),
       dict(id='uppsc-ro-aro', dir='uppsc-ro-aro', src='uppsc-ro-aro', key='up-roaro', name='UPPSC RO/ARO', short='UPPSC RO/ARO', seo='UPPSC RO ARO',
            slugp='uppsc-ro-aro', papers=URA_PAPERS, subjects=URA_SUBJECTS, faq=FAQ_URA, board='UPPSC', l2=L2_HI, pb='/uppsc-ro-aro/',
            keyname="UPPSC's answer key", keyshort="UPPSC's answer key",
@@ -7935,7 +7975,8 @@ def FAQ_NTPC(total, npapers):
       ('Why are there so many RRB NTPC papers for one year?',
        'RRB holds NTPC CBT-1 over many days with three shifts a day, and every shift gets a different question paper. This page gives whole shifts, so you can take each one as a real test.'),
       ('Is the RRB NTPC question paper available in Hindi?',
-       'Yes. Tap हिंदी at the top of the page to see every question and option in Hindi, as printed in RRB\'s Hindi paper of the same shift, with the explanation in Hindi. Tap EN to switch back.'),
+       'Yes. Tap हिंदी at the top of the page to see every question and option in Hindi, as printed in RRB\'s Hindi paper of the same shift, with the explanation in Hindi. Tap EN to switch back. '
+       'For four shifts (18 and 24 March 2026, 8 January 2021 and 28 December 2020) only RRB\'s English paper was found, so their Hindi is Learn with Anil\'s translation.'),
       ('Is there an RRB NTPC mock test?',
        'Yes. Every shift paper here can be taken as a timed mock test with the real 90-minute limit, and subject-wise sectional tests (Mathematics, Reasoning, General Awareness) are built from the same RRB questions. All of it is in the ₹149 All-in-One Pass.'),
       ('Do I need to register?',

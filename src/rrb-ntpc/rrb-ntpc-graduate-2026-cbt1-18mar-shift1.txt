@@ -1,0 +1,969 @@
+# RRB NTPC Graduate Level CBT-1 (CEN 06/2025), held 18 March 2026, Shift 1 (9:00 AM - 10:30 AM). 100 questions, 100 marks, 90 minutes, -1/3 for a wrong answer.
+# Source: the question paper as printed from the RRB portal (candidate response sheet, copy via Guidely's Drive); answers are the options RRB marked correct on that sheet (tentative answer key stage). Explanations by Learn with Anil.
+
+Q 1 | qa | Ratio, Average & Mixtures
+There are 9,632 students in a school and the ratio of boys to girls in the school is 17 : 11, then find the number of boys in the school.
+(1) 5,848
+(2) 5,831
+(3) 5,851
+(4) 5,828
+= 1
+~ The ratio of boys to girls is 17 : 11, so the whole school is made of 17 + 11 = 28 equal parts. One part = 9,632 ÷ 28 = 344 students. Boys take 17 parts, so the number of boys = 17 × 344 = 5,848. Check with the girls: 11 × 344 = 3,784, and 5,848 + 3,784 = 9,632, which matches the total. Testing the options only for divisibility by 17 is not enough, because 5,831 = 17 × 343 is also a multiple of 17.
+
+Q 2 | qa | Time, Work, Speed & Distance
+100 men have provisions for 26 days. If 60 men have left, for how many days the same provisions would last for the remaining men?
+(1) 67
+(2) 69
+(3) 63
+(4) 65
+= 4
+~ The total food is fixed, so men × days stays the same. Total provisions = 100 × 26 = 2,600 man-days. When 60 men leave, the number of men remaining = 100 − 60 = 40. The food will now last 2,600 ÷ 40 = 65 days. Fewer men means more days, so an answer larger than 26 is expected. A common mistake is to divide by 60, which is the number of men who left, instead of the 40 men who stay.
+
+Q 3 | rea | Blood Relations & Directions
+In a certain code language,
+A + B means ‘A is the sister of B’,
+A – B means ‘A is the husband of B’,
+A × B means ‘A is the mother of B’ and
+A ÷ B means ‘A is the brother of B’.
+Based on the above information, how is K related to O if ‘K + L – M × N ÷ O’?
+(1) Mother's sister
+(2) Father's sister
+(3) Father's mother
+(4) Mother's mother
+= 2
+~ Break the expression into pairs. K + L: K is the sister of L. L – M: L is the husband of M. M × N: M is the mother of N. N ÷ O: N is the brother of O. Since N is the brother of O, M is also the mother of O, and her husband L is the father of O. K is the sister of L, so K is the sister of O's father, that is, the father's sister. She would be the mother's sister only if she were the sister of M.
+
+Q 4 | cur | International
+Which report, released at the COP30 summit in 2025, highlights the rapid increase in global methane emissions and the need for urgent action to address climate change?
+(1) Global Climate Mitigation Outlook Report 2025
+(2) Global Methane Status Report 2025
+(3) International Greenhouse Gas Assessment Report 2025
+(4) Worldwide Atmospheric Pollution Trends Report 2025
+= 2
+~ The Global Methane Status Report 2025 was released in November 2025 during COP30, the UN climate conference held at Belém in Brazil. It was prepared by the UN Environment Programme (UNEP) and the Climate and Clean Air Coalition. It says that methane emissions are still rising and that countries must act faster to meet the Global Methane Pledge, which aims to cut methane by 30 per cent from the 2020 level by 2030. The word methane in the question points directly to this report. The other three titles are not the names of the report released there.
+
+Q 5 | qa | Geometry
+Let C be a circle with centre O. Let AB be a tangent to C such that AB touches the circle at point P. Let X and Y be any two points on C. If ∠APX = 50° and ∠BPY = 60°, then find ∠PXY and ∠PYX, respectively.
+(1) 60°, 50°
+(2) 50°, 60°
+(3) 50°, 130°
+(4) 60°, 120°
+= 1
+~ Use the alternate segment theorem: the angle between a tangent and a chord drawn from the point of contact equals the angle made by that chord in the opposite segment. For chord PX, ∠APX = 50°, and the angle in the opposite segment is ∠PYX, so ∠PYX = 50°. For chord PY, ∠BPY = 60°, and the angle in the opposite segment is ∠PXY, so ∠PXY = 60°. Check: ∠XPY = 180° − 50° − 60° = 70°, and 70° + 60° + 50° = 180°. The question asks for ∠PXY first, so the order is 60°, 50°.
+
+Q 6 | rea | Coding-Decoding
+In a certain code language, ‘kids are playing’ is coded as ‘pu rs bp’ and ‘people love kids’ is coded as ‘rs gu xc’. How is ‘kids’ coded in that language?
+(1) xc
+(2) bp
+(3) pu
+(4) rs
+= 4
+~ Look for the word common to both sentences and the code common to both codes. The first sentence is ‘kids are playing’ and the second is ‘people love kids’; the only common word is ‘kids’. The first code is ‘pu rs bp’ and the second is ‘rs gu xc’; the only common code is ‘rs’. So ‘kids’ is coded as ‘rs’. The codes ‘pu’ and ‘bp’ stand for ‘are’ and ‘playing’ in some order, while ‘gu’ and ‘xc’ stand for ‘people’ and ‘love’ in some order.
+
+Q 7 | rea | Analogy & Classification
+In the following number-pairs, the second number is obtained by applying certain mathematical operations to the first number. Select the set in which the numbers are related in the same way as are the numbers of the following sets.
+(NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding / subtracting / multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.)
+15, 29
+32, 63
+(1) 11, 34
+(2) 14, 44
+(3) 17, 33
+(4) 23, 49
+= 3
+~ Find one rule that fits both given pairs. 15 × 2 − 1 = 29 and 32 × 2 − 1 = 63, so the rule is: second number = first number × 2 − 1. Now test the options. 11 × 2 − 1 = 21, not 34. 14 × 2 − 1 = 27, not 44. 17 × 2 − 1 = 33, which matches. 23 × 2 − 1 = 45, not 49. So only the pair 17, 33 follows the same rule. Always check the rule on both given pairs before using it on the options.
+
+Q 8 | sci | Chemistry
+Which option correctly completes the general word equation for a neutralisation reaction?
+Base + Acid → _______ + _______
+(1) Salt + Water
+(2) Metal + Carbon Dioxide
+(3) Metal + Water
+(4) Salt + Carbon Dioxide
+= 1
+~ In a neutralisation reaction an acid and a base react and cancel each other's effect, giving salt and water. The hydrogen ions of the acid join with the hydroxide ions of the base to form water, and the remaining ions form the salt. Example: NaOH + HCl → NaCl + H2O. Carbon dioxide is formed when an acid reacts with a metal carbonate or a hydrogencarbonate, along with salt and water, so it is not part of the general acid–base equation. A metal is not produced in neutralisation.
+
+Q 9 | cur | National
+What action did the Supreme Court take regarding mining near national parks and wildlife sanctuaries on November 13, 2025?
+(1) Reduced protection area to 0.5 km
+(2) Banned mining activities within one km
+(3) Permitted mining with restrictions
+(4) Allowed mining activities anywhere
+= 2
+~ On 13 November 2025 the Supreme Court directed that mining shall not be allowed inside national parks and wildlife sanctuaries or within one kilometre of their boundaries. The order came in the matter of the Saranda Wildlife Sanctuary in Jharkhand, and the Court made the rule apply to the whole country because mining so close would harm wildlife. So the protected distance was not cut to 0.5 km, and mining in this belt was neither permitted with restrictions nor allowed freely.
+
+Q 10 | qa | Number System & Simplification
+If 34% of 50 − 4/6 × ∛512 × √36 = y, then the value of y is
+(1) -18
+(2) -15
+(3) -12
+(4) -10
+= 2
+~ Work out each part first. 34% of 50 = 34/100 × 50 = 17. The cube root of 512 is 8, because 8 × 8 × 8 = 512. The square root of 36 is 6. Now follow BODMAS and do the multiplication before the subtraction: 4/6 × 8 × 6 = 4 × 8 = 32. So y = 17 − 32 = −15. The answer is negative because the amount being subtracted is larger than 17. Do not subtract 4/6 from 17 first, as that breaks the order of operations.
+
+Q 11 | rea | Coding-Decoding
+In a certain code language, ‘LITE’ is coded as ‘1527’ and ‘EDIT’ is coded as ‘5124’. What is the code for ‘D’ in the given code language?
+(1) 4
+(2) 5
+(3) 1
+(4) 2
+= 1
+~ Compare the letters and digits of the two words. LITE has L, I, T, E and EDIT has E, D, I, T. The letters I, T and E are common to both. The codes 1527 and 5124 have the digits 1, 5 and 2 in common, so these three digits stand for I, T and E in some order. In EDIT the only letter left is D, and in 5124 the only digit left is 4. So D is coded as 4. In the same way, L is coded as 7. The digits are not in the same order as the letters, so match by common items and not by position.
+
+Q 12 | cur | Awards, Books & Persons
+The 68th annual Grammy Awards conducted on 1 February 2026, in Los Angeles, honoured which of the following performers as Best New Artist?
+(1) Leon Thomas
+(2) Addison Rae
+(3) Lola Young
+(4) Olivia Dean
+= 4
+~ The British singer Olivia Dean won the Best New Artist award at the 68th Annual Grammy Awards, held in Los Angeles on 1 February 2026. Leon Thomas, Addison Rae and Lola Young were also nominated in the same category, which is why their names appear as options, but they did not win this award. The Grammys are given by the Recording Academy of the United States for achievements in music, just as the Oscars are given for films.
+
+Q 13 | qa | Time, Work, Speed & Distance
+A tank is filled by three pipes, P, Q and R, with uniform flow. The first two pipes P and Q, operating simultaneously, fill the tank in the same amount of time that it takes for the tank to be filled by pipe R alone. Pipe Q fills the tank 15 hours faster than the first pipe and 12 hours slower than pipe R. What is the time required by pipe P to fill the tank?
+(1) 32 hours
+(2) 45 hours
+(3) 25 hours
+(4) 47 hours
+= 2
+~ Let P take x hours. Q is 15 hours faster, so Q takes x − 15 hours. Q is 12 hours slower than R, so R takes x − 27 hours. P and Q together equal R, so 1/x + 1/(x − 15) = 1/(x − 27). This gives (2x − 15)(x − 27) = x(x − 15), or x^2 − 54x + 405 = 0, so (x − 45)(x − 9) = 0. If x = 9, the other times become negative, so x = 45 hours. Check: Q = 30 hours, R = 18 hours, and 1/45 + 1/30 = 2/90 + 3/90 = 5/90 = 1/18.
+
+Q 14 | pol | Constitution & Rights
+If the Government of India revokes the citizenship of an individual for acting against the interests of the country, which constitutional or statutory provision empowers it to do so?
+(1) Section 6A of the Citizenship Act, 1955
+(2) Section 10 of the Citizenship Act, 1955
+(3) Article 5 of the Constitution
+(4) Article 11 of the Constitution
+= 2
+~ Section 10 of the Citizenship Act, 1955 deals with deprivation of citizenship. It lets the Central Government take away the citizenship of certain citizens, such as those registered or naturalised, on grounds like fraud, disloyalty to the Constitution or helping an enemy in war. Section 6A is a special provision for persons covered by the Assam Accord. Article 5 says who became a citizen when the Constitution began. Article 11 only gives Parliament the power to make laws on citizenship; the actual power to deprive a person comes from the Act made by Parliament.
+
+Q 15 | qa | Ratio, Average & Mixtures
+What is the ratio between fourth proportional of 10, 80, 30 and fourth proportional of 7, 28, 19?
+(1) 29:26
+(2) 60:19
+(3) 10:7
+(4) 30:19
+= 2
+~ If a : b = c : d, then d is the fourth proportional and d = (b × c) ÷ a. For 10, 80, 30: d = (80 × 30) ÷ 10 = 240. For 7, 28, 19: d = (28 × 19) ÷ 7 = 4 × 19 = 76. The required ratio is 240 : 76. Dividing both by 4 gives 60 : 19. Keep the order of the numbers as given, because changing the order would change the fourth proportional. Also keep the first result first in the final ratio.
+
+Q 16 | pol | Constitution & Rights
+Which provision in Part II of the Constitution defines one basis for citizenship at the commencement, specifically that the person’s either parent was born in India?
+(1) Article 8
+(2) Article 9
+(3) Article 6
+(4) Article 5
+= 4
+~ Article 5 covers citizenship at the commencement of the Constitution. A person who had domicile in the territory of India became a citizen if he or she was born in India, or if either parent was born in India, or if he or she had been ordinarily resident in India for at least five years just before the commencement. Article 6 is about persons who migrated to India from Pakistan. Article 8 is about persons of Indian origin living outside India. Article 9 says that a person who voluntarily takes the citizenship of a foreign State is not a citizen of India.
+
+Q 17 | eco | Planning, Growth & Budget
+What did the Tax Reforms Committee recommend for Wealth Tax in 1991?
+(1) rationalisation of property tax
+(2) abolition of wealth tax
+(3) restructuring of estate duty
+(4) removal of gift tax
+= 2
+~ The Tax Reforms Committee was set up in 1991 under the economist Raja J. Chelliah. For wealth tax it favoured abolition so that people would put money into productive assets; in detail, it wanted the tax removed from productive assets and kept only on unproductive ones such as jewellery and bullion. Among the options, abolition of wealth tax is therefore the closest. Property tax, estate duty and gift tax are different taxes and are not what it said about wealth tax. Wealth tax was finally ended completely through the Union Budget of 2015.
+
+Q 18 | qa | Algebra
+Find the minimum value of the quadratic expression 7x^2 − 7x + 22.
+(1) 55/4
+(2) 81/4
+(3) 83/4
+(4) 65/4
+= 2
+~ For ax^2 + bx + c with a positive, the minimum value is c − b^2/(4a), and it comes at x = −b/(2a). Here a = 7, b = −7 and c = 22. So x = 7/14 = 1/2. The minimum value = 22 − 49/28 = 22 − 7/4 = (88 − 7)/4 = 81/4. Check by putting x = 1/2 in the expression: 7 × 1/4 − 7 × 1/2 + 22 = 7/4 − 14/4 + 88/4 = 81/4. Both ways give the same answer.
+
+Q 19 | comp | Computer Basics & Hardware
+Unlike humans, a computer does not feel tired or bored while repeating the same task all day. This shows which characteristic?
+(1) Diligence
+(2) Intelligence
+(3) Versatility
+(4) Speed
+= 1
+~ Diligence means working steadily for a long time without getting tired, bored or careless. A computer can repeat the same task again and again with the same accuracy, so this is its diligence. Speed means how fast it works, for example millions of instructions in a second. Versatility means that it can do many different kinds of work, such as typing, calculation and playing videos. Intelligence is not a natural quality of an ordinary computer, since it only follows the instructions given to it.
+
+Q 20 | rea | Syllogism & Statements
+Read the given statements and conclusions carefully. Assuming that the information given in the statements is true, even if it appears to be at variance with commonly known facts, decide which of the given conclusion(s) logically follow(s) from the statements.
+Statements:
+No elephant is a horse. No horse is a donkey. No horse is a turtle.
+Conclusions:
+(I) No elephant is a donkey.
+(II) Some turtles are donkeys.
+(1) Neither conclusion (I) nor (II) follows.
+(2) Only conclusion (I) follows.
+(3) Only conclusion (II) follows.
+(4) Both conclusions (I) and (II) follow.
+= 1
+~ All three statements are negative, and each one only says that horses are separate from elephants, donkeys and turtles. They say nothing about how elephants, donkeys and turtles are related to each other. Two negative statements never give a definite conclusion. The circles of elephants and donkeys may overlap or stay apart, so conclusion (I) is not certain. In the same way, turtles and donkeys may or may not overlap, so conclusion (II) is not certain. The two conclusions are also about different pairs, so it is not an either-or case. Hence neither follows.
+
+Q 21 | rea | Analogy & Classification
+FIBA is related to EJAB in a certain way based on the English alphabetical order. In the same way, ZELU is related to YFKV. To which of the following is COIS related, following the same logic?
+(1) BQJV
+(2) BQGS
+(3) BOMS
+(4) BPHT
+= 4
+~ Compare the letters place by place. F − 1 = E, I + 1 = J, B − 1 = A, A + 1 = B, so FIBA becomes EJAB. The pattern is −1, +1, −1, +1. Check with the second pair: Z − 1 = Y, E + 1 = F, L − 1 = K, U + 1 = V, which gives YFKV. Apply the same to COIS: C − 1 = B, O + 1 = P, I − 1 = H, S + 1 = T. The result is BPHT. In the other options the second letter is Q or O, but it must be P.
+
+Q 22 | rea | Arrangement & Puzzles
+D, E, F, G, S, T and U are sitting around a circular table facing the centre. T sits to the immediate left of S. U sits to the immediate left of D. D sits second to the left of G. E sits third to the left of S. Who sits fourth to the right of F?
+(1) S
+(2) G
+(3) D
+(4) T
+= 2
+~ When people face the centre, moving to the left means going clockwise. Number the seats 1 to 7 clockwise and put S on seat 1. T is on seat 2 and E, third to the left of S, is on seat 4. D is two seats after G, and U is the seat after D, so G, D and U need seats with the pattern n, n + 2, n + 3. Only G = 3, D = 5, U = 6 fits, and F takes seat 7. Clockwise order: S, T, G, E, D, U, F. Going right (anticlockwise) from F: U, D, E, G. The fourth is G.
+
+Q 23 | ih | Medieval India
+Amir Khusrau, the famous historian, said about a particular language that 'common people do not know it, only the Brahmanas do'. Which of the following languages did the historian talk about?
+(1) Pali
+(2) Sanskrit
+(3) Urdu
+(4) Hindi
+= 2
+~ In 1318 the poet Amir Khusrau noted that every region of the land had its own language, such as Sindhi, Lahori, Kashmiri, Gujari and Awadhi. He then said that Sanskrit was different: it was an old language that did not belong to any region, and common people did not know it, only the Brahmanas did. So the answer is Sanskrit. Pali is linked with early Buddhist texts, and it is not the language described here. Hindi and Urdu grew from the speech of ordinary people, so the description does not fit them.
+
+Q 24 | eco | Agriculture, Industry & Trade
+What is the key difference between extensive and intensive farming systems?
+(1) Irrigation used
+(2) Size of seed
+(3) Machinery type
+(4) Production per land unit
+= 4
+~ The main difference lies in how much is produced from each unit of land. In intensive farming a small area gets a lot of labour, fertiliser, irrigation and other inputs, so the yield per hectare is high. In extensive farming a large area is farmed with less labour and fewer inputs per hectare, so the yield per hectare is low, though the total output can be large. Irrigation and machinery may be used in both systems, so they do not separate the two, and the size of the seed has nothing to do with it.
+
+Q 25 | cur | National
+Which significant milestone did the Ministry of Environment, Forest and Climate Change announce on World Environment Day 2025 regarding pollution?
+(1) Ban on all single-use plastics nationwide
+(2) Elimination of non-attainment cities
+(3) Closure of coal plants
+(4) Launch of “One Nation, One Mission: End Plastic Pollution”
+= 4
+~ For World Environment Day 2025 (5 June) the Ministry of Environment, Forest and Climate Change ran the nationwide campaign “One Nation, One Mission: End Plastic Pollution”, which matched that year's world theme of ending plastic pollution. It is linked with Mission LiFE and asks people to cut single-use plastic and choose eco-friendly alternatives. The other options do not fit: India's ban on identified single-use plastic items began earlier, on 1 July 2022, and covers only listed items. Cities that miss the air quality standards still exist, and coal plants were not all closed.
+
+Q 26 | geo | World & Physical Geography
+Which layer of the Earth plays the primary role in generating the planet's magnetic field?
+(1) Mantle
+(2) Outer core
+(3) Crust
+(4) Inner core
+= 2
+~ The outer core is a layer of liquid iron and nickel. As this hot metal moves by convection and is turned by the Earth's rotation, it produces electric currents, and these currents create the magnetic field. This process is called the geodynamo. The inner core is also made mostly of iron and nickel but it is solid, so it cannot flow in this way. The mantle and the crust are made of silicate rocks and do not generate the main field.
+
+Q 27 | qa | Percentage, Profit & Interest
+The population of a village was 2,90,000. It increased by 15% in the first year and increased by 25% in the second year. Its population after two years is _______.
+(1) 3,33,500
+(2) 3,62,500
+(3) 4,16,875
+(4) 4,06,000
+= 3
+~ The second increase is counted on the new population, not on the old one. After the first year the population is 2,90,000 × 115/100 = 3,33,500. After the second year it is 3,33,500 × 125/100 = 4,16,875. Option 3,33,500 is only the figure after one year. Option 4,06,000 comes from wrongly adding 15% and 25% and taking 40% of the first figure. So the population after two years is 4,16,875.
+
+Q 28 | pol | Judiciary & Constitutional Bodies
+The first E-Lok Adalat was held in which year in India?
+(1) 2016
+(2) 2020
+(3) 2012
+(4) 2014
+= 2
+~ The first E-Lok Adalat in India was held in 2020. During the COVID-19 pandemic people could not gather in courts, so the legal services authorities began to hold Lok Adalats online, through video calls and other digital means. Chhattisgarh, for example, held a State-level E-Lok Adalat in July 2020. Lok Adalats settle disputes by compromise and have statutory status under the Legal Services Authorities Act, 1987. The years 2012, 2014 and 2016 are all before this online form began.
+
+Q 29 | rea | Arrangement & Puzzles
+P, Q, R, S, E and F live on six different floors of the same building. The lowermost floor in the building is numbered 1, the floor above it, number 2 and so on till the topmost floor is numbered 6.
+E lives on floor number 4. Only two people live between E and R. Only P lives between E and Q. S lives immediately below E.
+Who lives on floor number 2?
+(1) S
+(2) Q
+(3) R
+(4) F
+= 4
+~ E is on floor 4. Two people live between E and R, so R must be on floor 1, because floor 7 does not exist. S is immediately below E, so S is on floor 3. Only P lives between E and Q, so Q is on floor 2 with P on 3, or Q is on floor 6 with P on 5. Floor 3 is already taken by S, so P is on 5 and Q is on 6. The only floor left is floor 2, and F lives there.
+
+Q 30 | rea | Mathematical Operations
+If '+' means '−', '−' means '×', '×' means '÷', '÷' means '+', then what will come in place of the question mark (?) in the following equation?
+57 − 7 ÷ 119 + 288 × 2 = ?
+(1) 345
+(2) 311
+(3) 329
+(4) 374
+= 4
+~ First change every sign as told: − becomes ×, ÷ becomes +, + becomes −, and × becomes ÷. The expression becomes 57 × 7 + 119 − 288 ÷ 2. Now follow BODMAS, doing division and multiplication first: 288 ÷ 2 = 144 and 57 × 7 = 399. Then 399 + 119 = 518, and 518 − 144 = 374. So 374 comes in place of the question mark.
+
+Q 31 | qa | Ratio, Average & Mixtures
+There are 75 members in group A, 47 members in group B and 15 members in group C. All the members of these groups went to a restaurant. The average amounts spent on each member of groups A, B and C are ₹493, ₹397 and ₹465, respectively. The overall average amount (in ₹) spent per member is:
+(1) 457
+(2) 461
+(3) 462
+(4) 455
+= 1
+~ The groups are of different sizes, so we need the total money divided by the total members. Group A spent 75 × 493 = 36,975. Group B spent 47 × 397 = 18,659. Group C spent 15 × 465 = 6,975. The total is 36,975 + 18,659 + 6,975 = 62,609. The number of members is 75 + 47 + 15 = 137. The overall average is 62,609 ÷ 137 = 457. So ₹457 was spent per member.
+
+Q 32 | ih | Art & Culture
+Folk songs of Haryana are commonly known by which of the following names?
+(1) Raganis
+(2) Baul
+(3) Bhand
+(4) Bihu
+= 1
+~ Ragani is the popular folk song form of Haryana. Raganis tell stories of love, bravery, religion and social life, and they are an important part of Saang (Swang), the folk theatre of the State. Baul songs belong to the wandering mystic singers of Bengal. Bhand refers to folk performers known for comedy and mimicry, as in the Bhand Pather of Kashmir. Bihu is the festival of Assam, and its songs and dance carry the same name.
+
+Q 33 | qa | Percentage, Profit & Interest
+Girish scored 416 marks in an examination and was 79 marks short of 33% of maximum marks. In the same examination, his friend scored 555 marks. What is the percentage of marks scored by his friend?
+(1) 39%
+(2) 37%
+(3) 38%
+(4) 36%
+= 2
+~ Girish was 79 marks short of 33% of the maximum marks, so 33% of the maximum = 416 + 79 = 495. Then the maximum marks = 495 × 100/33 = 15 × 100 = 1500. The friend scored 555 marks out of 1500. His percentage = 555/1500 × 100 = 555/15 = 37%. We can check that 37% of 1500 is 555. So the friend scored 37%.
+
+Q 34 | ih | Ancient India
+Who initiated a major archaeological or scientific study related to the Harappan site of Rakhigarhi in 2013?
+(1) Amrendra Nath
+(2) R.S. Bisht
+(3) Vasant Shinde
+(4) B.B. Lal
+= 3
+~ Vasant Shinde of Deccan College, Pune led the new excavation and scientific study at Rakhigarhi in Haryana that began around 2013. His team studied burials at the site, and ancient DNA from a skeleton found there was published in 2019. Amrendra Nath had excavated Rakhigarhi earlier for the Archaeological Survey of India, in the late 1990s. R.S. Bisht is known mainly for Dholavira and Banawali. B.B. Lal is known for work at Hastinapur and Kalibangan.
+
+Q 35 | rea | Series
+Which of the following letter-number clusters will replace the question mark (?) in the given series to make it logically complete?
+DCE 19 FEG 14 HGI 9 JIK 4 ?
+(1) LKM -1
+(2) LPU -2
+(3) LJL -2
+(4) LLL -1
+= 1
+~ Look at each place separately. The first letters are D, F, H, J, each 2 steps ahead, so the next is L. The second letters are C, E, G, I, so the next is K. The third letters are E, G, I, K, so the next is M. The numbers are 19, 14, 9, 4, each 5 less than the one before, so the next is 4 − 5 = −1. Together this gives LKM -1. The other options have a wrong second or third letter.
+
+Q 36 | rea | Series
+Refer to the following number and symbol series and answer the question that follows. All numbers are single-digit numbers only.
+(Left) 7 8 @ 1 # 4 $ 5 % + ? 8 & 6 % 4 8 9 % (Right)
+If all the symbols are dropped from the series, which of the following will be seventh from the right?
+(1) 4
+(2) 9
+(3) 8
+(4) 6
+= 1
+~ Drop all the symbols (@, #, $, %, +, ?, &) and keep only the digits in the same order: 7 8 1 4 5 8 6 4 8 9. Now count from the right end: 9 is first, 8 is second, 4 is third, 6 is fourth, 8 is fifth, 5 is sixth and 4 is seventh. There are 10 digits, so the seventh from the right is also the fourth from the left, which is again 4. So the answer is 4.
+
+Q 37 | qa | Algebra
+If x + 1/x = −3, find the value of x^3 + 1/x^3.
+(1) 0
+(2) −18
+(3) −3
+(4) 9
+= 2
+~ Use the identity a^3 + b^3 = (a + b)^3 − 3ab(a + b). Here a = x and b = 1/x, so ab = 1. This gives x^3 + 1/x^3 = (x + 1/x)^3 − 3(x + 1/x). Put x + 1/x = −3: (−3)^3 − 3 × (−3) = −27 + 9 = −18. Take care with the signs: the cube of −3 is −27, and minus 3 times −3 becomes +9. So the value is −18.
+
+Q 38 | cur | International
+Which of the following themes guided global campaigns for World Polio Day 2025?
+(1) Immunization for All Ages across the country
+(2) End Polio: Every Child, Every Vaccine, Everywhere
+(3) Protecting Children from Diseases, all at once
+(4) Vaccines for a Healthy Child and Healthy Future
+= 2
+~ World Polio Day is observed on 24 October every year. The 2025 campaigns used the theme "End Polio: Every Child, Every Vaccine, Everywhere". It stresses that no child should miss the vaccine, because polio can spread again as long as it exists anywhere. Polio is caused by a virus, mostly affects young children and can lead to permanent paralysis. It has no cure, but vaccination prevents it. The other options speak of immunisation in general and do not name the goal of ending polio.
+
+Q 39 | rea | Analogy & Classification
+GOAT is related to IQCV in a certain way based on the English alphabetical order. In the same way, OWIB is related to QYKD. To which of the following options is UCOH related, following the same logic?
+(1) WERT
+(2) WJQE
+(3) WEQJ
+(4) QJYU
+= 3
+~ Compare the letters place by place. In GOAT → IQCV, G + 2 = I, O + 2 = Q, A + 2 = C and T + 2 = V. In OWIB → QYKD, O + 2 = Q, W + 2 = Y, I + 2 = K and B + 2 = D. So every letter moves 2 places forward. Apply the same to UCOH: U + 2 = W, C + 2 = E, O + 2 = Q and H + 2 = J. This gives WEQJ. WJQE has the right letters but in the wrong order.
+
+Q 40 | sci | Biology
+Which plant tissue is responsible for transporting water from the roots to the leaves?
+(1) Cortex
+(2) Epidermis
+(3) Xylem
+(4) Phloem
+= 3
+~ Xylem is the vascular tissue that carries water and dissolved minerals from the roots up to the stem and leaves. Its main water-carrying parts are vessels and tracheids, and the pull caused by transpiration from the leaves helps the water rise. Phloem is also a vascular tissue, but it carries food made in the leaves to other parts of the plant. The epidermis is the outer protective layer. The cortex lies between the epidermis and the vascular tissue and mainly stores food.
+
+Q 41 | pol | Local Government & Governance
+Consider the following statements regarding the 74th Amendment Act of 1992.
+1. It has added a new Part IX-A to the Constitution of India.
+2. The Act has also added a new 10th Schedule to the Constitution.
+3. The Act provides for the constitution of three types of municipalities in every state.
+4. It consists of provisions from Articles 243-P to 243-ZG.
+Which of the above statements are correct?
+(1) 1, 3, and 4 only
+(2) 1, 2, and 3 only
+(3) 2 and 4 only
+(4) 2 and 3 only
+= 1
+~ The 74th Amendment Act, 1992 gave constitutional status to municipalities. It added Part IX-A, which has Articles 243-P to 243-ZG, so statements 1 and 4 are correct. It provides for three types of municipalities: the Nagar Panchayat, the Municipal Council and the Municipal Corporation, so statement 3 is correct. Statement 2 is wrong, because the Act added the 12th Schedule, which lists 18 subjects for municipalities. The 10th Schedule, on defection, was added by the 52nd Amendment in 1985. So 1, 3 and 4 are correct.
+
+Q 42 | ih | Ancient India
+Which Chalukya ruler defeated Harshavardhana on the banks of the Narmada?
+(1) Vikramaditya I
+(2) Mangalesha
+(3) Kirttivarman I
+(4) Pulakesin II
+= 4
+~ Pulakesin II, the greatest ruler of the Chalukyas of Badami, stopped Harshavardhana of Kannauj at the Narmada in the seventh century. The victory is praised in the Aihole inscription, composed by his court poet Ravikirti, and the Chinese traveller Xuanzang also says that Harsha could not conquer this king. Kirttivarman I was the father of Pulakesin II, and Mangalesha was his uncle, who ruled before him. Vikramaditya I was his son, who won back Badami from the Pallavas.
+
+Q 43 | cur | National
+As of May 2025, which Indian Union Ministry does Piyush Goyal administer?
+(1) Ministry of Skill Development and Entrepreneurship
+(2) Ministry of Commerce and Industry
+(3) Ministry of Corporate Affairs
+(4) Ministry of Labour and Employment
+= 2
+~ In May 2025 Piyush Goyal was the Union Minister of Commerce and Industry, the ministry that handles foreign trade, trade agreements and industrial policy. He has led it since 2019. Among the other ministries at that time, Corporate Affairs was with Nirmala Sitharaman, who is also the Finance Minister. Labour and Employment was with Mansukh Mandaviya. Skill Development and Entrepreneurship was with Jayant Chaudhary as Minister of State with independent charge.
+
+Q 44 | qa | Number System & Simplification
+Two automated lab machines start a calibration cycle at the same time.
+Machine A completes one cycle every 12 minutes.
+Machine B completes one cycle every 18 minutes.
+After how many minutes will both machines complete a cycle together again?
+(1) 48
+(2) 24
+(3) 30
+(4) 36
+= 4
+~ Both machines finish a cycle together at a time that is a multiple of both 12 and 18. The first such time is their LCM. Now 12 = 2^2 × 3 and 18 = 2 × 3^2, so the LCM = 2^2 × 3^2 = 36. In 36 minutes machine A completes 3 cycles and machine B completes 2 cycles. The numbers 48 and 24 are multiples of 12 but not of 18, and 30 is a multiple of neither. So the answer is 36 minutes.
+
+Q 45 | rea | Analogy & Classification
+JELU is related to NHNV in a certain way based on the English alphabetical order. In the same way, BGMQ is related to FJOR. To which of the following is GKNP related, following the same logic?
+(1) KNPQ
+(2) HMNQ
+(3) LOQQ
+(4) JMOQ
+= 1
+~ Compare the letters place by place. In JELU → NHNV, J + 4 = N, E + 3 = H, L + 2 = N and U + 1 = V. In BGMQ → FJOR, B + 4 = F, G + 3 = J, M + 2 = O and Q + 1 = R. So the shifts are +4, +3, +2 and +1. Apply them to GKNP: G + 4 = K, K + 3 = N, N + 2 = P and P + 1 = Q. This gives KNPQ. All the other options have a wrong first letter.
+
+Q 46 | qa | Mensuration
+What is the diameter of a circle if the numerical value of its area is equal to twice the numerical value of its perimeter?
+(1) 6 units
+(2) 8 units
+(3) 4 units
+(4) 2 units
+= 2
+~ Let the radius be r. The area is πr^2 and the perimeter (circumference) is 2πr. The question says that the area is twice the perimeter, so πr^2 = 2 × 2πr = 4πr. Dividing both sides by πr gives r = 4. The diameter is 2r = 8 units. Check: the area is 16π and the perimeter is 8π, and 16π is twice 8π. Note that 4 units is the radius, not the diameter.
+
+Q 47 | qa | Percentage, Profit & Interest
+Kartik has ₹1407 with him. He divides this amount between his two sons, Ishan and Krish, and asks them to invest their respective shares at a compound interest rate of 10% per annum, compounded annually. It is observed that Ishan's investment amounts to the same value after 11 years as Krish's investment does after 12 years. How much (in ₹) did Kartik give to Krish?
+(1) 670
+(2) 837
+(3) 520
+(4) 737
+= 1
+~ Let Ishan get I and Krish get K. The two amounts are equal, so I × (1.1)^11 = K × (1.1)^12. Dividing both sides by (1.1)^11 gives I = 1.1K, that is I : K = 11 : 10. The total is ₹1407, so K = 1407 × 10/21 = 67 × 10 = 670. Ishan gets 1407 − 670 = ₹737, which is given as another option, so read carefully whose share is asked. Krish got ₹670.
+
+Q 48 | rea | Miscellaneous Reasoning
+Each of the digits in the number 1847536 is arranged in the ascending order from left to right. The position of how many digits will remain unchanged as compared to that in the original number?
+(1) Three
+(2) Two
+(3) None
+(4) One
+= 2
+~ Write the digits in ascending order and compare them place by place. The original number is 1 8 4 7 5 3 6 and the new order is 1 3 4 5 6 7 8. First place: 1 and 1, same. Second: 8 and 3, different. Third: 4 and 4, same. Fourth: 7 and 5, different. Fifth: 5 and 6, different. Sixth: 3 and 7, different. Seventh: 6 and 8, different. Only the digits 1 and 4 stay in their places, so the answer is two.
+
+Q 49 | ih | Art & Culture
+Which temple's garbhagriha houses a Chaturmukha (four-faced) Vishnu image?
+(1) Lakshmana Temple, Khajuraho
+(2) Meenakshi Temple, Madurai
+(3) Brihadiswara Temple, Thanjavur
+(4) Dashavatara Temple, Deogarh
+= 1
+~ The Lakshmana Temple at Khajuraho in Madhya Pradesh was built by the Chandela rulers in the tenth century and is dedicated to Vishnu. Its garbhagriha (sanctum) has an image of Vaikuntha Vishnu, a form with several faces that include a human, a lion and a boar face. The Meenakshi Temple at Madurai is dedicated to goddess Meenakshi and Shiva as Sundareswarar. The Brihadiswara Temple at Thanjavur has a huge Shiva linga. The Dashavatara Temple at Deogarh is a Gupta-period Vishnu temple known for its panel of Vishnu resting on the serpent Shesha.
+
+Q 50 | qa | Mensuration
+A solid is composed of a cube surmounted by a cuboid. The edge of the cube is x cm. The cuboid placed on top has a square base exactly fitting the top face of the cube, and its height is (x − 4) cm. If the total volume of the solid is 1.5 times the volume of the cube, what is the value of x?
+(1) 6
+(2) 8
+(3) 7
+(4) 5
+= 2
+~ The volume of the cube is x^3. The cuboid has a square base of side x and height (x − 4), so its volume is x^2(x − 4). The total is 1.5 times the cube, so x^3 + x^2(x − 4) = 1.5x^3. This gives x^2(x − 4) = 0.5x^3. Dividing by x^2, x − 4 = 0.5x, so 0.5x = 4 and x = 8. Check: the cube is 512 and the cuboid is 64 × 4 = 256; the total 768 is 1.5 × 512.
+
+Q 51 | rea | Arrangement & Puzzles
+M, N, O, P, E and F live on six different floors of the same building. The lowermost floor in the building is numbered 1, the floor above it is numbered 2 and so on till the topmost floor is numbered 6. E lives on the topmost floor. Only three people live between E and M. O lives on a floor below M. N lives on an even-numbered floor. P lives on an odd-numbered floor but not on floor number 5. How many people live between F and M?
+(1) Two
+(2) Three
+(3) Four
+(4) One
+= 1
+~ E lives on the topmost floor, so E is on floor 6. Only three people live between E and M, so M is on floor 2. O lives below M, so O is on floor 1. N lives on an even floor; 2 and 6 are taken, so N is on floor 4. P lives on an odd floor other than 5, and floor 1 is taken by O, so P is on floor 3. The only floor left is 5, so F lives there. Between F (floor 5) and M (floor 2) are floors 4 and 3, where N and P live. So two people live between F and M.
+
+Q 52 | qa | Time, Work, Speed & Distance
+Mr. X travelled 810 km, 492 km and 988 km at a speed of 30 km/hr, 12 km/hr and 38 km/hr, respectively. Find his average speed in km/hr.
+(1) 24 18/47
+(2) 24 17/47
+(3) 25 20/47
+(4) 24 16/47
+= 2
+~ Average speed = total distance ÷ total time. It is not the simple average of the three speeds, because the time spent at each speed is different. Total distance = 810 + 492 + 988 = 2290 km. Time for the first part = 810 ÷ 30 = 27 hours, for the second part = 492 ÷ 12 = 41 hours, and for the third part = 988 ÷ 38 = 26 hours. Total time = 27 + 41 + 26 = 94 hours. Average speed = 2290/94 = 1145/47. Since 47 × 24 = 1128 and 1145 − 1128 = 17, this equals 24 17/47 km/hr.
+
+Q 53 | cur | Sports
+In 2025, which England cricketer was formally knighted during an investiture ceremony held at Windsor Castle on 28 October?
+(1) Stuart Broad
+(2) James Anderson
+(3) Alastair Cook
+(4) Joe Root
+= 2
+~ James Anderson, the former England fast bowler, received his knighthood at Windsor Castle on 28 October 2025 and is now called Sir James Anderson. He retired from Test cricket in July 2024 with 704 Test wickets, the highest by any fast bowler and the most for England. Alastair Cook, the former England captain, had already been knighted in 2019. Stuart Broad, Anderson's long-time bowling partner, and Joe Root, England's highest run-scorer in Tests, were not knighted at this ceremony.
+
+Q 54 | qa | Mensuration
+The total surface area of a solid hemisphere is 272 cm^2. Its radius (in cm) is:
+(Take π = 22/7)
+(1) √(962/33)
+(2) √(968/33)
+(3) √(952/33)
+(4) √(946/33)
+= 3
+~ A solid hemisphere has a curved surface of area 2πr^2 and a flat circular base of area πr^2. So its total surface area = 3πr^2. Here 3πr^2 = 272. Putting π = 22/7, we get 3 × (22/7) × r^2 = 272, that is, (66/7) × r^2 = 272. So r^2 = (272 × 7)/66 = 1904/66 = 952/33. Therefore r = √(952/33) cm. A common mistake is to use only 2πr^2 and forget the flat base, which would give a different value.
+
+Q 55 | qa | Percentage, Profit & Interest
+A dealer buys two articles X and Y for ₹500 each. He marks each of them at the same price. He sells X by giving two successive discounts of 20% and 45% and still earns ₹636 as profit. If he sells Y at a single discount of 67%, then what is the profit percentage on Y?
+(1) 69.4%
+(2) 69%
+(3) 70%
+(4) 70.4%
+= 4
+~ Selling price of X = cost + profit = 500 + 636 = ₹1136. After successive discounts of 20% and 45%, the selling price is 0.80 × 0.55 = 0.44 of the marked price. So the marked price = 1136/0.44 = ₹2581.82 (nearly). Y has the same marked price and is sold at a discount of 67%, so its selling price = 33% of the marked price = 0.33 × 1136/0.44 = 1136 × 3/4 = ₹852. Profit on Y = 852 − 500 = ₹352. Profit percentage = (352/500) × 100 = 70.4%.
+
+Q 56 | qa | Percentage, Profit & Interest
+A shopkeeper purchased 47 dozens of articles at the rate of ₹480 per dozen. He sold each one of them at the rate of ₹78. What percentage profit did he make?
+(1) 92%
+(2) 93%
+(3) 98%
+(4) 95%
+= 4
+~ The profit percentage is the same for one article as for the whole lot, so the number 47 is not needed. One dozen means 12 articles. Cost price of one article = 480 ÷ 12 = ₹40. Selling price of one article = ₹78. Profit on one article = 78 − 40 = ₹38. Profit percentage = (profit ÷ cost price) × 100 = (38/40) × 100 = 95%. Remember that profit percentage is always taken on the cost price, unless the question says something else.
+
+Q 57 | geo | Indian Geography
+As per Census of 2011, which of the following states is least densely populated?
+(1) Arunachal Pradesh
+(2) Assam
+(3) Mizoram
+(4) Rajasthan
+= 1
+~ Population density means the number of people living in one square kilometre. In the Census of 2011, Arunachal Pradesh had only 17 persons per sq km, the lowest among all the states of India, because most of it is hilly and covered with forest. Mizoram had 52 persons per sq km, Rajasthan about 200 and Assam about 398. The average for the whole country was 382. Bihar was the most densely populated state, with 1,106 persons per sq km. So the right answer is Arunachal Pradesh.
+
+Q 58 | qa | Time, Work, Speed & Distance
+Walking at 3/7 of his normal speed from his home, Lakshya is 20 minutes late in reaching his office. The usual time taken by him to cover the distance between his home and his office is
+(1) 13 minutes
+(2) 11 minutes
+(3) 15 minutes
+(4) 5 minutes
+= 3
+~ For the same distance, time is inversely proportional to speed. If the speed becomes 3/7 of the normal speed, the time taken becomes 7/3 of the usual time. Let the usual time be T minutes. Then the new time = 7T/3. He is late by 20 minutes, so 7T/3 − T = 20, which gives 4T/3 = 20. So T = 20 × 3/4 = 15 minutes. Check: at the slower speed he takes 15 × 7/3 = 35 minutes, which is exactly 20 minutes more than 15 minutes.
+
+Q 59 | qa | Data Interpretation & Statistics
+The following table shows the distribution of marks obtained by students in a test.
+Marks Range | 0-10 | 10-20 | 20-30 | 30-40 | 40-50
+Number of Students | 5 | 12 | 18 | 25 | 10
+Find the mode. (Round off to two decimal places.)
+(1) 32.56
+(2) 33.65
+(3) 33.18
+(4) 32.84
+= 3
+~ The modal class is the class with the highest frequency. Here it is 30-40, with 25 students. For grouped data, Mode = l + [(f1 − f0)/(2f1 − f0 − f2)] × h, where l = 30 is the lower limit of the modal class, f1 = 25 is its frequency, f0 = 18 is the frequency of the class before it, f2 = 10 is the frequency of the class after it, and h = 10 is the class width. Mode = 30 + [(25 − 18)/(50 − 18 − 10)] × 10 = 30 + (7/22) × 10 = 30 + 3.18 = 33.18.
+
+Q 60 | geo | Indian Geography
+Which type of soil is most suitable for cotton cultivation in India?
+(1) Laterite soil
+(2) Red soil
+(3) Black soil
+(4) Alluvial soil
+= 3
+~ Black soil is the best soil for cotton and is also called regur or black cotton soil. It is formed from the lava rocks of the Deccan plateau and is found mainly in Maharashtra, Gujarat, Madhya Pradesh and nearby areas. It is clayey and holds moisture for a long time, which helps the cotton plant in dry months. Laterite soil is found in areas of heavy rain and suits crops like tea, coffee and cashew. Red soil is poor in nitrogen and humus. Alluvial soil is best known for wheat, rice and sugarcane.
+
+Q 61 | eco | Schemes & Welfare
+In which year did the Union Cabinet approve the Employment Linked Incentive (ELI) Scheme, named as ‘Pradhan Mantri Viksit Bharat Rozgar Yojana’?
+(1) 2025
+(2) 2021
+(3) 2018
+(4) 2015
+= 1
+~ The Union Cabinet approved the Employment Linked Incentive (ELI) Scheme on 1 July 2025. It was later named Pradhan Mantri Viksit Bharat Rozgar Yojana and covers jobs created from 1 August 2025 to 31 July 2027. Its outlay is ₹99,446 crore, and it aims to support the creation of more than 3.5 crore jobs. It has two parts: one gives an incentive of up to ₹15,000 to first-time employees, and the other gives a monthly incentive to employers for each additional employee. The years 2021, 2018 and 2015 are therefore wrong.
+
+Q 62 | rea | Arrangement & Puzzles
+Seven people F, G, H, I, U, V, and W are sitting around a circular table facing the centre of the table. V sits fourth to the left of G. Only three people sit between F and I when counted from the right of I. H sits to the immediate right of F. W is an immediate neighbour of I as well as V. Who sits third to the left of U?
+(1) W
+(2) I
+(3) V
+(4) G
+= 2
+~ When people face the centre, their left is the clockwise direction. Number the seats 1 to 7 clockwise and put G in seat 1. V is fourth to the left of G, so V is in seat 5. W sits between I and V, so either W is in 4 and I in 3, or W is in 6 and I in 7. If I is in 3, F comes in seat 6 and H in seat 5, but V is already there. So I is in 7 and W in 6. Counting three people to the right of I, F is in seat 3. H is in seat 2 and U in seat 4. Third to the left of U (seat 4) is seat 7, that is, I.
+
+Q 63 | rea | Analogy & Classification
+Based on the English alphabetical order, three of the following four letter cluster pairs are alike in a certain way and thus form a group. Which is the one that does not belong to that group?
+(Note: The odd man out is not based on the number of consonants/vowels or their position in the letter cluster)
+(1) FI-JM
+(2) LO-NQ
+(3) RU-TW
+(4) DG-FI
+= 1
+~ Compare the first cluster of each pair with the second cluster, letter by letter. In LO-NQ, L + 2 = N and O + 2 = Q. In RU-TW, R + 2 = T and U + 2 = W. In DG-FI, D + 2 = F and G + 2 = I. So in these three pairs each letter moves 2 places forward. In FI-JM, F + 4 = J and I + 4 = M, so each letter moves 4 places forward. The gap inside each cluster is 3 in all four options, so that does not separate them. Hence FI-JM is the odd one out.
+
+Q 64 | rea | Blood Relations & Directions
+In a certain code language,
+A + B means ‘A is the father of B’
+A – B means ‘A is the wife of B’
+A × B means ‘A is the sister of B’
+A ÷ B means ‘A is the mother of B’.
+Based on the above, how is R related to F if ‘R – P + S × N ÷ F’?
+(1) Sister
+(2) Mother’s mother
+(3) Father’s mother
+(4) Father’s sister
+= 2
+~ Read the code in small parts. R – P means R is the wife of P. P + S means P is the father of S. S × N means S is the sister of N. N ÷ F means N is the mother of F. Since P is the father of S, and S and N are sisters, P is also the father of N. R is the wife of P, so R is the mother of S and N. N is the mother of F, so R is the mother of F's mother. Therefore R is the mother's mother (maternal grandmother) of F.
+
+Q 65 | rea | Series
+What should come in place of ‘?’ in the given series?
+91 93 96 101 108 ?
+(1) 121
+(2) 119
+(3) 117
+(4) 123
+= 2
+~ Find the difference between each pair of neighbouring numbers. 93 − 91 = 2, 96 − 93 = 3, 101 − 96 = 5 and 108 − 101 = 7. The differences are 2, 3, 5, 7, which are the prime numbers in order. The next prime number after 7 is 11, so 11 must be added to the last number. 108 + 11 = 119. Do not take 9 as the next difference: the difference series starts with 2, so it is a series of prime numbers and not of odd numbers, and 117 is wrong.
+
+Q 66 | geo | Environment & Ecology
+According to GFRA 2025, what was India’s global rank in total forest area?
+(1) 6th
+(2) 12th
+(3) 15th
+(4) 9th
+= 4
+~ GFRA means Global Forest Resources Assessment, a report brought out by the Food and Agriculture Organization (FAO) of the United Nations every five years. According to GFRA 2025, India stands 9th in the world in total forest area, one place better than its 10th rank in the previous assessment. The same report placed India 3rd in the world in annual net gain in forest area. The five countries with the largest forest area are Russia, Brazil, Canada, the United States and China. So 6th, 12th and 15th are wrong.
+
+Q 67 | rea | Blood Relations & Directions
+Kartikeyan starts from Point A and drives 37 km towards West. He then takes a right turn, drives 26 km, turns right and drives 42 km. He then takes a right turn and drives 47 km. He takes a final right turn, drives 5 km and stops at Point P. How far (shortest distance) and towards which direction should he drive in order to reach Point A again? (All turns are 90 degrees turns only unless specified)
+(1) 21 km to the North
+(2) 20 km to the South
+(3) 21 km to the South
+(4) 20 km to the North
+= 1
+~ Kartikeyan first drives 37 km West. A right turn from West takes him North for 26 km. The next right turn takes him East for 42 km. Another right turn takes him South for 47 km. The last right turn takes him West for 5 km. East-West movement: West 37 + 5 = 42 km and East 42 km, so the two cancel out. North-South movement: North 26 km and South 47 km, so he is 47 − 26 = 21 km South of Point A. To reach Point A again he must drive 21 km to the North.
+
+Q 68 | rea | Syllogism & Statements
+Read the given statements and conclusions carefully. You have to take the given statements to be true even if they seem to be at variance from commonly known facts. You have to decide which conclusion/s logically follow/s from the given statements.
+Statements:
+All vultures are sparrows. Some sparrows are crows. No crow is a pigeon.
+Conclusions:
+(I) Some vultures are crows.
+(II) No sparrow is a pigeon.
+(1) Only conclusion II follows.
+(2) Only conclusion I follows.
+(3) Neither conclusion I nor II follows.
+(4) Both conclusions I and II follow.
+= 3
+~ All vultures are inside the group of sparrows, and only some sparrows are crows. Those sparrows which are crows may or may not be vultures, so we cannot say for certain that some vultures are crows. Conclusion I does not follow. No crow is a pigeon, so the sparrows which are crows are not pigeons. But nothing is said about the other sparrows, and some of them may be pigeons. So we cannot say that no sparrow is a pigeon, and conclusion II also does not follow. Hence neither conclusion I nor II follows.
+
+Q 69 | comp | Software & Operating Systems
+In Windows 11, a file with the .msi file extension is primarily designed for which specific function?
+(1) Editing raster and vector images
+(2) Storing formatted Text, Image and Document content
+(3) Encoding multimedia audio and video streams
+(4) Executing the installation of software applications
+= 4
+~ An .msi file is a Windows Installer package. The letters come from Microsoft Installer, the old name of this service. The file holds the program files and the instructions that Windows needs to install, repair or remove a software application. When you double-click it, Windows Installer starts the installation. Images are stored in files such as .jpg, .png and .svg and are edited in graphics programs. Formatted text and documents are stored in files such as .docx and .pdf. Audio and video are stored in files such as .mp3 and .mp4.
+
+Q 70 | geo | World & Physical Geography
+The Taiga Type region is best described as which major natural region?
+(1) Cool Temperate Grassland Region
+(2) Coniferous Forests Region
+(3) Equatorial Lowland Region
+(4) Cold Deserts Region
+= 2
+~ Taiga, also called the boreal forest, is the wide belt of coniferous forest that stretches across Canada, Northern Europe and Siberia, just south of the tundra. Winters here are long and very cold, and summers are short. Trees such as pine, spruce, fir and larch grow here; most of them are evergreen, with needle-shaped leaves and cones. Cool temperate grasslands are the Steppes and the Prairies. The equatorial lowland region has hot, wet, evergreen rainforests, as in the Amazon and Congo basins. Cold deserts have very little plant life. So Taiga is the coniferous forests region.
+
+Q 71 | ih | Modern India
+The book “Poverty and Un-British Rule in India”, which compiled evidence from British official sources to explain India’s economic drain, was authored by whom?
+(1) Gopal Krishna Gokhale
+(2) R. C. Dutt
+(3) Dadabhai Naoroji
+(4) M. G. Ranade
+= 3
+~ Dadabhai Naoroji, known as the Grand Old Man of India, wrote “Poverty and Un-British Rule in India”, published in 1901. In it he used British official figures to explain the drain of wealth, that is, how India's money was going to Britain without any fair return. He was also the first Indian to be elected to the British House of Commons, in 1892. R. C. Dutt wrote “The Economic History of India”. M. G. Ranade wrote essays on Indian economics, and Gopal Krishna Gokhale founded the Servants of India Society in 1905.
+
+Q 72 | rea | Series
+What should come in place of the question mark (?) in the given series?
+23 24 28 37 53 ?
+(1) 82
+(2) 76
+(3) 78
+(4) 80
+= 3
+~ Find the difference between each pair of neighbouring numbers. 24 − 23 = 1, 28 − 24 = 4, 37 − 28 = 9 and 53 − 37 = 16. The differences 1, 4, 9, 16 are the squares of 1, 2, 3 and 4. So the next difference must be the square of 5, which is 25. The missing number = 53 + 25 = 78. The other options would need a difference of 29, 23 or 27, and none of these is the next square number. So 78 is the right answer.
+
+Q 73 | ih | Modern India
+Which of the following social reformers established the ‘Bahishkrit Hitakarini Sabha’ in 1924?
+(1) Baba Amte
+(2) Jawaharlal Nehru
+(3) Jyotirao Phule
+(4) B R Ambedkar
+= 4
+~ Dr. B. R. Ambedkar established the Bahishkrit Hitakarini Sabha in Bombay in July 1924. Its aim was to spread education among the depressed classes, improve their economic condition and place their problems before the government. Its motto was “Educate, Agitate, Organise”. Jyotirao Phule founded the Satyashodhak Samaj in 1873 and had died in 1890, so he cannot be the answer. Baba Amte is known for his service to leprosy patients through Anandwan in Maharashtra. Jawaharlal Nehru was a leader of the freedom movement and the first Prime Minister of India.
+
+Q 74 | qa | Algebra
+Find the value of m, satisfying equation:
+(16/5)^13 × (5/16)^16 × (16/5)^5 = (5/16)^(6m + 16)
+(1) 9
+(2) −3
+(3) −1
+(4) 6
+= 2
+~ First write every term with the same base, 5/16. Since 16/5 is the reciprocal of 5/16, (16/5)^13 = (5/16)^(−13) and (16/5)^5 = (5/16)^(−5). When powers of the same base are multiplied, their exponents are added. So the left side = (5/16)^(−13 + 16 − 5) = (5/16)^(−2). The right side is (5/16)^(6m + 16). As the bases are equal, the exponents must also be equal: 6m + 16 = −2. So 6m = −18 and m = −3. Check: 6 × (−3) + 16 = −2, which is correct.
+
+Q 75 | rea | Analogy & Classification
+Below are given two sets of numbers. In each set of numbers, a certain mathematical operation on the first number results in the second number. Similarly, certain mathematical operations on the second number results in the third number and so on. Which of the given options follows the same set of operations as in question?
+(NOTE – A two/three-digit number cannot be broken into individual digits for operations, e.g., if 37 is followed by 10, the operation cannot be 3+7 as a two-digit number cannot be broken into individual digits.)
+12 – 36 – 51 – 63; 20 – 60 – 75 – 87
+(1) 14 – 42 – 57 – 79
+(2) 25 – 75 – 90 – 102
+(3) 16 – 48 – 63 – 85
+(4) 10 – 30 – 55 – 67
+= 2
+~ In the first set, 12 × 3 = 36, 36 + 15 = 51 and 51 + 12 = 63. In the second set, 20 × 3 = 60, 60 + 15 = 75 and 75 + 12 = 87. So the operations are × 3, + 15, + 12. Now test the options. 14 × 3 = 42, 42 + 15 = 57, but 57 + 12 = 69, not 79. 25 × 3 = 75, 75 + 15 = 90 and 90 + 12 = 102, which fits fully. 16 × 3 = 48, 48 + 15 = 63, but 63 + 12 = 75, not 85. 10 × 3 = 30, but 30 + 15 = 45, not 55. So 25 – 75 – 90 – 102 is right.
+
+Q 76 | qa | Percentage, Profit & Interest
+By selling an article at 2/5 of its actual selling price, Akash incurs a loss of 24%. If he sells it at 84% of its actual selling price, then the profit percentage is
+(1) 59.6%
+(2) 58.3%
+(3) 57.8%
+(4) 61.6%
+= 1
+~ Let the cost price be ₹100 and the actual selling price be S. Selling at 2/5 of S gives a loss of 24%, so 2/5 × S = 100 − 24 = 76. Hence S = 76 × 5/2 = ₹190. If he sells at 84% of the actual selling price, he gets 84/100 × 190 = ₹159.60. The profit is 159.60 − 100 = ₹59.60 on a cost of ₹100, so the profit percentage is 59.6%.
+
+Q 77 | pol | Constitution & Rights
+The Citizenship Amendment Act, 2019, provides citizenship to individuals belonging to which communities if they entered India before 31st December 2014 from Pakistan or Afghanistan or Bangladesh?
+(1) Sikh, Christian, Hindu, Jain only
+(2) Hindu, Sikh, Buddhist, Jain, Parsi, Christian
+(3) Muslim, Christian, Parsi, Sikh
+(4) Hindu, Muslim, Jain, Parsi
+= 2
+~ The Citizenship (Amendment) Act, 2019 changed the Citizenship Act, 1955. It opened a path to Indian citizenship for people of six communities, Hindu, Sikh, Buddhist, Jain, Parsi and Christian, who came from Afghanistan, Bangladesh or Pakistan and entered India on or before 31 December 2014. The first option leaves out Buddhists and Parsis, so it is incomplete. The last two options include Muslims, a community that is not named in the Act, so they are wrong.
+
+Q 78 | qa | Percentage, Profit & Interest
+At what rate (in percentage, rounded off to two decimal place) per year will a sum of money 5 times itself in 22 years on simple interest?
+(1) 20.18
+(2) 18.18
+(3) 16.18
+(4) 36.36
+= 2
+~ Let the sum be P. If it becomes 5 times itself, the amount is 5P, so the simple interest earned is 5P − P = 4P. Using SI = P × R × T/100, we get 4P = P × R × 22/100. Cancelling P gives R = 400/22 = 18.1818..., which is 18.18% per year after rounding to two decimal places. A common mistake is to take the interest as 5P instead of 4P.
+
+Q 79 | rea | Arrangement & Puzzles
+Each of M, N, O, P, Q, R and S has an flight on a different day of a week starting from Monday and ending on Sunday of the same week. S has flight on third last day of the week. Only two people have flight between R and S. Only four people have flight between R and Q. P has flight immediately after N. M doesn't have flight on Monday. On which day does M have a flight?
+(1) Wednesday
+(2) Sunday
+(3) Saturday
+(4) Friday
+= 3
+~ The week ends on Sunday, so the third last day is Friday and S flies on Friday. Two people fly between R and S, so R flies on Tuesday. Four people fly between R and Q, so Q flies on Sunday. Monday, Wednesday, Thursday and Saturday are left. P flies immediately after N, and the only two days together are Wednesday and Thursday, so N is on Wednesday and P on Thursday. M is not on Monday, so M flies on Saturday and O on Monday.
+
+Q 80 | ih | Modern India
+Which battle is regarded as the turning point that led to British political control in Bengal and opened the path for British expansion in India?
+(1) Battle of Plassey
+(2) Third Carnatic War
+(3) Battle of Wandiwash
+(4) Battle of Buxar
+= 1
+~ In the Battle of Plassey, fought on 23 June 1757, the English East India Company under Robert Clive defeated Siraj-ud-Daulah, the Nawab of Bengal. Mir Jafar was then made Nawab, and the Company gained political control in Bengal, whose wealth helped its later expansion. The Third Carnatic War and its Battle of Wandiwash (1760) were fought against the French in South India. The Battle of Buxar (1764) came later and strengthened the power already won at Plassey.
+
+Q 81 | sci | Biology
+Which of the following is a characteristic of all living things?
+(1) The ability to reproduce
+(2) The ability to move
+(3) The ability to speak
+(4) The ability to fly
+= 1
+~ Reproduction, that is, producing new individuals of the same kind, is a basic feature of living things. It is seen in bacteria, fungi, plants and animals, and it keeps a species going. Moving from place to place is not common to all, because most plants stay fixed in one spot. Speech is found in human beings, and flying only in some animals such as birds, bats and many insects. So reproduction is the only feature here that applies to living things in general.
+
+Q 82 | rea | Analogy & Classification
+Select the set in which the numbers are related in the same way as are the numbers of the following sets.
+(NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into their constituent digits. E.g. 13 – Operations on 13 such as adding / subtracting / multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.)
+(7,18,39)
+(3,19,28)
+(1) (16,3,61)
+(2) (23,4,73)
+(3) (4,28,20)
+(4) (10,5,55)
+= 2
+~ The rule is: first number × 3 + second number = third number. In (7, 18, 39), 7 × 3 + 18 = 21 + 18 = 39. In (3, 19, 28), 3 × 3 + 19 = 9 + 19 = 28. Now test the options. (16, 3): 48 + 3 = 51, not 61. (23, 4): 69 + 4 = 73, which matches. (4, 28): 12 + 28 = 40, not 20. (10, 5): 30 + 5 = 35, not 55. So (23, 4, 73) follows the same rule.
+
+Q 83 | comp | Computer Basics & Hardware
+The abbreviation BIOS stands for:
+(1) Basic Input/Output System
+(2) Binary Input/Output Storage
+(3) Basic Internal Output Software
+(4) Board Information Operating Setup
+= 1
+~ BIOS stands for Basic Input/Output System. It is firmware stored in a non-volatile memory chip on the motherboard. When the computer is switched on, the BIOS runs first: it checks the hardware through the Power-On Self-Test (POST) and then starts loading the operating system from the storage device. In many newer computers this work is done by UEFI. The other three options are made-up expansions that only look similar to the real one.
+
+Q 84 | qa | Data Interpretation & Statistics
+If the median of a data is 77.74 less than its mode, then the median of the data exceeds its mean by _______. (Use the empirical formula to find the answer)
+(1) 37.09
+(2) 44.11
+(3) 35.13
+(4) 38.87
+= 4
+~ The empirical formula is Mode = 3 × Median − 2 × Mean. Subtract the median from both sides: Mode − Median = 2 × Median − 2 × Mean = 2 × (Median − Mean). The median is 77.74 less than the mode, so Mode − Median = 77.74. Therefore 2 × (Median − Mean) = 77.74, which gives Median − Mean = 77.74/2 = 38.87. So the median exceeds the mean by 38.87.
+
+Q 85 | qa | Algebra
+How many solutions for given three unknowns are possible to satisfy all these equations?
+−3α + 2β + −5γ = −14
+2α − 3β + 4γ = 10
+α + β + γ = 4
+(1) Unique solution
+(2) Infinite solutions
+(3) No solution
+(4) Two solutions
+= 2
+~ Add the first two equations: (−3α + 2α) + (2β − 3β) + (−5γ + 4γ) = −14 + 10, which gives −α − β − γ = −4, or α + β + γ = 4. This is exactly the third equation, so the third equation gives no new information. We really have only two independent equations for three unknowns, and they do not contradict each other. So one unknown can take any value and the other two adjust to it. Hence there are infinite solutions.
+
+Q 86 | qa | Trigonometry & Heights
+If x = a sinθ and y = a cosθ, then find the relation between x, y and a.
+(1) x^2 − y^2 = −a^2
+(2) x^2 − y^2 = a^2
+(3) x^2 + y^2 = −a^2
+(4) x^2 + y^2 = a^2
+= 4
+~ Square both equations: x^2 = a^2 sin^2θ and y^2 = a^2 cos^2θ. Adding them gives x^2 + y^2 = a^2 (sin^2θ + cos^2θ). Since sin^2θ + cos^2θ = 1 for every angle, x^2 + y^2 = a^2. Check with θ = 90°: x = a and y = 0, so x^2 + y^2 = a^2, which is right. The options with x^2 − y^2 fail because the difference depends on θ, and a sum of squares cannot equal −a^2 when a is not zero.
+
+Q 87 | qa | Ratio, Average & Mixtures
+Four years ago from now, the average age of Amit, Bharat and Chitra was 36 years. Six years ago from now, the average age of Amit and Bharat was 30 years. What was the age of Chitra three years ago from now?
+(1) 45 years
+(2) 42 years
+(3) 40 years
+(4) 43 years
+= 1
+~ Four years ago the total age of the three was 36 × 3 = 108 years. Each has grown 4 years since then, so their present total is 108 + 12 = 120 years. Six years ago the total age of Amit and Bharat was 30 × 2 = 60 years, so their present total is 60 + 12 = 72 years. Chitra's present age is 120 − 72 = 48 years. Three years ago Chitra was 48 − 3 = 45 years old.
+
+Q 88 | rea | Miscellaneous Reasoning
+This question is based on the five, three-digit numbers given below.
+(Left) 564 487 769 478 546 (Right)
+(Example- 697 – First digit = 6, second digit = 9 and third digit = 7)
+NOTE - All operations to be done from left to right.
+What will be the resultant if the second digit of the second highest number is added to the third digit of the lowest number?
+(1) 10
+(2) 11
+(3) 12
+(4) 14
+= 4
+~ Arrange the numbers from highest to lowest: 769, 564, 546, 487, 478. The second highest number is 564, and its second digit is 6. The lowest number is 478, and its third digit is 8. Adding them gives 6 + 8 = 14. Take care not to use 487 as the lowest number or 546 as the second highest, as these are the usual slips. So the answer is 14.
+
+Q 89 | rea | Analogy & Classification
+Based on the English alphabetical order, three of the following four are alike in a certain way and thus form a group. Which is the one that does not belong to that group?
+(Note: The odd one out is not based on the number of consonants/vowels or their position in the letter cluster)
+(1) PMJ
+(2) LIF
+(3) URQ
+(4) ZWT
+= 3
+~ Look at the gap between the letters, using their positions in the alphabet. In PMJ, P(16) − 3 = M(13) and M − 3 = J(10). In LIF, L(12) − 3 = I(9) and I − 3 = F(6). In ZWT, Z(26) − 3 = W(23) and W − 3 = T(20). So each step is −3. In URQ, U(21) − 3 = R(18), but R − 1 = Q(17), so the second step is −1 instead of −3. URQ is the odd one out.
+
+Q 90 | qa | Number System & Simplification
+What is the maximum value that must be assigned to A so that the 8-digit number 588A9792 is divisible by 4?
+(1) 5
+(2) 7
+(3) 6
+(4) 9
+= 4
+~ A number is divisible by 4 when the number formed by its last two digits is divisible by 4. In 588A9792 the last two digits are 92, and 92 ÷ 4 = 23 exactly. So the number is divisible by 4 whatever digit A is, because A stands in the ten-thousands place and does not affect the test. A can be any digit from 0 to 9, and the greatest of these is 9.
+
+Q 91 | ih | Art & Culture
+Which folk music form of Uttar Pradesh is traditionally sung during the monsoon season by women?
+(1) Kajri
+(2) Bhatiali
+(3) Lavani
+(4) Maang
+= 1
+~ Kajri (Kajari) is a folk song form of Uttar Pradesh, linked specially with Mirzapur and Varanasi. Women sing it in the rainy months of Sawan and Bhadon, often while on swings, and its songs speak of dark clouds, rain and longing for the beloved. Bhatiali is the song of the boatmen of Bengal. Lavani is a song and dance form of Maharashtra. The similar-sounding Maand is a singing style of Rajasthan. So Kajri is correct.
+
+Q 92 | sci | Chemistry
+Who is credited with the discovery of the electron?
+(1) Albert Einstein
+(2) Ernest Rutherford
+(3) J.J. Thomson
+(4) Marie Curie
+= 3
+~ J.J. Thomson discovered the electron in 1897 through his experiments with cathode rays. He showed that the rays are made of negatively charged particles much lighter than an atom, and he received the Nobel Prize in Physics in 1906. Ernest Rutherford discovered the atomic nucleus through the gold foil experiment. Albert Einstein is known for the theory of relativity and for explaining the photoelectric effect. Marie Curie worked on radioactivity and discovered polonium and radium with Pierre Curie.
+
+Q 93 | cur | National
+In December 2025, which existing Act does the Viksit Bharat—Guarantee for Rozgar and Ajeevika Mission (Gramin) (VB—G RAM G) Bill, 2025 seek to replace?
+(1) Life Insurance Corporation Act, 1956
+(2) Insurance Regulatory and Development Authority Act, 1999
+(3) Mahatma Gandhi National Rural Employment Guarantee Act, 2005
+(4) Insurance Act, 1938
+= 3
+~ The name of the Bill gives the clue: "Guarantee for Rozgar" and "Gramin" point to guaranteed employment in rural areas. The Bill, brought in Parliament in December 2025, seeks to replace the Mahatma Gandhi National Rural Employment Guarantee Act (MGNREGA), 2005. MGNREGA guaranteed 100 days of wage work a year to a rural household, while the new Bill provides for 125 days. The other three Acts deal with life insurance, the insurance regulator and the insurance business, not with rural employment.
+
+Q 94 | qa | Time, Work, Speed & Distance
+If 6 machines can manufacture 480 components in 8 hours, how many components can 10 machines manufacture in 12 hours, assuming all machines work at the same constant rate?
+(1) 1200
+(2) 1000
+(3) 1440
+(4) 900
+= 1
+~ First find what one machine makes in one hour. Six machines working for 8 hours give 6 × 8 = 48 machine-hours, and they make 480 components, so the rate is 480/48 = 10 components per machine per hour. Ten machines working for 12 hours give 10 × 12 = 120 machine-hours. The number of components is 120 × 10 = 1200. So 10 machines can manufacture 1200 components in 12 hours.
+
+Q 95 | eco | Planning, Growth & Budget
+What is rural development concerned with?
+(1) Improvement of foreign trade relations
+(2) Expansion of industrial zones
+(3) Economic growth and social justice
+(4) Development of metropolitan areas
+= 3
+~ Rural development means improving the life of people in villages. It aims at economic growth, through better farming, jobs, roads, credit and other facilities, and also at social justice, so that the poor, small farmers, landless workers and women share in the gains. Foreign trade relations concern dealings with other countries. Industrial zones are a part of industrial policy, and metropolitan areas come under urban development. So economic growth with social justice describes rural development best.
+
+Q 96 | geo | Indian Geography
+Which of the following countries serves as India's gateway to the ASEAN region by being the only ASEAN nation sharing a land boundary with India?
+(1) Bhutan
+(2) Myanmar
+(3) Nepal
+(4) Bangladesh
+= 2
+~ Myanmar is the only member of ASEAN (Association of Southeast Asian Nations) that shares a land border with India, so it is called India's gateway to the region. The border touches four Indian states: Arunachal Pradesh, Nagaland, Manipur and Mizoram. Myanmar is also important for India's Act East Policy and for the India-Myanmar-Thailand Trilateral Highway. Bhutan, Nepal and Bangladesh also share land borders with India, but they are members of SAARC and not of ASEAN.
+
+Q 97 | rea | Miscellaneous Reasoning
+This question is based on the five, three-digit numbers given below.
+(Left) 412 368 457 283 396 (Right)
+(Example- 697 – First digit = 6, second digit = 9 and third digit = 7)
+NOTE - All operations to be done from left to right.
+What will be the resultant if third digit of the highest number is added to the second digit of lowest number ?
+(1) 11
+(2) 15
+(3) 13
+(4) 9
+= 2
+~ Arrange the numbers from highest to lowest: 457, 412, 396, 368, 283. The highest number is 457, and its third digit is 7. The lowest number is 283, and its second digit is 8. Adding the two digits gives 7 + 8 = 15. Remember that the first digit is counted from the left, so the third digit of 457 is 7 and not 4. So the answer is 15.
+
+Q 98 | rea | Syllogism & Statements
+In this question, a question is followed by two statements numbered (I) and (II). You have to decide whether the data provided in the statements are sufficient to answer the question. Read both the statements and decide the appropriate answer.
+Q. Anita, Bhavna, Charu, Deepa, and Esha, each scored different marks. Who scored the lowest marks?
+(I) Bhavna scored more than Anita but less than Charu.
+(II) Deepa scored more than Anita but less than Bhavna.
+(1) Both statements I and II together (and not statement I alone or statement II alone) are sufficient to answer the question
+(2) Both statements I and II together are NOT sufficient to answer the question
+(3) Data in Statement II alone is sufficient to answer the question while data in Statement I is not
+(4) Data in Statement I alone is sufficient to answer the question while data in Statement II is not
+= 2
+~ Statement I gives Charu > Bhavna > Anita. Statement II gives Bhavna > Deepa > Anita. Putting them together, Charu > Bhavna > Deepa > Anita. So Anita is the lowest among these four. But neither statement says anything about Esha. Esha may have scored less than Anita or more than her, so the lowest scorer can be either Anita or Esha. As the answer cannot be fixed even with both statements, they are not sufficient together.
+
+Q 99 | comp | Software & Operating Systems
+Maria wants to manage startup programs and services that run automatically when Windows 11 starts. Which Windows utility provides dedicated "Startup" and "Services" tabs for this purpose?
+(1) System Restore
+(2) Windows Defender
+(3) MSConfig
+(4) Disk Cleanup
+= 3
+~ MSConfig, the System Configuration utility, is opened by typing msconfig in the Run box (Windows + R). Its window has the tabs General, Boot, Services, Startup and Tools. The Services tab lets the user turn services on or off, and in Windows 11 the Startup tab gives a link to Task Manager, where startup programs are managed. System Restore takes the system back to an earlier restore point, Windows Defender protects against malware, and Disk Cleanup removes unneeded files.
+
+Q 100 | rea | Series
+Which of the given letter-number clusters will replace the question mark (?) in the following series to make it logically complete?
+LEF 11 ATU 22 PIJ 33 EXY 44 ?
+(1) TMN 55
+(2) JDY 56
+(3) LIE 55
+(4) KGO 66
+= 1
+~ Each letter moves 15 places forward in the alphabet, starting again from A after Z. First letters: L(12) → A → P → E → T. Second letters: E(5) → T → I → X → M. Third letters: F(6) → U → J → Y → N. So the next letter group is TMN. The numbers rise by 11 each time: 11, 22, 33, 44, 55. Hence the missing term is TMN 55. Option LIE 55 has the right number but the wrong letters.

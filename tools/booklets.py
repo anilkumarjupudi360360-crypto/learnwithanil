@@ -41,7 +41,7 @@ SERIES = {'ap-police-si': {'a2023s1': 'A', 'a2023s2': 'C'}, 'ap-police-constable
           'appsc-eo': {'e2025a': 'A', 'e2025b': 'A'}, 'tnpsc-group-4': {'t24': 'A', 't22': 'A'},
           'karnataka-fda-sda': {'f11g': 'A1', 'f11k': 'A1', 's25g': 'B1', 's25k': 'A1', 'k22g': 'A1', 'k22k': 'A1', 'e26g': 'A1', 'e26k': 'A1', 'd21g': 'A1', 'd21k': 'A1', 'l23g': 'A1', 'l23k': 'A1'}, 'karnataka-gpstr': {'g22g': '1A'},
           'karnataka-police-si': {'kpc21': 'D', 'kpc20': 'A', 'kpc19': 'C', 'kpc17': 'B'},
-          'kpsc-kas': {'kas26p1': 'H', 'kas26p2': 'N', 'kas24p1': 'B', 'kas24p2': 'P'}}
+          'kpsc-kas': {'kas26p1': 'H', 'kas26p2': 'N', 'kas24p1': 'B', 'kas24p2': 'P', 'kas17p1': 'A', 'kas17p2': 'A', 'kas15p1': 'A', 'kas15p2': 'A'}}
 # Papers whose PDF is the board's ORIGINAL booklet, not a typeset one (Anil, 16 Nov 2026: "no need to upload like this... upload the original ones...
 # just add our brand (at bottom of every page or something like that) on the original and upload... no need to use more energy for making new pdfs").
 ORIG_BOARD = {'karnataka-cst': 'NTA'}   # whose paper it is, when that is not the exam's own board

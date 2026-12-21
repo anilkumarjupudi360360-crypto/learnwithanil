@@ -85,8 +85,9 @@
       ]
     },
     "rrb-ntpc": {
-      "updated": "14 December 2026",
+      "updated": "21 December 2026",
       "faqs": [
+        ["Are there RRB NTPC papers of the 2020-21 exam?", "Yes. Besides the 2025 and 2026 shifts, this page has two CBT-1 papers of CEN 01/2019: 28 December 2020, Shift 1 (the first shift of that exam) and 8 January 2021, Shift 1. In that exam graduate and undergraduate posts shared one CBT-1, with the same pattern as now."],
         [
           "What is the RRB NTPC exam pattern?",
           "CBT-1: 100 questions in 90 minutes (General Awareness 40, Mathematics 30, General Intelligence & Reasoning 30). CBT-2: 120 questions in 90 minutes (50, 35 and 35). One-third of a mark is cut for each wrong answer. The RRB NTPC syllabus and exam pattern page has the details and the questions per subject in these papers."
@@ -94,8 +95,11 @@
       ]
     },
     "kpsc-kas": {
-      "updated": "14 December 2026",
+      "updated": "21 December 2026",
+      "own_answers": true,
+      "answers": "For 2026, December 2024 and 2017, yes: they follow KPSC's key answers (final key of 26 November 2026; key as revised on 30 January 2025; the 2017 key chart with the changes of KPSC's revised key). KPSC's key for the two papers of 19 April 2015 could not be obtained, so Learn with Anil worked those answers out and checked them a second time; doubtful ones are marked in the explanations.",
       "faqs": [
+        ["Which years of KPSC KAS prelims papers are here?", "Four prelims, Paper-I and Paper-II of each: 15 November 2026 (the 2026-27 notification), 29 December 2024 (the re-exam of the 2023-24 notification), 20 August 2017, and 19 April 2015 (the 2014 notification). The prelims of 27 August 2024, which was cancelled and held again, is not on the site."],
         ["Do KPSC KAS prelims marks count in the final selection?", "No. The prelims (Paper-I and Paper-II, 200 marks each) only screens candidates for the Main exam. The final merit is made from the Main exam (1,250 marks) and the personality test (25 marks), as in KPSC's notification of 31 July 2026."],
         ["Is there negative marking in the KPSC KAS prelims?", "Yes. A quarter of a question's marks is deducted for each wrong answer (KPSC notification of 31 July 2026)."]
       ]
@@ -183,8 +187,9 @@
       ]
     },
     "ugc-net": {
-      "updated": "15 December 2026",
+      "updated": "21 December 2026",
       "name": "UGC NET",
+      "answers": "Yes. The papers from October 2022 follow NTA's final answer key (questions that could not be matched to it by Question ID were checked one by one), and the papers of January 2017, November 2017 and July 2018 follow the final keys of CBSE, which conducted the exam then.",
       "faqs": [
         ["When is UGC NET December 2026?", "The computer-based exam runs from 14 December 2026, in 87 subjects (NTA's Information Bulletin for UGC-NET December 2026). It is one 3-hour sitting: Paper 1 (50 questions, 100 marks) and Paper 2 (100 questions, 200 marks), with no negative marking."],
         ["Why are only Paper 1 and Political Science on this page?", "Paper 1 (teaching and research aptitude) is common to every subject, so its previous papers help every UGC NET candidate. Of the Paper 2 subjects, Learn with Anil has Political Science (code 02) so far."]
