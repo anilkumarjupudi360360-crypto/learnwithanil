@@ -2182,6 +2182,7 @@ TGL_PAPERS = [
   _tgl('tl25a', 2025, '3-year LLB', 'Shift 1', '6 June 2025', 'టీజీ లాసెట్ 2025 — మూడేళ్ల ఎల్‌ఎల్‌బీ (షిఫ్ట్ 1)'),
   _tgl('tl25b', 2025, '3-year LLB', 'Shift 2', '6 June 2025', 'టీజీ లాసెట్ 2025 — మూడేళ్ల ఎల్‌ఎల్‌బీ (షిఫ్ట్ 2)'),
   _tgl('tl25c', 2025, '5-year LLB', '', '6 June 2025', 'టీజీ లాసెట్ 2025 — ఐదేళ్ల ఎల్‌ఎల్‌బీ'),
+  _tgl('tl24a', 2024, '3-year LLB', 'Shift 1', '3 June 2024', 'టీజీ లాసెట్ 2024 — మూడేళ్ల ఎల్‌ఎల్‌బీ (షిఫ్ట్ 1)'),
 ]
 APL_SUBJECTS = [
   ('law', 'Aptitude for the Study of Law', 'legal-aptitude', ['Constitutional Law', 'Contracts & Torts', 'Criminal Law', 'Legal Reasoning & Maxims', 'Legal Awareness & Other Laws']),
@@ -2211,7 +2212,7 @@ def FAQ_APL(total, npapers):
 def FAQ_TGL(total, npapers):
     return [
       ('Where are the TG LAWCET previous year question papers?',
-       f'This page has {npapers} TG LAWCET papers (2026 and 2025, 3-year and 5-year LLB), {total} questions in English and Telugu with the official key and '
+       f'This page has {npapers} TG LAWCET papers (2026, 2025 and 2024, 3-year and 5-year LLB), {total} questions in English and Telugu with the official key and '
        'an explanation for each. TGCHE shows the master question papers with the preliminary key on lawcet.tgche.ac.in only during the objection period.'),
       ('What is the TG LAWCET exam pattern?',
        '120 multiple-choice questions in 90 minutes, 1 mark each, no negative marking: General Knowledge & Mental Ability 30, Current Affairs 30 and Aptitude '
@@ -6144,15 +6145,15 @@ def exam_confs():
            te_name='టీజీ లాసెట్', te_paper='ప్రశ్నాపత్రం', subj_te=APL_SUBJ_TE,
            title='TG LAWCET (TS LAWCET) Previous Year Question Papers with Answers – 2026, 2025 3-Year & 5-Year LLB, English & Telugu | Learn with Anil',
            h1='TG LAWCET previous year question papers <em>with answers.</em>',
-           l2line='టీజీ లాసెట్ (టీఎస్ లాసెట్) 2026, 2025 ప్రశ్నాపత్రాలు (మూడేళ్ల, ఐదేళ్ల ఎల్‌ఎల్‌బీ) అధికారిక కీ సమాధానాలతో, ప్రతి ప్రశ్నకు వివరణ — తెలుగు, ఇంగ్లీష్‌లో.',
+           l2line='టీజీ లాసెట్ (టీఎస్ లాసెట్) 2026, 2025, 2024 ప్రశ్నాపత్రాలు (మూడేళ్ల, ఐదేళ్ల ఎల్‌ఎల్‌బీ) అధికారిక కీ సమాధానాలతో, ప్రతి ప్రశ్నకు వివరణ — తెలుగు, ఇంగ్లీష్‌లో.',
            aka=('Telangana Law Common Entrance Test (TG LAWCET, earlier TS LAWCET) for admission to 3-year and 5-year LLB courses, conducted by '
                 'Osmania University for TGCHE (Telangana Council of Higher Education).'),
            aka_short='TG LAWCET / TS LAWCET (Telangana law entrance)',
-           desc=lambda t: (f"TG LAWCET (TS LAWCET) previous year question papers: 2026 and 2025 papers (3-year LLB shifts and 5-year LLB) with the official key, "
+           desc=lambda t: (f"TG LAWCET (TS LAWCET) previous year question papers: 2026, 2025 and 2024 papers (3-year LLB shifts and 5-year LLB) with the official key, "
                            f"{t:,} questions in English and Telugu with explanations: GK & Mental Ability, Current Affairs and Aptitude for the Study of Law."),
-           eyebrow='TGCHE · TG LAWCET · 3-year &amp; 5-year LLB · 2026 &amp; 2025',
+           eyebrow='TGCHE · TG LAWCET · 3-year &amp; 5-year LLB · 2026, 2025 &amp; 2024',
            papers_note=("Each paper is the official TG LAWCET master question paper with the preliminary key (the option marked correct there is the answer): "
-                        "the 2025 papers from TGCHE's master question paper PDFs, the 2026 3-year paper from the exam's official question-paper view. "
+                        "the 2025 and 2024 papers from the council's master question paper PDFs (TSCHE in 2024), the 2026 3-year paper from the exam's official question-paper view. "
                         "Every question is in English and Telugu as shown on the exam screen.")),
       dict(id='ap-lawcet', dir='ap-lawcet', src='ap-lawcet', key='ap-law', name='AP LAWCET', short='AP LAWCET', seo='AP LAWCET',
            slugp='ap-lawcet', papers=APL_PAPERS, subjects=APL_SUBJECTS, faq=FAQ_APL, board='APSCHE', l2=L2_TE, pb='/ap-lawcet/',
