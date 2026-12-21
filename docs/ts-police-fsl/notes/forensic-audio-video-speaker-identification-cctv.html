@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Forensic Audio &amp; Video, Speaker ID, CCTV | TG FSL Notes</title>
+<meta name="description" content="Short notes on sampling, Nyquist, bit depth, codecs, speaker identification, spectrograms, ENF analysis, tampering detection, enhancement and CCTV/DVR forensics.">
+<link rel="canonical" href="https://learnwithanil.in/ts-police-fsl/notes/forensic-audio-video-speaker-identification-cctv.html">
+<meta property="og:type" content="article"><meta property="og:title" content="Forensic Audio &amp; Video, Speaker ID, CCTV | TG FSL Notes"><meta property="og:description" content="Short notes on sampling, Nyquist, bit depth, codecs, speaker identification, spectrograms, ENF analysis, tampering detection, enhancement and CCTV/DVR forensics."><meta property="og:url" content="https://learnwithanil.in/ts-police-fsl/notes/forensic-audio-video-speaker-identification-cctv.html">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=IBM+Plex+Mono:wght@400;500&family=Source+Sans+3:wght@400;600;700&family=Noto+Sans+Telugu:wght@400;600&display=swap">
+<link rel="stylesheet" href="/shared/25c1d498b15b.css">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#1846C7">
+<style>.twa #navSub,.twa [data-act="openpay"],.twa a[href*="buy=pyq"],.twa a[href*="buy=mock"],.twa a[href*="buy=combo"],.twa div.buy:not(#buy),.twa #buy>.price,.twa #buy>ul,.twa #buy>.eyebrow,.twa .note-buy a[target="_blank"],.twa table.plans,.twa h2:has(+table.plans),.twa .twa-hide{display:none!important}</style>
+<script src="/shared/fe0c507dd100.js"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PN0QCDCJBL"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-PN0QCDCJBL");</script>
+<script src="/shared/52eb15fd650b.js"></script>
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Forensic Audio & Video, Speaker ID, CCTV | TG FSL Notes", "description": "Short notes on sampling, Nyquist, bit depth, codecs, speaker identification, spectrograms, ENF analysis, tampering detection, enhancement and CCTV/DVR forensics.", "url": "https://learnwithanil.in/ts-police-fsl/notes/forensic-audio-video-speaker-identification-cctv.html", "isPartOf": {"@type": "WebSite", "name": "Learn with Anil", "url": "https://learnwithanil.in/"}, "author": {"@type": "Person", "name": "Jupudi Anil Kumar", "url": "https://learnwithanil.in/about.html"}, "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://learnwithanil.in/"}, {"@type": "ListItem", "position": 2, "name": "TG FSL (Computers)", "item": "https://learnwithanil.in/ts-police-fsl/"}, {"@type": "ListItem", "position": 3, "name": "Forensic Audio and Video Analysis", "item": "https://learnwithanil.in/ts-police-fsl/notes/forensic-audio-video-speaker-identification-cctv.html"}]}}</script>
+<meta name="keywords" content="forensic audio analysis, nyquist theorem sampling, speaker identification forensic, spectrogram voice, enf analysis 50 hz, video tampering detection, cctv dvr forensics, video enhancement, tgfsl scientific assistant computers, tslprb fsl computer syllabus">
+</head>
+<body>
+<header class="tb"><div class="wrap"><a class="brand" href="/" aria-label="Learn with Anil, all exams"><span class="bm" aria-hidden="true">LA</span><span class="bt"><b>Learn with Anil</b><span>PYQs for every exam</span></span></a><nav class="tbn" aria-label="Main"><a href="/">All Exams</a><a href="/ts-police-si/">TS Police SI</a><a href="/ts-police-si/papers/">Previous Papers</a><a href="/ts-police-si/practice/">Practice</a><a href="/ts-police-si/mock-test.html">Mock Tests</a></nav><a class="hsub" id="hsub" href="/ts-police-si/?buy=pyq" title="One ₹149 payment opens every PYQ, mock test and book on the site for 12 months">Subscribe ₹149</a></div></header>
+<script>try{var P=JSON.parse(localStorage.getItem("lwa-passes-v1")||"{}").all||{};if(P.paid&&P.pyq&&new Date(P.pyq+"T23:59:59+05:30")>=new Date())document.getElementById("hsub").hidden=true;}catch(e){}</script>
+<section class="sh ph" style="--ph:url(/ex-ts-police-si-h.webp)"><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span class="sep" aria-hidden="true">›</span><a href="/ts-police-fsl/">TG FSL (Computers)</a><span class="sep" aria-hidden="true">›</span><span aria-current="page">Forensic Audio and Video Analysis</span></nav><p class="ey">Free notes · TG FSL Computers · Chapter 16</p><h1>Forensic Audio and Video Analysis: TG FSL Computers notes</h1>
+<p class="lede">Short notes for the TSLPRB Forensic Science Laboratory Computers posts: Forensic Audio and Video Analysis. Definitions, tables and model answers.</p><p class="passon" hidden></p></div><p class="sh-cr">Photo: <a href="https://commons.wikimedia.org/wiki/File:James_Street_police_station,_Hyderabad.jpg" target="_blank" rel="noopener">James Street police station, Hyderabad</a>, adbh266, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener license">CC BY-SA 4.0</a></p></section>
+<main class="wrap">
+<link rel="stylesheet" href="/shared/940c708595eb.css"><p class="kn-book">Free notes · TG FSL Scientific Officer / Scientific Assistant (Computers) · Chapter 16 of 16</p><p><b>Forensic audio and video analysis</b> is the scientific examination of recordings to establish authenticity, identify speakers, persons or objects, enhance clarity, and reconstruct events, in a way acceptable to a court.</p>
+
+<h2>1. Digital audio basics</h2>
+<ul>
+<li><b>Sampling</b>: measuring the analogue signal at fixed intervals; sampling rate in Hz (samples per second).</li>
+<li><b>Nyquist theorem</b>: sampling rate must be at least <b>twice the highest frequency</b> in the signal; otherwise <b>aliasing</b> occurs. Nyquist frequency = half the sampling rate.</li>
+<li>Telephone speech: 8 kHz sampling (voice band about 300&ndash;3400 Hz). Audio CD: 44.1 kHz, 16-bit. Video/professional: 48 kHz.</li>
+<li><b>Bit depth</b>: bits per sample; decides dynamic range (about 6 dB per bit; 16-bit &asymp; 96 dB). <b>Quantisation</b> error = noise from rounding.</li>
+<li>Bit rate (uncompressed) = sampling rate &times; bit depth &times; channels; e.g. CD = 44100 &times; 16 &times; 2 = 1411 kbps.</li>
+</ul>
+<table class="rapid">
+<tr><th>Format / codec</th><th>Type</th><th>Remark</th></tr>
+<tr><td>WAV (PCM), AIFF</td><td>Uncompressed</td><td>Best for analysis; working copies saved as WAV</td></tr>
+<tr><td>FLAC</td><td>Lossless compression</td><td>Exact original recoverable</td></tr>
+<tr><td>MP3, AAC, WMA, Opus</td><td>Lossy</td><td>Removes data; repeated saving leaves double-compression traces</td></tr>
+<tr><td>AMR</td><td>Lossy speech codec</td><td>Common in mobile call recordings</td></tr>
+<tr><td>H.264 (AVC), H.265 (HEVC)</td><td>Lossy video codecs</td><td>Common in phones and CCTV; use I, P, B frames</td></tr>
+<tr><td>MP4, MOV, AVI, MKV</td><td>Containers</td><td>Hold audio + video streams + metadata</td></tr>
+</table>
+
+<h2>2. Speaker identification</h2>
+<ul>
+<li>Compares a <b>questioned</b> recording with <b>specimen</b> (control) voice samples of a suspect. Specimen should match in text, language, channel (phone/mic) and speaking style.</li>
+<li><b>Auditory-perceptual</b>: trained examiner listens for accent, dialect, pronunciation, speech defects.</li>
+<li><b>Spectrographic</b> (voiceprint, popularised by L.G. Kersta, 1962): compares formants and patterns of same words.</li>
+<li><b>Acoustic-phonetic</b>: measures fundamental frequency (pitch, F0), formants F1&ndash;F3, speaking rate.</li>
+<li><b>Automatic Speaker Recognition (ASR)</b>: features like MFCC; models GMM, i-vector, x-vector; result given as <b>likelihood ratio</b>.</li>
+<li>Text-dependent (same words) vs text-independent (any speech). Verification = 1:1 claim check; identification = 1:N.</li>
+<li>Specimen voice samples can be directed by a Magistrate under <b>BNSS 2023 s.349</b>.</li>
+</ul>
+<p><b>Spectrogram</b>: a picture of sound &ndash; x-axis time, y-axis frequency, darkness/colour shows intensity. Shows formants, pitch harmonics, noise, edits and clicks.</p>
+
+<h2>3. Authenticity and tampering detection</h2>
+<table class="rapid">
+<tr><th>Check</th><th>What it reveals</th></tr>
+<tr><td>Critical listening &amp; waveform</td><td>Abrupt cuts, clicks, change in background noise or room sound</td></tr>
+<tr><td>Spectrogram analysis</td><td>Discontinuities, inserted segments, gaps</td></tr>
+<tr><td>ENF analysis</td><td>Electrical Network Frequency hum (50 Hz in India, 60 Hz in USA) is recorded unknowingly; its small variations are matched with grid records to verify date/time and find cuts/splices</td></tr>
+<tr><td>Metadata &amp; file structure</td><td>Device make/model, creation dates, encoder software, header vs device's normal format</td></tr>
+<tr><td>Compression analysis</td><td>Double compression indicates re-saving/editing</td></tr>
+<tr><td>Video frame analysis</td><td>Frame deletion/duplication/insertion, copy-move forgery, GOP structure breaks, timestamp jumps</td></tr>
+<tr><td>Source camera identification</td><td>PRNU (sensor pattern noise) links video/image to a specific camera</td></tr>
+</table>
+<p><b>Deepfakes</b> (AI-made face/voice) are checked for lip-sync errors, blinking, lighting, boundary artefacts and spectral anomalies in voice.</p>
+
+<h2>4. Video forensics and enhancement</h2>
+<ul>
+<li><b>Frame rate</b>: frames per second (fps); PAL 25 fps (India), NTSC 29.97 fps. CCTV often records at low fps to save space, so fast actions may be missed.</li>
+<li><b>Resolution</b> and compression limit detail; enhancement cannot create detail that was never captured.</li>
+<li>Enhancement techniques: brightness/contrast, sharpening, noise reduction, frame averaging, deinterlacing, stabilisation, motion deblur, perspective correction, zoom with interpolation.</li>
+<li>Audio enhancement: noise reduction, filtering (high-pass, notch for hum), equalisation, level normalisation.</li>
+<li>Rules: work on a verified copy, record every step (reproducible), never add or remove content; report hash of original.</li>
+<li><b>Photogrammetry</b>: height/speed estimation from video using known reference objects.</li>
+</ul>
+
+<h2>5. CCTV / DVR forensics</h2>
+<ul>
+<li>DVR (analogue cameras) and NVR (IP cameras) store video on internal HDD, often in a <b>proprietary file system/format</b>.</li>
+<li>Note DVR clock time vs actual time (time offset) before export &ndash; photograph the screen with a reference clock.</li>
+<li>Export native files with player software; prefer native over screen recording. If system is damaged, image the HDD and use specialised tools to recover.</li>
+<li>Retention is short (overwritten in days), so collect footage early.</li>
+<li>Footage is electronic record: certificate under <b>Bharatiya Sakshya Adhiniyam 2023 s.63</b> with hash values.</li>
+<li>Tools: Amped FIVE (video enhancement), Magnet DVR Examiner, iZotope RX and Adobe Audition (audio), Praat (phonetics), MediaInfo, FFmpeg/ffprobe, ExifTool (metadata).</li>
+</ul>
+
+<div class="note"><b>Remember</b><ul>
+<li>Nyquist: sampling rate &ge; 2 &times; highest frequency; else aliasing.</li>
+<li>CD audio 44.1 kHz / 16-bit; telephone 8 kHz.</li>
+<li>About 6 dB dynamic range per bit; 16-bit &asymp; 96 dB.</li>
+<li>Mains frequency in India = 50 Hz (ENF analysis).</li>
+<li>Spectrogram: time vs frequency vs intensity.</li>
+<li>PRNU identifies the source camera.</li>
+<li>PAL = 25 fps; NTSC = 29.97 fps.</li>
+<li>Always analyse a hash-verified copy in uncompressed format.</li>
+</ul></div>
+
+<h2>Model questions</h2>
+<details><summary>Q1. Explain sampling, Nyquist theorem and bit depth in digital audio. (5 marks)</summary>
+<ul>
+<li>Sampling converts continuous signal into discrete values at fixed intervals.</li>
+<li>Nyquist: fs &ge; 2 fmax; below this, aliasing distorts signal.</li>
+<li>Examples: telephone 8 kHz, CD 44.1 kHz.</li>
+<li>Bit depth = bits per sample; more bits, more dynamic range (~6 dB/bit), less quantisation noise.</li>
+<li>Bit rate = fs &times; bit depth &times; channels (CD 1411 kbps).</li>
+</ul></details>
+<details><summary>Q2. Describe the methods of forensic speaker identification. (5 marks)</summary>
+<ul>
+<li>Questioned vs specimen samples recorded in similar conditions.</li>
+<li>Auditory: accent, dialect, voice quality, speech habits.</li>
+<li>Spectrographic/acoustic: formants, pitch (F0), speaking rate.</li>
+<li>Automatic: MFCC features, GMM/i-vector/x-vector models; likelihood ratio output.</li>
+<li>Limitations: noise, channel mismatch, disguise, short samples.</li>
+</ul></details>
+<details><summary>Q3. What is ENF analysis? How does it help authenticate a recording? (5 marks)</summary>
+<ul>
+<li>Mains power hum (50 Hz India) gets embedded in recordings near power lines or mains-powered devices.</li>
+<li>Grid frequency varies slightly and uniquely over time.</li>
+<li>Extracted ENF is matched with grid reference database.</li>
+<li>Confirms date/time of recording.</li>
+<li>Breaks or jumps in ENF pattern show edits, deletions or insertions.</li>
+</ul></details>
+<details><summary>Q4. Explain the procedure for collecting and examining CCTV/DVR footage. (5 marks)</summary>
+<ul>
+<li>Act fast before overwrite; document DVR make/model, camera list.</li>
+<li>Record time offset against a reference clock.</li>
+<li>Export in native format with player; or seize/image the HDD with write blocker.</li>
+<li>Hash and maintain chain of custody; BSA 2023 s.63 certificate.</li>
+<li>Analyse on copy: playback, enhancement, frame analysis, tampering checks.</li>
+</ul></details>
+<details><summary>Q5. How is tampering in a video recording detected? (5 marks)</summary>
+<ul>
+<li>Metadata and container structure compared with genuine samples from the same device.</li>
+<li>Frame-level checks: duplicated/missing frames, timestamp jumps, GOP breaks.</li>
+<li>Double compression artefacts show re-encoding.</li>
+<li>Copy-move and splicing detection; PRNU mismatch for inserted parts.</li>
+<li>Audio track: ENF and background noise continuity.</li>
+</ul></details><h2>Quick-check MCQs</h2><div class="kn-q"><b>1.</b> To record a signal with highest frequency 4 kHz without aliasing, the minimum sampling rate is:<ol><li>4 kHz</li><li>8 kHz</li><li>16 kHz</li><li>44.1 kHz</li></ol><details><summary>Show answer</summary><p><b>Answer: (2) 8 kHz</b>. Nyquist: at least twice the highest frequency.</p></details></div><div class="kn-q"><b>2.</b> The ENF used for authenticating recordings in India is:<ol><li>50 Hz</li><li>60 Hz</li><li>25 Hz</li><li>100 Hz</li></ol><details><summary>Show answer</summary><p><b>Answer: (1) 50 Hz</b>. Indian power grid runs at 50 Hz.</p></details></div><div class="kn-q"><b>3.</b> A spectrogram displays:<ol><li>Amplitude vs time only</li><li>Frequency vs time with intensity</li><li>Phase vs frequency</li><li>Bit rate vs file size</li></ol><details><summary>Show answer</summary><p><b>Answer: (2) Frequency vs time with intensity</b>. It shows time, frequency and intensity together.</p></details></div><div class="kn-q"><b>4.</b> Which technique links a video to a specific camera sensor?<ol><li>ENF</li><li>MFCC</li><li>PRNU</li><li>GOP</li></ol><details><summary>Show answer</summary><p><b>Answer: (3) PRNU</b>. Photo Response Non-Uniformity is a unique sensor noise pattern.</p></details></div><div class="kn-q"><b>5.</b> The standard sampling rate of audio CD is:<ol><li>8 kHz</li><li>22.05 kHz</li><li>44.1 kHz</li><li>96 kHz</li></ol><details><summary>Show answer</summary><p><b>Answer: (3) 44.1 kHz</b>. CD audio uses 44.1 kHz, 16-bit, stereo.</p></details></div><div class="kn-cta"><b>About the exam.</b> TSLPRB selects on 100 marks: 70 marks weightage for your academics and FSL experience, and a 30-mark written exam, one descriptive paper of one hour. Write short, pointed answers: a definition, key points, a table or diagram. <br><a class="btn" href="/ts-police-fsl/">All TG FSL notes &amp; syllabus</a> <a class="btn" href="https://www.tgprb.in/FSL_PDF/FSL%20Notification.pdf">Official notification (PDF)</a> <a class="btn" href="/ts-police-si/">TS Police SI</a></div><div class="kn-nav"><a href="ethical-hacking-vapt-cryptography-aes-rsa.html">← Ch 15: Ethical Hacking and Cryptography</a><a href="../">All chapters</a><span></span></div>
+</main>
+<footer><div class="wrap"><p style="margin:0 0 8px"><b>Learn with Anil</b> · <a href="/">LearnWithAnil.in</a>: previous year questions with answers for every exam.</p><p style="margin:0 0 8px"><a href="/appsc-pyqs.html">All APPSC previous question papers (PYQs)</a> · <a href="/ts-police-pyqs.html">All TS Police previous question papers</a> · <a href="/ap-police-pyqs.html">All AP Police previous question papers</a> · <a href="/exam-notifications.html">All exam notifications 2026</a> · <a href="/appsc-group-2-notification-2026.html">APPSC Group 2 Notification 2026</a> · <a href="/appsc-group-1-notification-2026.html">Group 1 Notification 2026</a> · <a href="/appsc-group-1/">APPSC Group-I</a> · <a href="/appsc-group-2/">APPSC Group-II</a> · <a href="/upsc-prelims/">UPSC Prelims</a> · <a href="/upsc-cse/">UPSC Mains</a> · <a href="/upsc-capf/">UPSC CAPF (AC)</a> · <a href="/upsc-cds/">UPSC CDS</a> · <a href="/upsc-ese/">UPSC ESE (IES) Prelims</a> · <a href="/upsc-nda/">UPSC NDA</a> · <a href="/upsc-epfo/">UPSC EPFO (APFC)</a> · <a href="/ssc-cgl/">SSC CGL</a> · <a href="/ssc-mts/">SSC MTS</a> · <a href="/ssc-chsl/">SSC CHSL</a> · <a href="/ssc-gd-constable/">SSC GD Constable</a> · <a href="/rrb-ntpc/">RRB NTPC</a> · <a href="/rrb-group-d/">RRB Group D</a> · <a href="/rrb-ntpc-2026-notification.html">RRB NTPC 2026 Notification</a> · <a href="/ts-police-si/">TS Police SI</a> · <a href="/ts-police-constable/">TS Police Constable</a> · <a href="/ap-police-si/">AP Police SI</a> · <a href="/ap-police-constable/">AP Police Constable</a> · <a href="/ap-police-si-notification-2026.html">AP Police SI Notification 2026</a> · <a href="/ap-police-constable-notification-2026.html">AP Police Constable Notification 2026</a> · <a href="/rpf-si/">RPF SI</a> · <a href="/rpf-constable/">RPF Constable</a> · <a href="/tnpsc-group-4/">TNPSC Group 4</a> · <a href="/tnpsc-pyqs.html">All TNPSC previous question papers</a> · <a href="/tnpsc-group-4-notification-2026.html">TNPSC Group 4 Notification 2026</a> · <a href="/karnataka-fda-sda/">KEA FDA &amp; SDA (Karnataka)</a> · <a href="/kea-pyqs.html">All KEA previous question papers</a> · <a href="/kea-fda-sda-notification-2026.html">KEA FDA SDA Notification 2026</a> · <a href="/karnataka-fda-sda/faq.html">KEA FDA SDA exam FAQ</a> · <a href="/karnataka-gpstr/">Karnataka GPSTR (Teacher Recruitment)</a> · <a href="/karnataka-cst/">Karnataka CST (Computer Science Teacher)</a> · <a href="/kea-ao-aao/">KEA AO &amp; AAO (Agriculture Officer)</a> · <a href="/karnataka-teacher-recruitment-notification-2026.html">Karnataka Teacher Recruitment 2026</a> · <a href="/karnataka-police-si/">Karnataka Police SI (KSP PSI)</a> · <a href="/karnataka-police-constable/">Karnataka Police Constable</a> · <a href="/karnataka-police-pyqs.html">All Karnataka Police previous question papers</a> · <a href="/kpsc-kas/">KPSC KAS (Gazetted Probationers)</a> · <a href="/kpsc-pyqs.html">All KPSC previous question papers</a> · <a href="/kpsc-kas-notification-2026.html">KPSC KAS Notification 2026</a> · <a href="/mpsc-group-c/">MPSC Group C (Maharashtra)</a> · <a href="/mpsc-pyqs.html">All MPSC previous question papers</a> · <a href="/mpsc-group-c-notification-2026.html">MPSC Group C Notification 2026</a> · <a href="/gsssb-cce/">GSSSB CCE (Gujarat)</a> · <a href="/gsssb-pyqs.html">All GSSSB previous question papers</a> · <a href="/gsssb-cce-notification-2026.html">GSSSB CCE Notification 2026</a> · <a href="/upsssc-inter-level/">UPSSSC Inter Level Mains</a> · <a href="/upsssc-pyqs.html">All UPSSSC previous question papers</a> · <a href="/upsssc-inter-level-notification-2026.html">UPSSSC Inter Level Notification 2026</a> · <a href="/uppsc-ro-aro/">UPPSC RO/ARO</a> · <a href="/uppsc-pyqs.html">All UPPSC previous question papers</a> · <a href="/uppsc-ro-aro-notification-2026.html">UPPSC RO/ARO Notification 2026</a> · <a href="/ukpsc-lower-pcs/">UKPSC Lower PCS (Uttarakhand)</a> · <a href="/ukpsc-pyqs.html">All UKPSC previous question papers</a> · <a href="/ukpsc-lower-pcs-notification-2026.html">UKPSC Lower PCS Notification 2026</a> · <a href="/cg-vyapam-group-2/">CG Vyapam Group 2 (Chhattisgarh)</a> · <a href="/cg-vyapam-pyqs.html">All CG Vyapam previous question papers</a> · <a href="/cg-vyapam-group-2-notification-2026.html">CG Vyapam Group 2 Notification 2026</a> · <a href="/mppsc-state-service/">MPPSC State Service (Madhya Pradesh)</a> · <a href="/mppsc-pyqs.html">All MPPSC previous question papers</a> · <a href="/mpesb-group-4/">MPESB Group-4 (Assistant Grade-3)</a> · <a href="/ap-lawcet/">AP LAWCET (LLB entrance)</a> · <a href="/tg-lawcet/">TG LAWCET (TS LAWCET)</a> · <a href="/bpsc-cce/">BPSC CCE (Bihar)</a> · <a href="/bpsc-pyqs.html">All BPSC previous question papers</a> · <a href="/rajasthan-cet/">Rajasthan CET (Graduation Level)</a> · <a href="/rssb-pyqs.html">All RSSB previous question papers</a> · <a href="/haryana-cet-group-d/">Haryana CET Group D mock tests</a> · <a href="/opsc-aso/">OPSC ASO (Odisha)</a> · <a href="/opsc-pyqs.html">All OPSC previous question papers</a> · <a href="/opsc-aso-notification-2026.html">OPSC ASO Notification 2026</a> · <a href="/olm/">OLM &amp; Mission Shakti (Odisha)</a> · <a href="/osssc-lab-technician/">OSSSC Lab Technician (Odisha)</a> · <a href="/wbpsc-ido/">WBPSC IDO (West Bengal)</a> · <a href="/wbpsc-pyqs.html">All WBPSC previous question papers</a> · <a href="/wbpsc-ido-notification-2026.html">WBPSC IDO Notification 2026</a> · <a href="/dsssb/">DSSSB MTS &amp; JE (Delhi)</a> · <a href="/dsssb-pyqs.html">All DSSSB previous question papers</a> · <a href="/dsssb-mts-je-notification-2026.html">DSSSB MTS &amp; JE Notification 2026</a> · <a href="/jkssb-je-civil/">JKSSB JE Civil (J&amp;K)</a> · <a href="/jkssb-pyqs.html">All JKSSB previous question papers</a> · <a href="/jkssb-je-civil-notification-2026.html">JKSSB JE Civil Notification 2026</a> · <a href="/meghalaya-psc/">Meghalaya PSC</a> · <a href="/meghalaya-psc-pyqs.html">All Meghalaya PSC previous question papers</a> · <a href="/meghalaya-psc-notification-2026.html">Meghalaya PSC Notification 2026</a> · <a href="/rpf-pyqs.html">All RPF previous question papers</a> · <a href="/appsc-amvi/">APPSC AMVI</a> · <a href="/tgpsc-amvi/">TGPSC AMVI</a> · <a href="/tgpsc-mpso-aso/">TGPSC MPSO / ASO mock tests</a> · <a href="/tgpsc-group-1/">TGPSC Group-I</a> · <a href="/tgpsc-group-2/">TGPSC Group-II</a> · <a href="/tg-tet/">TG TET (TS TET)</a> · <a href="/ctet/">CTET (Central TET)</a> · <a href="/appsc-endowment-officer/">APPSC Endowment Officer (EO Grade-III)</a> · <a href="/appsc-eo-grade-3-notification-2026.html">EO Grade-III Notification 2026</a> · <a href="/appsc-analyst-grade-2/">APPSC Analyst Grade-II</a> · <a href="/appsc-assistant-environmental-engineer/">APPSC Assistant Environmental Engineer</a> · <a href="/appsc-assistant-statistical-officer/">APPSC Assistant Statistical Officer (ASO)</a> · <a href="/appsc-forest-range-officer/">APPSC Forest Range Officer (FRO)</a> · <a href="/appsc-hostel-welfare-officer/">APPSC Hostel Welfare Officer (HWO)</a> · <a href="/appsc-supervisor/">APPSC Supervisor Grade-I</a> · <a href="/appsc-panchayat-secretary/">APPSC Panchayat Secretary (Group-III)</a> · <a href="/appsc-forest-section-officer/">APPSC Forest Section Officer (FSO)</a> · <a href="/appsc-forest-beat-officer/">APPSC Forest Beat Officer (FBO)</a> · <a href="/sbi-po/">SBI PO mock tests</a> · <a href="/ibps-so/">IBPS SO mock tests</a> · <a href="/study-material.html">Study material (books)</a> · <a href="/">All exams</a> · <a href="/about.html">About Jupudi Anil Kumar</a> · <a href="/help.html">Help &amp; grievances</a> · <a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a> · <a href="/refund.html">Refunds</a> · <a href="/delivery.html">Delivery</a> · <a href="/contact.html">Contact</a> · <a href="/funders.html">Fund this project</a></p>Questions are from TSLPRB's official question paper and answers from TSLPRB's final key. Explanations are by Jupudi Anil Kumar, Learn with Anil (Instagram: @learn_with_anil06). Not affiliated with TSLPRB. Visits are counted with Google Analytics.</div></footer>
+<script src="/shared/e8aa996786b8.js"></script>
+</body>
+</html>

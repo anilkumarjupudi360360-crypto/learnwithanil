@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Network Forensics: Wireshark, Snort, IP Tracing | TG FSL Notes</title>
+<meta name="description" content="Network forensics notes: pcap, NetFlow, firewall/IDS logs, Wireshark and tcpdump, Snort rules, Windows event IDs, IP tracing through NAT, proxy, VPN and Tor.">
+<link rel="canonical" href="https://learnwithanil.in/ts-police-fsl/notes/network-forensics-wireshark-snort-log-analysis.html">
+<meta property="og:type" content="article"><meta property="og:title" content="Network Forensics: Wireshark, Snort, IP Tracing | TG FSL Notes"><meta property="og:description" content="Network forensics notes: pcap, NetFlow, firewall/IDS logs, Wireshark and tcpdump, Snort rules, Windows event IDs, IP tracing through NAT, proxy, VPN and Tor."><meta property="og:url" content="https://learnwithanil.in/ts-police-fsl/notes/network-forensics-wireshark-snort-log-analysis.html">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=IBM+Plex+Mono:wght@400;500&family=Source+Sans+3:wght@400;600;700&family=Noto+Sans+Telugu:wght@400;600&display=swap">
+<link rel="stylesheet" href="/shared/25c1d498b15b.css">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#1846C7">
+<style>.twa #navSub,.twa [data-act="openpay"],.twa a[href*="buy=pyq"],.twa a[href*="buy=mock"],.twa a[href*="buy=combo"],.twa div.buy:not(#buy),.twa #buy>.price,.twa #buy>ul,.twa #buy>.eyebrow,.twa .note-buy a[target="_blank"],.twa table.plans,.twa h2:has(+table.plans),.twa .twa-hide{display:none!important}</style>
+<script src="/shared/fe0c507dd100.js"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PN0QCDCJBL"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-PN0QCDCJBL");</script>
+<script src="/shared/52eb15fd650b.js"></script>
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Network Forensics: Wireshark, Snort, IP Tracing | TG FSL Notes", "description": "Network forensics notes: pcap, NetFlow, firewall/IDS logs, Wireshark and tcpdump, Snort rules, Windows event IDs, IP tracing through NAT, proxy, VPN and Tor.", "url": "https://learnwithanil.in/ts-police-fsl/notes/network-forensics-wireshark-snort-log-analysis.html", "isPartOf": {"@type": "WebSite", "name": "Learn with Anil", "url": "https://learnwithanil.in/"}, "author": {"@type": "Person", "name": "Jupudi Anil Kumar", "url": "https://learnwithanil.in/about.html"}, "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://learnwithanil.in/"}, {"@type": "ListItem", "position": 2, "name": "TG FSL (Computers)", "item": "https://learnwithanil.in/ts-police-fsl/"}, {"@type": "ListItem", "position": 3, "name": "Network Forensics", "item": "https://learnwithanil.in/ts-police-fsl/notes/network-forensics-wireshark-snort-log-analysis.html"}]}}</script>
+<meta name="keywords" content="network forensics, wireshark tcpdump pcap, netflow, snort ids ips, log analysis event id, ip tracing nat vpn tor, cert-in log retention, tgfsl scientific assistant computers, tslprb fsl computer syllabus">
+</head>
+<body>
+<header class="tb"><div class="wrap"><a class="brand" href="/" aria-label="Learn with Anil, all exams"><span class="bm" aria-hidden="true">LA</span><span class="bt"><b>Learn with Anil</b><span>PYQs for every exam</span></span></a><nav class="tbn" aria-label="Main"><a href="/">All Exams</a><a href="/ts-police-si/">TS Police SI</a><a href="/ts-police-si/papers/">Previous Papers</a><a href="/ts-police-si/practice/">Practice</a><a href="/ts-police-si/mock-test.html">Mock Tests</a></nav><a class="hsub" id="hsub" href="/ts-police-si/?buy=pyq" title="One ₹149 payment opens every PYQ, mock test and book on the site for 12 months">Subscribe ₹149</a></div></header>
+<script>try{var P=JSON.parse(localStorage.getItem("lwa-passes-v1")||"{}").all||{};if(P.paid&&P.pyq&&new Date(P.pyq+"T23:59:59+05:30")>=new Date())document.getElementById("hsub").hidden=true;}catch(e){}</script>
+<section class="sh ph" style="--ph:url(/ex-ts-police-si-h.webp)"><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span class="sep" aria-hidden="true">›</span><a href="/ts-police-fsl/">TG FSL (Computers)</a><span class="sep" aria-hidden="true">›</span><span aria-current="page">Network Forensics</span></nav><p class="ey">Free notes · TG FSL Computers · Chapter 10</p><h1>Network Forensics: TG FSL Computers notes</h1>
+<p class="lede">Short notes for the TSLPRB Forensic Science Laboratory Computers posts: Network Forensics. Definitions, tables and model answers.</p><p class="passon" hidden></p></div><p class="sh-cr">Photo: <a href="https://commons.wikimedia.org/wiki/File:James_Street_police_station,_Hyderabad.jpg" target="_blank" rel="noopener">James Street police station, Hyderabad</a>, adbh266, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener license">CC BY-SA 4.0</a></p></section>
+<main class="wrap">
+<link rel="stylesheet" href="/shared/940c708595eb.css"><p class="kn-book">Free notes · TG FSL Scientific Officer / Scientific Assistant (Computers) · Chapter 10 of 16</p><p><b>Network forensics</b> is the capture, recording and analysis of network traffic and network device logs to find the source of an attack or crime and to produce evidence.</p>
+
+<h2>1. Sources of network evidence</h2>
+<table class="rapid">
+<tr><th>Source</th><th>What it gives</th><th>Limitation</th></tr>
+<tr><td>Full packet capture (pcap)</td><td>Complete packets: headers + payload (content)</td><td>Huge storage; encrypted payload (HTTPS) not readable</td></tr>
+<tr><td>NetFlow / IPFIX</td><td>Flow metadata: 5-tuple (src IP, dst IP, src port, dst port, protocol), bytes, packets, start/end time</td><td>No content</td></tr>
+<tr><td>Firewall logs</td><td>Allowed/denied connections, NAT translations</td><td>Only rule-based events</td></tr>
+<tr><td>IDS/IPS alerts</td><td>Attack signatures matched, anomalies</td><td>False positives / negatives</td></tr>
+<tr><td>Server and application logs</td><td>Web access logs, mail logs, authentication logs</td><td>Can be deleted/altered by attacker</td></tr>
+<tr><td>DHCP, DNS, proxy, VPN logs</td><td>Which device had which IP; domains visited; real user behind proxy/VPN</td><td>Short retention if not configured</td></tr>
+</table>
+
+<h2>2. Packet capture</h2>
+<ul>
+<li>NIC must be in <b>promiscuous mode</b> to capture all frames on the segment.</li>
+<li>Capture points on switched networks: <b>SPAN / port mirroring</b> on switch, or a hardware <b>network TAP</b> (passive, no packet loss, preferred for evidence).</li>
+<li><b>libpcap</b> (Linux) / Npcap (Windows) is the capture library. File formats: <b>.pcap</b> and newer <b>.pcapng</b>.</li>
+<li><b>tcpdump</b>: command-line capture. Example: <code>tcpdump -i eth0 -w case1.pcap host 10.0.0.5</code>. Capture filters use BPF syntax (<code>port 80</code>, <code>tcp</code>).</li>
+<li><b>Wireshark</b> (earlier Ethereal): GUI analyser. Display filters: <code>ip.addr == 10.0.0.5</code>, <code>tcp.port == 443</code>, <code>http.request</code>, <code>dns</code>. Features: Follow TCP stream, Export Objects (HTTP files), Statistics &gt; Conversations, Expert info.</li>
+<li>Other tools: tshark (CLI Wireshark), NetworkMiner (extracts files, images, credentials), Zeek (formerly Bro) for logs.</li>
+<li>Hash the pcap file after capture; record time source and time zone.</li>
+</ul>
+
+<h2>3. IDS / IPS</h2>
+<ul>
+<li><b>IDS</b> detects and alerts (passive). <b>IPS</b> sits inline and blocks (active).</li>
+<li><b>NIDS</b> watches network traffic; <b>HIDS</b> watches one host (files, logs).</li>
+<li><b>Signature-based</b>: matches known patterns; fast, misses new (zero-day) attacks. <b>Anomaly-based</b>: compares with normal baseline; detects new attacks, more false positives.</li>
+<li><b>Snort</b>: open-source NIDS/NIPS written by Martin Roesch (1998), now with Cisco. Modes: sniffer, packet logger, NIDS. Rule = header + options:<br><code>alert tcp any any -&gt; 192.168.1.0/24 80 (msg:"Possible attack"; content:"/etc/passwd"; sid:1000001; rev:1;)</code></li>
+<li>Rule actions: alert, log, pass, drop, reject. Suricata is another open-source IDS/IPS (multi-threaded).</li>
+</ul>
+
+<h2>4. Log analysis</h2>
+<ul>
+<li><b>Syslog</b> (UDP 514) collects logs from routers, firewalls, Linux servers on a central server.</li>
+<li><b>Windows Security events</b>: 4624 successful logon, 4625 failed logon, 4720 user account created, 1102 audit log cleared.</li>
+<li><b>Web server logs</b> (Apache/Nginx access.log): client IP, time, request, status code, user-agent; show SQL injection, brute force, directory traversal.</li>
+<li><b>SIEM</b> (e.g. Splunk, ELK, QRadar) correlates logs from many sources on one timeline.</li>
+<li>Always normalise <b>time zones</b> (UTC vs IST = UTC+5:30) and check clock sync (NTP).</li>
+<li>CERT-In directions of 28 April 2022: service providers must keep ICT logs for 180 days in India and report cyber incidents within 6 hours.</li>
+</ul>
+
+<h2>5. IP tracing and anonymity</h2>
+<table class="rapid">
+<tr><th>Item</th><th>Point for investigator</th></tr>
+<tr><td>WHOIS / RIR</td><td>Find ISP/owner of IP; APNIC is the RIR for Asia-Pacific (India)</td></tr>
+<tr><td>ISP request</td><td>Give IP + date + time + time zone (+ source port for CGNAT) to get subscriber; by notice under BNSS s.94 / IT Act</td></tr>
+<tr><td>NAT / CGNAT</td><td>Many users share one public IP; need port and NAT logs</td></tr>
+<tr><td>Proxy</td><td>Server hides client IP; proxy logs show real IP</td></tr>
+<tr><td>VPN</td><td>Encrypted tunnel; IP seen is VPN server; need VPN provider logs</td></tr>
+<tr><td>Tor</td><td>Onion routing via 3 relays (guard, middle, exit); exit node IP only; .onion hidden services</td></tr>
+</table>
+<p>Email tracing: read <b>Received:</b> headers from bottom to top; the lowest trusted one gives the sender's originating server/IP.</p>
+
+<div class="note"><b>Remember</b><ul>
+<li>pcap = full content; NetFlow = metadata (5-tuple) only.</li>
+<li>Network TAP is better than SPAN for evidential capture.</li>
+<li>Wireshark uses display filters; tcpdump uses BPF capture filters.</li>
+<li>IDS alerts; IPS blocks inline.</li>
+<li>Snort is a signature-based open-source NIDS by Martin Roesch.</li>
+<li>Event ID 4625 = failed logon; 1102 = security log cleared.</li>
+<li>Tor uses 3 relays; investigators usually see only the exit node.</li>
+</ul></div>
+
+<h2>Model questions</h2>
+<details><summary>Q1. What are the sources of evidence in network forensics?</summary><ul>
+<li>Full packet capture (pcap) with content.</li>
+<li>NetFlow/IPFIX flow records (who talked to whom, when, how much).</li>
+<li>Firewall, IDS/IPS, proxy, VPN logs.</li>
+<li>Server logs: web, mail, DNS, DHCP, authentication.</li>
+<li>Router/switch logs, ARP and MAC tables; ISP records.</li>
+</ul></details>
+<details><summary>Q2. Explain the use of Wireshark and tcpdump in an investigation.</summary><ul>
+<li>Both use libpcap to capture packets and save as pcap/pcapng.</li>
+<li>tcpdump: command-line, BPF capture filters, suitable for servers.</li>
+<li>Wireshark: GUI, protocol decoding, display filters like ip.addr==x.</li>
+<li>Follow TCP stream, export HTTP objects, conversation statistics.</li>
+<li>Hash pcap, note time zone, keep chain of custody.</li>
+</ul></details>
+<details><summary>Q3. Differentiate IDS and IPS. Explain Snort.</summary><ul>
+<li>IDS: passive, alerts only; IPS: inline, drops/blocks.</li>
+<li>Signature-based vs anomaly-based detection.</li>
+<li>Snort: open-source NIDS/NIPS; modes sniffer, logger, NIDS.</li>
+<li>Rule header (action, protocol, IPs, ports, direction) + options (msg, content, sid).</li>
+<li>Alerts give time, source and target of attack for investigation.</li>
+</ul></details>
+<details><summary>Q4. How do NAT, proxies, VPN and Tor make IP tracing difficult?</summary><ul>
+<li>NAT/CGNAT: many users behind one IP; need port + NAT logs.</li>
+<li>Proxy: target sees proxy IP; obtain proxy logs.</li>
+<li>VPN: encrypted tunnel; need VPN provider records.</li>
+<li>Tor: 3 encrypted relays; only exit node visible.</li>
+<li>Correlate with timestamps, payment, device artefacts and other logs.</li>
+</ul></details>
+<details><summary>Q5. Write a note on log analysis in network forensics.</summary><ul>
+<li>Collect syslog, Windows event logs, web and firewall logs; hash copies.</li>
+<li>Normalise time zones (UTC/IST) and check NTP sync.</li>
+<li>Look for failed logons (4625), new accounts (4720), log clearing (1102).</li>
+<li>Use SIEM for correlation and a single timeline.</li>
+<li>CERT-In 2022: logs kept for 180 days; incidents reported in 6 hours.</li>
+</ul></details><h2>Quick-check MCQs</h2><div class="kn-q"><b>1.</b> Which record type contains only metadata like the 5-tuple and byte counts?<ol><li>pcap</li><li>NetFlow</li><li>Syslog payload</li><li>Memory dump</li></ol><details><summary>Show answer</summary><p><b>Answer: (2) NetFlow</b>. NetFlow records flows without packet content.</p></details></div><div class="kn-q"><b>2.</b> Windows Security Event ID 4625 means:<ol><li>Successful logon</li><li>Account created</li><li>Failed logon</li><li>Log cleared</li></ol><details><summary>Show answer</summary><p><b>Answer: (3) Failed logon</b>. 4625 records an account that failed to log on.</p></details></div><div class="kn-q"><b>3.</b> Snort is primarily a:<ol><li>Disk imager</li><li>Network IDS/IPS</li><li>Password cracker</li><li>Mobile tool</li></ol><details><summary>Show answer</summary><p><b>Answer: (2) Network IDS/IPS</b>. Snort is an open-source signature-based network intrusion detection/prevention system.</p></details></div><div class="kn-q"><b>4.</b> Which device copies network traffic passively without loss and is preferred for evidence?<ol><li>Hub</li><li>SPAN port</li><li>Network TAP</li><li>Proxy</li></ol><details><summary>Show answer</summary><p><b>Answer: (3) Network TAP</b>. A hardware TAP passively copies all traffic, including errors.</p></details></div><div class="kn-q"><b>5.</b> As per CERT-In directions (2022), ICT logs must be retained for:<ol><li>30 days</li><li>90 days</li><li>180 days</li><li>1 year</li></ol><details><summary>Show answer</summary><p><b>Answer: (3) 180 days</b>. The 28 April 2022 directions require 180 days of log retention.</p></details></div><div class="kn-cta"><b>About the exam.</b> TSLPRB selects on 100 marks: 70 marks weightage for your academics and FSL experience, and a 30-mark written exam, one descriptive paper of one hour. Write short, pointed answers: a definition, key points, a table or diagram. <br><a class="btn" href="/ts-police-fsl/">All TG FSL notes &amp; syllabus</a> <a class="btn" href="https://www.tgprb.in/FSL_PDF/FSL%20Notification.pdf">Official notification (PDF)</a> <a class="btn" href="/ts-police-si/">TS Police SI</a></div><div class="kn-nav"><a href="mobile-phone-forensics-imei-imsi-acquisition-tools.html">← Ch 9: Mobile Phone Forensics</a><a href="../">All chapters</a><a href="ipv6-addressing-header-ndp-rfid-nfc.html">Ch 11: IPv6 and RFID →</a></div>
+</main>
+<footer><div class="wrap"><p style="margin:0 0 8px"><b>Learn with Anil</b> · <a href="/">LearnWithAnil.in</a>: previous year questions with answers for every exam.</p><p style="margin:0 0 8px"><a href="/appsc-pyqs.html">All APPSC previous question papers (PYQs)</a> · <a href="/ts-police-pyqs.html">All TS Police previous question papers</a> · <a href="/ap-police-pyqs.html">All AP Police previous question papers</a> · <a href="/exam-notifications.html">All exam notifications 2026</a> · <a href="/appsc-group-2-notification-2026.html">APPSC Group 2 Notification 2026</a> · <a href="/appsc-group-1-notification-2026.html">Group 1 Notification 2026</a> · <a href="/appsc-group-1/">APPSC Group-I</a> · <a href="/appsc-group-2/">APPSC Group-II</a> · <a href="/upsc-prelims/">UPSC Prelims</a> · <a href="/upsc-cse/">UPSC Mains</a> · <a href="/upsc-capf/">UPSC CAPF (AC)</a> · <a href="/upsc-cds/">UPSC CDS</a> · <a href="/upsc-ese/">UPSC ESE (IES) Prelims</a> · <a href="/upsc-nda/">UPSC NDA</a> · <a href="/upsc-epfo/">UPSC EPFO (APFC)</a> · <a href="/ssc-cgl/">SSC CGL</a> · <a href="/ssc-mts/">SSC MTS</a> · <a href="/ssc-chsl/">SSC CHSL</a> · <a href="/ssc-gd-constable/">SSC GD Constable</a> · <a href="/rrb-ntpc/">RRB NTPC</a> · <a href="/rrb-group-d/">RRB Group D</a> · <a href="/rrb-ntpc-2026-notification.html">RRB NTPC 2026 Notification</a> · <a href="/ts-police-si/">TS Police SI</a> · <a href="/ts-police-constable/">TS Police Constable</a> · <a href="/ap-police-si/">AP Police SI</a> · <a href="/ap-police-constable/">AP Police Constable</a> · <a href="/ap-police-si-notification-2026.html">AP Police SI Notification 2026</a> · <a href="/ap-police-constable-notification-2026.html">AP Police Constable Notification 2026</a> · <a href="/rpf-si/">RPF SI</a> · <a href="/rpf-constable/">RPF Constable</a> · <a href="/tnpsc-group-4/">TNPSC Group 4</a> · <a href="/tnpsc-pyqs.html">All TNPSC previous question papers</a> · <a href="/tnpsc-group-4-notification-2026.html">TNPSC Group 4 Notification 2026</a> · <a href="/karnataka-fda-sda/">KEA FDA &amp; SDA (Karnataka)</a> · <a href="/kea-pyqs.html">All KEA previous question papers</a> · <a href="/kea-fda-sda-notification-2026.html">KEA FDA SDA Notification 2026</a> · <a href="/karnataka-fda-sda/faq.html">KEA FDA SDA exam FAQ</a> · <a href="/karnataka-gpstr/">Karnataka GPSTR (Teacher Recruitment)</a> · <a href="/karnataka-cst/">Karnataka CST (Computer Science Teacher)</a> · <a href="/kea-ao-aao/">KEA AO &amp; AAO (Agriculture Officer)</a> · <a href="/karnataka-teacher-recruitment-notification-2026.html">Karnataka Teacher Recruitment 2026</a> · <a href="/karnataka-police-si/">Karnataka Police SI (KSP PSI)</a> · <a href="/karnataka-police-constable/">Karnataka Police Constable</a> · <a href="/karnataka-police-pyqs.html">All Karnataka Police previous question papers</a> · <a href="/kpsc-kas/">KPSC KAS (Gazetted Probationers)</a> · <a href="/kpsc-pyqs.html">All KPSC previous question papers</a> · <a href="/kpsc-kas-notification-2026.html">KPSC KAS Notification 2026</a> · <a href="/mpsc-group-c/">MPSC Group C (Maharashtra)</a> · <a href="/mpsc-pyqs.html">All MPSC previous question papers</a> · <a href="/mpsc-group-c-notification-2026.html">MPSC Group C Notification 2026</a> · <a href="/gsssb-cce/">GSSSB CCE (Gujarat)</a> · <a href="/gsssb-pyqs.html">All GSSSB previous question papers</a> · <a href="/gsssb-cce-notification-2026.html">GSSSB CCE Notification 2026</a> · <a href="/upsssc-inter-level/">UPSSSC Inter Level Mains</a> · <a href="/upsssc-pyqs.html">All UPSSSC previous question papers</a> · <a href="/upsssc-inter-level-notification-2026.html">UPSSSC Inter Level Notification 2026</a> · <a href="/uppsc-ro-aro/">UPPSC RO/ARO</a> · <a href="/uppsc-pyqs.html">All UPPSC previous question papers</a> · <a href="/uppsc-ro-aro-notification-2026.html">UPPSC RO/ARO Notification 2026</a> · <a href="/ukpsc-lower-pcs/">UKPSC Lower PCS (Uttarakhand)</a> · <a href="/ukpsc-pyqs.html">All UKPSC previous question papers</a> · <a href="/ukpsc-lower-pcs-notification-2026.html">UKPSC Lower PCS Notification 2026</a> · <a href="/cg-vyapam-group-2/">CG Vyapam Group 2 (Chhattisgarh)</a> · <a href="/cg-vyapam-pyqs.html">All CG Vyapam previous question papers</a> · <a href="/cg-vyapam-group-2-notification-2026.html">CG Vyapam Group 2 Notification 2026</a> · <a href="/mppsc-state-service/">MPPSC State Service (Madhya Pradesh)</a> · <a href="/mppsc-pyqs.html">All MPPSC previous question papers</a> · <a href="/mpesb-group-4/">MPESB Group-4 (Assistant Grade-3)</a> · <a href="/ap-lawcet/">AP LAWCET (LLB entrance)</a> · <a href="/tg-lawcet/">TG LAWCET (TS LAWCET)</a> · <a href="/bpsc-cce/">BPSC CCE (Bihar)</a> · <a href="/bpsc-pyqs.html">All BPSC previous question papers</a> · <a href="/rajasthan-cet/">Rajasthan CET (Graduation Level)</a> · <a href="/rssb-pyqs.html">All RSSB previous question papers</a> · <a href="/haryana-cet-group-d/">Haryana CET Group D mock tests</a> · <a href="/opsc-aso/">OPSC ASO (Odisha)</a> · <a href="/opsc-pyqs.html">All OPSC previous question papers</a> · <a href="/opsc-aso-notification-2026.html">OPSC ASO Notification 2026</a> · <a href="/olm/">OLM &amp; Mission Shakti (Odisha)</a> · <a href="/osssc-lab-technician/">OSSSC Lab Technician (Odisha)</a> · <a href="/wbpsc-ido/">WBPSC IDO (West Bengal)</a> · <a href="/wbpsc-pyqs.html">All WBPSC previous question papers</a> · <a href="/wbpsc-ido-notification-2026.html">WBPSC IDO Notification 2026</a> · <a href="/dsssb/">DSSSB MTS &amp; JE (Delhi)</a> · <a href="/dsssb-pyqs.html">All DSSSB previous question papers</a> · <a href="/dsssb-mts-je-notification-2026.html">DSSSB MTS &amp; JE Notification 2026</a> · <a href="/jkssb-je-civil/">JKSSB JE Civil (J&amp;K)</a> · <a href="/jkssb-pyqs.html">All JKSSB previous question papers</a> · <a href="/jkssb-je-civil-notification-2026.html">JKSSB JE Civil Notification 2026</a> · <a href="/meghalaya-psc/">Meghalaya PSC</a> · <a href="/meghalaya-psc-pyqs.html">All Meghalaya PSC previous question papers</a> · <a href="/meghalaya-psc-notification-2026.html">Meghalaya PSC Notification 2026</a> · <a href="/rpf-pyqs.html">All RPF previous question papers</a> · <a href="/appsc-amvi/">APPSC AMVI</a> · <a href="/tgpsc-amvi/">TGPSC AMVI</a> · <a href="/tgpsc-mpso-aso/">TGPSC MPSO / ASO mock tests</a> · <a href="/tgpsc-group-1/">TGPSC Group-I</a> · <a href="/tgpsc-group-2/">TGPSC Group-II</a> · <a href="/tg-tet/">TG TET (TS TET)</a> · <a href="/ctet/">CTET (Central TET)</a> · <a href="/appsc-endowment-officer/">APPSC Endowment Officer (EO Grade-III)</a> · <a href="/appsc-eo-grade-3-notification-2026.html">EO Grade-III Notification 2026</a> · <a href="/appsc-analyst-grade-2/">APPSC Analyst Grade-II</a> · <a href="/appsc-assistant-environmental-engineer/">APPSC Assistant Environmental Engineer</a> · <a href="/appsc-assistant-statistical-officer/">APPSC Assistant Statistical Officer (ASO)</a> · <a href="/appsc-forest-range-officer/">APPSC Forest Range Officer (FRO)</a> · <a href="/appsc-hostel-welfare-officer/">APPSC Hostel Welfare Officer (HWO)</a> · <a href="/appsc-supervisor/">APPSC Supervisor Grade-I</a> · <a href="/appsc-panchayat-secretary/">APPSC Panchayat Secretary (Group-III)</a> · <a href="/appsc-forest-section-officer/">APPSC Forest Section Officer (FSO)</a> · <a href="/appsc-forest-beat-officer/">APPSC Forest Beat Officer (FBO)</a> · <a href="/sbi-po/">SBI PO mock tests</a> · <a href="/ibps-so/">IBPS SO mock tests</a> · <a href="/study-material.html">Study material (books)</a> · <a href="/">All exams</a> · <a href="/about.html">About Jupudi Anil Kumar</a> · <a href="/help.html">Help &amp; grievances</a> · <a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a> · <a href="/refund.html">Refunds</a> · <a href="/delivery.html">Delivery</a> · <a href="/contact.html">Contact</a> · <a href="/funders.html">Fund this project</a></p>Questions are from TSLPRB's official question paper and answers from TSLPRB's final key. Explanations are by Jupudi Anil Kumar, Learn with Anil (Instagram: @learn_with_anil06). Not affiliated with TSLPRB. Visits are counted with Google Analytics.</div></footer>
+<script src="/shared/e8aa996786b8.js"></script>
+</body>
+</html>

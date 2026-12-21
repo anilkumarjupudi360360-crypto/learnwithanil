@@ -1,0 +1,68 @@
+{
+ "book": "tgfsl-cs-en",
+ "ch": 5,
+ "slug": "tcp-ip-osi-ports-dns-email-header-tracing",
+ "title": "TCP/IP and Internet Protocols",
+ "seo": "TCP/IP, OSI, Ports, DNS & Email Header Tracing | TG FSL Notes",
+ "desc": "Short notes on OSI vs TCP/IP, IPv4 header, TCP handshake, TCP vs UDP, ports, DNS, HTTP, SMTP/POP3/IMAP, DHCP, ARP and email header tracing for TG FSL exam.",
+ "kw": "tgfsl scientific assistant computers, tslprb fsl computer syllabus, tcp ip notes, osi model, tcp three way handshake, port numbers list, email header tracing, dhcp dora, arp protocol",
+ "body": "<h2>TCP/IP and Internet Protocols</h2>\n<p><b>Definition:</b> TCP/IP is the set of rules (protocol suite) that lets computers on different networks exchange data over the Internet. Every cyber investigation, from email tracing to IP tracking, rests on it.</p>\n\n<h2>1. OSI vs TCP/IP model</h2>\n<table class=\"rapid\">\n<tr><th>OSI layer (7)</th><th>TCP/IP layer (4)</th><th>Data unit</th><th>Examples</th></tr>\n<tr><td>7 Application, 6 Presentation, 5 Session</td><td>Application</td><td>Data / message</td><td>HTTP, DNS, SMTP, FTP, SSH, TLS</td></tr>\n<tr><td>4 Transport</td><td>Transport</td><td>Segment (TCP) / datagram (UDP)</td><td>TCP, UDP</td></tr>\n<tr><td>3 Network</td><td>Internet</td><td>Packet</td><td>IP, ICMP</td></tr>\n<tr><td>2 Data link, 1 Physical</td><td>Network access (link)</td><td>Frame / bits</td><td>Ethernet, Wi-Fi, ARP, MAC address</td></tr>\n</table>\n<ul>\n<li>OSI is a reference (teaching) model by ISO; TCP/IP is the practical model used on the Internet.</li>\n<li><b>Encapsulation:</b> each layer adds its own header as data goes down; the receiver removes them going up.</li>\n<li>Devices: hub/repeater (L1), switch/bridge (L2), router (L3).</li>\n</ul>\n\n<h2>2. IPv4 header</h2>\n<ul>\n<li>Minimum 20 bytes, maximum 60 bytes (with options). Address is 32-bit, written as dotted decimal (e.g. 192.168.1.10).</li>\n<li><b>Key fields:</b> Version (4), IHL, Type of Service/DSCP, Total Length (16 bits, so max packet 65,535 bytes), Identification, Flags (DF, MF), Fragment Offset, <b>TTL</b>, <b>Protocol</b> (1 = ICMP, 6 = TCP, 17 = UDP), Header Checksum, <b>Source IP</b>, <b>Destination IP</b>, Options.</li>\n<li><b>TTL</b> decreases by 1 at each router; at 0 the packet is dropped. Default TTL values (Windows 128, Linux 64) help in OS fingerprinting.</li>\n<li>Private ranges (RFC 1918): 10.0.0.0/8, 172.16.0.0/12, 192.168.0.0/16. These are hidden behind NAT, so the ISP's NAT/CGNAT logs are needed to trace a user.</li>\n</ul>\n\n<h2>3. TCP vs UDP</h2>\n<table class=\"rapid\">\n<tr><th>Feature</th><th>TCP</th><th>UDP</th></tr>\n<tr><td>Connection</td><td>Connection-oriented (handshake)</td><td>Connectionless</td></tr>\n<tr><td>Reliability</td><td>Acknowledgement, retransmission, ordering</td><td>No guarantee</td></tr>\n<tr><td>Header size</td><td>20-60 bytes</td><td>8 bytes</td></tr>\n<tr><td>Flow/congestion control</td><td>Yes (window)</td><td>No</td></tr>\n<tr><td>Used by</td><td>HTTP, HTTPS, SMTP, FTP, SSH</td><td>DNS queries, DHCP, VoIP, streaming, SNMP</td></tr>\n</table>\n<p><b>TCP 3-way handshake:</b> (1) Client sends <b>SYN</b> (seq = x); (2) Server replies <b>SYN-ACK</b> (seq = y, ack = x+1); (3) Client sends <b>ACK</b> (ack = y+1). Connection closes with FIN / ACK exchange (4 steps) or RST. A flood of SYNs without final ACK = <b>SYN flood</b> (DoS).</p>\n<p>TCP flags: SYN, ACK, FIN, RST, PSH, URG.</p>\n\n<h2>4. Common ports</h2>\n<table class=\"rapid\">\n<tr><th>Port</th><th>Service</th><th>Port</th><th>Service</th></tr>\n<tr><td>20/21</td><td>FTP data/control</td><td>110</td><td>POP3</td></tr>\n<tr><td>22</td><td>SSH / SFTP</td><td>143</td><td>IMAP</td></tr>\n<tr><td>23</td><td>Telnet</td><td>443</td><td>HTTPS</td></tr>\n<tr><td>25</td><td>SMTP (587 submission)</td><td>993 / 995</td><td>IMAPS / POP3S</td></tr>\n<tr><td>53</td><td>DNS (UDP, TCP for zone transfer)</td><td>3389</td><td>RDP</td></tr>\n<tr><td>67/68</td><td>DHCP server/client</td><td>161</td><td>SNMP</td></tr>\n<tr><td>80</td><td>HTTP</td><td>445</td><td>SMB</td></tr>\n</table>\n<p>Ranges: 0-1023 well-known, 1024-49151 registered, 49152-65535 dynamic/ephemeral.</p>\n\n<h2>5. Application and support protocols</h2>\n<ul>\n<li><b>DNS:</b> converts domain names to IP addresses. Records: A (IPv4), AAAA (IPv6), MX (mail server), CNAME (alias), NS, PTR (reverse lookup), TXT (SPF/DKIM). Forensics: DNS cache, passive DNS, WHOIS of domain.</li>\n<li><b>HTTP:</b> stateless request-response. Methods GET, POST, PUT, DELETE, HEAD. Status codes 200 OK, 301/302 redirect, 403 forbidden, 404 not found, 500 server error. Cookies keep state.</li>\n<li><b>HTTPS:</b> HTTP over TLS (port 443); gives encryption, integrity and server authentication by certificate. Content is not visible in a packet capture without keys.</li>\n<li><b>SMTP</b> sends/relays mail; <b>POP3</b> downloads and usually deletes from server; <b>IMAP</b> keeps mail on server and syncs folders (so server copies remain, useful for seizure).</li>\n<li><b>DHCP:</b> gives IP, subnet mask, gateway, DNS automatically. Steps <b>DORA</b>: Discover, Offer, Request, Acknowledge. DHCP lease logs link an IP to a MAC address at a given time.</li>\n<li><b>ARP:</b> maps IP address to MAC address within a LAN (ARP request is broadcast, reply is unicast). <b>ARP spoofing/poisoning</b> enables man-in-the-middle attacks.</li>\n<li><b>ICMP:</b> error and diagnostic messages; used by ping and traceroute.</li>\n</ul>\n\n<h2>6. Email header tracing</h2>\n<ul>\n<li>Get the <b>full header</b> (Gmail: \"Show original\"; Outlook: \"View message source\").</li>\n<li>Read <b>Received:</b> lines from <b>bottom to top</b>; the lowest one is nearest to the sender.</li>\n<li>Useful fields: From, Return-Path, Reply-To, Message-ID, Date, X-Originating-IP (if present), Authentication-Results (<b>SPF, DKIM, DMARC</b> pass/fail).</li>\n<li>Steps: find originating IP &rarr; WHOIS/geolocation &rarr; identify ISP/mail provider &rarr; request subscriber and log details through legal notice (BNSS 2023 s.94 for production of documents; IT Act s.79 intermediary duty).</li>\n<li>\"From\" can be spoofed easily; header mismatch (From vs Return-Path, SPF fail) indicates spoofing or phishing.</li>\n</ul>\n\n<div class=\"note\"><b>Remember</b><ul>\n<li>OSI has 7 layers; TCP/IP has 4.</li>\n<li>IPv4 header: 20 bytes minimum; protocol numbers ICMP 1, TCP 6, UDP 17.</li>\n<li>TCP handshake: SYN &rarr; SYN-ACK &rarr; ACK.</li>\n<li>UDP header is 8 bytes; DNS and DHCP mainly use UDP.</li>\n<li>DHCP = DORA; ARP = IP to MAC.</li>\n<li>POP3 110, IMAP 143, SMTP 25, HTTPS 443, DNS 53.</li>\n<li>Email Received headers are read bottom to top.</li>\n</ul></div>\n\n<h2>Model questions</h2>\n<details><summary>Q1. Compare the OSI and TCP/IP models. (5 marks)</summary>\n<ul>\n<li>OSI: 7 layers, ISO reference model; TCP/IP: 4 layers, practical Internet model.</li>\n<li>OSI Application, Presentation and Session are merged into TCP/IP Application layer.</li>\n<li>Data link and Physical are merged into Network access layer.</li>\n<li>Data units: frame (L2), packet (L3), segment/datagram (L4).</li>\n<li>Add a neat table with protocols at each layer.</li>\n</ul></details>\n<details><summary>Q2. Explain the TCP three-way handshake and its forensic relevance. (5 marks)</summary>\n<ul>\n<li>SYN (seq x) &rarr; SYN-ACK (seq y, ack x+1) &rarr; ACK (ack y+1).</li>\n<li>Establishes sequence numbers and a reliable connection.</li>\n<li>Termination by FIN/ACK or RST.</li>\n<li>Many half-open SYNs indicate SYN flood (DoS); SYN scans indicate port scanning.</li>\n<li>In a pcap, the handshake identifies who started the connection.</li>\n</ul></details>\n<details><summary>Q3. Differentiate TCP and UDP with examples. (5 marks)</summary>\n<ul>\n<li>TCP connection-oriented; UDP connectionless.</li>\n<li>TCP reliable with ACK, ordering, retransmission; UDP no guarantee.</li>\n<li>Header: TCP 20-60 bytes; UDP 8 bytes.</li>\n<li>TCP: HTTP, SMTP, SSH. UDP: DNS, DHCP, VoIP, streaming.</li>\n<li>UDP is faster, suitable for real-time traffic.</li>\n</ul></details>\n<details><summary>Q4. How will you trace the origin of a threatening email? (5 marks)</summary>\n<ul>\n<li>Obtain full header from the victim's mailbox; preserve it with hash/screenshot.</li>\n<li>Read Received lines bottom to top; find first external IP.</li>\n<li>Check SPF/DKIM/DMARC, Message-ID, Return-Path for spoofing.</li>\n<li>WHOIS/geolocate the IP; identify ISP or mail provider.</li>\n<li>Send legal request for subscriber details and logs; correlate time zone (UTC vs IST).</li>\n</ul></details>\n<details><summary>Q5. Write short notes on DNS, DHCP and ARP. (5 marks)</summary>\n<ul>\n<li>DNS: name to IP; records A, AAAA, MX, CNAME, PTR; port 53.</li>\n<li>DHCP: automatic IP assignment; DORA; ports 67/68; lease logs map IP to MAC.</li>\n<li>ARP: IP to MAC in a LAN; broadcast request, unicast reply.</li>\n<li>Attacks: DNS spoofing, rogue DHCP, ARP poisoning (MITM).</li>\n</ul></details>",
+ "practice": [
+  {
+   "q": "In the IPv4 header, the protocol number for TCP is:",
+   "o": [
+    "1",
+    "6",
+    "17",
+    "41"
+   ],
+   "a": 2,
+   "w": "ICMP = 1, TCP = 6, UDP = 17."
+  },
+  {
+   "q": "Correct order of the TCP three-way handshake:",
+   "o": [
+    "SYN, ACK, SYN-ACK",
+    "ACK, SYN, SYN-ACK",
+    "SYN, SYN-ACK, ACK",
+    "SYN, FIN, ACK"
+   ],
+   "a": 3,
+   "w": "Client SYN, server SYN-ACK, client ACK."
+  },
+  {
+   "q": "Which protocol maps an IP address to a MAC address in a LAN?",
+   "o": [
+    "DNS",
+    "ARP",
+    "DHCP",
+    "ICMP"
+   ],
+   "a": 2,
+   "w": "ARP resolves IP to MAC; DNS resolves names to IP."
+  },
+  {
+   "q": "The default port for IMAP is:",
+   "o": [
+    "110",
+    "25",
+    "143",
+    "993"
+   ],
+   "a": 3,
+   "w": "IMAP 143 (IMAPS 993); POP3 is 110."
+  },
+  {
+   "q": "While tracing an email, 'Received' header lines are read:",
+   "o": [
+    "Top to bottom",
+    "Bottom to top",
+    "Only the first line",
+    "Only the From line"
+   ],
+   "a": 2,
+   "w": "Each server adds a line on top, so the bottom one is nearest the sender."
+  }
+ ],
+ "more": 0
+}

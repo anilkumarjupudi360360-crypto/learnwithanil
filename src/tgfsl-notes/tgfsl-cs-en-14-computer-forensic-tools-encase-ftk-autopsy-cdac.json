@@ -1,0 +1,68 @@
+{
+ "book": "tgfsl-cs-en",
+ "ch": 14,
+ "slug": "computer-forensic-tools-encase-ftk-autopsy-cdac",
+ "title": "Current Computer Forensic Tools",
+ "seo": "Computer Forensic Tools: EnCase, FTK, Autopsy | TG FSL Notes",
+ "desc": "Crisp notes on EnCase, FTK, Autopsy/Sleuth Kit, X-Ways, Volatility, Magnet AXIOM, Wireshark, Cellebrite, Tableau and C-DAC tools CyberCheck, Win-LiFT.",
+ "kw": "computer forensic tools notes, encase vs ftk, autopsy sleuth kit, volatility memory forensics, cdac cybercheck truback mobilecheck, win-lift live forensics, open source vs commercial forensic tools, tgfsl scientific assistant computers, tslprb fsl computer syllabus",
+ "body": "<p><b>Computer forensic tools</b> are hardware and software used to acquire, preserve, examine, analyse and report digital evidence in a forensically sound and repeatable way. Courts accept results more easily when the tool is widely used, tested and its output can be verified by hash.</p>\n\n<h2>1. Categories of tools</h2>\n<ul>\n<li><b>Acquisition / imaging</b>: FTK Imager, dd/dcfldd, Guymager, EnCase Imager, TrueBack.</li>\n<li><b>Write blockers</b> (hardware): Tableau (now OpenText), WiebeTech, CRU; software write block via registry/Linux read-only mount.</li>\n<li><b>Full analysis suites</b>: EnCase, FTK, Autopsy, X-Ways, Magnet AXIOM, CyberCheck.</li>\n<li><b>Memory forensics</b>: Volatility, Rekall; capture tools DumpIt, Magnet RAM Capture, Belkasoft RAM Capturer, WinPmem, LiME (Linux/Android).</li>\n<li><b>Mobile forensics</b>: Cellebrite UFED, Oxygen Forensic Detective, MSAB XRY, MOBILedit, MobileCheck.</li>\n<li><b>Network forensics</b>: Wireshark, tcpdump, NetworkMiner, Zeek (Bro).</li>\n<li><b>Specialised</b>: RegRipper (registry), bulk_extractor (emails, URLs, card numbers), hashcat / John the Ripper (passwords), forensic Linux distros CAINE, Kali, SIFT Workstation.</li>\n</ul>\n\n<h2>2. Major tools at a glance</h2>\n<table class=\"rapid\">\n<tr><th>Tool</th><th>Vendor / type</th><th>Key points</th></tr>\n<tr><td>EnCase Forensic</td><td>OpenText (earlier Guidance Software); commercial</td><td>Creates E01 (Expert Witness Format) images; EnScript automation; long court acceptance</td></tr>\n<tr><td>FTK (Forensic Toolkit)</td><td>Exterro (earlier AccessData); commercial</td><td>Database-backed, indexes all data at start so searches are fast; FTK Imager is free; PRTK for password recovery</td></tr>\n<tr><td>Autopsy / The Sleuth Kit (TSK)</td><td>Brian Carrier; open source</td><td>TSK = command-line tools (fls, icat, mmls, fsstat); Autopsy = GUI; timeline, keyword search, file carving, hash lookup</td></tr>\n<tr><td>X-Ways Forensics</td><td>X-Ways Software (Germany); commercial</td><td>Built on WinHex hex editor; light, fast, runs from USB without installation</td></tr>\n<tr><td>Volatility</td><td>Volatility Foundation; open source (Python)</td><td>RAM analysis: running processes (pslist, psscan), network connections, DLLs, injected code (malfind), hidden processes</td></tr>\n<tr><td>Magnet AXIOM</td><td>Magnet Forensics (Canada); commercial</td><td>Computer, mobile and cloud evidence in one case; artefact-based view; successor of IEF</td></tr>\n<tr><td>Wireshark</td><td>Open source (earlier Ethereal)</td><td>Packet capture and protocol analysis; reads/writes pcap; display filters, follow TCP stream</td></tr>\n<tr><td>Cellebrite UFED</td><td>Cellebrite (Israel); commercial</td><td>Mobile extraction (logical, file system, physical); Physical Analyzer for decoding</td></tr>\n<tr><td>Tableau write blockers</td><td>Hardware; commercial</td><td>Allow read, block write commands to SATA/IDE/USB/PCIe evidence drives</td></tr>\n</table>\n\n<h2>3. Open source vs commercial</h2>\n<table class=\"rapid\">\n<tr><th>Point</th><th>Open source (Autopsy, TSK, Volatility, Wireshark)</th><th>Commercial (EnCase, FTK, AXIOM, UFED)</th></tr>\n<tr><td>Cost</td><td>Free</td><td>High licence + yearly renewal</td></tr>\n<tr><td>Source code</td><td>Open &ndash; can be reviewed, supports court testing of method</td><td>Closed (proprietary)</td></tr>\n<tr><td>Support / training</td><td>Community, documentation</td><td>Vendor support, certification (e.g. EnCE, ACE, MCFE, CCO/CCPA)</td></tr>\n<tr><td>Features</td><td>Strong core features; may lack new app parsers</td><td>Frequent updates, wide artefact and device support</td></tr>\n</table>\n<ul>\n<li>Good practice: <b>dual-tool verification</b> &ndash; confirm important findings with a second tool.</li>\n<li>Tool validation: NIST runs the <b>Computer Forensics Tool Testing (CFTT)</b> programme; labs also follow ISO/IEC 17025 for validation of methods.</li>\n</ul>\n\n<h2>4. Indigenous C-DAC tools</h2>\n<p>Developed by the Resource Centre for Cyber Forensics, <b>C-DAC Thiruvananthapuram</b> (under MeitY), and supplied to Indian police and forensic labs at lower cost.</p>\n<table class=\"rapid\">\n<tr><th>Tool</th><th>Purpose</th></tr>\n<tr><td>CyberCheck</td><td>Disk forensic analysis suite &ndash; recovers deleted files, keyword search, file system and email analysis, report generation</td></tr>\n<tr><td>TrueBack</td><td>Disk imaging and cloning with write protection and hash verification</td></tr>\n<tr><td>MobileCheck</td><td>Mobile phone forensics &ndash; extraction and analysis of contacts, call logs, SMS, media</td></tr>\n<tr><td>Win-LiFT</td><td>Windows Live Forensics Tool &ndash; collects volatile data (RAM, processes, network connections) from a running Windows system</td></tr>\n</table>\n\n<h2>5. Choosing and using a tool</h2>\n<ul>\n<li>Must be forensically sound: no change to evidence, logs every action, verifies by hash.</li>\n<li>Repeatable (same examiner, same result) and reproducible (another examiner/tool, same result).</li>\n<li>Keep tool name, version and licence in the case notes and report.</li>\n<li>Output supports the certificate under <b>Bharatiya Sakshya Adhiniyam 2023 s.63</b> (hash values of images).</li>\n</ul>\n\n<div class=\"note\"><b>Remember</b><ul>\n<li>EnCase &rarr; E01 format, EnScript; now owned by OpenText.</li>\n<li>FTK indexes data at case creation; FTK Imager is free.</li>\n<li>Autopsy is the GUI of The Sleuth Kit (open source).</li>\n<li>Volatility = memory (RAM) analysis framework in Python.</li>\n<li>X-Ways Forensics is based on WinHex.</li>\n<li>Wireshark was earlier named Ethereal.</li>\n<li>C-DAC Thiruvananthapuram: CyberCheck (disk), TrueBack (imaging), MobileCheck (mobile), Win-LiFT (live Windows).</li>\n<li>NIST CFTT tests forensic tools.</li>\n</ul></div>\n\n<h2>Model questions</h2>\n<details><summary>Q1. Compare EnCase, FTK and Autopsy. (5 marks)</summary>\n<ul>\n<li>EnCase: commercial (OpenText), E01 images, EnScript, strong court history.</li>\n<li>FTK: commercial (Exterro), indexes data up front, database-driven, fast search; FTK Imager free.</li>\n<li>Autopsy: free, open-source GUI for The Sleuth Kit; timeline, carving, keyword and hash search.</li>\n<li>All support hash verification, bookmarking and reporting.</li>\n<li>Choice depends on budget, case type, and lab validation.</li>\n</ul></details>\n<details><summary>Q2. What is memory forensics? Explain the role of Volatility. (5 marks)</summary>\n<ul>\n<li>Analysis of RAM dump to find volatile evidence lost on shutdown.</li>\n<li>Capture tools: DumpIt, WinPmem, Magnet RAM Capture, Win-LiFT, LiME.</li>\n<li>Volatility: open-source Python framework; plugins for processes, network connections, DLLs, command history, registry in memory.</li>\n<li>Detects malware: injected code (malfind), hidden processes (psscan vs pslist).</li>\n<li>Can reveal encryption keys and passwords present in memory.</li>\n</ul></details>\n<details><summary>Q3. Write a note on C-DAC indigenous cyber forensic tools. (5 marks)</summary>\n<ul>\n<li>Developed by C-DAC Thiruvananthapuram for Indian law enforcement.</li>\n<li>CyberCheck: disk analysis, deleted file recovery, keyword search, reports.</li>\n<li>TrueBack: imaging/cloning with hash verification.</li>\n<li>MobileCheck: mobile data extraction and analysis.</li>\n<li>Win-LiFT: live forensic collection from running Windows systems; low cost compared to imported tools.</li>\n</ul></details>\n<details><summary>Q4. Discuss open-source versus commercial forensic tools. (5 marks)</summary>\n<ul>\n<li>Open source: free, code can be examined, community support (Autopsy, TSK, Volatility).</li>\n<li>Commercial: vendor support, frequent updates, wide device coverage (EnCase, FTK, AXIOM, UFED).</li>\n<li>Open source helps transparency in court; commercial has certification and training.</li>\n<li>Labs use both; important results verified with two tools.</li>\n<li>Any tool must be validated (NIST CFTT, ISO/IEC 17025).</li>\n</ul></details>",
+ "practice": [
+  {
+   "q": "Autopsy is a graphical interface for:",
+   "o": [
+    "EnCase",
+    "The Sleuth Kit",
+    "Volatility",
+    "Wireshark"
+   ],
+   "a": 2,
+   "w": "Autopsy is the GUI front end of The Sleuth Kit."
+  },
+  {
+   "q": "Which tool is mainly used for RAM (memory) analysis?",
+   "o": [
+    "Volatility",
+    "Tableau",
+    "TrueBack",
+    "Guymager"
+   ],
+   "a": 1,
+   "w": "Volatility is an open-source memory forensics framework."
+  },
+  {
+   "q": "The E01 (Expert Witness) image format is associated with:",
+   "o": [
+    "Wireshark",
+    "EnCase",
+    "Autopsy",
+    "Snort"
+   ],
+   "a": 2,
+   "w": "E01 is EnCase's evidence file format."
+  },
+  {
+   "q": "Win-LiFT developed by C-DAC is used for:",
+   "o": [
+    "Mobile extraction",
+    "Live forensics of Windows systems",
+    "Packet capture",
+    "Password cracking"
+   ],
+   "a": 2,
+   "w": "Win-LiFT = Windows Live Forensics Tool."
+  },
+  {
+   "q": "X-Ways Forensics is based on which hex editor?",
+   "o": [
+    "HxD",
+    "WinHex",
+    "010 Editor",
+    "Hex Workshop"
+   ],
+   "a": 2,
+   "w": "X-Ways Forensics is built on WinHex."
+  }
+ ],
+ "more": 0
+}

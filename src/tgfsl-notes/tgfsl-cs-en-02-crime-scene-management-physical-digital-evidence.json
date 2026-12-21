@@ -1,0 +1,68 @@
+{
+ "book": "tgfsl-cs-en",
+ "ch": 2,
+ "slug": "crime-scene-management-physical-digital-evidence",
+ "title": "Crime Scene Management and Physical/Digital Evidence",
+ "seo": "Crime Scene Management & Digital Evidence | TG FSL Notes",
+ "desc": "Crisp notes on crime scene protection, documentation, search patterns, packaging, chain of custody and digital evidence handling for TG FSL exam.",
+ "kw": "tgfsl scientific assistant computers, tslprb fsl computer syllabus, crime scene management, crime scene search patterns, chain of custody, digital evidence handling, evidence packaging, crime scene documentation, bnss section 105",
+ "body": "<p><b>Crime scene management</b> is the organised process of protecting, recording, searching and collecting evidence from a scene so that the evidence stays intact and is accepted in court.</p>\n<h2>1. Steps at a crime scene</h2>\n<ol>\n<li><b>Arrival and safety</b> – save life, give first aid, check for danger (fire, weapons, live wires).</li>\n<li><b>Protection / securing</b> – cordon the scene (outer and inner cordon), single entry-exit path, scene entry log of every person.</li>\n<li><b>Preliminary survey (walk-through)</b> – senior officer and expert plan the work; note fragile and transient evidence.</li>\n<li><b>Documentation</b> – notes, photography/videography, sketch.</li>\n<li><b>Search</b> – using a suitable search pattern.</li>\n<li><b>Collection and packaging</b> – one item per package, with control samples.</li>\n<li><b>Labelling, sealing and chain of custody</b>.</li>\n<li><b>Final survey and release</b> of the scene.</li>\n</ol>\n<h2>2. Documentation</h2>\n<ul>\n<li><b>Notes</b> – date, time, weather, lighting, persons present, condition of doors/windows, devices ON/OFF.</li>\n<li><b>Photography</b> – three levels: <b>overall</b> (whole scene), <b>mid-range</b> (item and its surroundings), <b>close-up</b> (with scale/ruler). Photograph before touching anything.</li>\n<li><b>Videography</b> – BNSS 2023 s.105 requires audio-video recording of search and seizure (preferably on mobile phone), and s.176(3) videography of forensic collection.</li>\n<li><b>Sketch</b> – rough sketch at scene, finished sketch later. Types: overhead (bird's-eye), elevation, exploded (cross-projection), 3-D.</li>\n<li><b>Measurement methods</b> – rectangular coordinates, triangulation, baseline, polar coordinates.</li>\n</ul>\n<h2>3. Search patterns</h2>\n<table class=\"rapid\">\n<tr><th>Pattern</th><th>How</th><th>Best for</th></tr>\n<tr><td>Line / Strip</td><td>Searchers walk in parallel lines</td><td>Large open areas, fields</td></tr>\n<tr><td>Grid</td><td>Two strip searches at right angles</td><td>Thorough search of open area</td></tr>\n<tr><td>Spiral</td><td>Inward or outward circular path</td><td>Small open scene, single searcher</td></tr>\n<tr><td>Zone / Quadrant</td><td>Area divided into sections</td><td>Rooms, houses, vehicles</td></tr>\n<tr><td>Wheel / Ray</td><td>Move from centre outward like spokes</td><td>Circular areas (rarely used)</td></tr>\n</table>\n<h2>4. Physical evidence – collection and packaging</h2>\n<ul>\n<li>Wear gloves, mask; change gloves between items to avoid <b>cross-contamination</b>.</li>\n<li>Collect <b>control / reference samples</b> for comparison.</li>\n<li>Wet biological items: <b>air dry, pack in paper</b> (plastic causes mould and decay).</li>\n<li>Arson debris: <b>air-tight metal cans</b> or glass jars (volatile residues).</li>\n<li>Firearms: unload, pack so that barrel and marks are not damaged.</li>\n<li>Label: case number, item number, description, place, date/time, collector's name and signature; seal and sign across the seal.</li>\n</ul>\n<h2>5. Chain of custody</h2>\n<p>A written record of every person who handled the evidence, from seizure to court: who, when, where, why, and condition of the seal. A break in the chain lets the defence argue tampering and can make the evidence weak.</p>\n<h2>6. Digital evidence handling</h2>\n<table class=\"rapid\">\n<tr><th>Situation</th><th>Action</th></tr>\n<tr><td>Computer OFF</td><td>Leave it OFF; do not switch on. Photograph, label cables, seize.</td></tr>\n<tr><td>Computer ON</td><td>Photograph screen; do not browse. Capture volatile data (RAM, running processes, network connections) by a trained person; check for encryption; then pull the power plug (desktop) or do proper shutdown if advised.</td></tr>\n<tr><td>Mobile phone</td><td>Note state; enable airplane mode or put in <b>Faraday bag</b> to stop remote wipe; keep charged; note IMEI.</td></tr>\n<tr><td>Storage media</td><td>Pack in <b>anti-static bags</b>; protect from magnets, heat, moisture.</td></tr>\n<tr><td>CCTV / DVR</td><td>Seize DVR or export footage with original player; note time offset of DVR clock vs actual time.</td></tr>\n<tr><td>Cloud / online accounts</td><td>Preserve by request to service provider; note URLs, user IDs; screenshots with hash.</td></tr>\n</table>\n<ul>\n<li>Never examine the original; make a <b>forensic image</b> using a <b>write blocker</b> and record hash (MD5/SHA-256).</li>\n<li>Seize chargers, cables, passwords written nearby, routers, SIM cards, memory cards.</li>\n<li>Electronic records in court need the certificate under <b>BSA 2023 s.63</b> (old Evidence Act s.65B).</li>\n</ul>\n<div class=\"note\"><b>Remember</b>\n<ul>\n<li>Order: secure → survey → document → search → collect → package → chain of custody.</li>\n<li>Photograph three ranges: overall, mid-range, close-up with scale.</li>\n<li>Spiral search – small area, one person; grid – most thorough.</li>\n<li>Biological evidence – paper; arson debris – air-tight metal can.</li>\n<li>Digital media – anti-static bag; mobile – Faraday bag.</li>\n<li>Computer OFF stays OFF.</li>\n<li>BNSS s.105 – videography of search and seizure.</li>\n<li>BSA s.63 – certificate for electronic records.</li>\n</ul></div>\n<h2>Model questions (5 marks each)</h2>\n<details><summary>Q1. What are the duties of the first officer at a crime scene?</summary>\n<ul>\n<li>Ensure safety, save life, call medical help.</li>\n<li>Detain suspects, separate witnesses.</li>\n<li>Cordon the scene; maintain entry log; single path.</li>\n<li>Prevent touching, smoking, use of toilets or phones at scene.</li>\n<li>Note time of arrival and initial observations; hand over to investigating officer and forensic team.</li>\n</ul></details>\n<details><summary>Q2. Explain crime scene search patterns.</summary>\n<ul>\n<li>Line/strip – parallel lines, large areas.</li>\n<li>Grid – double strip at right angles, very thorough.</li>\n<li>Spiral – circular, small open area.</li>\n<li>Zone/quadrant – divide into parts, indoor scenes.</li>\n<li>Wheel/ray – from centre outward.</li>\n<li>Choice depends on size, terrain and manpower.</li>\n</ul></details>\n<details><summary>Q3. What is chain of custody? Why is it important?</summary>\n<ul>\n<li>Documented history of possession of evidence from seizure to court.</li>\n<li>Records name, date, time, purpose of transfer and seal condition.</li>\n<li>Proves evidence is the same and unaltered.</li>\n<li>For digital evidence, hash values at each stage support integrity.</li>\n<li>A gap allows the defence to allege tampering.</li>\n</ul></details>\n<details><summary>Q4. How should digital evidence be seized at a scene?</summary>\n<ul>\n<li>Photograph the set-up and screen; label cables.</li>\n<li>OFF – leave OFF; ON – collect volatile data, then pull plug.</li>\n<li>Mobiles in airplane mode / Faraday bag; note IMEI.</li>\n<li>Pack media in anti-static bags; seal, label, chain of custody.</li>\n<li>Image with write blocker, verify hash; BNSS s.105 videography.</li>\n</ul></details>\n<details><summary>Q5. Write short notes on crime scene documentation.</summary>\n<ul>\n<li>Notes – first record, written at the time.</li>\n<li>Photography – overall, mid-range, close-up with scale.</li>\n<li>Video – continuous record; mandatory for search and seizure under BNSS.</li>\n<li>Sketch – rough and final; overhead, elevation, exploded.</li>\n<li>Measurements – triangulation, baseline, polar coordinates.</li>\n</ul></details>",
+ "practice": [
+  {
+   "q": "Wet blood-stained clothes should be packed in:",
+   "o": [
+    "Plastic bags",
+    "Paper bags after air drying",
+    "Metal cans",
+    "Glass jars without drying"
+   ],
+   "a": 2,
+   "w": "Plastic traps moisture and causes decay."
+  },
+  {
+   "q": "The most thorough search pattern for an open area is:",
+   "o": [
+    "Spiral",
+    "Wheel",
+    "Grid",
+    "Zone"
+   ],
+   "a": 3,
+   "w": "Grid = two strip searches at right angles."
+  },
+  {
+   "q": "A seized mobile phone should be kept in a Faraday bag to:",
+   "o": [
+    "Keep it cool",
+    "Block network signals and remote wipe",
+    "Charge it",
+    "Remove fingerprints"
+   ],
+   "a": 2,
+   "w": "Faraday bag isolates radio signals."
+  },
+  {
+   "q": "Audio-video recording of search and seizure is provided under:",
+   "o": [
+    "BNSS s.105",
+    "BSA s.39",
+    "IT Act s.43",
+    "BNS s.61"
+   ],
+   "a": 1,
+   "w": "BNSS 2023 s.105."
+  },
+  {
+   "q": "A computer found switched OFF at a scene should be:",
+   "o": [
+    "Switched on to check files",
+    "Left OFF and seized",
+    "Formatted",
+    "Connected to internet"
+   ],
+   "a": 2,
+   "w": "Switching on changes data and timestamps."
+  }
+ ],
+ "more": 0
+}

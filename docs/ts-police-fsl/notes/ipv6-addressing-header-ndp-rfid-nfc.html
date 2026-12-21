@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>IPv6 Addressing, Header, NDP and RFID/NFC | TG FSL Notes</title>
+<meta name="description" content="IPv6 and RFID notes: 128-bit notation, address types, IPv6 vs IPv4 header, NDP, transition methods; RFID tags, readers, LF/HF/UHF bands, NFC and security.">
+<link rel="canonical" href="https://learnwithanil.in/ts-police-fsl/notes/ipv6-addressing-header-ndp-rfid-nfc.html">
+<meta property="og:type" content="article"><meta property="og:title" content="IPv6 Addressing, Header, NDP and RFID/NFC | TG FSL Notes"><meta property="og:description" content="IPv6 and RFID notes: 128-bit notation, address types, IPv6 vs IPv4 header, NDP, transition methods; RFID tags, readers, LF/HF/UHF bands, NFC and security."><meta property="og:url" content="https://learnwithanil.in/ts-police-fsl/notes/ipv6-addressing-header-ndp-rfid-nfc.html">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=IBM+Plex+Mono:wght@400;500&family=Source+Sans+3:wght@400;600;700&family=Noto+Sans+Telugu:wght@400;600&display=swap">
+<link rel="stylesheet" href="/shared/25c1d498b15b.css">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#1846C7">
+<style>.twa #navSub,.twa [data-act="openpay"],.twa a[href*="buy=pyq"],.twa a[href*="buy=mock"],.twa a[href*="buy=combo"],.twa div.buy:not(#buy),.twa #buy>.price,.twa #buy>ul,.twa #buy>.eyebrow,.twa .note-buy a[target="_blank"],.twa table.plans,.twa h2:has(+table.plans),.twa .twa-hide{display:none!important}</style>
+<script src="/shared/fe0c507dd100.js"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PN0QCDCJBL"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-PN0QCDCJBL");</script>
+<script src="/shared/52eb15fd650b.js"></script>
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "IPv6 Addressing, Header, NDP and RFID/NFC | TG FSL Notes", "description": "IPv6 and RFID notes: 128-bit notation, address types, IPv6 vs IPv4 header, NDP, transition methods; RFID tags, readers, LF/HF/UHF bands, NFC and security.", "url": "https://learnwithanil.in/ts-police-fsl/notes/ipv6-addressing-header-ndp-rfid-nfc.html", "isPartOf": {"@type": "WebSite", "name": "Learn with Anil", "url": "https://learnwithanil.in/"}, "author": {"@type": "Person", "name": "Jupudi Anil Kumar", "url": "https://learnwithanil.in/about.html"}, "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://learnwithanil.in/"}, {"@type": "ListItem", "position": 2, "name": "TG FSL (Computers)", "item": "https://learnwithanil.in/ts-police-fsl/"}, {"@type": "ListItem", "position": 3, "name": "IPv6 and RFID", "item": "https://learnwithanil.in/ts-police-fsl/notes/ipv6-addressing-header-ndp-rfid-nfc.html"}]}}</script>
+<meta name="keywords" content="ipv6 addressing, ipv6 vs ipv4 header, ipv6 address types, neighbor discovery protocol, dual stack tunnelling, rfid frequency bands, nfc security, passive active rfid, tgfsl scientific assistant computers, tslprb fsl computer syllabus">
+</head>
+<body>
+<header class="tb"><div class="wrap"><a class="brand" href="/" aria-label="Learn with Anil, all exams"><span class="bm" aria-hidden="true">LA</span><span class="bt"><b>Learn with Anil</b><span>PYQs for every exam</span></span></a><nav class="tbn" aria-label="Main"><a href="/">All Exams</a><a href="/ts-police-si/">TS Police SI</a><a href="/ts-police-si/papers/">Previous Papers</a><a href="/ts-police-si/practice/">Practice</a><a href="/ts-police-si/mock-test.html">Mock Tests</a></nav><a class="hsub" id="hsub" href="/ts-police-si/?buy=pyq" title="One ₹149 payment opens every PYQ, mock test and book on the site for 12 months">Subscribe ₹149</a></div></header>
+<script>try{var P=JSON.parse(localStorage.getItem("lwa-passes-v1")||"{}").all||{};if(P.paid&&P.pyq&&new Date(P.pyq+"T23:59:59+05:30")>=new Date())document.getElementById("hsub").hidden=true;}catch(e){}</script>
+<section class="sh ph" style="--ph:url(/ex-ts-police-si-h.webp)"><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span class="sep" aria-hidden="true">›</span><a href="/ts-police-fsl/">TG FSL (Computers)</a><span class="sep" aria-hidden="true">›</span><span aria-current="page">IPv6 and RFID</span></nav><p class="ey">Free notes · TG FSL Computers · Chapter 11</p><h1>IPv6 and RFID: TG FSL Computers notes</h1>
+<p class="lede">Short notes for the TSLPRB Forensic Science Laboratory Computers posts: IPv6 and RFID. Definitions, tables and model answers.</p><p class="passon" hidden></p></div><p class="sh-cr">Photo: <a href="https://commons.wikimedia.org/wiki/File:James_Street_police_station,_Hyderabad.jpg" target="_blank" rel="noopener">James Street police station, Hyderabad</a>, adbh266, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener license">CC BY-SA 4.0</a></p></section>
+<main class="wrap">
+<link rel="stylesheet" href="/shared/940c708595eb.css"><p class="kn-book">Free notes · TG FSL Scientific Officer / Scientific Assistant (Computers) · Chapter 11 of 16</p><p><b>IPv6</b> is the successor of IPv4 with 128-bit addresses (RFC 8200). <b>RFID</b> (Radio Frequency Identification) identifies objects wirelessly using tags and readers.</p>
+
+<h2>Part A: IPv6</h2>
+<h2>1. Address and notation</h2>
+<ul>
+<li>128 bits = 8 groups of 16 bits, written in hexadecimal, separated by colons. Total space 2<sup>128</sup> (about 3.4 x 10<sup>38</sup>) addresses.</li>
+<li>Example: <code>2001:0db8:0000:0000:0000:ff00:0042:8329</code></li>
+<li>Rule 1: drop leading zeros in a group: <code>2001:db8:0:0:0:ff00:42:8329</code></li>
+<li>Rule 2: replace one run of all-zero groups with <code>::</code> (only once): <code>2001:db8::ff00:42:8329</code></li>
+<li>Prefix written in CIDR form: <code>2001:db8::/32</code>; a normal LAN subnet is /64 (64-bit network + 64-bit interface ID).</li>
+<li>Interface ID may be made by <b>EUI-64</b> from the MAC address (insert FFFE in middle, flip 7th bit), or random by <b>privacy extensions</b> (temporary addresses).</li>
+</ul>
+
+<h2>2. Address types</h2>
+<table class="rapid">
+<tr><th>Type</th><th>Prefix / example</th><th>Use</th></tr>
+<tr><td>Global unicast</td><td>2000::/3</td><td>Public, internet-routable</td></tr>
+<tr><td>Link-local</td><td>fe80::/10</td><td>Same link only; every interface has one</td></tr>
+<tr><td>Unique local</td><td>fc00::/7 (fd00::/8 in use)</td><td>Private, like 10.x.x.x in IPv4</td></tr>
+<tr><td>Multicast</td><td>ff00::/8 (ff02::1 all nodes)</td><td>One-to-many; replaces broadcast</td></tr>
+<tr><td>Anycast</td><td>From unicast space</td><td>Delivered to nearest of a group</td></tr>
+<tr><td>Loopback / unspecified</td><td>::1 / ::</td><td>Local host / no address</td></tr>
+</table>
+<p>IPv6 has <b>no broadcast</b>.</p>
+
+<h2>3. IPv6 header vs IPv4 header</h2>
+<table class="rapid">
+<tr><th>Point</th><th>IPv4</th><th>IPv6</th></tr>
+<tr><td>Address size</td><td>32 bits</td><td>128 bits</td></tr>
+<tr><td>Header size</td><td>20-60 bytes (variable)</td><td>40 bytes fixed</td></tr>
+<tr><td>Checksum</td><td>Header checksum present</td><td>No header checksum</td></tr>
+<tr><td>Fragmentation</td><td>Routers and sender</td><td>Only sender (Fragment extension header); min MTU 1280</td></tr>
+<tr><td>Options</td><td>Options field</td><td>Extension headers via Next Header</td></tr>
+<tr><td>TTL</td><td>TTL</td><td>Hop Limit</td></tr>
+<tr><td>Address resolution</td><td>ARP</td><td>NDP (ICMPv6)</td></tr>
+<tr><td>Configuration</td><td>Manual / DHCP</td><td>SLAAC, DHCPv6, manual</td></tr>
+</table>
+<p>IPv6 header fields (8): Version, Traffic Class, Flow Label (20 bits), Payload Length, Next Header, Hop Limit, Source Address, Destination Address.</p>
+
+<h2>4. NDP (Neighbor Discovery Protocol)</h2>
+<ul>
+<li>Uses ICMPv6 messages: Router Solicitation (133), Router Advertisement (134), Neighbor Solicitation (135), Neighbor Advertisement (136), Redirect (137).</li>
+<li>Functions: address resolution (replaces ARP), router discovery, SLAAC, Duplicate Address Detection (DAD).</li>
+<li>Attacks: fake Router Advertisements, NDP spoofing (like ARP spoofing). Defence: RA Guard, SEND.</li>
+</ul>
+
+<h2>5. Transition mechanisms</h2>
+<ul>
+<li><b>Dual stack</b>: host/router runs IPv4 and IPv6 together (most common).</li>
+<li><b>Tunnelling</b>: IPv6 packets carried inside IPv4 (6to4, Teredo, ISATAP, 6in4).</li>
+<li><b>Translation</b>: NAT64 with DNS64 lets IPv6-only clients reach IPv4 servers.</li>
+<li><b>Forensic points</b>: log IPv6 addresses fully; one device can have many addresses (link-local, global, temporary); temporary addresses change, so DHCPv6/NDP logs and time are needed; tunnels can bypass IPv4-only firewalls/IDS; EUI-64 addresses can reveal the MAC.</li>
+</ul>
+
+<h2>Part B: RFID</h2>
+<h2>6. Components and tag types</h2>
+<ul>
+<li><b>Tag (transponder)</b>: microchip + antenna; stores an ID (e.g. 96-bit EPC).</li>
+<li><b>Reader (interrogator)</b> with antenna: sends RF energy and reads replies.</li>
+<li><b>Middleware / back-end database</b>: maps ID to records and logs reads.</li>
+<li><b>Passive</b>: no battery, powered by reader's field, short range, cheap. <b>Semi-passive (battery-assisted)</b>: battery runs chip, reply by reflection. <b>Active</b>: own battery and transmitter, long range (up to about 100 m).</li>
+</ul>
+
+<h2>7. Frequency bands</h2>
+<table class="rapid">
+<tr><th>Band</th><th>Frequency</th><th>Typical read range (passive)</th><th>Uses</th></tr>
+<tr><td>LF</td><td>125-134 kHz</td><td>Up to ~10 cm</td><td>Animal tags, older access cards, car immobilisers</td></tr>
+<tr><td>HF</td><td>13.56 MHz</td><td>Up to ~1 m</td><td>Smart cards (ISO 14443/15693), library, NFC, e-passports</td></tr>
+<tr><td>UHF</td><td>860-960 MHz (India 865-867 MHz)</td><td>Several metres (~10 m)</td><td>Supply chain, retail, FASTag tolling</td></tr>
+<tr><td>Microwave</td><td>2.45 GHz</td><td>Long (mostly active)</td><td>Vehicle tracking, real-time location</td></tr>
+</table>
+
+<h2>8. NFC</h2>
+<ul>
+<li>Near Field Communication: HF 13.56 MHz, range about 4 cm (max ~10 cm); based on RFID standards.</li>
+<li>Modes: reader/writer, peer-to-peer, card emulation (tap-to-pay, metro cards).</li>
+</ul>
+
+<h2>9. Security and forensic relevance</h2>
+<ul>
+<li>Threats: eavesdropping, <b>skimming</b> (unauthorised reading), <b>cloning</b> of tags/cards, <b>relay attack</b> (extends distance between card and reader), replay, spoofing, jamming (DoS), tracking of persons (privacy).</li>
+<li>Controls: encryption and mutual authentication (e.g. MIFARE DESFire vs weak MIFARE Classic), shielded (RFID-blocking) wallets, kill/lock commands (EPC Gen2), distance bounding against relay.</li>
+<li>Evidence: access-control logs (who entered, when), FASTag toll transaction records showing vehicle movement, cloned card cases, inventory/asset logs; seize readers, cards and back-end logs with hashes and time sync details.</li>
+</ul>
+
+<div class="note"><b>Remember</b><ul>
+<li>IPv6 = 128 bits, 8 x 16-bit hex groups; "::" used only once.</li>
+<li>IPv6 header is fixed 40 bytes; no checksum; Hop Limit replaces TTL.</li>
+<li>fe80::/10 link-local; ff00::/8 multicast; ::1 loopback; no broadcast.</li>
+<li>NDP (ICMPv6 133-137) replaces ARP.</li>
+<li>Transition: dual stack, tunnelling, translation (NAT64).</li>
+<li>RFID HF and NFC work at 13.56 MHz; LF at 125-134 kHz.</li>
+<li>Passive tags have no battery; active tags have battery and transmitter.</li>
+</ul></div>
+
+<h2>Model questions</h2>
+<details><summary>Q1. Compare IPv4 and IPv6 headers.</summary><ul>
+<li>Address 32 vs 128 bits; header 20-60 bytes vs fixed 40 bytes.</li>
+<li>IPv6 removes header checksum and router fragmentation.</li>
+<li>Options replaced by extension headers (Next Header field).</li>
+<li>TTL renamed Hop Limit; Flow Label added for QoS.</li>
+<li>ARP replaced by NDP; SLAAC added.</li>
+</ul></details>
+<details><summary>Q2. Explain IPv6 address notation and types with examples.</summary><ul>
+<li>8 groups of 4 hex digits; omit leading zeros; :: once for zero runs.</li>
+<li>Example 2001:db8::ff00:42:8329.</li>
+<li>Global unicast 2000::/3, link-local fe80::/10, unique local fc00::/7.</li>
+<li>Multicast ff00::/8, anycast, loopback ::1, unspecified ::.</li>
+<li>No broadcast in IPv6.</li>
+</ul></details>
+<details><summary>Q3. What are IPv6 transition mechanisms? State their forensic importance.</summary><ul>
+<li>Dual stack: both protocols run together.</li>
+<li>Tunnelling: 6to4, Teredo, ISATAP carry IPv6 in IPv4.</li>
+<li>Translation: NAT64/DNS64.</li>
+<li>Tunnels may bypass IPv4 firewalls and IDS; must be logged.</li>
+<li>Many/temporary addresses per device; need full address + time + NDP/DHCPv6 logs.</li>
+</ul></details>
+<details><summary>Q4. Describe RFID components, tag types and frequency bands.</summary><ul>
+<li>Tag (chip + antenna), reader, antenna, middleware/database.</li>
+<li>Passive, semi-passive, active tags with range differences.</li>
+<li>LF 125-134 kHz, HF 13.56 MHz, UHF 860-960 MHz, microwave 2.45 GHz.</li>
+<li>Uses: access cards, library, FASTag, supply chain.</li>
+</ul></details>
+<details><summary>Q5. Discuss security threats of RFID/NFC and their forensic relevance.</summary><ul>
+<li>Skimming, eavesdropping, cloning, relay, replay, jamming, tracking.</li>
+<li>Controls: encryption, mutual authentication, blocking sleeves, kill command.</li>
+<li>Evidence from access logs, FASTag records, card cloning devices.</li>
+<li>Seize readers, cards and back-end logs; record time sync and hashes.</li>
+</ul></details><h2>Quick-check MCQs</h2><div class="kn-q"><b>1.</b> The size of the IPv6 base header is:<ol><li>20 bytes</li><li>32 bytes</li><li>40 bytes</li><li>60 bytes</li></ol><details><summary>Show answer</summary><p><b>Answer: (3) 40 bytes</b>. IPv6 uses a fixed 40-byte base header.</p></details></div><div class="kn-q"><b>2.</b> Which prefix denotes IPv6 link-local addresses?<ol><li>ff00::/8</li><li>fe80::/10</li><li>2000::/3</li><li>fc00::/7</li></ol><details><summary>Show answer</summary><p><b>Answer: (2) fe80::/10</b>. fe80::/10 is reserved for link-local unicast.</p></details></div><div class="kn-q"><b>3.</b> In IPv6, ARP is replaced by:<ol><li>DHCPv6</li><li>NDP</li><li>RARP</li><li>IGMP</li></ol><details><summary>Show answer</summary><p><b>Answer: (2) NDP</b>. Neighbor Discovery Protocol (ICMPv6) handles address resolution.</p></details></div><div class="kn-q"><b>4.</b> NFC operates at:<ol><li>125 kHz</li><li>13.56 MHz</li><li>865 MHz</li><li>2.45 GHz</li></ol><details><summary>Show answer</summary><p><b>Answer: (2) 13.56 MHz</b>. NFC is based on HF RFID at 13.56 MHz.</p></details></div><div class="kn-q"><b>5.</b> An RFID tag with no battery, powered by the reader's field, is:<ol><li>Active</li><li>Semi-passive</li><li>Passive</li><li>Beacon</li></ol><details><summary>Show answer</summary><p><b>Answer: (3) Passive</b>. Passive tags draw energy from the reader's RF field.</p></details></div><div class="kn-cta"><b>About the exam.</b> TSLPRB selects on 100 marks: 70 marks weightage for your academics and FSL experience, and a 30-mark written exam, one descriptive paper of one hour. Write short, pointed answers: a definition, key points, a table or diagram. <br><a class="btn" href="/ts-police-fsl/">All TG FSL notes &amp; syllabus</a> <a class="btn" href="https://www.tgprb.in/FSL_PDF/FSL%20Notification.pdf">Official notification (PDF)</a> <a class="btn" href="/ts-police-si/">TS Police SI</a></div><div class="kn-nav"><a href="network-forensics-wireshark-snort-log-analysis.html">← Ch 10: Network Forensics</a><a href="../">All chapters</a><a href="initial-response-forensic-duplication-imaging-hashing.html">Ch 12: Initial Response and Forensic Duplication →</a></div>
+</main>
+<footer><div class="wrap"><p style="margin:0 0 8px"><b>Learn with Anil</b> · <a href="/">LearnWithAnil.in</a>: previous year questions with answers for every exam.</p><p style="margin:0 0 8px"><a href="/appsc-pyqs.html">All APPSC previous question papers (PYQs)</a> · <a href="/ts-police-pyqs.html">All TS Police previous question papers</a> · <a href="/ap-police-pyqs.html">All AP Police previous question papers</a> · <a href="/exam-notifications.html">All exam notifications 2026</a> · <a href="/appsc-group-2-notification-2026.html">APPSC Group 2 Notification 2026</a> · <a href="/appsc-group-1-notification-2026.html">Group 1 Notification 2026</a> · <a href="/appsc-group-1/">APPSC Group-I</a> · <a href="/appsc-group-2/">APPSC Group-II</a> · <a href="/upsc-prelims/">UPSC Prelims</a> · <a href="/upsc-cse/">UPSC Mains</a> · <a href="/upsc-capf/">UPSC CAPF (AC)</a> · <a href="/upsc-cds/">UPSC CDS</a> · <a href="/upsc-ese/">UPSC ESE (IES) Prelims</a> · <a href="/upsc-nda/">UPSC NDA</a> · <a href="/upsc-epfo/">UPSC EPFO (APFC)</a> · <a href="/ssc-cgl/">SSC CGL</a> · <a href="/ssc-mts/">SSC MTS</a> · <a href="/ssc-chsl/">SSC CHSL</a> · <a href="/ssc-gd-constable/">SSC GD Constable</a> · <a href="/rrb-ntpc/">RRB NTPC</a> · <a href="/rrb-group-d/">RRB Group D</a> · <a href="/rrb-ntpc-2026-notification.html">RRB NTPC 2026 Notification</a> · <a href="/ts-police-si/">TS Police SI</a> · <a href="/ts-police-constable/">TS Police Constable</a> · <a href="/ap-police-si/">AP Police SI</a> · <a href="/ap-police-constable/">AP Police Constable</a> · <a href="/ap-police-si-notification-2026.html">AP Police SI Notification 2026</a> · <a href="/ap-police-constable-notification-2026.html">AP Police Constable Notification 2026</a> · <a href="/rpf-si/">RPF SI</a> · <a href="/rpf-constable/">RPF Constable</a> · <a href="/tnpsc-group-4/">TNPSC Group 4</a> · <a href="/tnpsc-pyqs.html">All TNPSC previous question papers</a> · <a href="/tnpsc-group-4-notification-2026.html">TNPSC Group 4 Notification 2026</a> · <a href="/karnataka-fda-sda/">KEA FDA &amp; SDA (Karnataka)</a> · <a href="/kea-pyqs.html">All KEA previous question papers</a> · <a href="/kea-fda-sda-notification-2026.html">KEA FDA SDA Notification 2026</a> · <a href="/karnataka-fda-sda/faq.html">KEA FDA SDA exam FAQ</a> · <a href="/karnataka-gpstr/">Karnataka GPSTR (Teacher Recruitment)</a> · <a href="/karnataka-cst/">Karnataka CST (Computer Science Teacher)</a> · <a href="/kea-ao-aao/">KEA AO &amp; AAO (Agriculture Officer)</a> · <a href="/karnataka-teacher-recruitment-notification-2026.html">Karnataka Teacher Recruitment 2026</a> · <a href="/karnataka-police-si/">Karnataka Police SI (KSP PSI)</a> · <a href="/karnataka-police-constable/">Karnataka Police Constable</a> · <a href="/karnataka-police-pyqs.html">All Karnataka Police previous question papers</a> · <a href="/kpsc-kas/">KPSC KAS (Gazetted Probationers)</a> · <a href="/kpsc-pyqs.html">All KPSC previous question papers</a> · <a href="/kpsc-kas-notification-2026.html">KPSC KAS Notification 2026</a> · <a href="/mpsc-group-c/">MPSC Group C (Maharashtra)</a> · <a href="/mpsc-pyqs.html">All MPSC previous question papers</a> · <a href="/mpsc-group-c-notification-2026.html">MPSC Group C Notification 2026</a> · <a href="/gsssb-cce/">GSSSB CCE (Gujarat)</a> · <a href="/gsssb-pyqs.html">All GSSSB previous question papers</a> · <a href="/gsssb-cce-notification-2026.html">GSSSB CCE Notification 2026</a> · <a href="/upsssc-inter-level/">UPSSSC Inter Level Mains</a> · <a href="/upsssc-pyqs.html">All UPSSSC previous question papers</a> · <a href="/upsssc-inter-level-notification-2026.html">UPSSSC Inter Level Notification 2026</a> · <a href="/uppsc-ro-aro/">UPPSC RO/ARO</a> · <a href="/uppsc-pyqs.html">All UPPSC previous question papers</a> · <a href="/uppsc-ro-aro-notification-2026.html">UPPSC RO/ARO Notification 2026</a> · <a href="/ukpsc-lower-pcs/">UKPSC Lower PCS (Uttarakhand)</a> · <a href="/ukpsc-pyqs.html">All UKPSC previous question papers</a> · <a href="/ukpsc-lower-pcs-notification-2026.html">UKPSC Lower PCS Notification 2026</a> · <a href="/cg-vyapam-group-2/">CG Vyapam Group 2 (Chhattisgarh)</a> · <a href="/cg-vyapam-pyqs.html">All CG Vyapam previous question papers</a> · <a href="/cg-vyapam-group-2-notification-2026.html">CG Vyapam Group 2 Notification 2026</a> · <a href="/mppsc-state-service/">MPPSC State Service (Madhya Pradesh)</a> · <a href="/mppsc-pyqs.html">All MPPSC previous question papers</a> · <a href="/mpesb-group-4/">MPESB Group-4 (Assistant Grade-3)</a> · <a href="/ap-lawcet/">AP LAWCET (LLB entrance)</a> · <a href="/tg-lawcet/">TG LAWCET (TS LAWCET)</a> · <a href="/bpsc-cce/">BPSC CCE (Bihar)</a> · <a href="/bpsc-pyqs.html">All BPSC previous question papers</a> · <a href="/rajasthan-cet/">Rajasthan CET (Graduation Level)</a> · <a href="/rssb-pyqs.html">All RSSB previous question papers</a> · <a href="/haryana-cet-group-d/">Haryana CET Group D mock tests</a> · <a href="/opsc-aso/">OPSC ASO (Odisha)</a> · <a href="/opsc-pyqs.html">All OPSC previous question papers</a> · <a href="/opsc-aso-notification-2026.html">OPSC ASO Notification 2026</a> · <a href="/olm/">OLM &amp; Mission Shakti (Odisha)</a> · <a href="/osssc-lab-technician/">OSSSC Lab Technician (Odisha)</a> · <a href="/wbpsc-ido/">WBPSC IDO (West Bengal)</a> · <a href="/wbpsc-pyqs.html">All WBPSC previous question papers</a> · <a href="/wbpsc-ido-notification-2026.html">WBPSC IDO Notification 2026</a> · <a href="/dsssb/">DSSSB MTS &amp; JE (Delhi)</a> · <a href="/dsssb-pyqs.html">All DSSSB previous question papers</a> · <a href="/dsssb-mts-je-notification-2026.html">DSSSB MTS &amp; JE Notification 2026</a> · <a href="/jkssb-je-civil/">JKSSB JE Civil (J&amp;K)</a> · <a href="/jkssb-pyqs.html">All JKSSB previous question papers</a> · <a href="/jkssb-je-civil-notification-2026.html">JKSSB JE Civil Notification 2026</a> · <a href="/meghalaya-psc/">Meghalaya PSC</a> · <a href="/meghalaya-psc-pyqs.html">All Meghalaya PSC previous question papers</a> · <a href="/meghalaya-psc-notification-2026.html">Meghalaya PSC Notification 2026</a> · <a href="/rpf-pyqs.html">All RPF previous question papers</a> · <a href="/appsc-amvi/">APPSC AMVI</a> · <a href="/tgpsc-amvi/">TGPSC AMVI</a> · <a href="/tgpsc-mpso-aso/">TGPSC MPSO / ASO mock tests</a> · <a href="/tgpsc-group-1/">TGPSC Group-I</a> · <a href="/tgpsc-group-2/">TGPSC Group-II</a> · <a href="/tg-tet/">TG TET (TS TET)</a> · <a href="/ctet/">CTET (Central TET)</a> · <a href="/appsc-endowment-officer/">APPSC Endowment Officer (EO Grade-III)</a> · <a href="/appsc-eo-grade-3-notification-2026.html">EO Grade-III Notification 2026</a> · <a href="/appsc-analyst-grade-2/">APPSC Analyst Grade-II</a> · <a href="/appsc-assistant-environmental-engineer/">APPSC Assistant Environmental Engineer</a> · <a href="/appsc-assistant-statistical-officer/">APPSC Assistant Statistical Officer (ASO)</a> · <a href="/appsc-forest-range-officer/">APPSC Forest Range Officer (FRO)</a> · <a href="/appsc-hostel-welfare-officer/">APPSC Hostel Welfare Officer (HWO)</a> · <a href="/appsc-supervisor/">APPSC Supervisor Grade-I</a> · <a href="/appsc-panchayat-secretary/">APPSC Panchayat Secretary (Group-III)</a> · <a href="/appsc-forest-section-officer/">APPSC Forest Section Officer (FSO)</a> · <a href="/appsc-forest-beat-officer/">APPSC Forest Beat Officer (FBO)</a> · <a href="/sbi-po/">SBI PO mock tests</a> · <a href="/ibps-so/">IBPS SO mock tests</a> · <a href="/study-material.html">Study material (books)</a> · <a href="/">All exams</a> · <a href="/about.html">About Jupudi Anil Kumar</a> · <a href="/help.html">Help &amp; grievances</a> · <a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a> · <a href="/refund.html">Refunds</a> · <a href="/delivery.html">Delivery</a> · <a href="/contact.html">Contact</a> · <a href="/funders.html">Fund this project</a></p>Questions are from TSLPRB's official question paper and answers from TSLPRB's final key. Explanations are by Jupudi Anil Kumar, Learn with Anil (Instagram: @learn_with_anil06). Not affiliated with TSLPRB. Visits are counted with Google Analytics.</div></footer>
+<script src="/shared/e8aa996786b8.js"></script>
+</body>
+</html>

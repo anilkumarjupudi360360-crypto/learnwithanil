@@ -1,0 +1,68 @@
+{
+ "book": "tgfsl-cs-en",
+ "ch": 10,
+ "slug": "network-forensics-wireshark-snort-log-analysis",
+ "title": "Network Forensics",
+ "seo": "Network Forensics: Wireshark, Snort, IP Tracing | TG FSL Notes",
+ "desc": "Network forensics notes: pcap, NetFlow, firewall/IDS logs, Wireshark and tcpdump, Snort rules, Windows event IDs, IP tracing through NAT, proxy, VPN and Tor.",
+ "kw": "network forensics, wireshark tcpdump pcap, netflow, snort ids ips, log analysis event id, ip tracing nat vpn tor, cert-in log retention, tgfsl scientific assistant computers, tslprb fsl computer syllabus",
+ "body": "<p><b>Network forensics</b> is the capture, recording and analysis of network traffic and network device logs to find the source of an attack or crime and to produce evidence.</p>\n\n<h2>1. Sources of network evidence</h2>\n<table class=\"rapid\">\n<tr><th>Source</th><th>What it gives</th><th>Limitation</th></tr>\n<tr><td>Full packet capture (pcap)</td><td>Complete packets: headers + payload (content)</td><td>Huge storage; encrypted payload (HTTPS) not readable</td></tr>\n<tr><td>NetFlow / IPFIX</td><td>Flow metadata: 5-tuple (src IP, dst IP, src port, dst port, protocol), bytes, packets, start/end time</td><td>No content</td></tr>\n<tr><td>Firewall logs</td><td>Allowed/denied connections, NAT translations</td><td>Only rule-based events</td></tr>\n<tr><td>IDS/IPS alerts</td><td>Attack signatures matched, anomalies</td><td>False positives / negatives</td></tr>\n<tr><td>Server and application logs</td><td>Web access logs, mail logs, authentication logs</td><td>Can be deleted/altered by attacker</td></tr>\n<tr><td>DHCP, DNS, proxy, VPN logs</td><td>Which device had which IP; domains visited; real user behind proxy/VPN</td><td>Short retention if not configured</td></tr>\n</table>\n\n<h2>2. Packet capture</h2>\n<ul>\n<li>NIC must be in <b>promiscuous mode</b> to capture all frames on the segment.</li>\n<li>Capture points on switched networks: <b>SPAN / port mirroring</b> on switch, or a hardware <b>network TAP</b> (passive, no packet loss, preferred for evidence).</li>\n<li><b>libpcap</b> (Linux) / Npcap (Windows) is the capture library. File formats: <b>.pcap</b> and newer <b>.pcapng</b>.</li>\n<li><b>tcpdump</b>: command-line capture. Example: <code>tcpdump -i eth0 -w case1.pcap host 10.0.0.5</code>. Capture filters use BPF syntax (<code>port 80</code>, <code>tcp</code>).</li>\n<li><b>Wireshark</b> (earlier Ethereal): GUI analyser. Display filters: <code>ip.addr == 10.0.0.5</code>, <code>tcp.port == 443</code>, <code>http.request</code>, <code>dns</code>. Features: Follow TCP stream, Export Objects (HTTP files), Statistics &gt; Conversations, Expert info.</li>\n<li>Other tools: tshark (CLI Wireshark), NetworkMiner (extracts files, images, credentials), Zeek (formerly Bro) for logs.</li>\n<li>Hash the pcap file after capture; record time source and time zone.</li>\n</ul>\n\n<h2>3. IDS / IPS</h2>\n<ul>\n<li><b>IDS</b> detects and alerts (passive). <b>IPS</b> sits inline and blocks (active).</li>\n<li><b>NIDS</b> watches network traffic; <b>HIDS</b> watches one host (files, logs).</li>\n<li><b>Signature-based</b>: matches known patterns; fast, misses new (zero-day) attacks. <b>Anomaly-based</b>: compares with normal baseline; detects new attacks, more false positives.</li>\n<li><b>Snort</b>: open-source NIDS/NIPS written by Martin Roesch (1998), now with Cisco. Modes: sniffer, packet logger, NIDS. Rule = header + options:<br><code>alert tcp any any -&gt; 192.168.1.0/24 80 (msg:\"Possible attack\"; content:\"/etc/passwd\"; sid:1000001; rev:1;)</code></li>\n<li>Rule actions: alert, log, pass, drop, reject. Suricata is another open-source IDS/IPS (multi-threaded).</li>\n</ul>\n\n<h2>4. Log analysis</h2>\n<ul>\n<li><b>Syslog</b> (UDP 514) collects logs from routers, firewalls, Linux servers on a central server.</li>\n<li><b>Windows Security events</b>: 4624 successful logon, 4625 failed logon, 4720 user account created, 1102 audit log cleared.</li>\n<li><b>Web server logs</b> (Apache/Nginx access.log): client IP, time, request, status code, user-agent; show SQL injection, brute force, directory traversal.</li>\n<li><b>SIEM</b> (e.g. Splunk, ELK, QRadar) correlates logs from many sources on one timeline.</li>\n<li>Always normalise <b>time zones</b> (UTC vs IST = UTC+5:30) and check clock sync (NTP).</li>\n<li>CERT-In directions of 28 April 2022: service providers must keep ICT logs for 180 days in India and report cyber incidents within 6 hours.</li>\n</ul>\n\n<h2>5. IP tracing and anonymity</h2>\n<table class=\"rapid\">\n<tr><th>Item</th><th>Point for investigator</th></tr>\n<tr><td>WHOIS / RIR</td><td>Find ISP/owner of IP; APNIC is the RIR for Asia-Pacific (India)</td></tr>\n<tr><td>ISP request</td><td>Give IP + date + time + time zone (+ source port for CGNAT) to get subscriber; by notice under BNSS s.94 / IT Act</td></tr>\n<tr><td>NAT / CGNAT</td><td>Many users share one public IP; need port and NAT logs</td></tr>\n<tr><td>Proxy</td><td>Server hides client IP; proxy logs show real IP</td></tr>\n<tr><td>VPN</td><td>Encrypted tunnel; IP seen is VPN server; need VPN provider logs</td></tr>\n<tr><td>Tor</td><td>Onion routing via 3 relays (guard, middle, exit); exit node IP only; .onion hidden services</td></tr>\n</table>\n<p>Email tracing: read <b>Received:</b> headers from bottom to top; the lowest trusted one gives the sender's originating server/IP.</p>\n\n<div class=\"note\"><b>Remember</b><ul>\n<li>pcap = full content; NetFlow = metadata (5-tuple) only.</li>\n<li>Network TAP is better than SPAN for evidential capture.</li>\n<li>Wireshark uses display filters; tcpdump uses BPF capture filters.</li>\n<li>IDS alerts; IPS blocks inline.</li>\n<li>Snort is a signature-based open-source NIDS by Martin Roesch.</li>\n<li>Event ID 4625 = failed logon; 1102 = security log cleared.</li>\n<li>Tor uses 3 relays; investigators usually see only the exit node.</li>\n</ul></div>\n\n<h2>Model questions</h2>\n<details><summary>Q1. What are the sources of evidence in network forensics?</summary><ul>\n<li>Full packet capture (pcap) with content.</li>\n<li>NetFlow/IPFIX flow records (who talked to whom, when, how much).</li>\n<li>Firewall, IDS/IPS, proxy, VPN logs.</li>\n<li>Server logs: web, mail, DNS, DHCP, authentication.</li>\n<li>Router/switch logs, ARP and MAC tables; ISP records.</li>\n</ul></details>\n<details><summary>Q2. Explain the use of Wireshark and tcpdump in an investigation.</summary><ul>\n<li>Both use libpcap to capture packets and save as pcap/pcapng.</li>\n<li>tcpdump: command-line, BPF capture filters, suitable for servers.</li>\n<li>Wireshark: GUI, protocol decoding, display filters like ip.addr==x.</li>\n<li>Follow TCP stream, export HTTP objects, conversation statistics.</li>\n<li>Hash pcap, note time zone, keep chain of custody.</li>\n</ul></details>\n<details><summary>Q3. Differentiate IDS and IPS. Explain Snort.</summary><ul>\n<li>IDS: passive, alerts only; IPS: inline, drops/blocks.</li>\n<li>Signature-based vs anomaly-based detection.</li>\n<li>Snort: open-source NIDS/NIPS; modes sniffer, logger, NIDS.</li>\n<li>Rule header (action, protocol, IPs, ports, direction) + options (msg, content, sid).</li>\n<li>Alerts give time, source and target of attack for investigation.</li>\n</ul></details>\n<details><summary>Q4. How do NAT, proxies, VPN and Tor make IP tracing difficult?</summary><ul>\n<li>NAT/CGNAT: many users behind one IP; need port + NAT logs.</li>\n<li>Proxy: target sees proxy IP; obtain proxy logs.</li>\n<li>VPN: encrypted tunnel; need VPN provider records.</li>\n<li>Tor: 3 encrypted relays; only exit node visible.</li>\n<li>Correlate with timestamps, payment, device artefacts and other logs.</li>\n</ul></details>\n<details><summary>Q5. Write a note on log analysis in network forensics.</summary><ul>\n<li>Collect syslog, Windows event logs, web and firewall logs; hash copies.</li>\n<li>Normalise time zones (UTC/IST) and check NTP sync.</li>\n<li>Look for failed logons (4625), new accounts (4720), log clearing (1102).</li>\n<li>Use SIEM for correlation and a single timeline.</li>\n<li>CERT-In 2022: logs kept for 180 days; incidents reported in 6 hours.</li>\n</ul></details>",
+ "practice": [
+  {
+   "q": "Which record type contains only metadata like the 5-tuple and byte counts?",
+   "o": [
+    "pcap",
+    "NetFlow",
+    "Syslog payload",
+    "Memory dump"
+   ],
+   "a": 2,
+   "w": "NetFlow records flows without packet content."
+  },
+  {
+   "q": "Windows Security Event ID 4625 means:",
+   "o": [
+    "Successful logon",
+    "Account created",
+    "Failed logon",
+    "Log cleared"
+   ],
+   "a": 3,
+   "w": "4625 records an account that failed to log on."
+  },
+  {
+   "q": "Snort is primarily a:",
+   "o": [
+    "Disk imager",
+    "Network IDS/IPS",
+    "Password cracker",
+    "Mobile tool"
+   ],
+   "a": 2,
+   "w": "Snort is an open-source signature-based network intrusion detection/prevention system."
+  },
+  {
+   "q": "Which device copies network traffic passively without loss and is preferred for evidence?",
+   "o": [
+    "Hub",
+    "SPAN port",
+    "Network TAP",
+    "Proxy"
+   ],
+   "a": 3,
+   "w": "A hardware TAP passively copies all traffic, including errors."
+  },
+  {
+   "q": "As per CERT-In directions (2022), ICT logs must be retained for:",
+   "o": [
+    "30 days",
+    "90 days",
+    "180 days",
+    "1 year"
+   ],
+   "a": 3,
+   "w": "The 28 April 2022 directions require 180 days of log retention."
+  }
+ ],
+ "more": 0
+}

@@ -1,0 +1,68 @@
+{
+ "book": "tgfsl-cs-en",
+ "ch": 16,
+ "slug": "forensic-audio-video-speaker-identification-cctv",
+ "title": "Forensic Audio and Video Analysis",
+ "seo": "Forensic Audio & Video, Speaker ID, CCTV | TG FSL Notes",
+ "desc": "Short notes on sampling, Nyquist, bit depth, codecs, speaker identification, spectrograms, ENF analysis, tampering detection, enhancement and CCTV/DVR forensics.",
+ "kw": "forensic audio analysis, nyquist theorem sampling, speaker identification forensic, spectrogram voice, enf analysis 50 hz, video tampering detection, cctv dvr forensics, video enhancement, tgfsl scientific assistant computers, tslprb fsl computer syllabus",
+ "body": "<p><b>Forensic audio and video analysis</b> is the scientific examination of recordings to establish authenticity, identify speakers, persons or objects, enhance clarity, and reconstruct events, in a way acceptable to a court.</p>\n\n<h2>1. Digital audio basics</h2>\n<ul>\n<li><b>Sampling</b>: measuring the analogue signal at fixed intervals; sampling rate in Hz (samples per second).</li>\n<li><b>Nyquist theorem</b>: sampling rate must be at least <b>twice the highest frequency</b> in the signal; otherwise <b>aliasing</b> occurs. Nyquist frequency = half the sampling rate.</li>\n<li>Telephone speech: 8 kHz sampling (voice band about 300&ndash;3400 Hz). Audio CD: 44.1 kHz, 16-bit. Video/professional: 48 kHz.</li>\n<li><b>Bit depth</b>: bits per sample; decides dynamic range (about 6 dB per bit; 16-bit &asymp; 96 dB). <b>Quantisation</b> error = noise from rounding.</li>\n<li>Bit rate (uncompressed) = sampling rate &times; bit depth &times; channels; e.g. CD = 44100 &times; 16 &times; 2 = 1411 kbps.</li>\n</ul>\n<table class=\"rapid\">\n<tr><th>Format / codec</th><th>Type</th><th>Remark</th></tr>\n<tr><td>WAV (PCM), AIFF</td><td>Uncompressed</td><td>Best for analysis; working copies saved as WAV</td></tr>\n<tr><td>FLAC</td><td>Lossless compression</td><td>Exact original recoverable</td></tr>\n<tr><td>MP3, AAC, WMA, Opus</td><td>Lossy</td><td>Removes data; repeated saving leaves double-compression traces</td></tr>\n<tr><td>AMR</td><td>Lossy speech codec</td><td>Common in mobile call recordings</td></tr>\n<tr><td>H.264 (AVC), H.265 (HEVC)</td><td>Lossy video codecs</td><td>Common in phones and CCTV; use I, P, B frames</td></tr>\n<tr><td>MP4, MOV, AVI, MKV</td><td>Containers</td><td>Hold audio + video streams + metadata</td></tr>\n</table>\n\n<h2>2. Speaker identification</h2>\n<ul>\n<li>Compares a <b>questioned</b> recording with <b>specimen</b> (control) voice samples of a suspect. Specimen should match in text, language, channel (phone/mic) and speaking style.</li>\n<li><b>Auditory-perceptual</b>: trained examiner listens for accent, dialect, pronunciation, speech defects.</li>\n<li><b>Spectrographic</b> (voiceprint, popularised by L.G. Kersta, 1962): compares formants and patterns of same words.</li>\n<li><b>Acoustic-phonetic</b>: measures fundamental frequency (pitch, F0), formants F1&ndash;F3, speaking rate.</li>\n<li><b>Automatic Speaker Recognition (ASR)</b>: features like MFCC; models GMM, i-vector, x-vector; result given as <b>likelihood ratio</b>.</li>\n<li>Text-dependent (same words) vs text-independent (any speech). Verification = 1:1 claim check; identification = 1:N.</li>\n<li>Specimen voice samples can be directed by a Magistrate under <b>BNSS 2023 s.349</b>.</li>\n</ul>\n<p><b>Spectrogram</b>: a picture of sound &ndash; x-axis time, y-axis frequency, darkness/colour shows intensity. Shows formants, pitch harmonics, noise, edits and clicks.</p>\n\n<h2>3. Authenticity and tampering detection</h2>\n<table class=\"rapid\">\n<tr><th>Check</th><th>What it reveals</th></tr>\n<tr><td>Critical listening &amp; waveform</td><td>Abrupt cuts, clicks, change in background noise or room sound</td></tr>\n<tr><td>Spectrogram analysis</td><td>Discontinuities, inserted segments, gaps</td></tr>\n<tr><td>ENF analysis</td><td>Electrical Network Frequency hum (50 Hz in India, 60 Hz in USA) is recorded unknowingly; its small variations are matched with grid records to verify date/time and find cuts/splices</td></tr>\n<tr><td>Metadata &amp; file structure</td><td>Device make/model, creation dates, encoder software, header vs device's normal format</td></tr>\n<tr><td>Compression analysis</td><td>Double compression indicates re-saving/editing</td></tr>\n<tr><td>Video frame analysis</td><td>Frame deletion/duplication/insertion, copy-move forgery, GOP structure breaks, timestamp jumps</td></tr>\n<tr><td>Source camera identification</td><td>PRNU (sensor pattern noise) links video/image to a specific camera</td></tr>\n</table>\n<p><b>Deepfakes</b> (AI-made face/voice) are checked for lip-sync errors, blinking, lighting, boundary artefacts and spectral anomalies in voice.</p>\n\n<h2>4. Video forensics and enhancement</h2>\n<ul>\n<li><b>Frame rate</b>: frames per second (fps); PAL 25 fps (India), NTSC 29.97 fps. CCTV often records at low fps to save space, so fast actions may be missed.</li>\n<li><b>Resolution</b> and compression limit detail; enhancement cannot create detail that was never captured.</li>\n<li>Enhancement techniques: brightness/contrast, sharpening, noise reduction, frame averaging, deinterlacing, stabilisation, motion deblur, perspective correction, zoom with interpolation.</li>\n<li>Audio enhancement: noise reduction, filtering (high-pass, notch for hum), equalisation, level normalisation.</li>\n<li>Rules: work on a verified copy, record every step (reproducible), never add or remove content; report hash of original.</li>\n<li><b>Photogrammetry</b>: height/speed estimation from video using known reference objects.</li>\n</ul>\n\n<h2>5. CCTV / DVR forensics</h2>\n<ul>\n<li>DVR (analogue cameras) and NVR (IP cameras) store video on internal HDD, often in a <b>proprietary file system/format</b>.</li>\n<li>Note DVR clock time vs actual time (time offset) before export &ndash; photograph the screen with a reference clock.</li>\n<li>Export native files with player software; prefer native over screen recording. If system is damaged, image the HDD and use specialised tools to recover.</li>\n<li>Retention is short (overwritten in days), so collect footage early.</li>\n<li>Footage is electronic record: certificate under <b>Bharatiya Sakshya Adhiniyam 2023 s.63</b> with hash values.</li>\n<li>Tools: Amped FIVE (video enhancement), Magnet DVR Examiner, iZotope RX and Adobe Audition (audio), Praat (phonetics), MediaInfo, FFmpeg/ffprobe, ExifTool (metadata).</li>\n</ul>\n\n<div class=\"note\"><b>Remember</b><ul>\n<li>Nyquist: sampling rate &ge; 2 &times; highest frequency; else aliasing.</li>\n<li>CD audio 44.1 kHz / 16-bit; telephone 8 kHz.</li>\n<li>About 6 dB dynamic range per bit; 16-bit &asymp; 96 dB.</li>\n<li>Mains frequency in India = 50 Hz (ENF analysis).</li>\n<li>Spectrogram: time vs frequency vs intensity.</li>\n<li>PRNU identifies the source camera.</li>\n<li>PAL = 25 fps; NTSC = 29.97 fps.</li>\n<li>Always analyse a hash-verified copy in uncompressed format.</li>\n</ul></div>\n\n<h2>Model questions</h2>\n<details><summary>Q1. Explain sampling, Nyquist theorem and bit depth in digital audio. (5 marks)</summary>\n<ul>\n<li>Sampling converts continuous signal into discrete values at fixed intervals.</li>\n<li>Nyquist: fs &ge; 2 fmax; below this, aliasing distorts signal.</li>\n<li>Examples: telephone 8 kHz, CD 44.1 kHz.</li>\n<li>Bit depth = bits per sample; more bits, more dynamic range (~6 dB/bit), less quantisation noise.</li>\n<li>Bit rate = fs &times; bit depth &times; channels (CD 1411 kbps).</li>\n</ul></details>\n<details><summary>Q2. Describe the methods of forensic speaker identification. (5 marks)</summary>\n<ul>\n<li>Questioned vs specimen samples recorded in similar conditions.</li>\n<li>Auditory: accent, dialect, voice quality, speech habits.</li>\n<li>Spectrographic/acoustic: formants, pitch (F0), speaking rate.</li>\n<li>Automatic: MFCC features, GMM/i-vector/x-vector models; likelihood ratio output.</li>\n<li>Limitations: noise, channel mismatch, disguise, short samples.</li>\n</ul></details>\n<details><summary>Q3. What is ENF analysis? How does it help authenticate a recording? (5 marks)</summary>\n<ul>\n<li>Mains power hum (50 Hz India) gets embedded in recordings near power lines or mains-powered devices.</li>\n<li>Grid frequency varies slightly and uniquely over time.</li>\n<li>Extracted ENF is matched with grid reference database.</li>\n<li>Confirms date/time of recording.</li>\n<li>Breaks or jumps in ENF pattern show edits, deletions or insertions.</li>\n</ul></details>\n<details><summary>Q4. Explain the procedure for collecting and examining CCTV/DVR footage. (5 marks)</summary>\n<ul>\n<li>Act fast before overwrite; document DVR make/model, camera list.</li>\n<li>Record time offset against a reference clock.</li>\n<li>Export in native format with player; or seize/image the HDD with write blocker.</li>\n<li>Hash and maintain chain of custody; BSA 2023 s.63 certificate.</li>\n<li>Analyse on copy: playback, enhancement, frame analysis, tampering checks.</li>\n</ul></details>\n<details><summary>Q5. How is tampering in a video recording detected? (5 marks)</summary>\n<ul>\n<li>Metadata and container structure compared with genuine samples from the same device.</li>\n<li>Frame-level checks: duplicated/missing frames, timestamp jumps, GOP breaks.</li>\n<li>Double compression artefacts show re-encoding.</li>\n<li>Copy-move and splicing detection; PRNU mismatch for inserted parts.</li>\n<li>Audio track: ENF and background noise continuity.</li>\n</ul></details>",
+ "practice": [
+  {
+   "q": "To record a signal with highest frequency 4 kHz without aliasing, the minimum sampling rate is:",
+   "o": [
+    "4 kHz",
+    "8 kHz",
+    "16 kHz",
+    "44.1 kHz"
+   ],
+   "a": 2,
+   "w": "Nyquist: at least twice the highest frequency."
+  },
+  {
+   "q": "The ENF used for authenticating recordings in India is:",
+   "o": [
+    "50 Hz",
+    "60 Hz",
+    "25 Hz",
+    "100 Hz"
+   ],
+   "a": 1,
+   "w": "Indian power grid runs at 50 Hz."
+  },
+  {
+   "q": "A spectrogram displays:",
+   "o": [
+    "Amplitude vs time only",
+    "Frequency vs time with intensity",
+    "Phase vs frequency",
+    "Bit rate vs file size"
+   ],
+   "a": 2,
+   "w": "It shows time, frequency and intensity together."
+  },
+  {
+   "q": "Which technique links a video to a specific camera sensor?",
+   "o": [
+    "ENF",
+    "MFCC",
+    "PRNU",
+    "GOP"
+   ],
+   "a": 3,
+   "w": "Photo Response Non-Uniformity is a unique sensor noise pattern."
+  },
+  {
+   "q": "The standard sampling rate of audio CD is:",
+   "o": [
+    "8 kHz",
+    "22.05 kHz",
+    "44.1 kHz",
+    "96 kHz"
+   ],
+   "a": 3,
+   "w": "CD audio uses 44.1 kHz, 16-bit, stereo."
+  }
+ ],
+ "more": 0
+}

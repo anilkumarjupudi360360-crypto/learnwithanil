@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Computer Forensic Tools: EnCase, FTK, Autopsy | TG FSL Notes</title>
+<meta name="description" content="Crisp notes on EnCase, FTK, Autopsy/Sleuth Kit, X-Ways, Volatility, Magnet AXIOM, Wireshark, Cellebrite, Tableau and C-DAC tools CyberCheck, Win-LiFT.">
+<link rel="canonical" href="https://learnwithanil.in/ts-police-fsl/notes/computer-forensic-tools-encase-ftk-autopsy-cdac.html">
+<meta property="og:type" content="article"><meta property="og:title" content="Computer Forensic Tools: EnCase, FTK, Autopsy | TG FSL Notes"><meta property="og:description" content="Crisp notes on EnCase, FTK, Autopsy/Sleuth Kit, X-Ways, Volatility, Magnet AXIOM, Wireshark, Cellebrite, Tableau and C-DAC tools CyberCheck, Win-LiFT."><meta property="og:url" content="https://learnwithanil.in/ts-police-fsl/notes/computer-forensic-tools-encase-ftk-autopsy-cdac.html">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=IBM+Plex+Mono:wght@400;500&family=Source+Sans+3:wght@400;600;700&family=Noto+Sans+Telugu:wght@400;600&display=swap">
+<link rel="stylesheet" href="/shared/25c1d498b15b.css">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#1846C7">
+<style>.twa #navSub,.twa [data-act="openpay"],.twa a[href*="buy=pyq"],.twa a[href*="buy=mock"],.twa a[href*="buy=combo"],.twa div.buy:not(#buy),.twa #buy>.price,.twa #buy>ul,.twa #buy>.eyebrow,.twa .note-buy a[target="_blank"],.twa table.plans,.twa h2:has(+table.plans),.twa .twa-hide{display:none!important}</style>
+<script src="/shared/fe0c507dd100.js"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PN0QCDCJBL"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-PN0QCDCJBL");</script>
+<script src="/shared/52eb15fd650b.js"></script>
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Computer Forensic Tools: EnCase, FTK, Autopsy | TG FSL Notes", "description": "Crisp notes on EnCase, FTK, Autopsy/Sleuth Kit, X-Ways, Volatility, Magnet AXIOM, Wireshark, Cellebrite, Tableau and C-DAC tools CyberCheck, Win-LiFT.", "url": "https://learnwithanil.in/ts-police-fsl/notes/computer-forensic-tools-encase-ftk-autopsy-cdac.html", "isPartOf": {"@type": "WebSite", "name": "Learn with Anil", "url": "https://learnwithanil.in/"}, "author": {"@type": "Person", "name": "Jupudi Anil Kumar", "url": "https://learnwithanil.in/about.html"}, "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://learnwithanil.in/"}, {"@type": "ListItem", "position": 2, "name": "TG FSL (Computers)", "item": "https://learnwithanil.in/ts-police-fsl/"}, {"@type": "ListItem", "position": 3, "name": "Current Computer Forensic Tools", "item": "https://learnwithanil.in/ts-police-fsl/notes/computer-forensic-tools-encase-ftk-autopsy-cdac.html"}]}}</script>
+<meta name="keywords" content="computer forensic tools notes, encase vs ftk, autopsy sleuth kit, volatility memory forensics, cdac cybercheck truback mobilecheck, win-lift live forensics, open source vs commercial forensic tools, tgfsl scientific assistant computers, tslprb fsl computer syllabus">
+</head>
+<body>
+<header class="tb"><div class="wrap"><a class="brand" href="/" aria-label="Learn with Anil, all exams"><span class="bm" aria-hidden="true">LA</span><span class="bt"><b>Learn with Anil</b><span>PYQs for every exam</span></span></a><nav class="tbn" aria-label="Main"><a href="/">All Exams</a><a href="/ts-police-si/">TS Police SI</a><a href="/ts-police-si/papers/">Previous Papers</a><a href="/ts-police-si/practice/">Practice</a><a href="/ts-police-si/mock-test.html">Mock Tests</a></nav><a class="hsub" id="hsub" href="/ts-police-si/?buy=pyq" title="One ₹149 payment opens every PYQ, mock test and book on the site for 12 months">Subscribe ₹149</a></div></header>
+<script>try{var P=JSON.parse(localStorage.getItem("lwa-passes-v1")||"{}").all||{};if(P.paid&&P.pyq&&new Date(P.pyq+"T23:59:59+05:30")>=new Date())document.getElementById("hsub").hidden=true;}catch(e){}</script>
+<section class="sh ph" style="--ph:url(/ex-ts-police-si-h.webp)"><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span class="sep" aria-hidden="true">›</span><a href="/ts-police-fsl/">TG FSL (Computers)</a><span class="sep" aria-hidden="true">›</span><span aria-current="page">Current Computer Forensic Tools</span></nav><p class="ey">Free notes · TG FSL Computers · Chapter 14</p><h1>Current Computer Forensic Tools: TG FSL Computers notes</h1>
+<p class="lede">Short notes for the TSLPRB Forensic Science Laboratory Computers posts: Current Computer Forensic Tools. Definitions, tables and model answers.</p><p class="passon" hidden></p></div><p class="sh-cr">Photo: <a href="https://commons.wikimedia.org/wiki/File:James_Street_police_station,_Hyderabad.jpg" target="_blank" rel="noopener">James Street police station, Hyderabad</a>, adbh266, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener license">CC BY-SA 4.0</a></p></section>
+<main class="wrap">
+<link rel="stylesheet" href="/shared/940c708595eb.css"><p class="kn-book">Free notes · TG FSL Scientific Officer / Scientific Assistant (Computers) · Chapter 14 of 16</p><p><b>Computer forensic tools</b> are hardware and software used to acquire, preserve, examine, analyse and report digital evidence in a forensically sound and repeatable way. Courts accept results more easily when the tool is widely used, tested and its output can be verified by hash.</p>
+
+<h2>1. Categories of tools</h2>
+<ul>
+<li><b>Acquisition / imaging</b>: FTK Imager, dd/dcfldd, Guymager, EnCase Imager, TrueBack.</li>
+<li><b>Write blockers</b> (hardware): Tableau (now OpenText), WiebeTech, CRU; software write block via registry/Linux read-only mount.</li>
+<li><b>Full analysis suites</b>: EnCase, FTK, Autopsy, X-Ways, Magnet AXIOM, CyberCheck.</li>
+<li><b>Memory forensics</b>: Volatility, Rekall; capture tools DumpIt, Magnet RAM Capture, Belkasoft RAM Capturer, WinPmem, LiME (Linux/Android).</li>
+<li><b>Mobile forensics</b>: Cellebrite UFED, Oxygen Forensic Detective, MSAB XRY, MOBILedit, MobileCheck.</li>
+<li><b>Network forensics</b>: Wireshark, tcpdump, NetworkMiner, Zeek (Bro).</li>
+<li><b>Specialised</b>: RegRipper (registry), bulk_extractor (emails, URLs, card numbers), hashcat / John the Ripper (passwords), forensic Linux distros CAINE, Kali, SIFT Workstation.</li>
+</ul>
+
+<h2>2. Major tools at a glance</h2>
+<table class="rapid">
+<tr><th>Tool</th><th>Vendor / type</th><th>Key points</th></tr>
+<tr><td>EnCase Forensic</td><td>OpenText (earlier Guidance Software); commercial</td><td>Creates E01 (Expert Witness Format) images; EnScript automation; long court acceptance</td></tr>
+<tr><td>FTK (Forensic Toolkit)</td><td>Exterro (earlier AccessData); commercial</td><td>Database-backed, indexes all data at start so searches are fast; FTK Imager is free; PRTK for password recovery</td></tr>
+<tr><td>Autopsy / The Sleuth Kit (TSK)</td><td>Brian Carrier; open source</td><td>TSK = command-line tools (fls, icat, mmls, fsstat); Autopsy = GUI; timeline, keyword search, file carving, hash lookup</td></tr>
+<tr><td>X-Ways Forensics</td><td>X-Ways Software (Germany); commercial</td><td>Built on WinHex hex editor; light, fast, runs from USB without installation</td></tr>
+<tr><td>Volatility</td><td>Volatility Foundation; open source (Python)</td><td>RAM analysis: running processes (pslist, psscan), network connections, DLLs, injected code (malfind), hidden processes</td></tr>
+<tr><td>Magnet AXIOM</td><td>Magnet Forensics (Canada); commercial</td><td>Computer, mobile and cloud evidence in one case; artefact-based view; successor of IEF</td></tr>
+<tr><td>Wireshark</td><td>Open source (earlier Ethereal)</td><td>Packet capture and protocol analysis; reads/writes pcap; display filters, follow TCP stream</td></tr>
+<tr><td>Cellebrite UFED</td><td>Cellebrite (Israel); commercial</td><td>Mobile extraction (logical, file system, physical); Physical Analyzer for decoding</td></tr>
+<tr><td>Tableau write blockers</td><td>Hardware; commercial</td><td>Allow read, block write commands to SATA/IDE/USB/PCIe evidence drives</td></tr>
+</table>
+
+<h2>3. Open source vs commercial</h2>
+<table class="rapid">
+<tr><th>Point</th><th>Open source (Autopsy, TSK, Volatility, Wireshark)</th><th>Commercial (EnCase, FTK, AXIOM, UFED)</th></tr>
+<tr><td>Cost</td><td>Free</td><td>High licence + yearly renewal</td></tr>
+<tr><td>Source code</td><td>Open &ndash; can be reviewed, supports court testing of method</td><td>Closed (proprietary)</td></tr>
+<tr><td>Support / training</td><td>Community, documentation</td><td>Vendor support, certification (e.g. EnCE, ACE, MCFE, CCO/CCPA)</td></tr>
+<tr><td>Features</td><td>Strong core features; may lack new app parsers</td><td>Frequent updates, wide artefact and device support</td></tr>
+</table>
+<ul>
+<li>Good practice: <b>dual-tool verification</b> &ndash; confirm important findings with a second tool.</li>
+<li>Tool validation: NIST runs the <b>Computer Forensics Tool Testing (CFTT)</b> programme; labs also follow ISO/IEC 17025 for validation of methods.</li>
+</ul>
+
+<h2>4. Indigenous C-DAC tools</h2>
+<p>Developed by the Resource Centre for Cyber Forensics, <b>C-DAC Thiruvananthapuram</b> (under MeitY), and supplied to Indian police and forensic labs at lower cost.</p>
+<table class="rapid">
+<tr><th>Tool</th><th>Purpose</th></tr>
+<tr><td>CyberCheck</td><td>Disk forensic analysis suite &ndash; recovers deleted files, keyword search, file system and email analysis, report generation</td></tr>
+<tr><td>TrueBack</td><td>Disk imaging and cloning with write protection and hash verification</td></tr>
+<tr><td>MobileCheck</td><td>Mobile phone forensics &ndash; extraction and analysis of contacts, call logs, SMS, media</td></tr>
+<tr><td>Win-LiFT</td><td>Windows Live Forensics Tool &ndash; collects volatile data (RAM, processes, network connections) from a running Windows system</td></tr>
+</table>
+
+<h2>5. Choosing and using a tool</h2>
+<ul>
+<li>Must be forensically sound: no change to evidence, logs every action, verifies by hash.</li>
+<li>Repeatable (same examiner, same result) and reproducible (another examiner/tool, same result).</li>
+<li>Keep tool name, version and licence in the case notes and report.</li>
+<li>Output supports the certificate under <b>Bharatiya Sakshya Adhiniyam 2023 s.63</b> (hash values of images).</li>
+</ul>
+
+<div class="note"><b>Remember</b><ul>
+<li>EnCase &rarr; E01 format, EnScript; now owned by OpenText.</li>
+<li>FTK indexes data at case creation; FTK Imager is free.</li>
+<li>Autopsy is the GUI of The Sleuth Kit (open source).</li>
+<li>Volatility = memory (RAM) analysis framework in Python.</li>
+<li>X-Ways Forensics is based on WinHex.</li>
+<li>Wireshark was earlier named Ethereal.</li>
+<li>C-DAC Thiruvananthapuram: CyberCheck (disk), TrueBack (imaging), MobileCheck (mobile), Win-LiFT (live Windows).</li>
+<li>NIST CFTT tests forensic tools.</li>
+</ul></div>
+
+<h2>Model questions</h2>
+<details><summary>Q1. Compare EnCase, FTK and Autopsy. (5 marks)</summary>
+<ul>
+<li>EnCase: commercial (OpenText), E01 images, EnScript, strong court history.</li>
+<li>FTK: commercial (Exterro), indexes data up front, database-driven, fast search; FTK Imager free.</li>
+<li>Autopsy: free, open-source GUI for The Sleuth Kit; timeline, carving, keyword and hash search.</li>
+<li>All support hash verification, bookmarking and reporting.</li>
+<li>Choice depends on budget, case type, and lab validation.</li>
+</ul></details>
+<details><summary>Q2. What is memory forensics? Explain the role of Volatility. (5 marks)</summary>
+<ul>
+<li>Analysis of RAM dump to find volatile evidence lost on shutdown.</li>
+<li>Capture tools: DumpIt, WinPmem, Magnet RAM Capture, Win-LiFT, LiME.</li>
+<li>Volatility: open-source Python framework; plugins for processes, network connections, DLLs, command history, registry in memory.</li>
+<li>Detects malware: injected code (malfind), hidden processes (psscan vs pslist).</li>
+<li>Can reveal encryption keys and passwords present in memory.</li>
+</ul></details>
+<details><summary>Q3. Write a note on C-DAC indigenous cyber forensic tools. (5 marks)</summary>
+<ul>
+<li>Developed by C-DAC Thiruvananthapuram for Indian law enforcement.</li>
+<li>CyberCheck: disk analysis, deleted file recovery, keyword search, reports.</li>
+<li>TrueBack: imaging/cloning with hash verification.</li>
+<li>MobileCheck: mobile data extraction and analysis.</li>
+<li>Win-LiFT: live forensic collection from running Windows systems; low cost compared to imported tools.</li>
+</ul></details>
+<details><summary>Q4. Discuss open-source versus commercial forensic tools. (5 marks)</summary>
+<ul>
+<li>Open source: free, code can be examined, community support (Autopsy, TSK, Volatility).</li>
+<li>Commercial: vendor support, frequent updates, wide device coverage (EnCase, FTK, AXIOM, UFED).</li>
+<li>Open source helps transparency in court; commercial has certification and training.</li>
+<li>Labs use both; important results verified with two tools.</li>
+<li>Any tool must be validated (NIST CFTT, ISO/IEC 17025).</li>
+</ul></details><h2>Quick-check MCQs</h2><div class="kn-q"><b>1.</b> Autopsy is a graphical interface for:<ol><li>EnCase</li><li>The Sleuth Kit</li><li>Volatility</li><li>Wireshark</li></ol><details><summary>Show answer</summary><p><b>Answer: (2) The Sleuth Kit</b>. Autopsy is the GUI front end of The Sleuth Kit.</p></details></div><div class="kn-q"><b>2.</b> Which tool is mainly used for RAM (memory) analysis?<ol><li>Volatility</li><li>Tableau</li><li>TrueBack</li><li>Guymager</li></ol><details><summary>Show answer</summary><p><b>Answer: (1) Volatility</b>. Volatility is an open-source memory forensics framework.</p></details></div><div class="kn-q"><b>3.</b> The E01 (Expert Witness) image format is associated with:<ol><li>Wireshark</li><li>EnCase</li><li>Autopsy</li><li>Snort</li></ol><details><summary>Show answer</summary><p><b>Answer: (2) EnCase</b>. E01 is EnCase's evidence file format.</p></details></div><div class="kn-q"><b>4.</b> Win-LiFT developed by C-DAC is used for:<ol><li>Mobile extraction</li><li>Live forensics of Windows systems</li><li>Packet capture</li><li>Password cracking</li></ol><details><summary>Show answer</summary><p><b>Answer: (2) Live forensics of Windows systems</b>. Win-LiFT = Windows Live Forensics Tool.</p></details></div><div class="kn-q"><b>5.</b> X-Ways Forensics is based on which hex editor?<ol><li>HxD</li><li>WinHex</li><li>010 Editor</li><li>Hex Workshop</li></ol><details><summary>Show answer</summary><p><b>Answer: (2) WinHex</b>. X-Ways Forensics is built on WinHex.</p></details></div><div class="kn-cta"><b>About the exam.</b> TSLPRB selects on 100 marks: 70 marks weightage for your academics and FSL experience, and a 30-mark written exam, one descriptive paper of one hour. Write short, pointed answers: a definition, key points, a table or diagram. <br><a class="btn" href="/ts-police-fsl/">All TG FSL notes &amp; syllabus</a> <a class="btn" href="https://www.tgprb.in/FSL_PDF/FSL%20Notification.pdf">Official notification (PDF)</a> <a class="btn" href="/ts-police-si/">TS Police SI</a></div><div class="kn-nav"><a href="malware-covert-channels-social-engineering.html">← Ch 13: Malware, Covert Channels and Social Engineering</a><a href="../">All chapters</a><a href="ethical-hacking-vapt-cryptography-aes-rsa.html">Ch 15: Ethical Hacking and Cryptography →</a></div>
+</main>
+<footer><div class="wrap"><p style="margin:0 0 8px"><b>Learn with Anil</b> · <a href="/">LearnWithAnil.in</a>: previous year questions with answers for every exam.</p><p style="margin:0 0 8px"><a href="/appsc-pyqs.html">All APPSC previous question papers (PYQs)</a> · <a href="/ts-police-pyqs.html">All TS Police previous question papers</a> · <a href="/ap-police-pyqs.html">All AP Police previous question papers</a> · <a href="/exam-notifications.html">All exam notifications 2026</a> · <a href="/appsc-group-2-notification-2026.html">APPSC Group 2 Notification 2026</a> · <a href="/appsc-group-1-notification-2026.html">Group 1 Notification 2026</a> · <a href="/appsc-group-1/">APPSC Group-I</a> · <a href="/appsc-group-2/">APPSC Group-II</a> · <a href="/upsc-prelims/">UPSC Prelims</a> · <a href="/upsc-cse/">UPSC Mains</a> · <a href="/upsc-capf/">UPSC CAPF (AC)</a> · <a href="/upsc-cds/">UPSC CDS</a> · <a href="/upsc-ese/">UPSC ESE (IES) Prelims</a> · <a href="/upsc-nda/">UPSC NDA</a> · <a href="/upsc-epfo/">UPSC EPFO (APFC)</a> · <a href="/ssc-cgl/">SSC CGL</a> · <a href="/ssc-mts/">SSC MTS</a> · <a href="/ssc-chsl/">SSC CHSL</a> · <a href="/ssc-gd-constable/">SSC GD Constable</a> · <a href="/rrb-ntpc/">RRB NTPC</a> · <a href="/rrb-group-d/">RRB Group D</a> · <a href="/rrb-ntpc-2026-notification.html">RRB NTPC 2026 Notification</a> · <a href="/ts-police-si/">TS Police SI</a> · <a href="/ts-police-constable/">TS Police Constable</a> · <a href="/ap-police-si/">AP Police SI</a> · <a href="/ap-police-constable/">AP Police Constable</a> · <a href="/ap-police-si-notification-2026.html">AP Police SI Notification 2026</a> · <a href="/ap-police-constable-notification-2026.html">AP Police Constable Notification 2026</a> · <a href="/rpf-si/">RPF SI</a> · <a href="/rpf-constable/">RPF Constable</a> · <a href="/tnpsc-group-4/">TNPSC Group 4</a> · <a href="/tnpsc-pyqs.html">All TNPSC previous question papers</a> · <a href="/tnpsc-group-4-notification-2026.html">TNPSC Group 4 Notification 2026</a> · <a href="/karnataka-fda-sda/">KEA FDA &amp; SDA (Karnataka)</a> · <a href="/kea-pyqs.html">All KEA previous question papers</a> · <a href="/kea-fda-sda-notification-2026.html">KEA FDA SDA Notification 2026</a> · <a href="/karnataka-fda-sda/faq.html">KEA FDA SDA exam FAQ</a> · <a href="/karnataka-gpstr/">Karnataka GPSTR (Teacher Recruitment)</a> · <a href="/karnataka-cst/">Karnataka CST (Computer Science Teacher)</a> · <a href="/kea-ao-aao/">KEA AO &amp; AAO (Agriculture Officer)</a> · <a href="/karnataka-teacher-recruitment-notification-2026.html">Karnataka Teacher Recruitment 2026</a> · <a href="/karnataka-police-si/">Karnataka Police SI (KSP PSI)</a> · <a href="/karnataka-police-constable/">Karnataka Police Constable</a> · <a href="/karnataka-police-pyqs.html">All Karnataka Police previous question papers</a> · <a href="/kpsc-kas/">KPSC KAS (Gazetted Probationers)</a> · <a href="/kpsc-pyqs.html">All KPSC previous question papers</a> · <a href="/kpsc-kas-notification-2026.html">KPSC KAS Notification 2026</a> · <a href="/mpsc-group-c/">MPSC Group C (Maharashtra)</a> · <a href="/mpsc-pyqs.html">All MPSC previous question papers</a> · <a href="/mpsc-group-c-notification-2026.html">MPSC Group C Notification 2026</a> · <a href="/gsssb-cce/">GSSSB CCE (Gujarat)</a> · <a href="/gsssb-pyqs.html">All GSSSB previous question papers</a> · <a href="/gsssb-cce-notification-2026.html">GSSSB CCE Notification 2026</a> · <a href="/upsssc-inter-level/">UPSSSC Inter Level Mains</a> · <a href="/upsssc-pyqs.html">All UPSSSC previous question papers</a> · <a href="/upsssc-inter-level-notification-2026.html">UPSSSC Inter Level Notification 2026</a> · <a href="/uppsc-ro-aro/">UPPSC RO/ARO</a> · <a href="/uppsc-pyqs.html">All UPPSC previous question papers</a> · <a href="/uppsc-ro-aro-notification-2026.html">UPPSC RO/ARO Notification 2026</a> · <a href="/ukpsc-lower-pcs/">UKPSC Lower PCS (Uttarakhand)</a> · <a href="/ukpsc-pyqs.html">All UKPSC previous question papers</a> · <a href="/ukpsc-lower-pcs-notification-2026.html">UKPSC Lower PCS Notification 2026</a> · <a href="/cg-vyapam-group-2/">CG Vyapam Group 2 (Chhattisgarh)</a> · <a href="/cg-vyapam-pyqs.html">All CG Vyapam previous question papers</a> · <a href="/cg-vyapam-group-2-notification-2026.html">CG Vyapam Group 2 Notification 2026</a> · <a href="/mppsc-state-service/">MPPSC State Service (Madhya Pradesh)</a> · <a href="/mppsc-pyqs.html">All MPPSC previous question papers</a> · <a href="/mpesb-group-4/">MPESB Group-4 (Assistant Grade-3)</a> · <a href="/ap-lawcet/">AP LAWCET (LLB entrance)</a> · <a href="/tg-lawcet/">TG LAWCET (TS LAWCET)</a> · <a href="/bpsc-cce/">BPSC CCE (Bihar)</a> · <a href="/bpsc-pyqs.html">All BPSC previous question papers</a> · <a href="/rajasthan-cet/">Rajasthan CET (Graduation Level)</a> · <a href="/rssb-pyqs.html">All RSSB previous question papers</a> · <a href="/haryana-cet-group-d/">Haryana CET Group D mock tests</a> · <a href="/opsc-aso/">OPSC ASO (Odisha)</a> · <a href="/opsc-pyqs.html">All OPSC previous question papers</a> · <a href="/opsc-aso-notification-2026.html">OPSC ASO Notification 2026</a> · <a href="/olm/">OLM &amp; Mission Shakti (Odisha)</a> · <a href="/osssc-lab-technician/">OSSSC Lab Technician (Odisha)</a> · <a href="/wbpsc-ido/">WBPSC IDO (West Bengal)</a> · <a href="/wbpsc-pyqs.html">All WBPSC previous question papers</a> · <a href="/wbpsc-ido-notification-2026.html">WBPSC IDO Notification 2026</a> · <a href="/dsssb/">DSSSB MTS &amp; JE (Delhi)</a> · <a href="/dsssb-pyqs.html">All DSSSB previous question papers</a> · <a href="/dsssb-mts-je-notification-2026.html">DSSSB MTS &amp; JE Notification 2026</a> · <a href="/jkssb-je-civil/">JKSSB JE Civil (J&amp;K)</a> · <a href="/jkssb-pyqs.html">All JKSSB previous question papers</a> · <a href="/jkssb-je-civil-notification-2026.html">JKSSB JE Civil Notification 2026</a> · <a href="/meghalaya-psc/">Meghalaya PSC</a> · <a href="/meghalaya-psc-pyqs.html">All Meghalaya PSC previous question papers</a> · <a href="/meghalaya-psc-notification-2026.html">Meghalaya PSC Notification 2026</a> · <a href="/rpf-pyqs.html">All RPF previous question papers</a> · <a href="/appsc-amvi/">APPSC AMVI</a> · <a href="/tgpsc-amvi/">TGPSC AMVI</a> · <a href="/tgpsc-mpso-aso/">TGPSC MPSO / ASO mock tests</a> · <a href="/tgpsc-group-1/">TGPSC Group-I</a> · <a href="/tgpsc-group-2/">TGPSC Group-II</a> · <a href="/tg-tet/">TG TET (TS TET)</a> · <a href="/ctet/">CTET (Central TET)</a> · <a href="/appsc-endowment-officer/">APPSC Endowment Officer (EO Grade-III)</a> · <a href="/appsc-eo-grade-3-notification-2026.html">EO Grade-III Notification 2026</a> · <a href="/appsc-analyst-grade-2/">APPSC Analyst Grade-II</a> · <a href="/appsc-assistant-environmental-engineer/">APPSC Assistant Environmental Engineer</a> · <a href="/appsc-assistant-statistical-officer/">APPSC Assistant Statistical Officer (ASO)</a> · <a href="/appsc-forest-range-officer/">APPSC Forest Range Officer (FRO)</a> · <a href="/appsc-hostel-welfare-officer/">APPSC Hostel Welfare Officer (HWO)</a> · <a href="/appsc-supervisor/">APPSC Supervisor Grade-I</a> · <a href="/appsc-panchayat-secretary/">APPSC Panchayat Secretary (Group-III)</a> · <a href="/appsc-forest-section-officer/">APPSC Forest Section Officer (FSO)</a> · <a href="/appsc-forest-beat-officer/">APPSC Forest Beat Officer (FBO)</a> · <a href="/sbi-po/">SBI PO mock tests</a> · <a href="/ibps-so/">IBPS SO mock tests</a> · <a href="/study-material.html">Study material (books)</a> · <a href="/">All exams</a> · <a href="/about.html">About Jupudi Anil Kumar</a> · <a href="/help.html">Help &amp; grievances</a> · <a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a> · <a href="/refund.html">Refunds</a> · <a href="/delivery.html">Delivery</a> · <a href="/contact.html">Contact</a> · <a href="/funders.html">Fund this project</a></p>Questions are from TSLPRB's official question paper and answers from TSLPRB's final key. Explanations are by Jupudi Anil Kumar, Learn with Anil (Instagram: @learn_with_anil06). Not affiliated with TSLPRB. Visits are counted with Google Analytics.</div></footer>
+<script src="/shared/e8aa996786b8.js"></script>
+</body>
+</html>

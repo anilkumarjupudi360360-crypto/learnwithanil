@@ -1,0 +1,68 @@
+{
+ "book": "tgfsl-cs-en",
+ "ch": 7,
+ "slug": "trees-hash-tables-digital-signature-pki-it-act",
+ "title": "Trees, Hash Tables and Digital Signatures",
+ "seo": "Trees, Hash Tables & Digital Signatures | TG FSL Notes",
+ "desc": "Binary tree, BST traversals, B-tree in file systems, hash tables and collisions, MD5/SHA, digital signature process, PKI, CCA and IT Act s.3, s.3A explained simply.",
+ "kw": "tgfsl scientific assistant computers, tslprb fsl computer syllabus, binary search tree traversal, b tree file system, hash table collision, md5 sha256, digital signature process, pki certifying authority, it act section 3a, controller of certifying authorities",
+ "body": "<h2>Trees, Hash Tables and Digital Signatures</h2>\n<p><b>Definition:</b> Trees and hash tables are data structures for fast storage and search of data; cryptographic hash functions and digital signatures prove that electronic data is unchanged and comes from a known person.</p>\n\n<h2>1. Trees</h2>\n<ul>\n<li><b>Tree:</b> non-linear, hierarchical structure of nodes; top node = root, nodes without children = leaves.</li>\n<li><b>Binary tree:</b> each node has at most 2 children (left, right). Maximum nodes at level i = 2<sup>i</sup> (root at level 0); maximum nodes in a tree of height h = 2<sup>h+1</sup> - 1.</li>\n<li><b>Binary Search Tree (BST):</b> left subtree keys are smaller, right subtree keys are larger than the node. Search/insert average O(log n), worst O(n) when the tree becomes skewed.</li>\n<li><b>Balanced trees:</b> AVL, Red-Black keep height O(log n).</li>\n</ul>\n<table class=\"rapid\">\n<tr><th>Traversal</th><th>Order</th><th>Note</th></tr>\n<tr><td>Inorder</td><td>Left, Node, Right</td><td>Gives sorted order in a BST</td></tr>\n<tr><td>Preorder</td><td>Node, Left, Right</td><td>Used to copy a tree</td></tr>\n<tr><td>Postorder</td><td>Left, Right, Node</td><td>Used to delete a tree</td></tr>\n<tr><td>Level order</td><td>Level by level (queue)</td><td>Breadth-first</td></tr>\n</table>\n<p><b>Example:</b> Insert 50, 30, 70, 20, 40, 60, 80 into a BST. Inorder = 20 30 40 50 60 70 80; Preorder = 50 30 20 40 70 60 80; Postorder = 20 40 30 60 80 70 50.</p>\n\n<h2>2. B-tree and file systems</h2>\n<ul>\n<li><b>B-tree:</b> self-balancing multi-way search tree; each node holds many keys and children; all leaves at the same level. Designed for disks: fewer node reads (block reads) per search.</li>\n<li><b>B+ tree:</b> all data/records in leaves, leaves linked for fast sequential access; internal nodes hold only keys.</li>\n<li><b>Use:</b> NTFS directory indexes ($I30 index, B+ tree), HFS+ catalog file, APFS, ext4 directory index (HTree), databases (indexes in MySQL, SQLite).</li>\n<li><b>Forensic note:</b> deleted file names can remain in slack of NTFS $I30 index records and can be recovered.</li>\n</ul>\n\n<h2>3. Hash tables</h2>\n<ul>\n<li>Stores key-value pairs; a <b>hash function</b> converts the key into an array index. Average search, insert, delete = O(1).</li>\n<li><b>Collision:</b> two keys map to the same index.</li>\n<li><b>Separate chaining:</b> each slot keeps a linked list of entries.</li>\n<li><b>Open addressing:</b> find another free slot by linear probing (i+1, i+2...), quadratic probing (i+1<sup>2</sup>, i+2<sup>2</sup>...), or double hashing (second hash function).</li>\n<li><b>Load factor</b> = number of entries / table size; when high, the table is resized (rehashing).</li>\n<li>Example: h(k) = k mod 10; keys 23 and 43 both go to slot 3 (collision).</li>\n<li>Forensic use: hash sets of known files (e.g. NIST NSRL for known-good files, known-bad sets for CSAM/malware) are looked up quickly to filter or flag files.</li>\n</ul>\n\n<h2>4. Cryptographic hash functions</h2>\n<table class=\"rapid\">\n<tr><th>Algorithm</th><th>Output</th><th>Status</th></tr>\n<tr><td>MD5</td><td>128 bits (32 hex)</td><td>Collisions found (2004); still used for integrity check along with SHA</td></tr>\n<tr><td>SHA-1</td><td>160 bits (40 hex)</td><td>Practical collision shown (2017)</td></tr>\n<tr><td>SHA-256 (SHA-2)</td><td>256 bits (64 hex)</td><td>Recommended</td></tr>\n<tr><td>SHA-512</td><td>512 bits (128 hex)</td><td>Recommended</td></tr>\n</table>\n<ul>\n<li>Properties: fixed-length output, one-way (pre-image resistance), second pre-image resistance, collision resistance, avalanche effect (1-bit change gives a totally different hash).</li>\n<li>Hash of evidence at seizure and after imaging must match; it is recorded in the BSA 2023 s.63 certificate.</li>\n</ul>\n\n<h2>5. Digital signature and PKI</h2>\n<p><b>Signing:</b> Message &rarr; hash &rarr; hash encrypted with sender's <b>private key</b> = digital signature; message + signature sent.<br>\n<b>Verification:</b> receiver decrypts signature with sender's <b>public key</b> to get hash H1; computes fresh hash H2 of the message; H1 = H2 means valid.</p>\n<ul>\n<li>Provides <b>authentication, integrity and non-repudiation</b>; not confidentiality (for secrecy, encrypt with receiver's public key).</li>\n<li>Algorithms: RSA, DSA, ECDSA.</li>\n<li><b>PKI components:</b> Certifying Authority (CA), Registration Authority (RA), digital certificate (X.509: owner name, public key, validity, serial number, CA's signature), certificate revocation (CRL, OCSP), repository.</li>\n<li>Chain of trust: Root CA &rarr; licensed CA &rarr; user certificate.</li>\n</ul>\n\n<h2>6. Indian law: IT Act 2000</h2>\n<table class=\"rapid\">\n<tr><th>Section</th><th>Provision</th></tr>\n<tr><td>s.3</td><td>Authentication of electronic records by <b>digital signature</b> using asymmetric crypto system and hash function</td></tr>\n<tr><td>s.3A</td><td><b>Electronic signature</b> (technology-neutral, added by 2008 amendment); techniques listed in Second Schedule, e.g. Aadhaar-based eSign</td></tr>\n<tr><td>s.4 / s.5</td><td>Legal recognition of electronic records / electronic signatures</td></tr>\n<tr><td>s.17</td><td>Appointment of <b>Controller of Certifying Authorities (CCA)</b></td></tr>\n<tr><td>s.18</td><td>Functions of Controller (licensing and supervising CAs)</td></tr>\n<tr><td>s.35</td><td>CA issues Electronic Signature Certificate</td></tr>\n</table>\n<ul>\n<li>CCA operates the <b>Root Certifying Authority of India (RCAI)</b>, which signs the certificates of licensed CAs (e.g. eMudhra, NIC-CA).</li>\n</ul>\n\n<div class=\"note\"><b>Remember</b><ul>\n<li>Inorder traversal of a BST gives keys in sorted order.</li>\n<li>B-trees/B+ trees are used in NTFS indexes, HFS+, APFS and databases.</li>\n<li>Collision handling: chaining or open addressing (linear, quadratic, double hashing).</li>\n<li>MD5 128, SHA-1 160, SHA-256 256 bits.</li>\n<li>Sign with sender's private key; verify with sender's public key.</li>\n<li>Digital signature gives authentication, integrity, non-repudiation.</li>\n<li>IT Act s.3 digital signature, s.3A electronic signature, s.17 CCA.</li>\n</ul></div>\n\n<h2>Model questions</h2>\n<details><summary>Q1. Construct a BST for 50, 30, 70, 20, 40, 60, 80 and give its traversals. (5 marks)</summary>\n<ul>\n<li>Root 50; 30 left, 70 right; 20, 40 under 30; 60, 80 under 70.</li>\n<li>Inorder: 20 30 40 50 60 70 80 (sorted).</li>\n<li>Preorder: 50 30 20 40 70 60 80.</li>\n<li>Postorder: 20 40 30 60 80 70 50.</li>\n<li>State BST property and O(log n) average search.</li>\n</ul></details>\n<details><summary>Q2. What is a hash table? Explain collision resolution techniques. (5 marks)</summary>\n<ul>\n<li>Key mapped to index by hash function; O(1) average access.</li>\n<li>Collision: two keys, same index (e.g. 23 and 43 with mod 10).</li>\n<li>Separate chaining with linked lists.</li>\n<li>Open addressing: linear, quadratic probing, double hashing.</li>\n<li>Load factor and rehashing; forensic hash-set lookup (NSRL).</li>\n</ul></details>\n<details><summary>Q3. Explain the digital signature creation and verification process. (5 marks)</summary>\n<ul>\n<li>Hash the message; encrypt hash with sender's private key.</li>\n<li>Send message with signature and certificate.</li>\n<li>Receiver decrypts with sender's public key, recomputes hash, compares.</li>\n<li>Gives authentication, integrity, non-repudiation.</li>\n<li>Legal basis: IT Act s.3; certificate from licensed CA (s.35).</li>\n</ul></details>\n<details><summary>Q4. Write a note on PKI and the role of the Controller of Certifying Authorities in India. (5 marks)</summary>\n<ul>\n<li>PKI: CA, RA, X.509 certificates, CRL/OCSP, repository.</li>\n<li>CCA appointed under IT Act s.17; licenses and supervises CAs (s.18).</li>\n<li>CCA runs Root Certifying Authority of India (RCAI).</li>\n<li>Licensed CAs issue Electronic Signature Certificates (s.35).</li>\n<li>Electronic signature (s.3A) includes Aadhaar eSign.</li>\n</ul></details>\n<details><summary>Q5. What is a B-tree? Why do file systems use it? (5 marks)</summary>\n<ul>\n<li>Balanced multi-way search tree; many keys per node; all leaves at same depth.</li>\n<li>Low height means fewer disk block reads.</li>\n<li>B+ tree: data in linked leaves; good for range and sequential access.</li>\n<li>Used in NTFS $I30 directory index, HFS+, APFS, ext4 HTree, databases.</li>\n<li>Index slack may reveal deleted file names.</li>\n</ul></details>",
+ "practice": [
+  {
+   "q": "Which traversal of a BST gives keys in ascending order?",
+   "o": [
+    "Preorder",
+    "Inorder",
+    "Postorder",
+    "Level order"
+   ],
+   "a": 2,
+   "w": "Inorder (Left-Node-Right) visits BST keys in sorted order."
+  },
+  {
+   "q": "Linear probing is a technique of:",
+   "o": [
+    "Tree balancing",
+    "Open addressing collision resolution",
+    "Digital signing",
+    "Graph traversal"
+   ],
+   "a": 2,
+   "w": "It searches the next free slot after a collision."
+  },
+  {
+   "q": "A digital signature is created using the:",
+   "o": [
+    "Receiver's public key",
+    "Sender's public key",
+    "Sender's private key",
+    "Receiver's private key"
+   ],
+   "a": 3,
+   "w": "Sender signs the hash with own private key; anyone verifies with sender's public key."
+  },
+  {
+   "q": "SHA-1 produces a hash of:",
+   "o": [
+    "128 bits",
+    "160 bits",
+    "256 bits",
+    "512 bits"
+   ],
+   "a": 2,
+   "w": "MD5 128, SHA-1 160, SHA-256 256."
+  },
+  {
+   "q": "The Controller of Certifying Authorities is appointed under IT Act:",
+   "o": [
+    "s.3",
+    "s.17",
+    "s.43",
+    "s.66"
+   ],
+   "a": 2,
+   "w": "s.17 provides for appointment of the Controller."
+  }
+ ],
+ "more": 0
+}
