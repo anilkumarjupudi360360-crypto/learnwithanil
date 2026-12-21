@@ -1,0 +1,58 @@
+{
+  "n": 8,
+  "slug": "rti-disaster-management-governance-society",
+  "name": "RTI, disaster management and governance",
+  "title": "RTI, NDMA, Civil Society, Governance: KEA Notes with PYQs",
+  "h1": "Right to Information, disaster management, governance and society: short notes for KEA, with the questions asked",
+  "desc": "RTI Act 2005, first state RTI law, NDMA and the Prime Minister, three-language formula, child marriage law and social movements: KEA notes with official answers.",
+  "lede": "Tamil Nadu passed the first state right-to-information law in 1997, and the national RTI Act came in 2005. The Disaster Management Act is also of 2005, and the Prime Minister, not the Home Minister, heads the NDMA. The three-language formula came from the Kothari Commission of 1964-66.",
+  "glance": [
+    ["First state RTI law", "Tamil Nadu, 1997 (Goa the same year)"],
+    ["RTI Act", "2005; reply in 30 days, or 48 hours if life or liberty is at stake"],
+    ["Disaster Management Act", "2005; NDMA headed by the Prime Minister"],
+    ["NDMA members", "Not more than nine; five-year term"],
+    ["Three-language formula", "Kothari Commission, 1964-66"],
+    ["Child marriage law", "2006; lowest age 18 for women, 21 for men"],
+    ["Ethics in Governance report", "Second Administrative Reforms Commission, headed by Veerappa Moily"]
+  ],
+  "parts": [
+    ["h", "rti", "Right to Information"],
+    ["p", "The demand for this law did not begin in a parliament. It began in the villages of **Rajasthan**, where the Mazdoor Kisan Shakti Sangathan, led by Aruna Roy, asked to see the wage records of public works. People had been shown as paid who were never paid. Tamil Nadu then made the first state law in **1997**, Goa followed the same year and Karnataka in 2000. The national Act of 2005 then covered the whole country."],
+    ["ul", ["An officer must reply within **30 days**, or **48 hours** when a person's life or liberty is involved.", "If the officer refuses, there is a first appeal inside the department and a second appeal to the Information Commission.", "Information Commissioners must be persons of standing in public life, and cannot be MPs or MLAs."]],
+    ["note", "KEA offers Rajasthan as an option. It gave the movement, but Tamil Nadu gave the first law."],
+    ["h", "disaster", "Disaster management"],
+    ["table", ["Level", "Body", "Headed by"], [["Nation", "National Disaster Management Authority (NDMA)", "Prime Minister"], ["State", "State Disaster Management Authority", "Chief Minister"], ["District", "District Disaster Management Authority", "Deputy Commissioner"]]],
+    ["p", "The Act was passed in December 2005, a year after the Indian Ocean tsunami. The NDMA can have up to nine members besides the Prime Minister, one of them as Vice-Chairperson. The National Disaster Response Force does the rescue work on the ground."],
+    ["h", "education", "Education commissions"],
+    ["table", ["Commission", "Years", "Subject"], [["Radhakrishnan", "1948-49", "Universities"], ["Mudaliar", "1952-53", "Secondary schools"], ["**Kothari**", "1964-66", "All levels; three-language formula"]]],
+    ["p", "The formula asks a child to learn the mother tongue or regional language, Hindi and English. The policy of 1968 adopted it. The National Education Policy of 2020 keeps three languages but leaves more choice to states."],
+    ["h", "governance", "Words of good governance"],
+    ["ul", ["**Policy cycle:** set the agenda, frame the policy, adopt it, carry it out. KEA asked this order in 2026.", "**Probity:** honesty, openness and answerability in public office.", "**Nolan principles:** the seven principles of public life, from a British committee of 1995.", "**Whistleblower:** an insider who reports a wrong inside the organisation.", "**Zero FIR:** a first information report on a serious (cognizable) crime that any police station must take, wherever it happened."]],
+    ["h", "society", "Civil society and movements"],
+    ["p", "Civil society means the groups between the family and the State: NGOs, unions, the press, citizens' groups. Its main job is to **hold the State to account**. It does not replace elected bodies. NGOs that take money from abroad come under the Foreign Contribution (Regulation) Act."],
+    ["table", ["Movement", "Demand"], [["Nirbhaya, 2012", "Strict laws against sexual violence; led to the 2013 change in criminal law"], ["Bhim Army, 2015", "Dalit rights"], ["Shaheen Bagh, 2019-20", "Against the Citizenship (Amendment) Act"], ["Hasdeo Arand, 2021-23", "Saving forests and tribal land from coal mines"]]],
+    ["h", "protection", "Two protective laws"],
+    ["p", "The **Prohibition of Child Marriage Act, 2006** applies all over India; KEA's false statement said it did not. Bias against girls, poverty and dowry are behind such marriages, and schooling is the best guard. The **Transgender Persons Act, 2019** bars unfair treatment in education, jobs and health care."],
+    ["p", "For small disputes, the **Lok Adalat** settles matters by agreement. Its award counts as the decree of a civil court, and there is no appeal against it."]
+  ],
+  "revise": [
+    "RTI: 30 days, 48 hours.",
+    "NDMA: Prime Minister in the chair, up to nine members, five years.",
+    "Kothari = three languages; Mudaliar = secondary; Radhakrishnan = university.",
+    "Child Marriage Act 2006: whole of India.",
+    "Policy steps: agenda, formulation, adoption, implementation."
+  ],
+  "faqs": [
+    ["Which was the first state to pass a Right to Information law?", "Tamil Nadu, in 1997."],
+    ["Who is the chairperson of the NDMA?", "The Prime Minister of India. The Chief Minister heads the state authority."],
+    ["Which commission recommended the three-language formula?", "The Kothari Education Commission of 1964-66. It was adopted in the education policy of 1968."],
+    ["Is there an appeal against a Lok Adalat award?", "No. The award is final and is treated as a decree of a civil court."],
+    ["What is the main role of civil society?", "To hold the State accountable, by KEA's official answer in the February 2026 SDA paper."]
+  ],
+  "sources": [
+    ["https://dopt.gov.in/rtigov/webactrti.htm", "Right to Information Act, 2005 (Department of Personnel and Training)"],
+    ["https://ndma.gov.in/", "National Disaster Management Authority"],
+    ["/karnataka-fda-sda/pyqs.html", "KEA question papers and official answers, on this site"]
+  ],
+  "updated": "21 December 2026"
+}

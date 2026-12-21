@@ -1180,9 +1180,12 @@ async def main():
                 if 'href="/"' not in cm_ or 'href="/about.html"' not in cm_ or f'Updated {c_["updated"]}' not in cm_: errors.append(f'{crel}: home link, byline or Updated missing')
                 if cm_.count('class="cn-q"') != len(qm_.get(str(c_['n']), [])) or cm_.count(' ✓') < len(qm_.get(str(c_['n']), [])): errors.append(f'{crel}: chapter questions or official answers missing')
                 if '"FAQPage"' not in cm_ or f'href="{b_["page"]}"' not in cm_: errors.append(f'{crel}: FAQ data or book link missing')
+                if c_.get('sources') and ('id="sources"' not in cm_ or cm_.count('<li>') < len(c_['sources'])): errors.append(f'{crel}: the sources are not shown')
                 if f'/{crel}</loc>' not in smx or f'/{crel})' not in _llms or f'href="/{crel}"' not in hub_: errors.append(f'{crel} not in sitemap, llms.txt or the hub')
             if chs_ and not os.path.exists(os.path.join(SITE, b_['page'].lstrip('/'))): errors.append(f'{b_["id"]}: book page {b_["page"]} missing')
-            for f_ in ('appsc-group-2/pyqs.html', 'appsc-group-1/pyqs.html', 'topics/andhra-pradesh-history-pyqs.html') if b_['id'] == 'aphist' else ():
+            for f_ in {'aphist': ('appsc-group-2/pyqs.html', 'appsc-group-1/pyqs.html', 'topics/andhra-pradesh-history-pyqs.html'),
+                       'apeco': ('appsc-group-2/pyqs.html', 'appsc-group-1/pyqs.html', 'topics/andhra-pradesh-economy-pyqs.html'),
+                       'kpol': ('karnataka-fda-sda/pyqs.html', 'kea-ao-aao/pyqs.html')}.get(b_['id'], ()) if chs_ else ():
                 if f'href="/{b_["dir"]}/"' not in open(os.path.join(SITE, f_), encoding='utf-8').read(): errors.append(f'{f_}: no link to the {b_["name"]} notes')
         # W5 (15 Dec 2026): state GK pages /gk/<state>/<slug>.html from src/gk-pages.json (official tables, "As of", the PYQs on the facts, FAQ), hub /gk/
         _gkp = os.path.join(ROOT, 'src', 'gk-pages.json')

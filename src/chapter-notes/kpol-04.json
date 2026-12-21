@@ -1,0 +1,53 @@
+{
+  "n": 4,
+  "slug": "president-vice-president-parliament",
+  "name": "President, Vice-President and Parliament",
+  "title": "President, Vice-President, Parliament: KEA Notes with PYQs",
+  "h1": "The President, the Vice-President and Parliament: short notes for KEA, with the questions asked",
+  "desc": "President's election and vote value, veto powers, Rajya Sabha and Lok Sabha compared, quorum, cut motions and money bills: KEA short notes with official answers.",
+  "lede": "The President is elected by the elected MPs and the elected MLAs. Members of Legislative Councils and nominated members have no vote. The Vice-President is the ex officio Chairman of the Rajya Sabha. Parliament means the President, the Rajya Sabha and the Lok Sabha together (Article 79), and the quorum in each House is one-tenth of its members.",
+  "glance": [
+    ["President's electors", "Elected MPs and elected MLAs (Article 54)"],
+    ["Returning Officer", "Secretary-General of one of the two Houses, by turns"],
+    ["Impeachment", "Article 61, for violating the Constitution"],
+    ["Rajya Sabha", "Up to 250; the President nominates 12"],
+    ["Lok Sabha", "543 elected seats; Karnataka has 28"],
+    ["Joint sitting", "Article 108; the Speaker presides"],
+    ["Quorum", "One-tenth of the House, counting the presiding officer"]
+  ],
+  "parts": [
+    ["h", "president", "Electing the President"],
+    ["p", "The vote is secret and uses the single transferable vote. An MLA's vote is not worth the same everywhere. Its value comes from the state's population in 1971 divided by its MLAs, and again by 1,000. In 2022 it was 208 in Uttar Pradesh, 131 in Karnataka and 7 in Sikkim. Every **MP's vote has the same value**, whichever House the MP sits in. The Chief Justice of India gives the President the oath."],
+    ["ul", ["**Absolute veto:** the President says no to a bill.", "**Suspensive veto:** the bill is sent back once; if passed again, it must be signed.", "**Pocket veto:** the bill is simply kept pending. The Constitution sets no time limit."]],
+    ["h", "vp", "The Vice-President"],
+    ["p", "Members of both Houses elect the Vice-President, and here nominated members can vote. **Dr S. Radhakrishnan** was elected unopposed in 1952 and 1957, which is the answer KEA took in January 2026. When the President's post falls vacant, the Vice-President acts in that place."],
+    ["h", "houses", "The two Houses side by side"],
+    ["table", ["Point", "Lok Sabha", "Rajya Sabha"], [["Chosen by", "The people", "MLAs of the states"], ["Term", "5 years", "Never dissolved; one-third retire every two years"], ["Lowest age", "25", "30"], ["Money bill", "Starts here", "Can only suggest, within 14 days"], ["No-confidence motion", "Yes", "No"], ["Special power", "Controls the government", "Can start a new All India Service (Article 312)"]]],
+    ["p", "Both Houses are equal on ordinary bills, on amending the Constitution and in the President's election and impeachment. On money and on the life of the government the **Lok Sabha is stronger**. If the Houses disagree on an ordinary bill, the President can call a joint sitting. The Speaker presides, not the Vice-President."],
+    ["h", "motions", "Motions in one line each"],
+    ["table", ["Motion", "What it means"], [["Policy cut", "Reduce the demand to ₹1: we reject the policy"], ["Economy cut", "Reduce it by a stated sum: spend less"], ["**Token cut**", "Reduce it by **₹100**: we have a complaint"], ["Adjournment motion", "Stop normal work for one urgent matter; needs 50 members"], ["Motion of Thanks", "Reply to the President's address (Article 87)"], ["Private member's bill", "By any member who is not a minister; one month's notice"]]],
+    ["h", "bills", "When does a bill die?"],
+    ["p", "The Lok Sabha's end is what kills bills. A bill lapses if it is waiting in the Lok Sabha, or if the Lok Sabha passed it and it is waiting in the Rajya Sabha. A bill that **started in the Rajya Sabha and never reached the Lok Sabha does not lapse**."],
+    ["h", "government", "Ministers and coalitions"],
+    ["p", "Under **Article 78** the Prime Minister keeps the President informed of the Cabinet's decisions. The first coalition government at the Centre was the Janata government of 1977-79. The Cabinet Secretary is the senior-most civil servant and heads the Cabinet Secretariat."]
+  ],
+  "revise": [
+    "MLCs and nominated members do not vote for the President.",
+    "Whip: a custom, not in the Constitution.",
+    "Estimates Committee: suggested by John Mathai.",
+    "Public Accounts Committee: 15 from the Lok Sabha, 7 from the Rajya Sabha, one-year term.",
+    "Delimitation: Articles 82 and 170."
+  ],
+  "faqs": [
+    ["Who is the Returning Officer in the election of the President of India?", "The Secretary-General of the Lok Sabha or of the Rajya Sabha, by turns. The Election Commission appoints the officer."],
+    ["How much is a demand reduced in a token cut motion?", "By ₹100. In a policy cut it is reduced to ₹1."],
+    ["Who presides over a joint sitting of Parliament?", "The Speaker of the Lok Sabha."],
+    ["How many members can the President nominate to the Rajya Sabha?", "Twelve, from literature, science, art and social service."],
+    ["Who can vote in the election of the President?", "Elected members of both Houses of Parliament and elected members of the Legislative Assemblies of the states, Delhi and Puducherry."]
+  ],
+  "sources": [
+    ["https://legislative.gov.in/constitution-of-india", "The Constitution of India (Legislative Department, Government of India)"],
+    ["/karnataka-fda-sda/pyqs.html", "KEA question papers and official answers, on this site"]
+  ],
+  "updated": "21 December 2026"
+}

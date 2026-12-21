@@ -1,0 +1,54 @@
+{
+  "n": 4,
+  "slug": "ap-agriculture-irrigation-rural-credit-marketing",
+  "name": "Agriculture, irrigation and rural credit",
+  "title": "AP Agriculture, Irrigation Projects, Rythu Bazaars: Notes & PYQs",
+  "h1": "Agriculture in Andhra Pradesh: crops, irrigation projects, rural credit and markets, with APPSC questions",
+  "desc": "AP agriculture notes for APPSC: paddy and food grain output, crop map, irrigation projects and rivers, RBKs, tenant farmer cards, natural farming, Rythu Bazaars.",
+  "lede": "Paddy is the main crop of Andhra Pradesh: 127.15 lakh tonnes out of 161.86 lakh tonnes of food grains in 2024-25. Farm loans come through a three-step co-operative chain (APCOB, 13 district banks, village societies), tenants get a Crop Cultivator Rights Card, and Rythu Bazaars, begun in January 1999, let farmers sell straight to buyers.",
+  "glance": [
+    ["Net area sown", "49.55 lakh hectares in 2023-24, about 30% of the state"],
+    ["Food grains 2024-25", "161.86 lakh tonnes (second advance estimate)"],
+    ["Paddy 2024-25", "127.15 lakh tonnes"],
+    ["Rice yield 2025-26", "3,993 kg a hectare, the highest among states (RBI Handbook)"],
+    ["Village farm centres", "10,778 Rythu Bharosa Kendras, now Rythu Seva Kendras"],
+    ["Co-operative credit", "APCOB → 13 district banks → village societies (PACS)"],
+    ["Regional rural bank", "Andhra Pradesh Grameena Bank, from 1 May 2025"],
+    ["Rythu Bazaars", "January 1999; run by an Estate Officer"]
+  ],
+  "parts": [
+    ["h", "crops", "Which crop grows where"],
+    ["table", ["Crop", "Main places", "To remember"], [["Paddy", "Godavari and Krishna deltas, Nellore", "West Godavari had the largest area under food crops (2019 key)"], ["Groundnut", "Anantapur, Kurnool, Chittoor", "Grown on rain, so droughts hurt"], ["Chillies", "Guntur", "Asia's largest chilli yard; an Agri Export Zone was proposed there"], ["Cotton", "Guntur, Kurnool, Prakasam", "Research centres at Nandyal and Guntur"], ["Tobacco", "Prakasam, Guntur, Nellore", "Tobacco Board at Guntur; research institute at Rajahmundry"], ["Turmeric", "Duggirala, Kadapa", "Duggirala has the well-known market"], ["Oil palm", "Eluru, West Godavari", "AP is first in India"], ["Coffee", "Agency areas of Visakhapatnam and East Godavari", "Sold as Araku coffee"]]],
+    ["p", "The state has two monsoons to live on. The south-west monsoon (June to September) waters most of it; the north-east monsoon (October to December) matters in the south coast and Rayalaseema. Rain between June and December 2024 was 960.3 mm against a normal 860 mm, so output went up by about 13%."],
+    ["h", "irrigation", "Irrigation: match the project with the river"],
+    ["table", ["River", "Projects"], [["Krishna", "Nagarjuna Sagar, Srisailam, Pulichintala (about 46 TMC in all; the 2026 key calls it live storage), Telugu Ganga, Handri-Neeva, Veligonda"], ["Godavari", "Polavaram, Dowleswaram barrage, Pattiseema lift (sends water to the Krishna delta)"], ["Penna", "Somasila, Gandikota, Mylavaram"], ["Nagavali", "Thotapalli"], ["Vamsadhara", "Vamsadhara project, called the lifeline of north coastal Andhra"], ["Cheyyeru", "Annamayya (washed away in the 2021 floods)"], ["Manneru", "Rallapadu"], ["Pillaperu", "Gandipalem"]]],
+    ["note", "**Main source of irrigation:** APPSC's 2019 key says wells (for 2016-17), and its 2026 EO key says canals. Give the answer that fits the year named in the question."],
+    ["h", "schemes", "Schemes and cards for farmers"],
+    ["ul", ["**Annadata Sukhibhava:** ₹20,000 a year for each farmer family, of which ₹6,000 is PM-KISAN money. The earlier YSR Rythu Bharosa gave ₹13,500 in three parts.", "**CCRC (Crop Cultivator Rights Card):** under a 2019 Act, a tenant farmer gets a card for loans and benefits, while the owner's title stays safe.", "**e-Crop:** a digital record of what is sown in each field; insurance, procurement and relief all depend on it.", "**APCNF:** community-managed natural farming, run by Rythu Sadhikara Samstha.", "**PM Fasal Bima Yojana:** cover has grown because cyclones, floods and droughts keep coming (asked in 2025).", "**Indo-Israel project:** a centre for vegetables and spices, in Palnadu district."]],
+    ["h", "credit", "Rural credit"],
+    ["p", "A village society (PACS) lends to the farmer; it borrows from the District Central Co-operative Bank, which in turn borrows from **APCOB**, the state co-operative bank. There are 13 district banks, one for each old district. The four regional rural banks were joined into one, **Andhra Pradesh Grameena Bank**, on 1 May 2025, with Union Bank of India as sponsor and Guntur as headquarters. Many tenants still go to moneylenders, because a bank wants land papers and a tenant has none. That is the gap the tenant card tries to fill."],
+    ["h", "markets", "Selling the crop"],
+    ["ul", ["**Market committees** work under the AP Markets Act of 1966 and collect a market fee.", "**e-NAM**, the online national market, covers 33 market yards in the state.", "**Rythu Bazaars:** prices are set about 25% above wholesale and 25% below retail. The **Joint Collector** coordinates them, not the District Collector. That was the trap in the 2025 Mains.", "**Paddy** is bought at the support price through the village farm centres and the Civil Supplies Corporation."]]
+  ],
+  "revise": [
+    "Somasila-Penna, Thotapalli-Nagavali, Annamayya-Cheyyeru, Rallapadu-Manneru.",
+    "RySS = Rythu Sadhikara Samstha; CCRC = Crop Cultivator Rights Card.",
+    "Cropping intensity in 2016-17: 1.25; net area sown in 2017-18: 37.29%.",
+    "2018 was declared the year of natural farming; Jalayagnam (2004) had 86 projects.",
+    "D-Krishi, a farmers' app, won the CSI Nihilent award for 2017-18."
+  ],
+  "faqs": [
+    ["When did Rythu Bazaars start in Andhra Pradesh?", "In January 1999. Each one is run by an Estate Officer, and the Joint Collector of the district coordinates them."],
+    ["How many Rythu Bharosa Kendras are there in Andhra Pradesh?", "10,778, by the Socio-Economic Survey 2023-24, as APPSC asked in 2025. They are now called Rythu Seva Kendras."],
+    ["What is a CCRC?", "A Crop Cultivator Rights Card. It lets a tenant farmer get crop loans and benefits without touching the owner's right to the land."],
+    ["What is the main source of irrigation in Andhra Pradesh?", "Canals, by APPSC's 2026 key for EO Grade-III. An older question on 2016-17 has wells as the answer."],
+    ["Which regional rural bank serves Andhra Pradesh now?", "Andhra Pradesh Grameena Bank, formed on 1 May 2025 by joining the state's four regional rural banks."]
+  ],
+  "sources": [
+    ["https://adda247.com/jobs/wp-content/uploads/sites/9/2025/02/28171012/AP-Socio-Economic-Survey-2024-25.pdf", "Andhra Pradesh Socio-Economic Survey 2024-25 (Planning Department, Government of AP; a copy of the survey)"],
+    ["https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-tops-rbi-rankings-in-rice-fruit-production-fisheries-credit-deposit-ratio-2011114", "Deccan Chronicle, 5 December 2026: AP in the RBI Handbook of Statistics on Indian States 2025-26"],
+    ["https://www.thehansindia.com/amp/news/cities/amaravati/ap-tops-national-rankings-in-agri-fisheries-bank-credit-1148760", "The Hans India, 6 December 2026: the same RBI figures"],
+    ["/appsc-group-2/pyqs.html", "APPSC question papers and final keys, on this site"]
+  ],
+  "updated": "21 December 2026"
+}

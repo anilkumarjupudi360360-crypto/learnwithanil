@@ -1,0 +1,54 @@
+{
+  "n": 3,
+  "slug": "central-assistance-polavaram-amaravati-external-aid",
+  "name": "Central assistance and externally aided projects",
+  "title": "Polavaram, Amaravati, Central Aid to AP: Notes with APPSC PYQs",
+  "h1": "Central assistance to Andhra Pradesh: the 2014 Act's promises, Polavaram, Amaravati and externally aided projects, with APPSC questions",
+  "desc": "Central assistance to AP for APPSC: Sections 46, 90, 93, 94 of the 2014 Act, special category status, Polavaram, Amaravati loans and World Bank, ADB, JICA projects.",
+  "lede": "The Andhra Pradesh Reorganisation Act, 2014 promised a package for backward areas (Section 46), made Polavaram a national project (Section 90), listed new institutions (Section 93 and the Thirteenth Schedule) and promised tax incentives and help for a new capital (Section 94). Special category status was declined in 2016 and replaced by a special assistance measure.",
+  "glance": [
+    ["Section 46", "Help for backward areas: Rayalaseema and north coastal Andhra"],
+    ["Section 90", "Polavaram is a national project"],
+    ["Section 93, Thirteenth Schedule", "National institutions and infrastructure"],
+    ["Section 94", "Tax incentives and support for the capital"],
+    ["Special assistance measure", "September 2016, in place of special category status"],
+    ["Polavaram funds", "₹12,157 crore approved in August 2024"],
+    ["Amaravati Phase-I lenders", "World Bank and Asian Development Bank"],
+    ["Capital's railway line", "Errupalem to Nambur, 57 km, ₹2,245 crore, 4 years"]
+  ],
+  "parts": [
+    ["h", "act", "What the 2014 Act promised"],
+    ["p", "The new Andhra Pradesh kept 58% of the people but lost Hyderabad, its main source of services and IT income. So Parliament wrote support into the Act. Seven backward districts, four in Rayalaseema and three on the north coast, were given ₹50 crore each a year. The Centre also agreed to build a list of institutions."],
+    ["table", ["Institution", "Where it came up"], [["IIT and IISER", "Tirupati"], ["IIM and the petroleum university (IIPE)", "Visakhapatnam"], ["AIIMS", "Mangalagiri, in the Vijayawada-Guntur area"], ["NIT", "Tadepalligudem"], ["IIIT (design and manufacturing)", "Kurnool"], ["Central University", "Anantapur"], ["Central Tribal University", "Vizianagaram"]]],
+    ["p", "The Thirteenth Schedule also spoke of a major port, a steel plant in Kadapa, a refinery, the Visakhapatnam-Chennai corridor, metro rail and a new railway zone. That zone is the **South Coast Railway**, with its headquarters at Visakhapatnam; when announced it took in the Guntakal, Guntur and Vijayawada divisions."],
+    ["h", "scs", "Special category status, told simply"],
+    ["p", "On 20 February 2014 the Prime Minister told the Rajya Sabha that AP would get special category status for five years. States with this status pay only 10% of the cost of central schemes. The 14th Finance Commission then stopped treating such states separately when sharing taxes, and the Centre did not give the status to AP. In **September 2016** it offered the same benefit in another form: it would bear the state's share of foreign-aided projects signed between 2015 and 2020."],
+    ["h", "polavaram", "Polavaram project"],
+    ["ul", ["On the **Godavari**; the Centre pays, and the state builds it, as NITI Aayog had suggested (asked in Group 1, 2019).", "**Phase-I** is up to a water level of 41.15 metres, with ₹12,157 crore approved in August 2024.", "When complete: water for about 4.37 lakh hectares, 960 MW of power, drinking water for 28.5 lakh people and 80 TMC sent to the Krishna basin.", "A new diaphragm wall was needed after the 2020 floods damaged the old one. The target is March 2027."]],
+    ["h", "amaravati", "Amaravati capital city"],
+    ["p", "The Union Budget of July 2024 promised ₹15,000 crore through lending agencies. The **World Bank** (US$ 800 million) and the **ADB** (US$ 788.8 million) approved their loans in December 2024. HUDCO and Germany's KfW also agreed to lend. A new 57 km railway line from Errupalem to Nambur, costing ₹2,245 crore, will link the city. It crosses NTR and Guntur districts in AP and Khammam in Telangana."],
+    ["h", "eap", "Who funds what"],
+    ["table", ["Agency", "Projects in AP"], [["World Bank", "Irrigation and Agriculture Transformation Project (APIIATP), Amaravati, school learning (SALT)"], ["ADB", "Visakhapatnam-Chennai Industrial Corridor, Amaravati, urban water"], ["JICA (Japan)", "Irrigation and Livelihood Improvement Project"], ["AIIB", "Rural roads and urban water supply"], ["New Development Bank (BRICS)", "Village and mandal roads"], ["KfW (Germany)", "Amaravati; community-managed natural farming"]]],
+    ["note", "The link with the World Bank is old: AP was the first Indian state to negotiate its own World Bank loan, the AP Economic Restructuring Project of 1998 (EO Grade-III, 2023)."]
+  ],
+  "revise": [
+    "46 = backward areas, 90 = Polavaram, 93 = institutions, 94 = taxes and capital.",
+    "The Act has 13 Schedules; assets were shared 58:42 by population.",
+    "The Union Budget 2024-25 named two industrial nodes: Kopparthy and Orvakal.",
+    "Apex Council = the Union Water Resources Minister with the two Chief Ministers.",
+    "The Errupalem-Nambur line is to take 4 years, not 6."
+  ],
+  "faqs": [
+    ["Which section of the AP Reorganisation Act declares Polavaram a national project?", "Section 90. The Centre meets the cost, and the state government carries out the work."],
+    ["Which agencies are funding Amaravati Phase-I?", "The World Bank, with US$ 800 million, and the ADB, with US$ 788.8 million. APPSC asked this in the Group 2 Mains of 2025."],
+    ["Why did Andhra Pradesh not get special category status?", "The Centre said the 14th Finance Commission had ended the separate treatment of such states. It announced a special assistance measure in September 2016 instead."],
+    ["Which agency supports the AP Integrated Irrigation and Agriculture Transformation Project?", "The World Bank."],
+    ["Where is the headquarters of the South Coast Railway zone?", "Visakhapatnam."]
+  ],
+  "sources": [
+    ["https://lddashboard.legislative.gov.in/sites/default/files/A2014-6.pdf", "The Andhra Pradesh Reorganisation Act, 2014 (Act 6 of 2014, Legislative Department)"],
+    ["https://prsindia.org/budgets/states/andhra-pradesh-budget-analysis-2026-27", "PRS Legislative Research: Andhra Pradesh Budget Analysis 2026-27"],
+    ["/appsc-group-2/pyqs.html", "APPSC question papers and final keys, on this site"]
+  ],
+  "updated": "21 December 2026"
+}

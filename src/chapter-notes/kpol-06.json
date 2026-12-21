@@ -1,0 +1,55 @@
+{
+  "n": 6,
+  "slug": "judiciary-tribunals-constitutional-bodies",
+  "name": "Judiciary, tribunals and constitutional bodies",
+  "title": "Judiciary, Tribunals, Constitutional Bodies: KEA Notes & PYQs",
+  "h1": "Courts, tribunals and constitutional bodies: short notes for KEA, with the questions asked",
+  "desc": "Supreme Court and High Court compared, five writs, CAT, and which bodies are constitutional, statutory or executive: KEA short notes with official answers.",
+  "lede": "The Election Commission, the Finance Commission and the GST Council are constitutional bodies, because an Article creates them. NHRC, Lokpal and the Central Information Commission come from Acts of Parliament, so they are statutory. NITI Aayog and the CBI rest on government orders alone. KEA asks this distinction again and again.",
+  "glance": [
+    ["Supreme Court", "Article 124; judges retire at 65"],
+    ["High Courts", "Article 214; judges retire at 62"],
+    ["Strength of the Supreme Court", "38 judges, with the Chief Justice (raised in 2026)"],
+    ["Writs", "Five; Article 32 and Article 226"],
+    ["Tribunals", "Part XIV-A, Articles 323A and 323B, from 1976"],
+    ["Election Commission", "Article 324"],
+    ["State PSC", "Members named by the Governor, removed by the President"]
+  ],
+  "parts": [
+    ["h", "courts", "Three levels of courts"],
+    ["table", ["Point", "Supreme Court", "High Court", "District judge"], [["Appointed by", "President", "President", "Governor, with the High Court"], ["Who can be one", "High Court judge for 5 years, advocate for 10 years, or distinguished jurist", "Judicial officer or advocate for 10 years", "Advocate for **7 years**, recommended by the High Court"], ["Staff appointed by", "Chief Justice of India", "Chief Justice of that High Court", "-"]]],
+    ["p", "\"Distinguished jurist\" is a door only to the **Supreme Court**. A High Court judge can be moved to another High Court by the President after consulting the Chief Justice of India, and can be removed only after both Houses of Parliament vote by a special majority. A retired permanent judge may not practise in the High Court where he or she served."],
+    ["p", "A dispute between the Centre and a state goes straight to the Supreme Court. This is its **original jurisdiction**."],
+    ["h", "writs", "Five writs, five short meanings"],
+    ["table", ["Writ", "What the court says"], [["Habeas corpus", "\"Bring the person here\": against wrong detention, even by a private person"], ["Mandamus", "\"We command\": do your public duty"], ["Prohibition", "\"Stop\": to a lower court that is going beyond its power"], ["Certiorari", "\"Send us the case\": to cancel a wrong order of a lower court"], ["Quo warranto", "\"By what authority?\": to a person holding a public post"]]],
+    ["p", "Justice **P. N. Bhagwati** is linked with public interest litigation, where one person can approach the court for many."],
+    ["h", "tribunals", "Tribunals"],
+    ["p", "The original Constitution had none. The 42nd Amendment added them. The **Central Administrative Tribunal** (1985) settles service disputes of Central Government staff. UPSC does not: it selects people and gives advice."],
+    ["h", "bodies", "Constitutional, statutory or executive?"],
+    ["table", ["Constitutional (Article)", "Statutory (Act)", "Executive (order)"], [["Election Commission (324)", "NHRC (1993)", "NITI Aayog (2015)"], ["Finance Commission (280)", "Minorities Commission (1992)", "CBI (1963)"], ["GST Council (279A)", "Central Information Commission (2005)", "-"], ["UPSC and State PSCs (315)", "Central Vigilance Commission (2003 Act)", "-"], ["CAG (148)", "Lokpal (2013 Act)", "-"], ["Commissions for SC (338), ST (338A), BC (338B)", "National Medical Commission (2019 Act)", "-"], ["Attorney General (76), Advocate General (165)", "-", "-"]]],
+    ["h", "traps", "The small facts KEA turns into traps"],
+    ["ul", ["**State PSC:** the Governor appoints, but only the **President** can remove. A Supreme Court inquiry is needed only when the charge is misbehaviour.", "**NHRC:** its chair is a former Chief Justice of India or Supreme Court judge. It can recommend, not amend laws.", "**ST Commission:** a separate body since 2004. The President appoints its chair but is not the chair.", "**Lokpal:** the law is of 2013, not 2010.", "**CVC:** set up in 1964 on the Santhanam Committee's advice; it reports to the President."]],
+    ["h", "elections", "Elections"],
+    ["ul", ["The Election Commission runs polls for Parliament, Assemblies, President and Vice-President. **Panchayat and town polls** belong to the State Election Commission.", "**NOTA** came from the Supreme Court in September 2013, in a case filed by the People's Union for Civil Liberties.", "A **Special Intensive Revision** of the voters' list is ordered by the Commission on its own. It is not a yearly exercise and needs no consent from the state.", "A person sentenced to two years or more cannot contest."]]
+  ],
+  "revise": [
+    "Supreme Court 124, High Court 214, district judge 233.",
+    "HC staff: Article 229; transfer: Article 222.",
+    "CAT and Administrative Tribunals Act: both 1985.",
+    "Attorney General: no fixed term; can speak in Parliament but not vote.",
+    "First woman judge in India: Anna Chandy."
+  ],
+  "faqs": [
+    ["Is NITI Aayog a constitutional body?", "No. A resolution of the Union Cabinet created it in 2015, so it is an executive body."],
+    ["Who can remove a member of a State Public Service Commission?", "Only the President, although the Governor makes the appointment."],
+    ["Which tribunal hears service matters of Central Government employees?", "The Central Administrative Tribunal, set up in 1985 under Article 323A."],
+    ["How did NOTA come into Indian elections?", "Through a Supreme Court judgment of 27 September 2013 on a petition by the People's Union for Civil Liberties."],
+    ["What is the maximum number of judges in the Supreme Court?", "38, counting the Chief Justice of India. A 2026 law raised it from 34, and the KSP constable paper of 2026 asked it."]
+  ],
+  "sources": [
+    ["https://legislative.gov.in/constitution-of-india", "The Constitution of India (Legislative Department, Government of India)"],
+    ["https://www.newsonair.gov.in/president-approves-increase-in-sanctioned-strength-of-judges-in-supreme-court-from-33-to-37/", "News On AIR: Supreme Court judges raised from 33 to 37, besides the Chief Justice (2026)"],
+    ["/karnataka-fda-sda/pyqs.html", "KEA question papers and official answers, on this site"]
+  ],
+  "updated": "21 December 2026"
+}

@@ -1,0 +1,53 @@
+{
+  "n": 7,
+  "slug": "panchayat-raj-local-bodies-karnataka",
+  "name": "Panchayat Raj and local bodies in Karnataka",
+  "title": "Panchayat Raj, Local Bodies in Karnataka: KEA Notes & PYQs",
+  "h1": "Panchayat Raj and local bodies, with Karnataka's own law: short notes for KEA, with the questions asked",
+  "desc": "Committees in order, 73rd and 74th Amendments, PESA, Karnataka Acts of 1983 and 1993, 50% seats for women, ANSSIRD Mysuru: KEA notes with official answers.",
+  "lede": "Panchayat Raj is KEA's favourite polity topic. Learn the order Ashok Mehta (1977-78), G. V. K. Rao (1985), 73rd Amendment (1992), PESA (1996). In Karnataka, the 1983 Act had no Grama Panchayat, the 1993 Act has three elected levels, and women get half the seats at all three.",
+  "glance": [
+    ["Panchayats in the Constitution", "Part IX, Articles 243 to 243O; Eleventh Schedule, 29 subjects"],
+    ["Municipalities", "Part IX-A; Twelfth Schedule, 18 subjects"],
+    ["Panchayat part in force", "24 April 1993 (National Panchayati Raj Day); municipalities from 1 June 1993"],
+    ["Lowest age to contest", "21 years"],
+    ["Karnataka law", "Gram Swaraj and Panchayat Raj Act, 1993"],
+    ["Women's seats in Karnataka", "50% at all three levels"],
+    ["Training institute", "Abdul Nazir Sab institute, Mysuru, 1989"]
+  ],
+  "parts": [
+    ["h", "committees", "Committees and laws in order"],
+    ["table", ["Year", "Name", "What to remember"], [["1957", "Balwant Rai Mehta", "Three levels"], ["1977-78", "Ashok Mehta", "Two levels: Zilla Parishad and Mandal Panchayat"], ["1985", "G. V. K. Rao", "The district as the centre of planning"], ["1986", "L. M. Singhvi", "Give panchayats a place in the Constitution"], ["1992", "73rd and 74th Amendments", "Panchayats and municipalities"], ["1996", "PESA", "Self-rule in Scheduled Areas; from the **Bhuria Committee**"], ["2005", "V. Ramachandran group", "Planning from the grassroots"]]],
+    ["p", "Two older study teams are also asked: **V. R. Rao** on panchayat statistics and **K. Santhanam** on panchayat elections. PESA works only in states with Fifth Schedule areas, such as Gujarat, Maharashtra, Telangana and Odisha. Karnataka has no such area."],
+    ["h", "articles", "The Articles"],
+    ["table", ["Article", "Subject"], [["243(b)", "Gram Sabha: the **registered voters** of a village, not all who live there"], ["243A", "Powers of the Gram Sabha"], ["243D", "Reservation of seats"], ["243F", "Who cannot contest; the age is 21"], ["243I", "State Finance Commission"], ["243K", "State Election Commission"], ["243Q", "Kinds of municipalities"]]],
+    ["h", "karnataka", "Karnataka: from 1983 to Gram Swaraj"],
+    ["p", "Chief Minister Ramakrishna Hegde and his minister **Abdul Nazir Sab** brought the **1983 Act**. It had Zilla Parishads, Taluk Panchayat Samitis, Mandal Panchayats and Nyaya Panchayats. A Grama Panchayat was not part of it, and KEA asked exactly that in October 2026. The **1993 Act** followed the 73rd Amendment and set up the Grama, Taluk and Zilla Panchayats of today. In 2015 the word Gram Swaraj was added to its name."],
+    ["table", ["Question", "Answer under the Karnataka Act"], [["Who gets reserved seats?", "SC, ST, Backward Classes and women, at all three levels"], ["To whom does a member resign?", "The Adhyaksha of the Grama Panchayat"], ["Who heads the Taluk Planning and Development Committee?", "The MLA who represents the larger part of the taluk"], ["When are assets declared?", "At times fixed by law: soon after election, then every year"], ["Who are the officers?", "PDO in the village, Executive Officer in the taluk, CEO in the district"]]],
+    ["note", "\"Women have 50% in Grama Panchayats **only**\" is wrong because of one word. The half share applies to all three levels."],
+    ["h", "towns", "Towns and cities"],
+    ["ul", ["The **74th Amendment** is the base for town government. The kinds are Nagar Panchayat, Municipal Council and Municipal Corporation.", "The **State Government** appoints the Municipal Commissioner. The Mayor is elected.", "**KTCP** is the Karnataka Town and Country Planning Act of 1961.", "**Greater Bengaluru Authority:** took over from the BBMP in 2025, above several new city corporations.", "City corporations asked by KPSC: Belagavi, Shivamogga and Ballari are; Udupi and Mandya were not in the 2024 key."]],
+    ["h", "people", "People and programmes"],
+    ["p", "Abdul Nazir Sab was called \"Neer Sab\" because he brought borewell water to villages. The state's panchayat training institute at **Mysuru** carries his name. A **Jansunwai** is a public hearing where people place complaints before officers. It does not examine panchayat budgets. **Gram Uday se Bharat Uday** was a Central campaign to strengthen panchayats."]
+  ],
+  "revise": [
+    "Order: Ashok Mehta, G. V. K. Rao, 73rd, PESA.",
+    "Eleventh Schedule 29, Twelfth Schedule 18.",
+    "Lowest to highest: Grama, Taluk, Zilla.",
+    "Reservation in panchayats: Article 243D.",
+    "Age: panchayat 21, Assembly 25, Council 30."
+  ],
+  "faqs": [
+    ["Which was not a feature of the Karnataka Panchayat Raj Act, 1983?", "The Grama Panchayat. At that level the 1983 law had the Mandal Panchayat, and the change came ten years later."],
+    ["How many seats are reserved for women in Karnataka's panchayats?", "Half (50%), at the Grama, Taluk and Zilla levels."],
+    ["Which committee is behind the PESA Act of 1996?", "The Dileep Singh Bhuria Committee."],
+    ["Where is the Abdul Nazir Sab State Institute of Rural Development and Panchayat Raj?", "In Mysuru. It was set up in 1989."],
+    ["Who appoints a Municipal Commissioner?", "The State Government."]
+  ],
+  "sources": [
+    ["https://legislative.gov.in/constitution-of-india", "The Constitution of India (Legislative Department, Government of India)"],
+    ["https://www.indiacode.nic.in/bitstream/123456789/7595/1/14_of_1993_Eng.pdf", "Karnataka Gram Swaraj and Panchayat Raj Act, 1993 (India Code)"],
+    ["/karnataka-fda-sda/pyqs.html", "KEA question papers and official answers, on this site"]
+  ],
+  "updated": "21 December 2026"
+}

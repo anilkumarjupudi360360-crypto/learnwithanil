@@ -1,0 +1,57 @@
+{
+  "n": 5,
+  "slug": "centre-state-relations-emergency-governor",
+  "name": "Centre and states, Emergency and the Governor",
+  "title": "Centre-State Relations, Emergency, Governor: KEA Notes & PYQs",
+  "h1": "Centre-state relations, the three Emergencies and the Governor: short notes for KEA, with the questions asked",
+  "desc": "Articles 248, 263, 312, 352, 356, 360 and 200, river water tribunals of Karnataka, Governor's powers and Article 371J: KEA short notes with official answers.",
+  "lede": "Four Article numbers come up again and again here: 248 (residuary powers with Parliament), 263 (Inter-State Council), 266 (Consolidated Fund) and 312 (All India Services). For Emergencies, 352 is national, 356 is President's Rule in a state and 360 is financial. A Governor's choices on a bill are in Article 200.",
+  "glance": [
+    ["Residuary powers", "Article 248, with Parliament"],
+    ["Inter-State Council", "Article 263; formed in 1990 on the Sarkaria Commission's advice"],
+    ["Finance Commission", "Article 280, every five years"],
+    ["National Emergency", "Article 352; used in 1962, 1971 and 1975"],
+    ["President's Rule", "Article 356; first used in Punjab"],
+    ["Financial Emergency", "Article 360; never used"],
+    ["Governor and bills", "Article 200"],
+    ["Special provisions for Kalyana Karnataka", "Article 371J"]
+  ],
+  "parts": [
+    ["h", "lists", "Who makes laws on what"],
+    ["table", ["List", "Examples asked"], [["Union List", "Cantonment areas, piracy at sea, income tax other than on farm income"], ["State List", "Law and order, police, animal husbandry"], ["Concurrent List", "Marriage and divorce, economic planning, registration of births and deaths"], ["Not in any list (residuary)", "Cyber crime, for example; only Parliament can make the law"]]],
+    ["p", "The lists are in the **Seventh Schedule**. Parliament can still make a law on a state subject if the Rajya Sabha asks for it by a two-thirds vote (**Article 249**). Such a resolution lasts one year and can be renewed for a year at a time."],
+    ["h", "council", "Councils and commissions"],
+    ["ul", ["**Sarkaria Commission (1983-88):** looked at Centre-state relations and asked for a permanent Inter-State Council.", "**Punchhi Commission (2007-10):** the second look at the same subject.", "**Rajamannar Committee (1969):** set up by Tamil Nadu.", "The Prime Minister heads the **Inter-State Council**; the Home Minister heads its standing committee."]],
+    ["h", "rivers", "River disputes with Karnataka in them"],
+    ["table", ["Tribunal", "States"], [["Krishna", "Maharashtra, Karnataka, Andhra Pradesh, Telangana"], ["**Cauvery** (1990)", "Karnataka, Tamil Nadu, Kerala, Puducherry"], ["Godavari (1969)", "Maharashtra, Karnataka, Andhra Pradesh, Madhya Pradesh, Odisha"], ["**Mahadayi** (2010)", "Goa, Karnataka, Maharashtra"]]],
+    ["note", "KEA's trap: Goa is only in the Mahadayi dispute, and Tamil Nadu only in the Cauvery one."],
+    ["h", "emergency", "The Emergency articles"],
+    ["table", ["Article", "What it says"], [["352", "National Emergency: war, attack from outside or armed rebellion"], ["356", "President's Rule when a state cannot be run by the Constitution"], ["358", "The freedoms of Article 19 stop by themselves during a war Emergency"], ["359", "The President may stop courts from enforcing other rights, but never Articles 20 and 21"], ["360", "Financial Emergency"], ["365", "A state that ignores the Centre's orders can be treated as having broken down"]]],
+    ["p", "President's Rule does **not** touch Fundamental Rights. In the **S. R. Bommai** case (1994), which began in Karnataka, the Supreme Court said the majority must be tested on the floor of the House. After the 44th Amendment, President's Rule beyond one year needs a National Emergency and a certificate from the Election Commission."],
+    ["h", "governor", "The Governor"],
+    ["p", "The President appoints the Governor, and the Governor stays as long as the President wishes. A resignation letter also goes to the President. The Chief Justice of the state's High Court gives the oath. On a bill, the Governor can sign it, hold it back, return it for another look or keep it for the President. A **money bill** cannot be held back or returned. In November 2023 the Supreme Court said that a Governor cannot sit on bills without end, and in its advisory opinion of November 2025 it said that a bill held back must go back to the Assembly."],
+    ["h", "state", "State government and Article 371J"],
+    ["ul", ["The Council of Ministers aids and advises the Governor (**Article 163**). The Chief Minister, not the Governor, is the real head.", "A Legislative Council is created or ended by Parliament after the Assembly asks for it (**Article 169**).", "Of Karnataka's 224 Assembly seats, **36** are reserved for Scheduled Castes.", "**Article 371J** gives the Governor special duties for the old Hyderabad-Karnataka districts, now called Kalyana Karnataka."]],
+    ["h", "areas", "Scheduled Areas and Tribes"],
+    ["p", "Only the **President** can declare a Scheduled Area. The President also notifies the list of Scheduled Castes (Article 341) and of Scheduled Tribes (Article 342); after that, only Parliament can change the lists."]
+  ],
+  "revise": [
+    "248 residuary, 263 council, 266 fund, 312 services.",
+    "356 is President's Rule; 365 only leads to it.",
+    "Emergency provisions are in Part XVIII.",
+    "IGST on trade between states: Article 269A.",
+    "Advocate General of a state has no fixed term."
+  ],
+  "faqs": [
+    ["Under which Article is the Inter-State Council set up?", "Article 263. The council was formed in 1990, as the Sarkaria Commission had advised."],
+    ["Which Article deals with President's Rule?", "Article 356. National Emergency is Article 352 and Financial Emergency is Article 360."],
+    ["Which states are in the Mahadayi water dispute?", "Goa, Karnataka and Maharashtra."],
+    ["What does Article 371J provide?", "Special provisions for the Hyderabad-Karnataka region, now Kalyana Karnataka, such as a development board and a share of local jobs and seats."],
+    ["What can a Governor do with a bill?", "Give assent, withhold it and return the bill, or reserve it for the President (Article 200). A money bill cannot be withheld or returned."]
+  ],
+  "sources": [
+    ["https://legislative.gov.in/constitution-of-india", "The Constitution of India (Legislative Department, Government of India)"],
+    ["/karnataka-fda-sda/pyqs.html", "KEA question papers and official answers, on this site"]
+  ],
+  "updated": "21 December 2026"
+}

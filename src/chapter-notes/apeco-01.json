@@ -1,0 +1,56 @@
+{
+  "n": 1,
+  "slug": "ap-gsdp-per-capita-income-sector-shares",
+  "name": "Structure and growth of the AP economy",
+  "title": "AP Economy: GSDP, Sector Shares, Per Capita Income (Notes & PYQs)",
+  "h1": "Structure and growth of the Andhra Pradesh economy: GSDP, sector shares and per capita income, with APPSC questions",
+  "desc": "AP economy notes for APPSC: GSDP ₹15.91 lakh crore in 2024-25, the new 2022-23 base figures, sector shares, per capita income, Swarna Andhra 2047 and P4.",
+  "lede": "Andhra Pradesh's GSDP was ₹15.91 lakh crore in 2024-25 on the old base year. On the new 2022-23 base, announced in December 2026, it is ₹16.25 lakh crore for 2025-26, with services at 39.06%, agriculture and allied at 34.10% and industry at 26.83%. Per capita income is about 30% above the national average.",
+  "glance": [
+    ["State in its present form", "From 2 June 2014, after Telangana was carved out"],
+    ["Area", "1,62,970 sq km, about 5% of India"],
+    ["Districts", "28 (since 31 December 2025)"],
+    ["Coastline", "1,053.07 km (recalculated, 2025); the older figure is 974 km"],
+    ["Population, Census 2011", "4.94 crore; sex ratio 997; literacy 67.35%"],
+    ["GSDP 2025-26, new base", "₹16.25 lakh crore"],
+    ["Per capita income 2025-26, new base", "₹2,70,508 (India ₹2,08,501)"],
+    ["Long-term target", "₹308 lakh crore (US$ 2.4 trillion) economy by 2047"]
+  ],
+  "parts": [
+    ["h", "gsdp", "How big is the economy?"],
+    ["p", "GSDP is the value of all final goods and services made inside the state in a year. The state's Directorate of Economics and Statistics works it out. Two sets of figures are now in use, because the base year moved from 2011-12 to **2022-23**. In the exam, look for the year and the base named in the question."],
+    ["table", ["Year", "GSDP at current prices", "Base and status"], [["2022-23", "₹12.83 lakh crore", "New base (2022-23)"], ["2025-26", "₹16.25 lakh crore, up 9.80%", "New base; India grew 8.61%"], ["2024-25", "₹15.91 lakh crore", "Old base (2011-12), actual, as in the State Budget"], ["2025-26", "₹17.62 lakh crore", "Old base, revised estimate"], ["2026-27", "₹19.75 lakh crore, up 12%", "Old base, budget estimate"]]],
+    ["p", "**Real growth** (prices kept fixed) on the new base was 7.48% in 2024-25 and 8.45% in 2025-26, against India's 7.19% and 7.82%. The Socio-Economic Survey 2024-25 had first estimated 9.24% for 2024-25 on the old base. Early estimates are always revised, and a new base changes them again."],
+    ["h", "sectors", "Three sectors: why farming still matters so much"],
+    ["table", ["Sector", "2024-25 (Survey, old base)", "2025-26 (new base)"], [["Agriculture and allied", "35.29%", "34.10%"], ["Industry", "23.18%", "26.83%"], ["Services", "41.53%", "39.06%"]]],
+    ["p", "In most states the farm share falls as people get richer. In AP it has stayed above a third. The reason is not paddy. It is **shrimp and fish, fruits, eggs and milk**, which sell for much more than field crops. The weak spot is **manufacturing**, only about 11 to 12% of the economy, which is why every industrial policy since 2014 has tried to raise it."],
+    ["h", "pci", "Per capita income"],
+    ["p", "Per capita income is the state's net product divided by its people. APPSC asks two things: is AP above India (yes), and by how much. On the old base it was ₹2,68,653 in 2024-25 against India's ₹2,00,162. On the new base it is ₹2,70,508 in 2025-26 against ₹2,08,501. AP is still behind Telangana, Karnataka and Tamil Nadu, and inside the state the delta districts and Visakhapatnam are far richer than Rayalaseema and the north coast."],
+    ["h", "nation", "AP in the nation"],
+    ["ul", ["**Share of India's GDP, 2023-24:** AP 4.7%, Telangana 4.9% (paper of the Prime Minister's Economic Advisory Council, September 2024).", "**SDG India Index 2023-24:** India scored 71; Kerala and Uttarakhand led with 79; AP is a \"Front Runner\" (65 to 99). No state is an \"Achiever\", which needs 100."]],
+    ["h", "swarna", "Swarna Andhra @2047 and P4"],
+    ["p", "The Swarna Andhra @2047 vision was released on 13 December 2024. It aims at a \"wealthy, healthy and happy\" state by the hundredth year of Independence and rests on **10 principles (Padi Sutralu)**: zero poverty; jobs; skills; water security; farmer and agri-tech; global-class logistics; cheaper energy; product perfection; Swachh Andhra; and deep tech. **P4** (Public-Private-People Partnership) serves the first principle. It began on Ugadi, 30 March 2025: the best-off 10% of families (Margadarsis) are asked to guide the poorest 20% (Bangaru Kutumbam)."],
+    ["note", "Old papers carry the figures of their own year. APPSC's 2022 key says the coastline is 974 km and its 2026 key says 1,053.07 km; both were right for their time."]
+  ],
+  "revise": [
+    "Old base 2011-12, new base 2022-23: check which one the question uses.",
+    "2022-23 shares asked in 2025: agriculture 36.19%, industry 23.36%, services 40.45%.",
+    "2023-24 growth asked in 2025: industry 8.02%, services 5.21%, agriculture 1.69%.",
+    "In 2014 AP lost Hyderabad, its main source of services and IT income.",
+    "10 principles, not 5, 7 or 9; P4 launched on Ugadi 2025."
+  ],
+  "faqs": [
+    ["What is the GSDP of Andhra Pradesh?", "₹16.25 lakh crore in 2025-26 at current prices on the new 2022-23 base, as announced on 10 December 2026. On the old 2011-12 base the State Budget used ₹17.62 lakh crore for the same year."],
+    ["What is the per capita income of Andhra Pradesh?", "₹2,70,508 in 2025-26 on the new base, against ₹2,08,501 for India. On the old base it was ₹2,68,653 in 2024-25."],
+    ["Which sector is the largest in the AP economy?", "Services, with 39.06% of gross value added in 2025-26. Agriculture and allied activities come second with 34.10%, and industry third with 26.83%."],
+    ["What is the P4 programme?", "Public-Private-People Partnership, a zero-poverty programme begun on Ugadi, 30 March 2025, in which better-off families support the poorest ones."],
+    ["How many guiding principles does Swarna Andhra 2047 have?", "Ten, called the Padi Sutralu. APPSC asked this in the EO Grade-III paper of 2026."]
+  ],
+  "sources": [
+    ["https://www.thehansindia.com/news/cities/amaravati/andhra-outdid-india-on-revised-gdp-base-cm-naidu-1150261", "The Hans India, 11 December 2026: AP's GSDP on the new 2022-23 base"],
+    ["https://thesouthfirst.com/andhrapradesh/ap-economic-growth-outpaces-national-average-naidu-sets-₹308-lakh-crore-target-for-2047/", "The South First, 10 December 2026: the same revised figures and the 2047 target"],
+    ["https://adda247.com/jobs/wp-content/uploads/sites/9/2025/02/28171012/AP-Socio-Economic-Survey-2024-25.pdf", "Andhra Pradesh Socio-Economic Survey 2024-25 (Planning Department, Government of AP; a copy of the survey)"],
+    ["https://prsindia.org/budgets/states/andhra-pradesh-budget-analysis-2026-27", "PRS Legislative Research: Andhra Pradesh Budget Analysis 2026-27"]
+  ],
+  "updated": "21 December 2026"
+}

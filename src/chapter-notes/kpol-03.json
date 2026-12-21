@@ -1,0 +1,52 @@
+{
+  "n": 3,
+  "slug": "amendments-basic-structure-schedules",
+  "name": "Amendments, basic structure and schedules",
+  "title": "Amendments, Basic Structure, 12 Schedules: KEA Notes & PYQs",
+  "h1": "Constitutional amendments, the basic structure and the 12 schedules: short notes for KEA, with the questions asked",
+  "desc": "Article 368, basic structure cases, the 12 schedules and amendments 1st to 106th in short tables for KEA FDA, SDA, KAS and PSI, with questions and official answers.",
+  "lede": "Article 368, the only Article in Part XX, lets Parliament amend the Constitution. Since the Kesavananda Bharati case of 1973, Parliament can change any part but cannot destroy the basic structure. There are 12 schedules. KEA's favourites are the Ninth (laws kept away from court challenge) and the Tenth (anti-defection).",
+  "glance": [
+    ["Power to amend", "Article 368, Part XX"],
+    ["Basic structure", "Kesavananda Bharati case, 1973; 13 judges"],
+    ["Mini Constitution", "42nd Amendment, 1976"],
+    ["Anti-defection", "52nd Amendment, 1985; Tenth Schedule"],
+    ["GST", "101st Amendment, 2016"],
+    ["SC and ST seats up to 2030", "104th Amendment, 2019"],
+    ["One-third seats for women", "106th Amendment, 2023"],
+    ["Languages", "22 in the Eighth Schedule"]
+  ],
+  "parts": [
+    ["h", "how", "Three ways to change the text"],
+    ["table", ["Way", "Used for"], [["Simple majority, like any law", "New states, Legislative Councils, salaries in the Second Schedule, citizenship. This is **not** counted as an amendment under Article 368"], ["Special majority of each House", "Most of it, including Fundamental Rights"], ["Special majority, and half the states agree", "Election of the President, Supreme Court and High Courts, the three lists, seats of states in Parliament, Article 368 itself"]]],
+    ["p", "KEA and KPSC both build questions on the first row. If the change needs only a simple majority, it is outside Article 368."],
+    ["h", "basic", "How the basic structure grew, case by case"],
+    ["ul", ["**Shankari Prasad, 1951:** Parliament may amend Fundamental Rights.", "**Golaknath, 1967:** no, it may not. Parliament answered with the **24th Amendment** in 1971.", "**Kesavananda Bharati, 1973:** it may amend anything, but not break the basic structure.", "**Minerva Mills, 1980:** limited power to amend is itself part of that structure.", "**Coelho, 2007:** laws put in the Ninth Schedule after 24 April 1973 can be examined by courts."]],
+    ["p", "The words \"basic structure\" are not found anywhere in the Constitution. Judges built the idea. It covers the supremacy of the Constitution, judicial review, secularism, federalism and free elections. Emergency provisions are not a part of it (KEA 2026)."],
+    ["h", "schedules", "The 12 schedules"],
+    ["table", ["Schedule", "Subject"], [["First", "States and Union Territories"], ["Second", "Salaries of the President, Governors, judges and others"], ["Third", "Oaths"], ["Fourth", "Rajya Sabha seats for each state"], ["Fifth", "Scheduled Areas"], ["Sixth", "Tribal areas of Assam, Meghalaya, Tripura and Mizoram"], ["Seventh", "Union, State and Concurrent Lists"], ["Eighth", "22 languages"], ["**Ninth**", "Laws, mainly land reform, shielded from courts"], ["**Tenth**", "Disqualification for defection"], ["Eleventh", "29 subjects for panchayats"], ["Twelfth", "18 subjects for municipalities"]]],
+    ["h", "numbers", "Amendments asked by number"],
+    ["table", ["Amendment", "Year", "What it did"], [["1st", "1951", "Added the Ninth Schedule"], ["9th", "1960", "Berubari, given to Pakistan"], ["42nd", "1976", "Duties, tribunals, three words in the Preamble"], ["44th", "1978", "Property out of Part III; tighter Emergency rules"], ["61st", "1988", "Voting age cut from 21 to 18"], ["73rd and 74th", "1992", "Panchayats and municipalities"], ["86th", "2002", "Free education from 6 to 14"], ["**91st**", "2003", "Ministers not above 15% of the House; splits no longer protected"], ["101st", "2016", "GST and the GST Council"], ["103rd", "2019", "10% for economically weaker sections"], ["104th", "2019", "SC and ST seats to 2030; Anglo-Indian nomination ended"], ["106th", "2023", "Women's seats in the Lok Sabha and Assemblies"]]],
+    ["h", "defection", "Anti-defection in short"],
+    ["p", "A member who leaves the party or votes against its order can lose the seat. The Speaker or Chairman decides, but courts can review that decision (**Kihoto Hollohan**, 1992). The main escape left is a **merger**: the party joins another party, and at least two-thirds of its members in that House agree. The old escape, a one-third split, was closed by the 91st Amendment."]
+  ],
+  "revise": [
+    "101 = GST, 104 = ten more years, 106 = women.",
+    "9th-Berubari, 24th-Golaknath, 52nd-Kihoto Hollohan, 86th-Unni Krishnan.",
+    "Second Schedule: changed by ordinary law.",
+    "GST bill passed in August 2016, not 2015.",
+    "Official languages are in Part XVII; the list of languages is in the Eighth Schedule."
+  ],
+  "faqs": [
+    ["What is the basic structure doctrine?", "Parliament can amend any part of the Constitution but cannot destroy its basic features. The Supreme Court laid this down in the Kesavananda Bharati case in 1973."],
+    ["Which Schedule is about anti-defection?", "The Tenth Schedule, added by the 52nd Amendment in 1985."],
+    ["Which amendment gives one-third of the seats to women?", "The 106th Amendment of 2023. It covers the Lok Sabha, the state Assemblies and the Delhi Assembly."],
+    ["Which Article and Part deal with amending the Constitution?", "Article 368, in Part XX."],
+    ["Which amendment is called the Mini Constitution?", "The 42nd Amendment of 1976, because it changed so many parts at once."]
+  ],
+  "sources": [
+    ["https://legislative.gov.in/constitution-of-india", "The Constitution of India (Legislative Department, Government of India)"],
+    ["/karnataka-fda-sda/pyqs.html", "KEA question papers and official answers, on this site"]
+  ],
+  "updated": "21 December 2026"
+}

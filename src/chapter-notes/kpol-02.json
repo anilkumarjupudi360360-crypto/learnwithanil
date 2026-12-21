@@ -1,0 +1,53 @@
+{
+  "n": 2,
+  "slug": "citizenship-fundamental-rights-dpsp-duties",
+  "name": "Citizenship, rights, principles and duties",
+  "title": "Fundamental Rights, DPSP and Duties: KEA Notes with PYQs",
+  "h1": "Citizenship, Fundamental Rights, Directive Principles and Fundamental Duties: short notes for KEA, with the questions asked",
+  "desc": "Articles 5 to 51A in short tables for KEA FDA, SDA, KAS and PSI: six rights, writs, Directive Principles added in 1976, 11 duties, RTE limit in Karnataka, with PYQs.",
+  "lede": "Fundamental Rights are in Part III (Articles 12 to 35), Directive Principles in Part IV (Articles 36 to 51) and Fundamental Duties in Part IV-A (Article 51A). A citizen can go straight to the Supreme Court for a right under Article 32, but no court can enforce a Directive Principle or a duty by itself.",
+  "glance": [
+    ["Citizenship", "Part II, Articles 5 to 11; Parliament makes the law (Article 11)"],
+    ["Fundamental Rights", "Part III, Articles 12 to 35; six groups"],
+    ["Directive Principles", "Part IV, Articles 36 to 51"],
+    ["Fundamental Duties", "Part IV-A, Article 51A; 11 duties"],
+    ["Heart and soul", "Article 32, said Ambedkar"],
+    ["Right to education", "Article 21A, by the 86th Amendment, 2002"],
+    ["Right to property", "Taken out by the 44th Amendment, 1978; now Article 300A"]
+  ],
+  "parts": [
+    ["h", "citizenship", "Citizenship"],
+    ["p", "Articles 5 to 8 settle who became a citizen when the Constitution began. After that, **only Parliament** decides, and it did so in the Citizenship Act of 1955: by birth, by descent, by registration, by naturalisation, or when new land joins India. A person who takes the citizenship of another country by choice loses the Indian one. India has single citizenship: you are a citizen of India, not of Karnataka."],
+    ["h", "rights", "The six groups of rights"],
+    ["table", ["Right", "Articles", "What to remember"], [["Equality", "14 to 18", "16 is for public jobs; **17** ends untouchability"], ["Freedom", "19 to 22", "19 covers speech, the press and co-operative societies; 21 life and liberty; 22 arrest"], ["Against exploitation", "23 and 24", "No trafficking or forced labour; no child under 14 in a factory"], ["Religion", "25 to 28", "Follow and spread your faith; nobody can be taxed for a religion"], ["Culture and education", "29 and 30", "For minorities, their language and schools"], ["Constitutional remedies", "32", "Go to the Supreme Court; five writs"]]],
+    ["p", "To hold the table in your head, learn the six starting numbers: **14, 19, 23, 25, 29, 32**. Article 21 has grown the most, for the courts have read a clean environment into it. In the **D. K. Basu** case the Supreme Court laid down the steps police must follow when they arrest a person."],
+    ["note", "Two lines examiners twist. Not every right can be enforced directly: some, such as Article 17, need a law to punish the wrong. And some rights hold against private persons too, not only against the State."],
+    ["h", "dpsp", "Directive Principles: a to-do list for governments"],
+    ["p", "They tell the State what to aim at. **Article 37** says no court can enforce them, yet calls them fundamental in governing the country. The idea of a welfare state rests here."],
+    ["table", ["Kind", "Examples"], [["In the 1950 text", "Article 40 village panchayats, 44 uniform civil code, 48 cattle and cows, 50 separate judiciary"], ["**Added in 1976 (42nd)**", "39(f) healthy growth of children, 39A free legal aid, 43A workers in management, 48A environment"], ["Added in 1978 (44th)", "38(2) reducing inequality of income and status"], ["Added in 2011 (97th)", "43B co-operative societies"]]],
+    ["p", "Village panchayats, cottage industries and prohibition are called the **Gandhian** principles. KEA asked which principle came in 1976, and set a trap with panchayats and cows. Both were there from the start."],
+    ["h", "duties", "Fundamental Duties"],
+    ["p", "The **Swaran Singh Committee** suggested them, and the 42nd Amendment added ten in 1976. The eleventh came in 2002: a parent must give a child between 6 and 14 the chance to study. Duties cannot be enforced by a court on their own."],
+    ["h", "rte", "Right to Education in Karnataka"],
+    ["p", "The Right to Education Act, 2009 began on 1 April 2010. Under Section 12, a private unaided school keeps a quarter of its entry-class seats for children of weaker and disadvantaged families. Karnataka changed its rules in 2019: such seats are given in a private school only where no government or aided school is near. The income limit KEA asked in December 2025 is **₹3.5 lakh a year** for the family."]
+  ],
+  "revise": [
+    "32 remedies, 25-28 religion, 23-24 exploitation, 14-18 equality.",
+    "Uniform civil code: Article 44.",
+    "Property left Part III by the 44th Amendment, 1978.",
+    "Rule of law means equality before the law.",
+    "Fundamental Duties: 1976; Part IV-A."
+  ],
+  "faqs": [
+    ["In which part of the Constitution are the Fundamental Duties?", "Part IV-A, which has one Article, 51A. The 42nd Amendment added it in 1976."],
+    ["Which Article is the heart and soul of the Constitution?", "Article 32, the right to move the Supreme Court. Dr B. R. Ambedkar gave it this name."],
+    ["Which Directive Principles were added by the 42nd Amendment?", "Articles 39(f), 39A, 43A and 48A: healthy development of children, free legal aid, workers in management, and the environment."],
+    ["Is the right to property a Fundamental Right?", "No. The 44th Amendment took it out in 1978. It is now a legal right under Article 300A."],
+    ["Who decides the law on Indian citizenship?", "Parliament, under Article 11. The main law is the Citizenship Act, 1955."]
+  ],
+  "sources": [
+    ["https://legislative.gov.in/constitution-of-india", "The Constitution of India (Legislative Department, Government of India)"],
+    ["/karnataka-fda-sda/pyqs.html", "KEA question papers and official answers, on this site"]
+  ],
+  "updated": "21 December 2026"
+}

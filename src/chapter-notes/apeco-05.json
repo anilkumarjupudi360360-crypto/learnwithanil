@@ -1,0 +1,58 @@
+{
+  "n": 5,
+  "slug": "ap-horticulture-fisheries-forests-minerals",
+  "name": "Horticulture, livestock, fisheries, forests and minerals",
+  "title": "AP Fisheries, Horticulture, Forests, Minerals (Notes & PYQs)",
+  "h1": "Horticulture, livestock, fisheries, forests and minerals of Andhra Pradesh, with APPSC questions",
+  "desc": "AP ranks for APPSC: first in fish, eggs and fruits, fifth in meat, seventh in milk; Ongole cattle, forest area 23.59%, sanctuaries, barytes, mica, apatite.",
+  "lede": "Andhra Pradesh is first in India in fish, eggs and fruits, fifth in meat and seventh in milk. Fish output was 51.58 lakh tonnes in 2023-24, about 28% of the country's. The recorded forest area is 38,436.58 sq km, or 23.59% of the state, and Mangampet in Kadapa supplies nearly all of India's barytes.",
+  "glance": [
+    ["Fish, 2023-24", "51.58 lakh tonnes, about 28% of India, first"],
+    ["Eggs, 2023-24", "2,548.74 crore, first"],
+    ["Meat, 2023-24", "10.68 lakh tonnes, fifth"],
+    ["Milk, 2023-24", "139.94 lakh tonnes, seventh"],
+    ["Fruits, 2025-26", "212.54 lakh tonnes, first"],
+    ["Recorded forest area", "38,436.58 sq km (23.59%)"],
+    ["Biosphere reserve", "Seshachalam, 2010"],
+    ["Ramsar wetland", "Kolleru lake, 2002"]
+  ],
+  "parts": [
+    ["p", "These sectors are the reason farming still holds a third of the state's economy. They now bring in more than field crops, and most new farm income comes from them."],
+    ["h", "horticulture", "Horticulture"],
+    ["p", "Fruits, vegetables, spices and plantation crops cover about 18.23 lakh hectares. AP is **first in the yield of oil palm** and **second in mango** (both statements were right in the 2025 Mains). The **Banaganapalle mango** got its GI tag in 2017. Under One District One Product, the banana district is **Kadapa**."],
+    ["h", "livestock", "Cattle, sheep and poultry"],
+    ["table", ["Breed or place", "District", "Why it is asked"], [["Ongole cattle", "Prakasam", "Strong and able to bear heat; known all over the world"], ["Punganur cattle", "Chittoor", "One of the smallest breeds"], ["Nellore sheep", "Nellore", "A meat breed"], ["Chadalawada", "Prakasam", "Gokul Gram for Ongole cattle (asked in 2025)"], ["Chintaladeevi", "Nellore", "National Kamadhenu Breeding Centre (2019 key)"]]],
+    ["h", "fisheries", "Fisheries: sea and pond"],
+    ["p", "Most of the fish does not come from the sea. It comes from **ponds** around Kolleru and in the Godavari and Krishna deltas: freshwater fish and Vannamei shrimp. AP sends out about 31% of India's shrimp exports. When world prices fall, the farmer feels it at once, as in 2019. To let fish breed, sea fishing stops for **61 days** from April to June, and fishermen get relief money for that time. The costs are real too: salty soil and water, shrimp disease, and ponds dug in paddy land and wetland."],
+    ["h", "forests", "Forests and wildlife"],
+    ["ul", ["**Two numbers, not one.** Recorded forest area is land that the law calls forest. Forest cover is what the satellite sees. In the 2023 forest report they were 23.59% and 18.46% of the state.", "**Nagarjunsagar-Srisailam**, in the Nallamala hills, is India's largest tiger reserve.", "**Seshachalam** was the state's first biosphere reserve. Red sanders and the slender loris live there.", "**Coringa**, at the mouth of the Godavari, is a tidal mangrove forest."]],
+    ["table", ["Sanctuary", "Animal or bird"], [["Coringa", "Saltwater crocodile"], ["Gundla Brahmeswaram", "Tiger"], ["Rollapadu", "Great Indian bustard"], ["Sri Lankamalleswara", "Jerdon's courser"]]],
+    ["p", "The **Girijan Cooperative Corporation** (1956, Visakhapatnam) buys forest produce from tribal families and sells it, along with Araku coffee."],
+    ["h", "minerals", "Minerals"],
+    ["table", ["Mineral", "Place (old districts)"], [["Barytes", "Mangampet, Kadapa: 92% of India's output (2022 key)"], ["Apatite", "Visakhapatnam; AP is the only producer (2022 key)"], ["Asbestos", "Kadapa"], ["Mica", "Nellore"], ["Ball clay", "West Godavari"], ["Manganese", "Garividi, Vizianagaram"], ["Bauxite", "Visakhapatnam and East Godavari hills"], ["Limestone", "Jammalamadugu in Kadapa, Kurnool, Guntur (now Palnadu)"], ["Diamonds", "Vajrakarur, Anantapur"], ["Oil and gas", "Krishna-Godavari basin"]]],
+    ["note", "Ranks move. APPSC's 2022 paper has AP fourth in milk for 2018-19, and the Survey of 2024-25 has it seventh for 2023-24. Eggs have stayed first in both."]
+  ],
+  "revise": [
+    "Apatite-Visakhapatnam, asbestos-Kadapa, ball clay-West Godavari, mica-Nellore (Mains 2025).",
+    "AP is eighth in recorded forest area (December 2024).",
+    "Manjra sanctuary is in Telangana, not AP.",
+    "Naupada coastal biodiversity area is in Srikakulam.",
+    "Rare earth elements: Anantapur (2023 finding)."
+  ],
+  "faqs": [
+    ["Which state is first in fish production in India?", "Andhra Pradesh, with 51.58 lakh tonnes in 2023-24, about 28% of India's total, by the RBI Handbook of December 2026."],
+    ["What is the rank of Andhra Pradesh in milk, meat and egg production?", "Seventh in milk, fifth in meat and first in eggs for 2023-24, by the state's Socio-Economic Survey 2024-25."],
+    ["What is the forest area of Andhra Pradesh?", "The recorded forest area is 38,436.58 sq km, 23.59% of the state, in the India State of Forest Report 2023. The forest cover seen by satellite is 30,084.96 sq km, or 18.46%."],
+    ["Where is barytes found in Andhra Pradesh?", "At Mangampet in Kadapa district. The state gives over 90% of India's barytes."],
+    ["Where is the Gokul Gram for Ongole cattle?", "At Chadalawada in Prakasam district, under the Rashtriya Gokul Mission."]
+  ],
+  "sources": [
+    ["https://adda247.com/jobs/wp-content/uploads/sites/9/2025/02/28171012/AP-Socio-Economic-Survey-2024-25.pdf", "Andhra Pradesh Socio-Economic Survey 2024-25 (Planning Department, Government of AP; a copy of the survey)"],
+    ["https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-tops-rbi-rankings-in-rice-fruit-production-fisheries-credit-deposit-ratio-2011114", "Deccan Chronicle, 5 December 2026: AP in the RBI Handbook of Statistics on Indian States 2025-26"],
+    ["https://www.thehansindia.com/amp/news/cities/amaravati/ap-tops-national-rankings-in-agri-fisheries-bank-credit-1148760", "The Hans India, 6 December 2026: the same RBI figures"],
+    ["/gk/andhra-pradesh/forest-cover.html", "Forest cover of AP from the India State of Forest Report 2023, on this site"],
+    ["/gk/andhra-pradesh/minerals.html", "Minerals of AP from the Indian Bureau of Mines, on this site"],
+    ["/appsc-group-2/pyqs.html", "APPSC question papers and final keys, on this site"]
+  ],
+  "updated": "21 December 2026"
+}

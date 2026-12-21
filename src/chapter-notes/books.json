@@ -67,6 +67,119 @@
     "andhra-pradesh-history",
     "ap-reorganisation-act-2014"
    ]
+  },
+  {
+   "id": "apeco",
+   "dir": "ap-economy",
+   "name": "AP Economy",
+   "board": "APPSC and AP Police",
+   "book": "Andhra Pradesh Economy: Crisp Notes 2026-27 for APPSC Group-I & Group-II",
+   "page": "/study-material/andhra-pradesh-economy-crisp-notes-english.html",
+   "pitch": "45 pages: seven chapters with every figure in one place, answer frames for Mains, 52 previous questions with the official answers explained, and practice questions.",
+   "hub_title": "AP Economy Notes for APPSC: 7 Chapters with PYQs and Answers",
+   "hub_h1": "AP Economy notes for APPSC, chapter by chapter, with the questions asked",
+   "hub_desc": "Free AP Economy notes for APPSC Group 1 and Group 2: GSDP on the new base, Budget 2026-27, Polavaram, farming, industry policy 4.0, IT, with previous questions.",
+   "count_note": "APPSC Group 1 and Group 2, the other APPSC exams (EO, AMVI, Supervisor, FSO, FBO, FRO, Analyst and more) and AP Police Constable. Questions on figures and schemes keep the answer of their own year.",
+   "exams": [
+    "appsc-group-2",
+    "appsc-group-1",
+    "appsc-eo",
+    "appsc-amvi",
+    "appsc-aee",
+    "appsc-supervisor",
+    "appsc-fso",
+    "appsc-fbo",
+    "appsc-fro",
+    "appsc-analyst",
+    "appsc-group-3"
+   ],
+   "chapters": [
+    "Structure and growth of the AP economy",
+    "Public finances and welfare schemes of AP",
+    "Central assistance and externally aided projects",
+    "Agriculture, irrigation and rural credit",
+    "Horticulture, livestock, fisheries, forests and minerals",
+    "Industry, corridors and ports",
+    "Services, IT and e-governance"
+   ],
+   "more": [
+    [
+     "Andhra Pradesh Economy: questions asked in all APPSC exams",
+     "/topics/andhra-pradesh-economy-pyqs.html"
+    ],
+    [
+     "AP History notes, chapter by chapter",
+     "/ap-history/"
+    ],
+    [
+     "Minerals of Andhra Pradesh, district by district",
+     "/gk/andhra-pradesh/minerals.html"
+    ],
+    [
+     "APPSC Group 2 previous year papers with answers",
+     "/appsc-group-2/pyqs.html"
+    ],
+    [
+     "APPSC Group 1 previous year papers with answers",
+     "/appsc-group-1/pyqs.html"
+    ]
+   ],
+   "topics": [
+    "andhra-pradesh-economy"
+   ]
+  },
+  {
+   "id": "kpol",
+   "dir": "indian-polity-kea",
+   "name": "Indian Polity for KEA",
+   "board": "KEA, KPSC and the Karnataka police",
+   "book": "Indian Polity Short Notes for KEA FDA & SDA 2026-27",
+   "page": "/study-material/indian-polity-short-notes-kea-fda-sda-book.html",
+   "pitch": "36 pages: every polity question of KEA's six General Knowledge papers of 2025 and 2026 with its reason, fact tables, KEA's traps and practice questions.",
+   "hub_title": "Indian Polity Notes for KEA FDA & SDA: 8 Chapters with PYQs",
+   "hub_h1": "Indian Polity notes for KEA FDA and SDA, chapter by chapter, with the questions asked",
+   "hub_desc": "Free Indian Polity notes for KEA FDA, SDA, KAS, PSI and police constable exams: Preamble to Panchayat Raj in short tables, with previous questions and official answers.",
+   "count_note": "KEA FDA & SDA, KEA AO & AAO, KPSC KAS, Karnataka PSI and KSP Police Constable. Questions on police duty and office ethics are left out.",
+   "exams": [
+    "karnataka-fda-sda",
+    "kea-ao-aao",
+    "kpsc-kas",
+    "karnataka-police-si",
+    "karnataka-police-constable"
+   ],
+   "chapters": [
+    "Making of the Constitution and the Preamble",
+    "Citizenship, rights, principles and duties",
+    "Amendments, basic structure and schedules",
+    "President, Vice-President and Parliament",
+    "Centre and states, Emergency and the Governor",
+    "Judiciary, tribunals and constitutional bodies",
+    "Panchayat Raj and local bodies in Karnataka",
+    "RTI, disaster management and governance"
+   ],
+   "more": [
+    [
+     "KEA FDA & SDA previous year papers with answers",
+     "/karnataka-fda-sda/pyqs.html"
+    ],
+    [
+     "Indian Constitution and Polity questions of KEA FDA & SDA",
+     "/karnataka-fda-sda/subjects/kea-fda-sda-indian-constitution-polity-pyqs.html"
+    ],
+    [
+     "Free KEA notes: Karnataka history, economy and computer knowledge",
+     "/karnataka-fda-sda/notes/free/"
+    ],
+    [
+     "KPSC KAS previous year papers with answers",
+     "/kpsc-kas/pyqs.html"
+    ],
+    [
+     "Karnataka PSI previous year papers with answers",
+     "/karnataka-police-si/pyqs.html"
+    ]
+   ],
+   "topics": []
   }
  ]
 }

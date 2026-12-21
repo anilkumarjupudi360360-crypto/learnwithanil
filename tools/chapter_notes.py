@@ -8,7 +8,7 @@ Data, src/chapter-notes/:
 - <book id>-questions.json: chapter number -> the questions of that chapter as "<exam id>/<question id>", sorted by hand from the exams' own papers;
 - <book id>-<nn>.json: one chapter: n, slug, name (short), title (at most 65 characters), h1, desc, lede (the answer first), `glance` (rows of the
   "at a glance" table), `parts` (list of blocks: ["h", id, heading], ["p", text], ["ul", [items]], ["table", [head], [rows]], ["note", text]),
-  `revise` (one-line facts), `faqs` and `updated`. **bold** is the only markup. A chapter without its file is named in the hub without a link.
+  `revise` (one-line facts), `faqs`, optional `sources` ([url, name] rows, shown at the foot; 21 Dec 2026) and `updated`. **bold** is the only markup. A chapter without its file is named in the hub without a link.
 Each page shows every question of the chapter with the official answer (no explanations: they stay in the pass). A question whose key printed only the
 answer (`lwo`: the other options are Learn with Anil's) is shown with its answer alone.
 """
@@ -18,6 +18,7 @@ import json
 import os
 import re
 
+REL = ' rel="nofollow noopener" target="_blank"'   # official and news sources open in a new tab
 LINKS = {}   # exam id -> [(book, number of chapter pages)], read by pyq_page
 CSS = ('<style>.cn-q{border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:10px 0;background:var(--surface)}.cn-q p{margin:0 0 6px;white-space:pre-line}'
        '.cn-q ol{margin:0 0 6px;padding-left:22px}.cn-q small{color:var(--muted,#55627C)}.cn-q .ok{font-weight:700;color:#0B7A43}:root[data-theme="dark"] .cn-q .ok{color:#5BD69A}'
@@ -111,6 +112,7 @@ def page(B, b, c, chs, rows, total):
     body.append('<div class="cn-nav">' + (f'<a href="/{b["dir"]}/{pv["slug"]}.html">← {esc(pv["name"])}</a>' if pv else '<span></span>')
                 + f'<a href="/{b["dir"]}/">All {esc(b["name"])} chapters</a>' + (f'<a href="/{b["dir"]}/{nx["slug"]}.html">{esc(nx["name"])} →</a>' if nx else '<span></span>') + '</div>')
     body.append('<h2 id="more">Practise more</h2><ul>' + ''.join(f'<li><a href="{u}">{esc(t)}</a></li>' for t, u in b['more']) + '</ul>')
+    if c.get('sources'): body.append('<h2 id="sources">Sources</h2><ul>' + ''.join(f'<li><a href="{esc(u)}"{"" if u.startswith("/") else REL}>{esc(t)}</a></li>' for u, t in c['sources']) + '</ul>')
     crumbs = [('Home', SITE_URL + '/'), (b['name'], f'{SITE_URL}/{b["dir"]}/'), (c['name'], can)]
     html = B.static_page(0, c['title'], c['desc'], can, c['h1'], esc(c['lede']), ''.join(body), crumbs, None, ename=b['name'], at_root=True, head_all=True,
                          foot_text='A free summary from the Learn with Anil book named on the page; questions and answers from the official papers and keys of each board; compiled by Jupudi Anil Kumar, Learn with Anil.',

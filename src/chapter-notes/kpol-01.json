@@ -1,0 +1,54 @@
+{
+  "n": 1,
+  "slug": "making-of-constitution-preamble",
+  "name": "Making of the Constitution and the Preamble",
+  "title": "Making of the Constitution & Preamble: KEA Notes with PYQs",
+  "h1": "Making of the Constitution and the Preamble: short notes for KEA FDA and SDA, with the questions asked",
+  "desc": "Constituent Assembly, the 1935 Act, borrowed features, Preamble and federal features: short notes for KEA FDA, SDA, KAS and PSI with questions and official answers.",
+  "lede": "The Constituent Assembly first met on 9 December 1946, adopted the Constitution on 26 November 1949 and saw it come into force on 26 January 1950. The Preamble grew out of Nehru's Objectives Resolution, and it has been changed only once, by the 42nd Amendment of 1976, which added Socialist, Secular and Integrity.",
+  "glance": [
+    ["First meeting", "9 December 1946; Sachchidananda Sinha as temporary chairman"],
+    ["President of the Assembly", "Dr Rajendra Prasad"],
+    ["Drafting Committee", "Set up on 29 August 1947; Dr B. R. Ambedkar as chairman"],
+    ["Constitutional adviser", "B. N. Rau"],
+    ["Adopted", "26 November 1949 (Constitution Day)"],
+    ["In force", "26 January 1950"],
+    ["Preamble amended", "Once, in 1976"]
+  ],
+  "parts": [
+    ["h", "acts", "The British Acts behind it"],
+    ["table", ["Act", "What it brought"], [["Regulating Act, 1773", "First control of Parliament over the Company; a Supreme Court at Calcutta"], ["Act of 1858", "Rule passed from the Company to the Crown"], ["Act of 1909", "Separate electorates for Muslims"], ["Act of 1919", "Diarchy in the provinces; two Houses at the Centre; posts we now call Speaker and Deputy Speaker"], ["**Act of 1935**", "Three lists of subjects, provincial autonomy, a Federal Court, the Reserve Bank"], ["Independence Act, 1947", "India and Pakistan as dominions"]]],
+    ["note", "KEA's trap on the 1935 Act: it did **not** give every adult the vote. Only about one in ten could vote. Universal franchise came with Article 326 of the Constitution."],
+    ["h", "assembly", "The Constituent Assembly"],
+    ["p", "It was formed under the Cabinet Mission Plan of 1946. Nehru moved the **Objectives Resolution** on 13 December 1946, and the Preamble follows it closely. The work took 2 years, 11 months and 18 days. Among its committees, the one on Fundamental Rights and Minorities had the most members (KEA 2026)."],
+    ["h", "borrowed", "Which country gave what"],
+    ["table", ["Country", "Feature"], [["Ireland", "Directive Principles; nominating members to the Rajya Sabha"], ["Australia", "Concurrent List; joint sitting of Parliament"], ["United Kingdom", "Parliamentary system, rule of law, single citizenship"], ["United States", "Fundamental Rights, judicial review, Vice-President"], ["Canada", "A federation with a strong Centre"], ["South Africa", "Method of amendment; electing the Rajya Sabha"], ["France", "Republic; liberty, equality, fraternity"], ["Germany (Weimar)", "Suspending rights in an Emergency"], ["USSR", "Fundamental Duties"]]],
+    ["p", "A simple way to keep the two most confused ones apart: **Ireland gave ideals** (Directive Principles), and **Australia gave a list** (the Concurrent List)."],
+    ["h", "preamble", "The Preamble, word by word"],
+    ["ul", ["**Sovereign:** no outside power gives us orders.", "**Socialist:** the gap between rich and poor should shrink.", "**Secular:** the State has no religion of its own.", "**Democratic:** the people choose the government.", "**Republic:** the head of state is elected, not born to the post."]],
+    ["p", "Is the Preamble a part of the Constitution? The Supreme Court said no in the Berubari case (1960) and **yes** in the Kesavananda Bharati case (1973). **Thakurdas Bhargava** called it the soul of the Constitution. Do not mix this up with Ambedkar, who used \"heart and soul\" for Article 32."],
+    ["h", "federal", "Federal, unitary or both?"],
+    ["p", "A federation divides power between the Centre and the states under a written constitution, with independent courts to settle quarrels. India does all this. Yet it also has one constitution, single citizenship, All India Services and a strong Centre. That is why **K. C. Wheare** called it a unitary state with subsidiary federal features. Article 1 says India is a \"Union of States\"."],
+    ["h", "parliamentary", "Why it is called a parliamentary system"],
+    ["p", "The President is the head in name, and the Prime Minister with the Council of Ministers does the real work. The ministers must keep the trust of the **Lok Sabha** (Article 75). That answerability is the heart of the system. A two-House Parliament or independent courts are not, because the United States has them too."]
+  ],
+  "revise": [
+    "1935 Act: three lists, RBI, diarchy at the Centre on paper; no universal vote.",
+    "42nd Amendment: Socialist, Secular, Integrity.",
+    "Soul of the Constitution = Preamble, said Thakurdas Bhargava.",
+    "\"No decentralisation of power\" is not a federal feature.",
+    "Article 1: states, Union Territories and territory that may be acquired."
+  ],
+  "faqs": [
+    ["Who was the first temporary chairman of the Constituent Assembly?", "Dr Sachchidananda Sinha. Dr Rajendra Prasad was then elected its permanent President."],
+    ["How many times has the Preamble been amended?", "Once, by the 42nd Amendment Act of 1976, which added the words Socialist, Secular and Integrity."],
+    ["Who was the constitutional adviser to the Constituent Assembly?", "B. N. Rau. Dr B. R. Ambedkar was the chairman of the Drafting Committee."],
+    ["From which country did India take the Directive Principles?", "From Ireland. The Concurrent List came from Australia."],
+    ["Is the Preamble a part of the Constitution?", "Yes. The Supreme Court held so in the Kesavananda Bharati case in 1973."]
+  ],
+  "sources": [
+    ["https://legislative.gov.in/constitution-of-india", "The Constitution of India (Legislative Department, Government of India)"],
+    ["/karnataka-fda-sda/pyqs.html", "KEA question papers and official answers, on this site"]
+  ],
+  "updated": "21 December 2026"
+}
