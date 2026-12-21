@@ -9743,17 +9743,17 @@ LANDINGS = {
       order=lambda c: {'Group-I': 0, 'Group-II': 1, 'APPSC EO Grade-III': 3, 'APPSC Analyst Grade-II': 4, 'APPSC Asst. Environmental Engineer': 5, 'APPSC ASO': 6, 'APPSC FRO': 7}.get(c['short'], 2)),   # Group-I, Group-II, AMVI, then EO Grade-III
   'ts-police-pyqs.html': dict(
       board='TSLPRB', ename='TS Police', crumb='TS Police PYQs',
-      title='TS Police Previous Question Papers with Answers – SI & Constable PYQs (TSLPRB / TGPRB), English & Telugu | Learn with Anil',
-      desc='Telangana Police SI and Constable previous question papers in one place: TSLPRB Preliminary Written Test and Final Written Examination papers from 2016 to 2023, '
-           '{n} questions with answers from TSLPRB\'s keys and explanations in English and Telugu. Practise them online with answers and explanations with one ₹149 All-in-One Pass for every exam.',
+      title='TS Police Previous Question Papers with Answers: SI & Constable',
+      desc='Telangana Police SI and Constable papers, 2016 to 2023: {n} questions in English and Telugu with TSLPRB\'s keys, free to read with answers.',
       h1='TS Police SI & Constable previous question papers with answers',
       lede="Every Telangana Police SI and Constable question paper on Learn with Anil, {n} questions in all. "
            "Answers come from TSLPRB's keys (the final key wherever it could be found), and every question has a short explanation, in English and Telugu.",
       intro='<p>Looking for TS Police SI previous papers, the TS SI or Constable mains 2023 question paper, the TS Constable question paper 2022, the older Constable papers of 2016, 2018 and 2019, TSLPRB / TGPRB previous question papers with answers, '
             'or a Telangana police mock test? They are all here: open a paper to see its questions, or practise it online with answers and explanations.</p>'
             '<p lang="te">తెలంగాణ పోలీస్ ఎస్ఐ, కానిస్టేబుల్ పాత ప్రశ్నాపత్రాలు (మునుపటి ప్రశ్నపత్రాలు) TSLPRB ఫైనల్ కీ సమాధానాలు, తెలుగులో వివరణలతో — ప్రాక్టీస్ క్విజ్‌లు, మాక్ టెస్ట్‌లు; అన్ని పరీక్షలకు ఒకే ₹149 ఆల్-ఇన్-వన్ పాస్.</p>'
-            '<p class="note">New: <a href="/ts-police-si-answer-key-2026.html">TS Police SI answer key 2026 (29 November, booklet D)</a>, all 200 answers with reasons. '
-            'The Constable prelims are tentatively on 20 December. Full mock tests with a timer: '
+            '<p class="note">New: <a href="/ts-police-si-answer-key-2026.html">TS Police SI answer key 2026 (29 November, booklet D)</a> and '
+            '<a href="/ts-police-constable-answer-key-2026.html">TS Police Constable answer key 2026 (20 December, booklet B)</a>, all 200 answers in each. '
+            'Full mock tests with a timer: '
             '<a href="/ts-police-si/mock-test.html">TS Police SI mock test</a> · <a href="/ts-police-constable/mock-test.html">TS Police Constable mock test</a>.</p>',
       te={'TS Police SI': 'తెలంగాణ పోలీస్ ఎస్ఐ ప్రశ్నాపత్రాలు', 'TS Constable': 'తెలంగాణ పోలీస్ కానిస్టేబుల్ ప్రశ్నాపత్రాలు'},
       order=lambda c: 0 if c['id'] == 'ts-police-si' else 1),
@@ -9790,9 +9790,8 @@ LANDINGS = {
       order=lambda c: 0 if c['id'] == 'rpf-si' else 1),
   'tnpsc-pyqs.html': dict(   # Anil, 15 Nov 2026: Tamil Nadu exams, starting with TNPSC Group 4
       board='TNPSC', ename='TNPSC', crumb='TNPSC PYQs', lang='ta',
-      title='TNPSC Previous Year Question Papers with Answers – Group 4 PYQs (General Tamil & GS), Tamil & English | Learn with Anil',
-      desc='TNPSC previous year question papers in one place: TNPSC Group 4 (CCSE-IV) papers of 2025, 2024 and 2022, Part A General Tamil and Part B General Studies '
-           '& Aptitude, {n} questions with TNPSC\'s final answer key and explanations in Tamil and English. Practise them online with one ₹149 All-in-One Pass for every exam.',
+      title='TNPSC Previous Year Question Papers with Answers: Group 4 PYQs',
+      desc='TNPSC Group 4 papers of 2025, 2024 and 2022: {n} questions in Tamil and English with TNPSC\'s final key, free to read with answers.',
       h1='TNPSC previous question papers with answers',
       lede="Every TNPSC question paper on Learn with Anil, {n} questions in all. Each is TNPSC's own question booklet with the answer from TNPSC's final key, "
            "and every question has a short explanation in Tamil and English.",
@@ -9805,22 +9804,20 @@ LANDINGS = {
       order=lambda c: 0),
   'kea-pyqs.html': dict(   # Anil, 15 Nov 2026: Karnataka exams, starting with KEA FDA/SDA
       board='KEA', ename='KEA', crumb='KEA PYQs', lang='kn',
-      title='KEA Previous Year Question Papers with Answers – FDA & SDA PYQs (GK, Kannada, English, Computer), Kannada & English | Learn with Anil',
-      desc='KEA (Karnataka Examinations Authority) previous year question papers in one place: the 2023 to 2026 FDA-level, SDA-level, Kalyana Karnataka, Legislative Council and boards-and-corporations Group-C papers, '
-           'Paper-1 General Knowledge and Paper-2 Kannada, English & Computer Knowledge, {n} questions with KEA\'s revised key and explanations in Kannada and English. '
-           'Practise them online with one ₹149 All-in-One Pass for every exam.',
+      title='KEA Previous Year Question Papers with Answers: FDA, SDA, AO',
+      desc='KEA question papers with official key answers: FDA, SDA, AO & AAO, PSI and Constable. {n} questions in Kannada and English, free to read with answers.',
       h1='KEA previous question papers with answers',
       lede="Every KEA question paper on Learn with Anil, {n} questions in all, each with the answer from KEA's revised or final key (the 2025 and 2026 papers are KEA's own booklets), "
-           "and every question has a short explanation in Kannada and English.",
+           "and every question has an explanation in Kannada and English (the agriculture and horticulture specific papers in English only).",
       intro='<p>Looking for the KEA FDA or SDA question paper 2026, 2025 or 2023 with the key answer, General Kannada (ಸಾಮಾನ್ಯ ಕನ್ನಡ) previous questions, or a Karnataka FDA SDA mock test in Kannada? '
             'They are all here: open a paper to see its questions, or practise it online with answers and explanations.</p>'
             '<p lang="kn">ಕೆಇಎ ಎಫ್‌ಡಿಎ, ಎಸ್‌ಡಿಎ ಹಿಂದಿನ ವರ್ಷದ ಪ್ರಶ್ನೆಪತ್ರಿಕೆಗಳು (2023–2026) ಅಂತಿಮ ಕೀ ಉತ್ತರಗಳೊಂದಿಗೆ — ಸಾಮಾನ್ಯ ಜ್ಞಾನ, ಸಾಮಾನ್ಯ ಕನ್ನಡ, ಇಂಗ್ಲಿಷ್, ಕಂಪ್ಯೂಟರ್ ಜ್ಞಾನ; ಕನ್ನಡ ಮತ್ತು ಇಂಗ್ಲಿಷ್‌ನಲ್ಲಿ ವಿವರಣೆಗಳು; ಎಲ್ಲಾ ಪರೀಕ್ಷೆಗಳಿಗೆ ಒಂದೇ ₹149 ಆಲ್-ಇನ್-ಒನ್ ಪಾಸ್.</p>'
             '<p class="note">KEA FDA &amp; SDA 2026: <a href="/kea-fda-sda-notification-2026.html">four notifications, 5,544 posts, exams 8–17 January 2027</a>. '
             'Full papers with a 2-hour timer: <a href="/karnataka-fda-sda/mock-test.html">KEA FDA SDA mock test</a>. '
             'Hall ticket, Kannada test, 5th circle rule, cut-off, salary: <a href="/karnataka-fda-sda/faq.html">questions students ask, answered</a>.</p>',
-      te={'KEA FDA & SDA': 'ಕೆಇಎ ಎಫ್‌ಡಿಎ, ಎಸ್‌ಡಿಎ ಪ್ರಶ್ನೆಪತ್ರಿಕೆಗಳು', 'Karnataka Police SI': 'ಕರ್ನಾಟಕ ಪಿಎಸ್‌ಐ ಪ್ರಶ್ನೆಪತ್ರಿಕೆಗಳು',
+      te={'KEA FDA & SDA': 'ಕೆಇಎ ಎಫ್‌ಡಿಎ, ಎಸ್‌ಡಿಎ ಪ್ರಶ್ನೆಪತ್ರಿಕೆಗಳು', 'KEA AO & AAO': 'ಕೃಷಿ ಅಧಿಕಾರಿ ಮತ್ತು ಸಹಾಯಕ ಕೃಷಿ ಅಧಿಕಾರಿ ಪ್ರಶ್ನೆಪತ್ರಿಕೆಗಳು', 'Karnataka Police SI': 'ಕರ್ನಾಟಕ ಪಿಎಸ್‌ಐ ಪ್ರಶ್ನೆಪತ್ರಿಕೆಗಳು',
           'Karnataka Police Constable': 'ಕರ್ನಾಟಕ ಪೊಲೀಸ್ ಕಾನ್ಸ್‌ಟೇಬಲ್ ಪ್ರಶ್ನೆಪತ್ರಿಕೆಗಳು'},   # KEA also conducts the KSP written exams (22 Nov 2026)
-      order=lambda c: {'karnataka-fda-sda': 0, 'karnataka-police-si': 1}.get(c['id'], 2)),
+      order=lambda c: {'karnataka-fda-sda': 0, 'kea-ao-aao': 1, 'karnataka-police-si': 2}.get(c['id'], 3)),
   'karnataka-police-pyqs.html': dict(   # Anil, 22 Nov 2026: KSP PSI + Constable (KEA conducts the written exams)
       board='KEA', ename='Karnataka Police', crumb='Karnataka Police PYQs', lang='kn',
       title='Karnataka Police Previous Question Papers with Answers – KSP PSI & Constable (Civil, CAR/DAR) PYQs, Kannada & English | Learn with Anil',
@@ -9855,10 +9852,8 @@ LANDINGS = {
       order=lambda c: 0),
   'mpsc-pyqs.html': dict(   # Anil, 15 Nov 2026: Maharashtra exams, starting with MPSC Group C
       board='MPSC', ename='MPSC', crumb='MPSC PYQs', lang='mr',
-      title='MPSC Previous Year Question Papers with Answers – Group C Prelims PYQs (2025, 2024, 2023), Marathi & English | Learn with Anil',
-      desc='MPSC (Maharashtra Public Service Commission) previous year question papers in one place: the Group-C Combined Preliminary Examination 2025 and 2024 and the '
-           'Group-B & Group-C Combined Prelims 2023, {n} questions with MPSC\'s final answer key and explanations in Marathi and English. '
-           'Practise them online with one ₹149 All-in-One Pass for every exam.',
+      title='MPSC Previous Year Question Papers with Answers: Group C PYQs',
+      desc='MPSC Group C prelims papers of 2025, 2024 and 2023: {n} questions in Marathi and English with MPSC\'s final key, free to read with answers.',
       h1='MPSC previous question papers with answers',
       lede="Every MPSC question paper on Learn with Anil, {n} questions in all. Each is MPSC's own question booklet with the answer from MPSC's final answer key, "
            "and every question has a short explanation in Marathi and English.",

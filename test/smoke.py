@@ -1269,6 +1269,13 @@ async def main():
                     if t_.group(1) in _mpt: errors.append(f'{dp_[len(SITE):]}/{f_}: same title as {_mpt[t_.group(1)]}')
                     _mpt[t_.group(1)] = f_
         if _nmp < 100: errors.append(f'Mains part pages: only {_nmp} found (expected 102)')
+        # board landing pages rewritten from the Bing numbers of 14-19 Dec (21 Dec 2026): title <= 65, description <= 155; the KEA page lists KEA AO & AAO
+        for l_ in ('kea-pyqs.html', 'mpsc-pyqs.html', 'tnpsc-pyqs.html', 'ts-police-pyqs.html'):
+            h_ = open(os.path.join(SITE, l_), encoding='utf-8').read()
+            t_ = re.search(r'<title>(.*?)</title>', h_, re.S); d_ = re.search(r'<meta name="description" content="(.*?)"', h_)
+            if not t_ or len(__import__('html').unescape(t_.group(1))) > 65: errors.append(f'{l_}: title missing or longer than 65 characters')
+            if not d_ or len(__import__('html').unescape(d_.group(1))) > 155: errors.append(f'{l_}: description missing or longer than 155 characters')
+            if l_ == 'kea-pyqs.html' and 'kea-ao-aao/papers/' not in h_: errors.append('kea-pyqs.html: the KEA AO & AAO papers are missing')
         # mock-test pages (/<exam>/mock-test.html and /ap-dsc/<post>-mock-test.html; 21 Dec 2026): title <= 65, description <= 155, titles unique and not the exam home's
         _nmt, _mtt = 0, {}
         for d_e in os.listdir(SITE):
