@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>TCP/IP, OSI, Ports, DNS &amp; Email Header Tracing | TG FSL Notes</title>
+<meta name="description" content="Short notes on OSI vs TCP/IP, IPv4 header, TCP handshake, TCP vs UDP, ports, DNS, HTTP, SMTP/POP3/IMAP, DHCP, ARP and email header tracing for TG FSL exam.">
+<link rel="canonical" href="https://learnwithanil.in/ts-police-fsl/notes/tcp-ip-osi-ports-dns-email-header-tracing.html">
+<meta property="og:type" content="article"><meta property="og:title" content="TCP/IP, OSI, Ports, DNS &amp; Email Header Tracing | TG FSL Notes"><meta property="og:description" content="Short notes on OSI vs TCP/IP, IPv4 header, TCP handshake, TCP vs UDP, ports, DNS, HTTP, SMTP/POP3/IMAP, DHCP, ARP and email header tracing for TG FSL exam."><meta property="og:url" content="https://learnwithanil.in/ts-police-fsl/notes/tcp-ip-osi-ports-dns-email-header-tracing.html">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=IBM+Plex+Mono:wght@400;500&family=Source+Sans+3:wght@400;600;700&family=Noto+Sans+Telugu:wght@400;600&display=swap">
+<link rel="stylesheet" href="/shared/25c1d498b15b.css">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#1846C7">
+<style>.twa #navSub,.twa [data-act="openpay"],.twa a[href*="buy=pyq"],.twa a[href*="buy=mock"],.twa a[href*="buy=combo"],.twa div.buy:not(#buy),.twa #buy>.price,.twa #buy>ul,.twa #buy>.eyebrow,.twa .note-buy a[target="_blank"],.twa table.plans,.twa h2:has(+table.plans),.twa .twa-hide{display:none!important}</style>
+<script src="/shared/fe0c507dd100.js"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PN0QCDCJBL"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-PN0QCDCJBL");</script>
+<script src="/shared/52eb15fd650b.js"></script>
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "TCP/IP, OSI, Ports, DNS & Email Header Tracing | TG FSL Notes", "description": "Short notes on OSI vs TCP/IP, IPv4 header, TCP handshake, TCP vs UDP, ports, DNS, HTTP, SMTP/POP3/IMAP, DHCP, ARP and email header tracing for TG FSL exam.", "url": "https://learnwithanil.in/ts-police-fsl/notes/tcp-ip-osi-ports-dns-email-header-tracing.html", "isPartOf": {"@type": "WebSite", "name": "Learn with Anil", "url": "https://learnwithanil.in/"}, "author": {"@type": "Person", "name": "Jupudi Anil Kumar", "url": "https://learnwithanil.in/about.html"}, "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://learnwithanil.in/"}, {"@type": "ListItem", "position": 2, "name": "TG FSL (Computers)", "item": "https://learnwithanil.in/ts-police-fsl/"}, {"@type": "ListItem", "position": 3, "name": "TCP/IP and Internet Protocols", "item": "https://learnwithanil.in/ts-police-fsl/notes/tcp-ip-osi-ports-dns-email-header-tracing.html"}]}}</script>
+<meta name="keywords" content="tgfsl scientific assistant computers, tslprb fsl computer syllabus, tcp ip notes, osi model, tcp three way handshake, port numbers list, email header tracing, dhcp dora, arp protocol">
+</head>
+<body>
+<header class="tb"><div class="wrap"><a class="brand" href="/" aria-label="Learn with Anil, all exams"><span class="bm" aria-hidden="true">LA</span><span class="bt"><b>Learn with Anil</b><span>PYQs for every exam</span></span></a><nav class="tbn" aria-label="Main"><a href="/">All Exams</a><a href="/ts-police-si/">TS Police SI</a><a href="/ts-police-si/papers/">Previous Papers</a><a href="/ts-police-si/practice/">Practice</a><a href="/ts-police-si/mock-test.html">Mock Tests</a></nav><a class="hsub" id="hsub" href="/ts-police-si/?buy=pyq" title="One ₹149 payment opens every PYQ, mock test and book on the site for 12 months">Subscribe ₹149</a></div></header>
+<script>try{var P=JSON.parse(localStorage.getItem("lwa-passes-v1")||"{}").all||{};if(P.paid&&P.pyq&&new Date(P.pyq+"T23:59:59+05:30")>=new Date())document.getElementById("hsub").hidden=true;}catch(e){}</script>
+<section class="sh ph" style="--ph:url(/ex-ts-police-si-h.webp)"><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span class="sep" aria-hidden="true">›</span><a href="/ts-police-fsl/">TG FSL (Computers)</a><span class="sep" aria-hidden="true">›</span><span aria-current="page">TCP/IP and Internet Protocols</span></nav><p class="ey">Free notes · TG FSL Computers · Chapter 5</p><h1>TCP/IP and Internet Protocols: TG FSL Computers notes</h1>
+<p class="lede">Short notes for the TSLPRB Forensic Science Laboratory Computers posts: TCP/IP and Internet Protocols. Definitions, tables and model answers.</p><p class="passon" hidden></p></div><p class="sh-cr">Photo: <a href="https://commons.wikimedia.org/wiki/File:James_Street_police_station,_Hyderabad.jpg" target="_blank" rel="noopener">James Street police station, Hyderabad</a>, adbh266, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener license">CC BY-SA 4.0</a></p></section>
+<main class="wrap">
+<link rel="stylesheet" href="/shared/940c708595eb.css"><p class="kn-book">Free notes · TG FSL Scientific Officer / Scientific Assistant (Computers) · Chapter 5 of 16</p><h2>TCP/IP and Internet Protocols</h2>
+<p><b>Definition:</b> TCP/IP is the set of rules (protocol suite) that lets computers on different networks exchange data over the Internet. Every cyber investigation, from email tracing to IP tracking, rests on it.</p>
+
+<h2>1. OSI vs TCP/IP model</h2>
+<table class="rapid">
+<tr><th>OSI layer (7)</th><th>TCP/IP layer (4)</th><th>Data unit</th><th>Examples</th></tr>
+<tr><td>7 Application, 6 Presentation, 5 Session</td><td>Application</td><td>Data / message</td><td>HTTP, DNS, SMTP, FTP, SSH, TLS</td></tr>
+<tr><td>4 Transport</td><td>Transport</td><td>Segment (TCP) / datagram (UDP)</td><td>TCP, UDP</td></tr>
+<tr><td>3 Network</td><td>Internet</td><td>Packet</td><td>IP, ICMP</td></tr>
+<tr><td>2 Data link, 1 Physical</td><td>Network access (link)</td><td>Frame / bits</td><td>Ethernet, Wi-Fi, ARP, MAC address</td></tr>
+</table>
+<ul>
+<li>OSI is a reference (teaching) model by ISO; TCP/IP is the practical model used on the Internet.</li>
+<li><b>Encapsulation:</b> each layer adds its own header as data goes down; the receiver removes them going up.</li>
+<li>Devices: hub/repeater (L1), switch/bridge (L2), router (L3).</li>
+</ul>
+
+<h2>2. IPv4 header</h2>
+<ul>
+<li>Minimum 20 bytes, maximum 60 bytes (with options). Address is 32-bit, written as dotted decimal (e.g. 192.168.1.10).</li>
+<li><b>Key fields:</b> Version (4), IHL, Type of Service/DSCP, Total Length (16 bits, so max packet 65,535 bytes), Identification, Flags (DF, MF), Fragment Offset, <b>TTL</b>, <b>Protocol</b> (1 = ICMP, 6 = TCP, 17 = UDP), Header Checksum, <b>Source IP</b>, <b>Destination IP</b>, Options.</li>
+<li><b>TTL</b> decreases by 1 at each router; at 0 the packet is dropped. Default TTL values (Windows 128, Linux 64) help in OS fingerprinting.</li>
+<li>Private ranges (RFC 1918): 10.0.0.0/8, 172.16.0.0/12, 192.168.0.0/16. These are hidden behind NAT, so the ISP's NAT/CGNAT logs are needed to trace a user.</li>
+</ul>
+
+<h2>3. TCP vs UDP</h2>
+<table class="rapid">
+<tr><th>Feature</th><th>TCP</th><th>UDP</th></tr>
+<tr><td>Connection</td><td>Connection-oriented (handshake)</td><td>Connectionless</td></tr>
+<tr><td>Reliability</td><td>Acknowledgement, retransmission, ordering</td><td>No guarantee</td></tr>
+<tr><td>Header size</td><td>20-60 bytes</td><td>8 bytes</td></tr>
+<tr><td>Flow/congestion control</td><td>Yes (window)</td><td>No</td></tr>
+<tr><td>Used by</td><td>HTTP, HTTPS, SMTP, FTP, SSH</td><td>DNS queries, DHCP, VoIP, streaming, SNMP</td></tr>
+</table>
+<p><b>TCP 3-way handshake:</b> (1) Client sends <b>SYN</b> (seq = x); (2) Server replies <b>SYN-ACK</b> (seq = y, ack = x+1); (3) Client sends <b>ACK</b> (ack = y+1). Connection closes with FIN / ACK exchange (4 steps) or RST. A flood of SYNs without final ACK = <b>SYN flood</b> (DoS).</p>
+<p>TCP flags: SYN, ACK, FIN, RST, PSH, URG.</p>
+
+<h2>4. Common ports</h2>
+<table class="rapid">
+<tr><th>Port</th><th>Service</th><th>Port</th><th>Service</th></tr>
+<tr><td>20/21</td><td>FTP data/control</td><td>110</td><td>POP3</td></tr>
+<tr><td>22</td><td>SSH / SFTP</td><td>143</td><td>IMAP</td></tr>
+<tr><td>23</td><td>Telnet</td><td>443</td><td>HTTPS</td></tr>
+<tr><td>25</td><td>SMTP (587 submission)</td><td>993 / 995</td><td>IMAPS / POP3S</td></tr>
+<tr><td>53</td><td>DNS (UDP, TCP for zone transfer)</td><td>3389</td><td>RDP</td></tr>
+<tr><td>67/68</td><td>DHCP server/client</td><td>161</td><td>SNMP</td></tr>
+<tr><td>80</td><td>HTTP</td><td>445</td><td>SMB</td></tr>
+</table>
+<p>Ranges: 0-1023 well-known, 1024-49151 registered, 49152-65535 dynamic/ephemeral.</p>
+
+<h2>5. Application and support protocols</h2>
+<ul>
+<li><b>DNS:</b> converts domain names to IP addresses. Records: A (IPv4), AAAA (IPv6), MX (mail server), CNAME (alias), NS, PTR (reverse lookup), TXT (SPF/DKIM). Forensics: DNS cache, passive DNS, WHOIS of domain.</li>
+<li><b>HTTP:</b> stateless request-response. Methods GET, POST, PUT, DELETE, HEAD. Status codes 200 OK, 301/302 redirect, 403 forbidden, 404 not found, 500 server error. Cookies keep state.</li>
+<li><b>HTTPS:</b> HTTP over TLS (port 443); gives encryption, integrity and server authentication by certificate. Content is not visible in a packet capture without keys.</li>
+<li><b>SMTP</b> sends/relays mail; <b>POP3</b> downloads and usually deletes from server; <b>IMAP</b> keeps mail on server and syncs folders (so server copies remain, useful for seizure).</li>
+<li><b>DHCP:</b> gives IP, subnet mask, gateway, DNS automatically. Steps <b>DORA</b>: Discover, Offer, Request, Acknowledge. DHCP lease logs link an IP to a MAC address at a given time.</li>
+<li><b>ARP:</b> maps IP address to MAC address within a LAN (ARP request is broadcast, reply is unicast). <b>ARP spoofing/poisoning</b> enables man-in-the-middle attacks.</li>
+<li><b>ICMP:</b> error and diagnostic messages; used by ping and traceroute.</li>
+</ul>
+
+<h2>6. Email header tracing</h2>
+<ul>
+<li>Get the <b>full header</b> (Gmail: "Show original"; Outlook: "View message source").</li>
+<li>Read <b>Received:</b> lines from <b>bottom to top</b>; the lowest one is nearest to the sender.</li>
+<li>Useful fields: From, Return-Path, Reply-To, Message-ID, Date, X-Originating-IP (if present), Authentication-Results (<b>SPF, DKIM, DMARC</b> pass/fail).</li>
+<li>Steps: find originating IP &rarr; WHOIS/geolocation &rarr; identify ISP/mail provider &rarr; request subscriber and log details through legal notice (BNSS 2023 s.94 for production of documents; IT Act s.79 intermediary duty).</li>
+<li>"From" can be spoofed easily; header mismatch (From vs Return-Path, SPF fail) indicates spoofing or phishing.</li>
+</ul>
+
+<div class="note"><b>Remember</b><ul>
+<li>OSI has 7 layers; TCP/IP has 4.</li>
+<li>IPv4 header: 20 bytes minimum; protocol numbers ICMP 1, TCP 6, UDP 17.</li>
+<li>TCP handshake: SYN &rarr; SYN-ACK &rarr; ACK.</li>
+<li>UDP header is 8 bytes; DNS and DHCP mainly use UDP.</li>
+<li>DHCP = DORA; ARP = IP to MAC.</li>
+<li>POP3 110, IMAP 143, SMTP 25, HTTPS 443, DNS 53.</li>
+<li>Email Received headers are read bottom to top.</li>
+</ul></div>
+
+<h2>Model questions</h2>
+<details><summary>Q1. Compare the OSI and TCP/IP models. (5 marks)</summary>
+<ul>
+<li>OSI: 7 layers, ISO reference model; TCP/IP: 4 layers, practical Internet model.</li>
+<li>OSI Application, Presentation and Session are merged into TCP/IP Application layer.</li>
+<li>Data link and Physical are merged into Network access layer.</li>
+<li>Data units: frame (L2), packet (L3), segment/datagram (L4).</li>
+<li>Add a neat table with protocols at each layer.</li>
+</ul></details>
+<details><summary>Q2. Explain the TCP three-way handshake and its forensic relevance. (5 marks)</summary>
+<ul>
+<li>SYN (seq x) &rarr; SYN-ACK (seq y, ack x+1) &rarr; ACK (ack y+1).</li>
+<li>Establishes sequence numbers and a reliable connection.</li>
+<li>Termination by FIN/ACK or RST.</li>
+<li>Many half-open SYNs indicate SYN flood (DoS); SYN scans indicate port scanning.</li>
+<li>In a pcap, the handshake identifies who started the connection.</li>
+</ul></details>
+<details><summary>Q3. Differentiate TCP and UDP with examples. (5 marks)</summary>
+<ul>
+<li>TCP connection-oriented; UDP connectionless.</li>
+<li>TCP reliable with ACK, ordering, retransmission; UDP no guarantee.</li>
+<li>Header: TCP 20-60 bytes; UDP 8 bytes.</li>
+<li>TCP: HTTP, SMTP, SSH. UDP: DNS, DHCP, VoIP, streaming.</li>
+<li>UDP is faster, suitable for real-time traffic.</li>
+</ul></details>
+<details><summary>Q4. How will you trace the origin of a threatening email? (5 marks)</summary>
+<ul>
+<li>Obtain full header from the victim's mailbox; preserve it with hash/screenshot.</li>
+<li>Read Received lines bottom to top; find first external IP.</li>
+<li>Check SPF/DKIM/DMARC, Message-ID, Return-Path for spoofing.</li>
+<li>WHOIS/geolocate the IP; identify ISP or mail provider.</li>
+<li>Send legal request for subscriber details and logs; correlate time zone (UTC vs IST).</li>
+</ul></details>
+<details><summary>Q5. Write short notes on DNS, DHCP and ARP. (5 marks)</summary>
+<ul>
+<li>DNS: name to IP; records A, AAAA, MX, CNAME, PTR; port 53.</li>
+<li>DHCP: automatic IP assignment; DORA; ports 67/68; lease logs map IP to MAC.</li>
+<li>ARP: IP to MAC in a LAN; broadcast request, unicast reply.</li>
+<li>Attacks: DNS spoofing, rogue DHCP, ARP poisoning (MITM).</li>
+</ul></details><h2>Quick-check MCQs</h2><div class="kn-q"><b>1.</b> In the IPv4 header, the protocol number for TCP is:<ol><li>1</li><li>6</li><li>17</li><li>41</li></ol><details><summary>Show answer</summary><p><b>Answer: (2) 6</b>. ICMP = 1, TCP = 6, UDP = 17.</p></details></div><div class="kn-q"><b>2.</b> Correct order of the TCP three-way handshake:<ol><li>SYN, ACK, SYN-ACK</li><li>ACK, SYN, SYN-ACK</li><li>SYN, SYN-ACK, ACK</li><li>SYN, FIN, ACK</li></ol><details><summary>Show answer</summary><p><b>Answer: (3) SYN, SYN-ACK, ACK</b>. Client SYN, server SYN-ACK, client ACK.</p></details></div><div class="kn-q"><b>3.</b> Which protocol maps an IP address to a MAC address in a LAN?<ol><li>DNS</li><li>ARP</li><li>DHCP</li><li>ICMP</li></ol><details><summary>Show answer</summary><p><b>Answer: (2) ARP</b>. ARP resolves IP to MAC; DNS resolves names to IP.</p></details></div><div class="kn-q"><b>4.</b> The default port for IMAP is:<ol><li>110</li><li>25</li><li>143</li><li>993</li></ol><details><summary>Show answer</summary><p><b>Answer: (3) 143</b>. IMAP 143 (IMAPS 993); POP3 is 110.</p></details></div><div class="kn-q"><b>5.</b> While tracing an email, 'Received' header lines are read:<ol><li>Top to bottom</li><li>Bottom to top</li><li>Only the first line</li><li>Only the From line</li></ol><details><summary>Show answer</summary><p><b>Answer: (2) Bottom to top</b>. Each server adds a line on top, so the bottom one is nearest the sender.</p></details></div><div class="kn-cta"><b>About the exam.</b> TSLPRB selects on 100 marks: 70 marks weightage for your academics and FSL experience, and a 30-mark written exam, one descriptive paper of one hour. Write short, pointed answers: a definition, key points, a table or diagram. <br><a class="btn" href="/ts-police-fsl/">All TG FSL notes &amp; syllabus</a> <a class="btn" href="https://www.tgprb.in/FSL_PDF/FSL%20Notification.pdf">Official notification (PDF)</a> <a class="btn" href="/ts-police-si/">TS Police SI</a></div><div class="kn-nav"><a href="operating-systems-file-systems-ntfs-fat-ext4-registry.html">← Ch 4: Operating Systems and File Systems</a><a href="../">All chapters</a><a href="number-systems-conversions-codes-file-signatures.html">Ch 6: Number Systems and Codes →</a></div>
+</main>
+<footer><div class="wrap"><p style="margin:0 0 8px"><b>Learn with Anil</b> · <a href="/">LearnWithAnil.in</a>: previous year questions with answers for every exam.</p><p style="margin:0 0 8px"><a href="/appsc-pyqs.html">All APPSC previous question papers (PYQs)</a> · <a href="/ts-police-pyqs.html">All TS Police previous question papers</a> · <a href="/ap-police-pyqs.html">All AP Police previous question papers</a> · <a href="/exam-notifications.html">All exam notifications 2026</a> · <a href="/appsc-group-2-notification-2026.html">APPSC Group 2 Notification 2026</a> · <a href="/appsc-group-1-notification-2026.html">Group 1 Notification 2026</a> · <a href="/appsc-group-1/">APPSC Group-I</a> · <a href="/appsc-group-2/">APPSC Group-II</a> · <a href="/upsc-prelims/">UPSC Prelims</a> · <a href="/upsc-cse/">UPSC Mains</a> · <a href="/upsc-capf/">UPSC CAPF (AC)</a> · <a href="/upsc-cds/">UPSC CDS</a> · <a href="/upsc-ese/">UPSC ESE (IES) Prelims</a> · <a href="/upsc-nda/">UPSC NDA</a> · <a href="/upsc-epfo/">UPSC EPFO (APFC)</a> · <a href="/ssc-cgl/">SSC CGL</a> · <a href="/ssc-mts/">SSC MTS</a> · <a href="/ssc-chsl/">SSC CHSL</a> · <a href="/ssc-gd-constable/">SSC GD Constable</a> · <a href="/rrb-ntpc/">RRB NTPC</a> · <a href="/rrb-group-d/">RRB Group D</a> · <a href="/rrb-ntpc-2026-notification.html">RRB NTPC 2026 Notification</a> · <a href="/ts-police-si/">TS Police SI</a> · <a href="/ts-police-constable/">TS Police Constable</a> · <a href="/ap-police-si/">AP Police SI</a> · <a href="/ap-police-constable/">AP Police Constable</a> · <a href="/ap-police-si-notification-2026.html">AP Police SI Notification 2026</a> · <a href="/ap-police-constable-notification-2026.html">AP Police Constable Notification 2026</a> · <a href="/rpf-si/">RPF SI</a> · <a href="/rpf-constable/">RPF Constable</a> · <a href="/tnpsc-group-4/">TNPSC Group 4</a> · <a href="/tnpsc-pyqs.html">All TNPSC previous question papers</a> · <a href="/tnpsc-group-4-notification-2026.html">TNPSC Group 4 Notification 2026</a> · <a href="/karnataka-fda-sda/">KEA FDA &amp; SDA (Karnataka)</a> · <a href="/kea-pyqs.html">All KEA previous question papers</a> · <a href="/kea-fda-sda-notification-2026.html">KEA FDA SDA Notification 2026</a> · <a href="/karnataka-fda-sda/faq.html">KEA FDA SDA exam FAQ</a> · <a href="/karnataka-gpstr/">Karnataka GPSTR (Teacher Recruitment)</a> · <a href="/karnataka-cst/">Karnataka CST (Computer Science Teacher)</a> · <a href="/kea-ao-aao/">KEA AO &amp; AAO (Agriculture Officer)</a> · <a href="/karnataka-teacher-recruitment-notification-2026.html">Karnataka Teacher Recruitment 2026</a> · <a href="/karnataka-police-si/">Karnataka Police SI (KSP PSI)</a> · <a href="/karnataka-police-constable/">Karnataka Police Constable</a> · <a href="/karnataka-police-pyqs.html">All Karnataka Police previous question papers</a> · <a href="/kpsc-kas/">KPSC KAS (Gazetted Probationers)</a> · <a href="/kpsc-pyqs.html">All KPSC previous question papers</a> · <a href="/kpsc-kas-notification-2026.html">KPSC KAS Notification 2026</a> · <a href="/mpsc-group-c/">MPSC Group C (Maharashtra)</a> · <a href="/mpsc-pyqs.html">All MPSC previous question papers</a> · <a href="/mpsc-group-c-notification-2026.html">MPSC Group C Notification 2026</a> · <a href="/gsssb-cce/">GSSSB CCE (Gujarat)</a> · <a href="/gsssb-pyqs.html">All GSSSB previous question papers</a> · <a href="/gsssb-cce-notification-2026.html">GSSSB CCE Notification 2026</a> · <a href="/upsssc-inter-level/">UPSSSC Inter Level Mains</a> · <a href="/upsssc-pyqs.html">All UPSSSC previous question papers</a> · <a href="/upsssc-inter-level-notification-2026.html">UPSSSC Inter Level Notification 2026</a> · <a href="/uppsc-ro-aro/">UPPSC RO/ARO</a> · <a href="/uppsc-pyqs.html">All UPPSC previous question papers</a> · <a href="/uppsc-ro-aro-notification-2026.html">UPPSC RO/ARO Notification 2026</a> · <a href="/ukpsc-lower-pcs/">UKPSC Lower PCS (Uttarakhand)</a> · <a href="/ukpsc-pyqs.html">All UKPSC previous question papers</a> · <a href="/ukpsc-lower-pcs-notification-2026.html">UKPSC Lower PCS Notification 2026</a> · <a href="/cg-vyapam-group-2/">CG Vyapam Group 2 (Chhattisgarh)</a> · <a href="/cg-vyapam-pyqs.html">All CG Vyapam previous question papers</a> · <a href="/cg-vyapam-group-2-notification-2026.html">CG Vyapam Group 2 Notification 2026</a> · <a href="/mppsc-state-service/">MPPSC State Service (Madhya Pradesh)</a> · <a href="/mppsc-pyqs.html">All MPPSC previous question papers</a> · <a href="/mpesb-group-4/">MPESB Group-4 (Assistant Grade-3)</a> · <a href="/ap-lawcet/">AP LAWCET (LLB entrance)</a> · <a href="/tg-lawcet/">TG LAWCET (TS LAWCET)</a> · <a href="/bpsc-cce/">BPSC CCE (Bihar)</a> · <a href="/bpsc-pyqs.html">All BPSC previous question papers</a> · <a href="/rajasthan-cet/">Rajasthan CET (Graduation Level)</a> · <a href="/rssb-pyqs.html">All RSSB previous question papers</a> · <a href="/haryana-cet-group-d/">Haryana CET Group D mock tests</a> · <a href="/opsc-aso/">OPSC ASO (Odisha)</a> · <a href="/opsc-pyqs.html">All OPSC previous question papers</a> · <a href="/opsc-aso-notification-2026.html">OPSC ASO Notification 2026</a> · <a href="/olm/">OLM &amp; Mission Shakti (Odisha)</a> · <a href="/osssc-lab-technician/">OSSSC Lab Technician (Odisha)</a> · <a href="/wbpsc-ido/">WBPSC IDO (West Bengal)</a> · <a href="/wbpsc-pyqs.html">All WBPSC previous question papers</a> · <a href="/wbpsc-ido-notification-2026.html">WBPSC IDO Notification 2026</a> · <a href="/dsssb/">DSSSB MTS &amp; JE (Delhi)</a> · <a href="/dsssb-pyqs.html">All DSSSB previous question papers</a> · <a href="/dsssb-mts-je-notification-2026.html">DSSSB MTS &amp; JE Notification 2026</a> · <a href="/jkssb-je-civil/">JKSSB JE Civil (J&amp;K)</a> · <a href="/jkssb-pyqs.html">All JKSSB previous question papers</a> · <a href="/jkssb-je-civil-notification-2026.html">JKSSB JE Civil Notification 2026</a> · <a href="/meghalaya-psc/">Meghalaya PSC</a> · <a href="/meghalaya-psc-pyqs.html">All Meghalaya PSC previous question papers</a> · <a href="/meghalaya-psc-notification-2026.html">Meghalaya PSC Notification 2026</a> · <a href="/rpf-pyqs.html">All RPF previous question papers</a> · <a href="/appsc-amvi/">APPSC AMVI</a> · <a href="/tgpsc-amvi/">TGPSC AMVI</a> · <a href="/tgpsc-mpso-aso/">TGPSC MPSO / ASO mock tests</a> · <a href="/tgpsc-group-1/">TGPSC Group-I</a> · <a href="/tgpsc-group-2/">TGPSC Group-II</a> · <a href="/tg-tet/">TG TET (TS TET)</a> · <a href="/ctet/">CTET (Central TET)</a> · <a href="/appsc-endowment-officer/">APPSC Endowment Officer (EO Grade-III)</a> · <a href="/appsc-eo-grade-3-notification-2026.html">EO Grade-III Notification 2026</a> · <a href="/appsc-analyst-grade-2/">APPSC Analyst Grade-II</a> · <a href="/appsc-assistant-environmental-engineer/">APPSC Assistant Environmental Engineer</a> · <a href="/appsc-assistant-statistical-officer/">APPSC Assistant Statistical Officer (ASO)</a> · <a href="/appsc-forest-range-officer/">APPSC Forest Range Officer (FRO)</a> · <a href="/appsc-hostel-welfare-officer/">APPSC Hostel Welfare Officer (HWO)</a> · <a href="/appsc-supervisor/">APPSC Supervisor Grade-I</a> · <a href="/appsc-panchayat-secretary/">APPSC Panchayat Secretary (Group-III)</a> · <a href="/appsc-forest-section-officer/">APPSC Forest Section Officer (FSO)</a> · <a href="/appsc-forest-beat-officer/">APPSC Forest Beat Officer (FBO)</a> · <a href="/sbi-po/">SBI PO mock tests</a> · <a href="/ibps-so/">IBPS SO mock tests</a> · <a href="/study-material.html">Study material (books)</a> · <a href="/">All exams</a> · <a href="/about.html">About Jupudi Anil Kumar</a> · <a href="/help.html">Help &amp; grievances</a> · <a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a> · <a href="/refund.html">Refunds</a> · <a href="/delivery.html">Delivery</a> · <a href="/contact.html">Contact</a> · <a href="/funders.html">Fund this project</a></p>Questions are from TSLPRB's official question paper and answers from TSLPRB's final key. Explanations are by Jupudi Anil Kumar, Learn with Anil (Instagram: @learn_with_anil06). Not affiliated with TSLPRB. Visits are counted with Google Analytics.</div></footer>
+<script src="/shared/e8aa996786b8.js"></script>
+</body>
+</html>

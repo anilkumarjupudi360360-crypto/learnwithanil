@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Mobile Phone Forensics: IMEI, IMSI, Acquisition | TG FSL Notes</title>
+<meta name="description" content="Mobile forensics notes: GSM/LTE basics, IMEI, IMSI, ICCID, SIM data, acquisition levels (logical, physical, JTAG, chip-off), Android/iOS artefacts, tools.">
+<link rel="canonical" href="https://learnwithanil.in/ts-police-fsl/notes/mobile-phone-forensics-imei-imsi-acquisition-tools.html">
+<meta property="og:type" content="article"><meta property="og:title" content="Mobile Phone Forensics: IMEI, IMSI, Acquisition | TG FSL Notes"><meta property="og:description" content="Mobile forensics notes: GSM/LTE basics, IMEI, IMSI, ICCID, SIM data, acquisition levels (logical, physical, JTAG, chip-off), Android/iOS artefacts, tools."><meta property="og:url" content="https://learnwithanil.in/ts-police-fsl/notes/mobile-phone-forensics-imei-imsi-acquisition-tools.html">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=IBM+Plex+Mono:wght@400;500&family=Source+Sans+3:wght@400;600;700&family=Noto+Sans+Telugu:wght@400;600&display=swap">
+<link rel="stylesheet" href="/shared/25c1d498b15b.css">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#1846C7">
+<style>.twa #navSub,.twa [data-act="openpay"],.twa a[href*="buy=pyq"],.twa a[href*="buy=mock"],.twa a[href*="buy=combo"],.twa div.buy:not(#buy),.twa #buy>.price,.twa #buy>ul,.twa #buy>.eyebrow,.twa .note-buy a[target="_blank"],.twa table.plans,.twa h2:has(+table.plans),.twa .twa-hide{display:none!important}</style>
+<script src="/shared/fe0c507dd100.js"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PN0QCDCJBL"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-PN0QCDCJBL");</script>
+<script src="/shared/52eb15fd650b.js"></script>
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Mobile Phone Forensics: IMEI, IMSI, Acquisition | TG FSL Notes", "description": "Mobile forensics notes: GSM/LTE basics, IMEI, IMSI, ICCID, SIM data, acquisition levels (logical, physical, JTAG, chip-off), Android/iOS artefacts, tools.", "url": "https://learnwithanil.in/ts-police-fsl/notes/mobile-phone-forensics-imei-imsi-acquisition-tools.html", "isPartOf": {"@type": "WebSite", "name": "Learn with Anil", "url": "https://learnwithanil.in/"}, "author": {"@type": "Person", "name": "Jupudi Anil Kumar", "url": "https://learnwithanil.in/about.html"}, "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://learnwithanil.in/"}, {"@type": "ListItem", "position": 2, "name": "TG FSL (Computers)", "item": "https://learnwithanil.in/ts-police-fsl/"}, {"@type": "ListItem", "position": 3, "name": "Mobile Phone Forensics", "item": "https://learnwithanil.in/ts-police-fsl/notes/mobile-phone-forensics-imei-imsi-acquisition-tools.html"}]}}</script>
+<meta name="keywords" content="mobile phone forensics, imei imsi iccid, mobile acquisition methods, jtag chip-off isp, cellebrite ufed, android ios artefacts, faraday bag, tgfsl scientific assistant computers, tslprb fsl computer syllabus">
+</head>
+<body>
+<header class="tb"><div class="wrap"><a class="brand" href="/" aria-label="Learn with Anil, all exams"><span class="bm" aria-hidden="true">LA</span><span class="bt"><b>Learn with Anil</b><span>PYQs for every exam</span></span></a><nav class="tbn" aria-label="Main"><a href="/">All Exams</a><a href="/ts-police-si/">TS Police SI</a><a href="/ts-police-si/papers/">Previous Papers</a><a href="/ts-police-si/practice/">Practice</a><a href="/ts-police-si/mock-test.html">Mock Tests</a></nav><a class="hsub" id="hsub" href="/ts-police-si/?buy=pyq" title="One ₹149 payment opens every PYQ, mock test and book on the site for 12 months">Subscribe ₹149</a></div></header>
+<script>try{var P=JSON.parse(localStorage.getItem("lwa-passes-v1")||"{}").all||{};if(P.paid&&P.pyq&&new Date(P.pyq+"T23:59:59+05:30")>=new Date())document.getElementById("hsub").hidden=true;}catch(e){}</script>
+<section class="sh ph" style="--ph:url(/ex-ts-police-si-h.webp)"><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span class="sep" aria-hidden="true">›</span><a href="/ts-police-fsl/">TG FSL (Computers)</a><span class="sep" aria-hidden="true">›</span><span aria-current="page">Mobile Phone Forensics</span></nav><p class="ey">Free notes · TG FSL Computers · Chapter 9</p><h1>Mobile Phone Forensics: TG FSL Computers notes</h1>
+<p class="lede">Short notes for the TSLPRB Forensic Science Laboratory Computers posts: Mobile Phone Forensics. Definitions, tables and model answers.</p><p class="passon" hidden></p></div><p class="sh-cr">Photo: <a href="https://commons.wikimedia.org/wiki/File:James_Street_police_station,_Hyderabad.jpg" target="_blank" rel="noopener">James Street police station, Hyderabad</a>, adbh266, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener license">CC BY-SA 4.0</a></p></section>
+<main class="wrap">
+<link rel="stylesheet" href="/shared/940c708595eb.css"><p class="kn-book">Free notes · TG FSL Scientific Officer / Scientific Assistant (Computers) · Chapter 9 of 16</p><p><b>Mobile phone forensics</b> is the branch of digital forensics that recovers, preserves and analyses evidence from mobile phones, SIM cards and their backups using forensically sound methods.</p>
+
+<h2>1. Mobile network basics</h2>
+<ul>
+<li><b>GSM (2G)</b>: uses TDMA; subscriber identity is on a removable <b>SIM</b>. Main parts: BTS (tower), BSC, MSC, HLR (home database), VLR (visitor database).</li>
+<li><b>CDMA</b>: uses code division; older handsets had identity in the handset (ESN/MEID) or on an R-UIM card.</li>
+<li><b>UMTS (3G)</b> and <b>LTE (4G)</b>: use <b>USIM</b>; LTE is an all-IP network (eNodeB tower, voice as VoLTE). 5G uses gNodeB.</li>
+<li>Telecom Service Provider (TSP) records useful to police: <b>CDR</b> (call detail record), cell ID / tower location, <b>tower dump</b>, IPDR (IP detail record) and subscriber application form (CAF).</li>
+</ul>
+
+<h2>2. Identifiers</h2>
+<table class="rapid">
+<tr><th>Identifier</th><th>Identifies</th><th>Format / where found</th></tr>
+<tr><td>IMEI</td><td>Handset (device)</td><td>15 digits = TAC (8) + serial (6) + check digit (1, Luhn). Dial *#06#, label under battery, box</td></tr>
+<tr><td>IMSI</td><td>Subscriber</td><td>Up to 15 digits = MCC (3) + MNC (2-3) + MSIN. India MCC 404/405. Stored in SIM</td></tr>
+<tr><td>ICCID</td><td>SIM card itself</td><td>Up to 19-20 digits, starts with 89; printed on SIM</td></tr>
+<tr><td>MSISDN</td><td>Phone number</td><td>Country code + number (e.g. +91 ...)</td></tr>
+<tr><td>ESN / MEID</td><td>CDMA handset</td><td>ESN 32-bit; MEID 56-bit</td></tr>
+</table>
+<p><b>SIM contents of forensic value:</b> ICCID, IMSI, Ki (secret key, not readable), contacts (ADN), SMS (incl. deleted, if slot not overwritten), last dialled numbers, LOCI (last location area). SIM PIN allows 3 tries; PUK allows 10 tries, after which the SIM is permanently blocked. PUK is obtained from the TSP legally.</p>
+
+<h2>3. Seizure and preservation</h2>
+<ul>
+<li>Photograph the phone, screen and condition; note IMEI, make, model.</li>
+<li><b>Isolate from network</b> so remote wipe, new calls/SMS cannot alter data: <b>Faraday bag</b>, airplane mode, or remove SIM (after recording).</li>
+<li>If ON and unlocked, keep it ON, disable auto-lock if possible, and keep it charged (power loss may re-enable encryption lock).</li>
+<li>If OFF, keep it OFF. Seize charger, cables, memory card, SIM, cloud credentials if lawfully given.</li>
+<li>Package in anti-static, labelled bag; maintain chain of custody.</li>
+</ul>
+
+<h2>4. Acquisition methods (tool classification pyramid)</h2>
+<table class="rapid">
+<tr><th>Level / Method</th><th>How</th><th>Data obtained</th></tr>
+<tr><td>1. Manual</td><td>Scroll screen, photograph/video each screen</td><td>Only visible data; no deleted data; risk of changes</td></tr>
+<tr><td>2. Logical</td><td>Tool talks to OS via USB/ADB/iTunes-backup API</td><td>Contacts, calls, SMS, media; little deleted data</td></tr>
+<tr><td>File system</td><td>Copy of the file system (databases, plists)</td><td>App databases; some deleted SQLite records</td></tr>
+<tr><td>3. Physical (hex dump)</td><td>Bit-by-bit copy of flash via bootloader/exploit</td><td>Full image incl. unallocated and deleted data</td></tr>
+<tr><td>JTAG</td><td>Connect to Test Access Ports on board</td><td>Physical image of damaged/locked phones</td></tr>
+<tr><td>ISP</td><td>In-System Programming: solder to eMMC/UFS data pins on board</td><td>Physical image; faster than JTAG, chip not removed</td></tr>
+<tr><td>4. Chip-off</td><td>Remove memory chip, read in a chip reader</td><td>Raw dump; destructive; used for badly damaged phones</td></tr>
+<tr><td>5. Micro read</td><td>Electron microscope reading of gates</td><td>Theoretical / research use only</td></tr>
+</table>
+<p>Moving up the pyramid: more data, more cost, more skill, more risk to the device. Encryption on modern phones may make physical images unreadable without the passcode.</p>
+
+<h2>5. Android and iOS artefacts</h2>
+<ul>
+<li><b>Android</b> (Linux based): app data in <code>/data/data/&lt;package&gt;/</code>; data mostly in <b>SQLite</b> databases, e.g. <code>contacts2.db</code> (contacts, call log), <code>mmssms.db</code> (SMS/MMS), WhatsApp <code>msgstore.db</code>. Logical access needs <b>USB debugging (ADB)</b>; root access needed for full /data.</li>
+<li><b>iOS</b>: data in SQLite and <b>plist</b> files, e.g. <code>sms.db</code> (iMessage/SMS), <code>AddressBook.sqlitedb</code>, <code>CallHistory.storedata</code>. Logical acquisition is usually from an iTunes/Finder backup; encrypted backups give more data.</li>
+<li>Other artefacts: photos with EXIF (GPS, time), Wi-Fi networks, location history, browser history, app caches, cloud sync tokens, deleted SQLite records in free pages / WAL files.</li>
+</ul>
+
+<h2>6. Tools</h2>
+<ul>
+<li><b>Cellebrite UFED</b> (Israel) - extraction; Physical Analyzer for analysis.</li>
+<li><b>Oxygen Forensic Detective</b> - phones, apps, cloud data.</li>
+<li><b>MOBILedit Forensic</b> (Compelson) - logical and physical extraction, SIM reading.</li>
+<li><b>XRY</b> (MSAB, Sweden) - logical/physical extraction.</li>
+<li>Others: Magnet AXIOM, C-DAC <b>MobileCheck</b> (Indian), Andriller, ADB (free).</li>
+</ul>
+
+<div class="note"><b>Remember</b><ul>
+<li>IMEI = handset, IMSI = subscriber, ICCID = SIM card.</li>
+<li>IMEI is 15 digits; last digit is a Luhn check digit; *#06# shows it.</li>
+<li>India MCC codes: 404 and 405.</li>
+<li>PIN: 3 attempts; PUK: 10 attempts, then SIM blocked permanently.</li>
+<li>Faraday bag blocks radio signals and prevents remote wipe.</li>
+<li>Chip-off is destructive; JTAG and ISP work on the circuit board.</li>
+<li>Android and iOS app data is mostly stored in SQLite databases.</li>
+</ul></div>
+
+<h2>Model questions</h2>
+<details><summary>Q1. Differentiate IMEI, IMSI and ICCID. Why are they important in investigation?</summary><ul>
+<li>IMEI: 15-digit handset ID (TAC + serial + check digit); links a device to a crime even if SIM changes.</li>
+<li>IMSI: subscriber ID in SIM (MCC + MNC + MSIN); used by TSP to identify subscriber.</li>
+<li>ICCID: serial number of SIM card, starts with 89.</li>
+<li>TSP records (CDR, IMEI-wise CDR, CAF) can be requested from these identifiers.</li>
+<li>Helps track handset changes, SIM swaps and the real user.</li>
+</ul></details>
+<details><summary>Q2. Explain the levels of mobile phone data acquisition.</summary><ul>
+<li>Manual: photograph screens; only visible data.</li>
+<li>Logical: via OS/API; active files like contacts, SMS, call logs.</li>
+<li>File system / physical: complete file system or bit-stream image incl. deleted data.</li>
+<li>JTAG / ISP: board-level access for locked or damaged phones.</li>
+<li>Chip-off and micro read: chip removal / microscope; destructive, highest skill.</li>
+</ul></details>
+<details><summary>Q3. What precautions are taken while seizing a mobile phone?</summary><ul>
+<li>Photograph and document state, IMEI, model, damage.</li>
+<li>Isolate from network: Faraday bag or airplane mode to stop remote wipe and new data.</li>
+<li>If ON keep ON and charged; if OFF keep OFF.</li>
+<li>Seize SIM, memory card, charger, cables; do not browse the phone.</li>
+<li>Seal, label and maintain chain of custody.</li>
+</ul></details>
+<details><summary>Q4. List important Android and iOS artefacts and their locations.</summary><ul>
+<li>Android: <code>/data/data/&lt;package&gt;/databases</code>; contacts2.db, mmssms.db, msgstore.db (WhatsApp).</li>
+<li>iOS: sms.db, AddressBook.sqlitedb, CallHistory.storedata, plist files.</li>
+<li>Both: photos with EXIF GPS, Wi-Fi lists, browser history, location data.</li>
+<li>Deleted records may survive in SQLite free pages and WAL files.</li>
+</ul></details>
+<details><summary>Q5. Write a short note on mobile forensic tools.</summary><ul>
+<li>Cellebrite UFED and Physical Analyzer: extraction and analysis.</li>
+<li>Oxygen Forensic Detective: phones, apps and cloud.</li>
+<li>MOBILedit Forensic and XRY: logical/physical extraction, SIM reading.</li>
+<li>C-DAC MobileCheck: Indian tool; ADB/Andriller: free options.</li>
+<li>Tools must be validated; hash the extraction and record tool version.</li>
+</ul></details><h2>Quick-check MCQs</h2><div class="kn-q"><b>1.</b> Which identifier uniquely identifies the handset?<ol><li>IMSI</li><li>ICCID</li><li>IMEI</li><li>MSISDN</li></ol><details><summary>Show answer</summary><p><b>Answer: (3) IMEI</b>. IMEI is the 15-digit International Mobile Equipment Identity of the device.</p></details></div><div class="kn-q"><b>2.</b> The MCC used for India in IMSI is:<ol><li>310</li><li>404/405</li><li>234</li><li>460</li></ol><details><summary>Show answer</summary><p><b>Answer: (2) 404/405</b>. India's Mobile Country Codes are 404 and 405.</p></details></div><div class="kn-q"><b>3.</b> Which acquisition method requires removing the memory chip from the board?<ol><li>JTAG</li><li>ISP</li><li>Logical</li><li>Chip-off</li></ol><details><summary>Show answer</summary><p><b>Answer: (4) Chip-off</b>. Chip-off physically desolders the chip and reads it in a reader.</p></details></div><div class="kn-q"><b>4.</b> A Faraday bag is used to:<ol><li>Charge the phone</li><li>Block radio signals</li><li>Decrypt data</li><li>Read the SIM</li></ol><details><summary>Show answer</summary><p><b>Answer: (2) Block radio signals</b>. It isolates the phone from network to prevent remote wipe and new data.</p></details></div><div class="kn-q"><b>5.</b> ICCID numbers normally begin with:<ol><li>89</li><li>91</li><li>00</li><li>44</li></ol><details><summary>Show answer</summary><p><b>Answer: (1) 89</b>. 89 is the telecom industry identifier prefix of ICCID.</p></details></div><div class="kn-cta"><b>About the exam.</b> TSLPRB selects on 100 marks: 70 marks weightage for your academics and FSL experience, and a 30-mark written exam, one descriptive paper of one hour. Write short, pointed answers: a definition, key points, a table or diagram. <br><a class="btn" href="/ts-police-fsl/">All TG FSL notes &amp; syllabus</a> <a class="btn" href="https://www.tgprb.in/FSL_PDF/FSL%20Notification.pdf">Official notification (PDF)</a> <a class="btn" href="/ts-police-si/">TS Police SI</a></div><div class="kn-nav"><a href="cyber-crime-it-act-digital-forensic-process-anti-forensics.html">← Ch 8: Cyber Crime and Digital Forensics</a><a href="../">All chapters</a><a href="network-forensics-wireshark-snort-log-analysis.html">Ch 10: Network Forensics →</a></div>
+</main>
+<footer><div class="wrap"><p style="margin:0 0 8px"><b>Learn with Anil</b> · <a href="/">LearnWithAnil.in</a>: previous year questions with answers for every exam.</p><p style="margin:0 0 8px"><a href="/appsc-pyqs.html">All APPSC previous question papers (PYQs)</a> · <a href="/ts-police-pyqs.html">All TS Police previous question papers</a> · <a href="/ap-police-pyqs.html">All AP Police previous question papers</a> · <a href="/exam-notifications.html">All exam notifications 2026</a> · <a href="/appsc-group-2-notification-2026.html">APPSC Group 2 Notification 2026</a> · <a href="/appsc-group-1-notification-2026.html">Group 1 Notification 2026</a> · <a href="/appsc-group-1/">APPSC Group-I</a> · <a href="/appsc-group-2/">APPSC Group-II</a> · <a href="/upsc-prelims/">UPSC Prelims</a> · <a href="/upsc-cse/">UPSC Mains</a> · <a href="/upsc-capf/">UPSC CAPF (AC)</a> · <a href="/upsc-cds/">UPSC CDS</a> · <a href="/upsc-ese/">UPSC ESE (IES) Prelims</a> · <a href="/upsc-nda/">UPSC NDA</a> · <a href="/upsc-epfo/">UPSC EPFO (APFC)</a> · <a href="/ssc-cgl/">SSC CGL</a> · <a href="/ssc-mts/">SSC MTS</a> · <a href="/ssc-chsl/">SSC CHSL</a> · <a href="/ssc-gd-constable/">SSC GD Constable</a> · <a href="/rrb-ntpc/">RRB NTPC</a> · <a href="/rrb-group-d/">RRB Group D</a> · <a href="/rrb-ntpc-2026-notification.html">RRB NTPC 2026 Notification</a> · <a href="/ts-police-si/">TS Police SI</a> · <a href="/ts-police-constable/">TS Police Constable</a> · <a href="/ap-police-si/">AP Police SI</a> · <a href="/ap-police-constable/">AP Police Constable</a> · <a href="/ap-police-si-notification-2026.html">AP Police SI Notification 2026</a> · <a href="/ap-police-constable-notification-2026.html">AP Police Constable Notification 2026</a> · <a href="/rpf-si/">RPF SI</a> · <a href="/rpf-constable/">RPF Constable</a> · <a href="/tnpsc-group-4/">TNPSC Group 4</a> · <a href="/tnpsc-pyqs.html">All TNPSC previous question papers</a> · <a href="/tnpsc-group-4-notification-2026.html">TNPSC Group 4 Notification 2026</a> · <a href="/karnataka-fda-sda/">KEA FDA &amp; SDA (Karnataka)</a> · <a href="/kea-pyqs.html">All KEA previous question papers</a> · <a href="/kea-fda-sda-notification-2026.html">KEA FDA SDA Notification 2026</a> · <a href="/karnataka-fda-sda/faq.html">KEA FDA SDA exam FAQ</a> · <a href="/karnataka-gpstr/">Karnataka GPSTR (Teacher Recruitment)</a> · <a href="/karnataka-cst/">Karnataka CST (Computer Science Teacher)</a> · <a href="/kea-ao-aao/">KEA AO &amp; AAO (Agriculture Officer)</a> · <a href="/karnataka-teacher-recruitment-notification-2026.html">Karnataka Teacher Recruitment 2026</a> · <a href="/karnataka-police-si/">Karnataka Police SI (KSP PSI)</a> · <a href="/karnataka-police-constable/">Karnataka Police Constable</a> · <a href="/karnataka-police-pyqs.html">All Karnataka Police previous question papers</a> · <a href="/kpsc-kas/">KPSC KAS (Gazetted Probationers)</a> · <a href="/kpsc-pyqs.html">All KPSC previous question papers</a> · <a href="/kpsc-kas-notification-2026.html">KPSC KAS Notification 2026</a> · <a href="/mpsc-group-c/">MPSC Group C (Maharashtra)</a> · <a href="/mpsc-pyqs.html">All MPSC previous question papers</a> · <a href="/mpsc-group-c-notification-2026.html">MPSC Group C Notification 2026</a> · <a href="/gsssb-cce/">GSSSB CCE (Gujarat)</a> · <a href="/gsssb-pyqs.html">All GSSSB previous question papers</a> · <a href="/gsssb-cce-notification-2026.html">GSSSB CCE Notification 2026</a> · <a href="/upsssc-inter-level/">UPSSSC Inter Level Mains</a> · <a href="/upsssc-pyqs.html">All UPSSSC previous question papers</a> · <a href="/upsssc-inter-level-notification-2026.html">UPSSSC Inter Level Notification 2026</a> · <a href="/uppsc-ro-aro/">UPPSC RO/ARO</a> · <a href="/uppsc-pyqs.html">All UPPSC previous question papers</a> · <a href="/uppsc-ro-aro-notification-2026.html">UPPSC RO/ARO Notification 2026</a> · <a href="/ukpsc-lower-pcs/">UKPSC Lower PCS (Uttarakhand)</a> · <a href="/ukpsc-pyqs.html">All UKPSC previous question papers</a> · <a href="/ukpsc-lower-pcs-notification-2026.html">UKPSC Lower PCS Notification 2026</a> · <a href="/cg-vyapam-group-2/">CG Vyapam Group 2 (Chhattisgarh)</a> · <a href="/cg-vyapam-pyqs.html">All CG Vyapam previous question papers</a> · <a href="/cg-vyapam-group-2-notification-2026.html">CG Vyapam Group 2 Notification 2026</a> · <a href="/mppsc-state-service/">MPPSC State Service (Madhya Pradesh)</a> · <a href="/mppsc-pyqs.html">All MPPSC previous question papers</a> · <a href="/mpesb-group-4/">MPESB Group-4 (Assistant Grade-3)</a> · <a href="/ap-lawcet/">AP LAWCET (LLB entrance)</a> · <a href="/tg-lawcet/">TG LAWCET (TS LAWCET)</a> · <a href="/bpsc-cce/">BPSC CCE (Bihar)</a> · <a href="/bpsc-pyqs.html">All BPSC previous question papers</a> · <a href="/rajasthan-cet/">Rajasthan CET (Graduation Level)</a> · <a href="/rssb-pyqs.html">All RSSB previous question papers</a> · <a href="/haryana-cet-group-d/">Haryana CET Group D mock tests</a> · <a href="/opsc-aso/">OPSC ASO (Odisha)</a> · <a href="/opsc-pyqs.html">All OPSC previous question papers</a> · <a href="/opsc-aso-notification-2026.html">OPSC ASO Notification 2026</a> · <a href="/olm/">OLM &amp; Mission Shakti (Odisha)</a> · <a href="/osssc-lab-technician/">OSSSC Lab Technician (Odisha)</a> · <a href="/wbpsc-ido/">WBPSC IDO (West Bengal)</a> · <a href="/wbpsc-pyqs.html">All WBPSC previous question papers</a> · <a href="/wbpsc-ido-notification-2026.html">WBPSC IDO Notification 2026</a> · <a href="/dsssb/">DSSSB MTS &amp; JE (Delhi)</a> · <a href="/dsssb-pyqs.html">All DSSSB previous question papers</a> · <a href="/dsssb-mts-je-notification-2026.html">DSSSB MTS &amp; JE Notification 2026</a> · <a href="/jkssb-je-civil/">JKSSB JE Civil (J&amp;K)</a> · <a href="/jkssb-pyqs.html">All JKSSB previous question papers</a> · <a href="/jkssb-je-civil-notification-2026.html">JKSSB JE Civil Notification 2026</a> · <a href="/meghalaya-psc/">Meghalaya PSC</a> · <a href="/meghalaya-psc-pyqs.html">All Meghalaya PSC previous question papers</a> · <a href="/meghalaya-psc-notification-2026.html">Meghalaya PSC Notification 2026</a> · <a href="/rpf-pyqs.html">All RPF previous question papers</a> · <a href="/appsc-amvi/">APPSC AMVI</a> · <a href="/tgpsc-amvi/">TGPSC AMVI</a> · <a href="/tgpsc-mpso-aso/">TGPSC MPSO / ASO mock tests</a> · <a href="/tgpsc-group-1/">TGPSC Group-I</a> · <a href="/tgpsc-group-2/">TGPSC Group-II</a> · <a href="/tg-tet/">TG TET (TS TET)</a> · <a href="/ctet/">CTET (Central TET)</a> · <a href="/appsc-endowment-officer/">APPSC Endowment Officer (EO Grade-III)</a> · <a href="/appsc-eo-grade-3-notification-2026.html">EO Grade-III Notification 2026</a> · <a href="/appsc-analyst-grade-2/">APPSC Analyst Grade-II</a> · <a href="/appsc-assistant-environmental-engineer/">APPSC Assistant Environmental Engineer</a> · <a href="/appsc-assistant-statistical-officer/">APPSC Assistant Statistical Officer (ASO)</a> · <a href="/appsc-forest-range-officer/">APPSC Forest Range Officer (FRO)</a> · <a href="/appsc-hostel-welfare-officer/">APPSC Hostel Welfare Officer (HWO)</a> · <a href="/appsc-supervisor/">APPSC Supervisor Grade-I</a> · <a href="/appsc-panchayat-secretary/">APPSC Panchayat Secretary (Group-III)</a> · <a href="/appsc-forest-section-officer/">APPSC Forest Section Officer (FSO)</a> · <a href="/appsc-forest-beat-officer/">APPSC Forest Beat Officer (FBO)</a> · <a href="/sbi-po/">SBI PO mock tests</a> · <a href="/ibps-so/">IBPS SO mock tests</a> · <a href="/study-material.html">Study material (books)</a> · <a href="/">All exams</a> · <a href="/about.html">About Jupudi Anil Kumar</a> · <a href="/help.html">Help &amp; grievances</a> · <a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a> · <a href="/refund.html">Refunds</a> · <a href="/delivery.html">Delivery</a> · <a href="/contact.html">Contact</a> · <a href="/funders.html">Fund this project</a></p>Questions are from TSLPRB's official question paper and answers from TSLPRB's final key. Explanations are by Jupudi Anil Kumar, Learn with Anil (Instagram: @learn_with_anil06). Not affiliated with TSLPRB. Visits are counted with Google Analytics.</div></footer>
+<script src="/shared/e8aa996786b8.js"></script>
+</body>
+</html>

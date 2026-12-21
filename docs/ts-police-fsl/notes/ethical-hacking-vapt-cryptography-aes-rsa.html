@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Ethical Hacking &amp; Cryptography: VAPT, AES, RSA | TG FSL Notes</title>
+<meta name="description" content="Short notes on hacking phases, hacker types, VAPT, SQLi, XSS, MITM, DDoS, password attacks, DES, AES, RSA, ECC, Diffie-Hellman, hashing and SSL/TLS.">
+<link rel="canonical" href="https://learnwithanil.in/ts-police-fsl/notes/ethical-hacking-vapt-cryptography-aes-rsa.html">
+<meta property="og:type" content="article"><meta property="og:title" content="Ethical Hacking &amp; Cryptography: VAPT, AES, RSA | TG FSL Notes"><meta property="og:description" content="Short notes on hacking phases, hacker types, VAPT, SQLi, XSS, MITM, DDoS, password attacks, DES, AES, RSA, ECC, Diffie-Hellman, hashing and SSL/TLS."><meta property="og:url" content="https://learnwithanil.in/ts-police-fsl/notes/ethical-hacking-vapt-cryptography-aes-rsa.html">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=IBM+Plex+Mono:wght@400;500&family=Source+Sans+3:wght@400;600;700&family=Noto+Sans+Telugu:wght@400;600&display=swap">
+<link rel="stylesheet" href="/shared/25c1d498b15b.css">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#1846C7">
+<style>.twa #navSub,.twa [data-act="openpay"],.twa a[href*="buy=pyq"],.twa a[href*="buy=mock"],.twa a[href*="buy=combo"],.twa div.buy:not(#buy),.twa #buy>.price,.twa #buy>ul,.twa #buy>.eyebrow,.twa .note-buy a[target="_blank"],.twa table.plans,.twa h2:has(+table.plans),.twa .twa-hide{display:none!important}</style>
+<script src="/shared/fe0c507dd100.js"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PN0QCDCJBL"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-PN0QCDCJBL");</script>
+<script src="/shared/52eb15fd650b.js"></script>
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Ethical Hacking & Cryptography: VAPT, AES, RSA | TG FSL Notes", "description": "Short notes on hacking phases, hacker types, VAPT, SQLi, XSS, MITM, DDoS, password attacks, DES, AES, RSA, ECC, Diffie-Hellman, hashing and SSL/TLS.", "url": "https://learnwithanil.in/ts-police-fsl/notes/ethical-hacking-vapt-cryptography-aes-rsa.html", "isPartOf": {"@type": "WebSite", "name": "Learn with Anil", "url": "https://learnwithanil.in/"}, "author": {"@type": "Person", "name": "Jupudi Anil Kumar", "url": "https://learnwithanil.in/about.html"}, "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://learnwithanil.in/"}, {"@type": "ListItem", "position": 2, "name": "TG FSL (Computers)", "item": "https://learnwithanil.in/ts-police-fsl/"}, {"@type": "ListItem", "position": 3, "name": "Ethical Hacking and Cryptography", "item": "https://learnwithanil.in/ts-police-fsl/notes/ethical-hacking-vapt-cryptography-aes-rsa.html"}]}}</script>
+<meta name="keywords" content="ethical hacking phases, types of hackers, vapt notes, sql injection xss, des aes rsa comparison, diffie hellman key exchange, ssl tls handshake, symmetric asymmetric cryptography, tgfsl scientific assistant computers, tslprb fsl computer syllabus">
+</head>
+<body>
+<header class="tb"><div class="wrap"><a class="brand" href="/" aria-label="Learn with Anil, all exams"><span class="bm" aria-hidden="true">LA</span><span class="bt"><b>Learn with Anil</b><span>PYQs for every exam</span></span></a><nav class="tbn" aria-label="Main"><a href="/">All Exams</a><a href="/ts-police-si/">TS Police SI</a><a href="/ts-police-si/papers/">Previous Papers</a><a href="/ts-police-si/practice/">Practice</a><a href="/ts-police-si/mock-test.html">Mock Tests</a></nav><a class="hsub" id="hsub" href="/ts-police-si/?buy=pyq" title="One ₹149 payment opens every PYQ, mock test and book on the site for 12 months">Subscribe ₹149</a></div></header>
+<script>try{var P=JSON.parse(localStorage.getItem("lwa-passes-v1")||"{}").all||{};if(P.paid&&P.pyq&&new Date(P.pyq+"T23:59:59+05:30")>=new Date())document.getElementById("hsub").hidden=true;}catch(e){}</script>
+<section class="sh ph" style="--ph:url(/ex-ts-police-si-h.webp)"><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span class="sep" aria-hidden="true">›</span><a href="/ts-police-fsl/">TG FSL (Computers)</a><span class="sep" aria-hidden="true">›</span><span aria-current="page">Ethical Hacking and Cryptography</span></nav><p class="ey">Free notes · TG FSL Computers · Chapter 15</p><h1>Ethical Hacking and Cryptography: TG FSL Computers notes</h1>
+<p class="lede">Short notes for the TSLPRB Forensic Science Laboratory Computers posts: Ethical Hacking and Cryptography. Definitions, tables and model answers.</p><p class="passon" hidden></p></div><p class="sh-cr">Photo: <a href="https://commons.wikimedia.org/wiki/File:James_Street_police_station,_Hyderabad.jpg" target="_blank" rel="noopener">James Street police station, Hyderabad</a>, adbh266, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener license">CC BY-SA 4.0</a></p></section>
+<main class="wrap">
+<link rel="stylesheet" href="/shared/940c708595eb.css"><p class="kn-book">Free notes · TG FSL Scientific Officer / Scientific Assistant (Computers) · Chapter 15 of 16</p><p><b>Ethical hacking</b> is authorised testing of a system using attacker techniques to find weaknesses before criminals do. <b>Cryptography</b> is the science of protecting information by converting plaintext into ciphertext so that only authorised parties can read it.</p>
+
+<h2>1. Types of hackers</h2>
+<ul>
+<li><b>White hat</b>: ethical hacker, works with written permission.</li>
+<li><b>Black hat</b>: criminal, unauthorised, for gain or damage.</li>
+<li><b>Grey hat</b>: no permission but no clear malicious intent; still illegal.</li>
+<li><b>Script kiddie</b>: uses ready-made tools without deep knowledge. <b>Hacktivist</b>: political/social motive. <b>State-sponsored</b>: works for a government (APT groups).</li>
+<li><b>Red team</b> attacks, <b>blue team</b> defends, <b>purple team</b> combines both.</li>
+</ul>
+
+<h2>2. Phases of hacking</h2>
+<table class="rapid">
+<tr><th>Phase</th><th>Activity</th><th>Example tools</th></tr>
+<tr><td>1. Reconnaissance</td><td>Collect information: passive (WHOIS, search engines, social media, OSINT) or active</td><td>WHOIS, Maltego, theHarvester</td></tr>
+<tr><td>2. Scanning</td><td>Find live hosts, open ports, services, vulnerabilities</td><td>Nmap, Nessus, OpenVAS</td></tr>
+<tr><td>3. Gaining access</td><td>Exploit a vulnerability, crack passwords</td><td>Metasploit, Hydra, sqlmap</td></tr>
+<tr><td>4. Maintaining access</td><td>Backdoors, rootkits, new accounts for persistence</td><td>RATs, web shells</td></tr>
+<tr><td>5. Clearing tracks</td><td>Delete/alter logs, hide files &ndash; anti-forensics</td><td>Log wipers, timestomping</td></tr>
+</table>
+<p>Forensic note: phase 5 leaves its own traces &ndash; gaps in event logs, Windows Event ID 1102 (security log cleared), wrong timestamps.</p>
+
+<h2>3. VAPT</h2>
+<ul>
+<li><b>Vulnerability Assessment (VA)</b>: scans and lists known weaknesses (breadth). <b>Penetration Testing (PT)</b>: actually exploits them to prove impact (depth).</li>
+<li>Box types: <b>black box</b> (no prior information), <b>white box</b> (full information, source code), <b>grey box</b> (partial).</li>
+<li>Steps: scope and written authorisation (rules of engagement) &rarr; recon &rarr; scan &rarr; exploit &rarr; report with risk rating and fixes &rarr; retest.</li>
+<li>In India, government bodies use <b>CERT-In empanelled</b> auditors. Testing without permission is an offence under IT Act <b>s.43</b> (civil damages) and <b>s.66</b> (criminal); attack on protected systems &ndash; <b>s.70</b>; cyber terrorism &ndash; <b>s.66F</b>.</li>
+</ul>
+
+<h2>4. Common attacks</h2>
+<table class="rapid">
+<tr><th>Attack</th><th>How it works</th><th>Defence</th></tr>
+<tr><td>SQL Injection</td><td>Malicious SQL in input, e.g. <code>' OR '1'='1</code>, to read/modify database</td><td>Parameterised queries, input validation, least privilege</td></tr>
+<tr><td>XSS (Cross-Site Scripting)</td><td>Injects script into a web page that runs in victim's browser; types: stored, reflected, DOM-based</td><td>Output encoding, Content Security Policy, HttpOnly cookies</td></tr>
+<tr><td>MITM</td><td>Attacker sits between two parties (ARP spoofing, rogue Wi-Fi, SSL stripping)</td><td>TLS with certificate checks, HSTS, VPN</td></tr>
+<tr><td>DoS / DDoS</td><td>Floods target to deny service (SYN flood, UDP flood, HTTP flood); DDoS uses a botnet</td><td>Rate limiting, SYN cookies, CDN/scrubbing</td></tr>
+<tr><td>Password attacks</td><td>Brute force, dictionary, hybrid, rainbow tables, credential stuffing</td><td>Strong passwords, salting, account lockout, MFA</td></tr>
+</table>
+
+<h2>5. Cryptography</h2>
+<p>Goals (CIA + more): confidentiality, integrity, authentication, non-repudiation.</p>
+<table class="rapid">
+<tr><th>Algorithm</th><th>Type</th><th>Key / block size</th><th>Note</th></tr>
+<tr><td>DES</td><td>Symmetric block</td><td>56-bit key, 64-bit block, 16 rounds</td><td>Feistel structure; broken by brute force</td></tr>
+<tr><td>3DES</td><td>Symmetric block</td><td>Encrypt-Decrypt-Encrypt; 112 or 168-bit key</td><td>Slow; deprecated</td></tr>
+<tr><td>AES (Rijndael)</td><td>Symmetric block</td><td>128-bit block; keys 128/192/256; 10/12/14 rounds</td><td>Current standard (NIST, 2001)</td></tr>
+<tr><td>RSA</td><td>Asymmetric</td><td>2048 bits or more recommended</td><td>Security from difficulty of factoring large primes' product</td></tr>
+<tr><td>ECC</td><td>Asymmetric</td><td>256-bit ECC &asymp; 3072-bit RSA strength</td><td>Smaller keys, used in mobiles</td></tr>
+<tr><td>Diffie-Hellman</td><td>Key exchange</td><td>&ndash;</td><td>Two parties agree a shared secret over open channel; based on discrete logarithm; needs authentication to stop MITM</td></tr>
+</table>
+<ul>
+<li><b>Symmetric</b>: same key for encryption and decryption; fast; problem is key distribution. <b>Asymmetric</b>: public key encrypts, private key decrypts (or private key signs); solves key distribution; slower.</li>
+<li><b>Hashing</b> (MD5, SHA-1, SHA-256): one-way, fixed length, no key; used for integrity and password storage (with salt). It is not encryption.</li>
+<li><b>SSL/TLS</b>: secures HTTPS (port 443). Handshake: client hello &rarr; server hello + certificate &rarr; key exchange (RSA or ECDHE) &rarr; session keys &rarr; data encrypted with symmetric cipher (AES). SSL and TLS 1.0/1.1 are deprecated; TLS 1.2 and TLS 1.3 are used.</li>
+<li>Hybrid: asymmetric to exchange key, symmetric for bulk data, hash for integrity.</li>
+<li>Government power to intercept/decrypt: IT Act <b>s.69</b>.</li>
+</ul>
+
+<div class="note"><b>Remember</b><ul>
+<li>Five phases: recon, scanning, gaining access, maintaining access, clearing tracks.</li>
+<li>VA finds, PT exploits; always with written authorisation.</li>
+<li>DES: 56-bit key, 64-bit block, 16 rounds.</li>
+<li>AES: 128-bit block; 128/192/256 keys; 10/12/14 rounds.</li>
+<li>RSA = factoring; Diffie-Hellman = discrete log; DH alone is open to MITM.</li>
+<li>Hash has no key and cannot be reversed.</li>
+<li>Event ID 1102 = Windows security log cleared.</li>
+<li>Unauthorised access: IT Act s.43 and s.66.</li>
+</ul></div>
+
+<h2>Model questions</h2>
+<details><summary>Q1. Explain the phases of ethical hacking. (5 marks)</summary>
+<ul>
+<li>Reconnaissance: passive/active information gathering (WHOIS, OSINT).</li>
+<li>Scanning: ports, services, vulnerabilities (Nmap, Nessus).</li>
+<li>Gaining access: exploitation (Metasploit), password cracking.</li>
+<li>Maintaining access: backdoors, persistence.</li>
+<li>Clearing tracks: log deletion; ethical hacker instead reports findings with fixes.</li>
+</ul></details>
+<details><summary>Q2. Explain SQL injection and XSS with prevention. (5 marks)</summary>
+<ul>
+<li>SQLi: attacker input changes SQL query logic; can dump or alter database.</li>
+<li>Example: <code>' OR '1'='1</code> bypasses login.</li>
+<li>XSS: injected script runs in other users' browsers; stored, reflected, DOM.</li>
+<li>Prevention: parameterised queries, input validation, output encoding, CSP, WAF.</li>
+<li>Evidence: web server logs show payloads in URL/parameters.</li>
+</ul></details>
+<details><summary>Q3. Differentiate symmetric and asymmetric cryptography with examples. (5 marks)</summary>
+<ul>
+<li>Symmetric: one shared key; fast; DES, 3DES, AES.</li>
+<li>Asymmetric: public-private key pair; slower; RSA, ECC.</li>
+<li>Symmetric has key-distribution problem; asymmetric solves it.</li>
+<li>Asymmetric supports digital signatures and non-repudiation.</li>
+<li>Practice: hybrid (TLS) &ndash; asymmetric for key exchange, AES for data.</li>
+</ul></details>
+<details><summary>Q4. Explain the Diffie-Hellman key exchange. (5 marks)</summary>
+<ul>
+<li>Public values: prime p and generator g.</li>
+<li>A sends g<sup>a</sup> mod p, B sends g<sup>b</sup> mod p (a, b secret).</li>
+<li>Both compute shared key g<sup>ab</sup> mod p.</li>
+<li>Security: discrete logarithm problem.</li>
+<li>Weakness: no authentication &ndash; MITM possible; fixed with certificates/signatures (as in TLS ECDHE).</li>
+</ul></details>
+<details><summary>Q5. What is VAPT? Explain black, white and grey box testing. (5 marks)</summary>
+<ul>
+<li>VA: identify and rank vulnerabilities; PT: exploit to show real impact.</li>
+<li>Black box: no prior knowledge, simulates outside attacker.</li>
+<li>White box: full knowledge incl. source code and architecture.</li>
+<li>Grey box: partial knowledge, e.g. a user account.</li>
+<li>Needs scope and written permission; ends with report and retest.</li>
+</ul></details><h2>Quick-check MCQs</h2><div class="kn-q"><b>1.</b> The key length of DES is:<ol><li>40 bits</li><li>56 bits</li><li>128 bits</li><li>256 bits</li></ol><details><summary>Show answer</summary><p><b>Answer: (2) 56 bits</b>. DES uses a 56-bit effective key with a 64-bit block.</p></details></div><div class="kn-q"><b>2.</b> RSA security is based on the difficulty of:<ol><li>Discrete logarithm</li><li>Factoring the product of large primes</li><li>Hash collisions</li><li>Elliptic curve addition</li></ol><details><summary>Show answer</summary><p><b>Answer: (2) Factoring the product of large primes</b>. RSA relies on integer factorisation.</p></details></div><div class="kn-q"><b>3.</b> Nmap is mainly used in which hacking phase?<ol><li>Reconnaissance only</li><li>Scanning</li><li>Clearing tracks</li><li>Maintaining access</li></ol><details><summary>Show answer</summary><p><b>Answer: (2) Scanning</b>. Nmap scans hosts, ports and services.</p></details></div><div class="kn-q"><b>4.</b> AES with a 256-bit key uses how many rounds?<ol><li>10</li><li>12</li><li>14</li><li>16</li></ol><details><summary>Show answer</summary><p><b>Answer: (3) 14</b>. AES: 10/12/14 rounds for 128/192/256-bit keys.</p></details></div><div class="kn-q"><b>5.</b> A penetration test where the tester has no prior information is:<ol><li>White box</li><li>Grey box</li><li>Black box</li><li>Glass box</li></ol><details><summary>Show answer</summary><p><b>Answer: (3) Black box</b>. Black box simulates an outside attacker with no knowledge.</p></details></div><div class="kn-cta"><b>About the exam.</b> TSLPRB selects on 100 marks: 70 marks weightage for your academics and FSL experience, and a 30-mark written exam, one descriptive paper of one hour. Write short, pointed answers: a definition, key points, a table or diagram. <br><a class="btn" href="/ts-police-fsl/">All TG FSL notes &amp; syllabus</a> <a class="btn" href="https://www.tgprb.in/FSL_PDF/FSL%20Notification.pdf">Official notification (PDF)</a> <a class="btn" href="/ts-police-si/">TS Police SI</a></div><div class="kn-nav"><a href="computer-forensic-tools-encase-ftk-autopsy-cdac.html">← Ch 14: Current Computer Forensic Tools</a><a href="../">All chapters</a><a href="forensic-audio-video-speaker-identification-cctv.html">Ch 16: Forensic Audio and Video Analysis →</a></div>
+</main>
+<footer><div class="wrap"><p style="margin:0 0 8px"><b>Learn with Anil</b> · <a href="/">LearnWithAnil.in</a>: previous year questions with answers for every exam.</p><p style="margin:0 0 8px"><a href="/appsc-pyqs.html">All APPSC previous question papers (PYQs)</a> · <a href="/ts-police-pyqs.html">All TS Police previous question papers</a> · <a href="/ap-police-pyqs.html">All AP Police previous question papers</a> · <a href="/exam-notifications.html">All exam notifications 2026</a> · <a href="/appsc-group-2-notification-2026.html">APPSC Group 2 Notification 2026</a> · <a href="/appsc-group-1-notification-2026.html">Group 1 Notification 2026</a> · <a href="/appsc-group-1/">APPSC Group-I</a> · <a href="/appsc-group-2/">APPSC Group-II</a> · <a href="/upsc-prelims/">UPSC Prelims</a> · <a href="/upsc-cse/">UPSC Mains</a> · <a href="/upsc-capf/">UPSC CAPF (AC)</a> · <a href="/upsc-cds/">UPSC CDS</a> · <a href="/upsc-ese/">UPSC ESE (IES) Prelims</a> · <a href="/upsc-nda/">UPSC NDA</a> · <a href="/upsc-epfo/">UPSC EPFO (APFC)</a> · <a href="/ssc-cgl/">SSC CGL</a> · <a href="/ssc-mts/">SSC MTS</a> · <a href="/ssc-chsl/">SSC CHSL</a> · <a href="/ssc-gd-constable/">SSC GD Constable</a> · <a href="/rrb-ntpc/">RRB NTPC</a> · <a href="/rrb-group-d/">RRB Group D</a> · <a href="/rrb-ntpc-2026-notification.html">RRB NTPC 2026 Notification</a> · <a href="/ts-police-si/">TS Police SI</a> · <a href="/ts-police-constable/">TS Police Constable</a> · <a href="/ap-police-si/">AP Police SI</a> · <a href="/ap-police-constable/">AP Police Constable</a> · <a href="/ap-police-si-notification-2026.html">AP Police SI Notification 2026</a> · <a href="/ap-police-constable-notification-2026.html">AP Police Constable Notification 2026</a> · <a href="/rpf-si/">RPF SI</a> · <a href="/rpf-constable/">RPF Constable</a> · <a href="/tnpsc-group-4/">TNPSC Group 4</a> · <a href="/tnpsc-pyqs.html">All TNPSC previous question papers</a> · <a href="/tnpsc-group-4-notification-2026.html">TNPSC Group 4 Notification 2026</a> · <a href="/karnataka-fda-sda/">KEA FDA &amp; SDA (Karnataka)</a> · <a href="/kea-pyqs.html">All KEA previous question papers</a> · <a href="/kea-fda-sda-notification-2026.html">KEA FDA SDA Notification 2026</a> · <a href="/karnataka-fda-sda/faq.html">KEA FDA SDA exam FAQ</a> · <a href="/karnataka-gpstr/">Karnataka GPSTR (Teacher Recruitment)</a> · <a href="/karnataka-cst/">Karnataka CST (Computer Science Teacher)</a> · <a href="/kea-ao-aao/">KEA AO &amp; AAO (Agriculture Officer)</a> · <a href="/karnataka-teacher-recruitment-notification-2026.html">Karnataka Teacher Recruitment 2026</a> · <a href="/karnataka-police-si/">Karnataka Police SI (KSP PSI)</a> · <a href="/karnataka-police-constable/">Karnataka Police Constable</a> · <a href="/karnataka-police-pyqs.html">All Karnataka Police previous question papers</a> · <a href="/kpsc-kas/">KPSC KAS (Gazetted Probationers)</a> · <a href="/kpsc-pyqs.html">All KPSC previous question papers</a> · <a href="/kpsc-kas-notification-2026.html">KPSC KAS Notification 2026</a> · <a href="/mpsc-group-c/">MPSC Group C (Maharashtra)</a> · <a href="/mpsc-pyqs.html">All MPSC previous question papers</a> · <a href="/mpsc-group-c-notification-2026.html">MPSC Group C Notification 2026</a> · <a href="/gsssb-cce/">GSSSB CCE (Gujarat)</a> · <a href="/gsssb-pyqs.html">All GSSSB previous question papers</a> · <a href="/gsssb-cce-notification-2026.html">GSSSB CCE Notification 2026</a> · <a href="/upsssc-inter-level/">UPSSSC Inter Level Mains</a> · <a href="/upsssc-pyqs.html">All UPSSSC previous question papers</a> · <a href="/upsssc-inter-level-notification-2026.html">UPSSSC Inter Level Notification 2026</a> · <a href="/uppsc-ro-aro/">UPPSC RO/ARO</a> · <a href="/uppsc-pyqs.html">All UPPSC previous question papers</a> · <a href="/uppsc-ro-aro-notification-2026.html">UPPSC RO/ARO Notification 2026</a> · <a href="/ukpsc-lower-pcs/">UKPSC Lower PCS (Uttarakhand)</a> · <a href="/ukpsc-pyqs.html">All UKPSC previous question papers</a> · <a href="/ukpsc-lower-pcs-notification-2026.html">UKPSC Lower PCS Notification 2026</a> · <a href="/cg-vyapam-group-2/">CG Vyapam Group 2 (Chhattisgarh)</a> · <a href="/cg-vyapam-pyqs.html">All CG Vyapam previous question papers</a> · <a href="/cg-vyapam-group-2-notification-2026.html">CG Vyapam Group 2 Notification 2026</a> · <a href="/mppsc-state-service/">MPPSC State Service (Madhya Pradesh)</a> · <a href="/mppsc-pyqs.html">All MPPSC previous question papers</a> · <a href="/mpesb-group-4/">MPESB Group-4 (Assistant Grade-3)</a> · <a href="/ap-lawcet/">AP LAWCET (LLB entrance)</a> · <a href="/tg-lawcet/">TG LAWCET (TS LAWCET)</a> · <a href="/bpsc-cce/">BPSC CCE (Bihar)</a> · <a href="/bpsc-pyqs.html">All BPSC previous question papers</a> · <a href="/rajasthan-cet/">Rajasthan CET (Graduation Level)</a> · <a href="/rssb-pyqs.html">All RSSB previous question papers</a> · <a href="/haryana-cet-group-d/">Haryana CET Group D mock tests</a> · <a href="/opsc-aso/">OPSC ASO (Odisha)</a> · <a href="/opsc-pyqs.html">All OPSC previous question papers</a> · <a href="/opsc-aso-notification-2026.html">OPSC ASO Notification 2026</a> · <a href="/olm/">OLM &amp; Mission Shakti (Odisha)</a> · <a href="/osssc-lab-technician/">OSSSC Lab Technician (Odisha)</a> · <a href="/wbpsc-ido/">WBPSC IDO (West Bengal)</a> · <a href="/wbpsc-pyqs.html">All WBPSC previous question papers</a> · <a href="/wbpsc-ido-notification-2026.html">WBPSC IDO Notification 2026</a> · <a href="/dsssb/">DSSSB MTS &amp; JE (Delhi)</a> · <a href="/dsssb-pyqs.html">All DSSSB previous question papers</a> · <a href="/dsssb-mts-je-notification-2026.html">DSSSB MTS &amp; JE Notification 2026</a> · <a href="/jkssb-je-civil/">JKSSB JE Civil (J&amp;K)</a> · <a href="/jkssb-pyqs.html">All JKSSB previous question papers</a> · <a href="/jkssb-je-civil-notification-2026.html">JKSSB JE Civil Notification 2026</a> · <a href="/meghalaya-psc/">Meghalaya PSC</a> · <a href="/meghalaya-psc-pyqs.html">All Meghalaya PSC previous question papers</a> · <a href="/meghalaya-psc-notification-2026.html">Meghalaya PSC Notification 2026</a> · <a href="/rpf-pyqs.html">All RPF previous question papers</a> · <a href="/appsc-amvi/">APPSC AMVI</a> · <a href="/tgpsc-amvi/">TGPSC AMVI</a> · <a href="/tgpsc-mpso-aso/">TGPSC MPSO / ASO mock tests</a> · <a href="/tgpsc-group-1/">TGPSC Group-I</a> · <a href="/tgpsc-group-2/">TGPSC Group-II</a> · <a href="/tg-tet/">TG TET (TS TET)</a> · <a href="/ctet/">CTET (Central TET)</a> · <a href="/appsc-endowment-officer/">APPSC Endowment Officer (EO Grade-III)</a> · <a href="/appsc-eo-grade-3-notification-2026.html">EO Grade-III Notification 2026</a> · <a href="/appsc-analyst-grade-2/">APPSC Analyst Grade-II</a> · <a href="/appsc-assistant-environmental-engineer/">APPSC Assistant Environmental Engineer</a> · <a href="/appsc-assistant-statistical-officer/">APPSC Assistant Statistical Officer (ASO)</a> · <a href="/appsc-forest-range-officer/">APPSC Forest Range Officer (FRO)</a> · <a href="/appsc-hostel-welfare-officer/">APPSC Hostel Welfare Officer (HWO)</a> · <a href="/appsc-supervisor/">APPSC Supervisor Grade-I</a> · <a href="/appsc-panchayat-secretary/">APPSC Panchayat Secretary (Group-III)</a> · <a href="/appsc-forest-section-officer/">APPSC Forest Section Officer (FSO)</a> · <a href="/appsc-forest-beat-officer/">APPSC Forest Beat Officer (FBO)</a> · <a href="/sbi-po/">SBI PO mock tests</a> · <a href="/ibps-so/">IBPS SO mock tests</a> · <a href="/study-material.html">Study material (books)</a> · <a href="/">All exams</a> · <a href="/about.html">About Jupudi Anil Kumar</a> · <a href="/help.html">Help &amp; grievances</a> · <a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a> · <a href="/refund.html">Refunds</a> · <a href="/delivery.html">Delivery</a> · <a href="/contact.html">Contact</a> · <a href="/funders.html">Fund this project</a></p>Questions are from TSLPRB's official question paper and answers from TSLPRB's final key. Explanations are by Jupudi Anil Kumar, Learn with Anil (Instagram: @learn_with_anil06). Not affiliated with TSLPRB. Visits are counted with Google Analytics.</div></footer>
+<script src="/shared/e8aa996786b8.js"></script>
+</body>
+</html>

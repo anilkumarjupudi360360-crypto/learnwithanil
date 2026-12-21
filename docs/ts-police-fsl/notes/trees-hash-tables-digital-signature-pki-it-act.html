@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Trees, Hash Tables &amp; Digital Signatures | TG FSL Notes</title>
+<meta name="description" content="Binary tree, BST traversals, B-tree in file systems, hash tables and collisions, MD5/SHA, digital signature process, PKI, CCA and IT Act s.3, s.3A explained simply.">
+<link rel="canonical" href="https://learnwithanil.in/ts-police-fsl/notes/trees-hash-tables-digital-signature-pki-it-act.html">
+<meta property="og:type" content="article"><meta property="og:title" content="Trees, Hash Tables &amp; Digital Signatures | TG FSL Notes"><meta property="og:description" content="Binary tree, BST traversals, B-tree in file systems, hash tables and collisions, MD5/SHA, digital signature process, PKI, CCA and IT Act s.3, s.3A explained simply."><meta property="og:url" content="https://learnwithanil.in/ts-police-fsl/notes/trees-hash-tables-digital-signature-pki-it-act.html">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=IBM+Plex+Mono:wght@400;500&family=Source+Sans+3:wght@400;600;700&family=Noto+Sans+Telugu:wght@400;600&display=swap">
+<link rel="stylesheet" href="/shared/25c1d498b15b.css">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#1846C7">
+<style>.twa #navSub,.twa [data-act="openpay"],.twa a[href*="buy=pyq"],.twa a[href*="buy=mock"],.twa a[href*="buy=combo"],.twa div.buy:not(#buy),.twa #buy>.price,.twa #buy>ul,.twa #buy>.eyebrow,.twa .note-buy a[target="_blank"],.twa table.plans,.twa h2:has(+table.plans),.twa .twa-hide{display:none!important}</style>
+<script src="/shared/fe0c507dd100.js"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PN0QCDCJBL"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-PN0QCDCJBL");</script>
+<script src="/shared/52eb15fd650b.js"></script>
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Trees, Hash Tables & Digital Signatures | TG FSL Notes", "description": "Binary tree, BST traversals, B-tree in file systems, hash tables and collisions, MD5/SHA, digital signature process, PKI, CCA and IT Act s.3, s.3A explained simply.", "url": "https://learnwithanil.in/ts-police-fsl/notes/trees-hash-tables-digital-signature-pki-it-act.html", "isPartOf": {"@type": "WebSite", "name": "Learn with Anil", "url": "https://learnwithanil.in/"}, "author": {"@type": "Person", "name": "Jupudi Anil Kumar", "url": "https://learnwithanil.in/about.html"}, "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://learnwithanil.in/"}, {"@type": "ListItem", "position": 2, "name": "TG FSL (Computers)", "item": "https://learnwithanil.in/ts-police-fsl/"}, {"@type": "ListItem", "position": 3, "name": "Trees, Hash Tables and Digital Signatures", "item": "https://learnwithanil.in/ts-police-fsl/notes/trees-hash-tables-digital-signature-pki-it-act.html"}]}}</script>
+<meta name="keywords" content="tgfsl scientific assistant computers, tslprb fsl computer syllabus, binary search tree traversal, b tree file system, hash table collision, md5 sha256, digital signature process, pki certifying authority, it act section 3a, controller of certifying authorities">
+</head>
+<body>
+<header class="tb"><div class="wrap"><a class="brand" href="/" aria-label="Learn with Anil, all exams"><span class="bm" aria-hidden="true">LA</span><span class="bt"><b>Learn with Anil</b><span>PYQs for every exam</span></span></a><nav class="tbn" aria-label="Main"><a href="/">All Exams</a><a href="/ts-police-si/">TS Police SI</a><a href="/ts-police-si/papers/">Previous Papers</a><a href="/ts-police-si/practice/">Practice</a><a href="/ts-police-si/mock-test.html">Mock Tests</a></nav><a class="hsub" id="hsub" href="/ts-police-si/?buy=pyq" title="One ₹149 payment opens every PYQ, mock test and book on the site for 12 months">Subscribe ₹149</a></div></header>
+<script>try{var P=JSON.parse(localStorage.getItem("lwa-passes-v1")||"{}").all||{};if(P.paid&&P.pyq&&new Date(P.pyq+"T23:59:59+05:30")>=new Date())document.getElementById("hsub").hidden=true;}catch(e){}</script>
+<section class="sh ph" style="--ph:url(/ex-ts-police-si-h.webp)"><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span class="sep" aria-hidden="true">›</span><a href="/ts-police-fsl/">TG FSL (Computers)</a><span class="sep" aria-hidden="true">›</span><span aria-current="page">Trees, Hash Tables and Digital Signatures</span></nav><p class="ey">Free notes · TG FSL Computers · Chapter 7</p><h1>Trees, Hash Tables and Digital Signatures: TG FSL Computers notes</h1>
+<p class="lede">Short notes for the TSLPRB Forensic Science Laboratory Computers posts: Trees, Hash Tables and Digital Signatures. Definitions, tables and model answers.</p><p class="passon" hidden></p></div><p class="sh-cr">Photo: <a href="https://commons.wikimedia.org/wiki/File:James_Street_police_station,_Hyderabad.jpg" target="_blank" rel="noopener">James Street police station, Hyderabad</a>, adbh266, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener license">CC BY-SA 4.0</a></p></section>
+<main class="wrap">
+<link rel="stylesheet" href="/shared/940c708595eb.css"><p class="kn-book">Free notes · TG FSL Scientific Officer / Scientific Assistant (Computers) · Chapter 7 of 16</p><h2>Trees, Hash Tables and Digital Signatures</h2>
+<p><b>Definition:</b> Trees and hash tables are data structures for fast storage and search of data; cryptographic hash functions and digital signatures prove that electronic data is unchanged and comes from a known person.</p>
+
+<h2>1. Trees</h2>
+<ul>
+<li><b>Tree:</b> non-linear, hierarchical structure of nodes; top node = root, nodes without children = leaves.</li>
+<li><b>Binary tree:</b> each node has at most 2 children (left, right). Maximum nodes at level i = 2<sup>i</sup> (root at level 0); maximum nodes in a tree of height h = 2<sup>h+1</sup> - 1.</li>
+<li><b>Binary Search Tree (BST):</b> left subtree keys are smaller, right subtree keys are larger than the node. Search/insert average O(log n), worst O(n) when the tree becomes skewed.</li>
+<li><b>Balanced trees:</b> AVL, Red-Black keep height O(log n).</li>
+</ul>
+<table class="rapid">
+<tr><th>Traversal</th><th>Order</th><th>Note</th></tr>
+<tr><td>Inorder</td><td>Left, Node, Right</td><td>Gives sorted order in a BST</td></tr>
+<tr><td>Preorder</td><td>Node, Left, Right</td><td>Used to copy a tree</td></tr>
+<tr><td>Postorder</td><td>Left, Right, Node</td><td>Used to delete a tree</td></tr>
+<tr><td>Level order</td><td>Level by level (queue)</td><td>Breadth-first</td></tr>
+</table>
+<p><b>Example:</b> Insert 50, 30, 70, 20, 40, 60, 80 into a BST. Inorder = 20 30 40 50 60 70 80; Preorder = 50 30 20 40 70 60 80; Postorder = 20 40 30 60 80 70 50.</p>
+
+<h2>2. B-tree and file systems</h2>
+<ul>
+<li><b>B-tree:</b> self-balancing multi-way search tree; each node holds many keys and children; all leaves at the same level. Designed for disks: fewer node reads (block reads) per search.</li>
+<li><b>B+ tree:</b> all data/records in leaves, leaves linked for fast sequential access; internal nodes hold only keys.</li>
+<li><b>Use:</b> NTFS directory indexes ($I30 index, B+ tree), HFS+ catalog file, APFS, ext4 directory index (HTree), databases (indexes in MySQL, SQLite).</li>
+<li><b>Forensic note:</b> deleted file names can remain in slack of NTFS $I30 index records and can be recovered.</li>
+</ul>
+
+<h2>3. Hash tables</h2>
+<ul>
+<li>Stores key-value pairs; a <b>hash function</b> converts the key into an array index. Average search, insert, delete = O(1).</li>
+<li><b>Collision:</b> two keys map to the same index.</li>
+<li><b>Separate chaining:</b> each slot keeps a linked list of entries.</li>
+<li><b>Open addressing:</b> find another free slot by linear probing (i+1, i+2...), quadratic probing (i+1<sup>2</sup>, i+2<sup>2</sup>...), or double hashing (second hash function).</li>
+<li><b>Load factor</b> = number of entries / table size; when high, the table is resized (rehashing).</li>
+<li>Example: h(k) = k mod 10; keys 23 and 43 both go to slot 3 (collision).</li>
+<li>Forensic use: hash sets of known files (e.g. NIST NSRL for known-good files, known-bad sets for CSAM/malware) are looked up quickly to filter or flag files.</li>
+</ul>
+
+<h2>4. Cryptographic hash functions</h2>
+<table class="rapid">
+<tr><th>Algorithm</th><th>Output</th><th>Status</th></tr>
+<tr><td>MD5</td><td>128 bits (32 hex)</td><td>Collisions found (2004); still used for integrity check along with SHA</td></tr>
+<tr><td>SHA-1</td><td>160 bits (40 hex)</td><td>Practical collision shown (2017)</td></tr>
+<tr><td>SHA-256 (SHA-2)</td><td>256 bits (64 hex)</td><td>Recommended</td></tr>
+<tr><td>SHA-512</td><td>512 bits (128 hex)</td><td>Recommended</td></tr>
+</table>
+<ul>
+<li>Properties: fixed-length output, one-way (pre-image resistance), second pre-image resistance, collision resistance, avalanche effect (1-bit change gives a totally different hash).</li>
+<li>Hash of evidence at seizure and after imaging must match; it is recorded in the BSA 2023 s.63 certificate.</li>
+</ul>
+
+<h2>5. Digital signature and PKI</h2>
+<p><b>Signing:</b> Message &rarr; hash &rarr; hash encrypted with sender's <b>private key</b> = digital signature; message + signature sent.<br>
+<b>Verification:</b> receiver decrypts signature with sender's <b>public key</b> to get hash H1; computes fresh hash H2 of the message; H1 = H2 means valid.</p>
+<ul>
+<li>Provides <b>authentication, integrity and non-repudiation</b>; not confidentiality (for secrecy, encrypt with receiver's public key).</li>
+<li>Algorithms: RSA, DSA, ECDSA.</li>
+<li><b>PKI components:</b> Certifying Authority (CA), Registration Authority (RA), digital certificate (X.509: owner name, public key, validity, serial number, CA's signature), certificate revocation (CRL, OCSP), repository.</li>
+<li>Chain of trust: Root CA &rarr; licensed CA &rarr; user certificate.</li>
+</ul>
+
+<h2>6. Indian law: IT Act 2000</h2>
+<table class="rapid">
+<tr><th>Section</th><th>Provision</th></tr>
+<tr><td>s.3</td><td>Authentication of electronic records by <b>digital signature</b> using asymmetric crypto system and hash function</td></tr>
+<tr><td>s.3A</td><td><b>Electronic signature</b> (technology-neutral, added by 2008 amendment); techniques listed in Second Schedule, e.g. Aadhaar-based eSign</td></tr>
+<tr><td>s.4 / s.5</td><td>Legal recognition of electronic records / electronic signatures</td></tr>
+<tr><td>s.17</td><td>Appointment of <b>Controller of Certifying Authorities (CCA)</b></td></tr>
+<tr><td>s.18</td><td>Functions of Controller (licensing and supervising CAs)</td></tr>
+<tr><td>s.35</td><td>CA issues Electronic Signature Certificate</td></tr>
+</table>
+<ul>
+<li>CCA operates the <b>Root Certifying Authority of India (RCAI)</b>, which signs the certificates of licensed CAs (e.g. eMudhra, NIC-CA).</li>
+</ul>
+
+<div class="note"><b>Remember</b><ul>
+<li>Inorder traversal of a BST gives keys in sorted order.</li>
+<li>B-trees/B+ trees are used in NTFS indexes, HFS+, APFS and databases.</li>
+<li>Collision handling: chaining or open addressing (linear, quadratic, double hashing).</li>
+<li>MD5 128, SHA-1 160, SHA-256 256 bits.</li>
+<li>Sign with sender's private key; verify with sender's public key.</li>
+<li>Digital signature gives authentication, integrity, non-repudiation.</li>
+<li>IT Act s.3 digital signature, s.3A electronic signature, s.17 CCA.</li>
+</ul></div>
+
+<h2>Model questions</h2>
+<details><summary>Q1. Construct a BST for 50, 30, 70, 20, 40, 60, 80 and give its traversals. (5 marks)</summary>
+<ul>
+<li>Root 50; 30 left, 70 right; 20, 40 under 30; 60, 80 under 70.</li>
+<li>Inorder: 20 30 40 50 60 70 80 (sorted).</li>
+<li>Preorder: 50 30 20 40 70 60 80.</li>
+<li>Postorder: 20 40 30 60 80 70 50.</li>
+<li>State BST property and O(log n) average search.</li>
+</ul></details>
+<details><summary>Q2. What is a hash table? Explain collision resolution techniques. (5 marks)</summary>
+<ul>
+<li>Key mapped to index by hash function; O(1) average access.</li>
+<li>Collision: two keys, same index (e.g. 23 and 43 with mod 10).</li>
+<li>Separate chaining with linked lists.</li>
+<li>Open addressing: linear, quadratic probing, double hashing.</li>
+<li>Load factor and rehashing; forensic hash-set lookup (NSRL).</li>
+</ul></details>
+<details><summary>Q3. Explain the digital signature creation and verification process. (5 marks)</summary>
+<ul>
+<li>Hash the message; encrypt hash with sender's private key.</li>
+<li>Send message with signature and certificate.</li>
+<li>Receiver decrypts with sender's public key, recomputes hash, compares.</li>
+<li>Gives authentication, integrity, non-repudiation.</li>
+<li>Legal basis: IT Act s.3; certificate from licensed CA (s.35).</li>
+</ul></details>
+<details><summary>Q4. Write a note on PKI and the role of the Controller of Certifying Authorities in India. (5 marks)</summary>
+<ul>
+<li>PKI: CA, RA, X.509 certificates, CRL/OCSP, repository.</li>
+<li>CCA appointed under IT Act s.17; licenses and supervises CAs (s.18).</li>
+<li>CCA runs Root Certifying Authority of India (RCAI).</li>
+<li>Licensed CAs issue Electronic Signature Certificates (s.35).</li>
+<li>Electronic signature (s.3A) includes Aadhaar eSign.</li>
+</ul></details>
+<details><summary>Q5. What is a B-tree? Why do file systems use it? (5 marks)</summary>
+<ul>
+<li>Balanced multi-way search tree; many keys per node; all leaves at same depth.</li>
+<li>Low height means fewer disk block reads.</li>
+<li>B+ tree: data in linked leaves; good for range and sequential access.</li>
+<li>Used in NTFS $I30 directory index, HFS+, APFS, ext4 HTree, databases.</li>
+<li>Index slack may reveal deleted file names.</li>
+</ul></details><h2>Quick-check MCQs</h2><div class="kn-q"><b>1.</b> Which traversal of a BST gives keys in ascending order?<ol><li>Preorder</li><li>Inorder</li><li>Postorder</li><li>Level order</li></ol><details><summary>Show answer</summary><p><b>Answer: (2) Inorder</b>. Inorder (Left-Node-Right) visits BST keys in sorted order.</p></details></div><div class="kn-q"><b>2.</b> Linear probing is a technique of:<ol><li>Tree balancing</li><li>Open addressing collision resolution</li><li>Digital signing</li><li>Graph traversal</li></ol><details><summary>Show answer</summary><p><b>Answer: (2) Open addressing collision resolution</b>. It searches the next free slot after a collision.</p></details></div><div class="kn-q"><b>3.</b> A digital signature is created using the:<ol><li>Receiver's public key</li><li>Sender's public key</li><li>Sender's private key</li><li>Receiver's private key</li></ol><details><summary>Show answer</summary><p><b>Answer: (3) Sender's private key</b>. Sender signs the hash with own private key; anyone verifies with sender's public key.</p></details></div><div class="kn-q"><b>4.</b> SHA-1 produces a hash of:<ol><li>128 bits</li><li>160 bits</li><li>256 bits</li><li>512 bits</li></ol><details><summary>Show answer</summary><p><b>Answer: (2) 160 bits</b>. MD5 128, SHA-1 160, SHA-256 256.</p></details></div><div class="kn-q"><b>5.</b> The Controller of Certifying Authorities is appointed under IT Act:<ol><li>s.3</li><li>s.17</li><li>s.43</li><li>s.66</li></ol><details><summary>Show answer</summary><p><b>Answer: (2) s.17</b>. s.17 provides for appointment of the Controller.</p></details></div><div class="kn-cta"><b>About the exam.</b> TSLPRB selects on 100 marks: 70 marks weightage for your academics and FSL experience, and a 30-mark written exam, one descriptive paper of one hour. Write short, pointed answers: a definition, key points, a table or diagram. <br><a class="btn" href="/ts-police-fsl/">All TG FSL notes &amp; syllabus</a> <a class="btn" href="https://www.tgprb.in/FSL_PDF/FSL%20Notification.pdf">Official notification (PDF)</a> <a class="btn" href="/ts-police-si/">TS Police SI</a></div><div class="kn-nav"><a href="number-systems-conversions-codes-file-signatures.html">← Ch 6: Number Systems and Codes</a><a href="../">All chapters</a><a href="cyber-crime-it-act-digital-forensic-process-anti-forensics.html">Ch 8: Cyber Crime and Digital Forensics →</a></div>
+</main>
+<footer><div class="wrap"><p style="margin:0 0 8px"><b>Learn with Anil</b> · <a href="/">LearnWithAnil.in</a>: previous year questions with answers for every exam.</p><p style="margin:0 0 8px"><a href="/appsc-pyqs.html">All APPSC previous question papers (PYQs)</a> · <a href="/ts-police-pyqs.html">All TS Police previous question papers</a> · <a href="/ap-police-pyqs.html">All AP Police previous question papers</a> · <a href="/exam-notifications.html">All exam notifications 2026</a> · <a href="/appsc-group-2-notification-2026.html">APPSC Group 2 Notification 2026</a> · <a href="/appsc-group-1-notification-2026.html">Group 1 Notification 2026</a> · <a href="/appsc-group-1/">APPSC Group-I</a> · <a href="/appsc-group-2/">APPSC Group-II</a> · <a href="/upsc-prelims/">UPSC Prelims</a> · <a href="/upsc-cse/">UPSC Mains</a> · <a href="/upsc-capf/">UPSC CAPF (AC)</a> · <a href="/upsc-cds/">UPSC CDS</a> · <a href="/upsc-ese/">UPSC ESE (IES) Prelims</a> · <a href="/upsc-nda/">UPSC NDA</a> · <a href="/upsc-epfo/">UPSC EPFO (APFC)</a> · <a href="/ssc-cgl/">SSC CGL</a> · <a href="/ssc-mts/">SSC MTS</a> · <a href="/ssc-chsl/">SSC CHSL</a> · <a href="/ssc-gd-constable/">SSC GD Constable</a> · <a href="/rrb-ntpc/">RRB NTPC</a> · <a href="/rrb-group-d/">RRB Group D</a> · <a href="/rrb-ntpc-2026-notification.html">RRB NTPC 2026 Notification</a> · <a href="/ts-police-si/">TS Police SI</a> · <a href="/ts-police-constable/">TS Police Constable</a> · <a href="/ap-police-si/">AP Police SI</a> · <a href="/ap-police-constable/">AP Police Constable</a> · <a href="/ap-police-si-notification-2026.html">AP Police SI Notification 2026</a> · <a href="/ap-police-constable-notification-2026.html">AP Police Constable Notification 2026</a> · <a href="/rpf-si/">RPF SI</a> · <a href="/rpf-constable/">RPF Constable</a> · <a href="/tnpsc-group-4/">TNPSC Group 4</a> · <a href="/tnpsc-pyqs.html">All TNPSC previous question papers</a> · <a href="/tnpsc-group-4-notification-2026.html">TNPSC Group 4 Notification 2026</a> · <a href="/karnataka-fda-sda/">KEA FDA &amp; SDA (Karnataka)</a> · <a href="/kea-pyqs.html">All KEA previous question papers</a> · <a href="/kea-fda-sda-notification-2026.html">KEA FDA SDA Notification 2026</a> · <a href="/karnataka-fda-sda/faq.html">KEA FDA SDA exam FAQ</a> · <a href="/karnataka-gpstr/">Karnataka GPSTR (Teacher Recruitment)</a> · <a href="/karnataka-cst/">Karnataka CST (Computer Science Teacher)</a> · <a href="/kea-ao-aao/">KEA AO &amp; AAO (Agriculture Officer)</a> · <a href="/karnataka-teacher-recruitment-notification-2026.html">Karnataka Teacher Recruitment 2026</a> · <a href="/karnataka-police-si/">Karnataka Police SI (KSP PSI)</a> · <a href="/karnataka-police-constable/">Karnataka Police Constable</a> · <a href="/karnataka-police-pyqs.html">All Karnataka Police previous question papers</a> · <a href="/kpsc-kas/">KPSC KAS (Gazetted Probationers)</a> · <a href="/kpsc-pyqs.html">All KPSC previous question papers</a> · <a href="/kpsc-kas-notification-2026.html">KPSC KAS Notification 2026</a> · <a href="/mpsc-group-c/">MPSC Group C (Maharashtra)</a> · <a href="/mpsc-pyqs.html">All MPSC previous question papers</a> · <a href="/mpsc-group-c-notification-2026.html">MPSC Group C Notification 2026</a> · <a href="/gsssb-cce/">GSSSB CCE (Gujarat)</a> · <a href="/gsssb-pyqs.html">All GSSSB previous question papers</a> · <a href="/gsssb-cce-notification-2026.html">GSSSB CCE Notification 2026</a> · <a href="/upsssc-inter-level/">UPSSSC Inter Level Mains</a> · <a href="/upsssc-pyqs.html">All UPSSSC previous question papers</a> · <a href="/upsssc-inter-level-notification-2026.html">UPSSSC Inter Level Notification 2026</a> · <a href="/uppsc-ro-aro/">UPPSC RO/ARO</a> · <a href="/uppsc-pyqs.html">All UPPSC previous question papers</a> · <a href="/uppsc-ro-aro-notification-2026.html">UPPSC RO/ARO Notification 2026</a> · <a href="/ukpsc-lower-pcs/">UKPSC Lower PCS (Uttarakhand)</a> · <a href="/ukpsc-pyqs.html">All UKPSC previous question papers</a> · <a href="/ukpsc-lower-pcs-notification-2026.html">UKPSC Lower PCS Notification 2026</a> · <a href="/cg-vyapam-group-2/">CG Vyapam Group 2 (Chhattisgarh)</a> · <a href="/cg-vyapam-pyqs.html">All CG Vyapam previous question papers</a> · <a href="/cg-vyapam-group-2-notification-2026.html">CG Vyapam Group 2 Notification 2026</a> · <a href="/mppsc-state-service/">MPPSC State Service (Madhya Pradesh)</a> · <a href="/mppsc-pyqs.html">All MPPSC previous question papers</a> · <a href="/mpesb-group-4/">MPESB Group-4 (Assistant Grade-3)</a> · <a href="/ap-lawcet/">AP LAWCET (LLB entrance)</a> · <a href="/tg-lawcet/">TG LAWCET (TS LAWCET)</a> · <a href="/bpsc-cce/">BPSC CCE (Bihar)</a> · <a href="/bpsc-pyqs.html">All BPSC previous question papers</a> · <a href="/rajasthan-cet/">Rajasthan CET (Graduation Level)</a> · <a href="/rssb-pyqs.html">All RSSB previous question papers</a> · <a href="/haryana-cet-group-d/">Haryana CET Group D mock tests</a> · <a href="/opsc-aso/">OPSC ASO (Odisha)</a> · <a href="/opsc-pyqs.html">All OPSC previous question papers</a> · <a href="/opsc-aso-notification-2026.html">OPSC ASO Notification 2026</a> · <a href="/olm/">OLM &amp; Mission Shakti (Odisha)</a> · <a href="/osssc-lab-technician/">OSSSC Lab Technician (Odisha)</a> · <a href="/wbpsc-ido/">WBPSC IDO (West Bengal)</a> · <a href="/wbpsc-pyqs.html">All WBPSC previous question papers</a> · <a href="/wbpsc-ido-notification-2026.html">WBPSC IDO Notification 2026</a> · <a href="/dsssb/">DSSSB MTS &amp; JE (Delhi)</a> · <a href="/dsssb-pyqs.html">All DSSSB previous question papers</a> · <a href="/dsssb-mts-je-notification-2026.html">DSSSB MTS &amp; JE Notification 2026</a> · <a href="/jkssb-je-civil/">JKSSB JE Civil (J&amp;K)</a> · <a href="/jkssb-pyqs.html">All JKSSB previous question papers</a> · <a href="/jkssb-je-civil-notification-2026.html">JKSSB JE Civil Notification 2026</a> · <a href="/meghalaya-psc/">Meghalaya PSC</a> · <a href="/meghalaya-psc-pyqs.html">All Meghalaya PSC previous question papers</a> · <a href="/meghalaya-psc-notification-2026.html">Meghalaya PSC Notification 2026</a> · <a href="/rpf-pyqs.html">All RPF previous question papers</a> · <a href="/appsc-amvi/">APPSC AMVI</a> · <a href="/tgpsc-amvi/">TGPSC AMVI</a> · <a href="/tgpsc-mpso-aso/">TGPSC MPSO / ASO mock tests</a> · <a href="/tgpsc-group-1/">TGPSC Group-I</a> · <a href="/tgpsc-group-2/">TGPSC Group-II</a> · <a href="/tg-tet/">TG TET (TS TET)</a> · <a href="/ctet/">CTET (Central TET)</a> · <a href="/appsc-endowment-officer/">APPSC Endowment Officer (EO Grade-III)</a> · <a href="/appsc-eo-grade-3-notification-2026.html">EO Grade-III Notification 2026</a> · <a href="/appsc-analyst-grade-2/">APPSC Analyst Grade-II</a> · <a href="/appsc-assistant-environmental-engineer/">APPSC Assistant Environmental Engineer</a> · <a href="/appsc-assistant-statistical-officer/">APPSC Assistant Statistical Officer (ASO)</a> · <a href="/appsc-forest-range-officer/">APPSC Forest Range Officer (FRO)</a> · <a href="/appsc-hostel-welfare-officer/">APPSC Hostel Welfare Officer (HWO)</a> · <a href="/appsc-supervisor/">APPSC Supervisor Grade-I</a> · <a href="/appsc-panchayat-secretary/">APPSC Panchayat Secretary (Group-III)</a> · <a href="/appsc-forest-section-officer/">APPSC Forest Section Officer (FSO)</a> · <a href="/appsc-forest-beat-officer/">APPSC Forest Beat Officer (FBO)</a> · <a href="/sbi-po/">SBI PO mock tests</a> · <a href="/ibps-so/">IBPS SO mock tests</a> · <a href="/study-material.html">Study material (books)</a> · <a href="/">All exams</a> · <a href="/about.html">About Jupudi Anil Kumar</a> · <a href="/help.html">Help &amp; grievances</a> · <a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a> · <a href="/refund.html">Refunds</a> · <a href="/delivery.html">Delivery</a> · <a href="/contact.html">Contact</a> · <a href="/funders.html">Fund this project</a></p>Questions are from TSLPRB's official question paper and answers from TSLPRB's final key. Explanations are by Jupudi Anil Kumar, Learn with Anil (Instagram: @learn_with_anil06). Not affiliated with TSLPRB. Visits are counted with Google Analytics.</div></footer>
+<script src="/shared/e8aa996786b8.js"></script>
+</body>
+</html>
