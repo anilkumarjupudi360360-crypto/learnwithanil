@@ -1432,7 +1432,7 @@ def FAQ_KAO(total, npapers):
        'KEA\'s revised notification of 17 December 2026 for the rest of Karnataka (RPC) lists 1,082 posts: Agriculture Officer 71 + 2 backlog (85%) and 13 (15%); '
        'Assistant Agriculture Officer 847 (85%) and 149 (15%). Kalyana Karnataka posts are notified separately. Online applications run until 31 December 2026.'),
       ('Is there a KEA AO & AAO mock test series?',   # Annadata AO-AAO, 18 Dec 2026
-       'Yes: <a href="/kea-ao-aao/mock-test.html">Annadata AO-AAO</a>, Learn with Anil\'s test series for the 2027 written exam. All 10 mocks are full-length '
+       'Yes: <a href="/kea-ao-aao/mock-test.html">Annadata AO-AAO</a>, Learn with Anil\'s test series for the 2027 written exam. All 16 mocks are full-length '
        'Paper-2 Specific Papers for the 85% posts (B.Sc Agriculture): 100 new questions in 2 hours, 300 marks with 0.75 cut for a wrong answer, in English, '
        'with an explanation for every answer. Every question is built on a question of the Agricultural Officer 2017 Specific Paper on this page, and every '
        'subject can also be taken as a sectional test. It is in the same ₹149 All-in-One Pass.'),
@@ -12065,13 +12065,13 @@ MOCK_PACKS = {
                           'science, seed science and the rest of the 85% syllabus. 300 marks in 2 hours; the real exam deducts 0.75 for a wrong answer, so '
                           'skip blind guesses.',
                           'Questions and explanations are in English, as the Specific Paper is. Your score, accuracy and topic-wise analysis come after each mock.'],
-                   mocks=[dict(id=f'bk-andmk-{i}', name=f'Mock {i} · Paper-2 Specific Paper', group=f'Mock {i}', qn=100, mins=120, live=(i <= 10),   # Mock 1 on 18 Dec 2026, Mocks 2-10 on 20 Dec 2026 (series complete)
+                   mocks=[dict(id=f'bk-andmk-{i}', name=f'Mock {i} · Paper-2 Specific Paper', group=f'Mock {i}', qn=100, mins=120, live=(i <= 16),   # Mock 1 on 18 Dec 2026, Mocks 2-10 on 20 Dec 2026, Mocks 11-16 on 21 Dec 2026 (Anil: upload them as they are)
                                parts=[('agro', 'Agronomy & General Agriculture', ['agro', 'gagr']), ('soil', 'Soil Science & Microbiology', ['soil', 'micro']),
                                       ('hort', 'Horticulture & Forestry', ['hort', 'fors']), ('prot', 'Entomology, Pathology & Apiculture', ['ento', 'path', 'api']),
                                       ('gpb', 'Genetics, Breeding, Seed, Biotechnology & Physiology', ['gpb', 'seed', 'biot', 'phys']),
                                       ('econ', 'Economics, Statistics & Extension', ['aeco', 'amkt', 'stat', 'extn']),
                                       ('eng', 'Agricultural Engineering', ['aeng']), ('anim', 'Animal Science & Food Science', ['anim', 'food', 'seri'])])
-                          for i in range(1, 11)]),
+                          for i in range(1, 17)]),
   # Anil, 23 Nov 2026: "start mock test series for karnataka SI based on pyqs.... Name the test series.... And add one test".
   # Name "Rakshaka PSI" (ರಕ್ಷಕ, protector). KSP PSI (Civil) Paper-2 pattern: 100 questions, 90 minutes, 150 marks, 0.375 negative, Kannada +
   # English. Subject mix = the average of KSP's six real Paper-2s on the site (595 PYQs); every question is built on one of those PYQs
