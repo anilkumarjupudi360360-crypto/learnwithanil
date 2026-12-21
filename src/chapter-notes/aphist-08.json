@@ -1,0 +1,54 @@
+{
+  "n": 8,
+  "slug": "vijayanagara-empire-andhra",
+  "name": "Vijayanagara and Andhra",
+  "title": "Vijayanagara Empire & Krishnadevaraya: APPSC Notes with PYQs",
+  "h1": "The Vijayanagara empire and Andhra: Krishnadevaraya, administration, travellers and temples, with APPSC questions",
+  "desc": "Vijayanagara notes for APPSC: four dynasties, Krishnadevaraya and Potnuru, Kandachara, Porumamilla tank, Abdur Razzak and Paes, Lepakshi and Tadipatri.",
+  "lede": "Harihara and Bukka founded Vijayanagara on the Tungabhadra in 1336, and for over two centuries it was the great power of the south. Its best-known king is Krishnadevaraya (1509–1529), who put up his victory pillar at Potnuru. The empire lost the battle of Talikota in 1565 and moved its capital to Penukonda, in today's Andhra Pradesh.",
+  "glance": [
+    ["Founders", "Harihara I and Bukka I, 1336"],
+    ["Four dynasties", "Sangama, Saluva, Tuluva, Aravidu"],
+    ["Greatest king", "Krishnadevaraya, 1509–1529 (Tuluva)"],
+    ["Victory pillar after the coastal war", "Potnuru, near Bheemunipatnam"],
+    ["Battle that broke the empire", "Talikota (Rakshasi-Tangadi), 23 January 1565"],
+    ["Later capitals in Andhra", "Penukonda, then Chandragiri"],
+    ["Best paintings", "Lepakshi"]
+  ],
+  "parts": [
+    ["h", "dynasties", "The four dynasties"],
+    ["table", ["Dynasty", "Years", "Remember"], [["Sangama", "1336–1485", "Bukka's son Bhaskara built the Porumamilla tank; Deva Raya II received Abdur Razzak and honoured Srinatha"], ["Saluva", "1485–1505", "Saluva Narasimha, once governor at Chandragiri; patron of Annamacharya"], ["Tuluva", "1505–1570", "Krishnadevaraya, Achyuta Raya, and Sadasiva Raya with Rama Raya holding the power"], ["Aravidu", "1570 to mid-17th century", "Ruled from Penukonda and Chandragiri"]]],
+    ["p", "Historians do not agree on where the founders came from. One story makes them officers of the Kakatiyas who were taken to Delhi and sent back; another makes them officers of the Hoysalas."],
+    ["h", "krishnadevaraya", "Krishnadevaraya"],
+    ["p", "He beat the Gajapatis of Odisha step by step: **Udayagiri** (1514), **Kondaveedu** (1515), Kondapalli, and then up the coast to Simhachalam and **Potnuru**, where he raised a pillar of victory. In the peace of about 1518 he married a Gajapati princess and gave back the land north of the Krishna. In 1520 he won Raichur from Bijapur. His chief minister was Timmarasu."],
+    ["table", ["His work", "Language"], [["Amuktamalyada, on the marriage of Andal, with a part on how to rule", "**Telugu**"], ["Jambavati Kalyanam, a play", "**Sanskrit**"]]],
+    ["p", "He called Telugu the best of the regional languages (\"desa bhashalandu Telugu lessa\"). Eight poets, the Ashtadiggajas, are linked with his court. The prose work **Rayavachakam** describes his daily life."],
+    ["h", "administration", "Administration and farming"],
+    ["ul", ["**Kandachara** was the military department; **Athavane** was the revenue department.", "**Nayankara:** chiefs got land called amaram and kept troops for the king.", "**Ayagars:** twelve village servants, among them the karanam, reddi and talari, paid with tax-free land.", "**Porumamilla inscription (1369)**, now in YSR Kadapa district, lists twelve essentials of a good tank, from a sweet-water river to skilled workmen."]],
+    ["h", "travellers", "What the travellers wrote"],
+    ["table", ["Traveller", "Reign", "Remember"], [["Nicolo Conti (Venice)", "Deva Raya I, about 1420", "City sixty miles round; sati; lamp festivals"], ["**Abdur Razzak** (Herat)", "Deva Raya II, 1442–43", "300 ports; seven walls"], ["Duarte Barbosa (Portugal)", "Early Krishnadevaraya", "Every man could live by his own faith"], ["**Domingo Paes** (Portugal)", "Krishnadevaraya, about 1520", "House of Victory; a city as large as Rome"], ["Fernao Nuniz (Portugal)", "Achyuta Raya, about 1535", "A history of the kings; heavy dues on peasants"]]],
+    ["h", "society", "Society"],
+    ["p", "The nine-day Mahanavami was the great festival of the court. The **Vipravinodins** were Brahmin jugglers who performed for Brahmin audiences. Women such as Gangadevi, Tirumalamba and Molla wrote poetry, yet sati and polygamy were common among nobles. The army had Muslim archers, and traders came from Arabia and Portugal, mainly to sell horses."],
+    ["h", "art", "Temples in Andhra Pradesh"],
+    ["ul", ["**Lepakshi:** ceiling paintings of the Vijayanagara school, a hanging pillar and a giant stone Nandi.", "**Tadipatri:** gopuras whose carving critics place above that of the Vithala temple at Hampi.", "**Srikalahasti:** Krishnadevaraya's tower and hundred-pillared hall of 1516.", "**Penukonda and Chandragiri:** forts and palaces of the last kings."]],
+    ["p", "The style is easy to spot: very tall gateway towers (raya gopurams), a marriage hall (kalyana mandapa), and pillars carved as rearing horses."],
+    ["h", "talikota", "Talikota and after"],
+    ["p", "Rama Raya played the Deccan sultans against one another until Bijapur, Ahmadnagar, Golconda and Bidar joined hands. They killed him at Talikota in 1565 and plundered the capital for months. His brother Tirumala began the Aravidu line at Penukonda. In 1639, in the time of these kings, the English got the site of Madras. The name **Rayalaseema**, \"land of the Rayas\", keeps the memory of the empire."]
+  ],
+  "revise": [
+    "Potnuru = victory pillar; Lepakshi = paintings; Tadipatri = gopuras.",
+    "Jambavati Kalyanam = Sanskrit; Amuktamalyada = Telugu.",
+    "300 ports = Abdur Razzak; House of Victory = Domingo Paes.",
+    "Kandachara = military; Athavane = revenue.",
+    "Twelve rules for a tank = Porumamilla inscription.",
+    "Vipravinodins = Brahmin jugglers."
+  ],
+  "faqs": [
+    ["Where did Krishnadevaraya put up his victory pillar?", "At Potnuru, near Bheemunipatnam in Visakhapatnam district, after he conquered coastal Andhra from the Gajapatis. APPSC asked it in the Group 2 Mains of 2025."],
+    ["In which language is Jambavati Kalyanam?", "Sanskrit. It is a play by Krishnadevaraya. His great Telugu work is Amuktamalyada."],
+    ["Which inscription gives the rules for building a tank?", "The Porumamilla inscription of 1369, now in YSR Kadapa district. It lists twelve essentials of a good tank."],
+    ["Which temple in Andhra Pradesh is known for Vijayanagara paintings?", "The Veerabhadra temple at Lepakshi in Sri Sathya Sai district, built in the reign of Achyuta Raya."],
+    ["When was the battle of Talikota?", "On 23 January 1565. The Deccan sultans defeated Rama Raya, and the capital at Hampi was never rebuilt."]
+  ],
+  "updated": "21 December 2026"
+}

@@ -1,0 +1,51 @@
+{
+  "n": 14,
+  "slug": "folk-tribal-performing-arts",
+  "name": "Folk, tribal and performing arts",
+  "title": "Arts of Andhra Pradesh: Kuchipudi, Folk Arts, Crafts (Notes)",
+  "h1": "Folk, tribal and performing arts of Andhra Pradesh: short notes with APPSC questions",
+  "desc": "Kuchipudi, Perini, Thyagaraja and the kriti, Burrakatha, Tholu Bommalata, Dhimsa, tribes and crafts of Andhra Pradesh for APPSC, with previous questions.",
+  "lede": "Kuchipudi, the classical dance of Andhra Pradesh, comes from a village in Krishna district and is linked with Siddhendra Yogi. APPSC asks this chapter in single facts: Thyagaraja as the pioneer of the kriti, Bommalata as the shadow play of the villages, Rukmini Arundale for Kuravanji, and Etikoppaka for wooden craft.",
+  "glance": [
+    ["Classical dance", "Kuchipudi (Movva mandal, Krishna district)"],
+    ["Founder by tradition", "Siddhendra Yogi; play Bhama Kalapam"],
+    ["Pioneer of the kriti form (key)", "Thyagaraja"],
+    ["Shadow puppet play", "Tholu Bommalata"],
+    ["Father of Burrakatha", "Shaik Nazar"],
+    ["Wooden toys", "Etikoppaka and Kondapalli"],
+    ["Scheduled Tribes in the 1976 Act", "33 (undivided state)"]
+  ],
+  "parts": [
+    ["h", "kuchipudi", "Kuchipudi"],
+    ["p", "Kuchipudi grew out of the village dance-drama called Yakshagana. Only men and boys of the village's Brahmin families played it, even the women's parts. By tradition Abul Hasan Tana Shah, the last Sultan of Golconda, gave them the village. In the 20th century Vedantam Lakshminarayana Sastry taught women and made it a solo art, and Vempati Chinna Satyam carried it to the world stage. Its best-known item is the **Tarangam**, danced on the rim of a brass plate."],
+    ["h", "other-dance", "Other dances of the stage"],
+    ["ul", ["**Perini:** a warrior dance for Siva from the Kakatiya age. Nataraja Ramakrishna rebuilt it from Nritta Ratnavali and the Ramappa sculptures.", "**Andhra Natyam:** the old solo dance of temple and court women.", "**Kuravanji:** a dance-drama of the Tamil land with a fortune-teller. **Rukmini Arundale** of Kalakshetra is its famous performer, by APPSC's 2019 key."]],
+    ["h", "music", "Telugu in Carnatic music"],
+    ["table", ["Composer", "Remember"], [["Annamacharya", "Songs on Lord Venkateswara; 15th century"], ["Kshetrayya", "Padams signed \"Muvva Gopala\""], ["Bhakta Ramadasu", "Songs to Rama of Bhadrachalam"], ["**Thyagaraja** (1767–1847)", "About 700 kritis, mostly in Telugu; the five Pancharatna kritis; family from Kakarla in old Prakasam district"]]],
+    ["h", "theatre", "Folk theatre and storytelling"],
+    ["table", ["Form", "What it is"], [["**Tholu Bommalata**", "Painted leather puppets throw coloured shadows on a white screen; centre: Nimmalakunta"], ["**Burrakatha**", "Three performers, one telling the story with a tambura; used by the Praja Natya Mandali to reach villagers in the 1940s"], ["Harikatha", "One artist tells a holy story in song and speech; Adibhatla Narayana Dasu"], ["Veedhi Natakam", "Street play at the village crossroads, often all night"]]],
+    ["p", "In the 1940s both the British and the Nizam's government banned Burrakatha, because its stories spoke of peasants and freedom fighters."],
+    ["h", "folk-dance", "Folk dances and festivals"],
+    ["ul", ["**Dhimsa:** tribes of the Araku valley dance in rows with linked arms.", "**Tappeta Gullu:** north coastal districts; drums at the neck and bells at the waist.", "**Garagalu:** decorated pots balanced on the head.", "**Butta Bommalu:** huge doll masks, Tanuku area.", "**Festivals:** Sirimanu Utsavam at Vizianagaram, Gangamma Jatara at Tirupati, and the festival of the Palnadu heroes at Karempudi."]],
+    ["h", "tribes", "Tribal communities"],
+    ["p", "Most tribes live in the hills of the Eastern Ghats and in the Nallamala forest. The Savaras are known for their wall paintings, the Chenchus of the Nallamala gather honey and forest food, and the Koyas and Konda Reddis live along the Godavari. The Girijan Cooperative Corporation of Visakhapatnam, working since 1956, buys their forest produce at fair prices."],
+    ["h", "crafts", "Crafts to match"],
+    ["table", ["Craft", "Place"], [["Kalamkari drawn with a pen", "Srikalahasti"], ["Kalamkari printed with blocks", "Machilipatnam and Pedana"], ["Light wooden toys", "Kondapalli"], ["**Lacquered wooden toys**", "Etikoppaka, on the Varaha river"], ["Leather puppets", "Nimmalakunta"]]],
+    ["p", "The first silent film in Telugu was Bhishma Pratigna, by the AP Police Constable key of 2023."]
+  ],
+  "revise": [
+    "Kriti form = Thyagaraja (2019 key).",
+    "Rural art under Vijayanagara besides Yakshagana = Bommalata.",
+    "Kuravanji = Rukmini Arundale.",
+    "Etikoppaka = wooden craft.",
+    "33 Scheduled Tribes in the 1976 amendment.",
+    "Burrakatha = Shaik Nazar; Harikatha = Adibhatla Narayana Dasu."
+  ],
+  "faqs": [
+    ["Where did Kuchipudi begin?", "In Kuchipudi village, Movva mandal, Krishna district. Tradition gives Siddhendra Yogi, a 17th-century poet, as its founder."],
+    ["Who was the pioneer composer of the kriti form?", "Thyagaraja, by APPSC's Group 2 Screening key of 2019. Annamacharya had earlier set Telugu songs with a refrain and verses."],
+    ["What is Etikoppaka known for?", "Lacquered wooden toys. APPSC asked it in the Group 2 Mains of 2019."],
+    ["What is Tholu Bommalata?", "The leather shadow-puppet play of Andhra, which tells stories from the Ramayana and the Mahabharata on a lamp-lit screen."]
+  ],
+  "updated": "21 December 2026"
+}

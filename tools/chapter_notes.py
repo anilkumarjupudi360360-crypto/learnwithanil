@@ -130,7 +130,7 @@ def hub(B, b, chs, qm):
         rows += f'<tr><th scope="row">{i}</th><td>{nm}</td><td class="n">{len(qm.get(str(i), []))}</td></tr>'
     top = sorted(((len(v), int(k)) for k, v in qm.items()), reverse=True)[:3]
     lede = esc(f'{b["name"]} in {len(b["chapters"])} chapters, with the {tot} questions {b["board"]} asked on them sorted chapter by chapter. '
-               f'Most asked: ' + ', '.join(f'{b["chapters"][k - 1]} ({n})' for n, k in top) + f'. {len(chs)} chapter summaries are free to read now.')
+               f'Most asked: ' + ', '.join(f'{b["chapters"][k - 1]} ({n})' for n, k in top) + (f'. Every chapter has a free summary with its questions and official answers.' if len(chs) == len(b['chapters']) else f'. {len(chs)} chapter summaries are free to read now.'))
     body = (B.exam_guides.CSS + CSS + f'<p class="gd-by">By <a href="/about.html">Jupudi Anil Kumar</a>, Learn with Anil · Updated {esc(upd)}</p>'
             f'<h2 id="chapters">Chapters, and how many questions each one got</h2><div class="gd-w"><table class="facts"><tr><th>No.</th><th>Chapter</th><th class="n">Questions asked</th></tr>{rows}'
             f'<tr><th scope="row"></th><td><b>Total</b></td><td class="n"><b>{tot}</b></td></tr></table></div>'

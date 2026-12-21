@@ -1,0 +1,53 @@
+{
+  "n": 9,
+  "slug": "telugu-literature-11th-17th-century",
+  "name": "Telugu literature, 11th to 17th century",
+  "title": "Telugu Literature: Kavitraya, Srinatha, Ashtadiggajas & PYQs",
+  "h1": "Telugu literature from Nannaya to Kshetrayya: authors, works and APPSC questions",
+  "desc": "Telugu literature for APPSC: Kavitraya, Saiva poets, Ketana and Marana, Srinatha, women poets, the Ashtadiggajas and Vemana, with authors and works to match.",
+  "lede": "APPSC asks Telugu literature almost only as \"match the author with the work\". Three poets, Nannaya, Tikkana and Errana (the Kavitraya), put the Mahabharata into Telugu between the 11th and 14th centuries. Srinatha rules the 15th century, and the Ashtadiggajas shine in the 16th, around Krishnadevaraya.",
+  "glance": [
+    ["Kavitraya", "Nannaya, Tikkana, Errana"],
+    ["Abhinava Dandi", "Ketana"],
+    ["First Telugu grammar in Telugu", "Andhra Bhasha Bhushanam, by Ketana (not Tikkana)"],
+    ["Subhadra Kalyanam", "Tallapaka Timmakka"],
+    ["Madhura Vijayam", "Gangadevi (in Sanskrit)"],
+    ["Manucharitra", "Allasani Peddana"],
+    ["Sakalaniti Sammatam", "Madiki Singana"]
+  ],
+  "parts": [
+    ["h", "kavitraya", "The Kavitraya"],
+    ["table", ["Poet", "Court", "Share of the Mahabharata"], [["Nannaya (11th century)", "Rajaraja Narendra, Rajahmundry", "Adi, Sabha and a part of Aranya"], ["Tikkana (13th century)", "Manumasiddhi II, Nellore", "Fifteen parvas, from Virata to the end"], ["Errana (14th century)", "Prolaya Vema Reddi", "The rest of the Aranya Parva"]]],
+    ["p", "Tikkana did not start with the half-done Aranya Parva; by tradition, finishing another poet's broken work was unlucky. He also wrote **Nirvachanottara Ramayanam**, in verse without any prose. Errana joined the two styles so smoothly that the poem reads as one."],
+    ["h", "saiva", "The Saiva poets"],
+    ["p", "From the 12th century the Saiva poets wrote for ordinary people, in simple Telugu and in couplets (dvipada) that were easy to sing. Nannechoda wrote Kumarasambhavamu, Mallikarjuna Panditaradhya wrote Sivatattvasaramu, and **Palkuriki Somanatha** wrote Basava Puranam and Panditaradhya Charitra."],
+    ["h", "kakatiya-age", "Writers of the Kakatiya age"],
+    ["table", ["Author", "Work"], [["**Ketana**", "Dasakumara Charitra (hence the title Abhinava Dandi), Andhra Bhasha Bhushanam, Vijnaneswaramu"], ["**Marana**", "Markandeya Puranam"], ["**Manchana**", "Keyurabahu Charitra"], ["Gona Budda Reddy", "Ranganatha Ramayanam"], ["Baddena", "Sumati Satakam (by tradition)"], ["Vidyanatha", "Prataparudriyam (Sanskrit)"]]],
+    ["h", "srinatha", "Srinatha and Potana"],
+    ["p", "**Srinatha**, called Kavisarvabhauma, served the Reddi kings and won a debate at the court of Deva Raya II. His works are Sringara Naishadham, Bhimakhandam, Kasikhandam, Haravilasam, Sivaratri Mahatmyam and Palnati Veera Charitra. APPSC's 2025 question slipped in Madanavilasabanam, which is not his."],
+    ["p", "**Potana** wrote the Telugu Bhagavatam and, by tradition, refused to dedicate it to any king. Vinukonda **Vallabharaya** wrote Kridabhiramam, a lively day in the streets of Warangal."],
+    ["h", "women", "Women poets: the usual trap"],
+    ["table", ["Poet", "Work", "Language"], [["Gangadevi", "Madhura Vijayam", "Sanskrit"], ["Tallapaka Timmakka", "Subhadra Kalyanam", "Telugu"], ["Molla", "Molla Ramayanam", "Telugu"], ["Tirumalamba", "Varadambika Parinayam", "Sanskrit"], ["Mohanangi", "Marichi Parinayam", "Telugu"]]],
+    ["p", "The wrong pair of 2025 was \"Gangadevi – Marichi Parinayam\". Timmakka was the wife of **Annamacharya**, who sang thousands of songs on Lord Venkateswara; about 12,000 survive on copper plates."],
+    ["h", "ashtadiggajas", "The Ashtadiggajas"],
+    ["table", ["Poet", "Main work"], [["Allasani Peddana", "Manucharitra"], ["Nandi Timmana", "Parijatapaharanam"], ["Dhurjati", "Sri Kalahasteeswara Satakam"], ["Madayyagari Mallana", "Rajasekhara Charitramu"], ["Ayyalaraju Ramabhadrudu", "Ramabhyudayamu"], ["Pingali Suranna", "Kalapurnodayamu, Raghava Pandaviyamu"], ["Ramarajabhushana", "Vasucharitramu"], ["Tenali Ramakrishna", "Panduranga Mahatmyamu"]]],
+    ["p", "Their form was the **prabandha**: a small old story grown into a long, rich poem and dedicated to a patron. The last three poets probably wrote after Krishnadevaraya's time."],
+    ["h", "later", "Vemana, Kshetrayya and Golconda"],
+    ["ul", ["**Vemana**, a wandering yogi, attacked caste pride and empty ritual in short verses. His date is uncertain. C.P. Brown published his verses in English in 1829.", "**Kshetrayya** of Movva wrote love songs to Krishna (padams) that dancers still perform.", "**Golconda:** Ibrahim Qutb Shah supported Telugu poets; Ponnaganti Telaganarya wrote Yayati Charitra in pure Telugu, without Sanskrit words."]]
+  ],
+  "revise": [
+    "Ketana – Andhra Bhasha Bhushanam; Marana – Markandeya Puranam; Tikkana – Nirvachanottara Ramayanam; Manchana – Keyurabahu Charitra.",
+    "Pavuluri Mallana – mathematics; Vallabharaya – Kridabhiramam.",
+    "Aryadeva – Chittasuddhi Prakarana; Dignaga – Pramana Samuccaya.",
+    "Gangadevi – Madhura Vijayam; Timmakka – Subhadra Kalyanam.",
+    "Madanavilasabanam is not by Srinatha.",
+    "2½ parvas by Nannaya, 15 by Tikkana, the rest by Errana."
+  ],
+  "faqs": [
+    ["Who are the Kavitraya?", "Nannaya, Tikkana and Errana, the three poets who put the Mahabharata into Telugu between the 11th and 14th centuries."],
+    ["Who was called Abhinava Dandi?", "Ketana, because he put Dandin's Sanskrit Dasakumaracharita into Telugu. APPSC asked it in the Group 2 Mains of 2019."],
+    ["Who wrote Subhadra Kalyanam?", "Tallapaka Timmakka, the wife of Annamacharya. She is usually called the first Telugu poetess."],
+    ["Who are the Ashtadiggajas?", "Eight poets linked with the court of Krishnadevaraya: Peddana, Timmana, Dhurjati, Mallana, Ramabhadrudu, Pingali Suranna, Ramarajabhushana and Tenali Ramakrishna."]
+  ],
+  "updated": "21 December 2026"
+}
