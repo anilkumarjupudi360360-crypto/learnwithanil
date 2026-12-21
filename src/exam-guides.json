@@ -1521,7 +1521,7 @@
     },
     {
       "exam": "dsssb",
-      "updated": "14 December 2026",
+      "updated": "21 December 2026",
       "name": "DSSSB MTS & JE",
       "title": "DSSSB MTS & JE Syllabus & Exam Pattern 2026 (Topic Weightage from PYQs)",
       "desc": "DSSSB MTS and JE (Electrical) 2026 syllabus and exam pattern from Advt. No. 06/2026 (1,260 posts): the 200-question MTS test, JE Tier-I and Tier-II, 0.25 negative, age 18–27, fee, pay, and topic weightage from {n} DSSSB papers.",
@@ -1543,7 +1543,7 @@
         ["English", "English grammar, vocabulary, comprehension and usage."],
         ["Electrical Engineering (JE only)", "Basic science and engineering drawing, circuits and electromagnetism, electrical machines, power systems and utilisation, measurements and instruments, and electronics and power electronics."]
       ],
-      "syllabus_note": "No DSSSB MTS paper is on the site yet. The counts below are from two DSSSB papers that have the same five general parts (20 questions each): Junior Engineer (Electrical) of 22 June 2022, with 100 Electrical Engineering questions, and Patwari of 20 August 2022, with Computer 40 and Delhi 60; both are DSSSB's own question papers with answers.",
+      "syllabus_note": "No DSSSB MTS paper is on the site yet. The counts below are from four DSSSB papers of 2022 with the same five general parts: Junior Secretariat Assistant of 1 April (40 questions in each part, exactly as in the MTS exam), Junior Engineer (Electrical) of 22 June (20 each, and 100 Electrical Engineering questions), Patwari of 20 August (20 each, Computer 40 and Delhi 60) and Laboratory Attendant of 22 March (20 each, Physics 40 and Chemistry 40); all are DSSSB's own question papers with answers. Questions on reading passages of the Junior Secretariat Assistant and Laboratory Attendant papers are not counted.",
       "eligibility": [
         ["MTS: qualification and age", "Matriculation (Class 10) pass; 18 to 27 years."],
         ["JE: qualification and age", "A degree or diploma in Electrical Engineering (some departments ask for 2 years' experience with the diploma); 18 to 27 years (18 to 32 for the NDMC posts)."],
@@ -1558,8 +1558,10 @@
       ],
       "selection": ["MTS: a single objective test (one tier) of 200 questions and 200 marks.", "JE: Tier-I (200 marks) only shortlists candidates for Tier-II.", "JE: Tier-II (Electrical Engineering, 200 marks); the final merit list is on Tier-II marks.", "Posts are filled by merit and the reservation rules; the vacancies are tentative, as reported by the departments."],
       "groups": [
+        {"label": "Junior Secretariat Assistant", "papers": ["jsa22"]},
         {"label": "Junior Engineer (Electrical)", "papers": ["j22"]},
-        {"label": "Patwari", "papers": ["p22"]}
+        {"label": "Patwari", "papers": ["p22"]},
+        {"label": "Laboratory Attendant", "papers": ["lab22"]}
       ],
       "auto_faq": [],
       "faqs": [

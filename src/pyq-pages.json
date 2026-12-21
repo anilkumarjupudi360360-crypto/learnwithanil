@@ -19,7 +19,6 @@
     "tgprb-asi-fpb": {},
     "upsssc-inter-level": {},
     "jkssb-je-civil": {},
-    "dsssb": {},
     "meghalaya-psc": {}
   },
   "pages": {
@@ -184,6 +183,15 @@
         ["What is the CTET exam pattern?", "Paper I (for Classes I–V) and Paper II (for Classes VI–VIII) each have 150 questions for 150 marks in 2½ hours, with no negative marking. Paper I: Child Development & Pedagogy 30, Mathematics 30, Environmental Studies 30, Language I 30 and Language II 30. Paper II: Child Development & Pedagogy 30, Mathematics & Science 60 or Social Studies 60, Language I 30 and Language II 30."],
         ["Which CTET question papers are here?", "CBSE's own booklets of four sessions: February 2026 (held 7 February 2026; Paper I Set S and Paper II Set W), December 2024 (held 14 December 2024; Paper I Set H and Paper II Set D), July 2024 (held 7 July 2024; Paper I Set A and Paper II Set I) and January 2024 (held 21 January 2024; Paper I Set I and Paper II Set M). Every answer follows CBSE's final answer key. Six questions are left out because CBSE gave all candidates the mark: Paper I Q64 and Paper II Q118 of December 2024, Paper I Q35 and Q48 and Social Studies Q65 of July 2024, and Paper I Q80 of January 2024."],
         ["Why are the CTET languages a separate test on this site?", "Every CTET paper has a Language I and a Language II, and candidates choose them. The main test of each paper here has Language I English and Language II Hindi; the other order (Language I Hindi, Language II English) is a separate test, so you can practise the languages you chose."]
+      ]
+    },
+    "dsssb": {
+      "updated": "21 December 2026",
+      "name": "DSSSB",
+      "stage_text": "Junior Secretariat Assistant, Junior Engineer (Electrical), Patwari and Laboratory Attendant",
+      "faqs": [
+        ["Is there a DSSSB MTS previous year question paper?", "DSSSB's own MTS paper is not on this page. The nearest one is the Junior Secretariat Assistant paper of 1 April 2022: it has exactly the parts of the MTS 2026 exam (General Awareness, Reasoning, Arithmetic, Hindi and English, 40 questions each). The other three papers have the same five parts with 20 questions each."],
+        ["What is the DSSSB MTS 2026 exam pattern?", "One test of 200 questions for 200 marks in 2 hours: General Awareness, Reasoning, Arithmetic, Hindi and English, 40 each, with 0.25 mark cut for each wrong answer (Advt. No. 06/2026)."]
       ]
     },
     "ugc-net": {
