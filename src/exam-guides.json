@@ -1715,7 +1715,7 @@
         ["General Awareness", "History and culture, Indian polity, geography and environment, Indian economy, general science, and current affairs and static GK."],
         ["Computer Knowledge (Tier-II)", "Computer basics and hardware, software and operating systems, internet, networking and security, and MS Office."]
       ],
-      "syllabus_note": "The counts below are from the SSC CGL papers on this site: twelve Tier-I shift papers of 2023, 2024 and 2025 and the Tier-II Paper I of 2024 and 2025 (held in January 2025 and January 2026), SSC's own question papers with SSC's answer key marked on the candidates' response sheets.",
+      "syllabus_note": "The counts below are from the SSC CGL papers on this site: seventeen Tier-I shift papers of 2023, 2024 and 2025 and the Tier-II Paper I of 2024 and 2025 (held in January 2025 and January 2026), SSC's own question papers with SSC's answer key marked on the candidates' response sheets.",
       "eligibility": [
         ["Education", "A bachelor's degree. Junior Statistical Officer (JSO) needs 60% in Class 12 Mathematics or Statistics as a subject in the degree; Statistical Investigator Grade-II needs Statistics as a subject in the degree."],
         ["Age", "On 1 August 2026, by post: 18–27, 18–30, 20–30 or 18–32 years."],
@@ -1724,7 +1724,7 @@
       ],
       "selection": ["Tier-I (computer-based, 200 marks): qualifying only.", "Tier-II Paper I for every post (with the qualifying Computer module and the Data Entry Speed Test); Paper II (Statistics) also for JSO and Paper III (Finance & Economics) also for AAO.", "The final merit is on Tier-II marks; posts are given by merit, the post preferences and the reservation rules.", "SSC CGL 2026 has about 10,731 tentative vacancies (12,256 at the notification)."],
       "groups": [
-        {"label": "Tier-I", "papers": ["c25s1", "c25s2", "c25s3", "c25d13s2", "c25d14s3", "c24s1", "c24s2", "c24s3", "c23s1", "c23s2", "c23s3", "c23s4"]},
+        {"label": "Tier-I", "papers": ["c25s1", "c25s2", "c25s3", "c25d13s2", "c25d14s3", "c25d15s1", "c25d15s3", "c25d16s2", "c25d17s2", "c25d17s3", "c24s1", "c24s2", "c24s3", "c23s1", "c23s2", "c23s3", "c23s4"]},
         {"label": "Tier-II Paper I", "papers": ["c25t2", "c24t2"]}
       ],
       "auto_faq": ["Tier-II Paper I"],
@@ -2474,7 +2474,7 @@
           "Vocabulary, idioms and one-word substitution, spelling, error spotting and sentence improvement, fill in the blanks and cloze test, and reading comprehension."
         ]
       ],
-      "syllabus_note": "The counts below are from ten SSC MTS shift papers: seven in today's two-session pattern (14 September 2023, Shifts 1–3; 30 September 2024, Shifts 1–3; 1 October 2024, Shift 1) and three in the older 100-question pattern (7 July 2022, Shifts 1–3, the exam SSC calls MTS 2021). They are SSC's own question papers with the answer SSC marked as correct on the candidates' response sheets.",
+      "syllabus_note": "The counts below are from the SSC MTS shift papers on this site: seven in today's two-session pattern (14 September 2023, Shifts 1–3; 30 September 2024, Shifts 1–3; 1 October 2024, Shift 1) and six in the older 100-question pattern (7 and 8 July 2022, three shifts each, the exam SSC calls MTS 2021). They are SSC's own question papers with the answer SSC marked as correct on the candidates' response sheets.",
       "eligibility": [
         [
           "Education",
@@ -2520,7 +2520,10 @@
           "papers": [
             "mts22a",
             "mts22b",
-            "mts22c"
+            "mts22c",
+            "mts22d",
+            "mts22e",
+            "mts22f"
           ]
         }
       ],

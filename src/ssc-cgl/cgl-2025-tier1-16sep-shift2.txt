@@ -1,0 +1,983 @@
+# SSC Combined Graduate Level Examination 2025, Tier-I, held 16 September 2025, Shift 2 (12:30 PM). 100 questions, 200 marks, 60 minutes.
+# Source: SSC's own question paper as candidates print it from SSC's portal (the response sheet, copy via Physics Wallah's Drive); answers are the options SSC marked correct on that sheet (answer-key stage). Explanations by Learn with Anil.
+
+Q 1 | rea | Miscellaneous Reasoning
+Count consonants between the 2nd and 7th letter of TECHNOLOGY.
+(1) 3
+(2) 4
+(3) 5
+(4) 6
+= 2
+~ Number the letters: T1, E2, C3, H4, N5, O6, L7, O8, G9, Y10. SSC's answer 4 comes when the end letters are also counted: from the 2nd to the 7th letter we have E, C, H, N, O, L. Here E and O are vowels, and C, H, N, L are consonants, so there are 4 consonants. If only the letters strictly between the 2nd and 7th places are taken (C, H, N, O), the consonants are C, H, N, that is 3, which is option 1. So the word "between" has been used here in the inclusive sense, and a strict reading gives 3. (SSC key; some sources differ.)
+
+Q 2 | rea | Miscellaneous Reasoning
+Choose the address that is the same as the one given below.
+56/A, Greenwood Villa,Salt Lake City, Kolkata,West Bengal - 700091
+(1) 56A, Greenwood Villa, Salt Lake, Kolkata, West Bengal - 700091
+(2) 56/A, Greenwood Villas, Salt Lake City, Kolkata, West Bengal - 700091
+(3) 56/A, Greenwood Villa, Salt Lake City, Kolkata, West Bengal - 700091
+(4) 65/A, Greenwood Villa, Salt Lake City, Kolkata, West Bengal - 700091
+= 3
+~ Compare each option with the given address part by part: house number 56/A, building Greenwood Villa, area Salt Lake City, city Kolkata, state West Bengal, PIN 700091. Option 1 has 56A without the slash and only "Salt Lake" in place of "Salt Lake City". Option 2 has "Villas" in place of "Villa". Option 4 has 65/A, where the digits of 56 are reversed. Option 3 matches in every part, so it is the same address. In such questions check the numbers first, then the small word endings.
+
+Q 3 | rea | Series
+Select the letter-cluster from among the given options that can replace the question mark (?) in the following series:
+HDZ LGB PJD TMF ?
+(1) XPH
+(2) XOH
+(3) XPG
+(4) WPH
+= 1
+~ Read the letters in groups of three: HDZ, LGB, PJD, TMF, ?. First letters: H, L, P, T move 4 places forward each time, so the next is T + 4 = X. Second letters: D, G, J, M move 3 places forward, so the next is M + 3 = P. Third letters: Z, B, D, F move 2 places forward (after Z the alphabet starts again, Z + 2 = B), so the next is F + 2 = H. The missing cluster is XPH. XOH has a wrong second letter, XPG a wrong third letter and WPH a wrong first letter.
+
+Q 4 | rea | Blood Relations & Directions
+A is the brother of B. B is the daughter of C. How is A related to C?
+(1) Daughter
+(2) Son
+(3) Father
+(4) Uncle
+= 2
+~ B is the daughter of C, so C is a parent of B. A is the brother of B, so A and B are children of the same parents, and A is also a child of C. The word "brother" tells us that A is male, so A is the son of C. "Daughter" is wrong because A is male; "Father" turns the relation the other way round; "Uncle" would need A to be a brother of C or of C's spouse, which is not given. We do not know whether C is the father or the mother, but the answer does not need it.
+
+Q 5 | rea | Blood Relations & Directions
+B is the sister of A. A is the brother of C. C is the daughter of D. How is B related to D?
+(1) Daughter
+(2) Sister
+(3) Son
+(4) Granddaughter
+= 1
+~ Start from the end: C is the daughter of D, so D is a parent of C. A is the brother of C, so A is also a child of D. B is the sister of A, so B too is a child of D. The word "sister" shows that B is female, so B is the daughter of D. "Sister" is B's relation with A and C, not with D. "Son" is wrong because B is female, and "Granddaughter" is wrong because B is only one generation below D, not two.
+
+Q 6 | rea | Series
+What comes next: 2, 3, 10, 15, 26, 35, ?
+(1) 50
+(2) 57
+(3) 47
+(4) 49
+= 1
+~ Every term is close to a perfect square. 2 = 1^2 + 1, 3 = 2^2 − 1, 10 = 3^2 + 1, 15 = 4^2 − 1, 26 = 5^2 + 1, 35 = 6^2 − 1. So 1 is added to the squares of odd numbers and 1 is subtracted from the squares of even numbers. The next term is made from 7, which is odd: 7^2 + 1 = 49 + 1 = 50. The option 49 is only the square of 7 without adding 1, and 47 and 57 do not fit the pattern. So the answer is 50.
+
+Q 7 | rea | Analogy & Classification
+Choose the group in which all numbers belong to the same category:
+(1) 2, 4, 6, 8
+(2) 3, 6, 9, 11
+(3) 5, 10, 13, 21
+(4) 7, 14, 26, 38
+= 1
+~ Check each group for one common property. In 2, 4, 6, 8 every number is even, that is, a multiple of 2, so all four belong to the same category. In 3, 6, 9, 11 the first three are multiples of 3 but 11 is not. In 5, 10, 13, 21 the first two are multiples of 5 but 13 and 21 are not. In 7, 14, 26, 38 the first two are multiples of 7 but 26 and 38 are not. Only the first group keeps its property for all the numbers.
+
+Q 8 | rea | Series
+What will come at the place of question mark? 4, 10, 22, 46, 94, ?
+(1) 190
+(2) 191
+(3) 192
+(4) 196
+= 1
+~ Look at the differences: 10 − 4 = 6, 22 − 10 = 12, 46 − 22 = 24, 94 − 46 = 48. Each difference is double the one before it, so the next difference is 96 and the next term is 94 + 96 = 190. The same thing can be seen as "multiply by 2 and add 2": 4 × 2 + 2 = 10, 10 × 2 + 2 = 22, 22 × 2 + 2 = 46, 46 × 2 + 2 = 94, 94 × 2 + 2 = 190. Both ways give 190; 191, 192 and 196 do not satisfy the rule.
+
+Q 9 | rea | Syllogism & Statements
+Instruction: Identify the assumptions that must hold for the statement to be valid, then choose the correct option.
+Statement: Despite the unpredictability of future technologies, regulatory frameworks must evolve to preempt ethical crises.
+Assumptions:
+I. Unregulated technological growth can cause ethical dilemmas.
+II. Ethical standards are often retrofitted to existing technology.
+III. Regulatory systems can always accurately predict technological outcomes.
+(1) Only I and II are implicit
+(2) Only I is implicit
+(3) All are implicit
+(4) Only II and III are implicit
+= 1
+~ The statement asks for rules that stop ethical crises before they happen. This makes sense only if technology growing without rules can cause ethical problems, so assumption I is implicit. The statement also says that the frameworks "must evolve to preempt". This suggests that at present the rules and ethical standards usually come later, after the technology is already in use, so SSC takes assumption II as implicit too. Assumption III goes against the statement, which itself calls future technologies unpredictable; the word "always" also makes it too strong. So SSC's answer is only I and II. By strict logic, assumption II is not necessary for the statement, and then "Only I" (option 2) would be the answer. (SSC key; some sources differ.)
+
+Q 10 | rea | Syllogism & Statements
+Read the following statement carefully and identify the conclusion that follows.
+Statement: The education ministry has made moral education compulsory in schools.
+Conclusions:
+I. Students must attend moral education classes.
+II. Schools were not offering moral education earlier.
+(1) Only Conclusion I follows
+(2) Only Conclusion II follows
+(3) Both I and II follow
+(4) Neither I nor II follows
+= 1
+~ "Compulsory" means that it cannot be left out. If moral education is compulsory in schools, the students have to attend its classes, so Conclusion I follows directly from the statement. Conclusion II speaks about the past. The statement does not say anything about what schools were doing earlier: some or all schools may have been teaching moral education as an optional subject, and it has only now been made compulsory. So Conclusion II does not follow. In such questions accept only what the statement itself supports. Hence only Conclusion I follows.
+
+Q 11 | rea | Arrangement & Puzzles
+Arrange the following in chronological order (Based on Age/History):
+1. Industrial Revolution
+2. Bronze Age
+3. Information Age
+4. Iron Age
+5. Stone Age
+(1) 5, 2, 4, 1, 3
+(2) 2, 4, 5, 1, 3
+(3) 5, 4, 2, 1, 3
+(4) 1, 2, 3, 4, 5
+= 1
+~ Go from the oldest period to the newest. In the Stone Age (5) people made tools of stone. Then came the Bronze Age (2), when copper and tin were mixed to make bronze. After it came the Iron Age (4), when iron tools became common. Much later, in the 18th century, the Industrial Revolution (1) began in Britain with machines and factories. The latest is the Information Age (3), the period of computers and digital technology. So the order is 5, 2, 4, 1, 3. Option 3 is wrong because it places iron before bronze, and option 2 because it places the Stone Age after both metals.
+
+Q 12 | rea | Analogy & Classification
+Choose the correct option to complete the series.
+Needle : Sew :: Keyboard : ?
+(1) Draw
+(2) Type
+(3) Write
+(4) Print
+= 2
+~ The first pair gives a tool and the work done with it: a needle is used to sew. In the same way, a keyboard is used to type, so the missing word is "Type". The other actions belong to other tools: we draw with a pencil or brush, we write with a pen, and we print with a printer. A keyboard may help in preparing text that is written or printed later, but the direct action done on a keyboard is typing. So "Keyboard : Type" matches "Needle : Sew".
+
+Q 13 | rea | Analogy & Classification
+Find the word that does not fit in the series:
+Complex, Intricate, Sophisticated, Simple, Elaborate
+(1) Complex
+(2) Intricate
+(3) Simple
+(4) Sophisticated
+= 3
+~ Look at the meanings. "Complex" means made of many connected parts. "Intricate" means having many small, detailed parts. "Sophisticated", for a system or machine, means advanced and complicated. "Elaborate" means carefully planned with many details. All four give the idea of something detailed or complicated. "Simple" means easy and plain, with few parts, which is the opposite of the others. So "Simple" is the word that does not fit in the group. In such questions, first find the common meaning of most of the words and then pick the one that goes against it.
+
+Q 14 | rea | Analogy & Classification
+Find the unit that does not fit in the series:
+Kelvin, Celsius, Fahrenheit, Joule, Rankine
+(1) Kelvin
+(2) Rankine
+(3) Fahrenheit
+(4) Joule
+= 4
+~ Kelvin, Celsius, Fahrenheit and Rankine are all units or scales for measuring temperature. Kelvin is the SI unit of temperature and starts from absolute zero; Celsius and Fahrenheit are the common everyday scales; Rankine is also an absolute scale, but its degree is of the same size as a Fahrenheit degree. Joule is different: it is the SI unit of energy, work and heat, not of temperature. So Joule does not fit in the series. Do not mix up heat and temperature: heat is a form of energy and is measured in joules.
+
+Q 15 | rea | Coding-Decoding
+In each of the following questions, a specific rearrangement of letters has been applied to the first word to form the second. Apply the same rearrangement pattern to the third word and choose the correct answer from the given options. METAPHOR : EMATHPRO :: NORMAL : ?
+(1) ORMLAN
+(2) ONRMLA
+(3) ONMRLA
+(4) ONMRAL
+= 3
+~ Break METAPHOR into pairs: ME, TA, PH, OR. In EMATHPRO the pairs are EM, AT, HP, RO, so the two letters of every pair have changed places. Do the same with NORMAL: the pairs are NO, RM, AL. After changing places they become ON, MR, LA, which joined together give ONMRLA. In ONRMLA the middle pair RM has not been changed, in ONMRAL the last pair AL has not been changed, and ORMLAN does not follow the pair rule at all. So the answer is ONMRLA.
+
+Q 16 | rea | Coding-Decoding
+In each of the following questions, a word is transformed into a combination of letters and numbers following a specific pattern. Analyze the transformation used in the first pair and apply the same rule to find the missing term in the second pair.
+BOAT : C40U :: JUMP : ?
+(1) K58Q
+(2) K76P
+(3) K95T
+(4) K52E
+= 1
+~ In BOAT the first letter B becomes the next letter C, and the last letter T becomes the next letter U. The two middle letters are changed into a number. In JUMP, J becomes K and P becomes Q, so the answer must look like K__Q. Only K58Q ends in Q, so the letters alone decide the answer. The number also fits one rule: the place values of the middle letters are added, and 24 more is added. O + A = 15 + 1 = 16 and 16 + 24 = 40; U + M = 21 + 13 = 34 and 34 + 24 = 58. So the answer is K58Q.
+
+Q 17 | rea | Miscellaneous Reasoning
+Which of these words will come last in a dictionary?
+(1) bench
+(2) beneath
+(3) bend
+(4) bent
+= 4
+~ All four words start with the same three letters, b-e-n, so compare the fourth letter: bench has c, beneath has e, bend has d and bent has t. In the alphabet the order of these letters is c, d, e, t. So the dictionary order is bench, bend, beneath, bent, and the last word is bent. The length of the word does not matter here: beneath is the longest word, but it comes before bent because its fourth letter e comes before t. We look at later letters only when the earlier letters are the same.
+
+Q 18 | rea | Coding-Decoding
+Comprehension:
+In a certain number system there are only two notations to represent numbers: Δ and β.
+0 is represented by Δ and 1 by β. The subsequent numbers are represented in the following manner:
+2 is represented as βΔ,
+3 is represented as ββ,
+4 is represented as βΔΔ,
+5 is represented as βΔβ and so on.
+How will you represent 81 in the given number system?
+(1) βΔΔβΔβΔ
+(2) βΔβΔβΔβ
+(3) βΔβΔΔββ
+(4) βΔβΔΔΔβ
+= 4
+~ With only two symbols, this is the binary system: Δ = 0 and β = 1. For example, 5 = 101 = βΔβ. Now write 81 as a sum of powers of 2: 81 = 64 + 16 + 1. The place values are 64, 32, 16, 8, 4, 2, 1, so the binary form is 1010001. Putting β for 1 and Δ for 0 gives βΔβΔΔΔβ. Check the others: βΔΔβΔβΔ = 1001010 = 74, βΔβΔβΔβ = 1010101 = 85, and βΔβΔΔββ = 1010011 = 83. So only option 4 stands for 81.
+
+Q 19 | rea | Analogy & Classification
+Find the odd one out from the given alternatives.
+(1) Saturn
+(2) Venus
+(3) Jupiter
+(4) Sun
+= 4
+~ Saturn, Venus and Jupiter are planets. They go around the Sun and do not produce their own light; they shine because they reflect sunlight. The Sun is a star. It is at the centre of the solar system and gives out its own light and heat, which are produced by nuclear fusion of hydrogen into helium. So the Sun is the odd one out. Do not be confused by size: Jupiter and Saturn are very large gas planets and Venus is a small rocky planet, but all three are still planets.
+
+Q 20 | rea | Coding-Decoding
+In a certain code language, WATER is written as YCVGT. How is VAPOR written in that code?
+(1) XCRQT
+(2) XCQRT
+(3) XCPRT
+(4) XCQTS
+= 2
+~ In WATER each letter moves 2 places forward: W→Y, A→C, T→V, E→G, R→T, giving YCVGT. With the same rule VAPOR becomes V→X, A→C, P→R, O→Q, R→T, that is XCRQT, which is printed as option 1. SSC's sheet, however, marks option 2, XCQRT, as correct. XCQRT has the same letters, but the third and fourth letters R and Q have changed places, and nothing in the example WATER : YCVGT shows such a change. So SSC's key is option 2, while the plain +2 working gives XCRQT, option 1. (SSC key; some sources differ.)
+
+Q 21 | rea | Miscellaneous Reasoning
+A principal amount of ₹1,000 yields a simple interest of ₹180 over a period of 2 years. What is the annual rate of simple interest?
+(1) 8 %
+(2) 9 %
+(3) 7 %
+(4) 6 %
+= 2
+~ Use the formula: simple interest = (principal × rate × time)/100, so rate = (simple interest × 100)/(principal × time). Here the rate = (180 × 100)/(1000 × 2) = 18000/2000 = 9. So the annual rate is 9 %. It can also be done in the head: the interest for 2 years is ₹180, so for 1 year it is ₹90, and ₹90 on ₹1,000 is 9 %. Check: 8 % would give ₹160 in 2 years, 7 % would give ₹140 and 6 % would give ₹120, so none of them fits.
+
+Q 22 | rea | Mathematical Operations
+If 3 @ 4 = 19, 5 @ 6 = 41, then what is 6 @ 7?
+(1) 49
+(2) 55
+(3) 61
+(4) 65
+= 2
+~ Look for one rule that gives both results. For 3 @ 4: the product is 3 × 4 = 12 and the sum is 3 + 4 = 7, and 12 + 7 = 19. For 5 @ 6: the product is 5 × 6 = 30 and the sum is 5 + 6 = 11, and 30 + 11 = 41. So a @ b = (a × b) + (a + b). Now 6 @ 7 = (6 × 7) + (6 + 7) = 42 + 13 = 55. A quick check with another form of the same rule: (a + 1)(b + 1) − 1 = 7 × 8 − 1 = 55. So the answer is 55.
+
+Q 23 | rea | Mathematical Operations
+"If the given symbols mean:
+'+' means 'divided by'
+'−' means 'multiplied by'
+'×' means 'minus'
+'÷' means 'plus'
+Then, find the value of the following expressions: 60 + 5 − 4 × 10 ÷ 2=?
+(1) 35
+(2) 40
+(3) 55
+(4) 65
+= 2
+~ First replace every symbol by its new meaning. The expression 60 + 5 − 4 × 10 ÷ 2 becomes 60 ÷ 5 × 4 − 10 + 2. Now work it out by the usual order, division and multiplication first: 60 ÷ 5 = 12, then 12 × 4 = 48. Next do the subtraction and addition from left to right: 48 − 10 = 38, and 38 + 2 = 40. So the value is 40. Be careful at the last step: −10 + 2 means take away 10 and then add 2; it does not mean take away 12, which would give 36.
+
+Q 24 | rea | Mathematical Operations
+If '×' = '−', '−' = '+', '+' = '÷', '÷' = '×', which equation is correct?
+(1) 14 + 2 − 6 × 1 = 10
+(2) 12 − 4 + 2 × 2 = 12
+(3) 10 × 2 + 4 − 1 = 23
+(4) 20 − 2 × 3 + 4 = 18
+= 2
+~ Change the signs in each option and solve with division first. Option 1: 14 ÷ 2 + 6 − 1 = 7 + 6 − 1 = 12, not 10. Option 2: 12 + 4 ÷ 2 − 2 = 12 + 2 − 2 = 12, which is equal to the right side, so it is correct. Option 3: 10 − 2 ÷ 4 + 1 = 10 − 0.5 + 1 = 10.5, not 23. Option 4: 20 + 2 − 3 ÷ 4 = 22 − 0.75 = 21.25, not 18. So only the second equation is correct after the change of signs.
+
+Q 25 | rea | Miscellaneous Reasoning
+10 friends went for dinner and planned to split Rs. 200 equally. 2 didn't pay. How much did each of the rest pay?
+(1) Rs. 25
+(2) Rs. 20
+(3) Rs. 22
+(4) Rs. 28
+= 1
+~ The total bill is Rs. 200. Out of 10 friends, 2 did not pay, so 10 − 2 = 8 friends paid the whole bill. The share of each of them = 200 ÷ 8 = Rs. 25. The first plan was 200 ÷ 10 = Rs. 20 each, which is option 2, but that is not what was finally paid. We can also check it in another way: the 2 missing shares are 2 × 20 = Rs. 40, and Rs. 40 divided among 8 friends is Rs. 5 extra each, so each one paid 20 + 5 = Rs. 25.
+
+Q 26 | ih | Medieval India
+What material were the double-storeyed gates of Purana Qila primarily built with?
+(1) Marble
+(2) Red sandstone
+(3) Glazed tiles
+(4) Rubble
+= 2
+~ Purana Qila (Old Fort) in Delhi was begun by Humayun as the citadel of his city Dinpanah in 1533 and was added to by Sher Shah Suri. It has three large double-storeyed gateways: Bara Darwaza on the west, which is the entrance used today, Humayun Darwaza on the south and Talaqi Darwaza on the north. They are built mainly of red sandstone. White marble and coloured tiles are seen on them only as inlay and decoration, so options 1 and 3 name the ornament, not the main material. Rubble was used in the thick fort walls, not for the dressed face of the gates.
+
+Q 27 | ih | Art & Culture
+Fill in the blank:
+The Tusu festival is primarily celebrated in the tribal belt of Jharkhand, especially around the area between _______, Tamar, and Raidih.
+(1) Dumka
+(2) Bundu
+(3) Daltonganj
+(4) Chaibasa
+= 2
+~ Tusu Parab is a winter harvest festival held on the last day of the month of Poush, at the time of Makar Sankranti. The Jharkhand government's own page on festivals says it is mostly seen in the area between Bundu, Tamar and Raidih, so the blank is Bundu, a town in Ranchi district close to Tamar. Young girls lead the worship, sing Tusu songs and finally carry the decorated Tusu to a river. Dumka is in Santhal Pargana in the north-east of the state, Daltonganj is in Palamu in the north-west, and Chaibasa is the headquarters of West Singhbhum in the south.
+
+Q 28 | ih | Art & Culture
+Who is credited with developing the modern notation system for Hindustani classical music and documenting compositions in the Kramik Pustak Maalika?
+(1) Ustad Allauddin Khan of Maihar Gharana
+(2) Pandit Vishnu Digambar Paluskar of Gwalior
+(3) Pandit Vishnu Narayan Bhatkhande of Bombay
+(4) Saint Tyagaraja of Carnatic Tradition
+= 3
+~ Pandit Vishnu Narayan Bhatkhande (1860-1936), born in Bombay, collected compositions from musicians of many gharanas and printed them with a simple notation in the volumes of Kramik Pustak Malika. He also grouped the ragas of Hindustani music under ten thaats. Vishnu Digambar Paluskar, trained in the Gwalior style, founded the Gandharva Mahavidyalaya at Lahore in 1901 and used a notation of his own, but he did not write the Kramik Pustak Malika. Ustad Allauddin Khan of Maihar was the teacher of Ravi Shankar and Ali Akbar Khan. Tyagaraja was a composer of Carnatic music, not Hindustani music.
+
+Q 29 | cur | Sports
+Consider the following statements about service rules in table tennis:
+1) At 10–10, service alternates every two points.
+2) In the final doubles game, receiver order changes when one side reaches 5 points.
+Which of the above is/are correct?
+(1) Only 1 is Correct
+(2) Only 2 is Correct
+(3) 1 and 2 are correct
+(4) Neither 1 nor 2 is Correct
+= 2
+~ In table tennis a game is won by the first side to reach 11 points, and the service normally changes after every 2 points. When the score becomes 10-10 (deuce), the service changes after every single point until one side leads by 2 points. So statement 1 is wrong. In the last possible game of a doubles match, when one side first reaches 5 points, the players change ends and the pair due to receive next must also change its order of receiving. So statement 2 is right, and only option 2 fits.
+
+Q 30 | ih | Modern India
+Under Pitt's India Act, what restriction was placed on the Governor General and Council?
+(1) They could not pass any civil law without Queen's consent.
+(2) They could not issue orders without majority support.
+(3) They were forbidden to declare war or make treaties without approval.
+(4) They had to resign after 5 years in office.
+= 3
+~ Pitt's India Act of 1784 set up the Board of Control to supervise the civil, military and revenue affairs of the East India Company. The Act said that schemes of conquest were against the wish and honour of the nation, and it stopped the Governor General and Council from declaring war or making treaties that could lead to war without approval from the authorities in England. No rule about the Queen's consent for civil laws was made; the ruler then was King George III. Majority decision in the Council was a feature of the earlier Regulating Act of 1773. The Act did not order anyone to resign after five years.
+
+Q 31 | cur | Sports
+What is meant by an “own goal” in football?
+(1) A goal scored by a goalkeeper
+(2) A goal scored from a penalty
+(3) A goal scored accidentally into one’s own net
+(4) A goal scored during injury time
+= 3
+~ In football an own goal happens when a player puts the ball into the net of his or her own team, usually by accident while trying to clear, block or pass it. The goal is counted for the opposite team. A goal by a goalkeeper is an ordinary goal if it goes into the opponent's net. A goal from a penalty is a penalty goal, taken from the penalty mark 11 metres from the goal line. A goal in injury time is simply a goal scored in the extra minutes added by the referee for time lost during the match.
+
+Q 32 | cur | Sports
+Consider the following statements about India’s Winter Olympics participation:
+1) Shiva Keshavan competed in six Games and introduced luge to India.
+2) Arif Mohammad Khan was the first Indian to qualify for two alpine skiing events in 2022.
+Which of the statements is/are correct?
+(1) Only Statement 1 is correct
+(2) Only Statement 2 is correct
+(3) 1 and 2 both are correct
+(4) Neither 1 nor 2 is Correct
+= 3
+~ Shiva Keshavan of Himachal Pradesh was India's first luge athlete at the Winter Olympics. He took part in six Games in a row, from Nagano 1998 to Pyeongchang 2018, and made the sport known in India, so statement 1 is taken as correct. Arif Mohammad Khan, a skier from Gulmarg in Jammu and Kashmir, qualified for both slalom and giant slalom at Beijing 2022. He is reported as the first Indian to earn direct places in two events of the same Winter Olympics, and he was India's only athlete at those Games. So statement 2 is also correct, and options 1, 2 and 4 are ruled out.
+
+Q 33 | cur | International
+Which 2024 India–Bangladesh energy project involves a 765 kV cross-border transmission line to boost hydroelectric trade across multiple countries?
+(1) Agartala–Parbotipur–Guwahati Transmission Grid
+(2) Katihar–Parbotipur–Bornagar Interconnection Project
+(3) Jalpaiguri–Chattogram Power Corridor
+(4) Siliguri–Bogura–Mymensingh HVDC Link
+= 2
+~ In June 2024, when Prime Minister Sheikh Hasina visited New Delhi, India and Bangladesh agreed to speed up the 765 kV Katihar-Parbotipur-Bornagar interconnection with Indian financial help. The line is planned from Katihar in Bihar through Parbotipur in the Dinajpur district of Bangladesh to Bornagar in Assam. It is meant to be the main link for regional power trade, including clean hydropower from India, Nepal and Bhutan. The other three options join names of real places in India and Bangladesh, but they are not the names of this 765 kV project.
+
+Q 34 | cur | Awards, Books & Persons
+Consider the following statements about the book 'Being Indian' by Pavan K. Varma:
+1) The book won the Vodafone Crossword Book Award for exploring Indian identity and culture.
+2) It received the Sahitya Akademi Award for its contributions to Indian English poetry.
+Which of the above statements is/are correct?
+(1) Only statement 1 is correct
+(2) Only statement 2 is correct
+(3) Both statements 1 and 2 are correct
+(4) Neither statement 1 nor 2 is correct
+= 1
+~ 'Being Indian' (2004) by the writer and former diplomat Pavan K. Varma is a prose study of how Indians look at power, wealth, technology and nationhood. It is not a book of poems, so statement 2, which speaks of an award for Indian English poetry, is clearly wrong, and options 2 and 3 go out. SSC's key accepts statement 1. We could not confirm this award from an independent source: the Crossword prize carried the name Hutch when the book came out, and the name Vodafone came only some years later, so some readers would mark option 4. (SSC key; some sources differ.)
+
+Q 35 | cur | Sports
+Fill in the blank:
+Javelin thrower Neeraj Chopra won India's first-ever gold at the World Athletics Championships in _______ in 2023.
+(1) Eugene
+(2) Tokyo
+(3) Budapest
+(4) Doha
+= 3
+~ Neeraj Chopra won the men's javelin gold at the World Athletics Championships held in Budapest, Hungary, in August 2023 with a throw of 88.17 metres. It was India's first gold at these championships; Arshad Nadeem of Pakistan took the silver. Eugene in the USA hosted the 2022 championships, where Neeraj won silver. Tokyo is where he won his Olympic gold in August 2021 with 87.58 metres. Doha hosted the World Championships in 2019, which he missed because of an elbow injury.
+
+Q 36 | cur | National
+Who launched the campaign "Ek Ped Maa Ke Naam" in 2024, encouraging citizens to plant trees in honor of their mothers and Mother Earth?
+(1) Narendra Modi
+(2) Leena Nandan
+(3) Bhupender Yadav
+(4) Ashwini Vaishnaw
+= 1
+~ Prime Minister Narendra Modi launched 'Ek Ped Maa Ke Naam' (a tree in the name of mother) on World Environment Day, 5 June 2024, by planting a peepal sapling at Buddha Jayanti Park in Delhi. The campaign asks every person to plant a tree as a mark of love for his or her mother and of care for Mother Earth. Bhupender Yadav is the Union Environment Minister, whose ministry helps to run the campaign. Leena Nandan was the Secretary of the Environment Ministry at that time. Ashwini Vaishnaw is the Union Railway Minister.
+
+Q 37 | geo | World & Physical Geography
+What causes a river to develop meanders?
+(1) High-altitude origin
+(2) Sudden tectonic uplift
+(3) Lateral erosion in flat terrain
+(4) Ocean current influence
+= 3
+~ Meanders are the large loops or bends of a river in its middle and lower course. On flat land the slope is gentle, so the river cuts very little downwards and works more on its sides. Fast water on the outer (concave) bank erodes it, while slow water on the inner (convex) bank drops sand and silt. This side-to-side work slowly makes the bends bigger, and a cut-off loop becomes an ox-bow lake. A high-altitude origin gives steep slopes, V-shaped valleys and waterfalls. Sudden uplift makes a river cut downwards again. Ocean currents move sea water and do not shape a river channel.
+
+Q 38 | sci | Science & Technology
+Fill in the Blanks:
+NISAR maps the global surface every _______.
+(1) 3 days
+(2) 12 days
+(3) 24 hrs
+(4) 5 days
+= 2
+~ NISAR stands for NASA-ISRO Synthetic Aperture Radar. This joint satellite was launched on 30 July 2025 from Sriharikota by GSLV-F16 and moves in a sun-synchronous orbit at a height of about 747 km. Its orbit repeats every 12 days, so it maps the land and ice surfaces of the whole Earth in every 12-day cycle. It is the first satellite to carry radars of two bands, the L-band from NASA and the S-band from ISRO, and it can see through clouds and at night. The periods of 3 days, 24 hours and 5 days given in the other options are not its repeat cycle.
+
+Q 39 | sci | Biology
+Which of the below statements on the plant hormones is 'INCORRECT'?
+(1) Auxins promote growth
+(2) Cytokinins delay aging
+(3) Ethylene promotes seed germination
+(4) Gibberellins promote stem elongation
+= 3
+~ Auxins made at the growing tips help cells to lengthen, so they promote growth. Cytokinins help cell division and delay the ageing of leaves. Gibberellins make stems longer, as in sugarcane, and also help seeds to germinate. These three statements are well-known correct facts. Ethylene is a gas known mainly for ripening fruits and for the ageing and falling of leaves, so SSC treats the statement on seed germination as the incorrect one. However, the NCERT biology book says ethylene breaks seed and bud dormancy and starts germination in peanut seeds, so the statement is not fully false. (SSC key; some sources differ.)
+
+Q 40 | pol | Judiciary & Constitutional Bodies
+Which of the following disputes falls under the Supreme Court’s exclusive original jurisdiction as per Article 131 of the Indian Constitution?
+(1) Inter-State water disputes
+(2) Election disputes of MPs and MLAs
+(3) Disputes between Centre and one or more States
+(4) Appeals against High Court decisions
+= 3
+~ Article 131 gives the Supreme Court original jurisdiction, to the exclusion of all other courts, in disputes between the Government of India and one or more States, between the Centre with some States on one side and other States on the other side, and between two or more States. Inter-State river water disputes are kept out by law made under Article 262 and go to a tribunal under the Inter-State River Water Disputes Act, 1956. Election petitions of MPs and MLAs are tried by the High Court under the Representation of the People Act, 1951. Appeals against High Court decisions come under its appellate jurisdiction, Articles 132 to 136.
+
+Q 41 | sci | Physics
+If the resistance of a conductor is doubled while keeping the potential difference across its ends constant, what will happen to the current flowing through it?
+(1) It will double
+(2) It will halve
+(3) It will remain unchanged
+(4) It will quadruple
+= 2
+~ By Ohm's law, V = I × R, so the current is I = V/R. When the potential difference V is kept constant, the current is inversely proportional to the resistance. If the resistance becomes 2R, the new current is V/(2R), which is half of the first current. For example, with 12 V and 4 ohm the current is 3 A; with 12 V and 8 ohm it is 1.5 A. The current would double only if the resistance were halved, become four times only if the resistance were made one-fourth, and stay the same only if both V and R were unchanged.
+
+Q 42 | pol | Judiciary & Constitutional Bodies
+Under Bharatiya Nagarik suraksha Samhita(BNSS), the period for default bail in minor offences is capped at?
+(1) 30 days
+(2) 45 days
+(3) 60 days
+(4) 90 days
+= 3
+~ Default bail is the right of an arrested person to get bail when the police do not finish the investigation and file the charge sheet in the time fixed by law. Under Section 187(3) of the BNSS, 2023, this limit is 90 days for offences punishable with death, life imprisonment or imprisonment of ten years or more, and 60 days for any other offence. Less serious offences fall in the second group, so the answer is 60 days. The 90 days in option 4 is for grave offences. Limits of 30 days and 45 days are not given in this sub-section. The BNSS replaced the CrPC from 1 July 2024.
+
+Q 43 | eco | Schemes & Welfare
+Which scheme promotes crop diversification through cluster-based planning?
+(1) PM-AASHA (Pradhan Mantri Annadata Aay Sanrakshan Abhiyan)
+(2) RKVY (Rashtriya Krishi Vikas Yojana)
+(3) SMAM (Sub-Mission on Agricultural Mechanization)
+(4) AIF (Agriculture Infrastructure Fund)
+= 2
+~ The Crop Diversification Programme is run as a sub-scheme of the Rashtriya Krishi Vikas Yojana (RKVY). It has worked since 2013-14 in Punjab, Haryana and western Uttar Pradesh to move land from water-hungry paddy to pulses, oilseeds, coarse cereals, nutri-cereals and cotton, and other States can also take up crop diversification under RKVY. PM-AASHA (2018) is about giving farmers assured prices through price support and price deficiency payment. SMAM helps farmers to get farm machines and supports custom hiring centres. AIF (2020) gives loans with interest help for storage, warehouses and other post-harvest facilities.
+
+Q 44 | geo | Environment & Ecology
+Read the below statements marked as Assertion (A) and Reason (R). Mark the correct options:
+Assertion (A): PM2.5 is more harmful than PM10 in AQI.
+Reason (R): PM2.5 particles are smaller and can reach deep into the lungs and bloodstream.
+(1) Both A and R are true, and R is the correct explanation of A.
+(2) Both A and R are true, but R is not the correct explanation of A.
+(3) A is true, but R is false.
+(4) A is false, but R is true.
+= 1
+~ PM2.5 means particles of 2.5 micrometres or less in diameter, and PM10 means particles of 10 micrometres or less. Both are among the pollutants counted in India's Air Quality Index. Larger particles are mostly stopped in the nose and upper air passages, but PM2.5 goes deep into the lungs and the finest part can enter the blood, which raises the risk of heart and lung disease. So A is true, R is true, and the small size given in R is exactly the reason why PM2.5 is more harmful. Hence option 1 is right and the other three options fail.
+
+Q 45 | geo | Environment & Ecology
+Which national park reported a successful tiger population rise in 2024, reaching over 150 tigers?
+(1) Ranthambore
+(2) Nagarhole National Park
+(3) Corbett
+(4) Satpura
+= 3
+~ Corbett in Uttarakhand has the largest tiger population among India's tiger reserves. The all-India tiger estimation of 2022 counted 260 tigers in it, far above the 150 mentioned in the question; the official figure is thus from the 2022 count and not from a new 2024 census. In the same count Nagarhole in Karnataka had 141 tigers, which is below 150. Ranthambore in Rajasthan and Satpura in Madhya Pradesh have much smaller numbers. Corbett is also India's oldest national park, set up in 1936 as Hailey National Park, and Project Tiger was launched from there in 1973.
+
+Q 46 | pol | Constitution & Rights
+Fill in the Blank:
+Doctrine of Severability allows the _______ part of a law to be retained.
+(1) Repealed
+(2) Inconsistent
+(3) Valid
+(4) Unconstitutional
+= 3
+~ The doctrine of severability means that when only some part of a law goes against the Constitution, the court strikes down that part alone and keeps the valid part, if the two can be separated. It comes from Article 13, which says that laws are void "to the extent of" their inconsistency with the Fundamental Rights. In A.K. Gopalan's case (1950) the Supreme Court struck down only Section 14 of the Preventive Detention Act and kept the rest. The inconsistent or unconstitutional part is the one that is removed, not retained. A repealed part has already been ended by the legislature.
+
+Q 47 | eco | Agriculture, Industry & Trade
+Read the statements carefully and choose the correct option:
+Assertion (A): Aluminium smelting is the most important metallurgical industry in India.
+Reason (R): Aluminium is used in the manufacture of aircraft, wires, and utensils.
+(1) Both A and R are true, and R is the correct explanation of A
+(2) Both A and R are true, but R is not the correct explanation of A
+(3) A is true, but R is false
+(4) A is false, but R is true
+= 4
+~ The iron and steel industry is the most important metallurgical industry in India, because its products are used by almost all other industries. The NCERT geography book calls aluminium smelting the second most important metallurgical industry, so the assertion is false. The reason is true: aluminium is light, does not rust, conducts electricity well and can be drawn and shaped easily, so it is used for aircraft, wires, utensils and packing material. As A is false and R is true, option 4 is right. Options 1, 2 and 3 all take A as true, so none of them can be correct.
+
+Q 48 | ih | Art & Culture
+Match the dance with its prime social/religious context:
+Dance – social/religious context
+1. Rauf – A. Eid & spring-wedding festivities
+2. Karma – B. Bhadra Ekadashi agrarian ritual
+3. Tamasha – C. Night-long folk-theatre in Shimga season
+4. Jhumar – D. Post-monsoon tea-garden recreations
+(1) 1-A 2-B 3-C 4-D
+(2) 1-A 2-C 3-B 4-D
+(3) 1-B 2-A 3-C 4-D
+(4) 1-A 2-B 3-D 4-C
+= 1
+~ Rauf is danced by the women of Kashmir in two facing rows at Eid, in spring and on other happy occasions (1-A). Karma is a tribal dance of Jharkhand, Chhattisgarh, Odisha and nearby areas, linked with the worship of the Karam tree on the eleventh day (Ekadashi) of the month of Bhadra for a good harvest (2-B). Tamasha is the folk theatre of Maharashtra with songs and lavani, and Shimga is the Marathi name for the Holi season (3-C). Jhumar or Jhumur is popular among the tea-garden workers of Assam (4-D). The other options interchange B, C, A or D wrongly.
+
+Q 49 | geo | World & Physical Geography
+Which pair correctly matches atmosphere layer & feature?
+(1) Troposphere - weather
+(2) Thermosphere- ozone
+(3) Mesosphere - satellites
+(4) Stratosphere - meteors
+= 1
+~ The troposphere is the lowest layer of the atmosphere, on average about 13 km high. It holds most of the air, water vapour and dust, so clouds, rain, storms and all other weather happen here. The other pairs are mixed up. The ozone layer lies in the stratosphere, not in the thermosphere. Most meteors burn up in the mesosphere, not in the stratosphere. Artificial satellites move much higher, in the thermosphere and exosphere, not in the mesosphere. The thermosphere also contains the ionosphere, which sends radio waves back to the Earth. So only option 1 is a correct pair.
+
+Q 50 | pol | Government & Parliament
+Consider the following statements:
+1. The Concurrent List allows both Centre and States to legislate.
+2. In case of conflict, State law prevails over Union law.
+Which of the above is/are correct?
+(1) Only 1
+(2) Only 2
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 1
+~ The Seventh Schedule of the Constitution has three lists: the Union List, the State List and the Concurrent List. Under Article 246 both Parliament and the State Legislatures can make laws on subjects in the Concurrent List, such as education, forests, marriage and trade unions, so statement 1 is correct. Under Article 254, if a State law on a concurrent subject conflicts with a Union law, the Union law prevails, so statement 2 is wrong. The one exception is a State law that was reserved for the President and has received his assent; it then holds in that State, but Parliament can still override it later.
+
+Q 51 | qa | Ratio, Average & Mixtures
+If p:q=4:1, find (5p+3q):(5p−3q).
+(1) 23 : 17
+(2) 17 : 23
+(3) 7 : 17
+(4) 17 : 7
+= 1
+~ In a ratio question we may put the ratio numbers themselves in place of the letters, because any common multiplier cancels at the end. Take p = 4 and q = 1. Then 5p + 3q = 5 × 4 + 3 × 1 = 23, and 5p − 3q = 5 × 4 − 3 × 1 = 17. So the required ratio is 23 : 17. The first term has the plus sign, so it must be the bigger one; 17 : 23 is only the same ratio written in the reverse order.
+
+Q 52 | qa | Number System & Simplification
+What is the value of: (√18 + √2)^2 − (√8 + √2)^2
+(1) 14
+(2) 15
+(3) 16
+(4) 17
+= 1
+~ First write every root in terms of √2. √18 = √(9 × 2) = 3√2 and √8 = √(4 × 2) = 2√2. So √18 + √2 = 3√2 + √2 = 4√2, and its square is 16 × 2 = 32. In the same way √8 + √2 = 2√2 + √2 = 3√2, and its square is 9 × 2 = 18. The required value is 32 − 18 = 14. Simplifying the roots before squaring avoids the longer expansion by (a + b)^2, which gives the same answer.
+
+Q 53 | qa | Number System & Simplification
+Simplify: (5/6 + 3/4) ÷ (7/8 − 1/3)
+(1) 38/13
+(2) 48/13
+(3) 58/13
+(4) 68/13
+= 1
+~ Solve the two brackets first. In the first bracket the LCM of 6 and 4 is 12, so 5/6 + 3/4 = 10/12 + 9/12 = 19/12. In the second bracket the LCM of 8 and 3 is 24, so 7/8 − 1/3 = 21/24 − 8/24 = 13/24. Now divide by turning the second fraction upside down: 19/12 ÷ 13/24 = 19/12 × 24/13 = (19 × 2)/13 = 38/13. This is a little less than 3, which fits 1.58 ÷ 0.54.
+
+Q 54 | qa | Ratio, Average & Mixtures
+A, B, and C invested ₹24,000, ₹36,000, and ₹40,000 respectively. A's investment was for 12 months, B's for 8 months, and C's for 6 months. The total profit is ₹50,000. What is B's share of the profit?
+(1) ₹17,647.06
+(2) ₹27,647.56
+(3) ₹23,647.46
+(4) ₹21,647.72
+= 1
+~ When the periods are different, profit is shared in the ratio of capital × time. For A it is 24,000 × 12 = 2,88,000; for B it is 36,000 × 8 = 2,88,000; for C it is 40,000 × 6 = 2,40,000. Dividing all three by 48,000 gives A : B : C = 6 : 6 : 5, a total of 17 parts. B's share is 6/17 of ₹50,000 = 3,00,000/17 = ₹17,647.06. A gets the same amount, and C gets the remaining ₹14,705.88.
+
+Q 55 | qa | Ratio, Average & Mixtures
+The average age of a committee of 9 members increases by 3 years when two men aged 42 and 44 years are replaced by two women. What is the average age of these two women?
+(1) 50.5 years
+(2) 46.5 years
+(3) 56.5 years
+(4) 60.5 years
+= 3
+~ The number of members stays 9, so if the average goes up by 3 years, the total age goes up by 9 × 3 = 27 years. The two men who left had a total age of 42 + 44 = 86 years. The two women must bring these 86 years and also the extra 27 years, so their total age is 86 + 27 = 113 years. Their average age is 113 ÷ 2 = 56.5 years. Check: the women are 113 − 86 = 27 years more in total, and 27 ÷ 9 = 3.
+
+Q 56 | qa | Ratio, Average & Mixtures
+There are 6 consecutive integers and 5 consecutive integers. The average of the 6 integers is 2 less than the average of the 5 integers. The sum of the 5 integers is 4 more than the sum of the 6 integers. Find the average of the 6 integers.
+(1) 6
+(2) 5
+(3) 4
+(4) 3
+= 1
+~ Let the average of the 6 integers be a. Then the average of the 5 integers is a + 2. Sum = number × average, so the sums are 6a and 5(a + 2). The second sum is 4 more than the first: 5(a + 2) = 6a + 4, so 5a + 10 = 6a + 4 and a = 6. Check: 6 × 6 = 36, 5 × 8 = 40, and 40 − 36 = 4. One caution: the average of 6 consecutive integers always ends in .5, so the word "consecutive" does not really fit the data here; the answer 6 comes from the averages and sums that are given, and no other option satisfies them.
+
+Q 57 | qa | Percentage, Profit & Interest
+Seventy-five percent of a number is 15 more than two-thirds of that number. Find the number.
+(1) 120
+(2) 150
+(3) 180
+(4) 210
+= 3
+~ Let the number be x. Seventy-five percent means 75/100 = 3/4, so the statement becomes 3x/4 = 2x/3 + 15. Take the x terms to one side: 3x/4 − 2x/3 = 15. The LCM of 4 and 3 is 12, so (9x − 8x)/12 = 15, that is x/12 = 15 and x = 180. Check: 75% of 180 = 135, two-thirds of 180 = 120, and 135 − 120 = 15. For 120, 150 and 210 the difference would be 10, 12.5 and 17.5.
+
+Q 58 | qa | Percentage, Profit & Interest
+A TV set is available for ₹19,650 in cash or for ₹3,100 as a cash down payment and three equal annual instalments. If the shopkeeper charges interest at the rate of 10% per annum compounded annually, calculate the amount of each instalment.
+(1) ₹ 9,655
+(2) ₹ 7,655
+(3) ₹ 6,655
+(4) ₹ 8,655
+= 3
+~ The amount left to be paid after the down payment is 19,650 − 3,100 = ₹16,550. This must equal the present value of three instalments of ₹x at 10%: x/1.1 + x/1.21 + x/1.331 = 16,550. Taking 1.331 as the common denominator, x(1.21 + 1.1 + 1)/1.331 = 16,550, so 3.31x/1.331 = 16,550. Now 16,550 ÷ 3.31 = 5,000, and x = 5,000 × 1.331 = ₹6,655. Check year by year: 18,205 − 6,655 = 11,550; 12,705 − 6,655 = 6,050; 6,050 × 1.1 = 6,655, so the loan is fully cleared.
+
+Q 59 | qa | Percentage, Profit & Interest
+A mobile phone retailer sells a phone for ₹P and earns a profit of 20%. For a special festive offer, he marks the same phone at ₹1.5P. At the offer, he provides a discount of 10%. What will be the percentage profit that he will make during the festive offer?
+(1) 26%
+(2) 56%
+(3) 62%
+(4) 60%
+= 3
+~ Take the cost price as ₹100. With a profit of 20% the usual selling price is P = ₹120. In the festive offer the marked price is 1.5P = 1.5 × 120 = ₹180. A discount of 10% on ₹180 is ₹18, so the phone is sold for 180 − 18 = ₹162. The profit is 162 − 100 = ₹62 on a cost of ₹100, that is 62%. By multipliers: 1.2 × 1.5 × 0.9 = 1.62. The profit is always counted on the cost price, not on P.
+
+Q 60 | qa | Percentage, Profit & Interest
+A gadget is sold at a 15% discount on its marked price. This sale leads to a profit of 20% on its cost price. If the profit earned is ₹450, what would have been the selling price if the gadget was sold at a 25% discount on its marked price?
+(1) ₹2,585.36
+(2) ₹1,528.24
+(3) ₹2,879.45
+(4) ₹2382.35
+= 4
+~ The profit of ₹450 is 20% of the cost price, so the cost price is 450 × 100/20 = ₹2,250. The selling price is 2,250 + 450 = ₹2,700. This is 85% of the marked price because the discount is 15%. With a 25% discount the selling price would be 75% of the same marked price. So the new selling price is 2,700 × 75/85 = 2,700 × 15/17 = 40,500/17 = ₹2,382.35 (nearly). The marked price itself is about ₹3,176.47, and it need not be worked out separately.
+
+Q 61 | qa | Time, Work, Speed & Distance
+A, B, and C can complete a certain task in 20, 30, and 60 days, respectively. How many days will it take for A to finish the work if he receives help from B and C every third day?
+(1) 15 days
+(2) 12 days
+(3) 10 days
+(4) 9 days
+= 1
+~ Let the total work be 60 units, the LCM of 20, 30 and 60. In one day A does 3 units, B does 2 units and C does 1 unit. A works alone on the first two days and does 3 + 3 = 6 units. On the third day all three work together and do 3 + 2 + 1 = 6 units. So 12 units are done in every 3 days. The whole work needs 60 ÷ 12 = 5 such rounds, that is 5 × 3 = 15 days.
+
+Q 62 | qa | Ratio, Average & Mixtures
+Two distinct grades of rice, one priced at ₹80 per kilogram and the other at ₹120 per kilogram, are amalgamated in an undisclosed proportion. The resultant blend is retailed at ₹132 per kilogram, securing a profit margin of 20% on the overall cost price. Determine the precise ratio in which the two rice varieties were intermingled.
+(1) 1 : 3
+(2) 2 : 1
+(3) 3 : 2
+(4) 4 : 1
+= 1
+~ First find the cost price of the mixture. The selling price ₹132 is 120% of the cost, so the cost is 132 × 100/120 = ₹110 per kg. Now use the rule of alligation: quantity of cheaper rice : quantity of dearer rice = (120 − 110) : (110 − 80) = 10 : 30 = 1 : 3. Check: 1 kg at ₹80 and 3 kg at ₹120 cost 80 + 360 = ₹440 for 4 kg, which is ₹110 per kg. The mean price is nearer to ₹120, so the dearer rice must be more.
+
+Q 63 | qa | Time, Work, Speed & Distance
+The ratio of the speeds of a car and a bus is 3 : 4. If the bus covers a distance of 320 km in 4 hours, what is the speed of the car in km/h?
+(1) 60 km/h
+(2) 75 km/h
+(3) 80 km/h
+(4) 90 km/h
+= 1
+~ Speed = distance ÷ time, so the speed of the bus is 320 ÷ 4 = 80 km/h. The ratio of the speeds of the car and the bus is 3 : 4, so 4 parts are equal to 80 km/h and 1 part is 20 km/h. The speed of the car is 3 parts = 3 × 20 = 60 km/h. Notice the order in the ratio: the car comes first with 3, so it is slower than the bus. The option 80 km/h is the speed of the bus, not of the car.
+
+Q 64 | qa | Percentage, Profit & Interest
+An individual invested certain amounts in three different schemes P, Q, and R at simple interest rates of 7% p.a., 9% p.a., and 11% p.a. respectively. If the total interest accrued in one year was ₹2520 and the amount invested in Scheme R was 250% of the amount invested in Scheme P and 300% of the amount invested in Scheme Q, what was the amount invested in Scheme P?
+(1) ₹5000
+(2) ₹5500
+(3) ₹6000
+(4) ₹6500
+= 3
+~ R = 250% of P means R = 5P/2, and R = 300% of Q means R = 3Q. To avoid fractions let R = 15x; then P = 15x × 2/5 = 6x and Q = 15x ÷ 3 = 5x. The interest for one year is 7% of 6x + 9% of 5x + 11% of 15x = (42x + 45x + 165x)/100 = 252x/100. This is equal to ₹2,520, so x = 1,000. The amount in Scheme P is 6x = ₹6,000. Check: 420 on P, 450 on Q (₹5,000) and 1,650 on R (₹15,000) add up to ₹2,520.
+
+Q 65 | qa | Trigonometry & Heights
+A tower stands 50 meters tall. From its peak, the angles of depression to the top and bottom of a nearby building are measured at 30° and 45°, respectively. Determine the approximate height of the building as well as the horizontal distance separating the tower from the building.
+(1) height = 21 m, distance = 50 m
+(2) height = 25 m, distance = 25 m
+(3) height = 28 m, distance = 15 m
+(4) height = 18 m, distance = 15 m
+= 1
+~ Let the horizontal distance be d. The bottom of the building is seen at an angle of depression of 45°, so tan 45° = 50/d, which gives d = 50 m. The top of the building is seen at 30°. If the tower top is higher than the building top by x, then tan 30° = x/50, so x = 50/√3 = 28.87 m (nearly). The height of the building is 50 − 28.87 = 21.13 m, about 21 m. So the height is 21 m and the distance is 50 m. The number 28 in option 3 is the difference of the heights, not the height of the building.
+
+Q 66 | qa | Mensuration
+A sphere is melted and recast into 8 identical cones, each with radius 3 cm and height 4 cm. What was the radius of the original sphere?
+(1) 4.16 cm
+(2) 5.28 cm
+(3) 6.54 cm
+(4) 7.56 cm
+= 1
+~ When a solid is melted and recast, its volume does not change. The volume of one cone is (1/3)πr^2h = (1/3) × π × 9 × 4 = 12π cubic cm, so 8 cones have 96π cubic cm. If the radius of the sphere is R, then (4/3)πR^3 = 96π. This gives R^3 = 96 × 3/4 = 72. Now 4^3 = 64 and 5^3 = 125, so R is a little more than 4; the cube root of 72 is about 4.16 cm. The other options are all bigger than 5, whose cube is already more than 72.
+
+Q 67 | qa | Geometry
+The area of a regular hexagon is made of how many equilateral triangles?
+(1) 3
+(2) 4
+(3) 5
+(4) 6
+= 4
+~ Join the centre of a regular hexagon to its 6 vertices. The full angle of 360° at the centre is divided into 6 equal angles of 60° each. In every triangle the two sides from the centre are equal, so the other two angles are also 60° each, and the triangle is equilateral with the same side a as the hexagon. So the hexagon is made of 6 equal equilateral triangles. This is why its area is 6 × (√3/4)a^2 = (3√3/2)a^2, a formula that is often asked in the examination.
+
+Q 68 | qa | Mensuration
+A circular fountain with a radius of 7 m is encircled by a grass bed that is 3.5 m wide. Determine the ratio of the area of the grass bed to the area of the fountain.
+(1) 3:2
+(2) 2:1
+(3) 5:4
+(4) 4:1
+= 3
+~ The grass bed is a ring around the fountain. The inner radius is 7 m and the outer radius is 7 + 3.5 = 10.5 m. The radii are in the ratio 10.5 : 7 = 3 : 2, so the areas of the big circle and the fountain are in the ratio 9 : 4. The area of the grass bed is the big circle minus the fountain, 9 − 4 = 5 parts. So grass bed : fountain = 5 : 4. By direct working, π(110.25 − 49) : 49π = 61.25 : 49 = 1.25 : 1 = 5 : 4. The ratio 3 : 2 is only the ratio of the radii.
+
+Q 69 | qa | Mensuration
+A tent designed as a triangular prism features a triangular base with an area of 20 m^2 and a height of 6 m. What is the volume of this tent?
+(1) 100 m^3
+(2) 120 m^3
+(3) 130 m^3
+(4) 140 m^3
+= 2
+~ The volume of any prism is the area of its base multiplied by its height (the distance between the two equal ends). Here the triangular base has an area of 20 m^2 and the height of the prism is 6 m. So the volume = 20 × 6 = 120 m^3. There is no factor of 1/3 here; that factor is used for a pyramid or a cone, which comes to a point. There is also no need to use 1/2, because the area of the triangle is already given.
+
+Q 70 | qa | Algebra
+Which line has slope −1 and passes through (2,3)?
+(1) y = −x + 5
+(2) y = x + 5
+(3) y = 5x + 2
+(4) y = −5x + 2
+= 1
+~ A line with slope m through the point (x1, y1) is y − y1 = m(x − x1). Put m = −1 and the point (2, 3): y − 3 = −1(x − 2), so y − 3 = −x + 2 and y = −x + 5. Check: for x = 2, y = −2 + 5 = 3, which is correct. In the form y = mx + c the number with x is the slope. So the slopes of the other lines are 1, 5 and −5, and none of them has slope −1.
+
+Q 71 | qa | Number System & Simplification
+Simplify:
+√45 + √20 − √5.
+(1) 4√5
+(2) 6√5
+(3) 8√5
+(4) 7√5
+= 1
+~ Take the perfect squares out of the roots so that all terms have √5. √45 = √(9 × 5) = 3√5 and √20 = √(4 × 5) = 2√5. Now the expression is 3√5 + 2√5 − √5. These are like surds, so only the numbers in front are added and subtracted: 3 + 2 − 1 = 4. The answer is 4√5, which is about 8.94. If the last term is added by mistake instead of being subtracted, we get the wrong option 6√5.
+
+Q 72 | qa | Geometry
+Three non-overlapping, non-touching circles are drawn in a plane. What is the maximum number of distinct common tangents that can be drawn to them in total?
+(1) 17
+(2) 16
+(3) 9
+(4) 12
+= 4
+~ Two circles that lie outside each other and do not touch have 4 common tangents: 2 direct (external) tangents and 2 transverse (internal) tangents. From three circles we can choose a pair in 3 ways (first and second, second and third, first and third). So the maximum number of common tangents, counted pair by pair, is 3 × 4 = 12. This maximum comes when no line is a tangent to all three circles at the same time. The answer 9 would mean 3 tangents for each pair, and that happens only when the circles touch each other externally.
+
+Q 73 | qa | Geometry
+In a circle, chord AB and chord CD intersect at E such that AE : EB = 2 : 3 and CE : ED = 5 : 2. If AB = x and CD = y, which of the following is true?
+(1) x^2/y^2 = 15/16
+(2) x/y = 6/15
+(3) x/y = 10/9
+(4) x^2/y^2 = 125/147
+= 4
+~ When two chords cut each other inside a circle, AE × EB = CE × ED. AB = x is divided in the ratio 2 : 3, so AE = 2x/5 and EB = 3x/5. CD = y is divided in the ratio 5 : 2, so CE = 5y/7 and ED = 2y/7. Therefore (2x/5)(3x/5) = (5y/7)(2y/7), that is 6x^2/25 = 10y^2/49. So x^2/y^2 = (10 × 25)/(49 × 6) = 250/294 = 125/147. The other options do not satisfy the intersecting chords rule.
+
+Q 74 | qa | Mensuration
+A chord in a circle with radius 10 cm subtends an angle of 90° at the center. What is the area of the minor segment?
+(1) (25π−50) sq. cm
+(2) (50π−25) sq. cm
+(3) (50π−50) sq. cm
+(4) (100π−50) sq. cm
+= 1
+~ The minor segment is the part between the chord and the smaller arc. Its area = area of the sector − area of the triangle made by the chord and the two radii. The sector has an angle of 90°, one-fourth of the circle, so its area is (90/360) × π × 10^2 = 25π sq. cm. The triangle is right-angled at the centre with both sides 10 cm, so its area is (1/2) × 10 × 10 = 50 sq. cm. The area of the minor segment is (25π − 50) sq. cm, about 28.5 sq. cm.
+
+Q 75 | qa | Number System & Simplification
+Evaluate: (0.05^3 + 0.01^3) ÷ (0.25^3 + 0.05^3)
+(1) 0.008
+(2) 0.004
+(3) 0.006
+(4) 0.002
+= 1
+~ Look for a link between the two brackets. In the second bracket each number is 5 times the matching number in the first: 0.25 = 5 × 0.05 and 0.05 = 5 × 0.01. So 0.25^3 + 0.05^3 = 5^3 × (0.05^3 + 0.01^3) = 125 × (0.05^3 + 0.01^3). The common bracket cancels and the value is 1/125 = 0.008. Direct check: the first bracket is 0.000125 + 0.000001 = 0.000126, the second is 0.015625 + 0.000125 = 0.01575, and 0.000126 ÷ 0.01575 = 0.008.
+
+Q 76 | eng | Vocabulary
+Select the most appropriate synonym of the given word: GARRULOUS
+(1) Talkative
+(2) Reserved
+(3) Silent
+(4) Listen
+= 1
+~ 'Garrulous' describes a person who talks too much, especially about unimportant things, so its synonym is 'talkative'. Example: 'The garrulous old man kept the whole compartment awake.' 'Reserved' means slow to show feelings or speak, and 'silent' means not speaking at all, so both are opposites of garrulous. 'Listen' is a verb meaning to pay attention to a sound; it is not even an adjective, so it cannot replace garrulous. Other words with the same sense are loquacious, chatty and voluble, while taciturn and reticent are common antonyms.
+
+Q 77 | eng | Vocabulary
+Select the most appropriate antonym of the given word. Incessant
+(1) Constant
+(2) Ceaseless
+(3) Intermittent
+(4) Perpetual
+= 3
+~ 'Incessant' means going on without any pause, as in 'incessant rain'. Its opposite is 'intermittent', which means stopping and starting again at intervals, as in 'intermittent showers'. 'Constant' (happening all the time), 'ceaseless' (without end) and 'perpetual' (continuing for ever or without a break) all carry the same idea as incessant, so they are synonyms and not antonyms. A quick way to remember the word is to break it up: 'in-' means not and the second part is related to 'cease', to stop, so incessant is 'not stopping'.
+
+Q 78 | eng | Vocabulary
+Select the most appropriate antonym of the given word. Piquant
+(1) Bland
+(2) Spicy
+(3) Zesty
+(4) Tart
+= 1
+~ 'Piquant' describes food that has a pleasantly sharp or spicy taste, and by extension anything that is interesting and exciting, as in 'a piquant sauce' or 'a piquant remark'. The opposite is 'bland', which means having little taste or being dull. 'Spicy' (strongly flavoured with spices), 'zesty' (full of sharp, lively flavour) and 'tart' (sharp or sour in taste) all describe a strong taste, so they are close to piquant in meaning and cannot be its antonym.
+
+Q 79 | eng | Idioms & One-word Substitution
+Choose the correct meaning of idiom:
+Carry coals to Newcastle
+(1) Provide something where it is already abundant
+(2) Seek advice from experts
+(3) Complain without cause
+(4) Travel without direction
+= 1
+~ To 'carry coals to Newcastle' means to take something to a place where there is already plenty of it, so the effort is pointless. Newcastle upon Tyne in north-east England was a famous centre of the coal trade, so nobody needed to bring coal there. Example: 'Selling apples in Shimla is like carrying coals to Newcastle.' A similar Hindi saying is 'ulte baans Bareilly ko'. The idiom has nothing to do with asking experts for advice, complaining without a reason or travelling without a direction.
+
+Q 80 | eng | Idioms & One-word Substitution
+Choose the correct meaning of idiom:
+Toe the line
+(1) Follow the leader physically
+(2) Join the military
+(3) Obey rules or authority exactly
+(4) Oppose popular opinion
+= 3
+~ To 'toe the line' means to obey the rules or do what those in authority say, often without agreeing with them. The picture behind it is of people standing with their toes exactly on a marked line, as at the start of a race. Example: 'Members who refused to toe the party line were removed.' It does not mean walking behind a leader or joining the army, which are literal guesses. 'Oppose popular opinion' is close to the reverse, because a person who toes the line does not resist. Note the spelling: it is 'toe', not 'tow'.
+
+Q 81 | eng | Spelling
+Which is the correct spelling of a word meaning 'self-rule'?
+(1) Autonomy
+(2) Autonamy
+(3) Autonommy
+(4) Autonaumy
+= 1
+~ The correct spelling is 'autonomy' (a-u-t-o-n-o-m-y), which means self-government or the freedom to take one's own decisions, as in 'The state demanded more autonomy.' It comes from the Greek words autos, 'self', and nomos, 'law'. Remembering 'nomos' helps with the spelling, because the letter after 'n' must be 'o' and there is only one 'm'. 'Autonamy' uses 'a' in place of 'o', 'Autonommy' doubles the 'm', and 'Autonaumy' has 'au' in the third syllable, so all three are misspelt. The adjective is 'autonomous'.
+
+Q 82 | eng | Spelling
+Spot the correct spelling of a 24-hour biological cycle.
+(1) Circadion
+(2) Circadian
+(3) Circadien
+(4) Circadijan
+= 2
+~ The correct spelling is 'circadian' (c-i-r-c-a-d-i-a-n). It describes natural processes in living things that repeat about every 24 hours, such as the cycle of sleeping and waking, which is called the circadian rhythm. The word is formed from the Latin circa, 'about', and dies, 'day'. It ends in '-ian', like 'guardian' and 'comedian'. 'Circadion' ends wrongly in '-ion', 'Circadien' ends wrongly in '-ien', and 'Circadijan' has an extra 'j', so none of these is an English word.
+
+Q 83 | eng | Idioms & One-word Substitution
+Choose the correct one-word substitute for: 'Something that is impossible to be read'.
+(1) Illegible
+(2) Decipherable
+(3) Invisible
+(4) Unutterable
+= 1
+~ 'Illegible' means not clear enough to be read, usually because of bad handwriting or damaged print, as in 'The doctor's note was illegible.' It is the prefix 'il-' (not) added to 'legible' (able to be read). 'Decipherable' means that it can be read or worked out, which is the opposite. 'Invisible' means that it cannot be seen, and 'unutterable' means that it cannot be expressed in words. Do not confuse illegible with 'ineligible', which means not qualified for something.
+
+Q 84 | eng | Idioms & One-word Substitution
+Choose the correct one-word substitute for: 'A deep and seemingly bottomless chasm'.
+(1) Crevasse
+(2) Crater
+(3) Abyss
+(4) Gorge
+= 3
+~ An 'abyss' is a hole or chasm so deep that it seems to have no bottom. The word comes from a Greek word meaning 'bottomless', which matches the definition exactly. It is also used figuratively, as in 'an abyss of despair'. A 'crevasse' is a deep open crack, especially in a glacier. A 'crater' is a bowl-shaped hollow, such as the mouth of a volcano or the hole made by a meteorite or a bomb. A 'gorge' is a narrow valley with steep sides, usually with a river. All these have a bottom, so abyss is the answer.
+
+Q 85 | eng | Fill in the Blanks & Cloze Test
+Choose the correct phrasal verb:
+The scientist was unable to _______ a definitive conclusion from the data.
+(1) draw out
+(2) bring up
+(3) make over
+(4) arrive at
+= 4
+~ The usual expression is 'arrive at a conclusion', which means to reach a decision or result after thinking about the facts. So the sentence reads: 'The scientist was unable to arrive at a definitive conclusion from the data.' We also say 'draw a conclusion', but without 'out'; 'draw out' means to make something last longer or to encourage a shy person to talk. 'Bring up' means to raise a child or mention a topic. 'Make over' means to transfer ownership or change the look of something. None of these three goes with 'conclusion'.
+
+Q 86 | eng | Fill in the Blanks & Cloze Test
+Select the correct option:
+He spoke so _______ that even abstruse theories seemed digestible.
+(1) lucid
+(2) lucidly
+(3) lucidity
+(4) lucidness
+= 2
+~ The blank tells us how he spoke, so it must be filled by an adverb that modifies the verb 'spoke'. 'Lucidly' is the adverb and means in a clear way that is easy to understand. The structure is 'so + adverb + that', which shows a result: he spoke so clearly that even abstruse (difficult to understand) theories seemed easy. 'Lucid' is an adjective and would need a noun or a linking verb, as in 'His speech was lucid.' 'Lucidity' and 'lucidness' are nouns, and a noun cannot follow 'spoke so' here.
+
+Q 87 | eng | Error Spotting & Sentence Improvement
+Find the part of the sentence that contains an error:
+It was the misalignment between projected and actual data (1)/ that cast doubt not only on the calculations (2)/ but also on the assumptions that (3)/ underlied the funding strategy. (4)
+(1) (1)
+(2) (2)
+(3) (3)
+(4) (4)
+= 4
+~ The error is in part (4). The verb 'underlie' (to be the basis of something) is formed from 'lie', so its forms are underlie, underlay, underlain, just like lie, lay, lain. 'Underlied' is not a word. The corrected part is 'underlay the funding strategy'. The other parts are right: 'It was ... that' is a correct emphatic structure, 'between projected and actual data' is a proper pair, 'cast' stays the same in the past tense, and 'not only on ... but also on' is parallel, with the preposition 'on' in both halves.
+
+Q 88 | eng | Voice & Narration
+Change the following from active to passive:
+Someone must have tampered with the encryption keys.
+(1) The encryption keys must have been tampered with.
+(2) The encryption keys must have tampered by someone.
+(3) The encryption keys must be tampered with by someone.
+(4) The encryption keys must had been tampered with.
+= 1
+~ For a modal perfect the passive pattern is: active 'must have + past participle' becomes 'must have been + past participle'. The object 'the encryption keys' becomes the subject, and the preposition 'with' stays because 'tamper with' is one unit. The doer 'someone' is vague, so 'by someone' is usually dropped. This gives 'The encryption keys must have been tampered with.' Option 2 leaves out 'been' and 'with'. Option 3 uses 'must be tampered', which loses the past meaning. Option 4 has 'must had', which is wrong because a modal is followed by the base form 'have'.
+
+Q 89 | eng | Vocabulary
+Select the sentence containing the homonym of the highlighted word:
+The artisan engraved a 'cartouche' around the royal name.
+(1) The papyrus bore a golden cartouche of the pharaoh.
+(2) The Egyptian cartouche encircled each hieroglyph name.
+(3) The archaeologist uncovered a silver cartouche.
+(4) The sculptor carved a cartouche of floral motifs for the ceiling.
+= 4
+~ Here 'homonym' means the same word used in a different meaning. In the given sentence 'cartouche' is the oval frame that ancient Egyptians drew around the name of a king or queen. In option 4 it means something else: a decorative carved panel or scroll-shaped ornament in architecture, here one of flowers on a ceiling. Options 1 and 2 clearly speak of the Egyptian name frame, through the words 'pharaoh' and 'hieroglyph', and option 3, with an archaeologist finding it, points to the same ancient object. So option 4 is the only one with a different sense. Strictly, these are two related senses of one word.
+
+Q 90 | eng | Voice & Narration
+Convert the sentence provided below from its passive voice structure to an active voice structure:
+A solution has been suggested by the team to resolve the issue.
+(1) The team had suggested a solution to resolve the issue.
+(2) The team was suggesting a solution to resolve the issue.
+(3) The team suggested a solution to resolve the issue.
+(4) The team has suggested a solution to resolve the issue.
+= 4
+~ The passive verb 'has been suggested' is in the present perfect tense, and the tense must not change when the voice changes. The doer 'the team' becomes the subject, 'a solution' becomes the object, and 'has been suggested' becomes 'has suggested'. So we get 'The team has suggested a solution to resolve the issue.' Option 1 uses the past perfect 'had suggested', whose passive is 'had been suggested'. Option 2 uses the past continuous, whose passive is 'was being suggested'. Option 3 uses the simple past, whose passive is 'was suggested'. All three change the tense, so they are wrong.
+
+Q 91 | eng | Error Spotting & Sentence Improvement
+Choose the most suitable option to replace the highlighted part of the sentence:
+She 'told to me' the news.
+(1) told me
+(2) told for me
+(3) said to me
+(4) has told to me
+= 1
+~ The verb 'tell' takes the person directly after it as an object, without 'to': tell someone something. So the correct sentence is 'She told me the news.' If the thing comes first, 'to' is used before the person: 'She told the news to me.' 'Told for me' is wrong because 'for' does not go with the listener here. 'Said to me' needs the preposition, but 'She said to me the news' is not natural English, since 'say' is normally followed by the words spoken. 'Has told to me' repeats the same mistake of 'to' after 'told'.
+
+Q 92 | eng | Error Spotting & Sentence Improvement
+Choose the most suitable option to replace the highlighted part of the sentence:
+Neither of the options 'are suitable for this task.'
+(1) is suitable to the task
+(2) is suitable for this task
+(3) were suitable in this task
+(4) is suitable at this task
+= 2
+~ 'Neither of' is followed by a plural noun, but the subject is the singular word 'neither' (not one and not the other), so formal grammar needs a singular verb: 'Neither of the options is suitable for this task.' The adjective 'suitable' takes the preposition 'for' when we speak of a purpose or job. Option 1 has the right verb but uses 'to' and also changes 'this' to 'the'. Option 3 keeps a plural verb, changes the tense and uses 'in'. Option 4 uses 'at', which does not go with 'suitable'. Only option 2 corrects the verb and keeps the rest unchanged.
+
+Q 93 | eng | Reading Comprehension
+Read the following passage and answer the questions based on the passage :
+Democracy is frequently extolled as the political system that best guarantees individual liberty. Enshrined in constitutional rights and protected by the rule of law, freedom of speech, association, religion, and conscience are regarded as hallmarks of democratic governance. However, what is less frequently acknowledged—but equally vital—is the reciprocal pillar of responsibility without which such freedoms can degenerate into chaos, polarization, or authoritarian backlashes. Freedom in a democracy is not absolute; it exists within a framework of mutual restraint and civic discipline. The right to express dissent, for instance, is foundational. Yet when freedom of expression is weaponized to disseminate hate speech, misinformation, or seditious propaganda, it ceases to serve the democratic cause. Responsibility thus entails a conscious engagement with the implications of one's actions—not just their legality, but their ethical and civic consequences. The challenge lies in reconciling liberty with accountability in pluralistic societies. With diverse cultural, ideological, and economic constituencies, democracies are inherently sites of contention. In such contexts, responsibility demands more than legal compliance—it requires empathy, critical thinking, and a commitment to collective well-being. A citizen's right to protest, for example, must be exercised with awareness of public order and respect for differing viewpoints. Similarly, the freedom to vote must be matched by an obligation to make informed choices, unswayed by populism, prejudice, or manipulation. The tension between freedom and responsibility is perhaps most visible during moments of crisis—be it a pandemic, a communal riot, or a constitutional standoff. In such times, the temptation to prioritize personal liberty at the cost of collective safety can prove fatal. Refusal to wear masks during a health emergency or the viral spread of unverified news during civil unrest exemplify how unbridled freedom can undermine democratic resilience. Moreover, democracy itself is not self-sustaining; it requires vigilant citizens who recognize that rights are not entitlements in perpetuity, but privileges preserved through active participation. When freedom is divorced from responsibility, democratic institutions become vulnerable to erosion—from within. Demagogues often rise not solely because of state failure, but due to civic apathy or irresponsible use of democratic freedoms by the populace itself. Therefore, in any functioning democracy, freedom and responsibility are not opposing forces but mutually reinforcing imperatives. The preservation of liberty necessitates a citizenry capable of ethical judgment, informed debate, and constructive dissent. In the absence of responsibility, freedom risks transforming from a catalyst of justice into a vehicle of division. Democracy survives not just through the laws it enacts, but through the civic virtues its citizens embody.
+According to the passage, what happens when freedom is exercised without responsibility?
+(1) It enhances legal systems
+(2) It strengthens civic unity
+(3) It leads to misuse and societal harm
+(4) It guarantees better governance
+= 3
+~ The passage says that without responsibility 'such freedoms can degenerate into chaos, polarization, or authoritarian backlashes'. It gives examples of misuse: hate speech, misinformation, refusal to wear masks in a health emergency and the spread of unverified news. Near the end it adds that in the absence of responsibility freedom risks becoming 'a vehicle of division'. All this amounts to misuse and harm to society, which is option 3. The passage never says that such freedom improves the legal system or governance; it says institutions become 'vulnerable to erosion'. Option 2 is the opposite of the text, because division is the reverse of civic unity.
+
+Q 94 | eng | Reading Comprehension
+Read the following passage and answer the questions based on the passage :
+Democracy is frequently extolled as the political system that best guarantees individual liberty. Enshrined in constitutional rights and protected by the rule of law, freedom of speech, association, religion, and conscience are regarded as hallmarks of democratic governance. However, what is less frequently acknowledged—but equally vital—is the reciprocal pillar of responsibility without which such freedoms can degenerate into chaos, polarization, or authoritarian backlashes. Freedom in a democracy is not absolute; it exists within a framework of mutual restraint and civic discipline. The right to express dissent, for instance, is foundational. Yet when freedom of expression is weaponized to disseminate hate speech, misinformation, or seditious propaganda, it ceases to serve the democratic cause. Responsibility thus entails a conscious engagement with the implications of one's actions—not just their legality, but their ethical and civic consequences. The challenge lies in reconciling liberty with accountability in pluralistic societies. With diverse cultural, ideological, and economic constituencies, democracies are inherently sites of contention. In such contexts, responsibility demands more than legal compliance—it requires empathy, critical thinking, and a commitment to collective well-being. A citizen's right to protest, for example, must be exercised with awareness of public order and respect for differing viewpoints. Similarly, the freedom to vote must be matched by an obligation to make informed choices, unswayed by populism, prejudice, or manipulation. The tension between freedom and responsibility is perhaps most visible during moments of crisis—be it a pandemic, a communal riot, or a constitutional standoff. In such times, the temptation to prioritize personal liberty at the cost of collective safety can prove fatal. Refusal to wear masks during a health emergency or the viral spread of unverified news during civil unrest exemplify how unbridled freedom can undermine democratic resilience. Moreover, democracy itself is not self-sustaining; it requires vigilant citizens who recognize that rights are not entitlements in perpetuity, but privileges preserved through active participation. When freedom is divorced from responsibility, democratic institutions become vulnerable to erosion—from within. Demagogues often rise not solely because of state failure, but due to civic apathy or irresponsible use of democratic freedoms by the populace itself. Therefore, in any functioning democracy, freedom and responsibility are not opposing forces but mutually reinforcing imperatives. The preservation of liberty necessitates a citizenry capable of ethical judgment, informed debate, and constructive dissent. In the absence of responsibility, freedom risks transforming from a catalyst of justice into a vehicle of division. Democracy survives not just through the laws it enacts, but through the civic virtues its citizens embody.
+Why does the author mention protests and voting as examples?
+(1) To criticize public participation
+(2) To show areas where freedom and responsibility must coexist
+(3) To promote legal reforms
+(4) To support authoritarian models
+= 2
+~ The passage says that the right to protest 'must be exercised with awareness of public order and respect for differing viewpoints', and that the freedom to vote 'must be matched by an obligation to make informed choices'. In both cases a freedom is paired with a duty, so the examples show where freedom and responsibility must go together, which is option 2. The author does not criticize public participation; in fact the passage says rights are preserved 'through active participation'. No change in the law is proposed, so option 3 is out. Authoritarian backlash is named as a danger, so option 4 is against the text.
+
+Q 95 | eng | Reading Comprehension
+Read the following passage and answer the questions based on the passage :
+Democracy is frequently extolled as the political system that best guarantees individual liberty. Enshrined in constitutional rights and protected by the rule of law, freedom of speech, association, religion, and conscience are regarded as hallmarks of democratic governance. However, what is less frequently acknowledged—but equally vital—is the reciprocal pillar of responsibility without which such freedoms can degenerate into chaos, polarization, or authoritarian backlashes. Freedom in a democracy is not absolute; it exists within a framework of mutual restraint and civic discipline. The right to express dissent, for instance, is foundational. Yet when freedom of expression is weaponized to disseminate hate speech, misinformation, or seditious propaganda, it ceases to serve the democratic cause. Responsibility thus entails a conscious engagement with the implications of one's actions—not just their legality, but their ethical and civic consequences. The challenge lies in reconciling liberty with accountability in pluralistic societies. With diverse cultural, ideological, and economic constituencies, democracies are inherently sites of contention. In such contexts, responsibility demands more than legal compliance—it requires empathy, critical thinking, and a commitment to collective well-being. A citizen's right to protest, for example, must be exercised with awareness of public order and respect for differing viewpoints. Similarly, the freedom to vote must be matched by an obligation to make informed choices, unswayed by populism, prejudice, or manipulation. The tension between freedom and responsibility is perhaps most visible during moments of crisis—be it a pandemic, a communal riot, or a constitutional standoff. In such times, the temptation to prioritize personal liberty at the cost of collective safety can prove fatal. Refusal to wear masks during a health emergency or the viral spread of unverified news during civil unrest exemplify how unbridled freedom can undermine democratic resilience. Moreover, democracy itself is not self-sustaining; it requires vigilant citizens who recognize that rights are not entitlements in perpetuity, but privileges preserved through active participation. When freedom is divorced from responsibility, democratic institutions become vulnerable to erosion—from within. Demagogues often rise not solely because of state failure, but due to civic apathy or irresponsible use of democratic freedoms by the populace itself. Therefore, in any functioning democracy, freedom and responsibility are not opposing forces but mutually reinforcing imperatives. The preservation of liberty necessitates a citizenry capable of ethical judgment, informed debate, and constructive dissent. In the absence of responsibility, freedom risks transforming from a catalyst of justice into a vehicle of division. Democracy survives not just through the laws it enacts, but through the civic virtues its citizens embody.
+What is implied about the relationship between citizens and democratic institutions?
+(1) Citizens cannot influence institutions
+(2) Institutions are entirely self-preserving
+(3) Citizens play an active role in sustaining democracy
+(4) Democratic institutions should restrict citizens' rights
+= 3
+~ The passage says 'democracy itself is not self-sustaining; it requires vigilant citizens' and that rights are 'preserved through active participation'. The last line adds that democracy survives also 'through the civic virtues its citizens embody'. So citizens have an active part in keeping democracy alive, which is option 3. Option 1 is wrong because the passage says careless citizens can weaken institutions from within, which shows that they do influence them. Option 2 directly contradicts 'not self-sustaining'. Option 4 is not suggested anywhere: the author asks citizens to restrain themselves and act responsibly, not institutions to cut down their rights.
+
+Q 96 | eng | Reading Comprehension
+Read the following passage and answer the questions based on the passage :
+Democracy is frequently extolled as the political system that best guarantees individual liberty. Enshrined in constitutional rights and protected by the rule of law, freedom of speech, association, religion, and conscience are regarded as hallmarks of democratic governance. However, what is less frequently acknowledged—but equally vital—is the reciprocal pillar of responsibility without which such freedoms can degenerate into chaos, polarization, or authoritarian backlashes. Freedom in a democracy is not absolute; it exists within a framework of mutual restraint and civic discipline. The right to express dissent, for instance, is foundational. Yet when freedom of expression is weaponized to disseminate hate speech, misinformation, or seditious propaganda, it ceases to serve the democratic cause. Responsibility thus entails a conscious engagement with the implications of one's actions—not just their legality, but their ethical and civic consequences. The challenge lies in reconciling liberty with accountability in pluralistic societies. With diverse cultural, ideological, and economic constituencies, democracies are inherently sites of contention. In such contexts, responsibility demands more than legal compliance—it requires empathy, critical thinking, and a commitment to collective well-being. A citizen's right to protest, for example, must be exercised with awareness of public order and respect for differing viewpoints. Similarly, the freedom to vote must be matched by an obligation to make informed choices, unswayed by populism, prejudice, or manipulation. The tension between freedom and responsibility is perhaps most visible during moments of crisis—be it a pandemic, a communal riot, or a constitutional standoff. In such times, the temptation to prioritize personal liberty at the cost of collective safety can prove fatal. Refusal to wear masks during a health emergency or the viral spread of unverified news during civil unrest exemplify how unbridled freedom can undermine democratic resilience. Moreover, democracy itself is not self-sustaining; it requires vigilant citizens who recognize that rights are not entitlements in perpetuity, but privileges preserved through active participation. When freedom is divorced from responsibility, democratic institutions become vulnerable to erosion—from within. Demagogues often rise not solely because of state failure, but due to civic apathy or irresponsible use of democratic freedoms by the populace itself. Therefore, in any functioning democracy, freedom and responsibility are not opposing forces but mutually reinforcing imperatives. The preservation of liberty necessitates a citizenry capable of ethical judgment, informed debate, and constructive dissent. In the absence of responsibility, freedom risks transforming from a catalyst of justice into a vehicle of division. Democracy survives not just through the laws it enacts, but through the civic virtues its citizens embody.
+How does the passage describe the impact of crises on freedom in democracies?
+(1) Crises validate unlimited liberty
+(2) Crises show the need for absolute state control
+(3) Crises reveal the dangers of unregulated freedom
+(4) Crises diminish the value of rights
+= 3
+~ The passage says the tension between freedom and responsibility is 'most visible during moments of crisis', such as a pandemic, a communal riot or a constitutional standoff. It then warns that putting personal liberty above collective safety 'can prove fatal', and that refusing masks or spreading unverified news shows 'how unbridled freedom can undermine democratic resilience'. 'Unbridled' means uncontrolled, so crises reveal the dangers of unregulated freedom, option 3. Option 1 says the reverse. Option 2 goes too far, because the author asks for responsible citizens and not for total state control. Option 4 is not stated; rights stay valuable but must be used with care.
+
+Q 97 | eng | Reading Comprehension
+Read the following passage and answer the questions based on the passage :
+Democracy is frequently extolled as the political system that best guarantees individual liberty. Enshrined in constitutional rights and protected by the rule of law, freedom of speech, association, religion, and conscience are regarded as hallmarks of democratic governance. However, what is less frequently acknowledged—but equally vital—is the reciprocal pillar of responsibility without which such freedoms can degenerate into chaos, polarization, or authoritarian backlashes. Freedom in a democracy is not absolute; it exists within a framework of mutual restraint and civic discipline. The right to express dissent, for instance, is foundational. Yet when freedom of expression is weaponized to disseminate hate speech, misinformation, or seditious propaganda, it ceases to serve the democratic cause. Responsibility thus entails a conscious engagement with the implications of one's actions—not just their legality, but their ethical and civic consequences. The challenge lies in reconciling liberty with accountability in pluralistic societies. With diverse cultural, ideological, and economic constituencies, democracies are inherently sites of contention. In such contexts, responsibility demands more than legal compliance—it requires empathy, critical thinking, and a commitment to collective well-being. A citizen's right to protest, for example, must be exercised with awareness of public order and respect for differing viewpoints. Similarly, the freedom to vote must be matched by an obligation to make informed choices, unswayed by populism, prejudice, or manipulation. The tension between freedom and responsibility is perhaps most visible during moments of crisis—be it a pandemic, a communal riot, or a constitutional standoff. In such times, the temptation to prioritize personal liberty at the cost of collective safety can prove fatal. Refusal to wear masks during a health emergency or the viral spread of unverified news during civil unrest exemplify how unbridled freedom can undermine democratic resilience. Moreover, democracy itself is not self-sustaining; it requires vigilant citizens who recognize that rights are not entitlements in perpetuity, but privileges preserved through active participation. When freedom is divorced from responsibility, democratic institutions become vulnerable to erosion—from within. Demagogues often rise not solely because of state failure, but due to civic apathy or irresponsible use of democratic freedoms by the populace itself. Therefore, in any functioning democracy, freedom and responsibility are not opposing forces but mutually reinforcing imperatives. The preservation of liberty necessitates a citizenry capable of ethical judgment, informed debate, and constructive dissent. In the absence of responsibility, freedom risks transforming from a catalyst of justice into a vehicle of division. Democracy survives not just through the laws it enacts, but through the civic virtues its citizens embody.
+What tone best describes the author's stance on freedom in democracy?
+(1) Cynical and dismissive
+(2) Balanced and cautionary
+(3) Indifferent and neutral
+(4) Overly optimistic
+= 2
+~ The author values freedom, calling the right to dissent 'foundational', but also warns that freedom without responsibility can lead to chaos and division. Giving weight to both sides makes the tone balanced, and the repeated warnings ('can degenerate into chaos', 'can prove fatal', 'vulnerable to erosion') make it cautionary. So option 2 fits. 'Cynical and dismissive' would mean that the author has no faith in democracy, which is not so. 'Indifferent and neutral' is wrong because the author takes a clear position in favour of responsible freedom. 'Overly optimistic' does not suit a passage full of warnings.
+
+Q 98 | eng | Voice & Narration
+Select the correct option for the Direct Speech conversion of the sentence below.
+He observed that, had market liquidity vanished entirely, the exchange would have suspended trading.
+(1) He said, "If market liquidity vanishes entirely, the exchange suspends trading."
+(2) He said, "Had market liquidity vanished entirely, the exchange would have suspended trading."
+(3) He said, "The exchange will suspend trading if market liquidity had vanished entirely."
+(4) He said, "If the exchange suspended trading, it was because market liquidity vanished entirely."
+= 2
+~ The reported part is a third conditional, about something that did not happen in the past: 'had + subject + past participle' with 'would have + past participle'. The verbs of a third conditional do not change between direct and indirect speech, because the past perfect cannot be shifted further back. So the speaker's own words were 'Had market liquidity vanished entirely, the exchange would have suspended trading.' Option 1 turns it into a general present condition. Option 3 wrongly joins 'will suspend' with 'had vanished'. Option 4 changes the meaning, as it gives a reason for a suspension and no longer states an unreal condition.
+
+Q 99 | eng | Voice & Narration
+A sentence is provided in direct speech. From the four given options, choose the one that most accurately conveys the sentence in its corresponding indirect speech.
+He said, "I am reading a book."
+(1) He said he is reading a book.
+(2) He said that he was reading a book.
+(3) He said that he had read a book.
+(4) He said he read a book.
+= 2
+~ The reporting verb 'said' is in the past, so the present continuous 'am reading' changes to the past continuous 'was reading'. The pronoun 'I' refers to the speaker, so it becomes 'he', and the statement is joined with 'that'. The result is 'He said that he was reading a book.' Option 1 keeps the present tense 'is reading', so the tense has not been shifted back. Option 3 uses the past perfect 'had read', which would come from 'I read a book' or 'I have read a book'. Option 4 uses 'read', which drops the continuous sense of an action in progress.
+
+Q 100 | eng | Sentence Arrangement
+Rearrange the following sentences to form a meaningful passage:
+1. Solar energy is one of the most promising renewable energy sources. 2. It has a minimal environmental impact compared to fossil fuels. 3. Solar panels convert sunlight into electricity. 4. However, energy storage remains a significant challenge for solar energy systems.
+(1) 2-1-4-3
+(2) 1-2-4-3
+(3) 3-2-4-1
+(4) 4-1-2-3
+= 2
+~ Sentence 1 introduces the topic, solar energy, so it should open the passage. Sentence 2 starts with 'It', which refers to solar energy, and gives an advantage, so it follows 1. Sentence 4 begins with 'However' and brings in a drawback, so it comes after the advantage. Only option 2 begins with 1 and keeps the order 1-2-4. Option 1 opens with 'It', which has nothing to refer to, option 4 opens with 'However', which needs an earlier idea, and option 3 leaves the introduction to the end. Sentence 3 would read more smoothly before 4 (1-3-2-4), but that order is not among the options, so 1-2-4-3 is the best choice.

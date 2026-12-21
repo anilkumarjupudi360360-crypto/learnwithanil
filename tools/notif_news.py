@@ -548,7 +548,7 @@ NEW = {
       ('What qualification do I need for SSC MTS?', 'Class 10 (matriculation) or equivalent from a recognised board.'),
       ('Is there negative marking in SSC MTS?', 'Only in Session II (General Awareness and English): 1 mark is cut for each wrong answer. Session I (Maths and Reasoning) has no negative marking. Every question carries 3 marks.'),
       ('Is the SSC MTS 2025 result out?', 'The computer-based exam result for the Havaldar PET/PST came on 3 August 2026, and the PET/PST was held from 24 to 31 August 2026. Check ssc.gov.in for the final result of MTS and Havaldar.'),
-      ('Where can I practise SSC MTS previous papers?', 'On the SSC MTS page of this site: ten whole shifts of 2022, 2023 and 2024 with SSC\'s answer key and an explanation for every question, in English and Hindi, as timed mock tests or by subject.'),
+      ('Where can I practise SSC MTS previous papers?', 'On the SSC MTS page of this site: whole shifts of 2022, 2023 and 2024 with SSC\'s answer key and an explanation for every question, in English and Hindi, as timed mock tests or by subject.'),
     ]),
   'appsc-amvi-notification-2026.html': dict(
     exam='appsc-amvi', board='APPSC', site='psc.ap.gov.in', crumb='AMVI Notification 2026',

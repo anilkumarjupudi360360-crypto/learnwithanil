@@ -1,0 +1,979 @@
+# SSC Combined Graduate Level Examination 2025, Tier-I, held 17 September 2025, Shift 3 (4:00 PM). 100 questions, 200 marks, 60 minutes.
+# Source: SSC's own question paper as candidates print it from SSC's portal (the response sheet, copy via Physics Wallah's Drive); answers are the options SSC marked correct on that sheet (answer-key stage). Explanations by Learn with Anil.
+
+Q 1 | rea | Series
+Select the letter-cluster from among the given options that can replace the question mark (?) in the following series.
+MNO, JKL, GHI, DEF, ?
+(1) ASD
+(2) CGF
+(3) ABC
+(4) JHB
+= 3
+~ Every cluster has three letters that come one after another in the alphabet, and each cluster as a whole moves 3 places back. First letters: M, J, G, D, so the next is A (13, 10, 7, 4, 1). Second letters: N, K, H, E, so the next is B. Third letters: O, L, I, F, so the next is C. The missing cluster is ABC. The other options, ASD, CGF and JHB, are not made of three consecutive letters, so they break the pattern at once.
+
+Q 2 | rea | Miscellaneous Reasoning
+Choose the address that is the same as the one given below.
+10, Rani Ghat Road,Lucknow,Uttar Pradesh - 226003
+(1) 10, Rani Ghat Road, Lucknow, Delhi - 226003
+(2) 10, Rani Ghat Road, Lucknow, Rajasthan - 226003
+(3) 10, Rani Ghat Road, Lucknow, Uttar Pradesh - 226003
+(4) 10, Rani Ghat Road, Lucknow, Bihar - 226003
+= 3
+~ Compare the address part by part: house number 10, Rani Ghat Road, city Lucknow, state Uttar Pradesh and PIN code 226003. The number, road, city and PIN code are the same in all four options, so only the state decides the answer. Option 1 has Delhi, option 2 has Rajasthan and option 4 has Bihar, so these three are different from the given address. Option 3 has Uttar Pradesh and every other part also matches. The small difference in spacing after the commas does not change the address.
+
+Q 3 | rea | Miscellaneous Reasoning
+Choose the address that is the same as the one given below.
+Villa No. 204, Lake View Estate,Banjara Hills, Hyderabad,Telangana - 500034
+(1) Villa No. 204, Lake View Estate, Banjara Hills, Hyderabad, Telangana - 500034
+(2) Villa 204, Lakeview Estate, Banjara Hills, Hyderabad, Telangana - 500034
+(3) Villa No. 204, Lake View Estates, Banjara Hills, Hyderabad, Telangana - 500034
+(4) Villa No. 240, Lake View Estate, Banjara Hills, Hyderabad, Telangana - 500034
+= 1
+~ Check each part of the address: Villa No. 204, Lake View Estate, Banjara Hills, Hyderabad, Telangana, 500034. Option 1 matches in every part. Option 2 leaves out "No." and joins "Lake View" into "Lakeview". Option 3 writes "Estates" with an extra s in place of "Estate". Option 4 changes the villa number from 204 to 240, that is, the last two digits are interchanged. In such questions, look first at the numbers and then at the spelling of each word. Only option 1 is the same address.
+
+Q 4 | rea | Syllogism & Statements
+Consider the following statement and choose the option that follows.
+Problem: Frequent breakdown of ATM machines in remote areas.
+Course of:
+Action I. Banks should deploy mobile ATMs in these areas.
+Action II. Banks should shut down ATMs that face regular issues.
+(1) Only I follows
+(2) Only II follows
+(3) Both follows
+(4) Neither follows
+= 1
+~ A good course of action should reduce the problem and should be practical, without creating a bigger problem. The problem is that ATMs in remote areas break down often, so people there cannot get cash easily. Action I: mobile ATMs give these people a working way to draw cash while the fixed machines are out of order, so it follows. Action II: closing the ATMs that have regular trouble removes even the limited service that people have; the machines should be repaired and maintained, not shut down. So it does not follow. Only I follows.
+
+Q 5 | rea | Mathematical Operations
+If 3 @ 2= 7
+6 @ 3=21
+8 @ 2=22
+Then 5@4=?
+(1) 21
+(2) 15
+(3) 30
+(4) 20
+= 1
+~ Look for one rule that fits all three given results. Multiply the two numbers and then add their difference: a @ b = a × b + (a − b). Check: 3 @ 2 = 3 × 2 + (3 − 2) = 6 + 1 = 7. 6 @ 3 = 6 × 3 + (6 − 3) = 18 + 3 = 21. 8 @ 2 = 8 × 2 + (8 − 2) = 16 + 6 = 22. All three are correct. So 5 @ 4 = 5 × 4 + (5 − 4) = 20 + 1 = 21. The option 20 is only the product, without adding the difference.
+
+Q 6 | rea | Mathematical Operations
+If ‘P’ denotes ‘addition’, ‘D’ denotes ‘subtraction’, ‘S’ denotes ‘multiplication’, and ‘V’ denotes ‘division’, then what will be the value of the following expression?
+(48 V 8 P 25 D 6 S 4 P 3) D (25 V 5 S 3 D 4 S 3)
+(1) 4
+(2) 5
+(3) 6
+(4) 7
+= 4
+~ Put the real signs in place of the letters: (48 ÷ 8 + 25 − 6 × 4 + 3) − (25 ÷ 5 × 3 − 4 × 3). Now use the BODMAS rule: division and multiplication come before addition and subtraction. First bracket: 48 ÷ 8 = 6 and 6 × 4 = 24, so it is 6 + 25 − 24 + 3 = 10. Second bracket: 25 ÷ 5 × 3 = 5 × 3 = 15 and 4 × 3 = 12, so it is 15 − 12 = 3. The value is 10 − 3 = 7.
+
+Q 7 | rea | Syllogism & Statements
+The given statements are followed by two conclusions. Find out which conclusion is TRUE based on the given statements.
+Statements:
+S > T = U, V ≥ W < T, O = S = P, W > Q > R
+Conclusions:
+I. T= O
+II. T > O
+(1) Only conclusion I is true
+(2) Only conclusion II is true
+(3) Both conclusion I and II are true
+(4) Neither conclusion I nor II is true
+= 4
+~ Both conclusions compare T and O, so find the link between these two. From the first statement, S > T. From the third statement, O = S. Put O in place of S: O > T, that is, T < O. Conclusion I says T = O, which is false because T is definitely smaller than O. Conclusion II says T > O, which is the exact opposite of the real relation, so it is also false. The other statements about V, W, Q and R are not needed. Neither conclusion I nor II is true.
+
+Q 8 | rea | Blood Relations & Directions
+P is the son of Q. Q is the brother of R. R is the son of S. How is P related to S?
+(1) Son
+(2) Nephew
+(3) Grandson
+(4) Uncle
+= 3
+~ Start from the end. R is the son of S, so S is a parent of R. Q is the brother of R, so Q is also a son of S. P is the son of Q, so P is one generation below Q and two generations below S. The son of S's son is S's grandson. So P is the grandson of S. "Nephew" would be the relation of P to R, because R is the brother of P's father. "Son" is the relation of Q or R to S, and "Uncle" is the relation of R to P.
+
+Q 9 | rea | Series
+Complete the series: 1331, 10648, 35937, 85184, ?
+(1) 15478
+(2) 189384
+(3) 166375
+(4) 136789
+= 3
+~ The numbers are cubes of the multiples of 11: 11^3 = 1331, 22^3 = 10648, 33^3 = 35937 and 44^3 = 85184. So the next term is 55^3. 55 × 55 = 3025 and 3025 × 55 = 166375. Another way is to use 1331 as the common factor: 1331 × 1, 1331 × 8, 1331 × 27, 1331 × 64, and next 1331 × 125 = 166375. A quick check is the last digit: the cube of a number ending in 5 must end in 5, and only 166375 does so.
+
+Q 10 | rea | Syllogism & Statements
+Instruction: Identify the assumptions that must hold for the statement to be valid, then choose the correct option.
+Statement: The Directive Principles of State Policy (DPSPs) are non-justiciable in nature, meaning they cannot be enforced by the courts. However, they serve as guidelines for the government to formulate policies that promote social justice, economic welfare, and the overall well-being of the citizens.
+Assumptions:
+I. The DPSPs serve as instructions to the government to create policies aimed at promoting welfare.
+II. Since the DPSPs are not enforceable by courts, they have limited significance in real governance.
+III. The incorporation of DPSPs in the Constitution reflects the importance of social justice and welfare in Indian governance.
+(1) Only I and II are implicit
+(2) Only I and III are implicit
+(3) Only I is implicit
+(4) All I, II, and III are implicit
+= 2
+~ An assumption is something the statement takes for granted. The statement calls the DPSPs guidelines for making policies on justice and welfare, so assumption I, that they direct the government towards welfare policies, is implicit. Assumption II is not implicit: the word "However" shows that the writer thinks the DPSPs matter even though courts cannot enforce them; Article 37 also calls them fundamental in the governance of the country. Assumption III is implicit, because such guidelines are placed in the Constitution only when social justice and welfare are considered important in governance. So only I and III are implicit.
+
+Q 11 | rea | Syllogism & Statements
+Read the following statement carefully and identify the conclusion that follows.
+Statement: The government has increased import duty on luxury cars.
+Conclusions:
+I. Imported luxury cars will become more expensive.
+II. Local car manufacturers will stop making budget cars.
+(1) Only Conclusion I follows
+(2) Only Conclusion II follows
+(3) Both I and II follow
+(4) Neither I nor II follows
+= 1
+~ Import duty is a tax on goods brought from other countries. When this duty on luxury cars goes up, the cost of bringing them into the country rises, and so their price for the buyer also rises. So conclusion I follows directly. Conclusion II talks about local companies and budget cars. The statement says nothing about budget cars or about the plans of local makers, and a higher duty on imported luxury cars gives them no reason to stop making cheaper cars. So conclusion II does not follow. Only conclusion I follows.
+
+Q 12 | rea | Syllogism & Statements
+Read the following statement carefully and identify the conclusion that follows.
+Statement: Attendance in public libraries has increased in recent years.
+Conclusions:
+I. People are regaining interest in reading.
+II. Digital platforms have become less popular.
+(1) Only Conclusion I follows
+(2) Only Conclusion II follows
+(3) Both I and II follow
+(4) Neither I nor II follows
+= 1
+~ A library is mainly a place for reading. If more people have been coming to public libraries in recent years, the natural conclusion is that interest in reading is coming back, so conclusion I follows. Conclusion II is about digital platforms, which the statement does not mention at all. A person can visit a library and still use a phone or read e-books, so a rise in library attendance does not prove that digital platforms have lost popularity. Conclusion II needs extra information and does not follow. So only conclusion I follows.
+
+Q 13 | rea | Analogy & Classification
+Find the option that best completes the analogy. AB : IJ :: EF : ?
+(1) MN
+(2) OP
+(3) QR
+(4) KL
+= 1
+~ Use the positions of the letters in the alphabet. In the first pair, A (1) becomes I (9) and B (2) becomes J (10), so each letter moves 8 places forward. Do the same with EF: E (5) + 8 = 13, which is M, and F (6) + 8 = 14, which is N. So EF becomes MN. The other options give different gaps from EF: OP is 10 places ahead, QR is 12 places ahead and KL is only 6 places ahead. Only MN keeps the same gap of 8.
+
+Q 14 | rea | Coding-Decoding
+If "PATNA" is written as "ANTAP", how is "RAJASTHAN" written?
+(1) NAHSTAJAR
+(2) NAHTSAJAR
+(3) NAHTSRAJA
+(4) NAHTSAJRA
+= 2
+~ PATNA has the letters P, A, T, N, A. Read them from the end: A, N, T, A, P, which is ANTAP. So the code is simply the word written in reverse order. RAJASTHAN has the letters R, A, J, A, S, T, H, A, N. In reverse they are N, A, H, T, S, A, J, A, R, which is NAHTSAJAR. Option 1 has S and T in the wrong order. Option 3 ends in RAJA in place of AJAR. Option 4 ends in JRA in place of JAR. Only option 2 is the exact reverse.
+
+Q 15 | rea | Analogy & Classification
+Find the odd one out from the given alternatives:
+(1) National Park
+(2) Biosphere Reserve
+(3) Sanctuary
+(4) Census
+= 4
+~ National parks, biosphere reserves and sanctuaries are all protected areas where wild animals, plants and their natural homes are conserved. In India, national parks and wildlife sanctuaries are declared under the Wild Life (Protection) Act, 1972, while biosphere reserves are larger areas that protect whole ecosystems along with the life of local people. A census is not a place at all: it is an official count of the population, carried out in India normally once in ten years. So Census does not belong to the group and is the odd one out.
+
+Q 16 | rea | Series
+What comes next?
+RST, STU, TUV, UVW, VWX, WXY, XYZ, YZA, ?
+(1) ZAB
+(2) RST
+(3) ABC
+(4) ACD
+= 1
+~ Each group has three letters in alphabetical order, and each new group starts one letter ahead of the last one. First letters: R, S, T, U, V, W, X, Y, so the next is Z. After Z the alphabet starts again from A, as the group YZA already shows. So the second letter, which goes S, T, U, V, W, X, Y, Z, is next A, and the third letter, which ends with Z, A, is next B. The next group is ZAB. ABC would come one step later, and ACD is not in continuous order.
+
+Q 17 | rea | Miscellaneous Reasoning
+A train 180 m long passes a point in 12 s. Find the speed of the train.
+(1) 45 km/h
+(2) 54 km/h
+(3) 60 km/h
+(4) 72 km/h
+= 2
+~ When a train passes a point (such as a pole or a standing man), it covers a distance equal to its own length. So the distance is 180 m and the time is 12 s. Speed = distance ÷ time = 180 ÷ 12 = 15 m/s. To change m/s into km/h, multiply by 18/5: 15 × 18/5 = 3 × 18 = 54 km/h. Check: 54 km/h = 54 × 5/18 = 15 m/s, and 15 × 12 = 180 m, which is the length of the train. So the speed is 54 km/h.
+
+Q 18 | rea | Mathematical Operations
+If 4 & 4 = 32 and 5 & 5 = 50, what is 6 & 6?
+(1) 72
+(2) 64
+(3) 84
+(4) 76
+= 1
+~ Find what "&" does to the two numbers. 4 × 4 = 16, and 2 × 16 = 32. 5 × 5 = 25, and 2 × 25 = 50. So the rule is a & b = 2 × a × b. Then 6 & 6 = 2 × 6 × 6 = 2 × 36 = 72. You can also see it as the sum of the squares: 4^2 + 4^2 = 32, 5^2 + 5^2 = 50 and 6^2 + 6^2 = 36 + 36 = 72. Both ways give the same answer, 72. The other options, 64, 84 and 76, do not fit either rule.
+
+Q 19 | rea | Coding-Decoding
+If in a certain code, 'TRUTH' is written as 'UQSVI', how is 'FALSE' written?
+(1) GXMTF
+(2) GZJUF
+(3) GPLTF
+(4) GQLTF
+= 2
+~ Compare the letters one by one. T to U is +1, R to Q is −1, U to S is −2, T to V is +2 and H to I is +1. So the pattern is +1, −1, −2, +2, +1. Apply it to FALSE: F + 1 = G; A − 1 = Z (going back from A we reach Z); L − 2 = J; S + 2 = U; E + 1 = F. The code is GZJUF. All the options begin with G and end with F, so the middle three letters decide the answer, and only option 2 has Z, J, U.
+
+Q 20 | rea | Miscellaneous Reasoning
+If 6 machines complete a task in 10 days, how many days for 15 machines at same rate?
+(1) 4
+(2) 6
+(3) 5
+(4) 8
+= 1
+~ More machines need fewer days, so machines and days are in inverse proportion, and the total work in machine-days stays the same. Total work = 6 machines × 10 days = 60 machine-days. With 15 machines, the days needed = 60 ÷ 15 = 4. By formula: M1 × D1 = M2 × D2, so 6 × 10 = 15 × D2 and D2 = 4 days. Check: the machines become 15/6 = 2.5 times, so the time becomes 10 ÷ 2.5 = 4 days. The answer is 4.
+
+Q 21 | rea | Mathematical Operations
+If 8 # 2 = 65 and 7 # 3 = 55, then 6 # 5 = ?
+(1) 35
+(2) 44
+(3) 58
+(4) 69
+= 3
+~ Try the squares of the two numbers. 8^2 + 2^2 = 64 + 4 = 68, and the given result is 65, which is 3 less. 7^2 + 3^2 = 49 + 9 = 58, and the given result is 55, again 3 less. So the rule is a # b = a^2 + b^2 − 3. Now 6 # 5 = 6^2 + 5^2 − 3 = 36 + 25 − 3 = 61 − 3 = 58. The other options, 35, 44 and 69, do not come from this rule. The answer is 58.
+
+Q 22 | rea | Blood Relations & Directions
+Introducing a woman, Jay said, “She is the daughter of the only child of my grandfather.” How is the woman related to Jay?
+(1) Aunt
+(2) Sister
+(3) Niece
+(4) Cousin
+= 2
+~ Break the sentence from the end. "My grandfather" is Jay's grandfather. "The only child of my grandfather" must be Jay's own parent (his father), because the grandfather has no other child. "The daughter of" this person is therefore the daughter of Jay's father, that is, Jay's sister. She cannot be an aunt or a cousin, because the grandfather has no other son or daughter, so Jay has no aunt, uncle or cousin on that side. A niece would be the daughter of Jay's brother or sister, one generation below. So the woman is Jay's sister.
+
+Q 23 | rea | Mathematical Operations
+If '+' means '×', '×' means '−', '−' means '÷', then 10 − 5 + 3 × 2 = ?
+(1) 1
+(2) 2
+(3) 3
+(4) 4
+= 4
+~ Change every sign as told: '−' becomes '÷', '+' becomes '×' and '×' becomes '−'. The expression 10 − 5 + 3 × 2 turns into 10 ÷ 5 × 3 − 2. By BODMAS, do division and multiplication first, from left to right: 10 ÷ 5 = 2 and 2 × 3 = 6. Then subtract: 6 − 2 = 4. So the answer is 4. A common mistake is to multiply 5 × 3 first and then divide 10 by 15; division comes first here because it is on the left.
+
+Q 24 | rea | Series
+Find the next number in the series: 3, 7, 15, 31, 63, ?
+(1) 127
+(2) 125
+(3) 126
+(4) 129
+= 1
+~ Look at the differences: 7 − 3 = 4, 15 − 7 = 8, 31 − 15 = 16 and 63 − 31 = 32. Each difference is double the one before it, so the next difference is 64. The next number is 63 + 64 = 127. You can also see that each number is twice the last number plus 1: 3 × 2 + 1 = 7, 7 × 2 + 1 = 15, 15 × 2 + 1 = 31, 31 × 2 + 1 = 63 and 63 × 2 + 1 = 127. All terms are one less than a power of 2, and 127 = 2^7 − 1.
+
+Q 25 | rea | Series
+The series given below contains a sequence of numbers. Accordingly identify the incorrect combination. 25, 29, 37, 53, 87
+(1) 29
+(2) 37
+(3) 53
+(4) 87
+= 4
+~ Find the differences between the numbers next to each other: 29 − 25 = 4, 37 − 29 = 8, 53 − 37 = 16 and 87 − 53 = 34. The first three differences, 4, 8 and 16, double each time, so the next difference should be 32, not 34. The last number should therefore be 53 + 32 = 85. So 87 is the wrong number in the series. The numbers 29, 37 and 53 all fit the pattern of adding 4, 8 and 16, so they are correct. The right series is 25, 29, 37, 53, 85.
+
+Q 26 | ih | Art & Culture
+Which of the following statements about Mumbai's architectural heritage is/are correct?
+1. Victorian Gothic buildings in Mumbai reflect colonial-era architecture with Neo-Gothic elements.
+2. Art Deco buildings in Mumbai were part of the 19th-century colonial urban development.
+3. The Oval Maidan distinctly separates the Victorian Gothic and Art Deco architectural styles.
+(1) Only 1 and 2 are correct
+(2) Only 2 and 3 are correct
+(3) Only 1 and 3 are correct
+(4) All 1, 2, and 3 are correct
+= 3
+~ The Victorian Gothic and Art Deco Ensembles of Mumbai became a UNESCO World Heritage Site in 2018. The Victorian public buildings, such as the Bombay High Court and the University of Mumbai, were built in the second half of the 19th century in the Neo-Gothic style of the colonial period, so statement 1 is correct. The Art Deco cinemas and flats came up in the 20th century, mainly in the 1930s and 1940s on land reclaimed from the sea at Marine Drive, so statement 2 is wrong. The Oval Maidan is the open ground between the two groups, with the Gothic buildings on its east side and the Art Deco buildings on its west side, so statement 3 is correct. Hence only 1 and 3 are correct.
+
+Q 27 | cur | Static GK & Culture
+Fill in the blank:
+The hornbill bird, after which the festival is named, symbolizes boldness and _______ in Naga folklore.
+(1) wisdom
+(2) prosperity
+(3) grandeur
+(4) peace
+= 3
+~ The Hornbill Festival of Nagaland is held every year from 1 to 10 December at the Kisama heritage village near Kohima; it was started in 2000, and 1 December is also Nagaland's statehood day. It is named after the great hornbill, a large and majestic bird that appears in the songs, dances and tales of most Naga tribes. Its feathers are worn on the headgear as a mark of courage, honour and high rank, so the bird stands for boldness and grandeur. Wisdom, prosperity and peace are good qualities too, but they are not the pair SSC gives with boldness. Some descriptions also connect the bird with loyalty, beauty and grace.
+
+Q 28 | ih | Ancient India
+Which one of the following pairs is correctly matched in accordance with Gupta's administration (Officer-Stated Role)?
+(1) Dhruvadhikaranika -Treasurer
+(2) Bhandagaradhikrita-Chief of Police
+(3) Talavataka-Village Accountant
+(4) Utkhetayita-Land-Survey Officer
+= 3
+~ Inscriptions of the Gupta age name many officers of revenue and village administration. The Talavataka is explained as the village accountant, who kept the accounts and land records of the village, so option 3 is the correct pair. The other pairs have been mixed up. The Dhruvadhikaranika looked after the fixed land revenue; he was not the treasurer. The Bhandagaradhikrita was the officer of the treasury or royal store, because "bhandagara" means storehouse; the police officers had titles such as Dandapashika. The Utkhetayita is usually explained as a collector of taxes and not as a land-survey officer.
+
+Q 29 | ih | Art & Culture
+Which classical musical treatise, composed in the 13th century CE by Sharangadeva in Maharashtra, is considered a foundational text in Indian musicology?
+(1) Natya Shastra
+(2) Sangeet Sudha
+(3) Sangeet Ratnakara
+(4) Abhinaya Darpana
+= 3
+~ Sangeet Ratnakara, "the ocean of music", was written in Sanskrit in the 13th century by Sharangadeva, who worked at the court of the Yadava king Singhana at Devagiri (Daulatabad, Maharashtra). It has seven chapters on notes, ragas, compositions, tala, instruments and dance, and both the Hindustani and the Carnatic traditions respect it as a basic text. Natya Shastra is the much older work of Bharata Muni on drama, dance and music. Sangeet Sudha is a 17th-century work from the Nayaka court of Thanjavur, linked with Govinda Dikshita and Raghunatha Nayaka. Abhinaya Darpana by Nandikeshvara deals with gestures and expression in dance.
+
+Q 30 | cur | Sports
+When was the Amateur Athletics Federation of India (AAFI) established?
+(1) 1936
+(2) 1946
+(3) 1956
+(4) 1966
+= 2
+~ The Amateur Athletic Federation of India was set up in 1946 to organise and control track and field athletics in the country. It is now called the Athletics Federation of India (AFI). It selects the Indian teams for the Olympics, Asian Games and other meets, conducts the national championships, and is affiliated to World Athletics (earlier the IAAF) and to the Asian athletics body. The years 1936, 1956 and 1966 are not linked with its founding; in 1956 and 1966 the federation was already working. Do not mix it up with the Indian Olympic Association, which was formed earlier, in 1927.
+
+Q 31 | ih | Medieval India
+Fill in the blank:
+After defeating the Mughal emperor, _______ declared himself the ruler and founded the Second Afghan Empire.
+(1) Humayun
+(2) Sher Shah Suri
+(3) Bahlul Lodi
+(4) Sikandar Lodi
+= 2
+~ Sher Shah Suri (Sher Khan) defeated the Mughal emperor Humayun at Chausa in 1539 and again at Kannauj (Bilgram) in 1540. Humayun had to leave India, and Sher Shah became the ruler and founded the Sur Empire, called the Second Afghan Empire. It lasted till 1555, when Humayun came back. Humayun is the emperor who was defeated, so he cannot be the answer. Bahlul Lodi founded the Lodi dynasty in 1451, which is called the First Afghan Empire, long before the Mughals came. Sikandar Lodi was his son and successor and is remembered for founding Agra in 1504.
+
+Q 32 | ih | Modern India
+What was the primary objective of the Ring-Fencing Policy adopted by the British in India during the 18th century?
+(1) To expand British territory by annexing Indian states
+(2) To economically exploit coastal trading companies
+(3) To create buffer states to defend British territories
+(4) To impose direct rule over all princely territories
+= 3
+~ The Ring-Fence policy is linked with Warren Hastings and was followed from about 1765 to 1813. The East India Company was still one power among many and faced danger from the Marathas, Mysore and Afghan invaders. So it helped to defend the frontiers of its neighbours in order to keep its own land safe; these neighbours worked as buffer states. Awadh, which stood between Bengal and the Marathas, is the best example. The allied state had to pay for the troops kept for its defence. Annexing states, as under Dalhousie's Doctrine of Lapse, belongs to a later stage. Direct rule over all princely states and the exploitation of coastal trading companies were not the aims of this policy.
+
+Q 33 | cur | Sports
+Which of the following statements about India's boxing medals at the 2000 Sydney Olympics is correct?
+(1) India did not win any boxing medals at Sydney 2000.
+(2) India won multiple boxing medals at Sydney 2000.
+(3) Karnam Malleswari won a boxing bronze medal at Sydney 2000.
+(4) India won its first Olympic boxing medal at Sydney 2000.
+= 1
+~ India won only one medal at the Sydney Olympics of 2000, and it was not in boxing. Karnam Malleswari won the bronze medal in women's weightlifting (69 kg class) and became the first Indian woman to win an Olympic medal. So option 3 names the right person but the wrong sport, and option 2 is false. In boxing Gurcharan Singh came close, but he lost in the quarter-final and got no medal. India's first Olympic boxing medal came eight years later, when Vijender Singh won bronze at Beijing 2008, so option 4 is also false. Mary Kom won the next boxing medal at London 2012.
+
+Q 34 | cur | International
+What was the strategic focus of the 10th India–Sri Lanka Mitra Shakti exercise in August 2024?
+(1) Maritime piracy response and naval drills
+(2) NATO-style warfare in desert terrain
+(3) Joint counter-insurgency in semi-urban zones under UN mandate
+(4) Cyber defence and digital warfare simulations
+= 3
+~ Mitra Shakti is the yearly joint exercise of the Indian Army and the Sri Lanka Army. The 10th edition was held at the Army Training School, Maduru Oya, Sri Lanka, from 12 to 25 August 2024. Its aim was to improve the joint ability of the two armies to carry out counter-insurgency operations under Chapter VII of the United Nations mandate, with the training based on operations in a semi-urban environment. So option 3 is correct. It is an army exercise, so naval drills against piracy do not fit; the naval exercise of the two countries is called SLINEX. Desert warfare in NATO style and cyber warfare were not its theme.
+
+Q 35 | cur | Awards, Books & Persons
+Who authored 'The White Tiger', winner of the 2008 Man Booker Prize?
+(1) Aravind Adiga
+(2) Rohinton Mistry
+(3) Arundhati Roy
+(4) Vikram Seth
+= 1
+~ The White Tiger is the first novel of Aravind Adiga and it won the Man Booker Prize in 2008. It is told through letters by Balram Halwai, a poor village boy who becomes a driver and then a businessman, and it shows the gap between rich and poor in modern India. Arundhati Roy also won the Booker Prize, but in 1997 for The God of Small Things. Rohinton Mistry wrote Such a Long Journey and A Fine Balance, which were shortlisted for the Booker but did not win. Vikram Seth is known for A Suitable Boy and The Golden Gate.
+
+Q 36 | cur | Sports
+Fill in the blanks:
+The Indian Olympic Association (IOA) was officially formed in _______, with Sir Dorabji Tata as its founding President and Dr. A.G. Noehren as Secretary.
+(1) 1920
+(2) 1922
+(3) 1930
+(4) 1927
+= 4
+~ The Indian Olympic Association was formed in 1927. Sir Dorabji Tata was its first President and Dr. A.G. Noehren of the YMCA was its first Secretary. The IOA selects and sends the Indian teams to the Olympics, Asian Games and Commonwealth Games, and it is the body recognised by the International Olympic Committee. The year 1920 can mislead you: in that year Dorabji Tata helped to send an Indian team to the Antwerp Olympics, but the present association was formed only in 1927. The years 1922 and 1930 are not connected with the founding of the IOA.
+
+Q 37 | cur | Sports
+Which of the following statements regarding the 56th National Kho Kho Championship 2023–24 is/are correct?
+1.) Maharashtra won both the men's and women's titles, becoming overall champions.
+2.) The championship matches were held at Delhi's Indira Gandhi Indoor Stadium and Karnail Singh Stadium.
+(1) Only 1 is correct
+(2) Only 2 is correct
+(3) Both 1 and 2 are correct
+(4) Neither 1 nor 2 is correct
+= 3
+~ The 56th National Kho Kho Championship was held in New Delhi from the last week of March to 1 April 2024. In the men's final Maharashtra beat Railways 52-50 after the scores were level at the end of normal time, and in the women's final Maharashtra beat the Airports Authority of India 18-16. So Maharashtra took both titles and statement 1 is correct. The matches were played at the Indira Gandhi Indoor Stadium and the Karnail Singh Stadium in Delhi, so statement 2 is also correct. Therefore the options that accept only one statement, or none, are wrong.
+
+Q 38 | pol | Constitution & Rights
+By which Constitutional Amendment was education transferred to the Concurrent List?
+(1) 42nd
+(2) 24th
+(3) 44th
+(4) 61st
+= 1
+~ The 42nd Amendment Act, 1976, moved five subjects from the State List to the Concurrent List: education, forests, weights and measures, protection of wild animals and birds, and administration of justice (constitution of courts other than the Supreme Court and High Courts). After this both Parliament and the state legislatures can make laws on education. The 24th Amendment, 1971, stated that Parliament can amend any part of the Constitution, including Fundamental Rights. The 44th Amendment, 1978, removed the right to property from the Fundamental Rights and undid many changes of the Emergency period. The 61st Amendment, 1988, lowered the voting age from 21 to 18 years.
+
+Q 39 | sci | Biology
+Read the below statements about transpiration:
+1. Transpiration is highest in dry and windy conditions.
+2. It helps in the ascent of sap through cohesion-tension.
+3. Transpiration always results in wilting.
+Which of the above statements are correct?
+(1) Only 1 and 2 are correct
+(2) Only 1 and 3 are correct
+(3) Only 2 and 3 are correct
+(4) 1, 2 and 3 are correct
+= 1
+~ Transpiration is the loss of water as vapour from plants, mostly through the stomata of leaves. Dry air takes up vapour faster, and wind carries away the moist air near the leaf, so the rate is high in dry and windy conditions; statement 1 is correct. As water evaporates from the leaves, it pulls up the water column in the xylem. The column does not break because water molecules hold on to each other (cohesion), and this is the cohesion-tension theory; statement 2 is correct. Wilting takes place only when more water is lost than the roots absorb. A well-watered plant transpires all day without wilting, so the word "always" makes statement 3 wrong.
+
+Q 40 | pol | Constitution & Rights
+Which major constitutional feature was first introduced by the Government of India Act, 1935 and later adopted in the Indian Constitution?
+(1) Fundamental Duties
+(2) Federal structure with Provincial Autonomy
+(3) Parliamentary Sovereignty
+(4) Universal Adult Franchise
+= 2
+~ The Government of India Act, 1935 proposed an All-India Federation of provinces and princely states, divided subjects into Federal, Provincial and Concurrent Lists, and gave autonomy to the provinces in place of dyarchy. Provincial autonomy started in 1937, though the federation never came into being because the princes did not join. The Constitution took the federal scheme, the three lists and the office of Governor from this Act. Fundamental Duties were added only by the 42nd Amendment in 1976. Parliamentary sovereignty is a British feature; in India the Constitution is supreme. Universal adult franchise came with the Constitution (Article 326), as only a small part of the people could vote under the 1935 Act.
+
+Q 41 | ih | Art & Culture
+Fill in the Blank:
+Tippani dance uses _______ tools to pound the floor.
+(1) Metal rods
+(2) Wooden sticks
+(3) Bamboo poles
+(4) Stones
+= 2
+~ Tippani is a folk dance of the Chorwad and Veraval area of Saurashtra in Gujarat. In earlier days women labourers beat lime into the floors and foundations of new houses, and they sang and moved in rhythm to make the hard work lighter; this work became the dance. The tool, also called tippani, is a long wooden stick with a square block of wood or iron fixed at the lower end. The women stand in two rows facing each other and strike the floor with it. So wooden sticks is the correct option. Metal rods and stones are not used, and bamboo poles are known from Cheraw, the bamboo dance of Mizoram.
+
+Q 42 | cur | International
+Which Swiss-based business school is known for publishing the annual World Competitiveness Index?
+(1) University of Geneva School
+(2) IMD Business School
+(3) ETH Zurich Institute
+(4) University of St. Gallen
+= 2
+~ IMD, the International Institute for Management Development, is a business school in Lausanne, Switzerland. Its World Competitiveness Center brings out the World Competitiveness Yearbook and ranking every year, which has been published since 1989. Countries are compared on four factors: economic performance, government efficiency, business efficiency and infrastructure. The University of Geneva, ETH Zurich and the University of St. Gallen are also well-known Swiss institutions, but they do not publish this ranking; ETH Zurich is mainly known for science and technology. Do not confuse the IMD ranking with the Global Competitiveness Report, which came from the World Economic Forum.
+
+Q 43 | eco | Agriculture, Industry & Trade
+If the price of a product goes up by 10% and, as a result, the quantity demanded falls by 20%, how would you classify the demand?
+(1) Demand is elastic (elasticity greater than 1)
+(2) Demand is inelastic (elasticity less than 1)
+(3) Demand is unitary elastic (elasticity equals 1)
+(4) Demand is perfectly elastic (elasticity is infinite)
+= 1
+~ Price elasticity of demand = percentage change in quantity demanded ÷ percentage change in price. Here it is 20% ÷ 10% = 2 (the minus sign, which only shows that price and quantity move in opposite directions, is ignored). As 2 is greater than 1, the demand is elastic: buyers react strongly to the price change, and the seller's total revenue falls when the price rises. Demand would be inelastic if quantity fell by less than 10%, as happens with salt or medicines. It would be unitary elastic if quantity fell by exactly 10%. Perfectly elastic demand means that even a very small rise in price brings demand down to zero.
+
+Q 44 | eco | Planning, Growth & Budget
+The Mahalanobis Model was used in which plan?
+(1) First
+(2) Second
+(3) Fourth
+(4) Fifth
+= 2
+~ The Second Five Year Plan (1956-61) was based on the model of the statistician P.C. Mahalanobis. It gave first place to heavy and basic industries, such as steel and machine building, so that the country could later produce its own capital goods. The steel plants at Bhilai, Rourkela and Durgapur belong to this period, and the Industrial Policy Resolution of 1956 supported the same line. The First Plan (1951-56) followed the Harrod-Domar model and gave priority to agriculture and irrigation. The Fourth Plan (1969-74) aimed at growth with stability and self-reliance. The Fifth Plan (1974-78) stressed removal of poverty and self-reliance.
+
+Q 45 | eco | Schemes & Welfare
+Which of the following initiatives launched in 2025 aims to combine mangrove regeneration with rural employment under the MGNREGS platform?
+(1) Mission Mangrove Mitra
+(2) Sagar Suraksha Yojana
+(3) EcoJobs for Coasts
+(4) Blue Belt Programme
+= 1
+~ SSC's answer is Mission Mangrove Mitra, and it is the only option whose name speaks of mangroves. The other names do not show any link with mangroves and MGNREGS work: Sagar Suraksha points to coastal security, while EcoJobs for Coasts and Blue Belt Programme do not name mangrove planting. For the exam also remember the well-documented central scheme MISHTI (Mangrove Initiative for Shoreline Habitats and Tangible Incomes). It was announced in the Union Budget 2023-24, launched on 5 June 2023, and restores mangroves along the coast by joining funds of MGNREGS, CAMPA and other sources. We could not find a government release on a 2025 scheme named Mission Mangrove Mitra, and official sources give this description to MISHTI. (SSC key; some sources differ.)
+
+Q 46 | eco | Agriculture, Industry & Trade
+The BOP crisis of 1991 involved a shortage of?
+(1) Water
+(2) Electricity
+(3) Foreign exchange
+(4) Labour
+= 3
+~ BOP means Balance of Payments, the record of a country's money dealings with the rest of the world. In 1991 India did not have enough foreign exchange to pay for its imports and foreign loans; the reserves could cover only two to three weeks of imports. The reasons were a large fiscal deficit, a costlier oil bill after the Gulf War and the withdrawal of deposits by non-resident Indians. India pledged gold abroad, borrowed from the IMF, devalued the rupee in July 1991 and began the reforms of liberalisation, privatisation and globalisation. Shortages of water, electricity or labour are problems inside the country and are not part of the balance of payments.
+
+Q 47 | eco | Money, Banking & Finance
+Read the following statements carefully and choose the correct option regarding Assertion (A) and Reason (R).
+Assertion (A): India had to approach the IMF and World Bank in 1991 for a bailout loan.
+Reason (R): Foreign exchange reserves had declined to the point that they could barely finance two weeks of imports.
+(1) Both A and R are true and R is the correct explanation of A.
+(2) Both A and R are true but R is not the correct explanation of A.
+(3) A is true but R is false.
+(4) A is false but R is true.
+= 1
+~ In 1991 India faced a severe balance of payments crisis and asked the International Monetary Fund and the World Bank for loans, so A is true. The foreign exchange reserves had fallen so low that they could pay for only about two weeks of imports, and the country was close to failing on its foreign payments, so R is true. The empty reserves are exactly the reason why the loans were needed, so R correctly explains A. In return India accepted reforms: lower import duties, fewer industrial licences and more room for foreign investment. Options 3 and 4 fail because both statements are true, and option 2 fails because the two are directly linked as cause and result.
+
+Q 48 | ih | Art & Culture
+What makes Chhau a syncretic Indian dance form?
+(1) It uses Sanskrit-only chants in temple rituals
+(2) It merges tribal, folk, and classical Hindu elements
+(3) It evolved purely from Vaishnav temple dance
+(4) It prohibits all forms of theatrical expression
+= 2
+~ Syncretic means formed by mixing different traditions. Chhau of eastern India joins tribal and folk movements, martial exercises and stories from the Ramayana, the Mahabharata and the Puranas, so option 2 is correct. It has three styles: Purulia in West Bengal, Seraikela in Jharkhand and Mayurbhanj in Odisha; masks are used in Purulia and Seraikela but not in Mayurbhanj. UNESCO added Chhau to its list of intangible cultural heritage in 2010. It is not a temple ritual with only Sanskrit chants, and it did not come only from Vaishnav temple dance. Option 4 is the opposite of the truth, because Chhau is full of acting, masks and drama.
+
+Q 49 | pol | Judiciary & Constitutional Bodies
+Arrange the following judicial events chronologically:
+1. Berubari Union case
+2. Kesavananda Bharati case
+3. S.R. Bommai case
+(1) 1-2-3
+(2) 3-2-1
+(3) 2-1-3
+(4) 3-1-2
+= 1
+~ The Berubari Union case is of 1960; the Supreme Court advised that Indian territory can be given to a foreign country only by a constitutional amendment, and it held that the Preamble is not a part of the Constitution. The Kesavananda Bharati case is of 1973; the Court said that the Preamble is a part of the Constitution and laid down the basic structure doctrine, which limits Parliament's power of amendment. The S.R. Bommai case is of 1994; it put limits on the use of President's Rule under Article 356 and called secularism and federalism parts of the basic structure. So the order is 1960, 1973, 1994, that is, 1-2-3. The other options put a later case first.
+
+Q 50 | sci | Science & Technology
+Which of the following is NOT a consequence of space weather events like solar flares and CMEs?
+(1) Disruption of satellite communication
+(2) Blackouts in radio frequencies
+(3) Alteration of ocean currents
+(4) Damage to power grids
+= 3
+~ Solar flares are sudden bursts of radiation from the Sun, and coronal mass ejections (CMEs) are huge clouds of charged particles and magnetic field thrown out by it. When they reach the Earth they disturb the upper atmosphere and the magnetic field. X-rays of a flare can cause short-wave radio blackouts, charged particles can harm satellites and disturb their signals and GPS, and magnetic storms can send strong currents through power lines; such a storm shut down the Quebec grid in Canada in March 1989. Ocean currents are driven by winds, the Earth's rotation and differences in water temperature and salinity, not by space weather. So alteration of ocean currents is the answer.
+
+Q 51 | qa | Number System & Simplification
+A gardener organizes plants into rows to create a square formation but discovers that 15 plants are not included. If the total number of plants is 3984, then what is the number of plants in each row?
+(1) 43
+(2) 45
+(3) 63
+(4) 65
+= 3
+~ In a square formation the number of rows equals the number of plants in each row, so the plants used must be a perfect square. The gardener has 3984 plants and 15 are left out, so the plants in the square = 3984 − 15 = 3969. Now find the square root: 60^2 = 3600 and 65^2 = 4225, so the root lies between 60 and 65, and since 3969 ends in 9 the root must end in 3 or 7. Check 63 × 63 = 3969. So each row has 63 plants. The other options give 43^2 = 1849, 45^2 = 2025 and 65^2 = 4225, none of which is 3969.
+
+Q 52 | qa | Ratio, Average & Mixtures
+If A is 25% more than B, and B is 20% more than C, then what is A : C?
+(1) 3 : 2
+(2) 2 : 3
+(3) 5 : 4
+(4) 6 : 5
+= 1
+~ Take C = 100. B is 20% more than C, so B = 100 + 20 = 120. A is 25% more than B, and 25% of 120 is 30, so A = 120 + 30 = 150. Therefore A : C = 150 : 100 = 3 : 2. The same thing in fractions: A/B = 5/4 and B/C = 6/5, so A/C = 5/4 × 6/5 = 6/4 = 3/2. The option 5 : 4 is only A : B, and 6 : 5 is only B : C. The option 2 : 3 is the reverse ratio, C : A.
+
+Q 53 | qa | Number System & Simplification
+Evaluate √(12 + √(12 + √(12 + ⋯)))
+(1) 5
+(2) 4
+(3) 6
+(4) 2
+= 2
+~ Let the whole expression be x. Because the pattern goes on without end, the part inside the first root after "12 +" is again the same expression x. So x = √(12 + x). Squaring both sides gives x^2 = 12 + x, that is x^2 − x − 12 = 0. Factorise: (x − 4)(x + 3) = 0, so x = 4 or x = −3. A square root cannot be negative, so x = 4. Short cut: write 12 as a product of two consecutive numbers, 3 × 4; with plus signs in the roots the answer is the bigger number, 4. Check: √(12 + 4) = √16 = 4.
+
+Q 54 | qa | Percentage, Profit & Interest
+The cost price of an article is ₹500. A shopkeeper sells it at a discount of 20% on the marked price. If the marked price is ₹600, what is the shopkeeper's profit or loss percentage?
+(1) 5% Profit
+(2) 4% Loss
+(3) 8% Profit
+(4) 10% Loss
+= 2
+~ Discount is always taken on the marked price. Discount = 20% of ₹600 = ₹120, so the selling price = 600 − 120 = ₹480. The cost price is ₹500, which is more than the selling price, so the shopkeeper makes a loss of 500 − 480 = ₹20. Loss per cent is worked out on the cost price: 20/500 × 100 = 4%. So there is a loss of 4%. Both profit options are ruled out at once because ₹480 is less than ₹500, and a 10% loss would need a selling price of ₹450.
+
+Q 55 | qa | Time, Work, Speed & Distance
+Pipes A and B can fill a tank in 20 minutes and 30 minutes, respectively. Meanwhile, a drainpipe C can empty the tank in 60 minutes. If all three pipes are opened simultaneously, how long will it take to fill the tank?
+(1) 15 min
+(2) 20 min
+(3) 25 min
+(4) 10 min
+= 1
+~ Take the capacity of the tank as the LCM of 20, 30 and 60, which is 60 units. Pipe A fills 60/20 = 3 units per minute and pipe B fills 60/30 = 2 units per minute. Pipe C empties 60/60 = 1 unit per minute. With all three open, the net filling per minute = 3 + 2 − 1 = 4 units. Time to fill the tank = 60/4 = 15 minutes. In fractions: 1/20 + 1/30 − 1/60 = 4/60 = 1/15. Without the drainpipe, A and B would take 60/5 = 12 minutes, so with C open the time must be more than 12 minutes, which agrees with 15.
+
+Q 56 | qa | Algebra
+Given x + y + z = 0, and x^3 + y^3 + z^3 = 3xyz, evaluate (x − y)^3 + (y − z)^3 + (z − x)^3.
+(1) 0
+(2) 9(x − y) (y − z) (z − x)
+(3) 27xyz
+(4) 3(x − y)(y − z)(z − x)
+= 4
+~ Use the rule: if a + b + c = 0, then a^3 + b^3 + c^3 = 3abc. Put a = x − y, b = y − z and c = z − x. Their sum is x − y + y − z + z − x = 0, so the rule applies. Hence (x − y)^3 + (y − z)^3 + (z − x)^3 = 3(x − y)(y − z)(z − x). Check with numbers: x = 1, y = 2, z = −3 (sum 0). The differences are −1, 5, −4 and their cubes add to 60; 3 × (−1) × 5 × (−4) = 60 too. So the value is not always 0, 27xyz would be −162, and the option with 9 would give 180.
+
+Q 57 | qa | Percentage, Profit & Interest
+A sum of ₹5000 is lent out in two parts, one at 6% simple interest and the other at 9% simple interest. If the annual interest is ₹390, the sum lent at 6% is:
+(1) ₹2000
+(2) ₹2500
+(3) ₹3000
+(4) ₹3500
+= 1
+~ Let the sum lent at 6% be ₹x. Then the sum lent at 9% is ₹(5000 − x). Interest for one year: 6x/100 + 9(5000 − x)/100 = 390. Multiply by 100: 6x + 45000 − 9x = 39000, so 3x = 6000 and x = 2000. So ₹2000 is lent at 6% and ₹3000 at 9%. Check: 6% of 2000 = ₹120 and 9% of 3000 = ₹270, total ₹390. The option ₹3000 is the part lent at 9%, not at 6%, so read carefully which part is asked.
+
+Q 58 | qa | Percentage, Profit & Interest
+A man has ₹15,000. He lends a part of it to X for 3 years at 10% simple interest and the remaining to Y for 3 years at 12% simple interest. If the total interest received from both X and Y after 3 years is ₹4,950, find the amount lent to X.
+(1) ₹7,000
+(2) ₹7,500
+(3) ₹8,000
+(4) ₹8,500
+= 2
+~ In 3 years, simple interest at 10% comes to 30% of the sum and at 12% it comes to 36% of the sum. Suppose the whole ₹15,000 was lent at 12%. The interest would be 36% of 15,000 = ₹5,400. The actual interest is ₹4,950, which is ₹450 less. This shortage comes from the part lent to X, which earns 36% − 30% = 6% less. So 6% of X's amount = 450, and X's amount = 450 × 100/6 = ₹7,500. Check: 30% of 7,500 = ₹2,250 and 36% of the remaining 7,500 = ₹2,700, total ₹4,950.
+
+Q 59 | qa | Trigonometry & Heights
+A taut wire supports a vertical pole. The wire is fixed to the ground 10 meters away from the base of the pole and makes an angle of 60° with the ground. What is the length of the wire?
+(1) 10 m
+(2) 10√3 m
+(3) 20 m
+(4) 20√3 m
+= 3
+~ The pole, the ground and the wire form a right-angled triangle. The wire is the hypotenuse, the distance on the ground (10 m) is the side next to the 60° angle, and the pole is the side opposite to it. We know the adjacent side and need the hypotenuse, so use cos: cos 60° = 10/L. Since cos 60° = 1/2, we get L = 10 × 2 = 20 m. The option 10√3 m is the height at which the wire touches the pole, because tan 60° = height/10 gives height = 10√3 m. Check: 10^2 + (10√3)^2 = 100 + 300 = 400 = 20^2.
+
+Q 60 | qa | Mensuration
+A cone and a sphere have equal volumes. If the cone's height is twice its radius, what is the ratio of the cone's radius to the sphere's radius?
+(1) ∛2 : 1
+(2) ∛4 : 1
+(3) ∛6 : 1
+(4) ∛9 : 1
+= 1
+~ Let the cone's radius be r, so its height is h = 2r. Volume of the cone = (1/3)πr^2h = (1/3)πr^2 × 2r = (2/3)πr^3. Let the sphere's radius be R, so its volume = (4/3)πR^3. The volumes are equal: (2/3)πr^3 = (4/3)πR^3. Cancel π and multiply by 3: 2r^3 = 4R^3, so r^3/R^3 = 2. Taking the cube root of both sides, r/R = ∛2/1. So the ratio of the cone's radius to the sphere's radius is ∛2 : 1. The other options would need r^3/R^3 to be 4, 6 or 9.
+
+Q 61 | qa | Mensuration
+A hemisphere and cylinder of equal radii have equal total surface areas. Find the ratio of cylinder height to radius.
+(1) 1:2
+(2) 7:4
+(3) 6:5
+(4) 2:5
+= 1
+~ Let the common radius be r and the height of the cylinder be h. Total surface area of a solid hemisphere = curved part 2πr^2 + flat circular base πr^2 = 3πr^2. Total surface area of a cylinder = 2πr(r + h), which includes both circular ends. Put them equal: 3πr^2 = 2πr(r + h). Divide both sides by πr: 3r = 2r + 2h, so r = 2h and h/r = 1/2. So the ratio of the cylinder's height to the radius is 1:2. Check with r = 2 and h = 1: the hemisphere gives 12π and the cylinder gives 2π × 2 × 3 = 12π.
+
+Q 62 | qa | Mensuration
+A large cubical cake needs to be cut into 64 smaller, identical cubical pieces. What is the minimum number of straight cuts required?
+(1) 8
+(2) 9
+(3) 16
+(4) 63
+= 2
+~ 64 = 4 × 4 × 4, so the cake must be divided into 4 equal parts along its length, 4 along its breadth and 4 along its height. To get 4 parts in one direction we need 4 − 1 = 3 cuts. There are three directions, so the total number of cuts = 3 + 3 + 3 = 9. In general, for n^3 small cubes the number of cuts is 3(n − 1). With 8 cuts, the best is 3 + 3 + 2, giving only 4 × 4 × 3 = 48 pieces, so 8 is not enough. This takes the cake as staying in one place; if pieces could be moved and stacked between cuts, fewer cuts would do, but no such option is given.
+
+Q 63 | qa | Mensuration
+The radius of a cone is raised by 20%, while the height is reduced by 10%. What is the percentage change in the volume of the cone?
+(1) 27.4% decrease
+(2) 29.6% increase
+(3) 4.8% increase
+(4) 5.2% increase
+= 2
+~ Volume of a cone = (1/3)πr^2h, so the volume depends on the square of the radius and on the height. The new radius is 1.2r and the new height is 0.9h. New volume = (1/3)π(1.2r)^2(0.9h) = 1.44 × 0.9 × old volume = 1.296 × old volume. The change is 1.296 − 1 = 0.296, that is, an increase of 29.6%. Check with numbers: take r = 10 and h = 10, then r^2h = 1000; the new value is 12 × 12 × 9 = 1296, which is 29.6% more. Remember to use the radius factor twice, because the radius is squared.
+
+Q 64 | qa | Trigonometry & Heights
+If sinA = 3/5 and A lies in the second quadrant, find the value of (sinA + cosA)^2.
+(1) 0
+(2) 1
+(3) 1/25
+(4) 1/5
+= 3
+~ First find cos A. cos^2 A = 1 − sin^2 A = 1 − 9/25 = 16/25, so cos A is 4/5 or −4/5. In the second quadrant sine is positive but cosine is negative, so cos A = −4/5. Now sin A + cos A = 3/5 − 4/5 = −1/5, and its square is (−1/5)^2 = 1/25. The common mistake is to forget the sign and take cos A = 4/5, which would give 49/25. The value 1 is also wrong, because sin^2 A + cos^2 A = 1, while (sin A + cos A)^2 has the extra term 2 sin A cos A = −24/25, and 1 − 24/25 = 1/25.
+
+Q 65 | qa | Trigonometry & Heights
+If sin A = m/n, then what is the value of (1 + tan^2 A)?
+(1) n^2/(n^2 − m^2)
+(2) 2n^2/(n^2 − m^2)
+(3) n^2/(2(n^2 − m^2))
+(4) 5n^2/(n^2 − m^2)
+= 1
+~ Use the identity 1 + tan^2 A = sec^2 A = 1/cos^2 A. We are given sin A = m/n, so cos^2 A = 1 − sin^2 A = 1 − m^2/n^2 = (n^2 − m^2)/n^2. Turning this over, 1/cos^2 A = n^2/(n^2 − m^2). So 1 + tan^2 A = n^2/(n^2 − m^2). Check with easy numbers: sin A = 3/5, so m = 3 and n = 5. Then tan A = 3/4 and 1 + tan^2 A = 1 + 9/16 = 25/16. The formula gives 25/(25 − 9) = 25/16, the same value. The other options have an extra factor 2, 1/2 or 5.
+
+Q 66 | qa | Geometry
+What is the slope of the line passing through points (2,3) and (4,7)?
+(1) 2
+(2) 3
+(3) 5
+(4) 4
+= 1
+~ The slope of a line through two points (x1, y1) and (x2, y2) is (y2 − y1)/(x2 − x1), that is, the change in y divided by the change in x. Here the points are (2, 3) and (4, 7). The change in y = 7 − 3 = 4 and the change in x = 4 − 2 = 2. So the slope = 4/2 = 2. The option 4 is only the change in y; it has to be divided by the change in x to get the slope. Check: the line with slope 2 through (2, 3) is y = 2x − 1, and at x = 4 it gives y = 7, which matches the second point.
+
+Q 67 | qa | Mensuration
+A sector has a central angle of 180° and a radius of 12 cm. Another sector has a central angle of π/2 radians and the same radius. What is the ratio of the area of the first sector to the area of the second sector?
+(1) 1:2
+(2) 2:1
+(3) 3:1
+(4) 1:3
+= 2
+~ Area of a sector = (θ/360°) × πr^2. Both sectors have the same radius, 12 cm, so their areas are in the ratio of their central angles. First bring both angles to the same unit: π radians = 180°, so π/2 radians = 90°. The ratio of the areas = 180° : 90° = 2 : 1. Check by finding the areas: the first sector is a half circle, with area 1/2 × π × 144 = 72π sq cm; the second is a quarter circle, with area 1/4 × π × 144 = 36π sq cm; 72π : 36π = 2 : 1. The option 1:2 is the reverse order.
+
+Q 68 | qa | Geometry
+What is the total measure of all interior angles in a ten-sided polygon?
+(1) 540°
+(2) 1440°
+(3) 720°
+(4) 900°
+= 2
+~ A polygon with n sides can be divided into (n − 2) triangles by drawing diagonals from one corner, and the angles of each triangle add up to 180°. So the sum of the interior angles = (n − 2) × 180°. For a ten-sided polygon (decagon), n = 10, so the sum = (10 − 2) × 180° = 8 × 180° = 1440°. The other options belong to polygons with fewer sides: 540° is for a pentagon (3 × 180°), 720° is for a hexagon (4 × 180°) and 900° is for a heptagon with seven sides (5 × 180°).
+
+Q 69 | qa | Geometry
+What is the equation of the perpendicular bisector of the line segment connecting the points (2, 8) and (6, 4)?
+(1) y=−x−10
+(2) y=x−2
+(3) y=−x+10
+(4) y=x+2
+= 4
+~ The perpendicular bisector passes through the midpoint of the segment and is at right angles to it. Midpoint = ((2 + 6)/2, (8 + 4)/2) = (4, 6). Slope of the segment = (4 − 8)/(6 − 2) = −4/4 = −1. The product of the slopes of two perpendicular lines is −1, so the slope of the bisector is 1. Its equation is y − 6 = 1(x − 4), so y = x + 2. The option y = −x + 10 is the line through the two given points themselves, not the bisector. The line y = x − 2 has the right slope but gives y = 2 at x = 4, so it misses the midpoint.
+
+Q 70 | qa | Geometry
+The ratios of the perimeters of two similar triangles are expressed as of 3 : 5. Together, their areas total 34 cm^2. What is the area of the larger triangle?
+(1) 9 cm^2
+(2) 15 cm^2
+(3) 25 cm^2
+(4) 35 cm^2
+= 3
+~ In similar triangles the ratio of the perimeters equals the ratio of the matching sides, and the ratio of the areas equals the square of that ratio. The perimeters are in the ratio 3 : 5, so the areas are in the ratio 3^2 : 5^2 = 9 : 25. The total is 9 + 25 = 34 parts, and the total area is 34 cm^2, so one part is 1 cm^2. The larger triangle has 25 parts, so its area is 25 cm^2. The smaller triangle has an area of 9 cm^2, which is given as a trap in option 1. The option 35 cm^2 is impossible because it is more than the total area.
+
+Q 71 | qa | Algebra
+19^3 + 20^3 − 39^3 + 118 is equal to:
+(1) −44342
+(2) −6789
+(3) 0
+(4) 1
+= 1
+~ Notice that 19 + 20 − 39 = 0. When a + b + c = 0, we have a^3 + b^3 + c^3 = 3abc. Take a = 19, b = 20 and c = −39. Then 19^3 + 20^3 − 39^3 = 3 × 19 × 20 × (−39). Now 19 × 20 = 380, 3 × 380 = 1140 and 1140 × 39 = 44460, so this part is −44460. Add the last term: −44460 + 118 = −44342. Check by direct cubes: 6859 + 8000 − 59319 = −44460, the same value. The option 0 comes from wrongly thinking that the cubes also add up to zero.
+
+Q 72 | qa | Trigonometry & Heights
+If cot A = x + 1/x, find cosec^2 A.
+(1) x^2 + 1/x^2 + 1
+(2) x^2 + 1/x^2 + 2
+(3) x^2 + 1/x^2 + 3
+(4) x^2 + 1/x^2 + 4
+= 3
+~ Use the identity cosec^2 A = 1 + cot^2 A. First square cot A: (x + 1/x)^2 = x^2 + 2 × x × 1/x + 1/x^2 = x^2 + 1/x^2 + 2, because x × 1/x = 1. Now add 1: cosec^2 A = x^2 + 1/x^2 + 2 + 1 = x^2 + 1/x^2 + 3. Check with x = 1: cot A = 1 + 1 = 2, so cosec^2 A = 1 + 4 = 5, and the answer gives 1 + 1 + 3 = 5. The option with + 2 is only cot^2 A; the 1 from the identity has not been added there.
+
+Q 73 | qa | Geometry
+A tangent line PA is drawn from an external point P to a circle. If the radius is 8 cm and the distance from P to the center is 17 cm, what is the length of the tangent PA?
+(1) 9 cm
+(2) 15 cm
+(3) 25 cm
+(4) 28 cm
+= 2
+~ The radius drawn to the point of contact is perpendicular to the tangent. So if O is the centre, the triangle OAP has a right angle at A, with OA = 8 cm (radius) and OP = 17 cm (hypotenuse). By the Pythagoras theorem, PA^2 = OP^2 − OA^2 = 17^2 − 8^2 = 289 − 64 = 225. So PA = √225 = 15 cm. The numbers 8, 15, 17 are a well-known Pythagorean set. The option 9 cm comes from simply subtracting 17 − 8, which is the shortest distance from P to the circle. Options 25 cm and 28 cm are longer than the hypotenuse, so they are not possible.
+
+Q 74 | qa | Geometry
+When two tangents, PA and PB, are drawn to a circle from a point P outside the circle, and the angle between them is 90°, what is the distance from P to the center (O) of the circle, if the radius is 5 cm?
+(1) 5 cm
+(2) 5√2 cm
+(3) 10 cm
+(4) 5√3 cm
+= 2
+~ The radius is perpendicular to the tangent at the point of contact, so the angles at A and B are 90°. The angle at P is also 90°, so the fourth angle at O is 360° − 270° = 90°. Also OA = OB = 5 cm, so PAOB is a square of side 5 cm. OP is the diagonal of this square, so OP = 5√2 cm. Another way: OP bisects the angle at P, so angle APO = 45°, and sin 45° = OA/OP gives 1/√2 = 5/OP, so OP = 5√2 cm. The distance would be 10 cm only if the angle between the tangents was 60°.
+
+Q 75 | qa | Number System & Simplification
+Multiply 0.45 by 0.6 and express the result as a decimal.
+(1) 0.86
+(2) 0.27
+(3) 0.76
+(4) 0.54
+= 2
+~ First multiply the numbers without the decimal points: 45 × 6 = 270. Now count the decimal places: 0.45 has two and 0.6 has one, three in all. So put the decimal point three places from the right: 0.270, which is the same as 0.27. Check with fractions: 45/100 × 6/10 = 270/1000 = 27/100 = 0.27. You can also check by size: 0.6 is less than 1, so the product must be smaller than 0.45. Only 0.27 is smaller than 0.45, so the options 0.86, 0.76 and 0.54 are ruled out at once.
+
+Q 76 | eng | Vocabulary
+Select the most appropriate synonym of the given word: 'REBELLIOUS'
+(1) Submissive
+(2) Obedient
+(3) Disobedient
+(4) Agreeable
+= 3
+~ "Rebellious" describes a person who refuses to obey rules or fights against authority, as in "a rebellious teenager" or "rebellious soldiers". The word closest in meaning is "disobedient", which means refusing to do what one is told. The other three options go the opposite way: "submissive" means ready to give in to others, "obedient" means willing to follow orders, and "agreeable" means pleasant or ready to agree. They are antonyms or near-antonyms of the given word, so only "disobedient" can be its synonym. Other synonyms are defiant, mutinous and insubordinate.
+
+Q 77 | eng | Vocabulary
+Select the most appropriate synonym of the given word: 'EULOGY'
+(1) Tribute
+(2) Criticism
+(3) Insult
+(4) Condemnation
+= 1
+~ A "eulogy" is a speech or piece of writing that praises someone highly, especially a person who has just died. The word comes from Greek, where "eu" means "well" and "logos" means "word" or "speech", so it literally means speaking well of someone. "Tribute", something said or done to show respect and admiration, is the closest word. "Criticism" means pointing out faults, "insult" means a rude remark, and "condemnation" means very strong disapproval. All three are negative, while a eulogy is always full of praise.
+
+Q 78 | eng | Vocabulary
+Select the most appropriate antonym of the given word. 'Turpitude'
+(1) Depravity
+(2) Vice
+(3) Morality
+(4) Sin
+= 3
+~ "Turpitude" means very wicked or shameful behaviour; it is most often seen in the legal phrase "moral turpitude", used for dishonest or immoral conduct. The question asks for the antonym, the word with the opposite meaning. "Morality" means good and right behaviour based on principles, so it is the opposite. "Depravity" (moral corruption), "vice" (an evil or immoral habit) and "sin" (an act that breaks a moral or religious law) are all close in meaning to turpitude. They are its synonyms, not its antonyms.
+
+Q 79 | eng | Idioms & One-word Substitution
+Choose the correct meaning of idiom:
+'To cry stinking fish'
+(1) Boasting excessively
+(2) Ridiculing others
+(3) Taking pride silently
+(4) Undervaluing one's own worth or effort
+= 4
+~ Think of a fish seller who shouts in the market that his own fish is stinking. He is running down his own goods, and nobody will buy them. So "to cry stinking fish" means to speak badly of one's own work, goods or abilities, that is, to undervalue one's own worth or effort. "Boasting excessively" is the opposite idea. "Ridiculing others" is wrong because the idiom is about belittling oneself, not other people. "Taking pride silently" is also wrong, because there is no pride in the idiom and "cry" means to call out aloud.
+
+Q 80 | eng | Spelling
+Which is the correct spelling for 'a statement of beliefs'?
+(1) Creed
+(2) Creade
+(3) Crid
+(4) Credd
+= 1
+~ The correct spelling is "creed", C-R-E-E-D. It means a set or formal statement of beliefs, especially religious beliefs, as in "people of every caste and creed". The word comes from the Latin "credo", meaning "I believe", and the same root is seen in "credit", "credible" and "credence". The long "ee" sound is written with a double e, as in "need" and "speed". "Creade", "Crid" and "Credd" are not English words. The first adds a wrong "a" and a final "e", the second shortens the vowel, and the third doubles the "d" in place of the "e".
+
+Q 81 | eng | Spelling
+Find the correctly spelled word meaning having a harmful effect.
+(1) Deleterious
+(2) Deliterious
+(3) Deleterous
+(4) Deletrious
+= 1
+~ The correct spelling is "deleterious", D-E-L-E-T-E-R-I-O-U-S. It means harmful or damaging, as in "Smoking has a deleterious effect on health". An easy way to remember it is to take the word "delete" and add "rious": delete + rious. "Deliterious" wrongly writes "i" in place of the second "e", perhaps by confusion with "delicious". "Deleterous" leaves out the "i" before "ous", and "Deletrious" leaves out the third "e" after "t". So only the first option has all the letters in the right order.
+
+Q 82 | eng | Idioms & One-word Substitution
+Choose the correct one-word substitute for: 'A person who opposes war or use of violence'.
+(1) Pacifist
+(2) Terrorist
+(3) Militant
+(4) Revolutionary
+= 1
+~ A "pacifist" is a person who believes that war and violence are wrong and that disputes should be settled peacefully. The word is linked to the Latin "pax", meaning peace, which is also behind "pacify" (to make calm). A "terrorist" uses violence and fear to reach political aims, so it is the opposite. A "militant" is a person ready to use force or strong pressure in support of a cause. A "revolutionary" works for a complete change of the political or social system, often by force. None of these three opposes violence as a principle.
+
+Q 83 | eng | Idioms & One-word Substitution
+Choose the correct one-word substitute for: 'A belief or opinion that goes against the established doctrine, especially in religion or ideology'.
+(1) Sedition
+(2) Heresy
+(3) Blasphemy
+(4) Schism
+= 2
+~ "Heresy" is a belief or opinion that goes against the accepted teaching of a religion or any established doctrine; a person who holds such a belief is a "heretic". "Blasphemy" is the most confusing option, but it means speaking or acting with disrespect towards God or sacred things. It is an insulting act or speech, not a different belief. "Sedition" means words or actions that encourage people to rebel against the government. "Schism" means a split of a group, especially a church, into two parts because of differences. The definition speaks of an opinion against doctrine, so "heresy" is right.
+
+Q 84 | eng | Fill in the Blanks & Cloze Test
+Fill in the blank with the correct inversion structure:
+No sooner had he entered the room _______ the fire alarm went off.
+(1) when
+(2) than
+(3) but
+(4) and then
+= 2
+~ "No sooner" is always followed by "than". "Sooner" is a comparative form, and comparatives take "than". When "No sooner" begins the sentence, the helping verb comes before the subject (inversion): No sooner + had + subject + past participle ... than + simple past. So the sentence is "No sooner had he entered the room than the fire alarm went off", which means the alarm rang just after he entered. "When" goes with "hardly" and "scarcely", as in "Hardly had he entered the room when the alarm went off". "But" and "and then" do not complete this fixed pair.
+
+Q 85 | eng | Error Spotting & Sentence Improvement
+Find the part of the sentence that contains an error:
+The training program was designed (1)/ to make the employees capable to handle (2)/ complex queries efficiently (3)/ in customer support operations. (4)/
+(1) (1)
+(2) (2)
+(3) (3)
+(4) (4)
+= 2
+~ The error is in part (2). The adjective "capable" is followed by the preposition "of" and a gerund (verb + ing), not by "to" and an infinitive. So "capable to handle" should be "capable of handling". The mix-up often comes from "able", which does take the infinitive: "able to handle" but "capable of handling". The correct sentence is "The training program was designed to make the employees capable of handling complex queries efficiently in customer support operations." Part (1) has a correct passive verb, part (3) uses the adverb "efficiently" properly, and part (4) is also correct.
+
+Q 86 | eng | Voice & Narration
+Change the following from active to passive:
+The nurse will give you the injection.
+(1) You will be given the injection by the nurse.
+(2) You are given the injection by the nurse.
+(3) You will have been given the injection by the nurse.
+(4) You were being given the injection by the nurse.
+= 1
+~ The active verb "will give" is in the simple future tense. Its passive form is will + be + past participle, that is, "will be given". The verb "give" has two objects, "you" and "the injection". Here "you" becomes the subject, "the injection" stays after the verb, and "the nurse" comes after "by": "You will be given the injection by the nurse." Option 2 uses the simple present passive (are given), option 3 the future perfect passive (will have been given), and option 4 the past continuous passive (were being given). They all change the tense, which is not allowed in a change of voice.
+
+Q 87 | eng | Error Spotting & Sentence Improvement
+Find the part of the sentence that contains an error:
+It was not until the second report (1)/ was leaked to the press (2)/ did the ministry issue (3)/ a formal clarification. (4)
+(1) (1)
+(2) (2)
+(3) (3)
+(4) (4)
+= 3
+~ The error is in part (3). When a sentence begins with "It was not until ...", the second part must begin with "that" and keep the normal word order (subject + verb). So "did the ministry issue" should be "that the ministry issued". The correct sentence is "It was not until the second report was leaked to the press that the ministry issued a formal clarification." Inversion with "did" is used only when the sentence itself begins with "Not until": "Not until the second report was leaked to the press did the ministry issue a formal clarification." Parts (1), (2) and (4) are correct.
+
+Q 88 | eng | Vocabulary
+Select the sentence containing the homonym of the highlighted word:
+The monk meditated beneath the ancient 'corbel' protruding from the chapel wall.
+(1) The corbel cracked under the weight of the vaulted stone.
+(2) The corbel was adorned with grotesques typical of Gothic style.
+(3) The scholar explained the political corbel in Machiavellian strategy.
+(4) The mason restored the damaged stone corbel last year.
+= 3
+~ In such questions we look for the sentence where the same word is used in a different sense. A "corbel" is a block of stone, wood or brick that sticks out from a wall and supports a weight above it, such as an arch or a beam. The given sentence uses this building sense. Option 1 (it cracked under stone), option 2 (it was decorated in Gothic style) and option 4 (a mason repaired it) all use the same architectural meaning. Only option 3 speaks of a "political corbel", a figurative use meaning a support in politics, so it is the one with a different sense. This is not a usual dictionary meaning; the answer is reached by elimination.
+
+Q 89 | eng | Voice & Narration
+Convert the sentence provided below from its passive voice structure to an active voice structure:
+The audience was made to believe that the product was revolutionary.
+(1) The presenter made the audience believe the product was revolutionary.
+(2) The audience believed the product to be revolutionary.
+(3) The audience was forced to believe in the product.
+(4) The presenter convinced the audience of the product's use.
+= 1
+~ The passive "was made to believe" becomes "made ... believe" in the active voice. After "make" in the active voice we use the verb without "to" (made the audience believe), while the passive form takes "to" (was made to believe). The doer is not given in the question, so a suitable subject, "the presenter", is supplied. Option 2 has an active verb, but it loses the idea that somebody made the audience believe. Option 3 is still in the passive voice and changes "made" to "forced". Option 4 changes the meaning, because it speaks of the product's use and not of its being revolutionary.
+
+Q 90 | eng | Error Spotting & Sentence Improvement
+Choose the most suitable option to replace the highlighted part of the sentence:
+He 'took pain' to finish the task on time.
+(1) had pain
+(2) took pains
+(3) gave pain
+(4) took the pain
+= 2
+~ The correct idiom is "to take pains", which means to make a great effort or to be very careful in doing something. In this idiom the noun is always plural: "pains" here means trouble or effort, while the singular "pain" means physical or mental suffering. So the sentence should be "He took pains to finish the task on time." "Had pain" means that he was suffering, "gave pain" means that he hurt someone, and "took the pain" is not the standard idiom because it keeps the singular noun. A related word is "painstaking", which means very careful and thorough.
+
+Q 91 | eng | Reading Comprehension
+Read the following passage and answer the questions based on the passage:
+Language has rarely been a neutral vehicle of communication; in colonial India, it functioned as an instrument of control, ideology, and identity. The British administration, while ostensibly engaged in civilizing and educating the colonized, meticulously manipulated linguistic hierarchies to entrench authority. English, elevated to the status of official and judicial language, was not merely a tool of governance—it became a symbol of intellectual legitimacy and social mobility. Indigenous languages, by contrast, were systematically subordinated, fragmented, and recast as vernaculars—a term that subtly suggested parochialism and inferiority. The imposition of English education through Macaulay's Minute of 1835 was more than a curricular reform; it was a calculated cultural intervention. The production of a class of Indians who were, in Macaulay's words, "Indian in blood and color, but English in taste," exemplified a form of linguistic hegemony designed to internalize colonial values. English became the medium through which the colonized were taught to perceive themselves and their traditions through the lens of imperial rationality, often resulting in alienation from indigenous epistemologies. Simultaneously, the colonial state's treatment of regional languages was riddled with contradictions. While British administrators encouraged the codification of Indian languages, such efforts often stripped them of their oral fluidity and cultural nuance. Sanskrit and Persian, once associated with prestige, were gradually marginalized, while languages like Hindi and Urdu became arenas of communal and political contestation—each championed by different religious and regional groups, further entrenching societal divisions. This reshaping of linguistic order served dual purposes: facilitating administrative efficiency and diffusing dissent. A populace divided along linguistic and communal lines was easier to govern. Moreover, fluency in English became a gatekeeping mechanism for bureaucratic inclusion and economic opportunity, thereby embedding inequality into the fabric of colonial modernity. In essence, language under colonial rule was not just about grammar or vocabulary—it was about access, allegiance, and authority. Understanding this interplay offers a lens into how colonial power was sustained not only through coercion but also through cultural engineering. In post-colonial India, the legacies of this linguistic stratification continue to reverberate in educational policy, social mobility, and debates over language and identity.
+What was the primary role of English in colonial India according to the passage?
+(1) Enhancing regional unity
+(2) Facilitating oral traditions
+(3) Legitimizing colonial ideology and control
+(4) Promoting Indian languages
+= 3
+~ The opening line says that language in colonial India "functioned as an instrument of control, ideology, and identity". The passage adds that English was "not merely a tool of governance" but "a symbol of intellectual legitimacy", and that it was used to make Indians accept colonial values. So its main role was to legitimize colonial ideology and control. "Enhancing regional unity" is wrong, because the language policy divided people along linguistic and communal lines. "Facilitating oral traditions" is wrong, because Indian languages lost their "oral fluidity". "Promoting Indian languages" is also wrong, because they were "systematically subordinated".
+
+Q 92 | eng | Reading Comprehension
+Read the following passage and answer the questions based on the passage:
+Language has rarely been a neutral vehicle of communication; in colonial India, it functioned as an instrument of control, ideology, and identity. The British administration, while ostensibly engaged in civilizing and educating the colonized, meticulously manipulated linguistic hierarchies to entrench authority. English, elevated to the status of official and judicial language, was not merely a tool of governance—it became a symbol of intellectual legitimacy and social mobility. Indigenous languages, by contrast, were systematically subordinated, fragmented, and recast as vernaculars—a term that subtly suggested parochialism and inferiority. The imposition of English education through Macaulay's Minute of 1835 was more than a curricular reform; it was a calculated cultural intervention. The production of a class of Indians who were, in Macaulay's words, "Indian in blood and color, but English in taste," exemplified a form of linguistic hegemony designed to internalize colonial values. English became the medium through which the colonized were taught to perceive themselves and their traditions through the lens of imperial rationality, often resulting in alienation from indigenous epistemologies. Simultaneously, the colonial state's treatment of regional languages was riddled with contradictions. While British administrators encouraged the codification of Indian languages, such efforts often stripped them of their oral fluidity and cultural nuance. Sanskrit and Persian, once associated with prestige, were gradually marginalized, while languages like Hindi and Urdu became arenas of communal and political contestation—each championed by different religious and regional groups, further entrenching societal divisions. This reshaping of linguistic order served dual purposes: facilitating administrative efficiency and diffusing dissent. A populace divided along linguistic and communal lines was easier to govern. Moreover, fluency in English became a gatekeeping mechanism for bureaucratic inclusion and economic opportunity, thereby embedding inequality into the fabric of colonial modernity. In essence, language under colonial rule was not just about grammar or vocabulary—it was about access, allegiance, and authority. Understanding this interplay offers a lens into how colonial power was sustained not only through coercion but also through cultural engineering. In post-colonial India, the legacies of this linguistic stratification continue to reverberate in educational policy, social mobility, and debates over language and identity.
+What is implied by calling native languages "vernaculars"?
+(1) They were widely respected
+(2) They were seen as equal to English
+(3) They were considered culturally rich
+(4) They were regarded as inferior or parochial
+= 4
+~ The passage says that Indian languages were "recast as vernaculars—a term that subtly suggested parochialism and inferiority". "Parochialism" means a narrow, local outlook, and "inferiority" means being of lower rank. So the word implied that these languages were inferior or parochial, which is option 4. The same sentence says they were "systematically subordinated", that is, placed below English, so "widely respected" and "seen as equal to English" are both against the passage. "Considered culturally rich" is also wrong, because the term lowered the value of these languages and did not praise their culture.
+
+Q 93 | eng | Reading Comprehension
+Read the following passage and answer the questions based on the passage:
+Language has rarely been a neutral vehicle of communication; in colonial India, it functioned as an instrument of control, ideology, and identity. The British administration, while ostensibly engaged in civilizing and educating the colonized, meticulously manipulated linguistic hierarchies to entrench authority. English, elevated to the status of official and judicial language, was not merely a tool of governance—it became a symbol of intellectual legitimacy and social mobility. Indigenous languages, by contrast, were systematically subordinated, fragmented, and recast as vernaculars—a term that subtly suggested parochialism and inferiority. The imposition of English education through Macaulay's Minute of 1835 was more than a curricular reform; it was a calculated cultural intervention. The production of a class of Indians who were, in Macaulay's words, "Indian in blood and color, but English in taste," exemplified a form of linguistic hegemony designed to internalize colonial values. English became the medium through which the colonized were taught to perceive themselves and their traditions through the lens of imperial rationality, often resulting in alienation from indigenous epistemologies. Simultaneously, the colonial state's treatment of regional languages was riddled with contradictions. While British administrators encouraged the codification of Indian languages, such efforts often stripped them of their oral fluidity and cultural nuance. Sanskrit and Persian, once associated with prestige, were gradually marginalized, while languages like Hindi and Urdu became arenas of communal and political contestation—each championed by different religious and regional groups, further entrenching societal divisions. This reshaping of linguistic order served dual purposes: facilitating administrative efficiency and diffusing dissent. A populace divided along linguistic and communal lines was easier to govern. Moreover, fluency in English became a gatekeeping mechanism for bureaucratic inclusion and economic opportunity, thereby embedding inequality into the fabric of colonial modernity. In essence, language under colonial rule was not just about grammar or vocabulary—it was about access, allegiance, and authority. Understanding this interplay offers a lens into how colonial power was sustained not only through coercion but also through cultural engineering. In post-colonial India, the legacies of this linguistic stratification continue to reverberate in educational policy, social mobility, and debates over language and identity.
+According to the passage, why was Macaulay's Minute significant?
+(1) It promoted multilingual education
+(2) It introduced oral language reforms
+(3) It institutionalized English as a tool of cultural dominance
+(4) It strengthened Sanskrit and Persian education
+= 3
+~ The passage calls the English education brought by Macaulay's Minute of 1835 "more than a curricular reform"; it was "a calculated cultural intervention" and an example of "linguistic hegemony designed to internalize colonial values". "Hegemony" means dominance of one group over others. So the Minute mattered because it made English an established tool of cultural dominance. It did not promote multilingual education, because it imposed one language, English. The passage mentions no oral language reform. It also says that Sanskrit and Persian were "gradually marginalized", so they were not strengthened.
+
+Q 94 | eng | Reading Comprehension
+Read the following passage and answer the questions based on the passage:
+Language has rarely been a neutral vehicle of communication; in colonial India, it functioned as an instrument of control, ideology, and identity. The British administration, while ostensibly engaged in civilizing and educating the colonized, meticulously manipulated linguistic hierarchies to entrench authority. English, elevated to the status of official and judicial language, was not merely a tool of governance—it became a symbol of intellectual legitimacy and social mobility. Indigenous languages, by contrast, were systematically subordinated, fragmented, and recast as vernaculars—a term that subtly suggested parochialism and inferiority. The imposition of English education through Macaulay's Minute of 1835 was more than a curricular reform; it was a calculated cultural intervention. The production of a class of Indians who were, in Macaulay's words, "Indian in blood and color, but English in taste," exemplified a form of linguistic hegemony designed to internalize colonial values. English became the medium through which the colonized were taught to perceive themselves and their traditions through the lens of imperial rationality, often resulting in alienation from indigenous epistemologies. Simultaneously, the colonial state's treatment of regional languages was riddled with contradictions. While British administrators encouraged the codification of Indian languages, such efforts often stripped them of their oral fluidity and cultural nuance. Sanskrit and Persian, once associated with prestige, were gradually marginalized, while languages like Hindi and Urdu became arenas of communal and political contestation—each championed by different religious and regional groups, further entrenching societal divisions. This reshaping of linguistic order served dual purposes: facilitating administrative efficiency and diffusing dissent. A populace divided along linguistic and communal lines was easier to govern. Moreover, fluency in English became a gatekeeping mechanism for bureaucratic inclusion and economic opportunity, thereby embedding inequality into the fabric of colonial modernity. In essence, language under colonial rule was not just about grammar or vocabulary—it was about access, allegiance, and authority. Understanding this interplay offers a lens into how colonial power was sustained not only through coercion but also through cultural engineering. In post-colonial India, the legacies of this linguistic stratification continue to reverberate in educational policy, social mobility, and debates over language and identity.
+What contradiction does the passage point out in British treatment of Indian languages?
+(1) English was discouraged for administration
+(2) Persian was elevated over Hindi
+(3) Codification preserved linguistic purity
+(4) Codification ignored oral and cultural nuances
+= 4
+~ The passage says that the colonial state's treatment of regional languages was "riddled with contradictions". The British "encouraged the codification of Indian languages", which looks like support, but "such efforts often stripped them of their oral fluidity and cultural nuance". So codification (fixing a language by written rules) ignored oral and cultural nuances, which is option 4. Option 3 is wrong, because the passage speaks of a loss and says nothing about preserving purity. Option 1 is false, because English was raised to the official and judicial language. Option 2 is false, because Persian was gradually marginalized.
+
+Q 95 | eng | Reading Comprehension
+Read the following passage and answer the questions based on the passage:
+Language has rarely been a neutral vehicle of communication; in colonial India, it functioned as an instrument of control, ideology, and identity. The British administration, while ostensibly engaged in civilizing and educating the colonized, meticulously manipulated linguistic hierarchies to entrench authority. English, elevated to the status of official and judicial language, was not merely a tool of governance—it became a symbol of intellectual legitimacy and social mobility. Indigenous languages, by contrast, were systematically subordinated, fragmented, and recast as vernaculars—a term that subtly suggested parochialism and inferiority. The imposition of English education through Macaulay's Minute of 1835 was more than a curricular reform; it was a calculated cultural intervention. The production of a class of Indians who were, in Macaulay's words, "Indian in blood and color, but English in taste," exemplified a form of linguistic hegemony designed to internalize colonial values. English became the medium through which the colonized were taught to perceive themselves and their traditions through the lens of imperial rationality, often resulting in alienation from indigenous epistemologies. Simultaneously, the colonial state's treatment of regional languages was riddled with contradictions. While British administrators encouraged the codification of Indian languages, such efforts often stripped them of their oral fluidity and cultural nuance. Sanskrit and Persian, once associated with prestige, were gradually marginalized, while languages like Hindi and Urdu became arenas of communal and political contestation—each championed by different religious and regional groups, further entrenching societal divisions. This reshaping of linguistic order served dual purposes: facilitating administrative efficiency and diffusing dissent. A populace divided along linguistic and communal lines was easier to govern. Moreover, fluency in English became a gatekeeping mechanism for bureaucratic inclusion and economic opportunity, thereby embedding inequality into the fabric of colonial modernity. In essence, language under colonial rule was not just about grammar or vocabulary—it was about access, allegiance, and authority. Understanding this interplay offers a lens into how colonial power was sustained not only through coercion but also through cultural engineering. In post-colonial India, the legacies of this linguistic stratification continue to reverberate in educational policy, social mobility, and debates over language and identity.
+What lasting impact of colonial language policy does the passage highlight?
+(1) Improved literacy in rural areas
+(2) Complete linguistic equality post-Independence
+(3) Lingering stratification in education and opportunity
+(4) Decentralized governance
+= 3
+~ The last sentence gives the answer: "In post-colonial India, the legacies of this linguistic stratification continue to reverberate in educational policy, social mobility, and debates over language and identity." "Stratification" means division into higher and lower levels, and "reverberate" means to go on having an effect. So the lasting impact is lingering stratification in education and opportunity. "Complete linguistic equality post-Independence" says the opposite of this sentence. "Improved literacy in rural areas" and "decentralized governance" are not mentioned anywhere in the passage, so they cannot be chosen.
+
+Q 96 | eng | Voice & Narration
+A sentence is provided in direct speech. From the four given options, choose the one that most accurately conveys the sentence in its corresponding indirect speech.
+He said, "What are you doing?"
+(1) He asked what are you doing.
+(2) He asked what I had been doing.
+(3) He asked what was I doing.
+(4) He asked what I was doing.
+= 4
+~ In reporting a question, "said" becomes "asked", the question word "what" joins the two parts, and the question order changes to statement order (subject before verb). As the reporting verb is in the past, the present continuous "are doing" becomes the past continuous "was doing", and "you" becomes "I", the person spoken to. So we get "He asked what I was doing." Option 1 changes neither the tense nor the word order. Option 2 uses the past perfect continuous "had been doing", which would come from "were you doing". Option 3 keeps the question order "was I", which is wrong in indirect speech.
+
+Q 97 | eng | Voice & Narration
+A sentence is provided in direct speech. From the four given options, choose the one that most accurately conveys the sentence in its corresponding indirect speech.
+She said, "Let him not be disturbed during the meeting."
+(1) She asked not to disturb him during the meeting.
+(2) She advised that he should not be disturbed during the meeting.
+(3) She said that let him not be disturbed.
+(4) She ordered no one disturb him.
+= 2
+~ "Let him not be disturbed" is an imperative sentence in the passive voice. In indirect speech, such a "let" sentence is reported with a verb like "advised" or "suggested", followed by "that ... should", and the passive form is kept: "She advised that he should not be disturbed during the meeting." Option 1 changes the passive into the active "to disturb him" and does not say who was asked. Option 3 wrongly keeps "let" after "that", and it also leaves out "during the meeting". Option 4 changes the advice into an order, turns the sentence active and drops "during the meeting".
+
+Q 98 | eng | Voice & Narration
+A sentence is provided in indirect speech. From the four given options, choose the one that most accurately conveys the sentence in its corresponding direct speech.
+The professor said that had he known earlier, he would have made the necessary arrangements.
+(1) "If I knew earlier, I would have made the necessary arrangements," said the professor.
+(2) "Had I known earlier, I would have made the necessary arrangements," said the professor.
+(3) "If I would have known earlier, I would make arrangements," the professor said.
+(4) "Had I knew earlier, I would arrange things," said the professor.
+= 2
+~ The sentence is a third conditional: "had he known" (past perfect with inversion, meaning "if he had known") + "would have made". The verb forms of a third conditional do not change between direct and indirect speech; only the pronoun "he" goes back to "I". So the direct form is "Had I known earlier, I would have made the necessary arrangements." Option 1 wrongly uses the simple past "knew" with "would have made". Option 3 wrongly puts "would have" in the if-clause and changes the main verb to "would make". Option 4 has "Had I knew", which is ungrammatical, because "had" needs the past participle "known".
+
+Q 99 | eng | Sentence Arrangement
+Rearrange the following sentences to form a meaningful passage:
+1. Ocean acidification is a consequence of increased CO2 emissions.
+2. This leads to a decline in marine biodiversity.
+3. Coral reefs are particularly vulnerable to acidification.
+4. Urgent action is required to reduce emissions and mitigate damage.
+(1) 2-3-1-4
+(2) 1-3-2-4
+(3) 3-1-2-4
+(4) 4-1-2-3
+= 2
+~ Sentence 1 introduces the topic, ocean acidification, and gives its cause, so it comes first. Sentence 3 tells who suffers most from it: coral reefs. Sentence 2 begins with "This leads to", which points back to the harm to coral reefs and gives the result, a decline in marine biodiversity. Sentence 4 gives the solution, urgent action, so it closes the passage. The order is 1-3-2-4: cause, effect on reefs, wider result, remedy. Option 1 begins with "This", which has nothing before it to refer to. Option 3 speaks of the effect before the topic is introduced, and option 4 starts with the solution.
+
+Q 100 | eng | Sentence Arrangement
+Rearrange the following sentences in correct order to make a logical passage.
+1. Therefore, emotional intelligence is highly valued in leadership.
+2. Emotional intelligence (EQ) is distinct from IQ.
+3. It involves understanding and managing one's own emotions.
+4. It also includes perceiving and influencing others' emotions.
+(1) 2-1-3-4
+(2) 2-3-4-1
+(3) 2-4-1-3
+(4) 3-4-2-1
+= 2
+~ Sentence 2 names the topic, emotional intelligence, so it comes first. Sentence 3 begins with "It", which refers to emotional intelligence, and explains the first part: managing one's own emotions. Sentence 4 says "It also includes", and the word "also" shows that it adds a second point after sentence 3: the emotions of others. Sentence 1 begins with "Therefore", so it is the conclusion and comes last. The order is 2-3-4-1. Options 1 and 3 place the conclusion "Therefore" in the middle, before the explanation is complete. Option 4 starts with "It", which has no noun before it to refer to.

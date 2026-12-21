@@ -671,6 +671,11 @@ CGL_PAPERS = [
   # sheets (copies via PW's Drive). hi_own: the sheet had no Hindi, so the Hindi of that paper is Learn with Anil's translation.
   _cgl_t1('c25d13s2', 2025, '13 September', 2, '12:30 PM', 'cgl-2025-tier1-13sep-shift2.txt'),
   _cgl_t1('c25d14s3', 2025, '14 September', 3, '4:00 PM', 'cgl-2025-tier1-14sep-shift3.txt'),
+  _cgl_t1('c25d15s1', 2025, '15 September', 1, '9:00 AM', 'cgl-2025-tier1-15sep-shift1.txt'),
+  _cgl_t1('c25d15s3', 2025, '15 September', 3, '4:00 PM', 'cgl-2025-tier1-15sep-shift3.txt'),
+  _cgl_t1('c25d16s2', 2025, '16 September', 2, '12:30 PM', 'cgl-2025-tier1-16sep-shift2.txt'),
+  _cgl_t1('c25d17s2', 2025, '17 September', 2, '12:30 PM', 'cgl-2025-tier1-17sep-shift2.txt'),
+  _cgl_t1('c25d17s3', 2025, '17 September', 3, '4:00 PM', 'cgl-2025-tier1-17sep-shift3.txt'),
   dict(id='c25t2', file='cgl-2025-tier2-paper1.txt', year=2025, stage='Tier-II Paper I', short='Tier-II 2025 · Paper I',
        title='SSC CGL 2025 Tier-II, Paper I', notif='Held 19 January 2026 · SSC key', held='19 January 2026',
        key="SSC's answer key as marked on the candidate's response sheet", fmt='mcq', slug='ssc-cgl-2025-tier-2-paper-1-question-paper-with-answers',
@@ -876,6 +881,9 @@ MTS_PAPERS = [
   _mts('mts22a', '7 July', 1, '9:00 AM', 'mts-2022-07jul-shift1.txt', 2022, hi_own=True),
   _mts('mts22b', '7 July', 2, '1:00 PM', 'mts-2022-07jul-shift2.txt', 2022, hi_own=True),
   _mts('mts22c', '7 July', 3, '5:00 PM', 'mts-2022-07jul-shift3.txt', 2022, hi_own=True),
+  _mts('mts22d', '8 July', 1, '9:00 AM', 'mts-2022-08jul-shift1.txt', 2022, hi_own=True),
+  _mts('mts22e', '8 July', 2, '1:00 PM', 'mts-2022-08jul-shift2.txt', 2022, hi_own=True),
+  _mts('mts22f', '8 July', 3, '5:00 PM', 'mts-2022-08jul-shift3.txt', 2022, hi_own=True),
 ]
 MTS_SUBJECTS = [
   ('qa',  'Numerical & Mathematical Ability', 'maths', ['Number System & Simplification', 'Percentage, Profit & Interest', 'Ratio, Average & Mixtures', 'Time, Work, Speed & Distance', 'Algebra', 'Geometry', 'Mensuration', 'Trigonometry & Heights', 'Data Interpretation & Statistics']),
@@ -5091,7 +5099,7 @@ def exam_confs():
            papers_note=("Every paper is SSC's own question paper as candidates print it from SSC's portal (the response sheet), with the answer SSC marked as correct. "
                         "The Tier-I sheets are from the answer-key stage, so SSC's final key may differ for a few questions. "
                         "Each shift had a different paper. English Comprehension is in English only; every other question is in English and Hindi, as printed, "
-                        "except that the Hindi of Shifts 2, 3 and 4 of 14 July 2023 is Learn with Anil's translation. Questions 3 to 6 of 14 September 2025 Shift 3 are missing from the sheet and are left out."),
+                        "except that the Hindi of Shifts 2, 3 and 4 of 14 July 2023 is Learn with Anil's translation. Questions 3 to 6 of 14 September 2025 Shift 3 and question 95 of 17 September 2025 Shift 2 are missing from the sheets and are left out."),
            l2_line=("Questions are shown in English and in Hindi, as printed in SSC's papers (Shifts 2, 3 and 4 of 14 July 2023: Hindi translation by Learn with Anil). "
                     "English Comprehension is in English only.")),
       dict(id='rrb-ntpc', dir='rrb-ntpc', src='rrb-ntpc', key='rrb-ntpc', name='RRB NTPC', short='RRB NTPC', seo='RRB NTPC',
@@ -5175,7 +5183,7 @@ def exam_confs():
            eyebrow=f"SSC · Multi-Tasking (Non-Technical) Staff &amp; Havaldar · {mts_text()['years']}",
            papers_note=("Every paper is SSC's own question paper as candidates print it from SSC's portal (the response sheet), with the answer SSC marked as correct. "
                         "The sheets are from the answer-key stage, so SSC's final key may differ for a few questions. Each shift had a different paper. "
-                        "The three papers of 7 July 2022 are of the exam SSC calls MTS 2021, in the older pattern of 100 questions. "
+                        "The six papers of 7 and 8 July 2022 are of the exam SSC calls MTS 2021, in the older pattern of 100 questions. "
                         "The English section is in English only; the other 2024 questions are in English and Hindi as printed in SSC's Hindi paper, except a few "
                         "that could not be read on the Hindi sheet. The Hindi of the 2022 and 2023 papers is Learn with Anil's translation, and a few questions that SSC printed "
                         "only in Hindi on those sheets are given with an English translation. Two questions of 30 September 2024 Shift 1 are cut off on the sheet and are left out."),
@@ -8002,7 +8010,7 @@ def FAQ_MTS(total, npapers):
       ('What is the SSC MTS exam pattern?',
        'One computer-based exam in two sessions on the same day, 45 minutes each. Session I has Numerical & Mathematical Ability (20 questions) and Reasoning '
        'Ability & Problem Solving (20) with no negative marking. Session II has General Awareness (25) and English Language & Comprehension (25), and one mark '
-       'is cut for each wrong answer. Each question carries 3 marks: 90 questions, 270 marks. Havaldar candidates also take a PET/PST. The papers of 7 July 2022 follow the older pattern: '
+       'is cut for each wrong answer. Each question carries 3 marks: 90 questions, 270 marks. Havaldar candidates also take a PET/PST. The papers of 7 and 8 July 2022 follow the older pattern: '
        'one paper of 100 questions (English, Reasoning, Numerical Aptitude and General Awareness, 25 each) for 100 marks in 90 minutes, with 0.25 mark cut for a wrong answer.'),
       ('Is the SSC MTS question paper available in Hindi?',
        'Yes. Tap हिंदी at the top of the page to see the question and options in Hindi, with the explanation in Hindi. The Hindi of the 2024 papers is as printed in SSC\'s '
