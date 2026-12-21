@@ -1,0 +1,68 @@
+{
+ "book": "tgfsl-cs-en",
+ "ch": 4,
+ "slug": "operating-systems-file-systems-ntfs-fat-ext4-registry",
+ "title": "Operating Systems and File Systems",
+ "seo": "OS & File Systems: NTFS, FAT32, ext4, Registry | TG FSL Notes",
+ "desc": "Notes on processes, paging, FAT32, NTFS MFT, $LogFile, ADS, slack space, ext4 inodes, journaling, registry hives and MACB timestamps for TG FSL exam.",
+ "kw": "tgfsl scientific assistant computers, tslprb fsl computer syllabus, ntfs mft forensics, fat32 file system, ext4 inode journaling, alternate data streams, slack space, windows registry hives forensics, macb timestamps, operating system notes",
+ "body": "<p>An <b>operating system (OS)</b> is system software that manages hardware and gives services to programs; a <b>file system</b> is the method an OS uses to store, name and locate files on a disk.</p>\n<h2>1. Process management</h2>\n<ul>\n<li><b>Process</b> – a program in execution. Details kept in the <b>PCB</b> (Process Control Block): PID, state, registers, memory info, open files.</li>\n<li><b>States</b>: New → Ready → Running → Waiting (blocked) → Terminated.</li>\n<li><b>Thread</b> – lightweight unit inside a process; threads share memory.</li>\n<li><b>CPU scheduling</b>: FCFS, SJF, Priority, Round Robin (time quantum).</li>\n<li><b>Deadlock</b> – four conditions together: mutual exclusion, hold and wait, no pre-emption, circular wait.</li>\n<li>Forensic use: running process list in a memory dump shows malware, hidden processes, network tools.</li>\n</ul>\n<h2>2. Memory management</h2>\n<ul>\n<li><b>Paging</b> – logical memory split into fixed-size <b>pages</b>, physical memory into <b>frames</b> of same size; <b>page table</b> maps them. No external fragmentation.</li>\n<li><b>Segmentation</b> – variable-size logical units (code, data, stack).</li>\n<li><b>Virtual memory</b> – uses disk as extension of RAM; missing page causes a <b>page fault</b>.</li>\n<li>Forensic artefacts: <b>pagefile.sys</b> and <b>swapfile.sys</b> (Windows), <b>swap partition</b> (Linux), <b>hiberfil.sys</b> (compressed RAM copy on hibernation) – may contain passwords, chats, keys.</li>\n</ul>\n<h2>3. FAT32</h2>\n<ul>\n<li>Areas: <b>boot sector</b> (reserved area) → <b>FAT</b> (two copies) → <b>data region</b> (root directory and files).</li>\n<li>FAT = table of cluster chains; each file's directory entry (32 bytes) gives name, size, start cluster, timestamps.</li>\n<li>Max file size 4 GB − 1 byte; used in pen drives, memory cards. exFAT removes this limit.</li>\n<li><b>Deletion</b>: first byte of the directory entry becomes <b>0xE5</b> and FAT entries are set to 0; data stays until overwritten – so recovery is possible.</li>\n<li>Times stored in local time; modified time has 2-second resolution; last access is date only.</li>\n</ul>\n<h2>4. NTFS</h2>\n<ul>\n<li>Everything is a file, including metadata. Core is the <b>MFT</b> (Master File Table): one record (usually 1024 bytes, starts with signature \"FILE\") per file/folder.</li>\n<li>Important attributes: <b>$STANDARD_INFORMATION</b> (0x10) – timestamps, flags; <b>$FILE_NAME</b> (0x30) – name, parent, another set of timestamps; <b>$DATA</b> (0x80) – content.</li>\n<li><b>Resident</b> file: small data stored inside the MFT record itself; <b>non-resident</b>: data in clusters, located by <b>data runs</b>.</li>\n<li>Deleted file: MFT record marked unused, clusters freed in $Bitmap; content often recoverable.</li>\n</ul>\n<table class=\"rapid\">\n<tr><th>MFT record</th><th>System file</th><th>Purpose</th></tr>\n<tr><td>0</td><td>$MFT</td><td>The MFT itself</td></tr>\n<tr><td>1</td><td>$MFTMirr</td><td>Backup of first MFT records</td></tr>\n<tr><td>2</td><td>$LogFile</td><td>Transaction log of metadata changes (journaling) – recovery and recent activity</td></tr>\n<tr><td>5</td><td>. (root)</td><td>Root directory</td></tr>\n<tr><td>6</td><td>$Bitmap</td><td>Allocated / free clusters</td></tr>\n<tr><td>7</td><td>$Boot</td><td>Boot sector</td></tr>\n<tr><td>11</td><td>$Extend</td><td>Contains $UsnJrnl (change journal: file created, renamed, deleted)</td></tr>\n</table>\n<ul>\n<li><b>ADS (Alternate Data Streams)</b> – extra named $DATA streams, e.g. <code>report.txt:secret.exe</code>. Not shown in Explorer or file size – used to hide data. Windows adds <b>Zone.Identifier</b> ADS to downloaded files (shows internet origin). Find with <code>dir /r</code> or forensic tools.</li>\n</ul>\n<h2>5. Slack and unallocated space</h2>\n<ul>\n<li><b>File slack</b> – space between end of file and end of its last cluster.</li>\n<li><b>RAM slack</b> – from end of file to end of that sector (older systems filled it with RAM content).</li>\n<li><b>Drive slack</b> – remaining whole sectors of the last cluster; may hold old deleted data.</li>\n<li><b>Unallocated space</b> – clusters not assigned to any file; source for <b>file carving</b> using headers/footers.</li>\n</ul>\n<h2>6. ext4 (Linux)</h2>\n<ul>\n<li>Disk divided into <b>block groups</b>; <b>superblock</b> holds file system details (backups kept).</li>\n<li><b>Inode</b> – stores metadata: owner, permissions, size, timestamps, pointers (ext4 uses <b>extents</b>). The <b>file name is not in the inode</b>; directory entries map name → inode number.</li>\n<li><b>Journaling</b> – changes written to the journal first, then to disk; protects from crash. Modes: journal, ordered (default), writeback.</li>\n<li>Timestamps: atime, mtime, ctime (inode change), crtime (creation – new in ext4).</li>\n</ul>\n<h2>7. Windows Registry</h2>\n<table class=\"rapid\">\n<tr><th>Hive file</th><th>Location</th><th>Forensic value</th></tr>\n<tr><td>SAM</td><td>%SystemRoot%\\System32\\config</td><td>Local user accounts, login counts</td></tr>\n<tr><td>SECURITY</td><td>same</td><td>Security policy, cached data</td></tr>\n<tr><td>SOFTWARE</td><td>same</td><td>Installed programs, OS version, Run keys</td></tr>\n<tr><td>SYSTEM</td><td>same</td><td>Computer name, time zone, USB devices (USBSTOR), services</td></tr>\n<tr><td>NTUSER.DAT</td><td>User profile folder</td><td>UserAssist, RecentDocs, typed URLs/paths, Run</td></tr>\n<tr><td>UsrClass.dat</td><td>User AppData</td><td>ShellBags (folders opened)</td></tr>\n</table>\n<p>Root keys: HKLM, HKCU, HKCR, HKU, HKCC. Each key has a <b>last-written time</b>.</p>\n<h2>8. Timestamps – MAC / MACB</h2>\n<ul>\n<li><b>M</b> – Modified (content changed); <b>A</b> – Accessed; <b>C</b> – Changed (MFT/inode metadata changed); <b>B</b> – Born (created).</li>\n<li>NTFS stores 64-bit values: 100-nanosecond intervals since <b>1 Jan 1601 UTC</b>. Unix/Linux epoch: <b>1 Jan 1970 UTC</b>.</li>\n<li>NTFS keeps two sets ($SI and $FN). <b>Timestomping</b> tools usually change only $SI – a mismatch with $FN shows tampering.</li>\n<li>Copying a file usually gives a new creation time but keeps the old modified time – so \"created after modified\" suggests a copied file.</li>\n</ul>\n<div class=\"note\"><b>Remember</b>\n<ul>\n<li>Process info is kept in the PCB.</li>\n<li>Deadlock needs all four Coffman conditions.</li>\n<li>hiberfil.sys / pagefile.sys may hold RAM data.</li>\n<li>FAT deleted entry starts with 0xE5; FAT32 file limit 4 GB.</li>\n<li>MFT record 0 = $MFT, 2 = $LogFile, 5 = root.</li>\n<li>ADS hides data; Zone.Identifier shows download origin.</li>\n<li>ext4 inode has no file name.</li>\n<li>USB history: SYSTEM hive (USBSTOR).</li>\n</ul></div>\n<h2>Model questions (5 marks each)</h2>\n<details><summary>Q1. Explain the structure of NTFS and the role of the MFT.</summary>\n<ul>\n<li>All data and metadata are files; MFT is the central table.</li>\n<li>One 1024-byte record per file; attributes $SI, $FN, $DATA.</li>\n<li>Resident vs non-resident data; data runs.</li>\n<li>System files: $MFT, $MFTMirr, $LogFile, $Bitmap, $Extend/$UsnJrnl.</li>\n<li>Deleted records and $LogFile/$UsnJrnl help reconstruct activity.</li>\n</ul></details>\n<details><summary>Q2. What is slack space? How is it useful in forensics?</summary>\n<ul>\n<li>Unused space in the last cluster of a file.</li>\n<li>RAM slack and drive (file) slack.</li>\n<li>Drive slack can retain fragments of earlier deleted files.</li>\n<li>Can be used deliberately to hide data.</li>\n<li>Examined with tools like EnCase, FTK, Autopsy along with unallocated space.</li>\n</ul></details>\n<details><summary>Q3. Write about Alternate Data Streams.</summary>\n<ul>\n<li>NTFS feature – one file can have many named $DATA streams.</li>\n<li>Syntax file:stream; not seen in Explorer or file size.</li>\n<li>Misused to hide files or malware.</li>\n<li>Zone.Identifier ADS proves a file came from the internet.</li>\n<li>Detection: dir /r, Sysinternals streams, forensic suites; lost when copied to FAT.</li>\n</ul></details>\n<details><summary>Q4. List important Windows registry hives and their forensic value.</summary>\n<ul>\n<li>SAM – user accounts.</li>\n<li>SYSTEM – computer name, time zone, USB devices.</li>\n<li>SOFTWARE – installed programs, autoruns.</li>\n<li>NTUSER.DAT – user activity: UserAssist, RecentDocs, typed paths.</li>\n<li>UsrClass.dat – ShellBags; key last-written times build a timeline.</li>\n</ul></details>\n<details><summary>Q5. Explain MACB timestamps and how timestamp tampering is detected.</summary>\n<ul>\n<li>Modified, Accessed, Changed (metadata), Born.</li>\n<li>NTFS: 100-ns units since 1601 UTC; Unix: seconds since 1970.</li>\n<li>Two sets in NTFS: $SI and $FN.</li>\n<li>Timestomping usually alters $SI only – compare with $FN.</li>\n<li>Cross-check with $UsnJrnl, $LogFile, registry, event logs.</li>\n</ul></details>",
+ "practice": [
+  {
+   "q": "In FAT, a deleted file's directory entry begins with:",
+   "o": [
+    "0x00",
+    "0xE5",
+    "0xFF",
+    "0x55"
+   ],
+   "a": 2,
+   "w": "First character replaced by 0xE5."
+  },
+  {
+   "q": "MFT record number 0 in NTFS is:",
+   "o": [
+    "$LogFile",
+    "$Boot",
+    "$MFT",
+    "$Bitmap"
+   ],
+   "a": 3,
+   "w": "Record 0 is the MFT itself."
+  },
+  {
+   "q": "In ext4, the file name is stored in:",
+   "o": [
+    "Inode",
+    "Superblock",
+    "Directory entry",
+    "Journal"
+   ],
+   "a": 3,
+   "w": "Directory entry maps name to inode."
+  },
+  {
+   "q": "USB devices connected to a Windows PC are recorded in which hive?",
+   "o": [
+    "SAM",
+    "SYSTEM",
+    "SECURITY",
+    "NTUSER.DAT"
+   ],
+   "a": 2,
+   "w": "SYSTEM\\...\\Enum\\USBSTOR."
+  },
+  {
+   "q": "NTFS timestamps count 100-ns intervals from:",
+   "o": [
+    "1 Jan 1970",
+    "1 Jan 1980",
+    "1 Jan 1601",
+    "1 Jan 2000"
+   ],
+   "a": 3,
+   "w": "Windows FILETIME epoch is 1601 UTC."
+  }
+ ],
+ "more": 0
+}

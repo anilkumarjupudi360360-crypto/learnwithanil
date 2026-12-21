@@ -1,0 +1,68 @@
+{
+ "book": "tgfsl-cs-en",
+ "ch": 9,
+ "slug": "mobile-phone-forensics-imei-imsi-acquisition-tools",
+ "title": "Mobile Phone Forensics",
+ "seo": "Mobile Phone Forensics: IMEI, IMSI, Acquisition | TG FSL Notes",
+ "desc": "Mobile forensics notes: GSM/LTE basics, IMEI, IMSI, ICCID, SIM data, acquisition levels (logical, physical, JTAG, chip-off), Android/iOS artefacts, tools.",
+ "kw": "mobile phone forensics, imei imsi iccid, mobile acquisition methods, jtag chip-off isp, cellebrite ufed, android ios artefacts, faraday bag, tgfsl scientific assistant computers, tslprb fsl computer syllabus",
+ "body": "<p><b>Mobile phone forensics</b> is the branch of digital forensics that recovers, preserves and analyses evidence from mobile phones, SIM cards and their backups using forensically sound methods.</p>\n\n<h2>1. Mobile network basics</h2>\n<ul>\n<li><b>GSM (2G)</b>: uses TDMA; subscriber identity is on a removable <b>SIM</b>. Main parts: BTS (tower), BSC, MSC, HLR (home database), VLR (visitor database).</li>\n<li><b>CDMA</b>: uses code division; older handsets had identity in the handset (ESN/MEID) or on an R-UIM card.</li>\n<li><b>UMTS (3G)</b> and <b>LTE (4G)</b>: use <b>USIM</b>; LTE is an all-IP network (eNodeB tower, voice as VoLTE). 5G uses gNodeB.</li>\n<li>Telecom Service Provider (TSP) records useful to police: <b>CDR</b> (call detail record), cell ID / tower location, <b>tower dump</b>, IPDR (IP detail record) and subscriber application form (CAF).</li>\n</ul>\n\n<h2>2. Identifiers</h2>\n<table class=\"rapid\">\n<tr><th>Identifier</th><th>Identifies</th><th>Format / where found</th></tr>\n<tr><td>IMEI</td><td>Handset (device)</td><td>15 digits = TAC (8) + serial (6) + check digit (1, Luhn). Dial *#06#, label under battery, box</td></tr>\n<tr><td>IMSI</td><td>Subscriber</td><td>Up to 15 digits = MCC (3) + MNC (2-3) + MSIN. India MCC 404/405. Stored in SIM</td></tr>\n<tr><td>ICCID</td><td>SIM card itself</td><td>Up to 19-20 digits, starts with 89; printed on SIM</td></tr>\n<tr><td>MSISDN</td><td>Phone number</td><td>Country code + number (e.g. +91 ...)</td></tr>\n<tr><td>ESN / MEID</td><td>CDMA handset</td><td>ESN 32-bit; MEID 56-bit</td></tr>\n</table>\n<p><b>SIM contents of forensic value:</b> ICCID, IMSI, Ki (secret key, not readable), contacts (ADN), SMS (incl. deleted, if slot not overwritten), last dialled numbers, LOCI (last location area). SIM PIN allows 3 tries; PUK allows 10 tries, after which the SIM is permanently blocked. PUK is obtained from the TSP legally.</p>\n\n<h2>3. Seizure and preservation</h2>\n<ul>\n<li>Photograph the phone, screen and condition; note IMEI, make, model.</li>\n<li><b>Isolate from network</b> so remote wipe, new calls/SMS cannot alter data: <b>Faraday bag</b>, airplane mode, or remove SIM (after recording).</li>\n<li>If ON and unlocked, keep it ON, disable auto-lock if possible, and keep it charged (power loss may re-enable encryption lock).</li>\n<li>If OFF, keep it OFF. Seize charger, cables, memory card, SIM, cloud credentials if lawfully given.</li>\n<li>Package in anti-static, labelled bag; maintain chain of custody.</li>\n</ul>\n\n<h2>4. Acquisition methods (tool classification pyramid)</h2>\n<table class=\"rapid\">\n<tr><th>Level / Method</th><th>How</th><th>Data obtained</th></tr>\n<tr><td>1. Manual</td><td>Scroll screen, photograph/video each screen</td><td>Only visible data; no deleted data; risk of changes</td></tr>\n<tr><td>2. Logical</td><td>Tool talks to OS via USB/ADB/iTunes-backup API</td><td>Contacts, calls, SMS, media; little deleted data</td></tr>\n<tr><td>File system</td><td>Copy of the file system (databases, plists)</td><td>App databases; some deleted SQLite records</td></tr>\n<tr><td>3. Physical (hex dump)</td><td>Bit-by-bit copy of flash via bootloader/exploit</td><td>Full image incl. unallocated and deleted data</td></tr>\n<tr><td>JTAG</td><td>Connect to Test Access Ports on board</td><td>Physical image of damaged/locked phones</td></tr>\n<tr><td>ISP</td><td>In-System Programming: solder to eMMC/UFS data pins on board</td><td>Physical image; faster than JTAG, chip not removed</td></tr>\n<tr><td>4. Chip-off</td><td>Remove memory chip, read in a chip reader</td><td>Raw dump; destructive; used for badly damaged phones</td></tr>\n<tr><td>5. Micro read</td><td>Electron microscope reading of gates</td><td>Theoretical / research use only</td></tr>\n</table>\n<p>Moving up the pyramid: more data, more cost, more skill, more risk to the device. Encryption on modern phones may make physical images unreadable without the passcode.</p>\n\n<h2>5. Android and iOS artefacts</h2>\n<ul>\n<li><b>Android</b> (Linux based): app data in <code>/data/data/&lt;package&gt;/</code>; data mostly in <b>SQLite</b> databases, e.g. <code>contacts2.db</code> (contacts, call log), <code>mmssms.db</code> (SMS/MMS), WhatsApp <code>msgstore.db</code>. Logical access needs <b>USB debugging (ADB)</b>; root access needed for full /data.</li>\n<li><b>iOS</b>: data in SQLite and <b>plist</b> files, e.g. <code>sms.db</code> (iMessage/SMS), <code>AddressBook.sqlitedb</code>, <code>CallHistory.storedata</code>. Logical acquisition is usually from an iTunes/Finder backup; encrypted backups give more data.</li>\n<li>Other artefacts: photos with EXIF (GPS, time), Wi-Fi networks, location history, browser history, app caches, cloud sync tokens, deleted SQLite records in free pages / WAL files.</li>\n</ul>\n\n<h2>6. Tools</h2>\n<ul>\n<li><b>Cellebrite UFED</b> (Israel) - extraction; Physical Analyzer for analysis.</li>\n<li><b>Oxygen Forensic Detective</b> - phones, apps, cloud data.</li>\n<li><b>MOBILedit Forensic</b> (Compelson) - logical and physical extraction, SIM reading.</li>\n<li><b>XRY</b> (MSAB, Sweden) - logical/physical extraction.</li>\n<li>Others: Magnet AXIOM, C-DAC <b>MobileCheck</b> (Indian), Andriller, ADB (free).</li>\n</ul>\n\n<div class=\"note\"><b>Remember</b><ul>\n<li>IMEI = handset, IMSI = subscriber, ICCID = SIM card.</li>\n<li>IMEI is 15 digits; last digit is a Luhn check digit; *#06# shows it.</li>\n<li>India MCC codes: 404 and 405.</li>\n<li>PIN: 3 attempts; PUK: 10 attempts, then SIM blocked permanently.</li>\n<li>Faraday bag blocks radio signals and prevents remote wipe.</li>\n<li>Chip-off is destructive; JTAG and ISP work on the circuit board.</li>\n<li>Android and iOS app data is mostly stored in SQLite databases.</li>\n</ul></div>\n\n<h2>Model questions</h2>\n<details><summary>Q1. Differentiate IMEI, IMSI and ICCID. Why are they important in investigation?</summary><ul>\n<li>IMEI: 15-digit handset ID (TAC + serial + check digit); links a device to a crime even if SIM changes.</li>\n<li>IMSI: subscriber ID in SIM (MCC + MNC + MSIN); used by TSP to identify subscriber.</li>\n<li>ICCID: serial number of SIM card, starts with 89.</li>\n<li>TSP records (CDR, IMEI-wise CDR, CAF) can be requested from these identifiers.</li>\n<li>Helps track handset changes, SIM swaps and the real user.</li>\n</ul></details>\n<details><summary>Q2. Explain the levels of mobile phone data acquisition.</summary><ul>\n<li>Manual: photograph screens; only visible data.</li>\n<li>Logical: via OS/API; active files like contacts, SMS, call logs.</li>\n<li>File system / physical: complete file system or bit-stream image incl. deleted data.</li>\n<li>JTAG / ISP: board-level access for locked or damaged phones.</li>\n<li>Chip-off and micro read: chip removal / microscope; destructive, highest skill.</li>\n</ul></details>\n<details><summary>Q3. What precautions are taken while seizing a mobile phone?</summary><ul>\n<li>Photograph and document state, IMEI, model, damage.</li>\n<li>Isolate from network: Faraday bag or airplane mode to stop remote wipe and new data.</li>\n<li>If ON keep ON and charged; if OFF keep OFF.</li>\n<li>Seize SIM, memory card, charger, cables; do not browse the phone.</li>\n<li>Seal, label and maintain chain of custody.</li>\n</ul></details>\n<details><summary>Q4. List important Android and iOS artefacts and their locations.</summary><ul>\n<li>Android: <code>/data/data/&lt;package&gt;/databases</code>; contacts2.db, mmssms.db, msgstore.db (WhatsApp).</li>\n<li>iOS: sms.db, AddressBook.sqlitedb, CallHistory.storedata, plist files.</li>\n<li>Both: photos with EXIF GPS, Wi-Fi lists, browser history, location data.</li>\n<li>Deleted records may survive in SQLite free pages and WAL files.</li>\n</ul></details>\n<details><summary>Q5. Write a short note on mobile forensic tools.</summary><ul>\n<li>Cellebrite UFED and Physical Analyzer: extraction and analysis.</li>\n<li>Oxygen Forensic Detective: phones, apps and cloud.</li>\n<li>MOBILedit Forensic and XRY: logical/physical extraction, SIM reading.</li>\n<li>C-DAC MobileCheck: Indian tool; ADB/Andriller: free options.</li>\n<li>Tools must be validated; hash the extraction and record tool version.</li>\n</ul></details>",
+ "practice": [
+  {
+   "q": "Which identifier uniquely identifies the handset?",
+   "o": [
+    "IMSI",
+    "ICCID",
+    "IMEI",
+    "MSISDN"
+   ],
+   "a": 3,
+   "w": "IMEI is the 15-digit International Mobile Equipment Identity of the device."
+  },
+  {
+   "q": "The MCC used for India in IMSI is:",
+   "o": [
+    "310",
+    "404/405",
+    "234",
+    "460"
+   ],
+   "a": 2,
+   "w": "India's Mobile Country Codes are 404 and 405."
+  },
+  {
+   "q": "Which acquisition method requires removing the memory chip from the board?",
+   "o": [
+    "JTAG",
+    "ISP",
+    "Logical",
+    "Chip-off"
+   ],
+   "a": 4,
+   "w": "Chip-off physically desolders the chip and reads it in a reader."
+  },
+  {
+   "q": "A Faraday bag is used to:",
+   "o": [
+    "Charge the phone",
+    "Block radio signals",
+    "Decrypt data",
+    "Read the SIM"
+   ],
+   "a": 2,
+   "w": "It isolates the phone from network to prevent remote wipe and new data."
+  },
+  {
+   "q": "ICCID numbers normally begin with:",
+   "o": [
+    "89",
+    "91",
+    "00",
+    "44"
+   ],
+   "a": 1,
+   "w": "89 is the telecom industry identifier prefix of ICCID."
+  }
+ ],
+ "more": 0
+}

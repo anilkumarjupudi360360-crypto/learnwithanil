@@ -1,0 +1,68 @@
+{
+ "book": "tgfsl-cs-en",
+ "ch": 3,
+ "slug": "computer-hardware-cpu-memory-hdd-ssd-mbr-gpt",
+ "title": "Computer Hardware Fundamentals",
+ "seo": "Computer Hardware: CPU, Memory, HDD, SSD, MBR | TG FSL Notes",
+ "desc": "Notes on CPU, registers, memory hierarchy, RAM/ROM, HDD geometry, SSD and TRIM, SATA/NVMe/USB, BIOS/UEFI and MBR vs GPT for TG FSL computers exam.",
+ "kw": "tgfsl scientific assistant computers, tslprb fsl computer syllabus, computer hardware notes, memory hierarchy, hard disk geometry, ssd trim forensics, mbr vs gpt, bios uefi, ram rom types, scientific officer computers",
+ "body": "<p><b>Computer hardware</b> is the physical part of a computer – processor, memory, storage and input/output devices. A forensic examiner must know where data is stored and how it can be recovered.</p>\n<h2>1. CPU (Central Processing Unit)</h2>\n<ul>\n<li><b>ALU</b> (Arithmetic Logic Unit) – arithmetic (+, −) and logic (AND, OR, NOT, compare) operations.</li>\n<li><b>CU</b> (Control Unit) – fetches, decodes and controls execution of instructions; sends control signals.</li>\n<li><b>Machine cycle</b>: Fetch → Decode → Execute → Store.</li>\n<li><b>Registers</b> – fastest storage inside CPU:\n<ul>\n<li>PC (Program Counter) – address of next instruction.</li>\n<li>IR (Instruction Register) – current instruction.</li>\n<li>MAR (Memory Address Register) – address to read/write.</li>\n<li>MDR/MBR (Memory Data/Buffer Register) – data being transferred.</li>\n<li>Accumulator – result of ALU operations.</li>\n</ul></li>\n<li><b>Cache</b> – L1 (fastest, smallest, per core), L2, L3 (shared).</li>\n</ul>\n<h2>2. Memory hierarchy</h2>\n<p>Registers → Cache → Main memory (RAM) → Secondary storage (SSD/HDD) → Tertiary (optical, tape). Going down: speed and cost per byte decrease, capacity increases. Top levels are <b>volatile</b> (lost on power off) – so RAM must be captured first in live forensics.</p>\n<h2>3. RAM and ROM</h2>\n<table class=\"rapid\">\n<tr><th>Type</th><th>Feature</th></tr>\n<tr><td>SRAM</td><td>Flip-flops, no refresh, fast, costly – used as cache</td></tr>\n<tr><td>DRAM</td><td>Capacitor per bit, needs periodic refresh – main memory</td></tr>\n<tr><td>SDRAM / DDR (DDR3, DDR4, DDR5)</td><td>Synchronised with clock; DDR transfers on both clock edges</td></tr>\n<tr><td>ROM (mask)</td><td>Written at manufacture, cannot change</td></tr>\n<tr><td>PROM</td><td>Programmed once by user</td></tr>\n<tr><td>EPROM</td><td>Erased by ultraviolet light</td></tr>\n<tr><td>EEPROM</td><td>Erased electrically, byte level</td></tr>\n<tr><td>Flash</td><td>EEPROM type erased in blocks – pen drives, SSD, memory cards, BIOS chips</td></tr>\n</table>\n<p>Cold boot attack: DRAM keeps data for a short time after power loss, longer when cooled.</p>\n<h2>4. Hard disk drive (HDD) geometry</h2>\n<ul>\n<li><b>Platters</b> – magnetic discs on a <b>spindle</b>; read/write <b>heads</b> on an actuator arm.</li>\n<li><b>Track</b> – concentric circle on a platter surface; <b>cylinder</b> – same track on all surfaces.</li>\n<li><b>Sector</b> – smallest physical unit: <b>512 bytes</b> traditionally; <b>4096 bytes</b> in Advanced Format (4Kn; 512e emulates 512).</li>\n<li>Addressing: old <b>CHS</b> (Cylinder-Head-Sector) replaced by <b>LBA</b> (Logical Block Addressing, sectors numbered from 0).</li>\n<li><b>Cluster</b> (block) – group of sectors; smallest unit the file system allocates (e.g. 4 KB = 8 × 512). Unused part of last cluster = <b>slack space</b>.</li>\n<li>Hidden areas: <b>HPA</b> (Host Protected Area) and <b>DCO</b> (Device Configuration Overlay) – can hide data; check while imaging.</li>\n</ul>\n<h2>5. SSD and TRIM</h2>\n<ul>\n<li>Uses NAND flash; no moving parts. Cell types SLC, MLC, TLC, QLC (1, 2, 3, 4 bits per cell).</li>\n<li>Written in <b>pages</b>, erased only in <b>blocks</b>.</li>\n<li><b>FTL</b> (Flash Translation Layer) maps logical to physical addresses; <b>wear levelling</b> spreads writes.</li>\n<li><b>Garbage collection</b> – controller erases stale blocks in background.</li>\n<li><b>TRIM</b> – OS tells SSD which blocks are deleted; SSD wipes them. Result: deleted files on SSD are often <b>not recoverable</b>, and data may change even with a write blocker if the drive gets power.</li>\n</ul>\n<h2>6. Interfaces</h2>\n<table class=\"rapid\">\n<tr><th>Interface</th><th>Note</th></tr>\n<tr><td>IDE / PATA</td><td>Old parallel, 40/80-pin ribbon cable, master/slave jumper</td></tr>\n<tr><td>SATA</td><td>Serial; SATA III = 6 Gb/s; HDD and 2.5\" SSD</td></tr>\n<tr><td>SAS / SCSI</td><td>Servers</td></tr>\n<tr><td>NVMe</td><td>Protocol over PCIe lanes; very fast; usually M.2 form factor</td></tr>\n<tr><td>USB</td><td>2.0 = 480 Mb/s; 3.0 (3.2 Gen 1) = 5 Gb/s; Type-C is a connector shape</td></tr>\n</table>\n<p>Write blockers are available for each interface (SATA, IDE, USB, NVMe).</p>\n<h2>7. Firmware: BIOS vs UEFI</h2>\n<ul>\n<li><b>BIOS</b> – old firmware; runs <b>POST</b> (Power-On Self Test), then loads boot code from MBR; 16-bit mode.</li>\n<li><b>UEFI</b> – modern replacement; boots from EFI System Partition on GPT disks; supports <b>Secure Boot</b>, large disks, mouse-driven setup.</li>\n<li>Forensic point: check BIOS/UEFI date-time against real time; set boot order so the suspect OS does not boot.</li>\n</ul>\n<h2>8. MBR vs GPT</h2>\n<table class=\"rapid\">\n<tr><th>Feature</th><th>MBR</th><th>GPT</th></tr>\n<tr><td>Location</td><td>Sector 0 (512 bytes)</td><td>Protective MBR at LBA 0, header at LBA 1, backup at disk end</td></tr>\n<tr><td>Structure</td><td>446 boot code + 64 partition table (4 × 16) + 2 signature <b>55 AA</b></td><td>Partition entries (128 by default, 128 bytes each)</td></tr>\n<tr><td>Partitions</td><td>4 primary (or 3 + 1 extended with logical)</td><td>128 in Windows</td></tr>\n<tr><td>Max disk size</td><td>2 TB (32-bit LBA, 512-byte sectors)</td><td>Very large (64-bit LBA)</td></tr>\n<tr><td>Safety</td><td>No backup</td><td>Backup header + CRC32 checks; GUIDs</td></tr>\n<tr><td>Firmware</td><td>BIOS</td><td>UEFI</td></tr>\n</table>\n<div class=\"note\"><b>Remember</b>\n<ul>\n<li>PC holds the address of the next instruction.</li>\n<li>SRAM = cache; DRAM = main memory (needs refresh).</li>\n<li>EPROM – UV erase; EEPROM – electrical erase.</li>\n<li>Sector 512 bytes; Advanced Format 4096 bytes.</li>\n<li>Cluster = smallest allocation unit; leftover = slack.</li>\n<li>TRIM makes deleted-data recovery on SSD difficult.</li>\n<li>MBR signature 55 AA; 4 primary partitions; 2 TB limit.</li>\n<li>HPA and DCO can hide data on a disk.</li>\n</ul></div>\n<h2>Model questions (5 marks each)</h2>\n<details><summary>Q1. Explain the memory hierarchy and its forensic importance.</summary>\n<ul>\n<li>Registers, cache, RAM, SSD/HDD, optical/tape.</li>\n<li>Top: fast, small, costly, volatile; bottom: slow, large, cheap, non-volatile.</li>\n<li>Volatile data (RAM) holds processes, keys, network connections, passwords.</li>\n<li>Lost on shutdown – capture first (order of volatility).</li>\n<li>Non-volatile media imaged later with write blocker.</li>\n</ul></details>\n<details><summary>Q2. Describe hard disk geometry.</summary>\n<ul>\n<li>Platters, spindle, heads, actuator arm.</li>\n<li>Tracks, cylinders, sectors (512 / 4096 bytes).</li>\n<li>CHS vs LBA addressing.</li>\n<li>Clusters and slack space.</li>\n<li>HPA / DCO hidden areas.</li>\n</ul></details>\n<details><summary>Q3. Why is SSD forensics different from HDD forensics?</summary>\n<ul>\n<li>NAND flash: write by page, erase by block.</li>\n<li>FTL and wear levelling – logical and physical locations differ.</li>\n<li>TRIM and garbage collection erase deleted data automatically.</li>\n<li>Data may change after power-on even with write blocker.</li>\n<li>Image quickly; chip-off is complex due to controller encryption.</li>\n</ul></details>\n<details><summary>Q4. Compare MBR and GPT partitioning.</summary>\n<ul>\n<li>MBR: sector 0, 446 + 64 + 2 bytes, signature 55 AA.</li>\n<li>MBR: 4 primary partitions, 2 TB limit, BIOS, no backup.</li>\n<li>GPT: protective MBR, header at LBA 1, backup at end.</li>\n<li>GPT: 128 partitions, 64-bit LBA, CRC32, GUIDs, UEFI.</li>\n<li>Forensic: check unpartitioned space and deleted partitions.</li>\n</ul></details>\n<details><summary>Q5. Write short notes on BIOS and UEFI.</summary>\n<ul>\n<li>Firmware stored in flash chip on motherboard.</li>\n<li>BIOS: POST, MBR boot, 16-bit, small disk support.</li>\n<li>UEFI: GPT boot, Secure Boot, faster, larger disks.</li>\n<li>Examiner records BIOS clock and compares with actual time.</li>\n<li>Change boot order to prevent booting suspect OS.</li>\n</ul></details>",
+ "practice": [
+  {
+   "q": "Which register holds the address of the next instruction?",
+   "o": [
+    "IR",
+    "MAR",
+    "Program Counter",
+    "Accumulator"
+   ],
+   "a": 3,
+   "w": "PC points to the next instruction."
+  },
+  {
+   "q": "Cache memory is usually made of:",
+   "o": [
+    "DRAM",
+    "SRAM",
+    "EPROM",
+    "Flash"
+   ],
+   "a": 2,
+   "w": "SRAM is fast and needs no refresh."
+  },
+  {
+   "q": "The boot signature at the end of MBR is:",
+   "o": [
+    "FF D8",
+    "4D 5A",
+    "55 AA",
+    "50 4B"
+   ],
+   "a": 3,
+   "w": "Last two bytes of sector 0 are 55 AA."
+  },
+  {
+   "q": "Which feature makes recovery of deleted data on SSD difficult?",
+   "o": [
+    "TRIM",
+    "POST",
+    "LBA",
+    "CHS"
+   ],
+   "a": 1,
+   "w": "TRIM lets the SSD erase deleted blocks."
+  },
+  {
+   "q": "Maximum number of primary partitions in MBR is:",
+   "o": [
+    "2",
+    "4",
+    "8",
+    "128"
+   ],
+   "a": 2,
+   "w": "Partition table has 4 entries of 16 bytes."
+  }
+ ],
+ "more": 0
+}

@@ -1,0 +1,68 @@
+{
+ "book": "tgfsl-cs-en",
+ "ch": 12,
+ "slug": "initial-response-forensic-duplication-imaging-hashing",
+ "title": "Initial Response and Forensic Duplication",
+ "seo": "Initial Response, Forensic Imaging and Hashing | TG FSL Notes",
+ "desc": "First responder duties, order of volatility (RFC 3227), live response, memory capture, bit-stream imaging, write blockers, E01/dd, MD5/SHA hashing, BSA s.63.",
+ "kw": "initial response digital forensics, first responder duties, order of volatility rfc 3227, forensic duplication, bit stream imaging, write blocker e01 dd, memory capture volatility, hash verification md5 sha256, tgfsl scientific assistant computers, tslprb fsl computer syllabus",
+ "body": "<p><b>Initial response</b> is the first set of actions at a digital crime scene to protect and collect evidence, especially volatile data. <b>Forensic duplication</b> is making an exact, verified bit-by-bit copy of a storage medium so that examination is done on the copy, not the original.</p>\n\n<h2>1. First responder duties</h2>\n<ul>\n<li>Secure the scene; remove suspects from keyboards and devices; do not let anyone touch systems.</li>\n<li><b>Photograph/video</b> the scene, screen, connected cables and ports before any action. BNSS 2023 s.105 requires audio-video recording of search and seizure.</li>\n<li><b>System ON</b>: do not shut down normally. Note screen; if running encryption (BitLocker, VeraCrypt) or important live data, <b>collect volatile data first</b> (RAM, network connections, processes), then <b>pull the plug</b> (from the back of the machine; remove laptop battery). Normal shutdown changes and deletes data.</li>\n<li><b>System OFF</b>: leave it OFF. Switching on changes timestamps and may trigger wiping.</li>\n<li><b>Mobile phones</b>: airplane mode or <b>Faraday bag</b>; keep charged.</li>\n<li>Label cables and ports; seize media, chargers, notes with passwords.</li>\n<li>Pack in anti-static bags, seal, label; start <b>chain of custody</b> form (who, when, where, why for every handover).</li>\n</ul>\n\n<h2>2. Order of volatility (RFC 3227)</h2>\n<table class=\"rapid\">\n<tr><th>Order</th><th>Evidence</th><th>Lifetime</th></tr>\n<tr><td>1</td><td>CPU registers, cache</td><td>Nanoseconds</td></tr>\n<tr><td>2</td><td>Routing table, ARP cache, process table, kernel statistics, memory (RAM)</td><td>Until power off</td></tr>\n<tr><td>3</td><td>Temporary file systems (swap, /tmp)</td><td>Short</td></tr>\n<tr><td>4</td><td>Disk</td><td>Long</td></tr>\n<tr><td>5</td><td>Remote logging and monitoring data</td><td>As per retention</td></tr>\n<tr><td>6</td><td>Physical configuration, network topology</td><td>Long</td></tr>\n<tr><td>7</td><td>Archival media (backups, DVDs)</td><td>Longest</td></tr>\n</table>\n<p>Rule: collect from <b>most volatile to least volatile</b>.</p>\n\n<h2>3. Live response</h2>\n<ul>\n<li>Run tools from a trusted, write-protected <b>response toolkit</b> (USB/CD) - never trust the suspect's own binaries (may be replaced by rootkit).</li>\n<li>Save output to external media or send over network (netcat/cryptcat), not to the suspect disk.</li>\n<li>Typical data and commands: date/time (<code>date</code>, <code>time</code>), logged-in users, running processes (<code>tasklist</code>, <code>ps</code>, PsList), network connections and open ports (<code>netstat -ano</code>, TCPView), ARP cache (<code>arp -a</code>), routing table (<code>route print</code>), IP config (<code>ipconfig /all</code>), open files, startup programs (Autoruns), clipboard, command history.</li>\n<li>Write down every command with time; each action leaves a small footprint, which must be documented.</li>\n</ul>\n\n<h2>4. Memory capture</h2>\n<ul>\n<li>RAM holds running processes, network connections, decrypted keys, passwords, chat fragments, malware that exists only in memory.</li>\n<li>Windows tools: FTK Imager (Capture Memory), DumpIt, WinPmem, Magnet RAM Capture, Belkasoft RAM Capturer. Linux: LiME, AVML.</li>\n<li>Also copy <code>pagefile.sys</code> and <code>hiberfil.sys</code> if possible.</li>\n<li>Analysis: <b>Volatility</b> framework (process list, network scan, DLLs, command lines, malfind).</li>\n<li>Hash the memory dump; note it cannot be re-verified against the live RAM because RAM keeps changing.</li>\n</ul>\n\n<h2>5. Forensic duplication</h2>\n<table class=\"rapid\">\n<tr><th>Point</th><th>Bit-stream (forensic) image</th><th>Logical copy</th></tr>\n<tr><td>Copies</td><td>Every sector incl. unallocated space, slack, deleted files, HPA/DCO</td><td>Only active files/folders</td></tr>\n<tr><td>Deleted data</td><td>Recoverable</td><td>Lost</td></tr>\n<tr><td>Use</td><td>Full examination</td><td>Targeted collection (servers, cloud)</td></tr>\n</table>\n<ul>\n<li><b>Write blocker</b>: hardware (e.g. Tableau) or software; allows read, blocks writes to the source.</li>\n<li>Image formats: <b>RAW/dd</b> (plain sector copy, no metadata); <b>E01</b> (EnCase Expert Witness Format: compression, case metadata, CRC per block, embedded MD5/SHA-1); <b>AFF</b> (open Advanced Forensic Format with metadata).</li>\n<li>Tools: FTK Imager, <code>dd</code>/<code>dcfldd</code>/dc3dd (hashing on the fly), EnCase, Guymager, X-Ways.</li>\n<li>Example: <code>dd if=/dev/sdb of=case01.dd bs=4M conv=noerror,sync</code></li>\n</ul>\n<p><b>Imaging steps:</b> (1) document drive make, model, serial, capacity; (2) connect through write blocker; (3) hash the source; (4) create image on a forensically wiped target drive; (5) hash the image and compare; (6) make a working copy, keep master image sealed; (7) examine only the working copy; (8) record everything in notes and chain of custody.</p>\n\n<h2>6. Hash verification</h2>\n<table class=\"rapid\">\n<tr><th>Algorithm</th><th>Output size</th><th>Hex digits</th><th>Status</th></tr>\n<tr><td>MD5</td><td>128 bits</td><td>32</td><td>Collisions found; still used with SHA for integrity</td></tr>\n<tr><td>SHA-1</td><td>160 bits</td><td>40</td><td>Collision shown (2017); avoid alone</td></tr>\n<tr><td>SHA-256</td><td>256 bits</td><td>64</td><td>Recommended</td></tr>\n</table>\n<ul>\n<li>Same input gives same hash; a change of even one bit changes the hash completely (<b>avalanche effect</b>).</li>\n<li>Source hash = image hash proves the copy is exact; re-hash before court to prove no change.</li>\n</ul>\n\n<h2>7. Legal admissibility</h2>\n<ul>\n<li><b>Bharatiya Sakshya Adhiniyam 2023 s.63</b> (replaced Evidence Act s.65B): electronic record copy is admissible with a <b>certificate</b> in the Schedule format, signed by the person in charge of the device and by an expert, and giving the hash value.</li>\n<li>Seizure memo should record hash values, device details and witnesses.</li>\n</ul>\n\n<div class=\"note\"><b>Remember</b><ul>\n<li>System ON: volatile data first, then pull the plug. System OFF: keep OFF.</li>\n<li>Order of volatility is from RFC 3227: registers/cache first, archival media last.</li>\n<li>Never run the suspect's own tools; use a trusted toolkit.</li>\n<li>Bit-stream image copies unallocated space and slack; logical copy does not.</li>\n<li>E01 stores metadata and hashes; dd/RAW has no metadata.</li>\n<li>MD5 128, SHA-1 160, SHA-256 256 bits.</li>\n<li>BSA 2023 s.63 certificate replaced Evidence Act s.65B.</li>\n<li>Always examine the working copy, never the original.</li>\n</ul></div>\n\n<h2>Model questions</h2>\n<details><summary>Q1. What are the duties of a first responder at a computer crime scene?</summary><ul>\n<li>Secure scene, isolate people from devices.</li>\n<li>Photograph/video screen, cables, setup (BNSS s.105 recording).</li>\n<li>System ON: capture volatile data, then pull plug; OFF: keep OFF.</li>\n<li>Phones in Faraday bag/airplane mode.</li>\n<li>Label, package, seal; maintain chain of custody.</li>\n</ul></details>\n<details><summary>Q2. Explain the order of volatility with examples.</summary><ul>\n<li>Defined in RFC 3227: collect most volatile first.</li>\n<li>Registers, cache; then RAM, ARP cache, routing and process tables.</li>\n<li>Temporary files/swap; then disk.</li>\n<li>Remote logs, physical configuration, archival media last.</li>\n<li>Reason: volatile data is lost on power-off or with time.</li>\n</ul></details>\n<details><summary>Q3. Differentiate bit-stream imaging and logical copy. Name image formats and tools.</summary><ul>\n<li>Bit-stream: all sectors incl. deleted, unallocated, slack.</li>\n<li>Logical: only active files; deleted data lost.</li>\n<li>Formats: RAW/dd, E01, AFF.</li>\n<li>Tools: FTK Imager, dd/dcfldd, EnCase, Guymager.</li>\n<li>Always through write blocker; work on copy.</li>\n</ul></details>\n<details><summary>Q4. Why is hashing important in forensic duplication?</summary><ul>\n<li>Proves image is identical to source (integrity).</li>\n<li>Avalanche effect: one-bit change gives different hash.</li>\n<li>MD5 128, SHA-1 160, SHA-256 256 bits; SHA-256 preferred.</li>\n<li>Hash before and after imaging and before court.</li>\n<li>Hash value is mentioned in BSA s.63 certificate and seizure memo.</li>\n</ul></details>\n<details><summary>Q5. Write a note on live response and memory acquisition.</summary><ul>\n<li>Done when system is ON to collect RAM, processes, connections, keys.</li>\n<li>Use trusted toolkit; save output externally; log each command.</li>\n<li>Commands: netstat -ano, tasklist, arp -a, ipconfig /all.</li>\n<li>Memory tools: FTK Imager, DumpIt, WinPmem, LiME.</li>\n<li>Analyse with Volatility; hash the dump.</li>\n</ul></details>",
+ "practice": [
+  {
+   "q": "As per RFC 3227, which should be collected first?",
+   "o": [
+    "Hard disk",
+    "Archival backup",
+    "CPU registers and cache",
+    "Remote logs"
+   ],
+   "a": 3,
+   "w": "Registers and cache are the most volatile."
+  },
+  {
+   "q": "If a suspect computer is found switched OFF, the first responder should:",
+   "o": [
+    "Switch it on to check",
+    "Leave it OFF",
+    "Run antivirus",
+    "Do a normal boot and shutdown"
+   ],
+   "a": 2,
+   "w": "Powering on alters timestamps and may trigger wiping."
+  },
+  {
+   "q": "Which image format stores case metadata and built-in hashes?",
+   "o": [
+    "RAW/dd",
+    "E01",
+    "ISO",
+    "ZIP"
+   ],
+   "a": 2,
+   "w": "EnCase E01 (Expert Witness Format) stores metadata, CRC and hash."
+  },
+  {
+   "q": "SHA-256 produces a hash of:",
+   "o": [
+    "128 bits",
+    "160 bits",
+    "256 bits",
+    "512 bits"
+   ],
+   "a": 3,
+   "w": "SHA-256 output is 256 bits (64 hex digits)."
+  },
+  {
+   "q": "Certificate for electronic records under BSA 2023 is given in section:",
+   "o": [
+    "s.63",
+    "s.65B",
+    "s.45",
+    "s.79"
+   ],
+   "a": 1,
+   "w": "BSA s.63 replaced Evidence Act s.65B."
+  }
+ ],
+ "more": 0
+}

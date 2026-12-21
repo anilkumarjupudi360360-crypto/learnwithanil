@@ -1,0 +1,68 @@
+{
+ "book": "tgfsl-cs-en",
+ "ch": 1,
+ "slug": "forensic-science-history-principles-scope-india",
+ "title": "Forensic Science: History, Principles and Scope",
+ "seo": "Forensic Science History, Principles & Scope | TG FSL Notes",
+ "desc": "Short notes on forensic science history, Locard and other principles, scope, branches and the FSL set-up in India (CFSL, SFSL, TGFSL) for TG FSL exam.",
+ "kw": "tgfsl scientific assistant computers, tslprb fsl computer syllabus, forensic science principles, locard exchange principle, history of forensic science, cfsl sfsl india, tgfsl hyderabad, forensic science notes, scientific officer computers",
+ "body": "<p><b>Forensic science</b> is the application of scientific methods to questions of law, mainly to detect crime and to produce evidence that a court can accept.</p>\n<h2>1. Short history</h2>\n<ul>\n<li><b>Mathieu Orfila</b> (1787-1853) – father of forensic toxicology.</li>\n<li><b>Alphonse Bertillon</b> – anthropometry (body measurements) for identifying criminals, Paris, 1880s.</li>\n<li><b>Hans Gross</b> – Austrian jurist, father of criminalistics; book <i>Criminal Investigation</i> (1893).</li>\n<li><b>Francis Galton</b> – scientific study of fingerprints (<i>Finger Prints</i>, 1892).</li>\n<li><b>Edward Henry</b> with <b>Azizul Haque</b> and <b>Hem Chandra Bose</b> – Henry classification of fingerprints; world's first Fingerprint Bureau at Calcutta (1897).</li>\n<li><b>Edmond Locard</b> – set up one of the first police laboratories at Lyon (1910); gave the exchange principle.</li>\n<li><b>Alec Jeffreys</b> – DNA fingerprinting (1984-85).</li>\n</ul>\n<h2>2. Principles of forensic science</h2>\n<table class=\"rapid\">\n<tr><th>Principle</th><th>Meaning</th><th>Example</th></tr>\n<tr><td>Locard's exchange</td><td>Every contact leaves a trace; criminal takes something from the scene and leaves something behind</td><td>Fibres, fingerprints; in cyber – logs, IP address, browser history</td></tr>\n<tr><td>Individuality</td><td>Every object, natural or man-made, is unique</td><td>No two fingerprints or tool marks are identical</td></tr>\n<tr><td>Progressive change</td><td>Everything changes with time</td><td>Blood dries, body decomposes; RAM data is lost, logs are overwritten</td></tr>\n<tr><td>Comparison</td><td>Only like can be compared with like</td><td>Questioned sample vs control/specimen sample</td></tr>\n<tr><td>Analysis</td><td>Analysis is only as good as the sample collected and preserved</td><td>Contaminated sample gives wrong result</td></tr>\n<tr><td>Probability</td><td>Identification is stated in terms of probability, based on number of matching features</td><td>DNA match probability</td></tr>\n<tr><td>Law of circumstantial facts</td><td>\"Facts do not lie, men can and do\"</td><td>Physical evidence is more reliable than witness statements</td></tr>\n</table>\n<h2>3. Scope of forensic science</h2>\n<ul>\n<li>Links suspect, victim and scene (the <b>linkage triangle</b>).</li>\n<li>Establishes the <b>corpus delicti</b> (that a crime occurred) and the modus operandi.</li>\n<li>Identifies persons (fingerprints, DNA) and objects (firearms, documents, devices).</li>\n<li>Corroborates or disproves statements of witnesses and accused.</li>\n<li>Helps the court through <b>expert opinion</b> – Bharatiya Sakshya Adhiniyam (BSA) 2023 s.39 (old Evidence Act s.45).</li>\n<li>Civil matters also: disputed signatures, property, insurance, cyber fraud.</li>\n</ul>\n<h2>4. Branches</h2>\n<table class=\"rapid\">\n<tr><th>Division</th><th>Work</th></tr>\n<tr><td>Physics / Ballistics</td><td>Firearms, tool marks, glass, paint, soil</td></tr>\n<tr><td>Chemistry / Toxicology</td><td>Poisons, drugs, alcohol, explosives, arson residues</td></tr>\n<tr><td>Biology / Serology / DNA</td><td>Blood, semen, hair, body fluids, DNA profiling</td></tr>\n<tr><td>Questioned Documents</td><td>Handwriting, signatures, forgery, ink</td></tr>\n<tr><td>Fingerprints</td><td>Chance prints, comparison, AFIS</td></tr>\n<tr><td>Computer / Cyber Forensics</td><td>Hard disks, mobiles, CCTV, network logs, email, malware</td></tr>\n<tr><td>Audio-Video (Forensic Acoustics)</td><td>Speaker identification, tampering of recordings</td></tr>\n<tr><td>Forensic Psychology</td><td>Polygraph, brain mapping, narco analysis (only with consent – Selvi v. State of Karnataka, 2010)</td></tr>\n</table>\n<h2>5. Forensic set-up in India</h2>\n<ul>\n<li><b>DFSS</b> (Directorate of Forensic Science Services), Ministry of Home Affairs – controls the CFSLs.</li>\n<li><b>CFSL</b> (Central FSL) – Chandigarh, Hyderabad, Kolkata, and newer ones such as Pune, Bhopal, Guwahati. CFSL New Delhi works under the CBI.</li>\n<li><b>GEQD</b> (Government Examiner of Questioned Documents) – Shimla, Kolkata, Hyderabad.</li>\n<li><b>CDFD</b> (Centre for DNA Fingerprinting and Diagnostics), Hyderabad – under Dept of Biotechnology.</li>\n<li><b>SFSL</b> – one State FSL in each State, under the State Police/Home Department.</li>\n<li><b>RFSL</b> – Regional FSLs serving a group of districts.</li>\n<li><b>DFSL / Mobile Forensic Units</b> – district level; go to crime scenes.</li>\n<li><b>NFSU</b> (National Forensic Sciences University), Gandhinagar – education and research.</li>\n<li><b>Telangana State FSL (TGFSL)</b>, Hyderabad – State lab of Telangana Police, with divisions incl. computer/cyber forensics, supported by regional units and mobile forensic vans.</li>\n</ul>\n<h2>6. Legal hooks (new criminal laws, from 1 July 2024)</h2>\n<ul>\n<li><b>BNSS 2023 s.176(3)</b> – for offences punishable with 7 years or more, a forensic expert must visit the crime scene to collect evidence, with videography.</li>\n<li><b>BNSS s.329</b> (old CrPC s.293) – reports of notified Government scientific experts can be used as evidence without calling the expert, unless the court summons.</li>\n<li><b>IT Act 2000 s.79A</b> – Central Govt notifies \"Examiner of Electronic Evidence\"; its opinion is expert opinion.</li>\n</ul>\n<div class=\"note\"><b>Remember</b>\n<ul>\n<li>Locard: \"Every contact leaves a trace\" – Lyon lab, 1910.</li>\n<li>Hans Gross = father of criminalistics; Orfila = father of toxicology.</li>\n<li>First Fingerprint Bureau in the world: Calcutta, 1897.</li>\n<li>DNA fingerprinting: Alec Jeffreys, 1984-85; CDFD is at Hyderabad.</li>\n<li>Expert opinion: BSA 2023 s.39 (old IEA s.45).</li>\n<li>Govt scientific expert report: BNSS s.329 (old CrPC s.293).</li>\n<li>Forensic visit compulsory for offences with 7+ years: BNSS s.176(3).</li>\n<li>CFSLs are under DFSS, MHA.</li>\n</ul></div>\n<h2>Model questions (5 marks each)</h2>\n<details><summary>Q1. Explain Locard's exchange principle with an example from digital forensics.</summary>\n<ul>\n<li>Given by Edmond Locard (Lyon, 1910): every contact leaves a trace.</li>\n<li>Two-way transfer: offender leaves traces at the scene and carries traces away.</li>\n<li>Physical: fibres, hair, soil, fingerprints.</li>\n<li>Digital: login records, IP addresses, cookies, browser history, registry entries, CCTV.</li>\n<li>Attacker's own device keeps traces of the victim system (tools, stolen files, command history).</li>\n<li>Basis for searching both scene and suspect.</li>\n</ul></details>\n<details><summary>Q2. Write the basic principles of forensic science.</summary>\n<ul>\n<li>Exchange (Locard) – contact leaves traces.</li>\n<li>Individuality – every object is unique.</li>\n<li>Progressive change – evidence changes with time, so act quickly.</li>\n<li>Comparison – like with like (questioned vs control).</li>\n<li>Analysis – result depends on correct sampling and preservation.</li>\n<li>Probability and law of circumstantial facts – \"facts do not lie, men can\".</li>\n</ul></details>\n<details><summary>Q3. Describe the organisation of forensic science laboratories in India.</summary>\n<ul>\n<li>Central: DFSS (MHA) controls CFSLs – Chandigarh, Hyderabad, Kolkata and others; CFSL Delhi under CBI.</li>\n<li>GEQD (Shimla, Kolkata, Hyderabad) for documents; CDFD Hyderabad for DNA.</li>\n<li>State: SFSL in each State (e.g. TGFSL, Hyderabad).</li>\n<li>Regional FSLs and District / Mobile forensic units below the SFSL.</li>\n<li>NFSU Gandhinagar for training and research.</li>\n</ul></details>\n<details><summary>Q4. What is the scope of forensic science in criminal investigation?</summary>\n<ul>\n<li>Proves that a crime occurred (corpus delicti) and how (modus operandi).</li>\n<li>Links suspect – victim – scene.</li>\n<li>Identifies persons and objects; reconstructs events.</li>\n<li>Tests statements of witnesses and accused.</li>\n<li>Gives expert opinion to court (BSA s.39); reports admissible under BNSS s.329.</li>\n</ul></details>\n<details><summary>Q5. Write a note on the role of a cyber forensic division in a State FSL.</summary>\n<ul>\n<li>Examines computers, hard disks, pen drives, mobiles, CCTV DVRs, servers.</li>\n<li>Forensic imaging with write blocker and hash verification.</li>\n<li>Recovers deleted data, analyses email, chats, internet history, malware.</li>\n<li>Supports cyber crime cases under IT Act and BNS.</li>\n<li>Prepares report and certificate for electronic evidence (BSA s.63); gives evidence in court.</li>\n</ul></details>",
+ "practice": [
+  {
+   "q": "\"Every contact leaves a trace\" is the principle of:",
+   "o": [
+    "Hans Gross",
+    "Edmond Locard",
+    "Francis Galton",
+    "Alphonse Bertillon"
+   ],
+   "a": 2,
+   "w": "Locard's exchange principle, Lyon, 1910."
+  },
+  {
+   "q": "The world's first Fingerprint Bureau was set up at:",
+   "o": [
+    "London",
+    "Paris",
+    "Calcutta",
+    "Lyon"
+   ],
+   "a": 3,
+   "w": "Calcutta, 1897, under Edward Henry."
+  },
+  {
+   "q": "Under the new criminal laws, opinion of experts is covered by:",
+   "o": [
+    "BSA 2023 s.39",
+    "BSA 2023 s.63",
+    "BNSS s.176",
+    "BNS s.318"
+   ],
+   "a": 1,
+   "w": "BSA s.39 replaced Evidence Act s.45."
+  },
+  {
+   "q": "\"Everything changes with the passage of time\" is the law of:",
+   "o": [
+    "Individuality",
+    "Comparison",
+    "Progressive change",
+    "Probability"
+   ],
+   "a": 3,
+   "w": "Hence evidence must be collected quickly."
+  },
+  {
+   "q": "CFSLs in India function under:",
+   "o": [
+    "NCRB",
+    "DFSS, Ministry of Home Affairs",
+    "Ministry of Law",
+    "State DGPs"
+   ],
+   "a": 2,
+   "w": "Directorate of Forensic Science Services, MHA."
+  }
+ ],
+ "more": 0
+}

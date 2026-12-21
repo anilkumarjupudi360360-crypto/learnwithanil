@@ -6834,6 +6834,9 @@ def main():
     import kfs_notes   # free chapter notes from the KEA FDA & SDA books, /karnataka-fda-sda/notes/<slug>.html (Anil, 9 Dec 2026)
     _kc = next((c for c, _, _ in loaded if c['id'] == 'karnataka-fda-sda'), None)
     if _kc: notifs.update(kfs_notes.build(static_page, _kc, DIST, SITE_URL, esc))
+    import tgfsl_notes   # free notes for the TG FSL Computers posts, /ts-police-fsl/ (Anil, 21 Dec 2026)
+    _tc = next((c for c, _, _ in loaded if c['id'] == 'ts-police-si'), None)
+    if _tc: notifs.update(tgfsl_notes.build(static_page, _tc, DIST, SITE_URL, esc))
     notifs.update(exam_guides.build(sys.modules[__name__], loaded, DIST))   # syllabus & exam pattern guides (ChatGPT roadmap W2)
     notifs.update(chapter_notes.build(sys.modules[__name__], loaded, DIST, SRC))   # free chapter summaries with their PYQs (ChatGPT roadmap W8, 21 Dec 2026); before the topic pages and PYQs pages, which link them
     notifs.update(topic_pages.build(sys.modules[__name__], loaded, DIST, SRC))   # most repeated topics across exams (ChatGPT roadmap W4); before the PYQs pages, which link them

@@ -1,0 +1,68 @@
+{
+ "book": "tgfsl-cs-en",
+ "ch": 8,
+ "slug": "cyber-crime-it-act-digital-forensic-process-anti-forensics",
+ "title": "Cyber Crime and Digital Forensics",
+ "seo": "Cyber Crime, IT Act & Digital Forensic Process | TG FSL Notes",
+ "desc": "Types of cyber crime, IT Act 2000 sections with punishments, BNS 2023 links, six-phase digital forensic process and anti-forensics with counter-measures, simply explained.",
+ "kw": "tgfsl scientific assistant computers, tslprb fsl computer syllabus, types of cyber crime, it act 2000 sections, section 66c 66d, digital forensic process, anti forensics techniques, bsa section 63, cyber crime notes telangana",
+ "body": "<h2>Cyber Crime and Digital Forensics</h2>\n<p><b>Definition:</b> Cyber crime is any unlawful act where a computer, mobile or network is the <b>target</b>, the <b>tool</b>, or holds <b>evidence</b> of the crime. Digital forensics is the scientific identification, preservation, collection, examination, analysis and reporting of digital evidence so that it is acceptable in court.</p>\n\n<h2>1. Types of cyber crime</h2>\n<ul>\n<li><b>Computer as target:</b> hacking/unauthorised access, malware and ransomware, DoS/DDoS, data theft, website defacement, attacks on critical infrastructure.</li>\n<li><b>Computer as tool:</b> online financial fraud (UPI, OTP, KYC, loan-app, investment and job frauds), phishing/vishing/smishing, identity theft, cyber stalking and bullying, sextortion, morphing, obscene and child sexual abuse material (CSAM), fake profiles, defamation, online drug/arms trade, cyber terrorism.</li>\n<li><b>Computer as evidence store:</b> chats, call records, location data, documents in conventional crimes (murder, kidnapping, dowry, narcotics).</li>\n<li>Reporting: National Cyber Crime Reporting Portal <b>cybercrime.gov.in</b> and helpline <b>1930</b> (I4C, MHA). In Telangana, the Telangana Cyber Security Bureau (TGCSB) handles cyber crime.</li>\n</ul>\n\n<h2>2. IT Act 2000 (amended 2008): key sections</h2>\n<table class=\"rapid\">\n<tr><th>Section</th><th>Offence / provision</th><th>Punishment (max)</th></tr>\n<tr><td>43</td><td>Unauthorised access, download, virus, damage, DoS (civil)</td><td>Compensation to victim</td></tr>\n<tr><td>66</td><td>s.43 acts done dishonestly or fraudulently (hacking)</td><td>3 years or fine up to Rs 5 lakh or both</td></tr>\n<tr><td>66C</td><td>Identity theft (password, e-signature, unique ID)</td><td>3 years + fine up to Rs 1 lakh</td></tr>\n<tr><td>66D</td><td>Cheating by personation using computer resource</td><td>3 years + fine up to Rs 1 lakh</td></tr>\n<tr><td>66E</td><td>Violation of privacy (capturing/publishing private images)</td><td>3 years or fine up to Rs 2 lakh or both</td></tr>\n<tr><td>66F</td><td>Cyber terrorism</td><td>Imprisonment for life</td></tr>\n<tr><td>67</td><td>Publishing/transmitting obscene material</td><td>3 years + Rs 5 lakh (first); 5 years + Rs 10 lakh (subsequent)</td></tr>\n<tr><td>67A</td><td>Sexually explicit material</td><td>5 years + Rs 10 lakh (first); 7 years (subsequent)</td></tr>\n<tr><td>67B</td><td>Child sexual abuse material</td><td>5 years + Rs 10 lakh (first); 7 years (subsequent)</td></tr>\n<tr><td>69</td><td>Government power to intercept, monitor, decrypt</td><td>Non-cooperation: 7 years + fine</td></tr>\n<tr><td>70</td><td>Unauthorised access to protected system</td><td>10 years + fine</td></tr>\n<tr><td>72</td><td>Breach of confidentiality and privacy by persons with lawful access</td><td>2 years or fine up to Rs 1 lakh or both</td></tr>\n<tr><td>79</td><td>Intermediary exemption (safe harbour) subject to due diligence</td><td>-</td></tr>\n</table>\n<ul>\n<li>s.66A (offensive messages) was struck down by the Supreme Court in <b>Shreya Singhal v. Union of India (2015)</b>.</li>\n<li>s.78: offences investigated by an officer not below the rank of Inspector.</li>\n<li><b>BNS 2023</b> (from 1 July 2024) also applies: s.318 cheating, s.319 cheating by personation, s.336 forgery (includes electronic records), s.78 stalking (includes monitoring electronic communication), s.111 organised crime (includes cyber-crimes), s.356 defamation.</li>\n<li>Evidence: <b>BSA 2023 s.63</b> certificate for electronic records; procedure under <b>BNSS 2023</b> (e.g. audio-video recording of search and seizure, s.105).</li>\n</ul>\n\n<h2>3. Digital forensic process</h2>\n<table class=\"rapid\">\n<tr><th>Phase</th><th>What is done</th></tr>\n<tr><td>1. Identification</td><td>Find possible sources: computers, phones, cloud, CCTV/DVR, routers, pen drives, smart devices; decide scope</td></tr>\n<tr><td>2. Preservation</td><td>Isolate and protect: photograph, avoid changes, Faraday bag for phones, write blocker, chain of custody</td></tr>\n<tr><td>3. Collection</td><td>Seize with panchanama; capture volatile data (RAM) if live; make bit-stream image; compute MD5/SHA-256 hash</td></tr>\n<tr><td>4. Examination</td><td>Extract data from image: file system parsing, deleted file recovery, carving, keyword search, hash filtering, decryption</td></tr>\n<tr><td>5. Analysis</td><td>Interpret: timeline, user activity, link analysis, answer the questions of the investigating officer</td></tr>\n<tr><td>6. Reporting</td><td>Clear report: items received, hash values, tools and versions, method, findings, opinion; s.63 BSA certificate; expert testimony</td></tr>\n</table>\n<ul>\n<li>Golden rules: never work on original evidence; document every step; use validated tools; results must be repeatable by another examiner.</li>\n<li>Reference models: NIST SP 800-86 (collection, examination, analysis, reporting); ACPO principles (UK).</li>\n</ul>\n\n<h2>4. Anti-forensics</h2>\n<p><b>Anti-forensics</b> = methods used by offenders to destroy, hide or falsify digital evidence.</p>\n<table class=\"rapid\">\n<tr><th>Technique</th><th>Example</th><th>Counter-measure</th></tr>\n<tr><td>Data wiping</td><td>Secure delete, DBAN, CCleaner, factory reset</td><td>Check wiping-tool artefacts (Prefetch, registry), backups, cloud</td></tr>\n<tr><td>Encryption</td><td>BitLocker, VeraCrypt, encrypted chat apps</td><td>Live RAM capture for keys, recovery keys, legal notice to provider</td></tr>\n<tr><td>Data hiding</td><td>Steganography, slack space, ADS, hidden partitions, extension change</td><td>Signature analysis, stego detection, ADS scan, partition analysis</td></tr>\n<tr><td>Timestomping</td><td>Changing MAC times of files</td><td>Compare NTFS $STANDARD_INFORMATION and $FILE_NAME times, $LogFile, $UsnJrnl</td></tr>\n<tr><td>Log clearing</td><td>Clearing Windows event logs</td><td>Event ID 1102 (Security log cleared); central/SIEM logs</td></tr>\n<tr><td>Trail obfuscation</td><td>VPN, proxy, Tor, spoofed email, live OS (Tails)</td><td>Provider logs, correlation of time, payment trails</td></tr>\n</table>\n\n<div class=\"note\"><b>Remember</b><ul>\n<li>Computer can be target, tool or store of evidence.</li>\n<li>66C identity theft; 66D personation cheating; 66E privacy; 66F cyber terrorism (life).</li>\n<li>67 obscene, 67A sexually explicit, 67B CSAM.</li>\n<li>s.66A struck down in Shreya Singhal (2015).</li>\n<li>Process: Identification, Preservation, Collection, Examination, Analysis, Reporting.</li>\n<li>Electronic evidence certificate: BSA 2023 s.63.</li>\n<li>Timestomping detected by comparing $SI and $FN timestamps.</li>\n<li>Cyber crime helpline 1930; portal cybercrime.gov.in.</li>\n</ul></div>\n\n<h2>Model questions</h2>\n<details><summary>Q1. Classify cyber crimes with examples. (5 marks)</summary>\n<ul>\n<li>Computer as target: hacking, ransomware, DDoS, defacement.</li>\n<li>Computer as tool: financial fraud, phishing, identity theft, sextortion, CSAM.</li>\n<li>Computer as evidence: chats and location in conventional crimes.</li>\n<li>Against person, property, government (cyber terrorism).</li>\n<li>Mention relevant IT Act / BNS sections.</li>\n</ul></details>\n<details><summary>Q2. Explain the phases of the digital forensic process. (5 marks)</summary>\n<ul>\n<li>Identification of sources and scope.</li>\n<li>Preservation: isolation, write blocker, Faraday bag, chain of custody.</li>\n<li>Collection: volatile data, bit-stream image, hash.</li>\n<li>Examination and analysis: recovery, search, timeline, interpretation.</li>\n<li>Reporting with hash values, tools, findings; s.63 BSA certificate.</li>\n</ul></details>\n<details><summary>Q3. Write the important offences under the IT Act 2000 with punishments. (5 marks)</summary>\n<ul>\n<li>s.66 hacking: 3 years / Rs 5 lakh.</li>\n<li>s.66C identity theft and s.66D personation: 3 years + Rs 1 lakh.</li>\n<li>s.66E privacy: 3 years / Rs 2 lakh; s.66F cyber terrorism: life.</li>\n<li>s.67, 67A, 67B obscene, sexually explicit, CSAM.</li>\n<li>s.70 protected system: 10 years; s.72 breach of confidentiality: 2 years.</li>\n</ul></details>\n<details><summary>Q4. What is anti-forensics? Explain techniques and counter-measures. (5 marks)</summary>\n<ul>\n<li>Methods to destroy, hide or falsify evidence.</li>\n<li>Wiping, encryption, steganography, slack/ADS hiding.</li>\n<li>Timestomping, log clearing, Tor/VPN.</li>\n<li>Counter: RAM capture, signature analysis, $SI vs $FN comparison, Event ID 1102.</li>\n<li>Tool artefacts themselves become evidence of intent.</li>\n</ul></details>\n<details><summary>Q5. Write a note on the admissibility of electronic evidence in India. (5 marks)</summary>\n<ul>\n<li>Electronic records are documents; BSA 2023 replaced Indian Evidence Act from 1 July 2024.</li>\n<li>BSA s.63 (earlier s.65B Evidence Act) needs a certificate for a copy of electronic record.</li>\n<li>Certificate describes device, manner of production, hash value.</li>\n<li>Chain of custody and hash verification show integrity.</li>\n<li>BNSS 2023 requires audio-video recording of search and seizure.</li>\n</ul></details>",
+ "practice": [
+  {
+   "q": "Identity theft is punishable under IT Act section:",
+   "o": [
+    "66C",
+    "66D",
+    "66E",
+    "66F"
+   ],
+   "a": 1,
+   "w": "66C identity theft; 66D cheating by personation."
+  },
+  {
+   "q": "Section 66A of the IT Act was struck down in:",
+   "o": [
+    "K.S. Puttaswamy case",
+    "Shreya Singhal v. Union of India",
+    "Anvar P.V. v. P.K. Basheer",
+    "Arjun Panditrao Khotkar case"
+   ],
+   "a": 2,
+   "w": "Supreme Court struck it down in 2015 as unconstitutional."
+  },
+  {
+   "q": "Cyber terrorism (s.66F) carries a maximum punishment of:",
+   "o": [
+    "3 years",
+    "7 years",
+    "10 years",
+    "Imprisonment for life"
+   ],
+   "a": 4,
+   "w": "s.66F provides imprisonment which may extend to life."
+  },
+  {
+   "q": "Which phase comes immediately after Collection in the digital forensic process?",
+   "o": [
+    "Identification",
+    "Preservation",
+    "Examination",
+    "Reporting"
+   ],
+   "a": 3,
+   "w": "Order: identification, preservation, collection, examination, analysis, reporting."
+  },
+  {
+   "q": "Timestomping on NTFS is commonly detected by comparing:",
+   "o": [
+    "MD5 and SHA-1",
+    "$STANDARD_INFORMATION and $FILE_NAME timestamps",
+    "MBR and GPT",
+    "RAM and swap"
+   ],
+   "a": 2,
+   "w": "Tools usually change $SI times; $FN times are harder to alter."
+  }
+ ],
+ "more": 0
+}
