@@ -1,0 +1,51 @@
+{
+  "n": 3,
+  "slug": "satavahanas",
+  "name": "The Satavahanas",
+  "title": "Satavahana Dynasty: Rulers, Economy, Society (Notes & PYQs)",
+  "h1": "The Satavahanas: rulers, administration, economy, society and art, with APPSC questions",
+  "desc": "Satavahana dynasty notes for APPSC: Simuka to Yajnasri Satakarni, Naganika, administration, land grants, guilds at 12% interest, Gathasaptasati and Amaravati art.",
+  "lede": "The Satavahanas were the first big kingdom of the Deccan, ruling from about the 1st century BCE to the early 3rd century CE between Paithan on the Godavari and Amaravati on the Krishna. Their greatest king was Gautamiputra Satakarni, their official language was Prakrit, and their guilds paid 12% interest a year.",
+  "glance": [
+    ["Founder", "Simuka"],
+    ["Greatest king", "Gautamiputra Satakarni (about 106–130 CE)"],
+    ["Last strong king", "Yajnasri Satakarni (ship coins)"],
+    ["Capital", "Pratishthana (Paithan); Dhanyakataka in the east"],
+    ["Official language", "Prakrit, in Brahmi script"],
+    ["Best source for social life", "Gathasaptasati of Hala, 700 Prakrit verses"],
+    ["Early inscriptions found in", "Maharashtra (Naneghat, Nasik)"]
+  ],
+  "parts": [
+    ["h", "rulers", "The rulers to remember"],
+    ["table", ["Ruler", "Why he or she matters"], [["Simuka", "Founder of the line"], ["Satakarni I", "\"Lord of the south\"; performed two Ashvamedha sacrifices"], ["**Naganika**", "Queen of Satakarni I; ruled for her young son; her record is at Naneghat"], ["Hala", "Poet-king who collected the Gathasaptasati"], ["**Gautamiputra Satakarni**", "Defeated Nahapana, the Saka ruler, and restruck his silver coins"], ["Vasishthiputra Pulumavi", "His son; linked with Amaravati; Ptolemy knew him at Paithan"], ["Yajnasri Satakarni", "Last strong king; coins with a ship show sea trade"]]],
+    ["p", "Most of what we know of Gautamiputra comes from an inscription of his mother, **Gautami Balasri**, at Nasik. It calls him the destroyer of the Sakas, Yavanas and Pahlavas, and says his horses drank the water of three seas. That is praise, not a map of his kingdom."],
+    ["note", "The Puranas call this family Andhras and Andhrabhrityas; their own inscriptions say Satavahana. Historians still argue whether they began in Maharashtra, where the earliest inscriptions are, or in the Telugu land, where coins were found at Kotilingala."],
+    ["h", "administration", "Administration"],
+    ["p", "The king ruled through districts called **ahara**, each under an officer called amatya. A village was a **grama** under a gramika. Army camps, called kataka and skandhavara, doubled as centres of administration, and a small unit under a gaulmika kept order in the countryside. Much power stayed with local chiefs such as the Maharathis, who even struck their own coins."],
+    ["h", "economy", "Farming, guilds and trade"],
+    ["ul", ["**Land grants:** the Satavahanas gave the earliest known tax-free land to Brahmanas and Buddhist monks. Royal soldiers and officers could not enter it. Historians see here the first seeds of feudalism.", "**Crops:** paddy, cotton, pulses and sugarcane, on fields opened with iron tools.", "**Guilds:** weavers (**kolikas**), potters, oil-pressers and others had their own guilds, which also worked as banks.", "**Coins:** mostly lead, also potin, copper and silver, with signs such as the elephant, the Ujjain symbol and the ship.", "**Trade:** Broach, Sopara and Kalyan in the west; Maisolia, Ghantasala and Koddura in the east. Cotton cloth went out and Roman gold came in."]],
+    ["h", "society", "Society, women and religion"],
+    ["p", "Kings carried their mothers' names (Gautamiputra, \"son of Gautami\"), queens ruled and gave gifts, and many donors at Amaravati were women. Still, the throne passed from father to son. The kings performed Vedic sacrifices and at the same time gave caves and villages to Buddhist monks."],
+    ["h", "literature-art", "Literature and art"],
+    ["table", ["Work", "Author", "Note"], [["Gathasaptasati", "Hala", "Prakrit verses on love and village life"], ["Brihatkatha", "Gunadhya", "In **Paisachi** Prakrit; lost, known from later versions"], ["Katantra", "Sarvavarma", "A short Sanskrit grammar"], ["Lilavai", "Kutuhala", "Later poem on Hala's marriage"]]],
+    ["p", "In the west the age cut prayer halls into rock, the largest at Karle. In Andhra it gave the Amaravati stupa and the Amaravati school of sculpture: greenish-white limestone, crowded and lively scenes, and the Buddha shown first by symbols and later as a man."],
+    ["h", "end", "How the kingdom ended"],
+    ["p", "After Yajnasri the kings were weak and long wars with the Western Kshatrapas had drained the treasury. In the early 3rd century CE the Abhiras took the west and the Ikshvakus rose in the Krishna valley."]
+  ],
+  "revise": [
+    "Naganika = queen of Satakarni I and regent; Gautami Balasri = mother of Gautamiputra.",
+    "Ahara = district; Amatya = its officer; Gramika = village head.",
+    "Kataka and Skandhavara = military camps used as administrative centres.",
+    "Kolikas = weavers; guild deposits earned 12% a year.",
+    "Gathasaptasati is in Prakrit; Brihatkatha is in Paisachi, not Sanskrit.",
+    "Aradalam = the base cream of the dancers, by APPSC's 2019 key."
+  ],
+  "faqs": [
+    ["Who was the greatest Satavahana king?", "Gautamiputra Satakarni, who ruled about 106–130 CE by the dates most books use. He defeated the Saka ruler Nahapana and won back the western Deccan."],
+    ["Who was Naganika?", "The queen of Satakarni I. She ruled as regent for her young son, and her inscription at Naneghat lists the sacrifices and gifts of the family. APPSC and the AP Police exam have both asked about her."],
+    ["What was the official language of the Satavahanas?", "Prakrit, written in the Brahmi script. Telugu words appear in the records of the age, but Telugu literature came much later."],
+    ["What was the rate of interest in Satavahana guilds?", "Generally 12% a year (1% a month) on money left with a guild, as in the Nasik inscriptions and APPSC's 2019 key."],
+    ["Who wrote the Gathasaptasati?", "Hala, the 17th Satavahana king, collected these 700 Prakrit verses on love and village life. It is the best literary source for the society of the age."]
+  ],
+  "updated": "21 December 2026"
+}

@@ -1169,6 +1169,21 @@ async def main():
             if f'hreflang="{e_["lang"]}" href="https://learnwithanil.in/{lrel}"' not in gh_ or f'href="/{lrel}"' not in gh_: errors.append(f'{grel_}: no hreflang or link to {lrel}')
             for src_ in (f'{e_["exam"]}/pyqs.html', f'{e_["exam"]}/index.html', f'{e_["lang"]}/{e_["exam"]}/pyqs.html'):
                 if os.path.exists(os.path.join(SITE, src_)) and f'href="/{lrel}"' not in open(os.path.join(SITE, src_), encoding='utf-8').read(): errors.append(f'{lrel}: not linked from {src_}')
+        # W8 (21 Dec 2026): free chapter summaries from the books, /ap-history/<chapter>.html (tools/chapter_notes.py, src/chapter-notes/)
+        sys.path.insert(0, os.path.join(ROOT, 'tools')); import chapter_notes as _cn
+        for b_, chs_, qm_ in _cn.load(os.path.join(ROOT, 'src')):
+            hub_ = open(os.path.join(SITE, b_['dir'], 'index.html'), encoding='utf-8').read() if chs_ else ''
+            if chs_ and (f'/{b_["dir"]}/</loc>' not in smx or 'href="/"' not in hub_ or 'href="/about.html"' not in hub_ or hub_.count('<tr><th scope="row">') < len(b_['chapters'])): errors.append(f'{b_["dir"]}/: hub not in sitemap, or home link, byline or chapter table missing')
+            for c_ in chs_:
+                crel = f'{b_["dir"]}/{c_["slug"]}.html'; ch_ = open(os.path.join(SITE, crel), encoding='utf-8').read(); cm_ = ch_[ch_.index('<body'):]
+                if not 500 <= _cn.words(c_) <= 1100: errors.append(f'{crel}: the summary has {_cn.words(c_)} words (600-900 wanted)')
+                if 'href="/"' not in cm_ or 'href="/about.html"' not in cm_ or f'Updated {c_["updated"]}' not in cm_: errors.append(f'{crel}: home link, byline or Updated missing')
+                if cm_.count('class="cn-q"') != len(qm_.get(str(c_['n']), [])) or cm_.count(' ✓') < len(qm_.get(str(c_['n']), [])): errors.append(f'{crel}: chapter questions or official answers missing')
+                if '"FAQPage"' not in cm_ or f'href="{b_["page"]}"' not in cm_: errors.append(f'{crel}: FAQ data or book link missing')
+                if f'/{crel}</loc>' not in smx or f'/{crel})' not in _llms or f'href="/{crel}"' not in hub_: errors.append(f'{crel} not in sitemap, llms.txt or the hub')
+            if chs_ and not os.path.exists(os.path.join(SITE, b_['page'].lstrip('/'))): errors.append(f'{b_["id"]}: book page {b_["page"]} missing')
+            for f_ in ('appsc-group-2/pyqs.html', 'appsc-group-1/pyqs.html', 'topics/andhra-pradesh-history-pyqs.html') if b_['id'] == 'aphist' else ():
+                if f'href="/{b_["dir"]}/"' not in open(os.path.join(SITE, f_), encoding='utf-8').read(): errors.append(f'{f_}: no link to the {b_["name"]} notes')
         # W5 (15 Dec 2026): state GK pages /gk/<state>/<slug>.html from src/gk-pages.json (official tables, "As of", the PYQs on the facts, FAQ), hub /gk/
         _gkp = os.path.join(ROOT, 'src', 'gk-pages.json')
         _gkc = json.load(open(_gkp, encoding='utf-8'))['list'] if os.path.exists(_gkp) else []

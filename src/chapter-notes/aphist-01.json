@@ -1,0 +1,49 @@
+{
+  "n": 1,
+  "slug": "prehistory-origins-of-andhras",
+  "name": "Prehistory and the origins of the Andhras",
+  "title": "Origins of the Andhras & Prehistory of AP: Notes with PYQs",
+  "h1": "Prehistory of Andhra Pradesh and the origins of the Andhras: short notes with APPSC questions",
+  "desc": "Short notes on Andhra prehistory for APPSC: Kurnool caves, Giddaluru, ash mounds, megaliths, the first mention of the Andhras, and where the name Telugu comes from.",
+  "lede": "The Andhras are first named in the Aitareya Brahmana, a Vedic text of about 800 BCE, but people had already lived in this land for lakhs of years. APPSC asks this chapter as one-line facts: which cave gave bone tools, which site gave microliths, which burial type belongs to which district, and which Jataka names Andhrapatha.",
+  "glance": [
+    ["First mention of the Andhras", "Aitareya Brahmana (about 800 BCE)"],
+    ["In Ashoka's inscriptions", "13th Rock Edict: Andhras and Palidas"],
+    ["In Greek and Roman accounts", "Pliny, from Megasthenes: 30 walled towns, 1,00,000 foot soldiers, 2,000 horses, 1,000 elephants"],
+    ["Bone-tool caves", "Billa Surgam and Muchatla Chintamani Gavi (old Kurnool district)"],
+    ["Microlith site asked by APPSC", "Giddaluru"],
+    ["Family of Telugu", "South-Central Dravidian; classical language since 2008"]
+  ],
+  "parts": [
+    ["h", "land", "How the land shaped its history"],
+    ["p", "Andhra slopes from the Eastern Ghats and the Deccan plateau down to the Bay of Bengal, so its great rivers flow east. The Godavari and Krishna deltas gave surplus rice, and that rice paid for capitals, temples and monasteries: Dhanyakataka and Vijayapuri stood on the Krishna, Rajahmundry on the Godavari, and Vengi between the two."],
+    ["ul", ["**The coast** brought trade with Rome and Southeast Asia, and later the Dutch, English and French.", "**Rayalaseema** (old Kurnool, Kadapa, Anantapur and Chittoor districts) is dry, so people lived by tanks and rulers by hill forts such as Gandikota and Penukonda.", "**The Eastern Ghats** sheltered tribal peoples and, much later, the rebels of Rampa.", "**Its place between north and south** made Andhra the meeting ground of Prakrit–Sanskrit and Dravidian cultures."]],
+    ["h", "stone-ages", "The stone ages, site by site"],
+    ["table", ["Age", "What people used", "Sites to remember"], [["Lower Palaeolithic", "Hand axes and cleavers", "Nagarjunakonda, Giddaluru"], ["Middle Palaeolithic", "Flake tools", "Jwalapuram (tools below and above ash of the Toba volcano, about 74,000 years ago)"], ["Upper Palaeolithic", "Blades and **bone tools**", "Renigunta (blades); Billa Surgam and Muchatla Chintamani Gavi (bone tools)"], ["Mesolithic", "Microliths: tiny blades, 1–5 cm", "**Giddaluru**; also Jwalapuram, from about 35,000 years ago"], ["Neolithic", "Polished axes, cattle, millets and pulses", "Ash mounds at Palavoy (old Anantapur) and Utnur (now in Telangana)"], ["Megalithic (Iron Age)", "Iron tools, black-and-red pottery, big-stone graves", "Krishna valley, Tirupati and Chittoor areas"]]],
+    ["p", "Robert Bruce Foote, called the father of Indian prehistory, dug the Billa Surgam caves with his son in 1884–85 and found bone tools beside the bones of Ice Age animals such as rhinoceros and hyena. Belum, also in today's Nandyal district, is a different cave: it is famous for its length (3,229 m), not for bone tools. The Neolithic ash mounds are heaps of cattle dung, burnt again and again inside cattle pens."],
+    ["h", "megaliths", "Megalithic burials and their districts"],
+    ["p", "From about 1000 BCE people buried their dead under big stones, with iron tools and pots. APPSC tested the district pairs in 2025."],
+    ["table", ["Burial type", "What it looks like", "Pair in APPSC's key"], [["Anthropomorphic stone", "A slab cut in a rough human shape", "Tirupati has the largest collection"], ["Sarcophagus", "A clay coffin, often on legs", "Chittoor and Anantapuramu"], ["Dolmen", "A flat stone resting on upright stones", "Krishna and Chittoor"], ["Cist", "A box of stone slabs in a pit", "Not Visakhapatnam: that was the wrong statement of 2025"]]],
+    ["h", "texts", "The Andhras in early texts"],
+    ["ul", ["**Aitareya Brahmana:** Sage Vishvamitra cursed his fifty elder sons, and their children became the Andhras, Pundras, Sabaras, Pulindas and Mutibas, peoples at the edge of the Vedic world.", "**Jatakas:** the Bhimasena Jataka speaks of **Andhrapatha**; the Serivanija Jataka names the city Andhapura on the river Telavaha. APPSC's 2019 key wants Bhimasena for \"Andhra Patha\".", "**Sutta Nipata:** the teacher Bavari lived on the Godavari, in the Assaka country.", "**Before the Satavahanas:** Raja Kubiraka ruled at Bhattiprolu, and coins from Kotilingala name chiefs such as Gobhada and Samagopa."]],
+    ["h", "origin", "Where did the Andhras and the word Telugu come from?"],
+    ["p", "No key settles this. One theory says a northern tribe moved south of the Vindhyas and gave its name to the local people. The other says the Andhras were always a Deccan people who took in northern culture; the Dravidian language and the unbroken settlements of the Krishna–Godavari land support it. A safe Mains conclusion is a mixed people with a Dravidian language."],
+    ["table", ["Idea", "What it says about \"Telugu\""], [["Trilinga", "The land of three lingas: Srisailam, Kaleswaram and Draksharama (Appakavi, 17th century)"], ["Tenugu", "From **ten**, \"south\": the people of the south"], ["Tene", "Honey: a popular, poetic idea"], ["Grierson's view", "Telugu is the older word; Trilinga is a later Sanskrit form of it"]]],
+    ["p", "Francis Whyte Ellis showed in 1816 that Telugu, Tamil, Kannada and Malayalam belong to one family, and Robert Caldwell named that family Dravidian in 1856."]
+  ],
+  "revise": [
+    "Billa Surgam and Belum are both in Nandyal (old Kurnool), not Anantapuramu.",
+    "Giddaluru = microliths; Renigunta = blades; Utnur and Palavoy = ash mounds.",
+    "Megaliths belong to the Iron Age.",
+    "Bhimasena Jataka = Andhrapatha; Serivanija Jataka = Andhapura.",
+    "Trilinga = Srisailam, Kaleswaram, Draksharama.",
+    "AP has 28 districts since 31 December 2025, so older books and keys use old district names."
+  ],
+  "faqs": [
+    ["Which text mentions the Andhras for the first time?", "The Aitareya Brahmana, a late Vedic text usually dated to about 800 BCE. It says the descendants of the sage Vishvamitra's cursed sons became the Andhras, Pundras, Sabaras, Pulindas and Mutibas."],
+    ["Which Andhra site is known for microliths?", "Giddaluru (Giddalur), in the Nallamala foothills. It was the answer in APPSC's Group 2 Mains of 2019."],
+    ["Where are the Billa Surgam caves?", "Near Betamcherla in Nandyal district (the old Kurnool district). APPSC's 2025 paper gave Anantapuramu as a wrong statement."],
+    ["Which Jataka mentions Andhra Patha?", "The Bhimasena Jataka, by APPSC's 2019 key. The Serivanija Jataka is the one that names the city Andhapura."]
+  ],
+  "updated": "21 December 2026"
+}

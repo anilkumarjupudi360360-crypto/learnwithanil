@@ -26,6 +26,7 @@ PAPERS_UPDATED, PAPERSL = papers_list.load(SRC)
 import subject_top   # answer-first tops on the subject pages of the W1 exams (ChatGPT traffic roadmap, Next phase item 5, 21 Dec 2026)
 SUBJ_UPDATED = json.load(open(os.path.join(SRC, 'pyq-pages.json'), encoding='utf-8')).get('subjects_updated', '')
 import topic_pages   # topic pages across exams /topics/<slug>-pyqs.html (ChatGPT traffic roadmap W4, 14 Dec 2026)
+import chapter_notes   # free chapter summaries from the books, /ap-history/<chapter>.html (ChatGPT traffic roadmap W8, Anil's OK of 18 Dec 2026)
 import gk_pages   # state GK fact pages /gk/<state>/<fact>.html (ChatGPT traffic roadmap W5, 15 Dec 2026)
 import elig_tool   # exam eligibility checker /tools/exam-eligibility-checker.html (ChatGPT traffic roadmap W9, 15 Dec 2026)
 elig_tool.load(SRC)   # fills elig_tool.EXAMS before the guides and PYQs pages link the checker (ChatGPT roadmap W9, 15 Dec 2026)
@@ -6593,6 +6594,7 @@ def main():
     _kc = next((c for c, _, _ in loaded if c['id'] == 'karnataka-fda-sda'), None)
     if _kc: notifs.update(kfs_notes.build(static_page, _kc, DIST, SITE_URL, esc))
     notifs.update(exam_guides.build(sys.modules[__name__], loaded, DIST))   # syllabus & exam pattern guides (ChatGPT roadmap W2)
+    notifs.update(chapter_notes.build(sys.modules[__name__], loaded, DIST, SRC))   # free chapter summaries with their PYQs (ChatGPT roadmap W8, 21 Dec 2026); before the topic pages and PYQs pages, which link them
     notifs.update(topic_pages.build(sys.modules[__name__], loaded, DIST, SRC))   # most repeated topics across exams (ChatGPT roadmap W4); before the PYQs pages, which link them
     notifs.update(gk_pages.build(sys.modules[__name__], loaded, DIST, SRC))   # state GK lists from official sources with the PYQs on them (ChatGPT roadmap W5, 15 Dec 2026); before the PYQs pages, which link them
     notifs.update(elig_tool.build(sys.modules[__name__], loaded, DIST, SRC))   # which exams am I eligible for: age and education rules of the exams with guides (ChatGPT roadmap W9, 15 Dec 2026)
@@ -9012,6 +9014,8 @@ def llms_txt(loaded, grand):
     if tl: L += ['', '## Topic-wise previous year questions: the most repeated topics across exams'] + tl
     gkl = gk_pages.llms_lines(sys.modules[__name__])   # ChatGPT roadmap W5 (15 Dec 2026)
     if gkl: L += ['', '## State GK lists from official sources, with the exam questions asked on each'] + gkl
+    cnl = chapter_notes.llms_lines(sys.modules[__name__])   # ChatGPT roadmap W8 (21 Dec 2026)
+    if cnl: L += ['', '## Free chapter notes (short summaries of the Learn with Anil books), with the exam questions asked on each chapter'] + cnl
     ell = elig_tool.llms_lines(sys.modules[__name__])   # ChatGPT roadmap W9 (15 Dec 2026)
     if ell: L += ['', '## Tools: exam eligibility and age-limit checker'] + ell
     mcl = marks_calc.llms_lines(sys.modules[__name__])   # ChatGPT roadmap W9 batch 2 (15 Dec 2026)
@@ -13139,7 +13143,7 @@ def pyq_page(conf, papers, questions):
     banner = (f'<p class="card" style="padding:14px 16px;margin:0 0 16px;background:#E8F6EE;border:1px solid #9FD8B8;font-size:16px"><b>🎉 {esc((FREE_PAPERS_NOTE.format(free=ftx[0], locked=ftx[1], price=PAY["pyq_price"]) if part else FREE_PYQ_NOTE.format(seo=seo, price=PAY["pyq_price"])))}</b></p>'
               if free else '')
     guide = (f'<p class="note"><b>Syllabus, exam pattern and topic weightage:</b> <a href="/{exam_guides.rel_of(conf)}">{esc(GUIDES[conf["id"]]["name"])} syllabus &amp; exam pattern, with the questions per subject in these papers</a></p>'
-             if conf['id'] in GUIDES else '') + topic_pages.pyq_links_html(sys.modules[__name__], conf) + gk_pages.pyq_links_html(sys.modules[__name__], conf) + elig_tool.link_html(sys.modules[__name__], conf) + marks_calc.link_html(sys.modules[__name__], conf) + lang_pages.en_link_html(sys.modules[__name__], conf)   # ChatGPT roadmap W2 (13 Dec), W4 and W6 (14 Dec 2026), W5 (15 Dec)
+             if conf['id'] in GUIDES else '') + topic_pages.pyq_links_html(sys.modules[__name__], conf) + chapter_notes.link_html(sys.modules[__name__], conf) + gk_pages.pyq_links_html(sys.modules[__name__], conf) + elig_tool.link_html(sys.modules[__name__], conf) + marks_calc.link_html(sys.modules[__name__], conf) + lang_pages.en_link_html(sys.modules[__name__], conf)   # ChatGPT roadmap W2 (13 Dec), W4 and W6 (14 Dec 2026), W5 (15 Dec)
     body = (banner + guide + course + free_sample_html(conf, papers, questions, sample)
             + '<h2>Practise by subject and topic</h2><p>' + ((f'Free with {ftx[0]} (all papers with the All-in-One Pass)') if part else 'Free' if free else 'With the All-in-One Pass') + ': pick a subject to build a quiz from every paper, or build your own topic-wise quiz.</p>'
             + subjects_html(conf, questions) + features_html(pb, ('practice',))

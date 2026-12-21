@@ -1,0 +1,52 @@
+{
+  "n": 2,
+  "slug": "buddhism-jainism-in-andhra",
+  "name": "Buddhism and Jainism in Andhra",
+  "title": "Buddhism and Jainism in Andhra Pradesh: Notes with APPSC PYQs",
+  "h1": "Buddhism and Jainism in Andhra Pradesh: sites, scholars and APPSC questions",
+  "desc": "Buddhism and Jainism in Andhra for APPSC: Amaravati, Bhattiprolu, Nagarjunakonda, the Buddhist sites by district, Nagarjuna, Bhavaviveka and Kundakunda.",
+  "lede": "Andhra was a great home of Buddhism from about the 3rd century BCE to the 4th century CE: Amaravati had the biggest stupa of the state, Bhattiprolu gave relic caskets that name King Kubiraka, and Nagarjunakonda was a royal Buddhist city. Jainism was smaller; its great name is Kundakunda, author of Samayasara.",
+  "glance": [
+    ["Biggest stupa in Andhra Pradesh", "Amaravati (ancient Dhanyakataka)"],
+    ["Ruler named at Bhattiprolu", "Kubiraka (APPSC spells it Kubhiraka), 3rd century BCE"],
+    ["Scholar of Dhanyakataka", "Bhavaviveka"],
+    ["Founder of Madhyamika", "Acharya Nagarjuna"],
+    ["Author of Samayasara", "Kundakunda, a Digambara Jain teacher"],
+    ["Peak of Buddhism", "About the 3rd century BCE to the 4th century CE"]
+  ],
+  "parts": [
+    ["h", "arrival", "How Buddhism came to Andhra"],
+    ["p", "The oldest story is that of **Bavari**, a teacher who lived on the Godavari and sent sixteen pupils north to question the Buddha (Sutta Nipata). It is tradition, not proof. Firm evidence starts in Ashoka's age: his edicts stand at Erragudi and Rajula Mandagiri in the old Kurnool district, and his 13th Rock Edict names the Andhras."],
+    ["h", "bhattiprolu", "Bhattiprolu: relics and an early script"],
+    ["p", "Bhattiprolu is now in Bapatla district. Alexander Rea opened its stupa in 1892 and found stone caskets holding relics of the Buddha. The short Prakrit lines on them name Raja Kubiraka and a committee of townspeople who paid for the caskets. The letters are a southern form of Brahmi, and many scholars see in them a first step towards the Telugu–Kannada script."],
+    ["h", "amaravati", "Amaravati: the Mahachaitya"],
+    ["p", "The stupa began about the 3rd–2nd century BCE and was enlarged and carved in the Satavahana age, with money from monks, nuns, merchants and householders."],
+    ["ul", ["**1797:** Colin Mackenzie gives the first Western report of the ruins.", "**1845:** Walter Elliot digs and sends sculptures to Madras; many are now in the Government Museum, Chennai, and the British Museum, London.", "**1344:** a Sri Lankan inscription records repairs, the last record of the stupa.", "**2006:** the Dalai Lama holds the Kalachakra here, because tradition says the Buddha taught it at Dhanyakataka."]],
+    ["h", "sites", "Buddhist sites by district"],
+    ["table", ["Site", "District now", "Remember it for"], [["Nagarjunakonda", "Palnadu", "Ikshvaku capital Vijayapuri; saved from the dam in 1954–60"], ["Jaggayyapeta", "NTR", "Early carved slabs, one of a Chakravartin"], ["Ghantasala", "Krishna", "Port and monastery; gift of a sea captain's wife"], ["Chandavaram", "Prakasam", "Two-tier stupa"], ["Guntupalli", "Eluru", "Round rock-cut prayer hall"], ["Sankaram (Bojjannakonda)", "Anakapalli", "Rock-cut caves and stupas"], ["Thotlakonda, Bavikonda", "Visakhapatnam", "Hill monasteries above the sea"], ["Salihundam", "Srikakulam", "Stupas near the old port of Kalingapatnam"]]],
+    ["p", "The pattern is worth noticing: almost every site stands beside a river, a port or a trade road. Merchants gave the money and monks travelled with their ships, so Andhra's ideas and its style of sculpture reached Sri Lanka and Southeast Asia. APPSC asked exactly this link in the Group 1 Mains of 2025."],
+    ["h", "scholars", "Schools and scholars"],
+    ["p", "The monks of the Krishna valley belonged mostly to the Mahasanghika side. Their local schools (Purvasaila, Aparasaila, Rajagirika and Siddharthika) are together called the **Andhakas**, and many scholars see them as a bridge to Mahayana."],
+    ["table", ["Scholar", "Known for"], [["Nagarjuna (about 2nd century)", "Madhyamika or Sunyavada, \"the middle way\"; a letter to a Satavahana king"], ["Aryadeva", "Chatuhsataka; Nagarjuna's chief pupil"], ["Bhavaviveka (6th century)", "Teacher at **Dhanyakataka**; used logic to defend Madhyamika"], ["Dignaga", "Father of Buddhist logic"]]],
+    ["h", "decline", "Why Buddhism declined"],
+    ["p", "After the Ikshvakus most kings favoured Saiva and Vaishnava worship. Trade with Rome fell, so the merchants who paid for the monasteries became poorer. The Chinese pilgrim Xuanzang, about 640 CE, found many monasteries at Dhanyakataka empty."],
+    ["h", "jainism", "Jainism in Andhra"],
+    ["p", "Tradition links **Kundakunda** with Konakondla in Anantapur district. He wrote Samayasara in Prakrit and is the most honoured teacher of the Digambaras. Jainism did best later, under the Eastern Chalukyas: Queen Ayyana Mahadevi built the Nedumba Vasati at Vijayawada, and Ramatirtham and Danavulapadu keep Jain remains. The rise of the Virasaivas in the 12th century pushed it back."],
+    ["note", "APPSC's 2025 match: Jainism – Triratna, Buddhism – Ashtanga Margam, Saivism – Linga, Animism – Nature worship. Buddhism has a Triratna too (Buddha, Dhamma, Sangha), but here it is paired with the Eightfold Path."]
+  ],
+  "revise": [
+    "Amaravati = biggest stupa in AP; Bhattiprolu = relic caskets and Kubiraka.",
+    "Bojjannakonda (Sankaram) = rock-cut caves, stupas and monastery.",
+    "Bhavaviveka = Dhanyakataka; Nagarjuna = Madhyamika.",
+    "Kundakunda = Samayasara, Digambara.",
+    "No inscription at Nagarjunakonda names Nagarjuna: the link is tradition.",
+    "Prajnaparamita – Nagarjuna; Samayasara – Kundakunda (Group 1 Prelims 2023)."
+  ],
+  "faqs": [
+    ["Which is the biggest Buddhist stupa in Andhra Pradesh?", "The Amaravati stupa, called the Mahachaitya, at ancient Dhanyakataka on the Krishna. APPSC asked it in the Group 2 Screening Test of 2019."],
+    ["Who was Kubiraka?", "A king of Bhattiprolu in about the 3rd century BCE. His name is on the relic caskets found in the Bhattiprolu stupa."],
+    ["Who wrote Samayasara?", "Acharya Kundakunda, the Digambara Jain teacher whom tradition links with Konakondla in Anantapur district."],
+    ["Why did Buddhism decline in Andhra?", "Kings after the Ikshvakus mostly supported Saiva and Vaishnava temples, trade with Rome fell so merchants gave less, and the monasteries, which lived on gifts, slowly emptied. By about 640 CE Xuanzang found many of them deserted."]
+  ],
+  "updated": "21 December 2026"
+}

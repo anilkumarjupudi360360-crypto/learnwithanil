@@ -1,0 +1,71 @@
+{
+ "_about": "Books whose chapters get a free public summary page (tools/chapter_notes.py; ChatGPT traffic roadmap W8; Anil's OK of 18 Dec 2026: summaries public, the full books stay in the All-in-One Pass). Never put a book's own text, PDF or key here.",
+ "books": [
+  {
+   "id": "aphist",
+   "dir": "ap-history",
+   "name": "AP History",
+   "board": "APPSC and AP Police",
+   "book": "History and Culture of Andhra Pradesh for APPSC Group-I & Group-II",
+   "page": "/study-material/ap-history-culture-appsc-group-1-group-2-book.html",
+   "pitch": "221 pages: every chapter in detail, all the AP history questions of APPSC Group 1 and Group 2 explained, answer frames for Group 1 Mains, and practice questions.",
+   "hub_title": "AP History Notes for APPSC: Chapter-wise Summaries with PYQs",
+   "hub_h1": "AP History notes for APPSC, chapter by chapter, with the questions asked",
+   "hub_desc": "Free AP History notes for APPSC Group 1 and Group 2: chapter-wise summaries from prehistory to the 2014 bifurcation, with every previous question and official answer.",
+   "count_note": "APPSC Group 1 and Group 2, the other APPSC exams (EO, AMVI, FSO, FBO, FRO, Analyst, Supervisor and more) and AP Police.",
+   "exams": [
+    "appsc-group-2",
+    "appsc-group-1",
+    "appsc-eo",
+    "appsc-amvi",
+    "appsc-fso",
+    "appsc-fbo",
+    "appsc-fro",
+    "appsc-analyst",
+    "appsc-supervisor",
+    "ap-police-constable",
+    "ap-police-si"
+   ],
+   "chapters": [
+    "Prehistory and the origins of the Andhras",
+    "Buddhism and Jainism in Andhra",
+    "The Satavahanas",
+    "Ikshvakus, Pallavas and Vishnukundins",
+    "The Eastern Chalukyas of Vengi",
+    "The Kakatiyas",
+    "Reddis, Velamas, Musunuris and Gajapatis",
+    "Vijayanagara and Andhra",
+    "Telugu literature, 11th to 17th century",
+    "The Qutb Shahis of Golconda",
+    "Europeans, the Company and British rule",
+    "Social reform, press and libraries",
+    "The national movement in Andhra",
+    "Folk, tribal and performing arts",
+    "The Andhra movement and Andhra State, 1953",
+    "Andhra Pradesh, 1956 to 2014",
+    "The bifurcation of 2014"
+   ],
+   "more": [
+    [
+     "Andhra Pradesh History: questions asked in all exams",
+     "/topics/andhra-pradesh-history-pyqs.html"
+    ],
+    [
+     "AP Reorganisation Act, 2014: questions asked",
+     "/topics/ap-reorganisation-act-2014-pyqs.html"
+    ],
+    [
+     "APPSC Group 2 previous year papers with answers",
+     "/appsc-group-2/pyqs.html"
+    ],
+    [
+     "APPSC Group 1 previous year papers with answers",
+     "/appsc-group-1/pyqs.html"
+    ]
+   ],
+   "topics": [
+    "andhra-pradesh-history"
+   ]
+  }
+ ]
+}
