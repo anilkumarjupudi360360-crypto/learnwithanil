@@ -281,6 +281,16 @@ async def main():
         if await pg.evaluate('location.pathname') != '/appsc-group-1/papers/': errors.append('paths: nav click did not change the address')
         await pg.go_back(); await pg.wait_for_timeout(300)
         if await pg.evaluate('location.pathname') != '/appsc-group-1/' or await view() != 'home': errors.append('paths: back button did not return home')
+        # papers lists (21 Dec 2026): the answer-first top and FAQ show with the app's paper cards, one heading, and only on the papers view
+        _lp = await b.new_page(viewport={'width': 390, 'height': 844}); await _lp.add_init_script(REGISTERED)
+        _lp.on('pageerror', lambda e: errors.append(f'papers list pageerror: {e}'))
+        await _lp.goto(URL + 'karnataka-fda-sda/papers/'); await _lp.wait_for_timeout(900)
+        if not await _lp.is_visible('#papers-static table') or not await _lp.is_visible('#papers-faq') or not await _lp.locator('#view .paper').count(): errors.append('papers list: table, FAQ or paper cards not shown')
+        if await _lp.is_visible('#view .page-head'): errors.append('papers list: the heading shows twice')
+        if await _lp.evaluate('document.documentElement.scrollWidth > innerWidth + 1'): errors.append('papers list: scrolls sideways on a phone')
+        await _lp.evaluate('document.querySelector(\'#nav a[data-v="home"]\').click()'); await _lp.wait_for_timeout(500)
+        if await _lp.is_visible('#papers-static') or await _lp.is_visible('#papers-faq') or not await _lp.is_visible('#home-static'): errors.append('papers list: still shown on the exam home')
+        await _lp.close()
         await pg.goto(URL + 'upsc-capf/q/c2026a-3.html'); await pg.wait_for_timeout(300)
         if 'Raghu Rai' not in await pg.inner_text('main'): errors.append('question page: text missing')
         await pg.click('text=Answer it in the practice app'); await pg.wait_for_timeout(800)
@@ -981,6 +991,23 @@ async def main():
             if 'href="/about.html"' not in ph_ or 'Updated ' not in ph_: errors.append(f'{prel}: byline or Updated date missing')
             if 'id="all-papers"' not in ph_ or '"FAQPage"' not in ph_: errors.append(f'{prel}: papers table or FAQ data missing')
             if f'/{prel}</loc>' not in smx: errors.append(f'{prel} not in sitemap')
+        # Papers lists /<exam>/papers/ (21 Dec 2026, tools/papers_list.py): ChatGPT links this page, so its own HTML starts with the counts, a table
+        # of every paper (one row and link per paper), the PYQs page link, byline + Updated, and an FAQ (FAQPage); the exam home's text comes after
+        _pj = json.load(open(os.path.join(ROOT, 'src', 'pyq-pages.json'), encoding='utf-8'))
+        _pdir = dict(_gdir, **{'appsc-env-engineer': 'appsc-assistant-environmental-engineer', 'appsc-aso': 'appsc-assistant-statistical-officer', 'appsc-hwo': 'appsc-hostel-welfare-officer', 'tgpsc-aee': 'tgpsc-assistant-executive-engineer', 'osssc-mlt': 'osssc-lab-technician'})
+        for e_, w_ in {**_pj['papers_only'], **_pj['pages']}.items():
+            _pd = _pdir.get(e_, e_)
+            lh_ = open(os.path.join(SITE, _pd, 'papers', 'index.html'), encoding='utf-8').read()
+            if 'id="papers-static"' not in lh_ or not (lh_.index('id="papers-static"') < lh_.index('id="view"') < lh_.index('id="papers-faq"') < lh_.index('id="home-static"')):
+                errors.append(f'{_pd}/papers/: answer-first top or FAQ missing, or not before the exam home text'); continue
+            top_ = lh_[lh_.index('id="papers-static"'):lh_.index('id="boot"')]
+            m_ = re.search(r'<p>(\d+) [^<]* previous year question papers?[^<(]* \(\d{4}(–\d{4})?, [\d,]+ questions\)', top_)
+            n_ = len(re.findall(r'<tr><td><a href="/[^"]*papers/[^"]+\.html">', top_))
+            if not m_ or int(m_.group(1)) != n_: errors.append(f'{_pd}/papers/: {n_} rows in the table of papers, lede says {m_.group(1) if m_ else "nothing"}')
+            if f'href="/{_pd}/pyqs.html"' not in top_ or 'href="/about.html"' not in top_ or 'Updated ' not in top_ or '<a href="/">Home</a>' not in top_: errors.append(f'{_pd}/papers/: PYQs link, byline, Updated or home link missing')
+            if '"FAQPage"' not in lh_[:lh_.index('<body>')]: errors.append(f'{_pd}/papers/: no FAQPage data')
+            if f'/{_pd}/papers/</loc>' not in smx: errors.append(f'{_pd}/papers/ not in sitemap')
+            if w_.get('own_answers') and ('its official answer' in lh_[:lh_.index('id="home-static"')] or 'Yes. The answers follow' in lh_[:lh_.index('id="home-static"')]): errors.append(f'{_pd}/papers/: calls the answers official although some are Learn with Anil\'s')
         # W4 (14 Dec 2026): topic pages across exams from src/topic-pages.json, the /topics/ hub, and the PYQs pages linking them
         for t_ in json.load(open(os.path.join(ROOT, 'src', 'topic-pages.json'), encoding='utf-8'))['list']:
             trel = f'topics/{t_["slug"]}-pyqs.html'

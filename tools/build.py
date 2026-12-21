@@ -21,6 +21,8 @@ import exam_guides   # exam guide pages /<exam>/syllabus-exam-pattern.html (Chat
 GUIDES = exam_guides.load(SRC)
 import pyq_w1   # answer-first PYQs pages /<exam>/pyqs.html (ChatGPT traffic roadmap W1, 14 Dec 2026)
 PYQW1 = pyq_w1.load(SRC)
+import papers_list   # answer-first papers lists /<exam>/papers/ for the same exams (ChatGPT traffic roadmap, Next phase item 1, 21 Dec 2026)
+PAPERS_UPDATED, PAPERSL = papers_list.load(SRC)
 import topic_pages   # topic pages across exams /topics/<slug>-pyqs.html (ChatGPT traffic roadmap W4, 14 Dec 2026)
 import gk_pages   # state GK fact pages /gk/<state>/<fact>.html (ChatGPT traffic roadmap W5, 15 Dec 2026)
 import elig_tool   # exam eligibility checker /tools/exam-eligibility-checker.html (ChatGPT traffic roadmap W9, 15 Dec 2026)
@@ -6526,6 +6528,13 @@ def main():
         site_pages[pb.strip('/') + '/index.html'] = site_doc(home_title, home_desc, pb, [person, faqld, crumb_ld(exam_crumbs)])
         for v, (t, d, cp, ix) in views.items():
             vld = [crumb_ld(exam_crumbs + [(VIEW_CRUMB.get(v, v.title()), SITE_URL + cp)])] if ix and cp.startswith(pb) else []
+            if v == 'papers' and papers and conf['id'] in PAPERSL:   # answer-first papers list: ChatGPT links this page (ChatGPT roadmap, Next phase item 1, 21 Dec 2026)
+                _me, _w = sys.modules[__name__], PAPERSL[conf['id']]
+                _fq = papers_list.faqs(_me, conf, papers, questions, _w)
+                site_pages[pb.strip('/') + '/papers/index.html'] = papers_list.inject(
+                    _me, site_doc(t, papers_list.desc(_me, conf, papers, questions, _w), cp, vld + [papers_list.faq_ld(_fq)], True), conf, papers, questions, _w,
+                    _w.get('papers_updated') or PAPERS_UPDATED, _fq)
+                continue
             site_pages[pb.strip('/') + f'/{v}/index.html'] = site_doc(t, d, cp, vld, ix and cp.startswith(pb))
         for rel, html_ in site_pages.items():
             fp = os.path.join(DIST, 'site', rel); os.makedirs(os.path.dirname(fp), exist_ok=True)
