@@ -8,6 +8,10 @@ src/pyq-pages.json (the W1 exams) the papers page now has, in its own HTML and o
   - one table of every paper (link to the page with every question and answer, date held, questions, its biggest subjects, whose key);
   - below the app's own paper cards, an FAQ counted from the papers (id="papers-faq", FAQPage data in the head).
 The app still draws its paper cards (Attempt, Resume, PDF, marks) into #view in between. The two blocks show only while the papers view is open.
+
+Added 21 Dec 2026 (roadmap W1 step 2: compared with the pages ChatGPT links instead, e.g. medhaprep, careerpower, aglasem, which group their papers by
+notification and shift and answer "are they in Hindi?"): the notification, advertisement or shift under each paper's name (_official, from the paper's own
+data), the ten topics asked most across the papers (_topics; no rival page has these counts), and two more counted FAQs (topics, second language).
 """
 import json
 import os
@@ -25,7 +29,7 @@ CSS = ('<style>#papers-static:not([hidden]),#papers-faq:not([hidden]){display:bl
        '@media (max-width:640px){#papers-static table,#papers-static tbody,#papers-static tr{display:block;width:100%}#papers-static tr.hd{display:none}'
        '#papers-static tr{border:1px solid var(--line);border-radius:10px;margin:0 0 10px;padding:8px 12px;background:var(--surface)}#papers-static table{background:none}'
        '#papers-static td{border:0;padding:0;display:block}#papers-static td.h,#papers-static td.n{display:inline;white-space:normal;font-size:14.5px}#papers-static td.n::before{content:" · "}#papers-static td.n::after{content:" questions"}'
-       '#papers-static .s,#papers-static .k{margin-top:4px}}</style>')
+       '#papers-static .s,#papers-static .k{margin-top:4px}}#papers-static ol.tt{margin:6px 0 10px;padding-left:24px}#papers-static ol.tt li{margin:4px 0}</style>')
 
 # the blocks belong to the papers view only: the app marks the open view in its menu (aria-current), so follow that and need no change to the app
 JS = ('<script>(function(){var a=document.getElementById("papers-static"),l=document.querySelector(\'#nav a[data-v="papers"]\');if(!a||!l||!window.MutationObserver)return;'
@@ -105,6 +109,59 @@ def lede(B, conf, papers, questions, W):
                'The timed tests, all the explanations and the mock tests come') + f' with the ₹{B.PAY["pyq_price"]} All-in-One Pass.')
 
 
+_ID = re.compile(r'Notification|Advt|\bCEN\b|Rect\.|[Rr]ecruitment|Shift|LAWCET|\bDSC|CTET|\bNET\b|Vyapam|Post Code|TGTET|Competitive Exam|Eligibility Test|Preliminary Exam|written test|\bASO\b|\bMPSC\b|Exam of|RO/ARO')
+
+
+def _official(B, conf, p):
+    """'Notification 11/2023' or 'CEN 05/2024 · Shift 1 (9:30 AM)': how the board itself names the paper, from its data; keys, booklet letters and what the link already says are left out."""
+    name = (B.paper_kw(conf, p) + ' ' + p.get('held', '')).lower()
+    out = []
+    for s in str(p.get('notif') or '').split(' · '):
+        s = s.strip()
+        if not _ID.search(s) or re.search(r'\bkey\b|[Aa]nswers? by|subject code|version|^booklet|^held', s): continue
+        if s.lower() in name or len(s) > 110: continue
+        out.append(s)
+    return ' · '.join(out[:2])
+
+
+def _topics(conf, papers, questions, k=10):
+    """[(topic, subject, questions, papers it was asked in)], the most asked first; [] when the papers are too few or mostly untagged."""
+    nm = {s[0]: s[1] for s in conf['subjects']}
+    cnt, inp = {}, {}
+    for q in questions:
+        x = ((q.get('t') or '').strip(), nm.get(q['s'], ''))   # Grammar of General Kannada and Grammar of General English are two topics
+        if not x[0]: continue
+        cnt[x] = cnt.get(x, 0) + 1; inp.setdefault(x, set()).add(q['p'])
+    if len(questions) < 150 or sum(cnt.values()) < 0.8 * len(questions) or len(cnt) < k + 2: return []
+    return [(*x, cnt[x], len(inp[x])) for x in sorted(cnt, key=lambda x: (-cnt[x], x))[:k]]
+
+
+def _tname(t, s):
+    """A tag that says little on its own gets its subject: 'National in Current Affairs', 'Grammar in General Kannada'."""
+    return f'{t} in {s}' if s and t in ('National', 'International', 'Karnataka', 'Grammar', 'Vocabulary', 'Vocabulary & Usage', 'Grammar & Usage', 'Comprehension', 'Passages', 'Methodology', 'History', 'Geography', 'Literature', 'Learning') else t
+
+
+def topics_html(B, conf, papers, questions):
+    tt = _topics(conf, papers, questions)
+    if not tt: return ''
+    esc, n = B.esc, len(papers)
+    li = ''.join(f'<li><b>{esc(t)}</b>{f" ({esc(s)})" if s and s.lower() != t.lower() else ""}: {c} questions' + (f', in {m} of the {n} papers' if n > 1 else '') + '</li>' for t, s, c, m in tt)
+    return (f'<h2 id="top-topics">Topics asked most in {"these " + str(n) + " papers" if n > 1 else "this paper"}</h2><ol class="tt">{li}</ol>'
+            f'<p class="s">Counted from the {len(questions):,} questions above; every question is tagged by topic at Learn with Anil. <a href="{conf["pb"]}pyqs.html">Questions subject by subject</a></p>')
+
+
+def _l2_faq(B, conf, papers, questions):
+    """Are the papers in Hindi / Telugu / Kannada ...? Counted from the questions that carry the board's second-language text."""
+    l2 = (conf.get('l2') or {}).get('name')
+    if not l2: return None
+    n = sum(1 for q in questions if q.get('qt'))
+    if n < 0.2 * len(questions): return None
+    q = f'Are the {conf["seo"]} question papers available in {l2}?'
+    lg = pyq_w1.langs_all(B, conf, papers, questions)
+    if lg and l2 in lg: return q, f'Yes. Every question and its answer is shown in {lg}.'
+    return q, f'Yes. {"All" if n == len(questions) else f"{n:,} of the"} {len(questions):,} questions here carry the {l2} text' + ('.' if n == len(questions) else ' too; the others are shown in one language only.')
+
+
 def table(B, conf, papers, questions, W):
     esc, base = B.esc, '/' + (conf['dir'] + '/' if conf['dir'] else '')
     same = len({p.get('key') or pyq_w1.key_name(conf) for p in papers}) == 1
@@ -115,8 +172,9 @@ def table(B, conf, papers, questions, W):
         if alt and len(kw) + len(alt) > 90: alt = ''   # TG TET: the paper's own name already says it
         note = (f' ({conf["board"]} printed no options; the other three options are by Learn with Anil)' if p.get('own')
                 else ' (the official key gives the answer only)' if p['fmt'] != 'mcq' else '')
+        of = _official(B, conf, p); of = f'<br><span class="s">{esc(of)}</span>' if of else ''
         key = '' if same and not note else f'<td class="k">{esc((p.get("key") or pyq_w1.key_name(conf)) + note)}</td>'
-        return (f'<tr><td><a href="{base}papers/{p["slug"]}.html"><b>{esc(kw)}{f" ({esc(alt)})" if alt else ""}</b></a></td><td class="h">{esc(p.get("held", ""))}</td>'
+        return (f'<tr><td><a href="{base}papers/{p["slug"]}.html"><b>{esc(kw)}{f" ({esc(alt)})" if alt else ""}</b></a>{of}</td><td class="h">{esc(p.get("held", ""))}</td>'
                 f'<td class="n">{p["count"]}</td><td class="s">{esc(_subject_text(conf, qs))}</td>{key}</tr>')
     ps = _order(papers)
     haskey = not same or any(p.get('own') or p['fmt'] != 'mcq' for p in papers)
@@ -143,7 +201,8 @@ def top_html(B, conf, papers, questions, W, updated, hero):
             f'<p class="w1-by">By <a href="/about.html">Jupudi Anil Kumar</a>, Learn with Anil · Updated {esc(updated)} · Questions from the official {esc(conf["board"])} papers, answers from {esc(pyq_w1.key_name(conf))}.</p>'
             f'<p class="plinks">{"".join(links)}</p>{B.lang_pages.en_link_html(B, conf)}'
             f'<h2 id="all-papers">{"All " + str(n) + " " + esc(seo) + " question papers" if n > 1 else "The " + esc(seo) + " question paper"}: questions with answers, free to read</h2>'
-            + table(B, conf, papers, questions, W) + (f'<p class="s">{esc(conf["papers_note"])}</p>' if conf.get('papers_note') else '') + '</div>' + JS)
+            + table(B, conf, papers, questions, W) + (f'<p class="s">{esc(conf["papers_note"])}</p>' if conf.get('papers_note') else '')
+            + topics_html(B, conf, papers, questions) + '</div>' + JS)
 
 
 def faqs(B, conf, papers, questions, W):
@@ -161,6 +220,12 @@ def faqs(B, conf, papers, questions, W):
     if len(subs) > 2 and 2 * len({q['p'] for q in questions if nm.get(q['s'], q['s']) == subs[0][0]}) > len(papers):
         out.append((f'Which subjects have the most questions in the {seo} previous papers?',
                     f'In the {len(papers)} paper{"s" if len(papers) > 1 else ""} on this page: ' + ', '.join(f'{n} {c} ({100 * c / len(questions):.0f}%)' for n, c in subs) + f' of {len(questions):,} questions.'))
+    tt = _topics(conf, papers, questions)
+    if tt:
+        out.append((f'Which topics are asked most in the {seo} previous papers?', ', '.join(f'{t + " in " + s if [x[0] for x in tt].count(t) > 1 else _tname(t, s)} ({c})' for t, s, c, _ in tt[:6])
+                    + f'. The numbers are questions, counted from the {len(questions):,} questions of the {len(papers)} paper{"s" if len(papers) > 1 else ""} here.'))
+    l2q = _l2_faq(B, conf, papers, questions)
+    if l2q: out.append(l2q)
     out.append((f'Are the answers to the {seo} question papers official?',
                 W['answers'] if W.get('answers') else f'Yes. The answers follow {pyq_w1.key_name(conf)}.'
                 + (f' For the {pyq_w1._ands(sorted({str(p["year"]) for p in papers if p.get("own")}))} papers, {conf["board"]} printed only the answers, so the other three '

@@ -22,6 +22,7 @@ REL = ' rel="nofollow noopener" target="_blank"'   # official and news sources o
 LINKS = {}   # exam id -> [(book, number of chapter pages)], read by pyq_page
 CSS = ('<style>.cn-q{border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:10px 0;background:var(--surface)}.cn-q p{margin:0 0 6px;white-space:pre-line}'
        '.cn-q ol{margin:0 0 6px;padding-left:22px}.cn-q small{color:var(--muted,#55627C)}.cn-q .ok{font-weight:700;color:#0B7A43}:root[data-theme="dark"] .cn-q .ok{color:#5BD69A}'
+       '.gd-w .facts td,.gd-w .facts th{overflow-wrap:normal}.gd-w .facts td:nth-child(3),.gd-w .facts td:nth-child(4){min-width:96px}'   # wide tables scroll sideways on a phone instead of breaking words
        '.cn-nav{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:20px 0}'
        '.cn-cta{border:2px solid var(--accent,#1d4ed8);border-radius:14px;padding:14px 16px;margin:18px 0;background:var(--accent-soft,#eef2ff)}</style>')
 

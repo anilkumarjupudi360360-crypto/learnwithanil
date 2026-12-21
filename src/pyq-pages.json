@@ -7,13 +7,6 @@
     "karnataka-gpstr": {},
     "tgpsc-aee": {},
     "osssc-mlt": {"own_answers": true, "answers": "No. OSSSC showed its answer key only to candidates, so the answers are worked out by Learn with Anil, with the revisions OSSSC published applied, and the paper page says so."},
-    "appsc-aee": {},
-    "appsc-amvi": {},
-    "appsc-eo": {},
-    "appsc-fro": {},
-    "appsc-analyst": {},
-    "appsc-fso": {},
-    "appsc-fbo": {},
     "appsc-env-engineer": {},
     "appsc-aso": {},
     "appsc-hwo": {},
@@ -381,6 +374,70 @@
         ["How is the GSSSB CCE 2.0 prelims different?", "It has 150 questions for 150 marks in 120 minutes: Reasoning 60, Quantitative Aptitude 30, a new General Awareness & Current Affairs section of 30, English 15 and Gujarati 15, with 0.25 mark cut for each wrong answer; it only screens candidates for the main exam (GSSSB Advt. No. 468/2026-27, 1,237 posts)."]
       ]
     },
-    "kea-ao-aao": {"updated": "21 December 2026", "what": "KEA previous year question papers for AO & AAO", "first": "KEA has not held an AO/AAO written exam yet: these are the last Agricultural Officer paper (30 July 2017) and KEA's own 2026 Horticulture Department papers of the same 100-question pattern.", "stage_text": "Paper-1 General Knowledge (two KEA Horticulture Department booklets of 2026, in Kannada and English), Paper-2 Specific Papers of the same 2026 exams for Assistant Director of Horticulture (two) and Assistant Horticulture Officer (one), and the Agricultural Officer Specific Paper of 2017", "faqs": [["Has KEA held an AO & AAO exam before?", "Not for this recruitment. KEA's 2026 tests were called off when the first notification was withdrawn on 7 August 2026, and the posts were notified again on 17 December 2026. The last Agricultural Officer paper is the Specific Paper of 30 July 2017, which is on this page."], ["Why are KEA horticulture papers here for an agriculture exam?", "KEA held its Horticulture Department papers in September and October 2026 in the same pattern: two papers of 100 questions and 300 marks each. Paper-1 General Knowledge is the same kind of paper for AO and AAO; the horticulture Specific Papers share soil science, plant pathology, entomology and crop questions with the agriculture syllabus."], ["When is the KEA AO & AAO exam?", "On Sunday, 24 January 2027: Paper-1 from 10.30 am to 12.30 pm and Paper-2 from 2.30 to 4.30 pm. The Kannada language test is on 25 January 2027 (KEA notifications of 17 December 2026)."], ["Is there negative marking in the KEA AO & AAO exam?", "Yes. Each paper has 300 marks; 0.75 mark is cut for a wrong answer, and also for a question left without shading the fifth (\"not attempted\") circle. At least 35% is needed to qualify."]]}
+    "kea-ao-aao": {"updated": "21 December 2026", "what": "KEA previous year question papers for AO & AAO", "first": "KEA has not held an AO/AAO written exam yet: these are the last Agricultural Officer paper (30 July 2017) and KEA's own 2026 Horticulture Department papers of the same 100-question pattern.", "stage_text": "Paper-1 General Knowledge (two KEA Horticulture Department booklets of 2026, in Kannada and English), Paper-2 Specific Papers of the same 2026 exams for Assistant Director of Horticulture (two) and Assistant Horticulture Officer (one), and the Agricultural Officer Specific Paper of 2017", "faqs": [["Has KEA held an AO & AAO exam before?", "Not for this recruitment. KEA's 2026 tests were called off when the first notification was withdrawn on 7 August 2026, and the posts were notified again on 17 December 2026. The last Agricultural Officer paper is the Specific Paper of 30 July 2017, which is on this page."], ["Why are KEA horticulture papers here for an agriculture exam?", "KEA held its Horticulture Department papers in September and October 2026 in the same pattern: two papers of 100 questions and 300 marks each. Paper-1 General Knowledge is the same kind of paper for AO and AAO; the horticulture Specific Papers share soil science, plant pathology, entomology and crop questions with the agriculture syllabus."], ["When is the KEA AO & AAO exam?", "On Sunday, 24 January 2027: Paper-1 from 10.30 am to 12.30 pm and Paper-2 from 2.30 to 4.30 pm. The Kannada language test is on 25 January 2027 (KEA notifications of 17 December 2026)."], ["Is there negative marking in the KEA AO & AAO exam?", "Yes. Each paper has 300 marks; 0.75 mark is cut for a wrong answer, and also for a question left without shading the fifth (\"not attempted\") circle. At least 35% is needed to qualify."]]},
+    "appsc-aee": {
+      "updated": "21 December 2026",
+      "stage_text": "Paper I (General Studies & Mental Ability), Paper II (Civil & Mechanical, or Electrical) and Paper III (Civil, Mechanical or Electrical) of the 2026, 2023 and 2019 exams, with the two Screening Tests of 2019",
+      "faqs": [
+        ["Which APPSC AEE papers follow the current exam pattern?", "The 2026 and 2023 papers: Paper I General Studies & Mental Ability, Paper II Civil & Mechanical Engineering (Common) and Paper III in the branch, 150 questions each. Notification 27/2026 (503 posts) keeps this pattern, with Paper II in Electrical Engineering for the Electrical post. The 2019 exam also had a Screening Test."],
+        ["Why do the APPSC AEE 2019 papers have no options?", "APPSC's 2019 keys print only the question and the correct answer, so those papers are shown as question-and-answer cards, exactly as APPSC published them."],
+        ["What are the APPSC AEE qualifying marks?", "40% for OC, sportspersons, ex-servicemen and EWS, 35% for BCs and 30% for SC, ST and PwBD (Notification 27/2026). A third of a mark is cut for each wrong answer."]
+      ]
+    },
+    "appsc-amvi": {
+      "updated": "21 December 2026",
+      "stage_text": "Paper I (General Studies & Mental Ability) and Paper II (Automobile Engineering) of the 2026, 2023 and 2019 exams",
+      "faqs": [
+        ["Which APPSC AMVI papers follow the current exam pattern?", "All three exams have the same two papers, General Studies & Mental Ability and Automobile Engineering. Notification 36/2026 (50 posts) keeps them: 150 questions and 150 marks in Paper I, 150 questions and 300 marks in Paper II, with no screening test."],
+        ["Why do the APPSC AMVI 2019 papers have no options?", "APPSC's 2019 key prints only the question and the correct answer, so those two papers are shown as question-and-answer cards."],
+        ["Is there negative marking in APPSC AMVI?", "Yes. One third of a question's marks is cut for each wrong answer (Notification 36/2026)."]
+      ]
+    },
+    "appsc-eo": {
+      "updated": "21 December 2026",
+      "stage_text": "Paper I (General Studies & Mental Ability) and Paper II (Hindu Philosophy & Temple System) of 2026 and 2023, and the Screening Test of 2022",
+      "faqs": [
+        ["Which APPSC EO Grade 3 papers follow the current exam pattern?", "The two papers of 2026 (Notification 10/2025) and the two Main papers of 2023 (Notification 24/2021): Paper I General Studies & Mental Ability and Paper II Hindu Philosophy & Temple System, 150 questions each. Notification 23/2026 (104 posts) keeps this pattern and has no screening test."],
+        ["Is there negative marking in APPSC EO Grade 3?", "Yes. A third of a mark is cut for each wrong answer (Notification 23/2026)."],
+        ["Why does the APPSC EO Screening Test 2022 have no options?", "APPSC's key for that test prints only the question and the correct answer, so it is shown as question-and-answer cards."]
+      ]
+    },
+    "appsc-fro": {
+      "updated": "21 December 2026",
+      "stage_text": "General Studies & Mental Ability, General Forestry I and General Forestry II of the 2023 and 2020 Main exams, and the Screening Tests of 2025 and 2019",
+      "faqs": [
+        ["Which APPSC FRO papers follow the current exam pattern?", "The Main papers of 2023 and 2020: General Studies & Mental Ability, General Forestry I and General Forestry II, 150 questions each. Notification 16/2026 (5 posts) has these three and a Mathematics paper of SSC standard, whose earlier papers are not here yet."],
+        ["Is there negative marking in APPSC FRO?", "Yes. A third of a mark is cut for each wrong answer (Notification 16/2026)."],
+        ["What is the APPSC FRO walking test?", "Men must walk 25 km and women 16 km in 4 hours. It is for candidates picked 1:3 after the written exam (Notification 16/2026)."]
+      ]
+    },
+    "appsc-analyst": {
+      "updated": "21 December 2026",
+      "stage_text": "Paper I (General Studies & Mental Ability) and the four Paper II versions, Chemistry, Biochemistry, Biology and Environmental Science, of the 2025 exam (Notification 02/2024)",
+      "faqs": [
+        ["Do these APPSC Analyst Grade 2 papers match the 2026 notification?", "Mostly. Paper I is the same: General Studies & Mental Ability, 150 questions. In Notification 21/2026 (18 posts) Paper II is one common paper on Chemistry, Biochemistry, Biology and Environmental Sciences, while in 2025 each subject had its own Paper II. So practise all four."],
+        ["What is the age limit for APPSC Analyst Grade 2?", "18 to 44 years as on 1 July 2026, with the usual relaxations (Notification 21/2026)."]
+      ]
+    },
+    "appsc-fso": {
+      "updated": "21 December 2026",
+      "name": "APPSC FSO",
+      "stage_text": "the Screening Test of September 2025 and Main Papers I (General Studies & Mental Ability), II (Mathematics) and III (General Forestry) of February 2026, all of Notification 07/2025",
+      "answers": "Yes. The Screening Test 2025 follows APPSC's final key and the three Main papers of February 2026 follow APPSC's initial key, as each paper page says.",
+      "faqs": [
+        ["Which APPSC FSO papers follow the current exam pattern?", "The three Main papers of 2026: General Studies & Mental Ability, Mathematics (SSC standard) and General Forestry, 150 questions each. Notification 17/2026 (26 posts) has the same three papers and a qualifying test in General English and General Telugu."],
+        ["Is there negative marking in APPSC FSO?", "Yes. A third of a mark is cut for each wrong answer (Notification 17/2026)."]
+      ]
+    },
+    "appsc-fbo": {
+      "updated": "21 December 2026",
+      "name": "APPSC FBO",
+      "stage_text": "the Screening Test of September 2025 and the two Main papers of February 2026, General Studies & Mental Ability and General Science & General Mathematics, all of Notification 06/2025 (Forest Beat Officer and Assistant Beat Officer)",
+      "answers": "Yes. The Screening Test 2025 follows APPSC's final key and the two Main papers of February 2026 follow APPSC's initial key, as each paper page says.",
+      "faqs": [
+        ["Which APPSC FBO papers follow the current exam pattern?", "The two Main papers of 2026: General Studies & Mental Ability and General Science & General Mathematics, 100 questions each. Notification 18/2026 (23 posts) has the same two papers and a qualifying essay."],
+        ["Is there negative marking in APPSC FBO?", "Yes. A third of a mark is cut for each wrong answer (Notification 18/2026)."]
+      ]
+    }
   }
 }
