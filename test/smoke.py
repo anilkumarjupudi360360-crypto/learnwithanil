@@ -1009,6 +1009,7 @@ async def main():
             if f'/{_pd}/papers/</loc>' not in smx: errors.append(f'{_pd}/papers/ not in sitemap')
             if 'id="top-topics"' in top_ and (top_.count('<li><b>') != 10 or 'Which topics are asked most' not in lh_): errors.append(f'{_pd}/papers/: ten most asked topics or their FAQ missing')
             if e_ in ('appsc-group-2', 'karnataka-fda-sda', 'rrb-ntpc', 'ts-police-constable', 'ssc-cgl') and 'id="top-topics"' not in top_: errors.append(f'{_pd}/papers/: no list of the most asked topics')
+            if e_ == 'ctet' and (n_ != 15 or any(top_.count(x_) < 5 for x_ in ('7 July 2024', '14 December 2024', '7 February 2026'))): errors.append(f'{_pd}/papers/: the 15 papers of three CTET sessions are not all in the table')   # 21 Dec 2026
             if e_ == 'appsc-group-2' and top_.count('Notification 11/2023') < 3: errors.append(f'{_pd}/papers/: the notification is not shown under the papers')
             if w_.get('own_answers') and ('its official answer' in lh_[:lh_.index('id="home-static"')] or 'Yes. The answers follow' in lh_[:lh_.index('id="home-static"')]): errors.append(f'{_pd}/papers/: calls the answers official although some are Learn with Anil\'s')
         for f_, x_ in (('ts-police-constable-answer-key-2026.html', 'ts-police-constable'), ('upsc-epfo-apfc-answer-key-2026.html', 'upsc-epfo'), ('rrb-ntpc-2026-notification.html', 'rrb-ntpc')):   # key and notification pages link the PYQs page too (21 Dec 2026)
