@@ -8315,7 +8315,7 @@ def FAQ_DSC(total, npapers):
        'School Assistant (Physical Education) is on the test marks alone. The minimum aggregate to qualify is 40% for OC and EWS, 35% for BC and 30% for SC, ST and PwBD.'),
       ('When is the AP DSC 2026 exam?',
        'The detailed notification (No.01/DSC-TRC-1/2026, 5 November 2026) gave online applications from 11 to 30 November 2026 and a computer-based test from 20 December 2026 to 13 January 2027. '
-       'On 5 December 2026 the convener moved the start to 26 December 2026. Hall tickets were reported released on 14 December 2026 on tet2dsc.apcfss.in (Manabadi, Adda247); the hall ticket shows each candidate\'s exam date, session and centre. See the <a href="/ap-dsc-2026-notification.html">AP DSC 2026 notification page</a> for posts, district-wise vacancies, fee and age.'),
+       'The dates were then revised: the test runs from 26 December 2026 to 9 January 2027, in two sessions a day (9 am and 2 pm). Hall tickets are on tet2dsc.apcfss.in since the night of 18 December 2026; the hall ticket shows each candidate\'s exam date, session and centre. See the <a href="/ap-dsc-2026-notification.html">AP DSC 2026 notification page</a> for posts, district-wise vacancies, fee and age.'),
       ('Is there an AP DSC 2026 mock test series?',   # Akshara DSC, 17 Nov 2026
        'Yes: <a href="/ap-dsc/mock-test.html">Akshara DSC</a>, Learn with Anil\'s AP DSC 2026 test series with new questions in the latest pattern: full-length SGT and '
        'School Assistant Social Studies mocks of 160 questions in 150 minutes, in English and Telugu with explanations, each subject also as a sectional test. '
@@ -10136,10 +10136,11 @@ NOTIFS = {
     h1='APPSC Group 2 2026: last date extended to 21 December, screening test on 21 February 2027',
     lede='APPSC issued the detailed Group-II notification (No. 37/2026) on 10 November 2026, raising the posts from 686 in the October brief notification to 720 '
          '(471 executive, 249 non-executive, now including 31 Junior Office Assistant posts). Online applications opened on 10 November; the last date, 11 December, was extended on 12 December to 21 December 2026 (11:59 pm) at candidates\' requests. '
-         'The screening test stays on 21 February 2027. Here are the posts, the dates, the exam pattern, and the Group 2 previous papers to practise in the next ten weeks.',
+         'The screening test stays on 21 February 2027. Here are the posts, the dates, the exam pattern, and the Group 2 previous papers to practise before the test.',
     te='APPSC గ్రూప్ 2 (నం. 37/2026): 720 పోస్టులు — దరఖాస్తు గడువు డిసెంబర్ 21 వరకు పొడిగింపు (రాత్రి 11:59 వరకు). స్క్రీనింగ్ టెస్ట్ 2027 ఫిబ్రవరి 21న (OMR). పరీక్ష విధానం, పాత ప్రశ్నాపత్రాలు సమాధానాలతో.',
     pdf='https://psc.ap.gov.in/Documents/NotificationDocuments/Group_II_372026.pdf', pdfname='APPSC brief notification No. 37/2026, dated 13 October 2026 (the detailed notification of 10 November 2026 is on psc.ap.gov.in)',
-    more_src=[('https://www.ntnews.com/notifications/appsc-group-2-application-deadline-extended-opportunity-available-until-december-21-2582653', 'Namasthe Telangana, 12 December 2026: last date (11 December) extended to 21 December 2026'),
+    more_src=[('https://www.careerpower.in/blog/wp-content/uploads/2026/11/10193422/Group_II_Detailed_Notification_37_2026.pdf', 'APPSC detailed notification No. 37/2026, 10 November 2026 (copy hosted by CareerPower): fee, age limit, pay scales, qualifying marks'),
+              ('https://www.ntnews.com/notifications/appsc-group-2-application-deadline-extended-opportunity-available-until-december-21-2582653', 'Namasthe Telangana, 12 December 2026: last date (11 December) extended to 21 December 2026'),
               ('https://vaartha.com/job-alerts/appsc-group-2-application-deadline-extended/818688/', 'Vaartha, 12 December 2026: deadline extended to 21 December at candidates\' requests'),
               ('https://www.ap7am.com/tn/889924/ap-group-2-jobs-application-deadline-extended', 'ap7am, 12 December 2026: applications till 11:59 pm on 21 December; screening test 21 February 2027'),
               ('https://www.sakshi.com/telugu-news/andhra-pradesh/appsc-group-2-notification-2026-released-2957271', 'Sakshi, 11 November 2026: detailed notification, 720 posts (471 executive + 249 non-executive), applications until 11 December'),
@@ -10155,19 +10156,19 @@ NOTIFS = {
         ('Screening test (prelims)', 'Sunday 21 February 2027, offline (OMR answer sheet)'),
         ('Mains', 'Online (computer-based); APPSC will announce the date separately'),
         ('Official website', 'psc.ap.gov.in')]),
-      ('Posts and vacancies (detailed notification)', 'table+', (['Post', 'Vacancies', 'Pay scale (₹ per month, brief notification)'], [
+      ('Posts and vacancies (detailed notification)', 'table+', (['Post', 'Vacancies', 'Pay scale (₹ per month)'], [
         ('Municipal Commissioner Grade-III', 6, '45,830 – 1,30,580'), ('Sub-Registrar Grade-II', 7, '44,570 – 1,27,480'), ('Deputy Tahsildar', 203, '44,570 – 1,27,480'),
-        ('Goods and Services Tax Officer (erstwhile ACTO)', 40, '45,830 – 1,30,580'), ('Assistant Registrar of Co-operative Societies', 10, '45,830 – 1,30,580'),
+        ('Goods and Services Tax Officer (erstwhile ACTO)', 40, '44,570 – 1,27,480'), ('Assistant Registrar of Co-operative Societies', 10, '45,830 – 1,30,580'),
         ('Deputy Mandal Parishad Development Officer', 176, '45,830 – 1,30,580'), ('Prohibition and Excise Sub-Inspector', 29, '40,970 – 1,24,380'),
         ('Executive posts: total', 471, ''),
         ('Assistant Section Officer (GAD, Finance, Law)', 80, '40,970 – 1,24,380'),
-        ('Senior Accountant', 91, '34,580 – 1,07,210'), ('Junior Accountant', 47, '25,220 – 80,910'), ('Junior Office Assistant (new in the detailed notification)', 31, 'see the notification'),
+        ('Senior Accountant', 91, '34,580 – 1,07,210'), ('Junior Accountant', 47, '25,220 – 80,910'), ('Junior Office Assistant (new in the detailed notification)', 31, '25,220 – 80,910'),
         ('Non-executive posts: total', 249, ''), ('Total', 720, '')])),
       ('', 'note', 'Post counts as reported from the detailed notification by Sakshi (11 November 2026); The Hans India gives the same totals (720 = 471 + 249) and the same Deputy Tahsildar, Deputy MPDO, GST Officer, Excise SI, ASO and Senior Accountant numbers. '
-                   'Compared with the brief notification: Deputy Tahsildar 200 → 203, Senior Accountant 90 → 91, Junior Accountant 48 → 47, and 31 Junior Office Assistant posts added. Pay scales are from the brief notification.'),
+                   'Compared with the brief notification: Deputy Tahsildar 200 → 203, Senior Accountant 90 → 91, Junior Accountant 48 → 47, and 31 Junior Office Assistant posts added. Pay scales are from the detailed notification.'),
       ('Who can apply', 'p', 'A bachelor\'s degree from a recognised university. Some posts need a particular degree: Assistant Section Officer (Finance) a degree in '
                           'mathematics, economics or commerce; Assistant Section Officer (Law) a law degree; Senior and Junior Accountant a degree in commerce, '
-                          'economics or mathematics plus a computer qualification. Check the age limit and the post-wise qualification in the detailed notification before you pay.'),
+                          'economics or mathematics plus a computer qualification. Check the post-wise qualification in the detailed notification before you pay.'),
       ('How to apply online (10 November to 21 December 2026)', 'steps', [
         'Register once for the One Time Profile Registration (OTPR) on psc.ap.gov.in, or update your old OTPR: your details, education, community and photo. Note your OTPR ID (AP followed by 10 digits).',
         'If you have never set a password, create one on the APPSC candidate login page with your OTPR ID and mobile number.',
@@ -10175,10 +10176,13 @@ NOTIFS = {
         'Pay the fee online (net banking, debit or credit card, UPI), submit, and save the PDF of your application.',
         'Do not wait for 21 December: near the Group 1 last date in October the website slowed down and many candidates could not pay. Apply early.']),
       ('Fee and age limit', 'list', [
-        'News reports of the detailed notification (Sakshi, The Hans India) do not give the fee or the age limit, and we could not read APPSC\'s PDF yet, so check them on psc.ap.gov.in.',
-        'Coaching websites quoting the detailed notification give: fee ₹250 application processing + ₹80 examination fee (exam fee waived for SC, ST, BC, PwBD, ex-service, white-card and unemployed AP candidates); '
-        'age 18 to 44 as on 1 July 2026 (Excise Sub-Inspector 18 to 30; Municipal Commissioner from 21, Sub-Registrar from 20), with 5 years\' relaxation for SC, ST, BC and EWS and 10 for persons with disabilities. Not yet confirmed by us from APPSC.',
-        'For comparison, in 2023 (Notification 11/2023) the fee was ₹250 + ₹80 and the age limit 18 to 42; AP has since raised the upper limit for non-uniformed posts from 42 to 44 (until 30 September 2027).']),
+        'Fee: ₹250 application processing fee + ₹80 examination fee, paid online (net banking, debit or credit card); it is not refunded.',
+        'No ₹80 examination fee for SC, ST, BC, PwBD and ex-service candidates, families with an AP white card, and unemployed youth (with a declaration). Candidates from other states pay both.',
+        'Age: 18 to 44 years as on 1 July 2026. Exceptions: Municipal Commissioner Grade-III 21 to 44, Sub-Registrar Grade-II 20 to 44, Prohibition and Excise Sub-Inspector 18 to 30.',
+        'Age relaxation: 5 years for SC, ST, BC and EWS; 10 years for persons with benchmark disabilities; ex-servicemen deduct their service plus 3 years.',
+        'Corrections: allowed up to 7 days after the last date for applications, at ₹100 for each correction. Name, fee and age-relaxation details cannot be changed.']),
+      ('Minimum qualifying marks', 'table', [('OC and EWS', '40%'), ('BC', '35%'), ('SC, ST and PwBD', '30%')]),
+      ('', 'note', 'Fee, age, corrections and qualifying marks are from the detailed notification (No. 37/2026, 10 November 2026), read in the copy hosted by CareerPower because psc.ap.gov.in does not open for us. The original is on psc.ap.gov.in.'),
       ('Exam pattern', 'table+', (['Stage', 'What it covers', 'Questions · marks · time'], [
         ('Screening test (objective, OMR) — 21 February 2027', 'Indian History, Geography, Indian Society, Current Affairs and Mental Ability, 30 marks each', '150 · 150 · 150 min'),
         ('Mains Paper I (objective, online)', 'Social and cultural history of Andhra Pradesh; general overview of the Indian Constitution', '150 · 150 · 150 min'),
@@ -10633,6 +10637,7 @@ TGPRB = 'https://www.tgprb.in/SI_PC_2026/'
 TS_SRC_1709 = (TGPRB + 'Press%20Note%20dated%2017-09-2026.pdf', 'TGPRB press note of 17 September 2026 (tentative exam dates)')
 TS_SRC_0809 = (TGPRB + 'Press%20Note%20dated%2008-09-2026.pdf', 'TGPRB press note of 8 September 2026')
 TS_SRC_2011 = (TGPRB + 'Press%20Note%20dated%2020-11-2026.pdf', 'TGPRB press note of 20 November 2026 (SI hall tickets, exam timing, 335 centres, exam-day rules)')
+TS_SRC_0912 = (TGPRB + 'Press%20Note%20dated%2009-12-2026.pdf', 'TGPRB press note of 9 December 2026 (SI preliminary key released; objections 10–12 December, ₹500 per question)')
 TS_SRC_KEY_NTV = ('https://ntvtelugu.com/telangana-news/telangana-si-preliminary-answer-key-2026-objection-dates-1043346.html', 'NTV Telugu, 9 December 2026 (SI preliminary key out; objections 10–12 December, ₹500 per question)')
 TS_SRC_KEY_TV9 = ('https://tv9telugu.com/career-jobs/telangana-si-preliminary-answer-key-2026-released-check-objection-dates-and-fee-1977128.html', 'TV9 Telugu, 10 December 2026 (SI preliminary key and objection rules)')
 TS_SRC_PC_NT = ('https://www.ntnews.com/telangana/telangana-police-constable-preliminary-exam-scheduled-for-december-20-over-3-89-lakh-candidates-to-appear-2581371', 'Namasthe Telangana, 11 December 2026 (TGPRB statement of 10 December: PC hall tickets 12–19 December, exam 20 December 10 am–1 pm, 3,89,246 candidates, about 920 centres)')
@@ -10684,7 +10689,7 @@ NOTIFS.update({
     te='టీఎస్ పోలీస్ ఎస్ఐ ప్రిలిమినరీ రాత పరీక్ష 2026: ఆదివారం, 29 నవంబర్ 2026, ఉదయం 10 నుంచి మధ్యాహ్నం 1 గంట వరకు, రాష్ట్రవ్యాప్తంగా సుమారు 335 కేంద్రాలు, 1,60,712 మంది అభ్యర్థులు. హాల్ టికెట్ డౌన్‌లోడ్, పరీక్ష రోజు నియమాలు, పరీక్ష విధానం, అర్హత మార్కులు, జీతం, పాత ప్రశ్నాపత్రాలు.',
     pdf=TGPRB + 'SI%20(Civil%20et%20al)%202026%20Notification%20dated%2029-07-2026.pdf',
     pdfname='TGPRB Notification Rc.No.225/Rect./Rect-1/2026 (SCT SI Civil and equivalent posts), dated 29 July 2026',
-    more_src=[TS_SRC_2011, TS_SRC_KEY_NTV, TS_SRC_KEY_TV9, TS_SRC_1709, TS_SRC_0809, ('https://tgprb.in/Pdfs/PressNote29072022.pdf', 'TSLPRB hall-ticket press note of 29 July 2022 (exam-day instructions)'), TS_SRC_RES22],
+    more_src=[TS_SRC_2011, TS_SRC_0912, TS_SRC_KEY_NTV, TS_SRC_KEY_TV9, TS_SRC_1709, TS_SRC_0809, ('https://tgprb.in/Pdfs/PressNote29072022.pdf', 'TSLPRB hall-ticket press note of 29 July 2022 (exam-day instructions)'), TS_SRC_RES22],
     related=['ts-police-si-answer-key-2026.html', 'ts-police-si-key-2026-marks-checker.html', 'ts-police-constable-exam-date-hall-ticket-2026.html', 'ts-police-constable-answer-key-2026.html'],
     sections=[
       ('Important dates', 'table', [
@@ -10747,7 +10752,7 @@ NOTIFS.update({
     te='టీఎస్ పోలీస్ ఎస్ఐ ప్రిలిమ్స్ ఆన్సర్ కీ 2026 (పరీక్ష 29 నవంబర్, బుక్‌లెట్ D): లెర్న్ విత్ అనిల్ కీ — 200 ప్రశ్నలకు సమాధానాలు, ప్రతి దానికి చిన్న వివరణ; మీ స్కోర్ లెక్కించండి (తప్పు సమాధానానికి 0.2 మార్కు కోత), అర్హత మార్కులు.',
     pdf=TGPRB + 'SI%20(Civil%20et%20al)%202026%20Notification%20dated%2029-07-2026.pdf',
     pdfname='TGPRB Notification Rc.No.225/Rect./Rect-1/2026, dated 29 July 2026',
-    more_src=[TS_SRC_KEY_NTV, TS_SRC_KEY_TV9, TS_SRC_2011, ('https://ntvtelugu.com/telangana-news/tslprb-si-preliminary-exam-concludes-peacefully-attendance-details-1040144.html', 'NTV Telugu, 29 November 2026 (exam concluded; attendance 90.44% per the board)'),
+    more_src=[TS_SRC_0912, TS_SRC_KEY_NTV, TS_SRC_KEY_TV9, TS_SRC_2011, ('https://ntvtelugu.com/telangana-news/tslprb-si-preliminary-exam-concludes-peacefully-attendance-details-1040144.html', 'NTV Telugu, 29 November 2026 (exam concluded; attendance 90.44% per the board)'),
               ('https://www.thehansindia.com/telangana/telangana-si-preliminary-exam-begins-at-335-centres-1146864', 'The Hans India, 29 November 2026 (exam began at 335 centres)'),
               TS_SRC_1709, ('https://tgprb.in/Pdfs/PressNoteDatedon1408022.pdf', 'TSLPRB press note of 14 August 2022 (preliminary key and objections)'), TS_SRC_RES22],
     related=['ts-police-si-key-2026-marks-checker.html', 'ts-police-si-exam-date-hall-ticket-2026.html', 'ts-police-constable-answer-key-2026.html'],
@@ -10760,7 +10765,7 @@ NOTIFS.update({
         ('Fee', '₹500 per question, paid online; refunded if the expert committee accepts the objection'),
         ('How', 'One objection per question in the web template, with evidence uploaded as PDF or JPEG; objections without evidence are not considered; no manual or offline objections'),
         ('Final key and results', 'Not announced yet')]),
-      ('', 'note', 'Source: TGPRB\'s announcement of 9 December 2026 as reported by NTV Telugu (9 December) and TV9 Telugu (10 December).'),
+      ('', 'note', 'Source: TGPRB\'s press note of 9 December 2026 (Rc.No.225/Rect/Rect-1/2026), signed by the Chairman.'),
       ('What happened in 2022', 'table', [
         ('Preliminary key', '12 August 2022, five days after the 7 August exam'),
         ('Objections', '13 to 15 August 2022, question by question, in the candidate login on the board\'s website'),
@@ -10805,30 +10810,31 @@ NOTIFS.update({
     ]),
   'ts-police-constable-exam-date-hall-ticket-2026.html': dict(
     exam='ts-police-constable', board='TGPRB', site='tgprb.in', crumb='Constable Exam Date & Hall Ticket 2026',
-    title='TS Police Constable Hall Ticket 2026 Out 12 December – Exam 20 December (10 am–1 pm), 3.89 Lakh Candidates, 920 Centres, Pattern | Learn with Anil',
-    desc='TS Police Constable Preliminary Written Test 2026: Sunday 20 December 2026, 10 am to 1 pm, at about 920 centres for 3,89,246 candidates. Hall tickets from 8 am on 12 December to midnight on 19 December on www.tgprb.in. How to download, '
-         'exam-day rules, the 200-mark pattern with 0.2 negative marking, qualifying marks (30/25/20%), 7,112 posts, salary ₹24,280–72,850, PMT/PET and previous papers.',
-    h1='TS Police Constable hall ticket 2026: download 12–19 December, exam on 20 December',
-    lede='TGPRB holds the Preliminary Written Test for SCT Police Constable (Civil) and equivalent posts (Notification Rc.No.189/2026, 7,112 posts) on Sunday, '
-         '20 December 2026, from 10 am to 1 pm, at about 920 centres across Telangana, for 3,89,246 candidates. Hall tickets can be downloaded in the candidate login on www.tgprb.in '
-         'from 8 am on 12 December to 12 midnight on 19 December 2026 (TGPRB statement of 10 December 2026, as reported by Namasthe Telangana, V6 Velugu and NTV Telugu). '
-         'Below: the hall ticket, exam-day rules, the pattern and qualifying marks, the posts, the salary and the physical tests.',
-    te='టీఎస్ పోలీస్ కానిస్టేబుల్ ప్రిలిమినరీ రాత పరీక్ష 2026: ఆదివారం, 20 డిసెంబర్ 2026, ఉదయం 10 నుంచి మధ్యాహ్నం 1 వరకు, సుమారు 920 కేంద్రాలు, 3,89,246 మంది అభ్యర్థులు. హాల్ టికెట్లు 12 డిసెంబర్ ఉదయం 8 నుంచి 19 డిసెంబర్ అర్ధరాత్రి వరకు www.tgprb.in లో.',
+    title='TS Police Constable Exam 2026 Held 20 December – 91.51% Attendance, Answer Key, Qualifying Marks, Physical Tests Next | Learn with Anil',
+    desc='TS Police Constable Preliminary Written Test 2026 was held on Sunday 20 December 2026: 3,56,201 of 3,89,246 candidates (91.51%) wrote it at about 920 centres. TGPRB preliminary key expected on www.tgprb.in in a few days. Answer key, '
+         'the 200-mark pattern with 0.2 negative marking, qualifying marks (30/25/20%), 7,112 posts, salary ₹24,280–72,850, PMT/PET and previous papers.',
+    h1='TS Police Constable exam 2026: held on 20 December, preliminary key next',
+    lede='TGPRB held the Preliminary Written Test for SCT Police Constable (Civil) and equivalent posts (Notification Rc.No.189/2026, 7,112 posts) on Sunday, '
+         '20 December 2026, from 10 am to 1 pm, at about 920 centres across Telangana. 3,56,201 of the 3,89,246 candidates (91.51%) wrote it. The board said the preliminary key will be on www.tgprb.in in a few days; '
+         'it has not announced a date. Below: the dates, the pattern and qualifying marks, the posts, the salary and the physical tests that come next.',
+    te='టీఎస్ పోలీస్ కానిస్టేబుల్ ప్రిలిమినరీ రాత పరీక్ష 20 డిసెంబర్ 2026న జరిగింది. 3,89,246 మందిలో 3,56,201 మంది (91.51%) హాజరయ్యారు. ప్రిలిమినరీ కీ www.tgprb.in లో వస్తుంది.',
     pdf=TGPRB + 'PC%20(Civil%20et%20al)%202026%20Notification%20dated%2029-07-2026.pdf',
     pdfname='TGPRB Notification Rc.No.189/Rect./Rect-2/2026 (SCT PC Civil and equivalent posts), dated 29 July 2026',
-    more_src=[TS_SRC_PC_NT, TS_SRC_PC_V6, TS_SRC_PC_NTV, TS_SRC_1709, TS_SRC_0809, ('https://tgprb.in/Pdfs/PressNoteDatedon1708022.pdf', 'TSLPRB hall-ticket press note of 17 August 2022'), TS_SRC_RES22],
+    more_src=[('https://ntvtelugu.com/news/constable-prelims-exam-2026-attendance-details-1046937.html', 'NTV Telugu, 20 December 2026 (exam held; 91.51% attendance; key on tgprb.in in a few days)'),
+              ('https://www.v6velugu.com/telangana-constable-prelims-recorded-9151-attendance-across-920-exam-centres', 'V6 Velugu, 20 December 2026 (91.51% attendance, 920 centres)'), TS_SRC_PC_NT, TS_SRC_PC_V6, TS_SRC_PC_NTV, TS_SRC_1709, TS_SRC_0809, ('https://tgprb.in/Pdfs/PressNoteDatedon1708022.pdf', 'TSLPRB hall-ticket press note of 17 August 2022'), TS_SRC_RES22],
     related=['ts-police-constable-answer-key-2026.html', 'ts-police-si-exam-date-hall-ticket-2026.html', 'ts-police-si-answer-key-2026.html'],
     sections=[
       ('Important dates', 'table', [
         ('Notification (Rc.No.189/2026)', '29 July 2026'),
         ('Online applications', '19 August to 16 September 2026 (closed)'),
-        ('Preliminary Written Test', 'Sunday, 20 December 2026, 10 am to 1 pm (entry from one hour before the start; no entry even one minute late)'),
-        ('Hall ticket', '8 am on 12 December to 12 midnight on 19 December 2026, in the candidate login on www.tgprb.in'),
-        ('Candidates', '3,89,246'),
+        ('Preliminary Written Test', 'Held on Sunday, 20 December 2026, 10 am to 1 pm'),
+        ('Hall ticket', '8 am on 12 December to 12 midnight on 19 December 2026, in the candidate login on www.tgprb.in (closed)'),
+        ('Attendance', '3,56,201 of 3,89,246 candidates (91.51%)'),
+        ('Preliminary key', 'Expected on www.tgprb.in in a few days (no date announced)'),
         ('Exam centres', 'About 920 centres across Telangana'),
         ('Help with the hall ticket', '040-41895151 or support@tslprb.in'),
         ('Official website', 'www.tgprb.in')]),
-      ('How to download the hall ticket', 'steps', [
+      ('How the hall ticket was downloaded (window closed on 19 December)', 'steps', [
         'Go to www.tgprb.in and open the hall-ticket link (it appears only when TGPRB opens the download window).',
         'Log in to your candidate account with the details you used to apply (in 2022: your registered mobile number and password).',
         'Download the hall ticket and print it on A4 paper, preferably on both sides, so the ticket and the instructions fit on one sheet.',
@@ -10966,17 +10972,17 @@ NOTIFS.update({
 APDSC = 'https://tet2dsc.apcfss.in/DSC2026/'
 NOTIFS['ap-dsc-2026-notification.html'] = dict(
     exam='ap-dsc', ename='AP DSC 2026', board='the School Education Department, Andhra Pradesh', site='tet2dsc.apcfss.in', crumb='AP DSC 2026 Notification',
-    title='AP DSC 2026 Hall Ticket (14 December) & Exam Date – CBT from 26 December, tet2dsc.apcfss.in Download, Mock Test, 2,721 Posts | Learn with Anil',
+    title='AP DSC 2026 Hall Ticket Out & Exam Dates – CBT 26 December to 9 January, Session Timings, tet2dsc.apcfss.in Download, 2,721 Posts | Learn with Anil',
     desc='AP DSC 2026 (APTRT-2026): 2,721 teacher posts, with 906 School Assistant, 1,205 SGT, 350 special-education and 260 residential-school posts; '
-         'district-wise, society-wise and subject-wise vacancies; applications closed on 30 November 2026; exam rescheduled: the CBT now begins on 26 December 2026 instead of 20 December (convener’s note of 5 December); hall tickets reported released on 14 December 2026 on tet2dsc.apcfss.in; online mock test from 5 December. Fee ₹1,000 per post, age 18–44 as on 1 July 2026.',
-    h1='AP DSC 2026 hall ticket: download from tet2dsc.apcfss.in, CBT begins 26 December 2026',
+         'district-wise, society-wise and subject-wise vacancies; applications closed on 30 November 2026; exam rescheduled: the CBT runs from 26 December 2026 to 9 January 2027 (sessions at 9 am and 2 pm); hall tickets on tet2dsc.apcfss.in since the night of 18 December 2026; online mock test from 5 December. Fee ₹1,000 per post, age 18–44 as on 1 July 2026.',
+    h1='AP DSC 2026 hall ticket out: CBT from 26 December 2026 to 9 January 2027',
     lede='The Andhra Pradesh School Education Department issued brief notifications on 13 October 2026 for 2,721 teacher posts (DSC-2026): 2,111 School Assistant and SGT posts '
          'in government, ZP, MPP and municipal schools, 350 special-education posts, and 260 posts in residential societies and model schools. The detailed School Education notification '
          '(No.01/DSC-TRC-1/2026, dated 5 November 2026) is on tet2dsc.apcfss.in. Fee payment and online applications ran from 11 to 30 November 2026 (₹1,000 for each post); no extension had been '
          'announced as of 1 December 2026, so applications are now closed. On 5 December 2026 the DSC-2026 convener, M.V. Krishna Reddy, announced that the computer-based test (CBT) '
-         'will begin on 26 December 2026 instead of 20 December, to avoid a clash with APPSC exams (TV9 Telugu reports APPSC screening tests for Assistant Professor and RGUKT lecturer posts on 20–24 December). The full '
-         'subject-wise timetable and the end date were to be put on tet2dsc.apcfss.in. Hall tickets were released on 14 December 2026, as reported by Manabadi and Adda247 (14 December), on tet2dsc.apcfss.in; '
-         'each hall ticket shows the candidate\'s exam date, session and centre. The online mock test opened on 5 December.',
+         'will begin on 26 December 2026 instead of 20 December, to avoid a clash with APPSC exams (TV9 Telugu reports APPSC screening tests for Assistant Professor and RGUKT lecturer posts on 20–24 December). The '
+         'tests run until 9 January 2027, in two sessions a day (from 9 am and from 2 pm), for about 1.25 lakh candidates. Hall tickets can be downloaded from tet2dsc.apcfss.in since the night of 18 December 2026, according to the convener '
+         '(NTV Telugu and Oneindia Telugu, 19 December); each hall ticket shows the candidate\'s exam date, session and centre. The online mock test opened on 5 December.',
     te='ఏపీ డీఎస్సీ 2026: 2,721 టీచర్ పోస్టులు — స్కూల్ అసిస్టెంట్ 906, ఎస్జీటీ 1,205, స్పెషల్ ఎడ్యుకేషన్ 350, గురుకులాలు/మోడల్ స్కూళ్లు 260. జిల్లాల వారీ ఖాళీలు, తేదీలు, అర్హత, పరీక్ష విధానం.',
     pdf=APDSC + 'notifications/School%20Education%20Notification.pdf', pdfname='Detailed notification No.01/DSC-TRC-1/2026 (School Education), 5 November 2026: schedule, fee, age, TET rules and subject-wise posts',
     more_src=[(APDSC + 'DSC-2026%20Press%20Note%20English.pdf', 'School Education Department press note on DSC-2026 with district-wise and society-wise vacancies (13 October 2026)'),
@@ -10990,22 +10996,32 @@ NOTIFS['ap-dsc-2026-notification.html'] = dict(
               ('https://tv9telugu.com/career-jobs/ap-dsc-2026-application-deadline-for-2721-teacher-jobs-ends-on-november-30-1969621.html', 'TV9 Telugu, 30 November 2026: last date for applications 30 November, exam schedule unchanged'),
               ('https://www.andhrajyothy.com/2026/andhra-pradesh/ap-dsc-2026-exam-schedule-changed-from-december-26-1582609.html', 'Andhra Jyothy, 5 December 2026: DSC-2026 exams from 26 December (convener M.V. Krishna Reddy)'),
               ('https://tv9telugu.com/career-jobs/ap-dsc-2026-exams-postponed-new-exam-dates-announced-check-latest-schedule-update-1974210.html', 'TV9 Telugu, 6 December 2026: exams to begin 26 December; APPSC screening tests on 20–24 December'),
-              ('https://www.manabadi.co.in/entrance-exams/ap-dsc-hall-ticket-2026', 'Manabadi, 14 December 2026: AP DSC 2026 hall tickets released on tet2dsc.apcfss.in'),
-              ('https://www.adda247.com/teaching-jobs-exam/ap-dsc-admit-card-2026-out/', 'Adda247, 14 December 2026: AP DSC admit card 2026 released')],
+              ('https://ntvtelugu.com/andhra-pradesh-news/amaravathi/ap-dsc-2026-hall-tickets-released-download-link-and-exam-dates-1046643.html', 'NTV Telugu, 19 December 2026: hall tickets from the night of 18 December; exams 26 December to 9 January; session timings'),
+              ('https://telugu.oneindia.com/news/andhra-pradesh/ap-dsc-2026-hall-tickets-released-online-check-exam-schedule-cbt-timings-and-direct-official-downl-519829.html', 'Oneindia Telugu, 19 December 2026: hall tickets, session timings, about 1.25 lakh candidates'),
+              ('https://www.10tv.in/telugu-news/andhra-pradesh/ap-dsc-2026-hall-tickets-released-tet2dsc-apcfss-in-cbt-exam-dates-sn-1171401.html', '10TV Telugu, 19 December 2026: exams 26 December to 9 January'),
+              ('https://tv9telugu.com/career-jobs/ap-dsc-2026-hall-tickets-released-download-admit-cards-here-1984090.html', 'TV9 Telugu, 20 December 2026: hall tickets released, exams 26 December to 9 January'),
+              ('https://news.aglasem.com/ap-dsc-2026-hall-ticket-exam-schedule/', 'AglaSem News, 20 December 2026: date-wise and subject-wise timetable, taken from the department\'s schedule PDF')],
     sections=[
       ('Important dates', 'table', [
         ('Brief notifications (Nos. 1, 2 and 3/DSC-2026)', '13 October 2026'),
         ('Detailed notification and Information Bulletin', '5 November 2026 (Notification No.01/DSC-TRC-1/2026, under G.O.Ms.No.52 of 4 November 2026)'),
         ('Fee payment and online application', '11 November to 30 November 2026 — closed (no extension announced as of 1 December 2026)'),
         ('Online mock test', 'From 5 December 2026 (on tet2dsc.apcfss.in)'),
-        ('Hall tickets', '14 December 2026 — released on tet2dsc.apcfss.in (as reported by Manabadi and Adda247; no official end date seen)'),
-        ('Exam (CBT)', 'From 26 December 2026 (revised on 5 December; originally 20 December 2026 to 13 January 2027). End date and subject-wise timetable not yet seen in an official note; each candidate\'s exam date and session are on the hall ticket'),
+        ('Hall tickets', 'Out: on tet2dsc.apcfss.in since the night of 18 December 2026 (candidate login)'),
+        ('Exam (CBT)', '26 December 2026 to 9 January 2027 (revised; originally 20 December 2026 to 13 January 2027)'),
+        ('Morning session', '9 am to 11:30 am (to 12 noon for the 3-hour papers)'),
+        ('Afternoon session', '2 pm to 4:30 pm (to 5 pm for the 3-hour papers)'),
+        ('English Proficiency Test', '2 pm to 3:30 pm'),
+        ('Candidates', 'About 1.25 lakh'),
         ('Initial key', 'On the 2nd day after the last exam'),
         ('Objections', 'Within 7 days of the initial key'),
         ('Final key', '7 days after the last date for objections'),
         ('Merit list (marks)', '7 days after the final key'),
         ('Official website', 'tet2dsc.apcfss.in')]),
-      ('', 'note', 'Revised start date as reported on 5–6 December 2026 (Andhra Jyothy, TV9 Telugu) from the convener\'s statement; hall-ticket release as reported on 14 December 2026 by Manabadi and Adda247 (the official web note could not be read); key and merit-list steps are from the detailed notification\'s schedule and count from the last exam day. All dates are tentative; check tet2dsc.apcfss.in for the hall tickets and the subject-wise timetable.'),
+      ('', 'note', 'Hall tickets, exam dates and session timings as given by the convener and reported on 19–20 December 2026 by NTV Telugu, Oneindia Telugu, 10TV and TV9 Telugu. Some websites still show 13 January 2027 as the last exam day: that was the original schedule. '
+                   'Key and merit-list steps are from the detailed notification\'s schedule and count from the last exam day.'),
+      ('Which subject is on which day?', 'p', 'AglaSem News (link in the sources) reports that the department\'s date-wise, subject-wise timetable is on tet2dsc.apcfss.in, and has copied it out. We could not open the official PDF to check it, so we do not repeat it here. '
+                          'The date, session and centre printed on your own hall ticket are the ones to follow.'),
       ('Posts', 'table+', (['Post', 'Where', 'Posts'], [
         ('School Assistant (SA)', 'Government, ZP, MPP and municipal schools', 906),
         ('Secondary Grade Teacher (SGT)', 'Government, ZP, MPP and municipal schools', 1205),
@@ -12536,7 +12552,7 @@ EXAM_CLOCK = {   # exam id: (exam name, date or None, where the date comes from)
   'appsc-group-2': ('APPSC Group 2 Screening Test', '2027-02-21', 'APPSC detailed notification 37/2026 of 10 November 2026, as reported by Sakshi and The Hans India; applications till 21 December 2026 (extended from 11 December).'),
   'appsc-group-1': ('APPSC Group 1 Screening Test', '2027-01-24', 'APPSC Notification 07/2026.'),
   'ts-police-si': ('TS Police SI Preliminary Written Test', '2026-11-29', 'Tentative, TGPRB press note of 17 September 2026.'),
-  'ts-police-constable': ('TS Police Constable Preliminary Written Test', '2026-12-20', 'Tentative, TGPRB press note of 17 September 2026.'),
+  'ts-police-constable': ('TS Police Constable Preliminary Written Test', '2026-12-20', 'Held on 20 December 2026 (TGPRB; 91.51% attendance).'),
   'upsc-capf': ('UPSC CAPF (Assistant Commandants) 2027', '2027-07-04', 'UPSC Calendar 2027.'),
   'upsc-nda': ('UPSC NDA & NA (I) 2027', '2027-04-11', 'UPSC Calendar 2027: notification 2 December 2026, applications till 22 December 2026.'),
   'upsc-ese': ('UPSC ESE (Preliminary) 2027', '2027-01-31', 'UPSC Calendar 2027.'),
@@ -12588,7 +12604,7 @@ EXAM_CLOCK = {   # exam id: (exam name, date or None, where the date comes from)
   'appsc-supervisor': ('APPSC Supervisor Grade-I computer-based test (Notification 13/2026)', None, 'APPSC Notification 13/2026 (16 October 2026): 31 posts, women only; applications closed 5 November 2026; the exam date will be announced by APPSC.'),
   'appsc-hwo': ('APPSC Hostel Welfare Officer computer-based test (Notification 25/2026)', None, 'APPSC Notification 25/2026 (9 October 2026): 97 posts; applications closed 29 October 2026; the exam date will be announced by APPSC.'),
   'tg-tet': ('TG TET January 2027 computer-based test (first day)', '2027-01-03', 'Notification Rc.No.555/TGTET-January-2027/2026 of 13 November 2026: CBT between 3 and 15 January 2027 (detailed schedule to follow); applications 16 November to 10 December 2026.'),
-  'ap-dsc': ('AP DSC 2026 computer-based test (first day)', '2026-12-26', 'School Education Notification No.01/DSC-TRC-1/2026 (5 November 2026); on 5 December 2026 the convener moved the CBT start from 20 to 26 December 2026. Hall tickets reported released on 14 December 2026 (Manabadi, Adda247).'),
+  'ap-dsc': ('AP DSC 2026 computer-based test (first day)', '2026-12-26', 'School Education Notification No.01/DSC-TRC-1/2026 (5 November 2026); on 5 December 2026 the convener moved the CBT start from 20 to 26 December 2026. The CBT runs to 9 January 2027; hall tickets since the night of 18 December 2026 (NTV Telugu, Oneindia Telugu).'),
   'rpf-si': ('Next RPF SI recruitment (by SSC)', None, 'From the next cycle the SSC conducts RPF recruitment (RPF Amendment Rules, 17 October 2025); no notification as of 15 November 2026.'),
   'rpf-constable': ('Next RPF Constable recruitment (by SSC)', None, 'From the next cycle the SSC conducts RPF recruitment (RPF Amendment Rules, 17 October 2025); no notification as of 15 November 2026.'),
   'rrb-group-d': ('Next RRB Group D CBT', None, 'CEN 09/2025 (22,195 posts): CBT held 3–25 August 2026, result declared 12 November 2026, PET next. RRB has not announced the next Group D notification yet.'),
@@ -13627,7 +13643,7 @@ def dsc_post_page(conf, papers, questions, post):
     title = (f'AP DSC {short} 2026 – ' + ' & '.join((['Previous Papers with Answers'] if ps else []) + (['Mock Tests'] if live else []) + ['Exam Pattern'])
              + ' (English & Telugu) | Learn with Anil')
     desc = (f'AP DSC 2026 {name}: ' + (f'{len(ps)} Mega DSC 2025 question paper{"s" if len(ps) > 1 else ""} ({nq:,} questions) with the final key and explanations in English and Telugu' if ps else 'exam pattern and posts')
-            + (f', and {mk["name"]} mock tests in the 2026 pattern' if live else '') + f'; {post["posts"]} posts in DSC-2026, exam from 26 December 2026. One ₹{PAY["pyq_price"]} All-in-One Pass for everything.')
+            + (f', and {mk["name"]} mock tests in the 2026 pattern' if live else '') + f'; {post["posts"]} posts in DSC-2026, exam from 26 December 2026 to 9 January 2027. One ₹{PAY["pyq_price"]} All-in-One Pass for everything.')
     ph = dsc_photo(post['slug'])
     body = ('<div style="display:flex;flex-wrap:wrap;gap:12px 16px;align-items:center;margin:0 0 14px">'
             + (f'<img src="{ph}" alt="" width="240" height="90" style="width:240px;max-width:100%;height:auto;aspect-ratio:8/3;object-fit:cover;border-radius:10px">' if ph else '')
