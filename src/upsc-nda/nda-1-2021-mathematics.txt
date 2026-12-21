@@ -1,0 +1,1146 @@
+# UPSC National Defence Academy and Naval Academy Examination (I) 2021: Mathematics, held 18 April 2021.
+# Source: the official UPSC question booklet (copy from Google Drive). UPSC's answer key for this paper could not be obtained, so the answers are worked out by Learn with Anil and checked a second time independently. Explanations by Learn with Anil.
+
+Q 1 | alg | Complex Numbers
+The smallest positive integer n for which
+((1 − i)/(1 + i))^(n^2) = 1
+where i = √−1, is
+(1) 2
+(2) 4
+(3) 6
+(4) 8
+= 1
+~ Multiply the top and bottom by (1 − i): (1 − i)/(1 + i) = (1 − i)^2/2 = (1 − 2i + i^2)/2 = −2i/2 = −i. So the condition is (−i)^(n^2) = 1. The powers of −i repeat after every 4 steps, and a power equals 1 only when the exponent is a multiple of 4. So n^2 must be a multiple of 4. For n = 1, n^2 = 1 does not work. For n = 2, n^2 = 4 and (−i)^4 = 1. Hence the smallest n is 2.
+
+Q 2 | trg | Ratios & Identities
+The value of x, satisfying the equation log_(cos x) (sin x) = 1, where 0 < x < π/2, is
+(1) π/12
+(2) π/3
+(3) π/4
+(4) π/6
+= 3
+~ By the definition of a logarithm, log_b a = 1 means a = b. Here the base is cos x and the number is sin x, so sin x = cos x. Dividing by cos x, which is not zero in this interval, gives tan x = 1. Between 0 and π/2 the only angle with tan x = 1 is x = π/4. The base cos (π/4) = 1/√2 is positive and not equal to 1, so the logarithm is defined and the solution is valid.
+
+Q 3 | mat | Determinants
+If Δ is the value of the determinant [[a₁, b₁, c₁], [a₂, b₂, c₂], [a₃, b₃, c₃]], then what is the value of the following determinant?
+[[pa₁, b₁, qc₁], [pa₂, b₂, qc₂], [pa₃, b₃, qc₃]]
+(p ≠ 0 or 1, q ≠ 0 or 1)
+(1) pΔ
+(2) qΔ
+(3) (p + q)Δ
+(4) pqΔ
+= 4
+~ When every element of one column (or row) of a determinant has a common factor, that factor can be taken outside the determinant. In the second determinant, p is common to the whole first column and q is common to the whole third column. Taking p out of column 1 gives p × (determinant), and taking q out of column 3 gives p × q × (determinant). What is left inside is the original determinant Δ. The two factors multiply, they do not add, so the value is pqΔ.
+
+Q 4 | alg | Binomial Theorem
+If C₀, C₁, C₂, ..., Cₙ are the coefficients in the expansion of (1 + x)^n, then what is the value of C₁ + C₂ + C₃ + ... + Cₙ?
+(1) 2^n
+(2) 2^n − 1
+(3) 2^(n−1)
+(4) 2^n − 2
+= 2
+~ The expansion is (1 + x)^n = C₀ + C₁x + C₂x^2 + ... + Cₙx^n. Put x = 1 to get C₀ + C₁ + C₂ + ... + Cₙ = 2^n. The sum asked for does not contain C₀, and C₀ = 1. So C₁ + C₂ + C₃ + ... + Cₙ = 2^n − 1. Check with n = 2: C₁ + C₂ = 2 + 1 = 3, and 2^2 − 1 = 3, which agrees.
+
+Q 5 | mat | Determinants
+If a + b + c = 4 and ab + bc + ca = 0, then what is the value of the following determinant?
+[[a, b, c], [b, c, a], [c, a, b]]
+(1) 32
+(2) −64
+(3) −128
+(4) 64
+= 2
+~ Expanding the determinant: a(cb − a^2) − b(b^2 − ac) + c(ab − c^2) = 3abc − a^3 − b^3 − c^3. By the standard identity this equals −(a + b + c)(a^2 + b^2 + c^2 − ab − bc − ca). Now a^2 + b^2 + c^2 = (a + b + c)^2 − 2(ab + bc + ca) = 16 − 0 = 16. So the second bracket is 16 − 0 = 16, and the determinant is −4 × 16 = −64.
+
+Q 6 | trg | Ratios & Identities
+The number of integer values of k, for which the equation 2 sin x = 2k + 1 has a solution, is
+(1) zero
+(2) one
+(3) two
+(4) four
+= 3
+~ The value of sin x always lies from −1 to 1, so 2 sin x lies from −2 to 2. The equation has a solution only when −2 ≤ 2k + 1 ≤ 2. Subtract 1: −3 ≤ 2k ≤ 1. Divide by 2: −1.5 ≤ k ≤ 0.5. The integers in this range are k = −1 and k = 0. They give sin x = −1/2 and sin x = 1/2, both of which are possible. So there are two integer values of k.
+
+Q 7 | mat | Determinants
+If a₁, a₂, a₃, ..., a₉ are in GP, then what is the value of the following determinant?
+[[ln a₁, ln a₂, ln a₃], [ln a₄, ln a₅, ln a₆], [ln a₇, ln a₈, ln a₉]]
+(1) 0
+(2) 1
+(3) 2
+(4) 4
+= 1
+~ If the terms are in GP with common ratio r, then their logarithms are in AP with common difference d = ln r. Write ln a₁ = A. The rows are then (A, A + d, A + 2d), (A + 3d, A + 4d, A + 5d) and (A + 6d, A + 7d, A + 8d). Subtract column 1 from column 2 and column 2 from column 3. Both new columns become (d, d, d). A determinant with two identical columns is zero, so the value is 0.
+
+Q 8 | alg | Quadratic Equations & Inequalities
+If the roots of the quadratic equation x^2 + 2x + k = 0 are real, then
+(1) k < 0
+(2) k ≤ 0
+(3) k < 1
+(4) k ≤ 1
+= 4
+~ A quadratic equation ax^2 + bx + c = 0 has real roots when its discriminant b^2 − 4ac is zero or positive. Here a = 1, b = 2 and c = k, so 2^2 − 4k ≥ 0, which gives 4 ≥ 4k, that is k ≤ 1. The equality sign must be kept, because for k = 1 the equation is (x + 1)^2 = 0, whose roots are real and equal (−1 and −1). So k < 1 is incomplete and k ≤ 1 is correct.
+
+Q 9 | alg | Binary Numbers & Logarithms
+If n = 100!, then what is the value of the following?
+1/(log₂ n) + 1/(log₃ n) + 1/(log₄ n) + ... + 1/(log₁₀₀ n)
+(1) 0
+(2) 1
+(3) 2
+(4) 3
+= 2
+~ Use the rule 1/(log_b n) = log_n b. The sum becomes log_n 2 + log_n 3 + log_n 4 + ... + log_n 100. Logarithms with the same base are added by multiplying the numbers, so this is log_n (2 × 3 × 4 × ... × 100) = log_n (100!). Multiplying by 1 changes nothing, so 2 × 3 × ... × 100 is exactly 100!. As n = 100!, the sum is log_n n = 1.
+
+Q 10 | alg | Complex Numbers
+If Z = 1 + i, where i = √−1, then what is the modulus of Z + 2/Z?
+(1) 1
+(2) 2
+(3) 3
+(4) 4
+= 2
+~ First find 2/Z = 2/(1 + i). Multiply the top and bottom by (1 − i): 2(1 − i)/((1 + i)(1 − i)) = 2(1 − i)/(1 + 1) = 1 − i. Then Z + 2/Z = (1 + i) + (1 − i) = 2. This is the real number 2, that is 2 + 0i, so its modulus is √(2^2 + 0^2) = 2. Note that 2/Z here is just the conjugate of Z, because |Z|^2 = 2.
+
+Q 11 | mat | Matrices
+If A and B are two matrices such that AB is of order n × n, then which one of the following is correct?
+(1) A and B should be square matrices of same order.
+(2) Either A or B should be a square matrix.
+(3) Both A and B should be of same order.
+(4) Orders of A and B need not be the same.
+= 4
+~ The product AB exists when the number of columns of A equals the number of rows of B, and AB has the rows of A and the columns of B. If AB is of order n × n, then A is of order n × m and B is of order m × n, where m can be any positive integer. For example, a 2 × 3 matrix times a 3 × 2 matrix gives a 2 × 2 matrix, although neither is square and their orders are different. So the orders of A and B need not be the same.
+
+Q 12 | mat | Matrices
+How many matrices of different orders are possible with elements comprising all prime numbers less than 30?
+(1) 2
+(2) 3
+(3) 4
+(4) 6
+= 3
+~ The prime numbers less than 30 are 2, 3, 5, 7, 11, 13, 17, 19, 23 and 29, which are 10 in number. A matrix of order m × n has mn elements, so mn = 10 is needed. The ways to write 10 as an ordered product are 1 × 10, 2 × 5, 5 × 2 and 10 × 1. Each gives a different order, as 2 × 5 and 5 × 2 are not the same. So matrices of 4 different orders are possible.
+
+Q 13 | mat | Determinants
+Let A = [[p, q], [r, s]] (a determinant), where p, q, r and s are any four different prime numbers less than 20. What is the maximum value of the determinant?
+(1) 215
+(2) 311
+(3) 317
+(4) 323
+= 3
+~ The value of the determinant is ps − qr. The primes less than 20 are 2, 3, 5, 7, 11, 13, 17 and 19. To make ps − qr as large as possible, ps must be the largest product and qr the smallest. The largest product of two different primes is 19 × 17 = 323, and the smallest is 2 × 3 = 6. All four numbers are different, so both can be used together. The maximum value is 323 − 6 = 317. The value 323 would need qr = 0, which is impossible.
+
+Q 14 | mat | Determinants
+If A and B are square matrices of order 2 such that det(AB) = det(BA), then which one of the following is correct?
+(1) A must be a unit matrix.
+(2) B must be a unit matrix.
+(3) Both A and B must be unit matrices.
+(4) A and B need not be unit matrices.
+= 4
+~ For any two square matrices of the same order, det(AB) = det A × det B and det(BA) = det B × det A. The determinants are ordinary numbers, so the two products are always equal, even when AB and BA are different matrices. The given condition therefore puts no restriction on A or B. For example, if det A = 3 and det B = 5, both det(AB) and det(BA) are 15, though neither is a unit matrix. So A and B need not be unit matrices.
+
+Q 15 | trg | Ratios & Identities
+What is cot 2x cot 4x − cot 4x cot 6x − cot 6x cot 2x equal to?
+(1) −1
+(2) 0
+(3) 1
+(4) 2
+= 3
+~ Since 6x = 2x + 4x, use the formula cot (A + B) = (cot A cot B − 1)/(cot A + cot B). This gives cot 6x = (cot 2x cot 4x − 1)/(cot 2x + cot 4x). Cross-multiply: cot 6x cot 2x + cot 6x cot 4x = cot 2x cot 4x − 1. Now take the cotangent products to one side: cot 2x cot 4x − cot 4x cot 6x − cot 6x cot 2x = 1. So the value is 1 for every x for which the terms are defined.
+
+Q 16 | trg | Ratios & Identities
+If tan x = −3/4 and x is in the second quadrant, then what is the value of sin x · cos x?
+(1) 6/25
+(2) 12/25
+(3) −6/25
+(4) −12/25
+= 4
+~ Take a right triangle with opposite side 3 and adjacent side 4, so the hypotenuse is √(9 + 16) = 5. In the second quadrant sine is positive and cosine is negative, so sin x = 3/5 and cos x = −4/5. Then sin x · cos x = (3/5) × (−4/5) = −12/25. Check by another way: sin x cos x = tan x/(1 + tan^2 x) = (−3/4)/(25/16) = −12/25, the same value.
+
+Q 17 | trg | Ratios & Identities
+What is the value of the following?
+cosec (7π/6) sec (5π/3)
+(1) 4/3
+(2) 4
+(3) −4
+(4) −4/√3
+= 3
+~ 7π/6 = π + π/6 lies in the third quadrant, where sine is negative. So sin (7π/6) = −sin (π/6) = −1/2 and cosec (7π/6) = −2. Next, 5π/3 = 2π − π/3 lies in the fourth quadrant, where cosine is positive. So cos (5π/3) = cos (π/3) = 1/2 and sec (5π/3) = 2. The product is (−2) × 2 = −4. The answer +4 comes only if the negative sign of the third quadrant is forgotten.
+
+Q 18 | mat | Determinants
+If the determinant [[x, 1, 3], [0, 0, 1], [1, x, 4]] = 0, then what is x equal to?
+(1) −2 or 2
+(2) −3 or 3
+(3) −1 or 1
+(4) 3 or 4
+= 3
+~ Expand along the second row, because it has two zeros. The only non-zero element there is 1 in row 2, column 3, and its sign is (−1)^(2+3) = −1. Removing that row and column leaves the small determinant [[x, 1], [1, x]] = x^2 − 1. So the value of the whole determinant is −(x^2 − 1) = 1 − x^2. Putting it equal to zero gives x^2 = 1, so x = −1 or x = 1.
+
+Q 19 | trg | Ratios & Identities
+What is the value of the following?
+tan 31° tan 33° tan 35° ... tan 57° tan 59°
+(1) −1
+(2) 0
+(3) 1
+(4) 2
+= 3
+~ Use tan (90° − θ) = cot θ, so tan θ × tan (90° − θ) = tan θ × cot θ = 1. Pair the terms from the two ends: tan 31° tan 59° = 1, tan 33° tan 57° = 1, tan 35° tan 55° = 1, and so on up to tan 43° tan 47° = 1. The angles are 15 odd numbers from 31 to 59, so there are 7 pairs and one middle term, tan 45°, which is also 1. The whole product is therefore 1.
+
+Q 20 | mat | Determinants
+If f(x) = [[1, x, x + 1], [2x, x(x − 1), x(x + 1)], [3x(x − 1), 2(x − 1)(x − 2), x(x + 1)(x − 1)]] (a determinant), then what is f(−1) + f(0) + f(1) equal to?
+(1) 0
+(2) 1
+(3) 100
+(4) −100
+= 1
+~ A determinant is zero if all the elements of any one row or column are zero. For x = −1, every element of the third column has the factor (x + 1), so the third column is 0, 0, 0 and f(−1) = 0. For x = 0, every element of the second row has the factor x, so that row is 0, 0, 0 and f(0) = 0. For x = 1, every element of the third row has the factor (x − 1), so that row is 0, 0, 0 and f(1) = 0. The sum is 0 + 0 + 0 = 0.
+
+Q 21 | trg | Inverse Trigonometric Functions
+The equation sin⁻¹ x − cos⁻¹ x = π/6 has
+(1) no solution
+(2) unique solution
+(3) two solutions
+(4) infinite number of solutions
+= 2
+~ For every x from −1 to 1, sin⁻¹ x + cos⁻¹ x = π/2. Add this to the given equation: 2 sin⁻¹ x = π/2 + π/6 = 2π/3, so sin⁻¹ x = π/3. This lies in the principal range from −π/2 to π/2, so x = sin (π/3) = √3/2. Check: cos⁻¹ (√3/2) = π/6, and π/3 − π/6 = π/6, as required. Only one value of x comes out, so the equation has a unique solution.
+
+Q 22 | trg | Ratios & Identities
+What is the value of the following?
+(sin 24° + cos 66°)(sin 24° − cos 66°)
+(1) −1
+(2) 0
+(3) 1
+(4) 2
+= 2
+~ The angles 24° and 66° are complementary, as 24° + 66° = 90°. Using cos (90° − θ) = sin θ, we get cos 66° = cos (90° − 24°) = sin 24°. So the second bracket is sin 24° − sin 24° = 0, while the first bracket is 2 sin 24°. The product is 2 sin 24° × 0 = 0. There is no need to know the actual value of sin 24°, because one factor is zero.
+
+Q 23 | trg | Properties of Triangles
+A chord subtends an angle 120° at the centre of a unit circle. What is the length of the chord?
+(1) √2 − 1 units
+(2) √3 − 1 units
+(3) √2 units
+(4) √3 units
+= 4
+~ The two radii and the chord form an isosceles triangle with equal sides 1 and 1 and the angle 120° between them. The perpendicular from the centre bisects the chord and the angle, so half the chord = 1 × sin 60° = √3/2. The full chord is 2 × √3/2 = √3 units. The cosine rule gives the same: chord^2 = 1 + 1 − 2 × 1 × 1 × cos 120° = 2 + 1 = 3, so the chord is √3. A chord of √2 units would subtend 90°.
+
+Q 24 | trg | Ratios & Identities
+What is (1 + cot θ − cosec θ)(1 + tan θ + sec θ) equal to?
+(1) 1
+(2) 2
+(3) 3
+(4) 4
+= 2
+~ Write everything in sine and cosine. The first bracket is (sin θ + cos θ − 1)/sin θ and the second is (cos θ + sin θ + 1)/cos θ. In the product, the top is (sin θ + cos θ)^2 − 1^2, by (a − b)(a + b) = a^2 − b^2. This equals sin^2 θ + cos^2 θ + 2 sin θ cos θ − 1 = 2 sin θ cos θ. Dividing by sin θ cos θ gives 2. So the expression is equal to 2 for every θ for which it is defined.
+
+Q 25 | trg | Ratios & Identities
+What is (1 + tan^2 θ)/(1 + cot^2 θ) − ((1 − tan θ)/(1 − cot θ))^2 equal to?
+(1) 0
+(2) 1
+(3) 2 tan θ
+(4) 2 cot θ
+= 1
+~ Take the two parts one at a time. In the first part, 1 + tan^2 θ = sec^2 θ and 1 + cot^2 θ = cosec^2 θ, so it equals sec^2 θ ÷ cosec^2 θ = sin^2 θ/cos^2 θ = tan^2 θ. In the second part, write cot θ = 1/tan θ. Then 1 − cot θ = (tan θ − 1)/tan θ, so (1 − tan θ)/(1 − cot θ) = tan θ (1 − tan θ)/(tan θ − 1) = −tan θ. Its square is tan^2 θ. The difference is tan^2 θ − tan^2 θ = 0.
+
+Q 26 | trg | Properties of Triangles
+What is the interior angle of a regular octagon of side length 2 cm?
+(1) π/2
+(2) 3π/4
+(3) 3π/5
+(4) 3π/8
+= 2
+~ The angles of a regular polygon depend only on the number of sides, so the side length of 2 cm is not needed. A polygon with n sides can be cut into n − 2 triangles, so the sum of its interior angles is (n − 2)π. For an octagon n = 8, and the sum is 6π. All eight angles are equal, so each is 6π/8 = 3π/4, which is 135°. As a check, each exterior angle is 2π/8 = π/4, and π − π/4 = 3π/4. The angle π/2 belongs to a square and 3π/5 to a regular pentagon.
+
+Q 27 | trg | Ratios & Identities
+If 7 sin θ + 24 cos θ = 25, then what is the value of (sin θ + cos θ)?
+(1) 1
+(2) 26/25
+(3) 6/5
+(4) 31/25
+= 4
+~ Notice that 7^2 + 24^2 = 49 + 576 = 625 = 25^2. The greatest value of 7 sin θ + 24 cos θ is √(7^2 + 24^2) = 25, so here the expression is at its maximum. This happens only when sin θ = 7/25 and cos θ = 24/25. Check: 7 × 7/25 + 24 × 24/25 = (49 + 576)/25 = 625/25 = 25, and sin^2 θ + cos^2 θ = 1 also holds. So sin θ + cos θ = 7/25 + 24/25 = 31/25.
+
+Q 28 | trg | Heights & Distances
+A ladder 6 m long reaches a point 6 m below the top of a vertical flagstaff. From the foot of the ladder, the elevation of the top of the flagstaff is 75°. What is the height of the flagstaff?
+(1) 12 m
+(2) 9 m
+(3) (6 + √3) m
+(4) (6 + 3√3) m
+= 4
+~ Let F be the foot of the ladder, P the point it reaches and T the top of the flagstaff. Then FP = 6 m and PT = 6 m, so triangle FPT is isosceles. The line FT makes 75° with the ground, so it makes 90° − 75° = 15° with the vertical flagstaff, that is, angle PTF = 15°. Hence angle PFT is also 15°, and the ladder makes 75° − 15° = 60° with the ground. The height of P is 6 sin 60° = 6 × √3/2 = 3√3 m. The full height is PT + 3√3 = (6 + 3√3) m.
+
+Q 29 | trg | Heights & Distances
+The shadow of a tower is found to be x metre longer, when the angle of elevation of the sun changes from 60° to 45°. If the height of the tower is 5(3 + √3) m, then what is x equal to?
+(1) 8 m
+(2) 10 m
+(3) 12 m
+(4) 15 m
+= 2
+~ The length of a shadow is h cot(angle of elevation). At 45° the shadow is h cot 45° = h, and at 60° it is h cot 60° = h/√3. So x = h − h/√3 = h(√3 − 1)/√3. Put h = 5(3 + √3) = 5√3(√3 + 1). Then x = 5√3(√3 + 1)(√3 − 1)/√3 = 5 × (3 − 1) = 10. So the shadow becomes 10 m longer.
+
+Q 30 | trg | Ratios & Identities
+If 3 cos θ = 4 sin θ, then what is the value of tan(45° + θ)?
+(1) 10
+(2) 7
+(3) 7/2
+(4) 7/4
+= 2
+~ Divide both sides of 3 cos θ = 4 sin θ by 4 cos θ to get tan θ = 3/4. Now use the formula tan(A + B) = (tan A + tan B)/(1 − tan A tan B) with A = 45°, for which tan 45° = 1. This gives tan(45° + θ) = (1 + tan θ)/(1 − tan θ) = (1 + 3/4)/(1 − 3/4) = (7/4)/(1/4) = 7. The option 7/4 is only the numerator, so do not stop there.
+
+Q 31 | trg | Inverse Trigonometric Functions
+tan^−1 x + cot^−1 x = π/2 holds, when
+(1) x ∈ R
+(2) x ∈ R − (−1, 1) only
+(3) x ∈ R − {0} only
+(4) x ∈ R − [−1, 1] only
+= 1
+~ Let tan^−1 x = θ, where θ lies between −π/2 and π/2. Then x = tan θ = cot(π/2 − θ). The angle π/2 − θ lies between 0 and π, which is exactly the principal range of cot^−1, so cot^−1 x = π/2 − θ. Adding, tan^−1 x + cot^−1 x = π/2. Both functions are defined for every real x, and no step needed any limit on x, so the identity holds for all x ∈ R. Even x = 0 works: 0 + π/2 = π/2. A restriction such as R − (−1, 1) belongs to sec^−1 x + cosec^−1 x = π/2.
+
+Q 32 | trg | Ratios & Identities
+If tan A = 1/7, then what is cos 2A equal to?
+(1) 24/25
+(2) 18/25
+(3) 12/25
+(4) 6/25
+= 1
+~ Use the double angle formula in terms of tan: cos 2A = (1 − tan^2 A)/(1 + tan^2 A). Here tan^2 A = 1/49. So cos 2A = (1 − 1/49)/(1 + 1/49) = (48/49)/(50/49) = 48/50 = 24/25. Another way is to draw a right triangle with opposite side 1 and adjacent side 7. Its hypotenuse is √50, so cos A = 7/√50 and cos 2A = 2 cos^2 A − 1 = 98/50 − 1 = 48/50 = 24/25, the same answer.
+
+Q 33 | trg | Properties of Triangles
+The sides of a triangle are m, n and √(m^2 + n^2 + mn). What is the sum of the acute angles of the triangle?
+(1) 45°
+(2) 60°
+(3) 75°
+(4) 90°
+= 2
+~ The side √(m^2 + n^2 + mn) is the longest, because its square is greater than both m^2 and n^2. Let C be the angle opposite to it. By the cosine rule, cos C = (m^2 + n^2 − (m^2 + n^2 + mn))/(2mn) = −mn/(2mn) = −1/2. So C = 120°, which is obtuse. The other two angles must then be acute, and their sum is 180° − 120° = 60°.
+
+Q 34 | trg | Properties of Triangles
+What is the area of the triangle ABC with sides a = 10 cm, c = 4 cm and angle B = 30°?
+(1) 16 cm^2
+(2) 12 cm^2
+(3) 10 cm^2
+(4) 8 cm^2
+= 3
+~ Side a is BC and side c is AB, so the angle between these two sides is angle B. When two sides and the angle between them are known, area = 1/2 × a × c × sin B. Putting in the values, area = 1/2 × 10 × 4 × sin 30° = 20 × 1/2 = 10 cm^2. You can also see it this way: the height from A on BC is c sin B = 4 × 1/2 = 2 cm, so the area is 1/2 × 10 × 2 = 10 cm^2.
+
+Q 35 | alg | Sets, Relations & Functions
+Consider the following statements:
+1. A = {1, 3, 5} and B = {2, 4, 7} are equivalent sets.
+2. A = {1, 5, 9} and B = {1, 5, 5, 9, 9} are equal sets.
+Which of the above statements is/are correct?
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 3
+~ Two finite sets are equivalent when they have the same number of elements; the elements themselves need not be the same. In statement 1, both sets have 3 elements, so they are equivalent and the statement is correct. Two sets are equal when they have exactly the same elements. Writing an element more than once does not change a set, so {1, 5, 5, 9, 9} is the same as {1, 5, 9}. So statement 2 is also correct. Both statements are correct.
+
+Q 36 | alg | Sets, Relations & Functions
+Consider the following statements:
+1. The null set is a subset of every set.
+2. Every set is a subset of itself.
+3. If a set has 10 elements, then its power set will have 1024 elements.
+Which of the above statements are correct?
+(1) 1 and 2 only
+(2) 2 and 3 only
+(3) 1 and 3 only
+(4) 1, 2 and 3
+= 4
+~ A is a subset of B when every element of A is also in B. The null set has no element, so nothing in it can fail this test, and it is a subset of every set. Statement 1 is correct. Every element of A is in A, so every set is a subset of itself. Statement 2 is correct. The power set is the set of all subsets. For each of the n elements there are two choices, take it or leave it, so there are 2^n subsets. For n = 10, 2^10 = 1024. Statement 3 is also correct.
+
+Q 37 | alg | Sets, Relations & Functions
+Let R be a relation defined as xRy if and only if 2x + 3y = 20, where x, y ∈ N. How many elements of the form (x, y) are there in R?
+(1) 2
+(2) 3
+(3) 4
+(4) 6
+= 2
+~ From 2x + 3y = 20 we get 2x = 20 − 3y. The left side is even, so 3y must be even, which means y is even. Also x must be at least 1, so 3y cannot be more than 18, that is, y is at most 6. The possible values are y = 2, 4 and 6. For y = 2, x = 14/2 = 7. For y = 4, x = 8/2 = 4. For y = 6, x = 2/2 = 1. So R = {(7, 2), (4, 4), (1, 6)}, which has 3 elements. The pair (10, 0) is not counted, because 0 is not a natural number here.
+
+Q 38 | alg | Sets, Relations & Functions
+Consider the following statements:
+1. A function f : Z → Z, defined by f(x) = x + 1, is one-one as well as onto.
+2. A function f : N → N, defined by f(x) = x + 1, is one-one but not onto.
+Which of the above statements is/are correct?
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 3
+~ In both cases, if f(a) = f(b) then a + 1 = b + 1, so a = b, and the function is one-one. Now check onto. For f : Z → Z, any integer y is the image of y − 1, which is also an integer, so the function is onto and statement 1 is correct. For f : N → N, the smallest image is f(1) = 2. The number 1 would need x = 0, which is not in N, so 1 has no pre-image and the function is not onto. Statement 2 is also correct. The same rule can behave differently when the domain and codomain change.
+
+Q 39 | alg | Complex Numbers
+Consider the following in respect of a complex number Z (Z̄ is the conjugate of Z):
+1. conjugate of (Z^−1) = (Z̄)^−1
+2. ZZ^−1 = |Z|^2
+Which of the above is/are correct?
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 1
+~ Take Z to be non-zero, so that its inverse exists. We know that Z Z^−1 = 1. Taking the conjugate of both sides, Z̄ × conjugate of (Z^−1) = 1, so the conjugate of (Z^−1) is 1/Z̄ = (Z̄)^−1. So item 1 is correct. In item 2, a number multiplied by its own inverse always gives 1, not |Z|^2. The correct result is Z Z̄ = |Z|^2, with the conjugate in place of the inverse. For example, if Z = 2, then Z Z^−1 = 1 but |Z|^2 = 4. So item 2 is wrong and only item 1 is correct.
+
+Q 40 | alg | Complex Numbers
+Consider the following statements in respect of an arbitrary complex number Z:
+1. The difference of Z and its conjugate is an imaginary number.
+2. The sum of Z and its conjugate is a real number.
+Which of the above statements is/are correct?
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 3
+~ Let Z = x + iy, where x and y are real. Its conjugate is x − iy. The difference is (x + iy) − (x − iy) = 2iy, which has no real part, so it is an imaginary number and statement 1 is correct. The sum is (x + iy) + (x − iy) = 2x, which has no imaginary part, so it is a real number and statement 2 is correct. For example, if Z = 3 + 4i, the difference is 8i and the sum is 6. If Z itself is real, the difference is 0 = 0i, which is also counted as purely imaginary because its real part is zero.
+
+Q 41 | alg | Complex Numbers
+What is the modulus of the complex number i^(2n+1) (−i)^(2n−1), where n ∈ N and i = √−1?
+(1) −1
+(2) 1
+(3) √2
+(4) 2
+= 2
+~ The modulus of a product is the product of the moduli, and |z^k| = |z|^k. Since |i| = 1 and |−i| = 1, the modulus of i^(2n+1) (−i)^(2n−1) is 1^(2n+1) × 1^(2n−1) = 1. You can also find the number itself: i^(2n+1) = i^2 × i^(2n−1), so the product is i^2 × [i × (−i)]^(2n−1) = −1 × 1^(2n−1) = −1. The number is −1 and its modulus is |−1| = 1. The option −1 is the number and not its modulus; a modulus can never be negative.
+
+Q 42 | alg | Quadratic Equations & Inequalities
+If α and β are the roots of the equation 4x^2 + 2x − 1 = 0, then which one of the following is correct?
+(1) β = −2α^2 − 2α
+(2) β = 4α^2 − 3α
+(3) β = α^2 − 3α
+(4) β = −2α^2 + 2α
+= 1
+~ The sum of the roots is α + β = −2/4 = −1/2, so β = −1/2 − α. Since α is a root, 4α^2 + 2α − 1 = 0, which gives 1 = 4α^2 + 2α, and so 1/2 = 2α^2 + α. Put this in the first result: β = −(2α^2 + α) − α = −2α^2 − 2α. This is the first option. The second option does not fit, because 4α^2 = 1 − 2α makes 4α^2 − 3α = 1 − 5α, which is not equal to −1/2 − α for these roots.
+
+Q 43 | alg | Quadratic Equations & Inequalities
+If one root of 5x^2 + 26x + k = 0 is reciprocal of the other, then what is the value of k?
+(1) 2
+(2) 3
+(3) 5
+(4) 8
+= 3
+~ Let the roots be r and 1/r. Their product is r × 1/r = 1. For the equation ax^2 + bx + c = 0, the product of the roots is c/a. Here a = 5 and c = k, so k/5 = 1 and k = 5. Check: 5x^2 + 26x + 5 = 0 can be written as (5x + 1)(x + 5) = 0, so the roots are −1/5 and −5, which are reciprocals of each other. In general, the roots of a quadratic are reciprocal when the first and the last coefficients are equal.
+
+Q 44 | alg | Permutations & Combinations
+In how many ways can a team of 5 players be selected from 8 players so as not to include a particular player?
+(1) 42
+(2) 35
+(3) 21
+(4) 20
+= 3
+~ One particular player must not be in the team, so remove that player first. This leaves 8 − 1 = 7 players, and all 5 members must be chosen from them. The order of choosing does not matter, so use combinations: C(7, 5) = C(7, 2) = (7 × 6)/(2 × 1) = 21. For comparison, if that particular player had to be included, we would choose the other 4 from 7, which gives C(7, 4) = 35. The two add up to C(8, 5) = 56, the total number of teams.
+
+Q 45 | alg | Binomial Theorem
+What is the coefficient of the middle term in the expansion of (1 + 4x + 4x^2)^5?
+(1) 8064
+(2) 4032
+(3) 2016
+(4) 1008
+= 1
+~ First write the bracket as a perfect square: 1 + 4x + 4x^2 = (1 + 2x)^2. So the expression is [(1 + 2x)^2]^5 = (1 + 2x)^10. This expansion has 11 terms, so the middle term is the 6th term. The general term is T(r+1) = C(10, r)(2x)^r, and for the 6th term r = 5. So T6 = C(10, 5) × 2^5 × x^5 = 252 × 32 × x^5 = 8064 x^5. The coefficient of the middle term is 8064.
+
+Q 46 | alg | Binomial Theorem
+What is C(n, 1) + C(n, 2) + ... + C(n, n) equal to?
+(1) 2 + 2^2 + 2^3 + ... + 2^n
+(2) 1 + 2 + 2^2 + 2^3 + ... + 2^n
+(3) 1 + 2 + 2^2 + 2^3 + ... + 2^(n−1)
+(4) 2 + 2^2 + 2^3 + ... + 2^(n−1)
+= 3
+~ Put x = 1 in the expansion of (1 + x)^n: C(n, 0) + C(n, 1) + ... + C(n, n) = 2^n. Since C(n, 0) = 1, the given sum is 2^n − 1. Now look for the series with this sum. The series 1 + 2 + 2^2 + ... + 2^(n−1) is a GP with first term 1, common ratio 2 and n terms, so its sum is (2^n − 1)/(2 − 1) = 2^n − 1. This matches. Check with n = 2: C(2, 1) + C(2, 2) = 2 + 1 = 3, and 1 + 2 = 3. Option (2) would give 1 + 2 + 4 = 7, which is wrong.
+
+Q 47 | alg | Binomial Theorem
+What is the sum of the coefficients of first and last terms in the expansion of (1 + x)^(2n), where n is a natural number?
+(1) 1
+(2) 2
+(3) n
+(4) 2n
+= 2
+~ The expansion is (1 + x)^(2n) = C(2n, 0) + C(2n, 1)x + C(2n, 2)x^2 + ... + C(2n, 2n)x^(2n). The first term has the coefficient C(2n, 0) = 1 and the last term has the coefficient C(2n, 2n) = 1. Their sum is 1 + 1 = 2, whatever n is. For example, with n = 1, (1 + x)^2 = 1 + 2x + x^2, where the first and last coefficients are 1 and 1. The value 2n is the coefficient of the second term, not the sum asked for.
+
+Q 48 | alg | Sequences & Series
+If the first term of an AP is 2 and the sum of the first five terms is equal to one-fourth of the sum of the next five terms, then what is the sum of the first ten terms?
+(1) −500
+(2) −250
+(3) 500
+(4) 250
+= 2
+~ Let the common difference be d. The sum of the first five terms is S5 = 5/2 × (2 × 2 + 4d) = 10 + 10d. The sum of the first ten terms is S10 = 10/2 × (2 × 2 + 9d) = 20 + 45d. The next five terms add up to S10 − S5. The condition S5 = (S10 − S5)/4 gives 4 S5 = S10 − S5, so S10 = 5 S5. Then 20 + 45d = 50 + 50d, so 5d = −30 and d = −6. Hence S10 = 20 + 45 × (−6) = 20 − 270 = −250. Check: S5 = 10 − 60 = −50, and 5 × (−50) = −250.
+
+Q 49 | alg | Sequences & Series
+Consider the following statements :
+1. If each term of a GP is multiplied by same non-zero number, then the resulting sequence is also a GP.
+2. If each term of a GP is divided by same non-zero number, then the resulting sequence is also a GP.
+Which of the above statements is/are correct?
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 3
+~ Take a GP a, ar, ar^2, ar^3, ... with common ratio r, and let k be any non-zero number. Multiplying each term by k gives ka, kar, kar^2, ..., in which each term divided by the one before it is still r. So it is a GP with first term ka, and statement 1 is correct. Dividing each term by k gives a/k, ar/k, ar^2/k, ..., and again the ratio of consecutive terms is r. So it is a GP with first term a/k, and statement 2 is also correct. For example, 2, 6, 18 becomes 10, 30, 90 on multiplying by 5 and 1, 3, 9 on dividing by 2; the ratio stays 3 each time.
+
+Q 50 | alg | Permutations & Combinations
+How many 5-digit prime numbers can be formed using the digits 1, 2, 3, 4, 5 if the repetition of digits is not allowed?
+(1) 5
+(2) 4
+(3) 3
+(4) 0
+= 4
+~ A 5-digit number made from 1, 2, 3, 4, 5 without repetition must use all five digits, whatever their order. The sum of its digits is therefore always 1 + 2 + 3 + 4 + 5 = 15. A number is divisible by 3 when the sum of its digits is divisible by 3, and 15 is divisible by 3. So every one of the 5! = 120 numbers that can be formed is a multiple of 3 and is much larger than 3 itself. None of them can be prime, and the required number is 0.
+
+Q 51 | alg | Sets, Relations & Functions
+If f(x + 1) = x^2 − 3x + 2, then what is f(x) equal to?
+(1) x^2 − 5x + 4
+(2) x^2 − 5x + 6
+(3) x^2 + 3x + 3
+(4) x^2 − 3x + 1
+= 2
+~ To get f(x), replace x by x − 1 on both sides, because (x − 1) + 1 = x. This gives f(x) = (x − 1)^2 − 3(x − 1) + 2 = x^2 − 2x + 1 − 3x + 3 + 2 = x^2 − 5x + 6. Check with a value: putting x = 0 in the given relation gives f(1) = 2, and the answer gives f(1) = 1 − 5 + 6 = 2, which agrees. The first option gives f(1) = 0, the third gives 7 and the fourth gives −1, so they do not fit.
+
+Q 52 | alg | Sequences & Series
+If x^2, x, −8 are in AP, then which one of the following is correct?
+(1) x ∈ {−2}
+(2) x ∈ {4}
+(3) x ∈ {−2, 4}
+(4) x ∈ {−4, 2}
+= 3
+~ If three numbers are in AP, twice the middle term equals the sum of the other two. So 2x = x^2 + (−8), which gives x^2 − 2x − 8 = 0. Factorising, (x − 4)(x + 2) = 0, so x = 4 or x = −2. Check both: for x = 4 the numbers are 16, 4, −8, with common difference −12. For x = −2 the numbers are 4, −2, −8, with common difference −6. Both values work, so x ∈ {−2, 4}. The first two options give only one of the values each.
+
+Q 53 | alg | Sequences & Series
+The third term of a GP is 3. What is the product of its first five terms?
+(1) 81
+(2) 243
+(3) 729
+(4) Cannot be determined due to insufficient data
+= 2
+~ Let the first five terms of the GP be a/r^2, a/r, a, ar, ar^2, where the third term is a = 3 and r is the common ratio. When these are multiplied, the powers of r cancel: (a/r^2) × (a/r) × a × (ar) × (ar^2) = a^5. So the product is 3^5 = 243. The common ratio is not needed, which is why the data given is enough. For example, with r = 1 the terms are 3, 3, 3, 3, 3 and the product is 243; with r = 3 the terms are 1/3, 1, 3, 9, 27 and the product is again 243.
+
+Q 54 | mat | Determinants
+The element in the ith row and the jth column of a determinant of third order is equal to 2(i + j). What is the value of the determinant?
+(1) 0
+(2) 2
+(3) 4
+(4) 6
+= 1
+~ Put i = 1, 2, 3 and j = 1, 2, 3 in 2(i + j). The first row is 4, 6, 8, the second row is 6, 8, 10 and the third row is 8, 10, 12. Subtract the first row from the second: the result is 2, 2, 2. Subtract the second row from the third: the result is again 2, 2, 2. These row operations do not change the value of the determinant, and now two rows are identical. A determinant with two identical rows is zero, so the value is 0.
+
+Q 55 | mat | Determinants
+With the numbers 2, 4, 6, 8, all the possible determinants with these four different elements are constructed. What is the sum of the values of all such determinants?
+(1) 128
+(2) 64
+(3) 32
+(4) 0
+= 4
+~ Four elements make a determinant of order 2, and the four different numbers can be placed in its four positions in 4! = 24 ways. If the two rows of any one of these determinants are interchanged, we get another determinant of the same list, and its value has the opposite sign. For example, the determinant with rows 2, 4 and 6, 8 is 16 − 24 = −8, while that with rows 6, 8 and 2, 4 is 24 − 16 = 8. So the 24 determinants form 12 pairs, and the sum of each pair is zero. The total is 0.
+
+Q 56 | ag | Circles & Conics
+What is the radius of the circle 4x^2 + 4y^2 − 20x + 12y − 15 = 0?
+(1) 14 units
+(2) 10.5 units
+(3) 7 units
+(4) 3.5 units
+= 4
+~ First divide the equation by 4 so that the coefficients of x^2 and y^2 become 1: x^2 + y^2 − 5x + 3y − 15/4 = 0. Compare with x^2 + y^2 + 2gx + 2fy + c = 0: g = −5/2, f = 3/2 and c = −15/4. The radius is √(g^2 + f^2 − c) = √(25/4 + 9/4 + 15/4) = √(49/4) = 7/2 = 3.5 units. The centre is (5/2, −3/2). The value 7 is the diameter, so the third option is a trap for those who forget to halve it.
+
+Q 57 | ag | Straight Lines
+A parallelogram has three consecutive vertices (−3, 4), (0, −4) and (5, 2). The fourth vertex is
+(1) (2, 10)
+(2) (2, 9)
+(3) (3, 9)
+(4) (4, 10)
+= 1
+~ Let A(−3, 4), B(0, −4) and C(5, 2) be the consecutive vertices and D(x, y) the fourth one. The diagonals AC and BD of a parallelogram bisect each other, so they have the same midpoint. The midpoint of AC is ((−3 + 5)/2, (4 + 2)/2) = (1, 3). The midpoint of BD is ((0 + x)/2, (−4 + y)/2). Equating, x/2 = 1 gives x = 2, and (y − 4)/2 = 3 gives y = 10. So the fourth vertex is (2, 10).
+
+Q 58 | ag | Straight Lines
+If the lines y + px = 1 and y − qx = 2 are perpendicular, then which one of the following is correct?
+(1) pq + 1 = 0
+(2) p + q + 1 = 0
+(3) pq − 1 = 0
+(4) p − q + 1 = 0
+= 3
+~ Write both lines in the form y = mx + c. The first line is y = −px + 1, so its slope is −p. The second line is y = qx + 2, so its slope is q. Two lines are perpendicular when the product of their slopes is −1. So (−p)(q) = −1, which gives pq = 1, that is pq − 1 = 0. The first option, pq + 1 = 0, comes from missing the minus sign in the slope of the first line.
+
+Q 59 | ag | Straight Lines
+If A, B and C are in AP, then the straight line Ax + 2By + C = 0 will always pass through a fixed point. The fixed point is
+(1) (0, 0)
+(2) (−1, 1)
+(3) (1, −2)
+(4) (1, −1)
+= 4
+~ Since A, B and C are in AP, 2B = A + C, that is A − 2B + C = 0. Compare this with the line Ax + 2By + C = 0. If we put x = 1 and y = −1 in the line, the left side becomes A − 2B + C, which is always 0. So the line passes through (1, −1) for all such A, B and C. Another way is to put 2B = A + C in the line: A(x + y) + C(y + 1) = 0. This holds for every A and C only when y = −1 and x = 1.
+
+Q 60 | ag | Straight Lines
+If the image of the point (−4, 2) by a line mirror is (4, −2), then what is the equation of the line mirror?
+(1) y = x
+(2) y = 2x
+(3) 4y = x
+(4) y = 4x
+= 2
+~ A line mirror is the perpendicular bisector of the segment joining a point and its image. The midpoint of (−4, 2) and (4, −2) is (0, 0), so the mirror passes through the origin. The slope of the segment is (−2 − 2)/(4 + 4) = −4/8 = −1/2. The mirror is perpendicular to it, so its slope is 2, because 2 × (−1/2) = −1. The line through the origin with slope 2 is y = 2x. The other three lines also pass through the origin, but their slopes 1, 1/4 and 4 are not perpendicular to the segment.
+
+Q 61 | ag | Straight Lines
+Consider the following statements in respect of the points (p, p − 3), (q + 3, q) and (6, 3) :
+1. The points lie on a straight line.
+2. The points always lie in the first quadrant only for any value of p and q.
+Which of the above statements is/are correct?
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 1
+~ In each point the y-coordinate is 3 less than the x-coordinate: p − 3 = p − 3, q = (q + 3) − 3 and 3 = 6 − 3. So all three points satisfy y = x − 3 and lie on one straight line, whatever p and q are. Statement 1 is correct. Statement 2 is wrong, because p and q can take any value. For example, p = 1 gives the point (1, −2), which is in the fourth quadrant, and q = −5 gives (−2, −5), which is in the third quadrant. So only statement 1 is correct.
+
+Q 62 | ag | Straight Lines
+What is the acute angle between the lines x − 2 = 0 and √3x − y − 2 = 0?
+(1) 0°
+(2) 30°
+(3) 45°
+(4) 60°
+= 2
+~ The line x − 2 = 0, or x = 2, is parallel to the y-axis, so it makes an angle of 90° with the x-axis. The second line is y = √3x − 2, whose slope is √3. Since tan 60° = √3, it makes an angle of 60° with the x-axis. The angle between the two lines is 90° − 60° = 30°. The option 60° is the angle of the second line with the x-axis and not the angle between the two lines.
+
+Q 63 | ag | Straight Lines
+The point of intersection of diagonals of a square ABCD is at the origin and one of its vertices is at A(4, 2). What is the equation of the diagonal BD?
+(1) 2x + y = 0
+(2) 2x − y = 0
+(3) x + 2y = 0
+(4) x − 2y = 0
+= 1
+~ The diagonals of a square cut each other at right angles. The diagonal AC passes through the origin and A(4, 2), so its slope is 2/4 = 1/2. The diagonal BD is perpendicular to AC, so its slope is −2. BD also passes through the origin, so its equation is y = −2x, that is 2x + y = 0. The fourth option, x − 2y = 0, is the equation of the diagonal AC itself, because it is satisfied by (4, 2). The second and third options have slopes 2 and −1/2, which are not perpendicular to AC.
+
+Q 64 | ag | Circles & Conics
+If any point on a hyperbola is (3 tan θ, 2 sec θ), then what is the eccentricity of the hyperbola?
+(1) 3/2
+(2) 5/2
+(3) √11/2
+(4) √13/2
+= 4
+~ Here x = 3 tan θ and y = 2 sec θ, so tan θ = x/3 and sec θ = y/2. Using sec^2 θ − tan^2 θ = 1, the equation of the curve is y^2/4 − x^2/9 = 1. This hyperbola has its transverse axis along the y-axis, with a^2 = 4 (under the positive term) and b^2 = 9. The eccentricity is e = √(1 + b^2/a^2) = √(1 + 9/4) = √(13/4) = √13/2. Taking a = 3 and b = 2 by mistake would give √13/3, which is not in the options.
+
+Q 65 | ag | Circles & Conics
+Consider the following with regard to eccentricity (e) of a conic section :
+1. e = 0 for circle
+2. e = 1 for parabola
+3. e < 1 for ellipse
+Which of the above are correct?
+(1) 1 and 2 only
+(2) 2 and 3 only
+(3) 1 and 3 only
+(4) 1, 2 and 3
+= 4
+~ The eccentricity of a conic is the fixed ratio of the distance of any point on it from the focus to its distance from the directrix. For a parabola the two distances are equal, so e = 1. For an ellipse e is less than 1 (it lies between 0 and 1). A circle is the limiting case of an ellipse whose two axes become equal; from e = √(1 − b^2/a^2) with a = b we get e = 0. For a hyperbola e is greater than 1. So all the three statements 1, 2 and 3 are correct.
+
+Q 66 | ag | 3D Geometry
+What is the angle between the two lines having direction ratios ⟨6, 3, 6⟩ and ⟨3, 3, 0⟩?
+(1) π/6
+(2) π/4
+(3) π/3
+(4) π/2
+= 2
+~ For lines with direction ratios (a1, b1, c1) and (a2, b2, c2), cos θ = (a1a2 + b1b2 + c1c2) divided by the product of √(a1^2 + b1^2 + c1^2) and √(a2^2 + b2^2 + c2^2). The numerator is 6 × 3 + 3 × 3 + 6 × 0 = 27. The first root is √(36 + 9 + 36) = √81 = 9, and the second is √(9 + 9 + 0) = √18 = 3√2. So cos θ = 27/(9 × 3√2) = 27/(27√2) = 1/√2. Hence θ = 45° = π/4.
+
+Q 67 | ag | 3D Geometry
+If l, m, n are the direction cosines of the line x − 1 = 2(y + 3) = 1 − z, then what is l^4 + m^4 + n^4 equal to?
+(1) 1
+(2) 11/27
+(3) 13/27
+(4) 4
+= 2
+~ Write the line in the standard form: (x − 1)/1 = (y + 3)/(1/2) = (z − 1)/(−1). The direction ratios are 1, 1/2, −1, or, multiplying by 2, they are 2, 1, −2. Their length is √(4 + 1 + 4) = 3, so the direction cosines are l = 2/3, m = 1/3 and n = −2/3. Then l^4 + m^4 + n^4 = 16/81 + 1/81 + 16/81 = 33/81 = 11/27. The value 1 in the first option is l^2 + m^2 + n^2, not the sum of the fourth powers.
+
+Q 68 | ag | 3D Geometry
+What is the projection of the line segment joining A(1, 7, −5) and B(−3, 4, −2) on y-axis?
+(1) 5
+(2) 4
+(3) 3
+(4) 2
+= 3
+~ The projection of a line segment on a coordinate axis is the difference between the coordinates of its end points along that axis. The y-axis has direction cosines 0, 1, 0, so the projection of AB is |(−3 − 1) × 0 + (4 − 7) × 1 + (−2 + 5) × 0| = |−3| = 3. So the projection on the y-axis is 3 units. In the same way, the projection on the x-axis is |−3 − 1| = 4, which is the second option and is given to confuse, and the projection on the z-axis is |−2 + 5| = 3.
+
+Q 69 | ag | 3D Geometry
+What is the number of possible values of k for which the line joining the points (k, 1, 3) and (1, −2, k + 1) also passes through the point (15, 2, −4)?
+(1) Zero
+(2) One
+(3) Two
+(4) Infinite
+= 1
+~ Let P(k, 1, 3), Q(1, −2, k + 1) and R(15, 2, −4). If the three points are on one line, the direction ratios of PQ and PR must be proportional. PQ has direction ratios (1 − k, −3, k − 2) and PR has (15 − k, 1, −7). Comparing the y-parts, PQ = −3 × PR. The x-parts then give 1 − k = −3(15 − k) = −45 + 3k, so 4k = 46 and k = 11.5. The z-parts give k − 2 = −3 × (−7) = 21, so k = 23. The two values of k are different, so no single value satisfies both conditions. The number of possible values is zero.
+
+Q 70 | ag | 3D Geometry
+The foot of the perpendicular drawn from the origin to the plane x + y + z = 3 is
+(1) (0, 1, 2)
+(2) (0, 0, 3)
+(3) (1, 1, 1)
+(4) (−1, 1, 3)
+= 3
+~ The normal to the plane x + y + z = 3 has direction ratios 1, 1, 1. The perpendicular from the origin is along this normal, so any point on it is (t, t, t). The foot of the perpendicular lies on the plane, so t + t + t = 3, which gives t = 1. The foot is (1, 1, 1), and its distance from the origin is √3. The points in the other options also satisfy x + y + z = 3, but the lines joining them to the origin are not along the normal, so they are not the foot of the perpendicular.
+
+Q 71 | vec | Vectors
+A vector r⃗ = aî + bĵ is equally inclined to both x and y axes. If the magnitude of the vector is 2 units, then what are the values of a and b respectively?
+(1) 1/2, 1/2
+(2) 1/√2, 1/√2
+(3) √2, √2
+(4) 2, 2
+= 3
+~ The cosine of the angle with the x-axis is a/|r⃗| and with the y-axis is b/|r⃗|. As the vector is equally inclined to both axes, these are equal, so a = b. The magnitude is √(a^2 + b^2) = 2, so a^2 + a^2 = 4, which gives a^2 = 2 and a = √2 (taking the positive value, as in the options). So a = √2 and b = √2. Checking the others: 1/2, 1/2 has magnitude 1/√2; 1/√2, 1/√2 has magnitude 1; and 2, 2 has magnitude 2√2.
+
+Q 72 | vec | Vectors
+Consider the following statements in respect of a vector c⃗ = a⃗ + b⃗, where |a⃗| = |b⃗| ≠ 0 :
+1. c⃗ is perpendicular to (a⃗ − b⃗).
+2. c⃗ is perpendicular to (a⃗ × b⃗).
+Which of the above statements is/are correct?
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 3
+~ Two vectors are perpendicular when their dot product is zero. For statement 1, (a⃗ + b⃗) · (a⃗ − b⃗) = |a⃗|^2 − |b⃗|^2 = 0, because the two magnitudes are equal. So c⃗ is perpendicular to a⃗ − b⃗; this is the same as saying that the diagonals of a rhombus cut at right angles. For statement 2, a⃗ × b⃗ is perpendicular to both a⃗ and b⃗, so its dot product with each of them is zero, and its dot product with their sum c⃗ is also zero. So c⃗ is perpendicular to a⃗ × b⃗. Both statements are correct.
+
+Q 73 | vec | Vectors
+If a⃗ and b⃗ are two vectors such that |a⃗ + b⃗| = |a⃗ − b⃗| = 4, then which one of the following is correct?
+(1) a⃗ and b⃗ must be unit vectors.
+(2) a⃗ must be parallel to b⃗.
+(3) a⃗ must be perpendicular to b⃗.
+(4) a⃗ must be equal to b⃗.
+= 3
+~ Square both sides of |a⃗ + b⃗| = |a⃗ − b⃗|. This gives |a⃗|^2 + |b⃗|^2 + 2a⃗ · b⃗ = |a⃗|^2 + |b⃗|^2 − 2a⃗ · b⃗, so 4a⃗ · b⃗ = 0 and a⃗ · b⃗ = 0. Hence a⃗ is perpendicular to b⃗. In a figure, the two diagonals of a parallelogram are equal only when it is a rectangle. The vectors need not be unit vectors, because here |a⃗|^2 + |b⃗|^2 = 16, while two unit vectors would give 2. If a⃗ were equal to b⃗, then |a⃗ − b⃗| would be 0 and not 4.
+
+Q 74 | vec | Vectors
+If a⃗, b⃗ and c⃗ are coplanar, then what is (2a⃗ × 3b⃗)·4c⃗ + (5b⃗ × 3c⃗)·6a⃗ equal to?
+(1) 114
+(2) 66
+(3) 0
+(4) −66
+= 3
+~ Take the numbers outside each product. The first term is 2 × 3 × 4 (a⃗ × b⃗)·c⃗ = 24[a⃗ b⃗ c⃗]. The second term is 5 × 3 × 6 (b⃗ × c⃗)·a⃗ = 90[b⃗ c⃗ a⃗]. A scalar triple product does not change when the vectors are moved round in cyclic order, so [b⃗ c⃗ a⃗] = [a⃗ b⃗ c⃗], and the sum is 114[a⃗ b⃗ c⃗]. The scalar triple product gives the volume of the box formed by the three vectors. Coplanar vectors lie in one plane, so this volume is 0. Hence the sum is 114 × 0 = 0. The option 114 is only the multiplier, not the value.
+
+Q 75 | vec | Vectors
+Consider the following statements:
+1. The cross product of two unit vectors is always a unit vector.
+2. The dot product of two unit vectors is always unity.
+3. The magnitude of sum of two unit vectors is always greater than the magnitude of their difference.
+Which of the above statements are 'not' correct?
+(1) 1 and 2 only
+(2) 2 and 3 only
+(3) 1 and 3 only
+(4) 1, 2 and 3
+= 4
+~ Let the angle between the unit vectors be θ. The magnitude of their cross product is sin θ, which is 1 only when θ = 90°, so statement 1 is not always true. Their dot product is cos θ, which is 1 only when θ = 0°, so statement 2 is not always true. The magnitude of the sum is 2 cos(θ/2) and that of the difference is 2 sin(θ/2). The sum is greater only when θ is less than 90°. At 90° both are √2, and for an obtuse angle the difference is greater, so statement 3 also fails. All three statements are not correct.
+
+Q 76 | cal | Limits, Continuity & Differentiability
+If lim(x→a) (a^x − x^a)/(x^a − a^a) = −1, then what is the value of a?
+(1) −1
+(2) 0
+(3) 1
+(4) 2
+= 3
+~ At x = a both the numerator and the denominator become a^a − a^a = 0, so L'Hôpital's rule can be used. The derivative of a^x is a^x ln a and the derivative of x^a is a x^(a−1). At x = a the numerator gives a^a ln a − a·a^(a−1) = a^a(ln a − 1), and the denominator gives a·a^(a−1) = a^a. The limit is therefore ln a − 1. Putting ln a − 1 = −1 gives ln a = 0, so a = 1. Check: with a = 1 the expression is (1 − x)/(x − 1) = −1, as required.
+
+Q 77 | cal | Differential Equations
+A particle starts from origin with a velocity (in m/s) given by the equation dx/dt = x + 1. The time (in second) taken by the particle to traverse a distance of 24 m is
+(1) ln 24
+(2) ln 5
+(3) 2 ln 5
+(4) 2 ln 4
+= 3
+~ Separate the variables: dx/(x + 1) = dt. Integrating both sides gives ln(x + 1) = t + c. The particle starts from the origin, so x = 0 when t = 0. This gives ln 1 = 0 + c, so c = 0 and t = ln(x + 1). When the particle has covered 24 m, x = 24, so t = ln(24 + 1) = ln 25. Since 25 = 5², ln 25 = 2 ln 5. So the time taken is 2 ln 5 seconds. The option ln 24 comes from forgetting the 1 added to x.
+
+Q 78 | cal | Integration & Area
+What is ∫₀ᵃ f(a − x)/(f(x) + f(a − x)) dx equal to?
+(1) a
+(2) 2a
+(3) 0
+(4) a/2
+= 4
+~ Call the integral I. The value of an integral from 0 to a does not change when x is replaced by a − x. Doing this turns f(a − x) into f(x) and f(x) into f(a − x), so I = ∫₀ᵃ f(x)/(f(a − x) + f(x)) dx. Now add the two forms of I. The denominators are the same and the numerators add up to f(x) + f(a − x), so the fraction becomes 1. Thus 2I = ∫₀ᵃ 1 dx = a, and I = a/2. The answer does not depend on which function f is.
+
+Q 79 | cal | Limits, Continuity & Differentiability
+What is lim(x→−1) (x^3 + x^2)/(x^2 + 3x + 2) equal to?
+(1) 0
+(2) 1
+(3) 2
+(4) 3
+= 2
+~ Putting x = −1 directly gives (−1 + 1)/(1 − 3 + 2) = 0/0, so factorise first. The numerator is x^3 + x^2 = x^2(x + 1). The denominator is x^2 + 3x + 2 = (x + 1)(x + 2). Since x only approaches −1 and is not equal to it, x + 1 is not zero and can be cancelled. The expression becomes x^2/(x + 2). Now put x = −1: (−1)^2/(−1 + 2) = 1/1 = 1. L'Hôpital's rule gives the same result: (3x^2 + 2x)/(2x + 3) at x = −1 is (3 − 2)/1 = 1.
+
+Q 80 | cal | Integration & Area
+If ∫₀ᵃ [f(x) + f(−x)] dx = ∫₋ₐᵃ g(x) dx, then what is g(x) equal to?
+(1) f(x)
+(2) f(−x) + f(x)
+(3) −f(x)
+(4) None of the above
+= 1
+~ Split the integral of f over the whole interval at 0: ∫₋ₐᵃ f(x) dx = ∫₋ₐ⁰ f(x) dx + ∫₀ᵃ f(x) dx. In the first part put x = −t. Then dx = −dt and the limits a to 0 turn round, so this part becomes ∫₀ᵃ f(−t) dt, which is the same as ∫₀ᵃ f(−x) dx. Adding the two parts, ∫₋ₐᵃ f(x) dx = ∫₀ᵃ [f(x) + f(−x)] dx. This is exactly the left side of the given equation, so g(x) = f(x). If g(x) were f(x) + f(−x), the right side would be twice the left side.
+
+Q 81 | cal | Integration & Area
+What is the area bounded by y = √(16 − x^2), y ≥ 0 and the x-axis?
+(1) 16π square units
+(2) 8π square units
+(3) 4π square units
+(4) 2π square units
+= 2
+~ Squaring y = √(16 − x^2) gives x^2 + y^2 = 16, a circle with its centre at the origin and radius 4. Because y ≥ 0, the curve is only the upper half of this circle, and together with the x-axis it encloses a semicircle from x = −4 to x = 4. The area of the full circle is π × 4^2 = 16π, so the area of the semicircle is 16π/2 = 8π square units. The option 16π is the area of the whole circle, and 4π is the area of only a quarter of it.
+
+Q 82 | cal | Differentiation & Applications
+The curve y = −x^3 + 3x^2 + 2x − 27 has the maximum slope at
+(1) x = −1
+(2) x = 0
+(3) x = 1
+(4) x = 2
+= 3
+~ The slope of the curve at any point is dy/dx = −3x^2 + 6x + 2. Call this m. We need the value of x that makes m greatest, so differentiate m: dm/dx = −6x + 6. Putting this equal to 0 gives x = 1. The second derivative of m is −6, which is negative, so m is maximum at x = 1. The maximum slope is −3 + 6 + 2 = 5. Check with the other options: at x = −1 the slope is −7, and at x = 0 and x = 2 it is 2, all less than 5.
+
+Q 83 | cal | Differentiation & Applications
+A 24 cm long wire is bent to form a triangle with one of the angles as 60°. What is the altitude of the triangle having the greatest possible area?
+(1) 4√3 cm
+(2) 2√3 cm
+(3) 6 cm
+(4) 3 cm
+= 1
+~ Let the sides that form the 60° angle be a and b. The area is (1/2)ab sin 60°, so it is greatest when ab is greatest. The third side is √(a^2 + b^2 − ab), and the perimeter is a + b + √(a^2 + b^2 − ab) = 24. Since a + b ≥ 2√(ab) and a^2 + b^2 − ab ≥ ab, we get 24 ≥ 3√(ab), so ab ≤ 64, with equality when a = b = 8. Then the third side is also 8, so the triangle is equilateral. Its altitude is (√3/2) × 8 = 4√3 cm.
+
+Q 84 | cal | Limits, Continuity & Differentiability
+If f(x) = e^|x|, then which one of the following is correct?
+(1) f′(0) = 1
+(2) f′(0) = −1
+(3) f′(0) = 0
+(4) f′(0) does not exist
+= 4
+~ Remove the modulus first. For x ≥ 0, |x| = x, so f(x) = e^x. For x < 0, |x| = −x, so f(x) = e^(−x). The function is continuous at 0, because both parts give the value 1 there. Now check the derivative from each side. The right-hand derivative at 0 is e^0 = 1. The left-hand derivative is −e^(−0) = −1. As the two are not equal, the graph has a sharp corner at x = 0 and f′(0) does not exist. Options (1) and (2) give only the one-sided values.
+
+Q 85 | cal | Integration & Area
+What is ∫ dx/(sec x + tan x) equal to?
+(1) ln(sec x) + ln|sec x + tan x| + c
+(2) ln(sec x) − ln|sec x + tan x| + c
+(3) sec x tan x − ln|sec x − tan x| + c
+(4) ln|sec x + tan x| − ln|sec x| + c
+= 4
+~ Since sec²x − tan²x = 1, we can write 1/(sec x + tan x) = sec x − tan x. Now integrate each term. The integral of sec x is ln|sec x + tan x| and the integral of tan x is ln|sec x|. So the result is ln|sec x + tan x| − ln|sec x| + c. Another way to check: the integrand is cos x/(1 + sin x), whose integral is ln(1 + sin x) + c, and (sec x + tan x)/sec x is equal to 1 + sin x. Option (2) has both signs reversed, and option (1) has a plus sign in place of the minus sign.
+
+Q 86 | cal | Integration & Area
+What is ∫ dx/sec²(tan⁻¹ x) equal to?
+(1) sin⁻¹ x + c
+(2) tan⁻¹ x + c
+(3) sec⁻¹ x + c
+(4) cos⁻¹ x + c
+= 2
+~ Let θ = tan⁻¹ x, so tan θ = x. Using the identity sec²θ = 1 + tan²θ, we get sec²(tan⁻¹ x) = 1 + x². The integral therefore becomes ∫ dx/(1 + x²), which is a standard integral equal to tan⁻¹ x + c. The other options belong to different integrals: sin⁻¹ x is the integral of 1/√(1 − x²), cos⁻¹ x is the integral of −1/√(1 − x²), and sec⁻¹ x comes from 1/(|x|√(x² − 1)).
+
+Q 87 | cal | Differentiation & Applications
+If x + y = 20 and P = xy, then what is the maximum value of P?
+(1) 100
+(2) 96
+(3) 84
+(4) 50
+= 1
+~ From x + y = 20 we get y = 20 − x, so P = x(20 − x) = 20x − x². Differentiating, dP/dx = 20 − 2x, which is 0 when x = 10. The second derivative is −2, which is negative, so P is maximum there. Then y = 10 and P = 10 × 10 = 100. We can also see this without calculus: P = 100 − (x − 10)², which can never be more than 100. The values 96 (12 × 8) and 84 (14 × 6) are possible products, but they are smaller.
+
+Q 88 | cal | Differentiation & Applications
+What is the derivative of sin(ln x) + cos(ln x) with respect to x at x = e?
+(1) (cos 1 − sin 1)/e
+(2) (sin 1 − cos 1)/e
+(3) (cos 1 + sin 1)/e
+(4) 0
+= 1
+~ Use the chain rule. The derivative of ln x is 1/x, so the derivative of sin(ln x) is cos(ln x) × (1/x), and the derivative of cos(ln x) is −sin(ln x) × (1/x). Adding them, the derivative is [cos(ln x) − sin(ln x)]/x. At x = e, ln e = 1, so the value is (cos 1 − sin 1)/e. Option (2) has the signs reversed, and option (3) comes from forgetting that the derivative of cosine carries a minus sign. The value is not 0, because cos 1 and sin 1 (angle in radians) are not equal.
+
+Q 89 | cal | Differentiation & Applications
+If x = e^t cos t and y = e^t sin t, then what is dx/dy at t = 0 equal to?
+(1) 0
+(2) 1
+(3) 2e
+(4) −1
+= 2
+~ Both x and y are given in terms of t, so find dx/dt and dy/dt by the product rule. dx/dt = e^t cos t − e^t sin t = e^t(cos t − sin t). dy/dt = e^t sin t + e^t cos t = e^t(sin t + cos t). Dividing, dx/dy = (dx/dt)/(dy/dt) = (cos t − sin t)/(cos t + sin t), because e^t cancels. At t = 0, cos 0 = 1 and sin 0 = 0, so dx/dy = (1 − 0)/(1 + 0) = 1. Note that the question asks for dx/dy and not dy/dx, though at t = 0 both are equal to 1.
+
+Q 90 | trg | Ratios & Identities
+What is the maximum value of sin 2x·cos 2x?
+(1) 1/2
+(2) 1
+(3) 2
+(4) 4
+= 1
+~ Use the double angle formula 2 sin A cos A = sin 2A with A = 2x. This gives sin 2x cos 2x = (1/2) sin 4x. The sine of any angle lies between −1 and 1, so the greatest value of (1/2) sin 4x is 1/2. It is reached when 4x = 90°, that is, x = 22.5°, where sin 45° × cos 45° = (1/√2) × (1/√2) = 1/2. The value 1 is not possible, because sin 2x and cos 2x cannot both be 1 for the same x.
+
+Q 91 | cal | Differentiation & Applications
+What is the derivative of e^x with respect to x^e?
+(1) xe^x/(ex^e)
+(2) e^x/x^e
+(3) xe^x/x^e
+(4) e^x/(ex^e)
+= 1
+~ To differentiate one function with respect to another, divide their derivatives with respect to x. Let u = e^x and v = x^e. Then du/dx = e^x. Here e is a constant, so the power rule gives dv/dx = e·x^(e−1). So du/dv = e^x/(e·x^(e−1)). Since x^(e−1) = x^e/x, this becomes x·e^x/(e·x^e), which is option (1). Option (4) leaves out the factor x in the numerator, option (3) leaves out the constant e in the denominator, and option (2) leaves out both.
+
+Q 92 | cal | Limits, Continuity & Differentiability
+If a differentiable function f(x) satisfies lim(x→−1) (f(x) + 1)/(x^2 − 1) = −3/2, then what is lim(x→−1) f(x) equal to?
+(1) −3/2
+(2) −1
+(3) 0
+(4) 1
+= 2
+~ As x approaches −1, the denominator x^2 − 1 approaches 1 − 1 = 0. The limit of the whole fraction is the finite number −3/2. This is possible only if the numerator also approaches 0; otherwise the fraction would grow without limit. In symbols, lim [f(x) + 1] = lim (f(x) + 1)/(x^2 − 1) × lim (x^2 − 1) = (−3/2) × 0 = 0. Hence lim f(x) + 1 = 0, which gives lim f(x) = −1. The number −3/2 is the limit of the fraction and not the limit of f(x).
+
+Q 93 | cal | Limits, Continuity & Differentiability
+If the function
+f(x) = a + bx, for x < 1
+f(x) = 5, for x = 1
+f(x) = b − ax, for x > 1
+is continuous, then what is the value of (a + b)?
+(1) 5
+(2) 10
+(3) 15
+(4) 20
+= 1
+~ For the function to be continuous at x = 1, the left-hand limit, the right-hand limit and the value f(1) must all be equal. The left-hand limit, from a + bx, is a + b. The value at x = 1 is 5. So a + b = 5, which is the answer directly. The right-hand limit, from b − ax, is b − a, and this must also be 5. Solving a + b = 5 and b − a = 5 gives b = 5 and a = 0, so both conditions can be satisfied together and a + b = 0 + 5 = 5.
+
+Q 94 | cal | Differentiation & Applications
+Consider the following statements in respect of the function f(x) = sin x:
+1. f(x) increases in the interval (0, π).
+2. f(x) decreases in the interval (5π/2, 3π).
+Which of the above statements is/are correct?
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 2
+~ The derivative is f′(x) = cos x. A function increases where its derivative is positive and decreases where it is negative. In (0, π), cos x is positive only up to π/2 and is negative from π/2 to π. So sin x first rises from 0 to 1 and then falls back to 0, and statement 1 is wrong. For statement 2, subtract one full period 2π from the interval (5π/2, 3π). It becomes (π/2, π), where cos x is negative. So sin x falls from 1 to 0 throughout this interval, and statement 2 is correct. Hence only statement 2 is correct.
+
+Q 95 | alg | Sets, Relations & Functions
+What is the domain of the function f(x) = 3^x?
+(1) (−∞, ∞)
+(2) (0, ∞)
+(3) [0, ∞)
+(4) (−∞, ∞) − {0}
+= 1
+~ The domain is the set of all values of x for which the function is defined. A positive number such as 3 can be raised to any real power: positive, negative, zero, fractional or irrational. For example, 3^2 = 9, 3^0 = 1 and 3^(−2) = 1/9. There is no division by zero and no root of a negative number, so no real value of x has to be left out, and the domain is (−∞, ∞). Option (2), (0, ∞), is the range of the function, because 3^x is always positive but never becomes 0. Domain and range should not be mixed up.
+
+Q 96 | cal | Differential Equations
+If the general solution of a differential equation is y^2 + 2cy − cx + c^2 = 0, where c is an arbitrary constant, then what is the order of the differential equation?
+(1) 1
+(2) 2
+(3) 3
+(4) 4
+= 1
+~ The order of a differential equation is equal to the number of independent arbitrary constants in its general solution. Here only one arbitrary constant, c, appears, even though it is found in three terms and once as c^2. To remove one constant we need to differentiate only once: 2y y′ + 2c y′ − c = 0, which gives c = 2y y′/(1 − 2y′). Putting this value of c back in the given equation leaves a relation in x, y and y′ only. The highest derivative is the first one, so the order is 1. The square of c affects the degree, not the order.
+
+Q 97 | cal | Differential Equations
+What is the degree of the following differential equation?
+x = √(1 + d^2y/dx^2)
+(1) 1
+(2) 2
+(3) 3
+(4) Degree is not defined
+= 1
+~ The degree is the power of the highest order derivative after the equation has been cleared of roots and fractions in the derivatives. Squaring both sides gives x^2 = 1 + d^2y/dx^2, that is, d^2y/dx^2 = x^2 − 1. This is a polynomial equation in the derivative. The highest order derivative is d^2y/dx^2, so the order is 2, and it appears to the first power, so the degree is 1. Option 2 is the order, not the degree. The degree is not defined only when the equation cannot be written as a polynomial in the derivatives, which is not the case here.
+
+Q 98 | cal | Differential Equations
+Which one of the following differential equations has the general solution y = ae^x + be^(−x)?
+(1) d^2y/dx^2 + y = 0
+(2) d^2y/dx^2 − y = 0
+(3) d^2y/dx^2 + y = 1
+(4) dy/dx − y = 0
+= 2
+~ There are two arbitrary constants a and b, so differentiate twice. From y = ae^x + be^(−x) we get dy/dx = ae^x − be^(−x), and then d^2y/dx^2 = ae^x + be^(−x), which is y itself. So d^2y/dx^2 − y = 0. The equation d^2y/dx^2 + y = 0 has the solution y = a cos x + b sin x, and d^2y/dx^2 + y = 1 has the solution y = a cos x + b sin x + 1. The equation dy/dx − y = 0 is of first order and gives only y = ae^x, with one constant.
+
+Q 99 | cal | Differential Equations
+What is the solution of the following differential equation?
+ln(dy/dx) + y = x
+(1) e^x + e^y = c
+(2) e^(x + y) = c
+(3) e^x − e^y = c
+(4) e^(x − y) = c
+= 3
+~ Take y to the other side: ln(dy/dx) = x − y. Removing the logarithm gives dy/dx = e^(x − y) = e^x/e^y. Now the variables can be separated: e^y dy = e^x dx. Integrating both sides, e^y = e^x + a constant, which can be written as e^x − e^y = c. To check, differentiate the answer: e^x − e^y (dy/dx) = 0, so dy/dx = e^(x − y), and taking logarithms gives back the given equation. The other three forms do not lead back to this derivative.
+
+Q 100 | cal | Integration & Area
+What is ∫ e^(2 ln x + ln x^2) dx equal to?
+(1) x^4/4 + c
+(2) x^3/3 + c
+(3) 2x^5/5 + c
+(4) x^5/5 + c
+= 4
+~ First simplify the power of e. Since 2 ln x = ln x^2, the power is ln x^2 + ln x^2 = 2 ln x^2 = ln x^4. As e^(ln t) = t, the function to be integrated is simply x^4. Using ∫ x^n dx = x^(n + 1)/(n + 1) + c with n = 4, we get ∫ x^4 dx = x^5/5 + c. Differentiating x^5/5 gives x^4 again, which confirms the answer. Option 3 is twice the right value; its derivative is 2x^4, not x^4.
+
+Q 101 | sp | Statistics
+Consider the following measures of central tendency for a set of N numbers:
+1. Arithmetic mean
+2. Geometric mean
+Which of the above uses/use all the data?
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 3
+~ The arithmetic mean is the sum of all N numbers divided by N, so every number enters the calculation. The geometric mean is the N-th root of the product of all N numbers, so again every number is used. If any one value is changed, both means change in general. So both measures use all the data. In contrast, the median depends only on the middle value or values after arranging the data, and the mode depends only on the value that occurs most often, so these two do not use every value directly.
+
+Q 102 | sp | Statistics
+The numbers of Science, Arts and Commerce graduates working in a company are 30, 70 and 50 respectively. If these figures are represented by a pie chart, then what is the angle corresponding to Science graduates?
+(1) 36°
+(2) 72°
+(3) 120°
+(4) 168°
+= 2
+~ In a pie chart the full angle of 360° stands for the total. The total number of graduates is 30 + 70 + 50 = 150. The angle for a part is (part ÷ total) × 360°. For Science graduates it is (30/150) × 360° = (1/5) × 360° = 72°. In the same way the angle for Arts is (70/150) × 360° = 168° and the angle for Commerce is (50/150) × 360° = 120°. The three angles add up to 72° + 168° + 120° = 360°, which confirms the working.
+
+Q 103 | sp | Statistics
+For a histogram based on a frequency distribution with unequal class intervals, the frequency of a class should be proportional to
+(1) the height of the rectangle
+(2) the area of the rectangle
+(3) the width of the rectangle
+(4) the perimeter of the rectangle
+= 2
+~ In a histogram the frequency of each class is shown by the area of its rectangle. When all class intervals are equal, the widths are the same, so the heights also become proportional to the frequencies. When the class intervals are unequal, this is no longer true: a wide class would look too large if its height were made equal to its frequency. So the height is taken as the frequency density, that is, frequency ÷ class width. Then area = width × height = frequency, or a constant multiple of it. Hence the frequency is proportional to the area of the rectangle.
+
+Q 104 | sp | Statistics
+The coefficient of correlation is independent of
+(1) change of scale only
+(2) change of origin only
+(3) both change of scale and change of origin
+(4) neither change of scale nor change of origin
+= 3
+~ The coefficient of correlation is r = Cov(X, Y)/(σx σy). Let u = (x − a)/h and v = (y − b)/k, with h and k positive. Subtracting a and b (change of origin) does not alter the deviations from the mean, so covariance and standard deviations stay the same. Dividing by h and k (change of scale) divides the covariance by hk, and the product of the standard deviations also by hk, so the ratio is unchanged. Hence r(u, v) = r(x, y), and r is independent of both changes. If h and k have opposite signs, only the sign of r changes.
+
+Q 105 | sp | Statistics
+The following table gives the frequency distribution of number of peas per pea pod of 198 pods:
+Number of peas: 1, 2, 3, 4, 5, 6, 7
+Frequency: 4, 33, 76, 50, 26, 8, 1
+What is the median of this distribution?
+(1) 3
+(2) 4
+(3) 5
+(4) 6
+= 1
+~ The total frequency is N = 4 + 33 + 76 + 50 + 26 + 8 + 1 = 198, which is even. So the median is the average of the 99th and the 100th values. The cumulative frequencies are 4 for 1 pea, 37 up to 2 peas, 113 up to 3 peas, 163 up to 4 peas, 189 up to 5 peas, 197 up to 6 peas and 198 up to 7 peas. The values from the 38th to the 113th are all equal to 3, so both the 99th and the 100th values are 3. Hence the median is 3 peas per pod.
+
+Q 106 | sp | Statistics
+If M is the mean of n observations x₁ − k, x₂ − k, x₃ − k, ..., xₙ − k, where k is any real number, then what is the mean of x₁, x₂, x₃, ..., xₙ?
+(1) M
+(2) M + k
+(3) M − k
+(4) kM
+= 2
+~ The mean of the given observations is M = [(x₁ − k) + (x₂ − k) + ... + (xₙ − k)]/n. The number k is subtracted n times, so M = (x₁ + x₂ + ... + xₙ − nk)/n = (mean of x₁, x₂, ..., xₙ) − k. Therefore the mean of x₁, x₂, ..., xₙ is M + k. In words, when the same number is subtracted from every observation, the mean falls by that number, so to get back the old mean we add k. For example, 5, 6, 7 have mean 6; subtracting 2 gives 3, 4, 5 with mean 4, and 4 + 2 = 6.
+
+Q 107 | sp | Statistics
+What is the sum of deviations of the variate values 73, 85, 92, 105, 120 from their mean?
+(1) −2
+(2) −1
+(3) 0
+(4) 5
+= 3
+~ The sum of the deviations of any set of values from their own mean is always zero, because the sum of (x − mean) = (sum of x) − n × mean, and n × mean is equal to the sum of x. Let us check with the given numbers. Their sum is 73 + 85 + 92 + 105 + 120 = 475, so the mean is 475/5 = 95. The deviations are −22, −10, −3, 10 and 25. The negative ones add up to −35 and the positive ones to +35, so the total is 0.
+
+Q 108 | alg | Sequences & Series
+Let x be the HM and y be the GM of two positive numbers m and n. If 5x = 4y, then which one of the following is correct?
+(1) 5m = 4n
+(2) 2m = n
+(3) 4m = 5n
+(4) m = 4n
+= 4
+~ Here x = 2mn/(m + n) and y = √(mn). From 5x = 4y, 10mn/(m + n) = 4√(mn), so 5√(mn) = 2(m + n). Dividing by √(mn) and putting t = √(m/n), we get 2(t + 1/t) = 5, so 2t^2 − 5t + 2 = 0, or (2t − 1)(t − 2) = 0. Hence t = 2 or t = 1/2, which means m = 4n or n = 4m. Of these, m = 4n is given in the options. Check with n = 1 and m = 4: HM = 8/5 and GM = 2, so 5 × 8/5 = 8 = 4 × 2.
+
+Q 109 | sp | Statistics
+If the mean of a frequency distribution is 100 and the coefficient of variation is 45%, then what is the value of the variance?
+(1) 2025
+(2) 450
+(3) 45
+(4) 4.5
+= 1
+~ The coefficient of variation compares the standard deviation with the mean: CV = (σ/mean) × 100%. Here 45 = (σ/100) × 100, so the standard deviation σ is 45. The variance is the square of the standard deviation, so variance = 45^2 = 2025. Option 3, which is 45, is the standard deviation and not the variance, so it is the common mistake in this question. The steps to remember are: first find σ = CV × mean/100, and then square it to get the variance.
+
+Q 110 | sp | Probability
+Let two events A and B be such that P(A) = L and P(B) = M. Which one of the following is correct?
+(1) P(A|B) < (L + M − 1)/M
+(2) P(A|B) > (L + M − 1)/M
+(3) P(A|B) ≥ (L + M − 1)/M
+(4) P(A|B) = (L + M − 1)/M
+= 3
+~ By definition P(A|B) = P(A ∩ B)/P(B) = P(A ∩ B)/M. The addition rule gives P(A ∪ B) = P(A) + P(B) − P(A ∩ B), so P(A ∩ B) = L + M − P(A ∪ B). A probability is never more than 1, so P(A ∪ B) ≤ 1 and therefore P(A ∩ B) ≥ L + M − 1. Dividing by the positive number M, P(A|B) ≥ (L + M − 1)/M. Equality holds when P(A ∪ B) = 1, and the strict sign holds when P(A ∪ B) < 1. So neither '>' alone nor '=' alone is always true; '≥' is.
+
+Q 111 | sp | Statistics
+For which of the following sets of numbers do the mean, median and mode have the same value?
+(1) 12, 12, 12, 12, 24
+(2) 6, 18, 18, 18, 30
+(3) 6, 6, 12, 30, 36
+(4) 6, 6, 6, 12, 30
+= 2
+~ Each set has five numbers in order, so the median is the third number. In 6, 18, 18, 18, 30 the mean is 90/5 = 18, the median is 18 and the mode is 18, so all three are equal. In 12, 12, 12, 12, 24 the median and mode are 12 but the mean is 72/5 = 14.4. In 6, 6, 12, 30, 36 the mean is 90/5 = 18, the median is 12 and the mode is 6. In 6, 6, 6, 12, 30 the median and mode are 6 but the mean is 60/5 = 12. So only the second set fits.
+
+Q 112 | sp | Statistics
+The mean of 12 observations is 75. If two observations are discarded, then the mean of the remaining observations is 65. What is the mean of the discarded observations?
+(1) 250
+(2) 125
+(3) 120
+(4) Cannot be determined due to insufficient data
+= 2
+~ Sum of observations = mean × number of observations. The sum of all 12 observations is 12 × 75 = 900. After two are discarded, 10 observations are left, and their sum is 10 × 65 = 650. So the sum of the two discarded observations is 900 − 650 = 250, and their mean is 250/2 = 125. Option 1, which is 250, is the sum of the two observations and not their mean. We cannot find the two observations separately, but that is not needed, because the mean depends only on their sum.
+
+Q 113 | alg | Complex Numbers
+If k is one of the roots of the equation x(x + 1) + 1 = 0, then what is its other root?
+(1) 1
+(2) −k
+(3) k^2
+(4) −k^2
+= 3
+~ The equation is x^2 + x + 1 = 0. Its roots are the two imaginary cube roots of unity, ω and ω^2. For this equation the sum of the roots is −1, so if one root is k, the other root is −1 − k. As k satisfies the equation, k^2 + k + 1 = 0, which gives k^2 = −1 − k. So the other root is k^2. The product of the roots also agrees: k × k^2 = k^3 = 1. The number 1 is not a root, because 1 + 1 + 1 = 3, and −k would make the sum of the roots 0 instead of −1.
+
+Q 114 | sp | Statistics
+The geometric mean of a set of observations is computed as 10. The geometric mean obtained when each observation xᵢ is replaced by 3xᵢ^4 is
+(1) 810
+(2) 900
+(3) 30000
+(4) 81000
+= 3
+~ Let there be n observations, so (x₁x₂...xₙ)^(1/n) = 10. The new observations are 3x₁^4, 3x₂^4, ..., 3xₙ^4. Their product is 3^n × (x₁x₂...xₙ)^4. Taking the n-th root, the new geometric mean is 3 × [(x₁x₂...xₙ)^(1/n)]^4 = 3 × 10^4 = 30000. So a constant multiplier comes out of the geometric mean as it is, and a power on every observation becomes the same power on the geometric mean. Note that only x is raised to the fourth power, not the 3; raising 3 as well would give 81 × 10^4, which is wrong.
+
+Q 115 | sp | Probability
+If P(A ∪ B) = 5/6, P(A ∩ B) = 1/3 and P(Ā) = 1/2, then which of the following is/are correct?
+1. A and B are independent events.
+2. A and B are mutually exclusive events.
+Select the correct answer using the code given below.
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 1
+~ P(A) = 1 − P(Ā) = 1 − 1/2 = 1/2. From P(A ∪ B) = P(A) + P(B) − P(A ∩ B), we get 5/6 = 1/2 + P(B) − 1/3, so P(B) = 5/6 + 1/3 − 1/2 = 2/3. Now P(A) × P(B) = 1/2 × 2/3 = 1/3, which is equal to P(A ∩ B). So A and B are independent, and statement 1 is correct. Mutually exclusive events cannot happen together, so P(A ∩ B) would have to be 0. Here it is 1/3, so statement 2 is wrong. Hence only statement 1 is correct.
+
+Q 116 | sp | Statistics
+The average of a set of 15 observations is recorded, but later it is found that for one observation, the digit in the tens place was wrongly recorded as 8 instead of 3. After correcting the observation, the average is
+(1) reduced by 1/3
+(2) increased by 10/3
+(3) reduced by 10/3
+(4) reduced by 50
+= 3
+~ A digit in the tens place is worth ten times itself. The wrong digit 8 counted as 80, but the right digit 3 counts as only 30. So the observation was recorded 80 − 30 = 50 more than its true value, and the sum of the 15 observations was also 50 too large. After the correction the sum falls by 50, so the average falls by 50/15 = 10/3. The option 'reduced by 50' gives the change in the sum, not in the average. The average cannot increase, because the correct value is smaller than the recorded one.
+
+Q 117 | sp | Probability
+A coin is tossed twice. If E and F denote occurrence of head on first toss and second toss respectively, then what is P(E ∪ F) equal to?
+(1) 1/4
+(2) 1/2
+(3) 3/4
+(4) 1/3
+= 3
+~ The four equally likely results of two tosses are HH, HT, TH and TT. E ∪ F means a head on the first toss or on the second toss or on both, that is, at least one head. This happens in HH, HT and TH, so the probability is 3/4. By the formula, P(E) = 1/2, P(F) = 1/2 and P(E ∩ F) = P(HH) = 1/4, so P(E ∪ F) = 1/2 + 1/2 − 1/4 = 3/4. Another way is to subtract the chance of no head: 1 − P(TT) = 1 − 1/4 = 3/4. The value 1/4 is the probability of heads on both tosses.
+
+Q 118 | sp | Probability
+In a binomial distribution, the mean is 2/3 and variance is 5/9. What is the probability that random variable X = 2?
+(1) 5/36
+(2) 25/36
+(3) 25/54
+(4) 25/216
+= 4
+~ For a binomial distribution the mean is np and the variance is npq. So q = variance ÷ mean = (5/9) ÷ (2/3) = 5/6, and p = 1 − 5/6 = 1/6. From np = 2/3 we get n = (2/3) × 6 = 4. Now P(X = 2) = ⁴C₂ p^2 q^2 = 6 × (1/6)^2 × (5/6)^2 = 6 × (1/36) × (25/36) = 150/1296 = 25/216. This is the same as the chance of getting a particular number exactly twice when a fair die is thrown four times.
+
+Q 119 | sp | Statistics
+If the mode of the scores 10, 12, 13, 15, 15, 13, 12, 10, x is 15, then what is the value of x?
+(1) 10
+(2) 12
+(3) 13
+(4) 15
+= 4
+~ The mode is the value that occurs most often. Leaving out x, count the scores: 10 occurs twice, 12 occurs twice, 13 occurs twice and 15 occurs twice. All four values are tied, so x decides the mode. For 15 to be the only mode it must occur more often than the others, so x has to be 15, and then 15 occurs three times. If x were 10, 12 or 13, that number would occur three times and would become the mode in place of 15.
+
+Q 120 | sp | Probability
+If A and B are two events such that P(A) = 3/4 and P(B) = 5/8, then consider the following statements:
+1. The minimum value of P(A ∪ B) is 3/4.
+2. The maximum value of P(A ∩ B) is 5/8.
+Which of the above statements is/are correct?
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 3
+~ A ∪ B contains both A and B, so P(A ∪ B) cannot be less than the larger of 3/4 and 5/8, which is 3/4. A ∩ B lies inside both A and B, so P(A ∩ B) cannot be more than the smaller of the two, which is 5/8. Both limits are reached when B lies completely inside A: then A ∪ B = A with probability 3/4 and A ∩ B = B with probability 5/8. The addition rule agrees, since 3/4 + 5/8 − 5/8 = 3/4. So both statements are correct.

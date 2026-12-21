@@ -1014,6 +1014,7 @@ async def main():
             if e_ == 'kpsc-kas' and 'the 2015 papers: answers by Learn with Anil' not in top_: errors.append(f'{_pd}/papers/: the top does not say that the 2015 answers are not KPSC\'s')
             if e_ == 'rrb-ntpc' and (n_ != 20 or '28 December 2020' not in top_): errors.append(f'{_pd}/papers/: the 20 RRB NTPC shifts are not all in the table')
             if e_ == 'ugc-net' and (n_ != 26 or '8 July 2018' not in top_): errors.append(f'{_pd}/papers/: the 26 UGC NET papers are not all in the table')
+            if (e_ == 'upsc-cds' and (n_ != 23 or top_.count('7 February 2021') < 3)) or (e_ == 'upsc-nda' and (n_ != 18 or top_.count('18 April 2021') < 2)): errors.append(f'{_pd}/papers/: the 2021 papers of this exam are not all in the table')   # 21 Dec 2026
             if e_ == 'ssc-gd' and (n_ != 45 or top_.count('20 February 2024') < 3): errors.append(f'{_pd}/papers/: the 45 SSC GD shifts, with the three of 20 February 2024, are not all in the table')
             if e_ == 'ssc-mts' and (n_ != 13 or any(top_.count(x_) < 3 for x_ in ('7 July 2022', '8 July 2022', '14 September 2023', '30 September 2024'))): errors.append(f'{_pd}/papers/: the 13 SSC MTS shifts of 2022, 2023 and 2024 are not all in the table')
             if e_ == 'ssc-cgl' and (n_ != 19 or top_.count('14 July 2023') < 4 or '13 September 2025' not in top_ or '14 September 2025' not in top_): errors.append(f'{_pd}/papers/: the 19 SSC CGL papers, with all four shifts of 14 July 2023, are not all in the table')
@@ -1122,7 +1123,7 @@ async def main():
         for e_ in json.load(open(os.path.join(ROOT, 'src', 'pyq-pages.json'), encoding='utf-8'))['pages']:
             t1_ = re.search(r'<title>([^<]*)</title>', open(os.path.join(SITE, _gdir.get(e_, e_), 'pyqs.html'), encoding='utf-8').read())
             if t1_ and len(t1_.group(1).replace('&amp;', '&')) > 65: errors.append(f'{e_}/pyqs.html: W1 title longer than 65 characters')
-        if 'English (7 papers), General Knowledge (7)' not in open(os.path.join(SITE, 'upsc-cds', 'pyqs.html'), encoding='utf-8').read(): errors.append('upsc-cds/pyqs.html: stage_text not used')
+        if 'English (8 papers), General Knowledge (8)' not in open(os.path.join(SITE, 'upsc-cds', 'pyqs.html'), encoding='utf-8').read(): errors.append('upsc-cds/pyqs.html: stage_text not used')
         # W1 (18 Dec 2026): entries with 'own_answers' (answers partly or wholly Learn with Anil's) never say "its official answer", and their
         # "Are the answers official?" FAQ is the entry's own 'answers' text, not "Yes. The answers follow ..."
         for e_, w_ in json.load(open(os.path.join(ROOT, 'src', 'pyq-pages.json'), encoding='utf-8'))['pages'].items():

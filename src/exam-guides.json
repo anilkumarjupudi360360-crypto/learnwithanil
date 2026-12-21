@@ -1749,10 +1749,10 @@
     },
     {
       "exam": "upsc-cds",
-      "updated": "15 December 2026",
+      "updated": "21 December 2026",
       "name": "UPSC CDS",
       "title": "UPSC CDS Syllabus & Exam Pattern 2027 (Topic Weightage from PYQs)",
-      "desc": "UPSC CDS (I) 2027 syllabus and exam pattern: English, GK and Elementary Maths, 100 marks each with 1/3 negative, SSB 300 (OTA 200), 451 vacancies, exam 11 April 2027, age limits, and topic weightage from {n} CDS papers (2023–2026).",
+      "desc": "UPSC CDS (I) 2027 syllabus and exam pattern: English, GK and Elementary Maths, 100 marks each with 1/3 negative, SSB 300 (OTA 200), 451 vacancies, exam 11 April 2027, age limits, and topic weightage from {n} CDS papers (2021–2026).",
       "h1": "UPSC CDS syllabus and exam pattern 2027, with topic weightage from previous papers",
       "lede": "The UPSC CDS written exam has three objective papers of 2 hours and 100 marks each: English (120 questions), General Knowledge (120) and Elementary Mathematics (100), with one third of a question's marks cut for each wrong answer; OTA candidates write only English and General Knowledge. UPSC's CDS (I) 2027 notification of 2 December 2026 has 451 vacancies (IMA 100, INA 26, AFA 32, OTA 275 men and 18 women); applications close at 6 PM on 22 December 2026 and the exam is on Sunday, 11 April 2027.",
       "pattern_head": ["Paper", "Questions · marks", "Time"],
@@ -1769,7 +1769,7 @@
         ["General Knowledge", "Current affairs, history, geography, polity, economy and general science."],
         ["Elementary Mathematics", "Class 10 (Matriculation) level: arithmetic, algebra, trigonometry, geometry, mensuration and statistics. Only IMA, INA and AFA candidates write it."]
       ],
-      "syllabus_note": "The counts below are from the 20 CDS papers on this site: English, General Knowledge and Elementary Mathematics of CDS (I) and (II) 2023, CDS (II) 2024, CDS (I) 2025 and CDS (I) and (II) 2026, and English and General Knowledge of CDS (I) 2024 (its Mathematics paper is not on the site yet). The 2023 and CDS (I) 2024 papers carry UPSC's official keys and CDS (I) 2026 its provisional key; for the others UPSC has not published a key, so the answers are worked out and checked by Learn with Anil.",
+      "syllabus_note": "The counts below are from the 23 CDS papers on this site: English, General Knowledge and Elementary Mathematics of CDS (I) 2021, CDS (I) and (II) 2023, CDS (II) 2024, CDS (I) 2025 and CDS (I) and (II) 2026, and English and General Knowledge of CDS (I) 2024 (its Mathematics paper is not on the site yet). The 2023 and CDS (I) 2024 papers carry UPSC's official keys and CDS (I) 2026 its provisional key; for the others UPSC has not published a key, or (CDS (I) 2021) its key could not be obtained, so the answers are worked out and checked by Learn with Anil.",
       "eligibility": [
         ["Academies", "Indian Military Academy (IMA) Dehradun, Indian Naval Academy (INA) Ezhimala, Air Force Academy (AFA) Hyderabad, and the Officers' Training Academy (OTA) Chennai for a Short Service Commission."],
         ["Qualification", "IMA and OTA: a bachelor's degree. INA: a degree in engineering. AFA: a degree with Physics and Mathematics at 10+2, or a degree in engineering. Final-year students may apply but must show they passed by the date in the notification."],
@@ -1779,9 +1779,9 @@
       ],
       "selection": ["Written exam on Sunday, 11 April 2027: three papers for IMA, INA and AFA; English and General Knowledge for OTA.", "SSB interview (two stages) for those who pass the written exam: 300 marks for IMA, INA and AFA, 200 for OTA.", "The merit list is made on the written and SSB marks together.", "Courses: IMA 164th (DE), INA and AFA from January 2028; OTA 127th SSC (men) and SSC (women) from April 2028."],
       "groups": [
-        {"label": "General Knowledge", "papers": ["cds26b-gk", "cds26a-gk", "cds25a-gk", "cds24b-gk", "cds24a-gk", "cds23b-gk", "cds23a-gk"]},
-        {"label": "Elementary Mathematics", "papers": ["cds26b-mat", "cds26a-mat", "cds25a-mat", "cds24b-mat", "cds23b-mat", "cds23a-mat"]},
-        {"label": "English", "papers": ["cds26b-eng", "cds26a-eng", "cds25a-eng", "cds24b-eng", "cds24a-eng", "cds23b-eng", "cds23a-eng"]}
+        {"label": "General Knowledge", "papers": ["cds26b-gk", "cds26a-gk", "cds25a-gk", "cds24b-gk", "cds24a-gk", "cds23b-gk", "cds23a-gk", "cds21a-gk"]},
+        {"label": "Elementary Mathematics", "papers": ["cds26b-mat", "cds26a-mat", "cds25a-mat", "cds24b-mat", "cds23b-mat", "cds23a-mat", "cds21a-mat"]},
+        {"label": "English", "papers": ["cds26b-eng", "cds26a-eng", "cds25a-eng", "cds24b-eng", "cds24a-eng", "cds23b-eng", "cds23a-eng", "cds21a-eng"]}
       ],
       "auto_faq": ["General Knowledge", "Elementary Mathematics"],
       "faqs": [
@@ -1807,10 +1807,10 @@
     },
     {
       "exam": "upsc-nda",
-      "updated": "15 December 2026",
+      "updated": "21 December 2026",
       "name": "UPSC NDA",
       "title": "UPSC NDA Syllabus & Exam Pattern 2027 (Topic Weightage from PYQs)",
-      "desc": "UPSC NDA & NA (I) 2027 syllabus and exam pattern: Maths 300 and GAT 600 marks with 1/3 negative, SSB 900, 394 vacancies, exam 11 April 2027, age and PCM rules, and topic weightage from {n} NDA papers (2023–2026).",
+      "desc": "UPSC NDA & NA (I) 2027 syllabus and exam pattern: Maths 300 and GAT 600 marks with 1/3 negative, SSB 900, 394 vacancies, exam 11 April 2027, age and PCM rules, and topic weightage from {n} NDA papers (2021–2026).",
       "h1": "UPSC NDA syllabus and exam pattern 2027, with topic weightage from previous papers",
       "lede": "The UPSC NDA & NA written exam has two papers of 2½ hours each: Mathematics for 300 marks and the General Ability Test for 600 (English 200, General Knowledge 400), with one third of a question's marks cut for each wrong answer; the SSB test and interview adds 900 marks. UPSC's NDA & NA (I) 2027 notice (No. 3/2027 NDA-I, 2 December 2026) has 394 vacancies, 24 of them for women, for courses starting on 1 January 2028; applications close at 6 PM on 22 December 2026 and the exam is on Sunday, 11 April 2027.",
       "pattern_head": ["Paper", "Questions · marks", "Time"],
@@ -1826,7 +1826,7 @@
         ["GAT Part A: English (200 marks)", "Grammar and usage, vocabulary, comprehension, and how sentences hang together in a longer passage."],
         ["GAT Part B: General Knowledge (400 marks)", "Six sections, weighted by the notice roughly as: Physics about 25%, Chemistry about 15%, General Science about 10%, History, the Freedom Movement and the Constitution about 20%, Geography about 20%, and Current Events about 10%."]
       ],
-      "syllabus_note": "The counts below are from the 16 NDA & NA papers on this site: Mathematics and the General Ability Test of NDA (I) and (II) from 2023 to 2026. The 2023 papers carry UPSC's official keys and the NDA (I) 2026 GAT its provisional key; for the others UPSC has not published a key, so the answers are worked out and checked by Learn with Anil.",
+      "syllabus_note": "The counts below are from the 18 NDA & NA papers on this site: Mathematics and the General Ability Test of NDA (I) 2021 and of NDA (I) and (II) from 2023 to 2026. The 2023 papers carry UPSC's official keys and the NDA (I) 2026 GAT its provisional key; for the others UPSC has not published a key, or (NDA (I) 2021) its key could not be obtained, so the answers are worked out and checked by Learn with Anil.",
       "eligibility": [
         ["Who can apply", "Unmarried men and women, who must not marry until their training is over."],
         ["Age", "Born not earlier than 1 July 2008 and not later than 1 July 2011 (both dates included), as in the Class 10 certificate."],
@@ -1836,8 +1836,8 @@
       ],
       "selection": ["Written exam on Sunday, 11 April 2027: Mathematics (300) and the General Ability Test (600). UPSC fixes the qualifying marks.", "SSB (Services Selection Board) for those who qualify: Stage I (Officer Intelligence Rating test, and the picture perception and discussion test) for shortlisting; Stage II over 4 days: interview, group tests, psychology tests and the conference. 900 marks.", "The merit list is made on the written and SSB marks together (1,800); candidates must also meet the medical standards in the notice.", "Courses: the 159th NDA Course and the 121st Indian Naval Academy Course, from 1 January 2028."],
       "groups": [
-        {"label": "Mathematics", "papers": ["nda26b-mat", "nda26a-mat", "nda25b-mat", "nda25a-mat", "nda24b-mat", "nda24a-mat", "nda23b-mat", "nda23a-mat"]},
-        {"label": "General Ability Test", "papers": ["nda26b-gat", "nda26a-gat", "nda25b-gat", "nda25a-gat", "nda24b-gat", "nda24a-gat", "nda23b-gat", "nda23a-gat"]}
+        {"label": "Mathematics", "papers": ["nda26b-mat", "nda26a-mat", "nda25b-mat", "nda25a-mat", "nda24b-mat", "nda24a-mat", "nda23b-mat", "nda23a-mat", "nda21a-mat"]},
+        {"label": "General Ability Test", "papers": ["nda26b-gat", "nda26a-gat", "nda25b-gat", "nda25a-gat", "nda24b-gat", "nda24a-gat", "nda23b-gat", "nda23a-gat", "nda21a-gat"]}
       ],
       "faqs": [
         ["Is the UPSC NDA (I) 2027 notification out?", "Yes. UPSC issued Notice No. 3/2027 NDA-I on 2 December 2026 for 394 vacancies. Apply online at upsconline.nic.in by 6 PM on 22 December 2026; the exam is on Sunday, 11 April 2027."],

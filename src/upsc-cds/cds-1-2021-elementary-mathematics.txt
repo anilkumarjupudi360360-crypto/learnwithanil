@@ -1,0 +1,966 @@
+# UPSC Combined Defence Services Examination (I) 2021: Elementary Mathematics, held 7 February 2021.
+# Source: the official UPSC question booklet (copy from Google Drive). UPSC's answer key for this paper could not be obtained, so the answers are worked out by Learn with Anil and checked a second time independently. Explanations by Learn with Anil.
+# Left out: 49 (no printed option is right)
+
+Q 1 | ari | Number System
+If the number 413283P759387 is divisible by 13, then what is the value of P?
+(1) 3
+(2) 6
+(3) 7
+(4) 8
+= 4
+~ Since 1001 = 7 × 11 × 13, a number is divisible by 13 when the alternating sum of its three-digit groups, taken from the right, is divisible by 13. The groups of 413283P759387 are 387, 759, 83P, 132 and 4. The alternating sum is 387 − 759 + (830 + P) − 132 + 4 = 330 + P. Now 330 = 13 × 25 + 5, so it leaves remainder 5. We need 5 + P to be a multiple of 13. As P is a single digit, 5 + P = 13 and P = 8. The values 3, 6 and 7 give 8, 11 and 12, which are not multiples of 13.
+
+Q 2 | ari | Number System
+What is the remainder when 2^1000000 is divided by 7?
+(1) 1
+(2) 2
+(3) 4
+(4) 6
+= 2
+~ Look at the powers of 2 divided by 7. 2^1 leaves 2, 2^2 leaves 4 and 2^3 = 8 leaves 1. After this the remainders repeat in the cycle 2, 4, 1, whose length is 3. So we only need the remainder when the power 1000000 is divided by 3. As 999999 is divisible by 3, 1000000 = 3 × 333333 + 1. Therefore 2^1000000 = (2^3)^333333 × 2, and its remainder is 1 × 2 = 2. The remainder 6 never appears in this cycle at all.
+
+Q 3 | alg | Equations & Expressions
+How many pairs of (x, y) can be chosen from the set {2, 3, 6, 8, 9} such that x/y + y/x = 2, where x ≠ y?
+(1) Zero
+(2) One
+(3) Two
+(4) Three
+= 1
+~ Multiply x/y + y/x = 2 by xy. This gives x^2 + y^2 = 2xy, that is x^2 − 2xy + y^2 = 0, or (x − y)^2 = 0. So the equation holds only when x = y. The question says that x and y must be different, so no pair from the set can satisfy it. In fact, for two different positive numbers, x/y + y/x is always greater than 2; for example 2/3 + 3/2 = 13/6. Hence the number of pairs is zero.
+
+Q 4 | ari | Number System
+Consider the pairs of prime numbers (m, n) between 50 and 100 such that m − n = 6. How many such pairs are there?
+(1) 2
+(2) 3
+(3) 4
+(4) 5
+= 4
+~ The prime numbers between 50 and 100 are 53, 59, 61, 67, 71, 73, 79, 83, 89 and 97. Add 6 to each one and check whether the result is also in the list. 53 + 6 = 59, 61 + 6 = 67, 67 + 6 = 73, 73 + 6 = 79 and 83 + 6 = 89 are all primes. But 59 + 6 = 65, 71 + 6 = 77, 79 + 6 = 85 and 89 + 6 = 95 are not primes, and 97 + 6 is more than 100. So the pairs (m, n) are (59, 53), (67, 61), (73, 67), (79, 73) and (89, 83), which makes 5 pairs.
+
+Q 5 | alg | Equations & Expressions
+How many terms are there in the following product?
+(a₁ + a₂ + a₃)(b₁ + b₂ + b₃ + b₄)(c₁ + c₂ + c₃ + c₄ + c₅)
+(1) 15
+(2) 30
+(3) 45
+(4) 60
+= 4
+~ When the brackets are multiplied, every term of the product is formed by taking one term from each bracket. There are 3 choices from the first bracket, 4 choices from the second and 5 choices from the third. All the letters are different, so no two products are like terms and nothing can be combined or cancelled. Therefore the number of terms is 3 × 4 × 5 = 60. The value 15 would come from multiplying only the first and third brackets, 3 × 5, and leaving out the second.
+
+Q 6 | ari | Number System
+What is the remainder when 27^27 − 15^27 is divided by 6?
+(1) 0
+(2) 1
+(3) 3
+(4) 4
+= 1
+~ The expression x^n − y^n is always divisible by x − y when n is a positive whole number. Here x = 27, y = 15 and n = 27, so 27^27 − 15^27 is divisible by 27 − 15 = 12. A number divisible by 12 is also divisible by 6, so the remainder is 0. We can check this another way: both 27 and 15 leave remainder 3 when divided by 6, and every power of 3 also leaves remainder 3 when divided by 6. So the difference leaves 3 − 3 = 0.
+
+Q 7 | alg | Equations & Expressions
+If a + b + c = 0, then which of the following are correct?
+1. a^3 + b^3 + c^3 = 3abc
+2. a^2 + b^2 + c^2 = −2(ab + bc + ca)
+3. a^3 + b^3 + c^3 = −3ab(a + b)
+Select the correct answer using the code given below.
+(1) 1 and 2 only
+(2) 2 and 3 only
+(3) 1 and 3 only
+(4) 1, 2 and 3
+= 4
+~ Statement 1: a^3 + b^3 + c^3 − 3abc = (a + b + c)(a^2 + b^2 + c^2 − ab − bc − ca). With a + b + c = 0 the right side is 0, so a^3 + b^3 + c^3 = 3abc. It is correct. Statement 2: squaring a + b + c = 0 gives a^2 + b^2 + c^2 + 2(ab + bc + ca) = 0, so a^2 + b^2 + c^2 = −2(ab + bc + ca). It is correct. Statement 3: from a + b + c = 0 we get c = −(a + b). Putting this in 3abc gives −3ab(a + b), so it is also correct. Hence 1, 2 and 3 are all correct.
+
+Q 8 | alg | Equations & Expressions
+If p = [√(3q + 2) + √(3q − 2)]/[√(3q + 2) − √(3q − 2)], then what is the value of p^2 − 3pq + 2?
+(1) 0
+(2) 1
+(3) 2
+(4) 3
+= 2
+~ Rationalise the denominator by multiplying the top and bottom by √(3q + 2) + √(3q − 2). The denominator becomes (3q + 2) − (3q − 2) = 4, and the numerator becomes 6q + 2√(9q^2 − 4). So p = [3q + √(9q^2 − 4)]/2. In the same way 1/p = [3q − √(9q^2 − 4)]/2. Adding the two, p + 1/p = 3q. Multiply by p: p^2 + 1 = 3pq, so p^2 − 3pq = −1. Therefore p^2 − 3pq + 2 = −1 + 2 = 1.
+
+Q 9 | ari | Number System
+What is the unit digit in the expansion of 67^32?
+(1) 1
+(2) 3
+(3) 7
+(4) 9
+= 1
+~ The unit digit of a power depends only on the unit digit of the base, so we look at the powers of 7. 7^1 ends in 7, 7^2 = 49 ends in 9, 7^3 = 343 ends in 3 and 7^4 = 2401 ends in 1. After this the unit digits repeat in the cycle 7, 9, 3, 1 of length 4. Divide the power by 4: 32 = 4 × 8, with remainder 0. So 67^32 has the last digit of the cycle, the same as 7^4, which is 1.
+
+Q 10 | alg | Equations & Expressions
+What is the value of x, if
+[b + √(b^2 − 2bx)]/[b − √(b^2 − 2bx)] = a?
+(1) ab/(a + b)
+(2) 2ab/(a + 1)
+(3) 2ab/(a + 1)^2
+(4) ab/(a + b)^2
+= 3
+~ Use componendo and dividendo on the given equation. This gives b/√(b^2 − 2bx) = (a + 1)/(a − 1). Square both sides and turn them over: (b^2 − 2bx)/b^2 = (a − 1)^2/(a + 1)^2. The left side is 1 − 2x/b, so 2x/b = 1 − (a − 1)^2/(a + 1)^2 = [(a + 1)^2 − (a − 1)^2]/(a + 1)^2 = 4a/(a + 1)^2. Therefore x = 2ab/(a + 1)^2. As a check, a = 1 needs the root to be zero, so b = 2x, and the formula gives x = 2b/4 = b/2, which agrees.
+
+Q 11 | alg | Polynomials & Quadratics
+The expression
+[(x^3 − 1)(x^2 − 9x + 14)]/[(x^2 + x + 1)(x^2 − 8x + 7)]
+simplifies to
+(1) (x − 1)
+(2) (x − 2)
+(3) (x − 7)
+(4) (x + 2)
+= 2
+~ Factorise each part. By the difference of cubes, x^3 − 1 = (x − 1)(x^2 + x + 1). Next, x^2 − 9x + 14 = (x − 2)(x − 7), because 2 + 7 = 9 and 2 × 7 = 14. Also x^2 − 8x + 7 = (x − 1)(x − 7). So the expression is [(x − 1)(x^2 + x + 1)(x − 2)(x − 7)]/[(x^2 + x + 1)(x − 1)(x − 7)]. Cancel the common factors x^2 + x + 1, x − 1 and x − 7. What remains is (x − 2). Check with x = 0: (−1 × 14)/(1 × 7) = −2, which equals 0 − 2.
+
+Q 12 | alg | Equations & Expressions
+What should be added to 1/[(x − 2)(x − 4)] to get (2x − 5)/[(x^2 − 5x + 6)(x − 4)]?
+(1) 1/(x^2 − 7x + 12)
+(2) 1/(x^2 + 7x + 12)
+(3) 1/(x^2 − 7x − 12)
+(4) 1/(x^2 + 7x − 12)
+= 1
+~ The number to be added is the second expression minus the first. Since x^2 − 5x + 6 = (x − 2)(x − 3), the second expression is (2x − 5)/[(x − 2)(x − 3)(x − 4)]. Write the first with the same denominator: (x − 3)/[(x − 2)(x − 3)(x − 4)]. Subtract the numerators: (2x − 5) − (x − 3) = x − 2. So the required expression is (x − 2)/[(x − 2)(x − 3)(x − 4)] = 1/[(x − 3)(x − 4)]. Multiplying out, (x − 3)(x − 4) = x^2 − 7x + 12, so the answer is 1/(x^2 − 7x + 12).
+
+Q 13 | alg | Equations & Expressions
+If x/a + y/b = a + b and x/a^2 + y/b^2 = 2, then what is x/a^2 − y/b^2 equal to?
+(1) −2
+(2) −1
+(3) 0
+(4) 1
+= 3
+~ Let u = x/a^2 and v = y/b^2. Then x/a = au and y/b = bv, so the two equations become au + bv = a + b and u + v = 2. Put v = 2 − u in the first equation: au + 2b − bu = a + b, so (a − b)u = a − b. When a and b are different, u = 1, and then v = 2 − 1 = 1. This means x = a^2 and y = b^2. Therefore x/a^2 − y/b^2 = u − v = 1 − 1 = 0.
+
+Q 14 | alg | Polynomials & Quadratics
+If (x − k) is the HCF of x^2 + ax + b and x^2 + cx + d, then what is the value of k?
+(1) (d − b)/(c − a)
+(2) (d − b)/(a − c)
+(3) (d + b)/(c + a)
+(4) (d − b)/(c + a)
+= 2
+~ If (x − k) is the HCF, it divides both polynomials. By the factor theorem, both become zero at x = k. So k^2 + ak + b = 0 and k^2 + ck + d = 0. Subtract the second equation from the first: (a − c)k + (b − d) = 0. This gives (a − c)k = d − b, so k = (d − b)/(a − c). Check with x^2 − 3x + 2 and x^2 − 4x + 3, whose HCF is x − 1: (3 − 2)/(−3 + 4) = 1, which is right. The first option has the opposite sign and would give −1.
+
+Q 15 | ari | Ratio, Time & Work
+Consider the following statements:
+1. If x is directly proportional to z and y is directly proportional to z, then (x^2 − y^2) is directly proportional to z^2.
+2. If x is inversely proportional to z and y is inversely proportional to z, then (xy) is inversely proportional to z^2.
+Which of the above statements is/are correct?
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 3
+~ Statement 1: if x and y are directly proportional to z, then x = mz and y = nz, where m and n are constants. So x^2 − y^2 = m^2z^2 − n^2z^2 = (m^2 − n^2)z^2. As m^2 − n^2 is a constant, x^2 − y^2 is directly proportional to z^2, and the statement is correct. Statement 2: if x and y are inversely proportional to z, then x = m/z and y = n/z. So xy = mn/z^2, where mn is a constant. This means xy is inversely proportional to z^2, and this statement is also correct. Hence both 1 and 2 are correct.
+
+Q 16 | alg | Polynomials & Quadratics
+What is the HCF of x^3 − 19x + 30 and x^2 − 5x + 6?
+(1) (x + 2)(x − 3)
+(2) (x − 2)(x + 3)
+(3) (x + 2)(x − 1)
+(4) (x − 3)(x − 2)
+= 4
+~ First factorise the smaller polynomial: x^2 − 5x + 6 = (x − 2)(x − 3). Now test these factors in x^3 − 19x + 30. At x = 2 the value is 8 − 38 + 30 = 0, so (x − 2) is a factor. At x = 3 the value is 27 − 57 + 30 = 0, so (x − 3) is also a factor. In full, x^3 − 19x + 30 = (x − 2)(x − 3)(x + 5). The factors common to both polynomials are (x − 2) and (x − 3), so the HCF is (x − 3)(x − 2).
+
+Q 17 | alg | Equations & Expressions
+What is
+8x/(1 − x^4) − 4x/(x^2 + 1) + (x + 1)/(x − 1) − (x − 1)/(x + 1)
+equal to?
+(1) 0
+(2) 1
+(3) 2
+(4) 4
+= 1
+~ Start with the last two terms: (x + 1)/(x − 1) − (x − 1)/(x + 1) = [(x + 1)^2 − (x − 1)^2]/(x^2 − 1) = 4x/(x^2 − 1). Now subtract the second term: 4x/(x^2 − 1) − 4x/(x^2 + 1) = 4x[(x^2 + 1) − (x^2 − 1)]/(x^4 − 1) = 8x/(x^4 − 1). The first term is 8x/(1 − x^4), which is the same as −8x/(x^4 − 1). Adding them gives 8x/(x^4 − 1) − 8x/(x^4 − 1) = 0. A quick check with x = 0 also gives 0 − 0 − 1 + 1 = 0.
+
+Q 18 | alg | Equations & Expressions
+For what integral value of x is
+12/(7 − 6/(7 − 3/(5 − x))) = x?
+(1) 4
+(2) 3
+(3) 2
+(4) 1
+= 3
+~ The quickest way is to test the options, working from the innermost fraction outwards. For x = 2: 3/(5 − 2) = 1, then 7 − 1 = 6, then 6/6 = 1, then 7 − 1 = 6, and finally 12/6 = 2, which is equal to x. So x = 2 satisfies the equation. The others fail. For x = 4: 3/1 = 3, 7 − 3 = 4, 6/4 = 1.5, 7 − 1.5 = 5.5 and 12/5.5 is about 2.18, not 4. For x = 3 the left side is about 2.03, and for x = 1 it is about 1.99, so neither is equal to x.
+
+Q 19 | alg | Polynomials & Quadratics
+If x(x − 1)(x − 2)(x − 3) + 1 = k^2, then which one of the following is a possible expression for k?
+(1) x^2 − 3x + 1
+(2) x^2 − 3x − 1
+(3) x^2 + 3x − 1
+(4) x^2 − 2x − 1
+= 1
+~ Pair the first factor with the last and the two middle ones together: x(x − 3) = x^2 − 3x and (x − 1)(x − 2) = x^2 − 3x + 2. Let t = x^2 − 3x. The left side becomes t(t + 2) + 1 = t^2 + 2t + 1 = (t + 1)^2. So k^2 = (x^2 − 3x + 1)^2, and k can be x^2 − 3x + 1. Check with x = 4: 4 × 3 × 2 × 1 + 1 = 25, and 16 − 12 + 1 = 5, whose square is 25. The other options give 3, 27 and 7 at x = 4, so they are wrong.
+
+Q 20 | alg | Equations & Expressions
+What is
+1/[bc(a − b)(a − c)] + 1/[ca(b − c)(b − a)] + 1/[ab(c − a)(c − b)]
+equal to?
+(1) a + b + c
+(2) 3
+(3) ab + bc + ca
+(4) 0
+= 4
+~ Bring all three fractions to the common denominator abc(a − b)(b − c)(c − a). In the first, (a − c) = −(c − a), so its numerator is −a(b − c). In the second, (b − a) = −(a − b), so its numerator is −b(c − a). In the third, (c − b) = −(b − c), so its numerator is −c(a − b). The sum of the numerators is −[ab − ac + bc − ab + ac − bc] = 0. So the whole expression is 0. Check with a = 1, b = 2, c = 3: 1/12 − 1/3 + 1/4 = 0.
+
+Q 21 | alg | Polynomials & Quadratics
+For how many real values of k is 6kx^2 + 12kx − 24x + 16 a perfect square for every integer x?
+(1) Zero
+(2) One
+(3) Two
+(4) Four
+= 3
+~ Write the expression as 6kx^2 + (12k − 24)x + 16. A quadratic is a perfect square when its discriminant is zero. So (12k − 24)^2 − 4 × 6k × 16 = 0, that is 144(k − 2)^2 = 384k. Dividing by 48 gives 3(k − 2)^2 = 8k, or 3k^2 − 20k + 12 = 0. This factorises as (3k − 2)(k − 6) = 0, so k = 6 or k = 2/3. For k = 6 the expression is 36x^2 + 48x + 16 = (6x + 4)^2. For k = 2/3 it is 4x^2 − 16x + 16 = (2x − 4)^2. Both are squares of integers for every integer x, so there are two values.
+
+Q 22 | alg | Equations & Expressions
+If x + 1/x = 5/2, then what is x^4 − 1/x^4 equal to?
+(1) 195/16
+(2) 255/16
+(3) 625/16
+(4) 0
+= 2
+~ Multiply x + 1/x = 5/2 by 2x to get 2x^2 − 5x + 2 = 0, or (2x − 1)(x − 2) = 0. So x = 2 or x = 1/2. With x = 2, x^4 − 1/x^4 = 16 − 1/16 = 255/16, which is one of the options. With x = 1/2 the value is −255/16, which is not given, so we take x = 2. The same result comes from identities: x − 1/x = 3/2, x^2 − 1/x^2 = 5/2 × 3/2 = 15/4, x^2 + 1/x^2 = 25/4 − 2 = 17/4, and the product 15/4 × 17/4 = 255/16.
+
+Q 23 | alg | Polynomials & Quadratics
+If the equation 4x^2 − 2kx + 3k = 0 has equal roots, then what are the values of k?
+(1) 4, 12
+(2) 4, 8
+(3) 0, 12
+(4) 0, 8
+= 3
+~ A quadratic equation Ax^2 + Bx + C = 0 has equal roots when its discriminant B^2 − 4AC is zero. Here A = 4, B = −2k and C = 3k. So (−2k)^2 − 4 × 4 × 3k = 0, that is 4k^2 − 48k = 0, or 4k(k − 12) = 0. Therefore k = 0 or k = 12. Check: for k = 0 the equation is 4x^2 = 0, with both roots 0. For k = 12 it is 4x^2 − 24x + 36 = 4(x − 3)^2 = 0, with both roots 3. The values 4 and 8 do not make the discriminant zero.
+
+Q 24 | alg | Polynomials & Quadratics
+If the sum as well as the product of the roots of the equation px^2 − 6x + q = 0 is 6, then what is (p + q) equal to?
+(1) 8
+(2) 7
+(3) 6
+(4) 5
+= 2
+~ For the equation Ax^2 + Bx + C = 0, the sum of the roots is −B/A and the product of the roots is C/A. In px^2 − 6x + q = 0 the sum is 6/p and the product is q/p. The sum is 6, so 6/p = 6 and p = 1. The product is also 6, so q/p = 6 and q = 6 × 1 = 6. Therefore p + q = 1 + 6 = 7. The option 6 is only the value of q, not of p + q.
+
+Q 25 | alg | Polynomials & Quadratics
+4x^3 + 12x^2 − x − 3 is divisible by
+(1) (2x + 1) only
+(2) (2x − 1) only
+(3) Both (2x + 1) and (2x − 1)
+(4) Neither (2x + 1) nor (2x − 1)
+= 3
+~ Factorise by grouping the terms in pairs: 4x^3 + 12x^2 − x − 3 = 4x^2(x + 3) − 1(x + 3) = (x + 3)(4x^2 − 1). Now 4x^2 − 1 is a difference of two squares, so it equals (2x + 1)(2x − 1). The full factorisation is (x + 3)(2x + 1)(2x − 1), so the polynomial is divisible by both (2x + 1) and (2x − 1). The factor theorem confirms this: at x = 1/2 the value is 1/2 + 3 − 1/2 − 3 = 0, and at x = −1/2 it is −1/2 + 3 + 1/2 − 3 = 0.
+
+Q 26 | ari | Number System
+Which one of the following fractions will have minimum change in its value if 3 is added to both the numerator and the denominator of all the fractions?
+(1) 2/3
+(2) 3/4
+(3) 4/5
+(4) 5/6
+= 4
+~ Add 3 to the top and bottom of each fraction and find the change. 2/3 becomes 5/6, a change of 5/6 − 2/3 = 1/6, about 0.167. 3/4 becomes 6/7, a change of 6/7 − 3/4 = 3/28, about 0.107. 4/5 becomes 7/8, a change of 7/8 − 4/5 = 3/40 = 0.075. 5/6 becomes 8/9, a change of 8/9 − 5/6 = 1/18, about 0.056. The smallest change is 1/18, so the answer is 5/6. In general, among these fractions, the closer the fraction is to 1, the less it changes.
+
+Q 27 | ari | Averages & Mixtures
+Let the average score of a class of boys and girls in an examination be p. The ratio of boys and girls in the class is 3 : 1. If the average score of the boys is (p + 1), then what is the average score of the girls?
+(1) (p − 1)
+(2) (p − 2)
+(3) (p − 3)
+(4) p
+= 3
+~ Let there be 3n boys and n girls, so the class has 4n students. The total score of the class is 4n × p = 4np. The total score of the boys is 3n(p + 1) = 3np + 3n. So the total score of the girls is 4np − 3np − 3n = np − 3n = n(p − 3). Dividing by the n girls, their average is p − 3. Another way to see it: each group of 3 boys is 3 marks above the class average in all, so the one girl with them must be 3 marks below it.
+
+Q 28 | ari | Ratio, Time & Work
+The incomes of A, B and C are in the ratio 7 : 9 : 12 and their expenditures are in the ratio 8 : 9 : 15. If A's saving is one-fourth of his income, then the ratio of savings of A, B and C is
+(1) 56 : 99 : 69
+(2) 99 : 56 : 69
+(3) 69 : 56 : 99
+(4) 99 : 69 : 56
+= 1
+~ Let the incomes be 7x, 9x, 12x and the expenditures 8y, 9y, 15y. A saves one-fourth of his income, so he spends three-fourths of it: 8y = (3/4) × 7x = 21x/4, which gives y = 21x/32. Now find each saving. A saves 7x/4 = 56x/32. B saves 9x − 9 × 21x/32 = (288x − 189x)/32 = 99x/32. C saves 12x − 15 × 21x/32 = (384x − 315x)/32 = 69x/32. So the savings of A, B and C are in the ratio 56 : 99 : 69. The other options use the same three numbers in the wrong order.
+
+Q 29 | ari | Speed & Distance
+A train 200 m long passes a platform 100 m long in 10 seconds. What is the speed of the train?
+(1) 40 m/s
+(2) 30 m/s
+(3) 25 m/s
+(4) 20 m/s
+= 2
+~ A train has passed a platform completely only when its last coach leaves the far end. So the distance it covers is its own length plus the length of the platform: 200 + 100 = 300 m. The time taken is 10 seconds. Speed = distance ÷ time = 300 ÷ 10 = 30 m/s. If you use only the length of the train, you get 200 ÷ 10 = 20 m/s, which is the common mistake given in the last option.
+
+Q 30 | alg | Equations & Expressions
+If 1/(1×2) + 1/(2×3) + 1/(3×4) + ... + 1/(n(n + 1)) = 99/100, then what is the value of n?
+(1) 98
+(2) 99
+(3) 100
+(4) 101
+= 2
+~ Each term can be split into a difference: 1/(k(k + 1)) = 1/k − 1/(k + 1). So the sum becomes (1 − 1/2) + (1/2 − 1/3) + (1/3 − 1/4) + ... + (1/n − 1/(n + 1)). All the middle terms cancel and only the first and the last remain, so the sum is 1 − 1/(n + 1) = n/(n + 1). We are given n/(n + 1) = 99/100, so n = 99. Check: with n = 99 the last term is 1/(99 × 100), and the sum is 1 − 1/100 = 99/100.
+
+Q 31 | ari | Percentage, Profit & Interest
+A trader gives successive discounts of 20%, 10% and 5% respectively. What is the overall discount?
+(1) 30%
+(2) 31.6%
+(3) 32.8%
+(4) 35%
+= 2
+~ Take the marked price as ₹100. After a 20% discount the price is ₹80. The next discount of 10% is taken on ₹80, so the price becomes 80 × 0.90 = ₹72. The third discount of 5% is taken on ₹72, so the final price is 72 × 0.95 = ₹68.40. The total reduction is 100 − 68.40 = ₹31.60, which means an overall discount of 31.6%. Simply adding 20 + 10 + 5 = 35% is wrong, because each later discount works on an already reduced price.
+
+Q 32 | ari | Percentage, Profit & Interest
+A sum of money was invested at simple interest at a certain rate for 5 years. Had it been invested at a 5% higher rate, it would have fetched ₹500 more. What was the principal amount?
+(1) ₹2,000
+(2) ₹1,800
+(3) ₹1,600
+(4) ₹1,200
+= 1
+~ Simple interest = P × R × T/100. The principal and the time stay the same, so the extra interest comes only from the extra 5% rate. Extra interest = P × 5 × 5/100 = P/4. This is given as ₹500, so P/4 = 500 and P = ₹2,000. The original rate is not needed at all. Check: 5% of ₹2,000 is ₹100 a year, and in 5 years this gives ₹500 more, as stated in the question.
+
+Q 33 | ari | Percentage, Profit & Interest
+The difference between the compound interest (compounded annually) and the simple interest on a certain sum of money at 12% per annum for 2 years is ₹72. What is the principal amount?
+(1) ₹6,500
+(2) ₹6,000
+(3) ₹5,500
+(4) ₹5,000
+= 4
+~ For 2 years the difference between compound interest and simple interest is the interest on the first year's interest, that is P × (R/100)^2. Here R = 12, so the difference is P × (0.12)^2 = 0.0144P. Given 0.0144P = 72, P = 72 ÷ 0.0144 = ₹5,000. Check: on ₹5,000 the simple interest for 2 years is ₹1,200. The compound interest is 600 in the first year and 12% of 5,600 = 672 in the second year, total ₹1,272. The difference is ₹72.
+
+Q 34 | ari | Speed & Distance
+A train travels 600 km in 5 hours and the next 900 km in 10 hours. What is the average speed of the train?
+(1) 80 km/hr
+(2) 90 km/hr
+(3) 100 km/hr
+(4) 120 km/hr
+= 3
+~ Average speed = total distance ÷ total time. The total distance is 600 + 900 = 1500 km and the total time is 5 + 10 = 15 hours. So the average speed is 1500 ÷ 15 = 100 km/hr. The speeds in the two parts are 120 km/hr and 90 km/hr. Their simple average, 105 km/hr, is not the correct average speed, because the train ran for a longer time at the lower speed. Always use total distance and total time.
+
+Q 35 | ari | Speed & Distance
+Walking at 4/5th of his usual speed, a man is 12 minutes late for his office. What is the usual time taken by him to cover that distance?
+(1) 48 minutes
+(2) 50 minutes
+(3) 54 minutes
+(4) 60 minutes
+= 1
+~ For a fixed distance, time is inversely proportional to speed. When the speed becomes 4/5 of the usual speed, the time becomes 5/4 of the usual time. Let the usual time be T minutes. The extra time is 5T/4 − T = T/4. The man is 12 minutes late, so T/4 = 12 and T = 48 minutes. Check: at the slower speed he takes 48 × 5/4 = 60 minutes, which is 12 minutes more than 48. The option 60 minutes is the time taken at the slower speed, not the usual time.
+
+Q 36 | ari | Percentage, Profit & Interest
+The cost price of 100 mangoes is equal to the selling price of 80 mangoes. What is the profit percentage?
+(1) 16%
+(2) 20%
+(3) 24%
+(4) 25%
+= 4
+~ Let the cost price of one mango be ₹1. Then the cost price of 100 mangoes is ₹100, and this is the selling price of 80 mangoes. So the selling price of one mango is 100 ÷ 80 = ₹1.25. The profit on one mango is ₹0.25 on a cost of ₹1, that is 25%. Short method: profit % = (100 − 80)/80 × 100 = 25%. The answer 20% comes if you divide by 100 instead of 80, which is a common mistake.
+
+Q 37 | ari | Percentage, Profit & Interest
+X sells his goods 25% cheaper than Y and 25% dearer than Z. How much percentage is Z's goods cheaper than Y?
+(1) 100/3 %
+(2) 40%
+(3) 50%
+(4) 200/3 %
+= 2
+~ Let Y's price be ₹100. X sells 25% cheaper than Y, so X's price is ₹75. X's price is also 25% dearer than Z's price, so 75 = 1.25 × Z, which gives Z = 75 ÷ 1.25 = ₹60. Z's price is therefore 100 − 60 = ₹40 less than Y's price of ₹100, so Z's goods are 40% cheaper than Y's. Adding 25% and 25% to get 50% is wrong, because the two percentages are taken on different prices.
+
+Q 38 | ari | Averages & Mixtures
+In a mixture of 80 litres of a liquid and water, 25% of the mixture is the liquid. How much water should be added to the mixture so that the liquid becomes 20% of the mixture?
+(1) 15 litres
+(2) 20 litres
+(3) 24 litres
+(4) 25 litres
+= 2
+~ The quantity of the liquid in the mixture is 25% of 80 = 20 litres, and the water is 60 litres. Only water is added, so the liquid stays at 20 litres. In the new mixture these 20 litres must be 20% of the total. So the new total = 20 ÷ 0.20 = 100 litres. Water to be added = 100 − 80 = 20 litres. Check: the new mixture has 20 litres of liquid and 80 litres of water, and 20 out of 100 is 20%.
+
+Q 39 | ari | Ratio, Time & Work
+If 20 persons can clean 20 floors in 20 days, then in how many days can 16 persons clean 16 floors?
+(1) 25 days
+(2) 24 days
+(3) 20 days
+(4) 16 days
+= 3
+~ Use the rule (persons × days)/work = constant. In the first case it is (20 × 20)/20 = 20 person-days for one floor. So 16 floors need 16 × 20 = 320 person-days. With 16 persons the time is 320 ÷ 16 = 20 days. We can also see it this way: one person cleans one floor in 20 days, so when the number of persons equals the number of floors, each person cleans one floor and the time is always 20 days. The option 16 days only follows the pattern of the numbers and is wrong.
+
+Q 40 | ari | Ratio, Time & Work
+Let the work done by (x − 1) men in (x + 1) days be y. Let the work done by (x + 2) men in (x − 1) days be z. If y : z = 9 : 10, then what is the value of x?
+(1) 8
+(2) 9
+(3) 10
+(4) 12
+= 1
+~ Work done is proportional to men × days. So y : z = (x − 1)(x + 1) : (x + 2)(x − 1). The factor (x − 1) is common and cancels, since x cannot be 1. This leaves (x + 1)/(x + 2) = 9/10. Cross-multiplying, 10x + 10 = 9x + 18, so x = 8. Check: 7 men in 9 days do 63 units of work, and 10 men in 7 days do 70 units. The ratio 63 : 70 is 9 : 10, as given in the question.
+
+Q 41 | alg | Sets, Logarithms & Inequalities
+What is log₁₀ 31.25 equal to?
+(1) 3 − 5 log₁₀ 2
+(2) 3 − 2 log₁₀ 2
+(3) 5 − 5 log₁₀ 2
+(4) 5 − 3 log₁₀ 2
+= 1
+~ Write 31.25 as a fraction with powers of 10 and 2: 31.25 = 1000/32, because 32 × 31.25 = 1000. Here 1000 = 10^3 and 32 = 2^5. So log₁₀ 31.25 = log₁₀ 10^3 − log₁₀ 2^5 = 3 − 5 log₁₀ 2. Check with log₁₀ 2 ≈ 0.3010: 3 − 1.505 = 1.495, which is right for a number a little less than 31.62 = 10^1.5. The other options give 2.398, 3.495 and 4.097, all too large, because the log of a number between 10 and 100 lies between 1 and 2.
+
+Q 42 | ari | Number System
+What is the square root of 15 − 4√14?
+(1) 2√2 − √7
+(2) 3√2 − 2√7
+(3) √15 − √7
+(4) √5 − √3
+= 1
+~ Try to write the number as (a − b)^2 = a^2 + b^2 − 2ab. Here 4√14 = 2 × 2√14 = 2 × √56, so we need two numbers whose sum is 15 and product is 56. These are 8 and 7. So 15 − 4√14 = 8 + 7 − 2 × √8 × √7 = (√8 − √7)^2. The square root is √8 − √7 = 2√2 − √7, which is positive because 8 is greater than 7. Option 2 fails because its square is 18 + 28 − 12√14, option 3 gives 22 − 2√105, and option 4 gives 8 − 2√15.
+
+Q 43 | alg | Equations & Expressions
+The sum of the reciprocals of two alternate natural numbers is 7/24. What is the sum of the numbers?
+(1) 12
+(2) 13
+(3) 14
+(4) 16
+= 3
+~ Alternate natural numbers differ by 2, so let them be n and n + 2. Then 1/n + 1/(n + 2) = 7/24, that is (2n + 2)/(n(n + 2)) = 7/24. Cross-multiplying, 48n + 48 = 7n^2 + 14n, or 7n^2 − 34n − 48 = 0. This factorises as (n − 6)(7n + 8) = 0. Since n is a natural number, n = 6. The numbers are 6 and 8 and their sum is 14. Check: 1/6 + 1/8 = 4/24 + 3/24 = 7/24. The pairs for sums 12 and 16, namely 5, 7 and 7, 9, give 12/35 and 16/63, which do not fit.
+
+Q 44 | ari | Number System
+If n is any natural number, then 5^(2n) − 1 is always divisible by how many natural numbers?
+(1) One
+(2) Four
+(3) Six
+(4) Eight
+= 4
+~ 5^(2n) − 1 = 25^n − 1. For every natural number n, 25^n − 1 is divisible by 25 − 1 = 24. When n = 1 the value is exactly 24, so a number that divides the expression for every n must be a divisor of 24. The divisors of 24 are 1, 2, 3, 4, 6, 8, 12 and 24, which makes eight numbers. By formula, 24 = 2^3 × 3^1, so the number of divisors is (3 + 1)(1 + 1) = 8. Hence the expression is always divisible by eight natural numbers.
+
+Q 45 | alg | Sets, Logarithms & Inequalities
+If 5^(x − 3) = 8, then what is x equal to?
+(1) 3/(1 − log₁₀ 2)
+(2) 3/(1 + log₁₀ 2)
+(3) 2/(1 − log₁₀ 2)
+(4) 5/(1 − log₁₀ 2)
+= 1
+~ Take log to the base 10 on both sides: (x − 3) log 5 = log 8 = 3 log 2. Also log 5 = log (10/2) = 1 − log 2. So x − 3 = 3 log 2/(1 − log 2). Then x = 3 + 3 log 2/(1 − log 2) = (3 − 3 log 2 + 3 log 2)/(1 − log 2) = 3/(1 − log 2). Check with log 2 ≈ 0.301: x ≈ 3/0.699 ≈ 4.29, and 5^1.29 is about 8, so it fits. The other options give about 2.31, 2.86 and 7.15, which do not satisfy the equation.
+
+Q 46 | trg | Ratios & Identities
+What is the least value of 3 sin^2 θ + 4 cos^2 θ?
+(1) 5
+(2) 4
+(3) 3
+(4) 2
+= 3
+~ Write 4 cos^2 θ as 3 cos^2 θ + cos^2 θ. Then 3 sin^2 θ + 4 cos^2 θ = 3(sin^2 θ + cos^2 θ) + cos^2 θ = 3 + cos^2 θ. The square cos^2 θ lies between 0 and 1, so the expression lies between 3 and 4. Its least value is 3, reached when cos θ = 0, for example at θ = 90°. Its greatest value is 4, reached when θ = 0°. The value 5 is the greatest value of 3 sin θ + 4 cos θ without the squares, so it should not be confused with this question.
+
+Q 47 | trg | Ratios & Identities
+If sin θ cos θ = k, where 0 ≤ θ ≤ π/2, then which one of the following is correct?
+(1) 0 ≤ k ≤ 1
+(2) 0 ≤ k ≤ 0.5 only
+(3) 0.5 ≤ k ≤ 1 only
+(4) 0 < k < 1
+= 2
+~ Use the identity sin 2θ = 2 sin θ cos θ. So k = sin θ cos θ = (1/2) sin 2θ. When θ goes from 0 to π/2, the angle 2θ goes from 0 to π, and sin 2θ takes all values from 0 to 1. Therefore k takes all values from 0 to 1/2, that is 0 ≤ k ≤ 0.5. The value 0 comes at θ = 0 and θ = π/2, and the greatest value 0.5 comes at θ = π/4, where both sin θ and cos θ are 1/√2. So k can never be more than 0.5.
+
+Q 48 | trg | Ratios & Identities
+If p = sin^2 θ + cos^4 θ for 0 ≤ θ ≤ π/2, then consider the following statements:
+1. p can be less than 3/4.
+2. p can be more than 1.
+Which of the above statements is/are correct?
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 4
+~ Put c = cos^2 θ, so c lies between 0 and 1. Then p = 1 − c + c^2 = (c − 1/2)^2 + 3/4. A square is never negative, so p is never less than 3/4; the least value 3/4 comes at c = 1/2, that is θ = 45°. So statement 1 is wrong. Also p = 1 − c(1 − c), and c(1 − c) is never negative when c lies between 0 and 1, so p is never more than 1; it equals 1 at θ = 0° and θ = 90°. So statement 2 is also wrong. Hence 3/4 ≤ p ≤ 1 and neither statement is correct.
+
+Q 50 | trg | Ratios & Identities
+If the equation x^2 + y^2 − 2xy sin^2 θ = 0 contains real solution for x and y, then
+(1) x = y
+(2) x = −y
+(3) x = 2y
+(4) 2x = y
+= 1
+~ Treat the equation as a quadratic in x: x^2 − (2y sin^2 θ)x + y^2 = 0. For real x the discriminant must not be negative: 4y^2 sin^4 θ − 4y^2 ≥ 0, so sin^4 θ ≥ 1 when y is not 0. But sin^4 θ can never be more than 1, so sin^2 θ = 1. Putting this in the equation gives x^2 + y^2 − 2xy = 0, that is (x − y)^2 = 0, so x = y. The choice x = −y would need sin^2 θ = −1, and x = 2y or 2x = y would need sin^2 θ = 5/4, all of which are impossible.
+
+Q 51 | trg | Ratios & Identities
+Consider the following inequalities:
+1. sin 1° < cos 57°
+2. cos 60° > sin 57°
+Which of the above is/are correct?
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 1
+~ Change both sides to the same ratio using cos A = sin (90° − A). For the first, cos 57° = sin 33°. Between 0° and 90° the sine increases with the angle, so sin 1° < sin 33°, and inequality 1 is correct. For the second, cos 60° = sin 30° = 0.5. Since 30° is less than 57°, sin 30° < sin 57°, so cos 60° is less than sin 57° (which is about 0.84). Inequality 2 says the opposite, so it is wrong. Only inequality 1 is correct.
+
+Q 52 | trg | Ratios & Identities
+If p = sec θ − tan θ and q = cosec θ + cot θ, then what is p + q(p − 1) equal to?
+(1) −1
+(2) 0
+(3) 1
+(4) 2
+= 1
+~ Write s = sin θ and c = cos θ. Then p = (1 − s)/c and q = (1 + c)/s. We need p + pq − q. First, pq = (1 − s)(1 + c)/(sc) = (1 + c − s − sc)/(sc). Next, p − q = [s(1 − s) − c(1 + c)]/(sc) = [s − c − (s^2 + c^2)]/(sc) = (s − c − 1)/(sc). Adding the two, the numerator is 1 + c − s − sc + s − c − 1 = −sc. So the value is −sc/(sc) = −1. Check with θ = 45°: p = √2 − 1, q = √2 + 1, pq = 1 and p − q = −2, giving 1 − 2 = −1.
+
+Q 53 | trg | Ratios & Identities
+If cosec θ − cot θ = m, then what is cosec θ equal to?
+(1) m + 1/m
+(2) m − 1/m
+(3) m/2 + 2/m
+(4) m/2 + 1/(2m)
+= 4
+~ Use the identity cosec^2 θ − cot^2 θ = 1, which factorises as (cosec θ − cot θ)(cosec θ + cot θ) = 1. Since cosec θ − cot θ = m, we get cosec θ + cot θ = 1/m. Adding the two equations, 2 cosec θ = m + 1/m, so cosec θ = m/2 + 1/(2m). Check with θ = 90°: cosec θ = 1 and cot θ = 0, so m = 1, and the formula gives 1/2 + 1/2 = 1, which is right. Option 1 gives 2, option 2 gives 0 and option 3 gives 2.5 for the same angle, so they are wrong.
+
+Q 54 | trg | Ratios & Identities
+Let ABC be a triangle right angled at C, then what is tan A + tan B equal to?
+(1) a/(bc)
+(2) a^2/(bc)
+(3) b^2/(ca)
+(4) c^2/(ab)
+= 4
+~ In a triangle, side a is opposite angle A, side b is opposite angle B and side c is opposite angle C. Since C is the right angle, c is the hypotenuse. So tan A = opposite/adjacent = a/b and tan B = b/a. Adding, tan A + tan B = a/b + b/a = (a^2 + b^2)/(ab). By Pythagoras' theorem a^2 + b^2 = c^2. Hence tan A + tan B = c^2/(ab).
+
+Q 55 | trg | Ratios & Identities
+Let cos α + cos β = 2 and sin α + sin β = 0, where 0 ≤ α ≤ 90°, 0 ≤ β ≤ 90°. What is the value of cos 2α − cos 2β?
+(1) 0
+(2) 1
+(3) 2
+(4) Cannot be determined due to insufficient data
+= 1
+~ The greatest value of a cosine is 1. The sum cos α + cos β can be 2 only when both are 1, so cos α = 1 and cos β = 1. In the range 0 to 90° this gives α = 0 and β = 0. The second condition also holds, because sin 0 + sin 0 = 0. So cos 2α − cos 2β = cos 0 − cos 0 = 1 − 1 = 0. The data are therefore sufficient and the value is 0.
+
+Q 56 | trg | Ratios & Identities
+If sec θ + cos θ = 5/2, where 0 ≤ θ ≤ 90°, then what is the value of sin^2 θ?
+(1) 1/4
+(2) 1/2
+(3) 3/4
+(4) 1
+= 3
+~ Let cos θ = c. Then sec θ = 1/c and the equation is 1/c + c = 5/2. Multiply by 2c: 2 + 2c^2 = 5c, that is 2c^2 − 5c + 2 = 0. Factorising, (2c − 1)(c − 2) = 0, so c = 1/2 or c = 2. A cosine cannot be more than 1, so cos θ = 1/2 and θ = 60°. Then sin^2 θ = 1 − cos^2 θ = 1 − 1/4 = 3/4.
+
+Q 57 | trg | Ratios & Identities
+What is (1 + cot θ − cosec θ)(1 + tan θ + sec θ) equal to?
+(1) 4
+(2) 3
+(3) 2
+(4) 1
+= 3
+~ Write everything in sine and cosine, with s = sin θ and c = cos θ. The first bracket is 1 + c/s − 1/s = (s + c − 1)/s. The second bracket is 1 + s/c + 1/c = (s + c + 1)/c. Their product is [(s + c)^2 − 1]/(sc). Now (s + c)^2 = s^2 + c^2 + 2sc = 1 + 2sc, so the numerator is 2sc. The product is 2sc/(sc) = 2.
+
+Q 58 | trg | Ratios & Identities
+If 6 + 8 tan θ = sec θ and 8 − 6 tan θ = k sec θ, then what is the value of k^2?
+(1) 11
+(2) 22
+(3) 77
+(4) 99
+= 4
+~ Square both equations and add them. On the left, (6 + 8 tan θ)^2 + (8 − 6 tan θ)^2 = 36 + 96 tan θ + 64 tan^2 θ + 64 − 96 tan θ + 36 tan^2 θ = 100 + 100 tan^2 θ = 100 sec^2 θ. On the right, the sum is sec^2 θ + k^2 sec^2 θ = (1 + k^2) sec^2 θ. Dividing both sides by sec^2 θ gives 1 + k^2 = 100, so k^2 = 99.
+
+Q 59 | trg | Heights & Distances
+A pole on the ground leans at 60° with the vertical. At a point x metre away from the base of the pole on the ground, two halves of the pole subtend the same angle. If the pole and the point are in the same vertical plane, then what is the length of the pole?
+(1) √2 x metre
+(2) √3 x metre
+(3) 2x metre
+(4) 2√2 x metre
+= 2
+~ Let B be the base, T the top, M the middle of the pole and P the point on the ground, with PB = x. The two halves BM and MT subtend equal angles at P, so PM bisects angle BPT. By the angle bisector theorem PB/PT = BM/MT = 1, so PT = PB = x and triangle PBT is isosceles, with PM perpendicular to BT. The pole makes 60° with the vertical, so it makes 90° − 60° = 30° with the ground, that is angle PBT = 30°. In right triangle PMB, BM = x cos 30° = √3 x/2. The pole is BT = 2 × BM = √3 x metre.
+
+Q 60 | trg | Heights & Distances
+A vertical tower standing at the corner of a rectangular field subtends angles of 60° and 45° at the two nearer corners. If θ is the angle that the tower subtends at the farthest corner, then what is cot θ equal to?
+(1) 1/2
+(2) 2
+(3) 2/√3
+(4) 4/√3
+= 3
+~ Let the height of the tower be h. The distance of a corner from the foot of the tower is h × cot(angle). So the two nearer corners are at h cot 60° = h/√3 and h cot 45° = h. These distances are the two sides of the rectangle, and the farthest corner is at the other end of the diagonal. Diagonal = √(h^2/3 + h^2) = √(4h^2/3) = 2h/√3. Therefore cot θ = diagonal/height = 2/√3.
+
+Q 61 | gm | Mensuration
+A cone and a hemisphere have equal bases and equal volumes. What is the ratio of the height of the cone to the radius of the hemisphere?
+(1) 1 : 1
+(2) 2 : 1
+(3) 3 : 2
+(4) 4 : 3
+= 2
+~ Equal bases mean that the cone and the hemisphere have the same radius r. Volume of the cone = (1/3)πr^2h and volume of the hemisphere = (2/3)πr^3. As the volumes are equal, (1/3)πr^2h = (2/3)πr^3. Cancel (1/3)πr^2 from both sides to get h = 2r. So the ratio of the height of the cone to the radius of the hemisphere is h : r = 2 : 1.
+
+Q 62 | gm | Mensuration
+A solid sphere of diameter 60 mm is melted to stretch into a wire of length 144 cm. What is the diameter of the wire?
+(1) 0.5 cm
+(2) 1 cm
+(3) 1.5 cm
+(4) 2 cm
+= 2
+~ Diameter of the sphere = 60 mm = 6 cm, so its radius is 3 cm. Its volume is (4/3)π × 3^3 = 36π cm^3. The wire is a long thin cylinder of length 144 cm; let its radius be r cm. The volume does not change on melting, so πr^2 × 144 = 36π. This gives r^2 = 36/144 = 1/4 and r = 1/2 cm. The diameter of the wire is 2 × 1/2 = 1 cm. The option 0.5 cm is only the radius.
+
+Q 63 | gm | Mensuration
+The ratio of the radius of base to the height of a cylinder is 2 : 3. If the volume of the cylinder is 1617 cm^3, then what is the curved surface area of the cylinder? (Take π = 22/7)
+(1) 242 cm^2
+(2) 385 cm^2
+(3) 462 cm^2
+(4) 770 cm^2
+= 3
+~ Let the radius be 2k and the height 3k. Volume = πr^2h = (22/7) × 4k^2 × 3k = (264/7)k^3. So (264/7)k^3 = 1617, which gives k^3 = 1617 × 7/264 = 42.875 = (3.5)^3, and k = 3.5. Hence the radius is 7 cm and the height is 10.5 cm. Curved surface area = 2πrh = 2 × (22/7) × 7 × 10.5 = 44 × 10.5 = 462 cm^2.
+
+Q 64 | gm | Mensuration
+The difference between the outside and the inside surface area of a cylindrical pipe 14 cm long is 44 cm^2. The pipe is made of 99 cm^3 of metal. If R is the outer radius and r is the inner radius of the pipe, then what is (R + r) equal to? (Take π = 22/7)
+(1) 9 cm
+(2) 7.5 cm
+(3) 6 cm
+(4) 4.5 cm
+= 4
+~ Difference of the curved surfaces: 2πRh − 2πrh = 2π(R − r)h = 44. With h = 14, 2 × (22/7) × 14 × (R − r) = 88(R − r) = 44, so R − r = 1/2 cm. Volume of metal: π(R^2 − r^2)h = 99, that is (22/7) × 14 × (R^2 − r^2) = 44(R^2 − r^2) = 99, so R^2 − r^2 = 9/4. Since R^2 − r^2 = (R − r)(R + r), R + r = (9/4) ÷ (1/2) = 9/2 = 4.5 cm.
+
+Q 65 | gm | Mensuration
+A metal solid cube of edge 24 cm is melted and made into three small cubes. If the edges of two small cubes are 12 cm and 16 cm, then what is the surface area of the third small cube?
+(1) 1200 cm^2
+(2) 1800 cm^2
+(3) 2400 cm^2
+(4) 3600 cm^2
+= 3
+~ The volume of metal stays the same after melting. Volume of the large cube = 24^3 = 13824 cm^3. Volumes of the two small cubes are 12^3 = 1728 cm^3 and 16^3 = 4096 cm^3. So the volume of the third cube = 13824 − 1728 − 4096 = 8000 cm^3, and its edge is the cube root of 8000, which is 20 cm. Surface area of the third cube = 6 × 20^2 = 6 × 400 = 2400 cm^2.
+
+Q 66 | gm | Mensuration
+A conical vessel whose internal radius is 5 cm and height 24 cm is full of water. The water is emptied into a cylindrical vessel with internal radius 10 cm. What is the height to which the water rises?
+(1) 1 cm
+(2) 2 cm
+(3) 3 cm
+(4) 4 cm
+= 2
+~ Volume of water in the cone = (1/3)πr^2h = (1/3) × π × 5^2 × 24 = 200π cm^3. When it is poured into the cylinder of radius 10 cm, let it rise to a height H cm. The volume of water in the cylinder is π × 10^2 × H = 100πH. The quantity of water is the same, so 100πH = 200π and H = 2 cm.
+
+Q 67 | gm | Mensuration
+A metal solid cube of side 22 cm is melted to make a cone of height 21 cm. What is the radius of the base of the cone? (Take π = 22/7)
+(1) 11 cm
+(2) 16.5 cm
+(3) 22 cm
+(4) 27.5 cm
+= 3
+~ The volume of the cone is equal to the volume of the cube. Volume of the cube = 22^3 cm^3. Volume of the cone = (1/3) × (22/7) × r^2 × 21 = 22r^2 cm^3, because 21/(3 × 7) = 1. So 22r^2 = 22^3, which gives r^2 = 22^2 and r = 22 cm. The radius of the base of the cone is 22 cm.
+
+Q 68 | gm | Mensuration
+A cone of height 24 cm has a curved surface area 550 cm^2. What is the ratio of its radius to slant height? (Take π = 22/7)
+(1) 5/12
+(2) 5/13
+(3) 7/25
+(4) 7/27
+= 3
+~ Curved surface area of a cone = πrl = 550, so rl = 550 × 7/22 = 175. Also l^2 = r^2 + h^2 = r^2 + 576. Squaring rl = 175 gives r^2(r^2 + 576) = 30625. Put r^2 = t: t^2 + 576t − 30625 = 0, that is (t − 49)(t + 625) = 0. As t is positive, t = 49 and r = 7 cm. Then l = 175/7 = 25 cm. Check: 7^2 + 24^2 = 625 = 25^2. The ratio r/l is 7/25.
+
+Q 69 | gm | Mensuration
+A rectangular paper is 44 cm long and 22 cm wide. Let x be the volume of the largest cylinder formed by rolling the paper along its length and y be the volume of the largest cylinder formed by rolling the paper along its width. What is the ratio of x to y? (Take π = 22/7)
+(1) 1 : 1
+(2) 2 : 1
+(3) 1 : 2
+(4) 3 : 2
+= 2
+~ When the paper is rolled along its length, the length 44 cm becomes the circumference of the base and the width 22 cm becomes the height. So 2πr = 44 gives r = 7 cm and x = (22/7) × 49 × 22 = 3388 cm^3. When it is rolled along its width, the circumference is 22 cm and the height is 44 cm. So r = 3.5 cm and y = (22/7) × 12.25 × 44 = 1694 cm^3. Hence x : y = 3388 : 1694 = 2 : 1.
+
+Q 70 | gm | Mensuration
+A hollow spherical shell is made up of a metal of density 3 g/cm^3. If the internal and external radii are 5 cm and 6 cm respectively, then what is the mass of the shell? (Take π = 22/7)
+(1) 1144 g
+(2) 1024 g
+(3) 840 g
+(4) 570 g
+= 1
+~ Volume of metal in the shell = (4/3)π(R^3 − r^3) = (4/3) × (22/7) × (6^3 − 5^3) = (4/3) × (22/7) × (216 − 125) = (4/3) × (22/7) × 91 cm^3. Mass = volume × density = (4/3) × (22/7) × 91 × 3. The 3 cancels and 91/7 = 13, so the mass = 4 × 22 × 13 = 1144 g.
+
+Q 71 | gm | Mensuration
+A cloth of 3 m width is used to make a conical tent 12 m in diameter with a slant height of 7 m. What is the length of the cloth? (Take π = 22/7)
+(1) 21 m
+(2) 28 m
+(3) 44 m
+(4) 66 m
+= 3
+~ The cloth covers only the curved surface of the conical tent. The diameter is 12 m, so the radius is 6 m, and the slant height is 7 m. Curved surface area = πrl = (22/7) × 6 × 7 = 132 m^2. The cloth is a rectangle 3 m wide whose area must be 132 m^2. So its length = 132 ÷ 3 = 44 m.
+
+Q 72 | gm | Mensuration
+A sphere of diameter 6 cm is dropped into a cylindrical vessel partly filled with water. The radius of the vessel is 6 cm. If the sphere is completely submerged in water, then by how much will the surface level of water be raised?
+(1) 0.5 cm
+(2) 1 cm
+(3) 1.5 cm
+(4) 2 cm
+= 2
+~ A fully submerged sphere displaces water equal to its own volume. The radius of the sphere is 3 cm, so its volume is (4/3)π × 3^3 = 36π cm^3. If the water level rises by h cm in the vessel of radius 6 cm, the extra volume is π × 6^2 × h = 36πh cm^3. Equating the two, 36πh = 36π, so h = 1 cm.
+
+Q 73 | gm | Mensuration
+A sector is cut from a circle of radius 21 cm. If the length of the arc of the sector is 55 cm, then what is the area of the sector?
+(1) 577.5 cm^2
+(2) 612.5 cm^2
+(3) 705.5 cm^2
+(4) 725.5 cm^2
+= 1
+~ For a sector of angle θ (in degrees), arc length l = (θ/360) × 2πr and area = (θ/360) × πr^2. Dividing the second by the first gives area/l = r/2, so area = (1/2) × l × r. The angle and the value of π are not needed. Here area = (1/2) × 55 × 21 = 1155/2 = 577.5 cm^2.
+
+Q 74 | gm | Mensuration
+A wire is in the form of a circle of radius 70 cm. If it is bent in the form of a rhombus, then what is its side length? (Take π = 22/7)
+(1) 55 cm
+(2) 75 cm
+(3) 95 cm
+(4) 110 cm
+= 4
+~ The length of the wire does not change when it is bent into another shape, so the perimeter of the rhombus is equal to the circumference of the circle. Circumference = 2πr = 2 × (22/7) × 70 = 440 cm. A rhombus has four equal sides, so each side = 440 ÷ 4 = 110 cm.
+
+Q 75 | gm | Mensuration
+If the perimeter of a semicircular park is 360 m, then what is its area? (Take π = 22/7)
+(1) 3850 m^2
+(2) 7700 m^2
+(3) 11550 m^2
+(4) 15400 m^2
+= 2
+~ The boundary of a semicircular park is the curved part πr and the straight diameter 2r. So πr + 2r = 360, that is r(22/7 + 2) = 36r/7 = 360, which gives r = 70 m. Area of the semicircle = (1/2)πr^2 = (1/2) × (22/7) × 70 × 70 = 7700 m^2. The value 15400 m^2 is the area of the full circle.
+
+Q 76 | gm | Circles & Quadrilaterals
+In a trapezium ABCD, AB is parallel to DC. The diagonals AC and BD intersect at P. If AP : PC = 4 : (4x − 4) and BP : PD = (2x − 1) : (2x + 4), then what is the value of x?
+(1) 4
+(2) 3
+(3) 3/2
+(4) 2
+= 2
+~ As AB is parallel to DC, triangles APB and CPD are similar, so the diagonals cut each other in the same ratio: AP/PC = BP/PD. Thus 4/(4x − 4) = (2x − 1)/(2x + 4). Cross-multiplying, 8x + 16 = (4x − 4)(2x − 1) = 8x^2 − 12x + 4. So 8x^2 − 20x − 12 = 0, or 2x^2 − 5x − 3 = 0, that is (2x + 1)(x − 3) = 0. The value x = −1/2 makes the lengths negative, so x = 3. Check: 4 : 8 and 5 : 10 are both 1 : 2.
+
+Q 77 | gm | Lines, Angles & Triangles
+ΔABC is similar to ΔDEF. The perimeters of ΔABC and ΔDEF are 40 cm and 30 cm respectively. What is the ratio of (BC + CA) to (EF + FD) equal to?
+(1) 5 : 4
+(2) 4 : 3
+(3) 3 : 2
+(4) 2 : 1
+= 2
+~ In similar triangles all corresponding sides are in the same ratio, and this is also the ratio of the perimeters. So AB/DE = BC/EF = CA/FD = 40/30 = 4/3. This means BC = (4/3)EF and CA = (4/3)FD. Adding, BC + CA = (4/3)(EF + FD). So the ratio of (BC + CA) to (EF + FD) is 4 : 3.
+
+Q 78 | gm | Lines, Angles & Triangles
+Two isosceles triangles have equal vertical angles and their areas are in the ratio 4.84 : 5.29. What is the ratio of their corresponding heights?
+(1) 11 : 23
+(2) 23 : 25
+(3) 22 : 23
+(4) 484 : 529
+= 3
+~ In an isosceles triangle the two base angles are equal, so if the vertical angles of the two triangles are equal, their base angles are also equal. The triangles are therefore similar. The areas of similar triangles are in the ratio of the squares of their corresponding heights. So (h1/h2)^2 = 4.84/5.29 = 484/529, and h1/h2 = √484/√529 = 22/23. The ratio of the heights is 22 : 23.
+
+Q 79 | gm | Lines, Angles & Triangles
+ABC is a triangle right angled at A and AD is perpendicular to BC. If BD = 8 cm and DC = 12.5 cm, then what is AD equal to?
+(1) 7.5 cm
+(2) 8.5 cm
+(3) 9 cm
+(4) 10 cm
+= 4
+~ When a perpendicular is drawn from the right angle to the hypotenuse, the two smaller triangles ABD and CAD are similar to each other. So BD/AD = AD/DC, which gives AD^2 = BD × DC. Here AD^2 = 8 × 12.5 = 100, so AD = 10 cm. In words, the altitude to the hypotenuse is the geometric mean of the two parts into which it divides the hypotenuse.
+
+Q 80 | gm | Mensuration
+The surface area of a cube is equal to that of a sphere. If x is the volume of the cube and y is the volume of the sphere, then what is x^2 : y^2 equal to?
+(1) π : 6
+(2) 6 : π
+(3) π : 3
+(4) 3 : π
+= 1
+~ Let the edge of the cube be a and the radius of the sphere be r. Equal surface areas give 6a^2 = 4πr^2, so a^2 = 2πr^2/3. Then x^2 = (a^3)^2 = (a^2)^3 = 8π^3r^6/27. Also y = (4/3)πr^3, so y^2 = 16π^2r^6/9. Therefore x^2/y^2 = (8π^3/27) × (9/(16π^2)) = π/6. The ratio is π : 6, which is less than 1, as expected, because a sphere has the largest volume for a given surface area.
+
+Q 81 | gm | Lines, Angles & Triangles
+The sides of a right-angled triangle are in the ratio x : (x − 1) : (x − 18). What is the perimeter of the triangle?
+(1) 28 units
+(2) 42 units
+(3) 56 units
+(4) 84 units
+= 3
+~ The largest term x is the hypotenuse, so by Pythagoras x^2 = (x − 1)^2 + (x − 18)^2. Expanding, x^2 = 2x^2 − 38x + 325, which gives x^2 − 38x + 325 = 0, or (x − 13)(x − 25) = 0. If x = 13, then x − 18 = −5, and a side cannot be negative, so x = 25. Taking the terms of the ratio as the lengths themselves, the sides are 25, 24 and 7 units (check: 24^2 + 7^2 = 576 + 49 = 625 = 25^2). The perimeter is 25 + 24 + 7 = 56 units.
+
+Q 82 | gm | Lines, Angles & Triangles
+ABC is a triangle right angled at B. Let M and N be two points on AB such that AM = MN = NB. Let P and Q be two points on AC such that PM is parallel to QN and QN is parallel to CB. If BC = 12 cm, then what is (PM + QN) equal to?
+(1) 10 cm
+(2) 11 cm
+(3) 12 cm
+(4) 13 cm
+= 3
+~ PM and QN are both parallel to CB, so triangles AMP, ANQ and ABC are similar, and each parallel line is in the ratio of its distance from A along AB. Since AM = MN = NB, AM = AB/3 and AN = 2AB/3. So PM = BC/3 = 12/3 = 4 cm and QN = 2BC/3 = 8 cm. Therefore PM + QN = 4 + 8 = 12 cm. In general, when a side is cut into three equal parts, the two inner parallels together equal the base.
+
+Q 83 | gm | Circles & Quadrilaterals
+AB and CD are the diameters of a circle which intersect at P. Join AC, CB, BD and DA. If ∠PAD = 60°, then what is ∠BPD equal to?
+(1) 30°
+(2) 60°
+(3) 90°
+(4) 120°
+= 4
+~ Two diameters of a circle always cross at its centre, so P is the centre and PA = PD (radii). In triangle PAD the angles opposite the equal sides are equal, so ∠PDA = ∠PAD = 60°. Now APB is a straight line, so ∠BPD is an exterior angle of triangle PAD at P. It equals the sum of the two opposite interior angles: ∠BPD = 60° + 60° = 120°. We can also check it by the rule that the angle at the centre is twice the angle at the circle on the same arc BD: 2 × 60° = 120°.
+
+Q 84 | gm | Circles & Quadrilaterals
+An equilateral triangle ABC and a scalene triangle DBC are inscribed in a circle on same side of the arc. What is ∠BDC equal to?
+(1) 30°
+(2) 45°
+(3) 60°
+(4) 90°
+= 3
+~ Both triangles stand on the same chord BC, and A and D lie on the circle on the same side of BC. Angles made by a chord at points of the circle on the same side of it (angles in the same segment) are equal, so ∠BDC = ∠BAC. As triangle ABC is equilateral, ∠BAC = 60°. Hence ∠BDC = 60°, wherever D is on that arc; the scalene shape of triangle DBC only changes its other two angles. If D were on the other side of BC, the angle would be 180° − 60° = 120°.
+
+Q 85 | gm | Circles & Quadrilaterals
+The sides of a triangle ABC are 4 cm, 6 cm and 8 cm. With the vertices of the triangle as centres, three circles are drawn each touching the other two externally. What is the sum of the radii of the three circles?
+(1) 6 cm
+(2) 7 cm
+(3) 9 cm
+(4) 10 cm
+= 3
+~ When two circles touch externally, the distance between their centres equals the sum of their radii. Let the radii be r1, r2 and r3. The three sides of the triangle are then r1 + r2 = 4, r2 + r3 = 6 and r3 + r1 = 8. Adding all three, 2(r1 + r2 + r3) = 4 + 6 + 8 = 18, so r1 + r2 + r3 = 9 cm. The separate radii are 9 − 6 = 3 cm, 9 − 8 = 1 cm and 9 − 4 = 5 cm, which fit all three sides. The sum of the radii is simply half the perimeter of the triangle.
+
+Q 86 | gm | Circles & Quadrilaterals
+Let PAB be a secant to a circle intersecting the circle at A and B. Let PT be the tangent segment. If PA = 9 cm and PT = 12 cm, then what is AB equal to?
+(1) 5 cm
+(2) 6 cm
+(3) 7 cm
+(4) 9 cm
+= 3
+~ By the tangent-secant theorem, for a tangent PT and a secant PAB drawn from the same outside point P, PT^2 = PA × PB. Putting in the values, 12^2 = 9 × PB, so PB = 144/9 = 16 cm. The secant meets the circle first at A and then at B, so AB = PB − PA = 16 − 9 = 7 cm. A common slip is to stop at PB = 16 cm or to use PT^2 = PA × AB, which is not the theorem.
+
+Q 87 | gm | Mensuration
+If the perimeter of a right-angled triangle is 30 cm and the hypotenuse is 13 cm, then what is the area of the triangle?
+(1) 24 cm^2
+(2) 27 cm^2
+(3) 30 cm^2
+(4) 36 cm^2
+= 3
+~ Let the two sides forming the right angle be a and b. The perimeter gives a + b = 30 − 13 = 17, and Pythagoras gives a^2 + b^2 = 13^2 = 169. Now (a + b)^2 = a^2 + b^2 + 2ab, so 289 = 169 + 2ab, 2ab = 120 and ab = 60. The area is (1/2)ab = 30 cm^2. The sides are in fact 5 cm, 12 cm and 13 cm, a well-known right-angled triangle, with area (1/2) × 5 × 12 = 30 cm^2.
+
+Q 88 | gm | Lines, Angles & Triangles
+ABC is a triangle right angled at C. Let p be the length of the perpendicular drawn from C on AB. If BC = 6 cm and CA = 8 cm, then what is the value of p?
+(1) 5.4 cm
+(2) 5 cm
+(3) 4.8 cm
+(4) 4.2 cm
+= 3
+~ The angle at C is 90°, so AB is the hypotenuse and AB = √(6^2 + 8^2) = √100 = 10 cm. Write the area of the triangle in two ways. With BC and CA as base and height, the area is (1/2) × 6 × 8 = 24 cm^2. With AB as base and p as height, the area is (1/2) × 10 × p = 5p. So 5p = 24 and p = 4.8 cm. In short, the perpendicular from the right angle to the hypotenuse is (product of the two sides)/(hypotenuse) = 48/10.
+
+Q 89 | gm | Circles & Quadrilaterals
+ABCD is a trapezium in which AB is parallel to DC and 2AB = 3DC. The diagonals AC and BD intersect at O. What is the ratio of the area of ΔAOB to that of ΔDOC?
+(1) 2 : 1
+(2) 3 : 2
+(3) 4 : 1
+(4) 9 : 4
+= 4
+~ As AB is parallel to DC, ∠OAB = ∠OCD and ∠OBA = ∠ODC (alternate angles), and the angles at O are vertically opposite. So triangle AOB is similar to triangle COD. From 2AB = 3DC we get AB : DC = 3 : 2. The areas of similar triangles are in the ratio of the squares of their matching sides, so area AOB : area DOC = 3^2 : 2^2 = 9 : 4. The option 3 : 2 is only the ratio of the sides, not of the areas.
+
+Q 90 | gm | Circles & Quadrilaterals
+A circle touches all the four sides of a quadrilateral ABCD. If AB = 9 cm, BC = 8 cm and CD = 12 cm, then what is DA equal to?
+(1) 14 cm
+(2) 13 cm
+(3) 12 cm
+(4) 11 cm
+= 2
+~ The two tangents drawn to a circle from an outside point are equal. Using this at A, B, C and D, the sides of a quadrilateral that has a circle touching all four sides satisfy AB + CD = BC + DA, that is, the sums of opposite sides are equal. So 9 + 12 = 8 + DA, which gives DA = 21 − 8 = 13 cm. Take care to pair opposite sides: AB is opposite CD, and BC is opposite DA.
+
+Q 91 | sts | Statistics & Data
+Consider the following data with regard to production of cars (in lakhs) :
+Country | Year 2015 | Year 2016
+Country A | 35 | 38
+Country B | 45 | 47
+Country C | 88 | 93
+Country D | 75 | 79
+Country E | 58 | 60.9
+In which of the countries, the production of cars has increased by more than or equal to 5% in 2016 over 2015?
+(1) B and E
+(2) A, C and D only
+(3) A, C, D and E
+(4) A, D and E only
+= 3
+~ Percentage increase = (increase ÷ production in 2015) × 100. A: 3/35 × 100 = about 8.6%. B: 2/45 × 100 = about 4.4%. C: 5/88 × 100 = about 5.7%. D: 4/75 × 100 = about 5.3%. E: 2.9/58 × 100 = exactly 5%. The question asks for an increase of 5% or more, so E is also counted, and only B is left out. The countries are A, C, D and E. A quick way is to find 5% of the 2015 figure (1.75, 2.25, 4.4, 3.75 and 2.9) and compare it with the actual increase.
+
+Q 92 | sts | Statistics & Data
+The following table shows the marks of 90 students in a test of 80 marks :
+Marks | Number of students
+1–10 | 5
+11–20 | 8
+21–30 | 10
+31–40 | 13
+41–50 | 18
+51–60 | 17
+61–70 | 12
+71–80 | 7
+The percentage of students who have obtained less than or equal to 50% marks is
+(1) 30%
+(2) 40%
+(3) 45%
+(4) 60%
+= 2
+~ The test is of 80 marks, so 50% marks means 40 marks. The students with 40 marks or less are those in the first four classes: 5 + 8 + 10 + 13 = 36. The total number of students is 90. The required percentage is (36/90) × 100 = 40%. The remaining 18 + 17 + 12 + 7 = 54 students, or 60%, scored more than half marks, which is why 60% appears as a trap option. Do not take 50% as 50 marks, because the paper is not out of 100.
+
+Q 93 | sts | Statistics & Data
+What is the median of the following data?
+2, 3, −1, 2, 6, 8, 9
+(1) 2
+(2) 3
+(3) 4
+(4) 5
+= 2
+~ To find the median, first arrange the values in increasing order: −1, 2, 2, 3, 6, 8, 9. There are 7 values, an odd number, so the median is the value at place (7 + 1)/2 = 4, that is, the 4th value, which is 3. Three values lie before it and three after it. The value 2 is the mode, since it comes twice, and not the median. The data must be put in order first; the middle value of the list as given (2) would be wrong.
+
+Q 94 | sts | Statistics & Data
+What is the arithmetic mean of the first ten composite numbers?
+(1) 8.5
+(2) 9.5
+(3) 10.2
+(4) 11.2
+= 4
+~ A composite number is a whole number greater than 1 that has a factor other than 1 and itself. The number 1 is neither prime nor composite, so the list starts from 4. The first ten composite numbers are 4, 6, 8, 9, 10, 12, 14, 15, 16 and 18. Their sum is 4 + 6 + 8 + 9 + 10 + 12 + 14 + 15 + 16 + 18 = 112. The mean is 112/10 = 11.2. A common mistake is to miss the odd composite numbers 9 and 15.
+
+Q 95 | sts | Statistics & Data
+The marks obtained by 5 students are 21, 27, 19, 26, 32. Later on 5 grace marks are added to each student. What are the average marks of the revised marks of the students?
+(1) 26
+(2) 30
+(3) 31
+(4) 32
+= 2
+~ The sum of the first marks is 21 + 27 + 19 + 26 + 32 = 125, so the average is 125/5 = 25. When the same number is added to every value, the average also rises by that number. So the new average is 25 + 5 = 30. To check, the revised marks are 26, 32, 24, 31 and 37, whose sum is 150, and 150/5 = 30. The mark of 26 is only the first student's revised mark and not the average.
+
+Q 96 | sts | Statistics & Data
+Let p be the mean of m observations and q be the mean of n observations, where p ≤ q. If the combined mean of (m + n) observations is c, then which one of the following is correct?
+(1) c ≤ p
+(2) c ≥ q
+(3) p ≤ c ≤ q
+(4) q ≤ c ≤ p
+= 3
+~ The combined mean is c = (mp + nq)/(m + n), a weighted average of p and q. Then c − p = n(q − p)/(m + n), which is zero or positive because q ≥ p, so c ≥ p. Also q − c = m(q − p)/(m + n), which is zero or positive, so c ≤ q. Hence p ≤ c ≤ q: the combined mean always lies between the two separate means. For example, 2 observations with mean 10 and 3 with mean 20 give c = 80/5 = 16, which is between 10 and 20.
+
+Q 97 | sts | Statistics & Data
+Consider the following data with regard to different types (I, II, III, IV, V) of multivitamin tablets produced in a company (in lakhs) :
+Year | I | II | III | IV | V
+2000 | 160 | 80 | 70 | 90 | 75
+2001 | 200 | 150 | 85 | 160 | 100
+2002 | 135 | 35 | 44 | 95 | 85
+2003 | 240 | 95 | 120 | 80 | 120
+2004 | 180 | 110 | 85 | 95 | 115
+2005 | 210 | 150 | 100 | 92 | 110
+Which product is produced least over the years 2000–2005?
+(1) Type II
+(2) Type III
+(3) Type IV
+(4) Type V
+= 2
+~ Add each column over the six years. Type II: 80 + 150 + 35 + 95 + 110 + 150 = 620 lakh. Type III: 70 + 85 + 44 + 120 + 85 + 100 = 504 lakh. Type IV: 90 + 160 + 95 + 80 + 95 + 92 = 612 lakh. Type V: 75 + 100 + 85 + 120 + 115 + 110 = 605 lakh. Type I is much larger, at 1125 lakh. The smallest total is 504 lakh, so Type III is produced least. Type II has the lowest figure for a single year (35 in 2002), but its total over the period is not the least.
+
+Q 98 | sts | Statistics & Data
+Consider the following data with regard to different types (I, II, III, IV, V) of multivitamin tablets produced in a company (in lakhs) :
+Year | I | II | III | IV | V
+2000 | 160 | 80 | 70 | 90 | 75
+2001 | 200 | 150 | 85 | 160 | 100
+2002 | 135 | 35 | 44 | 95 | 85
+2003 | 240 | 95 | 120 | 80 | 120
+2004 | 180 | 110 | 85 | 95 | 115
+2005 | 210 | 150 | 100 | 92 | 110
+In which one of the following pairs of years, the difference in total number of tablets produced between them is minimum?
+(1) (2003, 2005)
+(2) (2001, 2005)
+(3) (2003, 2004)
+(4) (2000, 2002)
+= 1
+~ Add each row to get the total production of the year in lakhs. 2000: 475. 2001: 200 + 150 + 85 + 160 + 100 = 695. 2002: 135 + 35 + 44 + 95 + 85 = 394. 2003: 240 + 95 + 120 + 80 + 120 = 655. 2004: 180 + 110 + 85 + 95 + 115 = 585. 2005: 210 + 150 + 100 + 92 + 110 = 662. The differences are: 2003 and 2005, 662 − 655 = 7; 2001 and 2005, 695 − 662 = 33; 2003 and 2004, 655 − 585 = 70; 2000 and 2002, 475 − 394 = 81. The least is 7 lakh, for the pair (2003, 2005).
+
+Q 99 | sts | Statistics & Data
+Consider the following data with regard to different types (I, II, III, IV, V) of multivitamin tablets produced in a company (in lakhs) :
+Year | I | II | III | IV | V
+2000 | 160 | 80 | 70 | 90 | 75
+2001 | 200 | 150 | 85 | 160 | 100
+2002 | 135 | 35 | 44 | 95 | 85
+2003 | 240 | 95 | 120 | 80 | 120
+2004 | 180 | 110 | 85 | 95 | 115
+2005 | 210 | 150 | 100 | 92 | 110
+The ratio of percentage drop in total production in 2004 compared to 2001 to that in 2000 compared to 2001, is
+(1) 1/3
+(2) 1/4
+(3) 1/2
+(4) 1/5
+= 3
+~ First find the yearly totals in lakhs. 2001: 200 + 150 + 85 + 160 + 100 = 695. 2004: 180 + 110 + 85 + 95 + 115 = 585. 2000: 160 + 80 + 70 + 90 + 75 = 475. The drop in 2004 compared to 2001 is 695 − 585 = 110, or (110/695) × 100 per cent. The drop in 2000 compared to 2001 is 695 − 475 = 220, or (220/695) × 100 per cent. Both percentages are taken on the same base, 695, so it cancels, and the ratio is 110/220 = 1/2. There is no need to work out the percentages themselves.
+
+Q 100 | sts | Statistics & Data
+Consider the following data with regard to different types (I, II, III, IV, V) of multivitamin tablets produced in a company (in lakhs) :
+Year | I | II | III | IV | V
+2000 | 160 | 80 | 70 | 90 | 75
+2001 | 200 | 150 | 85 | 160 | 100
+2002 | 135 | 35 | 44 | 95 | 85
+2003 | 240 | 95 | 120 | 80 | 120
+2004 | 180 | 110 | 85 | 95 | 115
+2005 | 210 | 150 | 100 | 92 | 110
+In which year, the production of Type I is more than the sum of the production of Type III and Type IV?
+(1) 2001
+(2) 2002
+(3) 2003
+(4) 2004
+= 3
+~ Compare Type I with Type III + Type IV for each year in the options. 2001: 85 + 160 = 245, and Type I is 200, which is less. 2002: 44 + 95 = 139, and Type I is 135, which is less. 2003: 120 + 80 = 200, and Type I is 240, which is more. 2004: 85 + 95 = 180, and Type I is also 180, which is equal and not more. So, of the four years given, only 2003 satisfies the condition (2005, with 210 against 192, also does, but it is not an option). The year 2004 is the trap, since the question says "more than" and not "more than or equal to".
