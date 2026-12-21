@@ -791,7 +791,11 @@ NTPC_PAPERS = [
   # in English, so the Hindi of these four papers is Learn with Anil's translation (hi_own).
   _ntpc('g2618', 'g', 1, 2026, '18 March', 1, '9:00 AM', 'rrb-ntpc-graduate-2026-cbt1-18mar-shift1.txt', 'CEN 06/2025', hi_own=True),
   _ntpc('g2624', 'g', 1, 2026, '24 March', 1, '9:00 AM', 'rrb-ntpc-graduate-2026-cbt1-24mar-shift1.txt', 'CEN 06/2025', hi_own=True),
+  _ntpc('g2616b', 'g', 1, 2026, '16 March', 2, '12:45 PM', 'rrb-ntpc-graduate-2026-cbt1-16mar-shift2.txt', 'CEN 06/2025', hi_own=True),
+  _ntpc('g2617b', 'g', 1, 2026, '17 March', 2, '12:45 PM', 'rrb-ntpc-graduate-2026-cbt1-17mar-shift2.txt', 'CEN 06/2025', hi_own=True),
   _ntpc19('a2101', 2021, '8 January', 1, '10:30 AM', 'rrb-ntpc-2021-cbt1-08jan-shift1.txt'),
+  _ntpc19('a2104', 2021, '4 January', 1, '10:30 AM', 'rrb-ntpc-2021-cbt1-04jan-shift1.txt'),
+  _ntpc19('a2029', 2020, '29 December', 1, '10:30 AM', 'rrb-ntpc-2020-cbt1-29dec-shift1.txt'),
   _ntpc19('a2012', 2020, '28 December', 1, '10:30 AM', 'rrb-ntpc-2020-cbt1-28dec-shift1.txt'),
 ]
 NTPC_SUBJECTS = [(k, 'Mathematics' if k == 'qa' else n, 'mathematics' if k == 'qa' else slug, t) for k, n, slug, t in CGL_SUBJECTS if k != 'eng']
@@ -1893,12 +1897,12 @@ def _ugn(pid, paper, held, shift):
                 title=f'UGC NET Political Science Question Paper {dd} (Shift {shift}) with Answers – {cyc}', notif=f'UGC NET {cyc} · held {dd}, Shift {shift}',
                 held=dd, key="NTA's final answer key", fmt='mcq', slug=f'ugc-net-political-science-question-paper-{slugd}-with-answers',
                 kwname=f'UGC NET Political Science {dd} Shift {shift}', hi_paper=f'राजनीति विज्ञान ({hi_d}, पाली {shift})', blurb=PS_BLURB, mins=120)
-def _ugo(pid, held, cycle, keydate, nq, time_):   # the paper-and-pen papers of 2017 and 2018, conducted by CBSE: one Paper I for the whole country (21 Dec 2026)
+def _ugo(pid, held, cycle, keydate, nq, time_, final='final '):   # the paper-and-pen papers of 2016 to 2018, conducted by CBSE: one Paper I for the whole country (21 Dec 2026)
     d, mon, y = held.split(); slugd = f'{d}-{mon.lower()}-{y}'
     return dict(id=pid, file=f'ugc-net-paper-1-{slugd}.txt', year=int(y), stage='Paper I', short=f'Paper I · {d} {mon[:3]} {y}',
                 title=f'UGC NET Paper 1 Question Paper {held} with Answers – {cycle}', notif=f'UGC NET {cycle} · conducted by CBSE · held {held}',
-                held=held, key=f"CBSE's final answer key ({keydate})", fmt='mcq', slug=f'ugc-net-paper-1-question-paper-{slugd}-with-answers',
-                kwname=f'UGC NET Paper 1 {held}', hi_paper=f'पेपर-1 ({d} {dict(January="जनवरी", July="जुलाई", November="नवंबर")[mon]} {y})',
+                held=held, key=f"CBSE's {final}answer key ({keydate})", fmt='mcq', slug=f'ugc-net-paper-1-question-paper-{slugd}-with-answers',
+                kwname=f'UGC NET Paper 1 {held}', hi_paper=f'पेपर-1 ({d} {dict(January="जनवरी", July="जुलाई", August="अगस्त", November="नवंबर")[mon]} {y})',
                 blurb=f'Paper I (General Paper on Teaching & Research Aptitude), conducted by CBSE on paper: {nq}, 100 marks, two marks each, no negative marking, {time_}.', mins=60)
 UGN_PAPERS = [
   _ugn('n26a', 1, '6 January 2026', 1), _ugn('n26b', 1, '7 January 2026', 1), _ugn('s26a', 2, '6 January 2026', 1),
@@ -1911,6 +1915,8 @@ UGN_PAPERS = [
   _ugo('n18a', '8 July 2018', 'July 2018', '31 July 2018', '50 questions', '1 hour'),
   _ugo('n17b', '5 November 2017', 'November 2017', '29 December 2017', '50 questions', '1 hour 15 minutes'),
   _ugo('n17a', '22 January 2017', 'January 2017', '25 May 2017', '60 questions, of which candidates answered any 50', '1 hour 15 minutes'),
+  _ugo('n16b', '28 August 2016', 'July 2016 re-test', '31 August 2016', '60 questions, of which candidates answered any 50', '1 hour 15 minutes', final=''),
+  _ugo('n16a', '10 July 2016', 'July 2016', '4 November 2016', '60 questions, of which candidates answered any 50', '1 hour 15 minutes', final=''),
 ]
 UGN_SUBJECTS = [
   ('tap', 'Teaching Aptitude', 'teaching-aptitude', ['Teaching: Concepts & Levels', 'Learner Characteristics', 'Teaching Methods & Support Systems', 'Evaluation Systems']),
@@ -1944,13 +1950,13 @@ def FAQ_UGN(total, npapers):
     return [
       ('Where can I get UGC NET previous year question papers with answers?',
        f'This page has {total} questions from {npapers} UGC NET papers: Paper I (Teaching & Research Aptitude) from 12 shifts of October 2022 to January 2026 '
-       'and from CBSE\'s three papers of January 2017, November 2017 and July 2018, and Paper II Political Science from 11 shifts, each in English and Hindi '
+       'and from CBSE\'s five papers of 2016, 2017 and 2018, and Paper II Political Science from 11 shifts, each in English and Hindi '
        'with the answer and an explanation.'),
       ('Are the answers official?',
        "Yes, wherever it could be checked: NTA publishes a final answer key that lists each question's ID and the correct option. NTA does not "
        'publish the shift papers as documents, so each paper here comes from a candidate\'s copy, and most questions were matched to the final key '
        'by their Question ID. The rest were checked question by question. Questions NTA dropped are left out; where NTA accepted two options, '
-       'both are marked correct. The 2017 and 2018 papers are CBSE\'s own booklets with the answers of CBSE\'s final keys.'),
+       'both are marked correct. The papers of 2016 to 2018 are CBSE\'s own booklets with the answers of CBSE\'s keys.'),
       ('What is the UGC NET exam pattern?',
        'UGC NET is a computer-based test of 3 hours with two papers and no break: Paper I (General Paper on Teaching and Research Aptitude), 50 questions '
        'for 100 marks, and Paper II (the subject), 100 questions for 200 marks. Every question carries 2 marks and there is no negative marking.'),
@@ -5194,8 +5200,8 @@ def exam_confs():
            eyebrow=f"Railway Recruitment Boards · NTPC · CBT-1 &amp; CBT-2 · {N['years']}",
            papers_note=("Every paper is RRB's own question paper as candidates print it from the RRB portal (the response sheet released with the answer key), with the answer RRB marked as correct. "
                         "RRB does not publish a separate final key for NTPC, so a few answers may have changed after objections. "
-                        "Each shift had a different paper. Every question is in English and Hindi, from RRB's English and Hindi papers of the same shift; for the shifts of "
-                        "18 and 24 March 2026, 8 January 2021 and 28 December 2020 only the English paper was found, so their Hindi is Learn with Anil's translation.")),
+                        "Each shift had a different paper. Every question is in English and Hindi, from RRB's English and Hindi papers of the same shift; for eight shifts "
+                        "(16 and 17 March 2026 Shift 2, 18 and 24 March 2026 Shift 1, 28 and 29 December 2020, 4 and 8 January 2021) only the English paper was found, so their Hindi is Learn with Anil's translation.")),
       dict(id='rrb-group-d', dir='rrb-group-d', src='rrb-group-d', key='rrb-d', name='RRB Group D', short='RRB Group D', seo='RRB Group D',
            slugp='rrb-group-d', papers=RRBD_PAPERS, subjects=RRBD_SUBJECTS, faq=FAQ_RRBD, board='RRB', l2=L2_HI, pb='/rrb-group-d/',
            keyname="RRB's answer key", keyshort="RRB's answer key (as marked on its question papers)",
@@ -5999,22 +6005,22 @@ def exam_confs():
            seo='UGC NET Paper 1 & Political Science', slugp='ugc-net', papers=UGN_PAPERS, subjects=UGN_SUBJECTS, faq=FAQ_UGN, board='NTA', l2=L2_HI,
            pb='/ugc-net/', keyname="NTA's final answer key", keyshort="the final answer keys of NTA and CBSE",
            hi_name='यूजीसी नेट (पेपर-1 एवं राजनीति विज्ञान)', hi_paper='प्रश्न पत्र', subj_te=UGN_SUBJ_HI,
-           title="UGC NET Previous Year Question Papers with Answers – Paper 1 & Political Science (2022–2026), Hindi & English | Learn with Anil",
+           title="UGC NET Previous Year Question Papers with Answers – Paper 1 & Political Science (2016–2026), Hindi & English | Learn with Anil",
            h1='UGC NET Paper 1 &amp; Political Science previous papers <em>with answers.</em>',
            aka=('University Grants Commission National Eligibility Test (UGC NET), conducted by the National Testing Agency (NTA) for Assistant Professor, '
                 'Junior Research Fellowship and PhD admission: Paper I (Teaching & Research Aptitude) and Paper II Political Science, '
-                'shift papers from October 2022 to January 2026, and CBSE\'s Paper I of 2017 and 2018.'),
+                'shift papers from October 2022 to January 2026, and CBSE\'s Paper I of 2016, 2017 and 2018.'),
            aka_short='UGC NET (NTA): Paper I and Political Science',
            l2line='यूजीसी नेट पेपर-1 (शिक्षण एवं शोध अभिवृत्ति) और राजनीति विज्ञान के पिछले पाँच वर्षों के प्रश्न पत्र — हिंदी और अंग्रेज़ी में, उत्तर एवं व्याख्या सहित।',
            desc=lambda t: (f"UGC NET previous year question papers with answers: Paper 1 (Teaching & Research Aptitude) and Political Science, {t:,} questions "
-                           f"from papers of 2017–2026 in Hindi and English, with the final answer key of NTA or CBSE, explanations, unit-wise practice and mock tests "
+                           f"from papers of 2016–2026 in Hindi and English, with the final answer key of NTA or CBSE, explanations, unit-wise practice and mock tests "
                            f"for UGC NET December 2026."),
            eyebrow='NTA · UGC NET · Paper I & Political Science',
            papers_note=("NTA does not publish the shift question papers as documents. Each paper here was taken from a candidate's copy, and its answers were "
                         "matched to NTA's final answer key by Question ID wherever the shift's paper could be read; the remaining answers were checked question "
                         "by question. Every question is in English and Hindi. Reading-comprehension passages are not reproduced, and questions NTA dropped are "
-                        "left out; where NTA accepted two options, both are marked correct. The Paper I booklets of January 2017, November 2017 and July 2018 are "
-                        "CBSE's own (CBSE conducted UGC NET until July 2018), with CBSE's final keys; one question of November 2017 for which CBSE gave marks to all is left out.")),
+                        "left out; where NTA accepted two options, both are marked correct. The Paper I booklets of July and August 2016, January and November 2017 and July 2018 are "
+                        "CBSE's own (CBSE conducted UGC NET until July 2018), with CBSE's keys; two questions (one of July 2016, one of November 2017) that CBSE's key does not score are left out, and so are the questions on reading passages.")),
       dict(id='uppsc-ro-aro', dir='uppsc-ro-aro', src='uppsc-ro-aro', key='up-roaro', name='UPPSC RO/ARO', short='UPPSC RO/ARO', seo='UPPSC RO ARO',
            slugp='uppsc-ro-aro', papers=URA_PAPERS, subjects=URA_SUBJECTS, faq=FAQ_URA, board='UPPSC', l2=L2_HI, pb='/uppsc-ro-aro/',
            keyname="UPPSC's answer key", keyshort="UPPSC's answer key",
@@ -8006,7 +8012,7 @@ def FAQ_NTPC(total, npapers):
        'RRB holds NTPC CBT-1 over many days with three shifts a day, and every shift gets a different question paper. This page gives whole shifts, so you can take each one as a real test.'),
       ('Is the RRB NTPC question paper available in Hindi?',
        'Yes. Tap हिंदी at the top of the page to see every question and option in Hindi, as printed in RRB\'s Hindi paper of the same shift, with the explanation in Hindi. Tap EN to switch back. '
-       'For four shifts (18 and 24 March 2026, 8 January 2021 and 28 December 2020) only RRB\'s English paper was found, so their Hindi is Learn with Anil\'s translation.'),
+       'For eight shifts (16 and 17 March 2026 Shift 2, 18 and 24 March 2026 Shift 1, 28 and 29 December 2020, 4 and 8 January 2021) only RRB\'s English paper was found, so their Hindi is Learn with Anil\'s translation.'),
       ('Is there an RRB NTPC mock test?',
        'Yes. Every shift paper here can be taken as a timed mock test with the real 90-minute limit, and subject-wise sectional tests (Mathematics, Reasoning, General Awareness) are built from the same RRB questions. All of it is in the ₹149 All-in-One Pass.'),
       ('Do I need to register?',
@@ -14153,7 +14159,9 @@ def paper_page(conf, p, qs, papers, subj, subs, title, desc, can, kw, alt, pkey,
     if p.get('own'): ks = fmt + '.'
     elif kl.startswith(('answers', 'learn with anil')): ks = pkey[0].upper() + pkey[1:] + '.'
     else: ks = f'Answers from {pkey}.'
-    ls = ((conf.get('l2_line') or f'Every question is shown in English and {l2["name"]}, as printed in the '
+    hi_own = any(x['id'] == p['id'] and x.get('hi_own') for x in conf['papers'])   # 21 Dec 2026: these pages had said the Hindi was the board's
+    ls = f'The questions are in English, as printed in the board\'s paper; the {l2["name"]} is Learn with Anil\'s translation.' if hi_own and langs['both'] else (
+         (conf.get('l2_line') or f'Every question is shown in English and {l2["name"]}, as printed in the '
            + ('question paper.' if 'CBT' in p['notif'] or 'CBRT' in p['notif'] else 'booklet.')) if langs['both']
           else f'The questions are in {l2["name"]}, as printed.' if langs['label'] == l2['label'] else '')
     about_t = about_text or ' '.join(x for x in (p['blurb'], held + '.' if held else '', ks, ls) if x)
