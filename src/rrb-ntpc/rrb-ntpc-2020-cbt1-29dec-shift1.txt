@@ -1,0 +1,955 @@
+# RRB NTPC CBT-1 (CEN 01/2019, graduate and undergraduate posts), held 29 December 2020, Shift 1 (10:30 AM - 12:00 PM). 100 questions, 100 marks, 90 minutes, -1/3 for a wrong answer.
+# Source: the question paper as printed from the RRB portal (candidate response sheet, copy via Schools360's Drive); answers are the options RRB marked correct on that sheet. Left out: Q100 (RRB cancelled it for all candidates). Explanations by Learn with Anil.
+
+Q 1 | geo | Environment & Ecology
+Which of the following is a tiger reserve?
+(1) Great Himalayan National park
+(2) Gir Wildlife Sanctuary
+(3) Jim Corbett National park
+(4) Kedarnath Wildlife Sanctuary
+= 3
+~ Jim Corbett National Park in Uttarakhand is a tiger reserve. It was set up in 1936 as Hailey National Park, the first national park of India, and Project Tiger was launched here in 1973. The other three are protected areas but not tiger reserves. Great Himalayan National Park is in Kullu, Himachal Pradesh, and is a UNESCO World Heritage Site. Gir in Gujarat is the home of the Asiatic lion, not the tiger. Kedarnath Wildlife Sanctuary in Uttarakhand is known for the musk deer.
+
+Q 2 | qa | Trigonometry & Heights
+Evaluate:
+cos 20° cos 40° cos 80°
+(1) 1/2
+(2) 1/4
+(3) 1/8
+(4) 1/32
+= 3
+~ Use the formula sin 2A = 2 sin A cos A again and again. Let P = cos 20° cos 40° cos 80°. Multiply both sides by 8 sin 20°. First, 2 sin 20° cos 20° = sin 40°. Then 2 sin 40° cos 40° = sin 80°. Then 2 sin 80° cos 80° = sin 160°. So 8 sin 20° × P = sin 160°. But sin 160° = sin (180° − 20°) = sin 20°. So 8P = 1 and P = 1/8. The same result comes from the short formula cos A cos (60° − A) cos (60° + A) = (1/4) cos 3A with A = 20°, which gives (1/4) × (1/2) = 1/8.
+
+Q 3 | qa | Geometry
+The side of an equilateral triangle ABC is 28 cm. Find the side of another equilateral triangle PQR whose area is 16 times the area of triangle ABC.
+(1) 122 cm
+(2) 112 cm
+(3) 56 cm
+(4) 102 cm
+= 2
+~ All equilateral triangles are similar to each other, and the areas of similar triangles are in the ratio of the squares of their sides. So (side of PQR)^2 : (side of ABC)^2 = 16 : 1. Taking the square root, side of PQR : side of ABC = 4 : 1. The side of ABC is 28 cm, so the side of PQR = 4 × 28 = 112 cm. A side of 56 cm would be only double, which makes the area 4 times and not 16 times.
+
+Q 4 | ih | Medieval India
+One of the most important teachers of Chishti Silsila, Shaikh Moinuddin Chishti dargah is located at _______.
+(1) Fatehpur Sikri
+(2) Kashmir
+(3) Ajmer
+(4) Delhi
+= 3
+~ Shaikh Moinuddin Chishti, also called Khwaja Gharib Nawaz, settled at Ajmer in Rajasthan and brought the Chishti order into wide fame in India. His dargah, Ajmer Sharif, is there, and the Mughal emperor Akbar visited it many times. The other places have different shrines. Fatehpur Sikri has the tomb of Shaikh Salim Chishti. Delhi has the dargahs of Qutbuddin Bakhtiyar Kaki and Nizamuddin Auliya, who were later teachers of the same order. Kashmir is not the place of his dargah.
+
+Q 5 | comp | Internet, Networking & Security
+Which is not a web browser from the following?
+(1) Safari
+(2) Opera
+(3) Mozilla Firefox
+(4) Google
+= 4
+~ A web browser is a program used to open and view web pages. Safari (made by Apple), Opera and Mozilla Firefox are all web browsers. Google is a company and the name of its search engine, a website that finds pages on the internet. We open the Google search page inside a browser, so Google itself is not a browser. The browser made by Google is called Google Chrome, and students often mix up the two names.
+
+Q 6 | qa | Algebra
+If x^3 + y^3 = 35, x + y = 5, find the value of:
+x^4 + y^4
+(1) 97
+(2) 79
+(3) 98
+(4) 87
+= 1
+~ Use (x + y)^3 = x^3 + y^3 + 3xy(x + y). Putting the values, 125 = 35 + 15xy, so 15xy = 90 and xy = 6. Now x^2 + y^2 = (x + y)^2 − 2xy = 25 − 12 = 13. Then x^4 + y^4 = (x^2 + y^2)^2 − 2(xy)^2 = 13^2 − 2 × 36 = 169 − 72 = 97. Quick check: numbers with sum 5 and product 6 are 2 and 3, and 2^4 + 3^4 = 16 + 81 = 97.
+
+Q 7 | qa | Percentage, Profit & Interest
+A sum of ₹5,000 was lent partly at 5% simple interest per annum and partly at 10% simple interest per annum. Total interest received after 5 years was ₹1,750. Find the amount of money that was lent out at 10% simple interest per annum.
+(1) ₹2,500
+(2) ₹2,000
+(3) ₹3,000
+(4) ₹3,500
+= 2
+~ Let the amount lent at 10% be ₹x. Then ₹(5,000 − x) was lent at 5%. In 5 years, simple interest at 10% is 50% of x, and at 5% it is 25% of (5,000 − x). So 0.50x + 0.25(5,000 − x) = 1,750. This gives 0.25x + 1,250 = 1,750, so 0.25x = 500 and x = 2,000. Check: ₹2,000 at 10% for 5 years gives ₹1,000 and ₹3,000 at 5% for 5 years gives ₹750, total ₹1,750.
+
+Q 8 | ih | Modern India
+The exile of the ruler of which kingdom was termed as "The life has gone out of the body"?
+(1) Punjab
+(2) Maratha lands
+(3) Bengal
+(4) Awadh
+= 4
+~ The words are about Awadh. The British annexed Awadh in 1856, saying that it was badly governed, and its Nawab Wajid Ali Shah was removed and exiled to Calcutta. He was much loved by the people, and many followed him with songs of sorrow. A writer of the time said that the life had gone out of the body and that the town of Lucknow was left lifeless. This grief and anger helped to make Awadh a main centre of the revolt of 1857. The line was not said of Punjab, the Maratha lands or Bengal.
+
+Q 9 | eco | Planning, Growth & Budget
+What kind of a tax is GST?
+(1) Value Added Tax
+(2) Indirect Tax
+(3) Direct Tax
+(4) Income tax
+= 2
+~ GST, the Goods and Services Tax, is an indirect tax. The seller collects it from the buyer and pays it to the government, so the person who pays it to the government is not the one who bears its burden. It began in India on 1 July 2017 through the 101st Constitutional Amendment and replaced many taxes such as central excise duty, service tax and most of the state VAT. Income tax is a direct tax, because the same person earns, bears and pays it. VAT was a separate older sales tax.
+
+Q 10 | qa | Data Interpretation & Statistics
+If the ratio of mean and median of a certain data is 4 : 5, then find the ratio of its mean and mode.
+(1) 5 : 7
+(2) 3 : 7
+(3) 4 : 7
+(4) 5 : 4
+= 3
+~ The three averages are linked by the empirical relation Mode = 3 × Median − 2 × Mean. The mean and the median are in the ratio 4 : 5, so take the mean as 4k and the median as 5k. Then Mode = 3 × 5k − 2 × 4k = 15k − 8k = 7k. So Mean : Mode = 4k : 7k = 4 : 7. Remember that it is three times the median minus two times the mean. Changing these two numbers is the most common mistake here.
+
+Q 11 | qa | Data Interpretation & Statistics
+The following bar graph shows the number of web series released by a subscription service mobile application in various years from 2014-2018 and the line graph shows the number of web series with a rating of less than 5 stars. Find the approximate total percentage of web series with a rating 5 star and above from 2014 to 2018.
+(1) 74
+(2) 71
+(3) 72
+(4) 75
+= 1
+! img/a2029-q11.png
+~ From the bar graph, the total number of web series is 30 + 35 + 35 + 42 + 48 = 190. From the line graph, the number with a rating of less than 5 stars is 6 + 9 + 11 + 12 + 12 = 50. So the number with a rating of 5 stars and above is 190 − 50 = 140. The needed percentage = (140 ÷ 190) × 100 = 73.68, which is about 74%. Work with the totals of all five years. Do not take the average of the five yearly percentages.
+
+Q 12 | qa | Number System & Simplification
+Find the sum of all the numbers between 100 and 200 which are divisible by 12.
+(1) 1200
+(2) 1400
+(3) 1600
+(4) 1240
+= 1
+~ The first multiple of 12 after 100 is 12 × 9 = 108, and the last one before 200 is 12 × 16 = 192. So the numbers are 108, 120, 132, 144, 156, 168, 180 and 192. The number of terms is 16 − 9 + 1 = 8. They form an arithmetic progression, so the sum = (number of terms ÷ 2) × (first term + last term) = (8 ÷ 2) × (108 + 192) = 4 × 300 = 1200.
+
+Q 13 | rea | Series
+Select the option that will fill in the blank and complete the given series.
+ABCD, ACEG, _______, AEIM.
+(1) ADGJ
+(2) AFJN
+(3) ABEG
+(4) ADIN
+= 1
+~ Every group starts with A, and the gap between the letters grows by one from group to group. In ABCD each letter moves +1. In ACEG each letter moves +2 (A, C, E, G). In AEIM each letter moves +4 (A, E, I, M). So the missing third group must move +3 each time: A + 3 = D, D + 3 = G, G + 3 = J, which gives ADGJ. AFJN moves +5, +4, +4, ABEG moves +1, +3, +2 and ADIN moves +3, +5, +5, so they do not fit.
+
+Q 14 | qa | Data Interpretation & Statistics
+The following pie-chart shows the percentage of students of a metro city enrolled in various hobby classes during summer vacation in 2018. If the total number of students is 3500, find the total number of students enrolled in karate, cooking and creative writing.
+(1) 1605
+(2) 1645
+(3) 1665
+(4) 1650
+= 2
+! img/a2029-q14.png
+~ Read the three shares from the pie chart with the help of the colour list: karate (yellow) is 25%, cooking (grey) is 8% and creative writing (green) is 14%. Together they are 25 + 8 + 14 = 47% of all the students. The total number of students is 3500, so the number in these three classes = 47% of 3500 = (47 × 3500) ÷ 100 = 47 × 35 = 1645. Adding the percentages first saves time, because only one multiplication is then needed.
+
+Q 15 | eco | Schemes & Welfare
+Who is the inspiration behind Saansad Adarsh Gram Yojana?
+(1) Jawaharlal Nehru
+(2) Mahatma Gandhi
+(3) Sardar Vallabh Bhai Patel
+(4) Lal Bahadur Shastri
+= 2
+~ Saansad Adarsh Gram Yojana was launched on 11 October 2014 by Prime Minister Narendra Modi. It draws on Mahatma Gandhi's idea of a model village (adarsh gram) and of gram swaraj, that is, villages that are clean, self-reliant and well run. Under it each Member of Parliament adopts a gram panchayat and guides its all-round development, using money from schemes that already exist. The launch date is the birth anniversary of Jayaprakash Narayan, but he is not among the options. Nehru, Patel and Shastri are not named as the inspiration of this scheme.
+
+Q 16 | comp | Internet, Networking & Security
+HTTP stands for _______
+(1) Hyper Text Test Protocol
+(2) Hyper Text Tool Protocol
+(3) Hyper Text Transfer Protocol
+(4) Hyper Test Transport Protocol
+= 3
+~ HTTP is the short form of Hyper Text Transfer Protocol. It is the set of rules by which a web browser asks a web server for a page and the server sends that page back. Hypertext means text with links to other pages, and the protocol transfers it, so the word is Transfer and not Test, Tool or Transport. When the connection is encrypted for safety, the address begins with HTTPS, where S stands for Secure.
+
+Q 17 | ih | Modern India
+Who painted “In memorium”, a painting dedicated to the British ladies in India during the mutiny of 1857?
+(1) Thomas Jones Barker
+(2) John Tenniel
+(3) Joseph Noel Paton
+(4) Felice Beato
+= 3
+~ "In Memoriam" was painted by Joseph Noel Paton about two years after the revolt of 1857. It shows English women and children huddled together in a circle, waiting helplessly for something terrible, and it was meant to stir the anger and pity of the British public. Thomas Jones Barker painted "The Relief of Lucknow" in 1859. John Tenniel was a cartoonist of the British magazine Punch. Felice Beato was a photographer who took well-known pictures of Lucknow and other places after the revolt.
+
+Q 18 | qa | Number System & Simplification
+Simplify:
+24 + 7.2 ÷ 8 − 3 × 2.3 + 5
+(1) 26
+(2) 18
+(3) 32
+(4) 23
+= 4
+~ Follow the BODMAS order: division and multiplication come before addition and subtraction. Division: 7.2 ÷ 8 = 0.9. Multiplication: 3 × 2.3 = 6.9. Now the expression becomes 24 + 0.9 − 6.9 + 5. Going from left to right, 24 + 0.9 = 24.9, then 24.9 − 6.9 = 18, and 18 + 5 = 23. A student who forgets to add the last 5 will stop at 18, which is given as a wrong option.
+
+Q 19 | qa | Percentage, Profit & Interest
+In an election between Rana and Ranvir, Rana got 40% of the votes and was defeated by 60,000 votes. Find the number of votes polled in favour of Ranvir.
+(1) 1,20,000
+(2) 1,60,000
+(3) 1,70,000
+(4) 1,80,000
+= 4
+~ There are only two candidates, so if Rana got 40% of the votes, Ranvir got 100 − 40 = 60%. The difference between them is 60 − 40 = 20% of the total votes, and this is given as 60,000. So 1% = 3,000 votes and the total is 3,00,000 votes. Votes for Ranvir = 60% of 3,00,000 = 1,80,000. Check: Rana got 1,20,000 votes, and 1,80,000 − 1,20,000 = 60,000. The option 1,20,000 is the number of votes of Rana, not of Ranvir.
+
+Q 20 | qa | Mensuration
+The total cost of flooring a room at ₹12.50 per m^2 is ₹3,675. If the breadth and length are in the ratio 2 : 3, find its length.
+(1) 18 m
+(2) 15 m
+(3) 14 m
+(4) 21 m
+= 4
+~ First find the area of the floor. Area = total cost ÷ rate = 3,675 ÷ 12.50 = 294 m^2. Let the breadth be 2x and the length be 3x. Then 2x × 3x = 6x^2 = 294, so x^2 = 49 and x = 7. So the length = 3 × 7 = 21 m and the breadth = 2 × 7 = 14 m. Check: 21 × 14 = 294 m^2 and 294 × 12.50 = ₹3,675. The option 14 m is the breadth, not the length.
+
+Q 21 | qa | Percentage, Profit & Interest
+The cost price of 8 tables is equal to the selling price of 5 tables. Find the percentage gain.
+(1) 40 %
+(2) 60 %
+(3) 30 %
+(4) 45 %
+= 2
+~ Let the cost price of one table be ₹1. Then the cost price of 8 tables is ₹8, and this equals the selling price of 5 tables. So for 5 tables the selling price is ₹8, while their cost price is ₹5. The gain on 5 tables is 8 − 5 = ₹3. Gain per cent = (3 ÷ 5) × 100 = 60%. In short, gain % = (8 − 5) ÷ 5 × 100. Always divide by the number of articles sold, here 5, and not by 8.
+
+Q 22 | qa | Number System & Simplification
+If √4624 = 68, then the value of:
+√46.24 + √0.4624 + √0.004624
+(1) 7.548
+(2) 7.854
+(3) 7.458
+(4) 7.648
+= 1
+~ In a square root, every two decimal places in the number give one decimal place in the root. We know that √4624 = 68. The number 46.24 has two decimal places, so √46.24 = 6.8. The number 0.4624 has four decimal places, so √0.4624 = 0.68. The number 0.004624 has six decimal places, so √0.004624 = 0.068. Adding them, 6.8 + 0.68 + 0.068 = 7.548. Write the decimal points one below the other while adding, so that no digit goes to the wrong place.
+
+Q 23 | cur | Awards, Books & Persons
+Name the female wrestler recommended by Wrestling Federation of India for the prestigious 2020 Rajiv Gandhi Khel Ratna Award.
+(1) Babita Kumari
+(2) Vinesh Phogat
+(3) Sakshi Malik
+(4) Kavita Devi
+= 2
+~ The Wrestling Federation of India sent the name of Vinesh Phogat for the Rajiv Gandhi Khel Ratna Award of 2020, and she received it that year along with Rohit Sharma, Manika Batra, Rani Rampal and Mariyappan Thangavelu. She had won gold medals at the 2018 Commonwealth Games and the 2018 Asian Games. Sakshi Malik, who won a bronze medal at the Rio Olympics, had already received this award in 2016. The award was renamed the Major Dhyan Chand Khel Ratna Award in 2021.
+
+Q 24 | geo | Indian Geography
+Which of the following is the highest peak in India?
+(1) Anamudi
+(2) Mt. Everest
+(3) Kamet
+(4) Kanchanjunga
+= 4
+~ Kanchanjunga, about 8,586 m high, stands on the border of Sikkim and Nepal. It is the highest peak in India among the given options and the third highest in the world. Mount Everest, the highest peak in the world at about 8,849 m, is on the border of Nepal and China (Tibet), not in India. Kamet, about 7,756 m, is in Uttarakhand. Anamudi in Kerala, about 2,695 m, is the highest peak of South India only.
+
+Q 25 | cur | Static GK & Culture
+Name India’s first Superfast train.
+(1) Shatabdi
+(2) Duronto
+(3) Deccan Queen
+(4) Rajdhani Express
+= 3
+~ The Deccan Queen, which runs between Mumbai and Pune, is known as India's first superfast train. It started on 1 June 1930, long before the other trains in the list. The Rajdhani Express began in 1969 between New Delhi and Howrah as a fast air-conditioned train linking the capital with big cities. The first Shatabdi Express started in 1988 for day journeys and was named to mark the birth centenary of Jawaharlal Nehru. The Duronto trains started in 2009 as long-distance trains with very few stops.
+
+Q 26 | qa | Time, Work, Speed & Distance
+A train leaves Bangalore railway station at a speed of 80 km/h for Mumbai. After 1 h another train leaves Bangalore railway station for Mumbai at a speed of 100 km/h. How many hours will the second train take to meet the first train?
+(1) 5 h
+(2) 3 h
+(3) 4 h
+(4) 6 h
+= 3
+~ The first train runs alone for 1 hour, so when the second train starts, the first is already 80 × 1 = 80 km ahead. Both trains move in the same direction, so the gap closes at the relative speed 100 − 80 = 20 km/h. Time taken by the second train to catch up = 80 ÷ 20 = 4 hours. Check: in 4 hours the second train covers 100 × 4 = 400 km, and the first train, which has run for 5 hours, has covered 80 × 5 = 400 km. Note that 5 h is the time run by the first train, not the second.
+
+Q 27 | geo | World & Physical Geography
+Ruhr region is the most important industrial region of _______
+(1) Germany
+(2) Denmark
+(3) Hungary
+(4) France
+= 1
+~ The Ruhr region lies in western Germany, in the state of North Rhine-Westphalia, along the river Ruhr, a tributary of the Rhine. It grew into one of the biggest industrial regions of Europe because of its rich coal fields, on which the iron and steel, engineering and chemical industries were built. The river Rhine gave cheap water transport for bringing in iron ore and sending out goods. Cities such as Essen, Dortmund and Duisburg belong to this region. It is not in Denmark, Hungary or France.
+
+Q 28 | ih | Ancient India
+What is the name of the book written by Ernest Mackay about archaeological excavations?
+(1) Early Indus Civilisation
+(2) Deeper Excavations at Mohenjo-daro
+(3) Archaeology of Mohenjo-daro
+(4) Further Excavations at Mohenjo-daro
+= 4
+~ Ernest Mackay was the archaeologist who carried on the digging at Mohenjo-daro after the work led by John Marshall. His report on this work, covering the excavations of 1927 to 1931, was published in 1938 under the title Further Excavations at Mohenjo-daro. The word 'Further' shows that it continues Marshall's earlier report, Mohenjo-daro and the Indus Civilization (1931). Mackay also wrote a general book on the Indus civilisation, but the book that reports the excavations themselves is option 4.
+
+Q 29 | qa | Number System & Simplification
+Simplify:
+186 − 7 × (63 − 39) + 25 ÷ 5
+(1) 23
+(2) 32
+(3) 24
+(4) 33
+= 1
+~ Follow the BODMAS order: brackets first, then division and multiplication, then addition and subtraction. Bracket: 63 − 39 = 24. The expression becomes 186 − 7 × 24 + 25 ÷ 5. Multiplication: 7 × 24 = 168. Division: 25 ÷ 5 = 5. Now it is 186 − 168 + 5. Working from left to right, 186 − 168 = 18 and 18 + 5 = 23. A common mistake is to add 168 and 5 first and then subtract, which gives a wrong value.
+
+Q 30 | pol | Constitution & Rights
+On which date is the Constitution Day of India celebrated?
+(1) 26th January
+(2) 26th November
+(3) 15th August
+(4) 14th April
+= 2
+~ The Constituent Assembly adopted the Constitution of India on 26 November 1949, so this date is kept as Constitution Day (Samvidhan Divas). The Government of India has observed it every year since 2015, the 125th birth anniversary year of Dr B. R. Ambedkar. The Constitution came into full force on 26 January 1950, and that day is Republic Day. 15 August is Independence Day, and 14 April is Ambedkar Jayanti, the birthday of Dr Ambedkar.
+
+Q 31 | sci | Biology
+Excessive curvature of eye lens leads to _______
+(1) hypermetropia
+(2) colour blindness
+(3) cataract
+(4) myopia
+= 4
+~ When the eye lens is too curved, its focal length becomes short and it bends light too much. Rays from a distant object then meet in front of the retina, so far things look blurred while near things are seen clearly. This defect is myopia, or short-sightedness, and it is corrected with a concave lens. Myopia can also be caused by a long eyeball. In hypermetropia the focal length is too long or the eyeball too short. Cataract is clouding of the lens, and colour blindness is a fault in the colour-sensing cone cells of the retina.
+
+Q 32 | rea | Blood Relations & Directions
+If 'a*b' means 'a is the brother of b', 'a#b' means 'a is the father of b' and 'a$b' means 'a is the wife of b', then which of the following relationships means 'r is the son of p'?
+(1) p$q#r
+(2) p#q$r
+(3) p*q*r
+(4) p*q#r
+= 1
+~ Take the options one by one. p$q#r: p is the wife of q and q is the father of r, so p is the mother of r and r is the child of p. p#q$r: p is the father of q and q is the wife of r, so r is the son-in-law of p. p*q*r: p, q and r are brothers or siblings. p*q#r: p is the brother of q, who is the father of r, so p is the uncle of r. Only the first option makes r a child of p. The sex of r is not actually stated, but no other option can mean 'r is the son of p'.
+
+Q 33 | rea | Mathematical Operations
+If '@' indicates either '+' or '×'; what will be the minimum value of '1@2@3@4@5'?
+(Note: We have a choice to replace each of the four @ signs in the expression by either '+' or '×' operation)
+(1) 12
+(2) 13
+(3) 14
+(4) 15
+= 3
+~ If all four signs are '+', the value is 1 + 2 + 3 + 4 + 5 = 15. Now see where '×' can make the value smaller. Multiplying by 1 does not increase a number: 1 × 2 = 2, while 1 + 2 = 3, so the first sign should be '×'. For the other numbers multiplication gives more than addition, for example 2 × 3 = 6 but 2 + 3 = 5, and 4 × 5 = 20 but 4 + 5 = 9. So the other three signs should be '+'. The minimum value is 1 × 2 + 3 + 4 + 5 = 14.
+
+Q 34 | sci | Biology
+Bile is secreted by the _______.
+(1) pancreas
+(2) gall bladder
+(3) stomach
+(4) liver
+= 4
+~ Bile is made and secreted by the liver, the largest gland of the human body. The gall bladder only stores and concentrates bile and then releases it into the small intestine through the bile duct, so it is a common wrong choice. Bile has no digestive enzyme, but its salts break large fat drops into tiny ones (emulsification) and make the acidic food coming from the stomach alkaline. The pancreas secretes pancreatic juice with enzymes such as trypsin and lipase, and the stomach secretes gastric juice with hydrochloric acid and pepsin.
+
+Q 35 | rea | Series
+Select the letter-cluster from among the given options that can replace the question mark (?) in the following series.
+KABL, MCDN, OEFP, QGHR, ?
+(1) UQRV
+(2) YBAZ
+(3) SIJT
+(4) WSTX
+= 3
+~ Look at each position separately. First letters: K, M, O, Q move ahead by 2 each time, so the next is S. Second letters: A, C, E, G also move by 2, so the next is I. Third letters: B, D, F, H give J. Fourth letters: L, N, P, R give T. So the next cluster is SIJT. You can also see that the outer letters run in order KL, MN, OP, QR, ST and the inner letters run in order AB, CD, EF, GH, IJ. The other three options do not start with S.
+
+Q 36 | qa | Mensuration
+A 2 m deep and 21 m wide river is flowing at the rate of 5 km/h. How many kilolitres of water will fall into the sea in 10 min?
+(1) 3500 kl
+(2) 35000 kl
+(3) 33000 kl
+(4) 350 kl
+= 2
+~ The water that falls into the sea in 10 minutes forms a cuboid whose length is the distance the river flows in that time. Speed = 5 km/h = 5000 m in 60 minutes, so in 10 minutes the water moves 5000 × 10/60 = 2500/3 m. Volume = depth × width × length = 2 × 21 × 2500/3 = 42 × 2500/3 = 14 × 2500 = 35000 m^3. Since 1 m^3 = 1000 litres = 1 kilolitre, the volume is 35000 kl.
+
+Q 37 | rea | Analogy & Classification
+Select the option that is related to the fourth term in the same way as the first term is related to the second term.
+Sun : Earth : : _______ : Moon
+(1) Earth
+(2) Star
+(3) Meteoroid
+(4) Comet
+= 1
+~ In the first pair, the Earth revolves around the Sun, so the first term is the body at the centre and the second term is the body that moves round it. In the second pair the moving body is the Moon, and the Moon revolves around the Earth, as it is the Earth's natural satellite. So the missing term is Earth: Sun : Earth :: Earth : Moon. The Moon does not revolve around another star, a meteoroid or a comet, so the other options do not keep the same relation.
+
+Q 38 | rea | Syllogism & Statements
+Read the given statements and conclusions carefully. Assuming that the information given in the statements is true, even if it appears to be at variance with commonly known facts, decide which of the given conclusions logically follow(s) from the statements.
+Statements:
+1: All chocolates are candies.
+2: All candies are toffees.
+Conclusions:
+1: All chocolates are toffees.
+2: All toffees are chocolates.
+(1) Neither conclusion 1 nor conclusion 2 follows.
+(2) Both conclusion 1 and conclusion 2 follow.
+(3) Only conclusion 1 follows.
+(4) Only conclusion 2 follows.
+= 3
+~ Draw three circles, one inside the other. The circle of chocolates lies inside the circle of candies, and the circle of candies lies inside the circle of toffees. So every chocolate is a candy and therefore also a toffee: conclusion 1 follows. Conclusion 2 turns this round and says that every toffee is a chocolate. This is not certain, because there can be toffees in the big circle that lie outside the circle of chocolates. 'All A are B' never gives 'All B are A'. So only conclusion 1 follows.
+
+Q 39 | pol | Constitution & Rights
+In the Indian Constitution, from which country were the concepts of liberty, equality and fraternity adopted?
+(1) Japan
+(2) France
+(3) USSR
+(4) Britain
+= 2
+~ Liberty, equality and fraternity were the ideals of the French Revolution of 1789, and they were taken into the Preamble of the Indian Constitution from France. The idea of a republic is also linked with the French Constitution. From Britain, India took the parliamentary form of government, the rule of law and single citizenship. From the USSR came the Fundamental Duties and the ideal of justice (social, economic and political) in the Preamble. From Japan came the phrase 'procedure established by law'.
+
+Q 40 | cur | National
+Who has been appointed as the Governor of the state of Telangana in Sept, 2019?
+(1) Jagdish Mukhi
+(2) Lalji Tandon
+(3) OP Kohli
+(4) Tamilisai Soundararajan
+= 4
+~ On 1 September 2019 Dr Tamilisai Soundararajan was appointed Governor of Telangana, and she took the oath on 8 September 2019. She followed E. S. L. Narasimhan and was the first woman Governor of Telangana. She is a doctor by training and was the president of the BJP in Tamil Nadu before this. At that time Jagdish Mukhi was the Governor of Assam and Lalji Tandon was the Governor of Madhya Pradesh. O. P. Kohli had been the Governor of Gujarat till July 2019.
+
+Q 41 | sci | Science & Technology
+Thumba was chosen as the ideal site for rocket launch due to the presence of _______
+(1) Equatorial electrojets
+(2) Geomagnetic jets
+(3) Electro magna jets
+(4) Magna jets
+= 1
+~ Thumba, near Thiruvananthapuram in Kerala, lies very close to the magnetic equator of the Earth. Above this line, at a height of about 100 to 110 km in the ionosphere, a narrow and strong belt of electric current flows from west to east in the daytime. It is called the equatorial electrojet. Balloons cannot reach this height and satellites fly above it, so sounding rockets are the best way to study it. That is why Vikram Sarabhai's team chose Thumba, and the first rocket was launched from there on 21 November 1963. The other three names are not real terms.
+
+Q 42 | cur | International
+Which African country launched the first Malaria vaccine to immunise children on the occasion of World Malaria Day?
+(1) Malawi
+(2) Nairobi
+(3) Ghana
+(4) Kenya
+= 1
+~ Malawi became the first country to give the malaria vaccine RTS,S to children in a routine pilot programme. The launch took place on 23 April 2019, just before World Malaria Day, which is observed on 25 April every year. The vaccine was meant for children up to 2 years of age, and the World Health Organization supported the programme. Ghana and Kenya were the other two countries in the pilot, but they started after Malawi. Nairobi is not a country; it is the capital city of Kenya.
+
+Q 43 | rea | Analogy & Classification
+Four pairs of numbers have been given, out of which three are alike in some manner and one is different. Select the pair that is different from the rest.
+(1) 34, 3
+(2) 54, 5
+(3) 24, 2
+(4) 66, 6
+= 4
+~ In every pair the second number is the tens digit of the first number, so that alone does not separate them. Now look at the rule first number = second number × 10 + 4. For 34, 3: 3 × 10 + 4 = 34. For 54, 5: 5 × 10 + 4 = 54. For 24, 2: 2 × 10 + 4 = 24. For 66, 6: 6 × 10 + 4 = 64, not 66. So three pairs have a first number ending in 4, while 66 ends in 6 and has two equal digits. The odd pair is 66, 6.
+
+Q 44 | geo | World & Physical Geography
+Which country has the most successful cooperative farming?
+(1) Finland
+(2) Norway
+(3) Sweden
+(4) Denmark
+= 4
+~ In cooperative farming, farmers pool their resources of their own will to buy inputs, process and sell their produce, and they share the gain. This movement started in Europe more than a century ago and has been most successful in Denmark, where practically every farmer is a member of a cooperative. Danish cooperatives are specially known for dairy products such as butter and for bacon. Cooperatives have also worked in countries like Norway, Sweden and Finland, but geography textbooks name Denmark as the country with the greatest success.
+
+Q 45 | qa | Number System & Simplification
+Simplify:
+62 ÷ 5 − (8/9 × 18/7) × 7/5 + 5/4 × 16/25
+(1) 12
+(2) 5
+(3) 15
+(4) 10
+= 4
+~ Use the BODMAS order. Bracket: 8/9 × 18/7 = (8 × 2)/7 = 16/7. Then 16/7 × 7/5 = 16/5 = 3.2. Next, 5/4 × 16/25 = 80/100 = 4/5 = 0.8. Division: 62 ÷ 5 = 12.4. Now put these values back: 12.4 − 3.2 + 0.8 = 9.2 + 0.8 = 10. With fractions it is 62/5 − 16/5 + 4/5 = (62 − 16 + 4)/5 = 50/5 = 10, the same result.
+
+Q 46 | qa | Number System & Simplification
+If 1^2 + 2^2 + 3^2 + ........ + 14^2 = 1015, then 3^2 + 6^2 + 9^2 + ....... + 42^2 is equal to:
+(1) 9135
+(2) 9325
+(3) 9315
+(4) 9235
+= 1
+~ Every number in the second series is 3 times the matching number in the first series: 3 = 3 × 1, 6 = 3 × 2, 9 = 3 × 3 and so on up to 42 = 3 × 14. When a number is multiplied by 3, its square becomes 9 times. So 3^2 + 6^2 + 9^2 + ... + 42^2 = 9 × (1^2 + 2^2 + 3^2 + ... + 14^2) = 9 × 1015 = 9135. The given sum can be checked by the formula n(n + 1)(2n + 1)/6 = 14 × 15 × 29/6 = 1015.
+
+Q 47 | sci | Science & Technology
+Which launch vehicle was used to launch Chandrayaan-2?
+(1) ASLV
+(2) GSLV MK-III-M1
+(3) GSLV MK-II
+(4) PSLV-C46
+= 2
+~ ISRO launched Chandrayaan-2 on 22 July 2019 from Sriharikota by the rocket GSLV Mk III-M1. Chandrayaan-2 had an orbiter, the lander Vikram and the rover Pragyan and weighed about 3,850 kg, so it needed India's most powerful rocket, which can carry about 4 tonnes to a geosynchronous transfer orbit. PSLV-C46 launched the RISAT-2B satellite in May 2019. ASLV was a small rocket used in the 1980s and 1990s. GSLV Mk II can carry only a little over 2 tonnes to that orbit. Chandrayaan-1 (2008) had gone up on a PSLV.
+
+Q 48 | rea | Arrangement & Puzzles
+Seven chocolates A, B, C, D, E, F and G are bought at different costs between ₹40 and ₹50 (excluding 40 and 50) but not necessarily in the same order. The cost of chocolate C is five less than that of chocolate E. The cost of the chocolate A is a prime number. The cost of chocolate F is two more than that of chocolate A. The cost of chocolate F is more than that of chocolate E. The cost of chocolate D is an odd number. The cost of chocolate G is three more than the cost of chocolate D. None of the chocolates costs ₹44. The cost of chocolate B is an even number. Which of the following chocolates is costlier than E?
+(1) D
+(2) G
+(3) B
+(4) C
+= 2
+~ Possible costs are 41, 42, 43, 45, 46, 47, 48 and 49. C = E − 5, so E is at least 46, and F, which is more than E, is at least 47. A is prime and F = A + 2, so A = 47 and F = 49. Now E is 46 or 48. If E = 48, then C = 43, and D (odd) = 41 or 45 gives G = D + 3 = 44 or 48; ₹44 is not allowed and 48 is already E. So E = 46 and C = 41. D = 43 would give G = 46, the same as E, so D = 45, G = 48 and B = 42. Only G (₹48) in the options costs more than E (₹46).
+
+Q 49 | ih | Modern India
+Who formed the Indian National Congress?
+(1) W C Banerjee
+(2) A.O Hume
+(3) Pherozeshah Mehta
+(4) Dadabhai Naoroji
+= 2
+~ The Indian National Congress was founded in December 1885 by Allan Octavian Hume, a retired British officer of the Indian Civil Service. Its first session was held in Bombay from 28 December 1885 with 72 delegates. W. C. Banerjee (Womesh Chunder Bonnerjee) was the president of this first session, not the founder. Dadabhai Naoroji and Pherozeshah Mehta were also among the early leaders; Naoroji was the president of the second session at Calcutta in 1886 and Mehta of the 1890 session.
+
+Q 50 | qa | Data Interpretation & Statistics
+The mean of 150 items was found to be 45. If at the time of calculation, two items were wrongly taken as 83 and 76 instead of 38 and 46, then the correct mean is:
+(1) 44.5
+(2) 44
+(3) 43.5
+(4) 43
+= 1
+~ Wrong total = 150 × 45 = 6750. The two wrong values add up to 83 + 76 = 159, and the correct values add up to 38 + 46 = 84. So the total was taken too high by 159 − 84 = 75. Correct total = 6750 − 75 = 6675. Correct mean = 6675 ÷ 150 = 44.5. Short method: the mean falls by 75 ÷ 150 = 0.5, so the correct mean is 45 − 0.5 = 44.5.
+
+Q 51 | qa | Percentage, Profit & Interest
+A sum of money amounts to ₹12,100 in 2 years and ₹13,310 in 3 years, when compounded annually. Find the rate of interest.
+(1) 12%
+(2) 9%
+(3) 10%
+(4) 8%
+= 3
+~ In compound interest, the amount at the end of the 2nd year becomes the principal for the 3rd year. So the interest of the 3rd year = 13,310 − 12,100 = ₹1,210. This interest is earned on ₹12,100 in one year. Rate = (1,210/12,100) × 100 = 10%. Check: 12,100 × 1.10 = 13,310, which matches. The sum itself is not needed, but it works out to 12,100 ÷ 1.21 = ₹10,000. So the rate of interest is 10% per year.
+
+Q 52 | rea | Blood Relations & Directions
+Ram is the brother of Shyam and Mahesh is the father of Ram. Jagat is the brother of Priya and Priya is the daughter of Shyam. How is Mahesh related to Jagat?
+(1) Uncle
+(2) Grandfather
+(3) Father
+(4) Brother
+= 2
+~ Take the relations one by one. Ram and Shyam are brothers, and Mahesh is Ram's father, so Mahesh is also Shyam's father. Priya is Shyam's daughter and Jagat is Priya's brother, so Jagat is Shyam's son. This gives three generations: Mahesh, then Shyam, then Jagat. The father of one's father is the grandfather, so Mahesh is Jagat's grandfather. Jagat's father is Shyam and his uncle is Ram, so the options 'Father' and 'Uncle' do not fit Mahesh.
+
+Q 53 | qa | Percentage, Profit & Interest
+In an examination, 55% candidates passed in English, 35% candidates passed in mathematics and 20% candidates passed in both the subjects. If the total number of failed candidates in both the subjects is 1200, then find how many candidates took the exam.
+(1) 4000
+(2) 3000
+(3) 1200
+(4) 2800
+= 1
+~ Candidates who passed in at least one subject = English + mathematics − both = 55% + 35% − 20% = 70%. The 20% is subtracted once because those candidates were counted in both groups. So the candidates who failed in both subjects = 100% − 70% = 30%. This 30% is given as 1200. Total candidates = 1200 × 100/30 = 4000. Check: 30% of 4000 = 1200, which matches the question. So 4000 candidates took the exam.
+
+Q 54 | cur | International
+Which country leads in the Human Development Index report, 2019?
+(1) Switzerland
+(2) Norway
+(3) Australia
+(4) Singapore
+= 2
+~ The Human Development Report 2019 of the United Nations Development Programme (UNDP) placed Norway first with an HDI value of 0.954. Switzerland was second, and Australia and Singapore were also in the top ten but below these two. India was at rank 129 out of 189 countries. The HDI measures three things: a long and healthy life (life expectancy at birth), knowledge (years of schooling) and a decent standard of living (gross national income per person).
+
+Q 55 | sci | Science & Technology
+Which is India's first super computer?
+(1) Param Yuva
+(2) Param 8000
+(3) Param Biochrome
+(4) Param Padma
+= 2
+~ PARAM 8000 is India's first supercomputer. It was built by the Centre for Development of Advanced Computing (C-DAC), Pune, under the leadership of Dr. Vijay Bhatkar, and was launched in 1991. India developed it on its own after it could not easily buy a supercomputer from abroad. Param Padma and Param Yuva belong to the same PARAM series, but both came later, in the 2000s. Param Biochrome is also not the first machine of the series.
+
+Q 56 | ih | Art & Culture
+When was the Sanchi Stupa declared a world heritage site by UNESCO?
+(1) 1988
+(2) 1990
+(3) 1989
+(4) 1987
+= 3
+~ UNESCO put the 'Buddhist Monuments at Sanchi' on the World Heritage List in 1989. Sanchi is in the Raisen district of Madhya Pradesh. The Great Stupa there was first built by Emperor Ashoka in the 3rd century BCE. It was enlarged later, and its four carved gateways (toranas) were added in the Satavahana period. The other years given, 1987, 1988 and 1990, are not the year in which Sanchi was listed.
+
+Q 57 | cur | International
+As of Nov 2020, who is the Secretary General of the United Nations?
+(1) Antonio Guterres
+(2) Maria Fernanda Espinosa Garcez
+(3) Kofi Annan
+(4) Ban ki-Moon
+= 1
+~ António Guterres of Portugal became the ninth Secretary-General of the United Nations on 1 January 2017, so he held the post in November 2020. He was earlier the Prime Minister of Portugal and the UN High Commissioner for Refugees. Ban Ki-moon of South Korea was the eighth Secretary-General (2007 to 2016), and Kofi Annan of Ghana was the seventh (1997 to 2006). María Fernanda Espinosa Garcés of Ecuador was President of the UN General Assembly (2018-19), not Secretary-General.
+
+Q 58 | ih | Modern India
+Which of the following Viceroy of India did take the initiative to create elected local government bodies?
+(1) Lord Rippon
+(2) Lord Irwin
+(3) Lord Wavell
+(4) Lord Reading
+= 1
+~ Lord Ripon was Viceroy from 1880 to 1884. His resolution of 1882 on local self-government asked for local boards in towns and villages with a majority of elected, non-official members. For this he is called the father of local self-government in India. Lord Reading was Viceroy from 1921 to 1926. Lord Irwin (1926 to 1931) is known for the Gandhi-Irwin Pact, and Lord Wavell (1943 to 1947) for the Wavell Plan and the Simla Conference of 1945.
+
+Q 59 | rea | Arrangement & Puzzles
+There are five people A, B, C, D and E at a party, among whom there are two couples. They are employed as a teacher, a doctor, a lawyer, an accountant and an engineer, though not in the same order. The engineer is married to the teacher and C is the unmarried lawyer. D is an accountant. The teacher B is a female whose female friend is the accountant. Find which of the following could be true.
+(1) D is a male.
+(2) E is a teacher.
+(3) B is a doctor.
+(4) A is an engineer.
+= 4
+~ Fix what is given: C is the lawyer (unmarried), D is the accountant and B is the teacher. The accountant is a female friend of B, so D is a female. The jobs left are doctor and engineer, and the persons left are A and E. So either A is the engineer and E the doctor, or the other way round. Option 1 is false because D is a female. Options 2 and 3 are false because the teacher is B. Only 'A is an engineer' is possible.
+
+Q 60 | sci | Biology
+Robert Hooke discovered _______
+(1) Protoplasm
+(2) Nucleus
+(3) Cell
+(4) Atom
+= 3
+~ Robert Hooke, an English scientist, saw small box-like spaces in a thin slice of cork under his microscope and called them 'cells'. He described this in his book Micrographia in 1665. What he saw were the walls of dead plant cells. The nucleus was discovered by Robert Brown in 1831. The name protoplasm for the living matter of the cell came in the 19th century and is linked with Purkinje. The atom belongs to chemistry and is linked with John Dalton's atomic theory.
+
+Q 61 | rea | Analogy & Classification
+Select the option that is related to the third term in the same way as the second term is related to the first term.
+Cat : Feline : : Dog : ?
+(1) Ursine
+(2) Equine
+(3) Bovine
+(4) Canine
+= 4
+~ The second word is the adjective used for the first animal and its family. 'Feline' means of or like a cat. In the same way, 'canine' means of or like a dog. The other options are adjectives for other animals: 'ursine' is for a bear, 'equine' is for a horse and 'bovine' is for a cow or an ox. So the word that completes the pair for Dog is Canine.
+
+Q 62 | cur | National
+In Aug 2020, who was selected as the next Chairman of Steel Authority of India Limited?
+(1) Sunil Kumar
+(2) Dr. G Vishwakarma
+(3) Saraswati Prasad
+(4) Soma Mondal
+= 4
+~ In August 2020 the Public Enterprises Selection Board (PESB) selected Soma Mondal as the next Chairman of Steel Authority of India Limited (SAIL). She was then Director (Commercial) of SAIL. She took charge on 1 January 2021 after Anil Kumar Chaudhary and became the first woman to head the company. SAIL is a public sector steel company under the Ministry of Steel, with its head office in New Delhi. The other three persons named were not selected for this post.
+
+Q 63 | qa | Ratio, Average & Mixtures
+The train fare, bus fare and air fare between 2 places are in the ratio 5 : 8 : 12, the number of passengers travelled by them is in the ratio 3 : 4 : 5 and the total fare collected on a particular day for these modes of transportation for a single trip is ₹1,07,000. Find the total fare collected from the air passengers.
+(1) ₹60,000
+(2) ₹70,000
+(3) ₹80,000
+(4) ₹65,000
+= 1
+~ Fare collected = fare per person × number of passengers. So the collections from train, bus and air are in the ratio (5 × 3) : (8 × 4) : (12 × 5) = 15 : 32 : 60. The sum of these parts = 15 + 32 + 60 = 107. The total collection is ₹1,07,000, so one part = 1,07,000 ÷ 107 = ₹1,000. The air passengers paid 60 parts = 60 × 1,000 = ₹60,000. The train and bus collections are ₹15,000 and ₹32,000, and all three add up to ₹1,07,000.
+
+Q 64 | eco | Schemes & Welfare
+To create Scientific temperament, innovation amongst the Indian students, Central Government started an ATL lab. What is the full form of ATL?
+(1) Applied Techno Lab
+(2) Atal Tinkering Lab
+(3) Alternate Technique Lab
+(4) Atal Technology Lab
+= 2
+~ ATL stands for Atal Tinkering Lab. These labs are set up in schools under the Atal Innovation Mission (AIM), which is run by NITI Aayog. They are meant for students of Classes 6 to 12, who can work there with their own hands on things like electronics, robotics, sensors and 3D printers. The aim is to build curiosity, creativity and scientific temper. 'Atal' refers to former Prime Minister Atal Bihari Vajpayee. The other three expansions are not the name of this scheme.
+
+Q 65 | qa | Number System & Simplification
+Find the value of:
+√150 − √54 − √24
+(1) 75
+(2) 1
+(3) 0
+(4) 72
+= 3
+~ Take the largest perfect square out of each root. √150 = √(25 × 6) = 5√6. √54 = √(9 × 6) = 3√6. √24 = √(4 × 6) = 2√6. All three are now multiples of √6, so they can be subtracted like ordinary terms: 5√6 − 3√6 − 2√6 = (5 − 3 − 2)√6 = 0 × √6 = 0. Remember that the numbers under the roots cannot be subtracted directly, because 150 − 54 − 24 = 72 leads to the wrong option 4.
+
+Q 66 | rea | Analogy & Classification
+Choose the word-pair that is different from the other three.
+(1) Melancholy : Gloomy
+(2) Negligent : Attentive
+(3) Dynamic : Robust
+(4) Lethargic : Laid back
+= 2
+~ Look at how the two words in each pair are related. 'Melancholy' and 'gloomy' both mean sad. 'Dynamic' and 'robust' both describe someone full of energy and strength. 'Lethargic' and 'laid back' both describe someone who is slow or not active. So in these three pairs the words are close in meaning. 'Negligent' means careless, while 'attentive' means careful and paying attention, so these two are opposites. The pair Negligent : Attentive is therefore different from the rest.
+
+Q 67 | cur | International
+With the abdication of the throne by the Japanese Emperor, Akihito, the new Imperial era in Japan is known as _______.
+(1) Reiwa
+(2) Edo
+(3) Heisei
+(4) Shōwa
+= 1
+~ Emperor Akihito gave up the throne on 30 April 2019. His son Naruhito became Emperor on 1 May 2019, and the new era named Reiwa began that day. The name is usually explained as 'beautiful harmony'. Heisei (1989 to 2019) was the era of Akihito himself. Shōwa (1926 to 1989) was the era of his father, Emperor Hirohito. Edo is the old period of the Tokugawa shoguns (1603 to 1868), and not the era of a modern emperor.
+
+Q 68 | qa | Trigonometry & Heights
+From the top of a cliff 25 m high, the angle of elevation of the top of a tower is found to be equal to the angle of depression of the foot of the tower. Find the height of the tower.
+(1) 60 m
+(2) 30 m
+(3) 50 m
+(4) 40 m
+= 3
+~ Let the distance between the cliff and the tower be d and the equal angles be θ. Draw a horizontal line from the top of the cliff to the tower. The part of the tower below this line is equal to the height of the cliff, 25 m, so tan θ = 25/d. If the part above the line is h, then tan θ = h/d. The angles are equal, so h/d = 25/d and h = 25 m. Height of the tower = 25 + 25 = 50 m, which is twice the height of the cliff.
+
+Q 69 | eco | Agriculture, Industry & Trade
+Which of the following is an example of Footloose industry?
+(1) Jute
+(2) Computer chip
+(3) Sugar
+(4) Tea
+= 2
+~ A footloose industry is one that can be set up almost anywhere, because it is not tied to a place by raw material or transport cost. Computer chips are small, light and costly, so moving them adds very little to the cost, and the industry mainly needs skilled people and good facilities. Jute, sugar and tea industries depend on farm produce. Jute mills stand near jute areas, sugarcane must be crushed soon after cutting, and tea leaves are processed close to the gardens. So these three are not footloose.
+
+Q 70 | qa | Time, Work, Speed & Distance
+A, B and C can complete a job in 40 days, 60 days and 80 days respectively. All the three worked together but A left 11 days and B left 8 days before the completion of work. In how many days, the entire work will be completed?
+(1) 24 days
+(2) 26 days
+(3) 30 days
+(4) 28 days
+= 2
+~ Let the total work be 240 units (LCM of 40, 60 and 80). Then A does 6 units, B does 4 units and C does 3 units a day. Let the work be completed in x days. A works for (x − 11) days, B for (x − 8) days and C for all x days. So 6(x − 11) + 4(x − 8) + 3x = 240. This gives 13x − 66 − 32 = 240, so 13x = 338 and x = 26. Check: 6 × 15 + 4 × 18 + 3 × 26 = 90 + 72 + 78 = 240. The work is completed in 26 days.
+
+Q 71 | sci | Biology
+People with which of the following blood groups are considered as universal recipient?
+(1) O+
+(2) A+
+(3) AB+
+(4) B+
+= 3
+~ A person's plasma has antibodies against the blood antigens that are absent from his or her red cells. In AB+ blood the red cells carry the A, B and Rh antigens, so the plasma has no anti-A or anti-B antibodies. Such a person can receive red cells of any ABO and Rh group and is called a universal recipient. A+ people have anti-B, B+ people have anti-A, and O+ people have both antibodies, so they cannot take every group. O negative is known as the universal donor.
+
+Q 72 | sci | Chemistry
+Chemical formula for Lime water is _______
+(1) Ca(OH)₂
+(2) CaCl₂
+(3) CaCO₃
+(4) CaOH
+= 1
+~ Lime water is a clear, dilute solution of calcium hydroxide in water, so its formula is Ca(OH)₂. Calcium has valency 2 and the hydroxide ion has valency 1, so two OH groups join with one Ca. That is why CaOH is not a correct formula. CaCl₂ is calcium chloride, and CaCO₃ is calcium carbonate, found as limestone, chalk and marble. When carbon dioxide is passed through lime water, it turns milky because insoluble CaCO₃ is formed. This is the usual test for carbon dioxide.
+
+Q 73 | qa | Number System & Simplification
+6889 students are sitting in an auditorium in such a manner that there are as many students in a row as there are rows in the auditorium. How many rows are there in the auditorium?
+(1) 87
+(2) 73
+(3) 83
+(4) 77
+= 3
+~ Let the number of rows be x. Each row also has x students, so the total number of students = x × x = x^2 = 6889. Therefore x = √6889. Now 80^2 = 6400 and 90^2 = 8100, so the root lies between 80 and 90. The last digit of 6889 is 9, so the root ends in 3 or 7, which means 83 or 87. Since 85^2 = 7225 is more than 6889, the root is 83. Check: 83 × 83 = 6889. So there are 83 rows.
+
+Q 74 | qa | Time, Work, Speed & Distance
+A, B and C can complete a job in 5 days. B, C and D can complete the same job in 10 days. C, D and A can complete the same job in 15 days and D, A and B can complete the same job in 30 days. How long A, B, C and D together will take to finish the job?
+(1) 7 days
+(2) 7 1/2 days
+(3) 8 days
+(4) 8 1/2 days
+= 2
+~ Add the one-day work of the four groups. Each person comes in three groups, so 3(A + B + C + D) = 1/5 + 1/10 + 1/15 + 1/30 = (6 + 3 + 2 + 1)/30 = 12/30 = 2/5. So A + B + C + D together do 2/15 of the job in a day, and they need 15/2 = 7 1/2 days. This is the method and answer expected. Note that the figures in the question are not realistic: A, B and C alone take only 5 days, so D's daily work comes out negative (2/15 − 1/5 = −1/15).
+
+Q 75 | qa | Algebra
+If 2x + 5y = 12, xy = 2, find the value of:
+8x^3 + 125y^3
+(1) 1008
+(2) 1208
+(3) 1028
+(4) 1018
+= 1
+~ Note that 8x^3 = (2x)^3 and 125y^3 = (5y)^3. Use the identity a^3 + b^3 = (a + b)^3 − 3ab(a + b) with a = 2x and b = 5y. Here a + b = 12 and ab = 2x × 5y = 10xy = 10 × 2 = 20. So 8x^3 + 125y^3 = 12^3 − 3 × 20 × 12 = 1728 − 720 = 1008. There is no need to find x and y separately. So the value is 1008.
+
+Q 76 | qa | Number System & Simplification
+The sum of and the difference between the LCM and HCF of two numbers are 369 and 351 respectively. If one number is 72, find the other number.
+(1) 45
+(2) 90
+(3) 85
+(4) 75
+= 1
+~ Let the LCM be L and the HCF be H. Then L + H = 369 and L − H = 351. Adding the two, 2L = 720, so L = 360, and H = 369 − 360 = 9. For any two numbers, product of the numbers = LCM × HCF. So 72 × other number = 360 × 9 = 3240, and the other number = 3240 ÷ 72 = 45. Check: 72 = 9 × 8 and 45 = 9 × 5, so their HCF is 9 and their LCM is 9 × 8 × 5 = 360, as required.
+
+Q 77 | qa | Geometry
+ABCD is a square. X is the mid-point of AB. Y is a point on BC such that BY = 1/3 BC. If the area of Δ BXY is equal to 300 cm^2, find length of diagonal AC.
+(1) 50 cm
+(2) 60 cm
+(3) 50√2 cm
+(4) 60√2 cm
+= 4
+~ Let the side of the square be a. X is the mid-point of AB, so BX = a/2, and BY = a/3. The angle at B is 90°, so triangle BXY is right-angled at B. Its area = 1/2 × a/2 × a/3 = a^2/12. This is equal to 300, so a^2 = 3600 and a = 60 cm. The diagonal of a square is side × √2, so AC = 60√2 cm. The value 60 cm in option 2 is only the side, not the diagonal.
+
+Q 78 | qa | Number System & Simplification
+Find the sum of the greatest 3-digit number and the smallest 4-digit number that have 24 as their HCF.
+(1) 1998
+(2) 1892
+(3) 1996
+(4) 1992
+= 4
+~ If the HCF is 24, both numbers must be multiples of 24. For the greatest 3-digit multiple, 999 ÷ 24 gives quotient 41 and remainder 15, so the number is 999 − 15 = 984 = 24 × 41. The next multiple, 24 × 42 = 1008, is the smallest 4-digit multiple. Since 41 and 42 are consecutive numbers, they have no common factor, so the HCF of 984 and 1008 is exactly 24. The sum is 984 + 1008 = 1992.
+
+Q 79 | cur | Awards, Books & Persons
+Which famous author used the pen name Madhavikutty?
+(1) Nayantara Sehgal
+(2) Toru Dutt
+(3) Kamala Das
+(4) Balamani Amma
+= 3
+~ Kamala Das (1934–2009) wrote her Malayalam stories under the pen name Madhavikutty, while her English poems came out under the name Kamala Das. Her well-known autobiography is 'My Story', called 'Ente Katha' in Malayalam. Balamani Amma was her mother and was herself a noted Malayalam poet, so this option can easily confuse. Toru Dutt was a nineteenth-century poet from Bengal who wrote in English and French. Nayantara Sahgal is an Indian novelist who writes in English, known for 'Rich Like Us'.
+
+Q 80 | rea | Arrangement & Puzzles
+Bella is taller than Shubham. Umesh is taller than Shubham but shorter than Bella. Salman is shorter than Rahul and Shubham. Shubham is taller than Rahul. Who is the shortest in the group?
+(1) Salman
+(2) Bella
+(3) Rahul
+(4) Umesh
+= 1
+~ Write each statement with the sign '>' for 'taller than'. Umesh is taller than Shubham but shorter than Bella, so Bella > Umesh > Shubham. Shubham is taller than Rahul, so Shubham > Rahul. Salman is shorter than both Rahul and Shubham, so Rahul > Salman. Joining all of these gives Bella > Umesh > Shubham > Rahul > Salman. The last person in this order is Salman, so he is the shortest. Bella is the tallest in the group.
+
+Q 81 | cur | National
+What is the name of the Societal movement launched by the Union Minister for Environment, forest and climate change?
+(1) Great Clean Deeds
+(2) Great Green Deeds
+(3) Green & Clean Deeds
+(4) Green Good Deeds
+= 4
+~ The campaign is called 'Green Good Deeds'. It was launched in January 2018 by Dr Harsh Vardhan, who was then the Union Minister for Environment, Forest and Climate Change. Its idea is that every citizen should do small good deeds for the environment in daily life, such as planting trees, saving water and electricity, avoiding plastic and using public transport, so that care for nature becomes a people's movement. The other three options are made-up names formed by mixing the words 'great', 'green' and 'clean'.
+
+Q 82 | qa | Ratio, Average & Mixtures
+If A : B = 15 : 16, B : C = 8 : 25, C : D = 20 : 9, then find A : D.
+(1) 2 : 3
+(2) 3 : 2
+(3) 4 : 3
+(4) 3 : 4
+= 1
+~ Multiply the three ratios written as fractions, because B and C then cancel out: A/D = A/B × B/C × C/D = 15/16 × 8/25 × 20/9. The top is 15 × 8 × 20 = 2400 and the bottom is 16 × 25 × 9 = 3600. So A/D = 2400/3600 = 2/3, that is A : D = 2 : 3. Option 2, 3 : 2, is the reverse ratio D : A, so read the order asked for in the question carefully.
+
+Q 83 | eco | Schemes & Welfare
+What is the name of the skill development programme of the Government of India?
+(1) Pradhan Mantri Kaushal Vikas Yojana
+(2) National Skill Development Corporation
+(3) Atal Kaushal Vikas Yojana
+(4) Mahatma Gandhi Kaushal Yojana
+= 1
+~ Pradhan Mantri Kaushal Vikas Yojana (PMKVY) is the main skill development scheme of the Government of India. It was launched in 2015 and comes under the Ministry of Skill Development and Entrepreneurship. It gives young people short-term, industry-related training and a certificate, and it also tests and certifies skills a person already has (Recognition of Prior Learning). The National Skill Development Corporation is not a programme but an organisation, which helps to implement the scheme. Options 3 and 4 are not the names of this central programme.
+
+Q 84 | ih | Modern India
+Which session of the congress gave a call to the attainment of 'Swaraj'?
+(1) 1909
+(2) 1906
+(3) 1904
+(4) 1902
+= 2
+~ At the Calcutta session of 1906, Dadabhai Naoroji, the president of the session, declared 'Swaraj' or self-government, like that of the United Kingdom or the colonies, to be the goal of the Congress. This was the first time the word was used from the Congress platform as its aim. The session also passed resolutions on Swadeshi, boycott and national education, in the background of the Partition of Bengal of 1905. The sessions of 1902 and 1904 came before the Partition, and by 1909 this goal had already been declared.
+
+Q 85 | geo | Environment & Ecology
+The focus of World Environment Day, 2018 was on _______
+(1) Air Pollution
+(2) Water pollution
+(3) Soil Pollution
+(4) Plastic pollution
+= 4
+~ World Environment Day is observed every year on 5 June under the United Nations Environment Programme. The theme for 2018 was 'Beat Plastic Pollution', and India was the global host country that year. The aim was to cut down the use of single-use plastic, which collects in rivers, seas and soil and harms animals and people. Air pollution was the theme of the next year, 2019, when China was the host. Water pollution and soil pollution were not the theme in 2018.
+
+Q 86 | rea | Syllogism & Statements
+Read the given statements and conclusions carefully. Assuming that the information given in the statements is true, even if it appears to be at variance with commonly known facts, decide which of the given conclusions logically follow(s) from the statements.
+Statements:
+1: Some dolls are plants.
+2: Some plants are books.
+Conclusions:
+1: Some dolls are books.
+2: No book is a plant.
+(1) Neither conclusion 1 nor conclusion 2 follows.
+(2) Only conclusion 1 follows.
+(3) Only conclusion 2 follows.
+(4) Both conclusion 1 and conclusion 2 follow.
+= 1
+~ The dolls that are plants and the plants that are books may be completely different plants. So the two 'some' statements do not give any sure link between dolls and books, and conclusion 1 does not follow; it is only a possibility. Statement 2 says that some plants are books, which also means that some books are plants. Conclusion 2, 'No book is a plant', goes directly against this, so it is false. Hence neither conclusion follows. Remember that two 'some' statements never give a definite conclusion about the two end terms.
+
+Q 87 | rea | Mathematical Operations
+If 'p + q' implies 'p − q', 'p − q' implies 'p × q', 'p × q' implies 'p ÷ q' and 'p ÷ q' implies 'p + q', then find the value of 25 + 48 × 6 ÷ 12 − 2.
+(1) 41
+(2) 39
+(3) 52
+(4) 17
+= 1
+~ Change every sign as told: + becomes −, − becomes ×, × becomes ÷, and ÷ becomes +. The expression 25 + 48 × 6 ÷ 12 − 2 then becomes 25 − 48 ÷ 6 + 12 × 2. Now use the BODMAS rule: division and multiplication come first, so 48 ÷ 6 = 8 and 12 × 2 = 24. This leaves 25 − 8 + 24 = 17 + 24 = 41. Option 4, 17, is only the middle step 25 − 8, before adding 24.
+
+Q 88 | rea | Series
+Select the number from among the given options that can replace the question mark (?) in the following series.
+48, 32, 16, ?
+(1) 13
+(2) 0
+(3) -9
+(4) 12
+= 2
+~ Look at the difference between the terms: 48 − 32 = 16 and 32 − 16 = 16. So 16 is subtracted each time, and the next term is 16 − 16 = 0. The terms are also 16 × 3, 16 × 2 and 16 × 1, so the next one is 16 × 0 = 0. The series is not made by halving, because half of 48 is 24 and not 32. The numbers 13, −9 and 12 do not keep the common difference of 16.
+
+Q 89 | rea | Syllogism & Statements
+Select the ordered pair of statements which are logically consistent with the main statement.
+Main Statement:
+Whenever Sakshi hears it's someone's birthday, she orders a cake.
+A. Sakshi heard of someone's birthday.
+B. Sakshi did not hear of someone's birthday.
+C. Sakshi ordered a cake.
+D. Sakshi did not order a cake.
+(1) DB
+(2) BD
+(3) AB
+(4) CA
+= 1
+~ The main statement has the form 'If A, then C': if she hears of a birthday, she orders a cake. Only two ordered pairs are certain from this. The first is AC: she heard, so she ordered. The second is DB: she did not order a cake, so she did not hear of a birthday, because if she had heard, she would surely have ordered. DB is option 1. CA and BD are not certain, since she may order a cake for some other reason. A and B contradict each other, so AB is impossible.
+
+Q 90 | rea | Series
+Select the number from among the given options that can replace the question mark (?) in the following series.
+3, 16, 125, ?
+(1) 1008
+(2) 4096
+(3) 4008
+(4) 1296
+= 4
+~ Write each term as a power: 3 = 3^1, 16 = 4^2 and 125 = 5^3. The base goes up by one each time (3, 4, 5) and the power also goes up by one each time (1, 2, 3). So the next term is 6^4 = 6 × 6 × 6 × 6 = 1296. The number 4096 is also a power, 8^4 or 16^3, but its base does not fit the order 3, 4, 5, 6. The numbers 1008 and 4008 are not such powers at all.
+
+Q 91 | rea | Syllogism & Statements
+You are given a question and two statements. Identify which of the statements is/are sufficient to answer the question.
+Question:
+When is Yuvi's wedding anniversary?
+Statements:
+1: On 7th day of a month.
+2: The month has 29 days only in a leap year.
+(1) Only statement 1 is sufficient but statement 2 is not sufficient.
+(2) Both statement 1 and statement 2 are sufficient independently.
+(3) Only statement 2 is sufficient but statement 1 is not sufficient
+(4) Both statement 1 and statement 2 are sufficient together.
+= 4
+~ To answer the question we need both the day and the month. Statement 1 gives only the day, the 7th, but not the month, so it is not enough alone. Statement 2 says that the month has 29 days only in a leap year. This is true only for February, so it gives the month but not the day, and it is also not enough alone. Taking both together, the anniversary is on 7 February. So both statements are needed together, which is option 4.
+
+Q 92 | rea | Syllogism & Statements
+Read the given statements and conclusions carefully and decide which of the conclusions logically follow(s) from the statements.
+Statements:
+In a T-20 cricket match, total wickets taken by a team were 9. Out of these, 6 wickets were taken by spinners.
+Conclusions:
+A: 80% of the bowlers in the team were spinners.
+B: The opening bowlers of the team were spinners.
+(1) Both Conclusion A and Conclusion B follow.
+(2) Neither Conclusion A nor Conclusion B follows.
+(3) Only Conclusion A follows.
+(4) Only Conclusion B follows.
+= 2
+~ The statement tells us only how the 9 wickets were shared: spinners took 6 of them, which is 6/9 or about 66.7% of the wickets. It does not say how many bowlers the team had or how many of them were spinners, so conclusion A about 80% of the bowlers cannot be drawn. One or two spinners could have taken all 6 wickets. The statement also says nothing about who opened the bowling, so conclusion B does not follow either. Hence neither conclusion follows.
+
+Q 93 | rea | Syllogism & Statements
+You are given 3 sets of arguments, each containing three sentences. Select the set(s) in which the third statement is a logical conclusion of the first two statements.
+A. (i) All shops are showrooms.
+(ii) No showroom is a mall.
+(iii) All shops are not malls.
+B. (i) No Japanese can dance.
+(ii) All Americans are books.
+(iii) Americans and Japanese can dance.
+C. (i) No P is Q.
+(ii) No Q is R.
+(iii) No P is R.
+(1) Only C
+(2) Only B and C
+(3) Only B
+(4) Only A
+= 4
+~ In set A, every shop is a showroom and no showroom is a mall, so no shop can be a mall. The third sentence says the same thing, so set A is correct. In set B, the first sentence says that no Japanese can dance, but the third says that Japanese can dance, so it goes against the given statement. In set C, both statements are negative, and two negative statements give no sure conclusion; P and R may or may not have something in common. So only set A is logical.
+
+Q 94 | rea | Arrangement & Puzzles
+Two college friends A and B who met after a couple of years had a doubt about the birthday of their common friend C. According to A, C's birthday is after 12th March but before 15th March. But B remembered that C's birthday is after 13th March but before 17th March. Assuming both of them to be correct, on which date is C's birthday?
+(1) 16th March
+(2) 15th March
+(3) 14th March
+(4) 13th March
+= 3
+~ List the dates that each friend allows. According to A, the birthday is after 12 March but before 15 March, so it can be 13 or 14 March. According to B, it is after 13 March but before 17 March, so it can be 14, 15 or 16 March. Both of them are correct, so the date must be in both lists. The only common date is 14 March. The 13th is not allowed by B, and the 15th and 16th are not allowed by A.
+
+Q 95 | qa | Data Interpretation & Statistics
+The following bar graph shows the number of web series released by a subscription service mobile application in various years from 2014-2018. What is the average number of web series released by the subscription service mobile application from 2015 to 2018?
+(1) 39
+(2) 38
+(3) 41
+(4) 40
+= 4
+! img/a2029-q95.png
+~ The question asks only about the years 2015 to 2018, so leave out the bar for 2014. From the graph, the numbers are 35 in 2015, 35 in 2016, 42 in 2017 and 48 in 2018. Their sum is 35 + 35 + 42 + 48 = 160. There are 4 years, so the average is 160 ÷ 4 = 40. If you include 2014 (30) by mistake, you get 190 ÷ 5 = 38, which is given as option 2 to trap careless readers.
+
+Q 96 | rea | Analogy & Classification
+Out of the four words which are related to books listed below, three are alike in some manner and one is different. Select the odd one.
+(1) Foreword
+(2) Index
+(3) Preface
+(4) Edition
+= 4
+~ Foreword, index and preface are all parts printed inside a book. A foreword is an introduction, usually written by someone other than the author. A preface is the author's own introduction to the book. An index is the alphabetical list of topics with page numbers, given at the end. An edition is not a part of the book; it tells which version or printing of the whole book it is, such as first edition or second edition. So 'Edition' is the odd one out.
+
+Q 97 | rea | Coding-Decoding
+In a certain code language, 'get up and go' is written as 'fa ka la ju', 'jump up and dance' is written as 'lu la hu fa', 'go there jump here' is written as 'na lu fu ka' and 'and there you come' is written as 'na lu ya la'. How will 'get up go there' be written as in that language?
+(1) fu ya ka na
+(2) fa ju la ka
+(3) fa ya ka na
+(4) fa ju ka na
+= 4
+~ Compare the sentences for common words. 'And' is in the first, second and fourth sentences, and the code common to them is 'la', so and = la. 'Up' is common to the first and second, so up = fa. 'Go' is common to the first and third, so go = ka. The code left in the first sentence is 'ju', so get = ju. 'There' is common to the third and fourth, and its code is na, because lu already stands for 'jump' in the second and third. (The fourth code also has 'lu' although 'jump' is not in that sentence; this is a slip in the question and does not change the answer.) So 'get up go there' uses fa, ju, ka and na, which is option 4. Option 2 has 'la', the code for 'and', which is not in the phrase.
+
+Q 98 | rea | Series
+Select the number cluster from among the given options that can replace the question mark (?) in the following series.
+2-4-6-8; 3-6-9-12; 4-8-12-16; ?
+(1) 5-8-11-15
+(2) 5-7-9-11
+(3) 5-10-15-20
+(4) 5-6-7-8
+= 3
+~ Each cluster is made of the first four multiples of a number. The first cluster, 2-4-6-8, has multiples of 2; the second, 3-6-9-12, has multiples of 3; and the third, 4-8-12-16, has multiples of 4. So the next cluster must have the first four multiples of 5: 5 × 1 = 5, 5 × 2 = 10, 5 × 3 = 15 and 5 × 4 = 20, that is 5-10-15-20. All the options begin with 5, but the other three are not made of multiples of 5.
+
+Q 99 | qa | Data Interpretation & Statistics
+Goods | Cost Price | Selling price by Shopkeeper X | Selling price by Shopkeeper Y
+A | 173 | 180 | 175
+B | 219 | 220 | 225
+C | 350 | 360 | 357
+D | 481 | 490 | 500
+E | 227 | 250 | 235
+The following table shows the cost price of five different goods and their selling prices by two different shopkeepers. Identify the shopkeeper who made more profit (in total) and his/her percentage profit.
+(1) Shopkeeper Y, 2.90%
+(2) Shopkeeper X, 2.90%
+(3) Shopkeeper Y, 3.45%
+(4) Shopkeeper X, 3.45%
+= 4
+~ Total cost price = 173 + 219 + 350 + 481 + 227 = 1450. Total selling price of X = 180 + 220 + 360 + 490 + 250 = 1500, so his profit is 1500 − 1450 = 50. Total selling price of Y = 175 + 225 + 357 + 500 + 235 = 1492, so his profit is 1492 − 1450 = 42. X has made more profit. His profit per cent = 50/1450 × 100 = 3.45% (nearly). For Y it is 42/1450 × 100 = 2.90% (nearly). So the answer is Shopkeeper X, 3.45%.
