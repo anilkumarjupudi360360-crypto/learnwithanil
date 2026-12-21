@@ -358,6 +358,22 @@ CDS_PAPERS = [
        title='UPSC CDS (I) 2023 Elementary Mathematics', notif='Series A · official key', held='16 April 2023', key="UPSC's official answer key",
        fmt='mcq', slug='upsc-cds-1-2023-elementary-mathematics-question-paper-with-answers',
        blurb='Elementary Mathematics: arithmetic, algebra, geometry, mensuration, trigonometry and statistics (100 questions, 100 marks).'),
+  # 21 Dec 2026 (ChatGPT traffic, five exams at a time): UPSC's booklets of 2021 found on Google Drive (claude/official-paper-sources.md); no official key could be opened
+  dict(id='cds21a-eng', file='cds-1-2021-english.txt', year=2021, stage='CDS (I) 2021 · English', short='CDS I 2021 · English',
+       title='UPSC CDS (I) 2021 English', notif="Series A · answers by Learn with Anil (UPSC's key not found)", held='7 February 2021', key="answers worked out and checked by Learn with Anil (UPSC's key for this paper could not be obtained)", nokey=1,
+       alabel="Answer by Learn with Anil (UPSC's key not found)",
+       fmt='mcq', slug='upsc-cds-1-2021-english-question-paper-with-answers',
+       blurb='English: grammar, vocabulary, sentence ordering, fill in the blanks and comprehension (120 questions, 100 marks).'),
+  dict(id='cds21a-gk', file='cds-1-2021-general-knowledge.txt', year=2021, stage='CDS (I) 2021 · General Knowledge', short='CDS I 2021 · GK',
+       title='UPSC CDS (I) 2021 General Knowledge', notif="Series A · answers by Learn with Anil (UPSC's key not found)", held='7 February 2021', key="answers worked out and checked by Learn with Anil (UPSC's key for this paper could not be obtained)", nokey=1,
+       alabel="Answer by Learn with Anil (UPSC's key not found)",
+       fmt='mcq', slug='upsc-cds-1-2021-general-knowledge-question-paper-with-answers',
+       blurb='General Knowledge: history, geography, polity, economy, general science and current affairs (120 questions, 100 marks).'),
+  dict(id='cds21a-mat', file='cds-1-2021-elementary-mathematics.txt', year=2021, stage='CDS (I) 2021 · Elementary Mathematics', short='CDS I 2021 · Maths',
+       title='UPSC CDS (I) 2021 Elementary Mathematics', notif="Series A · answers by Learn with Anil (UPSC's key not found)", held='7 February 2021', key="answers worked out and checked by Learn with Anil (UPSC's key for this paper could not be obtained)", nokey=1,
+       alabel="Answer by Learn with Anil (UPSC's key not found)",
+       fmt='mcq', slug='upsc-cds-1-2021-elementary-mathematics-question-paper-with-answers',
+       blurb='Elementary Mathematics: arithmetic, algebra, geometry, mensuration, trigonometry and statistics (100 questions, 100 marks).'),
 ]
 
 CDS_SUBJECTS = [
@@ -441,6 +457,17 @@ NDA_PAPERS = [
   dict(id='nda23a-gat', file='nda-1-2023-general-ability-test.txt', year=2023, stage='NDA & NA (I) 2023 · General Ability Test', short='NDA I 2023 · GAT',
        title='UPSC NDA & NA (I) 2023 General Ability Test', notif='Series A · official key', held='16 April 2023', key="UPSC's official answer key",
        fmt='mcq', slug='upsc-nda-1-2023-general-ability-test-question-paper-with-answers',
+       blurb='General Ability Test: Part A English and Part B General Knowledge: physics, chemistry, biology, history, geography, polity and current events (150 questions, 600 marks).'),
+  # 21 Dec 2026 (ChatGPT traffic, five exams at a time): UPSC's booklets of 2021 found on Google Drive (claude/official-paper-sources.md); no official key could be opened
+  dict(id='nda21a-mat', file='nda-1-2021-mathematics.txt', year=2021, stage='NDA & NA (I) 2021 · Mathematics', short='NDA I 2021 · Maths',
+       title='UPSC NDA & NA (I) 2021 Mathematics', notif="Series A · answers by Learn with Anil (UPSC's key not found)", held='18 April 2021', key="answers worked out and checked by Learn with Anil (UPSC's key for this paper could not be obtained)", nokey=1,
+       alabel="Answer by Learn with Anil (UPSC's key not found)",
+       fmt='mcq', slug='upsc-nda-1-2021-mathematics-question-paper-with-answers',
+       blurb='Mathematics: algebra, matrices, trigonometry, analytical geometry, calculus, vectors, statistics and probability (120 questions, 300 marks).'),
+  dict(id='nda21a-gat', file='nda-1-2021-general-ability-test.txt', year=2021, stage='NDA & NA (I) 2021 · General Ability Test', short='NDA I 2021 · GAT',
+       title='UPSC NDA & NA (I) 2021 General Ability Test', notif="Series A · answers by Learn with Anil (UPSC's key not found)", held='18 April 2021', key="answers worked out and checked by Learn with Anil (UPSC's key for this paper could not be obtained)", nokey=1,
+       alabel="Answer by Learn with Anil (UPSC's key not found)",
+       fmt='mcq', slug='upsc-nda-1-2021-general-ability-test-question-paper-with-answers',
        blurb='General Ability Test: Part A English and Part B General Knowledge: physics, chemistry, biology, history, geography, polity and current events (150 questions, 600 marks).'),
 ]
 
@@ -3159,7 +3186,7 @@ TS_PC_PAPERS = [
        alabel="Answer (TSLPRB's preliminary key)",
        blurb='Preliminary Written Test of the 2015–16 recruitment (SCT PCs Civil/AR/SAR CPL/TSSP, constables in SPF and firemen): English, Arithmetic, Reasoning and General Studies, 200 questions, 200 marks, 3 hours. Answers are from TSLPRB\'s preliminary key; the final key may differ for a few questions.'),
 ]
-NOKEY_LABEL = {p['id']: p['alabel'] for p in EPFO_PAPERS + TS_PC_PAPERS + KAS_PAPERS if p.get('alabel')}   # answer label on papers without an official final key
+NOKEY_LABEL = {p['id']: p['alabel'] for p in EPFO_PAPERS + TS_PC_PAPERS + KAS_PAPERS + CDS_PAPERS + NDA_PAPERS if p.get('alabel')}   # answer label on papers without an official final key
 # ---------- TGPSC (formerly TSPSC): Group-I Services (Preliminary Test) and Group-II Services ----------
 # Anil, 8 Nov 2026: "add tg group-1prelims(multiple time cancelled papers also) and mains....Tg group-2 Pyqs also" (Mains: questions
 # only for now). Answers from the commission's final keys on the master booklets: Group-I Prelims of 9 June 2024 (Notification 02/2024),
@@ -5052,7 +5079,7 @@ def exam_confs():
            papers_note="2026: UPSC's provisional answer key, published three days after the exam; the final key may differ for a few questions. 2025: UPSC's key could not be found, so the answers were compiled by Learn with Anil from three published keys and checked one by one. 2024: UPSC's official answer key (Series A). Questions UPSC dropped are left out. Every question is in English and Hindi, as printed in the booklet."),
       dict(id='upsc-cds', dir='upsc-cds', src='upsc-cds', key='upsc-cds', name='UPSC CDS', short='CDS', seo='UPSC CDS',
            slugp='upsc-cds', papers=CDS_PAPERS, subjects=CDS_SUBJECTS, faq=FAQ_CDS, board='UPSC', l2=L2_HI, pb='/upsc-cds/',
-           keyname="UPSC's official answer keys", keyshort="UPSC's official answer keys (latest papers: answers by Learn with Anil, as UPSC's key is not out yet)",
+           keyname="UPSC's official answer keys", keyshort="UPSC's official answer keys (latest papers and 2021: answers by Learn with Anil)",
            title=f"UPSC CDS Previous Year Question Papers with Answers ({cds_text()['years']}): English, GK & Maths | Learn with Anil",
            h1='UPSC CDS previous year question papers <em>with answers.</em>',
            aka='Also known as the Combined Defence Services Examination (IMA, INA, AFA and OTA). PYQs of English, General Knowledge and Elementary Mathematics, subject-wise, with answers.',
@@ -5064,7 +5091,7 @@ def exam_confs():
            papers_note=cds_text()['keynote'] + " Questions are in English, as printed in the booklets."),
       dict(id='upsc-nda', dir='upsc-nda', src='upsc-nda', key='upsc-nda', name='UPSC NDA & NA', short='NDA', seo='UPSC NDA',
            slugp='upsc-nda', papers=NDA_PAPERS, subjects=NDA_SUBJECTS, faq=FAQ_NDA, board='UPSC', l2=L2_HI, pb='/upsc-nda/',
-           keyname="UPSC's official answer keys", keyshort="UPSC's official answer keys (latest papers: answers by Learn with Anil, as UPSC's key is not out yet)",
+           keyname="UPSC's official answer keys", keyshort="UPSC's official answer keys (latest papers and 2021: answers by Learn with Anil)",
            title=f"UPSC NDA Previous Year Question Papers with Answers ({nda_text()['years']}): Maths & GAT | Learn with Anil",
            h1='UPSC NDA previous year question papers <em>with answers.</em>',
            aka='Also known as the National Defence Academy and Naval Academy Examination (NDA & NA). PYQs of Mathematics and the General Ability Test, subject-wise, with answers.',
@@ -7779,7 +7806,7 @@ def defence_text(src, papers):
     """Wording for the CDS and NDA pages that depends on which papers are on the site (27 Nov 2026)."""
     have = set(have_src(src, papers))
     names = {'eng': 'English', 'gk': 'General Knowledge', 'mat': 'Mathematics' if src == 'upsc-nda' else 'Elementary Mathematics', 'gat': 'General Ability Test'}
-    sits, nokey, years, seen = [], [], set(), []
+    sits, labels, nokey, lost, years, seen = [], [], [], [], set(), []   # nokey: UPSC has not published its key yet; lost: an older paper whose key could not be opened
     for p in papers:
         if p['id'] not in have: continue
         tag = p['id'].split('-')[0]
@@ -7789,13 +7816,15 @@ def defence_text(src, papers):
         label = ps[0]['stage'].split(' · ')[0]
         ws = [names[p['id'].split('-')[1]] for p in ps]
         sits.append(f"{label} ({', '.join(ws[:-1]) + ' and ' + ws[-1] if len(ws) > 1 else ws[0]})")
-        years.add(ps[0]['year'])
-        if 'Learn with Anil' in ps[0]['key']: nokey.append(label)
+        years.add(ps[0]['year']); labels.append(label)
+        if 'could not be obtained' in ps[0]['key']: lost.append(label)
+        elif 'Learn with Anil' in ps[0]['key']: nokey.append(label)
     yrs = f"{min(years)}–{max(years)}" if len(years) > 1 else str(min(years)) if years else ''
     return dict(sits='; '.join(sits), n=len(have), years=yrs, nokey=nokey,
                 keynote=("Answers come from UPSC's official answer key for the Series A booklet wherever UPSC has published one"
-                         + (f" ({', '.join(l for l in [x.split(' · ')[0] for x in sits] if l not in nokey)})" if nokey else '')
+                         + (f" ({', '.join(l for l in labels if l not in nokey + lost)})" if nokey or lost else '')   # 21 Dec 2026: the list named every sitting before
                          + (f". UPSC has not yet published its key for {', '.join(nokey)}: those answers were worked out and checked one by one by Learn with Anil (for the 2025–26 papers also compared with coaching institutes' published keys), and doubtful ones are marked in the explanation" if nokey else '')
+                         + (f". UPSC's key for {', '.join(lost)} could not be obtained, so those answers are also worked out by Learn with Anil and checked a second time, and doubtful ones are marked" if lost else '')
                          + (f". For {', '.join(sorted({p['stage'].split(' · ')[0] for p in papers if p['id'] in have and 'provisional' in p['key']}))} the answers follow UPSC's provisional answer key, published a few days after the exam; UPSC's final key can differ for a few questions" if any('provisional' in p['key'] for p in papers if p['id'] in have) else '')
                          + ". Questions UPSC dropped are left out."))
 
