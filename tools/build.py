@@ -5506,6 +5506,17 @@ def exam_confs():
                            'focus and Paper II Hindu Philosophy & Temple System (Ramayanam, Mahabharatham, Bhagavatham, Puranas, Agamas, Telangana temples, '
                            'the Telangana Endowments Act), 150 questions each, in Telugu and English with an explanation for every answer, in the ₹149 All-in-One Pass.'),
            eyebrow='TGPSC · Endowments Department, Telangana · Executive Officer Grade-I, II & III · 190 posts',
+           notes_title='Study material for TG Endowment EO',   # Anil, 21 Dec 2026: a Vikarabad student asked for TS Endowment material in Telugu; "give material and start test series"
+           notes_seo=('TG Endowment EO Book – Telangana Temples, Traditions & Endowments Act (Telugu & English, Free Sample PDF) | Learn with Anil',
+                      "Telangana Temples, Traditions & Endowments Act by Jupudi Anil Kumar, for the TGPSC Endowment Executive Officer Grade-I, II & III exam (Paper II): "
+                      "Telangana temples and Agamas, jataras and festivals, and the Telangana Endowments Act 1987 (trustees, the EO, temple funds, endowment lands, Bhu Bharati), "
+                      "with 105 APPSC EO Paper II questions solved and 100 practice questions. Telugu and English medium. Free sample chapter."),
+           notes_lede=("A book by Jupudi Anil Kumar for Paper II of the Telangana Endowment Executive Officer exam, in Telugu and English medium. Five chapters: the temples of "
+                       "Telangana and temple worship; festivals, jataras and traditions; the Telangana Endowments Act, 1987 on institutions, trustees and the Executive Officer; "
+                       "temple income, funds and accounts; and endowment lands and land records. All 105 APPSC EO Paper II questions on these topics are solved with the "
+                       "official key, and wherever Telangana's Act differs from Andhra Pradesh's, the book says so. 100 practice questions."),
+           notes_line="Telangana Temples, Traditions & Endowments Act (Telugu & English): 105 APPSC EO Paper II questions solved, Telangana differences explained, 100 practice questions.",
+           notes_tile="Learn with Anil book: Telangana Temples, Traditions & Endowments Act, in Telugu and English medium.",
            papers_note='Telangana has not held a separate Endowment EO exam since 2014, so this page has Learn with Anil\'s own mock tests; for real Paper II questions see the APPSC EO Grade-III papers.'),
       dict(id='tgpsc-mpso-aso', dir='tgpsc-mpso-aso', src='tgpsc-mpso-aso', key='tg-mpso', name='TGPSC MPSO / ASO (Mandal Planning & Statistical Officer / Assistant Statistical Officer)',
            short='TGPSC MPSO / ASO', seo='TGPSC MPSO ASO', mockonly=True,   # Ganana MPSO-ASO mock series (Anil, 20 Dec 2026)
@@ -6714,7 +6725,7 @@ def main():
                                  f'Build an NCERT Class {conf["cls"]} quiz from {total:,} chapter-wise MCQs: choose chapters and subjects, then practise with answers or take a timed test.', pb + 'practice/', False)
             views.pop('mocks', None); views.pop('sectionals', None)
         if conf.get('mockonly'):   # SBI PO / IBPS SO: no previous papers, so only the mock tests, sectional tests and the general pages
-            views = {k: v for k, v in views.items() if k in ('about', 'mocks', 'sectionals', 'account', 'mistakes', 'join')}   # My Mistakes too (16 Nov 2026)
+            views = {k: v for k, v in views.items() if k in ('about', 'mocks', 'sectionals', 'account', 'mistakes', 'join') or (k == 'notes' and conf.get('notes_seo'))}   # My Mistakes too (16 Nov 2026); Study Material when the exam has its own book (TG EO, 21 Dec 2026)
             views['mocks'] = (f'{seo_name} Mock Tests – {MOCK_PACKS[conf["id"]]["title"]} | Learn with Anil', home_desc, pb + 'mocks/', False)
         sdata = dict(data, pb=pb, qpages=True, examSeo=seo_name, homeTitle=home_title, hubTitle=root_title)
         sjson = json.dumps(sdata, ensure_ascii=False, separators=(',', ':'))

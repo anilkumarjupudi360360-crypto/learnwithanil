@@ -54,6 +54,8 @@ SLUGS = {
     'ntpcga-en': 'rrb-ntpc-general-awareness-made-easy-book',
     'aso2-en': 'appsc-aso-paper-2-economics-accounting-computers-statistics-book',   # 13 Dec 2026
     'mgcgk-en': 'general-knowledge-mpsc-group-c-book',   # 19 Dec 2026
+    'tgeo-en': 'telangana-temples-endowments-act-tg-eo-book',   # 21 Dec 2026
+    'tgeo-te': 'telangana-temples-endowments-act-tg-eo-telugu-book',   # 21 Dec 2026
     'mgcca-en': 'mpsc-group-c-current-affairs-2026-book',   # 19 Dec 2026
     'kfsca-en': 'karnataka-current-affairs-2026-kea-fda-sda-book',   # 18 Dec 2026
     'ntpcca-en': 'rrb-ntpc-current-affairs-2026-book',   # 18 Dec 2026
