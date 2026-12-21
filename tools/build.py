@@ -2183,6 +2183,7 @@ TGL_PAPERS = [
   _tgl('tl25b', 2025, '3-year LLB', 'Shift 2', '6 June 2025', 'టీజీ లాసెట్ 2025 — మూడేళ్ల ఎల్‌ఎల్‌బీ (షిఫ్ట్ 2)'),
   _tgl('tl25c', 2025, '5-year LLB', '', '6 June 2025', 'టీజీ లాసెట్ 2025 — ఐదేళ్ల ఎల్‌ఎల్‌బీ'),
   _tgl('tl24a', 2024, '3-year LLB', 'Shift 1', '3 June 2024', 'టీజీ లాసెట్ 2024 — మూడేళ్ల ఎల్‌ఎల్‌బీ (షిఫ్ట్ 1)'),
+  _tgl('tl24b', 2024, '3-year LLB', 'Shift 2', '3 June 2024', 'టీజీ లాసెట్ 2024 — మూడేళ్ల ఎల్‌ఎల్‌బీ (షిఫ్ట్ 2)'),
 ]
 APL_SUBJECTS = [
   ('law', 'Aptitude for the Study of Law', 'legal-aptitude', ['Constitutional Law', 'Contracts & Torts', 'Criminal Law', 'Legal Reasoning & Maxims', 'Legal Awareness & Other Laws']),
