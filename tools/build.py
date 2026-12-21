@@ -4821,7 +4821,7 @@ RRB_OA_SUBJECTS = [   # IBPS RRB Office Assistant (Clerk) Prelims: Reasoning 40 
 ]
 BANK_SUBJ_HI = {'eng': 'अंग्रेज़ी भाषा', 'qa': 'संख्यात्मक अभियोग्यता', 'rea': 'तर्कशक्ति', 'pkit': 'व्यावसायिक ज्ञान: आईटी अधिकारी',
                 'pkag': 'व्यावसायिक ज्ञान: कृषि क्षेत्र अधिकारी', 'pkhr': 'व्यावसायिक ज्ञान: मानव संसाधन अधिकारी', 'pkmk': 'व्यावसायिक ज्ञान: विपणन अधिकारी'}
-MOCKONLY = {'sbi-po', 'ibps-so', 'ibps-rrb', 'haryana-cet-group-d', 'tgpsc-mpso-aso'}   # exams with a mock series and no previous papers on the site
+MOCKONLY = {'sbi-po', 'ibps-so', 'ibps-rrb', 'haryana-cet-group-d', 'tgpsc-mpso-aso', 'tgpsc-eo'}   # exams with a mock series and no previous papers on the site
 def mo_nopub(conf):   # why a mock-only exam has no previous papers (conf 'nopub'; default: the board does not publish them), 20 Dec 2026
     return conf.get('nopub') or f"{conf['board']} does not publish its question papers, and the memory-based papers online are coaching institutes' write-ups"
 def mo_sec_limit(mk):   # sectional tests: the real section limit where the pack has one (bank exams: pmins), else a share of the full time
@@ -4888,6 +4888,55 @@ GN_SUBJECTS = [s for s in HM_SUBJECTS if s[0] in ('cur', 'sci', 'env', 'geo', 'i
 GN_SUBJ_TE = dict(HM_SUBJ_TE, dat='దత్తాంశ సేకరణ, ప్రదర్శన', mct='కేంద్రీయ స్థాన మానాలు', dsp='విస్తరణ, వైషమ్యం, కకుదత', prb='సంభావ్యత',
                   dst='యాదృచ్ఛిక చలరాశులు, విభాజనాలు', inf='అంచనా, పరికల్పనా పరీక్షలు', cor='సహసంబంధం, ప్రతిగమనం', tsi='కాలశ్రేణి, సూచీ సంఖ్యలు',
                   smp='ప్రతిచయన పద్ధతులు', cmp='కంప్యూటర్ ప్రాథమికాంశాలు')
+
+
+# ---------- TGPSC Endowment Executive Officer (Grade-I/II/III, Telangana Endowments Department), mock tests only ----------
+# Anil, 21 Dec 2026: "built a page...give material and start test series & upload 1st test (telugu & english)" (a student, Kiran Kumar of
+# Vikarabad, asked for TS Endowment material and Telugu mocks). 190 EO posts sanctioned by G.O.Ms.No.42, Finance (HRM-I), 30 April 2026;
+# TGPSC's detailed notification still awaited. Mock series in the expected two-paper pattern (like APPSC EO): Paper I GS & Mental Ability
+# (Telangana focus) + Paper II Hindu Philosophy & Temple System (with Telangana temples and the Telangana Endowments Act, 1987).
+# Writers + independent blind checkers; private source /home/claude/tgeo. Sealed files: src/tgpsc-eo-mocks/. Ids "bk-" (All-in-One Pass).
+TGEO_GS_SUBJECTS = [
+  ('cur', 'Current Affairs', 'current-affairs', ['Telangana Affairs', 'National', 'International', 'Sports & Awards', 'Reports & Indices', 'Economy & Schemes']),
+  ('sci', 'General Science & Technology', 'general-science', ['Physics', 'Chemistry', 'Biology & Health', 'Science & Technology']),
+  ('env', 'Environment & Disaster Management', 'environment-disaster-management', ['Environment & Ecology', 'Disaster Management']),
+  ('geo', 'Geography', 'geography', ['Indian Geography', 'Telangana Geography', 'World Geography']),
+  ('ih',  'Indian History & Culture', 'indian-history', ['Ancient India', 'Medieval India', 'Modern India & Freedom Struggle', 'Art & Culture']),
+  ('tg',  'Telangana History, Culture & Movement', 'telangana-history-movement', ['Telangana History', 'Telangana Culture & Heritage',
+                                                                               'Telangana Movement & State Formation', 'Telangana Schemes & Policies']),
+  ('pol', 'Indian Polity', 'indian-polity', ['Constitution & Rights', 'Union & State Government', 'Local Government', 'Governance & Schemes']),
+  ('eco', 'Economy', 'economy', ['Indian Economy', 'Telangana Economy']),
+  ('men', 'Mental Ability', 'mental-ability', ['Reasoning', 'Arithmetic', 'Data Interpretation']),
+]
+TGEO_SUBJECTS = TGEO_GS_SUBJECTS + [s for s in EO_HP_SUBJECTS if s[0] in ('ram', 'mbh', 'bhg', 'pur', 'aga', 'fes')] + [
+  ('tgt', 'Telangana Temples & Traditions', 'telangana-temples-traditions', ['Telangana Temples', 'Telangana Festivals & Jataras',
+                                                                           'Telangana Saints, Poets & Traditions'])] + [
+  s for s in EO_HP_SUBJECTS if s[0] in ('ved', 'phi', 'fam', 'inc', 'eod', 'lan')]
+TGEO_SUBJ_TE = dict(HM_SUBJ_TE, **{k: v for k, v in EO_SUBJ_TE.items() if k in ('ram', 'mbh', 'bhg', 'pur', 'aga', 'fes', 'ved', 'phi', 'fam', 'inc', 'eod', 'lan')},
+                    tg='తెలంగాణ చరిత్ర, సంస్కృతి, ఉద్యమం', men='మెంటల్ ఎబిలిటీ', tgt='తెలంగాణ దేవాలయాలు, జాతరలు, సంప్రదాయాలు')
+
+
+def FAQ_TGEO(total, npapers):
+    return [
+      ('Is there a TGPSC / Telangana Endowment EO notification?',
+       'The Government of Telangana sanctioned 190 Executive Officer posts in the Endowments Department (41 Grade-I, 62 Grade-II, 87 Grade-III) by '
+       'G.O.Ms.No.42, Finance (HRM-I) Department, dated 30 April 2026. The detailed recruitment notification with dates and the exam pattern had not been '
+       'released as of 21 December 2026.'),
+      ('What is the expected exam pattern?',
+       'Like the APPSC Executive Officer exam: Paper I General Studies & Mental Ability and Paper II Hindu Philosophy & Temple System, 150 questions '
+       'each in 150 minutes. These mock tests follow that pattern; they will be adjusted if TGPSC announces a different one.'),
+      ('Are there previous papers for the Telangana Endowment EO exam?',
+       'Telangana has not held a separate Endowment EO exam since 2014. Paper II has the same subject as APPSC\'s EO Paper II, so the '
+       '<a href="/appsc-endowment-officer/">APPSC EO Grade-III previous papers</a> (2022, 2023 and 2026, in Telugu and English) are the best real '
+       'questions to practise; for Paper I, see the TGPSC Group-I, Group-II and AMVI General Studies papers.'),
+      ('Are the mock tests in Telugu?',
+       'Yes. Every question, option and explanation is in Telugu and English (tap తెలుగు at the top).'),
+      ('What study material is there?',
+       'The Telugu and English books "Hindu Philosophy & Temple System" (Paper II) are on the study material page, and a Telangana temples and '
+       'Endowments Act book for this exam is being written.'),
+      ('How much do the mock tests cost?',
+       'They are included in the ₹149 All-in-One Pass, which opens every exam, mock series and study book on Learn with Anil for 12 months.'),
+    ]
 
 
 def FAQ_GNM(total, npapers):
@@ -5442,6 +5491,22 @@ def exam_confs():
                            f"with answers from TSPSC's preliminary key. {t:,} questions with explanations; practice quizzes and timed mock tests with the ₹149 All-in-One Pass."),
            eyebrow='TGPSC (TSPSC) · Assistant Motor Vehicles Inspector · Notification 31/2022',
            papers_note="Answers come from TSPSC's preliminary key on the master question papers of the computer-based test held on 28 June 2023 (Notification 31/2022). TSPSC released its final key on 7 February 2024 only on candidates' individual response sheets, so a few answers may differ from the final key; doubtful ones are marked in the explanations. Paper I is in English and Telugu as printed; Paper II (Automobile Engineering) is in English only."),
+      dict(id='tgpsc-eo', dir='tgpsc-endowment-officer', src='tgpsc-eo', key='tg-eo', name='TGPSC Endowment Executive Officer (Grade-I, II & III)',
+           short='TG Endowment EO', seo='TGPSC Endowment EO', mockonly=True,   # Devadaya EO mock series (Anil, 21 Dec 2026)
+           slugp='tgpsc-endowment-officer', papers=[], subjects=TGEO_SUBJECTS, faq=FAQ_TGEO, board='TGPSC', l2=L2_TE, pb='/tgpsc-endowment-officer/',
+           keyname="Learn with Anil's answer key", keyshort="Learn with Anil's answer key",
+           te_name='తెలంగాణ దేవాదాయ శాఖ కార్యనిర్వహణాధికారి (EO గ్రేడ్-I, II, III)', te_paper='మాక్ టెస్ట్', subj_te=TGEO_SUBJ_TE,
+           title='TGPSC Endowment EO Mock Test 2026 – Telangana Executive Officer Grade 1, 2, 3 Test Series in Telugu & English | Learn with Anil',
+           h1='Telangana Endowment EO mock tests <em>in Telugu and English.</em>',
+           aka=('Executive Officer Grade-I, II and III in the Endowments Department, Telangana (190 posts sanctioned by G.O.Ms.No.42 of 30 April 2026): '
+                'Paper I General Studies & Mental Ability and Paper II Hindu Philosophy & Temple System, 150 questions each.'),
+           aka_short='Telangana Endowments Department Executive Officer (Grade-I, II, III)',
+           l2line='తెలంగాణ దేవాదాయ శాఖ కార్యనిర్వహణాధికారి (EO) మాక్ టెస్టులు — పేపర్-1 జనరల్ స్టడీస్ & మెంటల్ ఎబిలిటీ, పేపర్-2 హిందూ తత్వశాస్త్రం & దేవాలయ వ్యవస్థ, 150 ప్రశ్నలు చొప్పున, తెలుగు మరియు ఇంగ్లీషులో.',
+           desc=lambda t: ('Telangana Endowment EO mock tests by Learn with Anil (Devadaya EO series): Paper I General Studies & Mental Ability with Telangana '
+                           'focus and Paper II Hindu Philosophy & Temple System (Ramayanam, Mahabharatham, Bhagavatham, Puranas, Agamas, Telangana temples, '
+                           'the Telangana Endowments Act), 150 questions each, in Telugu and English with an explanation for every answer, in the ₹149 All-in-One Pass.'),
+           eyebrow='TGPSC · Endowments Department, Telangana · Executive Officer Grade-I, II & III · 190 posts',
+           papers_note='Telangana has not held a separate Endowment EO exam since 2014, so this page has Learn with Anil\'s own mock tests; for real Paper II questions see the APPSC EO Grade-III papers.'),
       dict(id='tgpsc-mpso-aso', dir='tgpsc-mpso-aso', src='tgpsc-mpso-aso', key='tg-mpso', name='TGPSC MPSO / ASO (Mandal Planning & Statistical Officer / Assistant Statistical Officer)',
            short='TGPSC MPSO / ASO', seo='TGPSC MPSO ASO', mockonly=True,   # Ganana MPSO-ASO mock series (Anil, 20 Dec 2026)
            slugp='tgpsc-mpso-aso', papers=[], subjects=GN_SUBJECTS, faq=FAQ_GNM, board='TGPSC', l2=L2_TE, pb='/tgpsc-mpso-aso/',
@@ -7236,6 +7301,7 @@ def exam_terms(e, cat):
     if e['id'] == 'tg-tet': words += ['tet', 'tg tet', 'ts tet', 'tgtet', 'tstet', 'telangana tet', 'teacher eligibility test', 'teacher', 'teachers', 'paper 1', 'paper 2', 'paper i', 'paper ii', 'sgt', 'school assistant', 'child development', 'pedagogy', 'cdp', 'evs', 'telangana', 'టెట్', 'టీజీ టెట్', 'ఉపాధ్యాయ అర్హత పరీక్ష']
     if e['id'] == 'ap-dsc': words += ['dsc', 'ap dsc', 'mega dsc', 'trt', 'teacher recruitment', 'teacher', 'teachers', 'sgt', 'secondary grade teacher', 'school assistant', 'sa',
                                       'pet', 'physical education', 'b.ed', 'd.ed', 'tet', 'school education', 'డీఎస్సీ', 'టీచర్']
+    if e['id'] == 'tgpsc-eo': words += ['endowment', 'endowments', 'executive officer', 'eo grade 1', 'eo grade 2', 'eo grade 3', 'devadaya', 'temple', 'hindu philosophy', 'tspsc endowment', 'telangana eo', 'devadaya eo']
     if e['id'] == 'tgpsc-mpso-aso': words += ['mpso', 'aso', 'mandal planning', 'statistical officer', 'assistant statistical officer', 'statistics', 'ganana', 'des', 'tspsc mpso', 'tgpsc aso mock test', 'tgpsc mpso mock test', 'telangana statistics']
     if e['id'] == 'appsc-aso': words += ['aso', 'assistant statistical officer', 'statistical officer', 'statistics', 'economics', 'ecostats', 'economics and statistics', 'des', 'mpso', 'accountancy']
     if e['id'] == 'tgprb-asi-fpb': words += ['asi', 'asi fpb', 'fingerprint bureau', 'finger print bureau', 'assistant sub inspector', 'ts police asi', 'tgprb', 'tslprb', 'fpb technical paper']
@@ -7505,6 +7571,7 @@ EXAM_PHOTO = {   # one free-licence photo per live exam (Wikimedia Commons; Anil
     'tgpsc-fro': ('Mallela Theertham waterfall', 'Raghavendra Bashamalla', 'CC BY-SA 4.0', _CW + 'Mallela_theertham_waterfalls.jpg'),
     'tgpsc-aso': ('Buddha statue, Hussain Sagar', 'Nikhilb239', 'CC BY-SA 4.0', _CW + 'Hussain_Sagar_Buddha_Statue.JPG'),
     'tgpsc-mpso': ('Bhuvanagiri Fort', 'Kasyap', 'CC0', _CW + 'Bhuvanagiri_Fort_steps_at_Entrance.jpg'),
+    'tgpsc-eo': ('Ramappa Temple, Telangana', 'Khushi Shah 280', 'CC BY-SA 4.0', _CW + 'WHS_Ramappa_Temple_14.jpg'),   # Devadaya EO tile (21 Dec 2026)
     'tgpsc-mpso-aso': ('Bhuvanagiri Fort', 'Kasyap', 'CC0', _CW + 'Bhuvanagiri_Fort_steps_at_Entrance.jpg'),   # Ganana MPSO-ASO tile (20 Dec 2026)
     'tgpsc-fbo': ('Kawal Tiger Reserve', 'KSV9', 'CC BY-SA 4.0', _CW + 'Kawal_tiger_reserve_outer_veiw.jpg'),
     'tgpsc-dao': ('Account ledger', 'RaphaelQS', 'CC0', _CW + 'Ledger.png'),
@@ -12539,6 +12606,33 @@ MOCK_PACKS = {
                           mocks=[dict(id=f'bk-hdmk-{i}', name=f'Mock {i}', qn=100, mins=105, live=(i <= 4),   # Mock 1 on 10 Dec 2026, Mocks 2-4 on 13 Dec 2026
                                       parts=[('har', 'Haryana GK', ['har']), ('ga', 'General Awareness', ['ga']), ('sci', 'General Science', ['sci']),
                                              ('mat', 'Maths', ['mat']), ('rea', 'Reasoning', ['rea']), ('hin', 'Hindi', ['hin']), ('eng', 'English', ['eng'])]) for i in range(1, 11)]),
+  # Anil, 21 Dec 2026: Devadaya EO for the Telangana Endowment EO exam (190 posts). Each mock = Paper I GS & Mental Ability (150 Q / 150 min)
+  # + Paper II Hindu Philosophy & Temple System (150 Q / 150 min), Telugu + English. Private source /home/claude/tgeo; sealed src/tgpsc-eo-mocks/.
+  'tgpsc-eo': dict(id='bk-tgeomk', name='Devadaya EO', price=149, src='tgpsc-eo-mocks', dir='tgpsc-endowment-officer', langs='Telugu &amp; English',
+                   title='Devadaya EO – Telangana Endowment Executive Officer Mock Test Series (Paper I GS & Mental Ability, Paper II Hindu Philosophy & Temple System)',
+                   summary='Full-length Telangana Endowment EO mock tests in the expected two-paper pattern, each with Paper I General Studies & Mental Ability '
+                           '(150 questions, 150 minutes) and Paper II Hindu Philosophy & Temple System (150 questions, 150 minutes), in Telugu and English, '
+                           'with an explanation for every answer. Every section can also be taken on its own as a sectional test.',
+                   about=['New questions written by Learn with Anil for this series. Paper I is built on TSPSC/TGPSC\'s own General Studies papers (Group-I '
+                          'Prelims 2024, Group-II 2024 Paper I, AMVI 2023 and HMWSSB 2015 Paper I) and Paper II on APPSC\'s EO Grade-III Paper II of 2023 '
+                          'and 2026 (the same subject); each explanation names the question it is built on.',
+                          'Paper I: current affairs (December 2025 to December 2026, with Telangana affairs), science, environment, geography, Indian history, '
+                          'Telangana history, culture and movement, polity, economy and mental ability. Paper II: Ramayanam, Mahabharatham, Bhagavatham, Puranas, '
+                          'Agamas, festivals and arts, Telangana temples and jataras, Vedic culture, philosophies and gurus, Hindu family law, temple income, '
+                          'the Executive Officer and the Telangana Endowments Act, 1987, and endowment lands.',
+                          'Every question is in Telugu and English with an explanation in both. Your score, accuracy and topic-wise analysis come after each paper. '
+                          'TGPSC has not yet announced the pattern or negative marking; the tests will follow its notification when it comes.'],
+                   mocks=[m for i in range(1, 11) for m in (
+                       dict(id=f'bk-tgeomk-{i}a', name=f'Mock {i} · Paper I (GS & Mental Ability)', group=f'Mock {i}', qn=150, mins=150,
+                            live=(i <= 1),   # Mock 1 on 22 Dec 2026
+                            parts=[('cur', 'Current Affairs', ['cur']), ('sci', 'Science & Environment', ['sci', 'env']), ('geo', 'Geography', ['geo']),
+                                   ('his', 'Indian History & Telangana', ['ih', 'tg']), ('pol', 'Polity & Economy', ['pol', 'eco']),
+                                   ('men', 'Mental Ability', ['men'])]),
+                       dict(id=f'bk-tgeomk-{i}b', name=f'Mock {i} · Paper II (Hindu Philosophy & Temple System)', group=f'Mock {i}', qn=150, mins=150,
+                            live=(i <= 1),
+                            parts=[('epi', 'Ramayanam & Mahabharatham', ['ram', 'mbh']), ('pur', 'Bhagavatham, Puranas & Agamas', ['bhg', 'pur', 'aga']),
+                                   ('tem', 'Festivals & Telangana Temples', ['fes', 'tgt']), ('ved', 'Vedic Culture, Philosophies & Family Law', ['ved', 'phi', 'fam']),
+                                   ('act', 'Temple Income, EO & Endowment Lands', ['inc', 'eod', 'lan'])]))]),
   # Anil, 20 Dec 2026: "ok go ahead" / "one test at a time": Ganana MPSO-ASO for TGPSC MPSO / ASO (Notification 07/G/ES/2026, exam January 2027).
   # Each mock = Paper I General Studies & General Abilities (150 Q / 150 min) + Paper II Statistics (150 Q / 150 min), English + Telugu.
   # Writers + independent blind checkers; private source /home/claude/gnm. Sealed files: src/tgpsc-mpso-aso-mocks/. Ids "bk-" (All-in-One Pass).
@@ -12755,6 +12849,7 @@ EXAM_CLOCK = {   # exam id: (exam name, date or None, where the date comes from)
   'mppsc-state-service': ('MPPSC State Service & State Forest Service Preliminary Exam 2027', '2027-01-24', 'Proposed date in MPPSC\'s exam calendar of 20 November 2026 (a special State Service prelims is proposed for 2 May 2027). MPPSC confirms the date with the admit cards.'),
   'ctet': ('CTET December 2026 (22nd edition)', '2026-12-12', 'CBSE public notice of 14 September 2026: 22nd CTET on 12 and 13 December 2026; admit card two days before.'),
   'mpesb-group-4': ('MPESB Group-4 Combined Recruitment Test 2027', '2027-03-15', 'MPESB tentative exam calendar 2027: Group-4 Combined Recruitment Test (about 1,000 posts) in March 2027; the exact date comes with the rulebook.'),
+  'tgpsc-eo': ('Telangana Endowment Executive Officer written exam', None, 'G.O.Ms.No.42, Finance (HRM-I), 30 April 2026: 190 EO posts sanctioned; TGPSC has not released the detailed notification or the exam date yet (21 December 2026).'),
   'tgpsc-mpso-aso': ('TGPSC MPSO / ASO written exam (Paper I and Paper II)', None, 'TGPSC Notification 07/G/ES/2026 of 28 October 2026: tentatively January 2027; TGPSC has not announced the exact date yet (20 December 2026).'),
   'haryana-cet-group-d': ('Haryana CET Group D 2026 (Phase 1)', '2027-02-05', 'HSSC exam calendar of 1 December 2026: Phase 1 of CET Group D (Advt. No. 05/2026) on 5, 6 and 7 February 2027 (tentative).'),
   'rajasthan-cet': ('Rajasthan CET (Graduation Level) 2026', '2027-01-16', 'RSSB has scheduled CET Graduation Level 2026 from 16 to 18 January 2027; RSSB confirms each candidate\'s shift with the admit card.'),
@@ -13317,7 +13412,7 @@ def pyq_page(conf, papers, questions):
                     f'{esc(p["held"])} · {p["count"]} questions · {p.get("mins") or p["count"]}-minute timer{esc(note)}', tk=f'paper:{p["id"]} test:{p["id"]}', start=f'{pb}?practice={p["id"]}',
                     start_label='Attempt this paper', alt=pdf)
     allp = ps + sorted(extra, key=lambda p: (-p['year'], p['id']))
-    others = [(x, h) for x, h in PAY.get('exam_links', []) if x != seo and h.strip('/') not in MOCKONLY]   # SBI PO / IBPS SO have no PYQs page
+    others = [(x, h) for x, h in PAY.get('exam_links', []) if x != seo and h.strip('/') not in MOCKONLY | {'tgpsc-endowment-officer'}]   # SBI PO / IBPS SO have no PYQs page
     sample = free_sample(conf, papers, questions)
     course = (f'<section class="course"><div class="chead"><div><p class="ck">All-in-One Pass · ₹{PAY["pyq_price"]} once · every exam, mock test &amp; book</p>'
               f'<h2>Every previous paper, one pass</h2>'
