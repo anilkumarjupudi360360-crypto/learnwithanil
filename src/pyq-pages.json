@@ -1,6 +1,7 @@
 {
   "_about": "'papers_only' and 'papers_updated' (21 Dec 2026) belong to tools/papers_list.py, the answer-first papers lists /<exam>/papers/: every exam in 'pages' gets one, and so do the exams in 'papers_only' (optional 'what': the words after the number of papers, 'first': a sentence on which papers these are, 'answers', 'own_answers'). Answer-first PYQs pages /<exam>/pyqs.html (ChatGPT traffic roadmap W1, 14 Dec 2026). Read by tools/pyq_w1.py. Each listed exam gets a title '<Exam> PYQs with Answers: All <n> Papers (<years>)', an answer-first lede, a byline with 'Updated', a table of every paper and an FAQ (FAQPage); the counts, years, keys and languages come from the site's own paper data. 'faqs' adds the exam's own questions; answer them only from official sources or the site's data. Optional (18 Dec 2026): 'own_answers': true where some or all answers are Learn with Anil's (the lede and the free FAQ then say 'its answer', not 'its official answer'), and 'answers' replaces the answer to 'Are the answers official?'.",
   "papers_updated": "21 December 2026",
+  "subjects_updated": "21 December 2026",
   "papers_only": {
     "ap-police-constable": {},
     "karnataka-gpstr": {},

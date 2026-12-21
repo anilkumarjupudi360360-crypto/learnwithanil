@@ -23,6 +23,8 @@ import pyq_w1   # answer-first PYQs pages /<exam>/pyqs.html (ChatGPT traffic roa
 PYQW1 = pyq_w1.load(SRC)
 import papers_list   # answer-first papers lists /<exam>/papers/ for the same exams (ChatGPT traffic roadmap, Next phase item 1, 21 Dec 2026)
 PAPERS_UPDATED, PAPERSL = papers_list.load(SRC)
+import subject_top   # answer-first tops on the subject pages of the W1 exams (ChatGPT traffic roadmap, Next phase item 5, 21 Dec 2026)
+SUBJ_UPDATED = json.load(open(os.path.join(SRC, 'pyq-pages.json'), encoding='utf-8')).get('subjects_updated', '')
 import topic_pages   # topic pages across exams /topics/<slug>-pyqs.html (ChatGPT traffic roadmap W4, 14 Dec 2026)
 import gk_pages   # state GK fact pages /gk/<state>/<fact>.html (ChatGPT traffic roadmap W5, 15 Dec 2026)
 import elig_tool   # exam eligibility checker /tools/exam-eligibility-checker.html (ChatGPT traffic roadmap W9, 15 Dec 2026)
@@ -14167,6 +14169,9 @@ def build_static(conf, papers, subjects, questions, subj):
                 q_html(q, pmap[q['p']]['short'], f'{pmap[q["p"]]["short"]} · Q{q["n"]}', subj, conf['l2'], f'{conf["pb"]}q/{q["id"]}.html', unl(q)) for q in tops[t]) + '</ol>')
         lede = esc(f'Every {s["name"]} question asked in the {name} papers on this site, grouped by topic. '
                    f'Answers come from {conf["keyshort"]}; each has a short explanation (free here for a sample, all of them in the practice app).')
+        if conf['id'] in PYQW1 and SUBJ_UPDATED:   # answer-first top: counts, most repeated topics by year, FAQ (ChatGPT roadmap, Next phase item 5, 21 Dec 2026)
+            lede, _st, _se = subject_top.top(sys.modules[__name__], conf, papers, questions, s, qs, pmap, PYQW1[conf['id']], SUBJ_UPDATED)
+            body = [_st] + body + [_se]
         pages[rel] = static_page(1, title, desc, can, f'{seo} {s["name"]} previous year questions with answers', lede, ''.join(body),
                                  home_crumbs + [(s['name'], can)], conf, hero_extra=sx,
                                  after_main=f'<a class="totop" href="#top" aria-label="Back to top">↑</a><script>{PAGE_JS}</script>')

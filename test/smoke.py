@@ -1018,6 +1018,19 @@ async def main():
         if f'/{_kr}</loc>' not in smx or f'/{_kr})' not in _llms: errors.append(f'{_kr} not in sitemap or llms.txt')
         for f_ in ('karnataka-fda-sda/pyqs.html', 'karnataka-fda-sda/papers/index.html', 'kn/karnataka-fda-sda/pyqs.html', 'karnataka-fda-sda/subjects/kea-fda-sda-general-kannada-pyqs.html'):
             if not os.path.exists(os.path.join(SITE, f_)) or f'/{_kr}"' not in open(os.path.join(SITE, f_), encoding='utf-8').read(): errors.append(f'{f_}: no link to the General Kannada page')
+        # Subject pages of the W1 exams (21 Dec 2026, tools/subject_top.py): answer-first lede with the counts, byline + Updated, most repeated topics, FAQ
+        import glob as _gs
+        for e_ in json.load(open(os.path.join(ROOT, 'src', 'pyq-pages.json'), encoding='utf-8'))['pages']:
+            _sd = '' if e_ == 'appsc-group-2' else _gdir.get(e_, e_)
+            _sp = _gs.glob(os.path.join(SITE, _sd, 'subjects', '*-pyqs.html'))
+            if not _sp: errors.append(f'{e_}: no subject pages'); continue
+            for f_ in _sp:
+                sh_ = open(f_, encoding='utf-8').read(); srel = os.path.relpath(f_, SITE)
+                m_ = re.search(r'>(\d+) [^<]* previous year questions? from (\d+) papers? \(\d{4}(–\d{4})?\), with ', sh_)
+                if not m_: errors.append(f'{srel}: no answer-first line')
+                if 'class="st-by">By <a href="/about.html"' not in sh_ or 'Updated ' not in sh_ or 'href="/"' not in sh_: errors.append(f'{srel}: byline, Updated or home link missing')
+                if sh_.count('<h2 id="t') > 1 and 'id="most-asked"' not in sh_: errors.append(f'{srel}: no table of the most repeated topics')
+                if f'/{srel}</loc>' not in smx: errors.append(f'{srel} not in sitemap')
         # W4 (14 Dec 2026): topic pages across exams from src/topic-pages.json, the /topics/ hub, and the PYQs pages linking them
         for t_ in json.load(open(os.path.join(ROOT, 'src', 'topic-pages.json'), encoding='utf-8'))['list']:
             trel = f'topics/{t_["slug"]}-pyqs.html'
