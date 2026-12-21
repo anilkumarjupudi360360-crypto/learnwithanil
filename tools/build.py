@@ -12984,12 +12984,14 @@ def extra_tiles(conf):
     if conf['id'] == 'karnataka-fda-sda':
         # Anil, 9 Dec 2026: "add one more tile in FDA sda exam section....and in that tile...u add this content" (the free chapter notes, tools/kfs_notes.py)
         import kfs_notes
-        nch = len(kfs_notes.chapters())
+        nch = len([c for c in kfs_notes.chapters() if kfs_notes.lang(c) == 'en'])
+        nkn = len(kfs_notes.chapters()) - nch
         if nch:
             cards.append(f'<a class="etile fx" href="{pb}notes/free/">' + hd(7, '<path d="M2 4h7a4 4 0 0 1 3 1.5A4 4 0 0 1 15 4h7v15h-7a3 3 0 0 0-3 2 3 3 0 0 0-3-2H2z"/><path d="M12 6v15"/>', 'Free notes')
                          + '<b>KEA FDA &amp; SDA free notes</b><span class="etile-p">'
                          + f'{nch} chapters from our three FDA/SDA books, free to read: Karnataka history, culture and geography, economy and Panchayat Raj, '
-                         'and Computer Knowledge (Paper-2). Tables, quick revision and practice questions in every chapter.</span>'
+                         'and Computer Knowledge (Paper-2). Tables, quick revision and practice questions in every chapter.'
+                         + (' Karnataka history, culture and geography also in Kannada (ಕನ್ನಡದಲ್ಲಿ).' if nkn else '') + '</span>'
                          '<span class="etile-price">Free · no pass needed</span><span class="etile-btn">Read the notes →</span></a>')
     if conf['id'] == 'ts-police-si':
         # Anil, 29 Nov 2026 (exam day): our answer key "should be in pdf ready to download in the TG Police portal ... in main portal itself".
