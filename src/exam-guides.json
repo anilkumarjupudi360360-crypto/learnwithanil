@@ -305,7 +305,7 @@
       "pay": "Basic pay of the 7th Pay Commission matrix; allowances are paid on top. Vacancies are provisional: 3,548 graduate and 1,688 undergraduate posts in all.",
       "selection": ["Apply online once, to one RRB (the 2026 windows closed in November 2026).", "CBT-1: a screening test; you need the category minimum to be counted.", "CBT-2: about 15 times the vacancies are called from the CBT-1 results; CBT-2 marks decide the merit.", "Document verification and medical examination for as many candidates as there are vacancies, by merit; the medical standard depends on the post."],
       "groups": [
-        {"label": "Graduate CBT-1", "papers": ["g2616", "g2617", "g2619", "g2622", "g2625", "g2627"]},
+        {"label": "Graduate CBT-1", "papers": ["g2616", "g2617", "g2618", "g2619", "g2622", "g2624", "g2625", "g2627"]},
         {"label": "Graduate CBT-2", "papers": ["c2610", "c2513"]},
         {"label": "Undergraduate CBT-1", "papers": ["u2607", "u2608", "u2609", "u2614", "u2616", "u2618", "u2501"]},
         {"label": "Undergraduate CBT-2", "papers": ["uc2617"]}
@@ -363,8 +363,8 @@
       ],
       "selection": ["Preliminary exam: Paper-I and Paper-II on the same day; screening only.", "Main exam: about 15 times the vacancies, category-wise, from the prelims; Kannada and English qualifying, then the essay and four General Studies papers (1,250 marks).", "Personality test (25 marks): candidates called in the ratio 1 : 3 to the vacancies, from the Main exam merit.", "Final merit on the Main exam and personality test (1,275 marks); posts are allotted by rank and reservation."],
       "groups": [
-        {"label": "Prelims Paper-I", "papers": ["kas26p1", "kas24p1"]},
-        {"label": "Prelims Paper-II", "papers": ["kas26p2", "kas24p2"]}
+        {"label": "Prelims Paper-I", "papers": ["kas26p1", "kas24p1", "kas17p1", "kas15p1"]},
+        {"label": "Prelims Paper-II", "papers": ["kas26p2", "kas24p2", "kas17p2", "kas15p2"]}
       ],
       "faqs": [
         ["What is the KPSC KAS prelims syllabus?", "Paper-I: 40 questions on current events of national and international importance and 60 on the humanities (history, geography, polity, economy). Paper-II: 40 questions of Karnataka (state) importance, 30 on general science & technology and environment & ecology, and 30 on general mental ability at SSLC level."],
@@ -2166,7 +2166,7 @@
       ],
       "selection": ["There is no interview in UGC NET itself. NTA declares the result in three categories: Category 1, JRF with eligibility for Assistant Professor and PhD admission; Category 2, Assistant Professor and PhD admission; Category 3, PhD admission only.", "Which category you reach depends on your marks in Paper 1 and Paper 2 taken together.", "For PhD admission under Categories 2 and 3, the NET marks carry 70% weight and the university's interview 30%; these NET marks are valid for one year."],
       "groups": [
-        {"label": "Paper 1 (Teaching & Research Aptitude)", "papers": ["n26a", "n26b", "n25a", "n25b", "n23e", "n23f", "n23c", "n23d", "n23a", "n23b", "n22a", "n22b"]},
+        {"label": "Paper 1 (Teaching & Research Aptitude)", "papers": ["n26a", "n26b", "n25a", "n25b", "n23e", "n23f", "n23c", "n23d", "n23a", "n23b", "n22a", "n22b", "n18a", "n17b", "n17a"]},
         {"label": "Political Science (Paper 2)", "papers": ["s26a", "s25a", "s24a", "s24b", "s23e", "s23c", "s23d", "s23a", "s23b", "s22a", "s22b"]}
       ],
       "faqs": [

@@ -1,0 +1,971 @@
+# RRB NTPC CBT-1 (CEN 01/2019, graduate and undergraduate posts), held 8 January 2021, Shift 1 (10:30 AM - 12:00 PM). 100 questions, 100 marks, 90 minutes, -1/3 for a wrong answer.
+# Source: the question paper as printed from the RRB portal (candidate response sheet, copy via Schools360's Drive); answers are the options RRB marked correct on that sheet. Explanations by Learn with Anil.
+
+Q 1 | rea | Series
+Select the letter-cluster from among the given options that can replace the question mark (?) in the following series.
+ABF, BCG, CDH, DEI, EFJ, ?
+(1) FGL
+(2) FGK
+(3) FGA
+(4) FGC
+= 2
+~ Look at each letter position separately. The first letters are A, B, C, D, E, so the next is F. The second letters are B, C, D, E, F, so the next is G. The third letters are F, G, H, I, J, so the next is K. Every position moves forward by one letter, so the missing cluster is FGK. The other options also begin with FG, but their last letters L, A and C do not follow J.
+
+Q 2 | comp | Software & Operating Systems
+In the Computer field, FORTRAN stands for:
+(1) Format Transformer
+(2) Foreign Transmitter
+(3) Forensic Transistor
+(4) Formula Translation
+= 4
+~ FORTRAN is a short form of Formula Translation. It is one of the oldest high-level programming languages, developed at IBM by a team led by John Backus in the 1950s. It was made so that scientists and engineers could write mathematical formulas almost as they are and have them translated into machine instructions. This is why it is still linked with scientific and numerical work. The other three options are only made-up phrases that begin with similar letters.
+
+Q 3 | qa | Number System & Simplification
+Simplify
+3/4 ÷ 5/12 − 1/3 × 9/5 (2/3 ÷ 1/3 − 1)
+(1) 6/7
+(2) 12/5
+(3) 5/6
+(4) 6/5
+= 4
+~ Follow the BODMAS order. First solve the bracket: 2/3 ÷ 1/3 = 2/3 × 3 = 2, and 2 − 1 = 1. Next do the division: 3/4 ÷ 5/12 = 3/4 × 12/5 = 36/20 = 9/5. Then the multiplication: 1/3 × 9/5 × 1 = 3/5. Finally subtract: 9/5 − 3/5 = 6/5. So the value is 6/5. Subtracting before multiplying would break the order of operations and give a wrong result.
+
+Q 4 | cur | Awards, Books & Persons
+Which former ISRO chairman has been awarded France's highest civilian honour in 2019?
+(1) Kailasavadivoo Sivan
+(2) G Madhavan Nair
+(3) K. Radhakrishnan
+(4) A.S. Kiran Kumar
+= 4
+~ A.S. Kiran Kumar, who was ISRO chairman from 2015 to 2018, received the Legion of Honour (Chevalier de l'Ordre national de la Légion d'Honneur), France's highest civilian award, in 2019. It recognised his contribution to space cooperation between India and France. K. Sivan followed him and was the serving chairman in 2019, not a former one. G. Madhavan Nair (2003 to 2009) and K. Radhakrishnan (2009 to 2014) were earlier chairmen, but they were not given this honour in 2019.
+
+Q 5 | qa | Algebra
+Three consecutive integers when taken in increasing order and multiplied by 2, 3 and 4 respectively adds up to 74. What is the greatest number?
+(1) 9
+(2) 10
+(3) 8
+(4) 14
+= 1
+~ Let the three consecutive integers be x, x + 1 and x + 2. According to the question, 2x + 3(x + 1) + 4(x + 2) = 74. Opening the brackets gives 9x + 3 + 8 = 74, so 9x = 63 and x = 7. The integers are 7, 8 and 9, and the greatest is 9. Check: 2 × 7 + 3 × 8 + 4 × 9 = 14 + 24 + 36 = 74, which is correct. The option 8 is only the middle number.
+
+Q 6 | qa | Number System & Simplification
+If the number 356yx is divisible by 90, then (y − x) is:
+(1) 3
+(2) 4
+(3) 1
+(4) 2
+= 2
+~ A number divisible by 90 must be divisible by both 10 and 9. For divisibility by 10 the last digit must be 0, so x = 0. For divisibility by 9 the sum of the digits must be a multiple of 9. Here the sum is 3 + 5 + 6 + y + 0 = 14 + y. The only digit that makes this a multiple of 9 is y = 4, giving 18. Therefore y − x = 4 − 0 = 4. Check: 35640 ÷ 90 = 396.
+
+Q 7 | ih | Modern India
+Who said the following when laying the foundation stone ceremony of Banaras Hindu University, "There is no salvation for India unless you strip yourself of this jewelry and hold it in trust for your country men in India."
+(1) Mohammad Ali Jinnah
+(2) Annie Besant
+(3) Gopal Krishna Gokhale
+(4) Mahatma Gandhi
+= 4
+~ These words are from Mahatma Gandhi's speech at Banaras in February 1916, during the opening functions of the Banaras Hindu University. It was his first major public speech after returning from South Africa. Seeing princes in rich jewellery, he contrasted their wealth with the poverty of ordinary Indians and asked them to hold it in trust for the people. Annie Besant was present on the platform but did not say this. Gokhale had already died in 1915, and Jinnah has no link with this speech.
+
+Q 8 | rea | Non-verbal Reasoning
+Four figures have been given, out of which three are alike in some manner and one is different. Select the odd one.
+(1) b
+(2) c
+(3) d
+(4) a
+= 3
+! img/a2101-q8.png
+~ Compare how the shapes are placed inside one another. In figures a, b and c there is a triangle inside the rectangle and a small circle inside the triangle; only the direction of the triangle changes (up, down and right). In figure d the order is reversed: the circle is outside and the triangle is drawn inside the circle. So figure d is the odd one out. The direction of the triangle is not the deciding point, because it differs in all of a, b and c.
+
+Q 9 | rea | Miscellaneous Reasoning
+In an examination, 41% of students failed in Economics, 35% of students failed in Geography and 39% of students failed in History, 5% of students failed in all the three subjects, 14% of students failed in Economics and Geography, 21% of students failed in Geography and History and 18% of students failed in History and Economics. Find the percentage of students who failed in only Economics.
+(1) 16%
+(2) 14%
+(3) 12%
+(4) 10%
+= 2
+~ Use a Venn diagram. Students who failed in Economics and Geography only = 14 − 5 = 9%. Students who failed in Economics and History only = 18 − 5 = 13%. Students who failed in all three = 5%. So those who failed in Economics along with some other subject = 9 + 13 + 5 = 27%. Failed in only Economics = 41 − 27 = 14%. The 5% who failed in all three are counted in both the 14% and the 18%, so they must be taken only once.
+
+Q 10 | cur | National
+Which missile-destroyer of the Indian Navy has been decommissioned after 36 years in May, 2019?
+(1) INS Rana
+(2) INS Vikramaditya
+(3) INS Ranjit
+(4) INS Vikrant
+= 3
+~ INS Ranjit, a Rajput-class guided missile destroyer built in the former Soviet Union, was commissioned in 1983 and decommissioned at Visakhapatnam in May 2019 after about 36 years of service. INS Rana belongs to the same class but was not the ship retired in that month. INS Vikramaditya is an aircraft carrier that joined the Navy in 2013, and the old INS Vikrant was also an aircraft carrier, retired in 1997. So neither of these two is a destroyer.
+
+Q 11 | cur | Static GK & Culture
+INTERPOL has its headquarters in _______
+(1) Germany
+(2) France
+(3) Switzerland
+(4) Spain
+= 2
+~ INTERPOL, the International Criminal Police Organization, has its headquarters (General Secretariat) in the city of Lyon in France. It helps the police forces of member countries share information and work together against international crime, for example through Red Notices for wanted persons. In India the Central Bureau of Investigation is the national link office for INTERPOL. Switzerland is a common wrong choice because many world bodies, such as the WHO and the ILO, are based in Geneva, but INTERPOL is not. Germany and Spain are also wrong.
+
+Q 12 | geo | World & Physical Geography
+Which is the world's largest freshwater lake in terms of volume?
+(1) Lake Baikal
+(2) Lake Michigan-Huron
+(3) Caspian Sea
+(4) Lake Superior
+= 1
+~ Lake Baikal in Siberia, Russia, holds more fresh water than any other lake, about one-fifth of the unfrozen fresh surface water of the world. This is because it is also the deepest lake, more than 1,600 metres deep. Lake Superior and Lake Michigan-Huron in North America have a larger surface area but are much shallower, so they hold less water. The Caspian Sea is bigger than all of them, but its water is salty, so it is not a freshwater lake.
+
+Q 13 | pol | Government & Parliament
+Which is the second highest constitutional office in India?
+(1) Prime Minister
+(2) President
+(3) Vice President
+(4) Governor
+= 3
+~ The Vice President holds the second highest constitutional office in India, just after the President. Article 63 of the Constitution says that there shall be a Vice President of India. The Vice President is also the ex-officio Chairman of the Rajya Sabha and acts as President when that office falls vacant. The President holds the highest office. The Prime Minister is the head of the government and has more real power, but ranks third in the order of precedence. A Governor is the constitutional head of a state only.
+
+Q 14 | cur | International
+As of Nov 2020, who is the President of the World Bank?
+(1) Shanta Devrajan
+(2) Kristalina Georgieva
+(3) Jim Yong Kim
+(4) David R. Malpass
+= 4
+~ David R. Malpass of the United States became President of the World Bank Group in April 2019 and held the post in November 2020. He took over after Jim Yong Kim, who left the post early in 2019. Kristalina Georgieva worked as interim President for a short time in between and then became the Managing Director of the IMF in October 2019. Shanta Devarajan was an economist at the World Bank, not its President. Malpass was later followed by Ajay Banga in June 2023.
+
+Q 15 | qa | Percentage, Profit & Interest
+25% of a number is 7 more than 30% of another number. The difference between the numbers is 29. What are the numbers?
+(1) 39 and 10
+(2) 40 and 11
+(3) 37 and 8
+(4) 34 and 5
+= 4
+~ Let the smaller number be y, so the larger is y + 29. According to the question, 25% of (y + 29) = 30% of y + 7. So 0.25y + 7.25 = 0.30y + 7. This gives 0.05y = 0.25, so y = 5, and the larger number is 5 + 29 = 34. Check: 25% of 34 = 8.5 and 30% of 5 = 1.5, and 8.5 − 1.5 = 7. All the options differ by 29, so only the percentage condition decides the answer.
+
+Q 16 | qa | Percentage, Profit & Interest
+Rahim invested a certain sum at 5% simple interest for 3 years. His friend Hiralal invested the same sum for 2 years at 7% simple interest. Rahim got ₹30 more interest than Hiralal. What was the amount invested by them?
+(1) ₹2,000.00
+(2) ₹3,000.00
+(3) ₹5,000.00
+(4) ₹7,000.00
+= 2
+~ Let the sum be P. Simple interest = P × R × T / 100. Rahim's interest = P × 5 × 3 / 100 = 15% of P. Hiralal's interest = P × 7 × 2 / 100 = 14% of P. The difference is 1% of P, and this equals ₹30. So P = 30 × 100 = ₹3,000. Check: 15% of 3,000 = ₹450 and 14% of 3,000 = ₹420, and the difference is ₹30, as given.
+
+Q 17 | ih | Modern India
+The first Indian flag to be hoisted on foreign soil was unfurled in _______ by Bhikaji Cama in 1907.
+(1) Germany
+(2) France
+(3) England
+(4) Russia
+= 1
+~ Madam Bhikaji Cama unfurled a flag of Indian independence on 22 August 1907 at the International Socialist Congress held at Stuttgart in Germany. The flag had green, yellow and red bands with the words Vande Mataram on the middle band. She appealed to the delegates there to support India's freedom. France is a tempting choice because she lived and worked in Paris for many years, and she had earlier been active in London as well, but the flag was unfurled in Germany. Russia has no link with this event.
+
+Q 18 | ih | Art & Culture
+Identify the name of the traditional folk theatre form of Maharashtra.
+(1) Rasleela
+(2) Nautanki
+(3) Tamasha
+(4) Swang
+= 3
+~ Tamasha is the traditional folk theatre of Maharashtra. It mixes song, dance, acting and humour, and it is closely linked with the lively Lavani songs and dance; women performers play a leading part in it. Rasleela shows the life of Lord Krishna and is linked with the Braj region of Uttar Pradesh. Nautanki is also a popular folk theatre of Uttar Pradesh and nearby areas. Swang is a folk musical drama known mainly in Haryana and neighbouring regions of north India.
+
+Q 19 | cur | International
+The present MD and CFO of the World Bank, Anshula Kant was earlier the MD of _______.
+(1) Oriental Bank of Commerce
+(2) Bank of Baroda
+(3) IndusInd Bank
+(4) SBI
+= 4
+~ Anshula Kant was a Managing Director of the State Bank of India (SBI) when she was chosen in July 2019 as the Managing Director and Chief Financial Officer of the World Bank Group. She had spent her long banking career in SBI and had also been its Chief Financial Officer. At the World Bank her work covers financial and risk management. She did not head Oriental Bank of Commerce, Bank of Baroda or IndusInd Bank, so those options are wrong.
+
+Q 20 | comp | Internet, Networking & Security
+Who invented 'www'?
+(1) Vint Cerf
+(2) Robert E. Kahn
+(3) Charles Babbage
+(4) Tim Berners-Lee
+= 4
+~ The World Wide Web (www) was invented by the British computer scientist Tim Berners-Lee in 1989 while he was working at CERN in Switzerland. The Web is a system of linked pages that we open with a browser over the internet. Vint Cerf and Robert E. Kahn designed the TCP/IP protocols, so they are linked with the internet itself, not the Web. Charles Babbage, often called the father of the computer, designed the Analytical Engine in the nineteenth century.
+
+Q 21 | qa | Number System & Simplification
+The floor of a hall measuring 16 meters in length and 12 meters in width is to be paved with square tiles. If the least number of tiles are to be used, then what is the length of each square tile?
+(1) 12 meters
+(2) 4 meters
+(3) 24 meters
+(4) 48 meters
+= 2
+~ To use the least number of tiles, each tile must be as large as possible, and its side must divide both 16 and 12 exactly. So the side is the HCF of 16 and 12. Since 16 = 4 × 4 and 12 = 4 × 3, the HCF is 4. Each tile is 4 metres long, and the number of tiles needed is (16 × 12) ÷ (4 × 4) = 12. A 12 metre tile does not divide 16, and 48 is the LCM, not the HCF.
+
+Q 22 | ih | Art & Culture
+The Virupaksha temple at Hampi is dedicated to _______
+(1) Lord Ganesha
+(2) Lord Brahma
+(3) Lord Shiva
+(4) Lord Vishnu
+= 3
+~ The Virupaksha temple at Hampi in Karnataka is dedicated to Lord Shiva, who is worshipped there as Virupaksha, the consort of the local goddess Pampa. It stands on the bank of the river Tungabhadra. The shrine is older than the Vijayanagara empire, but the Vijayanagara rulers enlarged it greatly, and worship still goes on there. It is part of the group of monuments at Hampi, a UNESCO World Heritage Site. The Vitthala temple at Hampi, on the other hand, is dedicated to a form of Lord Vishnu.
+
+Q 23 | geo | Indian Geography
+Which state in India has the highest coal reserves?
+(1) Chhattisgarh
+(2) Orissa
+(3) West Bengal
+(4) Jharkhand
+= 4
+~ At the time of this exam Jharkhand had the largest coal reserves among Indian states, about one-fourth of the country's total. Its important coalfields include Jharia, Bokaro, Giridih and North Karanpura, and Jharia is known for its good coking coal. Odisha (Orissa) was a very close second, with Talcher and Ib Valley, followed by Chhattisgarh and then West Bengal, where Raniganj lies. As Jharkhand and Odisha are so close, look at the latest government figures when you revise this fact.
+
+Q 24 | sci | Science & Technology
+Which one of the following is a nuclear research reactor operated by Bhabha Atomic Research Centre?
+(1) Shiva
+(2) Narayana
+(3) Dhruva
+(4) Vishnu
+= 3
+~ Dhruva is a nuclear research reactor of the Bhabha Atomic Research Centre (BARC) at Trombay, Mumbai. It started working in 1985 and has a power of 100 MW. It uses natural uranium as fuel and heavy water as moderator and coolant. It is used for research and for making radioisotopes needed in medicine and industry. Other research reactors of BARC include Apsara, the first in India, and CIRUS. Shiva, Narayana and Vishnu are not names of BARC research reactors.
+
+Q 25 | ih | Modern India
+Who was responsible for introducing Enfield rifles that used the greased cartridges which became the immediate reason of 1857 revolt?
+(1) Henry Hardinge
+(2) Captain Hearsey
+(3) Francis Grant
+(4) Lord William Bentinck
+= 1
+~ Henry Hardinge is credited with bringing in the Enfield rifle. He had been Governor-General of India from 1844 to 1848 and later became Commander-in-Chief of the British Army, and the new rifle was adopted in that period. Its cartridges had to be bitten open, and sepoys believed they were greased with cow and pig fat, which hurt the religious feelings of both Hindus and Muslims. Hearsey was the officer commanding at Barrackpore during the Mangal Pandey incident. Bentinck had left India in 1835, long before this rifle, and Francis Grant is not linked with it.
+
+Q 26 | qa | Number System & Simplification
+The difference between the fractions 5 minutes of an hour and 20 seconds of an hour is:
+(1) 7/12
+(2) 28/270
+(3) 16/180
+(4) 0.7/9
+= 4
+~ One hour has 60 minutes or 3600 seconds. So 5 minutes of an hour = 5/60 = 1/12, and 20 seconds of an hour = 20/3600 = 1/180. The difference = 1/12 − 1/180 = 15/180 − 1/180 = 14/180 = 7/90. Dividing the top and bottom of 7/90 by 10 gives 0.7/9, which is option 4. The option 16/180 comes from adding the two fractions instead of subtracting them, and 28/270 is not equal to 7/90, which is 21/270.
+
+Q 27 | pol | Judiciary & Constitutional Bodies
+As of Nov 2020, who is the Chief Justice of India?
+(1) Kurian Joseph
+(2) J Chelameswar
+(3) Deepak Mishra
+(4) S Arvind Bobde
+= 4
+~ Justice Sharad Arvind Bobde was the 47th Chief Justice of India. He took office in November 2019 after Justice Ranjan Gogoi and served till April 2021, so he was the Chief Justice in November 2020. Justice Dipak Misra was the 45th Chief Justice and retired in October 2018. Kurian Joseph and J Chelameswar were judges of the Supreme Court, but neither of them became the Chief Justice of India. The Chief Justice is appointed by the President.
+
+Q 28 | qa | Ratio, Average & Mixtures
+The difference between two numbers is 5. If 25 is subtracted from the smaller number and 20 is added to the greater number the ratio becomes 1 : 2. What is the greater number?
+(1) 80
+(2) 90
+(3) 85
+(4) 75
+= 1
+~ Let the smaller number be x. Then the greater number is x + 5. After the changes, the smaller becomes x − 25 and the greater becomes x + 5 + 20 = x + 25. So (x − 25)/(x + 25) = 1/2. Cross-multiplying, 2x − 50 = x + 25, which gives x = 75. The greater number is 75 + 5 = 80. Check: 75 − 25 = 50 and 80 + 20 = 100, and 50 : 100 = 1 : 2. The value 75 in option (4) is the smaller number, not the greater one.
+
+Q 29 | eco | Money, Banking & Finance
+In an effort to provide a safe and secure e-payment option, RBI has launched _______
+(1) Vision 2022
+(2) Vision 2020
+(3) Vision 2021
+(4) Vision 2019
+= 3
+~ In May 2019 the Reserve Bank of India released the document 'Payment and Settlement Systems in India: Vision 2019 – 2021', commonly called Payments Vision 2021. Its theme was 'Empowering Exceptional (E)payment Experience', and it aimed to give every Indian safe, secure, convenient, quick and affordable e-payment options. The period of the plan ended in 2021, so the name is Vision 2021. The other years given in the options are not the name of this document.
+
+Q 30 | cur | Awards, Books & Persons
+Name the President of Confederation of Indian Industry (CII) for 2020-21.
+(1) Rakesh Bharti Mittal
+(2) Uday Kotak
+(3) Vikram Kirloskar
+(4) T.V. Narendran
+= 2
+~ Uday Kotak, the head of Kotak Mahindra Bank, became the President of the Confederation of Indian Industry (CII) in June 2020 for the year 2020-21. He took over from Vikram Kirloskar, who was the President for 2019-20. Rakesh Bharti Mittal held the post before that, in 2018-19. T.V. Narendran of Tata Steel became the President after Uday Kotak, for 2021-22. CII is an association of Indian industry which works with the government on policy matters.
+
+Q 31 | qa | Number System & Simplification
+The product of any two even consecutive numbers is always divisible by:
+(1) 12
+(2) 16
+(3) 8
+(4) 6
+= 3
+~ Let the two consecutive even numbers be 2n and 2n + 2. Their product is 2n × (2n + 2) = 4 × n × (n + 1). Out of n and n + 1, one is always even, so n(n + 1) is divisible by 2. Hence the product is always divisible by 4 × 2 = 8. To reject the other options, take the numbers 2 and 4. Their product is 8, which is not divisible by 6, 12 or 16. So only 8 always works.
+
+Q 32 | qa | Number System & Simplification
+A drum of water is 3/4 full. When 9 litres of water is drawn from it, it is 1/2 full. What is the capacity of the drum?
+(1) 27 litres
+(2) 20 litres
+(3) 28 litres
+(4) 36 litres
+= 4
+~ Let the capacity of the drum be x litres. The water in it at first is 3x/4 litres, and after taking out 9 litres it is x/2 litres. So 3x/4 − x/2 = 9. This gives x/4 = 9, so x = 36 litres. Check: 3/4 of 36 is 27 litres; after removing 9 litres, 18 litres are left, and 18 is half of 36. Note that 27 litres in option (1) is only the water present at first, not the full capacity.
+
+Q 33 | cur | International
+Where was 11th WTO Ministerial Meeting organized?
+(1) Argentina
+(2) Switzerland
+(3) England
+(4) China
+= 1
+~ The 11th Ministerial Conference of the World Trade Organization (MC11) was held in Buenos Aires, the capital of Argentina, in December 2017. The Ministerial Conference is the highest decision-making body of the WTO and normally meets once in two years. The 10th conference was held at Nairobi in Kenya in 2015. Switzerland has the WTO headquarters at Geneva and has hosted some other conferences, and Hong Kong, China, hosted the 6th one in 2005, but the 11th was in Argentina.
+
+Q 34 | cur | Sports
+Which country won the first ICC Men's T20 Cricket world cup title?
+(1) India
+(2) West Indies
+(3) England
+(4) Pakistan
+= 1
+~ The first ICC Men's T20 World Cup was played in South Africa in 2007. India, led by Mahendra Singh Dhoni, beat Pakistan by 5 runs in the final at Johannesburg and won the first title. Pakistan, the losing finalist of 2007, won the next tournament in 2009. England won in 2010, and West Indies won in 2012 and 2016. So all the other countries in the options won the cup later, but the first winner was India.
+
+Q 35 | sci | Chemistry
+Which one of the following contains CFC?
+(1) Refrigerants
+(2) Varnish
+(3) Aerated drinks
+(4) Wall Paints
+= 1
+~ CFC stands for chlorofluorocarbon, a compound made of carbon, chlorine and fluorine. CFCs such as Freon were widely used as refrigerants, that is, the cooling liquids in refrigerators and air conditioners, and also in aerosol sprays. In the upper atmosphere they release chlorine, which destroys the ozone layer, so the Montreal Protocol of 1987 was made to stop their use. Aerated drinks contain carbon dioxide dissolved in water. Varnish and wall paints are made of resins, pigments and solvents, not CFC.
+
+Q 36 | cur | Awards, Books & Persons
+Which Bollywood celebrity has collaborated with the famous American talk show host, David Letterman for Netflix?
+(1) Shahrukh Khan
+(2) Salman Khan
+(3) Anil Kapoor
+(4) Amitabh Bachchan
+= 1
+~ Shah Rukh Khan appeared with the American talk show host David Letterman in a special episode for Netflix, released in October 2019. It belongs to Letterman's Netflix series 'My Next Guest Needs No Introduction', in which he has long talks with well-known people from different fields. In this episode Shah Rukh Khan spoke about his life, family and film career. Salman Khan, Anil Kapoor and Amitabh Bachchan were not the guests of this special episode, so option (1) is right.
+
+Q 37 | rea | Mathematical Operations
+Which two signs need to be interchanged to make the following equation correct?
+3 + 3 × 3 − 3 ÷ 3 = 3
+(1) − and +
+(2) + and ÷
+(3) + and ×
+(4) × and ÷
+= 2
+~ Interchange the signs given in each option and solve by BODMAS. Option (1): 3 − 3 × 3 + 3 ÷ 3 = 3 − 9 + 1 = −5, not 3. Option (2): 3 ÷ 3 × 3 − 3 + 3 = 1 × 3 − 3 + 3 = 3, which matches the right side. Option (3): 3 × 3 + 3 − 3 ÷ 3 = 9 + 3 − 1 = 11, not 3. Option (4): 3 + 3 ÷ 3 − 3 × 3 = 3 + 1 − 9 = −5, not 3. So + and ÷ must be interchanged.
+
+Q 38 | ih | Modern India
+Which session of the congress led to the divide between extremists and moderates in 1907?
+(1) Calcutta
+(2) Surat
+(3) Madras
+(4) Bombay
+= 2
+~ The Indian National Congress split into Moderates and Extremists at its Surat session in 1907. Rash Behari Ghosh was the president of this session. The two groups differed over the choice of president and over the resolutions on Swadeshi, boycott and self-government passed at the Calcutta session of 1906, where Dadabhai Naoroji had presided. The Extremists were led by leaders like Bal Gangadhar Tilak. The two groups came together again at the Lucknow session in 1916. The split did not take place at Calcutta, Madras or Bombay.
+
+Q 39 | sci | Biology
+Which of the following is an example of non-infectious disease?
+(1) Pneumonia
+(2) High Blood Pressure
+(3) Influenza
+(4) Typhoid
+= 2
+~ A non-infectious disease is not caused by germs and does not spread from one person to another. High blood pressure (hypertension) is such a disease. It is linked with causes like too much salt, overweight, stress, lack of exercise and family history. The other three are infectious diseases caused by germs. Pneumonia is an infection of the lungs caused by bacteria, viruses or fungi. Influenza is caused by a virus. Typhoid is caused by the bacterium Salmonella Typhi and spreads through dirty food and water.
+
+Q 40 | rea | Syllogism & Statements
+Three statements are given, followed by three conclusions I, II and III. You have to consider the statements to be true even if they seem to be at variance with commonly known facts and then decide which of the given conclusions logically follow(s) from the given statements.
+Statements:
+Some tigers are rats.
+All rats are elephants.
+All tigers are cats.
+Conclusions:
+I. Some cats are elephants.
+II. Some elephants are tigers.
+III. Some cats are rats.
+(1) Only conclusions II and III follow.
+(2) All conclusions I, II and III follow.
+(3) Only conclusions I and II follow.
+(4) Only conclusions I and III follow.
+= 2
+~ Some tigers are rats, so take one animal, X, which is both a tiger and a rat. All rats are elephants, so X is also an elephant. All tigers are cats, so X is also a cat. Thus X is a tiger, a rat, an elephant and a cat at the same time. Conclusion I: X is a cat and an elephant, so some cats are elephants. Conclusion II: X is an elephant and a tiger, so some elephants are tigers. Conclusion III: X is a cat and a rat, so some cats are rats. All three conclusions follow.
+
+Q 41 | qa | Geometry
+The area of triangle ABC is 39 cm^2. D and E are two points on BC such that BD = DE = EC, then what is the area of triangle ADC?
+(1) 52 cm^2
+(2) 9/4 cm^2
+(3) 26 cm^2
+(4) 13 cm^2
+= 3
+~ Points D and E divide BC into three equal parts, so the triangles ABD, ADE and AEC have equal bases. They also have the same height from A, so their areas are equal. Each area is 39 ÷ 3 = 13 cm^2. Triangle ADC is made up of triangles ADE and AEC because DC = DE + EC. So the area of ADC is 13 + 13 = 26 cm^2. In other words, DC is 2/3 of BC and 2/3 of 39 = 26. The value 13 cm^2 is the area of only one small triangle.
+
+Q 42 | qa | Ratio, Average & Mixtures
+Three friends arranged a party. Tanveer paid 2/3 as much as Yusuf paid. Yusuf paid 1/2 as much as Sachin paid. The fraction of the total expenditure by Yusuf was:
+(1) 7/11
+(2) 5/11
+(3) 3/11
+(4) 2/11
+= 3
+~ Let Yusuf pay 3 units. Tanveer paid 2/3 of what Yusuf paid, so Tanveer paid 2 units. Yusuf paid half of what Sachin paid, so Sachin paid 3 × 2 = 6 units. The total expenditure is 2 + 3 + 6 = 11 units. Yusuf's share is 3 out of 11, that is 3/11. The fraction 2/11 in option (4) is the share of Tanveer, and Sachin's share is 6/11. The three shares 2/11, 3/11 and 6/11 add up to 1, so the answer is correct.
+
+Q 43 | qa | Number System & Simplification
+Simplify
+1.8 + 2 × 3/2 × 1/2 {2/5 ÷ (3/5 × 2/3) × 3/2 − 1}
+(1) 1
+(2) 0.2
+(3) −1
+(4) 2.55
+= 4
+~ Follow the BODMAS order. First solve the round bracket: 3/5 × 2/3 = 2/5. Inside the curly bracket, division and multiplication are done from left to right: 2/5 ÷ 2/5 = 1, then 1 × 3/2 = 3/2, and 3/2 − 1 = 1/2. Outside the bracket, 2 × 3/2 × 1/2 = 3/2. So the expression becomes 1.8 + 3/2 × 1/2 = 1.8 + 3/4 = 1.8 + 0.75 = 2.55. Remember that the addition of 1.8 is done last, after all the multiplication.
+
+Q 44 | qa | Trigonometry & Heights
+A guard observes an enemy boat, from an observation tower at a height of 180 meters above the sea level, to be at an angle of depression of 60°. What is the distance of the boat from the foot of the tower?
+(1) 60/√3 m
+(2) 30√3 m
+(3) 60√3 m
+(4) 30/√3 m
+= 3
+~ The angle of depression from the top of the tower is equal to the angle of elevation of the top from the boat, so the angle at the boat is 60°. In the right-angled triangle, the height of the tower is 180 m and the base is the distance d of the boat from the foot. So tan 60° = 180/d, that is √3 = 180/d. Hence d = 180/√3 = 180√3/3 = 60√3 m, which is about 103.9 m. Option (1), 60/√3 m, is only one-third of this distance.
+
+Q 45 | rea | Series
+Select the number from among the given options that can replace the question mark (?) in the following series.
+3, 11, 27, 59, ?
+(1) 123
+(2) 129
+(3) 121
+(4) 122
+= 1
+~ Look at the differences between the terms: 11 − 3 = 8, 27 − 11 = 16 and 59 − 27 = 32. The difference doubles every time, so the next difference is 64. The missing number is 59 + 64 = 123. There is another way to see the same pattern: each term is twice the previous term plus 5. Thus 3 × 2 + 5 = 11, 11 × 2 + 5 = 27, 27 × 2 + 5 = 59 and 59 × 2 + 5 = 123. Both ways give 123.
+
+Q 46 | qa | Algebra
+Find the approximate value of
+(2.697 + 0.498)^2 − (2.697 − 0.498)^2
+(1) 2.00
+(2) 5.37
+(3) 2.199
+(4) 3.195
+= 2
+~ Use the identity (a + b)^2 − (a − b)^2 = 4ab. Here a = 2.697 and b = 0.498. So the value is 4 × 2.697 × 0.498. Now 4 × 0.498 = 1.992, and 1.992 × 2.697 = 5.372 approximately. So the answer is about 5.37. For a quick estimate, take 0.498 as 0.5; then 4 × 0.5 × 2.697 = 5.394, which is closest to 5.37. The values 3.195 and 2.199 are only a + b and a − b, so they are traps.
+
+Q 47 | rea | Arrangement & Puzzles
+Seven chocolates, A, B, C, D, E, F and G, are bought at different costs between ₹40 and ₹50 (excluding both ₹40 and ₹50) but not necessarily in the same order. The cost of chocolate C is ₹5 less than that of chocolate E. The cost of chocolate A is a prime number. The cost of chocolate F is ₹2 more than that of chocolate A. The cost of chocolate F is more than that of chocolate E. The cost of chocolate D is an odd number. The cost of chocolate G is ₹3 more than the cost of chocolate D. None of the chocolates cost ₹44. The cost of chocolate B is an even number. What is the cost of chocolate E?
+(1) ₹45
+(2) ₹47
+(3) ₹42
+(4) ₹46
+= 4
+~ The possible costs are 41 to 49, except 44. C = E − 5, so E is at least 46. A is prime (41, 43 or 47) and F = A + 2 is 43, 45 or 49. F is more than E, so F = 49 and A = 47. Now E can be 46 or 48. If E = 48, then C = 43. D must be odd: D = 41 makes G = 44, which is not allowed, and D = 45 makes G = 48, which is E. So E is not 48. With E = 46, C = 41, D = 45, G = 48 and B = 42. All conditions are met, so E costs ₹46.
+
+Q 48 | ih | Art & Culture
+'Natyashastra' the famous treatise on dramatic art was written by _______
+(1) Bharata Muni
+(2) Harsha Vardhan
+(3) Vishnu Sharma
+(4) Kalidasa
+= 1
+~ The Natyashastra, an ancient Sanskrit work on drama, dance and music, was written by Bharata Muni. It explains acting, stage, costumes, music and the theory of rasa, and Indian classical dances still take their rules from it. Harsha Vardhan was a king who wrote the plays Ratnavali, Nagananda and Priyadarshika. Vishnu Sharma wrote the Panchatantra, a collection of animal stories. Kalidasa was a great poet and dramatist who wrote Abhijnanashakuntalam, Meghaduta and Raghuvamsha. None of these three wrote the Natyashastra.
+
+Q 49 | rea | Analogy & Classification
+Select the option that is related to the fourth number in the same way as the first number is related to the second number.
+3 : 36 :: ? : 20736
+(1) 3456
+(2) 1728
+(3) 728
+(4) 81
+= 2
+~ In the first pair, 3 × 12 = 36, so the second number is 12 times the first number. Apply the same rule to the second pair: ? × 12 = 20736, so ? = 20736 ÷ 12 = 1728. Check the other options: 3456 × 12 = 41472, 728 × 12 = 8736 and 81 × 12 = 972. None of these is equal to 20736. It also helps to remember that 1728 = 12^3 and 20736 = 12^4, so one more multiplication by 12 takes us from 1728 to 20736.
+
+Q 50 | qa | Trigonometry & Heights
+Find the value of
+cos^2 (270 − φ) − sin^2 (180 − φ) + sin^2 (π/2) sin^2 (270 − φ).
+(1) sin^2 (φ) − 1
+(2) sin^2 (π/2)
+(3) sin^2 φ
+(4) cos^2 φ
+= 4
+~ Change each term into a ratio of φ. cos (270° − φ) = −sin φ, so its square is sin^2 φ. sin (180° − φ) = sin φ, so its square is sin^2 φ. sin (π/2) = 1, so its square is 1. sin (270° − φ) = −cos φ, so its square is cos^2 φ. The expression becomes sin^2 φ − sin^2 φ + 1 × cos^2 φ = cos^2 φ. The minus signs disappear because every term is squared. Note that option (1), sin^2 φ − 1, is equal to −cos^2 φ, so it has the wrong sign.
+
+Q 51 | rea | Blood Relations & Directions
+Introducing a boy, Virat said, "His mother is the only daughter of my mother-in-law." How is the boy related to Virat?
+(1) Husband
+(2) Son
+(3) Brother
+(4) Uncle
+= 2
+~ Start from the end of the sentence. 'My mother-in-law' is the mother of Virat's wife. The only daughter of Virat's mother-in-law is therefore Virat's wife herself, as there is no other daughter. The boy's mother is this only daughter, which means that the boy's mother is Virat's wife. So the boy is the son of Virat. He cannot be Virat's brother or uncle, because then his mother would belong to Virat's own family, and 'husband' has no meaning here.
+
+Q 52 | qa | Ratio, Average & Mixtures
+At present the average age of 20 students of class ten is 15.5 years. The present age of the class teacher is 47 years. What will be the average age of the students and the class teacher after 5 years?
+(1) 21.8 years
+(2) 21.5 years
+(3) 22 years
+(4) 22.5 years
+= 3
+~ First find the total of the present ages. The 20 students together are 20 × 15.5 = 310 years old. Adding the teacher's age gives 310 + 47 = 357 years for 21 persons. So the present average is 357 ÷ 21 = 17 years. After 5 years every one of the 21 persons is 5 years older, so the average also rises by exactly 5 years. The new average is 17 + 5 = 22 years. Check: the total after 5 years is 357 + 21 × 5 = 462, and 462 ÷ 21 = 22.
+
+Q 53 | comp | Internet, Networking & Security
+A small text file created by a website that is stored in the user's computer temporarily for that session is called _______
+(1) malware
+(2) bug
+(3) cookie
+(4) cache
+= 3
+~ A cookie is a small text file that a website sends to the browser, which keeps it on the user's computer. It helps the site remember things such as the login, the language chosen or the items in a shopping cart. A session cookie lasts only until the browser is closed. Malware is harmful software such as a virus or spyware. A bug is an error in a program. A cache is a store of copies of data, such as pages and images, kept so that they open faster the next time.
+
+Q 54 | ih | Modern India
+The first passenger train in India was operated between: _______
+(1) Bombay and Thane
+(2) Howrah and Hoogly
+(3) Royapuram and Wallajah Road
+(4) Roorkee and Piran Kaliyar
+= 1
+~ India's first passenger train ran on 16 April 1853 from Bori Bunder in Bombay to Thane, a distance of about 34 km. Lord Dalhousie was the Governor-General at that time. The other lines came at different times or for a different use. The Howrah to Hooghly service began in August 1854 and was the first in eastern India. The Royapuram to Wallajah Road line opened in 1856 and was the first in the south. The Roorkee to Piran Kaliyar line of 1851 carried construction material, not passengers.
+
+Q 55 | qa | Trigonometry & Heights
+Two poles of height 20 and 14 meters are joined at the top by a wire which makes an angle of 30° with the horizontal. The length of the wire is:
+(1) 10 m
+(2) 16 m
+(3) 14 m
+(4) 12 m
+= 4
+~ Draw a horizontal line from the top of the shorter pole to the taller pole. This makes a right-angled triangle. Its vertical side is the difference of the heights, 20 − 14 = 6 m, and the wire is the hypotenuse. The angle between the wire and the horizontal is 30°. So sin 30° = 6 ÷ length of the wire, that is 1/2 = 6 ÷ length. The length of the wire is therefore 6 × 2 = 12 m. We use sine because the side opposite the angle is known and the hypotenuse is wanted.
+
+Q 56 | sci | Chemistry
+Which one of the following is a similarity between acids and bases?
+(1) Process of mixing acid or base with water is exothermic
+(2) They are used as preservatives
+(3) They are bitter
+(4) They have pH less than 7
+= 1
+~ When a strong acid such as sulphuric acid or a strong base such as sodium hydroxide is mixed with water, heat is given out. Such a process is called exothermic, and it is common to both. This is why acid must be added slowly to water, with stirring, and not water to acid. The other statements do not fit both. Some weak acids, such as acetic acid in vinegar, are used as preservatives, but bases are generally not. Bases taste bitter while acids taste sour. Acids have a pH below 7 and bases have a pH above 7.
+
+Q 57 | rea | Syllogism & Statements
+Read the given statements and conclusions carefully. Assuming that the information given in the statements is true, even if it appears to be at variance with commonly known facts, decide which of the given conclusions logically follow(s) from the statements.
+Statements:
+1: All cricketers are players.
+2: Some cricketers are fielders.
+Conclusions:
+1: Some fielders are cricketers.
+2: Some fielders are players.
+(1) Neither conclusion 1 nor 2 follow.
+(2) Only conclusion 2 follows.
+(3) Only conclusion 1 follows.
+(4) Both conclusions 1 and 2 follow.
+= 4
+~ Statement 2 says that some cricketers are fielders. A "some" statement can be turned round, so some fielders are cricketers. Conclusion 1 follows. Now take those fielders who are cricketers. Statement 1 says that all cricketers are players, so these fielders must also be players. Hence some fielders are players, and conclusion 2 also follows. In a Venn diagram, the circle of cricketers lies fully inside the circle of players, and the circle of fielders cuts the circle of cricketers. The common part is inside players too. So both conclusions follow.
+
+Q 58 | qa | Time, Work, Speed & Distance
+Rajni can do 25% less work than Mohan and Mohan can do 20% more work than Rizwan. At the end of the completion of the work, what will be Mohan's share out of the profit of ₹930?
+(1) ₹360
+(2) ₹260
+(3) ₹350
+(4) ₹300
+= 1
+~ The profit is shared in the ratio of the work done. Let Rizwan do 100 units of work. Mohan does 20% more, that is 120 units. Rajni does 25% less than Mohan, that is 120 − 30 = 90 units. So Rajni : Mohan : Rizwan = 90 : 120 : 100 = 9 : 12 : 10. The total is 9 + 12 + 10 = 31 parts. One part is 930 ÷ 31 = ₹30. Mohan's share is 12 × 30 = ₹360. Rajni gets ₹270 and Rizwan gets ₹300, and the three add up to ₹930.
+
+Q 59 | pol | Constitution & Rights
+Which article of the Indian constitution grants the right to equal opportunity in public employment?
+(1) Article 15
+(2) Article 13
+(3) Article 14
+(4) Article 16
+= 4
+~ Article 16 guarantees equality of opportunity to all citizens in matters of employment or appointment to any office under the State. It also allows the State to reserve posts for backward classes that are not adequately represented in its services. Article 13 says that laws which go against the Fundamental Rights are void. Article 14 gives equality before the law and equal protection of the laws. Article 15 forbids discrimination on grounds only of religion, race, caste, sex or place of birth. All of them are in Part III of the Constitution.
+
+Q 60 | sci | Biology
+Glucose molecule breaks down into _______
+(1) pyruvic acid
+(2) lactic acid
+(3) cytoplasm
+(4) mitochondria
+= 1
+~ The first step of respiration is glycolysis. In it one molecule of glucose, which has six carbon atoms, breaks down into two molecules of pyruvic acid, which has three carbon atoms each. This takes place in the cytoplasm and needs no oxygen. Lactic acid is formed later from pyruvic acid when oxygen is short, for example in our muscles during hard exercise. Cytoplasm and mitochondria are not products at all. They are parts of the cell: glycolysis takes place in the cytoplasm, and pyruvic acid is broken down further with oxygen in the mitochondria.
+
+Q 61 | qa | Percentage, Profit & Interest
+In a school the ratio of the number of boys and girls is 5 : 6. 20% boys and 25% girls are scholarship holders. How many students did not get a scholarship?
+(1) (950/11)%
+(2) (850/11)%
+(3) (8000/11)%
+(4) (750/11)%
+= 2
+~ Let the number of boys be 500 and the number of girls be 600, so that the ratio is 5 : 6. The total is 1100 students. Boys without a scholarship are 80% of 500 = 400. Girls without a scholarship are 75% of 600 = 450. Together 400 + 450 = 850 students did not get a scholarship. As a percentage of all students this is (850 ÷ 1100) × 100 = (850/11)%, which is about 77.3%. Option 3 cannot be right in any case, because 8000/11 is far more than 100%.
+
+Q 62 | rea | Blood Relations & Directions
+Introducing Deveshi to the guests, Ashish said, "Her father is the only son of my paternal grandfather's only son". How is Ashish related to Deveshi?
+(1) Maternal uncle
+(2) Father
+(3) Brother
+(4) Grandfather
+= 2
+~ Read the sentence from the end. "My paternal grandfather's only son" is Ashish's own father, because Ashish's father is a son of that grandfather and there is no other son. "The only son of" Ashish's father is Ashish himself. So the sentence becomes "Her father is Ashish". Ashish is therefore the father of Deveshi. He cannot be her brother, as then her father would be Ashish's father and not the only son of Ashish's father. He cannot be the maternal uncle or the grandfather for the same reason.
+
+Q 63 | sci | Biology
+Which of the following medicinal plant can be used to treat blood pressure?
+(1) Sarpagandha
+(2) Babool
+(3) Jamun
+(4) Tulsi
+= 1
+~ Sarpagandha, or Indian snakeroot (Rauvolfia serpentina), is the plant known for the treatment of high blood pressure. Its roots contain the alkaloid reserpine, which lowers blood pressure and calms the nerves. The other plants have different traditional uses. Babool gives gum, and its twigs and bark are used for the care of teeth and gums. Jamun fruit and seed powder are used in home remedies for diabetes and for digestion. Tulsi leaves are used for cough and cold. Medicines of this kind should be taken only on the advice of a doctor.
+
+Q 64 | cur | International
+Which of the following is one of the founding countries of ASEAN?
+(1) India
+(2) Malaysia
+(3) Cambodia
+(4) Australia
+= 2
+~ ASEAN, the Association of Southeast Asian Nations, was formed on 8 August 1967 by the Bangkok Declaration. Its five founding members were Indonesia, Malaysia, the Philippines, Singapore and Thailand. So Malaysia is right. Cambodia is a member too, but it joined only in 1999, so it is not a founder. India and Australia are not members of ASEAN at all, as they are not in Southeast Asia. They are dialogue partners of the group and take part in the East Asia Summit. The ASEAN Secretariat is in Jakarta, Indonesia.
+
+Q 65 | geo | Indian Geography
+Which Indian state has the highest power generation capacity from thermal energy?
+(1) Uttar Pradesh
+(2) Maharashtra
+(3) Andhra Pradesh
+(4) Gujarat
+= 2
+~ At the time of this exam Maharashtra had the highest thermal power capacity among the Indian states. It has several large coal-based stations, such as Chandrapur, Koradi and Tiroda, and is helped by the coalfields of the Vidarbha region and by coal from nearby states. Its large industries and cities also need a lot of electricity. Uttar Pradesh has big plants near Singrauli, and Gujarat has the large plants at Mundra, but their capacity was less. Andhra Pradesh had still less. These figures change as new plants are added, so check the latest data.
+
+Q 66 | rea | Mathematical Operations
+If × means +, ÷ means −, + means × and − means ÷, then what will be the value of the following expression?
+40 × 20 ÷ 28 − 4 + 2
+(1) 46
+(2) 45
+(3) 64
+(4) 54
+= 1
+~ Replace each sign by its new meaning. The × becomes +, the ÷ becomes −, the − becomes ÷ and the + becomes ×. The expression 40 × 20 ÷ 28 − 4 + 2 now reads 40 + 20 − 28 ÷ 4 × 2. By the BODMAS rule, do the division and multiplication first, from left to right: 28 ÷ 4 = 7 and 7 × 2 = 14. Then 40 + 20 − 14 = 60 − 14 = 46. A common mistake is to multiply 4 × 2 before dividing; division comes first here because it stands on the left.
+
+Q 67 | qa | Number System & Simplification
+Two numbers are in the ratio 19 : 17. Their HCF is 11. Find the numbers.
+(1) 221, 247
+(2) 1700, 1900
+(3) 209, 187
+(4) 190, 170
+= 3
+~ When two numbers are in a ratio written in its lowest terms, each number is its ratio term multiplied by the HCF. Here 19 and 17 are both prime, so 19 : 17 is already in its lowest terms. The numbers are 19 × 11 = 209 and 17 × 11 = 187. The other pairs contain the same ratio but a different HCF: 247 and 221 have the HCF 13, 1900 and 1700 have the HCF 100, and 190 and 170 have the HCF 10. Only 209 and 187 have the HCF 11.
+
+Q 68 | geo | Environment & Ecology
+In India, river dolphins are found in _______ river.
+(1) Godavari
+(2) Ghaghara
+(3) Luni
+(4) Krishna
+= 2
+~ The Ganges river dolphin lives in the Ganga and Brahmaputra river systems. In India it is found in the Ganga and in its tributaries such as the Ghaghara, Gandak, Kosi, Son and Chambal, and in the Brahmaputra. The Ghaghara is a large tributary of the Ganga that comes from the Himalayas and flows through Uttar Pradesh. The Godavari and the Krishna are rivers of the Deccan, and the Luni is a seasonal river of Rajasthan; this dolphin does not live in them. It is the National Aquatic Animal of India and is almost blind, so it finds its way and its food by sound.
+
+Q 69 | cur | National
+Which corporate organization has signed an MoU to plant Rudraksh trees in Uttarakhand as part of their Corporate Social Responsibility under "Namami Gange Programme" in 2019?
+(1) Infosys
+(2) HCL Foundation
+(3) Wipro
+(4) IBM
+= 2
+~ In 2019 the National Mission for Clean Ganga signed an MoU with the HCL Foundation and INTACH (Indian National Trust for Art and Cultural Heritage) for planting Rudraksh trees in Uttarakhand. The aim was to plant about 10,000 trees in the catchment area of the Ganga, with the help of the local people, who could also earn from them. The HCL Foundation is the social responsibility arm of the company HCL Technologies. Infosys, Wipro and IBM are also technology companies, but they were not the partners in this MoU. Namami Gange is the central programme to clean and protect the Ganga.
+
+Q 70 | qa | Trigonometry & Heights
+A man standing on the banks of a river observes that the angle subtended by a tree on the opposite bank is 60°. He walks 36 meters backward on the bank and observes the angle to be 30°. What is the breadth of the river?
+(1) 10 meters
+(2) 20 meters
+(3) 18 meters
+(4) 28 meters
+= 3
+~ Let the breadth of the river be x metres and the height of the tree be h metres. From the bank, tan 60° = h ÷ x, so h = x√3. After walking 36 m back the distance from the tree is x + 36, and tan 30° = h ÷ (x + 36), so h = (x + 36) ÷ √3. Both are the same height, so x√3 = (x + 36) ÷ √3. Multiplying both sides by √3 gives 3x = x + 36. So 2x = 36 and x = 18. The river is 18 metres broad.
+
+Q 71 | ih | Art & Culture
+Which of the following buildings was designed by F.W. Stevens?
+(1) Horniman Circle (Formerly Elphinstone Circle)
+(2) Bombay Secretariat
+(3) The Town Hall, Bombay
+(4) Chhatrapati Shivaji Maharaj Terminus (Formerly Victoria Terminus)
+= 4
+~ The British architect Frederick William Stevens designed the Victoria Terminus in Bombay, now called Chhatrapati Shivaji Maharaj Terminus. It was built in the Victorian Gothic style mixed with Indian features. Work began in 1878 and took about ten years. It was the headquarters of the Great Indian Peninsula Railway, and it became a UNESCO World Heritage Site in 2004. The old Bombay Secretariat, also in Gothic style, was designed by Henry St Clair Wilkins. The Town Hall is an earlier building in the Greek and Roman style, and Horniman Circle is a ring of buildings around a garden; Stevens did not design them.
+
+Q 72 | qa | Geometry
+Two angles of a triangle are in the ratio 1 : 2 and the sum of these angles is equal to the third angle. What is the measure of the smallest angle?
+(1) 25°
+(2) 30°
+(3) 20°
+(4) 40°
+= 2
+~ Let the two angles be x and 2x. Their sum is 3x, and this is equal to the third angle. The three angles of a triangle add up to 180°, so x + 2x + 3x = 180°. This gives 6x = 180° and x = 30°. The angles are 30°, 60° and 90°, and the smallest one is 30°. A quick way to see this: if two angles together equal the third, the third must be half of 180°, that is 90°. Then 90° is divided in the ratio 1 : 2, which gives 30° and 60°.
+
+Q 73 | qa | Time, Work, Speed & Distance
+A student takes 1.5 hours from home to school at a speed of 5 km/h. By what percent should he increase his speed to reduce the time by 20% and cover the same distance from school to home?
+(1) 15%
+(2) 25%
+(3) 16%
+(4) 20%
+= 2
+~ The distance from home to school is speed × time = 5 × 1.5 = 7.5 km. The time has to be 20% less, so the new time is 80% of 1.5 = 1.2 hours. The new speed is 7.5 ÷ 1.2 = 6.25 km/h. The increase in speed is 6.25 − 5 = 1.25 km/h, and as a percentage it is (1.25 ÷ 5) × 100 = 25%. In short, for a fixed distance the time becomes 4/5, so the speed becomes 5/4, which is an increase of 1/4 or 25%. It is not 20%, because speed and time change in opposite ratios.
+
+Q 74 | qa | Percentage, Profit & Interest
+In an election, there were only two candidates. The losing candidate got 48% of the total votes. His opponent got 6000 votes more and won by a margin of 3% votes. What was the number of invalid votes?
+(1) 2000
+(2) 6000
+(3) 3000
+(4) 3200
+= 1
+~ The margin of 6000 votes is 3% of the total votes. So 1% of the total votes is 6000 ÷ 3 = 2000, and the total number of votes is 2000 × 100 = 2,00,000. The losing candidate got 48% and the winner got 3% more, that is 48 + 3 = 51%. The valid votes of the two candidates together are 48 + 51 = 99%. The remaining 100 − 99 = 1% of the votes were invalid. Hence the number of invalid votes is 1% of 2,00,000 = 2000.
+
+Q 75 | qa | Algebra
+If −5 is a root of the quadratic equation 2x^2 + px − 15 = 0 and also of the quadratic equation p(kx^2 + x) = 0, then what are the values of p and k?
+(1) 7, 0.2
+(2) −7, 0.4
+(3) 7, −0.2
+(4) −7, −0.2
+= 1
+~ A root of an equation makes it true when we put it in place of x. Put x = −5 in the first equation: 2 × 25 + p × (−5) − 15 = 0. This gives 50 − 5p − 15 = 0, so 5p = 35 and p = 7. Now put x = −5 in the second equation: 7(25k − 5) = 0. As 7 is not zero, 25k − 5 = 0, so 25k = 5 and k = 5 ÷ 25 = 0.2. Hence p = 7 and k = 0.2. Be careful with the sign: (−5)^2 is +25, not −25.
+
+Q 76 | rea | Coding-Decoding
+If DO is coded as 60 and SO is coded as 285, then which of the following will be the code for RED?
+(1) 27
+(2) 299
+(3) 94
+(4) 360
+= 4
+~ Use the place of each letter in the alphabet (A = 1, B = 2 and so on) and multiply. For DO, D = 4 and O = 15, and 4 × 15 = 60. For SO, S = 19 and O = 15, and 19 × 15 = 285. So the code is the product of the letter positions. For RED, R = 18, E = 5 and D = 4, and 18 × 5 × 4 = 360. Option 1 gives 27, which is the sum 18 + 5 + 4, but the examples show that the numbers are multiplied and not added.
+
+Q 77 | rea | Syllogism & Statements
+A question and two statements are given. Identify which of the statements is/are sufficient to answer the question.
+Question:
+On which date is Evanshu's birthday?
+Statements:
+1: Evanshu's birthday is on the Republic Day of a country.
+2: The country's national flag is a tricolour flag with an Ashoka Chakra in its centre.
+(1) Both statements 1 and 2 are sufficient together.
+(2) Both statements 1 and 2 are sufficient independently.
+(3) Statement 1 is sufficient but statement 2 is not sufficient.
+(4) Statement 2 is sufficient but statement 1 is not sufficient.
+= 1
+~ Statement 1 only tells us that the birthday falls on the Republic Day of some country. Many countries have a Republic Day, so the date cannot be fixed from it alone. Statement 2 only describes a flag; it says nothing about the birthday. Taken together, the tricolour with the Ashoka Chakra in the centre is the flag of India, and India's Republic Day is 26 January. So Evanshu's birthday is on 26 January. Both statements are needed together, and neither is enough by itself.
+
+Q 78 | qa | Time, Work, Speed & Distance
+The speed of a boat in still water is 15 km/h. The speed of the current is 3 km/h. The difference between the time taken for upstream and downstream to complete two trips (i.e. from one end to the other coming back and repeating the same again) is 10 minutes. What is the distance between the two ends?
+(1) 2.5 km
+(2) 2 km
+(3) 3 km
+(4) 3.5 km
+= 3
+~ Upstream speed = 15 − 3 = 12 km/h and downstream speed = 15 + 3 = 18 km/h. Let the distance between the two ends be d km. In two complete trips the boat goes upstream twice and downstream twice, so it covers 2d km each way. Difference in time = 2d/12 − 2d/18 = d/6 − d/9 = d/18 hour. This is equal to 10 minutes = 1/6 hour. So d/18 = 1/6, which gives d = 3 km. Check: 6/12 hour = 30 minutes and 6/18 hour = 20 minutes, and the difference is 10 minutes.
+
+Q 79 | qa | Percentage, Profit & Interest
+The price of sugar increased by 10%. A family of 5 members did not want to increase their expenditure. What is the percentage reduction in their consumption of sugar?
+(1) 12
+(2) 9 1/11
+(3) 10
+(4) 8
+= 2
+~ Expenditure = price × consumption. Let the old price be ₹100 per unit and the old consumption 1 unit, so the expenditure is ₹100. The new price is ₹110. To keep the expenditure at ₹100, the new consumption must be 100/110 = 10/11 unit. The reduction is 1 − 10/11 = 1/11, that is 1/11 × 100 = 9 1/11%. The short rule is: reduction % = r/(100 + r) × 100 = 10/110 × 100 = 9 1/11%. The number of family members (5) is not needed. Choosing 10% is the common mistake, because the reduction is counted on the increased price.
+
+Q 80 | qa | Percentage, Profit & Interest
+A sum of money becomes ₹10648 after 3 years and ₹9680 after 2 years of compound interest computed yearly. What is the rate of interest?
+(1) 9%
+(2) 8%
+(3) 10%
+(4) 12%
+= 3
+~ In compound interest computed yearly, the amount at the end of the second year works as the principal for the third year. So the interest of the third year = 10648 − 9680 = ₹968. This interest is earned on ₹9680 in one year. Rate = 968/9680 × 100 = 10%. Check: 9680 × 1.10 = 10648, which is the amount given after 3 years. With 8%, 9% or 12% the third-year amount would not be ₹10648. The sum itself was 9680 ÷ 1.21 = ₹8000.
+
+Q 81 | cur | Static GK & Culture
+When is National Science Day celebrated in India?
+(1) 19th February
+(2) 21st March
+(3) 20th January
+(4) 28th February
+= 4
+~ National Science Day is celebrated in India every year on 28 February. The day marks the announcement of the discovery of the Raman Effect by Sir C. V. Raman on 28 February 1928. He received the Nobel Prize in Physics in 1930 for this work on the scattering of light. The day has been observed since 1987, and each year it has a theme linked to science. The other dates are not connected with it: 21 March, for example, is observed as the International Day of Forests.
+
+Q 82 | rea | Arrangement & Puzzles
+Six persons — Seema, Vaibhav, Ajay, Manisha, Tulika and Ananya — were born in six different states, namely Assam, Gujarat, Madhya Pradesh, Punjab, Bihar and Rajasthan, but not necessarily in the same order. They all play six different games, namely Chess, Football, Hockey, Ludo, Badminton and Cricket, but not necessarily in the same order. Ananya was born in Gujarat and she plays Cricket. Ajay does not play Chess or Ludo. The person who was born in Bihar plays Football. Seema plays Hockey and she was not born in Assam or Madhya Pradesh. Manisha was born in Rajasthan and she plays badminton.
+Identify the state in which Ajay was born?
+(1) Assam
+(2) Bihar
+(3) Madhya Pradesh
+(4) Punjab
+= 2
+~ First fix the games. Ananya plays Cricket, Seema plays Hockey and Manisha plays Badminton. The games left are Chess, Football and Ludo for Ajay, Vaibhav and Tulika. Ajay does not play Chess or Ludo, so he must play Football. It is given that the person born in Bihar plays Football. Therefore Ajay was born in Bihar. For the other states: Seema was not born in Assam or Madhya Pradesh, and Gujarat, Rajasthan and Bihar are taken, so she was born in Punjab. Assam and Madhya Pradesh are left for Vaibhav and Tulika.
+
+Q 83 | cur | Static GK & Culture
+Jon Beel Mela is the only fair in India where barter system is still used. In which state does it take place?
+(1) Tripura
+(2) Assam
+(3) Nagaland
+(4) Manipur
+= 2
+~ The Jon Beel Mela (Jonbeel Mela) is held in Assam, near Jagiroad in Morigaon district. It is a yearly community fair of the Tiwa people, held around the time of Magh Bihu in January. People from the hills bring things such as ginger, turmeric and other hill produce and exchange them with the people of the plains for rice, fish, pitha and similar items. No money is used in this exchange, so it is known for keeping the barter system alive. Tripura, Nagaland and Manipur are other north-eastern states, but this fair does not belong to them.
+
+Q 84 | sci | Science & Technology
+Name the mission ISRO has conceived to study the sun.
+(1) Aditya L1
+(2) Exoworld
+(3) Exposat
+(4) Suraj
+= 1
+~ Aditya-L1 is ISRO's mission to study the Sun. "Aditya" means the Sun, and L1 is the first Lagrange point of the Sun-Earth system, about 15 lakh km from the Earth. A spacecraft kept around L1 can watch the Sun continuously without eclipses. It studies the corona, the chromosphere, the photosphere and the solar wind. The mission was still being prepared when this paper was held; it was launched on 2 September 2023. XPoSat is ISRO's satellite for studying the polarisation of X-rays from space sources, and Exoworlds was a proposal for studying planets outside the solar system. "Suraj" is not an ISRO solar mission.
+
+Q 85 | qa | Mensuration
+The diagonal of a square is √200 cm. If the sides of a rectangle are in the ratio 5 : 2, which is the same as the area of the square, then what is the length of the rectangle?
+(1) √250 cm
+(2) √200 cm
+(3) 2√10 cm
+(4) √20 cm
+= 1
+~ The question means that the area of the rectangle is equal to the area of the square. Area of a square = (diagonal)^2/2 = 200/2 = 100 cm^2. Let the sides of the rectangle be 5x and 2x. Then 5x × 2x = 100, so 10x^2 = 100, x^2 = 10 and x = √10. Length = 5x = 5√10 = √(25 × 10) = √250 cm. The breadth is 2x = 2√10 cm, which is given as option 3 to confuse. Check: 5√10 × 2√10 = 10 × 10 = 100 cm^2.
+
+Q 86 | qa | Data Interpretation & Statistics
+The following graph shows the number (in hundreds) of bats manufactured by a factory in Meerut over the period of 2010 to 2014.
+What is the average number of bats manufactured during 2010 to 2014?
+(1) 3450
+(2) 3655
+(3) 3600
+(4) 3400
+= 4
+! img/a2101-q86.png
+~ Read the value of each bar (in hundreds): 2010 = 30, 2011 = 42.5, 2012 = 35, 2013 = 27.5 and 2014 = 35. Total = 30 + 42.5 + 35 + 27.5 + 35 = 170 hundreds. There are 5 years, so the average = 170 ÷ 5 = 34 hundreds. Since the figures are in hundreds, the average number of bats = 34 × 100 = 3400 per year. The other options come from a mistake in adding the bars or in reading a value; for 3450 the total would have to be 172.5 hundreds.
+
+Q 87 | qa | Data Interpretation & Statistics
+The following pie chart shows the distribution of students enrolled in an English (Hons.) course in seven different colleges (P, Q, R, S, T, M and N) of a university.
+If the total number of students enrolled in the English (Hons.) course from all the seven colleges is 2800, then how many students from colleges M and S are enrolled in the course?
+(1) 752
+(2) 940
+(3) 868
+(4) 913
+= 3
+! img/a2101-q87.png
+~ From the pie chart, college M has 17% of the students and college S has 14%. Together they have 17% + 14% = 31% of the total. Number of students = 31% of 2800 = 31 × 28 = 868. We can also find them separately: M = 17 × 28 = 476 and S = 14 × 28 = 392, and 476 + 392 = 868. The shares in the chart are P 12%, Q 13%, R 17%, S 14%, T 15%, M 17% and N 12%, which add up to 100%.
+
+Q 88 | qa | Data Interpretation & Statistics
+The given table shows the number of people who joined four different gyms in Delhi during 2014 to 2018.
+Year | Gym A | Gym B | Gym C | Gym D
+2014 | 190 | 113 | 95 | 176
+2015 | 210 | 227 | 310 | 277
+2016 | 183 | 161 | 191 | 239
+2017 | 169 | 117 | 225 | 196
+2018 | 278 | 269 | 213 | 293
+By what approximate percentage is the number of people who joined gym A in 2018 greater than that who joined gym D in 2016?
+(1) 16
+(2) 14
+(3) 10
+(4) 12
+= 1
+~ From the table, 278 people joined gym A in 2018 and 239 people joined gym D in 2016. Difference = 278 − 239 = 39. We have to compare with gym D in 2016, so 239 is the base. Percentage = 39/239 × 100 = 16.3%, which is about 16%. If 278 is wrongly taken as the base, we get 39/278 × 100 = about 14%, which is option 2. The number after the word "than" is always the base in such questions.
+
+Q 89 | qa | Data Interpretation & Statistics
+The given graph shows the number (in hundreds) of bats manufactured and the following line graph shows the percentage of unsold bats by a factory in Meerut over the period of 2010 to 2014.
+What is the difference between the number of bats sold in the year 2010 and year 2014?
+(1) 240
+(2) 500
+(3) 200
+(4) 260
+= 4
+! img/a2101-q89.png
+~ The line graph gives the percentage of unsold bats, so sold % = 100 − unsold %. In 2010, bats made = 30 hundreds = 3000 and unsold = 20%, so sold = 80% of 3000 = 2400. In 2014, bats made = 35 hundreds = 3500 and unsold = 24%, so sold = 76% of 3500 = 2660. Difference = 2660 − 2400 = 260. Option 240 is the difference of the unsold bats (840 − 600), and 500 is the difference of the bats manufactured, so these are not what is asked.
+
+Q 90 | rea | Syllogism & Statements
+Consider the given statement and decide which of the given assumptions is/are implicit in the statement.
+Statement:
+In the last year, Pune University has launched a number of vocational courses for the better future of students.
+Assumptions:
+A. Pune University believes that vocational education provides a better future for students.
+B. Pune University is conscious about the future of students.
+(1) Only assumption B is implicit.
+(2) Neither assumption A nor B is implicit.
+(3) Both assumptions A and B are implicit.
+(4) Only assumption A is implicit.
+= 3
+~ An assumption is something that is not said but is taken for granted in the statement. The university started vocational courses "for the better future of students". It would do so only if it believes that vocational education gives students a better future, so assumption A is implicit. The purpose of the step is the students' future, which shows that the university thinks and cares about it, so assumption B is also implicit. As both ideas lie behind the statement, the options that accept only one of them or neither of them are wrong.
+
+Q 91 | rea | Syllogism & Statements
+A question and two statements are given. Identify which of the statements is/are sufficient to answer the question.
+Question:
+Find the area of the equilateral triangle.
+Statements:
+1: The measure of one of the sides of the triangle is 7 cm.
+2: The perimeter of the triangle is 21 cm.
+(1) Both statements 1 and 2 are sufficient independently.
+(2) Statement 1 is sufficient but statement 2 is not sufficient.
+(3) Neither statement 1 nor 2 is sufficient independently.
+(4) Statement 2 is sufficient but statement 1 is not sufficient.
+= 1
+~ Area of an equilateral triangle = (√3/4) × side^2, so only the side is needed. Statement 1 gives one side as 7 cm. All sides of an equilateral triangle are equal, so the area = (√3/4) × 49 = 49√3/4 cm^2. Statement 2 gives the perimeter as 21 cm, so the side = 21 ÷ 3 = 7 cm, and the same area is found. Each statement alone gives the answer without the help of the other. Therefore both statements are sufficient independently.
+
+Q 92 | rea | Miscellaneous Reasoning
+Letters of a word are jumbled and each letter has been given a unique number. Select the combination of numbers from among the given options, so that the letters arranged accordingly will form the meaningful word.
+R A M S T
+1 2 3 4 5
+(1) 32514
+(2) 13245
+(3) 25431
+(4) 43215
+= 4
+~ The letters are numbered R = 1, A = 2, M = 3, S = 4 and T = 5. Put the letters in place of the numbers in each option. Option 1: 32514 = M A T R S, not a word. Option 2: 13245 = R M A S T, not a word. Option 3: 25431 = A T S M R, not a word. Option 4: 43215 = S M A R T, which is the meaningful word SMART. So the right combination is 43215. The quickest way is to check each option in this manner instead of guessing the word first.
+
+Q 93 | rea | Mathematical Operations
+If p + q implies p − q, p − q implies p × q, p × q implies p ÷ q and p ÷ q implies p + q, then find the value of
+5 + 6 − 75 × 15 ÷ 30.
+(1) 5
+(2) 0
+(3) −5
+(4) 10
+= 1
+~ Change every sign as given: + becomes −, − becomes ×, × becomes ÷ and ÷ becomes +. The expression 5 + 6 − 75 × 15 ÷ 30 becomes 5 − 6 × 75 ÷ 15 + 30. Now use the BODMAS order. Division first: 75 ÷ 15 = 5. Then multiplication: 6 × 5 = 30. The expression is now 5 − 30 + 30 = 5. So the value is 5. Do the multiplication and division before the subtraction and addition, otherwise a wrong value is obtained.
+
+Q 94 | rea | Coding-Decoding
+In a certain language, ABHIMANYU is written as BAIJNBOUY. How will KARMPUTRA be written as in that language?
+(1) AKSNQVUAR
+(2) ABRNVUTAR
+(3) ABRNQVUSR
+(4) AKSPMTUSB
+= 1
+~ Break ABHIMANYU into three parts: AB, HIMAN and YU. The first two letters are interchanged: AB → BA. Each of the five middle letters moves one step forward: H → I, I → J, M → N, A → B, N → O. The last two letters are interchanged: YU → UY. This gives BAIJNBOUY. Now do the same with KARMPUTRA = KA, RMPUT and RA. KA → AK; R → S, M → N, P → Q, U → V, T → U, which gives SNQVU; RA → AR. So the code is AKSNQVUAR. The other options break one or more of these steps.
+
+Q 95 | rea | Syllogism & Statements
+Read the given statements and conclusions carefully and decide which of the conclusions logically follow(s) from the statements.
+Statements:
+John is a renowned sportsperson.
+All sportspersons are fit and active.
+John earns a large amount every year through advertisements of various products.
+Conclusions:
+A. All renowned sportspersons earn large amount through advertisements.
+B. John is fit and active.
+C. John being popular advertises only famous products.
+(1) Only conclusion B follows.
+(2) Both conclusions A and C follow.
+(3) Only conclusion C follows.
+(4) Both conclusions A and B follow.
+= 1
+~ John is a sportsperson and all sportspersons are fit and active, so John is certainly fit and active. Conclusion B follows. Conclusion A speaks about all renowned sportspersons, but the statements tell us about the advertisement income of John only. We cannot make a rule for everyone from one person, so A does not follow. Conclusion C says that he advertises only famous products, while the statement says "various products" and nothing about their being famous, so C does not follow. Hence only conclusion B follows.
+
+Q 96 | rea | Analogy & Classification
+Select the option that is related to the third word in the same way as the second word is related to the first word.
+Painter : Brush :: Author :
+(1) Book
+(2) Story
+(3) Words
+(4) Pen
+= 4
+~ The relation here is worker and tool. A brush is the tool with which a painter does the work of painting. In the same way, a pen is the tool with which an author writes. So the answer is Pen. A book and a story are the things an author produces, just as a painting is the thing a painter produces, so they show the relation of worker and product. Words are the material used in writing, not the instrument held in the hand. Therefore Book, Story and Words do not fit this pair.
+
+Q 97 | rea | Syllogism & Statements
+Read the following set of statements, A, B, C, D and select the set/s in which the third statement is a logical conclusion of the first two.
+A. Rahul is an actor. Some actors are smart. Rahul is smart.
+B. Some men are soldiers. All soldiers are patriotic. Some men are patriotic.
+C. All cricketers are athletes. Some men are soldiers. Some men are patriotic.
+D. All actors are handsome. Aman is not an actor. Aman is not handsome.
+(1) Only A, B and C
+(2) Only B
+(3) Only D and B
+(4) Only D
+= 2
+~ In set B, some men are soldiers, and all soldiers are patriotic, so those men who are soldiers are certainly patriotic. The conclusion "some men are patriotic" follows. In set A, only some actors are smart, and Rahul may or may not be one of them. In set C, the first two statements have no common term, and neither of them speaks of being patriotic. In set D, all actors are handsome, but a person who is not an actor can also be handsome, so nothing is certain about Aman. Hence only B is correct.
+
+Q 98 | rea | Coding-Decoding
+In a certain code language, MINIATURE is written as 495912395. How will PRIVATE be written as in that language?
+(1) 7919125
+(2) 7904125
+(3) 7994125
+(4) 9749125
+= 3
+~ Write the position of each letter in the alphabet and add its digits. M = 13 → 1 + 3 = 4, I = 9, N = 14 → 5, I = 9, A = 1, T = 20 → 2, U = 21 → 3, R = 18 → 9, E = 5. This gives 495912395, as stated. Now for PRIVATE: P = 16 → 1 + 6 = 7, R = 18 → 1 + 8 = 9, I = 9, V = 22 → 2 + 2 = 4, A = 1, T = 20 → 2 + 0 = 2, E = 5. So PRIVATE is written as 7994125.
+
+Q 99 | rea | Analogy & Classification
+Four words have been given, out of which three are similar in meaning and one is different. Select the odd one.
+(1) Apprehensive
+(2) Scared
+(3) Composed
+(4) Afraid
+= 3
+~ Apprehensive means worried or fearful about something that may happen. Scared means frightened, and afraid means feeling fear. So these three words are similar in meaning; all of them show fear or worry. Composed means calm and in control of one's feelings, which is nearly the opposite of the other three. For example, "She stayed composed during the interview" means that she was calm and not nervous. Therefore Composed is the odd one.
+
+Q 100 | qa | Ratio, Average & Mixtures
+The average weight of a group of 20 boys was calculated to be 65 kg and it was later discovered that the weight of a boy was misread as 76 kg instead of the correct weight 66 kg. The correct average weight was:
+(1) 66 kg
+(2) 63 kg
+(3) 65.5 kg
+(4) 64.5 kg
+= 4
+~ Total weight as calculated = 20 × 65 = 1300 kg. One boy's weight was taken as 76 kg instead of 66 kg, so the total is 76 − 66 = 10 kg too much. Correct total = 1300 − 10 = 1290 kg. Correct average = 1290 ÷ 20 = 64.5 kg. Short way: the average falls by 10 ÷ 20 = 0.5 kg, so it is 65 − 0.5 = 64.5 kg. As the wrong weight was more than the real one, the correct average must be less than 65 kg, so 66 kg and 65.5 kg are not possible.

@@ -1,0 +1,954 @@
+# KPSC Gazetted Probationers (Group A & B) Preliminary Examination of the 2014 notification, Paper-II, held 19 April 2015.
+# Source: KPSC's question booklet; KPSC's key of this paper could not be obtained, so the answers are worked out by Learn with Anil and checked a second time independently. Left out: Q95-100 (reading passages, not reproduced) and Q89 (no source found to settle it). Explanations by Learn with Anil.
+
+Q 1 | apt | Reasoning
+Study the following figure and answer the question given below:
+By which letter, the married people who live in joint family but not are school teachers are represented?
+(1) T
+(2) R
+(3) Q
+(4) S
+= 4
+! img/kas15p2-q1.png
+~ The rectangle shows married people, the circle shows people who live in a joint family and the triangle shows school teachers. We need the part that is inside both the rectangle and the circle but outside the triangle. That part is marked S. T is only in the circle, so these people live in a joint family but are not married. Q is inside all three shapes, so they are also teachers. R is in the rectangle and the triangle but outside the circle, so they do not live in a joint family. (KPSC's key for this paper is not available; another option can also be defended.)
+
+Q 2 | apt | Reasoning
+Eight friends E, F, G, H, I, J, K and L are seated around a square table – two on each side. There are 3 girls who are not seated next to each other.
+• J is between L and F.
+• G is between I and F.
+• H, a girl is second to the left of J.
+• F, a boy is seated opposite to E, a lady member.
+• There is a girl between F and I.
+What is true about J and K?
+(1) J is boy, K is girl
+(2) J is girl, K is boy
+(3) Both are girls
+(4) Both are boys
+= 4
+~ G sits between I and F, and there is a girl between F and I, so G is a girl. H and E are also said to be girls. That makes three girls: E, G and H. The question says there are only 3 girls, so all the others, F, I, J, K and L, are boys. Therefore J and K are both boys. The seating also fits: going round the table the order is F, J, L, H, K, E, I, G, where F faces E across the table and no two girls sit side by side.
+
+Q 3 | apt | Arithmetic
+583 people can make 385 baskets in 385 days. All the people work at the same rate and all baskets require same effort. How long will one person take to prepare two such baskets?
+(1) 385 days
+(2) 583 days
+(3) 1166 days
+(4) 770 days
+= 3
+~ 583 people make 385 baskets in 385 days, so together they make 385 ÷ 385 = 1 basket in one day. This means one basket needs the work of 583 people for 1 day, that is 583 person-days. One person working alone will therefore take 583 days for one basket. For two baskets the time is 2 × 583 = 1166 days. The option 583 days is the time for only one basket, and 770 days (2 × 385) wrongly ignores the number of people.
+
+Q 4 | apt | Reasoning
+Read the following informations carefully and answer the question given below:
+The sum of the income of Ramu and Shyamu is more than the sum of the income of Chandru and Deepu. The sum of the income of Ramu and Chandru is same as the sum of the income of Shyamu and Deepu. Moreover Ramu earns half as much as the sum of the income of Shyamu and Deepu.
+Whose income is the highest?
+(1) Ramu's
+(2) Shyamu's
+(3) Chandru's
+(4) Deepu's
+= 2
+~ Let the incomes be R, S, C and D. We are given R + S > C + D, R + C = S + D and R = (S + D)/2. From the last two, S + D = 2R, so R + C = 2R and hence C = R. Putting C = R in the first statement gives R + S > R + D, so S > D. Now R is the average of S and D, and S is the bigger of the two, so S > R > D. As C = R, the order is Shyamu > Ramu = Chandru > Deepu. Shyamu has the highest income.
+
+Q 5 | apt | Reasoning
+Look at the series 3, 10, 101.... What number should come next?
+(1) 10101
+(2) 10201
+(3) 10202
+(4) 11012
+= 3
+~ Each number is the square of the number before it, plus 1. Check: 3^2 + 1 = 9 + 1 = 10, and 10^2 + 1 = 100 + 1 = 101. So the next number is 101^2 + 1. Now 101^2 = 10201, and adding 1 gives 10202. The option 10201 is only the square of 101, where the "plus 1" has been forgotten. The other two options, 10101 and 11012, do not follow the rule at all.
+
+Q 6 | apt | Reasoning
+Consider the following four figures.
+Which one of the following figures fits in the fifth place?
+(1) Figure 1
+(2) Figure 2
+(3) Figure 3
+(4) Figure 4
+= 2
+! img/kas15p2-q6.png
+~ The square is divided into 8 equal triangles. Two things change in each step. First, the number of black triangles goes up by one: 1, 2, 3, 4, so the fifth figure must have 5. Second, the first black triangle moves one place in the anticlockwise direction, and the black part spreads anticlockwise from there. In figure 4 the black part is the whole lower half, starting from the left side. In figure 5 it must start one triangle further on, at the bottom left, and spread anticlockwise through the whole right half. This is Figure 2. All the options have five black triangles, so the position decides the answer.
+
+Q 7 | apt | Reasoning
+Let A, B, C, D, E and F be a group of friends. There are two housewives, one professor, one doctor, one engineer and a lawyer in the group. There are only two married couples in the group. The lawyer is married to D, who is a housewife. No woman in the group is either a doctor or an engineer. C, the engineer is married to F, who is a professor. A is married to a housewife. E is not a housewife.
+Which one of the following is a married couple?
+(1) A and B
+(2) B and E
+(3) D and E
+(4) A and D
+= 4
+~ C (engineer) and F (professor) are one couple. The other couple is the lawyer and D, a housewife. There are only two couples in the group, and A is married to a housewife, so A must be in the second couple. Hence A is the lawyer and is married to D. The remaining persons are B and E, and the remaining jobs are housewife and doctor. E is not a housewife, so E is the doctor and B is the other housewife; both are not part of any couple. So the married couple in the options is A and D.
+
+Q 8 | pol | Governance & Public Administration
+As a Municipal Commissioner you are criticised for the increasing pig menace. These pigs belong to a community very close to the local MLA. It would be very difficult for you to shift the pigs, as they manage to come back. Some of the leaders also convince you that pigs solve garbage problem by consuming them. Your local lower/reporting authority resorts to shooting pigs. One such bullet pierces the legs of a kid. It results in a huge unrest. What would you do?
+(1) Immediately stop shooting of the pigs and dismiss your reporting authority who ordered the shooting.
+(2) Defend the reporting authority and stick to your stand and continue the shooting.
+(3) Defend your reporting authority and suspend the shooting operations.
+(4) Suspend all operations and keep quiet until everything subsides.
+= 3
+~ This is a decision-making question, so we look for the most balanced step. A child has been hurt, so the shooting must stop at once for public safety. This rules out option 2. The officer was trying to solve a real public problem and did not mean to hurt the child, so dismissing him at once, without any inquiry, is unfair; this rules out option 1. Keeping quiet, as in option 4, means running away from responsibility when people are angry. Option 3 stops the danger and also stands by the subordinate officer until the facts are known. (KPSC's key for this paper is not available; another option can also be defended.)
+
+Q 9 | pol | Governance & Public Administration
+One of the commercial movies to be released has raised a lot of controversy as the theme is against the principles of a local minority religion. But the Theater owners and the Producers of the film have obtained permission for the release and viewing of the films for public. Suddenly you find a large number of local youth and persons of dubious character stoning the Theater and stopping viewers from entering the theatre. The owners are asking you, a local senior Police Officer to take charge and permit viewing. What will you do?
+(1) Have a discussion with the local youth and the society leaders to stop the strike and permit viewing-but unlikely to agree.
+(2) Use force to evict the local leaders and the youth and permit the viewers to view the film.
+(3) Ask the Theater owners to suspend the release of the film for sake of safety of the property.
+(4) Arrest all the youth and local leaders protesting and allow the viewing of the film.
+= 2
+~ The film has legal permission, and the crowd is throwing stones and blocking people. This is no longer a peaceful protest but an offence, and the first duty of a police officer is to restore order and protect lawful activity. Removing the crowd from the spot with necessary force does this. Option 1 itself says that the talks are not likely to succeed, while the stoning goes on. Option 3 gives in to violence and punishes those who followed the law. Option 4, arresting everyone who is protesting, is excessive and can make the tension worse. This is a judgement question, so views may differ. (KPSC's key for this paper is not available; another option can also be defended.)
+
+Q 10 | pol | Governance & Public Administration
+In a crowded market place around 7.30 P.M. there is a bomb blast. Many people are feared to have been killed and/or seriously injured in the blast. You are a senior administrative officer in-charge of the district. You got the information of the blast at 7.35 P.M. You will
+(1) Personally rush to the place of occurrence and start sending the dead and injured to the local hospital.
+(2) Ask the police, health and civic authorities to swing into action and also sound an alarm at the major hospitals for emergency duty.
+(3) Be in touch with the anti-terrorist squad of the State headquarters to provide expert help.
+(4) Call a press meet to tell the press people of the incident and to request them not to publish unverified information.
+= 2
+~ In the first minutes after a blast, saving lives is the most important work. The officer in charge of the district has all departments under his co-ordination, so the best first step is to put the police, health and civic services into action together and to alert the big hospitals to get ready. This helps the largest number of injured people quickly. Going to the spot and moving people personally (option 1) is slow, because one person can do little and the other services stay uninformed. Calling the anti-terrorist squad and speaking to the press are also needed, but they come after rescue has started.
+
+Q 11 | pol | Governance & Public Administration
+You are the Chairman of the Selection Committee, two of your committee members of equal rank enter into an heated argument over the choice of candidate, you will
+(1) Ask the two to compromise
+(2) Allow the two to fight and find their own solution
+(3) Not consider their view point of conflict
+(4) Evaluate the pros and cons of their argument and decide
+= 4
+~ The aim of a selection committee is to choose the best candidate on merit. Both members have equal rank, so the Chairman should listen to both sides, weigh the good and bad points of each argument and then take a fair decision. This is option 4. A forced compromise (option 1) may lead to a candidate who is not the best. Letting them fight it out (option 2) shows a lack of leadership and wastes time. Ignoring their views (option 3) is unfair to the members and may hide an important point about the candidates.
+
+Q 12 | apt | Arithmetic
+By selling an umbrella for ₹ 300, a shopkeeper gains 20%. During a clearance sale, the shopkeeper allows a rebate of 10% on the marked price. The percentage of the shopkeeper's gain is
+(1) 7%
+(2) 7 1/2%
+(3) 8%
+(4) 8 1/2%
+= 3
+~ The shopkeeper gains 20% when he sells at ₹ 300, so 120% of the cost price is ₹ 300. Cost price = 300 × 100/120 = ₹ 250. In the clearance sale he gives 10% off on the marked price of ₹ 300. Discount = ₹ 30, so the new selling price = 300 − 30 = ₹ 270. Gain = 270 − 250 = ₹ 20. Gain per cent = (20/250) × 100 = 8%. Quick check: 1.20 × 0.90 = 1.08, which is a gain of 8%. We should not simply subtract 10 from 20, because the two percentages are on different amounts.
+
+Q 13 | apt | Arithmetic
+Natesh borrowed some money at the rate 6% p.a. for the first 3 years, 9% p.a. for the next 5 years and 13% p.a. beyond 8 years. The above are all simple interest rates. If Natesh pays a total of ₹ 8,160 after 11 years, how much money did he borrow?
+(1) ₹ 8,000
+(2) ₹ 10,000
+(3) ₹ 12,000
+(4) ₹ 14,000
+= 1
+~ Take the ₹ 8,160 as the total interest paid in 11 years. Interest for the first 3 years = 3 × 6 = 18% of the loan, for the next 5 years = 5 × 9 = 45%, and for the last 3 years (11 − 8) = 3 × 13 = 39%. Total = 18 + 45 + 39 = 102% of the loan. So 102% of the loan = 8160, and the loan = 8160 × 100/102 = ₹ 8,000. The question should have said "total interest". If ₹ 8,160 included the loan also, the loan would be about ₹ 4,040, which is not among the options. (KPSC's key for this paper is not available; another option can also be defended.)
+
+Q 14 | apt | Arithmetic
+An express train travelled at an average speed of 100 km/hr, stopping for 3 minutes after every 75 km. How much time does the train take to travel between two places which are 600 km apart?
+(1) 6 hrs 21 min.
+(2) 6 hrs 24 min.
+(3) 6 hrs 27 min.
+(4) 6 hrs 30 min.
+= 1
+~ Running time without stops = 600/100 = 6 hours. Now count the stops. The train stops after every 75 km, and 600/75 = 8, so there are 8 parts of 75 km. But at the end of the 8th part the train has already reached its destination, so that halt is not counted. Number of stops on the way = 8 − 1 = 7. Time spent in stops = 7 × 3 = 21 minutes. Total time = 6 hours 21 minutes. The option 6 hours 24 minutes comes from wrongly counting 8 stops.
+
+Q 15 | apt | Reasoning
+The seed of a particular variety of a rose in a rose garden, multiplies into 2 everyday due to reproduction. If there is only one seed on the first day, it increases to two on the second day, increases to four on third day, increases to eight on fourth day and so on. If starting with one seed it takes 30 days to cover 200 square meters plot, how long will it take to cover the same plot if started with two seeds?
+(1) 16 days
+(2) 15 days
+(3) 17 days
+(4) 29 days
+= 4
+~ Starting with one seed, there are 2 seeds on the second day. So if we start with two seeds, we are only one day ahead of the first case. From there the growth is the same, because the number doubles every day in both cases. The first case needs 30 days to cover the plot, so the second needs 30 − 1 = 29 days. Check with powers: one seed gives 2^29 seeds on day 30, and two seeds give 2 × 2^28 = 2^29 seeds on day 29. Many students say 15 days, but doubling the start does not halve the time.
+
+Q 16 | apt | Arithmetic
+On a bus route from place A to place B, if the fare is kept at ₹ x per passenger, then 50−x passengers are expected to travel. What should be the fare in order to maximize the revenue?
+(1) ₹ 15
+(2) ₹ 20
+(3) ₹ 25
+(4) ₹ 30
+= 3
+~ Revenue = fare × number of passengers = x(50 − x). The two numbers x and 50 − x always add up to 50. When the sum of two numbers is fixed, their product is greatest when they are equal. So x = 50 − x, which gives x = 25. Check with the options: fare 15 gives 15 × 35 = 525, fare 20 gives 20 × 30 = 600, fare 25 gives 25 × 25 = 625 and fare 30 gives 30 × 20 = 600. The highest revenue is ₹ 625, at a fare of ₹ 25.
+
+Q 17 | apt | Reasoning
+The number of triangles in the following figure is
+(1) 8
+(2) 10
+(3) 12
+(4) 14
+= 3
+! img/kas15p2-q17.png
+~ Name the box sides top, bottom, left and right, and take the two pairs of parallel slanting lines. Count in groups. (a) Triangles with two sides of the box and one slanting line: the slanting lines that start at the corners give 4 such triangles. (b) Triangles with one side of the box and one line from each slanting pair: each of the four sides gives 2 triangles, one small and one larger, so 4 × 2 = 8. The small shape in the middle is a four-sided figure, so it adds nothing. Total = 4 + 8 = 12.
+
+Q 18 | apt | Reasoning
+A cube is taken and all its six faces are painted. Then, the cube is cut by six planes, so as to yield the maximum number of smaller cubes. If 3.5 litres of paint was consumed to paint the original cube, find the additional amount of paint needed to paint all the unpainted faces of all the smaller cubes.
+(1) 3.0 litres
+(2) 11.5 litres
+(3) 7 litres
+(4) 10.5 litres
+= 3
+! img/kas15p2-q18.png
+~ Six cuts give the most cubes when 2 cuts are made in each of the three directions. This gives 3 × 3 × 3 = 27 small cubes. Total faces of the small cubes = 27 × 6 = 162. The painted small faces are those on the outside: 6 faces × 9 = 54. Unpainted faces = 162 − 54 = 108. The 54 painted faces used 3.5 litres, and 108 is twice 54, so the extra paint needed = 2 × 3.5 = 7 litres. Another way: every cut makes two new faces, each equal to one face of the big cube, so 6 cuts make 12 new faces, which is double the original 6.
+
+Q 19 | apt | Data Interpretation
+The following pie charts show the distribution of students of graduate and post-graduate levels in seven different institutes in a town.
+Distribution of Students at Graduate and Post-graduate levels in seven institutes
+What is the ratio between the number of students studying at post-graduate and graduate level respectively from institute S?
+(1) 14 : 19
+(2) 19 : 21
+(3) 17 : 21
+(4) 19 : 14
+= 4
+! img/kas15p2-q19.png
+~ From the second chart, institute S has 21% of the 24700 post-graduate students: 24700 × 21/100 = 5187. From the first chart, it has 14% of the 27300 graduate students: 27300 × 14/100 = 3822. Ratio of post-graduate to graduate = 5187 : 3822. Dividing both by 273 gives 19 : 14. A shorter way is (21 × 247) : (14 × 273), which also becomes 19 : 14. The option 14 : 19 is the same ratio in the wrong order; the question asks for post-graduate first.
+
+Q 20 | apt | Data Interpretation
+The following pie charts show the distribution of students of graduate and post-graduate levels in seven different institutes in a town.
+Distribution of Students at Graduate and Post-graduate levels in seven institutes
+Total number of students studying at post-graduate level from institute N and P is
+(1) 5601
+(2) 5944
+(3) 6669
+(4) 8372
+= 3
+! img/kas15p2-q20.png
+~ We need the second pie chart, which is for the post-graduate level with a total of 24700 students. Institute N has 15% and institute P has 12%. Together they have 15 + 12 = 27%. So the number of students = 27% of 24700 = 24700 × 27/100 = 247 × 27 = 6669. We can also find them one by one: N = 3705 and P = 2964, and 3705 + 2964 = 6669. Take care not to use the graduate chart, where the total and the percentages are different.
+
+Q 21 | apt | Data Interpretation
+Answer the question from the figure given below: Department of Health and Family Welfare, Government of Karnataka has published Swine-flu epidemic situation in Karnataka from 2009 to 2015.
+Year | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015
+Number of Positive Cases | 1799 | 2552 | 108 | 878 | 122 | 303 | 182
+Number of Deaths | 135 | 120 | 16 | 48 | 19 | 34 | 15
+Maximum percentage of deaths due to Swine-flu epidemic among positive cases is from the year
+(1) 2009
+(2) 2010
+(3) 2011
+(4) 2013
+= 4
+! img/kas15p2-q21.png
+~ For each year, percentage of deaths = (deaths ÷ positive cases) × 100. For 2009 it is 135/1799 = about 7.5%. For 2010 it is 120/2552 = about 4.7%. For 2011 it is 16/108 = about 14.8%. For 2013 it is 19/122 = about 15.6%. So the highest percentage is in 2013. The years 2009 and 2010 had the largest number of deaths, but they also had many more cases, so their percentages are small. The question asks for the percentage and not for the number of deaths.
+
+Q 22 | apt | Data Interpretation
+Answer the question from the figure given below: Department of Health and Family Welfare, Government of Karnataka has published Swine-flu epidemic situation in Karnataka from 2009 to 2015.
+Year | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015
+Number of Positive Cases | 1799 | 2552 | 108 | 878 | 122 | 303 | 182
+Number of Deaths | 135 | 120 | 16 | 48 | 19 | 34 | 15
+What is the trend of the percentage of deaths due to Swine-flu epidemic from 2009 to 2014?
+(1) Non-increasing
+(2) Non-decreasing
+(3) Steady
+(4) Fluctuating
+= 4
+! img/kas15p2-q22.png
+~ Find deaths as a percentage of positive cases for each year. 2009: 135/1799 = 7.5%. 2010: 120/2552 = 4.7%. 2011: 16/108 = 14.8%. 2012: 48/878 = 5.5%. 2013: 19/122 = 15.6%. 2014: 34/303 = 11.2%. The value falls, rises, falls, rises and then falls again. A trend that goes up and down like this is called fluctuating. Non-increasing means it never goes up, non-decreasing means it never goes down, and steady means it stays almost the same; none of these is true here.
+
+Q 23 | apt | Data Interpretation
+Male and female population of a country (in lakhs) for the period 2008 to 2013 are presented in the following graph:
+In how many of the given years, was the male population atleast 10% more than the female population?
+(1) 3
+(2) 2
+(3) 1
+(4) 0
+= 2
+! img/kas15p2-q23.png
+~ For each year, compare the difference with the female population. 2008: male 80, female 70, so 10/70 = 14.3% more. 2009: 130 and 120, so 10/120 = 8.3% more. 2010: 140 and 150, so males are fewer. 2011: 112 and 100, so 12/100 = 12% more. 2012: 170 and 160, so 10/160 = 6.25% more. 2013: 160 and 150, so 10/150 = 6.7% more. Only 2008 and 2011 reach 10% or more. So the answer is 2 years. The difference is 10 lakh in many years, but the percentage depends on the female population.
+
+Q 24 | apt | Data Interpretation
+A survey was conducted to analyse the public opinion on liquor ban in a city. The opinion recorded based on a questionnaire is given in the following table:
+Group | For ban | Against ban | No opinion | Total
+Men | 680 | 1290 | 110 | 2080
+Women | 920 | 380 | 120 | 1420
+Total | 1600 | 1670 | 230 | 3500
+Identify the most appropriate statement.
+(1) More women are against banning liquor.
+(2) More men are against banning liquor.
+(3) More men are for banning liquor.
+(4) More than 10% men have no opinion.
+= 2
+~ Look at the row for men: 1290 out of 2080 men are against the ban, which is about 62%, and only 680 are for it. So more men are against banning liquor, and option 2 is right. Option 1 is wrong because only 380 women are against the ban while 920 are for it. Option 3 is wrong because 680 is less than 1290, and it is also less than the 920 women who support the ban. Option 4 is wrong because men with no opinion are 110 out of 2080, which is only about 5.3%.
+
+Q 25 | geo | Indian Geography
+The Success of Agriculture in India depends on rainfall. 80-90 per cent of rainfall over the country occurs mostly during
+(1) North-west monsoon
+(2) North-east monsoon
+(3) South-west monsoon
+(4) South-east monsoon
+= 3
+~ India gets most of its yearly rain from the south-west monsoon, which blows from June to September. Moist winds from the Arabian Sea and the Bay of Bengal bring rain to almost the whole country, and the kharif crop depends on it. The north-east monsoon (October to December) gives good rain mainly to Tamil Nadu and nearby coastal areas. There is no 'north-west' or 'south-east' monsoon season in India, so the south-west monsoon is right.
+
+Q 26 | eco | Karnataka Economy
+Which of the following handloom product of Karnataka has been registered under Geographical Indication of Goods Act, 1999 ?
+(1) Udupi Saree
+(2) Melukote Panche
+(3) Mysore Silk Saree
+(4) Ilkal Saree
+= 4
+~ The Ilkal saree, woven at Ilkal in Bagalkot district, is a handloom saree known for its red pallu, and it is registered as a Geographical Indication (GI). Mysore silk also has a GI tag, but it is known as a product of the Karnataka Silk Industries Corporation factory and not as a handloom weave, so Ilkal fits the word 'handloom' best. The Udupi saree got its GI tag only in 2016, after this exam. Melukote panche was not a registered GI at that time. (KPSC's key for this paper is not available; another option can also be defended.)
+
+Q 27 | pol | Governance & Public Administration
+The Sakala Mission has
+I. ISO 9001:2008 certification
+II. Won many national and international awards for excellence in public service delivery.
+III. The best model of citizen delivery in the country.
+IV. World Bank funding and technical support.
+Choose the correct answer from the codes given below :
+(1) I and II
+(2) II and III
+(3) I, II and III
+(4) II, III and IV
+= 3
+~ Sakala is Karnataka's mission for giving government services to citizens within a fixed time, under the Karnataka Sakala Services Act, 2011. It received ISO 9001 certification for quality of service, and it won awards such as the National e-Governance Award in 2014. It is often held up as a model of citizen service delivery. It is a programme of the State Government itself and not a World Bank funded project, so statement IV is dropped. Statements I, II and III remain. (KPSC's key for this paper is not available; another option can also be defended.)
+
+Q 28 | pol | Governance & Public Administration
+Electricity Tariff is determined by
+(1) State Government
+(2) Central Electricity Authority
+(3) Karnataka Electricity Regulatory Commission (KERC)
+(4) Karnataka Power Transmission Corporation Limited (KPTCL)
+= 3
+~ Under the Electricity Act, 2003, the power to fix the electricity tariff inside a State is given to the State Electricity Regulatory Commission. In Karnataka this body is the KERC. The supply companies (ESCOMs) and KPTCL file their proposals, the KERC hears the public and then issues the tariff order. The State Government can give a subsidy but does not fix the tariff. The Central Electricity Authority gives technical advice and planning, and KPTCL only transmits power.
+
+Q 29 | sci | Science & Technology
+National Institute of Wind Energy is established in which city ?
+(1) New Delhi
+(2) Chennai
+(3) Calcutta
+(4) Bengaluru
+= 2
+~ The National Institute of Wind Energy (NIWE) is in Chennai, Tamil Nadu. It was earlier called the Centre for Wind Energy Technology (C-WET). It is an autonomous institution under the Ministry of New and Renewable Energy, and it works on wind resource assessment, testing and certification of wind turbines, and training. Tamil Nadu is one of the leading States in wind power. New Delhi, Calcutta and Bengaluru do not house this institute.
+
+Q 30 | eco | Schemes & Development
+Under Ksheerabhagya Programme milk is provided to school children _______ days in a week.
+(1) 6
+(2) 3
+(3) 5
+(4) 4
+= 2
+~ Ksheera Bhagya was started by the Karnataka Government in August 2013 to give hot milk to children in government and aided schools and in anganwadis, and so fight malnutrition. When it began, school children got milk on three days a week, and this was the position when this exam was held in April 2015. In August 2015 the government decided to raise it to five days a week. So the right answer for the date of this paper is 3, though a student should remember the later change.
+
+Q 31 | eco | Indian Economy
+What is the present Investment Limit in Plant & Machinery to determine 'Small Scale Manufacturing Enterprise' ?
+(1) Above ₹ 25.00 lakhs upto ₹ 200.00 lakhs
+(2) Above ₹ 25.00 lakhs upto ₹ 300.00 lakhs
+(3) Above ₹ 25.00 lakhs upto ₹ 400.00 lakhs
+(4) Above ₹ 25.00 lakhs upto ₹ 500.00 lakhs
+= 4
+~ When this paper was set, the MSMED Act, 2006 classed manufacturing units by investment in plant and machinery. A micro enterprise had up to ₹ 25 lakh, a small enterprise had more than ₹ 25 lakh and up to ₹ 5 crore, and a medium enterprise had more than ₹ 5 crore and up to ₹ 10 crore. ₹ 5 crore is the same as ₹ 500 lakh, so the last option is right. These limits were raised in 2020 and again in 2025, and turnover is now also counted.
+
+Q 32 | eco | Schemes & Development
+"Manaswini" programme of Karnataka Government is to provide,
+(1) Pension ₹ 500 per month to more than 35 years old unmarried and divorcee women of BPL.
+(2) Pension ₹ 600 per month to more than 45 years old unmarried and divorcee women of BPL.
+(3) Pension ₹ 500 per month to more than 40 years old unmarried and divorcee women of BPL.
+(4) Pension ₹ 800 per month to more than 40 years old unmarried and divorcee women of BPL.
+= 3
+~ Manaswini is a social security pension of the Karnataka Government launched in 2013. At the time of this exam it gave ₹ 500 a month to unmarried and divorced women above 40 years of age from families below the poverty line. The aim is to give some support to single women who are too young for the old age pension. Option 1 gives the wrong age, option 2 gives both age and amount wrongly, and option 4 gives the wrong amount. The pension amount has been raised since then.
+
+Q 33 | geo | Karnataka Geography
+Which of the below mentioned are the dual purpose breeds of cattle (Milch and draught purpose) in Karnataka ?
+(1) Amrithmahal and Hallikar
+(2) Killar and Malenadu Gidda
+(3) Devani and Krishna valley
+(4) Sahiwal and Kankrej
+= 3
+~ A dual purpose breed gives a fair amount of milk and its bullocks are also good for farm work. In Karnataka, Devani (Deoni), found around Bidar, and Krishna Valley, found in the Krishna river tract of the north, are such breeds. Amrithmahal, Hallikar and Khillar are draught breeds, famous for strong and fast bullocks but poor in milk. Malenadu Gidda is a small local breed of the hill region. Sahiwal is a milk breed of the Punjab area and Kankrej comes from Gujarat, so they are not Karnataka breeds.
+
+Q 34 | cur | Karnataka
+The Deputy Chairman of Karnataka State Planning Board is
+(1) C.M. Ibrahim
+(2) T.B. Jayachandra
+(3) Prof. Dr. Mumtaz Ali Khan
+(4) D.H. Shankar Moorthy
+= 1
+~ C.M. Ibrahim, a former Union Minister, was the Deputy Chairman of the Karnataka State Planning Board when this exam was held, during the Siddaramaiah government. The Chief Minister is the chairman of the Board. T.B. Jayachandra was a minister in the State cabinet at that time, Mumtaz Ali Khan had been a minister in the earlier BJP government, and D.H. Shankaramurthy was the Chairman of the Karnataka Legislative Council. This is a question of that period, because the post has changed hands later.
+
+Q 35 | geo | Indian Geography
+While travelling on Highway, if the kilometre stone is marked (painted) with white and semicircular top portion of km stone is marked with brilliant green colour, then this Highway must be
+(1) State Highway
+(2) National Highway
+(3) Express way
+(4) Major District Road
+= 1
+~ In India the colour of the top of a kilometre stone tells the type of road. A green top with a white lower part means a State Highway. A yellow top with a white lower part means a National Highway. A black (or blue and white) top is used for major district and city roads, and an orange top is used for village roads. Since the stone in the question has a brilliant green top, the road is a State Highway.
+
+Q 36 | eco | Schemes & Development
+The MGNREGA guidelines mandates maintenance of minimum ratio of wage to material expenditure by each of implementing agencies as,
+(1) 40% wage expenditure : 60% material expenditure in one year for all works.
+(2) 60% wage expenditure : 40% material expenditure in one year for all works.
+(3) 60% wage expenditure : 40% material expenditure for every work.
+(4) 40% wage expenditure : 60% material expenditure for every work.
+= 2
+~ MGNREGA is meant to give wage work to rural families, so at least 60 per cent of the spending must go to wages of unskilled workers and not more than 40 per cent to material (including skilled and semi-skilled wages). The ratio is counted on all the works taken up in the year together and not on each single work, because a work like a road or a building needs more material while earth work needs almost none. So 60 : 40 for all works in one year is right.
+
+Q 37 | env | Environment & Ecology
+The Ministry of Environment, Forests and Climate change provides financial assistance to Eco-clubs to promote environmental awareness and educate school children under the programme
+(1) National Mission for a Green India
+(2) National Eco-club Programme
+(3) National Green Peace Programme
+(4) National Green Corps.
+= 4
+~ The National Green Corps (NGC) programme was started by the Environment Ministry in 2001-02. Under it, Eco-clubs are set up in schools and are given yearly financial help for activities such as tree planting, cleaning, saving water and waste management. The National Mission for a Green India is one of the eight missions of the climate action plan and deals with increasing forest cover. 'National Eco-club Programme' and 'National Green Peace Programme' are not the names of this scheme.
+
+Q 38 | env | Biodiversity & Climate Change
+"Dr. Salim Ali" is a well known _______
+(1) Ornithologist
+(2) Biologist
+(3) Environmentalist
+(4) Dermatologist
+= 1
+~ Dr. Salim Ali (1896-1987) is called the 'Birdman of India'. A person who studies birds is an ornithologist. He made bird surveys across India, wrote 'The Book of Indian Birds' and an autobiography named 'The Fall of a Sparrow', and was honoured with the Padma Vibhushan. Biologist and environmentalist are wider terms and do not tell his special field, and a dermatologist is a skin doctor. So the most exact answer is ornithologist.
+
+Q 39 | eco | Schemes & Development
+Which of the following scheme/programme of the Karnataka State Government seeks to promote tree planting by public or farmer by providing seedlings at subsidised rate to the people ?
+(1) Samrudha Hasiru Grama Yojne
+(2) Krishi Aranya Protsaha Yojne
+(3) Devadeva Vana Yojane
+(4) Vana Bhagya Yojane
+= 2
+~ Krishi Aranya Protsaha Yojane (KAPY) of the Karnataka Forest Department encourages farmers and the public to grow trees on their own land. Seedlings are sold from the department's nurseries at a subsidised price, and farmers also get an incentive for each seedling that survives, paid over the first three years. Among the names given, this is the scheme built around cheap seedlings for farmers and the public, so it matches the description in the question. The other names are not known for supplying low-priced seedlings to people.
+
+Q 40 | env | Environment & Ecology
+As per the report of the High Level Working Group (HLWG) on Western Ghats headed by Dr. K. Kasturirangan, approximately how many villages of Karnataka were included as part of Eco-sensitive Area (ESA) ?
+(1) 800
+(2) 1500
+(3) 500
+(4) 2500
+= 2
+~ The Kasturirangan group gave its report in April 2013. It marked about 37 per cent of the Western Ghats area, nearly 60,000 sq km in six States, as an Eco-sensitive Area. The list had more than 4,000 villages, and 1,576 of them were in Karnataka. The nearest option is 1500. The numbers 500 and 800 are too small and 2500 is too large. In an ESA, mining, quarrying, thermal power plants and highly polluting industries are not to be allowed.
+
+Q 41 | eco | Schemes & Development
+Which of the below mentioned town is selected under HRIDAY (Heritage City Development & Augmentation Yojana) scheme in Karnataka ?
+(1) Hampi
+(2) Bijapur
+(3) Bidar
+(4) Badami
+= 4
+~ HRIDAY was launched by the Union Urban Development Ministry in January 2015 to develop heritage cities by improving roads, sanitation, tourist facilities and the area around monuments. Twelve cities were chosen: Ajmer, Amaravati, Amritsar, Badami, Dwarka, Gaya, Kanchipuram, Mathura, Puri, Varanasi, Velankanni and Warangal. Badami, the old Chalukya capital in Bagalkot district known for its cave temples, was the only one from Karnataka. Hampi, Bijapur and Bidar are also heritage places but were not in this list.
+
+Q 42 | pol | Panchayat Raj & Local Bodies
+What is the tenure of Mayor and Deputy Mayor of a Corporation as per Karnataka Municipal Corporation Act, 1976 ?
+(1) 5 years
+(2) 1 year
+(3) 2 1/2 years
+(4) 3 years
+= 2
+~ Under the Karnataka Municipal Corporations Act, 1976, the councillors elect one of themselves as Mayor and another as Deputy Mayor, and each holds office for one year. That is why cities like Mysuru and Hubballi-Dharwad see a mayoral election every year. The corporation itself has a term of five years, which is why option 1 may confuse. The period of two and a half years (30 months) is linked with presidents of smaller municipal bodies in the State, not with Mayors under this Act.
+
+Q 43 | env | Biodiversity & Climate Change
+The total numbers of National Parks and Sanctuaries in Karnataka are
+(1) 5 and 27 respectively
+(2) 6 and 25 respectively
+(3) 4 and 23 respectively
+(4) 6 and 29 respectively
+= 1
+~ Karnataka has five National Parks: Bandipur, Nagarahole (Rajiv Gandhi), Bannerghatta, Kudremukh and Anshi, which is now part of the Kali Tiger Reserve. Only the first option has five National Parks, so the others can be removed at once. The number of wildlife sanctuaries keeps going up as new areas are notified, and different sources give different totals, so the number of parks is the safe way to choose here. For a present-day exam, check the latest number of sanctuaries, but the number of National Parks is still five.
+
+Q 44 | eco | Schemes & Development
+'Bala Sanjivini' is a programme meant to provide
+(1) Tertiary level Medicare for anganwadi children in selected hospitals across the State.
+(2) Health care for school going children across the State.
+(3) Medical insurance scheme for all the children across the State.
+(4) None of the above.
+= 1
+~ Bala Sanjeevini was launched in 2011 by the Women and Child Development Department of Karnataka. It pays for tertiary (specialist hospital) treatment of children below six years from poor families who are registered in anganwadis, for serious illnesses such as heart and nerve problems, severe pneumonia and problems of the newborn. The treatment is given in selected hospitals. It is not for school going children, and it is not an insurance scheme for all children, so options 2, 3 and 4 are wrong.
+
+Q 45 | pol | Governance & Public Administration
+_______, a web based application of the Survey Settlement & Land Records Department, is used to issue the pre mutation (11E) sketches to the citizens (as mandated by the Karnataka Land Revenue Act).
+(1) Bhoomi
+(2) Nadakacheri
+(3) UPOR
+(4) Mojani
+= 4
+~ Mojini (Mojani) is the online system of the Survey Settlement and Land Records Department of Karnataka. Citizens apply through it for survey work, and the 11E sketch, a map of the piece of land to be sold or divided, is issued before registration and mutation. Bhoomi is the computerised record of land rights (RTC or pahani). Nadakacheri centres issue caste, income and other certificates. UPOR stands for Urban Property Ownership Records and gives property cards in cities.
+
+Q 46 | pol | Union & State Government
+How many seats are there in Rajya Sabha (Council of States) for Karnataka State ?
+(1) 10
+(2) 12
+(3) 8
+(4) 14
+= 2
+~ The Fourth Schedule of the Constitution lays down how many Rajya Sabha seats each State gets, mainly according to population. Karnataka has 12 seats in the Rajya Sabha. These members are elected by the elected members of the Karnataka Legislative Assembly through the single transferable vote, for a term of six years, and one-third retire every two years. In the Lok Sabha, Karnataka has 28 seats. The numbers 8, 10 and 14 do not match Karnataka's share.
+
+Q 47 | env | Environment & Ecology
+As per Plastic Wastes (Management & Handling) Rules, 2011 manufacturing of plastic bags less than _______ thickness is banned.
+(1) 25 microns
+(2) 30 microns
+(3) 35 microns
+(4) 40 microns
+= 4
+~ The Plastic Waste (Management and Handling) Rules, 2011 said that a plastic carry bag must not be less than 40 microns thick. Very thin bags are hard to collect and recycle, and they choke drains and harm animals that eat them. The Plastic Waste Management Rules, 2016 later raised the limit to 50 microns, and the 2021 amendment took it to 75 and then 120 microns. The question asks about the 2011 Rules, so the answer is 40 microns.
+
+Q 48 | env | Environment & Ecology
+Movement of nutrients in the eco-system is always
+(1) Cyclic
+(2) Linear
+(3) Parallel
+(4) Horizontal
+= 1
+~ Nutrients such as carbon, nitrogen and phosphorus move from soil, air and water into plants, then into animals, and come back to the soil and air when decomposers break down dead matter. They are used again and again, so their movement is cyclic. These paths are called biogeochemical cycles. Energy behaves differently: it flows in one direction only, from the sun to producers and then to consumers, and is lost as heat. So 'linear' describes energy flow and not nutrients.
+
+Q 49 | env | Environment & Ecology
+Inverted Pyramid of Numbers and Biomass, are found in
+(1) Parasitic food-chain and forest eco-system respectively.
+(2) Grassland Ecosystem and forest eco-system respectively.
+(3) Parasitic food-chain and Pond eco-system respectively.
+(4) Pond eco system and forest eco-system respectively.
+= 3
+~ In a parasitic food chain one large tree feeds many birds, and the birds carry a far larger number of lice and other parasites. The numbers rise at each level, so the pyramid of numbers is inverted. In a pond, the tiny phytoplankton have a small mass at any one time but multiply very fast, and they support a larger mass of fish, so the pyramid of biomass is inverted. In a grassland the pyramid of numbers is upright, and in a forest the pyramid of biomass is upright.
+
+Q 50 | env | Biodiversity & Climate Change
+In India the area declared as a 'Biodiversity hot spot' is
+(1) Himalayas
+(2) Aravalli Ranges
+(3) Vindya - Satpuras
+(4) Nallamala Ranges
+= 1
+~ A biodiversity hotspot is a region with at least 1,500 plant species found nowhere else and which has lost 70 per cent or more of its original plant cover. The Himalaya is one of the world's hotspots. The others that include parts of India are the Western Ghats (with Sri Lanka), Indo-Burma, and Sundaland, which covers the Nicobar Islands. The Aravallis, the Vindhya-Satpura ranges and the Nallamala hills have rich forests in parts, but they are not on the list of hotspots.
+
+Q 51 | env | Environment & Ecology
+In a food chain which of the following is considered as a primary producer ?
+(1) Heterotrophs
+(2) Autotrophs
+(3) Plants
+(4) Predators
+= 2
+~ Primary producers are organisms that make their own food from simple substances, mostly by photosynthesis. The general name for all of them is autotrophs, and this includes green plants, algae, phytoplankton and some bacteria. Plants are only one group of producers, and a few plants are parasites that do not make their own food, so 'autotrophs' is the wider and more exact answer. Heterotrophs depend on others for food, and predators are consumers that hunt other animals. (KPSC's key for this paper is not available; another option can also be defended.)
+
+Q 52 | sci | Physics
+Suitable impurities are added to a semiconductor depending on its use. This is done in order to
+(1) increase its life
+(2) enable it to withstand higher voltages
+(3) increase its electrical conductivity
+(4) increase its electrical resistivity
+= 3
+~ Adding a small, controlled amount of a suitable impurity to a pure semiconductor is called doping. Pure silicon or germanium has very few free charge carriers at room temperature, so it conducts poorly. A pentavalent impurity such as phosphorus gives extra free electrons (n-type), and a trivalent impurity such as boron gives extra holes (p-type). More charge carriers mean higher electrical conductivity, so the resistivity falls and does not rise. Doping is not done to increase the life of the material or to make it withstand higher voltages.
+
+Q 53 | sci | Physics
+Rain is falling vertically downwards. To a man running east-wards, the rain will appear to be coming from
+(1) east
+(2) west
+(3) north-east
+(4) south-east
+= 1
+~ What the man sees is the velocity of the rain relative to himself: velocity of rain minus velocity of man. The rain moves straight down and the man moves east, so relative to him the rain has a downward part and also a part directed towards the west. Rain that seems to move down and towards the west seems to come from the front, that is, from the east. This is why a running person tilts the umbrella forward. There is no north or south motion, so north-east and south-east are not possible.
+
+Q 54 | env | Biodiversity & Climate Change
+Which of the following is an example of 'ex situ' conservation ?
+(1) Wild Life Sanctuary
+(2) Seed Bank
+(3) Sacred Grooves
+(4) National Park
+= 2
+~ Ex situ conservation means protecting plants or animals outside their natural home. In a seed bank, seeds are collected from the field and stored at low temperature and low moisture, away from the place where the plants grow, so it is ex situ. Zoos, botanical gardens and gene banks are other examples. Wildlife sanctuaries, national parks and sacred groves protect species in their own natural habitat, along with the whole ecosystem, so these three are examples of in situ conservation.
+
+Q 55 | sci | Science & Technology
+The India-based Neutrino Observatory (INO), a world-class underground laboratory for neutrino research is coming up at
+(1) Pottipuram in Tamil Nadu
+(2) Rajkot, Gujarath
+(3) Dibrugarh, Assam
+(4) Jaitapur, Maharashtra
+= 1
+~ The India-based Neutrino Observatory was planned at Pottipuram in the Bodi West Hills of Theni district, Tamil Nadu. Neutrinos hardly interact with matter, so the detector must be placed deep under rock, which stops the cosmic rays that would disturb the readings. The hard rock of these hills makes it a suitable place for an underground laboratory. Jaitapur in Maharashtra is known for a proposed nuclear power plant, not for the neutrino project. Rajkot and Dibrugarh are not linked with this observatory.
+
+Q 56 | geo | World Geography
+Which of the following planets was demoted from its planetary status in our solar system ?
+(1) Uranus
+(2) Pluto
+(3) Neptune
+(4) Venus
+= 2
+~ In August 2006 the International Astronomical Union fixed a definition of a planet. A planet must go round the Sun, must be nearly round in shape, and must have cleared other bodies from the neighbourhood of its orbit. Pluto meets the first two conditions but not the third, because it shares its region with many other bodies of the Kuiper Belt. It was therefore put in a new class called dwarf planets. Uranus, Neptune and Venus meet all three conditions, and the solar system now has eight planets.
+
+Q 57 | sci | Physics
+On a clean glass plate a drop of water spreads to form a thin layer whereas a drop of mercury remains almost spherical because
+(1) Cohesive force for water is greater than adhesive force with glass.
+(2) Cohesive force for mercury is greater than adhesive force with glass.
+(3) Density of mercury is greater than water.
+(4) Adhesive force for mercury is greater than cohesive force with glass.
+= 2
+~ Cohesive force is the attraction between molecules of the same substance, and adhesive force is the attraction between molecules of different substances. In mercury the cohesive force is much stronger than its adhesive force with glass, so the drop pulls itself together and stays almost spherical. In water the adhesive force with glass is stronger than the cohesive force, so the drop spreads and wets the glass. This makes the first and the fourth options wrong. Density does not decide whether a liquid wets a surface.
+
+Q 58 | sci | Physics
+Consider the motion of the tip of the minute hand of a clock. In one hour
+1. The displacement is zero
+2. The distance covered is zero
+3. The average speed is zero
+4. The average velocity is zero
+Select the correct answer using the codes given below :
+(1) 1 and 4
+(2) 1 and 2
+(3) 1 and 3
+(4) 2 and 3
+= 1
+~ In one hour the minute hand makes one full round, so its tip comes back to the starting point. Displacement is the straight-line gap between the first and the last position, so it is zero. Average velocity is displacement divided by time, so it is also zero. The distance covered is the full circumference of the circle, 2πr, which is not zero. Average speed is distance divided by time, 2πr per hour, and this is also not zero. So only statements 1 and 4 are correct.
+
+Q 59 | sci | Physics
+If the earth is at one fourth of its present distance from the sun, the duration of the year will be
+(1) half of the present year
+(2) one-eighth of the present year
+(3) one-fourth of the present year
+(4) one-sixth of the present year
+= 2
+~ By Kepler's third law, the square of the time period of a planet is proportional to the cube of its average distance from the Sun: T^2 ∝ r^3, so T ∝ r^(3/2). If the new distance is r/4, the new period is T × (1/4)^(3/2). Now √(1/4) = 1/2 and (1/2)^3 = 1/8. So the new year would be one-eighth of the present year, which is about 365 ÷ 8 = 46 days. One-half and one-fourth come from using the wrong power of the distance.
+
+Q 60 | sci | Physics
+The weight of a person on earth is less at equator than at the poles. This is because
+(1) equatorial region is hotter than polar region.
+(2) the earth is flattened at poles and bulged at equator.
+(3) the earth's surface at poles is covered by ice.
+(4) the moon going round the earth exerts a less force on a person at equator than at poles.
+= 2
+~ Weight is mass multiplied by g, and g = GM/R^2, so g becomes smaller when the distance R from the centre of the Earth is larger. The Earth is flattened at the poles and bulges at the equator, and its equatorial radius is about 21 km more than its polar radius. So g, and with it the weight of a person, is less at the equator. The rotation of the Earth also lowers the weight a little at the equator. Heat, polar ice and the pull of the Moon do not cause this difference.
+
+Q 61 | sci | Physics
+In our homes, a tester glows when it touches the live terminal of AC mains but does not glow when it touches neutral terminal. The reason for this is
+(1) current is always converted from AC to DC when it is supplied.
+(2) the live wire is a conductor but the neutral wire is not a conductor.
+(3) the neutral terminal is at the same voltage as the ground.
+(4) current flows only through live wire never through the neutral wire.
+= 3
+~ A tester glows only when there is a potential difference between its tip and the ground, because a tiny current then passes through the lamp and the body of the user to the earth. The live terminal is at about 220-230 V compared with the ground, so the lamp glows. The neutral wire is connected to earth at the supply side, so it is at nearly the same voltage as the ground and no current passes through the tester. Both wires are conductors, both carry the current of the circuit, and the supply stays AC.
+
+Q 62 | sci | Chemistry
+The gas used for artificial ripening of fruits is
+(1) methane
+(2) ethane
+(3) ethylene
+(4) acetylene
+= 3
+~ Ethylene (C2H4) is a gaseous plant hormone that fruits make on their own when they ripen. When unripe fruits such as bananas and mangoes are kept in a chamber with a little ethylene, they ripen quickly and evenly, so it is the gas used for artificial ripening. Acetylene, which comes from calcium carbide and water, can also start ripening, but carbide is banned for this use in India because of its harmful impurities. Methane and ethane are simple saturated hydrocarbons used mainly as fuels and do not ripen fruit.
+
+Q 63 | sci | Biology & Health
+The reason to keep us awake and sometimes sleepy even when we are not tired, is due to a hormone called
+(1) Adrenaline
+(2) Adenosine
+(3) Thyroxine
+(4) Serotonin
+= 4
+~ Serotonin takes part in both sides of the sleep-wake cycle. It is active in the brain while we are awake and helps us to stay alert and in a good mood, and the body also makes melatonin, the hormone of sleep, from it. So it fits the description of keeping us awake and sometimes making us sleepy. Adenosine only makes us sleepy as it builds up during waking hours, and it is not a hormone. Adrenaline prepares the body for sudden danger, and thyroxine controls the rate of metabolism. (KPSC's key for this paper is not available; another option can also be defended.)
+
+Q 64 | sci | Chemistry
+Mass number of an atom is equal to
+(1) number of electrons
+(2) number of neutrons
+(3) sum of the number of protons and neutrons
+(4) sum of the number of protons and electrons
+= 3
+~ Almost the whole mass of an atom is in its nucleus, which contains protons and neutrons. The total number of these particles is called the mass number: A = Z + N, where Z is the number of protons and N the number of neutrons. For example, sodium has 11 protons and 12 neutrons, so its mass number is 23. Electrons are about 1836 times lighter than a proton, so they are not counted. The number of protons alone is the atomic number, which in a neutral atom equals the number of electrons.
+
+Q 65 | sci | Physics
+In some parts of the world, during severe winter, the surface of the lakes are frozen leaving water below. The freezing at the bottom is prevented because
+(1) the conductivity of ice is low.
+(2) the water has large latent heat of fusion.
+(3) the water has large specific heat.
+(4) the temperature of the earth at the bottom of the lake is high.
+= 1
+~ Water is heaviest at 4°C, so in winter the water at 4°C sinks to the bottom and colder water stays on top and freezes first. Ice is lighter than water and floats as a cover. Ice is also a poor conductor of heat, so this cover does not allow the heat of the water below to escape easily to the cold air. The water at the bottom therefore stays liquid, and fish can live in it. High specific heat and latent heat only slow down cooling and freezing, and the lake bed is not specially hot.
+
+Q 66 | sci | Physics
+There are many different regions to the electromagnetic spectrum. These include
+A. visible light
+B. gamma-rays
+C. infra-red
+D. micro-waves
+E. radio-waves
+F. ultra-violet, and
+G. X-rays.
+Put them in order of increasing wavelength, starting with the shortest wavelength first.
+(1) GBDAFCE
+(2) BGFADCE
+(3) GBAFCDE
+(4) BGFACDE
+= 4
+~ From the shortest wavelength to the longest, the electromagnetic spectrum runs as gamma rays, X-rays, ultraviolet, visible light, infrared, microwaves and radio waves. In letters this is B, G, F, A, C, D, E, which is BGFACDE. Two options begin with G, but gamma rays have a shorter wavelength than X-rays, so they are wrong. BGFADCE puts microwaves before infrared, which is also wrong. As the wavelength increases, the frequency and the energy decrease, so gamma rays have the most energy and radio waves the least.
+
+Q 67 | env | Environment & Ecology
+Consider the following International Environment Conventions/Protocols/Conferences with their major themes :
+1. The UN Climate Change Conference held in Poland in Dec. 2008 discussed Development and transfer of Technologies, financial mechanism, reducing emissions from deforestation and forest degradation and Disaster Management.
+2. The Basel Convention in 1989 was on the Control of Transboundary movement of Hazardous wastes and their disposal.
+3. Montreal Protocol adopted in 1987 referred to the specific measures to be taken on substances that deplete the Ozone layer.
+4. The Vienna Convention in 1985 discussed the International Trade in Endangered Species of Wild Fauna and Flora.
+Which of the above statements is/are correct ?
+(1) 1 only
+(2) 2 and 3 only
+(3) 1, 2 and 3 only
+(4) 1, 2, 3 and 4
+= 3
+~ The UN Climate Change Conference of December 2008 (COP 14) was held at Poznan in Poland and took up technology transfer, finance, emissions from deforestation and forest degradation (REDD) and disaster management. The Basel Convention of 1989 controls the movement of hazardous wastes between countries and their disposal. The Montreal Protocol of 1987 controls substances that deplete the ozone layer. Statement 4 is wrong because the Vienna Convention of 1985 was for the protection of the ozone layer. Trade in endangered species comes under CITES, signed at Washington in 1973. So 1, 2 and 3 are correct.
+
+Q 68 | env | Biodiversity & Climate Change
+Biosphere Reserves have been established to conserve biodiversity and genetic integrity of plants, animals and microorganisms. Consider the following pairs :
+Biosphere Reserve : State
+1. Dehang-Dabang : Arunachal Pradesh
+2. Manas : Assam
+3. Simlipal : Jharkhand
+4. Agasthyamalai : Karnataka
+Which of the above pairs are correctly matched ?
+(1) 1 and 2 only
+(2) 1, 2 and 3 only
+(3) 1, 2 and 4 only
+(4) 1, 2, 3 and 4
+= 1
+~ The Dehang-Dibang Biosphere Reserve is in Arunachal Pradesh and the Manas Biosphere Reserve is in Assam, so the first two pairs are correct. Simlipal is in the Mayurbhanj district of Odisha, not in Jharkhand. Agasthyamalai lies at the southern end of the Western Ghats and is shared by Kerala and Tamil Nadu, not Karnataka. The biosphere reserve that covers a part of Karnataka is the Nilgiri Biosphere Reserve, which it shares with Tamil Nadu and Kerala. So only pairs 1 and 2 are correctly matched.
+
+Q 69 | sci | Biology & Health
+Consider the following plant cell organelles and their specific functions.
+1. Chloroplast : Photosynthesis
+2. Mitochondria : Respiration
+3. Nucleus : Secretion
+4. Ribosomes : Protein synthesis
+Which of the above pairs is/are matched correctly ?
+(1) 2 only
+(2) 1 and 3 only
+(3) 1, 2 and 4 only
+(4) 1, 2, 3 and 4
+= 3
+~ Chloroplasts contain chlorophyll and make food by photosynthesis. Mitochondria release energy from food by cellular respiration and store it as ATP, so they are called the powerhouse of the cell. Ribosomes join amino acids together to make proteins. These three pairs are correct. The nucleus does not do secretion; it holds the DNA and controls the activities of the cell, including growth and division. Secretion, that is, packing and sending out of substances, is the work of the Golgi apparatus. So 1, 2 and 4 are correct.
+
+Q 70 | sci | Biology & Health
+Consider following propagules :
+1. Rhizome of ginger
+2. Tuber of sweet potato
+3. Bulb of onion
+4. Sucker of banana
+Which of the above is/are modification of root ?
+(1) 1 and 2 only
+(2) 2 only
+(3) 1 and 3 only
+(4) 1, 3 and 4 only
+= 2
+~ The tuber of sweet potato is a swollen adventitious root that stores food, so it is a modified root. The other three are stem modifications. Ginger is a rhizome, an underground stem with nodes, internodes, buds and scale leaves. An onion bulb has a small disc-shaped stem covered with fleshy scale leaves. A banana sucker is a side shoot that grows from the underground stem of the parent plant. The potato, unlike the sweet potato, is a stem tuber because its eyes are buds. So only item 2 is a root modification.
+
+Q 71 | sci | Science & Technology
+Genetically modified organisms are developed in modern biotechnology using which of the following techniques ?
+1. Insertion of genes from other organisms.
+2. Removal of part of the genes.
+3. Introduction of gene mutations.
+4. Silencing of some gene/genes.
+Select the correct answer by choosing the codes given below :
+(1) 2, 3 and 4
+(2) 1, 2 and 4
+(3) 1, 3 and 4
+(4) 1, 2 and 3
+= 2
+~ Modern biotechnology makes a genetically modified organism by a planned change in chosen genes. A gene from another organism can be inserted, as in Bt cotton, which carries a gene of the bacterium Bacillus thuringiensis. A part of a gene can be removed so that it stops working. A gene can also be silenced, as in the Flavr Savr tomato, where the softening gene was suppressed. Producing mutations by radiation or chemicals is an older breeding method that gives random changes, and its products are usually not counted as genetically modified organisms. So 1, 2 and 4 fit best. (KPSC's key for this paper is not available; another option can also be defended.)
+
+Q 72 | sci | Science & Technology
+Venkataram Ramakrishnan and his co-worker got the Nobel Prize in 2009. Their investigation was on the structural characterization of Ribosomes and they used the experimental organism viz.
+(1) Pyrolobus fumarii
+(2) Sulfobolus thurbers
+(3) Methanopyrus Kandiers
+(4) Thermus thermophilus
+= 4
+~ Venkatraman Ramakrishnan shared the 2009 Nobel Prize in Chemistry with Thomas Steitz and Ada Yonath for the study of the structure and function of the ribosome. He worked out the structure of the small (30S) subunit of the ribosome of Thermus thermophilus, a bacterium that lives in hot water. Ribosomes from such heat-loving bacteria are very stable, so they form good crystals for X-ray study. The other three names are also of microbes that live in very hot places, but they were not used in this prize-winning work.
+
+Q 73 | sci | Biology & Health
+Dinosaurs were present during
+(1) Paleozoic era
+(2) Cenozoic era
+(3) Mesozoic era
+(4) Proterozoic era
+= 3
+~ Dinosaurs lived in the Mesozoic era, which lasted from about 252 million to 66 million years ago and is called the age of reptiles. It has three periods: Triassic, Jurassic and Cretaceous. Dinosaurs appeared in the Triassic, were the main land animals in the Jurassic, and died out at the end of the Cretaceous. The Proterozoic had mostly simple microscopic life. The Paleozoic, before the Mesozoic, had fishes, amphibians and early reptiles. The Cenozoic, the present era, is the age of mammals.
+
+Q 74 | sci | Biology & Health
+A husband and wife have normal vision but father of both of them were colour-blind. Probability of their first daughter to be colour-blind is
+(1) 25%
+(2) 50%
+(3) 75%
+(4) 0%
+= 4
+~ Red-green colour-blindness is caused by a recessive gene on the X chromosome. The husband has normal vision, so his single X is normal (XY); his father's defect does not matter, because a son gets only the Y from his father. The wife got a defective X from her colour-blind father, so she is a carrier (X^c X). Every daughter gets the normal X of her father, so she can be normal or a carrier but never colour-blind. The probability for a daughter is therefore 0%. Among sons it is 50%, and among all children 25%. (KPSC's key for this paper is not available; another option can also be defended.)
+
+Q 75 | sci | Biology & Health
+Mosquito transmits the following except
+(1) Malaria
+(2) Leishmaniasis
+(3) Dengue
+(4) Chikungunya
+= 2
+~ Leishmaniasis is caused by the parasite Leishmania and is spread by the bite of infected female sandflies, not mosquitoes. Its most serious form in India is kala-azar, which affects the spleen and liver. The other three diseases are spread by mosquitoes. Malaria is caused by Plasmodium and carried by the female Anopheles mosquito. Dengue and chikungunya are viral diseases carried by the Aedes mosquito, mainly Aedes aegypti, which bites during the day and breeds in clean stored water. So leishmaniasis is the exception.
+
+Q 76 | sci | Science & Technology
+CARTOSAT- 1 & 2, RISAT - 1 & 3 and SARAL are
+(1) Student Satellites
+(2) Communication Satellites
+(3) Navigation Satellites
+(4) Earth observation Satellites
+= 4
+~ All these belong to ISRO's Earth observation, or remote sensing, group. The CARTOSAT satellites carry cameras for making maps. RISAT is a radar imaging satellite, which can take pictures at night and through clouds and helps in farming and disaster work. SARAL is a joint satellite of India and France, launched in 2013, that studies the height of the sea surface. Communication satellites are the INSAT and GSAT series, navigation satellites are the IRNSS series, and student satellites are small ones such as ANUSAT and STUDSAT.
+
+Q 77 | cur | National
+Consider the following pairs regarding National symbols of India :
+(i) National animal - Royal Bengal Tiger
+(ii) National heritage animal of India - Hanuman Langur
+(iii) National mammal of India - Elephant
+(iv) National bird - Peacock
+Which of the above pairs are correct ?
+(1) (i) and (ii)
+(2) (iii) and (iv)
+(3) (i) and (iii)
+(4) (i) and (iv)
+= 4
+~ The tiger (Panthera tigris), commonly called the Royal Bengal Tiger, is the national animal of India, and the Indian peacock is the national bird. So pairs (i) and (iv) are correct. The national heritage animal is the elephant, declared in 2010, and not the Hanuman langur, so pair (ii) is wrong. The elephant is not named as a "national mammal"; it is the heritage animal, so pair (iii) is also wrong. Another related symbol is the Ganges river dolphin, which is the national aquatic animal.
+
+Q 78 | sci | Science & Technology
+The 4th generation (4G) mobile telecommunication service, using TD-LTE technology, was started for the first time in India in:
+(1) Kolkata
+(2) Chennai
+(3) New-Delhi
+(4) Mumbai
+= 1
+~ Bharti Airtel launched India's first 4G service in Kolkata on 10 April 2012. It used TD-LTE, that is, Time Division Long Term Evolution, in which the same frequency band is used for sending and receiving data at different moments. Airtel then took the service to Bengaluru and other cities. Chennai, New Delhi and Mumbai got 4G only later, so Kolkata is the right answer.
+
+Q 79 | sci | Science & Technology
+In India, hydro power projects are classified according to their capacity to produce the power. Then choose the correct answer.
+(1) micro hydro power project : upto 300 kW; mini hydro power project : 301 to 3000 kW; small hydro power project : 3001 to 30000 kW
+(2) micro hydro power project : upto 200 kW; mini hydro power project : 201 to 1000 kW; small hydro power project : 1001 to 5000 kW
+(3) micro hydro power project : upto 500 kW; mini hydro power project : 501 to 5000 kW; small hydro power project : 5001 to 30000 kW
+(4) micro hydro power project : upto 100 kW; mini hydro power project : 101 to 2000 kW; small hydro power project : 2001 to 25000 kW
+= 4
+~ In India a hydro power station of up to 25 MW (25000 kW) is treated as small hydro, and this range is divided into three classes. Micro hydro is up to 100 kW, mini hydro is from 101 to 2000 kW, and small hydro is from 2001 to 25000 kW. Projects above 25 MW are counted as large hydro. Only the fourth option gives all three limits correctly; the others use wrong limits such as 200, 300 or 500 kW for micro projects.
+
+Q 80 | eco | Karnataka Economy
+With respect to Karnataka Co-operative Milk Producers Federation Limited consider the following :
+1. Bengaluru Urban and Rural Milk Producers District Co-operative Societies Union has the distinction of having highest procurement and highest sale of milk by any dairy in Karnataka.
+2. KMF is the second largest dairy co-operative amongst the dairy cooperatives in the country.
+3. It has 13 Milk Unions.
+Which of the following statements is/are true ?
+(1) 1, 2 and 3
+(2) 1 only
+(3) 2 only
+(4) 3 only
+= 1
+~ All three statements were true when this paper was set. The Bengaluru union, which covers the urban and rural districts around the capital, bought and sold more milk than any other union in the state, because it serves the largest city market. KMF, known for the brand Nandini, is the second largest dairy co-operative in India after Gujarat's federation, which sells Amul. At that time KMF had 13 district milk unions; more unions were formed in later years. So 1, 2 and 3 are all correct.
+
+Q 81 | eco | Indian Economy
+Match the major agricultural revolutions in India :
+A. Golden revolution - 1. Fish production
+B. Grey revolution - 2. Oil seed production
+C. Blue revolution - 3. Prawn production
+D. Yellow revolution - 4. Potato production
+E. Pink revolution - 5. Fruit production
+F. Round revolution - 6. Fertilizer production
+Select the correct answer using the codes given below :
+(1) A-3, B-4, C-2, D-5, E-1, F-6
+(2) A-5, B-6, C-1, D-2, E-3, F-4
+(3) A-4, B-3, C-2, D-1, E-6, F-5
+(4) A-5, B-6, C-3, D-4, E-2, F-1
+= 2
+~ Each colour stands for a drive to raise one kind of output. Golden revolution is for fruits and horticulture (5), Grey for fertilizers (6), Blue for fish (1), Yellow for oil seeds (2), Pink for prawns (3) and Round for potatoes (4). This gives A-5, B-6, C-1, D-2, E-3, F-4, the second option. The fourth option begins correctly with fruits and fertilizers but then wrongly joins Blue with prawns and Yellow with potatoes.
+
+Q 82 | sci | Biology & Health
+Average IQ of normal person is
+(1) 90-110
+(2) 50-60
+(3) 75-95
+(4) 120-150
+= 1
+~ IQ, or intelligence quotient, was first worked out as mental age divided by actual age, multiplied by 100. If both ages are equal, the IQ is 100, so 100 is the average. Scores close to it, from about 90 to 110, are called normal or average, and about half of all people fall in this range. A score of 50-60 shows a clear intellectual disability, 75-95 is centred below the average, and 120-150 stands for superior to very superior intelligence.
+
+Q 83 | eco | Karnataka Economy
+Infant Mortality Rate (IMR) of Karnataka is
+(1) 38
+(2) 49
+(3) 56
+(4) 28
+= 1
+~ Infant mortality rate is the number of children who die before their first birthday for every 1000 live births in a year. The Sample Registration System (SRS) gave 38 for Karnataka for the year 2010, and this is the only option that matches a figure published before the exam. The rate kept falling after that and was 31 for 2013. The figure 28 came only in later reports, while 49 and 56 are far too high for this period. Always check the year when you quote an IMR. (KPSC's key for this paper is not available; another option can also be defended.)
+
+Q 84 | geo | Karnataka Geography
+Consider the following statements in relation to coffee production in Karnataka :
+1. Karnataka is the major coffee producing State of India.
+2. Important coffee producing districts of Karnataka are Tumkur, Davangere and Shimoga.
+Which of the above statements is/are correct ?
+(1) Only 1
+(2) Only 2
+(3) Both 1 & 2
+(4) Neither 1 nor 2
+= 1
+~ Statement 1 is correct. Karnataka grows about 70 per cent of India's coffee, far ahead of Kerala and Tamil Nadu. Statement 2 is wrong. The main coffee districts are Kodagu, Chikkamagaluru and Hassan, which lie on the slopes of the Western Ghats where there is good rain, shade and hill soil. Tumkur and Davangere are mostly dry plains districts where coffee is not an important crop, and Shimoga is known more for arecanut and paddy. So only statement 1 is right.
+
+Q 85 | sci | Biology & Health
+Name the Surgeon, who performed the first neonatal heart surgery in the country on a 9-day-old baby, a successful operation in medical history.
+(1) Dr. Anandkumar
+(2) Dr. Deviprasad Shetty
+(3) Dr. Desai
+(4) Dr. Bhat. K.S.S.
+= 2
+~ Dr. Devi Prasad Shetty, a heart surgeon from Karnataka, performed the country's first successful neonatal heart surgery in 1992 on a nine-day-old baby in Kolkata. Neonatal means a newborn in the first 28 days of life, when the heart is very small and surgery is very difficult. He later founded Narayana Hrudayalaya in Bengaluru, which is known for low-cost heart treatment, and he received the Padma Bhushan in 2012. The other doctors named are not connected with this operation.
+
+Q 86 | sci | Biology & Health
+'Bird Flu' is caused by influenza virus type
+(1) H1N1
+(2) H5N1
+(3) H7N1
+(4) H9N1
+= 2
+~ Bird flu, or avian influenza, is best known through the H5N1 type of influenza A virus. It spreads quickly among hens, ducks and wild birds, and sometimes infects people who handle sick birds. The letters H and N stand for two surface proteins of the virus, haemagglutinin and neuraminidase, and the numbers show their types. H1N1 is the type linked with swine flu, which caused the 2009 pandemic. H7N1 and H9N1 are not the types commonly named as the cause of bird flu in people.
+
+Q 87 | geo | Karnataka Geography
+In north Karnataka region, to get rid of recurring scarcity of water, which of the following irrigation project is built to help a large number of farmers ?
+(1) Tubachi-babaleshwar lift irrigation
+(2) Koyna dam irrigation
+(3) Upper Krishna project
+(4) Bhima river irrigation project
+= 3
+~ The Upper Krishna Project is the largest irrigation work of north Karnataka. It stores the water of the Krishna in two dams, Almatti and Narayanapura, and sends it through canals and lift schemes to the drought-prone districts of Vijayapura, Bagalkot, Kalaburagi, Yadgir and Raichur. The Tubachi-Babaleshwar lift scheme was still at the planning stage when this paper was set. Koyna dam is in Maharashtra and is mainly for hydro power, and the Bhima project serves a much smaller area. (KPSC's key for this paper is not available; another option can also be defended.)
+
+Q 88 | sci | Science & Technology
+Some of these helicopters were in Feb. 2015 Air show of Bengaluru. Match List-I (Helicopter Model) with List-II (Country/make) and find the correct answer from the codes given below :
+A. Seaking MK41 - 1. Russia
+B. KA-226. T. - 2. India
+C. AS 565 MB Panther - 3. France
+D. SA 321 Super Frelon - 4. USA
+5. Germany
+(1) A-5, B-2, C-3, D-1
+(2) A-5, B-1, C-4, D-3
+(3) A-3, B-4, C-5, D-1
+(4) A-2, B-4, C-5, D-3
+= 2
+~ Start with the pairs that are certain. The KA-226T is made by Kamov of Russia, so B is 1, and the SA 321 Super Frelon is a heavy helicopter built in France, so D is 3. Only the second option has both B-1 and D-3. The Sea King Mk 41 is the version made for the German Navy, so A-5 also fits. The weak point is C: the AS 565 MB Panther is really a French design, not American, but no option gives a fully correct set, so the second is the best choice. (KPSC's key for this paper is not available; another option can also be defended.)
+
+Q 90 | cur | Awards, Books & Persons
+President Pranab Mukherjee during the Republic Day parade in New Delhi presented _______ to widow of Mukund Varadarajan.
+(1) Ashok Chakra
+(2) Parama Veer Chakra
+(3) Kirti Chakra
+(4) Shaurya Chakra
+= 1
+~ Major Mukund Varadarajan of the 44th Rashtriya Rifles was killed in April 2014 while fighting terrorists in Shopian district of Jammu and Kashmir. He was given the Ashok Chakra after his death, and his wife Indhu received it from President Pranab Mukherjee at the Republic Day parade on 26 January 2015. The Ashok Chakra is India's highest peacetime award for bravery. The Kirti Chakra and Shaurya Chakra come below it, and the Param Vir Chakra is for bravery in war.
+
+Q 91 | sci | Science & Technology
+Byalalu in Ramanagaram District was recently in the news for what ?
+(1) Optical telescope station
+(2) Mangalyan tracking station
+(3) Jet propulsion station
+(4) DRDO missile station
+= 2
+~ Byalalu, a village near Bengaluru, has ISRO's Indian Deep Space Network. Its large dish antennas, of 32 metres and 18 metres, send commands to spacecraft far from the Earth and receive their signals. The station was first used for Chandrayaan-1 and was in the news again for tracking Mangalyaan, the Mars Orbiter Mission, which was launched in November 2013 and reached Mars orbit in September 2014. It has radio antennas, not an optical telescope, and it is not a jet propulsion or DRDO missile centre.
+
+Q 92 | his | Art & Culture
+Navarasapura Utsav is closely associated with
+(1) Music
+(2) Holy celebration
+(3) Farmers festival
+(4) Fishermen
+= 1
+~ Navaraspur Utsav is a festival of music and dance held at Vijayapura (Bijapur). It is named after Navaraspur, the town near Bijapur founded by Ibrahim Adil Shah II as a centre for music and the arts. This Sultan was a singer and poet himself and wrote the Kitab-i-Navras, a book of songs based on the nine rasas, or moods. The festival brings well-known singers and dancers to the city. It has no link with Holi, farmers or fishermen.
+
+Q 93 | sci | Biology & Health
+Match the following :
+A. Natural Active Immunity - 1. Anti-rabies serum
+B. Natural Passive Immunity - 2. Acquired after small pox infection
+C. Artificial Active Immunity - 3. Transferred from mother to child
+D. Artificial Passive Immunity - 4. Develops due to vaccination
+Correct match is :
+(1) A-2, B-1, C-4, D-3
+(2) A-2, B-3, C-4, D-1
+(3) A-3, B-4, C-2, D-1
+(4) A-4, B-3, C-2, D-1
+= 2
+~ Immunity is active when our own body makes the antibodies and passive when ready-made antibodies come from outside. It is natural when it happens by itself and artificial when it is given by medical means. So natural active immunity comes after an infection such as smallpox (2), natural passive passes from mother to child through the placenta and milk (3), artificial active develops after a vaccine (4), and artificial passive comes from an injected serum such as anti-rabies serum (1). The match is A-2, B-3, C-4, D-1.
+
+Q 94 | sci | Science & Technology
+Which of the following is/are true about the Prithvi II missile ?
+1. It is a part of the IGMDP of India.
+2. Its naval variant is called as Dhanush
+3. It has a range of 5000 km
+Select correct answer :
+(1) Only 1
+(2) Only 2
+(3) 1 & 2
+(4) 1, 2 & 3
+= 3
+~ Prithvi was the first missile developed under the Integrated Guided Missile Development Programme (IGMDP), which began in 1983 and was led by Dr. A.P.J. Abdul Kalam. The other missiles were Agni, Akash, Trishul and Nag. Statement 1 is therefore true. Dhanush is the ship-launched version of Prithvi, so statement 2 is true. Statement 3 is false: Prithvi II is a short-range surface-to-surface missile with a range of about 350 km. A range of about 5000 km belongs to Agni V. So the answer is 1 and 2.
