@@ -2617,6 +2617,48 @@
    "pages": 23
   }
  },
+ "rrb-ntpc": {
+  "ntpcmk1": {
+   "bytes": 751160,
+   "file": "rrb-ntpc-ntpcmk1-ca8beff322.bin",
+   "key": "bk-rrb-ntpc-ntpcmk1",
+   "mock": "bk-ntpcmk-1",
+   "name": "LearnWithAnil-Mission-NTPC-Mock-1-Mock-Test.pdf",
+   "pages": 29
+  },
+  "ntpcmk2": {
+   "bytes": 1001898,
+   "file": "rrb-ntpc-ntpcmk2-3b89a1de57.bin",
+   "key": "bk-rrb-ntpc-ntpcmk2",
+   "mock": "bk-ntpcmk-2",
+   "name": "LearnWithAnil-Mission-NTPC-Mock-2-Mock-Test.pdf",
+   "pages": 40
+  },
+  "ntpcmk3": {
+   "bytes": 1002997,
+   "file": "rrb-ntpc-ntpcmk3-01d8eac86a.bin",
+   "key": "bk-rrb-ntpc-ntpcmk3",
+   "mock": "bk-ntpcmk-3",
+   "name": "LearnWithAnil-Mission-NTPC-Mock-3-Mock-Test.pdf",
+   "pages": 38
+  },
+  "ntpcmk4": {
+   "bytes": 966843,
+   "file": "rrb-ntpc-ntpcmk4-ac1a233e53.bin",
+   "key": "bk-rrb-ntpc-ntpcmk4",
+   "mock": "bk-ntpcmk-4",
+   "name": "LearnWithAnil-Mission-NTPC-Mock-4-Mock-Test.pdf",
+   "pages": 37
+  },
+  "ntpcmk5": {
+   "bytes": 984193,
+   "file": "rrb-ntpc-ntpcmk5-41a3959a8a.bin",
+   "key": "bk-rrb-ntpc-ntpcmk5",
+   "mock": "bk-ntpcmk-5",
+   "name": "LearnWithAnil-Mission-NTPC-Mock-5-Mock-Test.pdf",
+   "pages": 37
+  }
+ },
  "sbi-po": {
   "sbipo1": {
    "bytes": 652108,

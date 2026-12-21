@@ -11561,16 +11561,16 @@ MOCK_PACKS = {
                                     ('qa', 'Elementary Mathematics', ['qa']), ('eng', 'English', ['eng'])]) for i in range(1, 11)]),
   'rrb-ntpc': dict(id='bk-ntpcmk', name='Mission NTPC', price=149, src='rrb-ntpc-mocks', dir='rrb-ntpc', langs='English &amp; Hindi',
                    title='Mission NTPC – RRB NTPC CBT-1 Mock Test Series',
-                   summary='10 full-length RRB NTPC CBT-1 mock tests (Graduate and Undergraduate), 100 questions in 90 minutes each, in English and Hindi, '
+                   summary='5 full-length RRB NTPC CBT-1 mock tests (Graduate and Undergraduate), 100 questions in 90 minutes each, in English and Hindi, '
                            'with an explanation for every answer. Each section can also be taken on its own as a sectional test.',
                    about=['Every question is built on a real RRB NTPC question (the CBT-1 and CBT-2 papers of 2025–2026 on this site): the same topic and '
                           'RRB\'s style, freshly written with new numbers and facts, and its explanation names the PYQ it builds on.',
                           'Each mock: Mathematics 30, General Awareness 40 (history, polity, geography, economy, science, computers and current affairs) '
                           'and General Intelligence & Reasoning 30: 100 questions in 90 minutes, with ⅓ mark cut for a wrong answer, as in CBT-1.',
                           'Every question and explanation is in English and Hindi. Your score, accuracy and topic-wise analysis come after each mock.'],
-                   mocks=[dict(id=f'bk-ntpcmk-{i}', name=f'Mock {i}', qn=100, mins=90, live=(i == 1),   # Mock 1 sealed 5 Dec 2026
+                   mocks=[dict(id=f'bk-ntpcmk-{i}', name=f'Mock {i}', qn=100, mins=90, live=True,   # Mock 1 sealed 5 Dec 2026; Mocks 2-5 on 21 Dec 2026 (Anil, 20 Dec: "make it 5 tests")
                                parts=[('qa', 'Mathematics', ['qa']), ('ga', 'General Awareness', ['ih', 'pol', 'geo', 'eco', 'sci', 'cur', 'comp']),
-                                      ('rea', 'General Intelligence & Reasoning', ['rea'])]) for i in range(1, 11)]),
+                                      ('rea', 'General Intelligence & Reasoning', ['rea'])]) for i in range(1, 6)]),
   # Anil, 8 Dec 2026: "start test series for it ...only technical papers" / "add 1st test" / "make it 5 mocks...not 10 mocks". TGPRB SCT ASI (FPB) Paper III Technical Paper:
   # 200 questions, 3 hours, English. Built in /home/claude/fpbm on the 2018 FPB Technical Paper PYQs (src/tgprb-asi-fpb).
   'tgprb-asi-fpb': dict(id='bk-fpbmk', name='Mission FPB', price=149, src='ts-asi-fpb-mocks', dir='ts-police-asi-fpb', langs='English',

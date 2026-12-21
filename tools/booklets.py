@@ -82,6 +82,7 @@ ONLY = {x.strip() for x in os.environ.get('ONLY', '').split(',') if x.strip()}
 # Every released mock of every test series gets a booklet (Anil, 22 Nov 2026: "mocks uploaded should have pdf to get downloaded").
 # The list comes from build.MOCK_PACKS (live mocks only); the private keys of the sealed mocks are in BOOKS_PRIV/mock-keys.json.
 MOCK_NOTE = {   # series not made of new questions only: what the booklet's note says instead
+    'rrb-ntpc': 'New questions written by Learn with Anil, each built on a question RRB asked in its NTPC CBT-1 and CBT-2 papers of 2025 and 2026 (the explanation names that previous question), in English and Hindi',
     'ukpsc-lower-pcs': 'New questions written by Learn with Anil, each built on a question UKPSC asked in its Lower PCS Prelims 2024 and 2021 or RO/ARO Prelims 2023 papers (the explanation names that previous question), in the weightage of the real paper',
     'mppsc-state-service': 'New questions written by Learn with Anil, each built on a question MPPSC asked in its State Service Prelims 2024, 2025 and 2026 Paper I (the explanation names that previous question), in Hindi and English',
     'kea-ao-aao': 'New questions written by Learn with Anil, each built on a question of the Agricultural Officer 2017 Specific Paper (the explanation names that previous question), in the subject mix of the real paper',
