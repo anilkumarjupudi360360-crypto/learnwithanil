@@ -1,0 +1,191 @@
+Q 41 | qa | Number System & Simplification
+If the sum of four consecutive even numbers is 228, find the largest of these numbers.
+(1) 54
+(2) 56
+(3) 60
+(4) 58
+= 3
+~ Consecutive even numbers go up by 2, so let the four numbers be x, x + 2, x + 4 and x + 6. Their sum is 4x + 12 = 228, so 4x = 216 and x = 54. The numbers are 54, 56, 58 and 60, and the largest is 60. Check: 54 + 56 + 58 + 60 = 228. The option 54 is the smallest number of the group, so be careful to answer what is asked.
+
+Q 42 | rea | Coding-Decoding
+If in a certain code, 4785 is written as 5874, then how will 9631 be written in that code?
+(1) 9613
+(2) 1396
+(3) 1369
+(4) 1639
+= 3
+~ Compare 4785 with its code 5874. The last digit 5 comes first, then 8, then 7, and the first digit 4 comes last. So the code is simply the number written in reverse order. Writing 9631 in reverse order gives 1, 3, 6, 9, that is 1369. In 1396 and 1639 the digits are not fully reversed, and 9613 does not even begin with the last digit 1, so they do not follow the rule.
+
+Q 43 | rea | Arrangement & Puzzles
+Read the following information carefully and answer the question given below. 'P', 'Q', 'R', 'S', 'T', 'U' and 'W' are seven students playing in a garden. They are wearing clothes of black, blue, white, green, pink, yellow and brown colours. Out of seven, three are girls. No girl is wearing black, yellow, or brown. 'U' is the sister of 'T' and is wearing pink, while 'T' is wearing brown. 'P' is wearing blue, while his sister 'Q' is not wearing green. 'R' is wearing yellow, while his best friend 'W' is a boy. What colour of cloth is 'Q' wearing?
+(1) Pink
+(2) White
+(3) Green
+(4) Brown
+= 2
+~ The colours given directly are: U pink, T brown, P blue and R yellow. The colours left for Q, S and W are black, white and green. Q is a girl because she is the sister of P, and no girl wears black, so Q must have white or green. The question says that Q is not wearing green, so Q is wearing white. The third girl is S, who also cannot wear black, so she wears green, and the boy W wears black. All the conditions are satisfied.
+
+Q 44 | cur | Awards, Books & Persons
+Dronacharya Award is given to-
+(1) Students
+(2) Sports Coaches
+(3) Teachers
+(4) National Champions
+= 2
+~ The Dronacharya Award is the Government of India's award for outstanding coaches in sports and games. It was started in 1985 and is named after Dronacharya, the teacher of the Pandavas and Kauravas in the Mahabharata. It honours coaches whose players have won medals at important international events. Players themselves receive other honours, such as the Arjuna Award and the Khel Ratna, and school teachers receive the National Award to Teachers, so the other options do not fit.
+
+Q 45 | pol | Government & Parliament
+The President of India is elected by-
+(1) Elected members of Parliament, State Assemblies and Union Territories
+(2) Elected members of State Assemblies only
+(3) Elected members of Parliament only
+(4) None of the options
+= 1
+~ Under Article 54 of the Constitution the President is chosen by an electoral college. It has the elected members of both Houses of Parliament and the elected members of the Legislative Assemblies of the States, and for this purpose the Union Territories of Delhi and Puducherry are also counted as States. So the first option is the most complete one. Nominated members and members of Legislative Councils do not vote. The election is by proportional representation with a single transferable vote and secret ballot.
+
+Q 46 | rea | Analogy & Classification
+Find the ODD one out.
+(1) KNSZ
+(2) MPSV
+(3) BEJQ
+(4) DGLS
+= 2
+~ Look at the gaps between the letters using their places in the alphabet. KNSZ is 11, 14, 19, 26, so the gaps are +3, +5, +7. BEJQ is 2, 5, 10, 17, again +3, +5, +7. DGLS is 4, 7, 12, 19, again +3, +5, +7. But MPSV is 13, 16, 19, 22, where every gap is +3. So MPSV does not follow the pattern of the other three groups and is the odd one out.
+
+Q 47 | sci | Biology
+Sphygmomanometer is used for the measurement of-
+(1) Hypertension
+(2) Body temperature
+(3) Heart beat
+(4) Blood pressure
+= 4
+~ A sphygmomanometer is the instrument that measures blood pressure. A cuff is tied on the upper arm and filled with air, and the pressure is read in millimetres of mercury (mm Hg). The normal value for an adult is about 120/80 mm Hg. Hypertension is the name of the condition in which blood pressure stays too high; it is not the quantity being measured. Body temperature is measured with a clinical thermometer, and heart beats are heard with a stethoscope.
+
+Q 48 | rea | Non-verbal Reasoning
+Four different positions of the same dice are shown below. Find the number on the face opposite to that contains 1.
+(1) 2
+(2) 4
+(3) 6
+(4) None of these
+= 3
+! img/r29a-48.png
+~ Faces that are seen together in one position are next to each other, so they cannot be opposite. In the first position 1 is seen with 3 and 5. In the second position 1 is seen with 5 and 2. In the third position 1 is seen with 2 and 4. So 2, 3, 4 and 5 are all next to 1. A dice has six faces, and the only number left is 6. So the face opposite to 1 has the number 6.
+
+Q 49 | qa | Algebra & Statistics
+Study the following table and answer the question given below it.
+The following table represents the general election facts at a glance over the years.
+Years | Elective seats | Candidates | Electorate | Votes polled | Polling stations
+2007 | 489 | 1864 | 173213635 | 105944495 | 196084
+2008 | 494 | 1591 | 193652069 | 123461815 | 220478
+2009 | 494 | 1985 | 216372215 | 119904315 | 238244
+2010 | 520 | 2369 | 249003334 | 152724611 | 267555
+2011 | 518 | 2984 | 274094493 | 151536802 | 342944
+2012 | 542 | 2439 | 321174327 | 194263915 | 358208
+In which of the following general elections was the total number of candidates the lowest?
+(1) 2007
+(2) 2008
+(3) 2009
+(4) 2011
+= 2
+~ Only the column "Candidates" is needed here. The number of candidates was 1864 in 2007, 1591 in 2008, 1985 in 2009, 2369 in 2010, 2984 in 2011 and 2439 in 2012. The smallest of these numbers is 1591, which belongs to 2008. So the total number of candidates was the lowest in 2008. The year 2007 has the fewest seats, voters and polling stations, but not the fewest candidates, and 2011 has the highest number of candidates.
+
+Q 50 | sci | Chemistry
+Which of the following is the maximum component of air?
+(1) Carbon dioxide
+(2) Nitrogen
+(3) Oxygen
+(4) Hydrogen
+= 2
+~ Air is a mixture of gases. By volume, dry air has about 78% nitrogen, about 21% oxygen and about 0.9% argon. Carbon dioxide is only about 0.04%, and hydrogen is present in a very tiny trace. So nitrogen is the largest component of air. Oxygen, which we need for breathing and which helps things burn, comes second. Nitrogen does not react easily, and it slows down burning by diluting the oxygen in the air.
+
+Q 51 | rea | Non-verbal Reasoning
+Choose the alternative that best resembles the mirror image of the given figure when the mirror is held along XY.
+(1) Figure 1
+(2) Figure 2
+(3) Figure 3
+(4) Figure 4
+= 3
+! img/r29a-51.png
+~ The mirror XY stands upright on the right side of the figure, so left and right change places while top and bottom stay the same. The arrow at the upper left must therefore appear at the upper right, still pointing upwards. This removes figures 1 and 2, where the arrow points down. The bar, which goes from lower left to upper right, must now go from upper left to lower right with the same steep slope. In figure 4 the bar is flatter and its end boxes have moved to the sides. Only figure 3 keeps the slope and the boxes correctly.
+
+Q 52 | ih | Art & Culture
+Hampi, famous for historical ruins, is situated at-
+(1) Karnataka
+(2) Andhra Pradesh
+(3) Tamil Nadu
+(4) Maharashtra
+= 1
+~ Hampi is in Karnataka, on the bank of the river Tungabhadra. It was the capital of the Vijayanagara Empire, which was founded in 1336 by Harihara and Bukka and reached its height under Krishnadevaraya. The city was destroyed after the battle of Talikota in 1565. Its ruins include the Virupaksha temple and the Vitthala temple with its famous stone chariot. The Group of Monuments at Hampi is a UNESCO World Heritage Site. The other three states are not the location of Hampi.
+
+Q 53 | cur | Static GK & Culture
+In which of the following states is the Statue of Unity located?
+(1) West Bengal
+(2) Karnataka
+(3) Gujarat
+(4) Assam
+= 3
+~ The Statue of Unity is in Gujarat, near the Sardar Sarovar Dam on the river Narmada at Kevadia. It is a statue of Sardar Vallabhbhai Patel, the first Home Minister of independent India, who played the main part in joining the princely states with India. It is 182 metres high and was the tallest statue in the world when it was opened on 31 October 2018, the birth anniversary of Patel. The sculptor Ram V. Sutar designed it. The other states named are not connected with it.
+
+Q 54 | geo | Indian Geography
+Which of the following rivers flows into the Arabian sea?
+(1) Godavari
+(2) Narmada
+(3) Krishna
+(4) Cauvery
+= 2
+~ The Narmada rises at Amarkantak in Madhya Pradesh, flows towards the west through a rift valley between the Vindhya and Satpura ranges, and enters the Arabian Sea through the Gulf of Khambhat near Bharuch in Gujarat. The Tapi is another large river that flows west in this way. The Godavari, Krishna and Cauvery begin in or near the Western Ghats but flow towards the east, make deltas on the east coast and fall into the Bay of Bengal.
+
+Q 55 | cur | National
+Who among the following is the present Governor of Karnataka?
+(1) Vajubhai Rudabhai Vala
+(2) Hans Raj Bhardwaj
+(3) Konijeti Rosaiah
+(4) None of the options
+= 1
+~ At the time of this exam in March 2019 the Governor of Karnataka was Vajubhai Rudabhai Vala. He took office in September 2014 and stayed till July 2021. Hans Raj Bhardwaj was the Governor before him, from 2009 to 2014. Konijeti Rosaiah, a former Chief Minister of Andhra Pradesh, was the Governor of Tamil Nadu and only held additional charge of Karnataka for a short time in 2014. Questions on "present" office holders change with time: Thaawarchand Gehlot became the Governor of Karnataka in July 2021, so always check the latest name before an exam.
+
+Q 56 | rea | Analogy & Classification
+Find the ODD one out.
+(1) 84, 59
+(2) 73, 43
+(3) 63, 38
+(4) 105, 80
+= 2
+~ Find the difference between the two numbers in each pair. In the first pair 84 − 59 = 25. In the second pair 73 − 43 = 30. In the third pair 63 − 38 = 25. In the fourth pair 105 − 80 = 25. Three pairs have a difference of 25, but the pair 73, 43 has a difference of 30. So 73, 43 is the odd one out. In such questions, first try the difference, and then the sum or the ratio.
+
+Q 57 | rea | Non-verbal Reasoning
+Choose from the alternatives the figure that best completes the pattern given below.
+(1) Figure 1
+(2) Figure 2
+(3) Figure 3
+(4) Figure 4
+= 4
+! img/r29a-57.png
+~ Compare the two boxes on the right side. The lower box is the upper box turned upside down, as if seen in water: the triangles point downwards, and the line of the two triangles slopes the other way. The same change must be made in the left column. The upper left box has two triangles pointing up, one at the upper left and one at the lower right. Turned upside down, both must point down, one at the lower left and one at the upper right. Figure 4 shows this. Figures 1 and 2 have triangles pointing up, and figure 3 has one up and one down.
+
+Q 58 | qa | Number System & Simplification
+Simplify: [(0.3)^0 − (0.1)^-1] ÷ [(3/2^4)^-1 × (3/2)^3 − (1/3)^-1]
+(1) 1
+(2) −3/5
+(3) −3/2
+(4) 3/2
+= 2
+~ Any non-zero number to the power 0 is 1, and a negative power means the reciprocal. Numerator: (0.3)^0 − (0.1)^-1 = 1 − 10 = −9. Denominator: (3/2^4)^-1 = 16/3 and (3/2)^3 = 27/8, so their product is 16/3 × 27/8 = 18. Also (1/3)^-1 = 3, so the denominator is 18 − 3 = 15. The value is −9/15 = −3/5. Remember that (0.1)^-1 is 10 and not −0.1.
+
+Q 59 | qa | Simple & Compound Interest
+The difference between the Simple Interest and Compound Interest for 2 years on a certain sum at the rate of 5% per annum is Rs.20. Find the sum.
+(1) Rs.8000
+(2) Rs.6250
+(3) Rs.7250
+(4) Rs.7000
+= 1
+~ For 2 years, the difference between compound interest and simple interest is P × (R/100)^2, because it is just the interest of one year on the first year's interest. Here R = 5, so (5/100)^2 = (1/20)^2 = 1/400. So P/400 = 20 and P = 20 × 400 = Rs.8000. Check: simple interest is 8000 × 5 × 2/100 = Rs.800. Compound interest is 400 for the first year and 420 for the second year, that is Rs.820. The difference is Rs.20.
+
+Q 60 | qa | Percentage & Profit-Loss
+The percentage profit earned on an article by selling it at Rs.960 was 20%. What was the cost price of the article?
+(1) Rs.700
+(2) Rs.730
+(3) Rs.750
+(4) Rs.800
+= 4
+~ Profit percent is always counted on the cost price. With a profit of 20%, the selling price is 120% of the cost price. So cost price = 960 × 100/120 = Rs.800. Check: 20% of 800 is 160, and 800 + 160 = 960, which is the selling price given. A common mistake is to take 20% of 960, which is 192, and subtract it to get Rs.768; this is wrong because the profit is not counted on the selling price.

@@ -1,7 +1,7 @@
 import sys,re,json,os
 s,P=sys.argv[1],sys.argv[2]; S=os.path.dirname(os.path.abspath(__file__))+'/'
 C=json.load(open(S+'parts.json'))[s]; a,b,_,_=C['parts'][P]; T=json.load(open(S+'topics.json'))[C['exam']]; K=json.load(open(S+'key.json')).get(s) or {}
-own=C['exam'] in('kas','cds','nda'); two=C['exam'] in('ugc','ntpc','kas'); W=S+'work/'+s+P; bad=0
+own=C['exam'] in('kas','cds','nda'); two=C['exam'] in('ugc','ntpc','kas','dsssb','rpfc','ag2'); W=S+'work/'+s+P; bad=0
 def say(*x):
     global bad; bad+=1; print(*x)
 def blocks(f): return [x for x in re.split(r'\n\s*\n(?=Q \d+)',open(f,encoding='utf-8').read().strip()) if x.strip()]
@@ -27,7 +27,7 @@ for x in blocks(W+'.en.txt'):
     if own and re.search(r'official key|answer key|the key',x): say(n,'mentions a key')
 if en!=want: say('questions in file differ from the wanted list: missing',[n for n in want if n not in en],'extra',[n for n in en if n not in want],'(leave out only what is in skip.json)')
 if two:
-    rx='[\u0c80-\u0cff]' if C['exam']=='kas' else '[\u0900-\u097f]'; X=json.load(open(W+'.l2exp.json')); h=[]
+    rx={'kas':'[\u0c80-\u0cff]','ag2':'[\u0c00-\u0c7f]'}.get(C['exam'],'[\u0900-\u097f]'); X=json.load(open(W+'.l2exp.json')); h=[]
     for x in blocks(W+'.l2.txt'):
         m=re.match(r'Q (\d+)\n',x)
         if not m: say('bad l2 head',x[:40]); continue

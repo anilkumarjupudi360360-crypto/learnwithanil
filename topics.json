@@ -1,1 +1,505 @@
-{"ugc": {"tap": ["Teaching: Concepts & Levels", "Learner Characteristics", "Teaching Methods & Support Systems", "Evaluation Systems"], "res": ["Research: Meaning, Types & Methods", "Steps of Research & Thesis Writing", "Research Ethics"], "com": ["Communication: Meaning, Types & Barriers", "Mass Media & Society"], "mra": ["Number Series & Coding", "Arithmetic"], "lr": ["Arguments & Deduction", "Analogies & Venn Diagrams", "Indian Logic (Pramanas)"], "di": ["Data Interpretation"], "ict": ["ICT: Terms & Internet", "Computers, Software & Digital Initiatives"], "env": ["Development & Environment", "Pollution & Natural Resources", "Disasters & Environmental Agreements"], "hes": ["Ancient & Modern Higher Learning", "Institutions, Policies & Governance", "Value Education"]}, "kas": {"his": ["Ancient India", "Medieval India", "Modern India & Freedom Struggle", "Karnataka History", "Art & Culture"], "geo": ["Indian Geography", "Karnataka Geography", "World Geography"], "env": ["Environment & Ecology", "Biodiversity & Climate Change"], "pol": ["Constitution & Rights", "Union & State Government", "Judiciary & Constitutional Bodies", "Panchayat Raj & Local Bodies", "Governance & Public Administration"], "eco": ["Indian Economy", "Karnataka Economy", "Money, Banking & Budget", "Schemes & Development"], "sci": ["Physics", "Chemistry", "Biology & Health", "Science & Technology"], "cur": ["National", "Karnataka", "International", "Sports", "Awards, Books & Persons"], "apt": ["Arithmetic", "Reasoning", "Data Interpretation", "Reading Comprehension"]}, "ntpc": {"rea": ["Analogy & Classification", "Series", "Coding-Decoding", "Blood Relations & Directions", "Arrangement & Puzzles", "Syllogism & Statements", "Mathematical Operations", "Non-verbal Reasoning", "Miscellaneous Reasoning"], "qa": ["Number System & Simplification", "Percentage, Profit & Interest", "Ratio, Average & Mixtures", "Time, Work, Speed & Distance", "Algebra", "Geometry", "Mensuration", "Trigonometry & Heights", "Data Interpretation & Statistics"], "ih": ["Ancient India", "Medieval India", "Modern India", "Art & Culture"], "pol": ["Constitution & Rights", "Government & Parliament", "Judiciary & Constitutional Bodies", "Local Government & Governance"], "geo": ["Indian Geography", "World & Physical Geography", "Environment & Ecology"], "eco": ["Planning, Growth & Budget", "Money, Banking & Finance", "Agriculture, Industry & Trade", "Schemes & Welfare"], "sci": ["Physics", "Chemistry", "Biology", "Science & Technology"], "cur": ["National", "International", "Sports", "Awards, Books & Persons", "Static GK & Culture"], "comp": ["Computer Basics & Hardware", "Software & Operating Systems", "Internet, Networking & Security", "MS Office & Applications"]}, "cds": {"eng": ["Spotting Errors", "Synonyms & Antonyms", "Reading Comprehension", "Sentence Improvement", "Fill in the Blanks", "Sentence Ordering", "Idioms & Phrases", "Parts of Speech"], "his": ["Ancient India", "Medieval India", "Modern India", "Art & Culture", "World History"], "geo": ["Physical Geography", "Indian Geography", "World Geography", "Environment & Ecology"], "pol": ["Constitution & Rights", "Union & State Government", "Judiciary", "Federalism & Local Government", "Constitutional & Statutory Bodies"], "eco": ["Growth, Planning & National Income", "Money, Banking & Inflation", "Public Finance & Taxation", "Agriculture, Industry & Trade", "Schemes & Welfare"], "sci": ["Physics", "Chemistry", "Biology", "Science & Technology"], "cur": ["National", "International", "Defence & Security", "Sports", "Awards & Personalities", "Reports & Indices"], "ari": ["Number System", "Percentage, Profit & Interest", "Ratio, Time & Work", "Speed & Distance", "Averages & Mixtures"], "alg": ["Equations & Expressions", "Polynomials & Quadratics", "Sets, Logarithms & Inequalities"], "gm": ["Lines, Angles & Triangles", "Circles & Quadrilaterals", "Mensuration"], "trg": ["Ratios & Identities", "Heights & Distances"], "sts": ["Statistics & Data"]}, "nda": {"alg": ["Sets, Relations & Functions", "Complex Numbers", "Quadratic Equations & Inequalities", "Sequences & Series", "Binomial Theorem", "Permutations & Combinations", "Binary Numbers & Logarithms"], "mat": ["Matrices", "Determinants"], "trg": ["Ratios & Identities", "Inverse Trigonometric Functions", "Properties of Triangles", "Heights & Distances"], "ag": ["Straight Lines", "Circles & Conics", "3D Geometry"], "cal": ["Limits, Continuity & Differentiability", "Differentiation & Applications", "Integration & Area", "Differential Equations"], "vec": ["Vectors"], "sp": ["Statistics", "Probability"], "eng": ["Spotting Errors", "Synonyms & Antonyms", "Reading Comprehension", "Sentence Improvement", "Fill in the Blanks", "Sentence Ordering", "Idioms & Phrases", "Parts of Speech"], "phy": ["Mechanics & Properties of Matter", "Heat & Thermodynamics", "Light & Sound", "Electricity & Magnetism", "Modern Physics"], "chm": ["Physical & Chemical Changes", "Elements, Compounds & Mixtures", "Acids, Bases & Salts", "Everyday Chemistry"], "bio": ["Cell & Life Processes", "Human Body & Health", "Plants & Animals"], "his": ["Ancient India", "Medieval India", "Modern India", "World History"], "geo": ["Physical Geography", "Indian Geography", "World Geography", "Environment & Ecology"], "pol": ["Constitution & Government", "Economy"], "cur": ["National", "International", "Defence & Security", "Sports & Awards"]}}
+{
+"ugc": {
+"tap": [
+"Teaching: Concepts & Levels",
+"Learner Characteristics",
+"Teaching Methods & Support Systems",
+"Evaluation Systems"
+],
+"res": [
+"Research: Meaning, Types & Methods",
+"Steps of Research & Thesis Writing",
+"Research Ethics"
+],
+"com": [
+"Communication: Meaning, Types & Barriers",
+"Mass Media & Society"
+],
+"mra": [
+"Number Series & Coding",
+"Arithmetic"
+],
+"lr": [
+"Arguments & Deduction",
+"Analogies & Venn Diagrams",
+"Indian Logic (Pramanas)"
+],
+"di": [
+"Data Interpretation"
+],
+"ict": [
+"ICT: Terms & Internet",
+"Computers, Software & Digital Initiatives"
+],
+"env": [
+"Development & Environment",
+"Pollution & Natural Resources",
+"Disasters & Environmental Agreements"
+],
+"hes": [
+"Ancient & Modern Higher Learning",
+"Institutions, Policies & Governance",
+"Value Education"
+]
+},
+"kas": {
+"his": [
+"Ancient India",
+"Medieval India",
+"Modern India & Freedom Struggle",
+"Karnataka History",
+"Art & Culture"
+],
+"geo": [
+"Indian Geography",
+"Karnataka Geography",
+"World Geography"
+],
+"env": [
+"Environment & Ecology",
+"Biodiversity & Climate Change"
+],
+"pol": [
+"Constitution & Rights",
+"Union & State Government",
+"Judiciary & Constitutional Bodies",
+"Panchayat Raj & Local Bodies",
+"Governance & Public Administration"
+],
+"eco": [
+"Indian Economy",
+"Karnataka Economy",
+"Money, Banking & Budget",
+"Schemes & Development"
+],
+"sci": [
+"Physics",
+"Chemistry",
+"Biology & Health",
+"Science & Technology"
+],
+"cur": [
+"National",
+"Karnataka",
+"International",
+"Sports",
+"Awards, Books & Persons"
+],
+"apt": [
+"Arithmetic",
+"Reasoning",
+"Data Interpretation",
+"Reading Comprehension"
+]
+},
+"ntpc": {
+"rea": [
+"Analogy & Classification",
+"Series",
+"Coding-Decoding",
+"Blood Relations & Directions",
+"Arrangement & Puzzles",
+"Syllogism & Statements",
+"Mathematical Operations",
+"Non-verbal Reasoning",
+"Miscellaneous Reasoning"
+],
+"qa": [
+"Number System & Simplification",
+"Percentage, Profit & Interest",
+"Ratio, Average & Mixtures",
+"Time, Work, Speed & Distance",
+"Algebra",
+"Geometry",
+"Mensuration",
+"Trigonometry & Heights",
+"Data Interpretation & Statistics"
+],
+"ih": [
+"Ancient India",
+"Medieval India",
+"Modern India",
+"Art & Culture"
+],
+"pol": [
+"Constitution & Rights",
+"Government & Parliament",
+"Judiciary & Constitutional Bodies",
+"Local Government & Governance"
+],
+"geo": [
+"Indian Geography",
+"World & Physical Geography",
+"Environment & Ecology"
+],
+"eco": [
+"Planning, Growth & Budget",
+"Money, Banking & Finance",
+"Agriculture, Industry & Trade",
+"Schemes & Welfare"
+],
+"sci": [
+"Physics",
+"Chemistry",
+"Biology",
+"Science & Technology"
+],
+"cur": [
+"National",
+"International",
+"Sports",
+"Awards, Books & Persons",
+"Static GK & Culture"
+],
+"comp": [
+"Computer Basics & Hardware",
+"Software & Operating Systems",
+"Internet, Networking & Security",
+"MS Office & Applications"
+]
+},
+"cds": {
+"eng": [
+"Spotting Errors",
+"Synonyms & Antonyms",
+"Reading Comprehension",
+"Sentence Improvement",
+"Fill in the Blanks",
+"Sentence Ordering",
+"Idioms & Phrases",
+"Parts of Speech"
+],
+"his": [
+"Ancient India",
+"Medieval India",
+"Modern India",
+"Art & Culture",
+"World History"
+],
+"geo": [
+"Physical Geography",
+"Indian Geography",
+"World Geography",
+"Environment & Ecology"
+],
+"pol": [
+"Constitution & Rights",
+"Union & State Government",
+"Judiciary",
+"Federalism & Local Government",
+"Constitutional & Statutory Bodies"
+],
+"eco": [
+"Growth, Planning & National Income",
+"Money, Banking & Inflation",
+"Public Finance & Taxation",
+"Agriculture, Industry & Trade",
+"Schemes & Welfare"
+],
+"sci": [
+"Physics",
+"Chemistry",
+"Biology",
+"Science & Technology"
+],
+"cur": [
+"National",
+"International",
+"Defence & Security",
+"Sports",
+"Awards & Personalities",
+"Reports & Indices"
+],
+"ari": [
+"Number System",
+"Percentage, Profit & Interest",
+"Ratio, Time & Work",
+"Speed & Distance",
+"Averages & Mixtures"
+],
+"alg": [
+"Equations & Expressions",
+"Polynomials & Quadratics",
+"Sets, Logarithms & Inequalities"
+],
+"gm": [
+"Lines, Angles & Triangles",
+"Circles & Quadrilaterals",
+"Mensuration"
+],
+"trg": [
+"Ratios & Identities",
+"Heights & Distances"
+],
+"sts": [
+"Statistics & Data"
+]
+},
+"nda": {
+"alg": [
+"Sets, Relations & Functions",
+"Complex Numbers",
+"Quadratic Equations & Inequalities",
+"Sequences & Series",
+"Binomial Theorem",
+"Permutations & Combinations",
+"Binary Numbers & Logarithms"
+],
+"mat": [
+"Matrices",
+"Determinants"
+],
+"trg": [
+"Ratios & Identities",
+"Inverse Trigonometric Functions",
+"Properties of Triangles",
+"Heights & Distances"
+],
+"ag": [
+"Straight Lines",
+"Circles & Conics",
+"3D Geometry"
+],
+"cal": [
+"Limits, Continuity & Differentiability",
+"Differentiation & Applications",
+"Integration & Area",
+"Differential Equations"
+],
+"vec": [
+"Vectors"
+],
+"sp": [
+"Statistics",
+"Probability"
+],
+"eng": [
+"Spotting Errors",
+"Synonyms & Antonyms",
+"Reading Comprehension",
+"Sentence Improvement",
+"Fill in the Blanks",
+"Sentence Ordering",
+"Idioms & Phrases",
+"Parts of Speech"
+],
+"phy": [
+"Mechanics & Properties of Matter",
+"Heat & Thermodynamics",
+"Light & Sound",
+"Electricity & Magnetism",
+"Modern Physics"
+],
+"chm": [
+"Physical & Chemical Changes",
+"Elements, Compounds & Mixtures",
+"Acids, Bases & Salts",
+"Everyday Chemistry"
+],
+"bio": [
+"Cell & Life Processes",
+"Human Body & Health",
+"Plants & Animals"
+],
+"his": [
+"Ancient India",
+"Medieval India",
+"Modern India",
+"World History"
+],
+"geo": [
+"Physical Geography",
+"Indian Geography",
+"World Geography",
+"Environment & Ecology"
+],
+"pol": [
+"Constitution & Government",
+"Economy"
+],
+"cur": [
+"National",
+"International",
+"Defence & Security",
+"Sports & Awards"
+]
+},
+"dsssb": {
+"ga": [
+"History & Culture",
+"Polity & Governance",
+"Geography & Environment",
+"Economy",
+"General Science",
+"Current Affairs"
+],
+"rea": [
+"Verbal Reasoning",
+"Non-verbal Reasoning"
+],
+"math": [
+"Arithmetic",
+"Algebra & Geometry",
+"Data Interpretation"
+],
+"eng": [
+"Grammar",
+"Vocabulary",
+"Comprehension & Usage"
+],
+"hin": [
+"Grammar",
+"Vocabulary & Usage",
+"Literature & Comprehension"
+],
+"sci": [
+"Physics",
+"Chemistry"
+]
+},
+"rpfc": {
+"qa": [
+"Number System & Simplification",
+"Percentage & Profit-Loss",
+"Simple & Compound Interest",
+"Ratio, Average & Mixtures",
+"Time, Work, Speed & Distance",
+"Mensuration & Geometry",
+"Algebra & Statistics"
+],
+"rea": [
+"Analogy & Classification",
+"Series",
+"Coding-Decoding",
+"Blood Relations & Directions",
+"Arrangement & Puzzles",
+"Syllogism & Statements",
+"Mathematical Operations",
+"Non-verbal Reasoning",
+"Miscellaneous Reasoning"
+],
+"ih": [
+"Ancient India",
+"Medieval India",
+"Modern India",
+"Art & Culture"
+],
+"pol": [
+"Constitution & Rights",
+"Government & Parliament",
+"Judiciary & Constitutional Bodies",
+"Local Government & Governance"
+],
+"geo": [
+"Indian Geography",
+"World & Physical Geography",
+"Environment & Ecology"
+],
+"eco": [
+"Planning, Growth & Budget",
+"Money, Banking & Finance",
+"Agriculture, Industry & Trade",
+"Schemes & Welfare"
+],
+"sci": [
+"Physics",
+"Chemistry",
+"Biology",
+"Science & Technology"
+],
+"cur": [
+"National",
+"International",
+"Sports",
+"Awards, Books & Persons",
+"Static GK & Culture"
+],
+"comp": [
+"Computer Basics & Hardware",
+"Software & Operating Systems",
+"Internet, Networking & Security",
+"MS Office & Applications"
+]
+},
+"ag2": {
+"ih": [
+"Ancient India",
+"Medieval India",
+"Modern India",
+"Art & Culture"
+],
+"aph": [
+"Ancient Andhra",
+"Medieval Andhra",
+"Modern Andhra",
+"AP Formation & Movements",
+"Andhra Literature & Arts"
+],
+"pol": [
+"Constitution Basics & Preamble",
+"Fundamental Rights & Duties",
+"DPSP",
+"Union Executive",
+"Parliament",
+"State Government",
+"Judiciary",
+"Federalism & Emergency",
+"Local Government",
+"Constitutional & Statutory Bodies",
+"Amendments & Governance",
+"AP Reorganisation Act, 2014"
+],
+"geo": [
+"Physical Geography",
+"Indian Geography",
+"World Geography",
+"AP Geography"
+],
+"soc": [
+"Social Structure",
+"Social Issues",
+"Social Justice & Welfare",
+"Education & Child Development"
+],
+"eco": [
+"Planning & Development",
+"National Income & Growth",
+"Money, Banking & Inflation",
+"Public Finance & Taxation",
+"Agriculture",
+"Industry & Infrastructure",
+"Poverty, Employment & Population",
+"External Sector",
+"Rural Development",
+"AP Economy"
+],
+"sci": [
+"General Science",
+"Space Technology",
+"Defence Technology",
+"Biotechnology & Health",
+"IT & Communication",
+"Energy",
+"Environment & Ecology",
+"Disaster Management"
+],
+"cur": [
+"National",
+"International",
+"Sports",
+"Awards & Personalities",
+"AP Affairs"
+],
+"men": [
+"Numbers & Series",
+"Reasoning",
+"Arithmetic",
+"Data Interpretation & Statistics"
+],
+"gk": [
+"Media & Communication",
+"Days, Books & Organisations",
+"Miscellaneous"
+]
+}
+}

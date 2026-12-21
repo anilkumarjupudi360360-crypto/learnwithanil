@@ -1,0 +1,187 @@
+Q 21 | qa | Percentage & Profit-Loss
+A radio was sold at 10% profit. Had it been sold at 11.5% profit, the profit would have been Rs.15 more. What is the cost price of the radio?
+(1) Rs.950
+(2) Rs.1000
+(3) Rs.1050
+(4) Rs.1100
+= 2
+~ Profit per cent is always counted on the cost price, and the cost price is the same in both cases. The profit rises from 10% to 11.5%, which is a rise of 1.5% of the cost price. This rise is given as Rs.15. So 1.5% of the cost price = 15, and the cost price = 15 × 100 ÷ 1.5 = Rs.1000. Check: 10% of 1000 is Rs.100 and 11.5% of 1000 is Rs.115, and the difference is Rs.15.
+
+Q 22 | qa | Algebra & Statistics
+If the sum of the two numbers is 20 and the difference of their squares is 160, find the difference of the two numbers.
+(1) 5
+(2) 3
+(3) 12
+(4) 8
+= 4
+~ Let the numbers be a and b, with a greater than b. We use the identity a^2 − b^2 = (a + b)(a − b). Here a^2 − b^2 = 160 and a + b = 20, so 160 = 20 × (a − b). This gives a − b = 160 ÷ 20 = 8. Check: the numbers with sum 20 and difference 8 are 14 and 6. Their squares are 196 and 36, and 196 − 36 = 160, which matches the question.
+
+Q 23 | rea | Non-verbal Reasoning
+A piece of paper is folded and a hole is made on it as shown in figures (X), (Y) and (Z). Choose the alternative that closely resembles the unfolded form of figure (Z).
+(1) P
+(2) Q
+(3) R
+(4) S
+= 1
+! img/r29a-23.png
+~ The square sheet is folded twice, once along each diagonal, so the final triangle in figure (Z) has four layers of paper. Two holes are made in it, both close to the right edge, one above the middle and one below the middle. On opening, each hole appears in all four layers, so there must be 2 × 4 = 8 holes, and every side of the square gets two holes that are away from the corners and from the middle point of the side. Figure P shows exactly this. Q also has 8 holes, but they lie at the corners and the middle points. R has only 6 holes and S has only 5.
+
+Q 24 | rea | Analogy & Classification
+Which word will best complete the relationship given below? Pen : Poet :: Needle : ?
+(1) Sewing
+(2) Thread
+(3) Tailor
+(4) Cloth
+= 3
+~ The first pair joins a tool with the person who uses it in his or her work: a poet writes with a pen. In the same way, a needle is the tool used by a tailor, so the missing word is Tailor. Sewing is the work done with the needle, not the person. Thread is another material used together with the needle, and cloth is the thing on which the needle is used. These three are related to the needle, but not in the tool and user way.
+
+Q 25 | rea | Miscellaneous Reasoning
+Study the following information carefully and answer the question given below. The candidate must:
+(i) Be at least a graduate with first class.
+(ii) Be not more than 25 years as on 15 August 2018.
+(iii) Have secured minimum 50% marks in the entrance test.
+(iv) Be fluent in English.
+In case a candidate satisfies all the other criteria EXCEPT (i), but is a post-graduate with minimum 55% marks, his/her case should be referred to the Chairman. In case a candidate satisfies all the other criteria EXCEPT (iii), but has got minimum 45% marks in the entrance test, he/she would be waitlisted.
+Pratap, 24 years old, is a graduate with 75% marks and obtained 60% marks in the entrance test. He is fluent in English.
+(1) The candidate has to be referred to the Chairman
+(2) The candidate has to be admitted
+(3) The candidate has to be waitlisted
+(4) The candidate cannot be admitted
+= 2
+~ Check Pratap against each condition. (i) He is a graduate with 75% marks, which is first class. (ii) He is 24 years old, so he is not above 25 years. (iii) He got 60% in the entrance test, which is more than the minimum of 50%. (iv) He is fluent in English. All four conditions are met, so he has to be admitted. His case would go to the Chairman only if condition (i) failed, and he would be waitlisted only if condition (iii) failed. Neither of these happens here.
+
+Q 26 | qa | Percentage & Profit-Loss
+In an election, 4000 votes were polled. If one of the two candidates got 40% votes, then by how many votes was he defeated?
+(1) 1600
+(2) 1200
+(3) 1000
+(4) 800
+= 4
+~ There are only two candidates, so if one got 40% of the votes, the other got 100% − 40% = 60%. The losing margin is 60% − 40% = 20% of the total votes. 20% of 4000 = 4000 × 20 ÷ 100 = 800 votes. Check with actual numbers: the loser got 40% of 4000 = 1600 votes and the winner got 60% of 4000 = 2400 votes, and 2400 − 1600 = 800. The option 1600 is only the number of votes the loser received, not the margin.
+
+Q 27 | ih | Art & Culture
+Which of the following style of paintings is popular in the state of Odisha?
+(1) Warli
+(2) Kalamezhuthu
+(3) Madhubani
+(4) Pattachitra
+= 4
+~ Pattachitra is the traditional cloth-based scroll painting of Odisha. The word comes from 'patta', meaning cloth, and 'chitra', meaning picture. Its themes are mostly taken from Hindu mythology, especially Lord Jagannath and Krishna, and Raghurajpur village near Puri is famous for it. Warli is the tribal wall painting of Maharashtra, done mainly in white with simple shapes. Kalamezhuthu is the ritual floor drawing of Kerala made with coloured powders. Madhubani, also called Mithila painting, belongs to Bihar.
+
+Q 28 | qa | Ratio, Average & Mixtures
+The sum of two numbers is 40 and their difference is 4. Find the ratio of the two numbers.
+(1) 11 : 18
+(2) 21 : 19
+(3) 11 : 9
+(4) 22 : 9
+= 3
+~ When the sum and the difference of two numbers are known, the larger number = (sum + difference) ÷ 2 and the smaller number = (sum − difference) ÷ 2. The larger number = (40 + 4) ÷ 2 = 22, and the smaller number = (40 − 4) ÷ 2 = 18. Their ratio is 22 : 18, and dividing both by 2 gives 11 : 9. Check: 22 + 18 = 40 and 22 − 18 = 4. The ratio 21 : 19 is wrong because the numbers 21 and 19 differ by 2, not 4.
+
+Q 29 | qa | Mensuration & Geometry
+A courtyard 25 m long and 16 m broad is to be paved with bricks of dimensions 20 cm by 10 cm. Find the total number of bricks required.
+(1) 20000
+(2) 18000
+(3) 26000
+(4) 25000
+= 1
+~ The number of bricks = area of the courtyard ÷ area of one brick, with both areas in the same unit. Change metres into centimetres: 25 m = 2500 cm and 16 m = 1600 cm. The area of the courtyard = 2500 × 1600 = 4000000 square cm. The area covered by one brick = 20 × 10 = 200 square cm. So the number of bricks = 4000000 ÷ 200 = 20000. In metres it is the same: 400 square m ÷ 0.02 square m = 20000.
+
+Q 30 | rea | Non-verbal Reasoning
+Choose from the alternatives the figure that best completes the pattern given below.
+(1) Figure 1
+(2) Figure 2
+(3) Figure 3
+(4) Figure 4
+= 3
+! img/r29a-30.png
+~ The full pattern is a hexagon, and its lower half repeats the upper half after a half turn. In the upper half, a long slanting line runs from the top left corner to the right corner. So in the lower half a similar line must run from the left corner to the bottom right corner. The end part of this line is already seen in the given piece, where it meets the left side of the piece above its bottom corner. The missing part must therefore have a line from its top left corner that reaches the right side a little above the bottom, along with one upright line and one slanting line meeting at the bottom left corner. Only figure 3 has all these. In figure 4 the line goes to the bottom corner itself, so it does not join.
+
+Q 31 | rea | Series
+Complete the series. 1, 6, 13, 22, 33, (…)
+(1) 46
+(2) 45
+(3) 47
+(4) 44
+= 1
+~ Look at the differences between the terms: 6 − 1 = 5, 13 − 6 = 7, 22 − 13 = 9 and 33 − 22 = 11. The differences are odd numbers that go up by 2 each time, so the next difference is 13. The next term = 33 + 13 = 46. The series can also be seen as squares minus 3: 2^2 − 3 = 1, 3^2 − 3 = 6, 4^2 − 3 = 13, 5^2 − 3 = 22, 6^2 − 3 = 33 and 7^2 − 3 = 46. Both ways give 46.
+
+Q 32 | cur | Static GK & Culture
+In which of the following cities is Victoria Memorial located?
+(1) Kolkata
+(2) Chennai
+(3) Mumbai
+(4) Bengaluru
+= 1
+~ The Victoria Memorial is in Kolkata, West Bengal. It is a large white marble building raised in memory of Queen Victoria, who died in 1901. The idea came from Lord Curzon, the Viceroy at that time, and the building was opened to the public in 1921. It is now a museum with paintings, documents and objects of the British period. Do not confuse it with the old Victoria Terminus of Mumbai, which is a railway station now called Chhatrapati Shivaji Maharaj Terminus.
+
+Q 33 | qa | Ratio, Average & Mixtures
+The batting average for 40 innings of a cricket player is 50 runs. His highest score exceeds his lowest score by 172 runs. If these two innings are excluded, the average of the remaining 38 innings is 48 runs. Find the highest score of the player.
+(1) 174 runs
+(2) 165 runs
+(3) 170 runs
+(4) 172 runs
+= 1
+~ Total runs in 40 innings = 40 × 50 = 2000. Total runs in the remaining 38 innings = 38 × 48 = 1824. So the highest and the lowest scores together = 2000 − 1824 = 176 runs. The difference between these two scores is given as 172 runs. Highest score = (176 + 172) ÷ 2 = 348 ÷ 2 = 174 runs, and the lowest score = 176 − 174 = 2 runs. Check: 174 − 2 = 172, as given. The option 172 is only the difference, not the highest score.
+
+Q 34 | eco | Planning, Growth & Budget
+Which of the following is NOT an indirect tax?
+(1) Custom Duty
+(2) Corporation Tax
+(3) Excise Duty
+(4) Service Tax
+= 2
+~ Corporation tax is a direct tax. It is charged on the profits of companies, and the company that has to pay it cannot shift the burden to someone else. An indirect tax is put on goods or services: the seller pays it to the government but recovers it from the buyer through the price. Customs duty on imports and exports, excise duty on goods produced in the country and service tax on services are all of this kind. Service tax and most of the central excise duties were merged into the Goods and Services Tax from 1 July 2017.
+
+Q 35 | cur | Sports
+Which Indian shooter bagged the gold medal in the 50 m pistol event at the 2018 ISSF World Championship in South Korea?
+(1) Gurnihal Singh Garcha
+(2) Gurpreet Singh
+(3) Ankur Mittal
+(4) Om Prakash Mitharval
+= 4
+~ Om Prakash Mitharval won the gold medal in the men's 50 m pistol event at the ISSF World Championship held at Changwon, South Korea, in September 2018. Earlier in the same year he had won bronze medals in the 10 m air pistol and the 50 m pistol at the Gold Coast Commonwealth Games. Ankur Mittal also won a gold medal at Changwon, but in double trap, which is a shotgun event. Gurnihal Singh Garcha is a skeet shooter, also a shotgun event. Gurpreet Singh is a pistol shooter, but he did not win this event.
+
+Q 36 | qa | Ratio, Average & Mixtures
+The average of 7 consecutive numbers is 20. Find the largest of these numbers.
+(1) 22
+(2) 23
+(3) 20
+(4) 24
+= 2
+~ For an odd count of consecutive numbers, the average is always the middle number. With 7 numbers, the middle one is the 4th, so the 4th number is 20. The largest is the 7th number, which is 3 places after the 4th. So the largest number = 20 + 3 = 23. Check: the numbers are 17, 18, 19, 20, 21, 22 and 23. Their sum is 140, and 140 ÷ 7 = 20, which matches the given average.
+
+Q 37 | pol | Constitution & Rights
+Which of the following Articles of our Constitution relates to the proclamation to be issued by the President in case of failure of constitutional machinery in a state?
+(1) Article 312
+(2) Article 249
+(3) Article 352
+(4) Article 356
+= 4
+~ Under Article 356, the President can issue a proclamation when the government of a state cannot be carried on according to the Constitution. This is commonly called President's Rule. The proclamation must be approved by both Houses of Parliament within two months. Article 352 deals with a National Emergency on the ground of war, external aggression or armed rebellion. Article 312 is about the creation of All-India Services. Article 249 lets Parliament make laws on a State List subject in the national interest when the Rajya Sabha passes a resolution for it.
+
+Q 38 | pol | Government & Parliament
+One-third of Rajya Sabha members retire after every-
+(1) 1 year
+(2) 2 years
+(3) 6 years
+(4) 5 years
+= 2
+~ The Rajya Sabha is a permanent House and is never dissolved. Under Article 83(1) of the Constitution, as nearly as possible one-third of its members retire at the end of every second year, and elections are held to fill those seats. So the answer is 2 years. Six years is the full term of one member of the Rajya Sabha, and in these six years the three groups retire one after another. Five years is the normal term of the Lok Sabha, not of the Rajya Sabha.
+
+Q 39 | qa | Time, Work, Speed & Distance
+The distance between two bus stops, A and B, is 185 km. If a bus takes 2 hours to travel the first 85 km, how long will the bus take to travel the final 100 km in order to average 50 km/hr for the entire trip?
+(1) 94 minutes
+(2) 102 minutes
+(3) 60 minutes
+(4) 75 minutes
+= 2
+~ Average speed = total distance ÷ total time. To average 50 km/hr over 185 km, the total time must be 185 ÷ 50 = 3.7 hours. In minutes this is 3.7 × 60 = 222 minutes. The bus has already used 2 hours, that is 120 minutes, for the first 85 km. So the time left for the final 100 km = 222 − 120 = 102 minutes. Check: 85 km + 100 km = 185 km in 222 minutes, and 185 ÷ 222 × 60 = 50 km/hr.
+
+Q 40 | qa | Percentage & Profit-Loss
+Find the single discount which is equivalent to two successive discounts of 20% and 15%.
+(1) 32%
+(2) 17%
+(3) 17.5%
+(4) 35%
+= 1
+~ Let the marked price be Rs.100. After the first discount of 20%, the price becomes Rs.80. The second discount of 15% is taken on Rs.80, not on Rs.100, so it is 80 × 15 ÷ 100 = Rs.12. The final price is 80 − 12 = Rs.68. The total discount is 100 − 68 = Rs.32 on Rs.100, that is 32%. By formula: 20 + 15 − (20 × 15) ÷ 100 = 35 − 3 = 32%. Simply adding the two discounts gives 35%, which is wrong because the second one acts on a smaller price.

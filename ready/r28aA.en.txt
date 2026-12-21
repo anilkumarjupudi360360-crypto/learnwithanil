@@ -1,0 +1,183 @@
+Q 1 | rea | Coding-Decoding
+In a certain code 'GUEST' is written as 53@&2 and 'MEAN' is written as 6@4#. How is 'SAME' written in that code?
+(1) 4&6@
+(2) &46@
+(3) &36@
+(4) 5&6@
+= 2
+~ Each letter has its own fixed symbol, so match the words letter by letter. From GUEST = 53@&2 we get G = 5, U = 3, E = @, S = & and T = 2. From MEAN = 6@4# we get M = 6, E = @, A = 4 and N = #. The letter E is @ in both words, which confirms the pattern. Now write SAME: S = &, A = 4, M = 6, E = @, which gives &46@. The first option starts with the symbol of A, the third uses 3 (the symbol of U) in place of A, and the fourth starts with 5, the symbol of G.
+
+Q 2 | pol | Constitution & Rights
+Who is considered as the architect of the Indian Constitution?
+(1) B.R. Ambedkar
+(2) Jawaharlal Nehru
+(3) Mahatma Gandhi
+(4) B.N. Rao
+= 1
+~ Dr. B.R. Ambedkar was the Chairman of the Drafting Committee of the Constituent Assembly, set up on 29 August 1947. He guided the draft through the Assembly and answered the members' objections, so he is called the architect or father of the Indian Constitution. Jawaharlal Nehru moved the Objectives Resolution in December 1946, on which the Preamble is based. B.N. Rau was the Constitutional Adviser who prepared the first draft for the committee. Mahatma Gandhi was not a member of the Constituent Assembly. The Constitution was adopted on 26 November 1949 and came into force on 26 January 1950.
+
+Q 3 | cur | International
+Who is the present President of Pakistan?
+(1) None of the options
+(2) Arif Alvi
+(3) Pervez Musharraf
+(4) Syed Youssuf Raza Gillani
+= 2
+~ When this paper was held in March 2019, the President of Pakistan was Arif Alvi of the Pakistan Tehreek-e-Insaf party. He took office on 9 September 2018, following Mamnoon Hussain. Pervez Musharraf was an army chief who ruled as President from 2001 to 2008. Yousaf Raza Gillani was a Prime Minister of Pakistan, from 2008 to 2012, not a President. Students should note that the office has changed since the exam: Asif Ali Zardari became President in March 2024 for a second time. For this paper, Arif Alvi is the correct answer.
+
+Q 4 | pol | Government & Parliament
+The elections for Lok Sabha are held every _______ years.
+(1) Five
+(2) Six
+(3) Four
+(4) Three
+= 1
+~ Under Article 83(2) of the Constitution, the Lok Sabha continues for five years from the date of its first meeting, unless it is dissolved earlier. So general elections are normally held every five years. During a national emergency Parliament can extend this term by law, by not more than one year at a time. Six years is the term of a Rajya Sabha member; the Rajya Sabha is a permanent House, and about one-third of its members retire every second year. Four and three years are not the term of either House of Parliament.
+
+Q 5 | qa | Ratio, Average & Mixtures
+The average age of the students in a class was 15 years. When 5 new students, whose average age was 12 years 6 months were admitted, the average age of the class got reduced by 6 months. Find the number of students in the class originally.
+(1) 18
+(2) 24
+(3) 22
+(4) 20
+= 4
+~ Let the class have n students at first. Their total age is 15n. The 5 new students have a total age of 5 × 12.5 = 62.5 years. The new average is 15 − 0.5 = 14.5 years for n + 5 students. So 15n + 62.5 = 14.5(n + 5) = 14.5n + 72.5. This gives 0.5n = 10, so n = 20. Check: 20 × 15 = 300, and 300 + 62.5 = 362.5; dividing by 25 gives 14.5, which is right. A quick way: each new student is 2 years below the new average, a total of 10 years, and each old student gives up half a year, so 10 ÷ 0.5 = 20.
+
+Q 6 | qa | Algebra & Statistics
+If the sum and the difference of two numbers are 20 and 8 respectively, then find the difference of their squares.
+(1) 160
+(2) 28
+(3) 12
+(4) 180
+= 1
+~ Use the identity a^2 − b^2 = (a + b)(a − b). Here a + b = 20 and a − b = 8, so the difference of the squares is 20 × 8 = 160. You can check it by finding the numbers: a = (20 + 8)/2 = 14 and b = (20 − 8)/2 = 6. Then 14^2 − 6^2 = 196 − 36 = 160. The option 28 comes from adding 20 and 8, and 12 comes from subtracting them, but the identity needs the two values to be multiplied.
+
+Q 7 | rea | Arrangement & Puzzles
+Read the following information carefully and answer the question given below. In a school, there are five teachers. Arun and Bala are teaching History and English, Viru and Bala are teaching English and Geology. Vinay and Arun are teaching Maths and History. Mani and Bala are teaching Physics and Chemistry. Which of the following teachers is teaching both Geology and History?
+(1) None of the options
+(2) Arun and Viru
+(3) Vinay and Viru
+(4) Vinay and Arun
+= 1
+~ List the subjects of each teacher. Arun: History, English, Maths. Bala: History, English, Geology, Physics, Chemistry. Viru: English, Geology. Vinay: Maths, History. Mani: Physics, Chemistry. Geology is taught only by Viru and Bala, and History is taught by Arun, Bala and Vinay. The only teacher in both lists is Bala. Bala's name is not in any of the pairs given: Arun and Vinay do not teach Geology, and Viru does not teach History. So the answer is 'None of the options'.
+
+Q 8 | qa | Mensuration & Geometry
+The area of a rectangular field is 460 m². If the length is 15% more than the breadth, what is the breadth of a rectangular field?
+(1) 34.5 m
+(2) 20 m
+(3) 15 m
+(4) 26 m
+= 2
+~ Let the breadth be b metres. The length is 15% more, so length = 1.15b. Area = length × breadth = 1.15b × b = 1.15b^2. Therefore 1.15b^2 = 460, so b^2 = 460 ÷ 1.15 = 400 and b = 20 m. Check: the length is 1.15 × 20 = 23 m, and 23 × 20 = 460 m², which matches the given area. With 15 m the area would be only 17.25 × 15 = 258.75 m², and with 26 m it would be 29.9 × 26 = 777.4 m², so those options do not fit.
+
+Q 9 | rea | Series
+Find the wrong number in the given series. 0, 1, 3, 6, 10, 15, 21, 28, 37, 45
+(1) 37
+(2) 10
+(3) 45
+(4) 0
+= 1
+~ Look at the differences between neighbouring terms. From 0 to 1 the difference is 1, then 2, 3, 4, 5, 6 and 7, which brings us to 28. The next difference must be 8, so the next term should be 28 + 8 = 36, not 37. After that the difference is 9, and 36 + 9 = 45, which is the last term printed. So only 37 breaks the pattern. These are the triangular numbers, given by n(n + 1)/2: for n = 8 the value is 8 × 9/2 = 36. The terms 0, 10 and 45 are all correct.
+
+Q 10 | eco | Planning, Growth & Budget
+What is the full form of GDP?
+(1) Global Domestic Product
+(2) Gross Domestic Product
+(3) Global Development Project
+(4) Gross Depository Product
+= 2
+~ GDP stands for Gross Domestic Product. It is the total money value of all final goods and services produced within the borders of a country during a given period, usually a year or a quarter. 'Gross' means that the wear and tear of machines (depreciation) has not been subtracted, and 'domestic' means production inside the country, whoever owns it. Only final goods are counted, so that nothing is counted twice. In India, GDP figures are released by the National Statistical Office. The other three options are made-up expansions and are not used in economics.
+
+Q 11 | cur | Awards, Books & Persons
+Dada Saheb Phalke Award is associated with-
+(1) Music
+(2) Peace
+(3) Films
+(4) Literature
+= 3
+~ The Dadasaheb Phalke Award is India's highest honour in the field of cinema. The Government of India gives it for outstanding contribution to the growth and development of Indian cinema, and it is presented along with the National Film Awards. It is named after Dhundiraj Govind Phalke, who made India's first full-length feature film, Raja Harishchandra, in 1913 and is called the father of Indian cinema. The first award, for 1969, went to the actress Devika Rani. For literature the well-known awards are the Jnanpith and the Sahitya Akademi awards, and for music the Sangeet Natak Akademi award.
+
+Q 12 | sci | Chemistry
+_______ is also called as quick silver.
+(1) Copper
+(2) Mercury
+(3) Zinc
+(4) Aluminium
+= 2
+~ Mercury is called quicksilver because it is shiny like silver and flows quickly as a liquid; the old word 'quick' meant living or moving. Its symbol is Hg, from the Latin word hydrargyrum, meaning 'liquid silver', and its atomic number is 80. It is the only metal that is liquid at ordinary room temperature. Its main ore is cinnabar (mercury sulphide), and it has been used in thermometers and barometers. Copper (Cu), zinc (Zn) and aluminium (Al) are all solid at room temperature, so the name does not fit them.
+
+Q 13 | ih | Ancient India
+Who was the founder of Buddhism?
+(1) Brahma
+(2) Mahavira
+(3) Gautama Buddha
+(4) Dalai Lama
+= 3
+~ Buddhism was founded by Gautama Buddha, whose childhood name was Siddhartha. He was born at Lumbini in the Shakya clan, gained enlightenment under a tree at Bodh Gaya, and gave his first sermon at Sarnath. He taught the Four Noble Truths and the Eightfold Path, and passed away at Kushinagar. Mahavira was the 24th Tirthankara of Jainism and lived at about the same time. Brahma is the creator god in Hindu belief, not the founder of a religion. Dalai Lama is the title of a leading teacher of Tibetan Buddhism, which came many centuries later.
+
+Q 14 | cur | Static GK & Culture
+In which state is Asia's largest tulip garden located?
+(1) Uttarakhand
+(2) Assam
+(3) Jammu and Kashmir
+(4) Sikkim
+= 3
+~ Asia's largest tulip garden is the Indira Gandhi Memorial Tulip Garden in Srinagar, Jammu and Kashmir. It lies at the foot of the Zabarwan hills near Dal Lake and was opened to visitors in 2007. Lakhs of tulips of many colours bloom there in spring, around March and April, when the Tulip Festival is held. When this paper was held in March 2019, Jammu and Kashmir was a state; since 31 October 2019 it has been a union territory. Uttarakhand, Assam and Sikkim are hill or north-eastern states known for other gardens and parks, but not for this one.
+
+Q 15 | rea | Syllogism & Statements
+In this question, a statement is given followed by two conclusions. Choose the conclusion(s) which best fit(s) logically.
+Statement: The schools admit the child at the age of 6 and above.
+Conclusions:
+I. The schools do not admit children after seven years of age.
+II. At that age, the child reaches appropriate level of development and is ready to learn.
+(1) Both conclusions I and II follow
+(2) Only conclusion I follows
+(3) Only conclusion II follows
+(4) Neither conclusion I nor II follows
+= 3
+~ The statement says that schools admit a child at the age of 6 and above. The words 'and above' mean there is a lower limit but no upper limit, so a child older than seven can also be admitted. Conclusion I says the opposite, so it does not follow. Conclusion II gives the sensible reason behind such a rule: schools fix 6 years as the starting age because by then a child has developed enough to learn in a class. It fits the statement logically. So only conclusion II follows.
+
+Q 16 | qa | Algebra & Statistics
+If the sum of a number and its square is 182, find the positive value of the number.
+(1) 28
+(2) 15
+(3) 13
+(4) 26
+= 3
+~ Let the number be x. Then x + x^2 = 182, that is x^2 + x − 182 = 0. We need two numbers whose product is 182 and whose difference is 1: these are 14 and 13. So (x + 14)(x − 13) = 0, which gives x = −14 or x = 13. The positive value is 13. Check: 13 + 13^2 = 13 + 169 = 182. In the exam you can also test the options: 15 + 225 = 240, 26 + 676 = 702 and 28 + 784 = 812 are all too large.
+
+Q 17 | ih | Modern India
+When was the 'Quit India Movement' started by Gandhi?
+(1) 1942
+(2) 1945
+(3) 1943
+(4) 1944
+= 1
+~ The Quit India Movement was started in August 1942. The All India Congress Committee passed the Quit India resolution at the Gowalia Tank ground in Bombay on 8 August 1942, and Gandhiji gave the call 'Do or Die' there. The next morning Gandhiji and the other main Congress leaders were arrested, and people carried on the movement on their own across the country. It came after the failure of the Cripps Mission earlier in the same year. 9 August is remembered as August Kranti Day. The years 1943, 1944 and 1945 are all later than the start of the movement.
+
+Q 18 | rea | Analogy & Classification
+Find the ODD one out.
+(1) QSW
+(2) PRU
+(3) JLP
+(4) HJN
+= 2
+~ Look at the gaps between the letters, using their positions in the alphabet. QSW: Q (17), S (19), W (23), so the gaps are +2 and +4. JLP: J (10), L (12), P (16), gaps +2 and +4. HJN: H (8), J (10), N (14), gaps +2 and +4. PRU: P (16), R (18), U (21), gaps +2 and +3. Three groups follow the rule +2, +4 and only PRU breaks it. To follow the rule it would have to be PRV. So PRU is the odd one out.
+
+Q 19 | qa | Percentage & Profit-Loss
+A trader marks his goods at 30% above the cost price and allows a discount of 20%. What is his gain per cent?
+(1) 2%
+(2) 5%
+(3) 4%
+(4) 6%
+= 3
+~ Take the cost price as Rs. 100. The marked price is 30% more, so it is Rs. 130. The discount is 20% of the marked price, that is 20% of 130 = Rs. 26. The selling price is 130 − 26 = Rs. 104. The gain is 104 − 100 = Rs. 4 on a cost of Rs. 100, so the gain is 4%. By the short formula, net change = 30 − 20 − (30 × 20)/100 = 10 − 6 = 4%. The common mistake is to subtract 20 from 30 and expect 10%; the discount is taken on the marked price, not on the cost price.
+
+Q 20 | eco | Agriculture, Industry & Trade
+According to Reserve Bank of India (RBI) annual data, which of the following countries accounted for the largest source of Foreign Direct Investment (FDI) into India in FY18?
+(1) Mauritius
+(2) Singapore
+(3) Netherlands
+(4) France
+= 1
+~ In the RBI's annual data for 2017-18 (FY18), Mauritius was the largest source of foreign direct investment into India, with about 13.4 billion US dollars. Singapore came second with about 9.3 billion dollars, and the Netherlands was well behind these two. France sent a much smaller amount. Much of the money that came through Mauritius belonged to companies of other countries that used the island because of its tax treaty with India. This treaty was changed in 2016. The order can change from year to year: in 2018-19 Singapore moved ahead of Mauritius.

@@ -1,0 +1,201 @@
+Q 1 | qa | Time, Work, Speed & Distance
+A train travelling at a speed of 90 km/hr crossed a pole in 10 seconds. Find the length of the train.
+(1) 200 m
+(2) 250 m
+(3) 340 m
+(4) 150 m
+= 2
+~ A pole has almost no length, so while passing it the train covers a distance equal to its own length. First change the speed into metres per second: 90 km/hr = 90 × 5/18 = 25 m/s. Distance covered in 10 seconds = speed × time = 25 × 10 = 250 m. So the train is 250 m long. A 200 m train would need only 8 seconds and a 150 m train only 6 seconds at this speed.
+
+Q 2 | qa | Number System & Simplification
+Evaluate: 7.5 × 7.5 + 37.5 + 2.5 × 2.5
+(1) 60
+(2) 80
+(3) 100
+(4) 30
+= 3
+~ Look for the identity (a + b)^2 = a^2 + 2ab + b^2. Take a = 7.5 and b = 2.5. Then 2ab = 2 × 7.5 × 2.5 = 37.5, which is exactly the middle term. So the expression is (7.5 + 2.5)^2 = 10^2 = 100. Direct check: 7.5 × 7.5 = 56.25 and 2.5 × 2.5 = 6.25, and 56.25 + 37.5 + 6.25 = 100. The answer is 100.
+
+Q 3 | qa | Ratio, Average & Mixtures
+A sum was divided between two friends: Pooja and Roja in the ratio of 5 : 11. If Roja gets Rs.1350 more than Pooja, find the sum they shared.
+(1) Rs.4000
+(2) Rs.3600
+(3) Rs.3300
+(4) Rs.3400
+= 2
+~ Let Pooja get 5 parts and Roja 11 parts. The difference is 11 − 5 = 6 parts, and this is given as Rs.1350. So one part = 1350 ÷ 6 = Rs.225. The whole sum has 5 + 11 = 16 parts, so it is 16 × 225 = Rs.3600. Check: Pooja gets 5 × 225 = Rs.1125 and Roja gets 11 × 225 = Rs.2475; the difference is Rs.1350 and the total is Rs.3600.
+
+Q 4 | rea | Syllogism & Statements
+In this question, a statement is given followed by two conclusions. Choose the conclusion(s) which best fit(s) logically.
+Statement: S = Q < B ≥ K ≤ W
+Conclusions:
+I. W > K
+II. S < B
+(1) Only conclusion I follows
+(2) Only conclusion II follows
+(3) Both conclusions I and II follow
+(4) Either conclusion I or II follows
+= 2
+~ Conclusion I: the statement gives K ≤ W, that is, W is greater than K or equal to K. Since they may be equal, W > K is not certain, so conclusion I does not follow. Conclusion II: S = Q and Q < B, so S must be less than B. This is always true, so conclusion II follows. Hence only conclusion II follows. 'Either I or II' is not right because II is definitely true by itself.
+
+Q 5 | qa | Algebra & Statistics
+The sum of two numbers is 37. If their product is 336, then find the difference between the two numbers.
+(1) 11
+(2) 5
+(3) 9
+(4) 6
+= 2
+~ Use the identity (a − b)^2 = (a + b)^2 − 4ab. Here a + b = 37 and ab = 336. So (a − b)^2 = 37^2 − 4 × 336 = 1369 − 1344 = 25, and a − b = 5. Check: the numbers are (37 + 5)/2 = 21 and (37 − 5)/2 = 16. Their sum is 37 and their product is 21 × 16 = 336. So the difference is 5.
+
+Q 6 | ih | Art & Culture
+In which of the following cities is Charminar located?
+(1) Delhi
+(2) Bengaluru
+(3) Kolkata
+(4) Hyderabad
+= 4
+~ Charminar stands in the old city of Hyderabad, the capital of Telangana. It was built in 1591 by Muhammad Quli Qutb Shah, the fifth ruler of the Qutb Shahi dynasty, who founded the city of Hyderabad. The name means 'four minarets', because a tall minaret rises at each of its four corners. Delhi is known for the Qutub Minar and the Red Fort, Kolkata for the Victoria Memorial and Bengaluru for the Vidhana Soudha.
+
+Q 7 | rea | Arrangement & Puzzles
+Read the following information carefully and answer the question given below. Seven managers—Shukla, Mishra, Suresh, Kumar, Raja, Joshi and Naren are to conduct interviews simultaneously, either alone or in pairs at four different locations—Surat, Chandigarh, Delhi and Lucknow. Only one wants to travel by rail, two prefer travelling by car and the rest travel by air.
+i) Shukla is going to Lucknow but neither by car nor by air.
+ii) Mishra prefers to travel by car.
+iii) Neither Joshi nor Naren is going to Delhi.
+iv) Only those going to Surat travel by road.
+v) Kumar will assist his friend Mishra.
+vi) The two managers who go to Delhi travel by air.
+Who among the following go to Delhi?
+(1) Data inadequate
+(2) Raja and Suresh
+(3) Kumar and Joshi
+(4) Mishra and Kumar
+= 2
+~ Shukla goes to Lucknow neither by car nor by air, so he goes by rail, and he is the only one by rail. Mishra goes by car and Kumar goes with him, so these two are the car travellers, and by (iv) they go to Surat. The remaining four, Suresh, Raja, Joshi and Naren, travel by air to Delhi and Chandigarh, two to each place. Joshi and Naren are not going to Delhi, so they go to Chandigarh. Therefore Raja and Suresh go to Delhi.
+
+Q 8 | ih | Modern India
+Where was Mahatma Gandhi born?
+(1) Surat
+(2) None of the options
+(3) Porbandar
+(4) Ahmedabad
+= 3
+~ Mahatma Gandhi (Mohandas Karamchand Gandhi) was born on 2 October 1869 at Porbandar, a coastal town in the Kathiawar region of present-day Gujarat. His father Karamchand Gandhi was the diwan of Porbandar state. Ahmedabad is linked with him because he set up the Sabarmati Ashram there, and Dandi, where the Salt March of 1930 ended, is near Surat district, but he was not born in either city. His birthday is kept as Gandhi Jayanti.
+
+Q 9 | pol | Constitution & Rights
+In India, the concept of single citizenship is adopted from-
+(1) United Kingdom
+(2) Canada
+(3) USA
+(4) France
+= 1
+~ The idea of single citizenship in the Indian Constitution is taken from the United Kingdom. Every Indian is a citizen of India only; there is no separate citizenship of a state. Other features taken from Britain are parliamentary government, the rule of law and the cabinet system. The USA has double citizenship, of the country and of the state; from it India took fundamental rights and judicial review. From Canada came a federation with a strong centre, and from France the ideals of liberty, equality and fraternity.
+
+Q 10 | qa | Number System & Simplification
+If 54.k3 + 543 + 5.43 = 603.26, find the value of 'k'.
+(1) 9
+(2) 8
+(3) 5
+(4) 6
+= 2
+~ Add the two known numbers first: 543 + 5.43 = 548.43. Now take this away from the total: 603.26 − 548.43 = 54.83. So 54.k3 = 54.83, which means k, the digit in the tenths place, is 8. Check: 54.83 + 543 + 5.43 = 603.26, which matches the given total. With k = 9 the total would be 603.36, and with k = 6 it would be 603.06, so the other values do not fit.
+
+Q 11 | qa | Simple & Compound Interest
+A certain sum of money is invested at 5% Compound Interest, compounded annually, for 2 years. If the computed interest is Rs.1640, then find the principal.
+(1) Rs.13000
+(2) Rs.10000
+(3) Rs.16000
+(4) Rs.17762
+= 3
+~ Compound interest = P[(1 + r/100)^2 − 1]. With r = 5, (1 + 5/100)^2 = (21/20)^2 = 441/400. So the interest = P × (441/400 − 1) = P × 41/400. This equals 1640, so P = 1640 × 400/41 = 40 × 400 = Rs.16000. Check: interest in the first year = 5% of 16000 = Rs.800; in the second year = 5% of 16800 = Rs.840; total = Rs.1640, as given.
+
+Q 12 | rea | Non-verbal Reasoning
+Group the given figures into three classes using each figure only once.
+(1) 1, 3; 2, 4; 5, 6
+(2) 1, 3; 4, 6; 2, 5
+(3) 1, 6; 2, 4; 5, 3
+(4) None of these
+= 2
+! img/r29a-12.png
+~ Look at what each figure is made of. Figures 4 and 6 are the only ones made of curved lines: 4 has four arcs and 6 has four circles, so they form one pair. Figures 2 and 5 are made of straight lines that cross at a centre point, with arms going out from that centre, so they form the second pair. Figures 1 and 3 are left; both have a closed four-sided outline with slanting lines and no centre point. So the groups are 1, 3; 4, 6; 2, 5.
+
+Q 13 | cur | Sports
+In which game is the term 'Putting' used?
+(1) Chess
+(2) Billiards
+(3) Golf
+(4) Hockey
+= 3
+~ 'Putting' is a term of golf. A putt is a gentle stroke that makes the ball roll along the green, the smooth area of short grass around the hole, so that it drops into the hole. The club used for it is called a putter. Other golf terms are tee, bogey, birdie, eagle, caddie and bunker. Chess has terms like checkmate and castling, billiards has cue and cannon, and hockey has penalty corner, dribble and scoop.
+
+Q 14 | rea | Blood Relations & Directions
+A man, introducing a girl in a party said, "She is the wife of only son of my mother." How is the man related to the girl?
+(1) Grandfather
+(2) Father-in-law
+(3) Husband
+(4) Father
+= 3
+~ Break the sentence from the end. 'My mother' is the mother of the man who is speaking. 'Only son of my mother' must be the man himself, because he is a son of his mother and she has only one son. So the girl is 'the wife of' the man himself. Therefore the man is her husband. The words 'only son' are the clue: if there were other sons, the girl could have been the wife of his brother.
+
+Q 15 | sci | Biology
+How much water can a camel store in its hump?
+(1) It does not store water at all
+(2) 5 litres
+(3) 2 litres
+(4) 10 litres
+= 1
+~ A camel's hump does not hold water; it is a store of fat. When food is scarce in the desert, the camel uses this fat for energy, and the hump becomes smaller and may lean to one side. The camel manages with little water in other ways: it can drink a very large amount at one time, passes little urine, gives out dry dung and sweats very little. So 2, 5 and 10 litres are all wrong; it stores no water in the hump.
+
+Q 16 | rea | Analogy & Classification
+Which word will best complete the relationship given below?
+Tea : Leaf :: Coffee : ?
+(1) Plant
+(2) Flower
+(3) Seed
+(4) Root
+= 3
+~ The relation is between a drink and the part of the plant from which it is made. Tea is made from the leaves of the tea plant. In the same way, coffee is made from the seeds of the coffee plant, which are roasted and ground; we call them coffee beans. The flower and the root of the coffee plant are not used for the drink, and 'plant' is the whole, not the part that is used. So the answer is Seed.
+
+Q 17 | rea | Blood Relations & Directions
+There are seven persons—T, U, V, W, X, Y and Z. T and U are a married couple, T being the male member. W is the only son of V, who is the brother of T. X is the sister of W. U is the daughter-in-law of Z, whose husband is Y. How many female persons are there in the group?
+(1) 4
+(2) 5
+(3) 3
+(4) 6
+= 3
+~ T is male and U is his wife, so U is female. V is the brother of T, so V is male. W is the only son of V, so W is male. X is the sister of W, so X is female. U is the daughter-in-law of Z, and Z's husband is Y, so Z is female and Y is male; they are the parents of T and V. The females are U, X and Z, which is 3. The males are T, V, W and Y, which is 4, and the total is 7.
+
+Q 18 | rea | Analogy & Classification
+Which word will best complete the relationship given below?
+Eye : See :: Ear : ?
+(1) Hear
+(2) Ring
+(3) Sound
+(4) Smell
+= 1
+~ The relation is between a sense organ and the work it does. We see with the eye; in the same way we hear with the ear. So the missing word is Hear. 'Sound' is the thing that we hear, not the action of the ear, just as 'light' would not fit in place of 'see'. 'Smell' is the work of the nose, and a 'ring' is only an ornament, so these do not match the pattern.
+
+Q 19 | rea | Syllogism & Statements
+In this question, three statements are given followed by three conclusions. Choose the conclusion(s) which best fit(s) logically.
+Statements:
+1) Some books are covers.
+2) No cover is paper.
+3) All pages are papers.
+Conclusions:
+I. No page is cover.
+II. Some books are not papers.
+III. Some pages are books.
+(1) Only conclusion I follows
+(2) All the conclusions follow
+(3) Only conclusions I and II follow
+(4) Only conclusion III follows
+= 3
+~ Conclusion I: all pages are inside papers, and no cover is a paper, so no page can be a cover. It follows. Conclusion II: some books are covers, and those covers are not papers, so those books are certainly not papers. It follows. Conclusion III: pages lie inside papers, but nothing in the statements joins papers with books, so we cannot say that some pages are books. It does not follow. So only conclusions I and II follow.
+
+Q 20 | cur | National
+According to Mercom India Research, the total installed capacity of solar power generation of India has crossed _______ in 2018.
+(1) None of the options
+(2) 22 GW
+(3) 25 GW
+(4) 28 GW
+= 3
+~ In September 2018 it was reported, on the basis of a study by Mercom India Research, that India's total installed solar power capacity had crossed 25 GW. This is the news on which the question is based, so 25 GW is the answer. The figure kept rising, and the total for the end of 2018 was later put at about 28 GW. One gigawatt (GW) is 1000 megawatts (MW). At that time India's target was 100 GW of solar power by 2022 under the National Solar Mission.
