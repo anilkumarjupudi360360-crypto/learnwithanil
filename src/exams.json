@@ -512,6 +512,14 @@
    "live": "tgpsc-mpso-aso/"
   },
   {
+   "id": "tgpsc-eo",
+   "cat": "tg",
+   "b": "TGPSC",
+   "t": "Endowment EO",
+   "n": "Executive Officer Grade-I, II & III, Endowments (mock tests)",
+   "live": "tgpsc-endowment-officer/"
+  },
+  {
    "id": "tgpsc-amvi",
    "cat": "tg",
    "b": "TGPSC",

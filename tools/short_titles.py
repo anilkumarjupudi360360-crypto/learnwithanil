@@ -34,6 +34,7 @@ EXAM_HOME_TITLES = {
     'gsssb-cce': 'GSSSB CCE Previous Year Question Papers with Answers',
     'haryana-cet-group-d': 'Haryana CET Group D Mock Test 2026 (HSSC CET Group D)',
     'tgpsc-mpso-aso': 'TGPSC MPSO / ASO Mock Test 2026 (Ganana Test Series)',
+    'tgpsc-eo': 'TGPSC Endowment EO Mock Test 2026 (Telugu & English)',
     'ibps-rrb': 'IBPS RRB Clerk Mock Test 2026 – Prelims Mocks, English & Hindi',
     'ibps-so': 'IBPS SO Mock Test 2026 – Prelims Mocks, English & Hindi',
     'jkssb-je-civil': 'JKSSB JE Civil Previous Year Question Papers with Answers',
