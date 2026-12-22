@@ -5696,15 +5696,15 @@ def exam_confs():
            notes_title='Study material for APPSC Assistant Executive Engineer',   # Anil, 22 Dec 2026: a student asked for APPSC AEE books on strength of materials, engineering mechanics and fluid mechanics; "develop & upload, some short & crisp material for this exam also" (book aeesfm-en)
            notes_seo=('APPSC AEE Paper II Book – Strength of Materials, Engineering Mechanics & Fluid Mechanics Short Notes with APPSC Questions Solved (Free Sample PDF) | Learn with Anil',
                       "SOM, Engineering Mechanics & Fluid Mechanics Short Notes for APPSC Assistant Executive Engineer Paper II (Civil & Mechanical, Common) by Jupudi Anil Kumar: "
-                      "12 formula-first chapters, 92 real APPSC AEE 2023 and 2026 questions with the final key and 60 practice MCQs. Free sample chapter."),
+                      "12 formula-first chapters, 67 solved numericals, all 257 APPSC AEE 2023 and 2026 Paper II questions with the final key and 120 practice MCQs. Free sample chapter."),
            notes_lede=("Paper II (Civil & Mechanical, Common) is almost entirely strength of materials and fluid mechanics. This book by Jupudi Anil Kumar gives both, with the "
                        "engineering mechanics they rest on, as short, formula-first notes in 12 chapters: forces, trusses and friction; stresses, strains and elastic constants; "
                        "shear force and bending moment; bending and shear stresses; deflection; principal stresses and theories of failure; torsion, springs and pressure vessels; "
                        "columns; fluid properties and statics; kinematics, Bernoulli and flow measurement; pipe flow, boundary layer, model laws and open channels; and turbines "
-                       "and pumps. Each chapter has the standard results in tables, an APPSC trap, up to eight real APPSC AEE Paper II questions with the final-key answer, "
-                       "five practice MCQs and a quick-revision box."),
-           notes_line="SOM, Engineering Mechanics & Fluid Mechanics Short Notes (Paper II): 12 formula-first chapters, 92 APPSC AEE questions with the final key, 60 practice MCQs.",
-           notes_tile="1 Learn with Anil book: SOM, Engineering Mechanics & Fluid Mechanics Short Notes for Paper II, with 92 APPSC AEE questions and 60 practice MCQs.",
+                       "and pumps. Each chapter has the standard results and special cases in tables, solved numericals, an APPSC trap, every usable APPSC AEE Paper II "
+                       "question of 2023 and 2026 with the final-key answer, ten practice MCQs and a quick-revision box."),
+           notes_line="SOM, Engineering Mechanics & Fluid Mechanics Short Notes (Paper II): 12 formula-first chapters, 67 solved numericals, 257 APPSC AEE questions with the final key, 120 practice MCQs.",
+           notes_tile="1 Learn with Anil book: SOM, Engineering Mechanics & Fluid Mechanics Short Notes for Paper II, with 257 APPSC AEE questions and 120 practice MCQs.",
            te_name='ఏపీపీఎస్సీ అసిస్టెంట్ ఎగ్జిక్యూటివ్ ఇంజనీర్ (AEE)', te_paper='రాత పరీక్ష', subj_te=AEXE_SUBJ_TE,
            title='APPSC AEE Previous Question Papers with Answers – Assistant Executive Engineer 2026, 2023 & 2019 Civil, Mechanical, Electrical | Learn with Anil',
            h1='APPSC Assistant Executive Engineer (AEE) previous question papers <em>with answers.</em>',
