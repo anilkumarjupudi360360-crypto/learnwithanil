@@ -1307,6 +1307,10 @@ NEW['ksp-constable-recruitment-2026.html'] = dict(   # Anil, 22 Nov 2026: Karnat
         ('Written exam', 'Sunday, 6 September 2026: RPC 10.30 am to 12 noon; KK 3.00 to 4.30 pm'),
         ('Key answers', '7 September 2026; revised key 10 September 2026'),
         ('Final key and provisional score lists', '17 September 2026')]),
+      ('KSRP / KSISF / IRB Constable 2026 (Kalyana Karnataka)', 'table', [
+        ('Notification', 'KSP No. 07/Recruitment-3(B)/KK/2026-27 of 10 July 2026: KSRP Special Reserve Police Constable 334, KSISF Constable 364 and IRB Constable 161 posts'),
+        ('Written exam', 'Sunday, 20 September 2026, 3.00 to 4.30 pm (one common General Knowledge paper)'),
+        ('Key answers', '21 September 2026; revised key 25 September 2026 (one question given full marks)')]),
       ('Written exam pattern', 'table+', (['Paper', 'Questions · marks', 'Time'], [
         ('General Knowledge (Civil PC and CAR/DAR)', '100 questions · 100 marks, in Kannada and English', '90 minutes')])),
       ('', 'note', 'A quarter mark is deducted for each wrong answer. Candidates are shortlisted from the written exam for the physical tests (PST and endurance test); the '
@@ -1318,7 +1322,7 @@ NEW['ksp-constable-recruitment-2026.html'] = dict(   # Anil, 22 Nov 2026: Karnat
       ('How many posts are in KSP civil police constable 2026?', '3,991, as reported: 3,395 for the rest of Karnataka and 596 for Kalyana Karnataka.'),
       ('What is the KSP constable exam pattern?', 'One General Knowledge paper of 100 questions and 100 marks in 90 minutes, printed in Kannada and English, with a quarter mark cut for each wrong answer.'),
       ('What stage is KSP constable 2026 at?', 'For Civil PC, KEA published the PET/ET schedule on 16 September 2026 and document verification and medical test call letters from 20 November 2026.'),
-      ('Where can I practise KSP constable previous papers?', 'On Learn with Anil: the 2026 Civil PC (RPC and KK) and CAR/DAR (RPC and KK) papers with KEA\'s keys and explanations in Kannada and English, as 90-minute timed tests or subject-wise practice.'),
+      ('Where can I practise KSP constable previous papers?', 'On Learn with Anil: the 2026 Civil PC (RPC and KK), CAR/DAR (RPC and KK) and KSRP/KSISF/IRB (KK) papers with KEA\'s keys and explanations in Kannada and English, as 90-minute timed tests or subject-wise practice.'),
     ])
 ASOF_PAGE['ksp-constable-recruitment-2026.html'] = KP_ASOF
 

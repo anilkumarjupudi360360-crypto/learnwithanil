@@ -1504,6 +1504,10 @@ KPC_PAPERS = [
       'KSP Armed Police Constable (CAR/DAR) recruitment 2026, Kalyana Karnataka (KK), written exam conducted by KEA · version A1, subject code CDPBA6926',
       '6 September 2026', "KEA's final key (17 September 2026)", 'ksp-car-dar-pc-2026-kk.txt',
       'ksp-armed-police-constable-car-dar-2026-kalyana-karnataka-question-paper-with-answers', 'KSP Armed Police Constable CAR DAR 2026 Kalyana Karnataka', 'ಸಶಸ್ತ್ರ ಪೊಲೀಸ್ ಕಾನ್ಸ್‌ಟೇಬಲ್ (ಸಿಎಆರ್/ಡಿಎಆರ್) 2026 (ಕಲ್ಯಾಣ ಕರ್ನಾಟಕ)', KP_BLURB_PC),
+  _kp('ksk26', 2026, 'KSRP/KSISF/IRB PC 2026 · KK', 'KSRP/IRB 2026 · KK', 'KSRP / KSISF / IRB Police Constable 2026 (Kalyana Karnataka): General Knowledge',
+      'Special Reserve Police Constable (KSRP, 334 posts), KSISF Constable (364 posts) and IRB Constable (161 posts) recruitment 2026, Kalyana Karnataka, one written exam conducted by KEA · version A1, subject code HKPC20926A',
+      '20 September 2026', "KEA's key as revised on 25 September 2026", 'ksrp-ksisf-irb-pc-2026-kk.txt',
+      'ksrp-ksisf-irb-police-constable-2026-kalyana-karnataka-question-paper-with-answers', 'KSRP KSISF IRB Police Constable 2026 Kalyana Karnataka', 'ಕೆಎಸ್‌ಆರ್‌ಪಿ/ಕೆಎಸ್‌ಐಎಸ್‌ಎಫ್/ಐಆರ್‌ಬಿ ಪೊಲೀಸ್ ಕಾನ್ಸ್‌ಟೇಬಲ್ 2026 (ಕಲ್ಯಾಣ ಕರ್ನಾಟಕ)', KP_BLURB_PC),
 ]
 KP_SUBJECTS = [
   ('his', 'History & Culture', 'history-culture', ['Ancient India', 'Medieval India', 'Modern India & Freedom Struggle', 'Karnataka History', 'Art & Culture']),
@@ -1554,11 +1558,13 @@ def FAQ_KP(kind):
           ('Where can I get Karnataka Police Constable previous year question papers with answers?',
            f'This page has {total} questions from {npapers} papers of the 2026 Karnataka State Police (KSP) constable recruitment: the Civil Police '
            'Constable papers of 2 August 2026 (rest of Karnataka and Kalyana Karnataka) and the Armed Police Constable (CAR/DAR) papers of 6 September '
-           '2026 (rest of Karnataka and Kalyana Karnataka). All four are KEA\'s own question booklets (version A1), with the answer from KEA\'s key and an '
+           '2026 (rest of Karnataka and Kalyana Karnataka), and the KSRP / KSISF / IRB constable paper of 20 September 2026 (Kalyana Karnataka). All five '
+           'are KEA\'s own question booklets (version A1), with the answer from KEA\'s key and an '
            'explanation in Kannada and English.'),
           ('Are the answers official?',
            'Yes. The Civil Police Constable answers are from KEA\'s key of 3 August 2026 as revised on 7 August 2026 after candidates\' objections, and the '
-           'CAR/DAR answers are from KEA\'s final key of 17 September 2026. Questions KEA deleted (grace marks) are left out; where KEA accepted two options, '
+           'CAR/DAR answers are from KEA\'s final key of 17 September 2026, and the KSRP / KSISF / IRB answers are from KEA\'s key of 21 September 2026 as '
+           'revised on 25 September 2026. Questions KEA deleted (grace marks) are left out; where KEA accepted two options, '
            'both are marked correct. The explanations are written by Learn with Anil.'),
           ('What is the KSP constable written exam pattern?',
            'One General Knowledge paper on an OMR sheet: 100 questions, 100 marks, 90 minutes, printed in Kannada and English, with a quarter mark deducted '
@@ -1572,7 +1578,8 @@ def FAQ_KP(kind):
            'every exam on the site.'),
           ('Which constable recruitments are these papers from?',
            'KSP\'s 2026 Civil Police Constable recruitment (3,991 posts: 3,395 rest of Karnataka and 596 Kalyana Karnataka) and the 2026 Armed Police '
-           'Constable (CAR/DAR) recruitment. KEA conducted both written exams; the KSRP, IRB and KSISF constable exam is separate and is not on this page yet.'),
+           'Constable (CAR/DAR) recruitment, plus the 2026 Kalyana Karnataka recruitment of Special Reserve Police Constables (KSRP, 334 posts), KSISF '
+           'Constables (364) and IRB Constables (161), which had one common written exam on 20 September 2026. KEA conducted all these written exams.'),
           ('Do I need to register?',
            'Only once, and it is free. Before your first quiz or test you enter your name, phone, email and district one time; after that one ₹149 '
            'All-in-One Pass opens the previous papers of every exam for 12 months. There is no password.'),
@@ -7362,7 +7369,7 @@ def exam_terms(e, cat):
                 'kea-land-surveyor': ['land surveyor', 'surveyor', 'survey settlement', 'land records', 'bhoomapaka', 'ಭೂಮಾಪಕ'],
                 # Anil, 22 Dec 2026: KFD Beat Forester (355 posts, RPC) notification
                 'kfd-beat-forester': ['beat forester', 'forest guard', 'aranya rakshaka', 'aranya rakshak', 'gasthu aranya palaka', 'karnataka forest', 'kfd', 'forest department', 'forest watcher', 'kea', 'ಗಸ್ತು ಅರಣ್ಯ ಪಾಲಕ', 'ಅರಣ್ಯ ರಕ್ಷಕ', 'ಅರಣ್ಯ ಇಲಾಖೆ'],
-                'karnataka-police-constable': ['ksp', 'karnataka police', 'police constable', 'civil police constable', 'cpc', 'apc', 'car', 'dar', 'car/dar', 'armed police', 'armed police constable', 'ksrp', 'kea', 'karnataka constable', 'ksp pc', 'ಪೊಲೀಸ್ ಕಾನ್ಸ್‌ಟೇಬಲ್', 'ಸಿವಿಲ್ ಪೊಲೀಸ್ ಕಾನ್ಸ್‌ಟೇಬಲ್', 'ಸಶಸ್ತ್ರ ಪೊಲೀಸ್ ಕಾನ್ಸ್‌ಟೇಬಲ್'],
+                'karnataka-police-constable': ['ksp', 'karnataka police', 'police constable', 'civil police constable', 'cpc', 'apc', 'car', 'dar', 'car/dar', 'armed police', 'armed police constable', 'ksrp', 'ksisf', 'irb', 'special reserve police', 'reserve police constable', 'industrial security force', 'india reserve battalion', 'kea', 'karnataka constable', 'ksp pc', 'ಪೊಲೀಸ್ ಕಾನ್ಸ್‌ಟೇಬಲ್', 'ಸಿವಿಲ್ ಪೊಲೀಸ್ ಕಾನ್ಸ್‌ಟೇಬಲ್', 'ಸಶಸ್ತ್ರ ಪೊಲೀಸ್ ಕಾನ್ಸ್‌ಟೇಬಲ್'],
                 'karnataka-police-si': ['ksp', 'karnataka police', 'psi', 'si', 'sub inspector', 'police sub inspector', 'karnataka psi', 'ksp psi', 'psi civil', 'kea', 'ಪಿಎಸ್‌ಐ', 'ಪೊಲೀಸ್ ಸಬ್ ಇನ್ಸ್‌ಪೆಕ್ಟರ್'],
                 'karnataka-gpstr': ['gpstr', 'gpt', 'graduate primary teacher', 'teacher recruitment', 'karnataka teacher', 'hstr', 'school education', 'teacher cet', 'karnataka teacher cet', 'pst', 'primary school teacher', 'assistant master', 'teacher', 'teachers', 'educational psychology', 'ಶಿಕ್ಷಕರ ನೇಮಕಾತಿ', 'ಪದವೀಧರ ಪ್ರಾಥಮಿಕ ಶಿಕ್ಷಕ', 'ಜಿಪಿಎಸ್‌ಟಿಆರ್'],
                 'karnataka-cst': ['cst', 'computer science teacher', 'computer teacher', 'karnataka cst', 'karnataka computer science teacher', 'gpt cst', 'teacher recruitment', 'karnataka teacher', 'school education', 'ugc net computer science', 'computer science', 'net computer science', 'dbms', 'operating system', 'data structures', 'computer networks', 'ಕಂಪ್ಯೂಟರ್ ಶಿಕ್ಷಕ', 'ಕಂಪ್ಯೂಟರ್ ಸೈನ್ಸ್ ಶಿಕ್ಷಕರು'],
@@ -12961,7 +12968,7 @@ EXAM_CLOCK = {   # exam id: (exam name, date or None, where the date comes from)
   'kea-ao-aao': ('KEA AO & AAO written exam (Paper-1 and Paper-2)', '2027-01-24', 'KEA revised notification ED/KEA/08/NV/2026 (RPC) of 17 December 2026: Paper-1 10.30 am and Paper-2 2.30 pm on 24 January 2027, Kannada language test 25 January 2027; apply online by 31 December 2026.'),
   'karnataka-cst': ('Karnataka Teacher Recruitment 2026 written exam (CST Paper-1 and Paper-2)', None, 'Exam date not announced by the School Education Department as of 6 December 2026; online applications for the 15,000 posts (500 CST) closed on 16 November 2026.'),
   'karnataka-police-si': ('Next Karnataka PSI (Civil) written exam', None, 'No new KSP Police Sub-Inspector notification as of 22 November 2026; the last written exams were held by KEA on 23 January and 3 October 2024.'),
-  'karnataka-police-constable': ('Next KSP Police Constable written exam', None, 'The 2026 Civil (2 August) and CAR/DAR (6 September) written exams are over; no new constable notification as of 22 November 2026.'),
+  'karnataka-police-constable': ('Next KSP Police Constable written exam', None, 'The 2026 Civil (2 August), CAR/DAR (6 September) and KSRP/KSISF/IRB Kalyana Karnataka (20 September) written exams are over; no new constable notification as of 22 November 2026.'),
   'karnataka-fda-sda': ('KEA FDA/SDA competitive exam (FDA-level papers, Kalyana Karnataka)', '2027-01-09', 'KEA notifications of 29 October 2026: Kannada language test 8 January; FDA-level papers 9 (KK) and 10 January (RPC); SDA-level papers 16 (KK) and 17 January 2027 (RPC).'),
   'ukpsc-lower-pcs': ('UKPSC Lower PCS Prelims 2026 (Advt. A-1/E-2/DR/LSS/2026-27)', '2026-12-27', 'Proposed date in UKPSC\'s updated exam calendar (notification 115/2026-27); applications under Advt. A-1/E-2/DR/LSS/2026-27 ran from 6 to 26 November 2026. UKPSC confirms the date with the admit cards.'),
   'jkssb-je-civil': ('JKSSB Junior Engineer (Civil) written exam (Advt. 11 of 2026)', None, 'JKSSB Advertisement Notification No. 11 of 2026 (27 October 2026): online applications 30 November to 29 December 2026; JKSSB will notify the exam date separately.'),

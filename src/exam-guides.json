@@ -1040,7 +1040,8 @@
       "selection": ["Written test (100 marks): at least 30 marks to qualify; candidates are shortlisted from it for the physical tests.", "Endurance test: men run 1,600 m in 6 min 30 s and women 400 m in 2 min; high jump (men 1.20 m, women 0.90 m), long jump (men 3.80 m, women 2.50 m) and shot put (men 7.26 kg to 5.60 m, women 4 kg to 3.75 m), three chances each. The summaries differ on whether both jumps must be cleared; the call letter gives the rule.", "Physical standard test: the height, chest and weight given above.", "Document verification and medical test, then the selection list by merit and reservation, separately for the rest of Karnataka (3,395 posts) and Kalyana Karnataka (596 posts).", "Stage in 2026: KEA published the endurance test schedule on 16 September 2026, and document verification and medical test call letters from 20 November 2026."],
       "groups": [
         {"label": "Civil Police Constable written test", "papers": ["kcr26", "kck26"]},
-        {"label": "Armed Police Constable (CAR/DAR) written test", "papers": ["kar26", "kak26"]}
+        {"label": "Armed Police Constable (CAR/DAR) written test", "papers": ["kar26", "kak26"]},
+        {"label": "KSRP / KSISF / IRB Constable written test (Kalyana Karnataka)", "papers": ["ksk26"]}
       ],
       "faqs": [
         ["What is the syllabus for the KSP police constable exam?", "One General Knowledge paper: current affairs, general science, geography, Indian history, the Indian Constitution, Karnataka affairs, mental ability and reasoning, and ethics."],
