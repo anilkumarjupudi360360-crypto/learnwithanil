@@ -224,6 +224,11 @@ CAPF_PAPERS = [
        title='UPSC CAPF (AC) 2024 Paper I', notif='Series A · official key', held='4 August 2024', key="UPSC's official answer key",
        fmt='mcq', slug='upsc-capf-ac-2024-paper-1-general-ability-intelligence-question-paper-with-answers',
        blurb='General Ability & Intelligence: General Science, Current Events, Polity, Economy, History, Geography and Mental Ability (125 questions, 250 marks).'),
+  # 22 Dec 2026 (ChatGPT traffic): CAPF 2023 Paper I, UPSC's question paper and UPSC's Series A key sheet (3 questions dropped)
+  dict(id='c2023a', file='capf-2023-paper-1.txt', year=2023, stage='Paper I', short='CAPF 2023 · P-I',
+       title='UPSC CAPF (AC) 2023 Paper I', notif='Series A · official key', held='6 August 2023', key="UPSC's official answer key",
+       fmt='mcq', slug='upsc-capf-ac-2023-paper-1-general-ability-intelligence-question-paper-with-answers',
+       blurb='General Ability & Intelligence: General Science, Current Events, Polity, Economy, History, Geography and Mental Ability (122 scored questions; UPSC dropped 3).'),
 ]
 
 CAPF_SUBJECTS = [
@@ -2180,6 +2185,7 @@ APL_PAPERS = [
   _apl('al25a', 2025, '3-year LLB', '', '5 June 2025', 'ఏపీ లాసెట్ 2025 — మూడేళ్ల ఎల్‌ఎల్‌బీ'),
   _apl('al25b', 2025, '5-year LLB', '', '5 June 2025', 'ఏపీ లాసెట్ 2025 — ఐదేళ్ల ఎల్‌ఎల్‌బీ'),
   _apl('al24a', 2024, '3-year LLB', '', '9 June 2024', 'ఏపీ లాసెట్ 2024 — మూడేళ్ల ఎల్‌ఎల్‌బీ'),
+  _apl('al24b', 2024, '5-year LLB', '', '9 June 2024', 'ఏపీ లాసెట్ 2024 — ఐదేళ్ల ఎల్‌ఎల్‌బీ'),
 ]
 TGL_BLURB = ('TG LAWCET: 120 multiple-choice questions in 90 minutes on a computer, in English and Telugu, 1 mark each with no negative marking: '
              'General Knowledge & Mental Ability (30), Current Affairs (30) and Aptitude for the Study of Law (60).')
@@ -2205,8 +2211,8 @@ APL_SUBJ_TE = {'law': 'న్యాయ విద్య అభిరుచి (�
 def FAQ_APL(total, npapers):
     return [
       ('Where are the AP LAWCET previous year question papers?',
-       'APSCHE publishes the master question papers with the preliminary key on cets.apsche.ap.gov.in after each exam. This page has the AP LAWCET 2026 and '
-       f'2025 papers (3-year LLB and 5-year LLB) and the 2024 3-year LLB paper, {total} questions in English and Telugu with APSCHE\'s key and an explanation for each.'),
+       'APSCHE publishes the master question papers with the preliminary key on cets.apsche.ap.gov.in after each exam. This page has the AP LAWCET 2026, '
+       f'2025 and 2024 papers (3-year LLB and 5-year LLB), {total} questions in English and Telugu with APSCHE\'s key and an explanation for each.'),
       ('What is the AP LAWCET exam pattern?',
        '120 multiple-choice questions in 90 minutes, 1 mark each, no negative marking: Part A General Knowledge & Mental Ability 30, Part B Current Affairs 30 '
        'and Part C Aptitude for the Study of Law 60. The 3-year and 5-year LLB papers are separate but follow the same pattern. The qualifying mark is 35% '
@@ -2932,6 +2938,11 @@ DSB_BLURB_A = ('DSSSB online test of 200 questions for 200 marks in 2 hours: Rea
 DSB_BLURB_L = ('DSSSB one-tier objective test: 200 questions, 200 marks, 2 hours, ¼ mark cut for each wrong answer — Mental Ability, General Awareness, '
                'Arithmetic, English and Hindi (20 each), Physics and Chemistry (40 each), and 20 questions of an optional subject (Mathematics or Biology), which is not on this page.')
 DSB_PAPERS = [
+  # 22 Dec 2026 (ChatGPT traffic): DSSSB's own Accountant 2023 paper with answers, from dsssb.delhi.gov.in > Question Bank Online Exam 2023
+  dict(id='acc23', file='dsssb-accountant-2023-paper.txt', year=2023, stage='Written', short='Accountant 2023 · 24 November',
+       title='DSSSB Accountant Exam 2023 (24 November) Question Paper', notif='DSSSB Post Code 18/22',
+       held='24 November 2023', key="DSSSB's answer key (question paper with answers)", fmt='mcq', slug='dsssb-accountant-2023-question-paper-with-answers',
+       kwname='DSSSB Accountant 2023', hi_paper='लेखाकार', blurb=DSB_BLURB_A, mins=120),
   dict(id='j22', file='dsssb-je-electrical-2022-paper.txt', year=2022, stage='Written', short='JE (Electrical) 2022 · 22 June',
        title='DSSSB Junior Engineer (Electrical) / Section Officer Exam 2022 (22 June, Shift 1) Question Paper', notif='DSSSB Post Code 802/2022 · Shift 1',
        held='22 June 2022', key="DSSSB's answer key (question paper with answers)", fmt='mcq', slug='dsssb-je-electrical-2022-question-paper-with-answers',
@@ -3128,6 +3139,8 @@ RRBD_PAPERS = [
   _rrbd('f09s1', 9, 'February', 2026, 1, '9:00 AM', 'rrb-group-d-2026-02-09-shift-1.txt'),
   _rrbd('f09s2', 9, 'February', 2026, 2, '12:45 PM', 'rrb-group-d-2026-02-09-shift-2.txt'),
   _rrbd('f09s3', 9, 'February', 2026, 3, '4:30 PM', 'rrb-group-d-2026-02-09-shift-3.txt'),
+  _rrbd('f06s1', 6, 'February', 2026, 1, '9:00 AM', 'rrb-group-d-2026-02-06-shift-1.txt'),   # 22 Dec 2026 (ChatGPT traffic)
+  _rrbd('f06s2', 6, 'February', 2026, 2, '12:45 PM', 'rrb-group-d-2026-02-06-shift-2.txt'),
   _rrbd('n27s1', 27, 'November', 2025, 1, '9:00 AM', 'rrb-group-d-2025-11-27-shift-1.txt'),
   _rrbd('n27s2', 27, 'November', 2025, 2, '12:45 PM', 'rrb-group-d-2025-11-27-shift-2.txt'),
   _rrbd('n27s3', 27, 'November', 2025, 3, '4:30 PM', 'rrb-group-d-2025-11-27-shift-3.txt'),
