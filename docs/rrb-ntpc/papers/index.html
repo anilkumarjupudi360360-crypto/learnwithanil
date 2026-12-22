@@ -1354,6 +1354,7 @@ function vExam(){
       <span class="pill warn" style="align-self:flex-start">Upcoming</span>
       <h2 style="font-size:21px">${esc(e.b)} ${esc(e.t)}: questions are on the way</h2>
       <p>Exams are being added one by one.</p>
+      ${e.nf ? `<div class="row"><a class="btn btn-primary" href="/${esc(e.nf)}">Read the ${esc(e.b)} ${esc(e.t)} notification →</a></div>` : ""}
       ${urgentNote(`the ${e.b} ${full} previous papers`)}
       <div class="row"><a class="btn btn-secondary" href="/rrb-ntpc/">Practise APPSC Group-II now</a></div>
       <p style="font-size:14.5px">Most exams share the same General Studies core: Polity, Economy, History, Geography and Science &amp; Technology. APPSC Group-II's ${QS.length.toLocaleString("en-IN")} questions are a good way to practise them today.</p>
