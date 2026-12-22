@@ -244,6 +244,15 @@ CAPF_PAPERS = [
        title='UPSC CAPF (AC) 2020 Paper I', notif='Series A · official key', held='20 December 2020', key="UPSC's official answer key",
        fmt='mcq', slug='upsc-capf-ac-2020-paper-1-general-ability-intelligence-question-paper-with-answers',
        blurb='General Ability & Intelligence: General Science, Polity, Economy, History, Geography, Current Events and Mental Ability (125 questions, 250 marks).'),
+  dict(id='c2019a', file='capf-2019-paper-1.txt', year=2019, stage='Paper I', short='CAPF 2019 · P-I',
+       title='UPSC CAPF (AC) 2019 Paper I', notif='Series A · official key', held='18 August 2019', key="UPSC's official answer key",
+       fmt='mcq', slug='upsc-capf-ac-2019-paper-1-general-ability-intelligence-question-paper-with-answers',
+       blurb='General Ability & Intelligence: General Science, Polity, Economy, History, Geography, Current Events and Mental Ability (124 scored questions; UPSC dropped 1).'),
+  # 23 Dec 2026 (ChatGPT traffic): CAPF 2018 Paper I, UPSC's question paper and UPSC's Series A key sheet (4 questions dropped)
+  dict(id='c2018a', file='capf-2018-paper-1.txt', year=2018, stage='Paper I', short='CAPF 2018 · P-I',
+       title='UPSC CAPF (AC) 2018 Paper I', notif='Series A · official key', held='12 August 2018', key="UPSC's official answer key",
+       fmt='mcq', slug='upsc-capf-ac-2018-paper-1-general-ability-intelligence-question-paper-with-answers',
+       blurb='General Ability & Intelligence: General Science, Polity, History, Geography, Economy, Current Events and Mental Ability (121 scored questions; UPSC dropped 4).'),
 ]
 
 CAPF_SUBJECTS = [
@@ -723,6 +732,9 @@ CGL_PAPERS = [
   _cgl_t1('c25d16s2', 2025, '16 September', 2, '12:30 PM', 'cgl-2025-tier1-16sep-shift2.txt'),
   _cgl_t1('c25d17s2', 2025, '17 September', 2, '12:30 PM', 'cgl-2025-tier1-17sep-shift2.txt'),
   _cgl_t1('c25d17s3', 2025, '17 September', 3, '4:00 PM', 'cgl-2025-tier1-17sep-shift3.txt'),
+  _cgl_t1('c25d24s3', 2025, '24 September', 3, '4:00 PM', 'cgl-2025-tier1-24sep-shift3.txt'),   # 23 Dec 2026 (ChatGPT traffic)
+  _cgl_t1('c25d26s1', 2025, '26 September', 1, '9:00 AM', 'cgl-2025-tier1-26sep-shift1.txt'),
+  _cgl_t1('c25d26s2', 2025, '26 September', 2, '12:30 PM', 'cgl-2025-tier1-26sep-shift2.txt'),
   dict(id='c25t2', file='cgl-2025-tier2-paper1.txt', year=2025, stage='Tier-II Paper I', short='Tier-II 2025 · Paper I',
        title='SSC CGL 2025 Tier-II, Paper I', notif='Held 19 January 2026 · SSC key', held='19 January 2026',
        key="SSC's answer key as marked on the candidate's response sheet", fmt='mcq', slug='ssc-cgl-2025-tier-2-paper-1-question-paper-with-answers',
@@ -5399,14 +5411,14 @@ def exam_confs():
       dict(id='upsc-capf', dir='upsc-capf', src='upsc-capf', key='upsc-capf', name='UPSC CAPF (AC)', short='CAPF (AC)', seo='UPSC CAPF AC',
            slugp='upsc-capf-ac', papers=CAPF_PAPERS, subjects=CAPF_SUBJECTS, faq=FAQ_CAPF, board='UPSC', l2=L2_HI, pb='/upsc-capf/',
            keyname="UPSC's answer keys", keyshort="UPSC's answer keys (2025: compiled from published keys)",
-           title='UPSC CAPF AC Previous Year Question Papers with Answers (2020–2026), English & Hindi | Learn with Anil',
+           title='UPSC CAPF AC Previous Year Question Papers with Answers (2018–2026), English & Hindi | Learn with Anil',
            h1='UPSC CAPF AC previous year question papers <em>with answers.</em>',
            aka='Also known as the CAPF Assistant Commandant (AC) exam. PYQs of Paper 1 (General Ability and Intelligence), subject-wise, with the answer key.',
            l2line='यूपीएससी सीएपीएफ असिस्टेंट कमांडेंट के पिछले वर्षों के प्रश्न पत्र, उत्तर कुंजी सहित — हिंदी और अंग्रेज़ी में; सभी परीक्षाओं के लिए एक ₹149 ऑल-इन-वन पास।',
            desc=lambda t: (f"UPSC CAPF AC (Assistant Commandant) previous year question papers: Paper 1 General Ability and Intelligence "
                            f"2026, 2025 and 2024 with answer keys and explanations. {t:,} questions in English and Hindi; "
                            f"subject-wise practice and timed mock tests with the ₹149 All-in-One Pass."),
-           eyebrow='UPSC CAPF (Assistant Commandants) · Paper I · 2020–2026',
+           eyebrow='UPSC CAPF (Assistant Commandants) · Paper I · 2018–2026',
            papers_note="2026: UPSC's provisional answer key, published three days after the exam; the final key may differ for a few questions. 2025: UPSC's key could not be found, so the answers were compiled by Learn with Anil from three published keys and checked one by one. 2024: UPSC's official answer key (Series A). Questions UPSC dropped are left out. Every question is in English and Hindi, as printed in the booklet."),
       dict(id='upsc-cds', dir='upsc-cds', src='upsc-cds', key='upsc-cds', name='UPSC CDS', short='CDS', seo='UPSC CDS',
            slugp='upsc-cds', papers=CDS_PAPERS, subjects=CDS_SUBJECTS, faq=FAQ_CDS, board='UPSC', l2=L2_HI, pb='/upsc-cds/',
@@ -8374,7 +8386,7 @@ def FAQ_ESE(total, npapers):
 def FAQ_CAPF(total, npapers):
     return [
       ('Where can I get UPSC CAPF AC previous year question papers with answers?',
-       f'This page has {total} questions from {npapers} UPSC CAPF (Assistant Commandants) Paper I papers, General Ability and Intelligence (2020 to 2026), in English and Hindi as printed in the official question booklets. Every question has a short explanation. You can practise each paper as a quiz or a timed test, with answers and explanations with one ₹149 All-in-One Pass for every exam.'),
+       f'This page has {total} questions from {npapers} UPSC CAPF (Assistant Commandants) Paper I papers, General Ability and Intelligence (2018 to 2026), in English and Hindi as printed in the official question booklets. Every question has a short explanation. You can practise each paper as a quiz or a timed test, with answers and explanations with one ₹149 All-in-One Pass for every exam.'),
       ('What does it cost, and what does the ₹149 All-in-One Pass cover?',
        'One plan: the ₹149 All-in-One Pass, for 12 months. It opens everything on the website: every previous paper of every exam, including exams added later, with answers, explanations, quizzes, timed tests and all study tools, plus every mock test series (Mission Khaki, Mission CGL, Bahubali and the ones still to come) and the study books. Without a plan you can see the question of the day, the correct answer to every question on the paper pages, and the explanations of the first 10 questions of each paper.'),
       ('Where is the CAPF AC 2026 answer key?',
