@@ -2696,6 +2696,110 @@ NEW['ibps-rrb-clerk-2026-notification.html'] = dict(
 ASOF_PAGE['ibps-rrb-clerk-2026-notification.html'] = '16 November 2026'
 
 
+KFD_ASOF = '22 December 2026'
+NEW['karnataka-forest-beat-forester-notification-2026.html'] = dict(   # Anil, 22 Dec 2026: "is this exam pyqs are uploaded to site ... pls do all the neccesary things for this exam". Facts read from the notification PDF itself (KFD/HOFF/B9(RCT)/8/2026-PnR-KFD, 17.11.2026, 46 pages), hosted at /Karnataka-Forest-Beat-Forester-RPC-355-Notification-2026.pdf
+    exam=None, board='Karnataka Forest Department', site='aranya.gov.in (Nemakati) and cetonline.karnataka.gov.in/kea', crumb='Karnataka Forest Beat Forester 2026', faq_asof=KFD_ASOF,   # exam=None: kfd-beat-forester has no papers yet, and the build writes a page with an exam id only for a built exam
+    title='Karnataka Forest Beat Forester Notification 2026 – 355 Aranya Rakshak Posts (RPC), Last Date 22 Dec, Eligibility, Physical Test, Exam Pattern & Syllabus | Learn with Anil',
+    desc='Karnataka Forest Department notification of 17 November 2026 for 355 Gasthu Aranya Palaka (Beat Forester / Aranya Rakshak / Forest Guard) Group-C posts in the '
+         'Residual Parent Cadre: online application through KEA from 23 November to 22 December 2026, fee till 23 December, PUC eligibility, age limits, physical standards, '
+         'endurance and efficiency tests, the 100-mark written exam (Maths 40, GK 60), syllabus, circle-wise posts and the official notification PDF.',
+    h1='Karnataka Forest Beat Forester 2026: 355 posts, apply by 22 December',
+    lede='The Karnataka Forest Department notified 355 Gasthu Aranya Palaka (Beat Forester, called Aranya Rakshak in the rules) Group-C posts in the Residual Parent Cadre '
+         'on 17 November 2026: 320 new posts and 35 backlog posts. Applications are online only, through the Karnataka Examinations Authority (KEA), and close on '
+         '22 December 2026. Selection is on PUC marks (50%) and a written exam (50%), after physical tests. Below: dates, fee, eligibility, physical standards, exam pattern, '
+         'syllabus, posts by forest circle, and the full notification.',
+    kn='ಕರ್ನಾಟಕ ಅರಣ್ಯ ಇಲಾಖೆ: ಉಳಿಕೆ ಮೂಲ ವೃಂದದ 355 ಗಸ್ತು ಅರಣ್ಯ ಪಾಲಕ (ಅರಣ್ಯ ರಕ್ಷಕ) ಗ್ರೂಪ್-ಸಿ ಹುದ್ದೆಗಳು — ಅಧಿಸೂಚನೆ ದಿನಾಂಕ 17.11.2026. ಕೆಇಎ ಮೂಲಕ ಆನ್‌ಲೈನ್ ಅರ್ಜಿ '
+       '23.11.2026 ರಿಂದ 22.12.2026ರವರೆಗೆ; ಶುಲ್ಕ ಪಾವತಿಗೆ ಕೊನೆಯ ದಿನಾಂಕ 23.12.2026. ವಿದ್ಯಾರ್ಹತೆ: ಪಿ.ಯು.ಸಿ. ಅಥವಾ ತತ್ಸಮಾನ.',
+    pdf='/Karnataka-Forest-Beat-Forester-RPC-355-Notification-2026.pdf', pdfname='Karnataka Forest Department notification No. KFD/HOFF/B9(RCT)/8/2026-PnR-KFD, 17 November 2026 (46 pages, Kannada)',
+    more_src=[('https://aranya.gov.in/', 'Karnataka Forest Department: Nemakati (recruitment) section'),
+              ('https://cetonline.karnataka.gov.in/kea/', 'Karnataka Examinations Authority (KEA): online application')],
+    sections=[
+      ('', 'html', '<p><a class="cta" href="/Karnataka-Forest-Beat-Forester-RPC-355-Notification-2026.pdf" target="_blank" rel="noopener">⬇ Download the full notification (PDF, Kannada, 46 pages)</a>'
+                   '<a class="cta alt" href="https://cetonline.karnataka.gov.in/kea/" target="_blank" rel="nofollow noopener">Apply on the KEA website</a></p>'),
+      ('Important dates', 'table', [
+        ('Notification', '17 November 2026, No. KFD/HOFF/B9(RCT)/8/2026-PnR-KFD (Principal Chief Conservator of Forests, Head of Forest Force, Aranya Bhavan, Bengaluru)'),
+        ('Online application opens', '23 November 2026'),
+        ('Last date to apply online', '22 December 2026'),
+        ('Last date to pay the fee', '23 December 2026'),
+        ('Physical tests and written exam', 'Dates to be announced on aranya.gov.in (Nemakati) and the KEA website; candidates get an SMS on the mobile number in their application')]),
+      ('', 'note', 'Apply only online on the KEA website. Applications sent any other way (post, courier, email, by hand) are not considered, and details cannot be corrected after you submit.'),
+      ('Posts and pay', 'table', [
+        ('Post', 'Gasthu Aranya Palaka (Beat Forester), "Aranya Rakshak" in the cadre and recruitment rules, Group C'),
+        ('Posts', '355 in the Residual Parent Cadre: 320 new + 35 backlog (left unfilled from the 540-post notification of 17 November 2023)'),
+        ('Pay scale', '₹37,500 – 76,100'),
+        ('Local forest dwelling tribes', 'In the tiger reserves and wildlife divisions marked in the notification, 30% of the posts are reserved for ST local forest dwelling tribe candidates')]),
+      ('Posts by forest circle', 'table+', (['Forest circle', 'New posts', 'Backlog', 'Total'], [
+        ('Bengaluru', '20', '5', '25'), ('Ballari', '–', '1', '1'), ('Chamarajanagar', '75', '3', '78'), ('Chikkamagaluru', '27', '2', '29'),
+        ('Dharwad', '3', '–', '3'), ('Hassan', '18', '–', '18'), ('Kenara (Canara)', '33', '12', '45'), ('Kodagu', '26', '1', '27'),
+        ('Mangaluru', '32', '4', '36'), ('Mysuru', '28', '1', '29'), ('Shivamogga', '58', '6', '64'), ('Total', '320', '35', '355')])),
+      ('', 'note', 'The biggest units are Bandipur Tiger Reserve (44 posts) and Kali Tiger Reserve, Dandeli (19). Division-wise and category-wise (vertical and horizontal reservation) tables are on pages 3 to 23 of the notification.'),
+      ('Application fee', 'table', [
+        ('General merit and Categories 2A, 2B, 3A, 3B', '₹750 (₹500 application fee + ₹250 processing fee)'),
+        ('SC, ST, Category-1, ex-servicemen, transgender', '₹500 (₹250 + ₹250 processing fee)'),
+        ('Persons with disabilities', '₹250 (processing fee only)'),
+        ('How to pay', 'Online only: UPI, NEFT, credit or debit card, net banking. The fee is not refunded or carried over to any other exam')]),
+      ('Eligibility', 'table', [
+        ('Education', 'PUC (II PUC) of the Karnataka Pre-University board, or an equivalent, passed by the last date for applications. Equivalents include Class 12 of CBSE, ICSE or another state board, NIOS senior secondary, and the 3-year diploma; a 2-year ITI or JOC counts only with a pass in one language and one subject through NIOS or the PU board. JOC alone is not accepted, because PUC marks count in the merit list'),
+        ('Results awaited', 'Not eligible: the marks card must be in hand by the last date'),
+        ('Age', 'At least 18 on the last date. Upper limit, including the one-time 5-year relaxation of the government order of 29 January 2026: 32 (general merit), 35 (Categories 2A, 2B, 3A, 3B), 37 (SC, ST, Category-1)'),
+        ('Ex-servicemen', 'Years of service in the armed forces + 3 years added to the upper age limit of their category'),
+        ('Aranya Prerakas', 'With 5 years of continuous service as Aranya Preraka: 43 (general merit), 46 (2A, 2B, 3A, 3B), 48 (SC, ST, Category-1)'),
+        ('Other', 'Indian citizen; physically and mentally fit')]),
+      ('How you are selected', 'steps', [
+        'Shortlist: candidates are called circle-wise in a 1:20 ratio (posts : candidates) on their PUC marks.',
+        'Physical Standard Test (height, chest, weight, eyesight, hearing), then the Physical Endurance Test (running).',
+        'Physical Efficiency Test: pass at least 3 of the 5 events.',
+        'Written exam by KEA (objective, OMR) for those who pass the physical tests.',
+        'Merit list: 50% of your PUC marks + 50% of your written exam marks. On a tie, the older candidate ranks higher.',
+        'Provisional selection list (1:1), document verification, then the final selection list on aranya.gov.in.']),
+      ('Physical standards', 'table+', (['Measure', 'Men', 'Women'], [
+        ('Height (other categories)', 'At least 163 cm', 'At least 150 cm'),
+        ('Height (ST local forest dwelling tribes)', 'At least 152 cm', 'At least 145 cm'),
+        ('Chest', 'At least 79 cm normal (74 cm for ST forest tribes), with 5 cm expansion', '–'),
+        ('Weight', '–', 'At least 40 kg (38 kg for ST forest tribes)')])),
+      ('', 'note', 'Not eligible: knock-knees, bow legs, flat feet, varicose veins, speech or hearing impediment, hydrocele (men), poor vision, colour blindness or night blindness. '
+                   'Eyesight (with or without glasses): distant 6/6 in the better eye or 6/9 in the worse eye; near 0.6 or 0.8. A colour vision test is compulsory. '
+                   'Transgender candidates take the standards of men or women as they apply.'),
+      ('Physical Endurance Test (running)', 'table+', (['Candidates', 'Distance', 'Time'], [
+        ('Men', '1,600 metres', 'Within 7 minutes'),
+        ('Women and ex-servicemen', '1,000 metres', 'Within 6 minutes')])),
+      ('Physical Efficiency Test (pass any 3 of 5)', 'table+', (['Event', 'Men', 'Women and ex-servicemen'], [
+        ('100 m run', '15 seconds', '18.5 seconds'),
+        ('High jump', '1.20 m', '0.90 m'),
+        ('Long jump', '3.80 m', '2.50 m'),
+        ('Shot put', '5.60 m (16 lb)', '3.76 m (8 lb)'),
+        ('800 m run (men) / 200 m run (women)', '2 minutes 50 seconds', '40 seconds')])),
+      ('Written exam pattern', 'table+', (['Paper', 'Questions · marks', 'Time'], [
+        ('General Knowledge (60) and Mathematics (40)', '100 objective questions · 100 marks', '2 hours')])),
+      ('', 'note', 'Offline OMR exam by KEA, question paper in Kannada and English, four options per question. 0.25 mark is deducted for every wrong answer, for more than one answer, '
+                   'and for a question left without shading the fifth ("not attempted") circle. Unsigned OMR sheets, or ones without the register number, question paper number and version code, are not evaluated. '
+                   'Exam centres: Bengaluru, Ballari, Dharwad, Kalaburagi, Hassan, Mangaluru, Mysuru and Shivamogga.'),
+      ('Syllabus', 'table', [
+        ('Mathematics (40 marks)', 'II PUC or equivalent level'),
+        ('General Knowledge (60 marks)', 'II PUC level: Indian civilisation, history, the Indian independence movement, Indian polity, Indian economy, geography and natural resources, '
+                                         'science and technology, art and culture, infrastructure development, current affairs and sports')]),
+      ('', 'note', 'A separate notification of the same date for 95 Beat Forester posts in Kalyana Karnataka (Ballari and Kalaburagi circles) has been reported by job websites; this page covers the Residual Parent Cadre notification only.'),
+    ],
+    tail_html=('<h2>Start practising now</h2><p>There are no previous Beat Forester papers on Learn with Anil yet. The written exam is II PUC-level GK and Maths in Kannada and English, '
+               'so the closest real papers to practise are the KEA and Karnataka Police exams, with official keys and explanations:</p>'
+               '<ul><li><a href="/karnataka-police-constable/">KSP Police Constable 2026 papers (PUC-level GK and mental ability)</a></li>'
+               '<li><a href="/karnataka-fda-sda/">KEA FDA &amp; SDA papers (general knowledge, Karnataka GK)</a></li>'
+               '<li><a href="/karnataka-police-si/">Karnataka PSI Paper-2 papers</a></li></ul>'
+               '<p>Need the Beat Forester previous papers urgently? <a href="https://wa.me/919494792739?text=Hi%20Learn%20with%20Anil%20team%2C%20I%20need%20Karnataka%20Forest%20Beat%20Forester%20previous%20papers." target="_blank" rel="noopener">Message the Learn with Anil team on WhatsApp</a>.</p>'),
+    faqs=[
+      ('What is the last date for Karnataka Forest Beat Forester 2026?', 'Online applications on the KEA website close on 22 December 2026, and the fee can be paid till 23 December 2026, as per the notification of 17 November 2026. Check the KEA website for any extension.'),
+      ('How many Beat Forester posts are there in 2026?', '355 in the Residual Parent Cadre: 320 new posts and 35 backlog posts, across 11 forest circles. Chamarajanagar circle has the most (78) and Bandipur Tiger Reserve alone has 44.'),
+      ('What is the qualification for Karnataka Beat Forester?', 'PUC (II PUC) or an equivalent such as Class 12, NIOS senior secondary or a 3-year diploma, passed by the last date. JOC alone is not accepted.'),
+      ('What is the age limit for Karnataka Forest Guard 2026?', 'At least 18. The upper limit, with the one-time 5-year relaxation, is 32 for general merit, 35 for Categories 2A, 2B, 3A and 3B, and 37 for SC, ST and Category-1.'),
+      ('What is the Beat Forester exam pattern?', 'One offline OMR paper of 100 questions and 100 marks in 2 hours: General Knowledge 60 and Mathematics 40, at II PUC level, in Kannada and English, with 0.25 deducted for each wrong answer.'),
+      ('How is the Beat Forester merit list made?', '50% of your PUC marks plus 50% of your written exam marks. Only those who pass the physical standard, endurance and efficiency tests write the exam; candidates for those tests are shortlisted 1:20 on PUC marks.'),
+      ('What is the running test for Karnataka Forest Guard?', 'Men run 1,600 m in 7 minutes; women and ex-servicemen run 1,000 m in 6 minutes. Then you must pass 3 of 5 events: 100 m, high jump, long jump, shot put, and 800 m (men) or 200 m (women).'),
+      ('What is the height for Karnataka Beat Forester?', 'Men 163 cm and women 150 cm; for ST local forest dwelling tribe candidates, 152 cm and 145 cm. Men also need a 79 cm chest with 5 cm expansion, and women a weight of 40 kg.'),
+      ('What is the Beat Forester salary in Karnataka?', 'The pay scale is ₹37,500 – 76,100.'),
+    ])
+ASOF_PAGE['karnataka-forest-beat-forester-notification-2026.html'] = KFD_ASOF
+
+
 def apply(NOTIFS):
     for rel, f in FAQS.items():
         if rel in NOTIFS: NOTIFS[rel]['faqs'] = f; NOTIFS[rel]['faq_asof'] = ASOF_PAGE.get(rel, ASOF)
