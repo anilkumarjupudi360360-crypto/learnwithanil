@@ -2228,6 +2228,69 @@ def FAQ_TGL(total, npapers):
     ]
 
 
+# ---------- AP High Court (High Court of Andhra Pradesh) staff recruitment, Notification No. 01/2026 ----------
+# Anil, 22 Dec 2026: sales come from ChatGPT for exams nobody else serves; the High Court put its Master Question Papers with
+# final key on aphc.gov.in on 19 Dec 2026, while other sites have only memory-based papers. 9 CBT papers of 23-25 May 2026
+# (Common Test for Multiple Posts in 7 shifts, Section Officer, Office Subordinate), 80 questions each in English and Telugu;
+# the green option in the master paper is the final key. Questions given full marks to all are left out. Work files: /home/claude/aphc.
+AHC_BLURB = ('AP High Court computer-based test (Notification No. 01/2026): 80 multiple-choice questions of 1 mark each in 90 minutes, in English and '
+             'Telugu: General Knowledge 40 and Mental Ability 40.')
+def _ahc(pid, file, held, shift, post, te, blurb=None):
+    nice = f'{held}, {shift}' if shift else held
+    return dict(id=pid, file=file, year=2026, stage='CBT', short=f'AP HC 2026 · {post if post != "Common Test" else held + " " + shift}',
+                kwname=(f'AP High Court {held} {shift}' if post == 'Common Test' else f'AP High Court {post} 2026'),
+                title=f'AP High Court 2026 {post} Question Paper ({nice})' if post != 'Common Test' else f'AP High Court 2026 Question Paper ({nice}, Common Test for Multiple Posts)',
+                notif=f'AP High Court · Notification 01/2026 · {post if post != "Common Test" else "Common Test for Multiple Posts"}', held=held,
+                key="the High Court's final key (master question paper)", fmt='mcq',
+                slug=file[:-4] + '-question-paper-with-answers', alt=('Assistant, Typist, Copyist, Examiner and other posts' if post == 'Common Test' else f'{post} post'), te_paper=te, blurb=blurb or AHC_BLURB, mins=90)
+AHC_PAPERS = [
+  _ahc('hc26a', 'ap-high-court-2026-23-may-shift-1.txt', '23 May 2026', 'Shift 1', 'Common Test', '23 మే, షిఫ్ట్ 1'),
+  _ahc('hc26b', 'ap-high-court-2026-23-may-shift-2.txt', '23 May 2026', 'Shift 2', 'Common Test', '23 మే, షిఫ్ట్ 2'),
+  _ahc('hc26c', 'ap-high-court-2026-23-may-shift-3.txt', '23 May 2026', 'Shift 3', 'Common Test', '23 మే, షిఫ్ట్ 3'),
+  _ahc('hc26d', 'ap-high-court-2026-24-may-shift-1.txt', '24 May 2026', 'Shift 1', 'Common Test', '24 మే, షిఫ్ట్ 1'),
+  _ahc('hc26e', 'ap-high-court-2026-24-may-shift-2.txt', '24 May 2026', 'Shift 2', 'Common Test', '24 మే, షిఫ్ట్ 2'),
+  _ahc('hc26f', 'ap-high-court-2026-section-officer.txt', '24 May 2026', 'Shift 3', 'Section Officer', 'సెక్షన్ ఆఫీసర్',
+       blurb='AP High Court Section Officer paper (24 May 2026, Shift 3): 80 multiple-choice questions of 1 mark each in 90 minutes, in English and Telugu: '
+             'General Knowledge 20, Mental Ability 10 and Law Knowledge 50 (CPC, Limitation, Contract, Specific Relief, '
+             'Transfer of Property, Hindu law, Evidence, Negotiable Instruments, IPC/BNS and CrPC).'),
+  _ahc('hc26g', 'ap-high-court-2026-office-subordinate.txt', '24 May 2026', 'Shift 3', 'Office Subordinate', 'ఆఫీస్ సబార్డినేట్',
+       blurb='AP High Court Office Subordinate paper (24 May 2026, Shift 3): 80 multiple-choice questions of 1 mark each in 90 minutes, in English and Telugu, '
+             'at 10th-class level: General Knowledge 50 (with many Andhra Pradesh questions) and Mental Ability 30.'),
+  _ahc('hc26h', 'ap-high-court-2026-25-may-shift-1.txt', '25 May 2026', 'Shift 1', 'Common Test', '25 మే, షిఫ్ట్ 1'),
+  _ahc('hc26i', 'ap-high-court-2026-25-may-shift-2.txt', '25 May 2026', 'Shift 2', 'Common Test', '25 మే, షిఫ్ట్ 2'),
+]
+AHC_SUBJECTS = [
+  ('gk', 'General Knowledge', 'general-knowledge', ['Current Affairs', 'History & Culture', 'Geography & Environment', 'Polity & Constitution', 'Economy', 'Science & Technology']),
+  ('ma', 'Mental Ability', 'mental-ability', ['Seating Arrangement & Puzzles', 'Blood Relations', 'Coding-Decoding', 'Syllogism & Statements', 'Series', 'Analogy',
+                                              'Classification (Odd One Out)', 'Number, Letter & Symbol Series', 'Mathematical Operations', 'Number Relations',
+                                              'Number Arrangement', 'Direction & Distance', 'Ranking & Order', 'Alphabet & Word Problems']),
+  ('law', 'Law Knowledge', 'law-knowledge', ['Constitutional Law', 'Criminal Law', 'Civil Procedure & Limitation', 'Evidence', 'Contracts & Property', 'Family & Succession', 'Other Laws']),
+]
+AHC_SUBJ_TE = {'gk': 'జనరల్ నాలెడ్జ్', 'ma': 'మెంటల్ ఎబిలిటీ', 'law': 'న్యాయ పరిజ్ఞానం'}
+
+
+def FAQ_AHC(total, npapers):
+    return [
+      ('Where are the AP High Court previous year question papers with answers?',
+       f'This page has {npapers} official AP High Court 2026 papers (computer-based tests of 23–25 May 2026), {total} questions in English and Telugu, '
+       'each with the High Court\'s final key and an explanation. The High Court published these Master Question Papers with the final key on aphc.gov.in '
+       'on 19 December 2026; other sites carry only memory-based versions.'),
+      ('What is the AP High Court exam pattern?',
+       '80 multiple-choice questions of 1 mark each in 90 minutes, shown in English and Telugu. The Common Test for Multiple Posts '
+       '(Assistant, Examiner, Typist, Copyist, Stenographer, Data Entry Operator and others) has 40 General Knowledge and 40 Mental Ability questions. The '
+       'Section Officer paper has General Knowledge 20, Mental Ability 10 and Law Knowledge 50, and the Office Subordinate paper has 50 General Knowledge and 30 Mental '
+       'Ability questions. The qualifying marks are 40% for OC and EWS, 35% for BC and 30% for SC, ST and PwBD.'),
+      ('Which posts were these papers for?',
+       'Posts in the High Court of Andhra Pradesh under Notification No. 01/2026 (about 300 vacancies): Section Officer, Senior System Officer, Computer '
+       'Operator, Assistant Librarian, Stenographer, Assistant, Examiner, Typist, Copyist, Data Entry Operator, Office Subordinate and others.'),
+      ('Are these the same as the District Court (District Judiciary) papers?',
+       'No. The district judiciary recruitment (Junior Assistant, Typist, Copyist, Field Assistant, Office Subordinate in district courts) is a separate '
+       'notification, though its CBT follows a similar General Knowledge and Mental Ability pattern, so these papers are good practice for it too.'),
+      ('Is the paper in Telugu?',
+       'Yes. Every question was shown in English and Telugu. Tap తెలుగు at the top of the page to read the Telugu text.'),
+    ]
+
+
 # ---------- MPPSC State Service (Rajya Sewa) Preliminary Examination (Madhya Pradesh) ----------
 # Anil, 5 Dec 2026: "MPPSC State Service prelims 24 Jan 2027 ... add this exam pyqs", then "start test series and add first test".
 # Papers: MPPSC's own Set A booklets (mppsc.mp.gov.in, Previous Year Question Papers) of the State Service prelims 2026 (26 Apr 2026), 2025 (16 Feb 2025)
@@ -6168,6 +6231,22 @@ def exam_confs():
            papers_note=("Each paper is the official TG LAWCET master question paper with the preliminary key (the option marked correct there is the answer): "
                         "the 2025 and 2024 papers from the council's master question paper PDFs (TSCHE in 2024), the 2026 3-year paper from the exam's official question-paper view. "
                         "Every question is in English and Telugu as shown on the exam screen.")),
+      dict(id='ap-high-court', dir='ap-high-court', src='ap-high-court', key='ap-hc', name='AP High Court', short='AP High Court', seo='AP High Court',
+           slugp='ap-high-court', papers=AHC_PAPERS, subjects=AHC_SUBJECTS, faq=FAQ_AHC, board='High Court of A.P.', l2=L2_TE, pb='/ap-high-court/',
+           keyname="the High Court's final key", keyshort="the High Court's key",
+           te_name='ఏపీ హైకోర్టు', te_paper='ప్రశ్నాపత్రం', subj_te=AHC_SUBJ_TE,
+           title='AP High Court Previous Year Question Papers with Answers – 2026 Official Papers, Final Key, English & Telugu | Learn with Anil',
+           h1='AP High Court previous year question papers <em>with answers.</em>',
+           l2line='ఏపీ హైకోర్టు 2026 అధికారిక ప్రశ్నాపత్రాలు (అసిస్టెంట్, ఎగ్జామినర్, టైపిస్ట్, కాపీయిస్ట్, సెక్షన్ ఆఫీసర్, ఆఫీస్ సబార్డినేట్) తుది కీ సమాధానాలతో, ప్రతి ప్రశ్నకు వివరణ — తెలుగు, ఇంగ్లీష్‌లో.',
+           aka=('Recruitment examinations of the High Court of Andhra Pradesh, Amaravati (Notification No. 01/2026) for Section Officer, Assistant, '
+                'Examiner, Typist, Copyist, Stenographer, Data Entry Operator, Office Subordinate and other posts.'),
+           aka_short='AP High Court (APHC) staff recruitment exam',
+           desc=lambda t: (f"AP High Court previous year question papers: the official 2026 papers (23–25 May 2026 CBT: Common Test for Multiple Posts, "
+                           f"Section Officer, Office Subordinate) with the High Court's final key, {t:,} questions in English and Telugu with explanations."),
+           eyebrow='High Court of A.P. · Notification 01/2026 · CBT 23–25 May 2026',
+           papers_note=("Each paper is the High Court's own Master Question Paper with the final key, published on aphc.gov.in on 19 December 2026 (the option "
+                        "marked correct there is the answer, after the High Court's decisions on objections). Questions for which full marks were given to "
+                        "all candidates are left out. Every question is in English and Telugu as shown on the exam screen.")),
       dict(id='ap-lawcet', dir='ap-lawcet', src='ap-lawcet', key='ap-law', name='AP LAWCET', short='AP LAWCET', seo='AP LAWCET',
            slugp='ap-lawcet', papers=APL_PAPERS, subjects=APL_SUBJECTS, faq=FAQ_APL, board='APSCHE', l2=L2_TE, pb='/ap-lawcet/',
            keyname="APSCHE's preliminary key", keyshort="APSCHE's key",
@@ -7291,6 +7370,7 @@ def exam_terms(e, cat):
     if e['id'] == 'ukpsc-lower-pcs': words += ['ukpsc', 'uttarakhand public service commission', 'uttarakhand', 'uk', 'lower pcs', 'lower subordinate', 'lower subordinate services', 'combined state civil', 'naib tehsildar', 'excise inspector', 'marketing inspector', 'supply inspector', 'labour enforcement officer', 'cane development inspector', 'uttarakhand gk', 'general aptitude', 'ro aro', 'ukpsc lower pcs previous year paper', 'uttarakhand lower pcs question paper', 'uksssc']
     if e['id'] == 'mppsc-state-service': words += ['mppsc', 'mp psc', 'mp pcs', 'madhya pradesh public service commission', 'madhya pradesh', 'mp', 'state service', 'rajya sewa', 'rajya seva', 'state service exam', 'sse', 'prelims', 'general studies', 'general aptitude test', 'csat', 'mp gk', 'madhya pradesh gk', 'deputy collector', 'dsp', 'mppsc previous year paper', 'mppsc prelims question paper', 'mppsc answer key']
     if e['id'] == 'ctet': words += ['ctet', 'central teacher eligibility test', 'cbse', 'tet', 'teacher eligibility test', 'teacher', 'teachers', 'paper 1', 'paper 2', 'paper i', 'paper ii', 'child development', 'pedagogy', 'cdp', 'evs', 'primary teacher', 'prt', 'tgt', 'सीटीईटी', 'शिक्षक पात्रता परीक्षा', 'ctet previous year paper', 'ctet mock test', 'ctet answer key']
+    if e['id'] == 'ap-high-court': words += ['ap high court', 'aphc', 'high court of andhra pradesh', 'high court exam', 'junior assistant', 'copyist', 'typist', 'examiner', 'office subordinate', 'section officer', 'court jobs', 'హైకోర్టు']
     if e['id'] == 'tg-lawcet': words += ['lawcet', 'law cet', 'tg lawcet', 'ts lawcet', 'tslawcet', 'tglawcet', 'telangana lawcet', 'law entrance', 'llb entrance', '3 year llb', '5 year llb', 'tgche', 'tsche', 'osmania', 'legal aptitude', 'లాసెట్']
     if e['id'] == 'ap-lawcet': words += ['lawcet', 'law cet', 'ap lawcet', 'aplawcet', 'law entrance', 'llb entrance', '3 year llb', '5 year llb', 'apsche', 'legal aptitude', 'లాసెట్']
     if e['id'] == 'mpesb-group-4': words += ['mpesb', 'mp esb', 'vyapam', 'mppeb', 'peb', 'group 4', 'group-4', 'assistant grade 3', 'sahayak grade 3', 'steno', 'stenotypist', 'data entry operator', 'deo', 'clerk', 'madhya pradesh', 'mp gk', 'समूह 4', 'सहायक ग्रेड 3']
@@ -13056,6 +13136,7 @@ EXAM_NOTIF = {
     'tgpsc-group-2': 'tgpsc-group-2-notification-2026.html', 'sbi-po': 'sbi-po-2026-notification.html', 'ibps-so': 'ibps-so-2026-notification.html', 'ibps-rrb': 'ibps-rrb-clerk-2026-notification.html',
     'wbpsc-ido': 'wbpsc-ido-notification-2026.html', 'dsssb': 'dsssb-mts-je-notification-2026.html',
     'jkssb-je-civil': 'jkssb-je-civil-notification-2026.html', 'meghalaya-psc': 'meghalaya-psc-notification-2026.html',
+    'ap-high-court': 'ap-high-court-notification-2026.html',
 }   # a new exam with its own notification page: add it here too
 
 

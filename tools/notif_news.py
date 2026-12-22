@@ -2298,6 +2298,59 @@ NEW['jkssb-je-civil-notification-2026.html'] = dict(   # Anil, 16 Nov 2026 ("JKS
     ])
 ASOF_PAGE['jkssb-je-civil-notification-2026.html'] = '16 November 2026'
 
+NEW['ap-high-court-notification-2026.html'] = dict(   # Anil, 22 Dec 2026 (new exam AP High Court); facts from the High Court's Notification No.01/2026/Estt., dated 20.03.2026, and its notices of 19 May, 28 May and 19 Dec 2026 on aphc.gov.in, read on 22 Dec 2026
+    exam='ap-high-court', board='High Court of A.P.', site='aphc.gov.in', crumb='AP High Court Notification 2026', faq_asof='22 December 2026',
+    title='AP High Court Notification 2026: 300 Posts (Assistant, Examiner, Typist, Copyist, DEO, Section Officer), Exam Pattern, Final Key & Papers | Learn with Anil',
+    desc='High Court of Andhra Pradesh Notification No.01/2026/Estt. (20 March 2026): 300 posts including Assistant 78, Data Entry Operator 50, Typist 44, '
+         'Copyist 34, Computer Operator 31, Examiner 27 and Office Subordinate 20. CBT held 23–25 May 2026; final key published 19 December 2026. Pattern, '
+         'qualifying marks, age, fee and the official papers with answers.',
+    h1='AP High Court notification 2026: 300 posts, CBT held 23–25 May, final key out',
+    lede='The High Court of Andhra Pradesh, Amaravati, invited online applications for 300 posts in the High Court service (Notification No.01/2026/Estt., '
+         'dated 20 March 2026; applications 30 March to 19 April 2026). The computer-based tests were held from 23 to 25 May 2026, and the Master Question '
+         'Papers with the final key were published on aphc.gov.in on 19 December 2026, along with the selection and skill-test lists. Below: posts, eligibility, '
+         'exam pattern, qualifying marks and the official papers with answers.',
+    pdf='https://aphc.gov.in/docs/notification_1774248554_0.pdf', pdfname='High Court of A.P. Notification No.01/2026/Estt., dated 20.03.2026 (aphc.gov.in)',
+    sections=[
+      ('Key dates', 'table', [
+        ('Notification', 'No.01/2026/Estt., dated 20 March 2026 (posted on aphc.gov.in on 23 March 2026)'),
+        ('Online applications', '30 March to 19 April 2026, 11:59 pm, on aphc.gov.in'),
+        ('Hall tickets', 'From 19 May 2026'),
+        ('Computer-based test', '23, 24 and 25 May 2026, in shifts'),
+        ('Preliminary key and response sheets', '28 May 2026 (objections till 3 June 2026)'),
+        ('Final key, master question papers and selection / skill-test lists', '19 December 2026'),
+      ]),
+      ('Vacancies (300)', 'table+', (['Post', 'Vacancies', 'Pay scale (Rs.)'], [
+        ('Section Officer', '5', '57,100 – 1,47,760'), ('Senior System Officer', '1', '44,570 – 1,27,480'), ('Computer Operator', '31', '40,970 – 1,24,380'),
+        ('Assistant Librarian', '1', '40,970 – 1,24,380'), ('Librarian Grade-II', '1', '35,570 – 1,09,910'), ('U.D. Stenographer', '7', '34,580 – 1,27,480'),
+        ('Assistant', '78', '25,220 – 80,910'), ('Examiner', '27', '25,220 – 80,910'), ('Typist', '44', '25,220 – 80,910'), ('Copyist', '34', '25,220 – 80,910'),
+        ('Data Entry Operator', '50', '25,220 – 80,910'), ('Stenographer', '1', '25,220 – 80,910'), ('Office Subordinate', '20', '20,000 – 61,960'),
+        ('Total', '300', '')])),
+      ('Exam pattern', 'list', [
+        'A computer-based test of 80 questions, 1 mark each, in 90 minutes, in English and Telugu (English prevails in case of doubt).',
+        'Section Officer: General Knowledge 20, Mental Ability 10 and Law (Civil & Criminal) 50, at degree standard.',
+        'Senior System Officer, Computer Operator, Assistant Librarian, Librarian Grade-II, U.D. Stenographer, Assistant, Examiner, Typist, Copyist, Data Entry '
+        'Operator and Stenographer: one common test of General Knowledge 40 and Mental Ability 40, at degree standard.',
+        'Office Subordinate: General Knowledge 50 and Mental Ability 30, at 10th-class standard.',
+        'Minimum qualifying marks: 40% for OC and EWS, 35% for BC, 30% for SC, ST and PwBD. Scores of different shifts are normalised.',
+        'Section Officer, Assistant Librarian, Librarian Gr-II, Assistant, Examiner and Office Subordinate are selected on the CBT marks. For Senior System Officer, '
+        'Computer Operator, the stenographer posts, Typist, Copyist and Data Entry Operator the CBT only shortlists; selection is on a separate skill test.']),
+      ('Who could apply', 'list', [
+        'Assistant and Examiner: a degree in Arts, Science, Commerce or Law. Typist and Copyist: a degree and the Government Technical Examination in English '
+        'typewriting, Higher Grade (45 w.p.m.). Data Entry Operator: a degree with Computer Science as a main subject and English typewriting Higher Grade.',
+        'Section Officer: a degree in Law (3 or 5 years). Office Subordinate: a pass in 7th class; candidates with qualifications above Intermediate were not considered.',
+        'Age: 18 to 42 years on 1 January 2026 (G.O.Ms.No.109 of 8 October 2025), with 5 years more for SC, ST, BC and EWS and 10 years for persons with disabilities.',
+        'Fee: Rs. 800 for OC, EWS and BC; Rs. 400 for SC, ST and PH candidates (concession for SC/ST of Andhra Pradesh only), separately for each post.']),
+    ],
+    faqs=[
+      ('Is the AP High Court final answer key 2026 out?', 'Yes. On 19 December 2026 the High Court published the Master Question Papers with the final key for all shifts of the 23–25 May 2026 CBT, after deciding the objections. Learn with Anil has all 9 papers with that key and an explanation for each question.'),
+      ('How many posts are in the AP High Court notification 2026?', '300: Assistant 78, Data Entry Operator 50, Typist 44, Copyist 34, Computer Operator 31, Examiner 27, Office Subordinate 20, U.D. Stenographer 7, Section Officer 5, and one each of Senior System Officer, Assistant Librarian, Librarian Grade-II and Stenographer.'),
+      ('What is the AP High Court exam pattern?', '80 questions of 1 mark in 90 minutes, in English and Telugu. The common test for most posts has 40 General Knowledge and 40 Mental Ability questions; the Section Officer paper has 50 Law questions, and the Office Subordinate paper 50 GK and 30 Mental Ability at 10th-class level.'),
+      ('What are the qualifying marks in the AP High Court CBT?', '40% for OC and EWS, 35% for BC and 30% for SC, ST and PwBD candidates.'),
+      ('Is there a skill test for Typist, Copyist and Data Entry Operator?', 'Yes. For Typist, Copyist, Data Entry Operator, the stenographer posts, Computer Operator and Senior System Officer the CBT only shortlists candidates; the final selection is on the skill test. The provisional list for the skill test came out on 19 December 2026.'),
+      ('Is the AP High Court notification the same as the district court recruitment?', 'No. This notification is for posts in the High Court itself at Amaravati. The district judiciary (district courts) recruits Junior Assistant, Typist, Copyist, Field Assistant, Examiner, Office Subordinate and other posts through separate notifications; its CBT has a similar GK and Mental Ability pattern.'),
+    ])
+ASOF_PAGE['ap-high-court-notification-2026.html'] = '22 December 2026'
+
 NEW['meghalaya-psc-notification-2026.html'] = dict(   # Anil, 16 Nov 2026 ("Meghalaya PSC ... do it"); facts from MPSC Advt. No. 01/2026-2027 of 12 Nov 2026 (mpsc.meghalaya.gov.in), read on 16 Nov 2026
     exam='meghalaya-psc', board='Meghalaya PSC', site='mpsc.meghalaya.gov.in', crumb='Meghalaya PSC Notification 2026', faq_asof='16 November 2026',
     title='Meghalaya PSC Notification 2026 (Advt. 01/2026-27): 20 Posts, Apply by 12 December, Age, Fee, Screening Test & Previous Papers | Learn with Anil',

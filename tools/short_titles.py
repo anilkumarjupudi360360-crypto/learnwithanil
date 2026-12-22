@@ -65,6 +65,7 @@ EXAM_HOME_TITLES = {
     'ssc-gd-constable': 'SSC GD Constable Previous Year Question Papers with Answers',
     'ssc-mts': 'SSC MTS Previous Year Question Papers with Answers',
     'tg-lawcet': 'TG LAWCET Previous Year Question Papers with Answers',
+    'ap-high-court': 'AP High Court Previous Year Question Papers with Answers',
     'tg-tet': 'TG TET Previous Year Question Papers with Answers',
     'tgpsc-amvi': 'TGPSC AMVI Previous Year Question Papers with Answers',
     'tgpsc-fro': 'TGPSC FRO Previous Year Question Papers with Answers',
