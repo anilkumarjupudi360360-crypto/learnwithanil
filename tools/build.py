@@ -2186,6 +2186,8 @@ APL_PAPERS = [
   _apl('al25b', 2025, '5-year LLB', '', '5 June 2025', 'ఏపీ లాసెట్ 2025 — ఐదేళ్ల ఎల్‌ఎల్‌బీ'),
   _apl('al24a', 2024, '3-year LLB', '', '9 June 2024', 'ఏపీ లాసెట్ 2024 — మూడేళ్ల ఎల్‌ఎల్‌బీ'),
   _apl('al24b', 2024, '5-year LLB', '', '9 June 2024', 'ఏపీ లాసెట్ 2024 — ఐదేళ్ల ఎల్‌ఎల్‌బీ'),
+  _apl('al23a', 2023, '3-year LLB', 'Shift 2', '20 May 2023', 'ఏపీ లాసెట్ 2023 — మూడేళ్ల ఎల్‌ఎల్‌బీ'),
+  _apl('al23b', 2023, '5-year LLB', 'Shift 2', '20 May 2023', 'ఏపీ లాసెట్ 2023 — ఐదేళ్ల ఎల్‌ఎల్‌బీ'),
 ]
 TGL_BLURB = ('TG LAWCET: 120 multiple-choice questions in 90 minutes on a computer, in English and Telugu, 1 mark each with no negative marking: '
              'General Knowledge & Mental Ability (30), Current Affairs (30) and Aptitude for the Study of Law (60).')
@@ -2212,7 +2214,7 @@ def FAQ_APL(total, npapers):
     return [
       ('Where are the AP LAWCET previous year question papers?',
        'APSCHE publishes the master question papers with the preliminary key on cets.apsche.ap.gov.in after each exam. This page has the AP LAWCET 2026, '
-       f'2025 and 2024 papers (3-year LLB and 5-year LLB), {total} questions in English and Telugu with APSCHE\'s key and an explanation for each.'),
+       f'2025, 2024 and 2023 papers (3-year LLB and 5-year LLB), {total} questions in English and Telugu with APSCHE\'s key and an explanation for each.'),
       ('What is the AP LAWCET exam pattern?',
        '120 multiple-choice questions in 90 minutes, 1 mark each, no negative marking: Part A General Knowledge & Mental Ability 30, Part B Current Affairs 30 '
        'and Part C Aptitude for the Study of Law 60. The 3-year and 5-year LLB papers are separate but follow the same pattern. The qualifying mark is 35% '
@@ -3189,7 +3191,7 @@ def mts_text():
 
 # ---------- SSC CHSL (Combined Higher Secondary Level, 10+2): Tier-I 2025 shift papers from SSC's own response sheets ----------
 # Anil, 16 Nov 2026: "SSC CHSL: Tier-1 runs 30 Nov – 31 Dec ... carry on". Sources: candidates' response sheets of CHSL 2025 Tier-I at the answer-key stage
-# (13, 18 and 25 November via Prepp's CDN, 14 and 15 November via PW's Drive; 15 November Shift 3's sheet shows no correct option for Q1, which is left out), answer = the option SSC marked correct (green, or yellow where the candidate missed it).
+# (13, 18 and 25 November via Prepp's CDN, 14, 15, 19 and 21 November via PW's Drive; 15 Nov Shift 3, 19 and 21 Nov omit Q1, whose key mark is missing on PW's copy), answer = the option SSC marked correct (green, or yellow where the candidate missed it).
 # The sheets print Parts B-D in English and Hindi (SSC's own Hindi); Part A English only. Work files (container only): /home/claude/chsl.
 CHSL_BLURB = ('Tier-I: English Language, General Intelligence, Quantitative Aptitude and General Awareness, 25 questions each: 100 questions, 200 marks, '
               '60 minutes, 0.5 mark cut for a wrong answer. In the 2026 cycle each section has its own 15-minute timer. Tier-I shortlists for Tier-II.')
@@ -3206,6 +3208,8 @@ CHSL_PAPERS = [
   _chsl('n15s1', '15 November', 1, '10:00 AM', 'chsl-2025-15nov-shift1.txt'),
   _chsl('n15s3', '15 November', 3, '5:00 PM', 'chsl-2025-15nov-shift3.txt'),
   _chsl('n18s1', '18 November', 1, '10:00 AM', 'chsl-2025-18nov-shift1.txt'),
+  _chsl('n19s2', '19 November', 2, '1:30 PM', 'chsl-2025-19nov-shift2.txt'),
+  _chsl('n21s1', '21 November', 1, '10:00 AM', 'chsl-2025-21nov-shift1.txt'),
   _chsl('n25s3', '25 November', 3, '5:00 PM', 'chsl-2025-25nov-shift3.txt'),
 ]
 CHSL_SUBJECTS = [x for x in CGL_SUBJECTS if x[0] != 'comp']
@@ -6300,13 +6304,13 @@ def exam_confs():
            te_name='ఏపీ లాసెట్', te_paper='ప్రశ్నాపత్రం', subj_te=APL_SUBJ_TE,
            title='AP LAWCET Previous Year Question Papers with Answers – 2026, 2025 3-Year & 5-Year LLB, English & Telugu | Learn with Anil',
            h1='AP LAWCET previous year question papers <em>with answers.</em>',
-           l2line='ఏపీ లాసెట్ 2026, 2025, 2024 ప్రశ్నాపత్రాలు (మూడేళ్ల, ఐదేళ్ల ఎల్‌ఎల్‌బీ) APSCHE కీ సమాధానాలతో, ప్రతి ప్రశ్నకు వివరణ — తెలుగు, ఇంగ్లీష్‌లో.',
+           l2line='ఏపీ లాసెట్ 2026, 2025, 2024, 2023 ప్రశ్నాపత్రాలు (మూడేళ్ల, ఐదేళ్ల ఎల్‌ఎల్‌బీ) APSCHE కీ సమాధానాలతో, ప్రతి ప్రశ్నకు వివరణ — తెలుగు, ఇంగ్లీష్‌లో.',
            aka=('Andhra Pradesh Law Common Entrance Test (AP LAWCET) for admission to 3-year and 5-year LLB courses, '
                 'conducted by APSCHE (Andhra Pradesh State Council of Higher Education).'),
            aka_short='AP LAWCET (APSCHE law entrance)',
-           desc=lambda t: (f"AP LAWCET previous year question papers: 2026, 2025 and 2024 papers (3-year LLB and 5-year LLB) with APSCHE's key, "
+           desc=lambda t: (f"AP LAWCET previous year question papers: 2026, 2025, 2024 and 2023 papers (3-year LLB and 5-year LLB) with APSCHE's key, "
                            f"{t:,} questions in English and Telugu with explanations: GK & Mental Ability, Current Affairs and Aptitude for the Study of Law."),
-           eyebrow='APSCHE · AP LAWCET · 3-year &amp; 5-year LLB · 2026, 2025 &amp; 2024',
+           eyebrow='APSCHE · AP LAWCET · 3-year &amp; 5-year LLB · 2026 to 2023',
            papers_note=("Each paper is APSCHE's own Master Question Paper with Preliminary Key for AP LAWCET (cets.apsche.ap.gov.in): the option marked "
                         "correct there is the answer. Every question is in English and Telugu as shown on the exam screen.")),
       dict(id='mpesb-group-4', dir='mpesb-group-4', src='mpesb-group-4', key='mp-g4', name='MPESB Group-4', short='MPESB Group-4', seo='MPESB Group 4',
