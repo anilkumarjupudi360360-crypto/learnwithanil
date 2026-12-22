@@ -13591,7 +13591,7 @@ def pyq_page(conf, papers, questions):
               if free else '')
     guide = (f'<p class="note"><b>Syllabus, exam pattern and topic weightage:</b> <a href="/{exam_guides.rel_of(conf)}">{esc(GUIDES[conf["id"]]["name"])} syllabus &amp; exam pattern, with the questions per subject in these papers</a></p>'
              if conf['id'] in GUIDES else '') + topic_pages.pyq_links_html(sys.modules[__name__], conf) + chapter_notes.link_html(sys.modules[__name__], conf) + gk_pages.pyq_links_html(sys.modules[__name__], conf) + elig_tool.link_html(sys.modules[__name__], conf) + marks_calc.link_html(sys.modules[__name__], conf) + lang_pages.en_link_html(sys.modules[__name__], conf)   # ChatGPT roadmap W2 (13 Dec), W4 and W6 (14 Dec 2026), W5 (15 Dec)
-    body = (banner + guide + course + free_sample_html(conf, papers, questions, sample)
+    body = (banner + guide + course + sec_pdfs_html(conf) + free_sample_html(conf, papers, questions, sample)
             + '<h2>Practise by subject and topic</h2><p>' + ((f'Free with {ftx[0]} (all papers with the All-in-One Pass)') if part else 'Free' if free else 'With the All-in-One Pass') + ': pick a subject to build a quiz from every paper, or build your own topic-wise quiz.</p>'
             + subjects_html(conf, questions) + features_html(pb, ('practice',))
             + f'<h2>Practise your mistakes</h2><p>{TOOLS_NOTE}</p>' + features_html(pb, ('mistakes',))
@@ -13698,7 +13698,8 @@ def sectional_page(conf, papers, questions):
         return rel, static_page(0 if conf['dir'] else 1, title, desc, can, f'{seo} sectional tests', lede, body,
                                 [('Home', SITE_URL + '/'), (conf['name'], SITE_URL + pb), ('Sectional tests', can)], conf)
     body = (f'<h2>PYQ sectionals</h2><p>Each test has every real previous question from one subject, in one go, with a timer. 🔒 Opens with the ₹{PAY["pyq_price"]} All-in-One Pass, which also opens every mock test series and the study books.</p>'
-            '<ol class="qs">' + rows + '</ol>' + buy_box(conf, 'pyq') + mock_part + '<h2>Plans</h2>' + plans_html(conf))
+            '<ol class="qs">' + rows + '</ol>' + sec_pdfs_html(conf) + buy_box(conf, 'pyq') + mock_part + '<h2>Plans</h2>' + plans_html(conf)
+            + (pdf_inline_js(conf) if sec_pdfs_html(conf) else ''))
     lede = esc(f'Practise {seo} one section at a time: timed tests from real previous questions in every subject'
                + (f', and sectional mocks from {mk["name"]}.' if mk else '.'))
     return rel, static_page(0 if conf['dir'] else 1, title, desc, can, f'{seo} sectional tests', lede, body,
@@ -13772,7 +13773,22 @@ def mock_pdf_link(conf, mock_id):
 
 def paper_bks(conf):
     """The booklets of an exam's previous papers themselves (not the mocks' booklets or the Answers & explanations PDFs)."""
-    return [v for v in BOOKLETS.get(conf['id'], {}).values() if not v.get('mock') and not v.get('ex')]
+    return [v for v in BOOKLETS.get(conf['id'], {}).values() if not v.get('mock') and not v.get('ex') and not v.get('sec')]
+
+
+def sec_pdfs_html(conf):
+    """'Subject-wise PYQ PDFs' block: the booklets with a 'sec' label (APPSC Group-I History / Polity / Geography, Anil 22 Dec 2026:
+    "make appsc group-1 pyqs sectional questions....pdf downloadable...under lock...who bought pass...able to download them"), else ''."""
+    bs = [(k, v) for k, v in BOOKLETS.get(conf['id'], {}).items() if v.get('sec')]
+    order = ['secih', 'secpol', 'secgeo']
+    bs.sort(key=lambda kv: (order.index(kv[0]) if kv[0] in order else 99, kv[0]))
+    if not bs: return ''
+    pb = conf['pb']
+    return (f'<section class="card" style="padding:14px 16px;margin:16px 0;background:#E8F6EE;border:1px solid #9FD8B8"><h2 style="margin-top:0">📄 Subject-wise PYQ PDFs</h2>'
+            f'<p>Every previous {esc(conf["seo"])} Prelims question of one subject in one PDF, topic by topic, in English and {esc(conf["l2"]["name"])}, '
+            f'with the official answer and an explanation for each. 🔒 With the ₹{PAY["pyq_price"]} All-in-One Pass.</p><p>'
+            + ' '.join(f'<a class="mbtn mpdf" href="{pb}?pdf={k}"{pdf_attrs(conf, k)}><span class="lk" aria-hidden="true">🔒 </span>⬇ {esc(v["sec"])} · {v.get("n", "")} questions · {v["pages"]} pages</a>' for k, v in bs)
+            + '</p></section>')
 
 
 def ex_pdf_link(conf, pid, cls, style=''):

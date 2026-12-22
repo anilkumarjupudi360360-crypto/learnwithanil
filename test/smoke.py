@@ -761,7 +761,7 @@ async def main():
                     await bp.add_init_script(REGISTERED); bp.on('pageerror', lambda e: errors.append(f'booklet pageerror: {e}'))
                     await bp.goto(URL + edir + '/papers/'); await bp.wait_for_timeout(900)
                     btns = bp.locator('[data-act="paperpdf"]')
-                    if await btns.count() != len(papers_ex): errors.append(f'{eid}: {await btns.count()} PDF buttons for {len(papers_ex)} paper booklets'); await bp.close(); continue
+                    if await btns.count() != len([k for k, v in papers_ex.items() if not v.get('sec')]): errors.append(f'{eid}: {await btns.count()} PDF buttons for {len(papers_ex)} paper booklets')   # subject-wise PDFs (sec) are on the PYQs and sectional pages, not the papers view; await bp.close(); continue
                     if not paid:
                         await btns.first.click(); await bp.wait_for_timeout(600)
                         if not await bp.locator('#payDlg[open]').count(): errors.append(f'{eid}: PDF button without a pass did not open the checkout')
