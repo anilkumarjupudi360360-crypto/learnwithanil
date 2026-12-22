@@ -3117,14 +3117,22 @@ KLP_PAPERS = [
        title='Kerala PSC Police Constable (APB) / Woman Police Constable Exam 2026 (20 June) Question Paper 58/2026', notif='Kerala PSC question paper 58/2026 · Booklet A',
        held='20 June 2026', key="Kerala PSC's final answer key", fmt='mcq', slug='kerala-psc-police-constable-2026-question-paper-with-answers',
        kwname='Kerala PSC Police Constable 2026', blurb=KLP_BLURB, mins=75),
+  dict(id='kg26', file='kerala-psc-lgs-ldc-prelims-2026-066.txt', year=2026, stage='Preliminary', short='LGS / LDC Prelims 2026 · 18 July',
+       title='Kerala PSC LGS, Storeman & LDC (SSLC Level) Preliminary Exam 2026 (18 July) Question Paper 066/2026', notif='Kerala PSC question paper 066/2026 · Booklet A',
+       held='18 July 2026', key="Kerala PSC's final answer key", fmt='mcq', slug='kerala-psc-lgs-ldc-prelims-2026-066-question-paper-with-answers',
+       kwname='Kerala PSC LGS LDC 2026 (066)', blurb=KLP_BLURB, mins=75),
+  dict(id='ka26', file='kerala-psc-accountant-2026.txt', year=2026, stage='Written', short='Accountant / Junior Accountant 2026 · 25 April',
+       title='Kerala PSC Accountant / Junior Accountant / Accounts Clerk Exam 2026 (25 April) Question Paper 041/2026', notif='Kerala PSC question paper 041/2026 · Booklet A',
+       held='25 April 2026', key="Kerala PSC's final answer key", fmt='mcq', slug='kerala-psc-accountant-2026-question-paper-with-answers',
+       kwname='Kerala PSC Accountant 2026', blurb=KLP_BLURB, mins=75),
 ]
 KLP_SUBJECTS = [
   ('hist', 'History', 'history', ['Ancient India', 'Medieval India', 'Modern India', 'World History']),
   ('kerala', 'Kerala: History, Renaissance & Culture', 'kerala', ['Kerala History', 'Kerala Renaissance', 'Kerala Geography', 'Kerala Heritage', 'Kerala Economy',
                                                                   'Kerala Welfare Schemes', 'Arts & Literature', 'Literature & Awards', 'Cinema', 'Sports']),
   ('geo', 'Geography', 'geography', ['Physical Geography', 'Indian Geography', 'World Geography', 'Climate & Environment', 'Environment & Ecology',
-                                     'Maps & Representation', 'Minerals', 'Crops', 'Disaster Management']),
-  ('eco', 'Economy', 'economy', ['Indian Economy', 'Planning', 'Agriculture', 'Money & Banking', 'Public Finance', 'Schemes']),
+                                     'Maps & Representation', 'Minerals', 'Crops', 'Disaster Management', 'Energy Resources']),
+  ('eco', 'Economy', 'economy', ['Indian Economy', 'Planning', 'Agriculture', 'Money & Banking', 'Public Finance', 'Schemes', 'Microeconomics', 'Macroeconomics']),
   ('pol', 'Constitution & Polity', 'constitution-polity', ['Indian Constitution', 'Polity & Governance', 'Elections', 'Human Rights', 'Consumer Rights',
                                                            'Right to Information', 'National Symbols']),
   ('ca', 'Current Affairs', 'current-affairs', ['Kerala Current Affairs', 'National Current Affairs', 'Environment Current Affairs', 'Sports Current Affairs']),
@@ -3135,12 +3143,24 @@ KLP_SUBJECTS = [
                                           'Percentage', 'Profit & Loss', 'Simple & Compound Interest', 'Ratio & Proportion', 'Averages', 'Ages', 'Time & Work',
                                           'Speed, Time & Distance', 'Arithmetic Progression', 'Number Patterns', 'Mensuration']),
   ('rea', 'Mental Ability & Reasoning', 'reasoning', ['Number Series', 'Letter Series', 'Analogy', 'Odd One Out', 'Coding-Decoding', 'Blood Relations',
-                                                      'Direction Sense', 'Calendar', 'Clocks']),
+                                                      'Direction Sense', 'Calendar', 'Clocks', 'Mathematical Operations']),
   ('eng', 'English', 'english', ['Articles', 'Tenses', 'Subject-Verb Agreement', 'Question Tags', 'Conditionals', 'Gerunds & Infinitives', 'Prepositions',
                                  'Conjunctions', 'Degrees of Comparison', 'Sentence Types', 'Active & Passive Voice', 'Direct & Indirect Speech', 'Spelling',
                                  'Synonyms', 'Antonyms', 'Vocabulary', 'Collective Nouns', 'Prefixes', 'Phrasal Verbs', 'Idioms', 'One-Word Substitution',
                                  'Foreign Phrases', 'Abbreviations']),
   ('mal', 'Malayalam', 'malayalam', ['Malayalam Vocabulary', 'Malayalam Grammar', 'Malayalam Spelling', 'Malayalam Idioms']),
+  ('acc', 'Financial Accounting', 'financial-accounting', ['Accounting Concepts', 'Final Accounts', 'Partnership Accounts', 'Consignment Accounts', 'Company Accounts']),
+  ('fin', 'Financial Management', 'financial-management', ['Cost of Capital', 'Leverage', 'Capital Structure', 'Dividend Policy', 'Inventory Management', 'Cash Management']),
+  ('cost', 'Cost Accounting', 'cost-accounting', ['Cost Accounting Basics', 'Cost Concepts', 'Materials', 'Labour', 'Overheads', 'Marginal Costing', 'Standard Costing']),
+  ('mgmt', 'Management', 'management', ['Nature of Management', 'Management Thought', 'Management Planning', 'Organising', 'Staffing', 'Directing', 'Leadership',
+                                        'Motivation', 'Communication', 'Coordinating']),
+  ('corp', 'Company Law', 'company-law', ['Company Law', 'Company Management', 'Company Meetings', 'Company Disclosures', 'Winding Up']),
+  ('mkt', 'Capital & Money Market', 'capital-market', ['Capital Market', 'Money Market']),
+  ('tax', 'Income Tax & GST', 'income-tax-gst', ['Income Tax', 'Residential Status', 'Exempt Incomes', 'Salaries', 'House Property', 'GST']),
+  ('marketing', 'Marketing', 'marketing', ['Consumer Behaviour', 'Segmentation', 'Positioning', 'Marketing Strategy', 'Product', 'New Product Development',
+                                           'Product Life Cycle']),
+  ('audit', 'Auditing', 'auditing', ['Internal Check', 'Internal Audit', 'Audit Programme', 'Audit Control', 'Audit Documentation', 'Vouching', 'Frauds',
+                                     'Investigation']),
   ('law', 'Criminal Law (Police)', 'criminal-law', ['Bharatiya Nyaya Sanhita', 'Bharatiya Nagarik Suraksha Sanhita', 'Bharatiya Sakshya Adhiniyam',
                                                     'Kerala Police Act', 'NDPS Act', 'IT Act', 'POCSO Act', 'RTI Act']),
 ]
@@ -3149,9 +3169,10 @@ KLP_SUBJECTS = [
 def FAQ_KLP(total, npapers):
     return [
       ('Where can I get Kerala PSC previous year question papers with answers?',
-       f'This page has {total} questions from {npapers} Kerala PSC OMR papers of 2026: the Degree Level Preliminary (048/2026, 16 May 2026), the Last '
-       'Grade Servants, Storeman and LDC SSLC-level Preliminary (072/2026, 1 August 2026) and the Police Constable / Woman Police Constable test '
-       '(58/2026, 20 June 2026). Each is Kerala PSC\'s own Booklet A, with every answer from its final answer key and an explanation.'),
+       f'This page has {total} questions from {npapers} Kerala PSC OMR papers of 2026: the Degree Level Preliminary (048/2026, 16 May), two Last '
+       'Grade Servants, Storeman and LDC SSLC-level Preliminary papers (066/2026, 18 July, and 072/2026, 1 August), the Police Constable / Woman '
+       'Police Constable test (58/2026, 20 June) and the Accountant / Junior Accountant test (041/2026, 25 April). Each is Kerala PSC\'s own '
+       'Booklet A, with every answer from its final answer key and an explanation.'),
       ('Are the answers official?',
        'Yes. Every answer is from Kerala PSC\'s final answer key for Booklet A, published on keralapsc.gov.in. Questions the PSC deleted are left out. '
        'The English translations of the Malayalam-medium papers and all the explanations are by Learn with Anil; where a key answer looks doubtful, '
@@ -3165,7 +3186,8 @@ def FAQ_KLP(total, npapers):
        'penalty for questions left blank.'),
       ('Which subjects come in Kerala PSC exams?',
        'History and the Kerala renaissance, geography, economy, the Constitution, current affairs, science, simple arithmetic and mental ability, '
-       'English and Malayalam, plus computers in the degree-level paper and criminal law (BNS, BNSS, BSA, the Kerala Police Act, NDPS, IT and POCSO '
+       'English and Malayalam, plus computers in the degree-level paper, commerce (accounting, costing, finance, company law, tax, marketing and '
+       'auditing) in the Accountant paper, and criminal law (BNS, BNSS, BSA, the Kerala Police Act, NDPS, IT and POCSO '
        'Acts) in the Police Constable paper. The sectional tests here take all previous questions of one subject.'),
       ('Is there a Kerala PSC mock test?',
        'Yes. Each paper can be taken as a full 75-minute mock test with negative marking. Answers and explanations open with the ₹149 All-in-One Pass, '
@@ -6766,14 +6788,14 @@ def exam_confs():
              'eco': 'സാമ്പത്തിക ശാസ്ത്രം', 'pol': 'ഭരണഘടന', 'ca': 'ആനുകാലികം', 'sci': 'ശാസ്ത്രം', 'it': 'കമ്പ്യൂട്ടർ', 'math': 'ഗണിതം',
              'rea': 'മാനസിക ശേഷി', 'eng': 'ഇംഗ്ലീഷ്', 'mal': 'മലയാളം', 'law': 'നിയമം'},
            keyname="Kerala PSC's answer key", keyshort="Kerala PSC's key",
-           title="Kerala PSC Previous Year Question Papers with Answers – Degree Level Prelims, LGS/LDC & Police Constable 2026 | Learn with Anil",
+           title="Kerala PSC Previous Year Question Papers with Answers – LGS/LDC, Degree Level Prelims, Police Constable & Accountant 2026 | Learn with Anil",
            h1='Kerala PSC previous year question papers <em>with answers.</em>',
            aka=('Kerala Public Service Commission OMR exams of 2026 — Degree Level Preliminary, Last Grade Servants / LDC (SSLC level) Preliminary and '
                 'Police Constable — Kerala PSC\'s own Booklet A with its final answer keys.'),
            aka_short='Kerala Public Service Commission (KPSC): LDC, LGS, Degree Level & Police Constable',
            l2line='കേരള പി.എസ്.സി. മുൻവർഷ ചോദ്യപേപ്പറുകൾ — പി.എസ്.സി.യുടെ അന്തിമ ഉത്തരസൂചികയോടെ, മലയാളത്തിലും ഇംഗ്ലീഷിലും.',
-           desc=lambda t: (f"Kerala PSC previous year question papers with answers: Degree Level Preliminary 048/2026, LGS/Storeman/LDC SSLC-level "
-                           f"Preliminary 072/2026 and Police Constable 58/2026 (Kerala PSC's own booklets), {t:,} questions in English and Malayalam with "
+           desc=lambda t: (f"Kerala PSC previous year question papers with answers: LGS/Storeman/LDC SSLC-level Preliminary 066/2026 and 072/2026, "
+                           f"Degree Level Preliminary 048/2026, Police Constable 58/2026 and Accountant 041/2026 (Kerala PSC's own booklets), {t:,} questions in English and Malayalam with "
                            f"the PSC's final keys and explanations; Kerala renaissance, GK, maths and law subject-wise practice and 75-minute mock tests."),
            eyebrow='Kerala PSC · LDC, LGS, Degree Level & Police',
            papers_note=("Each paper is Kerala PSC's own Question Booklet A (published on keralapsc.gov.in with its answer keys), with every answer from the "
