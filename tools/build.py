@@ -3273,7 +3273,7 @@ def mts_text():
 
 # ---------- SSC CHSL (Combined Higher Secondary Level, 10+2): Tier-I 2025 shift papers from SSC's own response sheets ----------
 # Anil, 16 Nov 2026: "SSC CHSL: Tier-1 runs 30 Nov – 31 Dec ... carry on". Sources: candidates' response sheets of CHSL 2025 Tier-I at the answer-key stage
-# (13, 18 and 25 November via Prepp's CDN, 14, 15, 17, 19, 21, 26, 27 and 29 November via PW's Drive; 15 Nov Shift 3, 19 and 21 Nov omit Q1, whose key mark is missing on PW's copy; 27 Nov S1 omits Part C (Q51-75), which on PW's copy is the Shift 2 sheet's), answer = the option SSC marked correct (green, or yellow where the candidate missed it).
+# (13, 18 and 25 November via Prepp's CDN, 14, 15, 17, 19, 20, 21, 22, 26, 27 and 29 November via PW's Drive; 15 Nov Shift 3, 19 and 21 Nov omit Q1, whose key mark is missing on PW's copy; 27 Nov S1 omits Part C (Q51-75), which on PW's copy is the Shift 2 sheet's), answer = the option SSC marked correct (green, or yellow where the candidate missed it).
 # The sheets print Parts B-D in English and Hindi (SSC's own Hindi); Part A English only. Work files (container only): /home/claude/chsl.
 CHSL_BLURB = ('Tier-I: English Language, General Intelligence, Quantitative Aptitude and General Awareness, 25 questions each: 100 questions, 200 marks, '
               '60 minutes, 0.5 mark cut for a wrong answer. In the 2026 cycle each section has its own 15-minute timer. Tier-I shortlists for Tier-II.')
@@ -3292,7 +3292,10 @@ CHSL_PAPERS = [
   _chsl('n17s1', '17 November', 1, '10:00 AM', 'chsl-2025-17nov-shift1.txt'),
   _chsl('n18s1', '18 November', 1, '10:00 AM', 'chsl-2025-18nov-shift1.txt'),
   _chsl('n19s2', '19 November', 2, '1:30 PM', 'chsl-2025-19nov-shift2.txt'),
+  _chsl('n20s1', '20 November', 1, '10:00 AM', 'chsl-2025-20nov-shift1.txt'),
   _chsl('n21s1', '21 November', 1, '10:00 AM', 'chsl-2025-21nov-shift1.txt'),
+  _chsl('n21s3', '21 November', 3, '5:00 PM', 'chsl-2025-21nov-shift3.txt'),
+  _chsl('n22s2', '22 November', 2, '1:30 PM', 'chsl-2025-22nov-shift2.txt'),
   _chsl('n25s3', '25 November', 3, '5:00 PM', 'chsl-2025-25nov-shift3.txt'),
   _chsl('n26s2', '26 November', 2, '1:30 PM', 'chsl-2025-26nov-shift2.txt'),
   _chsl('n27s1', '27 November', 1, '10:00 AM', 'chsl-2025-27nov-shift1.txt'),
