@@ -34,9 +34,11 @@
  *   INSTAMOJO_CLIENT_ID, INSTAMOJO_CLIENT_SECRET   (Instamojo dashboard → API & Plugins; "API v2")
  *   INSTAMOJO_SALT                                 (Instamojo private salt, used to check webhooks)
  *   INSTAMOJO_API (optional)                       defaults to https://api.instamojo.com
- *   PAY_GATEWAY                                    'cashfree' sends every new checkout to Cashfree; anything else (or not set) keeps Instamojo
+ *   PAY_GATEWAY                                    'razorpay' or 'cashfree' sends every new checkout there; anything else (or not set) keeps Instamojo
  *   CASHFREE_APP_ID, CASHFREE_SECRET               (Cashfree dashboard → Developers → API Keys; the production keys)
  *   CASHFREE_ENV (optional)                        'sandbox' to try Cashfree with its test keys; defaults to production
+ *   RAZORPAY_KEY_ID, RAZORPAY_KEY_SECRET           (Razorpay dashboard → Account & Settings → API Keys); used when PAY_GATEWAY = razorpay
+ *                                                  (test keys rzp_test_… for trying it, live keys rzp_live_… for real payments)
  *
  * Cashfree (Anil, 4 Nov 2026): Instamojo's free plan takes 5% + ₹3 (+ GST) of every ₹45 pass, about ₹6.20. New checkouts move to
  * Cashfree once PAY_GATEWAY = cashfree and its two keys are set. Payments already made on Instamojo keep working (verify, webhook
@@ -71,6 +73,7 @@ function doPost(e) {
     if (e && e.parameter && e.parameter.mac) return webhook(formParams_(e));   // Instamojo → form-encoded, signed
     const b = JSON.parse((e && e.postData && e.postData.contents) || '{}');
     if (b && b.data && b.data.order && /WEBHOOK/.test(String(b.type || ''))) return cfWebhook_(b);   // Cashfree → JSON (notify_url)
+    if (b && b.event && b.payload && /^payment_link\./.test(String(b.event))) return rzWebhook_(b);   // Razorpay → JSON (dashboard webhook)
     const exam = String(b.exam || '');
     if (!/^[a-z0-9-]{2,40}$/.test(exam)) return out({ok: false, error: 'Unknown exam.'});
     // Student accounts (Anil, 2 Nov 2026: "student logins ... no need to login again and again ... like JioHotstar").
@@ -114,7 +117,7 @@ function cell_(s) { s = String(s || '').trim(); return /^[=+\-@]/.test(s) ? "'" 
 function grievance(b, exam) {
   const phone = phoneOf(b.phone), name = String(b.name || '').trim().slice(0, 80), email = String(b.email || '').trim().slice(0, 100);
   const msg = String(b.message || '').trim().slice(0, 2000), cat = GRIEV_CATS.indexOf(String(b.category)) >= 0 ? String(b.category) : 'Other';
-  if (!name || !phone) return {ok: false, error: 'Please give your name and a valid 10-digit mobile number.'};
+  if (!name || !phone) return {ok: false, error: 'Please give your name and a valid mobile number (outside India: + and country code).'};
   if (msg.length < 10) return {ok: false, error: 'Please describe the problem in a sentence or two.'};
   const sh = sheet('grievances', GRIEV_HEAD);
   const lock = LockService.getScriptLock(); lock.waitLock(20000);
@@ -125,13 +128,27 @@ function grievance(b, exam) {
     if (mine >= 5) return {ok: false, error: 'You have already sent 5 complaints today. We will reply to them soon.'};
     if (n >= 300) return {ok: false, error: 'Too many complaints today. Please WhatsApp +91 94947 92739.'};
     const ticket = 'LWA-' + today.replace(/-/g, '').slice(2) + '-' + String(n + 1).padStart(3, '0');
-    sh.appendRow([new Date(), ticket, cell_(name), phone, cell_(email), exam, cat, cell_(String(b.payment_id || '').slice(0, 60)), cell_(msg), 'new', '']);
+    sh.appendRow([new Date(), ticket, cell_(name), cell_(phone), cell_(email), exam, cat, cell_(String(b.payment_id || '').slice(0, 60)), cell_(msg), 'new', '']);
     return {ok: true, ticket: ticket};
   } finally { lock.releaseLock(); }
 }
 
 function out(o) { return ContentService.createTextOutput(JSON.stringify(o)).setMimeType(ContentService.MimeType.JSON); }
-function phoneOf(p) { const d = String(p || '').replace(/\D/g, '').slice(-10); return /^[6-9]\d{9}$/.test(d) ? d : ''; }
+// A phone number as stored here (Anil, 22 Dec 2026: "international students should also be able to buy"). An Indian mobile stays
+// its 10 digits, exactly as before (with or without +91 / 0 in front). A number outside India must be typed with + or 00 and its
+// country code (e.g. +971 50 123 4567) and is kept as "+" and its digits (8 to 15). Write it to a sheet through cell_() so the
+// "+" stays text. Returns '' if the number isn't valid.
+function phoneOf(p) {
+  const s = String(p || '').trim(), d = s.replace(/\D/g, '');
+  if (/^(\+|00)/.test(s)) {
+    const n = s.charAt(0) === '+' ? d : d.slice(2);
+    if (/^91[6-9]\d{9}$/.test(n)) return n.slice(2);
+    return /^[1-9]\d{7,14}$/.test(n) ? '+' + n : '';
+  }
+  const t = d.slice(-10);
+  return /^[6-9]\d{9}$/.test(t) ? t : '';
+}
+function intlPhone_(phone) { return String(phone || '').charAt(0) === '+'; }
 function prop(k) { return PropertiesService.getScriptProperties().getProperty(k) || ''; }
 function book_() { return SpreadsheetApp.openById(prop('SHEET_ID')); }
 function sheet(name, header) {
@@ -197,14 +214,14 @@ function cfPaymentId_(id) {   // Cashfree's id of the successful payment on orde
 
 function cfBuy_(b, phone, amount, purpose, passExam, kind, back) {
   const id = cfOrderId_(), name = String(b.name || '').trim(), email = String(b.email || '').trim();
-  const cust = {customer_id: 'lwa' + phone, customer_phone: phone};
+  const cust = {customer_id: 'lwa' + phone.replace(/\D/g, ''), customer_phone: phone};
   if (/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) && email.length <= 100) cust.customer_email = email;
   if (/^[A-Za-z][A-Za-z .'-]{2,99}$/.test(name)) cust.customer_name = name;   // optional; a name in Telugu or Hindi is simply left out
   const o = cf_('post', '/orders', {order_id: id, order_amount: amount, order_currency: 'INR', customer_details: cust,
     order_meta: {return_url: back + (back.indexOf('?') < 0 ? '?' : '&') + 'cf_order=' + id, notify_url: ScriptApp.getService().getUrl()},
     order_note: purpose});
   if (!o.payment_session_id) throw new Error('Cashfree order ' + id + ': no payment_session_id');
-  sheet('requests', REQ_HEAD).appendRow([new Date(), id, phone, passExam, kind, amount, String(b.name || ''), String(b.email || ''), 'created']);
+  sheet('requests', REQ_HEAD).appendRow([new Date(), id, cell_(phone), passExam, kind, amount, String(b.name || ''), String(b.email || ''), 'created']);
   return {ok: true, gateway: 'cashfree', mode: cfMode_(), session: o.payment_session_id, order: id};
 }
 
@@ -230,25 +247,79 @@ function cfWebhook_(body) {
   return out({ok: true});
 }
 
+// ---------- Razorpay (Payment Links API) ----------
+// Anil, 22 Dec 2026: "i am using razorpay now ... international students should also be able to buy". When PAY_GATEWAY = razorpay
+// and its two keys are set, every new checkout is a Razorpay Payment Link: the student pays on Razorpay's own page (UPI, cards,
+// net banking, and international cards once they are switched on in the Razorpay dashboard), and Razorpay sends them back to the
+// page they came from with ?razorpay_payment_link_id=plink_..., which the website checks with 'verify' like an Instamojo return.
+// The link id (plink_...) is the request id in the 'requests' tab; the payment id (pay_..., on the student's Razorpay receipt) is
+// the payment id in the 'passes' tab. Nothing from the browser or a webhook is trusted: the link is always looked up on Razorpay.
+function rzOn_() { return prop('PAY_GATEWAY').toLowerCase() === 'razorpay' && !!prop('RAZORPAY_KEY_ID') && !!prop('RAZORPAY_KEY_SECRET'); }
+function isRzLink_(id) { return /^plink_[0-9A-Za-z]{6,30}$/.test(String(id || '')); }
+function isRzPay_(id) { return /^pay_[0-9A-Za-z]{6,30}$/.test(String(id || '')); }
+function rz_(method, path, payload) {
+  const opt = {method: method, muteHttpExceptions: true, contentType: 'application/json',
+    headers: {Authorization: 'Basic ' + Utilities.base64Encode(prop('RAZORPAY_KEY_ID') + ':' + prop('RAZORPAY_KEY_SECRET'))}};
+  if (payload) opt.payload = JSON.stringify(payload);
+  const r = UrlFetchApp.fetch('https://api.razorpay.com/v1' + path, opt);
+  const t = r.getContentText() || '{}';
+  if (r.getResponseCode() >= 300) throw new Error('Razorpay ' + path + ': ' + r.getResponseCode() + ' ' + t.slice(0, 300));
+  return JSON.parse(t);
+}
+function rzBuy_(b, phone, amount, purpose, passExam, kind, back) {
+  const ref = cfOrderId_(), name = String(b.name || '').trim(), email = String(b.email || '').trim();
+  const cust = {contact: intlPhone_(phone) ? phone : '+91' + phone};
+  if (/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) && email.length <= 100) cust.email = email;
+  if (name) cust.name = name.slice(0, 100);
+  const l = rz_('post', '/payment_links', {amount: Math.round(amount * 100), currency: 'INR', accept_partial: false,
+    description: purpose, reference_id: ref, customer: cust, notify: {sms: false, email: false}, reminder_enable: false,
+    notes: {phone: phone, exam: passExam, kind: kind}, callback_url: back, callback_method: 'get',
+    expire_by: Math.floor(Date.now() / 1000) + 24 * 3600});
+  if (!l.id || !l.short_url) throw new Error('Razorpay payment link ' + ref + ': no id/url');
+  sheet('requests', REQ_HEAD).appendRow([new Date(), l.id, cell_(phone), passExam, kind, amount, String(b.name || ''), String(b.email || ''), 'created']);
+  return {ok: true, gateway: 'razorpay', url: l.short_url, request: l.id};
+}
+// Asks Razorpay itself whether payment link `id` was paid in full and, if so, records the pass. Returns true when paid.
+function rzConfirmPaid_(req, id, source) {
+  const l = rz_('get', '/payment_links/' + encodeURIComponent(id));
+  if (String(l.status || '') !== 'paid' || Number(l.amount_paid || 0) < Math.round(Number(req.amount || PYQ.price) * 100)) return false;
+  const p = (l.payments || []).filter(x => String(x.status) === 'captured')[0] || (l.payments || [])[0] || {};
+  req.request = id;
+  grant_(req, String(p.payment_id || '') || ('rz-' + id), Number(l.amount_paid) / 100, source);
+  return true;
+}
+// Razorpay webhook (Dashboard → Webhooks → this script's URL, event payment_link.paid). Apps Script cannot read the
+// X-Razorpay-Signature header, so the message is never trusted: the link is looked up on Razorpay before anything is recorded.
+function rzWebhook_(body) {
+  const ent = ((body.payload || {}).payment_link || {}).entity || {};
+  const id = String(ent.id || '');
+  const req = isRzLink_(id) ? requestRow_(id) : null;
+  if (!req) { log_('rz-webhook-unknown', String(body.event) + ' ' + id); return out({ok: true}); }
+  try { rzConfirmPaid_(req, id, 'rz-webhook'); } catch (e) { log_('rz-webhook-error', String(e && e.stack || e)); }
+  return out({ok: true});
+}
+
 // ---------- actions ----------
 const REQ_HEAD =['time', 'request_id', 'phone', 'exam', 'kind', 'amount', 'name', 'email', 'status'];
 
 function buy(b, exam) {
   const kind = 'pyq';   // Anil, 26 Oct 2026: one ₹45 PYQ Pass for everything; a 'mock' or 'combo' buy from an old page opens it too
   const phone = phoneOf(b.phone);
-  if (!phone) return {ok: false, error: b.acct ? 'Please add your mobile number first (My Account).' : 'Please register with a valid 10-digit mobile number first.'};
+  if (!phone) return {ok: false, error: b.acct ? 'Please add your mobile number first (My Account).' : 'Please register with a valid mobile number first.'};
   const amount = kind === 'mock' ? MOCKS[exam].price : kind === 'combo' ? COMBO.price : PYQ.price;
   const purpose = (kind === 'mock' ? MOCKS[exam].name : kind === 'combo' ? COMBO.name : PYQ.purpose).slice(0, 30);
   const passExam = kind === 'mock' ? exam : kind === 'combo' ? 'combo' : 'all';
   let back = String(b.back || '');
   if (back.indexOf(SITE) !== 0 || back.length > 180) back = SITE;
+  if (rzOn_()) return rzBuy_(b, phone, amount, purpose, passExam, kind, back);
   if (cfOn_()) return cfBuy_(b, phone, amount, purpose, passExam, kind, back);
+  if (intlPhone_(phone)) return {ok: false, error: 'Payments from outside India open soon. Please write to us at learnwithanil.in/help.html.'};
   if (!prop('INSTAMOJO_CLIENT_ID') || !prop('INSTAMOJO_CLIENT_SECRET')) return {ok: false, error: 'Online payment opens in a few hours. Please try again later today.'};
   const pr = im_('post', '/v2/payment_requests/', {
     purpose: purpose, amount: String(amount), buyer_name: String(b.name || '').slice(0, 100),
     email: String(b.email || '').slice(0, 100), phone: phone, redirect_url: back,
     webhook: ScriptApp.getService().getUrl(), send_email: 'false', send_sms: 'false', allow_repeated_payments: 'false'});
-  sheet('requests', REQ_HEAD).appendRow([new Date(), pr.id, phone, passExam, kind, amount, String(b.name || ''), String(b.email || ''), 'created']);
+  sheet('requests', REQ_HEAD).appendRow([new Date(), pr.id, cell_(phone), passExam, kind, amount, String(b.name || ''), String(b.email || ''), 'created']);
   return {ok: true, url: pr.longurl};
 }
 
@@ -267,12 +338,12 @@ function grant_(req, paymentId, amount, source) {
     const v = sh.getDataRange().getValues();
     // a combo is one payment recorded as a mock pass for each of its exams (the amount goes on the first row)
     const rows = req.kind === 'combo' ? COMBO.exams.map(ex => [ex, 'mock']) : [[req.exam, req.kind]];
-    const cfReq = isCfOrder_(req.request);   // a Cashfree order is paid once: a second webhook or verify for it is a repeat, whatever payment id it read
+    const cfReq = isCfOrder_(req.request) || isRzLink_(req.request);   // a Cashfree order is paid once: a second webhook or verify for it is a repeat, whatever payment id it read
     rows.forEach(([ex, kind], k) => {
       for (let i = 1; i < v.length; i++) if (String(v[i][2]) === ex && ((paymentId && String(v[i][5]) === String(paymentId)) ||
           (cfReq && String(v[i][6]) === String(req.request) && String(v[i][1]) === req.phone && String(v[i][8]).indexOf('claim') !== 0))) return;   // already recorded
       const amt = k ? 0 : (amount || req.amount);
-      sh.appendRow([new Date(), req.phone, ex, kind, untilFor(kind, ex), paymentId || '', req.request || '', amt,
+      sh.appendRow([new Date(), cell_(req.phone), ex, kind, untilFor(kind, ex), paymentId || '', req.request || '', amt,
                     req.kind === 'combo' ? source + ' (combo)' : source, req.email.toLowerCase()]);
       if (kind === 'pyq' && Number(amt) > 0) fresh = true;
     });
@@ -298,7 +369,7 @@ function verify(b, exam) {
   const id = String(b.request || '');
   const req = requestRow_(id);
   if (!req || !(req.exam === exam || req.exam === 'all' || (req.kind === 'combo' && COMBO.exams.indexOf(exam) >= 0))) return {ok: false, error: 'Payment not found.'};
-  const paid = isCfOrder_(id) ? cfConfirmPaid_(req, id, 'verify') : confirmPaid_(req, id, String(b.payment || ''), 'verify');
+  const paid = isRzLink_(id) ? rzConfirmPaid_(req, id, 'verify') : isCfOrder_(id) ? cfConfirmPaid_(req, id, 'verify') : confirmPaid_(req, id, String(b.payment || ''), 'verify');
   if (!paid) return {ok: false, error: 'The payment is not complete yet. If money was taken, it will show here within a few minutes.'};
   return passesFor(req.phone, exam, b.device, req.email, false);
 }
@@ -355,7 +426,7 @@ function trialFor_(phone, email, start) {   // the phone's free-trial end date; 
     const w = sh.getDataRange().getValues();
     for (let i = 1; i < w.length; i++) if (String(w[i][1]) === phone) return day_(w[i][3]);
     const until = inDays_(TRIAL_DAYS);
-    sh.appendRow([new Date(), phone, email, until]);
+    sh.appendRow([new Date(), cell_(phone), email, until]);
     return until;
   } finally { lock.releaseLock(); }
 }
@@ -402,7 +473,7 @@ function deviceOK_(phone, device) {
   for (let i = 1; i < v.length; i++) if (String(v[i][1]) === phone) seen.add(String(v[i][3]));
   if (seen.has(device)) return true;
   if (seen.size >= MAX_DEVICES) return false;
-  sh.appendRow([new Date(), phone, 'all', device]);
+  sh.appendRow([new Date(), cell_(phone), 'all', device]);
   return true;
 }
 
@@ -419,7 +490,7 @@ function mock(b, exam) {   // the key of a sealed mock, book or the Bahubali cod
   if (FREE_MOCKS[id]) {   // free mock: any registered student (bk- ids too: Bahubali Prelims Mock 1 is 'bk-g2mk-1')
     const phone = phoneOf(b.phone);
     if (!phone) return {ok: false, error: 'Please register first (it is free): your name, phone and email.'};
-    try { sheet('free', ['time', 'phone', 'email', 'mock']).appendRow([new Date(), phone, cell_(String(b.email || '').slice(0, 100)), id]); } catch (e) {}
+    try { sheet('free', ['time', 'phone', 'email', 'mock']).appendRow([new Date(), cell_(phone), cell_(String(b.email || '').slice(0, 100)), id]); } catch (e) {}
     return {ok: true, id: id, key: String(row[1]), file: String(row[2]), free: true};
   }
   const ps = passesFor(phoneOf(b.phone), exam, b.device, b.email, false, b.acct || null);
@@ -435,7 +506,10 @@ function checkSetup() {
   Logger.log('Spreadsheet: ' + (prop('SHEET_ID') ? book_().getName() : 'SHEET_ID MISSING'));
   ['INSTAMOJO_CLIENT_ID', 'INSTAMOJO_CLIENT_SECRET', 'INSTAMOJO_SALT'].forEach(k => Logger.log(k + ': ' + (prop(k) ? 'set' : 'MISSING')));
   ['CASHFREE_APP_ID', 'CASHFREE_SECRET'].forEach(k => Logger.log(k + ': ' + (prop(k) ? 'set' : 'not set')));
-  Logger.log('New checkouts go to: ' + (cfOn_() ? 'Cashfree (' + cfMode_() + ')' : 'Instamojo') + '   (PAY_GATEWAY = ' + (prop('PAY_GATEWAY') || 'not set') + ')');
+  ['RAZORPAY_KEY_ID', 'RAZORPAY_KEY_SECRET'].forEach(k => Logger.log(k + ': ' + (prop(k) ? 'set' : 'not set')));
+  Logger.log('New checkouts go to: ' + (rzOn_() ? 'Razorpay (' + (/^rzp_test_/.test(prop('RAZORPAY_KEY_ID')) ? 'TEST keys' : 'live keys') + ')' : cfOn_() ? 'Cashfree (' + cfMode_() + ')' : 'Instamojo') + '   (PAY_GATEWAY = ' + (prop('PAY_GATEWAY') || 'not set') + ')');
+  if (rzOn_()) { try { rz_('get', '/payment_links?count=1'); Logger.log('Razorpay keys: accepted'); }
+                 catch (e) { Logger.log('Razorpay keys: ' + String(e).slice(0, 200)); } }
   if (cfOn_()) { try { cf_('get', '/orders/LWA000000CHECK'); Logger.log('Cashfree keys: accepted'); }
                  catch (e) { Logger.log(/: 404 /.test(String(e)) ? 'Cashfree keys: accepted' : 'Cashfree keys: ' + String(e).slice(0, 200)); } }
   Logger.log('Web app URL: ' + ScriptApp.getService().getUrl());
@@ -512,7 +586,7 @@ function session_(token) {
 // Google email, or with the payment ID from the student's own receipt; a number linked to another account is refused.
 function setPhone(b, S, exam) {
   const phone = phoneOf(b.phone);
-  if (!phone) return {ok: false, error: 'Please enter a valid 10-digit mobile number.'};
+  if (!phone) return {ok: false, error: 'Please enter a valid mobile number (outside India: + and country code, e.g. +971 50 123 4567).'};
   const name = String(b.name || S.name || '').trim().slice(0, 80), district = String(b.district || S.district || '').trim().slice(0, 60);
   const lock = LockService.getScriptLock(); lock.waitLock(20000);
   try {
@@ -523,10 +597,10 @@ function setPhone(b, S, exam) {
       const v = sheet('passes', PASS_HEAD).getDataRange().getValues(), pid = String(b.payment || '').trim();
       const rows = v.slice(1).filter(r => String(r[1]) === phone);
       if (rows.length && !rows.some(r => String(r[9] || '').toLowerCase() === S.email || (pid && (String(r[5]).toUpperCase() === pid.toUpperCase() || String(r[6]).toUpperCase() === pid.toUpperCase()))))
-        return {ok: false, needPayment: true, error: 'This number has a PYQ Pass bought with another email. Enter the payment ID or order ID from your payment SMS or email (it starts with MOJO or LWA) to link it.'};
+        return {ok: false, needPayment: true, error: 'This number has a PYQ Pass bought with another email. Enter the payment ID or order ID from your payment SMS or email (it starts with pay_, MOJO or LWA) to link it.'};
     }
     const sh = S.acc.sh;
-    sh.getRange(S.acc.row, 3, 1, 3).setValues([[cell_(name), phone, cell_(district)]]);
+    sh.getRange(S.acc.row, 3, 1, 3).setValues([[cell_(name), cell_(phone), cell_(district)]]);
   } finally { lock.releaseLock(); }
   const a = account_(S.email);
   return {ok: true, account: pub_(a), passes: passesFor(a.phone, exam, '', a.email, false, {phone: a.phone, email: a.email}).passes};
@@ -556,29 +630,34 @@ function logout(S, token, target) {   // target = a device id from 'me' (first 1
 // "Paid already but it still shows locked?": link a payment by its Instamojo payment ID (MOJO…) or Cashfree order ID (LWA…), both on the
 // student's own receipt. Works for a logged-in account or a phone + email registration. One payment can be linked to one more number only once.
 function claim(b, exam) {
-  const pid = String(b.payment || '').trim().toUpperCase();
+  const raw = String(b.payment || '').trim(), rz = isRzPay_(raw);   // Razorpay ids are case-sensitive (pay_AbC123…)
+  const pid = rz ? raw : raw.toUpperCase();
   const cf = isCfOrder_(pid);
-  if (!cf && !/^MOJO[0-9A-Z]{8,30}$/.test(pid)) return {ok: false, error: 'Please enter the payment ID or order ID exactly as in your payment SMS or email (it starts with MOJO or LWA).'};
+  if (!cf && !rz && !/^MOJO[0-9A-Z]{8,30}$/.test(pid)) return {ok: false, error: 'Please enter the payment ID or order ID exactly as in your payment SMS or email (it starts with pay_, MOJO or LWA).'};
   const phone = phoneOf(b.phone), email = String(b.email || '').trim().toLowerCase();
   if (!phone) return {ok: false, error: b.acct ? 'Please add your mobile number first.' : 'Please register with your phone number first.'};
   const lock = LockService.getScriptLock(); lock.waitLock(20000);
   try {
     const sh = sheet('passes', PASS_HEAD), v = sh.getDataRange().getValues();
-    const rows = v.slice(1).filter(r => String(cf ? r[6] : r[5]).toUpperCase() === pid);
+    const rows = v.slice(1).filter(r => (rz ? String(r[5]) : String(cf ? r[6] : r[5]).toUpperCase()) === pid);
     if (rows.some(r => String(r[1]) === phone)) return Object.assign(passesFor(phone, exam, b.device, email, false, b.acct || null), {note: 'This payment is already linked to your number.'});
     if (rows.filter(r => String(r[8]).indexOf('claim') === 0).length) return {ok: false, error: 'This payment is already linked to another number. Please write to us at learnwithanil.in/help.html.'};
     let src = rows[0];
-    if (!src && cf) {   // not recorded yet (webhook missed): ask Cashfree directly
+    if (!src && rz) {   // not recorded yet (webhook missed): ask Razorpay directly
+      let p = {}; try { p = rz_('get', '/payments/' + encodeURIComponent(pid)); } catch (e) { p = {}; }
+      if (String(p.status) !== 'captured' || Number(p.amount || 0) < PYQ_MIN_CLAIM * 100) return {ok: false, error: 'We could not find this payment. Please check the ID, or write to us at learnwithanil.in/help.html with a screenshot.'};
+      sh.appendRow([new Date(), cell_(phone), 'all', 'pyq', inMonths_(PYQ.months), pid, String((p.notes && p.notes.payment_link_id) || p.order_id || ''), Number(p.amount) / 100, 'claim (razorpay)', email]);
+    } else if (!src && cf) {   // not recorded yet (webhook missed): ask Cashfree directly
       let o = {}; try { o = cf_('get', '/orders/' + encodeURIComponent(pid)); } catch (e) { o = {}; }
       if (String(o.order_status) !== 'PAID' || Number(o.order_amount) < PYQ_MIN_CLAIM) return {ok: false, error: 'We could not find this payment. Please check the ID, or write to us at learnwithanil.in/help.html with a screenshot.'};
-      sh.appendRow([new Date(), phone, 'all', 'pyq', inMonths_(PYQ.months), cfPaymentId_(pid) || ('cf-' + pid), pid, o.order_amount, 'claim (cashfree)', email]);
+      sh.appendRow([new Date(), cell_(phone), 'all', 'pyq', inMonths_(PYQ.months), cfPaymentId_(pid) || ('cf-' + pid), pid, o.order_amount, 'claim (cashfree)', email]);
     } else if (!src) {   // not recorded yet (webhook missed): ask Instamojo directly
       let p = {}; try { p = im_('get', '/v2/payments/' + encodeURIComponent(pid) + '/'); } catch (e) { p = {}; }
       if (!p || p.status !== true || Number(p.amount) < PYQ_MIN_CLAIM) return {ok: false, error: 'We could not find this payment. Please check the ID, or write to us at learnwithanil.in/help.html with a screenshot.'};
-      sh.appendRow([new Date(), phone, 'all', 'pyq', inMonths_(PYQ.months), pid, String(p.payment_request || ''), p.amount, 'claim (instamojo)', email]);
+      sh.appendRow([new Date(), cell_(phone), 'all', 'pyq', inMonths_(PYQ.months), pid, String(p.payment_request || ''), p.amount, 'claim (instamojo)', email]);
     } else {
       if (String(src[3]) !== 'pyq' || day_(src[4]) < today_()) return {ok: false, error: 'This payment is not an active PYQ Pass.'};
-      sh.appendRow([new Date(), phone, String(src[2]), 'pyq', day_(src[4]), String(src[5]), String(src[6]), 0, 'claim (from ' + String(src[1]).slice(-4) + ')', email]);
+      sh.appendRow([new Date(), cell_(phone), String(src[2]), 'pyq', day_(src[4]), String(src[5]), String(src[6]), 0, 'claim (from ' + String(src[1]).slice(-4) + ')', email]);
     }
     log_('claim', pid + ' -> ' + phone);
   } finally { lock.releaseLock(); }
@@ -636,7 +715,7 @@ function refInfo(b) {
     if (!code) {
       const have = new Set(v.slice(1).map(r => String(r[1])));
       do code = newRefCode_(); while (have.has(code));
-      sh.appendRow([new Date(), code, phone, email]);
+      sh.appendRow([new Date(), code, cell_(phone), email]);
     }
   } finally { lock.releaseLock(); }
   return Object.assign({ok: true, code: code}, refStats_(code));
@@ -671,7 +750,7 @@ function refReward_(owner, days, reason, code, friend) {
     if (String(w[i][3]) === 'full') { if (u > paid) paid = u; } else if (u > free) free = u;
   }
   const full = paid >= now, until = full ? addDays_(paid, days) : addDays_(free >= now ? free : now, days);
-  sheet('rewards', REWARD_HEAD).appendRow([new Date(), owner.phone, owner.email, full ? 'full' : 'free', until, days, reason, code, friend]);
+  sheet('rewards', REWARD_HEAD).appendRow([new Date(), cell_(owner.phone), owner.email, full ? 'full' : 'free', until, days, reason, code, friend]);
 }
 
 // A new student registered with a friend's link. Records the referral (rewarded or not) and gives the friend their days.
@@ -690,7 +769,7 @@ function refJoin(b) {
     let status = owner.phone === phone || (email && owner.email === email) ? 'self' : refKnown_(phone, email, device, rv);
     if (!status) status = rv.slice(1).filter(r => String(r[1]) === code && Number(r[9]) > 0).length >= REF.joinMax ? 'cap' : 'ok';
     const days = status === 'ok' ? REF.joinDays : 0;
-    rsh.appendRow([new Date(), code, owner.phone, owner.email, phone, email, cell_(name), device, status, days, '', '', '']);
+    rsh.appendRow([new Date(), code, cell_(owner.phone), owner.email, cell_(phone), email, cell_(name), device, status, days, '', '', '']);
     if (days) refReward_(owner, days, 'friend registered', code, phone);
     return {ok: true, status: status};
   } finally { lock.releaseLock(); }

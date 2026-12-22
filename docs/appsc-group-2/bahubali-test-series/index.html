@@ -568,7 +568,7 @@ function askRegister(next){
     <form id="regForm" novalidate>
       <div class="form-grid">
         <label>Full name<input name="name" autocomplete="name" maxlength="80" value="${esc(s.name||"")}"></label>
-        <label>Phone number<input name="phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="16" placeholder="10-digit mobile" value="${esc(s.phone||"")}"></label>
+        <label>Phone number<input name="phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="16" placeholder="Mobile (outside India: +country code)" value="${esc(s.phone||"")}"></label>
         <label>Email<input name="email" type="email" autocomplete="email" maxlength="120" value="${esc(s.email||"")}"></label>
         <label>District / City<input name="district" autocomplete="address-level2" maxlength="60" value="${esc(s.district||"")}"></label>
       </div>
@@ -578,8 +578,8 @@ function askRegister(next){
     </form>`);
   $("#regForm").addEventListener("submit", e=>{
     e.preventDefault(); const f = e.target;
-    const name=f.name.value.trim(), phone=f.phone.value.replace(/\D/g,"").replace(/^91(?=\d{10}$)/,""), email=f.email.value.trim(), district=f.district.value.trim();
-    const err = name.length<2? "Please enter your full name." : !/^[6-9]\d{9}$/.test(phone)? "Please enter a valid 10-digit mobile number."
+    const name=f.name.value.trim(), phone=(s=>{ const t=String(s||"").trim(), d=t.replace(/\D/g,""); if(/^(\+|00)/.test(t)){ const n=t[0]==="+"?d:d.slice(2); if(/^91[6-9]\d{9}$/.test(n)) return n.slice(2); return /^[1-9]\d{7,14}$/.test(n)?"+"+n:""; } const x=d.slice(-10); return /^[6-9]\d{9}$/.test(x)?x:""; })(f.phone.value), email=f.email.value.trim(), district=f.district.value.trim();
+    const err = name.length<2? "Please enter your full name." : !phone? "Please enter a valid mobile number. Outside India? Type + and your country code, e.g. +971 50 123 4567."
       : !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)? "Please enter a valid email address." : district.length<2? "Please enter your district or city."
       : !f.ok.checked? "Please tick the box to agree." : "";
     if(err){ const b=$("#regErr"); b.textContent=err; b.hidden=false; return; }

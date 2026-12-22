@@ -9348,7 +9348,7 @@ Phone / WhatsApp: <a href="tel:{CONTACT_PHONE.replace(' ', '')}">{CONTACT_PHONE}
 <script>(function(){{var f=document.getElementById('gForm'),m=document.getElementById('gMsg');if(!f)return;
 try{{var st=JSON.parse(localStorage.getItem('lwa-appsc-g2-student-v1')||'{{}}');['name','phone','email'].forEach(function(k){{if(st[k])f.elements[k].value=st[k];}});}}catch(e){{}}
 f.addEventListener('submit',function(e){{e.preventDefault();var v={{}};['name','phone','email','exam','category','payment_id','message'].forEach(function(k){{v[k]=f.elements[k].value.trim();}});
-if(!v.name||!/^[6-9]\\d{{9}}$/.test(v.phone.replace(/\\D/g,'').slice(-10))){{m.textContent='Please give your name and a valid 10-digit mobile number.';return;}}
+if(!v.name||!(/^\\s*(\\+|00)/.test(v.phone)?/^\\d{{8,17}}$/.test(v.phone.replace(/\\D/g,'')):/^[6-9]\\d{{9}}$/.test(v.phone.replace(/\\D/g,'').slice(-10)))){{m.textContent='Please give your name and a valid mobile number (outside India: + and country code).';return;}}
 if(v.message.length<10){{m.textContent='Please describe the problem in a sentence or two.';return;}}
 var b=f.querySelector('button');b.disabled=true;m.textContent='Sending…';v.action='grievance';
 fetch({json.dumps(PAY['api'])},{{method:'POST',headers:{{'Content-Type':'text/plain;charset=utf-8'}},body:JSON.stringify(v)}}).then(function(r){{return r.json();}}).then(function(r){{
@@ -9544,7 +9544,7 @@ def delete_account_page():
 <script>(function(){{var f=document.getElementById('dForm'),m=document.getElementById('dMsg');if(!f)return;
 try{{var st=JSON.parse(localStorage.getItem('lwa-appsc-g2-student-v1')||'{{}}');['name','phone','email'].forEach(function(k){{if(st[k])f.elements[k].value=st[k];}});}}catch(e){{}}
 f.addEventListener('submit',function(e){{e.preventDefault();var v={{}};['name','phone','email','message'].forEach(function(k){{v[k]=f.elements[k].value.trim();}});
-if(!v.name||!/^[6-9]\\d{{9}}$/.test(v.phone.replace(/\\D/g,'').slice(-10))){{m.textContent='Please give your name and the 10-digit mobile number of the account.';return;}}
+if(!v.name||!(/^\\s*(\\+|00)/.test(v.phone)?/^\\d{{8,17}}$/.test(v.phone.replace(/\\D/g,'')):/^[6-9]\\d{{9}}$/.test(v.phone.replace(/\\D/g,'').slice(-10)))){{m.textContent='Please give your name and the mobile number of the account (outside India: + and country code).';return;}}
 if(!f.elements.sure.checked){{m.textContent='Please tick the box to confirm.';return;}}
 var b=f.querySelector('button');b.disabled=true;m.textContent='Sending…';
 var body={{action:'grievance',exam:'site',category:'Delete my account',name:v.name,phone:v.phone,email:v.email,payment_id:'',message:'DELETE MY ACCOUNT. '+(v.message||'')}};
