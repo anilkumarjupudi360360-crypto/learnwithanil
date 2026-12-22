@@ -2180,6 +2180,7 @@ APL_PAPERS = [
   _apl('al25a', 2025, '3-year LLB', '', '5 June 2025', 'ఏపీ లాసెట్ 2025 — మూడేళ్ల ఎల్‌ఎల్‌బీ'),
   _apl('al25b', 2025, '5-year LLB', '', '5 June 2025', 'ఏపీ లాసెట్ 2025 — ఐదేళ్ల ఎల్‌ఎల్‌బీ'),
   _apl('al24a', 2024, '3-year LLB', '', '9 June 2024', 'ఏపీ లాసెట్ 2024 — మూడేళ్ల ఎల్‌ఎల్‌బీ'),
+  _apl('al24b', 2024, '5-year LLB', '', '9 June 2024', 'ఏపీ లాసెట్ 2024 — ఐదేళ్ల ఎల్‌ఎల్‌బీ'),
 ]
 TGL_BLURB = ('TG LAWCET: 120 multiple-choice questions in 90 minutes on a computer, in English and Telugu, 1 mark each with no negative marking: '
              'General Knowledge & Mental Ability (30), Current Affairs (30) and Aptitude for the Study of Law (60).')
@@ -2205,8 +2206,8 @@ APL_SUBJ_TE = {'law': 'న్యాయ విద్య అభిరుచి (�
 def FAQ_APL(total, npapers):
     return [
       ('Where are the AP LAWCET previous year question papers?',
-       'APSCHE publishes the master question papers with the preliminary key on cets.apsche.ap.gov.in after each exam. This page has the AP LAWCET 2026 and '
-       f'2025 papers (3-year LLB and 5-year LLB) and the 2024 3-year LLB paper, {total} questions in English and Telugu with APSCHE\'s key and an explanation for each.'),
+       'APSCHE publishes the master question papers with the preliminary key on cets.apsche.ap.gov.in after each exam. This page has the AP LAWCET 2026, '
+       f'2025 and 2024 papers (3-year LLB and 5-year LLB), {total} questions in English and Telugu with APSCHE\'s key and an explanation for each.'),
       ('What is the AP LAWCET exam pattern?',
        '120 multiple-choice questions in 90 minutes, 1 mark each, no negative marking: Part A General Knowledge & Mental Ability 30, Part B Current Affairs 30 '
        'and Part C Aptitude for the Study of Law 60. The 3-year and 5-year LLB papers are separate but follow the same pattern. The qualifying mark is 35% '
