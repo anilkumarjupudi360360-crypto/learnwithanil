@@ -2711,16 +2711,21 @@ NEW['karnataka-forest-beat-forester-notification-2026.html'] = dict(   # Anil, 2
     kn='ಕರ್ನಾಟಕ ಅರಣ್ಯ ಇಲಾಖೆ: ಉಳಿಕೆ ಮೂಲ ವೃಂದದ 355 ಗಸ್ತು ಅರಣ್ಯ ಪಾಲಕ (ಅರಣ್ಯ ರಕ್ಷಕ) ಗ್ರೂಪ್-ಸಿ ಹುದ್ದೆಗಳು — ಅಧಿಸೂಚನೆ ದಿನಾಂಕ 17.11.2026. ಕೆಇಎ ಮೂಲಕ ಆನ್‌ಲೈನ್ ಅರ್ಜಿ '
        '23.11.2026 ರಿಂದ 22.12.2026ರವರೆಗೆ; ಶುಲ್ಕ ಪಾವತಿಗೆ ಕೊನೆಯ ದಿನಾಂಕ 23.12.2026. ವಿದ್ಯಾರ್ಹತೆ: ಪಿ.ಯು.ಸಿ. ಅಥವಾ ತತ್ಸಮಾನ.',
     pdf='/Karnataka-Forest-Beat-Forester-RPC-355-Notification-2026.pdf', pdfname='Karnataka Forest Department notification No. KFD/HOFF/B9(RCT)/8/2026-PnR-KFD, 17 November 2026 (46 pages, Kannada)',
-    more_src=[('https://aranya.gov.in/', 'Karnataka Forest Department: Nemakati (recruitment) section'),
-              ('https://cetonline.karnataka.gov.in/kea/', 'Karnataka Examinations Authority (KEA): online application')],
+    more_src=[('https://aranya.gov.in/aranyacms/downloads/Recruitment/beat%20forester%20rpc%20355.pdf', 'Karnataka Forest Department: the notification (official copy)'),
+              ('https://cetonline.karnataka.gov.in/kea/kfdrrpc2026', 'KEA: Karnataka Forest Department Recruitment (RPC) 2026 page'),
+              ('https://cetonline.karnataka.gov.in/keawebentry456/gpcfdasdakk2026/KAN_EXAM_SCH_11122026kannada.pdf', 'KEA: Kannada language test timetable, 11 December 2026'),
+              ('https://aranya.gov.in/aranyacms/downloads/latestNews/Publication%20of%20540%20FG%20Key%20Answers_25-07-2025_11.26.23.pdf', 'Karnataka Forest Department: key answers of the 20 July 2025 written exam')],
     sections=[
       ('', 'html', '<p><a class="cta" href="/Karnataka-Forest-Beat-Forester-RPC-355-Notification-2026.pdf" target="_blank" rel="noopener">⬇ Download the full notification (PDF, Kannada, 46 pages)</a>'
-                   '<a class="cta alt" href="https://cetonline.karnataka.gov.in/kea/" target="_blank" rel="nofollow noopener">Apply on the KEA website</a></p>'),
+                   '<a class="cta alt" href="https://cetonline.karnataka.gov.in/kea/kfdrrpc2026" target="_blank" rel="nofollow noopener">Apply on the KEA website</a></p>'
+                   '<p class="note">Official copies of the notification: <a href="https://aranya.gov.in/aranyacms/downloads/Recruitment/beat%20forester%20rpc%20355.pdf" target="_blank" rel="nofollow noopener">Karnataka Forest Department (aranya.gov.in)</a> · '
+                   '<a href="https://cetonline.karnataka.gov.in/keawebentry456/kfdrrpc2026/Beat_Forester_Forest_Gurad_355_RPC211126kannada.pdf" target="_blank" rel="nofollow noopener">KEA</a>. The download above is the same notification, made smaller for phones.</p>'),
       ('Important dates', 'table', [
         ('Notification', '17 November 2026, No. KFD/HOFF/B9(RCT)/8/2026-PnR-KFD (Principal Chief Conservator of Forests, Head of Forest Force, Aranya Bhavan, Bengaluru)'),
         ('Online application opens', '23 November 2026'),
         ('Last date to apply online', '22 December 2026'),
         ('Last date to pay the fee', '23 December 2026'),
+        ('Kannada language test', 'Saturday, 2 January 2027, 3.00 to 5.00 pm (KEA timetable of 11 December 2026): 100 questions, 150 marks, qualifying only; at least 50 marks needed. Not needed if you passed Kannada as a first or second language in SSLC (or higher), studied in Kannada medium, or passed an earlier compulsory Kannada test'),
         ('Physical tests and written exam', 'Dates to be announced on aranya.gov.in (Nemakati) and the KEA website; candidates get an SMS on the mobile number in their application')]),
       ('', 'note', 'Apply only online on the KEA website. Applications sent any other way (post, courier, email, by hand) are not considered, and details cannot be corrected after you submit.'),
       ('Posts and pay', 'table', [
@@ -2778,7 +2783,14 @@ NEW['karnataka-forest-beat-forester-notification-2026.html'] = dict(   # Anil, 2
         ('Mathematics (40 marks)', 'II PUC or equivalent level'),
         ('General Knowledge (60 marks)', 'II PUC level: Indian civilisation, history, the Indian independence movement, Indian polity, Indian economy, geography and natural resources, '
                                          'science and technology, art and culture, infrastructure development, current affairs and sports')]),
-      ('', 'note', 'A separate notification of the same date for 95 Beat Forester posts in Kalyana Karnataka (Ballari and Kalaburagi circles) has been reported by job websites; this page covers the Residual Parent Cadre notification only.'),
+      ('The last Beat Forester written exam (20 July 2025)', 'table', [
+        ('Recruitment', '540 Gasthu Aranya Palaka posts, notification KFD/HOFF/B9(RCT)/3/2022-PnR-KFD of 17 November 2023 (the 35 backlog posts of this 2026 notification were left from it)'),
+        ('Written exam', 'Sunday, 20 July 2025, held by the Karnataka Forest Department itself in all 13 forest circles, with question booklets A, B, C and D'),
+        ('Key answers', 'Published on aranya.gov.in on 25 July 2025 (objections till 31 July 2025), followed by a revised key'),
+        ('Question paper', 'Not published by the department: its website has only the key answers. The 2026 written exam is conducted by KEA for the first time')]),
+      ('', 'html', '<p class="note">Kalyana Karnataka: a separate notification of the same date for <b>95 Beat Forester posts</b> in the Kalyana Karnataka region (Ballari and Kalaburagi circles) is on the '
+                   '<a href="https://aranya.gov.in/aranyacms/downloads/Recruitment/beat%20forester%2095%20HK.pdf" target="_blank" rel="nofollow noopener">Forest Department\'s recruitment page</a> and '
+                   '<a href="https://cetonline.karnataka.gov.in/kea/kfdrkk2026" target="_blank" rel="nofollow noopener">KEA\'s Kalyana Karnataka page</a>. This page covers the Residual Parent Cadre (355 posts).</p>'),
     ],
     tail_html=('<h2>Start practising now</h2><p>There are no previous Beat Forester papers on Learn with Anil yet. The written exam is II PUC-level GK and Maths in Kannada and English, '
                'so the closest real papers to practise are the KEA and Karnataka Police exams, with official keys and explanations:</p>'
@@ -2796,6 +2808,8 @@ NEW['karnataka-forest-beat-forester-notification-2026.html'] = dict(   # Anil, 2
       ('What is the running test for Karnataka Forest Guard?', 'Men run 1,600 m in 7 minutes; women and ex-servicemen run 1,000 m in 6 minutes. Then you must pass 3 of 5 events: 100 m, high jump, long jump, shot put, and 800 m (men) or 200 m (women).'),
       ('What is the height for Karnataka Beat Forester?', 'Men 163 cm and women 150 cm; for ST local forest dwelling tribe candidates, 152 cm and 145 cm. Men also need a 79 cm chest with 5 cm expansion, and women a weight of 40 kg.'),
       ('What is the Beat Forester salary in Karnataka?', 'The pay scale is ₹37,500 – 76,100.'),
+      ('When is the Kannada language test for Beat Forester?', 'On Saturday, 2 January 2027, from 3 to 5 pm, as per KEA\'s timetable of 11 December 2026. It is a qualifying test of 100 questions for 150 marks; you need 50. Those who passed Kannada as a language in SSLC or higher, or studied in Kannada medium, do not have to write it.'),
+      ('Are Karnataka Beat Forester previous question papers available?', 'The last written exam was held by the Forest Department on 20 July 2025 (540 posts), and it published only the key answers on aranya.gov.in, not the question booklets. For practice, use the KEA and Karnataka Police papers of the same level.'),
     ])
 ASOF_PAGE['karnataka-forest-beat-forester-notification-2026.html'] = KFD_ASOF
 
