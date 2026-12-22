@@ -5540,6 +5540,17 @@ def exam_confs():
                        "Questions the key deleted are left out; where the key accepted two options, both are shown as correct."),
       dict(id='ts-police-si', dir='ts-police-si', src='ts-police-si', key='ts-si', name='TS Police SI', short='TS Police SI', seo='TS Police SI',
            slugp='ts-police-si', papers=TS_SI_PAPERS, subjects=TS_SUBJECTS, faq=FAQ_TS('SI', T['si']), board='TSLPRB', l2=L2_TE, pb='/ts-police-si/',
+           notes_title='Study material for TG FSL Scientific Officer / Scientific Assistant (Computers)',   # Anil, 22 Dec 2026: "is yesterday...computer science book of TG forensic Si uploaded" ... "upload it" (book fslcs-en; the FSL notes hang off this exam, see tgfsl_notes)
+           notes_seo=('TG FSL Computers Book – Forensic Science & Computers for TSLPRB Scientific Officer / Scientific Assistant (Free Sample PDF) | Learn with Anil',
+                      "Forensic Science & Computers for the Telangana FSL Scientific Officer / Scientific Assistant (Computers) written exam by Jupudi Anil Kumar: "
+                      "the full syllabus in 16 explained chapters, 32 model answers for the descriptive paper and 80 practice MCQs. Free sample chapter."),
+           notes_lede=("The written exam for the Telangana Forensic Science Laboratory Computers posts is one descriptive paper of one hour for 30 marks, on Unit I General Forensic "
+                       "Science and Unit II Computers. This book by Jupudi Anil Kumar covers the whole syllabus in 16 chapters: forensic principles, crime scene and digital evidence, "
+                       "hardware, operating and file systems, TCP/IP, number systems, hash tables and digital signatures, cyber crime and the forensic process, mobile and network "
+                       "forensics, IPv6 and RFID, initial response and forensic imaging, malware and steganography, forensic tools, ethical hacking and cryptography, and audio and "
+                       "video forensics. Each chapter explains the topic in plain prose, then gives notes and tables, two model answers written the way the examiner wants, and five practice MCQs."),
+           notes_line="Forensic Science & Computers for TG FSL (Computers): 16 explained chapters, 32 model answers for the descriptive paper, 80 practice MCQs.",
+           notes_tile="1 Learn with Anil book for the TG FSL Computers posts: Forensic Science & Computers, with 32 model answers and 80 practice MCQs.",
            keyname="TSLPRB's final key", keyshort="TSLPRB's final key", bits=True,
            te_name='తెలంగాణ పోలీస్ ఎస్ఐ', te_paper='ప్రిలిమినరీ పరీక్ష',
            title=('TS Police SI Previous Question Papers with Answers – Telangana SI Prelims 2022 & Mains 2023 (TSLPRB), English & Telugu | Learn with Anil' if si_m else

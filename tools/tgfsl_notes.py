@@ -85,6 +85,8 @@ def build(static_page, conf, dist, site_url, esc):   # conf: the TS Police SI ex
         + ''.join(f'<h3>{u}</h3><ul>' + ''.join(f'<li>{t}</li>' for t in ts) + '</ul>' for u, ts in SYLLABUS)
         + '<p>Laboratory Technician (Computers) has a shorter Unit II (hardware, operating systems, data science and internet basics, networking, '
           'mobile devices, cyber crimes) and a Unit III on forensic audio/video.</p>'
+        '<h2>Full book for this exam</h2><p><a href="/study-material/tg-fsl-computers-forensic-science-book.html"><b>Forensic Science &amp; Computers for TG FSL (Computers)</b></a>: '
+        'all 16 chapters explained in detail, with 32 model answers for the descriptive paper and 80 practice MCQs (68 pages). Included in the All-in-One Pass.</p>'
         f'<h2>Free notes: {len(chs)} chapters</h2><ol class="kn-list">'
         + ''.join(f'<li value="{c["ch"]}"><a href="notes/{c["slug"]}.html">{esc(c["title"])}</a></li>' for c in chs) + '</ol>')
     pg = static_page(0, 'TG FSL Computers Syllabus & Free Notes | TSLPRB Scientific Assistant',

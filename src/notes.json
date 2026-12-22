@@ -2346,5 +2346,54 @@
    "notes-kaosoil-en-p2.jpg"
   ],
   "free": "/LearnWithAnil-KEA-AO-AAO-Soil-Science-Agricultural-Chemistry-Free-Sample.pdf"
+ },
+ {
+  "id": "fslcs-en",
+  "lang": "en",
+  "vol": null,
+  "medium": "English Medium",
+  "medium_en": "English Medium",
+  "price": 45,
+  "buy": "",
+  "exams": [
+   "ts-police-si"
+  ],
+  "series": "TGPRB · Telangana Forensic Science Laboratory · Computers posts",
+  "subject": "Forensic Science & Computers",
+  "title": "Forensic Science & Computers for TG FSL Scientific Officer / Scientific Assistant (Computers)",
+  "title_en": "Forensic Science & Computers for TG FSL Scientific Officer / Scientific Assistant (Computers)",
+  "subtitle": "The full written-exam syllabus of the TSLPRB FSL Computers posts, Unit I General Forensic Science and Unit II Computers, explained topic by topic in 16 chapters: forensic principles; crime scene and digital evidence; hardware; operating and file systems; TCP/IP; number systems; hash tables and digital signatures; cyber crime and the forensic process; mobile and network forensics; IPv6 and RFID; initial response and imaging; malware and steganography; forensic tools; ethical hacking and cryptography; audio and video forensics; with 32 model answers for the descriptive paper and 80 practice MCQs",
+  "product": "Forensic Science & Computers for TG FSL Scientific Officer / Scientific Assistant (Computers), 2026-27 (English Medium)",
+  "pages": 68,
+  "chapters": [
+   "Forensic Science: History, Principles and Scope",
+   "Crime Scene Management and Physical/Digital Evidence",
+   "Computer Hardware Fundamentals",
+   "Operating Systems and File Systems",
+   "TCP/IP and Internet Protocols",
+   "Number Systems and Codes",
+   "Trees, Hash Tables and Digital Signatures",
+   "Cyber Crime and Digital Forensics",
+   "Mobile Phone Forensics",
+   "Network Forensics",
+   "IPv6 and RFID",
+   "Initial Response and Forensic Duplication",
+   "Malware, Covert Channels and Social Engineering",
+   "Current Computer Forensic Tools",
+   "Ethical Hacking and Cryptography",
+   "Forensic Audio and Video Analysis"
+  ],
+  "pyqs": 0,
+  "syllabus": "TSLPRB Telangana FSL Scientific Officer / Scientific Assistant (Computers) · written exam: one descriptive paper, 1 hour, 30 marks",
+  "badge": "TG FSL",
+  "subject_label": "Forensic Science & Computers",
+  "chapters_label": "16 chapters · every topic explained, then notes and tables · 32 model answers for the descriptive paper · 80 practice MCQs",
+  "product_en": "Forensic Science & Computers for TG FSL Scientific Officer / Scientific Assistant (Computers), 2026-27 (English Medium)",
+  "cover": "notes-fslcs-en-cover.jpg",
+  "samples": [
+   "notes-fslcs-en-p1.jpg",
+   "notes-fslcs-en-p2.jpg"
+  ],
+  "free": "/LearnWithAnil-TG-FSL-Computers-Forensic-Science-and-Computers-Free-Sample.pdf"
  }
 ]

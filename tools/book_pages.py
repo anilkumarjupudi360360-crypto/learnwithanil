@@ -39,6 +39,7 @@ SLUGS = {
     'strciv-en': 'structural-analysis-rcc-steel-appsc-aee-paper-3-civil-book',   # 22 Dec 2026
     'geociv-en': 'geotechnical-transportation-surveying-appsc-aee-paper-3-civil-book',   # 22 Dec 2026
     'watciv-en': 'water-resources-environmental-construction-appsc-aee-paper-3-civil-book',   # 22 Dec 2026
+    'fslcs-en': 'tg-fsl-computers-forensic-science-book',   # 22 Dec 2026
     'kaosoil-en': 'soil-science-agricultural-chemistry-kea-ao-aao-book',   # 22 Dec 2026
     'kaeco-en': 'karnataka-economy-panchayat-raj-kea-fda-sda-book',
     'kahis-en': 'karnataka-history-culture-geography-kea-fda-sda-book',
