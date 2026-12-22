@@ -1,0 +1,956 @@
+# RRB Group D (Level-1 posts, CEN 08/2024) Computer Based Test, held 6 February 2026, Shift 1 (9:00 AM – 10:30 AM). 100 questions here; the paper had 100 (1 mark each, 90 minutes, one-third mark cut for a wrong answer).
+# Source: RRB's question paper for this shift with its answer key (correct option shown in green with a tick), as published by RRB (copy hosted by AglaSem). Answers = RRB's key. Explanations by Learn with Anil (writer + independent checker).
+
+Q 1 | sci | Physics
+Which of the following statements about Newton’s third law of motion is incorrect?
+(1) When one object exerts a force on another, the second object exerts an equal and opposite force back.
+(2) The forces are equal in magnitude but opposite in direction.
+(3) The forces act simultaneously on two different objects.
+(4) The action and reaction forces act on the same object.
+= 3
+~ RRB's key marks option 3. By the third law itself, statements 1, 2 and 3 are all correct: action and reaction are equal, opposite, simultaneous and act on two different bodies. The statement that is actually wrong is option 4 (they never act on the same object), so the official key looks doubtful here; we show RRB's key as published.
+
+Q 2 | sci | Biology
+Which part of the brain is primarily responsible for higher-level thought processes and complex interpretation of sensory information?
+(1) The brainstem
+(2) The cerebellum
+(3) The spinal cord
+(4) The forebrain
+= 4
+~ The forebrain, mainly the cerebrum, is the main thinking part of the brain: it receives sensory impulses, interprets them, and handles memory, reasoning and voluntary actions. The cerebellum controls balance and posture, the brainstem controls involuntary actions, and the spinal cord is not part of the brain.
+
+Q 3 | sci | Biology
+In a large population of sweet pea plants growing in stable conditions, which of the following best explains why genetic variation through sexual reproduction is still crucial for their long-term survival?
+(1) Sweet pea plants reproduce faster sexually than asexually, ensuring more biomass production.
+(2) Genetic variation ensures uniform flower color and height across future generations.
+(3) Variation helps sweet pea plants avoid cross-pollination, maintaining purity of the parental line.
+(4) Hidden (recessive) alleles in sweet peas may offer resistance against future environmental stress.
+= 4
+~ Sexual reproduction keeps reshuffling alleles, so the population carries variants (including hidden recessive ones) that may help some plants survive if conditions change later, such as a new disease or drought. Variation does not make plants uniform or prevent cross-pollination, and it is not about faster biomass production.
+
+Q 4 | sci | Physics
+The resistance of a metal wire of length 2 m is 10 Ω at 25°C. If the diameter of the wire is 0.4 mm, what will be the resistivity of the metal at that temperature? [Given, π = 3.14]
+(1) 3.6 × 10⁻⁶ Ωm
+(2) 1.55 × 10⁻⁶ Ωm
+(3) 6.3 × 10⁻⁵ Ωm
+(4) 6.3 × 10⁻⁷ Ωm
+= 4
+~ Radius = 0.2 mm = 2 × 10⁻⁴ m, so area A = πr² = 3.14 × 4 × 10⁻⁸ = 1.256 × 10⁻⁷ m². Resistivity ρ = RA/L = 10 × 1.256 × 10⁻⁷ / 2 ≈ 6.3 × 10⁻⁷ Ωm.
+
+Q 5 | sci | Biology
+Which component of blood serves as the fluid matrix in which cells are suspended?
+(1) White blood cells
+(2) Platelets
+(3) Plasma
+(4) Red blood cells
+= 3
+~ Blood is a fluid connective tissue whose liquid matrix is plasma; the red cells, white cells and platelets float in it. Plasma also carries dissolved food, hormones, salts and waste.
+
+Q 6 | sci | Biology
+Which of the following feature enables muscular tissue to produce movement in animals?
+(1) Presence of contractile proteins
+(2) Ability to transmit nerve impulses
+(3) Storage of fat droplets
+(4) Secretion of digestive enzymes
+= 1
+~ Muscle cells contain special contractile proteins (actin and myosin) that make the cells shorten and relax, and this produces movement. Transmitting impulses is the job of nervous tissue, storing fat is done by adipose tissue, and enzymes are secreted by glands.
+
+Q 7 | sci | Biology
+In plants that reproduce by budding, which process directly initiates the formation of a new individual?
+(1) Development of seeds from flowers
+(2) Fusion of gametes from different individuals
+(3) Localized repeated cell division at a specific site
+(4) Random cell death in tissues
+= 3
+~ In budding (as in yeast or Hydra), cells at one particular site divide again and again to form a small outgrowth, the bud, which grows into a new individual. It is asexual, so no gametes fuse and no seeds form.
+
+Q 8 | sci | Chemistry
+A student wants to separate a heterogeneous mixture of mud and water collected from a pond. Based on your understanding of mixtures, which method would be most effective and why?
+(1) Filtration, because the solid particles in mud are not dissolved in water
+(2) Evaporation, because it removes the solvent
+(3) Chromatography, because it separates based on movement in a medium
+(4) Distillation, because it separates based on boiling points
+= 1
+~ Mud particles are insoluble and simply suspended in the water, so they are held back by filter paper while the water passes through. Evaporation, chromatography and distillation are used for dissolved substances or liquids, not for an insoluble solid in water.
+
+Q 9 | sci | Physics
+A wire of resistivity ρ, has a length L and area of cross-section A. If the resistance of the wire is R, then which of the following is the correct relation for R?
+(1) R = Aρ/L
+(2) R = ρL/A
+(3) R = ρLA
+(4) R = L/ρA
+= 2
+~ Resistance is directly proportional to the length of a conductor and inversely proportional to its area of cross-section, so R = ρL/A, where ρ is the resistivity of the material.
+
+Q 10 | sci | Physics
+When a force is applied at 90° to the direction of displacement of an object, the work done:
+(1) is maximum
+(2) cannot be determined
+(3) is zero
+(4) is minimum but not zero
+= 3
+~ Work W = F × s × cos θ. At θ = 90°, cos 90° = 0, so no work is done by the force, as with the force of gravity on a body moving horizontally.
+
+Q 11 | sci | Biology
+The cellular organelles are suspended in a jelly called _________.
+(1) Cytoplasm
+(2) Lumen
+(3) Nucleoplasm
+(4) Stroma
+= 1
+~ Cytoplasm is the jelly-like fluid inside the cell membrane in which organelles such as mitochondria, ribosomes and the Golgi apparatus are suspended. Nucleoplasm is the fluid inside the nucleus and stroma is the fluid inside a chloroplast.
+
+Q 12 | sci | Physics
+What will the distance-time graph look like for an object moving with uniform speed?
+(1) The graph is a zig zag line.
+(2) The graph looks like a sine wave.
+(3) The graph is a straight line.
+(4) The graph cannot be drawn.
+= 3
+~ With uniform speed, equal distances are covered in equal intervals of time, so distance is directly proportional to time and the graph is a straight line. Its slope gives the speed.
+
+Q 13 | sci | Biology
+In plants, after fertilisation, the ovule develops into which of the following?
+(1) Fruit
+(2) Embryo
+(3) Endosperm
+(4) Seed
+= 4
+~ After fertilisation the ovule becomes the seed and the ovary becomes the fruit. The zygote inside the ovule becomes the embryo, which is only one part of the seed.
+
+Q 14 | sci | Biology
+The way of obtaining fish from natural resources is called __________.
+(1) Composite fishing
+(2) Farming fishing
+(3) Culture fishing
+(4) Capture fishing
+= 4
+~ Catching fish from natural sources such as seas, rivers and lakes is called capture fishing. Raising fish in ponds or tanks is culture fishery, and composite fish culture is a system of rearing several fish species together.
+
+Q 15 | sci | Chemistry
+Consider the following statements and select the correct option.
+Statement A: Small quantities of ethanol cause drunkenness.
+Statement B: Intake of pure ethanol is safe for health.
+(1) Both statements A and B are incorrect.
+(2) Statement A is incorrect, but B is correct.
+(3) Both statements A and B are correct.
+(4) Statement A is correct, but B is incorrect.
+= 4
+~ Even small amounts of ethanol act on the nervous system and cause drunkenness, so A is correct. Pure ethanol (absolute alcohol) is harmful and can be lethal even in small quantities, so B is incorrect.
+
+Q 16 | sci | Physics
+What is ultrasonography used for during pregnancy?
+(1) To detect birth defects and monitor the baby’s growth
+(2) To find the blood group of the baby
+(3) To measure the mother's weight
+(4) To check the mother’s heartbeat
+= 1
+~ Ultrasonography uses high-frequency sound waves to form images of the foetus inside the womb, so doctors can check its growth and look for defects. It cannot tell the blood group and is not used to measure weight or the mother's heartbeat.
+
+Q 17 | sci | Physics
+A ball is thrown up with a velocity of x m/s. The ball attains a maximum height of 50 m. What is the value of x? (Take the value of g as 10 m/s²)
+(1) 10 m/s
+(2) 10√10 m/s
+(3) 1000 m/s
+(4) 100 m/s
+= 2
+~ At the highest point the velocity is zero, so u² = 2gh = 2 × 10 × 50 = 1000. Hence u = √1000 = 10√10 m/s.
+
+Q 18 | sci | Chemistry
+A substance is said to be reduced when:
+(1) it loses hydrogen or gains oxygen
+(2) it loses oxygen only
+(3) it loses oxygen or gains hydrogen
+(4) it gains hydrogen only
+= 3
+~ Reduction is the loss of oxygen or the gain of hydrogen by a substance; oxidation is the opposite (gain of oxygen or loss of hydrogen). Options 2 and 4 give only half of the definition.
+
+Q 19 | sci | Chemistry
+Which method is commonly used to prevent rusting of Iron?
+(1) Melting
+(2) Magnetising
+(3) Galvanisation
+(4) Heating
+= 3
+~ In galvanisation, iron or steel is coated with a thin layer of zinc, which keeps air and moisture away from the iron and so prevents rusting. Melting, magnetising or heating do not protect iron.
+
+Q 20 | sci | Chemistry
+Which property best explains why solids have a definite shape and volume?
+(1) The particles can move freely past each other.
+(2) The particles have large spaces between them.
+(3) The particles are closely packed in a fixed arrangement.
+(4) The particles are random
+= 3
+~ In a solid, the particles are packed very closely and held in fixed positions by strong forces of attraction, so a solid keeps its shape and volume. Free movement and large spaces are features of liquids and gases.
+
+Q 21 | sci | Chemistry
+Which gas is released when hydrochloric acid reacts with calcium carbonate?
+(1) Carbon dioxide
+(2) Nitrogen
+(3) Hydrogen
+(4) Oxygen
+= 1
+~ Acids react with carbonates to give a salt, water and carbon dioxide: CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂. The gas turns lime water milky.
+
+Q 22 | sci | Physics
+Which of the following statement(s) is/are true regarding a concave lens?
+(i) A concave lens is also called a diverging lens.
+(ii) A concave lens always forms a real and inverted image of the object placed anywhere in front of it.
+(iii) A concave lens always forms a virtual and erect image of the object placed anywhere in front of it.
+(1) Only (iii)
+(2) Both (i) and (iii)
+(3) Only (ii)
+(4) Both (i) and (ii)
+= 2
+~ A concave lens spreads light rays out, so it is a diverging lens. For any position of a real object it gives a virtual, erect and diminished image, so (iii) is true and (ii) is false.
+
+Q 23 | sci | Physics
+Lenses are used in spectacles to correct vision because they work on the principle of __________.
+(1) Diffraction
+(2) Polarization
+(3) Reflection
+(4) Refraction
+= 4
+~ A lens bends light as it passes from air into glass and back into air, which is refraction. Spectacle lenses use this bending to bring the image back onto the retina.
+
+Q 24 | sci | Chemistry
+Which of the following is a straight-chain saturated hydrocarbon?
+(1) Butane
+(2) Cyclohexane
+(3) Benzene
+(4) Propene
+= 1
+~ Butane (C₄H₁₀) is an alkane with an open chain of four carbon atoms joined only by single bonds. Cyclohexane is saturated but ring-shaped, benzene is a ring with double bonds, and propene contains a double bond, so it is unsaturated.
+
+Q 25 | sci | Chemistry
+A molecule of methane contains one carbon atom bonded to four hydrogen atoms. What is the chemical formula for methane?
+(1) CH₄
+(2) CH₃
+(3) C₄H
+(4) C₂H₄
+= 1
+~ One carbon and four hydrogens give the formula CH₄. Carbon has a valency of four and each hydrogen forms one bond, so four single C–H bonds are formed.
+
+Q 26 | qa | Statistics & Data
+The arithmetic mean of the observations 67, 76, 97, 34, 38, 63, 95, 95 and 74 is:
+(1) 63
+(2) 62
+(3) 71
+(4) 68
+= 3
+~ Sum = 67 + 76 + 97 + 34 + 38 + 63 + 95 + 95 + 74 = 639. There are 9 observations, so the mean = 639 ÷ 9 = 71.
+
+Q 27 | qa | Speed, Time & Distance
+Nilu covers a distance by walking for 6 h. While returning, her speed decreases by 2 km/h and she takes 9 h to cover the same distance. What was her speed while returning?
+(1) 7 km/h
+(2) 2 km/h
+(3) 5 km/h
+(4) 4 km/h
+= 4
+~ Let the outward speed be v km/h. The distance is the same both ways, so 6v = 9(v − 2), giving 3v = 18 and v = 6 km/h. Her return speed is 6 − 2 = 4 km/h.
+
+Q 28 | qa | Age, Calendar & Clock
+Four times the present age of Anil is equal to five times the present age of Bhavya. After 6 years, the age of Bhavya will be 6 years less than twice the present age of Anil. What is the difference (in years) between their present ages?
+(1) 2
+(2) 4
+(3) 3
+(4) 5
+= 1
+~ Let Anil = A and Bhavya = B. Then 4A = 5B and B + 6 = 2A − 6, so B = 2A − 12. Substituting, 4A = 10A − 60, so A = 10 and B = 8; the difference is 2 years.
+
+Q 29 | qa | Algebra & Equations
+The simplified value of (x − 1/x)(x + 1/x)(x² + 1/x²)(x⁴ + 1/x⁴) is:
+(1) (x⁷ + 1/x⁷)
+(2) (x⁷ − 1/x⁷)
+(3) (x⁸ − 1/x⁸)
+(4) (x⁸ + 1/x⁸)
+= 3
+~ Use (a − b)(a + b) = a² − b² again and again: (x − 1/x)(x + 1/x) = x² − 1/x²; times (x² + 1/x²) gives x⁴ − 1/x⁴; times (x⁴ + 1/x⁴) gives x⁸ − 1/x⁸.
+
+Q 30 | qa | Ratio, Proportion & Average
+The average of the first 10 odd natural numbers is:
+(1) 10
+(2) 10.5
+(3) 9.5
+(4) 11
+= 1
+~ The sum of the first n odd numbers is n², so the first 10 odd numbers add up to 100. Their average is 100 ÷ 10 = 10.
+
+Q 31 | qa | Time & Work, Pipes & Cisterns
+A garrison of 1200 men has provisions for 13 days. How long (in days) will the provisions last if the garrison is increased by 360 men?
+(1) 30
+(2) 5
+(3) 20
+(4) 10
+= 4
+~ The total food is 1200 × 13 = 15,600 man-days. With 1200 + 360 = 1560 men, it lasts 15,600 ÷ 1560 = 10 days.
+
+Q 32 | qa | Percentage, Profit & Discount
+A person earns ₹40,000 per month. He allocates 25% of his income to rent, 15% to food, and 10% to transportation, and saves the remainder. How much does he save every month?
+(1) ₹10,000
+(2) ₹12,000
+(3) ₹20,000
+(4) ₹24,000
+= 3
+~ He spends 25% + 15% + 10% = 50% of his income, so he saves the other 50%. 50% of ₹40,000 = ₹20,000.
+
+Q 33 | qa | Simple & Compound Interest
+The amount on a sum of ₹8,400 at 15% per annum compound interest, compounded annually, in 2 years will be:
+(1) ₹11,109
+(2) ₹11,668
+(3) ₹11,339
+(4) ₹10,837
+= 1
+~ Amount = 8400 × (1.15)² = 8400 × 1.3225 = ₹11,109.
+
+Q 34 | qa | Percentage, Profit & Discount
+The price of a faucet and a wash basin are ₹860 and ₹2900, respectively. If the price of the faucet and that of the wash basin is increased by 5% and 10%, respectively, then find the price of 6 faucets and 6 wash basins.
+(1) ₹22,560
+(2) ₹24,558
+(3) ₹36,500
+(4) ₹20,550
+= 2
+~ New prices: faucet = 860 × 1.05 = ₹903 and basin = 2900 × 1.10 = ₹3190. One of each costs ₹4093, so six of each cost 6 × 4093 = ₹24,558.
+
+Q 35 | qa | HCF, LCM & Fractions
+The LCM of two numbers 216 and 120 is 1080. Find the HCF of these numbers.
+(1) 32
+(2) 48
+(3) 36
+(4) 24
+= 4
+~ For two numbers, HCF × LCM = product of the numbers. So HCF = (216 × 120) ÷ 1080 = 25,920 ÷ 1080 = 24.
+
+Q 36 | qa | Trigonometry & Heights
+If sin θ = 3/5, then find the value of cos θ.
+(1) 3/5
+(2) √3/2
+(3) 5/4
+(4) 4/5
+= 4
+~ cos²θ = 1 − sin²θ = 1 − 9/25 = 16/25, so cos θ = 4/5 (taking θ as an acute angle, as in a 3-4-5 right triangle).
+
+Q 37 | qa | Algebra & Equations
+If ₹2,443 is divided among 363 children such that each girl and each boy get ₹6 and ₹7, respectively, then how many boys are there?
+(1) 285
+(2) 325
+(3) 225
+(4) 265
+= 4
+~ If all 363 children got ₹6, the total would be ₹2,178. The extra ₹2,443 − ₹2,178 = ₹265 comes from boys getting ₹1 more each, so there are 265 boys.
+
+Q 38 | qa | Speed, Time & Distance
+A person covers a certain distance with a speed of 17 km/h in 8 min. If he wants to cover the same distance in 5 min, what should be his speed?
+(1) 26.2 km/h
+(2) 27.2 km/h
+(3) 29.2 km/h
+(4) 28.2 km/h
+= 2
+~ For a fixed distance, speed is inversely proportional to time. New speed = 17 × 8/5 = 27.2 km/h.
+
+Q 39 | qa | Time & Work, Pipes & Cisterns
+One pipe can fill a tank in 9 minutes, while another pipe can empty the completely filled tank in 12 minutes. If both the pipes are opened together when the tank is empty, how many minutes will it take to fill one-half of the tank?
+(1) 18
+(2) 19
+(3) 37
+(4) 36
+= 1
+~ Net filling per minute = 1/9 − 1/12 = 1/36 of the tank, so the full tank takes 36 minutes. Half the tank takes 18 minutes.
+
+Q 40 | qa | Geometry & Mensuration
+The volume of a solid cylinder is 6776 cm³ and its height is 44 cm. What is the total surface area of the solid cylinder?
+(1) 2244 cm²
+(2) 2221 cm²
+(3) 2227 cm²
+(4) 2273 cm²
+= 1
+~ πr² × 44 = 6776 gives r² = 6776 × 7 / (22 × 44) = 49, so r = 7 cm. Total surface area = 2πr(r + h) = 2 × 22/7 × 7 × 51 = 2244 cm².
+
+Q 41 | qa | Geometry & Mensuration
+In an equilateral triangle ABC, point D lies on side BC such that, 3BD = BC. Which of the following relations is correct?
+(1) 7AD² = 9AB²
+(2) 4AD² = 3AB²
+(3) 9AD² = 7AB²
+(4) 3AD² = 4AB²
+= 3
+~ Let each side be a, so BD = a/3 and angle B = 60°. By the cosine rule, AD² = a² + a²/9 − 2 · a · (a/3) · cos 60° = a²(1 + 1/9 − 1/3) = 7a²/9. Hence 9AD² = 7AB².
+
+Q 42 | qa | Percentage, Profit & Discount
+The income of Amit in 2019 was ₹22,200. He gets an increment of 10% every year. What was his income (in ₹) in 2021?
+(1) 24,420
+(2) 26,640
+(3) 26,862
+(4) 22,200
+= 3
+~ Two yearly increments of 10% multiply the income by 1.1 × 1.1 = 1.21. So the 2021 income = 22,200 × 1.21 = ₹26,862.
+
+Q 43 | qa | Algebra & Equations
+A basket contains 96 fruits consisting of mangoes and oranges. If there are 42 more mangoes than oranges, then how many mangoes are there?
+(1) 49
+(2) 59
+(3) 69
+(4) 79
+= 3
+~ Mangoes + oranges = 96 and mangoes − oranges = 42. Adding, 2 × mangoes = 138, so there are 69 mangoes (and 27 oranges).
+
+Q 44 | qa | Time & Work, Pipes & Cisterns
+A cistern has a leak at the bottom. A pipe can fill the cistern in 6 hours, but due to the leak, it takes 8 hours to fill the cistern. How long would the leak take to empty the full cistern?
+(1) 30 hours
+(2) 24 hours
+(3) 18 hours
+(4) 36 hours
+= 2
+~ The leak empties 1/6 − 1/8 = 1/24 of the cistern per hour. So the leak alone empties the full cistern in 24 hours.
+
+Q 45 | qa | Geometry & Mensuration
+Find the perimeter of the minor sector of a circle of radius 21 m subtending an angle of 45° at the centre. (Use π = 22/7)
+(1) 56.5 m
+(2) 52.5 m
+(3) 58.5 m
+(4) 50.5 m
+= 3
+~ Arc length = (45/360) × 2 × 22/7 × 21 = 16.5 m. Perimeter of the sector = two radii + arc = 21 + 21 + 16.5 = 58.5 m.
+
+Q 46 | qa | Percentage, Profit & Discount
+The marked price of a jeans was ₹7,750 but the shopkeeper offered successive discounts of 20% and 30%. Ultimately for how much did he sell the item?
+(1) ₹4,397
+(2) ₹4,340
+(3) ₹4,224
+(4) ₹4,356
+= 2
+~ Selling price = 7750 × 0.80 × 0.70 = 7750 × 0.56 = ₹4,340.
+
+Q 47 | qa | Ratio, Proportion & Average
+₹12,986 is divided among A, B and C in such a way that if ₹33, ₹70 and ₹19 are deducted from their respective shares, they have money in the ratio 14:8:2. Find the difference between B’s and C’s original shares.
+(1) ₹3,366
+(2) ₹3,166
+(3) ₹3,267
+(4) ₹3,116
+= 3
+~ After the deductions, 12,986 − (33 + 70 + 19) = 12,864 is left in the ratio 14 : 8 : 2 (24 parts), so one part = 536. B = 8 × 536 + 70 = 4358 and C = 2 × 536 + 19 = 1091, so the difference is ₹3,267.
+
+Q 48 | qa | Number System & Simplification
+If (4²)ᵃ × (16²)²ᵃ × (3⁴)ᵇ × (9²)²ᵇ = 2²⁰ × (9²)⁶, find the values of a and b, respectively.
+(1) 2, 1
+(2) 3, 2
+(3) 2, 3
+(4) 1, 2
+= 4
+~ Write everything in powers of 2 and 3: (4²)ᵃ = 2⁴ᵃ, (16²)²ᵃ = 2¹⁶ᵃ, (3⁴)ᵇ = 3⁴ᵇ, (9²)²ᵇ = 3⁸ᵇ, and the right side is 2²⁰ × 3²⁴. So 20a = 20 and 12b = 24, giving a = 1 and b = 2.
+
+Q 49 | qa | Percentage, Profit & Discount
+A shopkeeper offers the following four schemes.
+A) Two successive discounts of 19% and 19%
+B) Buy 2, get 10
+C) Discount of 11%
+D) Two successive discounts of 25% and 17%
+Which scheme is best for customers?
+(1) D
+(2) A
+(3) C
+(4) B
+= 4
+~ Scheme A equals a single discount of 19 + 19 − 3.61 = 34.39%, and scheme D equals 25 + 17 − 4.25 = 37.75%, while C is only 11%. As printed, scheme B (pay for 2, get 10 more free) gives 10 of 12 items free, about 83%, so it is the best; RRB's key marks B.
+
+Q 50 | qa | Percentage, Profit & Discount
+The selling price of an item including GST is ₹1,680. The rate of GST is 20%. If the shopkeeper made a profit of 12%, then what is the cost price of the article (in ₹)?
+(1) 1,205
+(2) 1,280
+(3) 1,250
+(4) 1,520
+= 3
+~ Price before GST = 1680 ÷ 1.20 = ₹1,400. This includes a 12% profit, so cost price = 1400 ÷ 1.12 = ₹1,250.
+
+Q 51 | rea | Syllogism & Statements
+Read the given statements and conclusions carefully. Assuming that the information given in the statements is true, even if it appears to be at variance with commonly known facts, decide which of the given conclusions logically follow(s) from the statements.
+Statements:
+All pencils are erasers.
+All pencils are rulers.
+All rulers are boxes.
+Conclusions:
+(I) All pencils are boxes.
+(II) Some rulers are erasers.
+(1) Only conclusion (II) follows
+(2) Only conclusion (I) follows
+(3) Neither conclusion (I) nor (II) follows
+(4) Both conclusions (I) and (II) follow
+= 4
+~ All pencils are rulers and all rulers are boxes, so all pencils are boxes: (I) follows. Every pencil is both a ruler and an eraser, so at least some rulers are erasers: (II) also follows.
+
+Q 52 | rea | Ranking & Arrangement
+Six people G, H, I, Q, R and S are sitting in a straight line facing the north. Only three people are seated to the left of H. Only Q is seated to the right of S. Only three people are seated between Q and I. G is seated at some place to the right of R. How many people are seated between R and S?
+(1) Two
+(2) One
+(3) Three
+(4) Four
+= 3
+~ H is 4th from the left; S is 5th and Q 6th (the right end). Three people between Q and I puts I 2nd, so R and G take places 1 and 3, with R 1st because G is to the right of R. The order is R, I, G, H, S, Q, so three people sit between R and S.
+
+Q 53 | rea | Ranking & Arrangement
+All 36 students in a class are standing in a row, facing north. Priya is 9th from the left end while Neeraj is 27th from the right end. How many people stand between Priya and Neeraj?
+(1) 3
+(2) 1
+(3) 0
+(4) 2
+= 3
+~ Neeraj is 27th from the right in a row of 36, so he is 36 − 27 + 1 = 10th from the left. Priya is 9th from the left, so they stand next to each other and nobody is between them.
+
+Q 54 | rea | Series
+What should come in place of ? in the given series?
+30 36 47 63 84 ?
+(1) 112
+(2) 109
+(3) 111
+(4) 110
+= 4
+~ The differences are 6, 11, 16, 21, rising by 5 each time. The next difference is 26, so the missing number is 84 + 26 = 110.
+
+Q 55 | rea | Ranking & Arrangement
+Raman ranked 10th from the top and 5th from the bottom in his class. How many students are there in his class?
+(1) 11
+(2) 10
+(3) 14
+(4) 12
+= 3
+~ Total = rank from top + rank from bottom − 1 = 10 + 5 − 1 = 14 students.
+
+Q 56 | rea | Series
+What should come in place of ‘?’ in the given series?
+153 164 177 192 209 ?
+(1) 230
+(2) 226
+(3) 228
+(4) 227
+= 3
+~ The differences are 11, 13, 15, 17, increasing by 2. The next difference is 19, so the answer is 209 + 19 = 228.
+
+Q 57 | rea | Ranking & Arrangement
+A, B, C, D, E, F and G are sitting around a circular table facing the centre. B sits second to the right of A. E sits to the immediate left of A. C is the immediate neighbour of F and G. D sits second to the left of F.
+How many people sit between E and G when counted from the left of E?
+(1) None
+(2) One
+(3) Three
+(4) Four
+= 1
+~ Going round to the left (clockwise) from A, the seating works out as A, E, G, C, F, B, D. G is the immediate left neighbour of E, so nobody sits between E and G counted from E's left.
+
+Q 58 | rea | Mathematical Operations
+If 1 is added to each odd digit and 2 is subtracted from each even digit in the number 5431786, what will be difference between the highest and lowest digits in the number thus formed?
+(1) 6
+(2) 14
+(3) 8
+(4) 10
+= 1
+~ 5→6, 4→2, 3→4, 1→2, 7→8, 8→6, 6→4, giving 6242864. The highest digit is 8 and the lowest is 2, so the difference is 6.
+
+Q 59 | rea | Series
+Refer to the following series and answer the question (all numbers are single-digit numbers only) (Counting to be done from left to right only)
+(Left) 3 7 9 8 5 3 6 2 2 1 5 3 7 1 5 7 5 7 1 8 4 3 6 9 7 4 4 (Right)
+How many such odd digits are there, each of which is immediately preceded by an odd digit and also immediately followed by an odd digit?
+(1) More than three
+(2) Three
+(3) One
+(4) Two
+= 1
+~ Such digits are the 7 in "3 7 9" and the run "1 5 3 7 1 5 7 5 7 1", where 5, 3, 7, 1, 5, 7, 5 and 7 each have odd neighbours on both sides. That makes nine such digits, which is more than three.
+
+Q 60 | rea | Mathematical Operations
+What will come in the place of the question mark (?) in the following equation, if ‘+’ and ‘−’ are interchanged and ‘×’ and ‘÷’ are interchanged?
+42 × 7 ÷ 8 − 16 + 9 = ?
+(1) 50
+(2) 52
+(3) 60
+(4) 55
+= 4
+~ After interchanging, the expression is 42 ÷ 7 × 8 + 16 − 9 = 6 × 8 + 16 − 9 = 48 + 7 = 55.
+
+Q 61 | rea | Series
+Refer to the given series and answer the question that follows (all numbers are single digit numbers only). Counting to be done from left to right only.
+(Left) 6 6 8 6 7 4 5 9 9 1 7 6 8 1 4 5 4 7 1 4 1 1 4 3 5 4 3 (Right)
+How many such even numbers are there, each of which is immediately preceded by an odd number and also immediately followed by an even number?
+(1) 3
+(2) 1
+(3) 0
+(4) 2
+= 2
+~ Only the 6 in "7 6 8" qualifies: it is preceded by 7 (odd) and followed by 8 (even). Every other even number preceded by an odd number is followed by an odd number.
+
+Q 62 | rea | Miscellaneous Reasoning
+This question is based on the five, three-digit numbers given below.
+(Left) 629 125 534 756 438 (Right)
+(Example- 697 – First digit = 6, second digit = 9 and third digit = 7)
+NOTE - All operations to be done from left to right.
+If all the numbers are arranged in ascending order, the position of how many numbers will remain unchanged?
+(1) Three
+(2) One
+(3) None
+(4) Two
+= 2
+~ Ascending order is 125, 438, 534, 629, 756. Comparing with the original order 629, 125, 534, 756, 438, only 534 stays in the same (third) place.
+
+Q 63 | rea | Coding-Decoding
+LMUG is related to RHYD in a certain way. In the same way, JNSF is related to PIWC. To which of the following is HIVT related, following the same logic?
+(1) MEZR
+(2) MDYQ
+(3) NEYR
+(4) NDZQ
+= 4
+~ The pattern is +6, −5, +4, −3 (L→R, M→H, U→Y, G→D; J→P, N→I, S→W, F→C). Applying it to HIVT gives H→N, I→D, V→Z, T→Q, i.e. NDZQ.
+
+Q 64 | rea | Series
+Refer to the following series and answer the question (all numbers are single digit numbers only).
+(Left) 8 6 5 6 7 2 5 9 8 6 3 2 3 3 4 4 4 6 1 4 4 1 4 5 2 6 6 (Right)
+How many such even numbers are there (from left to right) each of which is immediately preceded by an odd number and also immediately followed by an odd number?
+(1) 5
+(2) 3
+(3) 6
+(4) 4
+= 4
+~ The qualifying even numbers are 6 in "5 6 7", 2 in "7 2 5", 2 in "3 2 3" and 4 in "1 4 5". That makes 4.
+
+Q 65 | rea | Analogy & Classification
+Select the set in which the numbers are related in the same way as are the numbers of the following sets.
+(NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into their constituent digits. E.g. 13 – Operations on 13 such as adding/subtracting/multiplying to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.)
+(5, 14, 35)
+(4, 13, 33)
+(1) (8, 17, 27)
+(2) (10, 19, 45)
+(3) (7, 16, 40)
+(4) (16, 7, 21)
+= 2
+~ In each set the second number is the first + 9, and the third is the sum of the first two + 16: 5 + 14 + 16 = 35 and 4 + 13 + 16 = 33. Only (10, 19, 45) fits: 10 + 9 = 19 and 10 + 19 + 16 = 45.
+
+Q 66 | rea | Directions & Distance
+Ravi drove 20 km from his office towards the north. He then took a right turn and drove 5 km. He took another right turn and drove 10 km, and then turned right, drove 5 km, and stopped at point A. How far is Ravi from his initial position?
+(Note: All turns are 90° turns only unless specified.)
+(1) 15 km
+(2) 5 km
+(3) 20 km
+(4) 10 km
+= 4
+~ He goes 20 km north, 5 km east, 10 km south and 5 km west. The east and west legs cancel, and he is 20 − 10 = 10 km north of his office.
+
+Q 67 | rea | Series
+What should come in place of the question mark (?) in the given series?
+158 169 191 224 268 ?
+(1) 321
+(2) 323
+(3) 332
+(4) 312
+= 2
+~ The differences are 11, 22, 33, 44 (multiples of 11). The next difference is 55, so the answer is 268 + 55 = 323.
+
+Q 68 | rea | Syllogism & Statements
+Read the given statements and conclusions carefully. Assuming that the information given in the statements is true, even if it appears to be at variance with commonly known facts, decide which of the given conclusions logically follow(s) from the statements.
+Statements:
+Some bats are nets.
+All cubs are nets.
+Conclusions:
+(I) Some bats are cubs.
+(II) All nets are cubs.
+(1) Neither conclusion (I) nor (II) follows.
+(2) Only conclusion (II) follows.
+(3) Both conclusions (I) and (II) follow.
+(4) Only conclusion (I) follows.
+= 1
+~ Bats and cubs both overlap with nets, but they need not overlap with each other, so (I) does not follow. "All cubs are nets" does not mean all nets are cubs, so (II) does not follow either.
+
+Q 69 | rea | Blood Relations
+In a certain code language,
+A + B means ‘A is the sister of B’,
+A – B means ‘A is the father of B’,
+A × B means ‘A is the brother of B’ and
+A ÷ B means ‘A is the mother of B’.
+How is N related to S if ‘N ÷ O × P – Q + S’?
+(1) Father's sister
+(2) Mother's sister
+(3) Father's mother
+(4) Sister
+= 3
+~ N is the mother of O, O is the brother of P, so N is also P's mother. P is the father of Q, and Q is the sister of S, so P is S's father. Hence N is S's father's mother.
+
+Q 70 | rea | Series
+Which of the following letter-number clusters will replace the question mark (?) in the given series to make it logically complete?
+FVO 18, DTM 29, BRK 40, ZPI 51, ?
+(1) XNF 62
+(2) WNH 61
+(3) YNF 65
+(4) XNG 62
+= 4
+~ Each letter moves 2 places back (F→D→B→Z→X, V→T→R→P→N, O→M→K→I→G) and the number rises by 11 (18, 29, 40, 51, 62). So the next term is XNG 62.
+
+Q 71 | rea | Series
+What should come in place of ? in the given series in order to make it logically complete?
+AZ81 BC64 DG49 GL36 ?
+(1) JT25
+(2) KR16
+(3) JS25
+(4) KR25
+= 4
+~ First letters move +1, +2, +3, +4 (A, B, D, G, K); second letters move +3, +4, +5, +6 (Z, C, G, L, R); the numbers are 9², 8², 7², 6², 5². So the answer is KR25.
+
+Q 72 | rea | Coding-Decoding
+ANTY is related to CKOZ in a certain way based on English alphabetical order. In the same way, UIQL is related to WFLM. To which of the following is DSNB related to, following the same logic?
+(1) EPLD
+(2) HPKD
+(3) FPIC
+(4) GPKC
+= 3
+~ The pattern is +2, −3, −5, +1 (A→C, N→K, T→O, Y→Z; U→W, I→F, Q→L, L→M). For DSNB: D→F, S→P, N→I, B→C, giving FPIC.
+
+Q 73 | rea | Mathematical Operations
+If ‘I’ stands for ‘+’, ‘J’ stands for ‘×’, ‘K’ stands for ‘÷’ and ‘L’ stands for ‘−’, then what will come in place of question mark (?) in the following equation?
+59 J 4 K 2 I 150 J 2 L 102 K 2 L 15 K 5 L 10 = ?
+(1) 298
+(2) 376
+(3) 354
+(4) 312
+= 3
+~ The expression becomes 59 × 4 ÷ 2 + 150 × 2 − 102 ÷ 2 − 15 ÷ 5 − 10 = 118 + 300 − 51 − 3 − 10 = 354.
+
+Q 74 | rea | Coding-Decoding
+In a certain code language, ‘YARN’ is coded as ‘5731’ and ‘ROSE’ is coded as ‘2148’. What is the code for ‘R’ in the given code language?
+(1) 4
+(2) 3
+(3) 2
+(4) 1
+= 4
+~ R is the only letter common to both words, and 1 is the only digit common to both codes. So R is coded as 1.
+
+Q 75 | rea | Directions & Distance
+Anand starts from Point A and drives 43 km towards the south. He then takes a left turn, drives 40 km, turns left and drives 45 km. He then takes a left turn and drives 51 km. He takes a final left turn, drives 2 km and stops at Point P. How far (shortest distance) and towards which direction should he drive in order to reach Point A again? (All turns are 90-degree turns only unless specified.)
+(1) 11 km to the east
+(2) 12 km to the west
+(3) 13 km to the west
+(4) 10 km to the east
+= 1
+~ The legs are 43 km south, 40 km east, 45 km north, 51 km west and 2 km south. North-south: −43 + 45 − 2 = 0; east-west: 40 − 51 = −11. P is 11 km west of A, so he must drive 11 km to the east.
+
+Q 76 | rea | Analogy & Classification
+Based on the English alphabetical order, three of the following four letter cluster pairs are alike in a certain way and thus form a group. Which is the one that does not belong to that group?
+(Note: The odd man out is not based on the number of consonants/vowels or their position in the letter cluster)
+(1) VR - ZV
+(2) DW - HA
+(3) TG - XK
+(4) BN - GS
+= 4
+~ In VR-ZV, DW-HA and TG-XK each letter moves 4 places forward (V→Z, R→V; D→H, W→A; T→X, G→K). In BN-GS each letter moves 5 places (B→G, N→S), so it is the odd one.
+
+Q 77 | rea | Analogy & Classification
+Based on the alphabetical order, three of the following four are alike in a certain way and thus form a group. Which is the one that does not belong to that group?
+(Note: The odd one out is not based on the number of consonants/vowels or their position in the letter cluster)
+(1) TYC
+(2) MRV
+(3) WBF
+(4) EIM
+= 4
+~ TYC, MRV and WBF follow +5, +4 (T→Y→C, M→R→V, W→B→F). EIM follows +4, +4, so it is the odd one.
+
+Q 78 | rea | Coding-Decoding
+In a certain code language, ‘TEAR’ is coded as ‘5731’ and ‘POST’ is coded as ‘2148’. What is the code for ‘T’ in the given code language?
+(1) 8
+(2) 1
+(3) 5
+(4) 2
+= 2
+~ T is the only letter common to both words, and 1 is the only digit common to both codes, so T is coded as 1.
+
+Q 79 | rea | Ranking & Arrangement
+Seven people, S, Q, U, A, R, E and D are sitting in a row, facing north.
+Only two people sit to the left of U. Only three people sit between U and R. Only one person sits between R and S. E sits to the immediate left of A. D is not an immediate neighbor of R.
+How many people sit to the right of Q?
+(1) Two
+(2) Four
+(3) Three
+(4) One
+= 4
+~ U is 3rd, R is 7th and S is 5th. E and A can only take places 1 and 2. D cannot be next to R, so D is 4th and Q is 6th, giving E, A, U, D, S, Q, R. Only R sits to the right of Q.
+
+Q 80 | rea | Coding-Decoding
+JITD is related to EEQB in a certain way based on the English alphabetical order. In the same way, QHSB is related to LDPZ. To which of the following is TNYT related to following the same logic?
+(1) PKVS
+(2) OKUR
+(3) OJVR
+(4) PJUS
+= 3
+~ The letters move −5, −4, −3, −2 (J→E, I→E, T→Q, D→B; Q→L, H→D, S→P, B→Z). For TNYT: T→O, N→J, Y→V, T→R, giving OJVR.
+
+Q 81 | ga | Sports
+Which city hosted the 2024 National Boxing Championships from 6 to 13 January?
+(1) Guwahati
+(2) Patna
+(3) Bareilly
+(4) Jaipur
+= 3
+~ As per RRB's key, the 2024 National Boxing Championships (6–13 January) were held in Bareilly, Uttar Pradesh.
+
+Q 82 | ga | Current Affairs
+The 11th edition of the Joint Military Exercise ‘MITRA SHAKTI-2025’ between India and Sri Lanka was held in which of the following cities?
+(1) Kochi
+(2) Belagavi
+(3) Jodhpur
+(4) Chennai
+= 2
+~ The 11th India–Sri Lanka army exercise Mitra Shakti was held in November 2025 at the Foreign Training Node in Belagavi, Karnataka.
+
+Q 83 | ga | Economy & Schemes
+As per the new Know Your Customer (KYC) relaxations of the Reserve Bank of India (RBI) notified in May 2025, low-risk customers are allowed to continue transactions without KYC until _____.
+(1) 30 June 2026
+(2) 30 June 2025
+(3) 31 December 2025
+(4) 31 March 2026
+= 1
+~ Under the KYC amendments notified by the RBI in 2025, low-risk customers whose periodic KYC update was due could keep transacting until 30 June 2026, which is the date in RRB's key.
+
+Q 84 | ga | Current Affairs
+Which of the following was the first integrated multi-state mock drill in Delhi-NCR, simulating a large-scale earthquake across 55 locations, conducted from 1 August 2025?
+(1) Exercise Suraksha Chakra
+(2) Exercise Surya Kiran
+(3) Exercise Tristate Shakti
+(4) Exercise Sahayata Setu
+= 1
+~ Exercise Suraksha Chakra was a large earthquake-preparedness drill run by the NDMA with the Army and Delhi, Haryana and Uttar Pradesh authorities across Delhi-NCR in August 2025. Surya Kiran is an India–Nepal army exercise.
+
+Q 85 | ga | Economy & Schemes
+In September 2025, TDK Corporation inaugurated its Advanced Technologies Lithium-ion Battery Manufacturing Plant in which Indian state?
+(1) Kerala
+(2) Haryana
+(3) Uttarakhand
+(4) Rajasthan
+= 2
+~ The Japanese firm TDK opened its lithium-ion battery plant at Sohna in Haryana's Gurugram district in 2025.
+
+Q 86 | ga | Geography & Environment
+Which of the following volcanoes, located in Ethiopia, was in the news in November 2025 for erupting for the first time in recorded history?
+(1) Krasheninnikov
+(2) Kilauea
+(3) Mount Semeru
+(4) Hayli Gubbi
+= 4
+~ Hayli Gubbi in Ethiopia's Afar region erupted in November 2025, its first known eruption in recorded history, and its ash plume drifted as far as India. Krasheninnikov is in Russia, Kilauea in Hawaii and Semeru in Indonesia.
+
+Q 87 | ga | Current Affairs
+According to a US business intelligence report, who was the most popular democratic leader in July 2025?
+(1) Amit Shah
+(2) Nirmala Sitharaman
+(3) Rahul Gandhi
+(4) Narendra Modi
+= 4
+~ The US firm Morning Consult's Global Leader Approval Tracker of July 2025 ranked Prime Minister Narendra Modi as the most popular democratic leader, with about 75% approval.
+
+Q 88 | ga | Polity & Governance
+Under which Article of the Constitution of India was Justice Meenakshi Madan Rai appointed by the President to perform the duties of the Chief Justice of the Sikkim High Court in December 2025?
+(1) Article 223
+(2) Article 217
+(3) Article 124
+(4) Article 226
+= 1
+~ Article 223 lets the President appoint a judge of a High Court as acting Chief Justice when the office is vacant. Article 217 covers appointment of High Court judges, Article 124 the Supreme Court, and Article 226 the writ powers of High Courts.
+
+Q 89 | ga | Sports
+Who is the 2025 World Junior champion of the open section of Atomic Chess Championship held at Petrovac, Montenegro?
+(1) Pranav Venkatesh
+(2) GM Amar Elham
+(3) Matic Lavrencic
+(4) Pentala Harikrishan
+= 1
+~ As per RRB's key, India's Pranav Venkatesh is the answer: he won the open section of the 2025 World Junior Chess Championship held at Petrovac, Montenegro.
+
+Q 90 | ga | Current Affairs
+Which international joint naval exercise in a disputed maritime region raised eyebrows in 2025?
+(1) Exercise Ajeya Warrior in the Bay of Bengal
+(2) India–Philippines naval drill in the South China Sea
+(3) Exercise Malabar with India and Australia near the Malacca Strait
+(4) Iron Fist Drill with Russia in the Indian Ocean
+= 2
+~ In August 2025 India and the Philippines held their first joint naval drill in the South China Sea, a region largely claimed by China, which drew attention and protests from Beijing. Ajeya Warrior is an India–UK army exercise.
+
+Q 91 | ga | Science & Technology
+Which is the first fully indigenous microprocessor developed by C-DAC under the Microprocessor Development Programme in 2025?
+(1) PRATYUSH55
+(2) SHAKTI101
+(3) PARAM32
+(4) DHRUV64
+= 4
+~ DHRUV64, a 64-bit dual-core processor, was unveiled in 2025 as India's first fully indigenous microprocessor made by C-DAC under the Microprocessor Development Programme. PARAM is C-DAC's supercomputer series.
+
+Q 92 | ga | Economy & Schemes
+Which group of people is expected to benefit the most from the removal of minimum balance penalties by Indian Bank and Punjab National Bank in July 2025?
+(1) Urban business executives and corporate professionals
+(2) College students and monthly salaried employees
+(3) High-income investors and wealthy individuals
+(4) Rural citizens and low-income account holders
+= 4
+~ Penalties for not keeping a minimum balance fall hardest on people with small savings, so dropping them mainly helps rural and low-income account holders and supports financial inclusion.
+
+Q 93 | ga | Current Affairs
+What was the theme of India’s 76th Republic Day celebrated on 26 January 2025?
+(1) Ek Bharat Shreshtha Bharat
+(2) Digital India: Power to Empower
+(3) Swarnim Bharat: Virasat aur Vikas
+(4) Atmanirbhar Bharat: Udaan Nayi Soch Ki
+= 3
+~ The theme of the 2025 Republic Day parade was "Swarnim Bharat: Virasat aur Vikas" (Golden India: Heritage and Development), marking 75 years of the Constitution.
+
+Q 94 | ga | Sports
+Who scored 759 runs to win the IPL 2025 Orange Cap for Gujarat Titans?
+(1) Virat Kohli
+(2) Rajat Patidar
+(3) Suryakumar Yadav
+(4) Sai Sudharsan
+= 4
+~ Gujarat Titans opener Sai Sudharsan was the top run-scorer of IPL 2025 with 759 runs and won the Orange Cap. Suryakumar Yadav finished second.
+
+Q 95 | ga | Economy & Schemes
+In 2025, which ministry launched the Trade Intelligence and Analytics Portal to offer transparent and real-time trade data?
+(1) Ministry of Finance
+(2) Ministry of Statistics and Programme Implementation
+(3) Ministry of Commerce and Industry
+(4) Ministry of External Affairs
+= 3
+~ The TIA (Trade Intelligence and Analytics) portal was launched by the Ministry of Commerce and Industry in 2025 to give exporters and policymakers easy access to trade data.
+
+Q 96 | ga | Geography & Environment
+In July 2025, which panel has suggested revising the ‘Guidelines for declaration of ESZ, 2011' issued by the Ministry of Environment, Forest and Climate Change (MoEFCC)?
+(1) The Standing Committee of the National Board for Wildlife
+(2) The Standing Committee of Central Pollution Control Board
+(3) The Standing Committee of Ministry of Rural Development
+(4) The Standing Committee of National Tiger Conservation Authority
+= 1
+~ Eco-Sensitive Zones around protected areas come under wildlife policy, and the Standing Committee of the National Board for Wildlife suggested in 2025 that the 2011 ESZ guidelines be revised.
+
+Q 97 | ga | Sports
+Who became the sixth male golfer in history to complete a career Grand Slam by winning the 2025 Masters Tournament?
+(1) Jordan Spieth
+(2) Phil Mickelson
+(3) Tiger Woods
+(4) Rory McIlroy
+= 4
+~ Rory McIlroy of Northern Ireland won the 2025 Masters, the only major he had been missing, and joined Sarazen, Hogan, Player, Nicklaus and Woods as a career Grand Slam winner.
+
+Q 98 | ga | Sports
+Which of the following countries is set to host the first ever Olympic Esports Games, as announced by the International Olympic Committee (IOC) in 2027?
+(1) France
+(2) Saudi Arabia
+(3) Qatar
+(4) China
+= 2
+~ The IOC announced that the first Olympic Esports Games would be held in Saudi Arabia (Riyadh), planned for 2027.
+
+Q 99 | ga | Current Affairs
+Which of the following countries was among the 37 countries that presented its Voluntary National Review (VNR) at the High-Level Political Forum (HLPF) held in July 2025?
+(1) China
+(2) India
+(3) Nepal
+(4) Sri Lanka
+= 2
+~ India presented its third Voluntary National Review on progress towards the Sustainable Development Goals at the UN High-Level Political Forum in July 2025.
+
+Q 100 | ga | Economy & Schemes
+In April 2025, the Securities and Exchange Board of India (SEBI) came out with the operational framework for PaRRVA. What is the purpose of PaRRVA?
+(1) Approving mutual fund licences
+(2) Verifying investment performance claims
+(3) Settling trading disputes
+(4) Tax auditing of listed firms
+= 2
+~ PaRRVA (Past Risk and Return Verification Agency) verifies the past performance and risk-return claims made by investment advisers and research analysts, so that investors are not misled by inflated returns.

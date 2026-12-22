@@ -1,0 +1,1267 @@
+# UPSC CAPF (AC) Examination 2023, Paper I: General Ability and Intelligence (Series A, booklet FWLB-F-GAI), held 6 August 2023.
+# Source: the official UPSC question paper (upsc.gov.in); answers from UPSC's official answer key (Series A), issued after the final result in 2024 (UPSC's scanned key, reposted by iasexamportal.com). Explanations by Learn with Anil.
+# Dropped by UPSC: 70, 102, 111
+
+Q 1 | men | Reasoning
+Pointing towards a photograph Mr. Ajit said, "She is my father's wife's son's only sister."
+What is the relation of the person in the photograph with Mr. Ajit?
+(1) Daughter
+(2) Mother's sister
+(3) Cousin
+(4) Sister
+= 4
+~ Mr. Ajit's father's wife is his mother, and her son is Ajit himself (or his brother). The only sister of that son is Ajit's sister.
+
+Q 2 | men | Arithmetic
+Three circles of radius 5 cm each, touch each other. If the points of contact are P, Q and R, then what is the area of the triangle PQR in sq. cm?
+(1) 25√3/6
+(2) 25√3/4
+(3) 25√3/2
+(4) 25√3
+= 2
+~ The centres form an equilateral triangle of side 10 cm, and the points of contact are the midpoints of its sides. So PQR is equilateral with side 5 cm and area (√3/4) × 25 = 25√3/4 sq. cm.
+
+Q 3 | men | Arithmetic
+The right-angled triangle ABC is such that ∠B = 90°. Point D is picked on BC such that triangles ABC and DBA are similar. If AB : BC = m : n, what is Δ ABC : Δ ABD, where Δ denotes the area of a triangle?
+(1) n : m
+(2) n² : m²
+(3) (m + n) : n
+(4) (m + n)² : n²
+= 2
+~ In the similarity ABC ~ DBA, side BC of the first triangle corresponds to side BA of the second, so the ratio of similarity is BC : BA = n : m. Areas of similar triangles are in the square of this ratio, so Δ ABC : Δ ABD = n² : m².
+
+Q 4 | men | Arithmetic
+On a large ground, there is a straight tall vertical wall of length 28 m. A goat is tied to a point on the ground which is at the middle of the wall, using a rope. If the length of the rope is 21 m, what is the area of the region (in sq. m) around the wall that the goat can access?
+(1) 847
+(2) 851
+(3) 693
+(4) 654
+= 1
+~ On its own side of the wall the goat grazes a semicircle of radius 21 m: (1/2) × (22/7) × 21² = 693 sq. m. The rope reaches each end of the wall (14 m away) with 7 m to spare, which sweeps a semicircle of radius 7 m round each end: 2 × (1/2) × (22/7) × 7² = 154 sq. m. Total = 693 + 154 = 847 sq. m.
+
+Q 5 | men | Reasoning
+A rectangular wall is divided into four squares of equal size where there are two rows each having two squares. The top left square is coloured with green. If, including green, there are three colours available and each square is coloured using any one of these three colours such that no two adjacent squares get painted with the same colour; then how many colour combinations are possible?
+(1) 2
+(2) 4
+(3) 6
+(4) 8
+= 3
+~ The top-right and bottom-left squares touch the green square, so each is one of the other two colours. If they are the same colour (2 ways), the bottom-right square can take either of the 2 remaining colours (4 ways in all); if they differ (2 ways), the bottom-right square must be green (2 ways). Total 4 + 2 = 6.
+
+Q 6 | pol | Constitution & Rights
+Which of the following statements about National Emergency is/are correct?
+1. A Proclamation of Emergency may be made by the President only when the security of India or any part thereof is threatened by war or external aggression or armed rebellion.
+2. The Government of India acquires power to give directions to a State on any matter.
+3. The Proclamation of Emergency does not suspend the State legislature.
+4. The Proclamation of Emergency can continue for a maximum period of six months at a time only if approved by resolutions of both the Houses of Parliament.
+Select the correct answer using the code given below:
+(1) 1 only
+(2) 1 and 2 only
+(3) 1, 2 and 3 only
+(4) 2, 3 and 4 only
+= 3
+~ Under Article 352 an emergency can be proclaimed only on the ground of war, external aggression or armed rebellion; under Article 353 the Union can give directions to a State on any matter, and the State legislature continues to function. Statement 4 is wrong as worded: once approved, the proclamation continues for six months at a time and can be extended indefinitely by fresh approvals, so there is no "maximum period".
+
+Q 7 | pol | Judiciary
+Which one of the following statements with regard to the impeachment of a Judge of the Supreme Court of India is not correct?
+(1) A motion addressed to the President, signed by at least 100 members of both the Houses of the Parliament is delivered to the Speaker.
+(2) The motion is investigated by a Committee of three (2 Judges of the Supreme Court and a distinguished Jurist).
+(3) If the Committee finds the Judge guilty of misbehaviour or that he suffers from incapacity, the motion together with the report of the Committee is taken up for consideration in the House where the motion is pending.
+(4) The Judge will be removed after the President gives his order for removal.
+= 1
+~ Under the Judges (Inquiry) Act, 1968 the removal motion must be signed by 100 members of the Lok Sabha (given to the Speaker) or 50 members of the Rajya Sabha (given to the Chairman); it is not signed by 100 members of both Houses. The other statements describe the inquiry committee, the consideration of its report and the President's removal order correctly.
+
+Q 8 | cur | International
+Which of the following are India's G20 priorities?
+1. Green Development
+2. Women-led Development
+3. Climate Finance
+4. Digital Public Infrastructure
+Select the correct answer using the code given below:
+(1) 1 and 2 only
+(2) 1, 2 and 3 only
+(3) 3 and 4 only
+(4) 1, 2, 3 and 4
+= 4
+~ India's G20 Presidency (2022-23) listed green development, climate finance and LiFE, women-led development, and digital public infrastructure among its priorities, along with accelerated inclusive growth and progress on the SDGs. So all four are correct.
+
+Q 9 | cur | International
+Which of the following are the objectives of SAARC?
+1. To promote the welfare of the peoples of South Asia and to improve the quality of life
+2. To promote and strengthen collective self-reliance among the countries of South Asia
+3. To contribute to mutual trust, understanding and appreciation of one another's problems
+4. To work towards ending cross-border terrorism
+Select the correct answer using the code given below:
+(1) 1 and 2 only
+(2) 1, 2 and 3 only
+(3) 1, 2, 3 and 4
+(4) 3 and 4 only
+= 2
+~ The SAARC Charter lists among its objectives the welfare and better quality of life of the peoples of South Asia, collective self-reliance, and mutual trust, understanding and appreciation of one another's problems. Ending cross-border terrorism is not one of the Charter's stated objectives.
+
+Q 10 | sci | Chemistry
+Pure, demineralized water, free from all soluble mineral salts is obtained by which of the following method?
+(1) Passing water through microfiltration membrane
+(2) Calgon's method
+(3) Passing water through a cation exchange and an anion exchange resin bed
+(4) By boiling
+= 3
+~ In the ion-exchange (deionisation) process the cation-exchange resin replaces metal ions by H⁺ and the anion-exchange resin replaces anions by OH⁻, which combine to form water, so all dissolved salts are removed. Boiling and Calgon remove or mask only hardness, and microfiltration cannot remove dissolved ions.
+
+Q 11 | sci | Chemistry
+Consider the following redox reaction:
+2Cu₂O (s) + Cu₂S (s) → 6Cu (s) + SO₂ (g)
+Identify the species among the following acting as oxidant and reductant, respectively:
+(1) Cu(I) and S of Cu₂S
+(2) Cu and S of SO₂
+(3) Cu and O of SO₂
+(4) Cu(I) and O of SO₂
+= 1
+~ Copper goes from +1 (in Cu₂O and Cu₂S) to 0, so Cu(I) is reduced and is the oxidant. Sulphur goes from -2 in Cu₂S to +4 in SO₂, so the S of Cu₂S is oxidised and is the reductant.
+
+Q 12 | sci | Chemistry
+Which one of the following statements is not correct regarding the setting of cement?
+(1) The addition of a small percentage of gypsum (CaSO₄) lengthens the setting period of cement.
+(2) According to the colloidal theory, gels of hydrated silicates are formed and when these gels harden, the set cement loses strength.
+(3) Tricalcium silicate is responsible for initial setting of cement.
+(4) Dicalcium silicate and tricalcium silicate are responsible for the final strength which occurs in about a year.
+= 3
+~ The initial (quick) setting of cement is caused by the hydration of tricalcium aluminate, which is why gypsum is added to slow it down; tricalcium and dicalcium silicates hydrate more slowly and give the cement its later strength. So statement (c) is the incorrect one as per UPSC's key. Note that statement (b) also looks incorrect, since the hydrated silicate gels gain (not lose) strength as they harden. (Official key; (b) is arguably also correct as an answer.)
+
+Q 13 | sci | Chemistry
+Which one is the most abundant of all the elements on Earth?
+(1) Silicon
+(2) Aluminium
+(3) Carbon
+(4) Oxygen
+= 4
+~ Oxygen makes up nearly half (about 46%) of the mass of the Earth's crust, combined in silicates, oxides and water, followed by silicon and aluminium. UPSC's key takes oxygen as the most abundant element.
+
+Q 14 | sci | Chemistry
+Which one of the following metals does not react with oxygen directly?
+(1) Ti
+(2) Fe
+(3) Pt
+(4) Zn
+= 3
+~ Platinum is a noble metal at the bottom of the reactivity series and does not combine with oxygen even on heating. Titanium, iron and zinc all form oxides when heated in air.
+
+Q 15 | ih | Art & Culture
+Consider the following observations about the largest stupa at Sanchi:
+1. Going by information available from the inscriptions on the railings of the stupa, the construction of part of one of its gateways was financed by the Guild of Ivory workers.
+2. In its original early form, this stupa was plain except for the stone railings and the gateways, which were richly carved.
+3. The panels on the four gateways contain sculptures only in the front and have no sculptures on the rear side.
+4. In 1918, when the stupa was discovered, all of its four gates were intact but the mound was in poor condition.
+5. Art historians have established clear connections between the sculptures of the stupa with events described in Jataka Tales.
+6. War scenes have also been depicted in these sculptures.
+Which of the observations given above are correct?
+(1) 1, 2, 3 and 4 only
+(2) 2, 3, 4 and 5 only
+(3) 3, 4, 5 and 6 only
+(4) 1, 2, 5 and 6 only
+= 4
+~ An inscription at Sanchi records that part of a gateway was donated by the ivory workers of Vidisha, the early stupa was plain apart from its carved railings and gateways, and its sculptures illustrate Jataka stories and even war scenes (such as the war over the Buddha's relics). The gateways are carved on both faces, and the stupa was discovered in 1818, not 1918, so 3 and 4 are wrong.
+
+Q 16 | ih | Ancient India
+Which of the following pairs are correctly matched?
+(Inscription/Event) : (Time Period)
+1. Prayag Prashasti by Harishena : 4th century CE
+2. Chinese traveller Fa Xian's Account : 6th century CE
+3. Mudrarakshasa of Vishakhadatta : 5th century CE
+4. Harshacharita of Banabhatta : 6th century CE
+5. Aihole Prashasti of Ravikirti : 7th century CE
+6. Kavirajamarga of Amoghavarsha : 8th century CE
+Select the correct answer using the code given below:
+(1) 1, 2 and 3 only
+(2) 2, 3 and 4 only
+(3) 4, 5 and 6 only
+(4) 1, 3 and 5 only
+= 4
+~ Harishena's Prayag Prashasti praises Samudragupta (4th century CE), Mudrarakshasa belongs to the Gupta age (about the 5th century), and Ravikirti's Aihole inscription is dated 634 CE (7th century). Fa Xian visited India in the early 5th century, Banabhatta wrote Harshacharita in the 7th century and Kavirajamarga was composed in the 9th century.
+
+Q 17 | ih | Ancient India
+Which one of the following statements is correct?
+(1) Brahmi, used for writing many Ashokan inscriptions, shows local variations.
+(2) The system of hieroglyphic writing was developed in ancient Mesopotamia.
+(3) The system of cuneiform writing developed around 3rd millennium BCE in Egypt.
+(4) An ancient script, Kharoshthi was widely used in the southern part of India.
+= 1
+~ The Brahmi script of Ashoka's edicts shows regional variations in letter forms, from which later Indian scripts developed. Hieroglyphs were Egyptian, cuneiform was Mesopotamian, and Kharoshthi was used in the north-west, not the south.
+
+Q 18 | ih | Ancient India
+Which one of the following activities was not a part of the daily time-table for a King as prescribed in Arthashastra?
+(1) Receive reports on defense
+(2) Visit the town incognito
+(3) Receive revenue in cash
+(4) Consult his Council of Ministers
+= 2
+~ Kautilya divides the king's day and night into periods for hearing reports on defence and accounts, receiving revenue, consulting ministers, meeting spies and envoys, and so on. Going about the town in disguise is not one of the prescribed daily duties.
+
+Q 19 | sci | Biology
+Which organelle other than nucleus in eukaryotic cells has its own DNA, ribosomes and proteins?
+(1) Golgi
+(2) Mitochondria
+(3) Lysosomes
+(4) Nucleosomes
+= 2
+~ Mitochondria (and chloroplasts in plants) are semi-autonomous organelles with their own circular DNA and 70S ribosomes, so they make some of their own proteins. Golgi bodies and lysosomes have no DNA, and nucleosomes are DNA-histone units inside the nucleus.
+
+Q 20 | sci | Biology
+For protein synthesis, the amino acids are recognized and carried by:
+(1) mRNA
+(2) snRNA
+(3) miRNA
+(4) tRNA
+= 4
+~ Transfer RNA (tRNA) binds a specific amino acid and, through its anticodon, brings it to the matching codon of mRNA on the ribosome. mRNA carries the code, while snRNA and miRNA take part in splicing and gene regulation.
+
+Q 21 | sci | Biology
+In vertebrates, smooth endoplasmic reticulum in cells of which organ plays a crucial role in detoxification of toxic compounds?
+(1) Spleen
+(2) Intestine
+(3) Kidney
+(4) Liver
+= 4
+~ Liver cells (hepatocytes) have abundant smooth endoplasmic reticulum carrying cytochrome P450 enzymes, which detoxify drugs, alcohol and other poisons.
+
+Q 22 | sci | Biology
+The rate of an enzyme catalyzed reaction depends:
+(1) upon substrate concentration, temperature and pH.
+(2) only on substrate concentration and pH, but not on temperature.
+(3) only on pH and temperature, but not on substrate concentration.
+(4) only on temperature, but not on pH and substrate concentration.
+= 1
+~ Enzyme activity rises with substrate concentration until the enzyme is saturated, and each enzyme works best at an optimum temperature and an optimum pH. So the rate depends on all three factors.
+
+Q 23 | sci | Biology
+Both starch and glycogen are made up of glucose, however:
+(1) starch is present in liver and glycogen is present in red blood cells.
+(2) glycogen is made in animal cells, but starch is made in plant cells.
+(3) both starch and glycogen are present in animal and plant cells.
+(4) both starch and glycogen are present in plant cells only.
+= 2
+~ Both are storage polymers of glucose: plants store carbohydrate as starch, while animals (and fungi) store it as glycogen, mainly in the liver and muscles.
+
+Q 24 | sci | Biology
+In some viral infections, number of platelets are reduced quickly. Platelets are essential because:
+(1) they along with red blood cells carry oxygen.
+(2) platelets are important to carry food to cells through blood.
+(3) platelets remove carbon dioxide from blood.
+(4) platelets have a role in blood clotting.
+= 4
+~ Platelets (thrombocytes) gather at a damaged vessel and release factors that start clotting, so a sharp fall in their count, as in dengue, can cause bleeding. Oxygen and carbon dioxide are carried by red cells and plasma, and nutrients by plasma.
+
+Q 25 | eco | Growth, Planning & National Income
+The focus of the Second Five Year Plan was:
+(1) establishment of a self-reliant and self-generating economy with emphasis on agriculture.
+(2) rapid industrialization with emphasis on the development of basic and heavy industries.
+(3) removal of poverty and attainment of self-reliance.
+(4) acceleration of food-grain production and increase in employment opportunities and overall productivity.
+= 2
+~ The Second Plan (1956-61), based on the Mahalanobis model, aimed at rapid industrialisation through basic and heavy industries. Poverty removal and self-reliance was the goal of the Fifth Plan, and food, work and productivity that of the Seventh Plan.
+
+Q 26 | eco | External Sector & Trade
+An Indian businessperson buys shares in a British car company. This transaction will be reflected in:
+(1) Balance of Trade, but not in Balance of Payments.
+(2) Balance of Payments, but not in Balance of Trade.
+(3) both Balance of Payments and Balance of Trade.
+(4) neither Balance of Payments nor Balance of Trade.
+= 2
+~ Buying foreign shares is a capital-account (investment) transaction, so it enters the Balance of Payments. The Balance of Trade records only exports and imports of goods, so it is not affected.
+
+Q 27 | eco | Growth, Planning & National Income
+Which of the following are High Frequency Indicators of the Indian economy?
+1. Power Consumption
+2. IIP General Index
+3. 10-year G-sec yield
+Select the correct answer using the code below.
+(1) 1 only
+(2) 1 and 2 only
+(3) 2 and 3 only
+(4) 1, 2 and 3
+= 4
+~ High frequency indicators are data released daily, weekly or monthly that track the economy between quarterly GDP releases. Power consumption, the monthly Index of Industrial Production and the 10-year government bond yield are all used as such indicators by the Finance Ministry and RBI.
+
+Q 28 | eco | Growth, Planning & National Income
+Suppose an Indian citizen makes an investment abroad and earns a positive return on her investment. Which of the following is correct?
+(1) Her income is part of India's GDP, but not part of India's national income.
+(2) Her income is part of India's national income, but not part of India's GDP.
+(3) Her income is part of both India's GDP and national income.
+(4) Her income is neither part of India's GDP, nor its national income.
+= 2
+~ GDP counts income produced within India's borders, so income earned abroad is excluded. National income (GNP/GNI) adds net factor income from abroad earned by residents, so her return is part of national income.
+
+Q 29 | eco | Money, Banking & Inflation
+If the Cash Reserve Ratio is lowered by the RBI, supply of money in the economy will:
+(1) remain unchanged.
+(2) decrease.
+(3) increase.
+(4) have ambiguous impact.
+= 3
+~ A lower Cash Reserve Ratio means banks must keep a smaller share of deposits with the RBI, so more funds are free for lending and the money multiplier rises. The money supply therefore increases.
+
+Q 30 | geo | Environment & Ecology
+Which one of the following is the main cause of the acid rains?
+(1) The Sun causes heating of upper layer of atmosphere.
+(2) The burning of fossil fuels releases oxides of carbon, nitrogen and sulphur in the atmosphere.
+(3) The electrical charges are produced due to friction amongst clouds.
+(4) The atmosphere of the Earth contains acids.
+= 2
+~ Burning coal and oil releases sulphur dioxide and nitrogen oxides, which react with water vapour to form sulphuric and nitric acids that come down as acid rain.
+
+Q 31 | sci | Chemistry
+Biogas is considered to be an excellent fuel which burns without smoke. The main constituent of biogas is:
+(1) methane
+(2) hydrogen
+(3) carbon dioxide
+(4) hydrogen sulphide
+= 1
+~ Biogas, produced by anaerobic digestion of dung and other biomass, is mostly methane (about 50-75%), with carbon dioxide and small amounts of hydrogen sulphide and hydrogen.
+
+Q 32 | geo | Environment & Ecology
+The depletion in atmospheric ozone layer in last century was due to:
+(1) chlorofluorocarbon
+(2) carbon monoxide
+(3) methane
+(4) pesticides
+= 1
+~ Chlorofluorocarbons used in refrigerants and aerosols release chlorine atoms in the stratosphere under UV light, and each chlorine atom destroys thousands of ozone molecules. This caused the ozone hole and led to the Montreal Protocol (1987).
+
+Q 33 | sci | Physics
+Which one of the following holds true for a freely falling object?
+(1) It moves with a uniform velocity.
+(2) It moves with a uniform speed.
+(3) It moves with a non-uniform acceleration.
+(4) It moves with a uniform acceleration.
+= 4
+~ A freely falling body is acted on only by gravity, so it has a constant acceleration g (about 9.8 m/s²) and its speed keeps increasing.
+
+Q 34 | sci | Physics
+A sound wave of frequency of 2 kHz has a wavelength of 35 cm in a given medium. How long will it take to travel a distance of 2·1 km through the medium?
+(1) 30 s
+(2) 2·1 s
+(3) 3·0 s
+(4) 4·1 s
+= 3
+~ Speed = frequency × wavelength = 2000 × 0.35 = 700 m/s. Time = 2100 m ÷ 700 m/s = 3.0 s.
+
+Q 35 | sci | Physics
+Which one of the following conservation laws is a consequence of the Newton's third law of motion?
+(1) Conservation of energy
+(2) Conservation of momentum
+(3) Conservation of charge
+(4) Conservation of mass
+= 2
+~ By the third law, the forces two bodies exert on each other are equal and opposite, so the changes in their momenta cancel and the total momentum of an isolated system stays constant.
+
+Q 36 | geo | Physical Geography
+Which one of the following is a permeable rock that allows water to pass through it?
+(1) Granite
+(2) Limestone
+(3) Quartzite
+(4) Sill
+= 2
+~ Limestone has joints and bedding planes that are widened by solution, so water passes through it easily (it forms aquifers and karst caves). Granite, quartzite and a dolerite sill are compact crystalline rocks that are largely impermeable.
+
+Q 37 | geo | Indian Geography
+Which one of the following is the deepest, inland and protected port on the east coast of India?
+(1) Chennai
+(2) Paradip
+(3) Tuticorin
+(4) Visakhapatnam
+= 4
+~ Visakhapatnam is a deep, land-locked harbour on the east coast, protected by the Dolphin's Nose headland. Chennai is an artificial harbour, while Paradip and Tuticorin are not inland harbours.
+
+Q 38 | geo | Environment & Ecology
+The greatest diversity of animal and plant species is found in:
+(1) Temperate forests
+(2) Deserts and Savannas
+(3) Arctic and Alpine systems
+(4) Tropical moist forests
+= 4
+~ Tropical moist (rain) forests have high temperature and rainfall all year, and although they cover a small part of the land they hold more than half of the world's plant and animal species.
+
+Q 39 | geo | Physical Geography
+Which one among the following statements about 'Drumlin' is correct?
+(1) It is a streamlined hill moulded in glacial drift on the till plains.
+(2) It is a city located in central Europe.
+(3) It is a river.
+(4) It is a narrow road in Tibet.
+= 1
+~ A drumlin is an elongated, egg-shaped hill of glacial till shaped under a moving ice sheet; its blunt end faces the direction from which the ice came. Groups of them form "basket of eggs" topography on till plains.
+
+Q 40 | geo | World Geography
+Which one of the following is the busiest sea route and links two industrially developed regions of the world?
+(1) Mediterranean – Indian Ocean sea route
+(2) The Northern Atlantic sea route
+(3) Cape of Good Hope sea route
+(4) The North Pacific sea route
+= 2
+~ The North Atlantic route links north-eastern USA and Canada with western Europe, the two most industrialised regions, and carries about a quarter of world trade. It is called the "Big Trunk Route".
+
+Q 41 | geo | World Geography
+Using the code given below identify the type of farming on the basis of given characteristics:
+1. The produce is consumed entirely or mainly by the family who work the land or tend the livestock.
+2. If a small surplus is produced, it may be sold or bartered.
+3. It is generally small scale and labour intensive with little or no technological input.
+Code:
+(1) Extensive farming
+(2) Intensive farming
+(3) Subsistence farming
+(4) Commercial farming
+= 3
+~ In subsistence farming the farm family grows food mainly for its own consumption on small holdings, using family labour and simple tools, and sells or barters only an occasional surplus.
+
+Q 42 | men | Arithmetic
+Car A takes 1 hour more than car B, which travels at a speed of 60 km per hour, to cover some fixed distance. If car A had doubled its speed, it could cover the distance in 1 hour less time than car B travelling at 60 km per hour. What is the original speed of car A in km per hour?
+(1) 30
+(2) 40
+(3) 45
+(4) 50
+= 3
+~ Let car B take t hours, so car A takes t + 1 hours, and at double speed (t + 1)/2 hours. Then (t + 1)/2 = t − 1 gives t = 3. The distance is 60 × 3 = 180 km and car A's speed is 180 ÷ 4 = 45 km/h.
+
+Q 43 | men | Arithmetic
+Suppose A, B and C are three taps fixed to the bottom of a tank with draining capacity 1 : 2 : 3. When all three of them are on, it takes 1 hour to drain out the full tank. If A and C are on but B is off, then how much time, in minutes, will it take to empty out a full tank of water?
+(1) 75
+(2) 90
+(3) 105
+(4) 120
+= 2
+~ Let the taps drain 1, 2 and 3 units per hour; together they drain 6 units in an hour, so the tank holds 6 units. A and C drain 4 units per hour, so they need 6 ÷ 4 = 1.5 hours = 90 minutes.
+
+Q 44 | men | Reasoning
+Assume that the Earth is a spherical ball of radius x km with a smooth surface so that one can travel along any direction. If you have travelled from point P on the Earth's surface along the East direction a distance of πx km, which direction do you have to travel to return to P so that the distance required to travel is minimum?
+(1) East only
+(2) West only
+(3) East or West but not any other direction
+(4) Any fixed direction
+= 4
+~ Half the circumference of a great circle is πx, so travelling πx km along a great circle takes you to the point diametrically opposite P. From the antipode every great circle passes through P at the same distance πx, so you can return along any fixed direction.
+
+Q 45 | men | Numbers & Series
+If x and y are two-digit prime numbers such that y is obtained from x by interchanging its digits and x − y = 36, then what is the value of xy?
+(1) 1611
+(2) 2701
+(3) 4031
+(4) 5603
+= 2
+~ If x = 10a + b, then x − y = 9(a − b) = 36, so the digits differ by 4. The only pair of two-digit primes that are reverses of each other with this difference is 73 and 37, giving xy = 73 × 37 = 2701.
+
+Q 46 | men | Reasoning
+Sixty-four cubes of sides 2 cm each are combined to form a cube of side 8 cm. If four of the smaller cubes along the diagonal of a surface are removed from the surface of the large cube, which one of the following statements about the surface area of this solid object is true?
+(1) It is equal to the surface area of the large cube.
+(2) It is less than the surface area of the large cube.
+(3) It is more than the surface area of the large cube.
+(4) Insufficient data
+= 3
+~ Removing a corner cube takes away 3 exposed faces but exposes 3 new ones, so the area is unchanged. Each of the two middle cubes on the diagonal had only 1 exposed face and its removal exposes 5 faces of a pit, adding 4 faces each. So the surface area increases.
+
+Q 47 | cur | International
+Which of the following statements about Organization for Security and Cooperation in Europe (OSCE) are correct?
+1. There are total 57 states from Europe, Central Asia and America.
+2. It offers a forum for political negotiations and decision-making in the field of early warning, conflict prevention, crisis management and post-conflict rehabilitation.
+3. OSCE has the primary responsibility of providing military security in the European Region.
+4. The decisions of OSCE are legally binding.
+Select the correct answer using the code given below:
+(1) 1 and 2 only
+(2) 1, 2 and 3 only
+(3) 1, 2, 3 and 4
+(4) 3 and 4 only
+= 1
+~ The OSCE has 57 participating States from Europe, Central Asia and North America and works on early warning, conflict prevention, crisis management and post-conflict rehabilitation. It is not a military alliance, and its decisions are politically, not legally, binding.
+
+Q 48 | cur | International
+Which of the following statements about Quad is/are correct?
+1. It is a group of four countries, namely, India, Australia, USA and France.
+2. Maritime cooperation is an important binding force among members of the Quad.
+3. The Quad members formed a working group on COVID-19 vaccines.
+Select the correct answer using the code given below:
+(1) 1 only
+(2) 1 and 2 only
+(3) 2 and 3 only
+(4) 1, 2 and 3
+= 3
+~ The Quad is made up of India, Australia, the USA and Japan, not France. Maritime security in the Indo-Pacific is a central theme, and in March 2021 the Quad set up a vaccine experts' working group (the Quad Vaccine Partnership).
+
+Q 49 | pol | Constitutional & Statutory Bodies
+The National Human Rights Commission was established under the statute of:
+(1) The Protection of Human Rights Act, 1993
+(2) The Protection and Implementation of Human Rights Act, 1993
+(3) The Human Rights Act, 1993
+(4) The Human Rights Commission Act, 1993
+= 1
+~ The NHRC is a statutory body set up in October 1993 under the Protection of Human Rights Act, 1993 (originally an ordinance), which also provides for State Human Rights Commissions.
+
+Q 50 | cur | International
+Which of the following is/are not an official language(s) of the United Nations?
+1. Arabic
+2. German
+3. Spanish
+4. Chinese
+Select the correct answer using the code given below:
+(1) 1 and 3 only
+(2) 1 and 4 only
+(3) 1 and 2 only
+(4) 2 only
+= 4
+~ The six official languages of the UN are Arabic, Chinese, English, French, Russian and Spanish. German is not one of them.
+
+Q 51 | sci | Chemistry
+The method used in separating a mixture of two miscible liquids having sufficient difference in their boiling points is:
+(1) Filtration
+(2) Solvent Extraction
+(3) Centrifugation
+(4) Simple Distillation
+= 4
+~ When two miscible liquids boil at clearly different temperatures (roughly 25 °C or more apart), heating vaporises the lower-boiling liquid first, which is condensed and collected. This is simple distillation; fractional distillation is used when the boiling points are close.
+
+Q 52 | sci | Chemistry
+Which one of the following statements is correct?
+(1) Alloys are mixtures.
+(2) Alloys are compounds.
+(3) Alloys are always made up of metals.
+(4) All alloys contain carbon as one of their components.
+= 1
+~ An alloy is a homogeneous mixture (solid solution) of a metal with other metals or non-metals, and its composition can vary. It may contain non-metals such as carbon (steel), but not all alloys contain carbon (brass, bronze).
+
+Q 53 | sci | Chemistry
+The common element in graphite, fullerene, diamond and graphene is:
+(1) Oxygen
+(2) Nitrogen
+(3) Hydrogen
+(4) Carbon
+= 4
+~ Graphite, diamond, fullerenes (such as C₆₀) and graphene are all allotropes of carbon, differing only in how the carbon atoms are bonded and arranged.
+
+Q 54 | sci | Chemistry
+The gas generated on reacting zinc with dilute sulphuric acid is:
+(1) Argon
+(2) Helium
+(3) Hydrogen
+(4) Nitrogen
+= 3
+~ Zinc is above hydrogen in the reactivity series and displaces it from the acid: Zn + H₂SO₄ → ZnSO₄ + H₂.
+
+Q 55 | sci | Chemistry
+An aqueous solution of a salt is known as brine. The salt is:
+(1) Sodium chloride
+(2) Potassium chloride
+(3) Calcium chloride
+(4) Sodium nitrate
+= 1
+~ Brine is a concentrated solution of common salt, sodium chloride, in water; its electrolysis (chlor-alkali process) gives sodium hydroxide, chlorine and hydrogen.
+
+Q 56 | ih | Modern India
+Which one of the following commissions was not associated with public services in India?
+(1) Aitchison Commission
+(2) Islington Commission
+(3) Lee Commission
+(4) Radhakrishnan Commission
+= 4
+~ The Aitchison (1886), Islington (1912) and Lee (1923) Commissions dealt with the public (civil) services. The Radhakrishnan Commission (1948-49) was the University Education Commission.
+
+Q 57 | ih | Modern India
+Who among the following was known as 'Lokhitwadi'?
+(1) Keshub Chandra Sen
+(2) Gopal Hari Deshmukh
+(3) M.G. Ranade
+(4) Gopal Ganesh Agarkar
+= 2
+~ Gopal Hari Deshmukh, the 19th-century Maharashtrian social reformer, wrote under the pen-name 'Lokhitwadi' ("well-wisher of the people"), notably his 'Shatapatre' letters.
+
+Q 58 | ih | Ancient India
+Match List-I with List-II and select the correct answer using the code given below the Lists:
+List-I (Harappan Site)    List-II (Location)
+A. Nageshwar    1. Uttar Pradesh
+B. Alamgirpur    2. Rajasthan
+C. Kalibangan    3. Saurashtra
+D. Rakhigarhi    4. Haryana
+(1) A-3, B-1, C-2, D-4
+(2) A-4, B-2, C-1, D-3
+(3) A-4, B-1, C-2, D-3
+(4) A-3, B-2, C-1, D-4
+= 1
+~ Nageshwar, a shell-working site, is in Saurashtra (Gujarat); Alamgirpur, the easternmost Harappan site, is in Uttar Pradesh; Kalibangan is in Rajasthan; and Rakhigarhi is in Haryana.
+
+Q 59 | ih | Modern India
+Which one of the following pairs of books and their authors is not correctly matched?
+(1) Bandi Jiwan : Sachindranath Sanyal
+(2) The Philosophy of the Bomb : Bhagwati Charan Vohra
+(3) Indian Unrest : Annie Besant
+(4) Desher Katha : Sakharam Ganesh Deuskar
+= 3
+~ 'Indian Unrest' (1910) was written by the British journalist Valentine Chirol, who called Tilak the "father of Indian unrest". The other pairs are correct.
+
+Q 60 | ih | Ancient India
+Which of the following is/are important markers for the archaeologists to identify an archaeological site as a 'center of craft production'?
+1. Evidence of raw materials such as stone nodules, whole shells, etc.
+2. Geographical expanse of the site
+3. Evidence of unfinished objects, rejects and waste material
+4. Evidence of variety of pottery
+Select the correct answer using the code given below:
+(1) 1 only
+(2) 1 and 3 only
+(3) 2 and 4 only
+(4) 3 only
+= 2
+~ To identify a craft centre archaeologists look for raw materials (stone nodules, whole shells, copper ore), tools, and unfinished objects, rejects and waste, which is the clearest sign of manufacture. The size of a site or a variety of pottery does not show that things were made there.
+
+Q 61 | sci | Biology
+In humans, urea is mainly formed from the metabolism of which one of the following components of food?
+(1) Fatty acids
+(2) Vitamins
+(3) Amino acids
+(4) Glucose
+= 3
+~ When surplus amino acids are broken down, their amino groups are removed as ammonia, which the liver converts into less toxic urea through the urea (ornithine) cycle. Fats and carbohydrates contain no nitrogen.
+
+Q 62 | sci | Biology
+The lymph is mainly formed from the plasma of blood and it surrounds the cells. The main difference between blood and lymph is:
+(1) Lymph does not contain red blood cells.
+(2) Lymph does not contain white blood cells.
+(3) Lymph contains both red blood cells and white blood cells.
+(4) Lymph does not contain any cells.
+= 1
+~ Lymph is tissue fluid that leaks out of capillaries; red blood cells are too large to pass through, so lymph has no RBCs (and fewer proteins) but is rich in white cells, especially lymphocytes.
+
+Q 63 | sci | Biology
+For the digestion of carbohydrate, protein and fat, enzymes such as amylase, trypsin and lipase are required. It is secreted into the duodenum through:
+(1) Bile
+(2) Plasma
+(3) Lymph
+(4) Pancreatic juice
+= 4
+~ The pancreas pours pancreatic juice, containing amylase, trypsin(ogen) and lipase, into the duodenum through the pancreatic duct. Bile has no digestive enzymes; it only emulsifies fats.
+
+Q 64 | sci | Biology
+Lactic acid is formed in the muscles during exercise or running. It is formed:
+(1) to give extra energy from fat.
+(2) to give extra oxygen from lungs.
+(3) to give extra energy from glucose.
+(4) to give extra energy from vitamins.
+= 3
+~ During hard exercise oxygen supply falls short, so muscle cells break glucose down anaerobically: glycolysis yields some ATP and the pyruvate is reduced to lactic acid. This gives quick extra energy from glucose without oxygen.
+
+Q 65 | eco | Public Finance & Taxation
+Fiscal deficit in the Union Budget means:
+(1) the difference between current expenditure and current revenue.
+(2) net increase in the borrowings of the Union Government from the Reserve Bank of India.
+(3) the sum of budgetary deficits and the net increase in internal and external borrowings.
+(4) None of the above
+= 3
+~ The fiscal deficit is the gap between total expenditure and total receipts other than borrowings, so it equals the government's total borrowing requirement. In the older terminology this was the budgetary deficit plus net internal and external market borrowings, as in option (c).
+
+Q 66 | eco | Public Finance & Taxation
+Which one of the following is the largest component of revenue expenditure in the Union Budget 2022 – 23?
+(1) Interest payments
+(2) Defense expenditure
+(3) Expenditure on healthcare
+(4) Subsidies
+= 1
+~ In the Union Budget 2022-23 interest payments (about ₹9.4 lakh crore) were the largest single item of revenue expenditure, ahead of subsidies and defence.
+
+Q 67 | eco | External Sector & Trade
+Adequacy of foreign exchange reserves of a country is captured by which of the following indicators?
+1. Reserves to import ratio
+2. Reserves to external debt ratio
+3. Reserves to GDP ratio
+4. Reserves to monetary aggregates
+Select the correct answer using the code below:
+(1) 1 and 3 only
+(2) 1, 2, 3 and 4
+(3) 2, 3 and 4 only
+(4) 1, 2 and 4 only
+= 4
+~ Reserve adequacy is judged by import cover (months of imports the reserves can pay for), reserves relative to external (especially short-term) debt, and reserves relative to broad money, which indicates the risk of capital flight. UPSC's key does not count the reserves-to-GDP ratio as an adequacy indicator.
+
+Q 68 | eco | Growth, Planning & National Income
+If all the people of the economy increase the proportion of income they save, the total value of savings in the economy will either decrease or remain unchanged. This phenomenon is known as:
+(1) Crowding out
+(2) Crowding in
+(3) Paradox of thrift
+(4) Paradox of prosperity
+= 3
+~ Keynes's paradox of thrift: when everyone tries to save more, consumption and aggregate demand fall, income falls through the multiplier, and total saving ends up unchanged or lower.
+
+Q 69 | eco | Money, Banking & Inflation
+The banks are required to maintain a certain ratio between their cash in hand and total assets. This ratio is known as:
+(1) Cash Reserve Ratio (CRR)
+(2) Statutory Liquidity Ratio (SLR)
+(3) Central Bank Reserve (CBR)
+(4) Statutory Bank Ratio (SBR)
+= 2
+~ UPSC's key gives the Statutory Liquidity Ratio. The SLR requires banks to keep a set share of their liabilities in liquid assets - cash, gold and approved securities - which the key reads as the ratio of cash in hand to assets. Strictly, the CRR is the cash share that banks must keep with the RBI, so the question's wording is loose. (Official key.)
+
+Q 71 | sci | Physics
+A wire of resistance R is cut into four equal parts. These parts are then connected in parallel. If the equivalent resistance of this combination is R', then the ratio R'/R is:
+(1) 1/16
+(2) 1/4
+(3) 4
+(4) 16
+= 1
+~ Each quarter of the wire has resistance R/4. Four equal resistances R/4 in parallel give R' = (R/4)/4 = R/16, so R'/R = 1/16.
+
+Q 72 | sci | Physics
+In experiment #1, a bar magnet is moved towards a conducting wire loop axially, with the magnet's north pole facing the loop. In experiment #2, the same process as in experiment #1 is repeated except that the south pole of the magnet faces the loop. Which one of the following statements is true in this context?
+(1) The direction of current in the loop will be of opposite nature in both the experiments.
+(2) The direction of current in the loop will be the same in both the experiments.
+(3) No current will flow in either of the two experiments.
+(4) More current will flow in the loop in experiment #1.
+= 1
+~ By Lenz's law the induced current opposes the approaching pole, so the face of the loop towards the magnet becomes a north pole in the first case and a south pole in the second. The induced currents therefore flow in opposite directions, with equal size for the same motion.
+
+Q 73 | geo | Physical Geography
+Which one of the following correctly explains the change in seasons on Earth?
+(1) Tilt of the Earth's axis
+(2) Rotation of the Earth on its own axis
+(3) Revolution of the Moon around the Sun
+(4) Interaction of the Earth with other planets
+= 1
+~ The Earth's axis is tilted about 23.5° from the perpendicular to its orbit, so as the Earth revolves each hemisphere in turn leans towards the Sun, getting more direct rays and longer days. This, together with revolution, causes the seasons; rotation only causes day and night.
+
+Q 74 | geo | Indian Geography
+Consider the following statements:
+1. The Great Northern Plains are formed by basins of three distinct river systems — the Indus, the Ganga and the Brahmaputra.
+2. They are one of the most densely populated areas on Earth.
+3. Between the Yamuna at Delhi and the Bay of Bengal, nearly 1600 km away, there is a drop of only 200 metres in elevation.
+Which of the statements given above are correct?
+(1) 1, 2 and 3
+(2) 2 and 3 only
+(3) 1 and 2 only
+(4) 1 and 3 only
+= 1
+~ The Northern Plains are built of alluvium laid down by the Indus, Ganga and Brahmaputra systems, are among the most densely populated regions in the world, and are extremely flat: from the Yamuna at Delhi to the Bay of Bengal, about 1600 km, the land falls only about 200 m.
+
+Q 75 | geo | Physical Geography
+Consider the following statements:
+1. Many of the world's largest mountain chains exist beneath the sea.
+2. Some mountain chains are revealed as island arcs.
+3. The mid-oceanic ridges form the longest mountain chains.
+4. The mid-Atlantic ridge rises thirty-three metres above the floor of the Atlantic.
+Which of the statements given above are correct?
+(1) 1 and 2 only
+(2) 3 and 4 only
+(3) 1, 2 and 4 only
+(4) 1, 2 and 3 only
+= 4
+~ The mid-ocean ridge system, over 60,000 km long, is the longest mountain chain on Earth and lies mostly under the sea, and some submarine ranges rise above the water as island arcs (Japan, the Aleutians). The mid-Atlantic ridge rises about 2-3 km above the ocean floor, not 33 m.
+
+Q 76 | geo | World Geography
+Match List-I with List-II and select the correct answer using the code given below the Lists:
+List-I (Temperate Grassland)    List-II (Region)
+A. Prairies    1. Eurasia
+B. Steppes    2. South Africa
+C. Pampas    3. North America
+D. Veldt    4. South America
+(1) A-2, B-1, C-4, D-3
+(2) A-2, B-4, C-1, D-3
+(3) A-3, B-1, C-4, D-2
+(4) A-3, B-4, C-1, D-2
+= 3
+~ The Prairies are in North America, the Steppes in Eurasia, the Pampas in South America (Argentina) and the Veldt in South Africa.
+
+Q 77 | cur | International
+Consider the following statements about millets:
+1. Millets are often referred to as climate-resilient crops because they can grow on arid lands with minimal inputs and maintenance.
+2. Millets are a good source of minerals, dietary fibre, antioxidants and protein.
+3. Millets, including sorghum, account for less than 3% of the global grains trade.
+Which of the statements given above are correct?
+(1) 1 and 2 only
+(2) 1 and 3 only
+(3) 2 and 3 only
+(4) 1, 2 and 3
+= 4
+~ In the International Year of Millets (2023) the FAO described millets as climate-resilient crops that grow on dry land with few inputs, rich in fibre, minerals, antioxidants and protein, and noted that millets including sorghum make up less than 3% of the global grain trade. All three statements are correct.
+
+Q 78 | men | Data Interpretation
+Directions: The next three items are based on a survey on occurrence of vowels in a certain book irrespective of whether they are in upper or lower case.
+Vowel: A, E, I, O, U
+Percentage: 20, 45, 15, 8, 12
+For how many pairs of vowels is the chance of occurrence of any one of the two more than 34% in the book?
+(1) 4
+(2) 5
+(3) 6
+(4) 7
+= 2
+~ A pair qualifies if the two percentages add up to more than 34. E (45%) does so with each of the other four vowels, and A + I = 35% also qualifies; every other pair (A+O 28, A+U 32, I+O 23, I+U 27, O+U 20) falls short. So there are 5 pairs.
+
+Q 79 | men | Data Interpretation
+Directions: The next three items are based on a survey on occurrence of vowels in a certain book irrespective of whether they are in upper or lower case.
+Vowel: A, E, I, O, U
+Percentage: 20, 45, 15, 8, 12
+Among the three vowels which occur minimum number of times, what is the percentage of occurrence of the letter that occurs the maximum number of times among them?
+(1) 42 6/7 %
+(2) 41 5/7 %
+(3) 40 4/7 %
+(4) 39 2/7 %
+= 1
+~ The three least frequent vowels are I (15), U (12) and O (8), totalling 35. The most frequent of them, I, makes up 15/35 = 3/7 = 42 6/7 % of these occurrences.
+
+Q 80 | men | Data Interpretation
+Directions: The next three items are based on a survey on occurrence of vowels in a certain book irrespective of whether they are in upper or lower case.
+Vowel: A, E, I, O, U
+Percentage: 20, 45, 15, 8, 12
+If "O" and "U", irrespective of upper or lower case, occur exactly 5040 times, then how many times does the letter "E" occur in the book in the upper or the lower case?
+(1) 11840
+(2) 11600
+(3) 11430
+(4) 11340
+= 4
+~ O and U together are 8 + 12 = 20% of the vowels, so 1% corresponds to 5040 ÷ 20 = 252 occurrences. E, at 45%, occurs 45 × 252 = 11340 times.
+
+Q 81 | men | Numbers & Series
+Suppose a, b and c are three distinct natural numbers such that a + b + c = abc.
+Consider the following statements:
+1. The arithmetic mean of a, b and c is a natural number.
+2. The harmonic mean of a, b and c lies between 1 and 2.
+Which of the statements given above is/are correct?
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 3
+~ The only three distinct natural numbers whose sum equals their product are 1, 2 and 3 (1 + 2 + 3 = 6 = 1 × 2 × 3). Their arithmetic mean is 2, a natural number, and their harmonic mean is 3 ÷ (1 + 1/2 + 1/3) = 18/11 ≈ 1.64, which lies between 1 and 2.
+
+Q 82 | men | Numbers & Series
+How many three-digit numbers are possible such that the difference between the original number and the number obtained by reversing the digits is 396? (no digit is repeated)
+(1) 4
+(2) 5
+(3) 50
+(4) 40
+= 4
+~ For the number abc, abc − cba = 99(a − c) = 396, so a − c = 4. Taking both the number and its reverse as three-digit numbers, (a, c) can be (5, 1), (6, 2), (7, 3), (8, 4) or (9, 5); the middle digit can be any of the 8 digits different from a and c. That gives 5 × 8 = 40 numbers.
+
+Q 83 | geo | World Geography
+Which of the following statements is/are correct?
+1. Population ageing is the process by which the share of the older population becomes proportionately lesser.
+2. In most of the developed countries, the population in higher age groups has increased.
+Select the correct answer using the code given below:
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 2
+~ Population ageing is the process by which the share of older people becomes proportionately larger, not smaller, so statement 1 is wrong. Because of low birth rates and longer life expectancy, the share of older age groups has grown in most developed countries.
+
+Q 84 | geo | Environment & Ecology
+Which of the following statements is/are correct about 'Action for Climate Empowerment' (ACE)?
+1. It is a term adopted by the UN Framework Convention on Climate Change.
+2. This term is related to the Paris Agreement.
+Select the correct answer using the code given below:
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 3
+~ Action for Climate Empowerment is the UNFCCC term for work under Article 6 of the Convention and Article 12 of the Paris Agreement, covering climate education, training, public awareness, public participation, access to information and international cooperation.
+
+Q 85 | geo | Environment & Ecology
+What is 'Climate Neutral Now' initiative?
+1. It encourages organizations and other interested stakeholders to act now in order to achieve a carbon neutral world by 2030.
+2. It derives its aims from the Paris Agreement.
+Select the correct answer using the code given below:
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 2
+~ Climate Neutral Now, launched by the UNFCCC secretariat in 2015, invites organisations and individuals to measure, reduce and offset their emissions in line with the Paris Agreement. Its goal is a climate-neutral world by the middle of the century, not by 2030.
+
+Q 86 | cur | National
+Which of the following statements is/are correct about KAVACH-2023?
+1. It is a joint coordination committee of all three wings of India's armed forces to protect India's borders.
+2. It is India's national level hackathon jointly launched by AICTE and BPRD to tackle cyber threats.
+Select the correct answer using the code given below:
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 2
+~ KAVACH-2023 was a national cybersecurity hackathon launched by the Ministry of Education's Innovation Cell and AICTE with the Bureau of Police Research and Development (with I4C) to find solutions to cyber threats. It is not a tri-service committee.
+
+Q 87 | ih | Ancient India
+Which one among the following statements with reference to the 'Neolithic Period' is not correct?
+(1) The characteristic features of the period included ground and polished stone tools, agriculture, animal domestication and pottery.
+(2) This period is also known as the 'New Stone Age'.
+(3) The characteristic features appeared almost at the same time in various parts of the subcontinent.
+(4) Earliest evidence of agriculture is found from Mehrgarh around 8000 BCE.
+= 3
+~ Neolithic cultures (polished tools, farming, herding, pottery) appeared at very different times in different regions: about 7000-8000 BCE at Mehrgarh but thousands of years later in south India and the north-east. So they did not appear at the same time across the subcontinent.
+
+Q 88 | ih | Ancient India
+Which one of the following is not a pottery type?
+(1) OCP
+(2) CCE
+(3) NBP
+(4) BRW
+= 2
+~ OCP (Ochre Coloured Pottery), NBP (Northern Black Polished Ware) and BRW (Black and Red Ware) are well-known archaeological pottery types. CCE is not a pottery type.
+
+Q 89 | ih | Ancient India
+Which one of the following political centers finds a mention in Ashokan inscriptions?
+(1) Indraprastha
+(2) Kaushambi
+(3) Suvarnagiri
+(4) Kandahar
+= 3
+~ Ashoka's Minor Rock Edicts name Suvarnagiri as the seat of the southern provincial governor (a prince, aryaputra), along with Tosali, Ujjayini and Taxila as other provincial centres.
+
+Q 90 | ih | Ancient India
+Which one of the following statements with reference to the ancient Indian coins is not correct?
+(1) The Indo-Greeks issued the first coins bearing the name and images of rulers.
+(2) The Kushanas issued the first gold coins.
+(3) The Kushana gold coins were different in weight from the coins issued by contemporary Roman emperors.
+(4) These Kushana gold coins have been found from several sites in north India and central Asia.
+= 3
+~ The Kushana gold coins were almost identical in weight to those of the contemporary Roman emperors and the Parthian rulers of Iran, which shows how closely they were tied to long-distance trade. The other statements are correct.
+
+Q 91 | ih | Ancient India
+Consider the following statements about the practice of Vedic sacrifices:
+1. The shrauta (Vedic sacrifices) involved the use of three fires — the garhapatya (householder's fire), ahavaniya (offeratorial fire) and dakshinagni (southern fire).
+2. These fires were supposed to be placed in pits of different shapes, i.e., the garhapatya to be square, ahavaniya to be round and that of the dakshinagni, rectangle-shaped.
+Which of the statements given above is/are correct?
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 1
+~ Shrauta rituals used three fires: garhapatya, ahavaniya and dakshinagni. But the garhapatya altar was round, the ahavaniya square and the dakshinagni semicircular, so the shapes in statement 2 are wrong.
+
+Q 92 | geo | World Geography
+Trans-Siberian Railway from St. Petersburg to Vladivostok does not run across:
+(1) Altai range
+(2) Caucasus mountains
+(3) Ural mountains
+(4) Ob and Yenisei rivers
+= 2
+~ The Trans-Siberian line runs east from the European part of Russia across the Ural Mountains, the Ob and Yenisei rivers and southern Siberia (near the Altai-Sayan region and Lake Baikal) to Vladivostok. The Caucasus Mountains lie far to the south-west, between the Black and Caspian Seas, so they are the clear answer. (Strictly, the line passes north of the Altai and does not cross that range either.)
+
+Q 93 | geo | Physical Geography
+Consider the following statements about Barchans:
+1. These landforms are found in Thar desert in India.
+2. The windward side has concave slope with maximum height at the centre.
+3. Two ends of the barchan are called horns.
+Which of the statements given above is/are correct?
+(1) 1 and 2 only
+(2) 2 and 3 only
+(3) 1 and 3 only
+(4) 3 only
+= 3
+~ Barchans are crescent-shaped sand dunes common in the Thar desert, with their tips (horns) pointing downwind. The windward side is a gentle convex slope, while the leeward side is steep and concave, so statement 2 is wrong.
+
+Q 94 | sci | Science & Technology
+Consider the following statements:
+1. Geothermal energy can be used to produce electricity or its hot water can be used directly for industry, agriculture, bathing and cleaning.
+2. Nuclear energy is often cheaper than some other sources of electricity.
+3. Thermal power stations burn fossil fuels to create steam to drive the turbines.
+Which of the statements given above is/are correct?
+(1) 1 only
+(2) 1, 2 and 3
+(3) 1 and 3 only
+(4) 2 and 3 only
+= 3
+~ Geothermal heat can generate power or be used directly, and thermal stations burn coal, oil or gas to raise steam for turbines. Nuclear power has very high capital, safety and decommissioning costs, so it is generally not cheaper than other sources; UPSC's key treats statement 2 as wrong.
+
+Q 95 | geo | Environment & Ecology
+Match List-I with List-II and select the correct answer using the code given below the Lists:
+List-I (International Convention)    List-II (Theme)
+A. Stockholm Convention    1. Hazardous chemicals and pesticides in international trade
+B. Minamata Convention    2. Persistent organic pollutants
+C. Basel Convention    3. Binding instrument on mercury
+D. Rotterdam Convention    4. Transboundary movement of hazardous wastes and their disposal
+(1) A-1, B-4, C-3, D-2
+(2) A-1, B-3, C-4, D-2
+(3) A-2, B-4, C-3, D-1
+(4) A-2, B-3, C-4, D-1
+= 4
+~ The Stockholm Convention deals with persistent organic pollutants, the Minamata Convention with mercury, the Basel Convention with transboundary movement of hazardous wastes, and the Rotterdam Convention with prior informed consent for hazardous chemicals and pesticides in trade.
+
+Q 96 | pol | Constitution & Rights
+The Judgment of the Supreme Court in Peoples' Union for Civil Liberties v. Union of India 2004 is related to which of the following?
+(1) Right to Shelter
+(2) Right against Custodial violence
+(3) Right to Information
+(4) Right to Speedy trial
+= 3
+~ In PUCL v. Union of India (2004) the Supreme Court, while upholding the secrecy provision of the Atomic Energy Act over nuclear installations, reaffirmed that the right to information is part of freedom of speech and expression under Article 19(1)(a), subject to reasonable restrictions.
+
+Q 97 | pol | Judiciary
+Which among the following deals with Habeas Corpus?
+(1) State of Uttar Pradesh v. Raj Narain and Ors. (1975)
+(2) Additional District Magistrate, Jabalpur v. Shivakant Shukla (1976)
+(3) Mrs. Maneka Gandhi v. Union of India (1978)
+(4) Nandini Satpathy v. P.L. Dani (1978)
+= 2
+~ ADM Jabalpur v. Shivakant Shukla (1976), the "habeas corpus case", held during the Emergency that detenues could not move courts for habeas corpus while Article 21 was suspended. The ruling was later overturned in K.S. Puttaswamy (2017).
+
+Q 98 | pol | Judiciary
+Which among the following statements regarding the powers of the High Courts under Article 226 of the Constitution of India is not correct?
+(1) It can issue writs of habeas corpus, mandamus, quo warranto, certiorari, and prohibition.
+(2) Writs can be issued to enforce any rights conferred by Part-III and for any other purpose.
+(3) This power can derogate the power conferred on the Supreme Court under Article 32(2).
+(4) Writ can be issued to any authority under its jurisdiction.
+= 3
+~ Article 226(4) says that the High Court's writ power shall not be in derogation of the Supreme Court's power under Article 32(2). The High Court can issue all five writs, for fundamental rights "and for any other purpose", to any person or authority within its territory.
+
+Q 99 | pol | Federalism & Local Government
+Which among the following is not correct?
+(1) Legislation on criminal law, barring exceptions, is a subject under the Concurrent List.
+(2) Bankruptcy and Insolvency are subjects under the Concurrent List.
+(3) Inter-State trade and commerce is a subject under the State List.
+(4) Banking is exclusively under the Union List.
+= 3
+~ Inter-State trade and commerce is Entry 42 of the Union List; the State List covers trade and commerce within the State. Criminal law (Entry 1) and bankruptcy and insolvency (Entry 9) are in the Concurrent List, and banking is Entry 45 of the Union List.
+
+Q 100 | geo | Environment & Ecology
+'Basel Convention', 'Rotterdam Convention' and 'Stockholm Convention' relate to which of the following?
+(1) Human Rights of Prisoners
+(2) Management of Pollutants
+(3) Conservation of Wetlands
+(4) Conservation of Rivers
+= 2
+~ The Basel (hazardous wastes), Rotterdam (hazardous chemicals and pesticides in trade) and Stockholm (persistent organic pollutants) Conventions together govern the sound management of hazardous chemicals and wastes and share a joint secretariat under UNEP.
+
+Q 101 | pol | Governance & Schemes
+Which of the following is/are not correct about the Mother's Absolute Affection Programme?
+1. Allows all pregnant women to absolutely free and no-expense delivery in public health institutions.
+2. Provides assured, comprehensive and quality antenatal care.
+3. Promotes undiluted focus on breastfeeding.
+4. Provides medical and nutritional care to severely acute malnourished children.
+Select the correct answer using the code given below:
+(1) 1, 2 and 3 only
+(2) 2 and 3 only
+(3) 1, 2 and 4 only
+(4) 3 only
+= 3
+~ MAA (Mothers' Absolute Affection), launched in 2016, is a programme to promote breastfeeding through awareness and counselling. Free delivery is the aim of JSSK, assured antenatal care that of PMSMA, and care of severely malnourished children is given in Nutrition Rehabilitation Centres, so 1, 2 and 4 are not about MAA.
+
+Q 103 | pol | Union & State Government
+Who among the following was the first pro-tem Speaker to be unanimously elected as the Speaker of the Lok Sabha?
+(1) Rabi Ray
+(2) Hiren Mukherjee
+(3) Somnath Chatterjee
+(4) P.A. Sangma
+= 3
+~ Somnath Chatterjee, the senior-most member who served as pro-tem Speaker of the 14th Lok Sabha in 2004, was then unanimously elected Speaker, the first pro-tem Speaker to become Speaker in this way.
+
+Q 104 | ih | Ancient India
+Consider the following statements with reference to Jainism:
+1. Vardhamana Mahavira attained Kaivalyajnana outside the town of Jrimbhikagrama, on the banks of river Rijupalika and in the field of a householder named Samaga.
+2. The state when the Karma particles actually begin to flow towards the Jiva to bind it is known as Asrava.
+Which of the statements given above is/are correct?
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 3
+~ Jain tradition says Mahavira attained kevala jnana under a sal tree outside Jrimbhikagrama on the bank of the Rijupalika, in the field of the householder Samaga. Asrava is the inflow of karmic matter into the soul, which leads to bondage (bandha).
+
+Q 105 | ih | Medieval India
+Consider the following pairs with reference to textiles in Southern India:
+(Tax) : (Meaning)
+1. Panjupeeli : on cotton yarn
+2. Nulayam : on cotton thread
+3. Tari kadamai : on silk clothes
+4. Sella : on silk thread
+Which of the pairs given above is/are correct?
+(1) 1 only
+(2) 1 and 2 only
+(3) 2, 3 and 4 only
+(4) 1, 2, 3 and 4
+= 2
+~ Inscriptions of medieval south India record panjupeeli and nulayam as levies on cotton yarn and thread. The other two levies did not relate to silk cloth and silk thread as stated, so only pairs 1 and 2 are correct as per UPSC's key.
+
+Q 106 | ih | Art & Culture
+Which one of the following animals does not come under the category of four noble animals (Maha-Ajaneya Pasu) carved on the round drum (Anda-Phalaka) of the lion capital at Sarnath?
+(1) Deer
+(2) Lion
+(3) Bull
+(4) Horse
+= 1
+~ The abacus of the Sarnath lion capital carries four animals separated by wheels: an elephant, a bull, a horse and a lion. A deer is not among them.
+
+Q 107 | ih | Ancient India
+The ruler Vindhyashakti during the period preceding the Gupta Age is associated with which one of the following dynasties?
+(1) Vakatakas
+(2) Chalukyas
+(3) Kalachuris
+(4) Sungas
+= 1
+~ Vindhyashakti founded the Vakataka dynasty of the Deccan in the 3rd century CE; his son Pravarasena I expanded the kingdom, and the Vakatakas later became allies of the Guptas through marriage.
+
+Q 108 | ih | Ancient India
+The ancient Indian medical treatise for horses called Ashvashastra is attributed to which one of the following persons?
+(1) Vagbhatta of the seventh century
+(2) The sage Shalihotra
+(3) Bhartrihari of the seventh century
+(4) Varahamihira of the sixth century
+= 2
+~ The sage Shalihotra is regarded as the father of Indian veterinary science, and the Shalihotra Samhita, a treatise on horses (Ashvashastra), is attributed to him.
+
+Q 109 | ih | Medieval India
+The celebrated group of poets in medieval Mathura and Vrindavana called the Ashta-Chhapa were the successors of which one of the following medieval Bhakti Saints?
+(1) Kabir of Benares
+(2) Chaitanya of Bengal
+(3) Guru Nanak of Punjab
+(4) Surdas of Braj region
+= 4
+~ The Ashta-Chhap were eight Krishna-bhakti poets of Braj in the Vallabha (Pushti Marg) tradition, and Surdas was the foremost of them. Kabir, Chaitanya and Guru Nanak belonged to different traditions, so UPSC's key links the group with Surdas. Strictly, the Ashta-Chhap were disciples of Vallabhacharya and his son Vitthalnath, and Surdas was himself one of the eight rather than their predecessor. (Official key.)
+
+Q 110 | geo | Indian Geography
+Consider the following statements about Laterite soil found in India:
+1. Laterite soil is found in high altitudes of Himalaya.
+2. It is a very fertile soil.
+3. It is a red colour soil due to presence of iron oxide.
+4. It is poor in Nitrogen, Potash and organic matter.
+Which of the statements given above is/are correct?
+(1) 3 only
+(2) 2 and 4 only
+(3) 3 and 4 only
+(4) 1, 3 and 4 only
+= 3
+~ Laterite soil forms by intense leaching under high temperature and heavy rainfall, mainly on the Western Ghats, Eastern Ghats and north-east hills, not the high Himalaya. It is red from iron oxide and poor in nitrogen, potash and organic matter, so it is not very fertile.
+
+Q 112 | geo | Physical Geography
+Consider the following statements about rock structure:
+1. Conglomerates are clastic sedimentary rocks.
+2. Slate is a non-clastic sedimentary rock.
+3. Granite is a plutonic igneous rock.
+4. Basalt is an extrusive igneous rock.
+Which of the statements given above are correct?
+(1) 1, 2 and 3 only
+(2) 3 and 4 only
+(3) 1 and 2 only
+(4) 1, 3 and 4 only
+= 4
+~ Conglomerate is a clastic sedimentary rock of cemented rounded pebbles, granite cools deep underground (plutonic), and basalt cools from lava at the surface (extrusive). Slate is a metamorphic rock formed from shale, not a sedimentary rock.
+
+Q 113 | geo | Environment & Ecology
+Consider the following statements about Ramsar Wetland sites in India:
+1. Gahirmatha is the habitat of Olive Ridley Turtles.
+2. Chilka lake is the habitat of Irrawaddy Dolphin as its flagship species.
+3. Nalsarovar Wetland is also the habitat of Indian Wild Ass (Khur).
+4. Tso Moriri Wetland is the habitat and breeding ground of Black-necked Crane.
+Which of the statements given above are correct?
+(1) 1 and 3 only
+(2) 1, 3 and 4 only
+(3) 2 and 4 only
+(4) 1, 2, 3 and 4
+= 4
+~ The Gahirmatha coast (part of the Bhitarkanika wetland) is the world's largest mass-nesting site of Olive Ridley turtles, Chilika's flagship species is the Irrawaddy dolphin, Nalsarovar near the Little Rann of Kutch is visited by the Indian wild ass, and Tso Moriri in Ladakh is a breeding ground of the black-necked crane. UPSC's key accepts all four.
+
+Q 114 | geo | Physical Geography
+Which of the following soil formation process takes place in Phumdis (floating fields) in Loktak Lake of Manipur?
+(1) Laterization
+(2) Podzolization
+(3) Gleization
+(4) Calcification
+= 3
+~ Gleization occurs in waterlogged, oxygen-poor conditions, where iron is reduced and organic matter accumulates, as in the floating mats of vegetation and soil (phumdis) of Loktak Lake. Laterization, podzolization and calcification need well-drained conditions.
+
+Q 115 | geo | Physical Geography
+Which one of the following statements is correct about Spring tides?
+(1) High tide is higher than average high tide and Low tide is higher than average low tide.
+(2) High tide is lower than average high tide and Low tide is higher than average low tide.
+(3) High tide is higher than average high tide and Low tide is lower than average low tide.
+(4) High tide is lower than average high tide and Low tide is lower than average low tide.
+= 3
+~ At new moon and full moon the Sun and Moon pull in a line, so the tidal range is greatest: high tides are higher and low tides lower than average. Neap tides show the opposite.
+
+Q 116 | cur | Sports
+Consider the following statements about IPL cricket tournament:
+1. Two teams won the tournament five times each.
+2. Chennai Super Kings remained runner-up in five editions of the tournament.
+3. On three occasions, the final was played abroad.
+Which of the statements given above is/are correct?
+(1) 1, 2 and 3
+(2) 2 and 3 only
+(3) 1 and 2 only
+(4) 3 only
+= 1
+~ By 2023 Mumbai Indians and Chennai Super Kings had each won the IPL five times, CSK had been runners-up five times (2008, 2012, 2013, 2015, 2019), and the finals of 2009 (South Africa), 2020 and 2021 (UAE) were played abroad.
+
+Q 117 | cur | Sports
+Consider the following statements about Khelo India University Games (KIUG):
+1. The first edition of KIUG was held in Odisha.
+2. The name of the mascot of the third edition of KIUG was Jeetu.
+3. The first edition of KIUG was postponed due to COVID.
+Which of the statements given above is/are correct?
+(1) 1, 2 and 3
+(2) 2 and 3 only
+(3) 1 and 2 only
+(4) 3 only
+= 3
+~ The first Khelo India University Games were held in Bhubaneswar, Odisha in February-March 2020, before the COVID lockdown, and the third edition in Uttar Pradesh (2023) had the mascot Jeetu, a swamp deer. It was the second edition (Karnataka) that was delayed by COVID.
+
+Q 118 | cur | Defence & Security
+Exercise Ajeya Warrior is a biennial training event between the Indian Army and the army of:
+(1) Nepal
+(2) United Kingdom
+(3) Russia
+(4) Japan
+= 2
+~ Ajeya Warrior is a joint company-level exercise of the Indian Army and the British Army, held every two years; its 7th edition took place in 2023 at Salisbury Plains, UK.
+
+Q 119 | cur | National
+The journey of the First Phase of Sagar Parikrama Yatra, an initiative of the Government of India, was started from:
+(1) Andaman and Nicobar Islands
+(2) Maharashtra
+(3) Karnataka
+(4) Gujarat
+= 4
+~ The Sagar Parikrama of the Department of Fisheries, a sea-route journey to reach fishers along the coast, began its first phase on 5 March 2022 from Mandvi in Gujarat and ended at Porbandar.
+
+Q 120 | ih | Art & Culture
+The annual Kheer Bhawani Mela is organized at:
+(1) Kabaw Valley
+(2) Kashmir Valley
+(3) Dah Hanu Valley
+(4) Upper Dibang Valley
+= 2
+~ The Kheer Bhawani Mela is held every year on Jyeshtha Ashtami at the Mata Kheer Bhawani (Ragnya Devi) temple at Tulmulla, Ganderbal, in the Kashmir Valley, and is attended mainly by Kashmiri Pandits.
+
+Q 121 | sci | Science & Technology
+NISAR satellite is manufactured jointly by Indian Space Research Organisation and:
+(1) Japan Aerospace Exploration Agency
+(2) National Aeronautics and Space Administration
+(3) Russian Federal Space Agency
+(4) European Space Agency
+= 2
+~ NISAR (NASA-ISRO Synthetic Aperture Radar) is a joint Earth-observation mission of NASA and ISRO, carrying an L-band radar from NASA and an S-band radar from ISRO to map changes in land, ice and vegetation.
+
+Q 122 | cur | National
+'Operation Kaveri' is a rescue operation launched by the Government of India to evacuate Indian citizens who were stranded in:
+(1) Kuwait
+(2) Ukraine
+(3) Afghanistan
+(4) Sudan
+= 4
+~ Operation Kaveri (April-May 2023) evacuated over 3,800 Indians from Sudan during the fighting between the Sudanese army and the Rapid Support Forces, through Port Sudan and Jeddah.
+
+Q 123 | eco | Agriculture & Industry
+'Rail Vikas Nigam Limited' is a:
+(1) Maharatna CPSE
+(2) Navaratna CPSE
+(3) Miniratna I CPSE
+(4) Miniratna II CPSE
+= 2
+~ Rail Vikas Nigam Limited, a CPSE under the Ministry of Railways that builds rail infrastructure, was upgraded from Miniratna to Navratna status in April 2023.
+
+Q 124 | sci | Science & Technology
+What are Airawat, Param Siddhi, Pratyus and Mihir?
+(1) Super Computers of India
+(2) Battle Tanks of India
+(3) Supersonic Missiles of India
+(4) Indian Naval Ships
+= 1
+~ All four are Indian supercomputers: AIRAWAT is the AI supercomputer at C-DAC Pune, Param Siddhi-AI was built under the National Supercomputing Mission, and Pratyush (IITM Pune) and Mihir (NCMRWF Noida) are used for weather and climate forecasting.
+
+Q 125 | cur | Defence & Security
+Which one of the following Indian Naval Ships has recently concluded a 17,000-nm trans-ocean intercontinental voyage?
+(1) INS Tarangini
+(2) INS Mandovi
+(3) INSV Mhadei
+(4) INSV Tarini
+= 4
+~ The sailing vessel INSV Tarini returned to Goa in May 2023 after a 17,000-nautical-mile voyage across the Atlantic (Goa - Rio de Janeiro - Cape Town - Goa), with a six-member crew that included two women officers; the voyage was part of the run-up to the Navy's plan to send a woman officer around the globe solo.

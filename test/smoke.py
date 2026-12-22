@@ -1019,7 +1019,7 @@ async def main():
             if e_ == 'kpsc-kas' and 'the 2015 papers: answers by Learn with Anil' not in top_: errors.append(f'{_pd}/papers/: the top does not say that the 2015 answers are not KPSC\'s')
             if e_ == 'rrb-ntpc' and "the Hindi is Learn with Anil&#x27;s translation" not in open(os.path.join(SITE, 'rrb-ntpc', 'papers', 'rrb-ntpc-cbt-1-2021-4-january-shift-1-question-paper-with-answers.html'), encoding='utf-8').read().replace("Anil's", 'Anil&#x27;s'): errors.append('rrb-ntpc: the 4 January 2021 paper does not say whose Hindi it is')
             if e_ == 'rrb-ntpc' and (n_ != 24 or '28 December 2020' not in top_ or '29 December 2020' not in top_): errors.append(f'{_pd}/papers/: the 24 RRB NTPC shifts are not all in the table')
-            if e_ == 'dsssb' and (n_ != 4 or 'Junior Secretariat Assistant' not in top_): errors.append(f'{_pd}/papers/: the 4 DSSSB papers are not all in the table')
+            if e_ == 'dsssb' and (n_ != 5 or 'Junior Secretariat Assistant' not in top_): errors.append(f'{_pd}/papers/: the 5 DSSSB papers are not all in the table')
             if e_ == 'ugc-net' and (n_ != 28 or '8 July 2018' not in top_ or '10 July 2016' not in top_): errors.append(f'{_pd}/papers/: the 28 UGC NET papers are not all in the table')
             if (e_ == 'upsc-cds' and (n_ != 23 or top_.count('7 February 2021') < 3)) or (e_ == 'upsc-nda' and (n_ != 18 or top_.count('18 April 2021') < 2)): errors.append(f'{_pd}/papers/: the 2021 papers of this exam are not all in the table')   # 21 Dec 2026
             if e_ == 'ssc-gd' and (n_ != 45 or top_.count('20 February 2024') < 3): errors.append(f'{_pd}/papers/: the 45 SSC GD shifts, with the three of 20 February 2024, are not all in the table')
