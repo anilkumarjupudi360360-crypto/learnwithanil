@@ -6073,6 +6073,17 @@ def exam_confs():
                         "CST Paper-2 follows; each answer is from NTA's final answer key, matched by Question ID. The papers are in English (UGC NET does not print "
                         "Kannada). For Paper-1 General, practise GPSTR 2022 Paper-1 on the Karnataka GPSTR page.")),
       dict(id='kea-ao-aao', dir='kea-ao-aao', src='kea-ao-aao', key='ka-ao', name='KEA AO & AAO (Agriculture Officer)', short='KEA AO & AAO', seo='KEA AO AAO',
+           notes_title='Study material for KEA AO & AAO',   # Anil, 22 Dec 2026: a student asked for Learn with Anil books for KEA AO AAO, "soil science sir"; "pls upload it" (book kaosoil-en)
+           notes_seo=('KEA AO AAO Soil Science Book – Soil Science & Agricultural Chemistry Study Material with KEA Questions Solved (Free Sample PDF) | Learn with Anil',
+                      'Soil Science & Agricultural Chemistry for KEA Agriculture Officer and Assistant Agriculture Officer by Jupudi Anil Kumar: the whole syllabus unit in 12 chapters, '
+                      '48 KEA and Karnataka agriculture questions with the official answer explained, soils of Karnataka, soil testing methods and 120 practice MCQs. Free sample chapter.'),
+           notes_lede=('Soil Science and Agricultural Chemistry is one of the heaviest units of the KEA AO/AAO Specific Paper. This book by Jupudi Anil Kumar follows KEA\'s syllabus '
+                       'unit by unit: minerals and weathering, soil formation, physical properties, soil water, survey, taxonomy and the soils of Karnataka, colloids and ion exchange, '
+                       'organic matter and biofertilisers, problem soils and irrigation water, manures, fertilisers and the FCO, agrochemicals and the Insecticides Act, and plant '
+                       'nutrients with soil testing, DRIS and STCR. Every soil science question of the 2017 Agricultural Officer paper and KEA\'s 2026 Horticulture papers is solved '
+                       'inside the chapters with the official answer, with exam traps, quick-revision boxes and 10 practice MCQs per chapter.'),
+           notes_line='Soil Science & Agricultural Chemistry book: the whole syllabus unit in 12 chapters, 48 KEA and Karnataka agriculture questions solved with the official answer, 120 practice MCQs.',
+           notes_tile='1 Learn with Anil book: Soil Science & Agricultural Chemistry for the Specific Paper, with 48 KEA questions solved and 120 practice MCQs.',
            slugp='kea-ao-aao', papers=KAO_PAPERS, subjects=KAO_SUBJECTS, faq=FAQ_KAO, board='KEA', l2=L2_KN, pb='/kea-ao-aao/',
            keyname="the official key (final master key 2017; KEA's revised keys 2026)", keyshort="the official final keys",
            kn_name='ಕೃಷಿ ಅಧಿಕಾರಿ ಮತ್ತು ಸಹಾಯಕ ಕೃಷಿ ಅಧಿಕಾರಿ', subj_te=KAO_SUBJ_KN,
