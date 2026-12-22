@@ -5693,6 +5693,18 @@ def exam_confs():
       dict(id='appsc-aee', dir='appsc-assistant-executive-engineer', src='appsc-aee', key='ap-aee', name='APPSC Assistant Executive Engineer (AEE)',
            short='APPSC AEE', seo='APPSC AEE', slugp='appsc-aee', papers=AEXE_PAPERS, subjects=AEXE_SUBJECTS, faq=FAQ_AEXE,
            board='APPSC', l2=L2_TE, pb='/appsc-assistant-executive-engineer/', keyname="APPSC's final key", keyshort="APPSC's final keys", bits=True,
+           notes_title='Study material for APPSC Assistant Executive Engineer',   # Anil, 22 Dec 2026: a student asked for APPSC AEE books on strength of materials, engineering mechanics and fluid mechanics; "develop & upload, some short & crisp material for this exam also" (book aeesfm-en)
+           notes_seo=('APPSC AEE Paper II Book – Strength of Materials, Engineering Mechanics & Fluid Mechanics Short Notes with APPSC Questions Solved (Free Sample PDF) | Learn with Anil',
+                      "SOM, Engineering Mechanics & Fluid Mechanics Short Notes for APPSC Assistant Executive Engineer Paper II (Civil & Mechanical, Common) by Jupudi Anil Kumar: "
+                      "12 formula-first chapters, 92 real APPSC AEE 2023 and 2026 questions with the final key and 60 practice MCQs. Free sample chapter."),
+           notes_lede=("Paper II (Civil & Mechanical, Common) is almost entirely strength of materials and fluid mechanics. This book by Jupudi Anil Kumar gives both, with the "
+                       "engineering mechanics they rest on, as short, formula-first notes in 12 chapters: forces, trusses and friction; stresses, strains and elastic constants; "
+                       "shear force and bending moment; bending and shear stresses; deflection; principal stresses and theories of failure; torsion, springs and pressure vessels; "
+                       "columns; fluid properties and statics; kinematics, Bernoulli and flow measurement; pipe flow, boundary layer, model laws and open channels; and turbines "
+                       "and pumps. Each chapter has the standard results in tables, an APPSC trap, up to eight real APPSC AEE Paper II questions with the final-key answer, "
+                       "five practice MCQs and a quick-revision box."),
+           notes_line="SOM, Engineering Mechanics & Fluid Mechanics Short Notes (Paper II): 12 formula-first chapters, 92 APPSC AEE questions with the final key, 60 practice MCQs.",
+           notes_tile="1 Learn with Anil book: SOM, Engineering Mechanics & Fluid Mechanics Short Notes for Paper II, with 92 APPSC AEE questions and 60 practice MCQs.",
            te_name='ఏపీపీఎస్సీ అసిస్టెంట్ ఎగ్జిక్యూటివ్ ఇంజనీర్ (AEE)', te_paper='రాత పరీక్ష', subj_te=AEXE_SUBJ_TE,
            title='APPSC AEE Previous Question Papers with Answers – Assistant Executive Engineer 2026, 2023 & 2019 Civil, Mechanical, Electrical | Learn with Anil',
            h1='APPSC Assistant Executive Engineer (AEE) previous question papers <em>with answers.</em>',
@@ -5871,6 +5883,18 @@ def exam_confs():
       dict(id='appsc-fro', dir='appsc-forest-range-officer', src='appsc-fro', key='ap-fro', name='APPSC Forest Range Officer (FRO)',
            short='APPSC FRO', seo='APPSC FRO', slugp='appsc-fro', papers=FRO_PAPERS, subjects=FRO_SUBJECTS, faq=FAQ_FRO,
            board='APPSC', l2=L2_TE, pb='/appsc-forest-range-officer/', keyname="APPSC's final key", keyshort="APPSC's final keys", bits=True,
+           notes_title='Study material for APPSC Forest Range Officer',   # Anil, 22 Dec 2026: a student asked for the APPSC FRO "Indian forestry" book within a week; "pls prepare & upload this material" (book frogf-en)
+           notes_seo=('APPSC FRO Book – Indian Forestry Short Notes for General Forestry I & II with APPSC Questions Solved (Free Sample PDF) | Learn with Anil',
+                      "Indian Forestry Short Notes for the APPSC Forest Range Officer exam by Jupudi Anil Kumar: General Forestry I and II (Papers III and IV) in 12 crisp chapters, "
+                      "one per syllabus unit, with Andhra Pradesh examples, 120 real APPSC FRO questions with the final key and 60 practice MCQs. Free sample chapter."),
+           notes_lede=("General Forestry I and II carry 300 of the 600 written marks of the FRO exam, so they decide the merit list. This book by Jupudi Anil Kumar covers both papers "
+                       "in 12 short, crisp chapters, one per syllabus unit: natural resources, plant sciences and wood anatomy, biodiversity, soil science and geology, water and "
+                       "watershed management, silviculture, agroforestry and social forestry (with AP's key species such as red sanders, teak and sandal), ecosystems, wildlife and "
+                       "environmental science, forest protection, forest utilization and NTFPs, animal management and economic zoology, forest economics, policy, law and "
+                       "administration, and mensuration, remote sensing, survey and first aid. Facts sit in tables with a star on every fact APPSC has asked, and each chapter "
+                       "has ten real APPSC FRO questions with the final-key answer, an APPSC trap, five practice MCQs and a quick-revision box."),
+           notes_line="Indian Forestry Short Notes (General Forestry I & II): 12 crisp chapters, 120 APPSC FRO questions with the final key, 60 practice MCQs.",
+           notes_tile="1 Learn with Anil book: Indian Forestry Short Notes for General Forestry I & II, with 120 APPSC FRO questions and 60 practice MCQs.",
            te_name='ఏపీపీఎస్సీ ఫారెస్ట్ రేంజ్ ఆఫీసర్ (FRO)', te_paper='రాత పరీక్ష', subj_te=FRO_SUBJ_TE,
            title='APPSC FRO Previous Question Papers with Answers – Forest Range Officer Screening 2019 & 2025, Mains 2020 & 2023 GS and General Forestry | Learn with Anil',
            h1='APPSC Forest Range Officer (FRO) previous question papers <em>with answers.</em>',

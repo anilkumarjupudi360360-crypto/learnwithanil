@@ -2083,5 +2083,95 @@
    "tgpsc-eo"
   ],
   "syllabus": "TGPSC Executive Officer Grade-I, II & III (Endowments) · Paper II Hindu Philosophy & Temple System · Telangana temples, jataras and the Telangana Endowments Act, 1987"
+ },
+ {
+  "id": "frogf-en",
+  "lang": "en",
+  "vol": null,
+  "medium": "English Medium",
+  "medium_en": "English Medium",
+  "price": 45,
+  "buy": "",
+  "series": "APPSC FRO · General Forestry I & II",
+  "subject": "Indian Forestry",
+  "title": "Indian Forestry Short Notes for APPSC Forest Range Officer (General Forestry I & II)",
+  "title_en": "Indian Forestry Short Notes for APPSC Forest Range Officer (General Forestry I & II)",
+  "subtitle": "Short, crisp notes for Papers III and IV of the APPSC FRO exam in 12 chapters, one per syllabus unit: natural resources, plant sciences, biodiversity, soils and geology, watersheds, silviculture and agroforestry, ecosystems and wildlife, forest protection, utilization and NTFPs, animal management, forest economics, policy and law, and mensuration and remote sensing; fact tables with ★ on every fact APPSC asked, Andhra Pradesh examples first, 120 real APPSC FRO questions with the final key and 60 practice MCQs",
+  "product": "Indian Forestry Short Notes for APPSC FRO General Forestry I & II, 2026-27 (English Medium)",
+  "pages": 54,
+  "chapters": [
+   "Natural Resources: Forest, Water, Mineral, Food, Energy, Land",
+   "Plant Sciences and Wood Anatomy",
+   "Biodiversity, Biomes and Population Ecology",
+   "Soil Science and Geology",
+   "Water Resources and Watershed Management",
+   "Silviculture, Agroforestry and Social Forestry",
+   "Ecosystems, Wildlife and Environmental Science",
+   "Forest Protection: Pests, Diseases, Fire, Grazing",
+   "Forest Utilization, Wood and NTFPs",
+   "Animal Management and Economic Zoology",
+   "Forest Economics, Policy, Law and Administration",
+   "Mensuration, Remote Sensing, Survey and First Aid"
+  ],
+  "pyqs": 120,
+  "syllabus": "APPSC Forest Range Officer · Paper III General Forestry I and Paper IV General Forestry II (150 questions each)",
+  "badge": "APPSC FRO",
+  "subject_label": "Indian Forestry (General Forestry I & II)",
+  "chapters_label": "12 chapters, one per syllabus unit · short and crisp · 120 APPSC FRO questions with the final key · 60 practice MCQs",
+  "product_en": "Indian Forestry Short Notes for APPSC FRO General Forestry I & II, 2026-27 (English Medium)",
+  "cover": "notes-frogf-en-cover.jpg",
+  "samples": [
+   "notes-frogf-en-p1.jpg",
+   "notes-frogf-en-p2.jpg"
+  ],
+  "exams": [
+   "appsc-fro"
+  ],
+  "free": "/LearnWithAnil-APPSC-FRO-Indian-Forestry-Short-Notes-Free-Sample.pdf"
+ },
+ {
+  "id": "aeesfm-en",
+  "lang": "en",
+  "vol": null,
+  "medium": "English Medium",
+  "medium_en": "English Medium",
+  "price": 45,
+  "buy": "",
+  "series": "APPSC AEE · Paper II Civil & Mechanical (Common)",
+  "subject": "Strength of Materials, Engineering Mechanics & Fluid Mechanics",
+  "title": "Strength of Materials, Engineering Mechanics & Fluid Mechanics Short Notes for APPSC AEE Paper II",
+  "title_en": "Strength of Materials, Engineering Mechanics & Fluid Mechanics Short Notes for APPSC AEE Paper II",
+  "subtitle": "Formula-first short notes for Paper II (Civil & Mechanical, Common) of the APPSC Assistant Executive Engineer exam in 12 chapters: forces, trusses and friction; stresses and elastic constants; SF and BM; bending and shear stresses; deflection; principal stresses and failure theories; torsion, springs and cylinders; columns; fluid properties and statics; kinematics, Bernoulli and flow measurement; pipe flow, boundary layer, model laws and channels; turbines and pumps; with 92 real APPSC AEE 2023 and 2026 questions and their final-key answers and 60 practice MCQs",
+  "product": "SOM, Engineering Mechanics & Fluid Mechanics Short Notes for APPSC AEE Paper II, 2026-27 (English Medium)",
+  "pages": 42,
+  "chapters": [
+   "Engineering Mechanics: Forces, Trusses, Friction, Centroid, Dynamics",
+   "Simple Stresses, Strains and Elastic Constants",
+   "Shear Force and Bending Moment",
+   "Bending and Shear Stresses in Beams",
+   "Deflection of Beams",
+   "Principal Stresses, Strain Energy and Theories of Failure",
+   "Torsion, Springs and Pressure Vessels",
+   "Columns and Struts",
+   "Fluid Properties and Fluid Statics",
+   "Fluid Kinematics, Dynamics and Flow Measurement",
+   "Pipe Flow, Boundary Layer, Dimensional Analysis, Channels",
+   "Hydraulic Turbines and Pumps"
+  ],
+  "pyqs": 92,
+  "syllabus": "APPSC Assistant Executive Engineer · Paper II Civil & Mechanical Engineering (Common), 150 questions, English only",
+  "badge": "APPSC AEE",
+  "subject_label": "SOM, Engineering Mechanics & Fluid Mechanics (Paper II)",
+  "chapters_label": "12 chapters · formula tables and standard results · 92 APPSC AEE 2023 and 2026 Paper II questions with the final key · 60 practice MCQs",
+  "product_en": "SOM, Engineering Mechanics & Fluid Mechanics Short Notes for APPSC AEE Paper II, 2026-27 (English Medium)",
+  "cover": "notes-aeesfm-en-cover.jpg",
+  "samples": [
+   "notes-aeesfm-en-p1.jpg",
+   "notes-aeesfm-en-p2.jpg"
+  ],
+  "exams": [
+   "appsc-aee"
+  ],
+  "free": "/LearnWithAnil-APPSC-AEE-Paper-2-SOM-Mechanics-Fluid-Mechanics-Free-Sample.pdf"
  }
 ]
