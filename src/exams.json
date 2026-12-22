@@ -1083,24 +1083,10 @@
    "n": "Kerala Administrative Service"
   },
   {
-   "id": "kerala-psc-ldc",
-   "cat": "kl",
-   "b": "Kerala PSC",
-   "t": "LDC",
-   "n": "Lower Division Clerk"
-  },
-  {
    "id": "kerala-psc-sa",
    "cat": "kl",
    "b": "Kerala PSC",
    "t": "Secretariat Assistant"
-  },
-  {
-   "id": "kerala-psc-lgs",
-   "cat": "kl",
-   "b": "Kerala PSC",
-   "t": "LGS",
-   "n": "Last Grade Servants"
   },
   {
    "id": "kerala-psc-veo",
@@ -1108,20 +1094,6 @@
    "b": "Kerala PSC",
    "t": "VEO",
    "n": "Village Extension Officer"
-  },
-  {
-   "id": "kerala-psc-degree",
-   "cat": "kl",
-   "b": "Kerala PSC",
-   "t": "Degree Level",
-   "n": "Degree Level Preliminary Exam"
-  },
-  {
-   "id": "kerala-psc-cpo",
-   "cat": "kl",
-   "b": "Kerala PSC",
-   "t": "Civil Police Officer",
-   "n": "Police Constable (CPO)"
   },
   {
    "id": "kerala-psc-si",
@@ -1486,6 +1458,14 @@
    "t": "JE Civil",
    "n": "Junior Engineer (Civil), Jal Shakti & PWD (R&B)",
    "live": "jkssb-je-civil/"
+  },
+  {
+   "id": "kerala-psc",
+   "cat": "kl",
+   "b": "Kerala PSC",
+   "t": "LDC, LGS, Degree Level & Police",
+   "n": "Kerala Public Service Commission OMR exams",
+   "live": "kerala-psc/"
   },
   {
    "id": "jkssb-junior-assistant",

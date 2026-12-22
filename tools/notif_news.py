@@ -2338,6 +2338,34 @@ NEW['jkssb-junior-assistant-result-2026.html'] = dict(   # Anil, 22 Dec 2026 (JK
     ])
 ASOF_PAGE['jkssb-junior-assistant-result-2026.html'] = '22 December 2026'
 
+NEW['kerala-psc-exams-2026.html'] = dict(   # Anil, 22 Dec 2026 (Kerala PSC added); facts from the Kerala PSC booklets and final keys on keralapsc.gov.in
+    exam='kerala-psc', board='Kerala PSC', site='keralapsc.gov.in', crumb='Kerala PSC Exams 2026', faq_asof='22 December 2026',
+    title='Kerala PSC Exams 2026: LDC, LGS, Degree Level Prelims & Police Constable – Dates, Pattern, Answer Keys & Previous Papers | Learn with Anil',
+    desc='Kerala PSC OMR exams of 2026: Degree Level Preliminary (16 May), Police Constable (20 June) and LGS/Storeman/LDC SSLC-level Preliminary '
+         '(1 August), with question paper codes, the exam pattern (100 questions, 75 minutes, 1/3 negative) and the papers with final keys to practise.',
+    h1='Kerala PSC exams 2026: LDC, LGS, Degree Level and Police Constable',
+    lede='The Kerala Public Service Commission conducts OMR tests every month and publishes each question booklet with its provisional and final answer '
+         'keys on keralapsc.gov.in. Below: the major 2026 tests whose papers are on Learn with Anil, the exam pattern, and links to practise them.',
+    pdf='https://www.keralapsc.gov.in/answerkey_omrexams', pdfname='Kerala PSC answer keys (OMR exams), keralapsc.gov.in',
+    sections=[
+      ('2026 papers on Learn with Anil', 'table', [
+        ('Degree Level Preliminary (048/2026)', '16 May 2026 — Special Branch Assistant, Excise Inspector, SI of Police, Assistant and other posts; English medium; final key 23 June 2026'),
+        ('Police Constable APB / Woman Police Constable (58/2026)', '20 June 2026 — Malayalam medium; final key published'),
+        ('LGS, Storeman, LDC SSLC-level Preliminary (072/2026)', '1 August 2026 — Malayalam medium; final key published'),
+      ]),
+      ('Exam pattern', 'list', [
+        '100 objective (OMR) questions in 1 hour 15 minutes, 1 mark each.',
+        'One-third of a mark is cut for each wrong answer; no mark is lost for a question left blank.',
+        'Questions are printed in Malayalam (with Tamil and Kannada versions for some tests); in the degree-level paper, questions 1–70 are in English and Malayalam and doubts are settled by the English text.']),
+    ],
+    faqs=[
+      ('Where does Kerala PSC publish answer keys?', 'On keralapsc.gov.in under Answer Key (OMR exams and online exams). The provisional key comes first; complaints are made through the OTR profile within 5 days, and the final key follows.'),
+      ('Is there negative marking in Kerala PSC exams?', 'Yes. One-third of a mark is deducted for each wrong answer in the OMR tests.'),
+      ('How long is a Kerala PSC OMR exam?', 'The LDC, LGS, degree-level and police constable papers have 100 questions in 1 hour 15 minutes.'),
+      ('Where can I practise Kerala PSC previous papers?', 'On Learn with Anil: the 2026 Degree Level Preliminary, Police Constable and LGS/LDC papers, Kerala PSC\'s own booklets with final keys, explanations and 75-minute mock tests.'),
+    ])
+ASOF_PAGE['kerala-psc-exams-2026.html'] = '22 December 2026'
+
 NEW['ap-high-court-notification-2026.html'] = dict(   # Anil, 22 Dec 2026 (new exam AP High Court); facts from the High Court's Notification No.01/2026/Estt., dated 20.03.2026, and its notices of 19 May, 28 May and 19 Dec 2026 on aphc.gov.in, read on 22 Dec 2026
     exam='ap-high-court', board='High Court of A.P.', site='aphc.gov.in', crumb='AP High Court Notification 2026', faq_asof='22 December 2026',
     title='AP High Court Notification 2026: 300 Posts (Assistant, Examiner, Typist, Copyist, DEO, Section Officer), Exam Pattern, Final Key & Papers | Learn with Anil',
