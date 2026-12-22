@@ -229,6 +229,21 @@ CAPF_PAPERS = [
        title='UPSC CAPF (AC) 2023 Paper I', notif='Series A · official key', held='6 August 2023', key="UPSC's official answer key",
        fmt='mcq', slug='upsc-capf-ac-2023-paper-1-general-ability-intelligence-question-paper-with-answers',
        blurb='General Ability & Intelligence: General Science, Current Events, Polity, Economy, History, Geography and Mental Ability (122 scored questions; UPSC dropped 3).'),
+  # 22 Dec 2026 (ChatGPT traffic): CAPF 2022 Paper I, UPSC's question paper and UPSC's Series A key sheet (1 question dropped)
+  dict(id='c2022a', file='capf-2022-paper-1.txt', year=2022, stage='Paper I', short='CAPF 2022 · P-I',
+       title='UPSC CAPF (AC) 2022 Paper I', notif='Series A · official key', held='7 August 2022', key="UPSC's official answer key",
+       fmt='mcq', slug='upsc-capf-ac-2022-paper-1-general-ability-intelligence-question-paper-with-answers',
+       blurb='General Ability & Intelligence: General Science, Current Events, Polity, Economy, History, Geography and Mental Ability (124 scored questions; UPSC dropped 1).'),
+  # 22 Dec 2026 (ChatGPT traffic): CAPF 2021 Paper I, UPSC's question paper and UPSC's Series A key sheet (no question dropped)
+  dict(id='c2021a', file='capf-2021-paper-1.txt', year=2021, stage='Paper I', short='CAPF 2021 · P-I',
+       title='UPSC CAPF (AC) 2021 Paper I', notif='Series A · official key', held='8 August 2021', key="UPSC's official answer key",
+       fmt='mcq', slug='upsc-capf-ac-2021-paper-1-general-ability-intelligence-question-paper-with-answers',
+       blurb='General Ability & Intelligence: General Science, Polity, Economy, History, Geography, Current Events and Mental Ability (125 questions, 250 marks).'),
+  # 22 Dec 2026 (ChatGPT traffic): CAPF 2020 Paper I, UPSC's question paper and UPSC's Series A key sheet (no question dropped)
+  dict(id='c2020a', file='capf-2020-paper-1.txt', year=2020, stage='Paper I', short='CAPF 2020 · P-I',
+       title='UPSC CAPF (AC) 2020 Paper I', notif='Series A · official key', held='20 December 2020', key="UPSC's official answer key",
+       fmt='mcq', slug='upsc-capf-ac-2020-paper-1-general-ability-intelligence-question-paper-with-answers',
+       blurb='General Ability & Intelligence: General Science, Polity, Economy, History, Geography, Current Events and Mental Ability (125 questions, 250 marks).'),
 ]
 
 CAPF_SUBJECTS = [
@@ -1631,6 +1646,9 @@ KAS_PAPERS = [
   _kas('kas26p2', 2026, 2, 672, 'N', '15 November 2026', "KPSC's final key answers (26 November 2026)", _KAS26),
   _kas('kas24p1', 2024, 1, 589, 'B', '29 December 2024', "KPSC's key answers as revised on 30 January 2025", _KAS24),
   _kas('kas24p2', 2024, 2, 590, 'P', '29 December 2024', "KPSC's key answers as revised on 30 January 2025", _KAS24),
+  # 22 Dec 2026 (ChatGPT traffic): the prelims of 24 August 2020 (GP 2017-18), KPSC's key charts 388/389 with its revised key of 19 September 2020.
+  _kas('kas20p1', 2020, 1, 388, 'A', '24 August 2020', "KPSC's key answers with the changes of its revised key of 19 September 2020", 'KPSC Gazetted Probationers (Group A & B) 2017-18, preliminary examination'),
+  _kas('kas20p2', 2020, 2, 389, 'A', '24 August 2020', "KPSC's key answers with the changes of its revised key of 19 September 2020", 'KPSC Gazetted Probationers (Group A & B) 2017-18, preliminary examination'),
   # 21 Dec 2026 (ChatGPT traffic): 2017 with KPSC's own key chart and its revised key; for 2015 no key could be obtained, so those answers are ours.
   _kas('kas17p1', 2017, 1, 261, 'A', '20 August 2017', "KPSC's key answers with the changes of its revised key", 'KPSC Gazetted Probationers (Group A & B), preliminary examination of 2017'),
   _kas('kas17p2', 2017, 2, 262, 'A', '20 August 2017', "KPSC's key answers with the changes of its revised key", 'KPSC Gazetted Probationers (Group A & B), preliminary examination of 2017'),
@@ -1657,10 +1675,10 @@ def FAQ_KAS(total, npapers):
       ('Where can I get KPSC KAS previous year question papers with answers?',
        f'This page has {total} questions from {npapers} papers of the KPSC Gazetted Probationers (Group A & B) Preliminary Examination, popularly called the '
        'KAS Prelims: Paper-I and Paper-II of the 2026-27 prelims held on 15 November 2026, of the 2023-24 re-examination held on 29 December 2024, and of the '
-       'prelims of 20 August 2017 and 19 April 2015. Every question is in Kannada and English, with the answer and an explanation in both languages.'),
+       'prelims of 24 August 2020, 20 August 2017 and 19 April 2015. Every question is in Kannada and English, with the answer and an explanation in both languages.'),
       ('Are the answers official?',
-       'Yes, for three of the four exams. The 2026 answers are from KPSC\'s final key answers of 26 November 2026, the December 2024 answers from KPSC\'s key answers as revised on '
-       '30 January 2025, and the 2017 answers from KPSC\'s key chart with the changes of its revised key. KPSC\'s key for the April 2015 papers could not be obtained, so those answers are worked out '
+       'Yes, for four of the five exams. The 2026 answers are from KPSC\'s final key answers of 26 November 2026, the December 2024 answers from KPSC\'s key answers as revised on '
+       '30 January 2025, the August 2020 answers from KPSC\'s key charts with the changes of its revised key of 19 September 2020, and the 2017 answers from KPSC\'s key chart with the changes of its revised key. KPSC\'s key for the April 2015 papers could not be obtained, so those answers are worked out '
        'by Learn with Anil and checked a second time, and doubtful ones are marked. Questions KPSC deleted (grace marks) are left out, and where KPSC accepted two or three options, all of them are marked correct. '
        'Where the final key changed the provisional answer, the explanation says so. The explanations are written by Learn with Anil.'),
       ('What is the KAS prelims exam pattern?',
@@ -2945,6 +2963,10 @@ DSB_PAPERS = [
        title='DSSSB Accountant Exam 2023 (24 November) Question Paper', notif='DSSSB Post Code 18/22',
        held='24 November 2023', key="DSSSB's answer key (question paper with answers)", fmt='mcq', slug='dsssb-accountant-2023-question-paper-with-answers',
        kwname='DSSSB Accountant 2023', hi_paper='लेखाकार', blurb=DSB_BLURB_A, mins=120),
+  dict(id='jlwi23', file='dsssb-junior-labour-welfare-inspector-2023-paper.txt', year=2023, stage='Written', short='Junior Labour Welfare Inspector 2023 · 19 November',
+       title='DSSSB Junior Labour Welfare Inspector Exam 2023 (19 November) Question Paper', notif='DSSSB Post Code 15/22',
+       held='19 November 2023', key="DSSSB's answer key (question paper with answers)", fmt='mcq', slug='dsssb-junior-labour-welfare-inspector-2023-question-paper-with-answers',
+       kwname='DSSSB Junior Labour Welfare Inspector 2023', hi_paper='कनिष्ठ श्रम कल्याण निरीक्षक', blurb=DSB_BLURB_A, mins=120),
   dict(id='j22', file='dsssb-je-electrical-2022-paper.txt', year=2022, stage='Written', short='JE (Electrical) 2022 · 22 June',
        title='DSSSB Junior Engineer (Electrical) / Section Officer Exam 2022 (22 June, Shift 1) Question Paper', notif='DSSSB Post Code 802/2022 · Shift 1',
        held='22 June 2022', key="DSSSB's answer key (question paper with answers)", fmt='mcq', slug='dsssb-je-electrical-2022-question-paper-with-answers',
@@ -3200,6 +3222,9 @@ RRBD_PAPERS = [
   _rrbd('f09s3', 9, 'February', 2026, 3, '4:30 PM', 'rrb-group-d-2026-02-09-shift-3.txt'),
   _rrbd('f06s1', 6, 'February', 2026, 1, '9:00 AM', 'rrb-group-d-2026-02-06-shift-1.txt'),   # 22 Dec 2026 (ChatGPT traffic)
   _rrbd('f06s2', 6, 'February', 2026, 2, '12:45 PM', 'rrb-group-d-2026-02-06-shift-2.txt'),
+  _rrbd('f05s1', 5, 'February', 2026, 1, '9:00 AM', 'rrb-group-d-2026-02-05-shift-1.txt'),
+  _rrbd('f05s2', 5, 'February', 2026, 2, '12:45 PM', 'rrb-group-d-2026-02-05-shift-2.txt'),
+  _rrbd('f05s3', 5, 'February', 2026, 3, '4:30 PM', 'rrb-group-d-2026-02-05-shift-3.txt'),
   _rrbd('n27s1', 27, 'November', 2025, 1, '9:00 AM', 'rrb-group-d-2025-11-27-shift-1.txt'),
   _rrbd('n27s2', 27, 'November', 2025, 2, '12:45 PM', 'rrb-group-d-2025-11-27-shift-2.txt'),
   _rrbd('n27s3', 27, 'November', 2025, 3, '4:30 PM', 'rrb-group-d-2025-11-27-shift-3.txt'),
@@ -5294,14 +5319,14 @@ def exam_confs():
       dict(id='upsc-capf', dir='upsc-capf', src='upsc-capf', key='upsc-capf', name='UPSC CAPF (AC)', short='CAPF (AC)', seo='UPSC CAPF AC',
            slugp='upsc-capf-ac', papers=CAPF_PAPERS, subjects=CAPF_SUBJECTS, faq=FAQ_CAPF, board='UPSC', l2=L2_HI, pb='/upsc-capf/',
            keyname="UPSC's answer keys", keyshort="UPSC's answer keys (2025: compiled from published keys)",
-           title='UPSC CAPF AC Previous Year Question Papers with Answers (2024–2026), English & Hindi | Learn with Anil',
+           title='UPSC CAPF AC Previous Year Question Papers with Answers (2020–2026), English & Hindi | Learn with Anil',
            h1='UPSC CAPF AC previous year question papers <em>with answers.</em>',
            aka='Also known as the CAPF Assistant Commandant (AC) exam. PYQs of Paper 1 (General Ability and Intelligence), subject-wise, with the answer key.',
            l2line='यूपीएससी सीएपीएफ असिस्टेंट कमांडेंट के पिछले वर्षों के प्रश्न पत्र, उत्तर कुंजी सहित — हिंदी और अंग्रेज़ी में; सभी परीक्षाओं के लिए एक ₹149 ऑल-इन-वन पास।',
            desc=lambda t: (f"UPSC CAPF AC (Assistant Commandant) previous year question papers: Paper 1 General Ability and Intelligence "
                            f"2026, 2025 and 2024 with answer keys and explanations. {t:,} questions in English and Hindi; "
                            f"subject-wise practice and timed mock tests with the ₹149 All-in-One Pass."),
-           eyebrow='UPSC CAPF (Assistant Commandants) · Paper I · 2024–2026',
+           eyebrow='UPSC CAPF (Assistant Commandants) · Paper I · 2020–2026',
            papers_note="2026: UPSC's provisional answer key, published three days after the exam; the final key may differ for a few questions. 2025: UPSC's key could not be found, so the answers were compiled by Learn with Anil from three published keys and checked one by one. 2024: UPSC's official answer key (Series A). Questions UPSC dropped are left out. Every question is in English and Hindi, as printed in the booklet."),
       dict(id='upsc-cds', dir='upsc-cds', src='upsc-cds', key='upsc-cds', name='UPSC CDS', short='CDS', seo='UPSC CDS',
            slugp='upsc-cds', papers=CDS_PAPERS, subjects=CDS_SUBJECTS, faq=FAQ_CDS, board='UPSC', l2=L2_HI, pb='/upsc-cds/',
@@ -6206,10 +6231,10 @@ def exam_confs():
            h1='KPSC KAS previous year question papers <em>with answers.</em>',
            aka=('Also known as the KAS exam: the Karnataka Public Service Commission\'s Gazetted Probationers (Group A & B) competitive examination for the Karnataka '
                 'Administrative Service, DySP, Commercial Tax and other Group A and B posts. Prelims Paper-I and Paper-II of 15 November 2026, of the '
-                're-examination of 29 December 2024, of 20 August 2017 and of 19 April 2015.'),
+                're-examination of 29 December 2024, of 24 August 2020, of 20 August 2017 and of 19 April 2015.'),
            aka_short='Karnataka Administrative Service: Gazetted Probationers (Group A & B)',
-           l2line='ಕೆಪಿಎಸ್‌ಸಿ ಗೆಜೆಟೆಡ್ ಪ್ರೊಬೇಷನರ್ಸ್ (ಗ್ರೂಪ್ ಎ ಮತ್ತು ಬಿ) ಕೆಎಎಸ್ ಪೂರ್ವಭಾವಿ ಪರೀಕ್ಷೆಯ ಹಿಂದಿನ ವರ್ಷದ ಪ್ರಶ್ನೆಪತ್ರಿಕೆಗಳು — 2026 (15 ನವೆಂಬರ್), 2024ರ ಮರು ಪರೀಕ್ಷೆ (29 ಡಿಸೆಂಬರ್), 2017 ಮತ್ತು 2015 ಪತ್ರಿಕೆ-1, ಪತ್ರಿಕೆ-2, ಉತ್ತರಗಳೊಂದಿಗೆ; ಕನ್ನಡ ಮತ್ತು ಇಂಗ್ಲಿಷ್‌ನಲ್ಲಿ ವಿವರಣೆಗಳು; ಎಲ್ಲಾ ಪರೀಕ್ಷೆಗಳಿಗೆ ಒಂದೇ ₹149 ಆಲ್-ಇನ್-ಒನ್ ಪಾಸ್.',
-           desc=lambda t: (f"KPSC KAS previous year question papers with answers: Gazetted Probationers Prelims 2026, the 2024 re-exam, 2017 (with KPSC's keys) "
+           l2line='ಕೆಪಿಎಸ್‌ಸಿ ಗೆಜೆಟೆಡ್ ಪ್ರೊಬೇಷನರ್ಸ್ (ಗ್ರೂಪ್ ಎ ಮತ್ತು ಬಿ) ಕೆಎಎಸ್ ಪೂರ್ವಭಾವಿ ಪರೀಕ್ಷೆಯ ಹಿಂದಿನ ವರ್ಷದ ಪ್ರಶ್ನೆಪತ್ರಿಕೆಗಳು — 2026 (15 ನವೆಂಬರ್), 2024ರ ಮರು ಪರೀಕ್ಷೆ (29 ಡಿಸೆಂಬರ್), 2020, 2017 ಮತ್ತು 2015 ಪತ್ರಿಕೆ-1, ಪತ್ರಿಕೆ-2, ಉತ್ತರಗಳೊಂದಿಗೆ; ಕನ್ನಡ ಮತ್ತು ಇಂಗ್ಲಿಷ್‌ನಲ್ಲಿ ವಿವರಣೆಗಳು; ಎಲ್ಲಾ ಪರೀಕ್ಷೆಗಳಿಗೆ ಒಂದೇ ₹149 ಆಲ್-ಇನ್-ಒನ್ ಪಾಸ್.',
+           desc=lambda t: (f"KPSC KAS previous year question papers with answers: Gazetted Probationers Prelims 2026, the 2024 re-exam, 2020 and 2017 (with KPSC's keys) "
                            f"and 2015, Paper-I and Paper-II. {t:,} questions in Kannada and English with explanations; subject-wise practice "
                            f"and 2-hour timed mock tests with the ₹149 All-in-One Pass."),
            eyebrow='KPSC · Gazetted Probationers (Group A &amp; B) · Prelims 2015–2026',
@@ -6217,7 +6242,7 @@ def exam_confs():
                         "Paper-I series H, 2026 Paper-II series N, and the December 2024 Paper-I series B and Paper-II series P, with the answers from KPSC's key "
                         "for that series. Every question is printed in Kannada and English, and both are shown here (for 2026 Paper-I only the Kannada pages "
                         "were scanned, so its English text was checked against the Kannada). Questions KPSC deleted (grace marks) are left out; where KPSC "
-                        "accepted more than one option, all of them are marked correct. The 2017 papers (20 August 2017, series A) follow KPSC's key chart with the eight changes "
+                        "accepted more than one option, all of them are marked correct. The papers of 24 August 2020 (series A) follow KPSC's key charts with the changes of its revised key of 19 September 2020, and the 2017 papers (20 August 2017, series A) follow KPSC's key chart with the eight changes "
                         "of its revised key. KPSC's key for the papers of 19 April 2015 could not be obtained: those answers are worked out by Learn with Anil and checked a second "
                         "time, doubtful ones are marked, and Q89 of Paper-II is left out because no source settles it. Reading passages of 2017 and 2015 are not reproduced.")),
       dict(id='mpsc-group-c', dir='mpsc-group-c', src='mpsc-group-c', key='mh-gc', name='MPSC Group C', short='MPSC Group C', seo='MPSC Group C',
@@ -8234,7 +8259,7 @@ def FAQ_ESE(total, npapers):
 def FAQ_CAPF(total, npapers):
     return [
       ('Where can I get UPSC CAPF AC previous year question papers with answers?',
-       f'This page has {total} questions from {npapers} UPSC CAPF (Assistant Commandants) Paper I papers, General Ability and Intelligence (2024, 2025 and 2026), in English and Hindi as printed in the official question booklets. Every question has a short explanation. You can practise each paper as a quiz or a timed test, with answers and explanations with one ₹149 All-in-One Pass for every exam.'),
+       f'This page has {total} questions from {npapers} UPSC CAPF (Assistant Commandants) Paper I papers, General Ability and Intelligence (2020 to 2026), in English and Hindi as printed in the official question booklets. Every question has a short explanation. You can practise each paper as a quiz or a timed test, with answers and explanations with one ₹149 All-in-One Pass for every exam.'),
       ('What does it cost, and what does the ₹149 All-in-One Pass cover?',
        'One plan: the ₹149 All-in-One Pass, for 12 months. It opens everything on the website: every previous paper of every exam, including exams added later, with answers, explanations, quizzes, timed tests and all study tools, plus every mock test series (Mission Khaki, Mission CGL, Bahubali and the ones still to come) and the study books. Without a plan you can see the question of the day, the correct answer to every question on the paper pages, and the explanations of the first 10 questions of each paper.'),
       ('Where is the CAPF AC 2026 answer key?',
