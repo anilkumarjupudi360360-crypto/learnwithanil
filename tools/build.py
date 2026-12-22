@@ -3176,7 +3176,7 @@ def mts_text():
 
 # ---------- SSC CHSL (Combined Higher Secondary Level, 10+2): Tier-I 2025 shift papers from SSC's own response sheets ----------
 # Anil, 16 Nov 2026: "SSC CHSL: Tier-1 runs 30 Nov – 31 Dec ... carry on". Sources: candidates' response sheets of CHSL 2025 Tier-I at the answer-key stage
-# (13, 18 and 25 November via Prepp's CDN, 14 November via PW's Drive), answer = the option SSC marked correct (green, or yellow where the candidate missed it).
+# (13, 18 and 25 November via Prepp's CDN, 14 and 15 November via PW's Drive; 15 November Shift 3's sheet shows no correct option for Q1, which is left out), answer = the option SSC marked correct (green, or yellow where the candidate missed it).
 # The sheets print Parts B-D in English and Hindi (SSC's own Hindi); Part A English only. Work files (container only): /home/claude/chsl.
 CHSL_BLURB = ('Tier-I: English Language, General Intelligence, Quantitative Aptitude and General Awareness, 25 questions each: 100 questions, 200 marks, '
               '60 minutes, 0.5 mark cut for a wrong answer. In the 2026 cycle each section has its own 15-minute timer. Tier-I shortlists for Tier-II.')
@@ -3190,6 +3190,8 @@ def _chsl(pid, day, shift, time_, file_):
 CHSL_PAPERS = [
   _chsl('n13s2', '13 November', 2, '1:30 PM', 'chsl-2025-13nov-shift2.txt'),
   _chsl('n14s3', '14 November', 3, '5:00 PM', 'chsl-2025-14nov-shift3.txt'),
+  _chsl('n15s1', '15 November', 1, '10:00 AM', 'chsl-2025-15nov-shift1.txt'),
+  _chsl('n15s3', '15 November', 3, '5:00 PM', 'chsl-2025-15nov-shift3.txt'),
   _chsl('n18s1', '18 November', 1, '10:00 AM', 'chsl-2025-18nov-shift1.txt'),
   _chsl('n25s3', '25 November', 3, '5:00 PM', 'chsl-2025-25nov-shift3.txt'),
 ]
