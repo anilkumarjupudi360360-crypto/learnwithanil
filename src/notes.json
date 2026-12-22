@@ -2301,5 +2301,50 @@
    "notes-watciv-en-p2.jpg"
   ],
   "free": "/LearnWithAnil-APPSC-AEE-Paper-3-Civil-Water-Resources-Environmental-Construction-Free-Sample.pdf"
+ },
+ {
+  "id": "kaosoil-en",
+  "lang": "en",
+  "vol": null,
+  "medium": "English Medium",
+  "medium_en": "English Medium",
+  "price": 45,
+  "buy": "",
+  "exams": [
+   "kea-ao-aao"
+  ],
+  "series": "KEA AO & AAO · Paper 2 (Specific Paper) · Soil Science",
+  "subject": "Soil Science & Agricultural Chemistry",
+  "title": "Soil Science & Agricultural Chemistry for KEA AO & AAO",
+  "title_en": "Soil Science & Agricultural Chemistry for KEA AO & AAO",
+  "subtitle": "The whole Soil Science and Agricultural Chemistry unit of the KEA AO/AAO syllabus in 12 chapters: minerals and weathering, soil formation, physical properties, soil water, survey and taxonomy with the soils of Karnataka, colloids and ion exchange, organic matter and biofertilisers, problem soils and irrigation water, manures, fertilisers and the FCO, agrochemicals and the Insecticides Act, and plant nutrients with soil testing, DRIS and STCR; with fact tables, 48 soil science questions from the KEA and Karnataka agriculture papers with the official answer explained, and 120 practice MCQs",
+  "product": "Soil Science & Agricultural Chemistry for KEA AO & AAO, 2026-27 (English Medium)",
+  "product_en": "Soil Science & Agricultural Chemistry for KEA AO & AAO, 2026-27 (English Medium)",
+  "pages": 65,
+  "chapters": [
+   "Soil, Earth's Crust, Minerals, Rocks and Weathering",
+   "Soil Formation: Factors, Processes and the Soil Profile",
+   "Soil Physical Properties: Texture, Structure, Density, Pores, Colour, Consistency",
+   "Soil Water, Soil Air and Soil Temperature",
+   "Soil Survey, Soil Taxonomy, Soils of Karnataka and India, and Soil Conservation",
+   "Soil Chemistry: Colloids, Clay Minerals, Charges and Ion Exchange",
+   "Soil Organic Matter, Humus, C:N Ratio, Soil Organisms and Biofertilisers",
+   "Problem Soils, Irrigation Water Quality and Chemistry of Submerged Soils",
+   "Manures: FYM, Compost, Vermicompost, Green Manures, Oil Cakes and Sewage",
+   "Fertilisers: Kinds, Manufacture, Reactions in Soil, Use Efficiency and the FCO",
+   "Agrochemicals: Insecticides, Fungicides, Herbicides, Other Pesticides and the Insecticides Act",
+   "Plant Nutrients, Deficiency Symptoms and Soil Fertility Evaluation"
+  ],
+  "pyqs": 48,
+  "syllabus": "KEA Agriculture Officer & Assistant Agriculture Officer · Paper 2 Specific Paper, Soil Science and Agricultural Chemistry unit",
+  "badge": "KEA AO & AAO",
+  "subject_label": "Soil Science & Agricultural Chemistry",
+  "chapters_label": "12 chapters · fact tables and exam traps · 48 KEA and Karnataka agriculture questions with the official answer explained · 120 practice MCQs",
+  "cover": "notes-kaosoil-en-cover.jpg",
+  "samples": [
+   "notes-kaosoil-en-p1.jpg",
+   "notes-kaosoil-en-p2.jpg"
+  ],
+  "free": "/LearnWithAnil-KEA-AO-AAO-Soil-Science-Agricultural-Chemistry-Free-Sample.pdf"
  }
 ]

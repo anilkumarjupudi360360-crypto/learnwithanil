@@ -38,6 +38,7 @@ EXAM_HOME_TITLES = {
     'ibps-rrb': 'IBPS RRB Clerk Mock Test 2026 – Prelims Mocks, English & Hindi',
     'ibps-so': 'IBPS SO Mock Test 2026 – Prelims Mocks, English & Hindi',
     'jkssb-je-civil': 'JKSSB JE Civil Previous Year Question Papers with Answers',
+    'jkssb-junior-assistant': 'JKSSB Junior Assistant Previous Year Question Paper with Answers',
     'karnataka-cst': 'Karnataka CST Previous Year Questions with Answers',
     'kea-ao-aao': 'KEA AO & AAO Previous Year Questions with Answers',
     'karnataka-fda-sda': 'KEA FDA SDA Previous Year Question Papers with Answers',
