@@ -2173,5 +2173,133 @@
    "appsc-aee"
   ],
   "free": "/LearnWithAnil-APPSC-AEE-Paper-2-SOM-Mechanics-Fluid-Mechanics-Free-Sample.pdf"
+ },
+ {
+  "id": "strciv-en",
+  "lang": "en",
+  "vol": null,
+  "medium": "English Medium",
+  "medium_en": "English Medium",
+  "price": 45,
+  "buy": "",
+  "exams": [
+   "appsc-aee"
+  ],
+  "series": "APPSC AEE · Paper III Civil · Book 1 of 3",
+  "subject": "Structural Analysis, RCC, Prestressed & Steel Structures",
+  "title": "Structural Analysis, RCC, Prestressed & Steel Structures for APPSC AEE Paper III (Civil)",
+  "title_en": "Structural Analysis, RCC, Prestressed & Steel Structures for APPSC AEE Paper III (Civil)",
+  "subtitle": "Book 1 of the Paper III Civil set, explained topic by topic in 9 chapters: determinacy, energy methods and influence lines; indeterminate structures, matrix and plastic analysis; trusses, arches and cables; RCC fundamentals, beams, slabs, columns and footings (IS 456); prestressed concrete (IS 1343); steel connections and members (IS 800); with code tables, 53 solved numericals, 61 APPSC AEE 2023 and 2026 Paper III questions with the final key and 90 practice MCQs",
+  "product": "Structural Analysis, RCC, Prestressed & Steel Structures for APPSC AEE Paper III Civil, 2026-27 (English Medium)",
+  "pages": 44,
+  "chapters": [
+   "Determinacy, Energy Methods and Influence Lines",
+   "Indeterminate Structures: Classical, Matrix and Plastic Methods",
+   "Trusses, Arches and Cables",
+   "RCC Fundamentals: Materials, IS 456 and Design Philosophies",
+   "RCC Beams: Flexure, Shear, Bond and Serviceability",
+   "RCC Slabs, Columns, Footings and Other Members",
+   "Prestressed Concrete",
+   "Steel Structures: Materials, Bolted and Welded Connections",
+   "Steel Members: Tension, Compression, Beams and Plate Girders"
+  ],
+  "pyqs": 61,
+  "syllabus": "APPSC Assistant Executive Engineer · Paper III Civil Engineering (150 questions, English only)",
+  "badge": "APPSC AEE",
+  "subject_label": "Structural Analysis, RCC, Prestressed & Steel Structures",
+  "chapters_label": "9 chapters · every topic explained, then IS code tables · 53 solved numericals · 61 APPSC AEE Paper III questions with the final key · 90 practice MCQs",
+  "product_en": "Structural Analysis, RCC, Prestressed & Steel Structures for APPSC AEE Paper III Civil, 2026-27 (English Medium)",
+  "cover": "notes-strciv-en-cover.jpg",
+  "samples": [
+   "notes-strciv-en-p1.jpg",
+   "notes-strciv-en-p2.jpg"
+  ],
+  "free": "/LearnWithAnil-APPSC-AEE-Paper-3-Civil-Structures-RCC-Steel-Free-Sample.pdf"
+ },
+ {
+  "id": "geociv-en",
+  "lang": "en",
+  "vol": null,
+  "medium": "English Medium",
+  "medium_en": "English Medium",
+  "price": 45,
+  "buy": "",
+  "exams": [
+   "appsc-aee"
+  ],
+  "series": "APPSC AEE · Paper III Civil · Book 2 of 3",
+  "subject": "Geotechnical Engineering, Transportation Engineering & Surveying",
+  "title": "Geotechnical Engineering, Transportation Engineering & Surveying for APPSC AEE Paper III (Civil)",
+  "title_en": "Geotechnical Engineering, Transportation Engineering & Surveying for APPSC AEE Paper III (Civil)",
+  "subtitle": "Book 2 of the Paper III Civil set, explained topic by topic in 9 chapters: soil properties and classification; permeability, seepage and effective stress; compaction and consolidation; shear strength and earth pressure; foundations and slope stability; highway planning and geometric design; traffic engineering; pavements, railways, airports and bridges (IRC values); and surveying; with 60 solved numericals, 57 APPSC AEE 2023 and 2026 Paper III questions with the final key and 90 practice MCQs",
+  "product": "Geotechnical Engineering, Transportation Engineering & Surveying for APPSC AEE Paper III Civil, 2026-27 (English Medium)",
+  "pages": 46,
+  "chapters": [
+   "Soil Properties, Phase Relations and Classification",
+   "Permeability, Seepage and Effective Stress",
+   "Compaction and Consolidation",
+   "Shear Strength and Earth Pressure",
+   "Foundations and Slope Stability",
+   "Highway Planning and Geometric Design",
+   "Traffic Engineering",
+   "Pavements, Railways, Airports and Bridges",
+   "Surveying: Chain, Compass, Levelling, Theodolite, Curves, Modern Methods"
+  ],
+  "pyqs": 57,
+  "syllabus": "APPSC Assistant Executive Engineer · Paper III Civil Engineering (150 questions, English only)",
+  "badge": "APPSC AEE",
+  "subject_label": "Geotechnical Engineering, Transportation Engineering & Surveying",
+  "chapters_label": "9 chapters · every topic explained, then IS and IRC tables · 60 solved numericals · 57 APPSC AEE Paper III questions with the final key · 90 practice MCQs",
+  "product_en": "Geotechnical Engineering, Transportation Engineering & Surveying for APPSC AEE Paper III Civil, 2026-27 (English Medium)",
+  "cover": "notes-geociv-en-cover.jpg",
+  "samples": [
+   "notes-geociv-en-p1.jpg",
+   "notes-geociv-en-p2.jpg"
+  ],
+  "free": "/LearnWithAnil-APPSC-AEE-Paper-3-Civil-Geotechnical-Transportation-Surveying-Free-Sample.pdf"
+ },
+ {
+  "id": "watciv-en",
+  "lang": "en",
+  "vol": null,
+  "medium": "English Medium",
+  "medium_en": "English Medium",
+  "price": 45,
+  "buy": "",
+  "exams": [
+   "appsc-aee"
+  ],
+  "series": "APPSC AEE · Paper III Civil · Book 3 of 3",
+  "subject": "Water Resources, Environmental Engineering & Construction",
+  "title": "Water Resources, Environmental Engineering & Construction for APPSC AEE Paper III (Civil)",
+  "title_en": "Water Resources, Environmental Engineering & Construction for APPSC AEE Paper III (Civil)",
+  "subtitle": "Book 3 of the Paper III Civil set, explained topic by topic in 11 chapters: hydrology; irrigation; dams, weirs and hydraulic structures; open-channel flow; water supply and treatment; wastewater; air, noise and solid waste; building materials; concrete technology; building construction and estimating; and construction planning and management; with 63 solved numericals, 104 APPSC AEE 2023 and 2026 Paper III questions with the final key and 110 practice MCQs",
+  "product": "Water Resources, Environmental Engineering & Construction for APPSC AEE Paper III Civil, 2026-27 (English Medium)",
+  "pages": 60,
+  "chapters": [
+   "Hydrology",
+   "Irrigation Engineering",
+   "Dams, Weirs and Hydraulic Structures",
+   "Open-Channel Flow",
+   "Water Supply and Treatment",
+   "Wastewater Collection and Treatment",
+   "Air Pollution, Noise and Solid Waste",
+   "Building Materials",
+   "Concrete Technology",
+   "Building Construction and Estimating",
+   "Construction Planning and Management"
+  ],
+  "pyqs": 104,
+  "syllabus": "APPSC Assistant Executive Engineer · Paper III Civil Engineering (150 questions, English only)",
+  "badge": "APPSC AEE",
+  "subject_label": "Water Resources, Environmental Engineering & Construction",
+  "chapters_label": "11 chapters · every topic explained, then IS and CPHEEO tables · 63 solved numericals · 104 APPSC AEE Paper III questions with the final key · 110 practice MCQs",
+  "product_en": "Water Resources, Environmental Engineering & Construction for APPSC AEE Paper III Civil, 2026-27 (English Medium)",
+  "cover": "notes-watciv-en-cover.jpg",
+  "samples": [
+   "notes-watciv-en-p1.jpg",
+   "notes-watciv-en-p2.jpg"
+  ],
+  "free": "/LearnWithAnil-APPSC-AEE-Paper-3-Civil-Water-Resources-Environmental-Construction-Free-Sample.pdf"
  }
 ]

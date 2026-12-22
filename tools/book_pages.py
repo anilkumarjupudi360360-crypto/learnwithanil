@@ -36,6 +36,9 @@ SLUGS = {
     'eoca-en': 'current-affairs-2026-appsc-eo-grade-3-book',   # 20 Dec 2026
     'frogf-en': 'indian-forestry-short-notes-appsc-fro-general-forestry-book',   # 22 Dec 2026
     'aeesfm-en': 'som-engineering-mechanics-fluid-mechanics-appsc-aee-paper-2-book',   # 22 Dec 2026
+    'strciv-en': 'structural-analysis-rcc-steel-appsc-aee-paper-3-civil-book',   # 22 Dec 2026
+    'geociv-en': 'geotechnical-transportation-surveying-appsc-aee-paper-3-civil-book',   # 22 Dec 2026
+    'watciv-en': 'water-resources-environmental-construction-appsc-aee-paper-3-civil-book',   # 22 Dec 2026
     'kaeco-en': 'karnataka-economy-panchayat-raj-kea-fda-sda-book',
     'kahis-en': 'karnataka-history-culture-geography-kea-fda-sda-book',
     'cst-en': 'computer-skill-test-practical-opsc-aso-odisha-book',

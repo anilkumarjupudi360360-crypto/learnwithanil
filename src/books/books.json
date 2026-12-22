@@ -243,5 +243,20 @@
   "file": "aeesfm-en-c30db3babb.bin",
   "bytes": 2181534,
   "pdf": "LearnWithAnil-APPSC-AEE-Paper-2-SOM-Engineering-Mechanics-Fluid-Mechanics-Short-Notes-2026-27.pdf"
+ },
+ "strciv-en": {
+  "file": "strciv-en-3e98462503.bin",
+  "bytes": 1549782,
+  "pdf": "LearnWithAnil-APPSC-AEE-Paper-3-Civil-Structures-RCC-Steel-Short-Notes-2026-27.pdf"
+ },
+ "geociv-en": {
+  "file": "geociv-en-5df10c3843.bin",
+  "bytes": 1580069,
+  "pdf": "LearnWithAnil-APPSC-AEE-Paper-3-Civil-Geotechnical-Transportation-Surveying-2026-27.pdf"
+ },
+ "watciv-en": {
+  "file": "watciv-en-c12e53bcc5.bin",
+  "bytes": 1823385,
+  "pdf": "LearnWithAnil-APPSC-AEE-Paper-3-Civil-Water-Resources-Environmental-Construction-2026-27.pdf"
  }
 }
