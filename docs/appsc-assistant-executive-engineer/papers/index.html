@@ -332,7 +332,7 @@ function passOK(kind){
 // PDF booklets, study books and other downloads (kept for ever) need the paid pass; invite free days open everything else
 const paidOK = ()=> !PAYC || !PAYC.on || (live((PASSES.all||{}).pyq) && !!(PASSES.all||{}).paid);
 const bonusOnly = ()=> !paidOK() && live((PASSES.all||{}).bonus);
-function needPaid(){ if(paidOK()) return false; if(bonusOnly()) toast("PDF downloads need the ₹" + (PAYC ? PAYC.pyq.price : 149) + " All-in-One Pass. Your free days cover online practice and tests."); openPay("pyq"); return true; }
+function needPaid(){ if(paidOK()) return false; if(bonusOnly()) toast("PDF downloads need the " + priceTxt() + " All-in-One Pass. Your free days cover online practice and tests."); openPay("pyq"); return true; }
 /* Anil, 28 Oct 2026: TS Police papers are free to attempt (DATA.pay.freePyq): every paper, practice and the question bank, with
    the answers and the score. Explanations (sealed, see exLoad), mocks from Mock 2, PDFs and the study tools stay in the All-in-One Pass. */
 const FREEPYQ = !!(PAYC && PAYC.freePyq);
@@ -372,10 +372,10 @@ function twaPass(){   // the app's "pass needed" window: no price, no buy, no po
 const pyqOpen = ids=> passOK("pyq") || (FREEPYQ && (!FREEP || !ids || ids.every(qFree)));   // ids: the questions to open (none: the exam as a whole)
 function upsellCard(){   // after a free test: the All-in-One Pass for the explanations and the mocks
   if(TWA || !FREEPYQ || passOK("pyq") || !PAYC || !PAYC.on) return "";
-  const price = PAYC.pyq.price;
+  const price = priceTxt();
   return `<section class="card pad" style="background:var(--good-soft,#E8F6EE);border-color:var(--good,#0E7A43)"><h2 style="font-size:18px;font-weight:800;margin:0 0 6px">Want the explanations and full mock tests?</h2>
-    <p style="margin:0 0 10px">This paper was free. The ₹${price} All-in-One Pass adds ${FREEP ? "the " + PAPERS.filter(p=>!FREEP.has(p.id)).map(p=>esc(p.short)).join(" and ") + " papers, " : ""}the explanation for every question in English and Telugu, the Mission Khaki mock tests, the PDF booklets and every other exam on the site, for 12 months.</p>
-    <button class="btn btn-primary" type="button" data-act="openpay" data-kind="pyq">Get the All-in-One Pass · ₹${price}</button></section>`;
+    <p style="margin:0 0 10px">This paper was free. The ${price} All-in-One Pass adds ${FREEP ? "the " + PAPERS.filter(p=>!FREEP.has(p.id)).map(p=>esc(p.short)).join(" and ") + " papers, " : ""}the explanation for every question in English and Telugu, the Mission Khaki mock tests, the PDF booklets and every other exam on the site, for 12 months.</p>
+    <button class="btn btn-primary" type="button" data-act="openpay" data-kind="pyq">Get the All-in-One Pass · ${price}</button></section>`;
 }
 function setPasses(p){   // from the payments script: {pyq, trial, paid, mock}
   p = p || {}; PASSES.all = {pyq: p.pyq||"", trial: p.trial||"", paid: !!p.paid, bonus: p.bonus||""}; PASSES[PAYC.exam] = {mock: p.mock||""}; savePasses(); markLocks(); navAcct();
@@ -434,17 +434,17 @@ function gateOK(v){ const g = GATE[v]; return !g || (g==="pyq" ? pyqOpen() : any
 function vLocked(v){
   // a registered phone whose pass is still being looked up (new phone, or bought on another device): don't flash the pay screen
   if(ST.phone && PAYC && PAYC.on && PAYC.api && !UI.passChecked) return `<div class="wrap view"><div class="boot chk" role="status"><span class="spin" aria-hidden="true"></span><span>Checking your All-in-One Pass…</span></div></div>`;
-  const pyq = GATE[v]==="pyq", price = PAYC ? PAYC.pyq.price : 149, a = PASSES.all || {};
+  const pyq = GATE[v]==="pyq", price = priceTxt(), a = PASSES.all || {};
   const name = {practice:"Topic-wise quiz", bank:"Question bank", mistakes:"My Mistakes", smart:"My Mistakes", bookmarks:"Bookmarks", heatmap:"Memory heatmap"}[v];
   const body = pyq
-    ? `The ${name.toLowerCase()} is part of the All-in-One Pass: every previous paper of every exam on Learn with Anil, with answers and explanations, practice quizzes, timed tests and all study tools. ₹${price} for 12 months.`
-    : `The ${name} comes with the All-in-One Pass: ₹${price} for 12 months, for everything on the site (every previous paper, every mock test series and the study books).`;
+    ? `The ${name.toLowerCase()} is part of the All-in-One Pass: every previous paper of every exam on Learn with Anil, with answers and explanations, practice quizzes, timed tests and all study tools. ${price} for 12 months.`
+    : `The ${name} comes with the All-in-One Pass: ${price} for 12 months, for everything on the site (every previous paper, every mock test series and the study books).`;
   if(TWA) return `<div class="wrap view">${REV.includes(v)? revTabs(v) : ""}${head("All-in-One Pass", esc(name), "")}${emptyHTML("Unlock " + esc(name),
       esc(`The ${name} is part of the All-in-One Pass. If your account has the pass, ${ST.name ? "check it below" : "log in with the same phone and email (or Google account)"} and it opens here at once.`),
       ST.name ? `<button class="btn btn-primary" type="button" data-act="paycheck">I have the pass · check</button>` : `<button class="btn btn-primary" type="button" data-act="twalogin">Log in</button>`)}</div>`;
   const trialLine = !ST.name ? " Register once with your phone number, then pay." : "";
   const btns = (!ST.name ? `<button class="btn btn-primary" type="button" data-act="unlockpyq">Register to get the All-in-One Pass</button>`
-                         : `<button class="btn btn-primary" type="button" data-act="openpay" data-kind="pyq">Get the All-in-One Pass · ₹${price}</button>`);
+                         : `<button class="btn btn-primary" type="button" data-act="openpay" data-kind="pyq">Get the All-in-One Pass · ${price}</button>`);
   return `<div class="wrap view">${REV.includes(v)? revTabs(v) : ""}${head(pyq ? "All-in-One Pass" : "Included with every plan", esc(name), "")}${emptyHTML("Unlock " + esc(name), esc(body + trialLine), btns)}</div>`;
 }
 async function payCall(body){
@@ -466,8 +466,14 @@ function mockKinds(m){   // "10 Tier-I + 3 Tier-II"
   const c = {}; m.mocks.forEach(x=>{ const k = x.name.replace(/\s*Mock\s*\d+$/,""); c[k] = (c[k]||0) + 1; });
   return Object.entries(c).filter(([k])=>k).map(([k,n])=>n+" "+k).join(" + ");   // "" when every mock is just "Mock N"
 }
+/* Anil, 22 Dec 2026: a student registered with a phone number outside India (+ and a country code) pays US$5, charged in
+   USD by Razorpay (PYQ_USD in the payments script); everyone else pays the rupee price. */
+const INTL_USD = 5;
+const isIntl = ()=> String(ST.phone||"").charAt(0)==="+";
+const priceTxt = ()=> isIntl() ? "US$" + INTL_USD : "₹" + (PAYC ? PAYC.pyq.price : 149);
+const rupeeTxt = t=> isIntl() ? String(t).split("₹" + (PAYC ? PAYC.pyq.price : 149)).join(priceTxt()) : t;
 function payInfo(kind){   // Anil, 26 Oct 2026: one ₹149 All-in-One Pass for everything; mock packs and the combo are no longer sold on their own
-  return {name: "All-in-One Pass · all exams", price: PAYC ? PAYC.pyq.price : 149, valid: "Valid for 12 months from the day you pay", btn: `Pay ₹${PAYC ? PAYC.pyq.price : 149} for all exams`,
+  return {name: "All-in-One Pass · all exams", price: priceTxt(), valid: "Valid for 12 months from the day you pay", btn: `Pay ${priceTxt()} for all exams`,
       what: [`One payment for the whole website: the previous papers of every exam on Learn with Anil (${PAYC.pyq.exams || "all exams"}) and every exam added later, not just ${DATA.examShort || "this exam"}.`,
              "Every answer and explanation, practice quizzes and timed tests, PYQ sectionals, topic-wise quizzes and My Mistakes practice",
              "Every mock test series on the site: Mission Khaki (TS SI and Constable), Mission CGL, the Bahubali Group-II Mains tests, and new series as they come",
@@ -499,17 +505,17 @@ function openPay(kind, note){
   if(!note && UI.justJoined && Date.now() - UI.justJoined < 30000) note = "joined";   // the first checkout after registering says so
   UI.justJoined = 0;
   const x = payInfo(kind), open = PAYC.on && PAYC.api, n = note && PAY_NOTE[note];
-  const how = "Pay by UPI, card or net banking on the secure payment page.";
+  const how = isIntl() ? "Pay by international card on the secure payment page (charged in US dollars)." : "Pay by UPI, card or net banking on the secure payment page.";
   let d = document.getElementById("payDlg");
   if(!d){ d = document.createElement("dialog"); d.id = "payDlg"; d.className = "pay-dlg"; document.body.appendChild(d); d.addEventListener("click", e=>{ if(e.target===d) d.close(); }); }
-  const buttons = `<div class="row"><button class="btn btn-primary" type="button" data-act="paybuy" data-kind="${kind}" autofocus>${esc(n && note!=="pending" && note!=="joined" ? "Try again · ₹"+x.price : x.btn)}</button><button class="btn btn-secondary" type="button" data-act="paycheck">I have paid · check</button><button class="btn btn-ghost" type="button" data-act="payclose">Close</button></div>`;
+  const buttons = `<div class="row"><button class="btn btn-primary" type="button" data-act="paybuy" data-kind="${kind}" autofocus>${esc(n && note!=="pending" && note!=="joined" ? "Try again · "+x.price : x.btn)}</button><button class="btn btn-secondary" type="button" data-act="paycheck">I have paid · check</button><button class="btn btn-ghost" type="button" data-act="payclose">Close</button></div>`;
   // with a note, the note and the buttons come first, so a phone shows both without scrolling
   d.innerHTML = open && n
-    ? `<div class="pay-in"><div class="pay-note ${n.cls}" role="alert"><b>${esc(n.title)}</b><span>${esc(n.body)}</span>${n.l2[L2.code] ? `<span lang="${L2.code}">${esc(n.l2[L2.code])}</span>` : ""}</div>
+    ? `<div class="pay-in"><div class="pay-note ${n.cls}" role="alert"><b>${esc(n.title)}</b><span>${esc(rupeeTxt(n.body))}</span>${n.l2[L2.code] ? `<span lang="${L2.code}">${esc(rupeeTxt(n.l2[L2.code]))}</span>` : ""}</div>
       ${buttons}<p class="small"><a href="${payHelpLink(kind)}" target="_blank" rel="noopener">Need help? Message us on WhatsApp →</a></p>
-      <h2>${esc(x.name)} · ₹${x.price}</h2><ul>${x.what.map(w=>`<li>${esc(w)}</li>`).join("")}</ul>
+      <h2>${esc(x.name)} · ${x.price}</h2><ul>${x.what.map(w=>`<li>${esc(w)}</li>`).join("")}</ul>
       <p class="small"><b>${esc(x.valid)}.</b> The pass is linked to your registered phone and email${ST.phone? " ("+esc(ST.phone)+")" : ""}. ${how}</p></div>`
-    : `<div class="pay-in"><h2>${esc(x.name)}</h2><div class="price">₹${x.price}</div>
+    : `<div class="pay-in"><h2>${esc(x.name)}</h2><div class="price">${x.price}</div>
     <ul>${x.what.map(w=>`<li>${esc(w)}</li>`).join("")}</ul>
     <p class="small"><b>${esc(x.valid)}.</b>${!ST.name ? " Register once with your phone number, then pay." : ""}</p>
     ${kind==="pyq" && PAYC.sample && PAYC.pages && PAYC.pages.pyq ? `<p class="small"><a href="${PAYC.pages.pyq}#free-sample">Not sure yet? Try ${PAYC.sample} free questions first →</a></p>` : ""}
@@ -894,7 +900,7 @@ function navAcct(){
   // Anil, 22 Nov 2026: no "👤 <name>" page link in the top bar. Anil, 6 Dec 2026 ("ok pls put it"): a student could not find
   // Log out, so a logged-in student sees "My account" there (no name); logged-out visitors see Login.
   const a = $("#navAcct"); if(a){ a.textContent = ST.name ? "My account" : "Login"; a.hidden = false; }
-  const s = $("#navSub"); if(s){ s.hidden = TWA || !(PAYC && PAYC.on) || paidOK(); s.textContent = "Subscribe ₹" + (PAYC ? PAYC.pyq.price : 149); }
+  const s = $("#navSub"); if(s){ s.hidden = TWA || !(PAYC && PAYC.on) || paidOK(); s.textContent = "Subscribe " + priceTxt(); }
 }
 const fmtDayY = d=> d ? new Date(d + "T12:00:00+05:30").toLocaleDateString(undefined, {day:"numeric", month:"long", year:"numeric"}) : "";
 async function loadMe(){
@@ -903,7 +909,7 @@ async function loadMe(){
   UI.meBusy = false; if(current==="account") render();
 }
 function vAccount(){
-  const price = PAYC ? PAYC.pyq.price : 149;
+  const price = priceTxt();
   if(!ST.name) return `<div class="wrap view">${head("My account", "Log in to Learn with Anil", "")}${gBlock()}
     <div class="card pad"><p style="margin:0 0 10px">${GID ? "No Google account? Register" : "Register"} once with your name, phone number and email${otpOn() ? ": we email you a 6-digit code to log you in" : ""}.</p><a class="btn ${GID ? "btn-secondary" : "btn-primary"}" href="/appsc-assistant-executive-engineer/join/">Register with phone &amp; email</a></div></div>`;
   if(ST.session && !UI.me && PAYC && PAYC.api) loadMe();
@@ -911,9 +917,9 @@ function vAccount(){
   const plan = !(PAYC && PAYC.on) ? "" : ok
     ? `<div class="card pad acct-plan ok"><p class="eyebrow">Your plan</p><h2>✓ All-in-One Pass · active</h2><p>Everything on Learn with Anil (every exam's previous papers with explanations, every mock test series and the study books) until <b>${esc(fmtDayY(pass.pyq))}</b>.</p></div>`
     : bonusOnly()
-    ? `<div class="card pad acct-plan ok"><p class="eyebrow">Your plan</p><h2>🎁 Free days from inviting friends</h2><p>Every previous paper of every exam with answers and explanations, practice and mock tests, until <b>${esc(fmtDayY(pass.bonus))}</b>. PDF downloads and the study books need the All-in-One Pass.</p><div class="row"><button class="btn btn-primary" type="button" data-act="openpay" data-kind="pyq">Get the All-in-One Pass · ₹${price} for 12 months</button></div></div>`
+    ? `<div class="card pad acct-plan ok"><p class="eyebrow">Your plan</p><h2>🎁 Free days from inviting friends</h2><p>Every previous paper of every exam with answers and explanations, practice and mock tests, until <b>${esc(fmtDayY(pass.bonus))}</b>. PDF downloads and the study books need the All-in-One Pass.</p><div class="row"><button class="btn btn-primary" type="button" data-act="openpay" data-kind="pyq">Get the All-in-One Pass · ${price} for 12 months</button></div></div>`
     : TWA ? `<div class="card pad acct-plan"><p class="eyebrow">Your plan</p><h2>No active pass on this account</h2><p>The All-in-One Pass opens every previous paper of every exam with explanations, every mock test series and the study books. If you have it on another phone number or email, log in with that account.</p><div class="row"><button class="btn btn-secondary" type="button" data-act="paycheck">Check again</button></div></div>`
-    : `<div class="card pad acct-plan"><p class="eyebrow">Your plan</p><h2>No active pass</h2><p>The All-in-One Pass opens everything on the site for 12 months: every previous paper of every exam with explanations, every mock test series and the study books.</p><div class="row"><button class="btn btn-primary" type="button" data-act="openpay" data-kind="pyq">Subscribe · ₹${price} for 12 months</button></div></div>`;
+    : `<div class="card pad acct-plan"><p class="eyebrow">Your plan</p><h2>No active pass</h2><p>The All-in-One Pass opens everything on the site for 12 months: every previous paper of every exam with explanations, every mock test series and the study books.</p><div class="row"><button class="btn btn-primary" type="button" data-act="openpay" data-kind="pyq">Subscribe · ${price} for 12 months</button></div></div>`;
   const claim = PAYC && PAYC.on && PAYC.api ? `<form class="card pad" id="claimForm" novalidate><h2 class="acct-h">Paid already but still locked?</h2>
     <p class="muted" style="margin:0 0 10px">Enter the payment ID or order ID from your payment SMS or email (it starts with MOJO or LWA). It is linked to this number at once, even if you paid with another number.</p>
     <div class="row"><input name="payment" maxlength="40" placeholder="MOJO… or LWA…" autocapitalize="characters" style="max-width:260px"><button class="btn btn-secondary" type="submit">Link my payment</button></div><p class="err" id="claimErr" role="alert" hidden></p></form>` : "";
@@ -921,7 +927,7 @@ function vAccount(){
   const devs = ST.session
     ? `<div class="card pad"><h2 class="acct-h">Logged-in devices <span class="muted" style="font-weight:500">(up to 3)</span></h2>${me ? `<ul class="devs">${(me.devices||[]).map(d=>`<li><span><b>${esc(d.name)}</b>${d.current ? ' <span class="pill blue">This device</span>' : ""}<br><span class="muted">Since ${esc(d.since)}${d.seen ? " · last used " + esc(d.seen) : ""}</span></span>${d.current ? "" : `<button class="btn btn-ghost btn-sm" type="button" data-act="logoutdev" data-id="${esc(d.id)}">Log out</button>`}</li>`).join("")}</ul>` : `<p class="muted" style="margin:0">Loading…</p>`}</div>`
     : gBlock("Link your Google account once: your marks, test results with their analysis, My Mistakes and progress then show on every phone, laptop and the app where you log in with it. You also log in on a new phone with one tap, stay logged in for 12 months, and can see and remove your devices here.");
-  const pays = me && (me.payments||[]).length ? `<div class="card pad"><h2 class="acct-h">Payments</h2><ul class="devs">${me.payments.map(x=>`<li><span><b>${esc(x.what)}</b> · ${esc(x.on)}${x.amount ? " · ₹" + esc(String(x.amount)) : ""}<br><span class="muted">${esc(x.id)} · valid till ${esc(fmtDayY(x.until))}</span></span></li>`).join("")}</ul></div>` : "";
+  const pays = me && (me.payments||[]).length ? `<div class="card pad"><h2 class="acct-h">Payments</h2><ul class="devs">${me.payments.map(x=>`<li><span><b>${esc(x.what)}</b> · ${esc(x.on)}${x.amount ? " · " + (/^US\$/.test(String(x.amount)) ? "" : "₹") + esc(String(x.amount)) : ""}<br><span class="muted">${esc(x.id)} · valid till ${esc(fmtDayY(x.until))}</span></span></li>`).join("")}</ul></div>` : "";
   return `<div class="wrap view">${head("My account", esc(ST.name), "")}
     <div class="card pad acct"><p style="margin:0 0 8px"><b>${esc(ST.name)}</b><br>📱 ${esc(ST.phone||"")}<br>✉️ ${esc(ST.email||"")}${ST.district ? `<br>📍 ${esc(ST.district)}` : ""}</p>
       <p class="muted" style="margin:0 0 10px">${ST.session ? (ST.lm==="email" ? "Logged in with your email" : "Logged in with Google") + " · you stay logged in on this device for 12 months." : "Registered on this device with phone and email. Your marks and progress are kept on this device only."}</p>
@@ -1162,7 +1168,7 @@ function whyBox(w, wt, l){   // the explanation in the reader's language, with t
 function whyHTML(q){
   if(!q.w && q.wx){   // a paid explanation that is not loaded yet (see exLoad)
     const ok = passOK("pyq"); if(ok) exLoad();
-    const msg = !ok ? `The explanation comes with the ₹${PAYC ? PAYC.pyq.price : 149} All-in-One Pass.` : EXS===3 ? "Could not load the explanation. Check your connection and open this question again." : "Loading the explanation…";
+    const msg = !ok ? `The explanation comes with the ${priceTxt()} All-in-One Pass.` : EXS===3 ? "Could not load the explanation. Check your connection and open this question again." : "Loading the explanation…";
     return `<div class="why"><h4>Explanation</h4><p class="muted">${esc(msg)}</p></div>` + videoBtn(q);
   }
   return whyBox(q.w, q.wt, P.lang===L2.code ? L2.code : "en") + videoBtn(q);
@@ -1183,7 +1189,7 @@ function reviewCard(q, n, opts={}){
   const body = mcq ? optsStatic(q, chosen, reveal) : "";
   const ansBlock = hideAnswer
     ? (pyqOpen([q.id]) ? `<details class="ans"><summary>Show answer &amp; explanation</summary>${answerBox(q)}${whyHTML(q)}</details>`
-       : `<p class="muted" style="margin-top:10px">Answer &amp; explanation: <button class="btn btn-secondary btn-sm" type="button" data-act="unlockpyq">Unlock with the All-in-One Pass: ₹${PAYC ? PAYC.pyq.price : 149} for all exams</button></p>`)
+       : `<p class="muted" style="margin-top:10px">Answer &amp; explanation: <button class="btn btn-secondary btn-sm" type="button" data-act="unlockpyq">Unlock with the All-in-One Pass: ${priceTxt()} for all exams</button></p>`)
     : (mcq ? "" : answerBox(q)) + whyHTML(q);
   return `<article class="card qcard">
     <div class="qhead"><div class="qmeta">${n!=null?`<span class="qnum">Q${n}</span>`:""}${tags(q)}</div><div class="qacts">${chalBtn(q)}${bmBtn(q.id)}</div></div>
@@ -1708,7 +1714,7 @@ function vPapers(){
   };
   return `<div class="wrap view">
     ${head("Previous papers", esc(DATA.examSeo||DATA.exam||"APPSC Group-II")+" previous year question papers", esc(DATA.papersNote||""))}
-    ${PAPERS.some(p=>p.bk) ? `<p class="card" style="padding:12px 14px;background:var(--good-soft,#E8F6EE)"><b>📄 Every paper as a PDF:</b> ${PAPERS.every(p=>!p.bk||p.bk.orig) ? (PAPERS.some(p=>p.bk&&p.bk.orig===2) ? "the original question paper, as printed, with the official answers marked on it" : "the original question booklet, as printed, with the official answer key at the end") : PAPERS.some(p=>p.bk&&p.bk.orig) ? "the original question booklet with its answer key, or an exam-booklet style PDF with the answer key and explanations where the original is not available" : "exam-booklet style with the official answer key and explanations"}.${PAPERS.some(p=>(DATA.pdfs||{})[p.id+"-ex"]) ? " Every original booklet also has an <b>Answers &amp; explanations</b> PDF: each question with its answer and explanation." : ""} Tap <b>Download PDF</b> under any paper${passOK("pyq") ? "." : " (with the ₹" + (PAYC ? PAYC.pyq.price : 149) + " All-in-One Pass)."}</p>` : ""}
+    ${PAPERS.some(p=>p.bk) ? `<p class="card" style="padding:12px 14px;background:var(--good-soft,#E8F6EE)"><b>📄 Every paper as a PDF:</b> ${PAPERS.every(p=>!p.bk||p.bk.orig) ? (PAPERS.some(p=>p.bk&&p.bk.orig===2) ? "the original question paper, as printed, with the official answers marked on it" : "the original question booklet, as printed, with the official answer key at the end") : PAPERS.some(p=>p.bk&&p.bk.orig) ? "the original question booklet with its answer key, or an exam-booklet style PDF with the answer key and explanations where the original is not available" : "exam-booklet style with the official answer key and explanations"}.${PAPERS.some(p=>(DATA.pdfs||{})[p.id+"-ex"]) ? " Every original booklet also has an <b>Answers &amp; explanations</b> PDF: each question with its answer and explanation." : ""} Tap <b>Download PDF</b> under any paper${passOK("pyq") ? "." : " (with the " + priceTxt() + " All-in-One Pass)."}</p>` : ""}
     ${years.map(y=>`<section class="section"><div class="section-title"><h2>${y}</h2></div><div class="papers">${PAPERS.filter(p=>p.year===y).map(card).join("")}</div></section>`).join("")}
   </div>`;
 }
@@ -2054,7 +2060,7 @@ function fillHappy(){   // the score card is drawn once per result and shown as 
 function resultExtra(r){
   if(r.source==="daily") return `<section class="card daily" style="margin-top:14px"><div><p class="eyebrow">Daily 10 · done today ✓</p><h2>${r.streak ? `🔥 ${r.streak}-day streak` : "Well done"}</h2><p>Come back tomorrow for 10 new questions and keep your streak going.</p></div><button class="btn btn-good" type="button" data-act="dshare">Share on WhatsApp</button></section>`;
   if(r.source==="try" && r.tryPaper && PMAP[r.tryPaper]){ const p = PMAP[r.tryPaper];
-    return `<section class="card trycta"><p><b>You tried 10 questions of ${esc(p.short||p.title)}.</b> ${(passOK("pyq") || paperFree(p.id)) ? "Attempt the full paper now." : `Register once and get the ₹${PAYC ? PAYC.pyq.price : 149} All-in-One Pass to attempt all ${p.count} questions, with explanations, and every other paper.`}</p><button class="btn btn-primary" type="button" data-act="paperpractice" data-paper="${p.id}">${(passOK("pyq") || paperFree(p.id)) ? "Attempt the full paper" : "Unlock the full paper"}</button></section>`; }
+    return `<section class="card trycta"><p><b>You tried 10 questions of ${esc(p.short||p.title)}.</b> ${(passOK("pyq") || paperFree(p.id)) ? "Attempt the full paper now." : `Register once and get the ${priceTxt()} All-in-One Pass to attempt all ${p.count} questions, with explanations, and every other paper.`}</p><button class="btn btn-primary" type="button" data-act="paperpractice" data-paper="${p.id}">${(passOK("pyq") || paperFree(p.id)) ? "Attempt the full paper" : "Unlock the full paper"}</button></section>`; }
   return "";
 }
 function syncTip(){   // a registered student without a Google login keeps results on this device only (18 Dec 2026)
@@ -2296,9 +2302,9 @@ function vHeatmap(){
 
 /* ---------- about ---------- */
 function vJoin(){
-  const p = UI.pending, s = ST, fresh = !s.name, pay = PAYC && PAYC.on && !UI.pendingMock, price = PAYC ? PAYC.pyq.price : 149;
+  const p = UI.pending, s = ST, fresh = !s.name, pay = PAYC && PAYC.on && !UI.pendingMock, price = priceTxt();
   const intro = p || fresh
-    ? (pay && TWA ? `Registration is only once. If you have the All-in-One Pass, use the phone number and email it is linked to.` : pay ? `Registration is only once. Next you pay ₹${price} for the All-in-One Pass, which opens every previous paper of every exam on the site for 12 months.` : "Registration is only once, and it is free.")
+    ? (pay && TWA ? `Registration is only once. If you have the All-in-One Pass, use the phone number and email it is linked to.` : pay ? `Registration is only once. Next you pay ${price} for the All-in-One Pass, which opens every previous paper of every exam on the site for 12 months.` : "Registration is only once, and it is free.")
     : "Your test scores are saved with these details, so Anil can follow your progress and help you.";
   if(UI.gacc && ST.session) return `<div class="wrap view">${head("One last step", "Add your phone number", "Asked only once. Your All-in-One Pass, tests and mocks are linked to it.")}${gPhoneStep()}</div>`;
   if(UI.otp && fresh) return otpStep();
@@ -2334,10 +2340,10 @@ function urgentNote(item){
 function noteCard(b){
   const te = b.lang==="te";
   const name = b.product_en || `${b.title_en}: Crisp Notes 2026-27 (${b.medium_en})`;
-  const ok = passOK("pyq"), price = PAYC ? PAYC.pyq.price : 149;
+  const ok = passOK("pyq"), price = priceTxt();
   const buy = b.dl
     ? (ok ? `<button class="btn btn-primary btn-sm" type="button" data-act="bookdl" data-id="${esc(b.id)}">⬇ Download PDF</button>`
-          : `<button class="btn btn-primary btn-sm" type="button" data-act="unlockpyq">🔒 Unlock · ₹${price}</button>`)
+          : `<button class="btn btn-primary btn-sm" type="button" data-act="unlockpyq">🔒 Unlock · ${price}</button>`)
     : b.buy ? `<a class="btn btn-primary btn-sm" href="${esc(b.buy)}" target="_blank" rel="noopener">Buy · ₹${b.price}</a>`
     : `<button class="btn btn-primary btn-sm" type="button" disabled>Coming soon</button>`;
   return `<article class="card note" data-x="${esc(noteTags(b).join(" "))}">
@@ -2364,7 +2370,7 @@ function vNotes(){
   if(!N.length){ const x = esc(DATA.examSeo||DATA.examShort||DATA.exam||"this exam");
     return `<div class="wrap view">${head("Study material", `Books for ${x}`, "Learn with Anil books for this exam are being written. They will come with the same All-in-One Pass, at no extra cost.")}
     <div class="card">${urgentNote(`the Learn with Anil books for ${DATA.examSeo||DATA.examShort||DATA.exam||"my exam"}`)}<div class="row"><a class="btn btn-secondary" href="/appsc-assistant-executive-engineer/">← Back to ${x}</a></div></div></div>`; }
-  const price = PAYC ? PAYC.pyq.price : 149, ok = passOK("pyq"), allDl = N.length && N.every(b=>b.dl);
+  const price = priceTxt(), ok = passOK("pyq"), allDl = N.length && N.every(b=>b.dl);
   // each exam shows only its own books (Anil, 16 Nov 2026), so the chips filter by language only; but the start page (APPSC Group-II)
   // lists every book (Anil, 17 Nov 2026), its own first, each tagged "For <exam>" (b.forx), with a chip per exam
   const ALLB = N.some(b=>b.forx), exs = ALLB ? [...new Set(N.flatMap(b=>b.forx||[]))] : [];
@@ -2378,7 +2384,7 @@ function vNotes(){
                     : `${N.length} book${N.length===1?"":"s"} by Jupudi Anil Kumar, in ${langs}. Tap a cover to see sample pages.`;
   const bar = allDl
     ? (ok ? `<div class="card notes-bar"><p><span class="good">✓ Your All-in-One Pass is active.</span> Download any book as a PDF and read it on your phone or print it, for your personal study.</p></div>`
-          : `<div class="card notes-bar"><p><b>Every book is in the ₹${price} All-in-One Pass</b>, with every previous paper and mock test series. Pay once, download all.</p><button class="btn btn-primary btn-sm" type="button" data-act="unlockpyq">🔒 Unlock all · ₹${price} once</button></div>`)
+          : `<div class="card notes-bar"><p><b>Every book is in the ${price} All-in-One Pass</b>, with every previous paper and mock test series. Pay once, download all.</p><button class="btn btn-primary btn-sm" type="button" data-act="unlockpyq">🔒 Unlock all · ${price} once</button></div>`)
     : "";
   const chips = F.length > 2 ? `<div class="chips notes-filter" role="group" aria-label="Show books for">${F.map(([k,l,n])=>`<button class="chip" type="button" data-act="nfilter" data-f="${k}" aria-pressed="${k===f}"${k==="te"?' lang="te"':""}>${esc(l)} <span class="n">${n}</span></button>`).join("")}</div>` : "";
   return `<div class="wrap view">
@@ -2389,7 +2395,7 @@ function vNotes(){
          <h2 class="notes-sec">More books by Learn with Anil, for other exams <span class="n">${more.length}</span></h2><div class="notes-grid">${more.map(noteCard).join("")}</div>`
       : `<div class="notes-grid">${shown.map(noteCard).join("")}</div>`}
     ${DATA.notesLede ? `<p class="notes-about">${esc(DATA.notesLede)}</p>` : ""}
-    <div class="card notes-foot"><b>One ₹${price} All-in-One Pass for everything:</b> every previous paper, every mock test series and these books, for 12 months. For your personal study only; please don't share the PDFs. Questions about the books? Call or WhatsApp <a href="tel:+919494792739">+91 94947 92739</a> or message <a href="https://www.instagram.com/learn_with_anil06/" target="_blank" rel="noopener">@learn_with_anil06</a> on Instagram.</div>
+    <div class="card notes-foot"><b>One ${price} All-in-One Pass for everything:</b> every previous paper, every mock test series and these books, for 12 months. For your personal study only; please don't share the PDFs. Questions about the books? Call or WhatsApp <a href="tel:+919494792739">+91 94947 92739</a> or message <a href="https://www.instagram.com/learn_with_anil06/" target="_blank" rel="noopener">@learn_with_anil06</a> on Instagram.</div>
   </div>`;
 }
 /* ---------- APPSC Group-1 Mains · Answer Writing Tool Kit: four PDF books, part of the All-in-One Pass; Paper V on WhatsApp ---------- */
@@ -2403,22 +2409,22 @@ function p5Card(){
     <div class="kit-buy"><a class="btn btn-primary" href="${p5Link()}" target="_blank" rel="noopener">${WA_ICON} Message Anil on WhatsApp</a></div></div></article>`;
 }
 function vMains(){
-  const K = DATA.mains||[], ok = passOK("pyq"), price = PAYC ? PAYC.pyq.price : 149;
+  const K = DATA.mains||[], ok = passOK("pyq"), price = priceTxt();
   const card = b=>`<article class="card kit"><img class="kit-cover" src="${esc(b.cover)}" alt="Paper ${esc(b.paper)} cover" width="120" height="170" loading="lazy"><div style="min-width:0">
     <p class="eyebrow">Paper ${esc(b.paper)}</p><h3>${esc(b.name)}</h3>
     <div class="pills"><span class="pill blue">${b.n} ${esc(b.unit)}</span><span class="pill">${b.parts} syllabus parts</span><span class="pill good">${b.practice} practice</span></div>
     <p class="kit-meta">PDF · ${b.pages} pages · 2020, 2023 &amp; 2025 papers</p>
     <div class="kit-buy">${ok ? `<a class="btn btn-primary" href="${esc(b.pdf)}" target="_blank" rel="noopener" download data-act="kitdl" data-paper="${esc(b.paper)}">⬇ Download PDF</a>`
-                            : `<button class="btn btn-primary" type="button" data-act="unlockpyq">🔒 Unlock all · ₹${price} once</button>`}</div></div></article>`;
+                            : `<button class="btn btn-primary" type="button" data-act="unlockpyq">🔒 Unlock all · ${price} once</button>`}</div></div></article>`;
   return `<div class="wrap view">
-    ${head("Group-1 Mains · Answer Writing Tool Kit","APPSC Group-1 Mains: Answer Writing Tool Kit", `Every Mains question of 2020, 2023 and 2025 for Papers I to IV, sorted by syllabus: how many came from each part, the exact questions, and practice questions on every part, including recent news. Four PDF books by Jupudi Anil Kumar, part of the ₹${price} All-in-One Pass.`)}
+    ${head("Group-1 Mains · Answer Writing Tool Kit","APPSC Group-1 Mains: Answer Writing Tool Kit", `Every Mains question of 2020, 2023 and 2025 for Papers I to IV, sorted by syllabus: how many came from each part, the exact questions, and practice questions on every part, including recent news. Four PDF books by Jupudi Anil Kumar, part of the ${price} All-in-One Pass.`)}
     <div class="notes-steps">
       <div class="card"><span class="n">1</span><div><b>See what is asked most</b><p>Each book opens with a one-page table: how many questions came from each part of the syllabus.</p></div></div>
       <div class="card"><span class="n">2</span><div><b>Read the real questions</b><p>The exact questions of all three papers, grouped topic by topic, newest first.</p></div></div>
       <div class="card"><span class="n">3</span><div><b>Write the practice questions</b><p>Six practice questions on every part, many on 2025–26 news, to build your answer writing.</p></div></div>
     </div>
     ${ok ? `<p class="kit-note good">✓ Your All-in-One Pass is active: download all four books below.</p>`
-         : `<div class="card kit-lock"><div><b>Included in the ₹${price} All-in-One Pass</b><p>One payment opens the previous papers of every exam on the site and these four Mains books, for 12 months. Already paid? Tap Unlock and then “I have paid · check”.</p></div><button class="btn btn-primary" type="button" data-act="unlockpyq">🔒 Unlock all · ₹${price} once</button></div>`}
+         : `<div class="card kit-lock"><div><b>Included in the ${price} All-in-One Pass</b><p>One payment opens the previous papers of every exam on the site and these four Mains books, for 12 months. Already paid? Tap Unlock and then “I have paid · check”.</p></div><button class="btn btn-primary" type="button" data-act="unlockpyq">🔒 Unlock all · ${price} once</button></div>`}
     <div class="kit-grid">${K.map(card).join("")}${p5Card()}</div>
     <div class="card notes-foot"><b>For your personal study only.</b> Please don't share the PDFs. Questions about the tool kit? Call or WhatsApp <a href="tel:+919494792739">+91 94947 92739</a>.</div>
   </div>`;
@@ -2448,7 +2454,7 @@ function openSample(id){
 }
 
 function vAbout(){   // redesigned 22 Nov 2026 (Anil: "remove course coordinator ... only keep as faculty and mentor ... add some design to this page")
-  const ig = DATA.instagram, price = PAYC ? PAYC.pyq.price : 149;
+  const ig = DATA.instagram, price = priceTxt();
   const PH_IC = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>';
   const ML_IC = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>';
   const me = ST.name
@@ -2488,7 +2494,7 @@ function vAbout(){   // redesigned 22 Nov 2026 (Anil: "remove course coordinator
     </div>
     <section class="card ab-sec ab-goal">
       <h2>Why I built Learn with Anil</h2>
-      <p>So that every aspirant can practise the real previous questions of their exam, topic by topic, as practice quizzes or timed tests in English and their own language, and see clearly where they are losing marks. One ₹${price} All-in-One Pass opens every exam on the site for 12 months: less than the price of one guide book.</p>
+      <p>So that every aspirant can practise the real previous questions of their exam, topic by topic, as practice quizzes or timed tests in English and their own language, and see clearly where they are losing marks. One ${price} All-in-One Pass opens every exam on the site for 12 months: less than the price of one guide book.</p>
       <div class="ab-scale" style="--w:57.4" role="img" aria-label="57,368 of the 1,00,000 previous questions goal so far (57%)">
         <div class="ab-now">57,368 <small>questions today</small></div>
         <div class="ab-track"><i></i></div>

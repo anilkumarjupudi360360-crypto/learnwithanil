@@ -50,6 +50,10 @@ const SITE = 'https://learnwithanil.in/';
 const PYQ = {price: 149, months: 12, purpose: 'PYQ Pass - All Exams (1 yr)'};   // Instamojo allows 30 characters
 // "Link my payment" accepts any genuine pass payment, including ₹45 ones made before the price went to ₹149 on 16 Nov 2026.
 const PYQ_MIN_CLAIM = 45;
+// Anil, 22 Dec 2026 ("for international students, we will change the price" → US$5): a student whose registered phone is
+// outside India (+ and a country code other than 91) pays US$5 for the same pass, charged in USD on Razorpay. Needs Razorpay
+// International Payments switched on. Indian numbers keep paying PYQ.price in rupees.
+const PYQ_USD = 5;
 const TRIAL_DAYS = 0;   // free trial switched off (Anil, 23 Oct 2026: every PYQ needs the paid pass). Was 3.
 const MOCKS = {   // exam id: that exam's mock series (old price and checkout name, last day an old mock pass is valid or months
                   // from payment, and the prefix every mock id of that pack starts with). Since 26 Oct 2026 the ₹45 PYQ Pass opens
@@ -267,25 +271,29 @@ function rz_(method, path, payload) {
   return JSON.parse(t);
 }
 function rzBuy_(b, phone, amount, purpose, passExam, kind, back) {
+  const usd = kind === 'pyq' && intlPhone_(phone);   // outside India: US$5 (PYQ_USD)
+  if (usd) amount = PYQ_USD;
   const ref = cfOrderId_(), name = String(b.name || '').trim(), email = String(b.email || '').trim();
   const cust = {contact: intlPhone_(phone) ? phone : '+91' + phone};
   if (/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) && email.length <= 100) cust.email = email;
   if (name) cust.name = name.slice(0, 100);
-  const l = rz_('post', '/payment_links', {amount: Math.round(amount * 100), currency: 'INR', accept_partial: false,
+  const l = rz_('post', '/payment_links', {amount: Math.round(amount * 100), currency: usd ? 'USD' : 'INR', accept_partial: false,
     description: purpose, reference_id: ref, customer: cust, notify: {sms: false, email: false}, reminder_enable: false,
     notes: {phone: phone, exam: passExam, kind: kind}, callback_url: back, callback_method: 'get',
     expire_by: Math.floor(Date.now() / 1000) + 24 * 3600});
   if (!l.id || !l.short_url) throw new Error('Razorpay payment link ' + ref + ': no id/url');
-  sheet('requests', REQ_HEAD).appendRow([new Date(), l.id, cell_(phone), passExam, kind, amount, String(b.name || ''), String(b.email || ''), 'created']);
+  sheet('requests', REQ_HEAD).appendRow([new Date(), l.id, cell_(phone), passExam, kind, usd ? 'US$' + amount : amount, String(b.name || ''), String(b.email || ''), 'created']);
   return {ok: true, gateway: 'razorpay', url: l.short_url, request: l.id};
 }
 // Asks Razorpay itself whether payment link `id` was paid in full and, if so, records the pass. Returns true when paid.
 function rzConfirmPaid_(req, id, source) {
   const l = rz_('get', '/payment_links/' + encodeURIComponent(id));
-  if (String(l.status || '') !== 'paid' || Number(l.amount_paid || 0) < Math.round(Number(req.amount || PYQ.price) * 100)) return false;
+  const usd = String(l.currency || 'INR') === 'USD';
+  const need = usd ? PYQ_USD * 100 : Math.round(Number(req.amount || PYQ.price) * 100);
+  if (String(l.status || '') !== 'paid' || (!usd && String(l.currency || 'INR') !== 'INR') || Number(l.amount_paid || 0) < need) return false;
   const p = (l.payments || []).filter(x => String(x.status) === 'captured')[0] || (l.payments || [])[0] || {};
   req.request = id;
-  grant_(req, String(p.payment_id || '') || ('rz-' + id), Number(l.amount_paid) / 100, source);
+  grant_(req, String(p.payment_id || '') || ('rz-' + id), usd ? 'US$' + (Number(l.amount_paid) / 100) : Number(l.amount_paid) / 100, source);
   return true;
 }
 // Razorpay webhook (Dashboard → Webhooks → this script's URL, event payment_link.paid). Apps Script cannot read the
@@ -345,7 +353,7 @@ function grant_(req, paymentId, amount, source) {
       const amt = k ? 0 : (amount || req.amount);
       sh.appendRow([new Date(), cell_(req.phone), ex, kind, untilFor(kind, ex), paymentId || '', req.request || '', amt,
                     req.kind === 'combo' ? source + ' (combo)' : source, req.email.toLowerCase()]);
-      if (kind === 'pyq' && Number(amt) > 0) fresh = true;
+      if (kind === 'pyq' && (Number(amt) > 0 || /^US\$\d/.test(String(amt)))) fresh = true;
     });
     if (req.sh) req.sh.getRange(req.row, 9).setValue('paid');
   } finally { lock.releaseLock(); }
@@ -645,8 +653,9 @@ function claim(b, exam) {
     let src = rows[0];
     if (!src && rz) {   // not recorded yet (webhook missed): ask Razorpay directly
       let p = {}; try { p = rz_('get', '/payments/' + encodeURIComponent(pid)); } catch (e) { p = {}; }
-      if (String(p.status) !== 'captured' || Number(p.amount || 0) < PYQ_MIN_CLAIM * 100) return {ok: false, error: 'We could not find this payment. Please check the ID, or write to us at learnwithanil.in/help.html with a screenshot.'};
-      sh.appendRow([new Date(), cell_(phone), 'all', 'pyq', inMonths_(PYQ.months), pid, String((p.notes && p.notes.payment_link_id) || p.order_id || ''), Number(p.amount) / 100, 'claim (razorpay)', email]);
+      const pUsd = String(p.currency || 'INR') === 'USD';
+      if (String(p.status) !== 'captured' || (!pUsd && String(p.currency || 'INR') !== 'INR') || Number(p.amount || 0) < (pUsd ? PYQ_USD : PYQ_MIN_CLAIM) * 100) return {ok: false, error: 'We could not find this payment. Please check the ID, or write to us at learnwithanil.in/help.html with a screenshot.'};
+      sh.appendRow([new Date(), cell_(phone), 'all', 'pyq', inMonths_(PYQ.months), pid, String((p.notes && p.notes.payment_link_id) || p.order_id || ''), pUsd ? 'US$' + (Number(p.amount) / 100) : Number(p.amount) / 100, 'claim (razorpay)', email]);
     } else if (!src && cf) {   // not recorded yet (webhook missed): ask Cashfree directly
       let o = {}; try { o = cf_('get', '/orders/' + encodeURIComponent(pid)); } catch (e) { o = {}; }
       if (String(o.order_status) !== 'PAID' || Number(o.order_amount) < PYQ_MIN_CLAIM) return {ok: false, error: 'We could not find this payment. Please check the ID, or write to us at learnwithanil.in/help.html with a screenshot.'};
