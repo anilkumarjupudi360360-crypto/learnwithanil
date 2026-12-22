@@ -2302,6 +2302,42 @@ NEW['jkssb-je-civil-notification-2026.html'] = dict(   # Anil, 16 Nov 2026 ("JKS
     ])
 ASOF_PAGE['jkssb-je-civil-notification-2026.html'] = '16 November 2026'
 
+NEW['jkssb-junior-assistant-result-2026.html'] = dict(   # Anil, 22 Dec 2026 (JKSSB Junior Assistant added); facts from JKSSB's notices for Advt. No. 08 of 2025 on jkssb.nic.in (Whatsnew)
+    exam='jkssb-junior-assistant', board='JKSSB', site='jkssb.nic.in', crumb='JKSSB Junior Assistant 2026', faq_asof='22 December 2026',
+    title='JKSSB Junior Assistant 2026: Result, Answer Key, Type Test & Next Notification (Advt. 08 of 2025) | Learn with Anil',
+    desc='JKSSB Junior Assistant Advertisement Notification No. 08 of 2025: 343 posts; OMR written exam 19 April 2026, final answer key June 2026, '
+         'type-test shortlist 1 July 2026, type-test result 12 October 2026 and combined result 15 October 2026. Exam pattern and the 2026 paper with answers.',
+    h1='JKSSB Junior Assistant 2026: result, answer key and what comes next',
+    lede='The Jammu & Kashmir Services Selection Board (JKSSB) recruited 343 Junior Assistants in various departments under Advertisement Notification '
+         'No. 08 of 2025 (27 September 2025). The OMR written exam was held on 19 April 2026, and JKSSB has since published the final answer key, the '
+         'type-test shortlist and the results. No new Junior Assistant notification has come out as of 22 December 2026. Below: the timeline, the exam '
+         'pattern and the 2026 question paper with answers to practise.',
+    pdf='https://jkssb.nic.in', pdfname="JKSSB notices for Advertisement Notification No. 08 of 2025, jkssb.nic.in > What's New",
+    sections=[
+      ('Timeline (Advt. No. 08 of 2025)', 'table', [
+        ('Advertisement', 'Notification No. 08 of 2025, dated 27 September 2025 (343 Junior Assistant posts)'),
+        ('OMR written exam', '19 April 2026; provisional answer key the same day'),
+        ('Final answer key', 'June 2026 (Set A: Q6 accepts A and C, Q12 changed to A, Q13, Q29 and Q78 discarded)'),
+        ('Type test', 'Shortlist of candidates on 1 July 2026; type-test result on 12 October 2026'),
+        ('Result', 'Combined result of the written exam and type test on 15 October 2026'),
+        ('Next notification', 'Not announced as of 22 December 2026'),
+      ]),
+      ('Exam pattern (2026 paper)', 'list', [
+        'An objective (OMR) written test in English: 80 questions in 80 minutes, 1 mark each (80 marks).',
+        'A penalty of 0.25 mark for each wrong answer; a blank question costs nothing, and marking two answers counts as wrong.',
+        'The 2026 Series A paper had 20 questions each of General English, Aptitude & Reasoning, General Knowledge (with Jammu & Kashmir) and Computers.',
+        'Candidates who qualify in the written test take a type (typing) test before the final selection.']),
+    ],
+    faqs=[
+      ('Is the JKSSB Junior Assistant 2026 result out?', 'Yes. JKSSB published the type-test result on 12 October 2026 and the combined result of the written exam and type test on 15 October 2026, for Advertisement Notification No. 08 of 2025.'),
+      ('When was the JKSSB Junior Assistant exam held?', 'On 19 April 2026, as an OMR-based written test of 80 questions in 80 minutes.'),
+      ('Is there negative marking in the JKSSB Junior Assistant exam?', 'Yes. 0.25 mark is cut for each wrong answer; unanswered questions carry no penalty.'),
+      ('Which questions were dropped in the final answer key?', 'In Set A, questions 13, 29 and 78 were discarded; question 6 accepts options A and C, and the answer to question 12 was changed to A.'),
+      ('Is there a new JKSSB Junior Assistant notification?', 'Not as of 22 December 2026. JKSSB announces new advertisements on jkssb.nic.in.'),
+      ('Where can I practise the JKSSB Junior Assistant previous paper?', "On Learn with Anil: the 19 April 2026 paper, JKSSB's own Series A booklet with its final answer key and explanations, also as an 80-minute mock test."),
+    ])
+ASOF_PAGE['jkssb-junior-assistant-result-2026.html'] = '22 December 2026'
+
 NEW['ap-high-court-notification-2026.html'] = dict(   # Anil, 22 Dec 2026 (new exam AP High Court); facts from the High Court's Notification No.01/2026/Estt., dated 20.03.2026, and its notices of 19 May, 28 May and 19 Dec 2026 on aphc.gov.in, read on 22 Dec 2026
     exam='ap-high-court', board='High Court of A.P.', site='aphc.gov.in', crumb='AP High Court Notification 2026', faq_asof='22 December 2026',
     title='AP High Court Notification 2026: 300 Posts (Assistant, Examiner, Typist, Copyist, DEO, Section Officer), Exam Pattern, Final Key & Papers | Learn with Anil',
