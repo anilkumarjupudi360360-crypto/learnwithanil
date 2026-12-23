@@ -470,7 +470,7 @@ NEW = {
         ('Notifications', 'CEN 06/2026 (Graduate) and CEN 07/2026 (Undergraduate, Class 12 level)'),
         ('Graduate applications', '8 October to 6 November 2026, reported extended to 8 November 2026 (closed); correction window 9–18 November 2026'),
         ('Undergraduate applications', '15 October to 13 November 2026 (closed); fee till 15 November; correction window 16–25 November 2026'),
-        ('CBT-1', 'Not announced by RRB yet. One report puts the graduate CBT-1 in the fourth week of December 2026; treat it as unconfirmed'),
+        ('CBT-1', 'Graduate (CEN 06/2026): 23, 24, 28, 29, 30 and 31 December 2026. Undergraduate (CEN 07/2026): 2, 4, 5, 6, 7, 8, 9 and 11 January 2027 (RRB tentative schedules of 1 and 8 December 2026)'),
         ('Admit card', 'City slip about 10 days and e-call letter about 4 days before your exam date (as in earlier cycles)'),
         ('Vacancies', '5,236 in all: 3,548 graduate + 1,688 undergraduate (tentative; the early indicative notice said 3,477 graduate)')]),
       ('Posts and pay', 'table+', (['Post', 'Level', 'Vacancies', 'Starting basic pay'], [
@@ -497,7 +497,7 @@ NEW = {
     ],
     faqs=[
       ('Is the RRB NTPC 2026 last date extended?', 'For graduates (CEN 06/2026), the last date of 6 November 2026 was reported extended to 8 November 2026. The undergraduate window (CEN 07/2026) closed on 13 November 2026. Both are closed now; only the correction windows remain (graduate 9–18 November, undergraduate 16–25 November 2026).'),
-      ('When is the RRB NTPC 2026 exam date?', 'RRB has not announced the CBT-1 dates as of 15 November 2026. One report says the graduate CBT-1 is tentatively in the fourth week of December 2026, but RRB has not confirmed it. The exam city slip comes about 10 days before the exam.'),
+      ('When is the RRB NTPC 2026 exam date?', 'RRB\'s tentative schedules (notices of 1 and 8 December 2026) put the graduate CBT-1 on 23, 24 and 28 to 31 December 2026, and the undergraduate CBT-1 on 2, 4 to 9 and 11 January 2027. The exam city slip comes about 10 days before the exam.'),
       ('How many vacancies are there in RRB NTPC 2026?', '5,236: 3,548 graduate-level posts (CEN 06/2026) and 1,688 undergraduate posts (CEN 07/2026). Goods Train Manager has the most, 2,750.'),
       ('What is the RRB NTPC age limit for 2026?', '18–33 years for graduate posts and 18–30 years for undergraduate posts, on 1 January 2027, with the usual relaxations (OBC 3, SC/ST 5 years).'),
       ('Is there negative marking in RRB NTPC?', 'Yes. One-third of a mark is cut for every wrong answer in both CBT-1 and CBT-2. Unanswered questions get zero.'),
@@ -2365,6 +2365,35 @@ NEW['kerala-psc-exams-2026.html'] = dict(   # Anil, 22 Dec 2026 (Kerala PSC adde
       ('Where can I practise Kerala PSC previous papers?', 'On Learn with Anil: the 2026 Degree Level Preliminary, Police Constable and LGS/LDC papers, Kerala PSC\'s own booklets with final keys, explanations and 75-minute mock tests.'),
     ])
 ASOF_PAGE['kerala-psc-exams-2026.html'] = '22 December 2026'
+
+NEW['rajasthan-rssb-exams-2026.html'] = dict(   # Anil, 23 Dec 2026 (Rajasthan RSSB added); facts from RSSB's master papers and final keys on rssb.rajasthan.gov.in
+    exam='rajasthan-rssb', board='RSSB', site='rssb.rajasthan.gov.in', crumb='RSSB Patwari, LDC, VDO & 4th Grade', faq_asof='23 December 2026',
+    title='Rajasthan Patwari, LDC, VDO & 4th Grade Exams – Dates, Pattern, Answer Keys & Previous Papers | Learn with Anil',
+    desc='RSSB (Rajasthan Staff Selection Board) exams for Patwari (17 August 2025), VDO (2 November 2025), 4th Grade (19-21 September 2025) and LDC / '
+         'Junior Assistant (5 July 2026): paper codes, the exam pattern and the papers with RSSB\'s final keys to practise.',
+    h1='Rajasthan RSSB exams: Patwari, LDC, VDO and 4th Grade',
+    lede='The Rajasthan Staff Selection Board (RSSB, formerly RSMSSB) publishes each master question paper and its primary and final answer keys on '
+         'rssb.rajasthan.gov.in. Below: the recent papers that are on Learn with Anil, the exam pattern, and links to practise them.',
+    pdf='https://rssb.rajasthan.gov.in/answerkeys', pdfname='RSSB answer keys, rssb.rajasthan.gov.in',
+    sections=[
+      ('Papers on Learn with Anil', 'table', [
+        ('Patwari 2025 (SPZ8 and DQ69)', '17 August 2025, two shifts; final key 5 December 2025'),
+        ('Fourth Class Employee (DS22)', '19 September 2025, morning shift; final key 21 January 2026'),
+        ('Village Development Officer 2025 (K23L)', '2 November 2025; final key 23 December 2025'),
+        ('LDC Grade-II / Junior Assistant 2026 (Paper I DG28, Paper II BB6)', '5 July 2026; final keys 29 September 2026'),
+      ]),
+      ('Exam pattern', 'list', [
+        'Objective OMR papers printed in Hindi and English.',
+        'One-third of the marks of a question is cut for a wrong answer.',
+        'Each question has a fifth bubble, (E) "Question not attempted", which must be filled for a question left blank.']),
+    ],
+    faqs=[
+      ('Where does RSSB publish answer keys?', 'On rssb.rajasthan.gov.in under Answer Key: the primary key comes first, objections are taken online, and the final key follows. The master question papers are under Question Paper.'),
+      ('Is there negative marking in RSSB exams?', 'Yes. One-third of the marks of a question is deducted for each wrong answer.'),
+      ('Are RSSB papers in Hindi?', 'Yes. The papers are printed in Hindi and English (language papers are printed in their own language).'),
+      ('Where can I practise RSSB previous papers?', 'On Learn with Anil: Patwari 2025 (both shifts), LDC / Junior Assistant 2026 (Paper I and II), VDO 2025 and 4th Grade, RSSB\'s own papers with final keys, explanations and timed mock tests.'),
+    ])
+ASOF_PAGE['rajasthan-rssb-exams-2026.html'] = '23 December 2026'
 
 NEW['ap-high-court-notification-2026.html'] = dict(   # Anil, 22 Dec 2026 (new exam AP High Court); facts from the High Court's Notification No.01/2026/Estt., dated 20.03.2026, and its notices of 19 May, 28 May and 19 Dec 2026 on aphc.gov.in, read on 22 Dec 2026
     exam='ap-high-court', board='High Court of A.P.', site='aphc.gov.in', crumb='AP High Court Notification 2026', faq_asof='22 December 2026',
