@@ -127,7 +127,7 @@ def write(B, loaded, notes, site_dir):
         main = confs[exs[0]]
         nm, can = name(b), SITE + url(b)
         ens = ex_names(b)
-        en_txt = ' and '.join(ens)
+        en_txt = b.get('exam_label') or ' and '.join(ens)   # exam_label / exam_page: a book for an exam without its own exam page (TG FSL Computers, 23 Dec 2026)
         lang = {'te': 'Telugu', 'kn': 'Kannada'}.get(b.get('lang'), 'English')
         chapters = b.get('chapters', [])
         base = re.sub(r'\s+for\s+.*$', '', b.get('title_en') or b['title'])
@@ -143,7 +143,8 @@ def write(B, loaded, notes, site_dir):
         facts = '<table class="facts">' + ''.join(f'<tr><th scope="row">{esc(k)}</th><td>{esc(v)}</td></tr>' for k, v in rows if v) + '</table>'
         btns = ('<div class="bk-btns">'
                 + (f'<a class="cta" href="{esc(b["free"])}">⬇ Free sample chapter (PDF)</a>' if b.get('free') else '')
-                + f'<a class="cta" href="{main["pb"]}notes/">See the book on the {esc(main["name"])} study material page</a>'
+                + (f'<a class="cta" href="{esc(b["exam_page"])}">{esc(b.get("exam_label", ""))}: free notes &amp; syllabus</a>' if b.get('exam_page') else '')
+                + f'<a class="cta" href="{main["pb"]}notes/">Pass holders: download it from the study material page</a>'
                 + f'<a class="cta" href="{main["pb"]}?buy=pyq">Get the All-in-One Pass · ₹{price}</a></div>')
         samples = ''.join(f'<img src="/{esc(s)}" alt="Sample page {i + 1} of {esc(nm)}" width="560" height="793" loading="lazy">' for i, s in enumerate(b.get('samples', [])))
         ch_lang = f' lang="{b["lang"]}"' if b.get('lang') in ('te', 'kn') else ''

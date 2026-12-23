@@ -711,6 +711,14 @@
    "live": "ts-police-si/"
   },
   {
+   "id": "tgfsl-computers",
+   "cat": "tg",
+   "b": "TSLPRB / TGPRB",
+   "t": "FSL (Computers)",
+   "n": "Scientific Officer / Scientific Assistant, Forensic Science Lab (notes & book)",
+   "live": "ts-police-fsl/"
+  },
+  {
    "id": "ts-police-constable",
    "cat": "tg",
    "b": "TSLPRB / TGPRB",
