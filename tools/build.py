@@ -5279,7 +5279,7 @@ RRB_OA_SUBJECTS = [   # IBPS RRB Office Assistant (Clerk) Prelims: Reasoning 40 
 ]
 BANK_SUBJ_HI = {'eng': 'अंग्रेज़ी भाषा', 'qa': 'संख्यात्मक अभियोग्यता', 'rea': 'तर्कशक्ति', 'pkit': 'व्यावसायिक ज्ञान: आईटी अधिकारी',
                 'pkag': 'व्यावसायिक ज्ञान: कृषि क्षेत्र अधिकारी', 'pkhr': 'व्यावसायिक ज्ञान: मानव संसाधन अधिकारी', 'pkmk': 'व्यावसायिक ज्ञान: विपणन अधिकारी'}
-MOCKONLY = {'sbi-po', 'ibps-so', 'ibps-rrb', 'haryana-cet-group-d', 'tgpsc-mpso-aso', 'tgpsc-eo'}   # exams with a mock series and no previous papers on the site
+MOCKONLY = {'sbi-po', 'ibps-so', 'ibps-rrb', 'haryana-cet-group-d', 'tgpsc-mpso-aso', 'tgpsc-eo', 'nabard-grade-a'}   # exams with a mock series and no previous papers on the site
 def mo_nopub(conf):   # why a mock-only exam has no previous papers (conf 'nopub'; default: the board does not publish them), 20 Dec 2026
     return conf.get('nopub') or f"{conf['board']} does not publish its question papers, and the memory-based papers online are coaching institutes' write-ups"
 def mo_sec_limit(mk):   # sectional tests: the real section limit where the pack has one (bank exams: pmins), else a share of the full time
@@ -5487,6 +5487,55 @@ def _ncert():
     return ncert
 
 
+# ---------- NABARD Grade A (Assistant Manager, RDBS / Rajbhasha), Phase I Prelims, mock tests only ----------
+# Anil, 23 Dec 2026: "pls add these exam pyqs.....and start test series...upload first test....and give material for current affairs of this exam!!"
+# (Advt. No. 06/Grade A/2026-27; Prelims 1 February 2027). NABARD does not release its papers (the advertisement says the papers are "not shared
+# with anybody even after the examination"), so there are no PYQs to publish: original Learn with Anil mocks in the exact Phase I pattern
+# (Reasoning 20, English 30, Computer 20, Quant 20, Decision Making 10, GA 20, ESI 40, ARD 40 = 200 Q / 120 min). Private source /home/claude/nbm;
+# sealed src/nabard-grade-a-mocks/ (tools/mk_seal.py scheme). Ids "bk-" (All-in-One Pass). Every puzzle checked by computer for one solution.
+NB_SUBJECTS = [
+  ('rea', 'Reasoning', 'reasoning', BANK_SUBJECTS[2][3]),
+  ('eng', 'English Language', 'english', BANK_SUBJECTS[0][3]),
+  ('cmp', 'Computer Knowledge', 'computer-knowledge', ['Computer Fundamentals', 'Software & Operating Systems', 'Networking & Internet', 'Cyber Security']),
+  ('qa', 'Quantitative Aptitude', 'quantitative-aptitude', BANK_SUBJECTS[1][3]),
+  ('dm', 'Decision Making', 'decision-making', ['Decision Making']),
+  ('ga', 'General Awareness', 'general-awareness', ['Banking & Financial Awareness', 'Economy & Current Affairs']),
+  ('esi', 'Economic & Social Issues', 'economic-social-issues', ['Indian Economy: Structure & Reforms', 'Inflation', 'Poverty & Employment',
+                                                               'Population & Demography', 'Agriculture, Food Security & Rural Credit', 'Industry & Labour',
+                                                               'Banking & Financial Sector Reforms', 'International Institutions',
+                                                               'Social Structure & Social Issues', 'Social Justice']),
+  ('ard', 'Agriculture & Rural Development', 'agriculture-rural-development', ['Agronomy & Crop Production', 'Soil & Water Conservation',
+                                                                             'Irrigation & Water Management', 'Farm & Agri Engineering', 'Plantation & Horticulture',
+                                                                             'Animal Husbandry', 'Fisheries', 'Forestry', 'Agriculture Extension',
+                                                                             'Ecology & Climate Change', 'Present Scenario of Indian Agriculture', 'Rural Development']),
+]
+NB_SUBJ_HI = {'rea': 'तर्कशक्ति', 'eng': 'अंग्रेज़ी भाषा', 'cmp': 'कंप्यूटर ज्ञान', 'qa': 'संख्यात्मक अभियोग्यता', 'dm': 'निर्णय क्षमता',
+              'ga': 'सामान्य जागरूकता', 'esi': 'आर्थिक और सामाजिक मुद्दे', 'ard': 'कृषि और ग्रामीण विकास'}
+
+
+def FAQ_NABARD(total, npapers):
+    return [
+      ('Are there NABARD Grade A previous year question papers on Learn with Anil?',
+       'No, and none can be published: NABARD does not release its question papers. Its own advertisement (No. 06/Grade A/2026-27) says the test papers are not '
+       'shared with anybody even after the examination. The "memory-based" papers online are coaching institutes\' own write-ups, so Learn with Anil does not copy '
+       'them. This page has Learn with Anil\'s own Grameen Grade A mock tests in NABARD\'s exact Phase I pattern, with an explanation for every answer.'),
+      ('What is the NABARD Grade A 2026-27 Phase I (Prelims) exam pattern?',
+       '200 questions, 200 marks, 120 minutes in all: Reasoning 20, English Language 30, Computer Knowledge 20, Quantitative Aptitude 20 and Decision Making 10 '
+       '(the qualifying section), and General Awareness 20, Economic & Social Issues 40 and Agriculture & Rural Development 40 (the merit section). Shortlisting for '
+       'the Mains is on the merit-section marks only; a quarter of the marks is deducted for each wrong answer.'),
+      ('When is the NABARD Grade A 2026-27 exam?',
+       'Online application: 23 December 2026 to 11 January 2027 at nabard.org. Phase I (Prelims): 1 February 2027. Phase II (Mains, RDBS and Rajbhasha): 14 March '
+       '2027. The psychometric test dates will be announced later. There are 158 posts: 150 Assistant Manager (RDBS), 4 Rajbhasha and 4 Protocol & Security.'),
+      ('What study material is there for NABARD Grade A?',
+       'The book "NABARD Grade A Current Affairs 2026" (banking, economy, Budget 2026-27, agriculture and rural development, schemes and climate) is on the study '
+       'material page; it covers the General Awareness, ESI and ARD news that the merit section asks about.'),
+      ('Are the mock tests in Hindi?',
+       'The first mock is in English. NABARD offers the exam in Hindi and English (English Language only in English); Hindi versions of the mocks will be added.'),
+      ('How much do the mock tests cost?',
+       'They are included in the ₹149 All-in-One Pass, which opens every exam, mock series and study book on Learn with Anil for 12 months.'),
+    ]
+
+
 def bank_confs():
     return [
       dict(id='sbi-po', dir='sbi-po', src='sbi-po', key='sbi-po', name='SBI PO', short='SBI PO', seo='SBI PO', mockonly=True,
@@ -5528,6 +5577,29 @@ def bank_confs():
                            'new questions in English and Hindi with an explanation for every answer, as full mocks or sectional tests, in the ₹149 All-in-One Pass.'),
            eyebrow='IBPS · Regional Rural Banks · Office Assistant (Clerk) Prelims mock tests',
            papers_note='IBPS does not publish its RRB question papers, so this page has Learn with Anil\'s own mock tests, not previous papers.'),
+      dict(id='nabard-grade-a', dir='nabard-grade-a', src='nabard-grade-a', key='nabard-grade-a', name='NABARD Grade A', short='NABARD Grade A', seo='NABARD Grade A', mockonly=True,
+           slugp='nabard-grade-a', papers=[], subjects=NB_SUBJECTS, faq=FAQ_NABARD, board='NABARD', l2=L2_HI, pb='/nabard-grade-a/',
+           keyname="Learn with Anil's answer key", keyshort="Learn with Anil's answer key",
+           hi_name='नाबार्ड ग्रेड ए', hi_paper='मॉक टेस्ट', subj_te=NB_SUBJ_HI,
+           title='NABARD Grade A Mock Test 2027 – Phase I Prelims Mocks (200 Q, 120 min, 2026-27 Pattern) | Learn with Anil',
+           h1='NABARD Grade A Prelims mock tests <em>in the 2026-27 pattern.</em>',
+           aka='NABARD Assistant Manager in Grade \'A\' (RDBS / Rajbhasha), Advt. No. 06/Grade A/2026-27, Phase I: Reasoning 20, English 30, Computer 20, Quantitative Aptitude 20, Decision Making 10, General Awareness 20, Economic & Social Issues 40, Agriculture & Rural Development 40.',
+           aka_short='NABARD Assistant Manager Grade A (RDBS / Rajbhasha), Phase I Prelims',
+           l2line='नाबार्ड ग्रेड ए (सहायक प्रबंधक) प्रारंभिक परीक्षा के मॉक टेस्ट — 200 प्रश्न, 120 मिनट, हर उत्तर की व्याख्या के साथ।',
+           desc=lambda t: ('NABARD Grade A Phase I mock tests by Learn with Anil (Grameen Grade A series) in the 2026-27 pattern: 200 questions in 120 minutes, with Economic & '
+                           'Social Issues 40 and Agriculture & Rural Development 40, new questions with an explanation for every answer, in the ₹149 All-in-One Pass.'),
+           eyebrow='NABARD · Assistant Manager Grade A (RDBS) · Phase I mock tests',
+           papers_note='NABARD does not publish its Grade A question papers, so this page has Learn with Anil\'s own mock tests, not previous papers.',
+           notes_title='Study material for NABARD Grade A',   # Anil, 23 Dec 2026: "give material for current affairs of this exam" (book nbca-en)
+           notes_seo=('NABARD Grade A Current Affairs 2026 PDF – Banking, Economy, Agriculture & Rural Development (Free Sample) | Learn with Anil',
+                      'NABARD Grade A Current Affairs 2026 by Jupudi Anil Kumar: RBI and NABARD news, Budget 2026-27, GDP and CPI, MSPs, the 2026 monsoon, '
+                      'VB-G RAM G, Lakhpati Didi and climate, for the GA, ESI and ARD merit sections, with 56 practice questions. Free sample chapter.'),
+           notes_lede=('NABARD Grade A shortlists for the Mains on the merit section alone: General Awareness, Economic & Social Issues and Agriculture & Rural '
+                       'Development, 100 of the 200 marks in Phase I. This book by Jupudi Anil Kumar gathers the news those sections ask about, to 23 December 2026: '
+                       'the RBI and monetary policy, NABARD, RRBs and cooperatives, the Economic Survey and Budget, growth and reforms, agriculture, rural '
+                       'development and climate, each chapter with an explanation, fact tables, an exam hook and practice questions.'),
+           notes_line='NABARD Grade A Current Affairs 2026: banking, economy, agriculture, rural development and climate, with 56 practice questions.',
+           notes_tile='1 Learn with Anil book for NABARD Grade A: Current Affairs 2026 for the GA, ESI and ARD merit sections.'),
     ]
 
 
@@ -7822,6 +7894,7 @@ def exam_terms(e, cat):
     if 'amvi' in e['id']: words += ['amvi', 'motor vehicle inspector', 'mvi', 'rto', 'transport department', 'automobile engineering', 'automobile']
     if e['id'] == 'sbi-po': words += ['sbi', 'state bank', 'state bank of india', 'po', 'probationary officer', 'bank po', 'banking', 'bank exam', 'sbi po mock test']
     if e['id'] == 'ibps-so': words += ['ibps', 'so', 'specialist officer', 'it officer', 'agriculture field officer', 'afo', 'hr officer', 'personnel officer', 'marketing officer', 'banking', 'bank exam', 'ibps so mock test']
+    if e['id'] == 'nabard-grade-a': words += ['nabard', 'grade a', 'assistant manager', 'rdbs', 'rural development banking service', 'esi', 'ard', 'economic and social issues', 'agriculture and rural development', 'nabard grade a mock', 'nabard prelims', 'rajbhasha']
     if e['id'] == 'ibps-rrb': words += ['ibps', 'rrb', 'regional rural bank', 'gramin bank', 'grameena bank', 'clerk', 'office assistant', 'multipurpose', 'rrb clerk', 'rrb po', 'officer scale', 'banking', 'bank exam', 'ibps rrb mock test', 'आरआरबी', 'क्लर्क']
     if e['id'] == 'karnataka-fda-sda': words += ['kea', 'karnataka examinations authority', 'kpsc', 'fda', 'sda', 'first division assistant', 'second division assistant', 'fda sda', 'karnataka fda', 'karnataka sda', 'group c', 'group-c', 'junior assistant', 'gp secretary', 'accounts assistant', 'warden', 'karnataka', 'kannada', 'general kannada', 'kalyana karnataka', 'hyderabad karnataka', 'legislative council', 'vidhana parishat', 'klc', 'assistant', 'kea sda', 'kea fda 2025', 'ಎಫ್‌ಡಿಎ', 'ಎಸ್‌ಡಿಎ', 'ಪ್ರಥಮ ದರ್ಜೆ ಸಹಾಯಕ', 'ದ್ವಿತೀಯ ದರ್ಜೆ ಸಹಾಯಕ', 'ಸಾಮಾನ್ಯ ಕನ್ನಡ']
     # Karnataka exams added 16 Nov 2026 (upcoming): what students type for them
@@ -12648,6 +12721,25 @@ MOCK_PACKS = {
   # Anil, 16 Nov 2026: "IBPS RRB Clerk: prelims on 6, 12 and 13 Dec ... carry on". IBPS publishes no papers, so (as for SBI PO / IBPS SO) Learn with
   # Anil's own Office Assistant Prelims mocks: Reasoning 40 (25 min) + Numerical Ability 40 (20 min), English and Hindi, writer + checker agents,
   # puzzles brute-force verified. Private source /home/claude/rrbm (container only); sealed files src/ibps-rrb-mocks/; ids "bk-" (All-in-One Pass).
+  # Anil, 23 Dec 2026: "start test series...upload first test" for NABARD Grade A (Prelims 1 Feb 2027). Name chosen by Claude: "Grameen Grade A".
+  # Each mock = the full Phase I (200 Q / 120 min). Private source /home/claude/nbm; sealed src/nabard-grade-a-mocks/; ids "bk-" (All-in-One Pass).
+  'nabard-grade-a': dict(id='bk-nbmk', name='Grameen Grade A', price=149, src='nabard-grade-a-mocks', dir='nabard-grade-a', langs='English',
+                   title='Grameen Grade A – NABARD Grade A Phase I (Prelims) Mock Test Series, 2026-27 Pattern',
+                   summary='Full-length NABARD Grade A Phase I mock tests in the 2026-27 pattern: 200 questions in 120 minutes (Reasoning 20, English 30, Computer 20, '
+                           'Quantitative Aptitude 20, Decision Making 10, General Awareness 20, Economic & Social Issues 40, Agriculture & Rural Development 40), '
+                           'with an explanation for every answer. Every section can also be taken on its own as a sectional test.',
+                   about=['New questions written by Learn with Anil for this series, not copied from coaching material or memory-based papers. NABARD does not release '
+                          'its question papers, so these are mock tests, not PYQs.',
+                          'The merit section (General Awareness, ESI and ARD: 100 of the 200 marks, and the only marks that count for shortlisting) follows the '
+                          'syllabus in the advertisement and the news of 2026: Budget 2026-27, the RBI\'s rate moves, the new CPI and GDP base years, VB-G RAM G, '
+                          'MSPs, the 2026 monsoon and NABARD\'s own work. Every puzzle is checked by computer to have exactly one solution, and answers are spread evenly over A–E.',
+                          'Your score, accuracy and topic-wise analysis come after each mock. In the real exam a quarter of a mark is cut for a wrong answer, and there are '
+                          'cut-offs in every section, so practise skipping blind guesses.'],
+                   mocks=[dict(id=f'bk-nbmk-{i}', name=f'Mock {i}', qn=200, mins=120, live=(i <= 1),   # Mock 1 on 23 Dec 2026
+                               parts=[('rea', 'Reasoning', ['rea']), ('eng', 'English Language', ['eng']), ('cmp', 'Computer Knowledge', ['cmp']),
+                                      ('qa', 'Quantitative Aptitude', ['qa']), ('dm', 'Decision Making', ['dm']), ('ga', 'General Awareness', ['ga']),
+                                      ('esi', 'Economic & Social Issues', ['esi']), ('ard', 'Agriculture & Rural Development', ['ard'])])
+                          for i in range(1, 11)]),
   'ibps-rrb': dict(id='bk-ibpsrrb', name='IBPS RRB Clerk Prelims', price=149, src='ibps-rrb-mocks', dir='ibps-rrb', langs='English &amp; Hindi',
                    title='IBPS RRB Clerk (Office Assistant) Prelims Mock Test Series – CRP RRBs-XV Pattern',
                    summary='5 full-length IBPS RRB Office Assistant (Clerk) Preliminary mock tests in the CRP RRBs-XV pattern, 80 questions in 45 minutes '
@@ -13467,6 +13559,7 @@ EXAM_CLOCK = {   # exam id: (exam name, date or None, where the date comes from)
   'rrb-ntpc': ('RRB NTPC 2026 CBT-1 (CEN 06/2026 and 07/2026)', '2026-12-23', 'RRB\'s notices of 1 and 8 December 2026 (tentative schedule): graduate CBT-1 (CEN 06/2026) on 23, 24, 28, 29, 30 and 31 December 2026; undergraduate CBT-1 (CEN 07/2026) on 2, 4, 5, 6, 7, 8, 9 and 11 January 2027. The exam city slip comes about 10 days before each date. (The 2026 papers on this page are from the previous cycle, CEN 06/2025 and 07/2025, whose exams were held in 2026.)'),
   'ssc-mts': ('SSC MTS & Havaldar 2026 Computer Based Examination', None, 'SSC Calendar 2026 had the MTS notice on 30 June 2026; it was postponed and SSC has not published the MTS 2026 notice or exam date yet.'),
   'ssc-chsl': ('SSC CHSL 2026 Tier-I computer-based exam', '2026-11-30', 'SSC CHSL 2026 notice (7 September 2026, 2,536 posts): Tier-I is being held from 30 November to 31 December 2026.'),
+  'nabard-grade-a': ('NABARD Grade A (Assistant Manager) Phase I – Prelims', '2027-02-01', 'NABARD Advt. No. 06/Grade A/2026-27 (23 December 2026): Phase I online exam on 1 February 2027, Phase II on 14 March 2027.'),
   'ibps-rrb': ('IBPS RRB Office Assistant (Clerk) Prelims 2026 (CRP RRBs-XV)', '2026-12-06', 'IBPS CRP RRBs-XV schedule: Office Assistant Prelims on 6, 12 and 13 December 2026, Mains on 30 January 2027.'),
   'upsc-epfo': ('UPSC EPFO APFC Recruitment Test 2026', '2026-12-20', 'UPSC Special Advertisement 52/2026 (80 APFC posts): pen-and-paper Recruitment Test on 20 December 2026.'),
   'appsc-analyst': ('APPSC Analyst Grade-II written examination', None, 'Applications 13 October to 2 November 2026, reported extended to 12 November (Notification 21/2026); APPSC has not announced the exam date yet.'),
