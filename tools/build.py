@@ -1203,7 +1203,7 @@ def FAQ_KFS(total, npapers):
        'all the previous questions of one subject, such as General Kannada or Computer Knowledge. Answers and explanations open with the ₹149 '
        'All-in-One Pass, which covers every exam on the site.'),
       ('When is the KEA FDA and SDA exam in 2027?',
-       'KEA\'s four notifications of 29 October 2026 (5,544 posts with the 113 added on 1 December) fix the Kannada language test for 8 January 2027; the FDA-level papers on 9 January '
+       'KEA\'s four notifications of 29 October 2026 (5,544 posts with the 113 added on 1 December) fix the Kannada language test (moved by KEA\'s notice of 11 December to Saturday 2 January 2027, 3–5 pm); the FDA-level papers on 9 January '
        '(Kalyana Karnataka) and 10 January 2027 (rest of Karnataka); and the SDA-level papers on 16 January (Kalyana Karnataka) and 17 January 2027 '
        '(rest of Karnataka). Paper-1 is from 10.30 am to 12.30 pm and Paper-2 from 2.30 to 4.30 pm. Online applications closed on 4 December 2026, '
        'after two extensions. More answers (admit card, Kannada test, 5th circle rule, cut-off, salary): learnwithanil.in/karnataka-fda-sda/faq.html'),
@@ -13281,7 +13281,7 @@ EXAM_CLOCK = {   # exam id: (exam name, date or None, where the date comes from)
   'karnataka-cst': ('Karnataka Teacher Recruitment 2026 written exam (CST Paper-1 and Paper-2)', None, 'Exam date not announced by the School Education Department as of 6 December 2026; online applications for the 15,000 posts (500 CST) closed on 16 November 2026.'),
   'karnataka-police-si': ('Next Karnataka PSI (Civil) written exam', None, 'No new KSP Police Sub-Inspector notification as of 22 November 2026; the last written exams were held by KEA on 23 January and 3 October 2024.'),
   'karnataka-police-constable': ('Next KSP Police Constable written exam', None, 'The 2026 Civil (2 August), CAR/DAR (6 September) and KSRP/KSISF/IRB Kalyana Karnataka (20 September) written exams are over; no new constable notification as of 22 November 2026.'),
-  'karnataka-fda-sda': ('KEA FDA/SDA competitive exam (FDA-level papers, Kalyana Karnataka)', '2027-01-09', 'KEA notifications of 29 October 2026: Kannada language test 8 January; FDA-level papers 9 (KK) and 10 January (RPC); SDA-level papers 16 (KK) and 17 January 2027 (RPC).'),
+  'karnataka-fda-sda': ('KEA FDA/SDA competitive exam (FDA-level papers, Kalyana Karnataka)', '2027-01-09', 'KEA notifications of 29 October 2026: Kannada language test 2 January (revised 11 Dec); FDA-level papers 9 (KK) and 10 January (RPC); SDA-level papers 16 (KK) and 17 January 2027 (RPC).'),
   'ukpsc-lower-pcs': ('UKPSC Lower PCS Prelims 2026 (Advt. A-1/E-2/DR/LSS/2026-27)', '2026-12-27', 'Proposed date in UKPSC\'s updated exam calendar (notification 115/2026-27); applications under Advt. A-1/E-2/DR/LSS/2026-27 ran from 6 to 26 November 2026. UKPSC confirms the date with the admit cards.'),
   'jkssb-je-civil': ('JKSSB Junior Engineer (Civil) written exam (Advt. 11 of 2026)', None, 'JKSSB Advertisement Notification No. 11 of 2026 (27 October 2026): online applications 30 November to 29 December 2026; JKSSB will notify the exam date separately.'),
   'kerala-psc': ('Next Kerala PSC OMR exams (monthly programme)', None, 'Kerala PSC holds OMR tests every month: the papers here are the Degree Level Preliminary (16 May 2026), Police Constable (20 June 2026) and LGS/LDC SSLC-level Preliminary (1 August 2026); see the monthly exam programme on keralapsc.gov.in.'),

@@ -1068,7 +1068,7 @@ NEW['kea-fda-sda-notification-2026.html'] = dict(   # Anil, 15 Nov 2026: Karnata
     exam='karnataka-fda-sda', board='KEA', site='cetonline.karnataka.gov.in/kea', crumb='KEA FDA SDA Notification 2026', faq_asof='6 December 2026',
     title='KEA FDA SDA Notification 2026: 5,544 Group-C Posts in Karnataka, Exams 8–17 January 2027, Pattern & Previous Papers | Learn with Anil',
     desc='KEA FDA and SDA recruitment 2026: four Karnataka Examinations Authority notifications of 29 October 2026 for 5,431 Group-C posts, 113 more added on '
-         '1 December (5,544 in all), applications closed on 4 December 2026, Kannada language test 8 January and papers 9, 10, 16 and 17 January 2027. '
+         '1 December (5,544 in all), applications closed on 4 December 2026, Kannada language test 2 January (moved from 8 January on 11 December) and papers 9, 10, 16 and 17 January 2027. '
          'Age limit, fee, exam pattern and KEA FDA/SDA previous year papers with answers in Kannada and English.',
     h1='KEA FDA and SDA notification 2026: 5,544 posts, exams in January 2027',
     lede='The Karnataka Examinations Authority (KEA) issued four notifications on 29 October 2026 to fill 5,431 Group-C posts in Karnataka government departments, '
@@ -1085,7 +1085,7 @@ NEW['kea-fda-sda-notification-2026.html'] = dict(   # Anil, 15 Nov 2026: Karnata
       ('Key dates', 'table', [
         ('Notifications', 'ED/KEA/14, 15, 16 and 17/Recruitment/2026, all dated 29 October 2026'),
         ('Online application', '30 October to 4 December 2026 on cetonline.karnataka.gov.in/kea (closed). The first last date, 25 November (fee 26 November), was extended on 24 November and again on 30 November 2026'),
-        ('Kannada language test', 'Friday, 8 January 2027, 3.00 to 5.00 pm (only for candidates who are not exempt)'),
+        ('Kannada language test', 'Saturday, 2 January 2027, 3.00 to 5.00 pm (moved from 8 January by KEA\'s notice of 11 December; only for candidates who are not exempt)'),
         ('FDA-level papers', 'Kalyana Karnataka: Saturday, 9 January 2027 · Rest of Karnataka: Sunday, 10 January 2027'),
         ('SDA-level papers', 'Kalyana Karnataka: Saturday, 16 January 2027 · Rest of Karnataka: Sunday, 17 January 2027'),
         ('Timings', 'Paper-1 10.30 am to 12.30 pm; Paper-2 2.30 to 4.30 pm (offline, OMR)'),
@@ -1122,7 +1122,7 @@ NEW['kea-fda-sda-notification-2026.html'] = dict(   # Anil, 15 Nov 2026: Karnata
     ],
     faqs=[
       ('What is the last date to apply for KEA FDA SDA 2026?', 'Applications are closed. The last date to apply and pay the fee was 4 December 2026, after two extensions (from 25 November, and then from 30 November).'),
-      ('When is the KEA FDA SDA exam 2027?', 'The Kannada language test is on 8 January 2027. FDA-level papers: 9 January (Kalyana Karnataka) and 10 January 2027 (rest of Karnataka). SDA-level papers: 16 January (Kalyana Karnataka) and 17 January 2027 (rest of Karnataka). Paper-1 is from 10.30 am and Paper-2 from 2.30 pm.'),
+      ('When is the KEA FDA SDA exam 2027?', 'The Kannada language test is on 2 January 2027 (moved from 8 January). FDA-level papers: 9 January (Kalyana Karnataka) and 10 January 2027 (rest of Karnataka). SDA-level papers: 16 January (Kalyana Karnataka) and 17 January 2027 (rest of Karnataka). Paper-1 is from 10.30 am and Paper-2 from 2.30 pm.'),
       ('How many vacancies are there in KEA FDA SDA 2026?', '5,544: 5,431 in the four notifications of 29 October 2026 (2,163 FDA-level and 2,070 SDA-level posts for the rest of Karnataka, 563 FDA-level and 635 SDA-level posts for Kalyana Karnataka) and 113 added on 1 December 2026.'),
       ('Is the KEA FDA SDA exam conducted by KPSC?', 'No. These 2026 Group-C posts are being filled by the Karnataka Examinations Authority (KEA), which also conducted the Group-C exams of its 2025 recruitment.'),
       ('What is the KEA FDA SDA exam pattern?', 'Two OMR papers of 100 questions and 100 marks each, 2 hours each: Paper-1 General Knowledge and Paper-2 General Kannada, General English and Computer Knowledge, with a quarter mark deducted for each wrong answer. At least 35% is needed.'),
