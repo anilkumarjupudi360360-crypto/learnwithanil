@@ -386,7 +386,7 @@ def page(dist_site):
                      f'with section-wise analysis and PDFs.</p><span class="go">Mains tests →</span></a></div></div></section>') if pm else '')
     live_desc = ' and '.join(f'{p["name"]} Grand Test' + ('s ' if sum(t['paper'] == p['id'] for t in conf_tests) > 1 else ' ') + _ranges([t['n'] for t in conf_tests if t['paper'] == p['id']]) for p in PAPERS if any(t['paper'] == p['id'] for t in conf_tests)) or 'first tests coming soon'
     buy = S.get('buy', '')
-    buy_btn = (f'<a class="btn btn-gold" href="/appsc-group-2/?buy=pyq" data-buy>Get the All-in-One Pass · ₹{PRICE}</a>'
+    buy_btn = (f'<a class="btn btn-gold" href="/appsc-group-2/?buy=pyq" data-buy>🔒 Get the All-in-One Pass</a>'
                '<button class="btn btn-secondary" type="button" data-act="passcheck" style="width:100%;margin-top:8px">I have the All-in-One Pass · open the tests</button>')
     samples = S.get('samples', [])
     sample_html = ''

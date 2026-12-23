@@ -2247,6 +2247,52 @@ TGL_PAPERS = [
   _tgl('tl24b', 2024, '3-year LLB', 'Shift 2', '3 June 2024', 'టీజీ లాసెట్ 2024 — మూడేళ్ల ఎల్‌ఎల్‌బీ (షిఫ్ట్ 2)'),
   _tgl('tl24c', 2024, '5-year LLB', '', '3 June 2024', 'టీజీ లాసెట్ 2024 — ఐదేళ్ల ఎల్‌ఎల్‌బీ'),
 ]
+# ---------- AP EAPCET (Engineering stream) ----------
+# Anil, 23 Dec 2026: "can u do all at a time" (next-15 tasks). APSCHE's Master Question Papers with Preliminary Keys from
+# cets.apsche.ap.gov.in/EAPCET (conducted by JNTU Kakinada): Engineering 12 May 2026, Forenoon and Afternoon. APSCHE has not published a final key;
+# five answers where the preliminary key is provably wrong (S1 Q26, Q41; S2 Q6, Q7, Q14) show the correct option and say so. Work files: /home/claude/apeapcet.
+EAP_BLURB = ('AP EAPCET Engineering: 160 multiple-choice questions in 180 minutes on a computer, in English and Telugu, 1 mark each with no negative '
+             'marking: Mathematics 80, Physics 40 and Chemistry 40.')
+def _eap(pid, year, day, shift, sess, te):
+    sl = f'ap-eapcet-{year}-engineering-{day.lower().replace(" ", "-")}-shift-{shift}'
+    return dict(id=pid, file=f'{sl}.txt', year=year, stage='Engineering', short=f'EAPCET {year} · {day} · Shift {shift}',
+                kwname=f'AP EAPCET {year} Engineering {day} Shift {shift}',
+                title=f'AP EAPCET {year} Engineering Question Paper ({day} {year}, Shift {shift}, {sess})',
+                notif=f'AP EAPCET {year} · Engineering · {day} · Shift {shift}', held=f'{day} {year}',
+                key="APSCHE's preliminary key (master question paper)", fmt='mcq', slug=f'{sl}-question-paper-with-answers',
+                te_paper=te, blurb=EAP_BLURB, mins=180)
+EAP_PAPERS = [
+  _eap('ep26a', 2026, '12 May', 1, 'Forenoon', 'ఏపీ ఈఏపీసెట్ 2026 — ఇంజినీరింగ్, 12 మే, షిఫ్ట్ 1'),
+  _eap('ep26b', 2026, '12 May', 2, 'Afternoon', 'ఏపీ ఈఏపీసెట్ 2026 — ఇంజినీరింగ్, 12 మే, షిఫ్ట్ 2'),
+]
+EAP_SUBJECTS = [
+  ('mat', 'Mathematics', 'mathematics', ['Functions & Algebra', 'Matrices & Determinants', 'Complex Numbers', 'Trigonometry', 'Vector Algebra',
+                                         'Coordinate Geometry', 'Calculus', 'Probability & Statistics']),
+  ('phy', 'Physics', 'physics', ['Mechanics', 'Properties of Matter & Thermodynamics', 'Waves & Optics', 'Electricity & Magnetism', 'Modern Physics & Electronics']),
+  ('che', 'Chemistry', 'chemistry', ['Physical Chemistry', 'Inorganic Chemistry', 'Organic Chemistry']),
+]
+EAP_SUBJ_TE = {'mat': 'గణితం', 'phy': 'భౌతిక శాస్త్రం', 'che': 'రసాయన శాస్త్రం'}
+
+
+def FAQ_EAP(total, npapers):
+    return [
+      ('Where are the AP EAPCET previous year question papers with answers?',
+       'APSCHE publishes the master question papers with the preliminary key on cets.apsche.ap.gov.in after the exam. This page has the AP EAPCET 2026 '
+       f'Engineering papers of 12 May 2026 (Shift 1, forenoon, and Shift 2, afternoon), {total} questions in English and Telugu, each with the answer '
+       'and a worked solution.'),
+      ('Are the answers official?',
+       'The answers are the options marked correct in APSCHE\'s Master Question Paper with Preliminary Key; APSCHE has not published a final key on its '
+       'website. In five questions the preliminary key is provably wrong (Shift 1 Q26 and Q41, Shift 2 Q6, Q7 and Q14): there the correct option is '
+       'shown, and the solution says which option the preliminary key marked.'),
+      ('What is the AP EAPCET Engineering exam pattern?',
+       '160 multiple-choice questions in 180 minutes, taken on a computer: Mathematics 80, Physics 40 and Chemistry 40. Each question carries 1 mark and '
+       'there is no negative marking. Questions are shown in English and Telugu (or Urdu).'),
+      ('Can I take these papers as mock tests?',
+       'Yes. Each shift can be taken as a timed 180-minute mock test, and the sectional tests take all the previous questions of one subject. '
+       'Answers and solutions open with the ₹149 All-in-One Pass, which covers every exam on the site.'),
+    ]
+
+
 APL_SUBJECTS = [
   ('law', 'Aptitude for the Study of Law', 'legal-aptitude', ['Constitutional Law', 'Contracts & Torts', 'Criminal Law', 'Legal Reasoning & Maxims', 'Legal Awareness & Other Laws']),
   ('gk', 'General Knowledge & Mental Ability', 'general-knowledge', ['History & Culture', 'Geography & Environment', 'Polity & Constitution', 'Economy', 'Science & Technology', 'General Awareness', 'Mental Ability']),
@@ -2682,6 +2728,41 @@ def FAQ_RRS(total, npapers):
        'Yes. Every paper can be taken as a timed mock test, and the sectional tests take all the previous questions of one subject, such as Rajasthan GK. '
        'Answers and explanations open with the ₹149 All-in-One Pass, which covers every exam on the site.'),
     ]
+
+# ---------- RPSC RAS Prelims (Raj. State and Sub. Services Combined Competitive Pre Exam) ----------
+# Anil, 23 Dec 2026: "ok pls go ahead" (RPSC RAS Prelims in the next-15 list). RPSC's own question paper (Paper Code 29, ANK-26, G.K. & G.S., exam of
+# 6 December 2026, from rpsc.rajasthan.gov.in > Previous Question Papers) with RPSC's final answer key published 22 December 2026 (Q53 deleted).
+# Work files: /home/claude/ras.
+RAS_PAPERS = [
+  dict(id='ra26', file='rpsc-ras-prelims-2026-gk-gs.txt', year=2026, stage='Prelims', short='RAS Prelims 2026 · 6 December',
+       title='RPSC RAS Prelims 2026 Question Paper with Answers (General Knowledge & General Science, 6 December 2026)',
+       notif='RPSC RAS Pre 2026 · G.K. & G.S. · Paper Code 29', held='6 December 2026', key="RPSC's final answer key (22 December 2026)",
+       fmt='mcq', slug='rpsc-ras-prelims-2026-question-paper-with-answers', kwname='RPSC RAS Prelims 2026',
+       hi_paper='राज्य एवं अधीनस्थ सेवाएं संयुक्त प्रतियोगी (प्रारंभिक) परीक्षा 2026 — सामान्य ज्ञान एवं सामान्य विज्ञान',
+       blurb=('RPSC OMR paper of 150 questions (200 marks) in 3 hours, printed in English and Hindi, with one-third of the marks of a question cut '
+              'for a wrong answer. Option (5) "Question not attempted" is an OMR rule, not an answer, so it is left out here.'), mins=180),
+]
+
+
+def FAQ_RAS(total, npapers):
+    return [
+      ('Where can I get the RPSC RAS Prelims 2026 question paper with answers?',
+       f'This page has the RAS Prelims 2026 paper (General Knowledge & General Science, held 6 December 2026, Paper Code 29): {total} questions in '
+       'English and Hindi, each with RPSC\'s final answer and an explanation.'),
+      ('Are the answers official?',
+       'Yes. Every answer is from the final answer key the Rajasthan Public Service Commission published on 22 December 2026. RPSC deleted question 53, '
+       'so it is left out. The explanations are written by Learn with Anil.'),
+      ('What is the RAS Prelims exam pattern?',
+       'One objective paper on General Knowledge and General Science: 150 questions for 200 marks in 3 hours, with one-third of the marks of a question '
+       'cut for a wrong answer. A fifth bubble, "Question not attempted", must be filled for a question left blank. The Prelims only qualifies '
+       'candidates for the RAS Mains.'),
+      ('Is the paper in Hindi?',
+       'Yes. RPSC prints the paper in English and Hindi. Tap हिंदी at the top of the page to read the questions in Hindi.'),
+      ('Can I take this paper as a mock test?',
+       'Yes. The paper can be taken as a timed 3-hour mock test, and the sectional tests take all the questions of one subject, such as Rajasthan GK. '
+       'Answers and explanations open with the ₹149 All-in-One Pass, which covers every exam on the site.'),
+    ]
+
 
 # ---------- CG Vyapam (Chhattisgarh Karmchari Chayan Mandal, CGSSB) Group-2 Sub-group-02 (G20227) ----------
 # Anil, 15 Nov 2026: "Chhattisgarh Vyapam Group 2 (27 Nov)". CGSSB detailed advertisement of 5 Nov 2026: 1,703 posts (Assistant Grade-3 1,206, ASI,
@@ -3214,6 +3295,14 @@ KLP_PAPERS = [
        title='Kerala PSC Peon / Watchman, Guard & Last Grade Servants Exam 2026 (1 July) Question Paper 062/2026', notif='Kerala PSC question paper 062/2026 · Booklet A',
        held='1 July 2026', key="Kerala PSC's final answer key", fmt='mcq', slug='kerala-psc-peon-watchman-2026-question-paper-with-answers',
        kwname='Kerala PSC Peon Watchman 2026', blurb=KLP_BLURB, mins=75),
+  dict(id='kv26', file='kerala-psc-village-field-assistant-2026.txt', year=2026, stage='Written', short='Village Field Assistant 2026 · 31 October',
+       title='Kerala PSC Village Field Assistant Exam 2026 (31 October) Question Paper 094/2026', notif='Kerala PSC question paper 094/2026 · Booklet A',
+       held='31 October 2026', key="Kerala PSC's final answer key", fmt='mcq', slug='kerala-psc-village-field-assistant-2026-question-paper-with-answers',
+       kwname='Kerala PSC Village Field Assistant 2026', blurb=KLP_BLURB, mins=90),
+  dict(id='ks26', file='kerala-psc-special-branch-assistant-2026.txt', year=2026, stage='Written', short='Special Branch Assistant (SBCID) 2026 · 28 October',
+       title='Kerala PSC Special Branch Assistant (SBCID) Exam 2026 (28 October) Question Paper 093/2026', notif='Kerala PSC question paper 093/2026 · Booklet A',
+       held='28 October 2026', key="Kerala PSC's final answer key", fmt='mcq', slug='kerala-psc-special-branch-assistant-2026-question-paper-with-answers',
+       kwname='Kerala PSC Special Branch Assistant 2026', blurb=KLP_BLURB, mins=90),
 ]
 KLP_SUBJECTS = [
   ('hist', 'History', 'history', ['Ancient India', 'Medieval India', 'Modern India', 'World History']),
@@ -3259,7 +3348,7 @@ def FAQ_KLP(total, npapers):
     return [
       ('Where can I get Kerala PSC previous year question papers with answers?',
        f'This page has {total} questions from {npapers} Kerala PSC OMR papers of 2026: the Degree Level Preliminary (048/2026, 16 May), four Last '
-       'Grade Servants, Storeman and LDC SSLC-level Preliminary papers (066/2026, 18 July; 072/2026 and 073/2026, 1 August; 080/2026, 22 August), the Peon / Watchman / LGS test (062/2026, 1 July), the Police Constable / Woman '
+       'Grade Servants, Storeman and LDC SSLC-level Preliminary papers (066/2026, 18 July; 072/2026 and 073/2026, 1 August; 080/2026, 22 August), the Peon / Watchman / LGS test (062/2026, 1 July), the Village Field Assistant test (094/2026, 31 October), the Special Branch Assistant (SBCID) test (093/2026, 28 October), the Police Constable / Woman '
        'Police Constable test (58/2026, 20 June), the LDC / Assistant / Sergeant test (069/2026, 25 July) and the Accountant / Junior Accountant test (041/2026, 25 April). Each is Kerala PSC\'s own '
        'Booklet A, with every answer from its final answer key and an explanation.'),
       ('Are the answers official?',
@@ -3281,6 +3370,66 @@ def FAQ_KLP(total, npapers):
       ('Is there a Kerala PSC mock test?',
        'Yes. Each paper can be taken as a full 75-minute mock test with negative marking. Answers and explanations open with the ₹149 All-in-One Pass, '
        'which covers every exam on the site.'),
+      ('Do I need to register?',
+       'Only once, and it is free. Before your first quiz or test you enter your name, phone, email and district one time; after that one ₹149 '
+       'All-in-One Pass opens the previous papers of every exam for 12 months. There is no password.'),
+    ]
+
+# ---------- Karnataka Forest Department: Beat Forester (Gasthu Aranya Palaka / Aranya Rakshak, Forest Guard) ----------
+# Anil, 23 Dec 2026 ("pls upload them" / "pls add it also"): the written exams of 5 December 2021 (Forest Guard, booklet FG-21 series B, Kannada only:
+# English translation by Learn with Anil; the department's key for FG-21 Set-B) and 20 July 2025 (540 posts, notification of 17.11.2023, booklet
+# version C in English and Kannada; the department's key answers published 25 July 2025, read on aranya.gov.in). Work files: /home/claude/fg, /home/claude/fg25.
+KBF_BLURB = ('Karnataka Forest Department written exam for Beat Forester (Forest Guard): 100 objective questions, 100 marks, 2 hours, '
+             'Mathematics 40 and General Knowledge 60 at II PUC level, with environment, forests and wildlife questions.')
+def _kbf(pid, year, short, title, notif, held, key, file_, slug, kwname, kn_paper):
+    return dict(id=pid, file=file_, year=year, stage='Written', short=short, title=title, notif=notif, held=held, key=key, fmt='mcq', slug=slug,
+                kwname=kwname, kn_paper=kn_paper, blurb=KBF_BLURB, mins=120)
+KBF_PAPERS = [
+  _kbf('kbf25', 2025, 'Beat Forester 2025 · 20 July', 'Karnataka Beat Forester 2025 (20 July) Written Exam',
+       'Karnataka Forest Department, 540 Gasthu Aranya Palaka (Beat Forester) posts, notification of 17 November 2023 · booklet version C',
+       '20 July 2025', "the Forest Department's key answers (25 July 2025)", 'karnataka-beat-forester-2025.txt',
+       'karnataka-beat-forester-2025-question-paper-with-answers', 'Karnataka Beat Forester 2025', 'ಗಸ್ತು ಅರಣ್ಯ ಪಾಲಕ 2025 (20 ಜುಲೈ)'),
+  _kbf('kbf21', 2021, 'Forest Guard 2021 · 5 December', 'Karnataka Forest Guard 2021 (5 December) Written Exam',
+       'Karnataka Forest Department, Forest Guard (Aranya Rakshak) recruitment · booklet FG-21, series B (printed in Kannada; English translation by Learn with Anil)',
+       '5 December 2021', "the Forest Department's key answers for FG-21 Set-B", 'karnataka-forest-guard-2021.txt',
+       'karnataka-forest-guard-2021-question-paper-with-answers', 'Karnataka Forest Guard 2021', 'ಅರಣ್ಯ ರಕ್ಷಕ 2021 (5 ಡಿಸೆಂಬರ್)'),
+]
+KBF_SUBJECTS = [
+  ('mat', 'Mathematics', 'mathematics', ['Arithmetic', 'Number System', 'Algebra', 'Matrices, Vectors & LPP', 'Calculus',
+                                         'Geometry, Mensuration & Trigonometry', 'Probability & Statistics', 'Reasoning']),
+  ('env', 'Environment, Forests & Wildlife', 'environment-forests-wildlife', ['Forests & Wildlife', 'Environment & Ecology', 'Pollution & Climate Change',
+                                                                              'Conventions & Organisations']),
+  ('his', 'History & Culture', 'history-culture', ['Ancient India', 'Medieval India', 'Freedom Struggle', 'Karnataka History', 'Art & Culture']),
+  ('geo', 'Geography', 'geography', ['Indian Geography', 'Karnataka Geography', 'World Geography']),
+  ('pol', 'Indian Polity', 'indian-polity', ['Constitution & Polity', 'Governance', 'Panchayat Raj & Local Bodies']),
+  ('eco', 'Economy', 'economy', ['Indian Economy', 'Money, Banking & Budget', 'Schemes & Development']),
+  ('sci', 'General Science', 'general-science', ['Physics', 'Chemistry', 'Biology & Health', 'Science & Technology']),
+  ('cur', 'Current Affairs & Sports', 'current-affairs', ['National', 'Karnataka', 'Sports']),
+]
+KBF_SUBJ_KN = {'mat': 'ಗಣಿತ', 'env': 'ಪರಿಸರ, ಅರಣ್ಯ ಮತ್ತು ವನ್ಯಜೀವಿ', 'his': 'ಇತಿಹಾಸ ಮತ್ತು ಸಂಸ್ಕೃತಿ', 'geo': 'ಭೂಗೋಳ', 'pol': 'ಭಾರತದ ರಾಜ್ಯಶಾಸ್ತ್ರ',
+               'eco': 'ಅರ್ಥಶಾಸ್ತ್ರ', 'sci': 'ಸಾಮಾನ್ಯ ವಿಜ್ಞಾನ', 'cur': 'ಪ್ರಚಲಿತ ವಿದ್ಯಮಾನಗಳು ಮತ್ತು ಕ್ರೀಡೆ'}
+
+
+def FAQ_KBF(total, npapers):
+    return [
+      ('Where can I get the Karnataka Beat Forester (Forest Guard) previous year question papers with answers?',
+       f'This page has {total} questions from the Karnataka Forest Department\'s written exams of 20 July 2025 (540 Beat Forester posts, booklet version C) '
+       'and 5 December 2021 (Forest Guard, booklet FG-21 series B), each with the department\'s key answer and an explanation in English and Kannada.'),
+      ('Are the answers official?',
+       'Yes. The 2025 answers are from the key answers the Forest Department published on 25 July 2025 for booklet version C, and the 2021 answers from its key '
+       'for FG-21 Set-B. Where a key answer looks doubtful, the explanation says so. The explanations are written by Learn with Anil.'),
+      ('Is the Beat Forester exam in Kannada or English?',
+       'The 2025 booklet was printed in English and Kannada, and both are shown here. The 2021 booklet was printed in Kannada only: the Kannada text is shown '
+       'as printed, and the English version is Learn with Anil\'s translation.'),
+      ('What is the Karnataka Beat Forester exam pattern?',
+       'One objective paper of 100 questions and 100 marks in 2 hours: Mathematics 40 and General Knowledge 60, at II PUC level. Both papers here have 40 '
+       'mathematics questions (II PUC algebra, calculus, matrices, probability and arithmetic in 2025; arithmetic and reasoning in 2021) and 60 GK questions with '
+       'many on environment, forests and wildlife. In 2026 the exam is conducted by KEA, with 0.25 mark deducted for each wrong answer.'),
+      ('Is Forest Guard the same as Beat Forester?',
+       'Yes. The Forest Department notifies the post as Gasthu Aranya Palaka (Beat Forester); the recruitment rules call it Aranya Rakshak (Forest Guard).'),
+      ('Is there a Karnataka Beat Forester mock test?',
+       'Yes. Each paper can be taken as a full 2-hour mock test, and the subject-wise tests take all previous questions of one subject. Answers and explanations '
+       'open with the ₹149 All-in-One Pass, which covers every exam on the site.'),
       ('Do I need to register?',
        'Only once, and it is free. Before your first quiz or test you enter your name, phone, email and district one time; after that one ₹149 '
        'All-in-One Pass opens the previous papers of every exam for 12 months. There is no password.'),
@@ -4665,6 +4814,53 @@ AEXE_PAPERS = [
        blurb='Screening Test 500E: Part A General Studies & Mental Ability (the same 50 as in 500C) and Part B Electrical Engineering (100).' + _AEXE_REC),
 ]
 
+# APPSC Assistant Engineer in various Engineering Subordinate Services (Anil, 23 Dec 2026: "is the AE exam pyqs of ap not added to website ?" ->
+# "pls go ahead"). Exam id appsc-ae. APPSC's final keys from psc.ap.gov.in (KeysToPapers): Notification 20/2025 (booklet MC/EA/610 Series A, 30 Jan 2026,
+# boxed answers; Paper I is the common GS/CP/600 paper, same source as x26a) and Notification 11/2021 (CBT 14-15 May 2022, options ticked in green).
+AENG_SUBJECTS = AEXE_SUBJECTS
+AENG_SUBJ_TE = AEXE_SUBJ_TE
+_AENG26 = 'Notification 20/2025 · Series A'
+_AENG22 = 'Notification 11/2021 · CBT'
+AENG_PAPERS = [
+  dict(id='ae26a', file='appsc-ae-2026-paper1-gsma.txt', year=2026, stage='Written Examination Paper I', short='AE 2026 Paper 1 (GS & MA)',
+       kwname='APPSC AE 2026 Paper 1 General Studies & Mental Ability',
+       title='APPSC Assistant Engineer 2026: Paper I (General Studies & Mental Ability)', notif=_AENG26, held='27 January 2026',
+       key="APPSC's final key", fmt='mcq', slug='appsc-ae-2026-paper-1-general-studies-mental-ability-question-paper-with-answers',
+       alt='General Studies & Mental Ability', te_paper='పేపర్-1 జనరల్ స్టడీస్ & మెంటల్ ఎబిలిటీ',
+       blurb='Paper I: General Studies & Mental Ability, the common APPSC paper (booklet GS/CP/600) of 27 January 2026 set for AE, AEE, AMVI and other notifications, 150 questions, 150 marks, 150 minutes, in English and Telugu.'),
+  dict(id='ae26b', file='appsc-ae-2026-paper2-civil-mechanical.txt', year=2026, stage='Written Examination Paper II', short='AE 2026 Paper 2 (Civil & Mech)',
+       kwname='APPSC AE 2026 Paper 2 Civil and Mechanical Engineering',
+       title='APPSC Assistant Engineer 2026: Paper II (Civil & Mechanical Engineering, Common)', notif=_AENG26, held='30 January 2026',
+       key="APPSC's final key", fmt='mcq', slug='appsc-ae-2026-paper-2-civil-mechanical-engineering-question-paper-with-answers',
+       alt='Civil & Mechanical Engineering (Common)', te_paper='పేపర్-2 సివిల్ & మెకానికల్ ఇంజనీరింగ్', en_only=True,
+       blurb='Paper II: Civil & Mechanical Engineering (Common), booklet MC/EA/610: strength of materials, engineering mechanics, fluid mechanics and hydraulic machines, 150 questions, 150 marks, 150 minutes, in English.'),
+  dict(id='ae22a', file='appsc-ae-2022-paper1-gsma.txt', year=2022, stage='Written Examination Paper I', short='AE 2022 Paper 1 (GS & MA)',
+       kwname='APPSC AE 2022 Paper 1 General Studies & Mental Ability',
+       title='APPSC Assistant Engineer 2022: Paper I (General Studies & Mental Ability)', notif=_AENG22, held='15 May 2022',
+       key="APPSC's final key", fmt='mcq', slug='appsc-ae-2022-paper-1-general-studies-mental-ability-question-paper-with-answers',
+       alt='General Studies & Mental Ability', te_paper='పేపర్-1 జనరల్ స్టడీస్ & మెంటల్ ఎబిలిటీ', en_only=True,
+       blurb='Paper I: General Studies & Mental Ability, computer-based test of 15 May 2022 (shift 1), 150 questions, here in English.'),
+  dict(id='ae22b', file='appsc-ae-2022-paper2-civil-mechanical.txt', year=2022, stage='Written Examination Paper II', short='AE 2022 Paper 2 (Civil/Mech)',
+       kwname='APPSC AE 2022 Paper 2 Civil and Mechanical Engineering',
+       title='APPSC Assistant Engineer 2022: Paper II (Civil/Mechanical Engineering, Common)', notif=_AENG22, held='15 May 2022',
+       key="APPSC's final key", fmt='mcq', slug='appsc-ae-2022-paper-2-civil-mechanical-engineering-question-paper-with-answers',
+       alt='Civil/Mechanical Engineering (Common)', te_paper='పేపర్-2 సివిల్ / మెకానికల్ ఇంజనీరింగ్', en_only=True,
+       blurb='Paper II: Civil/Mechanical Engineering (Common): strength of materials, structures, fluid mechanics and hydraulic machines, computer-based test of 15 May 2022 (shift 2), 150 questions, in English.'),
+  dict(id='ae22c', file='appsc-ae-2022-paper2-environmental-civil.txt', year=2022, stage='Written Examination', short='AE 2022 Environmental/Civil',
+       kwname='APPSC AE 2022 Environmental Engineering and Civil Engineering',
+       title='APPSC Assistant Engineer 2022: Environmental Engineering/Civil Engineering (Common)', notif=_AENG22, held='14 May 2022',
+       key="APPSC's final key", fmt='mcq', slug='appsc-ae-2022-environmental-civil-engineering-question-paper-with-answers',
+       alt='Environmental Engineering/Civil Engineering (Common)', te_paper='ఎన్విరాన్‌మెంటల్ / సివిల్ ఇంజనీరింగ్', en_only=True,
+       blurb='Environmental Engineering/Civil Engineering (Common): RCC and steel, water supply and wastewater, soil mechanics, surveying, hydrology, irrigation and transportation, computer-based test of 14 May 2022 (shift 1), 150 questions, in English.'),
+]
+AENG_OFFICIAL = [
+  ('appsc-aee-2026-paper1-gsma-final-key-official.pdf', '2026 Paper I GS & MA (GS/CP/600, common paper, final key, 14.7 MB)'),
+  ('appsc-ae-2026-paper2-civil-mechanical-final-key-official.pdf', '2026 Paper II Civil & Mechanical (final key, 6.4 MB)'),
+  ('appsc-ae-2022-paper1-gsma-final-key-official.pdf', '2022 Paper I GS & MA (final key, 1.8 MB)'),
+  ('appsc-ae-2022-paper2-civil-mechanical-final-key-official.pdf', '2022 Civil/Mechanical (final key, 3.2 MB)'),
+  ('appsc-ae-2022-paper2-environmental-civil-final-key-official.pdf', '2022 Environmental/Civil (final key, 2.3 MB)'),
+]
+
 # TGPSC (formerly TSPSC) Assistant Executive Engineer, Civil (Anil, 8 Dec 2026: "pls add these pyqs ... specially civil engineer exam").
 # Exam id tgpsc-aee (the start-page tile). Source: TSPSC's own master question paper of the AEE (Civil) computer-based test of
 # 20 September 2015 (Notification 8/2015), the "AEE-CIVIL" file under Old Question Papers on websitenew.tgpsc.gov.in, with the key
@@ -5293,7 +5489,8 @@ RRB_OA_SUBJECTS = [   # IBPS RRB Office Assistant (Clerk) Prelims: Reasoning 40 
 ]
 BANK_SUBJ_HI = {'eng': 'अंग्रेज़ी भाषा', 'qa': 'संख्यात्मक अभियोग्यता', 'rea': 'तर्कशक्ति', 'pkit': 'व्यावसायिक ज्ञान: आईटी अधिकारी',
                 'pkag': 'व्यावसायिक ज्ञान: कृषि क्षेत्र अधिकारी', 'pkhr': 'व्यावसायिक ज्ञान: मानव संसाधन अधिकारी', 'pkmk': 'व्यावसायिक ज्ञान: विपणन अधिकारी'}
-MOCKONLY = {'sbi-po', 'ibps-so', 'ibps-rrb', 'haryana-cet-group-d', 'tgpsc-mpso-aso', 'tgpsc-eo'}   # exams with a mock series and no previous papers on the site
+NOTESONLY = {'tgfsl-computers': 'Live · 16 free chapters + book'}   # exams with notes/books and no MCQ papers (TG FSL Computers: descriptive exam; Anil, 23 Dec 2026: "pls place this exam and book live all other exams")
+MOCKONLY = {'sbi-po', 'ibps-so', 'ibps-rrb', 'haryana-cet-group-d', 'tgpsc-mpso-aso', 'tgpsc-eo', 'nabard-grade-a'}   # exams with a mock series and no previous papers on the site
 def mo_nopub(conf):   # why a mock-only exam has no previous papers (conf 'nopub'; default: the board does not publish them), 20 Dec 2026
     return conf.get('nopub') or f"{conf['board']} does not publish its question papers, and the memory-based papers online are coaching institutes' write-ups"
 def mo_sec_limit(mk):   # sectional tests: the real section limit where the pack has one (bank exams: pmins), else a share of the full time
@@ -5425,7 +5622,7 @@ def FAQ_GNM(total, npapers):
        'TGPSC\'s notification says the exam will be held tentatively in January 2027, by OMR or computer-based test, with hall tickets about 7 days '
        'before. The exact date has not been announced yet (as of 20 December 2026).'),
       ('What are the Ganana MPSO-ASO mock tests built on?',
-       'Paper I is built on TSPSC\'s own General Studies papers (AMVI 2023 Paper I for Mock 1, HMWSSB Manager 2015 Paper I for Mock 2), with '
+       'Paper I is built on TSPSC\'s own General Studies papers (AMVI 2023 Paper I for Mock 1, HMWSSB Manager 2015 Paper I for Mock 2, Group-II 2024 Paper I for Mock 3, Group-I Prelims 2024 for Mock 4, Group-II 2016 Paper I for Mock 5), with '
        'new questions on current affairs of 2026, Telangana history, movement, economy and schemes, polity, geography, science, reasoning and English. '
        'Paper II is built on APPSC\'s Assistant Statistical Officer Paper II of 2022 and 2025 and covers every unit of the MPSO / ASO Statistics syllabus.'),
       ('Are the mock tests in Telugu?',
@@ -5501,6 +5698,55 @@ def _ncert():
     return ncert
 
 
+# ---------- NABARD Grade A (Assistant Manager, RDBS / Rajbhasha), Phase I Prelims, mock tests only ----------
+# Anil, 23 Dec 2026: "pls add these exam pyqs.....and start test series...upload first test....and give material for current affairs of this exam!!"
+# (Advt. No. 06/Grade A/2026-27; Prelims 1 February 2027). NABARD does not release its papers (the advertisement says the papers are "not shared
+# with anybody even after the examination"), so there are no PYQs to publish: original Learn with Anil mocks in the exact Phase I pattern
+# (Reasoning 20, English 30, Computer 20, Quant 20, Decision Making 10, GA 20, ESI 40, ARD 40 = 200 Q / 120 min). Private source /home/claude/nbm;
+# sealed src/nabard-grade-a-mocks/ (tools/mk_seal.py scheme). Ids "bk-" (All-in-One Pass). Every puzzle checked by computer for one solution.
+NB_SUBJECTS = [
+  ('rea', 'Reasoning', 'reasoning', BANK_SUBJECTS[2][3]),
+  ('eng', 'English Language', 'english', BANK_SUBJECTS[0][3]),
+  ('cmp', 'Computer Knowledge', 'computer-knowledge', ['Computer Fundamentals', 'Software & Operating Systems', 'Networking & Internet', 'Cyber Security']),
+  ('qa', 'Quantitative Aptitude', 'quantitative-aptitude', BANK_SUBJECTS[1][3]),
+  ('dm', 'Decision Making', 'decision-making', ['Decision Making']),
+  ('ga', 'General Awareness', 'general-awareness', ['Banking & Financial Awareness', 'Economy & Current Affairs']),
+  ('esi', 'Economic & Social Issues', 'economic-social-issues', ['Indian Economy: Structure & Reforms', 'Inflation', 'Poverty & Employment',
+                                                               'Population & Demography', 'Agriculture, Food Security & Rural Credit', 'Industry & Labour',
+                                                               'Banking & Financial Sector Reforms', 'International Institutions',
+                                                               'Social Structure & Social Issues', 'Social Justice']),
+  ('ard', 'Agriculture & Rural Development', 'agriculture-rural-development', ['Agronomy & Crop Production', 'Soil & Water Conservation',
+                                                                             'Irrigation & Water Management', 'Farm & Agri Engineering', 'Plantation & Horticulture',
+                                                                             'Animal Husbandry', 'Fisheries', 'Forestry', 'Agriculture Extension',
+                                                                             'Ecology & Climate Change', 'Present Scenario of Indian Agriculture', 'Rural Development']),
+]
+NB_SUBJ_HI = {'rea': 'तर्कशक्ति', 'eng': 'अंग्रेज़ी भाषा', 'cmp': 'कंप्यूटर ज्ञान', 'qa': 'संख्यात्मक अभियोग्यता', 'dm': 'निर्णय क्षमता',
+              'ga': 'सामान्य जागरूकता', 'esi': 'आर्थिक और सामाजिक मुद्दे', 'ard': 'कृषि और ग्रामीण विकास'}
+
+
+def FAQ_NABARD(total, npapers):
+    return [
+      ('Are there NABARD Grade A previous year question papers on Learn with Anil?',
+       'No, and none can be published: NABARD does not release its question papers. Its own advertisement (No. 06/Grade A/2026-27) says the test papers are not '
+       'shared with anybody even after the examination. The "memory-based" papers online are coaching institutes\' own write-ups, so Learn with Anil does not copy '
+       'them. This page has Learn with Anil\'s own Grameen Grade A mock tests in NABARD\'s exact Phase I pattern, with an explanation for every answer.'),
+      ('What is the NABARD Grade A 2026-27 Phase I (Prelims) exam pattern?',
+       '200 questions, 200 marks, 120 minutes in all: Reasoning 20, English Language 30, Computer Knowledge 20, Quantitative Aptitude 20 and Decision Making 10 '
+       '(the qualifying section), and General Awareness 20, Economic & Social Issues 40 and Agriculture & Rural Development 40 (the merit section). Shortlisting for '
+       'the Mains is on the merit-section marks only; a quarter of the marks is deducted for each wrong answer.'),
+      ('When is the NABARD Grade A 2026-27 exam?',
+       'Online application: 23 December 2026 to 11 January 2027 at nabard.org. Phase I (Prelims): 1 February 2027. Phase II (Mains, RDBS and Rajbhasha): 14 March '
+       '2027. The psychometric test dates will be announced later. There are 158 posts: 150 Assistant Manager (RDBS), 4 Rajbhasha and 4 Protocol & Security.'),
+      ('What study material is there for NABARD Grade A?',
+       'The book "NABARD Grade A Current Affairs 2026" (banking, economy, Budget 2026-27, agriculture and rural development, schemes and climate) is on the study '
+       'material page; it covers the General Awareness, ESI and ARD news that the merit section asks about.'),
+      ('Are the mock tests in Hindi?',
+       'Yes. Every question can be read in Hindi or English, as in NABARD\'s own exam; the English Language section is in English only.'),
+      ('How much do the mock tests cost?',
+       'They are included in the ₹149 All-in-One Pass, which opens every exam, mock series and study book on Learn with Anil for 12 months.'),
+    ]
+
+
 def bank_confs():
     return [
       dict(id='sbi-po', dir='sbi-po', src='sbi-po', key='sbi-po', name='SBI PO', short='SBI PO', seo='SBI PO', mockonly=True,
@@ -5542,6 +5788,29 @@ def bank_confs():
                            'new questions in English and Hindi with an explanation for every answer, as full mocks or sectional tests, in the ₹149 All-in-One Pass.'),
            eyebrow='IBPS · Regional Rural Banks · Office Assistant (Clerk) Prelims mock tests',
            papers_note='IBPS does not publish its RRB question papers, so this page has Learn with Anil\'s own mock tests, not previous papers.'),
+      dict(id='nabard-grade-a', dir='nabard-grade-a', src='nabard-grade-a', key='nabard-grade-a', name='NABARD Grade A', short='NABARD Grade A', seo='NABARD Grade A', mockonly=True,
+           slugp='nabard-grade-a', papers=[], subjects=NB_SUBJECTS, faq=FAQ_NABARD, board='NABARD', l2=L2_HI, pb='/nabard-grade-a/',
+           keyname="Learn with Anil's answer key", keyshort="Learn with Anil's answer key",
+           hi_name='नाबार्ड ग्रेड ए', hi_paper='मॉक टेस्ट', subj_te=NB_SUBJ_HI,
+           title='NABARD Grade A Mock Test 2027 – Phase I Prelims Mocks (200 Q, 120 min, 2026-27 Pattern) | Learn with Anil',
+           h1='NABARD Grade A Prelims mock tests <em>in the 2026-27 pattern.</em>',
+           aka='NABARD Assistant Manager in Grade \'A\' (RDBS / Rajbhasha), Advt. No. 06/Grade A/2026-27, Phase I: Reasoning 20, English 30, Computer 20, Quantitative Aptitude 20, Decision Making 10, General Awareness 20, Economic & Social Issues 40, Agriculture & Rural Development 40.',
+           aka_short='NABARD Assistant Manager Grade A (RDBS / Rajbhasha), Phase I Prelims',
+           l2line='नाबार्ड ग्रेड ए (सहायक प्रबंधक) प्रारंभिक परीक्षा के मॉक टेस्ट — 200 प्रश्न, 120 मिनट, हर उत्तर की व्याख्या के साथ।',
+           desc=lambda t: ('NABARD Grade A Phase I mock tests by Learn with Anil (Grameen Grade A series) in the 2026-27 pattern: 200 questions in 120 minutes, with Economic & '
+                           'Social Issues 40 and Agriculture & Rural Development 40, new questions with an explanation for every answer, in the ₹149 All-in-One Pass.'),
+           eyebrow='NABARD · Assistant Manager Grade A (RDBS) · Phase I mock tests',
+           papers_note='NABARD does not publish its Grade A question papers, so this page has Learn with Anil\'s own mock tests, not previous papers.',
+           notes_title='Study material for NABARD Grade A',   # Anil, 23 Dec 2026: "give material for current affairs of this exam" (book nbca-en)
+           notes_seo=('NABARD Grade A Current Affairs 2026 PDF – Banking, Economy, Agriculture & Rural Development (Free Sample) | Learn with Anil',
+                      'NABARD Grade A Current Affairs 2026 by Jupudi Anil Kumar: RBI and NABARD news, Budget 2026-27, GDP and CPI, MSPs, the 2026 monsoon, '
+                      'VB-G RAM G, Lakhpati Didi and climate, for the GA, ESI and ARD merit sections, with 56 practice questions. Free sample chapter.'),
+           notes_lede=('NABARD Grade A shortlists for the Mains on the merit section alone: General Awareness, Economic & Social Issues and Agriculture & Rural '
+                       'Development, 100 of the 200 marks in Phase I. This book by Jupudi Anil Kumar gathers the news those sections ask about, to 23 December 2026: '
+                       'the RBI and monetary policy, NABARD, RRBs and cooperatives, the Economic Survey and Budget, growth and reforms, agriculture, rural '
+                       'development and climate, each chapter with an explanation, fact tables, an exam hook and practice questions.'),
+           notes_line='NABARD Grade A Current Affairs 2026: banking, economy, agriculture, rural development and climate, with 56 practice questions.',
+           notes_tile='1 Learn with Anil book for NABARD Grade A: Current Affairs 2026 for the GA, ESI and ARD merit sections.'),
     ]
 
 
@@ -6135,6 +6404,22 @@ def exam_confs():
            papers_note="Answers come from APPSC's final keys: the boxed answers in the 2026 final-key booklets (Notification 17/2025), the ticked options in the 2023 APOnline master question papers "
                        "(Notification 19/2022), and the answer-only keys of the 2019 Main examination and Screening Test (Notification 09/2018), which are quick-recall questions. Deleted questions are left out. "
                        "The engineering papers are in English; the 2026 Paper I is in English and Telugu. APPSC's original key PDFs can be downloaded free from the FAQ below."),
+      dict(id='appsc-ae', dir='appsc-assistant-engineer', src='appsc-ae', key='ap-ae', name='APPSC Assistant Engineer (AE)',
+           short='APPSC AE', seo='APPSC AE', slugp='appsc-ae', papers=AENG_PAPERS, subjects=AENG_SUBJECTS, faq=FAQ_AENG,
+           board='APPSC', l2=L2_TE, pb='/appsc-assistant-engineer/', keyname="APPSC's final key", keyshort="APPSC's final keys", bits=True,
+           te_name='ఏపీపీఎస్సీ అసిస్టెంట్ ఇంజనీర్ (AE)', te_paper='రాత పరీక్ష', subj_te=AENG_SUBJ_TE,
+           title='APPSC AE Previous Question Papers with Answers – Assistant Engineer 2026 & 2022 Civil, Mechanical, Environmental | Learn with Anil',
+           h1='APPSC Assistant Engineer (AE) previous question papers <em>with answers.</em>',
+           l2line='ఏపీపీఎస్సీ అసిస్టెంట్ ఇంజనీర్ (AE) 2026, 2022 ప్రశ్నాపత్రాలు సమాధానాలతో — జనరల్ స్టడీస్, సివిల్, మెకానికల్, ఎన్విరాన్‌మెంటల్; అన్ని పరీక్షలకు ఒకే ₹149 ఆల్-ఇన్-వన్ పాస్.',
+           aka='Assistant Engineer (AE) in the various A.P. engineering subordinate services, recruited by the Andhra Pradesh Public Service Commission.',
+           aka_short='APPSC Assistant Engineer (Civil / Mechanical / Environmental)',
+           desc=lambda t: (f"APPSC AE (Assistant Engineer) previous question papers with answers from APPSC's final keys: 2026 (Notification 20/2025) Paper I and Paper II Civil & Mechanical, "
+                           f"and 2022 (Notification 11/2021) General Studies, Civil/Mechanical and Environmental/Civil, {t:,} questions with explanations, plus APPSC's original key PDFs. "
+                           f"Practice quizzes and timed mock tests with the ₹149 All-in-One Pass."),
+           eyebrow='APPSC · Assistant Engineer · Civil · Mechanical · Environmental · 2022–2026',
+           papers_note="Answers come from APPSC's final keys: the boxed answers in the 2026 final-key booklets (Notification 20/2025) and the options ticked in the 2022 computer-based test papers "
+                       "(Notification 11/2021). Questions APPSC deleted are left out. The engineering papers are in English; the 2026 Paper I is in English and Telugu. "
+                       "APPSC's original key PDFs can be downloaded free from the FAQ below."),
       dict(id='appsc-aso', dir='appsc-assistant-statistical-officer', src='appsc-aso', key='ap-aso', name='APPSC Assistant Statistical Officer (ASO)',
            short='APPSC ASO', seo='APPSC ASO', slugp='appsc-aso', papers=ASO_PAPERS, subjects=ASO_SUBJECTS, faq=FAQ_ASO,
            board='APPSC', l2=L2_TE, pb='/appsc-assistant-statistical-officer/', keyname="APPSC's final key", keyshort="APPSC's final keys", bits=True,
@@ -6472,7 +6757,7 @@ def exam_confs():
                        'nutrients with soil testing, DRIS and STCR. Every soil science question of the 2017 Agricultural Officer paper and KEA\'s 2026 Horticulture papers is solved '
                        'inside the chapters with the official answer, with exam traps, quick-revision boxes and 10 practice MCQs per chapter.'),
            notes_line='Soil Science & Agricultural Chemistry book: the whole syllabus unit in 12 chapters, 48 KEA and Karnataka agriculture questions solved with the official answer, 120 practice MCQs.',
-           notes_tile='1 Learn with Anil book: Soil Science & Agricultural Chemistry for the Specific Paper, with 48 KEA questions solved and 120 practice MCQs.',
+           notes_tile='5 Learn with Anil books for the Specific Paper: Agronomy; Soil Science & Agricultural Chemistry; Agricultural Entomology; Plant Pathology; Genetics, Plant Breeding, Seed Science & Biotechnology. Every KEA question on each subject solved, with 825 practice MCQs.',
            slugp='kea-ao-aao', papers=KAO_PAPERS, subjects=KAO_SUBJECTS, faq=FAQ_KAO, board='KEA', l2=L2_KN, pb='/kea-ao-aao/',
            keyname="the official key (final master key 2017; KEA's revised keys 2026)", keyshort="the official final keys",
            kn_name='ಕೃಷಿ ಅಧಿಕಾರಿ ಮತ್ತು ಸಹಾಯಕ ಕೃಷಿ ಅಧಿಕಾರಿ', subj_te=KAO_SUBJ_KN,
@@ -6715,6 +7000,22 @@ def exam_confs():
            eyebrow='APSCHE · AP LAWCET · 3-year &amp; 5-year LLB · 2026 to 2023',
            papers_note=("Each paper is APSCHE's own Master Question Paper with Preliminary Key for AP LAWCET (cets.apsche.ap.gov.in): the option marked "
                         "correct there is the answer. Every question is in English and Telugu as shown on the exam screen.")),
+      dict(id='ap-eapcet', dir='ap-eapcet', src='ap-eapcet', key='ap-eap', name='AP EAPCET (Engineering)', short='AP EAPCET', seo='AP EAPCET',
+           slugp='ap-eapcet', papers=EAP_PAPERS, subjects=EAP_SUBJECTS, faq=FAQ_EAP, board='APSCHE', l2=L2_TE, pb='/ap-eapcet/',
+           keyname="APSCHE's preliminary key", keyshort="APSCHE's key",
+           te_name='ఏపీ ఈఏపీసెట్', te_paper='ప్రశ్నాపత్రం', subj_te=EAP_SUBJ_TE,
+           title='AP EAPCET Previous Year Question Papers with Answers – 2026 Engineering (EAMCET), English & Telugu | Learn with Anil',
+           h1='AP EAPCET previous year question papers <em>with answers.</em>',
+           l2line='ఏపీ ఈఏపీసెట్ (ఎంసెట్) 2026 ఇంజినీరింగ్ ప్రశ్నాపత్రాలు సమాధానాలతో, ప్రతి ప్రశ్నకు వివరణాత్మక సాధన — తెలుగు, ఇంగ్లీష్‌లో.',
+           aka=('Andhra Pradesh Engineering, Agriculture and Pharmacy Common Entrance Test (AP EAPCET, formerly AP EAMCET), conducted by JNTU Kakinada '
+                'on behalf of APSCHE for admission to engineering, agriculture and pharmacy courses.'),
+           aka_short='AP EAPCET / AP EAMCET (APSCHE engineering entrance)',
+           desc=lambda t: (f"AP EAPCET (EAMCET) 2026 Engineering previous year question papers, 12 May 2026 Shift 1 and Shift 2: APSCHE's master papers, "
+                           f"{t:,} questions in English and Telugu with answers and worked solutions in Mathematics, Physics and Chemistry; timed mock tests."),
+           eyebrow='APSCHE · AP EAPCET · Engineering · 2026',
+           papers_note=("Each paper is APSCHE's own Master Question Paper with Preliminary Key for AP EAPCET (cets.apsche.ap.gov.in): the option marked "
+                        "correct there is the answer, except in five questions where that key is provably wrong; their solutions say so. Every question "
+                        "is in English and Telugu as shown on the exam screen.")),
       dict(id='mpesb-group-4', dir='mpesb-group-4', src='mpesb-group-4', key='mp-g4', name='MPESB Group-4', short='MPESB Group-4', seo='MPESB Group 4',
            slugp='mpesb', papers=MPG_PAPERS, subjects=MPG_SUBJECTS, faq=FAQ_MPG, board='MPESB', l2=L2_HI, pb='/mpesb-group-4/',
            keyname="MPESB's final model answer key", keyshort="MPESB's final key",
@@ -6952,6 +7253,21 @@ def exam_confs():
            papers_note=("Each paper is JKSSB's own Test Booklet Series A (published on jkssb.nic.in), with every answer from JKSSB's answer key as revised by its "
                         "final answer key. Questions JKSSB discarded are left out; where the final key accepts two options, both count as correct. Both papers "
                         "are in English, as printed.")),
+      dict(id='rpsc-ras', dir='rpsc-ras', src='rpsc-ras', key='rj-ras', name='RPSC RAS Prelims', short='RPSC RAS', seo='RPSC RAS Prelims',
+           slugp='rpsc-ras', papers=RAS_PAPERS, subjects=RCT_SUBJECTS, faq=FAQ_RAS, board='RPSC', l2=L2_HI, pb='/rpsc-ras/',
+           keyname="RPSC's final answer key", keyshort="RPSC's final key",
+           hi_name='आरपीएससी आरएएस प्रारंभिक परीक्षा', hi_paper='प्रश्न पत्र', subj_te=RCT_SUBJ_HI,
+           title='RPSC RAS Prelims 2026 Question Paper with Answers – Hindi & English, Final Key (6 December 2026) | Learn with Anil',
+           h1='RPSC RAS Prelims previous year question paper <em>with answers.</em>',
+           aka=('Rajasthan State and Subordinate Services Combined Competitive (Preliminary) Examination (RAS / RTS Prelims), conducted by the Rajasthan '
+                'Public Service Commission, Ajmer.'),
+           aka_short='RPSC RAS / RTS Prelims (Raj. State & Sub. Services Comb. Comp. Exam)',
+           l2line='राजस्थान राज्य एवं अधीनस्थ सेवाएं संयुक्त प्रतियोगी (प्रारंभिक) परीक्षा 2026 (6 दिसंबर 2026) का प्रश्न पत्र, आयोग की अंतिम उत्तर कुंजी और व्याख्या के साथ; हिंदी और अंग्रेज़ी में।',
+           desc=lambda t: (f"RPSC RAS Prelims 2026 question paper with answers (6 December 2026, G.K. & G.S., Paper Code 29): RPSC's own paper, {t:,} questions "
+                           f"in Hindi and English with RPSC's final answer key (22 December 2026) and explanations; Rajasthan GK practice and a timed mock test."),
+           eyebrow='RPSC · RAS Prelims · 2026',
+           papers_note=("The paper is RPSC's own question paper (published on rpsc.rajasthan.gov.in), with every answer from RPSC's final answer key of "
+                        "22 December 2026. Every question is in English and Hindi, as printed; the question RPSC deleted is left out.")),
       dict(id='rajasthan-rssb', dir='rajasthan-rssb', src='rajasthan-rssb', key='rj-rssb', name='Rajasthan RSSB (Patwari, LDC, VDO, 4th Grade)', short='Rajasthan RSSB',
            seo='Rajasthan Patwari, LDC, VDO & 4th Grade',
            slugp='rajasthan-rssb', papers=RRS_PAPERS, subjects=RCT_SUBJECTS, faq=FAQ_RRS, board='RSSB', l2=L2_HI, pb='/rajasthan-rssb/',
@@ -6981,7 +7297,7 @@ def exam_confs():
                 'Police Constable — Kerala PSC\'s own Booklet A with its final answer keys.'),
            aka_short='Kerala Public Service Commission (KPSC): LDC, LGS, Degree Level & Police Constable',
            l2line='കേരള പി.എസ്.സി. മുൻവർഷ ചോദ്യപേപ്പറുകൾ — പി.എസ്.സി.യുടെ അന്തിമ ഉത്തരസൂചികയോടെ, മലയാളത്തിലും ഇംഗ്ലീഷിലും.',
-           desc=lambda t: (f"Kerala PSC previous year question papers with answers: LGS/Storeman/LDC SSLC-level Preliminary 066/2026, 072/2026, 073/2026 and 080/2026, Peon/Watchman 062/2026, "
+           desc=lambda t: (f"Kerala PSC previous year question papers with answers: LGS/Storeman/LDC SSLC-level Preliminary 066/2026, 072/2026, 073/2026 and 080/2026, Peon/Watchman 062/2026, Village Field Assistant 094/2026, Special Branch Assistant 093/2026, "
                            f"Degree Level Preliminary 048/2026, Police Constable 58/2026, LDC / Assistant 069/2026 and Accountant 041/2026 (Kerala PSC's own booklets), {t:,} questions in English and Malayalam with "
                            f"the PSC's final keys and explanations; Kerala renaissance, GK, maths and law subject-wise practice and 75-minute mock tests."),
            eyebrow='Kerala PSC · LDC, LGS, Degree Level & Police',
@@ -7006,6 +7322,24 @@ def exam_confs():
            papers_note=("The paper is JKSSB's own Test Booklet Series A (published on jkssb.nic.in), with every answer from JKSSB's answer key as revised by its "
                         "final answer key. Questions JKSSB discarded are left out; where the final key accepts two options, both count as correct. The paper "
                         "is in English, as printed.")),
+      dict(id='kfd-beat-forester', dir='kfd-beat-forester', src='kfd-beat-forester', key='ka-kfd', name='Karnataka Forest Beat Forester',
+           short='Karnataka Beat Forester', seo='Karnataka Beat Forester',
+           slugp='kfd-beat-forester', papers=KBF_PAPERS, subjects=KBF_SUBJECTS, faq=FAQ_KBF, board='Karnataka Forest Department', l2=L2_KN, pb='/kfd-beat-forester/',
+           keyname="the Forest Department's key answers", keyshort="the Forest Department's keys", bits=True,
+           kn_name='ಗಸ್ತು ಅರಣ್ಯ ಪಾಲಕ', subj_te=KBF_SUBJ_KN,
+           title="Karnataka Beat Forester (Forest Guard) Previous Year Question Papers with Answers – 2025 & 2021, Kannada & English | Learn with Anil",
+           h1='Karnataka Beat Forester (Forest Guard) previous year question papers <em>with answers.</em>',
+           aka=('Also known as the Karnataka Forest Guard exam: the Karnataka Forest Department\'s written exam for Gasthu Aranya Palaka (Beat Forester), called '
+                'Aranya Rakshak in the recruitment rules. Written exams of 20 July 2025 (540 posts) and 5 December 2021.'),
+           aka_short='Karnataka Forest Department: Gasthu Aranya Palaka (Beat Forester / Forest Guard)',
+           l2line='ಕರ್ನಾಟಕ ಅರಣ್ಯ ಇಲಾಖೆ ಗಸ್ತು ಅರಣ್ಯ ಪಾಲಕ (ಅರಣ್ಯ ರಕ್ಷಕ) ಹಿಂದಿನ ವರ್ಷದ ಪ್ರಶ್ನೆಪತ್ರಿಕೆಗಳು — 20 ಜುಲೈ 2025 ಮತ್ತು 5 ಡಿಸೆಂಬರ್ 2021 ರ ಲಿಖಿತ ಪರೀಕ್ಷೆಗಳು, ಇಲಾಖೆಯ ಕೀ ಉತ್ತರಗಳೊಂದಿಗೆ.',
+           desc=lambda t: (f"Karnataka Forest Beat Forester (Forest Guard) previous year question papers with answers: the written exams of 20 July 2025 (540 posts) "
+                           f"and 5 December 2021, {t:,} questions in Kannada and English with the Forest Department's keys and explanations; maths, GK and "
+                           f"forest & wildlife subject-wise practice and 2-hour mock tests."),
+           eyebrow='Karnataka Forest Department · Beat Forester / Forest Guard',
+           papers_note=("Both papers are the Forest Department's own question booklets: 20 July 2025 (version C, printed in English and Kannada) with the key answers "
+                        "the department published on 25 July 2025, and 5 December 2021 (FG-21, series B, printed in Kannada only, with Learn with Anil's English "
+                        "translation) with the department's key for that booklet.")),
       dict(id='meghalaya-psc', dir='meghalaya-psc', src='meghalaya-psc', key='ml-psc', name='Meghalaya PSC', short='Meghalaya PSC', seo='Meghalaya PSC',
            slugp='meghalaya-psc', papers=MGP_PAPERS, subjects=MGP_SUBJECTS, faq=FAQ_MGP, board='Meghalaya PSC', l2=L2_HI, pb='/meghalaya-psc/',
            keyname="MPSC's answer key", keyshort="MPSC's key",
@@ -7078,7 +7412,7 @@ def main():
             catalog['exams'].append(dict(id=c['id'], cat='ncert', b='NCERT', t=f'Class {c["cls"]}', n='Subject-wise and chapter-wise MCQs', live=c['dir'] + '/'))
     # an exam tile is live only if its questions were built
     for e in catalog['exams']:
-        if e.get('live') and e['id'] not in counts: e.pop('live')
+        if e.get('live') and e['id'] not in counts and e['id'] not in NOTESONLY: e.pop('live')
     import bahubali   # paid Group-II Mains test series (encrypted; see tools/bahubali.py)
     bb_live = bool(bahubali.load_series().get('tests'))
     bb_url = '/' + bahubali.URLDIR + '/' if bb_live else ''
@@ -7195,7 +7529,7 @@ def main():
                                 + (f', and {_nm:,} mock test questions in the {_mk.get("name", "")} test series' + (f' ({_mk["n"]} full-length mocks of {_mk["qn"]} questions each)' if 'mocks' not in _mk else f' ({len(_mk["mocks"])} mocks)' if not any(m.get('series') for m in _mk['mocks'])
                                    else f' ({_mk["n"]} Paper 1 mocks and {sum(1 for m in _mk["mocks"] if m.get("series"))} Paper 2 {_mk["dual"]["seo_what"].replace("Paper 2 ", "")} mocks)' if _mk.get('dual')
                                    else f' ({_mk["n"]} Prelims mocks and {sum(1 for m in _mk["mocks"] if m.get("series"))} Mains papers)') + (', counting the mocks still to be released' if not ('mocks' in _mk and all(m.get('live') for m in _mk['mocks'])) else '') if _nm else '')
-                                + '. All of it is included in the one ₹149 All-in-One Pass.')]
+                                + '. All of it is included in the one All-in-One Pass.')]
         faq_html = ''.join(f'<details><summary>{esc(qq)}</summary><p>{esc(aa)}</p></details>' for qq, aa in faq)
         if conf.get('faq_page'):   # an exam's own long FAQ page (KEA FDA & SDA, 6 Dec 2026: tools/kea_faq.py)
             faq_html += f'<p style="margin:12px 0 0;font-weight:600"><a href="{conf["faq_page"]}">More questions students ask about {esc(conf.get("seo") or conf["name"])}, answered →</a></p>'
@@ -7837,6 +8171,7 @@ def exam_terms(e, cat):
     if 'amvi' in e['id']: words += ['amvi', 'motor vehicle inspector', 'mvi', 'rto', 'transport department', 'automobile engineering', 'automobile']
     if e['id'] == 'sbi-po': words += ['sbi', 'state bank', 'state bank of india', 'po', 'probationary officer', 'bank po', 'banking', 'bank exam', 'sbi po mock test']
     if e['id'] == 'ibps-so': words += ['ibps', 'so', 'specialist officer', 'it officer', 'agriculture field officer', 'afo', 'hr officer', 'personnel officer', 'marketing officer', 'banking', 'bank exam', 'ibps so mock test']
+    if e['id'] == 'nabard-grade-a': words += ['nabard', 'grade a', 'assistant manager', 'rdbs', 'rural development banking service', 'esi', 'ard', 'economic and social issues', 'agriculture and rural development', 'nabard grade a mock', 'nabard prelims', 'rajbhasha']
     if e['id'] == 'ibps-rrb': words += ['ibps', 'rrb', 'regional rural bank', 'gramin bank', 'grameena bank', 'clerk', 'office assistant', 'multipurpose', 'rrb clerk', 'rrb po', 'officer scale', 'banking', 'bank exam', 'ibps rrb mock test', 'आरआरबी', 'क्लर्क']
     if e['id'] == 'karnataka-fda-sda': words += ['kea', 'karnataka examinations authority', 'kpsc', 'fda', 'sda', 'first division assistant', 'second division assistant', 'fda sda', 'karnataka fda', 'karnataka sda', 'group c', 'group-c', 'junior assistant', 'gp secretary', 'accounts assistant', 'warden', 'karnataka', 'kannada', 'general kannada', 'kalyana karnataka', 'hyderabad karnataka', 'legislative council', 'vidhana parishat', 'klc', 'assistant', 'kea sda', 'kea fda 2025', 'ಎಫ್‌ಡಿಎ', 'ಎಸ್‌ಡಿಎ', 'ಪ್ರಥಮ ದರ್ಜೆ ಸಹಾಯಕ', 'ದ್ವಿತೀಯ ದರ್ಜೆ ಸಹಾಯಕ', 'ಸಾಮಾನ್ಯ ಕನ್ನಡ']
     # Karnataka exams added 16 Nov 2026 (upcoming): what students type for them
@@ -7881,6 +8216,7 @@ def exam_terms(e, cat):
     if e['id'] == 'ctet': words += ['ctet', 'central teacher eligibility test', 'cbse', 'tet', 'teacher eligibility test', 'teacher', 'teachers', 'paper 1', 'paper 2', 'paper i', 'paper ii', 'child development', 'pedagogy', 'cdp', 'evs', 'primary teacher', 'prt', 'tgt', 'सीटीईटी', 'शिक्षक पात्रता परीक्षा', 'ctet previous year paper', 'ctet mock test', 'ctet answer key']
     if e['id'] == 'ap-high-court': words += ['ap high court', 'aphc', 'high court of andhra pradesh', 'high court exam', 'junior assistant', 'copyist', 'typist', 'examiner', 'office subordinate', 'section officer', 'court jobs', 'హైకోర్టు']
     if e['id'] == 'tg-lawcet': words += ['lawcet', 'law cet', 'tg lawcet', 'ts lawcet', 'tslawcet', 'tglawcet', 'telangana lawcet', 'law entrance', 'llb entrance', '3 year llb', '5 year llb', 'tgche', 'tsche', 'osmania', 'legal aptitude', 'లాసెట్']
+    if e['id'] == 'ap-eapcet': words += ['eapcet', 'eamcet', 'ap eapcet', 'ap eamcet', 'apeapcet', 'apeamcet', 'engineering entrance', 'mpc', 'apsche', 'jntu kakinada', 'ఈఏపీసెట్', 'ఎంసెట్']
     if e['id'] == 'ap-lawcet': words += ['lawcet', 'law cet', 'ap lawcet', 'aplawcet', 'law entrance', 'llb entrance', '3 year llb', '5 year llb', 'apsche', 'legal aptitude', 'లాసెట్']
     if e['id'] == 'mpesb-group-4': words += ['mpesb', 'mp esb', 'vyapam', 'mppeb', 'peb', 'group 4', 'group-4', 'assistant grade 3', 'sahayak grade 3', 'steno', 'stenotypist', 'data entry operator', 'deo', 'clerk', 'madhya pradesh', 'mp gk', 'समूह 4', 'सहायक ग्रेड 3']
     if e['id'] == 'haryana-cet-group-d': words += ['haryana', 'hssc', 'cet', 'group d', 'group-d', 'common eligibility test', 'haryana gk', 'haryana cet mock test', 'hssc group d mock test', 'peon', 'हरियाणा', 'ग्रुप डी']
@@ -7893,8 +8229,10 @@ def exam_terms(e, cat):
     if e['id'] == 'wbpsc-ido': words += ['wbpsc', 'psc wb', 'west bengal public service commission', 'west bengal', 'bengal', 'ido', 'industrial development officer', 'msme', 'industrial safety', 'pollution control', 'renewable energy', 'physical science', 'west bengal industry', 'miscellaneous', 'misc', 'msre', 'clerkship', 'bengali', 'bangla', 'wbpsc ido previous year paper', 'wbpsc ido question paper', 'wbpsc miscellaneous question paper', 'wbssc']
     if e['id'] == 'dsssb': words += ['dsssb', 'delhi subordinate services selection board', 'delhi', 'mts', 'multi tasking staff', 'multi-tasking staff', 'aaya', 'je', 'junior engineer', 'electrical', 'patwari', 'section officer', 'delhi gk', 'hindi', 'reasoning', 'arithmetic', 'electrical engineering', 'dsssb previous year paper', 'dsssb question paper', 'dsssb mts question paper', 'dsssb je question paper']
     if e['id'] == 'jkssb-je-civil': words += ['jkssb', 'jk ssb', 'jammu and kashmir services selection board', 'jammu', 'kashmir', 'j&k', 'je', 'junior engineer', 'civil', 'civil engineering', 'jal shakti', 'pwd', 'r&b', 'surveying', 'rcc', 'soil mechanics', 'hydraulics', 'jkssb je civil previous year paper', 'jkssb je question paper', 'jkssb junior engineer civil question paper']
+    if e['id'] == 'rpsc-ras': words += ['ras', 'rts', 'rpsc', 'ras pre', 'ras prelims', 'rajasthan administrative service', 'rajasthan pcs', 'raj. state and sub. services', 'आरएएस', 'आरपीएससी', 'प्रारंभिक परीक्षा']
     if e['id'] == 'rajasthan-rssb': words += ['rajasthan', 'rssb', 'rsmssb', 'rsssb', 'patwari', 'patwar', 'ldc', 'junior assistant', 'clerk grade 2', 'vdo', 'gram vikas adhikari', 'village development officer', '4th grade', 'fourth class', 'chaturth shreni', 'rajasthan patwari question paper', 'rajasthan ldc question paper', 'rajasthan vdo question paper', 'rajasthan 4th grade question paper', 'पटवारी', 'ग्राम विकास अधिकारी', 'चतुर्थ श्रेणी', 'राजस्थान']
     if e['id'] == 'kerala-psc': words += ['kerala psc', 'kpsc', 'psc kerala', 'kerala public service commission', 'kerala', 'ldc', 'lower division clerk', 'lgs', 'last grade servants', 'degree level prelims', 'police constable', 'kerala police', 'malayalam', 'kerala psc previous question paper', 'kerala psc answer key', 'kerala psc question paper with answers', 'kerala renaissance', 'bns', 'bnss']
+    if e['id'] == 'kfd-beat-forester': words += ['beat forester', 'forest guard', 'aranya rakshak', 'aranya rakshaka', 'gasthu aranya palaka', 'karnataka forest', 'kfd', 'forest department', 'karnataka forest guard question paper', 'beat forester question paper', 'forest guard previous year paper', 'ಗಸ್ತು ಅರಣ್ಯ ಪಾಲಕ', 'ಅರಣ್ಯ ರಕ್ಷಕ', 'ಅರಣ್ಯ ಇಲಾಖೆ']
     if e['id'] == 'jkssb-junior-assistant': words += ['jkssb', 'jk ssb', 'jammu and kashmir services selection board', 'jammu', 'kashmir', 'j&k', 'junior assistant', 'jr assistant', 'ja', 'clerk', 'clerical', 'typist', 'jkssb junior assistant previous year paper', 'jkssb junior assistant question paper', 'jkssb ja question paper', 'jkssb junior assistant answer key', 'j&k gk', 'computer', 'english', 'reasoning']
     if e['id'] == 'meghalaya-psc': words += ['meghalaya', 'meghalaya psc', 'mpsc meghalaya', 'meghalaya public service commission', 'shillong', 'mcs', 'meghalaya civil service', 'lda', 'lower division assistant', 'meghalaya gk', 'khasi', 'garo', 'jaintia', 'north east', 'northeast', 'meghalaya psc previous year paper', 'mcs prelims question paper']
     if e['id'] == 'uppsc-ro-aro': words += ['uppsc', 'uttar pradesh public service commission', 'ro', 'aro', 'ro/aro', 'ro aro', 'review officer', 'assistant review officer', 'samiksha adhikari', 'sahayak samiksha adhikari', 'up', 'uttar pradesh', 'general hindi', 'up gk', 'prelims', 'uppsc ro aro mock test', 'यूपीपीएससी', 'समीक्षा अधिकारी', 'सहायक समीक्षा अधिकारी', 'आरओ', 'एआरओ', 'सामान्य हिंदी']
@@ -7917,6 +8255,7 @@ def exam_terms(e, cat):
     if e['id'] == 'appsc-aso': words += ['aso', 'assistant statistical officer', 'statistical officer', 'statistics', 'economics', 'ecostats', 'economics and statistics', 'des', 'mpso', 'accountancy']
     if e['id'] == 'tgprb-asi-fpb': words += ['asi', 'asi fpb', 'fingerprint bureau', 'finger print bureau', 'assistant sub inspector', 'ts police asi', 'tgprb', 'tslprb', 'fpb technical paper']
     if e['id'] == 'tgpsc-aee': words += ['aee', 'assistant executive engineer', 'executive engineer', 'civil engineering', 'tspsc aee', 'tgpsc aee', 'roads and buildings', 'r&b', 'rcc', 'soil mechanics', 'surveying']
+    if e['id'] == 'appsc-ae': words += ['ae', 'assistant engineer', 'civil engineering', 'mechanical engineering', 'environmental engineering', 'strength of materials', 'fluid mechanics', 'ae civil']
     if e['id'] == 'appsc-aee': words += ['aee', 'assistant executive engineer', 'executive engineer', 'civil engineering', 'mechanical engineering', 'electrical engineering', 'rws', 'panchayat raj', 'water resources', 'strength of materials']
     if e['id'] == 'appsc-env-engineer': words += ['aee', 'assistant environmental engineer', 'environmental engineer', 'environmental engineering', 'pollution control board', 'appcb', 'common subject', 'fluid mechanics', 'eia']
     if e['id'] == 'appsc-analyst': words += ['analyst', 'analyst grade 2', 'analyst grade ii', 'pollution control board', 'appcb', 'chemistry', 'biochemistry', 'biology', 'environmental science']
@@ -8231,6 +8570,7 @@ EXAM_PHOTO = {   # one free-licence photo per live exam (Wikimedia Commons; Anil
     'kpsc-kas': ('Karnataka High Court (Attara Kacheri), Bengaluru', 'Rehman Abubakr', 'CC BY-SA 4.0', _CW + 'Karnataka_High_Court_-_June_2019.jpg'),
     'kerala-psc-ldc': ('Tea gardens, Munnar', 'Hohum', 'public domain', _CW + 'Munnar_tea_gardens.jpg'),
     'kerala-psc': ('Tea gardens, Munnar', 'Hohum', 'public domain', _CW + 'Munnar_tea_gardens.jpg'),   # Kerala PSC live exam (22 Dec 2026), same photo as the LDC tile
+    'rpsc-ras': ('Hawa Mahal, Jaipur', 'Chainwit.', 'CC BY-SA 4.0', _CW + 'Hawa_Mahal_east_facade_(14-07-2022).jpg'),
     'rajasthan-rssb': ('Hawa Mahal, Jaipur', 'Chainwit.', 'CC BY-SA 4.0', _CW + 'Hawa_Mahal_east_facade_(14-07-2022).jpg'),   # Rajasthan RSSB exam (23 Dec 2026), same photo as Rajasthan CET
     'mpsc-rajyaseva': ('Shaniwar Wada, Pune', 'Aakash.gautam', 'CC BY-SA 3.0', _CW + 'The_entrance_of_Shaniwar_Wada..JPG'),
     'mpsc-group-b': ('Bombay High Court', 'Pinakpani', 'CC BY-SA 4.0', _CW + 'Mumbai_High_Court_Building_02.jpg'),
@@ -8314,6 +8654,10 @@ EXAM_PHOTO = {   # one free-licence photo per live exam (Wikimedia Commons; Anil
     'cg-police-constable': ('Naya Raipur', 'VishuN', 'CC BY-SA 4.0', _CW + 'Naya_Raipur,_Sector_19.png'),
     'cg-vyapam-si': ('Tirathgarh Falls, Jagdalpur', 'Mashooque14', 'CC BY-SA 4.0', _CW + 'Tirathgarh_Falls,_Jagdalpur,_chattisgarh.jpg'),
 }
+# Exams that reuse another exam's tile photo (same picture and credit; files copied in src/static). Anil, 24 Dec 2026 ("ok" to the tile-photo task).
+for _d, _s in {'ap-high-court': 'appsc-group-2', 'ap-lawcet': 'appsc-group-2', 'ap-eapcet': 'appsc-group-2', 'tg-lawcet': 'tgpsc-group-4',
+               'jkssb-junior-assistant': 'jkssb-je-civil', 'kfd-beat-forester': 'upsc-ifos'}.items():
+    EXAM_PHOTO.setdefault(_d, EXAM_PHOTO[_s])
 
 
 def exam_photo(eid, kind='t'):
@@ -8379,7 +8723,7 @@ def hub_html(catalog, counts, grand):
             live = bool(e.get('live'))
             href = live_href(e) if live else '#exam/' + e['id']
             _mt = mock_total(e['id'])   # Anil, 22 Nov 2026: PYQs and mock-test questions (whole series) on every exam tile
-            status = ((f'Live · {_mt:,} mock test questions' if _mt else 'Live · mock tests') if e['id'] in MOCKONLY else f'Live · {counts.get(e["id"], 0):,} PYQs' + (f' · {_mt:,} mock test questions' if _mt else '')) if live else 'Upcoming'
+            status = NOTESONLY[e['id']] if live and e['id'] in NOTESONLY else ((f'Live · {_mt:,} mock test questions' if _mt else 'Live · mock tests') if e['id'] in MOCKONLY else f'Live · {counts.get(e["id"], 0):,} PYQs' + (f' · {_mt:,} mock test questions' if _mt else '')) if live else 'Upcoming'
             sub = f'<span class="ex-n">{esc(e["n"])}</span>' if e.get('n') else ''
             if live and e['id'] in MAINS_EXAMS and MAINS_KIT: sub += '<span class="ex-x">Prelims + Mains PYQs with model answers</span>'
             tiles[live].append(f'<a class="card exam x-{c["id"]}{" live" if live else ""}" href="{href}" data-cat="{c["id"]}" data-id="{e["id"]}" data-s="{esc(exam_terms(e, c))}">'
@@ -9094,6 +9438,25 @@ def FAQ_AEXE(total, npapers):
        'so the same paper is also on the <a href="/appsc-amvi/">APPSC AMVI page</a>. It is in English and Telugu as printed; the engineering papers are in English.'),
     ]
 
+def FAQ_AENG(total, npapers):
+    dl = ''.join(f'<li><a href="/{f}">{l}</a></li>' for f, l in AENG_OFFICIAL)
+    return [
+      ('Where can I get APPSC AE (Assistant Engineer) previous question papers with answers?',
+       f'This page has {total:,} questions from {npapers} APPSC Assistant Engineer papers: the 2026 exam of Notification 20/2025 (Paper I GS &amp; MA and Paper II Civil &amp; Mechanical) '
+       'and the 2022 computer-based test of Notification 11/2021 (GS &amp; MA, Civil/Mechanical and Environmental/Civil). Every answer is from APPSC\'s final key, with a short '
+       'explanation for each question. Practise each paper as a quiz or a timed mock test with one ₹149 All-in-One Pass for every exam.'),
+      ('Can I download APPSC\'s original AE question papers and keys?',
+       'Yes, the original key PDFs published by APPSC are here, free: <ul>' + dl + '</ul>'),
+      ('Is the APPSC AE exam the same as the AEE exam?',
+       'No. AE is Assistant Engineer, in the engineering subordinate services, and AEE is Assistant Executive Engineer. In January 2026 both had the same Paper I (booklet GS/CP/600), but different '
+       'engineering papers. The AEE papers are on the <a href="/appsc-assistant-executive-engineer/">APPSC AEE page</a>.'),
+      ('Which questions are left out?',
+       'Questions APPSC deleted or ignored for all candidates are left out; each paper lists them. Where an answer in APPSC\'s key looks doubtful by standard textbooks, the explanation says so, '
+       'but the answer shown is always APPSC\'s.'),
+      ('Are the papers in Telugu?',
+       'The 2026 Paper I is in English and Telugu as printed. The engineering papers and the 2022 General Studies paper are here in English.'),
+    ]
+
 def FAQ_AEE(total, npapers):
     return [
       ('Where can I get APPSC Assistant Environmental Engineer previous question papers with answers?',
@@ -9559,7 +9922,7 @@ def static_topbar(conf, head_all, cur=None):
     return (f'<header class="tb"><div class="wrap"><a class="brand" href="/" aria-label="Learn with Anil, all exams"><span class="bm" aria-hidden="true">LA</span>'
             f'<span class="bt"><b>Learn with Anil</b><span>{"MCQs for every class" if conf and conf.get("ncert") else "PYQs for every exam"}</span></span></a>'
             f'<nav class="tbn" aria-label="Main">{nav}</nav>'
-            f'<a class="hsub" id="hsub" href="{pb}?buy=pyq" title="One ₹{PAY["pyq_price"]} payment opens every PYQ, mock test and book on the site for 12 months">Subscribe ₹{PAY["pyq_price"]}</a></div></header>')
+            f'<a class="hsub" id="hsub" href="{pb}?buy=pyq" title="One ₹{PAY["pyq_price"]} payment opens every PYQ, mock test and book on the site for 12 months">Subscribe</a></div></header>')
 
 
 def static_crumbs(crumbs):
@@ -9664,7 +10027,7 @@ def static_page(rel_depth, title, desc, canonical, h1, lede, body_html, crumbs, 
 <main class="wrap{' wide' if wide else ''}">
 {top_html}{body_html}
 </main>{after_main}
-<footer><div class="wrap"><p style="margin:0 0 8px"><b>Learn with Anil</b> · <a href="/">LearnWithAnil.in</a>: previous year questions with answers for every exam.</p><p style="margin:0 0 8px"><a href="/appsc-pyqs.html">All APPSC previous question papers (PYQs)</a> · <a href="/ts-police-pyqs.html">All TS Police previous question papers</a> · <a href="/ap-police-pyqs.html">All AP Police previous question papers</a> · <a href="/exam-notifications.html">All exam notifications 2026</a> · <a href="/appsc-group-2-notification-2026.html">APPSC Group 2 Notification 2026</a> · <a href="/appsc-group-1-notification-2026.html">Group 1 Notification 2026</a> · <a href="/appsc-group-1/">APPSC Group-I</a> · <a href="/appsc-group-2/">APPSC Group-II</a> · <a href="/upsc-prelims/">UPSC Prelims</a> · <a href="/upsc-cse/">UPSC Mains</a> · <a href="/upsc-capf/">UPSC CAPF (AC)</a> · <a href="/upsc-cds/">UPSC CDS</a> · <a href="/upsc-ese/">UPSC ESE (IES) Prelims</a> · <a href="/upsc-nda/">UPSC NDA</a> · <a href="/upsc-epfo/">UPSC EPFO (APFC)</a> · <a href="/ssc-cgl/">SSC CGL</a> · <a href="/ssc-mts/">SSC MTS</a> · <a href="/ssc-chsl/">SSC CHSL</a> · <a href="/ssc-gd-constable/">SSC GD Constable</a> · <a href="/rrb-ntpc/">RRB NTPC</a> · <a href="/rrb-group-d/">RRB Group D</a> · <a href="/rrb-ntpc-2026-notification.html">RRB NTPC 2026 Notification</a> · <a href="/ts-police-si/">TS Police SI</a> · <a href="/ts-police-constable/">TS Police Constable</a> · <a href="/ap-police-si/">AP Police SI</a> · <a href="/ap-police-constable/">AP Police Constable</a> · <a href="/ap-police-si-notification-2026.html">AP Police SI Notification 2026</a> · <a href="/ap-police-constable-notification-2026.html">AP Police Constable Notification 2026</a> · <a href="/rpf-si/">RPF SI</a> · <a href="/rpf-constable/">RPF Constable</a> · <a href="/tnpsc-group-4/">TNPSC Group 4</a> · <a href="/tnpsc-pyqs.html">All TNPSC previous question papers</a> · <a href="/tnpsc-group-4-notification-2026.html">TNPSC Group 4 Notification 2026</a> · <a href="/karnataka-fda-sda/">KEA FDA &amp; SDA (Karnataka)</a> · <a href="/kea-pyqs.html">All KEA previous question papers</a> · <a href="/kea-fda-sda-notification-2026.html">KEA FDA SDA Notification 2026</a> · <a href="/karnataka-fda-sda/faq.html">KEA FDA SDA exam FAQ</a> · <a href="/karnataka-gpstr/">Karnataka GPSTR (Teacher Recruitment)</a> · <a href="/karnataka-cst/">Karnataka CST (Computer Science Teacher)</a> · <a href="/kea-ao-aao/">KEA AO &amp; AAO (Agriculture Officer)</a> · <a href="/karnataka-teacher-recruitment-notification-2026.html">Karnataka Teacher Recruitment 2026</a> · <a href="/karnataka-police-si/">Karnataka Police SI (KSP PSI)</a> · <a href="/karnataka-police-constable/">Karnataka Police Constable</a> · <a href="/karnataka-police-pyqs.html">All Karnataka Police previous question papers</a> · <a href="/kpsc-kas/">KPSC KAS (Gazetted Probationers)</a> · <a href="/kpsc-pyqs.html">All KPSC previous question papers</a> · <a href="/kpsc-kas-notification-2026.html">KPSC KAS Notification 2026</a> · <a href="/mpsc-group-c/">MPSC Group C (Maharashtra)</a> · <a href="/mpsc-pyqs.html">All MPSC previous question papers</a> · <a href="/mpsc-group-c-notification-2026.html">MPSC Group C Notification 2026</a> · <a href="/gsssb-cce/">GSSSB CCE (Gujarat)</a> · <a href="/gsssb-pyqs.html">All GSSSB previous question papers</a> · <a href="/gsssb-cce-notification-2026.html">GSSSB CCE Notification 2026</a> · <a href="/upsssc-inter-level/">UPSSSC Inter Level Mains</a> · <a href="/upsssc-pyqs.html">All UPSSSC previous question papers</a> · <a href="/upsssc-inter-level-notification-2026.html">UPSSSC Inter Level Notification 2026</a> · <a href="/uppsc-ro-aro/">UPPSC RO/ARO</a> · <a href="/uppsc-pyqs.html">All UPPSC previous question papers</a> · <a href="/uppsc-ro-aro-notification-2026.html">UPPSC RO/ARO Notification 2026</a> · <a href="/ukpsc-lower-pcs/">UKPSC Lower PCS (Uttarakhand)</a> · <a href="/ukpsc-pyqs.html">All UKPSC previous question papers</a> · <a href="/ukpsc-lower-pcs-notification-2026.html">UKPSC Lower PCS Notification 2026</a> · <a href="/cg-vyapam-group-2/">CG Vyapam Group 2 (Chhattisgarh)</a> · <a href="/cg-vyapam-pyqs.html">All CG Vyapam previous question papers</a> · <a href="/cg-vyapam-group-2-notification-2026.html">CG Vyapam Group 2 Notification 2026</a> · <a href="/mppsc-state-service/">MPPSC State Service (Madhya Pradesh)</a> · <a href="/mppsc-pyqs.html">All MPPSC previous question papers</a> · <a href="/mpesb-group-4/">MPESB Group-4 (Assistant Grade-3)</a> · <a href="/ap-lawcet/">AP LAWCET (LLB entrance)</a> · <a href="/tg-lawcet/">TG LAWCET (TS LAWCET)</a> · <a href="/bpsc-cce/">BPSC CCE (Bihar)</a> · <a href="/bpsc-pyqs.html">All BPSC previous question papers</a> · <a href="/rajasthan-cet/">Rajasthan CET (Graduation Level)</a> · <a href="/rajasthan-rssb/">Rajasthan Patwari, LDC, VDO &amp; 4th Grade</a> · <a href="/rssb-pyqs.html">All RSSB previous question papers</a> · <a href="/haryana-cet-group-d/">Haryana CET Group D mock tests</a> · <a href="/opsc-aso/">OPSC ASO (Odisha)</a> · <a href="/opsc-pyqs.html">All OPSC previous question papers</a> · <a href="/opsc-aso-notification-2026.html">OPSC ASO Notification 2026</a> · <a href="/olm/">OLM &amp; Mission Shakti (Odisha)</a> · <a href="/osssc-lab-technician/">OSSSC Lab Technician (Odisha)</a> · <a href="/wbpsc-ido/">WBPSC IDO (West Bengal)</a> · <a href="/wbpsc-pyqs.html">All WBPSC previous question papers</a> · <a href="/wbpsc-ido-notification-2026.html">WBPSC IDO Notification 2026</a> · <a href="/dsssb/">DSSSB MTS &amp; JE (Delhi)</a> · <a href="/dsssb-pyqs.html">All DSSSB previous question papers</a> · <a href="/dsssb-mts-je-notification-2026.html">DSSSB MTS &amp; JE Notification 2026</a> · <a href="/jkssb-je-civil/">JKSSB JE Civil (J&amp;K)</a> · <a href="/jkssb-pyqs.html">All JKSSB previous question papers</a> · <a href="/jkssb-je-civil-notification-2026.html">JKSSB JE Civil Notification 2026</a> · <a href="/jkssb-junior-assistant/">JKSSB Junior Assistant (J&amp;K)</a> · <a href="/kerala-psc/">Kerala PSC (LDC, LGS, Degree Level, Police)</a> · <a href="/meghalaya-psc/">Meghalaya PSC</a> · <a href="/meghalaya-psc-pyqs.html">All Meghalaya PSC previous question papers</a> · <a href="/meghalaya-psc-notification-2026.html">Meghalaya PSC Notification 2026</a> · <a href="/rpf-pyqs.html">All RPF previous question papers</a> · <a href="/appsc-amvi/">APPSC AMVI</a> · <a href="/tgpsc-amvi/">TGPSC AMVI</a> · <a href="/tgpsc-mpso-aso/">TGPSC MPSO / ASO mock tests</a> · <a href="/tgpsc-group-1/">TGPSC Group-I</a> · <a href="/tgpsc-group-2/">TGPSC Group-II</a> · <a href="/tg-tet/">TG TET (TS TET)</a> · <a href="/ctet/">CTET (Central TET)</a> · <a href="/appsc-endowment-officer/">APPSC Endowment Officer (EO Grade-III)</a> · <a href="/appsc-eo-grade-3-notification-2026.html">EO Grade-III Notification 2026</a> · <a href="/appsc-analyst-grade-2/">APPSC Analyst Grade-II</a> · <a href="/appsc-assistant-environmental-engineer/">APPSC Assistant Environmental Engineer</a> · <a href="/appsc-assistant-statistical-officer/">APPSC Assistant Statistical Officer (ASO)</a> · <a href="/appsc-forest-range-officer/">APPSC Forest Range Officer (FRO)</a> · <a href="/appsc-hostel-welfare-officer/">APPSC Hostel Welfare Officer (HWO)</a> · <a href="/appsc-supervisor/">APPSC Supervisor Grade-I</a> · <a href="/appsc-panchayat-secretary/">APPSC Panchayat Secretary (Group-III)</a> · <a href="/appsc-forest-section-officer/">APPSC Forest Section Officer (FSO)</a> · <a href="/appsc-forest-beat-officer/">APPSC Forest Beat Officer (FBO)</a> · <a href="/sbi-po/">SBI PO mock tests</a> · <a href="/ibps-so/">IBPS SO mock tests</a> · <a href="/study-material.html">Study material (books)</a> · <a href="/">All exams</a> · <a href="/about.html">About Jupudi Anil Kumar</a> · <a href="/help.html">Help &amp; grievances</a> · <a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a> · <a href="/refund.html">Refunds</a> · <a href="/delivery.html">Delivery</a> · <a href="/contact.html">Contact</a> · <a href="/funders.html">Fund this project</a></p>{foot} Visits are counted with Google Analytics.</div></footer>
+<footer><div class="wrap"><p style="margin:0 0 8px"><b>Learn with Anil</b> · <a href="/">LearnWithAnil.in</a>: previous year questions with answers for every exam.</p><p style="margin:0 0 8px"><a href="/appsc-pyqs.html">All APPSC previous question papers (PYQs)</a> · <a href="/ts-police-pyqs.html">All TS Police previous question papers</a> · <a href="/ap-police-pyqs.html">All AP Police previous question papers</a> · <a href="/exam-notifications.html">All exam notifications 2026</a> · <a href="/appsc-group-2-notification-2026.html">APPSC Group 2 Notification 2026</a> · <a href="/appsc-group-1-notification-2026.html">Group 1 Notification 2026</a> · <a href="/appsc-group-1/">APPSC Group-I</a> · <a href="/appsc-group-2/">APPSC Group-II</a> · <a href="/upsc-prelims/">UPSC Prelims</a> · <a href="/upsc-cse/">UPSC Mains</a> · <a href="/upsc-capf/">UPSC CAPF (AC)</a> · <a href="/upsc-cds/">UPSC CDS</a> · <a href="/upsc-ese/">UPSC ESE (IES) Prelims</a> · <a href="/upsc-nda/">UPSC NDA</a> · <a href="/upsc-epfo/">UPSC EPFO (APFC)</a> · <a href="/ssc-cgl/">SSC CGL</a> · <a href="/ssc-mts/">SSC MTS</a> · <a href="/ssc-chsl/">SSC CHSL</a> · <a href="/ssc-gd-constable/">SSC GD Constable</a> · <a href="/rrb-ntpc/">RRB NTPC</a> · <a href="/rrb-group-d/">RRB Group D</a> · <a href="/rrb-ntpc-2026-notification.html">RRB NTPC 2026 Notification</a> · <a href="/ts-police-si/">TS Police SI</a> · <a href="/ts-police-constable/">TS Police Constable</a> · <a href="/ts-police-fsl/">TG FSL (Computers) notes &amp; book</a> · <a href="/ap-police-si/">AP Police SI</a> · <a href="/ap-police-constable/">AP Police Constable</a> · <a href="/ap-police-si-notification-2026.html">AP Police SI Notification 2026</a> · <a href="/ap-police-constable-notification-2026.html">AP Police Constable Notification 2026</a> · <a href="/rpf-si/">RPF SI</a> · <a href="/rpf-constable/">RPF Constable</a> · <a href="/tnpsc-group-4/">TNPSC Group 4</a> · <a href="/tnpsc-pyqs.html">All TNPSC previous question papers</a> · <a href="/tnpsc-group-4-notification-2026.html">TNPSC Group 4 Notification 2026</a> · <a href="/karnataka-fda-sda/">KEA FDA &amp; SDA (Karnataka)</a> · <a href="/kea-pyqs.html">All KEA previous question papers</a> · <a href="/kea-fda-sda-notification-2026.html">KEA FDA SDA Notification 2026</a> · <a href="/karnataka-fda-sda/faq.html">KEA FDA SDA exam FAQ</a> · <a href="/karnataka-gpstr/">Karnataka GPSTR (Teacher Recruitment)</a> · <a href="/karnataka-cst/">Karnataka CST (Computer Science Teacher)</a> · <a href="/kea-ao-aao/">KEA AO &amp; AAO (Agriculture Officer)</a> · <a href="/karnataka-teacher-recruitment-notification-2026.html">Karnataka Teacher Recruitment 2026</a> · <a href="/karnataka-police-si/">Karnataka Police SI (KSP PSI)</a> · <a href="/karnataka-police-constable/">Karnataka Police Constable</a> · <a href="/karnataka-police-pyqs.html">All Karnataka Police previous question papers</a> · <a href="/kpsc-kas/">KPSC KAS (Gazetted Probationers)</a> · <a href="/kpsc-pyqs.html">All KPSC previous question papers</a> · <a href="/kpsc-kas-notification-2026.html">KPSC KAS Notification 2026</a> · <a href="/kfd-beat-forester/">Karnataka Forest Beat Forester (Forest Guard)</a> · <a href="/mpsc-group-c/">MPSC Group C (Maharashtra)</a> · <a href="/mpsc-pyqs.html">All MPSC previous question papers</a> · <a href="/mpsc-group-c-notification-2026.html">MPSC Group C Notification 2026</a> · <a href="/gsssb-cce/">GSSSB CCE (Gujarat)</a> · <a href="/gsssb-pyqs.html">All GSSSB previous question papers</a> · <a href="/gsssb-cce-notification-2026.html">GSSSB CCE Notification 2026</a> · <a href="/upsssc-inter-level/">UPSSSC Inter Level Mains</a> · <a href="/upsssc-pyqs.html">All UPSSSC previous question papers</a> · <a href="/upsssc-inter-level-notification-2026.html">UPSSSC Inter Level Notification 2026</a> · <a href="/uppsc-ro-aro/">UPPSC RO/ARO</a> · <a href="/uppsc-pyqs.html">All UPPSC previous question papers</a> · <a href="/uppsc-ro-aro-notification-2026.html">UPPSC RO/ARO Notification 2026</a> · <a href="/ukpsc-lower-pcs/">UKPSC Lower PCS (Uttarakhand)</a> · <a href="/ukpsc-pyqs.html">All UKPSC previous question papers</a> · <a href="/ukpsc-lower-pcs-notification-2026.html">UKPSC Lower PCS Notification 2026</a> · <a href="/cg-vyapam-group-2/">CG Vyapam Group 2 (Chhattisgarh)</a> · <a href="/cg-vyapam-pyqs.html">All CG Vyapam previous question papers</a> · <a href="/cg-vyapam-group-2-notification-2026.html">CG Vyapam Group 2 Notification 2026</a> · <a href="/mppsc-state-service/">MPPSC State Service (Madhya Pradesh)</a> · <a href="/mppsc-pyqs.html">All MPPSC previous question papers</a> · <a href="/mpesb-group-4/">MPESB Group-4 (Assistant Grade-3)</a> · <a href="/ap-lawcet/">AP LAWCET (LLB entrance)</a> · <a href="/ap-eapcet/">AP EAPCET (EAMCET) Engineering</a> · <a href="/tg-lawcet/">TG LAWCET (TS LAWCET)</a> · <a href="/bpsc-cce/">BPSC CCE (Bihar)</a> · <a href="/bpsc-pyqs.html">All BPSC previous question papers</a> · <a href="/rajasthan-cet/">Rajasthan CET (Graduation Level)</a> · <a href="/rajasthan-rssb/">Rajasthan Patwari, LDC, VDO &amp; 4th Grade</a> · <a href="/rpsc-ras/">RPSC RAS Prelims</a> · <a href="/rssb-pyqs.html">All RSSB previous question papers</a> · <a href="/haryana-cet-group-d/">Haryana CET Group D mock tests</a> · <a href="/opsc-aso/">OPSC ASO (Odisha)</a> · <a href="/opsc-pyqs.html">All OPSC previous question papers</a> · <a href="/opsc-aso-notification-2026.html">OPSC ASO Notification 2026</a> · <a href="/olm/">OLM &amp; Mission Shakti (Odisha)</a> · <a href="/osssc-lab-technician/">OSSSC Lab Technician (Odisha)</a> · <a href="/wbpsc-ido/">WBPSC IDO (West Bengal)</a> · <a href="/wbpsc-pyqs.html">All WBPSC previous question papers</a> · <a href="/wbpsc-ido-notification-2026.html">WBPSC IDO Notification 2026</a> · <a href="/dsssb/">DSSSB MTS &amp; JE (Delhi)</a> · <a href="/dsssb-pyqs.html">All DSSSB previous question papers</a> · <a href="/dsssb-mts-je-notification-2026.html">DSSSB MTS &amp; JE Notification 2026</a> · <a href="/jkssb-je-civil/">JKSSB JE Civil (J&amp;K)</a> · <a href="/jkssb-pyqs.html">All JKSSB previous question papers</a> · <a href="/jkssb-je-civil-notification-2026.html">JKSSB JE Civil Notification 2026</a> · <a href="/jkssb-junior-assistant/">JKSSB Junior Assistant (J&amp;K)</a> · <a href="/kerala-psc/">Kerala PSC (LDC, LGS, Degree Level, Police)</a> · <a href="/meghalaya-psc/">Meghalaya PSC</a> · <a href="/meghalaya-psc-pyqs.html">All Meghalaya PSC previous question papers</a> · <a href="/meghalaya-psc-notification-2026.html">Meghalaya PSC Notification 2026</a> · <a href="/rpf-pyqs.html">All RPF previous question papers</a> · <a href="/appsc-amvi/">APPSC AMVI</a> · <a href="/tgpsc-amvi/">TGPSC AMVI</a> · <a href="/tgpsc-mpso-aso/">TGPSC MPSO / ASO mock tests</a> · <a href="/tgpsc-group-1/">TGPSC Group-I</a> · <a href="/tgpsc-group-2/">TGPSC Group-II</a> · <a href="/tg-tet/">TG TET (TS TET)</a> · <a href="/ctet/">CTET (Central TET)</a> · <a href="/appsc-endowment-officer/">APPSC Endowment Officer (EO Grade-III)</a> · <a href="/appsc-eo-grade-3-notification-2026.html">EO Grade-III Notification 2026</a> · <a href="/appsc-analyst-grade-2/">APPSC Analyst Grade-II</a> · <a href="/appsc-assistant-environmental-engineer/">APPSC Assistant Environmental Engineer</a> · <a href="/appsc-assistant-statistical-officer/">APPSC Assistant Statistical Officer (ASO)</a> · <a href="/appsc-forest-range-officer/">APPSC Forest Range Officer (FRO)</a> · <a href="/appsc-hostel-welfare-officer/">APPSC Hostel Welfare Officer (HWO)</a> · <a href="/appsc-supervisor/">APPSC Supervisor Grade-I</a> · <a href="/appsc-panchayat-secretary/">APPSC Panchayat Secretary (Group-III)</a> · <a href="/appsc-forest-section-officer/">APPSC Forest Section Officer (FSO)</a> · <a href="/appsc-forest-beat-officer/">APPSC Forest Beat Officer (FBO)</a> · <a href="/sbi-po/">SBI PO mock tests</a> · <a href="/ibps-so/">IBPS SO mock tests</a> · <a href="/study-material.html">Study material (books)</a> · <a href="/">All exams</a> · <a href="/about.html">About Jupudi Anil Kumar</a> · <a href="/help.html">Help &amp; grievances</a> · <a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a> · <a href="/refund.html">Refunds</a> · <a href="/delivery.html">Delivery</a> · <a href="/contact.html">Contact</a> · <a href="/funders.html">Fund this project</a></p>{foot} Visits are counted with Google Analytics.</div></footer>
 <script>try{{var c=(new URLSearchParams(location.search).get("ref")||"").toUpperCase(),st=JSON.parse(localStorage.getItem("lwa-appsc-g2-student-v1")||"{{}}")||{{}},rf=JSON.parse(localStorage.getItem("lwa-ref-from")||"null");
 if(/^[A-Z]{{6}}$/.test(c)&&!st.name&&!(rf&&rf.c&&Date.now()-rf.t<2592e6))localStorage.setItem("lwa-ref-from",JSON.stringify({{c:c,t:Date.now()}}))}}catch(e){{}}
 try{{var a=(JSON.parse(localStorage.getItem("lwa-passes-v1")||"{{}}").all)||{{}},L=function(d){{return!!d&&new Date(d+"T23:59:59+05:30")>=new Date()}};
@@ -11181,23 +11544,23 @@ NOTIFS = {
   'appsc-aee-notification-2026.html': dict(
     exam='appsc-aee', crumb='AEE Notification 2026',
     # Anil, 2 Dec 2026 (with the AEE previous papers): APPSC Notification 27/2026, brief 13 Oct 2026, detailed notification and web note 2 Nov 2026
-    # (AEE_FINAL_DETAILED_02112026.pdf, read from psc.ap.gov.in): 503 posts, applications 2-22 Nov 2026, CBRT date to be announced.
+    # (AEE_FINAL_DETAILED_02112026.pdf, read from psc.ap.gov.in): 503 posts, applications 2-22 Nov 2026 (extended to 7 Dec 2026; fixed 23 Dec 2026), CBRT date to be announced.
     title='APPSC AEE Notification 2026 – 503 Assistant Executive Engineer Posts (No. 27/2026), Applications Closed, Exam Pattern, Syllabus & Previous Papers | Learn with Anil',
-    desc='APPSC Assistant Executive Engineer Notification 2026 (No. 27/2026): 503 posts in Civil, Mechanical and Electrical engineering services; online applications ran from 2 to 22 November 2026; '
+    desc='APPSC Assistant Executive Engineer Notification 2026 (No. 27/2026): 503 posts in Civil, Mechanical and Electrical engineering services; online applications ran from 2 November to 7 December 2026 (extended); '
          'computer-based exam date to be announced. Post-wise vacancies, eligibility, fee, the three-paper exam pattern and syllabus, and AEE previous question papers with answers.',
     h1='APPSC AEE Notification 2026: 503 Assistant Executive Engineer posts',
     lede='APPSC Notification No. 27/2026 (brief notification 13 October 2026, detailed notification 2 November 2026) invited online applications for 503 posts of Assistant Executive Engineer '
-         'in eight engineering services of Andhra Pradesh, for Civil, Mechanical and Electrical engineering graduates. Applications ran from 2 to 22 November 2026 and are now closed; '
+         'in eight engineering services of Andhra Pradesh, for Civil, Mechanical and Electrical engineering graduates. Applications ran from 2 November to 7 December 2026 (extended from 22 November) and are now closed; '
          'the computer-based recruitment test (CBRT) date will be announced by APPSC. Below: dates, post-wise vacancies, eligibility, the exam pattern and syllabus, and the 2019–2026 papers to start practising.',
-    te='ఏపీపీఎస్సీ అసిస్టెంట్ ఎగ్జిక్యూటివ్ ఇంజనీర్ (AEE) నోటిఫికేషన్ (నం. 27/2026): 503 పోస్టులు — ఆన్‌లైన్ దరఖాస్తులు 2 నుంచి 22 నవంబర్ 2026 వరకు (ముగిశాయి); కంప్యూటర్ ఆధారిత పరీక్ష తేదీ ఇంకా ప్రకటించలేదు.',
+    te='ఏపీపీఎస్సీ అసిస్టెంట్ ఎగ్జిక్యూటివ్ ఇంజనీర్ (AEE) నోటిఫికేషన్ (నం. 27/2026): 503 పోస్టులు — ఆన్‌లైన్ దరఖాస్తులు 2 నవంబర్ నుంచి 7 డిసెంబర్ 2026 వరకు (గడువు పొడిగించారు; ముగిశాయి); కంప్యూటర్ ఆధారిత పరీక్ష తేదీ ఇంకా ప్రకటించలేదు.',
     pdf='https://psc.ap.gov.in/Documents/NotificationDocuments/AEE_FINAL_DETAILED_02112026.pdf', pdfname='APPSC detailed Notification No. 27/2026, dated 2 November 2026',
-    more_src=[('https://psc.ap.gov.in/Documents/NotificationDocuments/Webnote_AEE_02112026.pdf', 'APPSC web note of 2 November 2026 (applications 2 to 22 November 2026)'),
+    more_src=[('https://psc.ap.gov.in/Documents/NotificationDocuments/Webnote_AEE_02112026.pdf', 'APPSC web note of 2 November 2026 (original dates: 2 to 22 November 2026, later extended to 7 December)'),
               ('https://psc.ap.gov.in/Documents/NotificationDocuments/AEE_Revised_272026.pdf', 'APPSC brief Notification No. 27/2026, dated 13 October 2026')],
     sections=[
       ('Important dates', 'table', [
         ('Brief notification (No. 27/2026)', '13 October 2026'),
         ('Detailed notification', '2 November 2026'),
-        ('Online applications', '2 to 22 November 2026, 11:59 pm — now closed'),
+        ('Online applications', '2 November to 7 December 2026, 11:59 pm (extended from 22 November) — now closed'),
         ('Written examination', 'Computer-based recruitment test (CBRT); date to be announced'),
         ('Official website', 'psc.ap.gov.in')]),
       ('Posts and vacancies (503)', 'table', [
@@ -12320,7 +12683,7 @@ def mains_section(conf, books):
             f'<a class="card notes-promo" href="#mains"><div class="np-copy"><p class="eyebrow">New · Group-1 Mains</p><h2>Answer Writing Tool Kit</h2>'
             f'<p>Every Mains question of 2020, 2023 and 2025 for Papers I to IV, sorted by syllabus: how many came from each part, the exact questions, '
             f'and {sum(b["practice"] for b in books)} practice questions including recent news. Four PDF books by Jupudi Anil Kumar.</p>'
-            f'<span class="etile-price" data-paidtxt="✓ Included in your All-in-One Pass · tap to download">🔒 Included in the All-in-One Pass (₹{PAY["pyq_price"]} once, for everything)</span></div>'
+            f'<span class="etile-price" data-paidtxt="✓ Included in your All-in-One Pass · tap to download">🔒 Included in the All-in-One Pass</span></div>'
             f'<div class="np-covers" aria-hidden="true">{covers}</div></a>')
 
 
@@ -12365,7 +12728,7 @@ if _eos: NOTIFS['appsc-eo-grade-3-syllabus-2026.html'] = _eos
 # Anil, 26 Oct 2026: "one ₹149 = everything". The ₹149 All-in-One Pass opens every previous paper, every mock test series
 # (Mission Khaki SI & Constable, Mission CGL, Bahubali, and the series still to come) and the study books. Mock packs,
 # the combo, the Bahubali series and the books are no longer sold on their own (nobody had bought one).
-INCL = 'Included in the ₹149 All-in-One Pass'   # price line on every mock pack, test series and book (₹149 = PAY["pyq_price"])
+INCL = 'Included in the All-in-One Pass'   # price line on every mock pack, test series and book (₹149 = PAY["pyq_price"])
 EVERYTHING = ('every previous paper of every exam on the site (and exams added later), every mock test series '
               '(Mission Khaki for TS SI and Constable, Mission CGL, the Bahubali Group-II Mains tests, and new series as they come) '
               'and the study books (AP Economy notes, Science &amp; Technology for Mains, the Group-1 Mains tool kit)')
@@ -12424,7 +12787,7 @@ MOCK_PACKS = {
                               'and each test\'s sections can also be taken on their own as sectional tests.'],
                        mocks=[dict(id=f'bk-mkm-{i}-p{p}', name=f'Mains Test {i} · Paper {"III (Arithmetic & Reasoning)" if p == 3 else "IV (General Studies)"}',
                                    group=f'Mains Test {i}', track='mains-tests', series='Mission Khaki Mains', extra=True, qn=200, mins=180,
-                                   live=(i <= 2),   # Test 1 Paper IV on 2 Dec 2026, Paper III on 3 Dec 2026 (private source /home/claude/mkm); Test 2 Paper IV and Paper III on 13 Dec 2026 (/home/claude/mkm2, /home/claude/mkm3)
+                                   live=(i <= 4),   # Tests 3-4 (Paper III + IV) on 23 Dec 2026 (Anil: "also add 2 tests to tg si mains"; private source /home/claude/mkm/new); Test 1 Paper IV on 2 Dec 2026, Paper III on 3 Dec 2026 (private source /home/claude/mkm); Test 2 Paper IV and Paper III on 13 Dec 2026 (/home/claude/mkm2, /home/claude/mkm3)
                                    parts=([('ari', 'Arithmetic', ['ari']), ('rea', 'Reasoning & Mental Ability', ['rea'])] if p == 3 else
                                           [('sci', 'General Science', ['sci']), ('cur', 'Current Affairs', ['cur']), ('geo', 'Geography', ['geo']),
                                            ('ih', 'History & Culture', ['ih']), ('pe', 'Polity & Economy', ['pol', 'eco']),
@@ -12447,7 +12810,7 @@ MOCK_PACKS = {
                         'Mathematics 20 and Part D English 20: 80 questions, 160 marks, 60 minutes, with ¼ mark cut for a wrong answer, as in the real exam.',
                         'Parts A–C are in English and Hindi, with explanations in both; Part D is in English. Your score, accuracy and topic-wise analysis '
                         'come after each mock.'],
-                 mocks=[dict(id=f'bk-gdmk-{i}', name=f'Mock {i}', qn=80, mins=60, live=(i == 1),   # Mock 1 sealed 5 Dec 2026
+                 mocks=[dict(id=f'bk-gdmk-{i}', name=f'Mock {i}', qn=80, mins=60, live=(i <= 5),   # Mock 1 sealed 5 Dec 2026; Mocks 2-5 on 23 Dec 2026 (Anil: "finish atleast half of the test series")
                              parts=[('rea', 'General Intelligence & Reasoning', ['rea']), ('ga', 'General Knowledge & Awareness', ['ih', 'pol', 'geo', 'eco', 'sci', 'cur']),
                                     ('qa', 'Elementary Mathematics', ['qa']), ('eng', 'English', ['eng'])]) for i in range(1, 11)]),
   'rrb-ntpc': dict(id='bk-ntpcmk', name='Mission NTPC', price=149, src='rrb-ntpc-mocks', dir='rrb-ntpc', langs='English &amp; Hindi',
@@ -12492,18 +12855,34 @@ MOCK_PACKS = {
                         + [dict(id=f'mk-cgl-t2-{i}', name=f'Tier-II Mock {i}', qn=150, mins=135, live=(i == 1),
                                 parts=[('qa', 'Mathematical Abilities', ['qa']), ('rea', 'Reasoning', ['rea']), ('eng', 'English', ['eng']),
                                        ('ga', 'General Awareness', ['ih', 'pol', 'geo', 'eco', 'sci', 'cur']), ('comp', 'Computer Knowledge', ['comp'])]) for i in range(1, 4)]),
+  # Anil, 23 Dec 2026: "start a mains test series of tg constable...and upload 2 tests" -> Mission Khaki Mains – Constable: the TGPRB Constable
+  # Final Written Examination, one paper of 200 questions in 3 hours (English 20, Arithmetic 25, Science 20, History 22, Geography 14, Polity 12,
+  # Economy 8, Current Affairs 20, Reasoning 25, Social Sensitivity 12, Telangana 22, in the FWE 2019 order), English + Telugu (English section in
+  # English only). Every question modelled on a real TSLPRB question (Test 1: FWE 2023; Test 2: FWE 2019 / 2016); writer + blind-checker agents.
+  # Ids start with "bk-" (any paid All-in-One Pass holder); extra=True keeps the Prelims counts. Private source /home/claude/mkm/new.
   'ts-police-constable': dict(id='mk-pc', name='Mission Khaki – Constable', price=99, src='mission-khaki-pc', langs='English &amp; Telugu',   # Anil, 25 Oct 2026
-                  title='Mission Khaki – Constable: TS Police Constable Prelims Test Series',
+                  title='Mission Khaki – Constable: TS Police Constable Test Series (Prelims & Mains)',
                   summary='12 full-length TS Police Constable Prelims mock tests, 200 questions each (English 25, Arithmetic 25, Reasoning 25, General Studies 125), '
+                          'and Mission Khaki Mains – Constable for the Final Written Examination (200 questions, 3 hours), '
                           'in English and Telugu, with an explanation for every answer. Each mock\'s sections can also be taken on their own as sectional tests.',
-                  about=['New questions written for this series in the Constable Prelims pattern, at Intermediate level, not copied from coaching material or previous papers. '
+                  tracks=[('mains-tests', 'Mission Khaki Mains · Constable Final Written Exam · 200 questions · 3 hours'),
+                          ('prelims-tests', 'Mission Khaki · Constable Prelims mocks · 200 questions · 3 hours')],
+                  about=['Mission Khaki Mains – Constable: full-length tests for the TGPRB Constable Final Written Examination, 200 questions in 3 hours as in the real exam '
+                         '(English 20, Arithmetic 25, Reasoning 25, General Science 20, History 22, Geography 14, Polity 12, Economy 8, Current Affairs 20, '
+                         'Social Sensitivity 12 and Telangana 22). Every question is modelled on a real TSLPRB question, freshly written, and its explanation names that question.',
+                         'New questions written for this series in the Constable Prelims pattern, at Intermediate level, not copied from coaching material or previous papers. '
                          'From Mock 8, every question is modelled on a real TSLPRB Constable question (Prelims 2016–2022 and Final Written Exams), freshly written, and its explanation names that question. '
                          'Mocks 11 and 12 are hard, at SI level: multi-step sums, bigger puzzles and statement-type GS, modelled mostly on the TSLPRB SI papers.',
                          'Each mock: English 25 (in English only, as in the real exam), Arithmetic 25, Reasoning & Mental Ability 25 and General Studies 125 '
                          '(history, Telangana, science, geography, polity, economy, society and current affairs), 3 hours.',
                          'Every other question is in English and Telugu, with an explanation in both. Your score, accuracy and topic-wise analysis come after each mock.',
                          'Mock 1 is free: register once and take it. Writing the SI exam too? Mission Khaki (SI) is included in the same ₹149 All-in-One Pass.'],
-                  mocks=[dict(id=f'mk-pc-{i}', name=f'Mock {i}' + (' (SI level)' if i >= 11 else ''), qn=200, mins=180, live=(i <= 12), free=(i == 1),   # Mocks 11-12 (hard, SI level) on 9 Dec 2026: Anil "add 2 more tests for PC contsbale TG.....make tests hard...like SI"
+                  mocks=[dict(id=f'bk-pcm-{i}', name=f'Mains Test {i} · Final Written Exam', group=f'Mains Test {i}', track='mains-tests', series='Mission Khaki Mains – Constable', extra=True, qn=200, mins=180,
+                              live=(i <= 2),   # Tests 1-2 on 23 Dec 2026
+                              parts=[('eng', 'English', ['eng']), ('ari', 'Arithmetic', ['ari']), ('rea', 'Reasoning', ['rea']), ('sci', 'General Science', ['sci']),
+                                     ('ih', 'History', ['ih']), ('gpe', 'Geography, Polity & Economy', ['geo', 'pol', 'eco']), ('cur', 'Current Affairs', ['cur']),
+                                     ('soc', 'Social Sensitivity', ['soc']), ('tg', 'Telangana', ['tg'])]) for i in range(1, 11)]
+                       + [dict(id=f'mk-pc-{i}', name=f'Mock {i}' + (' (SI level)' if i >= 11 else ''), track='prelims-tests', qn=200, mins=180, live=(i <= 12), free=(i == 1),   # Mocks 11-12 (hard, SI level) on 9 Dec 2026: Anil "add 2 more tests for PC contsbale TG.....make tests hard...like SI"
                                 # Mock 2 added 1 Nov 2026, Mock 3 on 3 Nov 2026, Mock 4 on 8 Nov 2026, Mock 5 on 15 Nov 2026, Mocks 6-7 on 23 Nov 2026, Mocks 8-9 (PYQ-based) on 26 Nov 2026, Mock 10 (PYQ-based) on 29 Nov 2026 (Anil)
                               parts=[('eng', 'English', ['eng']), ('ari', 'Arithmetic', ['ari']), ('rea', 'Reasoning', ['rea']),
                                      ('gs', 'General Studies', ['ih', 'tg', 'soc', 'sci', 'eco', 'geo', 'pol', 'cur'])]) for i in range(1, 13)]),
@@ -12663,6 +13042,25 @@ MOCK_PACKS = {
   # Anil, 16 Nov 2026: "IBPS RRB Clerk: prelims on 6, 12 and 13 Dec ... carry on". IBPS publishes no papers, so (as for SBI PO / IBPS SO) Learn with
   # Anil's own Office Assistant Prelims mocks: Reasoning 40 (25 min) + Numerical Ability 40 (20 min), English and Hindi, writer + checker agents,
   # puzzles brute-force verified. Private source /home/claude/rrbm (container only); sealed files src/ibps-rrb-mocks/; ids "bk-" (All-in-One Pass).
+  # Anil, 23 Dec 2026: "start test series...upload first test" for NABARD Grade A (Prelims 1 Feb 2027). Name chosen by Claude: "Grameen Grade A".
+  # Each mock = the full Phase I (200 Q / 120 min). Private source /home/claude/nbm; sealed src/nabard-grade-a-mocks/; ids "bk-" (All-in-One Pass).
+  'nabard-grade-a': dict(id='bk-nbmk', name='Grameen Grade A', price=149, src='nabard-grade-a-mocks', dir='nabard-grade-a', langs='English &amp; Hindi',
+                   title='Grameen Grade A – NABARD Grade A Phase I (Prelims) Mock Test Series, 2026-27 Pattern',
+                   summary='Full-length NABARD Grade A Phase I mock tests in the 2026-27 pattern: 200 questions in 120 minutes (Reasoning 20, English 30, Computer 20, '
+                           'Quantitative Aptitude 20, Decision Making 10, General Awareness 20, Economic & Social Issues 40, Agriculture & Rural Development 40), '
+                           'with an explanation for every answer. Every section can also be taken on its own as a sectional test.',
+                   about=['New questions written by Learn with Anil for this series, not copied from coaching material or memory-based papers. NABARD does not release '
+                          'its question papers, so these are mock tests, not PYQs.',
+                          'The merit section (General Awareness, ESI and ARD: 100 of the 200 marks, and the only marks that count for shortlisting) follows the '
+                          'syllabus in the advertisement and the news of 2026: Budget 2026-27, the RBI\'s rate moves, the new CPI and GDP base years, VB-G RAM G, '
+                          'MSPs, the 2026 monsoon and NABARD\'s own work. Every puzzle is checked by computer to have exactly one solution, and answers are spread evenly over A–E.',
+                          'Your score, accuracy and topic-wise analysis come after each mock. In the real exam a quarter of a mark is cut for a wrong answer, and there are '
+                          'cut-offs in every section, so practise skipping blind guesses.'],
+                   mocks=[dict(id=f'bk-nbmk-{i}', name=f'Mock {i}', qn=200, mins=120, live=(i <= 2),   # Mocks 1-2 on 23 Dec 2026 (Anil: "add to both": Mock 2 and Hindi)
+                               parts=[('rea', 'Reasoning', ['rea']), ('eng', 'English Language', ['eng']), ('cmp', 'Computer Knowledge', ['cmp']),
+                                      ('qa', 'Quantitative Aptitude', ['qa']), ('dm', 'Decision Making', ['dm']), ('ga', 'General Awareness', ['ga']),
+                                      ('esi', 'Economic & Social Issues', ['esi']), ('ard', 'Agriculture & Rural Development', ['ard'])])
+                          for i in range(1, 11)]),
   'ibps-rrb': dict(id='bk-ibpsrrb', name='IBPS RRB Clerk Prelims', price=149, src='ibps-rrb-mocks', dir='ibps-rrb', langs='English &amp; Hindi',
                    title='IBPS RRB Clerk (Office Assistant) Prelims Mock Test Series – CRP RRBs-XV Pattern',
                    summary='5 full-length IBPS RRB Office Assistant (Clerk) Preliminary mock tests in the CRP RRBs-XV pattern, 80 questions in 45 minutes '
@@ -13256,7 +13654,7 @@ MOCK_PACKS = {
                                  'Abilities (150 questions, 150 minutes) and Paper II Statistics (150 questions, 150 minutes), in English and Telugu, with an '
                                  'explanation for every answer. Every section can also be taken on its own as a sectional test.',
                          about=['New questions written by Learn with Anil for this series. TSPSC\'s 2018 MPSO / ASO booklets are not online, so Paper I is built on '
-                                'TSPSC\'s own General Studies papers (AMVI 2023 Paper I for Mock 1, HMWSSB Manager 2015 Paper I for Mock 2) and Paper II on APPSC\'s '
+                                'TSPSC\'s own General Studies papers (AMVI 2023 Paper I for Mock 1, HMWSSB Manager 2015 Paper I for Mock 2, Group-II 2024 Paper I for Mock 3, Group-I Prelims 2024 for Mock 4, Group-II 2016 Paper I for Mock 5) and Paper II on APPSC\'s '
                                 'Assistant Statistical Officer Paper II of 2022 and 2025; each explanation names the question it is built on.',
                                 'Paper I: current affairs (2026), science, environment, geography, Indian history, Telangana history and movement, polity, economy, '
                                 'reasoning and English, in the subject mix of TSPSC\'s paper. Paper II: collection and presentation of data, central tendency, '
@@ -13266,12 +13664,12 @@ MOCK_PACKS = {
                                 'Your score, accuracy and topic-wise analysis come after each paper. No negative marking is mentioned in the notification.'],
                          mocks=[m for i in range(1, 11) for m in (
                              dict(id=f'bk-gnmk-{i}a', name=f'Mock {i} · Paper I (GS & General Abilities)', group=f'Mock {i}', qn=150, mins=150,
-                                  live=(i <= 2),   # Mock 1 and Mock 2 on 20 Dec 2026 (Mock 2: Paper I built on HMWSSB Manager 2015 Paper I)
+                                  live=(i <= 5),   # Mock 1 and Mock 2 on 20 Dec 2026 (Mock 2: Paper I built on HMWSSB Manager 2015 Paper I); Mocks 3-5 on 23 Dec 2026
                                   parts=[('cur', 'Current Affairs', ['cur']), ('sci', 'Science & Environment', ['sci', 'env']), ('geo', 'Geography', ['geo']),
                                          ('his', 'Indian History & Telangana', ['ih', 'tg']), ('pol', 'Polity & Economy', ['pol', 'eco']),
                                          ('rea', 'Reasoning & Data Interpretation', ['rea']), ('eng', 'English', ['eng'])]),
                              dict(id=f'bk-gnmk-{i}b', name=f'Mock {i} · Paper II (Statistics)', group=f'Mock {i}', qn=150, mins=150,
-                                  live=(i <= 2),
+                                  live=(i <= 5),
                                   parts=[('dat', 'Data, Averages & Dispersion', ['dat', 'mct', 'dsp']), ('prb', 'Probability & Distributions', ['prb', 'dst']),
                                          ('inf', 'Estimation & Tests', ['inf']), ('cor', 'Correlation, Time Series & Index Numbers', ['cor', 'tsi']),
                                          ('smp', 'Sampling', ['smp']), ('cmp', 'Basics of Computers', ['cmp'])]))]),
@@ -13361,7 +13759,7 @@ MOCK_PACKS = {
                                  'Every question and explanation is in Hindi and English. In the real exam a third of a mark is cut for each wrong answer, '
                                  'and since 2026 BPSC asks you to mark option E ("Not Attempted") for a question you skip: a question left fully blank '
                                  'also loses a third of a mark. Your score, accuracy and topic-wise analysis come after each mock.'],
-                          mocks=[dict(id=f'bk-bpmk-{i}', name=f'Mock {i}', qn=150, mins=120, live=(i <= 10),   # Mock 1 on 9 Dec 2026, Mocks 2-4 on 15 Dec 2026, Mocks 5-10 on 23 Dec 2026
+                          mocks=[dict(id=f'bk-bpmk-{i}', name=f'Mock {i}', qn=150, mins=120, live=(i <= 5),   # Mock 1 on 9 Dec 2026, Mocks 2-4 on 15 Dec 2026, Mock 5 on 23 Dec 2026
                                       parts=[('bih', 'Bihar GK', ['bih']), ('gs', 'General Studies', ['his', 'geo', 'pol', 'eco']),
                                              ('sci', 'Science & Computers', ['sci']), ('cur', 'Current Affairs', ['cur']), ('apt', 'Mental Ability', ['apt'])]) for i in range(1, 11)]),
   # Anil, 28 Nov 2026 (00:10 IST): "Karnataka GPSTR...add next 2 tests for it....TGPSC HMWSSB Manager..add 2 test." First mocks for both exams.
@@ -13492,8 +13890,11 @@ EXAM_CLOCK = {   # exam id: (exam name, date or None, where the date comes from)
   'karnataka-fda-sda': ('KEA FDA/SDA competitive exam (FDA-level papers, Kalyana Karnataka)', '2027-01-09', 'KEA notifications of 29 October 2026: Kannada language test 2 January (revised 11 Dec); FDA-level papers 9 (KK) and 10 January (RPC); SDA-level papers 16 (KK) and 17 January 2027 (RPC).'),
   'ukpsc-lower-pcs': ('UKPSC Lower PCS Prelims 2026 (Advt. A-1/E-2/DR/LSS/2026-27)', '2026-12-27', 'Proposed date in UKPSC\'s updated exam calendar (notification 115/2026-27); applications under Advt. A-1/E-2/DR/LSS/2026-27 ran from 6 to 26 November 2026. UKPSC confirms the date with the admit cards.'),
   'jkssb-je-civil': ('JKSSB Junior Engineer (Civil) written exam (Advt. 11 of 2026)', None, 'JKSSB Advertisement Notification No. 11 of 2026 (27 October 2026): online applications 30 November to 29 December 2026; JKSSB will notify the exam date separately.'),
+  'ap-eapcet': ('Next AP EAPCET', None, 'AP EAPCET 2026 Engineering was held on 12 to 15 and 18 May 2026, and Agriculture & Pharmacy on 19 and 20 May 2026; APSCHE announces the 2027 schedule on cets.apsche.ap.gov.in.'),
+  'rpsc-ras': ('Next RAS exam', None, 'RPSC held the RAS Prelims 2026 on 6 December 2026 and published the final answer key on 22 December 2026; the Mains dates are announced on rpsc.rajasthan.gov.in.'),
   'rajasthan-rssb': ('Next RSSB exams (Patwari, LDC, VDO, 4th Grade)', None, 'RSSB fills these posts through the CET-based main exams: the papers here are Patwari 2025 (17 August 2025), VDO 2025 (2 November 2025), 4th Grade (19-21 September 2025) and LDC / Junior Assistant 2026 (5 July 2026); see the exam calendar on rssb.rajasthan.gov.in.'),
   'kerala-psc': ('Next Kerala PSC OMR exams (monthly programme)', None, 'Kerala PSC holds OMR tests every month: the papers here are the Degree Level Preliminary (16 May 2026), Police Constable (20 June 2026) and LGS/LDC SSLC-level Preliminary (1 August 2026); see the monthly exam programme on keralapsc.gov.in.'),
+  'kfd-beat-forester': ('Karnataka Beat Forester 2026 written exam (KEA)', None, 'Forest Department notification of 17 November 2026 (355 posts, RPC): applications closed on 22 December 2026; the physical tests and the KEA written exam dates will be announced on aranya.gov.in and the KEA website.'),
   'jkssb-junior-assistant': ('Next JKSSB Junior Assistant written exam', None, 'JKSSB Junior Assistant Advt. No. 08 of 2025 (343 posts): written exam 19 April 2026, type-test result 12 October 2026 and combined result 15 October 2026; no new Junior Assistant notification as of 22 December 2026.'),
   'meghalaya-psc': ('Meghalaya PSC screening tests (Advt. 01/2026-2027)', None, 'MPSC Advt. No. 01/2026-2027 (12 November 2026): apply online till 5 pm on 12 December 2026; screening test dates to be notified.'),
   'dsssb': ('DSSSB MTS and JE Combined Exams 2026 (Advt. 06/2026)', None, 'DSSSB Advt. No. 06/2026 (6 November 2026): applications 12 November to 11 December 2026; the exam dates will be announced on the Board\'s website.'),
@@ -13518,10 +13919,12 @@ EXAM_CLOCK = {   # exam id: (exam name, date or None, where the date comes from)
   'rrb-ntpc': ('RRB NTPC 2026 CBT-1 (CEN 06/2026 and 07/2026)', '2026-12-23', 'RRB\'s notices of 1 and 8 December 2026 (tentative schedule): graduate CBT-1 (CEN 06/2026) on 23, 24, 28, 29, 30 and 31 December 2026; undergraduate CBT-1 (CEN 07/2026) on 2, 4, 5, 6, 7, 8, 9 and 11 January 2027. The exam city slip comes about 10 days before each date. (The 2026 papers on this page are from the previous cycle, CEN 06/2025 and 07/2025, whose exams were held in 2026.)'),
   'ssc-mts': ('SSC MTS & Havaldar 2026 Computer Based Examination', None, 'SSC Calendar 2026 had the MTS notice on 30 June 2026; it was postponed and SSC has not published the MTS 2026 notice or exam date yet.'),
   'ssc-chsl': ('SSC CHSL 2026 Tier-I computer-based exam', '2026-11-30', 'SSC CHSL 2026 notice (7 September 2026, 2,536 posts): Tier-I is being held from 30 November to 31 December 2026.'),
+  'nabard-grade-a': ('NABARD Grade A (Assistant Manager) Phase I – Prelims', '2027-02-01', 'NABARD Advt. No. 06/Grade A/2026-27 (23 December 2026): Phase I online exam on 1 February 2027, Phase II on 14 March 2027.'),
   'ibps-rrb': ('IBPS RRB Office Assistant (Clerk) Prelims 2026 (CRP RRBs-XV)', '2026-12-06', 'IBPS CRP RRBs-XV schedule: Office Assistant Prelims on 6, 12 and 13 December 2026, Mains on 30 January 2027.'),
   'upsc-epfo': ('UPSC EPFO APFC Recruitment Test 2026', '2026-12-20', 'UPSC Special Advertisement 52/2026 (80 APFC posts): pen-and-paper Recruitment Test on 20 December 2026.'),
   'appsc-analyst': ('APPSC Analyst Grade-II written examination', None, 'Applications 13 October to 2 November 2026, reported extended to 12 November (Notification 21/2026); APPSC has not announced the exam date yet.'),
-  'appsc-aee': ('APPSC Assistant Executive Engineer written examination (CBRT)', None, 'Applications for 503 posts (Notification 27/2026) closed on 22 November 2026; APPSC has not announced the exam date yet.'),
+  'appsc-ae': ('APPSC Assistant Engineer written examination', None, 'The last AE papers were held in January 2026 (Notification 20/2025); APPSC has not announced the date of a new AE exam here yet.'),
+  'appsc-aee': ('APPSC Assistant Executive Engineer written examination (CBRT)', None, 'Applications for 503 posts (Notification 27/2026) closed on 7 December 2026 (extended); APPSC has not announced the exam date yet.'),
   'appsc-env-engineer': ('APPSC Assistant Environmental Engineer written examination', None, 'Applications closed on 9 November 2026 (Notification 08/2026, extended from 27 October); APPSC has not announced the exam date yet.'),
   'appsc-fro': ('APPSC Forest Range Officer written examination', None, 'Applications 16 October to 12 November 2026 (Notification 16/2026, extended); APPSC has not announced the exam date yet.'),
   'ap-police-si': ('AP Police SI Preliminary Written Test', '2027-02-28', 'SLPRB AP press note of 26 November 2026: Paper I 10 AM–1 PM and Paper II 2:30–5:30 PM on 28 February 2027; online applications closed on 16 December 2026.'),
@@ -13670,6 +14073,7 @@ EXAM_NOTIF = {
     'appsc-fro': 'appsc-fro-notification-2026.html', 'appsc-amvi': 'appsc-amvi-notification-2026.html',
     'appsc-eo': 'appsc-eo-grade-3-notification-2026.html', 'appsc-analyst': 'appsc-analyst-grade-2-notification-2026.html',
     'appsc-env-engineer': 'appsc-assistant-environmental-engineer-notification-2026.html',
+    'appsc-ae': 'appsc-ae-notification-2025.html',
     'appsc-aee': 'appsc-aee-notification-2026.html',
     'ap-police-si': 'ap-police-si-notification-2026.html', 'ap-police-constable': 'ap-police-constable-notification-2026.html',
     'ap-dsc': 'ap-dsc-2026-notification.html', 'tgpsc-amvi': 'tgpsc-amvi-notification.html',
@@ -13690,7 +14094,7 @@ EXAM_NOTIF = {
     'tgpsc-group-2': 'tgpsc-group-2-notification-2026.html', 'sbi-po': 'sbi-po-2026-notification.html', 'ibps-so': 'ibps-so-2026-notification.html', 'ibps-rrb': 'ibps-rrb-clerk-2026-notification.html',
     'wbpsc-ido': 'wbpsc-ido-notification-2026.html', 'dsssb': 'dsssb-mts-je-notification-2026.html',
     'jkssb-je-civil': 'jkssb-je-civil-notification-2026.html', 'meghalaya-psc': 'meghalaya-psc-notification-2026.html',
-    'ap-high-court': 'ap-high-court-notification-2026.html', 'jkssb-junior-assistant': 'jkssb-junior-assistant-result-2026.html', 'kerala-psc': 'kerala-psc-exams-2026.html', 'rajasthan-rssb': 'rajasthan-rssb-exams-2026.html',
+    'ap-high-court': 'ap-high-court-notification-2026.html', 'jkssb-junior-assistant': 'jkssb-junior-assistant-result-2026.html', 'kfd-beat-forester': 'karnataka-forest-beat-forester-notification-2026.html', 'kerala-psc': 'kerala-psc-exams-2026.html', 'rajasthan-rssb': 'rajasthan-rssb-exams-2026.html', 'rpsc-ras': 'rpsc-ras-prelims-2026.html', 'ap-eapcet': 'ap-eapcet-2026.html',
 }   # a new exam with its own notification page: add it here too
 
 
@@ -13792,9 +14196,9 @@ def tiles_html(conf, papers, questions, extra_links, mains=()):
           f'<span class="etile-p">{n:,} questions from {conf.get("frompapers") or str(len(papers)) + " official paper" + ("s" if len(papers) > 1 else "")}, with answers and explanations, as quizzes and timed tests'
           f'{", and as PDFs to download" if BOOKLETS.get(conf["id"]) else ""}. '
           f'One pass for every exam.</span>'
-          + (f'<span class="etile-price">✓ {FREE_PAPERS_TXT[conf["id"]][2]} · {FREE_PAPERS_TXT[conf["id"]][3]} &amp; explanations with the ₹{PAY["pyq_price"]} All-in-One Pass</span></a>' if conf['id'] in FREE_PYQ and conf['id'] in FREE_PAPERS else
-             f'<span class="etile-price">✓ Free to attempt · explanations with the ₹{PAY["pyq_price"]} All-in-One Pass</span></a>' if conf['id'] in FREE_PYQ else
-             f'<span class="etile-price" data-paidtxt="✓ Unlocked · your All-in-One Pass is active">🔒 ₹{PAY["pyq_price"]} once · every exam, mock &amp; book · 12 months</span></a>'))
+          + (f'<span class="etile-price">✓ {FREE_PAPERS_TXT[conf["id"]][2]} · {FREE_PAPERS_TXT[conf["id"]][3]} &amp; explanations with the All-in-One Pass</span></a>' if conf['id'] in FREE_PYQ and conf['id'] in FREE_PAPERS else
+             f'<span class="etile-price">✓ Free to attempt · explanations with the All-in-One Pass</span></a>' if conf['id'] in FREE_PYQ else
+             f'<span class="etile-price" data-paidtxt="✓ Unlocked · your All-in-One Pass is active">🔒 Unlock</span></a>'))
     if mk and BB_URL and conf['id'] == 'appsc-group-2':
         # Anil, 8 Nov 2026: "in bahubali create 2 tiles...prelims and mains...and then in those tiles....pls add them"
         import bahubali
@@ -13831,7 +14235,7 @@ def tiles_html(conf, papers, questions, extra_links, mains=()):
               f'<span class="etile-p">Prelims and Mains (Final Written Exam), 200 questions in every test, English and Telugu, with explanations.</span>'
               f'<span class="etile-two"><a class="etile-sub" href="{pb}mocks/#mains-tests"><b>Mains · New</b>'
               f'<span>{len(dict.fromkeys(m["group"] for m in mns))} tests · {" &amp; ".join(esc(x) for x in papers_)} · '
-              f'{esc(", ".join(re.sub(r"^Mains ", "", m["name"]).split(" (")[0] for m in on)) + " live" if on else "coming soon"}</span><span class="etile-btn">Open →</span></a>'
+              f'{(lambda g: (f"Tests 1–{len(g)} live" if len(g) > 2 else ", ".join(re.sub(r"^Mains ", "", x) for x in g) + " live"))(list(dict.fromkeys(m.get("group", m["name"]) for m in on))) if on else "coming soon"}</span><span class="etile-btn">Open →</span></a>'
               f'<a class="etile-sub" href="{pb}mocks/#prelims-tests"><b>Prelims</b>'
               f'<span>{len(pre)} full mocks · {sum(m["live"] for m in pre)} live{" · Mock 1 free" if any(m.get("free") for m in pre) else ""}</span><span class="etile-btn">Open →</span></a></span>'
               f'<span class="etile-price" data-paidtxt="✓ Included in your All-in-One Pass">🔒 {INCL}</span></div>')
@@ -13906,7 +14310,7 @@ def buy_box(conf, kind):
     pb = conf['pb']
     if kind == 'pyq':
         price, name = PAY['pyq_price'], 'All-in-One Pass · all exams'
-        what = (f'<b>One payment of ₹{PAY["pyq_price"]} for the whole website:</b> {EVERYTHING}, not just {esc(conf["seo"])}. '
+        what = (f'<b>One pass unlocks the whole website:</b> {EVERYTHING}, not just {esc(conf["seo"])}. '
                 f'Every answer and explanation, practice quizzes and timed tests, PYQ sectionals, topic-wise quizzes and My Mistakes practice.')
         valid = PYQ_VALID
     elif kind == 'combo':
@@ -13917,8 +14321,8 @@ def buy_box(conf, kind):
         what = (esc(mk['summary']) + f' <b>{INCL}</b>, together with every previous paper of every exam, the other mock test series and the study books. '
                 'Nothing else to buy.')
         valid = PYQ_VALID
-    return (f'<div class="buy"><div><b>{esc(name)}</b><p>{what}</p><p class="muted">₹{price} · {valid} · pay by UPI, card or net banking</p></div>'
-            f'<a class="cta" href="{pb}?buy=pyq">Get it for ₹{price}</a></div>')
+    return (f'<div class="buy"><div><b>{esc(name)}</b><p>{what}</p><p class="muted">One pass for everything · {valid}</p></div>'
+            f'<a class="cta" href="{pb}?buy=pyq">🔒 Unlock</a></div>')
 
 
 def plans_html(conf):
@@ -13940,7 +14344,7 @@ def plans_html(conf):
             'Plans are linked to the phone number and email you register with, on up to 3 devices; pay with the same details.</p>')
 
 
-TOOLS_NOTE = 'Included in the ₹149 All-in-One Pass, with every previous paper and every mock test series.'
+TOOLS_NOTE = 'Included in the All-in-One Pass, with every previous paper and every mock test series.'
 
 
 FEATURES = {   # how the practice tools work (shown on the PYQs and mock-test pages; the app pages are /<exam>/<view>/)
@@ -14022,8 +14426,8 @@ def free_sample_html(conf, papers, questions, qs):
             '<ol class="qs">' + ''.join(items) + '</ol>'
             '<p class="sscore" aria-live="polite" hidden></p>'
             f'<div class="buy"><div><b>Liked these? Practise all {len(questions):,} {esc(seo)} questions</b>'
-            f'<p>One ₹{PAY["pyq_price"]} All-in-One Pass opens every previous paper of every exam on Learn with Anil for 12 months, with answers, explanations, quizzes and timed tests.</p></div>'
-            f'<a class="cta" href="{pb}?buy=pyq">Get everything for ₹{PAY["pyq_price"]}</a></div></section>' + SAMPLE_JS)
+            f'<p>One All-in-One Pass opens every previous paper of every exam on Learn with Anil for 12 months, with answers, explanations, quizzes and timed tests.</p></div>'
+            f'<a class="cta" href="{pb}?buy=pyq">🔒 Unlock everything</a></div></section>' + SAMPLE_JS)
 
 
 SAMPLE_JS = """<script>(function(){var s=document.getElementById("free-sample");if(!s)return;var sc=s.querySelector(".sscore"),tot=s.querySelectorAll(".sq").length,got=0,done=0;
@@ -14068,13 +14472,13 @@ def pyq_page(conf, papers, questions):
     allp = ps + sorted(extra, key=lambda p: (-p['year'], p['id']))
     others = [(x, h) for x, h in PAY.get('exam_links', []) if x != seo and h.strip('/') not in MOCKONLY | {'tgpsc-endowment-officer'}]   # SBI PO / IBPS SO have no PYQs page
     sample = free_sample(conf, papers, questions)
-    course = (f'<section class="course"><div class="chead"><div><p class="ck">All-in-One Pass · ₹{PAY["pyq_price"]} once · every exam, mock test &amp; book</p>'
+    course = (f'<section class="course"><div class="chead"><div><p class="ck">🔒 All-in-One Pass · one pass for every exam, mock test &amp; book</p>'
               f'<h2>Every previous paper, one pass</h2>'
-              f'<p>One payment of ₹{PAY["pyq_price"]} for the whole website, valid for 12 months. Every answer and explanation in {"English" if allp and all(p.get("en_only") for p in allp) else "English and " + esc(l2["name"])}, '
+              f'<p>One payment unlocks the whole website, valid for 12 months. Every answer and explanation in {"English" if allp and all(p.get("en_only") for p in allp) else "English and " + esc(l2["name"])}, '
               f'practice question by question, timed tests, PYQ sectionals, subject and topic quizzes, and all study tools. '
               + ('Every paper runs with its real time limit (' + ', '.join(f'{m} minutes for {esc(st)}' for st, m in dict.fromkeys((p['stage'], p['mins']) for p in allp if p.get('mins'))) + ') on a timer that you can switch off and on at the top of the screen.</p></div>'
                  if allp and allp[0].get('mins') else 'Every paper runs with a timer (1 minute per question) that you can switch off and on at the top of the screen.</p></div>') +
-              f'<div class="cbuy"><a class="cta" href="{pb}?buy=pyq">Get everything for ₹{PAY["pyq_price"]}</a>'
+              f'<div class="cbuy"><a class="cta" href="{pb}?buy=pyq">🔒 Unlock everything</a>'
               + (f'<a class="try" href="#free-sample">Try {len(sample)} free questions first ↓</a>' if sample else '') + '</div></div>'
               + (f'<p style="margin:10px 0;padding:10px 12px;border-radius:10px;background:#E8F6EE;border:1px solid #9FD8B8"><b>📄 New: download every paper as a PDF</b> — '
                  + (f'{esc(conf["board"])}\'s original question paper, as printed, with {esc(conf["board"])}\'s final answers marked on it.' if all(v.get('orig') == 2 for v in paper_bks(conf)) else
@@ -14085,7 +14489,7 @@ def pyq_page(conf, papers, questions):
                  + ' Tap <b>⬇ Download PDF</b> under any paper below (with the All-in-One Pass).</p>'
                  if BOOKLETS.get(conf['id']) else '') +
               f'<h3>{esc(seo)} papers in this course ({len(allp)} papers, {len(questions):,} questions)</h3><div class="tlist">' + ''.join(row(p) for p in allp) + '</div>'
-              + (f'<h3>Also in the same ₹{PAY["pyq_price"]} pass</h3><p>Every paper of these exams, and of every exam added to the site later:</p>'
+              + (f'<h3>Also in the same pass</h3><p>Every paper of these exams, and of every exam added to the site later:</p>'
                  '<nav class="toc">' + ''.join(f'<a href="{h}pyqs.html">{esc(x)}</a>' for x, h in others) + '</nav>' if others else '')
               + '</section>')
     banner = (f'<p class="card" style="padding:14px 16px;margin:0 0 16px;background:#E8F6EE;border:1px solid #9FD8B8;font-size:16px"><b>🎉 {esc((FREE_PAPERS_NOTE.format(free=ftx[0], locked=ftx[1], price=PAY["pyq_price"]) if part else FREE_PYQ_NOTE.format(seo=seo, price=PAY["pyq_price"])))}</b></p>'
@@ -14198,7 +14602,7 @@ def sectional_page(conf, papers, questions):
         lede = esc(f'Practise {seo} one section at a time with the real time limit: the sections of every {mk["name"]} mock.')
         return rel, static_page(0 if conf['dir'] else 1, title, desc, can, f'{seo} sectional tests', lede, body,
                                 [('Home', SITE_URL + '/'), (conf['name'], SITE_URL + pb), ('Sectional tests', can)], conf)
-    body = (f'<h2>PYQ sectionals</h2><p>Each test has every real previous question from one subject, in one go, with a timer. 🔒 Opens with the ₹{PAY["pyq_price"]} All-in-One Pass, which also opens every mock test series and the study books.</p>'
+    body = (f'<h2>PYQ sectionals</h2><p>Each test has every real previous question from one subject, in one go, with a timer. 🔒 Opens with the All-in-One Pass, which also opens every mock test series and the study books.</p>'
             '<ol class="qs">' + rows + '</ol>' + sec_pdfs_html(conf) + buy_box(conf, 'pyq') + mock_part + '<h2>Plans</h2>' + plans_html(conf)
             + (pdf_inline_js(conf) if sec_pdfs_html(conf) else ''))
     lede = esc(f'Practise {seo} one section at a time: timed tests from real previous questions in every subject'
@@ -14217,7 +14621,7 @@ def inapp_mocks(conf, papers):
                 '<li><b>Start</b> is the exam-style test: answer, mark for review, and see your score with every answer and explanation when you submit.</li>'
                 '<li>The green <b>TIMER</b> switch at the top turns the timer off and on again. The timer also pauses while you are away from the test.</li>'
                 '<li>When you finish you get your score, accuracy and a topic-wise analysis, with the correct answer and an explanation for every question.</li>'
-                f'<li>Every mock opens with the All-in-One Pass (₹{PAY["pyq_price"]} for every exam on the site, 12 months).</li></ul>')
+                f'<li>Every mock opens with the All-in-One Pass (one pass for every exam on the site, 12 months).</li></ul>')
     return (pack + (f'<p class="note">{esc(info)}</p>' if info else '')
             + (('<h2>Practice sets of real exam questions as timed tests</h2>' if conf['id'] == 'olm' else '<h2>Real previous papers as mock tests</h2>') + rows if rows and not conf.get('mockonly') else '')
             + '<h2>How the mock test works</h2><ul>'
@@ -14227,7 +14631,7 @@ def inapp_mocks(conf, papers):
             '<li><b>Start</b> is the exam-style test: answer, mark for review, and see your score with every answer and explanation when you submit.</li>'
             '<li>The green <b>TIMER</b> switch at the top turns the timer off and on again. The timer also pauses while you are away from the test.</li>'
             '<li>When you finish you get your score, accuracy and a topic-wise analysis, with the correct answer and an explanation for every question. Wrong answers go to your Mistakes notebook.</li>'
-            f'<li>Everything here opens with the All-in-One Pass (₹{PAY["pyq_price"]} for every exam on the site, 12 months){"; the same pass opens " + esc(mk["name"]) if mk else ""}.</li></ul>')
+            f'<li>Everything here opens with the All-in-One Pass (one pass for every exam on the site, 12 months){"; the same pass opens " + esc(mk["name"]) if mk else ""}.</li></ul>')
 
 
 def inapp_sectionals(conf, papers, questions):
@@ -14287,7 +14691,7 @@ def sec_pdfs_html(conf):
     pb = conf['pb']
     return (f'<section class="card" style="padding:14px 16px;margin:16px 0;background:#E8F6EE;border:1px solid #9FD8B8"><h2 style="margin-top:0">📄 Subject-wise PYQ PDFs</h2>'
             f'<p>Every previous {esc(conf["seo"])} Prelims question of one subject in one PDF, topic by topic, in English and {esc(conf["l2"]["name"])}, '
-            f'with the official answer and an explanation for each. 🔒 With the ₹{PAY["pyq_price"]} All-in-One Pass.</p><p>'
+            f'with the official answer and an explanation for each. 🔒 With the All-in-One Pass.</p><p>'
             + ' '.join(f'<a class="mbtn mpdf" href="{pb}?pdf={k}"{pdf_attrs(conf, k)}><span class="lk" aria-hidden="true">🔒 </span>⬇ {esc(v["sec"])} · {v.get("n", "")} questions · {v["pages"]} pages</a>' for k, v in bs)
             + '</p></section>')
 
@@ -14564,7 +14968,7 @@ def dsc_mock_post_page(conf, papers, post):
                      + ''.join(f'<a class="mchip" href="{pb}?sec={k}">{esc(names.get(k, k))}</a> ' for k in post['subj'] if k in names) + '</p>')
     body += ('<h2>How the tests work</h2><ul><li>Questions in English and Telugu; switch the language at the top of the test.</li>'
              '<li><b>Start</b> is the exam-style test with a timer: answer, mark for review, and see your score, accuracy and every answer with its explanation when you submit.</li>'
-             f'<li>Every test opens with the All-in-One Pass (₹{PAY["pyq_price"]} for every exam on the site, 12 months). Register once with your phone number.</li></ul>')
+             f'<li>Every test opens with the All-in-One Pass (one pass for every exam on the site, 12 months). Register once with your phone number.</li></ul>')
     body += (f'<p style="margin-top:14px"><a href="{base}{post["slug"]}.html">Everything for {esc(short)}: exam pattern, posts, papers and PDFs →</a></p>'
              f'<h2>Test series for other AP DSC posts</h2><nav class="toc">'
              + ''.join(f'<a href="{base}{x["slug"]}-mock-test.html">{esc(x["short"])}</a>' for x in DSC_POSTS if x is not post)
@@ -14625,7 +15029,7 @@ def dsc_post_page(conf, papers, questions, post):
         names = {k: n for k, n, *_ in conf['subjects']}
         body += ('<h2>Practise subject by subject</h2><p>Every AP DSC previous question of a subject as one timed sectional test:</p><p>'
                  + ''.join(f'<a class="mchip" href="{pb}?sec={k}">{esc(names.get(k, k))}</a> ' for k in post['subj'] if k in names) + '</p>')
-    body += (f'<p style="margin-top:18px"><a class="cta" href="{pb}?buy=pyq">Get everything for ₹{PAY["pyq_price"]}</a> <span class="muted">One All-in-One Pass: every AP DSC paper, '
+    body += (f'<p style="margin-top:18px"><a class="cta" href="{pb}?buy=pyq">🔒 Unlock everything</a> <span class="muted">One All-in-One Pass: every AP DSC paper, '
              f'every mock and every other exam on the site, 12 months.</span></p>')
     body += ('<h2>Other AP DSC posts</h2><nav class="toc">' + ''.join(f'<a href="{pb}{x["slug"]}.html">{esc(x["short"])}</a>' for x in DSC_POSTS if x is not post) + '</nav>'
              + dsc_photo_credits([post['slug']], 'Photo (cropped) via Wikimedia Commons: ')
@@ -14676,7 +15080,7 @@ def mock_page(conf, papers, questions):
                 f'<li>Questions appear in English and {esc(l2["name"])} (the English Language section in English only). Switch language with the buttons at the top.</li>'
                 '<li><b>Start</b> is the exam-style test: answer, mark for review, and see your score with every answer and explanation when you submit.</li>'
                 '<li>When you finish you get your score, accuracy and a topic-wise analysis, with the correct answer and an explanation for every question.</li>'
-                f'<li>Every mock opens with the All-in-One Pass (₹{PAY["pyq_price"]} for every exam on the site, 12 months). Register once with your phone number.</li></ul>'
+                f'<li>Every mock opens with the All-in-One Pass (one pass for every exam on the site, 12 months). Register once with your phone number.</li></ul>'
                 + '<h2>Plans</h2>' + plans_html(conf)
                 + f'<p><a class="cta alt" href="{pb}sectional-tests.html">Sectional tests</a></p>')
         lede = esc(f'{mk["title"]}: new questions by Learn with Anil in the real exam pattern, with an explanation for every answer.')
@@ -14689,7 +15093,7 @@ def mock_page(conf, papers, questions):
                f'<li>Questions appear in English and {esc(l2["name"])} as printed. Switch language with the buttons at the top.</li>') +
             '<li>The timer gives you one minute per question. You can move between questions and change answers until you submit.</li>'
             '<li>When you finish you get your score, accuracy and a topic-wise analysis, with the correct answer and an explanation for every question. Wrong answers go to your Mistakes notebook.</li>'
-            f'<li>Previous papers as tests need the All-in-One Pass (₹{PAY["pyq_price"]} for every exam on the site, 12 months){"; the same pass opens " + esc(mk["name"]) if mk else ""}. Register once with your phone number and use the same number when you pay.</li></ul>'
+            f'<li>Previous papers as tests need the All-in-One Pass (one pass for every exam on the site, 12 months){"; the same pass opens " + esc(mk["name"]) if mk else ""}. Register once with your phone number and use the same number when you pay.</li></ul>'
             + f'<h2>Practise your mistakes after every test</h2><p>{TOOLS_NOTE}</p>' + features_html(pb, ('mistakes',))
             + '<h2>Plans</h2>' + plans_html(conf)
             + f'<p><a class="cta alt" href="{pb}sectional-tests.html">Sectional tests</a><a class="cta alt" href="{pb}pyqs.html">All {esc(seo)} PYQs</a></p>'
@@ -14967,8 +15371,8 @@ def paper_page(conf, p, qs, papers, subj, subs, title, desc, can, kw, alt, pkey,
     pass_items = ([f'All {n} explanations'] if nfree < n else []) + ([] if free_pyq else [f'This {"chapter" if ncert else "paper"} as a timed test, with your score']) + \
                  ['Topic-wise quizzes and your mistakes book', 'Every paper and mock test of every exam on the site, for 12 months']
     pfree = (f'<section class="pcard pfree"><div><h3>Free on this page</h3><ul class="ticks">{li(free_items)}</ul></div>'
-             f'<div class="pp"><h3>With the All-in-One Pass · ₹{price}</h3><ul class="ticks">{li(pass_items)}</ul>'
-             f'<a class="cta" href="{pb}?buy=pyq">Get the pass · ₹{price}</a></div></section>') if PAY.get('on') else ''
+             f'<div class="pp"><h3>🔒 With the All-in-One Pass</h3><ul class="ticks">{li(pass_items)}</ul>'
+             f'<a class="cta" href="{pb}?buy=pyq">🔒 Unlock</a></div></section>') if PAY.get('on') else ''
     # find a question; the questions; the language switch
     grid = ''.join(f'<a href="#q{q["n"]}"' + (' class="fx"' if not unl(q) else '') + f'>{q["n"]}</a>' for q in qs)
     qnav = (f'<details class="qnav" id="qnav"><summary>Jump to a question <span>Q{qs[0]["n"]}–Q{qs[-1]["n"]}</span></summary><div class="qgrid">{grid}</div>'
@@ -15211,7 +15615,7 @@ def not_found_page(old_pdfs=None):
 (function(){
   var pdfs = """ + json.dumps(old_pdfs or {}, separators=(',', ':')) + """;
   if (pdfs[location.pathname]) { location.replace(pdfs[location.pathname]); return; }
-  var p = location.pathname, bases = ["/appsc-group-2/", "/appsc-group-1/", "/upsc-capf/", "/upsc-cds/", "/upsc-ese/", "/upsc-nda/", "/upsc-epfo/", "/upsc-prelims/", "/ssc-cgl/", "/ssc-mts/", "/ssc-chsl/", "/ssc-gd-constable/", "/tnpsc-group-4/", "/karnataka-fda-sda/", "/karnataka-gpstr/", "/karnataka-cst/", "/kea-ao-aao/", "/karnataka-police-si/", "/karnataka-police-constable/", "/kpsc-kas/", "/mpsc-group-c/", "/gsssb-cce/", "/upsssc-inter-level/", "/uppsc-ro-aro/", "/ukpsc-lower-pcs/", "/cg-vyapam-group-2/", "/mppsc-state-service/", "/bpsc-cce/", "/rajasthan-cet/", "/rajasthan-rssb/", "/haryana-cet-group-d/", "/mpesb-group-4/", "/ap-lawcet/", "/tg-lawcet/", "/ctet/", "/opsc-aso/", "/wbpsc-ido/", "/dsssb/", "/jkssb-je-civil/", "/jkssb-junior-assistant/", "/kerala-psc/", "/meghalaya-psc/", "/rrb-ntpc/", "/rrb-group-d/", "/ts-police-si/", "/ts-police-constable/", "/tgpsc-hmwssb-manager/", "/appsc-amvi/", "/tgpsc-amvi/", "/tgpsc-mpso-aso/", "/tgpsc-group-1/", "/tgpsc-group-2/", "/tg-tet/", "/appsc-endowment-officer/", "/appsc-analyst-grade-2/", "/appsc-assistant-environmental-engineer/", "/appsc-assistant-statistical-officer/", "/appsc-forest-range-officer/", "/appsc-hostel-welfare-officer/", "/appsc-supervisor/", "/appsc-panchayat-secretary/", "/appsc-forest-section-officer/", "/appsc-forest-beat-officer/", "/ap-police-si/", "/ap-police-constable/", "/rpf-si/", "/rpf-constable/", "/sbi-po/", "/ibps-so/", """ + ', '.join(f'"/ncert-class-{c}/"' for c in _ncert().CLASSES) + """], base = "/";
+  var p = location.pathname, bases = ["/appsc-group-2/", "/appsc-group-1/", "/upsc-capf/", "/upsc-cds/", "/upsc-ese/", "/upsc-nda/", "/upsc-epfo/", "/upsc-prelims/", "/ssc-cgl/", "/ssc-mts/", "/ssc-chsl/", "/ssc-gd-constable/", "/tnpsc-group-4/", "/karnataka-fda-sda/", "/karnataka-gpstr/", "/karnataka-cst/", "/kea-ao-aao/", "/karnataka-police-si/", "/karnataka-police-constable/", "/kpsc-kas/", "/mpsc-group-c/", "/gsssb-cce/", "/upsssc-inter-level/", "/uppsc-ro-aro/", "/ukpsc-lower-pcs/", "/cg-vyapam-group-2/", "/mppsc-state-service/", "/bpsc-cce/", "/rajasthan-cet/", "/rajasthan-rssb/", "/rpsc-ras/", "/haryana-cet-group-d/", "/mpesb-group-4/", "/ap-lawcet/", "/ap-eapcet/", "/tg-lawcet/", "/ctet/", "/opsc-aso/", "/wbpsc-ido/", "/dsssb/", "/jkssb-je-civil/", "/jkssb-junior-assistant/", "/kfd-beat-forester/", "/kerala-psc/", "/meghalaya-psc/", "/rrb-ntpc/", "/rrb-group-d/", "/ts-police-si/", "/ts-police-constable/", "/tgpsc-hmwssb-manager/", "/appsc-amvi/", "/tgpsc-amvi/", "/tgpsc-mpso-aso/", "/tgpsc-group-1/", "/tgpsc-group-2/", "/tg-tet/", "/appsc-endowment-officer/", "/appsc-analyst-grade-2/", "/appsc-assistant-environmental-engineer/", "/appsc-assistant-statistical-officer/", "/appsc-forest-range-officer/", "/appsc-hostel-welfare-officer/", "/appsc-supervisor/", "/appsc-panchayat-secretary/", "/appsc-forest-section-officer/", "/appsc-forest-beat-officer/", "/ap-police-si/", "/ap-police-constable/", "/rpf-si/", "/rpf-constable/", "/sbi-po/", "/ibps-so/", """ + ', '.join(f'"/ncert-class-{c}/"' for c in _ncert().CLASSES) + """], base = "/";
   for (var i = 0; i < bases.length; i++) if (p.indexOf(bases[i]) === 0) base = bases[i];
   var rest = p.slice(base.length);
   var ok = base === "/" ? /^exam\\/[\\w-]+\\/?$/.test(rest) : /^(q\\/[\\w-]+|quiz|result|join|mistakes|bank|smart|bookmarks|heatmap)\\/?$/.test(rest);
@@ -15222,7 +15626,7 @@ def not_found_page(old_pdfs=None):
 <li><a href="/appsc-group-1/">APPSC Group-I PYQs</a></li><li><a href="/upsc-prelims/">UPSC Prelims PYQs</a></li><li><a href="/upsc-cse/">UPSC Mains PYQs</a></li><li><a href="/upsc-capf/">UPSC CAPF (AC) PYQs</a></li><li><a href="/upsc-epfo/">UPSC EPFO APFC PYQs</a></li><li><a href="/ssc-cgl/">SSC CGL PYQs</a></li><li><a href="/ssc-mts/">SSC MTS PYQs</a></li><li><a href="/ssc-chsl/">SSC CHSL PYQs</a></li><li><a href="/ssc-gd-constable/">SSC GD Constable PYQs</a></li><li><a href="/rrb-ntpc/">RRB NTPC PYQs</a></li><li><a href="/rrb-group-d/">RRB Group D PYQs</a></li>
 <li><a href="/ts-police-si/">TS Police SI PYQs</a></li><li><a href="/ts-police-constable/">TS Police Constable PYQs</a></li><li><a href="/appsc-pyqs.html">All APPSC previous question papers</a></li>
 <li><a href="/ts-police-pyqs.html">All TS Police previous question papers</a></li><li><a href="/ap-police-si/">AP Police SI PYQs</a></li><li><a href="/ap-police-constable/">AP Police Constable PYQs</a></li>
-<li><a href="/rpf-si/">RPF SI PYQs</a></li><li><a href="/rpf-constable/">RPF Constable PYQs</a></li><li><a href="/tnpsc-group-4/">TNPSC Group 4 PYQs</a></li><li><a href="/karnataka-fda-sda/">KEA FDA &amp; SDA PYQs</a></li><li><a href="/karnataka-gpstr/">GPSTR (Karnataka Teacher) PYQs</a></li><li><a href="/karnataka-cst/">Karnataka CST (Computer Science Teacher) PYQs</a></li><li><a href="/kea-ao-aao/">KEA AO &amp; AAO (Agriculture Officer) PYQs</a></li><li><a href="/karnataka-police-si/">Karnataka Police SI PYQs</a></li><li><a href="/karnataka-police-constable/">Karnataka Police Constable PYQs</a></li><li><a href="/kpsc-kas/">KPSC KAS PYQs</a></li><li><a href="/mpsc-group-c/">MPSC Group C PYQs</a></li><li><a href="/gsssb-cce/">GSSSB CCE PYQs</a></li><li><a href="/upsssc-inter-level/">UPSSSC Inter Level Mains PYQs</a></li><li><a href="/uppsc-ro-aro/">UPPSC RO/ARO PYQs</a></li><li><a href="/ukpsc-lower-pcs/">UKPSC Lower PCS PYQs</a></li><li><a href="/cg-vyapam-group-2/">CG Vyapam Group 2 PYQs</a></li><li><a href="/mppsc-state-service/">MPPSC State Service PYQs</a></li><li><a href="/bpsc-cce/">BPSC CCE PYQs</a></li><li><a href="/rajasthan-cet/">Rajasthan CET PYQs</a></li><li><a href="/rajasthan-rssb/">Rajasthan Patwari / LDC / VDO PYQs</a></li><li><a href="/opsc-aso/">OPSC ASO PYQs</a></li><li><a href="/wbpsc-ido/">WBPSC IDO PYQs</a></li><li><a href="/dsssb/">DSSSB MTS &amp; JE PYQs</a></li><li><a href="/jkssb-je-civil/">JKSSB JE Civil PYQs</a></li><li><a href="/jkssb-junior-assistant/">JKSSB Junior Assistant PYQs</a></li><li><a href="/kerala-psc/">Kerala PSC PYQs</a></li><li><a href="/meghalaya-psc/">Meghalaya PSC PYQs</a></li></ul>"""
+<li><a href="/rpf-si/">RPF SI PYQs</a></li><li><a href="/rpf-constable/">RPF Constable PYQs</a></li><li><a href="/tnpsc-group-4/">TNPSC Group 4 PYQs</a></li><li><a href="/karnataka-fda-sda/">KEA FDA &amp; SDA PYQs</a></li><li><a href="/karnataka-gpstr/">GPSTR (Karnataka Teacher) PYQs</a></li><li><a href="/karnataka-cst/">Karnataka CST (Computer Science Teacher) PYQs</a></li><li><a href="/kea-ao-aao/">KEA AO &amp; AAO (Agriculture Officer) PYQs</a></li><li><a href="/karnataka-police-si/">Karnataka Police SI PYQs</a></li><li><a href="/karnataka-police-constable/">Karnataka Police Constable PYQs</a></li><li><a href="/kpsc-kas/">KPSC KAS PYQs</a></li><li><a href="/mpsc-group-c/">MPSC Group C PYQs</a></li><li><a href="/gsssb-cce/">GSSSB CCE PYQs</a></li><li><a href="/upsssc-inter-level/">UPSSSC Inter Level Mains PYQs</a></li><li><a href="/uppsc-ro-aro/">UPPSC RO/ARO PYQs</a></li><li><a href="/ukpsc-lower-pcs/">UKPSC Lower PCS PYQs</a></li><li><a href="/cg-vyapam-group-2/">CG Vyapam Group 2 PYQs</a></li><li><a href="/mppsc-state-service/">MPPSC State Service PYQs</a></li><li><a href="/bpsc-cce/">BPSC CCE PYQs</a></li><li><a href="/rajasthan-cet/">Rajasthan CET PYQs</a></li><li><a href="/rajasthan-rssb/">Rajasthan Patwari / LDC / VDO PYQs</a></li><li><a href="/rpsc-ras/">RPSC RAS Prelims PYQs</a></li><li><a href="/ap-eapcet/">AP EAPCET PYQs</a></li><li><a href="/opsc-aso/">OPSC ASO PYQs</a></li><li><a href="/wbpsc-ido/">WBPSC IDO PYQs</a></li><li><a href="/dsssb/">DSSSB MTS &amp; JE PYQs</a></li><li><a href="/jkssb-je-civil/">JKSSB JE Civil PYQs</a></li><li><a href="/jkssb-junior-assistant/">JKSSB Junior Assistant PYQs</a></li><li><a href="/kfd-beat-forester/">Karnataka Beat Forester PYQs</a></li><li><a href="/kerala-psc/">Kerala PSC PYQs</a></li><li><a href="/meghalaya-psc/">Meghalaya PSC PYQs</a></li></ul>"""
     body = ('<section class="pcard" style="margin-top:22px"><h2>Try one of these</h2>'
             + links.replace('<ul>', '<ul class="nf">', 1) + '</section>')
     page = static_page(0, 'Page not found | Learn with Anil', 'This page does not exist on Learn with Anil.', SITE_URL + '/404.html',

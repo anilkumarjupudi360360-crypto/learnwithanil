@@ -3099,6 +3099,22 @@
    "key": "bk-ts-police-constable-p2023",
    "name": "LearnWithAnil-TS-Police-Constable-Mains-2023-Final-Written-Exam-Question-Paper.pdf",
    "pages": 44
+  },
+  "pcm1": {
+   "bytes": 1804449,
+   "file": "ts-police-constable-pcm1-ed82833b58.bin",
+   "key": "bk-ts-police-constable-pcm1",
+   "mock": "bk-pcm-1",
+   "name": "LearnWithAnil-Mission-Khaki-Mains-Constable-Mains-Test-1-Mock-Test.pdf",
+   "pages": 90
+  },
+  "pcm2": {
+   "bytes": 1860103,
+   "file": "ts-police-constable-pcm2-5fd731b032.bin",
+   "key": "bk-ts-police-constable-pcm2",
+   "mock": "bk-pcm-2",
+   "name": "LearnWithAnil-Mission-Khaki-Mains-Constable-Mains-Test-2-Mock-Test.pdf",
+   "pages": 102
   }
  },
  "ts-police-si": {
@@ -3133,6 +3149,38 @@
    "mock": "bk-mkm-2-p4",
    "name": "LearnWithAnil-Mission-Khaki-Mains-Test-2-Paper-IV-General-Studies-Mock-Test.pdf",
    "pages": 139
+  },
+  "mkm3p3": {
+   "bytes": 1526707,
+   "file": "ts-police-si-mkm3p3-36b9878d84.bin",
+   "key": "bk-ts-police-si-mkm3p3",
+   "mock": "bk-mkm-3-p3",
+   "name": "LearnWithAnil-Mission-Khaki-Mains-Test-3-Paper-III-Arithmetic-Reasoning-Mock-Test.pdf",
+   "pages": 79
+  },
+  "mkm3p4": {
+   "bytes": 2483048,
+   "file": "ts-police-si-mkm3p4-0575dd2d29.bin",
+   "key": "bk-ts-police-si-mkm3p4",
+   "mock": "bk-mkm-3-p4",
+   "name": "LearnWithAnil-Mission-Khaki-Mains-Test-3-Paper-IV-General-Studies-Mock-Test.pdf",
+   "pages": 141
+  },
+  "mkm4p3": {
+   "bytes": 1642066,
+   "file": "ts-police-si-mkm4p3-1a91886e27.bin",
+   "key": "bk-ts-police-si-mkm4p3",
+   "mock": "bk-mkm-4-p3",
+   "name": "LearnWithAnil-Mission-Khaki-Mains-Test-4-Paper-III-Arithmetic-Reasoning-Mock-Test.pdf",
+   "pages": 85
+  },
+  "mkm4p4": {
+   "bytes": 2405007,
+   "file": "ts-police-si-mkm4p4-5b30d6a283.bin",
+   "key": "bk-ts-police-si-mkm4p4",
+   "mock": "bk-mkm-4-p4",
+   "name": "LearnWithAnil-Mission-Khaki-Mains-Test-4-Paper-IV-General-Studies-Mock-Test.pdf",
+   "pages": 134
   },
   "mksi1": {
    "bytes": 922277,

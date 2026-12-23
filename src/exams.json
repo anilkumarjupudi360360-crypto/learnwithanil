@@ -258,7 +258,8 @@
    "cat": "ap",
    "b": "APPSC",
    "t": "AE",
-   "n": "Assistant Engineer"
+   "n": "Assistant Engineer",
+   "live": "appsc-assistant-engineer/"
   },
   {
    "id": "appsc-jl",
@@ -409,6 +410,14 @@
    "t": "AP LAWCET",
    "n": "Law Common Entrance Test (3-year & 5-year LLB)",
    "live": "ap-lawcet/"
+  },
+  {
+   "id": "ap-eapcet",
+   "cat": "ap",
+   "b": "APSCHE",
+   "t": "AP EAPCET",
+   "n": "Engineering, Agriculture & Pharmacy Common Entrance Test (EAMCET), Engineering stream",
+   "live": "ap-eapcet/"
   },
   {
    "id": "ap-police-constable",
@@ -710,6 +719,14 @@
    "live": "ts-police-si/"
   },
   {
+   "id": "tgfsl-computers",
+   "cat": "tg",
+   "b": "TSLPRB / TGPRB",
+   "t": "FSL (Computers)",
+   "n": "Scientific Officer / Scientific Assistant, Forensic Science Lab (notes & book)",
+   "live": "ts-police-fsl/"
+  },
+  {
    "id": "ts-police-constable",
    "cat": "tg",
    "b": "TSLPRB / TGPRB",
@@ -844,7 +861,9 @@
    "id": "nabard-grade-a",
    "cat": "bank",
    "b": "NABARD",
-   "t": "NABARD Grade A"
+   "t": "NABARD Grade A",
+   "live": "nabard-grade-a/",
+   "n": "Assistant Manager (RDBS / Rajbhasha)"
   },
   {
    "id": "lic-aao",
@@ -1034,7 +1053,8 @@
    "b": "Karnataka Forest",
    "t": "Beat Forester",
    "n": "Gasthu Aranya Palaka (Aranya Rakshak) · 355 posts",
-   "nf": "karnataka-forest-beat-forester-notification-2026.html"
+   "nf": "karnataka-forest-beat-forester-notification-2026.html",
+   "live": "kfd-beat-forester/"
   },
   {
    "id": "karnataka-police-constable",
@@ -1498,6 +1518,14 @@
    "t": "Patwari, LDC, VDO, 4th Grade",
    "n": "Patwari, LDC / Junior Assistant, Gram Vikas Adhikari & Fourth Class Employee",
    "live": "rajasthan-rssb/"
+  },
+  {
+   "id": "rpsc-ras",
+   "cat": "rj",
+   "b": "RPSC",
+   "t": "RAS Prelims",
+   "n": "Raj. State & Sub. Services Combined Competitive (Pre) Exam",
+   "live": "rpsc-ras/"
   },
   {
    "id": "rajasthan-cet",

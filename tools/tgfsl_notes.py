@@ -71,8 +71,24 @@ def build(static_page, conf, dist, site_url, esc):   # conf: the TS Police SI ex
         os.makedirs(os.path.dirname(fp), exist_ok=True)
         open(fp, 'w', encoding='utf-8').write(pg)
         pages[f'{BASE}notes/{c["slug"]}.html'] = None
+    # the book (fslcs-en, src/notes.json): cover, free sample, how to get it (Anil, 23 Dec 2026: "pls place this exam and book live")
+    book = ''
+    try:
+        nb = json.load(open('src/notes.json', encoding='utf-8'))
+        bk = next((b for b in (nb if isinstance(nb, list) else nb.get('books', [])) if b.get('id') == 'fslcs-en'), None)
+    except Exception:
+        bk = None
+    if bk:
+        bpage = '/study-material/tg-fsl-computers-forensic-science-book.html'
+        book = ('<h2>The book: Forensic Science &amp; Computers</h2><div style="display:flex;gap:16px;flex-wrap:wrap;align-items:flex-start">'
+                f'<a href="{bpage}"><img src="/{esc(bk["cover"])}" alt="Cover of Forensic Science &amp; Computers" width="180" height="255" loading="lazy" style="border-radius:6px;box-shadow:0 2px 8px #0002"></a>'
+                f'<div style="flex:1;min-width:220px"><p><b>{bk["pages"]} pages</b> · English · 16 chapters, the whole syllabus explained, 32 model answers for the descriptive paper and 80 practice MCQs.</p>'
+                '<p>Included in the All-in-One Pass (12 months, every book, paper and mock on the site).</p><p>'
+                + (f'<a class="btn" href="{esc(bk["free"])}">⬇ Free sample chapter (PDF)</a> ' if bk.get('free') else '')
+                + f'<a class="btn" href="/ts-police-si/?buy=pyq">🔒 Get the All-in-One Pass</a> <a class="btn" href="/ts-police-si/notes/">Pass holders: download the book</a> '
+                f'<a href="{bpage}">About the book →</a></p></div></div>')
     # the hub: exam facts, syllabus, chapters
-    body = CSS + (
+    body = CSS + book + (
         '<h2>The exam in short</h2><table class="rapid"><tr><th>Item</th><th>Details</th></tr>'
         '<tr><td>Recruiting body</td><td>Telangana State Level Police Recruitment Board (TSLPRB / TGPRB)</td></tr>'
         '<tr><td>Posts (Computers)</td><td>Scientific Officer (Computers), Scientific Assistant (Computers), Laboratory Technician (Computers) in the Telangana Forensic Science Laboratory</td></tr>'

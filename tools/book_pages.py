@@ -40,6 +40,7 @@ SLUGS = {
     'geociv-en': 'geotechnical-transportation-surveying-appsc-aee-paper-3-civil-book',   # 22 Dec 2026
     'watciv-en': 'water-resources-environmental-construction-appsc-aee-paper-3-civil-book',   # 22 Dec 2026
     'fslcs-en': 'tg-fsl-computers-forensic-science-book',   # 22 Dec 2026
+    'nbca-en': 'nabard-grade-a-current-affairs-2026-book',   # 23 Dec 2026
     'kaosoil-en': 'soil-science-agricultural-chemistry-kea-ao-aao-book',   # 22 Dec 2026
     'kaeco-en': 'karnataka-economy-panchayat-raj-kea-fda-sda-book',
     'kahis-en': 'karnataka-history-culture-geography-kea-fda-sda-book',
@@ -126,14 +127,14 @@ def write(B, loaded, notes, site_dir):
         main = confs[exs[0]]
         nm, can = name(b), SITE + url(b)
         ens = ex_names(b)
-        en_txt = ' and '.join(ens)
+        en_txt = b.get('exam_label') or ' and '.join(ens)   # exam_label / exam_page: a book for an exam without its own exam page (TG FSL Computers, 23 Dec 2026)
         lang = {'te': 'Telugu', 'kn': 'Kannada'}.get(b.get('lang'), 'English')
         chapters = b.get('chapters', [])
         base = re.sub(r'\s+for\s+.*$', '', b.get('title_en') or b['title'])
         title = f'{base} Book for {en_txt}, 2026-27 ({lang} Medium)' + (' – Free Sample PDF' if b.get('free') else '') + ' | Learn with Anil'
         desc = (f'{nm}: {b["pages"]}-page PDF book by Jupudi Anil Kumar for {en_txt}, {lang} medium. '
                 + (f'{b["chapters_label"]}. ' if b.get('chapters_label') else f'{len(chapters)} chapters. ')
-                + f'Included in the ₹{price} All-in-One Pass' + ('; free sample chapter PDF.' if b.get('free') else '.'))
+                + f'Included in the All-in-One Pass' + ('; free sample chapter PDF.' if b.get('free') else '.'))
         rows = [('Book for', en_txt), ('Syllabus', b.get('syllabus') or b.get('series') or ''), ('Author', 'Jupudi Anil Kumar (Learn with Anil)'),
                 ('Edition', '2026-27'), ('Medium', b.get('medium_en') or b.get('medium', '')), ('Pages', f'{b["pages"]} (PDF)'),
                 ('Chapters', str(len(chapters)))]
@@ -142,8 +143,9 @@ def write(B, loaded, notes, site_dir):
         facts = '<table class="facts">' + ''.join(f'<tr><th scope="row">{esc(k)}</th><td>{esc(v)}</td></tr>' for k, v in rows if v) + '</table>'
         btns = ('<div class="bk-btns">'
                 + (f'<a class="cta" href="{esc(b["free"])}">⬇ Free sample chapter (PDF)</a>' if b.get('free') else '')
-                + f'<a class="cta" href="{main["pb"]}notes/">See the book on the {esc(main["name"])} study material page</a>'
-                + f'<a class="cta" href="{main["pb"]}?buy=pyq">Get the All-in-One Pass · ₹{price}</a></div>')
+                + (f'<a class="cta" href="{esc(b["exam_page"])}">{esc(b.get("exam_label", ""))}: free notes &amp; syllabus</a>' if b.get('exam_page') else '')
+                + f'<a class="cta" href="{main["pb"]}notes/">Pass holders: download it from the study material page</a>'
+                + f'<a class="cta" href="{main["pb"]}?buy=pyq">🔒 Get the All-in-One Pass</a></div>')
         samples = ''.join(f'<img src="/{esc(s)}" alt="Sample page {i + 1} of {esc(nm)}" width="560" height="793" loading="lazy">' for i, s in enumerate(b.get('samples', [])))
         ch_lang = f' lang="{b["lang"]}"' if b.get('lang') in ('te', 'kn') else ''
         others = {e: [x for x in by_exam.get(e, []) if x['id'] != b['id']] for e in exs}

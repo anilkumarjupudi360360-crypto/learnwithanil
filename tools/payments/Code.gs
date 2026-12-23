@@ -270,6 +270,14 @@ function rz_(method, path, payload) {
   if (r.getResponseCode() >= 300) throw new Error('Razorpay ' + path + ': ' + r.getResponseCode() + ' ' + t.slice(0, 300));
   return JSON.parse(t);
 }
+// Anil, 23 Dec 2026: Razorpay shows "Expire by <date>" on the payment page, and with a 24-hour link students read it as the
+// end of their 12-month pass. The link now lives 1 hour (Razorpay's minimum is 15 minutes; a fresh link is made on every Buy)
+// and the description says plainly how long the pass lasts and that the date shown is only the deadline for this link.
+const RZ_LINK_MINUTES = 60;
+function rzDesc_(purpose, kind) {
+  return kind === 'pyq' ? 'PYQ Pass - All Exams. Valid ' + PYQ.months + ' months from the day you pay. '
+    + '(The "Expire by" time below is only the deadline to pay on this link, not your pass.)' : purpose;
+}
 function rzBuy_(b, phone, amount, purpose, passExam, kind, back) {
   const usd = kind === 'pyq' && intlPhone_(phone);   // outside India: US$5 (PYQ_USD)
   if (usd) amount = PYQ_USD;
@@ -278,9 +286,9 @@ function rzBuy_(b, phone, amount, purpose, passExam, kind, back) {
   if (/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) && email.length <= 100) cust.email = email;
   if (name) cust.name = name.slice(0, 100);
   const l = rz_('post', '/payment_links', {amount: Math.round(amount * 100), currency: usd ? 'USD' : 'INR', accept_partial: false,
-    description: purpose, reference_id: ref, customer: cust, notify: {sms: false, email: false}, reminder_enable: false,
+    description: rzDesc_(purpose, kind), reference_id: ref, customer: cust, notify: {sms: false, email: false}, reminder_enable: false,
     notes: {phone: phone, exam: passExam, kind: kind}, callback_url: back, callback_method: 'get',
-    expire_by: Math.floor(Date.now() / 1000) + 24 * 3600});
+    expire_by: Math.floor(Date.now() / 1000) + RZ_LINK_MINUTES * 60});
   if (!l.id || !l.short_url) throw new Error('Razorpay payment link ' + ref + ': no id/url');
   sheet('requests', REQ_HEAD).appendRow([new Date(), l.id, cell_(phone), passExam, kind, usd ? 'US$' + amount : amount, String(b.name || ''), String(b.email || ''), 'created']);
   return {ok: true, gateway: 'razorpay', url: l.short_url, request: l.id};

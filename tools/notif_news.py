@@ -2366,6 +2366,39 @@ NEW['kerala-psc-exams-2026.html'] = dict(   # Anil, 22 Dec 2026 (Kerala PSC adde
     ])
 ASOF_PAGE['kerala-psc-exams-2026.html'] = '22 December 2026'
 
+NEW['appsc-ae-notification-2025.html'] = dict(   # Anil, 23 Dec 2026 (APPSC AE added); APPSC portal (RecruitmentNotifications, KeysToPapers), web note of 2 Dec 2025
+    exam='appsc-ae', board='APPSC', site='psc.ap.gov.in', crumb='APPSC AE Notification 20/2025', faq_asof='23 December 2026',
+    title='APPSC AE Notification No. 20/2025 – Assistant Engineer Exam Dates, Pattern, Final Keys, Selection & Previous Papers | Learn with Anil',
+    desc='APPSC Assistant Engineer Notification No. 20/2025 (24 September 2025): papers held on 27 and 30 January 2026, final keys on 8 May 2026 and the selection '
+         'notification on 17 July 2026. The two-paper pattern and the AE previous papers of 2026 and 2022 with answers.',
+    h1='APPSC AE notification 20/2025: Assistant Engineer in engineering subordinate services',
+    lede='The latest APPSC Assistant Engineer (AE) recruitment on this page is Notification No. 20/2025, dated 24 September 2025. The exam was held in January 2026 and '
+         'the selection notification came out on 17 July 2026, so this recruitment is over. Use the papers below to prepare for the next AE notification.',
+    te='ఏపీపీఎస్సీ అసిస్టెంట్ ఇంజనీర్ (AE) నోటిఫికేషన్ నం. 20/2025: పరీక్షలు 27, 30 జనవరి 2026న జరిగాయి; ఫైనల్ కీ 8 మే 2026న, ఎంపిక నోటిఫికేషన్ 17 జూలై 2026న విడుదలయ్యాయి.',
+    pdf='https://portal-psc.ap.gov.in/HomePages/RecruitmentNotifications', pdfname='APPSC Notification No. 20/2025, dated 24 September 2025 (Assistant Engineer in Various Engineering Subordinate Services), APPSC portal',
+    sections=[
+      ('Key dates', 'table', [
+        ('Notification', 'No. 20/2025, dated 24 September 2025 (General / Limited Recruitment)'),
+        ('Paper I', '27 January 2026, 9:30 am to 12 noon'),
+        ('Paper II', '30 January 2026, 9:30 am to 12 noon'),
+        ('Initial keys', '3 February 2026'),
+        ('Final keys', '8 May 2026'),
+        ('Selection notification', '17 July 2026'),
+        ('Next AE notification', 'No new AE notification found as of 23 December 2026; watch psc.ap.gov.in')]),
+      ('Exam pattern in 2026', 'table+', (['Paper', 'Subject', 'Questions · minutes · marks'], [
+        ('Paper I', 'General Studies & Mental Ability', '150 · 150 · 150'),
+        ('Paper II', 'Civil & Mechanical Engineering (Common)', '150 · 150 · 150')])),
+      ('', 'note', 'One-third of a mark was deducted for each wrong answer. This is the Andhra Pradesh commission; the Arunachal Pradesh commission is also called APPSC and holds a different Assistant Engineer exam.'),
+    ],
+    faqs=[
+      ('When was the last APPSC AE exam held?', 'Paper I was held on 27 January 2026 and Paper II on 30 January 2026, for Notification No. 20/2025.'),
+      ('What is the APPSC AE exam pattern?', 'In 2026 there were two objective papers of 150 questions, 150 marks and 150 minutes each: General Studies & Mental Ability, and Civil & Mechanical Engineering (Common). One-third of a mark was cut for a wrong answer.'),
+      ('Is the final key of the APPSC AE 2026 exam released?', 'Yes. APPSC published the final keys on 8 May 2026 and the selection notification on 17 July 2026.'),
+      ('Are AE and AEE the same post?', 'No. AE is Assistant Engineer in the subordinate services; AEE is Assistant Executive Engineer. They have separate notifications and engineering papers.'),
+      ('Where can I practise APPSC AE previous papers?', 'On Learn with Anil: the 2026 and 2022 Assistant Engineer papers with APPSC\'s final keys, explanations and timed mock tests.'),
+    ])
+ASOF_PAGE['appsc-ae-notification-2025.html'] = '23 December 2026'
+
 NEW['rajasthan-rssb-exams-2026.html'] = dict(   # Anil, 23 Dec 2026 (Rajasthan RSSB added); facts from RSSB's master papers and final keys on rssb.rajasthan.gov.in
     exam='rajasthan-rssb', board='RSSB', site='rssb.rajasthan.gov.in', crumb='RSSB Patwari, LDC, VDO & 4th Grade', faq_asof='23 December 2026',
     title='Rajasthan Patwari, LDC, VDO & 4th Grade Exams – Dates, Pattern, Answer Keys & Previous Papers | Learn with Anil',
@@ -2394,6 +2427,63 @@ NEW['rajasthan-rssb-exams-2026.html'] = dict(   # Anil, 23 Dec 2026 (Rajasthan R
       ('Where can I practise RSSB previous papers?', 'On Learn with Anil: Patwari 2025 (both shifts), LDC / Junior Assistant 2026 (Paper I and II), VDO 2025 and 4th Grade, RSSB\'s own papers with final keys, explanations and timed mock tests.'),
     ])
 ASOF_PAGE['rajasthan-rssb-exams-2026.html'] = '23 December 2026'
+
+NEW['ap-eapcet-2026.html'] = dict(   # Anil, 23 Dec 2026 (AP EAPCET added); facts from APSCHE's EAPCET pages on cets.apsche.ap.gov.in
+    exam='ap-eapcet', board='APSCHE', site='cets.apsche.ap.gov.in', crumb='AP EAPCET 2026', faq_asof='23 December 2026',
+    title='AP EAPCET 2026 – Exam Dates, Pattern, Master Question Papers & Keys | Learn with Anil',
+    desc='AP EAPCET 2026 (formerly EAMCET), conducted by JNTU Kakinada for APSCHE: Engineering on 12 to 15 and 18 May 2026, Agriculture & Pharmacy on '
+         '19 and 20 May 2026, the exam pattern, and the master question papers with APSCHE\'s preliminary key to practise.',
+    h1='AP EAPCET 2026: dates, pattern and question papers',
+    lede='APSCHE publishes every session\'s master question paper with the preliminary key on cets.apsche.ap.gov.in. Below: the 2026 exam sessions, '
+         'the exam pattern, and the papers that are on Learn with Anil.',
+    pdf='https://cets.apsche.ap.gov.in/EAPCET/Eapcet/EAPCET_ExamPapers.aspx', pdfname='AP EAPCET master question papers, cets.apsche.ap.gov.in',
+    sections=[
+      ('AP EAPCET 2026 sessions', 'table', [
+        ('Engineering', '12, 13, 14, 15 and 18 May 2026, forenoon and afternoon (10 sessions)'),
+        ('Agriculture & Pharmacy', '19 and 20 May 2026, forenoon and afternoon (4 sessions)'),
+      ]),
+      ('Exam pattern (Engineering)', 'list', [
+        '160 multiple-choice questions in 180 minutes, on a computer.',
+        'Mathematics 80, Physics 40 and Chemistry 40 questions.',
+        '1 mark per question, no negative marking.']),
+      ('Papers on Learn with Anil', 'list', [
+        'Engineering, 12 May 2026, Shift 1 (forenoon), 160 questions in English and Telugu with solutions.',
+        'Engineering, 12 May 2026, Shift 2 (afternoon), 160 questions in English and Telugu with solutions.']),
+    ],
+    faqs=[
+      ('Where does APSCHE publish AP EAPCET question papers?', 'On cets.apsche.ap.gov.in/EAPCET, under Master Question Papers With Preliminary Keys: one PDF per session, with the correct option marked.'),
+      ('Is there negative marking in AP EAPCET?', 'No. Each question carries 1 mark and there is no negative marking.'),
+      ('Is the AP EAPCET paper in Telugu?', 'Yes. Every question is shown in English and Telugu (or English and Urdu).'),
+      ('Where can I practise AP EAPCET previous papers?', 'On Learn with Anil: AP EAPCET 2026 Engineering, 12 May 2026 Shift 1 and Shift 2, with answers, worked solutions and timed mock tests.'),
+    ])
+ASOF_PAGE['ap-eapcet-2026.html'] = '23 December 2026'
+
+NEW['rpsc-ras-prelims-2026.html'] = dict(   # Anil, 23 Dec 2026 (RPSC RAS added); facts from RPSC's question paper and final key on rpsc.rajasthan.gov.in
+    exam='rpsc-ras', board='RPSC', site='rpsc.rajasthan.gov.in', crumb='RPSC RAS Prelims 2026', faq_asof='23 December 2026',
+    title='RPSC RAS Prelims 2026 – Exam Date, Pattern, Question Paper & Final Answer Key | Learn with Anil',
+    desc='RPSC RAS Prelims 2026 (Raj. State and Sub. Services Combined Competitive Pre Exam): held on 6 December 2026, final answer key published on '
+         '22 December 2026, exam pattern, and the question paper with answers to practise.',
+    h1='RPSC RAS Prelims 2026: exam, pattern and final key',
+    lede='RPSC held the RAS Prelims 2026 on 6 December 2026 and published its final answer key on 22 December 2026, with question 53 deleted. Below: '
+         'the exam pattern and the paper on Learn with Anil.',
+    pdf='https://rpsc.rajasthan.gov.in/Static/AnswerKeys/FEE41C1F-E870-453E-8E71-1CDC58C6DE14.pdf', pdfname='RPSC final answer key, RAS Pre 2026 (G.K. & G.S.)',
+    sections=[
+      ('RAS Prelims 2026 at a glance', 'table', [
+        ('Exam date', '6 December 2026'),
+        ('Final answer key', 'Published 22 December 2026 (question 53 deleted)'),
+        ('Paper', 'General Knowledge & General Science, Paper Code 29'),
+      ]),
+      ('Exam pattern', 'list', [
+        '150 objective questions for 200 marks in 3 hours.',
+        'One-third of the marks of a question is cut for a wrong answer.',
+        'Printed in English and Hindi; a fifth bubble, "Question not attempted", must be filled for a question left blank.']),
+    ],
+    faqs=[
+      ('When was RAS Prelims 2026 held?', 'On 6 December 2026. RPSC published the final answer key on 22 December 2026.'),
+      ('Is there negative marking in RAS Prelims?', 'Yes. One-third of the marks of a question is cut for a wrong answer.'),
+      ('Where can I practise the RAS Prelims 2026 paper?', 'On Learn with Anil: the full paper in English and Hindi with RPSC\'s final answers, explanations and a timed mock test.'),
+    ])
+ASOF_PAGE['rpsc-ras-prelims-2026.html'] = '23 December 2026'
 
 NEW['ap-high-court-notification-2026.html'] = dict(   # Anil, 22 Dec 2026 (new exam AP High Court); facts from the High Court's Notification No.01/2026/Estt., dated 20.03.2026, and its notices of 19 May, 28 May and 19 Dec 2026 on aphc.gov.in, read on 22 Dec 2026
     exam='ap-high-court', board='High Court of A.P.', site='aphc.gov.in', crumb='AP High Court Notification 2026', faq_asof='22 December 2026',
@@ -2846,9 +2936,9 @@ NEW['ibps-rrb-clerk-2026-notification.html'] = dict(
 ASOF_PAGE['ibps-rrb-clerk-2026-notification.html'] = '16 November 2026'
 
 
-KFD_ASOF = '22 December 2026'
+KFD_ASOF = '23 December 2026'
 NEW['karnataka-forest-beat-forester-notification-2026.html'] = dict(   # Anil, 22 Dec 2026: "is this exam pyqs are uploaded to site ... pls do all the neccesary things for this exam". Facts read from the notification PDF itself (KFD/HOFF/B9(RCT)/8/2026-PnR-KFD, 17.11.2026, 46 pages), hosted at /Karnataka-Forest-Beat-Forester-RPC-355-Notification-2026.pdf
-    exam=None, board='Karnataka Forest Department', site='aranya.gov.in (Nemakati) and cetonline.karnataka.gov.in/kea', crumb='Karnataka Forest Beat Forester 2026', faq_asof=KFD_ASOF,   # exam=None: kfd-beat-forester has no papers yet, and the build writes a page with an exam id only for a built exam
+    exam='kfd-beat-forester', board='Karnataka Forest Department', site='aranya.gov.in (Nemakati) and cetonline.karnataka.gov.in/kea', crumb='Karnataka Forest Beat Forester 2026', faq_asof=KFD_ASOF,   # 23 Dec 2026: kfd-beat-forester is now a built exam (2025 and 2021 papers)
     title='Karnataka Forest Beat Forester Notification 2026 – 355 Aranya Rakshak Posts (RPC), Last Date 22 Dec, Eligibility, Physical Test, Exam Pattern & Syllabus | Learn with Anil',
     desc='Karnataka Forest Department notification of 17 November 2026 for 355 Gasthu Aranya Palaka (Beat Forester / Aranya Rakshak / Forest Guard) Group-C posts in the '
          'Residual Parent Cadre: online application through KEA from 23 November to 22 December 2026, fee till 23 December, PUC eligibility, age limits, physical standards, '
@@ -2937,17 +3027,17 @@ NEW['karnataka-forest-beat-forester-notification-2026.html'] = dict(   # Anil, 2
         ('Recruitment', '540 Gasthu Aranya Palaka posts, notification KFD/HOFF/B9(RCT)/3/2022-PnR-KFD of 17 November 2023 (the 35 backlog posts of this 2026 notification were left from it)'),
         ('Written exam', 'Sunday, 20 July 2025, held by the Karnataka Forest Department itself in all 13 forest circles, with question booklets A, B, C and D'),
         ('Key answers', 'Published on aranya.gov.in on 25 July 2025 (objections till 31 July 2025), followed by a revised key'),
-        ('Question paper', 'Not published by the department: its website has only the key answers. The 2026 written exam is conducted by KEA for the first time')]),
+        ('Question paper', 'Not published by the department: its website has only the key answers. The version C booklet, with the department\'s key and explanations, is on <a href="/kfd-beat-forester/">Learn with Anil\'s Beat Forester page</a>. The 2026 written exam is conducted by KEA for the first time')]),
       ('', 'html', '<p class="note">Kalyana Karnataka: a separate notification of the same date for <b>95 Beat Forester posts</b> in the Kalyana Karnataka region (Ballari and Kalaburagi circles) is on the '
                    '<a href="https://aranya.gov.in/aranyacms/downloads/Recruitment/beat%20forester%2095%20HK.pdf" target="_blank" rel="nofollow noopener">Forest Department\'s recruitment page</a> and '
                    '<a href="https://cetonline.karnataka.gov.in/kea/kfdrkk2026" target="_blank" rel="nofollow noopener">KEA\'s Kalyana Karnataka page</a>. This page covers the Residual Parent Cadre (355 posts).</p>'),
     ],
-    tail_html=('<h2>Start practising now</h2><p>There are no previous Beat Forester papers on Learn with Anil yet. The written exam is II PUC-level GK and Maths in Kannada and English, '
-               'so the closest real papers to practise are the KEA and Karnataka Police exams, with official keys and explanations:</p>'
-               '<ul><li><a href="/karnataka-police-constable/">KSP Police Constable 2026 papers (PUC-level GK and mental ability)</a></li>'
-               '<li><a href="/karnataka-fda-sda/">KEA FDA &amp; SDA papers (general knowledge, Karnataka GK)</a></li>'
-               '<li><a href="/karnataka-police-si/">Karnataka PSI Paper-2 papers</a></li></ul>'
-               '<p>Need the Beat Forester previous papers urgently? <a href="https://wa.me/919494792739?text=Hi%20Learn%20with%20Anil%20team%2C%20I%20need%20Karnataka%20Forest%20Beat%20Forester%20previous%20papers." target="_blank" rel="noopener">Message the Learn with Anil team on WhatsApp</a>.</p>'),
+    tail_html=('<h2>Start practising now</h2><p>The last two Beat Forester written exams are on Learn with Anil with the Forest Department\'s keys and explanations in '
+               'Kannada and English:</p>'
+               '<ul><li><a href="/kfd-beat-forester/">Karnataka Beat Forester previous papers: 20 July 2025 and 5 December 2021 (Forest Guard)</a></li>'
+               '<li><a href="/kfd-beat-forester/mock-test.html">Beat Forester 2-hour mock test</a></li>'
+               '<li><a href="/karnataka-police-constable/">KSP Police Constable 2026 papers (PUC-level GK and mental ability)</a></li>'
+               '<li><a href="/karnataka-fda-sda/">KEA FDA &amp; SDA papers (general knowledge, Karnataka GK)</a></li></ul>'),
     faqs=[
       ('What is the last date for Karnataka Forest Beat Forester 2026?', 'Online applications on the KEA website close on 22 December 2026, and the fee can be paid till 23 December 2026, as per the notification of 17 November 2026. Check the KEA website for any extension.'),
       ('How many Beat Forester posts are there in 2026?', '355 in the Residual Parent Cadre: 320 new posts and 35 backlog posts, across 11 forest circles. Chamarajanagar circle has the most (78) and Bandipur Tiger Reserve alone has 44.'),
@@ -2959,7 +3049,7 @@ NEW['karnataka-forest-beat-forester-notification-2026.html'] = dict(   # Anil, 2
       ('What is the height for Karnataka Beat Forester?', 'Men 163 cm and women 150 cm; for ST local forest dwelling tribe candidates, 152 cm and 145 cm. Men also need a 79 cm chest with 5 cm expansion, and women a weight of 40 kg.'),
       ('What is the Beat Forester salary in Karnataka?', 'The pay scale is ₹37,500 – 76,100.'),
       ('When is the Kannada language test for Beat Forester?', 'On Saturday, 2 January 2027, from 3 to 5 pm, as per KEA\'s timetable of 11 December 2026. It is a qualifying test of 100 questions for 150 marks; you need 50. Those who passed Kannada as a language in SSLC or higher, or studied in Kannada medium, do not have to write it.'),
-      ('Are Karnataka Beat Forester previous question papers available?', 'The last written exam was held by the Forest Department on 20 July 2025 (540 posts), and it published only the key answers on aranya.gov.in, not the question booklets. For practice, use the KEA and Karnataka Police papers of the same level.'),
+      ('Are Karnataka Beat Forester previous question papers available?', 'Yes. Learn with Anil has the Forest Department\'s written exams of 20 July 2025 (540 posts, booklet version C, English and Kannada) and 5 December 2021 (Forest Guard, booklet FG-21) with the department\'s keys and explanations, as subject-wise practice and 2-hour mock tests. The department itself published only the key answers.'),
     ])
 ASOF_PAGE['karnataka-forest-beat-forester-notification-2026.html'] = KFD_ASOF
 

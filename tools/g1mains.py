@@ -226,20 +226,20 @@ def pages(B, conf):
     aps = ', '.join(ap[:-1]) + ' and ' + ap[-1]
     buy = (f'<div class="buy mbuy"><div><b>Model answers for all {nans} questions</b><p>Every Group-1 Mains question of 2020, 2023 and 2025 (Papers {aps}) '
            f'with a model answer written the way a top APPSC candidate would: key words and an introduction, every part of the question in numbered points, diagrams, flowcharts, tables or maps, the Andhra Pradesh angle and a conclusion. '
-           f'Included in the ₹{price} All-in-One Pass, with every previous paper, mock test series and study book on the site.</p>'
-           f'<p class="muted">₹{price} · {B.PYQ_VALID} · pay by UPI, card or net banking</p></div><a class="cta" href="{pb}?buy=pyq">Get it for ₹{price}</a></div>')
+           f'Included in the All-in-One Pass, with every previous paper, mock test series and study book on the site.</p>'
+           f'<p class="muted">One pass for everything · {B.PYQ_VALID}</p></div><a class="cta" href="{pb}?buy=pyq">🔒 Unlock</a></div>')
     if ALL_FREE:   # a small box under every free answer: what the pass still adds (Anil, 2 Nov 2026)
         buy = (f'<div class="buy mbuy"><div><b>Write better answers: the Answer Writing Tool Kit</b><p>Every model answer on these pages is free to read. '
                f'The Tool Kit adds four PDF books for Mains Papers I–IV: every previous question sorted by syllabus, with practice questions. '
                f'It is in the ₹{price} All-in-One Pass, with every previous paper of every exam on the site, practice quizzes, timed tests, mock test series and study books.</p>'
-               f'<p class="muted">₹{price} · {B.PYQ_VALID} · pay by UPI, card or net banking</p></div><a class="cta" href="{pb}?buy=pyq">Get it for ₹{price}</a></div>')
+               f'<p class="muted">One pass for everything · {B.PYQ_VALID}</p></div><a class="cta" href="{pb}?buy=pyq">🔒 Unlock</a></div>')
     howto = (f'<p class="note">Tap a question to open its model answer on its own page. '
              + ('Every model answer is free. ' if ALL_FREE else f'Q1(a) and Q1(b) of every paper are free samples; the rest open with the ₹{price} All-in-One Pass on the phone you registered in the app. ')
              + f'Answers are by Learn with Anil (Jupudi Anil Kumar), not by APPSC; facts as of October 2026.</p>')
     howto_e = (f'<p class="note">Paper I is the essay paper: 9 topics in 3 sections of 3, and candidates write one essay from each section '
                f'(50 marks each, 150 in all). These are the real topics only, with no model essays. Practice essay topics on every syllabus part are in the '
-               f'<a href="{pb}#mains">Answer Writing Tool Kit</a> (PDF, in the ₹{price} All-in-One Pass).</p>')
-    passbtn = '' if ALL_FREE else f'<a class="cta" href="{pb}?buy=pyq" data-buy>Get the All-in-One Pass · ₹{price}</a>'
+               f'<a href="{pb}#mains">Answer Writing Tool Kit</a> (PDF, in the All-in-One Pass).</p>')
+    passbtn = '' if ALL_FREE else f'<a class="cta" href="{pb}?buy=pyq" data-buy>🔒 Get the All-in-One Pass</a>'
     wrap = lambda p, html_: f'<div{D.pv(p)}>{html_}</div>'
     out = {}
     by_yp = {}
@@ -301,12 +301,12 @@ def pages(B, conf):
                 abox = (f'<div class="ma"><div class="ah"><span id="anshead">Model answer</span></div>'
                         f'<div class="mans pw" data-ans="{q["id"]}">{man["pw"][q["id"]]}</div><div class="mlock">'
                         f'🔒 The full model answer (key words, numbered points, diagrams and the AP angle) opens with the ₹{price} All-in-One Pass. '
-                        f'If you have the pass, it opens here by itself on the phone you registered.<br><a class="cta" href="{pb}?buy=pyq">Get the All-in-One Pass · ₹{price}</a></div></div>'
+                        f'If you have the pass, it opens here by itself on the phone you registered.<br><a class="cta" href="{pb}?buy=pyq">🔒 Get the All-in-One Pass</a></div></div>'
                         + paywall_ld(acan, f'APPSC Group 1 Mains {y} Paper {p} Q{q["qno"]} model answer'))
             elif files.get(pkey(q)):
                 abox = (f'<div class="ma"><div class="ah"><span id="anshead">Model answer</span></div><div class="mans" data-ans="{q["id"]}"><div class="mlock">'
                         f'🔒 This model answer (key words, numbered points, diagrams and the AP angle) opens with the ₹{price} All-in-One Pass. '
-                        f'If you have the pass, it opens here by itself on the phone you registered.<br><a class="cta" href="{pb}?buy=pyq">Get the All-in-One Pass · ₹{price}</a></div></div></div>')
+                        f'If you have the pass, it opens here by itself on the phone you registered.<br><a class="cta" href="{pb}?buy=pyq">🔒 Get the All-in-One Pass</a></div></div></div>')
             else:
                 abox = ('<div class="ma"><div class="ah"><span>Model answer</span></div><div class="mlock">Coming soon.'
                         + B.urgent_note(f'the model answer to APPSC Group 1 Mains {y} Paper {p} Q{q["qno"]}', 'div') + '</div></div>')
