@@ -3137,6 +3137,18 @@ KLP_PAPERS = [
        title='Kerala PSC LDC, Assistant, Assistant Manager & Sergeant Exam 2026 (25 July) Question Paper 069/2026', notif='Kerala PSC question paper 069/2026 · Booklet A',
        held='25 July 2026', key="Kerala PSC's final answer key", fmt='mcq', slug='kerala-psc-ldc-assistant-2026-question-paper-with-answers',
        kwname='Kerala PSC LDC Assistant 2026', blurb=KLP_BLURB, mins=75),
+  dict(id='kh26', file='kerala-psc-lgs-ldc-prelims-2026-073.txt', year=2026, stage='Preliminary', short='LGS / LDC Prelims 2026 · 1 August (Stage IV)',
+       title='Kerala PSC LGS, Storeman & LDC (SSLC Level) Preliminary Exam 2026 Stage IV (1 August) Question Paper 073/2026', notif='Kerala PSC question paper 073/2026 · Booklet A',
+       held='1 August 2026', key="Kerala PSC's final answer key", fmt='mcq', slug='kerala-psc-lgs-ldc-prelims-2026-073-question-paper-with-answers',
+       kwname='Kerala PSC LGS LDC 2026 (073)', blurb=KLP_BLURB, mins=75),
+  dict(id='ki26', file='kerala-psc-lgs-ldc-prelims-2026-080.txt', year=2026, stage='Preliminary', short='LGS / LDC Prelims 2026 · 22 August',
+       title='Kerala PSC LGS, Storeman & LDC (SSLC Level) Preliminary Exam 2026 (22 August) Question Paper 080/2026', notif='Kerala PSC question paper 080/2026 · Booklet A',
+       held='22 August 2026', key="Kerala PSC's final answer key", fmt='mcq', slug='kerala-psc-lgs-ldc-prelims-2026-080-question-paper-with-answers',
+       kwname='Kerala PSC LGS LDC 2026 (080)', blurb=KLP_BLURB, mins=75),
+  dict(id='kw26', file='kerala-psc-peon-watchman-2026.txt', year=2026, stage='Written', short='Peon / Watchman / LGS 2026 · 1 July',
+       title='Kerala PSC Peon / Watchman, Guard & Last Grade Servants Exam 2026 (1 July) Question Paper 062/2026', notif='Kerala PSC question paper 062/2026 · Booklet A',
+       held='1 July 2026', key="Kerala PSC's final answer key", fmt='mcq', slug='kerala-psc-peon-watchman-2026-question-paper-with-answers',
+       kwname='Kerala PSC Peon Watchman 2026', blurb=KLP_BLURB, mins=75),
 ]
 KLP_SUBJECTS = [
   ('hist', 'History', 'history', ['Ancient India', 'Medieval India', 'Modern India', 'World History']),
@@ -3181,8 +3193,8 @@ KLP_SUBJECTS = [
 def FAQ_KLP(total, npapers):
     return [
       ('Where can I get Kerala PSC previous year question papers with answers?',
-       f'This page has {total} questions from {npapers} Kerala PSC OMR papers of 2026: the Degree Level Preliminary (048/2026, 16 May), two Last '
-       'Grade Servants, Storeman and LDC SSLC-level Preliminary papers (066/2026, 18 July, and 072/2026, 1 August), the Police Constable / Woman '
+       f'This page has {total} questions from {npapers} Kerala PSC OMR papers of 2026: the Degree Level Preliminary (048/2026, 16 May), four Last '
+       'Grade Servants, Storeman and LDC SSLC-level Preliminary papers (066/2026, 18 July; 072/2026 and 073/2026, 1 August; 080/2026, 22 August), the Peon / Watchman / LGS test (062/2026, 1 July), the Police Constable / Woman '
        'Police Constable test (58/2026, 20 June), the LDC / Assistant / Sergeant test (069/2026, 25 July) and the Accountant / Junior Accountant test (041/2026, 25 April). Each is Kerala PSC\'s own '
        'Booklet A, with every answer from its final answer key and an explanation.'),
       ('Are the answers official?',
@@ -6811,7 +6823,7 @@ def exam_confs():
                 'Police Constable — Kerala PSC\'s own Booklet A with its final answer keys.'),
            aka_short='Kerala Public Service Commission (KPSC): LDC, LGS, Degree Level & Police Constable',
            l2line='കേരള പി.എസ്.സി. മുൻവർഷ ചോദ്യപേപ്പറുകൾ — പി.എസ്.സി.യുടെ അന്തിമ ഉത്തരസൂചികയോടെ, മലയാളത്തിലും ഇംഗ്ലീഷിലും.',
-           desc=lambda t: (f"Kerala PSC previous year question papers with answers: LGS/Storeman/LDC SSLC-level Preliminary 066/2026 and 072/2026, "
+           desc=lambda t: (f"Kerala PSC previous year question papers with answers: LGS/Storeman/LDC SSLC-level Preliminary 066/2026, 072/2026, 073/2026 and 080/2026, Peon/Watchman 062/2026, "
                            f"Degree Level Preliminary 048/2026, Police Constable 58/2026, LDC / Assistant 069/2026 and Accountant 041/2026 (Kerala PSC's own booklets), {t:,} questions in English and Malayalam with "
                            f"the PSC's final keys and explanations; Kerala renaissance, GK, maths and law subject-wise practice and 75-minute mock tests."),
            eyebrow='Kerala PSC · LDC, LGS, Degree Level & Police',
