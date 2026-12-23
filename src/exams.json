@@ -1520,6 +1520,30 @@
    "live": "rajasthan-rssb/"
   },
   {
+   "id": "jee-advanced",
+   "cat": "net",
+   "b": "IIT",
+   "t": "JEE Advanced",
+   "n": "Joint Entrance Examination (Advanced), IIT entrance",
+   "live": "jee-advanced/"
+  },
+  {
+   "id": "htet",
+   "cat": "hr",
+   "b": "BSEH",
+   "t": "HTET",
+   "n": "Haryana Teacher Eligibility Test (Level 1 & 2)",
+   "live": "htet/"
+  },
+  {
+   "id": "keam",
+   "cat": "kl",
+   "b": "CEE Kerala",
+   "t": "KEAM",
+   "n": "Kerala Engineering entrance (KEAM), Engineering stream",
+   "live": "keam/"
+  },
+  {
    "id": "rpsc-ras",
    "cat": "rj",
    "b": "RPSC",

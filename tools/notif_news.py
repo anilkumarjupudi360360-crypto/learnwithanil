@@ -2485,6 +2485,82 @@ NEW['rpsc-ras-prelims-2026.html'] = dict(   # Anil, 23 Dec 2026 (RPSC RAS added)
     ])
 ASOF_PAGE['rpsc-ras-prelims-2026.html'] = '23 December 2026'
 
+NEW['jee-advanced-2026.html'] = dict(   # Anil, 24 Dec 2026 (JEE Advanced added); facts from jeeadv.ac.in announcements
+    exam='jee-advanced', board='IIT', site='jeeadv.ac.in', crumb='JEE Advanced 2026', faq_asof='24 December 2026',
+    title='JEE Advanced 2026 – Exam Date, Papers & Final Answer Keys | Learn with Anil',
+    desc='JEE (Advanced) 2026: held on 17 May 2026 (Paper 1 and Paper 2, organised by IIT Roorkee), question papers, provisional and final answer '
+         'keys, and the papers to practise with solutions.',
+    h1='JEE Advanced 2026: exam date, papers and final keys',
+    lede='IIT Roorkee held JEE (Advanced) 2026 on 17 May 2026 and released the question papers the same evening; the final answer keys came with the '
+         'result on 1 June 2026.',
+    pdf='https://jeeadv.ac.in/archive.html', pdfname='JEE (Advanced) past question papers, jeeadv.ac.in',
+    sections=[
+      ('JEE Advanced 2026 at a glance', 'table', [
+        ('Exam date', '17 May 2026'),
+        ('Paper 1', '9:00 am to 12:00 noon'),
+        ('Paper 2', '2:30 pm to 5:30 pm'),
+        ('Provisional answer keys', '25 May 2026'),
+        ('Final answer keys and result', '1 June 2026'),
+      ]),
+    ],
+    faqs=[
+      ('When was JEE Advanced 2026 held?', 'On 17 May 2026: Paper 1 from 9 am to 12 noon and Paper 2 from 2:30 pm to 5:30 pm.'),
+      ('Where are the JEE Advanced 2026 question papers?', 'On jeeadv.ac.in, in the archive of past question papers (English and Hindi).'),
+      ('Where can I practise JEE Advanced 2026 with solutions?', 'On Learn with Anil: both papers with the official answers and a worked solution for every question.'),
+    ])
+ASOF_PAGE['jee-advanced-2026.html'] = '24 December 2026'
+
+
+NEW['htet-2024.html'] = dict(   # Anil, 24 Dec 2026 (HTET added); facts from BSEH's HTET 2024 pages on bseh.org.in
+    exam='htet', board='BSEH', site='bseh.org.in', crumb='HTET 2024', faq_asof='24 December 2026',
+    title='HTET 2024 – Exam, Pattern, Question Papers & Final Answer Keys | Learn with Anil',
+    desc='HTET 2024 (BSEH): held on 30 and 31 July 2025 at Level 1, 2 and 3; the exam pattern, BSEH\'s final answer keys and the papers to practise.',
+    h1='HTET 2024: exam, pattern and final keys',
+    lede='BSEH published the HTET 2024 Set-A question booklets and the final answer keys on bseh.org.in.',
+    pdf='https://bseh.org.in/answerkeyhtet24new', pdfname='HTET 2024 final answer keys, bseh.org.in',
+    sections=[
+      ('HTET 2024 at a glance', 'table', [
+        ('Exam dates', '30 and 31 July 2025'),
+        ('Levels', 'Level 1 (PRT), Level 2 (TGT) and Level 3 (PGT)'),
+      ]),
+      ('Exam pattern', 'list', [
+        '150 questions per level in 2 hours 30 minutes.',
+        'One mark per question, no negative marking.',
+        'Printed in Hindi and English.']),
+    ],
+    faqs=[
+      ('Is there negative marking in HTET?', 'No. Each question carries one mark and there is no negative marking.'),
+      ('Where are the HTET 2024 answer keys?', 'On bseh.org.in, under HTET 2024 Answer Keys: final keys for Level 1, Level 2 (each subject) and Level 3, sets A to D.'),
+      ('Where can I practise HTET 2024 papers?', 'On Learn with Anil: Level 1 and Level 2 papers in Hindi and English with the final answers, explanations and timed mock tests.'),
+    ])
+ASOF_PAGE['htet-2024.html'] = '24 December 2026'
+
+
+NEW['keam-2026.html'] = dict(   # Anil, 24 Dec 2026 (KEAM added); facts from CEE Kerala's KEAM 2026 answer-key page
+    exam='keam', board='CEE Kerala', site='cee.kerala.gov.in', crumb='KEAM 2026', faq_asof='24 December 2026',
+    title='KEAM 2026 – Exam Dates, Pattern & Final Answer Keys | Learn with Anil',
+    desc='KEAM 2026 (CEE Kerala): Engineering papers on 17 to 22 April 2026, B.Pharm sessions on 18 to 20 April, the exam pattern and the final '
+         'answer keys, with the papers to practise.',
+    h1='KEAM 2026: sessions, pattern and final keys',
+    lede='CEE Kerala published the final answer key of every KEAM 2026 session on cee.kerala.gov.in, with each question and its correct option.',
+    pdf='https://cee.kerala.gov.in/keam2026/anskey', pdfname='KEAM 2026 final answer keys, cee.kerala.gov.in',
+    sections=[
+      ('KEAM 2026 sessions', 'table', [
+        ('Engineering', '17, 18, 19, 20, 21 and 22 April 2026'),
+        ('B.Pharm', '18, 19 and 20 April 2026 (forenoon)'),
+      ]),
+      ('Exam pattern (Engineering)', 'list', [
+        '150 multiple-choice questions on a computer, five options each.',
+        'Mathematics 75, Physics 45 and Chemistry 30.']),
+    ],
+    faqs=[
+      ('Where are the KEAM 2026 answer keys?', 'On cee.kerala.gov.in, KEAM 2026 > Answer Key: one final key per session, printing each question with its correct option.'),
+      ('How many questions are in KEAM Engineering?', '150: Mathematics 75, Physics 45 and Chemistry 30, each with five options.'),
+      ('Where can I practise KEAM 2026 papers?', 'On Learn with Anil: all six Engineering papers with the final answers, worked solutions and timed mock tests.'),
+    ])
+ASOF_PAGE['keam-2026.html'] = '24 December 2026'
+
+
 NEW['ap-high-court-notification-2026.html'] = dict(   # Anil, 22 Dec 2026 (new exam AP High Court); facts from the High Court's Notification No.01/2026/Estt., dated 20.03.2026, and its notices of 19 May, 28 May and 19 Dec 2026 on aphc.gov.in, read on 22 Dec 2026
     exam='ap-high-court', board='High Court of A.P.', site='aphc.gov.in', crumb='AP High Court Notification 2026', faq_asof='22 December 2026',
     title='AP High Court Notification 2026: 300 Posts (Assistant, Examiner, Typist, Copyist, DEO, Section Officer), Exam Pattern, Final Key & Papers | Learn with Anil',
