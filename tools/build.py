@@ -12822,7 +12822,7 @@ MOCK_PACKS = {
   # puzzles brute-force verified. Private source /home/claude/rrbm (container only); sealed files src/ibps-rrb-mocks/; ids "bk-" (All-in-One Pass).
   # Anil, 23 Dec 2026: "start test series...upload first test" for NABARD Grade A (Prelims 1 Feb 2027). Name chosen by Claude: "Grameen Grade A".
   # Each mock = the full Phase I (200 Q / 120 min). Private source /home/claude/nbm; sealed src/nabard-grade-a-mocks/; ids "bk-" (All-in-One Pass).
-  'nabard-grade-a': dict(id='bk-nbmk', name='Grameen Grade A', price=149, src='nabard-grade-a-mocks', dir='nabard-grade-a', langs='English and Hindi',
+  'nabard-grade-a': dict(id='bk-nbmk', name='Grameen Grade A', price=149, src='nabard-grade-a-mocks', dir='nabard-grade-a', langs='English &amp; Hindi',
                    title='Grameen Grade A – NABARD Grade A Phase I (Prelims) Mock Test Series, 2026-27 Pattern',
                    summary='Full-length NABARD Grade A Phase I mock tests in the 2026-27 pattern: 200 questions in 120 minutes (Reasoning 20, English 30, Computer 20, '
                            'Quantitative Aptitude 20, Decision Making 10, General Awareness 20, Economic & Social Issues 40, Agriculture & Rural Development 40), '
