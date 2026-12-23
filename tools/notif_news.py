@@ -470,7 +470,7 @@ NEW = {
         ('Notifications', 'CEN 06/2026 (Graduate) and CEN 07/2026 (Undergraduate, Class 12 level)'),
         ('Graduate applications', '8 October to 6 November 2026, reported extended to 8 November 2026 (closed); correction window 9–18 November 2026'),
         ('Undergraduate applications', '15 October to 13 November 2026 (closed); fee till 15 November; correction window 16–25 November 2026'),
-        ('CBT-1', 'Not announced by RRB yet. One report puts the graduate CBT-1 in the fourth week of December 2026; treat it as unconfirmed'),
+        ('CBT-1', 'Graduate (CEN 06/2026): 23, 24, 28, 29, 30 and 31 December 2026. Undergraduate (CEN 07/2026): 2, 4, 5, 6, 7, 8, 9 and 11 January 2027 (RRB tentative schedules of 1 and 8 December 2026)'),
         ('Admit card', 'City slip about 10 days and e-call letter about 4 days before your exam date (as in earlier cycles)'),
         ('Vacancies', '5,236 in all: 3,548 graduate + 1,688 undergraduate (tentative; the early indicative notice said 3,477 graduate)')]),
       ('Posts and pay', 'table+', (['Post', 'Level', 'Vacancies', 'Starting basic pay'], [
@@ -497,7 +497,7 @@ NEW = {
     ],
     faqs=[
       ('Is the RRB NTPC 2026 last date extended?', 'For graduates (CEN 06/2026), the last date of 6 November 2026 was reported extended to 8 November 2026. The undergraduate window (CEN 07/2026) closed on 13 November 2026. Both are closed now; only the correction windows remain (graduate 9–18 November, undergraduate 16–25 November 2026).'),
-      ('When is the RRB NTPC 2026 exam date?', 'RRB has not announced the CBT-1 dates as of 15 November 2026. One report says the graduate CBT-1 is tentatively in the fourth week of December 2026, but RRB has not confirmed it. The exam city slip comes about 10 days before the exam.'),
+      ('When is the RRB NTPC 2026 exam date?', 'RRB\'s tentative schedules (notices of 1 and 8 December 2026) put the graduate CBT-1 on 23, 24 and 28 to 31 December 2026, and the undergraduate CBT-1 on 2, 4 to 9 and 11 January 2027. The exam city slip comes about 10 days before the exam.'),
       ('How many vacancies are there in RRB NTPC 2026?', '5,236: 3,548 graduate-level posts (CEN 06/2026) and 1,688 undergraduate posts (CEN 07/2026). Goods Train Manager has the most, 2,750.'),
       ('What is the RRB NTPC age limit for 2026?', '18–33 years for graduate posts and 18–30 years for undergraduate posts, on 1 January 2027, with the usual relaxations (OBC 3, SC/ST 5 years).'),
       ('Is there negative marking in RRB NTPC?', 'Yes. One-third of a mark is cut for every wrong answer in both CBT-1 and CBT-2. Unanswered questions get zero.'),
