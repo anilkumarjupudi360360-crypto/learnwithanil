@@ -1,0 +1,970 @@
+# SSC Combined Graduate Level Examination 2025, Tier-I, held 23 September 2025, Shift 1 (9:00 AM). 100 questions, 200 marks, 60 minutes.
+# Source: SSC's own question paper as candidates print it from SSC's portal (the response sheet, copy via Physics Wallah's Drive); answers are the options SSC marked correct on that sheet (answer-key stage). Explanations by Learn with Anil.
+
+Q 1 | rea | Coding-Decoding
+Using the reverse code (Z=1 to A=26), what is the sum of the reverse positions of the first and last letters of "KNOWLEDGE"?
+(1) 25
+(2) 30
+(3) 38
+(4) 32
+= 3
+~ Reverse position = 27 − alphabet position. K (11) → 16 and E (5) → 22, so the sum is 16 + 22 = 38.
+
+Q 2 | rea | Miscellaneous Reasoning
+Choose the address that is the same as the one given below.
+Flat 404, Block-C,Rajeev Nagar, Patna,Bihar - 800024
+(1) Flat 404, Block-C, Rajeev Nagar, Patna, West Bengal - 800024
+(2) Flat 404, Block-C, Rajeev Nagar, Patna, Bihar - 800024
+(3) Flat 404, Block-C, Rajeev Nagar, Patna, Jharkhand - 800024
+(4) Flat 404, Block-C, Rajeev Nagar, Patna, Uttar Pradesh - 800024
+= 2
+~ Only option 2 keeps the state as Bihar; the others change it to West Bengal, Jharkhand or Uttar Pradesh.
+
+Q 3 | rea | Arrangement & Puzzles
+The seminar in Siliguri was 3 days after Darjeeling,and Kalimpong hosted its seminar 1 day before Siliguri. If Darjeeling was on 2nd March, when was Kalimpong's seminar?
+(1) 3rd March
+(2) 4th March
+(3) 5th March
+(4) 6th March
+= 2
+~ Siliguri = 2 + 3 = 5 March, and Kalimpong was one day earlier, on 4 March.
+
+Q 4 | rea | Mathematical Operations
+If 2 * 3 = 8, 3 * 4 = 81, then 4 * 5 = ?
+(1) 1024
+(2) 1026
+(3) 256
+(4) 2048
+= 1
+~ a * b = a^b: 2³ = 8 and 3⁴ = 81. So 4 * 5 = 4⁵ = 1024.
+
+Q 5 | rea | Syllogism & Statements
+Read the given statement and conclusions carefully. Decide which of the given conclusions is/are definitely true from the statement.
+Statement: P = Q ≥ S > T = R ≥ U > V
+Conclusion I: Q ≥ U
+Conclusion II: T = U
+(1) Both Conclusion I and Conclusion II are True.
+(2) Both Conclusion I and Conclusion II are False.
+(3) Only Conclusion I is True.
+(4) Only Conclusion II is True.
+= 3
+~ Q ≥ S > T = R ≥ U gives Q > U, so "Q ≥ U" is true. T = R ≥ U only gives T ≥ U, so "T = U" is not certain.
+
+Q 6 | rea | Blood Relations & Directions
+P is the father of Q and R. How are Q and R related?
+(1) Father
+(2) Grandmother
+(3) Siblings
+(4) Mother
+= 3
+~ Q and R have the same father P, so they are siblings (brothers/sisters).
+
+Q 7 | rea | Analogy & Classification
+Find the missing number: 17 : 4914 :: 19 : ?
+(1) 6860
+(2) 6861
+(3) 6859
+(4) 6875
+= 1
+~ 4914 = 17³ + 1 = 4913 + 1. In the same way, 19³ + 1 = 6859 + 1 = 6860.
+
+Q 8 | rea | Syllogism & Statements
+Read the following statement carefully and identify the conclusion that follows.
+Statement:
+All pens are books. Some books are novels.
+Conclusions:
+I. Some pens are novels.
+II. All novels are books.
+(1) Only I follows
+(2) Only II follows
+(3) Both I and II follow
+(4) Neither I nor II follows
+= 2
+~ The pens and the novels may be different parts of "books", so I does not follow. SSC's key accepts II; strictly, "some books are novels" does not prove that every novel is a book, but the key treats novels as a kind of book.
+
+Q 9 | rea | Coding-Decoding
+If "CHINA" is written as "FKLQD", how will "JAPAN" be written?
+(1) LDRCO
+(2) MDSDQ
+(3) KCPBO
+(4) MDTDR
+= 2
+~ Each letter moves three places forward (C→F, H→K, I→L, N→Q, A→D). So J→M, A→D, P→S, A→D, N→Q: MDSDQ.
+
+Q 10 | rea | Series
+Find the pair that does NOT follow the double-step pattern.
+Q2, R4, S6, T8, V12
+(1) Q2
+(2) R4
+(3) S6
+(4) V12
+= 4
+~ The letters go up by one (Q, R, S, T, U) and the numbers by two (2, 4, 6, 8, 10). After T8 the term should be U10, so V12 breaks the pattern.
+
+Q 11 | rea | Series
+What comes next?
+B25, Y2, C24, X3, ?
+(1) V5
+(2) E22
+(3) D23
+(4) W4
+= 3
+~ Two series alternate: B25, C24, D23 (letter +1, number −1) and Y2, X3. The next term is from the first series: D23.
+
+Q 12 | rea | Series
+Which number breaks the pattern?
+3, 6, 11, 20, 33, 70
+(1) 33
+(2) 70
+(3) 11
+(4) 20
+= 1
+~ The differences are 3, 5, 9, 17, 33 (each is double the previous minus 1). So the fifth term should be 20 + 17 = 37, and 37 + 33 = 70. The wrong number is 33.
+
+Q 13 | rea | Analogy & Classification
+Find the odd one out from the given alternatives
+(1) Bhajan
+(2) Qawwali
+(3) Ghazal
+(4) Rangoli
+= 4
+~ Bhajan, Qawwali and Ghazal are forms of singing, while Rangoli is floor art.
+
+Q 14 | rea | Series
+What should come at the place of question mark? : 4, 9, 19, 39, 79, ?
+(1) 160
+(2) 159
+(3) 161
+(4) 163
+= 2
+~ Each term is double the previous plus 1: 79 × 2 + 1 = 159.
+
+Q 15 | rea | Miscellaneous Reasoning
+A sum doubles in 5 years at simple interest. What is the annual rate?
+(1) 10%
+(2) 12%
+(3) 15%
+(4) 20%
+= 4
+~ The interest equals the principal in 5 years, so 100% ÷ 5 = 20% a year.
+
+Q 16 | rea | Mathematical Operations
+If 9 @ 1 = 82 and 10 @ 1 = 101, what is 8 @ 2?
+(1) 68
+(2) 84
+(3) 98
+(4) 88
+= 2
+~ SSC's key gives 84, which fits the rule a @ b = (a + b)² − 2a: (9 + 1)² − 18 = 82, (10 + 1)² − 20 = 101 and (8 + 2)² − 16 = 84. (The rule a² + b² also fits the examples and would give 68, but the key is 84.)
+
+Q 17 | rea | Series
+What should come at the place of question mark?
+3, 8, 15, 24, 35, ?
+(1) 48
+(2) 46
+(3) 47
+(4) 49
+= 1
+~ The terms are n² − 1 for n = 2, 3, 4, 5, 6, so the next is 7² − 1 = 48. (Differences 5, 7, 9, 11, 13.)
+
+Q 18 | rea | Mathematical Operations
+If @ = +, # = -, $ = ×, & = ÷; 8 $ 2 @ 6 # 3 = ?
+(1) 19
+(2) 17
+(3) 13
+(4) 14
+= 1
+~ The expression becomes 8 × 2 + 6 − 3 = 16 + 6 − 3 = 19.
+
+Q 19 | rea | Syllogism & Statements
+Statements: Some pens are papers. All papers are books. Conclusions: I. Some pens are books. II. All books are pens.
+(1) Only I follows
+(2) Only II follows
+(3) Both I and II follow
+(4) Neither I nor II follows
+= 4
+~ SSC's key says neither follows. By the usual rules, though, the pens that are papers are also books, so "Some pens are books" (I) does follow; only II does not. The key appears to be wrong here, but it is SSC's official answer.
+
+Q 20 | rea | Miscellaneous Reasoning
+A person spends 80% of his income and saves ₹2000. What is his income?
+(1) ₹8000
+(2) ₹9000
+(3) ₹10,000
+(4) ₹7500
+= 3
+~ Savings are 20% of income, so income = 2000 ÷ 0.20 = ₹10,000.
+
+Q 21 | rea | Miscellaneous Reasoning
+If 5 cats can catch 5 mice in 5 minutes, how many cats are needed to catch 100 mice in 100 min?
+(1) 5
+(2) 10
+(3) 100
+(4) 25
+= 1
+~ Each cat catches one mouse in 5 minutes, so in 100 minutes one cat catches 20 mice. 100 mice need 100 ÷ 20 = 5 cats.
+
+Q 22 | rea | Coding-Decoding
+If 'TIGER' is coded as '20-9-7-5-18', how will 'REGIT' be coded?
+(1) 15-4-4-16-12
+(2) 6-23-26-13-22
+(3) 18-5-7-9-20
+(4) 21-26-12-16-8
+= 3
+~ Each letter is replaced by its alphabet position. REGIT is TIGER reversed, so its code is 18-5-7-9-20.
+
+Q 23 | rea | Coding-Decoding
+If MARKER is coded as NBSLFS, how is NBSLFS coded?
+(1) OCTMGT
+(2) OCSMGT
+(3) OCTMGS
+(4) OCTNGT
+= 1
+~ Each letter moves one place forward. Applying this to NBSLFS gives OCTMGT.
+
+Q 24 | rea | Coding-Decoding
+If HELMET is coded as IFMNFU, how is IFMNFU coded?
+(1) JGNOGV
+(2) JGNNGV
+(3) JGNOGU
+(4) JGMOHV
+= 1
+~ Each letter moves one place forward. Applying this to IFMNFU gives JGNOGV.
+
+Q 25 | rea | Coding-Decoding
+If in a code language, 'CAR' is written as 'FDW', then 'BAT' is written as?
+(1) EDY
+(2) GEX
+(3) FCX
+(4) FBY
+= 1
+~ C→F (+3), A→D (+3), R→W (+5). In the same way B→E, A→D and T→Y, so BAT = EDY.
+
+Q 26 | ih | Art & Culture
+In the Nagara temple, which element is the projecting central offset of the wall face?
+(1) Karna Sringa
+(2) Pratiratha
+(3) Anuratha
+(4) Bhadra
+= 4
+~ In Nagara temples the wall is broken into vertical offsets (rathas). The central projecting offset is the bhadra; the pratiratha and anuratha are the offsets beside it, and karna is the corner.
+
+Q 27 | ih | Art & Culture
+The Garia Carnival is conducted according to the guidance of which figure?
+(1) Ochai
+(2) Lama
+(3) Ojha
+(4) Dolo
+= 1
+~ Garia Puja of Tripura's tribal communities is performed under the guidance of the Ochai, the traditional priest.
+
+Q 28 | ih | Art & Culture
+Read the below statements marked as Assertion (A) and Reason (R). Mark the correct options:
+Assertion (A): Gothic Revival buildings in colonial India often employed pointed arches and ribbed vaults.
+Reason(R): These elements were unknown in traditional European cathedrals.
+(1) Both A and R are true, and R is the correct explanation of A.
+(2) Both A and R are true, but R is not the correct explanation of A.
+(3) A is true, but R is false.
+(4) A is false, but R is true.
+= 3
+~ Gothic Revival buildings in India, such as Mumbai's CSMT and University buildings, use pointed arches and ribbed vaults (A is true). These very features come from medieval European Gothic cathedrals, so R is false.
+
+Q 29 | ih | Ancient India
+What is the meaning of Samhita in the context of the Rigveda?
+(1) A commentary explaining each verse of the Rigveda
+(2) A collection of hymns arranged in prose form
+(3) A systematic compilation of hymns and mantras
+(4) A ritual handbook for Vedic sacrifices
+= 3
+~ Samhita means "collection": the Rigveda Samhita is the arranged collection of hymns (suktas) and mantras, in verse. Commentaries and ritual manuals are the later Brahmanas and Sutras.
+
+Q 30 | ih | Ancient India
+Which of the following fiscal terms related to Gupta dynasty is correctly matched?
+(1) Utkhetayita – temple priest
+(2) Bhaga – judicial fee
+(3) Vaishthika – forced labour
+(4) Dasaparadha – annual cattle tax
+= 3
+~ Vishti or vaishthika was forced (unpaid) labour owed to the state. Bhaga was the king's share of produce, dasaparadha were fines for ten offences, and utkhetayita was a tax collector, not a priest.
+
+Q 31 | cur | Sports
+Regarding the initial office and organizational structure of Indian Amateur Boxing Federation(IABF):
+1) The first office of IABF was established at 62, Majestic Hotel in Bombay.
+2) Bombay formed the core of the IABF at its inception, with most office-bearers from the city.
+3) The inaugural meeting of the Federation was held at the Governor's Pavilion of the Cricket Club of India.
+Which of these statements are correct?
+(1) Only 1 and 2 are Correct
+(2) Only 2 and 3 are Correct
+(3) Only 1 and 3 are correct
+(4) 1, 2 and 3 are Correct
+= 4
+~ The Indian Amateur Boxing Federation was formed in Bombay in 1949; its first office was at 62, Majestic Hotel, most office-bearers were from Bombay, and its first meeting was held at the CCI's Governor's Pavilion. All three are correct.
+
+Q 32 | ih | Medieval India
+Whose administrative system later became the model for Emperor Akbar's consolidation of the Mughal Empire?
+(1) Babar
+(2) Humayun
+(3) Sher Shah Suri
+(4) Jahangir
+= 3
+~ Sher Shah Suri's land survey, revenue system, coinage (rupiya) and division into sarkars and parganas were taken over and developed by Akbar.
+
+Q 33 | ih | Modern India
+Which education-related document, issued in 1854, laid the foundation for modern education in India?
+(1) Macaulay's Minute
+(2) Hunter Commission
+(3) Wood's Despatch
+(4) Indian Education Act
+= 3
+~ Charles Wood's Despatch of 1854, often called the "Magna Carta of English education in India", led to education departments and the universities of Calcutta, Bombay and Madras (1857). Macaulay's Minute was of 1835 and the Hunter Commission of 1882.
+
+Q 34 | cur | Sports
+Who won a bronze medal in wrestling at the 2024 Paris Olympics, becoming India's youngest-ever individual Olympic medallist?
+(1) Ravi Kumar Dahiya
+(2) Bajrang Punia
+(3) Aman Sehrawat
+(4) Deepak Punia
+= 3
+~ Aman Sehrawat won bronze in the men's freestyle 57 kg at Paris 2024 at the age of 21, becoming India's youngest individual Olympic medallist.
+
+Q 35 | cur | Sports
+Consider the following statements regarding NADA India's Education Plan objectives:
+1) It aims to promote values of sportsmanship and fair play within India's sports ecosystem.
+2) It focuses on penalizing athletes caught doping rather than education.
+3) It provides accurate and timely anti-doping information to all stakeholders.
+Which of the statements is/are correct?
+(1) Only 1 and 2 are Correct
+(2) Only 2 and 3 are Correct
+(3) Only 1 and 3 are Correct
+(4) 1, 2 and 3 are Correct
+= 3
+~ NADA's Education Plan aims to spread the values of clean sport and fair play and to give athletes and support staff accurate, timely anti-doping information. It is about education and prevention, not penalties, so statement 2 is wrong.
+
+Q 36 | cur | Awards, Books & Persons
+In which language was Heart Lamp originally written?
+(1) Tamil
+(2) Kannada
+(3) Hindi
+(4) Malayalam
+= 2
+~ 'Heart Lamp', a collection of stories by Banu Mushtaq translated by Deepa Bhasthi, was written in Kannada; it won the International Booker Prize in 2025.
+
+Q 37 | cur | Awards, Books & Persons
+Consider the following statements about 'Negotiating Mughal Law' by Nandini Chatterjee:
+1) The book explores legal pluralism and property rights through a landlord family's experience across Indian empires.
+2) It is a literary biography focusing on Mughal emperors' personal lives and poetic patronage.
+Which of the above statements is/are correct?
+(1) Only statement 1 is correct
+(2) Only statement 2 is correct
+(3) Both statements 1 and 2 are correct
+(4) Neither statement 1 nor 2 is correct
+= 1
+~ 'Negotiating Mughal Law: A Family of Landlords across Three Indian Empires' studies law and property through the documents of one landholding family. It is not a biography of emperors, so only statement 1 is correct.
+
+Q 38 | cur | Sports
+What was the official mascot of the Khelo India Winter Games 2024?
+(1) Bharati the Leopard
+(2) Mauli
+(3) Veera the Bull
+(4) Snow leopard 'Sheen-e She' (Shan)
+= 4
+~ The fourth Khelo India Winter Games (2024, Ladakh and Gulmarg) had the snow leopard "Sheen-e She" (Shan) as its mascot.
+
+Q 39 | pol | Constitution & Rights
+Under which constitutional provision can the President of India assume legislative powers for a state?
+(1) When Article 356 is invoked due to constitutional breakdown in the state
+(2) When the Lok Sabha is dissolved
+(3) On recommendation of the Prime Minister
+(4) When directed by the Supreme Court
+= 1
+~ Under President's Rule (Article 356) the President can declare that the state legislature's powers will be exercised by or under the authority of Parliament, and can make laws by ordinance when Parliament is not sitting.
+
+Q 40 | sci | Physics
+What happens to the perceived frequency when both the source and the listener move with the same speed in the same direction?
+(1) It increases
+(2) It decreases
+(3) It remains unchanged
+(4) It fluctuates rapidly
+= 3
+~ With no relative motion between source and listener, there is no Doppler shift, so the frequency heard is the same as the frequency emitted (in still air).
+
+Q 41 | pol | Judiciary & Constitutional Bodies
+Read the below statements marked as Assertion (A) and Reason (R). Mark the correct options:
+Assertion (A): A confession made to a police officer is inadmissible in court.
+Reason (R): Section 23 of Bharatiya Sakshya Adhiniyam retains the principle of voluntariness in confession.
+(1) Both A and R are true, and R is the correct explanation of A.
+(2) Both A and R are true, but R is not the correct explanation of A.
+(3) A is true, R is false.
+(4) A is false, R is true.
+= 1
+~ Section 23 of the Bharatiya Sakshya Adhiniyam, 2023 (old Sections 25–26 of the Evidence Act) bars confessions made to a police officer, because such confessions may not be voluntary. SSC's key takes R as the explanation of A.
+
+Q 42 | ih | Art & Culture
+Consider the statements about Kalbelia :
+1. Female costumes are black swirling skirts richly mirror-embroidered.
+2. It entered UNESCO Representative List in 2010.
+Which is/are correct?
+(1) Only 1 correct
+(2) Only 2 correct
+(3) Both 1 & 2 correct
+(4) Neither 1 nor 2 correct
+= 3
+~ Kalbelia dancers of Rajasthan wear flowing black skirts (ghagras) with mirror work, and Kalbelia folk songs and dances were added to UNESCO's Representative List in 2010. Both are correct.
+
+Q 43 | cur | International
+Which country has consistently been ranked as the world's most peaceful country in the Global Peace Index?
+(1) New Zealand
+(2) Denmark
+(3) Iceland
+(4) Switzerland
+= 3
+~ Iceland has topped the Global Peace Index of the Institute for Economics and Peace every year since 2008.
+
+Q 44 | eco | Money, Banking & Finance
+Read the below statements marked as Assertion (A) and Reason (R). Mark the correct option:
+Assertion (A): Financial intermediaries are essential in transmitting monetary policy to the real economy.
+Reason (R): They adjust lending and deposit rates in response to policy rates set by the MPC.
+(1) Both A and R are true, and R is the correct explanation of A.
+(2) Both A and R are true, but R is not the correct explanation of A.
+(3) A is true, but R is false.
+(4) A is false, but R is true.
+= 1
+~ Changes in the repo rate reach households and firms mainly because banks and other intermediaries change their lending and deposit rates. R explains why A is true.
+
+Q 45 | ih | Modern India
+Peer Ali Khan was a prominent figure in the 1857 Revolt who organized rebels and challenged British rule in which major city of Bihar?
+(1) Gaya
+(2) Patna
+(3) Bhagalpur
+(4) Muzaffarpur
+= 2
+~ Peer Ali Khan, a bookseller of Patna, organised the rebels there in July 1857; he was captured and hanged by the British.
+
+Q 46 | eco | Agriculture, Industry & Trade
+What was the main objective of the Industrial Policy of 1956?
+(1) Profit Maximization
+(2) Growth with equity
+(3) Laissez-faire policy
+(4) Open market reforms
+= 2
+~ The Industrial Policy Resolution of 1956 aimed at a socialistic pattern of society: rapid industrial growth led by the public sector together with reduced inequality and balanced regional development.
+
+Q 47 | ih | Modern India
+Read the following statements and mark the correct option:
+Assertion (A): Potti Sriramulu fasted unto death for the formation of Andhra Pradesh.
+Reason (R): His death marked the beginning of linguistic state formation in India.
+(1) Both A and R are true, and R is the correct explanation of A.
+(2) Both A and R are true, but R is not the correct explanation of A.
+(3) A is true, but R is false.
+(4) A is false, but R is true.
+= 1
+~ Potti Sriramulu died in December 1952 after a 58-day fast for a separate Telugu state; Andhra State was formed in 1953, which led to the States Reorganisation Commission and linguistic states. SSC's key takes R as explaining A.
+
+Q 48 | ih | Modern India
+Jayaprakash Narayan's concept of Total Revolution included which of the following components?
+1. Social reforms to eradicate corruption
+2. Political reforms to decentralize power
+3. Armed struggle against the government
+4. Economic reforms focusing on privatization
+Which of these are correct?
+(1) 1 and 2 only
+(2) 2 and 3 only
+(3) 1, 3 and 4 only
+(4) 1,2,3 and 4
+= 1
+~ JP's call for "Sampoorna Kranti" (1974) sought social change, an end to corruption and decentralised, participatory politics through non-violent means. It did not include armed struggle or privatisation.
+
+Q 49 | eco | Planning, Growth & Budget
+Which plan gave prominence to the Industrial Policy Resolution of 1956, emphasizing the 'commanding heights' doctrine?
+(1) First Five Year Plan
+(2) Second Five Year Plan
+(3) Third Five Year Plan
+(4) Fourth Five Year Plan
+= 2
+~ The Second Plan (1956–61), built on the Mahalanobis model, was framed along with the Industrial Policy Resolution of 1956, which gave the public sector the "commanding heights" of the economy.
+
+Q 50 | eco | Agriculture, Industry & Trade
+What is the role of WTO with respect to globalization?
+(1) Provide military support
+(2) Monitor human rights violations
+(3) Ensure fair trade rules among nations
+(4) Control migration policies
+= 3
+~ The World Trade Organization (1995) sets and enforces the rules of international trade, negotiates lower barriers and settles trade disputes between member countries.
+
+Q 51 | qa | Percentage, Profit & Interest
+An electronics store orders 150 portable speakers at a cost of ₹400 each. The owner plans to price them so that selling only 120 speakers would guarantee a 40% profit on the total investment. However, a local event leads to the sale of 135 speakers. If the remaining speakers have no resale value, calculate the store's actual profit percentage on the total investment.
+(1) 52.2%
+(2) 53.5%
+(3) 62.8%
+(4) 57.5%
+= 4
+~ Investment = 150 × 400 = ₹60,000. For a 40% profit from 120 speakers, the price is 84,000 ÷ 120 = ₹700. Selling 135 gives ₹94,500, a profit of 34,500, which is 57.5% of 60,000.
+
+Q 52 | qa | Number System & Simplification
+The set of real numbers includes which of the following?
+(1) Only Rational Numbers
+(2) Only Irrational Numbers
+(3) Both Rational and Irrational Numbers
+(4) Only Whole Numbers
+= 3
+~ Real numbers are made up of all rational numbers (such as 2, −3, 1/2) and all irrational numbers (such as √2, π).
+
+Q 53 | qa | Time, Work, Speed & Distance
+Dhanush crosses a road 100 metres wide in 50 seconds. His speed in km/hr is:
+(1) 9 km/h
+(2) 8.5 km/h
+(3) 8 km/h
+(4) 7.2 km/h
+= 4
+~ Speed = 100/50 = 2 m/s = 2 × 18/5 = 7.2 km/h.
+
+Q 54 | qa | Mensuration
+A sphere is inscribed inside a cube. The volume of the cube is 1728 cm³. What is the total surface area of the sphere?
+(1) 144π cm²
+(2) 254π cm²
+(3) 196π cm²
+(4) 298π cm²
+= 1
+~ Cube side = ∛1728 = 12 cm, so the sphere's radius is 6 cm. Surface area = 4π × 36 = 144π cm².
+
+Q 55 | qa | Mensuration
+A large wooden box, open at the top, needs to be lined with fabric on its inner floor and inner four side walls. The inner dimensions of the box are 2.5 m length, 1.8 m wide, and 1.2 m high. If the fabric comes in square pieces of side 50 cm, and 15% extra fabric is needed for cuts and overlaps, how many approximate fabric pieces should be purchased?
+(1) 59
+(2) 62
+(3) 69
+(4) 72
+= 3
+~ Area = floor 2.5 × 1.8 = 4.5 m² + walls 2(2.5 + 1.8) × 1.2 = 10.32 m², total 14.82 m². With 15% extra: 17.04 m². Each piece is 0.25 m², so 17.04 ÷ 0.25 ≈ 68.2, i.e. about 69 pieces.
+
+Q 56 | qa | Ratio, Average & Mixtures
+M and N start a business with Rs. 2,00,000 and Rs. 3,00,000 respectively. After 4 months, M adds Rs. 1,00,000 more, and N withdraws Rs. 50,000. At the end of 1 year, they make a profit of Rs. 1,80,000. What is N's share of profit?
+(1) Rs. 96,000
+(2) Rs. 90,000
+(3) Rs. 84,000
+(4) Rs. 88,000
+= 2
+~ In lakh-months: M = 2 × 4 + 3 × 8 = 32 and N = 3 × 4 + 2.5 × 8 = 32. The shares are equal, so N gets 1,80,000 ÷ 2 = Rs. 90,000.
+
+Q 57 | qa | Mensuration
+A square of side 10cm has a smaller square (of side 4cm) removed from one side. What is the ratio of the remaining area to the original?
+(1) 22:26
+(2) 21:25
+(3) 23:31
+(4) 24:25
+= 2
+~ Remaining area = 100 − 16 = 84 cm², so the ratio is 84 : 100 = 21 : 25.
+
+Q 58 | qa | Mensuration
+A rectangular park is 60m by 40m. A semicircular pond of diameter 40 m is inside. What percent of the park's area does the pond occupy?
+(1) 33.3%
+(2) 26.18%
+(3) 28.35%
+(4) 31.42%
+= 2
+~ Pond = ½ × π × 20² = 200π ≈ 628.3 m² and park = 2400 m². 628.3/2400 × 100 ≈ 26.18%.
+
+Q 59 | qa | Mensuration
+A regular hexagon has a perimeter of 72 cm. What is its area?
+(1) 374.12 cm²
+(2) 449.76 cm²
+(3) 670.32 cm²
+(4) 748.15 cm²
+= 1
+~ Side = 72 ÷ 6 = 12 cm. Area = (3√3/2) × 144 = 216√3 ≈ 374.12 cm².
+
+Q 60 | qa | Percentage, Profit & Interest
+Out of her total monthly income, a woman spends 60% on household expenses and 15% on savings. The remaining is spent on other items. What percentage of her income is spent on these other items?
+(1) 35%
+(2) 25%
+(3) 20%
+(4) 30%
+= 2
+~ 100% − 60% − 15% = 25%.
+
+Q 61 | qa | Percentage, Profit & Interest
+A's salary is 40% more than B's. If B's salary increases by 20% and A's increases by x%, then A's new salary becomes 25% more than B's new salary. What is the value of x?
+(1) 2.5%
+(2) 7.14%
+(3) 10.63%
+(4) 15.6%
+= 2
+~ Take B = 100, so A = 140. B's new salary = 120, and A's new salary = 1.25 × 120 = 150. A's increase = 10/140 × 100 ≈ 7.14%.
+
+Q 62 | qa | Ratio, Average & Mixtures
+The average of a certain number of quantities is 45. If 5 is added to each quantity, what will be the new average?
+(1) 45
+(2) 50
+(3) 40
+(4) 55
+= 2
+~ Adding the same number to every quantity raises the average by that number: 45 + 5 = 50.
+
+Q 63 | qa | Mensuration
+A triangular prism has a base with area 45 cm² and height 14 cm. If 10% of the prism is hollowed out for wiring, what is the volume of the solid part?
+(1) 567 cm³
+(2) 594 cm³
+(3) 576 cm³
+(4) 630 cm³
+= 1
+~ Volume = 45 × 14 = 630 cm³. The solid part is 90% of it: 0.9 × 630 = 567 cm³.
+
+Q 64 | qa | Ratio, Average & Mixtures
+A group of 5 friends went to a restaurant. If 4 of them paid Rs. 200 each and the fifth paid Rs. x, the average bill per person came out to be Rs. 210. What is the value of x?
+(1) Rs. 250
+(2) Rs. 270
+(3) Rs. 260
+(4) Rs. 280
+= 1
+~ Total = 5 × 210 = 1050. The four paid 800, so x = 1050 − 800 = Rs. 250.
+
+Q 65 | qa | Percentage, Profit & Interest
+A seller offers a 40% discount on an item whose cost price is Rs. 720. Despite the discount, the seller earns a profit of 20%. What must be the marked price?
+(1) Rs. 1,600
+(2) Rs. 1,240
+(3) Rs. 1,500
+(4) Rs. 1,440
+= 4
+~ Selling price = 720 × 1.2 = 864. This is 60% of the marked price, so MP = 864 ÷ 0.6 = Rs. 1,440.
+
+Q 66 | qa | Trigonometry & Heights
+If sinA = 0.6, what is the value of tanA ?
+(1) 0.75
+(2) 0.8
+(3) 1.25
+(4) 2.56
+= 1
+~ cos A = √(1 − 0.36) = 0.8, so tan A = 0.6/0.8 = 0.75.
+
+Q 67 | qa | Trigonometry & Heights
+If secA + tanA = p, then what is secA in terms of p?
+(1) (p² + 1)/2p
+(2) (p² + 1)/3p
+(3) (p² + 1)/5p
+(4) (p² + 1)/9p
+= 1
+~ Since sec²A − tan²A = 1, sec A − tan A = 1/p. Adding the two equations: 2 sec A = p + 1/p, so sec A = (p² + 1)/2p.
+
+Q 68 | qa | Mensuration
+A circular jogging track has a radius of 50 m. A runner covers a curved path that subtends an angle of 120° at the center. What is the length of the arc she runs?
+(1) 100π/3 m
+(2) 150π/3 m
+(3) 200π/3 m
+(4) 200π/3 m
+= 1
+~ Arc length = (120/360) × 2π × 50 = 100π/3 m. (Options 3 and 4 are printed the same on SSC's sheet.)
+
+Q 69 | qa | Trigonometry & Heights
+Which of the following is true for all acute angles A?
+(1) sin A = sin(90° − A)
+(2) sin A = cos(90° − A)
+(3) cos A = tan(90° − A)
+(4) cot A = sin(90° − A)
+= 2
+~ For complementary angles, cos(90° − A) = sin A for every acute A. The other identities hold only for particular angles.
+
+Q 70 | qa | Percentage, Profit & Interest
+The compound interest on a certain sum for 3 years at 20% per annum is ₹864. Find the simple interest on the same sum at the same rate and period.
+(1) ₹612.54
+(2) ₹618.79
+(3) ₹712.09
+(4) ₹512.45
+= 3
+~ CI = P(1.2³ − 1) = 0.728P = 864, so P ≈ ₹1186.81. SI = P × 20 × 3/100 = 0.6P ≈ ₹712.09.
+
+Q 71 | qa | Geometry
+What is the minimum distance between centers of two circles having radii 5 cm and 3 cm such that exactly three common tangents exist?
+(1) 8 cm
+(2) 2 cm
+(3) 5 cm
+(4) 10 cm
+= 1
+~ Two circles have exactly three common tangents only when they touch externally, i.e. the distance between centres equals the sum of the radii: 5 + 3 = 8 cm.
+
+Q 72 | qa | Geometry
+In a circle, angle subtended by chord AB at the center is 80°. What is the measure of angle ∠ACB, where C lies on the circle?
+(1) 40°
+(2) 45°
+(3) 80°
+(4) 60°
+= 1
+~ The angle at the circumference (on the major arc) is half the angle at the centre: 80° ÷ 2 = 40°.
+
+Q 73 | qa | Geometry
+In a circle with center O, two chords, AB and CD, cross each other at right angles. If the distance from the center O to chord AB is 3 cm, while the distance from O to chord CD is 4 cm. What is the radius of the circle?
+(1) 5 cm
+(2) 7 cm
+(3) √5 cm
+(4) √7 cm
+= 1
+~ SSC's key gives 5 cm, taking √(3² + 4²) = 5. Strictly, √(3² + 4²) is the distance from O to the point where the chords cross; the radius cannot be fixed without the chords' lengths, but 5 cm is the official answer.
+
+Q 74 | qa | Geometry
+If the angle subtended by a chord at the center is 150°, what is the angle subtended at a point on the circle in the same segment?
+(1) 75°
+(2) 90°
+(3) 135°
+(4) 180°
+= 1
+~ The angle at a point on the major arc is half the central angle: 150° ÷ 2 = 75°.
+
+Q 75 | qa | Geometry
+A triangle ABC has a circle inscribed within it with sides a, b, c. The area of the triangle is A. What is the radius of the inscribed circle?
+(1) A/(a+b+c)
+(2) 2A/(a+b+c)
+(3) (a+b+c)/(2A)
+(4) A/(2(a+b+c))
+= 2
+~ Inradius r = Area ÷ semi-perimeter = A ÷ ((a + b + c)/2) = 2A/(a + b + c).
+
+Q 76 | eng | Spelling
+Fill in the blank with the correctly spelt word.
+The new theory was dismissed as ________ by the mainstream scientific community.
+(1) prepostrous
+(2) preposterous
+(3) preposturous
+(4) preposteruos
+= 2
+~ The word meaning absurd or ridiculous is spelt "preposterous" (pre-pos-ter-ous).
+
+Q 77 | eng | Vocabulary
+Select the most appropriate synonym of the given word: ASPERITY
+(1) Kindness
+(2) Harshness
+(3) Softness
+(4) Delight
+= 2
+~ Asperity means harshness or sharpness of tone or manner.
+
+Q 78 | eng | Vocabulary
+Select the most appropriate antonym of the given word. Pernicious
+(1) Harmful
+(2) Innocuous
+(3) Virulent
+(4) Noxious
+= 2
+~ Pernicious means very harmful, especially in a gradual way. Harmful, virulent and noxious are similar words; "innocuous" (harmless) is the opposite.
+
+Q 79 | eng | Idioms & One-word Substitution
+Choose the correct meaning of idiom:
+Know which way the wind blows
+(1) Determine compass directions
+(2) Predict literal weather
+(3) Sense how events or opinion are trending before acting
+(4) Forget instructions
+= 3
+~ To know which way the wind blows is to understand how a situation or people's opinion is likely to develop before deciding what to do.
+
+Q 80 | eng | Spelling
+Choose the correct spelling for a word meaning 'someone who doubts everything'.
+(1) Skeptick
+(2) Sceptic
+(3) Skeptic
+(4) Skeptik
+= 3
+~ The word is spelt "skeptic" in American usage and "sceptic" in British usage. SSC's key marks "Skeptic" (option 3), although "Sceptic" is also a correct spelling.
+
+Q 81 | eng | Idioms & One-word Substitution
+Choose the correct one-word substitute for: 'A mild expression used to replace a harsh or blunt one'.
+(1) Hyperbole
+(2) Eulogy
+(3) Epithet
+(4) Euphemism
+= 4
+~ A euphemism is a gentle word used in place of an unpleasant one, such as "passed away" for "died". Hyperbole is exaggeration and a eulogy is a speech of praise.
+
+Q 82 | eng | Idioms & One-word Substitution
+Choose the correct one-word substitute for: 'A person who always looks at the negative side of things.'
+(1) Optimist
+(2) Determinist
+(3) Pessimist
+(4) Realist
+= 3
+~ A pessimist expects the worst and sees the dark side of things; an optimist does the opposite.
+
+Q 83 | eng | Fill in the Blanks & Cloze Test
+In the following passage, some words have been deleted. Read the passage intently and choose the most appropriate option to fill in each blank:
+To speak of the political as an abstract structure is, perhaps, already to concede to the logic of the archive: that which preserves through containment, and [1] _____ through its very naming. The subject here is neither born nor made—but suspended, deferred in the machinic interplay of signifiers. One becomes governable only to the extent that one appears, and to appear is already to capitulate to the syntax of recognition. Power, then, does not suppress but surfaces—it emerges in the folds of citation, in the gentle violence of classification. The biometric gaze is not ocular but computational; not what it sees, but what it does not allow to vanish. Resistance, if it resists at all, cannot be found in opposition, but in [2] _____—in the refusal to be coherent, in the grammarless whisper. The body, meanwhile, becomes a ledger: inscribed, decoded, re-encoded. What justice can exist in such a system? Not that of law, but of rupture. A justice that unbinds, that refuses the terms of its own invocation. It is not reparation that is sought, but [3] _____—the unworking of systems, the destitution of legibility. To enter this mode is to abandon appeal, to relinquish the comfort of meaning. One must instead submit to the possibility of a justice that never arrives, that remains [4] _____, excessive and unlocatable. Only then can we imagine a politics not of representation, but of presence without capture, of subjectivity without scaffolding. What remains, finally, is not identity but [5] _____—a presence that eludes, that persists in the absence of affirmation.
+What should come in the place of blank number [1]?
+(1) extinguishes
+(2) reifies
+(3) evacuates
+(4) dissimulates
+= 2
+~ The archive "preserves through containment" and, in a parallel way, makes something fixed and solid "through its very naming". That is to reify (turn an idea into a thing). The other words suggest destroying or hiding.
+
+Q 84 | eng | Fill in the Blanks & Cloze Test
+In the following passage, some words have been deleted. Read the passage intently and choose the most appropriate option to fill in each blank:
+To speak of the political as an abstract structure is, perhaps, already to concede to the logic of the archive: that which preserves through containment, and [1] _____ through its very naming. The subject here is neither born nor made—but suspended, deferred in the machinic interplay of signifiers. One becomes governable only to the extent that one appears, and to appear is already to capitulate to the syntax of recognition. Power, then, does not suppress but surfaces—it emerges in the folds of citation, in the gentle violence of classification. The biometric gaze is not ocular but computational; not what it sees, but what it does not allow to vanish. Resistance, if it resists at all, cannot be found in opposition, but in [2] _____—in the refusal to be coherent, in the grammarless whisper. The body, meanwhile, becomes a ledger: inscribed, decoded, re-encoded. What justice can exist in such a system? Not that of law, but of rupture. A justice that unbinds, that refuses the terms of its own invocation. It is not reparation that is sought, but [3] _____—the unworking of systems, the destitution of legibility. To enter this mode is to abandon appeal, to relinquish the comfort of meaning. One must instead submit to the possibility of a justice that never arrives, that remains [4] _____, excessive and unlocatable. Only then can we imagine a politics not of representation, but of presence without capture, of subjectivity without scaffolding. What remains, finally, is not identity but [5] _____—a presence that eludes, that persists in the absence of affirmation.
+What should come in the place of blank number [2]?
+(1) conditionality
+(2) aesthetic refusal
+(3) algorithmic agency
+(4) asymbolic opacity
+= 4
+~ The blank is explained by "the refusal to be coherent, in the grammarless whisper": a state that cannot be read or symbolised, i.e. "asymbolic opacity".
+
+Q 85 | eng | Fill in the Blanks & Cloze Test
+In the following passage, some words have been deleted. Read the passage intently and choose the most appropriate option to fill in each blank:
+To speak of the political as an abstract structure is, perhaps, already to concede to the logic of the archive: that which preserves through containment, and [1] _____ through its very naming. The subject here is neither born nor made—but suspended, deferred in the machinic interplay of signifiers. One becomes governable only to the extent that one appears, and to appear is already to capitulate to the syntax of recognition. Power, then, does not suppress but surfaces—it emerges in the folds of citation, in the gentle violence of classification. The biometric gaze is not ocular but computational; not what it sees, but what it does not allow to vanish. Resistance, if it resists at all, cannot be found in opposition, but in [2] _____—in the refusal to be coherent, in the grammarless whisper. The body, meanwhile, becomes a ledger: inscribed, decoded, re-encoded. What justice can exist in such a system? Not that of law, but of rupture. A justice that unbinds, that refuses the terms of its own invocation. It is not reparation that is sought, but [3] _____—the unworking of systems, the destitution of legibility. To enter this mode is to abandon appeal, to relinquish the comfort of meaning. One must instead submit to the possibility of a justice that never arrives, that remains [4] _____, excessive and unlocatable. Only then can we imagine a politics not of representation, but of presence without capture, of subjectivity without scaffolding. What remains, finally, is not identity but [5] _____—a presence that eludes, that persists in the absence of affirmation.
+What should come in the place of blank number [3]?
+(1) abolition
+(2) restitution
+(3) destitution
+(4) reconciliation
+= 3
+~ The blank is set against "reparation" and is explained as "the unworking of systems, the destitution of legibility", so the word is "destitution". Restitution and reconciliation are forms of repair.
+
+Q 86 | eng | Fill in the Blanks & Cloze Test
+In the following passage, some words have been deleted. Read the passage intently and choose the most appropriate option to fill in each blank:
+To speak of the political as an abstract structure is, perhaps, already to concede to the logic of the archive: that which preserves through containment, and [1] _____ through its very naming. The subject here is neither born nor made—but suspended, deferred in the machinic interplay of signifiers. One becomes governable only to the extent that one appears, and to appear is already to capitulate to the syntax of recognition. Power, then, does not suppress but surfaces—it emerges in the folds of citation, in the gentle violence of classification. The biometric gaze is not ocular but computational; not what it sees, but what it does not allow to vanish. Resistance, if it resists at all, cannot be found in opposition, but in [2] _____—in the refusal to be coherent, in the grammarless whisper. The body, meanwhile, becomes a ledger: inscribed, decoded, re-encoded. What justice can exist in such a system? Not that of law, but of rupture. A justice that unbinds, that refuses the terms of its own invocation. It is not reparation that is sought, but [3] _____—the unworking of systems, the destitution of legibility. To enter this mode is to abandon appeal, to relinquish the comfort of meaning. One must instead submit to the possibility of a justice that never arrives, that remains [4] _____, excessive and unlocatable. Only then can we imagine a politics not of representation, but of presence without capture, of subjectivity without scaffolding. What remains, finally, is not identity but [5] _____—a presence that eludes, that persists in the absence of affirmation.
+What should come in the place of blank number [4]?
+(1) imminent
+(2) incalculable
+(3) deferred
+(4) restitutive
+= 2
+~ The justice that "never arrives" is described as "excessive and unlocatable"; "incalculable" (beyond measure) fits this list. "Imminent" would mean it is about to arrive.
+
+Q 87 | eng | Fill in the Blanks & Cloze Test
+In the following passage, some words have been deleted. Read the passage intently and choose the most appropriate option to fill in each blank:
+To speak of the political as an abstract structure is, perhaps, already to concede to the logic of the archive: that which preserves through containment, and [1] _____ through its very naming. The subject here is neither born nor made—but suspended, deferred in the machinic interplay of signifiers. One becomes governable only to the extent that one appears, and to appear is already to capitulate to the syntax of recognition. Power, then, does not suppress but surfaces—it emerges in the folds of citation, in the gentle violence of classification. The biometric gaze is not ocular but computational; not what it sees, but what it does not allow to vanish. Resistance, if it resists at all, cannot be found in opposition, but in [2] _____—in the refusal to be coherent, in the grammarless whisper. The body, meanwhile, becomes a ledger: inscribed, decoded, re-encoded. What justice can exist in such a system? Not that of law, but of rupture. A justice that unbinds, that refuses the terms of its own invocation. It is not reparation that is sought, but [3] _____—the unworking of systems, the destitution of legibility. To enter this mode is to abandon appeal, to relinquish the comfort of meaning. One must instead submit to the possibility of a justice that never arrives, that remains [4] _____, excessive and unlocatable. Only then can we imagine a politics not of representation, but of presence without capture, of subjectivity without scaffolding. What remains, finally, is not identity but [5] _____—a presence that eludes, that persists in the absence of affirmation.
+What should come in the place of blank number [5]?
+(1) fugitive form
+(2) spectral coherence
+(3) passive unity
+(4) ontic recurrence
+= 1
+~ The blank is "a presence that eludes", something that escapes capture; "fugitive form" fits. "Coherence" and "unity" go against the passage's refusal of coherence.
+
+Q 88 | eng | Error Spotting & Sentence Improvement
+Fill in the blank with the correct verb form:
+Scarcely had the CEO concluded her speech when the shareholders ____ to their feet.
+(1) rose
+(2) had risen
+(3) had rose
+(4) were risen
+= 1
+~ In "Scarcely had … when …", the first action takes the past perfect and the second the simple past: "when the shareholders rose".
+
+Q 89 | eng | Fill in the Blanks & Cloze Test
+Select the correct option:
+By the time the audit concludes, the firm ___ its compliance report.
+(1) files
+(2) will file
+(3) will have filed
+(4) had filed
+= 3
+~ An action completed before a future point ("by the time the audit concludes") takes the future perfect: will have filed.
+
+Q 90 | eng | Error Spotting & Sentence Improvement
+Find the part of the sentence that contains an error:
+No sooner the results were announced (1)/ than the shareholders (2)/ started questioning the management's (3)/ strategic decisions. (4)/
+(1) (1)
+(2) (2)
+(3) (3)
+(4) (4)
+= 1
+~ "No sooner" at the start of a sentence needs inversion: "No sooner had the results been announced than …". The error is in part (1).
+
+Q 91 | eng | Error Spotting & Sentence Improvement
+Find the part of the sentence that contains an error:
+The extent to which the minister's statement came under criticism (1)/ reflects not merely public dissatisfaction (2)/ but also that the media has (3)/ increasingly begun scrutinising political rhetoric. (4)
+(1) (1)
+(2) (2)
+(3) (3)
+(4) (4)
+= 3
+~ "Not merely … but also" must join similar parts. "Public dissatisfaction" is a noun phrase, but part (3) begins a that-clause; it should be a matching noun phrase, e.g. "but also the media's increasing scrutiny of political rhetoric". SSC marks part (3).
+
+Q 92 | eng | Voice & Narration
+Change the following from active to passive:
+They should be auditing the subsidiary accounts this quarter.
+(1) The subsidiary accounts should have been audited by them this quarter.
+(2) The subsidiary accounts are being audited by them this quarter.
+(3) The subsidiary accounts should be being audited by them this quarter.
+(4) The subsidiary accounts should be audited by them this quarter.
+= 3
+~ "Should be auditing" (modal + continuous) becomes "should be being audited" in the passive, keeping both the modal and the continuous sense.
+
+Q 93 | eng | Vocabulary
+Select the sentence containing the homonym of the highlighted word:
+The monk rested near the cloister's ambulatory.
+(1) The architect designed the ambulatory around the apse.
+(2) The hospital's ambulatory was upgraded with oxygen ports.
+(3) The tourist strolled the ambulatory of the cathedral.
+(4) The relics were displayed along the gothic ambulatory.
+= 2
+~ In the given sentence and options 1, 3 and 4, an ambulatory is a covered walkway in a church or cloister. In option 2 the same word refers to a hospital's outpatient unit, a different meaning.
+
+Q 94 | eng | Voice & Narration
+Convert the sentence provided below from its passive voice structure to an active voice structure:
+The agreement was found to have been violated despite multiple warnings.
+(1) It was found that someone violated the agreement.
+(2) Authorities found that the agreement was being violated.
+(3) Authorities found the agreement had been violated.
+(4) It had been found that the agreement was violated.
+= 3
+~ The active form needs a doer for "found" ("Authorities found…") and keeps the earlier action as "had been violated". Options 1 and 4 are still passive in the main clause.
+
+Q 95 | eng | Error Spotting & Sentence Improvement
+Choose the most suitable option to replace the highlighted part of the sentence:
+He is sleeping when I called him.
+(1) has been sleeping
+(2) was sleeping when I called
+(3) is slept
+(4) has slept
+= 2
+~ "Called" is in the past, so the action going on at that time must be past continuous: "He was sleeping when I called him."
+
+Q 96 | eng | Error Spotting & Sentence Improvement
+Choose the most suitable option to replace the highlighted part of the sentence:
+He is one of those students who has never cheated.
+(1) have never been cheating
+(2) have never cheated
+(3) had never cheated
+(4) have ever cheated
+= 2
+~ In "one of those students who …", "who" refers to the plural "students", so the verb is plural: "who have never cheated".
+
+Q 97 | eng | Voice & Narration
+A sentence is provided in indirect speech. From the four given options, choose the one that most accurately conveys the sentence in its corresponding direct speech.
+He mentioned that his team would start the project next week.
+(1) He mentioned, "My team will start the project next week."
+(2) He mentioned, "My team is starting the project next week."
+(3) He mentioned, "My team would be starting the project next week."
+(4) He said, "The project shall be started next week."
+= 1
+~ In direct speech "would" goes back to "will" and "his team" becomes "my team": He mentioned, "My team will start the project next week."
+
+Q 98 | eng | Voice & Narration
+A sentence is provided in direct speech. From the four given options, choose the one that most accurately conveys the sentence in its corresponding indirect speech.
+She said, "I was reading a novel at that time."
+(1) She said she had been reading a novel at that time.
+(2) She said she read a novel at that time.
+(3) She said she had read a novel at that time.
+(4) She said she was reading a novel then.
+= 1
+~ With a past reporting verb, the past continuous "was reading" changes to the past perfect continuous "had been reading".
+
+Q 99 | eng | Sentence Arrangement
+Rearrange the following sentences to form a meaningful passage:
+1. The shift to renewable energy sources is essential for the future of our planet. 2. Solar and wind energy are among the most promising alternatives to fossil fuels. 3. Governments must invest in renewable energy infrastructure. 4. Energy storage solutions are critical to ensuring a stable energy supply.
+(1) 1-2-4-3
+(2) 2-3-1-4
+(3) 4-1-3-2
+(4) 3-1-2-4
+= 1
+~ 1 states the main idea, 2 names the main renewable sources, 4 adds the need for storage, and 3 ends with what governments must do: 1-2-4-3.
+
+Q 100 | eng | Sentence Arrangement
+Rearrange the following sentences in correct order to make a logical passage.
+1. Therefore, fostering creativity is vital for innovation.
+2. Creativity is often misunderstood as an innate talent.
+3. However, it is a skill that can be developed and nurtured.
+4. It involves imagination, critical thinking, and problem-solving.
+(1) 2-1-3-4
+(2) 2-4-1-3
+(3) 3-4-2-1
+(4) 2-3-4-1
+= 4
+~ 2 states the common belief, 3 corrects it with "However", 4 describes what the skill involves, and 1 concludes with "Therefore": 2-3-4-1.
