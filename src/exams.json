@@ -844,7 +844,9 @@
    "id": "nabard-grade-a",
    "cat": "bank",
    "b": "NABARD",
-   "t": "NABARD Grade A"
+   "t": "NABARD Grade A",
+   "live": "nabard-grade-a/",
+   "n": "Assistant Manager (RDBS / Rajbhasha)"
   },
   {
    "id": "lic-aao",
