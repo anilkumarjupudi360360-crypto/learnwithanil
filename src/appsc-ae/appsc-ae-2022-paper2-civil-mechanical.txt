@@ -1,0 +1,1396 @@
+# APPSC Assistant Engineers in various Engineering Sub Services (Notification 11/2021), Paper II: Civil/Mechanical (Common), CBT held 15 May 2022, Shift 2.
+# Answers: APPSC final key of 13 July 2022 (the option ticked in green in the final-key file). Explanations by Learn with Anil.
+# No question deleted.
+
+Q 1 | emc | Statics & Friction
+Of the following concepts of classical mechanics, which is NOT an independent one?
+(1) Space
+(2) Time
+(3) Mass
+(4) Force
+= 4
+~ Space, time and mass are the independent basic concepts of Newtonian mechanics. Force is defined through them (F = ma), so it is not independent.
+
+Q 2 | emc | Statics & Friction
+If the line of action of all the forces in the system lies on the same plane, then it is called a ______.
+(1) coplanar force system
+(2) non-coplanar force system
+(3) concurrent force system
+(4) parallel force system
+= 1
+~ When all the lines of action lie in one plane the system is coplanar. In a concurrent system they meet at one point.
+
+Q 3 | emc | Statics & Friction
+The system of forces represented in the following figure is the ______.
+! img/ae22b-q3.png
+(1) coplanar concurrent force system
+(2) non-coplanar concurrent force system
+(3) coplanar non-concurrent force system
+(4) non-coplanar non-concurrent force system
+= 2
+~ All three forces meet at the same corner (concurrent) but point along three different edges of the block, so they are not in one plane.
+
+Q 4 | emc | Dynamics
+A planet, having mass and radius half of that of earth, will have a value of acceleration due to gravity ______ that on earth (assume that constant of gravitation is the same for both the planets).
+(1) half of
+(2) the same as
+(3) double
+(4) four times
+= 3
+~ g = GM/R². With M/2 and R/2, g' = G(M/2)/(R/2)² = 2g, so it is double.
+
+Q 5 | emc | Statics & Friction
+The resultant of any two ______ forces may be found by the Parallelogram Law.
+(1) collinear concurrent
+(2) non-collinear concurrent
+(3) collinear non-concurrent
+(4) non-collinear non-concurrent
+= 2
+~ The parallelogram law needs two forces acting at one point (concurrent) along different lines (non-collinear), so that they form two sides of a parallelogram.
+
+Q 6 | emc | Statics & Friction
+The system of forces represented in the following figure is the ______.
+! img/ae22b-q6.png
+(1) coplanar unlike parallel force system
+(2) non-coplanar unlike parallel force system
+(3) coplanar non-concurrent and non-parallel force system
+(4) non-coplanar non-concurrent and non-parallel force system
+= 4
+~ The forces act on different faces of the block, in different directions and without meeting at a point, so the system is neither coplanar, concurrent nor parallel.
+
+Q 7 | emc | Statics & Friction
+A block rests on a horizontal frictional surface. Of the conditions given in the options, in which case can the equation F = μsN be applied (where F is the frictional force, μs is the coefficient of static friction and N is the normal reaction)?
+(1) The forces applied to the block do not tend to move it along the surface of contact.
+(2) The applied forces tend to move the block along the surface of contact, but are not large enough to set it in motion.
+(3) The applied forces are such that the block is just about to slide.
+(4) The block is sliding under the action of the applied forces.
+= 3
+~ F = μsN gives the limiting friction, which acts only when the block is just about to slide. Before that friction equals the applied force, and after that μk applies.
+
+Q 8 | emc | Centroid & Moment of Inertia
+Based on the two statements given below, choose the correct answer.
+Statement A: A point where the whole weight of the body is assumed to act is called the centre of gravity.
+Statement B: For a non-homogeneous plate, the coordinates for the centre of gravity and the centroid of the area are the same.
+(1) Both statements A and B are correct.
+(2) Both statements A and B are incorrect.
+(3) Statement A is correct, but statement B is incorrect.
+(4) Statement A is incorrect, but statement B is correct.
+= 3
+~ The centre of gravity is where the whole weight acts, so A is correct. For a non-homogeneous plate the density varies, so the centre of gravity and the centroid of the area differ, and B is wrong.
+
+Q 9 | tom | Cams, Belts & Brakes
+A shaft runs at 80 rpm and drives another shaft at 150 rpm through belt drive. If the diameter of the driving pully is 600 mm, the diameter of the driven pulley is (neglect the belt thickness):
+(1) 320 mm
+(2) 520 mm
+(3) 850 mm
+(4) 1125 mm
+= 1
+~ Without slip, N₁d₁ = N₂d₂, so d₂ = 80 × 600/150 = 320 mm.
+
+Q 10 | emc | Centroid & Moment of Inertia
+The coordinates of the centre of gravity (x, y) of the semi-elliptical area shown in the given figure, with respect to the origin O, are:
+! img/ae22b-q10.png
+(1) (0, 4a/3π)
+(2) (0, 4b/3π)
+(3) (4a/3π, 4b/3π)
+(4) (4b/3π, 4a/3π)
+= 2
+~ By symmetry x = 0. For a semi-ellipse of height b, y = 4b/3π (for a semicircle, 4r/3π).
+
+Q 11 | flm | Fluid Properties & Statics
+A schematic diagram of a hydraulic braking system is shown in the following figure. If the driver applies a force of 100 N, the force F available at the brakes is (take specific gravity of the fluid to be 0.8 and units of length as mm):
+! img/ae22b-q11.png
+(1) 1.67 kN
+(2) 2.5 kN
+(3) 2.75 kN
+(4) 3.75 kN
+= 4
+~ Lever: force on the small piston = 100 × 150/100 = 150 N. By Pascal's law F = 150 × (200/40)² = 150 × 25 = 3750 N = 3.75 kN. The specific gravity is not needed.
+
+Q 12 | flm | Fluid Properties & Statics
+A hydraulic lift is used to lift a weight, as shown in the following figure. The diameter of the piston (D₂) on which the weight is to be placed is:
+! img/ae22b-q12.png
+(1) 0.1 m
+(2) 1 m
+(3) 1 mm
+(4) 1 cm
+= 2
+~ Equal pressure: 25/D₁² = 2500/D₂², so D₂ = D₁√100 = 10 × 10 cm = 1 m.
+
+Q 13 | emc | Statics & Friction
+The efficiency, η, of the Screw Jack is given by (where α is the helix angle and φ is the angle of friction):
+(1) η = tan α / tan(α + φ)
+(2) η = tan α / tan(α − φ)
+(3) η = tan(α + φ) / tan α
+(4) η = tan(α − φ) / tan α
+= 1
+~ Ideal effort = W tan α and actual effort = W tan(α + φ), so η = tan α/tan(α + φ).
+
+Q 14 | som | Stress, Strain & Elastic Constants
+When one object presses against another, the stresses developed at the contact surface is referred to as:
+(1) bearing stress
+(2) tensile stress
+(3) normal stress
+(4) shear stress
+= 1
+~ Stress at the contact surface between two bodies pressed together is bearing stress.
+
+Q 15 | som | Stress, Strain & Elastic Constants
+The Stress (σ) – Strain (ϵ) diagram for a Linear-Elastic material is:
+! img/ae22b-q15.png
+(1) Diagram (1)
+(2) Diagram (2)
+(3) Diagram (3)
+(4) Diagram (4)
+= 1
+~ A linear-elastic material follows Hooke's law, so the diagram is only a straight line through the origin.
+
+Q 16 | som | Stress, Strain & Elastic Constants
+The relationship between the Engineering Strain (e) and the True Strain (ε), for materials with no changes in volume during deformation, is (where ln represents natural log):
+(1) ε = ln(e + 1)
+(2) ε = ln(e − 1)
+(3) e = ln(ε + 1)
+(4) e = ln(ε − 1)
+= 1
+~ True strain ε = ∫dL/L = ln(L/L₀) = ln(1 + e).
+
+Q 17 | som | Stress, Strain & Elastic Constants
+The relationship between the Engineering Stress (s) and the True Stress (σ), for materials with no changes in volume during deformation, is (where e is the Engineering Strain and ε is the True Strain):
+(1) σ = s(e + 1)
+(2) σ = s(e – 1)
+(3) s= σ(ε + 1)
+(4) s= σ(ε – 1)
+= 1
+~ With constant volume AL = A₀L₀, so σ = P/A = (P/A₀)(L/L₀) = s(1 + e).
+
+Q 18 | som | Stress, Strain & Elastic Constants
+The relationship between Young's modulus of rigidity (E), bulk modulus of elasticity (K) and modulus of rigidity (G) is:
+(1) E = 9GK/(3K + G)
+(2) E = (3K + G)/9GK
+(3) E = 3GK/(3K + 2G)
+(4) E = (3K + 2G)/3GK
+= 1
+~ E = 2G(1 + μ) and E = 3K(1 − 2μ). Eliminating μ gives E = 9KG/(3K + G).
+
+Q 19 | som | Stress, Strain & Elastic Constants
+The relationship between Poisson's ratio (γ), bulk modulus of elasticity (K) and modulus of rigidity (G) is:
+(1) γ = 2(G − 3K)/(3K + 2G)
+(2) γ = (3K − 2G)/2(G + 3K)
+(3) γ = 2(G + 3K)/(3K − 2G)
+(4) γ = (3K + 2G)/2(G − 3K)
+= 2
+~ Equating 2G(1 + γ) = 3K(1 − 2γ) gives γ = (3K − 2G)/(2G + 6K) = (3K − 2G)/[2(G + 3K)].
+
+Q 20 | som | Stress, Strain & Elastic Constants
+A rod is 2 m long at a temperature of 10 °C. The temperature of it is raised to 80 °C. If the expansion due to temperature rise is prevented, the stress developed in the rod is (take Young's modulus of rigidity, E, = 1.0 × 10⁵ MN/m² and coefficient of thermal expansion, α, = 0.000012 per °C):
+(1) 64 N/mm²
+(2) 64 kN/mm²
+(3) 84 N/mm²
+(4) 84 kN/mm²
+= 3
+~ σ = EαΔT = 1.0 × 10⁵ × 0.000012 × 70 = 84 MN/m² = 84 N/mm². The length is not needed.
+
+Q 21 | mds | Joints, Shafts & Keys
+The cylindrical portion of the rivet is called the ______ and the lower portion is known as the ______.
+(1) shank; tail
+(2) head; tail
+(3) body; base
+(4) head; base
+= 1
+~ A rivet has a head, a cylindrical body called the shank, and a lower part called the tail, which is hammered to form the second head.
+
+Q 22 | mds | Joints, Shafts & Keys
+A riveted joint formed between two plates, when they are brought face to face such that an overlap exists, is called a ______.
+(1) lap joint
+(2) butt joint
+(3) tee joint
+(4) edge joint
+= 1
+~ When one plate overlaps the other and the two are riveted together, it is a lap joint. In a butt joint the plates meet edge to edge with cover plates.
+
+Q 23 | mds | Joints, Shafts & Keys
+Which riveted joint has the highest efficiency, which is expressed in percentile of the commercial boiler joint?
+(1) Double riveted lap joint
+(2) Triple riveted lap joint
+(3) Double riveted butt joint
+(4) Triple riveted butt joint
+= 4
+~ A triple riveted butt joint with double cover plates loses the least plate strength and puts rivets in double shear, so it has the highest efficiency, about 80-90%.
+
+Q 24 | mds | Joints, Shafts & Keys
+The distance between the ______ of the rivet hole and the ______ of the plate is known as the marginal pitch.
+(1) centre; nearest edge
+(2) centre; farthest edge
+(3) edge; centre
+(4) edge; nearest edge
+= 1
+~ Margin (marginal pitch) is the distance from the centre of the rivet hole to the nearest edge of the plate, usually 1.5d.
+
+Q 25 | mds | Joints, Shafts & Keys
+The basic symbol used for the single V-butt weld joint is:
+! img/ae22b-q25.png
+(1) Symbol (1)
+(2) Symbol (2)
+(3) Symbol (3)
+(4) Symbol (4)
+= 3
+~ A single V-butt weld is shown by a V under the arc in the picture, symbol (3). Symbol (1) is the fillet weld.
+
+Q 26 | mds | Joints, Shafts & Keys
+A plate, 100 mm wide and 10 mm thick, is to be welded to another plate by means of double parallel fillets. The plates are subjected to a static load of 80 kN. The length of weld (neglecting allowance), if the permissible shear stress in the weld does not exceed 55 MPa, is:
+(1) 103 cm
+(2) 103 mm
+(3) 115.5 mm
+(4) 115.5 cm
+= 2
+~ For double parallel fillets P = 1.414·s·l·τ, so l = 80,000/(1.414 × 10 × 55) ≈ 103 mm.
+
+Q 27 | mds | Joints, Shafts & Keys
+Two plates, 200 mm wide and 10 mm thick, are to be welded by means of transverse welds at the ends. If the plates are subjected to a load of 70 kN, the size of the weld (neglecting allowance), assuming the allowable tensile stress of 70 MPa, is:
+(1) 141.42 mm
+(2) 141.42 cm
+(3) 153.92 mm
+(4) 153.92 cm
+= 1
+~ APPSC's answer follows l = P/(0.707·s·σ) = 70,000/(0.707 × 10 × 70) = 141.4 mm, which is the length of a single transverse weld. (The wording asks for the size; with welds at both ends the length needed would be half of this.)
+
+Q 28 | som | Shear Force & Bending Moment
+Uniformly varying load on a beam is also known as:
+(1) concentrated load
+(2) sinusoidal load
+(3) triangular load
+(4) unequal load
+= 3
+~ A load that varies uniformly from zero to a maximum has a triangular load diagram, so it is also called a triangular load.
+
+Q 29 | som | Shear Force & Bending Moment
+Which of the following is the overhanging beam?
+! img/ae22b-q29.png
+(1) Beam (1)
+(2) Beam (2)
+(3) Beam (3)
+(4) Beam (4)
+= 2
+~ In beam (2) the beam projects beyond one support, which makes it an overhanging beam. Beam (1) is simply supported, (3) is fixed and (4) is continuous.
+
+Q 30 | som | Shear Force & Bending Moment
+In a loaded beam, the point where the bending moment is zero is known as:
+(1) the contraflexure point
+(2) the zero point
+(3) the bottom point
+(4) the Unwin point
+= 1
+~ At a point of contraflexure the bending moment is zero and changes sign.
+
+Q 31 | som | Shear Force & Bending Moment
+A cantilever beam AB carries loading as shown in the following figure. Which of the following is the SFD for the beam?
+! img/ae22b-q31.png
+(1) Diagram (1)
+(2) Diagram (2)
+(3) Diagram (3)
+(4) Diagram (4)
+= 1
+~ The point load at B gives a constant shear force between A and B. The moment at the free end causes no shear force, so the diagram is zero from B to the free end.
+
+Q 32 | som | Shear Force & Bending Moment
+A simply supported beam has span L as shown in the following figure. Point C is the centre of the beam. It is subjected to UDL, w/unit length, in the portion A to C. Which of the following is the SFD for the beam?
+! img/ae22b-q32.png
+(1) Diagram (1)
+(2) Diagram (2)
+(3) Diagram (3)
+(4) Diagram (4)
+= 3
+~ RA = 3wL/8. The shear force falls uniformly from 3wL/8 and is zero at x = 3L/8, then stays constant at −wL/8 in the unloaded half.
+
+Q 33 | som | Shear Force & Bending Moment
+A cantilever beam is loaded as shown in the following figure. What is the shape of the bending moment diagram for portion AB?
+! img/ae22b-q33.png
+(1) Parabolic
+(2) Linearly varying with maximum bending moment at B
+(3) Constant bending moment from A to B
+(4) Linearly varying with maximum bending moment at A
+= 4
+~ The whole load is beyond B, so in AB the moment increases uniformly with distance from the load. It is linear and maximum at the fixed end A.
+
+Q 34 | som | Shear Force & Bending Moment
+For the simply supported beam shown in the following figure, at what distance from the support A is the shear force zero?
+! img/ae22b-q34.png
+(1) L/4
+(2) L/3
+(3) L/2
+(4) L/√3
+= 4
+~ RA = wL/6. Shear force = wL/6 − wx²/(2L) = 0 gives x = L/√3.
+
+Q 35 | som | Bending & Shear Stresses
+Which of the following statements is NOT true about pure bending in beams?
+(1) Inner edge of cross-section of the beam undergoes compression.
+(2) Outer edge of cross-section of the beam undergoes tension.
+(3) Internal stresses are present along the length of the beam.
+(4) Shear stress is present in the beam.
+= 4
+~ In pure bending the bending moment is constant, so the shear force and the shear stress are zero.
+
+Q 36 | som | Bending & Shear Stresses
+Which of the following is NOT an assumption used in the Theory of Simple Bending?
+(1) The material is homogeneous and isotropic.
+(2) Transverse planes remain plane after bending.
+(3) Initially the beam is straight.
+(4) The radius of curvature is small compared with the dimensions of the cross-section.
+= 4
+~ Simple bending theory assumes the radius of curvature is large compared with the dimensions of the cross-section, so option (4) is not an assumption.
+
+Q 37 | som | Bending & Shear Stresses
+The longitudinal stress (σ) for the section of beam (N-N) shown in the following figure, subjected to simple bending having moment M, is given by the formula (where E = Young's modulus of rigidity, I = second moment of area):
+! img/ae22b-q37.png
+(1) σ = (M/I)y
+(2) σ = (I/M)y
+(3) σ = y/MI
+(4) σ = MI/y
+= 1
+~ From the flexure formula M/I = σ/y = E/R, σ = (M/I)y.
+
+Q 38 | som | Bending & Shear Stresses
+Section modulus (Z) of a beam in simple bending is (where M = bending moment, I = second moment of area, σ = longitudinal stress):
+(1) Z = M/σ
+(2) Z = σ/M
+(3) Z = M/I
+(4) Z = I/M
+= 1
+~ Z = I/y, and since σ = M/Z, Z = M/σ.
+
+Q 39 | som | Shear Force & Bending Moment
+A 200-mm-wide, 300-mm-deep and 4-m-long simply supported beam is shown in the following figure. The bending moment at the point C which is 60 mm below the top surface and 1.2 m from the left support is:
+! img/ae22b-q39.png
+(1) 236 kN.m
+(2) 336 kN.m
+(3) 527 kN.m
+(4) 627 kN.m
+= 2
+~ RA = 200 × 4/2 = 400 kN. M at 1.2 m = 400 × 1.2 − 200 × 1.2²/2 = 480 − 144 = 336 kN·m. The depth of the point does not matter.
+
+Q 40 | som | Bending & Shear Stresses
+A 120-mm-wide and 10-mm-thick steel plate is bent into circular arc of 8-m radius. The maximum value of stress produced is (take Young's Modulus of Rigidity, E, = 200 GPa):
+(1) 12.5 Mpa
+(2) 25 Mpa
+(3) 125 Mpa
+(4) 250 MPa
+= 3
+~ σ = Ey/R = 200 × 10³ × 5/8000 = 125 MPa, with y = half the thickness = 5 mm.
+
+Q 41 | som | Shear Force & Bending Moment
+The variation of bending moment due a point load on a simply supported beam is governed by the ______.
+(1) Cubic Law
+(2) Parabolic Law
+(3) Linear Law
+(4) Quartic Law
+= 3
+~ M = R·x on each side of a point load, a straight-line (linear) variation.
+
+Q 42 | som | Shear Force & Bending Moment
+The variation of bending moment between two sections of a beam is equal to:
+(1) the area under the shear force diagram
+(2) the difference of shear force between the two sections
+(3) the area under the bending moment diagram
+(4) the difference of bending moment between the two sections
+= 1
+~ Since dM/dx = V, the change in bending moment between two sections equals the area of the shear force diagram between them.
+
+Q 43 | som | Shear Force & Bending Moment
+Variation in bending moment in a cantilever beam, carrying a load, the intensity of which varies uniformly from zero at the free end to w per unit run at the fixed end, is governed by the ______.
+(1) Cubic Law
+(2) Parabolic Law
+(3) Linear Law
+(4) Quartic Law
+= 1
+~ Load varies as x, shear force as x² and bending moment as x³, so it follows the cubic law.
+
+Q 44 | som | Shear Force & Bending Moment
+Variation in shear force in a cantilever beam, carrying a load, the intensity of which varies uniformly from zero at the free end to w per unit run at the fixed end, is governed by the ______.
+(1) Cubic Law
+(2) Parabolic Law
+(3) Linear Law
+(4) Quartic Law
+= 2
+~ Shear force is the integral of a linearly varying load, so it varies as x², the parabolic law.
+
+Q 45 | som | Shear Force & Bending Moment
+Variation in shear force in a cantilever beam (length = ℓ), carrying a load, the intensity of which varies uniformly from zero at the fixed end to w per unit run at the free end, is (x is distance from free end):
+(1) w(x² − x²/2ℓ)
+(2) w(x − x²/2ℓ)
+(3) w(x² − x/2ℓ)
+(4) w(x² − x³/2ℓ)
+= 2
+~ At x from the free end the load intensity is w(1 − x/ℓ). Integrating, V = w(x − x²/2ℓ).
+
+Q 46 | som | Shear Force & Bending Moment
+A simply supported beam (length = ℓ) has a distributed load of intensity varying with zero at each end to w per unit run at midspan. The variation in shear force will be:
+(1) w(ℓ/8 − 2x²/ℓ)
+(2) w(ℓ/8 − 4x²/ℓ)
+(3) w(ℓ/4 − x²/ℓ)
+(4) w(ℓ/4 − 2x²/ℓ)
+= 3
+~ Total load = wℓ/2, so each reaction is wℓ/4. The load up to x is wx²/ℓ, so V = w(ℓ/4 − x²/ℓ) for the left half.
+
+Q 47 | som | Shear Force & Bending Moment
+A simply supported beam (length = ℓ), has a distributed load of intensity varying with zero at each end to w per unit run at midspan. The variation in bending moment will be (x is distance from left end):
+(1) w(ℓ/4 − x²/3ℓ)x
+(2) w(3ℓ/4 − x²/ℓ)x
+(3) w(3ℓ/4 − x³/3ℓ)x
+(4) w(ℓ/4 − x³/3ℓ)x
+= 1
+~ M = (wℓ/4)x − (wx²/ℓ)(x/3) = w(ℓ/4 − x²/3ℓ)x, for x up to mid-span.
+
+Q 48 | sta | Trusses, Arches & Cables
+In an analysis of plane frame structure, members are assumed to be joined together with:
+(1) riveted joints
+(2) welded joints
+(3) rigid joints
+(4) pin joints
+= 4
+~ In the ideal truss analysis, members are taken as joined by frictionless pins, so they carry only axial force.
+
+Q 49 | sta | Trusses, Arches & Cables
+Which of the is the Pratt type truss?
+! img/ae22b-q49.png
+(1) Truss (1)
+(2) Truss (2)
+(3) Truss (3)
+(4) Truss (4)
+= 1
+~ In a Pratt truss the verticals are in compression and the diagonals slope down towards the centre of the span, as in truss (1).
+
+Q 50 | sta | Trusses, Arches & Cables
+Which of the following is a deficiency frame?
+! img/ae22b-q50.png
+(1) Frame (1)
+(2) Frame (2)
+(3) Frame (3)
+(4) Frame (4)
+= 2
+~ A perfect frame has m = 2j − 3. Frame (2) has 4 joints and needs 5 members but has only 4, so it is deficient.
+
+Q 51 | sta | Trusses, Arches & Cables
+The method of joints is preferred in the analysis of plane frames if forces are required to be determined in:
+(1) one member only
+(2) two members only
+(3) a few members
+(4) in all the members
+= 4
+~ The method of joints goes from joint to joint, so it suits finding the forces in all members. For a few members the method of sections is quicker.
+
+Q 52 | sta | Trusses, Arches & Cables
+The force in member AD of the truss shown in the following figure is (take D and E as the mid-points of AC and BC, respectively):
+! img/ae22b-q52.png
+(1) 120 kN
+(2) –120 kN
+(3) 80 KN
+(4) –80 kN
+= 4
+~ Total load 100 kN, so RA = 50 kN. At joint A: 50 − 10 + FAD sin 30° = 0, so FAD = −80 kN, that is 80 kN compression.
+
+Q 53 | sta | Trusses, Arches & Cables
+To determine the force in members FH, GH and GI of the truss shown in the following figure, using the method of sections, the correct way to draw the section will be:
+! img/ae22b-q53.png
+(1) Section (1)
+(2) Section (2)
+(3) Section (3)
+(4) Section (4)
+= 1
+~ The section must cut the three members FH, GH and GI together, as in section (1). Then one moment equation gives each force.
+
+Q 54 | som | Torsion, Springs & Cylinders
+The variation of shear stress in a circular shaft, subjected to torsion, with radial distance is:
+(1) linear
+(2) parabolic
+(3) hyperbolic
+(4) quartic
+= 1
+~ τ = T·r/J, so shear stress is zero at the centre and increases linearly to the surface.
+
+Q 55 | som | Torsion, Springs & Cylinders
+The relation governing the torsional torque in circular shafts is (where T = Torque, τ = shear stress, r = radial distance, ℓ = length of shaft, J = polar moment of inertia, G = modulus of rigidity, θ = angle of twist):
+(1) T/r = τ/ℓ = Gθ/J
+(2) T/J = τ/r = Gθ/ℓ
+(3) T/J = τ/ℓ = Gθ/r
+(4) T/ℓ = τ/r = Gθ/J
+= 2
+~ The torsion equation is T/J = τ/r = Gθ/ℓ.
+
+Q 56 | som | Torsion, Springs & Cylinders
+The angle of twist of a circular shaft is given by (where T = Torque, ℓ = length of shaft, J = polar moment of inertia, G = modulus of rigidity):
+(1) GJ/Tℓ
+(2) Tℓ/GJ
+(3) TJ/Gℓ
+(4) TG/Jℓ
+= 2
+~ From T/J = Gθ/ℓ, θ = Tℓ/(GJ).
+
+Q 57 | som | Torsion, Springs & Cylinders
+The maximum shear stress of a solid shaft is given by (where T = Torque, d = shaft diameter):
+(1) 16T/πd
+(2) 16T/πd²
+(3) 16T/πd³
+(4) 16T/πd⁴
+= 3
+~ τ = T(d/2)/(πd⁴/32) = 16T/(πd³).
+
+Q 58 | som | Torsion, Springs & Cylinders
+The maximum shear stress in a hollow shaft subjected to a torsional moment ______.
+(1) is at the middle of thickness
+(2) is at the at the inner surface of the shaft
+(3) is at the at the outer surface of the shaft
+(4) can be anywhere on the shaft
+= 3
+~ Shear stress is proportional to the radius, so it is maximum at the outer surface.
+
+Q 59 | som | Torsion, Springs & Cylinders
+The ratio of the maximum stress of a hollow shaft to that of a solid shaft, subjected to torsion, if both are of the same material and of the same outer diameters, is (k is the ratio of the inner diameter to the outer diameter of the hollow shaft):
+(1) 1/(1 − k⁴)
+(2) (1 − k⁴)
+(3) 1/(1 − k³)
+(4) (1 − k³)
+= 1
+~ τ hollow = 16T/[πD³(1 − k⁴)] and τ solid = 16T/(πD³), so the ratio is 1/(1 − k⁴).
+
+Q 60 | som | Torsion, Springs & Cylinders
+The torsional stiffness is given by (ℓ = length of shaft, J = polar moment of inertia, G = modulus of rigidity):
+(1) JG/ℓ
+(2) J/Gℓ
+(3) G/Jℓ
+(4) ℓ/JG
+= 1
+~ Torsional stiffness is the torque per unit angle of twist, T/θ = GJ/ℓ.
+
+Q 61 | som | Torsion, Springs & Cylinders
+A cylinder-shell may be termed as thin if the ratio of thickness of the wall to the diameter of the shell is less than:
+(1) 1: 5
+(2) 1: 10
+(3) 1: 15
+(4) 1: 20
+= 3
+~ APPSC's key takes the limit as 1 : 15. (Many textbooks use 1/20 and some 1/10, so go by the options given.)
+
+Q 62 | som | Torsion, Springs & Cylinders
+The circumferential stresses in thin cylinders are also known as:
+(1) hoop stresses
+(2) radial stresses
+(3) tangential stresses
+(4) longitudinal stresses
+= 1
+~ The circumferential stress pd/2t, which acts like the tension in a hoop around a barrel, is called hoop stress.
+
+Q 63 | som | Torsion, Springs & Cylinders
+Longitudinal stresses in the body of a thin cylinder (with uniform thickness) having spherical ends are ______ hoop stresses.
+(1) half of
+(2) the same as
+(3) double of
+(4) triple of
+= 1
+~ Longitudinal stress = pd/4t and hoop stress = pd/2t, so it is half.
+
+Q 64 | som | Torsion, Springs & Cylinders
+Hoop strain in the body of a thin cylinder (with uniform thickness 't') having spherical ends is (d = internal diameter, p = internal pressure, E = Young's modulus, v = Poisson's ratio):
+(1) (pd/2tE)(2 − ν)
+(2) (pd/4tE)(2 − ν)
+(3) (pd/4tE)(4 − ν)
+(4) (pd/2tE)(4 − ν)
+= 2
+~ Hoop strain = (σh − νσl)/E = (pd/4tE)(2 − ν).
+
+Q 65 | som | Torsion, Springs & Cylinders
+The ratio of hoop stress to hoop strain in the hemispherical portion of a thin cylinder (with uniform thickness 't') is (E = Young's modulus, ν = Poisson's ratio):
+(1) E/(1 − ν)
+(2) E/(2 − ν)
+(3) 2E/(1 − ν)
+(4) 2E/(2 − ν)
+= 1
+~ In a sphere the stresses in both directions are equal, so strain = σ(1 − ν)/E and σ/strain = E/(1 − ν).
+
+Q 66 | som | Torsion, Springs & Cylinders
+Neglecting the effect of internal pressure, the volumetric strain of a thin cylinder is (σ = hoop stress, E = Young's modulus, ν = Poisson's ratio):
+(1) (σ/E)(2.5 − 2ν)
+(2) (σ/E)(2.5 − ν)
+(3) (σ/E)(1.5 − 2ν)
+(4) (σ/E)(1.5 − ν)
+= 1
+~ εv = 2εh + εl = (σ/E)[2(1 − ν/2) + (1/2 − ν)] = (σ/E)(2.5 − 2ν).
+
+Q 67 | som | Columns & Struts
+If the load on a column is increased to a value that on its removal the deflection remains and the column doesn't return to its original position, the load is known as:
+(1) critical load
+(2) ultimate load
+(3) yield load
+(4) breaking load
+= 1
+~ The load at which the column just stays in the bent shape after a small disturbance is the critical (crippling) load.
+
+Q 68 | som | Columns & Struts
+The ratio of the equivalent length of a column fixed at one end with the other free to that of a column with both ends hinged is (consider the lengths of the two columns to be the same):
+(1) 1: 1
+(2) 2: 1
+(3) 3: 1
+(4) 1: 2
+= 2
+~ Fixed-free: Le = 2L. Both ends hinged: Le = L. The ratio is 2 : 1.
+
+Q 69 | som | Columns & Struts
+Euler's Crippling Load for a column with both ends fixed is ______ that for a column fixed at one end with the other end hinged.
+(1) the same as
+(2) half of
+(3) double of
+(4) triple of
+= 3
+~ Both ends fixed: 4π²EI/L². One end fixed, other hinged: 2π²EI/L². So it is double.
+
+Q 70 | som | Columns & Struts
+Perry's approximate formula is (where σmax = maximum compressive stress, σ₀ = P/A, σe = Pe/A, e = eccentricity, yc = distance of the extreme compressive fibre from the neutral axis, k = radius of gyration, P = Rankine's crippling load, Pe = Euler's crippling load, A = area):
+(1) (σmax/σ₀ − 1)(1 − σ₀/σe) = (1.2e)yc/k²
+(2) (1 − σmax/σ₀)(1 − σ₀/σe) = (1.2e)yc/k²
+(3) (σmax/σ₀ − 1)(σ₀/σe − 1) = (1.2e)yc/k²
+(4) (σmax/σ₀ + 1)(1 + σ₀/σe) = (1.2e)yc/k²
+= 1
+~ Perry's approximation replaces the secant term by 1.2/(1 − σ₀/σe), which gives (σmax/σ₀ − 1)(1 − σ₀/σe) = 1.2e·yc/k².
+
+Q 71 | som | Columns & Struts
+In a column, what is the relationship between the slenderness ratio and the critical stress?
+(1) Slenderness ratio increases with the increase in critical stress.
+(2) Slenderness ratio decreases with the increase in critical stress.
+(3) Slenderness ratio remains constant with the increase in critical stress.
+(4) Slenderness ratio first increases and after a maximum value, starts to decrease, with the increase in critical stress.
+= 2
+~ σcr = π²E/(Le/k)², so a higher critical stress goes with a lower slenderness ratio.
+
+Q 72 | som | Columns & Struts
+Secant formula is applicable for:
+(1) short columns under axial loading
+(2) long columns under axial loading
+(3) short columns under eccentric loading
+(4) long columns under eccentric loading
+= 4
+~ The secant formula gives the maximum stress in a long column with an eccentric load.
+
+Q 73 | flm | Fluid Properties & Statics
+On application of shear stress, the fluid will:
+(1) start to flow
+(2) not flow
+(3) flow or not depending on the value of the shear stress
+(4) flow or not depending on other factors apart from the shear stress
+= 1
+~ A fluid cannot resist shear stress while at rest, so it starts to flow however small the stress is.
+
+Q 74 | flm | Fluid Properties & Statics
+______ is the ratio of dynamic viscosity to kinematic viscosity.
+(1) Density
+(2) Virtual viscosity
+(3) Specific weight
+(4) Specific volume
+= 1
+~ ν = μ/ρ, so μ/ν = ρ, the density.
+
+Q 75 | flm | Fluid Properties & Statics
+The dimensions of specific weight are same as that of:
+(1) pressure
+(2) force/volume
+(3) work/volume
+(4) density
+= 2
+~ Specific weight is weight per unit volume, so its dimensions are force/volume.
+
+Q 76 | flm | Fluid Properties & Statics
+Which of the following statements is correct about the density of water?
+(1) Density of water increases with temperature.
+(2) Density of water decreases with temperature.
+(3) Density of water is maximum at 4 °C.
+(4) Density of water is maximum at 0 °C.
+= 3
+~ Water has its maximum density, 1000 kg/m³, at 4 °C and is lighter both above and below this.
+
+Q 77 | flm | Fluid Properties & Statics
+In the graph of shearing stress vs. rate of shearing strain, which of the following lines represent shear thinning fluid?
+! img/ae22b-q77.png
+(1) 1
+(2) 2
+(3) 3
+(4) 4
+= 2
+~ In a shear thinning fluid the slope (apparent viscosity) falls as the shear rate rises: curve 2. Line 3 is Newtonian, 4 is shear thickening and 1 is a Bingham plastic.
+
+Q 78 | flm | Fluid Properties & Statics
+If the specific gravity of a fluid is 1.26, its specific weight will be (take density of water = 1000 kg/m³ and acceleration due to gravity = 10 m/s²):
+(1) 12.6 N/m³
+(2) 12.6 kN/m³
+(3) 1.26 N/m³
+(4) 1.26 kN/m³
+= 2
+~ Specific weight = 1.26 × 1000 × 10 = 12,600 N/m³ = 12.6 kN/m³.
+
+Q 79 | flm | Fluid Properties & Statics
+For liquids or gases at rest, the pressure gradient in the vertical direction at any point in a fluid depends only on the ______ of the fluid at that point.
+(1) viscosity
+(2) specific weight
+(3) temperature
+(4) thermal conductivity
+= 2
+~ dp/dz = −γ, so the vertical pressure gradient depends only on the specific weight.
+
+Q 80 | flm | Fluid Properties & Statics
+Which of the following statements is NOT correct about gauge pressure?
+(1) It can be more than absolute pressure.
+(2) For a pressure value more than atmospheric pressure, gauge pressure will be positive.
+(3) It can have negative values.
+(4) For a pressure value less than atmospheric pressure, gauge pressure will be negative.
+= 1
+~ Gauge pressure = absolute − atmospheric, so it can never be more than the absolute pressure.
+
+Q 81 | flm | Fluid Properties & Statics
+The variation of atmospheric pressure with altitude is given by (where Pa and Ta are the pressure and temperature at sea level, β is the lapse rate, g is the acceleration due to gravity and R is gas constant):
+(1) p = pa(1 − βz/Ta)^(g/Rβ)
+(2) p = pa(1 − βz/Ta)^(Rβ/g)
+(3) p = pa(βz/Ta − 1)^(g/Rβ)
+(4) p = pa(βz/Ta − 1)^(Rβ/g)
+= 1
+~ With T = Ta − βz, integrating dp/p = −g dz/(RT) gives p = pa(1 − βz/Ta)^(g/Rβ).
+
+Q 82 | flm | Fluid Properties & Statics
+Any two points at ______ elevation in a continuous mass of the same static fluid will be at ______ pressure(s).
+(1) the same; the same
+(2) the same; different
+(3) different; the same
+(4) the same; absolute
+= 1
+~ In a continuous static fluid, points at the same level are at the same pressure.
+
+Q 83 | flm | Fluid Properties & Statics
+With reference to the given figure, if p represents pressure, which of the following is correct?
+! img/ae22b-q83.png
+(1) pA = p₁
+(2) pA = p₁ - pB
+(3) pA < p₁
+(4) pA > p₁
+= 1
+~ p₁ is at the same level as A and is connected through the same static fluids (the SG 0.8 fluid rises and falls by the same 4 m), so pA = p₁.
+
+Q 84 | flm | Fluid Properties & Statics
+Water flows upward in a pipe slanted at 30°, as shown in the given figure. If the mercury manometer reads h = 12 cm, the pressure difference between points (1) and (2) in the pipe is (take specific weights of water as 9790 N/m³ and of mercury as 133100 N/m³):
+! img/ae22b-q84.png
+(1) 2.4 kPa
+(2) 16.0 kPa
+(3) 26.1 kPa
+(4) 34.4 kPa
+= 3
+~ Rise = 2 tan 30° = 1.155 m. p₁ − p₂ = 9790 × 1.155 + (133100 − 9790) × 0.12 = 11,305 + 14,797 = 26,100 Pa = 26.1 kPa.
+
+Q 85 | flm | Fluid Properties & Statics
+For the stationary fluid shown in the following figure, if the pressure at point B is 20 kPa greater than that at point A, the specific weight of the manometer fluid is (take specific weight of water as 9810 N/m³ and acceleration due to gravity as 9.81 m/s²):
+! img/ae22b-q85.png
+(1) 7.1 kN/m³
+(2) 7.1 N/m³
+(3) 16.5 kN/m³
+(4) 16.5N/m³
+= 1
+~ From A to B: −1.2 × 9.81 × 2 − γ × 1 + γ × 3 + 1.5 × 9.81 × 2 = 20. So 2γ = 14.11 and γ ≈ 7.1 kN/m³.
+
+Q 86 | flm | Fluid Properties & Statics
+For the tank shown in the following figure, the resultant force due to the pressure on side wall AB will be:
+! img/ae22b-q86.png
+(1) located at the mid-point of the wall
+(2) located at the upper half of the wall
+(3) located at the lower half of the wall
+(4) located at the base of the wall (at point B)
+= 3
+~ Pressure increases with depth, so the resultant on a vertical wall acts at h/3 from the base, in the lower half.
+
+Q 87 | flm | Fluid Properties & Statics
+Based on the two statements given below, choose the correct answer.
+Statement A: The magnitude of the resultant fluid force is equal to the pressure acting at the centroid of the area multiplied by the total area.
+Statement B: The resultant fluid force, acting on a fully submerged inclined plane surface, does not pass through the centroid of the area.
+(1) Both statements A and B are correct.
+(2) Both statements A and B are incorrect.
+(3) Statement A is correct but statement B is incorrect.
+(4) Statement A is incorrect but statement B is correct.
+= 1
+~ F = pressure at the centroid × area, so A is correct. The force acts at the centre of pressure, below the centroid, so B is also correct.
+
+Q 88 | flm | Fluid Properties & Statics
+If the atmospheric pressure is neglected, the coordinates for the centre of pressure (xCP, yCP) for a fully submerged inclined plane surface is (where Ixx is the area moment of inertia of the plate area about its centroidal x axis, Ixy is the product of inertia of the plane surface, θ is the angle of inclination of the plane surface, hCG is the depth straight down from the surface to the plate centroid, A is the area of plane surface):
+(1) xCP = Ixy sin θ/(hCG A), yCP = Ixx sin θ/(hCG A)
+(2) xCP = Ixx sin θ/(hCG A), yCP = Ixy sin θ/(hCG A)
+(3) xCP = Ixy sin θ/(hCG A), yCP = Ixx cos θ/(hCG A)
+(4) xCP = Ixx cos θ/(hCG A), yCP = Ixy sin θ/(hCG A)
+= 1
+~ Measured from the centroid along the plane, yCP = Ixx sin θ/(hCG·A) and xCP = Ixy sin θ/(hCG·A) in magnitude.
+
+Q 89 | flm | Fluid Properties & Statics
+Panel ABC in the slanted side of a water tank (shown in the following figure) is an isosceles triangle with vertex at A and base BC = 2 m. The water force on the panel is (take specific weight of water as 9790 N/m³):
+! img/ae22b-q89.png
+(1) 131.0 N
+(2) 131.0 kN
+(3) 32.6 kN
+(4) 32.6 N
+= 2
+~ Slant height = √(3² + 4²) = 5 m, area = ½ × 2 × 5 = 5 m². The centroid is at 2/3 × 4 = 2.67 m depth, so F = 9790 × 2.67 × 5 ≈ 131 kN.
+
+Q 90 | flm | Fluid Properties & Statics
+A vertical lock gate is 4 m wide and separates water levels of 2 m and 3 m, respectively, as shown in the following figure. The moment about the bottom required to keep the gate stationary is (take specific weight of water as 9790 N/m³):
+! img/ae22b-q90.png
+(1) 104 kN.m
+(2) 114 kN.m
+(3) 124 kN.m
+(4) 134 kN.m
+= 3
+~ F₁ = 9790 × 1.5 × (3 × 4) = 176.2 kN acting 1 m above the base. F₂ = 9790 × 1 × (2 × 4) = 78.3 kN acting at 2/3 m. Moment = 176.2 − 52.2 = 124 kN·m.
+
+Q 91 | flm | Kinematics & Dynamics
+Flow at varying rates through a long straight pipe of uniform cross-section is a ______.
+(1) steady and uniform flow
+(2) steady and non-uniform flow
+(3) unsteady and uniform flow
+(4) unsteady and non-uniform flow
+= 3
+~ The flow rate changes with time (unsteady), but the section is constant, so the velocity is the same along the pipe (uniform).
+
+Q 92 | flm | Kinematics & Dynamics
+A ______ is a set of fluid particles that form a line at a given instant.
+(1) streamline
+(2) pathline
+(3) streakline
+(4) timeline
+= 4
+~ A timeline is the line formed by particles marked at the same instant. A streakline joins particles that passed the same point.
+
+Q 93 | flm | Kinematics & Dynamics
+Which of the following statements is NOT correct about flow streamlines?
+(1) Fluid particles accelerate normal to streamlines.
+(2) Fluid particles accelerate along streamlines.
+(3) The component of weight along a streamline does not depend on the streamline angle.
+(4) The lines that are tangent to the velocity vectors throughout the flow field are called streamlines.
+= 3
+~ The component of weight along a streamline is W sin θ, which depends on the angle of the streamline, so statement (3) is not correct.
+
+Q 94 | flm | Kinematics & Dynamics
+The Bernoulli equation can be obtained by integrating F = ma along a ______.
+(1) streamline
+(2) pathline
+(3) streakline
+(4) timeline
+= 1
+~ Integrating Newton's second law along a streamline for steady, frictionless, incompressible flow gives the Bernoulli equation.
+
+Q 95 | flm | Kinematics & Dynamics
+Which of the following assumptions for the Bernoulli equation p/ρ + V²/2 + gz = constant, is NOT correct?
+(1) Flow is steady.
+(2) Flow is incompressible.
+(3) Flow is viscous.
+(4) Flow is along single streamline.
+= 3
+~ Bernoulli's equation is for non-viscous (frictionless) flow, so 'flow is viscous' is not correct.
+
+Q 96 | flm | Kinematics & Dynamics
+The pitot formula, used for velocity measurement using pitot tube, is (where V is the flow velocity, p₀ is the stagnation pressure, ps is the static pressure and ρ is the density):
+(1) V ≈ [2(p₀ − ps)/ρ]^(1/2)
+(2) V ≈ [(p₀ − ps)/ρ]^(1/2)
+(3) V ≈ [2√(p₀ − ps)/ρ]^(1/2)
+(4) V ≈ [√(p₀ − ps)/ρ]^(1/2)
+= 1
+~ p₀ = ps + ρV²/2, so V = √[2(p₀ − ps)/ρ].
+
+Q 97 | flm | Kinematics & Dynamics
+Which of the following is NOT a constriction meter?
+(1) Thin-plate orifice
+(2) Flow nozzle
+(3) Venturi tube
+(4) Rotameter
+= 4
+~ A rotameter is a variable-area meter. Orifice, flow nozzle and venturi are constrictions with a fixed area.
+
+Q 98 | flm | Kinematics & Dynamics
+Which of the following statements is NOT true about nozzle meter discharge coefficient, Cd (Re is Reynolds number, and β is ratio of nozzle diameter to pipe diameter)?
+(1) Cd generally increases with increase in Re at constant β.
+(2) Cd generally increases with increase in β at constant Re.
+(3) Cd for nozzle meter is more than that for an orifice meter at the same β and Re.
+(4) Formation of Vena contracta does not take place.
+= 1
+~ APPSC's answer is (1). (In the standard ASME nozzle equation, Cd rises with Re at constant β and falls slightly as β rises, so by textbooks statement (2) looks like the untrue one.)
+
+Q 99 | flm | Kinematics & Dynamics
+If the actual velocity in the contracted section of a jet of liquid flowing from a 50-mm-diameter orifice is 8.91 m/s under a head of 5 m, the value of the coefficient of velocity will be (take acceleration due to gravity as 10 m/s²):
+(1) 0.891
+(2) 0.861
+(3) 0.901
+(4) 0.821
+= 1
+~ Ideal velocity = √(2 × 10 × 5) = 10 m/s, so Cv = 8.91/10 = 0.891.
+
+Q 100 | flm | Kinematics & Dynamics
+The flow velocity (V) from an orifice, attached to a tank of sufficiently large cross-sectional area, is (where ac is the area of vena contracta, a₁ is the tank area, h is the height of the fluid in the tank and g is the acceleration due to gravity):
+(1) V = √(2gh) × ac/a₁
+(2) V = √(2gh/((a₁/ac)² − 1))
+(3) V = √(2gh/(1 − (ac/a₁)²))
+(4) V = √(2gh)
+= 4
+~ For a very large tank the velocity at the water surface is nearly zero, so by Torricelli's theorem V = √(2gh).
+
+Q 101 | flm | Kinematics & Dynamics
+The actual discharge (Q) through an orifice, attached to a tank, is given by (where V is the flow velocity from the orifice, ac is the area of contraction, a is the orifice area, h is the height of the fluid in the tank, Cc is the coefficient of contraction, Cv is the coefficient of velocity and g is the acceleration due to gravity):
+(1) Q = (a × V)
+(2) Q = (Cc × a) × (Cv √(2gh))
+(3) Q = (Cc × ac) × (Cv √(2gh))
+(4) Q = a√(2gh)
+= 2
+~ Actual discharge = actual jet area × actual velocity = (Cc·a) × Cv√(2gh).
+
+Q 102 | flm | Kinematics & Dynamics
+In reference to the following figure, the coefficient of velocity is given by:
+! img/ae22b-q102.png
+(1) √(x²/4hy)
+(2) √(y/4hx²)
+(3) √(x/4hy²)
+(4) √(y²/4hx)
+= 1
+~ x = Vt and y = ½gt² give V = √(gx²/2y). Cv = V/√(2gh) = √(x²/4hy).
+
+Q 103 | flm | Kinematics & Dynamics
+In reference to the following figure, the total discharge, Q, through the partially submerged orifice is given by (where Cd1 and Cd2 represents the coefficients of discharge for the free portion and submerged portion of the orifice, respectively, and the breadth of the orifice is b):
+! img/ae22b-q103.png
+(1) Q = (2/3)Cd1 b√(2g){H^(3/2) − H₂^(3/2)} + Cd2 b(H₁ − H)√(2gH)
+(2) Q = (2/3)Cd1 b√(2g){H₁ − H} + Cd2 b(H^(3/2) − H₂^(3/2))√(2gH)
+(3) Q = (2/3)Cd1 b√(2gH){H^(3/2) − H₂^(3/2)} + Cd2 b(H₁ − H)√(2g)
+(4) Q = Cd1 b√(2g){H^(3/2) − H₂^(3/2)} + (2/3)Cd2 b(H₁ − H)√(2gH)
+= 1
+~ The free part is treated as a large orifice, with the 3/2 powers, and the submerged part as an orifice under a constant head H. Adding both gives option (1).
+
+Q 104 | flm | Kinematics & Dynamics
+Water discharges at the rate of 98 litres per second through a vertical sharp-edged orifice of area 0.01 m² placed under a constant head of 10 m. A point on the jet measured from the vena contracta of the jet has coordinates 3.85 m horizontal and 0.4 m vertical. The value of coefficient of contraction is (take acceleration due to gravity as 10 m/s²):
+(1) 0.63
+(2) 0.73
+(3) 0.78
+(4) 0.96
+= 2
+~ t = √(2 × 0.4/10) = 0.283 s, V = 3.85/0.283 = 13.6 m/s. Cv = 13.6/14.14 = 0.96 and Cd = 0.098/(0.01 × 14.14) = 0.693, so Cc = Cd/Cv ≈ 0.72, nearest to 0.73.
+
+Q 105 | flm | Kinematics & Dynamics
+In reference to the following figure, the time to completely empty the vertical cylindrical tank is (where A is the cross-sectional area of the tank, a is the area of orifice and Cd is the coefficient of discharge):
+! img/ae22b-q105.png
+(1) 2A(H₁^(1/2))/(Cd a√(2g))
+(2) 2a(H₁^(1/2))/(Cd A√(2g))
+(3) 2A(h^(1/2))/(Cd a√(2g))
+(4) 2a(H₁)/(Cd A√(2gh))
+= 1
+~ −A dh = Cd·a√(2gh) dt. Integrating from H₁ to 0 gives t = 2A√H₁/(Cd·a√(2g)).
+
+Q 106 | flm | Kinematics & Dynamics
+In reference to the conical tank shown in the given figure, which of the following expressions for H₀ is correct?
+! img/ae22b-q106.png
+(1) H₀ = R₀H₁/(R₁ − R₀)
+(2) H₀ = R₁H₂/(R₁ − R₀)
+(3) H₀ = (R₁ − R₀)/R₀H₁
+(4) H₀ = (R₁ − R₀)/R₁H₂
+= 1
+~ By similar triangles R₁/(H₁ + H₀) = R₀/H₀, so H₀ = R₀H₁/(R₁ − R₀).
+
+Q 107 | flm | Kinematics & Dynamics
+In reference to the following figure, if the hemispherical tank was full at the beginning and it is completely emptied, the time taken is given by (where g is the acceleration due to gravity, a is the area of orifice and Cd is the coefficient of discharge):
+! img/ae22b-q107.png
+(1) 14πR^(5/2)/(15Cd a√(2g))
+(2) 15πR^(5/2)/(14Cd a√(2g))
+(3) 14Cd a√(2g)/(15πR^(5/2))
+(4) 15Cd a√(2g)/(14πR^(5/2))
+= 1
+~ With the free surface area π(2Rh − h²), integrating from h = R to 0 gives t = 14πR^(5/2)/(15Cd·a√(2g)).
+
+Q 108 | flm | Kinematics & Dynamics
+In a Borda's mouthpiece as shown in the following figure, 40 mm diameter discharges under a constant head of 1.5 m. If the coefficient of velocity for the entrance section of the mouthpiece is 0.95, the coefficient of contraction, when the mouthpiece is running free, is:
+! img/ae22b-q108.png
+(1) 0.554
+(2) 0.59
+(3) 0.63
+(4) 0.68
+= 1
+~ Running free, momentum gives wHa = ρ·ac·V² with V = Cv√(2gH), so Cc = 1/(2Cv²) = 1/(2 × 0.95²) = 0.554.
+
+Q 109 | flm | Kinematics & Dynamics
+The discharge Q passing over the rectangular notch shown in the following figure is given by (where Cd is the coefficient of discharge, ha is the approach velocity based head and g is the acceleration due to gravity):
+! img/ae22b-q109.png
+(1) Q = (2/3)Cd √(2g) L[(H + ha)^(3/2) − ha^(3/2)]
+(2) Q = Cd √(2g) L[(H + ha)^(3/2) − ha^(3/2)]
+(3) Q = (3/2)Cd √(2g) L[(H + ha)^(2/3) − ha^(2/3)]
+(4) Q = (2/3)Cd √(2g) L[(H + ha)^(2/3) − ha^(2/3)]
+= 1
+~ With velocity of approach the head runs from ha to H + ha, so Q = (2/3)Cd√(2g)·L[(H + ha)^(3/2) − ha^(3/2)].
+
+Q 110 | flm | Kinematics & Dynamics
+Francis formula for the discharge over a rectangular weir neglecting the approach velocity is (where H and L are the height and width of the weir, respectively, and n is the number of end contractions for the weir):
+(1) Q = 1.84(L − 0.1(nH))H^(3/2)
+(2) Q = 2.84(L − 0.1(nH))H^(3/2)
+(3) Q = 1.84(L − 0.1(nH))H^(2/3)
+(4) Q = 2.84(L − 0.1(nH))H^(2/3)
+= 1
+~ Francis reduces the length by 0.1H for each end contraction: Q = 1.84(L − 0.1nH)H^(3/2), in metric units.
+
+Q 111 | flm | Kinematics & Dynamics
+For flow over the triangular notch shown in the following figure, constant for the notch is given by (where Cd is the coefficient of discharge, and g is the acceleration due to gravity):
+! img/ae22b-q111.png
+(1) (15/8)Cd √(2g) sin(θ/2)
+(2) (8/15)Cd √(2g) sin(θ/2)
+(3) (15/8)Cd √(2g) tan(θ/2)
+(4) (8/15)Cd √(2g) tan(θ/2)
+= 4
+~ Q = (8/15)Cd√(2g) tan(θ/2)·H^(5/2), so the constant is (8/15)Cd√(2g) tan(θ/2).
+
+Q 112 | flm | Kinematics & Dynamics
+Which of the following statements is NOT true about a triangular weir?
+(1) The nappe emerging from a triangular weir or notch has the same shape for nearly all different heads.
+(2) For measuring low discharges, a triangular weir or notch is more useful as compared to a rectangular weir.
+(3) In most of the cases of flow over a triangular weir or notch, the velocity of approach may be neglected without introducing an appreciable error.
+(4) Ventilation of a triangular weir is must.
+= 4
+~ In a triangular weir air reaches the underside of the nappe from the sides, so special ventilation is not needed. Statement (4) is not true.
+
+Q 113 | flm | Kinematics & Dynamics
+In a typical Cipolletti weir shown in the following figure, the value of θ/2 is:
+! img/ae22b-q113.png
+(1) 14°
+(2) 22°
+(3) 30°
+(4) 38°
+= 1
+~ tan(θ/2) = 1/4 (1 horizontal to 4 vertical), so θ/2 = 14°.
+
+Q 114 | flm | Pipe Flow & Boundary Layer
+The Darcy friction factor (f) for laminar flow in circular pipes is given by (Red is pipe diameter-based Reynolds number):
+(1) f = 64/Red
+(2) f = Red/64
+(3) f = 0.316 Red^(−1/4)
+(4) f = (1.8 log(Red/6.9))⁻²
+= 1
+~ For laminar flow the Darcy friction factor is f = 64/Re. Option (3) is the Blasius equation for turbulent flow in smooth pipes.
+
+Q 115 | flm | Pipe Flow & Boundary Layer
+Darcy–Weisbach equation used for computing the loss of head due to friction (hf) in pipes is given by (where V is the velocity of flow, L and D are the length and diameter of the pipe, respectively, f is the friction factor and g is the acceleration due to gravity):
+(1) hf = fLV²/2gD
+(2) hf = 2gD/fLV²
+(3) hf = fLV/√(2gD)
+(4) hf = √(2gD)/fLV
+= 1
+~ The Darcy-Weisbach equation is hf = fLV²/(2gD).
+
+Q 116 | flm | Pipe Flow & Boundary Layer
+Which of the following losses occurring in pipe flow does NOT belong to the category of minor loss?
+(1) Loss in sudden expansion
+(2) Loss in bends
+(3) Loss in flow through valves, open or partially closed
+(4) Frictional loss in pipes
+= 4
+~ Friction along the pipe is the major loss. Losses at bends, valves and changes of section are minor losses.
+
+Q 117 | flm | Pipe Flow & Boundary Layer
+In pipe flows, the minor loss coefficient, K, and the Darcy friction factor, f, are related by the equation (where Leq is the pipe equivalent length and d is the pipe diameter):
+(1) Leq = Kd/f
+(2) Leq = (K/f)^(1/2) d
+(3) Leq = (K/f)^(1/3) d
+(4) Leq = (K/f)² d
+= 1
+~ K·V²/2g = f(Leq/d)V²/2g, so Leq = Kd/f.
+
+Q 118 | flm | Pipe Flow & Boundary Layer
+What is the correct relationship of loss coefficients (K) for 90° bends with pipe bend radius (R) to pipe diameter (d) ratio?
+(1) K increases with increase in R/d
+(2) K decreases with increase in R/d
+(3) K first decreases till a certain value and then increases with increase in R/d
+(4) K first increases till a certain value and then decreases with increase in R/d
+= 3
+~ As R/d increases the bend becomes gentler and K falls, up to R/d of about 4; after that the longer bend adds friction and K rises.
+
+Q 119 | flm | Pipe Flow & Boundary Layer
+The loss coefficient, KSE, of flow entering from a pipe of smaller diameter (d) to a pipe of larger diameter (D), known as sudden expansion, is:
+(1) KSE = (1 − d²/D²)^(1/2)
+(2) KSE = (1 − d²/D²)
+(3) KSE = (1 − d/D)²
+(4) KSE = (1 − d²/D²)²
+= 4
+~ The loss (V₁ − V₂)²/2g with V₂ = V₁d²/D² gives K = (1 − d²/D²)².
+
+Q 120 | flm | Pipe Flow & Boundary Layer
+The empirical formula of loss coefficient, K, for a flow entering from a finite reservoir of diameter D to a pipe of diameter d is (valid up to d/D = 0.76):
+(1) K = 0.42(1 − d²/D²)²
+(2) K = 0.42(1 − d/D)²
+(3) K = 0.42(1 − d²/D²)
+(4) K = 0.42(1 − d²/D²)^(1/2)
+= 3
+~ For a sudden contraction White gives K ≈ 0.42(1 − d²/D²), valid up to d/D = 0.76.
+
+Q 121 | flm | Pipe Flow & Boundary Layer
+For gradual conical expansion from a pipe of diameter d₁ to a pipe of diameter d₂, the loss coefficient K is (where CP is the pressure-recovery coefficient):
+(1) K = Cp − d₁⁴/d₂⁴
+(2) K = 1 − d₁/d₂ − Cp
+(3) K = 1 − d₁²/d₂² − Cp
+(4) K = 1 − d₁⁴/d₂⁴ − Cp
+= 4
+~ For a conical diffuser K = 1 − d₁⁴/d₂⁴ − Cp: the ideal pressure recovery minus the actual recovery.
+
+Q 122 | flm | Pipe Flow & Boundary Layer
+The pipe-head loss is equal to the change in the ______.
+(1) height of the hydraulic grade line
+(2) pressure head only
+(3) gravity head only
+(4) velocity head only
+= 1
+~ For a pipe of constant diameter the head loss is the drop in p/ρg + z, that is the drop in the height of the HGL.
+
+Q 123 | flm | Pipe Flow & Boundary Layer
+In frictionless flow, with no work or heat transfer, the energy grade line:
+(1) linearly increases
+(2) linearly decreases
+(3) has constant height
+(4) first increases then decreases
+= 3
+~ With no friction, work or heat, the total head is constant, so the EGL stays level.
+
+Q 124 | flm | Pipe Flow & Boundary Layer
+The height to which a liquid would rise in a piezometer tube attached to the flow is the same as the ______.
+(1) height of the hydraulic grade line
+(2) height of the energy grade line
+(3) gravity head only
+(4) velocity head only
+= 1
+~ A piezometer shows p/ρg + z, which is the height of the HGL.
+
+Q 125 | flm | Open Channel Flow
+In an open-channel flow, the hydraulic grade line is:
+(1) below the free surface of the water
+(2) identical to the free surface of the water
+(3) above the free surface of the water
+(4) can be above or below the free surface of the water
+= 2
+~ The pressure at the free surface is atmospheric (zero gauge), so the HGL coincides with the water surface.
+
+Q 126 | flm | Pipe Flow & Boundary Layer
+The relationship between hydraulic grade line (HGL) and the energy grade line (EGL) is:
+(1) HGL = EGL – velocity head
+(2) HGL = EGL – potential head
+(3) HGL = EGL – pressure head
+(4) HGL = EGL – (pressure head + potential head)
+= 1
+~ EGL = p/ρg + z + V²/2g and HGL = p/ρg + z, so HGL = EGL − velocity head.
+
+Q 127 | flm | Pipe Flow & Boundary Layer
+The head given by a pitot stagnation-velocity tube corresponds to the ______.
+(1) hydraulic grade line
+(2) energy grade line
+(3) gravity head only
+(4) velocity head only
+= 2
+~ A pitot tube brings the flow to rest and shows the total head, which is the EGL.
+
+Q 128 | flm | Pipe Flow & Boundary Layer
+The hydraulic grade line (HGL) and the energy grade line (EGL) for a frictionless flow in the duct shown in the following figure are ______, respectively.
+! img/ae22b-q128.png
+(1) of gradually increasing height and straight
+(2) of gradually decreasing height and straight
+(3) of gradually increasing height and gradually increasing height
+(4) straight and straight
+= 1
+~ The flow has no friction, so the EGL is level. The duct widens along the flow, so the velocity falls and the HGL rises gradually towards it.
+
+Q 129 | flm | Pipe Flow & Boundary Layer
+The power available at the outlet of a pipe is (where Q is the discharge through the pipe, V is the velocity of flow, L and D are the length and the diameter of the pipe, respectively, w is the specific weight, f is the friction factor and g is the acceleration due to gravity):
+(1) w((πD²/4) × V)(H − fLV²/2gD)
+(2) w((πD²/2) × V)(H − fLV²/2gD)
+(3) w((πD³/4L) × V)(H − fLV²/2gD)
+(4) w((πD³/2L) × V)(H − fLV²/2gD)
+= 1
+~ Power = w·Q·(H − hf), with Q = (πD²/4)V and hf = fLV²/(2gD).
+
+Q 130 | flm | Pipe Flow & Boundary Layer
+The water from a reservoir at a high altitude is conveyed by a pipeline. The efficiency of power transmission in this case is given by (where Q is the volume flow rate, R is the hydraulic resistance of the pipeline and H is the potential head of water in the reservoir):
+(1) ηp = 1 − RQ²/H
+(2) ηp = 1 − H/RQ²
+(3) ηp = 1 − RQ³/H²
+(4) ηp = 1 − H²/RQ³
+= 1
+~ ηp = (H − hf)/H with hf = RQ², so ηp = 1 − RQ²/H.
+
+Q 131 | flm | Pipe Flow & Boundary Layer
+The efficiency of power transmission through a pipe, at the condition of maximum power delivered, is (where H is the total head supplied at the entrance to the pipe and hf is the loss of head due to friction):
+(1) 1/2
+(2) 1/4
+(3) 1/3
+(4) 2/3
+= 4
+~ For maximum power hf = H/3, so efficiency = (H − H/3)/H = 2/3.
+
+Q 132 | flm | Pipe Flow & Boundary Layer
+Corresponding to the maximum power transmitted through a pipeline, the efficiency of power transmission is:
+(1) 50.0%
+(2) 56.7%
+(3) 66.7%
+(4) 76.7%
+= 3
+~ At maximum power hf = H/3, so the efficiency is 2/3 = 66.7%.
+
+Q 133 | flm | Turbines & Pumps
+The relation between force F and jet velocity V, for a high-velocity jet impinging on a stationary flat vertical plate (neglecting friction), is:
+(1) F ∝ V^(1/2)
+(2) F ∝ V^(3/2)
+(3) F ∝ V²
+(4) F ∝ V³
+= 3
+~ F = ρAV², so F ∝ V².
+
+Q 134 | flm | Turbines & Pumps
+Which of the following statements is true about force F due to a high-velocity jet impingement on a stationary curved plate (neglecting friction) as shown in the given figure?
+! img/ae22b-q134.png
+(1) Force in X-direction is dependent on V₁ cosβ₁
+(2) Force in X-direction is dependent on V₂ sinβ₂
+(3) Force in Y-direction is dependent on V₁ cosβ₁
+(4) Force in Y-direction is dependent on V₂ cosβ₂
+= 1
+~ By momentum, the force in X depends on the X-components of velocity: V₁ cos β₁ at the inlet and V₂ cos β₂ at the outlet.
+
+Q 135 | flm | Turbines & Pumps
+The force, F, generated when a jet strikes at the middle of one of the flat plates mounted on a wheel is (where V is the jet velocity and u is the tangential velocity of the wheel at the middle of the plate, D is the diameter of the wheel at the middle of the plate and A is the area of the plate):
+(1) F = ρ A V (V-u)
+(2) F = ρ A V²
+(3) F = ρ A V u
+(4) F = ρ A u²
+= 1
+~ With a series of plates all the water in the jet is used, so the mass flow is ρAV and the change in velocity is (V − u): F = ρAV(V − u).
+
+Q 136 | flm | Turbines & Pumps
+A number of flat plates are mounted on a wheel and the jet strikes at the middle of the plate. The efficiency of this wheel is (where V is the jet velocity and u is the tangential velocity of the wheel at the middle of the plate):
+(1) u²/(2V(V − u))
+(2) 2V(V − u)/u²
+(3) V²/(2u(V − u))
+(4) 2u(V − u)/V²
+= 4
+~ Efficiency = work/kinetic energy = ρAV(V − u)u/(½ρAV³) = 2u(V − u)/V².
+
+Q 137 | flm | Turbines & Pumps
+A number of flat plates are mounted on a wheel and the jet strikes at the middle of the plate. The efficiency of this wheel is maximum when (where V is the jet velocity and u is the tangential velocity of the wheel at the middle of the plate):
+(1) u = V/√2
+(2) u = V/2
+(3) u = √2V/3
+(4) u² = 2V(V − u)
+= 2
+~ Setting d/du of 2u(V − u)/V² to zero gives u = V/2, with a maximum efficiency of 50%.
+
+Q 138 | flm | Turbines & Pumps
+The jet at a velocity V₁ at an angle α₁ strikes a curved blade moving with a velocity u, as shown in the following figure. The Euler's head is given by:
+! img/ae22b-q138.png
+(1) (Vw1u1 − Vw2u2)/g
+(2) (Vw1u2 − Vw2u1)/g
+(3) (Vf1u1 − Vf2u2)/g
+(4) (Vf1u2 − Vf2u1)/g
+= 1
+~ Euler's head is the change in the product of whirl velocity and blade velocity, divided by g: (Vw1u1 − Vw2u2)/g.
+
+Q 139 | flm | Turbines & Pumps
+Based on the two statements given below, choose the correct answer.
+Statement A: Reaction turbines are low-head, high-flow devices.
+Statement B: In a reaction turbine, flow enters at the larger-diameter section and discharges through the eye.
+(1) Both statements A and B are correct.
+(2) Statement A is correct, but statement B is incorrect.
+(3) Statement A is incorrect, but statement B is correct.
+(4) Both statements A and B are incorrect.
+= 1
+~ Compared with impulse turbines, reaction turbines use low heads and large flows. Water enters at the outer (larger) diameter and leaves through the eye, so both statements are correct.
+
+Q 140 | flm | Turbines & Pumps
+Head coefficient CH of a turbine is (where H = head, D = impeller diameter, g = acceleration due to gravity, n = shaft speed):
+(1) gH/(n²D²)
+(2) n²D²/(gH)
+(3) gH²/(n³D³)
+(4) n³D³/(gH²)
+= 1
+~ The dimensionless head coefficient is CH = gH/(n²D²).
+
+Q 141 | flm | Turbines & Pumps
+Power coefficient CP of a turbine is (where bhp = available power, D = impeller diameter, ρ = fluid density, n = shaft speed):
+(1) ρn⁵D³/bhp
+(2) bhp/(ρn⁵D³)
+(3) ρn³D⁵/bhp
+(4) bhp/(ρn³D⁵)
+= 4
+~ The dimensionless power coefficient is CP = bhp/(ρn³D⁵).
+
+Q 142 | flm | Turbines & Pumps
+The power specific speed Nsp for a turbine is (where bhp = available power, H = head, ρ = fluid density, g = acceleration due to gravity, n = shaft speed):
+(1) n(bhp)^(1/2)/(ρ^(1/2)(gH)^(5/4))
+(2) ρ^(1/2)(gH)^(5/4)/(n(bhp)^(1/2))
+(3) n(bhp)^(3/2)/(ρ^(3/2)(gH)^(7/4))
+(4) ρ^(3/2)(gH)^(7/4)/(n(bhp)^(3/2))
+= 1
+~ Eliminating D from CP and CH gives Nsp = n(bhp)^(1/2)/[ρ^(1/2)(gH)^(5/4)].
+
+Q 143 | flm | Turbines & Pumps
+The peripheral-velocity factor for an impulse turbine is given by φ = u/(2gH)^(1/2). The maximum efficiency for an impulse turbine occurs at an approximate value of φ equal to ______ (where u = bucket linear velocity, H = head, g = acceleration due to gravity).
+(1) 0.27
+(2) 0.37
+(3) 0.47
+(4) 0.57
+= 3
+~ In theory the best bucket speed is half the jet speed, φ = 0.5. With the nozzle loss (Cv about 0.94) it is about 0.47.
+
+Q 144 | flm | Turbines & Pumps
+For a centrifugal pump, the ratio of the power available at the impeller to the power available at the shaft of the pump is known as:
+(1) overall efficiency
+(2) volumetric efficiency
+(3) hydraulic efficiency
+(4) mechanical efficiency
+= 4
+~ Mechanical efficiency = impeller power / shaft power; the difference is lost in bearings and glands.
+
+Q 145 | flm | Turbines & Pumps
+For a centrifugal pump, the ratio of the actual flow rate to the theoretical flow rate is known as:
+(1) overall efficiency
+(2) volumetric efficiency
+(3) hydraulic efficiency
+(4) mechanical efficiency
+= 2
+~ Volumetric efficiency = actual flow / theoretical flow; the difference is leakage.
+
+Q 146 | flm | Turbines & Pumps
+For a centrifugal pump, for the blade exit angle less than 90°, the pump head ______.
+(1) decreases with increasing discharge
+(2) remains constant with increasing discharge
+(3) increases with increasing discharge
+(4) first increases and then decreases with increasing discharge
+= 1
+~ H = u₂²/g − (u₂ cot β₂/gA)Q. For β₂ < 90° the second term is subtracted, so the head falls as the discharge rises.
+
+Q 147 | flm | Turbines & Pumps
+The efficiency of a typical centrifugal pump is maximum at:
+(1) zero discharge
+(2) 40% of maximum discharge
+(3) 60% of maximum discharge
+(4) maximum discharge
+= 3
+~ A typical centrifugal pump has its best efficiency point at about 60% of its maximum discharge.
+
+Q 148 | flm | Turbines & Pumps
+Capacity coefficient CQ of a pump is (where Q = discharge, D = impeller diameter, n = shaft speed):
+(1) Q/(n²D³)
+(2) nD³/Q
+(3) Q/(nD³)
+(4) n²D³/Q
+= 3
+~ The dimensionless capacity coefficient is CQ = Q/(nD³).
+
+Q 149 | flm | Turbines & Pumps
+The head required at the centrifugal pump inlet to keep the liquid from cavitating or boiling is known as:
+(1) minimum head
+(2) threshold head
+(3) ultimate head
+(4) net positive-suction head
+= 4
+~ NPSH is the head needed at the pump inlet to keep the liquid above its vapour pressure.
+
+Q 150 | flm | Turbines & Pumps
+For a fluid flowing through a centrifugal pump having density ρ, discharge Q, circumferential speed u₁, tip speed u₂, and absolute circumferential velocity components of the flow Vt₁ and Vt₂, the power delivered to the fluid is given by:
+(1) ρQ(u₁Vt1 − u₂Vt2)
+(2) ρQ(u₂Vt2 − u₁Vt1)
+(3) ρQ(u₁Vt2 − u₂Vt1)
+(4) ρQ(u₂Vt1 − u₁Vt2)
+= 2
+~ Euler's pump equation: power = ρQ(u₂Vt2 − u₁Vt1).

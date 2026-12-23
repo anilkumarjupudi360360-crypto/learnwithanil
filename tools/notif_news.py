@@ -2366,6 +2366,39 @@ NEW['kerala-psc-exams-2026.html'] = dict(   # Anil, 22 Dec 2026 (Kerala PSC adde
     ])
 ASOF_PAGE['kerala-psc-exams-2026.html'] = '22 December 2026'
 
+NEW['appsc-ae-notification-2025.html'] = dict(   # Anil, 23 Dec 2026 (APPSC AE added); APPSC portal (RecruitmentNotifications, KeysToPapers), web note of 2 Dec 2025
+    exam='appsc-ae', board='APPSC', site='psc.ap.gov.in', crumb='APPSC AE Notification 20/2025', faq_asof='23 December 2026',
+    title='APPSC AE Notification No. 20/2025 – Assistant Engineer Exam Dates, Pattern, Final Keys, Selection & Previous Papers | Learn with Anil',
+    desc='APPSC Assistant Engineer Notification No. 20/2025 (24 September 2025): papers held on 27 and 30 January 2026, final keys on 8 May 2026 and the selection '
+         'notification on 17 July 2026. The two-paper pattern and the AE previous papers of 2026 and 2022 with answers.',
+    h1='APPSC AE notification 20/2025: Assistant Engineer in engineering subordinate services',
+    lede='The latest APPSC Assistant Engineer (AE) recruitment on this page is Notification No. 20/2025, dated 24 September 2025. The exam was held in January 2026 and '
+         'the selection notification came out on 17 July 2026, so this recruitment is over. Use the papers below to prepare for the next AE notification.',
+    te='ఏపీపీఎస్సీ అసిస్టెంట్ ఇంజనీర్ (AE) నోటిఫికేషన్ నం. 20/2025: పరీక్షలు 27, 30 జనవరి 2026న జరిగాయి; ఫైనల్ కీ 8 మే 2026న, ఎంపిక నోటిఫికేషన్ 17 జూలై 2026న విడుదలయ్యాయి.',
+    pdf='https://portal-psc.ap.gov.in/HomePages/RecruitmentNotifications', pdfname='APPSC Notification No. 20/2025, dated 24 September 2025 (Assistant Engineer in Various Engineering Subordinate Services), APPSC portal',
+    sections=[
+      ('Key dates', 'table', [
+        ('Notification', 'No. 20/2025, dated 24 September 2025 (General / Limited Recruitment)'),
+        ('Paper I', '27 January 2026, 9:30 am to 12 noon'),
+        ('Paper II', '30 January 2026, 9:30 am to 12 noon'),
+        ('Initial keys', '3 February 2026'),
+        ('Final keys', '8 May 2026'),
+        ('Selection notification', '17 July 2026'),
+        ('Next AE notification', 'No new AE notification found as of 23 December 2026; watch psc.ap.gov.in')]),
+      ('Exam pattern in 2026', 'table+', (['Paper', 'Subject', 'Questions · minutes · marks'], [
+        ('Paper I', 'General Studies & Mental Ability', '150 · 150 · 150'),
+        ('Paper II', 'Civil & Mechanical Engineering (Common)', '150 · 150 · 150')])),
+      ('', 'note', 'One-third of a mark was deducted for each wrong answer. This is the Andhra Pradesh commission; the Arunachal Pradesh commission is also called APPSC and holds a different Assistant Engineer exam.'),
+    ],
+    faqs=[
+      ('When was the last APPSC AE exam held?', 'Paper I was held on 27 January 2026 and Paper II on 30 January 2026, for Notification No. 20/2025.'),
+      ('What is the APPSC AE exam pattern?', 'In 2026 there were two objective papers of 150 questions, 150 marks and 150 minutes each: General Studies & Mental Ability, and Civil & Mechanical Engineering (Common). One-third of a mark was cut for a wrong answer.'),
+      ('Is the final key of the APPSC AE 2026 exam released?', 'Yes. APPSC published the final keys on 8 May 2026 and the selection notification on 17 July 2026.'),
+      ('Are AE and AEE the same post?', 'No. AE is Assistant Engineer in the subordinate services; AEE is Assistant Executive Engineer. They have separate notifications and engineering papers.'),
+      ('Where can I practise APPSC AE previous papers?', 'On Learn with Anil: the 2026 and 2022 Assistant Engineer papers with APPSC\'s final keys, explanations and timed mock tests.'),
+    ])
+ASOF_PAGE['appsc-ae-notification-2025.html'] = '23 December 2026'
+
 NEW['rajasthan-rssb-exams-2026.html'] = dict(   # Anil, 23 Dec 2026 (Rajasthan RSSB added); facts from RSSB's master papers and final keys on rssb.rajasthan.gov.in
     exam='rajasthan-rssb', board='RSSB', site='rssb.rajasthan.gov.in', crumb='RSSB Patwari, LDC, VDO & 4th Grade', faq_asof='23 December 2026',
     title='Rajasthan Patwari, LDC, VDO & 4th Grade Exams – Dates, Pattern, Answer Keys & Previous Papers | Learn with Anil',

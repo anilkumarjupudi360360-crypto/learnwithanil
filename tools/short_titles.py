@@ -16,6 +16,7 @@ EXAM_HOME_TITLES = {
     'appsc-amvi': 'APPSC AMVI Previous Year Question Papers with Answers',
     'appsc-analyst-grade-2': 'APPSC Analyst Grade 2 Previous Year Question Papers with Answers',
     'appsc-assistant-environmental-engineer': 'APPSC Assistant Environmental Engineer PYQs with Answers',
+    'appsc-assistant-engineer': 'APPSC AE Previous Year Question Papers with Answers',
     'appsc-assistant-executive-engineer': 'APPSC AEE Previous Year Question Papers with Answers',
     'appsc-assistant-statistical-officer': 'APPSC ASO Previous Year Question Papers with Answers',
     'appsc-endowment-officer': 'APPSC Endowment Officer Previous Year Question Papers',

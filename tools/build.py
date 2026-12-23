@@ -4660,6 +4660,53 @@ AEXE_PAPERS = [
        blurb='Screening Test 500E: Part A General Studies & Mental Ability (the same 50 as in 500C) and Part B Electrical Engineering (100).' + _AEXE_REC),
 ]
 
+# APPSC Assistant Engineer in various Engineering Subordinate Services (Anil, 23 Dec 2026: "is the AE exam pyqs of ap not added to website ?" ->
+# "pls go ahead"). Exam id appsc-ae. APPSC's final keys from psc.ap.gov.in (KeysToPapers): Notification 20/2025 (booklet MC/EA/610 Series A, 30 Jan 2026,
+# boxed answers; Paper I is the common GS/CP/600 paper, same source as x26a) and Notification 11/2021 (CBT 14-15 May 2022, options ticked in green).
+AENG_SUBJECTS = AEXE_SUBJECTS
+AENG_SUBJ_TE = AEXE_SUBJ_TE
+_AENG26 = 'Notification 20/2025 · Series A'
+_AENG22 = 'Notification 11/2021 · CBT'
+AENG_PAPERS = [
+  dict(id='ae26a', file='appsc-ae-2026-paper1-gsma.txt', year=2026, stage='Written Examination Paper I', short='AE 2026 Paper 1 (GS & MA)',
+       kwname='APPSC AE 2026 Paper 1 General Studies & Mental Ability',
+       title='APPSC Assistant Engineer 2026: Paper I (General Studies & Mental Ability)', notif=_AENG26, held='27 January 2026',
+       key="APPSC's final key", fmt='mcq', slug='appsc-ae-2026-paper-1-general-studies-mental-ability-question-paper-with-answers',
+       alt='General Studies & Mental Ability', te_paper='పేపర్-1 జనరల్ స్టడీస్ & మెంటల్ ఎబిలిటీ',
+       blurb='Paper I: General Studies & Mental Ability, the common APPSC paper (booklet GS/CP/600) of 27 January 2026 set for AE, AEE, AMVI and other notifications, 150 questions, 150 marks, 150 minutes, in English and Telugu.'),
+  dict(id='ae26b', file='appsc-ae-2026-paper2-civil-mechanical.txt', year=2026, stage='Written Examination Paper II', short='AE 2026 Paper 2 (Civil & Mech)',
+       kwname='APPSC AE 2026 Paper 2 Civil and Mechanical Engineering',
+       title='APPSC Assistant Engineer 2026: Paper II (Civil & Mechanical Engineering, Common)', notif=_AENG26, held='30 January 2026',
+       key="APPSC's final key", fmt='mcq', slug='appsc-ae-2026-paper-2-civil-mechanical-engineering-question-paper-with-answers',
+       alt='Civil & Mechanical Engineering (Common)', te_paper='పేపర్-2 సివిల్ & మెకానికల్ ఇంజనీరింగ్', en_only=True,
+       blurb='Paper II: Civil & Mechanical Engineering (Common), booklet MC/EA/610: strength of materials, engineering mechanics, fluid mechanics and hydraulic machines, 150 questions, 150 marks, 150 minutes, in English.'),
+  dict(id='ae22a', file='appsc-ae-2022-paper1-gsma.txt', year=2022, stage='Written Examination Paper I', short='AE 2022 Paper 1 (GS & MA)',
+       kwname='APPSC AE 2022 Paper 1 General Studies & Mental Ability',
+       title='APPSC Assistant Engineer 2022: Paper I (General Studies & Mental Ability)', notif=_AENG22, held='15 May 2022',
+       key="APPSC's final key", fmt='mcq', slug='appsc-ae-2022-paper-1-general-studies-mental-ability-question-paper-with-answers',
+       alt='General Studies & Mental Ability', te_paper='పేపర్-1 జనరల్ స్టడీస్ & మెంటల్ ఎబిలిటీ', en_only=True,
+       blurb='Paper I: General Studies & Mental Ability, computer-based test of 15 May 2022 (shift 1), 150 questions, here in English.'),
+  dict(id='ae22b', file='appsc-ae-2022-paper2-civil-mechanical.txt', year=2022, stage='Written Examination Paper II', short='AE 2022 Paper 2 (Civil/Mech)',
+       kwname='APPSC AE 2022 Paper 2 Civil and Mechanical Engineering',
+       title='APPSC Assistant Engineer 2022: Paper II (Civil/Mechanical Engineering, Common)', notif=_AENG22, held='15 May 2022',
+       key="APPSC's final key", fmt='mcq', slug='appsc-ae-2022-paper-2-civil-mechanical-engineering-question-paper-with-answers',
+       alt='Civil/Mechanical Engineering (Common)', te_paper='పేపర్-2 సివిల్ / మెకానికల్ ఇంజనీరింగ్', en_only=True,
+       blurb='Paper II: Civil/Mechanical Engineering (Common): strength of materials, structures, fluid mechanics and hydraulic machines, computer-based test of 15 May 2022 (shift 2), 150 questions, in English.'),
+  dict(id='ae22c', file='appsc-ae-2022-paper2-environmental-civil.txt', year=2022, stage='Written Examination', short='AE 2022 Environmental/Civil',
+       kwname='APPSC AE 2022 Environmental Engineering and Civil Engineering',
+       title='APPSC Assistant Engineer 2022: Environmental Engineering/Civil Engineering (Common)', notif=_AENG22, held='14 May 2022',
+       key="APPSC's final key", fmt='mcq', slug='appsc-ae-2022-environmental-civil-engineering-question-paper-with-answers',
+       alt='Environmental Engineering/Civil Engineering (Common)', te_paper='ఎన్విరాన్‌మెంటల్ / సివిల్ ఇంజనీరింగ్', en_only=True,
+       blurb='Environmental Engineering/Civil Engineering (Common): RCC and steel, water supply and wastewater, soil mechanics, surveying, hydrology, irrigation and transportation, computer-based test of 14 May 2022 (shift 1), 150 questions, in English.'),
+]
+AENG_OFFICIAL = [
+  ('appsc-aee-2026-paper1-gsma-final-key-official.pdf', '2026 Paper I GS & MA (GS/CP/600, common paper, final key, 14.7 MB)'),
+  ('appsc-ae-2026-paper2-civil-mechanical-final-key-official.pdf', '2026 Paper II Civil & Mechanical (final key, 6.4 MB)'),
+  ('appsc-ae-2022-paper1-gsma-final-key-official.pdf', '2022 Paper I GS & MA (final key, 1.8 MB)'),
+  ('appsc-ae-2022-paper2-civil-mechanical-final-key-official.pdf', '2022 Civil/Mechanical (final key, 3.2 MB)'),
+  ('appsc-ae-2022-paper2-environmental-civil-final-key-official.pdf', '2022 Environmental/Civil (final key, 2.3 MB)'),
+]
+
 # TGPSC (formerly TSPSC) Assistant Executive Engineer, Civil (Anil, 8 Dec 2026: "pls add these pyqs ... specially civil engineer exam").
 # Exam id tgpsc-aee (the start-page tile). Source: TSPSC's own master question paper of the AEE (Civil) computer-based test of
 # 20 September 2015 (Notification 8/2015), the "AEE-CIVIL" file under Old Question Papers on websitenew.tgpsc.gov.in, with the key
@@ -6193,6 +6240,22 @@ def exam_confs():
            papers_note="Answers come from APPSC's final keys: the boxed answers in the 2026 final-key booklets (Notification 17/2025), the ticked options in the 2023 APOnline master question papers "
                        "(Notification 19/2022), and the answer-only keys of the 2019 Main examination and Screening Test (Notification 09/2018), which are quick-recall questions. Deleted questions are left out. "
                        "The engineering papers are in English; the 2026 Paper I is in English and Telugu. APPSC's original key PDFs can be downloaded free from the FAQ below."),
+      dict(id='appsc-ae', dir='appsc-assistant-engineer', src='appsc-ae', key='ap-ae', name='APPSC Assistant Engineer (AE)',
+           short='APPSC AE', seo='APPSC AE', slugp='appsc-ae', papers=AENG_PAPERS, subjects=AENG_SUBJECTS, faq=FAQ_AENG,
+           board='APPSC', l2=L2_TE, pb='/appsc-assistant-engineer/', keyname="APPSC's final key", keyshort="APPSC's final keys", bits=True,
+           te_name='ఏపీపీఎస్సీ అసిస్టెంట్ ఇంజనీర్ (AE)', te_paper='రాత పరీక్ష', subj_te=AENG_SUBJ_TE,
+           title='APPSC AE Previous Question Papers with Answers – Assistant Engineer 2026 & 2022 Civil, Mechanical, Environmental | Learn with Anil',
+           h1='APPSC Assistant Engineer (AE) previous question papers <em>with answers.</em>',
+           l2line='ఏపీపీఎస్సీ అసిస్టెంట్ ఇంజనీర్ (AE) 2026, 2022 ప్రశ్నాపత్రాలు సమాధానాలతో — జనరల్ స్టడీస్, సివిల్, మెకానికల్, ఎన్విరాన్‌మెంటల్; అన్ని పరీక్షలకు ఒకే ₹149 ఆల్-ఇన్-వన్ పాస్.',
+           aka='Assistant Engineer (AE) in the various A.P. engineering subordinate services, recruited by the Andhra Pradesh Public Service Commission.',
+           aka_short='APPSC Assistant Engineer (Civil / Mechanical / Environmental)',
+           desc=lambda t: (f"APPSC AE (Assistant Engineer) previous question papers with answers from APPSC's final keys: 2026 (Notification 20/2025) Paper I and Paper II Civil & Mechanical, "
+                           f"and 2022 (Notification 11/2021) General Studies, Civil/Mechanical and Environmental/Civil, {t:,} questions with explanations, plus APPSC's original key PDFs. "
+                           f"Practice quizzes and timed mock tests with the ₹149 All-in-One Pass."),
+           eyebrow='APPSC · Assistant Engineer · Civil · Mechanical · Environmental · 2022–2026',
+           papers_note="Answers come from APPSC's final keys: the boxed answers in the 2026 final-key booklets (Notification 20/2025) and the options ticked in the 2022 computer-based test papers "
+                       "(Notification 11/2021). Questions APPSC deleted are left out. The engineering papers are in English; the 2026 Paper I is in English and Telugu. "
+                       "APPSC's original key PDFs can be downloaded free from the FAQ below."),
       dict(id='appsc-aso', dir='appsc-assistant-statistical-officer', src='appsc-aso', key='ap-aso', name='APPSC Assistant Statistical Officer (ASO)',
            short='APPSC ASO', seo='APPSC ASO', slugp='appsc-aso', papers=ASO_PAPERS, subjects=ASO_SUBJECTS, faq=FAQ_ASO,
            board='APPSC', l2=L2_TE, pb='/appsc-assistant-statistical-officer/', keyname="APPSC's final key", keyshort="APPSC's final keys", bits=True,
@@ -7975,6 +8038,7 @@ def exam_terms(e, cat):
     if e['id'] == 'appsc-aso': words += ['aso', 'assistant statistical officer', 'statistical officer', 'statistics', 'economics', 'ecostats', 'economics and statistics', 'des', 'mpso', 'accountancy']
     if e['id'] == 'tgprb-asi-fpb': words += ['asi', 'asi fpb', 'fingerprint bureau', 'finger print bureau', 'assistant sub inspector', 'ts police asi', 'tgprb', 'tslprb', 'fpb technical paper']
     if e['id'] == 'tgpsc-aee': words += ['aee', 'assistant executive engineer', 'executive engineer', 'civil engineering', 'tspsc aee', 'tgpsc aee', 'roads and buildings', 'r&b', 'rcc', 'soil mechanics', 'surveying']
+    if e['id'] == 'appsc-ae': words += ['ae', 'assistant engineer', 'civil engineering', 'mechanical engineering', 'environmental engineering', 'strength of materials', 'fluid mechanics', 'ae civil']
     if e['id'] == 'appsc-aee': words += ['aee', 'assistant executive engineer', 'executive engineer', 'civil engineering', 'mechanical engineering', 'electrical engineering', 'rws', 'panchayat raj', 'water resources', 'strength of materials']
     if e['id'] == 'appsc-env-engineer': words += ['aee', 'assistant environmental engineer', 'environmental engineer', 'environmental engineering', 'pollution control board', 'appcb', 'common subject', 'fluid mechanics', 'eia']
     if e['id'] == 'appsc-analyst': words += ['analyst', 'analyst grade 2', 'analyst grade ii', 'pollution control board', 'appcb', 'chemistry', 'biochemistry', 'biology', 'environmental science']
@@ -9150,6 +9214,25 @@ def FAQ_AEXE(total, npapers):
       ('Is the 2026 Paper I the same as the AMVI Paper I?',
        'Yes: on 27 January 2026 APPSC set one common General Studies &amp; Mental Ability paper (booklet GS/CP/600) for AEE (Civil, RWS&amp;S), AMVI and 12 other notifications, '
        'so the same paper is also on the <a href="/appsc-amvi/">APPSC AMVI page</a>. It is in English and Telugu as printed; the engineering papers are in English.'),
+    ]
+
+def FAQ_AENG(total, npapers):
+    dl = ''.join(f'<li><a href="/{f}">{l}</a></li>' for f, l in AENG_OFFICIAL)
+    return [
+      ('Where can I get APPSC AE (Assistant Engineer) previous question papers with answers?',
+       f'This page has {total:,} questions from {npapers} APPSC Assistant Engineer papers: the 2026 exam of Notification 20/2025 (Paper I GS &amp; MA and Paper II Civil &amp; Mechanical) '
+       'and the 2022 computer-based test of Notification 11/2021 (GS &amp; MA, Civil/Mechanical and Environmental/Civil). Every answer is from APPSC\'s final key, with a short '
+       'explanation for each question. Practise each paper as a quiz or a timed mock test with one ₹149 All-in-One Pass for every exam.'),
+      ('Can I download APPSC\'s original AE question papers and keys?',
+       'Yes, the original key PDFs published by APPSC are here, free: <ul>' + dl + '</ul>'),
+      ('Is the APPSC AE exam the same as the AEE exam?',
+       'No. AE is Assistant Engineer, in the engineering subordinate services, and AEE is Assistant Executive Engineer. In January 2026 both had the same Paper I (booklet GS/CP/600), but different '
+       'engineering papers. The AEE papers are on the <a href="/appsc-assistant-executive-engineer/">APPSC AEE page</a>.'),
+      ('Which questions are left out?',
+       'Questions APPSC deleted or ignored for all candidates are left out; each paper lists them. Where an answer in APPSC\'s key looks doubtful by standard textbooks, the explanation says so, '
+       'but the answer shown is always APPSC\'s.'),
+      ('Are the papers in Telugu?',
+       'The 2026 Paper I is in English and Telugu as printed. The engineering papers and the 2022 General Studies paper are here in English.'),
     ]
 
 def FAQ_AEE(total, npapers):
@@ -13579,6 +13662,7 @@ EXAM_CLOCK = {   # exam id: (exam name, date or None, where the date comes from)
   'ibps-rrb': ('IBPS RRB Office Assistant (Clerk) Prelims 2026 (CRP RRBs-XV)', '2026-12-06', 'IBPS CRP RRBs-XV schedule: Office Assistant Prelims on 6, 12 and 13 December 2026, Mains on 30 January 2027.'),
   'upsc-epfo': ('UPSC EPFO APFC Recruitment Test 2026', '2026-12-20', 'UPSC Special Advertisement 52/2026 (80 APFC posts): pen-and-paper Recruitment Test on 20 December 2026.'),
   'appsc-analyst': ('APPSC Analyst Grade-II written examination', None, 'Applications 13 October to 2 November 2026, reported extended to 12 November (Notification 21/2026); APPSC has not announced the exam date yet.'),
+  'appsc-ae': ('APPSC Assistant Engineer written examination', None, 'The last AE papers were held in January 2026 (Notification 20/2025); APPSC has not announced the date of a new AE exam here yet.'),
   'appsc-aee': ('APPSC Assistant Executive Engineer written examination (CBRT)', None, 'Applications for 503 posts (Notification 27/2026) closed on 22 November 2026; APPSC has not announced the exam date yet.'),
   'appsc-env-engineer': ('APPSC Assistant Environmental Engineer written examination', None, 'Applications closed on 9 November 2026 (Notification 08/2026, extended from 27 October); APPSC has not announced the exam date yet.'),
   'appsc-fro': ('APPSC Forest Range Officer written examination', None, 'Applications 16 October to 12 November 2026 (Notification 16/2026, extended); APPSC has not announced the exam date yet.'),
@@ -13728,6 +13812,7 @@ EXAM_NOTIF = {
     'appsc-fro': 'appsc-fro-notification-2026.html', 'appsc-amvi': 'appsc-amvi-notification-2026.html',
     'appsc-eo': 'appsc-eo-grade-3-notification-2026.html', 'appsc-analyst': 'appsc-analyst-grade-2-notification-2026.html',
     'appsc-env-engineer': 'appsc-assistant-environmental-engineer-notification-2026.html',
+    'appsc-ae': 'appsc-ae-notification-2025.html',
     'appsc-aee': 'appsc-aee-notification-2026.html',
     'ap-police-si': 'ap-police-si-notification-2026.html', 'ap-police-constable': 'ap-police-constable-notification-2026.html',
     'ap-dsc': 'ap-dsc-2026-notification.html', 'tgpsc-amvi': 'tgpsc-amvi-notification.html',
