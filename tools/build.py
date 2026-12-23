@@ -870,7 +870,7 @@ def _gd(pid, day, shift, time_, file_, y=2025):
                 title=f'SSC GD Constable {y}, {day} {y}, Shift {shift}', notif=f'Shift {shift} ({time_}) · SSC key', held=f'{day} {y}',
                 key="SSC's answer key as marked on the candidate's response sheet", fmt='mcq',
                 slug=f'ssc-gd-constable-{y}-{day.lower().replace(" ", "-")}-shift-{shift}-question-paper-with-answers',
-                alt='CBE', kwname=f'SSC GD Constable {y} ({day} Shift {shift})', hi_paper=f'({day.replace("February", "फ़रवरी")}, पाली {shift})', blurb=GD_BLURB if y != 2024 else GD_BLURB24, mins=60, hi_own=True)
+                alt='CBE', kwname=f'SSC GD Constable {y} ({day} Shift {shift})', hi_paper=f'({day.replace("February", "फ़रवरी").replace("May", "मई")}, पाली {shift})', blurb=GD_BLURB if y != 2024 else GD_BLURB24, mins=60, hi_own=True)
 GD_PAPERS = [
   _gd('g25d04s1', '4 February', 1, '9:00 AM', 'gd-2025-04feb-shift1.txt'),
   _gd('g25d04s2', '4 February', 2, '12:00 PM', 'gd-2025-04feb-shift2.txt'),
@@ -922,6 +922,8 @@ GD_PAPERS = [
   _gd('g24d20s1', '20 February', 1, '9:00 AM', 'gd-2024-20feb-shift1.txt', 2024),
   _gd('g24d20s2', '20 February', 2, '11:30 AM', 'gd-2024-20feb-shift2.txt', 2024),
   _gd('g24d20s3', '20 February', 3, '2:30 PM', 'gd-2024-20feb-shift3.txt', 2024),
+  _gd('g26m29s1', '29 May', 1, '10:00 AM', 'gd-2026-29may-shift1.txt', 2026),   # 23 Dec 2026 (ChatGPT traffic)
+  _gd('g26m29s3', '29 May', 3, '4:30 PM', 'gd-2026-29may-shift3.txt', 2026),
 ]
 GD_SUBJECTS = [
   ('rea', 'General Intelligence & Reasoning', 'reasoning', ['Analogy & Classification', 'Series', 'Coding-Decoding', 'Blood Relations & Directions', 'Arrangement & Puzzles', 'Syllogism & Statements', 'Mathematical Operations', 'Non-verbal Reasoning', 'Miscellaneous Reasoning']),
@@ -996,7 +998,7 @@ def gd_text():
         days = sorted({p['held'] for p in have if p['year'] == y}, key=lambda d: _dt.datetime.strptime(d, '%d %B %Y'))
         dl = [d.replace(f' {y}', '') for d in days]
         dt.append((' and '.join(dl) if len(dl) <= 2 else f"{dl[0].split()[0]} to {dl[-1]}") + f' {y}')
-    dtxt = ' and '.join(dt) or '2025'
+    dtxt = (', '.join(dt[:-1]) + ' and ' + dt[-1] if len(dt) > 2 else ' and '.join(dt)) or '2025'   # three years: commas (23 Dec 2026)
     return dict(n=len(have), years=yr, days=dtxt,
                 what=f'{len(have)} shift paper{"s" if len(have) != 1 else ""} of the ' + (' and '.join(str(y) for y in years[::-1]) + ' exams' if len(years) > 1 else f'{yr} exam'))
 

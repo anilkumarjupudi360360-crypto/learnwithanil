@@ -1022,7 +1022,7 @@ async def main():
             if e_ == 'dsssb' and (n_ != 6 or 'Junior Secretariat Assistant' not in top_): errors.append(f'{_pd}/papers/: the 6 DSSSB papers are not all in the table')
             if e_ == 'ugc-net' and (n_ != 28 or '8 July 2018' not in top_ or '10 July 2016' not in top_): errors.append(f'{_pd}/papers/: the 28 UGC NET papers are not all in the table')
             if (e_ == 'upsc-cds' and (n_ != 23 or top_.count('7 February 2021') < 3)) or (e_ == 'upsc-nda' and (n_ != 18 or top_.count('18 April 2021') < 2)): errors.append(f'{_pd}/papers/: the 2021 papers of this exam are not all in the table')   # 21 Dec 2026
-            if e_ == 'ssc-gd' and (n_ != 45 or top_.count('20 February 2024') < 3): errors.append(f'{_pd}/papers/: the 45 SSC GD shifts, with the three of 20 February 2024, are not all in the table')
+            if e_ == 'ssc-gd' and (n_ != 47 or top_.count('20 February 2024') < 3): errors.append(f'{_pd}/papers/: the 47 SSC GD shifts, with the three of 20 February 2024, are not all in the table')
             if e_ == 'ssc-mts' and (n_ != 15 or any(top_.count(x_) < 3 for x_ in ('7 July 2022', '8 July 2022', '14 September 2023', '30 September 2024'))): errors.append(f'{_pd}/papers/: the 15 SSC MTS shifts of 2022, 2023 and 2024 are not all in the table')
             if e_ == 'ssc-cgl' and (n_ != 24 or top_.count('14 July 2023') < 4 or '13 September 2025' not in top_ or '14 September 2025' not in top_): errors.append(f'{_pd}/papers/: the 24 SSC CGL papers, with all four shifts of 14 July 2023, are not all in the table')
             if e_ == 'appsc-group-2' and top_.count('Notification 11/2023') < 3: errors.append(f'{_pd}/papers/: the notification is not shown under the papers')
