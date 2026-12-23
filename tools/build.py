@@ -6592,7 +6592,7 @@ def exam_confs():
                        'nutrients with soil testing, DRIS and STCR. Every soil science question of the 2017 Agricultural Officer paper and KEA\'s 2026 Horticulture papers is solved '
                        'inside the chapters with the official answer, with exam traps, quick-revision boxes and 10 practice MCQs per chapter.'),
            notes_line='Soil Science & Agricultural Chemistry book: the whole syllabus unit in 12 chapters, 48 KEA and Karnataka agriculture questions solved with the official answer, 120 practice MCQs.',
-           notes_tile='1 Learn with Anil book: Soil Science & Agricultural Chemistry for the Specific Paper, with 48 KEA questions solved and 120 practice MCQs.',
+           notes_tile='5 Learn with Anil books for the Specific Paper: Agronomy; Soil Science & Agricultural Chemistry; Agricultural Entomology; Plant Pathology; Genetics, Plant Breeding, Seed Science & Biotechnology. Every KEA question on each subject solved, with 825 practice MCQs.',
            slugp='kea-ao-aao', papers=KAO_PAPERS, subjects=KAO_SUBJECTS, faq=FAQ_KAO, board='KEA', l2=L2_KN, pb='/kea-ao-aao/',
            keyname="the official key (final master key 2017; KEA's revised keys 2026)", keyshort="the official final keys",
            kn_name='ಕೃಷಿ ಅಧಿಕಾರಿ ಮತ್ತು ಸಹಾಯಕ ಕೃಷಿ ಅಧಿಕಾರಿ', subj_te=KAO_SUBJ_KN,
