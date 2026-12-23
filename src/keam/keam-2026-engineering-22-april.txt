@@ -1,0 +1,1436 @@
+# KEAM 2026 Engineering, 22 April 2026: CEE Kerala's own final answer key PDF (cee.kerala.gov.in/keam2026/anskey), which prints each of the 150 questions (Mathematics 75, Physics 45, Chemistry 30) with five options and the correct option. Cancelled by CEE and left out: 1, 6, 7, 20, 66, 81, 110.
+
+Q 2 | mat | Functions & Algebra
+The inverse function of f(x) = λx + 1, x ∈ ℝ is itself. Then the value of λ is
+(1) 1
+(2) −1
+(3) 1/2
+(4) −1/2
+(5) 2
+= 2
+~ A self-inverse function satisfies f(f(x)) = x. Here f(f(x)) = λ(λx + 1) + 1 = λ²x + λ + 1, so we need λ² = 1 and λ + 1 = 0, giving λ = −1 (indeed f(x) = 1 − x is its own inverse).
+
+Q 3 | mat | Functions & Algebra
+If f(x) = x + 1, and g(x) = x³, then f⁻¹(g(x)) is equal to
+(1) x − 1
+(2) x³ + 2
+(3) x + 1
+(4) x³ + x
+(5) x³ − 1
+= 5
+~ From y = x + 1 we get f⁻¹(y) = y − 1. So f⁻¹(g(x)) = g(x) − 1 = x³ − 1.
+
+Q 4 | mat | Functions & Algebra
+The range of f(x) = [cos x], where [x] is the greatest integer less than or equal to x, is
+(1) (−1, 1)
+(2) {−1, 0}
+(3) {1, 0}
+(4) {−1, 0, 1}
+(5) [−1, 1]
+= 4
+~ cos x takes every value in [−1, 1]. Its integer part is −1 when cos x ∈ [−1, 0), 0 when cos x ∈ [0, 1), and 1 when cos x = 1. So the range is {−1, 0, 1}.
+
+Q 5 | mat | Complex Numbers
+The equation Im((1 − i)z) = 1 represents the line
+(1) y = x + 1
+(2) y = 1 − x
+(3) y = x − 1
+(4) y = x + 2
+(5) y = −x − 1
+= 1
+~ Put z = x + iy: (1 − i)(x + iy) = x + iy − ix + y = (x + y) + i(y − x). Its imaginary part is y − x, so y − x = 1, i.e. y = x + 1.
+
+Q 8 | mat | Complex Numbers
+The value of (√3/2 + i/2)³ + (√3/2 − i/2)³ is equal to
+(1) 3√3
+(2) 2√3
+(3) 2
+(4) 0
+(5) −1
+= 4
+~ √3/2 ± i/2 = cos(π/6) ± i sin(π/6). By De Moivre, their cubes are cos(π/2) ± i sin(π/2) = ±i. Their sum is i + (−i) = 0.
+
+Q 9 | mat | Functions & Algebra
+The 3ʳᵈ and 6ᵗʰ terms of a G.P. are, respectively, 108 and −32. Then the first term is
+(1) −81
+(2) −243
+(3) 243
+(4) 81
+(5) 27
+= 3
+~ ar² = 108 and ar⁵ = −32, so r³ = −32/108 = −8/27 and r = −2/3. Then a = 108/r² = 108 × 9/4 = 243.
+
+Q 10 | mat | Functions & Algebra
+The three geometric means between 4 and 324 are
+(1) 12, 46, 108
+(2) 12, 36, 128
+(3) 14, 36, 108
+(4) 12, 36, 98
+(5) 12, 36, 108
+= 5
+~ Inserting 3 G.M.s gives a G.P. of 5 terms: 4r⁴ = 324, so r⁴ = 81 and r = 3. The means are 12, 36, 108.
+
+Q 11 | mat | Functions & Algebra
+If the 3ʳᵈ, 7ᵗʰ, 11ᵗʰ terms of a geometric progression are a, b, c respectively, then (ac)⁴ =
+(1) b⁸
+(2) b⁶
+(3) b⁴
+(4) b²
+(5) b¹²
+= 1
+~ The 3rd, 7th and 11th terms are equally spaced (gap 4), so they are themselves in G.P.: b² = ac. Hence (ac)⁴ = (b²)⁴ = b⁸.
+
+Q 12 | mat | Functions & Algebra
+If a, x, y, b are in G.P., then (x + y)² =
+(1) (a + x)(y + b)
+(2) (b + x)(y + a)
+(3) (a + 2x)(y + b)
+(4) (a + x)(y + 2b)
+(5) (a + 2x)(y + 2b)
+= 1
+~ Let the ratio be r: x = ar, y = ar², b = ar³. Then (x + y)² = a²r²(1 + r)². Also (a + x)(y + b) = a(1 + r) · ar²(1 + r) = a²r²(1 + r)², which matches.
+
+Q 13 | mat | Functions & Algebra
+The number of 3-digit even numbers that can be formed with the digits 0, 1, 2, 3, 4, 5, 6 are
+(1) 30
+(2) 75
+(3) 105
+(4) 140
+(5) 150
+= 3
+~ Without repeating digits: if the unit digit is 0, the other two places can be filled in 6 × 5 = 30 ways. If the unit digit is 2, 4 or 6, the hundreds digit has 5 choices (not 0, not the unit digit) and the tens digit 5 choices, giving 3 × 5 × 5 = 75. Total = 30 + 75 = 105.
+
+Q 14 | mat | Functions & Algebra
+A cricket team of 11 players from 16 players is to be selected. If three particular players are always included in the team, then the number of ways of selecting the team is
+(1) 1287
+(2) 1187
+(3) 1117
+(4) 1298
+(5) 1349
+= 1
+~ With 3 players fixed, choose the remaining 8 from the other 13 players: ¹³C₈ = ¹³C₅ = 1287.
+
+Q 15 | mat | Functions & Algebra
+If six persons are to be selected to form a committee from a group of seven women and four men so that at least three women are there on the committee, then the number of ways it can be done, is
+(1) 641
+(2) 545
+(3) 591
+(4) 441
+(5) 139
+= 4
+~ Count by number of women: 3W 3M = ⁷C₃ × ⁴C₃ = 35 × 4 = 140; 4W 2M = 35 × 6 = 210; 5W 1M = 21 × 4 = 84; 6W = ⁷C₆ = 7. Total = 140 + 210 + 84 + 7 = 441.
+
+Q 16 | mat | Functions & Algebra
+If the coefficient of y³ in the binomial expansion of (2α − y/2)⁸ is −7, then the value of α is equal to
+(1) 1/2
+(2) 2
+(3) 3
+(4) 6
+(5) 8
+= 1
+~ The y³ term is ⁸C₃ (2α)⁵ (−1/2)³ y³ = 56 × 32α⁵ × (−1/8) y³ = −224α⁵ y³. Setting −224α⁵ = −7 gives α⁵ = 1/32, so α = 1/2.
+
+Q 17 | mat | Functions & Algebra
+Let (1 + ax)(1 − 2x)³ = ∑ (n = 0 to 4) aₙxⁿ, where a is a constant. If a₂ = 0, then the value of a is
+(1) 1
+(2) 9
+(3) 3
+(4) 5
+(5) 2
+= 5
+~ (1 − 2x)³ = 1 − 6x + 12x² − 8x³. The x² coefficient of the product is 12 + a(−6) = 12 − 6a. Setting it to 0 gives a = 2.
+
+Q 18 | mat | Matrices & Determinants
+The value of |sin 30° cos 30° sin(30° + 75°); sin 45° cos 45° sin(45° + 75°); sin 60° cos 60° sin(60° + 75°)| is equal to
+(1) −2
+(2) −1
+(3) 0
+(4) 1
+(5) 2
+= 3
+~ In each row sin(θ + 75°) = sin θ cos 75° + cos θ sin 75°, so C₃ = cos 75° · C₁ + sin 75° · C₂. Applying C₃ → C₃ − cos 75° C₁ − sin 75° C₂ makes the third column zero, so the determinant is 0.
+
+Q 19 | mat | Matrices & Determinants
+If A is a non-singular matrix of order n satisfying the matrix equation I + A + A² + A³ + … + A¹⁰ = O, where I and O are, respectively, unit and null matrices of order n, then A¹⁰ =
+(1) A⁻¹
+(2) I
+(3) A
+(4) I + A
+(5) O
+= 1
+~ Multiply the equation by (I − A): (I − A)(I + A + … + A¹⁰) = I − A¹¹ = O, so A¹¹ = I. Since A is non-singular, A · A¹⁰ = I gives A¹⁰ = A⁻¹.
+
+Q 21 | mat | Functions & Algebra
+If (21x − 6)/4 − 9 ≤ 0 and (x − 1)/3 + 1 ≥ 0, x ∈ ℝ, then x lies in the interval
+(1) [−2, 1]
+(2) [−2, 2]
+(3) [−1, 2]
+(4) [2, 4]
+(5) [−2, 4]
+= 2
+~ First: 21x − 6 ≤ 36, so 21x ≤ 42 and x ≤ 2. Second: x − 1 ≥ −3, so x ≥ −2. Together x ∈ [−2, 2].
+
+Q 22 | mat | Functions & Algebra
+If |2x − 3| < 5, x ∈ ℝ, then x lies in the interval
+(1) [−1, 1]
+(2) [−1, 4]
+(3) (−1, 4)
+(4) (−2, 4)
+(5) [−2, 4]
+= 3
+~ |2x − 3| < 5 means −5 < 2x − 3 < 5, i.e. −2 < 2x < 8, so −1 < x < 4: the open interval (−1, 4).
+
+Q 23 | mat | Trigonometry
+The value of √3(sin 40° + sin 20°)/(cos 40° + cos 20°) is
+(1) 1
+(2) √3
+(3) √2
+(4) 1/2
+(5) 0
+= 1
+~ Sum-to-product: sin 40° + sin 20° = 2 sin 30° cos 10° and cos 40° + cos 20° = 2 cos 30° cos 10°. The ratio is tan 30° = 1/√3, so the value is √3 × 1/√3 = 1.
+
+Q 24 | mat | Trigonometry
+If sec²θ + tan²θ = 7, 0 < θ < π/2, then tan 2θ is equal to
+(1) 1
+(2) √3
+(3) √2
+(4) −√3
+(5) 0
+= 4
+~ sec²θ = 1 + tan²θ, so 1 + 2tan²θ = 7 and tan²θ = 3. In (0, π/2), tan θ = √3, θ = π/3. Then tan 2θ = tan(2π/3) = −√3.
+
+Q 25 | mat | Trigonometry
+The value of (tan 75° + tan 15°)/(tan 75° − tan 15°) is equal to
+(1) 1/√3
+(2) √3
+(3) 1
+(4) −√3
+(5) 2/√3
+= 5
+~ Write tan as sin/cos and multiply through by cos 75° cos 15°: the ratio becomes sin(75° + 15°)/sin(75° − 15°) = sin 90°/sin 60° = 1/(√3/2) = 2/√3.
+
+Q 26 | mat | Trigonometry
+The value of 4 cos 36° cos 72° is equal to
+(1) 1
+(2) 2
+(3) √2
+(4) 2
+(5) 0
+= 1
+~ cos 36° = (√5 + 1)/4 and cos 72° = sin 18° = (√5 − 1)/4. So 4 cos 36° cos 72° = 4(5 − 1)/16 = 1.
+
+Q 27 | mat | Trigonometry
+Let f(x) = (8 sin x + 15 cos x + 3)² − 15, x ∈ ℝ. Then the maximum value of f is
+(1) 325
+(2) 365
+(3) 385
+(4) 430
+(5) 455
+= 3
+~ 8 sin x + 15 cos x ranges over [−17, 17] since √(8² + 15²) = 17. So 8 sin x + 15 cos x + 3 ranges over [−14, 20], whose largest square is 400. Maximum f = 400 − 15 = 385.
+
+Q 28 | mat | Trigonometry
+The value of cos⁻¹(cos(2π/3)) + sin⁻¹(sin(2π/3)) is equal to
+(1) −π/2
+(2) −2π/2
+(3) π/2
+(4) π/3
+(5) π
+= 5
+~ 2π/3 lies in [0, π], so cos⁻¹(cos(2π/3)) = 2π/3. sin(2π/3) = sin(π/3) and π/3 ∈ [−π/2, π/2], so sin⁻¹(sin(2π/3)) = π/3. Sum = 2π/3 + π/3 = π.
+
+Q 29 | mat | Trigonometry
+The value of tan²(sec⁻¹(3)) is
+(1) 8
+(2) 4
+(3) 6
+(4) 1
+(5) 10
+= 1
+~ Let θ = sec⁻¹ 3, so sec θ = 3. Then tan²θ = sec²θ − 1 = 9 − 1 = 8.
+
+Q 30 | mat | Trigonometry
+The value of tan⁻¹((cos x − √3 sin x)/(√3 cos x + sin x)), where 0 < x < π/2 is
+(1) π/6 − x
+(2) π/4 − x
+(3) π/3 − x
+(4) π/2 − x
+(5) π − x
+= 1
+~ Divide top and bottom by cos x: (1 − √3 tan x)/(√3 + tan x) = (1/√3 − tan x)/(1 + (1/√3) tan x) = tan(π/6 − x). For 0 < x < π/2, π/6 − x lies in (−π/3, π/6) ⊂ (−π/2, π/2), so the value is π/6 − x.
+
+Q 31 | mat | Coordinate Geometry
+The x-intercept and y-intercept of a line are three times and four times of the x-intercept and y-intercept of the line 3x + 2y = 6, respectively. Then the equation of the line is
+(1) 2x − y = 12
+(2) 2x + y = 12
+(3) 2x − y = −12
+(4) x + 2y = 12
+(5) 2x + 2y = 12
+= 2
+~ 3x + 2y = 6 is x/2 + y/3 = 1, intercepts 2 and 3. The new intercepts are 6 and 12: x/6 + y/12 = 1, i.e. 2x + y = 12.
+
+Q 32 | mat | Coordinate Geometry
+If the foot of the perpendicular drawn from the origin to the line y = mx + c is (1, 1) then the value of m and c are, respectively,
+(1) 1 and 2
+(2) 1 and −2
+(3) −1 and 2
+(4) 2 and 2
+(5) −1 and −2
+= 3
+~ The perpendicular from the origin to (1, 1) has slope 1, so the line has slope m = −1. It passes through (1, 1): 1 = −1 + c, so c = 2.
+
+Q 33 | mat | Coordinate Geometry
+The perpendicular distance between the lines 3x + 4y − 6 = 0 and 6x + 8y + 18 = 0 is
+(1) 15
+(2) 12
+(3) 9
+(4) 3
+(5) 0
+= 4
+~ The second line is 3x + 4y + 9 = 0, parallel to the first. Distance = |9 − (−6)|/√(3² + 4²) = 15/5 = 3.
+
+Q 34 | mat | Coordinate Geometry
+If the circle x² + y² − 6x − 12y − 55 = 0 intercepts the x-axis at two points A and B, then |AB| is equal to
+(1) 6
+(2) 8
+(3) 10
+(4) 12
+(5) 16
+= 5
+~ Put y = 0: x² − 6x − 55 = 0, i.e. (x − 11)(x + 5) = 0, so x = 11 and x = −5. |AB| = 11 − (−5) = 16.
+
+Q 35 | mat | Coordinate Geometry
+If the focus and vertex of a parabola are at a distance of 3 units and 6 units, respectively, from the origin on the positive x-axis, then the equation of the parabola is
+(1) y² = −12(x − 6)
+(2) y² = −9(x − 6)
+(3) y² = −16(x − 6)
+(4) y = 16(x − 6)²
+(5) y² = 14(x − 6)
+= 1
+~ Vertex (6, 0), focus (3, 0): the focus is 3 units to the left, so a = 3 and the parabola opens towards −x. Equation: y² = −4a(x − 6) = −12(x − 6).
+
+Q 36 | mat | Coordinate Geometry
+If the foci and vertices of an ellipse are respectively (±2, 0) and (±3, 0) then its eccentricity is
+(1) 2/3
+(2) √5/3
+(3) √2/3
+(4) 1/2
+(5) 1/√2
+= 1
+~ Vertices give a = 3 and foci give ae = 2. So e = 2/3.
+
+Q 37 | mat | Coordinate Geometry
+The equation of a hyperbola is 9x² − 16y² = 144. If A and S are, respectively, the focus and the vertex of one section of the hyperbola, then the length of AS is
+(1) 5/2
+(2) 3/2
+(3) 1/2
+(4) 2
+(5) 1
+= 5
+~ x²/16 − y²/9 = 1, so a = 4, b = 3 and ae = √(16 + 9) = 5. On the same branch the vertex is (4, 0) and the focus (5, 0), so AS = 5 − 4 = 1.
+
+Q 38 | mat | Vector Algebra
+If the angle between the vectors a⃗ = xî + 3ĵ + k̂ and b⃗ = xî − xĵ + 2k̂ is acute, then x lies in
+(1) (−∞, −1) ∪ (1, ∞)
+(2) (−∞, −1) ∪ (2, ∞)
+(3) (−∞, 1) ∪ (2, ∞)
+(4) (−∞, 0) ∪ (1, ∞)
+(5) (−∞, 0) ∪ (2, ∞)
+= 3
+~ The angle is acute when a⃗ · b⃗ > 0: x² − 3x + 2 > 0, i.e. (x − 1)(x − 2) > 0. So x < 1 or x > 2: (−∞, 1) ∪ (2, ∞).
+
+Q 39 | mat | Vector Algebra
+Let OP⃗ = 2î − 2ĵ − 2k̂ and OQ⃗ = 2î + ĵ + 2k̂. If the point R lies on PQ⃗ and OR⃗ bisects the angle ∠POQ, then 2OR⃗ is
+(1) 4î − ĵ + k̂
+(2) 4î − ĵ − k̂
+(3) 4î + ĵ + k̂
+(4) 4î + ĵ − k̂
+(5) −4î + ĵ + k̂
+= 1
+~ The internal bisector from O meets PQ at R dividing it in the ratio OP : OQ. The keyed answer corresponds to OP⃗ = 2î − 2ĵ − k̂ (so |OP⃗| = 3 = |OQ⃗|): then R is the midpoint of PQ, OR⃗ = (2î − ĵ/2 + k̂/2), and 2OR⃗ = 4î − ĵ + k̂. (With the k̂-coefficient −2 as printed, |OP⃗| = 2√3 and R = (3P + 2√3Q)/(3 + 2√3), which matches no option.)
+
+Q 40 | mat | Vector Algebra
+If a⃗ × (î − ĵ + k̂) = (î − ĵ + k̂) × b⃗ and |a⃗ + b⃗| = 3√3, then the possible values of (a⃗ + b⃗) · (3î + 2ĵ + k̂) are
+(1) ±1
+(2) ±2
+(3) ±4
+(4) ±6
+(5) ±8
+= 4
+~ (î − ĵ + k̂) × b⃗ = −b⃗ × (î − ĵ + k̂), so (a⃗ + b⃗) × (î − ĵ + k̂) = 0⃗ and a⃗ + b⃗ = λ(î − ĵ + k̂). |λ|√3 = 3√3 gives λ = ±3. Then (a⃗ + b⃗) · (3î + 2ĵ + k̂) = λ(3 − 2 + 1) = 2λ = ±6.
+
+Q 41 | mat | Vector Algebra
+Let the three vectors a⃗, b⃗, and c⃗ be pairwise non-collinear vectors. If a⃗ + 2b⃗ is collinear with c⃗ and if b⃗ + 2c⃗ is collinear with a⃗, then a⃗ + 2b⃗ + 5c⃗ is equal to
+(1) 0⃗
+(2) a⃗
+(3) b⃗
+(4) c⃗
+(5) 2a⃗
+= 4
+~ Let a⃗ + 2b⃗ = λc⃗ and b⃗ + 2c⃗ = μa⃗. Then a⃗ + 2b⃗ + 4c⃗ = (λ + 4)c⃗ and also = a⃗ + 2μa⃗ = (1 + 2μ)a⃗. As a⃗ and c⃗ are not collinear, both sides are 0⃗, so a⃗ + 2b⃗ + 4c⃗ = 0⃗ and a⃗ + 2b⃗ + 5c⃗ = c⃗.
+
+Q 42 | mat | Coordinate Geometry
+The angle between the lines r⃗ = (3 + α)î + 2(1 + α)ĵ + 2(−2 + α)k̂ and r⃗ = (5 + 3β)î + 2(1 + β)ĵ + 6β k̂, where α and β are parameters, is
+(1) cos⁻¹(17/21)
+(2) cos⁻¹(19/12)
+(3) cos⁻¹(9/21)
+(4) 2cos⁻¹(19/21)
+(5) cos⁻¹(19/21)
+= 5
+~ The direction vectors are the coefficients of the parameters: (1, 2, 2) and (3, 2, 6), with magnitudes 3 and 7. cos θ = (3 + 4 + 12)/(3 × 7) = 19/21, so θ = cos⁻¹(19/21).
+
+Q 43 | mat | Coordinate Geometry
+The equation of line which is parallel to (2 − x)/(−3) = (y − 2)/2 = (z − 4)/1 and passing through the point (1, 1, 1), is
+(1) (x − 1)/3 = (y − 1)/2 = (z + 1)/1
+(2) (x − 1)/3 = (y − 1)/2 = (z − 1)/1
+(3) (x − 1)/3 = (y − 1)/(−2) = (z − 1)/1
+(4) (x − 1)/(−3) = (y − 1)/2 = (z − 1)/1
+(5) (x − 1)/3 = (y − 1)/2 = (z + 1)/(−1)
+= 2
+~ (2 − x)/(−3) = (x − 2)/3, so the given line has direction ratios 3, 2, 1. The parallel line through (1, 1, 1) is (x − 1)/3 = (y − 1)/2 = (z − 1)/1.
+
+Q 44 | mat | Coordinate Geometry
+The shortest distance between the lines r⃗ = î + ĵ + 3k̂ + λ(2î + 2ĵ + k̂) and r⃗ = (2μ + 1)î + (2μ − 1)ĵ + (μ + 1)k̂, where λ and μ are parameters, is
+(1) 1
+(2) 6
+(3) 3
+(4) 4
+(5) 2
+= 5
+~ The second line is î − ĵ + k̂ + μ(2î + 2ĵ + k̂), so the lines are parallel with b⃗ = (2, 2, 1), |b⃗| = 3. a⃗₂ − a⃗₁ = (0, −2, −2) and (0, −2, −2) × (2, 2, 1) = (2, −4, 4), magnitude 6. Distance = 6/3 = 2.
+
+Q 45 | mat | Coordinate Geometry
+The vector form of the straight line (x − 2)/1 = (y − 1)/(−1) = (z − 1)/(−2) is
+(1) r⃗ = (2 + μ)î + (1 − μ)ĵ + (1 + 2μ)k̂
+(2) r⃗ = (2 + μ)î + (1 + μ)ĵ + (1 − 2μ)k̂
+(3) r⃗ = (2 + μ)î + (1 − 2μ)ĵ + (1 − 2μ)k̂
+(4) r⃗ = (2 + 3μ)î + (1 − μ)ĵ + (1 − 2μ)k̂
+(5) r⃗ = (2 + μ)î + (1 − μ)ĵ + (1 − 2μ)k̂
+= 5
+~ Set each ratio equal to μ: x = 2 + μ, y = 1 − μ, z = 1 − 2μ. So r⃗ = (2 + μ)î + (1 − μ)ĵ + (1 − 2μ)k̂.
+
+Q 46 | mat | Probability & Statistics
+The combined mean age of a group of boys and girls in a school is 12. If the mean of the boys in that group is 14 and the mean of the girls is 9, then the percentage of boys in that group is
+(1) 24%
+(2) 36%
+(3) 40%
+(4) 60%
+(5) 85%
+= 4
+~ Let p be the fraction of boys: 14p + 9(1 − p) = 12, so 5p = 3 and p = 0.6. Boys are 60% of the group.
+
+Q 47 | mat | Probability & Statistics
+If the mean and standard deviation of 10 observations are 24 and 4 respectively, then the sum of the squares of all observations is
+(1) 5920
+(2) 5820
+(3) 5720
+(4) 5640
+(5) 5660
+= 1
+~ σ² = ∑x²/n − x̄², so ∑x² = n(σ² + x̄²) = 10(16 + 576) = 5920.
+
+Q 48 | mat | Probability & Statistics
+If P(A/B) = 1/2, P(B/A) = 1/3 and P(A ∩ B) = 1/6 then P(A ∪ B) is
+(1) 1/3
+(2) 1/2
+(3) 2/9
+(4) 1/6
+(5) 2/3
+= 5
+~ P(B) = P(A ∩ B)/P(A/B) = (1/6)/(1/2) = 1/3 and P(A) = P(A ∩ B)/P(B/A) = (1/6)/(1/3) = 1/2. P(A ∪ B) = 1/2 + 1/3 − 1/6 = 2/3.
+
+Q 49 | mat | Probability & Statistics
+A box contains 5 white balls, one red ball and 4 black balls. If three balls are drawn at random, then the probability of getting no red ball is
+(1) 1/10
+(2) 3/10
+(3) 7/10
+(4) 9/10
+(5) 3/5
+= 3
+~ There are 10 balls, 9 of them not red. P(no red) = ⁹C₃/¹⁰C₃ = 84/120 = 7/10.
+
+Q 50 | mat | Functions & Algebra
+The domain of the function f(x) = √((x + 1)/(2 − x)) is
+(1) [1, 2)
+(2) [−1, 2]
+(3) [−1, 2)
+(4) [−1, 3)
+(5) (−1, 3)
+= 3
+~ Need (x + 1)/(2 − x) ≥ 0 with x ≠ 2. The sign chart gives −1 ≤ x < 2, so the domain is [−1, 2).
+
+Q 51 | mat | Calculus
+The value of lim(x→2⁺) ([x] − 2)/(x − 2) is
+(1) −2
+(2) 4
+(3) 2
+(4) 1
+(5) 0
+= 5
+~ For x slightly greater than 2, [x] = 2, so the numerator is 0 while the denominator is a small positive number. The expression is 0 throughout, so the right-hand limit is 0.
+
+Q 52 | mat | Calculus
+Let f(x) = { ax + 3, x < 1 ; 4x/a, x ≥ 1 }. If lim(x→1) f(x) exists, then the possible values of a are
+(1) −1, −4
+(2) 1, −4
+(3) 4, −4
+(4) 4, −1
+(5) 1, 4
+= 2
+~ Left limit at 1 is a + 3 and right limit is 4/a. Equating: a² + 3a − 4 = 0, i.e. (a + 4)(a − 1) = 0, so a = 1 or a = −4.
+
+Q 53 | mat | Calculus
+The value of lim(x→0) (√(1 + 3x) − √(1 − 3x))/x is
+(1) 0
+(2) 1
+(3) 1/3
+(4) 1/2
+(5) 3
+= 5
+~ Rationalise: the expression equals 6x/[x(√(1 + 3x) + √(1 − 3x))] = 6/(√(1 + 3x) + √(1 − 3x)). As x → 0 this tends to 6/2 = 3.
+
+Q 54 | mat | Functions & Algebra
+The range of the function f(x) = (1/3)^(3 + sin x) is
+(1) [−1/9, 1/81]
+(2) [−1/9, 1/3]
+(3) [1/9, 1/3]
+(4) [1/81, 1/9]
+(5) [1/81, 1/3]
+= 4
+~ 3 + sin x takes all values in [2, 4]. Since (1/3)ᵗ is decreasing, f ranges from (1/3)⁴ = 1/81 to (1/3)² = 1/9: range [1/81, 1/9].
+
+Q 55 | mat | Calculus
+If f(x) = 1/(2x − 4), then the point(s) of discontinuity of f(f(x)) is/are
+(1) 2, 9/4
+(2) 3, 4
+(3) 1, 3
+(4) 4
+(5) 3
+= 1
+~ f(f(x)) fails to be defined where f(x) is undefined (x = 2) and where f(x) = 2, the point where f itself is undefined. 1/(2x − 4) = 2 gives 2x − 4 = 1/2, x = 9/4. So the discontinuities are x = 2 and x = 9/4.
+
+Q 56 | mat | Calculus
+If f′(5) = 3/5, then the value of lim(h→0) (f(5 + 10h) − f(5))/h is equal to
+(1) 1
+(2) 2
+(3) 3
+(4) 5
+(5) 6
+= 5
+~ Write the limit as 10 × [f(5 + 10h) − f(5)]/(10h) → 10 f′(5) = 10 × 3/5 = 6.
+
+Q 57 | mat | Calculus
+If f(x) = |x|/x², then f′(2) is equal to
+(1) 1/2
+(2) 1/4
+(3) −1/2
+(4) −1/4
+(5) −1/6
+= 4
+~ Near x = 2, |x| = x, so f(x) = 1/x and f′(x) = −1/x². Hence f′(2) = −1/4.
+
+Q 58 | mat | Calculus
+If f(x) = tan⁻¹((3 cos x − 5 sin x)/(5 cos x + 3 sin x)), then the value f′(1) is
+(1) 1
+(2) 1/2
+(3) 1/4
+(4) −1
+(5) −1/4
+= 4
+~ Divide by 5 cos x: (3/5 − tan x)/(1 + (3/5) tan x) = tan(α − x) with tan α = 3/5. So f(x) = tan⁻¹(3/5) − x (up to a constant on each interval), giving f′(x) = −1 and f′(1) = −1.
+
+Q 59 | mat | Calculus
+If f(x) = (2x + 3)e^(5x), then f″(1) − 10f′(1) is equal to
+(1) 250e⁵
+(2) 125e⁵
+(3) 25e⁵
+(4) −25e⁵
+(5) −125e⁵
+= 5
+~ f′(x) = e^(5x)[2 + 5(2x + 3)] = e^(5x)(10x + 17) and f″(x) = e^(5x)[10 + 5(10x + 17)] = e^(5x)(50x + 95). At x = 1: f″(1) = 145e⁵, f′(1) = 27e⁵. So f″(1) − 10f′(1) = (145 − 270)e⁵ = −125e⁵.
+
+Q 60 | mat | Calculus
+The function f(x) = 2x³ − 15x² + 36x − 24 is strictly decreasing in the interval is
+(1) (2, 3)
+(2) (1, 3)
+(3) (2, 4)
+(4) (1, 4)
+(5) (2, 5)
+= 1
+~ f′(x) = 6x² − 30x + 36 = 6(x − 2)(x − 3), which is negative exactly for 2 < x < 3. So f is strictly decreasing on (2, 3).
+
+Q 61 | mat | Calculus
+The distance s in meters travelled by a particle in t seconds is given by s = eᵗ(4 cos 3t + 5 sin 3t). Then the velocity of the particle at time t is given by
+(1) eᵗ(19 cos 3t − 7 sin 3t)
+(2) eᵗ(12 cos 3t − 7 sin 3t)
+(3) eᵗ(16 cos 3t + 9 sin 3t)
+(4) eᵗ(14 cos 3t − 9 sin 3t)
+(5) eᵗ(19 cos 3t + 7 sin 3t)
+= 1
+~ v = ds/dt = eᵗ(4 cos 3t + 5 sin 3t) + eᵗ(−12 sin 3t + 15 cos 3t) = eᵗ(19 cos 3t − 7 sin 3t).
+
+Q 62 | mat | Calculus
+If f(x) = 2x³ − 3x² − λx + 1, x ∈ [0, 3] attains a local minimum at x = 2, then the value λ is equal to
+(1) −12
+(2) −36
+(3) 12
+(4) 36
+(5) −6
+= 3
+~ f′(x) = 6x² − 6x − λ must vanish at x = 2: 24 − 12 − λ = 0, so λ = 12. (Check: f″(2) = 24 − 6 > 0, a minimum.)
+
+Q 63 | mat | Calculus
+Let f(x) = x² − 10x + 16, x ∈ ℝ. If f′(c) is equal to slope of the straight line joining the points (2, 0) and (8, 0), then the value of c is
+(1) 1
+(2) 2
+(3) 4
+(4) 5
+(5) 6
+= 4
+~ The line joining (2, 0) and (8, 0) has slope 0. f′(c) = 2c − 10 = 0 gives c = 5.
+
+Q 64 | mat | Calculus
+∫ (tan x + cot x)/(1 + tan²x) dx is equal to
+(1) log|sin x| + C
+(2) 2 log|sin x| + C
+(3) log|cos x| + C
+(4) log|tan x| + C
+(5) 2 log|tan x| + C
+= 1
+~ Dividing by 1 + tan²x = sec²x means multiplying by cos²x: tan x cos²x + cot x cos²x = sin x cos x + cos³x/sin x = cos x(sin²x + cos²x)/sin x = cot x. ∫ cot x dx = log|sin x| + C.
+
+Q 65 | mat | Calculus
+∫ e^(−x)(1 + (1 − x) log x) dx is equal to
+(1) (x log x)eˣ + C
+(2) (x² log x)e^(−x) + C
+(3) (x² log x)e^(−2x) + C
+(4) (x log x)e^(−x) + C
+(5) (x log x)e^(−2x) + C
+= 4
+~ Differentiate the candidate: d/dx[(x log x)e^(−x)] = e^(−x)(log x + 1) − e^(−x) x log x = e^(−x)(1 + (1 − x) log x), which is the integrand. So the integral is (x log x)e^(−x) + C.
+
+Q 67 | mat | Calculus
+∫ (x cos x − sin x)/x² dx is equal to
+(1) cos x/x + C
+(2) sin 2x/x + C
+(3) sin x/x² + C
+(4) sin x/x + C
+(5) cos 2x/x + C
+= 4
+~ By the quotient rule, d/dx(sin x/x) = (x cos x − sin x)/x². So the integral is sin x/x + C.
+
+Q 68 | mat | Calculus
+∫ x(1 + 2 log x) dx is equal to
+(1) x log x + C
+(2) x² log x + C
+(3) x³ log x + C
+(4) 2x log x + C
+(5) 3x log x + C
+= 2
+~ d/dx(x² log x) = 2x log x + x = x(1 + 2 log x), the integrand. So the integral is x² log x + C.
+
+Q 69 | mat | Calculus
+The value of ∫ (from −2 to 1) |x|/x dx is equal to
+(1) −1
+(2) −2
+(3) 1
+(4) 2
+(5) 3
+= 1
+~ |x|/x = −1 for x < 0 and 1 for x > 0. So the integral = ∫(−2 to 0)(−1) dx + ∫(0 to 1) 1 dx = −2 + 1 = −1.
+
+Q 70 | mat | Calculus
+The value of ∫ (from 0 to π) sin x/(1 + sin x) dx is equal to
+(1) π + 2
+(2) 2π − 2
+(3) 2π − 1
+(4) π − 2
+(5) π + 1
+= 4
+~ sin x/(1 + sin x) = 1 − 1/(1 + sin x). Also 1/(1 + sin x) = (1 − sin x)/cos²x = sec²x − sec x tan x, with antiderivative tan x − sec x; by symmetry about π/2, ∫(0 to π) 1/(1 + sin x) dx = 2∫(0 to π/2) = 2[(tan x − sec x)](0 to π/2) = 2[0 − (−1)] = 2. So the value is π − 2.
+
+Q 71 | mat | Calculus
+The value of ∫ (from 0 to 3) x²[x] dx is equal to
+(1) 18
+(2) 15
+(3) 12
+(4) 10
+(5) 8
+= 2
+~ Split at integers: [x] = 0 on (0, 1), 1 on (1, 2), 2 on (2, 3). Integral = ∫(1 to 2) x² dx + 2∫(2 to 3) x² dx = 7/3 + 2 × 19/3 = 45/3 = 15.
+
+Q 72 | mat | Calculus
+The value of ∫ (from 0 to π/2) cos¹¹x/(cos¹¹x + sin¹¹x) dx is equal to
+(1) π
+(2) 3π/2
+(3) π/2
+(4) π/4
+(5) 2π
+= 4
+~ Call it I. Replacing x by π/2 − x gives I = ∫ sin¹¹x/(sin¹¹x + cos¹¹x) dx over the same limits. Adding, 2I = ∫(0 to π/2) 1 dx = π/2, so I = π/4.
+
+Q 73 | mat | Calculus
+The order and the degree of the differential equation 2 dy/dx − 3x = (2y − x dy/dx)⁻³ respectively, are
+(1) 1 and 1
+(2) 1 and 3
+(3) 1 and 4
+(4) 2 and 3
+(5) 2 and 4
+= 3
+~ Only dy/dx appears, so the order is 1. Clearing the negative power: (2 dy/dx − 3x)(2y − x dy/dx)³ = 1, a polynomial in dy/dx whose highest power is 1 + 3 = 4. So the degree is 4.
+
+Q 74 | mat | Calculus
+The solution of the differential equation (y + x²)dx = x dy, x > 0 is a curve which passes through the point (1, 0). The equation of the curve is
+(1) y = x(x + 1)
+(2) y = x(x − 1)
+(3) y = x²(x − 1)
+(4) y = x²(x + 1)
+(5) y = x(x² − 1)
+= 2
+~ Rewrite: x dy − y dx = x² dx, so (x dy − y dx)/x² = dx, i.e. d(y/x) = dx. Then y/x = x + C; at (1, 0), C = −1. So y = x(x − 1).
+
+Q 75 | mat | Functions & Algebra
+Consider the Linear Programming Problem: Maximize Z = x + 2y Subject to 2x + 3y ≤ 12, x ≥ 0, y ≥ 0. The optimal value is
+(1) 3
+(2) 7
+(3) 8
+(4) 10
+(5) 12
+= 3
+~ The feasible region is the triangle with corners (0, 0), (6, 0) and (0, 4). Z there is 0, 6 and 8, so the maximum is 8 at (0, 4).
+
+Q 76 | phy | Mechanics
+Of the given numbers, (1) 25300 (2) 5.600 (3) 0.07200, the number of significant figures for
+(1) (1) is five
+(2) (2) is two
+(3) (3) is three
+(4) (1) and (2) are four
+(5) (2) and (3) are four
+= 5
+~ Trailing zeros after a decimal point are significant, leading zeros are not, and trailing zeros in a number without a decimal point are not. So 25300 has 3 significant figures, 5.600 has 4 and 0.07200 has 4 (7, 2, 0, 0). Hence (2) and (3) have four each.
+
+Q 77 | phy | Mechanics
+The mismatch between the physical quantity and the dimensional formula in the following is
+(1) Force : MLT⁻²
+(2) Torque : ML²T⁻¹
+(3) Pressure : ML⁻¹T⁻²
+(4) Heat energy : ML²T⁻²
+(5) Thermal conductivity : MLT⁻³K⁻¹
+= 2
+~ Torque = force × distance, so its dimensions are MLT⁻² × L = ML²T⁻² (same as energy), not ML²T⁻¹. The other pairs are correct, e.g. thermal conductivity = (Q/t)·L/(AΔT) gives MLT⁻³K⁻¹.
+
+Q 78 | phy | Mechanics
+If a ball is thrown horizontally with a velocity of 10 ms⁻¹ from the tower of height 45 m, then it strikes the ground at a distance of (g = 10 ms⁻²)
+(1) 25 m
+(2) 40 m
+(3) 20 m
+(4) 30 m
+(5) 45 m
+= 4
+~ Time of fall: 45 = ½ × 10 × t², so t = 3 s. Horizontal distance = 10 × 3 = 30 m.
+
+Q 79 | phy | Mechanics
+If the vectors A⃗ = aₓî + a_yĵ + a_zk̂, B⃗ = bₓî + b_yĵ + b_zk̂ and C⃗ = cₓî + c_yĵ + c_zk̂ are defining the vector T⃗ = A⃗ − B⃗ + C⃗, then the z-component of the vector T_z is
+(1) aₓ − bₓ + c_z
+(2) a_z − b_z + c_z
+(3) a_y − b_z + c_z
+(4) a_z − b_z + cₓ
+(5) a_y − b_y + c_y
+= 2
+~ Vectors add component by component, so the k̂ component of A⃗ − B⃗ + C⃗ is T_z = a_z − b_z + c_z.
+
+Q 80 | phy | Mechanics
+A particle moves along a semi circular path of radius r in time t with constant speed, then its
+(1) average speed is πr/(2t)
+(2) average velocity is r/t
+(3) displacement is 2πr
+(4) distance travelled is 2r
+(5) average acceleration is 2πr/t²
+= 5
+~ Distance = πr, so the speed is v = πr/t (A wrong); displacement = 2r and average velocity = 2r/t (B, C, D wrong). Over a half circle the velocity reverses, so |Δv⃗| = 2v = 2πr/t and the average acceleration = 2πr/t².
+
+Q 82 | phy | Mechanics
+If the area under the graph between the force on an object and time is 20 units, then the object experiences
+(1) an impulse of 10 units
+(2) a change of momentum of 10 units
+(3) an impulse of 20 units
+(4) a change of force by 20 units
+(5) a change of acceleration of 20 units
+= 3
+~ The area under a force–time graph is ∫F dt, which is the impulse (equal to the change in momentum). So the object receives an impulse of 20 units.
+
+Q 83 | phy | Mechanics
+A bob of mass m tied to one end of a light string of length 50 cm whirled in a vertical circle. The minimum velocity with which it has to move so that the string remains taut, when it reaches the top most point of the circle is (g = 10 ms⁻²)
+(1) 10 ms⁻¹
+(2) 8 ms⁻¹
+(3) 15 ms⁻¹
+(4) 5 ms⁻¹
+(5) 12 ms⁻¹
+= 4
+~ At the top the string just stays taut when tension is zero, so gravity alone gives the centripetal force: mg = mv²/r and v² = gr = 10 × 0.5 = 5 m²s⁻². The key gives 5 (the value of gr); strictly the speed is v = √(gr) = √5 ≈ 2.24 ms⁻¹, which is not among the options.
+
+Q 84 | phy | Mechanics
+The power generated by a turbine operated by the fall of water from a height of 100 m at the rate of 24 kg s⁻¹ is 21 kW. The percentage loss in power is
+(1) 10 %
+(2) 12.5 %
+(3) 15 %
+(4) v
+(5) 5 %
+= 2
+~ Input power = (mass per second) × g × h = 24 × 10 × 100 W = 24 kW (g = 10 ms⁻²). Loss = 24 − 21 = 3 kW, i.e. 3/24 × 100 = 12.5%.
+
+Q 85 | phy | Mechanics
+A solid cylinder of mass 6 kg of length ℓ is inserted tightly into a hollow cylinder of outer radius 0.6 m and length ℓ without any air gap between them. If the moment of inertia of this setup about its own axis is 1.44 kgm², then the mass of the hollow cylinder is
+(1) 1 kg
+(2) 3 kg
+(3) 4 kg
+(4) 2 kg
+(5) 5 kg
+= 4
+~ With no gap, the setup is treated as one solid cylinder of radius R = 0.6 m and mass (6 + M): I = ½(6 + M)R². So 1.44 = ½(6 + M)(0.36), giving 6 + M = 8 and M = 2 kg.
+
+Q 86 | phy | Mechanics
+The objects and the corresponding positions of centre of mass are given below. The FALSE one is
+(1) Uniform rod : middle point of the rod
+(2) Circular ring : centre of the ring
+(3) Triangular lamina : point of intersection of altitudes
+(4) Cylinder : middle point on it axis
+(5) Cubical box : intersection of diagonals
+= 3
+~ The centre of mass of a uniform triangular lamina is its centroid, where the medians meet, not the orthocentre where the altitudes meet. The other pairs are correct by symmetry.
+
+Q 87 | phy | Mechanics
+The height at which the weight of a body becomes one third of its weight on the surface of earth is (R is the radius of earth)
+(1) R/3
+(2) 0.732 R
+(3) 0.414 R
+(4) R/6
+(5) R/10
+= 2
+~ g at height h is g R²/(R + h)². Setting this to g/3: (R + h)² = 3R², so R + h = √3 R and h = (√3 − 1)R = 0.732R.
+
+Q 88 | phy | Mechanics
+If the ratio of the distances of a planet from the sun at perihelion and aphelion is 2 : 3, then the ratio of their respective velocities at the perihelion and aphelion is
+(1) 2 : 3
+(2) 2 : 5
+(3) 3 : 5
+(4) 3 : 2
+(5) 1 : 1
+= 4
+~ Angular momentum is conserved and the velocity is perpendicular to the radius at both points: m v_p r_p = m v_a r_a. So v_p : v_a = r_a : r_p = 3 : 2.
+
+Q 89 | phy | Properties of Matter & Thermodynamics
+The flow of oil of density 800 kgm⁻³ through a horizontal pipe is streamlined. If the pressure between two points separated by 1m in the tube falls by 1.6 Nm⁻², then the change in kinetic energy per kg of the liquid between these points is
+(1) 16 × 10⁻⁴ J kg⁻¹
+(2) 2 × 10⁻³ J kg⁻¹
+(3) 4 × 10⁻³ J kg⁻¹
+(4) 8 × 10⁻⁴ J kg⁻¹
+(5) 32 × 10⁻² J kg⁻¹
+= 2
+~ For a horizontal pipe Bernoulli gives ΔP = Δ(½ρv²), so the KE gained per kg is ΔP/ρ = 1.6/800 = 2 × 10⁻³ J kg⁻¹.
+
+Q 90 | phy | Properties of Matter & Thermodynamics
+If the work done in increasing the area of a thin soap film from A to 3A is W, then the surface tension of the soap solution is
+(1) W/A
+(2) W/(4A)
+(3) WA
+(4) 2WA
+(5) W/(3A)
+= 2
+~ A soap film has two surfaces, so the surface area increase is 2 × (3A − A) = 4A. W = T × 4A, so T = W/(4A).
+
+Q 91 | phy | Properties of Matter & Thermodynamics
+The MISMATCH among the following phase transition processes is
+(1) Solid to liquid : melting
+(2) Liquid to solid : freezing
+(3) Liquid to vapour : vaporisation
+(4) Solid to vapour : sublimation
+(5) Vapour to solid : regelation
+= 5
+~ Vapour going directly to solid is deposition (also called sublimation in reverse). Regelation is melting of ice under pressure and refreezing when the pressure is released, so pairing it with vapour → solid is the mismatch.
+
+Q 92 | phy | Properties of Matter & Thermodynamics
+If 300 J of heat energy is used to raise the temperature of one mole of an ideal gas by 10 K at constant pressure, then heat energy required to raise its temperature by 10 K at constant volume is (R = 8.3 J mol⁻¹K⁻¹)
+(1) 117 J
+(2) 150 J
+(3) 183 J
+(4) 217 J
+(5) 300 J
+= 4
+~ C_p = 300/(1 × 10) = 30 J mol⁻¹K⁻¹, so C_v = C_p − R = 30 − 8.3 = 21.7 J mol⁻¹K⁻¹. Heat at constant volume = 1 × 21.7 × 10 = 217 J.
+
+Q 93 | phy | Properties of Matter & Thermodynamics
+To increase the efficiency of a Carnot engine working between a source at 500 K and a sink at 300 K by 10 %, with the same sink temperature the source temperature should be increased to
+(1) 550 K
+(2) 600 K
+(3) 700 K
+(4) 750 K
+(5) 800 K
+= 2
+~ Present efficiency = 1 − 300/500 = 0.4 (40%). Raising it by 10 (percentage points) gives 50%: 1 − 300/T = 0.5, so T = 600 K.
+
+Q 94 | phy | Properties of Matter & Thermodynamics
+If f represents the intermolecular force between molecules and V, is the volume occupied by the gas molecules, then at high pressure and at low temperatures, the gas shows large deviation from the ideal behaviour because the fact that
+(1) f is negligible
+(2) both f and V are negligible
+(3) V is negligible
+(4) f is appreciable and V is negligible
+(5) f is appreciable and V is not negligible
+= 5
+~ The ideal gas model assumes no intermolecular forces and negligible molecular volume. At high pressure the molecules are crowded, so their own volume is no longer negligible, and at low temperature the attractive forces become appreciable — both assumptions fail.
+
+Q 95 | phy | Properties of Matter & Thermodynamics
+A cylinder contains 18 moles of oxygen at pressure of 15 atmosphere at temperature 300 K. If the pressure reduces to 9 atmospheres by the withdrawal of 6 moles of oxygen, then the temperature of the cylinder will be reduced to
+(1) 200 K
+(2) 230 K
+(3) 270 K
+(4) 220 K
+(5) 250 K
+= 3
+~ The volume is fixed, so P ∝ nT: P₁/(n₁T₁) = P₂/(n₂T₂). 15/(18 × 300) = 9/(12 × T₂) gives T₂ = 9 × 18 × 300/(15 × 12) = 270 K.
+
+Q 96 | phy | Waves & Optics
+The graph drawn between the velocity of sound in a gas and pressure of the gas at a given temperature is
+(1) a straight line with negative slope
+(2) a straight line with positive slope
+(3) a straight line parallel to pressure axis
+(4) a parabola
+(5) an exponential curve
+= 3
+~ v = √(γP/ρ) and, at fixed temperature, P/ρ = RT/M is constant. So the speed of sound does not change with pressure, and the v–P graph is a straight line parallel to the pressure axis.
+
+Q 97 | phy | Waves & Optics
+Which one of the following motions is not simple harmonic motion?
+(1) Rotation of earth about its axis
+(2) Small oscillations of a mass attached to a spring
+(3) Oscillation of mercury column in a U tube
+(4) Oscillation of a second's pendulum
+(5) The projection of uniform circular motion on the diameter of the circle
+= 1
+~ SHM is a to-and-fro motion about a mean position with restoring force ∝ displacement. The earth's spin is a uniform rotation (periodic but not oscillatory), so it is not SHM; the others all are.
+
+Q 98 | phy | Electricity & Magnetism
+In a uniform electric field E, the work done in rotating the electric dipole of dipole moment P from −45° to 45° with respect to the field direction is
+(1) 0.5 PE
+(2) 0.414 PE
+(3) 0.866 PE
+(4) PE
+(5) zero
+= 5
+~ W = PE(cos θ₁ − cos θ₂). With θ₁ = −45° and θ₂ = 45°, cos(−45°) = cos 45°, so W = 0 (the potential energy −PE cos θ is the same at both positions).
+
+Q 99 | phy | Electricity & Magnetism
+A uniformly charged cube of side one cm having surface charge density of 8.85 μC cm⁻² is placed inside a hollow metal sphere. The total flux emerging out of the sphere in Nm²C⁻¹ is (ε₀ = 8.85 × 10⁻¹² C²N⁻¹m⁻²)
+(1) 8.85 × 10⁶
+(2) 12 × 10⁶
+(3) 19.7 × 10⁶
+(4) 3 × 10⁶
+(5) 6 × 10⁶
+= 5
+~ The cube's surface area is 6 cm², so its charge is q = 8.85 × 6 μC = 53.1 × 10⁻⁶ C. By Gauss's law the flux is q/ε₀ = 53.1 × 10⁻⁶/(8.85 × 10⁻¹²) = 6 × 10⁶ Nm²C⁻¹.
+
+Q 100 | phy | Electricity & Magnetism
+The INCORRECT formula representing the energy stored in a parallel plate capacitor in usual notation is
+(1) ½CV²
+(2) ½QV
+(3) Q²/(2C)
+(4) ½C²V
+(5) ½ε₀E²Ad
+= 4
+~ The energy is U = ½QV; with Q = CV this becomes ½CV² = Q²/(2C), and with E = V/d and C = ε₀A/d it equals ½ε₀E²(Ad). ½C²V does not even have the dimensions of energy, so it is incorrect.
+
+Q 101 | phy | Electricity & Magnetism
+The distance between the centres of two identical solid spheres each of radius 5 cm kept in free space is 40 cm. If each one is holding a charge of 2 μC, then the work done in bringing their centres to a separation of 30 cm is
+(1) 36 × 10⁻² J
+(2) 12 × 10⁻² J
+(3) 6 × 10⁻² J
+(4) 18 × 10⁻² J
+(5) 3 × 10⁻² J
+= 5
+~ Treating the charges as at the centres, W = kq²(1/r₂ − 1/r₁) = 9 × 10⁹ × (2 × 10⁻⁶)² × (1/0.3 − 1/0.4) = 0.036 × (10/12) = 0.03 J = 3 × 10⁻² J.
+
+Q 102 | phy | Electricity & Magnetism
+If the resistance of a uniform wire of length 1m of cross-sectional area 0.1 m² is 12 Ω, then the resistance of wire of length 2 m of the same material with area of cross section 0.2 m² is
+(1) 24 Ω
+(2) 6 Ω
+(3) 12 Ω
+(4) 40 Ω
+(5) 4 Ω
+= 3
+~ R = ρL/A. Doubling both L and A leaves L/A unchanged, so the resistance is still 12 Ω.
+
+Q 103 | phy | Electricity & Magnetism
+With increase in temperature, the resistivity of
+(1) both Cu and Ge increases
+(2) both nichrome and Ge decreases
+(3) nichrome decreases and that of Ge increases
+(4) both Cu and nichrome increases
+(5) Cu, nichrome and Ge increases
+= 4
+~ Cu and nichrome are metals/alloys with a positive temperature coefficient, so their resistivity rises with temperature. Ge is a semiconductor; more carriers are freed as it warms, so its resistivity falls. Only "both Cu and nichrome increases" is correct.
+
+Q 104 | phy | Electricity & Magnetism
+If three cells each of emf 2 V and internal resistance 1 Ω are connected to a resistor of 4.5 Ω as shown, then the current through the resistor is
+! img/keam26-22-04-q104.png
+(1) 1 A
+(2) 0.67 A
+(3) 0.33 A
+(4) 2 A
+(5) 0.5 A
+= 2
+~ The two identical cells in parallel act as one cell of emf 2 V and internal resistance 1/2 = 0.5 Ω. This is in series with the third cell: total emf 4 V, internal resistance 1.5 Ω. I = 4/(4.5 + 1.5) = 4/6 ≈ 0.67 A.
+
+Q 105 | phy | Electricity & Magnetism
+Regarding the magnetic property, the TRUE statement is
+(1) Ag and Al have permanent dipole moment
+(2) Magnetic susceptibility of Ag and Pb is small and negative
+(3) Magnetic susceptibility of Al and Pb is small and negative
+(4) Al and Pb have the tendency to move from weak to strong field
+(5) Relative permeability of Ag and Al is greater than one
+= 2
+~ Ag and Pb are diamagnetic: they have no permanent atomic dipoles, a small negative susceptibility and μ_r slightly below 1, and they move from strong to weak field. Al is paramagnetic (small positive χ). So only the statement about Ag and Pb is true.
+
+Q 106 | phy | Electricity & Magnetism
+When a bar magnet of dipole moment m is suspended in a uniform magnetic field B, then
+(1) the force on it is m × B
+(2) its potential energy is −m.B
+(3) the torque on it is zero
+(4) both torque and force on it are zero
+(5) it moves away from the field B
+= 2
+~ In a uniform field the net force on a magnetic dipole is zero, while the torque is m⃗ × B⃗ (generally non-zero). Its potential energy is U = −m⃗ · B⃗, which is the true statement.
+
+Q 107 | phy | Electricity & Magnetism
+Two long straight conductors carrying equal current I kept parallel at a separation of r metre experience a force F per unit length. If the distance of separation is made 2r, then to maintain the same force F per unit length on each conductor, the current in each conductor should be increased to
+(1) 2I
+(2) √2 I
+(3) √3 I
+(4) 1.5 I
+(5) 3 I
+= 2
+~ Force per unit length F = μ₀I²/(2πr), so I² ∝ r for constant F. Doubling r requires I² to double, i.e. the new current is √2 I.
+
+Q 108 | phy | Electricity & Magnetism
+The shunt resistance to be connected across a galvanometer of resistance 50 Ω to send 1/1000 th of the main circuit current through the galvanometer is nearly
+(1) 0.01 Ω
+(2) 0.2 Ω
+(3) 0.05 Ω
+(4) 0.02 Ω
+(5) 0.5 Ω
+= 3
+~ The galvanometer and shunt share the same voltage: I_g G = (I − I_g)S. With I_g = I/1000, S = G × I_g/(I − I_g) = 50/999 ≈ 0.05 Ω.
+
+Q 109 | phy | Electricity & Magnetism
+If the current in a coil of inductance 10 mH is increased from 1 A to 5 A in 0.2 s, then the emf produced in it is
+(1) 0.1 V
+(2) 0.3 V
+(3) 0.5 V
+(4) 0.4 V
+(5) 0.2 V
+= 5
+~ Induced emf magnitude = L ΔI/Δt = 10 × 10⁻³ × (5 − 1)/0.2 = 0.2 V.
+
+Q 111 | phy | Electricity & Magnetism
+In a plane electromagnetic wave if the amplitude of oscillating electric field is 45 Vm⁻¹ then the amplitude of the oscillating magnetic field is
+(1) 2.5 × 10⁻⁸ T
+(2) 1.5 × 10⁻⁷ T
+(3) 3 × 10⁻⁸ T
+(4) 1.5 × 10⁻⁸ T
+(5) 2.5 × 10⁻⁷ T
+= 2
+~ In an EM wave B₀ = E₀/c = 45/(3 × 10⁸) = 1.5 × 10⁻⁷ T.
+
+Q 112 | phy | Waves & Optics
+If a coin at the bottom of a lake appears to be at a depth of 6 m, then the gauge pressure on the coin in pascal is (μ of water is 4/3)
+(1) 8.2 × 10³
+(2) 78.4 × 10³
+(3) 38.2 × 10³
+(4) 4.5 × 10⁴
+(5) 29.4 × 10³
+= 2
+~ Real depth = μ × apparent depth = (4/3) × 6 = 8 m. Gauge pressure = ρgh = 1000 × 9.8 × 8 = 78.4 × 10³ Pa (taking g = 9.8 ms⁻²).
+
+Q 113 | phy | Waves & Optics
+If an object is placed at a distance of 12 cm from a thin lens of power 5D, then the distance of the image from the lens with proper sign convention is
+(1) −30 cm
+(2) 20 cm
+(3) 15 cm
+(4) 24 cm
+(5) −12 cm
+= 1
+~ f = 1/P = 1/5 m = +20 cm (convex), u = −12 cm. Lens formula 1/v − 1/u = 1/f gives 1/v = 1/20 − 1/12 = −1/30, so v = −30 cm (virtual image on the object side).
+
+Q 114 | phy | Waves & Optics
+If two waves of same wavelength with their intensities in the ratio 25 : 9 produce interference, then the ratio of the maximum to minimum intensity is
+(1) 9 : 2
+(2) 9 : 1
+(3) 5 : 3
+(4) 16 : 3
+(5) 16 : 1
+= 5
+~ Amplitudes are in the ratio √25 : √9 = 5 : 3. I_max : I_min = (5 + 3)² : (5 − 3)² = 64 : 4 = 16 : 1.
+
+Q 115 | phy | Modern Physics & Electronics
+If the energy of the incident radiation on a metal is increased by 10 %, the kinetic energy of the emitted photoelectrons increases from 0.5eV to 0.75 eV, then the work function of the metal is
+(1) 2 eV
+(2) 1.5 eV
+(3) 1 eV
+(4) 2.5 eV
+(5) 1.8 eV
+= 1
+~ Einstein's equation: E − φ = 0.5 and 1.1E − φ = 0.75. Subtracting, 0.1E = 0.25, so E = 2.5 eV and φ = 2.5 − 0.5 = 2 eV.
+
+Q 116 | phy | Modern Physics & Electronics
+If the de Broglie wavelengths of deuteron, positron and electron are in the ratio 1 : 2 : 3, then the ratio of their respective momenta is
+(1) 1 : 2 : 3
+(2) √3 : √2 : 1
+(3) 6 : 3 : 2
+(4) 3 : 2 : 1
+(5) 1 : 4 : 9
+= 3
+~ p = h/λ, so p ∝ 1/λ: p₁ : p₂ : p₃ = 1 : 1/2 : 1/3. Multiplying by 6 gives 6 : 3 : 2.
+
+Q 117 | phy | Modern Physics & Electronics
+If r and v represent, respectively, the orbital radius and orbital velocity of the electron in the Bohr's theory of hydrogen atom, then they are proportional to the orbit number n as
+(1) r ∝ n and v ∝ n
+(2) r ∝ n and v ∝ n²
+(3) r ∝ n² and v ∝ 1/n
+(4) r ∝ 1/n and v ∝ n
+(5) r ∝ n² and v ∝ n
+= 3
+~ In Bohr's model r_n = (ε₀h²/πme²) n²/Z, so r ∝ n², and v_n = (e²/2ε₀h)(Z/n), so v ∝ 1/n.
+
+Q 118 | phy | Modern Physics & Electronics
+If a radioactive substance is reduced to 6.25 % of its initial amount in 256 days then its half-life period is
+(1) 126 days
+(2) 64 days
+(3) 50 days
+(4) 25 days
+(5) 12.5 days
+= 2
+~ 6.25% = 1/16 = (1/2)⁴, so 4 half-lives have passed in 256 days. Half-life = 256/4 = 64 days.
+
+Q 119 | phy | Modern Physics & Electronics
+In a diode rectifier, the capacitors with large values of C are used in filter circuits in order to
+(1) increase the ac ripple
+(2) to reduce the peak voltage at the output
+(3) increase the time constant to high value
+(4) discharge quickly the voltage across it
+(5) to double the input ac peak value
+= 3
+~ The filter capacitor discharges through the load with time constant CR. A large C makes CR much longer than the gap between pulses, so the capacitor discharges only slightly and the ripple is small — large C is used to raise the time constant.
+
+Q 120 | phy | Modern Physics & Electronics
+If 5 mA current is drawn from the voltage source in the circuit connected with two resistors each of 2.4 kΩ and four ideal diodes, then the source voltage is
+! img/keam26-22-04-q120.png
+(1) 12 V
+(2) 6 V
+(3) 24 V
+(4) 10 V
+(5) 8 V
+= 1
+~ In the upper branch the two diodes face opposite ways, so one is always reverse biased and no current flows there. In the lower branch both ideal diodes are forward biased (zero drop), so all 5 mA passes through one 2.4 kΩ resistor: V = 5 × 10⁻³ × 2400 = 12 V.
+
+Q 121 | che | Physical Chemistry
+3.0 g of a salt of molecular weight 30 is dissolved in 250 mL of water. The molarity of the solution is
+(1) 0.1 M
+(2) 0.2 M
+(3) 0.3 M
+(4) 0.4 M
+(5) 0.5 M
+= 4
+~ Moles of salt = 3.0/30 = 0.1 mol. Taking the solution volume as 250 mL = 0.25 L, molarity = 0.1/0.25 = 0.4 M.
+
+Q 122 | che | Physical Chemistry
+The quantum number symbols are given in List-I and the informations about them are given in List-II. The correct match is List-I: I) m_l II) m_s III) l IV) n; List-II: a) Shape of orbital b) Size of orbital c) Orientation of orbital d) Orientation of electron spin
+(1) I-d, II-a, III-c, IV-b
+(2) I-c, II-d, III-a, IV-b
+(3) I-b, II-c, III-d, IV-a
+(4) I-c, II-a, III-d, IV-b
+(5) I-b, II-d, III-a, IV-c
+= 2
+~ The magnetic quantum number m_l gives the orientation of the orbital (c); the spin quantum number m_s gives the orientation of electron spin (d); the azimuthal number l gives the shape (a); the principal number n gives the size/energy (b). So I-c, II-d, III-a, IV-b.
+
+Q 123 | che | Physical Chemistry
+The transition energy of the electron from higher to lower level is 3.0 × 10⁻¹⁹ J. The wavelength of the emitted light is about (h = 6.625 × 10⁻³⁴ J s, c = 3 × 10⁸ m s⁻¹)
+(1) 330 nm
+(2) 660 nm
+(3) 990 nm
+(4) 310 nm
+(5) 230 nm
+= 2
+~ λ = hc/E = (6.625 × 10⁻³⁴ × 3 × 10⁸)/(3.0 × 10⁻¹⁹) = 6.625 × 10⁻⁷ m ≈ 662 nm, i.e. about 660 nm.
+
+Q 124 | che | Inorganic Chemistry
+Which of the following represents the correct increasing order of first ionization enthalpy for Ca, Ba, S, Se and Ar?
+(1) Ca < S < Ba < Se < Ar
+(2) Ar < S < Ba < Se < Ca
+(3) Ba < Ca < Se < S < Ar
+(4) Ba < Ca < S < Se < Ar
+(5) Ca < S < Ar < Se < Ba
+= 3
+~ Ionization enthalpy decreases down a group and increases across a period. Alkaline earth metals are lowest, with Ba < Ca (Ba is lower in the group). Se < S (same group, Se lower). Ar, a noble gas, is highest. So Ba < Ca < Se < S < Ar.
+
+Q 125 | che | Inorganic Chemistry
+Which of the following statement is incorrect about the periodic trend?
+(1) Atomic radii decrease while going from left to right in a period and increase with atomic number in a group.
+(2) Ionisation enthalpies generally decrease across a period and increase down a group.
+(3) Electronegativity generally increases across a period and decreases down a group.
+(4) Electron gain enthalpies in general, become more negative across a period and less negative down a group.
+(5) Among representative elements, the valence is equal to the number of electrons in the outermost orbital.
+= 2
+~ Across a period the nuclear charge rises and the size falls, so ionisation enthalpy generally increases; down a group the size grows, so it decreases. Statement (2) states the reverse, so it is incorrect.
+
+Q 126 | che | Inorganic Chemistry
+The correct increasing order of average bond length for C=C, N=O, C-C, N-O is
+(1) C=C < N=O < C-C < N-O
+(2) N-O < N=O < C-C < C=C
+(3) C=C < C-C < N=O < N-O
+(4) C-C < N=O < C=C < N-O
+(5) N=O < C=C < N-O < C-C
+= 5
+~ Double bonds are shorter than single bonds, and bonds between smaller atoms (N, O) are shorter than C–C. Typical values: N=O ≈ 115 pm < C=C ≈ 134 pm < N–O ≈ 136–140 pm < C–C ≈ 154 pm.
+
+Q 127 | che | Inorganic Chemistry
+Which of the following set of molecules are having zero dipole moment?
+(1) HI, CO₂ and CCl₄
+(2) H₂, CO₂ and BF₃
+(3) NH₃, CO₂ and CCl₄
+(4) HI, CH₄ and CCl₄
+(5) HI, HCl and CCl₄
+= 2
+~ H₂ is non-polar, CO₂ is linear and BF₃ is trigonal planar, so the bond dipoles cancel and all three have zero dipole moment. HI, HCl and pyramidal NH₃ are polar, which rules out the other sets.
+
+Q 128 | che | Physical Chemistry
+5 moles of an ideal gas at 100 K are allowed to undergo reversible adiabatic compression till its temperature becomes 200 K. If C_v = 30 JK⁻¹ mol⁻¹, calculate ΔU and Δ(pV) for this process. (R = 8.0 JK⁻¹ mol⁻¹)
+(1) ΔU = 10 kJ; Δ(pV) = 2 kJ
+(2) ΔU = 12 kJ; Δ(pV) = 4 kJ
+(3) ΔU = 14 kJ; Δ(pV) = 4 kJ
+(4) ΔU = 15 kJ; Δ(pV) = 4 kJ
+(5) ΔU = 3.0 kJ; Δ(pV) = 2 kJ
+= 4
+~ For an ideal gas ΔU = nC_vΔT = 5 × 30 × 100 = 15000 J = 15 kJ. Since pV = nRT, Δ(pV) = nRΔT = 5 × 8.0 × 100 = 4000 J = 4 kJ.
+
+Q 129 | che | Physical Chemistry
+Which of the following reaction has the positive value of standard enthalpy of reaction?
+(1) C₂H₅OH(l) + 3O₂(g) → 2CO₂(g) + 3H₂O(l)
+(2) 2SO₂(g) + O₂(g) → 2SO₃(g)
+(3) 2NH₃(g) → N₂(g) + 3H₂(g)
+(4) C(s) + O₂(g) → CO₂(g)
+(5) CO(g) + ½O₂(g) → CO₂(g)
+= 3
+~ Combustions and oxidations (1, 2, 4, 5) release heat, so ΔH° < 0. The formation of NH₃ is exothermic (ΔfH° ≈ −46 kJ mol⁻¹), so its decomposition 2NH₃ → N₂ + 3H₂ is endothermic with ΔH° > 0.
+
+Q 130 | che | Physical Chemistry
+The reaction between N₂ and O₂ is carried out in a sealed vessel at 300 K. At equilibrium, [N₂] = 2 × 10⁻³ M, [O₂] = 4 × 10⁻³ M and [NO] = 2 × 10⁻³ M. What is the value of Kp for the reaction N₂(g) + O₂(g) ⇌ 2NO(g) at 300 K? (R = 0.08 bar lit mol⁻¹ K)
+(1) 0.5
+(2) 12
+(3) 120
+(4) 5
+(5) 50
+= 1
+~ K_c = [NO]²/([N₂][O₂]) = (4 × 10⁻⁶)/(8 × 10⁻⁶) = 0.5. Here Δn_g = 2 − 2 = 0, so K_p = K_c(RT)⁰ = 0.5.
+
+Q 131 | che | Physical Chemistry
+The acid which has the highest ionization constant (Ka) at 298 K is
+(1) HNO₂
+(2) C₆H₅OH
+(3) HClO
+(4) C₅H₄NCOOH
+(5) HF
+= 5
+~ Phenol (Ka ~10⁻¹⁰), HClO (~10⁻⁸) and niacin C₅H₄NCOOH (~10⁻⁵) are much weaker acids. HF and HNO₂ both have Ka of the order of 10⁻⁴; taking HF's pKa ≈ 3.2 against HNO₂'s ≈ 3.3, HF has the highest Ka, as keyed (note: some tables, e.g. NCERT's, list HNO₂ 4.5 × 10⁻⁴ slightly above HF 3.5 × 10⁻⁴).
+
+Q 132 | che | Physical Chemistry
+Which of the following statement is incorrect about the standard electrode potential?
+(1) A negative E° value means the redox couple is a stronger reducing agent than the H⁺/H₂ couple.
+(2) A positive E° value of potential means the redox couple is a weaker reducing agent than the H⁺/H₂ couple.
+(3) The standard electrode potential value of hydrogen electrode is 0.0
+(4) The trend in E° value from top to bottom shows the increasing strength of reducing agent.
+(5) The trend in E° value from top to bottom shows the increasing strength of oxidising agent.
+= 4
+~ Statements (1)–(3) follow from the definition of E° relative to the standard hydrogen electrode (0.00 V). (4) and (5) are opposite claims and only one fits a given table: the key takes the series with E° increasing from top to bottom (most negative, Li⁺/Li, at the top), where oxidising strength increases downward, so (4) is the incorrect statement. (In NCERT's table, with F₂ at the top, the reverse would hold.)
+
+Q 133 | che | Physical Chemistry
+Chlorine has oxidation number +7 in
+(1) NaCl
+(2) SiCl₄
+(3) HCl
+(4) HClO₄
+(5) KCl
+= 4
+~ In NaCl, SiCl₄, HCl and KCl chlorine is −1. In HClO₄: (+1) + x + 4(−2) = 0, so x = +7.
+
+Q 134 | che | Physical Chemistry
+The compound which has the highest freezing point (in K) is
+(1) CS₂
+(2) CHCl₃
+(3) (C₂H₅)₂O
+(4) H₂O
+(5) C₂H₅OH
+= 4
+~ Water freezes at 273 K because of its extensive three-dimensional hydrogen bonding in ice. CS₂, CHCl₃, diethyl ether and ethanol all freeze well below 273 K (roughly 160–210 K), so H₂O has the highest freezing point.
+
+Q 135 | che | Physical Chemistry
+Which of the following statement is incorrect?
+(1) All natural radioactive processes follow first order kinetics.
+(2) Thermal decomposition of HI on gold surface is a zero-order reaction.
+(3) Decomposition of hydrogen peroxide catalysed by iodide in an alkaline medium is a first order reaction.
+(4) The unit of second order rate constant is mol⁻¹L s⁻¹.
+(5) The experimental rate expression of the reaction, CHCl₃ + Cl₂ → CCl₄ + HCl is, Rate = k[CHCl₃][Cl₂].
+= 5
+~ The experimentally found rate law for CHCl₃ + Cl₂ → CCl₄ + HCl is Rate = k[CHCl₃][Cl₂]^(1/2) (order 1.5), not first order in Cl₂. The other statements are standard facts.
+
+Q 136 | che | Physical Chemistry
+The rate constants of a reaction at 300 K and 400 K are 1.5 s⁻¹ and 3 s⁻¹ respectively. The Ea value is [log 2 = 0.3010, 2.303 R = 19 JK⁻¹ mol⁻¹]
+(1) 7.86 kJ
+(2) 68.6 kJ
+(3) 78.6 kJ
+(4) 6.86 kJ
+(5) 5.86 kJ
+= 4
+~ Arrhenius: log(k₂/k₁) = [Eₐ/(2.303R)](1/T₁ − 1/T₂). log 2 = 0.3010 and 1/300 − 1/400 = 1/1200. So Eₐ = 0.3010 × 19 × 1200 = 6862.8 J ≈ 6.86 kJ.
+
+Q 137 | che | Inorganic Chemistry
+The highest possible oxidation states of uranium and plutonium, respectively, are
+(1) 7 and 6
+(2) 6 and 4
+(3) 6 and 7
+(4) 7 and 5
+(5) 4 and 6
+= 3
+~ Among the actinoids the maximum oxidation state rises to +7 at Np and Pu. Uranium (5f³6d¹7s²) can lose all six outer electrons, so it reaches +6. So U: +6 and Pu: +7.
+
+Q 138 | che | Inorganic Chemistry
+The type of isomerism exhibited by the complexes [Co(NH₃)(SO₄)]Br and [Co(NH₃)₅Br]SO₄ is
+(1) Ionisation isomerism
+(2) Linkage isomerism
+(3) Coordination isomerism
+(4) Geometrical isomerism
+(5) Optical isomerism
+= 1
+~ The two complexes (the first is evidently [Co(NH₃)₅(SO₄)]Br) have the same formula but swap the ion inside the coordination sphere with the counter-ion: one gives Br⁻ ions in solution and the other SO₄²⁻ ions. This is ionisation isomerism.
+
+Q 139 | che | Inorganic Chemistry
+The ligand which is used in the treatment of lead poisoning is
+(1) D-penicillamine
+(2) EDTA
+(3) desferrioxime B
+(4) cis-platin
+(5) CO
+= 2
+~ EDTA (as its calcium salt) chelates Pb²⁺ into a stable soluble complex that is excreted, so it is used for lead poisoning. D-penicillamine and desferrioxamine B are used for copper and iron excess, and cis-platin is an anticancer drug.
+
+Q 140 | che | Organic Chemistry
+The compound which gives the most stable carbocation in elimination reaction is
+(1) (CH₃)₃COH
+(2) CH₃CH₂CH₂CH₂OH
+(3) CH₃CH(CH₃)CH₂OH
+(4) CH₃CH(OH)CH₂CH₃
+(5) CH₃CH₂OH
+= 1
+~ Acid-catalysed dehydration goes through a carbocation formed by loss of water. tert-Butyl alcohol gives the tertiary (CH₃)₃C⁺ ion, stabilised by three alkyl groups (hyperconjugation and +I effect); the others give secondary or primary cations, which are less stable.
+
+Q 141 | che | Organic Chemistry
+Which of the following compound is aromatic?
+! img/keam26-22-04-q141.png
+(1) Option A
+(2) Option B
+(3) Option C
+(4) Option D
+(5) Option E
+= 1
+~ Aromatic means cyclic, planar and fully conjugated with (4n + 2) π electrons. Structure A is the cycloheptatrienyl (tropylium) cation: 3 double bonds give 6 π electrons over 7 sp² carbons, so it is aromatic (n = 1). The CH₂-substituted ring is cross-conjugated (not a closed cycle of π electrons), cyclopentadiene has an sp³ CH₂, the cyclopentadienyl cation has 4 π electrons (antiaromatic) and cyclooctatetraene has 8 π electrons and is non-planar.
+
+Q 142 | che | Organic Chemistry
+Which of the following statement is incorrect with Williamson synthesis?
+(1) It is used to prepare symmetrical and unsymmetrical ethers.
+(2) It involves reaction between alkyl halide and sodium alkoxide.
+(3) This reaction involves S_N2 attack.
+(4) Secondary or tertiary alkyl halides gives better results of ether formation.
+(5) Alkoxides are not only nucleophiles but also strong bases.
+= 4
+~ Williamson synthesis is an S_N2 reaction of an alkoxide with an alkyl halide. Because alkoxides are also strong bases, secondary and especially tertiary halides undergo elimination to alkenes instead; primary halides give the best yields. So (4) is incorrect.
+
+Q 143 | che | Organic Chemistry
+Which of the following is used in the production of freon refrigerant R-22?
+(1) CHCl₃
+(2) CH₃Cl
+(3) (C₂H₅)₂O
+(4) CCl₄
+(5) CH₂Cl₂
+= 1
+~ Freon R-22 is chlorodifluoromethane, CHClF₂. It is made by fluorinating chloroform: CHCl₃ + 2HF → CHClF₂ + 2HCl (SbCl₅ catalyst). So chloroform is the raw material.
+
+Q 144 | che | Organic Chemistry
+An organic liquid 'A' containing C, H and O with pKa value 15.9, used in polishing woods, on heating with concentrated sulphuric acid gives a gaseous product 'B' with the empirical formula, CH₂. 'B' decolourises bromine water as well as dilute permanganate solution. The compound A and B are respectively
+(1) methanol and methane
+(2) ethanol and ethane
+(3) Phenol and ethanol
+(4) ethanol and ethene
+(5) ethanol and methane
+= 4
+~ Ethanol has pKa ≈ 15.9 and is the solvent in French (wood) polish. Heated with conc. H₂SO₄ (≈ 443 K) it dehydrates to ethene, C₂H₄ (empirical formula CH₂), which is unsaturated and so decolourises bromine water and Baeyer's reagent. So A = ethanol, B = ethene.
+
+Q 145 | che | Organic Chemistry
+When phenol is treated with excess of bromine water, it gives
+(1) o-bromophenol
+(2) o- and p-bromophenol
+(3) 1,3,5-tribromophenol
+(4) 2,4-dibromophenol
+(5) 2,4,6-tribromophenol
+= 5
+~ The –OH group strongly activates the ring at the ortho and para positions. In polar bromine water phenol is substituted at all three such positions, giving a white precipitate of 2,4,6-tribromophenol.
+
+Q 146 | che | Organic Chemistry
+Which is the reagent used for the following conversion?
+! img/keam26-22-04-q146.png
+(1) NaCN/HCl
+(2) NaBH₄
+(3) SOCl₂
+(4) O₃/Zn-H₂O
+(5) [Ag(NH₃)₂]⁺
+= 5
+~ Only the –CHO group is oxidised to –COO⁻ while the ring ketone is left untouched. Tollens' reagent [Ag(NH₃)₂]⁺ is a mild oxidant that oxidises aldehydes, but not ketones, to carboxylate ions in its basic medium. NaBH₄ would reduce, and NaCN/HCl would add HCN to the carbonyl.
+
+Q 147 | che | Organic Chemistry
+An organic compound 'A' with the molecular formula C₆H₄NO₂Br is treated with magnesium in dry ether gives an organometallic compound which on treated with CO₂ (dry ice) and gives compound 'B'. 'B' on hydrolysis gives 'C'. The name of the products A and C are
+(1) 2-bromoaniline and terephthalic acid
+(2) 2-nitrobromobenzene and terephthalic acid
+(3) 3-nitrobromobenzene and 3-nitrobenzoic acid
+(4) 3-nitrobromobenzene and 3-bromobenzoic acid
+(5) 3-nitrobromobenzene and 2-nitrobenzoic acid
+= 3
+~ C₆H₄NO₂Br is a bromonitrobenzene; taking A as 3-nitrobromobenzene, Mg converts the C–Br into C–MgBr (Grignard). Adding CO₂ gives the carboxylate salt B, Ar–COOMgBr, and hydrolysis gives Ar–COOH with the –COOH where Br was. So C is 3-nitrobenzoic acid.
+
+Q 148 | che | Organic Chemistry
+Match the following:
+! img/keam26-22-04-q148.png
+(1) (i)-(b), (ii)-(c), (iii)-(e), (iv)-(d), (v)-(a)
+(2) (i)-(b), (ii)-(c), (iii)-(d), (iv)-(e), (v)-(a)
+(3) (i)-(e), (ii)-(c), (iii)-(b), (iv)-(d), (v)-(a)
+(4) (i)-(c), (ii)-(b), (iii)-(e), (iv)-(d), (v)-(a)
+(5) (i)-(b), (ii)-(c), (iii)-(a), (iv)-(d), (v)-(e)
+= 2
+~ (i) Introducing Br on the ring is bromination with Br₂ (b). (ii) –NO₂ → –NH₂ is reduction with Sn/HCl (c). (iii) –NH₂ → –N₂Cl is diazotisation with NaNO₂/HCl at 273–278 K (d). (iv) Replacing –N₂Cl by H uses H₃PO₂/H₂O (e). (v) Ring –CH₃ → –COOH is oxidation with alkaline KMnO₄ (a).
+
+Q 149 | che | Organic Chemistry
+The decreasing order of acid strength of the following is
+(1) FCH₂COOH > NCCH₂COOH > NO₂CH₂COOH > ClCH₂COOH
+(2) CNCH₂COOH > O₂NCH₂COOH > FCH₂COOH > ClCH₂COOH
+(3) NO₂CH₂COOH > NCCH₂COOH > FCH₂COOH > ClCH₂COOH
+(4) NO₂CH₂COOH > FCH₂COOH > NCCH₂COOH > ClCH₂COOH
+(5) ClCH₂COOH > FCH₂COOH > NCCH₂COOH > NO₂CH₂COOH
+= 3
+~ Electron-withdrawing groups stabilise the carboxylate ion and raise acidity. The −I effect order is –NO₂ > –CN > –F > –Cl, so the acid strength order is NO₂CH₂COOH > NCCH₂COOH > FCH₂COOH > ClCH₂COOH.
+
+Q 150 | che | Organic Chemistry
+Two forms of D-glucopyranose, are called
+(1) enantiomers
+(2) anomers
+(3) epimers
+(4) diastereomers
+(5) tautomers
+= 2
+~ Ring closure makes C-1 a new stereocentre, giving α- and β-D-glucopyranose. Cyclic sugars that differ only in configuration at this hemiacetal carbon (C-1) are called anomers.

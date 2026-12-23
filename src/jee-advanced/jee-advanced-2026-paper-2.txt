@@ -1,0 +1,393 @@
+# JEE (Advanced) 2026 Paper 2, held 17 May 2026 (2:30 pm to 5:30 pm), organised by IIT Roorkee: IIT's official English question paper from jeeadv.ac.in, which prints the answer after every question (including the final key's accepted alternatives). Renumbered straight through: Mathematics 1–18, Physics 19–36, Chemistry 37–54.
+
+Q 1 | mat | Vector Algebra
+Let a⃗, b⃗ be two vectors, and let P, Q and R be the points with position vectors a⃗, b⃗ and a⃗ + b⃗, respectively, with respect to the origin O. If |a⃗ + b⃗| = √21, |a⃗ − b⃗| = 3, and a⃗ and (a⃗ − b⃗) are perpendicular to each other, then the area of the triangle OPR is
+(1) √3
+(2) √3/2
+(3) 3√3/2
+(4) 3/2
+= 3
+~ Squaring: |a⃗|² + |b⃗|² + 2a⃗·b⃗ = 21 and |a⃗|² + |b⃗|² − 2a⃗·b⃗ = 9, so a⃗·b⃗ = 3 and |a⃗|² + |b⃗|² = 15. a⃗·(a⃗ − b⃗) = 0 gives |a⃗|² = a⃗·b⃗ = 3, hence |b⃗|² = 12. Area OPR = ½|a⃗ × (a⃗ + b⃗)| = ½|a⃗ × b⃗|. |a⃗ × b⃗|² = |a⃗|²|b⃗|² − (a⃗·b⃗)² = 36 − 9 = 27, so |a⃗ × b⃗| = 3√3 and the area is 3√3/2.
+
+Q 2 | mat | Coordinate Geometry
+Let T be the tangent to the parabola y² = 16x at the point (64, 32). Let L be the tangent to the same parabola at another point (x₁, y₁) on the parabola. If L and T are perpendicular to each other, then the distance between the point (x₁, y₁) and the focus of the parabola, is
+(1) 15/4
+(2) 4
+(3) 17/4
+(4) 5
+= 3
+~ For y² = 16x, a = 4 and points are (4t², 8t); (64, 32) has t₁ = 4. Tangents at t₁ and t₂ are perpendicular when t₁t₂ = −1, so t₂ = −1/4 and (x₁, y₁) = (1/4, −2). The focus is (4, 0), and by the focus–directrix property the focal distance is x₁ + a = 1/4 + 4 = 17/4.
+
+Q 3 | mat | Calculus
+Let y : (−∞, ∞) → (0, ∞) be the solution of the differential equation dy/dx = (e⁵ˣy³ + y³)/(eˣ + eˣy⁴), satisfying y(0) = 1/√2. Then the value of y(logₑ 2) is
+(1) √((5 + √35)/2)
+(2) √((7 + √53)/2)
+(3) (7 + √53)/2
+(4) (5 + √35)/2
+= 2
+~ Factor: dy/dx = y³(e⁵ˣ + 1)/(eˣ(1 + y⁴)), so (1 + y⁴)/y³ dy = (e⁴ˣ + e⁻ˣ) dx. Integrating: −1/(2y²) + y²/2 = e⁴ˣ/4 − e⁻ˣ + C. At x = 0, y² = 1/2: −1 + 1/4 = 1/4 − 1 + C, so C = 0. At x = ln 2 the right side is 16/4 − 1/2 = 7/2, so with u = y²: u/2 − 1/(2u) = 7/2, i.e. u² − 7u − 1 = 0, u = (7 + √53)/2 (positive root). Hence y = √((7 + √53)/2).
+
+Q 4 | mat | Calculus
+The value of the definite integral ∫₀² 1/(3ˣ + 3) dx is
+(1) 1/2
+(2) 1/3
+(3) (logₑ 3)/3
+(4) (logₑ 3)/2
+= 2
+~ Use ∫₀² f(x) dx = ∫₀² f(2 − x) dx. f(2 − x) = 1/(9/3ˣ + 3) = 3ˣ/(3(3 + 3ˣ)). Adding, f(x) + f(2 − x) = (3 + 3ˣ)/(3(3ˣ + 3)) = 1/3. So 2I = ∫₀² (1/3) dx = 2/3, giving I = 1/3.
+
+Q 5 | mat | Calculus
+(One or more options correct) Let ℝ denote the set of all real numbers. Consider the polynomial function f : ℝ → ℝ defined by f(x) = d¹⁰/dx¹⁰ ((x² − 1)¹⁰), for all x ∈ ℝ. Here d¹⁰/dx¹⁰ ((x² − 1)¹⁰) is the 10th order derivative of the function (x² − 1)¹⁰. Then which of the following statements is (are) TRUE?
+(1) The coefficient of x⁸ in the polynomial f(x) is (−10)(18!/8!)
+(2) The value of f(1) + f(−1) is equal to 10! 2¹¹
+(3) The degree of the polynomial f(x) is 10
+(4) The constant term of the polynomial f(x) is −(10!/5!)
+= 1,2,3
+~ (x² − 1)¹⁰ = ∑ C(10,k)(−1)ᵏ x²⁽¹⁰⁻ᵏ⁾, and the 10th derivative sends xᵐ to (m!/(m − 10)!)xᵐ⁻¹⁰. The x²⁰ term gives (20!/10!)x¹⁰, so the degree is 10 (C true). x⁸ comes from −10x¹⁸, giving (−10)(18!/8!)x⁸ (A true). The constant comes from C(10,5)(−1)⁵x¹⁰ → −252·10!, not −10!/5! (D false). f = 2¹⁰·10!·P₁₀(x) (Rodrigues' formula) with P₁₀(±1) = 1, so f(1) + f(−1) = 2·2¹⁰·10! = 10!·2¹¹ (B true). Answer A, B, C.
+
+Q 6 | mat | Functions & Algebra
+(One or more options correct) Let a, b, c be positive integers in arithmetic progression such that the equation ax² + bx + c = 0 has only integer solutions. Then which of the following statements is (are) TRUE?
+(1) c − b is an integer multiple of a
+(2) Both the roots of the equation ax² + bx + c = 0 are odd integers
+(3) If c = 15, then ab = 8
+(4) If b = 8, then x = 3 is a root of the equation ax² + bx + c = 0
+= 1,2,3
+~ With integer roots r, s: b/a = −(r + s) and c/a = rs are integers, so c − b is a multiple of a (A true). AP condition 2b = a + c gives −2(r + s) = 1 + rs, i.e. (r + 2)(s + 2) = 3. Options: {1, 3} → roots −1, 1 (b = 0, not positive) or {−1, −3} → roots −3, −5. So b = 8a, c = 15a and both roots are odd (B true). c = 15 ⇒ a = 1, b = 8, ab = 8 (C true). b = 8 ⇒ roots −3, −5, so 3 is not a root (D false). Answer A, B, C.
+
+Q 7 | mat | Vector Algebra
+(One or more options correct) Let L be the straight line joining the points P(1, 2, −1) and Q(2, 3, 1). Let S be the foot of the perpendicular drawn from the point R(4, −1, 5) to the line L. Another line passing through R intersects L at a point T such that the point S divides the line segment PT internally in the ratio |PS| : |ST| = 1 : 2, where |PS| and |ST| are the lengths of the line segments PS and ST, respectively. Then which of the following statements is (are) TRUE?
+(1) The orthocentre of the triangle PRT is (23/5, −4, 31/5)
+(2) The orthocentre of the triangle PRT is (4, 3, 5)
+(3) The area of the triangle PRT is 6√5
+(4) The area of the triangle PRT is 18√5
+= 1,4
+~ L: (1, 2, −1) + t(1, 1, 2). PR⃗ = (3, −3, 6), PR⃗·(1, 1, 2) = 12, so the foot is at t = 12/6 = 2: S = (3, 4, 3). PS : ST = 1 : 2 puts T at t = 6: T = (7, 8, 11). RS is the altitude on PT: |RS| = |(−1, 5, −2)| = √30, |PT| = 6√6, area = ½·6√6·√30 = 18√5 (D true, C false). Orthocentre H = R + λ(S − R) = (4 − λ, −1 + 5λ, 5 − 2λ) must also satisfy PH⃗ ⟂ RT⃗ ∥ (1, 3, 2): (3 − λ) + 3(−3 + 5λ) + 2(6 − 2λ) = 6 + 10λ = 0, λ = −3/5. H = (23/5, −4, 31/5) (A true). Answer A, D.
+
+Q 8 | mat | Calculus
+(One or more options correct) Let y = f(x) be the real valued function defined on the interval (0, ∞), satisfying y(1) = 0 and the differential equation x dy/dx = y − x³. Then which of the following statements is (are) TRUE?
+(1) The function f has a local minimum at x = 1/√3
+(2) The function f has a local maximum at x = 1/√3
+(3) The function f is increasing in the interval (1, 2)
+(4) If g(x) = 4x³ − 5x² + (3/2)x for x > 0, then the number of elements in the set {x ∈ (0, ∞) : f(x) = g(x)} is 2
+= 2,4
+~ (x y′ − y)/x² = −x means d/dx(y/x) = −x, so y/x = −x²/2 + C; y(1) = 0 gives C = 1/2 and f(x) = (x − x³)/2. f′(x) = (1 − 3x²)/2 = 0 at x = 1/√3 and f″ = −3x < 0 there: local maximum (B true, A false). For x ∈ (1, 2), f′ < 0, so f decreases (C false). f = g: x/2 − x³/2 = 4x³ − 5x² + 3x/2 ⇒ x(9x² − 10x + 2) = 0; the quadratic has discriminant 28 > 0 and two positive roots (10 ± 2√7)/18, so 2 elements (D true). Answer B, D.
+
+Q 9 | mat | Matrices & Determinants
+(One or more options correct) Let ℝ denote the set of all real numbers and let i = √(−1). Consider the matrices S = [[0, −1], [1, 0]] and T = [[1, 1], [0, 1]]. Let a, b, c, d be real numbers such that ST = [[a, b], [c, d]]. Let H = { x + iy : x, y ∈ ℝ and y > 0 }. Then which of the following statements is (are) TRUE?
+(1) (b + ia)/(d + ic) = i
+(2) If ω = (−1 + i√3)/2, then (aω + b)/(cω + d) = ω
+(3) If m is an integer greater than 2 such that (ST)² = (ST)ᵐ, then m is an integer multiple of 8
+(4) If z ∈ H, then (az + b)/(cz + d) ∈ H
+= 2,4
+~ ST = [[0, −1], [1, 1]], so a = 0, b = −1, c = 1, d = 1. (A) −1/(1 + i) = (−1 + i)/2 ≠ i, false. (B) −1/(ω + 1) = −1/(−ω²) = 1/ω² = ω, true. (C) ST has trace 1 and determinant 1, so (ST)² − ST + I = 0 and (ST)³ = −I, (ST)⁶ = I with order 6; (ST)ᵐ⁻² = I needs 6 | (m − 2), e.g. m = 14 is not a multiple of 8, false. (D) Im((az + b)/(cz + d)) = (ad − bc)·Im z/|cz + d|² = Im z/|z + 1|² > 0, true. Answer B, D.
+
+Q 10 | mat | Functions & Algebra
+(Numerical answer) Let ℕ denote the set of all positive integers. Consider the sets A = {1, 2, 3, 4, 5} and B = {1, 2, 3, 4, 5, 6, 7}. Let S be the set of all functions f : A → B such that f(2) ≠ 2 and f(4) ≠ 4. Consider the set T = {f ∈ S : there exists a function g : B → ℕ such that g(f(x)) = 2x for all x ∈ A}. Then the number of elements in the set T is ___________.
+= 1860
+~ Since 2x takes 5 distinct values, g(f(x)) = 2x forces f to be one-one; conversely any one-one f has such a g. So T = one-one f : A → B with f(2) ≠ 2, f(4) ≠ 4. Total one-one maps: 7·6·5·4·3 = 2520. With f(2) = 2: 6·5·4·3 = 360; likewise f(4) = 4: 360; both: 5·4·3 = 60. Inclusion–exclusion: 2520 − 720 + 60 = 1860.
+
+Q 11 | mat | Probability & Statistics
+(Numerical answer) A bookshelf contains 6 distinct books of Mathematics and 5 distinct books of Physics. From these 11 books, 6 books are chosen at random. Let X be the absolute value of the difference between the number of Mathematics books chosen and the number of Physics books chosen. If α is the mean of the random variable X, then the value of 77α is ___________.
+= 99 to 101
+~ With m Mathematics books, X = |2m − 6| and the number of ways is C(6,m)C(5,6−m), out of C(11,6) = 462. m = 1: 6 ways (X = 4); m = 2: 75 (X = 2); m = 3: 200 (X = 0); m = 4: 150 (X = 2); m = 5: 30 (X = 4); m = 6: 1 (X = 6). ∑X·ways = 24 + 150 + 300 + 120 + 6 = 600, so α = 600/462. 77α = 600/6 = 100.
+
+Q 12 | mat | Probability & Statistics
+(Numerical answer) Consider a data consisting of 10 observations x₁, x₂, …, x₁₀, whose mean is 5 and variance is 7. If the mean and the variance of the first 8 observations x₁, x₂, …, x₈ are 4 and 3.5, respectively, and x₉ < x₁₀, then the value of 3x₉ + 2x₁₀ is ___________.
+= 44
+~ ∑x = 50 and ∑x² = 10(7 + 25) = 320 for all ten; for the first eight ∑x = 32 and ∑x² = 8(3.5 + 16) = 156. So x₉ + x₁₀ = 18 and x₉² + x₁₀² = 164, giving x₉x₁₀ = (324 − 164)/2 = 80. They are roots of t² − 18t + 80 = 0, i.e. 8 and 10, so x₉ = 8, x₁₀ = 10 and 3x₉ + 2x₁₀ = 24 + 20 = 44.
+
+Q 13 | mat | Coordinate Geometry
+(Numerical answer) Consider the ellipse E given by x²/18 + y²/12 = 1. Let H be the hyperbola whose eccentricity is the reciprocal of the eccentricity of E and whose foci are the same as that of E. Let P and Q be the points of intersection of H and the parabola √5 y = x² in the first quadrant. Let d be the distance between P and Q. If a and b are the integers such that d² = a + b√5, then the value of a − b is __________.
+= 18
+~ For E: e² = 1 − 12/18 = 1/3, foci (±√6, 0). H has e = √3 and ae = √6, so a² = 2 and b² = a²(e² − 1) = 4: x²/2 − y²/4 = 1. Put x² = √5y: √5y/2 − y²/4 = 1 ⇒ y² − 2√5y + 4 = 0 ⇒ y = √5 ± 1, and x² = 5 ± √5. d² = (√(5+√5) − √(5−√5))² + 2² = 10 − 2√20 + 4 = 14 − 4√5. So a = 14, b = −4 and a − b = 18.
+
+Q 14 | mat | Calculus
+(Numerical answer) For a real number α, let [α] denote the greatest integer less than or equal to α. For a finite set S, let |S| denote the number of elements in the set S. Consider the functions f : (−3, 3) → (−∞, ∞) and g : (−3, 3) → (−∞, ∞) defined by f(x) = [x³] logₑ(1 + sin²(π(x − [x]))) and g(x) = x³ sin²(π logₑ(1 + x − [x])). Let A = {x ∈ (−3, 3) : f is discontinuous at x} and B = {x ∈ (−3, 3) : g is discontinuous at x}. Then the value of |A| + 2|B| − |A ∩ B| is ___________.
+= 56
+~ sin²(π(x − [x])) = sin²(πx), so the log factor is continuous and vanishes exactly at integers. [x³] jumps where x³ ∈ {−26, …, 26}: 53 points in (−3, 3); at the 5 integer points x = −2, −1, 0, 1, 2 the log factor is 0, so f is continuous there. |A| = 48. In g, x − [x] jumps from →1 to 0 at integers, so the sine factor jumps from sin²(π ln 2) ≠ 0 to 0; this is a discontinuity unless x³ = 0. B = {−2, −1, 1, 2}, |B| = 4, and A ∩ B = ∅ (A has no integers). Value = 48 + 8 − 0 = 56.
+
+Q 15 | mat | Calculus
+(Numerical answer) Consider the curve C₁ given by y = e⁻ˣ for x ∈ [0, 10π], and the curve C₂ given by y = e⁻ˣ(sin x + cos x) for x ∈ [0, 10π]. Let n be the total number of points of intersection of the curves C₁ and C₂. Suppose that α₁, α₂, …, αₙ ∈ [0, 10π] are the x-coordinates of the points of intersection of the curves C₁ and C₂ such that α₁ < α₂ < ⋯ < αₙ. The value of n is ___________.
+= 11
+~ Intersections need sin x + cos x = 1, i.e. √2 sin(x + π/4) = 1, so x + π/4 = π/4 + 2kπ or 3π/4 + 2kπ: x = 2kπ or x = π/2 + 2kπ. In [0, 10π]: x = 0, 2π, …, 10π gives 6 points and x = π/2, 5π/2, …, 17π/2 gives 5 points. n = 11.
+
+Q 16 | mat | Calculus
+(Numerical answer) Consider the curve C₁ given by y = e⁻ˣ for x ∈ [0, 10π], and the curve C₂ given by y = e⁻ˣ(sin x + cos x) for x ∈ [0, 10π]. Let n be the total number of points of intersection of the curves C₁ and C₂. Suppose that α₁, α₂, …, αₙ ∈ [0, 10π] are the x-coordinates of the points of intersection of the curves C₁ and C₂ such that α₁ < α₂ < ⋯ < αₙ. Let β be the area of the region enclosed between the curves C₁, C₂, and the lines x = α₁ and x = α₄. Then the value of −(1/π) logₑ(β − 2e^(−π/2)) is ___________.
+= 2.4 to 2.6
+~ α₁ = 0, α₂ = π/2, α₃ = 2π, α₄ = 5π/2. Since d/dx(−e⁻ˣ cos x) = e⁻ˣ(sin x + cos x), an antiderivative of C₂ − C₁ is F(x) = e⁻ˣ(1 − cos x). C₂ − C₁ has sign of sin x + cos x − 1: + on (0, π/2), − on (π/2, 2π), + on (2π, 5π/2). F(0) = 0, F(π/2) = e^(−π/2), F(2π) = 0, F(5π/2) = e^(−5π/2). β = e^(−π/2) + e^(−π/2) + e^(−5π/2), so β − 2e^(−π/2) = e^(−5π/2) and the required value is 5/2 = 2.5.
+
+Q 17 | mat | Coordinate Geometry
+(Numerical answer) Consider the ellipses given by x² + 4y² = 1 and 4x² + y² = 1. Let P be the point in the first quadrant where the given ellipses intersect. If θ is the acute angle between the tangents to the given ellipses at the point P, then the value of 4 tan θ is ___________.
+= 7.4 to 7.6
+~ Subtracting the equations gives x² = y², so x² = y² = 1/5 and P = (1/√5, 1/√5). Slopes: for x² + 4y² = 1, y′ = −x/(4y) = −1/4; for 4x² + y² = 1, y′ = −4x/y = −4. tan θ = |(m₁ − m₂)/(1 + m₁m₂)| = (15/4)/2 = 15/8. So 4 tan θ = 15/2 = 7.5.
+
+Q 18 | mat | Coordinate Geometry
+(Numerical answer) Consider the ellipses given by x² + 4y² = 1 and 4x² + y² = 1. If α is the area of the common region that lies inside both the given ellipses, then the value of cot α is ___________.
+= 0.74 to 0.76
+~ The common region is symmetric in both axes and in y = x, so it is 8 times the part with 0 ≤ θ ≤ π/4, where 4x² + y² = 1 is the inner curve (x-intercept 1/2). In polars r² = 1/(4cos²θ + sin²θ), so that part has area ½∫₀^(π/4) sec²θ/(4 + tan²θ) dθ = ¼ tan⁻¹(1/2). Hence α = 2 tan⁻¹(1/2). With tan φ = 1/2, tan 2φ = 1/(1 − 1/4) = 4/3, so cot α = 3/4 = 0.75.
+
+Q 19 | phy | Electricity & Magnetism
+A metal wire of cross-sectional area 0.5 mm² and length 100 m is connected across a battery of e.m.f. 2 V and internal resistance 1 Ω. The density, atomic mass and electrical conductivity of the metal are 6.35 × 10³ kg m⁻³, 63.5 gm/mole and 2 × 10⁸ mho m⁻¹, respectively. Assuming one conduction electron per atom of the metal, the drift velocity (in mm s⁻¹) of the electrons in the wire is: [Take Avogadro's number as 6 × 10²³ and charge of the electron as 1.6 × 10⁻¹⁹ C.]
+(1) 0.052
+(2) 0.104
+(3) 0.208
+(4) 0.156
+= 3
+~ Wire resistance R = L/(σA) = 100/(2 × 10⁸ × 0.5 × 10⁻⁶) = 1 Ω, so the current is I = 2/(1 + 1) = 1 A. Electron density n = ρN_A/M = (6350 × 6 × 10²³)/0.0635 = 6 × 10²⁸ m⁻³. Drift velocity v = I/(neA) = 1/(6 × 10²⁸ × 1.6 × 10⁻¹⁹ × 0.5 × 10⁻⁶) = 1/4800 m/s ≈ 2.08 × 10⁻⁴ m/s = 0.208 mm s⁻¹.
+
+Q 20 | phy | Modern Physics & Electronics
+A nuclear reactor starts producing a radioactive nuclide X from t = 0, at a constant rate of α per second. Each decay of X produces energy E₀, which is utilized to heat a liquid of mass m and specific heat s. Assuming no heat loss from the liquid and taking λ as the decay constant of X, the rate of increase in the temperature of the liquid is:
+(1) (αE₀/(ms))(1 − e^(−λt))
+(2) (αE₀/(ms))(e^(λt) − 1)
+(3) (λE₀/(ms))(1 − e^(−λt))
+(4) (E₀/(ms))(α − λe^(−λt))
+= 1
+~ The number of nuclei obeys dN/dt = α − λN with N(0) = 0, so N = (α/λ)(1 − e^(−λt)). The activity (decays per second) is λN = α(1 − e^(−λt)), and each decay gives E₀, so the heating power is αE₀(1 − e^(−λt)). With ms dT/dt = power, dT/dt = (αE₀/(ms))(1 − e^(−λt)).
+
+Q 21 | phy | Waves & Optics
+A beam of polychromatic light passes through a thin prism of prism angle 6°. The refractive index of the material of the prism varies with wavelength (λ) as n(λ) = αλ + β/λ², where α = 3 μm⁻¹ and β = 0.096 μm². If λ_min is the wavelength at which the angle of minimum deviation D_m is smallest, then the correct value of D_m at λ_min is
+(1) 6.4°
+(2) 4.8°
+(3) 3.2°
+(4) 2.4°
+= 2
+~ For a thin prism D_m = (n − 1)A, so D_m is smallest where n(λ) is smallest. dn/dλ = α − 2β/λ³ = 0 gives λ³ = 2β/α = 0.192/3 = 0.064 μm³, λ_min = 0.4 μm. Then n = 3 × 0.4 + 0.096/0.16 = 1.2 + 0.6 = 1.8. D_m = (1.8 − 1) × 6° = 4.8°.
+
+Q 22 | phy | Mechanics
+A particle of mass m, and angular momentum ℓ is moving in a circular orbit of radius r₀ under the influence of an attractive force F⃗(r) = −(k/r²) r̂. Keeping its angular momentum unchanged, the particle is displaced radially by a small distance δr ≪ r₀, due to which its radial distance varies periodically. The corresponding time period is:
+(1) 2πℓ³/(mk²)
+(2) 2π√(m/k)
+(3) 2πℓ³/(3mk²)
+(4) 2πℓ³/(5mk²)
+= 1
+~ Radial motion is governed by the effective potential U_eff = ℓ²/(2mr²) − k/r. Circular orbit: U_eff′(r₀) = 0 gives ℓ²/m = kr₀, so r₀ = ℓ²/(mk). U_eff″(r₀) = 3ℓ²/(mr₀⁴) − 2k/r₀³ = 3k/r₀³ − 2k/r₀³ = k/r₀³. Small oscillations: ω² = U_eff″/m = k/(mr₀³), so T = 2π√(mr₀³/k). Substituting r₀ = ℓ²/(mk): T = 2π√(m·ℓ⁶/(m³k³·k)) = 2πℓ³/(mk²).
+
+Q 23 | phy | Waves & Optics
+(One or more options correct) Consider two isosceles prisms 1 and 2 with prism angles A₁ and A₂ and refractive indices n₁ and n₂, respectively, as shown in the figure. The faces a₁b₁ and a₂b₂ are parallel to each other and perpendicular to the mirror M. If a ray of light is incident on the face a₁c₁ and emerges from the face a₂c₂, then the correct statement(s) is/are:
+! img/jadv26-p2-q023.png
+(1) If both the prisms are at minimum deviation condition, then n₂/n₁ = sin(A₁/2)/sin(A₂/2).
+(2) If prism 2 is at minimum deviation condition, then sin i₁ = n₂ sin(A₂/2) is always true.
+(3) If both the prisms 1 and 2 are thin and are at minimum deviation condition with angles of deviation δ_m1 and δ_m2, respectively, then θ = δ_m1/(2(n₁ − 1)) + δ_m2/(2(n₂ − 1)).
+(4) If prism 1 is at minimum deviation condition, then sin i₂ = n₁ sin(A₁/2) is always true.
+= 1,3,4
+~ Faces a₁b₁ and a₂b₂ are vertical and the mirror is horizontal, so the ray leaving prism 1 at angle e₁ to the (horizontal) normal reaches prism 2 at the same angle: i₂ = e₁. Prism 1 at minimum deviation: sin e₁ = n₁ sin(A₁/2), hence sin i₂ = n₁ sin(A₁/2) always (D true). Prism 2 at minimum deviation: sin i₂ = n₂ sin(A₂/2); this equals sin i₁ only if prism 1 is also at minimum deviation, so (B) is not always true. Both at minimum deviation: n₁ sin(A₁/2) = n₂ sin(A₂/2), i.e. n₂/n₁ = sin(A₁/2)/sin(A₂/2) (A true). The dashed lines meeting at θ are the extended bisectors of the prism angles, each tilted A/2 from the vertical faces, so θ = A₁/2 + A₂/2; for thin prisms A = δ_m/(n − 1), giving θ = δ_m1/(2(n₁ − 1)) + δ_m2/(2(n₂ − 1)) (C true).
+
+Q 24 | phy | Electricity & Magnetism
+(One or more options correct) In a vacuum chamber, a particle of charge 1 μC and mass 1 mg is projected with a velocity (î + 2ĵ) ms⁻¹ from the XZ plane at time t = 0 in an electric field of 1î Vm⁻¹. At t = 0.2 s, the electric field is switched off and a magnetic field of 6ĵ T is switched on. The acceleration due to gravity is −10ĵ ms⁻². Correct option(s) is/are:
+(1) The vertical distance of the particle from the XZ plane at t = 0.3 s is 15 cm.
+(2) The vertical distance of the particle from the XZ plane at t = 0.4 s is 10 cm.
+(3) The radius of the trajectory of the particle for t > 0.2 s is 20 cm.
+(4) The particle will be in the XZ plane at t = 0.35 s.
+= 1,3
+~ q/m = 10⁻⁶/10⁻⁶ = 1 C/kg, so the electric field gives a_x = 1 m/s². At t = 0.2 s: v_y = 2 − 10(0.2) = 0, y = 2(0.2) − 5(0.04) = 0.2 m, v_x = 1 + 0.2 = 1.2 m/s. Then B = 6ĵ is perpendicular to v = 1.2î, so the particle circles in a horizontal plane with r = v/((q/m)B) = 1.2/6 = 0.2 m = 20 cm (C true). Gravity is along B, so vertically y = 0.2 − 5(t − 0.2)². At t = 0.3 s, y = 0.2 − 0.05 = 0.15 m = 15 cm (A true); at t = 0.4 s, y = 0 (B false), so it reaches the XZ plane at 0.4 s, not 0.35 s (D false).
+
+Q 25 | phy | Electricity & Magnetism
+(One or more options correct) Two charges Q₁ = q and Q₂ = mq are placed at the points P₁(a, b) and P₂(ma, mb), respectively, in the XY plane, where a, b ≠ 0 and m ≠ 0, 1. If V₁ is the potential at a point in the XY plane due to charge Q₁ and V₂ is the potential at that point due to charge Q₂. Correct statement(s) for the points at which |V₁| = |V₂| is/are:
+(1) For m = −1, locus of these points is ax + by = 0.
+(2) For m = 2, the locus of these points is a circle of radius (2/3)√(a² + b²) centered at ((2/3)a, (2/3)b)
+(3) For m = −2, the locus of these points is a circle of radius 2√(a² + b²) centered at (2a, 2b)
+(4) For m = −3, locus of these points is 3bx + 3ay = 0.
+= 1,2,3
+~ |V₁| = |V₂| means |q|/r₁ = |m||q|/r₂, i.e. r₂ = |m| r₁ with r₁, r₂ the distances to (a, b) and (ma, mb). m = −1: equidistant from (a, b) and (−a, −b), the perpendicular bisector ax + by = 0 (A true). m = 2: (x − 2a)² + (y − 2b)² = 4[(x − a)² + (y − b)²] gives x² + y² − (4/3)(ax + by) = 0, centre (2a/3, 2b/3), radius (2/3)√(a² + b²) (B true). m = −2: (x + 2a)² + (y + 2b)² = 4[(x − a)² + (y − b)²] gives x² + y² − 4ax − 4by = 0, centre (2a, 2b), radius 2√(a² + b²) (C true). For m = −3 the ratio is 3 ≠ 1, so the locus is a circle, not a line (D false).
+
+Q 26 | phy | Electricity & Magnetism
+(One or more options correct) Consider an electric dipole comprising two charges +q and −q each with mass m, separated by a fixed distance d and initially at rest with its dipole moment pointing along î. A uniform electric field Eĵ is turned on at time t = 0 and it is turned off at t = t_f, when the dipole moment makes an angle θ_f with î. Neglecting any sources of energy loss, correct option(s) is/are:
+(1) The center of mass of the dipole is deflected towards ĵ in the presence of the field.
+(2) If the magnitude of the final angular velocity ω_f = √(2qE/(md)), then θ_f = π/6.
+(3) If θ_f = π/3, then the change in kinetic energy of the dipole is given by 2√3 qEd.
+(4) For θ_f = π/4, the dipole rotates around its center of mass with a constant angular velocity after t > t_f.
+= 2,4
+~ In a uniform field the net force on the dipole is zero, so the centre of mass stays at rest (A false); only a torque acts, turning p⃗ towards ĵ. Potential energy U = −p⃗·E⃗ = −qEd sin θ (θ from î), starting at 0, so KE gained = qEd sin θ_f; for θ_f = π/3 this is (√3/2)qEd, not 2√3 qEd (C false). With I = 2m(d/2)² = md²/2: (1/2)(md²/2)ω_f² = qEd sin θ_f, so ω_f² = 4qE sin θ_f/(md). ω_f² = 2qE/(md) gives sin θ_f = 1/2, i.e. θ_f = π/6 — but the dipole swings past ĵ up to θ = π, so θ_f = 5π/6 is equally possible; that is why the key accepts "BD or D". After the field is removed at θ_f = π/4 (ω ≠ 0) there is no torque, so it spins about its centre of mass with constant ω (D true). Key: BD or D (D alone also accepted).
+
+Q 27 | phy | Properties of Matter & Thermodynamics
+(One or more options correct) Ten moles of an ideal monoatomic gas, initially in state a at atmospheric pressure and temperature T_a = 27°C, is enclosed in a metal cylinder of volume V₀ fitted with a frictionless piston. The gas is suddenly compressed to state b with volume V₀/3. Now, keeping the piston stationary, the cylinder is submerged in a water bath of temperature 11°C until the gas reaches the temperature of the water bath, which is denoted as state c. Finally, while still in the water bath, the piston is brought slowly to its initial position, which is denoted as state f. If R is universal gas constant, then the correct option(s) is/are: [Given: 9^(1/3) = 2.08]
+! img/jadv26-p2-q027.png
+(1) The schematic P-V diagram of the processes described above is as shown in the figure.
+(2) The change in internal energy in going from state a to b is 4860R.
+(3) The net change in the internal energy in the whole process is −240R.
+(4) The pressure and temperature of the state b are 2.08 times the atmospheric pressure and 624 K, respectively.
+= 1,2,3
+~ a→b is a sudden (adiabatic) compression with γ = 5/3: T_b = 300 × 3^(2/3) = 300 × 9^(1/3) = 624 K and P_b = 3^(5/3) P_atm = 3 × 2.08 = 6.24 P_atm, so (D) is false (pressure is 6.24 atm, not 2.08 atm). ΔU_ab = n(3/2)R ΔT = 15R × 324 = 4860R (B true). b→c is isochoric cooling to 284 K (vertical drop), c→f is a slow isothermal expansion at 284 K back to V₀, ending below a — exactly the plotted diagram (A true). Net ΔU = 15R(284 − 300) = −240R (C true).
+
+Q 28 | phy | Mechanics
+(Numerical answer) Two thin wires, Wire-1 of diameter 0.650 mm and Wire-2 of unknown diameter d are given. To obtain the value of d, the diameters of the two wires are measured with a screw gauge. The screw gauge has a pitch of 0.5 mm and there are 100 divisions on the circular scale (CS). The smallest division on the linear scale (LS) is 0.5 mm. The table shows the readings of LS and CS for the measurements. The value of d (in µm) is: Readings — Wire-1: LS = 0.5 mm, CS = 42; Wire-2: LS = 1.5 mm, CS = 95.
+= 1915
+~ Least count = pitch/divisions = 0.5/100 = 0.005 mm. Wire-1 reading = 0.5 + 42 × 0.005 = 0.710 mm, but its true diameter is 0.650 mm, so the gauge has a zero error of +0.060 mm. Wire-2 reading = 1.5 + 95 × 0.005 = 1.975 mm; corrected d = 1.975 − 0.060 = 1.915 mm = 1915 µm.
+
+Q 29 | phy | Waves & Optics
+(Numerical answer) In a single slit diffraction experiment, a slit of width (0.016 ± 0.002) mm is used to measure the wavelength of a monochromatic light source. In the diffraction pattern, the angular distance between the central maximum and first minimum is measured to be (2° ± 40′). The value of the fractional error in the measurement of wavelength is: [Given: sin(2°) = 0.035]
+= 0.43 to 0.50
+~ First minimum: a sin θ = λ, so Δλ/λ = Δa/a + Δ(sin θ)/sin θ = Δa/a + cot θ·Δθ. Δa/a = 0.002/0.016 = 0.125. Δθ = 40′ = (2/3)° = 0.01164 rad and cos 2° ≈ 0.9994, so cot θ·Δθ = 0.9994 × 0.01164/0.035 ≈ 0.332 (≈ Δθ/θ = 40′/120′ = 1/3). Fractional error ≈ 0.125 + 0.332 ≈ 0.46, within 0.43 to 0.50.
+
+Q 30 | phy | Waves & Optics
+(Numerical answer) As shown in the figure, a ray AB of unpolarized light enters from water of refractive index n_w = 4/3 into a medium of refractive index n_p = 4/√3 after passing through a glass plate of refractive index n_g = 1.5 and a layer of water. At a particular incident angle i the reflected ray CD is polarized in the direction as shown in the figure. The value of i (in degrees) is:
+! img/jadv26-p2-q030.png
+= 60
+~ The reflected ray CD is completely polarized (dots, perpendicular to the plane of incidence), so the reflection at the water–medium p interface is at Brewster's angle: tan θ_B = n_p/n_w = (4/√3)/(4/3) = √3, θ_B = 60°. For parallel layers n sin θ is the same in every layer: n_w sin i = n_g sin r = n_w sin 60°. Hence sin i = sin 60°, i = 60°.
+
+Q 31 | phy | Electricity & Magnetism
+(Numerical answer) As shown in the figure, the resistance of a galvanometer G can be found by the half-deflection method. Here the resistance R₂ is adjusted such that when the key K is closed the deflection in the galvanometer becomes half of the value as compared to when K is open. Half-deflection is obtained at R₂ = 4 Ω and thus the galvanometer resistance is found to be 6 Ω. In this half-deflection condition the current (in mA) through the resistor R₁ is:
+! img/jadv26-p2-q031.png
+= 690 to 710
+~ K open: I_g = 10/(R₁ + 6). K closed: G (6 Ω) ∥ R₂ (4 Ω) = 2.4 Ω, total current I = 10/(R₁ + 2.4) and the galvanometer gets the fraction 4/10 = 0.4 of it. Half deflection: 0.4 × 10/(R₁ + 2.4) = 0.5 × 10/(R₁ + 6), so 0.4R₁ + 2.4 = 0.5R₁ + 1.2, R₁ = 12 Ω (consistent with G = R₁R₂/(R₁ − R₂) = 48/8 = 6 Ω). Current through R₁ = 10/(12 + 2.4) = 0.694 A ≈ 694 mA.
+
+Q 32 | phy | Electricity & Magnetism
+(Numerical answer) In a new system of units, the units of mass, length, time and current are 5 kg, 5 m, 5 s and 5 A, respectively. If μ₀ and ε₀ are the permeability and permittivity of free space, respectively, then in this new system of units, the magnitude of one SI unit of √(μ₀/ε₀), is:
+= 25
+~ √(μ₀/ε₀) is the impedance of free space and has the dimensions of resistance, [M L² T⁻³ A⁻²]. The new unit of this quantity equals 5¹ × 5² × 5⁻³ × 5⁻² = 5⁻² = 1/25 of the SI unit (ohm). So one SI unit = 25 new units.
+
+Q 33 | phy | Properties of Matter & Thermodynamics
+(Numerical answer) A container of height 2 m, length 2 m and breadth 1 m is made of insulating vertical walls and two large area horizontal metal plates (M₁ and M₂) which extend far beyond the vertical walls in all directions. The container is partitioned into two equal chambers with a thin insulating vertical wall. The partition wall contains a small hole of cross-sectional area √10 cm² near its bottom edge. Initially the hole is closed and the left chamber of the container is completely filled with a liquid of dielectric constant εr = 15 and the right chamber is empty (εr = 1). At time t = 0, the hole is opened and the liquid flows from the left chamber to the right chamber. In both the chambers, the space above the liquid has εr = 1 and is maintained at atmospheric pressure. The schematic of the container at a time t > 0 is shown in the figure. [Given: acceleration due to gravity is 10 ms⁻².] The height (in m) of the liquid in left chamber at t = 500 s is:
+! img/jadv26-p2-q033.png
+= 1.25
+~ Each chamber has base area A = 1 m × 1 m = 1 m², so h₁ + h₂ = 2 m. Let x = h₁ − h₂; the efflux speed through the hole is √(2gx) and dh₁/dt = −a√(2gx)/A, so dx/dt = −2a√(2gx)/A. Integrating: √x = √x₀ − a√(2g) t/A, with a√(2g) = √10 × 10⁻⁴ × √20 = 1.414 × 10⁻³ m²·m^½/s. At t = 500 s: √x = √2 − 0.707 = 0.707, x = 0.5 m. Then h₁ = (2 + 0.5)/2 = 1.25 m.
+
+Q 34 | phy | Electricity & Magnetism
+(Numerical answer) A container of height 2 m, length 2 m and breadth 1 m is made of insulating vertical walls and two large area horizontal metal plates (M₁ and M₂) which extend far beyond the vertical walls in all directions. The container is partitioned into two equal chambers with a thin insulating vertical wall. The partition wall contains a small hole of cross-sectional area √10 cm² near its bottom edge. Initially the hole is closed and the left chamber of the container is completely filled with a liquid of dielectric constant εr = 15 and the right chamber is empty (εr = 1). At time t = 0, the hole is opened and the liquid flows from the left chamber to the right chamber. In both the chambers, the space above the liquid has εr = 1 and is maintained at atmospheric pressure. The schematic of the container at a time t > 0 is shown in the figure. [Given: acceleration due to gravity is 10 ms⁻².] The difference in the capacitance (in F) between the metal plates at t = 0 and that at t = 500 s is (8 − n)ε₀, where ε₀ is the permittivity of free space. The value of n is:
+! img/jadv26-p2-q034.png
+= 1.90 to 2.10
+~ The plate area outside the container is unchanged, so only the two 1 m² columns (plate gap 2 m) matter; they are in parallel, and in each the liquid layer h and air layer (2 − h) are in series: C = ε₀A/((2 − h) + h/15). At t = 0: left C = ε₀/(2/15) = 7.5ε₀, right C = ε₀/2 = 0.5ε₀, total 8ε₀. At t = 500 s (h₁ = 1.25 m, h₂ = 0.75 m from the previous part): left C = ε₀/(0.75 + 0.0833) = 1.20ε₀, right C = ε₀/(1.25 + 0.05) = 0.769ε₀, total ≈ 1.97ε₀. Difference = (8 − 1.97)ε₀, so n ≈ 1.97.
+
+Q 35 | phy | Mechanics
+(Numerical answer) A uniform circular disk of radius 0.2 m and mass 1 kg is pivoted at its top point C such that it can rotate freely around C in the XY plane, as shown in the figure. Initially, when the disk is at rest, a particle of mass 20 g, travelling along negative x direction in the XY plane with speed 100 ms⁻¹, hits the circumference of the disk at a point P. After collision the particle moves along negative y direction at a speed of 90 ms⁻¹. [Given: the acceleration due to gravity (g) = −10ĵ ms⁻²] After the collision the disk starts to rotate around point C in the XY plane. The maximum change in the height (in m) of its center O is:
+! img/jadv26-p2-q035.png
+= 0.14 to 0.16
+~ Angular momentum about the pivot C is conserved in the collision. With origin at C, P = (0.2 sin45°, −0.2 − 0.2 cos45°) = (0.1414, −0.3414) m. Particle L_z before = −y·p_x = −(−0.3414)(−2) = −0.683; after = x·p_y = 0.1414 × (−1.8) = −0.255 (kg m²/s). Disk gets L = 0.428, and I_C = (1/2)MR² + MR² = 0.06 kg m², so ω = 7.14 rad/s and KE = (1/2)(0.06)(7.14)² ≈ 1.53 J. Rise of O: Mgh = 1.53, h ≈ 0.153 m.
+
+Q 36 | phy | Mechanics
+(Numerical answer) A uniform circular disk of radius 0.2 m and mass 1 kg is pivoted at its top point C such that it can rotate freely around C in the XY plane, as shown in the figure. Initially, when the disk is at rest, a particle of mass 20 g, travelling along negative x direction in the XY plane with speed 100 ms⁻¹, hits the circumference of the disk at a point P. After collision the particle moves along negative y direction at a speed of 90 ms⁻¹. [Given: the acceleration due to gravity (g) = −10ĵ ms⁻²] Amount of energy loss (in J) in the collision is:
+! img/jadv26-p2-q036.png
+= 17 to 18
+~ Particle KE before = (1/2)(0.02)(100)² = 100 J; after = (1/2)(0.02)(90)² = 81 J. From conservation of angular momentum about C (previous part), the disk gets ω ≈ 7.14 rad/s about C with I_C = 0.06 kg m², so its KE = (1/2)(0.06)(7.14)² ≈ 1.53 J. Energy lost = 100 − 81 − 1.53 ≈ 17.5 J.
+
+Q 37 | che | Physical Chemistry
+At 300 K, the molar conductivities of the aqueous solutions of three salts at two different concentrations are given below: NaNO₃ — 0.01 M: 111, 0.04 M: 101; NaCl — 0.01 M: 117, 0.04 M: 107; AgNO₃ — 0.01 M: 125, 0.04 M: 116 (molar conductivity in S cm² mol⁻¹). The conductivity of a saturated aqueous solution of AgCl is 1.40 × 10⁻⁶ S cm⁻¹ at 300 K. If the solubility of AgCl in water at 300 K is X mol L⁻¹, then log₁₀(X⁻¹) is (Assume that AgCl dissolved in water ionizes completely and that the molar conductivity of saturated AgCl solution is equal to its limiting molar conductivity.)
+(1) 3
+(2) 4
+(3) 5
+(4) 6
+= 3
+~ For strong electrolytes Λ = Λ° − A√c; √c = 0.1 and 0.2, so Λ° = 2Λ(0.01) − Λ(0.04). Λ°(NaNO₃) = 121, Λ°(NaCl) = 127, Λ°(AgNO₃) = 134 S cm² mol⁻¹. Kohlrausch: Λ°(AgCl) = Λ°(AgNO₃) + Λ°(NaCl) − Λ°(NaNO₃) = 134 + 127 − 121 = 140. Solubility X = 1000κ/Λ° = 1000 × 1.40 × 10⁻⁶/140 = 1.0 × 10⁻⁵ mol L⁻¹, so log₁₀(X⁻¹) = 5.
+
+Q 38 | che | Inorganic Chemistry
+The correct order of ONO bond angle in the given species is
+(1) NO₂⁺ < NO₂ < NO₃⁻ < NO₂⁻
+(2) NO₂⁻ < NO₃⁻ < NO₂ < NO₂⁺
+(3) NO₃⁻ < NO₂⁻ < NO₂ < NO₂⁺
+(4) NO₂⁻ < NO₃⁻ < NO₂⁺ < NO₂
+= 2
+~ NO₂⁺ is linear (sp, no lone electrons on N): 180°. NO₂ has one unpaired electron on N, which repels less than a lone pair: ≈ 134°. NO₃⁻ is trigonal planar: 120°. NO₂⁻ has a full lone pair on N, compressing the angle to ≈ 115°. Order: NO₂⁻ < NO₃⁻ < NO₂ < NO₂⁺.
+
+Q 39 | che | Organic Chemistry
+Natural rubber on complete ozonolysis (O₃/Zn-H₂O) gives compound X as the major product. X gives positive iodoform and Tollen's tests. X on heating with aqueous NaOH gives Y as the major product. Y is
+! img/jadv26-p2-q039.png
+(1) Option A
+(2) Option B
+(3) Option C
+(4) Option D
+= 1
+~ Natural rubber is cis-polyisoprene, [–CH₂–C(CH₃)=CH–CH₂–]ₙ; ozonolysis of each C=C gives 4-oxopentanal, CH₃COCH₂CH₂CHO (X). X has a methyl ketone (iodoform test positive) and an aldehyde (Tollens' test positive). With hot aqueous NaOH the enolate of the CH₃ group attacks the CHO intramolecularly, closing a five-membered ring (3-hydroxycyclopentanone). Dehydration gives the conjugated enone cyclopent-2-en-1-one, structure (A).
+
+Q 40 | che | Organic Chemistry
+A known artificial sweetener X is composed of 4-chloro-4-deoxy-α-D-galactose and 1,6-dichloro-1,6-dideoxy-β-D-fructose joined by a glycosidic linkage. Structure of D-galactose is given below (Fischer projection in the figure). The correct structure of X is
+! img/jadv26-p2-q040.png
+(1) Option A
+(2) Option B
+(3) Option C
+(4) Option D
+= 1
+~ X is sucralose: 4-chloro-4-deoxy-α-D-galactopyranosyl-(1→2)-1,6-dichloro-1,6-dideoxy-β-D-fructofuranoside. In the galactose ring, Cl must replace the C4-OH with the galacto (axial) configuration, which rules out (B) and (C), where Cl is equatorial. The link must join the galactose anomeric C1 (α) to the fructose anomeric C2, which carries the CH₂Cl (C1) group, with the other CH₂Cl at C6. In (D) the oxygen bridge attaches to a CH₂ group of fructose rather than to C2, so only (A) fits.
+
+Q 41 | che | Physical Chemistry
+(One or more options correct) For a first-order reaction R ⟶ P at a given temperature, k is the rate constant. For this reaction, at the given temperature, the concentrations of R and P at a time t are [R] and [P], respectively. The correct graphical representation(s) for this reaction is(are)
+! img/jadv26-p2-q041.png
+(1) Option A
+(2) Option B
+(3) Option C
+(4) Option D
+= 3,4
+~ For first order, [R] = [R]₀e^(−kt) and [P] = [R]₀(1 − e^(−kt)). [P] rises and levels off towards [R]₀; it does not grow ever faster as in (A). d[R]/dt = −k[R] is a straight line of negative slope through the origin, not the positive slope in (B). d[P]/dt = k[R]₀e^(−kt) decays exponentially with t, as in (C). k is constant at a given temperature, a horizontal line, as in (D).
+
+Q 42 | che | Inorganic Chemistry
+(One or more options correct) Correct statement(s) about the compounds P, Q and R is(are): Xe(g) + F₂(g) (1 : 5 ratio) → P (873 K, 7 bar); P + O₂F₂ → Q + O₂ (143 K); Q + H₂O → R + HF (complete hydrolysis).
+(1) P has two lone pairs of electrons on the central atom.
+(2) Q has a perfect octahedral geometry.
+(3) Q can act as a fluorinating agent.
+(4) The molecular structure of R is trigonal pyramidal.
+= 1,3,4
+~ Xe : F₂ = 1 : 5 at 873 K, 7 bar gives XeF₄ (P); O₂F₂ at 143 K fluorinates it to XeF₆ (Q) + O₂; complete hydrolysis XeF₆ + 3H₂O → XeO₃ (R) + 6HF. XeF₄ is square planar with two lone pairs on Xe (A true). XeF₆ has one lone pair and is a distorted octahedron (B false). XeF₆ is a strong fluorinating agent (C true). XeO₃ has one lone pair and three bonds: trigonal pyramidal (D true).
+
+Q 43 | che | Inorganic Chemistry
+(One or more options correct) The correct statement(s) regarding the periodic properties of elements is(are)
+(1) Second ionization enthalpy of carbon atom is less than that of boron atom.
+(2) Increasing order of ionic radii: Al³⁺ < Mg²⁺ < Na⁺
+(3) Under identical conditions, in solid state, the density of potassium metal is more than density of sodium metal.
+(4) The H–H bond is weaker than F–F bond.
+= 1,2
+~ IE₂ of C removes a 2p electron from C⁺ (2s²2p¹), whereas IE₂ of B removes a 2s electron from the stable filled 2s² of B⁺, so IE₂(C) ≈ 2352 < IE₂(B) ≈ 2427 kJ/mol (A true). For the isoelectronic ions Na⁺, Mg²⁺, Al³⁺, higher nuclear charge means smaller size: Al³⁺ < Mg²⁺ < Na⁺ (B true). K (0.86 g/cm³) is less dense than Na (0.97 g/cm³), an anomaly (C false). H–H (436 kJ/mol) is much stronger than F–F (≈158 kJ/mol, weakened by lone-pair repulsion) (D false).
+
+Q 44 | che | Organic Chemistry
+(One or more options correct) In the following reaction sequence, P, Q, S and T are the major products. Aniline → [1. (CH₃CO)₂O, pyridine; 2. Conc. HNO₃, Conc. H₂SO₄, 288 K] → P → [1. H₃O⁺; 2. NaNO₂/HCl, 273–278 K] → Q. Cumene → [1. O₂/H₃O⁺; 2. NaOH/CO₂; 3. H₃O⁺] → S → [Q, aqueous NaOH] → T. The correct statement(s) about P, Q, S and T is(are)
+! img/jadv26-p2-q044.png
+(1) Q on treatment with ethanol generates an aromatic aldehyde.
+(2) S gives positive phthalein dye test.
+(3) P is a dinitro compound.
+(4) T is a coloured compound.
+= 2,4
+~ Acetylation protects –NH₂; nitration then gives mainly p-nitroacetanilide (P, a mononitro compound, so C false). Hydrolysis gives p-nitroaniline and diazotisation gives p-nitrobenzenediazonium chloride (Q). Ethanol reduces Q to nitrobenzene, and ethanol itself is oxidised to acetaldehyde, which is not aromatic (A false). Cumene → cumene hydroperoxide → phenol; Kolbe reaction (NaOH/CO₂) and acidification give salicylic acid (S), a phenol, which gives the phthalein dye test (B true). Q couples with S in alkaline solution to give an azo dye T, which is coloured (D true).
+
+Q 45 | che | Organic Chemistry
+(One or more options correct) The correct statement(s) regarding sugars is(are). Given: Specific rotations of L-(−)-glucose and L-(+)-fructose are −52.5° and +92.5°, respectively.
+(1) On treatment with HNO₃, gluconic acid is oxidized to saccharic acid, whereas glucose is not oxidized to saccharic acid.
+(2) Fructose gives a positive Fehling's test because it isomerises to glucose and another aldohexose in the presence of Fehling's reagent.
+(3) Invert sugar is an equimolar mixture of D-glucose and D-fructose formed after hydrolysis of the corresponding disaccharide.
+(4) Specific rotation of invert sugar is −40°.
+= 2,3
+~ HNO₃ oxidises glucose itself (both the CHO and the terminal CH₂OH) to saccharic acid, so (A) is false. In alkaline Fehling's solution fructose undergoes the Lobry de Bruyn–van Ekenstein rearrangement via an enediol to glucose and mannose (an aldohexose), which reduce Cu²⁺ (B true). Hydrolysis of sucrose gives an equimolar mixture of D-glucose and D-fructose, called invert sugar (C true). The D-enantiomers have +52.5° and −92.5°, so invert sugar has (52.5 − 92.5)/2 = −20°, not −40° (D false).
+
+Q 46 | che | Physical Chemistry
+(Numerical answer) X^(a+) and Y^(b+) are hydrogen-like species. The wavelength of light absorbed during the transition between the states with principal quantum numbers n = 1 and n = 2 of X^(a+) is λ. The wavelength of light absorbed during the transition between the states with principal quantum numbers n = 2 and n = 4 of Y^(b+) is 9λ. The lowest possible value of (a+b) is ____.
+= 3
+~ For hydrogen-like species 1/λ = R_H Z²(1/n₁² − 1/n₂²), and a hydrogen-like X^(a+) has Z = a + 1. For X: 1/λ = R_H Z_X²(3/4). For Y: 1/(9λ) = R_H Z_Y²(1/4 − 1/16) = R_H Z_Y²(3/16). Dividing: 9 = 4Z_X²/Z_Y², so Z_X/Z_Y = 3/2. The smallest choice is Z_X = 3 (Li²⁺, a = 2) and Z_Y = 2 (He⁺, b = 1), so a + b = 3.
+
+Q 47 | che | Physical Chemistry
+(Numerical answer) At a given temperature, 0.45 g of acetic acid in 50 mL of water is shaken with 1.0 g of charcoal and the pH of the resulting solution is 3.0. Assume, the adsorption of acetic acid from the aqueous solution by charcoal follows Freundlich isotherm, x/m = kC^(1/n). If the plot of log₁₀(x/m) against log₁₀C gives a straight line with slope 1, the value of k in L mol⁻¹ is ____. Given: The molar mass of acetic acid is 60 g mol⁻¹. The acid dissociation constant of acetic acid is 1.0 × 10⁻⁵ at the given temperature. x is the mass (in grams) of acetic acid adsorbed. m is the mass (in grams) of charcoal. C is the equilibrium concentration of acetic acid in the solution after the adsorption is complete. k and n are constants for acetic acid–charcoal system at the given temperature.
+= 1.45 to 1.52
+~ Slope 1 means 1/n = 1, so x/m = kC. At pH 3, [H⁺]² = K_a C gives C = (10⁻³)²/10⁻⁵ = 0.1 mol L⁻¹ (≈ 0.101 if the dissociated part is added). Initially 0.45/60 = 0.0075 mol in 0.05 L; 0.1 × 0.05 = 0.005 mol remains, so 0.0025 mol = 0.15 g is adsorbed and x/m = 0.15. k = 0.15/0.1 = 1.5 (≈ 1.46 with C = 0.101), within 1.45 to 1.52.
+
+Q 48 | che | Physical Chemistry
+(Numerical answer) In a solvent S, a compound B is partially dissociated into C and D as given below: B ⇌ 2C + 2D. B, C and D are non-volatile in nature. The molar mass of B is 10 times the molar mass of S. The standard boiling point and the standard enthalpy of vaporization of S are 400 K and 10R J mol⁻¹, respectively (R is the gas constant in J K⁻¹ mol⁻¹). A solution of B in S with an initial concentration of B as 0.25% (mass/mass) has a boiling point of 408 K at 1 bar pressure. In this solution, the mole percent of B that has been dissociated is ____.
+= 31.60 to 33.33
+~ Let the molar mass of S be M (kg/mol); then K_b = RT_b²M/ΔH_vap = R(400)²M/(10R) = 16000M K kg mol⁻¹. In 100 g of solution there are 0.25 g of B (molar mass 10M) in 99.75 g of S, so molality = (0.25 × 10⁻³/(10M))/(0.09975) = 2.506 × 10⁻⁴/M mol/kg. ΔT_b = 8 = i × 16000M × 2.506 × 10⁻⁴/M = 4.01i, so i ≈ 1.995. B ⇌ 2C + 2D gives i = (1 − α) + 4α = 1 + 3α, so α = 0.995/3 ≈ 0.332, i.e. about 33% dissociated (a mole-fraction treatment gives ≈ 32%), within the range.
+
+Q 49 | che | Inorganic Chemistry
+(Numerical answer) Consider that the coordinating atoms of the ligands in cis-[Co(NH₃)₄Cl₂]Cl and mer-[Co(NH₃)₃Cl₃] octahedral complexes are at the vertices of an octahedron. The sum of total number of the triangular faces in both the complexes having one N atom and two Cl atoms at their corners is____.
+= 6
+~ Each octahedral face takes one vertex from each pair ±x, ±y, ±z. cis-[Co(NH₃)₄Cl₂]⁺: the two Cl are adjacent, so the Cl–Cl edge is shared by 2 faces, and the third corner of each is N: 2 faces. mer-[Co(NH₃)₃Cl₃]: put Cl at ±x and +y, N at −y and ±z. A face with exactly two Cl and one N must use either x-vertex (2 ways), +y and either z-vertex (2 ways): 4 faces. Total = 2 + 4 = 6.
+
+Q 50 | che | Organic Chemistry
+(Numerical answer) In the following reaction sequence, major products X and Y are acyclic monomers. CH₃I → [1. KCN; 2. H₃O⁺, Δ; 3. Red P, Br₂; 4. NH₃ (excess)] → X; Caprolactam → [H₃O⁺, Δ] → Y. 500 mol of X completely reacts with 500 mol of Y to give 1 mol of a single biodegradable acyclic copolymer Z as the only product. The amount of Z formed in grams is ____. Given: Atomic mass (in amu): H : 1, C : 12, N : 14, O : 16, Br : 80
+= 85018 to 85138.02
+~ CH₃I → CH₃CN → CH₃COOH → (HVZ) BrCH₂COOH → H₂NCH₂COOH, so X is glycine (75 g/mol). Acid hydrolysis of caprolactam gives Y = 6-aminohexanoic acid, H₂N(CH₂)₅COOH (131 g/mol). They condense to the biodegradable polyamide nylon-2-nylon-6; one linear chain of 1000 monomers forms 999 amide bonds, releasing 999 H₂O. Mass of Z = 500 × 75 + 500 × 131 − 999 × 18 = 37500 + 65500 − 17982 = 85018 g.
+
+Q 51 | che | Physical Chemistry
+(Numerical answer) Two volatile liquids A and B form an ideal solution. Consider a 5 molal solution of B in A inside a closed container having a total vapour pressure of 100 mm Hg at 300 K. The vapour pressure of pure A at 300 K is 105 mm Hg. Assume that A and B behave as ideal gases in the vapour phase. Given: The gas constant R = 0.08 L atm K⁻¹ mol⁻¹; Molar mass of A is 50 g mol⁻¹; Molar mass of B is 57 g mol⁻¹; Density of liquid B at 300 K is 0.5 g/mL; 1 atm = 760 mm Hg. At 300 K, the ratio of the molar volume of pure B in vapour phase to its molar volume in liquid phase is ____.
+= 1991 to 2053
+~ 5 molal: 5 mol B per 1000 g A = 20 mol A, so x_B = 5/25 = 0.2 and x_A = 0.8. Raoult: 100 = 0.8 × 105 + 0.2 × P_B°, giving P_B° = 80 mm Hg. Pure B vapour at 300 K is at its vapour pressure 80/760 atm, so V_m(vap) = RT/P = 0.08 × 300 × 760/80 = 228 L/mol. V_m(liq) = 57/0.5 = 114 mL = 0.114 L/mol. Ratio = 228/0.114 = 2000.
+
+Q 52 | che | Physical Chemistry
+(Numerical answer) Two volatile liquids A and B form an ideal solution. Consider a 5 molal solution of B in A inside a closed container having a total vapour pressure of 100 mm Hg at 300 K. The vapour pressure of pure A at 300 K is 105 mm Hg. Assume that A and B behave as ideal gases in the vapour phase. Given: The gas constant R = 0.08 L atm K⁻¹ mol⁻¹; Molar mass of A is 50 g mol⁻¹; Molar mass of B is 57 g mol⁻¹; Density of liquid B at 300 K is 0.5 g/mL; 1 atm = 760 mm Hg. The mole fraction of B in vapour phase which is in equilibrium with this solution is ____.
+= 0.16
+~ 5 molal B in A means 5 mol B with 20 mol A (1000 g/50), so x_B = 0.2 and x_A = 0.8. From 100 = 0.8 × 105 + 0.2 × P_B°, P_B° = 80 mm Hg. Partial pressure of B = 0.2 × 80 = 16 mm Hg. By Dalton's law y_B = 16/100 = 0.16.
+
+Q 53 | che | Organic Chemistry
+(Numerical answer) Consider the following reaction sequence in which J, K, L and M are the major products: m-xylene → [1. ClCOCH₂Cl, anhyd. AlCl₃; 2. NaI, heat; 3. sodium 3-nitrophenoxide] → J → [1. NaBH₄; 2. PBr₃] → K (molar mass: 350 g/mol); K → [NH₃ (excess)] → L (nitrogen containing compound); K → [PhSNa] → M (sulphur containing compound). Given: Atomic mass (in amu): H : 1, C : 12, N : 14, O : 16, S : 32, Br : 80, Ba : 137. The volume of 1 M aqueous H₂SO₄ required to completely neutralize the ammonia evolved from 5.72 g of L in Kjeldahl's method of nitrogen estimation is ____ mL.
+! img/jadv26-p2-q053.png
+= 10
+~ Friedel–Crafts acylation of m-xylene gives 2,4-(CH₃)₂C₆H₃COCH₂Cl; Finkelstein (NaI) gives the iodide, and the 3-nitrophenoxide displaces I⁻, giving J = ArCOCH₂OC₆H₄NO₂. NaBH₄ then PBr₃ give K = ArCHBr–CH₂–OC₆H₄NO₂ (105 + 93 + 14 + 16 + 122 = 350 g/mol, as given). Excess NH₃ replaces Br by NH₂, so L = 350 − 80 + 16 = 286 g/mol. Kjeldahl's method does not estimate nitro nitrogen, so only the amine N gives NH₃: 5.72/286 = 0.02 mol NH₃, which needs 0.01 mol H₂SO₄, i.e. 10 mL of 1 M acid.
+
+Q 54 | che | Organic Chemistry
+(Numerical answer) Consider the following reaction sequence in which J, K, L and M are the major products: m-xylene → [1. ClCOCH₂Cl, anhyd. AlCl₃; 2. NaI, heat; 3. sodium 3-nitrophenoxide] → J → [1. NaBH₄; 2. PBr₃] → K (molar mass: 350 g/mol); K → [NH₃ (excess)] → L (nitrogen containing compound); K → [PhSNa] → M (sulphur containing compound). Given: Atomic mass (in amu): H : 1, C : 12, N : 14, O : 16, S : 32, Br : 80, Ba : 137. In sulphur estimation by Carius method, the amount of BaSO₄ formed from 3.79 g of M is ____ g.
+! img/jadv26-p2-q054.png
+= 2.33
+~ K is the benzylic bromide ArCHBr–CH₂–OC₆H₄NO₂ (Ar = 2,4-dimethylphenyl, 350 g/mol). PhS⁻ substitutes Br, so M = ArCH(SPh)CH₂OC₆H₄NO₂ with molar mass 350 − 80 + 109 = 379 g/mol and one S atom. 3.79 g of M is 0.01 mol and gives 0.01 mol BaSO₄ in the Carius method. Mass = 0.01 × 233 = 2.33 g.

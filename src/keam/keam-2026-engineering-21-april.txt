@@ -1,0 +1,1425 @@
+# KEAM 2026 Engineering, 21 April 2026: CEE Kerala's own final answer key PDF (cee.kerala.gov.in/keam2026/anskey), which prints each of the 150 questions (Mathematics 75, Physics 45, Chemistry 30) with five options and the correct option. Cancelled by CEE and left out: 15, 20, 57, 76, 82, 125, 141, 147.
+
+Q 1 | mat | Functions & Algebra
+Let R be a relation in ℕ defined by {(x, y) : x + 3y = 10, x, y ∈ ℕ}. Then the range of R is
+(1) {1, 2, 3, 4}
+(2) {2, 3, 4}
+(3) {1, 3, 4}
+(4) {1, 2, 3}
+(5) {1, 3}
+= 4
+~ Both x = 10 − 3y and y must be natural numbers. y = 1, 2, 3 give x = 7, 4, 1, while y ≥ 4 makes x ≤ −2. So R = {(7, 1), (4, 2), (1, 3)} and its range (set of second elements) is {1, 2, 3}.
+
+Q 2 | mat | Functions & Algebra
+The domain of f(x) = (x² + 1)/(x² + x + 1) is
+(1) ℝ
+(2) ℝ − {2}
+(3) ℝ − {1}
+(4) ℝ − {0}
+(5) ℝ − {1, −1}
+= 1
+~ The function is defined wherever the denominator is non-zero. x² + x + 1 = (x + 1/2)² + 3/4 > 0 for every real x (its discriminant 1 − 4 < 0). So the denominator never vanishes and the domain is ℝ.
+
+Q 3 | mat | Functions & Algebra
+Let A and B be two sets of having 3 and 2 elements respectively. Then the number of subsets of A × B having at least three elements is
+(1) 24
+(2) 52
+(3) 42
+(4) 64
+(5) 60
+= 3
+~ A × B has 3 × 2 = 6 elements, so it has 2⁶ = 64 subsets. Subsets with fewer than three elements: ⁶C₀ + ⁶C₁ + ⁶C₂ = 1 + 6 + 15 = 22. Required number = 64 − 22 = 42.
+
+Q 4 | mat | Functions & Algebra
+The number of elements in the set {(x, y) : 2x² + 3y² = 35, x, y ∈ ℤ}, where ℤ is the set of all integers, is
+(1) 4
+(2) 6
+(3) 16
+(4) 12
+(5) 8
+= 5
+~ 3y² = 35 − 2x² must be a non-negative multiple of 3 that is 3 × a perfect square, so x² ≤ 17, x² ∈ {0, 1, 4, 9, 16}. x² = 0, 1, 9 give 35/3, 11, 17/3 (not squares); x² = 4 gives y² = 9 and x² = 16 gives y² = 1. Solutions (±2, ±3) and (±4, ±1): 4 + 4 = 8 elements.
+
+Q 5 | mat | Complex Numbers
+If |z + 4| = 2|z + 1|, where z is a complex number, then |z| is equal to
+(1) 0
+(2) 2
+(3) 4
+(4) 8
+(5) 16
+= 2
+~ Square both sides: |z|² + 8Re z + 16 = 4(|z|² + 2Re z + 1) = 4|z|² + 8Re z + 4. The Re z terms cancel, leaving 3|z|² = 12, so |z|² = 4 and |z| = 2.
+
+Q 6 | mat | Complex Numbers
+If z(3 − i) = 2 + i, then z² =
+(1) i/2
+(2) −i/2
+(3) 1/2
+(4) −1/2
+(5) (1 + i)/2
+= 1
+~ z = (2 + i)/(3 − i) = (2 + i)(3 + i)/(9 + 1) = (6 + 5i − 1)/10 = (1 + i)/2. Then z² = (1 + i)²/4 = 2i/4 = i/2.
+
+Q 7 | mat | Complex Numbers
+The imaginary part of (1 − i√3)/(1 + i√3) is
+(1) −1/2
+(2) 1/2
+(3) √3/2
+(4) −√3/2
+(5) √3/4
+= 4
+~ Multiply by the conjugate of the denominator: (1 − i√3)²/(1 + 3) = (1 − 2i√3 − 3)/4 = (−2 − 2i√3)/4 = −1/2 − (√3/2)i. Imaginary part = −√3/2.
+
+Q 8 | mat | Complex Numbers
+The sum of i² + i⁴ + … upto 25 terms is equal to
+(1) 0
+(2) i
+(3) −i
+(4) 1
+(5) −1
+= 5
+~ The kth term is i²ᵏ = (−1)ᵏ, so the series is −1 + 1 − 1 + 1 − …. The first 24 terms cancel in pairs, leaving the 25th term (−1)²⁵ = −1.
+
+Q 9 | mat | Functions & Algebra
+In a geometric progression of positive terms, if any term is equal to the sum of the next two terms, then the common ratio of the geometric progression is equal to
+(1) (√5 + 1)/2
+(2) (√5 − 1)/2
+(3) (√5 − 1)/4
+(4) (√5 + 1)/4
+(5) √5/2
+= 2
+~ a = ar + ar² gives r² + r − 1 = 0, so r = (−1 ± √5)/2. Terms are positive so r > 0, hence r = (√5 − 1)/2.
+
+Q 10 | mat | Functions & Algebra
+A geometric progression has an even number of terms. If the sum of all terms is five times the sum of all odd terms, then the common ratio is equal to
+(1) 4
+(2) 2/5
+(3) 2
+(4) 1/5
+(5) 4/5
+= 1
+~ With 2n terms, the even-placed terms are r times the odd-placed terms term by term, so S(even) = r·S(odd) and S(total) = (1 + r)S(odd). Given (1 + r)S(odd) = 5S(odd), so r = 4.
+
+Q 11 | mat | Functions & Algebra
+If a, b, c are three unequal numbers such that a, b, c are in arithmetic progression and b − a, c − b, a are in geometric progression, then a : b : c is
+(1) 3 : 4 : 5
+(2) 1 : 2 : 3
+(3) 1 : 3 : 2
+(4) 2 : 1 : 3
+(5) 1 : 4 : 3
+= 2
+~ Write a = b − d, c = b + d with d ≠ 0. Then b − a = d, c − b = d, and the GP condition gives d² = d·a, so a = d. Then b = 2d, c = 3d, giving a : b : c = 1 : 2 : 3.
+
+Q 12 | mat | Functions & Algebra
+If three geometric means are inserted between 2 and 32, then the three numbers are
+(1) 4, 6, 8
+(2) 6, 8, 10
+(3) 4, 8, 32
+(4) 4, 6, 12
+(5) 4, 8, 16
+= 5
+~ 2, G₁, G₂, G₃, 32 form a GP with 5 terms, so 2r⁴ = 32, r⁴ = 16, r = 2. The means are 4, 8, 16.
+
+Q 13 | mat | Functions & Algebra
+If ⁿPᵣ₋₁/a = ⁿPᵣ/b = ⁿPᵣ₊₁/c, then
+(1) c² = b(a + c)
+(2) b² = a(a + b)
+(3) b² = a(b + c)
+(4) a² = b(a + c)
+(5) a² = c(a + b)
+= 3
+~ ⁿPᵣ/ⁿPᵣ₋₁ = n − r + 1 and ⁿPᵣ₊₁/ⁿPᵣ = n − r. From the given ratios, b/a = n − r + 1 and c/b = n − r. Subtracting: b/a − c/b = 1, i.e. b² − ac = ab, so b² = a(b + c).
+
+Q 14 | mat | Functions & Algebra
+The number of ways in which we can choose a committee from 3 men and 6 women so that the committee includes at least two men and exactly twice as many women as men is
+(1) 35
+(2) 42
+(3) 46
+(4) 52
+(5) 55
+= 3
+~ Possible compositions: 2 men with 4 women, or 3 men with 6 women. Count: ³C₂ × ⁶C₄ = 3 × 15 = 45, and ³C₃ × ⁶C₆ = 1. Total = 45 + 1 = 46.
+
+Q 16 | mat | Functions & Algebra
+There are two women participants in a badminton tournament. The number of games the men played between themselves exceeds by 12 the number of games they played with women. If each player played one game with each other, then the number of men in the tournament was
+(1) 4
+(2) 6
+(3) 7
+(4) 8
+(5) 10
+= 4
+~ With m men, games among men = ᵐC₂ = m(m − 1)/2, and men-vs-women games = 2m. So m(m − 1)/2 = 2m + 12, giving m² − 5m − 24 = 0, (m − 8)(m + 3) = 0, so m = 8.
+
+Q 17 | mat | Functions & Algebra
+If the 17th and 18th term in the expansion of (2 + x)⁵⁰ are equal, then the value of x is equal to
+(1) 1
+(2) 2
+(3) 4
+(4) 6
+(5) 8
+= 1
+~ Tᵣ₊₁ = ⁵⁰Cᵣ 2⁵⁰⁻ʳ xʳ. T₁₈/T₁₇ = (⁵⁰C₁₇/⁵⁰C₁₆)(x/2) = ((50 − 16)/17)(x/2) = 2 × x/2 = x. Setting the ratio equal to 1 gives x = 1.
+
+Q 18 | mat | Matrices & Determinants
+Let f(x) = |x, 1; sin2πx, 2x²|. If f(x) is an odd function, f(−x) = g(x) and λf(1)g(1) = 4. Then the value of λ is equal to
+(1) 1
+(2) −4
+(3) 0
+(4) 4
+(5) −1
+= 5
+~ f(x) = 2x³ − sin 2πx, which is odd, so g(x) = f(−x) = −f(x). f(1) = 2 − sin 2π = 2 and g(1) = −2. Then λ(2)(−2) = 4 gives λ = −1.
+
+Q 19 | mat | Matrices & Determinants
+The value of the determinant of the inverse of the matrix [[−4, −5], [2, 2]] is
+(1) 1/4
+(2) 1/2
+(3) −1/4
+(4) 1
+(5) 2
+= 2
+~ |A| = (−4)(2) − (−5)(2) = −8 + 10 = 2. Since |A⁻¹| = 1/|A|, the answer is 1/2.
+
+Q 21 | mat | Matrices & Determinants
+If A = [[1, 1], [0, i]] and A⁴² = [[a, b], [c, d]] then a + d is equal to
+(1) 0
+(2) i
+(3) −i
+(4) 1
+(5) −1
+= 1
+~ A is upper triangular, so every power Aⁿ is upper triangular with diagonal entries 1ⁿ and iⁿ. Hence a = 1 and d = i⁴² = i² = −1 (as i⁴⁰ = 1). So a + d = 1 − 1 = 0.
+
+Q 22 | mat | Functions & Algebra
+If (x − 1)(x² − 5x + 7) < (x − 1), then x belongs to
+(1) (−∞, −1) ∪ (2, 3)
+(2) (−∞, −1] ∪ [2, 3]
+(3) (−∞, 1) ∪ (2, 3)
+(4) (−∞, 1) ∪ [2, 3)
+(5) (−∞, 1) ∪ (2, 3]
+= 3
+~ Move everything to one side: (x − 1)(x² − 5x + 6) < 0, i.e. (x − 1)(x − 2)(x − 3) < 0. The sign chart with roots 1, 2, 3 is negative for x < 1 and for 2 < x < 3. So x ∈ (−∞, 1) ∪ (2, 3).
+
+Q 23 | mat | Functions & Algebra
+The solution set of |x + 1/x| > 2 is
+(1) ℝ
+(2) ℝ − {0}
+(3) ℝ − {1, −1}
+(4) ℝ − {−1}
+(5) ℝ − {−1, 0, 1}
+= 5
+~ x must be non-zero. For x ≠ 0, |x + 1/x| = |x| + 1/|x| ≥ 2 by AM–GM, with equality only when |x| = 1. So strict inequality holds for all x except 0, 1, −1: solution set ℝ − {−1, 0, 1}.
+
+Q 24 | mat | Trigonometry
+Let L be an arc of a circle which subtends 45° at the centre. If the radius of circle is 4 cm, then the length of the L in centimeter is
+(1) π/6
+(2) π
+(3) π/4
+(4) π/2
+(5) π/3
+= 2
+~ Arc length l = rθ with θ in radians. 45° = π/4, so l = 4 × π/4 = π cm.
+
+Q 25 | mat | Matrices & Determinants
+If A = [[1, sinθ, 1], [−sinθ, 1, sinθ], [−1, −sinθ, 1]], (0 ≤ θ ≤ 2π), then the minimum value of |A| is
+(1) 2
+(2) 0
+(3) 1
+(4) −1
+(5) 4
+= 1
+~ Expand along the first row with s = sinθ: |A| = 1(1 + s²) − s(−s + s) + 1(s² + 1) = 2 + 2sin²θ. Since sin²θ ≥ 0, the minimum is 2 (at θ = 0).
+
+Q 26 | mat | Trigonometry
+If tan(π/4 + θ) = 1/2 then the value of sin2θ is
+(1) −1/5
+(2) 2/5
+(3) −3/5
+(4) 4/5
+(5) 1
+= 3
+~ (1 + tanθ)/(1 − tanθ) = 1/2 gives 2 + 2tanθ = 1 − tanθ, so tanθ = −1/3. Then sin2θ = 2tanθ/(1 + tan²θ) = (−2/3)/(10/9) = −3/5.
+
+Q 27 | mat | Trigonometry
+If 1 + cosx = α, 0 ≤ x ≤ π/2, then sin(x/2) is equal to
+(1) √((2 + α)/2)
+(2) √((2 − α)/2)
+(3) √(2 − α/2)
+(4) √((1 + α)/2)
+(5) √((1 − α)/2)
+= 2
+~ sin²(x/2) = (1 − cosx)/2 and cosx = α − 1, so sin²(x/2) = (2 − α)/2. As 0 ≤ x/2 ≤ π/4, sin(x/2) ≥ 0, giving sin(x/2) = √((2 − α)/2).
+
+Q 28 | mat | Trigonometry
+The value of cos⁻¹(−√3/2) + sin⁻¹(1/2) is equal to
+(1) π/3
+(2) π/4
+(3) π/6
+(4) π/2
+(5) π
+= 5
+~ cos⁻¹(−√3/2) = π − π/6 = 5π/6 and sin⁻¹(1/2) = π/6. Sum = 5π/6 + π/6 = π.
+
+Q 29 | mat | Trigonometry
+The value of 2tan⁻¹(1/3) + cot⁻¹(3/4) =
+(1) π/3
+(2) 2π/3
+(3) π/4
+(4) π/6
+(5) π/2
+= 5
+~ 2tan⁻¹(1/3) = tan⁻¹((2/3)/(1 − 1/9)) = tan⁻¹(3/4). Also cot⁻¹(3/4) = tan⁻¹(4/3). So the sum is tan⁻¹(3/4) + tan⁻¹(4/3) = tan⁻¹(3/4) + cot⁻¹(3/4) = π/2.
+
+Q 30 | mat | Trigonometry
+If α and β are respectively the minimum and maximum values of π²/8 + 2(sin⁻¹x − π/4)², then β/α =
+(1) 10
+(2) 4
+(3) 6
+(4) 2
+(5) 12
+= 1
+~ sin⁻¹x ∈ [−π/2, π/2], so sin⁻¹x − π/4 ∈ [−3π/4, π/4] and its square ranges over [0, 9π²/16]. Minimum α = π²/8 (at sin⁻¹x = π/4); maximum β = π²/8 + 2(9π²/16) = π²/8 + 9π²/8 = 10π²/8. So β/α = 10.
+
+Q 31 | mat | Coordinate Geometry
+If the points (3, −2), (α, 2), (8, 8) are collinear, then the value of α is
+(1) 0
+(2) 2
+(3) 4
+(4) 5
+(5) 6
+= 4
+~ Slope of the line through (3, −2) and (8, 8) is 10/5 = 2. The slope from (3, −2) to (α, 2) must also be 2: 4/(α − 3) = 2, so α − 3 = 2 and α = 5.
+
+Q 32 | mat | Coordinate Geometry
+If the slope of the line joining the points (3, 4) and (−2, α) is equal to −2/5, then the value of α is equal to
+(1) 0
+(2) 2
+(3) 3
+(4) 4
+(5) 6
+= 5
+~ Slope = (α − 4)/(−2 − 3) = (α − 4)/(−5). Setting it equal to −2/5 gives α − 4 = 2, so α = 6.
+
+Q 33 | mat | Coordinate Geometry
+The distance of the point P(1, −3) from the line 2y − 3x = 4 is
+(1) √13 units
+(2) 13 units
+(3) 7 units
+(4) √7 units
+(5) 2√13 units
+= 1
+~ Write the line as −3x + 2y − 4 = 0. Distance = |−3(1) + 2(−3) − 4|/√(9 + 4) = |−13|/√13 = √13 units.
+
+Q 34 | mat | Coordinate Geometry
+The line x − 1 = 0 is the directrix of the parabola y² − kx + 8 = 0. Then, the values of k are
+(1) 8, 4
+(2) 8, −4
+(3) −8, −4
+(4) 8
+(5) −8, 4
+= 5
+~ y² = k(x − 8/k): vertex (8/k, 0) and 4a = k, so the directrix is x = 8/k − k/4. Setting 8/k − k/4 = 1 gives 32 − k² = 4k, k² + 4k − 32 = 0, (k + 8)(k − 4) = 0, so k = −8 or 4.
+
+Q 35 | mat | Coordinate Geometry
+The length of the latus rectum of x² = −9y is equal to
+(1) 9 units
+(2) 3/2 units
+(3) 4 units
+(4) 3 units
+(5) 9/4 units
+= 1
+~ Compare with x² = −4ay: 4a = 9. The latus rectum length is 4a = 9 units.
+
+Q 36 | mat | Coordinate Geometry
+The centre and radius of the circle x² + y² − 2x + 4y = 8 respectively are
+(1) (1, 2), √13
+(2) (−1, 2), √13
+(3) (−1, −1), √13
+(4) (1, −2), √13
+(5) (2, 1), √13
+= 4
+~ Complete squares: (x − 1)² + (y + 2)² = 8 + 1 + 4 = 13. Centre (1, −2), radius √13.
+
+Q 37 | mat | Coordinate Geometry
+If the length of the major axis of an ellipse is thrice the length of the minor axis, then its eccentricity is equal to
+(1) 2√2/3
+(2) √2/√3
+(3) 1/2
+(4) 1/√2
+(5) 1/(2√2)
+= 1
+~ 2a = 3(2b), so b = a/3. e² = 1 − b²/a² = 1 − 1/9 = 8/9, so e = 2√2/3.
+
+Q 38 | mat | Vector Algebra
+Let a⃗, b⃗, c⃗ be such that a⃗ + b⃗ + c⃗ = 0⃗. If |a⃗| = 3, |b⃗| = 4, |c⃗| = 5 then |a⃗·b⃗ + b⃗·c⃗ + c⃗·a⃗| =
+(1) 20
+(2) 24
+(3) 25
+(4) 30
+(5) 35
+= 3
+~ Square a⃗ + b⃗ + c⃗ = 0⃗: |a⃗|² + |b⃗|² + |c⃗|² + 2(a⃗·b⃗ + b⃗·c⃗ + c⃗·a⃗) = 0. So 9 + 16 + 25 + 2S = 0, S = −25, and |S| = 25.
+
+Q 39 | mat | Vector Algebra
+If θ is the angle between two vectors a⃗ and b⃗ such that |a⃗| = 7, |b⃗| = 1 and |a⃗ × b⃗|² = k² − (a⃗·b⃗)² then the value(s) of k is/are
+(1) 5
+(2) −5
+(3) 3
+(4) −3
+(5) ±7
+= 5
+~ Lagrange's identity: |a⃗ × b⃗|² + (a⃗·b⃗)² = |a⃗|²|b⃗|² (sin²θ + cos²θ = 1). So k² = 49 × 1 = 49 and k = ±7.
+
+Q 40 | mat | Vector Algebra
+If O is the origin and C is the midpoint of A(−2, 1) and B(4, −3), then OC⃗ is
+(1) î + ĵ
+(2) −î − ĵ
+(3) (1/2)î + (1/2)ĵ
+(4) î − ĵ
+(5) −î + ĵ
+= 4
+~ C = ((−2 + 4)/2, (1 − 3)/2) = (1, −1). So OC⃗ = î − ĵ.
+
+Q 41 | mat | Vector Algebra
+If a⃗ = î + ĵ + k̂ and b⃗ = î − ĵ + k̂, then the projection of a⃗ on b⃗ is
+(1) √3
+(2) 1/√3
+(3) −1/√3
+(4) −√3
+(5) 1/3
+= 2
+~ Projection of a⃗ on b⃗ = (a⃗·b⃗)/|b⃗|. a⃗·b⃗ = 1 − 1 + 1 = 1 and |b⃗| = √3, so the projection is 1/√3.
+
+Q 42 | mat | Coordinate Geometry
+If the lines (2x − 1)/2 = (3 − y)/1 = (z − 1)/3 and (x + 3)/2 = (y + 2)/5 = (z + 1)/a are perpendicular to each other, then the value of a is equal to
+(1) 1/4
+(2) 3/4
+(3) 1/2
+(4) 2
+(5) 1
+= 5
+~ Rewrite the first line in standard form: (x − 1/2)/1 = (y − 3)/(−1) = (z − 1)/3, so its direction is (1, −1, 3). The second has direction (2, 5, a). Perpendicular: 2 − 5 + 3a = 0, so a = 1.
+
+Q 43 | mat | Coordinate Geometry
+The equation of straight line passing through (a, b, c) and parallel to x-axis is
+(1) (x − a)/a = (y − b)/0 = (z − c)/0
+(2) (x − a)/0 = (y − b)/1 = (z − c)/1
+(3) (x − a)/1 = (y − b)/0 = (z − c)/1
+(4) (x − a)/1 = (y − b)/1 = (z − c)/1
+(5) (x − a)/0 = (y − b)/1 = (z − c)/0
+= 1
+~ A line parallel to the x-axis has direction ratios proportional to (1, 0, 0), i.e. (a, 0, 0) for any non-zero a. Through (a, b, c) this gives (x − a)/a = (y − b)/0 = (z − c)/0 (y = b, z = c). The other options have non-zero y or z direction ratios.
+
+Q 44 | mat | Coordinate Geometry
+The equation of a line passing through the point (1, −2, 3) and equally inclined to the axes are
+(1) x + 1 = y − 2 = z + 3
+(2) x + 1 = y − 2 = z − 3
+(3) x − 1 = y − 2 = z + 3
+(4) x − 1 = y + 2 = z + 3
+(5) x − 1 = y + 2 = z − 3
+= 5
+~ Equally inclined to the axes means direction cosines are equal, so direction ratios (1, 1, 1). Through (1, −2, 3): (x − 1)/1 = (y + 2)/1 = (z − 3)/1, i.e. x − 1 = y + 2 = z − 3.
+
+Q 45 | mat | Vector Algebra
+The vector equation of the straight line (x − 2)/3 = (y + 1)/2 = (z − 3)/2 is
+(1) (2î − ĵ − 3k̂) + μ(3î − 2ĵ − 2k̂)
+(2) (2î − ĵ + 3k̂) + μ(3î + 2ĵ + 2k̂), where μ is a scalar.
+(3) (3î − 2ĵ − 2k̂) + μ(2î − ĵ − 3k̂), where μ is a scalar.
+(4) (3î + 2ĵ + 2k̂) + μ(2î − ĵ + 3k̂), where μ is a scalar.
+(5) (3î + 2ĵ + 2k̂) + μ(2î + ĵ + 3k̂), where μ is a scalar.
+= 2
+~ The Cartesian form (x − x₁)/a = (y − y₁)/b = (z − z₁)/c passes through (x₁, y₁, z₁) = (2, −1, 3) with direction (3, 2, 2). Vector form r⃗ = a⃗ + μb⃗ gives (2î − ĵ + 3k̂) + μ(3î + 2ĵ + 2k̂).
+
+Q 46 | mat | Probability & Statistics
+A dice is thrown three times. If the first thrown is five, the probability of getting 14 as the sum is
+(1) 1/9
+(2) 1/3
+(3) 2/9
+(4) 2/3
+(5) 1/5
+= 1
+~ Given the first throw is 5, the other two throws must add to 9. Favourable pairs: (3, 6), (4, 5), (5, 4), (6, 3) — 4 out of 36 equally likely pairs. Probability = 4/36 = 1/9.
+
+Q 47 | mat | Probability & Statistics
+If the variance of 1, 2, 3, …, n is 10, then the value of n is
+(1) 5
+(2) 9
+(3) 11
+(4) 13
+(5) 15
+= 3
+~ Variance of the first n natural numbers = (n² − 1)/12. Setting (n² − 1)/12 = 10 gives n² = 121, so n = 11.
+
+Q 48 | mat | Probability & Statistics
+If P(A) = 1/4, P(B) = 1/5 and P(A ∩ B) = 1/8, then P(A′/B′) = (A′ and B′ denote the complements of A and B respectively)
+(1) 27/32
+(2) 23/32
+(3) 25/32
+(4) 21/32
+(5) 29/32
+= 1
+~ P(A ∪ B) = 1/4 + 1/5 − 1/8 = 13/40, so P(A′ ∩ B′) = 1 − 13/40 = 27/40. P(B′) = 4/5. Then P(A′/B′) = (27/40)/(4/5) = 27/32.
+
+Q 49 | mat | Probability & Statistics
+We have two data sets each of size 5. The variances are 4 and 5 and the corresponding means are 2 and 4 respectively. Then the variance of the combined data set is
+(1) 1/2
+(2) 5/2
+(3) 6
+(4) 11/2
+(5) 13/2
+= 4
+~ Combined mean = (5×2 + 5×4)/10 = 3. Sum of squares: set 1 gives 5(4 + 2²) = 40, set 2 gives 5(5 + 4²) = 105. Combined variance = 145/10 − 3² = 14.5 − 9 = 11/2.
+
+Q 50 | mat | Calculus
+The value of lim(x→5) (25 − x²)/(4 − √(x² − 9)) is
+(1) 32
+(2) 16
+(3) 8
+(4) 4
+(5) 0
+= 3
+~ Rationalise: multiply by 4 + √(x² − 9). Denominator becomes 16 − (x² − 9) = 25 − x², which cancels the numerator. Limit = 4 + √(25 − 9) = 4 + 4 = 8.
+
+Q 51 | mat | Calculus
+The value of lim(x→0) √(1 − cos2x)/|x| is equal to
+(1) −2
+(2) −√2
+(3) √2
+(4) 1
+(5) 2
+= 3
+~ 1 − cos2x = 2sin²x, so √(1 − cos2x) = √2|sinx|. The expression is √2|sinx|/|x| = √2|sinx/x| → √2 × 1 = √2.
+
+Q 52 | mat | Calculus
+The positive integer n, such that lim(x→3) (xⁿ − 3ⁿ)/(x − 3) = 108
+(1) 3
+(2) 12
+(3) 6
+(4) 9
+(5) 4
+= 5
+~ lim(x→a) (xⁿ − aⁿ)/(x − a) = naⁿ⁻¹, so n·3ⁿ⁻¹ = 108. Trying n = 4: 4 × 27 = 108. So n = 4.
+
+Q 53 | mat | Calculus
+Let lim(x→a) f(x)g(x) = 16 and lim(x→a) f(x)/g(x) = 4. If both lim(x→a) f(x) and lim(x→a) g(x) exists, then lim(x→a) [f(x) + g(x)] =
+(1) ±10
+(2) −16
+(3) ±2
+(4) 16
+(5) ±4
+= 1
+~ Let L = lim f and M = lim g. Then LM = 16 and L/M = 4, so L = 4M and 4M² = 16, M = ±2, L = ±8 (same sign). Hence L + M = ±10.
+
+Q 54 | mat | Calculus
+If f(1) = 2; f′(1) = 1, then lim(x→1) [(xf(1) − f(x))/(x − 1)] =
+(1) 0
+(2) −2
+(3) −1
+(4) 2
+(5) 1
+= 5
+~ Write xf(1) − f(x) = (x − 1)f(1) − (f(x) − f(1)). Dividing by x − 1 and letting x → 1 gives f(1) − f′(1) = 2 − 1 = 1.
+
+Q 55 | mat | Calculus
+Let f(x) and g(x) be twice differentiable functions defined on [0, 2] such that f″(x) − g″(x) = 0, f′(1) = 4, g′(1) = 2, f(2) = 9, g(2) = 3. At x = 3/2, f(x) − g(x) =
+(1) 2
+(2) 3
+(3) 5
+(4) 8
+(5) 10
+= 3
+~ Let h = f − g. h″ = 0 so h is linear with slope h′(1) = 4 − 2 = 2, and h(2) = 9 − 3 = 6. So h(x) = 6 + 2(x − 2) = 2x + 2 and h(3/2) = 3 + 2 = 5.
+
+Q 56 | mat | Calculus
+If y = log(√((x − 1)/(x + 2))) then dy/dx =
+(1) 1/(2(x − 1)(x + 2))
+(2) 3/(2(x − 1)(x + 2))
+(3) 3/((x − 1)(x + 2))
+(4) 1/((x − 1)(x + 2))
+(5) 1/(3(x − 1)(x + 2))
+= 2
+~ y = (1/2)[log(x − 1) − log(x + 2)]. So dy/dx = (1/2)[1/(x − 1) − 1/(x + 2)] = (1/2)·3/((x − 1)(x + 2)) = 3/(2(x − 1)(x + 2)).
+
+Q 58 | mat | Calculus
+If y = sinx + eˣ, then d²x/dy² is equal to
+(1) (eˣ − sinx)/(cosx + eˣ)²
+(2) (eˣ + sinx)/(cosx + eˣ)²
+(3) (eˣ − sinx)/(cosx + eˣ)³
+(4) (sinx − eˣ)/(cosx + eˣ)²
+(5) (sinx − eˣ)/(cosx + eˣ)³
+= 5
+~ dy/dx = cosx + eˣ, so dx/dy = 1/(cosx + eˣ). Differentiate w.r.t. y: d²x/dy² = −(−sinx + eˣ)/(cosx + eˣ)² × dx/dy = (sinx − eˣ)/(cosx + eˣ)³.
+
+Q 59 | mat | Calculus
+If y = log₁₀x + logₑx, then dy/dx is equal to
+(1) (1 − log₁₀e)/x
+(2) (1 + logₑ10)/x
+(3) x + log₁₀e
+(4) x + logₑ10
+(5) (1/x)[1/logₑ10 + 1]
+= 5
+~ log₁₀x = logₑx/logₑ10, so dy/dx = 1/(x logₑ10) + 1/x = (1/x)[1/logₑ10 + 1].
+
+Q 60 | mat | Calculus
+The function f(x) = x⁴ − 2x² is strictly increasing on
+(1) (−2, 0) and [1, ∞)
+(2) [−1, 0] and [2, ∞)
+(3) [−1, 0] and [1, ∞)
+(4) (−2, 0] and [0, ∞)
+(5) [−2, 0] and (1, ∞)
+= 3
+~ f′(x) = 4x³ − 4x = 4x(x − 1)(x + 1). The sign chart gives f′ > 0 for −1 < x < 0 and x > 1 (f′ = 0 only at isolated points). So f is strictly increasing on [−1, 0] and [1, ∞).
+
+Q 61 | mat | Calculus
+If the rate of increase of the radius of circle 5 cm/sec, then the rate of increase of its area when the radius is 20 cms, will be
+(1) 10π cm²/sec
+(2) 20π cm²/sec
+(3) 100π cm²/sec
+(4) 200π cm²/sec
+(5) 400π cm²/sec
+= 4
+~ A = πr², so dA/dt = 2πr·dr/dt. At r = 20 cm with dr/dt = 5 cm/s: dA/dt = 2π × 20 × 5 = 200π cm²/s.
+
+Q 62 | mat | Calculus
+If the function f(x) = x² + ax + 1 is increasing on [1, 2], then a is greater than or equal to
+(1) −2
+(2) −5
+(3) −4
+(4) −7
+(5) −3
+= 1
+~ f′(x) = 2x + a must be ≥ 0 on [1, 2]. Its smallest value there is at x = 1: 2 + a ≥ 0, so a ≥ −2.
+
+Q 63 | mat | Calculus
+The absolute maximum value of the function f(x) = x³ − 3x + 2 in [0, 2] is
+(1) 0
+(2) 1
+(3) 2
+(4) 3
+(5) 4
+= 5
+~ f′(x) = 3x² − 3 = 0 gives x = 1 in [0, 2]. Compare values: f(0) = 2, f(1) = 0, f(2) = 8 − 6 + 2 = 4. The absolute maximum is 4.
+
+Q 64 | mat | Calculus
+If ∫(3t²sin(1/t) − t cos(1/t))dt = f(t)sin(1/t) + c then f(2) is equal to
+(1) −2
+(2) 2
+(3) 4
+(4) 8
+(5) 16
+= 4
+~ Differentiate the right side: f′(t)sin(1/t) + f(t)cos(1/t)(−1/t²). Matching with the integrand: f′(t) = 3t² and f(t)/t² = t, both satisfied by f(t) = t³. So f(2) = 8.
+
+Q 65 | mat | Calculus
+If ∫(2^(1/x)/x²) dx = k·2^(1/x) + c then k is equal to
+(1) 1/log2
+(2) log4
+(3) 1/log3
+(4) −1/log3
+(5) −1/log2
+= 5
+~ Put u = 1/x, du = −dx/x². The integral becomes −∫2ᵘ du = −2ᵘ/log2 + c = −2^(1/x)/log2 + c. So k = −1/log2.
+
+Q 66 | mat | Calculus
+∫eˣ((1 − sinx)/(1 − cosx))dx =
+(1) eˣcotx + C
+(2) −eˣcotx + C
+(3) eˣcot(x/2) + C
+(4) −eˣcot(x/2) + C
+(5) 2eˣcot(x/2) + C
+= 4
+~ Use 1 − cosx = 2sin²(x/2) and sinx = 2sin(x/2)cos(x/2): the bracket = (1/2)cosec²(x/2) − cot(x/2). With f(x) = −cot(x/2), f′(x) = (1/2)cosec²(x/2), so the integrand is eˣ(f + f′). Hence the integral is eˣf(x) = −eˣcot(x/2) + C.
+
+Q 67 | mat | Calculus
+If u = ∫eˣcosx dx, v = ∫eˣsinx dx, then u + v =
+(1) −u′ + C
+(2) u′ + C
+(3) −v′ + C
+(4) v′ + C
+(5) 2v′ + C
+= 4
+~ Integrate u by parts with cosx as the trigonometric part: u = eˣsinx − ∫eˣsinx dx = eˣsinx − v. So u + v = eˣsinx + C. Since v′ = eˣsinx, u + v = v′ + C.
+
+Q 68 | mat | Calculus
+∫sin³x e^(log cosx) dx =
+(1) cos⁴x/4 + C
+(2) −cos⁴x/4 + C
+(3) x cos⁴x/4 + C
+(4) sin⁴x/4 + C
+(5) −sin⁴x/4 + C
+= 4
+~ e^(log cosx) = cosx, so the integral is ∫sin³x cosx dx. Put t = sinx, dt = cosx dx: ∫t³ dt = t⁴/4 = sin⁴x/4 + C.
+
+Q 69 | mat | Calculus
+If ∫(a to b) x³ dx = 0 and ∫(a to b) x² dx = 2/3, then the values of a and b respectively are
+(1) 1 and 1
+(2) 0 and 1
+(3) 1 and −1
+(4) −1 and 0
+(5) −1 and 1
+= 5
+~ The conditions give (b⁴ − a⁴)/4 = 0 and (b³ − a³)/3 = 2/3, i.e. b⁴ = a⁴ and b³ − a³ = 2. b = a would make the second zero, so b = −a, and then 2b³ = 2 gives b = 1, a = −1.
+
+Q 70 | mat | Calculus
+∫(π/6 to π/3) dx/(1 + √tanx) =
+(1) π/6
+(2) π/4
+(3) π/3
+(4) π/12
+(5) π/2
+= 4
+~ Write the integrand as √cosx/(√cosx + √sinx) = I. Replacing x by π/6 + π/3 − x = π/2 − x swaps sin and cos, giving I = ∫√sinx/(√sinx + √cosx) dx. Adding, 2I = ∫(π/6 to π/3) dx = π/6, so I = π/12.
+
+Q 71 | mat | Calculus
+The area of the region bounded by the lines, y = x + 2, x = 0, x = 1 and y = 0 is
+(1) 2 sq.units
+(2) 5/2 sq.units
+(3) 9/2 sq.units
+(4) 9 sq.units
+(5) 12 sq.units
+= 2
+~ y = x + 2 is positive on [0, 1], so area = ∫(0 to 1)(x + 2)dx = [x²/2 + 2x](0 to 1) = 1/2 + 2 = 5/2 sq. units (a trapezium with parallel sides 2 and 3, width 1).
+
+Q 72 | mat | Calculus
+∫(0 to π/4) √(1 + sin2x) dx =
+(1) 1
+(2) √2 + 1
+(3) √2 − 1
+(4) 1 − √2
+(5) −√2
+= 1
+~ 1 + sin2x = (sinx + cosx)², and sinx + cosx > 0 on [0, π/4]. So the integral = ∫(sinx + cosx)dx = [−cosx + sinx](0 to π/4) = (−1/√2 + 1/√2) − (−1 + 0) = 1.
+
+Q 73 | mat | Calculus
+The solution of (eʸ + 1)cosx dx + eʸ sinx dy = 0 is
+(1) (eʸ + 1)sinx = C
+(2) (eʸ + 1) = C sinx
+(3) eʸ = C sinx
+(4) (eʸ − 1)sinx = C
+(5) (eʸ + 1)cosx = C
+= 1
+~ Separate variables: (cosx/sinx)dx + (eʸ/(eʸ + 1))dy = 0. Integrating: log|sinx| + log(eʸ + 1) = log C. So (eʸ + 1)sinx = C.
+
+Q 74 | mat | Calculus
+The function y = beˣ + ae⁻ˣ, a and b are constants, is a solution of
+(1) y″ + y = 0
+(2) y″ − y = 0
+(3) y″ + x = 0
+(4) y″ − 2y = 0
+(5) y″ + xy = 0
+= 2
+~ y′ = beˣ − ae⁻ˣ and y″ = beˣ + ae⁻ˣ = y. So y″ − y = 0.
+
+Q 75 | mat | Functions & Algebra
+Which one of the following point is not in a feasible region bounded by the inequalities x ≤ 4, y ≤ 6, x + y ≤ 6, x ≥ 0, y ≥ 0
+(1) (0, 0)
+(2) (4, 0)
+(3) (4, 2)
+(4) (0, 6)
+(5) (6, 0)
+= 5
+~ Test each point. (0, 0), (4, 0), (4, 2) (x + y = 6) and (0, 6) satisfy all five inequalities. (6, 0) violates x ≤ 4, so it is not in the feasible region.
+
+Q 77 | phy | Mechanics
+Taking into consideration of significant figures, in the conversion relation 2.0 ms⁻² = X km h⁻², the value of X is
+(1) 2.6 × 10⁴
+(2) 2.592 × 10⁴
+(3) 2 × 10⁴
+(4) 2.592 × 10⁵
+(5) 2.60 × 10⁵
+= 1
+~ 1 m = 10⁻³ km and 1 s = 1/3600 h, so 1 m s⁻² = 10⁻³ × 3600² km h⁻² = 12960 km h⁻². Then 2.0 m s⁻² = 25920 = 2.592 × 10⁴ km h⁻². The data has 2 significant figures, so X = 2.6 × 10⁴.
+
+Q 78 | phy | Mechanics
+A body starts moving from the origin along a straight line at a speed of 20 kmh⁻¹ for 1 hour. Then it turns perpendicular to its path and moves with the same velocity for 30 minutes. Then the magnitude of its displacement is
+(1) 10 km
+(2) 20 km
+(3) 10√5 km
+(4) 10√2 km
+(5) 20√5 km
+= 3
+~ First leg: 20 km/h × 1 h = 20 km. Second leg (perpendicular): 20 km/h × 0.5 h = 10 km. Displacement = √(20² + 10²) = √500 = 10√5 km.
+
+Q 79 | phy | Mechanics
+If the angular speed of a particle moving in a circular path of radius 1.2 m is increased from 2 rads⁻¹ to 4 rads⁻¹ keeping its radius constant, then its linear speed is increased by
+(1) 1.6 ms⁻¹
+(2) 2.4 ms⁻¹
+(3) 3.6 ms⁻¹
+(4) 4.8 ms⁻¹
+(5) 6 ms⁻¹
+= 2
+~ v = rω, so Δv = rΔω = 1.2 × (4 − 2) = 2.4 m s⁻¹.
+
+Q 80 | phy | Mechanics
+If the position vector of a particle is r⃗ = 2tî + √3t²ĵ + 5k̂ with r⃗ in m and t in s, then at t = 1 s the angle made by the velocity vector with x-axis is
+(1) 30°
+(2) 45°
+(3) 60°
+(4) 120°
+(5) 90°
+= 3
+~ v⃗ = dr⃗/dt = 2î + 2√3t ĵ, which at t = 1 s is 2î + 2√3ĵ (no z-component). The angle with the x-axis has tanθ = 2√3/2 = √3, so θ = 60°.
+
+Q 81 | phy | Mechanics
+If the maximum acceleration of a moving platform to keep a box of mass 5 kg on it without sliding is 3 ms⁻¹, then the static friction between the box and floor of the platform is (g = 10 ms⁻²)
+(1) 0.15
+(2) 0.25
+(3) 0.30
+(4) 0.35
+(5) 0.4
+= 3
+~ The box accelerates with the platform only through static friction, whose maximum is μmg. So maximum acceleration a = μg (the mass cancels). μ = 3/10 = 0.30 (the coefficient of static friction; the acceleration unit should read m s⁻²).
+
+Q 83 | phy | Mechanics
+A body initially at rest breaks up into two pieces of masses M and 3M and move with a total kinetic energy of E, then the kinetic energy of the piece of mass M is
+(1) 3E/4
+(2) E/4
+(3) 2E/3
+(4) E/3
+(5) E/2
+= 1
+~ Momentum is conserved, so both pieces have equal momentum p. KE = p²/2m is inversely proportional to mass, so KE(M) : KE(3M) = 3 : 1. The piece of mass M gets 3E/4.
+
+Q 84 | phy | Mechanics
+If a proton, a deuteron and an α-particle have the same speed, then the kinetic energy is
+(1) same for all particles
+(2) the lowest for proton
+(3) the highest for deuteron
+(4) same for proton and deuteron
+(5) the lowest for α-particle
+= 2
+~ At equal speed, KE = (1/2)mv² is proportional to mass. Masses are in the ratio proton : deuteron : α ≈ 1 : 2 : 4, so the proton has the lowest KE and the α-particle the highest.
+
+Q 85 | phy | Mechanics
+The moment of inertia of a system of two masses 2 kg and 4 kg lying in the x-y plane at distances, 2 m and 4 m, respectively from the origin about the z-axis is (in kgm²)
+(1) 36
+(2) 48
+(3) 64
+(4) 72
+(5) 80
+= 4
+~ For points in the x-y plane, the distance from the origin is the distance from the z-axis. I = Σmr² = 2 × 2² + 4 × 4² = 8 + 64 = 72 kg m².
+
+Q 86 | phy | Mechanics
+A swimmer jumps from a height is able to increase the number of loops made in air by
+(1) stretching his legs outwards
+(2) decreasing angular velocity
+(3) by stretching his arms
+(4) by pulling his legs and arms inward
+(5) by pulling his legs inward and stretching his arms outward
+= 4
+~ In the air there is no external torque, so angular momentum Iω is conserved. Pulling the legs and arms inward reduces the moment of inertia I, which increases ω, so more loops are made in the same time.
+
+Q 87 | phy | Mechanics
+The ratio of the weights of an object of mass m at a height R and 2R from the surface of earth is (R is the radius of earth)
+(1) 4 : 9
+(2) 1 : 1
+(3) 9 : 4
+(4) 1 : 2
+(5) 4 : 1
+= 3
+~ Weight ∝ 1/(distance from centre)². At height R the distance is 2R, and at height 2R it is 3R. Ratio = (1/4R²) : (1/9R²) = 9 : 4.
+
+Q 88 | phy | Mechanics
+If the magnitude of gravitational potential energy of an object of mass 200 kg at a height of 3.6 × 10⁶ m from the earth surface is 6 × 10⁶ J then its value at a height of 5.6 × 10⁶ m is (Radius of earth is 6.4 × 10⁶ m)
+(1) 5 × 10⁶ J
+(2) 4 × 10⁶ J
+(3) 3 × 10⁶ J
+(4) 2 × 10⁶ J
+(5) 10⁶ J
+= 1
+~ |U| = GMm/r ∝ 1/r, with r measured from the earth's centre. r₁ = 6.4 + 3.6 = 10 × 10⁶ m and r₂ = 6.4 + 5.6 = 12 × 10⁶ m. So |U₂| = 6 × 10⁶ × 10/12 = 5 × 10⁶ J.
+
+Q 89 | phy | Properties of Matter & Thermodynamics
+The force required to increase the length of a thin copper wire of cross-sectional area 0.1 cm² by 0.1 % is (Young's modulus of copper is 11 × 10¹⁰ Nm⁻²)
+(1) 550 N
+(2) 11 × 10⁴ N
+(3) 10.5 × 10³ N
+(4) 1100 N
+(5) 5.5 × 10³ N
+= 4
+~ F = Y A (ΔL/L). A = 0.1 cm² = 10⁻⁵ m² and strain = 0.1% = 10⁻³. F = 11 × 10¹⁰ × 10⁻⁵ × 10⁻³ = 1100 N.
+
+Q 90 | phy | Properties of Matter & Thermodynamics
+If a huge tank has a small side hole at a depth of 2 m from the surface of water, then the velocity of water flowing through the hole is (g = 10 ms⁻²)
+(1) 2√5 ms⁻¹
+(2) 2√10 ms⁻¹
+(3) √10 ms⁻¹
+(4) 4√10 ms⁻¹
+(5) 4√5 ms⁻¹
+= 2
+~ Torricelli's theorem: v = √(2gh) = √(2 × 10 × 2) = √40 = 2√10 m s⁻¹.
+
+Q 91 | phy | Properties of Matter & Thermodynamics
+Lakes and ponds freeze at the top surface with water below. This phenomenon is due to
+(1) high pressure at their bottom
+(2) low pressure at their bottom
+(3) the maximum density of water at 4° C
+(4) the maximum density of water at 0° C
+(5) elevation of freezing point of water
+= 3
+~ Water is densest at 4 °C (anomalous expansion). As the surface cools below 4 °C, the colder, lighter water stays on top and freezes, while the denser 4 °C water stays at the bottom, so the lake freezes from the top.
+
+Q 92 | phy | Properties of Matter & Thermodynamics
+If the temperature of 2 moles of krypton gas is increased from −11°C to 89°C at constant volume, then (specific heat at constant volume of krypton is C_V)
+(1) work done on the gas is not zero
+(2) internal energy is not changed
+(3) work is done by the gas
+(4) amount of heat added is 200 C_V
+(5) internal energy is increased by 100 C_V
+= 4
+~ At constant volume no work is done (W = 0), so all heat goes into internal energy. Q = nC_VΔT = 2 × C_V × (89 − (−11)) = 2 × C_V × 100 = 200C_V, and ΔU is also 200C_V, not 100C_V.
+
+Q 93 | phy | Properties of Matter & Thermodynamics
+If an ideal heat engine with an efficiency of 40 % rejects heat at 27°C, then it should have absorbed heat at
+(1) 377°C
+(2) 500°C
+(3) 227°C
+(4) 427°C
+(5) 460°C
+= 3
+~ Carnot efficiency η = 1 − T₂/T₁. With T₂ = 300 K and η = 0.4: T₂/T₁ = 0.6, so T₁ = 300/0.6 = 500 K = 227 °C.
+
+Q 94 | phy | Properties of Matter & Thermodynamics
+Two perfect monoatomic gases at temperatures 300 K and 410 K are mixed without any loss of heat. If 10²⁴ and 10²³ are the number of molecules in the respective gases, then the temperature of the mixture is
+(1) 340 K
+(2) 310 K
+(3) 360 K
+(4) 350 K
+(5) 370 K
+= 2
+~ Total internal energy (3/2)kT per molecule is conserved: N₁T₁ + N₂T₂ = (N₁ + N₂)T. T = (10²⁴ × 300 + 10²³ × 410)/(1.1 × 10²⁴) = (3000 + 410)/11 = 310 K.
+
+Q 95 | phy | Properties of Matter & Thermodynamics
+If the temperature T of oxygen molecule is raised to 9T, then its root mean square speed v is increased to
+(1) 3v
+(2) 2v
+(3) √2 v
+(4) √3 v
+(5) √(3/2) v
+= 1
+~ v_rms = √(3RT/M) ∝ √T. Raising T to 9T multiplies v_rms by √9 = 3, so it becomes 3v.
+
+Q 96 | phy | Waves & Optics
+For a particle executing simple harmonic motion with amplitude A and time period T along x-axis, the time taken by the particle to move from x = 0 to x = A is
+(1) T/2
+(2) T/3
+(3) T/4
+(4) T/8
+(5) T/6
+= 3
+~ x = A sin(2πt/T). x = 0 at t = 0 and x = A when 2πt/T = π/2, i.e. t = T/4 (mean position to extreme is a quarter oscillation).
+
+Q 97 | phy | Waves & Optics
+With Laplace correction in Newton's formula for the velocity of sound in gases, the velocity of sound in monoatomic gas at STP is
+(1) √(7P/5ρ)
+(2) √(5P/3ρ)
+(3) √(2P/2ρ)
+(4) √(7P/2ρ)
+(5) √(P/ρ)
+= 2
+~ Laplace's correction: sound travels adiabatically, so v = √(γP/ρ). For a monoatomic gas γ = Cp/Cv = 5/3, giving v = √(5P/3ρ).
+
+Q 98 | phy | Electricity & Magnetism
+A, B and C are three points in space forming an equilateral triangle of side 10 cm. If a point charge 8 μC is placed at A, then the work done in moving a unit charge from B to C is
+(1) zero
+(2) 720 J
+(3) 7200 J
+(4) 360 J
+(5) 3600 J
+= 1
+~ B and C are both 10 cm from the charge at A, so they are at the same potential kq/r. Work = q(V_C − V_B) = 0.
+
+Q 99 | phy | Electricity & Magnetism
+Three capacitors A, B, C with respective capacitance of 1 μF, 2 μF and 3 μF are connected as shown. For a given voltage source V connected across them, the combination that can store the maximum energy is
+! img/keam26-21-04-q099.png
+(1) Option A
+(2) Option B
+(3) Option C
+(4) Option D
+(5) Option E
+= 5
+~ Energy stored at fixed V is U = (1/2)C_eq V², so the combination with the largest equivalent capacitance wins. All three in parallel (option E) gives C_eq = 1 + 2 + 3 = 6 μF; any series link lowers it (e.g. A ∥ (B series C) = 1 + 6/5 = 2.2 μF, all in series = 6/11 μF). So option E stores the maximum energy.
+
+Q 100 | phy | Electricity & Magnetism
+The equipotential surface of a system of two point charge 5 μC and −5μC at points A and B separated by 80 cm is a plane perpendicular to the line connecting A and B at
+(1) 0.4 m from A
+(2) 0.6 m from A
+(3) 0.5 m from A
+(4) 0.6 m from B
+(5) 0.5 m from B
+= 1
+~ For equal and opposite charges, the potential kq/r₁ − kq/r₂ is zero wherever r₁ = r₂, i.e. on the perpendicular bisector plane of AB. That plane is at the midpoint, 0.4 m from A.
+
+Q 101 | phy | Electricity & Magnetism
+If an infinitely long uniformly charged wire produces an electric field of intensity E at a distance of d from it, then the linear charge density λ of the wire is
+(1) πε₀Ed
+(2) (π/2)ε₀Ed
+(3) (1/2)ε₀Ed
+(4) 2πε₀Ed
+(5) ε₀Ed
+= 4
+~ By Gauss's law for a line charge, E = λ/(2πε₀d). Rearranging, λ = 2πε₀Ed.
+
+Q 102 | phy | Electricity & Magnetism
+The ratio of the rate of flow of electrons through three resistors connected in parallel to a voltage source V is 3 : 2 : 1, then the ratio of their respective resistance values is
+(1) 1 : 1 : 1
+(2) 6 : 3 : 2
+(3) 2 : 3 : 6
+(4) 9 : 4 : 1
+(5) √6 : √4 : √2
+= 3
+~ Rate of flow of electrons is the current. In parallel all resistors have the same V, so I = V/R and R ∝ 1/I. R₁ : R₂ : R₃ = 1/3 : 1/2 : 1/1 = 2 : 3 : 6 (multiplying by 6).
+
+Q 103 | phy | Electricity & Magnetism
+The ratio of the heat produced in a 2Ω and a 4 Ω resistor connected in series with a voltage source of 12 V is
+(1) 2 : 1
+(2) 1 : 4
+(3) 4 : 1
+(4) 1 : 2
+(5) 1 : 8
+= 4
+~ In series the same current flows through both, so heat H = I²Rt ∝ R. Ratio = 2 : 4 = 1 : 2.
+
+Q 104 | phy | Electricity & Magnetism
+Three cells of 3 V, 4 V and 4 V with respective internal resistances 0.5Ω, 0.75 Ω and 0.75 Ω are connected is series to a resistor of 4 Ω. Then the current in the circuit is
+! img/keam26-21-04-q104.png
+(1) 1 A
+(2) 0.5 A
+(3) 0.25 A
+(4) 0.75 A
+(5) 0.67 A
+= 2
+~ In the figure the middle 4 V cell is connected the opposite way round to the other two, so the net emf is 3 − 4 + 4 = 3 V. Total resistance = 4 + 0.5 + 0.75 + 0.75 = 6 Ω. Current I = 3/6 = 0.5 A.
+
+Q 105 | phy | Electricity & Magnetism
+If a current carrying circular loop is suspended in a uniform magnetic field B, then
+(1) a couple will act on the loop
+(2) the loop will start to rotate
+(3) areal vector of the loop will be set in the direction of B
+(4) areal vector of the loop will be perpendicular to the direction of B
+(5) loop will be deflected away from the field B
+= 3
+~ In a uniform field the net force on the loop is zero, and the torque τ⃗ = m⃗ × B⃗ turns the magnetic moment m⃗ = IA⃗ towards B⃗. The loop comes to rest (stable equilibrium, zero torque) with its area vector along B.
+
+Q 106 | phy | Electricity & Magnetism
+In a uniform magnetic field B, a bar magnet of magnetic moment M is kept suspended at an angle of 60° with respect to B. The work done to turn it from 60° to 90° with respect to the field is
+(1) MB
+(2) √2 MB
+(3) 0
+(4) 2MB
+(5) MB/2
+= 5
+~ W = MB(cosθ₁ − cosθ₂) = MB(cos60° − cos90°) = MB(1/2 − 0) = MB/2.
+
+Q 107 | phy | Electricity & Magnetism
+The flow of current of 2 A through a straight solenoid of length 2 m produces a magnetic field of 2π × 10⁻⁴ T at its centre. Then the number of turns in the solenoid is
+(1) 600
+(2) 500
+(3) 3500
+(4) 5000
+(5) 700
+= 2
+~ B = μ₀(N/L)I, so N = BL/(μ₀I) = (2π × 10⁻⁴ × 2)/(4π × 10⁻⁷ × 2) = 10³/2 = 500.
+
+Q 108 | phy | Electricity & Magnetism
+A wire of length 4 m carrying a current of 1 A is bent to form a circular loop. The magnetic moment of the loop (in Am²) is
+(1) 4/π²
+(2) 2/π²
+(3) 2/π
+(4) 4/π
+(5) 4π
+= 4
+~ Circumference 2πr = 4, so r = 2/π and area A = πr² = π × 4/π² = 4/π m². Magnetic moment m = IA = 1 × 4/π = 4/π A m².
+
+Q 109 | phy | Electricity & Magnetism
+The plane of a circular loop of area 150 cm² is perpendicular to a uniform magnetic field of 0.5 T. If the loop is turned such that its plane is in the direction of the field in 0.5 s, then the induced emf produced is
+(1) 25 mV
+(2) 10 mV
+(3) 2.5 mV
+(4) 15 mV
+(5) 7.5 mV
+= 4
+~ Initially Φ = BA = 0.5 × 150 × 10⁻⁴ = 7.5 × 10⁻³ Wb; finally the plane is along the field so Φ = 0. Average emf = ΔΦ/Δt = 7.5 × 10⁻³/0.5 = 1.5 × 10⁻² V = 15 mV.
+
+Q 110 | phy | Electricity & Magnetism
+Two identical transformers A and B each with Nₚ/Nₛ = 2 are connected such that the secondary output obtained from A is given as the primary input voltage for B. If the primary ac voltage of A is 200 V, then the secondary voltage from B is
+(1) 100 V
+(2) 200 V
+(3) 50 V
+(4) 400 V
+(5) 500 V
+= 3
+~ Vₛ/Vₚ = Nₛ/Nₚ = 1/2 for each (step-down). A gives 200/2 = 100 V, which feeds B, giving 100/2 = 50 V.
+
+Q 111 | phy | Waves & Optics
+Microwaves are
+(1) used in radio and television communications
+(2) having frequency range from 54 MHz to 890 MHz
+(3) short wavelength radio waves
+(4) produced by hot bodies and molecules
+(5) absorbed by ordinary glass
+= 3
+~ Microwaves (about 0.1 m to 1 mm, GHz frequencies) are short-wavelength radio waves produced by klystrons, magnetrons and Gunn diodes. The 54–890 MHz band and radio/TV broadcasting belong to ordinary radio waves, hot bodies emit infrared, and ordinary glass absorbs UV. So "short wavelength radio waves" is the correct description.
+
+Q 112 | phy | Waves & Optics
+An object placed at 10 cm in front of a concave mirror of focal length of 8 cm gives image of magnification of
+(1) 4
+(2) 6
+(3) 8
+(4) 2
+(5) 10
+= 1
+~ Sign convention: u = −10 cm, f = −8 cm. 1/v = 1/f − 1/u = −1/8 + 1/10 = −1/40, so v = −40 cm. m = −v/u = −4: a real, inverted image of magnification 4 in size.
+
+Q 113 | phy | Waves & Optics
+The magnifying power of a telescope of length 76 cm in the normal adjustment is 75. Then the focal lengths of the objective and eyepiece lenses are, respectively,
+(1) 50 cm, 25 cm
+(2) 70 cm, 5 cm
+(3) 75 cm, 1 cm
+(4) 73 cm, 2 cm
+(5) 60 cm, 15 cm
+= 3
+~ In normal adjustment, L = f₀ + fₑ = 76 cm and M = f₀/fₑ = 75. So 75fₑ + fₑ = 76, giving fₑ = 1 cm and f₀ = 75 cm.
+
+Q 114 | phy | Waves & Optics
+The fringe width obtained in a given Young's double slit experimental set up for red light, blue light and green light are, respectively, β_R, β_B and β_G. Then
+(1) β_B > β_R
+(2) β_R > β_G
+(3) β_G > β_R
+(4) β_B > β_R
+(5) β_R = β_B = β_G
+= 2
+~ Fringe width β = λD/d is proportional to wavelength for the same set-up. λ_red > λ_green > λ_blue, so β_R > β_G > β_B; among the options only β_R > β_G is true.
+
+Q 115 | phy | Modern Physics & Electronics
+If the de Broglie wavelength associated with an electron is 0.1227 nm, then its accelerating potential is
+(1) 64 V
+(2) 200 V
+(3) 100 V
+(4) 160 V
+(5) 36 V
+= 3
+~ For an electron accelerated through V volts, λ = 1.227/√V nm. So √V = 1.227/0.1227 = 10 and V = 100 V.
+
+Q 116 | phy | Modern Physics & Electronics
+If a radiation of energy 5.2 eV falls on the photosensitive surfaces of Mo and Ni, they emit photoelectrons with maximum kinetic energy of 0.5 eV and 1 eV, respectively. Then the work function of
+(1) Mo is 2.6 eV
+(2) Ni is 6.2 eV
+(3) Mo is 6.2 eV
+(4) Ni is 4.2 eV
+(5) Mo is 4.2 eV
+= 4
+~ Einstein's equation: φ = hν − K_max. For Mo, φ = 5.2 − 0.5 = 4.7 eV; for Ni, φ = 5.2 − 1 = 4.2 eV. Only "Ni is 4.2 eV" matches.
+
+Q 117 | phy | Modern Physics & Electronics
+If a radioactive parent nucleus ²³⁶₉₄X emits two alpha particles and two β particles successively to reach the daughter nucleus ᵃ_bY, then the values of a and b are
+(1) 224 and 90
+(2) 220 and 94
+(3) 228 and 92
+(4) 230 and 92
+(5) 226 and 92
+= 3
+~ Each α lowers A by 4 and Z by 2; each β⁻ raises Z by 1 with A unchanged. a = 236 − 2 × 4 = 228 and b = 94 − 2 × 2 + 2 × 1 = 92.
+
+Q 118 | phy | Modern Physics & Electronics
+The difference in magnitudes of angular momentum of the electrons revolving in 5th Bohr's orbit and 3rd Bohr's orbit of hydrogen atom is
+(1) 2h/π
+(2) h/π
+(3) h/2π
+(4) 3h/2π
+(5) 5h/2π
+= 2
+~ Bohr's quantisation: L = nh/2π. Difference = (5 − 3)h/2π = 2h/2π = h/π.
+
+Q 119 | phy | Modern Physics & Electronics
+Intrinsic semiconductors Ge or Si doped with
+(1) indium becomes an n-type semiconductor
+(2) antimony becomes a p-type semiconductor
+(3) phosphorus becomes a n-type semiconductor
+(4) boron becomes a n-type semiconductor
+(5) arsenic becomes a p-type semiconductor
+= 3
+~ Pentavalent dopants (P, As, Sb) donate an extra electron and give n-type semiconductors; trivalent dopants (B, Al, In) create holes and give p-type. Only "phosphorus becomes n-type" pairs the dopant correctly.
+
+Q 120 | phy | Modern Physics & Electronics
+Four ideal diodes are connected as shown then the current drawn from the battery is
+! img/keam26-21-04-q120.png
+(1) zero
+(2) 10 mA
+(3) 100 mA
+(4) 50 mA
+(5) 20 mA
+= 2
+~ D1 and D4 are forward biased, and of the two parallel branches only D3 conducts (D2 is reverse biased, so its 500 Ω branch carries no current). Ideal diodes have zero forward resistance, so the circuit resistance is 500 Ω (D3 branch) + 500 Ω (series resistor) = 1000 Ω. I = 10 V/1000 Ω = 10 mA.
+
+Q 121 | che | Physical Chemistry
+The empirical formula of a metal oxide which has 54 % metal (M) and 46 % oxygen (O) is (Atomic mass of M = 27 amu and O = 16 amu)
+(1) M₃O₂
+(2) MO₂
+(3) M₂O₃
+(4) M₂O₅
+(5) M₂O
+= 3
+~ Moles in 100 g: M = 54/27 = 2.0, O = 46/16 = 2.875. Ratio M : O = 1 : 1.44 ≈ 1 : 1.5 = 2 : 3. Empirical formula M₂O₃ (closest of the options; Al₂O₃ itself is 53% Al).
+
+Q 122 | che | Physical Chemistry
+The threshold wavelength of a metal is 6000 Å. The work function of the metal is (h = 6.62 × 10⁻³⁴ J s)
+(1) 3.31 × 10¹⁹ J
+(2) 3.31 × 10⁻¹⁹ J
+(3) 13.2 × 10⁻¹⁹ J
+(4) 13.2 × 10¹⁹ J
+(5) 1.5 × 10⁻¹⁹ J
+= 2
+~ Work function W₀ = hc/λ₀ = (6.62 × 10⁻³⁴ × 3 × 10⁸)/(6000 × 10⁻¹⁰) = 19.86 × 10⁻²⁶/6 × 10⁻⁷ = 3.31 × 10⁻¹⁹ J.
+
+Q 123 | che | Physical Chemistry
+The radius of the first orbit He⁺ is
+(1) 52.9 pm
+(2) 13.24 pm
+(3) 211.6 pm
+(4) 105.8 pm
+(5) 26.45 pm
+= 5
+~ For hydrogen-like ions rₙ = 52.9 n²/Z pm. For He⁺, Z = 2 and n = 1, so r₁ = 52.9/2 = 26.45 pm.
+
+Q 124 | che | Inorganic Chemistry
+In Mosley experiment, the X-ray spectrum is obtained by plotting
+(1) square root of frequency vs atomic mass
+(2) square root of frequency vs atomic number
+(3) square of frequency vs atomic mass
+(4) square root of wavelength vs atomic number
+(5) square root of wavelength vs atomic mass
+= 2
+~ Moseley found √ν = a(Z − b) for characteristic X-rays: a plot of the square root of frequency against atomic number is a straight line. This showed atomic number, not atomic mass, is the fundamental property.
+
+Q 126 | che | Inorganic Chemistry
+The correct increasing order of dipole moment of the following molecules is
+(1) NF₃ < CHCl₃ < NH₃ < H₂O
+(2) NF₃ < CHCl₃ < H₂O < NH₃
+(3) H₂O < NF₃ < CHCl₃ < NH₃
+(4) CHCl₃ < NF₃ < H₂O < NH₃
+(5) NH₃ < NF₃ < CHCl₃ < H₂O
+= 1
+~ In NF₃ the lone-pair moment opposes the N–F bond moments, giving a very small μ (about 0.23 D); CHCl₃ is about 1.0 D; in NH₃ the lone pair adds to the N–H moments (1.47 D); H₂O has two lone pairs and very polar O–H bonds (1.85 D). Order: NF₃ < CHCl₃ < NH₃ < H₂O.
+
+Q 127 | che | Inorganic Chemistry
+The number of bonding pairs and lone pairs of electrons in BrF₅ molecule are respectively
+(1) 4 and 2
+(2) 3 and 2
+(3) 4 and 1
+(4) 5 and 1
+(5) 3 and 1
+= 4
+~ Br has 7 valence electrons; 5 are used in bonds with five F atoms, leaving 2 electrons = 1 lone pair. So BrF₅ (square pyramidal, sp³d²) has 5 bond pairs and 1 lone pair.
+
+Q 128 | che | Inorganic Chemistry
+Which of the following bond has highest mean bond enthalpy?
+(1) N=N
+(2) O=O
+(3) N≡N
+(4) C≡C
+(5) C≡O
+= 5
+~ Triple bonds are strongest, and among them the C≡O bond in carbon monoxide has the highest bond enthalpy (about 1070 kJ mol⁻¹), more than N≡N (about 946 kJ mol⁻¹) and C≡C (about 837 kJ mol⁻¹). Double bonds N=N and O=O are much weaker.
+
+Q 129 | che | Physical Chemistry
+The correct increasing order of enthalpy of fusion of ΔfusH° (in kJ mol⁻¹) of the following compounds is
+(1) CH₃COCH₃ < CCl₄ < C₆H₆
+(2) CH₃COCH₃ < C₆H₆ < CCl₄
+(3) CCl₄ < C₆H₆ < CH₃COCH₃
+(4) CCl₄ < CH₃COCH₃ < C₆H₆
+(5) C₆H₆ < CH₃COCH₃ < CCl₄
+= 4
+~ Standard tabulated values (NCERT): ΔfusH° of CCl₄ ≈ 2.5, CH₃COCH₃ ≈ 5.72 and C₆H₆ ≈ 10.59 kJ mol⁻¹. So the increasing order is CCl₄ < CH₃COCH₃ < C₆H₆.
+
+Q 130 | che | Physical Chemistry
+The solubility product, Ksp of a sparingly soluble salt, AX₂, is 3.2 × 10⁻¹⁴ mol³lit⁻³. Its solubility is
+(1) 4 × 10⁻³ mol lit⁻¹
+(2) 2 × 10⁻² mol lit⁻¹
+(3) 2 × 10⁻⁵ mol lit⁻¹
+(4) 8 × 10⁻⁴ mol lit⁻¹
+(5) 2 × 10⁻³ mol lit⁻¹
+= 3
+~ AX₂ ⇌ A²⁺ + 2X⁻, so Ksp = s(2s)² = 4s³. s³ = 3.2 × 10⁻¹⁴/4 = 8 × 10⁻¹⁵, giving s = 2 × 10⁻⁵ mol L⁻¹.
+
+Q 131 | che | Physical Chemistry
+Match the correct pH value with the following substances:
+(a) Milk of magnesia, (b) Black coffee, (c) Egg white, (d) Milk; (i) pH = 6.8, (ii) pH = 7.8, (iii) pH = 5, (iv) pH = 10
+(1) (a)-(iv), (b)-(ii), (c)-(i), (d)-(ii)
+(2) (a)-(iv), (b)-(ii), (c)-(iii), (d)-(i)
+(3) (a)-(i), (b)-(iv), (c)-(iii), (d)-(ii)
+(4) (a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)
+(5) (a)-(iv), (b)-(iii), (c)-(ii), (d)-(i)
+= 5
+~ Milk of magnesia (Mg(OH)₂) is basic, pH ≈ 10; black coffee is acidic, pH ≈ 5; egg white is slightly basic, pH ≈ 7.8; milk is slightly acidic, pH ≈ 6.8. So (a)-(iv), (b)-(iii), (c)-(ii), (d)-(i).
+
+Q 132 | che | Physical Chemistry
+The ΔrG° of the galvanic cell in which the following cell reaction takes place, 2Cr(s) + 3Cd²⁺(aq) → 2Cr³⁺(aq) + 3Cd(s), is (E°(Cr³⁺/Cr) = −0.74 V and E°(Cd²⁺/Cd) = −0.40 V)
+(1) −196.86 kJ mol⁻¹
+(2) +196.86 kJ mol⁻¹
+(3) −96.50 kJ mol⁻¹
+(4) +96.50 kJ mol⁻¹
+(5) +98.12 kJ mol⁻¹
+= 1
+~ Cr is oxidised (anode) and Cd²⁺ reduced (cathode): E°cell = −0.40 − (−0.74) = 0.34 V. Electrons transferred n = 6. ΔrG° = −nFE° = −6 × 96500 × 0.34 = −196860 J = −196.86 kJ mol⁻¹.
+
+Q 133 | che | Physical Chemistry
+The molar conductivity of a weak mono basic acid, HA at 298 K is 70 Scm²mol⁻¹. What is the percentage ionisation of HA at 298 K? [At infinite dilution λ(H⁺) = 340 Scm²mol⁻¹ and λ(A⁻) = 80 Scm²mol⁻¹]
+(1) 8.35 %
+(2) 16.7 %
+(3) 20 %
+(4) 32.5 %
+(5) 15.3 %
+= 2
+~ By Kohlrausch's law Λ°(HA) = 340 + 80 = 420 S cm² mol⁻¹. Degree of ionisation α = Λm/Λ° = 70/420 = 0.167, i.e. 16.7 %.
+
+Q 134 | che | Inorganic Chemistry
+The percentage of helium present in air used by scuba divers is
+(1) 56.2 %
+(2) 11.7 %
+(3) 32.1 %
+(4) 19.7 %
+(5) 21.5 %
+= 2
+~ Scuba divers breathe air diluted with helium to avoid nitrogen dissolving in blood under pressure (bends); the mixture quoted in NCERT is 11.7 % helium, 56.2 % nitrogen and 32.1 % oxygen. So helium is 11.7 %.
+
+Q 135 | che | Physical Chemistry
+A first order reaction follows the equation k = (4 × 10¹⁰ s⁻¹)e^(−2000/T). The value of Ea for the reaction is about (R = 8.314 J K⁻¹ mol⁻¹)
+(1) 17.4 kJ mol⁻¹
+(2) 18.5 kJ mol⁻¹
+(3) 17.5 kJ mol⁻¹
+(4) 16.6 kJ mol⁻¹
+(5) 17.8 kJ mol⁻¹
+= 4
+~ Compare with the Arrhenius equation k = Ae^(−Ea/RT): Ea/R = 2000 K. Ea = 2000 × 8.314 = 16628 J mol⁻¹ ≈ 16.6 kJ mol⁻¹.
+
+Q 136 | che | Physical Chemistry
+In a pseudo first order reaction, the following results were obtained. Time/s: 0, 10, 20, 30, 40, 50, 60; [A]/mol lit⁻¹: 0.65, 0.55, 0.46, 0.38, 0.26, 0.2, 0.13. Average rate of the reaction between 20 and 40 seconds is
+(1) 0.01 mol lit⁻¹ s⁻¹
+(2) 0.02 mol lit⁻¹ s⁻¹
+(3) 0.001 mol lit⁻¹ s⁻¹
+(4) 0.1 mol lit⁻¹ s⁻¹
+(5) 0.04 mol lit⁻¹ s⁻¹
+= 1
+~ Average rate = −Δ[A]/Δt. From the table, [A] = 0.46 at 20 s and 0.26 at 40 s. Rate = (0.46 − 0.26)/(40 − 20) = 0.20/20 = 0.01 mol L⁻¹ s⁻¹.
+
+Q 137 | che | Inorganic Chemistry
+Which of the following compound of manganese is a mixed oxide?
+(1) MnO
+(2) Mn₃O₄
+(3) Mn₂O₃
+(4) MnO₂
+(5) Mn₂O₇
+= 2
+~ Mn₃O₄ contains Mn in two oxidation states: it is MnO·Mn₂O₃ (one Mn²⁺ and two Mn³⁺), giving the average +8/3. The other oxides each have Mn in a single oxidation state (+2, +3, +4, +7).
+
+Q 138 | che | Inorganic Chemistry
+The formula of Pentaamminecarbonatocobalt(III)chloride is
+(1) [Co(NH₃)₅(CO)]Cl₂
+(2) [Co(NH₃)₅(CO₃)]Cl
+(3) [Co(NH₃)₅(CO)₃]Cl₂
+(4) [Co(NH₃)₅(CO₃)]Cl₂
+(5) [Co(NH₃)₅(CO₃)]Cl₃
+= 2
+~ Carbonato is CO₃²⁻ and ammine is neutral NH₃. Charge on the complex ion = +3 (Co) + 5(0) + (−2) = +1, so one Cl⁻ balances it: [Co(NH₃)₅(CO₃)]Cl.
+
+Q 139 | che | Inorganic Chemistry
+The correct increasing order of wavelength of absorption of the following complexes is (i) [CoCl(NH₃)₅]²⁺ (ii) [Co(NH₃)₅(H₂O)]³⁺ (iii) [Co(NH₃)₆]³⁺ (iv) [Co(CN)₆]³⁻
+(1) (i) < (ii) < (iii) < (iv)
+(2) (i) < (ii) < (iv) < (iii)
+(3) (ii) < (i) < (iv) < (iii)
+(4) (iv) < (iii) < (ii) < (i)
+(5) (iv) < (i) < (ii) < (iii)
+= 4
+~ Absorbed wavelength is inversely related to the crystal-field splitting Δ₀ (Δ₀ = hc/λ). Ligand strength order: CN⁻ > NH₃ > H₂O > Cl⁻, so Δ₀ decreases (iv) > (iii) > (ii) > (i). Hence λ increases (iv) < (iii) < (ii) < (i).
+
+Q 140 | che | Organic Chemistry
+When sodium fusion extract is treated with sodium nitroprusside, the appearance of violet colour is due to the formation of
+(1) [Fe(CN)₅NO]²⁻
+(2) [Fe(CN)₅NO]²⁺
+(3) [Fe(CN)₅NOS]⁴⁻
+(4) [Fe(CN)₅NOS]²⁻
+(5) [Fe(CN)₅NOS]²⁺
+= 3
+~ This is the test for sulphur: Na₂S in the extract reacts with nitroprusside [Fe(CN)₅NO]²⁻. S²⁻ + [Fe(CN)₅NO]²⁻ → [Fe(CN)₅NOS]⁴⁻, the violet complex (charge −2 + −2 = −4).
+
+Q 142 | che | Organic Chemistry
+An alkene, C₃H₆ (X), on treatment with HBr in presence of peroxide gives (Y). The compound (Y) on treatment with AgNO₂ in ethanol gives (Z). The compounds (X), (Y) and (Z) are respectively
+(1) propene, 1-bromopropane, 1-nitropropane
+(2) propene, 2-bromopropane, 2-nitropropane
+(3) propene, 2-bromopropane, 1-nitropropane
+(4) propyne, 1-bromopropane, 1-nitropropane
+(5) propene, 1,2-dibromopropane, 1,2-dinitropropane
+= 1
+~ The alkene C₃H₆ is propene. With HBr and peroxide, addition is anti-Markovnikov (Kharasch effect), giving 1-bromopropane. AgNO₂ is covalent and attacks through N, giving the nitroalkane 1-nitropropane.
+
+Q 143 | che | Organic Chemistry
+The reaction CH₃Br + AgF → CH₃F + AgBr is termed as
+(1) Stephen reaction
+(2) Swarts reaction
+(3) Sandmayer reaction
+(4) Kolbe's reaction
+(5) Riemer-Tiemann reaction
+= 2
+~ Heating an alkyl chloride or bromide with a metallic fluoride such as AgF, Hg₂F₂, CoF₂ or SbF₃ to give an alkyl fluoride is the Swarts reaction.
+
+Q 144 | che | Organic Chemistry
+When 2-methylbutan-2-ol is treated with Lucas reagent con.HCl and ZnCl₂ at room temperature, the product obtained is
+(1) 2-chlorobutane
+(2) 2-chloro-2-methylbutane
+(3) 1-chlorobutane
+(4) 1-chloropentane
+(5) 2-chloro-2-methylbutene
+= 2
+~ 2-Methylbutan-2-ol is a tertiary alcohol; with Lucas reagent it reacts at once (SN1) through the stable tertiary carbocation. The OH is replaced by Cl on the same carbon, giving 2-chloro-2-methylbutane (turbidity appears immediately).
+
+Q 145 | che | Organic Chemistry
+The relative ease of dehydration of the following alcohols is (i) Propan-2-ol (ii) Propan-1-ol (iii) 2-Methylpropan-2-ol
+(1) (iii) > (ii) > (i)
+(2) (ii) > (i) > (iii)
+(3) (ii) > (iii) > (i)
+(4) (i) > (ii) > (iii)
+(5) (iii) > (i) > (ii)
+= 5
+~ Acid-catalysed dehydration goes through a carbocation, so ease follows carbocation stability: tertiary > secondary > primary. 2-Methylpropan-2-ol (3°) > propan-2-ol (2°) > propan-1-ol (1°), i.e. (iii) > (i) > (ii).
+
+Q 146 | che | Organic Chemistry
+Which of the following is a commercial method of manufacture of benzaldehyde?
+(1) Hydrogenation of benzoylchloride with Pd/BaSO₄ as catalyst.
+(2) Oxidation of toluene with chromyl chloride followed by hydrolysis
+(3) Toluene is treated with Cr₂O₃ in acetic anhydride followed by hydrolysis
+(4) Side chain chlorination of toluene followed by hydrolysis.
+(5) Benzene is treated with CO and HCl in the presence of anhydrous AlCl₃.
+= 4
+~ Side-chain chlorination of toluene gives benzal chloride (C₆H₅CHCl₂), which on hydrolysis gives benzaldehyde; this is the commercial method. Rosenmund reduction, the Etard reaction and the Gattermann–Koch reaction are laboratory methods.
+
+Q 148 | che | Organic Chemistry
+The descending order of basic strength of the following amines is (i) N-Methylbenzenamine (ii) N,N′-Dimethylbenzenamine (iii) Benzenamine (iv) Phenylmethanamine
+(1) (i) > (ii) > (iv) > (iii)
+(2) (iv) > (i) > (ii) > (iii)
+(3) (iv) > (ii) > (i) > (iii)
+(4) (iv) > (iii) > (ii) > (i)
+(5) (i) > (iv) > (ii) > (iii)
+= 3
+~ Phenylmethanamine (benzylamine) is the strongest base because its NH₂ is not attached to the ring, so the lone pair is not delocalised (pKb ≈ 4.7). Among the aryl amines, +I effect of methyl groups raises basicity: N,N-dimethylaniline (pKb ≈ 8.92) > N-methylaniline (≈ 9.30) > aniline (≈ 9.38). Order (iv) > (ii) > (i) > (iii).
+
+Q 149 | che | Organic Chemistry
+Benzene diazoniumchloride on treatment with HCl in the presence of copper powder gives chlorobenzene. This reaction is termed as
+(1) Sandmeyer reaction
+(2) Gatterman reaction
+(3) Stephen reaction
+(4) Gatterman Koch reaction
+(5) Etard reaction
+= 2
+~ Replacing the diazonium group by Cl using HCl with copper powder is the Gattermann reaction. With CuCl/HCl (cuprous salt) it would be the Sandmeyer reaction.
+
+Q 150 | che | Organic Chemistry
+Which of the following statements are true about sucrose? (i) It is a dissacharide (ii) It is a reducing sugar (iii) It is laevorotatory (iv) Sucrose on hydrolysis gives equimolar mixture of D(+) glucose and D-(−)fructose. (v) In sucrose, two monosacharides are held together by a glycosidic linkage
+(1) (i), (ii), (iii)
+(2) (i), (ii), (v)
+(3) (ii), (iii), (v)
+(4) (i), (iii), (v)
+(5) (i), (iv), (v)
+= 5
+~ Sucrose is a disaccharide of glucose and fructose joined by a glycosidic link between C1 of glucose and C2 of fructose (true: i, v). Both anomeric carbons are tied up, so it is non-reducing (ii false). It is dextrorotatory (+66.5°), so (iii) is false; hydrolysis gives equimolar D-(+)-glucose and D-(−)-fructose (invert sugar, iv true). Answer (i), (iv), (v).
