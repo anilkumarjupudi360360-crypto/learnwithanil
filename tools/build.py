@@ -8639,6 +8639,10 @@ EXAM_PHOTO = {   # one free-licence photo per live exam (Wikimedia Commons; Anil
     'cg-police-constable': ('Naya Raipur', 'VishuN', 'CC BY-SA 4.0', _CW + 'Naya_Raipur,_Sector_19.png'),
     'cg-vyapam-si': ('Tirathgarh Falls, Jagdalpur', 'Mashooque14', 'CC BY-SA 4.0', _CW + 'Tirathgarh_Falls,_Jagdalpur,_chattisgarh.jpg'),
 }
+# Exams that reuse another exam's tile photo (same picture and credit; files copied in src/static). Anil, 24 Dec 2026 ("ok" to the tile-photo task).
+for _d, _s in {'ap-high-court': 'appsc-group-2', 'ap-lawcet': 'appsc-group-2', 'ap-eapcet': 'appsc-group-2', 'tg-lawcet': 'tgpsc-group-4',
+               'jkssb-junior-assistant': 'jkssb-je-civil', 'kfd-beat-forester': 'upsc-ifos'}.items():
+    EXAM_PHOTO.setdefault(_d, EXAM_PHOTO[_s])
 
 
 def exam_photo(eid, kind='t'):
