@@ -37,7 +37,7 @@ BOARD_NAME = {'TSLPRB': 'TELANGANA STATE LEVEL POLICE RECRUITMENT BOARD', 'APPSC
               'Karnataka School Education': 'DEPARTMENT OF SCHOOL EDUCATION, GOVERNMENT OF KARNATAKA', 'NTA': 'NATIONAL TESTING AGENCY (UGC NET)', 'TG TET': 'COMMISSIONER & DIRECTOR OF SCHOOL EDUCATION, GOVERNMENT OF TELANGANA', 'KPSC': 'KARNATAKA PUBLIC SERVICE COMMISSION'}
 BOARD_NAME_EXAM = {'rrb-group-d': 'RAILWAY RECRUITMENT BOARDS', 'olm': 'LEARN WITH ANIL · PRACTICE SET FOR THE ODISHA LIVELIHOODS MISSION (OLM) CBT'}   # an exam whose board line differs from its board's (RRB: RPF papers also use 'RRB')
 # booklet series of the papers transcribed from a known booklet (others show the Learn with Anil box)
-SERIES = {'ap-police-si': {'a2023s1': 'A', 'a2023s2': 'C'}, 'ap-police-constable': {'a2023pc': 'A'}, 'appsc-group-2': {'s2024': 'A', 'm2025p1': 'A', 'm2025p2': 'A'}, 'appsc-group-1': {'p2024a': 'A', 'p2024b': 'A'},
+SERIES = {'ap-police-si': {'a2023s1': 'A', 'a2023s2': 'C'}, 'ap-police-constable': {'a2023pc': 'A', 'a2019pc': 'C'}, 'appsc-group-2': {'s2024': 'A', 'm2025p1': 'A', 'm2025p2': 'A'}, 'appsc-group-1': {'p2024a': 'A', 'p2024b': 'A'},
           'appsc-eo': {'e2025a': 'A', 'e2025b': 'A'}, 'tnpsc-group-4': {'t24': 'A', 't22': 'A'},
           'karnataka-fda-sda': {'f11g': 'A1', 'f11k': 'A1', 's25g': 'B1', 's25k': 'A1', 'k22g': 'A1', 'k22k': 'A1', 'e26g': 'A1', 'e26k': 'A1', 'd21g': 'A1', 'd21k': 'A1', 'l23g': 'A1', 'l23k': 'A1'}, 'karnataka-gpstr': {'g22g': '1A'},
           'karnataka-police-si': {'kpc21': 'D', 'kpc20': 'A', 'kpc19': 'C', 'kpc17': 'B'},

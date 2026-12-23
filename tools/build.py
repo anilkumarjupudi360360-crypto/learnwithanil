@@ -4295,6 +4295,11 @@ AP_PC_PAPERS = [
        title='SLPRB AP Police Constable Preliminary Written Test 2023', notif='SCT PC (Civil) & PC (APSP) · booklet A', held='22 January 2023',
        key="SLPRB's final key", fmt='mcq', slug='ap-police-constable-prelims-2023-question-paper-with-answers',
        blurb='Preliminary Written Test (Intermediate standard): English, Arithmetic, Reasoning / Mental Ability and General Studies, 200 questions, 200 marks, 3 hours.'),
+  # 23 Dec 2026 (ChatGPT traffic): PWT of 6 Jan 2019 (2018 recruitment), set P2 booklet C, a candidate's scanned booklet + SLPRB's final key for set P2
+  dict(id='a2019pc', file='ap-pc-2019-prelims.txt', year=2019, stage='Preliminary Written Test', short='PC Prelims 2019',
+       title='SLPRB AP Police Constable Preliminary Written Test 2019 (2018 recruitment)', notif='SCT PC (Civil, AR, APSP), Warder & Firemen · set P2 · booklet C', held='6 January 2019',
+       key="SLPRB's final key", fmt='mcq', slug='ap-police-constable-prelims-2019-question-paper-with-answers',
+       blurb='Preliminary Written Test (Intermediate standard) of the 2018 recruitment: English, Arithmetic, Reasoning / Mental Ability and General Studies, 200 questions, 200 marks, 3 hours.'),
 ]
 AP_SUBJECTS = [s if s[0] != 'tg' else
                ('ap', 'Andhra Pradesh', 'andhra-pradesh', ['AP History & Culture', 'AP Geography & Economy', 'AP Schemes & Affairs']) for s in TS_SUBJECTS]
@@ -5141,13 +5146,17 @@ TET_SUBJECTS = [
 ]
 TET_SUBJ_TE = dict(cdp='శిశు వికాసం, పెడగాజీ', tel='భాష-I తెలుగు', eng='భాష-II ఇంగ్లీష్', mat='గణితం', evs='పరిసరాల విజ్ఞానం', sci='సైన్స్', soc='సాంఘిక శాస్త్రం')
 TET_KEY = "the School Education Department's answer key (master question paper)"
+TET_KEY_FINAL = "the final key of the Commissioner and Director of School Education, Telangana (master question paper)"
 _TET_COMMON = 'computer-based test, 150 questions, 150 marks (one mark each, no negative marking), 2 hours 30 minutes: Child Development & Pedagogy 30, Language I Telugu 30, Language II English 30, '
-def _tet(pid, file, paper, te_paper, day, shift, slugpaper, short, alt, blurb):
-    return dict(id=pid, file=file, year=2026, stage=f'January 2026 · {paper}', short=short, kwname=f'TG TET {paper} January 2026 ({day} Shift {shift})',
-                title=f'TG TET January 2026: {paper}, {day} 2026 (Shift {shift})', notif='TGTET January 2026 · CBT · Telugu medium', held=f'{day} 2026, Shift {shift}',
-                key=TET_KEY, fmt='mcq', mins=150, alt=alt,
-                slug=f'tg-tet-{slugpaper}-question-paper-with-answers-{day.split(" ")[0]}-{day.split(" ")[1].lower()}-2026-shift-{shift}',
-                te_paper=f'{te_paper} ({day.split(" ")[0]} జనవరి 2026, షిఫ్ట్ {shift})', blurb=blurb)
+_TET_MON_TE = {'January': 'జనవరి', 'June': 'జూన్', 'September': 'సెప్టెంబర్', 'November': 'నవంబర్'}
+def _tet(pid, file, paper, te_paper, day, shift, slugpaper, short, alt, blurb, session='January 2026', notif=None, key=None):
+    yr = session.split()[-1]                # session name, e.g. 'September 2026' or 'Special In-Service September 2026'
+    dd, dmon = day.split(' ')[0], day.split(' ')[1]
+    return dict(id=pid, file=file, year=int(yr), stage=f'{session} · {paper}', short=short, kwname=f'TG TET {paper} {session} ({day} Shift {shift})',
+                title=f'TG TET {session}: {paper}, {day} {yr} (Shift {shift})', notif=notif or f'TGTET {session} · CBT · Telugu medium',
+                held=f'{day} {yr}, Shift {shift}', key=key or TET_KEY, fmt='mcq', mins=150, alt=alt,
+                slug=f'tg-tet-{slugpaper}-question-paper-with-answers-{dd}-{dmon.lower()}-{yr}-shift-{shift}',
+                te_paper=f'{te_paper} ({dd} {_TET_MON_TE.get(dmon, dmon)} {yr}, షిఫ్ట్ {shift})', blurb=blurb)
 TET_PAPERS = [
   _tet('tet26p1', 'tg-tet-2026-jan-paper-1-8-jan-shift-1.txt', 'Paper I (Classes I–V)', 'పేపర్-I', '8 January', 1, 'paper-1', 'Paper I · Jan 2026',
        'Paper I for Classes I to V (SGT)', 'Paper I (Classes I–V): ' + _TET_COMMON + 'Mathematics 30 and Environmental Studies 30; Telugu medium, in English and Telugu as printed (the language sections in their own language).'),
@@ -5157,8 +5166,13 @@ TET_PAPERS = [
   _tet('tet26ss', 'tg-tet-2026-jan-paper-2-social-studies-5-jan-shift-1.txt', 'Paper II Social Studies (Classes VI–VIII)', 'పేపర్-II సాంఘిక శాస్త్రం', '5 January', 1,
        'paper-2-social-studies', 'Paper II Social · Jan 2026', 'Paper II for Classes VI to VIII: Social Studies teachers',
        'Paper II Social Studies (Classes VI–VIII): ' + _TET_COMMON + 'Social Studies 60; Telugu medium, in English and Telugu as printed (the language sections in their own language).'),
+  _tet('tet26n2ss', 'tg-tet-2026-nov-in-service-paper-2-social-studies-22-nov-shift-1.txt', 'Paper II Social Studies (Classes VI–VIII)', 'పేపర్-II సాంఘిక శాస్త్రం', '22 November', 1,
+       'in-service-paper-2-social-studies', 'In-Service Paper II Social · Nov 2026', 'Special TET for in-service teachers, Paper II for Classes VI to VIII: Social Studies',
+       'Special TET for In-Service Teachers (Paper II Social Studies, Classes VI–VIII): ' + _TET_COMMON + 'Social Studies 60; Telugu medium, in English and Telugu as printed (the language sections in their own language). '
+       'Question 138 was given full marks to all candidates and is left out; for Question 20 the final key accepts two options.',
+       session='Special TET for In-Service Teachers, November 2026', key=TET_KEY_FINAL),
 ]
-TET_LEFT = {}   # questions left out per paper (none so far)
+TET_LEFT = {'tet26n2ss': [138]}   # 22 Nov 2026 Social Q138: full marks to all in the final key
 def tet_have():
     return have_src('tg-tet', TET_PAPERS)
 
@@ -6276,13 +6290,14 @@ def exam_confs():
                 'Classes I–V (SGT), Paper II for Classes VI–VIII (School Assistants and Language Pandits). Questions of the January 2026 computer-based test, Telugu medium.'),
            aka_short='Telangana Teacher Eligibility Test (TS TET / TGTET), School Education Department',
            desc=lambda t: (f"TG TET (TS TET) previous question papers with answers from the School Education Department's master question papers: January 2026 Paper I, Paper II "
-                           f"Maths & Science and Paper II Social Studies, Telugu medium. {t:,} questions in English and Telugu with explanations, for TG TET January 2027. "
+                           f"Maths & Science and Paper II Social Studies, and the November 2026 in-service Special TET Paper II Social Studies, Telugu medium. {t:,} questions in English and Telugu with explanations, for TG TET January 2027. "
                            f"Practice quizzes, subject-wise bits and 150-minute timed mock tests with the ₹149 All-in-One Pass."),
-           eyebrow='TG TET · Telangana Teacher Eligibility Test · Paper I &amp; Paper II · January 2026',
+           eyebrow='TG TET · Telangana Teacher Eligibility Test · Paper I &amp; Paper II · January &amp; November 2026',
            foot="Questions are from the School Education Department's official master question papers; answers are the options it marked correct.",
            papers_note=("Answers come from the School Education Department, Telangana: in its master question papers of the TGTET January 2026 computer-based test (3–20 January 2026) "
                         "the correct option is ticked green, and that option is the answer here. Where two options are ticked, both are shown as correct. Every question is shown as "
-                        "printed in the Telugu-medium paper: the general sections in English and Telugu, Language I in Telugu and Language II in English.")),
+                        "printed in the Telugu-medium paper: the general sections in English and Telugu, Language I in Telugu and Language II in English. "
+                        "The November 2026 Special TET for In-Service Teachers paper uses the board's final key of 10 December 2026.")),
       dict(id='appsc-fro', dir='appsc-forest-range-officer', src='appsc-fro', key='ap-fro', name='APPSC Forest Range Officer (FRO)',
            short='APPSC FRO', seo='APPSC FRO', slugp='appsc-fro', papers=FRO_PAPERS, subjects=FRO_SUBJECTS, faq=FAQ_FRO,
            board='APPSC', l2=L2_TE, pb='/appsc-forest-range-officer/', keyname="APPSC's final key", keyshort="APPSC's final keys", bits=True,
@@ -6332,10 +6347,10 @@ def exam_confs():
            l2line='ఏపీ పోలీస్ కానిస్టేబుల్ ప్రిలిమినరీ పరీక్ష పాత ప్రశ్నాపత్రం (మునుపటి ప్రశ్నపత్రం) SLPRB ఫైనల్ కీ సమాధానాలతో — తెలుగు, ఇంగ్లీష్‌లో; అన్ని పరీక్షలకు ఒకే ₹149 ఆల్-ఇన్-వన్ పాస్.',
            aka='Also known as the Andhra Pradesh Police Constable (AP PC) exam: SCT PC (Civil), PC (AR), Firemen and Warders, conducted by the State Level Police Recruitment Board, Andhra Pradesh (SLPRB AP / APSLPRB).',
            aka_short='Andhra Pradesh Police Constable (SLPRB AP)',
-           desc=lambda t: (f"AP Police Constable (SLPRB AP / APSLPRB) previous question paper: the Preliminary Written Test of 22 January 2023 with answers from SLPRB's final key. "
+           desc=lambda t: (f"AP Police Constable (SLPRB AP / APSLPRB) previous question papers: the Preliminary Written Tests of 22 January 2023 and 6 January 2019 with answers from SLPRB's final keys. "
                            f"{t:,} questions on English, arithmetic, reasoning and general studies in English and Telugu with explanations; practice quizzes and timed mock tests with the ₹149 All-in-One Pass."),
-           eyebrow='SLPRB AP · SCT PC (Civil) &amp; APSP · Preliminary Written Test 2023',
-           papers_note=("Answers come from SLPRB AP's final key for booklet A of the Preliminary Written Test held on 22 January 2023; the question booklet is SLPRB's own copy. "
+           eyebrow='SLPRB AP · SCT PC (Civil) &amp; APSP · Preliminary Written Tests 2023 &amp; 2019',
+           papers_note=("Answers come from SLPRB AP's final keys: booklet A of the Preliminary Written Test held on 22 January 2023 (SLPRB's own copy of the booklet) and booklet C (set P2) of the test held on 6 January 2019 (a candidate's copy of the booklet; its pen marks are not the key). "
                         "The English-language questions are in English only; every other question is in English and Telugu, as printed in the booklet.")),
       dict(id='rpf-si', dir='rpf-si', src='rpf-si', key='rpf-si', name='RPF SI', short='RPF SI', seo='RPF SI',
            slugp='rpf-si', papers=RPF_SI_PAPERS, subjects=RPF_SUBJECTS, faq=FAQ_RPF('SI'), board='RRB', l2=L2_HI, pb='/rpf-si/',
@@ -8911,8 +8926,8 @@ def FAQ_AP(post):
            (f'This page has {total:,} questions from the SLPRB AP SI Preliminary Written Test held on 19 February 2023: Paper I, Arithmetic and Test of Reasoning / Mental Ability, '
             "and Paper II, General Studies, in English and Telugu as printed. Paper I's answers are from SLPRB's final key and Paper II's from its preliminary key, and every question has a short explanation. "
             if si else
-            f'This page has {total:,} questions from the SLPRB AP Police Constable Preliminary Written Test held on 22 January 2023 (booklet A), in English and Telugu as printed, '
-            "with answers from SLPRB's final key and a short explanation for every question. ")
+            f'This page has {total:,} questions from the SLPRB AP Police Constable Preliminary Written Tests held on 22 January 2023 (booklet A) and 6 January 2019 (booklet C), in English and Telugu as printed, '
+            "with answers from SLPRB's final keys and a short explanation for every question. ")
            + 'Practise each paper as a quiz or a timed mock test with one ₹149 All-in-One Pass for every exam.'),
           (f'How many posts are in the AP Police {"SI" if si else "Constable"} 2026 notification?',
            ('SLPRB AP notification Rc.No.81/SLPRB/Rect.1/2026 of 16 September 2026 has 378 posts: 253 SCT SI (Civil), 116 SCT RSI (AR) and 9 SI in the Special Protection Force; '
@@ -9181,7 +9196,7 @@ def FAQ_TET(total, npapers):
     return [
       ('Where can I get TG TET previous question papers with answers?',
        f'This page has {total:,} questions from {npapers} papers of the Telangana Teacher Eligibility Test (TG TET, also called TS TET), January 2026 session: Paper I (Classes I–V), '
-       'Paper II Mathematics & Science and Paper II Social Studies (Classes VI–VIII), Telugu medium. Every question is shown as printed in the computer-based test, in English and '
+       'Paper II Mathematics & Science and Paper II Social Studies (Classes VI–VIII), plus the November 2026 Special TET for in-service teachers (Paper II Social Studies), Telugu medium. Every question is shown as printed in the computer-based test, in English and '
        'Telugu, with the answer marked in the School Education Department\'s own master question paper and an explanation in English and Telugu.'),
       ('Are the answers official?',
        'Yes. The answers are the options the School Education Department, Telangana, marked correct (green tick) in its master question papers of the January 2026 computer-based '
@@ -13152,7 +13167,7 @@ MOCK_PACKS = {
                                  'Polity 10, Economy 5, Science & Computers 15 and Current Affairs 10: 100 questions in 2 hours, with no negative marking, as '
                                  'in the real Paper I. Current affairs cover December 2025 onwards.',
                                  'Every question and explanation is in Hindi and English. Your score, accuracy and topic-wise analysis come after each mock.'],
-                          mocks=[dict(id=f'bk-mpmk-{i}', name=f'Mock {i}', qn=100, mins=120, live=(i <= 7),   # Mock 1 on 5 Dec 2026; Mocks 2-3 on 8 Dec 2026
+                          mocks=[dict(id=f'bk-mpmk-{i}', name=f'Mock {i}', qn=100, mins=120, live=(i <= 10),   # Mocks 8-10 on 23 Dec 2026; Mock 1 on 5 Dec 2026; Mocks 2-3 on 8 Dec 2026
                                       parts=[('mpg', 'Madhya Pradesh GK', ['mpg']), ('gs', 'General Studies', ['his', 'geo', 'pol', 'eco']),
                                              ('sci', 'Science & Computers', ['sci']), ('cur', 'Current Affairs', ['cur'])]) for i in range(1, 11)]),
   # Anil, 9 Dec 2026: "start with CTET ... start test series for it and add 1st test" (CTET 12-13 Dec 2026). Paper I mocks; new questions, each built on a
@@ -13275,11 +13290,47 @@ MOCK_PACKS = {
                                  'current events) and Aptitude & Mental Ability 25: 200 questions, 300 marks, 3 hours, no negative marking. Current events '
                                  'cover December 2025 onwards.',
                                  'Part A is in Tamil; Part B is in Tamil and English. Your score, accuracy and topic-wise analysis come after each mock.'],
-                          mocks=[dict(id=f'bk-tn4mk-{i}', name=f'Mock {i}', qn=200, mins=180, live=(i <= 2),   # Mocks 1-2 on 14 Dec 2026
+                          mocks=[dict(id=f'bk-tn4mk-{i}', name=f'Mock {i}', qn=200, mins=180, live=(i <= 5),   # Mocks 1-2 on 14 Dec 2026, Mocks 3-5 on 23 Dec 2026
                                       parts=[('tam', 'General Tamil (Part A)', ['tam']),
                                              ('tn', 'Tamil Nadu: History, Culture & Development', ['tnh', 'tnd']),
                                              ('gs', 'National Movement, Polity, History, Geography & Economy', ['inm', 'pol', 'ih', 'geo', 'eco']),
                                              ('sci', 'Science & Current Events', ['sci', 'cur']), ('apt', 'Aptitude & Mental Ability', ['apt'])]) for i in range(1, 6)]),
+  # Anil, 23 Dec 2026: "ok go ahead" (fill the January exam pages). CG Vyapam Group 2 (exam 10 Jan 2027): Bhoramdeo Group 2 series in CGSSB's
+  # 2026 pattern (100 questions, 2 hours). New questions by writer agents, each built on a Vyapam PYQ, checked by separate blind-checker agents.
+  # Private source /home/claude/mocksrc (container only); sealed files src/cg-vyapam-group-2-mocks/; ids "bk-" (All-in-One Pass).
+  'cg-vyapam-group-2': dict(id='bk-cgvmk', name='Bhoramdeo Group 2', price=149, src='cg-vyapam-group-2-mocks', dir='cg-vyapam-group-2', langs='Hindi &amp; English',
+                          title='Bhoramdeo Group 2 – CG Vyapam (CGSSB) Group 2 2026 Mock Test Series (Hindi & English)',
+                          summary='Full-length CG Vyapam Group 2 mock tests in the 2026 pattern, 100 questions in 2 hours, in Hindi and English, with an '
+                                  'explanation for every answer. Every section can also be taken on its own as a sectional test.',
+                          about=['New questions written by Learn with Anil for this series, each built on a question Vyapam asked in its VDAG 2021, AGDO 2021 '
+                                 'or Stenographer 2021 papers (the explanation names that previous question): the same topic and style, with a different fact. '
+                                 'Those three papers are on the previous-papers page, in the same pass.',
+                                 'Each mock follows CGSSB\'s 2026 pattern: Computer 20, General Studies 20, Chhattisgarh GK 20, Mental Ability 10, Maths 10, '
+                                 'General Hindi 10 and General English 10: 100 questions, 100 marks, 2 hours. In the real exam a quarter mark is cut for each '
+                                 'wrong answer. Current affairs cover December 2025 onwards.',
+                                 'Questions are in Hindi and English (General Hindi in Hindi and General English in English, as Vyapam prints them). Your score, '
+                                 'accuracy and topic-wise analysis come after each mock.'],
+                          mocks=[dict(id=f'bk-cgvmk-{i}', name=f'Mock {i}', qn=100, mins=120, live=(i <= 3),
+                                      parts=[('comp', 'Computer', ['comp']), ('gs', 'General Studies', ['gs']), ('cgk', 'Chhattisgarh GK', ['cgk']),
+                                             ('apt', 'Mental Ability & Maths', ['ment', 'math']), ('hin', 'General Hindi', ['hin']),
+                                             ('eng', 'General English', ['eng'])]) for i in range(1, 4)]),
+  # Anil, 23 Dec 2026: UPSC ESE Prelims 2027 (31 Jan 2027): Setu ESE series, Paper I only (GS & Engineering Aptitude), same writer + blind-checker
+  # scheme; private source /home/claude/mocksrc; sealed files src/upsc-ese-mocks/; ids "bk-" (All-in-One Pass).
+  'upsc-ese': dict(id='bk-esemk', name='Setu ESE Paper I', price=149, src='upsc-ese-mocks', dir='upsc-ese', langs='English &amp; Hindi',
+                          title='Setu ESE Paper I – UPSC ESE Prelims 2027 Mock Test Series, General Studies & Engineering Aptitude (English & Hindi)',
+                          summary='Full-length UPSC ESE Prelims Paper I mock tests, 100 questions in 2 hours, General Studies and Engineering Aptitude in '
+                                  'English and Hindi, with an explanation for every answer. Every section can also be taken on its own as a sectional test.',
+                          about=['New questions written by Learn with Anil for this series, each built on a question UPSC asked in ESE Prelims Paper I '
+                                 '2022 to 2026 (the explanation names that previous question): the same topic and style, with different facts or numbers. '
+                                 'Those five papers are on the previous-papers page, in the same pass.',
+                                 'Each mock follows the weightage of UPSC\'s own papers: current issues, engineering aptitude, engineering mathematics, '
+                                 'ICT, ethics, environment, design and drawing, quality, project management and materials: 100 questions, 200 marks, 2 hours. '
+                                 'In the real exam a third of the marks for a question is cut for each wrong answer. Current issues cover December 2025 onwards.',
+                                 'Every question and explanation is in English and Hindi. Your score, accuracy and topic-wise analysis come after each mock.'],
+                          mocks=[dict(id=f'bk-esemk-{i}', name=f'Mock {i}', qn=100, mins=120, live=(i <= 2),
+                                      parts=[('cur', 'Current Issues & Environment', ['cur', 'env']), ('apt', 'Engineering Aptitude & Maths', ['apt', 'mat']),
+                                             ('ict', 'ICT', ['ict']), ('eth', 'Ethics', ['eth']),
+                                             ('eng', 'Design, Quality, Project Management & Materials', ['des', 'qua', 'pm', 'ms'])]) for i in range(1, 3)]),
   'rajasthan-cet': dict(id='bk-rjmk', name='Marudhara CET', price=149, src='rajasthan-cet-mocks', dir='rajasthan-cet', langs='Hindi &amp; English',
                           title='Marudhara CET – Rajasthan CET Graduation Level 2026 Mock Test Series (Hindi & English)',
                           summary='10 full-length Rajasthan CET (Graduation Level) mock tests, 150 questions in 3 hours, in Hindi and English, with an '
@@ -13310,7 +13361,7 @@ MOCK_PACKS = {
                                  'Every question and explanation is in Hindi and English. In the real exam a third of a mark is cut for each wrong answer, '
                                  'and since 2026 BPSC asks you to mark option E ("Not Attempted") for a question you skip: a question left fully blank '
                                  'also loses a third of a mark. Your score, accuracy and topic-wise analysis come after each mock.'],
-                          mocks=[dict(id=f'bk-bpmk-{i}', name=f'Mock {i}', qn=150, mins=120, live=(i <= 4),   # Mock 1 on 9 Dec 2026, Mocks 2-4 on 15 Dec 2026
+                          mocks=[dict(id=f'bk-bpmk-{i}', name=f'Mock {i}', qn=150, mins=120, live=(i <= 10),   # Mock 1 on 9 Dec 2026, Mocks 2-4 on 15 Dec 2026, Mocks 5-10 on 23 Dec 2026
                                       parts=[('bih', 'Bihar GK', ['bih']), ('gs', 'General Studies', ['his', 'geo', 'pol', 'eco']),
                                              ('sci', 'Science & Computers', ['sci']), ('cur', 'Current Affairs', ['cur']), ('apt', 'Mental Ability', ['apt'])]) for i in range(1, 11)]),
   # Anil, 28 Nov 2026 (00:10 IST): "Karnataka GPSTR...add next 2 tests for it....TGPSC HMWSSB Manager..add 2 test." First mocks for both exams.
