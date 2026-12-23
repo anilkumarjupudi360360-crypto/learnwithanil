@@ -2458,6 +2458,33 @@ NEW['ap-eapcet-2026.html'] = dict(   # Anil, 23 Dec 2026 (AP EAPCET added); fact
     ])
 ASOF_PAGE['ap-eapcet-2026.html'] = '23 December 2026'
 
+NEW['rpsc-ras-prelims-2026.html'] = dict(   # Anil, 23 Dec 2026 (RPSC RAS added); facts from RPSC's question paper and final key on rpsc.rajasthan.gov.in
+    exam='rpsc-ras', board='RPSC', site='rpsc.rajasthan.gov.in', crumb='RPSC RAS Prelims 2026', faq_asof='23 December 2026',
+    title='RPSC RAS Prelims 2026 – Exam Date, Pattern, Question Paper & Final Answer Key | Learn with Anil',
+    desc='RPSC RAS Prelims 2026 (Raj. State and Sub. Services Combined Competitive Pre Exam): held on 6 December 2026, final answer key published on '
+         '22 December 2026, exam pattern, and the question paper with answers to practise.',
+    h1='RPSC RAS Prelims 2026: exam, pattern and final key',
+    lede='RPSC held the RAS Prelims 2026 on 6 December 2026 and published its final answer key on 22 December 2026, with question 53 deleted. Below: '
+         'the exam pattern and the paper on Learn with Anil.',
+    pdf='https://rpsc.rajasthan.gov.in/Static/AnswerKeys/FEE41C1F-E870-453E-8E71-1CDC58C6DE14.pdf', pdfname='RPSC final answer key, RAS Pre 2026 (G.K. & G.S.)',
+    sections=[
+      ('RAS Prelims 2026 at a glance', 'table', [
+        ('Exam date', '6 December 2026'),
+        ('Final answer key', 'Published 22 December 2026 (question 53 deleted)'),
+        ('Paper', 'General Knowledge & General Science, Paper Code 29'),
+      ]),
+      ('Exam pattern', 'list', [
+        '150 objective questions for 200 marks in 3 hours.',
+        'One-third of the marks of a question is cut for a wrong answer.',
+        'Printed in English and Hindi; a fifth bubble, "Question not attempted", must be filled for a question left blank.']),
+    ],
+    faqs=[
+      ('When was RAS Prelims 2026 held?', 'On 6 December 2026. RPSC published the final answer key on 22 December 2026.'),
+      ('Is there negative marking in RAS Prelims?', 'Yes. One-third of the marks of a question is cut for a wrong answer.'),
+      ('Where can I practise the RAS Prelims 2026 paper?', 'On Learn with Anil: the full paper in English and Hindi with RPSC\'s final answers, explanations and a timed mock test.'),
+    ])
+ASOF_PAGE['rpsc-ras-prelims-2026.html'] = '23 December 2026'
+
 NEW['ap-high-court-notification-2026.html'] = dict(   # Anil, 22 Dec 2026 (new exam AP High Court); facts from the High Court's Notification No.01/2026/Estt., dated 20.03.2026, and its notices of 19 May, 28 May and 19 Dec 2026 on aphc.gov.in, read on 22 Dec 2026
     exam='ap-high-court', board='High Court of A.P.', site='aphc.gov.in', crumb='AP High Court Notification 2026', faq_asof='22 December 2026',
     title='AP High Court Notification 2026: 300 Posts (Assistant, Examiner, Typist, Copyist, DEO, Section Officer), Exam Pattern, Final Key & Papers | Learn with Anil',

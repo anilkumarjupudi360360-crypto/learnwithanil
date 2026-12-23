@@ -62,6 +62,7 @@ EXAM_HOME_TITLES = {
     'osssc-lab-technician': 'OSSSC Lab Technician Previous Year Question Paper with Answers',
     'rajasthan-cet': 'Rajasthan CET Previous Year Question Papers with Answers',
     'rajasthan-rssb': 'Rajasthan Patwari, LDC, VDO & 4th Grade Previous Year Papers with Answers',
+    'rpsc-ras': 'RPSC RAS Prelims 2026 Question Paper with Answers',
     'rpf-constable': 'RPF Constable Previous Year Question Papers with Answers',
     'rpf-si': 'RPF SI Previous Year Question Papers with Answers',
     'rrb-group-d': 'RRB Group D Previous Year Question Papers with Answers',
