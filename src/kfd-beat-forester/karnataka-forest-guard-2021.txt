@@ -1,0 +1,1071 @@
+# Karnataka Forest Department, Forest Guard (Aranya Rakshak) recruitment, written exam held 5 December 2021, question booklet FG-21, series B (printed in Kannada only; English translation by Learn with Anil).
+# Source: the Kannada question booklet; answers: the department's key answers for FG-21 Set-B. Explanations by Learn with Anil.
+
+Q 1 | mat | Arithmetic
+If each side of a square is increased by 25%, what is the percentage change in its area?
+(1) 56.25
+(2) 65.25
+(3) 65
+(4) 56
+= 1
+~ Area depends on side × side, so a 25% rise in each side multiplies the area by 1.25 × 1.25 = 1.5625, an increase of 56.25%. Shortcut for two successive changes of a% and b%: a + b + ab/100 = 25 + 25 + 6.25 = 56.25%.
+
+Q 2 | mat | Arithmetic
+Fresh fruits contain 68% water and dry fruits contain 20% water. How much dry fruit can be obtained from 100 kg of fresh fruits?
+(1) 20 kg
+(2) 30 kg
+(3) 40 kg
+(4) 50 kg
+= 3
+~ Only the water dries off; the solid pulp stays the same. 100 kg of fresh fruit has 32 kg of pulp. In dry fruit that pulp is 80% of the weight, so the dry fruit weighs 32 ÷ 0.8 = 40 kg.
+
+Q 3 | mat | Reasoning
+Read the statements below and the conclusions that follow. Assuming the statements to be true even if they seem at variance with commonly known facts, identify the conclusions that logically follow from the statements.
+Statements: All artists are eccentric. Some artists are drug addicts. Frustrated people are prone to become drug addicts.
+Conclusions:
+I. Eccentric people are generally frustrated.
+II. All frustrated people are drug addicts.
+III. Artists are frustrated.
+IV. Some drug addicts are eccentric.
+(1) None follows
+(2) Only I and II follow
+(3) Only III and IV follow
+(4) Only IV follows
+= 4
+~ Some artists are drug addicts, and every artist is eccentric, so those addicts are eccentric: IV follows. "Prone to" is only a likelihood, so II (all frustrated people become addicts) does not follow, and nothing links eccentric people or artists to frustration, so I and III do not follow.
+
+Q 4 | mat | Geometry, Mensuration & Trigonometry
+How many parallelograms are formed when a set of four parallel lines is intersected by another set of four parallel lines?
+(1) 18
+(2) 24
+(3) 32
+(4) 36
+= 4
+~ The Kannada booklet says "parallel lines" at the end, but the question means parallelograms. Each parallelogram needs 2 lines from each set: 4C2 × 4C2 = 6 × 6 = 36.
+
+Q 5 | mat | Arithmetic
+A man suffers a loss of 15% when he sells an article for ₹1,360. Had he sold it for ₹x, he would have made a profit of 15%. Which of the following is correct?
+(1) 1,700 < x < 1,750
+(2) 1,750 < x < 1,800
+(3) 1,800 < x < 1,850
+(4) 1,850 < x < 1,900
+= 3
+~ ₹1,360 is 85% of the cost price, so the cost is 1,360 ÷ 0.85 = ₹1,600. A 15% profit means selling at 1,600 × 1.15 = ₹1,840, which lies between 1,800 and 1,850.
+
+Q 6 | mat | Geometry, Mensuration & Trigonometry
+Levelling a rectangular field at ₹50 per square metre costs ₹30,000. If its length and breadth are in the ratio 3 : 2, what is the cost of fencing it at ₹25 per metre?
+(1) ₹2,500
+(2) ₹5,000
+(3) ₹10,000
+(4) ₹15,000
+= 1
+~ Area = 30,000 ÷ 50 = 600 square units. With sides 3k and 2k, 6k² = 600, so k = 10: the field is 30 × 20 and its perimeter is 100. Fencing costs 100 × 25 = ₹2,500. (The Kannada text says "square feet" for the levelling rate and "metre" for the fencing; the key treats both as the same unit.)
+
+Q 7 | mat | Algebra
+If x − 1/x = 5, then x² + 1/x² = ?
+(1) 25
+(2) 27
+(3) 30
+(4) 32
+= 2
+~ Square both sides: (x − 1/x)² = x² − 2 + 1/x² = 25, so x² + 1/x² = 25 + 2 = 27.
+
+Q 8 | mat | Number System
+A booklet has its pages numbered in the usual way, starting from 1. One leaf is torn out, and the page numbers that remain add up to 195. Which page numbers were on the torn leaf?
+(1) 5, 6
+(2) 7, 8
+(3) 9, 10
+(4) 11, 12
+= 2
+~ The sum 1 + 2 + … + n must be just above 195: for n = 20 it is 20 × 21 ÷ 2 = 210. The missing pages add up to 210 − 195 = 15, and a leaf carries two consecutive pages, so they are 7 and 8.
+
+Q 9 | mat | Reasoning
+The profit earned by company "X" in 1991 was more than that in 1993 but less than that in 1994. Its profit in 1994 was less than that in 1992 but more than that in 1995. In which of these years did company "X" earn the highest profit?
+(1) 1995
+(2) 1994
+(3) 1993
+(4) 1992
+= 4
+~ From the first sentence, 1993 < 1991 < 1994. From the second, 1995 < 1994 < 1992. So 1992 is above 1994, which is above every other year: 1992 had the highest profit.
+
+Q 10 | mat | Number System
+What is the remainder when 7⁸⁴ is divided by 342?
+(1) 0
+(2) 1
+(3) 49
+(4) 341
+= 2
+~ 7³ = 343 = 342 + 1, so 7³ leaves remainder 1. Since 84 = 3 × 28, 7⁸⁴ = (7³)²⁸ also leaves remainder 1.
+
+Q 11 | mat | Geometry, Mensuration & Trigonometry
+What is the length of the tangent drawn to a circle of radius 6 cm from a point 8 cm from its centre?
+(1) √5 cm
+(2) 2√5 cm
+(3) 5 cm
+(4) 2√7 cm
+= 4
+~ The radius meets the tangent at a right angle, so tangent² = 8² − 6² = 64 − 36 = 28, and the tangent is √28 = 2√7 cm.
+
+Q 12 | mat | Reasoning
+Johnson left for office in his car. He drove 15 km north, then 10 km west. He then turned south and drove 5 km, then turned east and drove 8 km. Finally he turned right and drove 10 km. How far is he from his starting point, and in which direction?
+(1) 2 km, West
+(2) 5 km, East
+(3) 3 km, North
+(4) 6 km, South
+= 1
+~ North–south: 15 north, 5 south and then, turning right from east, 10 south, so 15 − 5 − 10 = 0. East–west: 10 west and 8 east leave him 2 km west. He is 2 km west of the start.
+
+Q 13 | mat | Reasoning
+Three brothers live in a flat in Chennai. Ravi leaves home at 8.00 am and returns at 6.00 pm. Kumar leaves at 10.00 am and returns at 11.00 pm, and Gautam leaves at 7.00 pm and returns at 6.00 am. During which time can all three brothers meet at home?
+(1) 6.00 pm to 7.00 pm
+(2) 11.00 pm to 1.00 am
+(3) 6.00 am to 8.00 am
+(4) 8.00 am to 10.00 pm
+= 3
+~ Ravi is out 8 am–6 pm, Kumar 10 am–11 pm and Gautam 7 pm–6 am. From 6 pm to 7 pm Kumar is out, and around midnight Gautam is out. Only between 6 am (Gautam back) and 8 am (Ravi leaves) are all three at home.
+
+Q 14 | mat | Reasoning
+'R + Q' means R is the father of Q, 'R × Q' means R is the brother of Q, and 'R − Q' means R is the sister of Q. Which of the following shows that N is the aunt of P?
+(1) N × P − N
+(2) N − M + P
+(3) N − M × P
+(4) N × M − P
+= 2
+~ N − M + P means N is M's sister and M is P's father, so N is P's father's sister: P's aunt. In option 3, N − M × P makes N the sister of M, who is P's brother, so N is P's sister; in option 4 N is a brother.
+
+Q 15 | mat | Arithmetic
+A man buys a car and sells it for ₹3,00,000. If he suffers a loss of 20% in doing so, for how much had he bought the car?
+(1) ₹3,60,000
+(2) ₹3,65,000
+(3) ₹3,70,000
+(4) ₹3,75,000
+= 4
+~ A 20% loss means the selling price is 80% of the cost. Cost = 3,00,000 ÷ 0.8 = ₹3,75,000.
+
+Q 16 | mat | Arithmetic
+Excluding stoppages, the speed of a car is 48 km per hour; including stoppages, it is 40 km per hour. For how many minutes per hour does the car stop?
+(1) 5 minutes
+(2) 6 minutes
+(3) 10 minutes
+(4) 8 minutes
+= 3
+~ In each hour the car covers 8 km less (48 − 40) because of stops. At 48 km/h, 8 km takes 8/48 of an hour = 10 minutes.
+
+Q 17 | mat | Geometry, Mensuration & Trigonometry
+If the height of a right circular cone is increased by 200% and the radius of its base is reduced by 50%, its volume
+(1) remains the same
+(2) decreases by 25%
+(3) increases by 50%
+(4) increases by 25%
+= 2
+~ Volume = ⅓πr²h. Raising h by 200% makes it 3h; halving r makes r² one quarter. The new volume is 3 × ¼ = ¾ of the old one, a decrease of 25%.
+
+Q 18 | mat | Algebra
+If x is 25 or more and y is 40 or less, which of the following is always true?
+(1) x is greater than y
+(2) (y − x) is 15 or less
+(3) (y − x) is greater than 15
+(4) (x − y) is 65 or more
+= 2
+~ y − x is largest when y is largest (40) and x smallest (25), giving 15. So y − x can never exceed 15. The other statements fail for values such as x = 25, y = 40.
+
+Q 19 | mat | Number System
+In the series 134, 132, 129, 124, 117, 106, 93, X, what is 'X'?
+(1) 74
+(2) 75
+(3) 76
+(4) 77
+= 3
+~ The differences are 2, 3, 5, 7, 11, 13: consecutive prime numbers. The next prime is 17, so X = 93 − 17 = 76.
+
+Q 20 | mat | Arithmetic
+The average mark of 30 students in a subject is 70. The 10 students with the highest marks average 80 and the 10 with the lowest marks average 60. What is the average of the remaining 10 students?
+(1) 70
+(2) 65
+(3) 60
+(4) 50
+= 1
+~ Total = 30 × 70 = 2,100. Top ten = 800 and bottom ten = 600, leaving 2,100 − 1,400 = 700 for the middle ten: an average of 70.
+
+Q 21 | mat | Algebra
+What is the value of (23 × 23 + 17 × 17 + 2 × 23 × 17) / (23 × 23 − 17 × 17)?
+(1) 40/3
+(2) 17/23
+(3) 23/17
+(4) 20/3
+= 4
+~ The top is (23 + 17)² and the bottom is (23 + 17)(23 − 17). Cancelling one (23 + 17) leaves 40/6 = 20/3.
+
+Q 22 | mat | Arithmetic
+A and B can finish a piece of work in 15 and 18 days respectively. A works for 10 days and B finishes the rest. How many days does B need to finish the remaining work?
+(1) 5 days
+(2) 6 days
+(3) 15 days
+(4) 16 days
+= 2
+~ In 10 days A does 10/15 = 2/3 of the work. The remaining 1/3 takes B 18 × 1/3 = 6 days.
+
+Q 23 | mat | Arithmetic
+(25% of 75)% of 80 = ?
+(1) 15
+(2) 20
+(3) 60
+(4) 80
+= 1
+~ 25% of 75 = 18.75, and 18.75% of 80 = 0.1875 × 80 = 15.
+
+Q 24 | mat | Geometry, Mensuration & Trigonometry
+Each option below gives the measures of three angles. Which of them can be the angles of a triangle?
+(1) 59°, 72°, 61°
+(2) 45°, 61°, 73°
+(3) 30°, 125°, 20°
+(4) 63°, 37°, 80°
+= 4
+~ The angles of a triangle add up to 180°. The sums are 192°, 179°, 175° and 180°; only 63° + 37° + 80° = 180°.
+
+Q 25 | mat | Arithmetic
+Two vessels A and B contain milk and water in the ratios 7 : 1 and 9 : 7 respectively. In what ratio should the mixtures from the two vessels be taken to get a mixture of milk and water in the ratio 2 : 1?
+(1) 1 : 1
+(2) 1 : 2
+(3) 2 : 1
+(4) 3 : 1
+= 2
+~ Milk is 7/8 in A, 9/16 in B and must be 2/3 in the mix. By alligation, A : B = (2/3 − 9/16) : (7/8 − 2/3) = 5/48 : 5/24 = 1 : 2.
+
+Q 26 | mat | Geometry, Mensuration & Trigonometry
+What is the angle of elevation of the sun when the length of a pole's shadow is √3 times the length of the pole?
+(1) 30°
+(2) 15°
+(3) 45°
+(4) 75°
+= 1
+~ tan θ = height ÷ shadow = 1/√3, so θ = 30°.
+
+Q 27 | mat | Reasoning
+Of 130 students who sat an examination, 52 failed in Kannada, 72 failed in Mathematics and 34 failed in both. How many students passed?
+(1) 40
+(2) 50
+(3) 55
+(4) 60
+= 1
+~ Students who failed in at least one subject = 52 + 72 − 34 = 90. Those who passed both = 130 − 90 = 40.
+
+Q 28 | mat | Reasoning
+Choose the pair that is like the pair of numbers 180 : 90.
+(1) 64 : 37
+(2) 40 : 20
+(3) 23 : 10
+(4) 137 : 112
+= 2
+~ 180 is twice 90. Among the options only 40 : 20 has the first number exactly twice the second.
+
+Q 29 | mat | Arithmetic
+An aircraft due to fly 600 km had to slow down because of bad weather. Its average speed was cut by 200 km per hour and the flight took 30 minutes longer. What is the duration of the flight?
+(1) 1 hour
+(2) 2 hours
+(3) 3 hours
+(4) 4 hours
+= 1
+~ If the usual speed is s, then 600/(s − 200) − 600/s = 1/2. Trying s = 600: 600/400 − 600/600 = 1.5 − 1 = 0.5. So the scheduled flight time is 600/600 = 1 hour (the slowed flight took 1½ hours). The key takes the scheduled duration, 1 hour.
+
+Q 30 | mat | Probability & Statistics
+A problem is given to three students whose chances of solving it are 1/2, 1/3 and 1/4 respectively. What is the probability that the problem is solved?
+(1) 1/4
+(2) 1/2
+(3) 3/4
+(4) 7/12
+= 3
+~ The problem stays unsolved only if all three fail: (1/2)(2/3)(3/4) = 1/4. So the chance it is solved is 1 − 1/4 = 3/4.
+
+Q 31 | mat | Number System
+Which of the following is the largest number?
+(1) (1/2)⁻⁶
+(2) (1/4)⁻³
+(3) (1/3)⁻⁴
+(4) (1/6)⁻²
+= 3
+~ A negative power flips the fraction: 2⁶ = 64, 4³ = 64, 3⁴ = 81 and 6² = 36. The largest is (1/3)⁻⁴ = 81.
+
+Q 32 | mat | Arithmetic
+One person completes 20% of a piece of work in 8 days, and another person, y, completes 25% of the same work in 6 days. If they work together, how many days will they take to complete 40% of the work?
+(1) 6
+(2) 8
+(3) 10
+(4) 12
+= 1
+~ The first person would take 40 days for the whole work and y would take 24 days. Together they do 1/40 + 1/24 = 1/15 of the work a day, so 40% (2/5) takes (2/5) × 15 = 6 days.
+
+Q 33 | mat | Number System
+How many zeros are there at the end of the product 1 × 5 × 10 × 15 × 20 × 25 × 30 × 35 × 40 × 45 × 50 × 55 × 60?
+(1) 10
+(2) 12
+(3) 14
+(4) 15
+= 1
+~ Each trailing zero needs one 2 and one 5. The product is 5¹² × (1 × 2 × … × 12) = 5¹² × 12!. It has plenty of 5s (14), but 12! has only 6 + 3 + 1 = 10 twos, so there are 10 zeros.
+
+Q 34 | mat | Geometry, Mensuration & Trigonometry
+From a point P on the ground, the angle of elevation of the top of a 10 m tall building is 30°, and that of a helicopter hovering some height above the same building is 60°. How high is the helicopter above the ground?
+(1) 10/√3 m
+(2) 10√3 m
+(3) 20/√3 m
+(4) 30 m
+= 4
+~ P is at distance d from the building, with tan 30° = 10/d, so d = 10√3 m. The helicopter is directly above the building, so its height = d × tan 60° = 10√3 × √3 = 30 m.
+
+Q 35 | mat | Geometry, Mensuration & Trigonometry
+What is the value of tan 4° · tan 43° · tan 47° · tan 86°?
+(1) 0
+(2) 1
+(3) √3
+(4) 1/√3
+= 2
+~ tan(90° − θ) = cot θ = 1/tan θ. So tan 4° × tan 86° = 1 and tan 43° × tan 47° = 1, and the product is 1.
+
+Q 36 | mat | Algebra
+Consider the system of linear equations x₁ + 2x₂ + x₃ = 3, 2x₁ + 3x₂ + x₃ = 3, 3x₁ + 5x₂ + 2x₃ = 1. This system has
+(1) infinitely many solutions
+(2) no solution
+(3) a unique solution
+(4) exactly three solutions
+= 2
+~ Adding the first two equations gives 3x₁ + 5x₂ + 2x₃ = 6, but the third says the same expression equals 1. The equations contradict each other, so there is no solution.
+
+Q 37 | mat | Probability & Statistics
+A bag has 15 red and 20 black balls, each marked 1, 2 or 3. 20% of the red balls are marked 1 and 40% are marked 3. 45% of the black balls are marked 2 and 30% are marked 3. A boy draws a ball at random. He wins if it is red and marked 3, or black and marked 1 or 2. What is his chance of winning?
+(1) 1/2
+(2) 5/7
+(3) 5/9
+(4) 4/7
+= 4
+~ Red balls marked 3: 40% of 15 = 6. Black balls marked 3: 30% of 20 = 6, so 14 black balls are marked 1 or 2. Winning balls = 6 + 14 = 20 out of 35, a chance of 4/7.
+
+Q 38 | mat | Geometry, Mensuration & Trigonometry
+A circle and a square have the same perimeter. Then
+(1) their areas are equal
+(2) the area of the square is greater
+(3) the area of the circle is greater
+(4) none of the above
+= 3
+~ For perimeter P, the square's area is P²/16 and the circle's is P²/(4π) ≈ P²/12.57. The circle's area is larger; of all shapes with a given perimeter, the circle encloses the most area.
+
+Q 39 | mat | Number System
+The p/q form of 0.0875 is
+(1) 7/(2⁴ × 5)
+(2) 7/(2 × 5⁴)
+(3) 7/(2⁴ × 5⁴)
+(4) (5³ × 7)/(2³ × 5⁴)
+= 1
+~ 0.0875 = 875/10,000 = 7/80, and 80 = 2⁴ × 5.
+
+Q 40 | mat | Geometry, Mensuration & Trigonometry
+If the corresponding sides of two similar triangles are in the ratio 4 : 9, the ratio of their areas is
+(1) 2 : 3
+(2) 4 : 9
+(3) 81 : 16
+(4) 16 : 81
+= 4
+~ The areas of similar triangles are in the ratio of the squares of their sides: 4² : 9² = 16 : 81.
+
+Q 41 | eco | Money, Banking & Budget
+What does a rise in the 'SENSEX' mean?
+(1) A rise in the share prices of all companies listed on the National Stock Exchange
+(2) A rise in the share prices of a group of companies listed on the National Stock Exchange
+(3) An overall rise in the share prices of a group of companies listed on the Bombay Stock Exchange
+(4) A rise in the share prices of a group of companies, along with all companies, listed on the Bombay Stock Exchange
+= 3
+~ The SENSEX (Sensitive Index) of the Bombay Stock Exchange tracks 30 large, actively traded companies listed on the BSE. A rise in it means the share prices of that group have gone up overall. The NSE's index is the Nifty 50.
+
+Q 42 | env | Pollution & Climate Change
+Which of the following statements about 'black carbon' is not correct?
+(1) It forms from the incomplete combustion of fossil fuels, biofuel and biomass.
+(2) Black carbon is a gaseous form of carbon.
+(3) Diesel exhaust and biomass burning are some of the sources of black carbon.
+(4) It speeds up the melting of the cryosphere.
+= 2
+~ Black carbon is soot: fine solid particles, not a gas. It comes from incomplete burning of fossil fuels, biofuel and biomass (diesel engines, crop and wood burning), and when it settles on snow and ice it absorbs sunlight and speeds up melting.
+
+Q 43 | sci | Physics
+Household electric wiring is basically a
+(1) series connection
+(2) parallel connection
+(3) combination of series and parallel connections
+(4) series connection inside each room and parallel connection elsewhere
+= 2
+~ Appliances at home are connected in parallel, so each gets the full mains voltage and can be switched on or off without affecting the others. In series, one fused bulb would cut off everything.
+
+Q 44 | sci | Physics
+The working principle of a washing machine is
+(1) centrifugation
+(2) dialysis
+(3) reverse osmosis
+(4) diffusion
+= 1
+~ A washing machine's drum spins fast; the centrifugal effect throws water (and loosened dirt) outward through the holes in the drum. This is centrifugation, also used to separate cream from milk.
+
+Q 45 | sci | Physics
+Which of the following is not caused by capillarity?
+(1) Absorption of ink
+(2) Rise of underground water
+(3) Spreading of a drop of water on cotton cloth
+(4) Rise of water from the roots of a plant to its leaves
+= 2
+~ The official key gives the rise of underground water. Blotting paper soaking up ink, water spreading through cotton fibres and water climbing the narrow vessels of a plant are the standard textbook examples of capillary action; the level of groundwater rises because of rain and recharge, not capillarity.
+
+Q 46 | env | Forests & Wildlife
+Consider the following statements about the India State of Forest Report 2019:
+1. Karnataka has shown the highest increase in forest cover.
+2. Relative to its total geographical area, Madhya Pradesh has the highest forest cover.
+Which of the statements above is/are correct?
+(1) Only 1
+(2) Only 2
+(3) Both 1 and 2
+(4) Neither
+= 1
+~ In the India State of Forest Report 2019, Karnataka recorded the largest increase in forest cover (about 1,025 sq km), followed by Andhra Pradesh and Kerala. Madhya Pradesh has the largest forest cover by area, but as a share of geographical area Mizoram leads, so statement 2 is wrong.
+
+Q 47 | env | Conventions & Organisations
+Which of the following about the "Convention on Biological Diversity (CBD)" is correct?
+(1) The CBD does its work through the Intergovernmental Panel on Climate Change
+(2) It publishes the Green List of protected areas
+(3) Its objective is the conservation of biodiversity and the sustainable use of its components
+(4) This expert panel has called for a cut in greenhouse gas emissions
+= 3
+~ The CBD, opened for signature at the 1992 Rio Earth Summit, has three goals: conserving biodiversity, using its components sustainably, and sharing the benefits of genetic resources fairly. The IPCC is a separate climate body, and the Green List of protected areas is run by IUCN.
+
+Q 48 | env | Conventions & Organisations
+Consider the following statements about the International Union for Conservation of Nature (IUCN):
+1. IUCN is made up of both government and civil society organisations.
+2. It publishes the Red List of threatened species.
+Which of the statements above is/are correct?
+(1) Only 1
+(2) Only 2
+(3) Both 1 and 2
+(4) Neither
+= 3
+~ IUCN, founded in 1948 and based in Gland, Switzerland, is a membership union of states, government agencies and NGOs. It publishes the IUCN Red List of Threatened Species, the main global record of extinction risk.
+
+Q 49 | env | Conventions & Organisations
+Consider the following statements about the "Clean Seas Campaign":
+1. The campaign was launched by the MoEFCC with the support of the World Bank.
+2. The 'Blue Flag scheme' is a part of the Clean Seas Campaign.
+Which of the statements above is/are correct?
+(1) Only 1
+(2) Only 2
+(3) Both 1 and 2
+(4) Neither
+= 4
+~ The Clean Seas campaign against marine plastic litter was launched by the UN Environment Programme in 2017, not by India's environment ministry with the World Bank. The Blue Flag is a beach certification run by the Foundation for Environmental Education (Denmark), separate from Clean Seas. Neither statement is correct.
+
+Q 50 | env | Forests & Wildlife
+Consider the following statements about sholas:
+1. Sholas are endemic to both the Western and the Eastern Ghats.
+2. The Nilgiri tahr is a major species of the sholas.
+3. Black wattle, pines and eucalyptus are rapidly changing the sholas.
+Which of the statements above is/are correct?
+(1) Only 2 and 3
+(2) Only 2
+(3) Only 1 and 3
+(4) 1, 2 and 3
+= 1
+~ Shola forests, with their rolling grasslands, are found in the high hills of the southern Western Ghats (Nilgiris, Anamalai, Palani hills, and in Karnataka at Kudremukh and Chikkamagaluru), not in the Eastern Ghats. The Nilgiri tahr lives on these grasslands, and planted exotics such as black wattle, pine and eucalyptus are spreading into them.
+
+Q 51 | cur | Karnataka
+Which was the first state in the country to adopt the National Education Policy 2020?
+(1) Gujarat
+(2) Karnataka
+(3) Himachal Pradesh
+(4) None of the above
+= 2
+~ Karnataka issued the order to implement NEP 2020 in August 2021, becoming the first state to adopt it, starting with higher education from the 2021-22 academic year.
+
+Q 52 | cur | National
+Which Indian city has recently joined UNESCO's Creative Cities Network?
+(1) Srinagar
+(2) Varanasi
+(3) Hyderabad
+(4) None of the above
+= 1
+~ In November 2021 Srinagar joined the UNESCO Creative Cities Network in the Crafts and Folk Art category. Varanasi (music, 2015) and Hyderabad (gastronomy, 2019) had joined earlier.
+
+Q 53 | his | Ancient India
+Who among the following founded the Nanda empire?
+(1) Mahapadma Nanda
+(2) Ashoka Nanda
+(3) Dhana Nanda
+(4) None of the above
+= 1
+~ Mahapadma Nanda founded the Nanda dynasty of Magadha in the 4th century BCE, overthrowing the Shishunagas. Dhana Nanda was the last Nanda king, defeated by Chandragupta Maurya.
+
+Q 54 | his | Freedom Struggle
+In which year did Gandhiji return to India from South Africa?
+(1) 1915
+(2) 1920
+(3) 1910
+(4) 1925
+= 1
+~ Gandhiji returned from South Africa on 9 January 1915. That day is marked as Pravasi Bharatiya Divas.
+
+Q 55 | pol | Constitution & Polity
+For which of the following reasons can the office of the President fall vacant?
+1. Resignation
+2. Removal through the process of impeachment
+3. Death
+4. When he becomes disqualified to hold office or his election is declared void
+(1) 1, 2 and 3 are correct
+(2) 2, 3 and 4 are correct
+(3) All are correct
+(4) 3 and 4 are correct
+= 3
+~ The President's office falls vacant on expiry of the five-year term, on resignation, on removal by impeachment (Article 61), on death, or otherwise, for example when the Supreme Court declares the election void. All four are correct.
+
+Q 56 | his | Art & Culture
+Which of the following monuments has a dome that is one of the largest in the world?
+(1) Tomb of Sher Shah, Sasaram
+(2) Jama Masjid, Delhi
+(3) Tomb of Ghiyas-ud-din Tughlaq, Delhi
+(4) Gol Gumbaz, Bijapur
+= 4
+~ Gol Gumbaz, the tomb of Adil Shahi ruler Muhammad Adil Shah in Vijayapura (Bijapur), completed around 1656, has one of the largest domes in the world, about 44 m across inside, and is famous for its whispering gallery.
+
+Q 57 | his | Ancient India
+Which of the following is common to Buddhism and Jainism?
+1. Avoidance of extremities of penance and enjoyment
+2. Indifference to the authority of the Vedas
+3. Denial of the efficacy of rituals
+4. Non-injury to living beings
+Choose the correct answer using the codes below.
+(1) 1, 2, 3 and 4
+(2) 2, 3 and 4
+(3) 1, 3 and 4
+(4) 1 and 2
+= 2
+~ Both religions rejected the authority of the Vedas and the value of rituals and sacrifices, and both stressed non-violence. Avoiding the extremes of penance and pleasure (the Middle Path) is Buddhist; Jainism prescribes severe austerity, so 1 is not common.
+
+Q 58 | his | Freedom Struggle
+Match List-I with List-II and choose the correct answer using the codes given below.
+List-I
+a. Abhinav Bharat Society
+b. Anushilan Samiti
+c. Ghadar Party
+d. Swaraj Party
+List-II
+1. Sri Aurobindo Ghosh
+2. Lala Hardayal
+3. C. R. Das
+4. V. D. Savarkar
+(1) a-4, b-1, c-3, d-2
+(2) a-1, b-4, c-3, d-2
+(3) a-1, b-4, c-2, d-3
+(4) a-4, b-1, c-2, d-3
+= 4
+~ Abhinav Bharat was founded by V.D. Savarkar and his brother (1904); Aurobindo Ghosh was linked with the Anushilan Samiti of Bengal; Lala Hardayal was a founder of the Ghadar Party in San Francisco (1913); and C.R. Das founded the Swaraj Party with Motilal Nehru (1923).
+
+Q 59 | his | Freedom Struggle
+Match List-I with List-II and choose the correct answer using the codes given below.
+List-I
+a. Morley-Minto Reforms
+b. Simon Commission
+c. Chauri-Chaura incident
+d. Dandi March
+List-II
+1. Nationwide agitation
+2. Withdrawal of a movement
+3. Communal electorates
+4. Communal riots
+5. Illegal manufacture of salt
+(1) a-3, b-4, c-5, d-2
+(2) a-4, b-1, c-2, d-3
+(3) a-2, b-3, c-4, d-5
+(4) a-3, b-1, c-2, d-5
+= 4
+~ The Morley-Minto Reforms (1909) brought separate (communal) electorates for Muslims; the all-white Simon Commission (1928) met nationwide protests ("Simon, go back"); the Chauri Chaura violence (1922) made Gandhiji withdraw the Non-Cooperation Movement; and the Dandi March (1930) broke the salt law by making salt.
+
+Q 60 | his | Ancient India
+Match List-I (ancient site) with List-II (archaeological find) and choose the correct answer using the codes given below.
+List-I (Ancient site)
+a. Lothal
+b. Kalibangan
+c. Dholavira
+d. Banawali
+List-II (Archaeological find)
+1. Ploughed field
+2. Dockyard
+3. Terracotta replica of a plough
+4. An inscription with ten large-sized signs of the Harappan script
+(1) a-1, b-2, c-3, d-4
+(2) a-2, b-1, c-4, d-3
+(3) a-1, b-2, c-4, d-3
+(4) a-2, b-1, c-3, d-4
+= 2
+~ Lothal (Gujarat) has the Harappan dockyard; Kalibangan (Rajasthan) has the earliest ploughed field; Dholavira (Kutch) has the "signboard" of ten large Harappan signs; and Banawali (Haryana) yielded a terracotta model of a plough.
+
+Q 61 | eco | Indian Economy
+Who wrote the book 'Poverty and Famines'?
+(1) Amartya Sen
+(2) B. L. Roy
+(3) Venkatesh M. M.
+(4) Rabindranath Tagore
+= 1
+~ Amartya Sen's "Poverty and Famines: An Essay on Entitlement and Deprivation" (1981) argued that famines, such as the Bengal famine of 1943, come from people losing their means to buy food, not only from a fall in food supply. He won the economics Nobel in 1998.
+
+Q 62 | sci | Biology & Health
+Where is sound produced in humans?
+(1) Larynx (voice box)
+(2) Navel
+(3) Oesophagus
+(4) None of the above
+= 1
+~ The human voice is produced in the larynx (voice box): air from the lungs makes the vocal cords vibrate, and the throat, mouth and nose shape the sound.
+
+Q 63 | sci | Biology & Health
+A person who does not know his blood group meets with a serious accident and needs an immediate blood transfusion. Which of the following blood groups is readily available in the hospital and safe for the transfusion?
+(1) O, Rh⁻
+(2) O, Rh⁺
+(3) AB, Rh⁻
+(4) AB, Rh⁺
+= 1
+~ O negative red cells carry no A, B or Rh(D) antigens, so they can be given to a person of any blood group in an emergency: O negative is the universal donor. AB positive is the universal recipient.
+
+Q 64 | env | Forests & Wildlife
+Consider the following statements relating to the "India State of Forest Report":
+1. It is a biennial review released by the Indian Council of Agricultural Research.
+2. It contains national, state and district-level information on forest cover assessment.
+Which of the statements above is/are correct?
+(1) Only 1
+(2) Only 2
+(3) Both 1 and 2
+(4) None of the above
+= 2
+~ The India State of Forest Report is published every two years by the Forest Survey of India (Dehradun), under the environment ministry, not by ICAR. It gives forest and tree cover figures at national, state and district level.
+
+Q 65 | sci | Biology & Health
+Which of the following is a modified stem?
+(1) Carrot
+(2) Sweet potato
+(3) Coconut
+(4) Potato
+= 4
+~ The potato is a stem tuber: its "eyes" are buds at nodes, which sprout into new shoots. Carrot and sweet potato are modified roots, and the coconut is a fruit.
+
+Q 66 | sci | Physics
+Which of the following is used to operate a TV set with a remote control unit?
+(1) Light waves
+(2) Sound waves
+(3) Microwaves
+(4) Infrared waves
+= 4
+~ A TV remote has an infrared LED that sends coded pulses of invisible infrared light to a sensor on the TV, which is why it must point roughly at the set.
+
+Q 67 | sci | Biology & Health
+Through which of the following is oxygen transported in the human body?
+1. Blood
+2. Lungs
+3. Tissues
+What is the correct order of transport?
+(1) 1, 2, 3
+(2) 3, 1, 2
+(3) 2, 3, 1
+(4) 1, 3, 2
+= 3
+~ The official key gives "2, 3, 1". Oxygen enters the body in the lungs, is carried by the blood (haemoglobin in red cells) and is delivered to the tissues, which is the order lungs, blood, tissues (2, 1, 3); that order is not among the options, and the key's choice is the one that begins with the lungs.
+
+Q 68 | sci | Science & Technology
+Which of the following professionals run the risk of permanent changes in the DNA of their cells?
+1. Researchers using the carbon-14 isotope
+2. X-ray technicians
+3. Coal miners
+4. Dyers and painters
+Choose the correct answer using the codes given below.
+(1) Only 2
+(2) 1, 2 and 3
+(3) 1, 2 and 4
+(4) 1, 3 and 4
+= 3
+~ Permanent DNA changes are mutations. Radiation from radioactive isotopes such as carbon-14 and from X-rays can damage DNA, and many industrial dyes and paint chemicals (aromatic amines, benzene, heavy metals) are mutagens. The key does not include coal miners, whose main risk is lung disease from dust.
+
+Q 69 | env | Forests & Wildlife
+The four big cats, tiger, snow leopard, clouded leopard and common leopard, can all be found in the natural habitat of which of the following states?
+(1) Arunachal Pradesh
+(2) Rajasthan
+(3) Jammu and Kashmir
+(4) Meghalaya
+= 1
+~ Arunachal Pradesh spans from the plains to the high Himalaya, so all four big cats live there; Namdapha National Park is the only Indian park with tiger, common leopard, clouded leopard and snow leopard.
+
+Q 70 | env | Pollution & Climate Change
+Consider the following statements about pet coke and identify the correct statement(s):
+1. Pet coke is obtained by refining coking coal.
+2. It causes less pollution than petrol or compressed natural gas.
+(1) Only 1
+(2) Only 2
+(3) Both 1 and 2
+(4) Neither
+= 4
+~ Petroleum coke is a solid leftover from refining crude oil, not from coking coal. It is high in sulphur and burns much dirtier than petrol or CNG, which is why the Supreme Court restricted its use around Delhi. Both statements are wrong.
+
+Q 71 | geo | World Geography
+Which of the following is the highest plateau?
+(1) Mexican Plateau
+(2) Antarctic Plateau
+(3) Tibetan Plateau
+(4) None of the above
+= 3
+~ The Tibetan Plateau, averaging over 4,500 m, is the highest and largest plateau in the world and is called the "Roof of the World".
+
+Q 72 | pol | Constitution & Polity
+Which amendment act is called the mini-Constitution?
+(1) 42nd Amendment Act, 1976
+(2) 41st Amendment Act, 1976
+(3) 44th Amendment Act, 1976
+(4) None of the above
+= 1
+~ The 42nd Amendment (1976), passed during the Emergency, changed so much of the Constitution, including adding "socialist", "secular" and "integrity" to the Preamble and the Fundamental Duties, that it is called the mini-Constitution. The 44th Amendment (1978, not 1976) reversed many of its changes.
+
+Q 73 | pol | Constitution & Polity
+What are the functions of the Vice-President?
+1. He acts as the ex-officio Chairman of the Rajya Sabha.
+2. He acts as President when the office of the President falls vacant.
+3. While acting as President or discharging the functions of the President, the Vice-President does not perform the duties of the office of Chairman of the Rajya Sabha.
+(1) 1 and 2 are correct
+(2) 1 and 3 are correct
+(3) 2 and 3 are correct
+(4) All are correct
+= 4
+~ Under Article 64 the Vice-President is ex-officio Chairman of the Rajya Sabha, but does not act as Chairman during any period when he is acting as President. Under Article 65 he acts as President when the office falls vacant, until a new President takes over. All three are correct.
+
+Q 74 | sci | Biology & Health
+In our body, the fat below the skin acts as a barrier against which of the following?
+(1) Loss of heat from the body
+(2) Loss of essential fluids from the body
+(3) Loss of salts from the body
+(4) Entry of harmful microbes from the environment
+= 1
+~ The subcutaneous fat layer is a poor conductor of heat, so it insulates the body and reduces heat loss; it also stores energy and cushions organs. The outer skin, not the fat, is the barrier against germs and water loss.
+
+Q 75 | sci | Physics
+Fluorescent tubes are fitted with a choke. The choke coil
+(1) steps up the line voltage
+(2) steps down the line voltage
+(3) reduces the current in the circuit
+(4) blocks (chokes) low-frequency current
+= 3
+~ A choke is an inductor in series with the tube. Once the tube lights, its resistance falls sharply, and the choke's inductive reactance limits the current so the tube is not damaged. (It also gives a brief high-voltage kick when the starter opens, which strikes the arc.)
+
+Q 76 | geo | Indian Geography
+Match List-I (rivers) with List-II (dams) and choose the correct answer using the codes given below.
+List-I (Rivers)
+a. Kaveri
+b. Krishna
+c. Narmada
+d. Chambal
+List-II (Dams)
+1. Almatti
+2. Mettur
+3. Gandhi Sagar
+4. Sardar Sarovar
+(1) a-1, b-4, c-2, d-3
+(2) a-2, b-1, c-4, d-3
+(3) a-2, b-1, c-3, d-4
+(4) a-1, b-3, c-4, d-2
+= 2
+~ Mettur dam (Tamil Nadu) is on the Kaveri, Almatti (Vijayapura-Bagalkot, Karnataka) on the Krishna, Sardar Sarovar (Gujarat) on the Narmada, and Gandhi Sagar (Madhya Pradesh) on the Chambal.
+
+Q 77 | pol | Constitution & Polity
+Match List-I (feature of the Indian Constitution) with List-II (country it was borrowed from) and choose the correct answer using the codes given below.
+List-I (Feature of the Indian Constitution)
+a. Directive Principles of State Policy
+b. Fundamental Rights
+c. Concurrent List in Centre-State relations
+d. India as a Union of States with a stronger Centre
+List-II (Country borrowed from)
+1. Australia
+2. Canada
+3. Ireland
+4. United Kingdom
+5. United States of America
+(1) a-5, b-4, c-1, d-2
+(2) a-3, b-5, c-2, d-1
+(3) a-5, b-4, c-2, d-1
+(4) a-3, b-5, c-1, d-2
+= 4
+~ Directive Principles came from Ireland, Fundamental Rights from the USA (Bill of Rights), the Concurrent List from Australia, and a federation with a strong Centre ("Union of States", residuary powers with the Centre) from Canada.
+
+Q 78 | eco | Indian Economy
+Match List-I with List-II (phases of the business cycle) and choose the correct answer using the codes given below.
+List-I
+a. Boom
+b. Recession
+c. Depression
+d. Recovery
+List-II
+1. A high level of business activity, with more income, output and employment on a large scale
+2. A gradual fall in income, output and employment on a large scale
+3. An unprecedented level of joblessness and unemployment, and a sharp fall in income, output and employment
+4. A steady rise in the general level of prices, income, output and employment
+(1) a-1, b-2, c-3, d-4
+(2) a-1, b-2, c-4, d-3
+(3) a-2, b-1, c-4, d-3
+(4) a-2, b-1, c-3, d-4
+= 1
+~ The four phases of the business cycle: a boom is the peak of activity; a recession is a gradual decline; a depression is the trough, with mass unemployment and a sharp fall in output; and recovery is the steady climb back up.
+
+Q 79 | sci | Chemistry
+Match List-I with List-II and choose the correct answer using the codes given below:
+List-I
+a. Blue vitriol
+b. Epsom salt
+c. Baking soda
+d. Caustic soda
+List-II
+1. Sodium bicarbonate
+2. Sodium hydroxide
+3. Magnesium sulphate
+4. Copper sulphate
+(1) a-3, b-4, c-2, d-1
+(2) a-4, b-3, c-2, d-1
+(3) a-3, b-4, c-1, d-2
+(4) a-4, b-3, c-1, d-2
+= 4
+~ Blue vitriol is copper sulphate (CuSO₄·5H₂O), Epsom salt is magnesium sulphate (MgSO₄·7H₂O), baking soda is sodium bicarbonate (NaHCO₃) and caustic soda is sodium hydroxide (NaOH).
+
+Q 80 | cur | National
+In which state is the Sela tunnel, the world's longest twin-lane road tunnel, located?
+(1) Nagaland
+(2) Arunachal Pradesh
+(3) Uttarakhand
+(4) None of the above
+= 2
+~ The Sela tunnel, built by the Border Roads Organisation under the Sela Pass on the road to Tawang in Arunachal Pradesh at about 13,000 ft, was described when this paper was set as the world's longest twin-lane tunnel at that altitude. It was opened in March 2024.
+
+Q 81 | env | Pollution & Climate Change
+Consider the following statements about microplastics:
+1. Plastic debris less than 5 nanometres long is called microplastic.
+2. Microbeads are added as exfoliants to health and beauty products.
+3. A recent study confirmed microplastic contamination in most bottled water.
+Which of the statements above is correct?
+(1) Only 1 and 2
+(2) Only 2 and 3
+(3) Only 1 and 3
+(4) 1, 2 and 3
+= 2
+~ Microplastics are plastic pieces smaller than 5 millimetres, not 5 nanometres, so 1 is wrong. Microbeads are used as scrubbing agents in face washes and toothpastes, and a 2018 study of bottled water from several countries found microplastics in over 90% of the bottles.
+
+Q 82 | sci | Science & Technology
+The International Space Station (ISS) is a joint project run by which of the following countries?
+1. United States of America
+2. Russia
+3. Japan
+4. Canada
+5. China
+6. India
+Which of the above is correct?
+(1) Only 1, 2, 3 and 4
+(2) Only 1, 3, 4 and 5
+(3) Only 1, 4, 5 and 6
+(4) Only 1, 2, 4 and 5
+= 1
+~ The ISS is run by five space agencies: NASA (USA), Roscosmos (Russia), JAXA (Japan), CSA (Canada) and ESA (Europe). China runs its own Tiangong station, and India is not a partner.
+
+Q 83 | env | Conventions & Organisations
+Consider the following statements about the United Nations Environment Programme (UNEP):
+1. UNEP was set up at the time of the Rio Earth Summit.
+2. It is an implementing agency of the Global Environment Facility.
+Which of the statements above is correct?
+(1) Only 1
+(2) Only 2
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 2
+~ UNEP was created in 1972 after the Stockholm Conference on the Human Environment, not at the 1992 Rio Earth Summit. It is one of the agencies that carry out projects for the Global Environment Facility (GEF).
+
+Q 84 | env | Environment & Ecology
+Which of the following statements about 'ecological pyramids' are correct?
+1. The pyramid of energy is always upright.
+2. The pyramid of numbers is inverted only in an aquatic ecosystem.
+Choose the correct answer using the codes given below:
+(1) Only 1
+(2) Only 2
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 1
+~ Energy is lost at every level, so the pyramid of energy is always upright. The pyramid of numbers can be inverted on land too, for example one large tree supporting thousands of insects; it is the pyramid of biomass that is typically inverted in aquatic systems.
+
+Q 85 | geo | World Geography
+What is the outermost layer of the Earth called?
+(1) Crust
+(2) Mantle
+(3) Core
+(4) None of the above
+= 1
+~ The Earth has three main layers: the thin outer crust (about 5 km under oceans, up to 70 km under mountains), the mantle below it, and the core at the centre.
+
+Q 86 | env | Environment & Ecology
+Which of the following can result from the growth of water hyacinth in marshy areas?
+1. A definite increase in aquatic biodiversity.
+2. The biological oxygen demand may increase.
+3. The beauty of the aquatic ecosystem improves.
+Which of the statements above is/are correct?
+(1) Only 2 and 3
+(2) Only 2
+(3) Only 1 and 3
+(4) 1, 2 and 3
+= 2
+~ Water hyacinth is an invasive weed that forms thick mats, cutting off light and oxygen. As it dies and rots, biological oxygen demand rises and fish and other life decline, so biodiversity falls and the water body looks choked, not more beautiful.
+
+Q 87 | env | Conventions & Organisations
+Consider the following statements about the ECOMARK scheme:
+1. The scheme is implemented by the Ministry of Environment, Forest and Climate Change.
+2. The Bureau of Indian Standards assesses and certifies the product.
+3. Reuse of products is not considered in the ECOMARK scheme.
+Which of the statements above is/are correct?
+(1) Only 1 and 2
+(2) Only 1 and 3
+(3) Only 1
+(4) 1, 2 and 3
+= 1
+~ Ecomark, started in 1991, is the environment ministry's eco-label (with an earthen pot as its logo), and the Bureau of Indian Standards tests and certifies products under it. Reducing waste, including reuse and recycling, is one of its criteria, so statement 3 is wrong.
+
+Q 88 | sci | Science & Technology
+Consider the following statements about blending methanol with petrol in India:
+1. Blending methanol with petrol reduces the cost of fuel.
+2. Methanol burns efficiently in internal combustion engines without producing any particulate matter or soot.
+3. Methanol can be produced domestically from natural gas and coal.
+Which of the statements above is/are correct?
+(1) Only 1 and 2
+(2) Only 2 and 3
+(3) Only 1 and 3
+(4) 1, 2 and 3
+= 4
+~ NITI Aayog's methanol economy programme promotes methanol because it is cheaper than petrol, burns cleanly in engines with almost no particulates or soot, and can be made in India from natural gas and from high-ash Indian coal, cutting oil imports. All three statements are correct.
+
+Q 89 | env | Pollution & Climate Change
+Consider the following statements about nitrogen pollution:
+1. Agriculture is the main source of nitrogen pollution in India.
+2. NOx (nitrogen oxides) affect ozone production at ground level.
+3. Nitrous oxide has a lower global warming potential than methane.
+Which of the statements above is/are correct?
+(1) Only 1 and 2
+(2) Only 2 and 3
+(3) Only 1 and 3
+(4) 1, 2 and 3
+= 1
+~ The Indian Nitrogen Assessment found agriculture, mainly urea fertiliser, to be the largest source of nitrogen pollution. Nitrogen oxides react with volatile organic compounds in sunlight to form ground-level ozone. Nitrous oxide is a far stronger greenhouse gas than methane (about 270 times CO₂ over 100 years, against about 28 for methane), so statement 3 is wrong.
+
+Q 90 | env | Forests & Wildlife
+Consider the following statements about the National Bamboo Mission:
+1. The mission envisages the holistic growth of the bamboo sector through an area-based, regionally differentiated strategy.
+2. The mission is implemented by the Ministry of Agriculture and Farmers' Welfare.
+3. The mission focuses on developing bamboo with social, commercial and economic benefits only in the north-eastern states.
+Which of the statements above is/are correct?
+(1) Only 1
+(2) Only 1 and 2
+(3) Only 1 and 3
+(4) 1, 2 and 3
+= 2
+~ The restructured National Bamboo Mission (2018-19), run by the Ministry of Agriculture and Farmers' Welfare, follows an area-based, regionally differentiated strategy for the whole bamboo value chain. It covers states across India with bamboo potential, not only the north-east.
+
+Q 91 | env | Forests & Wildlife
+This national park was formed by including most of the forest areas of the then Venugopal Wildlife Park. The sanctuary was brought under Project Tiger in 1973. Which national park is being referred to?
+(1) Nagarahole Tiger Reserve
+(2) Bandipur Tiger Reserve
+(3) Bhadra Tiger Reserve
+(4) Kali Tiger Reserve
+= 2
+~ Bandipur (Chamarajanagar district) grew out of the Venugopala Wildlife Park set up by the Mysore Maharaja in 1931, and it was among the first nine tiger reserves when Project Tiger began in 1973.
+
+Q 92 | sci | Physics
+Why do air conditioners discharge water?
+(1) Voltage fluctuations make the air conditioner work inefficiently
+(2) Because of condensation of the air entering the air conditioner
+(3) Because of the poor-quality air entering the air conditioner
+(4) It is seen mainly in very poor-quality air conditioners that lack reliable quality checks, or when the air conditioner gets old
+= 2
+~ Warm room air passes over the cold evaporator coil; its water vapour cools below the dew point and condenses into droplets, just as water forms on a cold glass. This condensed water drains out of the unit.
+
+Q 93 | cur | Sports
+Where is the Narendra Modi Stadium, the largest cricket stadium in the world?
+(1) Ahmedabad, Gujarat
+(2) Bengaluru, Karnataka
+(3) Chennai, Tamil Nadu
+(4) None of the above
+= 1
+~ The Narendra Modi Stadium at Motera, Ahmedabad, rebuilt on the site of the old Sardar Patel Stadium and renamed in February 2021, seats about 1,32,000 people.
+
+Q 94 | cur | Sports
+Who among the following is the first Indian footballer to receive the Major Dhyan Chand Khel Ratna award?
+(1) Sandesh Jhingan
+(2) Gurpreet Singh Sandhu
+(3) Sunil Chhetri
+(4) None of the above
+= 3
+~ India captain Sunil Chhetri received the Major Dhyan Chand Khel Ratna in November 2021, the first footballer to get India's highest sports honour.
+
+Q 95 | sci | Biology & Health
+Who discovered the vaccine for smallpox in 1798?
+(1) Edward Jenner
+(2) Alexander Fleming
+(3) C. V. Raman
+(4) None of the above
+= 1
+~ Edward Jenner showed that inoculation with cowpox protected against smallpox and published his work in 1798; the word "vaccine" comes from the Latin vacca, cow. Fleming discovered penicillin (1928).
+
+Q 96 | sci | Biology & Health
+Match List-I with List-II and choose the correct answer using the codes given below:
+List-I
+a. Adrenaline
+b. Oestrogen
+c. Insulin
+d. Pheromones
+List-II
+1. Anger, fear, danger
+2. Attracting a mate through smell
+3. Females
+4. Glucose
+(1) a-3, b-1, c-4, d-2
+(2) a-1, b-3, c-2, d-4
+(3) a-1, b-3, c-4, d-2
+(4) a-3, b-1, c-2, d-4
+= 3
+~ Adrenaline is the "fight or flight" hormone released in anger, fear and danger; oestrogen is the main female sex hormone; insulin lowers blood glucose; and pheromones are chemical signals, often scents, that animals use to attract mates.
+
+Q 97 | pol | Constitution & Polity
+Consider the following: an amendment to the Constitution of India can be initiated in
+1. the Lok Sabha
+2. the Rajya Sabha
+3. a State Legislature
+4. by the President
+Which of the above is/are correct?
+(1) Only 1
+(2) 1, 2 and 3
+(3) 2, 3 and 4
+(4) 1 and 2
+= 4
+~ Under Article 368 an amendment bill can be introduced only in either House of Parliament, by a minister or a private member. State legislatures cannot initiate amendments (they only ratify some), and the President only gives assent.
+
+Q 98 | pol | Constitution & Polity
+Parliament can make any law to implement international treaties in any part of India or the whole country
+(1) with the consent of all the states
+(2) with the consent of a majority of states
+(3) with the consent of the states concerned
+(4) without the consent of any state
+= 4
+~ Article 253 lets Parliament make any law, even on State List subjects, to implement treaties, agreements or decisions of international bodies, for the whole or any part of India, without the consent of any state.
+
+Q 99 | pol | Panchayat Raj & Local Bodies
+What does the 73rd Constitutional Amendment Act, 1992, refer to?
+(1) Generating gainful employment for unemployed and underemployed men and women in rural areas
+(2) Generating employment for able-bodied adults who are in need and desirous of work during the lean agricultural season
+(3) Laying the foundation for strong and vibrant Panchayati Raj institutions in the country
+(4) Guaranteeing the right to life, liberty and security of person, equality before law and equal protection without discrimination
+= 3
+~ The 73rd Amendment (in force from 24 April 1993, now National Panchayati Raj Day) added Part IX and the Eleventh Schedule, giving constitutional status to a three-tier Panchayati Raj with regular elections and reserved seats for SCs, STs and women.
+
+Q 100 | pol | Constitution & Polity
+Which right of the Constitution did Dr B. R. Ambedkar describe as its heart and soul?
+(1) Right to freedom of religion
+(2) Right to property
+(3) Right to equality
+(4) Right to constitutional remedies
+= 4
+~ Ambedkar called Article 32, the right to move the Supreme Court to enforce Fundamental Rights, "the very soul of the Constitution and the very heart of it", because without it the other rights could not be enforced.

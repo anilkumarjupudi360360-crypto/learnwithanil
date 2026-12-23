@@ -1,0 +1,926 @@
+# Karnataka Forest Department, 540 Gasthu Aranya Palaka (Beat Forester / Aranya Rakshak) posts, notification KFD/HOFF/B9(RCT)/3/2022-PnR-KFD of 17.11.2023, written exam held 20 July 2025, question booklet version C (printed in English and Kannada).
+# Source: the question booklet; answers: the department's key answers for version C, published 24 July 2025. Explanations by Learn with Anil.
+
+Q 1 | mat | Algebra
+If f(x) = x² and g(x) = x + 1, then f(f(g(2))) is
+(1) 16
+(2) 81
+(3) 125
+(4) 64
+= 2
+~ Work from the inside: g(2) = 3, f(3) = 9, and f(9) = 81.
+
+Q 2 | mat | Geometry, Mensuration & Trigonometry
+Find the centre and the radius of the circle x² + y² + 8x + 10y − 8 = 0.
+(1) Centre at (4, −5) and radius 7
+(2) Centre at (4, 5) and radius 8
+(3) Centre at (−4, −5) and radius 7
+(4) Centre at (−4, 5) and radius 6
+= 3
+~ For x² + y² + 2gx + 2fy + c = 0 the centre is (−g, −f) and the radius √(g² + f² − c). Here g = 4, f = 5, c = −8: centre (−4, −5), radius √(16 + 25 + 8) = √49 = 7.
+
+Q 3 | mat | Calculus
+∫ (sin²x − cos²x)/(sin²x cos²x) dx is equal to
+(1) tan x − cot x + C
+(2) tan x + cot x + C
+(3) tan x + cosec x + C
+(4) −tan x + cot x + C
+= 2
+~ Split the fraction: sin²x/(sin²x cos²x) − cos²x/(sin²x cos²x) = sec²x − cosec²x. Since ∫sec²x dx = tan x and ∫cosec²x dx = −cot x, the integral is tan x + cot x + C.
+
+Q 4 | mat | Geometry, Mensuration & Trigonometry
+The statement "The line passing through the points (4, 7, 8) and (2, 3, 4) is parallel to the line passing through the points (−1, −2, 1) and (1, 2, 5)" is
+(1) False
+(2) Cannot be determined
+(3) True
+(4) None of the above
+= 3
+~ Direction ratios of the first line: (2 − 4, 3 − 7, 4 − 8) = (−2, −4, −4). Of the second: (1 + 1, 2 + 2, 5 − 1) = (2, 4, 4). They are proportional (one is −1 times the other), so the lines are parallel: true.
+
+Q 5 | mat | Probability & Statistics
+In Class XI of a school 40% of the students study Mathematics and 30% study Biology. 10% of the class study both Mathematics and Biology. If a student is selected at random from the class, find the probability that he will be studying Mathematics or Biology.
+(1) 0.5
+(2) 0.4
+(3) 0.7
+(4) 0.6
+= 4
+~ P(M or B) = P(M) + P(B) − P(M and B) = 0.4 + 0.3 − 0.1 = 0.6.
+
+Q 6 | mat | Geometry, Mensuration & Trigonometry
+Which of the following points is equidistant from the points (1, 2, 3) and (3, 2, −1)?
+(1) (2, 1, 0)
+(2) (3, 1, 3)
+(3) (1, 0, 0.5)
+(4) (2, 1, 3)
+= 3
+~ Points equidistant from the two satisfy x − 2z = 0 (simplifying the equal-distance condition). Only (1, 0, 0.5) fits: both squared distances are 0 + 4 + 6.25 = 4 + 4 + 2.25 = 10.25.
+
+Q 7 | mat | Matrices, Vectors & LPP
+Find the angle between two vectors A and B with magnitudes √3 and 2 respectively and satisfying the condition A·B = √6.
+(1) π/2
+(2) π
+(3) π/4
+(4) π/3
+= 3
+~ cos θ = A·B/(|A||B|) = √6/(√3 × 2) = √2/2 = 1/√2, so θ = π/4.
+
+Q 8 | mat | Matrices, Vectors & LPP
+The maximum value of Z = 3x + 4y subject to the constraints x + y ≤ 4, x ≥ 0 and y ≥ 0 is
+(1) 14
+(2) 16
+(3) 12
+(4) None of the above
+= 2
+~ The feasible region has corners (0, 0), (4, 0) and (0, 4), giving Z = 0, 12 and 16. The maximum is 16 at (0, 4).
+
+Q 9 | mat | Geometry, Mensuration & Trigonometry
+What is the ratio in which the line segment joining the points (4, 8, 10) and (6, 10, −8) is divided by the YZ plane?
+(1) 1/3
+(2) 2/3
+(3) −1/3
+(4) −2/3
+= 4
+~ On the YZ plane x = 0. If the ratio is k : 1, then (6k + 4)/(k + 1) = 0, so k = −2/3. The negative sign means the plane divides the segment externally.
+
+Q 10 | mat | Geometry, Mensuration & Trigonometry
+A park is laid out in the shape of a trapezium and fenced all around. If the area of the park is 450 sq m, the perpendicular height of the trapezium is 12 m, and one of the parallel sides is 50% more than the other, the length of the fence on the shorter of the parallel sides is
+(1) 36 m
+(2) 40 m
+(3) 25 m
+(4) 30 m
+= 4
+~ Let the shorter side be a, so the longer is 1.5a. Area = ½ × (a + 1.5a) × 12 = 15a = 450, so a = 30 m.
+
+Q 11 | mat | Algebra
+If x + 1/x = 3, then x³ + 1/x³ =
+(1) 21
+(2) 18
+(3) 15
+(4) 27
+= 2
+~ x³ + 1/x³ = (x + 1/x)³ − 3(x + 1/x) = 27 − 9 = 18.
+
+Q 12 | mat | Number System
+10²ⁿ⁻¹ + 1 is divisible by (n is a natural number)
+(1) 11
+(2) 9
+(3) 19
+(4) 21
+= 1
+~ 2n − 1 is always odd, and aᵏ + bᵏ is divisible by a + b when k is odd. So 10²ⁿ⁻¹ + 1 is divisible by 10 + 1 = 11 (for example 10 + 1 = 11, 1000 + 1 = 1001 = 11 × 91).
+
+Q 13 | mat | Matrices, Vectors & LPP
+Let A = [[1, 3, −5], [2, −1, 5], [2, 0, 1]]. Find the trace of A.
+(1) 8
+(2) 1
+(3) −4
+(4) −7
+= 2
+~ The trace is the sum of the diagonal entries: 1 + (−1) + 1 = 1.
+
+Q 14 | mat | Calculus
+The area under the curve y = x² between x = 0 and x = 1 is
+(1) 2/3
+(2) 1/4
+(3) 1/3
+(4) 1/2
+= 3
+~ Area = ∫₀¹ x² dx = [x³/3]₀¹ = 1/3.
+
+Q 15 | mat | Algebra
+Consider the following sets and identify the odd one out.
+(1) C = {x : x is an even prime number greater than 2}
+(2) D = {x : x² = 4, x is an even number}
+(3) A = {x : 1 < x < 2, x is a natural number}
+(4) B = {x : x² − 2 = 0 and x is a rational number}
+= 2
+~ C, A and B are empty sets: 2 is the only even prime, there is no natural number between 1 and 2, and √2 is irrational. D = {2, −2} is not empty, so it is the odd one out.
+
+Q 16 | mat | Algebra
+If a and b are both negative integers satisfying the equation b = 10a/(10 − a), what is the sum of the maximum values of a and b?
+(1) −10
+(2) 0
+(3) −19
+(4) −15
+= 4
+~ Rewrite b = −10 + 100/(10 − a). For negative a, 10 − a is above 10, and for b to be an integer it must divide 100: 20, 25, 50 or 100. These give (a, b) = (−10, −5), (−15, −6), (−40, −8), (−90, −9). The largest a is −10 and the largest b is −5, so the sum is −15.
+
+Q 17 | mat | Calculus
+It is given that at x = 1 the function x⁴ − 62x² + ax + 9 attains its maximum value on the interval [0, 2]. Find the value of a.
+(1) 120
+(2) 140
+(3) 100
+(4) 110
+= 1
+~ At an interior maximum the derivative is zero: f′(x) = 4x³ − 124x + a, so f′(1) = 4 − 124 + a = 0, giving a = 120. (f″(1) = 12 − 124 < 0 confirms a maximum.)
+
+Q 18 | mat | Algebra
+If a sequence a₁, a₂, a₃, … is defined by a₁ = 5, a₂ = 8, aₙ₊₁ = (aₙ + 1)/aₙ₋₁ for n ≥ 2, what is the value of 40 × a₂₀₂₂?
+(1) 72
+(2) 14
+(3) 200
+(4) 320
+= 4
+~ Computing terms: a₃ = 9/5, a₄ = 7/20, a₅ = 3/4, a₆ = 5, a₇ = 8, so the sequence repeats every 5 terms. 2022 leaves remainder 2 when divided by 5, so a₂₀₂₂ = a₂ = 8 and 40 × 8 = 320.
+
+Q 19 | mat | Matrices, Vectors & LPP
+The magnitude of the vector 6i + 2j + 3k is
+(1) 6
+(2) 11
+(3) 3
+(4) 7
+= 4
+~ |6i + 2j + 3k| = √(36 + 4 + 9) = √49 = 7.
+
+Q 20 | mat | Arithmetic
+The owner of a milk store sells 980 litres of milk each week at Rs. 14/litre and 1220 litres of milk each week at Rs. 16/litre. Assuming a linear relationship between selling price and demand, how many litres would he sell weekly at Rs. 17/litre?
+(1) 2150
+(2) 1330
+(3) 2130
+(4) 1340
+= 4
+~ The quantity rises by 1220 − 980 = 240 litres for a ₹2 rise, i.e. 120 litres per rupee. At ₹17 it is 1220 + 120 = 1340 litres. (The question's numbers make demand rise with price, but the linear model is applied as given.)
+
+Q 21 | mat | Calculus
+The order of the differential equation d²y/dx² + 3 dy/dx + y = 0 is
+(1) 3
+(2) 2
+(3) 1
+(4) 0
+= 2
+~ The order is that of the highest derivative present; here it is d²y/dx², so the order is 2.
+
+Q 22 | mat | Geometry, Mensuration & Trigonometry
+The value of sin(41π/4) is
+(1) 1/2
+(2) 1/√2
+(3) 0
+(4) 1/4
+= 2
+~ 41π/4 = 10π + π/4, and sine repeats every 2π, so sin(41π/4) = sin(π/4) = 1/√2.
+
+Q 23 | mat | Calculus
+The function f given by f(x) = x² − x + 1 is ________ on (−1, 1).
+(1) neither strictly decreasing nor strictly increasing
+(2) constant
+(3) strictly increasing
+(4) strictly decreasing
+= 1
+~ f′(x) = 2x − 1 is negative for x < 1/2 and positive for x > 1/2. On (−1, 1) the function first falls and then rises, so it is neither strictly increasing nor strictly decreasing.
+
+Q 24 | mat | Calculus
+The value of lim (x→0) (x² − x)/sin x is
+(1) 0
+(2) 2
+(3) −1
+(4) 1
+= 3
+~ (x² − x)/sin x = (x − 1) × (x/sin x). As x → 0, x/sin x → 1 and x − 1 → −1, so the limit is −1.
+
+Q 25 | mat | Algebra
+If A = {2, 3, 5, 7, 11}, B = {7, 11, 13}, C = {13, 15} and D = {17, 19}, find (A ∩ B) ∪ (B ∩ C) ∪ D.
+(1) {7, 9, 11, 15}
+(2) {7, 11, 13, 17, 19}
+(3) {2, 3, 5, 7, 11, 13, 15, 17, 19}
+(4) {7, 11, 13}
+= 2
+~ A ∩ B = {7, 11} and B ∩ C = {13}. Their union with D = {17, 19} is {7, 11, 13, 17, 19}.
+
+Q 26 | mat | Algebra
+Which term of the arithmetic progression 3, 15, 27, 39, … will be 132 more than its 54th term?
+(1) 64
+(2) 67
+(3) 66
+(4) 65
+= 4
+~ The common difference is 12, so 132 more means 132 ÷ 12 = 11 terms later: the 54 + 11 = 65th term.
+
+Q 27 | mat | Matrices, Vectors & LPP
+If A is a square matrix such that A² = A, then (I + A)³ − 7A is equal to
+(1) A + I
+(2) 3A
+(3) A
+(4) I
+= 4
+~ (I + A)³ = I + 3A + 3A² + A³. With A² = A, also A³ = A, so this is I + 3A + 3A + A = I + 7A. Subtracting 7A leaves I.
+
+Q 28 | mat | Probability & Statistics
+If X is a continuous random variable, then the probability density function f(x) must satisfy
+(1) f(x) ≥ 0 for all x
+(2) the integral of f(x) over the entire range equals 1
+(3) f(x) can be negative
+(4) Both (1) and (2)
+= 4
+~ A probability density can never be negative, and the total probability, the area under f(x) over all x, must be 1. Both conditions are required.
+
+Q 29 | mat | Probability & Statistics
+The number of ways in which the letters of the word "MATH" can be arranged is
+(1) 24
+(2) 6
+(3) 36
+(4) 120
+= 1
+~ MATH has 4 different letters, so they can be arranged in 4! = 4 × 3 × 2 × 1 = 24 ways.
+
+Q 30 | mat | Probability & Statistics
+Find the mean deviation about the mean for the following data: 6, 7, 10, 12, 13, 4, 8, 12
+(1) 2.25
+(2) 2.75
+(3) 3
+(4) 3.45
+= 2
+~ Mean = 72 ÷ 8 = 9. The absolute deviations are 3, 2, 1, 3, 4, 5, 1, 3, which add to 22. Mean deviation = 22 ÷ 8 = 2.75.
+
+Q 31 | mat | Probability & Statistics
+If a coin is tossed 3 times, the probability of getting at least one head is
+(1) 7/8
+(2) 1/2
+(3) 1/8
+(4) 1/3
+= 1
+~ The only outcome with no head is TTT, with probability (1/2)³ = 1/8. So P(at least one head) = 1 − 1/8 = 7/8.
+
+Q 32 | mat | Matrices, Vectors & LPP
+Find the value of x if |2 4; 5 1| = |2x 4; 6 x|.
+(1) x = ±√2
+(2) x = ±√3
+(3) x = ±2
+(4) x = ±1
+= 2
+~ Left: 2 × 1 − 4 × 5 = −18. Right: 2x × x − 4 × 6 = 2x² − 24. So 2x² − 24 = −18, x² = 3 and x = ±√3.
+
+Q 33 | mat | Calculus
+Find ∫ 3x²/(x⁶ + 1) dx.
+(1) tan⁻¹(cos x²) + C
+(2) 1
+(3) tan⁻¹(x²) + C
+(4) tan⁻¹(x³) + C
+= 4
+~ Put t = x³, so dt = 3x² dx and x⁶ = t². The integral becomes ∫ dt/(t² + 1) = tan⁻¹ t + C = tan⁻¹(x³) + C.
+
+Q 34 | mat | Algebra
+If log₁₆ A² + log₄ (1/A²)^0.5 = x, then x is
+(1) 4
+(2) 1
+(3) 0
+(4) 16
+= 3
+~ log₁₆ A² = (2 log A)/(2 log 4) = log₄ A. And (1/A²)^0.5 = 1/A, so log₄(1/A) = −log₄ A. The sum is 0.
+
+Q 35 | mat | Algebra
+What is the multiplicative inverse of the complex number 4 + 3i?
+(1) 4/7 + (3/7)i
+(2) 4/7 − (3/7)i
+(3) 4/5 + (3/5)i
+(4) 4/5 − (3/5)i
+= 4
+~ The official key gives 4/5 − (3/5)i. Strictly, 1/(4 + 3i) = (4 − 3i)/(4² + 3²) = (4 − 3i)/25 = 4/25 − (3/25)i, which is not among the options; the key's choice has the right form (the conjugate, with a minus sign) but divides by |z| = 5 instead of |z|² = 25.
+
+Q 36 | mat | Algebra
+The income of a person is Rs. 2,00,000 in the first year, and he receives an increase of Rs. 10,000 to his income per year for the next 19 years. What is the total amount he received in 20 years?
+(1) Rs. 59,00,000
+(2) Rs. 89,00,000
+(3) Rs. 79,00,000
+(4) Rs. 69,00,000
+= 1
+~ This is an AP with a = 2,00,000, d = 10,000 and n = 20. Sum = (20/2) × [2 × 2,00,000 + 19 × 10,000] = 10 × 5,90,000 = Rs. 59,00,000.
+
+Q 37 | mat | Probability & Statistics
+If P(A) = 0.6 and P(B) = 0.3, and A and B are independent events, then P(A ∩ B) is
+(1) 0.9
+(2) 0.48
+(3) 0.18
+(4) 0.3
+= 3
+~ For independent events P(A ∩ B) = P(A) × P(B) = 0.6 × 0.3 = 0.18.
+
+Q 38 | mat | Probability & Statistics
+The mean and median of 5 distinct numbers 3, 6, 9, 10, N are equal. Find the sum of all possible values of N.
+(1) 30
+(2) 40
+(3) 23
+(4) 26
+= 4
+~ The mean is (28 + N)/5. If N < 6 the median is 6, giving N = 2. If 6 < N < 9 the median is N, giving 28 + N = 5N, N = 7. If N > 9 (and not 10) the median is 9, giving N = 17. All three fit, so the sum is 2 + 7 + 17 = 26.
+
+Q 39 | mat | Calculus
+Find the general solution of the differential equation dy/dx = (1 + y²)/(1 + x²).
+(1) cos⁻¹(y) = tan⁻¹(x) + C
+(2) cos⁻¹(y) = sin⁻¹(x) + C
+(3) tan⁻¹(y) = tan⁻¹(x) + C
+(4) tan⁻¹(y²) = tan⁻¹(x²) + C
+= 3
+~ Separate the variables: dy/(1 + y²) = dx/(1 + x²). Integrating both sides gives tan⁻¹ y = tan⁻¹ x + C.
+
+Q 40 | mat | Probability & Statistics
+If 5 boys and 4 girls have to sit in a row so that the girls get the even places, how many such arrangements are possible?
+(1) 2880
+(2) 7390
+(3) 2990
+(4) 2789
+= 1
+~ In 9 seats there are 4 even places (2, 4, 6, 8) for the 4 girls, arranged in 4! = 24 ways, and 5 odd places for the 5 boys, arranged in 5! = 120 ways. Total = 24 × 120 = 2,880.
+
+Q 41 | geo | Karnataka Geography
+Which of the following is a major port in Karnataka?
+(1) Belekeri Port
+(2) New Mangalore Port
+(3) Karwar Port
+(4) Kundapura Port
+= 2
+~ New Mangalore Port at Panambur is Karnataka's only major port, run by the Centre under the Major Port Authorities Act. Karwar, Belekeri and the other ports are minor (non-major) ports under the state.
+
+Q 42 | eco | Indian Economy
+Which one of the following is an appropriate description of deflation?
+(1) A persistent fall in the general price level of goods and services
+(2) A fall in the rate of inflation over a period of time
+(3) A sudden fall in the value of a currency against other currencies
+(4) A persistent recession in both the financial and the real sectors of the economy
+= 1
+~ Deflation is a sustained fall in the general price level (negative inflation). A fall in the rate of inflation, with prices still rising, is disinflation; a sudden drop in a currency's value is depreciation or devaluation.
+
+Q 43 | sci | Biology & Health
+Rickets in children is caused by a deficiency of
+(1) Vitamin C
+(2) Vitamin E
+(3) Vitamin A
+(4) Vitamin D
+= 4
+~ Vitamin D is needed to absorb calcium and phosphorus; without it children's bones stay soft and bend (rickets). Lack of vitamin C causes scurvy and lack of vitamin A causes night blindness.
+
+Q 44 | sci | Biology & Health
+Which of the following will not enhance the nutritional value of food?
+(1) Artificial sweeteners
+(2) Amino acids
+(3) Minerals
+(4) Vitamins
+= 1
+~ Artificial sweeteners such as saccharin and aspartame add sweetness with little or no energy or nutrients. Amino acids, minerals and vitamins are nutrients and are added to fortify food.
+
+Q 45 | his | Freedom Struggle
+The book 'Poverty and Un-British Rule in India' was written by
+(1) Lala Lajpat Rai
+(2) Bipin Chandra Pal
+(3) Dadabhai Naoroji
+(4) Bal Gangadhar Tilak
+= 3
+~ Dadabhai Naoroji, the "Grand Old Man of India", set out his "drain of wealth" theory, how Britain drained India's wealth, in "Poverty and Un-British Rule in India" (1901).
+
+Q 46 | his | Freedom Struggle
+Which one of the following is considered to have sparked off the 1857 Revolt?
+(1) Introduction of greased cartridges for the new Enfield rifles
+(2) Anti-sati legislation
+(3) Annexation of Awadh
+(4) All of the above
+= 1
+~ The immediate spark was the Enfield rifle cartridge, rumoured to be greased with cow and pig fat, which sepoys had to bite open; Mangal Pandey's revolt at Barrackpore and the Meerut mutiny followed. The annexation of Awadh and social reforms were longer-term causes, not the spark.
+
+Q 47 | cur | Karnataka
+Recently a leopard safari was inaugurated in which of the following zoos of Karnataka?
+(1) Bannerghatta Biological Park, Bengaluru
+(2) Gadag Zoo, Gadag
+(3) Sri Chamarajendra Zoological Gardens (Mysuru Zoo), Mysuru
+(4) Atal Bihari Vajpayee Zoological Park, Hampi
+= 1
+~ Bannerghatta Biological Park near Bengaluru opened a leopard safari, described as India's first exclusive leopard safari, in November 2024. It already had lion, tiger, bear and herbivore safaris.
+
+Q 48 | pol | Governance
+Which of the following statements is true about NITI Aayog?
+(1) It is an advisory body to the Government
+(2) It allocates funds to the States
+(3) It is a Constitutional body
+(4) It is chaired by the President of India
+= 1
+~ NITI Aayog, set up in January 2015 by a cabinet resolution to replace the Planning Commission, is a policy think tank that advises the government. It is not a constitutional body, does not allocate funds to states, and is chaired by the Prime Minister.
+
+Q 49 | geo | World Geography
+Which country has the largest forest cover in terms of area?
+(1) Brazil
+(2) China
+(3) Russia
+(4) Canada
+= 3
+~ According to the FAO's Global Forest Resources Assessment, Russia has the largest forest area, about a fifth of the world's forests (mostly boreal taiga), followed by Brazil, Canada, the USA and China.
+
+Q 50 | env | Forests & Wildlife
+The International Day of Forests is celebrated on
+(1) 21st March
+(2) 21st July
+(3) 21st April
+(4) 21st June
+= 1
+~ The UN General Assembly declared 21 March the International Day of Forests in 2012. 21 June is International Yoga Day.
+
+Q 51 | env | Environment & Ecology
+Which of the following is/are examples of ecosystem services?
+I. Clean air and water
+II. Climate regulation
+III. Recreation and tourism
+(1) I only
+(2) I, II and III
+(3) I and II only
+(4) I and III only
+= 2
+~ Ecosystem services are benefits people get from nature: provisioning (clean water, food), regulating (climate, floods, pollination), cultural (recreation, tourism, spiritual value) and supporting (soil formation, nutrient cycling). All three are examples.
+
+Q 52 | geo | Karnataka Geography
+The geographical region of Malenadu comprises
+(1) the Deccan plateau
+(2) the northern dry plains of Karnataka
+(3) the coastal region
+(4) the western and eastern slopes of the Western Ghats
+= 4
+~ Karnataka has three physical regions: the coastal strip (Karavali), the Malenadu hill region of the Western Ghats with its western and eastern slopes (Shivamogga, Chikkamagaluru, Kodagu, Hassan and Uttara Kannada uplands), and the Bayaluseeme plateau to the east.
+
+Q 53 | his | Medieval India
+Which of the following statements are true with regard to Akbar?
+I. He abolished the jizya and the pilgrim tax.
+II. He built the Ibadat Khana for holding religious discussions.
+III. His Din-i-Ilahi aimed to unify various religions.
+(1) I, III
+(2) I, II, III
+(3) I, II
+(4) II, III
+= 2
+~ Akbar abolished the pilgrim tax (1563) and the jizya (1564), built the Ibadat Khana at Fatehpur Sikri (1575) for debates among scholars of different faiths, and in 1582 started Din-i-Ilahi, drawing on several religions. All three are true.
+
+Q 54 | his | Art & Culture
+The famous Hindustani classical vocalist Gangubai Hangal hailed from which state of India?
+(1) Maharashtra
+(2) Andhra Pradesh
+(3) Tamil Nadu
+(4) Karnataka
+= 4
+~ Gangubai Hangal (1913-2009), a Kirana gharana vocalist, was born in Dharwad and lived in Hubballi, Karnataka; she received the Padma Vibhushan in 2002.
+
+Q 55 | eco | Money, Banking & Budget
+Who prepares the Union Budget in India?
+(1) Ministry of Finance
+(2) NITI Aayog
+(3) Reserve Bank of India
+(4) Planning Commission
+= 1
+~ The Budget Division of the Department of Economic Affairs in the Ministry of Finance prepares the Union Budget (the Annual Financial Statement of Article 112), which the Finance Minister presents in Parliament.
+
+Q 56 | env | Forests & Wildlife
+Manas National Park is situated in which state?
+(1) Meghalaya
+(2) Assam
+(3) Maharashtra
+(4) Punjab
+= 2
+~ Manas National Park lies in Assam along the Bhutan border. It is a UNESCO World Heritage Site, a tiger reserve and an elephant reserve, known for the pygmy hog, golden langur and wild water buffalo.
+
+Q 57 | sci | Biology & Health
+A narrow-spectrum antibiotic is active against
+(1) a single organism
+(2) gram-positive and gram-negative bacteria
+(3) either gram-positive or gram-negative bacteria
+(4) gram-negative bacteria only
+= 3
+~ A narrow-spectrum antibiotic (for example penicillin G, mainly against gram-positive bacteria) acts on one group, either gram-positive or gram-negative. A broad-spectrum antibiotic such as tetracycline acts on both.
+
+Q 58 | eco | Schemes & Development
+The Shakti scheme in Karnataka, launched in 2023, provides
+(1) free school education to girls
+(2) free bicycles to girl students
+(3) free bus travel for women on state-run buses
+(4) free gas cylinders to women
+= 3
+~ Shakti, the first of the state's five guarantee schemes, started on 11 June 2023 and lets women residents of Karnataka travel free on ordinary KSRTC, BMTC, KKRTC and NWKRTC buses within the state.
+
+Q 59 | geo | Karnataka Geography
+In which of the following districts does the river Aghanashini originate?
+(1) Shivamogga
+(2) Udupi
+(3) Uttara Kannada
+(4) Dharwad
+= 3
+~ The Aghanashini rises near Sirsi in Uttara Kannada, flows west through the Western Ghats (forming waterfalls such as Unchalli) and meets the Arabian Sea near Kumta. It is one of the few free-flowing (undammed) rivers of the west coast.
+
+Q 60 | cur | Sports
+The Santosh Trophy is associated with which of the following sports?
+(1) Football
+(2) Badminton
+(3) Hockey
+(4) Table Tennis
+= 1
+~ The Santosh Trophy is India's national football championship for state teams, played since 1941 and named after Maharaja Manmatha Nath Roy Chowdhury of Santosh.
+
+Q 61 | his | Ancient India
+Which of the following dynasties was associated with the port town Kaveripattinam?
+(1) Cholas
+(2) Pandyas
+(3) Guptas
+(4) Cheras
+= 1
+~ Kaveripattinam (Puhar), at the mouth of the Kaveri, was the chief port of the early Cholas in the Sangam age; the Pandyas' port was Korkai and the Cheras' was Muziris.
+
+Q 62 | cur | Karnataka
+The University of Agricultural Sciences (UAS), Bangalore organised a first-of-its-kind programme in June 2024 to showcase the various products developed by the university. The programme was named
+(1) Product Santhe
+(2) Mango Mela
+(3) Agro Santhe
+(4) Horti Santhe
+= 1
+~ The official key gives "Product Santhe" (Utpanna Santhe), the fair UAS Bangalore held at GKVK in June 2024 to display and sell products developed by its scientists.
+
+Q 63 | his | Freedom Struggle
+Consider the following statements about Annie Besant and identify the correct statement(s):
+1. She started the Home Rule Movement.
+2. She was the founder of the Theosophical Society.
+(1) 2 only
+(2) Both 1 and 2
+(3) 1 only
+(4) None of the above
+= 3
+~ Annie Besant launched the All India Home Rule League in 1916 (Tilak started his own league the same year). The Theosophical Society was founded in New York in 1875 by Madame Blavatsky and Colonel Olcott; Besant later became its president.
+
+Q 64 | env | Forests & Wildlife
+Which of the following is/are true regarding the Krushi Aranya Protsaha Yojane of Karnataka?
+a. It was started in the year 2015-16.
+b. The scheme aims to encourage farmers and the general public to increase forest and tree cover.
+c. Farmers are paid Rs. 35 as an incentive for every surviving seedling at the end of the first year.
+(1) a, b and c
+(2) b and c
+(3) a and b
+(4) a and c
+= 2
+~ Krushi Aranya Protsaha Yojane, run by the Karnataka Forest Department since 2011-12 (not 2015-16), supplies seedlings to farmers and pays an incentive for each seedling that survives: Rs. 35 at the end of the first year (and more in the following years), to raise tree cover outside forests.
+
+Q 65 | pol | Constitution & Polity
+Who is considered to be the architect of the Indian Constitution?
+(1) Rajendra Prasad
+(2) Mahatma Gandhi
+(3) Dr. B. R. Ambedkar
+(4) Jawaharlal Nehru
+= 3
+~ Dr B.R. Ambedkar chaired the Drafting Committee of the Constituent Assembly and steered the draft through it, so he is called the architect (chief architect) of the Constitution. Rajendra Prasad was President of the Constituent Assembly.
+
+Q 66 | geo | Indian Geography
+Which of the following mountain ranges has the oldest rocks in India?
+(1) Siwaliks
+(2) Western Ghats
+(3) Aravallis
+(4) Himalayas
+= 3
+~ The Aravallis are among the oldest fold mountains in the world, formed in the Proterozoic over 1,500 million years ago and now worn down. The Himalayas and the Siwaliks are young fold mountains.
+
+Q 67 | env | Conventions & Organisations
+The Ramsar Convention is an international treaty for the
+(1) conservation of wetlands
+(2) checking of ozone layer depletion
+(3) conservation of wildlife
+(4) control of greenhouse gas emissions
+= 1
+~ The Ramsar Convention, signed at Ramsar, Iran, in 1971, is the treaty for conserving wetlands of international importance; 2 February is World Wetlands Day. The Montreal Protocol deals with the ozone layer and the Kyoto Protocol and Paris Agreement with greenhouse gases.
+
+Q 68 | geo | World Geography
+The velocity of wind is governed by
+(1) season
+(2) insolation
+(3) Earth's rotation
+(4) pressure gradient
+= 4
+~ Wind blows from high to low pressure, and its speed depends on the pressure gradient: the closer the isobars, the stronger the wind. Earth's rotation (Coriolis force) changes the wind's direction, not its speed.
+
+Q 69 | pol | Constitution & Polity
+How many seats are reserved for the Scheduled Tribes in the Legislative Assembly of Karnataka?
+(1) 20 seats
+(2) 25 seats
+(3) 10 seats
+(4) 15 seats
+= 4
+~ Under the 2008 delimitation, 15 of Karnataka's 224 Assembly seats are reserved for Scheduled Tribes and 36 for Scheduled Castes.
+
+Q 70 | sci | Science & Technology
+Which of the following is not an example of renewable energy?
+(1) Geothermal energy
+(2) Nuclear energy
+(3) Wind energy
+(4) Hydro energy
+= 2
+~ Nuclear power uses uranium, a mineral whose reserves are finite, so it is not renewable (though it is low-carbon). Geothermal, wind and hydro energy are continually replenished by nature.
+
+Q 71 | geo | Karnataka Geography
+Which of the following places in Karnataka has a nuclear power station?
+(1) Kaiga
+(2) Mavinahunda
+(3) Yermarus
+(4) Varahi
+= 1
+~ Kaiga Generating Station in Uttara Kannada district, on the Kali river, is Karnataka's nuclear power plant. Yermarus (Raichur) is a thermal plant and Varahi a hydroelectric project.
+
+Q 72 | his | Ancient India
+Match the following events in the life of the Buddha with the places where they happened.
+a. Birthplace
+b. Attained enlightenment
+c. Delivered first sermon
+1. Sarnath
+2. Lumbini
+3. Bodh Gaya
+(1) a-1, b-2, c-3
+(2) a-3, b-1, c-2
+(3) a-3, b-2, c-1
+(4) a-2, b-3, c-1
+= 4
+~ The Buddha was born at Lumbini (Nepal), attained enlightenment at Bodh Gaya (Bihar) and gave his first sermon, the "turning of the wheel of dharma", at Sarnath near Varanasi. He died at Kushinagar.
+
+Q 73 | sci | Physics
+A person climbing a hill tends to bend forward so as to
+(1) increase speed
+(2) conserve energy
+(3) increase stability
+(4) reduce friction
+= 3
+~ Leaning forward keeps the body's centre of gravity above the feet on the slope. If he stood upright, the vertical line through his centre of gravity would fall behind his feet and he would tip backwards, so bending forward gives stability.
+
+Q 74 | pol | Constitution & Polity
+Who is the ex-officio Chairman of the Rajya Sabha?
+(1) Vice-President
+(2) President
+(3) Prime Minister
+(4) Governor
+= 1
+~ Under Article 64 the Vice-President of India is the ex-officio Chairman of the Rajya Sabha. (The Kannada booklet says "ಉಪಾಧ್ಯಕ್ಷರು" for Vice-President.)
+
+Q 75 | env | Pollution & Climate Change
+In the 'LiFE Movement' launched by the Prime Minister of India, LiFE stands for
+(1) Lifestyle for the Energy Efficiency
+(2) Lifestyle for the Environment
+(3) Lifestyle for the Freedom of Endangered Animals
+(4) Lifestyle for the Employment
+= 2
+~ LiFE, Lifestyle for Environment, was proposed by the Prime Minister at COP26 in Glasgow (2021) and launched as a global movement in 2022, urging "mindful and deliberate utilisation" of resources instead of wasteful consumption.
+
+Q 76 | his | Art & Culture
+'Nenapina Doniyalli' is the autobiography of which famous poet?
+(1) U. R. Ananthamurthy
+(2) Poornachandra Tejaswi
+(3) Shivaram Karanth
+(4) Kuvempu
+= 4
+~ "Nenapina Doniyalli" (In the Boat of Memories) is Rashtrakavi Kuvempu's autobiography. Shivaram Karanth's autobiography is "Hucchu Manassina Hattu Mukhagalu".
+
+Q 77 | env | Pollution & Climate Change
+The 29th Conference of Parties (COP) of the United Nations Framework Convention on Climate Change took place at
+(1) Doha
+(2) Copenhagen
+(3) Sharm El Sheikh
+(4) Baku
+= 4
+~ COP29 was held in Baku, Azerbaijan, in November 2024 and agreed a new climate finance goal. Sharm El Sheikh hosted COP27 (2022), Doha COP18 (2012) and Copenhagen COP15 (2009).
+
+Q 78 | geo | World Geography
+Which one of the following is not a form of precipitation?
+(1) Snowfall
+(2) Rainfall
+(3) Fog
+(4) Hail
+= 3
+~ Precipitation is water that falls to the ground from clouds: rain, snow, sleet and hail. Fog is condensation suspended in the air near the ground (a cloud at ground level), so it is not precipitation.
+
+Q 79 | env | Pollution & Climate Change
+Which of the following is not a greenhouse gas?
+(1) Methane
+(2) Water vapour
+(3) Carbon dioxide
+(4) Nitrogen
+= 4
+~ Nitrogen (N₂), 78% of the air, does not absorb infrared radiation, so it is not a greenhouse gas. Water vapour, carbon dioxide and methane are (nitrous oxide, N₂O, is too, but not N₂).
+
+Q 80 | his | Ancient India
+Which was the first metal used by humans?
+(1) Bronze
+(2) Brass
+(3) Copper
+(4) Silver
+= 3
+~ Copper was the first metal people worked, since it occurs in pure form and is easy to shape; this began the Chalcolithic (copper-stone) age. Bronze and brass are alloys of copper made later.
+
+Q 81 | sci | Science & Technology
+What is meant by 'bionics'?
+(1) Study of the relation of an organism to its environment
+(2) Statistical study of biological systems
+(3) Application of mathematics to the study of living things
+(4) Application of the knowledge of biological systems to develop devices or artificial systems
+= 4
+~ Bionics applies how living systems work to engineering, for example artificial limbs, cochlear implants or Velcro modelled on burrs. Option 1 is ecology, option 2 biostatistics and option 3 biomathematics.
+
+Q 82 | pol | Panchayat Raj & Local Bodies
+Who conducts the elections to the Panchayats and Municipalities?
+(1) State Election Commission
+(2) Central Election Commission
+(3) State Government
+(4) Central Government
+= 1
+~ Articles 243K and 243ZA, added by the 73rd and 74th Amendments, give the State Election Commission the power to conduct elections to panchayats and municipalities. The Election Commission of India handles Parliament, state legislatures, President and Vice-President.
+
+Q 83 | env | Forests & Wildlife
+How many tiger reserves are there in Karnataka?
+(1) 4
+(2) 7
+(3) 5
+(4) 6
+= 3
+~ When this paper was set, Karnataka had five tiger reserves: Bandipur, Nagarahole, Bhadra, Kali (Dandeli-Anshi) and Biligiri Ranganatha Temple (BRT).
+
+Q 84 | cur | Sports
+The Olympic symbol consists of ________ interlaced rings.
+(1) 5
+(2) 6
+(3) 3
+(4) 4
+= 1
+~ The Olympic symbol, designed by Pierre de Coubertin in 1913, has five interlaced rings (blue, yellow, black, green and red) standing for the union of the five inhabited continents.
+
+Q 85 | sci | Physics
+The process by which energy is generated in the Sun is
+(1) nuclear fusion of uranium
+(2) nuclear fusion of hydrogen
+(3) nuclear fission of uranium
+(4) nuclear fusion of helium
+= 2
+~ In the Sun's core, hydrogen nuclei fuse into helium (the proton-proton chain), and the small loss of mass becomes energy by E = mc². Fission of uranium powers nuclear reactors, not stars.
+
+Q 86 | pol | Constitution & Polity
+Which Article of the Constitution makes protection of the natural environment a fundamental duty of citizens?
+(1) Article 52A(g)
+(2) Article 51A(f)
+(3) Article 51A(g)
+(4) Article 51A(d)
+= 3
+~ Article 51A(g) asks every citizen to protect and improve the natural environment, including forests, lakes, rivers and wildlife, and to have compassion for living creatures. Article 51A(f) is about preserving the rich heritage of our composite culture.
+
+Q 87 | geo | World Geography
+Climate types are primarily classified on the basis of
+(1) longitude
+(2) latitude
+(3) temperature and precipitation patterns
+(4) water balance
+= 3
+~ Köppen's widely used scheme classifies climates mainly by mean temperature and precipitation and their seasonal pattern, which also shape natural vegetation. Latitude influences climate but is not the basis of classification.
+
+Q 88 | his | Karnataka History
+The Sannati stupa is located in which of the following districts?
+(1) Mysuru
+(2) Chitradurga
+(3) Kalaburagi
+(4) Yadgir
+= 3
+~ Sannati, on the Bhima river in Chittapur taluk of Kalaburagi district, has the remains of a large Buddhist stupa (Ranamandala) with a rare stone portrait of Emperor Ashoka inscribed "Raya Asoka".
+
+Q 89 | env | Forests & Wildlife
+The Green Credit Rules, 2023 have been framed under which of the following Acts?
+(1) The Indian Forest Act, 1927
+(2) Environment (Protection) Act, 1986
+(3) Energy Conservation Act, 2001
+(4) Karnataka Forest Act, 1963
+= 2
+~ The Green Credit Rules, 2023, notified by the environment ministry in October 2023 under the Environment (Protection) Act, 1986, reward voluntary actions such as tree plantation and water conservation with tradable green credits; the Indian Council of Forestry Research and Education administers the programme. (Carbon credits are under the Energy Conservation Act.)
+
+Q 90 | geo | World Geography
+Which of the following are predominantly seasonal winds?
+(1) Cyclonic winds
+(2) Monsoon winds
+(3) Prevailing winds
+(4) Descending winds
+= 2
+~ Monsoon winds reverse direction with the seasons, blowing from sea to land in summer (south-west monsoon in India) and from land to sea in winter. The word comes from the Arabic mausim, season. Prevailing winds such as the trades blow in the same direction all year.
+
+Q 91 | sci | Science & Technology
+In a DGPS survey, DGPS stands for
+(1) Differential Global Positioning System
+(2) Derived Global Positioning System
+(3) Derived Ground Positioning System
+(4) Differential Ground Positioning System
+= 1
+~ Differential GPS uses a fixed base station at a precisely known point to compute errors in the satellite signals and send corrections to field receivers, improving accuracy from metres to centimetres. Forest departments use it to survey and demarcate forest boundaries.
+
+Q 92 | his | Karnataka History
+The Chennakeshava temple at Belur is an example of which school of architecture?
+(1) Vijayanagara School
+(2) Solanki School
+(3) Hoysala School
+(4) Nayaka School
+= 3
+~ The Chennakeshava temple at Belur was built by Hoysala king Vishnuvardhana in 1117, with star-shaped platforms and finely carved soapstone. With Halebidu and Somanathapura it became a UNESCO World Heritage Site in 2023 as the "Sacred Ensembles of the Hoysalas".
+
+Q 93 | pol | Constitution & Polity
+Who is considered 'the Guardian of the Public Purse'?
+(1) Public Accounts Committee
+(2) The President
+(3) Parliament
+(4) Comptroller and Auditor General of India
+= 4
+~ The Comptroller and Auditor General (Article 148) audits all receipts and spending of the Union and the states and reports to Parliament and the legislatures, so he is called the guardian of the public purse.
+
+Q 94 | env | Forests & Wildlife
+The Institute of Wood Science and Technology (IWST) under ICFRE is located at
+(1) Chennai
+(2) Hyderabad
+(3) Mysuru
+(4) Bengaluru
+= 4
+~ The Institute of Wood Science and Technology, one of the institutes of the Indian Council of Forestry Research and Education, is at Malleswaram, Bengaluru; it is known for research on sandalwood and wood products.
+
+Q 95 | env | Forests & Wildlife
+About the M-STrIPES system launched by the NTCA, which of the following statement/s is/are true?
+a. M-STrIPES stands for Monitoring System for Tigers – Intensive Protection and Ecological Status.
+b. It was created to help wildlife managers conduct efficient patrols.
+(1) Both a and b
+(2) Neither a nor b
+(3) Only a
+(4) Only b
+= 1
+~ M-STrIPES (Monitoring System for Tigers – Intensive Protection and Ecological Status), developed by the National Tiger Conservation Authority with the Wildlife Institute of India, is a GPS-based mobile app that records patrol routes, wildlife sightings and threats so managers can plan patrols better.
+
+Q 96 | pol | Constitution & Polity
+As per Article 79 of the Constitution of India, Parliament for the Union shall consist of the following:
+a. The President
+b. The Council of States (Rajya Sabha)
+c. The House of the People (Lok Sabha)
+(1) Only a and b
+(2) Only b and c
+(3) Only a
+(4) All of the above
+= 4
+~ Article 79: there shall be a Parliament for the Union which shall consist of the President and two Houses, the Council of States and the House of the People. The President is part of Parliament though not a member of either House.
+
+Q 97 | his | Ancient India
+The Great Bath of the Harappan Civilisation is found at
+(1) Mohenjodaro
+(2) Ropar
+(3) Kalibangan
+(4) Harappa
+= 1
+~ The Great Bath, a large brick tank made watertight with bitumen and probably used for ritual bathing, is in the citadel of Mohenjodaro (Sindh, Pakistan).
+
+Q 98 | env | Forests & Wildlife
+Which of the following organisations conducts the survey and assessment of forest resources in the country?
+(1) Indian Council of Forestry Research and Education
+(2) Forest Survey of India
+(3) Wildlife Institute of India
+(4) Institute of Wood Science and Technology
+= 2
+~ The Forest Survey of India (Dehradun, set up in 1981) assesses the country's forest and tree cover, mainly through satellite data, and publishes the biennial India State of Forest Report.
+
+Q 99 | sci | Chemistry
+Which of the following is an example of a physical change?
+(1) Burning of coal
+(2) Souring of cream
+(3) Rusting of iron
+(4) Freezing of water
+= 4
+~ Freezing changes water's state, not its substance; ice melts back into water, so it is a physical change. Burning, souring and rusting make new substances and are chemical changes.
+
+Q 100 | his | Art & Culture
+Which of the following statement/s is/are correct?
+1. Yakshagana is a popular art form of the state of Karnataka.
+2. A typical Yakshagana performance consists of two parties, namely the mummela and the himmela.
+(1) 2 only
+(2) Both 1 and 2
+(3) 1 only
+(4) None of the above
+= 2
+~ Yakshagana is the folk theatre of coastal and Malnad Karnataka. A performance has the himmela (background group: the bhagavata who sings and narrates, with chande and maddale drummers) and the mummela (the costumed actors and dancers on stage).

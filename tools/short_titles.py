@@ -41,6 +41,7 @@ EXAM_HOME_TITLES = {
     'ibps-so': 'IBPS SO Mock Test 2026 – Prelims Mocks, English & Hindi',
     'jkssb-je-civil': 'JKSSB JE Civil Previous Year Question Papers with Answers',
     'jkssb-junior-assistant': 'JKSSB Junior Assistant Previous Year Question Paper with Answers',
+    'kfd-beat-forester': 'Karnataka Beat Forester Previous Year Question Papers with Answers',
     'kerala-psc': 'Kerala PSC Previous Year Question Papers with Answers',
     'karnataka-cst': 'Karnataka CST Previous Year Questions with Answers',
     'kea-ao-aao': 'KEA AO & AAO Previous Year Questions with Answers',
