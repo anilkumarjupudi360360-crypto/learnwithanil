@@ -2366,6 +2366,35 @@ NEW['kerala-psc-exams-2026.html'] = dict(   # Anil, 22 Dec 2026 (Kerala PSC adde
     ])
 ASOF_PAGE['kerala-psc-exams-2026.html'] = '22 December 2026'
 
+NEW['rajasthan-rssb-exams-2026.html'] = dict(   # Anil, 23 Dec 2026 (Rajasthan RSSB added); facts from RSSB's master papers and final keys on rssb.rajasthan.gov.in
+    exam='rajasthan-rssb', board='RSSB', site='rssb.rajasthan.gov.in', crumb='RSSB Patwari, LDC, VDO & 4th Grade', faq_asof='23 December 2026',
+    title='Rajasthan Patwari, LDC, VDO & 4th Grade Exams – Dates, Pattern, Answer Keys & Previous Papers | Learn with Anil',
+    desc='RSSB (Rajasthan Staff Selection Board) exams for Patwari (17 August 2025), VDO (2 November 2025), 4th Grade (19-21 September 2025) and LDC / '
+         'Junior Assistant (5 July 2026): paper codes, the exam pattern and the papers with RSSB\'s final keys to practise.',
+    h1='Rajasthan RSSB exams: Patwari, LDC, VDO and 4th Grade',
+    lede='The Rajasthan Staff Selection Board (RSSB, formerly RSMSSB) publishes each master question paper and its primary and final answer keys on '
+         'rssb.rajasthan.gov.in. Below: the recent papers that are on Learn with Anil, the exam pattern, and links to practise them.',
+    pdf='https://rssb.rajasthan.gov.in/answerkeys', pdfname='RSSB answer keys, rssb.rajasthan.gov.in',
+    sections=[
+      ('Papers on Learn with Anil', 'table', [
+        ('Patwari 2025 (SPZ8 and DQ69)', '17 August 2025, two shifts; final key 5 December 2025'),
+        ('Fourth Class Employee (DS22)', '19 September 2025, morning shift; final key 21 January 2026'),
+        ('Village Development Officer 2025 (K23L)', '2 November 2025; final key 23 December 2025'),
+        ('LDC Grade-II / Junior Assistant 2026 (Paper I DG28, Paper II BB6)', '5 July 2026; final keys 29 September 2026'),
+      ]),
+      ('Exam pattern', 'list', [
+        'Objective OMR papers printed in Hindi and English.',
+        'One-third of the marks of a question is cut for a wrong answer.',
+        'Each question has a fifth bubble, (E) "Question not attempted", which must be filled for a question left blank.']),
+    ],
+    faqs=[
+      ('Where does RSSB publish answer keys?', 'On rssb.rajasthan.gov.in under Answer Key: the primary key comes first, objections are taken online, and the final key follows. The master question papers are under Question Paper.'),
+      ('Is there negative marking in RSSB exams?', 'Yes. One-third of the marks of a question is deducted for each wrong answer.'),
+      ('Are RSSB papers in Hindi?', 'Yes. The papers are printed in Hindi and English (language papers are printed in their own language).'),
+      ('Where can I practise RSSB previous papers?', 'On Learn with Anil: Patwari 2025 (both shifts), LDC / Junior Assistant 2026 (Paper I and II), VDO 2025 and 4th Grade, RSSB\'s own papers with final keys, explanations and timed mock tests.'),
+    ])
+ASOF_PAGE['rajasthan-rssb-exams-2026.html'] = '23 December 2026'
+
 NEW['ap-high-court-notification-2026.html'] = dict(   # Anil, 22 Dec 2026 (new exam AP High Court); facts from the High Court's Notification No.01/2026/Estt., dated 20.03.2026, and its notices of 19 May, 28 May and 19 Dec 2026 on aphc.gov.in, read on 22 Dec 2026
     exam='ap-high-court', board='High Court of A.P.', site='aphc.gov.in', crumb='AP High Court Notification 2026', faq_asof='22 December 2026',
     title='AP High Court Notification 2026: 300 Posts (Assistant, Examiner, Typist, Copyist, DEO, Section Officer), Exam Pattern, Final Key & Papers | Learn with Anil',
