@@ -66,6 +66,10 @@ SLUGS = {
     'mgcca-en': 'mpsc-group-c-current-affairs-2026-book',   # 19 Dec 2026
     'kfsca-en': 'karnataka-current-affairs-2026-kea-fda-sda-book',   # 18 Dec 2026
     'ntpcca-en': 'rrb-ntpc-current-affairs-2026-book',   # 18 Dec 2026
+    'kaoent-en': 'agricultural-entomology-for-kea-ao-and-aao-book',   # 23 Dec 2026
+    'kaopath-en': 'plant-pathology-for-kea-ao-and-aao-book',   # 23 Dec 2026
+    'kaogpb-en': 'genetics-plant-breeding-seed-science-and-biotechnology-for-kea-ao-and-aao-book',   # 23 Dec 2026
+    'kaoagro-en': 'agronomy-for-kea-ao-and-aao-book',   # 23 Dec 2026
 }
 CSS = ('<style>.bk-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px;margin:14px 0 26px}'
        '.bk{border:1px solid #d8dee9;border-radius:12px;padding:12px;background:#fff;display:flex;flex-direction:column;gap:6px}'
