@@ -3133,17 +3133,21 @@ KLP_PAPERS = [
        title='Kerala PSC Accountant / Junior Accountant / Accounts Clerk Exam 2026 (25 April) Question Paper 041/2026', notif='Kerala PSC question paper 041/2026 · Booklet A',
        held='25 April 2026', key="Kerala PSC's final answer key", fmt='mcq', slug='kerala-psc-accountant-2026-question-paper-with-answers',
        kwname='Kerala PSC Accountant 2026', blurb=KLP_BLURB, mins=75),
+  dict(id='kb26', file='kerala-psc-ldc-assistant-2026.txt', year=2026, stage='Written', short='LDC / Assistant / Sergeant 2026 · 25 July',
+       title='Kerala PSC LDC, Assistant, Assistant Manager & Sergeant Exam 2026 (25 July) Question Paper 069/2026', notif='Kerala PSC question paper 069/2026 · Booklet A',
+       held='25 July 2026', key="Kerala PSC's final answer key", fmt='mcq', slug='kerala-psc-ldc-assistant-2026-question-paper-with-answers',
+       kwname='Kerala PSC LDC Assistant 2026', blurb=KLP_BLURB, mins=75),
 ]
 KLP_SUBJECTS = [
   ('hist', 'History', 'history', ['Ancient India', 'Medieval India', 'Modern India', 'World History']),
   ('kerala', 'Kerala: History, Renaissance & Culture', 'kerala', ['Kerala History', 'Kerala Renaissance', 'Kerala Geography', 'Kerala Heritage', 'Kerala Economy',
-                                                                  'Kerala Welfare Schemes', 'Arts & Literature', 'Literature & Awards', 'Cinema', 'Sports']),
+                                                                  'Kerala Welfare Schemes', 'Kerala Governance', 'Arts & Literature', 'Literature & Awards', 'Cinema', 'Sports']),
   ('geo', 'Geography', 'geography', ['Physical Geography', 'Indian Geography', 'World Geography', 'Climate & Environment', 'Environment & Ecology',
                                      'Maps & Representation', 'Minerals', 'Crops', 'Disaster Management', 'Energy Resources']),
   ('eco', 'Economy', 'economy', ['Indian Economy', 'Planning', 'Agriculture', 'Money & Banking', 'Public Finance', 'Schemes', 'Microeconomics', 'Macroeconomics']),
   ('pol', 'Constitution & Polity', 'constitution-polity', ['Indian Constitution', 'Polity & Governance', 'Elections', 'Human Rights', 'Consumer Rights',
-                                                           'Right to Information', 'National Symbols']),
-  ('ca', 'Current Affairs', 'current-affairs', ['Kerala Current Affairs', 'National Current Affairs', 'Environment Current Affairs', 'Sports Current Affairs']),
+                                                           'Right to Information', 'National Symbols', 'Social Legislation']),
+  ('ca', 'Current Affairs', 'current-affairs', ['Kerala Current Affairs', 'National Current Affairs', 'International Current Affairs', 'Environment Current Affairs', 'Sports Current Affairs']),
   ('sci', 'Science', 'science', ['Physics', 'Chemistry', 'Biology', 'Health', 'Environment', 'Energy & Environment', 'Crop Varieties', 'Space',
                                  'Nature of Science', 'Science & Technology Policy']),
   ('it', 'Computers', 'computers', ['Computer Fundamentals', 'Operating Systems', 'Networking', 'Cyber Security']),
@@ -3179,7 +3183,7 @@ def FAQ_KLP(total, npapers):
       ('Where can I get Kerala PSC previous year question papers with answers?',
        f'This page has {total} questions from {npapers} Kerala PSC OMR papers of 2026: the Degree Level Preliminary (048/2026, 16 May), two Last '
        'Grade Servants, Storeman and LDC SSLC-level Preliminary papers (066/2026, 18 July, and 072/2026, 1 August), the Police Constable / Woman '
-       'Police Constable test (58/2026, 20 June) and the Accountant / Junior Accountant test (041/2026, 25 April). Each is Kerala PSC\'s own '
+       'Police Constable test (58/2026, 20 June), the LDC / Assistant / Sergeant test (069/2026, 25 July) and the Accountant / Junior Accountant test (041/2026, 25 April). Each is Kerala PSC\'s own '
        'Booklet A, with every answer from its final answer key and an explanation.'),
       ('Are the answers official?',
        'Yes. Every answer is from Kerala PSC\'s final answer key for Booklet A, published on keralapsc.gov.in. Questions the PSC deleted are left out. '
@@ -6803,7 +6807,7 @@ def exam_confs():
            aka_short='Kerala Public Service Commission (KPSC): LDC, LGS, Degree Level & Police Constable',
            l2line='കേരള പി.എസ്.സി. മുൻവർഷ ചോദ്യപേപ്പറുകൾ — പി.എസ്.സി.യുടെ അന്തിമ ഉത്തരസൂചികയോടെ, മലയാളത്തിലും ഇംഗ്ലീഷിലും.',
            desc=lambda t: (f"Kerala PSC previous year question papers with answers: LGS/Storeman/LDC SSLC-level Preliminary 066/2026 and 072/2026, "
-                           f"Degree Level Preliminary 048/2026, Police Constable 58/2026 and Accountant 041/2026 (Kerala PSC's own booklets), {t:,} questions in English and Malayalam with "
+                           f"Degree Level Preliminary 048/2026, Police Constable 58/2026, LDC / Assistant 069/2026 and Accountant 041/2026 (Kerala PSC's own booklets), {t:,} questions in English and Malayalam with "
                            f"the PSC's final keys and explanations; Kerala renaissance, GK, maths and law subject-wise practice and 75-minute mock tests."),
            eyebrow='Kerala PSC · LDC, LGS, Degree Level & Police',
            papers_note=("Each paper is Kerala PSC's own Question Booklet A (published on keralapsc.gov.in with its answer keys), with every answer from the "
