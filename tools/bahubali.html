@@ -821,7 +821,7 @@ async function passUnlock(manual){
     const r = await (await fetch(P.api, {method:"POST", headers:{"Content-Type":"text/plain;charset=utf-8"},
       body: JSON.stringify({action:"mock", exam:P.exam, id:"bb-code", phone:ST.phone, email:ST.email||"", device:device()})})).json();
     if(r && r.ok && r.key){ await tryCode(r.key); setStr(CKEY, norm(r.key)); if(manual){ m.className = "msg ok"; m.textContent = "Unlocked with your All-in-One Pass!"; } track("bahubali_unlock", {via:"pass"}); return true; }
-    if(manual){ m.className = "msg err"; m.innerHTML = (r && r.need) ? `No active All-in-One Pass for ${esc(ST.phone)} yet. <a href="${P.app}?buy=pyq">Get it for ₹${P.price}</a>; if you just paid, wait a minute and try again.` : esc((r && r.error) || "Could not check. Please try again."); }
+    if(manual){ m.className = "msg err"; m.innerHTML = (r && r.need) ? `No active All-in-One Pass for ${esc(ST.phone)} yet. <a href="${P.app}?buy=pyq">Get the All-in-One Pass</a>; if you just paid, wait a minute and try again.` : esc((r && r.error) || "Could not check. Please try again."); }
   }catch(_){ if(manual){ m.className = "msg err"; m.textContent = "No connection. Please try again."; } }
   return false;
 }

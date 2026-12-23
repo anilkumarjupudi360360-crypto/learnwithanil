@@ -7514,7 +7514,7 @@ def main():
                                 + (f', and {_nm:,} mock test questions in the {_mk.get("name", "")} test series' + (f' ({_mk["n"]} full-length mocks of {_mk["qn"]} questions each)' if 'mocks' not in _mk else f' ({len(_mk["mocks"])} mocks)' if not any(m.get('series') for m in _mk['mocks'])
                                    else f' ({_mk["n"]} Paper 1 mocks and {sum(1 for m in _mk["mocks"] if m.get("series"))} Paper 2 {_mk["dual"]["seo_what"].replace("Paper 2 ", "")} mocks)' if _mk.get('dual')
                                    else f' ({_mk["n"]} Prelims mocks and {sum(1 for m in _mk["mocks"] if m.get("series"))} Mains papers)') + (', counting the mocks still to be released' if not ('mocks' in _mk and all(m.get('live') for m in _mk['mocks'])) else '') if _nm else '')
-                                + '. All of it is included in the one ₹149 All-in-One Pass.')]
+                                + '. All of it is included in the one All-in-One Pass.')]
         faq_html = ''.join(f'<details><summary>{esc(qq)}</summary><p>{esc(aa)}</p></details>' for qq, aa in faq)
         if conf.get('faq_page'):   # an exam's own long FAQ page (KEA FDA & SDA, 6 Dec 2026: tools/kea_faq.py)
             faq_html += f'<p style="margin:12px 0 0;font-weight:600"><a href="{conf["faq_page"]}">More questions students ask about {esc(conf.get("seo") or conf["name"])}, answered →</a></p>'
@@ -9903,7 +9903,7 @@ def static_topbar(conf, head_all, cur=None):
     return (f'<header class="tb"><div class="wrap"><a class="brand" href="/" aria-label="Learn with Anil, all exams"><span class="bm" aria-hidden="true">LA</span>'
             f'<span class="bt"><b>Learn with Anil</b><span>{"MCQs for every class" if conf and conf.get("ncert") else "PYQs for every exam"}</span></span></a>'
             f'<nav class="tbn" aria-label="Main">{nav}</nav>'
-            f'<a class="hsub" id="hsub" href="{pb}?buy=pyq" title="One ₹{PAY["pyq_price"]} payment opens every PYQ, mock test and book on the site for 12 months">Subscribe ₹{PAY["pyq_price"]}</a></div></header>')
+            f'<a class="hsub" id="hsub" href="{pb}?buy=pyq" title="One ₹{PAY["pyq_price"]} payment opens every PYQ, mock test and book on the site for 12 months">Subscribe</a></div></header>')
 
 
 def static_crumbs(crumbs):
@@ -12664,7 +12664,7 @@ def mains_section(conf, books):
             f'<a class="card notes-promo" href="#mains"><div class="np-copy"><p class="eyebrow">New · Group-1 Mains</p><h2>Answer Writing Tool Kit</h2>'
             f'<p>Every Mains question of 2020, 2023 and 2025 for Papers I to IV, sorted by syllabus: how many came from each part, the exact questions, '
             f'and {sum(b["practice"] for b in books)} practice questions including recent news. Four PDF books by Jupudi Anil Kumar.</p>'
-            f'<span class="etile-price" data-paidtxt="✓ Included in your All-in-One Pass · tap to download">🔒 Included in the All-in-One Pass (₹{PAY["pyq_price"]} once, for everything)</span></div>'
+            f'<span class="etile-price" data-paidtxt="✓ Included in your All-in-One Pass · tap to download">🔒 Included in the All-in-One Pass</span></div>'
             f'<div class="np-covers" aria-hidden="true">{covers}</div></a>')
 
 
@@ -12709,7 +12709,7 @@ if _eos: NOTIFS['appsc-eo-grade-3-syllabus-2026.html'] = _eos
 # Anil, 26 Oct 2026: "one ₹149 = everything". The ₹149 All-in-One Pass opens every previous paper, every mock test series
 # (Mission Khaki SI & Constable, Mission CGL, Bahubali, and the series still to come) and the study books. Mock packs,
 # the combo, the Bahubali series and the books are no longer sold on their own (nobody had bought one).
-INCL = 'Included in the ₹149 All-in-One Pass'   # price line on every mock pack, test series and book (₹149 = PAY["pyq_price"])
+INCL = 'Included in the All-in-One Pass'   # price line on every mock pack, test series and book (₹149 = PAY["pyq_price"])
 EVERYTHING = ('every previous paper of every exam on the site (and exams added later), every mock test series '
               '(Mission Khaki for TS SI and Constable, Mission CGL, the Bahubali Group-II Mains tests, and new series as they come) '
               'and the study books (AP Economy notes, Science &amp; Technology for Mains, the Group-1 Mains tool kit)')
@@ -14141,9 +14141,9 @@ def tiles_html(conf, papers, questions, extra_links, mains=()):
           f'<span class="etile-p">{n:,} questions from {conf.get("frompapers") or str(len(papers)) + " official paper" + ("s" if len(papers) > 1 else "")}, with answers and explanations, as quizzes and timed tests'
           f'{", and as PDFs to download" if BOOKLETS.get(conf["id"]) else ""}. '
           f'One pass for every exam.</span>'
-          + (f'<span class="etile-price">✓ {FREE_PAPERS_TXT[conf["id"]][2]} · {FREE_PAPERS_TXT[conf["id"]][3]} &amp; explanations with the ₹{PAY["pyq_price"]} All-in-One Pass</span></a>' if conf['id'] in FREE_PYQ and conf['id'] in FREE_PAPERS else
-             f'<span class="etile-price">✓ Free to attempt · explanations with the ₹{PAY["pyq_price"]} All-in-One Pass</span></a>' if conf['id'] in FREE_PYQ else
-             f'<span class="etile-price" data-paidtxt="✓ Unlocked · your All-in-One Pass is active">🔒 ₹{PAY["pyq_price"]} once · every exam, mock &amp; book · 12 months</span></a>'))
+          + (f'<span class="etile-price">✓ {FREE_PAPERS_TXT[conf["id"]][2]} · {FREE_PAPERS_TXT[conf["id"]][3]} &amp; explanations with the All-in-One Pass</span></a>' if conf['id'] in FREE_PYQ and conf['id'] in FREE_PAPERS else
+             f'<span class="etile-price">✓ Free to attempt · explanations with the All-in-One Pass</span></a>' if conf['id'] in FREE_PYQ else
+             f'<span class="etile-price" data-paidtxt="✓ Unlocked · your All-in-One Pass is active">🔒 Unlock</span></a>'))
     if mk and BB_URL and conf['id'] == 'appsc-group-2':
         # Anil, 8 Nov 2026: "in bahubali create 2 tiles...prelims and mains...and then in those tiles....pls add them"
         import bahubali
@@ -14255,7 +14255,7 @@ def buy_box(conf, kind):
     pb = conf['pb']
     if kind == 'pyq':
         price, name = PAY['pyq_price'], 'All-in-One Pass · all exams'
-        what = (f'<b>One payment of ₹{PAY["pyq_price"]} for the whole website:</b> {EVERYTHING}, not just {esc(conf["seo"])}. '
+        what = (f'<b>One pass unlocks the whole website:</b> {EVERYTHING}, not just {esc(conf["seo"])}. '
                 f'Every answer and explanation, practice quizzes and timed tests, PYQ sectionals, topic-wise quizzes and My Mistakes practice.')
         valid = PYQ_VALID
     elif kind == 'combo':
@@ -14266,8 +14266,8 @@ def buy_box(conf, kind):
         what = (esc(mk['summary']) + f' <b>{INCL}</b>, together with every previous paper of every exam, the other mock test series and the study books. '
                 'Nothing else to buy.')
         valid = PYQ_VALID
-    return (f'<div class="buy"><div><b>{esc(name)}</b><p>{what}</p><p class="muted">₹{price} · {valid} · pay by UPI, card or net banking</p></div>'
-            f'<a class="cta" href="{pb}?buy=pyq">Get it for ₹{price}</a></div>')
+    return (f'<div class="buy"><div><b>{esc(name)}</b><p>{what}</p><p class="muted">One pass for everything · {valid}</p></div>'
+            f'<a class="cta" href="{pb}?buy=pyq">🔒 Unlock</a></div>')
 
 
 def plans_html(conf):
@@ -14289,7 +14289,7 @@ def plans_html(conf):
             'Plans are linked to the phone number and email you register with, on up to 3 devices; pay with the same details.</p>')
 
 
-TOOLS_NOTE = 'Included in the ₹149 All-in-One Pass, with every previous paper and every mock test series.'
+TOOLS_NOTE = 'Included in the All-in-One Pass, with every previous paper and every mock test series.'
 
 
 FEATURES = {   # how the practice tools work (shown on the PYQs and mock-test pages; the app pages are /<exam>/<view>/)
@@ -14371,8 +14371,8 @@ def free_sample_html(conf, papers, questions, qs):
             '<ol class="qs">' + ''.join(items) + '</ol>'
             '<p class="sscore" aria-live="polite" hidden></p>'
             f'<div class="buy"><div><b>Liked these? Practise all {len(questions):,} {esc(seo)} questions</b>'
-            f'<p>One ₹{PAY["pyq_price"]} All-in-One Pass opens every previous paper of every exam on Learn with Anil for 12 months, with answers, explanations, quizzes and timed tests.</p></div>'
-            f'<a class="cta" href="{pb}?buy=pyq">Get everything for ₹{PAY["pyq_price"]}</a></div></section>' + SAMPLE_JS)
+            f'<p>One All-in-One Pass opens every previous paper of every exam on Learn with Anil for 12 months, with answers, explanations, quizzes and timed tests.</p></div>'
+            f'<a class="cta" href="{pb}?buy=pyq">🔒 Unlock everything</a></div></section>' + SAMPLE_JS)
 
 
 SAMPLE_JS = """<script>(function(){var s=document.getElementById("free-sample");if(!s)return;var sc=s.querySelector(".sscore"),tot=s.querySelectorAll(".sq").length,got=0,done=0;
@@ -14417,13 +14417,13 @@ def pyq_page(conf, papers, questions):
     allp = ps + sorted(extra, key=lambda p: (-p['year'], p['id']))
     others = [(x, h) for x, h in PAY.get('exam_links', []) if x != seo and h.strip('/') not in MOCKONLY | {'tgpsc-endowment-officer'}]   # SBI PO / IBPS SO have no PYQs page
     sample = free_sample(conf, papers, questions)
-    course = (f'<section class="course"><div class="chead"><div><p class="ck">All-in-One Pass · ₹{PAY["pyq_price"]} once · every exam, mock test &amp; book</p>'
+    course = (f'<section class="course"><div class="chead"><div><p class="ck">🔒 All-in-One Pass · one pass for every exam, mock test &amp; book</p>'
               f'<h2>Every previous paper, one pass</h2>'
-              f'<p>One payment of ₹{PAY["pyq_price"]} for the whole website, valid for 12 months. Every answer and explanation in {"English" if allp and all(p.get("en_only") for p in allp) else "English and " + esc(l2["name"])}, '
+              f'<p>One payment unlocks the whole website, valid for 12 months. Every answer and explanation in {"English" if allp and all(p.get("en_only") for p in allp) else "English and " + esc(l2["name"])}, '
               f'practice question by question, timed tests, PYQ sectionals, subject and topic quizzes, and all study tools. '
               + ('Every paper runs with its real time limit (' + ', '.join(f'{m} minutes for {esc(st)}' for st, m in dict.fromkeys((p['stage'], p['mins']) for p in allp if p.get('mins'))) + ') on a timer that you can switch off and on at the top of the screen.</p></div>'
                  if allp and allp[0].get('mins') else 'Every paper runs with a timer (1 minute per question) that you can switch off and on at the top of the screen.</p></div>') +
-              f'<div class="cbuy"><a class="cta" href="{pb}?buy=pyq">Get everything for ₹{PAY["pyq_price"]}</a>'
+              f'<div class="cbuy"><a class="cta" href="{pb}?buy=pyq">🔒 Unlock everything</a>'
               + (f'<a class="try" href="#free-sample">Try {len(sample)} free questions first ↓</a>' if sample else '') + '</div></div>'
               + (f'<p style="margin:10px 0;padding:10px 12px;border-radius:10px;background:#E8F6EE;border:1px solid #9FD8B8"><b>📄 New: download every paper as a PDF</b> — '
                  + (f'{esc(conf["board"])}\'s original question paper, as printed, with {esc(conf["board"])}\'s final answers marked on it.' if all(v.get('orig') == 2 for v in paper_bks(conf)) else
@@ -14434,7 +14434,7 @@ def pyq_page(conf, papers, questions):
                  + ' Tap <b>⬇ Download PDF</b> under any paper below (with the All-in-One Pass).</p>'
                  if BOOKLETS.get(conf['id']) else '') +
               f'<h3>{esc(seo)} papers in this course ({len(allp)} papers, {len(questions):,} questions)</h3><div class="tlist">' + ''.join(row(p) for p in allp) + '</div>'
-              + (f'<h3>Also in the same ₹{PAY["pyq_price"]} pass</h3><p>Every paper of these exams, and of every exam added to the site later:</p>'
+              + (f'<h3>Also in the same pass</h3><p>Every paper of these exams, and of every exam added to the site later:</p>'
                  '<nav class="toc">' + ''.join(f'<a href="{h}pyqs.html">{esc(x)}</a>' for x, h in others) + '</nav>' if others else '')
               + '</section>')
     banner = (f'<p class="card" style="padding:14px 16px;margin:0 0 16px;background:#E8F6EE;border:1px solid #9FD8B8;font-size:16px"><b>🎉 {esc((FREE_PAPERS_NOTE.format(free=ftx[0], locked=ftx[1], price=PAY["pyq_price"]) if part else FREE_PYQ_NOTE.format(seo=seo, price=PAY["pyq_price"])))}</b></p>'
@@ -14547,7 +14547,7 @@ def sectional_page(conf, papers, questions):
         lede = esc(f'Practise {seo} one section at a time with the real time limit: the sections of every {mk["name"]} mock.')
         return rel, static_page(0 if conf['dir'] else 1, title, desc, can, f'{seo} sectional tests', lede, body,
                                 [('Home', SITE_URL + '/'), (conf['name'], SITE_URL + pb), ('Sectional tests', can)], conf)
-    body = (f'<h2>PYQ sectionals</h2><p>Each test has every real previous question from one subject, in one go, with a timer. 🔒 Opens with the ₹{PAY["pyq_price"]} All-in-One Pass, which also opens every mock test series and the study books.</p>'
+    body = (f'<h2>PYQ sectionals</h2><p>Each test has every real previous question from one subject, in one go, with a timer. 🔒 Opens with the All-in-One Pass, which also opens every mock test series and the study books.</p>'
             '<ol class="qs">' + rows + '</ol>' + sec_pdfs_html(conf) + buy_box(conf, 'pyq') + mock_part + '<h2>Plans</h2>' + plans_html(conf)
             + (pdf_inline_js(conf) if sec_pdfs_html(conf) else ''))
     lede = esc(f'Practise {seo} one section at a time: timed tests from real previous questions in every subject'
@@ -14566,7 +14566,7 @@ def inapp_mocks(conf, papers):
                 '<li><b>Start</b> is the exam-style test: answer, mark for review, and see your score with every answer and explanation when you submit.</li>'
                 '<li>The green <b>TIMER</b> switch at the top turns the timer off and on again. The timer also pauses while you are away from the test.</li>'
                 '<li>When you finish you get your score, accuracy and a topic-wise analysis, with the correct answer and an explanation for every question.</li>'
-                f'<li>Every mock opens with the All-in-One Pass (₹{PAY["pyq_price"]} for every exam on the site, 12 months).</li></ul>')
+                f'<li>Every mock opens with the All-in-One Pass (one pass for every exam on the site, 12 months).</li></ul>')
     return (pack + (f'<p class="note">{esc(info)}</p>' if info else '')
             + (('<h2>Practice sets of real exam questions as timed tests</h2>' if conf['id'] == 'olm' else '<h2>Real previous papers as mock tests</h2>') + rows if rows and not conf.get('mockonly') else '')
             + '<h2>How the mock test works</h2><ul>'
@@ -14576,7 +14576,7 @@ def inapp_mocks(conf, papers):
             '<li><b>Start</b> is the exam-style test: answer, mark for review, and see your score with every answer and explanation when you submit.</li>'
             '<li>The green <b>TIMER</b> switch at the top turns the timer off and on again. The timer also pauses while you are away from the test.</li>'
             '<li>When you finish you get your score, accuracy and a topic-wise analysis, with the correct answer and an explanation for every question. Wrong answers go to your Mistakes notebook.</li>'
-            f'<li>Everything here opens with the All-in-One Pass (₹{PAY["pyq_price"]} for every exam on the site, 12 months){"; the same pass opens " + esc(mk["name"]) if mk else ""}.</li></ul>')
+            f'<li>Everything here opens with the All-in-One Pass (one pass for every exam on the site, 12 months){"; the same pass opens " + esc(mk["name"]) if mk else ""}.</li></ul>')
 
 
 def inapp_sectionals(conf, papers, questions):
@@ -14636,7 +14636,7 @@ def sec_pdfs_html(conf):
     pb = conf['pb']
     return (f'<section class="card" style="padding:14px 16px;margin:16px 0;background:#E8F6EE;border:1px solid #9FD8B8"><h2 style="margin-top:0">📄 Subject-wise PYQ PDFs</h2>'
             f'<p>Every previous {esc(conf["seo"])} Prelims question of one subject in one PDF, topic by topic, in English and {esc(conf["l2"]["name"])}, '
-            f'with the official answer and an explanation for each. 🔒 With the ₹{PAY["pyq_price"]} All-in-One Pass.</p><p>'
+            f'with the official answer and an explanation for each. 🔒 With the All-in-One Pass.</p><p>'
             + ' '.join(f'<a class="mbtn mpdf" href="{pb}?pdf={k}"{pdf_attrs(conf, k)}><span class="lk" aria-hidden="true">🔒 </span>⬇ {esc(v["sec"])} · {v.get("n", "")} questions · {v["pages"]} pages</a>' for k, v in bs)
             + '</p></section>')
 
@@ -14913,7 +14913,7 @@ def dsc_mock_post_page(conf, papers, post):
                      + ''.join(f'<a class="mchip" href="{pb}?sec={k}">{esc(names.get(k, k))}</a> ' for k in post['subj'] if k in names) + '</p>')
     body += ('<h2>How the tests work</h2><ul><li>Questions in English and Telugu; switch the language at the top of the test.</li>'
              '<li><b>Start</b> is the exam-style test with a timer: answer, mark for review, and see your score, accuracy and every answer with its explanation when you submit.</li>'
-             f'<li>Every test opens with the All-in-One Pass (₹{PAY["pyq_price"]} for every exam on the site, 12 months). Register once with your phone number.</li></ul>')
+             f'<li>Every test opens with the All-in-One Pass (one pass for every exam on the site, 12 months). Register once with your phone number.</li></ul>')
     body += (f'<p style="margin-top:14px"><a href="{base}{post["slug"]}.html">Everything for {esc(short)}: exam pattern, posts, papers and PDFs →</a></p>'
              f'<h2>Test series for other AP DSC posts</h2><nav class="toc">'
              + ''.join(f'<a href="{base}{x["slug"]}-mock-test.html">{esc(x["short"])}</a>' for x in DSC_POSTS if x is not post)
@@ -14974,7 +14974,7 @@ def dsc_post_page(conf, papers, questions, post):
         names = {k: n for k, n, *_ in conf['subjects']}
         body += ('<h2>Practise subject by subject</h2><p>Every AP DSC previous question of a subject as one timed sectional test:</p><p>'
                  + ''.join(f'<a class="mchip" href="{pb}?sec={k}">{esc(names.get(k, k))}</a> ' for k in post['subj'] if k in names) + '</p>')
-    body += (f'<p style="margin-top:18px"><a class="cta" href="{pb}?buy=pyq">Get everything for ₹{PAY["pyq_price"]}</a> <span class="muted">One All-in-One Pass: every AP DSC paper, '
+    body += (f'<p style="margin-top:18px"><a class="cta" href="{pb}?buy=pyq">🔒 Unlock everything</a> <span class="muted">One All-in-One Pass: every AP DSC paper, '
              f'every mock and every other exam on the site, 12 months.</span></p>')
     body += ('<h2>Other AP DSC posts</h2><nav class="toc">' + ''.join(f'<a href="{pb}{x["slug"]}.html">{esc(x["short"])}</a>' for x in DSC_POSTS if x is not post) + '</nav>'
              + dsc_photo_credits([post['slug']], 'Photo (cropped) via Wikimedia Commons: ')
@@ -15025,7 +15025,7 @@ def mock_page(conf, papers, questions):
                 f'<li>Questions appear in English and {esc(l2["name"])} (the English Language section in English only). Switch language with the buttons at the top.</li>'
                 '<li><b>Start</b> is the exam-style test: answer, mark for review, and see your score with every answer and explanation when you submit.</li>'
                 '<li>When you finish you get your score, accuracy and a topic-wise analysis, with the correct answer and an explanation for every question.</li>'
-                f'<li>Every mock opens with the All-in-One Pass (₹{PAY["pyq_price"]} for every exam on the site, 12 months). Register once with your phone number.</li></ul>'
+                f'<li>Every mock opens with the All-in-One Pass (one pass for every exam on the site, 12 months). Register once with your phone number.</li></ul>'
                 + '<h2>Plans</h2>' + plans_html(conf)
                 + f'<p><a class="cta alt" href="{pb}sectional-tests.html">Sectional tests</a></p>')
         lede = esc(f'{mk["title"]}: new questions by Learn with Anil in the real exam pattern, with an explanation for every answer.')
@@ -15038,7 +15038,7 @@ def mock_page(conf, papers, questions):
                f'<li>Questions appear in English and {esc(l2["name"])} as printed. Switch language with the buttons at the top.</li>') +
             '<li>The timer gives you one minute per question. You can move between questions and change answers until you submit.</li>'
             '<li>When you finish you get your score, accuracy and a topic-wise analysis, with the correct answer and an explanation for every question. Wrong answers go to your Mistakes notebook.</li>'
-            f'<li>Previous papers as tests need the All-in-One Pass (₹{PAY["pyq_price"]} for every exam on the site, 12 months){"; the same pass opens " + esc(mk["name"]) if mk else ""}. Register once with your phone number and use the same number when you pay.</li></ul>'
+            f'<li>Previous papers as tests need the All-in-One Pass (one pass for every exam on the site, 12 months){"; the same pass opens " + esc(mk["name"]) if mk else ""}. Register once with your phone number and use the same number when you pay.</li></ul>'
             + f'<h2>Practise your mistakes after every test</h2><p>{TOOLS_NOTE}</p>' + features_html(pb, ('mistakes',))
             + '<h2>Plans</h2>' + plans_html(conf)
             + f'<p><a class="cta alt" href="{pb}sectional-tests.html">Sectional tests</a><a class="cta alt" href="{pb}pyqs.html">All {esc(seo)} PYQs</a></p>'
@@ -15316,8 +15316,8 @@ def paper_page(conf, p, qs, papers, subj, subs, title, desc, can, kw, alt, pkey,
     pass_items = ([f'All {n} explanations'] if nfree < n else []) + ([] if free_pyq else [f'This {"chapter" if ncert else "paper"} as a timed test, with your score']) + \
                  ['Topic-wise quizzes and your mistakes book', 'Every paper and mock test of every exam on the site, for 12 months']
     pfree = (f'<section class="pcard pfree"><div><h3>Free on this page</h3><ul class="ticks">{li(free_items)}</ul></div>'
-             f'<div class="pp"><h3>With the All-in-One Pass · ₹{price}</h3><ul class="ticks">{li(pass_items)}</ul>'
-             f'<a class="cta" href="{pb}?buy=pyq">Get the pass · ₹{price}</a></div></section>') if PAY.get('on') else ''
+             f'<div class="pp"><h3>🔒 With the All-in-One Pass</h3><ul class="ticks">{li(pass_items)}</ul>'
+             f'<a class="cta" href="{pb}?buy=pyq">🔒 Unlock</a></div></section>') if PAY.get('on') else ''
     # find a question; the questions; the language switch
     grid = ''.join(f'<a href="#q{q["n"]}"' + (' class="fx"' if not unl(q) else '') + f'>{q["n"]}</a>' for q in qs)
     qnav = (f'<details class="qnav" id="qnav"><summary>Jump to a question <span>Q{qs[0]["n"]}–Q{qs[-1]["n"]}</span></summary><div class="qgrid">{grid}</div>'

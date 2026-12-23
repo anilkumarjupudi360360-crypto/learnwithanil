@@ -107,7 +107,7 @@ def page(B, b, c, chs, rows, total):
     body.append('<h2 id="faq">Questions students ask</h2>' + ''.join(f'<details class="qa" open><summary>{esc(q)}</summary><p>{esc(a)}</p></details>' for q, a in fq)
                 + '<script type="application/ld+json">' + json.dumps({'@context': 'https://schema.org', '@type': 'FAQPage', 'mainEntity': [
                     {'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in fq]}, ensure_ascii=False) + '</script>')
-    body.append(f'<div class="cn-cta"><b>The full chapter is in the book.</b> {esc(b["pitch"])} <a href="{b["page"]}">See the book and its free sample</a> · it comes with the ₹{price} All-in-One Pass.</div>')
+    body.append(f'<div class="cn-cta"><b>The full chapter is in the book.</b> {esc(b["pitch"])} <a href="{b["page"]}">See the book and its free sample</a> · it comes with the All-in-One Pass.</div>')
     i = [x['n'] for x in chs].index(c['n'])
     pv, nx = (chs[i - 1] if i else None), (chs[i + 1] if i + 1 < len(chs) else None)
     body.append('<div class="cn-nav">' + (f'<a href="/{b["dir"]}/{pv["slug"]}.html">← {esc(pv["name"])}</a>' if pv else '<span></span>')
@@ -138,7 +138,7 @@ def hub(B, b, chs, qm):
             f'<h2 id="chapters">Chapters, and how many questions each one got</h2><div class="gd-w"><table class="facts"><tr><th>No.</th><th>Chapter</th><th class="n">Questions asked</th></tr>{rows}'
             f'<tr><th scope="row"></th><td><b>Total</b></td><td class="n"><b>{tot}</b></td></tr></table></div>'
             f'<p class="note">Counted from the official papers on this site: {esc(b["count_note"])}</p>'
-            f'<div class="cn-cta"><b>{esc(b["book"])}</b>: {esc(b["pitch"])} <a href="{b["page"]}">See the book and its free sample</a> (with the ₹{B.PAY["pyq_price"]} All-in-One Pass).</div>'
+            f'<div class="cn-cta"><b>{esc(b["book"])}</b>: {esc(b["pitch"])} <a href="{b["page"]}">See the book and its free sample</a> (with the All-in-One Pass).</div>'
             '<h2 id="more">Practise more</h2><ul>' + ''.join(f'<li><a href="{u}">{esc(t)}</a></li>' for t, u in b['more']) + '</ul>')
     html = B.static_page(0, b['hub_title'], b['hub_desc'], can, b['hub_h1'], lede, body, [('Home', SITE_URL + '/'), (b['name'], can)], None, ename=b['name'], at_root=True, head_all=True,
                          foot_text='Free summaries from the Learn with Anil books; questions and answers from the official papers and keys of each board; compiled by Jupudi Anil Kumar, Learn with Anil.',

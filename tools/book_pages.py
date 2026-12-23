@@ -134,7 +134,7 @@ def write(B, loaded, notes, site_dir):
         title = f'{base} Book for {en_txt}, 2026-27 ({lang} Medium)' + (' – Free Sample PDF' if b.get('free') else '') + ' | Learn with Anil'
         desc = (f'{nm}: {b["pages"]}-page PDF book by Jupudi Anil Kumar for {en_txt}, {lang} medium. '
                 + (f'{b["chapters_label"]}. ' if b.get('chapters_label') else f'{len(chapters)} chapters. ')
-                + f'Included in the ₹{price} All-in-One Pass' + ('; free sample chapter PDF.' if b.get('free') else '.'))
+                + f'Included in the All-in-One Pass' + ('; free sample chapter PDF.' if b.get('free') else '.'))
         rows = [('Book for', en_txt), ('Syllabus', b.get('syllabus') or b.get('series') or ''), ('Author', 'Jupudi Anil Kumar (Learn with Anil)'),
                 ('Edition', '2026-27'), ('Medium', b.get('medium_en') or b.get('medium', '')), ('Pages', f'{b["pages"]} (PDF)'),
                 ('Chapters', str(len(chapters)))]
@@ -145,7 +145,7 @@ def write(B, loaded, notes, site_dir):
                 + (f'<a class="cta" href="{esc(b["free"])}">⬇ Free sample chapter (PDF)</a>' if b.get('free') else '')
                 + (f'<a class="cta" href="{esc(b["exam_page"])}">{esc(b.get("exam_label", ""))}: free notes &amp; syllabus</a>' if b.get('exam_page') else '')
                 + f'<a class="cta" href="{main["pb"]}notes/">Pass holders: download it from the study material page</a>'
-                + f'<a class="cta" href="{main["pb"]}?buy=pyq">Get the All-in-One Pass · ₹{price}</a></div>')
+                + f'<a class="cta" href="{main["pb"]}?buy=pyq">🔒 Get the All-in-One Pass</a></div>')
         samples = ''.join(f'<img src="/{esc(s)}" alt="Sample page {i + 1} of {esc(nm)}" width="560" height="793" loading="lazy">' for i, s in enumerate(b.get('samples', [])))
         ch_lang = f' lang="{b["lang"]}"' if b.get('lang') in ('te', 'kn') else ''
         others = {e: [x for x in by_exam.get(e, []) if x['id'] != b['id']] for e in exs}
