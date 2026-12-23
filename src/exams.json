@@ -412,6 +412,14 @@
    "live": "ap-lawcet/"
   },
   {
+   "id": "ap-eapcet",
+   "cat": "ap",
+   "b": "APSCHE",
+   "t": "AP EAPCET",
+   "n": "Engineering, Agriculture & Pharmacy Common Entrance Test (EAMCET), Engineering stream",
+   "live": "ap-eapcet/"
+  },
+  {
    "id": "ap-police-constable",
    "cat": "ap",
    "b": "APSLPRB",

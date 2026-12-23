@@ -2428,6 +2428,36 @@ NEW['rajasthan-rssb-exams-2026.html'] = dict(   # Anil, 23 Dec 2026 (Rajasthan R
     ])
 ASOF_PAGE['rajasthan-rssb-exams-2026.html'] = '23 December 2026'
 
+NEW['ap-eapcet-2026.html'] = dict(   # Anil, 23 Dec 2026 (AP EAPCET added); facts from APSCHE's EAPCET pages on cets.apsche.ap.gov.in
+    exam='ap-eapcet', board='APSCHE', site='cets.apsche.ap.gov.in', crumb='AP EAPCET 2026', faq_asof='23 December 2026',
+    title='AP EAPCET 2026 – Exam Dates, Pattern, Master Question Papers & Keys | Learn with Anil',
+    desc='AP EAPCET 2026 (formerly EAMCET), conducted by JNTU Kakinada for APSCHE: Engineering on 12 to 15 and 18 May 2026, Agriculture & Pharmacy on '
+         '19 and 20 May 2026, the exam pattern, and the master question papers with APSCHE\'s preliminary key to practise.',
+    h1='AP EAPCET 2026: dates, pattern and question papers',
+    lede='APSCHE publishes every session\'s master question paper with the preliminary key on cets.apsche.ap.gov.in. Below: the 2026 exam sessions, '
+         'the exam pattern, and the papers that are on Learn with Anil.',
+    pdf='https://cets.apsche.ap.gov.in/EAPCET/Eapcet/EAPCET_ExamPapers.aspx', pdfname='AP EAPCET master question papers, cets.apsche.ap.gov.in',
+    sections=[
+      ('AP EAPCET 2026 sessions', 'table', [
+        ('Engineering', '12, 13, 14, 15 and 18 May 2026, forenoon and afternoon (10 sessions)'),
+        ('Agriculture & Pharmacy', '19 and 20 May 2026, forenoon and afternoon (4 sessions)'),
+      ]),
+      ('Exam pattern (Engineering)', 'list', [
+        '160 multiple-choice questions in 180 minutes, on a computer.',
+        'Mathematics 80, Physics 40 and Chemistry 40 questions.',
+        '1 mark per question, no negative marking.']),
+      ('Papers on Learn with Anil', 'list', [
+        'Engineering, 12 May 2026, Shift 1 (forenoon), 160 questions in English and Telugu with solutions.',
+        'Engineering, 12 May 2026, Shift 2 (afternoon), 160 questions in English and Telugu with solutions.']),
+    ],
+    faqs=[
+      ('Where does APSCHE publish AP EAPCET question papers?', 'On cets.apsche.ap.gov.in/EAPCET, under Master Question Papers With Preliminary Keys: one PDF per session, with the correct option marked.'),
+      ('Is there negative marking in AP EAPCET?', 'No. Each question carries 1 mark and there is no negative marking.'),
+      ('Is the AP EAPCET paper in Telugu?', 'Yes. Every question is shown in English and Telugu (or English and Urdu).'),
+      ('Where can I practise AP EAPCET previous papers?', 'On Learn with Anil: AP EAPCET 2026 Engineering, 12 May 2026 Shift 1 and Shift 2, with answers, worked solutions and timed mock tests.'),
+    ])
+ASOF_PAGE['ap-eapcet-2026.html'] = '23 December 2026'
+
 NEW['ap-high-court-notification-2026.html'] = dict(   # Anil, 22 Dec 2026 (new exam AP High Court); facts from the High Court's Notification No.01/2026/Estt., dated 20.03.2026, and its notices of 19 May, 28 May and 19 Dec 2026 on aphc.gov.in, read on 22 Dec 2026
     exam='ap-high-court', board='High Court of A.P.', site='aphc.gov.in', crumb='AP High Court Notification 2026', faq_asof='22 December 2026',
     title='AP High Court Notification 2026: 300 Posts (Assistant, Examiner, Typist, Copyist, DEO, Section Officer), Exam Pattern, Final Key & Papers | Learn with Anil',

@@ -11,6 +11,7 @@ import html
 EXAM_HOME_TITLES = {
     'ap-dsc': 'AP DSC Previous Year Question Papers with Answers',
     'ap-lawcet': 'AP LAWCET Previous Year Question Papers with Answers',
+    'ap-eapcet': 'AP EAPCET (EAMCET) Previous Year Question Papers with Answers',
     'ap-police-constable': 'AP Police Constable Previous Year Question Papers with Answers',
     'ap-police-si': 'AP Police SI Previous Year Question Papers with Answers',
     'appsc-amvi': 'APPSC AMVI Previous Year Question Papers with Answers',
