@@ -5411,7 +5411,7 @@ def FAQ_GNM(total, npapers):
        'TGPSC\'s notification says the exam will be held tentatively in January 2027, by OMR or computer-based test, with hall tickets about 7 days '
        'before. The exact date has not been announced yet (as of 20 December 2026).'),
       ('What are the Ganana MPSO-ASO mock tests built on?',
-       'Paper I is built on TSPSC\'s own General Studies papers (AMVI 2023 Paper I for Mock 1, HMWSSB Manager 2015 Paper I for Mock 2), with '
+       'Paper I is built on TSPSC\'s own General Studies papers (AMVI 2023 Paper I for Mock 1, HMWSSB Manager 2015 Paper I for Mock 2, Group-II 2024 Paper I for Mock 3, Group-I Prelims 2024 for Mock 4, Group-II 2016 Paper I for Mock 5), with '
        'new questions on current affairs of 2026, Telangana history, movement, economy and schemes, polity, geography, science, reasoning and English. '
        'Paper II is built on APPSC\'s Assistant Statistical Officer Paper II of 2022 and 2025 and covers every unit of the MPSO / ASO Statistics syllabus.'),
       ('Are the mock tests in Telugu?',
@@ -12505,7 +12505,7 @@ MOCK_PACKS = {
                         'Mathematics 20 and Part D English 20: 80 questions, 160 marks, 60 minutes, with ¼ mark cut for a wrong answer, as in the real exam.',
                         'Parts A–C are in English and Hindi, with explanations in both; Part D is in English. Your score, accuracy and topic-wise analysis '
                         'come after each mock.'],
-                 mocks=[dict(id=f'bk-gdmk-{i}', name=f'Mock {i}', qn=80, mins=60, live=(i == 1),   # Mock 1 sealed 5 Dec 2026
+                 mocks=[dict(id=f'bk-gdmk-{i}', name=f'Mock {i}', qn=80, mins=60, live=(i <= 5),   # Mock 1 sealed 5 Dec 2026; Mocks 2-5 on 23 Dec 2026 (Anil: "finish atleast half of the test series")
                              parts=[('rea', 'General Intelligence & Reasoning', ['rea']), ('ga', 'General Knowledge & Awareness', ['ih', 'pol', 'geo', 'eco', 'sci', 'cur']),
                                     ('qa', 'Elementary Mathematics', ['qa']), ('eng', 'English', ['eng'])]) for i in range(1, 11)]),
   'rrb-ntpc': dict(id='bk-ntpcmk', name='Mission NTPC', price=149, src='rrb-ntpc-mocks', dir='rrb-ntpc', langs='English &amp; Hindi',
@@ -13349,7 +13349,7 @@ MOCK_PACKS = {
                                  'Abilities (150 questions, 150 minutes) and Paper II Statistics (150 questions, 150 minutes), in English and Telugu, with an '
                                  'explanation for every answer. Every section can also be taken on its own as a sectional test.',
                          about=['New questions written by Learn with Anil for this series. TSPSC\'s 2018 MPSO / ASO booklets are not online, so Paper I is built on '
-                                'TSPSC\'s own General Studies papers (AMVI 2023 Paper I for Mock 1, HMWSSB Manager 2015 Paper I for Mock 2) and Paper II on APPSC\'s '
+                                'TSPSC\'s own General Studies papers (AMVI 2023 Paper I for Mock 1, HMWSSB Manager 2015 Paper I for Mock 2, Group-II 2024 Paper I for Mock 3, Group-I Prelims 2024 for Mock 4, Group-II 2016 Paper I for Mock 5) and Paper II on APPSC\'s '
                                 'Assistant Statistical Officer Paper II of 2022 and 2025; each explanation names the question it is built on.',
                                 'Paper I: current affairs (2026), science, environment, geography, Indian history, Telangana history and movement, polity, economy, '
                                 'reasoning and English, in the subject mix of TSPSC\'s paper. Paper II: collection and presentation of data, central tendency, '
@@ -13359,12 +13359,12 @@ MOCK_PACKS = {
                                 'Your score, accuracy and topic-wise analysis come after each paper. No negative marking is mentioned in the notification.'],
                          mocks=[m for i in range(1, 11) for m in (
                              dict(id=f'bk-gnmk-{i}a', name=f'Mock {i} · Paper I (GS & General Abilities)', group=f'Mock {i}', qn=150, mins=150,
-                                  live=(i <= 2),   # Mock 1 and Mock 2 on 20 Dec 2026 (Mock 2: Paper I built on HMWSSB Manager 2015 Paper I)
+                                  live=(i <= 5),   # Mock 1 and Mock 2 on 20 Dec 2026 (Mock 2: Paper I built on HMWSSB Manager 2015 Paper I); Mocks 3-5 on 23 Dec 2026
                                   parts=[('cur', 'Current Affairs', ['cur']), ('sci', 'Science & Environment', ['sci', 'env']), ('geo', 'Geography', ['geo']),
                                          ('his', 'Indian History & Telangana', ['ih', 'tg']), ('pol', 'Polity & Economy', ['pol', 'eco']),
                                          ('rea', 'Reasoning & Data Interpretation', ['rea']), ('eng', 'English', ['eng'])]),
                              dict(id=f'bk-gnmk-{i}b', name=f'Mock {i} · Paper II (Statistics)', group=f'Mock {i}', qn=150, mins=150,
-                                  live=(i <= 2),
+                                  live=(i <= 5),
                                   parts=[('dat', 'Data, Averages & Dispersion', ['dat', 'mct', 'dsp']), ('prb', 'Probability & Distributions', ['prb', 'dst']),
                                          ('inf', 'Estimation & Tests', ['inf']), ('cor', 'Correlation, Time Series & Index Numbers', ['cor', 'tsi']),
                                          ('smp', 'Sampling', ['smp']), ('cmp', 'Basics of Computers', ['cmp'])]))]),
@@ -13418,7 +13418,7 @@ MOCK_PACKS = {
                                  'Every question and explanation is in Hindi and English. In the real exam a third of a mark is cut for each wrong answer, '
                                  'and since 2026 BPSC asks you to mark option E ("Not Attempted") for a question you skip: a question left fully blank '
                                  'also loses a third of a mark. Your score, accuracy and topic-wise analysis come after each mock.'],
-                          mocks=[dict(id=f'bk-bpmk-{i}', name=f'Mock {i}', qn=150, mins=120, live=(i <= 4),   # Mock 1 on 9 Dec 2026, Mocks 2-4 on 15 Dec 2026
+                          mocks=[dict(id=f'bk-bpmk-{i}', name=f'Mock {i}', qn=150, mins=120, live=(i <= 5),   # Mock 1 on 9 Dec 2026, Mocks 2-4 on 15 Dec 2026, Mock 5 on 23 Dec 2026
                                       parts=[('bih', 'Bihar GK', ['bih']), ('gs', 'General Studies', ['his', 'geo', 'pol', 'eco']),
                                              ('sci', 'Science & Computers', ['sci']), ('cur', 'Current Affairs', ['cur']), ('apt', 'Mental Ability', ['apt'])]) for i in range(1, 11)]),
   # Anil, 28 Nov 2026 (00:10 IST): "Karnataka GPSTR...add next 2 tests for it....TGPSC HMWSSB Manager..add 2 test." First mocks for both exams.
