@@ -11323,23 +11323,23 @@ NOTIFS = {
   'appsc-aee-notification-2026.html': dict(
     exam='appsc-aee', crumb='AEE Notification 2026',
     # Anil, 2 Dec 2026 (with the AEE previous papers): APPSC Notification 27/2026, brief 13 Oct 2026, detailed notification and web note 2 Nov 2026
-    # (AEE_FINAL_DETAILED_02112026.pdf, read from psc.ap.gov.in): 503 posts, applications 2-22 Nov 2026, CBRT date to be announced.
+    # (AEE_FINAL_DETAILED_02112026.pdf, read from psc.ap.gov.in): 503 posts, applications 2-22 Nov 2026 (extended to 7 Dec 2026; fixed 23 Dec 2026), CBRT date to be announced.
     title='APPSC AEE Notification 2026 – 503 Assistant Executive Engineer Posts (No. 27/2026), Applications Closed, Exam Pattern, Syllabus & Previous Papers | Learn with Anil',
-    desc='APPSC Assistant Executive Engineer Notification 2026 (No. 27/2026): 503 posts in Civil, Mechanical and Electrical engineering services; online applications ran from 2 to 22 November 2026; '
+    desc='APPSC Assistant Executive Engineer Notification 2026 (No. 27/2026): 503 posts in Civil, Mechanical and Electrical engineering services; online applications ran from 2 November to 7 December 2026 (extended); '
          'computer-based exam date to be announced. Post-wise vacancies, eligibility, fee, the three-paper exam pattern and syllabus, and AEE previous question papers with answers.',
     h1='APPSC AEE Notification 2026: 503 Assistant Executive Engineer posts',
     lede='APPSC Notification No. 27/2026 (brief notification 13 October 2026, detailed notification 2 November 2026) invited online applications for 503 posts of Assistant Executive Engineer '
-         'in eight engineering services of Andhra Pradesh, for Civil, Mechanical and Electrical engineering graduates. Applications ran from 2 to 22 November 2026 and are now closed; '
+         'in eight engineering services of Andhra Pradesh, for Civil, Mechanical and Electrical engineering graduates. Applications ran from 2 November to 7 December 2026 (extended from 22 November) and are now closed; '
          'the computer-based recruitment test (CBRT) date will be announced by APPSC. Below: dates, post-wise vacancies, eligibility, the exam pattern and syllabus, and the 2019–2026 papers to start practising.',
-    te='ఏపీపీఎస్సీ అసిస్టెంట్ ఎగ్జిక్యూటివ్ ఇంజనీర్ (AEE) నోటిఫికేషన్ (నం. 27/2026): 503 పోస్టులు — ఆన్‌లైన్ దరఖాస్తులు 2 నుంచి 22 నవంబర్ 2026 వరకు (ముగిశాయి); కంప్యూటర్ ఆధారిత పరీక్ష తేదీ ఇంకా ప్రకటించలేదు.',
+    te='ఏపీపీఎస్సీ అసిస్టెంట్ ఎగ్జిక్యూటివ్ ఇంజనీర్ (AEE) నోటిఫికేషన్ (నం. 27/2026): 503 పోస్టులు — ఆన్‌లైన్ దరఖాస్తులు 2 నవంబర్ నుంచి 7 డిసెంబర్ 2026 వరకు (గడువు పొడిగించారు; ముగిశాయి); కంప్యూటర్ ఆధారిత పరీక్ష తేదీ ఇంకా ప్రకటించలేదు.',
     pdf='https://psc.ap.gov.in/Documents/NotificationDocuments/AEE_FINAL_DETAILED_02112026.pdf', pdfname='APPSC detailed Notification No. 27/2026, dated 2 November 2026',
-    more_src=[('https://psc.ap.gov.in/Documents/NotificationDocuments/Webnote_AEE_02112026.pdf', 'APPSC web note of 2 November 2026 (applications 2 to 22 November 2026)'),
+    more_src=[('https://psc.ap.gov.in/Documents/NotificationDocuments/Webnote_AEE_02112026.pdf', 'APPSC web note of 2 November 2026 (original dates: 2 to 22 November 2026, later extended to 7 December)'),
               ('https://psc.ap.gov.in/Documents/NotificationDocuments/AEE_Revised_272026.pdf', 'APPSC brief Notification No. 27/2026, dated 13 October 2026')],
     sections=[
       ('Important dates', 'table', [
         ('Brief notification (No. 27/2026)', '13 October 2026'),
         ('Detailed notification', '2 November 2026'),
-        ('Online applications', '2 to 22 November 2026, 11:59 pm — now closed'),
+        ('Online applications', '2 November to 7 December 2026, 11:59 pm (extended from 22 November) — now closed'),
         ('Written examination', 'Computer-based recruitment test (CBRT); date to be announced'),
         ('Official website', 'psc.ap.gov.in')]),
       ('Posts and vacancies (503)', 'table', [
@@ -13664,7 +13664,7 @@ EXAM_CLOCK = {   # exam id: (exam name, date or None, where the date comes from)
   'upsc-epfo': ('UPSC EPFO APFC Recruitment Test 2026', '2026-12-20', 'UPSC Special Advertisement 52/2026 (80 APFC posts): pen-and-paper Recruitment Test on 20 December 2026.'),
   'appsc-analyst': ('APPSC Analyst Grade-II written examination', None, 'Applications 13 October to 2 November 2026, reported extended to 12 November (Notification 21/2026); APPSC has not announced the exam date yet.'),
   'appsc-ae': ('APPSC Assistant Engineer written examination', None, 'The last AE papers were held in January 2026 (Notification 20/2025); APPSC has not announced the date of a new AE exam here yet.'),
-  'appsc-aee': ('APPSC Assistant Executive Engineer written examination (CBRT)', None, 'Applications for 503 posts (Notification 27/2026) closed on 22 November 2026; APPSC has not announced the exam date yet.'),
+  'appsc-aee': ('APPSC Assistant Executive Engineer written examination (CBRT)', None, 'Applications for 503 posts (Notification 27/2026) closed on 7 December 2026 (extended); APPSC has not announced the exam date yet.'),
   'appsc-env-engineer': ('APPSC Assistant Environmental Engineer written examination', None, 'Applications closed on 9 November 2026 (Notification 08/2026, extended from 27 October); APPSC has not announced the exam date yet.'),
   'appsc-fro': ('APPSC Forest Range Officer written examination', None, 'Applications 16 October to 12 November 2026 (Notification 16/2026, extended); APPSC has not announced the exam date yet.'),
   'ap-police-si': ('AP Police SI Preliminary Written Test', '2027-02-28', 'SLPRB AP press note of 26 November 2026: Paper I 10 AM–1 PM and Paper II 2:30–5:30 PM on 28 February 2027; online applications closed on 16 December 2026.'),
