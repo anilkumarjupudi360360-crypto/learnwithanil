@@ -5577,7 +5577,7 @@ def FAQ_NABARD(total, npapers):
        'The book "NABARD Grade A Current Affairs 2026" (banking, economy, Budget 2026-27, agriculture and rural development, schemes and climate) is on the study '
        'material page; it covers the General Awareness, ESI and ARD news that the merit section asks about.'),
       ('Are the mock tests in Hindi?',
-       'The first mock is in English. NABARD offers the exam in Hindi and English (English Language only in English); Hindi versions of the mocks will be added.'),
+       'Yes. Every question can be read in Hindi or English, as in NABARD\'s own exam; the English Language section is in English only.'),
       ('How much do the mock tests cost?',
        'They are included in the ₹149 All-in-One Pass, which opens every exam, mock series and study book on Learn with Anil for 12 months.'),
     ]
@@ -12822,7 +12822,7 @@ MOCK_PACKS = {
   # puzzles brute-force verified. Private source /home/claude/rrbm (container only); sealed files src/ibps-rrb-mocks/; ids "bk-" (All-in-One Pass).
   # Anil, 23 Dec 2026: "start test series...upload first test" for NABARD Grade A (Prelims 1 Feb 2027). Name chosen by Claude: "Grameen Grade A".
   # Each mock = the full Phase I (200 Q / 120 min). Private source /home/claude/nbm; sealed src/nabard-grade-a-mocks/; ids "bk-" (All-in-One Pass).
-  'nabard-grade-a': dict(id='bk-nbmk', name='Grameen Grade A', price=149, src='nabard-grade-a-mocks', dir='nabard-grade-a', langs='English',
+  'nabard-grade-a': dict(id='bk-nbmk', name='Grameen Grade A', price=149, src='nabard-grade-a-mocks', dir='nabard-grade-a', langs='English and Hindi',
                    title='Grameen Grade A – NABARD Grade A Phase I (Prelims) Mock Test Series, 2026-27 Pattern',
                    summary='Full-length NABARD Grade A Phase I mock tests in the 2026-27 pattern: 200 questions in 120 minutes (Reasoning 20, English 30, Computer 20, '
                            'Quantitative Aptitude 20, Decision Making 10, General Awareness 20, Economic & Social Issues 40, Agriculture & Rural Development 40), '
@@ -12834,7 +12834,7 @@ MOCK_PACKS = {
                           'MSPs, the 2026 monsoon and NABARD\'s own work. Every puzzle is checked by computer to have exactly one solution, and answers are spread evenly over A–E.',
                           'Your score, accuracy and topic-wise analysis come after each mock. In the real exam a quarter of a mark is cut for a wrong answer, and there are '
                           'cut-offs in every section, so practise skipping blind guesses.'],
-                   mocks=[dict(id=f'bk-nbmk-{i}', name=f'Mock {i}', qn=200, mins=120, live=(i <= 1),   # Mock 1 on 23 Dec 2026
+                   mocks=[dict(id=f'bk-nbmk-{i}', name=f'Mock {i}', qn=200, mins=120, live=(i <= 2),   # Mocks 1-2 on 23 Dec 2026 (Anil: "add to both": Mock 2 and Hindi)
                                parts=[('rea', 'Reasoning', ['rea']), ('eng', 'English Language', ['eng']), ('cmp', 'Computer Knowledge', ['cmp']),
                                       ('qa', 'Quantitative Aptitude', ['qa']), ('dm', 'Decision Making', ['dm']), ('ga', 'General Awareness', ['ga']),
                                       ('esi', 'Economic & Social Issues', ['esi']), ('ard', 'Agriculture & Rural Development', ['ard'])])
