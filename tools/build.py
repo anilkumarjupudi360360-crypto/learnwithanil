@@ -736,6 +736,11 @@ CGL_PAPERS = [
   _cgl_t1('c25d16s2', 2025, '16 September', 2, '12:30 PM', 'cgl-2025-tier1-16sep-shift2.txt'),
   _cgl_t1('c25d17s2', 2025, '17 September', 2, '12:30 PM', 'cgl-2025-tier1-17sep-shift2.txt'),
   _cgl_t1('c25d17s3', 2025, '17 September', 3, '4:00 PM', 'cgl-2025-tier1-17sep-shift3.txt'),
+  _cgl_t1('c25d19s2', 2025, '19 September', 2, '12:30 PM', 'cgl-2025-tier1-19sep-shift2.txt'),
+  _cgl_t1('c25d19s3', 2025, '19 September', 3, '4:00 PM', 'cgl-2025-tier1-19sep-shift3.txt'),
+  _cgl_t1('c25d20s3', 2025, '20 September', 3, '4:00 PM', 'cgl-2025-tier1-20sep-shift3.txt'),
+  _cgl_t1('c25d21s1', 2025, '21 September', 1, '9:00 AM', 'cgl-2025-tier1-21sep-shift1.txt'),
+  _cgl_t1('c25d22s2', 2025, '22 September', 2, '12:30 PM', 'cgl-2025-tier1-22sep-shift2.txt'),
   _cgl_t1('c25d23s1', 2025, '23 September', 1, '9:00 AM', 'cgl-2025-tier1-23sep-shift1.txt'),   # 23 Dec 2026 (ChatGPT traffic)
   _cgl_t1('c25d24s2', 2025, '24 September', 2, '12:30 PM', 'cgl-2025-tier1-24sep-shift2.txt'),
   _cgl_t1('c25d24s3', 2025, '24 September', 3, '4:00 PM', 'cgl-2025-tier1-24sep-shift3.txt'),   # 23 Dec 2026 (ChatGPT traffic)
@@ -3006,6 +3011,15 @@ DSB_PAPERS = [
        title='DSSSB Laboratory Attendant Exam 2022 (22 March, Shift 2) Question Paper', notif='DSSSB Post Code 12/21 · Shift 2',
        held='22 March 2022', key="DSSSB's answer key (question paper with answers)", fmt='mcq', slug='dsssb-laboratory-attendant-2022-question-paper-with-answers',
        kwname='DSSSB Laboratory Attendant 2022', hi_paper='प्रयोगशाला परिचर', blurb=DSB_BLURB_L, mins=120),
+  # 23 Dec 2026 (ChatGPT traffic): DSSSB's own 2019 papers with answers (Question Bank Online Exam 2019)
+  dict(id='ldc19', file='dsssb-lower-division-clerk-2019-paper.txt', year=2019, stage='Written', short='Lower Division Clerk 2019 · 25 October',
+       title='DSSSB LDC (Lower Division Clerk) Exam 2019 (25 October, Shift 2) Question Paper', notif='DSSSB Lower Division Clerk · Shift 2',
+       held='25 October 2019', key="DSSSB's answer key (question paper with answers)", fmt='mcq', slug='dsssb-ldc-2019-question-paper-with-answers',
+       kwname='DSSSB LDC 2019', hi_paper='अवर श्रेणी लिपिक (एलडीसी)', blurb=DSB_BLURB_A, mins=120),
+  dict(id='g4d19', file='dsssb-grade-iv-dass-2019-paper.txt', year=2019, stage='Written', short='Grade IV (DASS) 2019 · 4 October',
+       title='DSSSB Grade IV (DASS) Exam 2019 (4 October, Shift 1) Question Paper', notif='DSSSB Grade IV DASS · Shift 1',
+       held='4 October 2019', key="DSSSB's answer key (question paper with answers)", fmt='mcq', slug='dsssb-grade-iv-dass-2019-question-paper-with-answers',
+       kwname='DSSSB Grade IV DASS 2019', hi_paper='ग्रेड-IV (दास)', blurb=DSB_BLURB_A, mins=120),
 ]
 DSB_SUBJECTS = [
   ('ga', 'General Awareness', 'general-awareness', ['History & Culture', 'Polity & Governance', 'Geography & Environment', 'Economy', 'General Science', 'Current Affairs']),
