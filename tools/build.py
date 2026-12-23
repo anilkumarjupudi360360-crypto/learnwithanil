@@ -12341,7 +12341,7 @@ MOCK_PACKS = {
                               'and each test\'s sections can also be taken on their own as sectional tests.'],
                        mocks=[dict(id=f'bk-mkm-{i}-p{p}', name=f'Mains Test {i} · Paper {"III (Arithmetic & Reasoning)" if p == 3 else "IV (General Studies)"}',
                                    group=f'Mains Test {i}', track='mains-tests', series='Mission Khaki Mains', extra=True, qn=200, mins=180,
-                                   live=(i <= 2),   # Test 1 Paper IV on 2 Dec 2026, Paper III on 3 Dec 2026 (private source /home/claude/mkm); Test 2 Paper IV and Paper III on 13 Dec 2026 (/home/claude/mkm2, /home/claude/mkm3)
+                                   live=(i <= 4),   # Tests 3-4 (Paper III + IV) on 23 Dec 2026 (Anil: "also add 2 tests to tg si mains"; private source /home/claude/mkm/new); Test 1 Paper IV on 2 Dec 2026, Paper III on 3 Dec 2026 (private source /home/claude/mkm); Test 2 Paper IV and Paper III on 13 Dec 2026 (/home/claude/mkm2, /home/claude/mkm3)
                                    parts=([('ari', 'Arithmetic', ['ari']), ('rea', 'Reasoning & Mental Ability', ['rea'])] if p == 3 else
                                           [('sci', 'General Science', ['sci']), ('cur', 'Current Affairs', ['cur']), ('geo', 'Geography', ['geo']),
                                            ('ih', 'History & Culture', ['ih']), ('pe', 'Polity & Economy', ['pol', 'eco']),
@@ -12409,18 +12409,34 @@ MOCK_PACKS = {
                         + [dict(id=f'mk-cgl-t2-{i}', name=f'Tier-II Mock {i}', qn=150, mins=135, live=(i == 1),
                                 parts=[('qa', 'Mathematical Abilities', ['qa']), ('rea', 'Reasoning', ['rea']), ('eng', 'English', ['eng']),
                                        ('ga', 'General Awareness', ['ih', 'pol', 'geo', 'eco', 'sci', 'cur']), ('comp', 'Computer Knowledge', ['comp'])]) for i in range(1, 4)]),
+  # Anil, 23 Dec 2026: "start a mains test series of tg constable...and upload 2 tests" -> Mission Khaki Mains – Constable: the TGPRB Constable
+  # Final Written Examination, one paper of 200 questions in 3 hours (English 20, Arithmetic 25, Science 20, History 22, Geography 14, Polity 12,
+  # Economy 8, Current Affairs 20, Reasoning 25, Social Sensitivity 12, Telangana 22, in the FWE 2019 order), English + Telugu (English section in
+  # English only). Every question modelled on a real TSLPRB question (Test 1: FWE 2023; Test 2: FWE 2019 / 2016); writer + blind-checker agents.
+  # Ids start with "bk-" (any paid All-in-One Pass holder); extra=True keeps the Prelims counts. Private source /home/claude/mkm/new.
   'ts-police-constable': dict(id='mk-pc', name='Mission Khaki – Constable', price=99, src='mission-khaki-pc', langs='English &amp; Telugu',   # Anil, 25 Oct 2026
-                  title='Mission Khaki – Constable: TS Police Constable Prelims Test Series',
+                  title='Mission Khaki – Constable: TS Police Constable Test Series (Prelims & Mains)',
                   summary='12 full-length TS Police Constable Prelims mock tests, 200 questions each (English 25, Arithmetic 25, Reasoning 25, General Studies 125), '
+                          'and Mission Khaki Mains – Constable for the Final Written Examination (200 questions, 3 hours), '
                           'in English and Telugu, with an explanation for every answer. Each mock\'s sections can also be taken on their own as sectional tests.',
-                  about=['New questions written for this series in the Constable Prelims pattern, at Intermediate level, not copied from coaching material or previous papers. '
+                  tracks=[('mains-tests', 'Mission Khaki Mains · Constable Final Written Exam · 200 questions · 3 hours'),
+                          ('prelims-tests', 'Mission Khaki · Constable Prelims mocks · 200 questions · 3 hours')],
+                  about=['Mission Khaki Mains – Constable: full-length tests for the TGPRB Constable Final Written Examination, 200 questions in 3 hours as in the real exam '
+                         '(English 20, Arithmetic 25, Reasoning 25, General Science 20, History 22, Geography 14, Polity 12, Economy 8, Current Affairs 20, '
+                         'Social Sensitivity 12 and Telangana 22). Every question is modelled on a real TSLPRB question, freshly written, and its explanation names that question.',
+                         'New questions written for this series in the Constable Prelims pattern, at Intermediate level, not copied from coaching material or previous papers. '
                          'From Mock 8, every question is modelled on a real TSLPRB Constable question (Prelims 2016–2022 and Final Written Exams), freshly written, and its explanation names that question. '
                          'Mocks 11 and 12 are hard, at SI level: multi-step sums, bigger puzzles and statement-type GS, modelled mostly on the TSLPRB SI papers.',
                          'Each mock: English 25 (in English only, as in the real exam), Arithmetic 25, Reasoning & Mental Ability 25 and General Studies 125 '
                          '(history, Telangana, science, geography, polity, economy, society and current affairs), 3 hours.',
                          'Every other question is in English and Telugu, with an explanation in both. Your score, accuracy and topic-wise analysis come after each mock.',
                          'Mock 1 is free: register once and take it. Writing the SI exam too? Mission Khaki (SI) is included in the same ₹149 All-in-One Pass.'],
-                  mocks=[dict(id=f'mk-pc-{i}', name=f'Mock {i}' + (' (SI level)' if i >= 11 else ''), qn=200, mins=180, live=(i <= 12), free=(i == 1),   # Mocks 11-12 (hard, SI level) on 9 Dec 2026: Anil "add 2 more tests for PC contsbale TG.....make tests hard...like SI"
+                  mocks=[dict(id=f'bk-pcm-{i}', name=f'Mains Test {i} · Final Written Exam', group=f'Mains Test {i}', track='mains-tests', series='Mission Khaki Mains – Constable', extra=True, qn=200, mins=180,
+                              live=(i <= 2),   # Tests 1-2 on 23 Dec 2026
+                              parts=[('eng', 'English', ['eng']), ('ari', 'Arithmetic', ['ari']), ('rea', 'Reasoning', ['rea']), ('sci', 'General Science', ['sci']),
+                                     ('ih', 'History', ['ih']), ('gpe', 'Geography, Polity & Economy', ['geo', 'pol', 'eco']), ('cur', 'Current Affairs', ['cur']),
+                                     ('soc', 'Social Sensitivity', ['soc']), ('tg', 'Telangana', ['tg'])]) for i in range(1, 11)]
+                       + [dict(id=f'mk-pc-{i}', name=f'Mock {i}' + (' (SI level)' if i >= 11 else ''), track='prelims-tests', qn=200, mins=180, live=(i <= 12), free=(i == 1),   # Mocks 11-12 (hard, SI level) on 9 Dec 2026: Anil "add 2 more tests for PC contsbale TG.....make tests hard...like SI"
                                 # Mock 2 added 1 Nov 2026, Mock 3 on 3 Nov 2026, Mock 4 on 8 Nov 2026, Mock 5 on 15 Nov 2026, Mocks 6-7 on 23 Nov 2026, Mocks 8-9 (PYQ-based) on 26 Nov 2026, Mock 10 (PYQ-based) on 29 Nov 2026 (Anil)
                               parts=[('eng', 'English', ['eng']), ('ari', 'Arithmetic', ['ari']), ('rea', 'Reasoning', ['rea']),
                                      ('gs', 'General Studies', ['ih', 'tg', 'soc', 'sci', 'eco', 'geo', 'pol', 'cur'])]) for i in range(1, 13)]),
@@ -13711,7 +13727,7 @@ def tiles_html(conf, papers, questions, extra_links, mains=()):
               f'<span class="etile-p">Prelims and Mains (Final Written Exam), 200 questions in every test, English and Telugu, with explanations.</span>'
               f'<span class="etile-two"><a class="etile-sub" href="{pb}mocks/#mains-tests"><b>Mains · New</b>'
               f'<span>{len(dict.fromkeys(m["group"] for m in mns))} tests · {" &amp; ".join(esc(x) for x in papers_)} · '
-              f'{esc(", ".join(re.sub(r"^Mains ", "", m["name"]).split(" (")[0] for m in on)) + " live" if on else "coming soon"}</span><span class="etile-btn">Open →</span></a>'
+              f'{(lambda g: (f"Tests 1–{len(g)} live" if len(g) > 2 else ", ".join(re.sub(r"^Mains ", "", x) for x in g) + " live"))(list(dict.fromkeys(m.get("group", m["name"]) for m in on))) if on else "coming soon"}</span><span class="etile-btn">Open →</span></a>'
               f'<a class="etile-sub" href="{pb}mocks/#prelims-tests"><b>Prelims</b>'
               f'<span>{len(pre)} full mocks · {sum(m["live"] for m in pre)} live{" · Mock 1 free" if any(m.get("free") for m in pre) else ""}</span><span class="etile-btn">Open →</span></a></span>'
               f'<span class="etile-price" data-paidtxt="✓ Included in your All-in-One Pass">🔒 {INCL}</span></div>')
