@@ -1,0 +1,1272 @@
+# UPSC Recruitment Test for Investigator Grade-I, Labour Bureau, Ministry of Labour and Employment, held 22 December 2024: General Ability Test, Series A, from UPSC's archived question paper, with UPSC's answer key (Q8 and Q45 dropped by UPSC and left out).
+
+Q 1 | qa | Statistics & Data Interpretation
+The sum of two numbers is equal to 30. If the difference between their Arithmetic Mean and Geometric Mean is 3, then what is the Harmonic Mean of the numbers?
+(1) 9
+(2) 9.6
+(3) 9.8
+(4) 10.0
+= 2
+~ AM = 30/2 = 15, so GM = 15 − 3 = 12. For two numbers GM² = AM × HM, hence HM = 144/15 = 9.6.
+
+Q 2 | qa | Statistics & Data Interpretation
+Consider the following statements:
+I. Percentiles divide the distribution into 100 equal parts, so one gets 99 dividing positions denoted by P1, P2, P3, ..., P99.
+II. P50 is the mean value.
+Which of the statements given above is/are correct?
+(1) I only
+(2) II only
+(3) Both I and II
+(4) Neither I nor II
+= 1
+~ Ninety-nine percentiles split the data into 100 equal parts, so I is true. P50 is the median (the middle value), not the mean, so II is false.
+
+Q 3 | qa | Statistics & Data Interpretation
+Rice is sold at the rates of 80, 100, 120 and 150 rupees per kg in four different localities of a city. Assume that total budget for spending on rice is fixed by a family which purchases from one of these outlets once in four different months. What is the average price (approximate) in rupees per month for a four month period?
+(1) 107
+(2) 110
+(3) 113
+(4) 116
+= 1
+~ When the amount spent each time is fixed, the right average price is the harmonic mean. HM = 4/(1/80 + 1/100 + 1/120 + 1/150) = 4/0.0375 ≈ 106.7, which is about ₹107.
+
+Q 4 | qa | Statistics & Data Interpretation
+Consider the following statements:
+I. If GX is the geometric mean of (X1, X2, ..., Xn) and GY is the geometric mean of (Y1, Y2, ..., Yn), then the square of geometric mean of (X1, X2, ..., Xn, Y1, Y2, ..., Yn) is GX·GY.
+II. If X̄1 = (1/n) Σ(i=3 to n+2) xi and X̄2 = (1/n) Σ(i=2 to n+1) xi, then n(X̄1 − X̄2) = x(n+2) − x1.
+Which of the statements given above is/are correct?
+(1) I only
+(2) II only
+(3) Both I and II
+(4) Neither I nor II
+= 1
+~ The combined GM is (ΠX·ΠY)^(1/2n) = √(GX·GY), so its square is GX·GY and I is true. In II the two sums share x3 to x(n+1), so n(X̄1 − X̄2) = x(n+2) − x2, not x(n+2) − x1. So II is false.
+
+Q 5 | qa | Statistics & Data Interpretation
+Which of the following statements are correct regarding t-distribution?
+I. Variance of t-distribution is greater than that of standard normal distribution.
+II. t-distribution has heavier tails than that of tails of standard normal distribution.
+III. Normal curve is flatter on top as compared to the top of a t-distribution.
+Select the correct answer using the code given below:
+(1) I and II only
+(2) II and III only
+(3) I and III only
+(4) I, II and III
+= 1
+~ The t-distribution's variance, ν/(ν−2), is more than 1, and its tails are heavier than the normal's, so I and II are true. The t-curve is the flatter one at the top and the normal curve is more peaked, so III is false.
+
+Q 6 | qa | Statistics & Data Interpretation
+t-test can be used for testing significance of an
+I. observed partial correlation coefficient
+II. observed regression coefficient
+III. observed sample correlation ratio
+Which of the statements given above are correct?
+(1) I and II only
+(2) II and III only
+(3) I and III only
+(4) I, II and III
+= 1
+~ Partial correlation coefficients and regression coefficients are tested with t-statistics. The correlation ratio (η) is tested with an F-test, so only I and II are correct.
+
+Q 7 | qa | Statistics & Data Interpretation
+If two lines of regression 2x − y + 7 = 0, 4x + y + 11 = 0 intersect at point (a, b), then what is a² + b² equal to?
+(1) 64
+(2) 10
+(3) 9
+(4) 3
+= 2
+~ Adding the two equations gives 6x + 18 = 0, so x = −3. Then y = 2(−3) + 7 = 1. So a² + b² = 9 + 1 = 10. The intersection is the point of means.
+
+Q 9 | qa | Statistics & Data Interpretation
+If Var(X + Y) = Var(X − Y), then what is the correlation coefficient between X and Y?
+(1) 1
+(2) 0.5
+(3) 0.25
+(4) 0
+= 4
+~ Var(X+Y) − Var(X−Y) = 4Cov(X, Y). If the two variances are equal, the covariance is zero, so the correlation coefficient is 0.
+
+Q 10 | qa | Statistics & Data Interpretation
+Which one of the following can identify an outlier in the data?
+(1) Bar diagram
+(2) Histogram
+(3) Box-plot
+(4) Stem and leaf
+= 3
+~ A box-plot marks as outliers the points that lie beyond 1.5 × IQR from the quartiles, so it is the standard tool for spotting outliers.
+
+Q 11 | qa | Statistics & Data Interpretation
+A systematic sample of size 5 is to be drawn from a population of size 50 with sampling interval 10. Which of the following can be the sequence of selected sample units?
+I. (2, 12, 22, 32, 42)
+II. (5, 15, 25, 35, 45)
+III. (8, 18, 28, 38, 48)
+Select the correct answer using the code given below:
+(1) I and II only
+(2) II only
+(3) I and III only
+(4) I, II and III
+= 4
+~ In systematic sampling a random start r between 1 and 10 is chosen, and the sample is r, r+10, ..., r+40. Starts of 2, 5 and 8 are all allowed, so all three sequences are valid.
+
+Q 12 | qa | Statistics & Data Interpretation
+Under which one of the following conditions for a population of size N, the variance of sample mean under simple random sampling without replacement would be exactly half of the variance of the sample mean of a random sample of the same size (n) taken with replacement?
+(1) n = N/2
+(2) n = (N/2) − 1
+(3) n = (N/2) + 1
+(4) n = (N/2) + 0.5
+= 4
+~ Var(SRSWOR)/Var(SRSWR) = (N − n)/(N − 1). Setting this equal to 1/2 gives 2N − 2n = N − 1, so n = (N + 1)/2 = N/2 + 0.5.
+
+Q 13 | qa | Statistics & Data Interpretation
+Consider the following assertions:
+I. Simple random sampling with replacement provides a less efficient estimator of population mean than simple random sampling without replacement.
+II. Variance of sample mean is more in simple random sampling with replacement as compared with its variance in the case of simple random sampling without replacement.
+Which of the statements given above is/are correct?
+(1) I only
+(2) II only
+(3) Both I and II
+(4) Neither I nor II
+= 3
+~ Without replacement, the variance of the sample mean carries the finite population correction (N−n)/(N−1) < 1. So the with-replacement variance is larger and that estimator is less efficient, and both statements hold.
+
+Q 14 | qa | Statistics & Data Interpretation
+Under SRSWOR with sampling fraction f, the variance of sample mean is given by
+(1) ((1 − f)/n) S²
+(2) (1 − f) S²
+(3) ((1 − nf)/n) S²
+(4) (n − 1)(1 − f) S²
+= 1
+~ Under SRSWOR, V(ȳ) = ((N − n)/(Nn)) S² = ((1 − f)/n) S², where f = n/N and S² is the population mean square.
+
+Q 15 | qa | Statistics & Data Interpretation
+For a fixed cost, a larger sample is taken from a stratum if
+I. stratum size is large
+II. difference among stratum means is high
+III. stratum variability is large
+IV. sampling cost per item is low in the stratum
+Under optimum allocation, which of the above hold true?
+(1) I, II and III
+(2) I, II and IV
+(3) I, III and IV
+(4) II, III and IV
+= 3
+~ Under optimum allocation nh is proportional to Nh·Sh/√ch. A stratum gets a larger sample when it is large, highly variable and cheap to sample. Differences among stratum means do not enter the formula.
+
+Q 16 | qa | Statistics & Data Interpretation
+Consider the following statements regarding Lorenz curve:
+I. It can be used to measure inequality in wealth and income distribution
+II. It can be used to compare the distributions of variables across populations
+III. Dispersion can be studied graphically with the help of Lorenz curve
+Which of the statements given above are correct?
+(1) I and II only
+(2) II and III only
+(3) I and III only
+(4) I, II and III
+= 3
+~ The Lorenz curve plots cumulative share of income or wealth against cumulative share of population. It is a graphic method of studying dispersion, especially inequality of income and wealth, so I and III are the statements the key accepts.
+
+Q 17 | qa | Statistics & Data Interpretation
+What is the Covariance between any two members of a sample of size n taken without replacement from a finite population of size N with mean X̄N and variance σ²?
+(1) −σ²/(N − 1)
+(2) σ²/N
+(3) (N − n)σ²/N
+(4) (N − 1)σ²/N
+= 1
+~ Without replacement, the sum of all N units is fixed, so its variance is 0. That gives Nσ² + N(N−1)·Cov = 0, so Cov(yi, yj) = −σ²/(N − 1).
+
+Q 18 | qa | Statistics & Data Interpretation
+Quartile deviation is also called
+(1) Absolute deviation
+(2) Semi-interquartile range
+(3) Interquartile range
+(4) Standard error
+= 2
+~ Quartile deviation is (Q3 − Q1)/2, which is half the interquartile range. That is why it is called the semi-interquartile range.
+
+Q 19 | qa | Statistics & Data Interpretation
+In a bivariate data, it is given that X̄ = 20, Ȳ = 25, σX = 2, σY = 3 and Corr(X, Y) = rXY = 0.8. Consider the following statements:
+I. Regression equation of Y on X is 5Y − 6X = 5
+II. Regression equation of X on Y is 15X − 8Y = 100
+III. Coefficient of determination for the regression of X on Y is 0.64
+IV. Coefficient of determination for the regression of Y on X is 0.8
+How many of the statements given above are correct?
+(1) Only one
+(2) Only two
+(3) Only three
+(4) All four
+= 3
+~ byx = 0.8×3/2 = 1.2, so Y − 25 = 1.2(X − 20), which is 5Y − 6X = 5. bxy = 0.8×2/3 = 8/15, so X − 20 = (8/15)(Y − 25), which is 15X − 8Y = 100. The coefficient of determination is r² = 0.64 for both regressions, so IV is wrong and three statements are correct.
+
+Q 20 | qa | Statistics & Data Interpretation
+Consider the following statements related to diagrams and graphs:
+I. Diagrams are drawn for continuous variables and graphs for categorical variables
+II. Diagrams are drawn for categorical variables and graphs for continuous variables
+III. Trends are measured through diagrams
+IV. Trends are measured through graphs
+Which of the statements given above are correct?
+(1) I and III
+(2) I and IV
+(3) II and III
+(4) II and IV
+= 4
+~ Diagrams such as bars and pies suit categorical data. Graphs such as line graphs and frequency curves suit continuous data and time series, so trends are shown with graphs.
+
+Q 21 | qa | Statistics & Data Interpretation
+What is the Quartile Deviation (QD) of the data: 22, 28, 31, 35, 38, 41, 43, 50, 53, 60, 70?
+(1) 7.5
+(2) 11
+(3) 12.5
+(4) 13
+= 2
+~ With n = 11, Q1 is the (n+1)/4 = 3rd value, which is 31, and Q3 is the 9th value, which is 53. QD = (53 − 31)/2 = 11.
+
+Q 22 | qa | Statistics & Data Interpretation
+Consider the following frequency distribution:
+Marks obtained: 0-10, 10-20, 20-30, 30-40, 40-50, 50-60
+Number of students: 5, 10, 5, 20, 8, 2
+What is the Quartile Deviation (QD) of marks obtained by the class?
+(1) 10.625
+(2) 17.50
+(3) 21.25
+(4) 38.75
+= 1
+~ N = 50. Q1 (12.5th item) lies in 10-20: 10 + (12.5−5)/10×10 = 17.5. Q3 (37.5th item) lies in 30-40: 30 + (37.5−20)/20×10 = 38.75. QD = (38.75 − 17.5)/2 = 10.625.
+
+Q 23 | qa | Statistics & Data Interpretation
+Which one of the following measures of dispersion is least affected by extreme values?
+(1) Range
+(2) Quartile deviation
+(3) Mean deviation
+(4) Standard deviation
+= 2
+~ Quartile deviation uses only the middle 50% of the data, between Q1 and Q3, so extreme values hardly affect it. Range, mean deviation and SD all use the extreme observations.
+
+Q 24 | qa | Statistics & Data Interpretation
+If X is a random variable and m, n are constants then what is Var(mX + n) equal to?
+(1) m Var(X)
+(2) m² Var(X) + n
+(3) m Var(X) + n
+(4) m² Var(X)
+= 4
+~ Adding a constant does not change spread, and multiplying by m scales the variance by m². So Var(mX + n) = m² Var(X).
+
+Q 25 | qa | Statistics & Data Interpretation
+Let n be the size of a sample; x and y be the deviations from its mean; correlation coefficient r = 0.5, Σxy = 120, Σx² = 90, σy = 8. What is the value of n?
+(1) 5
+(2) 10
+(3) 15
+(4) 20
+= 2
+~ From r = Σxy/√(Σx²·Σy²): 0.5 = 120/√(90·Σy²), so Σy² = 640. Since σy² = Σy²/n, 64 = 640/n and n = 10.
+
+Q 26 | qa | Statistics & Data Interpretation
+Consider the following index numbers:
+I. Drobish and Bowley method
+II. Marshall and Edgeworth method
+III. Walsch method
+Which of the above index numbers use both base year weights and current year weights?
+(1) I and II only
+(2) II and III only
+(3) I and III only
+(4) I, II and III
+= 4
+~ Drobish-Bowley averages the Laspeyres (q0) and Paasche (q1) indices. Marshall-Edgeworth uses (q0 + q1) as weights and Walsch uses √(q0·q1), so all three use both base-year and current-year quantities.
+
+Q 27 | qa | Statistics & Data Interpretation
+Consider the following index numbers:
+I. Kelly's method
+II. Walsch method
+III. Marshall-Edgeworth method
+Which of the above index numbers satisfy time reversal test?
+(1) I and II only
+(2) II and III only
+(3) I and III only
+(4) I, II and III
+= 4
+~ Kelly's fixed-weight index uses weights that do not depend on the period. Walsch's and Marshall-Edgeworth's weights are symmetric in q0 and q1. So in each case P01 × P10 = 1, and all three satisfy the time reversal test.
+
+Q 28 | qa | Statistics & Data Interpretation
+Consider the following in respect of Simple Aggregative method of constructing index numbers:
+I. It is affected by the unit in which prices are quoted
+II. It is affected by the magnitude of prices
+III. It takes into account relative importance of various commodities accounted in the index
+Which of the statements given above are correct?
+(1) I, II and III
+(2) I and II only
+(3) I and III only
+(4) II and III only
+= 2
+~ The simple aggregative index ΣP1/ΣP0 × 100 changes with the units of quotation, and high-priced items dominate it. It is unweighted, so it ignores the relative importance of commodities and III is false.
+
+Q 29 | qa | Statistics & Data Interpretation
+Consider the following statements:
+I. Laspeyre's method has an advantage over Paasche's method because in the former the weights are constant
+II. If prices of all commodities change in the same ratio, then Laspeyre's method gives the same value as Paasche's method
+Which of the statements given above is/are correct?
+(1) I only
+(2) II only
+(3) Both I and II
+(4) Neither I nor II
+= 3
+~ Laspeyres uses fixed base-year quantities, so it needs no new weights each period and results are comparable over time. If every price changes by the same factor k, both indices equal 100k whatever the weights, so both statements are correct.
+
+Q 30 | qa | Statistics & Data Interpretation
+Consider the following data:
+Item — Unit — Price 2010 (₹) — Price 2023 (₹) — Weight
+A — Kg — 50 — 100 — 40%
+B — Litre — 100 — 250 — 40%
+C — One pair — 300 — 1200 — 20%
+What is the cost of living index for the year 2023 with base year 2010 (= 100) (use method of weighted price relatives)?
+(1) 260
+(2) 240
+(3) 210
+(4) 320
+= 1
+~ The price relatives are A = 200, B = 250 and C = 400. Weighted average = 0.4×200 + 0.4×250 + 0.2×400 = 80 + 100 + 80 = 260.
+
+Q 31 | qa | Statistics & Data Interpretation
+The price index numbers for 2011 and 2012 to the base 2010 (= 100) are 320 and 400 respectively. What is the price index for 2011 based on 2012?
+(1) 125
+(2) 112.5
+(3) 100
+(4) 80
+= 4
+~ Shifting the base to 2012 means dividing every index by the 2012 value: (320/400) × 100 = 80.
+
+Q 32 | qa | Statistics & Data Interpretation
+Which of the following are used for estimating seasonal components of time series?
+I. Ratio to trend method
+II. Link relative method
+III. Method of simple averages
+IV. Method of least squares
+Select the correct answer using the code given below:
+(1) I, II and III
+(2) I, II and IV
+(3) I, III and IV
+(4) II, III and IV
+= 1
+~ Seasonal indices are measured by the method of simple averages, the ratio-to-trend method, the ratio-to-moving-average method and the link relative method. The method of least squares fits the secular trend, not the seasonal component.
+
+Q 33 | qa | Statistics & Data Interpretation
+Recession, depression and prosperity in a business is an example of
+(1) Irregular variations
+(2) Cyclical variations
+(3) Secular trend
+(4) Seasonal variations
+= 2
+~ The business cycle of prosperity, recession, depression and recovery is an up-and-down swing lasting more than a year. That is the cyclical component of a time series.
+
+Q 34 | qa | Statistics & Data Interpretation
+A set of observations taken at successive points of time is called
+(1) Array data
+(2) Geometric series
+(3) Categorical data
+(4) Time series data
+= 4
+~ Data recorded in chronological order at successive time points (for example yearly output or monthly prices) is called a time series.
+
+Q 35 | qa | Statistics & Data Interpretation
+What is the main characteristic of a secular trend?
+(1) It is a short term pattern
+(2) It is a cyclical pattern
+(3) It is a long term pattern
+(4) It is a random fluctuation
+= 3
+~ Secular trend is the smooth, long-run tendency of a series to rise, fall or stay steady over a long period. Short-term, cyclical and random movements are separate components.
+
+Q 36 | qa | Statistics & Data Interpretation
+The method of moving averages is used in analyzing the
+(1) Seasonal variation
+(2) Secular trend
+(3) Cyclic variation
+(4) Random variation
+= 2
+~ Moving averages smooth out short-term, seasonal and cyclical fluctuations, so they are a standard method for measuring the secular trend of a time series.
+
+Q 37 | qa | Statistics & Data Interpretation
+In the time series, the linear trend is towards
+(1) Constant rate of growth
+(2) Constant rate of change
+(3) Change in geometric progression
+(4) None of the above
+= 2
+~ A linear trend y = a + bx increases by the same absolute amount b in every period, so it shows a constant rate of change. A constant rate of growth (geometric progression) gives an exponential trend instead.
+
+Q 38 | qa | Statistics & Data Interpretation
+Consider the following data:
+x — 1, 2, 3, 4, 5
+y — 3, 4, 6, 9, 10
+The straight line trend by the method of least square is:
+(1) y = 1.9 + 0.7x
+(2) y = 1.4 + 0.5x
+(3) y = 0.5 + 1.4x
+(4) y = 0.7 + 1.9x
+= 4
+~ Here x̄ = 3 and ȳ = 32/5 = 6.4. Σ(x−x̄)(y−ȳ) = −6 − 4 + 0 + 9 + 20 = 19 and Σ(x−x̄)² = 10, so b = 1.9 and a = 6.4 − 1.9×3 = 0.7. That gives y = 0.7 + 1.9x.
+
+Q 39 | qa | Statistics & Data Interpretation
+Which one of the following defines an Index number?
+(1) A number that indicates the rate of inflation in an economy
+(2) A statistical measure that shows changes in a variable or a group of variables over time
+(3) A tool used for measuring economic growth across countries
+(4) A measure of exports and imports
+= 2
+~ An index number is a statistical device that measures the relative change in a variable or group of related variables over time, place or other characteristics. The other options describe only particular uses of it.
+
+Q 40 | qa | Statistics & Data Interpretation
+Which one of the following index numbers best measures the rate of inflation?
+(1) Human Development Index
+(2) Consumer Price Index
+(3) Index of Industrial Production
+(4) Agricultural Production Index
+= 2
+~ Inflation is a rise in the general price level. Of the options, only the Consumer Price Index tracks prices (of a consumer basket), and India's headline inflation target is set on CPI. The others measure development or output.
+
+Q 41 | gs | Polity, Economy & Governance
+The policy measures of 1991 were taken up by the Government of India due to the crisis in its economy. How many of the following are the major reasons that led to economic reforms in 1991?
+I. External debt repayment crisis
+II. Deficit in foreign exchange reserves
+III. Rising prices of essential goods
+IV. Conditionalities put forth by the International Bank for Reconstruction and Development (IBRD)
+Select the correct answer using the code given below:
+(1) Only one
+(2) Only two
+(3) Only three
+(4) All four
+= 4
+~ In 1991 India could not repay its external borrowings, its foreign exchange reserves had fallen to barely two weeks of imports, and prices of essentials rose sharply. India then took loans from the World Bank (IBRD) and the IMF, which came with conditions to liberalise the economy. So all four contributed to the reforms.
+
+Q 42 | gs | Polity, Economy & Governance
+Which of the following is/are the aims of the stabilization measures taken up by the Government of India as a short term measure in its economic reforms of 1991?
+I. Bring inflation under control
+II. Correct the balance of payments
+III. Removal of rigidities in the economy
+Select the correct answer using the code given below:
+(1) I only
+(2) II only
+(3) I and II only
+(4) I, II and III
+= 3
+~ Short-term stabilisation measures aimed to correct the balance-of-payments weaknesses and bring inflation under control. Removing rigidities to improve efficiency and competitiveness was the goal of the long-term structural reforms.
+
+Q 43 | gs | Polity, Economy & Governance
+Which of the following long term measures were undertaken by the Government of India under its structural reform policies of 1991?
+I. Deregulation of Industrial sector
+II. Promoting Foreign Institutional Investors (FII)
+III. Removal of rigidities and regulations
+Select the correct answer using the code given below:
+(1) I and II only
+(2) II and III only
+(3) I and III only
+(4) I, II and III
+= 4
+~ The structural reforms covered industrial deregulation, financial-sector reform (including letting FIIs invest in Indian financial markets) and the removal of rigidities and regulations to improve efficiency. All three are correct.
+
+Q 44 | gs | Polity, Economy & Governance
+Which of the following reform policies were taken for deregulation of Industrial sector in 1991?
+I. Abolishing industrial licensing of all products
+II. Reservation of certain industries for the public sector
+Select the correct answer using the code given below:
+(1) I only
+(2) II only
+(3) Both I and II
+(4) Neither I nor II
+= 2
+~ Industrial licensing was abolished for almost all products, but not all: a few categories such as alcohol, cigarettes, hazardous chemicals, industrial explosives, electronics, aerospace and drugs still needed licences. The public sector kept a reserved list of industries (for example defence equipment, atomic energy and railways), so only II is correct.
+
+Q 46 | gs | Polity, Economy & Governance
+How many of the following measures were part of the Trade and Investment Policy Reforms undertaken by Government of India in 1991?
+I. Reduction of tariff rates
+II. Removal of licensing procedures for all imports
+III. Dismantling of quantitative restrictions on imports and exports
+Select the correct answer using the code given below:
+(1) None
+(2) Only one
+(3) Only two
+(4) All three
+= 3
+~ Trade reforms cut tariff rates and dismantled quantitative restrictions on imports and exports. Import licensing was abolished except for hazardous and environmentally sensitive industries, not for all imports. So only two of the statements are correct.
+
+Q 47 | gs | Polity, Economy & Governance
+Selling off part of the equity of public sector enterprises to the public is known as
+(1) Disinvestment
+(2) Public investment
+(3) Deregulation of public sector
+(4) Multi-lateral equity trade
+= 1
+~ When the government sells part of its equity in public sector enterprises to the public, this is called disinvestment, a form of privatisation used after 1991.
+
+Q 48 | gs | Polity, Economy & Governance
+Which of the following statements is/are correct with respect to the economic policy reforms undertaken by the Government of India in 1991?
+I. Both Foreign Direct Investment (FDI) and Foreign Institutional Investment (FII) have increased in India.
+II. Foreign exchange reserves of India have increased.
+Select the correct answer using the code given below:
+(1) I only
+(2) II only
+(3) Both I and II
+(4) Neither I nor II
+= 3
+~ After the reforms, foreign investment (FDI and FII) rose sharply, from about US$100 million in 1990-91 to many billions. Foreign exchange reserves also grew from a crisis level to among the largest in the world, so both statements are correct.
+
+Q 49 | gs | Polity, Economy & Governance
+Which of the following are the major reforms undertaken in the industrial financial and external sectors as a part of the economic policy reforms in 1991?
+I. Deregulation of foreign exchange
+II. Liberalisation of imports
+III. Abolition of industrial licensing for all products
+IV. Removal of foreign investment limit in banks
+Select the correct answer using the code given below:
+(1) I and II only
+(2) II and III only
+(3) I, III and IV
+(4) II, III and IV
+= 1
+~ The rupee was devalued and foreign exchange was deregulated, and imports were liberalised. Industrial licensing was kept for a few products, and the limit on foreign investment in banks was raised (to about 50%) but not removed. So only I and II are correct.
+
+Q 50 | gs | Polity, Economy & Governance
+How many of the following Central indirect taxes and levies are subsumed under the GST?
+I. Central excise duty
+II. Service tax
+III. Value added tax
+IV. Countervailing duties
+Select the correct answer using the code given below:
+(1) Only one
+(2) Only two
+(3) Only three
+(4) All four
+= 4
+~ GST replaced central excise duty, service tax and the countervailing/additional customs duties at the Centre, as well as VAT and other state levies. UPSC's key treats all four listed taxes as subsumed in GST.
+
+Q 51 | gs | Polity, Economy & Governance
+How many of the following sectors are exempted from GST in India?
+I. Education
+II. Real estate
+III. Automobiles
+IV. Services
+Select the correct answer using the code given below:
+(1) Only one
+(2) Only two
+(3) Only three
+(4) All four
+= 1
+~ Core educational services (by schools and similar institutions) are exempt from GST. Automobiles and services in general are taxed, and real estate construction/under-construction sales attract GST, so only one sector in the list is treated as exempt.
+
+Q 52 | gs | Polity, Economy & Governance
+Which of the following statements is/are correct with respect to GST?
+I. GST is a source-based tax
+II. GST is applied to the value addition at each stage
+Select the correct answer using the code given below:
+(1) I only
+(2) II only
+(3) Both I and II
+(4) Neither I nor II
+= 2
+~ GST is a destination-based (consumption) tax, not a source-based one, so I is wrong. It is levied on the value added at each stage of the supply chain, with credit given for tax paid on inputs, so II is correct.
+
+Q 53 | gs | Polity, Economy & Governance
+The GST Council is responsible for
+(1) Presenting the tax distribution and tax revenue distribution of GST from time to time
+(2) Collecting GST on behalf of the Central and State Governments
+(3) Solving of disputes between the Central and State Governments
+(4) Making recommendations on issues related to the implementation of GST
+= 4
+~ Under Article 279A, the GST Council (chaired by the Union Finance Minister, with state finance ministers as members) makes recommendations to the Union and the states on GST rates, exemptions, laws and other implementation issues.
+
+Q 54 | qa | Statistics & Data Interpretation
+Which one of the following index numbers satisfies Circular test?
+(1) Fisher's Ideal index number
+(2) Walsch index number
+(3) Laspeyres' index number
+(4) Kelly's index number
+= 4
+~ The circular test needs an index whose weights stay fixed regardless of the base. Kelly's fixed-weight aggregative index (like the simple aggregative and the fixed-weight geometric index) satisfies it. Fisher's, Laspeyres' and Walsch's indices do not.
+
+Q 55 | gs | Polity, Economy & Governance
+The economic reforms during 1991 were based on which of the following?
+I. Privatisation
+II. Liberalisation
+III. Globalisation
+IV. Stabilisation
+Select the correct answer using the code given below:
+(1) I, II and III
+(2) I, II and IV
+(3) I, III and IV
+(4) II, III and IV
+= 1
+~ The New Economic Policy of 1991 is summed up as the LPG model: Liberalisation, Privatisation and Globalisation. Stabilisation was a short-term set of measures, not one of the three pillars of the model.
+
+Q 56 | gs | Polity, Economy & Governance
+International Bank for Reconstruction and Development (IBRD) is popularly known as
+(1) International Monetary Fund
+(2) Federal Bank
+(3) World Bank
+(4) NABARD
+= 3
+~ The IBRD, set up at Bretton Woods in 1944, is the main lending arm of the World Bank Group, which is why it is popularly called the World Bank.
+
+Q 57 | gs | Polity, Economy & Governance
+India in 1991 met with an economic crisis of high external debt which was mainly due to
+(1) Rising prices of essential goods
+(2) High demand for petroleum products
+(3) Crisis in Balance of Payments
+(4) Low fiscal deficit
+= 3
+~ The 1991 crisis was mainly a balance-of-payments crisis. Imports had grown much faster than exports and external borrowing had built up, so reserves fell too low to pay for imports or service debt.
+
+Q 58 | gs | Polity, Economy & Governance
+Which one of the following is the correct sequence in ascending order regarding GDP per capita (in US dollars) of three of the given BRICS countries?
+(1) India-Brazil-South Africa
+(2) Brazil-South Africa-India
+(3) South Africa-India-Brazil
+(4) India-South Africa-Brazil
+= 4
+~ Of the three, India has the lowest per-capita GDP, South Africa comes next and Brazil is the highest, so the ascending order is India–South Africa–Brazil.
+
+Q 59 | gs | Polity, Economy & Governance
+Consider the following statements:
+I. Central Statistical Office (CSO) releases estimates of GVA at basic prices.
+II. GVA at basic prices is GVA at market prices minus Net Taxes on Products.
+III. CSO releases estimates of GDP at market prices.
+How many of the statements given above are correct?
+(1) Only one
+(2) Only two
+(3) Only three
+(4) None
+= 3
+~ The CSO (now part of NSO, MoSPI) publishes national accounts with GVA at basic prices and GDP at market prices. GVA at basic prices is obtained from the market-price measure by removing net product taxes (product taxes minus product subsidies). UPSC's key treats all three statements as correct.
+
+Q 60 | gs | Polity, Economy & Governance
+Which of the following is a measure of real GDP growth?
+(1) GDP at market price and current price
+(2) GVA at basic price and current price
+(3) GVA at basic price and constant price
+(4) GDP at market price and constant price
+= 4
+~ Real growth removes the effect of price changes, so it uses constant (base-year) prices. India's headline real GDP growth is measured as GDP at market prices at constant prices.
+
+Q 61 | qa | Reasoning
+A question is given followed by two statements I and II. Consider the Question and the Statements and mark the correct option.
+Question: The average of n consecutive natural numbers is M. If the next n consecutive natural numbers is included, the average increases by k. What is the value of k?
+Statement-I: The smallest natural number is 10
+Statement-II: The largest natural number is 49
+Which one of the following is correct in respect of the above Question and the Statements?
+(1) The Question can be answered by using one of the Statements alone, but cannot be answered using the other statement alone
+(2) The Question can be answered by using either Statement alone
+(3) The Question can be answered by using both the Statements together, but cannot be answered using either Statement alone
+(4) The Question can be answered even without using any of the Statements
+= 4
+~ Each of the next n numbers is exactly n more than its counterpart in the first group, so the new group averages M + n and the combined 2n numbers average M + n/2; hence k = n/2 in general, which the official key accepts as answerable without the statements (a purely numerical value of k would need n, i.e. both statements).
+
+Q 62 | qa | Reasoning
+A question is given followed by two statements I and II. Consider the Question and the Statements and mark the correct option.
+Question: On mixing the marks of three Sections A, B and C of students of a Class having average marks 40, 50 and 40 respectively, the overall average obtained is 44 marks. Is the total number of students in the Sections A and C together equal to twice the number of students in Section B?
+Statement-I: The ratio of number of students in Section A to number of students in Section B is 5 : 7
+Statement-II: The total number of students in all Sections together is 100
+Which one of the following is correct in respect of the above Question and the Statements?
+(1) The Question can be answered by using one of the Statements alone, but cannot be answered using the other statement alone
+(2) The Question can be answered by using either Statement alone
+(3) The Question can be answered by using both the Statements together, but cannot be answered using either Statement alone
+(4) The Question can be answered even without using any of the Statements
+= 4
+~ Let A and C together have x students (average 40) and B have b students (average 50); then 40x + 50b = 44(x + b) gives 6b = 4x, i.e. x = 1.5b, so A + C is not twice B — the question is answered (No) without any statement.
+
+Q 63 | qa | Reasoning
+A question is given followed by two statements I and II. Consider the Question and the Statements and mark the correct option.
+Question: The product of a 2-digit number PQ and another 2-digit number is 2268. What is the number PQ?
+Statement-I: The sum of the digits of the number PQ is 9
+Statement-II: P = 2Q
+Which one of the following is correct in respect of the above Question and the Statements?
+(1) The Question can be answered by using one of the Statements alone, but cannot be answered using the other statement alone
+(2) The Question can be answered by using either Statement alone
+(3) The Question can be answered by using both the Statements together, but cannot be answered using either Statement alone
+(4) The Question can be answered even without using any of the Statements
+= 3
+~ 2268 = 27×84 = 28×81 = 36×63 = 42×54, so PQ can be 27, 28, 36, 42, 54, 63, 81 or 84; digit-sum 9 leaves 27, 36, 54, 63, 81 and P = 2Q leaves 42, 63, 84, so only both together fix PQ = 63.
+
+Q 64 | qa | Arithmetic
+Three natural numbers p, q and r (p < q < r) are prime numbers each less than 30. If p + q = r, then how many values of (p + q + r) are possible?
+(1) 3
+(2) 4
+(3) 5
+(4) More than 5
+= 2
+~ A sum of two odd primes is even, so p must be 2 and q, r = q + 2 must be twin primes below 30: (3,5), (5,7), (11,13), (17,19), giving p + q + r = 10, 14, 26, 38 — four values.
+
+Q 65 | qa | Arithmetic
+If the average of the integers 51, 53, x, 54, 57 is greater than 54 but less than 59, then what is the number of possible integral values of x?
+(1) 24
+(2) 25
+(3) 26
+(4) 27
+= 1
+~ The sum is 215 + x, so 270 < 215 + x < 295, i.e. 55 < x < 80, which allows the integers 56 to 79 — 24 values.
+
+Q 66 | qa | Arithmetic
+The average of 100 numbers is zero. How many of them at the most may be greater than zero (0)?
+(1) 49
+(2) 50
+(3) 98
+(4) 99
+= 4
+~ The total must be zero, so at least one number must be negative to balance the positives; 99 numbers can be positive (e.g. ninety-nine 1s and one −99).
+
+Q 67 | qa | Arithmetic
+The product of 10 positive numbers is 10^10. What is the minimum value of the sum of these ten positive numbers?
+(1) 10
+(2) 100
+(3) 10^5
+(4) 10^9
+= 2
+~ By AM ≥ GM, the sum is at least 10 × (10^10)^(1/10) = 10 × 10 = 100, attained when all ten numbers equal 10.
+
+Q 68 | qa | Arithmetic
+Three vessels contain mixtures of milk and water in the ratio 1 : 1, 2 : 1, 3 : 1 respectively. The contents of three vessels are mixed in the ratio x : y : z. If the resulting mixture contains milk and water in the ratio 5 : 2, then which one of the following is correct?
+(1) 18x + 4y − 3z = 0
+(2) 9x + 4y − 3z = 0
+(3) 18x + 6y − 4z = 0
+(4) 9x + 4y − 6z = 0
+= 1
+~ Milk fractions are 1/2, 2/3 and 3/4, so x/2 + 2y/3 + 3z/4 = (5/7)(x + y + z); multiplying by 84 gives 42x + 56y + 63z = 60x + 60y + 60z, i.e. 18x + 4y − 3z = 0.
+
+Q 69 | qa | Arithmetic
+If 13x + 7y is a prime number for natural numbers x and y, then what is the minimum value of (x + y)?
+(1) 3
+(2) 4
+(3) 5
+(4) 6
+= 3
+~ Sums 2, 3 and 4 give 20; 27, 33; 34, 40, 46 — none prime — while x = 1, y = 4 gives 13 + 28 = 41, a prime, so the minimum x + y is 5.
+
+Q 70 | qa | Arithmetic
+What is the smallest natural number n such that 1 × 2 × 3 × ... × n is divisible by 1820?
+(1) 13
+(2) 11
+(3) 9
+(4) 7
+= 1
+~ 1820 = 2^2 × 5 × 7 × 13, and the prime 13 first appears in n! when n = 13, so the smallest n is 13.
+
+Q 71 | qa | Arithmetic
+A number when divided by 96 leaves a remainder of 87. What is the remainder when the same number is divided by 16?
+(1) 9
+(2) 7
+(3) 5
+(4) 3
+= 2
+~ The number is 96k + 87; since 96 is a multiple of 16, the remainder is that of 87 ÷ 16, which is 7.
+
+Q 72 | qa | Reasoning
+What is X in the sequence 3, 14, 39, X, 155?
+(1) 75
+(2) 78
+(3) 84
+(4) 90
+= 3
+~ The terms are n^3 + n(n + 1): 1 + 2 = 3, 8 + 6 = 14, 27 + 12 = 39, 64 + 20 = 84, 125 + 30 = 155, so X = 84.
+
+Q 73 | qa | Arithmetic
+A person is able to purchase 5 kg less for Rs. 2400 due to 25% hike in the price of rice per kg. What is the increased price of rice per kg?
+(1) Rs. 120
+(2) Rs. 96
+(3) Rs. 80
+(4) Rs. 75
+= 1
+~ With a 25% price rise the same Rs. 2400 buys 1/1.25 = 4/5 of the earlier quantity, so the 5 kg lost is 1/5 of the original amount (25 kg); the new amount is 20 kg, so the increased price is 2400/20 = Rs. 120 per kg.
+
+Q 74 | qa | Arithmetic
+What is the remainder when (−150006·9) is divided by 19?
+(1) −1·9
+(2) −17·1
+(3) 1·9
+(4) 17·1
+= 4
+~ 150006.9 = 19 × 7895 + 1.9, so −150006.9 = 19 × (−7896) + 17.1; taking the remainder as non-negative and less than 19 gives 17.1.
+
+Q 75 | qa | Reasoning
+What comes at X and Y respectively in the following sequence?
+Sunday, X, Saturday, Thursday, Monday, Thursday, Y, Sunday
+(1) Monday, Friday
+(2) Wednesday, Thursday
+(3) Sunday, Saturday
+(4) Sunday, Friday
+= 3
+~ Each day moves forward by 7, 6, 5, 4, 3, 2, 1 days in turn: Sunday +7 = Sunday (X), +6 = Saturday, +5 = Thursday, +4 = Monday, +3 = Thursday, +2 = Saturday (Y), +1 = Sunday.
+
+Q 76 | qa | Reasoning
+A person X left home (H) and walked 1 km South; turned West and walked 1·5 km; turned South and walked 1 km; turned West and walked 1 km; turned South and walked 1 km; and turned West and walked 1·5 km to reach the Office (O). What is the aerial distance between his home and the office?
+(1) (√13 + √5) km
+(2) (√13 + 2√5) km
+(3) 5 km
+(4) 7 km
+= 3
+~ Total southward displacement is 1 + 1 + 1 = 3 km and westward is 1.5 + 1 + 1.5 = 4 km, so the straight-line distance is √(3² + 4²) = 5 km.
+
+Q 77 | qa | Arithmetic
+The cost price of x articles is equal to selling price of y articles. If the profit is 25%, then what is the relation between x and y?
+(1) 4y = 3x
+(2) 5y = 4x
+(3) 6y = 5x
+(4) 5y = 3x
+= 2
+~ x × CP = y × SP and SP = 1.25 CP, so x = 1.25y, i.e. 4x = 5y.
+
+Q 78 | qa | Reasoning
+Let A, B, C, D, E, F and G be the members of a family. A is a son of B's father's sister. C is a son of D who is the mother of E and grandmother of B. F is the father of G and grandfather of A; D is the wife of F. Which of the following statements is/are correct?
+I. A is grandson of D
+II. E's wife is sister-in-law of G
+Select the correct answer using the code given below:
+(1) I only
+(2) II only
+(3) Both I and II
+(4) Neither I nor II
+= 3
+~ F and D are a couple whose children include B's father, his sister (A's mother), C, E and G; so A, their daughter's son, is D's grandson, and E (a son, since he has a wife) is G's sibling, making E's wife G's sister-in-law.
+
+Q 79 | qa | Arithmetic
+A person saves 10% of his income. After three years, his income increases by 20% but his savings remain the same. What is the percentage hike in expenditure?
+(1) 10%
+(2) 12 2/9%
+(3) 15%
+(4) 22 2/9%
+= 4
+~ On income 100 he saves 10 and spends 90; on income 120 he still saves 10 and spends 110, so expenditure rises by 20/90 = 22 2/9%.
+
+Q 80 | qa | Arithmetic
+When a 3-digit number 92A is added to A29, the resulting 4-digit number is B35C, where A, B and C are digits. What is the value of (A + B + C)?
+(1) 9
+(2) 8
+(3) 7
+(4) Cannot be determined due to insufficient data
+= 2
+~ 92A + A29 = 949 + 101A, which must be 135C, so 101A lies between 401 and 410, giving A = 4 and the sum 1353; thus B = 1, C = 3 and A + B + C = 8.
+
+Q 81 | comp | Computer Fundamentals
+Which of the following is used in register to store one bit of a binary digit?
+(1) Flip-Flop
+(2) Counter
+(3) Adder
+(4) Register
+= 1
+~ A flip-flop is a bistable circuit that holds one bit; a register is simply a group of flip-flops.
+
+Q 82 | comp | Computer Fundamentals
+Consider the following:
+I. HTTP
+II. FTP
+III. IGMP
+IV. SMTP
+How many of the above are Application layer protocols?
+(1) Only one
+(2) Only two
+(3) Only three
+(4) All four
+= 3
+~ HTTP, FTP and SMTP are application-layer protocols, whereas IGMP (for multicast group management) works at the network layer, so only three qualify.
+
+Q 83 | qa | Statistics & Data Interpretation
+Consider the following:
+I. Textual
+II. Numerical
+The qualitative data can be represented in which of the following forms?
+(1) I only
+(2) II only
+(3) Both I and II
+(4) Neither I nor II
+= 1
+~ Qualitative (categorical) data describes attributes or qualities and is expressed in words/text, while numerical form belongs to quantitative data.
+
+Q 84 | comp | Computer Fundamentals
+Consider the following:
+I. Arithmetic operations
+II. Logical operations
+III. Control operations
+Which of the following is/are performed by Arithmetic Logic Unit of CPU?
+(1) I only
+(2) II only
+(3) I and II only
+(4) I, II and III
+= 3
+~ The ALU performs arithmetic (add, subtract, etc.) and logical (AND, OR, comparisons) operations; control operations are handled by the Control Unit.
+
+Q 85 | comp | Computer Fundamentals
+Which of the following are characteristics of Cache Memory?
+I. Large
+II. Fast
+III. Expensive
+Select the correct answer using the code given below:
+(1) I and II only
+(2) II and III only
+(3) I and III only
+(4) I, II and III
+= 2
+~ Cache memory is very fast and costly per bit, which is why it is kept small rather than large.
+
+Q 86 | comp | Computer Fundamentals
+Which one of the following devices is popularly used in processing of credit cards?
+(1) OMR
+(2) OCR
+(3) MICR
+(4) Bar Code Reader
+= 2
+~ As per the official key, OCR (Optical Character Recognition) is the answer: the embossed/printed card number and name on credit cards and charge slips are machine-read optically, whereas MICR is chiefly associated with cheque processing.
+
+Q 87 | comp | Computer Fundamentals
+Which one of the following shortcut keys is used for pasting text from clipboard?
+(1) Ctrl + X
+(2) Ctrl + V
+(3) Ctrl + C
+(4) Ctrl + D
+= 2
+~ Ctrl + V pastes the clipboard contents; Ctrl + X cuts and Ctrl + C copies.
+
+Q 88 | comp | Computer Fundamentals
+Which one of the following terms is used to define the distance between text boundary and page margin?
+(1) Indent
+(2) Line spacing
+(3) Word Wrap
+(4) Formatting
+= 1
+~ Indent is the space between the page margin and where the text begins, whereas line spacing is the vertical gap between lines.
+
+Q 89 | comp | Computer Fundamentals
+Which one of the following is a temporary storage area, used generally for cut/copied text or graphics?
+(1) Saveboard
+(2) Clipstore
+(3) Clipboard
+(4) Cutboard
+= 3
+~ The clipboard temporarily holds cut or copied text and graphics until they are pasted elsewhere.
+
+Q 90 | comp | Computer Fundamentals
+In an essay, you use the word nice too many times. You do not know what other word to use instead of nice. Which tool could you use to find alternative word?
+(1) Thesaurus
+(2) Cut and paste
+(3) Find and replace
+(4) Spelling and Grammar
+= 1
+~ A thesaurus lists synonyms, so it suggests alternative words for an over-used word like "nice".
+
+Q 91 | comp | Computer Fundamentals
+The Chart that uses connecting dots to show changes over a period of time is called
+(1) Bar Chart
+(2) Line Chart
+(3) Pie Chart
+(4) Scatter Chart
+= 2
+~ A line chart plots data points and joins them with line segments, which makes it the standard way to show a trend over time. A scatter chart only plots unconnected points, while bar and pie charts compare categories or shares.
+
+Q 92 | comp | Computer Fundamentals
+Which one of the following is a combination of input device and output device ?
+(1) Projector
+(2) Printer
+(3) Terminal
+(4) Webcam
+= 3
+~ A terminal combines a keyboard (input) with a display screen (output) to talk to a computer. A projector and a printer are output-only devices, and a webcam is input-only.
+
+Q 93 | comp | Computer Fundamentals
+What is the output of 12 + 24 in a cell in Excel ?
+(1) 36
+(2) A12+A24
+(3) A12 : A24
+(4) 12+24
+= 4
+~ Excel only calculates a cell entry that starts with "=" (e.g. =12+24). Typed without the equals sign, 12 + 24 is stored and shown as text, so the cell displays 12+24 itself.
+
+Q 94 | comp | Computer Fundamentals
+In which type of data model, different records are arranged in the form of tables containing rows and columns ?
+(1) Relational
+(2) Network
+(3) Tree
+(4) Hierarchical
+= 1
+~ The relational model stores data as relations, i.e. tables made of rows (records/tuples) and columns (attributes). Network and hierarchical (tree) models link records through graph or parent-child pointer structures instead.
+
+Q 95 | comp | Computer Fundamentals
+Which of the following is the purpose of FILL handle in Excel ?
+(1) Copying content to adjacent cells
+(2) Naming a range
+(3) Deleting text
+(4) Saving text
+= 1
+~ The fill handle is the small square at the bottom-right corner of the selected cell. Dragging it copies the content or formula, or extends a series, into the adjacent cells.
+
+Q 96 | comp | Computer Fundamentals
+What is the decimal equivalent of binary number (11011.0110) ?
+(1) 27.375
+(2) 27.38
+(3) 28.375
+(4) 28.376
+= 1
+~ Integer part: 11011 = 16 + 8 + 0 + 2 + 1 = 27. Fraction: .0110 = 0×1/2 + 1×1/4 + 1×1/8 + 0×1/16 = 0.375, so the number is 27.375.
+
+Q 97 | comp | Computer Fundamentals
+Consider the following statements :
+I. A combination of 16 bits is called Double Word.
+II. A combination of 4 bits is called Nibble.
+Which of the statements given above is/are correct ?
+(1) I only
+(2) II only
+(3) Both I and II
+(4) Neither I nor II
+= 2
+~ A nibble is 4 bits (half a byte), so II is correct. 16 bits is usually called a word, and a double word is 32 bits, so I is wrong.
+
+Q 98 | comp | Computer Fundamentals
+Consider the following :
+I. MS-Word
+II. Google Chrome
+III. Unix
+Which of the above are examples of application software ?
+(1) I and II only
+(2) II and III only
+(3) I and III only
+(4) I, II and III
+= 1
+~ MS-Word (a word processor) and Google Chrome (a web browser) are application programs that users run for specific tasks. Unix is an operating system, which is system software.
+
+Q 99 | comp | Computer Fundamentals
+Which one of the following detects the errors and bugs in the program ?
+(1) Translator
+(2) Debugger
+(3) Editor
+(4) Linker
+= 2
+~ A debugger lets a programmer run a program step by step and inspect variables to find and fix errors (bugs). Translators convert code, editors are for writing it, and linkers join object modules.
+
+Q 100 | comp | Computer Fundamentals
+Which one of the following is category of a terminal ?
+(1) Intelligent
+(2) Active
+(3) Impact
+(4) Light
+= 1
+~ Terminals are usually grouped as dumb, smart and intelligent terminals, based on how much processing they can do on their own. "Impact" describes a type of printer, not a terminal.
+
+Q 101 | gs | Polity, Economy & Governance
+Which of the following is/are the functions of State Election Commission ?
+I. The superintendence, direction and control of the preparation of electoral rolls for all elections to local bodies (Panchayats and Urban Local Bodies)
+II. Conduct of elections to the State Legislature and the Rural and Urban local bodies
+Select the correct answer using the code given below :
+(1) I only
+(2) II only
+(3) Both I and II
+(4) Neither I nor II
+= 1
+~ Under Articles 243K and 243ZA, the State Election Commission controls the electoral rolls for, and conducts, elections to Panchayats and municipalities. Elections to the State Legislature are run by the Election Commission of India (Article 324), so II is wrong.
+
+Q 102 | gs | Polity, Economy & Governance
+With reference to India, the terms "Policy Cut", "Economy Cut" are mentioned in the context of
+(1) Inflation control measures by Reserve Bank of India
+(2) Policies related to foreign trade
+(3) Policies related to investments made by foreign entities in India
+(4) Motions in regard to Budget in the Lower House of Indian Parliament
+= 4
+~ Policy cut, economy cut and token cut motions are the three kinds of cut motions that Lok Sabha members can move against demands for grants in the Union Budget. They are not RBI, trade or investment terms.
+
+Q 103 | gs | Polity, Economy & Governance
+Which of the following statements is/are correct in relation to the Advisory Jurisdiction of Supreme Court of India ?
+I. The President of India may refer any matter that is of public importance to the Supreme Court for advice.
+II. In certain cases the Supreme Court may refuse to render advice, as sought by the President.
+Select the correct answer using the code given below :
+(1) I only
+(2) II only
+(3) Both I and II
+(4) Neither I nor II
+= 3
+~ Under Article 143(1), the President may refer any question of law or fact of public importance to the Supreme Court for its opinion. The Court may decline to answer such a reference, as it did in the Ram Janmabhoomi reference of 1993, so both statements are correct.
+
+Q 104 | gs | Current Affairs
+Which of the following statements is/are correct ?
+I. India exports BrahMos supersonic cruise missiles to the Philippines.
+II. 'Pralay' is India's long-range ballistic missile.
+Select the correct answer using the code given below :
+(1) I only
+(2) II only
+(3) Both I and II
+(4) Neither I nor II
+= 1
+~ The Philippines bought BrahMos shore-based anti-ship missile batteries from India, and deliveries began in 2024. Pralay is a short-range (about 150–500 km) quasi-ballistic surface-to-surface missile, not a long-range one, so only I is correct.
+
+Q 105 | gs | Current Affairs
+Ajeya is the Indian name given to which imported defence weapon system ?
+(1) Mirage 200 aircraft
+(2) T-72 tank
+(3) Apache Attack Helicopter
+(4) Sukhoi 30 aircraft
+= 2
+~ The Indian Army calls its Soviet/Russian-origin T-72 main battle tank "Ajeya", meaning invincible. The T-90 is named Bhishma.
+
+Q 106 | gs | Polity, Economy & Governance
+Which of the following statements about the First Schedule of the Constitution of India is/are correct ?
+I. The First Schedule includes both States and Union Territories.
+II. 'Union Territories' were inserted in the First Schedule with effect from 24th Amendment of the Constitution.
+Select the correct answer using the code given below :
+(1) I only
+(2) II only
+(3) Both I and II
+(4) Neither I nor II
+= 1
+~ The First Schedule lists the States and the Union Territories along with their territories. Union Territories were brought into it by the 7th Amendment Act, 1956, not the 24th Amendment, so only I is correct.
+
+Q 107 | gs | Polity, Economy & Governance
+Consider the following statements :
+I. Speaker of the Lok Sabha can resign by writing under his hand addressed to the Deputy Speaker.
+II. Chairman of Rajya Sabha can resign by writing under his hand addressed to the Deputy Chairman.
+Which of the statements given above is/are correct ?
+(1) I only
+(2) II only
+(3) Both I and II
+(4) Neither I nor II
+= 1
+~ Under Article 94, the Speaker resigns by writing to the Deputy Speaker. The Chairman of the Rajya Sabha is the Vice-President, who resigns by writing to the President (Article 67), so II is wrong.
+
+Q 108 | gs | Polity, Economy & Governance
+Which of the following is/are the correct statutory/constitutional position about the Supreme Court of India ?
+I. The maximum number of Judges of the Supreme Court, excluding the Chief Justice of India, shall be thirty three.
+II. A distinguished jurist, in the opinion of the President, can be appointed as a Supreme Court Judge.
+Select the correct answer using the code given below :
+(1) I only
+(2) II only
+(3) Both I and II
+(4) Neither I nor II
+= 3
+~ The Supreme Court (Number of Judges) Amendment Act, 2019 fixed the number at 33 judges plus the CJI (34 in all). Article 124(3)(c) lets a person who is a distinguished jurist, in the President's opinion, be appointed a judge, so both statements are correct.
+
+Q 109 | gs | Current Affairs
+What is the name of Zimbabwe's new currency ?
+(1) Zimbabwean dollar
+(2) ZAR
+(3) ZiG
+(4) MAD
+= 3
+~ In April 2024, Zimbabwe launched a new gold-backed currency called ZiG (Zimbabwe Gold), which replaced the Zimbabwean dollar. ZAR is the South African rand and MAD is the Moroccan dirham.
+
+Q 110 | gs | Current Affairs
+Consider the following statements about Manu Bhaker with regard to her performance in Paris Olympic Games-2024 :
+I. She won a Bronze Medal in the Women's 20 m air pistol event.
+II. She won two medals.
+III. She won a Bronze medal in the mixed event with Sarabjot Singh.
+Which of the statements given above is/are correct ?
+(1) II only
+(2) II and III only
+(3) I, II and III
+(4) III only
+= 2
+~ At Paris 2024, Manu Bhaker won bronze in the women's 10 m air pistol and bronze in the 10 m air pistol mixed team with Sarabjot Singh, making two medals. There is no 20 m air pistol event, so I is wrong.
+
+Q 111 | gs | Current Affairs
+Which of the following have been declared as "Ramsar Sites" in 2024 ?
+I. Karikili Bird Sanctuary
+II. Kazhuveli Bird Sanctuary
+III. Nanjarayan Bird Sanctuary
+IV. Tawa Reservoir
+Select the correct answer using the code given below :
+(1) I, II and III
+(2) I, II and IV
+(3) II, III and IV
+(4) I, III and IV
+= 3
+~ In August 2024, Kazhuveli and Nanjarayan Bird Sanctuaries (Tamil Nadu) and Tawa Reservoir (Madhya Pradesh) were added to India's Ramsar sites. Karikili Bird Sanctuary had already been designated in 2022.
+
+Q 112 | gs | Current Affairs
+KAZIND-2024, which commenced in September 2024, was a joint Military Exercise between India and
+(1) Kyrgyzstan
+(2) Kazakhstan
+(3) Iran
+(4) Thailand
+= 2
+~ KAZIND is the annual joint military exercise between India and Kazakhstan, and its name combines KAZakhstan and INDia. The 2024 edition began in September 2024.
+
+Q 113 | gs | History & Geography
+Consider the following statements :
+I. Telangana is one of the major cotton producing States in India.
+II. Black cotton soil is the predominant soil type in Telangana covering most of the areas in the State.
+Which of the statements given above is/are correct ?
+(1) I only
+(2) II only
+(3) Both I and II
+(4) Neither I nor II
+= 1
+~ Telangana is among India's leading cotton-producing states, along with Gujarat and Maharashtra. Red soils (chalka and dubba) cover most of Telangana, and black soils occur only in parts, so II is wrong.
+
+Q 114 | gs | History & Geography
+With reference to Tropical Deciduous forest in India, which of the following statements is/are correct ?
+I. They are also called the monsoon forest.
+II. They are the most widespread forest in India.
+Select the correct answer using the code given below :
+(1) I only
+(2) II only
+(3) Both I and II
+(4) Neither I nor II
+= 3
+~ Tropical deciduous forests are called monsoon forests because they shed their leaves in the dry season. They are the most widespread forest type in India, so both statements are correct.
+
+Q 115 | gs | History & Geography
+Which of the following tributaries of Indus river do NOT originate in the Himalayas ?
+I. Zaskar
+II. Viboa
+III. Hunza
+IV. Tochi
+Select the correct answer using the code given below :
+(1) I and IV
+(2) I and III
+(3) II and III
+(4) II and IV
+= 4
+~ Right-bank tributaries of the Indus such as the Tochi, Gomal, Viboa and Sangar rise in the Sulaiman ranges, not the Himalayas. The Zaskar and Hunza are Himalayan/Karakoram tributaries, so the answer is II and IV.
+
+Q 116 | gs | History & Geography
+Which of the following mountain ranges are NOT part of the Himachal or the lesser Himalayas ?
+I. Pir Panjal
+II. Zaskar
+III. Dhaula Dhar
+IV. Karakoram
+Select the correct answer using the code given below :
+(1) I and IV
+(2) I and III
+(3) II and III
+(4) II and IV
+= 4
+~ Pir Panjal and Dhaula Dhar are the main ranges of the Lesser (Himachal) Himalaya. The Zaskar range belongs to the Trans-Himalaya/Greater Himalayan zone and the Karakoram is a Trans-Himalayan range, so II and IV are not part of it.
+
+Q 117 | gs | Current Affairs
+The Government of India in October 2024 conferred the status of classical language to which of the following languages ?
+I. Prakrit
+II. Bengali
+III. Maithili
+IV. Gujarati
+V. Pali
+Select the correct answer using the code given below :
+(1) I, II and III
+(2) I, II and IV
+(3) III, IV and V
+(4) I, II and V
+= 4
+~ In October 2024, the Union Cabinet granted classical language status to Marathi, Pali, Prakrit, Assamese and Bengali. Maithili and Gujarati were not among them, so I, II and V is correct.
+
+Q 118 | gs | Polity, Economy & Governance
+Which one of the following Articles of the Constitution of India has a provision for free and compulsory education for all children in six to fourteen year age group ?
+(1) Article 14
+(2) Article 15
+(3) Article 21A
+(4) Article 24
+= 3
+~ Article 21A, added by the 86th Amendment Act, 2002, makes free and compulsory education for children aged 6 to 14 a Fundamental Right. Article 14 covers equality before law, Article 15 bars discrimination, and Article 24 bars child labour in hazardous work.
+
+Q 119 | gs | Current Affairs
+Which one of the following is the First Green Special Economic Zone to achieve the IGBC Green Cities Platinum Rating for Existing Cities ?
+(1) Dahej
+(2) Kandla
+(3) Hazira
+(4) Mundra
+= 2
+~ According to the key, Kandla SEZ (Gujarat) was the first SEZ to receive the Indian Green Building Council's Green Cities Platinum rating under the Existing Cities category. Kandla is also one of India's oldest export processing zones.
+
+Q 120 | gs | Current Affairs
+Which one of the following becomes the World's first country to enshrine Abortion Rights in its Constitution ?
+(1) Brazil
+(2) Canada
+(3) Denmark
+(4) France
+= 4
+~ In March 2024, France amended Article 34 of its Constitution to guarantee women's freedom to have an abortion. It was the first country in the world to put this right explicitly in its constitution.
