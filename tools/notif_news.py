@@ -2487,6 +2487,32 @@ NEW['rpsc-ras-prelims-2026.html'] = dict(   # Anil, 23 Dec 2026 (RPSC RAS added)
     ])
 ASOF_PAGE['rpsc-ras-prelims-2026.html'] = '23 December 2026'
 
+NEW['upsc-ayurveda-medical-officer-2024.html'] = dict(   # Anil, 24 Dec 2026 (UPSC Medical Officer (Ayurveda) added); facts from UPSC's archived paper and key on upsc.gov.in
+    exam='upsc-ayurveda-medical-officer', board='UPSC', site='upsc.gov.in', crumb='Ayurveda MO (MCD) 2024', faq_asof='24 December 2026',
+    title='UPSC Medical Officer (Ayurveda) – Paper, Pattern & Answer Key | Learn with Anil',
+    desc="UPSC Recruitment Test for 40 posts of Medical Officer (Ayurveda) in the Municipal Corporation of Delhi (MCD): the 22 December 2024 paper, UPSC's answer key and the test pattern.",
+    h1='UPSC Medical Officer (Ayurveda): paper and key',
+    lede='UPSC held the Recruitment Test for 40 posts of Medical Officer (Ayurveda) in the Municipal Corporation of Delhi (MCD) on 22 December 2024 and has published the question paper and answer key in its archives.',
+    pdf='https://www.upsc.gov.in/recruitment-tests/answer-keys/archives/', pdfname='UPSC archived answer keys for recruitment tests, upsc.gov.in',
+    sections=[('Test pattern', 'list', ['Ayurveda: 150 multiple-choice questions for 300 marks in 2 hours, in Hindi and English.', "One-third of a question's marks is deducted for each wrong answer.", "UPSC's key dropped no question."])],
+    faqs=[('Where is the UPSC Medical Officer (Ayurveda) question paper?', "In UPSC's archived question papers for recruitment tests on upsc.gov.in."),
+          ('Where can I practise it?', "On Learn with Anil: the paper's questions with UPSC's official answers and an explanation for each.")])
+ASOF_PAGE['upsc-ayurveda-medical-officer-2024.html'] = '24 December 2026'
+
+
+NEW['upsc-data-processing-assistant-2022.html'] = dict(   # Anil, 24 Dec 2026 (UPSC Data Processing Assistant added); facts from UPSC's archived paper and key on upsc.gov.in
+    exam='upsc-data-processing-assistant', board='UPSC', site='upsc.gov.in', crumb='Data Processing Assistant 2022', faq_asof='24 December 2026',
+    title='UPSC Data Processing Assistant – Paper, Pattern & Answer Key | Learn with Anil',
+    desc="UPSC Combined Recruitment Test (Computer Science and Engineering) for 116 posts of Data Processing Assistant in the Government of NCT of Delhi and 2 in NCRB: the 30 January 2022 paper, UPSC's answer key and the test pattern.",
+    h1='UPSC Data Processing Assistant: paper and key',
+    lede='UPSC held the Combined Recruitment Test (Computer Science and Engineering) for 116 posts of Data Processing Assistant in the Government of NCT of Delhi and 2 in NCRB on 30 January 2022 and has published the question paper and answer key in its archives.',
+    pdf='https://www.upsc.gov.in/recruitment-tests/answer-keys/archives/', pdfname='UPSC archived answer keys for recruitment tests, upsc.gov.in',
+    sections=[('Test pattern', 'list', ['Computer Science and Engineering: 120 multiple-choice questions for 300 marks in 2 hours.', "One-third of a question's marks is deducted for each wrong answer.", "UPSC's key dropped 1 question (Q98 of Series A)."])],
+    faqs=[('Where is the UPSC Data Processing Assistant question paper?', "In UPSC's archived question papers for recruitment tests on upsc.gov.in."),
+          ('Where can I practise it?', "On Learn with Anil: the paper's questions with UPSC's official answers and an explanation for each.")])
+ASOF_PAGE['upsc-data-processing-assistant-2022.html'] = '24 December 2026'
+
+
 NEW['esic-nursing-officer-2024.html'] = dict(   # Anil, 24 Dec 2026 (UPSC ESIC Nursing Officer added); facts from UPSC's archived paper and key on upsc.gov.in
     exam='esic-nursing-officer', board='UPSC', site='upsc.gov.in', crumb='ESIC Nursing Officer 2024', faq_asof='24 December 2026',
     title='UPSC ESIC Nursing Officer – Paper, Pattern & Answer Key | Learn with Anil',

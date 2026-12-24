@@ -1,0 +1,1147 @@
+# UPSC Combined Recruitment Test (Computer Science and Engineering) for Data Processing Assistant, GNCTD (Advt. 02/2021, 116 posts) and NCRB (Advt. 18/2019, 2 posts), held 30 January 2022 (FN): Series A, from UPSC's archived question paper, with UPSC's answer key (Q98 dropped by UPSC and left out).
+
+Q 1 | cs | Databases & Software Engineering
+Which one of the following statements is not relevant to data warehousing?
+(1) It is a repository of multiple heterogeneous data sources organized under a unified schema at a single site to facilitate management decision making.
+(2) It includes data cleaning, data integration, and online analytical processing (OLAP).
+(3) OLAP tools support multidimensional analysis and decision making, additional data analysis tools are required for in-depth analysis.
+(4) It has flourished including spatial, inactive, stream and sensor.
+= 4
+~ Statements (a)-(c) describe a data warehouse: an integrated, unified-schema repository built through cleaning and integration and analysed with OLAP plus deeper analysis tools. Statement (d) is not about warehousing; growth into spatial, stream and sensor data describes the spread of data mining to new kinds of data, so it is the irrelevant one.
+
+Q 2 | cs | Databases & Software Engineering
+Consider the following statements regarding outlier analysis:
+1. A data set may contain objects that do not comply with the general behaviour or model of the data.
+2. It analyzes data objects without consulting a known class label of the outliers.
+3. It is the process of finding a model (or function) that describes and distinguishes data classes or concepts.
+4. Outliers may be detected using statistical tests that assume a distribution or probability model for the data, where objects that are remote from any other cluster are considered outliers.
+Which of the above statements are correct?
+(1) 1 and 2 only
+(2) 2 and 3 only
+(3) 1 and 4 only
+(4) 1, 2 and 3 only
+= 3
+~ Outliers are objects that do not fit the general behaviour or model of the data (1), and they can be found with statistical tests that assume a distribution, or with distance measures that flag objects far from every cluster (4). Statement 2 describes clustering, which works without class labels. Statement 3 is the definition of classification. So only 1 and 4 are correct.
+
+Q 3 | cs | Databases & Software Engineering
+Which of the following methods is used to transform or project the original data onto a smaller space in dimensionality reduction?
+(1) Wavelet transform and Principal components analysis
+(2) Attribute subset selection and Wavelet transform
+(3) Numerosity reduction and Attribute subset selection
+(4) Numerosity reduction and Resolution
+= 1
+~ Wavelet transforms and principal components analysis are the dimensionality-reduction methods that transform or project the data into a new, smaller space. Attribute subset selection only removes irrelevant attributes and does not transform anything. Numerosity reduction replaces the data with smaller representations rather than reducing its dimensions.
+
+Q 4 | cs | Databases & Software Engineering
+Suppose that the mean and standard deviation of the values for the attribute income are ₹ 54,000 and ₹ 16,000 respectively. What is the z-score normalization for a value of income ₹ 73,600?
+(1) 0.716
+(2) 0.167
+(3) 1.225
+(4) 2.225
+= 3
+~ z-score = (value − mean) / standard deviation = (73,600 − 54,000) / 16,000 = 19,600 / 16,000 = 1.225.
+
+Q 5 | cs | Databases & Software Engineering
+Starnet query model consists of
+(1) a fact table and a set of dimension tables
+(2) some normalized dimension tables
+(3) a set of fact tables that share some common dimension tables
+(4) radial lines emanating from a central point, where each line represents a concept hierarchy for a dimension
+= 4
+~ A star-net query model is drawn as radial lines coming out of a central point. Each line stands for the concept hierarchy of one dimension, and each abstraction level on a line is a "footprint" where a query can be posed. Options (a)-(c) describe the star, snowflake and fact constellation schemas.
+
+Q 6 | cs | Databases & Software Engineering
+Which one of the following statements is not correct regarding star-cubing algorithm?
+(1) It integrates top-down and bottom-up cube computation and explores both multidimensional aggregation and apriori-like pruning.
+(2) It does not share the computation of aggregates between parent and child group-by's.
+(3) It operates from a star-tree, which performs lossless data compression, thereby reducing the computation time and memory requirements.
+(4) Integration allows the algorithm to aggregate on multiple dimensions while still partitioning parent group-by's and pruning child group-by's that do not satisfy the iceberg condition.
+= 2
+~ Star-Cubing uses shared dimensions to share aggregate computation between parent and child group-by's, which is a big part of why it is efficient. So statement (b), which says it does not share that computation, is false. The other statements correctly describe how it combines top-down and bottom-up computation, compresses data with star-trees and prunes with the iceberg condition.
+
+Q 7 | cs | Databases & Software Engineering
+Consider the following statements regarding the constraint-based pattern generation of association rules:
+1. The rule constraints may be based on the analyst's experience, expectations, or intuition regarding the data.
+2. Rule constraints specify expected set/subset relationships of the variables in the mined rules, constant initiation of variables, and constraints on aggregate functions and other forms of constraints.
+3. Users typically employ their knowledge of the application or data to specify rule constraints for the mining task.
+4. Meta-rules allow users to specify the syntactic form of rules that they are interested in mining.
+Which of the above statements are correct?
+(1) 1 and 2 only
+(2) 2 and 3 only
+(3) 3 and 4 only
+(4) 1, 3 and 4 only
+= 2
+~ Rule constraints set expected set/subset relationships, constant initiation of variables and aggregate-function constraints (2), and users write them using their knowledge of the application or data (3). In the standard text, basing something on the analyst's experience, expectations or intuition is said of metarules, not rule constraints, so statement 1 is rejected. The official key accepts only 2 and 3.
+
+Q 8 | cs | Databases & Software Engineering
+A decision tree is a tree structure, where each terminal node holds
+(1) binary node
+(2) an outcome
+(3) a root node
+(4) a class label
+= 4
+~ In a decision tree, each internal node tests an attribute, each branch is an outcome of that test, and each leaf (terminal) node holds a class label.
+
+Q 9 | cs | Databases & Software Engineering
+The data organized into entities that have a defined format, and conform to a particular predefined schema, are called
+(1) Unstructured data
+(2) Structured data
+(3) Semi-structured data
+(4) Quasi-structured data
+= 2
+~ Structured data follows a fixed format and a predefined schema, as in relational tables. Semi-structured data only has self-describing tags. Quasi-structured and unstructured data have no consistent schema.
+
+Q 10 | cs | Databases & Software Engineering
+What is the optimal split size of input to MapReduce?
+(1) Size of disk block
+(2) Size of HDFS block
+(3) Double the size of HDFS block
+(4) Double the size of disk block
+= 2
+~ The best input split size equals the HDFS block size, because that is the largest input guaranteed to be stored on one node. A map task can then read its whole split locally without fetching part of it over the network.
+
+Q 11 | cs | Databases & Software Engineering
+Why does the MapReduce programmer not need to worry about node failures?
+(1) MapReduce needs to take less care rerunning a failed reducer.
+(2) MapReduce uses shared-nothing architecture.
+(3) Hadoop implements shuffle sort.
+(4) MapReduce is a restrictive programming model.
+= 2
+~ MapReduce uses a shared-nothing architecture: tasks do not depend on each other or share state. When a node fails, the framework can simply rerun its tasks on another node, so the programmer does not have to handle failures.
+
+Q 12 | cs | Databases & Software Engineering
+HDFS is designed to carry on
+(1) with a noticeable interruption to the user in the face of such failure.
+(2) with a noticeable interruption in the hardware and software.
+(3) without a noticeable interruption to the user in the face of such failure.
+(4) without a noticeable interruption in the hardware and software.
+= 3
+~ HDFS runs on clusters of commodity hardware where node failures are expected. It replicates blocks so that it can keep working without a noticeable interruption to the user when such failures happen.
+
+Q 13 | cs | Databases & Software Engineering
+Which one of the following commands is used for checking the health of the files in HDFS system?
+(1) df
+(2) fsck
+(3) dn
+(4) stat
+= 2
+~ `hdfs fsck` checks the health of files in HDFS and reports missing, corrupt and under-replicated blocks. `df` shows free space and `stat` shows file status information.
+
+Q 14 | cs | Databases & Software Engineering
+When will JobTracker blacklist a TaskTracker in Hadoop?
+(1) TaskTracker has failed.
+(2) No Heartbeat signal is received from TaskTracker within expiry interval.
+(3) Number of failed tasks is significantly higher than average task failure rate on the cluster.
+(4) TaskTracker is very slow.
+= 3
+~ The JobTracker blacklists a TaskTracker when the number of tasks failing on it is significantly higher than the average task failure rate on the cluster. A TaskTracker that misses heartbeats for the expiry interval is treated as failed (lost), which is not the same as being blacklisted.
+
+Q 15 | cs | Databases & Software Engineering
+Which one of the following is not a valid type of data analytics?
+(1) Descriptive analysis
+(2) Diagnostic analysis
+(3) Optimal analysis
+(4) Prescriptive analysis
+= 3
+~ The standard types of data analytics are descriptive, diagnostic, predictive and prescriptive. "Optimal analysis" is not one of them.
+
+Q 16 | cs | Databases & Software Engineering
+Big data is strikingly characterized by
+(1) data volume, velocity, veracity
+(2) database, data type, operating system
+(3) data structure, style, users
+(4) network security, data security, privacy
+= 1
+~ Big data is defined by its "V" characteristics, such as volume, velocity, variety and veracity. Only option (a) lists these.
+
+Q 17 | cs | Computer Networks & Security
+Which one of the following standards/protocols is used for session layer in wireless sensor network?
+(1) TCP
+(2) IPv4
+(3) ARP
+(4) ASAP
+= 4
+~ TCP is a transport-layer protocol, IPv4 is a network-layer protocol and ARP maps addresses at the link/network boundary. That leaves ASAP (Aggregate Server Access Protocol) as the session-layer protocol in the wireless sensor network/IoT protocol stack.
+
+Q 18 | cs | Computer Networks & Security
+Which one of the following statements is correct related to media access control in wireless networks?
+(1) In wireless networks such as 802.11, where collision detection is not possible, a variant of CSMA/CD known as CSMA/CA is used.
+(2) In wireless networks such as 802.11, where collision detection is possible, a variant of CSMA/CD known as CSMA/CA is used.
+(3) In wireless networks such as 802.3, where collision detection is possible, a variant of CSMA/CD is used.
+(4) In wireless networks such as 802.3, where collision detection is not possible, a variant of CSMA/CD is used.
+= 1
+~ In 802.11 wireless LANs a station cannot detect collisions while it is transmitting, partly because of the hidden-terminal problem. So they use CSMA/CA, a collision-avoidance variant of CSMA/CD. 802.3 is wired Ethernet, not a wireless network.
+
+Q 19 | cs | Computer Networks & Security
+Consider the following statements regarding mesh networks in wireless sensor networks:
+1. Mesh networks are local or metropolitan area networks in which nodes are mobile and communicate directly with adjacent nodes without the need for central controlling devices.
+2. The data routing function is distributed throughout the entire mesh rather than being under the control of one or more dedicated devices.
+3. An active or passive hub in a star topology LAN transmits every received data packet to every connected device.
+4. Each device checks every packet and decodes those identified by the device's MAC address.
+Which of the above statements are correct?
+(1) 1 and 2 only
+(2) 2 and 3 only
+(3) 3 and 4 only
+(4) 1 and 4 only
+= 1
+~ In a mesh network, nodes talk directly to their neighbours with no central controller (1), and routing is spread across the whole mesh (2). Statements 3 and 4 describe a hub-based star LAN, not a mesh network.
+
+Q 20 | cs | Computer Networks & Security
+Which one of the following statements is correct regarding Hopping Spread Spectrum in wireless networks?
+(1) The input data stream is not used directly to modulate the RF carrier which is transmitted in pulses with the spreading function controlling the timing of each data pulse.
+(2) The input data stream is used directly to modulate the IF carrier.
+(3) The input data stream is used directly to modulate the RF carrier which is transmitted in pulses with the spreading function controlling the timing of each data pulse.
+(4) The input data stream is not used directly to modulate the IF carrier.
+= 3
+~ In the hopping spread-spectrum scheme described here, the data stream directly modulates the RF carrier. The carrier is sent in pulses, and the pseudo-random spreading function decides when each data pulse is transmitted, which spreads the signal.
+
+Q 21 | cs | Computer Networks & Security
+Which of the following standards are used in Orthogonal Frequency Division Multiplexing (OFDM) to achieve data rates of 24 to 54 Mbps in wireless networks?
+(1) IEEE 802.11a and IEEE 802.11g
+(2) IEEE 802.11b and IEEE 802.11j
+(3) IEEE 802d and IEEE 802.11k
+(4) IEEE 802h and IEEE 802.11p
+= 1
+~ IEEE 802.11a (5 GHz) and 802.11g (2.4 GHz) both use OFDM and reach up to 54 Mbps. 802.11b uses DSSS/CCK and tops out at 11 Mbps.
+
+Q 22 | cs | Computer Networks & Security
+Which one of the following standards is used for ZigBee in wireless networks?
+(1) 802.15.3
+(2) 802.15.2
+(3) 802.15.3a
+(4) 802.15.4
+= 4
+~ ZigBee is built on the IEEE 802.15.4 low-rate WPAN physical and MAC layers. 802.15.3/3a cover high-rate WPANs, and 802.15.2 covers coexistence.
+
+Q 23 | cs | Computer Networks & Security
+Which one of the following statements is not correct for the Demand Assigned Multiple Access (DAMA) technique?
+(1) It is a general improvement of ALOHA access systems.
+(2) It is also known as reservation ALOHA.
+(3) It is an implicit reservation scheme.
+(4) It is a scheme typical for satellite systems.
+= 3
+~ DAMA, also called reservation ALOHA, improves on ALOHA and is typical of satellite systems. It is an explicit reservation scheme: stations first send reservation requests and then transmit in the slots they were granted. Calling it implicit is therefore wrong.
+
+Q 24 | cs | Computer Networks & Security
+Consider the following statements regarding encapsulation in mobile computing:
+1. It is a mechanism of taking a packet consisting of packet header and data and putting it into the data part of a new packet.
+2. The operation is used to match registration requests with replies.
+3. It is a mechanism of taking a packet consisting of packet header and data and putting it into the header part of an old packet.
+4. The operation is performed when a packet is transferred from a higher protocol layer to a lower layer or from a lower to a higher layer respectively.
+Which of the above statements are correct?
+(1) 1 and 2 only
+(2) 2 and 3 only
+(3) 3 and 4 only
+(4) 1 and 4 only
+= 4
+~ Encapsulation puts a whole packet (header plus data) into the data part of a new packet (1). Like ordinary layering, it happens when data moves from a higher to a lower layer, and decapsulation happens on the way back up (4). Matching registration requests with replies is done by the Mobile IP identification field, not by encapsulation.
+
+Q 25 | cs | Computer Networks & Security
+What is the main functionality of sensing layer in Internet of Things (IoT)?
+(1) Support over wireless or wired connections
+(2) Create and maintain services
+(3) Sense the status of things
+(4) Handling component failure
+= 3
+~ The sensing layer is made up of sensors and actuators that detect and collect the status of physical things. Connectivity belongs to the network layer, and creating services belongs to the service layer.
+
+Q 26 | cs | Computer Networks & Security
+Which one of the following statements is related to resource management?
+(1) It involves discovering and identifying all available resources, partitioning them to maximize a utility function.
+(2) It facilitates collaborative information gathering, sharing, and updating.
+(3) It involves describing, discovering, and calling services.
+(4) It involves capability of boosting an organization's service exposition and commercialization.
+= 1
+~ Resource management means discovering and identifying the available resources and partitioning or allocating them to maximize a utility function under constraints. The other options describe information sharing, service management and service commercialization.
+
+Q 27 | cs | Computer Networks & Security
+In an IoT based three-tier architecture, the middle layer consists of
+(1) cloud provider
+(2) high level protocols
+(3) content distribution network
+(4) maximization of the end-to-end delay
+= 1
+~ In the three-tier IoT architecture, the bottom tier is the sensors/devices, the middle tier is the cloud provider that stores and processes the data, and the top tier is the end applications/users. "Maximizing end-to-end delay" is not a layer of any kind.
+
+Q 28 | cs | Computer Networks & Security
+Match the following lists:
+List-I — List-II
+A. AMPQ protocol — 1. CERN
+B. DDS protocol — 2. IoT messaging
+C. MQTT protocol — 3. Military
+D. ZeroMQ protocol — 4. Enterprise integration
+Select the correct matching using the code given below:
+(1) A-3, B-4, C-2, D-1
+(2) A-3, B-4, C-1, D-2
+(3) A-4, B-3, C-2, D-1
+(4) A-4, B-3, C-1, D-2
+= 3
+~ AMQP came from finance and is used for enterprise integration (A-4). DDS is a real-time publish/subscribe standard used heavily in military systems (B-3). MQTT is the lightweight IoT messaging protocol (C-2). ZeroMQ is used in CERN's control systems (D-1).
+
+Q 29 | cs | Computer Networks & Security
+Which level of the sensor middleware ensures the optimized access to the resources managed by sensor middleware instances?
+(1) The cloud computing infrastructure
+(2) The directory service
+(3) The global scheduler
+(4) The local scheduler component
+= 4
+~ In this sensor-middleware architecture, each middleware instance has a local scheduler component. It manages access to that instance's sensor resources and optimizes it. The global scheduler and the directory service work across instances instead.
+
+Q 30 | cs | Computer Networks & Security
+Which one of the following programming languages is used for programming of sensor-nodes?
+(1) Python
+(2) Java
+(3) Oracle
+(4) nesC
+= 4
+~ nesC is a component-based dialect of C made for the TinyOS operating system and is the standard language for programming resource-constrained sensor nodes. Oracle is not a programming language at all.
+
+Q 31 | cs | Computer Networks & Security
+Stream processing in Internet of Things (IoT) is driven by
+(1) discrete signals, event logs, or any combination of time-series data, resembling a conveyor belt that continuously carries data elements through a processing pipeline.
+(2) the incompetence of the traditional batch-processing paradigm, when it comes to processing fast data.
+(3) taking the vertical scaling ability as a principle of design.
+(4) the continuously dedicated logic-processing system which is non-scalable.
+= 2
+~ Stream processing arose because traditional batch processing, which stores data first and processes it later, cannot keep up with fast, continuously arriving IoT data. Option (1) describes what a data stream looks like, not what drives the move to stream processing, and stream systems are built to scale horizontally, not vertically.
+
+Q 32 | cs | Computer Networks & Security
+Which one of the following characteristics represents edge computing level in IoT reference model ?
+(1) Semantics of data, data integrity to application, data standardization
+(2) Data storage, persistent and transient data
+(3) Transform data into information, actionable data
+(4) End point devices, exponential growth, diverse
+= 3
+~ In the seven-level IoT reference model, Level 3 (edge/fog computing) analyses and transforms raw data from devices into information that can be acted on. End-point devices belong to Level 1, data storage to Level 4 (data accumulation), and semantics/standardization to Level 5 (data abstraction).
+
+Q 33 | cs | Operating Systems & Computer Architecture
+Profiling strategy is
+(1) to find out how much time is spent in the different functions, and may be even lines, of a code in order to identify hot spots.
+(2) the parts of the program that require the dominant fraction of runtime.
+(3) a vector processor that draws its performance by a combination of massive pipeline parallelism with high-bandwidth memory access.
+(4) the straightforward way to identify which data items are accessed in a complex piece of code.
+= 1
+~ Profiling measures how much run time is spent in each function, or even each line, of a program so that the hot spots worth optimizing can be found. Option (2) describes the hot spots themselves, not the profiling strategy.
+
+Q 34 | cs | Operating Systems & Computer Architecture
+From Flynn's classification of computing systems, which one of the following is not an example of Single Instruction Multiple Data (SIMD) ?
+(1) Vector processor
+(2) Modern superscalar microprocessor
+(3) Undistributed multiprocessor
+(4) Graphics processing units
+= 3
+~ Vector processors, GPUs and the SIMD (vector) units of modern superscalar CPUs all apply one instruction to many data items at once. A multiprocessor, with each processor running its own instruction stream, is MIMD, not SIMD.
+
+Q 35 | cs | Operating Systems & Computer Architecture
+Which one of the following is a dual-core processor, in which two CPUs on one chip share a single path to memory ?
+(1) Uniform Memory Access (UMA)
+(2) cache-coherent Non-Uniform Memory Access (ccNUMA)
+(3) Non-Uniform Memory Access (NUMA)
+(4) Cache coherence protocols
+= 1
+~ When both cores on a chip reach memory through one shared path, every core sees the same latency and bandwidth to all of memory, which is the Uniform Memory Access (UMA) model. In NUMA/ccNUMA, memory is physically spread out and access time depends on where the data lives.
+
+Q 36 | cs | Operating Systems & Computer Architecture
+Which one of the following statements is correct regarding Fork-Join model in parallel computing ?
+(1) Truly parallel execution happens inside parallel regions, of which an arbitrary number can exist in a program.
+(2) The threads will not allow the master thread to execute any code in between two parallel regions.
+(3) A team of threads executes instruction streams concurrently in between two parallel regions.
+(4) The number of threads in a team may vary inside a parallel region.
+= 1
+~ In the fork-join (OpenMP) model the master thread forks a team of threads at the start of a parallel region and joins them at its end; true parallel execution happens only inside such regions, and a program can have any number of them. Between regions only the master thread runs, and the team size is fixed inside a region.
+
+Q 37 | cs | Operating Systems & Computer Architecture
+Which one of the following is correct regarding array padding in parallel computing ?
+(1) Deletion of a suitable amount of space between memory locations that get updated by different threads.
+(2) Insertion of a suitable amount of space between memory locations that get updated by different threads.
+(3) Insertion of optimized time and space memory locations in a specified region.
+(4) Deletion of a suitable amount of time between memory locations that get updated by different threads.
+= 2
+~ Array padding inserts extra unused space between data items updated by different threads so that they fall in different cache lines. This avoids false sharing, where threads keep invalidating each other's cache line.
+
+Q 38 | cs | Operating Systems & Computer Architecture
+Which one of the following is required if a parallel computer is of the distributed memory type, and if there is no way for one processor to directly access the address space of another ?
+(1) Mutual exclusion
+(2) Multithread
+(3) Message passing
+(4) Non-Uniform Memory Access
+= 3
+~ In a distributed-memory machine each processor can address only its own local memory, so data must be exchanged by explicitly sending and receiving messages (e.g. MPI). Mutual exclusion and multithreading are shared-memory ideas.
+
+Q 39 | cs | Operating Systems & Computer Architecture
+Which one of the following is correct regarding MPI_Scatter() routine in parallel computing ?
+(1) It collects the send buffer contents of all processes and concatenates them in rank order into the receive buffer of the root process.
+(2) It reverses, distributing of equal-sized chunks of the root's send buffer.
+(3) It sends buffer on the root and a receive buffer on any other process.
+(4) It combines the contents of the sendbuf array on all processes, and stores the result in recvbuf on root.
+= 2
+~ MPI_Scatter is the reverse of MPI_Gather: the root splits its send buffer into equal-sized chunks and sends one chunk to each process in rank order. Option (1) describes MPI_Gather and option (4) describes MPI_Reduce.
+
+Q 40 | cs | Operating Systems & Computer Architecture
+Which one of the following architectures is also named as No Remote Memory Access (NORMA) in parallel computing ?
+(1) Shared memory
+(2) Distributed memory
+(3) Main memory
+(4) Segmented virtual memory
+= 2
+~ In a distributed-memory system a processor cannot load or store directly to another node's memory; remote data is reached only by messages. Such systems are therefore called No Remote Memory Access (NORMA) architectures.
+
+Q 41 | cs | Computer Networks & Security
+In a network of 10 nodes connected with a mesh topology in full duplex mode, the total number of links are
+(1) 90
+(2) 50
+(3) 100
+(4) 45
+= 4
+~ A full mesh of n nodes in duplex mode needs n(n−1)/2 links, because each link carries traffic both ways. For n = 10 this is 10 × 9 / 2 = 45 links (90 would be simplex).
+
+Q 42 | cs | Computer Networks & Security
+Match the following lists :
+List-I — List-II
+A. Data link layer — 1. Process to process delivery
+B. Network layer — 2. Source to destination delivery
+C. Transport layer — 3. Defining frames
+Select the correct matching using the code given below :
+(1) A-2, B-1, C-3
+(2) A-2, B-3, C-1
+(3) A-3, B-2, C-1
+(4) A-3, B-1, C-2
+= 3
+~ The data link layer organizes bits into frames (hop-to-hop delivery), the network layer gives source-to-destination (host-to-host) delivery, and the transport layer gives process-to-process delivery. So A-3, B-2, C-1.
+
+Q 43 | cs | Computer Networks & Security
+An LED screen has a resolution of 1024 by 768 pixels per screen, with a refresh rate of 60 Hz, with one pixel being represented by 24 bits. What is the bit rate for the LED screen ?
+(1) 1.05 Gbps
+(2) 0.95 Gbps
+(3) 0.55 Gbps
+(4) 2.10 Gbps
+= 1
+~ Bit rate = 1024 × 768 × 60 × 24 = 1,132,462,080 bps. Taking 1 G = 2^30, this is about 1.05 Gbps (≈1.13 × 10^9 bps in decimal units), and option (1) is the closest.
+
+Q 44 | cs | Computer Networks & Security
+What is the propagation time taken by a 5 KB message, if the bandwidth of the network is 2 Gbps, the light travels at 2.4 × 10^8 m/s and the distance between the sender and the receiver is 6,000 km ?
+(1) 50 ms
+(2) 12.8 ms
+(3) 25 ms
+(4) 6.4 ms
+= 3
+~ Propagation time depends only on distance and signal speed, not on message size or bandwidth. It is 6 × 10^6 m / 2.4 × 10^8 m/s = 0.025 s = 25 ms.
+
+Q 45 | cs | Computer Networks & Security
+Match the following lists :
+List-I — List-II
+A. Attenuation — 1. Change in form or shape of signal
+B. Distortion — 2. Delay related performance issue
+C. Noise — 3. Crosstalk
+D. Jitter — 4. Loss of energy due to media
+Select the correct matching using the code given below :
+(1) A-1, B-2, C-4, D-3
+(2) A-1, B-2, C-3, D-4
+(3) A-4, B-1, C-2, D-3
+(4) A-4, B-1, C-3, D-2
+= 4
+~ Attenuation is loss of signal energy in the medium, distortion is a change in the signal's form or shape, crosstalk is a type of noise, and jitter is a delay-related performance problem (variation in packet delay). So A-4, B-1, C-3, D-2.
+
+Q 46 | cs | Computer Networks & Security
+Which one of the following is not a problem related to NRZ-Level encoding scheme ?
+(1) If there is a long sequence of 0s or 1s in NRZ-Level, the average signal power becomes skewed.
+(2) The synchronization problem (sender and receiver clocks are not synchronized) exists in NRZ-Level.
+(3) It requires two signal changes to encode a bit.
+(4) There is a sudden change of polarity in the system.
+= 3
+~ NRZ-L has baseline wander and loses clock synchronization during long runs of 0s or 1s, and a sudden polarity reversal inverts all the bits. Needing two signal changes per bit is a feature of Manchester-type encoding, not a problem of NRZ-L, which uses at most one level per bit.
+
+Q 47 | cs | Computer Networks & Security
+Which one of the following is not correct for the 4D-PAM5 scheme ?
+(1) It is a multilevel scheme.
+(2) It is a Pulse Amplitude Modulation based scheme.
+(3) The peak voltage level is always used for forward error detection.
+(4) Data is sent over 5 wires with 4 voltage levels.
+= 4
+~ 4D-PAM5 (used in Gigabit Ethernet) is a multilevel pulse-amplitude scheme that sends data over four wires using five voltage levels (−2, −1, 0, 1, 2). The extra level is used for forward error detection. So "5 wires with 4 levels" swaps the numbers and is incorrect.
+
+Q 48 | cs | Computer Networks & Security
+Which one of the following techniques is used in time division multiplexing to handle a disparity in the input data rates ?
+(1) Single level de-multiplexing
+(2) Multiple-slot flushing
+(3) Pulse stuffing
+(4) Frequency clipping
+= 3
+~ In TDM, rate differences among inputs are handled by multilevel multiplexing, multiple-slot allocation, or pulse stuffing. Pulse stuffing (bit padding) adds dummy bits to slower sources so that their rate becomes an integer multiple of the others.
+
+Q 49 | cs | Databases & Software Engineering
+Consider the operations UNION, INTERSECTION and MINUS on two union compatible relations R and S. Which one of the following does not satisfy for the given operations ?
+(1) Both UNION and INTERSECTION are commutative operations.
+(2) Both UNION and INTERSECTION can be applied on two relations that have the same number of attributes, and each corresponding pair of attributes has the same domain.
+(3) The MINUS operation is not commutative.
+(4) UNION, INTERSECTION and MINUS are commutative operations.
+= 4
+~ R ∪ S = S ∪ R and R ∩ S = S ∩ R, but R − S ≠ S − R in general. So the claim that all three, including MINUS, are commutative is false; the other statements are true.
+
+Q 50 | cs | Databases & Software Engineering
+Which one of the following is not a desirable property of transaction ?
+(1) Consistency preservation
+(2) Isolation
+(3) Deadlock free
+(4) Permanency
+= 3
+~ The desirable (ACID) properties of a transaction are atomicity, consistency preservation, isolation and durability (permanency). Being deadlock-free is not one of them; deadlocks are handled by the concurrency-control mechanism.
+
+Q 51 | cs | Databases & Software Engineering
+Which one of the following joins produces all the combinations of tuples and satisfies the join condition with only equality comparisons ?
+(1) Equi-join
+(2) Natural join
+(3) Cartesian product
+(4) Theta join
+= 1
+~ An equi-join is a theta join whose join condition uses only equality (=) comparisons. It keeps the tuple combinations that satisfy those equalities, and both join attributes stay in the result. A natural join also removes the duplicate attribute, and a theta join allows any comparison operator.
+
+Q 52 | cs | Databases & Software Engineering
+The capacity to change the internal scheme without having to change the conceptual (or external) scheme is called
+(1) Logical data independence
+(2) Physical data independence
+(3) Conceptual data independence
+(4) View data independence
+= 2
+~ Physical data independence means the internal (physical) schema can be changed, for example by new file organizations or indexes, without changing the conceptual or external schemas. Logical data independence is about changing the conceptual schema without affecting external views.
+
+Q 53 | cs | Databases & Software Engineering
+Which one of the following commands is used for the deletion of a relation and its definition ?
+(1) DROP SCHEMA
+(2) DROP TABLE
+(3) DELETE TABLE
+(4) ALTER TABLE
+= 2
+~ DROP TABLE removes both a relation's tuples and its schema definition from the catalog. DELETE removes only rows and leaves the table definition, while DROP SCHEMA removes a whole schema.
+
+Q 54 | cs | Databases & Software Engineering
+Which one of the following is not the main function for a database administrator ?
+(1) To grant authorization for data access
+(2) To define storage structure and access methods
+(3) To analyze the data
+(4) To specify integrity constraints
+= 3
+~ The DBA's main duties are schema definition, defining storage structures and access methods, granting authorization, specifying integrity constraints and routine maintenance. Analyzing the data itself is a job for data analysts and users, not a core DBA function.
+
+Q 55 | cs | Databases & Software Engineering
+Consider the following statements regarding clustering index :
+1. Clustering indexes are used when records of files are physically ordered on a non-key field.
+2. Clustering indexes are used when records of files are physically ordered on a key field.
+3. Clustering index may allow faster access to data than a non-clustering index.
+4. Clustering index does not allow faster access to data than a non-clustering index.
+Which of the above statements are correct ?
+(1) 1 and 3 only
+(2) 2 and 3 only
+(3) 2 and 4 only
+(4) 1 and 4 only
+= 1
+~ A clustering index is defined when a file is physically ordered on a non-key field (ordering on a key field gives a primary index). Because records with the same value sit together on disk, it can give faster access than a non-clustering index. So 1 and 3 are correct.
+
+Q 56 | cs | Databases & Software Engineering
+Consider the following statements related to SQL :
+1. It is possible to use the WHERE clause and HAVING clause in the same query.
+2. It is not possible to use the WHERE clause and HAVING clause in the same query.
+3. If a WHERE clause and HAVING clause appear in the same query, SQL applies the predicate in the WHERE clause first.
+Which of the above statements is/are correct ?
+(1) 2 and 3 only
+(2) 2 only
+(3) 1 and 3 only
+(4) 1 only
+= 3
+~ A query may contain both WHERE and HAVING. WHERE filters individual rows before grouping, and HAVING then filters the groups formed by GROUP BY. So statements 1 and 3 are correct and 2 is false.
+
+Q 57 | cs | Programming & Data Structures
+Consider the following statements regarding Artificial Intelligence :
+1. It is the study of the computations that make it possible to perceive, reason, and act.
+2. It is the art of creating machines that perform functions that require intelligence when performed by people.
+3. It is the study of how to make computers do things at which, at the moment, people are better.
+Which of the above statements are correct ?
+(1) 1 and 2 only
+(2) 2 and 3 only
+(3) 1, 2 and 3
+(4) 1 and 3 only
+= 3
+~ All three are standard textbook definitions of AI (Winston; Kurzweil; Rich and Knight) as listed in Russell and Norvig. Each one describes AI from a different angle, so 1, 2 and 3 are all correct.
+
+Q 58 | cs | Programming & Data Structures
+The concept of the game theory was introduced by
+(1) Hans Berger
+(2) Camillo Golgi
+(3) John McCarthy
+(4) von Neumann and Morgenstern
+= 4
+~ Game theory was set out as a formal discipline by John von Neumann and Oskar Morgenstern in "Theory of Games and Economic Behavior" (1944). Hans Berger invented the EEG, Camillo Golgi was a neuroscientist, and John McCarthy coined the term "artificial intelligence".
+
+Q 59 | cs | Programming & Data Structures
+The 8-queen problem consists of 8 × 8 boards with eight numbered tiles and a blank space. A tile adjacent to the blank space can slide into that space. The objective is to place eight queens on a chessboard such that no queen attacks any other (a queen attacks any piece in the same row, column or diagonal). How many possible solutions reduce the 8-queens state space to reach goal state ?
+(1) 3 × 10^14
+(2) 6 × 10^14
+(3) 2057
+(4) 4114
+= 3
+~ The naive incremental formulation (any queen in any empty square) has about 64·63·…·57 ≈ 1.8 × 10^14 sequences. Placing one queen per column, leftmost first, and only on squares not already attacked shrinks the state space to just 2057 states (Russell & Norvig).
+
+Q 60 | cs | Programming & Data Structures
+Match the following lists :
+List-I — List-II
+A. Breadth-first search — 1. O(b^l)
+B. Depth-first search — 2. O(b^(d/2))
+C. Depth-limited search — 3. First-In-First-Out (FIFO) queue
+D. Bidirectional search — 4. Last-In-First-Out (LIFO) queue
+Select the correct matching using the code given below :
+(1) A-3, B-4, C-1, D-2
+(2) A-3, B-4, C-2, D-1
+(3) A-4, B-3, C-2, D-1
+(4) A-4, B-3, C-1, D-2
+= 1
+~ BFS keeps its frontier in a FIFO queue and DFS in a LIFO stack. Depth-limited search with limit l takes O(b^l) time, and bidirectional search, meeting in the middle, takes O(b^(d/2)). So A-3, B-4, C-1, D-2.
+
+Q 61 | dl | Discrete Mathematics & Theory of Computation
+A graph in which each node has an equal number of incoming and outgoing edges is known as
+(1) Arbitration graph
+(2) Binary graph
+(3) Artificial life
+(4) Eulerian graph
+= 4
+~ A connected directed graph has an Euler circuit exactly when every vertex has in-degree equal to out-degree, so a graph with equal incoming and outgoing edges at every node is called an Eulerian graph.
+
+Q 62 | cs | Programming & Data Structures
+Which one of the following searching algorithms is used for a depth-first search that chooses values for one variable at a time and backtracks when a variable has no legal values left to assign?
+(1) Breadth-first search
+(2) Hill climbing
+(3) A* algorithm
+(4) Backtracking algorithm
+= 4
+~ Backtracking search for constraint satisfaction problems is a depth-first search that assigns one variable at a time and undoes the last assignment whenever a variable has no legal value left.
+
+Q 63 | cs | Programming & Data Structures
+Which one of the following is the greatest practical limitation of CANDIDATE-ELIMINATION algorithm?
+(1) It requires noise-free training data.
+(2) It requires noise in real valued attributes.
+(3) It requires negative training data.
+(4) It requires decision tree learning data.
+= 1
+~ Candidate-Elimination keeps every hypothesis consistent with all examples, so a single mislabelled (noisy) example removes the correct hypothesis and the version space can collapse; it therefore needs noise-free training data.
+
+Q 64 | cs | Programming & Data Structures
+Decision tree learning is
+(1) a method for approximating discrete-valued target functions, in which the learned function is represented by a decision tree.
+(2) searching through a space of possible hypotheses to find the hypothesis that best fits the available training examples and other prior constraints or knowledge.
+(3) able to classify unseen examples only because of their implicit inductive bias for selecting one consistent hypothesis over another.
+(4) a preference for large trees over small trees.
+= 1
+~ Decision tree learning is defined (Mitchell) as a method for approximating discrete-valued target functions where the learned function is represented as a decision tree; it actually prefers smaller trees, not larger ones.
+
+Q 65 | cs | Computer Networks & Security
+A passive attack attempts to
+(1) alter system resources or affect their operation.
+(2) enhance the information capacity from the system.
+(3) develop system resources and information.
+(4) learn or make use of information from the system but does not affect the system resources.
+= 4
+~ Passive attacks such as eavesdropping and traffic analysis only learn or use information from the system without changing it, whereas active attacks alter system resources or affect their operation.
+
+Q 66 | cs | Computer Networks & Security
+What is the size of a block length of Advanced Encryption Standard (AES)?
+(1) 128 bits
+(2) 256 bits
+(3) 32 bits
+(4) 16 bits
+= 1
+~ AES always uses a 128-bit block; only the key length varies (128, 192 or 256 bits).
+
+Q 67 | cs | Computer Networks & Security
+Which one of the following algorithms is used in SSL/TLS standards for communication between web browsers and servers?
+(1) Advanced encryption standard algorithm
+(2) Data encryption standard algorithm
+(3) Triple data encryption standard algorithm
+(4) RC4 algorithm
+= 4
+~ RC4 is the stream cipher that was specified and widely used in SSL/TLS for securing communication between web browsers and servers, which is why it is the keyed answer.
+
+Q 68 | cs | Computer Networks & Security
+In an RSA cryptosystem, user A uses two prime numbers p = 17 and q = 11 to generate public and private keys. If the public key of A is 7, then the private key of A is
+(1) 13
+(2) 42
+(3) 18
+(4) 23
+= 4
+~ phi(n) = (17-1)(11-1) = 160, and the private key d satisfies 7d ≡ 1 (mod 160); since 7 × 23 = 161 = 160 + 1, d = 23.
+
+Q 69 | cs | Computer Networks & Security
+Consider the Diffie-Hellman scheme with a common prime q = 353 and a primitive root α = 3. If user A has public key Y_A = 40, what is A's private key X_A?
+(1) 133
+(2) 148
+(3) 97
+(4) 160
+= 3
+~ The private key X_A must satisfy 3^X_A mod 353 = 40, and computing the discrete log gives 3^97 mod 353 = 40, so X_A = 97.
+
+Q 70 | cs | Computer Networks & Security
+SECaaS as the provision of security applications and services via the cloud either to cloud-based infrastructure and software or from the cloud to the customers' on-premise systems is called
+(1) Software as a service
+(2) Platform as a service
+(3) Infrastructure as a service
+(4) Cloud security alliance
+= 4
+~ This definition of Security as a Service (SecaaS) is the one given by the Cloud Security Alliance, which is the option keyed; SaaS, PaaS and IaaS are general cloud service models, not security-specific.
+
+Q 71 | cs | Computer Networks & Security
+What is the size of message integrity code key for integrity protocols?
+(1) 40104 bits
+(2) 64 bits
+(3) 128 bits
+(4) 256 bits
+= 2
+~ In the IEEE 802.11i integrity protocol (TKIP's Michael algorithm) the message integrity code (MIC) key is 64 bits long.
+
+Q 72 | cs | Computer Networks & Security
+Which one of the following services is not RFC 4301 service?
+(1) Access control
+(2) Decryption
+(3) Connectionless integrity
+(4) Data origin authentication
+= 2
+~ RFC 4301 (IPsec architecture) lists services such as access control, connectionless integrity, data origin authentication, replay rejection and confidentiality; decryption is a mechanism, not one of the listed services.
+
+Q 73 | cs | Operating Systems & Computer Architecture
+Which one of the following is the fastest non-volatile memory?
+(1) Solid state disk
+(2) Magnetic disk
+(3) Optical disk
+(4) Cache
+= 1
+~ Cache is volatile, and among the non-volatile options a solid state disk (flash, no moving parts) is much faster than magnetic or optical disks.
+
+Q 74 | cs | Operating Systems & Computer Architecture
+Where does the bootstrap program of OS reside?
+(1) RAM
+(2) Disk
+(3) Firmware
+(4) Flash memory
+= 3
+~ The bootstrap program is stored in firmware (ROM/EEPROM) so that it is available at power-on to initialise the system and load the OS kernel.
+
+Q 75 | cs | Operating Systems & Computer Architecture
+In which mode is a system call executed?
+(1) User mode
+(2) Kernel mode
+(3) Application mode
+(4) Security mode
+= 2
+~ A system call traps from user mode into the OS, and the requested service is executed in kernel (privileged) mode before control returns to the user program.
+
+Q 76 | cs | Operating Systems & Computer Architecture
+Suppose we have a program that consists of eight pages and we have four page frames of physical memory for it. This means that half of the program will be in memory at any one time. The page reference string will be 123256346373153634243451. Which one of the following algorithms gives minimal page fault?
+(1) Least recently used
+(2) First in first out
+(3) Random
+(4) Optimal
+= 4
+~ The optimal algorithm replaces the page that will not be used for the longest time in the future and is proven to give the minimum number of page faults for any reference string.
+
+Q 77 | cs | Operating Systems & Computer Architecture
+Which one of the following manages the execution of user programs to prevent errors and improper use of the computer?
+(1) Control program
+(2) System program
+(3) Compiler program
+(4) Bootstrap program
+= 1
+~ An operating system viewed as a control program manages the execution of user programs to prevent errors and improper use of the computer.
+
+Q 78 | cs | Operating Systems & Computer Architecture
+Which kind of multiprocessing is supported by Windows operating system?
+(1) Symmetric
+(2) Asymmetric
+(3) Master slave
+(4) Both symmetric and asymmetric
+= 1
+~ Windows uses symmetric multiprocessing (SMP), where every processor runs the same OS and any processor can run kernel or user threads.
+
+Q 79 | cs | Operating Systems & Computer Architecture
+How many interrupts per block are generated by DMA controller?
+(1) 3
+(2) 2
+(3) 1
+(4) 0
+= 3
+~ With DMA the controller transfers a whole block directly between device and memory and interrupts the CPU only once, when the block transfer is complete.
+
+Q 80 | cs | Operating Systems & Computer Architecture
+Which one of the following has the slowest volatile storage?
+(1) Main memory
+(2) Cache memory
+(3) Flash memory
+(4) Solid state memory
+= 1
+~ Flash and solid-state memory are non-volatile; of the volatile ones, main memory (DRAM) is slower than cache, so main memory is the slowest volatile storage.
+
+Q 81 | cs | Programming & Data Structures
+Consider a small but busy airport with only one runway. In each unit of time, one plane can land or take off. So, at any given unit of time, the runway may be idle or a plane may be landing or taking off and there may be several planes waiting either to land or take-off. Which data structure is best suited for the above scenario?
+(1) Graph
+(2) Queue
+(3) Stack
+(4) Tree
+= 2
+~ Planes waiting for the single runway are served first come, first served, which is exactly FIFO behaviour, so queues (one for landing, one for take-off) model the scenario.
+
+Q 82 | cs | Programming & Data Structures
+Consider a three-dimensional array defined as int A[2][2][2]. The elements of the A are 1 2 3 4 5 6 7 8. At which position is the element 2 found by considering the row major order?
+(1) A[0][0][1]
+(2) A[0][1][0]
+(3) A[0][0][2]
+(4) A[0][1][1]
+= 1
+~ In row-major order the last index varies fastest, so the elements fill A[0][0][0]=1, A[0][0][1]=2, A[0][1][0]=3, and so on; element 2 is at A[0][0][1].
+
+Q 83 | cs | Programming & Data Structures
+Consider the extended binary tree with external nodes depicted by squares.
+! img/dpa22-q083.png
+Which one of the following statements is correct?
+(1) The external path length of tree is 4 and internal path length is 12.
+(2) The external path length of tree is 12 and internal path length is 4.
+(3) All internal nodes have degree 0 and internal path length is 4.
+(4) All external nodes have degree 2.
+= 2
+~ Internal nodes A, B, C, D are at depths 0, 1, 1, 2, so the internal path length is 4; external nodes 1, 2, 5 are at depth 2 and 3, 4 at depth 3, so the external path length is 2+2+2+3+3 = 12 (consistent with E = I + 2n = 4 + 8).
+
+Q 84 | cs | Programming & Data Structures
+Which one of the following is not an application of the stack?
+(1) Recursion
+(2) Evaluation of arithmetic expressions
+(3) iPod playlist
+(4) Tower of Hanoi
+= 3
+~ Recursion, expression evaluation and Tower of Hanoi all rely on LIFO stacks, whereas a playlist plays songs in sequence (a queue or circular list), not a stack.
+
+Q 85 | cs | Programming & Data Structures
+The quick sort efficiency in the terms of Big-O notation in best case is
+(1) n^2
+(2) log n
+(3) n
+(4) n(log n)
+= 4
+~ In the best case each pivot splits the array into two equal halves, giving log n levels of O(n) partitioning work, i.e. O(n log n).
+
+Q 86 | cs | Programming & Data Structures
+Which one of the following is not correct about AVL tree?
+(1) It is a search tree in which each node is larger than its predecessor.
+(2) It is a search tree in which the heights of the subtrees differ by not more than 1.
+(3) It is a height balanced binary search tree.
+(4) The balance factor for any node in an AVL tree must be +1, 0, or -1.
+= 1
+~ An AVL tree is a height-balanced BST whose subtree heights differ by at most 1 (balance factor -1, 0 or +1); "each node is larger than its predecessor" is not its defining property, so (a) is the incorrect statement.
+
+Q 87 | cs | Programming & Data Structures
+Consider the queue implemented as a circular array [0.........7]. The queue is initially empty with front = rear = 0. The operations are performed as follows: enqueue(10), enqueue(20), enqueue(30), enqueue(40), enqueue(50), enqueue(60), enqueue(70), dequeue, dequeue. What are the positions of front and rear?
+(1) Front = 1 and Rear = 7
+(2) Front = 0 and Rear = 5
+(3) Front = 2 and Rear = 7
+(4) Front = 2 and Rear = 5
+= 3
+~ Each enqueue advances rear by one, so after seven enqueues rear = 7; each dequeue advances front by one, so after two dequeues front = 2.
+
+Q 88 | cs | Programming & Data Structures
+Which one of the following sorting algorithms has linear time complexity when all the elements in the list are equal?
+(1) Insertion sort
+(2) Quick sort
+(3) Merge sort
+(4) Heap sort
+= 1
+~ With all elements equal, insertion sort finds each new element already in place after one comparison, giving O(n), while merge and heap sort stay O(n log n) and naive quick sort can degrade to O(n^2).
+
+Q 89 | cs | Operating Systems & Computer Architecture
+Which one of the following is a basic type of computer architecture?
+(1) Mathew architecture
+(2) Charles architecture
+(3) Harvard architecture
+(4) Ullman architecture
+= 3
+~ The two basic computer architectures are von Neumann and Harvard; Harvard architecture uses separate memories and buses for instructions and data.
+
+Q 90 | dl | Digital Logic
+How many minterms are available when expressed in a truth table of Boolean function of n binary variables?
+(1) 2n
+(2) 2^n
+(3) 2^(n+1)
+(4) n
+= 2
+~ Each of the 2^n rows of the truth table of n variables corresponds to exactly one minterm, so there are 2^n minterms.
+
+Q 91 | dl | Digital Logic
+The canonical form representation of the Boolean function F(A, B, C) = AB' + C + AB'C is (X' denotes the complement of X)
+(1) AB'C + AB'C' + ABC + A'BC + A'B'C + AB'C
+(2) AB'C + AB'C' + ABC + A'BC + A'B'C' + AB'C
+(3) AB'C + AB'C' + ABC + A'BC + A'B'C
+(4) AB'C + AB'C' + ABC + A'BC + A'B'C + A'BC'
+= 1
+~ Expanding each term into minterms: AB' = AB'C + AB'C', C = ABC + A'BC + A'B'C + AB'C, and AB'C itself, so the sum-of-minterms expansion is AB'C + AB'C' + ABC + A'BC + A'B'C + AB'C (m1, m3, m4, m5, m7), which is option (a); options (b) and (d) add minterms (A'B'C', A'BC') that are not in F.
+
+Q 92 | dl | Digital Logic
+The map method of simplifying Boolean algebraic expressions can be used for a Boolean function having up to
+(1) 16 variables
+(2) 12 variables
+(3) 8 variables
+(4) 6 variables
+= 4
+~ The Karnaugh map becomes unwieldy beyond a handful of variables because adjacencies can no longer be seen easily; in practice it is used for functions of up to 5 or 6 variables (a 6-variable map is four 4-variable maps), after which tabular methods like Quine-McCluskey are used.
+
+Q 93 | dl | Digital Logic
+What is the product-of-sums form of the Boolean function, whose map is defined as F(A, B, C, D) = Σ(0, 1, 2, 5, 8, 9, 10)? (X' denotes the complement of X)
+(1) (A' + B')(C' + D')(B' + D)
+(2) (A + B')(C + D')(B' + D)
+(3) (A' + B')(C + D)(B' + D)
+(4) (A' + B)(C' + D')(B + D')
+= 1
+~ Grouping the 0s (minterms 3, 4, 6, 7, 11, 12, 13, 14, 15) gives F' = AB + CD + BD'; complementing by De Morgan gives F = (A' + B')(C' + D')(B' + D).
+
+Q 94 | dl | Digital Logic
+A majority function is generated in a combinational circuit when the output is equal to 1, if the input variables have more 0s than 1s. The output is 0 otherwise. What is the Boolean function F(A, B, C)? (X' denotes the complement of X)
+(1) AB + BC + AC
+(2) AB + B'C' + A'C'
+(3) AB' + B'C' + AC
+(4) A'B' + B'C' + A'C'
+= 4
+~ The output is 1 when at least two of the three inputs are 0, i.e. when any pair of variables is 0 together, which gives F = A'B' + B'C' + A'C' (the complement-input version of the usual majority function AB + BC + AC).
+
+Q 95 | dl | Digital Logic
+The content of a 4-bit register is initially 1100. What is the content of the register when it has been shifted 4 times with the serial input being 101100?
+(1) 1011
+(2) 0111
+(3) 1110
+(4) 1101
+= 4
+~ In a shift-right register each new serial bit enters at the left end; feeding the first four serial bits 1, 0, 1, 1 one per shift pushes the old content 1100 out completely, and the last bit entered ends up leftmost, giving 1101.
+
+Q 96 | dl | Digital Logic
+The BCD representation of the decimal number 5249 is
+(1) 0101011001001101
+(2) 1101001001001011
+(3) 0101001001001001
+(4) 0101011011001111
+= 3
+~ In BCD each decimal digit is coded separately in 4 bits: 5 = 0101, 2 = 0010, 4 = 0100, 9 = 1001, so 5249 = 0101 0010 0100 1001.
+
+Q 97 | dl | Discrete Mathematics & Theory of Computation
+In a class M for Mathematics subject, there are 60 students, and in another class B for Biology subject, there are 90 students. If 35 students are common to both these classes, then what is the total number of students who have opted for exactly one subject?
+(1) 115
+(2) 125
+(3) 80
+(4) 105
+= 3
+~ Students in Mathematics only = 60 - 35 = 25 and in Biology only = 90 - 35 = 55, so exactly one subject = 25 + 55 = 80.
+
+Q 99 | dl | Discrete Mathematics & Theory of Computation
+Let the last column of the truth table be called T_L. A proposition is called a tautology if
+(1) more than half of the values in T_L are true.
+(2) all values in T_L are true.
+(3) all values in T_L are false.
+(4) exactly half of the values in T_L are true.
+= 2
+~ A tautology is a proposition that is true for every assignment of truth values, so every entry in the final column of its truth table is true (all false would be a contradiction).
+
+Q 100 | dl | Discrete Mathematics & Theory of Computation
+Which one of the following is correct for two isomorphic graphs G1 and G2?
+(1) The number of vertices in G1 must be exact multiples of G2.
+(2) The number of edges in G1 must be exact multiples of G2.
+(3) Both G1 and G2 have equal number of vertices with a given degree.
+(4) The number of vertices in G1 is not equal to number of edges in G2.
+= 3
+~ An isomorphism is a degree-preserving bijection between the vertex sets, so isomorphic graphs have the same number of vertices, the same number of edges and the same degree sequence, i.e. equal numbers of vertices of each degree.
+
+Q 101 | dl | Discrete Mathematics & Theory of Computation
+A walk in a graph in which the terminal vertices are distinct is known as
+(1) Free walk
+(2) Open walk
+(3) Closed walk
+(4) Polygon
+= 2
+~ A walk whose starting and ending vertices are different is called an open walk; if they coincide it is a closed walk.
+
+Q 102 | dl | Discrete Mathematics & Theory of Computation
+How many edges will a simple graph have, if it has a total of 6 vertices and 4 components?
+(1) 3
+(2) 4
+(3) 12
+(4) 24
+= 1
+~ A simple graph with n vertices and k components has at most (n - k)(n - k + 1)/2 edges; with n = 6 and k = 4 this is 2 × 3 / 2 = 3 (a triangle plus three isolated vertices), and options 4, 12 and 24 are impossible.
+
+Q 103 | dl | Discrete Mathematics & Theory of Computation
+How many chords will be there in a spanning tree of a connected graph of 5 vertices and 8 edges?
+(1) 40
+(2) 13
+(3) 3
+(4) 4
+= 4
+~ A spanning tree of a connected graph on n vertices has n - 1 = 4 branches, and the remaining edges are chords: 8 - 4 = 4.
+
+Q 104 | dl | Discrete Mathematics & Theory of Computation
+A connected graph is said to be separable, if its vertex connectivity is
+(1) zero
+(2) one
+(3) two
+(4) the same size as the number of vertices in the graph
+= 2
+~ A connected graph is separable when it has a cut vertex, i.e. removing a single vertex disconnects it, which means its vertex connectivity is one.
+
+Q 105 | cs | Programming & Data Structures
+Which one of the following languages is a dynamically typed language?
+(1) C++
+(2) C#
+(3) Java
+(4) Python
+= 4
+~ In Python, types are attached to values and checked at run time, so a variable can hold values of different types; C++, C# and Java are statically typed, with types checked at compile time.
+
+Q 106 | cs | Programming & Data Structures
+How is a common data field shared by all instances of a class initialized in Java?
+(1) At the time of defining the data field
+(2) By using static block
+(3) By initializing in all instances
+(4) Automatically initialized by memory manager
+= 2
+~ A field shared by all instances is a static (class) field, and Java provides the static initialization block, run once when the class is loaded, to initialize such fields.
+
+Q 107 | cs | Programming & Data Structures
+How does Java achieve Runtime Polymorphism (dynamic binding)?
+(1) Parent class reference variable and interface reference variable
+(2) Interface reference variable and nested class
+(3) Nested class and nested interface
+(4) Nested interface and parent class reference variable
+= 1
+~ Runtime polymorphism in Java happens when a superclass reference or an interface reference points to a subclass/implementing object, and the overridden method of the actual object is chosen at run time.
+
+Q 108 | cs | Databases & Software Engineering
+What are the desirable values of coupling and cohesion respectively, when an object oriented system is designed?
+(1) Low, Low
+(2) Low, High
+(3) High, Low
+(4) High, High
+= 2
+~ Good design keeps modules/classes as independent of each other as possible (low coupling) while keeping each one focused on a single, well-related purpose (high cohesion).
+
+Q 109 | cs | Programming & Data Structures
+Dynamic binding contributes to which one of the following OOP principles?
+(1) Overloading
+(2) Overriding
+(3) Abstraction
+(4) Inheritance
+= 2
+~ Which version of an overridden method runs is decided at run time from the actual object type (dynamic binding), whereas overloading is resolved at compile time (static binding).
+
+Q 110 | cs | Programming & Data Structures
+Which one of the following variables has longer lifetime than the lifetime of the method in which it is created?
+(1) Variables allocated on stack
+(2) Variables allocated on heap
+(3) Variables declared as static
+(4) Variables declared as final
+= 2
+~ Stack variables disappear when the method's frame is popped, but an object allocated on the heap inside a method lives on until it is freed or garbage-collected, so it can outlive the method that created it.
+
+Q 111 | cs | Programming & Data Structures
+What is the output of the Java code given below?
+class parent {
+    void f() {system.out.println("I'm parent");}
+}
+class child extends parent {
+    void f() {system.out.println("I'm child");}
+}
+class check {
+    public static void main(string args[]){
+        parent p=new child();
+        p.f ();
+    }
+}
+(1) Compiler error
+(2) Runtime error
+(3) I'm parent
+(4) I'm child
+= 4
+~ The reference p has type parent but points to a child object, so the call p.f() is dynamically bound to the overriding method in child and prints "I'm child" (taking system/string as the intended System/String).
+
+Q 112 | cs | Programming & Data Structures
+A program can be having mutual recursion of classes where two or more classes each have references to the other. What solutions can the compiler use?
+1. Scan entire program before generating code
+2. Use forward definition to place a name in circulation
+Select the correct answer using the code given below:
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 3
+~ Mutually referring classes can be handled either by a multi-pass approach that first scans the whole program to collect all names (as Java does) or by forward declarations that introduce a name before its full definition (as in C++), so both methods work.
+
+Q 113 | cs | Programming & Data Structures
+In the average case, how much time will a binary search tree take to search an element?
+(1) O(n)
+(2) O(n^2)
+(3) O(log n)
+(4) O(n log n)
+= 3
+~ On average (randomly built tree) a BST has height O(log n), and a search follows one root-to-leaf path, so it takes O(log n) time; only the degenerate worst case takes O(n).
+
+Q 114 | cs | Programming & Data Structures
+The best case, worst-case and average case complexity remains same for which one of the following types of sort?
+(1) Quick sort
+(2) Merge sort
+(3) Insertion sort
+(4) Shell sort
+= 2
+~ Merge sort always splits the array in half and merges all elements at each of the log n levels regardless of input order, so it is O(n log n) in best, average and worst cases; quick sort and insertion sort degrade to O(n^2) in the worst case.
+
+Q 115 | dl | Discrete Mathematics & Theory of Computation
+S1: Both NPC and P are wholly contained with NP.
+S2: P∩NPC = φ
+Examine these two statements, S1 and S2 and select the correct answer.
+(1) Statement S1 is true, but statement S2 is false
+(2) Statement S1 is false, but statement S2 is true
+(3) Both statements S1 and S2 are true
+(4) Neither statement S1 nor statement S2 is true
+= 3
+~ By definition NP-complete problems lie in NP and every problem in P is also in NP, so S1 holds; under the standard assumption P ≠ NP, no NP-complete problem can be solved in polynomial time, so P and NPC are disjoint and S2 also holds.
+
+Q 116 | cs | Programming & Data Structures
+What is the maximum degree of any node in an n-node binomial tree?
+(1) n
+(2) log n
+(3) 2^n
+(4) n(log n)
+= 2
+~ A binomial tree B_k has 2^k nodes and its root has degree k, the largest in the tree; with n = 2^k nodes this maximum degree is k = log n.
+
+Q 117 | dl | Discrete Mathematics & Theory of Computation
+Which one of the following can aid in solving the traffic light design problem?
+(1) Graph
+(2) Tree
+(3) Minimum spanning tree
+(4) List
+= 1
+~ In the traffic light problem each possible turn/movement is a vertex and conflicting movements are joined by edges; colouring this graph groups compatible movements into the same signal phase, so a graph models it.
+
+Q 118 | cs | Programming & Data Structures
+Which one of the following is not an example of dynamic programming?
+(1) Assembly line scheduling
+(2) Triangulation problem
+(3) Calculating odds on a match like the World Series
+(4) Fractional knapsack problem
+= 4
+~ The fractional knapsack problem is solved optimally by a greedy choice (take items in decreasing value-per-weight order), whereas assembly line scheduling, optimal polygon triangulation and World Series odds are classic dynamic programming problems.
+
+Q 119 | cs | Programming & Data Structures
+Which one of the following is used for computing the spanning tree of a connected graph?
+(1) Breadth first search
+(2) Depth first search
+(3) Topological sorting
+(4) Selection sort
+= 2
+~ A depth-first traversal of a connected graph visits every vertex, and the edges used to reach new vertices form a spanning tree (the DFS tree); topological sorting and selection sort do not produce spanning trees.
+
+Q 120 | cs | Programming & Data Structures
+Which one of the following statements is correct?
+(1) Dijkstra's algorithm uses adjacency matrix to find the shortest path.
+(2) Warshall's algorithm uses adjacency matrix to find the shortest path.
+(3) Warshall's algorithm uses adjacency list to find the shortest path.
+(4) Minimum spanning tree uses adjacency matrix to find the shortest path.
+= 2
+~ Warshall's (Floyd-Warshall) algorithm works on the adjacency (weight) matrix, repeatedly updating entry (i, j) through each intermediate vertex k to get all-pairs shortest paths; a minimum spanning tree does not compute shortest paths.
