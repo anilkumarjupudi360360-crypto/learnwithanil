@@ -13926,7 +13926,7 @@ MOCK_PACKS = {
                                              ('hin', 'General Hindi', ['hin']), ('eng', 'General English', ['eng'])]) for i in range(1, 11)]),
   'bpsc-cce': dict(id='bk-bpmk', name='Nalanda BPSC Prelims', price=149, src='bpsc-cce-mocks', dir='bpsc-cce', langs='English &amp; Hindi',
                           title='Nalanda BPSC Prelims – BPSC 72nd CCE Prelims Mock Test Series, General Studies (Hindi & English)',
-                          summary='10 full-length BPSC CCE Prelims General Studies mock tests, 150 questions in 2 hours, in Hindi and English, with an '
+                          summary='11 full-length BPSC CCE Prelims General Studies mock tests, 150 questions in 2 hours, in Hindi and English, with an '
                                   'explanation for every answer. Every section can also be taken on its own as a sectional test.',
                           about=['New questions written by Learn with Anil for this series, each built on a question BPSC asked in its 68th, 69th, '
                                  '70th or 71st CCE Prelims (the explanation names that previous question): the same topic and style, with a different '
@@ -13937,9 +13937,9 @@ MOCK_PACKS = {
                                  'Every question and explanation is in Hindi and English. In the real exam a third of a mark is cut for each wrong answer, '
                                  'and since 2026 BPSC asks you to mark option E ("Not Attempted") for a question you skip: a question left fully blank '
                                  'also loses a third of a mark. Your score, accuracy and topic-wise analysis come after each mock.'],
-                          mocks=[dict(id=f'bk-bpmk-{i}', name=f'Mock {i}', qn=150, mins=120, live=(i <= 5),   # Mock 1 on 9 Dec 2026, Mocks 2-4 on 15 Dec 2026, Mock 5 on 23 Dec 2026
+                          mocks=[dict(id=f'bk-bpmk-{i}', name=f'Mock {i}', qn=150, mins=120, live=(i <= 11),   # Mock 1 on 9 Dec 2026, Mocks 2-4 on 15 Dec 2026, Mock 5 on 23 Dec 2026, Mocks 6-11 on 24 Dec 2026
                                       parts=[('bih', 'Bihar GK', ['bih']), ('gs', 'General Studies', ['his', 'geo', 'pol', 'eco']),
-                                             ('sci', 'Science & Computers', ['sci']), ('cur', 'Current Affairs', ['cur']), ('apt', 'Mental Ability', ['apt'])]) for i in range(1, 11)]),
+                                             ('sci', 'Science & Computers', ['sci']), ('cur', 'Current Affairs', ['cur']), ('apt', 'Mental Ability', ['apt'])]) for i in range(1, 12)]),
   # Anil, 28 Nov 2026 (00:10 IST): "Karnataka GPSTR...add next 2 tests for it....TGPSC HMWSSB Manager..add 2 test." First mocks for both exams.
   # New questions on the pattern of the GPSTR 2022 Paper-1 and HMWSSB Manager 2015 Paper 1; writers + independent checkers; private source /home/claude/mk2.
   'karnataka-gpstr': dict(id='bk-gpsmk', name='Shikshaka GPSTR', price=149, src='karnataka-gpstr-mocks', dir='karnataka-gpstr', langs='Kannada &amp; English',
