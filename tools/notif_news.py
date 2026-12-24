@@ -2487,6 +2487,58 @@ NEW['rpsc-ras-prelims-2026.html'] = dict(   # Anil, 23 Dec 2026 (RPSC RAS added)
     ])
 ASOF_PAGE['rpsc-ras-prelims-2026.html'] = '23 December 2026'
 
+NEW['upsc-assistant-director-cost-2024.html'] = dict(   # Anil, 24 Dec 2026 (UPSC Assistant Director (Cost) added); facts from UPSC's archived paper and key on upsc.gov.in
+    exam='upsc-assistant-director-cost', board='UPSC', site='upsc.gov.in', crumb='AD (Cost) 2024', faq_asof='24 December 2026',
+    title='UPSC Assistant Director (Cost) – Paper, Pattern & Answer Key | Learn with Anil',
+    desc="UPSC Recruitment Test (Cost and Management Accounting) for 36 posts of Assistant Director (Cost), Office of the Chief Adviser (Cost), Ministry of Finance, and 7 posts of Assistant Cost Accounts Officer, GSI: the 2024 paper, UPSC's answer key and the test pattern.",
+    h1='UPSC Assistant Director (Cost): paper and key',
+    lede='UPSC held the Recruitment Test (Cost and Management Accounting) for 36 posts of Assistant Director (Cost), Office of the Chief Adviser (Cost), Ministry of Finance, and 7 posts of Assistant Cost Accounts Officer, GSI on 2024 and has published the question paper and answer key in its archives.',
+    pdf='https://www.upsc.gov.in/recruitment-tests/answer-keys/archives/', pdfname='UPSC archived answer keys for recruitment tests, upsc.gov.in',
+    sections=[('Test pattern', 'list', ['Cost and Management Accounting: 120 multiple-choice questions for 300 marks in 2 hours.', "One-third of a question's marks is deducted for each wrong answer.", "UPSC's key dropped no question."])],
+    faqs=[('Where is the UPSC Assistant Director (Cost) question paper?', "In UPSC's archived question papers for recruitment tests on upsc.gov.in."),
+          ('Where can I practise it?', "On Learn with Anil: the paper's questions with UPSC's official answers and an explanation for each.")])
+ASOF_PAGE['upsc-assistant-director-cost-2024.html'] = '24 December 2026'
+
+
+NEW['upsc-msme-assistant-director-2024.html'] = dict(   # Anil, 24 Dec 2026 (UPSC MSME Assistant Director added); facts from UPSC's archived paper and key on upsc.gov.in
+    exam='upsc-msme-assistant-director', board='UPSC', site='upsc.gov.in', crumb='MSME AD Grade-II 2024', faq_asof='24 December 2026',
+    title='UPSC MSME Assistant Director – Paper, Pattern & Answer Key | Learn with Anil',
+    desc="UPSC Recruitment Test (General Ability Test) for Assistant Director Grade-II (IEDS) in the Ministry of MSME (Food, Chemical, Hosiery, Leather & Footwear and Metal Finishing): the 20 October 2024 paper, UPSC's answer key and the test pattern.",
+    h1='UPSC MSME Assistant Director: paper and key',
+    lede='UPSC held the Recruitment Test (General Ability Test) for Assistant Director Grade-II (IEDS) in the Ministry of MSME (Food, Chemical, Hosiery, Leather & Footwear and Metal Finishing) on 20 October 2024 and has published the question paper and answer key in its archives.',
+    pdf='https://www.upsc.gov.in/recruitment-tests/answer-keys/archives/', pdfname='UPSC archived answer keys for recruitment tests, upsc.gov.in',
+    sections=[('Test pattern', 'list', ['General Ability Test (GAT-AD): 120 multiple-choice questions for 300 marks in 2 hours.', "One-third of a question's marks is deducted for each wrong answer.", "UPSC's key dropped no question."])],
+    faqs=[('Where is the UPSC MSME Assistant Director question paper?', "In UPSC's archived question papers for recruitment tests on upsc.gov.in."),
+          ('Where can I practise it?', "On Learn with Anil: the paper's questions with UPSC's official answers and an explanation for each.")])
+ASOF_PAGE['upsc-msme-assistant-director-2024.html'] = '24 December 2026'
+
+
+NEW['upsc-chemist-recruitment-2023.html'] = dict(   # Anil, 24 Dec 2026 (UPSC Assistant Chemist added); facts from UPSC's archived paper and key on upsc.gov.in
+    exam='upsc-chemist-recruitment', board='UPSC', site='upsc.gov.in', crumb='Combined Chemistry RT 2023', faq_asof='24 December 2026',
+    title='UPSC Assistant Chemist – Paper, Pattern & Answer Key | Learn with Anil',
+    desc="UPSC Combined Recruitment Test (Chemistry and Chemical Engineering) for Assistant Chemist (GSI, IBM, CGWB), Chemist (IBM) and Scientist B (Chemistry): the 1 April 2023 paper, UPSC's answer key and the test pattern.",
+    h1='UPSC Assistant Chemist: paper and key',
+    lede='UPSC held the Combined Recruitment Test (Chemistry and Chemical Engineering) for Assistant Chemist (GSI, IBM, CGWB), Chemist (IBM) and Scientist B (Chemistry) on 1 April 2023 and has published the question paper and answer key in its archives.',
+    pdf='https://www.upsc.gov.in/recruitment-tests/answer-keys/archives/', pdfname='UPSC archived answer keys for recruitment tests, upsc.gov.in',
+    sections=[('Test pattern', 'list', ['Chemistry and Chemical Engineering: 120 multiple-choice questions for 300 marks in 2 hours.', "One-third of a question's marks is deducted for each wrong answer.", "UPSC's key dropped no question."])],
+    faqs=[('Where is the UPSC Assistant Chemist question paper?', "In UPSC's archived question papers for recruitment tests on upsc.gov.in."),
+          ('Where can I practise it?', "On Learn with Anil: the paper's questions with UPSC's official answers and an explanation for each.")])
+ASOF_PAGE['upsc-chemist-recruitment-2023.html'] = '24 December 2026'
+
+
+NEW['upsc-geology-recruitment-2023.html'] = dict(   # Anil, 24 Dec 2026 (UPSC Assistant Hydrogeologist & Geologist added); facts from UPSC's archived paper and key on upsc.gov.in
+    exam='upsc-geology-recruitment', board='UPSC', site='upsc.gov.in', crumb='Combined Geology RT 2023', faq_asof='24 December 2026',
+    title='UPSC Assistant Hydrogeologist & Geologist – Paper, Pattern & Answer Key | Learn with Anil',
+    desc="UPSC Combined Recruitment Test (Geology) for 70 posts of Assistant Hydrogeologist (CGWB), Assistant Geologist (GSI), Junior and Assistant Mining Geologist (IBM) and Scientist B (Geology): the 2023 paper, UPSC's answer key and the test pattern.",
+    h1='UPSC Assistant Hydrogeologist & Geologist: paper and key',
+    lede='UPSC held the Combined Recruitment Test (Geology) for 70 posts of Assistant Hydrogeologist (CGWB), Assistant Geologist (GSI), Junior and Assistant Mining Geologist (IBM) and Scientist B (Geology) on 2023 and has published the question paper and answer key in its archives.',
+    pdf='https://www.upsc.gov.in/recruitment-tests/answer-keys/archives/', pdfname='UPSC archived answer keys for recruitment tests, upsc.gov.in',
+    sections=[('Test pattern', 'list', ['Geology: 120 multiple-choice questions for 300 marks in 2 hours.', "One-third of a question's marks is deducted for each wrong answer.", "UPSC's key dropped no question."])],
+    faqs=[('Where is the UPSC Assistant Hydrogeologist & Geologist question paper?', "In UPSC's archived question papers for recruitment tests on upsc.gov.in."),
+          ('Where can I practise it?', "On Learn with Anil: the paper's questions with UPSC's official answers and an explanation for each.")])
+ASOF_PAGE['upsc-geology-recruitment-2023.html'] = '24 December 2026'
+
+
 NEW['upsc-adco-investigator-2023.html'] = dict(   # Anil, 24 Dec 2026 (UPSC ADCO (Technical) & Investigator Grade-I added); facts from UPSC's archived paper and key on upsc.gov.in
     exam='upsc-adco-investigator', board='UPSC', site='upsc.gov.in', crumb='ADCO & Investigator 2023', faq_asof='24 December 2026',
     title='UPSC ADCO (Technical) & Investigator Grade-I – Paper, Pattern & Answer Key | Learn with Anil',
