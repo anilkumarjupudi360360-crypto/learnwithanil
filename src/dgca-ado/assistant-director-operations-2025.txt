@@ -1,0 +1,1168 @@
+# UPSC Recruitment Test for 51 posts of Assistant Director of Operations, DGCA (Advt. 03/2024), held 23 March 2025 (FN): General Aptitude Test, Series A, from UPSC's archived question paper, with UPSC's answer key (no question dropped).
+
+Q 1 | aer | Aerodynamics & Flight Mechanics
+Which one of the following is the ratio of the inertia to the friction forces for characterizing fluid flows ?
+(1) Laminar flow number
+(2) Reynolds number
+(3) Turbulent flow number
+(4) Viscosity number
+= 2
+~ The Reynolds number Re = ρvl/μ compares inertia forces with viscous (friction) forces and is the main parameter used to characterise whether a flow is laminar or turbulent.
+
+Q 2 | aer | Aerodynamics & Flight Mechanics
+Which one of the following is used for measuring the volume rate of flow in pipes ?
+(1) Pitot tube
+(2) Newton's tube
+(3) Venturi nozzle
+(4) Prandtl tube
+= 3
+~ A Venturi nozzle (Venturi meter) creates a pressure drop at its throat that, through Bernoulli and continuity, gives the volume flow rate in a pipe; Pitot and Prandtl tubes measure local velocity only.
+
+Q 3 | aer | Aerodynamics & Flight Mechanics
+If a particle moves through a displacement during the time interval, the average velocity of the particle during the time interval is the ratio of displacement to time interval. The magnitude of the velocity is known as :
+(1) Position of the particle
+(2) Displacement of the particle
+(3) Acceleration of the particle
+(4) Speed of the particle
+= 4
+~ Velocity is a vector; its magnitude, without direction, is called the speed of the particle.
+
+Q 4 | aer | Aerodynamics & Flight Mechanics
+During a test, a rocket travels upward at 75 m/s, and when it is 40 m from the ground, its engine fails. While in motion, the rocket is subjected to a constant downward acceleration of 9.81 m/s² due to gravity and the effect of air resistance is neglected. What is the maximum height reached by the rocket just before it hits the ground ?
+(1) 327 m
+(2) 427 m
+(3) 554 m
+(4) 654 m
+= 1
+~ After engine failure the rocket rises a further v²/2g = 75²/(2 × 9.81) ≈ 286.7 m, so its maximum height is 40 + 286.7 ≈ 327 m above the ground.
+
+Q 5 | aer | Aerodynamics & Flight Mechanics
+Which one of the following is the normal force per unit area exerted on a surface due to the time rate of change of momentum of the flow of air molecules impacting on or crossing that surface ?
+(1) Air flow velocity
+(2) Air temperature
+(3) Air density
+(4) Air pressure
+= 4
+~ Pressure is defined as the normal force per unit area produced by the rate of change of momentum of gas molecules striking or crossing a surface.
+
+Q 6 | aer | Aerodynamics & Flight Mechanics
+The value of the shear stress at a point on a streamline is proportional to the spatial rate of change of velocity normal to the streamline at that point. The constant of proportionality is defined as :
+(1) Force coefficient
+(2) Mass coefficient
+(3) Viscosity coefficient
+(4) Time coefficient
+= 3
+~ Newton's law of viscosity gives τ = μ(dV/dy); the constant of proportionality μ is the viscosity coefficient.
+
+Q 7 | aer | Aerodynamics & Flight Mechanics
+Which of the following is the key point in the validity of wind-tunnel testing of flows over geometrically similar bodies ?
+(1) Mach and Reynolds numbers are dynamically similar for the bodies.
+(2) Mach and Reynolds numbers are dynamically dissimilar for the bodies.
+(3) Lift, drag, and moment coefficients will not be identical for the bodies.
+(4) Only the drag coefficients will not be identical for the bodies.
+= 1
+~ Wind-tunnel results apply to the full-scale body only when the flows are dynamically similar, i.e. geometrically similar bodies with the same Mach and Reynolds numbers; then the lift, drag and moment coefficients are identical.
+
+Q 8 | aer | Aerodynamics & Flight Mechanics
+The fluid mechanical flow characteristic values are represented by its length (l), time (t), velocity (v), acceleration (b), pressure difference (Δp), density (ρ), gravitational acceleration (g) and dynamic shear viscosity (μ). The Reynolds number is :
+(1) Re = ρvl/μ
+(2) Re = Δp/(ρv²)
+(3) Re = v/√(gl)
+(4) Re = l/(vt)
+= 1
+~ The Reynolds number is ρvl/μ (inertia over viscous forces); Δp/ρv² is the Euler number, v/√(gl) the Froude number and l/(vt) the Strouhal number.
+
+Q 9 | aer | Aerodynamics & Flight Mechanics
+The fluid mechanical flow characteristic values are represented by its length (l), time (t), velocity (v), acceleration (b), pressure difference (Δp), density (ρ), gravitational acceleration (g) and dynamic shear viscosity (μ). The Strouhal number is :
+(1) Sr = ρvl/μ
+(2) Sr = Δp/(ρv²)
+(3) Sr = v/√(gl)
+(4) Sr = l/(vt)
+= 4
+~ The Strouhal number relates the unsteadiness (characteristic time) of the flow to the convective time l/v, giving Sr = l/(vt); the other expressions are the Reynolds, Euler and Froude numbers.
+
+Q 10 | aer | Aerodynamics & Flight Mechanics
+In a fluid flow, the Reynolds number is very small, the influence of the inertia forces on the very slow flow motion is referred to as :
+(1) Crawling motion
+(2) Turbulent motion
+(3) Creeping motion
+(4) Irregular motion
+= 3
+~ At very low Reynolds numbers inertia forces are negligible compared with viscous forces, and such very slow viscous-dominated flow (Stokes flow) is called creeping motion.
+
+Q 11 | aer | Aerodynamics & Flight Mechanics
+Consider the following statements regarding inviscid, compressible flow :
+1. The pressure distribution over a supersonic airfoil made up of straight-line segments can usually be calculated exactly from a combination of oblique and expansion waves.
+2. Oblique shock waves incident on a solid surface reflect from that surface in such a fashion to maintain flow tangency on the surface.
+3. Oblique shocks will not intersect each other, with the results of the intersection depending on the arrangement of the shocks.
+Which of the above statements are correct ?
+(1) 1 and 2 only
+(2) 2 and 3 only
+(3) 1 and 3 only
+(4) 1, 2 and 3
+= 1
+~ Shock-expansion theory gives exact pressures on straight-segment supersonic airfoils, and an incident oblique shock reflects so that the flow remains tangent to the wall; statement 3 is wrong because oblique shocks can intersect, with results depending on their arrangement.
+
+Q 12 | aer | Aerodynamics & Flight Mechanics
+Which one of the following differential equations is known as hydrostatic equation that relates the change in pressure dp in a fluid with a change in vertical height dy ? (Take ρ = density, g = acceleration of gravity)
+(1) dp = −gρ dy
+(2) dp = 2gρ dy
+(3) dy = −gρ dp
+(4) dy = 2gρ dp
+= 1
+~ A force balance on a fluid element at rest gives dp = −ρg dy: pressure decreases with increasing height at a rate equal to the weight per unit volume.
+
+Q 13 | aer | Aerodynamics & Flight Mechanics
+An object can be considered as a particle which has a mass but negligible finite size and shape, and the motion is characterized by rectilinear kinematics. The motion referred to here is :
+(1) Straight-line motion
+(2) Rotational motion
+(3) Angular motion
+(4) Oscillatory motion
+= 1
+~ Rectilinear kinematics describes the motion of a particle along a straight line, so the motion is straight-line motion.
+
+Q 14 | aer | Aerodynamics & Flight Mechanics
+In two-dimensional body surfaces, the integration of the pressure and shear stress distributions results in obtaining :
+(1) aerodynamic forces and moments
+(2) densities and aerodynamic forces
+(3) masses and moments
+(4) temperatures and densities
+= 1
+~ All aerodynamic forces and moments on a body come from the pressure and shear stress acting over its surface, so integrating these distributions gives the resultant aerodynamic force and moment.
+
+Q 15 | aer | Aerodynamics & Flight Mechanics
+Which one of the following statements is not correct ?
+In a body of given shape at a given angle of attack, the resultant aerodynamic force depends on :
+(1) free stream velocity
+(2) free stream density
+(3) free stream viscosity coefficient
+(4) static progress
+= 4
+~ For a given shape and angle of attack, the resultant aerodynamic force depends on free-stream velocity, density, viscosity, compressibility (speed of sound) and body size; "static progress" is not such a parameter.
+
+Q 16 | aer | Aircraft Systems & Engines
+Consider the following statements regarding plane stress in aircraft structures :
+1. Most aircraft structural components are fabricated from thin metal sheet, so that stresses across the thickness of the sheet are usually high.
+2. The stresses in the z direction including shear stress are zero.
+Which of the above statements is/are correct ?
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 2
+~ Because aircraft parts are made of thin sheet, stresses across the thickness are usually small (not high), so statement 1 is wrong; in the plane-stress idealisation the z-direction direct and shear stresses are taken as zero, so statement 2 is correct.
+
+Q 17 | aer | Aircraft Systems & Engines
+Consider the following statements regarding self-straining trusses :
+1. Statically indeterminate trusses, unlike the statically determinate type, may be subjected to self-straining, in which internal forces are present before external loads are applied.
+2. Potential energy of self-straining trusses is the product of its weight and its height.
+Which of the above statements is/are correct ?
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 1
+~ Redundant (statically indeterminate) trusses can carry internal forces from lack of fit or temperature before any load is applied, which is self-straining; statement 2 is wrong because this stored energy is strain energy, not weight times height.
+
+Q 18 | aer | Aircraft Systems & Engines
+Which one of the following states that if the displacements at all points in an elastic body are proportional to the forces producing them, that is, the body is linearly elastic, and the effect on such a body of a number of forces is the sum of the effects of the forces applied separately ?
+(1) Varignon's principle
+(2) Principle of superposition
+(3) Principle of reciprocity
+(4) Rayleigh-Ritz principle
+= 2
+~ The principle of superposition states that for a linearly elastic body the combined effect of several forces equals the sum of the effects of each force applied separately.
+
+Q 19 | aer | Aircraft Systems & Engines
+What is the exact expression for the deflection of the mid-span point of the linearly elastic simply supported beam where the flexural rigidity of the beam is EI, weight is W and length is L ?
+(1) v_B = 0.05083 WL³/EI
+(2) v_B = 0.03083 WL³/EI
+(3) v_B = 0.02083 WL³/EI
+(4) v_B = 0.01083 WL³/EI
+= 3
+~ For a simply supported beam with load W acting at mid-span, the central deflection is WL³/48EI, and 1/48 = 0.02083, giving v_B = 0.02083 WL³/EI.
+
+Q 20 | aer | Aircraft Systems & Engines
+Consider the following statements regarding columns :
+1. A large proportion of an aircraft's structure consists of thin webs stiffened by slender longerons or stringers.
+2. It is common experience that, if an increasing axial compressive load is applied to a slender column, there is a value of the load at which the column will suddenly bow or buckle in some un-predetermined direction.
+Which of the above statements is/are correct ?
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 3
+~ Aircraft structures are largely thin webs stiffened by slender stringers and longerons, and a slender column under increasing axial compression suddenly buckles at a critical load, so both statements are correct.
+
+Q 21 | aer | Aircraft Systems & Engines
+Which one of the following depends to a large extent on the atmospheric conditions encountered in an aircraft structure during flight ?
+(1) Buffeting
+(2) Maneuver load
+(3) Undercarriage load
+(4) Cabin pressure load
+= 1
+~ Buffeting is an unsteady aerodynamic loading whose severity depends largely on the atmospheric and flow conditions met in flight; manoeuvre, undercarriage and cabin pressure loads are set mainly by pilot action, landing and design pressurisation.
+
+Q 22 | aer | Aircraft Systems & Engines
+The movements of the air in turbulence are known as :
+(1) Maneuver loads
+(2) Undercarriage loads
+(3) Cabin pressure loads
+(4) Gusts
+= 4
+~ Movements of air in atmospheric turbulence are called gusts, and they cause gust loads on the aircraft structure.
+
+Q 23 | aer | Aircraft Systems & Engines
+The aircraft structural systems are capable of carrying loads and transmitting these loads to other parts of the body. The dynamic loads are :
+(1) time independent
+(2) time dependent
+(3) uniform temperature independent
+(4) non-uniform temperature independent
+= 2
+~ Dynamic loads vary with time (e.g. gusts, landing impact, vibration), unlike static loads, which are time independent.
+
+Q 24 | aer | Aircraft Systems & Engines
+Which one of the following statements is not correct to ensure safety, structural integrity and reliability of flight vehicles ?
+(1) The limit loads used by civil aviation agencies are the maximum anticipated loads in the entire life span.
+(2) The applied loads used by military aviation agencies are the maximum anticipated loads in the entire life span.
+(3) The ultimate loads are the limit loads multiplied by a factor of safety.
+(4) The factor of safety which is used in every design varies from 1.25 for aircraft structures to 1.5 for missile structures.
+= 4
+~ The usual factor of safety is about 1.5 for aircraft structures and lower (about 1.25) for missile structures, so statement (4) has the values reversed and is the incorrect one.
+
+Q 25 | aer | Aerodynamics & Flight Mechanics
+Which one of the following statements is not correct regarding Positive High Angle of Attack (PHAA) ?
+(1) The PHAA is obtained in a pull-out at the highest possible angle of attack on the wing.
+(2) The higher angle of attack is lower than the wing stalling angle under steady wind flow conditions.
+(3) The lift force is perpendicular to the relative wind.
+(4) The drag force is parallel to the relative wind.
+= 2
+~ In an abrupt pull-out the wing can momentarily reach an angle of attack higher than its steady-flow stalling angle, so saying it is lower is incorrect; lift is perpendicular and drag parallel to the relative wind.
+
+Q 26 | aer | Aerodynamics & Flight Mechanics
+In an airplane in flight with no horizontal acceleration, the engine thrust is equal to the airplane drag and the components of the inertia and gravity forces are zero. The weight and the inertia forces on the airplane act down and will equal to the resultant of wing and tail forces. What is the load factor (n) under these circumstances ?
+(1) n = weight/lift
+(2) n = lift/weight
+(3) n = weight × lift
+(4) n = wing lift/tail lift
+= 2
+~ The load factor is the total lift (wing plus tail force) divided by the weight; it equals 1 in steady level flight and rises when inertia forces add to the weight.
+
+Q 27 | aer | Aerodynamics & Flight Mechanics
+An airplane having mass of 4536 kg is landing on a carrier, with a deceleration of 3 times of gravitational constant (g = 9.81 m/s²) by means of cable engaged by an arresting hook with an angle of 10°. What is the tension (T) of the cable ?
+(1) 13818 kg
+(2) 78387 kg
+(3) 9072 kg
+(4) 4536 kg
+= 1
+~ The horizontal component of the cable tension must supply the inertia force 3 × 4536 = 13608 kg, so T cos 10° = 13608 and T = 13608/0.9848 ≈ 13818 kg.
+
+Q 28 | aer | Aerodynamics & Flight Mechanics
+In a 13608 kg airplane, at the time of landing impact, the ground reaction on each main wheel is 20412 kg. What is the total inertia force of the airplane ?
+(1) 13608 kg
+(2) 20412 kg
+(3) 27216 kg
+(4) 34020 kg
+= 3
+~ The total ground reaction is 2 × 20412 = 40824 kg; this balances the weight plus the inertia force, so the inertia force = 40824 − 13608 = 27216 kg.
+
+Q 29 | aer | Aircraft Systems & Engines
+In magnetohydrodynamic (MHD) rocket propulsion, the propellant at very high temperatures is accelerated by :
+(1) Hydrodynamic field
+(2) Magnetic field
+(3) Impulsive field
+(4) Radiation field
+= 2
+~ In MHD propulsion the propellant is heated to an electrically conducting plasma and accelerated by the Lorentz force from crossed electric and magnetic fields, i.e. by a magnetic field.
+
+Q 30 | aer | Aircraft Systems & Engines
+Which of the following is injected into the control region of the solid fuel shell when the chemical reaction between the two propellants takes place in hybrid propellant rockets ?
+(1) Liquid hydrogen
+(2) Liquid nitrogen
+(3) Liquid oxidizer
+(4) Hydrazine
+= 3
+~ A typical hybrid rocket has a solid fuel grain into whose port a liquid oxidizer is injected, and the two propellants react there.
+
+Q 31 | ops | Air Navigation & ATC
+Which of the following is not a principal duty of a typical airport Assistant Director of Planning and Engineering at a medium size commercial airport?
+(1) Developing standards and specifications for construction, alteration, and installation programmes; monitors such programmes to ensure compliance therewith.
+(2) Assigning gate and parking spaces to all aircrafts.
+(3) Reviewing all construction plans to determine technical integrity and conformance to aesthetic design standards.
+(4) Participating in the negotiation of construction contracts.
+= 2
+~ Standards for construction, review of construction plans and negotiation of construction contracts are planning and engineering functions; assigning gates and parking positions to aircraft is a day-to-day operations task handled by airport operations staff, not by planning and engineering.
+
+Q 32 | ops | Air Navigation & ATC
+Which of the following are not the most prominent facilities that are located on an airport's airfield?
+(1) Runways and taxiways
+(2) Aircraft parking areas
+(3) Airport roads and transportation system
+(4) Signage and markings
+= 3
+~ The airfield (airside) consists of runways, taxiways, aprons/aircraft parking areas and their signage and markings; airport access roads and ground transportation systems belong to the landside, not the airfield.
+
+Q 33 | ops | Air Navigation & ATC
+The typical life span of asphalt runways pavement is:
+(1) 5 to 10 years
+(2) 15 to 20 years
+(3) 20 to 40 years
+(4) 40 to 60 years
+= 2
+~ Flexible (asphalt) runway pavements are normally designed for a life of about 15 to 20 years, after which they need major rehabilitation or overlay; rigid concrete pavements last considerably longer.
+
+Q 34 | ops | Air Navigation & ATC
+Which one of the following is a graphical representation of the utilization of aircraft gates over a period of time?
+(1) Gantt chart
+(2) RON chart
+(3) APM chart
+(4) Pie chart
+= 1
+~ Gate utilisation is plotted as a Gantt chart, with each gate as a row and horizontal bars showing the time each aircraft occupies it, so gaps and conflicts are visible at a glance.
+
+Q 35 | ops | Aviation Law & Regulation
+Who is responsible for granting aerodrome licenses in India?
+(1) Ministry of Civil Aviation
+(2) Airports Authority of India (AAI)
+(3) Directorate General of Civil Aviation (DGCA)
+(4) Bureau of Civil Aviation Security (BCAS)
+= 3
+~ Under the Aircraft Rules, 1937 the DGCA is the regulator that inspects and grants aerodrome licences in India; AAI is an operator, BCAS handles security and the Ministry makes policy.
+
+Q 36 | ops | Aviation Law & Regulation
+What is the validity period of an aerodrome license in India?
+(1) 2 years
+(2) 3 years
+(3) 5 years
+(4) 10 years
+= 1
+~ As per the official key, an aerodrome licence issued by DGCA in India is valid for 2 years, after which it must be renewed following inspection.
+
+Q 37 | ops | Aviation Law & Regulation
+What is the minimum age requirement for obtaining a Commercial Pilot License (CPL) in India?
+(1) 17 years
+(2) 18 years
+(3) 21 years
+(4) 25 years
+= 2
+~ DGCA requires a CPL applicant to be at least 18 years old (17 years applies to the PPL and 21 years to the ATPL).
+
+Q 38 | ops | Aviation Law & Regulation
+What is the minimum flying experience required to obtain an Airline Transport Pilot License (ATPL) in India?
+(1) 500 hours
+(2) 750 hours
+(3) 1,500 hours
+(4) 2,000 hours
+= 3
+~ In line with ICAO Annex 1, DGCA requires a minimum of 1,500 hours of total flight time for the issue of an aeroplane ATPL.
+
+Q 39 | ops | Aviation Law & Regulation
+Which license allows a pilot to act as a co-pilot in a commercial aircraft?
+(1) Student Pilot License (SPL)
+(2) Private Pilot License (PPL)
+(3) Commercial Pilot License (CPL)
+(4) Airline Transport Pilot License (ATPL)
+= 3
+~ A CPL holder may fly for hire and act as co-pilot (first officer) of a commercial aircraft; the ATPL is needed to act as pilot-in-command of multi-crew airline aircraft, while SPL and PPL do not permit commercial flying.
+
+Q 40 | ops | Aviation Law & Regulation
+What is the role of the Airports Economic Regulatory Authority (AERA)?
+(1) To manage air traffic control
+(2) To regulate tariffs and charges at airports
+(3) To issue aerodrome licenses
+(4) To conduct pilot exams
+= 2
+~ AERA, set up under the AERA Act 2008, determines tariffs for aeronautical services such as landing, parking and user development fees at major airports; ATC is with AAI and licensing and exams with DGCA.
+
+Q 41 | ops | Air Navigation & ATC
+A precision instrument runway is one having an instrument approach procedure using:
+(1) visual approach facilities
+(2) air navigation facilities
+(3) instrument landing system
+(4) straight-in non-precision instrument approach facilities
+= 3
+~ A precision instrument runway is served by an approach aid giving both lateral and vertical guidance, such as an Instrument Landing System (or PAR); straight-in non-precision facilities define a non-precision runway.
+
+Q 42 | ops | Air Navigation & ATC
+How many numbers of runway threshold marking stripes are located for 60 ft runway width?
+(1) 12
+(2) 8
+(3) 6
+(4) 4
+= 4
+~ The number of threshold stripes depends on runway width: 60 ft gets 4 stripes, 75 ft gets 6, 100 ft gets 8, 150 ft gets 12 and 200 ft gets 16.
+
+Q 43 | ops | Air Navigation & ATC
+The runway number is the whole number nearest to:
+(1) one-tenth the magnetic azimuth of the centerline of the runway, measured clockwise from magnetic north.
+(2) one-fifth the magnetic azimuth of the centerline of the runway, measured clockwise from magnetic north.
+(3) one-fourth the magnetic azimuth of the centerline of the runway, measured clockwise from magnetic north.
+(4) one-third the magnetic azimuth of the centerline of the runway, measured clockwise from magnetic north.
+= 1
+~ Runway designators are the magnetic heading of the centreline divided by ten and rounded, so a runway heading 274° magnetic is numbered 27.
+
+Q 44 | ops | Air Navigation & ATC
+Runway shoulder stripes are yellow stripes marked at:
+(1) 15 degree angle to the direction of the runway, upward in the direction of operation, from the threshold to the midpoint of the runway.
+(2) 25 degree angle to the direction of the runway, upward in the direction of operation, from the threshold to the midpoint of the runway.
+(3) 35 degree angle to the direction of the runway, upward in the direction of operation, from the threshold to the midpoint of the runway.
+(4) 45 degree angle to the direction of the runway, upward in the direction of operation, from the threshold to the midpoint of the runway.
+= 4
+~ Runway shoulder markings are yellow stripes laid at 45 degrees to the runway centreline to show that the shoulder pavement is not for aircraft use.
+
+Q 45 | ops | Air Navigation & ATC
+In the design of taxiway curves and intersections, castor angle is the angle between:
+(1) the direction of wind and longitudinal axis of the runway.
+(2) the longitudinal axis on the nose gear and the longitudinal axis of the aircraft.
+(3) the true speed of the aircraft and the crosswind component.
+(4) the longitudinal axis on the nose gear and the direction of wind.
+= 2
+~ While turning on a taxiway curve the nose gear is steered relative to the fuselage; the castor (steering) angle is the angle between the nose gear's axis and the aircraft's longitudinal axis, and its maximum limits the curve radius.
+
+Q 46 | ops | Air Navigation & ATC
+In the aerodrome, what is the significance of maneuvering area?
+(1) To park vehicles
+(2) For take-off, landing and taxiing of the aircraft
+(3) To carry passengers by bus to the aircraft
+(4) To carry passengers' luggage
+= 2
+~ ICAO defines the manoeuvring area as the part of an aerodrome used for take-off, landing and taxiing of aircraft, excluding aprons.
+
+Q 47 | aer | Aircraft Systems & Engines
+What are the most common types of aircraft deicing fluids?
+(1) Mixture of glycol and water that is heated to 180° F
+(2) Mixture of carbon tetrachloride and water that is heated to 180° F
+(3) Mixture of sodium chloride and water that is heated to 180° F
+(4) Mixture of chloromethane and water that is heated to 180° F
+= 1
+~ Standard (Type I) deicing fluid is a glycol-water mixture sprayed hot (around 180° F) to melt ice and frost; salts and chlorinated solvents would corrode or damage the aircraft.
+
+Q 48 | ops | Air Navigation & ATC
+Assertion A: The ratio of arriving and departing aircrafts influences the airport capacity.
+Reason R: Landing operation is generally given priority over the taking off operation.
+(1) Both A and R are true and R is the correct explanation of A.
+(2) Both A and R are true, but R is not the correct explanation of A.
+(3) A is true, but R is false.
+(4) A is false, but R is true.
+= 1
+~ Arrivals generally have priority and occupy the runway longer than departures, so the mix of arrivals and departures changes how many movements the runway can handle; hence the priority to landings explains why the arrival-departure ratio affects capacity.
+
+Q 49 | ops | Air Navigation & ATC
+As per aerodrome reference code, what is the aeroplane reference field length with reference to code element 1 and code number 3?
+(1) Less than 800 m
+(2) 800 m up to but not including 1200 m
+(3) 1200 m up to but not including 1800 m
+(4) 1800 m and over
+= 3
+~ In ICAO's code element 1, code number 1 is below 800 m, 2 is 800–1200 m, 3 is 1200 m up to but not including 1800 m, and 4 is 1800 m and over.
+
+Q 50 | ops | Air Navigation & ATC
+As per aerodrome reference code, what is the wingspan with reference to code element 2 and code letter D?
+(1) 52 m up to but not including 65 m
+(2) 65 m up to but not including 80 m
+(3) 15 m up to but not including 24 m
+(4) 36 m up to but not including 52 m
+= 4
+~ ICAO code letters by wingspan are A <15 m, B 15–24 m, C 24–36 m, D 36–52 m, E 52–65 m and F 65–80 m, so code D is 36 m up to but not including 52 m.
+
+Q 51 | ops | Air Navigation & ATC
+Consider the following statements regarding consequence of call sign confusion in ATC:
+1. The controller issues a clearance to the intended aircraft.
+2. The aircraft commences a climb or descent to a level to which it has not been cleared.
+3. The aircraft leaves the appropriate RTF frequency.
+Which of the above statements are correct?
+(1) 1 and 2 only
+(2) 2 and 3 only
+(3) 1 and 3 only
+(4) 1, 2 and 3
+= 2
+~ Call sign confusion leads an aircraft to accept a clearance meant for another, so it may climb or descend to an uncleared level or change off the correct RTF frequency; a clearance reaching the intended aircraft is the normal outcome, not a consequence of confusion.
+
+Q 52 | ops | Air Navigation & ATC
+Which one of the following instruments is used in aircraft navigation to determine an aircraft's lateral position in relation to a track?
+(1) Radio Magnetic Indicator
+(2) Course Deviation Indicator
+(3) Vertical Speed Indicator
+(4) Turn Indicator
+= 2
+~ The Course Deviation Indicator shows, through its deflecting needle, how far the aircraft is left or right of a selected VOR/localiser track, i.e. its lateral position relative to the track.
+
+Q 53 | ops | Air Navigation & ATC
+The two-bar visual approach slope indicator system of lights on runway provides:
+(1) Six visual glide path which is normally set at 3 degrees of slope.
+(2) Two visual glide path which is normally set at 3 degrees of slope.
+(3) Three visual glide path which is normally set at 3 degrees of slope.
+(4) One visual glide path which is normally set at 3 degrees of slope.
+= 4
+~ A two-bar VASI (near and far bars) defines a single visual glide path, normally 3 degrees; three-bar systems are needed to give two glide paths for different aircraft.
+
+Q 54 | ops | Air Navigation & ATC
+Runway centerline lighting systems are located along the runway centerline and are spaced at:
+(1) 25-foot intervals
+(2) 50-foot intervals
+(3) 100-foot intervals
+(4) 150-foot intervals
+= 2
+~ Runway centreline lights are installed along the centreline at 50-foot intervals (about 15 m).
+
+Q 55 | ops | Air Navigation & ATC
+The taxiway lead-off lights that extend from the runway centerline to a point on an exit taxiway to expedite movement of aircraft from the runway is visible as:
+(1) alternate green and yellow from the runway centerline to the runway holding position.
+(2) alternate red and yellow from the runway centerline to the runway holding position.
+(3) alternate red and green from the runway centerline to the runway holding position.
+(4) alternate blue and yellow from the runway centerline to the runway holding position.
+= 1
+~ Lead-off lights show alternate green and yellow from the runway centreline up to the runway holding position (or edge of the critical area), then steady green beyond it.
+
+Q 56 | ops | Air Navigation & ATC
+Which type of device is used for lighted heliport beacon?
+(1) Bidirectional capacitor-discharge device
+(2) Omnidirectional inductor-discharge device
+(3) Omnidirectional capacitor-discharge device
+(4) Bidirectional inductor-discharge device
+= 3
+~ A heliport beacon must be seen from all directions, so it uses an omnidirectional capacitor-discharge (strobe) light flashing its coded sequence of colours.
+
+Q 57 | ops | Air Navigation & ATC
+What is the colour combination displayed by a lighted water airport beacon?
+(1) Alternating white and green
+(2) Alternating white and yellow
+(3) Alternating green, yellow, and white
+(4) Alternating green and yellow
+= 2
+~ Airport beacons flash white and yellow for a lighted water (seaplane) airport, white and green for a land airport, and green, yellow and white for a heliport.
+
+Q 58 | ops | Air Navigation & ATC
+Visual glide slope indicators are lighting systems located:
+(1) non-contiguous to runways on the airfield to assist aircraft with visually based vertical alignment on approach to landing.
+(2) remote to runways on the airfield to assist aircraft with visually based vertical alignment on approach to landing.
+(3) contiguous to runways on the airfield to assist aircraft with visually based vertical alignment on approach to landing.
+(4) adjacent to runways on the airfield to assist aircraft with visually based vertical alignment on approach to landing.
+= 4
+~ VASI and PAPI units are installed beside (adjacent to) the runway near the touchdown zone so pilots can judge their vertical position on the approach.
+
+Q 59 | ops | Air Navigation & ATC
+Airport surveillance radar antennas scan through 360 degrees to present an air traffic controller with the location of all aircraft within the range of:
+(1) 90 nautical miles of the airport
+(2) 80 nautical miles of the airport
+(3) 70 nautical miles of the airport
+(4) 60 nautical miles of the airport
+= 4
+~ An Airport Surveillance Radar rotates through 360 degrees and displays traffic within about 60 nautical miles of the airport for terminal control.
+
+Q 60 | ops | Air Navigation & ATC
+The operating frequency band of ground-based electronic navigational aid of very-high-frequency omni-directional radio range beacons is:
+(1) 108.0 MHz to 117.95 MHz
+(2) 108.0 KHz to 117.95 KHz
+(3) 108.0 GHz to 117.95 GHz
+(4) 108.0 Hz to 117.95 Hz
+= 1
+~ VOR is a VHF aid, and VHF covers 30–300 MHz; VORs operate on 108.00 to 117.95 MHz.
+
+Q 61 | ops | Air Navigation & ATC
+In poor weather conditions, around busy air traffic areas, and at high altitudes, the aircraft must fly under :
+(1) direct control by RADAR
+(2) negative control by ATC
+(3) indirect control by ATC
+(4) positive control by ATC
+= 4
+~ In bad weather, in congested terminal areas and at high altitudes the airspace is positive-control airspace: every aircraft must fly IFR under an ATC clearance and is separated by controllers, which is what "positive control by ATC" means.
+
+Q 62 | ops | Air Navigation & ATC
+Class G airspace is known as :
+(1) Uncontrolled Airspace
+(2) General Controlled Airspace
+(3) Airport Traffic Areas or Control Zones
+(4) Airport Radar Service Areas
+= 1
+~ Class G is the only airspace class in which ATC exercises no control at all; it is uncontrolled airspace where only flight information service is available.
+
+Q 63 | ops | Air Navigation & ATC
+Class B airspace is identified by :
+(1) magenta lines and designators J followed by a route number on high-altitude aeronautical charts.
+(2) dashed blue ring and altitude designator on aeronautical charts.
+(3) thick dark blue lines, and altitude designations on aeronautical charts.
+(4) solid magenta rings and altitude designators on aeronautical charts.
+= 3
+~ On sectional and terminal area charts Class B airspace is outlined with thick solid blue lines with floor/ceiling altitudes; dashed blue marks Class D, solid magenta marks Class C and "J" routes are jet airways.
+
+Q 64 | ops | Air Navigation & ATC
+Consider the following statements regarding flight progress strip markings :
+1. The automated flight progress strips are white in colour, therefore, the colour of the strip holders will be used as per colour code.
+2. In a non-automated system, black/blue should be used for annotation purposes.
+Which of the above statements is/are correct ?
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 3
+~ Machine-printed strips are all white, so the colour coding (e.g. arrivals/departures) is carried by coloured strip holders; with handwritten strips, black or blue ink is the standard for normal annotations, so both statements are correct.
+
+Q 65 | ops | Air Navigation & ATC
+Consider the following statements regarding taxiway in air traffic control :
+1. An aircraft stand taxilane is a portion of an apron designated as a taxiway and intended to provide access to aircraft stands only.
+2. An apron taxiway is a portion of a taxiway system located on an apron and intended to provide a through taxi route across the apron.
+Which of the above statements is/are correct ?
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 3
+~ Both are the ICAO Annex 14 definitions: an aircraft stand taxilane serves only to reach stands, while an apron taxiway is part of the taxiway system that gives a through route across the apron.
+
+Q 66 | ops | Air Navigation & ATC
+Which one of the following light signals from aerodrome control tower indicates to vacate maneuvering area in accordance with local instructions ?
+(1) Green flash
+(2) Steady red
+(3) Red flash
+(4) White flash
+= 4
+~ In the ICAO light signals for vehicles and persons on the aerodrome, a flashing white light means "vacate manoeuvring area in accordance with local instructions"; flashing red means move clear of the landing area and steady red means stop.
+
+Q 67 | ops | Air Navigation & ATC
+Consider the following statements regarding aerodrome control service :
+1. Aquaplaning can occur when a wheel is running in the presence of water.
+2. Aquaplaning may occur in certain circumstances when running in a combination of water and wet snow.
+Which of the above statements is/are correct ?
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 3
+~ Aquaplaning happens when a film of fluid lifts the tyre off the runway surface; this can occur with standing water and also with a mixture of water and wet snow (slush), so both statements are correct.
+
+Q 68 | ops | Air Navigation & ATC
+Which one of the following assists the other air traffic controllers in the tower and performs the clerical duties inherent in the operation of any facility ?
+(1) Tower data controller
+(2) Flight data controller
+(3) Clearance data controller
+(4) Ground data controller
+= 2
+~ The flight data controller position handles the clerical work of the facility — receiving and posting flight plans, preparing strips, relaying weather and NOTAMs — and so supports the other controllers in the tower.
+
+Q 69 | ops | Air Navigation & ATC
+Which one of the following radio transmission systems is the only non-satellite communication system, allows direct communication between aircraft and ground beyond the line of sight ?
+(1) Very High Frequency radio transmission
+(2) Ultra High Frequency radio transmission
+(3) High Frequency radio transmission
+(4) Aperiodic Frequency radio transmission
+= 3
+~ VHF and UHF signals travel by line of sight, but HF signals are reflected by the ionosphere (skywave), so HF is the only non-satellite system that gives direct air–ground voice beyond line of sight, e.g. on oceanic routes.
+
+Q 70 | ops | Air Navigation & ATC
+Consider the following statements regarding air traffic control :
+1. The automated flight service stations provide radar traffic advisories to Visual Flight Rules aircraft.
+2. The automated flight service stations are air traffic facilities which have no direct control authority over either Instrument Flight Rules or VFR traffic.
+3. The automated flight service station provides assistance to lost aircraft and aircraft in emergency situations.
+Which of the above statements are correct ?
+(1) 1, 2 and 3
+(2) 2 and 3 only
+(3) 1 and 2 only
+(4) 1 and 3 only
+= 2
+~ Flight service stations give briefings, file flight plans and help lost or distressed aircraft but exercise no control authority; radar traffic advisories come from radar-equipped ATC facilities, not AFSS, so only 2 and 3 are correct.
+
+Q 71 | ops | Air Navigation & ATC
+FCC assigned block of VHF band for air traffic control is :
+(1) 108.000 MHz – 117.950 MHz
+(2) 118.000 MHz – 121.400 MHz
+(3) 221.600 MHz – 321.925 MHz
+(4) 322.000 MHz – 422.050 MHz
+= 2
+~ 108.000–117.950 MHz is the navigation (VOR/ILS) sub-band; the block assigned for air traffic control voice communication starts at 118.000 MHz, and the keyed range is 118.000–121.400 MHz.
+
+Q 72 | ops | Air Navigation & ATC
+Consider the following statements :
+When communicating with pilots or other controllers, a controller should always use the message format :
+1. Identification of the aircraft or controller being contacted – This serves to identify who is initiating the communication.
+2. Identification of the calling controller – This serves to alert the intended receiver of the upcoming transmission.
+Which of the above statements is/are correct ?
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 4
+~ The purposes are swapped: naming the station being called alerts the intended receiver, while the calling controller's identification tells who is initiating the call, so both statements as written are wrong.
+
+Q 73 | ops | Air Navigation & ATC
+The standardized pronunciations should be used by controllers whenever communicating with pilots or other controllers. The correct set of character, word and pronunciation is :
+(1) 0, Zero, Zee-roo, respectively
+(2) 1, One, Wun, respectively
+(3) 4, Four, Fow-eer, respectively
+(4) 8, Eight, Eit, respectively
+= 2
+~ The standard radiotelephony pronunciation of 1 is "WUN"; zero is "ZE-RO", four is "FOW-er" and eight is "AIT", so only option 2 is correct.
+
+Q 74 | ops | Air Navigation & ATC
+Consider the following statements regarding altitudes :
+1. Every altitude used in the ATC system is measured above ground level (AGL). The only routine exception is cloud ceilings, which are measured above mean sea level (MSL).
+2. Altitudes should be separated into thousands and hundreds, and the thousands should be pronounced separate from the hundreds.
+Which of the above statements is/are correct ?
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 2
+~ ATC altitudes are referenced to mean sea level, and cloud ceilings are the exception reported above ground level, so statement 1 is reversed; altitudes are spoken as thousands and hundreds (e.g. "one two thousand five hundred"), so statement 2 is correct.
+
+Q 75 | ops | Aviation Meteorology
+Consider the following statements regarding the wind direction at airport :
+1. Wind direction at airports is always determined in reference to magnetic south and indicates the direction that the wind is blowing from.
+2. The direction is always rounded off to the nearest 5°.
+Which of the above statements is/are correct ?
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 4
+~ Wind given by the tower is referenced to magnetic north (not south) and is rounded to the nearest 10 degrees, so neither statement is correct.
+
+Q 76 | ops | Air Navigation & ATC
+Consider the following statements regarding the wind direction and velocity at airport :
+1. Wind direction and velocity information is always preceded by the word "wind," with each digit of the wind direction enunciated individually. The wind direction is then followed by the word "at" and the wind velocity in knots, with each digit enunciated individually.
+2. If the wind velocity is constantly changing, the word "gusts" and the peak speed are suffixed to the wind speed.
+Which of the above statements is/are correct ?
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 3
+~ Wind is phrased as "wind" + direction digits + "at" + speed digits (e.g. "wind two seven zero at one five"), and a fluctuating wind adds "gusts" and the peak speed, so both statements describe the standard phraseology.
+
+Q 77 | ops | Air Navigation & ATC
+Pronunciation for wind direction – "from east" and wind speed – "10 knots with occasional gusts to 25 knots" in air traffic communication will be :
+(1) Wind three six zero at one zero gusts to two five
+(2) Wind one five zero at one zero gusts to two five
+(3) Wind niner zero at one zero gusts to two five
+(4) Wind zero niner zero at one zero gusts to two five
+= 4
+~ East is 090 degrees and wind direction is always spoken as three individual digits with 9 said "niner", giving "wind zero niner zero at one zero gusts to two five".
+
+Q 78 | ops | Air Navigation & ATC
+Consider the following statements regarding air traffic communication :
+1. After initial communication has been established, aircraft may be identified using the last two characters of their assigned serial number.
+2. If two aircraft have similar last three characters, the full call sign should be used to help eliminate any confusion.
+Which of the above statements is/are correct ?
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 2
+~ Once contact is established a call sign may be abbreviated to the last three characters (not two), so statement 1 is wrong; when two aircraft share similar last three characters the full call sign must be used, so statement 2 is right.
+
+Q 79 | ops | Air Navigation & ATC
+Consider the following statements regarding ground control :
+1. The ground controller is assigned a unique radio frequency to communicate with pilots and vehicle operators.
+2. The most common ground control frequency is 121.90 MHz.
+Which of the above statements is/are correct ?
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 3
+~ Ground control works on its own discrete frequency for aircraft and vehicles on the movement area, and 121.9 MHz is the most widely used ground control frequency, so both statements are correct.
+
+Q 80 | ops | Air Navigation & ATC
+Consider the following statements regarding the altitude assignment :
+1. A clearance to maintain an altitude may be modified to include the prefixes "climb and" or "descend and".
+2. The word "Stable" may also be used when requesting that a pilot remain in certain weather conditions.
+Which of the above statements is/are correct ?
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 1
+~ Altitude clearances are phrased "climb and maintain" or "descend and maintain", so statement 1 is correct; "stable" is not standard phraseology for keeping a pilot in particular weather conditions, so statement 2 is wrong.
+
+Q 81 | ops | Air Navigation & ATC
+'A radar system in which a minute portion of a radio pulse transmitted from a site is reflected off an object and then received back at that site' is known as :
+(1) Search radar
+(2) Precision approach radar
+(3) Permit radar
+(4) Automated radar
+= 1
+~ The description is of a reflection (primary) radar: the site transmits a pulse and listens for the small part reflected back from the target, and of the options given this is the search (surveillance) radar used by ATC.
+
+Q 82 | ops | Air Navigation & ATC
+Consider the following statements regarding transfer of identification in air traffic control :
+1. Transfer of identification shall be effected by designation of the position indication by automated means, provided that only one position indication is thereby indicated and there is no possible doubt of correct identification.
+2. Transfer of identification from one controller to another should only be attempted when it is considered that the aircraft is within the accepting controller's surveillance coverage.
+Which of the above statements is/are correct ?
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 3
+~ ICAO PANS-ATM allows identity to be transferred by automated designation of the position indication when only one indication is shown and there is no doubt, and transfer should be attempted only if the aircraft is within the accepting controller's surveillance coverage, so both are correct.
+
+Q 83 | ops | Air Navigation & ATC
+What is the main objective of short-term conflict alerts in air traffic control ?
+(1) To assist the cabin crew
+(2) To assist the controller in preventing collision between aircraft
+(3) To assist the controller in detecting the frequency
+(4) To update traffic information
+= 2
+~ Short-term conflict alert is a ground safety net that predicts imminent loss of separation between tracked aircraft and alerts the controller in time to prevent a collision.
+
+Q 84 | ops | Air Navigation & ATC
+What is the universal coordinated time if Eastern Standard Time is 0435 ?
+(1) 1125
+(2) 0935
+(3) 0425
+(4) 0413
+= 2
+~ Eastern Standard Time is UTC minus 5 hours, so UTC = 0435 + 5 h = 0935.
+
+Q 85 | ops | Air Navigation & ATC
+The process of transferring control and communication of an aircraft from one controller to the next is known as :
+(1) Dropout
+(2) Receiving
+(3) Hand off
+(4) Surrendering
+= 3
+~ A hand-off is the transfer of radar identification, control responsibility and radio communication of an aircraft from one controller or sector to the next.
+
+Q 86 | ops | Air Navigation & ATC
+In which one of the following, the pilot approaches to land on the runway but does not actually make contact with the runway surface ?
+(1) Go around
+(2) Low approach
+(3) Touch and Go
+(4) Stop and Go
+= 2
+~ A low approach is an approach over the runway in which the pilot deliberately does not touch down; a touch-and-go and stop-and-go both involve landing, and a go-around is an aborted landing.
+
+Q 87 | ops | Aviation Law & Regulation
+A lower limit of a control area shall be established at a height above the ground or water of not less than :
+(1) 700 ft
+(2) 900 ft
+(3) 500 ft
+(4) 1100 ft
+= 1
+~ ICAO Annex 11 requires the lower limit of a control area to be at least 200 m (700 ft) above ground or water.
+
+Q 88 | ops | Air Navigation & ATC
+Which one of the following operational positions is not under the control of air route traffic control center ?
+(1) Flight data controller
+(2) Radar controller
+(3) Non-radar controller
+(4) Ground controller
+= 4
+~ An ARTCC (en-route centre) has flight data, radar and non-radar (manual) controller positions; ground control is a tower position that handles surface movement at an airport.
+
+Q 89 | ops | Air Navigation & ATC
+RAPCON indicates :
+(1) RADAR AIR PORT CONTROL
+(2) RADAR APPROACH CONTROL
+(3) RADAR APPROACH PRECISION CONTROL
+(4) RADAR AIRCRAFT PRECISION CONTROL
+= 2
+~ RAPCON stands for Radar Approach Control, a terminal radar facility (typically military-operated) that provides approach and departure control.
+
+Q 90 | ops | Air Navigation & ATC
+Which handbook is used by air traffic controllers when separating aircraft, or when offering any additional ATC services ?
+(1) Aeronautical Information Handbook
+(2) Pilots Handbook
+(3) Air Traffic Control Handbook
+(4) Airport Authority of India Handbook
+= 3
+~ Controllers apply the procedures and separation standards in the Air Traffic Control handbook (FAA Order 7110.65), which governs all services they provide; the AIM and pilot handbooks are for pilots.
+
+Q 91 | ops | Air Navigation & ATC
+In radar systems, attenuators are used to :
+(1) increase isolation between the oscillators and the changing load.
+(2) permit frequency agility and in-pulse frequency scanning.
+(3) interface the high-powered amplifiers (HPA) and the RF amplifier of the transmitter.
+(4) attenuate harmonics of the transmitted signal.
+= 1
+~ A fixed attenuator (pad) placed after an oscillator buffers it from a varying load, so load changes do not pull its frequency or power; this improves isolation between the oscillator and the load. Harmonic suppression is done by filters, not attenuators.
+
+Q 92 | ops | Air Navigation & ATC
+Over-The-Horizon radar operates between the range of :
+(1) 0.001 GHz and 0.01 GHz
+(2) 0.01 GHz and 0.1 GHz
+(3) 0.2 GHz and 40 GHz
+(4) 41 GHz and 80 GHz
+= 3
+~ The official key gives 0.2 GHz to 40 GHz. Note that OTH radars normally work in the HF band, about 3 to 30 MHz, so that ionospheric refraction carries the signal beyond the horizon; 0.2 to 40 GHz is closer to the span of ordinary microwave radars.
+
+Q 93 | ops | Air Navigation & ATC
+Radars, with a pulse repetition frequency (PRF) sufficiently high so that all velocities (Doppler shift) of interest are unambiguously measured, are called :
+(1) Low-PRF (LPRF)
+(2) High-PRF (HPRF)
+(3) Medium-PRF (MPRF)
+(4) Low-High-PRF (LHPRF)
+= 2
+~ High-PRF radars pulse so fast that the PRF exceeds the largest Doppler shift of interest, so velocity is measured without ambiguity, although range becomes ambiguous. Low-PRF radars are the opposite (unambiguous range, ambiguous Doppler) and medium-PRF radars are ambiguous in both.
+
+Q 94 | ops | Air Navigation & ATC
+Consider the following statements regarding pulse compression technique used in radar systems :
+1. It is used to maintain a requirement of high range resolution.
+2. It reduces the response width and increases the signal-to-noise ratio (S/N) of compressed response to individual reflection points of target.
+Which of the above statements is/are correct ?
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 1
+~ Pulse compression lets a long, high-energy coded pulse give the range resolution of a short pulse, so statement 1 is correct. The key treats statement 2 as incorrect.
+
+Q 95 | ops | Air Navigation & ATC
+If the receiving and the transmitting antennas are not the same but are located adjacent to each other, and the separation distance is far less than the distance between the receiver and the target, such an arrangement is called :
+(1) Monostatic
+(2) Quasi-monostatic
+(3) Bistatic
+(4) Quasi-bistatic
+= 2
+~ When separate transmit and receive antennas sit close together, so their separation is negligible compared with the target range, the geometry behaves like a monostatic radar. This is called quasi-monostatic. Bistatic radars have a separation that is comparable to the target range.
+
+Q 96 | ops | Air Navigation & ATC
+If the B and f are the available bandwidth for integration and target correlation frequency respectively, then the number of independent samples (n) in the frequency diversity case can be estimated using :
+(1) n = 1 + (B * f)
+(2) n = 1 + (B/f)
+(3) n = 1 + (2B/f)
+(4) n = 1 + (B/2f)
+= 2
+~ With frequency diversity, each step of the target correlation frequency f across the band gives a new decorrelated echo. The available bandwidth B therefore gives about B/f extra independent samples, so n = 1 + B/f.
+
+Q 97 | ops | Air Navigation & ATC
+For frequency diversity, what is the target correlation frequency (f) if the target radial length is 'l' and speed of light is 'c' ?
+(1) l = c/2f
+(2) l = 2cf
+(3) l = 1/2fc
+(4) l = 1/fc
+= 1
+~ The target correlation frequency is f = c/2l, where l is the target's radial extent; this is the frequency change that shifts the two-way phase across the target by one cycle. Rearranging gives l = c/2f.
+
+Q 98 | ops | Air Navigation & ATC
+Laser radars built for ground operations are used at about :
+(1) 10 km range
+(2) 50 km range
+(3) 80 km range
+(4) 100 km range
+= 1
+~ Ground-based laser radars (lidars) are limited by atmospheric attenuation and scattering at optical wavelengths. Their practical working range is therefore short, of the order of 10 km.
+
+Q 99 | ops | Air Navigation & ATC
+Consider the following statements regarding vertical monopole :
+1. It is the simplest form of vertical antennae; it is grounded at the lower end.
+2. This form of antenna is commonly used as receiving element for skywave radars.
+Which of the above statements is/are correct ?
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 3
+~ A vertical monopole is the simplest vertical antenna: a single element fed against ground at its lower end. Arrays of such monopoles are widely used as receive elements in HF skywave (OTH) radars, so both statements are correct.
+
+Q 100 | ops | Air Navigation & ATC
+Which one of the following is the sector of the field immediately surrounding the antenna ?
+(1) Radiating near-field region
+(2) Reactive near-field region
+(3) Fresnel region
+(4) Fraunhofer region
+= 2
+~ The region immediately around an antenna, where stored reactive energy dominates, is the reactive near-field. Moving outward come the radiating near-field (Fresnel) region and then the far-field (Fraunhofer) region.
+
+Q 101 | ops | Aviation Law & Regulation
+At commercial service airports, which one of the following is used for automated passenger screening to identify for weapons or metallic content ?
+(1) Potentiometer
+(2) Magnetometer
+(3) Megger
+(4) Metal detector
+= 2
+~ Walk-through magnetometers are used at airport security checkpoints to screen passengers automatically for weapons and other metal. A potentiometer is a variable resistor and a megger tests insulation resistance.
+
+Q 102 | ops | Aviation Law & Regulation
+Which one of the following is required to access any portion of airports by airport employees, air carrier employees, concessionaires, contractors, and Government employees such as air traffic controllers and airport security staff ?
+(1) HOLDER badge
+(2) PERSON'S badge
+(3) IDENTITY badge
+(4) SIDA badge
+= 4
+~ Anyone who works at the airport, including airline and concession staff, contractors and government staff such as controllers, must display a Security Identification Display Area (SIDA) badge to enter the restricted parts of the airport.
+
+Q 103 | ops | Aviation Law & Regulation
+One weakness in the security identification display area associated with door entry to security-sensitive areas, regardless of their employee access control measures, is the ability to allow unauthorized persons to enter through the door after an authorized person has opened the door. This situation is known as :
+(1) Piggybacking
+(2) Biometrics
+(3) Passcode
+(4) Face ID
+= 1
+~ Piggybacking (also called tailgating) is when an unauthorised person follows an authorised person through a controlled door after it has been opened. This defeats badge, passcode or biometric access controls.
+
+Q 104 | ops | Air Navigation & ATC
+The runway distance remaining signs have a black background with a white numeral inscription. The sign with the numerical 1 will be located at least :
+(1) 10000 feet from the runway end
+(2) 5000 feet from the runway end
+(3) 2500 feet from the runway end
+(4) 950 feet from the runway end
+= 4
+~ Each distance-remaining sign shows the remaining runway in thousands of feet, so the "1" sign marks about 1000 ft remaining. Siting tolerances allow it to be placed at least 950 ft from the runway end.
+
+Q 105 | ops | Air Navigation & ATC
+A radar system operating at 3000 MHz with PRF of 1200 will have a blind speed of :
+(1) 116 knots
+(2) 40 knots
+(3) 250 knots
+(4) 325 knots
+= 1
+~ First blind speed v = λ·PRF/2. At 3000 MHz, λ = 0.1 m, so v = 0.1 × 1200 / 2 = 60 m/s, and 60 × 1.944 ≈ 116 knots.
+
+Q 106 | ops | Aviation Law & Regulation
+Consider the following statements :
+IFR flight within controlled airspace shall immediately report any deviations from flight plan resulting in :
+1. minimum flight altitudes.
+2. requirement to comply with ATC instructions in controlled airspace.
+Which of the above statements is/are correct ?
+(1) 1 only
+(2) 2 only
+(3) Neither 1 nor 2
+(4) Both 1 and 2
+= 4
+~ Under the Rules of the Air, an IFR flight in controlled airspace must report at once any deviation from its flight plan or clearance that results from the need to stay above minimum flight altitudes or from the requirement to comply with ATC instructions. Both statements are correct.
+
+Q 107 | aer | Aerodynamics & Flight Mechanics
+'An aeroplane cruising technique resulting in a net increase in altitude as the aeroplane mass decreases', is known as :
+(1) Control Zone
+(2) Control Area
+(3) Cruise Climb
+(4) Cruising Level
+= 3
+~ ICAO defines cruise climb as an aeroplane cruising technique that results in a net increase in altitude as the aeroplane's mass decreases with fuel burn. Control zone, control area and cruising level are airspace and level terms.
+
+Q 108 | ops | Aviation Law & Regulation
+Consider the following statements :
+When two aircrafts are converging at approximately the same level, the aircraft that has the other on its right shall give way, except :
+1. Power driven heavier-than-air aircraft shall give way to airships, gliders and balloons.
+2. Gliders shall give way to balloons.
+Which of the above statements is/are correct ?
+(1) Both 1 and 2
+(2) Neither 1 nor 2
+(3) 2 only
+(4) 1 only
+= 1
+~ Under the ICAO Rules of the Air for converging aircraft, the less manoeuvrable aircraft has priority. Power-driven heavier-than-air aircraft give way to airships, gliders and balloons, and gliders give way to balloons, so both exceptions are correct.
+
+Q 109 | ops | Aviation Law & Regulation
+Arrival reports made by aircraft shall contain the following elements of information :
+1. Aircraft identification
+2. Passengers details
+3. Departure and arrival aerodrome
+Which of the above elements is/are correct ?
+(1) 1 and 2
+(2) 2 and 3
+(3) 1 and 3
+(4) 1 only
+= 3
+~ ICAO Annex 2 lists the contents of an arrival report as aircraft identification, departure aerodrome, destination aerodrome (if it was a diversion), arrival aerodrome and time of arrival. Passenger details are not included, so 1 and 3 are correct.
+
+Q 110 | ops | Aviation Law & Regulation
+Which one of the following data links is used for the purpose of managing the flight between the remotely piloted aircraft and the remote pilot station ?
+(1) Command and Control (C1) link
+(2) Command and Control (C2) link
+(3) Command and Control (C3) link
+(4) Command and Control (C4) link
+= 2
+~ ICAO's RPAS framework names the data link between the remote pilot station and the remotely piloted aircraft, used to manage the flight, the Command and Control (C2) link.
+
+Q 111 | ops | Air Navigation & ATC
+To improve the safety and efficiency of ground movement operations in low visibility, controllers take advantage of which of the following two radar-based systems employed at the busier airports ?
+(1) Local Area Augmentation System and Microwave Landing Systems
+(2) Airport Surface Detection Equipment and Airport Movement Area Safety Systems
+(3) Microwave Landing Systems and Instrument Landing Systems
+(4) Instrument Landing Systems and Airport Movement Area Safety Systems
+= 2
+~ ASDE is a surface-movement radar that shows aircraft and vehicles on runways and taxiways. AMASS uses ASDE data to warn controllers of possible runway incursions. Together they support surface operations in low visibility, whereas LAAS, MLS and ILS are approach and landing aids.
+
+Q 112 | ops | Air Navigation & ATC
+The ideal location for airport surface detection equipment is :
+(1) on the top of air traffic control tower
+(2) inside of air traffic control tower
+(3) fixed-standing tower with air traffic control tower
+(4) standing tower with air traffic control tower
+= 1
+~ The ASDE antenna is ideally mounted on top of the control tower cab. That high, central position gives a clear line of sight over the whole movement area with the fewest shadowed zones.
+
+Q 113 | aer | Aircraft Systems & Engines
+Consider the following statements regarding aircraft deicing :
+1. Type I fluid protects the aircraft from snowfall for approximately 15 minutes.
+2. Type II fluid is used primarily during periods of heavy snowfall.
+Which of the above statements is/are correct ?
+(1) Both 1 and 2
+(2) Neither 1 nor 2
+(3) 2 only
+(4) 1 only
+= 1
+~ Type I fluid is thin, heated and unthickened and is mainly a de-icer, with a short holdover time of roughly 15 minutes in snow. Type II fluid is thickened and anti-icing, clinging to the surfaces for longer protection, so it is used mainly during heavy or continuing snowfall. Both statements are correct.
+
+Q 114 | aer | Aerodynamics & Flight Mechanics
+What is the expression in coefficient form for an aircraft which is statically unstable ?
+(1) dCm/dα < 0
+(2) dα/dCm = 0
+(3) dCm/dα > 0
+(4) dα/dCm < 0
+= 3
+~ Longitudinal static stability needs a restoring (nose-down) pitching moment when the angle of attack increases, that is dCm/dα < 0. A positive slope, dCm/dα > 0, makes the aircraft statically unstable.
+
+Q 115 | aer | Aerodynamics & Flight Mechanics
+For a given wing-body combination, the aerodynamic centre lies 0.05 chord length ahead of the center of gravity. The moment coefficient about the aerodynamic center is -0.016. If the lift coefficient is 0.45, what is the moment coefficient about the center of gravity ?
+(1) 0.0048
+(2) 0.0012
+(3) 0.0065
+(4) 0.0098
+= 3
+~ Cm,cg = Cm,ac + CL(h - h_ac). With the CG 0.05c behind the AC, this gives -0.016 + 0.45 × 0.05 = -0.016 + 0.0225 = 0.0065.
+
+Q 116 | aer | Aerodynamics & Flight Mechanics
+Mention the basic controls on an airplane which are designed to change and control the moments about x, y and z axes.
+1. Ailerons
+2. Elevator
+3. Rudder
+Which of the above controls is/are correct ?
+(1) 1 only
+(2) 2 and 3 only
+(3) 1, 2 and 3
+(4) 1 and 3 only
+= 3
+~ All three are primary controls: ailerons control rolling moment (x-axis), the elevator controls pitching moment (y-axis) and the rudder controls yawing moment (z-axis).
+
+Q 117 | aer | Aircraft Systems & Engines
+Mention the major stresses to which all the aircrafts are subjected :
+1. Tension
+2. Compression
+3. Torsion
+4. Shear
+Which of the above stresses is/are correct ?
+(1) 1 only
+(2) 2, 3 and 4 only
+(3) 1 and 3 only
+(4) 1, 2, 3 and 4
+= 4
+~ Aircraft structures are subjected to five major stresses: tension, compression, torsion, shear and bending. All four listed are therefore correct.
+
+Q 118 | aer | Aircraft Systems & Engines
+Control of rate of change of cabin pressure is :
+(1) more important in ascent only
+(2) equally important in ascent and descent
+(3) more important in descent only
+(4) immaterial during ascent and descent
+= 3
+~ The key treats rate control as more critical in descent. As cabin pressure rises, air must flow back into the middle ear and sinuses through narrow passages, which is harder than venting on the way up, so a fast pressure increase causes ear pain and barotrauma.
+
+Q 119 | aer | Aerodynamics & Flight Mechanics
+A control surface is provided with aerodynamic balancing to :
+(1) decrease the drag when the control is deflected
+(2) assist the pilot in moving the control
+(3) increase stability
+(4) decrease stability
+= 2
+~ Aerodynamic balance, such as a horn balance, an inset hinge or a balance tab, puts part of the surface's aerodynamic load ahead of the hinge line. This reduces the hinge moment and so lightens the stick force the pilot needs to move the control.
+
+Q 120 | aer | Aircraft Systems & Engines
+Centralized fault display system operates in :
+(1) normal mode or reporting mode (in flight)
+(2) interactive mode (in flight)
+(3) menu mode (in flight)
+(4) sleep mode (in flight)
+= 1
+~ In flight the CFDS runs in normal (reporting) mode, recording and reporting failures automatically. Its interactive or menu mode, for maintenance tests and data retrieval through the MCDU, is used on the ground.

@@ -2487,6 +2487,32 @@ NEW['rpsc-ras-prelims-2026.html'] = dict(   # Anil, 23 Dec 2026 (RPSC RAS added)
     ])
 ASOF_PAGE['rpsc-ras-prelims-2026.html'] = '23 December 2026'
 
+NEW['dgca-ado-2025.html'] = dict(   # Anil, 24 Dec 2026 (UPSC DGCA Assistant Director of Operations added); facts from UPSC's archived paper and key on upsc.gov.in
+    exam='dgca-ado', board='UPSC', site='upsc.gov.in', crumb='DGCA ADO 2025', faq_asof='24 December 2026',
+    title='UPSC DGCA Assistant Director of Operations – Paper, Pattern & Answer Key | Learn with Anil',
+    desc="UPSC Recruitment Test for 51 posts of Assistant Director of Operations in the Directorate General of Civil Aviation (DGCA): the 23 March 2025 paper, UPSC's answer key and the test pattern.",
+    h1='UPSC DGCA Assistant Director of Operations: paper and key',
+    lede='UPSC held the Recruitment Test for 51 posts of Assistant Director of Operations in the Directorate General of Civil Aviation (DGCA) on 23 March 2025 and has published the question paper and answer key in its archives.',
+    pdf='https://www.upsc.gov.in/recruitment-tests/answer-keys/archives/', pdfname='UPSC archived answer keys for recruitment tests, upsc.gov.in',
+    sections=[('Test pattern', 'list', ['General Aptitude Test: 120 multiple-choice questions for 300 marks in 2 hours.', 'Mostly aviation: aerodynamics, aircraft, air navigation and air traffic control, meteorology and regulations.', "One-third of a question's marks is deducted for each wrong answer; UPSC's key dropped no question."])],
+    faqs=[('Where is the UPSC DGCA Assistant Director of Operations question paper?', "In UPSC's archived question papers for recruitment tests on upsc.gov.in."),
+          ('Where can I practise it?', "On Learn with Anil: the paper's questions with UPSC's official answers and an explanation for each.")])
+ASOF_PAGE['dgca-ado-2025.html'] = '24 December 2026'
+
+
+NEW['ib-dcio-tech-2025.html'] = dict(   # Anil, 24 Dec 2026 (UPSC IB DCIO (Technical) added); facts from UPSC's archived paper and key on upsc.gov.in
+    exam='ib-dcio-tech', board='UPSC', site='upsc.gov.in', crumb='IB DCIO Tech 2025', faq_asof='24 December 2026',
+    title='UPSC IB DCIO (Technical) – Paper, Pattern & Answer Key | Learn with Anil',
+    desc="UPSC Recruitment Test for 13 posts of Deputy Central Intelligence Officer (Technical) in the Intelligence Bureau, MHA: the 5 October 2025 paper, UPSC's answer key and the test pattern.",
+    h1='UPSC IB DCIO (Technical): paper and key',
+    lede='UPSC held the Recruitment Test for 13 posts of Deputy Central Intelligence Officer (Technical) in the Intelligence Bureau, MHA on 5 October 2025 and has published the question paper and answer key in its archives.',
+    pdf='https://www.upsc.gov.in/recruitment-tests/answer-keys/archives/', pdfname='UPSC archived answer keys for recruitment tests, upsc.gov.in',
+    sections=[('Test pattern', 'list', ['General Aptitude Test (GAT-DCIO): 100 multiple-choice questions for 300 marks in 2 hours.', 'Mostly computer science, networks, communication and electronics, with some reasoning and aptitude.', "One-third of a question's marks is deducted for each wrong answer; UPSC's key dropped no question."])],
+    faqs=[('Where is the UPSC IB DCIO (Technical) question paper?', "In UPSC's archived question papers for recruitment tests on upsc.gov.in."),
+          ('Where can I practise it?', "On Learn with Anil: the paper's questions with UPSC's official answers and an explanation for each.")])
+ASOF_PAGE['ib-dcio-tech-2025.html'] = '24 December 2026'
+
+
 NEW['upsc-drugs-inspector-2025.html'] = dict(   # Anil, 24 Dec 2026 (UPSC Drugs Inspector added); facts from UPSC's archived paper and key on upsc.gov.in
     exam='upsc-drugs-inspector', board='UPSC', site='upsc.gov.in', crumb='Drugs Inspector (MD) 2025', faq_asof='24 December 2026',
     title='UPSC Drugs Inspector (Medical Devices) 2025 – Paper, Pattern & Answer Key | Learn with Anil',
