@@ -1520,6 +1520,22 @@
    "live": "rajasthan-rssb/"
   },
   {
+   "id": "clat",
+   "cat": "net",
+   "b": "Consortium of NLUs",
+   "t": "CLAT",
+   "n": "Common Law Admission Test (UG)",
+   "live": "clat/"
+  },
+  {
+   "id": "jee-main",
+   "cat": "net",
+   "b": "NTA",
+   "t": "JEE Main",
+   "n": "Joint Entrance Examination (Main), B.E./B.Tech",
+   "live": "jee-main/"
+  },
+  {
    "id": "wbjee",
    "cat": "wb",
    "b": "WBJEEB",

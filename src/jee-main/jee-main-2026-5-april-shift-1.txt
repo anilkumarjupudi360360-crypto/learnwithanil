@@ -1,0 +1,622 @@
+# JEE (Main) 2026 Session 2, B.E./B.Tech (Paper 1), 5 April 2026, Shift 1: NTA's official English question paper from jeemain.nta.nic.in, with answers from NTA's final answer key on which the result was compiled. Mathematics 1–25, Physics 26–50, Chemistry 51–75 (questions 21–25, 46–50 and 71–75 of each subject are numerical-value).
+
+Q 1 | mat | Complex Numbers
+Let a, b ∈ ℂ. Let α, β be the roots of the equation x² + ax + b = 0. If β − α = √11 and β² − α² = 3i√11, then (β³ − α³)² is equal to:
+(1) 160
+(2) 176
+(3) 194
+(4) 187
+= 2
+~ β² − α² = (β − α)(β + α) gives β + α = 3i√11/√11 = 3i. (β − α)² = (β + α)² − 4αβ gives 11 = −9 − 4αβ, so αβ = −5. β³ − α³ = (β − α)(α² + αβ + β²) = (β − α)((α + β)² − αβ) = √11(−9 + 5) = −4√11. Squaring: (β³ − α³)² = 16 × 11 = 176.
+
+Q 2 | mat | Functions & Algebra
+Let the sum of the first n terms of an A.P. be 3n² + 5n. Then the sum of squares of the first 10 terms of the A.P. is:
+(1) 10220
+(2) 12860
+(3) 15220
+(4) 19780
+= 3
+~ aₙ = Sₙ − Sₙ₋₁ = 3(2n − 1) + 5 = 6n + 2. Sum of squares = ∑(6n + 2)² for n = 1 to 10 = 36∑n² + 24∑n + 4·10 = 36(385) + 24(55) + 40 = 13860 + 1320 + 40 = 15220.
+
+Q 3 | mat | Matrices & Determinants
+Let A be a 3 × 3 matrix such that Aᵀ[[1], [0], [1]] = [[5], [2], [2]], Aᵀ[[0], [0], [1]] = [[3], [1], [1]], A[[1], [0], [1]] = [[3], [4], [4]] and A[[0], [0], [1]] = [[1], [3], [1]]. If det(A) = 1, then det(adj(A² + A)) is equal to:
+(1) 16
+(2) 25
+(3) 49
+(4) 64
+= 4
+~ Aᵀe₃ is row 3 of A = (3, 1, 1); Aᵀ(e₁ + e₃) = row 1 + row 3 = (5, 2, 2), so row 1 = (2, 1, 1). Ae₃ is column 3 = (1, 3, 1); A(e₁ + e₃) = column 1 + column 3 = (3, 4, 4), so column 1 = (2, 1, 3). So A = [[2, 1, 1], [1, b, 3], [3, 1, 1]] with det A = 3 − b = 1, so b = 2. det(A + I) = |3 1 1; 1 3 3; 3 1 2| = 3(3) − 1(−7) + 1(−8) = 8, so det(A² + A) = det A · det(A + I) = 8. For 3 × 3, det(adj M) = (det M)² = 64.
+
+Q 4 | mat | Matrices & Determinants
+Consider the system of linear equations in x, y, z: x + 2y + tz = 0, 6x + y + 5tz = 0, 3x + t²y + f(t)z = 0, where f : ℝ → ℝ is a differentiable function. If this system has infinitely many solutions for all t ∈ ℝ, then f
+(1) is a constant function
+(2) is strictly increasing on ℝ
+(3) is strictly decreasing on ℝ
+(4) has two critical points
+= 2
+~ A homogeneous system has infinitely many solutions iff the coefficient determinant is zero. |1 2 t; 6 1 5t; 3 t² f| = (f − 5t³) − 2(6f − 15t) + t(6t² − 3) = −11f + t³ + 27t = 0. So f(t) = (t³ + 27t)/11 and f′(t) = (3t² + 27)/11 > 0 for all t: f is strictly increasing.
+
+Q 5 | mat | Functions & Algebra
+∑ (n = 1 to 10) 528/(n(n + 1)(n + 2)) is equal to:
+(1) 65
+(2) 130
+(3) 220
+(4) 440
+= 2
+~ 1/(n(n + 1)(n + 2)) = ½[1/(n(n + 1)) − 1/((n + 1)(n + 2))], which telescopes. Sum for n = 1 to 10 = ½[1/2 − 1/132] = ½ · 65/132 = 65/264. Multiply by 528: 528 × 65/264 = 130.
+
+Q 6 | mat | Trigonometry
+Let tan A, tan B, where A, B ∈ (−π/2, π/2), be the roots of the quadratic equation x² − 2x − 5 = 0. Then 20 sin²((A + B)/2) is equal to:
+(1) 10 + √10
+(2) 10 − 2√10
+(3) 10 − 3√10
+(4) 10 − √10
+= 3
+~ tan A + tan B = 2 and tan A tan B = −5, so tan(A + B) = 2/(1 + 5) = 1/3. The product is negative, so one angle is positive and one negative, and A + B ∈ (−π/2, π/2); with tan positive, A + B is acute and cos(A + B) = 3/√10. Then 20 sin²((A + B)/2) = 10(1 − cos(A + B)) = 10 − 30/√10 = 10 − 3√10.
+
+Q 7 | mat | Probability & Statistics
+A letter is known to have arrived by post either from KANPUR or from ANANTPUR. On the envelope just two consecutive letters AN are visible. The probability, that the letter came from ANANTPUR, is:
+(1) 7/10
+(2) 10/17
+(3) 12/19
+(4) 7/19
+= 2
+~ KANPUR has 5 pairs of consecutive letters (KA, AN, NP, PU, UR), one of them AN: P(AN | KANPUR) = 1/5. ANANTPUR has 7 pairs (AN, NA, AN, NT, TP, PU, UR), two of them AN: P(AN | ANANTPUR) = 2/7. With equal priors, Bayes gives (2/7)/(2/7 + 1/5) = (10/35)/(17/35) = 10/17.
+
+Q 8 | mat | Probability & Statistics
+The mean deviation about the mean for the data
+xᵢ: 5, 7, 9, 10, 12, 15
+fᵢ: 8, 6, 2, 2, 2, 6
+is equal to:
+(1) 40/13
+(2) 42/13
+(3) 44/13
+(4) 46/13
+= 3
+~ N = 26 and ∑fᵢxᵢ = 40 + 42 + 18 + 20 + 24 + 90 = 234, so the mean is 9. ∑fᵢ|xᵢ − 9| = 8(4) + 6(2) + 2(0) + 2(1) + 2(3) + 6(6) = 32 + 12 + 0 + 2 + 6 + 36 = 88. Mean deviation = 88/26 = 44/13.
+
+Q 9 | mat | Coordinate Geometry
+Let a focus of the ellipse E : x²/a² + y²/b² = 1 be S(4, 0) and its eccentricity be 4/5. If the point P(3, α) lies on E and O is the origin, then the area of ΔPOS is equal to:
+(1) 12/5
+(2) 14/5
+(3) 24/5
+(4) 48/5
+= 3
+~ ae = 4 with e = 4/5 gives a = 5, and b² = a² − a²e² = 25 − 16 = 9. P(3, α) on E: 9/25 + α²/9 = 1, so α² = 144/25 and |α| = 12/5. ΔPOS has base OS = 4 on the x-axis and height |α|, so area = ½ × 4 × 12/5 = 24/5.
+
+Q 10 | mat | Coordinate Geometry
+Let P be a moving point on the circle x² + y² − 6x − 8y + 21 = 0. Then, the maximum distance of P from the vertex of the parabola x² + 6x + y + 13 = 0 is equal to:
+(1) 8
+(2) 10
+(3) 12
+(4) 9
+= 3
+~ The circle has centre C(3, 4) and radius √(9 + 16 − 21) = 2. The parabola is (x + 3)² = −(y + 4), with vertex V(−3, −4). CV = √(6² + 8²) = 10, and V is outside the circle, so the farthest point of the circle from V is at distance CV + r = 10 + 2 = 12.
+
+Q 11 | mat | Coordinate Geometry
+In an equilateral triangle PQR, let the vertex P be at (3, 5) and the side QR be along the line x + y = 4. If the orthocentre of the triangle PQR is (α, β), then 9(α + β) is equal to:
+(1) 16
+(2) 27
+(3) 36
+(4) 48
+= 4
+~ In an equilateral triangle the orthocentre coincides with the centroid, which lies on the altitude from P, two-thirds of the way from P to its foot. The foot of the perpendicular from (3, 5) to x + y = 4 is (3, 5) − ((3 + 5 − 4)/2)(1, 1) = (1, 3). Centroid = (3, 5) + (2/3)(−2, −2) = (5/3, 11/3). So α + β = 16/3 and 9(α + β) = 48.
+
+Q 12 | mat | Trigonometry
+The sum of all the integral values of p such that the equation 3sin²x + 12cos x − 3 = p, x ∈ ℝ, has at least one solution, is:
+(1) −54
+(2) −60
+(3) −75
+(4) −84
+= 3
+~ With c = cos x ∈ [−1, 1]: 3(1 − c²) + 12c − 3 = −3c² + 12c = p. g(c) = −3c² + 12c has its vertex at c = 2, so it is increasing on [−1, 1], with range [g(−1), g(1)] = [−15, 9]. Integers −15 to 9 number 25, and their sum is 25(−15 + 9)/2 = −75.
+
+Q 13 | mat | Vector Algebra
+The square of the distance of the point P(5, 6, 7) from the line (x − 2)/2 = (y − 5)/3 = (z − 2)/4 is equal to:
+(1) 3
+(2) 5
+(3) 6
+(4) 8
+= 3
+~ A general point of the line is Q(2 + 2t, 5 + 3t, 2 + 4t), so PQ = (2t − 3, 3t − 1, 4t − 5). For the foot of the perpendicular, PQ·(2, 3, 4) = 29t − 29 = 0, so t = 1 and PQ = (−1, 2, −1). Square of the distance = 1 + 4 + 1 = 6.
+
+Q 14 | mat | Vector Algebra
+Let a⃗ = √7 î + ĵ − k̂ and b⃗ = ĵ + 2k̂. If r⃗ is a vector such that r⃗ × a⃗ + a⃗ × b⃗ = 0⃗ and r⃗ · a⃗ = 0, then |3r⃗|² is equal to:
+(1) 44
+(2) 54
+(3) 86
+(4) 132
+= 1
+~ r⃗ × a⃗ = b⃗ × a⃗, so (r⃗ − b⃗) × a⃗ = 0⃗ and r⃗ = b⃗ + λa⃗. Here a⃗·b⃗ = 1 − 2 = −1 and |a⃗|² = 7 + 1 + 1 = 9. r⃗·a⃗ = 0 gives −1 + 9λ = 0, so λ = 1/9. |r⃗|² = |b⃗|² + 2λ(a⃗·b⃗) + λ²|a⃗|² = 5 − 2/9 + 1/9 = 44/9. So |3r⃗|² = 9 × 44/9 = 44.
+
+Q 15 | mat | Vector Algebra
+The square of the distance of the point of intersection of the lines r⃗ = (î + ĵ − k̂) + λ(aî − ĵ), a ≠ 0 and r⃗ = (4î − k̂) + μ(2î + ak̂) from the origin is:
+(1) 5
+(2) 10
+(3) 17
+(4) 26
+= 3
+~ Points: (1 + aλ, 1 − λ, −1) and (4 + 2μ, 0, −1 + aμ). Equating z: aμ = 0, so μ = 0 since a ≠ 0. Equating y: λ = 1. Equating x: 1 + a = 4, so a = 3. The intersection is (4, 0, −1), and its squared distance from the origin is 16 + 0 + 1 = 17.
+
+Q 16 | mat | Calculus
+The area of the region R = {(x, y): xy ≤ 27, 1 ≤ y ≤ x²} is equal to:
+(1) 78logₑ3 − 52/3
+(2) 54logₑ3 − 52/3
+(3) 54logₑ3 − 26/3
+(4) 54logₑ3 + 26/3
+= 2
+~ Take the bounded part with x > 0. For a given y ≥ 1, x runs from √y (from y ≤ x²) to 27/y (from xy ≤ 27), which needs √y ≤ 27/y, i.e. y ≤ 9. Area = ∫₁⁹ (27/y − √y) dy = 27 ln 9 − (2/3)(27 − 1) = 54 logₑ3 − 52/3.
+
+Q 17 | mat | Calculus
+The product of all possible values of α, for which lim(x→0) [(1 − cos(αx)cos((α + 1)x)cos((α + 2)x))/sin²((α + 1)x)] = 2, is:
+(1) −2
+(2) 1
+(3) −1
+(4) 5/4
+= 3
+~ For small x, cos(kx) ≈ 1 − k²x²/2, so the numerator ≈ [α² + (α + 1)² + (α + 2)²]x²/2 and the denominator ≈ (α + 1)²x². The limit is (3α² + 6α + 5)/(2(α + 1)²) = 2, so 3α² + 6α + 5 = 4α² + 8α + 4, i.e. α² + 2α − 1 = 0. Both roots are real and neither equals −1, so the product of the values is −1.
+
+Q 18 | mat | Calculus
+The value of the integral ∫₀^∞ logₑ(x)/(x² + 4) dx is:
+(1) π logₑ(2)/2
+(2) π logₑ(2)/4
+(3) 1 + π logₑ(2)
+(4) 2 + π logₑ(2)
+= 2
+~ Put x = 2t: I = ∫₀^∞ (ln 2 + ln t)/(4t² + 4) · 2 dt = (1/2)[ln 2 ∫₀^∞ dt/(1 + t²) + ∫₀^∞ ln t/(1 + t²) dt]. The second integral is 0 (substituting t → 1/t changes its sign), and the first is π/2. So I = (1/2)(π/2) ln 2 = π logₑ(2)/4.
+
+Q 19 | mat | Calculus
+Let f : ℝ → ℝ be a differentiable function such that f((x + y)/3) = (f(x) + f(y))/3 for all x, y ∈ ℝ, and f′(0) = 3. Then the minimum value of the function g(x) = 3 + eˣf(x), is:
+(1) 3((e + 1)/e)
+(2) 3((e − 1)/e)
+(3) (3 − e)/e
+(4) 3e
+= 2
+~ x = y = 0 gives f(0) = 2f(0)/3, so f(0) = 0. Then y = 0 gives f(x/3) = f(x)/3, so f((x + y)/3) = f(x + y)/3 and the equation becomes f(x + y) = f(x) + f(y). A differentiable additive function is linear, so f(x) = f′(0)x = 3x. g(x) = 3 + 3xeˣ, g′(x) = 3eˣ(1 + x) = 0 at x = −1, where g changes from decreasing to increasing. Minimum = 3 − 3/e = 3(e − 1)/e.
+
+Q 20 | mat | Calculus
+The value of the integral ∫ from π/6 to π/3 of (4 − cosec²x)/cos⁴x dx is:
+(1) 11/√3
+(2) 16/√3
+(3) 32/(3√3)
+(4) 64/(3√3)
+= 3
+~ Put t = tan x, dt = sec²x dx. sec⁴x dx = (1 + t²)dt and cosec²x sec⁴x dx = (1 + t²)²/t² dt. So the integrand becomes 4(1 + t²) − (1 + t²)²/t² = 2 + 3t² − 1/t², with antiderivative 2t + t³ + 1/t. Limits t = 1/√3 to √3: (2√3 + 3√3 + 1/√3) − (2/√3 + 1/(3√3) + √3) = 16/√3 − 16/(3√3) = 32/(3√3).
+
+Q 21 | mat | Functions & Algebra
+(Numerical answer) Let A = {1, 2, 3, 4, 5, 6}. The number of one-one functions f : A → A such that f(1) ≥ 3, f(3) ≤ 4 and f(2) + f(3) = 5, is ________.
+= 72
+~ f(2) + f(3) = 5 with f(3) ≤ 4 allows (f(2), f(3)) = (1, 4), (4, 1), (2, 3), (3, 2). In each case f(1) must be ≥ 3 and differ from the two used values, which leaves exactly 3 choices ({3, 5, 6}, {3, 5, 6}, {4, 5, 6}, {4, 5, 6}). The remaining 3 elements go to the remaining 3 values in 3! = 6 ways. Total = 4 × 3 × 6 = 72.
+
+Q 22 | mat | Probability & Statistics
+(Numerical answer) Two players A and B play a series of games of badminton. The player, who wins 5 games first, wins the series. Assuming that no game ends in a draw, the number of ways, in which player A wins the series is ________.
+= 126
+~ If B wins k games (k = 0 to 4), A must win the last game, and the other 4 + k games contain A's other 4 wins in C(4 + k, 4) arrangements. Total = C(4,4) + C(5,4) + C(6,4) + C(7,4) + C(8,4) = 1 + 5 + 15 + 35 + 70 = 126.
+
+Q 23 | mat | Functions & Algebra
+(Numerical answer) If the sum of the coefficients of x⁷ and x¹⁴ in the expansion of (1/x³ − x⁴)ⁿ, x ≠ 0, is zero, then the value of n is ________.
+= 21
+~ General term: C(n, r)(−1)ʳ x^(7r − 3n). If x⁷ comes from r, then x¹⁴ comes from r + 1. The coefficients C(n, r)(−1)ʳ and C(n, r + 1)(−1)^(r+1) add to zero only when C(n, r) = C(n, r + 1), i.e. n = 2r + 1. Then 7r − 3(2r + 1) = 7 gives r = 10 and n = 21.
+
+Q 24 | mat | Trigonometry
+(Numerical answer) If π/4 + ∑ (p = 1 to 11) tan⁻¹(2^(p−1)/(1 + 2^(2p−1))) = α, then tan α is equal to ________.
+= 2048
+~ Write 2^(p−1)/(1 + 2^(2p−1)) = (2ᵖ − 2^(p−1))/(1 + 2ᵖ·2^(p−1)), so each term is tan⁻¹(2ᵖ) − tan⁻¹(2^(p−1)). The sum telescopes to tan⁻¹(2¹¹) − tan⁻¹(1) = tan⁻¹(2048) − π/4. Adding π/4 gives α = tan⁻¹(2048), so tan α = 2048.
+
+Q 26 | phy | Mechanics
+In a Vernier calipers, when both jaws touch each other, zero of the Vernier scale is shifted to the right of zero of the main scale and 7th Vernier division coincides with a main scale reading. If the value of 1 main scale division is 1 mm and there are 10 Vernier scale divisions, then the Vernier caliper has
+(1) 0.07 cm negative zero error
+(2) 0.7 cm negative zero error
+(3) 0.07 cm positive zero error
+(4) 0.7 cm positive zero error
+= 3
+~ Least count = 1 MSD/10 = 0.1 mm. Vernier zero to the right of main-scale zero means a positive zero error. Zero error = 7 × 0.1 mm = 0.7 mm = 0.07 cm, positive.
+
+Q 27 | phy | Electricity & Magnetism
+L, C and R represents physical quantities inductance, capacitance and resistance respectively. The dimensional formula M L² T⁻⁴ A⁻² corresponds to ________.
+(1) R/√(LC)
+(2) R/(LC)
+(3) C/√(LR)
+(4) (1/R)√(L/C)
+= 1
+~ √(LC) has dimensions of time (1/√(LC) is an angular frequency), and R = [M L² T⁻³ A⁻²]. So R/√(LC) = M L² T⁻³ A⁻² × T⁻¹ = M L² T⁻⁴ A⁻². (√(L/C) has the dimensions of resistance, so option (4) is dimensionless.)
+
+Q 28 | phy | Mechanics
+When one moves from a point 16 km below the earth's surface to a point 16 km above the earth's surface. The change in g is approximately α %. The value of α is ______. (Take radius of the earth = 6400 km.)
+(1) 0.12
+(2) 0.25
+(3) 0.50
+(4) 0.75
+= 2
+~ At depth d: g₁ = g(1 − d/R) = g(1 − 16/6400) = g(1 − 0.0025). At height h ≪ R: g₂ ≈ g(1 − 2h/R) = g(1 − 0.005). Change = g(0.005 − 0.0025) = 0.0025g, about 0.25% of g.
+
+Q 29 | phy | Mechanics
+Three masses m₁ = 4 kg, m₂ = 4 kg and m₃ = 6 kg are suspended from a fixed smooth frictionless pully as shown in the figure below. The value of T₁/T₂ is ______. (take g = 10 m/s²)
+! img/jm26-05apr-s1-q029.png
+(1) 5/3
+(2) 2/3
+(3) 3/5
+(4) 2/5
+= 1
+~ One side has m₁ = 4 kg and the other side has m₂ + m₃ = 10 kg, so a = (10 − 4)g/14 = 3g/7, with m₁ moving up. T₁ = m₁(g + a) = 4 × 10g/7 = 40g/7. For m₃ alone (moving down): T₂ = m₃(g − a) = 6 × 4g/7 = 24g/7. T₁/T₂ = 40/24 = 5/3.
+
+Q 30 | phy | Mechanics
+A wedge Y with mass of 10 kg and all frictionless surfaces and the inclined surface making 37° with horizontal. A block X with mass 2 kg is placed at the highest point of the wedge as shown in figure is at rest. At t = 0 wedge (Y) is pulled toward right with constant force (f) of 24 N. Taking the block X at rest at t = 0, the time taken by it to slide down 8.8 m on the slope, while Y is on the move, is ______ s. (take tan(37°) = 3/4 and g = 10 m/s²)
+! img/jm26-05apr-s1-q030.png
+(1) 2
+(2) 4
+(3) √2
+(4) 2√2
+= 1
+~ Intended method: the wedge's acceleration is taken as A = f/(M + m) = 24/12 = 2 m/s² to the right. In the wedge frame, the block feels a pseudo force mA to the left, which has a component A cos 37° up the slope (the slope falls to the right). Relative acceleration down the slope = g sin 37° − A cos 37° = 6 − 1.6 = 4.4 m/s². From 8.8 = ½(4.4)t², t² = 4 and t = 2 s. (A full treatment with the normal force coupling the two bodies gives A ≈ 1.34 m/s² and t ≈ 1.9 s; the keyed value is 2.)
+
+Q 31 | phy | Properties of Matter & Thermodynamics
+The Young's modulus of steel wire of radius r and length L is Y. If the radius r and length L of the wire are doubled then the value of Y
+(1) increases by two times
+(2) reduces by half
+(3) remains unchanged
+(4) becomes one fourth
+= 3
+~ Young's modulus is a property of the material (steel), not of the specimen's dimensions. Changing r and L changes how much the wire stretches under a given load, but not Y, so Y remains unchanged.
+
+Q 32 | phy | Properties of Matter & Thermodynamics
+Given below are two statements: one is labelled as Assertion A and the other is labelled as Reason R. Statement I: Change in internal energy of a system containing n mole of ideal gas can be written as ΔU = nC_v(T_f − T_i) = (nR/(γ − 1))(T_f − T_i), where γ = C_p/C_v, T_i = initial temperature, T_f = final temperature. Statement II: Relation between degree of freedom f and γ (= C_p/C_v) is (γ = 1 + 2/f). Choose the correct answer from the options given below
+(1) Both A and R are true and R is the correct explanation of A
+(2) Both A and R are true but R is NOT the correct explanation of A
+(3) A is true but R is false
+(4) A is false but R is true
+= 2
+~ For an ideal gas U depends only on T, so ΔU = nC_vΔT, and C_p − C_v = R gives C_v = R/(γ − 1): A is true. With f degrees of freedom, C_v = fR/2 and C_p = (f/2 + 1)R, so γ = 1 + 2/f: R is true. But A follows from Mayer's relation and does not depend on the degrees-of-freedom relation, so R does not explain A.
+
+Q 33 | phy | Properties of Matter & Thermodynamics
+Consider the following statements: A. Zeroth law of thermodynamics gives concept of temperature B. First law of thermodynamics gives concept of internal energy C. In isothermal expansion of ideal gas, ΔQ ≠ ΔW D. Product of intensive and extensive variables is extensive E. The ratio of any extensive variable to mass will be an extensive variable. Choose the correct combination of statements from the options given below:
+(1) C, D and E Only
+(2) A, B and C Only
+(3) A, B and D Only
+(4) B, C and D Only
+= 3
+~ A: the zeroth law (thermal equilibrium) defines temperature, true. B: the first law introduces internal energy as a state function, true. C: in an isothermal process ΔU = 0, so ΔQ = ΔW, false. D: intensive × extensive scales with system size, so it is extensive (e.g. PV), true. E: extensive/mass is a specific quantity, which is intensive, false. Correct: A, B and D.
+
+Q 34 | phy | Electricity & Magnetism
+Refer to the figure given below. The values of I₁, I₂ and I₃ are ______.
+! img/jm26-05apr-s1-q034.png
+(1) I₁ = 2.5 A, I₂ = 1.875 A, I₃ = 1.875 A
+(2) I₁ = 1.875 A, I₂ = 2.5 A, I₃ = 1.875 A
+(3) I₁ = 1.875 A, I₂ = 1.875 A, I₃ = 2.5 A
+(4) I₁ = 2.5 A, I₂ = 2.5 A, I₃ = 1.875 A
+= 1
+~ Take the bottom node B at 0 V; the 5 V cell fixes the top node T at 5 V. Let the left node be L and the middle node M. KCL at M: I₁ = (5 − V_M)/2 + (0 − V_M)/2. KCL at L: I₁ = (V_L − 5)/4 + V_L/4. In the 10 V branch, V_L = V_M + 10 − I₁(1). Solving gives I₁ = 2.5 A, V_M = 0 and V_L = 7.5 V. Then I₃ = 7.5/4 = 1.875 A. Current from L to T is 2.5/4 = 0.625 A and from T to M is 5/2 = 2.5 A, so I₂ = 2.5 − 0.625 = 1.875 A.
+
+Q 35 | phy | Modern Physics & Electronics
+An electron of mass m is moving in an electric field E⃗ = −2E₀î (E₀ = constant > 0), with an initial velocity V⃗ = v₀î (v₀ = constant > 0). If λ₀ = h/(4mv₀), its de Broglie wavelength at time t is ______. (e = charge of electron)
+(1) 4λ₀/[1 − (E₀e/2m)(t/v₀)]
+(2) 4λ₀/[1 + (E₀e/2m)(t/v₀)]
+(3) 4λ₀/[1 + (2E₀e/m)(t/v₀)]
+(4) 4λ₀/[1 − (2E₀e/m)(t/v₀)]
+= 3
+~ Force on the electron is F⃗ = (−e)E⃗ = 2eE₀î, along its velocity, so it speeds up with a = 2eE₀/m. v(t) = v₀ + 2eE₀t/m = v₀[1 + (2E₀e/m)(t/v₀)]. λ = h/(mv) = (h/(mv₀))/[1 + (2E₀e/m)(t/v₀)], and h/(mv₀) = 4λ₀, giving option (3).
+
+Q 36 | phy | Modern Physics & Electronics
+In the hydrogen atom, the electron makes a transition from the higher orbit (i) to a lower orbit (f). The ratio of the radius of the orbits in given by rᵢ : r_f = 16 : 4. The wavelength of photon emitted due to this transition is ______ nm. (Given Rydberg constant = 1.0973 × 10⁷ /m)
+(1) 121
+(2) 242
+(3) 486
+(4) 974
+= 3
+~ r ∝ n², so nᵢ² : n_f² = 16 : 4 gives nᵢ = 4, n_f = 2. 1/λ = R(1/2² − 1/4²) = 3R/16. λ = 16/(3 × 1.0973 × 10⁷) m ≈ 4.86 × 10⁻⁷ m = 486 nm.
+
+Q 37 | phy | Electricity & Magnetism
+A displacement current of 4.0 A can be set up in the space between two parallel plates of 6 μF capacitor. The rate of change of potential difference across the plates of the capacitor is nearly α × 10⁶ V/s. The value of α is ______.
+(1) 0.58
+(2) 0.67
+(3) 0.82
+(4) 0.75
+= 2
+~ The displacement current equals the conduction current charging the capacitor: I_d = C dV/dt. dV/dt = 4.0/(6 × 10⁻⁶) ≈ 0.67 × 10⁶ V/s, so α ≈ 0.67.
+
+Q 38 | phy | Electricity & Magnetism
+Refer to the figure given below, current between terminals A and B is ______ A.
+! img/jm26-05apr-s1-q038.png
+(1) 12.5
+(2) 1.25
+(3) 7.5
+(4) 5
+= 2
+~ Each of the top three branches has three 5 V cells aiding each other and three 3 Ω resistors: EMF 15 V, internal resistance 9 Ω. Three identical branches in parallel act as one source of 15 V with 9/3 = 3 Ω. The bottom branch between A and B is a 9 Ω load. Current = 15/(3 + 9) = 1.25 A.
+
+Q 39 | phy | Waves & Optics
+In Young's double slit experiment, the fringe width of the interference pattern produced on the screen is 2.4 μm. If the experiment is carried out in another medium having refractive index 1.2, the fringe width will be ____ μm.
+(1) 1.2
+(2) 2
+(3) 2.4
+(4) 2.88
+= 2
+~ Fringe width β = λD/d. In a medium of refractive index μ the wavelength becomes λ/μ, so β′ = β/μ = 2.4/1.2 = 2 μm.
+
+Q 40 | phy | Waves & Optics
+A ray of light passing through an equilateral prism is having velocity 2.12 × 10⁸ m/s in the prism material, then the minimum angle of deviation is ________ degrees.
+(1) 45
+(2) 30
+(3) 28
+(4) 58
+= 2
+~ μ = c/v = 3/2.12 ≈ 1.414 = √2. At minimum deviation μ = sin((A + δ)/2)/sin(A/2) with A = 60°. So sin((60° + δ)/2) = √2 × ½ = 1/√2, giving (60° + δ)/2 = 45° and δ = 30°.
+
+Q 41 | phy | Modern Physics & Electronics
+Light source having wavelength 331 nm is used to generate photo-electrons whose stopping potential is 0.2 V. The work function of the used metal in the experiment is α × 10⁻¹⁹ J. The value of α is _____. (h = 6.62 × 10⁻³⁴ J s, e = 1.6 × 10⁻¹⁹ C and c = 3 × 10⁸ m/s)
+(1) 3.68
+(2) 4.68
+(3) 5.68
+(4) 2.68
+= 3
+~ Photon energy = hc/λ = (6.62 × 10⁻³⁴ × 3 × 10⁸)/(331 × 10⁻⁹) = 6.0 × 10⁻¹⁹ J. Maximum KE = eV₀ = 1.6 × 10⁻¹⁹ × 0.2 = 0.32 × 10⁻¹⁹ J. Work function = 6.0 × 10⁻¹⁹ − 0.32 × 10⁻¹⁹ = 5.68 × 10⁻¹⁹ J.
+
+Q 42 | phy | Waves & Optics
+A compound microscope is designed with two symmetric biconvex lenses. The objective lens is cut vertically, creating two identical plano-convex lenses. One of them is used in place of original objective lens. To retain same magnification keeping the object distance unchanged, the tube length has to be
+(1) increased two times
+(2) increased 3/2 times
+(3) decreased two times
+(4) decreased 3/2 times
+= 1
+~ By the lens maker's formula, a symmetric biconvex lens has 1/f = 2(μ − 1)/R, and each plano-convex half has 1/f′ = (μ − 1)/R, so f′ = 2f₀. The microscope's magnification is about (L/f₀)(D/fₑ), proportional to L/f₀. Keeping it unchanged with the objective's focal length doubled needs the tube length L to be doubled.
+
+Q 43 | phy | Properties of Matter & Thermodynamics
+Two wires as shown in the figure below, made of steel and have breaking stress of 12 × 10⁸ N/m². Area of cross-section of upper wire is 0.008 cm² and of lower wire is 0.004 cm². The maximum mass that can be added to pan without breaking any wire is ______ kg. (take g = 10 m/s²)
+! img/jm26-05apr-s1-q043.png
+(1) 56
+(2) 38
+(3) 96
+(4) 5.6
+= 2
+~ Upper wire breaks at 12 × 10⁸ × 0.008 × 10⁻⁴ = 960 N, which supports 96 kg in total: 30 + 10 + m ≤ 96, so m ≤ 56 kg. Lower wire breaks at 12 × 10⁸ × 0.004 × 10⁻⁴ = 480 N, which supports 48 kg: 10 + m ≤ 48, so m ≤ 38 kg. The lower wire limits it, so the maximum is 38 kg.
+
+Q 44 | phy | Electricity & Magnetism
+An a.c. source of angular frequency ω is connected across a resistor R and a capacitor C in series. The current is observed as I. Now the frequency of the source is changed to ω/4, (keeping the voltage unchanged) the current is found to be I/3. The ratio of resistance to reactance at frequency ω is
+(1) √(6/7)
+(2) √(3/5)
+(3) √(7/8)
+(4) √(3/4)
+= 3
+~ At ω: Z₁² = R² + X². At ω/4 the capacitive reactance becomes 4X, so Z₂² = R² + 16X². The current falls to I/3, so Z₂ = 3Z₁: R² + 16X² = 9R² + 9X², i.e. 7X² = 8R². So R/X = √(7/8).
+
+Q 45 | phy | Modern Physics & Electronics
+For the given logic circuit, which of the following inputs combination will make both LED−1 and LED−2 to glow?
+! img/jm26-05apr-s1-q045.png
+(1) A = 0, B = 1, C = 1
+(2) A = 1, B = 0, C = 0
+(3) A = 1, B = 0, C = 1
+(4) A = 1, B = 1, C = 0
+= 3
+~ LED-1 shows the OR output A + B. The first AND gate gives (A + B)·C, and the second AND gate combines this with A, so LED-2 shows A·(A + B)·C = A·C. Both glow when A + B = 1 and A·C = 1, i.e. A = 1 and C = 1 (B can be anything). Among the options, only A = 1, B = 0, C = 1 works.
+
+Q 46 | phy | Properties of Matter & Thermodynamics
+(Numerical answer) A cube has side length 5 cm and modulus of rigidity 10⁵ N/m². The displacement produced by a force of 10 N in the upper face of cube is _____ mm.
+= 2
+~ Shear stress = F/A = 10/(0.05)² = 4000 N/m². Shear strain = stress/η = 4000/10⁵ = 0.04. Displacement of the top face = strain × L = 0.04 × 5 cm = 0.2 cm = 2 mm.
+
+Q 47 | phy | Mechanics
+(Numerical answer) From 18 m height above the ground a ball is dropped from rest. The height above the ground at which the magnitude of velocity equal to the magnitude of acceleration (in the same set of units) due to gravity is ____ m. (Take g = 10 m/s² and neglect the air resistance)
+= 13
+~ We need speed v = 10 m/s. From v² = 2gs, the distance fallen is s = 100/20 = 5 m. Height above the ground = 18 − 5 = 13 m.
+
+Q 48 | phy | Waves & Optics
+(Numerical answer) A transverse wave on a string is described by y = 3sin(36t + 0.018x + π/4), where x, y are in cm and t in seconds. The least distance between the two successive crests in the wave is ____ cm. (Nearest integer) (π = 3.14)
+= 349
+~ The distance between successive crests is the wavelength λ = 2π/k with k = 0.018 cm⁻¹. λ = 6.28/0.018 ≈ 348.9 cm, so 349 cm to the nearest integer.
+
+Q 49 | phy | Electricity & Magnetism
+(Numerical answer) The charged particle moving in a uniform magnetic field of (3î + 2ĵ) T has an acceleration (4î − (x/2)ĵ) m/s². The value of x is
+= 12
+~ The magnetic force q(v⃗ × B⃗) is always perpendicular to B⃗, so the acceleration is too: a⃗·B⃗ = 0. 4(3) + (−x/2)(2) = 12 − x = 0, so x = 12.
+
+Q 50 | phy | Electricity & Magnetism
+(Numerical answer) In the given circuit below inductance values of L₁, L₂ and L₃ are same. The magnetic energy stored in the entire circuit is (U_t) and that stored in the L₂ inductor is (U_l). U_t/U_l is _______. (Ignore the mutual inductance if any)
+! img/jm26-05apr-s1-q050.png
+= 6
+~ The current I through L₁ splits equally between the identical parallel inductors L₂ and L₃: I/2 each. U_t = ½LI² + 2 × ½L(I/2)² = ¾LI². U_l = ½L(I/2)² = LI²/8. Ratio = (3/4)/(1/8) = 6.
+
+Q 51 | che | Physical Chemistry
+How many grams of residue is obtained by heating 2.76 g of silver carbonate? (Given : Molar mass of C, O and Ag are 12, 16 and 108 g mol⁻¹ respectively)
+(1) 1.08 g
+(2) 2.16 g
+(3) 3.24 g
+(4) 4.32 g
+= 2
+~ On strong heating, Ag₂CO₃ → 2Ag + CO₂ + ½O₂ (the Ag₂O formed first also decomposes), leaving silver. M(Ag₂CO₃) = 216 + 12 + 48 = 276, so 2.76 g = 0.01 mol, which gives 0.02 mol Ag = 0.02 × 108 = 2.16 g.
+
+Q 52 | che | Physical Chemistry
+Arrange the following atomic orbitals of multi electron atoms in order of increasing energy. A. n = 3, l = 2, m = +1 B. n = 4, l = 0, m = 0 C. n = 6, l = 1, m = 0 D. n = 5, l = 1, m = +1 E. n = 2, l = 1, m = +1. Choose the correct answer from the options given below:
+(1) C < D < B < A < E
+(2) B < A < E < C < D
+(3) E < C < D < B < A
+(4) E < B < A < D < C
+= 4
+~ The orbitals are A = 3d, B = 4s, C = 6p, D = 5p, E = 2p. By the (n + l) rule: 2p (3) < 4s (4) < 3d (5) < 5p (6) < 6p (7). So E < B < A < D < C.
+
+Q 53 | che | Physical Chemistry
+Identify the correct statements from the following : A. Heisenberg uncertainty principle is applicable to electrons. B. The size of 2pₓ orbital is less than the size of 3pₓ orbital. C. The energy of 2s orbital of H atom is equal to the energy of 2s orbital of Li. D. The electronic configuration of Cr is [Ar] 3d⁵ 4s¹. Choose the correct answer from the options given below:
+(1) A, B and C Only
+(2) A, B and D Only
+(3) B, C and D Only
+(4) A, C and D Only
+= 2
+~ A: the uncertainty principle applies to all microscopic particles, including electrons, so true. B: orbital size grows with n, so 2p is smaller than 3p, true. C: Li has a larger effective nuclear charge, so its 2s is much lower in energy than hydrogen's 2s, false. D: Cr is [Ar]3d⁵4s¹ (half-filled stability), true. Correct: A, B and D.
+
+Q 54 | che | Physical Chemistry
+What is the mole fraction of water in 10% by weight (w/w) of aqueous urea solution? [Given: Molar mass of H, O, C and N are 1, 16, 12 and 14 g mol⁻¹ respectively.]
+(1) 0.825
+(2) 0.032
+(3) 0.867
+(4) 0.967
+= 4
+~ 100 g of solution has 10 g urea (M = 60), i.e. 0.1667 mol, and 90 g water (M = 18), i.e. 5 mol. Mole fraction of water = 5/(5 + 0.1667) ≈ 0.967.
+
+Q 55 | che | Physical Chemistry
+M₃A₂ is a sparingly soluble salt of molar mass y g mol⁻¹ and solubility x g L⁻¹. The ratio of the molar concentration of the anion (A³⁻) to the solubility product of the salt is
+(1) (1/54)·(y⁴/x⁴)
+(2) y⁵/(108x⁴)
+(3) 108·(x⁵/y⁵)
+(4) (1/108)·(y⁴/x⁴)
+= 1
+~ Molar solubility s = x/y mol L⁻¹. M₃A₂ ⇌ 3M²⁺ + 2A³⁻ gives [A³⁻] = 2s and Ksp = (3s)³(2s)² = 108s⁵. Ratio = 2s/(108s⁵) = 1/(54s⁴) = (1/54)(y⁴/x⁴).
+
+Q 56 | che | Physical Chemistry
+Arrange the following resultant mixtures in increasing order of their pH values A. 10 mL 0.2 M Ca(OH)₂ + 25 mL 0.1 M HCl B. 10 mL 0.01 M H₂SO₄ + 10 mL 0.01 M Ca(OH)₂ C. 10 mL 0.1 M H₂SO₄ + 10 mL 0.1 M KOH. Choose the correct answer from the options given below:
+(1) B < C < A
+(2) C < A < B
+(3) C < B < A
+(4) A < C < B
+= 3
+~ A: OH⁻ = 10 × 0.4 = 4 mmol and H⁺ = 2.5 mmol, so 1.5 mmol OH⁻ is left over: basic. B: H⁺ = 10 × 0.02 = 0.2 mmol and OH⁻ = 0.2 mmol, exactly neutralised: pH 7. C: H⁺ = 2 mmol and OH⁻ = 1 mmol, so 1 mmol H⁺ is left over: acidic. Increasing pH: C < B < A.
+
+Q 57 | che | Physical Chemistry
+First order gas phase reaction A → B + C. pᵢ = initial pressure of gas A, pₜ = total pressure of the reaction mixture at time t. Expression of rate constant (k) is
+(1) (1/t) ln(pᵢ/(2pᵢ − pₜ))
+(2) (1/t) ln(2pᵢ/(pᵢ − pₜ))
+(3) (1/t) ln(pᵢ/(3pᵢ − 2pₜ))
+(4) (1/t) ln(3pᵢ/(4pᵢ − pₜ))
+= 1
+~ If A's pressure falls by x, then B and C each have x, so pₜ = pᵢ + x. Partial pressure of A = pᵢ − x = 2pᵢ − pₜ. For first order, k = (1/t) ln(p_A,0/p_A) = (1/t) ln(pᵢ/(2pᵢ − pₜ)).
+
+Q 58 | che | Inorganic Chemistry
+Given below are two statements: Statement I: The correct order of electronegativity of fluorine, oxygen and nitrogen is F > O > N. Statement II: The oxidation state of oxygen in OF₂ is +2 and in Na₂O is −2. In the light of the above statements, choose the correct answer from the options given below
+(1) Both Statement I and Statement II are true
+(2) Both Statement I and Statement II are false
+(3) Statement I is true but Statement II is false
+(4) Statement I is false but Statement II is true
+= 1
+~ Pauling electronegativities are F 4.0 > O 3.5 > N 3.0, so I is true. In OF₂, fluorine is −1 each, so O is +2; in Na₂O, Na is +1, so O is −2. II is true too.
+
+Q 59 | che | Inorganic Chemistry
+Correct statements from the following are: A. Nitrogen in oxidation states from +1 to +4 disproportionates in acid medium. B. Nitrogen has the ability to form dπ − pπ multiple bonds with itself and other elements with small size and high electronegativity. C. N-N single bond is stronger than P-P single bond. D. Nitrogen has highest density in its group due to small size. E. The maximum covalency of nitrogen is four since it has only four valence orbitals for bonding. Choose the correct answer from the options given below:
+(1) B, C and D Only
+(2) C, D and E Only
+(3) A, C and E Only
+(4) A and E Only
+= 4
+~ A: nitrogen in the +1 to +4 states tends to disproportionate in acid solution, true. B: nitrogen forms pπ–pπ multiple bonds, not dπ–pπ (it has no d orbitals), false. C: the N–N single bond is weaker than P–P because of lone-pair repulsion across the short bond, false. D: nitrogen has the lowest density in group 15, false. E: with only 2s and 2p (four orbitals), the maximum covalency is 4, true. Correct: A and E.
+
+Q 60 | che | Inorganic Chemistry
+Which of the following is NOT a physical or chemical characteristics of interstitial compounds?
+(1) They have high melting points, higher than those of pure metals.
+(2) They are very soft and ionic in nature.
+(3) They retain metallic conductivity.
+(4) They are chemically inert and usually non-stoichiometric.
+= 2
+~ Interstitial compounds (small atoms like H, C, N trapped in metal lattices, e.g. TiC, Mn₄N) have higher melting points than the pure metals, are very hard, keep metallic conductivity, are chemically inert and are usually non-stoichiometric. They are not soft and not ionic, so statement (2) is the one that does not fit.
+
+Q 61 | che | Inorganic Chemistry
+The correct statements about metal carbonyls are A. The metal-carbon bonds in metal carbonyls possess both σ and π-character. B. Due to synergic bonding interactions between metal and CO ligand, the metal-carbon bond becomes weak. C. The metal-carbon σ bond is formed by the donation of lone pair of electrons on the carbonyl carbon into a vacant orbital of metal. D. The metal-carbon π bond is formed by the donation of electrons from filled d-orbital of metal into vacant π* orbital of CO. Choose the correct answer from the options given below:
+(1) A and B Only
+(2) A, C and D Only
+(3) B and C Only
+(4) A and D Only
+= 2
+~ The M–CO bond has σ donation from carbon's lone pair into a vacant metal orbital (C true) and π back-donation from filled metal d orbitals into CO's π* (D true), so it has both σ and π character (A true). This synergic bonding strengthens the M–C bond (while weakening C–O), so B is false. Correct: A, C and D.
+
+Q 62 | che | Inorganic Chemistry
+Given below are two statements: Statement I: Each electron in e_g orbitals destabilizes the orbitals by +0.6 Δ₀ and each electron in the t₂g orbitals stabilizes the orbitals by −0.4 Δ₀ in an octahedral field on the basis of crystal field theory. Statement II: All the d - orbitals of the transition metals have the same energy in their free atomic state but when a complex is formed the ligands destroy the degeneracy of these orbitals on the basis of crystal field theory. In the light of the above statements, choose the correct answer from the options given below
+(1) Both Statement I and Statement II are correct
+(2) Both Statement I and Statement II are incorrect
+(3) Statement I is correct but Statement II is incorrect
+(4) Statement I is incorrect but Statement II is correct
+= 1
+~ In an octahedral field the barycentre is preserved: the two e_g orbitals rise by 0.6Δ₀ and the three t₂g orbitals fall by 0.4Δ₀ (2 × 0.6 = 3 × 0.4), so I is correct. In the free ion the five d orbitals are degenerate, and the ligand field splits them, so II is correct.
+
+Q 63 | che | Organic Chemistry
+Given below are two statements: Statement I: On the basis of inductive effect, the order of stability of alkyl carbanions is CH₃⁻ > CH₃−CH₂⁻ > (CH₃)₂CH⁻ > (CH₃)₃C⁻. Statement II: Allyl and benzyl carbanions are more stabilised by inductive effect and not by resonance effect. In the light of the above statements, choose the correct answer from the options given below
+(1) Both Statement I and Statement II are correct
+(2) Both Statement I and Statement II are incorrect
+(3) Statement I is correct but Statement II is incorrect
+(4) Statement I is incorrect but Statement II is correct
+= 3
+~ Alkyl groups are electron-releasing (+I) and intensify the negative charge, so carbanion stability falls from methyl to tertiary, and I is correct. Allyl and benzyl carbanions are stabilised by delocalising the negative charge over the π system (resonance), not by the inductive effect, so II is incorrect.
+
+Q 64 | che | Organic Chemistry
+"P" is a hydrocarbon of molecular formula:- C₈H₁₄. On ozonolysis, "P" forms "Q". "Q" on treatment with alkali under reflux condition produces "R", which on treatment with I₂/NaOH gives a yellow precipitate. Acidification of the solution gives "S". The structure of "S" is given below:- The correct structure of "P" is
+! img/jm26-05apr-s1-q064.png
+(1) Option 1
+(2) Option 2
+(3) Option 3
+(4) Option 4
+= 4
+~ S is 2-methylcyclopent-1-ene-1-carboxylic acid. Since the iodoform reaction turns a –COCH₃ group into –COOH, R is 1-acetyl-2-methylcyclopentene. That is the intramolecular aldol condensation product of octane-2,7-dione (CH₃CO(CH₂)₄COCH₃), so Q is octane-2,7-dione. A diketone of this kind comes from ozonolysis of a ring C=C, so P is 1,2-dimethylcyclohexene (C₈H₁₄): option (4).
+
+Q 65 | che | Organic Chemistry
+For the following Friedel Craft's alkylation reaction, which of the statements are correct? Benzene + CH₃CH₂CH₂Cl (1-chloropropane) —AlCl₃ (anhydrous)→ Alkylbenzene. A. Major product is n-propyl benzene. B. iso-propyl carbocation intermediate is also generated. C. Multiple substitution is inevitable. D. Introducing electron-donating substituent on benzene will not produce any alkyl benzene. Choose the correct answer from the options given below:
+(1) A and D only
+(2) B and C only
+(3) A and C only
+(4) B and D only
+= 2
+~ The primary carbocation (or polarised complex) from 1-chloropropane rearranges by a 1,2-hydride shift to the more stable isopropyl carbocation, so B is true and the major product is isopropylbenzene (cumene), making A false. The alkyl group activates the ring, so polyalkylation always accompanies the reaction (C true). Electron-donating groups activate the ring and favour alkylation, so D is false. Correct: B and C.
+
+Q 66 | che | Organic Chemistry
+Benzyl isocyanide can be obtained from A. C₆H₅CH₂Br (benzyl bromide) + AgCN → B. C₆H₅CH₂NH₂ (benzylamine) + CHCl₃, aq NaOH → C. C₆H₅Br (bromobenzene) + AgCN → D. C₆H₅NH₂ (aniline) + CHCl₃, aq NaOH → E. C₆H₅CH₂CH₂Br (2-phenylethyl bromide) + KCN →. Choose the correct answer from the options given below:
+(1) A and B Only
+(2) A and C Only
+(3) B and D Only
+(4) D and E Only
+= 1
+~ A: AgCN is mainly covalent, so it attacks through nitrogen and benzyl bromide gives benzyl isocyanide C₆H₅CH₂NC. B: the carbylamine reaction turns benzylamine into C₆H₅CH₂NC. C: aryl halides do not undergo this substitution. D gives phenyl isocyanide. E with ionic KCN gives a nitrile, C₆H₅CH₂CH₂CN. So A and B.
+
+Q 67 | che | Organic Chemistry
+Consider compounds A, B and C with following structural formulae A = CH₃−CH₂−CH₂−CH₂−CH₂−OH, B = CH₂=CH−CH₂−CH₂−CH₃, C = HO−CH₂−CH₂−CH(OH)−CH₃. For the conversion of B from A, reagent (D) required is ________ and structural formula of product (E) obtained when C undergoes same reaction using excess reagent (D) is ________.
+(1) D: Conc. H₂SO₄; E: CH₂=CH−CH(OH)CH₃
+(2) D: PCC; E: HO−CH₂−CH₂−CH=CH₂
+(3) D: PCC; E: CH₂=CH−CH=CH₂
+(4) D: Conc. H₂SO₄ or H₃PO₄; E: CH₂=CH−CH=CH₂
+= 4
+~ Pentan-1-ol to pent-1-ene is acid-catalysed dehydration, using conc. H₂SO₄ or H₃PO₄ (PCC would oxidise the alcohol instead). With excess acid, both OH groups of butane-1,3-diol are eliminated, giving the conjugated diene CH₂=CH−CH=CH₂ (buta-1,3-diene).
+
+Q 68 | che | Organic Chemistry
+Identify the incorrect statements. A. C₆H₅CH₂CH₂NH₂ (2-phenylethanamine) is a stronger base than C₆H₅NH₂ (aniline). B. 4-methoxyaniline (p-CH₃O−C₆H₄−NH₂) can be synthesized by Gabriel phthalimide synthesis. C. C₆H₅CH₂CONH₂ —Br₂, NaOH→ primary aromatic amine. D. 4-nitroaniline (p-O₂N−C₆H₄−NH₂) —(i) NaNO₂, HCl, 0°C (ii) Δ→ product will dissolve in NaOH. Choose the correct answer from the options given below:
+(1) A and D Only
+(2) A and C Only
+(3) B and C Only
+(4) A and B Only
+= 3
+~ A: in 2-phenylethanamine the lone pair is not delocalised into the ring, so it is more basic than aniline, which is correct. B: Gabriel synthesis cannot make aryl amines, because aryl halides do not undergo SN2 with phthalimide anion, so B is incorrect. C: Hofmann bromamide degradation of phenylacetamide gives benzylamine C₆H₅CH₂NH₂, whose NH₂ is not on the ring, so it is not an aromatic amine, and C is incorrect. D: the diazonium salt hydrolyses on warming to 4-nitrophenol, which is acidic and dissolves in NaOH, so D is correct. Incorrect: B and C.
+
+Q 69 | che | Organic Chemistry
+Identify the correct statements. A. Glucose exists in two anomeric forms. B. Anomers of glucose differ in configuration at C−1 in cyclic hemiacetal structure. C. Melting point of α - anomer of glucose is greater than β - anomer. D. Specific rotation of α - anomer is +19° while for β - anomer is +112° E. α and β - anomers of glucose are prepared by crystallization of saturated glucose solution at 303 K and 371 K respectively. Choose the correct answer from the options given below:
+(1) A and B Only
+(2) B and C Only
+(3) A, B and D Only
+(4) A, B and E Only
+= 4
+~ Glucose has two anomers, α and β (A true), which differ only at C-1, the hemiacetal carbon (B true). α-D-glucose melts at about 419 K and β at about 423 K, so C is false. The specific rotations are α +112° and β +19°, the reverse of D, so D is false. α-glucose crystallises from a concentrated solution at 303 K and β-glucose from a hot saturated solution at 371 K (E true). Correct: A, B and E.
+
+Q 70 | che | Physical Chemistry
+Given below are two statements: Statement I: Sodium dichromate and potassium dichromate are classified as primary standards in titrimetric analysis. Statement II: Phenolphthalein is a weak base, therefore it dissociates in acidic medium. In the light of the above statements, choose the correct answer from the options given below
+(1) Both Statement I and Statement II are ture
+(2) Both Statement I and Statement II are false
+(3) Statement I is true but Statement II is false
+(4) Statement I is false but Statement II is true
+= 2
+~ Sodium dichromate is hygroscopic, so it cannot be a primary standard (only K₂Cr₂O₇ is one), which makes I false. Phenolphthalein is a weak acid (HIn), and it ionises to its pink form in basic medium, not acidic, so II is false.
+
+Q 71 | che | Inorganic Chemistry
+(Numerical answer) Consider the following species: BrF₅, XeF₅⁻, BF₄⁻, ICl₄⁻, XeF₄, SF₄, NH₄⁺, ClF₃, XeF₂, ICl₂⁻. Number of species having sp³d hybridized central atom is ________.
+= 4
+~ Count bond pairs + lone pairs on the central atom; sp³d needs 5. SF₄ (4 + 1), ClF₃ (3 + 2), XeF₂ (2 + 3) and ICl₂⁻ (2 + 3) have 5, so they are sp³d. BrF₅, ICl₄⁻ and XeF₄ have 6 (sp³d²), XeF₅⁻ has 7 (sp³d³), and BF₄⁻ and NH₄⁺ have 4 (sp³). Count = 4.
+
+Q 72 | che | Organic Chemistry
+(Numerical answer) In an estimation of sulphur by Carius method 0.2 g of the substance gave 0.6 g of BaSO₄. The percentage of sulphur in the substance is _______%. (Given molar mass in g mol⁻¹ S : 32, BaSO₄ : 231)
+= 41
+~ BaSO₄ contains 32/231 of its mass as sulphur, so S in the sample = 0.6 × 32/231 g. % S = (32 × 0.6 × 100)/(231 × 0.2) = 1920/46.2 ≈ 41.6, which the key gives as 41.
+
+Q 73 | che | Organic Chemistry
+(Numerical answer) One mole of phenol is treated with dilute HNO₃ at 298 K to give a mixture of products. The mixture is separated by steam distillation. The steam volatile compound (X) is separated. The increase in percentage of oxygen in (X) with respect to phenol is _______ × 10⁻¹ %. (Given molar mass in g mol⁻¹ H:1, C:12, N:14, O:16)
+= 175
+~ Dilute HNO₃ gives o- and p-nitrophenol. The ortho isomer is steam volatile because of intramolecular H-bonding, so X = o-nitrophenol C₆H₅NO₃ (M = 139). %O in X = 48/139 × 100 = 34.53%. %O in phenol C₆H₆O (M = 94) = 16/94 × 100 = 17.02%. Increase = 17.51% ≈ 175 × 10⁻¹ %.
+
+Q 74 | che | Physical Chemistry
+(Numerical answer) The values of pressure equilibrium constant recorded at different temperatures for the following equilibrium reaction have been given below A(g) ⇌ B(g) + C(g). 1/T (K⁻¹): 0.05, 0.06, 0.07; log₁₀Kp: 3.5, 2.5, 1.5. The magnitude of ΔH°/R calculated from the above data is _______. (Nearest integer)
+= 230
+~ van 't Hoff: log₁₀Kp = −ΔH°/(2.303R) × (1/T) + constant. The slope of log Kp against 1/T is (2.5 − 3.5)/(0.06 − 0.05) = −100. So ΔH°/(2.303R) = 100 and |ΔH°/R| = 230.3 ≈ 230.
+
+Q 75 | che | Physical Chemistry
+(Numerical answer) If the half life of a first order reaction is 6.93 minutes then the time required for completion of 99% of the reaction will be ________ minutes. (Given : log 2 = 0.3010)
+= 46
+~ k = 0.693/t½ = 0.693/6.93 = 0.1 min⁻¹. For 99% completion [A]₀/[A] = 100, so t = (2.303/k) log 100 = 2.303 × 2/0.1 = 46.06 ≈ 46 minutes.

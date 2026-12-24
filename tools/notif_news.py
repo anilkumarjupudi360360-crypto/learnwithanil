@@ -2487,6 +2487,50 @@ NEW['rpsc-ras-prelims-2026.html'] = dict(   # Anil, 23 Dec 2026 (RPSC RAS added)
     ])
 ASOF_PAGE['rpsc-ras-prelims-2026.html'] = '23 December 2026'
 
+NEW['clat-2026.html'] = dict(   # Anil, 24 Dec 2026 (CLAT added); facts from the Consortium's notices on consortiumofnlus.ac.in
+    exam='clat', board='Consortium of NLUs', site='consortiumofnlus.ac.in', crumb='CLAT 2026', faq_asof='24 December 2026',
+    title='CLAT 2026 – UG Paper, Pattern & Final Answer Key | Learn with Anil',
+    desc='CLAT 2026 UG: the 7 December 2025 paper, the Consortium\'s final answer key, the exam pattern and the Allahabad High Court order on one question.',
+    h1='CLAT 2026: UG paper and final key',
+    lede='The Consortium of National Law Universities held CLAT 2026 on 7 December 2025 and kept its provisional UG answer key as final on 16 December 2025.',
+    pdf='https://consortiumofnlus.ac.in/', pdfname='Consortium of NLUs official website, consortiumofnlus.ac.in',
+    sections=[
+      ('Exam pattern (UG)', 'list', [
+        '120 multiple-choice questions for 120 marks in 2 hours.',
+        'Sections: English Language, Current Affairs including General Knowledge, Legal Reasoning, Logical Reasoning, Quantitative Techniques.',
+        '1 mark for a right answer, minus 0.25 for a wrong one.']),
+      ('Answer key', 'list', [
+        'Final key (16 December 2025): no change to the UG provisional key; one question was withdrawn, so UG is evaluated out of 119 marks.',
+        'On 3 February 2026 the Allahabad High Court directed that two options be accepted for Q9 of Booklet C (and its equivalents); the Consortium said it would appeal.']),
+    ],
+    faqs=[
+      ('Where is the CLAT 2026 question paper?', 'On consortiumofnlus.ac.in, with the provisional answer key notification of 10 December 2025.'),
+      ('Where can I practise CLAT 2026 questions?', 'On Learn with Anil: CLAT 2026 UG questions with the Consortium\'s answers and an explanation for each.'),
+    ])
+ASOF_PAGE['clat-2026.html'] = '24 December 2026'
+
+
+NEW['jee-main-2026.html'] = dict(   # Anil, 24 Dec 2026 (JEE Main added); facts from NTA's papers and final key on jeemain.nta.nic.in
+    exam='jee-main', board='NTA', site='jeemain.nta.nic.in', crumb='JEE Main 2026', faq_asof='24 December 2026',
+    title='JEE Main 2026 – Session 2 Papers, Pattern & Final Answer Key | Learn with Anil',
+    desc='JEE (Main) 2026 Session 2 B.E./B.Tech: shift-wise question papers (exam held 2 to 8 April 2026), NTA\'s final answer key and the exam pattern, '
+         'with the papers to practise.',
+    h1='JEE Main 2026: Session 2 papers and final key',
+    lede='NTA published the JEE (Main) 2026 Session 2 B.E./B.Tech question papers shift by shift and the final answer key on which the result was compiled.',
+    pdf='https://jeemain.nta.nic.in/', pdfname='JEE (Main) official website, jeemain.nta.nic.in',
+    sections=[
+      ('Exam pattern (B.E./B.Tech)', 'list', [
+        '75 questions for 300 marks in 3 hours, on a computer.',
+        '25 questions each in Mathematics, Physics and Chemistry: 20 multiple-choice and 5 numerical-value.',
+        '4 marks for a correct answer, minus 1 for a wrong one.']),
+    ],
+    faqs=[
+      ('Where are the JEE Main 2026 question papers?', 'On jeemain.nta.nic.in, which lists the Session 2 B.Tech papers shift by shift.'),
+      ('Where can I practise JEE Main 2026 papers?', 'On Learn with Anil: Session 2 shift papers with NTA\'s final answers and a worked solution for every question.'),
+    ])
+ASOF_PAGE['jee-main-2026.html'] = '24 December 2026'
+
+
 NEW['wbjee-2026.html'] = dict(   # Anil, 24 Dec 2026 (WBJEE added); facts from WBJEEB's papers and final key
     exam='wbjee', board='WBJEEB', site='wbjeeb.nic.in', crumb='WBJEE 2026', faq_asof='24 December 2026',
     title='WBJEE 2026 – Exam Date, Pattern, Question Papers & Final Answer Key | Learn with Anil',
