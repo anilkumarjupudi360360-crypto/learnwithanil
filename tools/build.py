@@ -13072,7 +13072,7 @@ PASS_UNTIL = {'ts-police-si': ('2026-11-30', 'TS Police SI Prelims on 29 Novembe
 # mock-test packs on sale (Anil sets the price per exam)
 UKM_LIVE = 10   # UKPSC Lower PCS mocks released (Mocks 5-8 on 4 Dec 2026, Mocks 9-10 on 6 Dec 2026)
 EO_LIVE = 10   # APPSC EO Grade-III mocks released (each = Paper I + Paper II); Mocks 5-10 (new PYQ-based questions, 100-200-word explanations) on 20 Dec 2026
-LIVE_IBPS_MAINS = 0   # set to 2 once the Mains mock keys are in the Passes sheet
+LIVE_IBPS_MAINS = 2   # Mains Mocks 1-2 live on 24 Dec 2026 (key rows in the Passes sheet)
 MOCK_PACKS = {
   # Mission Khaki (SI): Prelims mocks mk-si-1..11 (released 27 Oct - 25 Nov 2026, Mock 1 free for registered students: Anil, 28 Oct 2026; FREE_MOCKS in
   # the payments script). Anil, 2 Dec 2026: "start TGPSC mains and add one exam", "i mean TGPSC SI mains" -> Mission Khaki Mains (his pick, over Ramappa
@@ -14078,7 +14078,7 @@ MOCK_PACKS = {
                                  'Every question and explanation is in Hindi and English. In the real exam a third of a mark is cut for each wrong answer, '
                                  'and since 2026 BPSC asks you to mark option E ("Not Attempted") for a question you skip: a question left fully blank '
                                  'also loses a third of a mark. Your score, accuracy and topic-wise analysis come after each mock.'],
-                          mocks=[dict(id=f'bk-bpmk-{i}', name=f'Mock {i}', qn=150, mins=120, live=(i <= 10),   # Mock 1 on 9 Dec 2026, Mocks 2-4 on 15 Dec 2026, Mock 5 on 23 Dec 2026, Mocks 6-10 on 24 Dec 2026 (Mock 11 once its key row is in the sheet)
+                          mocks=[dict(id=f'bk-bpmk-{i}', name=f'Mock {i}', qn=150, mins=120, live=(i <= 11),   # Mock 1 on 9 Dec 2026, Mocks 2-4 on 15 Dec 2026, Mock 5 on 23 Dec 2026, Mocks 6-11 on 24 Dec 2026
                                       parts=[('bih', 'Bihar GK', ['bih']), ('gs', 'General Studies', ['his', 'geo', 'pol', 'eco']),
                                              ('sci', 'Science & Computers', ['sci']), ('cur', 'Current Affairs', ['cur']), ('apt', 'Mental Ability', ['apt'])]) for i in range(1, 12)]),
   # Anil, 28 Nov 2026 (00:10 IST): "Karnataka GPSTR...add next 2 tests for it....TGPSC HMWSSB Manager..add 2 test." First mocks for both exams.

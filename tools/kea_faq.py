@@ -52,14 +52,14 @@ def _sections(total, npapers, nmocks, price):
        'ಡೌನ್‌ಲೋಡ್ ಮಾಡಬೇಕು. ಅಂಚೆ ಮೂಲಕ ಕಳುಹಿಸುವುದಿಲ್ಲ. ಕಳೆದ ಬಾರಿ 25 ಜನವರಿ 2026ರ ಎಸ್‌ಡಿಎ ಪರೀಕ್ಷೆಗೆ 20 ಜನವರಿಯಂದು, ಅಂದರೆ ಸುಮಾರು ಐದು ದಿನ ಮೊದಲು, '
        'ಪ್ರವೇಶ ಪತ್ರ ಬಿಡುಗಡೆಯಾಗಿತ್ತು. ಈ ಬಾರಿ ಜನವರಿ 2027ರ ಮೊದಲ ದಿನಗಳಲ್ಲಿ ನಿರೀಕ್ಷಿಸಿ. ಎರಡು ಪ್ರತಿ ಪ್ರಿಂಟ್ ತೆಗೆದಿಟ್ಟುಕೊಳ್ಳಿ.</p>'),
       ('What are the exact exam dates and timings? Can I write both FDA and SDA?',
-       '<ul><li><b>Kannada language test:</b> Friday 8 January 2027, 3 to 5 pm (only if you are not exempt).</li>'
+       '<ul><li><b>Kannada language test:</b> Saturday 2 January 2027, 3 to 5 pm (moved from 8 January by KEA's notice of 11 December; only if you are not exempt).</li>'
        '<li><b>FDA-level papers:</b> Saturday 9 January (Kalyana Karnataka) and Sunday 10 January 2027 (rest of Karnataka).</li>'
        '<li><b>SDA-level papers:</b> Saturday 16 January (Kalyana Karnataka) and Sunday 17 January 2027 (rest of Karnataka).</li>'
        '<li>Each day: Paper-1 from 10.30 am to 12.30 pm, Paper-2 from 2.30 to 4.30 pm.</li></ul>'
        '<p>The days are different, so you can write every exam you applied for. A graduate who applied for both FDA-level and SDA-level posts '
        'writes both. In the end one candidate gets only one post, through KEA\'s online counselling across all four notifications.</p>',
        'ಪರೀಕ್ಷೆಯ ನಿಖರ ದಿನಾಂಕ ಮತ್ತು ಸಮಯ ಯಾವುದು? ಎಫ್‌ಡಿಎ ಮತ್ತು ಎಸ್‌ಡಿಎ ಎರಡನ್ನೂ ಬರೆಯಬಹುದೇ?',
-       '<ul><li><b>ಕನ್ನಡ ಭಾಷಾ ಪರೀಕ್ಷೆ:</b> ಶುಕ್ರವಾರ 8 ಜನವರಿ 2027, ಮಧ್ಯಾಹ್ನ 3ರಿಂದ 5 (ವಿನಾಯಿತಿ ಇಲ್ಲದವರಿಗೆ ಮಾತ್ರ).</li>'
+       '<ul><li><b>ಕನ್ನಡ ಭಾಷಾ ಪರೀಕ್ಷೆ:</b> ಶನಿವಾರ 2 ಜನವರಿ 2027, ಮಧ್ಯಾಹ್ನ 3ರಿಂದ 5 (11 ಡಿಸೆಂಬರ್‌ನ KEA ಪ್ರಕಟಣೆಯಂತೆ 8 ಜನವರಿಯಿಂದ ಬದಲಾಗಿದೆ; ವಿನಾಯಿತಿ ಇಲ್ಲದವರಿಗೆ ಮಾತ್ರ).</li>'
        '<li><b>ಎಫ್‌ಡಿಎ ಮಟ್ಟದ ಪತ್ರಿಕೆಗಳು:</b> ಶನಿವಾರ 9 ಜನವರಿ (ಕಲ್ಯಾಣ ಕರ್ನಾಟಕ), ಭಾನುವಾರ 10 ಜನವರಿ 2027 (ಉಳಿಕೆ ಕರ್ನಾಟಕ).</li>'
        '<li><b>ಎಸ್‌ಡಿಎ ಮಟ್ಟದ ಪತ್ರಿಕೆಗಳು:</b> ಶನಿವಾರ 16 ಜನವರಿ (ಕಲ್ಯಾಣ ಕರ್ನಾಟಕ), ಭಾನುವಾರ 17 ಜನವರಿ 2027 (ಉಳಿಕೆ ಕರ್ನಾಟಕ).</li>'
        '<li>ಪ್ರತಿ ದಿನ: ಪತ್ರಿಕೆ-1 ಬೆಳಿಗ್ಗೆ 10.30ರಿಂದ 12.30, ಪತ್ರಿಕೆ-2 ಮಧ್ಯಾಹ್ನ 2.30ರಿಂದ 4.30.</li></ul>'

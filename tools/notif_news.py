@@ -1077,7 +1077,7 @@ NEW['kea-fda-sda-notification-2026.html'] = dict(   # Anil, 15 Nov 2026: Karnata
          'closed on 4 December 2026 after two extensions. '
          'Below: the key dates, the posts, who can apply, the exam pattern and the KEA FDA/SDA previous papers to practise.',
     kn='ಕರ್ನಾಟಕ ಪರೀಕ್ಷಾ ಪ್ರಾಧಿಕಾರ (ಕೆಇಎ): ವಿವಿಧ ಇಲಾಖೆಗಳ ಗ್ರೂಪ್-ಸಿ ಎಫ್‌ಡಿಎ, ಎಸ್‌ಡಿಎ ಮತ್ತು ಸಮಾನ ಹುದ್ದೆಗಳ ನೇಮಕಾತಿ 2026 — 5,544 ಹುದ್ದೆಗಳು (1.12.2026ರ 113 ಸೇರ್ಪಡೆ ಸೇರಿ); '
-       'ಆನ್‌ಲೈನ್ ಅರ್ಜಿಗೆ ಕೊನೆಯ ದಿನಾಂಕ 04.12.2026 (ವಿಸ್ತರಿತ); ಕನ್ನಡ ಭಾಷಾ ಪರೀಕ್ಷೆ 08.01.2027; ಸ್ಪರ್ಧಾತ್ಮಕ ಪರೀಕ್ಷೆ 09, 10, 16, 17 ಜನವರಿ 2027.',
+       'ಆನ್‌ಲೈನ್ ಅರ್ಜಿಗೆ ಕೊನೆಯ ದಿನಾಂಕ 04.12.2026 (ವಿಸ್ತರಿತ); ಕನ್ನಡ ಭಾಷಾ ಪರೀಕ್ಷೆ 02.01.2027 (08.01.2027ರಿಂದ ಬದಲಾಗಿದೆ); ಸ್ಪರ್ಧಾತ್ಮಕ ಪರೀಕ್ಷೆ 09, 10, 16, 17 ಜನವರಿ 2027.',
     pdf='https://cetonline.karnataka.gov.in/kea/gpcfdasdarpc2026', pdfname='KEA notifications ED/KEA/14 and 16/Recruitment/2026 (RPC), 29 October 2026, cetonline.karnataka.gov.in/kea',
     more_src=[('https://cetonline.karnataka.gov.in/kea/gpcfdasdakk2026', 'KEA notifications ED/KEA/15 and 17/Recruitment/2026 (Kalyana Karnataka), 29 October 2026'),
               ('https://cetonline.karnataka.gov.in/kearecruitment2026app/login', 'KEA online application (Group-C 2026)')],
@@ -1902,14 +1902,14 @@ NEW['uppsc-ro-aro-notification-2026.html'] = dict(   # Anil, 15 Nov 2026: UPPSC 
 ASOF_PAGE['uppsc-ro-aro-notification-2026.html'] = '16 November 2026'
 
 NEW['ukpsc-lower-pcs-notification-2026.html'] = dict(   # Anil, 15 Nov 2026: Uttarakhand Lower PCS (apply till 26 November); facts from UKPSC's own advertisement A-1/E-2/DR/LSS/2026-27 and notice of 6 Nov 2026, read on 16 Nov 2026
-    exam='ukpsc-lower-pcs', board='UKPSC', site='psc.uk.gov.in', crumb='UKPSC Lower PCS Notification 2026', faq_asof='16 November 2026',
-    title='UKPSC Lower PCS Notification 2026: 54 Posts, Apply by 26 November, Age, Fee, Exam Pattern & Previous Papers | Learn with Anil',
+    exam='ukpsc-lower-pcs', board='UKPSC', site='psc.uk.gov.in', crumb='UKPSC Lower PCS Notification 2026', faq_asof='24 December 2026',
+    title='UKPSC Lower PCS 2026: Prelims on 27 December, Admit Card Out, 54 Posts, Exam Pattern & Previous Papers | Learn with Anil',
     desc='Uttarakhand Combined State (Civil) Lower Subordinate Service Exam-2026 (UKPSC Lower PCS), Advt. A-1/E-2/DR/LSS/2026-27: 54 posts including Naib Tehsildar, '
-         'Excise Inspector and Marketing Inspector. Apply on psc.uk.gov.in from 6 to 26 November 2026. Age 21–42, fee, the 150-question prelims pattern and UKPSC '
+         'Excise Inspector and Marketing Inspector. Prelims on 27 December 2026 (11 am to 1 pm); admit cards out. Age 21–42, fee, the 150-question prelims pattern and UKPSC '
          'Lower PCS previous papers with answers in Hindi and English.',
-    h1='UKPSC Lower PCS notification 2026: 54 posts, apply by 26 November',
+    h1='UKPSC Lower PCS 2026: prelims on 27 December (11 am to 1 pm), 54 posts',
     lede='The Uttarakhand Public Service Commission (UKPSC), Haridwar, has advertised the Uttarakhand Combined State (Civil) Lower Subordinate Service Examination-2026 '
-         '(Advt. No. A-1/E-2/DR/LSS/2026-27, 6 November 2026) for 54 posts. Online applications are open on psc.uk.gov.in from 6 to 26 November 2026. Below: the key '
+         '(Advt. No. A-1/E-2/DR/LSS/2026-27, 6 November 2026) for 54 posts. Applications closed on 26 November 2026. The preliminary exam is on Sunday 27 December 2026 from 11 am to 1 pm, and admit cards are on psc.uk.gov.in since 19 December. Below: the key '
          'dates, the posts, who can apply, the exam pattern and the UKPSC Lower PCS previous papers to practise.',
     hi='उत्तराखण्ड लोक सेवा आयोग: उत्तराखण्ड सम्मिलित राज्य (सिविल) अवर अधीनस्थ सेवा परीक्षा-2026, विज्ञापन संख्या A-1/E-2/DR/LSS/2026-27 — कुल 54 पद; '
        'ऑनलाइन आवेदन 06 से 26 नवम्बर 2026 (रात्रि 11:59 बजे तक), संशोधन 03 से 12 दिसम्बर 2026; प्रारंभिक परीक्षा: सामान्य अध्ययन एवं सामान्य अभिरुचि परीक्षण, 150 प्रश्न, 2 घंटे।',
@@ -1920,7 +1920,8 @@ NEW['ukpsc-lower-pcs-notification-2026.html'] = dict(   # Anil, 15 Nov 2026: Utt
         ('Online applications', '6 to 26 November 2026 (11:59 pm) on psc.uk.gov.in'),
         ('Last date for the fee (net banking, card or UPI)', '26 November 2026 (11:59 pm)'),
         ('Corrections to the online form', '3 to 12 December 2026 (11:59 pm)'),
-        ('Prelims', 'UKPSC will announce the date'),
+        ('Admit card', 'On psc.uk.gov.in since 19 December 2026'),
+        ('Prelims', 'Sunday 27 December 2026, 11 am to 1 pm (one shift, offline)'),
       ]),
       ('Posts and vacancies (54)', 'table+', (['Post', 'Department', 'Posts'], [
         ('Naib Tehsildar', 'Revenue (Level 7)', '13'),
@@ -1950,7 +1951,8 @@ NEW['ukpsc-lower-pcs-notification-2026.html'] = dict(   # Anil, 15 Nov 2026: Utt
         'of Uttarakhand; no fee for orphans living in the state\'s children\'s homes.']),
     ],
     faqs=[
-      ('What is the last date to apply for UKPSC Lower PCS 2026?', '26 November 2026 (11:59 pm) on psc.uk.gov.in, which is also the last date for the fee; corrections are allowed from 3 to 12 December 2026.'),
+      ('What is the last date to apply for UKPSC Lower PCS 2026?', 'Applications closed on 26 November 2026 (11:59 pm), which was also the last date for the fee; corrections were allowed from 3 to 12 December 2026.'),
+      ('When is the UKPSC Lower PCS prelims 2026?', 'On Sunday 27 December 2026, from 11 am to 1 pm, in one offline shift. Admit cards have been on psc.uk.gov.in since 19 December 2026; the reporting time is on your admit card.'),
       ('How many posts are there in UKPSC Lower PCS 2026?', '54: Naib Tehsildar 13, Excise Inspector 4, Supply Inspector 2, Marketing Inspector 20, Labour Enforcement Officer 5, Tax Officer (Zila Panchayat) 5, Senior Cane Development Inspector 1 and Cane Development Inspector 4.'),
       ('What is the UKPSC Lower PCS prelims exam pattern?', 'One objective paper, General Studies & General Aptitude Test, of 150 questions for 150 marks in 2 hours, with a quarter of a question\'s marks cut for each wrong answer.'),
       ('What is the age limit for UKPSC Lower PCS 2026?', '21 to 42 years as on 1 July 2026, with 5 more years for SC, ST and OBC of Uttarakhand and 10 more for persons with disabilities.'),

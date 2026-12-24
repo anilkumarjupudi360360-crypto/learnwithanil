@@ -1,0 +1,5 @@
+{
+ "about": "TNPSC Group 4 (CCSE-IV), Notification 11/2026, exam 10 Jan 2027. Answer keys of other institutes for the marks checker (tools/tnpsc_g4_checker27.py; NOT registered). The Learn with Anil key is read from key-2027-booklet-a.json and need not be listed here. Add a key only after the institute has actually published it, copied exactly, with a source link. Each key: id, name, booklet, when (as published), src (link to the institute's key), ans = list of 200 strings in that booklet's question order: \"A\"-\"D\", two letters like \"AC\" when the key accepts either, \"\" when the key gives no answer. booklets: question order of each other booklet against booklet A (list of 200 booklet-A numbers), only if TNPSC booklets differ in order.",
+ "booklets": {},
+ "keys": []
+}

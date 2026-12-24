@@ -1,0 +1,32 @@
+{
+ "meta": {
+  "exam": "TNPSC Combined Civil Services Examination-IV (Group-IV Services)",
+  "notification": "11/2026 (6 October 2026)",
+  "date": "2027-01-10",
+  "time": "9.30 am to 12.30 pm",
+  "board": "TNPSC",
+  "questions": 200,
+  "marks": 300,
+  "mark_each": 1.5,
+  "negative": 0,
+  "part_a": [
+   1,
+   100
+  ],
+  "part_bc": [
+   101,
+   200
+  ],
+  "part_a_min": 60,
+  "total_min": 90,
+  "series": "A",
+  "series_label": "question booklet",
+  "code": "",
+  "prepared": "",
+  "source": "",
+  "source_time": "",
+  "note": "Learn with Anil provisional key, not the official key (not the official TNPSC key)",
+  "official_key_note": "TNPSC posts its own tentative key on tnpsc.gov.in, usually about nine days after the exam, with a week for objections; its final key may differ, drop a question or accept two answers."
+ },
+ "key": []
+}
