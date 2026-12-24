@@ -4491,12 +4491,13 @@ def mts_text():
 # Anil, 16 Nov 2026: "SSC CHSL: Tier-1 runs 30 Nov – 31 Dec ... carry on". Sources: candidates' response sheets of CHSL 2025 Tier-I at the answer-key stage
 # (13, 18 and 25 November via Prepp's CDN, 25 November Shift 2, 14, 15, 17, 19, 20, 21, 22, 26, 27, 28 and 29 November via PW's Drive; 15 Nov Shift 3, 19 and 21 Nov omit Q1, whose key mark is missing on PW's copy; 27 Nov S1 omits Part C (Q51-75), which on PW's copy is the Shift 2 sheet's), answer = the option SSC marked correct (green, or yellow where the candidate missed it).
 # The sheets print Parts B-D in English and Hindi (SSC's own Hindi); Part A English only. Work files (container only): /home/claude/chsl.
+# 2024: 8 July 2024 Shift 1 = SSC's question paper with SSC's key marked (green tick), via PW's Drive (PW's SSC CHSL previous-year page); English only, Hindi is our translation.
 CHSL_BLURB = ('Tier-I: English Language, General Intelligence, Quantitative Aptitude and General Awareness, 25 questions each: 100 questions, 200 marks, '
               '60 minutes, 0.5 mark cut for a wrong answer. In the 2026 cycle each section has its own 15-minute timer. Tier-I shortlists for Tier-II.')
-def _chsl(pid, day, shift, time_, file_, year=2025):
+def _chsl(pid, day, shift, time_, file_, year=2025, key="SSC's answer key as marked on the candidate's response sheet"):
     return dict(id=pid, file=file_, year=year, stage='Tier-I', short=f'CHSL {year} · {day} S{shift}',
                 title=f'SSC CHSL Tier-I {year}, {day} {year}, Shift {shift}', notif=f'Shift {shift} ({time_}) · SSC key', held=f'{day} {year}',
-                key="SSC's answer key as marked on the candidate's response sheet", fmt='mcq',
+                key=key, fmt='mcq',
                 slug=f'ssc-chsl-{year}-tier-1-{day.lower().replace(" ", "-")}-shift-{shift}-question-paper-with-answers',
                 alt='Tier 1', kwname=f'SSC CHSL {year} Tier 1 ({day} Shift {shift})', hi_paper=f'टियर-I ({day.replace("November", "नवंबर").replace("July", "जुलाई")}{"" if year == 2025 else f" {year}"}, पाली {shift})',
                 blurb=CHSL_BLURB, mins=60)
@@ -4520,6 +4521,7 @@ CHSL_PAPERS = [
   _chsl('n28s1', '28 November', 1, '10:00 AM', 'chsl-2025-28nov-shift1.txt'),
   _chsl('n29s1', '29 November', 1, '10:00 AM', 'chsl-2025-29nov-shift1.txt'),
   _chsl('j1s2', '1 July', 2, '11:45 AM', 'chsl-2024-1jul-shift2.txt', year=2024),
+  _chsl('jl8s1', '8 July', 1, '9:00 AM', 'chsl-2024-08jul-shift1.txt', year=2024, key="SSC's answer key as marked on SSC's question paper"),
 ]
 CHSL_SUBJECTS = [x for x in CGL_SUBJECTS if x[0] != 'comp']
 CHSL_SUBJ_HI = {k: v for k, v in CGL_SUBJ_HI.items() if k != 'comp'}
@@ -6887,7 +6889,8 @@ def exam_confs():
            papers_note=("Every paper is SSC's own question paper as candidates print it from SSC's portal (the response sheet), with the answer SSC marked as correct. "
                         "The sheets are from the answer-key stage, so SSC's final key may differ for a few questions; where SSC's key looks doubtful the explanation says so. "
                         "Each shift had a different paper. General Intelligence, Quantitative Aptitude and General Awareness are in English and Hindi as printed in SSC's "
-                        "paper; English Language is in English only. The 2024 papers are in English only.")),
+                        "paper; English Language is in English only. The 2024 papers are SSC's English papers; 8 July 2024 Shift 1 is SSC's question paper with SSC's key "
+                        "marked on it, and its Hindi text and Hindi explanations are Learn with Anil's translation.")),
       dict(id='tgprb-asi-fpb', dir='ts-police-asi-fpb', src='tgprb-asi-fpb', key='ts-asi', name='TS Police ASI (Fingerprint Bureau)', short='TS Police ASI FPB', seo='TS Police ASI FPB',
            slugp='ts-police-asi-fpb', papers=TGASI_PAPERS, subjects=TGASI_SUBJECTS, faq=FAQ_TGASI, board='TSLPRB', l2=L2_TE, pb='/ts-police-asi-fpb/',
            keyname="TSLPRB's final key", keyshort="TSLPRB's final key", bits=True,
@@ -10283,7 +10286,7 @@ def FAQ_CHSL(total, npapers):
        'Each is SSC\'s own question paper as candidates print it from SSC\'s portal, with the answer SSC marked as correct, and every question has a short explanation. '
        'Take a whole shift as a 60-minute mock test, or practise by subject and topic.'),
       ('Are the answers official?',
-       'Yes. Every answer is the one SSC marked as correct on the candidate\'s response sheet. The sheets come from the answer-key stage, so SSC\'s final key can '
+       'Yes. Every answer is the one SSC marked as correct on the candidate\'s response sheet (for 8 July 2024 Shift 1, on SSC\'s question paper). The sheets come from the answer-key stage, so SSC\'s final key can '
        'differ for a few questions; where SSC\'s key looks doubtful the explanation says so. The explanations are written by Learn with Anil.'),
       ('What is the SSC CHSL Tier-I exam pattern?',
        'Four sections of 25 questions each: English Language, General Intelligence, Quantitative Aptitude and General Awareness. 100 questions, 200 marks, '
@@ -10294,7 +10297,7 @@ def FAQ_CHSL(total, npapers):
        'Check your own date and city on SSC\'s admit card.'),
       ('Is the SSC CHSL question paper available in Hindi?',
        'Yes. Tap हिंदी at the top of the page: General Intelligence, Quantitative Aptitude and General Awareness show in Hindi as printed in SSC\'s paper, '
-       'with the explanation in Hindi. The English Language section is in English only.'),
+       'with the explanation in Hindi (the 2025 papers, and 8 July 2024 Shift 1 in Learn with Anil\'s translation). The English Language section is in English only.'),
       ('Is there an SSC CHSL mock test?',
        'Yes. Every shift paper here can be taken as a timed mock test with the real 60-minute limit, each section can be taken as a 15-minute sectional test, '
        'and you can make your own quiz from any subject or topic.'),
