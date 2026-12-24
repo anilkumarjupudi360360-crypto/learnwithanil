@@ -2818,7 +2818,7 @@ def FAQ_KEAM(total, npapers):
        'Commissioner for Entrance Examinations (CEE), Kerala and a worked solution.'),
       ('Are the answers official?',
        'Yes. Every answer is from CEE Kerala\'s final answer key, which prints each question with its correct option. Questions CEE cancelled are '
-       'left out. The worked solutions are written by Learn with Anil.'),
+       'left out, and so are a few questions of the two January 2025 shifts that cannot be read in NTA\'s damaged PDFs. The worked solutions are written by Learn with Anil.'),
       ('What is the KEAM Engineering exam pattern?',
        '150 multiple-choice questions with five options each, taken on a computer: Mathematics 75, Physics 45 and Chemistry 30.'),
       ('Can I take these papers as mock tests?',
@@ -3022,13 +3022,15 @@ def FAQ_WBJEE(total, npapers):
 # Work files: /home/claude/jeemain.
 JM_BLURB = ('JEE (Main) B.E./B.Tech paper: 75 questions for 300 marks in 3 hours on a computer, 25 each in Mathematics, Physics and Chemistry '
             '(20 multiple-choice and 5 numerical-value questions per subject), 4 marks for a correct answer and minus 1 for a wrong one.')
-def _jm(pid, day, sh, left, yr=2026):
+JM_DAMAGED = (' NTA\'s own PDF of this shift is damaged (several pages are blank or garbled), so questions whose English text or options cannot be '
+              'read are left out rather than rebuilt from elsewhere.')
+def _jm(pid, day, sh, left, yr=2026, stage='Session 2', note=''):
     sl = f'jee-main-{yr}-{day.lower().replace(" ", "-")}-shift-{sh}'
-    return dict(id=pid, file=f'{sl}.txt', year=yr, stage='Session 2', short=f'JEE Main {yr} · {day} · Shift {sh}', kwname=f'JEE Main {yr} {day} Shift {sh}',
-                title=f'JEE Main {yr} Question Paper with Answers & Solutions ({day} {yr}, Shift {sh}, Session 2)',
-                notif=f'JEE (Main) {yr} Session 2 · B.Tech · {day} · Shift {sh}', held=f'{day} {yr}, Shift {sh}',
+    return dict(id=pid, file=f'{sl}.txt', year=yr, stage=stage, short=f'JEE Main {yr} · {day} · Shift {sh}', kwname=f'JEE Main {yr} {day} Shift {sh}',
+                title=f'JEE Main {yr} Question Paper with Answers & Solutions ({day} {yr}, Shift {sh}, {stage})',
+                notif=f'JEE (Main) {yr} {stage} · B.Tech · {day} · Shift {sh}', held=f'{day} {yr}, Shift {sh}',
                 key="NTA's final answer key", fmt='mcq', slug=f'{sl}-question-paper-with-answers',
-                blurb=JM_BLURB + (f' Question(s) {", ".join(left)} were dropped or given marks to all by NTA and are left out here.' if left else ''), mins=180)
+                blurb=JM_BLURB + (f' Question(s) {", ".join(left)} were dropped or given marks to all by NTA and are left out here.' if left else '') + note, mins=180)
 JM_PAPERS = [
   _jm('jm26a', '2 April', 1, []),
   _jm('jm26b', '2 April', 2, []),
@@ -3047,17 +3049,19 @@ JM_PAPERS = [
   _jm('jm25g', '7 April', 1, [], 2025),
   _jm('jm25h', '7 April', 2, [], 2025),
   _jm('jm25i', '8 April', 2, [], 2025),
+  _jm('jm25j', '28 January', 1, [], 2025, 'Session 1', JM_DAMAGED),
+  _jm('jm25k', '23 January', 2, [], 2025, 'Session 1', JM_DAMAGED),
 ]
 
 
 def FAQ_JM(total, npapers):
     return [
       ('Where can I get JEE Main 2026 and 2025 question papers with answers?',
-       f'This page has {npapers} JEE (Main) Session 2 B.E./B.Tech shift papers of April 2026 and April 2025, {total} questions in Mathematics, '
+       f'This page has {npapers} JEE (Main) B.E./B.Tech shift papers (Session 2 of April 2026, and January and April 2025), {total} questions in Mathematics, '
        'Physics and Chemistry, each with NTA\'s final answer and a worked solution.'),
       ('Are the answers official?',
        'Yes. Every answer is from NTA\'s final answer key on which the result was compiled. Questions NTA dropped or gave marks to all are '
-       'left out. The worked solutions are written by Learn with Anil.'),
+       'left out, and so are a few questions of the two January 2025 shifts that cannot be read in NTA\'s damaged PDFs. The worked solutions are written by Learn with Anil.'),
       ('What is the JEE Main exam pattern?',
        '75 questions for 300 marks in 3 hours: 25 each in Mathematics, Physics and Chemistry, with 20 multiple-choice and 5 numerical-value '
        'questions per subject. A correct answer gets 4 marks and a wrong one loses 1.'),
@@ -8168,7 +8172,7 @@ def exam_confs():
                 'engineering colleges, and as the qualifier for JEE (Advanced).'),
            aka_short='JEE (Main), conducted by NTA',
            l2line='जेईई (मेन) 2026 सत्र 2 के शिफ्ट-वार प्रश्न पत्र, एनटीए की अंतिम उत्तर कुंजी और हल के साथ (अंग्रेज़ी में)।',
-           desc=lambda t: (f"JEE Main 2026 & 2025 question papers with answers: Session 2 B.Tech shifts of April 2026 and April 2025, {t:,} questions with NTA's "
+           desc=lambda t: (f"JEE Main 2026 & 2025 question papers with answers: B.Tech shifts of April 2026 and January & April 2025, {t:,} questions with NTA's "
                            f"final answer key and a worked solution for each; practice and timed tests."),
            eyebrow='NTA · JEE (Main) · 2026 Session 2',
            papers_note=("Each paper is NTA's official JEE (Main) 2026 Session 2 question paper for that shift, with every answer from NTA's final "
