@@ -62,6 +62,7 @@ EXAM_HOME_TITLES = {
     'osssc-lab-technician': 'OSSSC Lab Technician Previous Year Question Paper with Answers',
     'rajasthan-cet': 'Rajasthan CET Previous Year Question Papers with Answers',
     'rajasthan-rssb': 'Rajasthan Patwari, LDC, VDO & 4th Grade Previous Year Papers with Answers',
+    'upsc-drugs-inspector': 'UPSC Drugs Inspector Question Paper with Answers',
     'clat': 'CLAT Question Paper with Answers & Explanations',
     'jee-main': 'JEE Main Question Papers with Answers & Solutions',
     'wbjee': 'WBJEE Previous Year Question Papers with Answers',
