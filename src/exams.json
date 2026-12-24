@@ -1520,6 +1520,30 @@
    "live": "rajasthan-rssb/"
   },
   {
+   "id": "upsc-adco-investigator",
+   "cat": "upsc",
+   "b": "UPSC",
+   "t": "ADCO & Investigator",
+   "n": "UPSC ADCO (Technical) & Investigator Grade-I",
+   "live": "upsc-adco-investigator/"
+  },
+  {
+   "id": "dgca-air-safety-officer",
+   "cat": "upsc",
+   "b": "UPSC",
+   "t": "DGCA Air Safety Officer",
+   "n": "UPSC Air Safety Officer, DGCA",
+   "live": "dgca-air-safety-officer/"
+  },
+  {
+   "id": "esic-junior-engineer",
+   "cat": "upsc",
+   "b": "UPSC",
+   "t": "ESIC JE",
+   "n": "UPSC ESIC Junior Engineer (Civil, Electrical)",
+   "live": "esic-junior-engineer/"
+  },
+  {
    "id": "upsc-ayurveda-medical-officer",
    "cat": "upsc",
    "b": "UPSC",

@@ -1,0 +1,1171 @@
+# UPSC Recruitment Test for 58 posts of Junior Engineer (Civil), ESIC (Advt. 07/2023), held 8 October 2023 (FN): Civil Engineering, Series A, from UPSC's archived question paper, with UPSC's answer key (no question dropped; Q98 accepts (b) or (c)).
+
+Q 1 | cpm | Building Materials & Construction
+What is the apparent particle density of sand if the mass of sand (oven-dry) is 480 g, mass of the sand (SSD) is 490 g, mass of pycnometer full of water is 1400 g, mass of pycnometer plus sand and topped up with water is 1695 g?
+(1) 1570 kg/m³
+(2) 2594 kg/m³
+(3) 3570 kg/m³
+(4) 4594 kg/m³
+= 2
+~ Apparent particle density = oven-dry mass / (oven-dry mass + pycnometer full of water − pycnometer with sand and water) = 480/(480 + 1400 − 1695) = 480/185 ≈ 2.594 g/cm³, i.e. about 2594 kg/m³. The SSD mass is not needed for the apparent value.
+
+Q 2 | cpm | Building Materials & Construction
+Consider the following statements:
+Impact strength is increased by using
+1. aggregate with low Poisson's ratio.
+2. a smaller maximum size of the aggregate.
+3. aggregate with low modulus of elasticity.
+Which of the above statements are correct?
+(1) 1 and 3 only
+(2) 2 and 3 only
+(3) 1 and 2 only
+(4) 1, 2 and 3
+= 4
+~ The impact strength of concrete improves when the aggregate is smaller in maximum size and has a low modulus of elasticity and a low Poisson's ratio. Such aggregate lowers stress concentrations at the paste–aggregate interface, so all three statements are correct.
+
+Q 3 | cpm | Building Materials & Construction
+Consider the following statements regarding sulphate-resisting (Type V) cement:
+1. The heat developed by sulphate-resisting cement is not much higher than that of low-heat cement.
+2. The sulphate-resisting (Type V) cement contains low C3A content.
+3. To achieve sulphate-resistance, the C3A content in sulphate resisting cement is limited to 3.5% with a limit of SO3 content of 2.5%.
+Which of the above statements are correct?
+(1) 1 and 3 only
+(2) 2 and 3 only
+(3) 1 and 2 only
+(4) 1, 2 and 3
+= 4
+~ Sulphate-resisting cement has a low C3A content, limited to 3.5% with SO3 limited to 2.5%. Because C3A and C3S are the high-heat compounds, its heat of hydration is only a little higher than that of low-heat cement. All three statements are therefore correct.
+
+Q 4 | cpm | Building Materials & Construction
+Consider the following statements:
+Shrinkage is caused by loss of water by
+1. carbonation.
+2. evaporation.
+3. hydration of cement.
+Which of the above statements are correct?
+(1) 1 and 3 only
+(2) 2 and 3 only
+(3) 1 and 2 only
+(4) 1, 2 and 3
+= 4
+~ Concrete shrinks when water is lost through evaporation (drying and plastic shrinkage) and when water is used up internally by hydration (autogenous shrinkage). Carbonation of Ca(OH)2 also releases water and causes carbonation shrinkage, so all three are causes.
+
+Q 5 | cpm | Building Materials & Construction
+Soundness test of cement determines
+(1) ultimate strength
+(2) quality of free lime
+(3) initial setting time
+(4) humidity
+= 2
+~ Unsoundness is volume change after setting caused by excess free lime (and magnesia). The Le Chatelier and autoclave soundness tests measure this expansion, so they check the free lime.
+
+Q 6 | cpm | Building Materials & Construction
+High performance concrete can mean concrete having
+(1) a high durability as well as high strength
+(2) low water-cement ratio
+(3) low porosity
+(4) high dosages of superplasticizer
+= 1
+~ High performance concrete is defined by its performance: it combines high strength with high durability. A low w/c ratio, low porosity and superplasticizers are only the means used to get that performance.
+
+Q 7 | cpm | Building Materials & Construction
+The process of removing excess water from freshly placed concrete is called
+(1) Bleeding
+(2) Compaction
+(3) Segregation
+(4) Curing
+= 1
+~ Bleeding is the rise of excess mixing water to the surface of freshly placed concrete as the heavier solids settle, so the excess water separates out of the mass.
+
+Q 8 | cpm | Building Materials & Construction
+The process of keeping the concrete moist at an appropriate temperature after placing is called
+(1) Curing
+(2) Compaction
+(3) Segregation
+(4) Bleeding
+= 1
+~ Curing means keeping placed concrete at a suitable moisture and temperature so that cement hydration continues and the concrete gains its strength and durability.
+
+Q 9 | cpm | Building Materials & Construction
+Concrete gains its strength primarily due to the hydration of
+(1) Cement particles
+(2) Aggregate
+(3) Water
+(4) Admixer
+= 1
+~ Strength develops when cement particles react with water (hydration) to form C-S-H gel, which binds the aggregates together. The aggregates are largely inert fillers.
+
+Q 10 | cpm | Building Materials & Construction
+Which one of the following types of cement is used to reduce the heat of hydration in large concrete structures?
+(1) Low heat cement
+(2) Rapid hardening cement
+(3) Blast furnace slag cement
+(4) White cement
+= 1
+~ Low heat cement has less C3A and C3S, so it releases heat slowly. This limits the temperature rise and thermal cracking in mass concrete such as dams. Rapid hardening cement does the opposite.
+
+Q 11 | str | RCC & Steel Design
+What is the minimum recommended value of distribution Fe 415 steel that should be provided in IS code-456 for the design of simply supported slab?
+(1) 0.10%
+(2) 0.12%
+(3) 0.15%
+(4) 0.19%
+= 2
+~ IS 456 clause 26.5.2.1 sets the minimum reinforcement in slabs at 0.12% of the gross cross-sectional area for high-strength deformed bars such as Fe 415, and 0.15% for mild steel.
+
+Q 12 | str | RCC & Steel Design
+Consider the following statements regarding the design of reinforced concrete cantilever slab:
+1. Maximum value of (L/d) permitted is 7.
+2. Expression of moment and shear forces are different and for normal downward loading tension is at top.
+3. Anchorage length should be provided near the fixed end of the cantilever beam beyond the support so that steel develops required design stress of 0.87fy at the support.
+Which of the above statements are correct?
+(1) 1 and 3 only
+(2) 2 and 3 only
+(3) 1 and 2 only
+(4) 1, 2 and 3
+= 4
+~ IS 456 gives a basic span/effective depth ratio of 7 for cantilevers. A cantilever has hogging moment, so under downward load the tension is at the top and its moment and shear expressions differ from a simply supported member. The main bars must also be anchored beyond the fixed support by a development length so that they can reach 0.87fy at the support. All three statements are correct.
+
+Q 13 | str | RCC & Steel Design
+Consider the following statements regarding the necessity of doubly reinforced beam/sections:
+1. The depth of R.C. beam is to be restricted due to other architectural/constructional issues.
+2. To improve the ductility of beams in the earthquake regions.
+Which of the above statements is/are correct?
+(1) 1 only
+(2) 2 only
+(3) Neither 1 nor 2
+(4) Both 1 and 2
+= 4
+~ Doubly reinforced sections are used when the depth is restricted and the moment exceeds the singly reinforced limit. Compression steel also improves ductility, reduces long-term deflection and handles moment reversal under seismic loading. Both reasons are valid.
+
+Q 14 | str | RCC & Steel Design
+A column is considered as a long column if the ratio of its effective length to the least lateral dimension exceeds
+(1) 10
+(2) 15
+(3) 12
+(4) 20
+= 3
+~ As per IS 456 clause 25.1.2, a compression member is short when lex/D and ley/b are both less than 12. If the ratio exceeds 12, it is a long (slender) column.
+
+Q 15 | str | RCC & Steel Design
+As per IS 456 : 2000, the minimum grade of concrete for plain concrete in severe exposure conditions is
+(1) M15
+(2) M20
+(3) M25
+(4) M30
+= 2
+~ Table 5 of IS 456 specifies minimum grades for plain concrete of M15 for moderate exposure and M20 for severe exposure. Reinforced concrete under the same severe exposure needs M30.
+
+Q 16 | str | RCC & Steel Design
+Which one of the following options gives the partial safety factors for DL and WL for limit state of collapse when stability against overturning is critical?
+(1) 1.5 DL + 1.5 WL
+(2) 1.2 DL + 1.2 WL
+(3) 0.9 DL + 1.5 WL
+(4) 1.4 DL + 1.6 WL
+= 3
+~ When overturning stability governs, the dead load that resists overturning is taken favourably with a factor of 0.9. The destabilising wind load is factored by 1.5. This gives the combination 0.9DL + 1.5WL.
+
+Q 17 | str | RCC & Steel Design
+As per IS 875 (Part I), the unit weight (in kN/m³) of reinforced cement concrete material can be taken as
+(1) 22
+(2) 23
+(3) 24
+(4) 25
+= 4
+~ IS 875 (Part 1) gives a unit weight of 25 kN/m³ for reinforced cement concrete and 24 kN/m³ for plain cement concrete.
+
+Q 18 | str | RCC & Steel Design
+For vertical deflection limit of a structural member, the value of span to effective depth ratio for simply supported beam with a span up to 10 m is
+(1) 7
+(2) 14
+(3) 20
+(4) 26
+= 3
+~ IS 456 clause 23.2.1 gives basic span/effective depth ratios for spans up to 10 m: 7 for cantilevers, 20 for simply supported members and 26 for continuous members.
+
+Q 19 | str | Strength of Materials & Structural Analysis
+Which one of the following statements is correct under gravity loading?
+(1) In simply supported beams, the top fibres will be under tension near the midspan.
+(2) In continuous beams, near the support, the top fibres will be under compression.
+(3) In cantilevers, the top fibres will be under tension.
+(4) In simply supported beams, the bottom fibres will be under compression at midspan.
+= 3
+~ A cantilever under gravity load has a hogging moment, so the top fibres are in tension. A simply supported beam sags, with the top in compression and the bottom in tension at midspan. A continuous beam hogs over the supports, so its top fibres there are in tension. The other options are therefore wrong.
+
+Q 20 | str | RCC & Steel Design
+The phenomenon which prevents slippage between steel and concrete is known as
+(1) Cohesion
+(2) Bond
+(3) Gluing
+(4) Sticking
+= 2
+~ Bond is the grip between the reinforcing bar and the surrounding concrete, made up of adhesion, friction and the mechanical interlock of the ribs. It stops the bar slipping and transfers stress between the two materials.
+
+Q 21 | str | RCC & Steel Design
+A column of a building is subjected to a dead load of 48 kN and live load of 24 kN. What is the factored design load for limit state design of a steel structure?
+(1) 108 kN
+(2) 72 kN
+(3) 84 kN
+(4) 36 kN
+= 1
+~ For DL + LL at the limit state of strength, IS 800 uses a partial safety factor of 1.5 on both loads. The factored load is 1.5 × (48 + 24) = 1.5 × 72 = 108 kN.
+
+Q 22 | str | RCC & Steel Design
+The rivets subjected to residual tension of an unpredictable amount during the placement are expected in
+(1) Shop rivets
+(2) Field rivets
+(3) Cold rivets
+(4) Hot rivets
+= 4
+~ Hot rivets are driven red-hot and shorten as they cool. This clamps the plates together and leaves a residual tension in the shank whose size cannot be predicted reliably.
+
+Q 23 | str | RCC & Steel Design
+Type of steel beam preferred when the span ranges between 10 m and 100 m is
+(1) Rolled I-section
+(2) Castellated beam
+(3) Plate girder
+(4) Box girder
+= 3
+~ Rolled sections are economical only for short spans. For roughly 10–100 m spans with heavy loads, a plate girder built up from flange plates and a web plate is the usual choice, because its depth and plate sizes can be proportioned to the moment.
+
+Q 24 | str | RCC & Steel Design
+Load on bolted connection is not eccentric in
+(1) Lap joint only
+(2) Single cover butt joint only
+(3) Double cover butt joint only
+(4) Both lap joint and single cover butt joint
+= 3
+~ In a lap joint and a single-cover butt joint, the lines of force in the connected plates are offset, so the load is eccentric and causes bending. In a double-cover butt joint, the cover plates sit symmetrically on both sides, so the load is concentric.
+
+Q 25 | str | RCC & Steel Design
+For the same number of bolts used in the joints, which one of the following patterns will yield highest efficiency?
+(1) Chain
+(2) Diamond
+(3) Staggered
+(4) Staggered chain
+= 2
+~ In a diamond pattern there is only one bolt in the first (critical) row, so the plate loses only one hole at the most stressed section. This gives the largest net area there and the highest joint efficiency for the same number of bolts.
+
+Q 26 | str | RCC & Steel Design
+Which of the following is/are included in the serviceability limit states?
+1. Deformation and deflections
+2. Corrosion and durability
+3. Ponding of structures
+Select the correct answer using the code given below:
+(1) 1, 2 and 3
+(2) 1 and 2 only
+(3) 1 and 3 only
+(4) 1 only
+= 1
+~ IS 800 lists the serviceability limit states as deformations and deflections, vibration, fatigue, corrosion and durability, and fire. Ponding is a deflection-related serviceability concern for roofs, so all three items are covered.
+
+Q 27 | str | RCC & Steel Design
+Which one of the following is not a type of steel column base?
+(1) Slab base
+(2) Gusseted base
+(3) Pocket base
+(4) Shear base
+= 4
+~ Steel column bases include slab bases, gusseted bases and pocket bases (a column set into a concrete pocket). "Shear base" is not a recognised type of column base.
+
+Q 28 | cpm | Building Materials & Construction
+Beam members used to carry wall loads over wall openings for doors and windows are
+(1) Purlins
+(2) Lintels
+(3) Rafters
+(4) Joists
+= 2
+~ A lintel is a horizontal member placed over a door or window opening to carry the wall load above it. Purlins, rafters and joists are roof or floor members.
+
+Q 29 | str | RCC & Steel Design
+Indian Standard (IS) code used for the design of steel structures is
+(1) IS 456 : 2010
+(2) IS 1800 : 2009
+(3) IS 800 : 2007
+(4) IS 1369 : 2008
+= 3
+~ IS 800 : 2007 is the general code for construction in steel and is based on limit state design. IS 456 covers plain and reinforced concrete.
+
+Q 30 | str | RCC & Steel Design
+Consider the following statements regarding the design of steel structures:
+1. Built-up members are desirable during the occurrence of stress reversal.
+2. Built-up members are more rigid.
+Which of the above statements is/are correct?
+(1) 1 only
+(2) 2 only
+(3) Neither 1 nor 2
+(4) Both 1 and 2
+= 4
+~ Built-up sections can be proportioned to have a large moment of inertia and radius of gyration about both axes. This makes them stiffer and better at taking both tension and compression when the stress reverses, so both statements are correct.
+
+Q 31 | geo | Fluid Mechanics, Hydraulics & Hydrology
+One-dimensional method of flow analysis means
+(1) uniform flow
+(2) steady uniform flow
+(3) neglecting the variations in the transverse direction
+(4) neglecting the variations in the longitudinal direction
+= 3
+~ In one-dimensional analysis the flow properties are taken to vary only along the flow (longitudinal) direction and are averaged over the cross-section, so variations in the transverse direction are neglected.
+
+Q 32 | geo | Fluid Mechanics, Hydraulics & Hydrology
+What is the critical depth for a specific energy head of 1.5 m in a triangular channel with side slope m = 1.5?
+(1) 1.20 m
+(2) 1.50 m
+(3) 2.25 m
+(4) 3.25 m
+= 1
+~ For a triangular channel at critical flow the specific energy is E = 1.25 yc, so yc = 0.8E = 0.8 × 1.5 = 1.20 m (independent of the side slope).
+
+Q 33 | geo | Fluid Mechanics, Hydraulics & Hydrology
+For a hydraulically-efficient rectangular section, B/y0 is equal to
+(1) 1.0
+(2) 2.0
+(3) 0.5
+(4) 1/√3
+= 2
+~ The most efficient rectangular section has width equal to twice the depth (B = 2y0), giving hydraulic radius y0/2, so B/y0 = 2.
+
+Q 34 | geo | Fluid Mechanics, Hydraulics & Hydrology
+Which one of the following is the correct equation for calculating the momentum correction factor (β)?
+(1) β = (1/(V³A)) ∫ v³ dA
+(2) β = (1/(V²A)) ∫ v² dA
+(3) β = (1/(VA)) ∫ v dA
+(4) β = (1/(V⁴A)) ∫ v² dA
+= 2
+~ Momentum flux depends on v², so β is the ratio of the actual momentum flux ∫ρv²dA to that computed with the mean velocity ρV²A, i.e. β = (1/V²A)∫v²dA; the v³ form is the kinetic-energy factor α.
+
+Q 35 | geo | Fluid Mechanics, Hydraulics & Hydrology
+In gradually varied flow theory, which one of the following conditions is correct for S2 (steep slope) profile considering Y as the actual depth of the flow, Y0 is the normal depth and Yc is the critical depth?
+(1) Yc > Y > Y0
+(2) Yc > Y0 > Y
+(3) Y0 > Y > Yc
+(4) Y > Yc > Y0
+= 1
+~ On a steep slope the normal depth is below the critical depth, and the S2 profile lies in zone 2, between the two lines, so Yc > Y > Y0.
+
+Q 36 | geo | Fluid Mechanics, Hydraulics & Hydrology
+A hydraulic jump takes place in a rectangular channel with sequent depths of 0.25 m and 1.25 m at the beginning and end of the jump respectively. What is the energy loss?
+(1) 1.00 m
+(2) 1.25 m
+(3) 0.80 m
+(4) 1.60 m
+= 3
+~ Energy loss in a jump is EL = (y2 − y1)³/(4y1y2) = (1.0)³/(4 × 0.25 × 1.25) = 1/1.25 = 0.80 m.
+
+Q 37 | geo | Fluid Mechanics, Hydraulics & Hydrology
+Which of the following statements is/are not correct regarding the hydraulic jump?
+1. A hydraulic jump primarily serves as an energy dissipator.
+2. A hydraulic jump can be useful in desalinating the sea water.
+3. A hydraulic jump occurs when subcritical stream meets supercritical stream.
+Select the correct answer using the code given below:
+(1) 3 only
+(2) 2 only
+(3) 2 and 3 only
+(4) 1 and 3 only
+= 1
+~ A jump forms when a supercritical stream changes to subcritical (fast flow meeting slower, deeper flow), not the other way round, so statement 3 is wrong; energy dissipation and use for mixing/desalination of sea water are listed applications of the jump.
+
+Q 38 | geo | Fluid Mechanics, Hydraulics & Hydrology
+A rectangular open channel of 2.0 m depth and 4.0 m width is laid on a slope of 0.0004. What is the mean velocity of the flow? (Take Manning's roughness coefficient as 0.012)
+(1) 0.83 m/s
+(2) 1.66 m/s
+(3) 0.42 m/s
+(4) 3.32 m/s
+= 2
+~ A = 8 m², P = 4 + 2×2 = 8 m, so R = 1 m; V = (1/n)R^(2/3)S^(1/2) = (1/0.012) × 1 × 0.02 ≈ 1.66 m/s.
+
+Q 39 | geo | Fluid Mechanics, Hydraulics & Hydrology
+Which one of the following statements is correct regarding the critical flow condition?
+(1) The critical flow condition is independent of the channel geometry.
+(2) The critical flow condition is dependent on the bed slope.
+(3) The critical flow condition is not dependent on the discharge.
+(4) The critical flow condition is not influenced by the roughness of the channel.
+= 4
+~ Critical depth follows from Q²T/(gA³) = 1, which involves only discharge and section geometry, so it does not depend on channel roughness (or bed slope), unlike normal depth.
+
+Q 40 | geo | Fluid Mechanics, Hydraulics & Hydrology
+Which one of the following relations is correct regarding the uniform flow?
+(1) Bed slope + Water surface slope = Slope of total energy line
+(2) Slope of total energy line + Bed slope = Water surface slope
+(3) Bed slope − Water surface slope = Slope of total energy line
+(4) Bed slope = Water surface slope = Slope of total energy line
+= 4
+~ In uniform flow depth and velocity stay constant along the channel, so the bed, the water surface and the energy line are all parallel and have the same slope.
+
+Q 41 | cpm | Transportation & Environmental Engineering
+The liquid wastes originating from residential and industrial buildings are collectively called
+(1) Sanitary sewage
+(2) Domestic sewage
+(3) Combined sewage
+(4) Resistrial sewage
+= 1
+~ Sanitary sewage is the combined liquid waste from residences (domestic sewage) and from industries (industrial wastewater), excluding storm water.
+
+Q 42 | cpm | Transportation & Environmental Engineering
+Which one of the following is a colourless gas with threshold odour of 0.3 ppm?
+(1) Methane
+(2) Ozone
+(3) Sulphur dioxide
+(4) Carbon monoxide
+= 2
+~ As keyed, ozone is the gas described: an essentially colourless gas with a sharp odour detectable at very low concentrations, whereas methane and carbon monoxide are odourless.
+
+Q 43 | cpm | Transportation & Environmental Engineering
+The most prominent force, acting on the underground sewer pipes, would be
+(1) Tensile force
+(2) Shear force
+(3) Torque force
+(4) Compressive force
+= 4
+~ Buried sewers are loaded mainly by the weight of backfill and superimposed traffic loads, which put the pipe wall in compression (crushing), so sewer pipes are designed for crushing strength.
+
+Q 44 | cpm | Transportation & Environmental Engineering
+The leachate is a coloured liquid that comes out of
+(1) Septic tanks
+(2) Wetlands
+(3) Aerated lagoons
+(4) Sanitary landfills
+= 4
+~ Leachate is the dark, contaminated liquid formed when rain and moisture percolate through decomposing refuse in a sanitary landfill.
+
+Q 45 | cpm | Transportation & Environmental Engineering
+Sewer which transports the sewage to the point of treatment, is called
+(1) House sewer
+(2) Industrial sewer
+(3) Outfall sewer
+(4) Main sewer
+= 3
+~ The outfall sewer is the final sewer that receives the whole collected sewage and carries it to the treatment plant or point of disposal.
+
+Q 46 | cpm | Transportation & Environmental Engineering
+Consider the following statements regarding rapid industrialization:
+1. Humans adopted the path of industrialization to improve the living standards.
+2. The rapid industrialization consumes natural resources at a faster rate.
+Which of the above statements is/are correct?
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 3
+~ Industrialization was pursued to raise living standards, and its rapid pace draws on natural resources faster than they regenerate, so both statements are correct.
+
+Q 47 | geo | Fluid Mechanics, Hydraulics & Hydrology
+According to National Water Resources Report, the percentage of precipitation during monsoon with respect to total annual precipitation is
+(1) 75%
+(2) 50%
+(3) 95%
+(4) 29%
+= 1
+~ In India the bulk of annual rainfall falls during the south-west monsoon (June–September), about 75% of the total annual precipitation.
+
+Q 48 | cpm | Transportation & Environmental Engineering
+The BOD value of the wastewater coming from Butter and Ghee section of a dairy plant is
+(1) 800 mg/L
+(2) 2510 mg/L
+(3) 200 mg/L
+(4) 1250 mg/L
+= 4
+~ Butter and ghee sections discharge fat- and milk-solid-rich wash water, and the keyed typical BOD for this stream is about 1250 mg/L, far above ordinary domestic sewage (about 200 mg/L).
+
+Q 49 | cpm | Transportation & Environmental Engineering
+The alteration in environmental conditions due to man's action is called
+(1) Environmental change
+(2) Environmental effect
+(3) Environmental sustainability
+(4) Environmental reforestation
+= 2
+~ As keyed, a change in environmental conditions brought about by human action is termed an environmental effect (impact), as distinct from natural environmental change.
+
+Q 50 | cpm | Transportation & Environmental Engineering
+The water discharged from sinks, showers, bathrooms which is less polluted is called
+(1) Grey water
+(2) Blue water
+(3) Green water
+(4) Storm water
+= 1
+~ Grey water is the relatively lightly polluted wastewater from sinks, showers, baths and laundry, as opposed to black water from toilets.
+
+Q 51 | geo | Fluid Mechanics, Hydraulics & Hydrology
+By assuming the dam height is H in a gravity dam, the resultant force due to external water acts at a distance of
+(1) H/2 from the top of the dam
+(2) H from the top of the dam
+(3) H/3 from the top of the dam
+(4) 2H/3 from the top of the dam
+= 4
+~ Hydrostatic pressure on the upstream face is triangular (zero at top, γH at base), so its resultant γH²/2 acts at H/3 above the base, i.e. 2H/3 below the top.
+
+Q 52 | geo | Fluid Mechanics, Hydraulics & Hydrology
+With standard notations 'B' as base width, 'e' as eccentricity of the resultant force from the centre of the base and 'V' as vertical force, then vertical direct stress distribution at the base of a dam is
+(1) P(max/min) = (ΣV/B)[1 ± 6e/B]
+(2) P(max/min) = (ΣB/V)[1 ± 3e/V]
+(3) P(max/min) = (ΣV/B)[3e/B ± 1]
+(4) P(max/min) = (ΣB/V)[6e/V ± 1]
+= 1
+~ Combining direct stress ΣV/B with bending stress M/Z = ΣV·e/(B²/6) per unit length gives P = (ΣV/B)(1 ± 6e/B).
+
+Q 53 | geo | Fluid Mechanics, Hydraulics & Hydrology
+If wheat requires about 7.5 cm of water after every 28 days, and the base period for wheat is 140 days, what is the value of delta for wheat?
+(1) 37.5 cm
+(2) 27.5 cm
+(3) 17.5 cm
+(4) 10.5 cm
+= 1
+~ The number of waterings is 140/28 = 5, so total depth Δ = 5 × 7.5 = 37.5 cm.
+
+Q 54 | geo | Fluid Mechanics, Hydraulics & Hydrology
+The culturable command area of a water course is 1200 hectares. Intensities of sugarcane and wheat are 20% and 40% respectively. What is the area to be irrigated under wheat?
+(1) 1200 hectares
+(2) 240 hectares
+(3) 480 hectares
+(4) 720 hectares
+= 3
+~ Area under a crop = CCA × intensity of irrigation for that crop = 1200 × 0.40 = 480 ha.
+
+Q 55 | geo | Fluid Mechanics, Hydraulics & Hydrology
+The canal which is aligned along any natural watershed is called
+(1) Contour canal
+(2) Side-slope canal
+(3) Pipe canal
+(4) Ridge canal
+= 4
+~ A canal aligned along the watershed (ridge line) is a ridge or watershed canal; it can irrigate both sides by gravity and needs no cross-drainage works.
+
+Q 56 | geo | Fluid Mechanics, Hydraulics & Hydrology
+As per the Lacey's method, for an artificially constructed channel to behave as regime, which one of the following conditions is necessary?
+(1) Discharge is constant under the uniform flow.
+(2) Silt charge varies with time.
+(3) Discharge is not constant over time.
+(4) Flow should be non-uniform.
+= 1
+~ Lacey's regime requires flow at constant discharge, uniform flow, constant silt charge and grade, in incoherent alluvium of the same kind as that transported.
+
+Q 57 | geo | Fluid Mechanics, Hydraulics & Hydrology
+The relationship between the duty (D) in hectares/cumec, the water depth (Δ) in m, and base period (B) in days, is
+(1) D = 432B/Δ
+(2) D = 8.64B/Δ
+(3) D = 432Δ/B
+(4) D = 8.64Δ/B
+= 2
+~ One cumec for B days supplies 86400B m³, which covers D hectares (10⁴D m²) to depth Δ, so D = 86400B/(10⁴Δ) = 8.64B/Δ.
+
+Q 58 | geo | Fluid Mechanics, Hydraulics & Hydrology
+Which one of the following statements is correct regarding meandering in rivers?
+(1) Meandering decreases the length of river and increases its slope.
+(2) Meandering increases the length of river and decreases its slope.
+(3) Meandering increases the length of river and increases its slope.
+(4) Meandering decreases the length of river and decreases its slope.
+= 2
+~ Meanders lengthen the river course between two fixed points, so for the same fall the longitudinal slope becomes flatter.
+
+Q 59 | geo | Fluid Mechanics, Hydraulics & Hydrology
+Which one of the following is the method when the water is applied to the cropland without any preparation of land and without any levees to guide or restrict the flow of water on the field?
+(1) Controlled irrigation
+(2) Sprinkler irrigation
+(3) Uncontrolled irrigation
+(4) Subsurface irrigation
+= 3
+~ Uncontrolled (wild or free) flooding releases water onto unprepared land with no levees or borders to guide it, unlike controlled flooding methods.
+
+Q 60 | geo | Fluid Mechanics, Hydraulics & Hydrology
+Irrigation projects constructed prior to 1965 in India were designed to meet the irrigation demand of
+(1) functional crops
+(2) cash crops
+(3) hybrid crops
+(4) traditional crops
+= 4
+~ Before the Green Revolution of the mid-1960s introduced high-yielding varieties, Indian irrigation projects were planned for the water needs of traditional crops.
+
+Q 61 | cpm | Surveying
+Which one of the following is the degree of closeness of repeated measurements of the same quantity to each other?
+(1) Precision
+(2) Accuracy
+(3) Error
+(4) Standard deviation
+= 1
+~ Precision describes how closely repeated measurements of the same quantity agree with one another, whereas accuracy describes how close a measurement is to the true value.
+
+Q 62 | cpm | Surveying
+Consider the following statements regarding direct method using a tape:
+1. Tape measurements require certain corrections to be applied to the measured distance depending upon the conditions under which the measurements have been made.
+2. Due to manufacturing defects the absolute length of the tape may be different from its nominal length.
+Which of the above statements is/are correct?
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 3
+~ Taped distances need corrections for temperature, pull, sag, slope and so on depending on field conditions, and a tape's actual length can differ from its nominal length because of manufacturing defects, which calls for the standardisation correction; both statements are correct.
+
+Q 63 | cpm | Surveying
+Which one of the following is the correct rule used to check the reduced levels in the rise and fall method?
+(1) ΣB.S − ΣF.S = ΣRise − ΣFall = First RL − Last RL
+(2) ΣB.S − ΣF.S = ΣFall − ΣRise = Last RL − First RL
+(3) ΣF.S − ΣB.S = ΣRise − ΣFall = Last RL − First RL
+(4) ΣB.S − ΣF.S = ΣRise − ΣFall = Last RL − First RL
+= 4
+~ In the rise and fall method the arithmetic check is that the difference between the sums of back sights and fore sights equals the difference between total rises and total falls, and both equal the last RL minus the first RL.
+
+Q 64 | cpm | Surveying
+The whole circle bearing of a traverse line is 305°. What is the equivalent reduced bearing?
+(1) S 35° E
+(2) N 35° W
+(3) S 55° W
+(4) N 55° W
+= 4
+~ A WCB of 305° lies in the fourth (NW) quadrant, so the reduced bearing is N (360° − 305°) W = N 55° W.
+
+Q 65 | cpm | Surveying
+Which one of the following traverses originates at a point of known position and terminates at a point of unknown position?
+(1) Open traverse
+(2) Closed traverse
+(3) Closed-loop traverse
+(4) Open-loop traverse
+= 1
+~ An open traverse starts at a known point and ends at a point whose position is not known, so it gives no closing check, unlike closed traverses that end at a known point or return to the start.
+
+Q 66 | cpm | Surveying
+The chainage of the intersection point of two straights is 1060 m, and the angle of intersection is 120°. If radius of a circular curve to be set out is 570 m, what is the length of the curve?
+(1) 180 π
+(2) 190 π
+(3) 170 π
+(4) 150 π
+= 2
+~ The deflection angle is 180° − 120° = 60°, so the curve length is L = πRΔ/180 = π × 570 × 60/180 = 190π m; the chainage of the intersection point is not needed.
+
+Q 67 | cpm | Surveying
+The compass rule distributes the errors in latitude and departure for each traverse course in
+(1) the same proportion
+(2) double proportion
+(3) half proportion
+(4) one-fourth proportion
+= 1
+~ Bowditch's (compass) rule applies corrections to latitudes and departures in the same proportion, namely the ratio of each course length to the total perimeter of the traverse.
+
+Q 68 | cpm | Surveying
+Which one of the following is an example of geodetic surveying?
+(1) Property survey
+(2) Compass survey
+(3) National boundary survey
+(4) Lake survey
+= 3
+~ Geodetic surveys cover large areas where the earth's curvature must be taken into account; national boundary surveys are of this kind, while property, compass and lake surveys are usually small-area plane surveys.
+
+Q 69 | cpm | Estimating & Management
+Consider the following statements regarding end-areas rule:
+1. The prismoidal formula is more accurate than the end-areas rule.
+2. The end-areas rule is more frequently adopted because of the ease of its application.
+Which of the above statements is/are correct?
+(1) 1 only
+(2) 2 only
+(3) Neither 1 nor 2
+(4) Both 1 and 2
+= 4
+~ The prismoidal formula is more accurate for earthwork volumes, but the simpler end-areas (trapezoidal) rule is used more often in practice because it is easy to apply, so both statements are correct.
+
+Q 70 | cpm | Surveying
+The corrections for Sag, Slope and Alignment in a steel tape survey are respectively
+(1) +, − and +
+(2) +, + and −
+(3) −, − and −
+(4) −, − and +
+= 3
+~ Sag, slope and misalignment all make the measured length longer than the true horizontal distance, so all three corrections are negative.
+
+Q 71 | cpm | Transportation & Environmental Engineering
+Which one of the following is not a type of highway interchange?
+(1) Diamond interchange
+(2) Round-about interchange
+(3) Clover-leaf interchange
+(4) Trumpet interchange
+= 2
+~ Diamond, clover-leaf and trumpet are standard grade-separated interchange layouts; a roundabout is treated as an at-grade intersection control, so the key takes "round-about interchange" as the odd one out.
+
+Q 72 | cpm | Transportation & Environmental Engineering
+Consider the following statements regarding freeways:
+1. The capacity obtained from a freeway section is dependent on the curvature of the road.
+2. The capacity obtained from a freeway section is dependent on shoulder width and quality.
+Which of the above statements is/are correct?
+(1) Both 1 and 2
+(2) Neither 1 nor 2
+(3) 1 only
+(4) 2 only
+= 1
+~ Freeway capacity drops below its ideal value because of geometric conditions such as horizontal curvature and restricted or poor shoulders and lateral clearance, so both statements are correct.
+
+Q 73 | cpm | Transportation & Environmental Engineering
+Which type of sleeper for BG on Indian Railways is most commonly used?
+(1) Wooden sleepers
+(2) Cast iron sleepers
+(3) Concrete sleepers
+(4) Steel sleepers
+= 3
+~ Prestressed concrete (mono-block PSC) sleepers are now the standard and most widely used sleepers on Indian Railways broad gauge track.
+
+Q 74 | cpm | Transportation & Environmental Engineering
+What is the maximum gradient adopted by Indian Railways allowed in a plain terrain for broad gauge tracks?
+(1) 1 in 100
+(2) 1 in 150
+(3) 1 in 200
+(4) 1 in 250
+= 4
+~ The official key takes 1 in 250 as the gradient for broad gauge in plain terrain; textbooks usually give the ruling gradient in plains as about 1 in 150 to 1 in 250.
+
+Q 75 | cpm | Transportation & Environmental Engineering
+Multimedia information kiosks are provided in which one of the following categories of Railway stations?
+(1) A-category
+(2) B-category
+(3) C-category
+(4) D-category
+= 1
+~ Under the Indian Railways passenger amenity norms, higher-grade facilities such as multimedia information kiosks are provided at A-category stations, which are the busy, high-revenue stations.
+
+Q 76 | cpm | Transportation & Environmental Engineering
+Consider the following statements regarding the geometric design of roads:
+Proper designing of the layout of a road is important because
+1. it facilitates rough flow of traffic.
+2. it improves safety.
+Which of the above statements is/are correct?
+(1) Both 1 and 2
+(2) Neither 1 nor 2
+(3) 1 only
+(4) 2 only
+= 4
+~ Good geometric design aims at smooth (not rough) flow of traffic and at better safety, so only statement 2 is correct.
+
+Q 77 | cpm | Transportation & Environmental Engineering
+Width of carriageway of intermediate carriageway (except on important roads) recommended by IRC is
+(1) 7.5 m
+(2) 5.5 m
+(3) 7.0 m
+(4) 6.0 m
+= 2
+~ IRC specifies 3.75 m for a single lane, 7.0 m for two lanes and 5.5 m for an intermediate carriageway, which is used in place of a single lane except on important roads.
+
+Q 78 | cpm | Transportation & Environmental Engineering
+Consider the following statements regarding camber:
+1. The camber is the cross slope on highways to facilitate drainage of the pavement.
+2. The camber starts from the crown, the middle highest point, with slopes downwards towards both the edges.
+3. The camber depends on the smoothness of the pavement and the intensity of rainfall.
+Which of the above statements are correct?
+(1) 1 and 3 only
+(2) 2 and 3 only
+(3) 1 and 2 only
+(4) 1, 2 and 3
+= 4
+~ Camber is the transverse slope provided to drain surface water; it slopes down from the crown, the highest point at the centre, to both edges, and its value depends on the type (smoothness) of surface and the rainfall intensity, so all three statements are correct.
+
+Q 79 | cpm | Transportation & Environmental Engineering
+If V is the design speed (75% of design speed) in km/hr and 'R' is the radius of the curve, the superelevation 'e' is
+(1) e = V²/(125 R)
+(2) e = V²/(225 R)
+(3) e = V²/(325 R)
+(4) e = V²/(425 R)
+= 2
+~ IRC designs superelevation to counteract centrifugal force at 75% of the design speed with friction ignored: e = (0.75V)²/(127R) ≈ V²/(225R).
+
+Q 80 | cpm | Transportation & Environmental Engineering
+Consider the following statements regarding horizontal transition curve:
+1. A transition curve has a radius which decreases from infinity at the tangent point to a designed radius of the circular curve.
+2. The rate of change of radius of the transition curve will depend on the equation of the curve or its shape.
+3. When a transition curve is introduced between the straight and circular curve, the radius of the transition curve decreases, and becomes minimum at the beginning of the circular curve.
+Which of the above statements are correct?
+(1) 1 and 3 only
+(2) 2 and 3 only
+(3) 1 and 2 only
+(4) 1, 2 and 3
+= 4
+~ The radius of a transition curve falls from infinity at the tangent point to the radius of the circular curve, reaching its minimum where the circular curve begins, and how fast it changes depends on the curve's equation (spiral, cubic parabola, lemniscate); all three statements are correct.
+
+Q 81 | cpm | Building Materials & Construction
+Which one of the following materials reduce the transmission of heat, sound and dampness?
+(1) Burnt clay perforated bricks
+(2) Heavy duty burnt clay bricks
+(3) Burnt clay soling bricks
+(4) Burnt clay hollow bricks
+= 4
+~ Hollow bricks have large internal cavities that trap air, so they are light and act as insulators that cut down the passage of heat, sound and dampness.
+
+Q 82 | cpm | Building Materials & Construction
+Consider the following statements regarding terracotta:
+1. Terracotta is used in ornamental parts of buildings.
+2. Terracotta is pervious and soft.
+Which of the above statements is/are correct?
+(1) Both 1 and 2
+(2) Neither 1 nor 2
+(3) 1 only
+(4) 2 only
+= 3
+~ Terracotta is a hard burnt, usually glazed clay product that is used for ornamental work in buildings; it is not soft and pervious, so only statement 1 is correct.
+
+Q 83 | cpm | Building Materials & Construction
+Which one of the following minerals has a hardness of 8 based on Mohs scale?
+(1) Quartz
+(2) Topaz
+(3) Orthoclase
+(4) Sapphire
+= 2
+~ On the Mohs scale orthoclase is 6, quartz is 7, topaz is 8 and corundum (sapphire) is 9, so topaz has hardness 8.
+
+Q 84 | cpm | Building Materials & Construction
+Which one of the following is not a constituent of Plastic?
+(1) Resin
+(2) Solvent
+(3) Lubricant
+(4) Pigment
+= 2
+~ Plastics are made of a resin (binder) together with fillers, plasticisers, lubricants, catalysts and pigments; a solvent is not one of the standard constituents.
+
+Q 85 | cpm | Building Materials & Construction
+What is the ultimate tensile strength of mild steel?
+(1) 600 – 800 N/mm²
+(2) 800 – 1000 N/mm²
+(3) 1000 – 1400 N/mm²
+(4) 1400 – 2000 N/mm²
+= 1
+~ The official key takes 600–800 N/mm² as the ultimate tensile strength range of mild steel, which is the lowest of the options and the one quoted for mild steel in building-materials texts; the higher ranges are typical of high-tensile and prestressing steels.
+
+Q 86 | cpm | Building Materials & Construction
+Consider the following purposes of heat treatment of steel:
+1. To relieve internal stresses and strains
+2. To normalize steel after heat treatment
+3. To remove gases
+Which of the above are correct?
+(1) 1 and 3 only
+(2) 2 and 3 only
+(3) 1 and 2 only
+(4) 1, 2 and 3
+= 4
+~ Heat treatment of steel is used to relieve internal stresses, to restore (normalise) the structure after earlier heat or mechanical working, to remove trapped gases and to refine grain and change properties, so all three purposes are correct.
+
+Q 87 | cpm | Building Materials & Construction
+Which one of the following tests can be performed on stones to check their durability?
+(1) Smith test
+(2) Permeability test
+(3) Vane shear test
+(4) Standard penetration test
+= 1
+~ Smith's test, which checks a stone for soluble earthy matter that would make it weather, is one of the standard durability tests on building stones; vane shear and SPT are soil tests.
+
+Q 88 | cpm | Building Materials & Construction
+Consider the following statements:
+Soft varieties of pig iron are also known as
+1. foundry pig
+2. grey pig
+3. forge pig
+4. mottled pig
+Which of the above are correct?
+(1) 3 and 4 only
+(2) 2 and 3 only
+(3) 1 and 2 only
+(4) 1, 2, 3 and 4
+= 3
+~ Soft pig iron with a lot of free graphite carbon is called grey or foundry pig, while forge pig and mottled pig are harder, whiter varieties, so only 1 and 2 are correct.
+
+Q 89 | cpm | Building Materials & Construction
+What is the normal mix proportion of cement mortar (cement : sand) for an interior wall plastering work?
+(1) 1 : 3
+(2) 1 : 4
+(3) 1 : 5
+(4) 1 : 6
+= 2
+~ Cement plaster of 1:4 is the usual mix for ordinary interior wall plastering; richer mixes such as 1:3 are kept for exposed or damp surfaces, and leaner mixes are used for less important work.
+
+Q 90 | cpm | Building Materials & Construction
+Which one of the following statements is not correct with respect to addition of fibres in the conventional concrete?
+(1) Strength of the concrete increases.
+(2) Fibres help to reduce cracking and permit the use of thin concrete sections.
+(3) Fibres increase the workability of a mix.
+(4) Mix becomes cohesive and possibilities of segregation are reduced.
+= 3
+~ Adding fibres makes the mix more cohesive and improves strength and crack resistance, but fibres lower the workability of fresh concrete rather than increasing it.
+
+Q 91 | geo | Soil Mechanics & Foundations
+Consider the following statements regarding soils :
+1. Soils are aggregates of mineral particles, and together with air and/or water in the void spaces, they form three-phase systems.
+2. A large portion of the Earth's surface is covered with soils.
+Which of the above statements is/are correct ?
+(1) Both 1 and 2
+(2) Neither 1 nor 2
+(3) 1 only
+(4) 2 only
+= 1
+~ Soil is a particulate mass of mineral grains whose voids hold air and/or water, giving a three-phase (solid–water–air) system, and soils do cover most of the Earth's land surface, so both statements are correct.
+
+Q 92 | geo | Soil Mechanics & Foundations
+The concept of the flow net is based on
+(1) Darcy's equation
+(2) Lagrangian equation
+(3) Eulerian equation
+(4) Laplace's equation of continuity
+= 4
+~ For steady two-dimensional seepage in a homogeneous isotropic soil, combining Darcy's law with continuity gives Laplace's equation; a flow net (flow lines and equipotential lines meeting at right angles) is the graphical solution of that equation.
+
+Q 93 | geo | Soil Mechanics & Foundations
+What is the maximum capillary rise in a soil with a void ratio of 0.50 and effective size of 0.02 mm ? (Take C = 20 mm²)
+(1) 100 mm
+(2) 200 mm
+(3) 2000 mm
+(4) 1000 mm
+= 3
+~ Hazen's capillary-rise relation gives h = C/(e·D10) = 20/(0.50 × 0.02) = 2000 mm.
+
+Q 94 | geo | Soil Mechanics & Foundations
+What is the coefficient of permeability for a uniform sand for which a sieve analysis indicated that the D10 size is 0.12 mm ? (Take C = 100 and use Allen Hazen's formula)
+(1) 1.24 × 10^-2 cm/s
+(2) 12.4 × 10^-2 cm/s
+(3) 1.44 × 10^-2 cm/s
+(4) 1.44 × 10^-3 cm/s
+= 3
+~ Allen Hazen's formula k = C·D10² with D10 in cm gives k = 100 × (0.012)² = 0.0144 cm/s = 1.44 × 10^-2 cm/s.
+
+Q 95 | geo | Soil Mechanics & Foundations
+The reduction in volume of a saturated soil mass just after the application of a load is known as
+(1) Initial consolidation
+(2) Primary consolidation
+(3) Secondary consolidation
+(4) Final consolidation
+= 1
+~ The immediate volume reduction that occurs as soon as load is applied (mainly due to compression of air/expulsion before pore-water drainage governs) is called initial consolidation; primary consolidation follows as excess pore pressure dissipates, and secondary consolidation is the later creep stage.
+
+Q 96 | geo | Soil Mechanics & Foundations
+Consider γ is the bulk unit weight of the soil, w is the water content, S is the degree of saturation and G is the specific gravity. Then the dry unit weight of the soil γd is
+(1) γd = γ × G / [1 + w]
+(2) γd = γ / [1 + SG]
+(3) γd = γ × S / [wG]
+(4) γd = γ / [1 + w/100]
+= 4
+~ Bulk unit weight is γ = γd(1 + w), so γd = γ/(1 + w); with the water content expressed in percent this becomes γd = γ/(1 + w/100).
+
+Q 97 | geo | Soil Mechanics & Foundations
+A sample of saturated soil has a water content of 32%. The specific gravity of solids is 2.5. Take unit weight of water as 10 kN/m³. What is the saturated unit weight ?
+(1) 17.67 kN/m³
+(2) 18.33 kN/m³
+(3) 19.67 kN/m³
+(4) 20.33 kN/m³
+= 2
+~ For a saturated soil e = wG = 0.32 × 2.5 = 0.80, so γsat = (G + e)γw/(1 + e) = (2.5 + 0.8) × 10/1.8 = 18.33 kN/m³.
+
+Q 98 | geo | Soil Mechanics & Foundations
+Pycnometer is used to measure the soil
+(1) density
+(2) specific gravity
+(3) water content
+(4) porosity
+= 2,3
+~ UPSC accepts both (b) and (c): the pycnometer is the standard apparatus for finding the specific gravity of soil solids, and the pycnometer method is also used as a quick way to find the water content of coarse-grained soils when G is known.
+
+Q 99 | geo | Soil Mechanics & Foundations
+Which one of the following assumptions is not the correct assumption of basic equation for seepage through the soils ?
+(1) Darcy's law is valid for flow through soil
+(2) Water is incompressible
+(3) The hydraulic boundary conditions are known at entry and exit of the fluid (water) into the porous medium (soil)
+(4) The porous medium is compressible
+= 4
+~ The Laplace seepage equation assumes Darcy's law holds, water is incompressible, boundary conditions are known and the soil skeleton is incompressible (no volume change during flow), so assuming a compressible porous medium is not a valid assumption.
+
+Q 100 | geo | Soil Mechanics & Foundations
+Consider the following statements related to the assumptions of Terzaghi's theory of one-dimensional consolidation :
+1. The soil is completely saturated.
+2. The soil is homogeneous.
+3. The soil grains are compressible.
+Which of the above statements are correct ?
+(1) 1 and 2 only
+(2) 2 and 3 only
+(3) 1 and 3 only
+(4) 1, 2 and 3
+= 1
+~ Terzaghi assumed a fully saturated, homogeneous soil in which both the soil grains and the pore water are incompressible, so statements 1 and 2 are correct while statement 3 is wrong.
+
+Q 101 | cpm | Estimating & Management
+Which one of the following methods is used to estimate the various types of buildings and works ?
+(1) Side line method
+(2) Long-wall and short-wall method
+(3) Edge point method
+(4) Centre point method
+= 2
+~ The long-wall and short-wall method (along with the centre-line method) is a standard way of taking out quantities of walls and foundations for building estimates; the other names are not recognised estimating methods.
+
+Q 102 | cpm | Estimating & Management
+In canal construction, when the volume of excavated material is equal to the volume of material required for banking, it is referred as
+(1) balanced cut
+(2) balanced fill
+(3) balanced depth
+(4) balanced excavation
+= 3
+~ The depth of cutting at which the earth dug from the canal section exactly equals the earth needed to form its banks is called the balancing depth (balanced depth), which gives the most economical earthwork.
+
+Q 103 | cpm | Estimating & Management
+Which one of the following is an example of an overhead cost in construction ?
+(1) Electrical wiring
+(2) Cost of equipment
+(3) Concrete formwork
+(4) Office rent and utilities
+= 4
+~ Overheads are indirect costs that cannot be charged to a specific work item, such as office rent, utilities and establishment expenses; wiring, equipment and formwork are direct costs of the work.
+
+Q 104 | cpm | Estimating & Management
+The type of estimate which is prepared during the initial stages of a project when the design is not yet finalized, is known as
+(1) Preliminary estimate
+(2) Detailed estimate
+(3) Bid estimate
+(4) Final estimate
+= 1
+~ A preliminary (approximate/abstract) estimate is prepared at the early stage, before detailed design and drawings are ready, to get an idea of cost and obtain administrative approval.
+
+Q 105 | cpm | Estimating & Management
+What is the purpose of the analysis of rates in civil engineering projects ?
+(1) To establish standard rates for different construction activities
+(2) To determine the rough estimate of a project
+(3) To assess the feasibility of a project
+(4) To evaluate the productivity and efficiency of labour and equipment
+= 1
+~ Rate analysis works out the cost per unit of each item of work from material, labour, equipment, overheads and profit, so its purpose is to fix the rates for the different construction activities.
+
+Q 106 | cpm | Estimating & Management
+The property valuation in civil engineering is necessary to
+(1) evaluate the environmental impact of a property
+(2) assess the structural integrity of a property
+(3) estimate the construction cost of a property
+(4) determine the market value of a property
+= 4
+~ Valuation is the process of determining the present (market) worth of a property, needed for sale, purchase, mortgage, taxation, insurance and similar purposes.
+
+Q 107 | cpm | Estimating & Management
+Which one of the following is an external obsolescence ?
+(1) Poor original location
+(2) Change in type of construction
+(3) Change in utility demand
+(4) Poor or eccentric original design
+= 1
+~ External (locational/economic) obsolescence is loss of value caused by factors outside the property itself, such as a poor location; changes in construction type, utility demand or poor design are functional obsolescence of the building.
+
+Q 108 | cpm | Estimating & Management
+What is a contract in the context of civil engineering projects ?
+(1) A document outlining the project specifications and requirements
+(2) A document detailing the project's environmental impact
+(3) A legal agreement between the project owner and the contractor
+(4) A document of a Memorandum of Understanding
+= 3
+~ A contract is a legally enforceable agreement between the owner and the contractor to carry out the work for a consideration under stated terms; specifications are only one of the contract documents.
+
+Q 109 | cpm | Estimating & Management
+Consider the following factors during preparation of an estimate :
+1. Quantity of materials
+2. Transportation of materials
+3. Local labour charges
+Which of the above factors are correct ?
+(1) 1 and 2 only
+(2) 2 and 3 only
+(3) 1 and 3 only
+(4) 1, 2 and 3
+= 4
+~ An estimate must account for the quantities of materials, the cost of carrying them to site and the prevailing local labour rates, so all three factors are considered.
+
+Q 110 | cpm | Estimating & Management
+Consider the following statements :
+If the formation level of the highway has a uniform gradient for a particular length, the earthwork may be calculated by
+1. Mid-section formula
+2. Trapezoidal formula
+3. Prismoidal formula
+Which of the above statements are correct ?
+(1) 1 and 2 only
+(2) 2 and 3 only
+(3) 1 and 3 only
+(4) 1, 2 and 3
+= 4
+~ For a road length with uniform formation gradient, earthwork quantities can be computed by the mid-sectional area method, the trapezoidal (mean sectional area) formula or the prismoidal formula, so all three are applicable.
+
+Q 111 | str | Strength of Materials & Structural Analysis
+If a material has identical elastic properties in all directions, it is said to be
+(1) elastic
+(2) isotropic
+(3) homogeneous
+(4) orthotropic
+= 2
+~ An isotropic material has the same elastic properties in every direction at a point, whereas homogeneous means identical properties at every point and orthotropic means different properties along three perpendicular axes.
+
+Q 112 | str | Strength of Materials & Structural Analysis
+A homogeneous circular rod of 100 mm² c/s area and 100 cm length is subjected to an axial pull of 10 kN. What is the elongation of the bar ?
+Consider the Young's modulus of the material as 2 × 10^5 MPa.
+(1) 0.5 mm
+(2) 0.05 mm
+(3) 5 mm
+(4) 50 mm
+= 1
+~ δ = PL/(AE) = (10 000 N × 1000 mm)/(100 mm² × 2 × 10^5 N/mm²) = 0.5 mm.
+
+Q 113 | str | Strength of Materials & Structural Analysis
+If the shear force diagram of a simply supported beam is parabolic, then the load on the beam is
+(1) uniformly distributed load
+(2) concentrated load at midspan
+(3) linearly varying distributed load
+(4) external moment acting at midspan
+= 3
+~ Since dV/dx = −w, a load intensity that varies linearly (triangular/trapezoidal load) produces a second-degree (parabolic) shear force diagram, whereas a UDL gives a linear SFD.
+
+Q 114 | str | Strength of Materials & Structural Analysis
+Consider the following statements :
+1. On planes having maximum and minimum principal stresses, there will be no tangential stress.
+2. Shear stresses on mutually perpendicular planes are numerically equal.
+3. Maximum shear stress is equal to half the sum of the maximum and minimum principal stresses.
+Which of the above statements are correct ?
+(1) 1 and 3 only
+(2) 1 and 2 only
+(3) 2 and 3 only
+(4) 1, 2 and 3
+= 2
+~ Principal planes carry zero shear stress and complementary shear stresses on perpendicular planes are equal, so 1 and 2 are correct; maximum shear stress is half the difference (σ1 − σ2)/2, not half the sum, so 3 is wrong.
+
+Q 115 | str | Strength of Materials & Structural Analysis
+The failure of structural member under fluctuation and reversal of stresses is known as
+(1) Hardness
+(2) Toughness
+(3) Creep
+(4) Fatigue
+= 4
+~ Fatigue is failure under repeated, fluctuating or reversing stresses, often at stress levels well below the static ultimate strength; creep is time-dependent strain under sustained load.
+
+Q 116 | str | Strength of Materials & Structural Analysis
+What is the volumetric strain if the principal strains at a point are +800 × 10^-6, +400 × 10^-6 and −1200 × 10^-6 ?
+(1) Zero
+(2) +800 × 10^-6
+(3) −1200 × 10^-6
+(4) +1200 × 10^-6
+= 1
+~ Volumetric strain is the sum of the three principal strains: (800 + 400 − 1200) × 10^-6 = 0.
+
+Q 117 | str | Strength of Materials & Structural Analysis
+Which one of the following theories of failure is most appropriate for a brittle material ?
+(1) Maximum principal strain theory
+(2) Maximum principal stress theory
+(3) Maximum shear stress theory
+(4) Maximum strain energy theory
+= 2
+~ Brittle materials fail by separation when the largest principal stress reaches the ultimate strength, so Rankine's maximum principal stress theory suits them; shear-stress and energy theories are meant for ductile materials.
+
+Q 118 | str | Strength of Materials & Structural Analysis
+In the theory of simple bending, which one of the following assumptions is not made ?
+(1) Young's modulus is different for compression and tension.
+(2) The material is homogeneous and isotropic.
+(3) Stresses are within the elastic limit.
+(4) Plane stresses remain plane even after deformation.
+= 1
+~ Simple bending theory assumes the same Young's modulus in tension and compression (along with homogeneity, isotropy, elastic behaviour and plane sections remaining plane), so a different modulus is not an assumption made.
+
+Q 119 | str | Strength of Materials & Structural Analysis
+A circular segmental three-hinged arch of span 36 m and a rise of 6 m is hinged at the crown and springing. It carries a horizontal load of 1000 N/m covering full height of the arch on left side. What is the horizontal thrust on the right springing ?
+(1) 9.5 kN
+(2) 19 kN
+(3) 27 kN
+(4) 13.5 kN
+= 4
+~ The official key is 13.5 kN. The method is: find the right vertical reaction from moments about the left springing (total horizontal load w·h acting at h/2), then take moments about the crown hinge for the right half, giving H_right = V_right × 18/6; note that with the printed 1000 N/m this gives only 1.5 kN (left thrust 4.5 kN), so the keyed 13.5 kN corresponds to a larger load intensity than printed.
+
+Q 120 | str | Strength of Materials & Structural Analysis
+Two-wheel loads 80 kN and 200 kN spaced 2 m apart, move on a girder of span 16 m. Any wheel load can lead the other. What is the maximum negative shear force at a section 4 m from the left end ?
+(1) −50 kN
+(2) −60 kN
+(3) 50 kN
+(4) 60 kN
+= 2
+~ Maximum negative shear occurs with both loads just left of the section and the heavier one at it: 200 kN at 4 m and 80 kN at 2 m give R_B = (200×4 + 80×2)/16 = 60 kN, so the shear at the section is −R_B = −60 kN.

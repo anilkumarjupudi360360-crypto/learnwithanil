@@ -2487,6 +2487,45 @@ NEW['rpsc-ras-prelims-2026.html'] = dict(   # Anil, 23 Dec 2026 (RPSC RAS added)
     ])
 ASOF_PAGE['rpsc-ras-prelims-2026.html'] = '23 December 2026'
 
+NEW['upsc-adco-investigator-2023.html'] = dict(   # Anil, 24 Dec 2026 (UPSC ADCO (Technical) & Investigator Grade-I added); facts from UPSC's archived paper and key on upsc.gov.in
+    exam='upsc-adco-investigator', board='UPSC', site='upsc.gov.in', crumb='ADCO & Investigator 2023', faq_asof='24 December 2026',
+    title='UPSC ADCO (Technical) & Investigator Grade-I – Paper, Pattern & Answer Key | Learn with Anil',
+    desc="UPSC Combined Recruitment Test (General Ability Test) for Assistant Director of Census Operations (Technical), RGI, and Investigator Grade-I, Ministry of Labour and Employment: the 4 November 2023 paper, UPSC's answer key and the test pattern.",
+    h1='UPSC ADCO (Technical) & Investigator Grade-I: paper and key',
+    lede='UPSC held the Combined Recruitment Test (General Ability Test) for Assistant Director of Census Operations (Technical), RGI, and Investigator Grade-I, Ministry of Labour and Employment on 4 November 2023 and has published the question paper and answer key in its archives.',
+    pdf='https://www.upsc.gov.in/recruitment-tests/answer-keys/archives/', pdfname='UPSC archived answer keys for recruitment tests, upsc.gov.in',
+    sections=[('Test pattern', 'list', ['General Ability Test: 120 multiple-choice questions for 300 marks in 2 hours.', "One-third of a question's marks is deducted for each wrong answer.", "UPSC's key dropped 1 question (Q90 of Series A)."])],
+    faqs=[('Where is the UPSC ADCO (Technical) & Investigator Grade-I question paper?', "In UPSC's archived question papers for recruitment tests on upsc.gov.in."),
+          ('Where can I practise it?', "On Learn with Anil: the paper's questions with UPSC's official answers and an explanation for each.")])
+ASOF_PAGE['upsc-adco-investigator-2023.html'] = '24 December 2026'
+
+
+NEW['dgca-air-safety-officer-2023.html'] = dict(   # Anil, 24 Dec 2026 (UPSC DGCA Air Safety Officer added); facts from UPSC's archived paper and key on upsc.gov.in
+    exam='dgca-air-safety-officer', board='UPSC', site='upsc.gov.in', crumb='DGCA Air Safety Officer 2023', faq_asof='24 December 2026',
+    title='UPSC DGCA Air Safety Officer – Paper, Pattern & Answer Key | Learn with Anil',
+    desc="UPSC Recruitment Test (Aeronautical Engineering) for 44 posts of Air Safety Officer in the Directorate General of Civil Aviation (DGCA): the 17 December 2023 paper, UPSC's answer key and the test pattern.",
+    h1='UPSC DGCA Air Safety Officer: paper and key',
+    lede='UPSC held the Recruitment Test (Aeronautical Engineering) for 44 posts of Air Safety Officer in the Directorate General of Civil Aviation (DGCA) on 17 December 2023 and has published the question paper and answer key in its archives.',
+    pdf='https://www.upsc.gov.in/recruitment-tests/answer-keys/archives/', pdfname='UPSC archived answer keys for recruitment tests, upsc.gov.in',
+    sections=[('Test pattern', 'list', ['Aeronautical Engineering: 120 multiple-choice questions for 300 marks in 2 hours.', "One-third of a question's marks is deducted for each wrong answer.", "UPSC's key dropped no question."])],
+    faqs=[('Where is the UPSC DGCA Air Safety Officer question paper?', "In UPSC's archived question papers for recruitment tests on upsc.gov.in."),
+          ('Where can I practise it?', "On Learn with Anil: the paper's questions with UPSC's official answers and an explanation for each.")])
+ASOF_PAGE['dgca-air-safety-officer-2023.html'] = '24 December 2026'
+
+
+NEW['esic-junior-engineer-2023.html'] = dict(   # Anil, 24 Dec 2026 (UPSC ESIC Junior Engineer added); facts from UPSC's archived paper and key on upsc.gov.in
+    exam='esic-junior-engineer', board='UPSC', site='upsc.gov.in', crumb='ESIC JE Civil 2023', faq_asof='24 December 2026',
+    title='UPSC ESIC Junior Engineer – Paper, Pattern & Answer Key | Learn with Anil',
+    desc="UPSC Recruitment Test for Junior Engineer (Civil: 58 posts; Electrical: 20 posts) in ESIC: the 8 October 2023 paper, UPSC's answer key and the test pattern.",
+    h1='UPSC ESIC Junior Engineer: paper and key',
+    lede='UPSC held the Recruitment Test for Junior Engineer (Civil: 58 posts; Electrical: 20 posts) in ESIC on 8 October 2023 and has published the question paper and answer key in its archives.',
+    pdf='https://www.upsc.gov.in/recruitment-tests/answer-keys/archives/', pdfname='UPSC archived answer keys for recruitment tests, upsc.gov.in',
+    sections=[('Test pattern', 'list', ['Civil or Electrical Engineering paper: 120 multiple-choice questions for 300 marks in 2 hours.', "One-third of a question's marks is deducted for each wrong answer.", "UPSC's keys dropped no question."])],
+    faqs=[('Where is the UPSC ESIC Junior Engineer question paper?', "In UPSC's archived question papers for recruitment tests on upsc.gov.in."),
+          ('Where can I practise it?', "On Learn with Anil: the paper's questions with UPSC's official answers and an explanation for each.")])
+ASOF_PAGE['esic-junior-engineer-2023.html'] = '24 December 2026'
+
+
 NEW['upsc-ayurveda-medical-officer-2024.html'] = dict(   # Anil, 24 Dec 2026 (UPSC Medical Officer (Ayurveda) added); facts from UPSC's archived paper and key on upsc.gov.in
     exam='upsc-ayurveda-medical-officer', board='UPSC', site='upsc.gov.in', crumb='Ayurveda MO (MCD) 2024', faq_asof='24 December 2026',
     title='UPSC Medical Officer (Ayurveda) – Paper, Pattern & Answer Key | Learn with Anil',

@@ -1,0 +1,1309 @@
+# UPSC Combined Recruitment Test for Assistant Director of Census Operations (Technical), RGI, and Investigator Grade-I, Ministry of Labour and Employment, held 4 November 2023: General Ability Test, Series A, from UPSC's archived question paper, with UPSC's answer key (Q90 dropped by UPSC and left out).
+
+Q 1 | qa | Statistics & Data Interpretation
+Average daily wage (in rupees) for workers in Company A is double the average daily wage for workers in Company B, whereas the number of workers in Company A is half of the number of workers in Company B. What is the combined average wage based on number of workers, if the average daily wage for workers in Company B is θ ?
+(1) 4θ/3
+(2) 2θ/3
+(3) 8θ/3
+(4) 4θ
+= 1
+~ Let Company A have n workers at 2θ and Company B have 2n workers at θ. Total wages = 2nθ + 2nθ = 4nθ over 3n workers, so the combined (weighted) mean is 4θ/3.
+
+Q 2 | qa | Statistics & Data Interpretation
+The marks scored by students in a test were found to be normally distributed with mean 60 and standard deviation 5. What is the percentage of students who scored more than 60 marks ?
+(1) 21%
+(2) 25%
+(3) 50%
+(4) 60%
+= 3
+~ A normal distribution is symmetric about its mean, so exactly half the area lies above the mean of 60. Hence 50% of students scored more than 60.
+
+Q 3 | qa | Statistics & Data Interpretation
+In a public examination, the standard of passing is 40%. Out of 9 students, 4 students failed and remaining students got 80, 57, 51, 68 and 79 percentage of marks. What is the median of percentage of marks ?
+(1) 51
+(2) 57
+(3) 63
+(4) 64
+= 1
+~ With 9 students the median is the 5th value in order. The 4 failed students all scored below 40% and occupy positions 1–4; the passed scores in order are 51, 57, 68, 79, 80, so the 5th value is 51.
+
+Q 4 | qa | Statistics & Data Interpretation
+A population consists of six units with serial numbers 1 to 6 and the value of the variable for a population unit is same as its serial number. What is the mean of systematic sample means for a sample of three units ?
+(1) 2·0
+(2) 2·5
+(3) 3·25
+(4) 3·5
+= 4
+~ With N = 6 and n = 3 the sampling interval is k = 2, giving the two possible systematic samples {1, 3, 5} (mean 3) and {2, 4, 6} (mean 4). The mean of these sample means is (3 + 4)/2 = 3.5, which equals the population mean.
+
+Q 5 | qa | Statistics & Data Interpretation
+A sample of size 2 is drawn from a population of size 10 using SRSWR and SRSWOR methods of sampling. What is the difference between the number of possible samples that can be drawn from the two methods ?
+(1) 10
+(2) 50
+(3) 55
+(4) 90
+= 3
+~ Under SRSWR (ordered samples) there are 10² = 100 possible samples, while under SRSWOR there are C(10, 2) = 45. The difference is 100 − 45 = 55.
+
+Q 6 | qa | Statistics & Data Interpretation
+Using systematic sampling with N = 25, n = 5 and the first selected unit is 4, the possible sequence of selected units is :
+(1) 4, 8, 12, 16, 20
+(2) 5, 9, 13, 17, 21
+(3) 4, 9, 14, 19, 24
+(4) 4, 9, 13, 17, 21
+= 3
+~ The sampling interval is k = N/n = 25/5 = 5. Starting at unit 4 and adding 5 each time gives 4, 9, 14, 19, 24.
+
+Q 7 | qa | Statistics & Data Interpretation
+While using cluster sampling, the clusters should be formed such that the clusters are :
+(1) distinct and homogeneous.
+(2) non-overlapping and heterogeneous.
+(3) of equal size and homogeneous.
+(4) small in number.
+= 2
+~ Clusters must not overlap so that each unit belongs to exactly one cluster. Each cluster should also be internally heterogeneous, like a mini-population, because only a few whole clusters are surveyed; this is the opposite of strata, which should be homogeneous.
+
+Q 8 | qa | Statistics & Data Interpretation
+From a population of size 50, a systematic sample of size 5 is drawn. If there is a linear trend in the data, then what is Var(ȳ_SRS) : Var(ȳ_St) : Var(ȳ_Sy) equal to (approximately) ?
+(1) 5 : 1 : 1/5
+(2) 5 : 1/5 : 1
+(3) 1/5 : 1/5 : 1
+(4) 1 : 1/5 : 5
+= 2
+~ For a population with a linear trend, the standard result is V(ran) : V(st) : V(sys) ≈ n : 1/n : 1. Stratified sampling is best, systematic comes next and SRS is worst. With n = 5 this gives 5 : 1/5 : 1.
+
+Q 9 | qa | Statistics & Data Interpretation
+Consider the following statements :
+Statement-I : If the variables are not linearly related but some sort of curvilinear relationship exists between them, then the correlation coefficient r will be misleading.
+Statement-II : Correlation ratio η is the appropriate measure of curvilinear relationship between the two variables.
+Which one of the following is correct in respect of the above two statements ?
+(1) Both Statement-I and Statement-II are correct and Statement-II is the correct explanation for Statement-I
+(2) Both Statement-I and Statement-II are correct but Statement-II is not the correct explanation for Statement-I
+(3) Statement-I is correct but Statement-II is incorrect
+(4) Statement-I is incorrect but Statement-II is correct
+= 1
+~ Pearson's r measures only linear association, so it can be close to zero, and misleading, when there is a strong curvilinear link. The correlation ratio η measures the strength of any (including curvilinear) relationship. That is why η should be used in such cases, so Statement-II correctly explains Statement-I.
+
+Q 10 | gs | Polity, Economy & Governance
+Consider the following statements :
+1. Usually demographic transition provides only a 35 – 45 year demographic window of opportunity with a higher share of population in the working age group. However, in the case of India, this period is likely to be only for 30 years.
+2. India is experiencing an accelerating demographic transition.
+Which of the statements given above is/are correct ?
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 3
+~ As per the official key, both statements are correct. India's fertility is falling quickly, so its demographic transition is speeding up. A faster transition shortens the period in which the working-age share stays high, so India's window is expected to be shorter than the usual 35–45 years.
+
+Q 11 | qa | Statistics & Data Interpretation
+According to Neyman's allocation scheme in stratified sampling procedure, the sample size of the iᵗʰ stratum is proportional to :
+Where the symbols have their usual meaning.
+(1) Nᵢ
+(2) NᵢSᵢ
+(3) NᵢSᵢ²
+(4) Nᵢ²Sᵢ
+= 2
+~ Neyman (optimum, equal-cost) allocation sets nᵢ = n·NᵢSᵢ / ΣNᵢSᵢ. So each stratum's sample size is proportional to the product of its size and its standard deviation. Proportional allocation, by contrast, uses Nᵢ alone.
+
+Q 12 | qa | Statistics & Data Interpretation
+The systematic sampling scheme and simple random sampling scheme give the estimate of equal precision if the value of intra class coefficient (ρ) between the units of a systematic sample is :
+Where the symbols have their usual meaning.
+(1) 1/(N − n)
+(2) 1/(1 − n)
+(3) 1/(n − N)
+(4) 1/(1 − N)
+= 4
+~ The variance of the systematic sample mean equals the SRS variance when the intra-class correlation ρ = −1/(nk − 1) = −1/(N − 1). That value equals 1/(1 − N). Systematic sampling is more precise than SRS when ρ is below this value and less precise when ρ is above it.
+
+Q 13 | qa | Statistics & Data Interpretation
+In SRSWOR, the finite population correlation factor is given by the expression :
+Where the symbols have their usual meaning.
+(1) (N − 1)/(N − n)
+(2) (N − n)/(N − 1)
+(3) (n − 1)/(N − n)
+(4) (N − n)/(n − 1)
+= 2
+~ The question means the finite population correction. When the variance is written in terms of σ², Var(ȳ) under SRSWOR is (σ²/n)·(N − n)/(N − 1). The factor (N − n)/(N − 1) shrinks the with-replacement variance and approaches 1 when N is large compared with n.
+
+Q 14 | qa | Statistics & Data Interpretation
+The standard deviation of the marks of 109 students obtained in the subject Statistics was found to be 12. What is the standard error of the estimator of population mean for a random sample of size 9 taken with SRSWR ?
+(1) 3
+(2) 4
+(3) 5
+(4) 6
+= 2
+~ Under SRSWR there is no finite population correction, so SE(ȳ) = σ/√n = 12/√9 = 12/3 = 4.
+
+Q 15 | qa | Statistics & Data Interpretation
+What is the linear regression of X on Y if Mean (X) = 2, V(X) = 4, Mean (Y) = 5, V(Y) = 16; and correlation coefficient r = 0·8 ?
+(1) y = 0·4x + 18
+(2) y = 0·4x − 18
+(3) x = 0·4y
+(4) x = 0·4y − 18
+= 3
+~ The regression coefficient is b_xy = r·σx/σy = 0.8 × 2/4 = 0.4. So X − 2 = 0.4(Y − 5), which gives X = 0.4Y − 2 + 2, i.e. x = 0.4y.
+
+Q 16 | qa | Statistics & Data Interpretation
+In stratified random sampling V̂(ȳ_st) = 200 and V̂(ȳ) = 250, then what is the estimate of the relative gain in efficiency due to stratification ?
+(1) 20%
+(2) 25%
+(3) 40%
+(4) 50%
+= 2
+~ Relative gain in efficiency = [V(ȳ) − V(ȳ_st)]/V(ȳ_st) = (250 − 200)/200 = 0.25, i.e. 25%.
+
+Q 17 | qa | Statistics & Data Interpretation
+Twenty plots form a rectangular shape as shown below, where plots numbered 1, 2, 3 and 4 are along a river :
+1 5 9 13 17
+2 6 10 14 18
+3 7 11 15 19
+4 8 12 16 20
+To select a sample of 5 plots, the preferred sampling method is :
+(1) Simple random sampling
+(2) Systematic sampling
+(3) Stratified sampling
+(4) Cluster sampling
+= 3
+~ Each column (1–4, 5–8, …, 17–20) is at the same distance from the river, so the plots in a column are likely to be alike and the columns differ from one another. Taking each column as a stratum and choosing one plot from each gives a sample of 5 that covers every distance from the river. That is stratified sampling.
+
+Q 18 | qa | Statistics & Data Interpretation
+Consider the following statements :
+1. The discrepancies between the sample estimates and the population values are called sampling errors.
+2. The population value is obtained by enumerating all the units in the population and in the similar manner as sample estimates use all the sample units.
+Which of the statements given above is/are correct ?
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 3
+~ Sampling error is the difference between a sample estimate and the true population value, which arises because only part of the population is observed. The population value comes from a complete enumeration of all units, in the same way that a sample estimate uses all units in the sample. Both statements are therefore correct.
+
+Q 19 | qa | Statistics & Data Interpretation
+Let Y = 3·2X + 58 and X = 0·2Y − 8 be the lines of regression of Y on X and X on Y respectively. What is the value of correlation coefficient between X and Y ?
+(1) 0·6
+(2) 0·7
+(3) 0·8
+(4) 0·9
+= 3
+~ b_yx = 3.2 and b_xy = 0.2, so r² = b_yx × b_xy = 0.64. Both coefficients are positive, so r = +0.8.
+
+Q 20 | qa | Statistics & Data Interpretation
+If we want to test H₀ : μ = 5 against H₁ : μ ≠ 5, then which one of the following statements is correct ?
+(1) Both H₀ and H₁ are simple hypotheses
+(2) Both H₀ and H₁ are composite hypotheses
+(3) H₀ is simple hypothesis and H₁ is composite hypothesis
+(4) H₀ is composite hypothesis and H₁ is simple hypothesis
+= 3
+~ H₀ fixes the parameter at one value (μ = 5), so it is simple, assuming the other parameters are known. H₁ allows μ to take any value other than 5, so it is composite.
+
+Q 21 | qa | Statistics & Data Interpretation
+Consider the following statements :
+1. Mode can be found using Ogives.
+2. Mode can be found from histogram.
+3. Mean can be found using Ogives.
+4. Variance can be found using histogram.
+How many of the statements given above is/are not correct ?
+(1) Only one statement
+(2) Only two statements
+(3) Only three statements
+(4) All four statements
+= 3
+~ Only statement 2 is correct: the mode can be located graphically from the tallest bar of a histogram. Ogives are used to find the median and other partition values, not the mode or mean, and variance cannot be read off a histogram. So three statements are not correct.
+
+Q 22 | qa | Statistics & Data Interpretation
+Which of the following are correct about Crude Death Rate (CDR) ?
+1. It can be used for population comparison over time only for stable populations.
+2. It is a probability rate.
+3. It gives the rate of population depletion over time.
+4. It takes account of differential mortality within the population.
+Select the correct answer using the code given below :
+(1) 1, 2 and 3
+(2) 1, 2 and 4
+(3) 1, 3 and 4
+(4) 2, 3 and 4
+= 1
+~ CDR is total deaths per 1000 of the mid-year population. It shows the rate at which the population is depleted by deaths and is treated as a probability-type rate, but it is valid for comparisons over time only when the age-sex structure stays stable. Because it is crude, it ignores differences in mortality by age and sex, so statement 4 is wrong.
+
+Q 23 | qa | Statistics & Data Interpretation
+Which one of the following is correct regarding Infant Mortality Rate (IMR) ?
+(1) It is a probability rate
+(2) It is computed from the Census data
+(3) It excludes foetal deaths
+(4) It is based on the total number of births reported in the same region (as the number of infant deaths) within the same calendar year
+= 3
+~ IMR counts deaths of live-born infants under one year of age per 1000 live births, so foetal deaths and stillbirths are excluded by definition. In India it comes from vital registration and the SRS, not the Census. It uses live births, not all births, and is not a true probability rate.
+
+Q 24 | qa | Statistics & Data Interpretation
+Which of the following are characteristic features of a stable population ?
+1. Rate of overall change in the population is always zero.
+2. Population has a constant age-sex distribution.
+3. Population is closed to emigration or immigration.
+4. Population experiences same mortality and fertility at each age.
+Select the correct answer using the code given below :
+(1) 1, 2 and 3
+(2) 1, 2 and 4
+(3) 1, 3 and 4
+(4) 2, 3 and 4
+= 4
+~ A stable population is closed to migration, has constant age-specific fertility and mortality, and so reaches a constant age-sex structure. It grows at a constant rate, which need not be zero; zero growth describes the special case of a stationary population. So statement 1 is wrong.
+
+Q 25 | qa | Statistics & Data Interpretation
+Which of the following statements are correct about construction of Index numbers ?
+1. The base year must be a normal year.
+2. The selection of commodities must be representative.
+3. The index number must be for all purposes.
+4. The index number must enable international comparison.
+Select the correct answer using the code given below :
+(1) 1 only
+(2) 1 and 2 only
+(3) 1, 2 and 3
+(4) 2, 3 and 4
+= 2
+~ A sound index number needs a normal (stable) base year and a representative basket of commodities. No index can serve all purposes, since each is built for a specific purpose. International comparability is not a requirement for constructing one.
+
+Q 26 | gs | Polity, Economy & Governance
+Consider the following statements :
+1. Ministry of Statistics and Programme Implementation collects economic data in India.
+2. Only five Economic Census have been conducted so far in India.
+Which of the statements given above is/are correct ?
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 1
+~ MoSPI, through the NSO, collects economic data such as surveys, national accounts and the Economic Census. Seven Economic Censuses have been held, the 7th in 2019, so the claim of only five is wrong.
+
+Q 27 | qa | Statistics & Data Interpretation
+Which of the following are direct surveys ?
+1. Census
+2. Time Use Survey of CSO
+3. Interview method
+Select the correct answer using the code given below :
+(1) 1 and 2 only
+(2) 2 and 3 only
+(3) 1 and 3 only
+(4) 1, 2 and 3
+= 4
+~ In a direct survey, data are collected first-hand from the respondents themselves. The Census and the Time Use Survey both collect information directly from households, and personal interview is itself a direct method of collection. All three qualify.
+
+Q 28 | qa | Arithmetic
+A family spends on food, housing and clothing in the ratio of 5 : 3 : 2. Owing to rise in prices, the expenses of the family in these heads increase by 40, 30 and 20 percent respectively. The family expenditure will be increased by :
+(1) 25%
+(2) 30%
+(3) 33%
+(4) 35%
+= 3
+~ The overall increase is the weighted mean of the increases with weights 5 : 3 : 2. That is (5×40 + 3×30 + 2×20)/10 = (200 + 90 + 40)/10 = 33%.
+
+Q 29 | qa | Statistics & Data Interpretation
+The price relatives for three commodities are 125, 120 and 130 with their respective weights 5, w and 8. If the price index for the set is 125, then what is the value of w ?
+(1) 8
+(2) 7
+(3) 6
+(4) 5
+= 1
+~ The weighted index is (125×5 + 120w + 130×8)/(13 + w) = 125. This gives 1665 + 120w = 1625 + 125w, so 5w = 40 and w = 8.
+
+Q 30 | qa | Statistics & Data Interpretation
+Net monthly salary of an employee was ₹ 3,000 in 2017. The Consumer Price Index number in 2022 is 250 with 2017 as base year. If the employee has to be rightly compensated, then dearness allowance to be paid to the employee is :
+(1) ₹ 4,000
+(2) ₹ 4,300
+(3) ₹ 4,500
+(4) ₹ 5,000
+= 3
+~ To keep the same real income, the salary must rise to 3000 × 250/100 = ₹7,500. The dearness allowance is the difference, 7500 − 3000 = ₹4,500.
+
+Q 31 | qa | Statistics & Data Interpretation
+Consider the following data:
+Commodity — A — B
+Price (p0)-2015 — 10 — 5
+Quantity (q0)-2015 — 3 — 4
+Price (p1)-2020 — 20 — 15
+Quantity (q1)-2020 — 4 — 3
+If s is the Marshall-Edgeworth Index number for the year 2020, with base year 2015, then what is the value of 3s?
+(1) 3
+(2) 5
+(3) 7
+(4) 9
+= 3
+~ Marshall-Edgeworth uses (q0+q1) as weights: for both A and B, q0+q1 = 7, so s = (20×7 + 15×7)/(10×7 + 5×7) = 245/105 = 7/3 (taken as a ratio). Hence 3s = 7.
+
+Q 32 | qa | Statistics & Data Interpretation
+If we assume linear growth for the population so that Pt = a + bt and P0 = 91·97 million and P1 = 105·77 million, then P3 (in million) will be:
+(1) 98·87
+(2) 100·57
+(3) 133·37
+(4) 137·37
+= 3
+~ From P0, a = 91.97, and from P1, b = 105.77 − 91.97 = 13.80. So P3 = 91.97 + 3 × 13.80 = 91.97 + 41.40 = 133.37 million.
+
+Q 33 | qa | Statistics & Data Interpretation
+If yt = a + bx denotes an annual trend equation, then which one of the following denotes a quarterly equation?
+(1) 4yt = a + bx
+(2) 16yt = a + 4bx
+(3) 16yt = 4a + bx
+(4) None of the above
+= 3
+~ To turn an annual-total trend into a quarterly one, divide the constant a by 4 (the value per quarter) and the slope b by 16 (÷4 for the value, ÷4 again because x is now counted in quarters). This gives yt = a/4 + bx/16, i.e. 16yt = 4a + bx.
+
+Q 34 | qa | Statistics & Data Interpretation
+Marshall and Edgeworth price index number formula utilizes the weights as:
+(1) Quantities of the given year.
+(2) Quantities of the base year.
+(3) Average quantities of the base year and given year.
+(4) Square root of the product of the quantities of the base year and the given year.
+= 3
+~ The Marshall-Edgeworth index weights prices by (q0 + q1), which is proportional to the arithmetic mean of base-year and current-year quantities. The square root of the product describes the Walsh index, not Marshall-Edgeworth.
+
+Q 35 | gs | Polity, Economy & Governance
+For which of the following, the Census of India presents data regarding India's population?
+1. Ward level
+2. Village level
+3. Tehsil/Taluka level
+4. Parliamentary/Legislative Assembly Constituency level
+Select the correct answer using the code given below:
+(1) 1, 2 and 3
+(2) 1, 2 and 4
+(3) 1, 3 and 4
+(4) 2, 3 and 4
+= 1
+~ Census data are released by administrative units: wards in towns, villages in rural areas, and sub-districts such as tehsils/talukas. The Census does not tabulate population by parliamentary or assembly constituency, because those are electoral units.
+
+Q 36 | gs | Polity, Economy & Governance
+Which of the following subjects are covered in the Census of India?
+1. Population Tables
+2. Social and Cultural Tables
+3. Migration Tables
+4. Tables on Other Backward Caste
+5. Tables on Scheduled Caste/Scheduled Tribe
+Select the correct answer using the code given below:
+(1) 1, 2 and 4
+(2) 2, 3, 4 and 5
+(3) 1, 3, 4 and 5
+(4) 1, 2, 3 and 5
+= 4
+~ Census tables include population tables, social and cultural tables, migration tables, and separate SC/ST tables. Caste data for OBCs is not tabulated in the decennial Census; only SCs and STs are counted by caste.
+
+Q 37 | gs | Polity, Economy & Governance
+Which of the following are "biomarkers" in National Family Health Survey (NFHS)?
+1. Weight
+2. Height
+3. Blood pressure
+4. Name
+Select the correct answer using the code given below:
+(1) 1, 2 and 3
+(2) 1, 2 and 4
+(3) 1, 3 and 4
+(4) 2, 3 and 4
+= 1
+~ The NFHS biomarker component takes physical measurements and tests, such as height, weight, blood pressure, haemoglobin and blood glucose. A respondent's name is identifying information, not a biomarker.
+
+Q 38 | gs | Polity, Economy & Governance
+Which one of the following is the correct definition of Maternal Mortality Rate (MMR)?
+(1) Annual number of maternal deaths per 100 live births
+(2) Annual number of maternal deaths per 1000 live births
+(3) Annual number of maternal deaths per 10000 live births
+(4) Annual number of maternal deaths per 100000 live births
+= 4
+~ In India, MMR is reported as the number of maternal deaths in a year per 1,00,000 live births, as in the SRS bulletins.
+
+Q 39 | gs | Polity, Economy & Governance
+Consider the following indicators:
+1. Child stunting
+2. Child wasting
+3. Child dropout
+4. Child mortality
+How many of the following is/are indicators in the compilation of Global Hunger Index (GHI)?
+(1) Only one
+(2) Only two
+(3) Only three
+(4) All four
+= 3
+~ The GHI combines four indicators: undernourishment, child stunting, child wasting and under-five child mortality. So three of the listed items are used. School dropout is not a GHI indicator.
+
+Q 40 | qa | Statistics & Data Interpretation
+Consider the following statements:
+1. Laspeyres index uses base period quantities as weights.
+2. Paasche index uses current period quantities as weights.
+Which of the statements given above is/are correct?
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 3
+~ Laspeyres index = Σp1q0/Σp0q0, which is weighted by base-period quantities. Paasche index = Σp1q1/Σp0q1, which is weighted by current-period quantities. Both statements are correct.
+
+Q 41 | gs | Polity, Economy & Governance
+Which one of the following is a preferred indicator of inflation in India?
+(1) Household Price Index
+(2) Consumer Price Index
+(3) Wholesale Price Index
+(4) Weighted average of Consumer Price Index and Wholesale Price Index
+= 2
+~ Since the flexible inflation-targeting framework (2014–16), the RBI uses CPI (Combined) headline inflation as its nominal anchor, with a 4% ± 2% target. CPI is therefore the preferred measure of inflation in India.
+
+Q 42 | gs | Polity, Economy & Governance
+Consider the following index numbers:
+1. Index number of Agricultural Production
+2. Index number of Wholesale Prices
+3. Index number of Foreign Trade
+4. Index number of Service Sector
+How many of the index numbers given above is/are published by the Government of India?
+(1) Only one
+(2) Only two
+(3) Only three
+(4) All four
+= 3
+~ The Government publishes the Index of Agricultural Production (Ministry of Agriculture), the WPI (DPIIT's Office of the Economic Adviser), and foreign trade indices (DGCI&S). No official Index of Service Sector is published regularly, so only three are published.
+
+Q 43 | gs | Polity, Economy & Governance
+Which of the following about "Demographic Dividend" are correct?
+1. It refers to the growth in an economy resulting from the change in the age structure of population.
+2. The change in age structure is due to decline in both the fertility and mortality rates.
+3. Fewer births imply, the number of young dependents grows smaller relative to the working population, which boosts productivity.
+4. The benefits from demographic dividend are automatic and guaranteed in the future.
+Select the correct answer using the code given below:
+(1) 1, 2, 3 and 4
+(2) 2 and 4 only
+(3) 1 and 3 only
+(4) 1, 2 and 3 only
+= 4
+~ Statements 1–3 correctly describe the demographic dividend: falling fertility and mortality shift the age structure, and a smaller share of young dependents relative to workers lifts growth. Statement 4 is wrong because the dividend is only a window of opportunity. It is realised only with the right policies on education, health and jobs.
+
+Q 44 | gs | Polity, Economy & Governance
+Which one of the following terms best denotes the average number of children that would be born to a woman in a country if she experiences the current fertility pattern in that country throughout her child-bearing years (15 – 49 years)?
+(1) Crude Birth Rate
+(2) Gross Reproduction Rate
+(3) Net Reproduction Rate
+(4) Total Fertility Rate
+= 4
+~ This is the definition of the Total Fertility Rate: the sum of current age-specific fertility rates over ages 15–49. GRR and NRR count only daughters, and CBR is births per 1,000 population.
+
+Q 45 | gs | Polity, Economy & Governance
+Which of the following statements are correct?
+1. Population Surveys are included in List-II (State List) of the Constitution.
+2. Census, inquiries, surveys and statistics are included in List-I (Union List).
+3. Vital statistics including registration of births and deaths and some inquiries and statistics are included in List-III (Concurrent List).
+4. The Collection of Statistics Act, 2008 facilitates the collection of statistics on demographic aspects as well.
+Select the correct answer using the code given below:
+(1) 1 and 4 only
+(2) 2 and 3 only
+(3) 2, 3 and 4 only
+(4) 1, 2, 3 and 4
+= 3
+~ The Census (Entry 69) and inquiries, surveys and statistics for Union purposes (Entry 94) are in the Union List. Vital statistics, including registration of births and deaths (Entry 30), are in the Concurrent List. The Collection of Statistics Act, 2008 covers demographic statistics too. Population surveys are not a State List entry, so statement 1 is wrong.
+
+Q 46 | gs | Polity, Economy & Governance
+Which of the following statements regarding population ageing in India are correct?
+1. Older people are a valuable resource for the Indian society.
+2. Ageing is a natural phenomenon with opportunities and challenges.
+3. According to Census 2011, the number of 60+ years population is more than 100 million.
+4. Among the number of 60+ years persons, females outnumber males.
+Select the correct answer using the code given below:
+(1) 1, 2 and 3 only
+(2) 2, 3 and 4 only
+(3) 1 and 4 only
+(4) 1, 2, 3 and 4
+= 4
+~ Census 2011 counted about 104 million people aged 60 and above, roughly 53 million women and 51 million men, so women outnumber men in this group. Statements 1 and 2 reflect the official view of ageing in policy documents. All four statements are correct.
+
+Q 47 | gs | Polity, Economy & Governance
+Which of the following statements regarding population ageing are correct?
+1. Population ageing refers to an increasing median age in a population due to rising life expectancy and declining fertility rates.
+2. The United Nations agreed cut off is 60+ years to refer to the older/elderly population, whereas some countries have accepted the chronological age of 65 years as a definition of elderly or older person.
+3. Population ageing is poised to become one of the most significant social transformations of the twenty-first century.
+Select the correct answer using the code given below:
+(1) 1 and 2 only
+(2) 2 and 3 only
+(3) 1 and 3 only
+(4) 1, 2 and 3
+= 4
+~ Ageing means a rising median age, caused by longer life expectancy and lower fertility. The UN commonly uses 60+ as the cut-off for older persons, while many developed countries use 65. The UN itself calls population ageing one of the most significant social transformations of the 21st century, so all three statements are correct.
+
+Q 48 | gs | Polity, Economy & Governance
+Which one of the following compiles the Index of Industrial Production?
+(1) Central Statistical Office
+(2) Department for Promotion of Industry and Internal Trade
+(3) Department of Economic Affairs
+(4) Reserve Bank of India
+= 1
+~ The IIP is compiled and released monthly by the Central Statistics Office of MoSPI, now part of the National Statistical Office. DPIIT compiles the WPI, not the IIP.
+
+Q 49 | gs | Polity, Economy & Governance
+Which of the following statements about Population Census in India are correct?
+1. The first complete Population Census was conducted in 1881 on a uniform basis throughout the country.
+2. According to Census Act 1948, the Census must be conducted after every 10 years compulsorily.
+3. The Socio-Economic Caste Census (SECC) was conducted in 2011 in addition to the Population Census of 2011.
+Select the correct answer using the code given below:
+(1) 1 and 2 only
+(2) 2 and 3 only
+(3) 1 and 3 only
+(4) 1, 2 and 3
+= 3
+~ The first synchronous, complete Census covering the whole country was taken in 1881. The SECC was a separate exercise in 2011, alongside the regular Census. The Census Act, 1948 does not fix any periodicity: the decennial schedule is a convention, and the Centre notifies each Census. Statement 2 is therefore wrong.
+
+Q 50 | qa | Statistics & Data Interpretation
+Which of the following statements about sampling error are correct?
+1. The probability of Type-I error is called alpha and the probability of Type-II error is called beta.
+2. In a Type-I error, the Null Hypothesis should be accepted.
+3. Generally reducing the possibility of committing a Type-I error increases the possibility of committing a Type-II error.
+Select the correct answer using the code given below:
+(1) 1 and 2 only
+(2) 2 and 3 only
+(3) 1 and 3 only
+(4) 1, 2 and 3
+= 3
+~ P(Type I) = α and P(Type II) = β. For a fixed sample size, lowering α raises β. A Type-I error means rejecting a null hypothesis that is true, which is not the same as saying the null "should be accepted". Statement 2 is therefore wrong.
+
+Q 51 | qa | Statistics & Data Interpretation
+What are the sources of error in a survey that need to be controlled?
+1. Sampling error
+2. Researcher bias
+3. Problems with reliability and validity
+4. Oversight and other mistakes
+Select the correct answer using the code given below:
+(1) 1, 2 and 3 only
+(2) 2, 3 and 4 only
+(3) 1 and 4 only
+(4) 1, 2, 3 and 4
+= 4
+~ Survey results can be distorted by sampling error and by non-sampling errors: investigator or researcher bias, unreliable or invalid measurement, and simple oversights in recording or processing. All four need to be controlled.
+
+Q 52 | gs | Polity, Economy & Governance
+Which of the following are the objectives of National Population Policy, 2000?
+1. Address the unmet needs for contraception, health care infrastructure, and personal health care
+2. Provide integrated service delivery for basic reproductive and child health care
+3. Bring TFR to replacement levels by 2010 and achieve stable population by 2045
+4. Surpass China to be the world's largest democracy by 2024
+Select the correct answer using the code given below:
+(1) 1, 2 and 3
+(2) 1, 2 and 4
+(3) 1, 3 and 4
+(4) 2, 3 and 4
+= 1
+~ NPP 2000 has three objectives. The immediate one is to meet unmet needs for contraception and health infrastructure. The medium-term one is to bring TFR to replacement level by 2010 through integrated RCH services. The long-term one is to achieve a stable population by 2045. "Surpassing China" was never a policy objective.
+
+Q 53 | gs | Polity, Economy & Governance
+Consider the following statements:
+1. RBI can achieve monetary tightening by reducing the repo rate.
+2. RBI can reduce liquidity in the economy by reducing the cash-reserve ratio.
+Which of the statements given above is/are correct?
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 4
+~ Cutting the repo rate makes money cheaper, which eases policy rather than tightening it. Cutting the CRR frees bank funds and adds liquidity. Tightening would need these rates raised, so both statements are wrong.
+
+Q 54 | gs | Polity, Economy & Governance
+Which of the following levied by the Central Government on petrol and diesel are non-shareable with the States?
+1. Basic excise duty
+2. Additional excise duty
+3. Special additional excise duty
+Select the correct answer using the code given below:
+(1) 1 and 2 only
+(2) 2 and 3 only
+(3) 1 and 3 only
+(4) 1, 2 and 3
+= 2
+~ Basic excise duty is part of the divisible pool and is shared with States. The Additional Excise Duty (Road and Infrastructure Cess) and the Special Additional Excise Duty fall outside the divisible pool, so the Centre keeps them entirely.
+
+Q 55 | gs | Polity, Economy & Governance
+Consider the following:
+1. Petroleum products
+2. Alcoholic liquor for human consumption
+3. Tobacco and tobacco products
+How many of the above are currently being taxed under the GST regime?
+(1) None
+(2) Only one
+(3) Only two
+(4) All three
+= 2
+~ Tobacco and tobacco products are taxed under GST, along with a compensation cess and central excise. Alcoholic liquor for human consumption is constitutionally outside GST. Petroleum crude, diesel, petrol, ATF and natural gas will come under GST only from a date the GST Council recommends, and they are not taxed under it yet. So only one item qualifies.
+
+Q 56 | gs | Polity, Economy & Governance
+Which of the following are the features of GST?
+1. It is an origin-based tax.
+2. It is a destination-based tax.
+3. It is a consumption tax.
+4. It is a value added tax.
+Select the correct answer using the code given below:
+(1) 1, 2 and 3
+(2) 1, 2 and 4
+(3) 1, 3 and 4
+(4) 2, 3 and 4
+= 4
+~ GST is a destination-based consumption tax: the revenue goes to the State where goods or services are consumed. It is levied on value added at each stage, with input tax credit. Being destination-based, it is not an origin-based tax.
+
+Q 57 | gs | Polity, Economy & Governance
+Consider the following statements:
+1. The Fifteenth Finance Commission introduced a new parameter of demographic performance as a criterion for horizontal sharing.
+2. The Fifteenth Finance Commission used the need-based criterion like income-distance in determining horizontal sharing.
+Which of the statements given above is/are correct?
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 1
+~ The 15th Finance Commission added demographic performance (12.5% weight) as a new criterion to reward States that controlled population growth. UPSC's key treats statement 2 as incorrect, on the view that income distance is an equity (fiscal-capacity) criterion rather than a "need-based" one.
+
+Q 58 | gs | Polity, Economy & Governance
+The impact of population age structure on economic growth of GDP per capita can be captured by analyzing which of the following factors?
+1. Proportion of working age population in the total population
+2. Work Participation Rate
+3. Per-capita productivity
+Select the correct answer using the code given below:
+(1) 1 and 2 only
+(2) 2 and 3 only
+(3) 1 and 3 only
+(4) 1, 2 and 3
+= 1
+~ GDP per capita can be split into output per worker × workers per working-age person × the working-age share of the population. Age structure acts through the last two terms: the working-age share and the work participation rate. Productivity per worker is a separate driver, not part of the age-structure effect.
+
+Q 59 | gs | Polity, Economy & Governance
+Which of the following are indicators of debt vulnerability of a country?
+1. GDP
+2. Total Debt/GDP
+3. Short-term Debt to Total Debt Ratio
+4. Level of Foreign Exchange Reserves
+Select the correct answer using the code given below:
+(1) 1, 2 and 4
+(2) 1, 2 and 3
+(3) 2, 3 and 4
+(4) 1, 3 and 4
+= 3
+~ Debt vulnerability is judged with ratios: debt-to-GDP, the share of short-term debt, and how far foreign exchange reserves cover the debt. The absolute size of GDP alone says nothing about vulnerability.
+
+Q 60 | qa | Arithmetic
+The salary of an employee is ₹ 10,000. After four successive equal percentage rises in salary in four consecutive years, his salary becomes ₹ 14,641. What is the percentage rise in the salary in each year?
+(1) 8%
+(2) 9%
+(3) 10%
+(4) 11%
+= 3
+~ 14641/10000 = 1.4641 = (1.1)^4, so each yearly rise is 10%. Check: 10,000 → 11,000 → 12,100 → 13,310 → 14,641.
+
+Q 61 | qa | Arithmetic
+A number 44n, where n is a natural number, when divided by 500, leaves no remainder. What is the minimum value of n?
+(1) 500
+(2) 250
+(3) 125
+(4) 100
+= 3
+~ 500 = 2² × 5³ and 44 = 2² × 11 already supplies the factor 4, so n must supply 5³ = 125; the least such n is 125.
+
+Q 62 | qa | Arithmetic
+What is the sum of the largest and smallest numbers obtained by using the single digit prime numbers (each digit being used only once)?
+(1) 87678
+(2) 73573
+(3) 9998
+(4) 9889
+= 4
+~ The single-digit primes are 2, 3, 5 and 7. The largest number is 7532 and the smallest is 2357, and 7532 + 2357 = 9889.
+
+Q 63 | qa | Arithmetic
+If m is a positive integer such that (5m + 96) is divisible by m, then what is the number of possible values of m?
+(1) 13
+(2) 12
+(3) 11
+(4) 10
+= 2
+~ m always divides 5m, so m must divide 96. Since 96 = 2⁵ × 3, it has (5+1)(1+1) = 12 divisors, so m can take 12 values.
+
+Q 64 | qa | Reasoning
+If 9 # 13 = 4, 6 # 12 = 9, 7 # 21 = 10, then what is 7 # 17 equal to?
+(1) 6
+(2) 7
+(3) 8
+(4) 9
+= 1
+~ Add the two numbers, then add the digits of the sum: 9+13 = 22 → 4, 6+12 = 18 → 9, 7+21 = 28 → 10. So 7+17 = 24 → 2+4 = 6.
+
+Q 65 | qa | Arithmetic
+Let A, B and C be three non-zero distinct digits. Let x = A3B be a 3-digit number. When x is multiplied by B, the resulting number becomes C17B. How many are the possible values of A?
+(1) Four
+(2) Three
+(3) Two
+(4) One
+= 1
+~ B × B must end in B, so B is 1, 5 or 6. B = 1 cannot give a 4-digit product, and B = 6 leads to 15A + 1 = 25C, which has no digit solution. B = 5 gives 500A + 175 = 1000C + 175, so A = 2C. That allows (A, C) = (2,1), (4,2), (6,3) and (8,4), so A has four possible values.
+
+Q 66 | qa | Reasoning
+Directions: Each item contains a Question followed by two Statements. Choose (a) if the Question can be answered by one of the Statements alone but not by the other; (b) if the Question can be answered by either Statement alone; (c) if the Question can be answered by using both the Statements together, but cannot be answered by using either Statement alone; (d) if the Question cannot be answered even by using both Statements together.
+Question: What is the value of the positive integer m?
+Statement-I: The least common multiple of m and 31 is 1147.
+Statement-II: The greatest common divisor of m and 31 is 1.
+(1) (a)
+(2) (b)
+(3) (c)
+(4) (d)
+= 3
+~ 1147 = 31 × 37, so Statement I allows m = 37 or m = 1147. Statement II alone only says m is not a multiple of 31. Together they rule out 1147, so m = 37. Both statements are needed.
+
+Q 67 | qa | Reasoning
+Directions: Each item contains a Question followed by two Statements. Choose (a) if the Question can be answered by one of the Statements alone but not by the other; (b) if the Question can be answered by either Statement alone; (c) if the Question can be answered by using both the Statements together, but cannot be answered by using either Statement alone; (d) if the Question cannot be answered even by using both Statements together.
+Question: What is the annual growth rate of a given population?
+Statement-I: The population is 200000 at the end of the year 2021.
+Statement-II: The population is 204000 at the end of the year 2022.
+(1) (a)
+(2) (b)
+(3) (c)
+(4) (d)
+= 3
+~ A growth rate needs two populations a year apart. Each statement gives only one figure, but together they give (204000 − 200000)/200000 = 2% a year.
+
+Q 68 | qa | Reasoning
+Directions: Each item contains a Question followed by two Statements. Choose (a) if the Question can be answered by one of the Statements alone but not by the other; (b) if the Question can be answered by either Statement alone; (c) if the Question can be answered by using both the Statements together, but cannot be answered by using either Statement alone; (d) if the Question cannot be answered even by using both Statements together.
+In a graduate course, students must opt one or more subjects among Statistics, Economics and Mathematics.
+Question: What is the number of students who opted two or more subjects?
+Statement-I: 30% opted only Statistics, 35% opted only Economics and 25% opted only Mathematics.
+Statement-II: 10 students opted all the three subjects.
+(1) (a)
+(2) (b)
+(3) (c)
+(4) (d)
+= 4
+~ Statement I shows that 10% took two or more subjects, but the total number of students is never given. Knowing that 10 students took all three does not give that total, because the number who took exactly two is unknown. So even both statements together cannot give the count.
+
+Q 69 | qa | Reasoning
+Directions: Each item contains a Question followed by two Statements. Choose (a) if the Question can be answered by one of the Statements alone but not by the other; (b) if the Question can be answered by either Statement alone; (c) if the Question can be answered by using both the Statements together, but cannot be answered by using either Statement alone; (d) if the Question cannot be answered even by using both Statements together.
+A family comprises 3 women.
+Question: How is the youngest related to the eldest?
+Statement-I: Two of them are mothers in the family.
+Statement-II: Two of them are daughters in the family.
+(1) (a)
+(2) (b)
+(3) (c)
+(4) (d)
+= 3
+~ With two mothers and two daughters among only three women, the middle woman must be both a mother and a daughter. That makes a three-generation chain of grandmother, mother and daughter, so the youngest is the eldest's granddaughter. Neither statement alone fixes this chain.
+
+Q 70 | qa | Reasoning
+Directions: Each item contains a Question followed by two Statements. Choose (a) if the Question can be answered by one of the Statements alone but not by the other; (b) if the Question can be answered by either Statement alone; (c) if the Question can be answered by using both the Statements together, but cannot be answered by using either Statement alone; (d) if the Question cannot be answered even by using both Statements together.
+P, Q, R and S are four brothers.
+Question: What is the order of their ages?
+Statement-I: Average age of P and S is equal to average age of Q and R.
+Statement-II: Average age of P and Q is greater than average age of R and S.
+(1) (a)
+(2) (b)
+(3) (c)
+(4) (d)
+= 4
+~ From P + S = Q + R and P + Q > R + S, we only get P > R and Q > S. How P compares with Q, or R with S, is still unknown, so the full order of ages cannot be found.
+
+Q 71 | qa | Arithmetic
+If * indicates '+' or '×', then what is the maximum value of 1 * 2 * 3 * 4 * 5?
+(1) 62
+(2) 81
+(3) 120
+(4) 121
+= 4
+~ Multiplying by 1 adds nothing, so it is better to add the 1 and multiply the rest: 1 + 2 × 3 × 4 × 5 = 1 + 120 = 121. This is the largest value possible.
+
+Q 72 | qa | Arithmetic
+How many 2-digit numbers are there in all that get increased by 45 on reversing the digits?
+(1) 2
+(2) 3
+(3) 4
+(4) 5
+= 3
+~ For the number 10a + b, reversing the digits adds 9(b − a). Setting this to 45 gives b − a = 5, so the numbers are 16, 27, 38 and 49. That makes four numbers.
+
+Q 73 | qa | Arithmetic
+Let P be the difference between the two 3-digit numbers ABC and CBA. Consider the following statements in respect of P:
+1. If the value of B is changed, then the value of P changes.
+2. P is divisible by 9.
+3. P is divisible by 11.
+Which of the statements given above are correct?
+(1) 1 and 2 only
+(2) 2 and 3 only
+(3) 1 and 3 only
+(4) 1, 2 and 3
+= 2
+~ ABC − CBA = 99(A − C). B cancels out, so changing it does not change P, and statement 1 is false. Since 99 = 9 × 11, P is divisible by both 9 and 11.
+
+Q 74 | qa | Arithmetic
+Suppose n is a fixed positive integer. If x is the largest value of the remainder and y is the smallest value of the remainder when n divides any positive integer, then what is (x − y) equal to?
+(1) n
+(2) n − 1
+(3) n − 2
+(4) 1
+= 2
+~ When dividing by n, the remainder can be anything from 0 to n − 1. So x = n − 1, y = 0, and x − y = n − 1.
+
+Q 75 | qa | Arithmetic
+What is the maximum value of the sum of number of Sundays, number of Mondays and number of Tuesdays which fall in three consecutive years?
+(1) 468
+(2) 469
+(3) 470
+(4) 471
+= 4
+~ Three consecutive years can include at most one leap year, giving 366 + 365 + 365 = 1096 days. That is 156 full weeks plus 4 extra consecutive days. Each weekday occurs 156 times, and the 4 extra days can cover Sunday, Monday and Tuesday, so the maximum is 3 × 156 + 3 = 471.
+
+Q 76 | qa | Arithmetic
+The salary of X is 10% lower than that of Y. The salary of Y is 20% more than that of Z. The salary of Z is 30% lower than that of W. By how much per cent is the salary of X less than that of W?
+(1) 42.4
+(2) 32.625
+(3) 25
+(4) 24.4
+= 4
+~ Take W = 100. Then Z = 70, Y = 1.2 × 70 = 84 and X = 0.9 × 84 = 75.6. So X is 24.4% less than W.
+
+Q 77 | qa | Statistics & Data Interpretation
+Consider the following table for the next two items:
+Country — Population (in million) — GNP (in billion rupees) — Expenditure on health as percentage of GNP
+P — 50 — 400 — 3.5
+Q — 55 — 500 — 3.0
+R — 60 — 350 — 5.0
+S — 50 — 300 — 4.5
+T — 65 — 400 — 4.0
+In which one of the following countries is per person expenditure on health, expressed in rupees, the third highest?
+(1) P
+(2) Q
+(3) R
+(4) S
+= 2
+~ Health spending per person = GNP × % ÷ population, which gives about R 29.2, P 28.0, Q 27.3, S 27.0 and T 24.6 (in hundreds of rupees). Q is third highest.
+
+Q 78 | qa | Statistics & Data Interpretation
+(Refer to the table given in Q 77.)
+If Countries Q and S spend equal number of units of their currencies on health, then what is the ratio of the rupee value of 1 unit of currency of Country Q to the rupee value of 1 unit of currency of Country S?
+(1) 1 : 1
+(2) 9 : 10
+(3) 10 : 9
+(4) None of the above
+= 3
+~ In rupees, Q spends 3% of 500 = 15 billion and S spends 4.5% of 300 = 13.5 billion. If both spend the same number of currency units, the value of one unit is in the ratio 15 : 13.5 = 10 : 9.
+
+Q 79 | qa | Statistics & Data Interpretation
+Consider the following for the next two items: In a cricket match, Sri Lanka playing against India scored in the following manner:
+Partnership — 1st wicket — 2nd wicket — 3rd wicket — 4th wicket — 5th wicket
+Runs scored — 12 — 22 — 14 — 12 — 16
+It may be noted that no extra runs were conceded during their partnerships.
+What could be the average runs scored by the first five batsmen?
+(1) 9.6
+(2) 12.0
+(3) 15.2
+(4) Cannot be determined due to insufficient data
+= 4
+~ Five partnerships involve up to seven batsmen, and the table does not show how each partnership's runs were split. So the total scored by the first five batsmen alone cannot be found.
+
+Q 80 | qa | Statistics & Data Interpretation
+(Refer to the partnership table given in Q 79.)
+What could be the minimum average runs scored by the first four batsmen if one of the openers got out at the end of the 4th wicket partnership?
+(1) 10
+(2) 12
+(3) 16
+(4) Cannot be determined due to insufficient data
+= 2
+~ The opener batted through the first four partnerships, worth 12 + 22 + 14 + 12 = 60 runs, alongside batsmen 2, 3, 4 and 5. The only one of these runs not scored by the first four batsmen is batsman 5's share of the 4th partnership, which is at most 12. So the first four scored at least 48 runs, an average of 12.
+
+Q 81 | qa | Statistics & Data Interpretation
+If standard error of a set of 100 observations was found to be 0.04, then what is the population variance of data set?
+(1) 1.04
+(2) 0.4
+(3) 0.24
+(4) 0.16
+= 4
+~ SE = σ/√n, so σ = 0.04 × √100 = 0.4 and the variance is 0.4² = 0.16.
+
+Q 82 | qa | Statistics & Data Interpretation
+A sample of size 20 was taken from a population of size 101 with variance 5. What is the standard error of sample mean?
+(1) 0.5
+(2) 0.45
+(3) 0.19
+(4) 0.16
+= 2
+~ The population is finite, so the finite population correction applies: SE = √[(σ²/n)·(N − n)/(N − 1)] = √[(5/20)(81/100)] = 0.5 × 0.9 = 0.45.
+
+Q 83 | qa | Statistics & Data Interpretation
+Consider the following statements:
+1. Wholesale Price Index can measure the cost of living.
+2. Index of Industrial Production can measure productivity.
+Which of the statements given above is/are correct?
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 4
+~ The cost of living is measured by consumer price indices (retail prices), not by the WPI. The IIP measures the volume of industrial output, not productivity (output per unit of input). So both statements are wrong.
+
+Q 84 | qa | Statistics & Data Interpretation
+Which of the following do not need current year quantity as weights for construction of index numbers?
+1. Laspeyres method
+2. Drobish-Bowley method
+3. Fisher's method
+Select the correct answer using the code given below:
+(1) 1 only
+(2) 1 and 2
+(3) 1 and 3
+(4) 2 and 3
+= 1
+~ Laspeyres uses only base-year quantities as weights. Drobish-Bowley (the arithmetic mean of Laspeyres and Paasche) and Fisher (their geometric mean) both include Paasche's index, which uses current-year quantities.
+
+Q 85 | qa | Statistics & Data Interpretation
+Which of the following index numbers are based on the principle of geometric mean?
+(1) Kelly's Index number
+(2) Fisher's Index number
+(3) Drobish-Bowley Index number
+(4) Marshall-Edgeworth Index number
+= 2
+~ Fisher's ideal index is the geometric mean of the Laspeyres and Paasche indices. Drobish-Bowley uses their arithmetic mean, and Marshall-Edgeworth and Kelly use averaged or fixed quantity weights.
+
+Q 86 | qa | Arithmetic
+What is the average of all prime numbers that lie between 100 and 120?
+(1) 104.0
+(2) 106.6
+(3) 108.4
+(4) 105.8
+= 2
+~ The primes between 100 and 120 are 101, 103, 107, 109 and 113. Their sum is 533, and 533/5 = 106.6.
+
+Q 87 | qa | Statistics & Data Interpretation
+If σx and σy are the standard deviations of two correlated random variables X and Y, and w = σx/σy + σy/σx + 1, then what is the minimum value of w?
+(1) 1
+(2) 2
+(3) 3
+(4) 16
+= 3
+~ For any positive t, t + 1/t ≥ 2 (AM–GM), with equality when σx = σy. So the minimum value of w is 2 + 1 = 3.
+
+Q 88 | qa | Statistics & Data Interpretation
+If r = √2/3 is simple correlation between two variables X and Y, then standard error in estimating Y for given X when Var(Y) = 7 is:
+(1) 5/3
+(2) √7/3
+(3) 7/3
+(4) 3/7
+= 3
+~ The standard error of estimate of Y on X is σy√(1 − r²) = √7 × √(1 − 2/9) = √7 × √7/3 = 7/3.
+
+Q 89 | qa | Statistics & Data Interpretation
+In a frequency distribution with coefficient of variation 10, Karl Pearson's coefficient of skewness 0.05 and standard deviation 2; the value of sum of mean and mode is:
+(1) 39.9
+(2) 39
+(3) 29.9
+(4) 21
+= 1
+~ CV = 100σ/mean = 10 gives mean = 20. Pearson's skewness (mean − mode)/σ = 0.05 gives mean − mode = 0.1, so mode = 19.9 and mean + mode = 39.9.
+
+Q 91 | comp | Computer Fundamentals
+Which of the following malicious software replicate themselves through infection?
+1. Worms
+2. Trojan Horse
+3. Virus
+4. Rootkit
+Select the correct answer using the code given below:
+(1) 1, 2 and 3
+(2) 1, 2 and 4
+(3) 1, 3 and 4
+(4) 2, 3 and 4
+= 3
+~ Worms and viruses copy themselves to spread from system to system, and the key groups rootkits with them as infecting malware. A Trojan horse does not replicate on its own; it depends on the user installing it as a seemingly useful program, so every option with 2 is ruled out.
+
+Q 92 | comp | Computer Fundamentals
+In Internet the URL (Uniform Resource Locator) is used to:
+(1) fetch web address
+(2) find hypertext documents
+(3) perform instant messaging
+(4) find address of the search engine
+= 1
+~ A URL is the address of a resource on the web; the browser uses it to locate and fetch that web address. It is not a messaging tool and is not limited to search-engine addresses.
+
+Q 93 | comp | Computer Fundamentals
+Utility software is a small program that provides additional capabilities to the operating system. Which of the following are utility software?
+1. System profiler
+2. Debugger
+3. Backup
+4. Virus scanner
+Select the correct answer using the code given below:
+(1) 1, 2 and 3
+(2) 1, 2 and 4
+(3) 1, 3 and 4
+(4) 2, 3 and 4
+= 3
+~ System profilers, backup programs and virus scanners are standard utilities that help maintain and protect the system. A debugger is a programming (development) tool used to find errors in code, not a system utility.
+
+Q 94 | comp | Computer Fundamentals
+In a cloud computing environment, the partitioning of single physical server into multiple logical servers is generally termed as:
+(1) Public cloud
+(2) Hybrid cloud
+(3) Private cloud
+(4) Virtualization
+= 4
+~ Virtualization uses a hypervisor to divide one physical machine into several independent virtual (logical) servers. Public, private and hybrid are cloud deployment models, not partitioning techniques.
+
+Q 95 | comp | Computer Fundamentals
+The device used to read the characters written on the cheques is:
+(1) Barcode reader
+(2) OCR device
+(3) OMR device
+(4) MICR device
+= 4
+~ The cheque number and bank codes on cheques are printed in magnetic ink, which is read by a Magnetic Ink Character Recognition (MICR) device. OMR reads marked bubbles and barcode readers read barcodes.
+
+Q 96 | comp | Computer Fundamentals
+Two-dimensional pattern of dark rectangles are QR codes that have become popular nowadays. What does "QR" stand for in QR codes?
+(1) Quotient Redundant
+(2) Quality Representation
+(3) Quick Response
+(4) Quantum Reliable
+= 3
+~ QR stands for Quick Response, a 2D matrix barcode designed so that it can be decoded quickly by scanners and phone cameras.
+
+Q 97 | comp | Computer Fundamentals
+Which shortcut key is used for pasting text from clipboard?
+(1) Ctrl+X
+(2) Ctrl+V
+(3) Ctrl+C
+(4) Ctrl+D
+= 2
+~ Ctrl+V pastes the clipboard contents. Ctrl+X cuts and Ctrl+C copies text to the clipboard.
+
+Q 98 | comp | Computer Fundamentals
+In the context of computer graphics, which of the following are Raster formats?
+1. JPEG
+2. TIFF
+3. SVG
+4. PNG
+Select the correct answer using the code given below:
+(1) 1, 2 and 3
+(2) 1, 2 and 4
+(3) 1, 3 and 4
+(4) 2, 3 and 4
+= 2
+~ JPEG, TIFF and PNG store images as grids of pixels, so they are raster (bitmap) formats. SVG (Scalable Vector Graphics) describes shapes mathematically and is a vector format.
+
+Q 99 | comp | Computer Fundamentals
+Which of the following are correct regarding a debugger?
+1. Step-by-step execution of program.
+2. Back tracking for checking the previous steps.
+3. Stopping the execution of the program until the errors are corrected.
+Select the correct answer using the code given below:
+(1) 1 and 2 only
+(2) 2 and 3 only
+(3) 1 and 3 only
+(4) 1, 2 and 3
+= 4
+~ A debugger lets the programmer run code one step at a time, trace back through earlier steps (call stack, previous states), and halt execution at breakpoints while errors are found and fixed. All three features describe a debugger.
+
+Q 100 | comp | Computer Fundamentals
+Which one of the following is the extension used for MS PowerPoint files?
+(1) .doc
+(2) .cpp
+(3) .ppt
+(4) .pwpt
+= 3
+~ PowerPoint presentations use the .ppt extension (.pptx in newer versions). .doc is for Word documents and .cpp for C++ source files.
+
+Q 101 | gs | History & Geography
+Which one of the following metals is extracted from monazite sand found in plenty in India?
+(1) Gold
+(2) Thorium
+(3) Uranium
+(4) Copper
+= 2
+~ Monazite is a phosphate mineral rich in thorium and rare-earth elements. India's coastal sands, especially in Kerala, hold some of the world's largest monazite deposits, which makes them a major source of thorium.
+
+Q 102 | gs | History & Geography
+The Amarkantak Hills is the source of two rivers flowing in two different directions. They are:
+(1) Betwa and Tapi
+(2) Narmada and Son
+(3) Narmada and Mahanadi
+(4) Tapi and Son
+= 2
+~ Both the Narmada and the Son rise at Amarkantak. The Narmada flows west to the Arabian Sea, and the Son flows north-east to join the Ganga.
+
+Q 103 | gs | History & Geography
+Consider the following pairs:
+Reservoir — State
+1. Ghataprabha — Telangana
+2. Gandhi Sagar — Madhya Pradesh
+3. Indira Sagar — Andhra Pradesh
+4. Maithon — Chhattisgarh
+How many of the pairs given above is/are correctly matched?
+(1) Only one pair
+(2) Only two pairs
+(3) Only three pairs
+(4) All four pairs
+= 1
+~ Only Gandhi Sagar (on the Chambal) is correctly placed in Madhya Pradesh. Ghataprabha is in Karnataka, Indira Sagar (on the Narmada) is in Madhya Pradesh, and Maithon (on the Barakar) is in Jharkhand.
+
+Q 104 | gs | History & Geography
+"The trees have specially adapted aerial and salt-filtering roots; and their seeds germinate in fruits while still attached to parent plants." These trees are most abundantly found in:
+(1) Mangrove forests
+(2) Thorn and scrub forests
+(3) Tropical deciduous forests
+(4) Tropical rain forests
+= 1
+~ Aerial breathing roots (pneumatophores), salt filtration and vivipary (seeds germinating on the parent tree) are features of mangroves. Mangroves grow in saline tidal coastal wetlands such as the Sundarbans.
+
+Q 105 | gs | History & Geography
+Consider the following pairs:
+1. Nokrek Biosphere — Garo Hills
+2. Loktak Lake — Barail Range
+3. Namdapha National Park — Dafla Hills
+How many of the pairs given above is/are correctly matched?
+(1) None of the pairs
+(2) Only one pair
+(3) Only two pairs
+(4) All three pairs
+= 2
+~ Nokrek Biosphere Reserve is in the Garo Hills of Meghalaya, so pair 1 is correct. Loktak Lake lies in the Manipur valley, not the Barail Range. Namdapha is in the Patkai range region of eastern Arunachal Pradesh, not the Dafla Hills, so only one pair matches.
+
+Q 106 | gs | Polity, Economy & Governance
+Which of the following features is the most approximate characterization of India's political system?
+(1) Parliamentary-Federal
+(2) Presidential-Federal
+(3) Parliamentary-Unitary
+(4) Presidential-Unitary
+= 1
+~ India has a parliamentary form of government, with the executive responsible to the Lok Sabha, and power is divided between the Union and the States. That makes it best described as parliamentary-federal, though with a unitary bias.
+
+Q 107 | gs | Polity, Economy & Governance
+Which among the following fundamental rights is/are available to aliens along with citizens of India?
+1. Right to freedom of speech and expression
+2. Right to equality before law
+3. Cultural and educational rights
+Select the correct answer using the code given below:
+(1) 1 only
+(2) 2 only
+(3) 2 and 3
+(4) 1 and 3
+= 2
+~ Article 14 guarantees equality before law to "any person", so it covers foreigners too. Article 19 freedoms (including speech) and the cultural and educational rights of Articles 29–30 are available only to citizens.
+
+Q 108 | gs | Polity, Economy & Governance
+With reference to the International Court of Justice, which of the following is/are correct?
+1. It has compulsory jurisdiction all over the world
+2. It is a major organ of the United Nations
+Select the correct answer using the code given below:
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 2
+~ The ICJ is the principal judicial organ of the UN. Its jurisdiction in contentious cases depends on states' consent (special agreement, treaty clauses or optional-clause declarations), so it has no universal compulsory jurisdiction.
+
+Q 109 | gs | Polity, Economy & Governance
+Which one among the following parts of the Constitution of India embodies the concept of Panchayati Raj System?
+(1) Preamble
+(2) Fundamental Duties
+(3) Directive Principles of State Policy
+(4) First Schedule
+= 3
+~ Article 40, a Directive Principle of State Policy, directs the State to organise village panchayats as units of self-government. The 73rd Amendment later gave them constitutional status.
+
+Q 110 | gs | Polity, Economy & Governance
+Article 1 of the Indian Constitution describes India as a:
+(1) Federation
+(2) Confederation
+(3) Union of States
+(4) Unitary State
+= 3
+~ Article 1(1) states that "India, that is Bharat, shall be a Union of States". The term signals that the federation was not formed by an agreement of states and that states have no right to secede.
+
+Q 111 | gs | Polity, Economy & Governance
+What are the "White Label Automated Teller Machines"?
+(1) Those owned and operated by Scheduled Commercial Banks
+(2) Those owned and operated by private non-banking firms
+(3) Those set up and operated in remote and not so easily accessible areas
+(4) Small and lightweight ATMs which can be carried and operated by Banking Correspondents
+= 2
+~ White Label ATMs are set up, owned and operated by non-bank entities authorised by the RBI, such as India1 Money or Hitachi. They carry no bank's branding, unlike bank-owned ATMs.
+
+Q 112 | gs | Polity, Economy & Governance
+With the increase in the bank rate by the RBI:
+(1) credit will become cheaper
+(2) the terms of credit will remain unaffected
+(3) credit will become costlier
+(4) the terms of inter-bank credit will become cheaper
+= 3
+~ The bank rate is the rate at which the RBI lends to commercial banks over the long term. Raising it increases banks' cost of funds, which they pass on as higher lending rates, so credit becomes costlier.
+
+Q 113 | gs | Polity, Economy & Governance
+In India, which one of the following is responsible for price stability?
+(1) Department of Consumer Affairs
+(2) Expenditure Management Commission
+(3) Financial Stability and Development Council
+(4) Reserve Bank of India
+= 4
+~ Under the amended RBI Act (flexible inflation targeting), the RBI's Monetary Policy Committee has the primary objective of maintaining price stability. Its target is 4% CPI inflation, within a band of 2–6%.
+
+Q 114 | gs | Polity, Economy & Governance
+Incremental capital-output ratio is a measure of which of the following?
+(1) Economic growth of the economy
+(2) Aggregate capital intensity of production
+(3) Productivity of the economy
+(4) Export-competitiveness of the economy
+= 3
+~ ICOR is the additional capital needed to produce one more unit of output. It measures how productively (efficiently) the economy uses investment, and a lower ICOR means higher productivity of capital.
+
+Q 115 | gs | Polity, Economy & Governance
+In the context of economy, the term "capital goods" refers to:
+(1) any asset
+(2) any durable good that is owned for pleasure or income
+(3) any durable or non-durable good that helps to increase the productivity of labour
+(4) any commodity which is used to produce goods and services including itself
+= 4
+~ Capital goods are produced means of production, such as machines and tools, that are used to make other goods and services and can even help produce more capital goods. They are not consumed for their own sake.
+
+Q 116 | gs | Current Affairs
+Parliament has recently passed the Registration of Births and Deaths (Amendment) Bill, 2023. Consider the following statements in respect of the Bill:
+1. The Bill makes it obligatory for States to register births and deaths on the Central Civil Registration System (CRS) portal and to share the data with the Registrar General of India, which functions under the Union Home Ministry.
+2. The Bill introduces the concept of digital birth certificates and intends to serve as a comprehensive document for multiple purposes.
+Which of the statements given above is/are correct?
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 3
+~ The 2023 amendment requires states to register births and deaths on the Centre's CRS portal and share the data with the Registrar General of India under the Home Ministry. It also creates digital birth certificates that serve as a single document for purposes such as school admission, jobs and passports.
+
+Q 117 | gs | Current Affairs
+The Union Ministry of Jal Shakti recently released the findings of India's first Water Bodies Census, which provides a comprehensive database of ponds, tanks, lakes and reservoirs in the country. Which of the following are the key findings?
+1. More than 24 lakh water bodies have been enumerated.
+2. Among the different types of water bodies, reservoirs constitute the majority.
+3. West Bengal has the highest number of ponds and reservoirs.
+Select the correct answer using the code given below:
+(1) 1 and 2 only
+(2) 2 and 3 only
+(3) 1 and 3 only
+(4) 1, 2 and 3
+= 3
+~ The census counted over 24 lakh water bodies, and West Bengal led the states in ponds and reservoirs. Ponds, not reservoirs, made up the large majority of the water bodies, so statement 2 is wrong.
+
+Q 118 | gs | Current Affairs
+The first Methane-fuelled space rocket was launched by:
+(1) India
+(2) China
+(3) Russia
+(4) The United States of America
+= 2
+~ In July 2023 China's private company LandSpace put the methane–liquid oxygen Zhuque-2 rocket into orbit. It was the first methane-fuelled rocket in the world to reach orbit.
+
+Q 119 | gs | Current Affairs
+Consider the following pairs in respect of the 69th National Film Awards:
+1. Best Feature Film — Rocketry: The Nambi Effect
+2. Best Hindi Film — Sardar Udham
+3. Best Actor — Allu Arjun
+Which of the above pairs are correctly matched?
+(1) 1 and 2 only
+(2) 2 and 3 only
+(3) 1 and 3 only
+(4) 1, 2 and 3
+= 4
+~ At the 69th National Film Awards (announced in 2023), "Rocketry: The Nambi Effect" won Best Feature Film and "Sardar Udham" won Best Hindi Film. Allu Arjun won Best Actor for "Pushpa: The Rise", so all three pairs are correct.
+
+Q 120 | gs | Current Affairs
+Consider the following statements in respect of Chandrayaan:
+1. Landing site of Chandrayaan-3 on the lunar south pole is named as "Shiv Shakti Point".
+2. Crash site of Chandrayaan-2 is named as "Tiranga Point".
+3. Lander (Vikram) is a six-legged vehicle while Rover (Pragyan) is a four-legged vehicle.
+Which of the statements given above are correct?
+(1) 1 and 2 only
+(2) 2 and 3 only
+(3) 1 and 3 only
+(4) 1, 2 and 3
+= 1
+~ In August 2023 the Chandrayaan-3 landing spot was named "Shiv Shakti Point" and the spot where Chandrayaan-2's lander crashed was named "Tiranga Point". Statement 3 is wrong because Vikram is a four-legged lander and Pragyan is a six-wheeled rover.
