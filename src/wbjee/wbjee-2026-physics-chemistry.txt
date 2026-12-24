@@ -1,0 +1,743 @@
+# WBJEE 2026 Physics & Chemistry (Paper II), held 24 May 2026 (2 pm to 4 pm): WBJEEB's own question booklet (Set D; wbjeeb.nic.in old question papers) with WBJEEB's final answer key of 17 June 2026 for Set D. Withdrawn and left out: 9.
+
+Q 1 | phy | Electricity & Magnetism
+A circular coil, carrying current, has radius R. The distance from the centre of the coil on the axis where the magnetic induction will be 1/27 th of its value at the centre of the coil is
+(1) 2√2 R
+(2) 3√2 R
+(3) 3R
+(4) 2√3 R
+= 1
+~ On the axis B(x) = μ₀IR²/[2(R² + x²)^(3/2)] and at the centre B₀ = μ₀I/(2R), so B/B₀ = R³/(R² + x²)^(3/2). Setting this to 1/27 gives (R² + x²)^(3/2) = 27R³, so R² + x² = 9R², x² = 8R² and x = 2√2 R.
+
+Q 2 | phy | Properties of Matter & Thermodynamics
+Two spherical soap bubbles of radii r₁ and r₂ in vaccum coalesce under isothermal condition. The newly formed bubble has a radius (r) given by
+(1) r₁ + r₂
+(2) (r₁ + r₂)/2
+(3) r₁r₂/(r₁ + r₂)
+(4) √(r₁² + r₂²)
+= 4
+~ In vacuum the gas pressure inside a bubble is only the excess pressure 4T/r. Isothermally the total PV is conserved: (4T/r₁)(4πr₁³/3) + (4T/r₂)(4πr₂³/3) = (4T/r)(4πr³/3). This reduces to r₁² + r₂² = r², so r = √(r₁² + r₂²).
+
+Q 3 | phy | Electricity & Magnetism
+A square of side L lies in the x–y plane, where the magnetic field is given by B = B₀(2î + 3ĵ + 4k̂) where B₀ is constant. The magnetic flux passing through the square is
+(1) 5 B₀L²
+(2) 2 B₀L²
+(3) 3 B₀L²
+(4) 4 B₀L²
+= 4
+~ A square in the x–y plane has area vector A = L² k̂. Flux Φ = B·A = B₀(2î + 3ĵ + 4k̂)·L²k̂; only the z-component contributes, so Φ = 4B₀L².
+
+Q 4 | phy | Electricity & Magnetism
+A resistor of resistance 'R' draws power 'P' when connected to an AC source. If an inductance is now placed in series with R, such that the impedance of the circuit becomes 'Z', the power drawn will be
+(1) P(R/Z)
+(2) P(R/Z)³
+(3) P(R/Z)²
+(4) P√(Z/R)
+= 3
+~ With R alone, P = V²/R. With the inductor, I = V/Z and only the resistor dissipates power: P′ = I²R = V²R/Z² = (V²/R)(R²/Z²) = P(R/Z)².
+
+Q 5 | phy | Modern Physics & Electronics
+A radioactive element ²⁴²₉₂X emits two α-particles, one electron and two positrons. The transformed nucleus is represented by ²³⁴ₚY. The value of P is
+(1) 85
+(2) 87
+(3) 92
+(4) 96
+= 2
+~ Each α removes 4 in mass number and 2 in charge: A = 242 − 8 = 234, Z = 92 − 4 = 88. Emitting an electron (β⁻) raises Z by 1 → 89; each positron (β⁺) lowers Z by 1, so two positrons give 89 − 2 = 87. P = 87.
+
+Q 6 | phy | Modern Physics & Electronics
+The I-V characteristics graph shown below is exhibited by
+! img/wbjee26-phy-chem-q006.png
+(1) LED
+(2) Zener diode
+(3) Photodiode
+(4) Solar cell
+= 4
+~ The curve lies where V is positive while the current I is negative, i.e. the device delivers current against its own voltage — it acts as a source of power. That is the characteristic of a solar cell (drawn here with V on the vertical axis), which works with no external bias and supplies power to a load.
+
+Q 7 | phy | Electricity & Magnetism
+The magnetic moment of an iron bar is M. It is now bent in such a way that it forms an arc section of a circle subtending an angle of 60° at the centre. The magnetic moment of the arc section is
+(1) 3M/π
+(2) 4M/π
+(3) M/π
+(4) 2M/π
+= 1
+~ M = m·L for a bar of length L and pole strength m. Bending into an arc of angle π/3 gives radius r = L/(π/3) = 3L/π. The new moment uses the straight-line distance between the poles, the chord 2r sin30° = r = 3L/π. So M′ = m·3L/π = 3M/π.
+
+Q 8 | phy | Electricity & Magnetism
+A simple pendulum of length l has a bob of mass m, with a charge q. On it a vertical sheet of charge, with surface charge density 'σ' passes through the point of suspension. At equilibrium, if the string makes an angle θ with the vertical, then
+(1) tanθ = σq/(2ε₀mg)
+(2) tanθ = σq/(ε₀mg)
+(3) cotθ = σq/(2ε₀mg)
+(4) cotθ = σq/(ε₀mg)
+= 1
+~ An infinite sheet gives a uniform horizontal field E = σ/(2ε₀), so the bob feels a horizontal force qσ/(2ε₀) and weight mg. Balancing with the tension: T sinθ = qσ/(2ε₀), T cosθ = mg, hence tanθ = σq/(2ε₀mg).
+
+Q 10 | phy | Modern Physics & Electronics
+The inputs to a digital circuit are as shown below. The output Y is
+! img/wbjee26-phy-chem-q010.png
+(1) A + B + C̄
+(2) (A + B)C̄
+(3) Ā + B̄ + C̄
+(4) Ā + B̄ + C
+= 3
+~ A and B go into a NAND gate (AND with output bubble), giving (AB)‾ = Ā + B̄ by De Morgan. C goes through a NOT gate, giving C̄. The OR gate adds them: Y = Ā + B̄ + C̄.
+
+Q 11 | phy | Electricity & Magnetism
+Consider a fuse wire of length l and radius r. The time of heating (t) for passing the maximum current will depend on
+(1) t ∝ r²l
+(2) t ∝ r³l²
+(3) t ∝ r⁴l⁰
+(4) t ∝ r²l³
+= 3
+~ Heat produced I²Rt = I²ρl t/(πr²) must raise the wire's temperature, needing heat m s Δθ = (πr²l)d s Δθ. Equating: t = π²r⁴ d s Δθ/(I²ρ). The length cancels, so for a given current t ∝ r⁴ l⁰.
+
+Q 12 | phy | Waves & Optics
+The equation of a transverse wave is y = y₀ sin 2π(ft − x/λ). If the maximum particle velocity be four times that of wave velocity then
+(1) λ = πy₀/4
+(2) λ = πy₀/2
+(3) λ = πy₀
+(4) λ = 2πy₀
+= 2
+~ Maximum particle velocity = ωy₀ = 2πf y₀; wave velocity = fλ. Setting 2πf y₀ = 4fλ gives λ = 2πy₀/4 = πy₀/2.
+
+Q 13 | phy | Waves & Optics
+A ray of light travelling in air is incident on one face of a parallel glass slab of thickness t and refractive index μ at an angle of incidence i. Total time spent by the ray inside the slab is
+(1) μ²t/(c√(1 − μ² sin i))
+(2) μt/(c√(μ² − sin²i))
+(3) μ²t/(c√(μ² − sin²i))
+(4) t/(c√(μ² − sin²i))
+= 3
+~ Snell's law: sin r = sin i/μ, so cos r = √(μ² − sin²i)/μ. Path inside = t/cos r, speed = c/μ, so time = μt/(c cos r) = μt·μ/(c√(μ² − sin²i)) = μ²t/(c√(μ² − sin²i)).
+
+Q 14 | phy | Mechanics
+A uniform rod AB is suspended from a point P, at a variable distance x, from A, as shown in figure. To make the rod horizontal, a mass 'm' is suspended from its end A. Which set of variables will give a straight line when they are plotted?
+! img/wbjee26-phy-chem-q014.png
+(1) m, x²
+(2) m, 1/x²
+(3) m, 1/x
+(4) m, x
+= 3
+~ Let the rod have mass M and length L, with its centre O at L/2 from A. Torques about P: m g x = M g (L/2 − x). So m = (ML/2)(1/x) − M, which is linear in 1/x. Plotting m against 1/x gives a straight line.
+
+Q 15 | phy | Mechanics
+Density and volume of a body are given as (20 ± 4) gm/cm³ and (10 ± 1) cm³ respectively. The absolute error in measurement of mass is
+(1) 20 gm
+(2) 30 gm
+(3) 45 gm
+(4) 60 gm
+= 4
+~ Mass m = ρV = 20 × 10 = 200 g. For a product, relative errors add: Δm/m = 4/20 + 1/10 = 0.2 + 0.1 = 0.3. So Δm = 0.3 × 200 = 60 g.
+
+Q 16 | phy | Waves & Optics
+A plano-convex lens fits exactly into a plano-concave lens. Their plane surfaces are parallel to each other. If lenses are made of different materials of refractive indices μ₁ and μ₂ and R is the radius of curvature of the curved surface of the lenses, then the focal length of the combination is
+(1) R/(μ₁ − μ₂)
+(2) 2R/(μ₁ − μ₂)
+(3) R/(2(μ₁ + μ₂))
+(4) R/(2(μ₁ − μ₂))
+= 1
+~ Lens maker's formula with one plane face: plano-convex 1/f₁ = (μ₁ − 1)/R, plano-concave 1/f₂ = −(μ₂ − 1)/R. In contact, 1/F = 1/f₁ + 1/f₂ = (μ₁ − μ₂)/R, so F = R/(μ₁ − μ₂).
+
+Q 17 | phy | Waves & Optics
+Beyond what distance, the ray optics is sufficiently valid when the aperture is 6 mm wide and the wavelength is 6000 Å?
+(1) 50 m
+(2) 60 m
+(3) 40 m
+(4) 10 m
+= 2
+~ Ray optics holds up to the Fresnel distance z_F = a²/λ, beyond which diffraction spreading matters. z_F = (6 × 10⁻³)²/(6 × 10⁻⁷) = 36 × 10⁻⁶/(6 × 10⁻⁷) = 60 m.
+
+Q 18 | phy | Electricity & Magnetism
+There is a ring of radius r having linear charge density λ and rotating with a uniform angular velocity ω. The magnitude of the magnetic field produced by this ring at its own centre would be (μ₀ = permeability of air)
+(1) λω²/(2 − μ₀)
+(2) μ₀λ²ω/√2
+(3) μ₀λω/2
+(4) μ₀λ/(2ω²)
+= 3
+~ Total charge Q = 2πrλ passes any point ω/(2π) times per second, so the equivalent current is I = Qω/(2π) = λrω. Field at the centre of a loop: B = μ₀I/(2r) = μ₀λrω/(2r) = μ₀λω/2.
+
+Q 19 | phy | Properties of Matter & Thermodynamics
+A pipe A is connected with other pipes B and C as shown in the figure. The areas of cross-section of A, B and C are respectively α, α/2 and α/4. If the velocities of flow of water through A and B are 10 m/sec and 6 m/sec, respectively, then velocity of flow, V_c along C is
+! img/wbjee26-phy-chem-q019.png
+(1) 21 m/sec
+(2) 12 m/sec
+(3) 28 m/sec
+(4) 18 m/sec
+= 3
+~ By continuity the volume flow into A equals the total flow out through B and C: α × 10 = (α/2) × 6 + (α/4) × V_c. So 10 = 3 + V_c/4, giving V_c = 28 m/s.
+
+Q 20 | phy | Mechanics
+From a tower of height H, a particle is thrown vertically upwards with a speed u. The time taken by the particle to hit the ground is n times that taken by it to reach the highest point of its path. The relation between H, u and n is
+(1) 2gH = n²u²
+(2) gH = (n − 2)²u²
+(3) 2gH = nu²(n − 2)
+(4) 2gH = u²(n − 2)²
+= 3
+~ Time to the top is u/g, so the total flight time is T = nu/g. Taking up as positive, displacement −H = uT − ½gT² = nu²/g − n²u²/(2g). Multiply by −2g: 2gH = n²u² − 2nu² = nu²(n − 2).
+
+Q 21 | phy | Mechanics
+A body initially at rest and sliding along a frictionless track from a height 'h' (as shown in figure) just completes a vertical circle of diameter AB = d. The height 'h' is equal to
+! img/wbjee26-phy-chem-q021.png
+(1) (3/2)d
+(2) (5/4)d
+(3) (7/5)d
+(4) d/2
+= 2
+~ To just complete a vertical circle of radius r the speed at the bottom must be √(5gr). Energy conservation from rest at height h: mgh = ½m(5gr), so h = 5r/2. With r = d/2, h = 5d/4.
+
+Q 22 | phy | Mechanics
+If a vector v⃗ = 3î is rotated in the x − z plane by an angle θ with respect to x-axis in the clockwise direction, then for an observer at +y axis the vector will be
+(1) 3sinθ î
+(2) 3cosθ î
+(3) 3sinθ î + 3cosθ k̂
+(4) 3cosθ î + 3sinθ k̂
+= 4
+~ Rotation keeps the magnitude 3 and keeps the vector in the x–z plane, so it is 3cosθ î ± 3sinθ k̂. Seen from +y (looking towards −y), the right-handed axes appear with z then x going anticlockwise; a clockwise turn as seen from +y therefore carries x towards +z. Result: 3cosθ î + 3sinθ k̂.
+
+Q 23 | phy | Waves & Optics
+A person has a minimum distance of distinct vision of 50 cm. The power of lenses required to read a book at a distance of 25 cm is
+(1) 3 D
+(2) 1 D
+(3) 2 D
+(4) 5 D
+= 3
+~ The lens must form a virtual image at 50 cm of a book at 25 cm: u = −25 cm, v = −50 cm. 1/f = 1/v − 1/u = −1/50 + 1/25 = 1/50 cm⁻¹, so f = +50 cm = 0.5 m and P = +2 D (convex).
+
+Q 24 | phy | Mechanics
+The velocity v of a particle at time t is given by v = at + b/(t + c), where a, b and c are constants. The dimension of a, b and c are, respectively
+(1) LT², LT, L
+(2) L, LT, T²
+(3) LT⁻², L, T
+(4) L², T, LT²
+= 3
+~ c is added to t, so [c] = T. at must be a velocity: [a] = LT⁻¹/T = LT⁻². b/(t + c) must be a velocity: [b] = LT⁻¹ × T = L. So LT⁻², L, T.
+
+Q 25 | phy | Electricity & Magnetism
+A uniform but time varying magnetic field is present in a circular region of radius 'R'. The magnetic field is perpendicular and into the plane of loop and the magnitude of field is increasing at a constant rate α. There is a straight conducting rod of length 2R placed as shown in figure. The magnitude of induced emf across the rod is
+! img/wbjee26-phy-chem-q025.png
+(1) πR²α
+(2) (1/2)πR²α
+(3) (1/√2)R²α
+(4) (1/4)πR²α
+= 2
+~ The changing flux produces a circular induced electric field, and the emf along a conductor equals α times the field area enclosed between the conductor and the radial lines to its ends (∮E·dl = dΦ/dt). Taking the rod as the board intends, the area swept out is half the circular region, πR²/2, so emf = α × πR²/2 = (1/2)πR²α.
+
+Q 26 | phy | Properties of Matter & Thermodynamics
+A body of density 'ρ' is dropped slowly on the surface of a lake of depth d. If the density of the lake water be 'ρ′' (ρ′ < ρ) then the time taken by the body to reach the bottom of the lake is
+(1) [2dρ/(g(ρ − ρ′))]^(1/2)
+(2) [2gd/(ρ(ρ − ρ′))]^(1/2)
+(3) [2dρ′/(ρg(ρ − ρ′))]^(1/2)
+(4) [g(ρ − ρ′)/(2dρ)]^(1/2)
+= 1
+~ Net downward force = weight − buoyancy = Vg(ρ − ρ′), so (ignoring viscosity) the acceleration is a = g(ρ − ρ′)/ρ. Starting from rest, d = ½at², so t = √(2d/a) = [2dρ/(g(ρ − ρ′))]^(1/2).
+
+Q 27 | phy | Properties of Matter & Thermodynamics
+Which one of the following graphs represents the velocity-time (v − t) graph of a small spherical body falling in a viscous liquid?
+! img/wbjee26-phy-chem-q027.png
+(1) Option A
+(2) Option B
+(3) Option C
+(4) Option D
+= 1
+~ The body starts from rest and speeds up under gravity, but the viscous drag 6πηrv grows with speed. The acceleration falls steadily to zero as the drag plus buoyancy balance the weight, so v rises and levels off at the terminal velocity — graph (A).
+
+Q 28 | phy | Modern Physics & Electronics
+Radiation of wavelength λ is incident on a photocell. The fastest emitted electron has speed v. If the wavelength is changed to 3λ/4, then the speed of the fastest emitted electron will be
+(1) greater than v√(4/3)
+(2) less than v√(4/3)
+(3) equal to v√(4/3)
+(4) equal to v√(3/4)
+= 1
+~ Einstein's equation: ½mv² = hc/λ − φ. With 3λ/4: ½mv′² = 4hc/(3λ) − φ = (4/3)(½mv² + φ) − φ = (4/3)(½mv²) + φ/3. Since φ > 0, v′² > (4/3)v², so v′ > v√(4/3).
+
+Q 29 | phy | Properties of Matter & Thermodynamics
+Two identical metal bars are heated in two different temperatures and allowed to cool in the same surroundings. Which one of the following figures correctly shows their cooling curves?
+! img/wbjee26-phy-chem-q029.png
+(1) Option A
+(2) Option B
+(3) Option C
+(4) Option D
+= 4
+~ By Newton's law each bar cools exponentially towards the same surrounding temperature: θ − θ₀ ∝ e^(−kt), with the same k for identical bars. The curves are decaying exponentials (not straight lines), the hotter one always stays above and they never cross, both levelling towards the surroundings — graph (D).
+
+Q 30 | phy | Mechanics
+Three vectors a⃗, b⃗ and c⃗ are such that |a⃗| = 1, |b⃗| = 2 and |c⃗| = 4 along with a⃗ + b⃗ + c⃗ = 0. Then, the value of 4a⃗·b⃗ + 3b⃗·c⃗ + 3c⃗·a⃗ will be
+(1) 27
+(2) −26
+(3) −68
+(4) −34
+= 2
+~ From c⃗ = −(a⃗ + b⃗): 16 = 1 + 4 + 2a⃗·b⃗, so a⃗·b⃗ = 11/2. From a⃗ = −(b⃗ + c⃗): 1 = 4 + 16 + 2b⃗·c⃗, so b⃗·c⃗ = −19/2. From b⃗ = −(c⃗ + a⃗): 4 = 16 + 1 + 2c⃗·a⃗, so c⃗·a⃗ = −13/2. Then 4(11/2) + 3(−19/2) + 3(−13/2) = 22 − 28.5 − 19.5 = −26.
+
+Q 31 | phy | Properties of Matter & Thermodynamics
+2 moles of an ideal gas with Cp/Cv = 5/3 are mixed with 3 moles of another ideal gas with Cp/Cv = 4/3. The value of Cp/Cv for the mixture is
+(1) 1.5
+(2) 1.42
+(3) 1.48
+(4) 1.6
+= 2
+~ γ = 5/3 gives Cv = 3R/2, Cp = 5R/2; γ = 4/3 gives Cv = 3R, Cp = 4R. Mixture: total Cv = 2(3R/2) + 3(3R) = 12R, total Cp = 2(5R/2) + 3(4R) = 17R. γ_mix = 17/12 ≈ 1.42.
+
+Q 32 | phy | Modern Physics & Electronics
+The circuit has two oppositely connected ideal diodes in parallel as shown in the figure. What is the current flowing in the circuit?
+! img/wbjee26-phy-chem-q032.png
+(1) 1.33A
+(2) 1.71A
+(3) 2.00A
+(4) 2.31A
+= 3
+~ The battery's positive (longer) plate is at the top, so current leaves through the 4 Ω resistor and flows down through the diode branches. D₂ points downward and is forward biased; D₁ points upward and is reverse biased, so its 3 Ω branch carries no current. The circuit is 4 Ω + 2 Ω = 6 Ω in series: I = 12/6 = 2.00 A.
+
+Q 33 | phy | Mechanics
+A particle of mass m is suspended from a point O by a string of length R. It is given a velocity u = 3√(gR) at the bottom. The difference in tension at point B and at the point C is
+! img/wbjee26-phy-chem-q033.png
+(1) 6 mg
+(2) 4 mg
+(3) 3 mg
+(4) 8 mg
+= 3
+~ B is level with O (height R) and C is the top (height 2R). Energy: v_B² = 9gR − 2gR = 7gR, v_C² = 9gR − 4gR = 5gR. At B the string is horizontal, so T_B = mv_B²/R = 7mg. At C, T_C + mg = mv_C²/R, so T_C = 5mg − mg = 4mg. Difference = 3mg.
+
+Q 34 | phy | Waves & Optics
+An electromagnetic wave, whose wave normal makes an angle of 45° with the vertical, is travelling in air and strikes a horizontal liquid surface. While travelling through the liquid, it gets deviated by 15°. If the speed of electromagnetic wave in air is 3×10⁸ m/s, then the speed of electromagnetic wave in the liquid will be
+(1) (√2/3) × 10⁸ m/s
+(2) 1.5 × 10⁸ m/s
+(3) 2.1 × 10⁸ m/s
+(4) 2.5 × 10⁸ m/s
+= 3
+~ The vertical is the normal to the surface, so i = 45°. Bending towards the normal by 15° gives r = 30°. Snell's law: v_liquid/v_air = sin r/sin i = (1/2)/(1/√2) = 1/√2. So v = 3 × 10⁸/√2 ≈ 2.1 × 10⁸ m/s.
+
+Q 35 | phy | Modern Physics & Electronics
+The de-Broglie wavelength of an electron in 4th orbit is (where r = radius of the 1st orbit)
+(1) 2πr
+(2) 4πr
+(3) 8πr
+(4) 16πr
+= 3
+~ Bohr's condition 2πrₙ = nλ means n de Broglie wavelengths fit the orbit, so λ = 2πrₙ/n. With rₙ = n²r, λ = 2πnr. For n = 4, λ = 8πr.
+
+Q 36 | phy | Mechanics
+(One or more options correct) The moment of inertia of a thin disc about axes a, b, c, d are I₁, I₂, I₃ and I₄ respectively, as shown in figure. If the moment of inertia about an axis passing through the centre and perpendicular to the plane of the disc is I then,
+! img/wbjee26-phy-chem-q036.png
+(1) I = I₁ + I₂
+(2) I = I₃ + I₄
+(3) I = I₁ + I₃
+(4) I = I₁ + I₂ + I₃ + I₄
+= 1,2,3
+~ All four axes are diameters in the plane of the disc, so by symmetry I₁ = I₂ = I₃ = I₄ = MR²/4. The perpendicular axis theorem with any two perpendicular diameters (a ⊥ b, c ⊥ d) gives I = MR²/2 = I₁ + I₂ = I₃ + I₄. Since all four are equal, I₁ + I₃ = I too. The sum of all four is 2I, so (4) is wrong. Answer (1), (2), (3).
+
+Q 37 | phy | Mechanics
+(One or more options correct) Which of the velocity-time (v − t) graph(s) can possibly represent one-dimensional motion of a particle?
+! img/wbjee26-phy-chem-q037.png
+(1) Option A
+(2) Option B
+(3) Option C
+(4) Option D
+= 1,4
+~ At any instant a particle has exactly one velocity, so a valid v–t graph must be a single-valued function of t (no vertical line may cut it twice) and time must only increase. Graphs (B) and (C) curl back, giving several velocities at the same time and requiring time to run backwards, so they are impossible. Graphs (A) and (D) are single-valued and possible. Answer (1), (4).
+
+Q 38 | phy | Modern Physics & Electronics
+(One or more options correct) For Boolean variables A and B, A ⊕ B = AB̄ + ĀB. Then, which of the following statements is/are correct?
+(1) 1 ⊕ A = Ā
+(2) A ⊕ A = 0
+(3) 0 ⊕ A = 0
+(4) A ⊕ Ā = 1
+= 1,2,4
+~ Use A ⊕ B = AB̄ + ĀB. 1 ⊕ A = 1·Ā + 0·A = Ā (true). A ⊕ A = AĀ + ĀA = 0 (true). 0 ⊕ A = 0·Ā + 1·A = A, not 0 (false). A ⊕ Ā = A·A + Ā·Ā = A + Ā = 1 (true). Answer (1), (2), (4).
+
+Q 39 | phy | Electricity & Magnetism
+(One or more options correct) The displacement current flows through a capacitor when the voltage across its plates
+(1) becomes zero
+(2) is increasing with time
+(3) is decreasing with time
+(4) attains a constant value
+= 2,3
+~ Displacement current I_d = ε₀ dΦ_E/dt = C dV/dt between the plates. It is non-zero only while the voltage (and so the field) is changing, whether rising or falling. When V is constant, or momentarily zero but steady, dV/dt = 0 and no displacement current flows. Answer (2), (3).
+
+Q 40 | phy | Waves & Optics
+(One or more options correct) Two points of monochromatic and coherent sources of light of wavelength λ each, are placed as shown in figure. The initial phase difference between the sources is zero, (D >> d). Mark the correct statement(s).
+! img/wbjee26-phy-chem-q040.png
+(1) If d = 7λ/2, O will be a minima
+(2) If d = λ, only one maxima can be observed on the screen
+(3) If d = 4.8λ, then total 5 minima would be there on the screen
+(4) If d = λ, the intensity at O would be minimum
+= 1,2,3
+~ The sources lie on the line through O, so the path difference at a point seen at angle θ from that line is d cosθ: largest (= d) at O and falling towards 0 far out on the screen. d = 7λ/2: path difference at O is an odd number of half-wavelengths, so O is dark (1 true). d = λ: d cosθ = mλ only for m = 1 at θ = 0, so the only maximum is at O and O is bright (2 true, 4 false). d = 4.8λ: d cosθ takes the values 4.5λ, 3.5λ, 2.5λ, 1.5λ, 0.5λ, so there are 5 minima (dark rings) (3 true). Answer (1), (2), (3).
+
+Q 41 | che | Physical Chemistry
+Three engines A, B and C take steam at 130°C and reject it at 20°C, 40°C and 50°C respectively. The most efficient engine will be
+(1) A
+(2) B
+(3) C
+(4) All the three engines will be equally efficient
+= 1
+~ Carnot efficiency η = 1 − T₂/T₁, so with the same source (403 K) the engine with the coldest sink is the most efficient. A: η = 1 − 293/403 ≈ 27.3%; B: 1 − 313/403 ≈ 22.3%; C: 1 − 323/403 ≈ 19.9%. Answer (1), engine A.
+
+Q 42 | che | Organic Chemistry
+The major product in the following reaction is
+! img/wbjee26-phy-chem-q042.png
+(1) Option A
+(2) Option B
+(3) Option C
+(4) Option D
+= 4
+~ This is nucleophilic aromatic substitution by MeO⁻. The NO₂ at C-1 is squeezed between two ortho Cl atoms, so it twists out of the ring plane and cannot stabilise the ring by resonance; it behaves as a leaving group instead. C-1 is para to the other NO₂ (C-4), which stabilises the Meisenheimer complex, and the two ortho Cl atoms add an inductive pull. So MeO⁻ replaces the 1-NO₂, giving 2,6-dichloro-4-nitroanisole. Answer (4).
+
+Q 43 | che | Inorganic Chemistry
+Which of the following is the structure of pyrosulphuric acid?
+! img/wbjee26-phy-chem-q043.png
+(1) Option A
+(2) Option B
+(3) Option C
+(4) Option D
+= 4
+~ Pyrosulphuric (oleum) acid H₂S₂O₇ forms from two H₂SO₄ units losing one water: HO−SO₂−O−SO₂−OH, with one S−O−S bridge. (1) is peroxomonosulphuric acid (Caro's acid), (2) with an −O−O− link is peroxodisulphuric acid (Marshall's acid), and (3) is the hydrogen sulphate ion. Answer (4).
+
+Q 44 | che | Physical Chemistry
+In a conductance experiment, aqueous AgNO₃ solution is added to aqueous KCl solution gradually and simultaneously the molar conductivity (λₘ) is measured. The correct plot of λₘ versus volume of AgNO₃ solution is
+! img/wbjee26-phy-chem-q044.png
+(1) Option A
+(2) Option B
+(3) Option C
+(4) Option D
+= 4
+~ Before the end point, K⁺Cl⁻ + Ag⁺NO₃⁻ → AgCl↓ + K⁺NO₃⁻: each Cl⁻ is swapped for an NO₃⁻ of almost the same mobility, so the conductivity stays nearly constant. After the end point, the extra Ag⁺ and NO₃⁻ ions stay in solution and the conductivity rises steeply. A flat line followed by a rising line is plot (4).
+
+Q 45 | che | Physical Chemistry
+The van der Waal's equation: (P + a/(4V²))(V − b/2) = RT/2 is valid for
+(1) 1 mole of an ideal gas.
+(2) 2 moles of a real gas.
+(3) 1/2 mole of an ideal gas.
+(4) 1/2 mole of a real gas.
+= 4
+~ For n moles of a real gas, (P + n²a/V²)(V − nb) = nRT. Put n = 1/2: n² = 1/4, giving (P + a/(4V²))(V − b/2) = RT/2, exactly the given equation. The a and b terms only apply to a real gas, so it holds for 1/2 mole of a real gas. Answer (4).
+
+Q 46 | che | Physical Chemistry
+In a first order reaction, the concentration of reactant decreases from 400 moles lit⁻¹ to 50 moles lit⁻¹ in 7·5×10³ s. The rate constant of the reaction is (approximately)
+(1) 1×10⁻² s⁻¹
+(2) 2·5×10⁻³ s⁻¹
+(3) 1×10⁻⁵ s⁻¹
+(4) 2·77×10⁻⁴ s⁻¹
+= 4
+~ First-order kinetics: k = (1/t) ln([A]₀/[A]) = ln(400/50)/7·5×10³ = ln 8/7500 = 2·079/7500 ≈ 2·77×10⁻⁴ s⁻¹. Answer (4).
+
+Q 47 | che | Inorganic Chemistry
+In which of the following species, sp³d² hybridisation is not associated?
+(1) XeF₆
+(2) BrF₆⁺
+(3) IF₅
+(4) XeF₄
+= 1
+~ Count the electron pairs on the central atom. BrF₆⁺ has 6 bond pairs, IF₅ has 5 bond pairs + 1 lone pair, and XeF₄ has 4 bond pairs + 2 lone pairs: all have 6 pairs, so all are sp³d². XeF₆ has 6 bond pairs + 1 lone pair = 7 pairs, so it is sp³d³. Answer (1).
+
+Q 48 | che | Organic Chemistry
+The increasing order of basicity of the following compounds is
+! img/wbjee26-phy-chem-q048.png
+(1) I < III < II
+(2) III < I < II
+(3) II < I < III
+(4) II < III < I
+= 1
+~ The basicity depends on how much the N lone pair is delocalised away. In I (a fulvene), pushing the lone pair into the ring gives an aromatic cyclopentadienide-type ring with 6π electrons, so the lone pair is held strongly: I is the least basic. In III the lone pair is delocalised over a dienamine (conjugated with one ring C=C) but without aromatic gain: intermediate. In II the ring C=C is not conjugated, so it is a simple enamine and the most basic. Order I < III < II, answer (1).
+
+Q 49 | che | Organic Chemistry
+In the following reaction sequence, the product Y is
+! img/wbjee26-phy-chem-q049.png
+(1) Option A
+(2) Option B
+(3) Option C
+(4) Option D
+= 2
+~ NaNH₂ deprotonates the terminal alkyne. The acetylide then attacks the C−Br carbon at the other end of the same chain in an intramolecular SN2 reaction, closing a 14-membered ring: X is cyclotetradecyne (12 CH₂ + 2 alkyne C). Lindlar catalyst adds H₂ syn and stops at the alkene, so Y is cis-cyclotetradecene. Answer (2).
+
+Q 50 | che | Physical Chemistry
+A compound contains two types of atoms A and B. Its crystal structure is a cubic lattice with 'A' atoms at the corner of the unit cells and 'B' atoms at the body centres. The simplest formula of the compound will be
+(1) A₂B
+(2) AB
+(3) AB₂
+(4) AB₃
+= 2
+~ Count per unit cell: 8 corners × 1/8 = 1 A atom, and 1 body centre × 1 = 1 B atom. The ratio A : B = 1 : 1, so the formula is AB. Answer (2).
+
+Q 51 | che | Organic Chemistry
+Indicate the major product of the following reaction:
+! img/wbjee26-phy-chem-q051.png
+(1) Option A
+(2) Option B
+(3) Option C
+(4) Option D
+= 3
+~ CH₃O⁻ in CH₃OH with a secondary bromide gives E2, which needs a β-H (or D) anti-periplanar to Br. Br is on a wedge (up). On the CH₃ carbon the H is also a wedge (syn to Br), so elimination cannot go that way. On the CD carbon the D is hashed (anti to Br), so D and Br are lost together. The new C=C forms away from the CH₃ carbon, carries H on both alkene carbons, and the CH₃ centre stays unchanged. Answer (3).
+
+Q 52 | che | Inorganic Chemistry
+The calculated magnetic moment for low spin [Ru(EDTA)]⁻ is [Given EDTA⁴⁻ ≡ (⁻OOC−H₂C)₂N−CH₂−CH₂−N(CH₂−COO⁻)₂]
+(1) 2·73 BM
+(2) 1·73 BM
+(3) 3·23 BM
+(4) 0·00 BM
+= 2
+~ Charges: x + (−4) = −1, so Ru is +3. Ru³⁺ is 4d⁵, and low spin means t₂g⁵: one unpaired electron. μ = √(n(n+2)) = √3 ≈ 1·73 BM. Answer (2).
+
+Q 53 | che | Organic Chemistry
+The products X and Y in the following reaction sequence are
+! img/wbjee26-phy-chem-q053.png
+(1) Option A
+(2) Option B
+(3) Option C
+(4) Option D
+= 1
+~ Birch reduction of anisole (OMe donates electrons) leaves OMe on a remaining double bond: X is 1-methoxycyclohexa-1,4-diene. CHBr₃ with EtONa makes dibromocarbene, an electrophile that adds to the more electron-rich double bond, the enol-ether C=C that carries OMe. Y is 7,7-dibromo-1-methoxybicyclo[4.1.0]hept-3-ene. Answer (1).
+
+Q 54 | che | Inorganic Chemistry
+Among N₂O, ClF₂⁻, SO₂ and I₃⁺, the species having the linear structures are
+(1) N₂O, ClF₂⁻
+(2) ClF₂⁻, I₃⁺
+(3) I₃⁺, SO₂
+(4) N₂O, SO₂
+= 1
+~ N₂O (N=N=O, no lone pair on the central N, sp) is linear. ClF₂⁻ has 2 bond pairs + 3 lone pairs on Cl (sp³d), with the lone pairs equatorial, so it is linear. SO₂ (2 bp + 1 lp) and I₃⁺ (2 bp + 2 lp) are both bent. Answer (1).
+
+Q 55 | che | Organic Chemistry
+Rank the following anions in order of decreasing nucleophilicity in a polar protic solvent (most → least nucleophilic). 1: CH₃CH₂CH₂−O⁻, 2: CH₃CH₂CH₂−S⁻, 3: CH₃CH₂−C(=O)−O⁻
+(1) 3 > 2 > 1
+(2) 2 > 3 > 1
+(3) 1 > 3 > 2
+(4) 2 > 1 > 3
+= 4
+~ In a protic solvent, small hard anions are tightly H-bonded. The large, polarisable thiolate is weakly solvated, so it is the best nucleophile. Alkoxide has a localised charge on O, so it is a better nucleophile than carboxylate, whose charge is spread over two O atoms by resonance. Order 2 > 1 > 3, answer (4).
+
+Q 56 | che | Physical Chemistry
+The plot of radial probability density (4πr²R²) against r for an electron in np orbital of a many electron atom is given below.
+! img/wbjee26-phy-chem-q056.png
+The value of n is
+(1) 2
+(2) 3
+(3) 4
+(4) 5
+= 2
+~ The curve has two maxima with one zero between them, so there is 1 radial node. Radial nodes = n − l − 1, and l = 1 for a p orbital: n − 2 = 1, so n = 3 (a 3p orbital). Answer (2).
+
+Q 57 | che | Organic Chemistry
+In the following sequence of reactions, what is the end product 'Z'?
+! img/wbjee26-phy-chem-q057.png
+(1) Option A
+(2) Option B
+(3) Option C
+(4) Option D
+= 3
+~ PCl₅ turns C=O into a gem-dichloride, X = C₆H₁₁−CCl₂−CH₃. NaNH₂ removes two HCl and gives a terminal alkyne (as the acetylide), which H₃O⁺ reprotonates: Y = cyclohexylethyne. Hydroboration–oxidation of a terminal alkyne puts OH on the terminal carbon (anti-Markovnikov). The resulting enol tautomerises to an aldehyde, Z = C₆H₁₁−CH₂−CHO. Answer (3).
+
+Q 58 | che | Inorganic Chemistry
+The correct order of conductivity of 0·001 (M) separate aqueous solutions of [Pt(NH₃)₆]Cl₄ (i); [Cr(NH₃)₆]Cl₃ (ii); [Co(NH₃)₄Cl₂]Cl (iii) and K₂PtCl₆ (iv) each containing octahedral complex species is
+(1) (i) < (ii) < (iii) < (iv)
+(2) (i) < (ii) < (iv) < (iii)
+(3) (i) < (iv) < (iii) < (ii)
+(4) (iii) < (iv) < (ii) < (i)
+= 4
+~ At equal concentration, conductivity grows with the number of ions per formula unit (and their charges). (i) gives [Pt(NH₃)₆]⁴⁺ + 4Cl⁻ = 5 ions, (ii) gives [Cr(NH₃)₆]³⁺ + 3Cl⁻ = 4 ions, (iv) gives 2K⁺ + [PtCl₆]²⁻ = 3 ions, and (iii) gives [Co(NH₃)₄Cl₂]⁺ + Cl⁻ = 2 ions. Order (iii) < (iv) < (ii) < (i), answer (4).
+
+Q 59 | che | Physical Chemistry
+The mass of an electron is 9·1×10⁻³¹ kg. If its K.E. is 3·0×10⁻²⁵ J, its wavelength is (approximately)
+(1) 250nm
+(2) 990nm
+(3) 400nm
+(4) 850nm
+= 4
+~ de Broglie: λ = h/√(2mK). Here 2mK = 2 × 9·1×10⁻³¹ × 3·0×10⁻²⁵ = 5·46×10⁻⁵⁵, and √ gives ≈ 7·4×10⁻²⁸ kg m s⁻¹. λ = 6·63×10⁻³⁴/7·4×10⁻²⁸ ≈ 9×10⁻⁷ m, about 900 nm. Of the options, this is closest to 850 nm, answer (4).
+
+Q 60 | che | Physical Chemistry
+For the reaction A ⇌ B, variation of concentration is plotted against time as shown below.
+! img/wbjee26-phy-chem-q060.png
+Which of the following statements is true?
+(1) Region (1) indicates equilibrium
+(2) Region (2) indicates equilibrium
+(3) Region (3) indicates equilibrium
+(4) Both the Regions (2) and (3) indicate equilibrium
+= 3
+~ Equilibrium means the concentrations of A and B no longer change with time. In regions (1) and (2), [A] is still falling and [B] still rising. Only after the dashed line, in region (3), are both curves flat. Answer (3).
+
+Q 61 | che | Inorganic Chemistry
+Which one of the following cations gives a chocolate brown precipitate upon addition of aqueous solution of K₄[Fe(CN)₆]?
+(1) Fe³⁺
+(2) Cu²⁺
+(3) Zn²⁺
+(4) Ca²⁺
+= 2
+~ 2Cu²⁺ + [Fe(CN)₆]⁴⁻ → Cu₂[Fe(CN)₆], a chocolate-brown precipitate (the standard test for Cu²⁺). For comparison, Fe³⁺ gives Prussian blue and Zn²⁺ a white precipitate. Answer (2).
+
+Q 62 | che | Organic Chemistry
+How many isomers can a compound with molecular formula C₃H₅Br have?
+(1) 2
+(2) 3
+(3) 4
+(4) 5
+= 4
+~ C₃H₅Br has one degree of unsaturation (a C=C or a ring). Open-chain isomers: CH₂=CH−CH₂Br, CH₂=CBr−CH₃, and CHBr=CH−CH₃ as cis and trans forms, which makes 4. The ring adds bromocyclopropane. Total 5, answer (4).
+
+Q 63 | che | Inorganic Chemistry
+Borazole is prepared by heating the product isolated by reacting
+(1) boron with dinitrogen.
+(2) diborane with ammonium nitrate.
+(3) diborane with ammonia.
+(4) boron with ammonia.
+= 3
+~ Diborane and ammonia first form the adduct B₂H₆·2NH₃ ([BH₂(NH₃)₂]⁺[BH₄]⁻). Heating this adduct releases H₂: 3B₂H₆ + 6NH₃ → 2B₃N₃H₆ + 12H₂, giving borazole (inorganic benzene). Answer (3).
+
+Q 64 | che | Physical Chemistry
+Glucose is added to 1 litre of water to such an extent that ΔT_f/K_f equals to 1/1000. The weight of glucose added is
+(1) 180 gm
+(2) 18 gm
+(3) 1·8 gm
+(4) 0·18 gm
+= 4
+~ ΔT_f = K_f·m, so m = ΔT_f/K_f = 0·001 mol kg⁻¹. 1 L of water ≈ 1 kg, so 0·001 mol of glucose is needed. Mass = 0·001 × 180 = 0·18 g. Answer (4).
+
+Q 65 | che | Physical Chemistry
+A buffer solution contains 100ml of 0·01(M) CH₃COOH and 200ml of 0·02(M) CH₃COONa. 700ml of water is added subsequently to the buffer solution. The pH before and after dilution are [given, pKa = 4·74 ; log 2 = 0·301]
+(1) 5·04, 5·04
+(2) 5·04, 0·504
+(3) 5·04, 1·54
+(4) 5·34, 5·34
+= 4
+~ Moles: acid = 100 × 0·01 = 1 mmol and salt = 200 × 0·02 = 4 mmol. Henderson equation: pH = pKa + log(salt/acid) = 4·74 + log 4 = 4·74 + 0·602 ≈ 5·34. Dilution changes both concentrations by the same factor, so the ratio and the pH stay at 5·34. Answer (4).
+
+Q 66 | che | Inorganic Chemistry
+A compound (X) when treated with CuSO₄ solution yields a brown precipitate. On adding hypo solution the precipitate turns white. The compound (X) is
+(1) KBr
+(2) K₂CrO₃
+(3) KI
+(4) K₃PO₄
+= 3
+~ 2Cu²⁺ + 4I⁻ → 2CuI↓ + I₂: the white CuI looks brown because I₂ is liberated with it. Hypo removes the iodine, I₂ + 2S₂O₃²⁻ → 2I⁻ + S₄O₆²⁻, leaving white CuI. So X is KI, answer (3).
+
+Q 67 | che | Inorganic Chemistry
+Peroxide ion is
+(1) Paramagnetic
+(2) Ferromagnetic
+(3) Diamagnetic
+(4) Antiferromagnetic
+= 3
+~ O₂²⁻ has 18 electrons. Its MO configuration ends …π2p⁴ π*2p⁴, so the π* orbitals are completely filled. There are no unpaired electrons (bond order 1), so peroxide is diamagnetic. Answer (3).
+
+Q 68 | che | Organic Chemistry
+The major products U and V in the following reaction are
+! img/wbjee26-phy-chem-q068.png
+(1) Option A
+(2) Option B
+(3) Option C
+(4) Option D
+= 3
+~ With K₂CO₃ in acetone (polar aprotic), the phenoxide O is free and attacks prenyl bromide by SN2 at the CH₂: U is the prenyl phenyl ether PhO−CH₂−CH=C(CH₃)₂. With KOH then allyl bromide in benzene (non-polar), the O end of the phenoxide is tied up in ion pairing, so the ring carbon ortho to O reacts instead (C-alkylation): V is 2-allylphenol. Answer (3).
+
+Q 69 | che | Physical Chemistry
+The van't Hoff Factor (i) for a dilute aqueous solution of Na₂SO₄ is
+(1) 1 − α
+(2) 1 − 2α
+(3) 1 + α
+(4) 1 + 2α
+= 4
+~ Na₂SO₄ ⇌ 2Na⁺ + SO₄²⁻. With degree of dissociation α, the particles present are (1 − α) + 2α + α = 1 + 2α per formula unit, so i = 1 + 2α. Answer (4).
+
+Q 70 | che | Organic Chemistry
+Which one of the following does not lose water even in conc. H₂SO₄?
+! img/wbjee26-phy-chem-q070.png
+(1) 1
+(2) 2
+(3) 3
+(4) 4
+= 2
+~ Acid-catalysed dehydration goes through a carbocation. 1 gives an allylic cation, 3 gives the aromatic tropylium ion, and 4 gives a cyclohexadienyl cation that easily becomes benzene. Loss of OH from 2 would give the cyclopentadienyl cation: 4π electrons, antiaromatic and very unstable. So 2 does not dehydrate, answer (2).
+
+Q 71 | che | Physical Chemistry
+An organic compound undergoes first order decomposition. The time taken for its decomposition to 1/8 th and 1/10 th of its initial concentration are t₁/₈ and t₁/₁₀ respectively. The value of [t₁/₈/t₁/₁₀] is [Given log₁₀2 = 0·3]
+(1) 0·9
+(2) 0·6
+(3) 0·3
+(4) 0·5
+= 1
+~ First order: t = (2·303/k) log([A]₀/[A]), so t₁/₈ ∝ log 8 and t₁/₁₀ ∝ log 10. Ratio = log 8/log 10 = 3 × 0·3/1 = 0·9. Answer (1).
+
+Q 72 | che | Physical Chemistry
+A 5·0 cm³ solution of H₂O₂ liberates 1·27 g of iodine from an acidified KI solution. The percentage strength of H₂O₂ is close to
+(1) 11·2
+(2) 5·8
+(3) 1·9
+(4) 3·4
+= 4
+~ Reaction: H₂O₂ + 2I⁻ + 2H⁺ → I₂ + 2H₂O, so 1 mol H₂O₂ gives 1 mol I₂. I₂ = 1·27/254 = 0·005 mol, so H₂O₂ = 0·005 × 34 = 0·17 g in 5 cm³. Strength = 0·17/5 × 100 = 3·4% (w/v). Answer (4).
+
+Q 73 | che | Organic Chemistry
+RO−CH₂−C≡CH —X→ —Y→ RO−CH₂−C≡C−CH₂CH₂−Br. To carry out the above conversion X and Y are respectively
+(1) NaNH₂, Br−CH₂−CH₂−Cl
+(2) NaNH₂, I−CH₂−CH₂−Br
+(3) NaNH₂, F−CH₂−CH₂−Br
+(4) NaNH₂, CH₂=CH−Br
+= 2
+~ NaNH₂ makes the acetylide RO−CH₂−C≡C⁻, which then does an SN2 on a 1,2-dihaloethane. The better leaving group is the one replaced. In I−CH₂CH₂−Br, I⁻ leaves and Br stays, giving −C≡C−CH₂CH₂Br. With (1) Br would leave and Cl stay, with (3) Br would leave and F stay, and a vinyl bromide (4) does not undergo SN2. Answer (2).
+
+Q 74 | che | Organic Chemistry
+The IUPAC name of
+! img/wbjee26-phy-chem-q074.png
+is
+(1) 1−Chloro−2−nitro−4−methylbenzene
+(2) 1−Chloro−4−methyl−2−nitrobenzene
+(3) 2−Chloro−1−nitro−5−methylbenzene
+(4) m−Nitro−p−chlorotoluene
+= 2
+~ The substituents are Cl, NO₂ (ortho to Cl) and CH₃ (para to Cl). The lowest locant set is {1,2,4}. Two numberings give it, and the tie goes to the alphabetically first prefix, so chloro takes C-1, nitro C-2 and methyl C-4. Prefixes are cited alphabetically: 1-chloro-4-methyl-2-nitrobenzene. Answer (2).
+
+Q 75 | che | Inorganic Chemistry
+For the metal complex [Co(NH₃)₅SO₄]Br, coordination number, oxidation number, number of d-electrons and number of unpaired d-electrons are respectively
+(1) 6, 3, 6, 0
+(2) 7, 2, 6, 2
+(3) 6, 2, 6, 0
+(4) 6, 2, 7, 0
+= 1
+~ Ligands: 5 NH₃ + 1 SO₄²⁻ (monodentate), so the coordination number is 6. Charges: x + 0 − 2 = +1 for the complex ion (balanced by Br⁻), so x = +3. Co³⁺ is 3d⁶. With NH₃ (strong field) it is low spin t₂g⁶, so 0 unpaired electrons. Answer (1): 6, 3, 6, 0.
+
+Q 76 | che | Inorganic Chemistry
+(One or more options correct) Which of the following have tetrahedral structures?
+(1) [Ni(CN)₄]²⁻
+(2) [Ni(CO)₄]
+(3) [NiCl₄]²⁻
+(4) CrO₄²⁻
+= 2,3,4
+~ [Ni(CN)₄]²⁻: Ni²⁺ d⁸ with strong-field CN⁻ pairs up its electrons and uses dsp², so it is square planar. [Ni(CO)₄]: Ni(0) 3d¹⁰, sp³, tetrahedral. [NiCl₄]²⁻: weak-field Cl⁻, sp³, tetrahedral. CrO₄²⁻: Cr(VI) with four O, tetrahedral. Answers (2), (3), (4).
+
+Q 77 | che | Organic Chemistry
+(One or more options correct) Which of the following statement(s) is/are correct?
+(1) Starch is composed of repeating α−D−glucose units.
+(2) Nylon−6 is an addition polymer whereas nylon−6,6 is a condensation polymer.
+(3) Isoprene is the monomer unit of natural rubber.
+(4) Bakelite is obtained from reaction between phenol and acetaldehyde.
+= 1,2,3
+~ (1) Starch (amylose + amylopectin) is a polymer of α-D-glucose: true. (2) Nylon-6 forms by ring-opening chain polymerisation of caprolactam with no small molecule lost, so it is classed as an addition polymer. Nylon-6,6 forms from hexamethylenediamine + adipic acid with loss of water, a condensation polymer: true. (3) Natural rubber is cis-1,4-polyisoprene: true. (4) Bakelite is made from phenol and formaldehyde, not acetaldehyde: false. Answers (1), (2), (3).
+
+Q 78 | che | Organic Chemistry
+(One or more options correct) Which of the following statement(s) is/are correct about the given compound?
+! img/wbjee26-phy-chem-q078.png
+(1) It exhibits ring-chain tautomerism.
+(2) It forms osazone with phenylhydrazine.
+(3) It gives eight (8) stereoisomers.
+(4) It responds to Tollen's reagent.
+= 1,2,4
+~ The Fischer projection is D-glucose. (1) The open chain exists in equilibrium with its cyclic hemiacetal (α/β pyranose) forms: ring-chain tautomerism, true. (2) The aldose with an α-OH forms an osazone with excess PhNHNH₂: true. (3) It has 4 stereocentres (C-2 to C-5), so 2⁴ = 16 stereoisomers, not 8: false. (4) The aldehyde group reduces Tollens' reagent: true. Answers (1), (2), (4).
+
+Q 79 | che | Physical Chemistry
+(One or more options correct) Which of the following plot(s) is/are correct representation(s) of Boyle's Law?
+! img/wbjee26-phy-chem-q079.png
+(1) Option A
+(2) Option B
+(3) Option C
+(4) Option D
+= 1,2,3
+~ Boyle's law: PV = k at fixed T and n. So P = k(1/V), a straight line through the origin against 1/V: (1) correct. log P = log k − log V, a straight line of slope −1: (2) correct. P against V is a rectangular hyperbola: (3) correct. A straight line falling with V is not PV = constant: (4) wrong. Answers (1), (2), (3).
+
+Q 80 | che | Physical Chemistry
+(One or more options correct) 1 mole of an ideal gas undergoes the following processes: Process A → Isothermal expansion at 400K from volume V₁ to volume V₂, such that V₂ = 4V₁. Process B → Adiabatic expansion from volume V₁ to volume V₂, such that V₂ = 4V₁. Consider the following statements and select the correct one/s.
+(1) Work done by gas in Process A is greater than in Process B.
+(2) Final temperature in Process B is less than 400K.
+(3) Change in internal energy is 0 in Process A but non-zero in Process B.
+(4) Heat absorbed by the gas is positive in Process A but zero in Process B.
+= 1,2,3,4
+~ Isothermal (A): ΔU = 0, so q = w = RT ln 4 > 0. Adiabatic (B): q = 0, and the gas does work at the cost of its internal energy, so T falls below 400 K and ΔU = −w ≠ 0. The adiabatic P–V curve lies below the isotherm, so it encloses less area and does less work than A. All four statements are true: (1), (2), (3), (4).

@@ -2485,6 +2485,33 @@ NEW['rpsc-ras-prelims-2026.html'] = dict(   # Anil, 23 Dec 2026 (RPSC RAS added)
     ])
 ASOF_PAGE['rpsc-ras-prelims-2026.html'] = '23 December 2026'
 
+NEW['wbjee-2026.html'] = dict(   # Anil, 24 Dec 2026 (WBJEE added); facts from WBJEEB's papers and final key
+    exam='wbjee', board='WBJEEB', site='wbjeeb.nic.in', crumb='WBJEE 2026', faq_asof='24 December 2026',
+    title='WBJEE 2026 – Exam Date, Pattern, Question Papers & Final Answer Key | Learn with Anil',
+    desc='WBJEE 2026: held on 24 May 2026 (Mathematics 11 am to 1 pm, Physics & Chemistry 2 pm to 4 pm), final answer key of 17 June 2026, the exam '
+         'pattern and the papers to practise.',
+    h1='WBJEE 2026: exam, pattern and final key',
+    lede='WBJEEB held WBJEE 2026 on 24 May 2026 and published the final answer keys on 17 June 2026; the question booklets are on wbjeeb.nic.in.',
+    pdf='https://wbjeeb.nic.in/old-question-paper-wbjee/', pdfname='WBJEE old question papers, wbjeeb.nic.in',
+    sections=[
+      ('WBJEE 2026 at a glance', 'table', [
+        ('Exam date', '24 May 2026'),
+        ('Paper I Mathematics', '11:00 am to 1:00 pm'),
+        ('Paper II Physics & Chemistry', '2:00 pm to 4:00 pm'),
+        ('Final answer key', '17 June 2026'),
+      ]),
+      ('Exam pattern', 'list', [
+        'Mathematics: 75 questions, 100 marks.',
+        'Physics & Chemistry: 40 + 40 questions, 50 + 50 marks.',
+        'Three categories; categories 1 and 2 have negative marking.']),
+    ],
+    faqs=[
+      ('When was WBJEE 2026 held?', 'On 24 May 2026: Mathematics from 11 am to 1 pm and Physics & Chemistry from 2 pm to 4 pm.'),
+      ('Where can I practise WBJEE 2026 papers?', 'On Learn with Anil: both papers with the final answers, worked solutions and timed mock tests.'),
+    ])
+ASOF_PAGE['wbjee-2026.html'] = '24 December 2026'
+
+
 NEW['gate-2026.html'] = dict(   # Anil, 24 Dec 2026 (GATE added); facts from gate2026.iitg.ac.in
     exam='gate', board='IIT Guwahati', site='gate2026.iitg.ac.in', crumb='GATE 2026', faq_asof='24 December 2026',
     title='GATE 2026 – Exam Dates, Paper Schedule, Question Papers & Answer Keys | Learn with Anil',
