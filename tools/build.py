@@ -4395,12 +4395,12 @@ def mts_text():
 # The sheets print Parts B-D in English and Hindi (SSC's own Hindi); Part A English only. Work files (container only): /home/claude/chsl.
 CHSL_BLURB = ('Tier-I: English Language, General Intelligence, Quantitative Aptitude and General Awareness, 25 questions each: 100 questions, 200 marks, '
               '60 minutes, 0.5 mark cut for a wrong answer. In the 2026 cycle each section has its own 15-minute timer. Tier-I shortlists for Tier-II.')
-def _chsl(pid, day, shift, time_, file_):
-    return dict(id=pid, file=file_, year=2025, stage='Tier-I', short=f'CHSL 2025 · {day} S{shift}',
-                title=f'SSC CHSL Tier-I 2025, {day} 2025, Shift {shift}', notif=f'Shift {shift} ({time_}) · SSC key', held=f'{day} 2025',
+def _chsl(pid, day, shift, time_, file_, year=2025):
+    return dict(id=pid, file=file_, year=year, stage='Tier-I', short=f'CHSL {year} · {day} S{shift}',
+                title=f'SSC CHSL Tier-I {year}, {day} {year}, Shift {shift}', notif=f'Shift {shift} ({time_}) · SSC key', held=f'{day} {year}',
                 key="SSC's answer key as marked on the candidate's response sheet", fmt='mcq',
-                slug=f'ssc-chsl-2025-tier-1-{day.lower().replace(" ", "-")}-shift-{shift}-question-paper-with-answers',
-                alt='Tier 1', kwname=f'SSC CHSL 2025 Tier 1 ({day} Shift {shift})', hi_paper=f'टियर-I ({day.replace("November", "नवंबर")}, पाली {shift})',
+                slug=f'ssc-chsl-{year}-tier-1-{day.lower().replace(" ", "-")}-shift-{shift}-question-paper-with-answers',
+                alt='Tier 1', kwname=f'SSC CHSL {year} Tier 1 ({day} Shift {shift})', hi_paper=f'टियर-I ({day.replace("November", "नवंबर").replace("July", "जुलाई")}{"" if year == 2025 else f" {year}"}, पाली {shift})',
                 blurb=CHSL_BLURB, mins=60)
 CHSL_PAPERS = [
   _chsl('n13s2', '13 November', 2, '1:30 PM', 'chsl-2025-13nov-shift2.txt'),
@@ -4421,6 +4421,7 @@ CHSL_PAPERS = [
   _chsl('n27s1', '27 November', 1, '10:00 AM', 'chsl-2025-27nov-shift1.txt'),
   _chsl('n28s1', '28 November', 1, '10:00 AM', 'chsl-2025-28nov-shift1.txt'),
   _chsl('n29s1', '29 November', 1, '10:00 AM', 'chsl-2025-29nov-shift1.txt'),
+  _chsl('j1s2', '1 July', 2, '11:45 AM', 'chsl-2024-1jul-shift2.txt', year=2024),
 ]
 CHSL_SUBJECTS = [x for x in CGL_SUBJECTS if x[0] != 'comp']
 CHSL_SUBJ_HI = {k: v for k, v in CGL_SUBJ_HI.items() if k != 'comp'}
@@ -4429,12 +4430,18 @@ CHSL_SUBJ_HI = {k: v for k, v in CGL_SUBJ_HI.items() if k != 'comp'}
 def chsl_text():
     """Wording for the SSC CHSL page that depends on which papers are on the site."""
     have = [p for p in CHSL_PAPERS if p['id'] in have_src('ssc-chsl', CHSL_PAPERS)]
-    days = []
-    for p in have:
-        d = p['held'].replace(' 2025', '')
-        if d not in days: days.append(d)
-    days = ', '.join(days[:-1]) + ' and ' + days[-1] if len(days) > 1 else (days[0] if days else '13 November')
-    return dict(n=len(have), days=days, what=f'{len(have)} Tier-I shift paper{"s" if len(have) != 1 else ""}')
+    years = sorted({p['year'] for p in have}, reverse=True) or [2025]
+    groups = []
+    for y in years:
+        days = []
+        for p in have:
+            if p['year'] != y: continue
+            d = p['held'].replace(f' {y}', '')
+            if d not in days: days.append(d)
+        groups.append((', '.join(days[:-1]) + ' and ' + days[-1] if len(days) > 1 else (days[0] if days else '13 November')) + f' {y}')
+    days = '; '.join(groups)
+    yrs = ' and '.join(str(y) for y in sorted(years))
+    return dict(n=len(have), days=days, yrs=yrs, what=f'{len(have)} Tier-I shift paper{"s" if len(have) != 1 else ""}')
 
 
 # ---------- Telangana Police (TSLPRB, now TGPRB): SI and Constable Preliminary Written Tests ----------
@@ -6769,20 +6776,20 @@ def exam_confs():
            slugp='ssc-chsl', papers=CHSL_PAPERS, subjects=CHSL_SUBJECTS, faq=FAQ_CHSL, board='SSC', l2=L2_HI, pb='/ssc-chsl/',
            keyname="SSC's answer key", keyshort="SSC's answer key (as marked on the response sheets)",
            hi_name='एसएससी सीएचएसएल', hi_paper='प्रश्न पत्र', subj_te=CHSL_SUBJ_HI,
-           title='SSC CHSL Previous Year Question Papers with Answers – Tier-1 2025 Shift-wise, English & Hindi | Learn with Anil',
+           title='SSC CHSL Previous Year Question Papers with Answers – Tier-1 2025 & 2024 Shift-wise, English & Hindi | Learn with Anil',
            h1='SSC CHSL previous year question papers <em>with answers.</em>',
            aka=('SSC Combined Higher Secondary Level (10+2) Examination for LDC/JSA, DEO and DEO Grade A: Tier-I shift papers with SSC\'s answer key, '
                 'subject-wise: English, reasoning, maths and general awareness.'),
            aka_short='SSC Combined Higher Secondary Level (10+2) Examination',
            l2line='एसएससी सीएचएसएल (10+2) के पिछले वर्षों के प्रश्न पत्र, एसएससी की उत्तर कुंजी सहित — रीजनिंग, गणित और सामान्य जागरूकता हिंदी में।',
-           desc=lambda t: (f"SSC CHSL previous year question papers with SSC's answer key and explanations: Tier-I 2025, {chsl_text()['what']} ({chsl_text()['days']} 2025), "
+           desc=lambda t: (f"SSC CHSL previous year question papers with SSC's answer key and explanations: Tier-I {chsl_text()['yrs']}, {chsl_text()['what']} ({chsl_text()['days']}), "
                            f"from SSC's own response sheets. {t:,} questions on English, reasoning, maths and general awareness; subject-wise practice "
                            f"and 60-minute timed mock tests."),
-           eyebrow='SSC · Combined Higher Secondary Level (10+2) · Tier-I 2025',
+           eyebrow='SSC · Combined Higher Secondary Level (10+2) · Tier-I 2025 & 2024',
            papers_note=("Every paper is SSC's own question paper as candidates print it from SSC's portal (the response sheet), with the answer SSC marked as correct. "
                         "The sheets are from the answer-key stage, so SSC's final key may differ for a few questions; where SSC's key looks doubtful the explanation says so. "
                         "Each shift had a different paper. General Intelligence, Quantitative Aptitude and General Awareness are in English and Hindi as printed in SSC's "
-                        "paper; English Language is in English only.")),
+                        "paper; English Language is in English only. The 2024 papers are in English only.")),
       dict(id='tgprb-asi-fpb', dir='ts-police-asi-fpb', src='tgprb-asi-fpb', key='ts-asi', name='TS Police ASI (Fingerprint Bureau)', short='TS Police ASI FPB', seo='TS Police ASI FPB',
            slugp='ts-police-asi-fpb', papers=TGASI_PAPERS, subjects=TGASI_SUBJECTS, faq=FAQ_TGASI, board='TSLPRB', l2=L2_TE, pb='/ts-police-asi-fpb/',
            keyname="TSLPRB's final key", keyshort="TSLPRB's final key", bits=True,
@@ -10126,7 +10133,7 @@ def FAQ_CHSL(total, npapers):
     C = chsl_text()
     return [
       ('Where can I get SSC CHSL previous year question papers with answers?',
-       f'This page has {total} questions from {C["what"]} of the SSC Combined Higher Secondary Level (10+2) Examination 2025 (held on {C["days"]} 2025). '
+       f'This page has {total} questions from {C["what"]} of the SSC Combined Higher Secondary Level (10+2) Examination {C["yrs"]} (held on {C["days"]}). '
        'Each is SSC\'s own question paper as candidates print it from SSC\'s portal, with the answer SSC marked as correct, and every question has a short explanation. '
        'Take a whole shift as a 60-minute mock test, or practise by subject and topic.'),
       ('Are the answers official?',
