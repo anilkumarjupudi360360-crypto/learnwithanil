@@ -1,0 +1,1112 @@
+# UPSC Recruitment Test for 10 posts of Deputy Central Intelligence Officer (Technical), Intelligence Bureau, MHA (Advt. 12/2021), held 16 October 2022 (AN): General Aptitude Test, Series A, from UPSC's archived question paper, with UPSC's answer key (no question dropped).
+
+Q 1 | cs | Programming, OS & Databases
+In the basic computer, which one of the following phases is not a part of the instruction cycle?
+(1) Fetch an instruction from memory
+(2) Encode the instruction
+(3) Read the effective address from memory if the instruction has an indirect address
+(4) Execute the instruction
+= 2
+~ The instruction cycle of the basic computer is fetch, decode, read effective address (if indirect) and execute; the instruction is decoded, not encoded, so "encode the instruction" is not a phase.
+
+Q 2 | cs | Programming, OS & Databases
+Which one of the following instructions provides the programmer with the capability of making a decision as to whether or not to use the interrupt facility?
+(1) IEN
+(2) SET
+(3) RESET
+(4) CLEAR
+= 1
+~ The interrupt enable flip-flop IEN can be set (ION) or cleared (IOF) by program instructions, which lets the programmer decide whether the interrupt facility is used.
+
+Q 3 | cs | Programming, OS & Databases
+If the symbol encountered is not a pseudo instruction, the assembler refers to which one of the following tables?
+(1) Pseudo instruction table
+(2) MRI table
+(3) Non-MRI table
+(4) Address symbol table
+= 2
+~ In the second pass, after checking the pseudo-instruction table, the assembler next looks up the memory-reference instruction (MRI) table; only if the symbol is not found there does it go to the non-MRI table.
+
+Q 4 | cs | Programming, OS & Databases
+Which of the following errors in assembler is to check for possible errors in the symbolic program during the first pass?
+(1) An invalid machine code symbol which is detected by its being absent in the MRI and non-MRI tables.
+(2) The assembler cannot translate the line of code properly because the binary equivalent of the symbol will not be found in the address symbol table.
+(3) The assembler can translate the line of code properly because the binary equivalent of the symbol will be found in the Pseudo instruction table.
+(4) A valid machine code symbol which is detected by its being absent in the Non-MRI and MRI tables.
+= 2
+~ The address symbol table is generated during the first pass; if a symbolic address used in the program never appeared as a label, its binary equivalent is missing from that table and the assembler cannot translate the line, which it reports as an error.
+
+Q 5 | cs | Programming, OS & Databases
+Which one of the following is its equivalent expression/equation for the following program written using one-address instructions?
+LOAD A — AC ← M[A]
+ADD B — AC ← AC + M[B]
+STORE T — M[T] ← AC
+LOAD C — AC ← M[C]
+ADD D — AC ← AC + M[D]
+MUL T — AC ← AC * M[T]
+STORE X — M[X] ← AC
+(1) X = (A + B) * (C + D)
+(2) X = (A * B) + (C * D)
+(3) X = (A + B) - (C + D)
+(4) X = (A + B) / (C + D)
+= 1
+~ T holds A + B, then AC becomes C + D and is multiplied by T, so X = (A + B) * (C + D).
+
+Q 6 | cs | Programming, OS & Databases
+Which one of the following control data registers holds the present microinstruction while the next address is computed and read from memory?
+(1) Pipeline register
+(2) Stored register
+(3) Stack register
+(4) Sequence register
+= 1
+~ In a microprogrammed control unit the control data register, also called the pipeline register, holds the current microinstruction so that the next microinstruction address can be computed and fetched simultaneously.
+
+Q 7 | cs | Programming, OS & Databases
+Consider the following set of processes that arrive at time 0, with the length of the CPU burst given in milliseconds:
+P1 — 24
+P2 — 3
+P3 — 3
+If the processes arrive in the order P1, P2, P3 and are served in FCFS order, what is the average waiting time?
+(1) 17 milliseconds
+(2) 27 milliseconds
+(3) 20 milliseconds
+(4) 30 milliseconds
+= 1
+~ Under FCFS the waiting times are P1 = 0, P2 = 24 and P3 = 27 ms, so the average is (0 + 24 + 27)/3 = 17 ms.
+
+Q 8 | cs | Programming, OS & Databases
+Consider the following four processes, with the length of the CPU burst given in milliseconds (Process — Arrival Time — Burst Time):
+P1 — 0 — 8
+P2 — 1 — 4
+P3 — 2 — 9
+P4 — 3 — 5
+If the processes arrive at the ready queue at the times shown and need the indicated burst times, then the resulting preemptive SJF schedule is as depicted in the following Gantt chart:
+P1 (0–1) | P2 (1–5) | P4 (5–10) | P1 (10–17) | P3 (17–26)
+What is the average waiting time?
+(1) 4.5 milliseconds
+(2) 6.5 milliseconds
+(3) 7.5 milliseconds
+(4) 10.5 milliseconds
+= 2
+~ Waiting times are P1 = 10 - 1 = 9, P2 = 1 - 1 = 0, P3 = 17 - 2 = 15 and P4 = 5 - 3 = 2 ms; the total 26 ms divided by 4 gives 6.5 ms.
+
+Q 9 | cs | Computer Networks & Security
+Consider the following statements:
+The Digital Signature Standard was criticized for being
+1. too secret (NSA designed the protocol for using ElGamal).
+2. too slow (10 to 40 times slower than RSA for checking signatures).
+3. too new (ElGamal had not yet been thoroughly analyzed).
+4. too insecure (fixed 512-bit key).
+Which of the above statements are correct?
+(1) 1 and 2 only
+(2) 3 and 4 only
+(3) 1 and 3 only
+(4) 1, 2, 3 and 4
+= 4
+~ When NIST proposed DSS it was attacked on all four grounds: designed in secret by NSA, much slower than RSA at verification, based on the then little-analysed ElGamal scheme, and limited to a fixed 512-bit key.
+
+Q 10 | cs | Computer Networks & Security
+Which one of the following schemes is based on the idea of a one-way hash function that takes an arbitrarily long piece of plaintext and from it computes a fixed-length bit string?
+(1) Message digest
+(2) Non-repudiation
+(3) Fading
+(4) Security
+= 1
+~ A message digest (e.g. MD5, SHA) is a one-way hash that maps plaintext of any length to a fixed-length bit string, used to sign messages efficiently.
+
+Q 11 | cs | Computer Networks & Security
+Which one of the following standards is used for Certification Authority and is in widespread use on the Internet?
+(1) X.509
+(2) X.500
+(3) X.200
+(4) X.208
+= 1
+~ X.509 is the ITU standard format for public-key certificates issued by certification authorities and is used widely on the Internet, e.g. in TLS.
+
+Q 12 | cs | Computer Networks & Security
+In which one of the following modes is the entire IP packet, header and all encapsulated in the body of a new IP packet with a completely new IP header?
+(1) Transport mode
+(2) Tunnel mode
+(3) Payload mode
+(4) Sequence mode
+= 2
+~ In IPsec tunnel mode the whole original IP packet, including its header, is encapsulated inside a new IP packet with a fresh outer header; transport mode protects only the payload.
+
+Q 13 | cs | Computer Networks & Security
+Which of the following keys are used for Bluetooth version 2.1 to provide security in multiple layers?
+(1) Passkeys
+(2) Primary keys
+(3) Encryption keys
+(4) Decryption keys
+= 1
+~ Bluetooth security (as described for v2.1) relies on passkeys, shared secrets set up during pairing, from which security at several layers is derived.
+
+Q 14 | cs | Computer Networks & Security
+If the sampling interval is 125 µs and the first sample in packet n + 1 was generated 10 ms after the first sample in packet n, then the number of sampling instants between these two samples is approximately
+(1) 80
+(2) 800
+(3) 240
+(4) 480
+= 1
+~ The number of sampling intervals is 10 ms / 125 µs = 80.
+
+Q 15 | cs | Computer Networks & Security
+The property, with use of bit stuffing, arbitrary bit patterns can be inserted into the data field of the frame is known as
+(1) Data transparency
+(2) Signal transparency
+(3) Frame transparency
+(4) Bit transparency
+= 1
+~ Bit stuffing prevents the flag pattern from appearing inside the frame, so any bit pattern can be carried in the data field; this property is called data transparency.
+
+Q 16 | cs | Computer Networks & Security
+Which one of the following standardized medium access control techniques is used for round robin in switch topology?
+(1) IEEE 802.12
+(2) IEEE 802.5
+(3) IEEE 802.6
+(4) IEEE 802.11
+= 1
+~ IEEE 802.12 (100VG-AnyLAN, demand priority) uses a central hub/switch that polls its ports in round-robin order, whereas 802.5 is token ring, 802.6 is DQDB and 802.11 is wireless CSMA/CA.
+
+Q 17 | ece | Communication & Signals
+Consider the following advantages of the zone cell technique:
+1. The cell maintains a particular coverage radius; the co-channel interference in the cellular system is reduced since a large central base station is replaced by several lower powered transmitters on the edges of the cell.
+2. Decreased co-channel interference improves the signal quality and also leads to an increase in capacity, without the degradation in trunking efficiency caused by sectoring.
+3. The cell will not maintain the coverage of radius; the cellular system is reduced since a large central base station is replaced by several lower powered transmitters on the edges of the cell.
+Which of the above advantages is/are correct?
+(1) 1 only
+(2) 2 and 3 only
+(3) 1 and 2 only
+(4) 1, 2 and 3
+= 3
+~ In the zone microcell concept the cell keeps its coverage radius while low-power zone transmitters at the cell edges cut co-channel interference, which raises signal quality and capacity without sectoring's trunking loss; statement 3 contradicts statement 1.
+
+Q 18 | ece | Communication & Signals
+A channel may be classified either as a fast fading or slow fading channel depending on
+(1) how rapidly the transmitted baseband signal changes as compared to the rate of change of the channel.
+(2) the channel in which the frequency of the delta function varies slower than the rate of change of the transmitted baseband signal.
+(3) the channel in which the amplitude and frequency of the delta function varies slower than the rate of change of the transmitted baseband signal.
+(4) the channel in which the amplitude of the delta function varies slower than the rate of change of the transmitted signal.
+= 1
+~ Fast versus slow fading is decided by comparing how quickly the transmitted baseband signal changes with how quickly the channel changes (symbol period versus coherence time).
+
+Q 19 | ece | Communication & Signals
+Which of the following statements is not a feature of Frequency Division Multiple Access?
+(1) If an FDMA channel is not in use, then it sits idle and cannot be used by other users to increase or share capacity and it is essentially a wasted resource.
+(2) FDMA requires left RF filtering to maximize adjacent channel interference.
+(3) The symbol time is large as compared to the average delay spread and this implies that the amount of inter symbol interference is low and, thus, little or no equalization is required in FDMA narrowband systems.
+(4) The bandwidths of FDMA channels are relatively narrow as each channel supports only one circuit per carrier, that is, FDMA is usually implemented in narrowband systems.
+= 2
+~ FDMA needs tight RF filtering to minimize adjacent channel interference; a statement about filtering to maximize that interference is not an FDMA feature, while the other three are standard FDMA properties.
+
+Q 20 | ece | Communication & Signals
+If Bt is 12.5 MHz, Bguard is 10 kHz and Bc is 30 kHz, what is the approximate number of channels in an FDM System?
+(1) 416 channels
+(2) 300 channels
+(3) 125 channels
+(4) 345 channels
+= 1
+~ N = (Bt - 2 Bguard)/Bc = (12.5 MHz - 20 kHz)/30 kHz = 12480/30 ≈ 416 channels.
+
+Q 21 | ece | Communication & Signals
+If a normal GSM time slot consists of 6 trailing bits, 8.25 guard bits, 26 training bits, and 2 traffic bursts of 58 bits of data, what is the frame efficiency approximately?
+(1) 44.54%
+(2) 74.24%
+(3) 54.14%
+(4) 60.04%
+= 2
+~ The slot has 6 + 8.25 + 26 + 116 = 156.25 bits, of which 116 are data, so efficiency = 116/156.25 ≈ 74.24%.
+
+Q 22 | ece | Communication & Signals
+Which one of the following statements is not correct for user service as per the ISDN guidelines?
+(1) User services are classified into six major categories.
+(2) Telephone service means including emergency calling and facsimile.
+(3) Data may be transmitted using either a transparent mode or non-transparent mode.
+(4) Supplementary services include the short messaging service.
+= 1
+~ Following ISDN guidelines, GSM user services fall into three major categories (telephone/teleservices, data/bearer services and supplementary services), not six, so statement (1) is incorrect.
+
+Q 23 | ece | Communication & Signals
+Which one of the following full rate speech and data channels carries user speech which is digitized at a raw data rate of 13 kbps with GSM channel coding added to the digitized speech, the full-rate speech channel carries 22.8 kbps?
+(1) TCH/FS
+(2) TCH/F9.6
+(3) TCH/F4.8
+(4) TCH/F2.4
+= 1
+~ TCH/FS is the full-rate speech traffic channel: 13 kbps coded speech becomes 22.8 kbps after GSM channel coding; the other options are full-rate data channels.
+
+Q 24 | ece | Communication & Signals
+The output of a speech coder has bits which contribute to signal quality with varying degree of importance. Encoding is done on blocks of samples of 20 ms duration (260 bits of coder output). The first 50 of the encoded speech bits (say type 1) in each block are considered to be the most significant and hence to protect them from channel errors are appended with 10 CRC bits and convolutionally encoded with a rate 1/2 FEC coder. The next 132 bits (say type 2) are appended with 5 CRC bits and the last 78 bits (say type 3) are not error protected. What is the approximate gross channel data rate achievable?
+(1) 120.75 kbps
+(2) 16.75 kbps
+(3) 137.25 kbps
+(4) 335.25 kbps
+= 2
+~ Per 20 ms block: type 1 gives (50 + 10) × 2 = 120 bits, type 2 gives 132 + 5 = 137 bits and type 3 gives 78 bits, totalling 335 bits, so the rate is 335/20 ms ≈ 16.75 kbps.
+
+Q 25 | cs | Data Structures & Algorithms
+A proposition is called a tautology if and only if
+(1) it is true in all possible worlds.
+(2) it is false in all possible worlds.
+(3) it is false in limited possible worlds.
+(4) it is true in limited possible worlds.
+= 1
+~ A tautology (valid sentence) is true under every interpretation, i.e. in all possible worlds; one false in all worlds is a contradiction.
+
+Q 26 | cs | Data Structures & Algorithms
+Which one of the following theorems is needed to derive the arguments in which there are no premises?
+(1) Completeness theorem
+(2) Holmes theorem
+(3) Deduction theorem
+(4) Modulus theorem
+= 3
+~ The deduction theorem lets a premise be moved into the conclusion as an implication (from A ⊢ B infer ⊢ A → B), so arguments with no premises, i.e. theorems, can be derived.
+
+Q 27 | cs | Data Structures & Algorithms
+Which one of the following is a data structure that can represent the knowledge in a semantic net?
+(1) Frame
+(2) Edge
+(3) Node
+(4) Vertices
+= 1
+~ Frames are record-like data structures with slots and fillers that encode the same knowledge as a semantic network, each frame corresponding to a node and its links.
+
+Q 28 | cs | Data Structures & Algorithms
+Which one of the following assumptions is made while using basic noisy-OR gate model?
+(1) Casual inhibition
+(2) Exception dependencies
+(3) Non-accountability
+(4) Dependencies
+= 1
+~ The noisy-OR model assumes that each cause's inhibition (the chance it fails to produce the effect) is independent of the others, called causal independence or causal inhibition, along with all causes being listed.
+
+Q 29 | cs | Data Structures & Algorithms
+In a handwritten symbol of one of the digits 0 – 9, our aim is to classify the symbol as the digit intended by the writer. Which one of the following functions is used to classify the symbol as the digit intended by the writer?
+(1) Sigmoid function
+(2) Softmax function
+(3) Linear activation function
+(4) Rectified activation function
+= 2
+~ Choosing one of ten mutually exclusive classes needs a probability distribution over the classes, which the softmax output function provides; sigmoid suits only binary outputs.
+
+Q 30 | cs | Data Structures & Algorithms
+Suppose our output function is the mean of normal distribution, and ω0 = 2, ω1 = -4, ω2 = -3, ω3 = 5. Suppose further, that for a particular input h1 = 3, h2 = 7, h3 = 8. Then, the mean of the output normal distribution is
+(1) 9
+(2) 8
+(3) 3
+(4) 7
+= 1
+~ With a linear output unit the mean is ω0 + ω1h1 + ω2h2 + ω3h3 = 2 - 12 - 21 + 40 = 9.
+
+Q 31 | cs | Data Structures & Algorithms
+The process of analyzing the syntactic structure of the sentences by verifying that it is syntactically correct, and by identifying the linguistic components and relationships is known as
+(1) Semantic interpretation
+(2) Contextual interpretation
+(3) Parsing
+(4) Syntax interpretation
+= 3
+~ Parsing takes a sentence, checks it against the grammar and builds its syntactic structure (parse tree), identifying constituents and their relationships. Semantic and contextual interpretation come after parsing and deal with meaning, not grammatical structure.
+
+Q 32 | cs | Data Structures & Algorithms
+Which one of the algorithms is used to learn the probabilities and makes the rules themselves; if a dataset consists of unparsed sentences instead of Treebank ?
+(1) The inside-outside algorithm
+(2) The CYK algorithm
+(3) The EM algorithm
+(4) The GES algorithm
+= 1
+~ When only unparsed sentences are available (no treebank), the probabilities of a PCFG are learnt with the inside-outside algorithm, which is the EM-style procedure specialised for grammars and can drive rules with negligible probability out of the grammar. CYK only parses with a given grammar, it does not learn one.
+
+Q 33 | cs | Computer Networks & Security
+Which one of the following is not an SOA-based architecture layer in Internet of Things ?
+(1) Sensing layer
+(2) Service layer
+(3) Interfaces layer
+(4) Session layer
+= 4
+~ The SOA-based IoT architecture has a sensing layer, a network layer, a service layer and an interface layer. The session layer belongs to the OSI reference model, not to the SOA-based IoT architecture.
+
+Q 34 | cs | Computer Networks & Security
+In which of the following situations is the semantic QA cache used ?
+(1) It can be useful when there is no Internet connectivity or when the user is not in favour of transferring private queries to the cloud.
+(2) When there is no Internet it returns a list of similar queries and the associated answers.
+(3) When there is no match in the ranking function which measures the similarity between a newly issued query and the queries measured in the past.
+(4) When there is an Internet which constantly updates ranking function based on the bit-to-bit translation.
+= 1
+~ A semantic QA cache keeps past question-answer pairs on the device so that answers can be served locally. It is useful when there is no Internet connection or when the user does not want private queries sent to the cloud.
+
+Q 35 | cs | Computer Networks & Security
+Which one of the following technologies/platforms is used to make real-time decisions right at the edge without having to deal with the high latency of communicating with the cloud and to solve more complex problems ?
+(1) LocalGrid
+(2) ParStream
+(3) Prismtech Vortex
+(4) Cisco Data in Motion
+= 1
+~ LocalGrid is an edge/fog platform that runs on devices and gateways so that real-time decisions can be taken at the edge, avoiding the latency of a round trip to the cloud, while still working with the cloud for more complex problems.
+
+Q 36 | cs | Computer Networks & Security
+Which one of the following technologies/platforms is used to provide scalable end-to-end seamless, efficient, secure and timely data-sharing across IoT-supporting devices, edges, gateways, and cloud ?
+(1) Cisco IOx
+(2) LocalGrid vRTU
+(3) Prismtech Vortex
+(4) Cisco Data in Motion
+= 3
+~ PrismTech Vortex is a data-sharing platform based on DDS. It provides scalable, efficient, secure and timely end-to-end data sharing across IoT devices, edges, gateways and the cloud.
+
+Q 37 | cs | Programming, OS & Databases
+In B# programming language, which of the following statements are used to provide support for multithreading and synchronization ?
+(1) lock and start
+(2) when and cobegin
+(3) begin and end
+(4) break and continue
+= 1
+~ B# is a small language for embedded systems, and it supports concurrency through a start statement that launches a thread and a lock statement that synchronises access to shared data. begin/end and break/continue are ordinary control-flow constructs.
+
+Q 38 | cs | Computer Networks & Security
+Which one of the following frameworks that merges IoT and cloud in a unified programming model, combines the ideas of actor-model and flow-based computing ?
+(1) Calvin
+(2) Dripcast
+(3) Simurgh
+(4) PyoT
+= 1
+~ Calvin, from Ericsson, is an IoT/cloud programming framework that merges the two in one model. Applications are written as actors connected in a data-flow graph, which combines the actor model with flow-based computing.
+
+Q 39 | cs | Computer Networks & Security
+Which one of the following frameworks will not support model driven development of IoT Programming ?
+(1) PatRICIA
+(2) Calvin
+(3) Dripcast
+(4) Simurgh
+= 4
+~ In the standard comparison of IoT programming frameworks, Simurgh is listed as not supporting model-driven development, while the other frameworks named are counted as supporting it.
+
+Q 40 | cs | Computer Networks & Security
+Which one of the following virtual machine architectures is a cloud-oriented solution to integrate heterogeneous monitoring infrastructures (MI) into the cloud, offering services based on the data-centric and device-centric models ?
+(1) Californium
+(2) Cloud-assisted remote sensing
+(3) Cloud4Sens
+(4) Dripcast
+= 3
+~ Cloud4Sens is a cloud-oriented architecture that brings heterogeneous monitoring infrastructures such as sensor networks into the cloud. It offers services in both the data-centric and the device-centric model.
+
+Q 41 | ece | Communication & Signals
+Which one of the following statements is not correct for Hertzian dipole or infinitesimal dipole ?
+(1) The only non-zero fields are Eθ and Hφ, the total electric and magnetic fields are transverse to each other everywhere and the antenna produces pure linear polarisation in the θ direction.
+(2) The ratio Eθ / Hφ = Z0, so the fields are in phase and the wave impedance is 120π ohms.
+(3) The field is inversely proportional to r.
+(4) The fields are all zero at θ = 0 and π/2, but reach a maximum at θ = π.
+= 4
+~ The far fields of a Hertzian dipole vary as sin θ, so they are zero along the axis (θ = 0 and θ = π) and largest broadside at θ = π/2. Statement (4) reverses this, so it is the incorrect one. The other statements are standard far-field properties.
+
+Q 42 | ece | Communication & Signals
+If V(f) is the spectrum of the non-periodic signal v(t), its property is
+(1) The Fourier transform is not a complex function, so |V(f)| is the amplitude spectrum of u(t) and arg V(f) is the phase spectrum.
+(2) If v(t) is real, then V(− f) = V*(f)
+(3) If v(t) is real, then V(f) = V*(f)/2
+(4) If v(t) is real, then V(f) = 2 V*(f)
+= 2
+~ For a real signal, V(−f) = ∫v(t)e^{+j2πft}dt is the complex conjugate of V(f). This is Hermitian symmetry: an even amplitude spectrum and an odd phase spectrum. V(f) is generally complex, so (1) is wrong, and (3) and (4) are not valid identities.
+
+Q 43 | ece | Communication & Signals
+Let the signal x(t) = Σ (n = −∞ to ∞) Λ(t − 2n), then what is the type of the signal and its power content ?
+(1) The signal is periodic and thus it is not of the energy type. The power content of the signal is 1/3.
+(2) The signal is aperiodic and thus it is not of the energy type. The power content of the signal is 1/2.
+(3) The signal is aperiodic and thus it is not of the energy type. The power content of the signal is 2/3.
+(4) The signal is periodic and thus it is not of the energy type. The power content of the signal is 3/4.
+= 1
+~ The unit triangles repeat every 2 s, so the signal is periodic with T = 2 and has infinite energy. Its power is P = (1/2)∫ from −1 to 1 of (1 − |t|)² dt = (1/2)(2/3) = 1/3.
+
+Q 44 | ece | Communication & Signals
+In an FM system, the audio frequency is 400 Hz, and the audio frequency voltage is 2·5 V, the deviation is 5 kHz. If the audio frequency voltage is 7·5 V, what is the new deviation and the modulation index respectively ?
+(1) 15 kHz, 12·5
+(2) 10 kHz, 10·5
+(3) 10 kHz, 12·5
+(4) 15 kHz, 10·5
+= 1
+~ In FM the deviation is proportional to the modulating voltage, so tripling it from 2.5 V to 7.5 V triples the deviation to 15 kHz. That leaves (1) or (4), and the key gives (1). Strictly, the index is 15 kHz / 400 Hz = 37.5, so the 12.5 printed in option (1) does not match the data given.
+
+Q 45 | ece | Communication & Signals
+Which one of the following is not a correct property of synchronously detected linear modulation with noise ?
+(1) The message and noise are additive at the output if they are additive at the detector output.
+(2) If the predetection noise spectrum is reasonably flat over the transmission band, then the destination noise spectrum is essentially constant over the message band.
+(3) Relative to (S/N)D, suppressed-sideband modulation has no particular advantage over double-sideband modulation because the coherence property of double sideband compensates for the reduced predetection noise power of single sideband.
+(4) Making due allowance for the "wasted" power in unsuppressed-carrier systems, all types of linear modulation have the same performance as baseband transmission on the basis of average transmitted power and fixed noise density.
+= 1
+~ The correct property is that message and noise are additive at the output if they are additive at the detector input. Statement (1) says "detector output" instead, so it is the incorrect one. Statements (2)–(4) are the standard conclusions for coherent detection of linear modulation.
+
+Q 46 | ece | Communication & Signals
+What is the Fourier-transform pair of δ(ω) ?
+(1) 2/π
+(2) 1/(2π)
+(3) 2π/3
+(4) π/4
+= 2
+~ With the ω-domain inverse transform x(t) = (1/2π)∫X(ω)e^{jωt}dω, setting X(ω) = δ(ω) gives x(t) = 1/(2π). So the constant 1/(2π) and δ(ω) form a transform pair.
+
+Q 47 | ece | Communication & Signals
+Which one of the following is correct for the special function sinc (x) ?
+(1) The function sinc (x) is an odd function of x/2.
+(2) The function sinc (x) is an even function of 2x.
+(3) The sinc (x) = 0 for t = ± π, ± 2π, ± 3π, ....
+(4) The sinc (x) = 0 for t = ± π/4, ± π/2, ± 3π/4, ....
+= 3
+~ With sinc(x) = sin x / x, the function is even and equals 1 at x = 0. It is zero wherever sin x = 0 with x ≠ 0, that is at ±π, ±2π, ±3π, and so on.
+
+Q 48 | ece | Communication & Signals
+Which one of the following conditions on periodic signals for the existence of their Fourier series is not correct ?
+(1) For the series to exist, the Fourier series coefficients a0, an and bn must be finite.
+(2) The function g(t) can have only a finite number of maxima and minima in one period.
+(3) For the series to exist, the Fourier series coefficients a0, an and bn must be infinite.
+(4) The function g(t) may have only a finite number of finite discontinuities in one period.
+= 3
+~ Under the Dirichlet conditions the coefficients must be finite (the signal is absolutely integrable over a period), and the function may have only finitely many extrema and finite discontinuities per period. Requiring infinite coefficients is wrong.
+
+Q 49 | ece | Communication & Signals
+The power spectral density function Gx(f) of the periodic signal is
+(1) imaginary, even, and negative function of frequency
+(2) real, odd, and non-negative function of frequency
+(3) real, even, and non-negative function of frequency
+(4) imaginary, odd, and negative function of frequency
+= 3
+~ The PSD of a periodic signal is Σ|cn|²δ(f − nf0). Since |cn|² is real and non-negative, and |c−n| = |cn| for a real signal, the PSD is real, even and non-negative.
+
+Q 50 | ece | Communication & Signals
+Which one of the following is correct for the balanced slope detector ?
+(1) Amplitude limiting can be provided.
+(2) Linearity is good when compared to a single tuned slope detector.
+(3) It is very difficult to align.
+(4) Negligible distortion in output across RC filter is possible.
+= 3
+~ The balanced slope detector uses three tuned circuits at different frequencies, so it is very difficult to align. It also provides no amplitude limiting and its linearity is not good enough, which is why it was replaced by the Foster–Seeley discriminator and the ratio detector.
+
+Q 51 | ece | Communication & Signals
+A 25 MHz carrier is modulated by a 400 kHz signal. If carrier voltage is 4 V and the maximum frequency deviation is 10 kHz, then what is the equation for the PM wave ?
+(1) ePM = 4 sin (2·57 × 10^8 t + 50 sin 4513t)
+(2) ePM = 2 sin (1·57 × 10^4 t + 25 sin 2513t)
+(3) ePM = 4 sin (1·57 × 10^8 t + 25 sin 2513t)
+(4) ePM = 2 sin (2·57 × 10^4 t + 50 sin 4513t)
+= 3
+~ The amplitude is 4 V, and ωc = 2π × 25 MHz ≈ 1.57 × 10^8 rad/s. Taking the modulating frequency as 400 Hz (ωm = 2513 rad/s, as the options imply), the index is 10 kHz / 400 Hz = 25. This gives 4 sin(1.57 × 10^8 t + 25 sin 2513t).
+
+Q 52 | ece | Communication & Signals
+The dimensionality theorem shows that the bandwidth of the binary coded PCM is bounded by
+(1) BPCM ≥ R/2 = (n/2) fs and maximum bandwidth is obtained when (cos x)/x type pulse shape is used to generate the PCM waveform.
+(2) BPCM ≤ R/2 = (n/2) fs and maximum bandwidth is obtained when (sin x)/x type pulse shape is used to generate the PCM waveform.
+(3) BPCM ≥ R/2 = (n/2) fs and minimum bandwidth is obtained when (sin x)/x type pulse shape is used to generate the PCM waveform.
+(4) BPCM ≤ R/2 = (n/2) fs and minimum bandwidth is obtained when (cos x)/x type pulse shape is used to generate the PCM waveform.
+= 3
+~ By the dimensionality theorem, R pulses per second need at least R/2 Hz, so BPCM ≥ R/2 = n fs/2. This minimum (Nyquist) bandwidth is reached only with (sin x)/x pulse shapes.
+
+Q 53 | ece | Communication & Signals
+In which of the following list of algorithms is sequence at the output of the discrete source parsed into variable-length blocks, which are called phrases, and does not require the source statistics ?
+(1) Viterbi algorithm
+(2) Lempel-Ziv algorithm
+(3) LMS algorithm
+(4) Huffman coding algorithm
+= 2
+~ The Lempel–Ziv algorithm is a universal source code. It splits the source sequence into variable-length phrases, each a previously seen phrase plus one new symbol, and needs no knowledge of the source statistics, unlike Huffman coding.
+
+Q 54 | ece | Communication & Signals
+The error detecting and error correcting capabilities of a code are related to
+(1) the average distance between the code words
+(2) the minimum distance between the code words
+(3) the maximum distance between the code words
+(4) the hamming distance between the code words
+= 2
+~ A code with minimum distance dmin can detect up to dmin − 1 errors and correct up to ⌊(dmin − 1)/2⌋ errors. Both capabilities are therefore set by the minimum distance between codewords.
+
+Q 55 | ece | Communication & Signals
+Comparing decoding complexity, the maximum likelihood block decoder and Viterbi maximum likelihood conventional decoder performs which of the following comparisons for every K bits respectively ?
+(1) 2^K/K comparisons per bit and 2^(K−1) comparisons per bit
+(2) 2^(K−1)/K comparisons per bit and 2^(K+1) comparisons per bit
+(3) 2^(K+1)/K comparisons per bit and 2^(K−1) comparisons per bit
+(4) 2^K/K comparisons per bit and 2^(K+1) comparisons per bit
+= 1
+~ A brute-force ML block decoder compares the received word with all 2^K codewords for every K bits, which is 2^K/K comparisons per bit. The Viterbi decoder handles one bit at a time and compares paths in each of its 2^(K−1) states, which is 2^(K−1) comparisons per bit.
+
+Q 56 | ece | Communication & Signals
+Which one of the following theorems provides to measure the information emerging from a discrete memoryless source ?
+(1) Channel coding theorem
+(2) Channel capacity theorem
+(3) Source coding theorem
+(4) Huffman coding theorem
+= 3
+~ Shannon's source coding theorem shows that the entropy H of a discrete memoryless source is the minimum average number of bits per symbol needed to represent it. It therefore gives the measure of the information the source emits.
+
+Q 57 | ece | Communication & Signals
+A 1 km long microwave link uses two antennas each having 30 dB gain. If the power transmitted by one antenna is 1 W at 3 GHz, the power received by the other antenna is approximately
+(1) 98·6 μW
+(2) 76·8 μW
+(3) 63·4 μW
+(4) 55·2 μW
+= 3
+~ At 3 GHz, λ = 0.1 m, and each gain is 1000. By the Friis equation, Pr = Pt·Gt·Gr·(λ/4πR)² = 1 × 10^6 × (0.1/(4π × 1000))² ≈ 10^6 × 6.33 × 10^−11 ≈ 63.3 μW.
+
+Q 58 | ece | Communication & Signals
+Which one of following conditions is used when a transmission line is distortionless ?
+(1) RL = 1/(GC)
+(2) RL = GC
+(3) LG = RC
+(4) RG = LC
+= 3
+~ Heaviside's distortionless condition is R/L = G/C, which can be rewritten as LG = RC. Attenuation then becomes independent of frequency and the phase velocity is constant.
+
+Q 59 | ece | Communication & Signals
+A rectangular waveguide of internal dimensions (a = 4 cm and b = 3 cm) is to be operated in TE11 mode. The minimum operating frequency is
+(1) 6·25 GHz
+(2) 5·25 GHz
+(3) 4·75 GHz
+(4) 3·75 GHz
+= 1
+~ fc(TE11) = (c/2)√((1/a)² + (1/b)²) = 1.5 × 10^8 × √((1/0.04)² + (1/0.03)²) = 1.5 × 10^8 × 41.67 ≈ 6.25 GHz. The guide must be operated above this frequency.
+
+Q 60 | ece | Communication & Signals
+A rectangular air-filled waveguide has a cross-section of 4 cm × 10 cm. The minimum frequency which can propagate in the waveguide is
+(1) 1·5 GHz
+(2) 2·0 GHz
+(3) 2·5 GHz
+(4) 3·0 GHz
+= 1
+~ The lowest mode is TE10, set by the broader dimension a = 10 cm. Its cutoff is fc = c/2a = 3 × 10^8 / 0.2 = 1.5 GHz.
+
+Q 61 | ece | Communication & Signals
+A rectangular waveguide has dimensions 1 cm × 0.5 cm. Its cut-off frequency is
+(1) 15 GHz
+(2) 25 GHz
+(3) 0.15 GHz
+(4) 0.25 GHz
+= 1
+~ For the dominant TE10 mode the cut-off wavelength is 2a = 2 cm, so fc = c/2a = (3×10^10 cm/s)/(2 cm) = 15 GHz.
+
+Q 62 | ece | Communication & Signals
+A rectangular metal waveguide filled with a dielectric material of relative permittivity εr = 4 has the inside dimensions 3.0 cm × 1.2 cm. The cut-off frequency for the dominant mode is
+(1) 0.025 GHz
+(2) 0.25 GHz
+(3) 2.5 GHz
+(4) 25 GHz
+= 3
+~ For TE10, fc = c/(2a√εr) = (3×10^10)/(2×3×2) Hz = 2.5 GHz; the dielectric lowers the air-filled value of 5 GHz by the factor √εr = 2.
+
+Q 63 | ece | Communication & Signals
+For a normal mode EM wave propagating in a hollow rectangular waveguide, the relationship between the phase velocity
+(1) is greater than the group velocity
+(2) is greater than velocity of light in free space
+(3) is less than the velocity of light in free space
+(4) may be either greater than or less than the group velocity
+= 1
+~ In a hollow guide vp = c/√(1−(fc/f)²) exceeds c while vg = c√(1−(fc/f)²) is below c, and vp·vg = c², so the phase velocity is always greater than the group velocity.
+
+Q 64 | ece | Communication & Signals
+The phase velocity of waves propagating in a hollow metal waveguide is
+(1) less than the velocity of light in free space
+(2) equal to the velocity of light in free space
+(3) greater than the velocity of light in free space
+(4) equal to the group velocity
+= 3
+~ vp = c/√(1−(fc/f)²); the square-root term is less than 1 above cut-off, so the phase velocity is always greater than c (only the group velocity, which carries energy, stays below c).
+
+Q 65 | ece | Communication & Signals
+In a broadside array of 20 isotropic radiators, equally spaced at a distance of λ/2, the beam width between the nulls is
+(1) 51.3°
+(2) 11.46°
+(3) 22.9°
+(4) 102.6°
+= 2
+~ For a long broadside array BWFN ≈ 2λ/(nd) = 2λ/(20 × λ/2) = 0.2 rad = 0.2 × 57.3° ≈ 11.46°.
+
+Q 66 | ece | Communication & Signals
+The radiation resistance of a circular loop of one turn is 0.01 Ω. The radiation resistance of five turns of such a loop is
+(1) 0.025 Ω
+(2) 0.25 Ω
+(3) 0.5 Ω
+(4) 0.05 Ω
+= 2
+~ The radiation resistance of a small loop is proportional to the square of the number of turns, so Rr = 5² × 0.01 Ω = 0.25 Ω.
+
+Q 67 | ece | Communication & Signals
+What is the effective aperture of the antenna, if an antenna in free space receives 2 μW of power when the incident electric field is 20 mV/m rms?
+(1) 2.14 m²
+(2) 4.28 m²
+(3) 1.885 m²
+(4) 3.77 m²
+= 4
+~ Ae = Pr/Pd; treating 20 mV/m as the field amplitude, Pd = E²/(2η) = (0.02)²/(2×377) ≈ 0.53 μW/m², so Ae = 2 μW / 0.53 μW/m² ≈ 3.77 m² (the official key takes this value; with the rms formula Pd = E²/η it would be half, 1.885 m²).
+
+Q 68 | ece | Communication & Signals
+What is the frequency range for satellite communication?
+(1) 1 kHz to 100 kHz
+(2) 100 kHz to 1 MHz
+(3) 10 MHz to 30 MHz
+(4) 1 GHz to 30 GHz
+= 4
+~ Satellite links must pass through the ionosphere without reflection, so they use microwave bands (L, S, C, Ku, Ka), i.e. roughly 1 GHz to 30 GHz.
+
+Q 69 | ece | Communication & Signals
+If the diameter of a λ/2 dipole antenna is increased from λ/100 to λ/50, then its
+(1) bandwidth increases
+(2) bandwidth decreases
+(3) gain increases
+(4) gain decreases
+= 3
+~ The official key takes "gain increases"; a thicker conductor lowers the ohmic loss and so improves radiation efficiency and hence gain slightly, though the more prominent standard effect of a thicker dipole is a wider bandwidth.
+
+Q 70 | ece | Communication & Signals
+The line-of-sight communication requires the transmit and receive antennas to face each other. If the transmit antenna is vertically polarized, for best reception, the receiver antenna should be
+(1) horizontally polarized
+(2) vertically polarized
+(3) at 45° with respect to horizontal polarization
+(4) at 45° with respect to vertical polarization
+= 2
+~ Maximum power transfer needs matched polarization; a vertically polarized receive antenna has zero polarization loss, while a 45° tilt loses 3 dB and horizontal gives ideally no reception.
+
+Q 71 | ece | Communication & Signals
+A transmitting antenna radiates 251 W isotropically. A receiving antenna, located 100 m away from the transmitting antenna, has an effective aperture of 500 cm². The total power received by the antenna is approximately
+(1) 10 μW
+(2) 1 μW
+(3) 20 μW
+(4) 100 μW
+= 4
+~ Power density = 251/(4π × 100²) ≈ 2.0 × 10^-3 W/m²; multiplying by Ae = 0.05 m² gives about 1.0 × 10^-4 W = 100 μW.
+
+Q 72 | ece | Communication & Signals
+A parabolic dish antenna has a conical beam 2° wide. The directivity of the antenna is approximately
+(1) 20 dB
+(2) 30 dB
+(3) 40 dB
+(4) 50 dB
+= 3
+~ D ≈ 41253/(θE × θH) = 41253/(2 × 2) ≈ 10^4, which is 10 log10(10^4) ≈ 40 dB.
+
+Q 73 | ece | Communication & Signals
+If the impulse response of a discrete-time system is h(n) = −5^n u(−n − 1), then the system function H(z) is equal to
+(1) −2z/(z − 5) and the system is stable
+(2) z/(z − 5) and the system is stable
+(3) −3z/(z − 5) and the system is unstable
+(4) 4z/(z − 5) and the system is unstable
+= 2
+~ The left-sided sequence −a^n u(−n−1) transforms to 1/(1 − a z^-1) = z/(z − 5) with ROC |z| < 5; this ROC contains the unit circle, so the system is stable.
+
+Q 74 | ece | Communication & Signals
+A causal LTI system is described by the difference equation
+2y(n) = αy(n − 2) − 2x(n) − βx(n − 1). The system is stable only if
+(1) |α| = 2, |β| < 2
+(2) |α| > 2, |β| > 2
+(3) |α| < 2, any value of β
+(4) |β| < 2, any value of α
+= 3
+~ H(z) = (−2 − βz^-1)/(2 − αz^-2), whose poles satisfy z² = α/2; a causal system is stable when the poles lie inside the unit circle, i.e. |α|/2 < 1 or |α| < 2, and β only affects zeros.
+
+Q 75 | ece | Communication & Signals
+If x(n) = (1/3)^|n| − (1/2)^n u(n), then the region of convergence (ROC) of its z-transform in the z-plane is
+(1) 1/3 < |z| < 3
+(2) 1/3 < |z| < 1/2
+(3) 1/2 < |z| < 3
+(4) 1/4 < |z| < 1/2
+= 3
+~ (1/3)^|n| converges for 1/3 < |z| < 3 and (1/2)^n u(n) for |z| > 1/2; the intersection is 1/2 < |z| < 3.
+
+Q 76 | ece | Communication & Signals
+Let x(n) = (1/2)^n u(n), y(n) = x²(n) and Y(e^jω) be the Fourier transform of y(n), then Y(e^jω) is
+(1) 1/4
+(2) 1/3
+(3) 3/4
+(4) 4/3
+= 4
+~ y(n) = (1/4)^n u(n), so Y(e^jω) = 1/(1 − (1/4)e^-jω); the numerical options refer to its value at ω = 0, which is the sum of the sequence, 1/(1 − 1/4) = 4/3.
+
+Q 77 | ece | Communication & Signals
+The first five points of the 8-point DFT of a real valued sequence are 5, 1 − j3, 0, 3 − j4 and 3 + j4. The last two points of the DFT are respectively
+(1) 0, 1 − j3
+(2) 0, 1 + j3
+(3) 1 + j3, 5
+(4) 1 − j3, 5
+= 2
+~ For a real sequence X[k] = X*[N − k], so X[6] = X*[2] = 0 and X[7] = X*[1] = 1 + j3.
+
+Q 78 | ece | Communication & Signals
+The N-point DFT of a sequence x(n), 0 ≤ n ≤ N − 1 is given by X[K] = (1/√N) Σ (n = 0 to N − 1) x(n) e^(−j2πnk/N), 0 ≤ K ≤ N − 1. Denote this relation as X = DFT(x). For N = 4, which one of the following sequences satisfies DFT ?
+(1) x = [1 2 3 3]
+(2) x = [1 2 3 2]
+(3) x = [1 3 2 2]
+(4) x = [1 3 2 3]
+= 2
+~ With this unitary DFT, applying it twice gives the circularly reversed sequence, DFT(DFT(x)) = x(−n mod N), so the relation returns x only if x is circularly even, x(1) = x(3); among the options only [1 2 3 2] has this symmetry.
+
+Q 79 | ece | Communication & Signals
+A five-point sequence x(n), is given as x[−3] = 1, x[−2] = 1, x[−1] = 0, x[0] = 5, x[1] = 1. Let X(e^jω) denote the discrete-time Fourier transform of x(n). The value of ∫ (from −π to π) X(e^jω) dω is
+(1) 5
+(2) 10π
+(3) 16π
+(4) 5 + 10π
+= 2
+~ From the inverse DTFT, x(0) = (1/2π)∫X(e^jω)dω over (−π, π), so the integral equals 2π x(0) = 2π × 5 = 10π.
+
+Q 80 | ece | Communication & Signals
+{x(n)}, is a real-valued periodic sequence with a period N. x(n) and X(K) form N-point Discrete Fourier Transform (DFT) pairs. The DFT Y(K) of the sequence
+y(n) = (1/N) Σ (r = 0 to N − 1) x(r)x(n + r) is
+(1) |X(K)|²
+(2) (1/N) Σ (r = 0 to N − 1) x(r)x(n + r)
+(3) (1/N) Σ (r = 0 to N − 1) x(r)x(k + r)
+(4) 0
+= 1
+~ y(n) is the circular autocorrelation of a real sequence, and the DFT of an autocorrelation is the power spectrum X*(K)X(K) = |X(K)|² (the 1/N factor only scales it, depending on the DFT normalisation).
+
+Q 81 | apt | Arithmetic
+Rohit covers a journey from Agra to Delhi by car at an average speed of 40 km/hr. He returns back by scooter with an average speed of 24 km/hr. What is the average speed during the whole journey?
+(1) 30 km/hr
+(2) 45 km/hr
+(3) 50 km/hr
+(4) 60 km/hr
+= 1
+~ For equal distances the average speed is the harmonic mean 2xy/(x + y) = 2 × 40 × 24/64 = 30 km/hr.
+
+Q 82 | apt | Arithmetic
+A man cycles from A to B at a distance of 21 km in 1 hour 40 minutes. The road from A is level for 13 km and then it is uphill to B. The man's average speed on the level road is 15 km/hr. What is the average uphill speed?
+(1) 15 km/hr
+(2) 20 km/hr
+(3) 5 km/hr
+(4) 10 km/hr
+= 4
+~ The 13 km level stretch takes 13/15 h = 52 min, leaving 48 min for the remaining 8 km uphill, so the uphill speed is 8/(48/60) = 10 km/hr.
+
+Q 83 | apt | Arithmetic
+The cost of cultivating a square field at the rate of ₹ 160 per hectare is ₹ 1440. The cost of putting a fence around it at 75 paise per metre is
+(1) ₹ 900
+(2) ₹ 1800
+(3) ₹ 360
+(4) ₹ 810
+= 1
+~ Area = 1440/160 = 9 hectares = 90000 m², so the side is 300 m and the perimeter 1200 m; fencing costs 1200 × 0.75 = ₹ 900.
+
+Q 84 | apt | Arithmetic
+Which of the following numbers is exactly divisible by 99?
+(1) 3572404
+(2) 135792
+(3) 913464
+(4) 114345
+= 4
+~ A number is divisible by 99 if the sum of its two-digit groups from the right is divisible by 99: for 114345 that is 45 + 43 + 11 = 99, so it is divisible (114345 = 99 × 1155).
+
+Q 85 | apt | Arithmetic
+If 1/3.718 = 0.2689, then the value of 1/0.0003718 is
+(1) 2689
+(2) 2.689
+(3) 26890
+(4) 0.2689
+= 1
+~ 1/0.0003718 = 10^4/3.718 = 10^4 × 0.2689 = 2689.
+
+Q 86 | apt | Arithmetic
+A tank can be filled by 20 buckets each of capacity 13.5 litres. If the capacity of each bucket is 9 litres, how many buckets will fill the same tank?
+(1) 30
+(2) 40
+(3) 55
+(4) 60
+= 1
+~ Tank capacity = 20 × 13.5 = 270 litres, so 270/9 = 30 buckets of 9 litres are needed.
+
+Q 87 | apt | Reasoning
+What will come in the place of question mark (?) in the following series?
+BIP, ELR, HOT, KRV, ?
+(1) NUX
+(2) NUY
+(3) MTY
+(4) MTX
+= 1
+~ First letters go B, E, H, K, N (+3), second letters I, L, O, R, U (+3) and third letters P, R, T, V, X (+2), giving NUX.
+
+Q 88 | apt | Reasoning
+If the letters of the word VEGETERIAN which are at odd numbered positions in the English alphabet are picked up and are arranged in alphabetical order from left and they are now substituted by Z, Y, X and so on, beginning from left which letter will get substituted by X?
+(1) T
+(2) I
+(3) E
+(4) A
+= 3
+~ The letters at odd alphabet positions are E(5), G(7), E, E, I(9) and A(1); in alphabetical order A, E, E, E, G, I, so Z, Y, X go to A, E, E and the letter replaced by X is E.
+
+Q 89 | apt | Reasoning
+Praveen, Shambhavi, Ajit, Mayur and Neela work in the same factory. Neela joined the factory before Ajit but after Shambhavi. Praveen started working in the factory before Shambhavi but after Mayur. Who is the seniormost among them?
+(1) Neela
+(2) Mayur
+(3) Ajit
+(4) Shambhavi
+= 2
+~ The joining order is Mayur, Praveen, Shambhavi, Neela, Ajit, so Mayur joined first and is the seniormost.
+
+Q 90 | apt | Reasoning
+In a month of 31 days, the third Wednesday falls on the 15th. What will be the last day of that month?
+(1) Fifth Thursday
+(2) Fifth Friday
+(3) Fifth Wednesday
+(4) Fourth Sunday
+= 2
+~ Wednesdays fall on 1, 8, 15, 22 and 29, so the 31st is a Friday; Fridays fall on 3, 10, 17, 24 and 31, making it the fifth Friday.
+
+Q 91 | ece | Electronics & Digital Logic
+What is the maximum power which can be dissipated at 80°C in a diode with 1 W maximum power dissipation at 25°C and a temperature coefficient of 4 mW/°C?
+(1) 1000 mW
+(2) 780 mW
+(3) 312.5 mW
+(4) 400 mW
+= 2
+~ The rating must be derated by 4 mW for every degree above 25°C. The rise is 80 − 25 = 55°C, so the reduction is 55 × 4 = 220 mW, which leaves 1000 − 220 = 780 mW.
+
+Q 92 | ece | Electronics & Digital Logic
+Which one of the following is not a valid diode model?
+(1) Piecewise linear model
+(2) Simplified model
+(3) Ideal diode model
+(4) Dynamic model
+= 4
+~ The standard textbook diode equivalent circuits are the piecewise-linear model, the simplified (constant-drop) model and the ideal diode model. "Dynamic" describes the ac resistance of a diode, not one of these equivalent models, so it is the odd one out.
+
+Q 93 | ece | Electronics & Digital Logic
+The common-emitter is the most widely used amplifier configuration because it has
+(1) a very high input resistance and a very low output resistance
+(2) a low voltage gain and a very low output resistance
+(3) a low input resistance and a high output resistance
+(4) a high voltage gain and a high current gain
+= 4
+~ The CE stage is the only BJT configuration that gives both a large voltage gain and a large current gain (about β), so it has the highest power gain. That is why it is the most widely used. CB gives no current gain and CC gives no voltage gain.
+
+Q 94 | ece | Electronics & Digital Logic
+A self-bias circuit stabilizes which one of the following parameters of the circuit against variations in temperature and process parameters?
+(1) Current gain
+(2) Base-emitter voltage
+(3) Collector current
+(4) Base current
+= 3
+~ In self-bias (voltage-divider bias) the emitter resistor provides negative feedback. Any rise in collector current increases the emitter voltage, which reduces V_BE and pulls the current back. This keeps the collector current (the Q-point) stable against changes in β, V_BE and I_CO.
+
+Q 95 | ece | Electronics & Digital Logic
+For an n-channel silicon FET with thickness of substrate a = 3 × 10^-4 cm and donors per cubic meter N_D = 10^15 electrons/cm³, what is the pinch-off voltage if the relative dielectric constant of silicon is 12, magnitude of electronic charge q = 1.6 × 10^-19 C and permittivity of free space ε0 is 8.849 × 10^-12 F/m?
+(1) 0.68 V
+(2) 6.8 V
+(3) 13.6 V
+(4) 1.36 V
+= 2
+~ Use Vp = q·N_D·a²/(2ε), with N_D = 10^21 m^-3, a = 3 × 10^-6 m and ε = 12 × 8.849 × 10^-12 F/m. This gives Vp = (1.6e-19 × 1e21 × 9e-12)/(2 × 1.062e-10) ≈ 6.8 V.
+
+Q 96 | ece | Electronics & Digital Logic
+CMOS is the most preferred logic family for VLSI and ULSI circuits because
+(1) it is the fastest of all logic families
+(2) it has better noise immunity
+(3) all types of logic circuits can be designed using it
+(4) it consumes no static power
+= 4
+~ In a CMOS gate one of the complementary transistors is always off in either steady state, so there is no DC path from supply to ground. Static power is therefore ideally zero, which makes it possible to pack millions of gates onto one chip. CMOS is not the fastest family; ECL is faster.
+
+Q 97 | ece | Electronics & Digital Logic
+The gain of an amplifier with feedback is 20 and a variation of 5% is permissible. If the magnitude of return ratio (Aβ) is 1000, what is the minimum value of open loop gain?
+(1) 2000
+(2) 20000
+(3) 10000
+(4) 1000
+= 2
+~ The closed-loop gain is Af = A/(1 + Aβ), so A = Af(1 + Aβ) = 20 × 1001 ≈ 20,000.
+
+Q 98 | ece | Electronics & Digital Logic
+The slew rate of an op-amp is defined as
+(1) the highest frequency at which the output can change without distortion
+(2) the highest rate of change of output voltage with respect to time
+(3) the slowest rate of change of input voltage allowed
+(4) the rate of change of bias current of the differential amplifier
+= 2
+~ Slew rate is the maximum dVo/dt that the op-amp output can achieve, usually quoted in V/µs. It is set by how fast the internal compensation capacitor can be charged.
+
+Q 99 | ece | Electronics & Digital Logic
+The current of a BJT drops at high frequencies because of
+(1) the early effect
+(2) transistor capacitances
+(3) high current effect in the base
+(4) parasitic inductive elements
+= 2
+~ At high frequencies the junction and diffusion capacitances (Cπ, Cµ) offer low reactance. They shunt signal current away from the active base region, so current gain and output current fall above the β cut-off frequency.
+
+Q 100 | ece | Electronics & Digital Logic
+Low frequency response of an RC coupled amplifier can be improved by
+(1) increasing the coupling capacitor only
+(2) increasing the bypass capacitor only
+(3) decreasing the coupling capacitor only
+(4) increasing the coupling capacitor as well as bypass capacitor
+= 4
+~ The lower cut-off frequency is set by the coupling capacitors and the emitter bypass capacitor, since their reactance rises at low frequency. Making both larger lowers their reactance and moves the lower cut-off down, which improves the low-frequency response.
+
+Q 101 | ece | Electronics & Digital Logic
+De Morgan's law denotes that (' denotes complement/overbar)
+(1) A + B = A'.B' and A.B = A' + B'
+(2) (A + B)' = A'.B' and A.B = A' + B'
+(3) A + B = A'.B' and (AB)' = A' + B'
+(4) (A + B)' = A'.B' and (A.B)' = A' + B'
+= 4
+~ De Morgan's theorems say that the complement of a sum equals the product of the complements, and the complement of a product equals the sum of the complements. Only option (d) has the overbar over both left-hand sides.
+
+Q 102 | ece | Electronics & Digital Logic
+Decimal number 153.513 is equivalent to which one of the following octal numbers?
+(1) 231.406517
+(2) 231.206517
+(3) 231.406507
+(4) 231.206507
+= 1
+~ For the integer part, 153 = 2×64 + 3×8 + 1, which is 231 in octal. For the fraction, repeated multiplication by 8 gives 0.513→4, 0.104→0, 0.832→6, 0.656→5, 0.248→1, 0.984→7. So the octal digits are .406517.
+
+Q 103 | ece | Electronics & Digital Logic
+Which one of the following statements is not correct about flip-flops and latches?
+(1) A flip-flop transfers its input to output only on the active clock edge, a latch continuously transfers D to Q while EN is active.
+(2) Latches are level sensitive, whereas flip-flops are edge sensitive.
+(3) A latch retains its state while EN is inactive.
+(4) Latches can be used in ripple counters.
+= 4
+~ A ripple counter toggles each stage on a clock transition. A transparent latch would keep toggling (race-around) for as long as its enable is active, so edge-triggered flip-flops are needed and latches cannot be used. The other three statements are correct.
+
+Q 104 | ece | Electronics & Digital Logic
+What is the sum-of-products form of the given Boolean function F(A, B, C, D) = Σ(0, 1, 2, 5, 8, 9, 10)? (' denotes complement)
+(1) F = AB + CD + ABC
+(2) F = AB + BD'
+(3) F = CD + BD'
+(4) F = B'D' + B'C' + A'C'D
+= 4
+~ On the K-map, the four corners 0, 2, 8, 10 give B'D', and minterms 0, 1, 8, 9 give B'C'. Minterm 5 pairs with 1 to give A'C'D. So F = B'D' + B'C' + A'C'D.
+
+Q 105 | ece | Electronics & Digital Logic
+Which one of the following logic families provides the highest speed digital circuits in integrated form?
+(1) TTL
+(2) ECL
+(3) MOS
+(4) CMOS
+= 2
+~ Emitter-coupled logic keeps its transistors out of saturation and uses small voltage swings, so there is no storage-time delay. This gives the shortest propagation delay of the listed families, at the cost of high power use.
+
+Q 106 | ece | Electronics & Digital Logic
+Which of the following is not correct for a shift register?
+(1) An input for clock pulses to synchronize all operations.
+(2) A shift-right operation and a serial input line associated with the shift right.
+(3) A parallel load operation and n input lines associated with the parallel transfer.
+(4) A control state that changes the information in the register when clock pulses are applied.
+= 4
+~ A general-purpose (universal) shift register has a control state that leaves the stored information unchanged even while clock pulses are applied (the hold mode). A state that changes the information is therefore the wrong description.
+
+Q 107 | ece | Electronics & Digital Logic
+Which one of the following is not a property of digital logic circuits?
+(1) Propagation Delay
+(2) Fan-in and Fan-out
+(3) Power consumption
+(4) Frequency of Operation
+= 4
+~ The standard characteristics of logic families are propagation delay, fan-in/fan-out, power dissipation and noise margin. The operating frequency is a parameter of the system that uses the circuit, not one of the listed intrinsic properties of a logic family.
+
+Q 108 | ece | Communication & Signals
+Consider the sequence x(n) = {-4 - j5, 1 + j2, 4}. The conjugate anti-symmetric part of the sequence is
+(1) {-4 - j2.5, j2, 4 - j2.5}
+(2) {-j2.5, 1, j2.5}
+(3) {-j5, j2, 0}
+(4) {-4 - j2, j2, 4 - j2.5}
+= 1
+~ The conjugate anti-symmetric part is xo(n) = [x(n) − x*(−n)]/2, taking 1 + j2 as the n = 0 sample. Here x*(−n) = {4, 1 − j2, −4 + j5}, so the difference is {−8 − j5, j4, 8 − j5}. Halving it gives {−4 − j2.5, j2, 4 − j2.5}.
+
+Q 109 | ece | Communication & Signals
+What is the power in the signal s(t) = 12 cos(200πt - π/2) + 8 sin(50πt)?
+(1) 104
+(2) 144
+(3) 208
+(4) 416
+= 1
+~ The two sinusoids have different frequencies, so their powers add. Each contributes A²/2, giving 144/2 + 64/2 = 72 + 32 = 104.
+
+Q 110 | ece | Communication & Signals
+What is the convolution of x(t + 12) with impulse function δ(t - 7)?
+(1) x(t - 12)
+(2) x(t + 12)
+(3) x(t - 5)
+(4) x(t + 5)
+= 4
+~ Convolving with δ(t − 7) shifts a signal right by 7, so x(t + 12) becomes x(t − 7 + 12) = x(t + 5).
+
+Q 111 | ece | Communication & Signals
+Which one of the following cannot be the Fourier series expansion of a periodic signal?
+(1) x(t) = 2 cos(t) + 3 cos(t)
+(2) x(t) = 2 cos(πt) + 7 cos(t)
+(3) x(t) = cos(t) + 5.4t
+(4) x(t) = 2 cos(5.5πt) + 3 cos(3.5πt)
+= 2
+~ A sum of sinusoids is periodic only if the ratio of their frequencies is rational. In (b) the frequencies π and 1 rad/s have the irrational ratio π, so there is no common period and no Fourier series. In (d) the ratio is 5.5/3.5 = 11/7, which is rational.
+
+Q 112 | ece | Communication & Signals
+What is the fundamental frequency from the periodic signal s(t) = 50 cos(250t) + 30 cos(500t) + 60 sin(750t + π/2)?
+(1) 250
+(2) 500
+(3) 750
+(4) 1500
+= 1
+~ The angular frequencies 250, 500 and 750 rad/s are the 1st, 2nd and 3rd multiples of 250. Their greatest common divisor, 250 rad/s, is the fundamental.
+
+Q 113 | ece | Communication & Signals
+A discrete-time signal x(n) = sin(π²n), where n is an integer, is
+(1) periodic with period π
+(2) periodic with period π²
+(3) periodic with period π/2
+(4) not periodic
+= 4
+~ A discrete sinusoid sin(ω0 n) is periodic only if ω0/2π is a rational number. Here ω0/2π = π/2, which is irrational, so no integer period N exists. A discrete-time period must also be an integer, which rules out π, π² and π/2.
+
+Q 114 | cs | Data Structures & Algorithms
+Which one of the following statements is used to choose the type of entry in a Stack to achieve generic data structures?
+(1) class
+(2) typedef
+(3) const
+(4) flush
+= 2
+~ In the classic C/C++ stack implementation, a declaration such as "typedef char Stack_entry;" fixes the entry type in one place. Changing that single typedef reuses the same stack code for any element type, which makes the structure generic.
+
+Q 115 | cs | Data Structures & Algorithms
+Which one of the following data types is used for preventing unnecessary overflow problems caused by running out of space in arrays, in a multi-tasking or time-sharing environment?
+(1) Structures
+(2) Files
+(3) Abstract
+(4) Pointers
+= 4
+~ Pointers make dynamic (linked) storage possible, with memory allocated from the free store only as needed. Structures therefore do not overflow a fixed-size array while other space sits unused, which matters when many tasks share memory.
+
+Q 116 | cs | Programming, OS & Databases
+Which one of the following objects are created and do not exist while the program is compiled, but only when it is run and also they are not assigned names while it is being written?
+(1) Automatic object
+(2) Static object
+(3) Dynamic object
+(4) Alias object
+= 3
+~ Dynamic objects are allocated at run time (e.g. with new or malloc) and have no declared identifier. They are reached only through pointers, unlike static or automatic variables, which are named in the source code.
+
+Q 117 | cs | Data Structures & Algorithms
+Which one of the following rules indicates that the problem or a suitable part of it is done, while Designing Recursive Algorithms?
+(1) Find the key step
+(2) Check termination
+(3) Outline your algorithm
+(4) Find a stopping rule
+= 4
+~ When designing a recursive algorithm, the stopping rule (base case) tells you when the problem or a small enough part of it is done, so it can be solved directly without further recursion.
+
+Q 118 | cs | Data Structures & Algorithms
+If the last-executed statement of a function is a recursive call to the function itself, then this call can be eliminated by reassigning the calling parameters to the values specified in the recursive call, and then repeating the whole function is called
+(1) Tail recursion
+(2) Backtracking
+(3) Pigeonhole
+(4) Concurrency
+= 1
+~ A recursive call that is the last statement executed is tail recursion. It can be replaced by a loop: reassign the parameters to the new values and jump back to the start of the function.
+
+Q 119 | cs | Data Structures & Algorithms
+Any algorithm that sorts a list of n entries by use of key comparisons must, in its worst case, perform at least ⌈lg n!⌉ comparisons of keys, and, in the average case, how many of comparisons of keys should it perform?
+(1) lg (n+1)! comparisons of keys
+(2) lg n! comparisons of keys
+(3) lg n²! comparisons of keys
+(4) lg (n-1)! comparisons of keys
+= 2
+~ A comparison sort is a binary decision tree with n! leaves. Both the height and the average external path length of such a tree are at least lg n!, so the average case also needs at least lg n! comparisons.
+
+Q 120 | cs | Data Structures & Algorithms
+Which one of the following tables is to allow many of the different possible keys that might occur to be mapped to the same location in an array under the action of the index function?
+(1) Jagged table
+(2) Inverted table
+(3) Radix sort table
+(4) Hash table
+= 4
+~ A hash table uses a hash (index) function that deliberately maps many possible keys to the same array position. The resulting collisions are resolved by probing or chaining.

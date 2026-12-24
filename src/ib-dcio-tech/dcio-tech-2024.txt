@@ -1,0 +1,1237 @@
+# UPSC Recruitment Test for 9 vacancies of Deputy Central Intelligence Officer (Technical), Intelligence Bureau, MHA (Advt. 10/2024), held 20 October 2024 (AN): General Aptitude Test (GAT-DCIO), Series A, from UPSC's archived question paper, with UPSC's answer key (no question dropped; Q63 accepts (a) or (d)).
+
+Q 1 | cs | Programming, OS & Databases
+Which one of the following memories is used in USB flash drives, digital cameras, MP3 players, SSDs?
+(1) NOR flash memory
+(2) XNOR flash memory
+(3) XOR flash memory
+(4) NAND flash memory
+= 4
+~ NAND flash offers high density and low cost per bit with block-wise read/write, which makes it the storage medium of USB drives, memory cards, MP3 players and SSDs; NOR flash is used mainly for random-access code storage (execute-in-place).
+
+Q 2 | cs | Programming, OS & Databases
+Which one of the following techniques is used, 'when the processor detects an interrupt, it branches to an interrupt service routine whose job is to poll each I/O module to determine which module caused the interrupt'?
+(1) Multiple interrupt line
+(2) Software poll
+(3) Daisy chain
+(4) Bus arbitration
+= 2
+~ In the software-poll technique a single interrupt routine queries (polls) every I/O module in turn to find which one raised the interrupt; daisy chaining and bus arbitration identify the device in hardware via a vector instead.
+
+Q 3 | cs | Programming, OS & Databases
+Match the following lists:
+List-I — List-II
+P. Long-term scheduling — 1. The decision as to which process's pending I/O request shall be handled by an available I/O device
+Q. Medium-term scheduling — 2. The decision as to which available process will be executed by the processor
+R. Short-term scheduling — 3. The decision to add to the number of processes that are partially or fully in main memory
+S. I/O scheduling — 4. The decision to add to the pool of processes to be executed
+Select the correct answer using the code given below:
+(1) P-4, Q-3, R-2, S-1
+(2) P-1, Q-2, R-3, S-4
+(3) P-2, Q-1, R-3, S-4
+(4) P-4, Q-3, R-1, S-2
+= 1
+~ Long-term scheduling admits new processes to the pool (4), medium-term scheduling is the swapping decision about which processes are in main memory (3), short-term scheduling (dispatcher) picks the next process to run (2), and I/O scheduling chooses which pending I/O request a device serves (1).
+
+Q 4 | cs | Programming, OS & Databases
+Which one of the following conditions occurs when the processor spends most of its time swapping pages rather than executing instructions?
+(1) Page replacement
+(2) Page fault is triggered
+(3) Thrashing
+(4) Demand paging
+= 3
+~ Thrashing happens when processes do not have enough frames for their working sets, so page faults occur continuously and the system spends most of its time swapping pages in and out instead of doing useful work.
+
+Q 5 | cs | Programming, OS & Databases
+Which of the following actions are to be performed by the processor if one or both operands are in memory?
+1. Calculate the memory address, based on the address mode.
+2. If the address refers to virtual memory, translate from virtual to real memory address.
+3. Determine whether the addressed item is in cache.
+4. Calculate data types, based on the address mode.
+(1) 1 and 2 only
+(2) 1, 2 and 3 only
+(3) 2, 3 and 4 only
+(4) 1, 2, 3 and 4
+= 2
+~ For a memory operand the processor computes the effective address from the addressing mode, translates it from virtual to physical if needed, and checks whether the item is in cache before going to memory; data types are fixed by the opcode, not computed from the address mode, so statement 4 is wrong.
+
+Q 6 | cs | Programming, OS & Databases
+In the context of an instruction set, which of the following principles indicates that other elements of an instruction are independent of the opcode?
+(1) Completeness
+(2) Direct addressing
+(3) Indirect addressing
+(4) Orthogonality
+= 4
+~ Orthogonality is the instruction-set design principle that the other fields of an instruction (such as the addressing mode) are independent of, and can be combined freely with, the opcode.
+
+Q 7 | cs | Programming, OS & Databases
+Which one of the following bits indicates 'whether instructions should be interpreted as normal ARM instructions or Thumb instructions'?
+(1) E-bit
+(2) Interrupt disable bit
+(3) T-bit
+(4) Mode bits
+= 3
+~ In the ARM CPSR, the T (Thumb) bit selects the instruction state: when set the processor executes 16-bit Thumb instructions, when clear normal 32-bit ARM instructions; the E bit controls endianness and the mode bits select the processor mode.
+
+Q 8 | cs | Programming, OS & Databases
+Which of the following techniques are used to maximize instruction-level parallelism?
+(1) A combination of compiler-based optimization and hardware techniques
+(2) A combination of computer-based optimization and software techniques
+(3) A combination of software-based optimization and hardware techniques
+(4) A combination of hardware-based optimization and software techniques
+= 1
+~ Instruction-level parallelism is exploited by combining compiler-based optimizations (instruction scheduling, loop unrolling, register renaming at compile time) with hardware techniques such as pipelining, superscalar issue, out-of-order execution and branch prediction.
+
+Q 9 | cs | Computer Networks & Security
+Consider the following computer network, where source node is 'A' and destination node is 'D'. The shortest path between 'A' to 'D' by Dijkstra's shortest path algorithm is:
+! img/dcio24-q009.png
+(1) 10
+(2) 12
+(3) 16
+(4) Infinite, since parameters are insufficient
+= 1
+~ Running Dijkstra from A gives B=2, E=4, G=5, F=6, H=8, C=9 and D=min(9+3, 8+2)=10, along the path A-B-E-F-H-D (2+2+2+2+2 = 10).
+
+Q 10 | ece | Communication & Signals
+Which one of the following techniques is based on the science of psychoacoustics?
+(1) Perceptual coding technique
+(2) Waveform coding technique
+(3) Video coding technique
+(4) Sound coding technique
+= 1
+~ Perceptual coding (as in MP3/AAC) uses psychoacoustic models of human hearing, such as frequency and temporal masking, to discard sound components the ear cannot perceive; waveform coding simply tries to reproduce the signal shape.
+
+Q 11 | ece | Communication & Signals
+Which one of the following coding techniques consists of Intra-coded, Predictive and Bidirectional output frames?
+(1) MPEG coding
+(2) ACC coding
+(3) Waveform coding
+(4) JPEG coding
+= 1
+~ MPEG video compression produces I-frames (intra-coded, independent), P-frames (predicted from earlier frames) and B-frames (bidirectionally predicted from past and future frames); JPEG codes single still images only.
+
+Q 12 | cs | Computer Networks & Security
+Which one of the following properties is used to prevent the forgery when an encrypted hash code is used?
+(1) Preimage resistant
+(2) Second preimage resistant
+(3) Collision resistant
+(4) Pseudorandomness
+= 2
+~ With an encrypted hash code, an attacker who sees a message and its hash could forge by finding a different message with the same hash; second-preimage resistance (weak collision resistance) makes finding such a y ≠ x with H(y) = H(x) infeasible.
+
+Q 13 | cs | Computer Networks & Security
+On the basis of the properties and attacks, which of the following requirements are required to formulate digital signature?
+1. The signature must be a bit pattern that depends on the message being signed.
+2. The signature must use some information unique to the sender to prevent both forgery and denial.
+3. It cannot be relatively easy to recognize and verify the digital signature.
+4. It must be computationally infeasible to forge a digital signature, either by constructing a new message for an existing digital signature or by constructing a fraudulent digital signature for a given message.
+(1) 1, 2, 3 and 4
+(2) 2 and 3 only
+(3) 1, 3 and 4 only
+(4) 1, 2 and 4 only
+= 4
+~ A digital signature must depend on the message, use sender-unique information, and be infeasible to forge; it must also be relatively easy to produce, recognize and verify, so statement 3 (saying it cannot be easy to verify) is the opposite of the real requirement.
+
+Q 14 | cs | Computer Networks & Security
+Which one of the following controlling keys is used in electronic funds transfer and point-of-sale applications?
+(1) Data-encrypting key
+(2) PIN-encrypting key
+(3) File-encrypting key
+(4) File-decrypting key
+= 2
+~ In key hierarchies for financial systems, PIN-encrypting keys protect personal identification numbers entered at terminals, which is exactly what electronic funds transfer and point-of-sale applications need.
+
+Q 15 | cs | Computer Networks & Security
+Which one of the following protocols allows the server and client to authenticate each other and to negotiate an encryption and message authentication code algorithm and cryptographic keys to be used to protect data sent in a secure socket layer record?
+(1) Alert protocol
+(2) Handshake protocol
+(3) Change cipher spec protocol
+(4) PSK record protocol
+= 2
+~ The SSL/TLS Handshake protocol runs before any application data is sent; through it client and server authenticate each other and agree on the cipher, MAC algorithm and keys used by the Record protocol.
+
+Q 16 | cs | Computer Networks & Security
+Which one of the following traffic keys is used to provide confidentiality and integrity protection for multicast/broadcast user traffic?
+(1) Group Temporal Key
+(2) Temporal Key
+(3) Wired Equivalent Privacy Key
+(4) Message Integrity Code Key
+= 1
+~ In IEEE 802.11i (WPA2), the Group Temporal Key (GTK), distributed by the access point, protects multicast and broadcast traffic, while the pairwise Temporal Key protects unicast traffic.
+
+Q 17 | ece | Communication & Signals
+By using Nyquist and Shannon theorem, if the spectrum of a channel is between 3 MHz to 4 MHz and SNR(dB) = 24 dB, then the capacity (C) and number of signaling levels (M) are:
+(1) C = 15 Mbps, M = 8
+(2) C = 16 Mbps, M = 8
+(3) C = 8 Mbps, M = 16
+(4) C = 8 Mbps, M = 15
+= 3
+~ B = 4 − 3 = 1 MHz and SNR = 10^2.4 ≈ 251, so Shannon gives C = 10^6 × log2(252) ≈ 8 Mbps; Nyquist C = 2B log2 M then gives 8 = 2 × log2 M, so log2 M = 4 and M = 16.
+
+Q 18 | ece | Communication & Signals
+An amplifier has an output of 20 W. What is its output in dBW?
+(1) 10 dBW
+(2) 13 dBW
+(3) 15 dBW
+(4) 20 dBW
+= 2
+~ Power in dBW = 10 log10(P / 1 W) = 10 log10(20) ≈ 13 dBW.
+
+Q 19 | ece | Communication & Signals
+Consider the line of sight transmission system, one transmission antenna is 100 m high and other receiving antenna is at ground level. What is the transmission antenna height (in meters) if receiving antenna is 10 m high as compared to ground level?
+(1) Over 100 m
+(2) Over 150 m
+(3) Over 50 m
+(4) Over 200 m
+= 3
+~ With d = 3.57√(Kh), K = 4/3, a 100 m antenna reaches 3.57√133 ≈ 41 km; a 10 m receiving antenna covers 3.57√13.3 ≈ 13 km, so the transmitter needs only about 28 km, i.e. √(Kh) ≈ 7.9 and h ≈ 46 m, roughly 50 m. Of the choices, (c) is the closest; the antenna can be about half as high.
+
+Q 20 | cs | Computer Networks & Security
+Two stations communicate via a 1-Mbps satellite link with a propagation delay of 270 ms. The satellite serves merely to retransmit data received from one station to another, with negligible switching delay. Using frames of 1024 bits with 3-bit sequence numbers, what is the throughput of data bits carried in frames?
+(1) 5.6 kbps
+(2) 7.8 kbps
+(3) 9.2 kbps
+(4) 12.6 kbps
+= 4
+~ A 3-bit sequence number allows a sliding window of 7 frames; each 1024-bit frame takes 1.024 ms, so the sender sends 7 frames (about 7 kbits) and then waits roughly a 540 ms round trip for acknowledgement. This gives a throughput of about 7168 bits per ≈0.54–0.57 s, or about 12.6–13 kbps, which matches option (d).
+
+Q 21 | ece | Communication & Signals
+The Space Shuttle is an example of a LEO satellite. Sometimes, it orbits at an altitude of 250 km. If the mean earth radius is 6378.14 km, then the period of the shuttle orbit (T) and the linear velocity of the shuttle along this orbit (V) are:
+(1) T = 89 min 30 sec, V = 6.2 km/s
+(2) T = 79 min 30 sec, V = 7.8 km/s
+(3) T = 89 min 30 sec, V = 7.8 km/s
+(4) T = 79 min 30 sec, V = 6.2 km/s
+= 3
+~ Orbit radius r = 6378.14 + 250 ≈ 6628 km; T = 2π√(r³/μ) with μ = 398600 km³/s² gives about 5370 s = 89 min 30 s, and V = 2πr/T ≈ 41645/5370 ≈ 7.8 km/s.
+
+Q 22 | ece | Communication & Signals
+Consider a cellular system of 32 cells with a cell radius of 1.6 km, a total frequency bandwidth that supports 336 traffic channels, and a reuse factor of N = 7. The geographic area is covered (in km²), number of channels per cell, the total channel capacity are respectively:
+(1) 213 km², 48, 1984
+(2) 201 km², 56, 1536
+(3) 201 km², 56, 1984
+(4) 213 km², 48, 1536
+= 4
+~ Hexagonal cell area = 1.5√3 R² = 2.598 × 2.56 ≈ 6.65 km², so 32 cells cover about 213 km²; channels per cell = 336/7 = 48, and total capacity = 48 × 32 = 1536 channels.
+
+Q 23 | ece | Communication & Signals
+Handoff may be network initiated, in which the decision is made solely by the network measurements of received signals from the mobile unit. Alternatively, mobile unit assisted handoff schemes enable the mobile unit to participate in the handoff decision by providing feedback to the network concerning signals received at the mobile unit. Which one of the following is not a correct parameter for making the decision about the handoff?
+(1) Cell blocking probability
+(2) Number of mobile users in the cellular system
+(3) Call completion probability
+(4) Call dropping probability
+= 2
+~ Handoff performance is judged by metrics such as cell blocking probability, call dropping probability, call completion probability, handoff probability and handoff delay; the total number of mobile users in the system is not one of these decision parameters.
+
+Q 24 | ece | Communication & Signals
+A cellular system uses FDMA with a spectrum allocation of 12.5 MHz in each direction, a guard band at the edge of the allocated spectrum of 10 kHz, and a channel bandwidth of 30 kHz. What is the number of available channels?
+(1) 402
+(2) 411
+(3) 416
+(4) 420
+= 3
+~ Usable bandwidth = 12.5 MHz − 2 × 10 kHz = 12.48 MHz, and 12.48 MHz / 30 kHz = 416 channels.
+
+Q 25 | cs | Data Structures & Algorithms
+Consider the following statements regarding the AND–OR search trees:
+1. It has a goal node at every leaf.
+2. It specifies one action at each of its OR nodes.
+3. It includes every outcome branch at each of its AND nodes.
+4. It specifies two actions at each of its AND-OR nodes.
+Which of the above statements are correct?
+(1) 1, 2, 3 and 4
+(2) 2, 3 and 4 only
+(3) 1, 3 and 4 only
+(4) 1, 2 and 3 only
+= 4
+~ A solution to an AND–OR search problem is a subtree that has a goal node at every leaf, chooses one action at each OR node and includes every outcome branch at each AND node; there are no 'AND-OR nodes' that specify two actions, so statement 4 is false.
+
+Q 26 | cs | Data Structures & Algorithms
+Which one of the following is used to build an intelligent system when the networks are worked on low-level computation dealing with raw data, along with reasoning on a higher level, using linguistic information acquired from domain experts?
+(1) Randomized system
+(2) Neural network
+(3) Genetic algorithm
+(4) Neuro-fuzzy system
+= 4
+~ A neuro-fuzzy system combines a neural network's low-level learning from raw data with fuzzy logic's high-level reasoning based on linguistic if-then rules from domain experts.
+
+Q 27 | cs | Data Structures & Algorithms
+Which of the following systems/algorithms are effective for optimizing weights and selecting the topology of a neural network?
+(1) Adaptive Neuro-Fuzzy Inference Systems
+(2) Genetic Algorithms
+(3) Neuro-Fuzzy Systems
+(4) Genetic-Neuro-Fuzzy Systems
+= 2
+~ Genetic algorithms are widely used for evolutionary neural networks: they search the space of connection weights and network architectures (topology) using selection, crossover and mutation, without needing gradients.
+
+Q 28 | cs | Data Structures & Algorithms
+Which of the following agents should maintain the sort of internal state that depends on the percept history and thereby reflects at least some of the unobserved aspects of the current state?
+(1) Simple reflex agents
+(2) Goal-based agents
+(3) Utility-based agents
+(4) Model-based reflex agents
+= 4
+~ A model-based reflex agent handles partial observability by keeping an internal state, updated from the percept history using a model of the world, that reflects parts of the current state it cannot see; a simple reflex agent acts on the current percept alone.
+
+Q 29 | cs | Data Structures & Algorithms
+Which one of the following is a robust, optimal search algorithm that uses limited amounts of memory; and work given enough time?
+(1) Iterative Deepening Search
+(2) Recursive Best-First Search
+(3) Bidirectional Search
+(4) Uniform-Cost Search
+= 2
+~ Recursive Best-First Search mimics best-first search using only linear space, remembering the best alternative f-value along the path; with an admissible heuristic it is optimal and, given enough time, it solves problems despite limited memory.
+
+Q 30 | cs | Programming, OS & Databases
+Which one of the following is done through depth-first backward chaining, where clauses are tried in the order in which they are written in the knowledge base?
+(1) Execution of FORTRAN programs
+(2) Execution of Pascal programs
+(3) Execution of Prolog programs
+(4) Execution of COBOL programs
+= 3
+~ A Prolog interpreter answers queries by depth-first backward chaining, trying clauses in the order they appear in the program (knowledge base); FORTRAN, Pascal and COBOL are imperative languages that run statements sequentially.
+
+Q 31 | cs | Data Structures & Algorithms
+In the propositional case, first-order resolution requires that sentences should be in
+(1) Backus-Naur form
+(2) Boyce Codd Normal form
+(3) Conjunctive Normal form
+(4) Extended Backus-Naur form
+= 3
+~ The resolution rule works on clauses, i.e. disjunctions of literals, so every sentence in the knowledge base (and the negated query) must first be converted to Conjunctive Normal Form, a conjunction of such clauses. BNF/EBNF are grammar notations and BCNF is a database normal form.
+
+Q 32 | cs | Data Structures & Algorithms
+Which one of the following networks supports for optimal decision-making without the need for the precise specification of probability values ?
+(1) Qualitative Probabilistic Network
+(2) Markov Network
+(3) Probit Distribution Network
+(4) Tomography Network
+= 1
+~ A Qualitative Probabilistic Network is an abstraction of a Bayesian network that replaces numerical probabilities with qualitative signs of influence (positive, negative, zero), so it can still support optimal (dominance-based) decisions without precise probability values.
+
+Q 33 | cs | Computer Networks & Security
+Which one of the following standards refers to the low-power Wi-Fi in IoT ?
+(1) IEEE 802.15.4
+(2) IEEE 802.11 ah
+(3) IEEE 802.15.4c
+(4) IEEE 802.15.4d
+= 2
+~ IEEE 802.11ah (Wi-Fi HaLow) is the sub-1 GHz, low-power, long-range Wi-Fi amendment designed for IoT devices. The 802.15.4 family is the low-rate WPAN standard (ZigBee, 6LoWPAN), not Wi-Fi.
+
+Q 34 | cs | Computer Networks & Security
+Which of the following statements is not relevant to the Message Queue Telemetry Transport (MQTT) ?
+(1) MQTT is more wire-efficient and requires less effort to implement than AMQP; it is well suited for embedded devices.
+(2) MQTT provides hierarchical topics with no persistence (stream-oriented approach).
+(3) MQTT does not provide a hierarchical topic structure but offers persistent queues as a message storage facility (buffer-oriented approach).
+(4) MQTT messages are published to a single global namespace. In AMQP, messages can be sent to several queues.
+= 3
+~ MQTT is a lightweight publish/subscribe protocol with hierarchical topics (e.g. home/room/temp) in one global namespace and a stream-oriented approach; it is AMQP that offers persistent queues (buffer-oriented). So statement (c) describes AMQP, not MQTT.
+
+Q 35 | cs | Computer Networks & Security
+Which one of the following functionalities is not relevant for Zero-configuration (Zeroconf) networking protocol ?
+(1) Automatic network address assignment
+(2) Automatic distribution and resolution of host names
+(3) Automatic location of network services
+(4) Devices use SLP to announce the services
+= 4
+~ Zeroconf provides three things: automatic IP address assignment (link-local addressing), automatic host-name distribution/resolution (mDNS) and automatic service discovery (DNS-SD). Service announcement in Zeroconf is done with DNS-SD over multicast DNS, not with SLP, so (d) is not part of it.
+
+Q 36 | cs | Computer Networks & Security
+Which one of the following is the network interface in Arduino Yún Web of Things testbed ?
+(1) IEEE 802.3/802.11
+(2) IEEE 802.15.4
+(3) IEEE 802.4.15
+(4) IEEE 802.12
+= 1
+~ The Arduino Yún board has built-in Ethernet (IEEE 802.3) and Wi-Fi (IEEE 802.11) interfaces handled by its Linux processor, which is why it is used directly as a Web of Things node; 802.15.4 needs an extra radio module.
+
+Q 37 | cs | Computer Networks & Security
+What is the frequency band for data transmission using Sigfox technology in low power wide area networking technology industry ?
+(1) 868 or 915 MHz
+(2) 101 or 512 MHz
+(3) 106 or 205 MHz
+(4) 121 or 331 MHz
+= 1
+~ Sigfox is an ultra-narrowband LPWAN that uses the licence-free sub-GHz ISM bands: 868 MHz in Europe and 902-928 MHz (around 915 MHz) in the USA.
+
+Q 38 | cs | Computer Networks & Security
+Which one of the following is not a working procedure of Chirp ?
+(1) A Chirp contains a short string of data, which has been encoded using an alphabet of electronic birdsong that includes 32 semitone pitches.
+(2) Instead of splitting huge amounts of data into chirps, there exists an option for the device to upload files to a cloud server and then tweet out a URL that will contain chirps.
+(3) Chirps are highly reliable over short distances in locations that are quiet, without much of background noise.
+(4) Encoding and decoding of data are done locally by each mobile device, and hence it is necessary to have an Internet connection for basic exchange.
+= 4
+~ Chirp transfers data as audible tones, and because encoding and decoding happen locally on each device, no Internet connection is needed for a basic exchange. Statement (d) draws the opposite conclusion, so it is not how Chirp works.
+
+Q 39 | cs | Computer Networks & Security
+Which of the following represents the IETF six layer modified OSI model for IoT ?
+(1) Physical and Data-link Layer -> Data Adaption -> Network -> Transport -> Application Support -> Application
+(2) Physical and Data-link Layer -> Network -> Transport -> Data Adaption -> Application -> Application Support
+(3) Physical and Data-link Layer -> Transport -> Network -> Data Adaption -> Application -> Application Support
+(4) Physical and Data-link Layer -> Transport -> Network -> Application -> Application Support -> Data Adaption
+= 1
+~ In the IETF IoT stack an adaptation layer (e.g. 6LoWPAN) sits directly above the IEEE 802.15.4 PHY/MAC so that IPv6 (network) can run on it, followed by transport (UDP), application support (e.g. CoAP) and finally the application. Only (a) has this bottom-to-top order.
+
+Q 40 | cs | Computer Networks & Security
+In IoT, ZigBee devices follow :
+(1) IEEE 802.5 standard protocol L1
+(2) IEEE 802.11ac standard protocol L1
+(3) IEEE 802.16.1 standard protocol L1
+(4) IEEE 802.15.4 standard protocol L1
+= 4
+~ ZigBee builds its network and application layers on top of the IEEE 802.15.4 low-rate WPAN physical and MAC layers. 802.5 is Token Ring, 802.11ac is Wi-Fi and 802.16 is WiMAX.
+
+Q 41 | ece | Communication & Signals
+Consider the following statements :
+1. The Paley-Wiener Theorem states that if h(n) has finite energy and h(n)=0 for n<0, then the integral ∫ from -π to +π of |ln|H(ω)|| dω < ∞ is finite, where H(ω) is the Fourier Transform of h(n).
+2. According to the Paley-Wiener Theorem, the magnitude function |H(ω)| can be zero at some frequencies, but it cannot be zero over any finite band of frequencies.
+Which of the above statements is/are correct ?
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 3
+~ The Paley-Wiener theorem says a causal finite-energy h(n) has a magnitude response whose log is integrable over (-π, π). If |H(ω)| were zero over a band, ln|H(ω)| would be -∞ there and the integral would diverge, so |H(ω)| may vanish only at isolated frequencies. Both statements are correct.
+
+Q 42 | ece | Communication & Signals
+Consider the following statements :
+1. The truncation of the Fourier series is known to introduce ripples in the frequency response characteristic H(ω) due to the non-uniform convergence of the Fourier series at the discontinuity.
+2. The oscillatory behaviour near the band edge of the filter is known as the Gibbs phenomenon.
+Which of the above statements is/are correct ?
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 3
+~ In FIR design by windowing, truncating the ideal impulse response (the Fourier series of H(ω)) gives ripples because the series converges non-uniformly at the discontinuity. These oscillations near the band edge are the Gibbs phenomenon, so both statements are true.
+
+Q 43 | ece | Communication & Signals
+Consider the following statements :
+1. Bessel filters are characterized by system function given by H(s) = 1/B_N(s), where B_N(s) is the Nth order Bessel polynomial.
+2. Bessel filters are a class of all-pole filters.
+Which of the above statements is/are correct ?
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 3
+~ A Bessel filter has H(s) = 1/B_N(s), with B_N(s) the Nth-order Bessel polynomial. The numerator is constant, so all its singularities are poles and it is an all-pole filter (chosen for its maximally flat group delay). Both statements are correct.
+
+Q 44 | ece | Electronics & Digital Logic
+Consider the following statements regarding Sample and Hold (S/H) circuit :
+1. The S/H is a digitally controlled analog circuit that tracks the analog input signal during the sample mode and then holds it fixed during the hold mode to the instantaneous value of the signal at the time the system is switched from the sample mode to hold mode.
+2. The use of S/H allows the A/D converter to operate more slowly compared to the time actually used to acquire the sample.
+Which of the above statements is/are correct ?
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 3
+~ A digital control signal switches the S/H between tracking the input (sample mode) and freezing the value present at the switching instant (hold mode). Because the held value stays constant, the ADC can take longer to convert than the short acquisition time. Both statements are correct.
+
+Q 45 | ece | Communication & Signals
+The Nyquist rate of the signal x(t) = 3 cos 50πt + 10 sin 300πt - cos 100πt is :
+(1) 100 Hz
+(2) 150 Hz
+(3) 300 Hz
+(4) 600 Hz
+= 3
+~ The component frequencies are 50π/2π = 25 Hz, 300π/2π = 150 Hz and 100π/2π = 50 Hz. The highest is 150 Hz, so the Nyquist rate is 2 × 150 = 300 Hz.
+
+Q 46 | ece | Communication & Signals
+Consider the following statements :
+1. Unit step sequence is a power signal.
+2. Unit ramp sequence is an energy signal.
+Which of the above statements is/are correct ?
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 1
+~ For u(n) the energy is infinite but the average power is lim (N+1)/(2N+1) = 1/2, so it is a power signal. For the ramp r(n) = n·u(n) both energy and average power grow without bound, so it is neither an energy nor a power signal. Only statement 1 holds.
+
+Q 47 | ece | Communication & Signals
+Consider the following statements :
+1. The recursive system described by a linear constant-coefficient difference equation is linear and time variant.
+2. Linear and time invariant system is BIBO stable if, and only if, for every bounded input and every bounded initial condition, the total system response is bounded.
+Which of the above statements is/are correct ?
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 2
+~ A recursive system described by a linear constant-coefficient difference equation (with zero initial conditions) is linear and time-invariant, not time-variant, so statement 1 is false. Statement 2 is the textbook stability condition for such systems: the total response must stay bounded for every bounded input and bounded initial condition.
+
+Q 48 | ece | Communication & Signals
+ROC for the signal x(n) = [3(2^n) - 4(3^n)]u(n) is :
+(1) |z| < 2
+(2) |z| > 2
+(3) |z| > 3
+(4) 2 < |z| < 3
+= 3
+~ Both terms are right-sided. 3(2^n)u(n) converges for |z| > 2 and 4(3^n)u(n) converges for |z| > 3. The ROC of the sum is the intersection of the two, which is |z| > 3.
+
+Q 49 | ece | Communication & Signals
+The Shannon-Hartley capacity theorem is used to determine the maximum bit rate over a band-limited channel giving a specific signal-to-noise ratio (S/N). What is the expression for the maximum capacity (C) ? (Assume C is the maximum capacity in bit/s, B is bandwidth of the channel, S is signal power and N is noise power.)
+(1) C = B log2 (1 + S/N)
+(2) C = 2B log2 (1 + S/N)
+(3) C = B log2 (2 + S/N)
+(4) C = B log2 (6 + S/N)
+= 1
+~ The Shannon-Hartley theorem gives the capacity of a band-limited AWGN channel as C = B log2(1 + S/N) bits per second. The other forms are not the theorem.
+
+Q 50 | cs | Computer Networks & Security
+Consider the following statements :
+1. Bridge at link network is a store and forward device and is normally used in the context of LANs, interconnecting one or more LANs at link layer.
+2. Switching networks can set up end-to-end connections to transport bit streams, frames and even network layer packets.
+Which of the above statements is/are correct ?
+(1) Both 1 and 2
+(2) 1 only
+(3) 2 only
+(4) Neither 1 nor 2
+= 1
+~ A bridge receives a whole frame, checks it and forwards it (store-and-forward), joining LAN segments at the data-link layer. Switching networks (circuit, frame or packet switched) set up end-to-end paths that can carry bit streams, frames or network-layer packets. Both statements are true.
+
+Q 51 | ece | Communication & Signals
+Consider the following statements regarding Digital Video Broadcasting (DVB) :
+1. It allows broadcasting of data containers in which only video signals can be transmitted.
+2. The key difference of the DVB approach compared to other data broadcasting systems is that the data element within the container can carry independent timing information.
+Which of the above statements is/are correct ?
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 2
+~ DVB broadcasts MPEG-2 transport-stream containers that can carry any digital data (audio, video, IP data, services), not only video, so statement 1 is wrong. A data element inside the DVB container can carry its own independent timing information, which is the distinctive feature named in statement 2.
+
+Q 52 | ece | Communication & Signals
+Consider the following statements :
+1. In TDMA, the synchronization is achieved by using the reference burst time.
+2. In FDMA, each time slot can be used to transmit synchronization, and control user information.
+Which of the above statements is/are correct ?
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 1
+~ In TDMA (e.g. satellite TDMA frames) stations synchronise their bursts to a reference burst. FDMA divides the band into frequency channels and has no time slots, so statement 2 describes TDMA, not FDMA. Only statement 1 is correct.
+
+Q 53 | ece | Communication & Signals
+Consider the following statements :
+1. FDMA can suppress interference up to noise limit.
+2. FDMA can provide capacity improvement through hopping.
+Which of the above statements is/are correct ?
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 4
+~ FDMA has no processing gain, so it cannot suppress interference down to the noise limit, and capacity gains from (frequency) hopping are a property of spread-spectrum/hopping schemes, not of plain FDMA. Both statements are therefore wrong.
+
+Q 54 | ece | Communication & Signals
+Consider the following statements :
+1. Code division multiple access (CDMA) is also known as Spread-spectrum multiple access (SSMA).
+2. Performance of CDMA is not degrading with increasing number of connections.
+Which of the above statements is/are correct ?
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 1
+~ CDMA spreads every user over the whole band with a unique code, which is why it is also called spread-spectrum multiple access. Each extra user adds multiple-access interference, so performance degrades gradually (soft capacity) as connections increase. Only statement 1 is correct.
+
+Q 55 | ece | Communication & Signals
+Consider the following statements :
+1. Inter-plane satellite handover assumes that the subscriber moves from beam to beam within the coverage area of satellite.
+2. Intra-plane satellite handover is the same as inter-plane satellite handover, except that, instead of handing over the connection to a satellite in the same orbit plane, it is handed over to a satellite in a different plane.
+Which of the above statements is/are correct ?
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 4
+~ Moving from beam to beam within one satellite's footprint is intra-satellite (beam) handover, not inter-plane handover. Intra-plane handover passes the call to another satellite in the same orbital plane, and inter-plane handover passes it to a satellite in a different plane. Statement 2 swaps these, so neither statement is correct.
+
+Q 56 | ece | Communication & Signals
+The total availability of the satellite network (A_t) is dependent on the availability of the satellite (A_s), the availability of the satellite link (A_p) and the availability of the satellite resources (A_c) and is defined as :
+(1) A_t = A_s + A_p + A_c
+(2) A_t = A_s A_p A_c
+(3) A_t = (A_s + A_p) / A_c
+(4) A_t = (A_s + A_p) A_c
+= 2
+~ The network is available only when the satellite, the link and the resources are all available at once. Treated as independent elements in series, their availabilities multiply: A_t = A_s × A_p × A_c.
+
+Q 57 | ece | Communication & Signals
+Which one of the following is correct for the relationship between the antenna gain factor G and the effective antenna aperture A_e? (λ is the wavelength)
+(1) G = 4πA_e/λ
+(2) G = 4πA_e/λ²
+(3) G = A_e/(4πλ²)
+(4) G = λ²/(4πA_e)
+= 2
+~ The standard antenna relation is A_e = Gλ²/4π, so G = 4πA_e/λ². This is also the only option that is dimensionless (area divided by wavelength squared).
+
+Q 58 | ece | Communication & Signals
+Consider the following statements :
+1. The disadvantage of an antenna with circular polarization is that it is dependent on the state of the atmosphere and can reflect with the opposite orientation during transmission.
+2. During the reception, the antenna suppresses waves of the orientation in case of spherical polarization, thus minimizing the effect of rain.
+Which of the above statements is/are correct ?
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 3
+~ A circularly polarized wave can be depolarized by the atmosphere, and on reflection its sense reverses (right-hand becomes left-hand). In reception the antenna rejects waves of the opposite sense, such as rain echoes that come back reversed, which reduces rain clutter. The key accepts both statements.
+
+Q 59 | ece | Communication & Signals
+Consider the following statements regarding a blade beam antenna :
+1. A blade beam antenna is a directional antenna forming main lobe with narrow beam in one direction and wide beam in the other direction.
+2. This type of antenna system is usually used in the equipment of target height detection (if the reflector rotates by 90°).
+Which of the above statements is/are correct ?
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 3
+~ A blade (fan) beam is narrow in one plane and wide in the other, which suits search radars. Rotating the reflector by 90° makes the beam narrow in elevation, and that is how height-finding radars measure target height. Both statements are correct.
+
+Q 60 | ece | Communication & Signals
+Consider the following statements :
+1. The radar cross-section of a target is the area intercepting power that, when scattered equally in all directions, produces an echo at the radar equivalent to that from the target.
+2. The scattered field is the total field in the presence of the object.
+Which of the above statements is/are correct ?
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 1
+~ Statement 1 is the standard definition of radar cross-section. The scattered field is the total field with the object present minus the incident field (the field without the object), not the total field itself, so statement 2 is wrong.
+
+Q 61 | ece | Communication & Signals
+Consider the following statements regarding the radar system :
+1. The function of the mixer is to convert RF energy to IF energy with minimum loss and without spurious responses.
+2. Conversion loss ratio is defined as the ratio of available IF power to available RF power.
+Which of the above statements is/are correct ?
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 1
+~ The radar receiver mixer translates the RF echo down to IF, ideally with little loss and no spurious products, so statement 1 is right. Conversion loss is the ratio of available RF input power to available IF output power (a number greater than 1), not IF to RF, so statement 2 is wrong.
+
+Q 62 | ece | Communication & Signals
+Consider the following statements :
+1. Butler beamforming array is a lossless network that uses 3-dB directional couplers or hybrid junctions along with fixed phase shifters.
+2. The 3-dB directional coupler is a four-port junction which has the property that a signal fed into one port will divide equally between the other two ports and no power will appear in the fourth port.
+Which of the above statements is/are correct ?
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 3
+~ A Butler matrix is a passive, ideally lossless beam-forming network built from 3-dB hybrids (directional couplers) and fixed phase shifters. A 3-dB hybrid coupler is a four-port device in which power entering one port splits equally between two output ports while the fourth (isolated) port receives nothing, so both statements are correct.
+
+Q 63 | ece | Communication & Signals
+The phase difference ϕ between two adjacent elements in a series-fed array is expressed as (λ is the wavelength, f = frequency of electromagnetic signal, l = length of line connecting adjacent elements, v = velocity of propagation)
+(1) ϕ = 2πl/λ
+(2) ϕ = 2πλ/l
+(3) ϕ = 2πf/v
+(4) ϕ = 2πfl/v
+= 1,4
+~ A wave travelling a line length l picks up a phase of βl = 2πl/λ, and since λ = v/f this is the same as 2πfl/v. Options (a) and (d) are therefore identical expressions, and UPSC accepts both (a) and (d) as correct.
+
+Q 64 | ece | Communication & Signals
+If β is the effective bandwidth occupied by a signal waveform, α is the effective time duration, then the uncertainty relation of radar, the relation between these two is :
+(1) βπ ≤ α
+(2) βα ≥ π
+(3) βα ≤ π
+(4) απ ≥ β
+= 2
+~ The radar uncertainty principle states that a waveform cannot be simultaneously short in time and narrow in bandwidth: the product of effective bandwidth and effective duration has a lower bound, βα ≥ π. Hence good range and velocity accuracy cannot both be had from an arbitrarily small time-bandwidth product.
+
+Q 65 | ece | Communication & Signals
+Consider the following statements regarding a wide-sense stationary (WSS) process :
+1. A random process X(t) is WSS if its mean is constant and Rx(t1,t2) = Rx(τ), where τ = t1 − t2.
+2. For a WSS process, Rx(−τ) = Rx*(τ).
+Which of the above statements is/are correct ?
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 3
+~ Statement 1 is the definition of wide-sense stationarity: constant mean and an autocorrelation that depends only on the time difference. The autocorrelation of a WSS process has conjugate symmetry, R(−τ) = R*(τ) (even symmetry for real processes), so both statements are correct.
+
+Q 66 | ece | Communication & Signals
+Consider the following statements :
+1. The Kraft inequality is a necessary and sufficient condition for the existence of a binary code with code words having lengths n1 ≤ n2 ≤ ... ≤ nL that satisfy the prefix condition.
+2. The Kraft inequality is given by Σ (k = 1 to L) 2^(−nk) ≤ 1.
+Which of the above statements is/are correct ?
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 3
+~ A binary prefix code with codeword lengths n1, …, nL exists if and only if Σ 2^(−nk) ≤ 1; this is the Kraft inequality. So the inequality is both necessary and sufficient, and statement 2 gives its correct form, making both statements correct.
+
+Q 67 | ece | Communication & Signals
+Consider the following statements regarding the concept of mutual information for continuous random variables :
+1. For continuous random variables X and Y, with joint PDF p(x,y) and marginal PDFs p(x) and p(y), the mutual information I(X;Y) is defined as : I(X;Y) = ∫∫ (−∞ to ∞) p(x)p(y|x) log[ p(y|x)p(x) / (p(x)p(y)) ] dx dy
+2. A continuous random variable requires finite number of binary digits to represent it exactly.
+Which of the above statements is/are correct ?
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 1
+~ Since p(x)p(y|x) = p(x,y), the expression in statement 1 is the standard I(X;Y) = ∫∫ p(x,y) log[p(x,y)/(p(x)p(y))] dx dy, so it is correct. A continuous random variable can take uncountably many values, so representing it exactly would need an infinite number of bits (its absolute entropy is infinite); statement 2 is false.
+
+Q 68 | ece | Communication & Signals
+Consider the following statements :
+1. Reliable communication over a discrete memoryless channel is possible if the communication rate R satisfies R < C, where C is the channel capacity.
+2. The Noisy channel coding theorem expresses the limit to reliable communication and provides a yardstick to measure the performance of communication system.
+Which of the above statements is/are correct ?
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 3
+~ Shannon's noisy channel coding theorem says that for any rate R below capacity C, codes exist that make the error probability arbitrarily small, while above C this is impossible. It therefore sets the fundamental limit on reliable communication and serves as the benchmark for judging practical systems, so both statements are correct.
+
+Q 69 | ece | Communication & Signals
+Consider the following statements for a Binary Symmetric Channel (BSC) :
+1. The channel capacity is achieved when the input distribution is uniform, meaning P[X=1] = P[X=0] = 1/2.
+2. The maximum mutual information, or channel capacity C, is given by C = 1−H(p), where H(p) is the binary entropy function.
+Which of the above statements is/are correct ?
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 3
+~ For a BSC with crossover probability p, I(X;Y) = H(Y) − H(p), and H(Y) reaches its maximum of 1 bit when the inputs are equally likely. Thus capacity is attained with a uniform input and equals C = 1 − H(p), so both statements are correct.
+
+Q 70 | ece | Communication & Signals
+Consider the following statements :
+1. A random process X(t) is cyclostationary if its mean and autocorrelation functions are periodic functions with the same period T0.
+2. The (average) power spectral density for a cyclostationary process is defined as the Fourier transform of the average autocorrelation function.
+Which of the above statements is/are correct ?
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 3
+~ A (wide-sense) cyclostationary process has mean and autocorrelation that are periodic in time with a common period T0. Because its autocorrelation varies with time, its PSD is defined by first averaging the autocorrelation over one period and then taking the Fourier transform, so both statements are correct.
+
+Q 71 | ece | Communication & Signals
+Consider the following statements
+1. A random process X(t) is cyclostationary if its mean and autocorrelation function are non-periodic functions.
+2. For a cyclostationary process, the mean function satisfies mX(t + T0) = mX(t) and the autocorrelation function satisfies RX(t1 + T0, t2 + T0) = RX(t1,t2), where T0 is the period.
+Which of the above statements is/are correct ?
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 2
+~ Cyclostationarity requires the mean and autocorrelation to be periodic, not non-periodic, so statement 1 is wrong. Statement 2 writes exactly that periodicity condition with period T0, so only statement 2 is correct.
+
+Q 72 | ece | Communication & Signals
+Consider the following statements regarding modulation schemes :
+1. ASK, PSK, and QAM are examples of linear modulation schemes.
+2. FSK belongs to the class of non-linear modulation schemes because it does not satisfy the linearity property.
+Which of the above statements is/are correct ?
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 3
+~ In ASK, PSK and QAM the transmitted signal is a linear combination of basis pulses weighted by the data symbols, so superposition holds and they are linear schemes. In FSK the data change the carrier frequency, so the modulated signal is not a linear function of the message and FSK is non-linear; both statements are correct.
+
+Q 73 | ece | Communication & Signals
+The root mean square (rms) shot noise current in case of diode is :
+(I = dc component of current, Q = charge of one electron, B = effective bandwidth)
+(1) IBQ
+(2) 2IBQ
+(3) √(2IBQ)
+(4) 2√(IBQ)
+= 3
+~ Schottky's formula gives the mean-square shot noise current as In² = 2QIB. Taking the square root, the rms shot noise current is √(2IBQ).
+
+Q 74 | ece | Communication & Signals
+In the AM transmitter systems, one of the sidebands transmitted along with the carrier is :
+(1) A3
+(2) A3J
+(3) A3H
+(4) A3B
+= 3
+~ In the old ITU emission designations, A3 is double-sideband full-carrier AM, A3J is single sideband with suppressed carrier, A3B is independent sideband, and A3H is single sideband with the full carrier. A3H therefore sends one sideband along with the carrier.
+
+Q 75 | ece | Communication & Signals
+Which one of the following is the ratio of sensitivity of the receiver when it is mistuned to the sensitivity of the receiver when it is tuned correctly ?
+(1) Fidelity
+(2) Percentage sensitivity
+(3) Selectivity
+(4) Frequency rejection ratio
+= 3
+~ Selectivity describes how well a receiver rejects signals away from the frequency it is tuned to. It can be expressed by comparing the receiver's response (sensitivity) when it is off-tuned with its response at correct tuning, which is the ratio described here.
+
+Q 76 | ece | Communication & Signals
+Consider velocity of light is 3 × 10^8 m/sec. The minimum antenna height for the modulated signal with frequency f = 1 MHz is :
+(1) 37.5 m
+(2) 75 m
+(3) 150 m
+(4) 300 m
+= 2
+~ The wavelength is λ = c/f = 3 × 10^8 / 10^6 = 300 m. The practical minimum antenna height is a quarter wavelength, λ/4 = 75 m.
+
+Q 77 | ece | Communication & Signals
+If a 10 kW carrier wave is amplitude modulated at 80% depth of modulation by a sinusoidal modulating signal, then the transmission efficiency of the AM wave is :
+(1) 12.12%
+(2) 14.28%
+(3) 24.24%
+(4) 28.56%
+= 3
+~ AM transmission efficiency is η = μ²/(2 + μ²). With μ = 0.8, η = 0.64/2.64 = 0.2424, i.e. 24.24% (the carrier power value does not matter).
+
+Q 78 | ece | Communication & Signals
+If an A.F. signal 20 sin (1000πt) is used to amplitude modulate a carrier of 50 sin (200000πt), then the total power delivered into a load of 600 Ω is :
+(1) 1.125 W
+(2) 2.250 W
+(3) 3.375 W
+(4) 4.500 W
+= 2
+~ The modulation index is μ = 20/50 = 0.4 and the carrier power is Pc = 50²/(2 × 600) ≈ 2.083 W. Total power is Pt = Pc(1 + μ²/2) = 2.083 × 1.08 = 2.25 W.
+
+Q 79 | ece | Communication & Signals
+A transmitter radiates 10 kW power with the carrier unmodulated and 10.5 kW when the carrier is modulated by one sinusoidal signal. If another modulating signal corresponding to 30% modulation is transmitted simultaneously, then the total radiated power is :
+(1) 4.484 kW
+(2) 8.774 kW
+(3) 10.968 kW
+(4) 21.936 kW
+= 3
+~ From 10.5 = 10(1 + μ1²/2), μ1² = 0.1. With a second tone of μ2 = 0.3, the effective μ² = 0.1 + 0.09 = 0.19, so Pt = 10(1 + 0.095) ≈ 10.95 kW, which matches option (c), 10.968 kW, the closest value.
+
+Q 80 | ece | Communication & Signals
+Consider the following statements regarding frequency modulation :
+1. The product of modulating frequency and modulation index is referred to as the frequency deviation of an FM wave.
+2. The number of sidebands having significant amplitudes is also decided by the modulation index.
+3. Maximum modulating frequency is defined as the product of maximum deviation and deviation ratio.
+Which of the above statements is/are not correct ?
+(1) 1 and 2 only
+(2) 2 only
+(3) 3 only
+(4) 1 and 3 only
+= 3
+~ Since β = Δf/fm, the deviation is Δf = β·fm, so statement 1 is correct, and the number of significant sidebands (Bessel terms) depends on β, so statement 2 is correct. The deviation ratio is maximum deviation divided by maximum modulating frequency, so fm(max) = Δf(max)/D, not their product; only statement 3 is incorrect.
+
+Q 81 | cs | Data Structures & Algorithms
+What is the post expression for following infix arithmetic expression ?
+((P / ((Q ^ R) − S)) * (T − (P + C)))
+(1) PQR^S − / TPC + − *
+(2) PQR^/ S − TP + C − *
+(3) PQRS ^ − / TP − C + *
+(4) PQRS ^ / − TP − C + *
+= 1
+~ Converting inside out: Q ^ R → QR^, then (QR^) − S → QR^S−, then P / that → PQR^S−/. The right factor T − (P + C) → TPC+−, and multiplying the two gives PQR^S−/TPC+−*, which is option (a).
+
+Q 82 | cs | Data Structures & Algorithms
+If quadratic probing method of collision resolution in hash tables is used and the table size is prime, then a new key value can always be inserted if the table is :
+(1) empty
+(2) only one less than being full
+(3) exactly half full
+(4) at least half full
+= 4
+~ With a prime table size, the first ⌈m/2⌉ quadratic probe positions h, h+1², h+2², … are all distinct, so a free slot is guaranteed to be found as long as no more than half the table is occupied. UPSC keys option (d) for this half-table condition (the standard textbook statement is that insertion is guaranteed when the table is at least half empty).
+
+Q 83 | cs | Data Structures & Algorithms
+What is the load factor of a hash table, given that its total number of key values are 50 and the total capacity of this hash table is 150 ?
+(1) 3
+(2) 0.33
+(3) 0.66
+(4) 1
+= 2
+~ Load factor α = number of stored keys / table capacity = 50/150 ≈ 0.33.
+
+Q 84 | cs | Data Structures & Algorithms
+The minimum and the maximum number of nodes in a binary tree of height 4 are :
+(1) min : 4 and max : 15
+(2) min : 4 and max : 16
+(3) min : 3 and max : 17
+(4) min : 3 and max : 15
+= 1
+~ Taking height as the number of levels, a tree of height 4 needs at least one node per level, giving a minimum of 4 nodes (a skewed chain). The maximum is a full binary tree with 2^4 − 1 = 15 nodes.
+
+Q 85 | cs | Data Structures & Algorithms
+The total number of binary trees possible with 3 nodes is :
+(1) 1
+(2) 3
+(3) 5
+(4) 6
+= 3
+~ The number of structurally distinct binary trees with n nodes is the Catalan number C(n) = (2n)!/((n+1)! n!). For n = 3 this is 720/(24 × 6) = 5.
+
+Q 86 | cs | Data Structures & Algorithms
+Which one of the following is the disadvantage of linear representation of a binary tree ?
+(1) Any node can be accessed by any other node by just calculating the index.
+(2) Majority of the array entries will be empty.
+(3) Data are stored without any pointers to the successor or predecessor node.
+(4) Suitable for programming languages which do not support dynamic memory allocation.
+= 2
+~ In the array (linear) representation, a node at index i has its children at fixed positions 2i and 2i+1, so space is reserved for every possible node at each level. For trees that are not complete, and especially skewed trees, most array cells stay empty and memory is wasted; the other options are advantages.
+
+Q 87 | cs | Data Structures & Algorithms
+Identify the correct Post-order traversal of a binary tree whose In-order and Pre-order traversals are given as follows :
+In-order : D B H E A I F J C G
+Pre-order : A B D E H C F I J G
+(1) D H E B I J F G C A
+(2) D E H B C I J F G A
+(3) H E D B I J F G C A
+(4) D E B H I J F G C A
+= 1
+~ The pre-order starts with A, so A is the root with left in-order DBHE and right in-order IFJCG. The left subtree has root B with left child D and right child E (whose left child is H); the right subtree has root C with left child F (children I and J) and right child G. Post-order is therefore D H E B I J F G C A.
+
+Q 88 | cs | Data Structures & Algorithms
+Consider the following statements regarding Binary Search Trees (BSTs) :
+1. They are also known as Binary Sorted Trees.
+2. Each BST must also be a complete binary tree.
+3. At each node of the BST, each value on the left sub-tree is less than most of the values in the right sub-tree.
+4. The in-order traversal of a BST gives the ascending order sort of the number in the tree.
+Which of the above statements is/are correct ?
+(1) 2 only
+(2) 4 only
+(3) 2 and 3
+(4) 1 and 4
+= 4
+~ BSTs are also called ordered or sorted binary trees, and an in-order traversal visits keys in ascending order, so statements 1 and 4 are correct. A BST need not be complete (it can even be skewed), and every left-subtree value must be smaller than all right-subtree values, not just most of them, so statements 2 and 3 are wrong.
+
+Q 89 | ece | Communication & Signals
+The value of the convolution u(t) * u(t) is :
+(1) u(t)
+(2) 2u(t)
+(3) u(2t)
+(4) tu(t)
+= 4
+~ u(t) * u(t) = ∫ u(τ)u(t − τ) dτ, and the integrand is 1 only for 0 ≤ τ ≤ t when t > 0. The integral therefore equals t for t > 0 and 0 otherwise, which is the ramp t·u(t).
+
+Q 90 | ece | Communication & Signals
+Consider the following statements :
+1. If a discrete-time LTI system has an impulse response h(n) that is not identically zero for n ≠ 0, then the system has memory.
+2. The output of the non-causal system depends only on the present and past values of the input.
+Which of the above statements is/are correct ?
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 1
+~ An LTI system is memoryless only if h(n) = Kδ(n); any nonzero value at n ≠ 0 means the output uses other input samples, so the system has memory and statement 1 is correct. A non-causal system's output depends on future input values as well, so statement 2 (which describes a causal system) is wrong.
+
+Q 91 | ece | Communication & Signals
+Consider the following statements :
+1. If impulse response of an LTI system h(t) is periodic and nonzero, the system is unstable.
+2. The inverse of a causal LTI system is always causal.
+Which of the above statements is/are correct ?
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 1
+~ A periodic nonzero h(t) repeats forever, so the integral of |h(t)| over all time diverges and the system cannot be BIBO stable. The inverse of a causal system need not be causal: a pure delay is causal but its inverse is a time advance, so only statement 1 is correct.
+
+Q 92 | ece | Communication & Signals
+Consider the following statements :
+A periodic function possesses a quarter-wave symmetry if :
+1. it has either odd or even symmetry.
+2. it has half-wave symmetry.
+Which of the above statements is/are correct ?
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 3
+~ Quarter-wave symmetry means the waveform has half-wave symmetry, f(t ± T/2) = −f(t), and is also either even or odd about a suitable origin. Both conditions are part of the definition, so both statements are correct.
+
+Q 93 | ece | Communication & Signals
+Consider the following statements regarding the Gibbs phenomenon :
+1. The Gibbs phenomenon is present only when there is a jump discontinuity in x(t).
+2. The Gibbs phenomenon occurs near points of discontinuity of a periodic signal x(t) that is approximated by a Fourier series in which only a finite number of terms are kept.
+Which of the above statements is/are correct ?
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 3
+~ The Gibbs overshoot (about 9% of the jump) appears only at jump discontinuities; for a continuous signal the truncated Fourier series converges uniformly. It shows up near those discontinuities whenever the series is truncated to a finite number of terms, so both statements are correct.
+
+Q 94 | ece | Communication & Signals
+Consider the following statements :
+1. If we imagine a system whose input is a horizontal acceleration applied to the ball and whose output is the ball's vertical position, then the system is unstable.
+2. The system is causal if the output at any time depends only on values of the input at the present time and in the past. Such system is often referred to as non-anticipative.
+Which of the above statements is/are correct ?
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 3
+~ In the textbook ball example, a small bounded horizontal acceleration can push the ball off its equilibrium so that its position runs away without bound, so the system is unstable. Statement 2 is the standard definition of a causal (non-anticipative) system, so both statements are correct.
+
+Q 95 | ece | Communication & Signals
+Consider the following statements regarding the Dirichlet conditions :
+1. x(t) have a finite number of maxima and minima within an infinite interval.
+2. x(t) have a finite number of discontinuities within an infinite interval. Furthermore, each of these discontinuities must be finite.
+Which of the above statements is/are correct ?
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 4
+~ The Dirichlet conditions require a finite number of maxima and minima, and a finite number of finite discontinuities, within any finite interval (one period), not within an infinite interval. A periodic signal has infinitely many of them over an infinite interval, so both statements as worded are wrong.
+
+Q 96 | ece | Communication & Signals
+Consider the following statements :
+1. The Laplace transform can be defined for signals that tend to infinity, as long as the integral converges for some values of the complex variable 's'.
+2. The Fourier transform of a signal is simply equal to its Laplace transform evaluated on the jω-axis, provided that it is included in the region of convergence.
+Which of the above statements is/are correct ?
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 3
+~ The factor e^(−σt) lets the Laplace integral converge for growing signals such as e^(at)u(t) when Re(s) > a. Setting s = jω gives the Fourier transform, which is valid only if the jω-axis lies inside the ROC, so both statements are correct.
+
+Q 97 | ece | Electronics & Digital Logic
+Consider the following statements :
+1. The two-out-of-five code is an error detection code having exactly 3 bits equal to 1 and 2 bits equal to 0 in each code word and its representatives of m-out-of-n codes.
+2. Hamming codes may be viewed as an extension of simple parity codes, in that, multiple parity or check bits are employed.
+Which of the above statements is/are correct ?
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 2
+~ A two-out-of-five code word has exactly two 1s and three 0s, not three 1s and two 0s, so statement 1 is wrong. Hamming codes use several parity bits, each checking a different group of positions, which extends the simple single-parity idea, so statement 2 is correct.
+
+Q 98 | ece | Electronics & Digital Logic
+Simplified form of Boolean function f(w, x, y, z) = w ȳ + w x̄ y + wxyz + wx z̄ is :
+(1) x
+(2) w
+(3) yz
+(4) wx
+= 2
+~ Factor out w: f = w(ȳ + x̄y + xyz + xz̄). When y = 0 the bracket is 1; when y = 1 it becomes x̄ + xz + xz̄ = x̄ + x = 1. The bracket is always 1, so f = w.
+
+Q 99 | ece | Electronics & Digital Logic
+Equivalent canonical POS form of the Boolean function f(A, B, D) = A(A + C̄) is :
+(1) πm(0,2,3)
+(2) πm(0,1,2,3)
+(3) πm(1,3,4,5)
+(4) πm(1,2,3)
+= 2
+~ By absorption, A(A + C̄) = A, so the function is 0 whenever A = 0. With A as the MSB of a three-variable function, A = 0 covers indices 0, 1, 2 and 3, so the canonical POS is ΠM(0,1,2,3).
+
+Q 100 | ece | Electronics & Digital Logic
+The number of flip-flops required to design a twisted-ring counter that has 10 unique states are :
+(1) 3
+(2) 4
+(3) 5
+(4) 6
+= 3
+~ A twisted-ring (Johnson) counter with n flip-flops goes through 2n unique states. For 10 states, 2n = 10, so n = 5 flip-flops.
+
+Q 101 | ece | Electronics & Digital Logic
+Consider the following statements :
+1. In a Mealy model sequential circuit, the outputs are the functions of both the inputs and the present state.
+2. The Mealy model is called a transition-assigned circuit because the circuit output is associated with the state transition, that is, the arc in the state diagram.
+Which of the above statements is/are correct ?
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 3
+~ In a Mealy machine the output depends on both the present state and the current input. For that reason outputs are written on the transition arcs (input/output) of the state diagram, which is why it is called transition-assigned, so both statements are correct.
+
+Q 102 | ece | Electronics & Digital Logic
+For implementing the function F(P, Q, R, S) = Σ m(0,1,3,4,8,9,15) using 8 : 1 MUX having input terminal D0, D1, .... D7, the input D1 and D4 of the multiplexer are respectively :
+(1) logic 0 and 1
+(2) logic 1 and 0
+(3) logic 0 and Ā
+(4) logic 1 and Ā
+= 4
+~ Use Q, R, S as the select lines and feed the MSB P (called A in the options) to the data inputs. D1 covers minterms 1 (P=0) and 9 (P=1), and both are present, so D1 = 1. D4 covers minterms 4 (P=0) and 12 (P=1), and only 4 is present, so D4 = P̄, i.e. Ā.
+
+Q 103 | ece | Electronics & Digital Logic
+The input equation for conversion of T flip-flop to D flip-flop is :
+(1) T = DQ̄n + D̄Qn
+(2) T = D̄ Q̄n + DQn
+(3) T = DQ̄n + D̄
+(4) T = DQ̄n
+= 1
+~ The T flip-flop must toggle exactly when the desired next state D differs from the present state Qn. So T = D ⊕ Qn = DQ̄n + D̄Qn.
+
+Q 104 | ece | Electronics & Digital Logic
+A 5-bit binary counter starts in the 00000 state. The count after 144 input pulses is :
+(1) 00001
+(2) 01111
+(3) 10000
+(4) 11100
+= 3
+~ A 5-bit counter has a modulus of 32, so after 144 pulses the count is 144 mod 32 = 16. In binary, 16 is 10000.
+
+Q 105 | ece | Electronics & Digital Logic
+Consider the following statements regarding the motion of charge particle in a magnetic field :
+1. A particle whose initial velocity has no component normal to a uniform magnetic field will continue to move with constant speed along the line of flux.
+2. Period and the angular velocity are independent of speed or radius.
+Which of the above statements is/are correct ?
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 3
+~ The force q(v × B) is zero when v is parallel to B, so such a particle keeps moving at constant speed along the flux lines. For circular motion, ω = qB/m and T = 2πm/(qB), which depend on neither speed nor radius, so both statements are correct.
+
+Q 106 | ece | Electronics & Digital Logic
+Consider the following statements :
+1. If a specimen (metal or semiconductor) carrying a current I is placed in a transverse magnetic field B, an electric field E is induced in the direction of I and perpendicular to B. This phenomenon is known as Hall effect.
+2. Hall effect can be used to determine whether a semiconductor is n- or p-type and to find the carrier concentration.
+Which of the above statements is/are correct ?
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 2
+~ The Hall field is set up perpendicular to both the current I and the field B, not along I, so statement 1 is wrong. The sign of the Hall voltage tells whether the carriers are electrons or holes, and its size gives the carrier concentration (n = 1/(qR_H)), so statement 2 is correct.
+
+Q 107 | ece | Electronics & Digital Logic
+Consider the following statements regarding the tunnel diodes :
+1. The tunnel diode exhibits a positive-resistance characteristic between the peak current Ip and the minimum value Iv, called the valley current.
+2. Since tunneling takes place at the high speed of light, the transient response is limited only by total shunt capacitance (junction plus stray wiring capacitance) and peak driving current.
+Which of the above statements is/are correct ?
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 2
+~ Between the peak current Ip and the valley current Iv, current falls as voltage rises, which is a negative-resistance region, so statement 1 is wrong. Tunnelling is practically instantaneous, so switching speed is limited only by the shunt capacitance and the available driving current, so statement 2 is correct.
+
+Q 108 | ece | Electronics & Digital Logic
+Consider the following statements :
+1. The Schottky diode is one of the diodes which have zero diffusion capacitance and smaller transition capacitance than any normal p-n junction diodes.
+2. The Schottky diode is normally constructed by a metal and an n-type semiconductor in which the work function of the metal is smaller than that of the semiconductor.
+Which of the above statements is/are correct ?
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 1
+~ A Schottky diode is a majority-carrier device with no minority-carrier storage, so its diffusion capacitance is essentially zero and its junction capacitance is small. A rectifying metal–n-type contact needs the metal's work function to be larger than the semiconductor's; a smaller one gives an ohmic contact, so statement 2 is wrong.
+
+Q 109 | ece | Electronics & Digital Logic
+Work function of Nickel (Ni) is :
+(1) 2·30 eV
+(2) 3·14 eV
+(3) 4·26 eV
+(4) 5·15 eV
+= 4
+~ Nickel has a high work function of about 5.15 eV. The other values belong to metals with lower work functions, such as alkali metals (around 2.3 eV) or aluminium/silver (around 4.26 eV).
+
+Q 110 | ece | Electronics & Digital Logic
+Consider the following statements :
+1. The electron affinity of the semiconductor which is the energy required to remove an electron from the bottom of conduction band EC to the vacuum level.
+2. Electron affinity of Silicon (Si) is 4·01 eV.
+Which of the above statements is/are correct ?
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 3
+~ Electron affinity χ is the energy gap between the conduction-band edge Ec and the vacuum level, which is what statement 1 describes. Standard device texts give χ ≈ 4.01 eV for silicon (often rounded to 4.05 eV), so both statements are accepted as correct.
+
+Q 111 | ece | Electronics & Digital Logic
+The parameter h21 is referred to as :
+(1) input resistance with output short-circuited
+(2) reverse-open circuit voltage amplification
+(3) short-circuit current gain
+(4) output conductance with input open-circuited
+= 3
+~ h21 = I2/I1 measured with V2 = 0, i.e. the forward current gain (hf) with the output short-circuited. h11 is input resistance, h12 is reverse voltage gain and h22 is output conductance.
+
+Q 112 | ece | Electronics & Digital Logic
+Consider the following statements :
+1. Current gain and input impedance in CE transistor configuration is usually higher than that for CB transistor configuration.
+2. Output impedance in CC configuration is higher than that for CE configuration.
+Which of the above statements is/are correct ?
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 1
+~ CE has current gain β (much greater than 1), while CB has α (less than 1). CE input impedance (about hie) is also much larger than CB's (about hib), so statement 1 is correct. The CC (emitter follower) stage has a very low output impedance, lower than CE, so statement 2 is wrong.
+
+Q 113 | apt | Reasoning
+What is the relationship between the first two words ? Choose the word from given alternatives, which gives the same relationship to the third word.
+Water : Convection : : Space : ?
+(1) Conduction
+(2) Transference
+(3) Vacuum
+(4) Radiation
+= 4
+~ In water, heat is carried mainly by convection. Space is a vacuum with no medium for conduction or convection, so heat moves through it only by radiation.
+
+Q 114 | apt | Reasoning
+P, Q, R, S, T, V and W are the members of a family. In this family there are three females and four males. In this group two members are managers, and there are two lawyers, one teacher, one engineer and one doctor. Neither of the females is a teacher or an engineer. R is a lawyer who is married to P, the teacher. Engineer V is married to S who is neither a lawyer nor a doctor. Now, two females have the same profession. W, who is a manager and his sister is Q.
+What is the profession of Q ?
+(1) Manager
+(2) Lawyer
+(3) Teacher
+(4) Doctor
+= 4
+~ P (teacher) and V (engineer) must be male, so their spouses R and S are female, and Q (W's sister) is the third female. That makes T the fourth male. S cannot be a lawyer or doctor, so S is the second manager with W. That leaves one lawyer and one doctor for Q and T, and the official key takes Q as the doctor. (By strict logic, "two females have the same profession" would make Q a lawyer like R; UPSC's key is doctor.)
+
+Q 115 | apt | Reasoning
+Pointing to a woman, a girl said "She is the daughter-in-law of the grandmother of my father's only son". How is the woman related to the girl ?
+(1) Sister-in-law
+(2) Mother
+(3) Mother-in-law
+(4) Daughter
+= 2
+~ The girl's father's only son is her brother, and his grandmother is the father's mother. That grandmother's daughter-in-law (her son's wife) is the girl's mother.
+
+Q 116 | apt | Reasoning
+Five friends Arun, Bhasker, Chandu, Devender, and Elengovan are sitting on a bench. Arun is sitting next to Bhasker and Chandu is sitting next to Devender; Devender is not sitting with Elengovan; Elengovan is on the left end of the bench. Chandu is at second position from the right; Arun is on the right side of Bhasker and to the right side of Elengovan; Arun and Chandu are sitting together. What is the position of Devender ?
+(1) Extreme left
+(2) Second from left
+(3) Extreme right
+(4) Third from left
+= 3
+~ Number the seats 1–5 from the left. Elengovan is at 1 and Chandu at 4. Arun must sit next to Chandu (seat 3 or 5) with Bhasker on his immediate left, which forces Bhasker 2 and Arun 3. Devender then takes seat 5, next to Chandu and away from Elengovan, i.e. the extreme right.
+
+Q 117 | apt | Reasoning
+Prakash started walking towards east. After moving a distance of 1 km, he turned southward and walked 9 km. Again, he turned to east and walked 2 km. Finally, he turned to the north and walked 13 km. How far is he from his starting point ?
+(1) 7 km
+(2) 4 km
+(3) 5 km
+(4) 3 km
+= 3
+~ Net eastward displacement is 1 + 2 = 3 km, and net northward displacement is 13 − 9 = 4 km. The straight-line distance is √(3² + 4²) = 5 km.
+
+Q 118 | apt | Reasoning
+According to certain code, Δ means 'is greater than'; θ means 'is smaller than'; Ω means 'equals to'; δ means 'is not equal to'. If A δ C; C θ B and B Ω A, then :
+(1) A Ω C
+(2) A θ C
+(3) B Δ A
+(4) A Δ C
+= 4
+~ Decoding gives A ≠ C, C < B and B = A, so C < A, i.e. A > C. In the code that is A Δ C.
+
+Q 119 | apt | Arithmetic
+The batting average for 50 innings of a cricket player is 60 runs. His highest score exceeds his lowest score by 160 runs. If these two innings are excluded, the average of the remaining 48 innings is 58 runs. The highest score of the player is :
+(1) 188
+(2) 185
+(3) 181
+(4) 178
+= 1
+~ Total runs are 50 × 60 = 3000, and the other 48 innings make 48 × 58 = 2784, so highest + lowest = 216. With highest − lowest = 160, the highest score is (216 + 160)/2 = 188.
+
+Q 120 | apt | Arithmetic
+Four different electronic devices make a beep after every 25 minutes, 50 minutes, 1 hour 15 minutes, and 1 hour 40 minutes respectively. If they will beep together at 12 noon, at what time they will beep together again ?
+(1) 05 p.m.
+(2) 05 a.m.
+(3) 06 a.m.
+(4) 06 p.m.
+= 1
+~ The intervals are 25, 50, 75 and 100 minutes, whose LCM is 300 minutes, i.e. 5 hours. Five hours after 12 noon is 5 p.m.

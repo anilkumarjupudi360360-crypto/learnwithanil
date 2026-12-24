@@ -62,6 +62,7 @@ EXAM_HOME_TITLES = {
     'osssc-lab-technician': 'OSSSC Lab Technician Previous Year Question Paper with Answers',
     'rajasthan-cet': 'Rajasthan CET Previous Year Question Papers with Answers',
     'rajasthan-rssb': 'Rajasthan Patwari, LDC, VDO & 4th Grade Previous Year Papers with Answers',
+    'esic-nursing-officer': 'UPSC ESIC Nursing Officer Question Paper with Answers',
     'dgca-ado': 'UPSC DGCA Assistant Director of Operations Question Paper with Answers',
     'ib-dcio-tech': 'UPSC IB DCIO (Technical) Question Paper with Answers',
     'upsc-drugs-inspector': 'UPSC Drugs Inspector Question Paper with Answers',

@@ -2487,6 +2487,19 @@ NEW['rpsc-ras-prelims-2026.html'] = dict(   # Anil, 23 Dec 2026 (RPSC RAS added)
     ])
 ASOF_PAGE['rpsc-ras-prelims-2026.html'] = '23 December 2026'
 
+NEW['esic-nursing-officer-2024.html'] = dict(   # Anil, 24 Dec 2026 (UPSC ESIC Nursing Officer added); facts from UPSC's archived paper and key on upsc.gov.in
+    exam='esic-nursing-officer', board='UPSC', site='upsc.gov.in', crumb='ESIC Nursing Officer 2024', faq_asof='24 December 2026',
+    title='UPSC ESIC Nursing Officer – Paper, Pattern & Answer Key | Learn with Anil',
+    desc="UPSC Recruitment Test for 1930 vacancies of Nursing Officer in the Employees’ State Insurance Corporation (ESIC), Ministry of Labour and Employment: the 7 July 2024 paper, UPSC's answer key and the test pattern.",
+    h1='UPSC ESIC Nursing Officer: paper and key',
+    lede='UPSC held the Recruitment Test for 1930 vacancies of Nursing Officer in the Employees’ State Insurance Corporation (ESIC), Ministry of Labour and Employment on 7 July 2024 and has published the question paper and answer key in its archives.',
+    pdf='https://www.upsc.gov.in/recruitment-tests/answer-keys/archives/', pdfname='UPSC archived answer keys for recruitment tests, upsc.gov.in',
+    sections=[('Test pattern', 'list', ['Nursing paper: 150 multiple-choice questions for 300 marks in 2 hours.', "One-third of a question's marks is deducted for each wrong answer.", "UPSC's key dropped 3 questions (Q10, Q82 and Q139 of Series A)."])],
+    faqs=[('Where is the UPSC ESIC Nursing Officer question paper?', "In UPSC's archived question papers for recruitment tests on upsc.gov.in."),
+          ('Where can I practise it?', "On Learn with Anil: the paper's questions with UPSC's official answers and an explanation for each.")])
+ASOF_PAGE['esic-nursing-officer-2024.html'] = '24 December 2026'
+
+
 NEW['dgca-ado-2025.html'] = dict(   # Anil, 24 Dec 2026 (UPSC DGCA Assistant Director of Operations added); facts from UPSC's archived paper and key on upsc.gov.in
     exam='dgca-ado', board='UPSC', site='upsc.gov.in', crumb='DGCA ADO 2025', faq_asof='24 December 2026',
     title='UPSC DGCA Assistant Director of Operations – Paper, Pattern & Answer Key | Learn with Anil',

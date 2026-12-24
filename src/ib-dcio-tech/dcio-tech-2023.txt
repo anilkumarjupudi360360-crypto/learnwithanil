@@ -1,0 +1,1308 @@
+# UPSC Recruitment Test for Deputy Central Intelligence Officer (Technical), Intelligence Bureau, MHA (Advts. 24/2022 and 15/2023, 4 posts each), held 5 November 2023 (AN): General Aptitude Test, Series A, from UPSC's archived question paper, with UPSC's answer key (no question dropped).
+
+Q 1 | cs | Programming, OS & Databases
+What is the output of the following C program?
+#include <stdio.h>
+#include <conio.h>
+void main()
+{
+int a;
+a = 5<=8 && 6!=5;
+printf("%d", a);
+getch();
+}
+(1) 6
+(2) 5
+(3) 0
+(4) 1
+= 4
+~ Relational operators bind tighter than &&, so the expression is (5<=8) && (6!=5) = 1 && 1, which evaluates to 1; printf therefore prints 1.
+
+Q 2 | cs | Programming, OS & Databases
+What is the output of the following C program?
+#include <stdio.h>
+#include <conio.h>
+void main()
+{
+float p, cost, p1, cost1;
+for (p = 0; p <= 10; p = p + 0.1)
+{
+cost = 40 - 8 * p + p * p;
+if(p == 0)
+{
+cost1 = cost; continue;
+}
+if (cost >= cost1)
+break;
+cost1 = cost; p1 = p;
+}
+p = (p + p1)/2.0; cost = 40 - 8 * p + p * p;
+printf("\nMin. Cost = %.2f AT p = %.1f\n", cost, p);
+}
+(1) Min. Cost = 4.00 AT p = 24.0
+(2) Compiler error
+(3) Min. Cost = 24.00 AT p = 4.0
+(4) Syntax error
+= 3
+~ The loop walks p upward while cost = 40 − 8p + p² keeps falling and breaks just after the minimum of this parabola at p = 4; averaging the last two p values gives p ≈ 4.0, where cost = 40 − 32 + 16 = 24.00.
+
+Q 3 | cs | Programming, OS & Databases
+What is the output of the following C program?
+#include <stdio.h>
+#include <conio.h>
+void main()
+{
+int a=3, fact;
+fact = factorial (a);
+printf ("Factorial value = %d", fact);
+}
+factorial (int x)
+{
+int f = 1, i;
+for (i = x; i >= 1; i--)
+f = f * i;
+return (f);
+}
+(1) 9
+(2) 12
+(3) 6
+(4) Compiler error
+= 3
+~ Under old C rules the undeclared function factorial defaults to returning int, so the program compiles; the loop multiplies 3 × 2 × 1, so the value printed is 6.
+
+Q 4 | cs | Programming, OS & Databases
+What is the output of the following C program?
+#include <stdio.h>
+#include <conio.h>
+void main()
+{
+int x, *p1, **p2;
+x = 100;
+p1 = &x;
+p2 = &p1;
+printf ("%d", **p2);
+}
+(1) 101
+(2) 102
+(3) 100
+(4) Compiler error
+= 3
+~ p1 points to x and p2 points to p1, so **p2 dereferences twice and reaches x itself, printing 100.
+
+Q 5 | cs | Programming, OS & Databases
+Which one of the following functionalities is the most relevant to the malloc in dynamic memory allocation in C?
+(1) Allocates space for an array of elements, initializes them to zero and then returns a pointer to the memory.
+(2) Frees previously allocated space.
+(3) Modifies the size of previously allocated space.
+(4) Allocates request size of bytes and returns a pointer to the first byte of the allocated space.
+= 4
+~ malloc reserves the requested number of bytes (uninitialised) and returns a pointer to the first byte; option 1 describes calloc, option 2 free and option 3 realloc.
+
+Q 6 | cs | Data Structures & Algorithms
+Which one of the following statements is relevant to multiple stacks in data structures?
+(1) Stack is an important data structure which stores its elements in an ordered manner.
+(2) A stack is a linear data structure which uses the same principle, i.e., the elements in a stack are added and removed only from one end, which is called the TOP.
+(3) The stack is a very small one or its maximum size is known in advance, then the array implementation of the stack gives an efficient implementation.
+(4) If the stack is allocated less space, then frequent OVERFLOW conditions will be encountered. To deal with this problem, the code will have to be modified to reallocate more space for the array.
+= 4
+~ Multiple stacks (e.g. two stacks sharing one array) are motivated by exactly this problem: a fixed small array causes frequent overflows, so sharing space among stacks avoids having to reallocate a larger array.
+
+Q 7 | cs | Data Structures & Algorithms
+Consider there are 5 (n) people and every second (k) person is eliminated, then first the person at position 2 is eliminated followed by the person at position 4 followed by the person at position 1 and finally the person at position 5 is eliminated. Who will be the winner as per Josephus Problem?
+(1) The person at position 3
+(2) The person at position 2
+(3) The person at position 5
+(4) The person at position 4
+= 1
+~ After positions 2, 4, 1 and 5 are eliminated only position 3 remains; this matches the formula J(n) = 2L + 1 with n = 5 = 4 + 1, giving J = 3.
+
+Q 8 | cs | Data Structures & Algorithms
+Which one of the following statements is not relevant to the complete binary tree?
+(1) First, in a complete binary tree, every level, except possibly the last, is completely filled.
+(2) All items in the right subtree are greater than or equal to the root.
+(3) In a complete binary tree Tn, there are exactly n nodes and level r of T can have at most 2^r nodes.
+(4) All nodes appear as far left as possible.
+= 2
+~ An ordering rule on subtree values belongs to a binary search tree, not to a complete binary tree, which is defined only by its shape (all levels full except possibly the last, filled from the left).
+
+Q 9 | cs | Data Structures & Algorithms
+Consider the following statements relevant to the tournament trees:
+1. In selection tree, each external node represents a player and each internal node represents the winner of the match played between the players represented by its children nodes.
+2. In every match of round 1, a number of matches are played in which two players play the game against each other. The number of matches that will be played in round 1 will depend on the number of players.
+3. Then in round 2, the winners of round 2 will play against each other. Similarly, in round 3, the winners of round 2 will play against each other and the person who wins round 3 is declared the winner.
+Which of the above statements are correct?
+(1) 1 and 3 only
+(2) 2 and 3 only
+(3) 1 and 2 only
+(4) 1, 2 and 3
+= 3
+~ Statements 1 and 2 correctly describe a selection (winner) tree and its first round, but statement 3 is wrong because round 2 is played by the winners of round 1, not of round 2, and the number of rounds is not fixed at three.
+
+Q 10 | cs | Data Structures & Algorithms
+Consider the following T1 Huffman's tree. What is their external path length?
+! img/dcio23-q010.png
+(1) 49
+(2) 77
+(3) 41
+(4) 36
+= 2
+~ The weighted external path length sums weight × depth over the leaves: 2×3 + 3×3 + 5×2 + 11×3 + 5×3 + 2×2 = 6 + 9 + 10 + 33 + 15 + 4 = 77.
+
+Q 11 | cs | Programming, OS & Databases
+Suppose we have two implementations of the same instruction set architecture. Computer A has a clock cycle time of 250 ps and a CPI of 2.0 for some program, and computer B has a clock cycle time of 500 ps and a CPI of 1.2 for the same program. Which computer is faster for this program and by how much?
+(1) Computer B is 1.2 times faster than Computer A
+(2) Computer A is 2.5 times faster than Computer B
+(3) Computer A is 1.2 times faster than Computer B
+(4) Computer B is 2.5 times faster than Computer A
+= 3
+~ For the same instruction count I, time per program is I × CPI × cycle time: A takes 2.0 × 250 = 500I ps and B takes 1.2 × 500 = 600I ps, so A is 600/500 = 1.2 times faster.
+
+Q 12 | ece | Electronics & Digital Logic
+What is the value of adding the numbers 0.5 (base 10) and −0.4375 (base 10) in binary using binary floating point addition algorithm?
+(1) 0.0625 (base 10)
+(2) 0.835 (base 10)
+(3) 0.435 (base 10)
+(4) 0.1356 (base 10)
+= 1
+~ 0.5 = 1.000 × 2^−1 and −0.4375 = −1.110 × 2^−2 = −0.111 × 2^−1; adding the significands gives 0.001 × 2^−1 = 1.0 × 2^−4 = 0.0625.
+
+Q 13 | ece | Electronics & Digital Logic
+Which one of the following statements is relevant to the edge-triggered clocking methodology?
+(1) Any values stored in a sequential logic element are updated only on a clock edge. Because only state elements can store data value, any collection of combinational logic must have its inputs come from a set of state elements and its outputs written into a set of state elements.
+(2) Logic components that contain state are sequential, because their output depends on both their inputs and the contents of the internal state.
+(3) The required inputs are the data value to be written into the element and the clock, which determines when the data value is written.
+(4) The output from a state element provides the value that was written in an earlier clock cycle.
+= 1
+~ Edge-triggered clocking means stored values change only on a clock edge, so combinational logic sits between state elements, reading from some and writing into others within one cycle; the other options describe state elements in general.
+
+Q 14 | cs | Programming, OS & Databases
+How many total bits are required for direct mapped cache with 16 kB of data and 4-word blocks, assuming a 32-bit address?
+(1) 147 kbits
+(2) 176 kbits
+(3) 163 kbits
+(4) 137 kbits
+= 1
+~ 16 KB is 4K words, i.e. 1K blocks of 4 words (128 bits); the tag is 32 − 10 index − 2 word − 2 byte = 18 bits, plus 1 valid bit, so the total is 2^10 × (128 + 18 + 1) = 147 Kbits.
+
+Q 15 | cs | Programming, OS & Databases
+Consider a cache with 64-blocks and a block size of 16 bytes. To what block number does byte address 1200 map?
+(1) 21
+(2) 41
+(3) 11
+(4) 61
+= 3
+~ The memory block address is floor(1200/16) = 75, and in a 64-block cache it maps to block 75 mod 64 = 11.
+
+Q 16 | cs | Programming, OS & Databases
+What is the AMAT for a processor with a 1 ns clock cycle time, a miss penalty of 20 clock cycles, a miss rate of 0.05 misses per instruction, and a cache access time of 1 clock cycle? (Assume that the read and write miss penalties are the same and ignore other write stalls)
+(1) 5 ns
+(2) 8 ns
+(3) 12 ns
+(4) 2 ns
+= 4
+~ AMAT = hit time + miss rate × miss penalty = 1 + 0.05 × 20 = 2 clock cycles, which is 2 ns at a 1 ns clock.
+
+Q 17 | cs | Programming, OS & Databases
+Suppose a single shared memory processor has 20 GB of main memory, five clusters computers each have 4 GB, and the OS occupies 1 GB. How much more space is there for users with shared memory?
+(1) 25%
+(2) 50%
+(3) 45%
+(4) 35%
+= 1
+~ The shared-memory machine leaves 20 − 1 = 19 GB for users, while the cluster has a copy of the OS on each node and leaves 5 × (4 − 1) = 15 GB; 19/15 ≈ 1.27, i.e. roughly 25% more user space.
+
+Q 18 | cs | Programming, OS & Databases
+Which one of the following statements is relevant to the monolithic kernel?
+(1) All the functional components of the kernel have access to all of its internal data structures and routines and implemented as a single process, with all elements sharing the same address space.
+(2) A small privileged operating system core that provides process scheduling, memory management, and communication services and relies on other processes to perform some of the functions traditionally associated with the operating system kernel.
+(3) The processes are activated in a fixed cyclic order; that is, all processes are in a circular queue.
+(4) Programmers should be able to define program modules, and to create, destroy, and alter the size of modules dynamically.
+= 1
+~ A monolithic kernel runs all OS services as one large process in a single address space where every component can reach every internal data structure; option 2 describes a microkernel.
+
+Q 19 | cs | Programming, OS & Databases
+What are the two separate and potentially independent characteristics embodied in the concept of process?
+(1) Background work; and asynchronous processing
+(2) Speedup of execution by parallel processing of data and modular program structure
+(3) Resource ownership and scheduling/execution
+(4) Processor state information and Process control information
+= 3
+~ A process combines resource ownership (address space, files, I/O) and a unit of scheduling/execution; separating these two ideas is what leads to threads.
+
+Q 20 | cs | Programming, OS & Databases
+Consider a simple paging system with the following parameters: 2^32 bytes of physical memory; page size of 2^10 bytes; 2^16 pages of logical address space. How many bits in the physical address specify the frame?
+(1) 26 bits
+(2) 22 bits
+(3) 10 bits
+(4) 8 bits
+= 2
+~ The physical address has 32 bits, of which 10 are the offset within a 2^10-byte frame, so the remaining 32 − 10 = 22 bits give the frame number.
+
+Q 21 | cs | Computer Networks & Security
+Which one of the following layers is not related to TCP/IP reference model compared to OSI reference model?
+(1) Application, Network, and Data link
+(2) Network, Data link, and Presentation
+(3) Transport, Network, and Data link
+(4) Physical, Session, and Presentation
+= 4
+~ The TCP/IP model has no separate session or presentation layers (they are folded into the application layer) and does not define a separate physical layer, using a host-to-network/link layer instead.
+
+Q 22 | cs | Computer Networks & Security
+Five routers are to be connected in a point-to-point subnet. Between each pair of routers, the designers may put a high-speed line, a medium-speed line, a low-speed line, or no line. If it takes 100 ms of computer time to generate and inspect each topology, how long will it take to inspect all of them?
+(1) 104,857.6 sec
+(2) 102,837.3 sec
+(3) 106,837.6 sec
+(4) 108,857.3 sec
+= 1
+~ Five routers form 5C2 = 10 pairs, each with 4 choices, giving 4^10 = 1,048,576 topologies; at 0.1 s each this takes 104,857.6 seconds.
+
+Q 23 | ece | Communication & Signals
+Ten signals, each requiring 4000 Hz, are multiplexed onto a single channel using FDM. Assume that the guard bands are 400 Hz wide. What is the minimum bandwidth required for the multiplexed channel?
+(1) 43,600 Hz
+(2) 34,600 Hz
+(3) 53,600 Hz
+(4) 23,600 Hz
+= 1
+~ Ten channels need 10 × 4000 = 40,000 Hz plus 9 guard bands between them of 400 Hz each, i.e. 40,000 + 3,600 = 43,600 Hz.
+
+Q 24 | cs | Computer Networks & Security
+The distance from earth to a distant planet is approximately 9 × 10^10 m. Assume that the frame size is 32 kB and the speed of light is 3 × 10^8 m/s. What is the channel utilization if a stop-and-wait protocol is used for frame transmission on a 64 Mbps point-to-point link?
+(1) 7.67 × 10^−6 %
+(2) 8.67 × 10^−6 %
+(3) 6.67 × 10^−4 %
+(4) 8.67 × 10^−4 %
+= 3
+~ One-way propagation is 9×10^10 / 3×10^8 = 300 s, and a 32 kB (256,000-bit) frame takes 4 ms to send at 64 Mbps; utilisation ≈ 4 ms / (4 ms + 600 s) ≈ 6.67 × 10^−6, which is 6.67 × 10^−4 %.
+
+Q 25 | cs | Computer Networks & Security
+A group of N stations share a 56 kbps pure ALOHA channel. Each station outputs a 1000-bit frame on average once every 100 sec, even if the previous one has not yet been sent (e.g., the stations can buffer outgoing frames). What is the maximum value of N?
+(1) 1000 stations
+(2) 1030 stations
+(3) 1080 stations
+(4) 1060 stations
+= 2
+~ Pure ALOHA can carry at most about 18.4% of capacity, i.e. 0.184 × 56 kbps ≈ 10,304 bps; each station needs 1000/100 = 10 bps, so N ≈ 1030.
+
+Q 26 | cs | Computer Networks & Security
+A token bucket scheme is used for traffic shaping. A new token is put into the bucket every 5 µsec. Each token is good for one short packet, which contains 48 bytes of data. What is the maximum sustainable data rate?
+(1) 78.6 Mbps
+(2) 76.8 Mbps
+(3) 80.6 Mbps
+(4) 80.2 Mbps
+= 2
+~ The bucket admits 200,000 packets per second (one per 5 µs), each with 48 × 8 = 384 data bits, giving 200,000 × 384 = 76.8 Mbps.
+
+Q 27 | cs | Computer Networks & Security
+Suppose that you are measuring the time to receive a segment. When an interrupt occurs, you read out the system clock in milliseconds. When the segment is fully processed, you read out the clock again. You measure 0 msec 270,000 times and 1 msec 730,000 times. How long does it take to receive a segment?
+(1) 480 µsec
+(2) 930 µsec
+(3) 230 µsec
+(4) 730 µsec
+= 4
+~ The clock ticked during 73% of the measurements, so the segment takes on average 0.73 of a 1 ms tick, i.e. 730 µs.
+
+Q 28 | cs | Computer Networks & Security
+Which one of the following is the TCP acknowledgment number in the packet firewall log?
+(1) tcpflags
+(2) icmptype
+(3) tcpack
+(4) icmpcode
+= 3
+~ In the firewall log format, the tcpack field records the TCP acknowledgment number of the packet, whereas tcpflags holds the TCP header flags and icmptype/icmpcode describe ICMP packets.
+
+Q 29 | cs | Computer Networks & Security
+Which one of the following is relevant to cyber-pornography?
+(1) Doing psychological harm to, or inciting physical harm against others, thereby breaching laws pertaining to the protection of the person
+(2) Activities that breach laws regarding obscenity and decency
+(3) Crossing boundaries into other people's property and/or causing damage
+(4) Stealing, credit card fraud and intellectual property violations
+= 2
+~ In the usual classification of cybercrime, cyber-pornography covers acts that breach obscenity and decency laws; the other options describe cyber-violence, cyber-trespass and cyber-theft.
+
+Q 30 | cs | Computer Networks & Security
+Which one of the following statements is related to metamorphism in adaptive technique of malware?
+(1) This technique employs a modification mechanism to avoid signature-based detection.
+(2) The malware simply changes itself without completely changing the code change in its structure.
+(3) The malware itself pretends to be an archive. This method encrypts the core (malicious) code such that it cannot be detected through an anti-virus.
+(4) This technique completely rewrites the malware such that it is extremely difficult to identify by anti-malware software.
+= 4
+~ Metamorphic malware rewrites its whole code body in each generation, so no fixed signature remains, which makes it very hard for anti-malware tools to identify; polymorphic malware only changes or encrypts parts of itself.
+
+Q 31 | ece | Communication & Signals
+Which one of the following statements is related to analog transmission?
+(1) Digital data are encoded using a modem to produce analog signal.
+(2) Signal is propagated through repeaters; at each repeater, digital data are recovered from inbound signal and used to generate a new analog outbound signal.
+(3) Digital signal represents a stream of 1s and 0s, which may represent digital data or may be an encoding of analog data. Signal is propagated through repeaters; at each repeater, stream of 1s and 0s is recovered from inbound signal and used to generate a new digital outbound signal.
+(4) It is propagated through amplifiers; same treatment whether signal is used to represent analog data or digital data.
+= 4
+~ Analog transmission sends the signal without regard to its content and boosts it with amplifiers (which also amplify noise), treating it the same whether it carries analog or digital data; regeneration of bits at repeaters is a feature of digital transmission, and (1) describes analog signalling of digital data, not the transmission method.
+
+Q 32 | ece | Communication & Signals
+Given the narrow (usable) audio bandwidth of a telephone transmission facility, a nominal SNR of 56 dB (400,000), and a distortion level of <0.2%, what is the theoretical maximum channel capacity (kbps) of traditional telephone lines?
+(1) 56 kbps
+(2) 76 kbps
+(3) 66 kbps
+(4) 46 kbps
+= 1
+~ By Shannon, C = B log2(1 + SNR); with a usable voice bandwidth of about 3 kHz, C ≈ 3000 × log2(400001) ≈ 3000 × 18.6 ≈ 56 kbps, which is why 56 kbps is the practical ceiling of dial-up modems.
+
+Q 33 | ece | Communication & Signals
+Given a channel with an intended capacity of 20 Mbps, the bandwidth of the channel is 3 MHz. What signal-to-noise ratio is required to achieve this capacity?
+(1) 115
+(2) 101
+(3) 108
+(4) 118
+= 2
+~ From C = B log2(1 + SNR): log2(1 + SNR) = 20/3 ≈ 6.67, so 1 + SNR = 2^6.67 ≈ 101.6, giving SNR ≈ 100.6, i.e. about 101 (≈ 20 dB).
+
+Q 34 | ece | Communication & Signals
+Consider compressed video transmission in an ATM network. Suppose standard ATM cells must be transmitted through 5 switches. The data rate is 43 Mbps. What is the transmission time for one cell through one switch?
+(1) 8.86 μs
+(2) 6.86 μs
+(3) 9.86 μs
+(4) 4.86 μs
+= 3
+~ A standard ATM cell is 53 bytes = 424 bits, so the time to transmit one cell at 43 Mbps is 424 / (43 × 10^6) ≈ 9.86 μs per switch.
+
+Q 35 | cs | Computer Networks & Security
+A TCP segment consisting of 1500 bits of data and 160 bits of header is sent to the IP layer, which appends another 160 bits of header. This is then transmitted through two networks, each of which uses a 24-bit packet header. The destination network has a maximum packet size of 800 bits. How many bits, including headers, are delivered to the network layer protocol at the destination?
+(1) 1892 bits
+(2) 2092 bits
+(3) 1082 bits
+(4) 1072 bits
+= 1
+~ TCP data + TCP header + IP header = 1500 + 160 + 160 = 1820 bits; each 800-bit packet carries a 24-bit network header plus up to 776 bits of higher-layer data, so 3 packets are needed and 1820 + 3 × 24 = 1892 bits are delivered (the textbook solution treats the higher-layer bits as split across packets without adding extra IP headers).
+
+Q 36 | ece | Communication & Signals
+What is the optimum wavelength and frequency for a half-wave dipole of length 10 m?
+(1) 25 MHz
+(2) 15 MHz
+(3) 35 MHz
+(4) 5 MHz
+= 2
+~ A half-wave dipole's length is λ/2, so λ = 2 × 10 = 20 m and f = c/λ = (3 × 10^8)/20 = 15 MHz.
+
+Q 37 | ece | Communication & Signals
+Consider an audio signal with spectral components in the range 300 Hz to 3000 Hz. Assume that a sampling rate of 7000 samples per second will be used to generate a PCM signal. Then, how much data rate is required?
+(1) 35 kbps
+(2) 45 kbps
+(3) 25 kbps
+(4) 15 kbps
+= 1
+~ In the standard textbook version of this problem a 30 dB SNR requirement gives n ≈ (30 − 1.76)/6.02 ≈ 4.7, i.e. 5 bits per sample (32 levels), so the data rate is 7000 × 5 = 35 kbps.
+
+Q 38 | ece | Communication & Signals
+A frequency-hopping spread spectrum system using multiple frequency shift keying with M = 4 employs 1000 different frequencies. What is the processing gain?
+(1) 24 dB
+(2) 14 dB
+(3) 64 dB
+(4) 44 dB
+= 1
+~ Each MFSK symbol occupies M = 4 tones, so the 1000 frequencies give 1000/4 = 250 hop channels; processing gain = 10 log10(250) ≈ 24 dB.
+
+Q 39 | cs | Computer Networks & Security
+Two stations communicate via a 1 Mbps satellite link with a propagation delay of 270 ms. The satellite serves merely to retransmit data received from one station to another, with negligible switching delay. Using frames of 1024 bits with 3-bit sequence numbers, what is the maximum possible data throughput; that is, what is the throughput of data bits carried in frames?
+(1) 16.6 kbps
+(2) 11.6 kbps
+(3) 12.6 kbps
+(4) 14.6 kbps
+= 3
+~ With 3-bit sequence numbers the window is 7 frames; one cycle is a frame time (1.024 ms) + round trip (540 ms) + ACK frame time ≈ 542 ms; taking 48 bits of HDLC overhead per frame leaves 976 data bits, so throughput = 7 × 976 / 0.542 ≈ 12.6 kbps.
+
+Q 40 | cs | Computer Networks & Security
+How many check bits are needed if the Hamming error correction code is used to detect single bit errors in a 1024-bit data word?
+(1) 18
+(2) 21
+(3) 11
+(4) 17
+= 3
+~ The Hamming condition 2^r ≥ m + r + 1 with m = 1024 is first satisfied at r = 11 (2048 ≥ 1036), while r = 10 fails (1024 < 1035), so 11 check bits are needed.
+
+Q 41 | cs | Programming, OS & Databases
+Which one of the following statements is not relevant to Artificial Intelligence?
+(1) The study of how to make computers do things at which, at the moment, people are better.
+(2) The study of mental faculties through the use of computational models.
+(3) The activities that we associate with human thinking, activities such as decision-making, problem solving, learning.
+(4) The study of the computations that make it not possible to perceive, reason, and act.
+= 4
+~ Standard definitions describe AI as the study of computations that make it possible to perceive, reason and act; statement (4) negates this, while (1)–(3) are well-known definitions of AI (Rich, Charniak–McDermott, Bellman).
+
+Q 42 | cs | Programming, OS & Databases
+Consider the following statements related to expert system:
+1. Systems are good for closed-system applications with precise inputs and logical outputs. They use expert knowledge in the form of rules and, if required, can interact with the user to establish a particular fact.
+2. Human experts can always express their knowledge in terms of rules or explain the line of their reasoning.
+3. Where acquired knowledge is incomplete, neural networks can refine the knowledge, and where the knowledge is inconsistent with some given data, neural networks can revise the rules.
+Which of the above statements are correct?
+(1) 1 and 2 only
+(2) 2 and 3 only
+(3) 1 and 3 only
+(4) 1, 2 and 3
+= 3
+~ Statements 1 and 3 are correct (rule-based systems suit closed, precise domains, and neural networks can refine or revise rules in hybrid neuro-expert systems), but 2 is false because experts often cannot express their knowledge as rules or explain their reasoning — the knowledge-acquisition bottleneck.
+
+Q 43 | cs | Programming, OS & Databases
+In an expert system, the production model is based on the idea that humans solve problems by applying their knowledge to a given problem represented by problem-specific information. Then, where are the production rules stored?
+(1) Short-term memory
+(2) Long-term memory
+(3) Database
+(4) Inference engine
+= 2
+~ In the production-system model the rules (knowledge) are held in long-term memory, i.e. the knowledge base, while the problem-specific facts are held in short-term (working) memory, i.e. the database.
+
+Q 44 | cs | Programming, OS & Databases
+Consider the following statements related to goal-driven reasoning:
+1. The reasoning starts from the known data and proceeds forward with that data. Each time, only the topmost rule is executed. When fired, the rule adds a new fact in the database. Any rule can be executed only once. The match-fire cycle stops when no further rules can be fired.
+2. Forward chaining is a technique for gathering information and then inferring from it whatever can be inferred.
+3. An expert system has the goal (a hypothetical solution) and the inference engine attempts to find the evidence to prove it.
+4. First, the knowledge base is searched to find rules that might have the desired solution. Such rules must have the goal in their THEN (action) parts. If such a rule is found and its IF (condition) part matches data in the database, then the rule is fired and the goal is proved.
+Which of the above statements are correct?
+(1) 1 and 2 only
+(2) 1 and 3 only
+(3) 2 and 4 only
+(4) 3 and 4 only
+= 4
+~ Goal-driven reasoning is backward chaining: it starts from a hypothesised goal and searches for rules whose THEN part contains the goal, as in statements 3 and 4; statements 1 and 2 describe data-driven forward chaining.
+
+Q 45 | cs | Data Structures & Algorithms
+Consider the 8-queens problem to place eight queens on a chessboard such that no queen attacks any other. A queen attacks any piece in the same row, column or diagonal. How many ways can we place the 8-queens on the state space?
+(1) 2057
+(2) 2069
+(3) 2074
+(4) 2041
+= 1
+~ In the improved incremental formulation (place queens column by column, only in squares not attacked by earlier queens) the state space shrinks from about 1.8 × 10^14 to just 2,057 states, as given in Russell and Norvig.
+
+Q 46 | cs | Data Structures & Algorithms
+Match the following lists:
+List-I (Strategies) — List-II (Space Complexity)
+P. Breadth-first search — 1. O(bd)
+Q. Depth-limited search — 2. O(b^(d/2))
+R. Bidirectional search — 3. O(b^d)
+S. Iterative deepening depth-first search — 4. O(bl)
+Select the correct answer using the code given below:
+(1) P-3, Q-4, R-2, S-1
+(2) P-4, Q-3, R-2, S-1
+(3) P-3, Q-4, R-1, S-2
+(4) P-1, Q-4, R-2, S-3
+= 1
+~ BFS keeps the whole frontier, O(b^d); depth-limited search with limit l needs O(bl); bidirectional search meets in the middle, O(b^(d/2)); iterative deepening needs only linear space, O(bd).
+
+Q 47 | cs | Programming, OS & Databases
+Which one of the following statements is not relevant to the fuzzy logic?
+(1) Fuzzy logic is determined as a set of mathematical principles for knowledge representation based on degrees of membership rather than on crisp membership of classical binary logic.
+(2) It deals with degrees of membership and degrees of truth. Fuzzy logic uses the continuum of logical values between 0 (completely false) and 1 (completely true).
+(3) Certainty can manage incrementally acquired evidence, the conjunction and disjunction of hypotheses, as well as evidences with different degrees of belief.
+(4) Fuzzy logic is the theory of fuzzy sets, sets that calibrate vagueness. It is based on the idea that all things admit of degrees.
+= 3
+~ Managing incrementally acquired evidence, conjunctions/disjunctions of hypotheses and differing degrees of belief describes certainty-factor theory (as in MYCIN), not fuzzy logic; the other three statements are standard descriptions of fuzzy logic.
+
+Q 48 | cs | Programming, OS & Databases
+What is the meaning of Mamdani method in fuzzy inference technique?
+(1) A set of mathematical principles for knowledge representation based on degrees of membership rather than on the crisp membership of classical binary logic.
+(2) Fuzzy logic attempts to model humans' sense of words, decision-making and common sense, it is leading to more human intelligent machines.
+(3) Fuzzy inference is a process of mapping from a given input to an output by using the theory of fuzzy sets.
+(4) It is widely accepted in fuzzy expert systems for its ability to capture expert knowledge in fuzzy rules.
+= 4
+~ The Mamdani method (fuzzification, rule evaluation, aggregation, defuzzification) is the most widely used fuzzy inference technique because its intuitive IF–THEN rules capture expert knowledge well; (1) and (2) describe fuzzy logic and (3) describes fuzzy inference in general.
+
+Q 49 | cs | Programming, OS & Databases
+Which of the following statements are correct related to inheritance in frame-based expert systems?
+1. Inheritance can be defined as the process by which all characteristics of a class-frame are assumed by the instance-frame. A common use of inheritance is to impose default features on all instance frames.
+2. We can create just one class-frame that contains generic characteristics of some object or concept, and then obtain several instance-frames without encoding the class-level characteristics.
+3. Providing extended knowledge about an attribute of a frame and used to establish the attribute value, control end-user queries, and tell the inference engine how to process the attribute.
+Select the correct answer using the code given below:
+(1) 1, 2 and 3
+(2) 2 and 3 only
+(3) 1 and 3 only
+(4) 1 and 2 only
+= 4
+~ Statements 1 and 2 describe inheritance (instance frames take on class-frame characteristics and defaults without re-encoding them), whereas statement 3 describes facets, which give extended knowledge about an attribute.
+
+Q 50 | cs | Programming, OS & Databases
+Consider the following statements relevant to the key feature of hidden layer in artificial neural network. Which of the following statements is correct?
+(1) Neurons in the hidden layer detect the features; the weights of the neurons represent the features hidden in the input patterns. These features are then used by the output layer in determining the output pattern.
+(2) The output layer accepts input signals from the outside world and redistributes these signals to all feature neurons in the hidden layer.
+(3) The input layer rarely includes computing neurons, and thus does not process input feature patterns.
+(4) The input layer accepts output signals, or in other words a stimulus pattern, from the hidden layer feature and establishes the output pattern of the entire network.
+= 1
+~ Hidden-layer neurons act as feature detectors whose weights encode features hidden in the input patterns, and the output layer uses these features to form the output; (2) and (4) swap the roles of the input and output layers, and (3) is about the input layer, not the hidden layer.
+
+Q 51 | cs | Computer Networks & Security
+Which of the following is/are relevant to the M2M protocol in network layer?
+(1) 6LoWPAN
+(2) RFID
+(3) IPv4, IPv6
+(4) MQTT and CoAP
+= 4
+~ The official key gives MQTT and CoAP, the lightweight publish/subscribe and RESTful protocols most associated with machine-to-machine (M2M) messaging over IP networks; 6LoWPAN is an adaptation layer, RFID is an identification technology, and IPv4/IPv6 are generic internet protocols.
+
+Q 52 | cs | Computer Networks & Security
+Which of the following protocols is/are developed to meet the requirements of constrained devices with tiny hardware and limited resources?
+(1) IP and SNMP
+(2) CoAP
+(3) Vendor-specific protocols
+(4) ZeroMQ
+= 2
+~ The Constrained Application Protocol (CoAP, RFC 7252) was designed by the IETF CoRE group as a lightweight, UDP-based RESTful protocol for constrained nodes with little memory, power and bandwidth.
+
+Q 53 | cs | Computer Networks & Security
+Which of the following protocols support AWS IoT cloud platform designed to tolerate intermittent connections, minimize the code footprint on devices, and reduce network bandwidth requirements?
+(1) WebSockets and MQTT
+(2) IP and SNMP
+(3) CoAP and ZeroMQ
+(4) Constrained RESTful Environments (CoRE)
+= 1
+~ AWS IoT Core's device gateway supports MQTT (also over WebSockets), a lightweight publish/subscribe protocol designed to tolerate intermittent connections, keep device code small and save network bandwidth.
+
+Q 54 | ece | Communication & Signals
+Which one of the following technologies used in Ultra Wideband transmitters works by sending billions of pulses simultaneously across a wide range of frequencies that are several GHz in bandwidth?
+(1) Multiband Orthogonal Frequency Division Multiplexing
+(2) Multiband Time Division Multiplexing
+(3) Multiband Wavelength Division Multiplexing
+(4) Multiband Code Division Multiplexing
+= 1
+~ The WiMedia UWB approach, MB-OFDM, splits the several-GHz UWB spectrum into sub-bands of about 528 MHz, each carrying many orthogonal subcarriers, so energy is spread at the same time across a very wide frequency range.
+
+Q 55 | cs | Computer Networks & Security
+Which one of the following is relevant to key features of LPWAN that make it suitable for IoT ecosystem?
+(1) Flexibility to configure spectrum using software-configurable emissions
+(2) Capability to adapt easily to different worldwide regulatory bodies
+(3) Dynamic deployment and scaling of network functions of the network cloud using SDN and NFV
+(4) Ability to support nodes that are greater than or equal to 10 km distance from the gateway. Less than 5000 bits of data are sent per second
+= 4
+~ The defining features of LPWAN are long range (nodes 10 km or more from the gateway) and low data rates (a few kbps) at very low power, which suit battery-powered IoT sensors; the other options describe software-defined radio or SDN/NFV traits.
+
+Q 56 | ece | Communication & Signals
+Which one of the following technologies is used in order to provide bidirectional communications capability in Weightless-P LPWAN standard?
+(1) Ultra wideband transmitter
+(2) Ultra narrowband transmitter
+(3) Phase-shift keying
+(4) Binary phase-shift keying
+= 2
+~ Weightless-P provides full two-way (uplink and downlink) communication using narrowband (12.5 kHz) channels, i.e. an ultra-narrowband transmission approach, unlike uplink-only Weightless-N.
+
+Q 57 | cs | Computer Networks & Security
+Consider the following statements related to LoRaWAN:
+1. This standard lacks many features like support for roaming, packetization, firmware upgrades over air, and so on.
+2. The network server software should be run in the cloud that mandates subscription from a network server vendor.
+3. They have 15 open standards that provide various types of options for end users.
+4. It is not an open ecosystem.
+Which of the above statements are correct?
+(1) 1 and 3 only
+(2) 2 and 4 only
+(3) 3 and 4 only
+(4) 1 and 2 only
+= 4
+~ The listed limitations of LoRaWAN are that it lacked features such as roaming, packetization and firmware-over-the-air updates, and that its network server runs in the cloud and needs a subscription from a network-server vendor; it is an open standard with an open ecosystem, so 3 and 4 are wrong.
+
+Q 58 | cs | Computer Networks & Security
+Which one of the following protocols is used in devices in the network that are connected to each other in such a way that no cycles are present in the connection in routing protocol?
+(1) 6LoWPAN
+(2) IEEE 802.15.4
+(3) ZigBee
+(4) RPL
+= 4
+~ RPL (IPv6 Routing Protocol for Low-Power and Lossy Networks) organises nodes into a Destination-Oriented Directed Acyclic Graph (DODAG), a topology without cycles rooted at the border router.
+
+Q 59 | cs | Computer Networks & Security
+Consider the following statements relevant to star topology in IoT:
+1. The full function devices that are designated to work as a personal area network coordinator should be located at the center of the network. This network has the responsibility of managing and controlling all other nodes that are a part of the network.
+2. This contains a PAN coordinator and other nodes communicate with each other in the same network or through intermediate nodes to other networks.
+3. This is a special kind of the peer-to-peer topology. It consists of a PAN coordinator, a cluster head, and normal nodes.
+Which of the above statements is/are correct?
+(1) 1 only
+(2) 2 only
+(3) 3 only
+(4) 2 and 3 only
+= 1
+~ In a star topology a full-function device acting as PAN coordinator sits at the centre and manages and controls all other nodes; statement 2 describes peer-to-peer (mesh) topology and statement 3 describes cluster-tree topology.
+
+Q 60 | cs | Computer Networks & Security
+Which one of the following low-power wireless communication protocols is used in mesh networking topology?
+(1) Weightless
+(2) LoRaWAN
+(3) ZigBee
+(4) Z-Wave
+= 4
+~ Z-Wave is a low-power home-automation protocol built on a mesh network in which each mains-powered node can relay messages to extend range; Weightless and LoRaWAN use star (or star-of-stars) topologies.
+
+Q 61 | ece | Communication & Signals
+Frequency range of the electroencephalogram signal is :
+(1) 0 Hz to 20 Hz
+(2) 0 Hz to 40 Hz
+(3) 0 Hz to 100 Hz
+(4) 0 Hz to 200 Hz
+= 3
+~ EEG activity (delta, theta, alpha, beta and gamma rhythms) lies roughly between near-DC and about 100 Hz, so the EEG signal band is usually taken as 0–100 Hz.
+
+Q 62 | ece | Communication & Signals
+What is the minimum sampling frequency required for the analog signal x(t) = 6 cos(50πt) + 3 sin(100πt) – 4 cos(150πt) ?
+(1) 50 Hz
+(2) 100 Hz
+(3) 300 Hz
+(4) 150 Hz
+= 4
+~ The components are at 25 Hz, 50 Hz and 75 Hz, so the highest frequency is 75 Hz; by the Nyquist criterion the minimum sampling rate is 2 × 75 = 150 Hz.
+
+Q 63 | ece | Communication & Signals
+Odd part of the signal x(n) = 3e^(j(π/5)n) is :
+(1) xo(n) = 3 cos((π/5)n)
+(2) xo(n) = j3 cos((π/5)n)
+(3) xo(n) = 3 sin((π/5)n)
+(4) xo(n) = j3 sin((π/5)n)
+= 4
+~ xo(n) = [x(n) − x(−n)]/2 = 3[e^(jπn/5) − e^(−jπn/5)]/2 = j3 sin(πn/5); the cosine term forms the even part.
+
+Q 64 | ece | Communication & Signals
+Circular convolution of x(n) = {2, 1, 2, –1} and h(n) = {1, 2, 3, 4} is :
+(1) {10, 10, 6, 14}
+(2) {10, 14, 6, 10}
+(3) {10, 14, 16, 10}
+(4) {10, 14, 10, 16}
+= 1
+~ With 4-point circular convolution y(n) = Σ x(k)h((n−k) mod 4): y(0) = 2+4+6−2 = 10, y(1) = 4+1+8−3 = 10, y(2) = 6+2+2−4 = 6, y(3) = 8+3+4−1 = 14, giving {10, 10, 6, 14}.
+
+Q 65 | ece | Communication & Signals
+The value x(∞) of X(z) = (1 – 3z^-1) / (1 – 3.6z^-1 + 1.8z^-2) is :
+(1) –1/2
+(2) 0
+(3) 1/2
+(4) 1
+= 2
+~ The denominator factors as (1 − 3z^-1)(1 − 0.6z^-1), so the pole at z = 3 cancels the zero and X(z) = 1/(1 − 0.6z^-1), i.e. x(n) = (0.6)^n u(n); by the final value theorem (or directly) x(∞) = 0.
+
+Q 66 | ece | Communication & Signals
+Inverse Z-transform of X(z) = (3 + 2z^-1 + z^-2) / (1 – 3z^-1 + 2z^-2) is :
+(1) {3, 11, 28, 62, 130, ......}
+(2) {2, 12, 32, 64, 120, ......}
+(3) {3, 11, 22, 28, 78, ......}
+(4) {2, 12, 36, 68, 120, ......}
+= 1
+~ By long division (recursion x(n) = 3x(n−1) − 2x(n−2) + numerator term): x(0) = 3, x(1) = 2 + 9 = 11, x(2) = 1 + 33 − 6 = 28, x(3) = 84 − 22 = 62, x(4) = 186 − 56 = 130.
+
+Q 67 | ece | Communication & Signals
+Inverse fourier transform of H(e^jω) = 1 / (1 – ae^-jω) is :
+(1) a^n u(n)
+(2) a^n u(–n)
+(3) a^n u(n – 1)
+(4) a^(n–1) u(n – 1)
+= 1
+~ The DTFT of a^n u(n) (|a| < 1) is Σ a^n e^(−jωn) = 1/(1 − ae^(−jω)), so the inverse transform is the causal sequence a^n u(n).
+
+Q 68 | ece | Communication & Signals
+Number of complex additions and complex multiplications for 32-point DFT using radix-2 FFT algorithms are respectively :
+(1) 56 and 64
+(2) 64 and 32
+(3) 160 and 80
+(4) 384 and 192
+= 3
+~ A radix-2 FFT needs N log2N complex additions and (N/2) log2N complex multiplications; for N = 32, log2N = 5, giving 160 additions and 80 multiplications.
+
+Q 69 | ece | Communication & Signals
+Consider the following statements regarding the FIR filters :
+1. FIR filters with exactly linear phase can be easily designed.
+2. Efficient realizations of FIR filter exists as both recursive and non-recursive structures.
+3. Roundoff noise, which is inherent in realizations with finite precision arithmetic can easily be made small for non-recursive realization of FIR filters.
+Which of the above statements are correct ?
+(1) 1 and 2 only
+(2) 1 and 3 only
+(3) 1, 2 and 3
+(4) 2 and 3 only
+= 3
+~ Symmetric impulse responses give exactly linear phase; FIR filters can be realized non-recursively (direct/cascade) and also recursively (e.g. frequency-sampling structure); and with no feedback, roundoff noise does not recirculate, so it is easily kept small — all three are standard advantages of FIR filters.
+
+Q 70 | ece | Communication & Signals
+Approximate width of main lobe and magnitude of first side lobe for Bartlett window are respectively :
+(1) 4π/N and –13 dB
+(2) 8π/N and –25 dB
+(3) 8π/N and –31 dB
+(4) 12π/N and –41 dB
+= 2
+~ The Bartlett (triangular) window is the convolution of two half-length rectangular windows, so its main lobe is twice as wide (about 8π/N) and its peak side lobe is about −25 dB, versus 4π/N and −13 dB for the rectangular window.
+
+Q 71 | ece | Communication & Signals
+Consider the following statements regarding satellites :
+1. Highly Elliptical Orbiting (HEO) satellite is a specialized orbit in which a satellite continuously swings very close to the Earth, loops out into space, and then repeats its swing by the Earth.
+2. Middle Earth Orbiting (MEO) satellite is a compromise between the lower orbits and the geosynchronous orbits.
+3. Low Earth Orbiting (LEO) satellite orbits the Earth in grids that stretch approximately 160 to 1,600 km above the Earth's surface.
+Which of the above statements are correct ?
+(1) 1 and 2 only
+(2) 1 and 3 only
+(3) 2 and 3 only
+(4) 1, 2 and 3
+= 4
+~ All three descriptions are standard: HEO orbits swing close at perigee and loop far out at apogee, MEO sits between LEO and GEO as a compromise, and LEO satellites orbit roughly 160–1,600 km above the Earth.
+
+Q 72 | ece | Communication & Signals
+Consider the following statements regarding satellite communication :
+1. Commercial GEOs provide fixed satellite service in the C and Ku bands of the radio spectrum.
+2. The International Telecommunication Union has allocated satellite bands in various parts of the radio spectrum from 275 GHz to 375 GHz.
+3. The band of frequencies suitable for an earth-space-earth radio link is between 50 GHz and 200 GHz.
+Which of the above statements are not correct ?
+(1) 1 and 2 only
+(2) 1 and 3 only
+(3) 2 and 3 only
+(4) 1, 2 and 3
+= 3
+~ Statement 1 is true (C and Ku bands carry commercial FSS); ITU satellite allocations lie well below 275 GHz (roughly VHF up to the EHF bands), and the best "radio window" for earth-space-earth links is about 1–10 GHz, so statements 2 and 3 are incorrect.
+
+Q 73 | ece | Communication & Signals
+Appropriate choice of antenna for the antenna aperture diameter-operating frequency (D × f) product 0.15 – 3.0 is :
+(Assume f is in GHz and D is in meters)
+(1) Omnidirectional
+(2) Horn
+(3) Cassegrain or Gregorian reflector
+(4) Array (phased or planar)
+= 2
+~ A small D·f product (about 0.15–3 m·GHz) means an aperture only a few wavelengths across, which suits a horn antenna; much larger D·f products call for reflector (Cassegrain/Gregorian) or array antennas, and very small ones for omnidirectional types.
+
+Q 74 | ece | Communication & Signals
+Consider the following statements regarding antennas :
+1. The ability of an antenna to work both ways is termed as the principle of reciprocity.
+2. A lens antenna has feed blockage and compactness; however it is heavier at high-frequency applications and has lens surface mismatch.
+3. A phased-array antenna is a class of array antennas that provides beam agility by effecting a progressive change of phase between successive radiators.
+Which of the above statements are correct ?
+(1) 1 and 2 only
+(2) 1 and 3 only
+(3) 2 and 3 only
+(4) 1, 2 and 3
+= 2
+~ Reciprocity means the same antenna behaves identically for transmit and receive, and a phased array steers its beam by progressive phase shifts, so 1 and 3 are true; a lens antenna's advantage is that it has no feed blockage (the feed is behind the lens), so statement 2 is wrong.
+
+Q 75 | ece | Communication & Signals
+The range of diameter of earth station's antenna for a small earth station is :
+(1) 0.1 m – 0.3 m
+(2) 0.3 m – 0.9 m
+(3) 1 m – 10 m
+(4) 10 m – 60 m
+= 3
+~ Small earth stations (e.g. VSAT/small business terminals) use dishes of roughly 1–10 m, whereas large gateway stations use antennas of several tens of metres.
+
+Q 76 | ece | Communication & Signals
+Consider the following statements regarding radar systems :
+1. Radar systems that operate on line-of-sight principles are called skywave radars.
+2. Over-the-Horizon Radar (OTHR) is an example of skywave radar.
+3. OTHR utilizes high frequencies unlike the conventional microwave radar, which operates between 0.2 GHz and 40 GHz.
+Which of the above statements is/are correct ?
+(1) 1 only
+(2) 1 and 2 only
+(3) 2 and 3 only
+(4) 1, 2 and 3
+= 3
+~ Skywave radars work beyond line of sight by bouncing HF signals off the ionosphere; OTHR is the classic example and uses the HF band (about 3–30 MHz) unlike microwave radars at 0.2–40 GHz, so 2 and 3 are correct and 1 is wrong.
+
+Q 77 | ece | Communication & Signals
+Consider the following statements regarding antenna radiation :
+1. The field in front of antenna may be divided into three regions : reactive near-field region, Fraunhofer region and Fresnel region.
+2. A sector where the angular distribution of the radiated energy is dependent on the distance from the antenna where the radial field component is significant is called Fraunhofer region.
+3. Beyond the Fraunhofer region is the Fresnel region whose outer field is at infinity.
+Which of the above statements is/are not correct ?
+(1) 1 only
+(2) 2 only
+(3) 2 and 3 only
+(4) 1 and 3 only
+= 3
+~ The three regions (reactive near field, Fresnel/radiating near field, Fraunhofer/far field) are correct; the region where the angular pattern depends on distance is the Fresnel region, not Fraunhofer, and the Fraunhofer (far-field) region lies beyond the Fresnel region extending to infinity, so 2 and 3 are wrong.
+
+Q 78 | ece | Communication & Signals
+Consider the following statements for HF propagation :
+F2 layer is most important for HF propagation because
+1. it is present all day long.
+2. it allows the shortest hop length to be achieved.
+3. the low frequencies in the HF band may be reflected.
+Which of the above statements is/are not correct ?
+(1) 2 only
+(2) 3 only
+(3) 2 and 3 only
+(4) 1 and 3 only
+= 3
+~ The F2 layer persists day and night; being the highest layer it gives the longest (not shortest) hop, and it reflects the highest HF frequencies, not just the low ones, so statements 2 and 3 are incorrect.
+
+Q 79 | ece | Communication & Signals
+Consider eight independently occupied 1 kHz channels. If there is a 95 percent chance of finding a clear channel, then the probability of finding 8 kHz adjacent channels for a signal sweep is :
+(1) 22.45%
+(2) 33.68%
+(3) 66.34%
+(4) 77.82%
+= 3
+~ All eight independent 1 kHz channels must be clear at once, so the probability is 0.95^8 ≈ 0.6634, i.e. about 66.34%.
+
+Q 80 | ece | Communication & Signals
+Consider the following statements regarding stub matching :
+1. Open-circuited sections are preferable to short-circuited ones for matching the transmission line because a good open-circuit is easier to obtain than a good short-circuit.
+2. Single-stub matching is sometimes impractical because the stub cannot be placed physically in the ideal location.
+3. Double-stub devices consist of two short-circuited stubs connected in parallel with a fixed length between them.
+Which of the above statements is/are correct ?
+(1) 1 only
+(2) 2 only
+(3) 2 and 3 only
+(4) 1 and 3 only
+= 3
+~ Short-circuited stubs are preferred because a good short is easier to realise than a good open (which radiates/has fringing), so 1 is wrong; single-stub matching needs the stub at a specific point that may be physically inaccessible, and a double-stub tuner uses two shorted stubs in parallel at a fixed spacing, so 2 and 3 are correct.
+
+Q 81 | ece | Communication & Signals
+Consider the following statements regarding channel coding :
+1. Channel coding technique introduces some redundancy.
+2. The channel encoder maps the incoming digital signal into a channel input.
+3. The output of the channel encoder is a series of code words which includes message and some parity bits.
+Which of the above statements is/are correct ?
+(1) 1 only
+(2) 1 and 3 only
+(3) 2 and 3 only
+(4) 1, 2 and 3
+= 4
+~ Channel coding adds controlled redundancy for error control; the encoder maps the incoming digital sequence into channel input symbols, producing code words made of message bits plus parity bits, so all three statements hold.
+
+Q 82 | ece | Communication & Signals
+The Signal-to-Quantization Noise ratio with a sinusoidal input signal to the PCM system is expressed as (in dB):
+(here N – number of bits per word)
+(1) 1.2 + 6N
+(2) 1.4 + 8N
+(3) 1.8 + 6N
+(4) 1.4 + 6N
+= 3
+~ For a full-scale sinusoid, SQNR = 1.5 × 2^(2N), i.e. 10 log10(1.5) + 20N log10 2 ≈ 1.76 + 6.02N ≈ 1.8 + 6N dB.
+
+Q 83 | ece | Communication & Signals
+In a binary PCM system, the output Signal-to-Quantization Noise ratio is to be held to a minimum of 40 dB. How many numbers of binary digits per word are required ?
+(1) 3
+(2) 4
+(3) 7
+(4) 9
+= 3
+~ Using SQNR ≈ 1.8 + 6N dB ≥ 40 dB gives N ≥ 6.37, so the smallest whole number of bits is N = 7.
+
+Q 84 | ece | Communication & Signals
+Consider the following statements regarding delta modulation :
+1. Delta modulation transmits only two bits per sample instead of N bits transmitted in PCM.
+2. In delta modulation, the bandwidth requirement is more.
+3. The original signal and its staircase representation are compared to produce a difference signal.
+Which of the above statements is/are not correct ?
+(1) 1 only
+(2) 1 and 2 only
+(3) 2 only
+(4) 2 and 3 only
+= 2
+~ Delta modulation sends only one bit per sample and needs less bandwidth than PCM, so statements 1 and 2 are wrong; statement 3 correctly describes how the input is compared with its staircase approximation to form the error signal.
+
+Q 85 | ece | Communication & Signals
+Consider the following statements regarding digital pulse modulation schemes :
+1. In DPCM steps size depends on the number of Q levels.
+2. Signaling rate and bandwidth of DPCM is lower than PCM.
+3. Number of bits per sample in DPCM is more than 1 but less than that for PCM.
+Which of the above statements are correct ?
+(1) 1 and 2 only
+(2) 1 and 3 only
+(3) 2 and 3 only
+(4) 1, 2 and 3
+= 3
+~ Because DPCM quantizes only the prediction error, it needs fewer bits per sample than PCM (but more than DM's one bit), lowering signalling rate and bandwidth; step size depending on the number of quantization levels is the PCM characteristic in the standard comparison, while DPCM uses a fixed step, so statement 1 is wrong.
+
+Q 86 | ece | Communication & Signals
+Consider the following statements regarding atmospheric noise :
+1. Atmospheric noise is caused by lightning and other such electrical disturbances in the atmosphere.
+2. Atmospheric noise is less severe at frequencies above 30 MHz.
+3. Atmospheric noise increases in level at night at both broadcast and shortwave frequencies.
+Which of the above statements are correct ?
+(1) 1 and 2 only
+(2) 1 and 3 only
+(3) 1, 2 and 3
+(4) 2 and 3 only
+= 3
+~ Atmospheric (static) noise comes from lightning discharges; its level falls off roughly inversely with frequency and is minor above about 30 MHz, and it rises at night because ionospheric propagation carries distant static further at broadcast and shortwave frequencies, so all three are correct.
+
+Q 87 | ece | Communication & Signals
+The R.M.S. value of an aerial current is 10 A and 12 A, before and after modulation respectively. What is the percentage modulation employed ?
+(1) 46.9%
+(2) 66.7%
+(3) 82.6%
+(4) 93.8%
+= 4
+~ It/Ic = √(1 + m²/2), so (12/10)² = 1.44 = 1 + m²/2, giving m² = 0.88 and m ≈ 0.938, i.e. about 93.8% modulation.
+
+Q 88 | ece | Communication & Signals
+What is the percentage power saved when the carrier and one of the sidebands is removed in an AM wave, when modulation index (m) is 0.5 ?
+(1) 33.33%
+(2) 66.66%
+(3) 83.66%
+(4) 94.40%
+= 4
+~ Pt = Pc(1 + m²/2) = 1.125Pc and each sideband carries Pc·m²/4 = 0.0625Pc; removing the carrier and one sideband saves 1.0625Pc/1.125Pc ≈ 94.4% of the power.
+
+Q 89 | ece | Communication & Signals
+Consider the following statements regarding the filter method of SSB-AM system signal generation :
+1. It has sufficient sideband suppression of about 90 dB.
+2. The sideband filter used also helps in suppression of the carrier to some extent.
+3. The passband is sufficiently flat and wide except at lower frequencies when crystal filters are used.
+Which of the above statements are correct ?
+(1) 1 and 2 only
+(2) 1 and 3 only
+(3) 1, 2 and 3
+(4) 2 and 3 only
+= 4
+~ In the filter method the sideband filter also attenuates any residual carrier, and crystal filters give a flat, adequately wide passband except at low frequencies, so 2 and 3 hold; the typical unwanted-sideband suppression is about 50 dB, not 90 dB, so statement 1 is wrong.
+
+Q 90 | ece | Communication & Signals
+Consider the following statements regarding the standard AM generation and SSB AM system :
+1. The suppressed carrier AM system needs low power and less expensive transmitters.
+2. At unity modulation index, the transmission efficiency of SSB AM systems may be achieved up to 100%.
+3. The SSB AM systems are inferior than standard AM systems, when noise is considered.
+Which of the above statements are correct ?
+(1) 1 and 2 only
+(2) 1 and 3 only
+(3) 1, 2 and 3
+(4) 2 and 3 only
+= 1
+~ Suppressing the carrier saves power and makes transmitters cheaper, and with no carrier all transmitted power is in the useful sideband (100% efficiency); SSB occupies half the bandwidth and so picks up less noise, making it superior, not inferior, to standard AM, so statement 3 is wrong.
+
+Q 91 | apt | Reasoning
+Six lectures P, Q, R, S, T and U are to be organized in a span of seven days from Sunday to Saturday, only one lecture on each day in accordance with the following:
+1. P should not be organized on Thursday.
+2. R should be organized immediately after U.
+3. There should be a gap of two days between T and S.
+4. One day, there will be no lecture (Friday is not that day), just before that day S will be organized.
+5. Q should be organized on Tuesday and should not be followed by S.
+Which of the following is the last lecture in the series?
+(1) P
+(2) Q
+(3) R
+(4) Cannot be determined
+= 1
+~ Q is on Tuesday and S cannot be on Wednesday; the blank day comes right after S and cannot be Tuesday (Q's day) or Friday, and with S on Friday T would clash with Q, which leaves only S on Sunday, Monday blank and T on Wednesday (two days' gap). U–R then take Thursday–Friday (P cannot be on Thursday), so P falls on Saturday and is the last lecture.
+
+Q 92 | apt | Arithmetic
+A pendulum strikes 5 times in 3 seconds and another pendulum strikes 7 times in 4 seconds. If both pendulums start striking at the same time, how many clear strikes can be listed in one minute?
+(1) 195
+(2) 199
+(3) 200
+(4) 205
+= 2
+~ Taking the rates as 5 strikes per 3 s and 7 strikes per 4 s, in 60 s the pendulums give 100 and 105 strikes, at intervals of 3/5 s and 4/7 s. The strikes coincide every LCM(3/5, 4/7) = 12 s, i.e. at 0, 12, 24, 36, 48 and 60 s (6 times), and each coincidence is heard as one strike, so the key counts 100 + 105 − 6 = 199 clear strikes.
+
+Q 93 | apt | Arithmetic
+The owner of a local jewellery store hired 3 watchmen to guard his diamonds, but a thief still got in and stole some diamonds. On the way out the thief met each watchman, one at a time. To each, he gave 1/2 of the diamonds he had then, and 2 more besides. He escaped with one diamond. How many did he steal originally?
+(1) 25
+(2) 36
+(3) 40
+(4) 27
+= 2
+~ Work backwards: if he had x before a watchman, he kept x/2 − 2, so x = 2(left + 2). From 1 diamond: 2(1+2) = 6, then 2(6+2) = 16, then 2(16+2) = 36 diamonds originally.
+
+Q 94 | apt | Reasoning
+All the roads of a city are either perpendicular or parallel to one another. The roads are all straight. Roads A, B, C, D and E are parallel to one another. Roads G, H, I, J, K, L and M are parallel to one another.
+1. Road A is 1 km east of road B.
+2. Road B is 1/2 km west of road C.
+3. Road D is 1 km west of road E.
+4. Road G is 1/2 km south of road H.
+5. Road I is 1 km north of road J.
+6. Road K is 1/2 km north of road L.
+7. Road K is 1 km south of road M.
+If road E is between B and C, then the distance between A and D is:
+(1) 1/2 km
+(2) 1 km
+(3) 1.25 km
+(4) 1.5 km – 2 km
+= 4
+~ Put B at 0 km (east positive): A = 1, C = 0.5, and E lies strictly between 0 and 0.5. D is 1 km west of E, so D lies between −1 and −0.5, and the distance A–D = 1 − D lies between 1.5 km and 2 km.
+
+Q 95 | apt | Reasoning
+Neelam, who is Deepak's daughter, says to Deepika, 'Your mother Rekha is the younger sister of my father, who is the third child of Ramlal.' How is Ramlal related to Deepika?
+(1) Uncle
+(2) Father
+(3) Grandfather
+(4) Father-in-law
+= 3
+~ Neelam's father Deepak is Ramlal's child, and Rekha is Deepak's sister, so Rekha is also Ramlal's daughter. Ramlal is therefore the father of Deepika's mother, i.e. Deepika's (maternal) grandfather.
+
+Q 96 | apt | Reasoning
+In the question below are given four statements followed by three conclusions numbered 1, 2 and 3. You have to take the given statements to be true, even if they seem to be at variance from commonly known facts. Read all the conclusions and then decide which of the given conclusions logically follow(s) from the given statements disregarding commonly known facts.
+Statements:
+Some bags are suits.
+All suits are trousers.
+Some trousers are shirts.
+All shirts are coats.
+Conclusions:
+1. Some trousers are coats.
+2. Some bags are trousers.
+3. Some suits are coats.
+(1) Only 1 and 2 follow
+(2) Only 2 follows
+(3) Only 2 and 3 follow
+(4) All follow
+= 1
+~ "Some trousers are shirts" with "All shirts are coats" gives "Some trousers are coats", and "Some bags are suits" with "All suits are trousers" gives "Some bags are trousers". Nothing links suits to shirts or coats, so conclusion 3 does not follow; only 1 and 2 follow.
+
+Q 97 | apt | Reasoning
+In the question below is given a statement followed by two assumptions numbered 1 and 2. An assumption is something supposed or taken for granted. You have to find out from the following assumptions which one is implicit in the statement.
+Statement:
+A sentence in the letter to the candidates called for written exams – 'You have to bear your expenses on travel, etc.'
+Assumptions:
+1. If not clarified, all the candidates may claim reimbursement of expenses.
+2. Many organizations reimburse expenses on travel to candidates called for written examination.
+(1) Only assumption 1 is implicit.
+(2) Only assumption 2 is implicit.
+(3) Neither assumption 1 nor assumption 2 is implicit.
+(4) Both assumption 1 and assumption 2 are implicit.
+= 4
+~ The sentence is added only because the writer expects that, without it, candidates would claim travel expenses (assumption 1), and that expectation exists because reimbursing such expenses is a common practice among organizations (assumption 2). Both are implicit.
+
+Q 98 | apt | Reasoning
+In the following below, a question is given followed by two statements numbered 1 and 2. You have to decide whether the data provided in the statements are sufficient to answer the question. Read both the statements and give answer:
+Question:
+Among M, N, T, R and D each having a different age, who is the youngest?
+Statements:
+1. N is younger than only D among them.
+2. T is older than R and younger than M.
+(1) The data in statement 1 alone is sufficient to answer the question, while the data in statement 2 alone is not sufficient to answer the question.
+(2) The data in statement 2 alone is sufficient to answer the question, while the data in statement 1 alone is not sufficient to answer the question.
+(3) The data in both the statements 1 and 2 together are necessary to answer the question.
+(4) The data in both the statements 1 and 2 together are not sufficient to answer the question.
+= 3
+~ Statement 1 only fixes D as oldest and N second, leaving M, T, R unordered; statement 2 gives M > T > R but says nothing about D and N. Together they give D > N > M > T > R, so R is the youngest and both statements are needed.
+
+Q 99 | apt | Reasoning
+Read the following information carefully and answer the question below:
+1. P, Q, R, S, T and U are the six members of a group. In this group, there are two married couples.
+2. There are two teachers, one doctor, one lawyer and two engineers. Both the teachers are of same sex.
+3. P and R are in the same profession.
+4. The doctor is married to a teacher. One engineer is married to a female lawyer.
+5. P is an engineer. T is a male teacher. Both are unmarried.
+6. U is the husband of Q.
+Who is married to the doctor?
+(1) Q
+(2) U
+(3) S
+(4) Cannot be determined
+= 2
+~ P and R are the engineers; P is unmarried, so R is married to the female lawyer, who must be S because Q and U are married to each other. Q and U are then the doctor–teacher couple; the second teacher must be male like T, so U (the husband) is the teacher and Q is the doctor, making U the doctor's spouse.
+
+Q 100 | apt | Reasoning
+Seven friends Kamala, Manish, Rohit, Amit, Gaurav, Pritam and Priya are sitting in a circle. Kamala, Manish, Rohit, Amit, Pritam and Priya are sitting at equal distance from each other. Rohit is sitting two places right of Pritam, who is sitting one place right of Amit. Kamala forms an angle of 90 degrees from Gaurav and an angle of 120 degrees from Manish. Manish is just opposite Priya and is sitting on the left of Gaurav. Who is the only person sitting between Rohit and Manish?
+(1) Gaurav
+(2) Amit
+(3) Pritam
+(4) Kamala
+= 1
+~ The six evenly spaced friends are 60° apart: Amit, Pritam, then Rohit opposite Amit, leaving three seats; Manish–Priya must be the opposite pair and Kamala sits 120° from Manish. Gaurav, 90° from Kamala, then falls midway between Manish and Rohit (on Manish's side as stated), so Gaurav is the only person between them.
+
+Q 101 | ece | Communication & Signals
+The system dy(t)/dt + y(t) = x(t) is
+(1) a linear and time-variant system
+(2) a linear and time-invariant system
+(3) a non-linear and time-variant system
+(4) a non-linear and time-invariant system
+= 2
+~ The equation is a linear differential equation in y and x with constant coefficients (no term depends explicitly on t and no products or powers of the signals), so the system obeys superposition and a time shift of the input only shifts the output: it is linear and time-invariant.
+
+Q 102 | ece | Communication & Signals
+If the response of an LTI system to a unit impulse is measured and modeled by h(t) = e^(−t) u(t), then the unit-step response of the system g(t) is:
+(1) g(t) = 2e^(−2t) u(t)
+(2) g(t) = 1 + e^(−t) u(t)
+(3) g(t) = −e^(−t) u(t)
+(4) g(t) = (1 − e^(−t)) u(t)
+= 4
+~ The step response is the running integral of the impulse response: g(t) = ∫₀ᵗ e^(−τ) dτ = 1 − e^(−t) for t ≥ 0, i.e. g(t) = (1 − e^(−t)) u(t).
+
+Q 103 | ece | Communication & Signals
+If the response of an LTI system to a unit pulse d(t) = u(t) − u(t − 1) is
+ĥ(t) = 4d(t) + 3d(t − 1) + 2d(t − 2) + d(t − 3),
+then, the systems response to x(t) = u(t) − u(t − 4) is:
+(1) y(t) = 4d(t) + 7d(t − 1) + 9d(t − 2) + 10d(t − 3) + 6d(t − 4) + 3d(t − 5)
+(2) y(t) = 4d(t) + 7d(t − 1) + 9d(t − 2) + 11d(t − 3) + 15d(t − 4) + 3d(t − 5)
+(3) y(t) = 4d(t) + 7d(t − 1) + 9d(t − 2) + 10d(t − 3) + 6d(t − 4) + 3d(t − 5) + d(t − 6)
+(4) y(t) = 4d(t) + 7d(t − 1) + 9d(t − 2) + 11d(t − 3) + 15d(t − 4) + 3d(t − 5) + d(t − 6) + 4d(t − 6)
+= 3
+~ x(t) = d(t) + d(t−1) + d(t−2) + d(t−3), so by linearity and time invariance y(t) is the sum of ĥ(t) shifted by 0, 1, 2 and 3. Adding the weight sequences [4,3,2,1] shifted four times gives 4, 7, 9, 10, 6, 3, 1 on d(t) … d(t−6).
+
+Q 104 | ece | Communication & Signals
+Convolution y(t) of the unit pulse x(t) = u(t) − u(t − 1) with itself is:
+(1) y(t) = t for 0 ≤ t < 1; 1 − t for 1 ≤ t < 2; 0 otherwise
+(2) y(t) = t for 0 ≤ t < 1; 2 − t for 1 ≤ t < 2; 0 otherwise
+(3) y(t) = t for 0 ≤ t < 2; 4 − t for 2 ≤ t < 4; 0 otherwise
+(4) y(t) = t for 0 ≤ t < 1.5; 3 − t for 1.5 ≤ t < 3; 0 otherwise
+= 2
+~ Convolving two unit-width rectangles gives a triangle of width 2: the overlap grows as t for 0 ≤ t < 1 and shrinks as 2 − t for 1 ≤ t < 2, and is zero elsewhere.
+
+Q 105 | ece | Communication & Signals
+If x(t) = cos(ω₀t), h₁(t) = a e^(−at) u(t), h₂(t) = δ(t) − h₁(t), then what is y(t) = x(t) * h₁(t) * h₂(t)?
+(1) y(t) = 0.5 cos(ω₀t)
+(2) y(t) = 1 − cos(ω₀t)
+(3) y(t) = 1 − 0.5 cos(ω₀t)
+(4) y(t) = 1 + 2 cos(ω₀t)
+= 1
+~ In frequency terms H₁ = a/(a + jω) and H₂ = 1 − H₁ = jω/(a + jω), so the cascade is H = jaω/(a + jω)². At ω = a this becomes ja²/(2ja²) = 1/2 with zero phase, so a cosine at that frequency comes out as 0.5 cos(ω₀t) (the key implicitly takes ω₀ = a).
+
+Q 106 | ece | Electronics & Digital Logic
+Simplified form of the Boolean expression F = ABC + ABC̄ + ĀBC + ĀBC̄ is:
+(1) AB + C
+(2) A + C
+(3) A
+(4) B
+= 4
+~ Group the terms: AB(C + C̄) + ĀB(C + C̄) = AB + ĀB = B(A + Ā) = B.
+
+Q 107 | ece | Electronics & Digital Logic
+Standard POS form of the Boolean function F(A, B, C) = A + BC̄ is:
+(1) Ā(B̄ + C)
+(2) (A + B + C)(A + B + C̄)(Ā + B̄ + C)
+(3) (A + B + C)(A + B + C̄)(A + B̄ + C̄)
+(4) (A + B + C)(Ā + B + C̄)(A + B̄ + C̄)
+= 3
+~ F = 0 only when A = 0 and BC̄ = 0, i.e. for ABC = 000, 001 and 011. The corresponding maxterms are (A + B + C), (A + B + C̄) and (A + B̄ + C̄), whose product is the standard POS form.
+
+Q 108 | ece | Electronics & Digital Logic
+Consider the following statements regarding the multiplexer:
+1. It can be used as a universal logic gate.
+2. It can be used as a parallel to serial converter.
+3. It can be used for the design of the sequence generator.
+Which of the above statements are correct?
+(1) 1 and 2 only
+(2) 1 and 3 only
+(3) 1, 2 and 3
+(4) 2 and 3 only
+= 3
+~ A multiplexer can implement any Boolean function (so it acts as a universal logic element), stepping its select lines through a count sends parallel inputs out one at a time (parallel-to-serial conversion), and with a counter driving the selects it outputs a preset bit pattern as a sequence generator. All three statements are correct.
+
+Q 109 | ece | Electronics & Digital Logic
+Consider the following statements regarding the decoder:
+1. Decoder can be used to realize the truth table of any logic gate by using one extra gate.
+2. Decoder can be used to drive the chip select signal of different memory devices in a microprocessor-based system.
+3. Decoder can be used to drive the chip select signal for different I/O devices in a microprocessor-based system.
+Which of the above statements are correct?
+(1) 1 and 2 only
+(2) 1 and 3 only
+(3) 1, 2 and 3
+(4) 2 and 3 only
+= 3
+~ A decoder produces all minterms, so ORing (or NORing) the required outputs with one extra gate realises any logic function. In microprocessor systems decoders decode the upper address bits to generate chip-select signals for both memory chips and I/O devices, so all three statements hold.
+
+Q 110 | ece | Electronics & Digital Logic
+Consider the following statements regarding flip-flop:
+1. It is used in the architecture section of a computer as an accumulator, as an adder to store and update data when clocked.
+2. It can be used for alphanumeric display.
+3. It is used for error detection and data conversion.
+Which of the above statements are correct?
+(1) 1 and 2 only
+(2) 1 and 3 only
+(3) 1, 2 and 3
+(4) 2 and 3 only
+= 3
+~ Flip-flops form the registers (accumulator, adder registers) that store and update data on clock edges, latch the data that drives alphanumeric displays, and build shift registers and parity circuits used for data conversion and error detection. All three uses are valid.
+
+Q 111 | ece | Electronics & Digital Logic
+Consider the following statements regarding counters:
+1. Asynchronous counters have less hardware complexity as compared to synchronous counters.
+2. To design asynchronous counter we have to find the minimized logical expression for preset and clear inputs of all the J-K flip-flops.
+3. In asynchronous counters, the JK input of all the flip-flops are connected to logical 1.
+Which of the above statements are correct?
+(1) 1 and 2 only
+(2) 1 and 3 only
+(3) 1, 2 and 3
+(4) 2 and 3 only
+= 3
+~ Ripple (asynchronous) counters need no gating between stages, so they are simpler than synchronous ones; every JK flip-flop has J = K = 1 so it toggles on the previous stage's output; and for a mod-N design the logic that drives the preset/clear inputs to reset the count is what has to be worked out. The key accepts all three statements.
+
+Q 112 | ece | Electronics & Digital Logic
+Consider the following statements regarding the system memory device:
+1. Its decoding circuit is on chip.
+2. It is less expensive.
+3. It is not available in variety of size organization and speed.
+Which of the above statements are correct?
+(1) 1 and 2 only
+(2) 1 and 3 only
+(3) 1, 2 and 3
+(4) 2 and 3 only
+= 2
+~ The key treats statements 1 and 3 as correct: a system memory chip carries its own internal address-decoding circuitry, and the key takes such devices as not offered in a wide variety of sizes, organizations and speeds. Statement 2 (that it is less expensive) is treated as incorrect.
+
+Q 113 | ece | Electronics & Digital Logic
+What is the relative diameter of two wires having resistance 16 Ω and 25 Ω, respectively? (Assume that they are of equal length and are made up of same material)
+(1) 0.64
+(2) 0.80
+(3) 1.25
+(4) 1.56
+= 3
+~ R = ρL/A with A ∝ d², so for equal length and material R ∝ 1/d². Hence d₁/d₂ = √(R₂/R₁) = √(25/16) = 5/4 = 1.25.
+
+Q 114 | ece | Electronics & Digital Logic
+Consider the following statements regarding the parallel resonance circuit:
+1. The admittance of the circuit is minimum and is equal to the conductance of the circuit.
+2. The current drawn is minimum.
+3. The effective impedance is R/LC.
+Which of the above statements are correct?
+(1) 1 and 2 only
+(2) 1 and 3 only
+(3) 1, 2 and 3
+(4) 2 and 3 only
+= 1
+~ At parallel (anti-)resonance the susceptances cancel, so the admittance is minimum and purely conductive, and the line current is minimum. The dynamic impedance is L/(CR), not R/LC, so statement 3 is wrong.
+
+Q 115 | ece | Electronics & Digital Logic
+Consider the following statements regarding transistors:
+1. They operate more efficiently than the electron tubes.
+2. They can sustain mechanical shocks also, as they are solid crystals.
+3. Very compact electron devices can be prepared by employing transistors instead of electron tubes.
+Which of the above statements are correct?
+(1) 1 and 2 only
+(2) 1 and 3 only
+(3) 1, 2 and 3
+(4) 2 and 3 only
+= 3
+~ Transistors need no heated filament, so they waste less power than vacuum tubes; being solid-state crystals they are rugged against shock; and their tiny size allows very compact circuits. All three statements are correct.
+
+Q 116 | ece | Electronics & Digital Logic
+Consider the following statements regarding MOSFET:
+1. p-channel MOSFET requires larger area than n-channel MOSFET.
+2. The drain resistance of n-channel MOSFET is three times more than that of p-channel MOSFET.
+3. The n-channel enhancement type MOSFET is less popular compared to p-channel enhancement type MOSFET.
+Which of the above statements are correct?
+(1) 1 and 2 only
+(2) 1 and 3 only
+(3) 1, 2 and 3
+(4) 2 and 3 only
+= 2
+~ Holes have roughly a third of the electron mobility, so a p-channel device needs about three times the area for the same current (statement 1), and its ON resistance is higher, not lower, than the n-channel's (statement 2 is false). The key also accepts statement 3, though most current texts describe n-channel enhancement MOSFETs as the more widely used type.
+
+Q 117 | ece | Electronics & Digital Logic
+Consider the following statements regarding feedback amplifiers:
+1. The feedback amplifier may lead to instability if it is not designed properly.
+2. Gain is less dependent on device parameters.
+3. Input and output impedances of feedback amplifiers are sensitive with open-loop gain of amplifier, and parameter variations.
+Which of the above statements are correct?
+(1) 1 and 2 only
+(2) 1 and 3 only
+(3) 1, 2 and 3
+(4) 2 and 3 only
+= 3
+~ Poorly designed feedback can turn positive at some frequency and cause oscillation; negative feedback makes the closed-loop gain ≈ 1/β, largely independent of device parameters; and the input/output impedances are changed by the factor (1 + Aβ), so they depend on the open-loop gain. The key accepts all three statements.
+
+Q 118 | ece | Electronics & Digital Logic
+If an amplifier provides a gain of 200, then what is the feedback path gain to provide overall gain of 100?
+(1) 0.003
+(2) 0.005
+(3) 0.025
+(4) 0.030
+= 2
+~ With negative feedback, A_f = A/(1 + Aβ), so 100 = 200/(1 + 200β). This gives 1 + 200β = 2 and β = 1/200 = 0.005.
+
+Q 119 | ece | Electronics & Digital Logic
+Consider the following statements regarding the Wien Bridge Oscillator:
+1. The output waveforms will be pure sine waves.
+2. Less numbers of components are required for a two-stage amplifier.
+3. The frequency stability is very good.
+Which of the above statements are correct?
+(1) 1 and 2 only
+(2) 1 and 3 only
+(3) 1, 2 and 3
+(4) 2 and 3 only
+= 2
+~ A Wien bridge oscillator gives a nearly pure sine output with good frequency stability. Its drawback is that it needs a two-stage (non-inverting) amplifier and therefore more components, so statement 2 is false.
+
+Q 120 | ece | Electronics & Digital Logic
+The input signals of a differential amplifier are V₁ = 50 µV and V₂ = −25 µV. If the common mode rejection ratio is 50, then what is the output voltage of the differential amplifier? (Take difference mode gain as 20,000)
+(1) 1225 mV
+(2) 1315 mV
+(3) 1440 mV
+(4) 1505 mV
+= 4
+~ Vd = 50 − (−25) = 75 µV and Vc = (50 − 25)/2 = 12.5 µV; Ac = Ad/CMRR = 20000/50 = 400. Vo = 20000 × 75 µV + 400 × 12.5 µV = 1500 mV + 5 mV = 1505 mV.
