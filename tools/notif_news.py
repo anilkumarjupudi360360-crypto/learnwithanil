@@ -2485,6 +2485,35 @@ NEW['rpsc-ras-prelims-2026.html'] = dict(   # Anil, 23 Dec 2026 (RPSC RAS added)
     ])
 ASOF_PAGE['rpsc-ras-prelims-2026.html'] = '23 December 2026'
 
+NEW['gate-2026.html'] = dict(   # Anil, 24 Dec 2026 (GATE added); facts from gate2026.iitg.ac.in
+    exam='gate', board='IIT Guwahati', site='gate2026.iitg.ac.in', crumb='GATE 2026', faq_asof='24 December 2026',
+    title='GATE 2026 – Exam Dates, Paper Schedule, Question Papers & Answer Keys | Learn with Anil',
+    desc='GATE 2026 (IIT Guwahati): held on 7, 8, 14 and 15 February 2026, the paper-wise schedule, the exam pattern, and the official question papers '
+         'and answer keys to practise.',
+    h1='GATE 2026: schedule, pattern and answer keys',
+    lede='IIT Guwahati held GATE 2026 on 7, 8, 14 and 15 February 2026 and published every paper with its answer key on gate2026.iitg.ac.in.',
+    pdf='https://gate2026.iitg.ac.in/QPs-answer-keys.html', pdfname='GATE 2026 question papers and answer keys, gate2026.iitg.ac.in',
+    sections=[
+      ('Main papers: when they were held', 'table', [
+        ('CS-1 / CS-2', '8 February 2026, forenoon / afternoon'),
+        ('CE-1, EE', '14 February 2026, forenoon'),
+        ('CE-2, ME', '14 February 2026, afternoon'),
+        ('EC', '15 February 2026, forenoon'),
+        ('DA', '15 February 2026, afternoon'),
+      ]),
+      ('Exam pattern', 'list', [
+        '65 questions for 100 marks in 3 hours.',
+        'General Aptitude: 10 questions, 15 marks; subject: 55 questions, 85 marks.',
+        'MCQ, MSQ and NAT questions; only wrong MCQ answers carry negative marks.']),
+    ],
+    faqs=[
+      ('When was GATE 2026 held?', 'On 7, 8, 14 and 15 February 2026, in forenoon and afternoon sessions.'),
+      ('Is there negative marking in GATE?', 'Only for MCQs: one-third of the marks for a wrong answer. MSQ and NAT questions have no negative marking.'),
+      ('Where can I practise GATE 2026 papers?', 'On Learn with Anil: GATE 2026 papers with the official answers and a worked solution for every question.'),
+    ])
+ASOF_PAGE['gate-2026.html'] = '24 December 2026'
+
+
 NEW['jee-advanced-2026.html'] = dict(   # Anil, 24 Dec 2026 (JEE Advanced added); facts from jeeadv.ac.in announcements
     exam='jee-advanced', board='IIT', site='jeeadv.ac.in', crumb='JEE Advanced 2026', faq_asof='24 December 2026',
     title='JEE Advanced 2026 – Exam Date, Papers & Final Answer Keys | Learn with Anil',

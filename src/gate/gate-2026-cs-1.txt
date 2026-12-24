@@ -1,0 +1,719 @@
+# GATE 2026 Computer Science & IT (CS-1), held 8 February 2026 (forenoon): IIT Guwahati's official question paper with IIT Guwahati's official answer key (gate2026.iitg.ac.in/QPs-answer-keys.html). 65 questions, 100 marks, 3 hours; General Aptitude Q1–10. Marks-to-all questions left out: none.
+
+Q 1 | ga | Verbal Aptitude
+The antonym of the word protagonist is ________.
+(1) agnostic
+(2) antagonist
+(3) arsonist
+(4) anarchist
+= 2
+~ A protagonist is the leading character or the champion of a cause. Its opposite is the person who opposes that character or cause, the antagonist. An agnostic doubts that God's existence can be known, an arsonist sets fires and an anarchist rejects government, so none of these is an opposite. Answer (2) antagonist.
+
+Q 2 | ga | Spatial Aptitude
+The figure shows two 4-tile patterns. Either one or both of the patterns can be used any number of times and in any orientation to construct a new pattern. Which one of the options below cannot be constructed by using only these two 4-tile patterns assuming there are no overlaps among them?
+! img/gate26-cs1-q002.png
+(1) Option A
+(2) Option B
+(3) Option C
+(4) Option D
+= 3
+~ Both pieces (a 2 × 2 square and a 1 × 4 bar) cover 4 tiles, so any shape built without overlaps must have a tile count that is a multiple of 4. (A) is 2 × 4 = 8 tiles (two bars or two squares), (B) is 3 × 4 = 12 tiles (three bars), (D) is 4 × 5 = 20 tiles (five vertical bars of length 4). (C) is 3 × 5 = 15 tiles, which is not a multiple of 4, so it cannot be built. Answer (3).
+
+Q 3 | ga | Quantitative Aptitude
+Consider a knock-out women's badminton singles tournament where there are no ties. The loser in each game is eliminated from the tournament. Every player plays until she is defeated or remains the last undefeated player. The last undefeated player is declared the winner of the tournament. If there are 64 players in the beginning of the tournament, how many games should be played in total to declare the winner of the tournament?
+(1) 127
+(2) 64
+(3) 63
+(4) 32
+= 3
+~ Every game eliminates exactly one player. To leave a single winner, 64 − 1 = 63 players must be eliminated. So exactly 63 games are played (32 + 16 + 8 + 4 + 2 + 1 = 63 also confirms it). Answer (3).
+
+Q 4 | ga | Analytical Aptitude
+A student needs to enroll for a minimum of 60 credits. A student cannot enroll for more than 70 credits. The credits are divided amongst project and three distinct sets of courses namely, core courses, specialization courses, and elective courses. It is compulsory for a student to enroll for exactly 15 credits of core courses and exactly 20 credits of project. In addition, a student has to enroll for a minimum of 10 credits of specialization courses. The maximum credits of elective courses that a student can enroll for is ______
+(1) 10
+(2) 15
+(3) 20
+(4) 25
+= 4
+~ The total cannot exceed 70 credits. Core (15) and project (20) are fixed, and specialization needs at least 10. To maximise electives, take specialization at its minimum of 10. Electives = 70 − 15 − 20 − 10 = 25, and the total of 70 also meets the minimum of 60. Answer (4).
+
+Q 5 | ga | Verbal Aptitude
+'When the teacher is in the room, all students stand silently.' If the above statement is true, which one of the following statements is not necessarily true?
+(1) If any student is not standing silently, then the teacher is not in the room.
+(2) When the teacher is in the room, all students are silent.
+(3) If all students are standing, then the teacher is in the room.
+(4) When the teacher is in the room, all students are standing.
+= 3
+~ The statement is: teacher in room → (all stand and all are silent). (1) is its contrapositive, so it is true. (2) and (4) each keep only one part of the consequence, so they are true. (3) reverses the implication (students standing → teacher present), which does not follow: students may stand even when the teacher is away. Answer (3).
+
+Q 6 | ga | Verbal Aptitude
+Combinatorics deals with problems involving counting. For example, "How many distinct arrangements of N distinct objects in M spaces on a circle are possible?" is a typical problem in combinatorics. This kind of counting is sometimes used in the modeling of several physical phenomena. Often, in such models, the different combinatorial possibilities are assigned probability values. Assigning probabilities enables the computation of the average values of physical quantities.
+Consider the following statements:
+P: Combinatorics is always invoked in the modeling of physical phenomena.
+Q: Modeling some physical phenomena involves assigning probabilities to combinatorial possibilities in order to compute average values of physical quantities.
+Based on the passage above, what can be inferred about statements P and Q?
+(1) P is False and Q is False
+(2) P is False and Q is True
+(3) P is True and Q is False
+(4) P is True and Q is True
+= 2
+~ The passage says counting is "sometimes" used in modelling physical phenomena, so the claim that it is "always" invoked (P) is false. It also says that in such models the possibilities are often assigned probabilities, which lets average values of physical quantities be computed. That is exactly statement Q, so Q is true. Answer (2).
+
+Q 7 | ga | Spatial Aptitude
+In Panel I of the figure below, the front view and top view of a structure are shown. Which one of the 3D structures shown in Panel II possesses the views shown in Panel I?
+! img/gate26-cs1-q007.png
+(1) (i)
+(2) (ii)
+(3) (iii)
+(4) (iv)
+= 4
+~ Project each solid along the marked front and top arrows and compare with Panel I. The front view needs a tall single column on the left, a middle level spanning two units to its right, and one lower unit at the front right. The top view needs a full-depth strip on the left, a long block at the back, and a notch at the front right corner. (i) and (iii) give the wrong step pattern at the front, and (ii) shows extra separate blocks on the right. Only (iv) matches both views. Answer (4).
+
+Q 8 | ga | Quantitative Aptitude
+For positive real numbers S and K, the function H_K(S) is defined as: H_K(S) = max(S − K, 0). The max function is defined as: max(a, b) = a, when a > b; b, when a ≤ b.
+The graph below shows the plot of a function N(S) versus S.
+N(S) can be expressed as _____.
+! img/gate26-cs1-q008.png
+(1) H₁₀(S) − H₂₀(S)
+(2) H₁₀(S) − 2H₂₀(S)
+(3) −H₁₀(S) + H₂₀(S)
+(4) H₁₅(S) − H₂₀(S)
+= 1
+~ The graph is 0 up to S = 10, rises with slope 1 to the value 10 at S = 20, and stays flat at 10 after that. H₁₀(S) is 0 until 10 and then rises with slope 1. Subtracting H₂₀(S) cancels that slope from S = 20 on. Check: for S ≥ 20, N = (S − 10) − (S − 20) = 10, and for 10 ≤ S ≤ 20, N = S − 10. Option (2) would fall after 20, (3) is negative, and (4) starts at 15. Answer (1).
+
+Q 9 | ga | Analytical Aptitude
+In the 2020 summer Olympics' Javelin throw finals, Neeraj Chopra exhibited a spectacular performance to win the gold medal. The silver medal was won by Jakub Vadlejch and the bronze medal was won by Vitezlav Vesely. There were six rounds of throws with each athlete having one throw per round. The best of all the throws of each athlete is considered for the medal. Following were the observations about the throws:
+i. The first and second rounds were dominated by Neeraj Chopra with a gold medal performance in his second throw, while the other two athletes did not have any medal winning throws in these rounds.
+ii. The throws in the last round by both Jakub Vadlejch and Vitezlav Vesely were fouls and were not considered for scoring.
+iii. After four rounds, Vitezlav Vesely was in the second position and could not improve upon his best throw in the succeeding rounds.
+iv. In the fourth round, the throw by Jakub Vadlejch was the best in that round.
+In which round did Vitezlav Vesely have his best throw?
+(1) Third
+(2) Fourth
+(3) Fifth
+(4) Sixth
+= 1
+~ By (iii), Vesely's best throw came in the first four rounds. By (i), it was not in round 1 or 2, so it was in round 3 or 4. After round 4 Vesely was second, so his best so far beat Jakub's best so far, including Jakub's round-4 throw. By (iv), Jakub's round-4 throw beat Vesely's round-4 throw. So Vesely's round-4 throw cannot be his best, and his best throw came in round 3. Answer (1).
+
+Q 10 | ga | Quantitative Aptitude
+An unbiased six-faced dice whose faces are marked with numbers 1, 2, 3, 4, 5, and 6 is rolled twice in succession and the number on the top face is recorded each time. The probability that the number appearing in the second roll is an integer multiple of the number appearing in the first roll is __________
+(1) 1/6
+(2) 5/18
+(3) 7/18
+(4) 5/6
+= 3
+~ Count the favourable ordered pairs (first, second) out of 36. First roll 1: 6 multiples; 2: {2, 4, 6} = 3; 3: {3, 6} = 2; 4: {4} = 1; 5: {5} = 1; 6: {6} = 1. That is 6 + 3 + 2 + 1 + 1 + 1 = 14 favourable outcomes. Probability = 14/36 = 7/18. Answer (3).
+
+Q 11 | em | Probability & Statistics
+An urn contains one red ball and one blue ball. At each step, a ball is picked uniformly at random from the urn, and this ball together with another ball of the same color is put back in the urn. The probability that there are equal number of red and blue balls after two steps is
+(1) 1/4
+(2) 1/3
+(3) 1/2
+(4) 2/3
+= 2
+~ After two steps there are 4 balls, and "equal" means 2 red and 2 blue. Path R then B: (1/2)·(1/3) = 1/6, because after R the urn holds 2R and 1B. Path B then R: (1/2)·(1/3) = 1/6. Total = 1/6 + 1/6 = 1/3. (In this Pólya urn, the red count after two steps is equally likely to be 1, 2 or 3.) Answer (2).
+
+Q 12 | em | Discrete Mathematics
+Consider 4 × 4 matrices with their elements from {0, 1}. The number of such matrices with even number of 1s in every row and every column is
+(1) 512
+(2) 1025
+(3) 1023
+(4) 255
+= 1
+~ Fill the top-left 3 × 3 block freely: 2⁹ ways. The last entry of each of the first three rows is then forced so that the row has even parity, and likewise the last entry of each of the first three columns. The corner entry (4, 4) is fixed by the 4th row's parity, and it also gives the 4th column even parity, because the total number of 1s is even counted either way. So the count is 2⁹ = 512. Answer (1).
+
+Q 13 | em | Linear Algebra
+For n > 1, the maximum multiplicity of any eigenvalue of an n × n matrix with elements from ℝ is
+(1) n
+(2) n−1
+(3) 1
+(4) n+1
+= 1
+~ The characteristic polynomial of an n × n matrix has degree n, so no root can have multiplicity above n. The bound is reached: the identity matrix Iₙ has eigenvalue 1 with multiplicity n. So the maximum multiplicity is n. Answer (1).
+
+Q 14 | cs | Computer Organization & Architecture
+Match each addressing mode in List I with a data element or an element of a data structure (in a high-level language) in List II:
+List I: P. Immediate ; Q. Indirect ; R. Base with index ; S. Base with offset/displacement
+List II: 1. Element of an array ; 2. Pointer ; 3. Element of a record ; 4. Constant
+(1) P–4, Q–3, R–1, S–2
+(2) P–4, Q–2, R–1, S–3
+(3) P–1, Q–4, R–3, S–2
+(4) P–2, Q–3, R–1, S–4
+= 2
+~ Immediate mode puts the operand value itself in the instruction, which suits a constant (P–4). Indirect mode reads an address from a register or memory and then follows it, which is pointer dereferencing (Q–2). Base + index register reaches a[i] from the array base and a variable index (R–1). Base + a fixed displacement reaches a field at a known offset inside a record or struct (S–3). Answer (2).
+
+Q 15 | cs | Computer Organization & Architecture
+Consider a processor P whose instruction set architecture is the load-store architecture. The instruction format is such that the first operand of any instruction is the destination operand.
+Which one of the following sequences of instructions corresponds to the high-level language statement Z = X + Y ?
+Note: X, Y, and Z are memory operands. R0, R1, and R2 are registers.
+(1) ADD Z, X, Y
+(2) LOAD R0, X / ADD Z, R0, Y
+(3) ADD R0, X, Y / STORE Z, R0
+(4) LOAD R0, X / LOAD R1, Y / ADD R2, R0, R1 / STORE Z, R2
+= 4
+~ In a load-store ISA, only LOAD and STORE access memory, and ALU instructions such as ADD work only on registers. (1), (2) and (3) each have ADD using a memory operand (X, Y or Z), so they are not allowed. (4) loads X and Y into registers, adds them register to register, and stores the result into Z. Answer (4).
+
+Q 16 | cs | Computer Organization & Architecture
+Which one of the following dependencies among the register operands of different instructions can cause a data hazard in a pipelined processor?
+(1) Read-after-read
+(2) Read-after-write
+(3) Write-after-read
+(4) Write-after-write
+= 2
+~ Two reads of the same register never conflict, so read-after-read is not a hazard. Read-after-write (a true dependence) is the hazard that arises in a pipeline: a later instruction reads a register before an earlier instruction has written it back, so forwarding or stalls are needed. WAR and WAW are name dependences, which cause hazards only with out-of-order completion. The keyed answer is read-after-write. Answer (2).
+
+Q 17 | cs | Algorithms
+Consider the following recurrence relations:
+For all n > 1,
+T₁(n) = 4T₁(n/2) + T₂(n)
+T₂(n) = 5T₂(n/4) + Θ(log₂ n)
+Assume that for all n ≤ 1, T₁(n) = 1 and T₂(n) = 1.
+Which one of the following options is correct?
+(1) T₁(n) = Θ(n²)
+(2) T₁(n) = Θ(n² log₂ n)
+(3) T₁(n) = Θ(n^(log₄ 5))
+(4) T₁(n) = Θ(n^(log₄ 5) log₂ n)
+= 1
+~ For T₂: a = 5, b = 4, so n^(log₄ 5) ≈ n^1.16, which grows polynomially faster than log n. Master theorem case 1 gives T₂(n) = Θ(n^(log₄ 5)). For T₁: a = 4, b = 2, so n^(log₂ 4) = n², and f(n) = T₂(n) = Θ(n^1.16) = O(n^(2−ε)). Case 1 again gives T₁(n) = Θ(n²). Answer (1).
+
+Q 18 | cs | Computer Networks
+With respect to a TCP connection between a client and a server, which one of the following statements is true?
+(1) The client and server use a two-way handshake mechanism before the start of data transmission
+(2) The server cannot initiate closing of the connection before the client initiates closing of the connection
+(3) The TCP connection is half-duplex
+(4) The client and server can initiate closing of the connection at the same time
+= 4
+~ TCP sets up a connection with a three-way handshake (SYN, SYN-ACK, ACK), so (1) is false. Either side may send FIN first, so (2) is false. TCP is full-duplex, so (3) is false. TCP explicitly handles simultaneous close, where both ends send FIN at once and both pass through the CLOSING state. Answer (4).
+
+Q 19 | cs | Computer Networks
+(One or more options correct) Which of the following statements is/are true with respect to the interaction of a web browser with a web server using HTTP 1.1?
+(1) HTTP 1.1 facilitates downloading multiple objects of the same webpage over the same TCP connection, if the objects are stored in the same server
+(2) HTTP 1.1 facilitates downloading multiple objects of the same webpage over the same TCP connection, even if they are stored in different servers
+(3) HTTP 1.1 facilitates sending a request for downloading one object without waiting for a previously requested object to be downloaded completely
+(4) HTTP 1.1 facilitates downloading multiple webpages on the same server to be downloaded over a single TCP connection
+= 1,3,4
+~ HTTP 1.1 uses persistent connections by default, so one TCP connection to a server can carry many requests and responses. That covers several objects of one page (1) and several pages from the same server (4). It also allows pipelining: the client sends the next request before the previous response is complete (3). A TCP connection runs between two fixed endpoints, so objects on different servers need separate connections, and (2) is false. Answer 1, 3, 4.
+
+Q 20 | em | Linear Algebra
+(One or more options correct) Let n > 1. Consider an n × n matrix M with its elements from ℝ. Let the vector (0, 1, 0, 0, … , 0) ∈ ℝⁿ be in the null space of M.
+Which of the following options is/are always correct?
+(1) Determinant of M is 1
+(2) Determinant of M is 0
+(3) Rank of M is 1
+(4) There are at least two non-zero vectors in the null space of M
+= 2,4
+~ The null space contains e₂ ≠ 0, so M is singular and det M = 0: (2) is true and (1) is false. Me₂ = 0 only says the second column of M is zero; the rank can be anything from 0 to n − 1, so (3) is not always true. The null space is a subspace, so it also contains 2e₂ and −e₂, which gives at least two non-zero vectors: (4) is true. Answer 2, 4.
+
+Q 21 | cs | Digital Logic
+(One or more options correct) Consider the following Boolean expression of a function F : F(P, Q) = (P′ + Q) ⊕ (P′Q)
+Which of the following expressions is/are equivalent to F ? (X′ denotes the complement of X.)
+(1) (P ⊕ Q)′
+(2) P ⊕ Q
+(3) P′ ⊕ Q
+(4) P′ ⊕ Q′
+= 1,3
+~ Make a truth table. PQ = 00: (1) ⊕ (0) = 1. 01: 1 ⊕ 1 = 0. 10: 0 ⊕ 0 = 0. 11: 1 ⊕ 0 = 1. So F is 1 exactly when P = Q, which is XNOR, (P ⊕ Q)′. Complementing one input of an XOR complements the result, so P′ ⊕ Q = (P ⊕ Q)′ as well. P′ ⊕ Q′ = P ⊕ Q is XOR, not XNOR. Answer 1, 3.
+
+Q 22 | cs | Computer Organization & Architecture
+(One or more options correct) Consider the 8-bit signed integers X, Y and Z represented using the sign-magnitude form. The binary representations of X and Y are as follows:
+X: 10110100   Y: 01001100
+Which of the following operations to compute Z result(s) in an arithmetic overflow?
+(1) Z = X + Y
+(2) Z = X − Y
+(3) Z = −X + Y
+(4) Z = −X − Y
+= 2,3
+~ In 8-bit sign-magnitude, the magnitude has 7 bits, so the range is −127 to +127. X: sign 1, magnitude 0110100 = 52, so X = −52. Y: sign 0, magnitude 1001100 = 76, so Y = +76. X + Y = 24 is fine. X − Y = −128 overflows. −X + Y = 128 overflows. −X − Y = −24 is fine. Answer 2, 3.
+
+Q 23 | cs | Programming & Data Structures
+(One or more options correct) Let n be an odd number greater than 100. Consider a binary minheap with n elements stored in an array P whose index starts from 1.
+Which of the following indices of P do/does NOT correspond to any leaf node of the minheap?
+(1) (n+1)/2
+(2) (n−1)/2
+(3) (n−3)/2
+(4) n
+= 2,3
+~ In a 1-indexed heap, node i has a left child 2i if 2i ≤ n, so the internal nodes are 1 … ⌊n/2⌋ and the leaves are ⌊n/2⌋+1 … n. For odd n, ⌊n/2⌋ = (n−1)/2. So (n−1)/2 and (n−3)/2 are internal nodes, not leaves. (n+1)/2 and n are leaves. Answer 2, 3.
+
+Q 24 | cs | Programming & Data Structures
+(One or more options correct) Consider a hash table P[0, 1, … , 10] that is initially empty. The hash table is maintained using open addressing with linear probing. The hash function used is h(x) = (x + 7) mod 11.
+Consider the following sequence of insertions performed on P:
+1, 13, 22, 15, 11, 24
+Which of the following positions in the hash table is/are empty after these insertions are performed?
+(1) 0
+(2) 10
+(3) 2
+(4) 1
+= 3
+~ Insert in order. h(1) = 8 → slot 8. h(13) = 20 mod 11 = 9 → slot 9. h(22) = 29 mod 11 = 7 → slot 7. h(15) = 22 mod 11 = 0 → slot 0. h(11) = 18 mod 11 = 7, which is taken; probe 8, 9, then slot 10. h(24) = 31 mod 11 = 9, which is taken; probe 10, 0, then slot 1. Occupied slots: 0, 1, 7, 8, 9, 10. Of the options, only slot 2 is empty. Answer 3.
+
+Q 25 | cs | Theory of Computation
+(One or more options correct) Consider the following grammar where S is the start symbol, and a and b are terminal symbols.
+S → aSbS ∣ bS ∣ ϵ
+Which of the following statements is/are true?
+(1) The grammar is ambiguous
+(2) The string abb has two distinct derivations in this grammar
+(3) The string abab has only one rightmost derivation
+(4) The language generated by the grammar is undecidable
+= 1,2,3
+~ abb has two parse trees: S → aSbS with the first S → bS → b and the second S → ϵ, or with the first S → ϵ and the second S → bS → b. So (2) holds and the grammar is ambiguous (1). For abab = a·w·b·x, either w = ϵ and x = ab, or w = "ba", which S cannot derive because every a needs a later matching b. So there is only one parse tree and one rightmost derivation (3). The language is context-free, hence decidable, so (4) is false. Answer 1, 2, 3.
+
+Q 26 | cs | Theory of Computation
+(One or more options correct) Let M be a nondeterministic finite automaton (NFA) with 6 states over a finite alphabet.
+Which of the following options CANNOT be the number of states in the minimal deterministic finite automaton (DFA) that is equivalent to M ?
+(1) 32
+(2) 65
+(3) 1
+(4) 128
+= 2,4
+~ The subset construction turns a 6-state NFA into a DFA with at most 2⁶ = 64 states, so the minimal DFA has at most 64 states. 1 is possible (for example, the empty language or Σ*), and 32 ≤ 64 is possible. 65 and 128 exceed 64, so they cannot occur. Answer 2, 4.
+
+Q 27 | cs | Compiler Design
+(One or more options correct) Consider the following C statements:
+char *str1 = "Hello;                  /* Statement S1 */
+char *str2 = "Hello;";                /* Statement S2 */
+int *str3 = "Hello";                  /* Statement S3 */
+Which of the following options is/are correct?
+(1) S1 and S2 have syntactic errors
+(2) S2 has a lexical error and S3 has a syntactic error
+(3) S1 has a lexical error and S3 has a semantic error
+(4) S1 has a syntactic error and S3 has a semantic error
+= 3
+~ In S1 the string literal is never closed, so the lexer cannot form a valid token: that is a lexical error. S2 is a valid declaration whose string happens to contain a semicolon, so it has no error. S3 parses correctly, but it initialises an int* with a char* string literal, a type mismatch found during semantic analysis. Answer 3.
+
+Q 28 | cs | Compiler Design
+(One or more options correct) Which of the following statements is/are true?
+(1) LL(1) parser uses backtracking
+(2) For a grammar to be LL(1), it must be left-recursive
+(3) For a grammar to be LL(1), it must be left-factored
+(4) The LL(1) parsers are more powerful than the SLR parsers
+= 3
+~ An LL(1) parser is predictive: one token of lookahead picks the production, so it never backtracks (1 false). A left-recursive grammar is never LL(1), so it must not be left-recursive (2 false). If two alternatives share a common prefix, their FIRST sets clash, so an LL(1) grammar must be left-factored (3 true). LL(1) and SLR are incomparable, so (4) is false. Answer 3.
+
+Q 29 | cs | Operating Systems
+(One or more options correct) With respect to deadlocks in an operating system, which of the following statements is/are FALSE?
+(1) Banker's algorithm is used to prevent deadlocks
+(2) Deadlock formation can be prevented by ensuring that the hold and wait condition is not allowed
+(3) An assignment edge in a resource allocation graph is marked from a process to a resource
+(4) A safe state guarantees that all processes can finish without formation of a deadlock
+= 1,3
+~ Banker's algorithm is a deadlock-avoidance method: it checks for a safe state at run time and does not break a Coffman condition, so (1) is false. Denying hold-and-wait is a valid prevention technique, so (2) is true. An assignment edge goes from the resource to the process; process → resource is a request edge, so (3) is false. A safe sequence lets every process finish, so (4) is true. Answer 1, 3.
+
+Q 30 | cs | Databases
+(One or more options correct) Let P, Q, R and S be the attributes of a relation in a relational schema. Let X ⟶ Y indicate functional dependency in the context of a relational database, where X, Y ⊆ {P, Q, R, S}.
+Which of the following options is/are always true?
+(1) If ( {P, Q} ⟶ {R} and {P} ⟶ {R} ), then {Q} ⟶ {R}
+(2) If {P, Q} ⟶ {R}, then ( {P} ⟶ {R} or {Q} ⟶ {R} )
+(3) If ( {P} ⟶ {R} and {Q} ⟶ {S} ), then {P, Q} ⟶ {R, S}
+(4) If {P} ⟶ {R}, then {P, Q} ⟶ {R}
+= 3,4
+~ (3): augment P → R with Q to get PQ → RQ, so PQ → R; similarly PQ → S. The union rule then gives PQ → RS. (4) is augmentation: adding attributes to the left side keeps the dependency. (1) fails because P alone already decides R and says nothing about Q. (2) fails, for example R = P XOR Q on bits. Answer 3, 4.
+
+Q 31 | cs | Databases
+(One or more options correct) In the context of relational database normalization, which of the following statements is/are true?
+(1) It is always possible to obtain a dependency-preserving 3NF decomposition of a relation
+(2) It is always possible to obtain a dependency-preserving 1NF decomposition of a relation
+(3) It is not always possible to obtain a dependency-preserving BCNF decomposition of a relation
+(4) It is not always possible to obtain a dependency-preserving 2NF decomposition of a relation
+= 1,2,3
+~ The 3NF synthesis algorithm (one relation per dependency of a minimal cover) always gives a lossless, dependency-preserving 3NF decomposition, so (1) is true. Every 3NF schema is also in 2NF and 1NF, so dependency preservation is always achievable for 1NF and 2NF too: (2) is true and (4) is false. For BCNF it can fail, for example R(A, B, C) with AB → C and C → B. So (3) is true. Answer 1, 2, 3.
+
+Q 32 | em | Calculus
+(Numerical answer) Consider the function f: ℝ → ℝ defined as follows:
+f(x) = c₁eˣ − c₂ logₑ(1/x), if x > 0; 3, otherwise
+where c₁, c₂ ∈ ℝ.
+If f is continuous at x = 0, then c₁ + c₂ = _________. (answer in integer)
+= 3 to 3
+~ For x > 0, f(x) = c₁eˣ + c₂ ln x. As x → 0⁺, ln x → −∞, so the limit is finite only if c₂ = 0. Then the limit is c₁e⁰ = c₁. Continuity requires this to equal f(0) = 3, so c₁ = 3. Hence c₁ + c₂ = 3 + 0 = 3.
+
+Q 33 | cs | Programming & Data Structures
+(Numerical answer) The height of a binary tree is the number of edges in the longest path from the root to a leaf in the tree. The maximum possible height of a full binary tree with 23 nodes is _________. (answer in integer)
+= 11 to 11
+~ In a full binary tree, every node has 0 or 2 children, so n = 2i + 1, where i is the number of internal nodes. With n = 23, i = 11. Height is largest when the internal nodes form a single chain, each with one leaf child and one internal child. That chain of 11 internal nodes ends at a final pair of leaves one level further down. So the longest root-to-leaf path has 11 edges.
+
+Q 34 | cs | Programming & Data Structures
+(Numerical answer) Consider the following program in C:
+#include <stdio.h>
+void func(int i, int j) {
+  if(i < j) {
+    int i = 0;
+    while (i < 10) {
+      j += 2;
+      i++;
+    }
+  }
+  printf("%d", i);
+}
+int main() {
+  int i = 9, j = 10;
+  func(i, j);
+  return 0;
+}
+The output of the program is _________. (answer in integer)
+Note: Assume that the program compiles and runs successfully.
+= 9 to 9
+~ func is called with i = 9 and j = 10, and 9 < 10, so the if-block runs. Inside it, int i = 0 declares a new local i that shadows the parameter, and the loop changes only this inner i (and j). When the block ends, the inner i goes out of scope. The printf after the block therefore sees the parameter i, which is still 9. Output: 9.
+
+Q 35 | cs | Operating Systems
+(Numerical answer) Consider a system consisting of k instances of a resource R, being shared by 5 processes. Assume that each process requires a maximum of two instances of resource R and a process can request or release only one instance at a time. Further, a process can request the second instance of the resource only after acquiring the first instance.
+The minimum value of k for the system to be deadlock-free is ________. (answer in integer)
+= 6 to 6
+~ The worst case is that every process holds one instance and waits for its second. With k = 5, all 5 instances are held and every process waits forever: deadlock. With k = 6, even when each process holds one instance, one spare remains. One process gets its second instance, finishes and releases both, and the rest follow. General rule: k ≥ n(m − 1) + 1 = 5·1 + 1 = 6.
+
+Q 36 | cs | Computer Organization & Architecture
+Consider the real valued variables X, Y and Z represented using the IEEE 754 single-precision floating-point format. The binary representations of X and Y in hexadecimal notation are as follows:
+X: 35C00000   Y: 34A00000
+Let Z = X + Y.
+Which one of the following is the binary representation of Z, in hexadecimal notation?
+(1) 35C80000
+(2) 35CC0000
+(3) 35E80000
+(4) 35EC0000
+= 3
+~ X = 0 01101011 1000… gives exponent 107 and value 1.1₂ × 2^(107−127) = 1.5 × 2⁻²⁰. Y = 0 01101001 0100… gives exponent 105 and value 1.01₂ × 2⁻²² = 1.25 × 2⁻²². Align Y to 2⁻²⁰: 0.0101₂ × 2⁻²⁰. Add: 1.1000₂ + 0.0101₂ = 1.1101₂, so Z = 1.1101₂ × 2⁻²⁰ (= 1.8125 × 2⁻²⁰). The bits are 0 01101011 1101000…, i.e. 0011 0101 1110 1000 … = 35E80000. Answer (3).
+
+Q 37 | cs | Digital Logic
+Consider a 2-bit saturating up/down counter that performs the saturating up count when the input P is 0, and the saturating down count when P is 1. The Next State table of the counter is as shown. The counter is built as a synchronous sequential circuit using D flip-flops.
+P Q₁ Q₀ | Q₁⁺ Q₀⁺
+0 0 0 | 0 1
+0 0 1 | 1 0
+0 1 0 | 1 1
+0 1 1 | 1 1
+1 0 0 | 0 0
+1 0 1 | 0 0
+1 1 0 | 0 1
+1 1 1 | 1 0
+Which one of the following options corresponds to the expressions for the inputs of the D flip-flops, D₁ and D₀ ? (X′ denotes the complement of X.)
+(1) D₁ = P Q₁ + P′Q₀ + Q₁Q₀   D₀ = P Q₀ + P′Q₁ + Q₁Q₀′
+(2) D₁ = P′Q₁ + P′Q₀ + Q₁Q₀   D₀ = P′Q₀′ + P′Q₁ + Q₁Q₀′
+(3) D₁ = P′Q₁′ + P′Q₀ + Q₁Q₀   D₀ = P′Q₀ + P′Q₁ + Q₁Q₀′
+(4) D₁ = P Q₁′ + P′Q₀ + Q₁Q₀   D₀ = P Q₀′ + P′Q₁ + Q₁Q₀′
+= 2
+~ For D flip-flops, D = next state. Q₁⁺ = 1 for (P Q₁ Q₀) = 001, 010, 011, 111. P′Q₁ covers 010 and 011, P′Q₀ covers 001 and 011, and Q₁Q₀ covers 011 and 111, so D₁ = P′Q₁ + P′Q₀ + Q₁Q₀. Q₀⁺ = 1 for 000, 010, 011, 110. P′Q₀′ covers 000 and 010, P′Q₁ covers 010 and 011, and Q₁Q₀′ covers 010 and 110, so D₀ = P′Q₀′ + P′Q₁ + Q₁Q₀′. Both match option (2).
+
+Q 38 | cs | Computer Organization & Architecture
+The size of the physical address space of a processor is 2³² bytes. The capacity of a cache memory unit is 2²³ bytes. The cache block size is 128 bytes. The cache memory unit can be built as a direct mapped cache or as a K-way set-associative cache, where K = 2ᴸ and L ∈ {1, 2, 3}. Let the length of the TAG field be M bits for the direct mapped cache, and N bits for the set-associative cache.
+Which one of the following options is true?
+(1) N = M + L
+(2) N = M − L
+(3) N = M + K
+(4) N = M − K
+= 1
+~ The block offset is 7 bits (128 = 2⁷). Direct mapped: 2²³/2⁷ = 2¹⁶ lines, so the index has 16 bits and M = 32 − 16 − 7 = 9. K-way with K = 2ᴸ: there are 2^(16−L) sets, so the index has 16 − L bits and N = 32 − (16 − L) − 7 = 9 + L. Hence N = M + L. Answer (1).
+
+Q 39 | cs | Programming & Data Structures
+Consider the following code snippet in C language that computes the number of nodes in a non-empty singly linked list pointed to by the pointer variable head.
+struct node{
+   int elt;
+   struct node *next;
+};
+int getListSize (struct node *head)
+{
+  if( E1 ) return 1;
+  return E2;
+}
+Which one of the following options gives the correct replacements for the expressions E1 and E2?
+(1) E1: head == NULL / E2: 1 + getListSize(head)
+(2) E1: head->next == NULL / E2: 1 + getListSize(head->next)
+(3) E1: head == NULL / E2: 1 + getListSize(head->next)
+(4) E1: head->next == NULL / E2: 1 + getListSize(head)
+= 2
+~ The base case returns 1, so it must be the last node (head->next == NULL), not an empty list (which should count 0). The recursive case counts this node plus the size of the rest: 1 + getListSize(head->next). (1) and (4) recurse on head itself and never terminate. (3) returns 1 for NULL, so it overcounts by one. Answer (2).
+
+Q 40 | cs | Programming & Data Structures
+Let P be the set of all integers from 1 to 15. Consider any order of insertion of the elements of P into a binary search tree that creates a complete binary tree.
+Which one of the following elements can NEVER be the third element that is inserted?
+(1) 4
+(2) 2
+(3) 10
+(4) 5
+= 4
+~ 15 keys in a complete BST give the perfect tree: root 8; level 1: 4, 12; level 2: 2, 6, 10, 14; level 3: the odd numbers. A node can be inserted only after all of its ancestors. The first insert is 8, and the second is 4 or 12. The third can be the other of 4/12, or a child of the second key (2, 6, 10 or 14). So 4, 2 and 10 are possible. 5 lies at level 3, below 8, 4 and 6, so it needs three earlier inserts and can be fourth at the earliest. Answer (4).
+
+Q 41 | cs | Algorithms
+Let G(V, E) be an undirected, edge-weighted graph with integer weights. The weight of a path is the sum of the weights of the edges in that path. The length of a path is the number of edges in that path.
+Let s ∈ V be a vertex in G. For every u ∈ V and for every k ≥ 0, let dₖ(u) denote the weight of a shortest path (in terms of weight) from s to u of length at most k. If there is no path from s to u of length at most k, then dₖ(u) = ∞.
+Consider the statements:
+S1: For every k ≥ 0 and u ∈ V, dₖ₊₁(u) ≤ dₖ(u).
+S2: For every (u, v) ∈ E, if (u, v) is part of a shortest path (in terms of weight) from s to v, then for every k ≥ 0, dₖ(u) ≤ dₖ(v).
+Which one of the following options is correct?
+(1) Only S1 is true
+(2) Only S2 is true
+(3) Both S1 and S2 are true
+(4) Neither S1 nor S2 is true
+= 1
+~ S1: every path of length ≤ k also has length ≤ k + 1, so dₖ₊₁ is a minimum over a larger set and cannot exceed dₖ. S1 is true. S2 fails. Weights may be negative: if w(u, v) < 0, then reaching v through u is cheaper than reaching u. Even with positive weights, the hop bound can break it: if v has a heavy direct edge from s while u is reachable only by a long light path, then d₁(v) is finite and d₁(u) = ∞. Answer (1).
+
+Q 42 | cs | Compiler Design
+Consider the control flow graph shown in the figure.
+Which one of the following options correctly lists the set of redundant expressions (common subexpressions) in the basic blocks B4 and B5?
+Note: All the variables are integers.
+! img/gate26-cs1-q042.png
+(1) B4: { b + i } / B5: { c + m }
+(2) B4: { g ∗ k } / B5: { c + m }
+(3) B4: { g ∗ k, b + i } / B5: { }
+(4) B4: { g ∗ k } / B5: { }
+= 4
+~ An expression in a block is redundant if it is available on every path into the block, with no intervening change to its operands. g ∗ k is computed in both B2 (a = g ∗ k) and B3 (t = g ∗ k), and g and k are never reassigned, so it is available at B4 and redundant there. b + i is computed in B1, but B3 redefines b (b = c + m), so it is not available along B3 → B4. c + m is computed only in B3, not on the path through B2, and B4 does not compute it, so it is not available at B5. Answer (4).
+
+Q 43 | cs | Databases
+Consider a relational database schema with two relations R(P, Q) and S(X, Y).
+Let E = {⟨u⟩ ∣ ∃v ∃w ⟨u, v⟩ ∈ R ∧ ⟨v, w⟩ ∈ S} be a tuple relational calculus expression.
+Which one of the following relational algebraic expressions is equivalent to E ?
+(1) Π_P(R ⋈_(R.P=S.X) S)
+(2) Π_P(S ⋈_(S.X=R.Q) R)
+(3) Π_P(R ⋈_(R.P=S.Y) S)
+(4) Π_P(S ⋈_(S.Y=R.Q) R)
+= 2
+~ ⟨u, v⟩ ∈ R means u is R.P and v is R.Q. ⟨v, w⟩ ∈ S means the same v is S.X, and w (S.Y) is free. So E returns the P values of R tuples whose Q value appears as an X value in S. In relational algebra that is Π_P(S ⋈_(S.X=R.Q) R). Answer (2).
+
+Q 44 | cs | Computer Networks
+A TCP sender successfully establishes a connection with a TCP receiver and starts the transmission of segments. The TCP congestion control mechanism's slow-start threshold is set to 10000 segments. Assume that the round-trip time is fixed at 1 millisecond. Assume that the sender always has data to send, the segments are numbered from 1, and no segment is lost. Let t denote the time (in milliseconds) at which the transmission of segment number 2000 starts.
+Which one of the following options is correct?
+(1) 9 ≤ t < 10
+(2) 10 ≤ t < 11
+(3) 11 ≤ t < 12
+(4) 12 ≤ t < 13
+= 2
+~ The threshold of 10000 is never reached, so the window doubles every RTT (slow start). In the RTT starting at t = k ms, the window is 2ᵏ, and segments 2ᵏ to 2ᵏ⁺¹ − 1 are sent: 1 at t = 0, 2–3 at t = 1, 4–7 at t = 2, and so on. Segment 2000 lies in 1024–2047, the batch for k = 10. So its transmission starts during 10 ≤ t < 11. Answer (2).
+
+Q 45 | cs | Computer Networks
+Consider the implementation of sliding window protocol over a lossless link, with a window size of W frames, where each frame is of size 1000 bits (including header). The bandwidth of the link is 100 kbps (1k = 10³) and the one-way propagation delay is 100 milliseconds. Assume that processing times at the sender and receiver are zero and the transmission time of acknowledgements is also zero. Which one of the following options gives the minimum size of W (in number of frames) required to achieve 100% link utilization?
+(1) 10
+(2) 21
+(3) 20
+(4) 11
+= 2
+~ Transmission time Tt = 1000 bits / 10⁵ bps = 10 ms, and the propagation delay is Tp = 100 ms. The first ACK returns after Tt + 2Tp = 10 + 200 = 210 ms. To keep the link busy until then, the sender needs W·Tt ≥ 210 ms. So W ≥ 210/10 = 21 frames. Answer (2).
+
+Q 46 | em | Calculus
+(One or more options correct) Let f: ℝ → ℝ be defined as follows:
+f(x) = (|x|/2 − x)(x − |x|/2)
+Which of the following statements is/are true?
+(1) f has a local maximum
+(2) f has a local minimum
+(3) f′ is continuous over ℝ
+(4) f′ is not differentiable over ℝ
+= 1,3,4
+~ For x ≥ 0: f = (−x/2)(x/2) = −x²/4. For x < 0: f = (−3x/2)(3x/2) = −9x²/4. So f ≤ 0 with f(0) = 0, which is a local (and global) maximum, and f has no local minimum. f′ = −x/2 for x ≥ 0 and −9x/2 for x < 0; both pieces give 0 at x = 0, so f′ is continuous. f″ jumps from −9/2 to −1/2 at 0, so f′ is not differentiable at x = 0 and hence not differentiable over all of ℝ. Answer 1, 3, 4.
+
+Q 47 | cs | Algorithms
+(One or more options correct) Let G(V, E) be a simple, undirected graph. A vertex cover of G is a subset V′ ⊆ V such that for every (u, v) ∈ E, u ∈ V′ or v ∈ V′. Let the size of the smallest vertex cover in G be k. Let S be any vertex cover of size k.
+For a vertex v ∈ V, which of the following constraints will always ensure that v ∈ S?
+(1) The degree of v is at least k + 1
+(2) The vertex v is on a path of length k + 1
+(3) The vertex v is on a cycle of length k + 1
+(4) The vertex v is a part of a clique of size k
+= 1
+~ (1): if v ∉ S, every edge at v must be covered by its other end, so all of v's ≥ k + 1 neighbours are in S and |S| ≥ k + 1 > k, a contradiction. So v ∈ S. (2) and (3) fail: an endpoint of a path or a vertex on a cycle can be left out of a minimum cover (in a triangle, k = 2 and any one vertex is excluded). (4) fails: a clique of size k needs only k − 1 of its vertices in the cover, so some member can be left out. Answer 1.
+
+Q 48 | cs | Digital Logic
+(One or more options correct) Consider a Boolean function F with the following minterm expression:
+F(P, Q, R, S) = ∑ m (1, 2, 3, 4, 5, 7, 10, 12, 13, 14)
+Which of the following options is/are the minimal sum-of-products expression(s) of F ? (X′ denotes the complement of X.)
+(1) P′S + QR′ + P′Q′R + Q′RS′
+(2) P′S + QR′ + P′Q′R + PRS′
+(3) P′S + QR′ + PQS′ + PRS′
+(4) P′S + QR′ + PQS′ + Q′RS′
+= 2,4
+~ The essential prime implicants are P′S (1, 3, 5, 7) and QR′ (4, 5, 12, 13). That leaves 2, 10 and 14 to cover with two 3-literal terms. P′Q′R = {2, 3}, Q′RS′ = {2, 10}, PRS′ = {10, 14} and PQS′ = {12, 14}. (2) covers 2 with P′Q′R and 10, 14 with PRS′. (4) covers 2, 10 with Q′RS′ and 14 with PQS′. (1) misses 14 and (3) misses 2. Answer 2, 4.
+
+Q 49 | cs | Algorithms
+(One or more options correct) Let G(V, E) be a simple, undirected, edge-weighted graph with unique edge weights.
+Which of the following statements about the minimum spanning trees (MST) of G is/are true?
+(1) In every cycle C of G, the edge with the largest weight in C is not in any MST
+(2) In every cycle C of G, the edge with the smallest weight in C is in every MST
+(3) For every vertex v ∈ V, the edge with the largest weight incident on v is not in any MST
+(4) For every vertex v ∈ V, the edge with the smallest weight incident on v is in every MST
+= 1,4
+~ With distinct weights the MST is unique. (1) is the cycle property: the heaviest edge of a cycle is never in the MST. (4) is the cut property applied to the cut ({v}, V − {v}): the lightest edge crossing it is in the MST. (2) fails: the lightest edge of a cycle can be the heaviest edge of another cycle formed with even lighter edges. (3) fails: a pendant vertex's only edge is in every MST even though it is its heaviest incident edge. Answer 1, 4.
+
+Q 50 | cs | Algorithms
+(One or more options correct) Consider the following pseudocode for depth-first search (DFS) algorithm which takes a directed graph G(V, E) as input, where d[v] and f[v] are the discovery time and finishing time, respectively, of the vertex v ∈ V.
+DFS(G):
+  unmark all v ∈ V
+  t ← 0
+  for each v ∈ V
+    if v is unmarked
+      t ← Explore(G, v, t)
+    end if
+  end for
+Explore(G, v, t):
+  mark v
+  t ← t + 1
+  d[v] ← t
+  for each (v, w) ∈ E
+    if w is unmarked
+      t ← Explore(G, w, t)
+    end if
+  end for
+  t ← t + 1
+  f[v] ← t
+  return t
+Suppose that the input directed graph G(V, E) is a directed acyclic graph (DAG).
+For an edge (u, v) ∈ E, which of the following options will NEVER be correct?
+(1) d[u] < d[v] < f[v] < f[u]
+(2) d[v] < d[u] < f[u] < f[v]
+(3) d[v] < f[v] < d[u] < f[u]
+(4) d[u] < d[v] < f[u] < f[v]
+= 2,4
+~ By the parenthesis theorem, two DFS intervals are either nested or disjoint, never partly overlapping, so (4) never happens. (2) says u is a descendant of v, which would make (u, v) a back edge and create a cycle, impossible in a DAG. (1) is a tree or forward edge, and (3) is a cross edge to an already finished v; both can happen in a DAG. Answer 2, 4.
+
+Q 51 | cs | Theory of Computation
+(One or more options correct) Let L₁ and L₂ be two languages over a finite alphabet, such that L₁ ∩ L₂ and L₂ are regular languages.
+Which of the following statements is/are always true?
+(1) L₁ is regular
+(2) L₁ ∪ L₂ is regular
+(3) L₂ is context-free
+(4) L₁ is context-free
+= 3
+~ Take L₂ = ∅: then L₁ ∩ L₂ = ∅ is regular for every L₁, so L₁ can be anything, even non-context-free. That breaks (1) and (4), and L₁ ∪ L₂ = L₁ breaks (2). L₂ is given to be regular, and every regular language is context-free, so (3) always holds. Answer 3.
+
+Q 52 | cs | Theory of Computation
+(One or more options correct) Consider the following context-free grammar G.
+S → abaABAbba
+A → aaBBAb | bBabaa
+B → aBb | ab
+In the above grammar, S is the start symbol, a and b are terminal symbols, and A and B are non-terminal symbols.
+Let L(G) be the language generated by the grammar G. For a string s ∈ L(G), let n₁(s) be the number of a's in s and n₂(s) be the number of b's in s.
+Which of the following statements is/are true?
+(1) There is a string s ∈ L(G) such that n₁(s) < n₂(s)
+(2) For every string s ∈ L(G), n₁(s) ≥ n₂(s)
+(3) There is a string s ∈ L(G) such that n₁(s) > 2n₂(s)
+(4) For every string s ∈ L(G), n₁(s) ≤ 2n₂(s)
+= 2,4
+~ B gives aⁿbⁿ, which is balanced. For A, let e = #a − #b. bBabaa gives e = +1. Each use of aaBBAb adds +1 (aa against b). So any A-string has e ≥ 1, and S's terminals aba…bba are balanced, so n₁ − n₂ ≥ 2 > 0: (1) is false and (2) is true. For the ratio, each B-string has equal a's and b's, bBabaa adds 3 a's to 2 b's beyond its B, each aaBB…b layer adds 2 a's to 1 b beyond its two B's (which bring at least 2 b's), and the S frame is 3 a's to 3 b's. Every piece has #a ≤ 2·#b, so n₁ ≤ 2n₂ always: (4) is true and (3) is false. Answer 2, 4.
+
+Q 53 | cs | Compiler Design
+(One or more options correct) Consider the following two syntax-directed definitions SDD1 and SDD2 for type declarations.
+SDD1 (Grammar G1 : Semantic Rules):
+D → T V : D.type = T.type ; V.type = T.type
+T → int : T.type = int
+T → float : T.type = float
+V → V₁ id : V₁.type = V.type ; put(id.entry, V.type)
+V → id : put(id.entry, V.type)
+SDD2 (Grammar G2 : Semantic Rules):
+D → D₁ id : D.type = D₁.type ; put(id.entry, D₁.type)
+D → T id : D.type = T.type ; put(id.entry, T.type)
+T → int : T.type = int
+T → float : T.type = float
+D is the start symbol, and int, float and id are the three terminals. The non-terminal V₁ is the same as V and the non-terminal D₁ is the same as D. Here, the subscript is used to differentiate the grammar symbols on the two sides of a production. The function put updates the symbol table with the type information for an identifier.
+Let P and Q be the languages specified by grammars G1 and G2, respectively.
+Which of the following statements is/are true?
+(1) The languages P and Q are the same
+(2) SDD2 is S-attributed and contains only synthesized attributes
+(3) SDD1 is L-attributed and contains only inherited attributes
+(4) The specifications of SDD1 and SDD2 are such that the same entries get added to the symbol table
+= 1,2,4
+~ G1 derives T id id … id (V → V id | id gives id⁺), and G2 derives T id followed by more ids, so both languages are (int | float) id⁺: (1) is true. In SDD2, every attribute (D.type, T.type) is computed from children, so it is S-attributed: (2) is true. SDD1 is L-attributed, but T.type and D.type are synthesized, so "only inherited" is false: (3) is false. Both SDDs call put once per id with the declared type, so the symbol table gets the same entries: (4) is true. Answer 1, 2, 4.
+
+Q 54 | cs | Computer Organization & Architecture
+(One or more options correct) Consider a system that has a cache memory unit and a memory management unit (MMU). The address input to the cache memory is a physical address. The MMU has a translation lookaside buffer (TLB). Assume that when a page is evicted from the main memory, the corresponding blocks in the cache are marked as invalid.
+For a given memory reference, which of the following sequences of events can NEVER happen?
+(1) TLB miss, Page table hit, Cache hit
+(2) TLB hit, Page table miss, Cache hit
+(3) TLB miss, Page table miss, Cache hit
+(4) TLB miss, Page table miss, Cache miss
+= 2,3
+~ A TLB hit gives the translation directly and the page table is not consulted. A TLB entry also exists only for a resident page, so "TLB hit, page table miss" is impossible (2). A page table miss is a page fault: the page is not in memory, so its cache blocks were invalidated on eviction and the access cannot hit in the cache (3). (1) is normal, with the page in memory and its block still cached. (4) is a page fault followed by a cache miss, which is also possible. Answer 2, 3.
+
+Q 55 | cs | Algorithms
+(One or more options correct) An undirected, unweighted, simple graph G(V, E) is said to be 2-colorable if there exists a function c: V → {0, 1} such that for every (u, v) ∈ E, c(u) ≠ c(v).
+Which of the following statements about 2-colorable graphs is/are true?
+(1) If G is 2-colorable, then G may contain cycles of odd length
+(2) If G is 2-colorable, then G may contain cycles of even length
+(3) An optimal algorithm for testing whether G is 2-colorable runs in time Θ(|V| + |E|), if G is represented as an adjacency list
+(4) An optimal algorithm for testing whether G is 2-colorable runs in time Θ(|E| log|V|), if G is represented as an adjacency list
+= 2,3
+~ A graph is 2-colorable exactly when it is bipartite, which means it has no odd cycle: (1) is false. Even cycles such as C₄ are bipartite: (2) is true. BFS or DFS colouring each component alternately, and checking every edge, runs in Θ(|V| + |E|) on adjacency lists. That is optimal, since the whole graph must be read, so (3) is true and (4) is false. Answer 2, 3.
+
+Q 56 | cs | Computer Networks
+(One or more options correct) An ISP having an address block 202.16.0.0/15 assigns a block of 6000 IP addresses to a client, using the classless internet domain routing (CIDR) super-netting approach. Which of the following address blocks can be assigned by the ISP?
+(1) 202.16.0.0/19
+(2) 202.17.64.0/19
+(3) 202.16.32.0/19
+(4) 202.17.24.0/19
+= 1,2,3
+~ 6000 addresses need the next power of two, 2¹³ = 8192, which is a /19 block. A /19 must start on a multiple of 32 in the third octet (8192 = 32 × 256) and lie inside 202.16.0.0 – 202.17.255.255. 202.16.0.0, 202.17.64.0 and 202.16.32.0 have third octets 0, 64 and 32, all multiples of 32, so they are valid. 202.17.24.0 has third octet 24, which is not aligned, so it is not a valid /19. Answer 1, 2, 3.
+
+Q 57 | cs | Algorithms
+(Numerical answer) Let G be an undirected graph, which is a path on 8 vertices. The number of matchings in G is ______. (answer in integer)
+= 34 to 34
+~ Let m(n) be the number of matchings, including the empty one, in a path on n vertices. Either the last vertex is unmatched, leaving m(n − 1) matchings, or the last edge is used, leaving m(n − 2). So m(n) = m(n − 1) + m(n − 2), with m(1) = 1 and m(2) = 2. The sequence is 1, 2, 3, 5, 8, 13, 21, 34, so m(8) = 34.
+
+Q 58 | em | Probability & Statistics
+(Numerical answer) Let X be a random variable which takes values in the set {1, 2, 3, 4, 5, 6, 7, 8}. Further, Pr(X = 1) = Pr(X = 2) = Pr(X = 5) = Pr(X = 7) = 1/6 and Pr(X = 3) = Pr(X = 4) = Pr(X = 6) = Pr(X = 8) = 1/12.
+The expected value of X, denoted by E[X], is equal to ___________. (rounded off to two decimal places)
+= 4.24 to 4.26
+~ Check the probabilities: 4·(1/6) + 4·(1/12) = 2/3 + 1/3 = 1. E[X] = (1 + 2 + 5 + 7)/6 + (3 + 4 + 6 + 8)/12. That is 15/6 + 21/12 = 2.5 + 1.75. So E[X] = 4.25.
+
+Q 59 | cs | Operating Systems
+(Numerical answer) Consider a hard disk with a rotational speed of 15000 rpm. The time to move the read/write head from a track to its adjacent track is 1 millisecond. Initially, the head is on track 0. The number of sectors per track is 400. The sector size is 1024 bytes. It is necessary to transfer data from 10 randomly located sectors in each of the following tracks in the order: 5, 12 and 7.
+The total time for the data transfer (in milliseconds) from the hard disk is _________. (rounded off to one decimal place)
+= 77.3 to 77.3
+~ One rotation takes 60000/15000 = 4 ms, so the average rotational latency is 2 ms and one sector transfer takes 4/400 = 0.01 ms. Seek time is 0 → 5 (5 ms), then 5 → 12 (7 ms), then 12 → 7 (5 ms), a total of 17 ms. Each of the 30 randomly placed sectors costs 2 + 0.01 = 2.01 ms, so 30 × 2.01 = 60.3 ms. Total = 17 + 60.3 = 77.3 ms.
+
+Q 60 | cs | Computer Organization & Architecture
+(Numerical answer) The EX stage of a pipelined processor performs the memory read operations for LOAD instructions, and the operations for the arithmetic and logic instructions. Let t_EX denote the time taken by the EX stage to perform the operation for an instruction. For each instruction type, the values of t_EX and M (the number of instructions of that type in a sequence of 100 instructions for a program P), are given in the table below. The duration of the pipeline clock cycle is 1 nanosecond. Assume that the latch time for the interstage buffers in the pipeline is negligible.
+Instruction | t_EX in nanoseconds | M
+LOAD | 1.8 | 15
+IMUL | 1.5 | 10
+IDIV | 2.5 | 5
+FADD | 1.7 | 10
+FSUB | 1.7 | 5
+FMUL | 2.8 | 15
+FDIV | 3.2 | 5
+All other instructions | Less than 1.0 | 35
+When program P is executed, the number of clock cycles for which the pipeline is stalled due to structural hazards in the EX stage is ______. (answer in integer)
+= 95 to 95
+~ An instruction occupies EX for ⌈t_EX⌉ cycles, and each extra cycle beyond the first stalls the pipeline. Stalls per instruction: LOAD 1, IMUL 1, IDIV 2, FADD 1, FSUB 1, FMUL 2, FDIV 3, others 0. Total = 15·1 + 10·1 + 5·2 + 10·1 + 5·1 + 15·2 + 5·3. That is 15 + 10 + 10 + 10 + 5 + 30 + 15 = 95 cycles.
+
+Q 61 | cs | Programming & Data Structures
+(Numerical answer) Consider the recursive functions represented by the following code segment:
+int bar(int n){
+     if (n == 1) return 0;
+     else return 1 + bar(n/2);
+}
+int foo(int n){
+     if (n == 1) return 1;
+     else return 1 + foo(bar(n));
+}
+The smallest positive integer n for which foo(n) returns 5 is ______. (answer in integer)
+Note: Ignore syntax errors (if any) in the function.
+= 65536 to 65536
+~ bar(n) = ⌊log₂ n⌋, so foo(n) = 1 + foo(⌊log₂ n⌋), with foo(1) = 1. foo = 2 needs ⌊log₂ n⌋ = 1, smallest n = 2. foo = 3 needs ⌊log₂ n⌋ ∈ {2, 3}, smallest n = 4. foo = 4 needs ⌊log₂ n⌋ ≥ 4 with foo = 3, smallest n = 2⁴ = 16. foo = 5 needs ⌊log₂ n⌋ = 16 at least, so n = 2¹⁶ = 65536.
+
+Q 62 | cs | Programming & Data Structures
+(Numerical answer) The following sequence corresponds to the preorder traversal of a binary search tree T:
+50, 25, 13, 40, 30, 47, 75, 60, 70, 80, 77
+The position of the element 60 in the postorder traversal of T is ______. (answer in integer)
+Note: The position begins with 1.
+= 7 to 7
+~ Rebuild the tree: root 50. Left subtree: 25 with children 13 and 40, and 40 has children 30 and 47. Right subtree: 75 with left child 60 (which has right child 70) and right child 80 (which has left child 77). Postorder: 13, 30, 47, 40, 25, 70, 60, 77, 80, 75, 50. 60 is in position 7.
+
+Q 63 | cs | Operating Systems
+(Numerical answer) Consider the following program snippet. Assume that the program compiles and runs successfully. Further, assume that the fork() system call is always successful in creating a process.
+int main () {
+   int i;
+   for (i = 0; i < 3; i++){
+      if (fork() == 0){
+        continue;
+      }
+      break;
+   }
+   printf("Hello!");
+   return 0;
+}
+The total number of times that the printf statement gets executed is ________. (answer in integer)
+= 4 to 4
+~ In each iteration, the parent (fork returns non-zero) breaks out and prints, and only the child continues the loop. i = 0: the original process forks, then prints. i = 1: the child forks, then prints. i = 2: the grandchild forks, then prints. The great-grandchild finds i = 3, leaves the loop and prints. That is a chain of 4 processes, so "Hello!" is printed 4 times.
+
+Q 64 | cs | Operating Systems
+(Numerical answer) Consider a CPU that has to execute two types of processes. The first type, Actuators (A), requires a CPU burst of 6 seconds. The second type, Controllers (C), requires a CPU burst of 8 seconds. A new process of type A arrives at time t = 10, 20, 30, 40, and 50 (in seconds). Similarly, a new process of type C arrives at time t = 11, 22, 33, 44, and 55 (in seconds). The CPU scheduling policy is First Come First Serve (FCFS). The first process of type A starts running at t = 10 seconds. The average waiting time (in seconds) for the 10 processes is ___________. (rounded off to one decimal place)
+= 9.5 to 9.5
+~ The arrival order is A10, C11, A20, C22, A30, C33, A40, C44, A50, C55, and the CPU is never idle after t = 10. Schedule: A1 10–16 (wait 0), C1 16–24 (5), A2 24–30 (4), C2 30–38 (8), A3 38–44 (8), C3 44–52 (11), A4 52–58 (12), C4 58–66 (14), A5 66–72 (16), C5 72–80 (17). Total wait = 0 + 5 + 4 + 8 + 8 + 11 + 12 + 14 + 16 + 17 = 95. Average = 95/10 = 9.5 s.
+
+Q 65 | cs | Databases
+(Numerical answer) Consider a relational database schema with a relation R(A, B, C, D). If {A, B} and {A, C} are the only two candidate keys of the relation R, then the number of superkeys of relation R is ______. (answer in integer)
+= 6 to 6
+~ A superkey is any superset of a candidate key. Supersets of AB: C and D are free, so 2² = 4. Supersets of AC: B and D are free, so 4. Supersets of both, which contain ABC: D is free, so 2. By inclusion-exclusion, 4 + 4 − 2 = 6 (AB, AC, ABC, ABD, ACD, ABCD).

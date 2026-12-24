@@ -1520,6 +1520,14 @@
    "live": "rajasthan-rssb/"
   },
   {
+   "id": "gate",
+   "cat": "net",
+   "b": "IIT",
+   "t": "GATE",
+   "n": "Graduate Aptitude Test in Engineering",
+   "live": "gate/"
+  },
+  {
    "id": "jee-advanced",
    "cat": "net",
    "b": "IIT",

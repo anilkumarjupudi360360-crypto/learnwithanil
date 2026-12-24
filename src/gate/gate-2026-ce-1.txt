@@ -1,0 +1,499 @@
+# GATE 2026 Civil Engineering (CE-1), held 14 February 2026 (forenoon): IIT Guwahati's official question paper with IIT Guwahati's official answer key (gate2026.iitg.ac.in/QPs-answer-keys.html). 65 questions, 100 marks, 3 hours; General Aptitude Q1–10. Marks-to-all questions left out: 19.
+
+Q 1 | ga | Verbal Aptitude
+‘The shopkeeper sells lemons.’ In this sentence, the word ‘lemons’ is the ________.
+(1) object
+(2) subject
+(3) predicate
+(4) verb
+= 1
+~ Identify who acts and what receives the action. ‘The shopkeeper’ performs the action, so it is the subject; ‘sells’ is the verb; ‘sells lemons’ together is the predicate. ‘Lemons’ is the thing that is sold, i.e. it receives the action of the verb, so it is the (direct) object. Answer (1).
+
+Q 2 | ga | Spatial Aptitude
+The figure below is supposed to show three non-overlapping shapes – one oval and two triangles. Which one of the following figures P, Q, R, or S fits the missing portion indicated by ‘?’ and completes the oval and the two triangles?
+! img/gate26-ce1-q002.png
+(1) P
+(2) Q
+(3) R
+(4) S
+= 1
+~ Look at what is cut away from each shape by the blank rectangle. The oval (top left) has lost its lower-right part, so the piece must show a curved quarter-oval in its top-left corner. The upper triangle (top right) has lost its lower-left corner, so the piece needs a thin wedge in its top-right corner that tapers towards the left. The lower triangle has lost its apex, so the piece needs a triangle tip pointing upward, standing on the bottom edge. Only P has all three pieces in these positions with the right orientation (Q's lower triangle leans the wrong way, R's upper wedge points down, S has a half-oval in the wrong place). Answer (1) P.
+
+Q 3 | ga | Quantitative Aptitude
+At how many points will the curves y = x² and y = −x² − 2x − 1 intersect in the real (x, y) plane?
+(1) 0
+(2) 1
+(3) 2
+(4) 3
+= 1
+~ Equate the two curves: x² = −x² − 2x − 1, i.e. 2x² + 2x + 1 = 0. Discriminant = 2² − 4·2·1 = 4 − 8 = −4 < 0, so there is no real x. (Equivalently y = x² ≥ 0 while y = −(x + 1)² ≤ 0, and both are 0 at different x.) The curves never meet: 0 points. Answer (1).
+
+Q 4 | ga | Verbal Aptitude
+‘If Anish had scored hundred runs in today’s match, he would have been made the captain of his team. He would have then become the youngest captain in his team’s history. Unfortunately, he got out without scoring any runs. Hence, there won’t be any change in the captaincy for now.’ Based on the paragraph above, which one of the following statements is true?
+(1) Anish made hundred runs but was denied captaincy.
+(2) Anish was the captain of his team before the game today.
+(3) The current captain is older than Anish.
+(4) Anish is the youngest player in his team.
+= 3
+~ Check each option against the passage. (1) is false: he scored no runs. (2) is false: he 'would have been made' captain, so he is not captain now. (4) is not stated anywhere. Since Anish would have become the youngest captain in the team’s history, every captain so far, including the current one, must be older than Anish. Answer (3).
+
+Q 5 | ga | Spatial Aptitude
+Which one of the following figures P, Q, R, or S, correctly shows the 45° clockwise-rotated version of figure (I)?
+! img/gate26-ce1-q005.png
+(1) P
+(2) Q
+(3) R
+(4) S
+= 2
+~ A 45° clockwise turn makes the square pattern a diamond whose top corner is the old top-left corner and whose right corner is the old top-right corner. Track the hooks on the old top edge: they must now run down the upper-right edge of the diamond, still opening the same way relative to the edge, and the old left-edge hooks must run along the upper-left edge. P and R are mirror-type arrangements and S differs in the inner hooks; only Q keeps every hook in the right place and orientation. Answer (2) Q.
+
+Q 6 | ga | Verbal Aptitude
+Match the words in Column I with their synonyms in Column II.
+Column I: (i) Lonely ; (ii) Literal ; (iii) Lousy ; (iv) Lethal
+Column II: (p) Verbatim ; (q) Solitary ; (r) Deadly ; (s) Terrible
+(1) (i)-(q); (ii)-(p); (iii)-(s); (iv)-(r)
+(2) (i)-(q); (ii)-(s); (iii)-(r); (iv)-(p)
+(3) (i)-(s); (ii)-(p); (iii)-(q); (iv)-(r)
+(4) (i)-(r); (ii)-(s); (iii)-(p); (iv)-(q)
+= 1
+~ Match meanings: lonely = solitary (q); literal = word for word = verbatim (p); lousy = very bad = terrible (s); lethal = causing death = deadly (r). So (i)-(q), (ii)-(p), (iii)-(s), (iv)-(r). Answer (1).
+
+Q 7 | ga | Quantitative Aptitude
+In the given figure, PQ is the diameter of a circle with center O. Two points R and S are chosen on the circle such that ∠ROS = 80°. When PR and QS are extended, they meet at T. The value of ∠RTS is _________________
+! img/gate26-ce1-q007.png
+(1) 40°
+(2) 50°
+(3) 60°
+(4) 80°
+= 2
+~ Angle in a semicircle: PQ is a diameter, so ∠PRQ = 90°, hence ∠QRT = 90° (R lies on PT). The inscribed angle RQS subtends arc RS, so ∠RQS = ½∠ROS = 40°. In triangle RQT, ∠TRQ = 90° and ∠RQT = 40°, so ∠RTS = 180° − 90° − 40° = 50°. (Check: secant rule ∠T = ½(arc PQ − arc RS) = ½(180° − 80°) = 50°.) Answer (2).
+
+Q 8 | ga | Analytical Aptitude
+Based on the relationship between each polygon and the number inside it, the value of ‘X’ is ______
+Figure: a triangle containing 6, a square containing 24, a pentagon containing 120 and a hexagon containing X.
+(1) 720
+(2) 596
+(3) 24
+(4) 240
+= 1
+~ Relate each number to the number of sides n: triangle n = 3 gives 6 = 3!, square n = 4 gives 24 = 4!, pentagon n = 5 gives 120 = 5!. So the number is n!. For the hexagon n = 6: X = 6! = 720. Answer (1).
+
+Q 9 | ga | Analytical Aptitude
+Consider a linear arrangement of seven bulbs, each of which can be in the ON or OFF states. The initial configuration of the bulbs is shown in the figure. In every Step, the states of the bulbs are changed based on the following rules:
+• Any OFF bulb with exactly one ON neighbor at the end of the previous Step is turned ON.
+• Any ON bulb with both neighbors ON at the end of the previous Step is turned OFF.
+• The state of any bulb not meeting the conditions above is left unchanged.
+The state of bulbs at the end of Step 1 and Step 2 are also shown in the figure.
+Figure (bulbs 1 to 7, left to right): Initial: OFF OFF OFF ON OFF OFF OFF ; after Step 1: OFF OFF ON ON ON OFF OFF ; after Step 2: OFF ON ON OFF ON ON OFF.
+The number of bulbs which are ON at the end of Step 8 is ______
+(1) 5
+(2) 4
+(3) 3
+(4) 0
+= 2
+~ Apply the rules to all bulbs at once (1 = ON). Step 2: 0110110. Step 3: bulbs 1 and 7 are OFF with exactly one ON neighbour, so they turn ON; bulb 4 is OFF with two ON neighbours, so it stays OFF; no ON bulb has both neighbours ON: 1110111. Step 4: bulbs 2 and 6 are ON with both neighbours ON, so they turn OFF: 1010101. Step 5: every OFF bulb (2, 4, 6) has two ON neighbours and every ON bulb has OFF neighbours, so nothing changes; the pattern 1010101 stays the same through Step 8. Bulbs ON = 4. Answer (2).
+
+Q 10 | ga | Quantitative Aptitude
+P and Q are two positive integers such that P² = Q² + 13. The product of the numbers P and Q is _________
+(1) 13
+(2) 26
+(3) 39
+(4) 42
+= 4
+~ Factorise: P² − Q² = (P − Q)(P + Q) = 13. Since 13 is prime and P + Q > P − Q > 0, P − Q = 1 and P + Q = 13. So P = 7, Q = 6 (check 49 = 36 + 13). PQ = 42. Answer (4).
+
+Q 11 | em | Linear Algebra
+Matrix P is given as P = [[1, 0, 1], [0, 1, 0], [1, 0, 1]]. The TRUE option is
+(1) Trace of P is equal to the sum of the Eigen values of P.
+(2) Pᵀ P is an identity matrix.
+(3) P is a skew-symmetric matrix.
+(4) Absolute magnitude of each Eigen value is 1.
+= 1
+~ The sum of eigenvalues of any square matrix equals its trace, so (1) is true. Check: trace = 3; P has eigenvalues 0 (rows 1 and 3 are equal, det = 0), 1 (vector (0, 1, 0)) and 2 (vector (1, 0, 1)), sum = 3. (4) fails because of λ = 0 and 2. P is symmetric, not skew-symmetric, so (3) fails. PᵀP = P² = [[2, 0, 2], [0, 1, 0], [2, 0, 2]] ≠ I, so (2) fails. Answer (1).
+
+Q 12 | em | Linear Algebra
+Given: [[1, 1, 1], [1, 0, 2]] {x₁, x₂, x₃}ᵀ = {0, 0}ᵀ. The above system of equations represents a
+(1) plane
+(2) line
+(3) volume
+(4) point
+= 2
+~ It is a homogeneous system of 2 equations in 3 unknowns. The two rows (1, 1, 1) and (1, 0, 2) are not proportional, so rank = 2 and the solution space has dimension 3 − 2 = 1. From the second equation x₁ = −2x₃, then x₂ = −x₁ − x₃ = x₃, so the solutions are t(−2, 1, 1): a line through the origin (the intersection of two planes). Answer (2).
+
+Q 13 | ce | Structural Engineering
+A thin-walled spherical gas balloon of radius R and wall thickness t (t << R) is subjected to an internal (gauge) pressure p. The maximum tensile and shear stresses in the balloon wall are, respectively:
+(1) Zero and pR/2t
+(2) pR/2t and Zero
+(3) pR/2t and pR/4t
+(4) pR/4t and Zero
+= 2
+~ For a thin sphere, equilibrium of a hemisphere gives p·πR² = σ·2πRt, so the wall stress is σ = pR/2t in every tangential direction. The two in-plane principal stresses are equal (σ₁ = σ₂ = pR/2t), so the Mohr circle in the plane of the wall shrinks to a point and the in-plane shear stress is (σ₁ − σ₂)/2 = 0. Maximum tensile stress pR/2t, shear stress zero. Answer (2).
+
+Q 14 | ce | Structural Engineering
+Black dot shown in the figure qualitatively represents the shear centre of the angle section. The option which represents the position of the shear centre is:
+! img/gate26-ce1-q014.png
+(1) Option A
+(2) Option B
+(3) Option C
+(4) Option D
+= 4
+~ The shear centre is the point through which the resultant of the shear flow passes. In an angle section the shear flow in each thin leg runs along the centre line of that leg, so both resultants pass through the point where the two leg centre lines meet. Their resultant therefore always acts through the junction (heel) of the two legs, so the shear centre lies at the corner of the angle, as shown in option D. Answer (4).
+
+Q 15 | ce | Structural Engineering
+Which one of the following is utilized to determine the long-term deformation of concrete under sustained loading?
+(1) Creep
+(2) Shrinkage
+(3) Modulus of rupture
+(4) Split tensile strength
+= 1
+~ Creep is the increase of strain with time under a constant, sustained stress, so it governs long-term deflection under sustained load (through the creep coefficient and effective modulus Ec/(1 + θ)). Shrinkage is a load-independent volume change; modulus of rupture and split tensile strength are strength properties. Answer (1).
+
+Q 16 | ce | Water Resources Engineering
+Two reservoirs having different water levels are connected by two long parallel pipelines of same length and same material but having diameters of 600 mm and 400 mm. Using Darcy-Weisbach equation, the ratio of flowrate of water in the bigger diameter pipe to that in the smaller diameter pipe is
+(1) 0.54
+(2) 1.22
+(3) 1.84
+(4) 2.76
+= 4
+~ Parallel pipes between the same reservoirs have the same head loss h = fLQ²/(12.1D⁵). With the same f and L, Q² ∝ D⁵, i.e. Q ∝ D^2.5. Q₁/Q₂ = (600/400)^2.5 = 1.5^2.5 = 2.25 × 1.2247 = 2.76. Answer (4).
+
+Q 17 | ce | Water Resources Engineering
+An irrigation canal is to be designed to deliver 10 cumec to meet the peak demand of 7500 hectare of cropped area. The estimated canal losses are 50 % of the head discharge. The duty (in hectare/cumec) on capacity of this canal is
+(1) 375
+(2) 1125
+(3) 1500
+(4) 1875
+= 1
+~ The canal must carry the delivery plus losses at its head. Losses = 50 % of head discharge, so delivered 10 cumec = 0.5 × Q_head, giving Q_head = 20 cumec (the design capacity). Duty on capacity = area / capacity = 7500/20 = 375 ha/cumec. Answer (1).
+
+Q 18 | ce | Geotechnical Engineering
+The name of a person in Column 1 is to be matched with the test mentioned in Column 2.
+Column 1: (I) Menard ; (II) Marchetti ; (III) Casagrande ; (IV) Proctor
+Column 2: (P) Dilatometer test ; (Q) Pressuremeter test ; (R) Compaction test ; (S) Liquid limit test
+Option giving the CORRECT match between Column 1 and Column 2 is:
+(1) (I) – (Q) ; (II) – (P) ; (III) – (S) ; (IV) – (R)
+(2) (I) – (R) ; (II) – (S) ; (III) – (Q) ; (IV) – (P)
+(3) (I) – (P) ; (II) – (Q) ; (III) – (S) ; (IV) – (R)
+(4) (I) – (R) ; (II) – (S) ; (III) – (P) ; (IV) – (Q)
+= 1
+~ Recall the tests by their inventors: Louis Ménard developed the pressuremeter (Q); Silvano Marchetti the flat dilatometer (P); Arthur Casagrande the liquid limit cup device (S); R. R. Proctor the compaction test (R). So (I)–(Q), (II)–(P), (III)–(S), (IV)–(R). Answer (1).
+
+Q 20 | ce | Geomatics Engineering
+The Whole Circle Bearing (WCB) of line AB is 150°. The length of AB is 100 m. The latitude and departure values, respectively, for this line are:
+(1) +86.60 ; +50.00
+(2) +86.60 ; −50.00
+(3) −86.60 ; +50.00
+(4) −86.60 ; −50.00
+= 3
+~ Latitude = L cos θ and departure = L sin θ with θ the WCB. Latitude = 100 cos 150° = −86.60 m (southward); departure = 100 sin 150° = +50.00 m (eastward). This fits the bearing lying in the SE quadrant (reduced bearing S 30° E). Answer (3).
+
+Q 21 | ce | Environmental Engineering
+A rapid sand filter bed of depth 0.8 m has 40 % porosity during service cycle. It is recommended that during backwash operation, the expanded filter bed should have 70 % porosity. The uniform expanded depth (in m) of the filter bed during backwash is
+(1) 1.0
+(2) 1.2
+(3) 1.4
+(4) 1.6
+= 4
+~ The volume of sand grains does not change on expansion: D(1 − n) = De(1 − ne). 0.8 × (1 − 0.40) = De × (1 − 0.70), so 0.48 = 0.30 De and De = 1.6 m. Answer (4).
+
+Q 22 | ce | Environmental Engineering
+The settling velocity of inorganic particles in the sedimentation tank of a water treatment plant is governed by
+(1) Darcy’s law
+(2) Stokes’ law
+(3) Dupuit’s law
+(4) Bernoulli’s law
+= 2
+~ Discrete fine particles settle in laminar conditions (low particle Reynolds number), where drag balances submerged weight, giving Stokes’ law vs = g(Gs − 1)d²/(18ν). Darcy and Dupuit describe groundwater flow, and Bernoulli deals with energy along a streamline. Answer (2).
+
+Q 23 | ce | Water Resources Engineering
+(One or more options correct) Gradually Varied Flow (GVF) profiles in open channels given in Column 1 are to be matched with the water surface slopes in Column 2 in the table below.
+Column 1 (GVF Profile): (P) M1 ; (Q) M2 ; (R) M3
+Column 2 (Water Surface Slope): (I) Positive ; (II) Negative ; (III) Zero
+Which of the following options is/are NOT correct?
+(1) (P) – (I) ; (Q) – (II) ; (R) – (I)
+(2) (P) – (I) ; (Q) – (II) ; (R) – (III)
+(3) (P) – (II) ; (Q) – (I) ; (R) – (I)
+(4) (P) – (I) ; (Q) – (III) ; (R) – (II)
+= 2,3,4
+~ On a mild slope, dy/dx = S₀(1 − (yn/y)^(10/3))/(1 − (yc/y)³) with yn > yc. M1 (y > yn): numerator and denominator positive, so dy/dx > 0 (backwater, rising). M2 (yc < y < yn): numerator negative, denominator positive, so dy/dx < 0 (drawdown). M3 (y < yc): both negative, so dy/dx > 0. The correct match is P–I, Q–II, R–I, which is option (1); options (2), (3) and (4) are NOT correct. Answer 2, 3, 4.
+
+Q 24 | ce | Transportation Engineering
+(One or more options correct) Cant C on a Broad Gauge railway track is calculated for an equilibrium speed V (in km/h), dynamic gauge G (in mm) and radius of curve R (in m) using formula/formulae:
+(1) C = GV²/(127 R)
+(2) C = 13.76 V²/R
+(3) C = 13.20 V²/R
+(4) C = 8.33 V²/R
+= 1,2
+~ Equilibrium cant balances the centrifugal force: C/G = V²/(gR); with V in km/h, R in m and g = 9.81 m/s², C = GV²/(127R) (C in the units of G), so (1) is right. For Broad Gauge the dynamic gauge (centre-to-centre of rail heads) is G = 1750 mm, so C = 1750V²/(127R) ≈ 13.76V²/R mm, which is (2). The other constants do not correspond to BG. Answer 1, 2.
+
+Q 25 | ce | Environmental Engineering
+(One or more options correct) Which of the following components is/are NOT removed in the secondary treatment of sewage?
+(1) Suspended settleable organic solids
+(2) Colloids including dissolved organic matter
+(3) Pathogens
+(4) Fat and grease
+= 1,3,4
+~ Secondary (biological) treatment is designed to oxidise the colloidal and dissolved organic matter left after primary treatment, so (2) is removed there. Settleable suspended solids and fat/grease are taken out earlier, in primary sedimentation and skimming, and pathogens need disinfection (tertiary treatment), so these are not the targets of secondary treatment. NOT removed: (1), (3), (4). Answer 1, 3, 4.
+
+Q 26 | em | Probability & Statistics
+(Numerical answer) Bag I contains 4 white and 6 black balls. Bag II contains 4 white and 3 black balls. One ball is drawn at random from any one of the two bags and it is found to be a black ball. The probability that the black ball was drawn from Bag I is ______ (rounded off to two decimal places).
+= 0.50 to 0.66
+~ Use Bayes’ theorem with each bag equally likely to be chosen (P = ½). P(black | I) = 6/10 = 0.6; P(black | II) = 3/7 ≈ 0.4286. P(I | black) = (½ × 0.6)/(½ × 0.6 + ½ × 0.4286) = 0.6/1.0286 = 0.583, i.e. 7/12 ≈ 0.58.
+
+Q 27 | em | Linear Algebra
+(Numerical answer) A matrix is given as: [[9, 15], [15, 50]]. By performing Cholesky decomposition, |l₂₂| of the lower triangular matrix is ______ (in integer).
+= 5 to 5
+~ Write A = LLᵀ with L = [[l₁₁, 0], [l₂₁, l₂₂]]. Then l₁₁² = 9 gives l₁₁ = 3; l₂₁l₁₁ = 15 gives l₂₁ = 5; l₂₁² + l₂₂² = 50 gives l₂₂² = 50 − 25 = 25. |l₂₂| = 5.
+
+Q 28 | em | Linear Algebra
+(Numerical answer) It is given that x and y are integers in the following equation: (x + y − 7)² + (y + 3x − 13)² = 0. The value of (x³ + y³) is ________ (in integer).
+= 91 to 91
+~ A sum of two real squares is zero only if each is zero. So x + y = 7 and 3x + y = 13. Subtracting gives 2x = 6, so x = 3 and y = 4 (both integers). x³ + y³ = 27 + 64 = 91.
+
+Q 29 | ce | Structural Engineering
+(Numerical answer) The required centre-to-centre spacing of 10 mm diameter bars is 150 mm to resist the design moment in a concrete slab. Instead of 10 mm diameter bars, if 12 mm diameter bars of the same grade are used, the required centre-to-centre spacing (in mm) to resist the same design moment becomes ________ (rounded off to the nearest integer).
+= 214 to 218
+~ The same moment with the same steel grade needs the same steel area per metre width: Ast = (πd²/4)(1000/s). So s ∝ d². s₂ = 150 × (12/10)² = 150 × 1.44 = 216 mm.
+
+Q 30 | ce | Structural Engineering
+(Numerical answer) Two steel plates are to be connected together by a 5 mm fillet weld of length 150 mm to transfer a design load. If the size of the fillet weld used to connect the same two plates is changed to 6 mm, the weld length (in mm) needed for transferring the same design load is ________ (in integer).
+= 120 to 130
+~ Fillet weld strength = (design shear stress) × throat (0.7s) × length, so for the same load s × L is constant. L₂ = 150 × 5/6 = 125 mm.
+
+Q 31 | ce | Geotechnical Engineering
+(Numerical answer) For a liquid, the permeability of a sandy soil having a void ratio of 0.60 was determined as 0.14 cm/s. Considering the same liquid and by using Taylor’s equation, the permeability (in cm/s) of this soil corresponding to the void ratio of 0.80 is _____ (rounded off to two decimal places).
+= 0.28 to 0.32
+~ Taylor’s equation gives k ∝ e³/(1 + e) for the same soil and fluid. At e = 0.60: 0.216/1.6 = 0.135; at e = 0.80: 0.512/1.8 = 0.2844. k₂ = 0.14 × 0.2844/0.135 = 0.14 × 2.107 = 0.295 ≈ 0.30 cm/s.
+
+Q 32 | ce | Geotechnical Engineering
+(Numerical answer) To obtain undisturbed clay soil sample, an Area Ratio of 10 % needs to be achieved for a thin walled sampling tube. If the outer diameter of the tube is 50.8 mm, the inner diameter (in mm) is __________________ (rounded off to one decimal place).
+= 48.2 to 48.6
+~ Area ratio Ar = (Do² − Di²)/Di². With Ar = 0.10: Do² = 1.1 Di², so Di = Do/√1.1 = 50.8/1.04881 = 48.44 ≈ 48.4 mm.
+
+Q 33 | ce | Transportation Engineering
+(Numerical answer) The travel times of three vehicles on a 2 km stretch of road are 4, 5, and 8 minutes. Assuming the speed of each vehicle to be constant in this stretch, the Space Mean Speed (in km/h) of the vehicles is ___________ (rounded off to two decimal places).
+= 20.00 to 21.90
+~ Space mean speed = total distance / total travel time (the harmonic mean of the spot speeds). Total distance = 3 × 2 = 6 km; total time = 4 + 5 + 8 = 17 min = 17/60 h. vs = 6/(17/60) = 21.18 km/h. (Spot speeds are 30, 24 and 15 km/h, harmonic mean 21.18.)
+
+Q 34 | ce | Geomatics Engineering
+(Numerical answer) A 30 m long tape is standardized at 25 °C. It was used to measure the length of a line which came out to be 200 m. The temperature during the measurement was 35 °C. The coefficient of expansion of the tape was 11 × 10⁻⁶ per °C. The correction in the measured length (in mm) due to change in temperature is ______ (in integer).
+= 22 to 22
+~ Temperature correction Ct = α(Tm − T₀)L. Ct = 11 × 10⁻⁶ × (35 − 25) × 200 m = 0.022 m = 22 mm. It is positive because the tape expanded and so measured short.
+
+Q 35 | ce | Geomatics Engineering
+(Numerical answer) The height of the plane of collimation of a levelling instrument is 100.000 m from a datum. The levelling instrument measures a Back Sight of 1.500 m on a vertically held staff at a ground point P. The reduced level (in m) of the ground point P with respect to the datum is ________________ (rounded off to three decimal places).
+= 98.500 to 98.500
+~ Height of instrument method: RL of a point = height of collimation − staff reading at that point. RL of P = 100.000 − 1.500 = 98.500 m.
+
+Q 36 | em | Calculus
+Let f(x) be a continuous function defined in [0,2] → ℝ and satisfying the equation ∫₀² f(x)[x − f(x)] dx = 2/3. The value of f(1) is
+(1) 1
+(2) 2
+(3) 1/2
+(4) 0
+= 3
+~ Complete the square: f(x − f) = x²/4 − (f − x/2)². So ∫₀² x²/4 dx − ∫₀² (f − x/2)² dx = 2/3. The first integral is (1/4)(8/3) = 2/3, so ∫₀² (f − x/2)² dx = 0. A continuous non-negative integrand with zero integral must vanish, hence f(x) = x/2 and f(1) = 1/2. Answer (3).
+
+Q 37 | em | Differential Equations
+An ordinary differential equation is given below. x² d²y/dx² = 6y. Considering a and b as arbitrary constants, the general solution of the equation is
+(1) y(x) = ax³ + b/x²
+(2) y(x) = ax² + b/x³
+(3) y(x) = ax² + b ln x
+(4) y(x) = ax³ + b ln x
+= 1
+~ This is a Cauchy–Euler equation; try y = xᵐ. Then x²·m(m − 1)xᵐ⁻² = 6xᵐ, so m² − m − 6 = 0, (m − 3)(m + 2) = 0, m = 3 or −2. General solution y = ax³ + bx⁻² = ax³ + b/x². Answer (1).
+
+Q 38 | ce | Structural Engineering
+A plane truss consists of two linearly elastic, homogeneous, identical members, namely PQ and QR. Both members have length (L), cross-sectional area (A), and modulus of elasticity (E). The members are inclined at 45° as shown in the figure. The truss has hinge supports at P and R. The translational degrees-of-freedom (u and v) are shown at joint Q.
+! img/gate26-ce1-q038.png
+After application of the boundary conditions, the stiffness matrix of the truss becomes:
+(1) (AE/L) [[1, 1], [1, 1]]
+(2) (AE/L) [[1, 0.5], [0.5, 1]]
+(3) (AE/L) [[1, 0], [0, 1]]
+(4) (AE/L) [[1, −1], [−1, 1]]
+= 3
+~ For a bar with direction cosines (c, s), the free-end stiffness is (AE/L)[[c², cs], [cs, s²]]. PQ goes up-right at 45°: c = s = 1/√2, giving (AE/L)[[0.5, 0.5], [0.5, 0.5]]. QR goes down-right at 45°: c = 1/√2, s = −1/√2, giving (AE/L)[[0.5, −0.5], [−0.5, 0.5]]. With P and R fixed, add the two at Q: K = (AE/L)[[1, 0], [0, 1]]. Answer (3).
+
+Q 39 | ce | Structural Engineering
+The plane frame has a hinge and a roller support, and is loaded as shown in the figure. Both the columns have same height.
+! img/gate26-ce1-q039.png
+What is the absolute value of the maximum bending moment (in kN-m) in the frame?
+(1) 165
+(2) 150
+(3) 240
+(4) 195
+= 1
+~ Take moments about the left hinge: the roller reaction R satisfies 4R = 90 × 2 + 50 × 3, so R = 82.5 kN (up). Then the hinge gives V = 90 − 82.5 = 7.5 kN up and H = 50 kN, opposite to the 50 kN load. Right column: the roller carries no horizontal force, so its moment is zero. Left column: the moment grows to 50 × 3 = 150 kN·m at the top. Beam: the moment under the 90 kN load (from the right) is 82.5 × 2 = 165 kN·m (from the left: 150 + 7.5 × 2 = 165). The maximum is 165 kN·m. Answer (1).
+
+Q 40 | ce | Water Resources Engineering
+For a hydraulic jump formed in a rectangular horizontal channel, the sequent depth ratio is 2. The Froude number of supercritical stream is
+(1) √3
+(2) √5
+(3) √6
+(4) √8
+= 1
+~ Use the Belanger equation y₂/y₁ = ½(√(1 + 8F₁²) − 1). With y₂/y₁ = 2: √(1 + 8F₁²) = 5, so 1 + 8F₁² = 25 and F₁² = 3. F₁ = √3. Answer (1).
+
+Q 41 | ce | Water Resources Engineering
+In a laminar flow of a Newtonian fluid through a circular pipe of radius 5 cm, the maximum velocity is found to be 2 m/s. The velocity (in m/s) at a radial distance of 2.50 cm from the axis of the pipe is
+(1) 1.00
+(2) 1.25
+(3) 1.50
+(4) 1.75
+= 3
+~ Hagen–Poiseuille flow has a parabolic profile u = umax(1 − r²/R²). At r = 2.5 cm, R = 5 cm: r/R = 0.5, so u = 2 × (1 − 0.25) = 1.50 m/s. Answer (3).
+
+Q 42 | ce | Transportation Engineering
+A road is divided into four sections having varying widths as shown in the figure. Section-2 (S2) represents a capacity constrained condition with respect to the traffic flow passing through Section-1 (S1). Section-3 (S3) and Section-4 (S4) do not face any such capacity constraint with respect to the flow. A flow-density relationship for unconstrained and constrained flow conditions is shown in the figure.
+! img/gate26-ce1-q042.png
+If Section-1 observes density D2, the option representing the correct state of density in Sections 2, 3 and 4 is:
+(1) S2 – D4 ; S3 – D3 ; S4 – D2
+(2) S2 – D3 ; S3 – D2 ; S4 – D1
+(3) S2 – D3 ; S3 – D4 ; S4 – D2
+(4) S2 – D4 ; S3 – D3 ; S4 – D1
+= 4
+~ At D2 the arriving flow (point 2) exceeds the capacity of the narrow section, which is the peak of the constrained curve (point 3). The flow that can get through is therefore cut to the level of points 1, 3 and 4, the dashed line. In S2, where the queue forms, traffic runs congested at that flow: point 4 on the falling branch, density D4. S3 discharges at the bottleneck capacity, point 3, density D3. Downstream, the wide S4 carries the same metered flow uncongested, on the rising branch at point 1, density D1. So S2–D4, S3–D3, S4–D1. Answer (4).
+
+Q 43 | ce | Geomatics Engineering
+Locations P and Q are separated by a wide valley. The difference in levels of locations P and Q measured by a levelling instrument stationed near P is 3.0 m. The same instrument stationed near Q measures the difference in levels of locations P and Q as −1.0 m. Assume that the atmospheric refraction is same during the measurements. The true difference in levels (in m) of locations P and Q is
+(1) 1.0
+(2) 1.5
+(3) 2.0
+(4) 4.0
+= 1
+~ Reciprocal levelling: errors from collimation, curvature and refraction have equal size but opposite sign in the two set-ups, so they cancel in the average. True difference = (3.0 + (−1.0))/2 = 1.0 m. (Combined error = (3.0 − (−1.0))/2 = 2.0 m.) Answer (1).
+
+Q 44 | ce | Environmental Engineering
+The average sewage from a city is 90 million litres per day and the average 5-day Biochemical Oxygen Demand (BOD₅) is 300 mg/l. Average standard BOD₅ of the domestic sewage is 0.08 kg/day/person. The population equivalent of the city is
+(1) 337500
+(2) 216000
+(3) 270000
+(4) 168750
+= 1
+~ Population equivalent = total BOD load / per-capita BOD. Load = 90 × 10⁶ L/day × 300 mg/L = 27 × 10⁹ mg/day = 27000 kg/day. PE = 27000/0.08 = 337500. Answer (1).
+
+Q 45 | ce | Structural Engineering
+(One or more options correct) Select ALL CORRECT option(s) which can be considered to check whether the flexural stresses in a prestressed concrete beam are within the allowable stresses at the transfer and the service stages.
+(1) Limiting zone for prestressing
+(2) Magnel’s graph
+(3) Hoyer effect
+(4) Load balancing method
+= 1,2
+~ Write the four stress-limit inequalities (top and bottom fibres at transfer and at service) in terms of the prestress P and eccentricity e. Magnel’s graph plots them as straight lines in 1/P against e, so a feasible (P, e) satisfies all the limits. The limiting (cable) zone gives the band of eccentricities along the span within which the stresses stay allowable. The Hoyer effect concerns bond and transmission of prestress in pretensioned wires, and load balancing is an analysis concept, not a stress-limit check. Answer 1, 2.
+
+Q 46 | ce | Geotechnical Engineering
+(One or more options correct) As per the Rankine’s earth pressure theory, which of the following statements is/are FALSE?
+(1) For the active earth pressure, the inclination of failure plane is (45° + ϕ/2) with respect to the major principal plane.
+(2) For the active earth pressure, the inclination of failure plane is (45° – ϕ/2) with respect to the major principal plane.
+(3) For the passive earth pressure, the inclination of failure plane is (45° + ϕ/2) with respect to the major principal plane.
+(4) For the passive earth pressure, the inclination of failure plane is (45° – ϕ/2) with respect to the major principal plane.
+= 2,4
+~ The Mohr–Coulomb failure plane always makes (45° + ϕ/2) with the major principal plane, in either state. Active state: σv is major, the major principal plane is horizontal, and failure planes are at 45° + ϕ/2 to the horizontal. Passive state: σh is major, the major principal plane is vertical, and failure planes are at 45° + ϕ/2 to the vertical (45° − ϕ/2 to the horizontal). So (1) and (3) are true; (2) and (4) are FALSE. Answer 2, 4.
+
+Q 47 | ce | Transportation Engineering
+(One or more options correct) Which of the following statements is/are TRUE in the context of the geometric design of highways?
+(1) The coefficient of friction used for the design of horizontal curves is lower than the coefficient of friction used in the computation of the sight distances.
+(2) Centrifugal force at horizontal curve is counteracted by raising the middle of the pavement with respect to the edges.
+(3) Grade compensation is achieved by increasing the gradient of the horizontal curve.
+(4) Under identical conditions, the design length of the summit curve of a road having unidirectional flow will be greater than that of the same road having bidirectional flow.
+= 1
+~ (1) True: IRC uses lateral f = 0.15 for superelevation design, against longitudinal f = 0.35–0.40 for stopping sight distance. (2) False: raising the middle is camber, which drains water; centrifugal force is countered by superelevation, raising the outer edge. (3) False: grade compensation reduces the gradient on curves. (4) False: a two-way road needs overtaking sight distance, giving the longer summit curve, while one-way flow needs only stopping sight distance. Answer (1) only.
+
+Q 48 | em | Numerical Methods
+(Numerical answer) Starting with the first approximation as x = 0.5, the second approximation for the root of the following function by the Newton-Raphson method is ______ (rounded off to two decimal places). f(x) = e⁻ˣ − x
+= 0.55 to 0.58
+~ Newton–Raphson: x₁ = x₀ − f(x₀)/f′(x₀) with f′(x) = −e⁻ˣ − 1. At x₀ = 0.5: f = 0.60653 − 0.5 = 0.10653 and f′ = −1.60653. x₁ = 0.5 + 0.10653/1.60653 = 0.5 + 0.06631 = 0.5663 ≈ 0.57.
+
+Q 49 | em | Numerical Methods
+(Numerical answer) Values of y for different values of x are tabulated below.
+x: −2, 1, 2
+y: 28, 4, 16
+If a second-degree interpolating polynomial P₂(x) is used to represent y, the value of P₂(0) is ___________ (rounded off to the nearest integer).
+= 2 to 2
+~ Use Lagrange interpolation at x = 0. L₀ = (0 − 1)(0 − 2)/((−2 − 1)(−2 − 2)) = 2/12 = 1/6; L₁ = (0 + 2)(0 − 2)/((1 + 2)(1 − 2)) = 4/3; L₂ = (0 + 2)(0 − 1)/((2 + 2)(2 − 1)) = −1/2. P₂(0) = 28/6 + 4(4/3) − 16/2 = 4.667 + 5.333 − 8 = 2. (Indeed P₂(x) = 4x² + 2.)
+
+Q 50 | ce | Structural Engineering
+(Numerical answer) Two identical blocks A and B are connected by a rigid rod. The blocks rest against vertical and horizontal planes, as shown in the figure. The coefficient of static friction at the vertical and horizontal planes is the same. If the sliding impends when θ = 45°, the value of the coefficient of static friction is ______ (rounded off to two decimal places).
+! img/gate26-ce1-q050.png
+= 0.39 to 0.44
+~ A tends to slide down the wall and B away from it, so friction acts up on A and towards the wall on B; the rod (force F, at 45°) is in compression. Block A: horizontal N_A = F cos45°, vertical μN_A + F sin45° = W, so N_A(1 + μ) = W. Block B: horizontal F cos45° = μN_B, so N_A = μN_B; vertical N_B = W + F sin45° = W + N_A. Then N_A = μ(W + N_A), and substituting N_A = W/(1 + μ) gives 1 = μ(2 + μ), i.e. μ² + 2μ − 1 = 0. μ = √2 − 1 = 0.414 ≈ 0.41.
+
+Q 51 | ce | Structural Engineering
+(Numerical answer) A homogenous, linearly elastic rod AB is connected to a linearly elastic spring BC in between the fixed supports at A and C, as shown in the figure. The cross-sectional area, modulus of elasticity, and the coefficient of thermal expansion of the rod AB are 500 mm², 60 × 10³ MPa, and 12 × 10⁻⁶ per °C, respectively. The stiffness (k) of spring BC is 2500 N/mm.
+! img/gate26-ce1-q051.png
+The internal force (in kN) that will develop in the spring BC when the temperature of rod AB is increased by 100 °C is _________ (rounded off to one decimal place).
+= 7.0 to 7.4
+~ Compatibility: free expansion of the rod = rod shortening + spring compression. Free expansion δ = αΔT L = 12 × 10⁻⁶ × 100 × 3000 = 3.6 mm. Rod stiffness = AE/L = 500 × 60000/3000 = 10000 N/mm. So 3.6 = F/10000 + F/2500 = 5F/10000, giving F = 7200 N = 7.2 kN (compression).
+
+Q 52 | ce | Structural Engineering
+(Numerical answer) The cross-section of a steel T-beam is shown in the figure where all dimensions are in mm.
+! img/gate26-ce1-q052.png
+The plastic section modulus of the given cross-section is _________ × 10⁴ mm³ (in integer).
+= 12 to 12
+~ The plastic neutral axis divides the area equally. Flange 100 × 20 = 2000 mm² and web 20 × 100 = 2000 mm²; total 4000 mm², so the PNA lies at the flange–web junction. Zp = A₁ȳ₁ + A₂ȳ₂ = 2000 × 10 + 2000 × 50 = 20000 + 100000 = 120000 mm³ = 12 × 10⁴ mm³.
+
+Q 53 | ce | Water Resources Engineering
+(Numerical answer) A fully-penetrating well of 20 cm diameter is provided in an unconfined aquifer. The height of the ground water table is 30 m from the bottom of the aquifer. After a long period of pumping at a rate of 63 m³/s, the drawdown in the observation wells at 10 m and 100 m from the pumped well is 12 m and 11 m, respectively. The transmissibility (in m²/s) of the aquifer is ______ (rounded off to one decimal place).
+= 35.0 to 40.0
+~ Thiem’s equation for an unconfined aquifer between two observation wells: Q = πK(h₂² − h₁²)/ln(r₂/r₁). h₁ = 30 − 12 = 18 m at 10 m, h₂ = 30 − 11 = 19 m at 100 m, so h₂² − h₁² = 361 − 324 = 37. K = 63 × ln 10/(π × 37) = 145.06/116.24 = 1.248 m/s. T = K × H = 1.248 × 30 = 37.4 m²/s.
+
+Q 54 | ce | Water Resources Engineering
+(Numerical answer) A wide unlined channel carries sediment-free water. The depth of water is 1 m. The specific weight of water is 10 kN/m³. To prevent scouring, the maximum permissible tractive stress on bed is 10 N/m². The maximum slope of the channel bed to prevent scouring is 1 in n. The value of n is ______ (in integer).
+= 1000 to 1000
+~ Bed shear stress τ₀ = γRS₀, and for a wide channel R ≈ depth y. 10 N/m² = 10000 N/m³ × 1 m × S₀, so S₀ = 1/1000. n = 1000.
+
+Q 55 | ce | Water Resources Engineering
+(Numerical answer) A bridge with an expected life of 50 years is designed for a flood of 10000 m³/s corresponding to the return period of 100 years. The risk associated with this design is _____________ (rounded off to two decimal places).
+= 0.38 to 0.41
+~ Risk = probability that the design flood is exceeded at least once in n years = 1 − (1 − 1/T)ⁿ. With T = 100 and n = 50: 1 − 0.99⁵⁰ = 1 − 0.605 = 0.395 ≈ 0.39.
+
+Q 56 | ce | Geotechnical Engineering
+(Numerical answer) An infinite slope with slope angle β = 22° consists of soil with the following properties: Unit weight γ = 15.72 kN/m³ ; Cohesion c′ = 12 kPa ; Angle of internal friction ϕ′ = 15°. The critical height of the slope (in m) is ______ (rounded off to two decimal places).
+= 6.40 to 6.80
+~ For an infinite c–ϕ slope, the factor of safety equals 1 at Hc = c/(γ cos²β (tanβ − tanϕ)). cos²22° = 0.85967, tan22° − tan15° = 0.40403 − 0.26795 = 0.13608. Hc = 12/(15.72 × 0.85967 × 0.13608) = 12/1.8390 = 6.53 m.
+
+Q 57 | ce | Geotechnical Engineering
+(Numerical answer) A circular pile of 600 mm diameter and 6 m length is embedded in a saturated clayey soil. Undrained cohesion of the soil is 80 kPa. Unit weight of the soil is 19.20 kN/m³. The adhesion factor is 0.54. If the diameter of the pile is doubled to 1200 mm (keeping the length constant), the ratio of pile capacity of 1200 mm diameter pile to that of 600 mm diameter pile is ______ (rounded off to two decimal places).
+= 2.50 to 2.65
+~ Qu = end bearing 9cu·Ab + skin friction α·cu·πDL. D = 0.6 m: Qb = 9 × 80 × 0.2827 = 203.6 kN, Qs = 0.54 × 80 × π × 0.6 × 6 = 488.6 kN, total 692.2 kN. D = 1.2 m: Qb is 4 times as large = 814.3 kN, Qs twice as large = 977.2 kN, total 1791.5 kN. Ratio = 1791.5/692.2 = 2.59.
+
+Q 58 | ce | Geotechnical Engineering
+(Numerical answer) A group of 25 circular piles is arranged in 5 × 5 uniform pattern in a soft clay soil with equal spacing in both the directions. These are friction piles with negligible end bearing. Consider the following details: Diameter of each pile = 1 m ; Length of each pile = 15 m ; Cohesion of the soil = 20 kN/m² ; Unit weight of the soil = 16 kN/m³ ; Adhesion factor = 0.75. Considering the efficiency of the pile group as unity, the optimum value of the ratio of the pile spacing to pile diameter is __________________ (rounded off to one decimal place).
+= 3.2 to 3.6
+~ The optimum spacing is where the sum of individual capacities equals the block (perimeter shear) capacity, i.e. efficiency = 1. Individual: αcπdL = 0.75 × 20 × π × 1 × 15 = 706.9 kN, ×25 = 17671 kN. Block side B = 4s + d = 4s + 1; block skin = 4B × L × c = 4(4s + 1) × 15 × 20 = 1200(4s + 1). Setting 1200(4s + 1) = 17671 gives 4s + 1 = 14.73, so s = 3.43 m. s/d = 3.4.
+
+Q 59 | ce | Geotechnical Engineering
+(Numerical answer) A shallow strip footing of width 2 m is embedded at a depth of 1.5 m below the ground surface in a homogeneous pure clay with an angle of internal friction zero. Consider unit weight of soil as 20 kN/m³ and undrained cohesion of soil as 20 kN/m². Due to rise of ground water table from far below the founding depth to the ground surface in monsoon season, the magnitude of percentage change in the net ultimate bearing capacity as per Terzaghi’s theory is __________________ (rounded off to two decimal places).
+= 0.00 to 0.00
+~ For ϕ = 0, Terzaghi gives Nc = 5.7, Nq = 1, Nγ = 0. qu = cNc + γDf·Nq + 0, and the net value qnu = qu − γDf = cNc + γDf(Nq − 1) = cNc = 5.7 × 20 = 114 kPa. The water table enters only through γ terms, which cancel (Nq − 1 = 0, Nγ = 0), so qnu is unchanged. The change is 0.00 %.
+
+Q 60 | ce | Transportation Engineering
+(Numerical answer) Traffic is moving on a 6-lane dual carriageway road. Traffic volume per direction during peak hour (08:00 am to 09:00 am) is 6000 veh/h. It is assumed that the traffic is distributed uniformly across the lanes in each direction. Just at 08:00 am, a truck goes out of order on the middle lane of one side, thus disrupting the traffic on that lane in one direction. The lane capacity under normal conditions is 2000 veh/h/ln and under queue formation it is 1600 veh/h/ln. The traffic resumes at 08:30 am on removing the truck from the middle lane. Hourly traffic volume after 09:00 am reduces to 5000 veh/h/dir.
+The number of vehicles in the queue at 10:00 am is ______ (in integer).
+= 2200 to 2200
+~ Queue growth = (arrival rate − discharge rate) × time, with the queue discharging at 1600 veh/h/ln. 8:00–8:30: 2 lanes open, discharge 3200 veh/h, arrivals 6000, so the queue gains 2800 × 0.5 = 1400. 8:30–9:00: 3 lanes discharge 4800 veh/h, so it gains 1200 × 0.5 = 600, total 2000. 9:00–10:00: arrivals 5000 against 4800 discharge, so it gains 200. Queue at 10:00 = 2200 vehicles.
+
+Q 61 | ce | Transportation Engineering
+(Numerical answer) In a bituminous mix, the percentage by weight of coarse aggregate, fine aggregate, filler, and bituminous binder is 58, 25, 12, and 5, respectively. The corresponding specific gravity of these materials is 2.68, 2.45, 2.42, and 1.15. The bulk specific gravity of the mix is 2.2. The Voids Filled with Bitumen (VFB, in percentage) is __________ (rounded off to the nearest integer).
+= 48 to 52
+~ Theoretical specific gravity Gt = 100/(58/2.68 + 25/2.45 + 12/2.42 + 5/1.15) = 100/(21.642 + 10.204 + 4.959 + 4.348) = 100/41.153 = 2.430. Air voids Vv = (2.430 − 2.2)/2.430 × 100 = 9.46 %. Bitumen volume Vb = Gm × Wb/Gb = 2.2 × 5/1.15 = 9.57 %. VMA = Vv + Vb = 19.03 %. VFB = 9.57/19.03 × 100 = 50.3 ≈ 50 %.
+
+Q 62 | ce | Geomatics Engineering
+(Numerical answer) The following consecutive readings (in m) were taken with a dumpy level and a levelling staff at a common interval of 20 m: 0.385; 1.030; 1.925; 2.825; 3.730; 4.850; 1.045; 2.005; 3.330; 4.580. The dumpy level was shifted after taking the sixth reading. The gradient (in %) of the ground between the first and the last location of the reading is ______ (in integer).
+= -5 to -5 or 5 to 5
+~ The 6th reading (4.850) is a fore sight and the 7th (1.045) a back sight on the same change point. Fall in set-up 1 = 4.850 − 0.385 = 4.465 m; fall in set-up 2 = 4.580 − 1.045 = 3.535 m; total fall = ΣBS − ΣFS = 1.430 − 9.430 = −8.000 m. There are 10 readings but only 9 distinct points, so 8 intervals: distance = 8 × 20 = 160 m. Gradient = 8/160 = 5 % (falling, i.e. −5 %).
+
+Q 63 | ce | Environmental Engineering
+(Numerical answer) An Activated Sludge Process (ASP) has an inlet wastewater flowrate of 20000 m³/day with a Biochemical Oxygen Demand (BOD) concentration of 250 mg/l. It produces treated wastewater containing 20 mg/l BOD. The aeration tank has a working volume of 6000 m³ and a biomass concentration of 3000 mg/l. Biological Sludge Residence Time (BSRT) of the system is 6 days. The influent wastewater and the treated effluent from the system have negligible concentrations of biomass. The sludge recycle line from the bottom of the Secondary Sedimentation Tank (SST) to the inlet of the aeration tank has a flowrate of 6000 m³/day. To maintain equilibrium, the flowrate (in m³/day) of sludge that is to be wasted from the system is ______ (in integer).
+= 230 to 250
+~ SRT: θc = VX/(Qw·Xr) with no biomass in the effluent, so Qw·Xr = 6000 × 3000/6 = 3 × 10⁶ g/day. A biomass balance on the SST, (Q + Qr)X = (Qr + Qw)Xr, gives Xr = 26000 × 3000/(6000 + Qw). Then Qw × 78 × 10⁶/(6000 + Qw) = 3 × 10⁶, so 78Qw = 18000 + 3Qw and 75Qw = 18000. Qw = 240 m³/day (Xr = 12500 mg/L).
+
+Q 64 | ce | Environmental Engineering
+(Numerical answer) The intensity-duration relationship for a rainfall on a rectangular plot ABCD of area 7 ha (1 ha = 10⁴ m²) can be modelled by the following equation: I = 25/(t + 10), where I is rainfall intensity (in cm/h), and t is the duration (in minutes) of rainfall. The average runoff coefficient over the area is 0.60. The time of entry (in minutes) to the outfall from the corners A, B, C, and D is 10, 20, 15 and 25, respectively. The design flowrate (in m³/h) of the storm-sewer at the outfall is _____ (in integer).
+= 300 to 300
+~ Rational method: the design storm duration equals the time of concentration, which is the longest entry time, 25 min (from D), when the whole area contributes. I = 25/(25 + 10) = 0.7143 cm/h = 0.007143 m/h. Q = CIA = 0.60 × 0.007143 × 70000 m² = 300 m³/h.
+
+Q 65 | ce | Environmental Engineering
+(Numerical answer) The maximum demand at a water purification plant has been estimated as 12 million litres per day. For the raw supplies, a rectangular sedimentation tank is to be designed with mechanical sludge removal arrangement. Consider depth of the tank as 4 m, detention period as 6 hours, and velocity of flow as 0.003 m/s. The width (in m) of the detention tank is _________ (rounded off to two decimal places).
+= 11.00 to 12.00
+~ Q = 12 × 10⁶ L/day = 12000 m³/day = 500 m³/h. Tank volume = Q × t = 500 × 6 = 3000 m³. Length = velocity × detention time = 0.003 × 6 × 3600 = 64.8 m. Width = V/(L × D) = 3000/(64.8 × 4) = 11.57 m.

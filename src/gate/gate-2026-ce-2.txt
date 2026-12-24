@@ -1,0 +1,500 @@
+# GATE 2026 Civil Engineering (CE-2), held 14 February 2026 (afternoon): IIT Guwahati's official question paper with IIT Guwahati's official answer key (gate2026.iitg.ac.in/QPs-answer-keys.html). 65 questions, 100 marks, 3 hours; General Aptitude Q1–10. Marks-to-all questions left out: none.
+
+Q 1 | ga | Verbal Aptitude
+'The team ______ more than 300 runs in 20 overs ___________ rains. However, some players needed to improve their batting skills.' Choose the option with the correct sequence of words to fill the blanks.
+(1) score; despite
+(2) scoring; instead of
+(3) scored; despite
+(4) scoring; in spite of
+= 3
+~ The sentence narrates a completed past event ("However, some players needed…"), so the first blank needs the simple past "scored"; "scoring" cannot be the main verb. The second blank expresses contrast with an obstacle: "despite rains" (no "of" after despite; "instead of" gives the wrong meaning). So "scored; despite".
+
+Q 2 | ga | Quantitative Aptitude
+If a positive real x satisfies the following equation log₂ x + log_√2 x = 48, then the value of x is _________
+(1) 2¹⁶
+(2) 4¹⁶
+(3) 2¹⁴
+(4) 4¹⁴
+= 1
+~ Change base: log_√2 x = log₂ x / log₂ √2 = log₂ x/(1/2) = 2 log₂ x. So log₂ x + 2 log₂ x = 3 log₂ x = 48, giving log₂ x = 16 and x = 2¹⁶.
+
+Q 3 | ga | Spatial Aptitude
+The next figure (indicated by '?') in the sequence is
+! img/gate26-ce2-q003.png
+(1) Option A
+(2) Option B
+(3) Option C
+(4) Option D
+= 1
+~ Each figure is a 4-row × 3-column grid. The triangle stays in column 3 and moves down one row each step: rows 1 → 2 → 3, so next it is in row 4, column 3. The circle stays in column 1 and moves down one row each step, wrapping round: rows 3 → 4 → 1, so next it is in row 2, column 1. Option A shows the circle at row 2, column 1 and the triangle at row 4, column 3.
+
+Q 4 | ga | Analytical Aptitude
+'All the mangoes in the basket are good.' If the above statement is false, then which one of the following statements is necessarily true?
+(1) All the mangoes in the basket are not good.
+(2) No mango in the basket is good.
+(3) In the basket, some of the mangoes are good and some are not good.
+(4) There exists at least one mango in the basket that is not good.
+= 4
+~ The negation of "all are good" is "not all are good", i.e. "at least one is not good". It does not tell us whether any mango is good, so "none is good" (1, 2) and "some are good and some are not" (3) are not necessarily true. Only (4) must hold.
+
+Q 5 | ga | Analytical Aptitude
+Consider the following statements about four numbers: (S1) The average of the four numbers is 25 (S2) Each number is at most 40 (S3) Each number is at least 20. Choose the option that is necessarily correct.
+(1) (S1) and (S2) together imply (S3)
+(2) (S2) and (S3) together imply (S1)
+(3) (S1) and (S3) together imply (S2)
+(4) (S1) implies (S3)
+= 3
+~ (S1) means the sum is 100. With (S3) the other three numbers are each ≥ 20, so any one number ≤ 100 − 3×20 = 40, which is (S2): option (3) holds. Counter-examples kill the rest: 40, 40, 10, 10 satisfies S1 and S2 but not S3; 20, 20, 20, 20 satisfies S2 and S3 but has average 20; 70, 10, 10, 10 satisfies S1 but not S3.
+
+Q 6 | ga | Verbal Aptitude
+'People are crowding around ___ pit into which ___ elephant has fallen. I have never seen an elephant looking more bewildered ___ miserable. Here it is in a most undignified position, thrust into a pit and made to look up ___ a vast, curiosity-stricken crowd.' Choose the option with the correct sequence of words to fill the blanks.
+(1) an; a; at; and
+(2) a; an; and; at
+(3) and; a; an; at
+(4) at; a; an; and
+= 2
+~ "a pit" (consonant sound), "an elephant" (vowel sound), "more bewildered and miserable" (joining two adjectives), "look up at a crowd". So the sequence is a; an; and; at.
+
+Q 7 | ga | Quantitative Aptitude
+The table lists the unit selling price of five products P, Q, R, S, and T. On a particular day, 250 items were sold with the average selling price of Rs. 60. The following observations were made: (i) The quantity of S sold was twice that of T. (ii) The quantity of R sold was thrice that of T. (iii) The quantity of Q sold was four times that of T.
+Product: P, Q, R, S, T; Unit selling price (Rs.): 100, 50, 40, 60, 60
+What is the quantity of product P sold on that day?
+(1) 40
+(2) 50
+(3) 60
+(4) 70
+= 2
+~ Let T = t, so S = 2t, R = 3t, Q = 4t and P = p. Count: p + 10t = 250. Revenue = 250 × 60 = 15000 = 100p + 50(4t) + 40(3t) + 60(2t) + 60t = 100p + 500t. Substituting p = 250 − 10t: 25000 − 1000t + 500t = 15000, so t = 20 and p = 250 − 200 = 50.
+
+Q 8 | ga | Quantitative Aptitude
+Consider a string P of length l that is laid out as a straight-line segment. Another string K is laid out as a semicircular arc with string P as its diameter, as represented in Figure (i). When both the strings are shortened by a length x they can be re-arranged such that the shortened string K forms a full circle with the shortened string P as its diameter, as represented in Figure (ii). The value of x/l is __________
+! img/gate26-ce2-q008.png
+(1) π
+(2) (π − 1)/(2π)
+(3) π/(2(π − 1))
+(4) π/(π − 1)
+= 3
+~ Initially K is a semicircle on diameter l, so K = πl/2. After shortening, K − x is a full circle on diameter l − x: πl/2 − x = π(l − x). Rearranging: πx − x = πl − πl/2 = πl/2, so x(π − 1) = πl/2 and x/l = π/(2(π − 1)).
+
+Q 9 | ga | Analytical Aptitude
+The Roman senator Meritorius, his brother, his son, and his daughter have varying oratory skill levels. They are seated in rows and columns as shown in the figure (a 2 × 2 seating arrangement: Row 1 and Row 2, Column 1 and Column 2) with exactly one person sitting in each box. It is known that (i) Meritorius' daughter and his brother are seated in the same column. (ii) His son is seated diagonally across the sibling of the worst orator. (iii) The best and worst orators are seated in the same row. Who is the best orator?
+(1) Meritorius
+(2) Meritorius' brother
+(3) Meritorius' son
+(4) Meritorius' daughter
+= 2
+~ Sibling pairs: Meritorius–brother and son–daughter. Daughter and brother share a column, so Meritorius and son share the other column. The worst cannot be the daughter (son would be diagonal to himself) nor the brother (son would have to be diagonal to Meritorius, who is in his own column). If the worst is Meritorius, the son is diagonal to the brother, so the brother sits in Meritorius' row; if the worst is the son, the son is diagonal to the daughter, so the brother sits in the son's row. Either way the only person in the worst orator's row is the brother, so by (iii) the brother is the best orator.
+
+Q 10 | ga | Spatial Aptitude
+Which one of the patterns labelled P, Q, R, and S is used to generate the following figure?
+! img/gate26-ce2-q010.png
+(1) P
+(2) Q
+(3) R
+(4) S
+= 2
+~ The long strip is made by placing copies of one square tile side by side. Compare each candidate tile with any one tile-width of the strip, feature by feature: the shapes along the top edge, the isolated square in the middle and the hooks at the bottom corners. P, R and S each differ from the strip somewhere (P and R in the interior blocks, S in its bottom-left hook), while Q matches the repeating unit exactly. Hence the pattern used is Q.
+
+Q 11 | em | Linear Algebra
+Matrix A has the eigenvalues 1, 2, and 3. The Trace of A² is
+(1) 6
+(2) 14
+(3) 20
+(4) 8
+= 2
+~ If λ is an eigenvalue of A, then λ² is an eigenvalue of A². The eigenvalues of A² are 1, 4, 9, and the trace equals the sum of eigenvalues: 1 + 4 + 9 = 14.
+
+Q 12 | em | Numerical Methods
+A fifth-degree polynomial in x is defined for x > 0. All coefficients of the polynomial are positive. The first derivative of the polynomial is obtained numerically at a point by using the first-order forward as well as the first-order backward difference methods. Identical step lengths are used for both the methods. Following statements are made. (I) Forward difference method underestimates the true derivative. (II) Backward difference method overestimates the true derivative. Which one of the following options is CORRECT?
+(1) Both statements (I) and (II) are FALSE.
+(2) Both statements (I) and (II) are TRUE.
+(3) Statement (I) is TRUE and statement (II) is FALSE.
+(4) Statement (I) is FALSE and statement (II) is TRUE.
+= 1
+~ With all coefficients positive and x > 0, f″(x) > 0, so f is convex. Taylor: [f(x+h) − f(x)]/h = f′(x) + (h/2) f″(ξ) > f′(x), so forward difference overestimates. [f(x) − f(x−h)]/h = f′(x) − (h/2) f″(η) < f′(x), so backward difference underestimates. Both statements are false.
+
+Q 13 | em | Calculus
+Periodic function f(x) is given below. f(x) = −1 when −π < x < 0; f(x) = 1 when 0 < x < π; f(x + 2π) = f(x). The CORRECT option representing the Fourier series expansion of f(x) is:
+(1) f(x) = (4/π)[sin x + (sin 3x)/3 + (sin 5x)/5 + ⋯]
+(2) f(x) = −(4/π)[sin x + (sin 3x)/3 + (sin 5x)/5 + ⋯]
+(3) f(x) = 1 + (4/π)[sin x + (sin 3x)/3 + (sin 5x)/5 + ⋯]
+(4) f(x) = 1 − (4/π)[sin x + (sin 3x)/3 + (sin 5x)/5 + ⋯]
+= 1
+~ f is odd, so a₀ = aₙ = 0 (no constant term, ruling out 3 and 4). bₙ = (2/π)∫₀^π sin nx dx = (2/(nπ))(1 − cos nπ), which is 4/(nπ) for odd n and 0 for even n. So f(x) = (4/π)[sin x + sin 3x/3 + sin 5x/5 + ⋯]; the positive sign matches f = +1 on (0, π).
+
+Q 14 | ce | Structural Engineering
+A rectangular singly reinforced concrete beam has a width of 300 mm and an effective depth of 550 mm. The grades of steel and concrete are Fe500 and M25, respectively. The area of steel in tension is 1963 mm². The depth of neutral axis is 302 mm. The ratio of the limiting depth of the neutral axis (xu,max) to the effective depth (d) of the beam is 0.456. The most probable mode of failure of the beam is
+(1) compression failure
+(2) bond failure
+(3) shear failure
+(4) ductile failure
+= 1
+~ Limiting neutral axis depth xu,max = 0.456 × 550 = 250.8 mm. The actual neutral axis depth 302 mm exceeds this, so the section is over-reinforced. Concrete reaches its limiting strain before the steel yields, giving a sudden compression (brittle) failure.
+
+Q 15 | ce | Structural Engineering
+As per IS:800-2007, design of a cantilever steel beam section for its moment capacity requires fulfilment of an upper bound, expressed as: Md ≤ 1.5 Ze fy/γm0. The reason for such upper bound is to
+(1) control deflection
+(2) restrain lateral-torsional buckling
+(3) avoid plastic deformation under working load
+(4) avoid yielding at ultimate load
+= 3
+~ The design moment Md = βb Zp fy/γm0 allows plastification of the section. For sections with large shape factor this could mean the section is already yielding (irreversible deformation) at service loads. IS 800 therefore caps Md at 1.2 Ze fy/γm0 for simply supported beams and 1.5 Ze fy/γm0 for cantilevers, so the section stays essentially elastic under working loads.
+
+Q 16 | ce | Structural Engineering
+A plane strain problem (in X-Y plane) must satisfy the condition:
+(1) σzz = 0
+(2) εzz = εxz = εyz = 0
+(3) σxx ≠ σxy ≠ σxz ≠ 0
+(4) εxx ≠ εyy ≠ εxy ≠ 0
+= 2
+~ Plane strain in the X-Y plane means all strain components involving z vanish: εzz = γxz = γyz = 0, while εxx, εyy and εxy may be non-zero. σzz is generally not zero (σzz = ν(σxx + σyy)); σzz = 0 is the plane-stress condition. Hence (2).
+
+Q 17 | ce | Structural Engineering
+Which one of the following stress conditions represents the state of pure shear stress?
+! img/gate26-ce2-q017.png
+(1) Option A
+(2) Option B
+(3) Option C
+(4) Option D
+= 1
+~ A state is pure shear when the principal stresses are equal and opposite, i.e. the Mohr circle is centred at the origin, so σx + σy = 0. Option A: σx = +40 (tension), σy = −40 (compression), τ = 40, so the mean stress is 0 and σ1,2 = ±√(40² + 40²) = ±56.6: pure shear in a rotated orientation. B has σx = σy = +40 (mean 40), C has σx = σy = −40 (mean −40), D is equal biaxial tension with no shear. Answer A.
+
+Q 18 | ce | Structural Engineering
+The horizontal beam shown in the figure has fixed supports at F and L. Internal hinges are provided at locations G and J. The beam supports vertically downward concentrated loads as well as uniformly distributed loads, as shown in the figure. The upward vertical reaction (in kN) at the support L is
+! img/gate26-ce2-q018.png
+(1) 23
+(2) 33
+(3) 43
+(4) 58
+= 1
+~ Segment GJ (4 m, hinges at both ends) acts as a suspended span carrying the 30 kN at its midpoint H, so it passes 15 kN down to each hinge. The 20 kN load at G and the 5 kN/m UDL stay on the cantilever FG and do not reach L. Cantilever JL (4 m from L) carries the 15 kN from J plus the 4 kN/m UDL over KL = 4 × 2 = 8 kN. Vertical equilibrium of JL: R_L = 15 + 8 = 23 kN.
+
+Q 19 | ce | Water Resources Engineering
+The Culturable Command Area (CCA) for a canal is 10000 hectares. The base period for a crop in the CCA is 140 days. Watering depth for the crop is 40 cm. The outlet discharge (in m³/s) lies between
+(1) 3 and 4
+(2) 13 and 14
+(3) 23 and 24
+(4) 33 and 34
+= 1
+~ Duty D = 8.64 B/Δ = 8.64 × 140/0.40 = 3024 ha per m³/s. Discharge Q = CCA/D = 10000/3024 = 3.31 m³/s. Check by volume: 10⁸ m² × 0.4 m = 4 × 10⁷ m³ over 140 × 86400 s gives 3.31 m³/s, which lies between 3 and 4.
+
+Q 20 | ce | Water Resources Engineering
+Following statements are made with respect to the mass curve of rainfall: (I) Slope at a point on the curve can be positive. (II) Slope at a point on the curve can be zero. Which one of the following options is CORRECT?
+(1) Both statements (I) and (II) are TRUE.
+(2) Both statements (I) and (II) are FALSE.
+(3) Statement (I) is TRUE and statement (II) is FALSE.
+(4) Statement (I) is FALSE and statement (II) is TRUE.
+= 1
+~ The mass curve plots cumulative rainfall against time and its slope is the rainfall intensity. During rain the intensity is positive, so the slope is positive. During a dry spell the cumulative depth stays constant, so the slope is zero. The curve never falls (slope never negative), and both statements are true.
+
+Q 21 | ce | Geotechnical Engineering
+Based on the Casagrande's plasticity chart, plasticity index (in %) of inorganic clays having a liquid limit of 40 %, ranges between
+(1) 18.0 and 28.8
+(2) 14.6 and 28.8
+(3) 14.6 and 23.4
+(4) 18.0 and 43.8
+= 2
+~ Inorganic clays plot between the A-line and the U-line. A-line: PI = 0.73(LL − 20) = 0.73 × 20 = 14.6 %. U-line: PI = 0.9(LL − 8) = 0.9 × 32 = 28.8 %. So PI lies between 14.6 % and 28.8 %.
+
+Q 22 | ce | Geotechnical Engineering
+Information related to foundation design is provided in table below. Column 1: (I) Converse-Labarre formula (II) Hiley formula (III) Newmark's influence chart (IV) Skempton's equation. Column 2: (P) Pile capacity from dynamic formula (Q) Pile group efficiency (R) Bearing capacity factor of saturated clay (S) Increase in vertical stress below footing. Option giving the CORRECT match between Column 1 and Column 2 is:
+(1) (I) – (Q) ; (II) – (P) ; (III) – (S) ; (IV) – (R)
+(2) (I) – (R) ; (II) – (S) ; (III) – (Q) ; (IV) – (P)
+(3) (I) – (P) ; (II) – (Q) ; (III) – (S) ; (IV) – (R)
+(4) (I) – (R) ; (II) – (S) ; (III) – (P) ; (IV) – (Q)
+= 1
+~ The Converse-Labarre formula gives pile group efficiency (Q). The Hiley formula is a dynamic pile-driving formula for pile capacity (P). Newmark's influence chart gives the increase in vertical stress below a loaded area (S). Skempton's equation gives the bearing capacity factor Nc for saturated clay (R). So I-Q, II-P, III-S, IV-R.
+
+Q 23 | ce | Transportation Engineering
+An incident occurred on one side of a median on a four-lane dual carriageway road section. This incident disrupted the traffic movement in one direction. Traffic police diverted the traffic from disrupted side to the other side through an opening in a median. The desired sight distance on the four-lane dual carriageway was kept as 360 m under normal conditions. The Stopping Sight Distance (SSD, in m), which should be available on the operating road section after the incident, is
+(1) 360
+(2) 240
+(3) 180
+(4) 720
+= 3
+~ The desirable sight distance of 360 m corresponds to the intermediate sight distance, which is 2 × SSD, so the SSD for the design speed is 360/2 = 180 m. After the diversion, the undisturbed carriageway works as a two-lane, two-way road. On a two-lane road each vehicle stops in its own lane, so the sight distance needed for stopping is just the SSD = 180 m (doubling applies only to a single-lane two-way road).
+
+Q 24 | ce | Transportation Engineering
+Which one of the following statements is TRUE?
+(1) Cant deficiency is related to train moving faster, and Cant excess is related to train moving slower.
+(2) Cant deficiency is related to train moving slower, and Cant excess is related to train moving faster.
+(3) Cant deficiency is related to train moving on the main line, and Cant excess is related to train moving on the branch line.
+(4) Cant deficiency is related to train moving on the branch line, and Cant excess is related to train moving on the main line.
+= 1
+~ Cant is provided for an equilibrium speed. A train running faster than that needs more cant than provided, and the shortfall is cant deficiency. A train running slower than that is over-canted, and the surplus is cant excess. So deficiency goes with faster trains and excess with slower trains.
+
+Q 25 | ce | Transportation Engineering
+The primary purpose of the Windrose diagram is for the design of
+(1) length of a runway.
+(2) orientation of a runway.
+(3) width of a runway.
+(4) gradient of a runway.
+= 2
+~ A wind rose plots the direction, duration and intensity of wind at a site. Runways are aligned along the predominant wind direction so that aircraft can take off and land into the wind with minimum crosswind component. So the wind rose decides the runway orientation.
+
+Q 26 | ce | Geomatics Engineering
+Which one of the following statements is TRUE with respect to levelling survey?
+(1) A level surface at all points is normal to the direction of the force of gravity.
+(2) Two level surfaces can cross each other.
+(3) Ellipsoid is an irregular surface approximating the physical surface of the Earth.
+(4) Geoid is a regular surface approximating the physical surface of the Earth.
+= 1
+~ A level surface is an equipotential surface of gravity, so it is everywhere perpendicular to the plumb line: (1) is true. Equipotential surfaces never intersect, so (2) is false. The ellipsoid is a regular mathematical surface and the geoid is the irregular one, so (3) and (4) swap the descriptions and are false.
+
+Q 27 | ce | Environmental Engineering
+Column I presents common air pollutants, and column II presents treatment technologies commonly employed to control air pollutants. Air pollutant: 1 Dust (size 5-25 µm); 2 Carbon monoxide (CO); 3 Sulfur dioxide (SO₂); 4 Fly ash (size < 2.5 µm). Treatment technology: P Cyclone separator; Q Wet lime-water scrubber; R Electrostatic precipitator; S Catalytic converter. The option that CORRECTLY matches the air pollutant with its treatment technology is:
+(1) 1P; 2S; 3Q; 4R
+(2) 1P; 2R; 3S; 4Q
+(3) 1R; 2Q; 3P; 4S
+(4) 1R; 2Q; 3S; 4P
+= 1
+~ Coarse dust (5–25 µm) is removed well by a cyclone separator (P). CO is oxidised to CO₂ in a catalytic converter (S). SO₂ is an acid gas absorbed in a wet lime-water scrubber (Q). Fine fly ash (< 2.5 µm) needs an electrostatic precipitator (R). So 1P, 2S, 3Q, 4R.
+
+Q 28 | ce | Environmental Engineering
+One-third of the solid matter in a sludge containing 90 % water is composed of fixed mineral solids with specific gravity 2.5, and two-third is composed of volatile solids with specific gravity 1.0. Specific gravity of all solids lies between
+(1) 1.2 and 1.3
+(2) 1.5 and 1.6
+(3) 1.7 and 1.8
+(4) 2.0 and 2.1
+= 1
+~ Volumes add, so for a unit mass of solids 1/Gs = Σ(fraction/Gi). 1/Gs = (1/3)/2.5 + (2/3)/1.0 = 0.1333 + 0.6667 = 0.80. Gs = 1/0.80 = 1.25, which lies between 1.2 and 1.3 (the water content is not needed).
+
+Q 29 | ce | Environmental Engineering
+The grown algae are useful in the operation of
+(1) oxidation pond.
+(2) slow sand filter.
+(3) cyclone separator.
+(4) septic tank.
+= 1
+~ An oxidation (stabilisation) pond works by algal-bacterial symbiosis. Bacteria oxidise the organic matter and release CO₂ and nutrients. Algae use these in photosynthesis and release the O₂ the bacteria need. So the algae are essential to the pond's operation, while in slow sand filters excessive algae are a nuisance, and cyclones and septic tanks involve none.
+
+Q 30 | em | Differential Equations
+(One or more options correct) A partial differential equation is given below. ∂²u/∂x² − ∂²u/∂y² = 0. Possible solution(s) is/are:
+(1) (x + y)⁵
+(2) (x − 2y)³
+(3) cos(x + y)
+(4) sin(x − 2y)
+= 1,3
+~ This is the wave equation u_xx = u_yy, whose general solution is u = f(x + y) + g(x − y). Check u = F(x + ay): u_xx = F″ and u_yy = a²F″, so we need a² = 1. (x + y)⁵ and cos(x + y) have a = 1 and satisfy it. (x − 2y)³ and sin(x − 2y) have a = −2, giving u_xx − u_yy = −3F″ ≠ 0. So (1) and (3).
+
+Q 31 | em | Linear Algebra
+(Numerical answer) The eigenvalues of [A] = [[2, −3.5, 6], [3.5, 5, 2], [8, 1, 8.5]] are λ₁ = −1.547, λ₂ = 12.330, and λ₃ = 4.711. The absolute value of the determinant of matrix A is ______ (rounded off to two decimal places).
+= 89.00 to 91.00
+~ The determinant equals the product of the eigenvalues. det A = (−1.547)(12.330)(4.711) = −19.074 × 4.711 = −89.86. Hence |det A| ≈ 89.86. Check by trace: −1.547 + 12.330 + 4.711 = 15.494 ≈ 2 + 5 + 8.5 = 15.5.
+
+Q 32 | ce | Water Resources Engineering
+(Numerical answer) The probability (in %) that a storm having return period of 15 years may occur in the next 10 years is ______ (rounded off to two decimal places).
+= 45.00 to 55.00
+~ Annual exceedance probability p = 1/T = 1/15. Probability of at least one occurrence in n = 10 years is the risk R = 1 − (1 − p)ⁿ = 1 − (14/15)¹⁰. (14/15)¹⁰ = 0.5016, so R = 0.4984, i.e. about 49.84 %.
+
+Q 33 | ce | Geotechnical Engineering
+(Numerical answer) A fully saturated sandy soil deposit has water content 20 % and specific gravity 2.65. The critical hydraulic gradient for seepage through the soil to create the quicksand condition is _____________ (rounded off to two decimal places).
+= 1.00 to 1.15
+~ For a saturated soil e = wG = 0.20 × 2.65 = 0.53. Critical gradient ic = (G − 1)/(1 + e) = 1.65/1.53. ic ≈ 1.08.
+
+Q 34 | ce | Transportation Engineering
+(Numerical answer) A downgrade of 1 in 100 meets an upgrade of 1 in 125 on a road. If the rate of change of grade is 0.10 % per 30 m, the length (in m) of the vertical curve between the two grades is ______ (rounded off to the nearest integer).
+= 540 to 540
+~ Grades: n₁ = −1/100 = −1 %, n₂ = +1/125 = +0.8 %. Deviation angle N = 0.8 − (−1) = 1.8 %. Length = N/(rate of change) = 1.8 %/(0.10 % per 30 m) = 18 × 30 = 540 m.
+
+Q 35 | ce | Geomatics Engineering
+(Numerical answer) A tourist visiting a city holds a map prepared at a scale of 1:25000. The tourist measures the distance between place A and place B in the city as 12.0 cm on the map. Assuming both the places are connected by a straight road, the distance (in km) the tourist needs to walk from A to B is __________ (rounded off to the nearest integer).
+= 3 to 3
+~ At 1:25000, 1 cm on the map is 25000 cm on the ground, i.e. 0.25 km. Ground distance = 12.0 × 25000 = 300000 cm. That is 3000 m = 3 km.
+
+Q 36 | em | Calculus
+Let f(x) = |[x³, sin x, cos x], [6, −1, 0], [p, p², p³]| (a determinant), where p is a constant. The value of d³f(x)/dx³ at x = 0 is
+(1) 6p³
+(2) p + p²
+(3) p + p³
+(4) independent of p
+= 4
+~ Differentiate the determinant row-wise: only the first row depends on x, so f‴(x) is the determinant with first row [6, −cos x, sin x]. At x = 0 the first row is [6, −1, 0], identical to the second row, so f‴(0) = 0 for every p. Expanding directly also gives f = −p³x³ − 6p³ sin x + (6p² + p) cos x, so f‴(0) = −6p³ + 6p³ + 0 = 0. Hence f‴(0) does not depend on p.
+
+Q 37 | em | Calculus
+Vector field V⃗ is defined as V⃗ = 3x²yz î − 5xy ĵ + 6yz² k̂. The curl of V⃗ at point (2, −1, 1) is
+(1) 6î − 12ĵ − 7k̂
+(2) −12î − 10ĵ − 12k̂
+(3) −34
+(4) [[−12, 12, −12], [5, −10, 0], [0, 6, −12]]
+= 1
+~ With P = 3x²yz, Q = −5xy, R = 6yz²: curl V⃗ = (R_y − Q_z) î + (P_z − R_x) ĵ + (Q_x − P_y) k̂. That is (6z² − 0) î + (3x²y − 0) ĵ + (−5y − 3x²z) k̂. At (2, −1, 1): 6 î + (3·4·(−1)) ĵ + (5 − 12) k̂ = 6î − 12ĵ − 7k̂.
+
+Q 38 | ce | Structural Engineering
+A simply supported, linearly elastic, homogeneous, prismatic beam of length L and flexural rigidity EI is shown in the figure. The expression for the Influence Line Diagram (ILD) of the rotation θB(x) at the support B is
+! img/gate26-ce2-q038.png
+(1) (1/(6EI))(x² − L²)
+(2) (1/(6EIL))(x³ − L²x)
+(3) (1/(3EI))(x² − Lx)
+(4) (1/(3EIL))(x³ − L²x)
+= 2
+~ The ILD of θB is the rotation at B due to a unit load at distance x from A. For load W at a from A and b from B on a simply supported beam, θB = Wab(L + a)/(6EIL). With W = 1, a = x, b = L − x: θB = x(L − x)(L + x)/(6EIL) = x(L² − x²)/(6EIL). In the sign convention of the figure this is (x³ − L²x)/(6EIL); it is zero at both supports, as it must be.
+
+Q 39 | ce | Structural Engineering
+The plane truss shown in the figure is hinge-supported at E and F. The truss is subjected to vertical downward force at R and horizontal force at G. The force (in kN) along with its nature in member JF is
+! img/gate26-ce2-q039.png
+(1) 10√2 compression
+(2) 10√2 tension
+(3) 25√2 compression
+(4) 25√2 tension
+= 1
+~ Take moments about E (panels 3 m): F_y × 12 = 20 × 9 + 40 × 3 = 300, so F_y = 25 kN up (and E_y = 5 kN down). Unloaded joints S and V give zero-force members SR, SK and VJ. Equilibrium of the upper right panel then gives RK = 15√2 kN compression, so at joint K (SK = 0) the vertical KF carries 15 kN compression. At joint F, vertical equilibrium: 25 = 15 + JF sin 45°, so JF sin 45° = 10 and JF = 10√2 kN, pushing on the joint, i.e. compression. (A full stiffness check gives the same JF whatever the member rigidities.)
+
+Q 40 | ce | Transportation Engineering
+Consider the following statements with respect to rigid pavements: Statement-1: Bottom-up cracking (BUC) in rigid pavements is caused at the edge of the slab due to combined effect of single or tandem rear axle load and positive temperature differential. Statement-2: Top-down fatigue cracking (TDC) in rigid pavements is caused due to repeated cycles of axle loads and negative temperature differential. The CORRECT option is:
+(1) Both statements are TRUE.
+(2) Statement-1 is TRUE, but Statement-2 is FALSE.
+(3) Statement-1 is FALSE, but Statement-2 is TRUE.
+(4) Both statements are FALSE.
+= 1
+~ Per IRC:58-2015, a positive temperature differential (top warmer by day) curls the slab down at the edges, so rear-axle loads at the edge cause maximum tension at the bottom: bottom-up cracking. A negative differential (top cooler at night) curls the slab up, and repeated axle loads near the transverse joint produce tension at the top: top-down fatigue cracking. Both statements describe these mechanisms correctly.
+
+Q 41 | ce | Geomatics Engineering
+For the traverse given below, the benchmark is at ground point L. The Reduced Level (RL) of L is 150.000 m. The direction of the traverse is from L to N. The readings on levelling staff using the same levelling instrument kept at Stations S1 and S2 during the traversing are shown in the figure.
+! img/gate26-ce2-q041.png
+Column 1: (I) Sum of Back Sights (II) Sum of Fore Sights (III) RL of Point N. Column 2: (P) 3.300 m (Q) 2.500 m (R) 150.300 m (S) 3.000 m (T) 150.500 m. Matching the information given under Column 1 and Column 2, which one of the following options is CORRECT?
+(1) (I) – (P) ; (II) – (S) ; (III) – (R)
+(2) (I) – (P) ; (II) – (Q) ; (III) – (R)
+(3) (I) – (S) ; (II) – (P) ; (III) – (T)
+(4) (I) – (S) ; (II) – (Q) ; (III) – (T)
+= 1
+~ From S1: BS on L = 1.5 m, FS on M = 2.0 m. From S2: BS on M = 1.8 m, FS on N = 1.0 m. ΣBS = 1.5 + 1.8 = 3.300 m (P) and ΣFS = 2.0 + 1.0 = 3.000 m (S). RL of N = 150.000 + ΣBS − ΣFS = 150.000 + 0.300 = 150.300 m (R).
+
+Q 42 | ce | Environmental Engineering
+The 2.4 ml of raw sewage is diluted to 240 ml. The Dissolved Oxygen (DO) of the diluted sample at the beginning of Biochemical Oxygen Demand (BOD) test was 8 mg/l and it was 6 mg/l after 5-day incubation at 20 °C. The BOD₅ (in mg/l) of the raw sewage is
+(1) 200
+(2) 100
+(3) 250
+(4) 150
+= 1
+~ Dilution factor = 240/2.4 = 100. DO consumed by the diluted sample = 8 − 6 = 2 mg/l. BOD₅ = (DO₀ − DO₅) × dilution factor = 2 × 100 = 200 mg/l.
+
+Q 43 | ce | Water Resources Engineering
+(One or more options correct) Types of flood routing and methods are given in the table below. Column 1 (Type of Flood Routing): (P) Hydrologic routing (Q) Hydraulic routing (R) Reservoir routing (S) Channel routing. Column 2 (Method): (i) Muskingum method (ii) Modified Pul's method (iii) Method of Characteristics. Option(s) giving the CORRECT match(es) between Column 1 and Column 2 is/are:
+(1) (P) – (i) ; (Q) – (iii) ; (R) – (ii)
+(2) (Q) – (i) ; (R) – (iii) ; (S) – (ii)
+(3) (P) – (i) ; (R) – (ii) ; (S) – (i)
+(4) (P) – (ii) ; (Q) – (iii) ; (R) – (ii)
+= 1,3,4
+~ Muskingum and Modified Puls are both hydrologic (storage-based) methods: Muskingum is used for channel routing and Modified Puls for reservoir routing. The method of characteristics solves the Saint-Venant equations, so it is hydraulic routing. Check each pair. Option 1: P-i ✓, Q-iii ✓, R-ii ✓. Option 3: P-i ✓, R-ii ✓, S-i ✓. Option 4: P-ii ✓, Q-iii ✓, R-ii ✓. Option 2 is wrong (Muskingum is not hydraulic).
+
+Q 44 | ce | Geotechnical Engineering
+(One or more options correct) A shallow footing is subjected to a vertical load. Within the elastic limit of the underlying soil, the TRUE statement(s) is/are:
+(1) Vertical displacement below a rigid shallow footing is uniform in clay as well as sand.
+(2) Vertical contact pressure below a rigid shallow footing is uniform in clay as well as sand.
+(3) Vertical displacement below a flexible shallow footing is uniform in clay as well as sand.
+(4) Vertical contact pressure below a flexible shallow footing is uniform in clay as well as sand.
+= 1,4
+~ A rigid footing cannot bend, so it settles uniformly on any soil. Its contact pressure is non-uniform: maximum at the edges in clay and at the centre in sand, so (2) is false. A flexible footing transmits the applied load as it is, so its contact pressure is uniform. Its settlement varies: dish-shaped in clay and larger at the edges in sand, so (3) is false. Hence (1) and (4).
+
+Q 45 | ce | Transportation Engineering
+(One or more options correct) Which of the following statements is/are TRUE with respect to the type of stresses to be considered for the design of rigid pavements?
+(1) Warping stress due to temperature differential between the top and bottom of the pavement slab as a result of daily variation in temperature
+(2) Frictional stress due to the overall increase or decrease in temperature of the pavement slab as a result of seasonal variation in temperature
+(3) Critical stress obtained as the maximum of the wheel load stress, the warping stress, and the frictional stress
+(4) Critical stress obtained as the sum of wheel load stresses at edge, interior, and corner of the pavement slab
+= 1,2
+~ Rigid pavement design considers wheel-load stresses plus warping stresses from the daily top–bottom temperature differential (1). It also considers frictional stresses from slab contraction/expansion under seasonal uniform temperature change (2). Critical stresses come from combining (adding) the relevant stresses at a given location, e.g. edge load stress + edge warping stress. So it is neither the maximum of the individual stresses (3) nor the sum of the edge, interior and corner stresses (4), which occur at different places.
+
+Q 46 | em | Differential Equations
+(Numerical answer) Consider differential equation dy/dx + xy = x with the condition as y = 0 at x = 0. The value of y at x = 1.0 is ______ (rounded off to two decimal places).
+= 0.37 to 0.42
+~ The equation is separable: dy/dx = x(1 − y), so dy/(1 − y) = x dx. Integrate: −ln(1 − y) = x²/2 + C; y(0) = 0 gives C = 0. So y = 1 − e^(−x²/2). At x = 1: y = 1 − e^(−0.5) = 1 − 0.6065 = 0.39.
+
+Q 47 | em | Probability & Statistics
+(Numerical answer) The age (in years) of a population is normally distributed with a mean of 36 and standard deviation of 12. The height (in cm) of the same population is also normally distributed with a mean of 160 and standard deviation of 10. If the probability of age greater than 50 years is equal to the probability of height greater than h, the value of h (in cm) is ______ (rounded off to two decimal places).
+= 170.00 to 173.00
+~ Equal upper-tail probabilities of two normal variables mean equal standard scores. For age: z = (50 − 36)/12 = 1.1667. For height: (h − 160)/10 = 1.1667. So h = 160 + 11.67 = 171.67 cm.
+
+Q 48 | ce | Structural Engineering
+(Numerical answer) A 250 mm wide × 600 mm deep rectangular concrete beam is prestressed by means of 4 high-tensile tendons, each of 14 mm diameter. The centre of the tendons is 200 mm from the soffit of the beam. The effective stress in each tendon is 700 N/mm². The maximum bending moment (in kN-m), that can be applied to the section without causing tension at the soffit of the beam due to prestressing only, is ______ (rounded off to one decimal place). Use π = 3.14
+= 85.50 to 87.60
+~ Prestress force P = 4 × (3.14/4)(14²) × 700 = 4 × 153.86 × 700 = 430808 N. A = 250 × 600 = 150000 mm², Z = 250 × 600²/6 = 15 × 10⁶ mm³, and eccentricity e = 300 − 200 = 100 mm. Compression at soffit = P/A + Pe/Z = 2.872 + 2.872 = 5.744 N/mm². Zero tension needs M/Z = 5.744, so M = 5.744 × 15 × 10⁶ N·mm = 86.2 kN·m.
+
+Q 49 | ce | Structural Engineering
+(Numerical answer) A rigid-jointed portal frame, shown in the figure, consists of beam and columns of equal length L. The frame has a fixed support at one end and a roller support at the other end. The frame is subjected to a uniformly distributed load w and a lateral load P as shown in the figure. The plastic moment capacity of the beam and column sections is Mp. Consider a combined beam-column mechanism for plastic collapse. By applying the virtual work equation corresponding to the combined plastic collapse mechanism, Mp is expressed as Mp = C₁PL + C₂wL², where C1 and C2 are constants. The value of (C1/C2) is ______ (in integer).
+! img/gate26-ce2-q049.png
+= 4 to 4
+~ The frame is one degree indeterminate, so the combined mechanism needs two hinges: at the fixed base and at mid-span of the beam. The right column on the roller carries no moment. The left column and the left half-beam rotate θ about the base: P moves Lθ and the mid-span hinge drops (L/2)θ. The right half-beam and right column rotate about the instantaneous centre (L, 2L) by φ = θ, so the mid-span hinge rotation is 2θ. Work: P·Lθ + w·L·(L/2)θ/2 = Mp(θ + 2θ). So Mp = PL/3 + wL²/12, giving C₁/C₂ = (1/3)/(1/12) = 4.
+
+Q 50 | ce | Structural Engineering
+(Numerical answer) Linearly elastic, homogeneous, uniform bars BCD and FG shown in the figure have fixed supports at B and G, respectively. For both the bars, axial rigidity is 20000 kN. A gap of 2 mm exists between D and F prior to application of any load (i.e. P = 0). Small deformation and infinitesimal strain assumptions are valid for the given bars. The magnitude of the horizontal reaction (in kN) at B after application of the axial force P of 20 kN at C is ______ (rounded off to the nearest integer).
+! img/gate26-ce2-q050.png
+= 16 to 16
+~ Without FG, D would move 20 × 5/20000 = 0.005 m = 5 mm > 2 mm gap, so contact occurs. Let R be the compressive contact force: BC carries 20 − R in tension, and CD and FG carry R in compression. D's movement = [(20 − R)×5 − R×5]/20000 and FG's shortening = 5R/20000. Compatibility: (100 − 10R)/20000 − 5R/20000 = 0.002, so 100 − 15R = 40 and R = 4 kN. Reaction at B = 20 − 4 = 16 kN.
+
+Q 51 | ce | Structural Engineering
+(Numerical answer) A simply-supported rectangular reinforced concrete beam has a width 250 mm and an overall depth 600 mm. The effective span of the beam is 6.23 m. The beam carries a live load of 5 kN/m and super imposed dead load of 5 kN/m, in addition to its own weight. The unit weight of reinforced concrete is 25 kN/m³. Consider the load factor of 1.5 for all stated loads. The design bending moment (in kN-m) for the limit state of collapse is ______ (rounded off to two decimal places).
+= 98.00 to 102.00
+~ Self weight = 0.25 × 0.60 × 25 = 3.75 kN/m. Total service load = 3.75 + 5 + 5 = 13.75 kN/m, so factored load wu = 1.5 × 13.75 = 20.625 kN/m. Mu = wu l²/8 = 20.625 × 6.23²/8 = 20.625 × 38.813/8. Mu ≈ 100.06 kN·m.
+
+Q 52 | ce | Water Resources Engineering
+(Numerical answer) Width (in m) of a rectangular channel required to carry a discharge of 96 m³/s at a critical depth of 9.8 m is _____ (rounded off to two decimal places). Use acceleration due to gravity = 9.8 m/s²
+= 0.90 to 1.10
+~ For a rectangular channel yc = (q²/g)^(1/3), so q = √(g yc³). q = √(9.8 × 9.8³) = 9.8² = 96.04 m³/s per m. Width B = Q/q = 96/96.04 ≈ 1.00 m.
+
+Q 53 | ce | Water Resources Engineering
+(Numerical answer) The cross section of a 0.5 m wide vertical gate holding water and oil is shown in the figure. The unit weights of water and oil are 10 kN/m³ and 7.5 kN/m³, respectively. The horizontal hydrostatic force (in kN) acting on the vertical gate is _________ (rounded off to two decimal places).
+! img/gate26-ce2-q053.png
+= 4.75 to 5.00
+~ Oil layer (0.5 m): pressure goes 0 → 7.5 × 0.5 = 3.75 kPa, force per metre width = ½ × 3.75 × 0.5 = 0.9375 kN/m. Water layer (1.0 m): pressure goes 3.75 → 3.75 + 10 × 1.0 = 13.75 kPa, force = ½(3.75 + 13.75) × 1.0 = 8.75 kN/m. Total = 9.6875 kN/m × 0.5 m width = 4.84 kN.
+
+Q 54 | ce | Water Resources Engineering
+(Numerical answer) A centrifugal pump is delivering water from an underground tank to an overhead reservoir against a static head of 35 m through a 2 km long, 250 mm diameter pipe. The head-discharge characteristic of the pump is given by H = 140 − 9000Q², where H is the head (in m) generated by the pump and Q is the discharge (in m³/s) of the pump. Neglecting all minor losses, the head (in m) generated by the pump is ______ (rounded off to the nearest integer). Use: Darcy-Weisbach friction factor f = 0.04; Acceleration due to gravity = 9.81 m/s²; π = 3.14
+= 78 to 82
+~ The pipe area is A = 3.14/4 × 0.25² = 0.04906 m². Friction loss hf = fLQ²/(2gDA²) = 0.04 × 2000 Q²/(2 × 9.81 × 0.25 × 0.04906²) = 6776 Q². The system curve is H = 35 + 6776 Q². Operating point: 140 − 9000Q² = 35 + 6776Q², so Q² = 105/15776 = 0.006656 and Q = 0.0816 m³/s. Pump head H = 140 − 9000 × 0.006656 = 80.1 ≈ 80 m.
+
+Q 55 | ce | Water Resources Engineering
+(Numerical answer) The flow depth for a discharge of 10 m³/s in a wide rectangular channel is 2.0 m. Assume that the flow is uniform. If the discharge is doubled, the flow depth (in m) in this channel is _________ (rounded off to two decimal places).
+= 3.00 to 3.20
+~ In a wide channel the hydraulic radius R ≈ y. Manning gives q = (1/n) y^(5/3) S^(1/2), so Q ∝ y^(5/3) for a fixed channel. y₂ = y₁ × (Q₂/Q₁)^(3/5) = 2.0 × 2^0.6 = 2.0 × 1.516 = 3.03 m. Chezy (Q ∝ y^(3/2)) gives 3.17 m, also inside the range.
+
+Q 56 | ce | Geotechnical Engineering
+(Numerical answer) For a clayey soil stratum, the time required for degree of consolidation from 25 % to 50 % is 30 days. The total time (in days) required for 90 % degree of consolidation of the same soil stratum is ______ (rounded off to the nearest integer).
+= 170 to 174
+~ Time is proportional to the time factor Tv. For U ≤ 60 %, Tv = (π/4)U², so T25 = 0.0491 and T50 = 0.1963, a difference of 0.1473 that takes 30 days. For U = 90 %, Tv = 0.848. t90 = 0.848/0.1473 × 30 ≈ 172.8 days, i.e. about 172 days.
+
+Q 57 | ce | Geotechnical Engineering
+(Numerical answer) The ultimate bearing capacity of a 1 m wide strip footing is 532.80 kPa, when it is embedded at 1 m depth in dry cohesionless soil. The soil has a unit weight of 18 kN/m³. The ultimate bearing capacity is 864 kPa when the depth of embedment becomes 2 m. Neglecting the effect of the depth factor, the bearing capacity factor Nq is ______ (rounded off to one decimal place).
+= 18.2 to 18.6
+~ For c = 0 strip footing: qu = γ Df Nq + 0.5 γ B Nγ; only the first term changes with depth. Difference: 864 − 532.80 = 18 × (2 − 1) × Nq. So 331.2 = 18 Nq and Nq = 18.4.
+
+Q 58 | ce | Geotechnical Engineering
+(Numerical answer) A building is proposed in an area having thick deposit of silty clay. The water table is at the ground surface. The saturated unit weight of soil is 18 kN/m³ and unit weight of water is 10 kN/m³. The maximum vertical load (P) on a column of the proposed building is 2000 kN. Consider σz ≤ 0.1 σv′ for computation of the minimum depth of soil exploration. σv′ is the effective vertical overburden stress. σz is the increase in the vertical stress at depth z below load P as per the Boussinesq's stress theory. Based on above, the minimum depth (in m) of soil exploration required for the foundation design is ________ (rounded off to two decimal places).
+= 10.00 to 11.20
+~ Directly below a point load, Boussinesq gives σz = 3P/(2πz²) = 0.4775 × 2000/z² = 954.9/z². Effective overburden: σv′ = (18 − 10)z = 8z, so the criterion is 954.9/z² = 0.1 × 8z. Then z³ = 954.9/0.8 = 1193.7, so z ≈ 10.61 m.
+
+Q 59 | ce | Geotechnical Engineering
+(Numerical answer) A soil sample has following properties: Natural water content = 30 %; Plasticity index = 40 %; Liquidity index = 50 %. The estimated plastic limit (in %) of the soil is ________ (rounded off to one decimal place).
+= 10.0 to 10.0
+~ Liquidity index IL = (w − PL)/PI. So 0.50 = (30 − PL)/40, giving 30 − PL = 20. Hence PL = 10.0 %.
+
+Q 60 | ce | Transportation Engineering
+(Numerical answer) For a given traffic stream, the speed-density relationship is given as: v = v₀ ln(kⱼ/k), where v is the mean speed (in km/h), and k is the density (in veh/km). Considering v₀ as 45 km/h, and kⱼ as 200 veh/km, the maximum flow (in veh/h) for the given stream is __________ (rounded off to the nearest integer).
+= 3300 to 3350
+~ This is Greenberg's model, with flow q = kv = v₀ k ln(kⱼ/k). Setting dq/dk = v₀[ln(kⱼ/k) − 1] = 0 gives the optimum density k₀ = kⱼ/e = 200/2.718 = 73.58 veh/km. At k₀ the speed is v₀ ln e = 45 km/h. Maximum flow = 73.58 × 45 = 3311 veh/h.
+
+Q 61 | ce | Transportation Engineering
+(Numerical answer) A vertical curve is formed by a descending gradient of 1 in 40 meeting an ascending gradient of 1 in 50. Consider the following: Stopping Sight Distance (SSD) = 90 m; Height of headlight of a vehicle above the road surface = 0.75 m; Headlight beam angle with respect to the longitudinal axis of the vehicle = 1.2°. Based on the sight distance criteria, the design length (in m) of the vertical curve is __________ (rounded off to the nearest integer).
+= 60 to 67
+~ This is a valley curve with deviation N = 1/40 + 1/50 = 0.045, using the headlight sight distance S = 90 m and 2h + 2S tan α = 1.5 + 180 × tan 1.2° = 1.5 + 3.770 = 5.270. Trying L > S: L = NS²/5.270 = 0.045 × 8100/5.270 = 69.2 m < S, so this case does not apply. For L < S: L = 2S − 5.270/N = 180 − 117.1 = 62.9 m ≈ 63 m.
+
+Q 62 | ce | Geomatics Engineering
+(Numerical answer) Interior angles measured at the locations of a closed traverse ABCDA are given in table below. A: 71° 1′ 40″; B: 104° 54′ 23″; C: 107° 54′ 10″; D: 76° 20′ 42″. The total error in the measured angles (in degrees) is ______________ (rounded off to three decimal places).
+= 0.180 to 0.184
+~ For n = 4 the interior angles should sum to (2n − 4) × 90° = 360°. Measured sum: degrees 358°, minutes 1 + 54 + 54 + 20 = 129′, seconds 40 + 23 + 10 + 42 = 115″. That is 358° + 2°9′ + 1′55″ = 360°10′55″. Error = 10′55″ = 655″ = 655/3600 = 0.182°.
+
+Q 63 | ce | Environmental Engineering
+(Numerical answer) The analysis of major cations and anions in a water sample collected from a city's water supply is given below. Ions present in minor concentrations are not given. Anions (mM): Cl⁻ 1.5; SO₄²⁻ 0.5; HCO₃⁻ 1.0; CO₃²⁻ 0.01. Cations (mM): Na⁺ 2; Ca²⁺ 0.5; Mg²⁺ 0.25; K⁺ 0.02. HCl ⇌ H⁺ + Cl⁻, pK = −3; H₂SO₄ ⇌ 2H⁺ + SO₄²⁻, pK = −3; H₂CO₃ ⇌ H⁺ + HCO₃⁻, pK = 6.3; HCO₃⁻ ⇌ H⁺ + CO₃²⁻, pK = 10.3; HOCl ⇌ H⁺ + OCl⁻, pK = 7.5. HOCl (in %) present in the total free chlorine in the water is _____ (rounded off to the nearest integer).
+= 13 to 15
+~ The pH follows from the carbonate pair: pH = pK₂ + log([CO₃²⁻]/[HCO₃⁻]) = 10.3 + log(0.01/1.0) = 10.3 − 2 = 8.3. Fraction of free chlorine as HOCl = 1/(1 + 10^(pH − pKa)) = 1/(1 + 10^0.8) = 1/(1 + 6.31). That is 0.137, so HOCl ≈ 14 %.
+
+Q 64 | ce | Environmental Engineering
+(Numerical answer) Anaerobic bacteria are being utilized for the destruction of biodegradable organic content of wastewater measured in terms of Chemical Oxygen Demand (COD). The yield coefficient (Y) is 0.06 gram Volatile Suspended Solids (VSS) per gram of COD. Bacterial biomass forms the sludge during the process. The proximate chemical formula of anaerobic bacteria is C6H7NO2. The COD (in %) converted into bacterial biomass is ______ (rounded off to the nearest integer).
+= 8 to 10
+~ COD of the biomass comes from its oxidation: C₆H₇NO₂ + 6O₂ → 6CO₂ + NH₃ + 2H₂O. Molar mass = 72 + 7 + 14 + 32 = 125 g, and it needs 6 × 32 = 192 g O₂, so 1 g VSS = 192/125 = 1.536 g COD. COD to biomass = Y × 1.536 = 0.06 × 1.536 = 0.092 g per g COD removed, i.e. about 9 %.
+
+Q 65 | ce | Environmental Engineering
+(Numerical answer) In an industry, a cyclone collector with 80 % efficiency is installed for air purification, followed by an electrostatic precipitator with 50 % efficiency. The concentration of particles entering the cyclone collector is 10 mg/m³. The concentration (in mg/m³) of particles exiting the precipitator is __________ (rounded off to two decimal places).
+= 0.90 to 1.10
+~ For units in series each removes its fraction of what reaches it. After the cyclone: 10 × (1 − 0.80) = 2.0 mg/m³. After the ESP: 2.0 × (1 − 0.50) = 1.00 mg/m³ (overall efficiency 90 %).
