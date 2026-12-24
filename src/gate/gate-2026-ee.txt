@@ -1,0 +1,655 @@
+# GATE 2026 Electrical Engineering (EE), held 14 February 2026 (forenoon): IIT Guwahati's official question paper with IIT Guwahati's official answer key (gate2026.iitg.ac.in/QPs-answer-keys.html). 65 questions, 100 marks, 3 hours; General Aptitude Q1–10. Marks-to-all questions left out: 58.
+
+Q 1 | ga | Verbal Aptitude
+'The shopkeeper sells lemons.' In this sentence, the word 'lemons' is the ________.
+(1) object
+(2) subject
+(3) predicate
+(4) verb
+= 1
+~ The subject is the doer of the action: "the shopkeeper". The verb is "sells". The word "lemons" receives the action (sells what? lemons), so it is the direct object of the verb. "sells lemons" as a whole is the predicate, but the single word "lemons" is the object. Answer (1).
+
+Q 2 | ga | Spatial Aptitude
+The figure below is supposed to show three non-overlapping shapes – one oval and two triangles. Which one of the following figures P, Q, R, or S fits the missing portion indicated by '?' and completes the oval and the two triangles?
+! img/gate26-ee-q002.png
+(1) P
+(2) Q
+(3) R
+(4) S
+= 1
+~ The box must contain three pieces: the lower-right part of the oval (top-left of the box), the lower-left part of the upper triangle (top-right of the box, a thin wedge whose edges continue the triangle's sloping sides), and the apex of the lower triangle (bottom of the box, pointing up). Q puts the lower triangle's tip on the wrong side (a left-leaning wedge), R has a downward-pointing triangle piece at the top that does not continue the upper triangle, and S has a half-disc that is far too large for the visible oval. P supplies the quarter-oval, the thin wedge and the upward-pointing apex in matching positions. Answer (1) P.
+
+Q 3 | ga | Quantitative Aptitude
+At how many points will the curves y = x² and y = −x² − 2x − 1 intersect in the real (x, y) plane?
+(1) 0
+(2) 1
+(3) 2
+(4) 3
+= 1
+~ Equate the two: x² = −x² − 2x − 1, i.e. 2x² + 2x + 1 = 0. Discriminant = 2² − 4·2·1 = 4 − 8 = −4 < 0, so there is no real x. Equivalently y = x² ≥ 0 while −x² − 2x − 1 = −(x + 1)² ≤ 0, and both are zero only at different x (0 and −1). The curves never meet: 0 points. Answer (1).
+
+Q 4 | ga | Verbal Aptitude
+'If Anish had scored hundred runs in today's match, he would have been made the captain of his team. He would have then become the youngest captain in his team's history. Unfortunately, he got out without scoring any runs. Hence, there won't be any change in the captaincy for now.'
+Based on the paragraph above, which one of the following statements is true?
+(1) Anish made hundred runs but was denied captaincy.
+(2) Anish was the captain of his team before the game today.
+(3) The current captain is older than Anish.
+(4) Anish is the youngest player in his team.
+= 3
+~ (1) is false: he scored no runs. (2) is false: he "would have been made" captain, so he is not the captain now, and the captaincy is unchanged. Had Anish become captain he would have been the youngest captain ever, so every captain so far, including the current one, is older than Anish: (3) must be true. Being the youngest captain does not make him the youngest player, so (4) does not follow. Answer (3).
+
+Q 5 | ga | Spatial Aptitude
+Which one of the following figures P, Q, R, or S, correctly shows the 45° clockwise-rotated version of figure (I)?
+! img/gate26-ee-q005.png
+(1) P
+(2) Q
+(3) R
+(4) S
+= 2
+~ A rotation keeps the figure's handedness, so mirror images are ruled out; only the orientation changes. Turning (I) 45° clockwise sends its top edge to the upper-right side of the diamond and its left edge to the upper-left side, and every hook keeps its relative turning direction. Tracking the hooks along the top and left edges of (I) into those positions, P, R and S each have some hooks bent the wrong way (mirrored or misplaced). Only Q reproduces every hook correctly (overlaying a 45° clockwise rotation of (I) on Q matches it). Answer (2) Q.
+
+Q 6 | ga | Verbal Aptitude
+Match the words in Column I with their synonyms in Column II.
+Column I: (i) Lonely, (ii) Literal, (iii) Lousy, (iv) Lethal
+Column II: (p) Verbatim, (q) Solitary, (r) Deadly, (s) Terrible
+(1) (i)-(q); (ii)-(p); (iii)-(s); (iv)-(r)
+(2) (i)-(q); (ii)-(s); (iii)-(r); (iv)-(p)
+(3) (i)-(s); (ii)-(p); (iii)-(q); (iv)-(r)
+(4) (i)-(r); (ii)-(s); (iii)-(p); (iv)-(q)
+= 1
+~ Lonely = solitary (q). Literal = word-for-word = verbatim (p). Lousy = very bad = terrible (s). Lethal = causing death = deadly (r). So (i)-(q), (ii)-(p), (iii)-(s), (iv)-(r). Answer (1).
+
+Q 7 | ga | Quantitative Aptitude
+In the given figure, PQ is the diameter of a circle with center O. Two points R and S are chosen on the circle such that ∠ROS = 80°. When PR and QS are extended, they meet at T. The value of ∠RTS is _________________
+! img/gate26-ee-q007.png
+(1) 40°
+(2) 50°
+(3) 60°
+(4) 80°
+= 2
+~ Join R to Q. Since PQ is a diameter, the angle in a semicircle ∠PRQ = 90°, so ∠QRT = 180° − 90° = 90° (P, R, T are collinear). The inscribed angle ∠RQS stands on arc RS, so ∠RQS = ½∠ROS = 40°. In triangle RQT, ∠RTQ = 180° − 90° − 40° = 50°. Since S lies on QT, ∠RTS = 50°. Answer (2).
+
+Q 8 | ga | Analytical Aptitude
+Based on the relationship between each polygon and the number inside it, the value of 'X' is ______
+! img/gate26-ee-q008.png
+(1) 720
+(2) 596
+(3) 24
+(4) 240
+= 1
+~ Count the sides: triangle 3, square 4, pentagon 5, hexagon 6. The numbers are factorials of the side count: 3! = 6, 4! = 24, 5! = 120. So the hexagon holds X = 6! = 720. Answer (1).
+
+Q 9 | ga | Analytical Aptitude
+Consider a linear arrangement of seven bulbs, each of which can be in the ON or OFF states. The initial configuration of the bulbs is shown in the figure. In every Step, the states of the bulbs are changed based on the following rules:
+• Any OFF bulb with exactly one ON neighbor at the end of the previous Step is turned ON.
+• Any ON bulb with both neighbors ON at the end of the previous Step is turned OFF.
+• The state of any bulb not meeting the conditions above is left unchanged.
+The state of bulbs at the end of Step 1 and Step 2 are also shown in the figure.
+The number of bulbs which are ON at the end of Step 8 is ______
+! img/gate26-ee-q009.png
+(1) 5
+(2) 4
+(3) 3
+(4) 0
+= 2
+~ Write 1 = ON, 0 = OFF, bulbs 1 to 7. Initial 0001000, Step 1 0011100, Step 2 0110110 (as shown). Step 3: bulbs 1 and 7 are OFF with exactly one ON neighbour, so they turn ON; bulb 4 is OFF with two ON neighbours, so it stays OFF; no ON bulb has both neighbours ON. That gives 1110111. Step 4: bulbs 2 and 6 are ON with both neighbours ON, so they turn OFF: 1010101. Step 5: every OFF bulb (2, 4, 6) has two ON neighbours and no ON bulb has an ON neighbour, so nothing changes. The pattern 1010101 is stable, so at the end of Step 8 there are 4 bulbs ON. Answer (2).
+
+Q 10 | ga | Quantitative Aptitude
+P and Q are two positive integers such that P² = Q² + 13.
+The product of the numbers P and Q is _________
+(1) 13
+(2) 26
+(3) 39
+(4) 42
+= 4
+~ P² − Q² = (P − Q)(P + Q) = 13. 13 is prime and P + Q > P − Q > 0, so P − Q = 1 and P + Q = 13. Then P = 7 and Q = 6 (check: 49 = 36 + 13). PQ = 42. Answer (4).
+
+Q 11 | ee | Signals & Systems
+Consider the infinite-length, discrete-time sequence x[n] = 0.9^|n|, where n is an integer. The region of convergence of its Z-transform X(z) is given by:
+(Note: z is a complex variable)
+(1) |z| > 0.9
+(2) |z| < 0.9
+(3) 0.9 < |z| < 1/0.9
+(4) {z such that |z| < 0.9} ∪ {z such that |z| > 1/0.9}
+= 3
+~ Split the two-sided sequence: x[n] = 0.9ⁿu[n] + 0.9⁻ⁿu[−n − 1]. The right-sided part ∑ 0.9ⁿz⁻ⁿ converges for |z| > 0.9. The left-sided part ∑ (0.9)^(−n) z^(−n) over n ≤ −1, i.e. ∑ (0.9z)^k for k ≥ 1, converges for |z| < 1/0.9. The ROC is the intersection, the annulus 0.9 < |z| < 1/0.9, which is non-empty since 0.9 < 1.11. Answer (3).
+
+Q 12 | ee | Signals & Systems
+Let x_c(t) be any continuous-time periodic signal with period T. It is sampled uniformly with a sampling period T_s where T_s ≠ T, resulting in the discrete sequence
+x[n] = x_c(nT_s), where n is an integer.
+Which one of the following statements is correct about x[n]?
+(1) x[n] will always be periodic with period T/T_s for all values of T/T_s
+(2) x[n] will always be periodic with period 1 for all values of T/T_s
+(3) x[n] will never be periodic
+(4) x[n] will be periodic if and only if T/T_s is a rational number
+= 4
+~ x[n + N] = x[n] for all n requires NT_s to be an integer multiple of T: NT_s = kT, i.e. T/T_s = N/k. This is possible with integers N, k exactly when T/T_s is rational, and then the period is the smallest such N (which need not equal T/T_s, ruling out (1)). If T/T_s is irrational (e.g. x_c = cos t sampled with T_s = 1), no N works, so (2) and (3) are wrong. Answer (4).
+
+Q 13 | ee | Control Systems
+The Laplace transform of the step response of a system is given by
+Y(s) = 100/(s(s + 100))
+The rise time is defined as the time taken for the response to go from 0.1 to 0.9 of its final value. The settling time is defined as the time taken for the response to reach 0.98 of its final value.
+For this system, the rise time (Tr), settling time (Ts), and time constant (Tc), all expressed in seconds, are
+(1) Tr = 0.022, Ts = 0.04, Tc = 0.01
+(2) Tr = 0.22, Ts = 0.404, Tc = 0.01
+(3) Tr = 2.2, Ts = 4.04, Tc = 1.01
+(4) Tr = 22, Ts = 40.4, Tc = 10.1
+= 1
+~ Partial fractions: Y(s) = 1/s − 1/(s + 100), so y(t) = 1 − e^(−100t), a first-order response with time constant Tc = 1/100 = 0.01 s. Rise time: t(0.9) − t(0.1) = Tc(ln 10 − ln(10/9)) = Tc·ln 9 ≈ 2.2Tc = 0.022 s. Settling to 98%: e^(−t/Tc) = 0.02 gives t = Tc·ln 50 ≈ 3.9Tc, the usual 4Tc ≈ 0.04 s. Answer (1).
+
+Q 14 | em | Differential Equations
+Consider the following differential equation:
+t² d²y/dt² + 7t dy/dt + 8ty = 10 sin(t)
+Which one of the following options is correct?
+(1) It is a linear differential equation
+(2) It is a nonlinear differential equation
+(3) It is a time-invariant differential equation
+(4) It is a second-order partial differential equation
+= 1
+~ y, dy/dt and d²y/dt² each appear only to the first power and are never multiplied together; the coefficients t², 7t and 8t depend only on the independent variable t. So the equation is linear, which rules out (2). Its coefficients vary with t, so it is time-varying, not time-invariant (3). It has a single independent variable, so it is an ordinary, not a partial, differential equation (4). Answer (1).
+
+Q 15 | ee | Electromagnetic Fields
+A uniform ring charge of radius R carries a total charge Q. Which one of the following options correctly quantifies the magnitude of the force on a point charge of strength q kept at the center of the ring?
+(ε is the permittivity of the medium)
+(1) Qq/(4πεR)
+(2) Qq/(4πεR²)
+(3) 0
+(4) (q/(4πεR)) × (Q/(2πR))
+= 3
+~ Each element dQ on the ring pushes q along the radius with force q·dQ/(4πεR²). The element diametrically opposite has equal charge at the same distance and pushes q in exactly the opposite direction. The contributions cancel in pairs, so the net field at the centre, and therefore the force on q, is zero. Answer (3).
+
+Q 16 | ee | Electromagnetic Fields
+A positive point charge with velocity v⃗ = 5 x̂ enters a region having electric field E⃗ = 4 ŷ and magnetic field B⃗ = −6 ẑ. Which one of the following statements is correct for the force on the charge as it enters the region?
+(1) The force will be along the magnetic field but perpendicular to the electric field
+(2) The force will be along the electric field but perpendicular to the magnetic field
+(3) The force will be perpendicular to both electric and magnetic field
+(4) The magnetic field does not exert any force on the charge
+= 2
+~ Use the Lorentz force F = q(E + v × B). v × B = 5x̂ × (−6ẑ) = −30(x̂ × ẑ) = −30(−ŷ) = 30ŷ. So F = q(4ŷ + 30ŷ) = 34q ŷ. This is along E (+ŷ) and perpendicular to B (ẑ). The magnetic part is non-zero, which rules out (4). Answer (2).
+
+Q 17 | ee | Electrical Machines
+A 15 kVA, 1100 V/220 V, single-phase two-winding transformer is configured as a 1.32 kV/1.1 kV autotransformer.
+What will be the rating of the autotransformer?
+(1) 60 kVA
+(2) 75 kVA
+(3) 90 kVA
+(4) 100 kVA
+= 3
+~ 1.32 kV = 1100 + 220, so the 220 V winding is the series winding and the 1100 V winding is common. Rated current of the 220 V winding = 15000/220 = 68.18 A, and this current flows on the 1.32 kV side. Autotransformer rating = 1320 × 68.18 ≈ 90 kVA. Check: S_auto = S_2w × (1 + 1100/220) = 15 × 6 = 90 kVA. Answer (3).
+
+Q 18 | ee | Power Systems
+Consider a power system with N buses, of which P are generator buses and the remaining Q are load buses (where there is no generation).
+Assume that there are no reactive power-limit violations at the generator buses.
+What is the size of the Jacobian matrix in the Newton-Raphson load flow method?
+(1) 2N × 2N
+(2) (2N − 1 − P) × (2N − 1 − P)
+(3) (2N − Q) × (2N − Q)
+(4) (P + Q) × (P + Q)
+= 2
+~ One generator bus is the slack bus (V and δ known), so P − 1 buses are PV buses and Q = N − P buses are PQ buses. Unknowns: δ at every non-slack bus (N − 1) plus |V| at every PQ bus (N − P). Size = (N − 1) + (N − P) = 2N − 1 − P, matching an equal number of mismatch equations (ΔP at N − 1 buses, ΔQ at N − P buses). The Jacobian is (2N − 1 − P) × (2N − 1 − P). Answer (2).
+
+Q 19 | ee | Power Systems
+The initial three-phase voltage phasors (V̄_A, V̄_B, and V̄_C) at a bus of a power network are as shown in Case-1. Due to a disturbance, the bus voltage phasors changed in phase by a small angle Δθ, and the magnitudes remained the same as depicted in Case-2.
+! img/gate26-ee-q019.png
+Which one of the following statements is correct about the zero sequence components?
+(1) The zero sequence components in Case-1 and Case-2 have the same phase angle and magnitude
+(2) The magnitude of the zero sequence component in Case-1 is greater than that in Case-2
+(3) The magnitude of the zero sequence component in Case-2 is greater than that in Case-1
+(4) The zero sequence components in Case-1 and Case-2 have the same magnitude but different phase angles
+= 4
+~ The zero-sequence component is V₀ = (V_A + V_B + V_C)/3. In Case-2 every phasor is rotated by the same angle Δθ with its magnitude unchanged, so V_A' = V_Ae^(jΔθ), V_B' = V_Be^(jΔθ) and V_C' = V_Ce^(jΔθ). Hence V₀' = (V_A + V_B + V_C)e^(jΔθ)/3 = V₀e^(jΔθ). |V₀'| = |V₀|, but the phase angle is advanced by Δθ. So the zero-sequence components have the same magnitude but different phase angles, ruling out (1), (2) and (3). Answer (4).
+
+Q 20 | ee | Electrical Machines
+A certain application requires power at a frequency of 16.67 Hz, while the available grid frequency is 50 Hz. A 3-phase synchronous motor connected to the 50 Hz, 3-phase grid, driving a synchronous generator, is used for this application.
+Which one of the following combinations is a suitable choice for the number of poles in the motor and generator, respectively?
+(1) 2, 6
+(2) 6, 2
+(3) 4, 6
+(4) 6, 4
+= 2
+~ Both machines share the shaft speed N, and f = PN/120 for each, so f_gen/f_motor = P_gen/P_motor = 16.67/50 = 1/3. The motor needs three times as many poles as the generator. With 6 poles the motor runs at 120 × 50/6 = 1000 rpm, and a 2-pole generator at 1000 rpm gives 2 × 1000/120 = 16.67 Hz. Answer (2) motor 6, generator 2.
+
+Q 21 | ee | Electrical Machines
+Which one of the following options is correct regarding the typical double-squirrel-cage structure used in induction motors?
+(1) At starting, a larger portion of the rotor current flows in the outer cage
+(2) At starting, a larger portion of the rotor current flows in the inner cage
+(3) At rated speed, most of the rotor current flows in the outer cage
+(4) The purpose of the double-squirrel-cage structure is to lower the effective rotor resistance at starting
+= 1
+~ The outer cage has high resistance and low leakage reactance; the inner cage, buried deep in iron, has low resistance and high leakage reactance. At starting the rotor frequency is high (= supply frequency), so the inner cage's reactance dominates and most current flows in the outer, high-resistance cage. This gives high starting torque, so the effective rotor resistance at starting is raised, not lowered, ruling out (4). Near rated speed the slip frequency is small, reactances are negligible and current shifts to the low-resistance inner cage, ruling out (3). Answer (1).
+
+Q 22 | ee | Electrical Machines
+The figure shows the single-line diagram of a synchronous generator delivering P = 50 MW of power at unity power factor to an infinite bus.
+! img/gate26-ee-q022.png
+I_s denotes the stator current phasor. If the field excitation is increased, which one of the following options correctly describes its effect on the stator current, power factor, and load angle of the machine?
+(1) Stator current increases, power factor becomes lagging, load angle remains the same
+(2) Stator current decreases, power factor becomes leading, load angle remains the same
+(3) Stator current increases, power factor becomes lagging, load angle decreases
+(4) Stator current increases, power factor becomes leading, load angle increases
+= 3
+~ Against an infinite bus, V and f are fixed, and the power P = EV sin δ/X_s = 50 MW stays constant because the turbine input is unchanged. Raising the field increases E. Since E sin δ is constant, δ decreases. The in-phase current component I cos φ (∝ P) is unchanged, but the overexcited machine now supplies reactive power to the bus. Its current acquires a lagging component, so |I_s| increases above its unity-power-factor (minimum) value and the power factor becomes lagging. Answer (3).
+
+Q 23 | ee | Electric Circuits
+A circuit with ideal elements is shown.
+! img/gate26-ee-q023.png
+Which one of the following options correctly identifies all the linear elements in the circuit?
+(1) R only
+(2) R, L, and C only
+(3) D only
+(4) L, C, and D only
+= 2
+~ An element is linear if its defining relation obeys superposition and scaling. For a resistor v = Ri, an inductor v = L di/dt and a capacitor i = C dv/dt, all with constant R, L and C, so all three are linear. An ideal diode conducts in one direction only, with i = 0 for v < 0 and v = 0 for i > 0. That relation is not linear: scaling the input by −1 does not scale the output by −1. So the linear elements are R, L and C only. Answer (2).
+
+Q 24 | ee | Electric Circuits
+For the circuit shown, which one of the following options correctly identifies the Thevenin's equivalent parameters between nodes Y and Z?
+! img/gate26-ee-q024.png
+(1) V_TH = 100 V, R_TH = 10 kΩ
+(2) V_TH = 140 V, R_TH = 0 Ω
+(3) V_TH = 100 V, R_TH = 0 Ω
+(4) V_TH = 140 V, R_TH = 10 kΩ
+= 2
+~ Between Y and Z there is a path made only of ideal voltage sources: Y to X through the 20 V source, X to W through the 100 V source, and W to Z through the other 20 V source. So V_YZ is fixed by these sources alone, whatever is connected across Y-Z. Adding the three source voltages with the polarities shown gives V_YZ = 20 + 100 + 20 = 140 V. To find R_TH, kill the sources (short them). Y, X, W and Z are then all joined by short circuits, so R_TH = 0 Ω and the resistors play no part. Answer (2).
+
+Q 25 | ee | Electric Circuits
+Refer to the four circuits shown.
+! img/gate26-ee-q025.png
+Which one of the following options for k1, k2, k3, and k4 makes all of them realizable?
+(1) k1 = 1, k4 = –1/3, for all values of k2 and k3
+(2) k2 = –2, k3 = +1/3, for all values of k1 and k4
+(3) k1 = 2, k2 = 0.5, k3 = –2/3, k4 = –3
+(4) k1 = 2, k2 = –0.5, k3 = –2/3, k4 = +3
+= 1
+~ Circuit 1: two voltage sources in parallel, with the same polarity, must be equal: k1V_D = V_D, so k1 = 1. Circuit 2: a current source across a voltage source is always allowed, so any k2 works. Circuit 3: a voltage source in series with a current source is always allowed, so any k3 works. Circuit 4: two current sources in a single loop must carry the same loop current. Both arrows point up, so going round the loop they oppose each other, and KCL at the top node gives I_D + 3k4I_D = 0, so k4 = −1/3. Answer (1).
+
+Q 26 | ee | Electric Circuits
+A single-phase voltage source vs = 325 sin(2π50t) V delivers a current, i = 12 sin(2π50t) + 9 sin(2π150t) A to a load.
+The load power factor, correct up to two decimal places, is:
+(1) 1.00
+(2) 0.80
+(3) 0.65
+(4) 0.57
+= 2
+~ Real power comes only from the 50 Hz current, which is in phase with v: P = (325/√2)(12/√2). The current's rms value includes the harmonic: I_rms = √(12² + 9²)/√2 = 15/√2. PF = P/(V_rms·I_rms) = 12/15 = 0.80. This is a distortion factor with the displacement factor equal to 1. Answer (2).
+
+Q 27 | ee | Power Electronics
+The figure shows a straight-line approximation for the forward characteristics of a power diode. A continuous on-state current of 15 A is flowing through the diode.
+! img/gate26-ee-q027.png
+What is the power loss in the diode?
+(1) 32.8 W
+(2) 21.2 W
+(3) 18.6 W
+(4) 23.1 W
+= 3
+~ From the graph the line starts at the threshold V₀ = 1.0 V and reaches 50 A at 1.8 V. Slope resistance r = (1.8 − 1.0)/50 = 0.016 Ω. At 15 A, V_F = 1.0 + 15 × 0.016 = 1.24 V. Power loss P = V_F·I = 1.24 × 15 = 18.6 W (equivalently V₀I + I²r = 15 + 3.6). Answer (3).
+
+Q 28 | ee | Power Electronics
+Consider the circuit shown in Figure (a). A gate pulse v_g is applied between time instants t₀ and t₁. After t₁, during the MOSFET turn OFF process, it experiences a voltage overshoot.
+! img/gate26-ee-q028.png
+Based on the v_ds waveforms shown in Figure (b), which one of the following options is correct?
+(1) R₁ > R₂ > R₃
+(2) R₁ > R₃ > R₂
+(3) R₃ > R₂ > R₁
+(4) R₂ > R₃ > R₁
+= 2
+~ At turn-off the inductor current I_L is diverted into the freewheeling path made of R_f and D. That raises v_ds to about V_DC + I_L·R_f, which then decays as the current dies with time constant L/R_f. So a larger R_f gives a higher overshoot and a faster decay. In Figure (b) the highest peak belongs to R_f = R₁, the next to R₃ and the lowest to R₂. So R₁ > R₃ > R₂. Answer (2).
+
+Q 29 | ee | Control Systems
+The asymptotic Bode magnitude plot of a system is shown.
+! img/gate26-ee-q029.png
+Which one of the following options best represents the transfer function of the system?
+(1) G(s) = (1 + s/ω₀)/(s/ω₀)
+(2) G(s) = (s/ω₀)/(1 + s/ω₀)
+(3) G(s) = (1 + s/ω₀)/(1 − s/ω₀)
+(4) G(s) = (1 − s/ω₀)/(1 + s/ω₀)
+= 1
+~ The plot falls at −20 dB/decade at low frequency, which means a pole at the origin (1/s). It turns flat at 0 dB beyond ω₀, which means a zero at ω₀ cancelling the slope. For (1 + s/ω₀)/(s/ω₀) = 1 + ω₀/s, the low-frequency asymptote is ω₀/ω, crossing 0 dB exactly at ω₀, and the high-frequency asymptote is 1 (0 dB). Options (3) and (4) have flat magnitude everywhere, and (2) rises then flattens. Answer (1).
+
+Q 30 | em | Linear Algebra
+(One or more options correct) Two n × n matrices A and B have a common eigenvalue 2, and the same corresponding nonzero eigenvector.
+Which of the following options is/are correct?
+(Note: I is the n × n identity matrix.)
+(1) Determinant ( A − 2I ) = 0
+(2) Determinant ( B − 2I ) = 0
+(3) Determinant ( A + B − 2I ) = 0
+(4) Determinant ( A + B − 4I ) = 0
+= 1,2,4
+~ Let v ≠ 0 with Av = 2v and Bv = 2v. Then (A − 2I)v = 0 and (B − 2I)v = 0, so both matrices are singular: (1) and (2) hold. (A + B)v = 4v, so 4 is an eigenvalue of A + B, giving (A + B − 4I)v = 0 and det = 0: (4) holds. Nothing forces 2 to be an eigenvalue of A + B (e.g. A = B = 2I gives A + B − 2I = 2I, det ≠ 0), so (3) fails. Answer 1, 2, 4.
+
+Q 31 | ee | Electrical Machines
+(One or more options correct) A 220V/12V single-phase transformer is designed for use in India and rated 100 VA at 50 Hz. Later, this unit is shipped to the USA where it is used as a 110V/6V transformer at 60 Hz.
+Which of the following statements is/are correct?
+(1) No-load current drawn would be smaller for operation in the USA compared to that in India
+(2) For the same load current, the losses would be higher in the USA compared to that in India
+(3) The peak magnetic flux density in the core would be higher while operating in the USA compared to that in India
+(4) The eddy current losses in the core would be approximately 44% higher while operating in the USA compared to that in India
+= 1
+~ Peak flux density B_m ∝ V/f. India: 220/50 = 4.4; USA: 110/60 = 1.83, so B_m is lower in the USA and (3) is false. Lower flux needs less magnetizing current, so the no-load current is smaller: (1) true. Eddy loss ∝ B_m²f² ∝ V², which is (110/220)² = 0.25 times India's: lower, not 44% higher, so (4) is false. With the same load current the copper loss is the same and the core losses are lower, so total losses are lower and (2) is false. Answer 1.
+
+Q 32 | em | Calculus
+(Numerical answer) Given that F⃗(x, y, z) = sin(y) x̂ + cos(x) ŷ + 5 ẑ, the integral ∯_S F⃗(x, y, z) · ds⃗ over the unit sphere S centered at the origin evaluates to ________
+(Round off to one decimal place)
+= 0 to 0
+~ Use the divergence theorem: ∯_S F·ds = ∭_V (∇·F) dV. ∇·F = ∂(sin y)/∂x + ∂(cos x)/∂y + ∂(5)/∂z = 0 + 0 + 0 = 0. So the flux through the closed unit sphere is 0.0.
+
+Q 33 | ee | Analog & Digital Electronics
+(Numerical answer) In the linear regulator circuit shown, the base to emitter voltage V_BE of the BJT is 0.6 V. The Zener diode clamps the base voltage to 5.4 V. Ignore the biasing current of the Zener diode and BJT.
+The maximum possible efficiency of the regulator circuit is ___________ %
+(Round off to one decimal place)
+! img/gate26-ee-q033.png
+= 47.5 to 48.0
+~ This is an emitter-follower series regulator. V_out = V_Z − V_BE = 5.4 − 0.6 = 4.8 V, and the load current I_L = 100 mA is also drawn from the 10 V supply through the transistor. Output power = 4.8 × 0.1 = 0.48 W. If the base and Zener currents are ignored, the input power is 10 × 0.1 = 1 W, giving η = 48.0%. Including the 5 kΩ branch current (10 − 5.4)/5 kΩ = 0.92 mA gives η = 0.48/(10 × 0.10092) ≈ 47.6%. Both lie in the accepted range: about 48%.
+
+Q 34 | ee | Power Electronics
+(Numerical answer) Consider the circuit shown. Assume that the diode D is ideal. The supply voltage vs = 325 sin(2π50t) V, L = 500 µH, and R = 10 Ω. The peak diode current (in amperes) is ______________
+(Round off to one decimal place)
+! img/gate26-ee-q034.png
+= 32.3 to 32.5
+~ This is a half-wave rectifier with R-L load. ωL = 2π × 50 × 500 × 10⁻⁶ = 0.157 Ω, so |Z| = √(10² + 0.157²) ≈ 10.001 Ω and φ = tan⁻¹(0.0157) ≈ 0.9°. The current is i = (V_m/|Z|)[sin(ωt − φ) + sin φ·e^(−t/τ)] while the diode conducts. φ is tiny, so the transient term is negligible and the peak is ≈ V_m/|Z| = 325/10.001 ≈ 32.5 A. A numerical solution gives 32.50 A.
+
+Q 35 | em | Linear Algebra
+(Numerical answer) A is an m×m skew-symmetric matrix with real-valued entries, and x is an m-dimensional column vector with real-valued entries such that xᵀx = 1.
+The quantity xᵀAx evaluates to _________
+(Answer in integer)
+= 0 to 0
+~ xᵀAx is a 1×1 number, so it equals its own transpose: xᵀAx = (xᵀAx)ᵀ = xᵀAᵀx. Skew-symmetry gives Aᵀ = −A, so xᵀAx = −xᵀAx. Hence 2xᵀAx = 0 and xᵀAx = 0 for every real x; the condition xᵀx = 1 does not matter. Answer 0.
+
+Q 36 | ee | Signals & Systems
+A time-limited waveform g(x) is specified as follows:
+g(x) = −k for −π < x ≤ 0; +k for 0 < x ≤ π; 0 otherwise
+A new waveform f(x) is constructed from g(x) as follows:
+f(x) = ∑_{m=−∞}^{∞} g(x + 2πm), for all x ∈ R
+The sum of the coefficients of the third harmonics of the sine and cosine terms in the trigonometric Fourier series expansion of f(x) is 2/(3π).
+What is the value of k ?
+(1) 1
+(2) 1/2
+(3) 1/3
+(4) 1/4
+= 2
+~ f is the 2π-periodic repetition of g: an odd square wave of amplitude k. Being odd, it has no cosine terms (a₃ = 0). b_n = (1/π)∫₋π^π f(x) sin(nx) dx = (2k/π)∫₀^π sin(nx) dx = 2k(1 − cos nπ)/(nπ), so b₃ = 4k/(3π). The condition gives a₃ + b₃ = 4k/(3π) = 2/(3π), so k = 1/2. Answer (2).
+
+Q 37 | ee | Analog & Digital Electronics
+In the circuit shown, the open loop gain of the operational amplifier is A₀ = 105.
+! img/gate26-ee-q037.png
+What is the voltage gain of the circuit?
+(Round off to two decimal places)
+(1) –16.67
+(2) –20.00
+(3) –21.00
+(4) –12.67
+= 1
+~ This is an inverting amplifier with R₁ = 5 kΩ, R_f = 100 kΩ and finite gain A₀ = 105 (as printed). The ideal gain is −R_f/R₁ = −20 and the feedback factor gives 1 + R_f/R₁ = 21. Finite-gain formula: A_v = −(R_f/R₁)/[1 + (1 + R_f/R₁)/A₀] = −20/(1 + 21/105) = −20/1.2 = −16.67. (With 100 mV in, V_out = −1.667 V, well within the ±15 V supplies.) Answer (1).
+
+Q 38 | ee | Electrical Machines
+Three single-phase 11kV/3.3kV transformers are connected to form a three-phase transformer bank with connections as shown.
+! img/gate26-ee-q038.png
+Considering ABC phase sequence, the vector group of the transformer is:
+(1) Dd0
+(2) Dd4
+(3) Dd6
+(4) Dd10
+= 4
+~ Trace the windings dot to non-dot. On the HV side the windings are connected A→B, B→C and C→A, so they carry V_AB, V_BC and V_CA. On the LV side the first winding has its dot at a and its other end tied to c, so it carries V_ac, which is in phase with V_AB. Take V_A at 0°: V_AB is at +30°, while for a set aligned with abc V_ac = −V_ca would be at 150° − 180° = −30°. So the LV voltages are advanced by 60° relative to the HV, i.e. the LV lags by 300° = 10 × 30°. The vector group is Dd10. Answer (4).
+
+Q 39 | ee | Power Systems
+In the circuit shown, the phase currents are
+I_A = 572.812 + j50.115 A
+I_B = −254.525 − j459.175 A
+I_C = −207.083 + j444.091 A
+! img/gate26-ee-q039.png
+Given that the CTs are ideal with no saturation, and the turns ratio of the Main CT is 300:5 and that of the Auxiliary Transformer (YnΔ) is 2:1 on every phase, the value of I_AR, rounded off to three decimal places, is:
+(1) 0 A
+(2) 0.653∠17.556° A
+(3) 537.240∠4.105° A
+(4) 8.954∠4.105° A
+= 4
+~ The grounded-star/delta auxiliary transformer is connected across the CT secondary leads as a zero-sequence trap. It gives a low-impedance path only to zero-sequence current, which circulates in its delta, so the relays carry the CT current minus its zero-sequence part. I₀ = (I_A + I_B + I_C)/3 = (111.204 + j35.031)/3 = 37.068 + j11.677 A. I_A − I₀ = 535.744 + j38.438 ≈ 537.1∠4.10° A (primary amperes). Dividing by the CT ratio 300/5 = 60 gives I_AR ≈ 8.95∠4.10° A. Answer (4).
+
+Q 40 | ee | Power Systems
+The operating characteristic of a reactance relay is given by X ≤ 1 Ω, where X is the reactance calculated by the relay. Its operating characteristic in the admittance plane (G-B plane, where G and B denote conductance and susceptance, respectively, expressed in ℧) is given by:
+(1) G² + (B + 0.5)² ≥ 1/4
+(2) B ≥ 1
+(3) (G − 1)² + B² ≤ 1/2
+(4) G² + (B − 1)² ≥ 1/2
+= 1
+~ With Z = R + jX and Y = 1/Z = G + jB, the reactance is X = −B/(G² + B²). The condition X ≤ 1 becomes −B ≤ G² + B², i.e. G² + B² + B ≥ 0. Completing the square: G² + (B + 0.5)² ≥ 1/4. So the straight-line reactance characteristic maps to the outside of a circle of radius 0.5 centred at (0, −0.5) that passes through the origin. Answer (1).
+
+Q 41 | ee | Power Systems
+A three-phase two-winding transformer has a voltage transformation ratio V_P/V_S = 0.866 + j0.5, where V_P is the primary side voltage in p.u., and V_S is the secondary side voltage in p.u. I_P and I_S represent the currents injected into the primary and secondary sides of the transformer, respectively. The admittance corresponding to the leakage impedance of the transformer referred to the secondary is y_t p.u. Neglect the magnetizing branch.
+! img/gate26-ee-q041.png
+The Y bus representation of this transformer is:
+(1) [I_P; I_S] = [[y_t/(0.866 + j0.5), −y_t/(0.866 + j0.5)], [−y_t/(0.866 + j0.5), y_t/(0.866 + j0.5)]] [V_P; V_S]
+(2) [I_P; I_S] = [[y_t, −y_t], [−y_t, y_t]] [V_P; V_S]
+(3) [I_P; I_S] = [[y_t, −y_t/(0.866 + j0.5)], [−y_t/(0.866 + j0.5), y_t]] [V_P; V_S]
+(4) [I_P; I_S] = [[y_t, −y_t/(0.866 − j0.5)], [−y_t/(0.866 + j0.5), y_t]] [V_P; V_S]
+= 4
+~ Model the transformer as an ideal phase-shifting transformer with a = 0.866 + j0.5 = 1∠30° (|a| = 1), followed by y_t on the secondary side. The ideal part gives V' = V_P/a and conserves complex power, so I_P = −I_S/a*. Secondary: I_S = y_t(V_S − V_P/a) = −(y_t/a)V_P + y_tV_S. Then I_P = −I_S/a* = (y_t/|a|²)V_P − (y_t/a*)V_S = y_tV_P − [y_t/(0.866 − j0.5)]V_S. Y_PS ≠ Y_SP (the matrix is not symmetric for a phase shifter), which matches (4). Answer (4).
+
+Q 42 | ee | Electric Circuits
+An electrical component has voltage drop v = V_m sin(ωt), when the current through it is i = I_m sin(ωt − θ).
+What is the average power dissipated over a half cycle corresponding to ω?
+(1) 0
+(2) V_mI_m cos θ
+(3) (V_mI_m/2) cos θ
+(4) (V_mI_m/4) cos θ
+= 3
+~ p = vi = V_mI_m sin(ωt) sin(ωt − θ) = (V_mI_m/2)[cos θ − cos(2ωt − θ)]. A half cycle of ω (duration π/ω) is a full period of the 2ω term, so that term averages to zero. Average p = (V_mI_m/2) cos θ, the same as over a full cycle. Answer (3).
+
+Q 43 | ee | Electric Circuits
+The electrical network shown has an independent voltage source (10 V) and a current source (1 u(t) mA).
+! img/gate26-ee-q043.png
+The voltage across the capacitor at time instants (in seconds) t = 0⁺, t = 0.50, and t = ∞, respectively, is:
+(1) 8.00 V, 28.00 V, 26.36 V
+(2) 8.00 V, 26.36 V, 28.00 V
+(3) 10.00 V, 26.36 V, 28.00 V
+(4) 10.00 V, 28.00 V, 26.36 V
+= 2
+~ For t < 0 the current source is zero, so the capacitor charges to the divider voltage 10 × 100/(25 + 100) = 8 V, and v_C(0⁺) = 8 V. For t > 0, the Norton equivalent seen by C is 10/25k + 1 mA = 1.4 mA into 25k ∥ 100k = 20 kΩ, so v_C(∞) = 1.4 mA × 20 kΩ = 28 V. τ = 20 kΩ × 10 µF = 0.2 s. v_C(0.5) = 28 − (28 − 8)e^(−2.5) = 28 − 1.64 = 26.36 V. Answer (2).
+
+Q 44 | ee | Electric Circuits
+The terminal voltage and current of a linear electrical network shown in Figure (a) are given in the table.
+Terminal voltage (v_t): 18 V, 30 V, 36 V
+Terminal current (i_t): – 0.5 A, 0.5 A, 1.0 A
+! img/gate26-ee-q044.png
+The correct choice for the parameters (I_N, R_N) of the Norton equivalent circuit shown in Figure (b) is:
+(1) I_N = 3.0 A, R_N = 24.0 Ω
+(2) I_N = 12.0 A, R_N = 2.0 Ω
+(3) I_N = 2.0 A, R_N = 12.0 Ω
+(4) I_N = 2.0 A, R_N = 24.0 Ω
+= 3
+~ The data are linear: from (−0.5, 18) to (0.5, 30) the slope is 12 V/A, and 30 + 0.5 × 12 = 36 checks the third point. So v_t = 24 + 12i_t, with i_t entering terminal X. For the Norton circuit, the current through R_N is I_N + i_t, so v_t = R_N(I_N + i_t) = R_NI_N + R_Ni_t. Matching gives R_N = 12 Ω and R_NI_N = 24 V, so I_N = 2 A. Answer (3).
+
+Q 45 | ee | Analog & Digital Electronics
+The digital circuit shown has 3 inputs (x, y, and z).
+! img/gate26-ee-q045.png
+The simplified logical expression for the output (OUT) is:
+(1) x̄ (yz)′
+(2) 0
+(3) x̄(y + z)
+(4) 1
+= 2
+~ The NOR gate gives N = (x + y + z)′ = x̄ȳz̄. The NOT gate gives x̄, which feeds both AND gates: one ANDs it with y, the other with z. The OR output is x̄y + x̄z = x̄(y + z). OUT = N · x̄(y + z) = x̄ȳz̄ · x̄(y + z) = x̄ȳz̄y + x̄ȳz̄z = 0, since each term contains a variable and its complement. The output is always 0. Answer (2).
+
+Q 46 | ee | Analog & Digital Electronics
+The MOSFET switches shown in the circuit are ideal.
+! img/gate26-ee-q046.png
+Which of the following is the correct option for Boolean logical expression of the output (OUT), and the maximum possible power (P) consumed by the circuit?
+(1) OUT = (AB + C̄)′, P = 5 mW
+(2) OUT = ((A + B)C̄)′, P = 5 mW
+(3) OUT = (ABC̄)′ + C̄, P = 7.5 mW
+(4) OUT = (AB)′C, P = 7.5 mW
+= 4
+~ Right branch: the C switch with the 10 kΩ pull-up is an inverter, so its node is C̄. That node drives the middle switch, which pulls OUT low when C̄ = 1. The series A-B switches also pull OUT low when AB = 1. So OUT = (AB + C̄)′ = (AB)′C. Maximum power is drawn when both pull-ups conduct at once, i.e. C = 1 (10 kΩ branch: 5²/10k = 2.5 mW) and A = B = 1 (OUT grounded through 5 kΩ: 5²/5k = 5 mW). Total P = 7.5 mW. Answer (4).
+
+Q 47 | ee | Power Electronics
+Consider the single-phase voltage source inverter circuit feeding an inductive load (L). Assume that the power MOSFET switches are ideal. S1 and S2 are switched on during the first 10 µs, and S3 and S4 are switched on during the next 10 µs in a switching cycle. The switches in the same leg are thus switched in a complementary fashion. Neglect the dead time. The waveform of the inductor current (iL) in the steady state is triangular with a peak value of 5 A as shown.
+! img/gate26-ee-q047.png
+The rms value of the current through the switch S1 is:
+(1) 2.88 A
+(2) 2.04 A
+(3) 3.54 A
+(4) 2.50 A
+= 2
+~ S1 carries i_L only during its 10 µs on-interval of each 20 µs period. In that interval the current ramps linearly from −5 A to +5 A (the negative part flows through the switch or its diode). The mean square of a linear ramp from −I_p to +I_p is I_p²/3 = 25/3, applied for half the period. I²_rms = (1/2)(25/3) = 25/6, so I_rms = 5/√6 ≈ 2.04 A. Answer (2).
+
+Q 48 | ee | Power Electronics
+Consider the boost converter circuit shown. Assume that the semiconductor devices are ideal. In steady state, the inductor current rises linearly from 0 A to 6 A in the first 10 µs and then falls linearly from 6 A to 0 A in the next 10 µs of every switching cycle as shown. The load resistance R is 10 Ω and the capacitance C is 500 µF.
+! img/gate26-ee-q048.png
+Neglect the ripple in the output voltage. What is the input voltage Vdc?
+(1) 10.0 V
+(2) 15.0 V
+(3) 7.5 V
+(4) 12.5 V
+= 3
+~ The converter is at the boundary of continuous conduction with D = 0.5 (switch on 10 µs, diode on 10 µs). Volt-second balance: V_dc × 10 = (V_o − V_dc) × 10, so V_o = 2V_dc. The diode carries the falling triangle, whose average over the 20 µs period is (½ × 6 × 10)/20 = 1.5 A, and this equals the load current V_o/R. So V_o = 1.5 × 10 = 15 V and V_dc = 7.5 V. Answer (3).
+
+Q 49 | em | Linear Algebra
+Which one of the following statements is ALWAYS correct about a collection of p column vectors, each having n real-valued entries?
+(1) If p > n, then the column vectors must be linearly dependent
+(2) If p > n, then the column vectors must be linearly independent
+(3) If p = n, then the column vectors must be orthogonal
+(4) If p < n, then the column vectors must be linearly independent
+= 1
+~ ℝⁿ has dimension n, so at most n vectors can be linearly independent, and any p > n vectors are dependent: (1) is always true and (2) is false. p = n vectors need not be orthogonal: (1, 0) and (1, 1) are independent but not orthogonal, so (3) is false. p < n vectors can still be dependent, e.g. two equal vectors in ℝ³, so (4) is false. Answer (1).
+
+Q 50 | em | Differential Equations
+Consider the second-order differential equation
+d²y/dx² + dy/dx + y = 0
+with initial conditions y(0) = 1, dy/dx|ₓ₌₀ = 1
+The solution is given by
+(1) y(x) = exp(−x/2)(cos(√3x/2) + √3 sin(√3x/2))
+(2) y(x) = exp(−x/2)(cos(√3x/2) + (1/√3) sin(√3x/2))
+(3) y(x) = exp(−x/2)(cos(√3x/2) − (1/√3) sin(√3x/2))
+(4) y(x) = exp(−x/2)(cos(√3x/2) − √3 sin(√3x/2))
+= 1
+~ The auxiliary equation m² + m + 1 = 0 gives m = −1/2 ± j√3/2. So y = e^(−x/2)[c₁cos(√3x/2) + c₂sin(√3x/2)]. y(0) = 1 gives c₁ = 1. y′(0) = −c₁/2 + (√3/2)c₂ = 1 gives (√3/2)c₂ = 3/2, so c₂ = √3. Hence y = e^(−x/2)[cos(√3x/2) + √3 sin(√3x/2)]. Answer (1).
+
+Q 51 | ee | Electromagnetic Fields
+The figure shows an arbitrarily shaped planar conducting loop A in the XY plane. Two nonintersecting regions with areas a₁ and a₂ within the loop are subjected to magnetic fields B⃗₁ = (m/√2) sin(ωt) (1 x̂ + 0 ŷ + 1 ẑ), and B⃗₂ = −(n/√2) cos(2ωt + π/4) (0 x̂ + 1 ŷ + 1 ẑ), respectively.
+! img/gate26-ee-q051.png
+What is the expression for the induced rms voltage in loop A?
+(1) √((a₁²ω²m² + 4a₂²ω²n²)/4)
+(2) √((a₁²ω²m² + 4a₂²ω²n²)/2)
+(3) √((a₁²ω²m² − 2a₂²ω²n²)/2)
+(4) √(a₁²ω²m² + 2a₂²ω²n²)
+= 1
+~ The loop lies in the XY plane, so only the z-components link it: φ = a₁(m/√2) sin ωt − a₂(n/√2) cos(2ωt + π/4). The emf is e = −dφ/dt = −(a₁mω/√2) cos ωt − (2a₂nω/√2) sin(2ωt + π/4). The amplitudes are a₁mω/√2 at ω and 2a₂nω/√2 at 2ω. Different frequencies are orthogonal, so E²_rms = (a₁mω/√2)²/2 + (2a₂nω/√2)²/2 = (a₁²ω²m² + 4a₂²ω²n²)/4. Answer (1).
+
+Q 52 | ee | Control Systems
+A system is characterized by the following state equation and output equation (u : input, x: state vector, y: output)
+ẋ = [[a, b], [−a, 0]]x + [[1], [0]]u
+y = [1 2] x
+What are the values of a and b for which the poles of the transfer function are at –2 + j3 and –2 – j3 ?
+(1) a = 4, b = 3.25
+(2) a = – 4, b = 3.25
+(3) a = 4, b = – 3.25
+(4) a = – 4, b = – 3.25
+= 4
+~ The poles are the roots of det(sI − A) = (s − a)s + ab = s² − as + ab. The desired polynomial is (s + 2)² + 9 = s² + 4s + 13. Matching: −a = 4 gives a = −4, and ab = 13 gives b = 13/(−4) = −3.25. Answer (4).
+
+Q 53 | ee | Control Systems
+A system is represented in state-space form as follows: (u: input, x: state vector, y: output)
+ẋ = [[1, 2], [−3, 0]]x + [[1], [2]]u
+y = [1 2] x
+Consider the new state vector z = [[2, 1], [−1, 0]]x
+What is the state-space representation of the system in terms of the new state vector z ?
+(1) ż = [[−1, 4], [−1, −2]]z + [[4], [−1]]u ; y = [2 3] z
+(2) ż = [[2, 3], [0, 3]]z + [[3], [5]]u ; y = [2 3] z
+(3) ż = [[4, 9], [−2, −3]]z + [[4], [−1]]u ; y = [2 3] z
+(4) ż = [[2, 1], [−4, 1]]z + [[4], [−1]]u ; y = [4 −1] z
+= 3
+~ With z = Tx and T = [[2, 1], [−1, 0]] (det T = 1), T⁻¹ = [[0, −1], [1, 2]]. The new matrices are A_z = TAT⁻¹, B_z = TB and C_z = CT⁻¹. TA = [[−1, 4], [−1, −2]], and TAT⁻¹ = [[4, 9], [−2, −3]]. TB = [2·1 + 1·2, −1] = [4, −1]. CT⁻¹ = [1, 2][[0, −1], [1, 2]] = [2, 3]. Check: trace 1 and determinant 6 are the same as for A. Answer (3).
+
+Q 54 | ee | Power Systems
+(One or more options correct) For the balanced 3-phase transmission line shown, consider the following cases:
+Case-1: |V₁| = 1.1 p.u., |V₂| = 0.9 p.u., Z = 0.75∠0° p.u. and θ₁₂ = θ₁ − θ₂ = 0°
+Case-2: |V₁| = 1.1 p.u., |V₂| = 0.9 p.u., Z = 0.75∠90° p.u. and θ₁₂ = θ₁ − θ₂ = 90°
+! img/gate26-ee-q054.png
+Which of the following statements is/are correct about real power loss and reactive power loss in the line?
+(1) Real power loss in Case-1 is more than that in Case-2
+(2) Real power loss in Case-2 is more than that in Case-1
+(3) Reactive power loss in Case-1 is more than that in Case-2
+(4) Reactive power loss in Case-2 is more than that in Case-1
+= 1,4
+~ Line current |I| = |V₁ − V₂|/|Z|. Case-1: V₁ and V₂ are in phase, so |I| = 0.2/0.75 = 0.267 p.u. The line is purely resistive: P_loss = I²R = 0.0533 p.u. and Q_loss = 0. Case-2: the voltages are 90° apart, so |V₁ − V₂| = √(1.21 + 0.81) = 1.421 and |I| = 1.895 p.u. The line is purely reactive: P_loss = 0 and Q_loss = I²X = 2.69 p.u. So real loss is larger in Case-1 and reactive loss is larger in Case-2. Answer 1, 4.
+
+Q 55 | em | Linear Algebra
+(One or more options correct) Consider an n × n orthogonal matrix A with real entries and each column having unit Euclidean norm.
+Which of the following statements is/are correct?
+(1) The value of the determinant of A is either +1 or –1
+(2) The eigenvalues of A have modulus 1
+(3) ∥Ax∥ = ∥x∥, for all x ∈ ℝⁿ, where ∥x∥ denotes the Euclidean norm of x, and (Ax)ᵀ(Ay) ≠ xᵀy, for all distinct x, y ∈ ℝⁿ
+(4) ∥Ax∥ = ∥x∥, for all x ∈ ℝⁿ, where ∥x∥ denotes the Euclidean norm of x, and (Ax)ᵀ(Ay) = xᵀy, for all x, y ∈ ℝⁿ
+= 1,2,4
+~ AᵀA = I. Then det(A)² = det(AᵀA) = 1, so det A = ±1: (1) holds. For any vectors, (Ax)ᵀ(Ay) = xᵀAᵀAy = xᵀy, so inner products and hence norms are preserved: (4) holds and (3) is false. If Av = λv with v ≠ 0 (complex allowed), then ∥Av∥ = ∥v∥ gives |λ| = 1: (2) holds. Answer 1, 2, 4.
+
+Q 56 | em | Linear Algebra
+(One or more options correct) Consider the system of linear equations: Ax = b, where A is an n × n matrix, and x and b are n-dimensional column vectors.
+Suppose this system of equations has a unique solution. Which of the following statements is/are correct?
+(1) A⁻¹ exists
+(2) The system of equations Aᵐx = b also has a unique solution for m = 1, 2, 3,…
+(3) rank(A) = rank(Aᵐ), for m = 1, 2, 3,…
+(4) rank(A) < rank([A | b]), where [A | b] denotes the augmented matrix.
+= 1,2,3
+~ For a square system a unique solution means rank A = n, so A is nonsingular and A⁻¹ exists: (1). Then det(Aᵐ) = (det A)ᵐ ≠ 0, so Aᵐ is invertible and Aᵐx = b has the unique solution x = A⁻ᵐb: (2). Aᵐ is invertible, so rank Aᵐ = n = rank A: (3). A consistent system needs rank A = rank [A | b]; a strict inequality would mean no solution, so (4) is false. Answer 1, 2, 3.
+
+Q 57 | ee | Electrical & Electronic Measurements
+(Numerical answer) The resistance values of the Wheatstone bridge shown are: P = 2000 Ω, Q = 500 Ω, R = 3000 Ω. The battery voltage E = 50 V. The battery has an internal resistance of 1 Ω and the Galvanometer (G) has a resistance of 50 Ω.
+! img/gate26-ee-q057.png
+The value of the resistance S for balanced condition is _____________ Ω
+(Answer in integer)
+= 750 to 750
+~ At balance no current flows through G, so the galvanometer and battery resistances do not affect the balance condition. P and Q form the upper arms and R and S the lower arms, and the balance condition is P/Q = R/S. So S = QR/P = 500 × 3000/2000 = 750 Ω.
+
+Q 59 | ee | Electrical Machines
+(Numerical answer) A balanced three-phase supply is given to a 30 kW, 4-pole, 400 V, 50 Hz, wound rotor induction motor with Y-connected stator and rotor windings. The motor is driving a constant torque load. With shorted sliprings, the machine runs at 1476 rpm.
+When an external non-inductive resistance of 0.27 Ω per phase is connected in series in the rotor circuit, the steady-state speed drops to 1404 rpm.
+Neglecting rotational losses, the actual per phase rotor winding resistance is ____ Ω
+(Round off to two decimal places)
+= 0.09 to 0.09
+~ The synchronous speed is N_s = 120 × 50/4 = 1500 rpm, so s₁ = 24/1500 = 0.016 and s₂ = 96/1500 = 0.064. For the same torque in the low-slip region, the rotor current and torque depend on R₂/s, so R₂/s must stay constant. R₂/0.016 = (R₂ + 0.27)/0.064 gives 4R₂ = R₂ + 0.27, so R₂ = 0.09 Ω.
+
+Q 60 | ee | Electric Circuits
+(Numerical answer) Consider the two-port network shown. For maximum power transfer to the resistive load (RL), the value of RL should be__________ Ω
+(Round off to two decimal places)
+! img/gate26-ee-q060.png
+= 2.81 to 2.91
+~ R_L must equal the Thevenin resistance seen at port 2. Kill the 10 V source (short it). The 5 Ω across port 1 is then shorted out, and the 10 Ω connects port 2 to ground in parallel with the 4 Ω. R_Th = 10 ∥ 4 = 40/14 = 2.857 ≈ 2.86 Ω, so R_L ≈ 2.86 Ω.
+
+Q 61 | ee | Power Electronics
+(Numerical answer) Consider the circuit shown. Assume that the diode (D) is ideal.
+! img/gate26-ee-q061.png
+Given vs = 100 sin(2π50t) V, Vdc = 50 V, and R = 10 Ω, the average value of the current through the diode is ___________ A
+(Round off to two decimal places)
+= 1.04 to 1.14
+~ This is a battery-charging circuit. The diode conducts only while 100 sin θ > 50, i.e. from θ₁ = 30° to 150°, with i = (100 sin θ − 50)/10. I_avg = (1/2π)∫ from π/6 to 5π/6 of (10 sin θ − 5) dθ = (1/2π)[10(cos 30° − cos 150°) − 5(2π/3)] = (1/2π)[17.32 − 10.47] = 6.848/6.283 ≈ 1.09 A.
+
+Q 62 | em | Complex Variables
+(Numerical answer) The magnitude of the contour integral
+∮_C ((z+1)²/((z−i)(z−2))) dz
+over the contour C: |z − 2 − i| = 3/2 is ______
+(Round off to two decimal places)
+Note: z is a complex variable and i = √−1
+= 25.00 to 25.60
+~ The contour is a circle of radius 1.5 centred at 2 + i. The pole z = i is at distance |i − 2 − i| = 2 > 1.5, so it lies outside. The pole z = 2 is at distance |−i| = 1 < 1.5, so it lies inside. Residue at z = 2: (2 + 1)²/(2 − i) = 9/(2 − i). The integral is 2πi × 9/(2 − i), with magnitude 18π/√5 = 56.55/2.236 ≈ 25.29.
+
+Q 63 | ee | Electromagnetic Fields
+(Numerical answer) A uniform spherical volume charge distribution of radius 2 m, centered at the origin, has a strength of (3/π) × 10⁻⁶ C/m³. A point charge of strength π × 8.854 × 10⁻¹² C is moved from (– 3, 0, – 4) to (0, 0, 4) in Cartesian coordinate system. The relative permittivity of the medium is 1 and the coordinate values are in meters.
+The work done during the process is ______ µJ
+(Round off to two decimal places)
+= 0.38 to 0.42
+~ The total charge is Q = ρ × (4/3)π(2)³ = (3/π × 10⁻⁶)(32π/3) = 32 × 10⁻⁶ C. Outside the sphere it acts as a point charge at the origin, with V(r) = Q/(4πε₀r). The start point has r = √(9 + 16) = 5 m and the end point r = 4 m. Work = q[V(4) − V(5)] = (π ε₀)(32 × 10⁻⁶)/(4π ε₀) × (1/4 − 1/5) = 8 × 10⁻⁶ × 0.05 = 0.40 × 10⁻⁶ J, i.e. 0.40 µJ.
+
+Q 64 | em | Probability & Statistics
+(Numerical answer) Let X and Y be two real-valued random variables with E(X) = 1, E(Y) = 2, E(X²) = 4, E(Y²) = 9, and E(XY) = 0.9, where E denotes the expectation operator.
+The value of α that minimizes E((X−αY)²) is __________
+(Round off to one decimal place)
+= 0.1 to 0.1
+~ Expand: E((X − αY)²) = E(X²) − 2αE(XY) + α²E(Y²) = 4 − 1.8α + 9α². Set the derivative to zero: −1.8 + 18α = 0, so α = E(XY)/E(Y²) = 0.9/9 = 0.1. The second derivative 18 > 0 confirms a minimum. The means E(X) and E(Y) are not needed. α = 0.1.
+
+Q 65 | em | Calculus
+(Numerical answer) The integral
+(1/π) ∫₀^∞ x²⁰²⁶/((1 + x²⁰²⁶)(1 + x²)) dx
+evaluates to _________
+(Round off to two decimal places)
+= 0.25 to 0.25
+~ Let I = ∫₀^∞ xⁿ/((1 + xⁿ)(1 + x²)) dx with n = 2026. Substitute x = 1/t, so dx = −dt/t² and 1 + x² = (1 + t²)/t². This gives I = ∫₀^∞ 1/((1 + tⁿ)(1 + t²)) dt. Adding the two forms: 2I = ∫₀^∞ dx/(1 + x²) = π/2, so I = π/4. The required value is I/π = 1/4 = 0.25.

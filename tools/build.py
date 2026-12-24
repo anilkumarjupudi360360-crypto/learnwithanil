@@ -2931,6 +2931,10 @@ GATE_PAPERS = [
   _gate('gt26c', 'da', 'Data Science & AI (DA)', '15 February 2026 (afternoon)', []),
   _gate('gt26g', 'ce-1', 'Civil Engineering (CE-1)', '14 February 2026 (forenoon)', ['19']),
   _gate('gt26h', 'ce-2', 'Civil Engineering (CE-2)', '14 February 2026 (afternoon)', []),
+  _gate('gt26b', 'cs-2', 'Computer Science & IT (CS-2)', '8 February 2026 (afternoon)', []),
+  _gate('gt26d', 'me', 'Mechanical Engineering (ME)', '14 February 2026 (afternoon)', []),
+  _gate('gt26e', 'ee', 'Electrical Engineering (EE)', '14 February 2026 (forenoon)', ['58']),
+  _gate('gt26f', 'ec', 'Electronics & Communication (EC)', '15 February 2026 (forenoon)', []),
 ]
 
 
@@ -7504,14 +7508,14 @@ def exam_confs():
            slugp='gate', papers=GATE_PAPERS, subjects=GATE_SUBJECTS, faq=FAQ_GATE, board='IIT Guwahati', l2=L2_HI, pb='/gate/',
            keyname="IIT Guwahati's official answer key", keyshort="IIT Guwahati's key",
            hi_name='गेट (GATE)', hi_paper='प्रश्न पत्र', subj_te=GATE_SUBJ_HI,
-           title='GATE 2026 Question Papers with Answers & Solutions – CS, DA and Civil (Official Key) | Learn with Anil',
+           title='GATE 2026 Question Papers with Answers & Solutions – CS, DA, ME, EE, EC & Civil (Official Key) | Learn with Anil',
            h1='GATE previous year question papers <em>with answers and solutions.</em>',
            aka=('Graduate Aptitude Test in Engineering (GATE), the national test for M.Tech/PhD admission and PSU recruitment; GATE 2026 was organised '
                 'by IIT Guwahati.'),
            aka_short='GATE (Graduate Aptitude Test in Engineering)',
            l2line='गेट 2026 के प्रश्न पत्र, आईआईटी गुवाहाटी की आधिकारिक उत्तर कुंजी और हल के साथ (अंग्रेज़ी में)।',
            desc=lambda t: (f"GATE 2026 question papers with answers and solutions from IIT Guwahati's official papers and keys: {t:,} questions "
-                           f"in Computer Science, Data Science & AI and Civil Engineering, with a worked solution for each; practice and timed tests."),
+                           f"in CS, DA, ME, EE, EC and Civil Engineering, with a worked solution for each; practice and timed tests."),
            eyebrow='IIT Guwahati · GATE · 2026',
            papers_note=("Each paper is IIT Guwahati's official GATE 2026 question paper, with every answer from IIT Guwahati's official answer key. "
                         "Questions given marks to all are left out. Questions are in English, as printed.")),

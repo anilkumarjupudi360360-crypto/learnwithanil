@@ -1,0 +1,571 @@
+# GATE 2026 Electronics & Communication (EC), held 15 February 2026 (forenoon): IIT Guwahati's official question paper with IIT Guwahati's official answer key (gate2026.iitg.ac.in/QPs-answer-keys.html). 65 questions, 100 marks, 3 hours; General Aptitude Q1–10. Marks-to-all questions left out: none.
+
+Q 1 | ga | Verbal Aptitude
+Among the following options, the antonym of the word 'nocturnal' is _________.
+(1) normal
+(2) diurnal
+(3) abnormal
+(4) exceptional
+= 2
+~ Nocturnal describes something active or happening at night. Its opposite is something active during the daytime, which is diurnal. Normal, abnormal and exceptional describe how usual something is and have nothing to do with night or day. Answer (2) diurnal.
+
+Q 2 | ga | Analytical Aptitude
+The statements (S1), (S2), and (S3) pertain to the scores obtained by students in an exam. The maximum possible marks in the exam is 150.
+(S1) The highest score is 100.
+(S2) The fourth highest score is 76.
+(S3) There are at least four students whose scores are within 25 of each other.
+Which one of the following options is necessarily correct?
+(1) (S1) and (S2) together imply (S3)
+(2) (S1) and (S3) together imply (S2)
+(3) (S2) and (S3) together imply (S1)
+(4) (S1) implies (S3)
+= 1
+~ With (S1) and (S2), the top four scores all lie between 76 and 100, so any two of them differ by at most 100 − 76 = 24 < 25: (S3) follows. (S1) and (S3) do not fix the fourth highest score (it could be 80 or 90), so (2) fails. (S2) and (S3) allow a highest score other than 100 (say 95), so (3) fails. (S1) alone says nothing about the other scores, so (4) fails. Answer (1).
+
+Q 3 | ga | Spatial Aptitude
+The figure below has exactly three intersecting line segments with a rectangular portion WXYZ missing. Which one of the following options P, Q, R, and S is the missing portion WXYZ?
+! img/gate26-ec-q003.png
+(1) P
+(2) Q
+(3) R
+(4) S
+= 4
+~ Extend the stubs outside the box. One segment enters the top edge from the upper left and leaves near corner Y going down-right; another enters the top from the upper right and leaves near corner Z going down-left, so these two diagonals must cross inside the box near the top middle. The third segment is nearly horizontal, entering the left side and leaving the right side slightly higher. P and Q do not have two diagonals ending near Z and Y; in R both diagonals reach the bottom on the right half and cross low on the right. Only S shows the two diagonals crossing near the top and ending near Z and Y with the gently rising horizontal line. Answer (4) S.
+
+Q 4 | ga | Quantitative Aptitude
+Real numbers y, p, and n (all greater than 1) satisfy (log_{p^(1/n)} y)(log_{y^(1/n)} p) = 16, where the logarithms are taken to the bases p^(1/n) and y^(1/n). The value of n is ________
+(1) 2
+(2) 4
+(3) 8
+(4) 16
+= 2
+~ Change of base: log_{p^(1/n)} y = ln y / ((1/n) ln p) = n·log_p y. Similarly log_{y^(1/n)} p = n·log_y p. Their product is n²·(log_p y)(log_y p) = n²·1 = n². So n² = 16 and, since n > 1, n = 4. Answer (2).
+
+Q 5 | ga | Verbal Aptitude
+The following observation is made about the scores obtained by 100 students in an exam: 'For each student, there exists another student in the class such that their scores are at most ten marks away.' If the above statement is false, which one of the following statements is necessarily true?
+(1) For each student, the scores of all the other students are more than 10 marks away.
+(2) There exists at least one student in the class for whom the scores of all the other students are more than 10 marks away.
+(3) There is exactly one student in the class for whom the scores of some students are more than 10 marks away.
+(4) For each student, the score of exactly one other student is more than 10 marks away.
+= 2
+~ The statement has the form "for every student, there exists another student within 10 marks". Its negation is "there exists a student for whom no other student is within 10 marks", i.e. all other scores are more than 10 marks away from that student. (1) is too strong (it claims this for every student), and (3) and (4) do not follow. Answer (2).
+
+Q 6 | ga | Verbal Aptitude
+Each one of the following clues contains a keyword that is partially filled.
+Clue 1: Synonym of recognize (8 letters): _ D _ NT_ FY
+Clue 2: A story long enough to fill a book (5 letters): _ _ _ EL
+Clue 3: Two of something (6 letters): _ _ _ PLE
+Clue 4: A fraction of something, split equally into two parts (4 letters): _ _ _ F
+The first letter of each of the keywords can be rearranged to form a four-letter word. Which one of the options below is a possible choice for the four-letter word?
+(1) CHIN
+(2) COIN
+(3) ITCH
+(4) NOSE
+= 1
+~ The keywords are IDENTIFY (recognize), NOVEL (a book-length story), COUPLE (two of something) and HALF (one of two equal parts). Their first letters are I, N, C and H. These rearrange to CHIN. COIN needs an O, ITCH a T and NOSE an O, S and E. Answer (1) CHIN.
+
+Q 7 | ga | Analytical Aptitude
+Three children P, Q, R and two grown-ups X, Y play a badminton doubles tournament. X and Y are parents to two of the children playing. The child of X is not the same as the child of Y. Exactly one of the children does not have a parent playing in the tournament. The following rules are followed:
+(i) A parent and his/her child cannot be on the same team.
+(ii) A match can feature at most one parent and his/her child, that is, a maximum of one parent-child pair can play in a match.
+The following matches were played:
+MATCH 1: TEAM 1 = P and X; TEAM 2 = Q and R
+MATCH 2: TEAM 1 = P and R; TEAM 2 = X and Y
+MATCH 3: TEAM 1 = R and X; TEAM 2 = Q and Y
+Which one of the following options is correct?
+(1) P does not have any parent playing
+(2) Q does not have any parent playing
+(3) R does not have any parent playing
+(4) X does not have a child playing
+= 3
+~ Rule (i): Match 1 pairs P with X, so P is not X's child; Match 3 pairs R with X, so R is not X's child. Hence X's child is Q. Match 3 also pairs Q with Y, so Y's child is not Q, so it is P or R. In Match 3, X and Q (opposite teams) already form one parent-child pair; if Y's child were R, Match 3 would have two pairs, breaking rule (ii). So Y's child is P (Match 2 then has just one pair, Y and P). R is the child without a parent playing. Answer (3).
+
+Q 8 | ga | Quantitative Aptitude
+Let P_k represent the perimeter of a square with sides of length k. The value of the expression P₁ + P₂ + P₃ + ⋯ + P₁₀ is __________
+(1) 55
+(2) 110
+(3) 220
+(4) 440
+= 3
+~ A square of side k has perimeter P_k = 4k. So the sum is 4(1 + 2 + ⋯ + 10). 1 + 2 + ⋯ + 10 = 10·11/2 = 55. The sum is 4 × 55 = 220. Answer (3).
+
+Q 9 | ga | Quantitative Aptitude
+The city of Atlantis was crafted by the God of the seas, Poseidon. It was made of alternating concentric circular rings of land (shaded) and water (not shaded) as represented in the figure (not to scale). The radius of Inner Island was 2.5 stades (a unit of length used in ancient Greece). The water surrounding Inner Island was one stade wide (length AB). This was surrounded by two pairs of alternating rings of land and water. The first pair of land and water was two stades wide each (lengths BC and CD), and the outer pair is three stades wide each (lengths DE and EF). The ratio of the surface area of the land to that of the water in the city of Atlantis is _________ (round off to two decimal places).
+! img/gate26-ec-q009.png
+(1) 0.45
+(2) 0.60
+(3) 0.75
+(4) 0.90
+= 3
+~ Radii from the centre: A = 2.5, B = 3.5, C = 5.5, D = 7.5, E = 10.5, F = 13.5 stades. Land (divide out π): island 2.5² = 6.25, ring BC 5.5² − 3.5² = 18, ring DE 10.5² − 7.5² = 54, total 78.25. Water: AB 3.5² − 2.5² = 6, CD 7.5² − 5.5² = 26, EF 13.5² − 10.5² = 72, total 104. Ratio = 78.25/104 ≈ 0.75. Answer (3).
+
+Q 10 | ga | Spatial Aptitude
+If [Ref Fig / 12 34] → [the transformed figure shown], then [GATE - 2026 / Aptitude Test] → ? Choose from P, Q, R and S.
+! img/gate26-ec-q010.png
+(1) P
+(2) Q
+(3) R
+(4) S
+= 3
+~ In the reference, the two lines "Ref Fig" (top) and "12 34" (bottom) swap places and each character is turned upside down while the left-to-right order stays the same: this is a mirror image about a horizontal line (a vertical flip). Applying it to "GATE - 2026" over "Aptitude Test" puts an upside-down "Aptitude Test" on top and an upside-down "GATE - 2026" below, with words still reading left to right. That is figure R (P keeps the original line order, Q and S also reverse the left-right order). Answer (3) R.
+
+Q 11 | em | Differential Equations
+Consider the differential equation dw⃗/dt = A w⃗, with w⃗(t = 0) = [[1], [1]]. If w⃗(t) = eᵗ u⃗ₓ + e⁻²ᵗ u⃗ᵧ be the solution to the equation where u⃗ₓ and u⃗ᵧ are unit vectors along the positive x and y axes respectively, then which of the following options is the correct matrix representing A?
+(1) [[1, 0], [0, −2]]
+(2) [[−1, 0], [0, 2]]
+(3) [[0, −2], [1, 0]]
+(4) [[0, 2], [−1, 0]]
+= 1
+~ The solution is w⃗(t) = [eᵗ, e⁻²ᵗ], which satisfies w⃗(0) = [1, 1]. Differentiating: dw⃗/dt = [eᵗ, −2e⁻²ᵗ]. This equals [[1, 0], [0, −2]]·[eᵗ, e⁻²ᵗ], so the two components are decoupled with eigenvalues 1 and −2. Hence A = [[1, 0], [0, −2]]. Answer (1).
+
+Q 12 | em | Calculus
+A surface is given by z² = 2x² − y² and n⃗ and −n⃗ are unit normal vectors to the surface at the point P⃗ = î + √2 k̂. Which of the following vectors can be n⃗, where î, ĵ and k̂ are the unit vectors along x, y and z axes, respectively?
+(1) î − √2 k̂
+(2) (2/3) î − (1/3) k̂
+(3) √2 î − √3 k̂
+(4) (√2 î − k̂)/√3
+= 4
+~ Write the surface as f = 2x² − y² − z² = 0; a normal is ∇f = (4x, −2y, −2z). At P = (1, 0, √2): ∇f = (4, 0, −2√2), which is parallel to (√2, 0, −1). Its length is √(2 + 1) = √3. So the unit normal is ±(√2 î − k̂)/√3. Options (1) and (3) are not unit vectors and (2) has the wrong direction. Answer (4).
+
+Q 13 | ec | Networks, Signals & Systems (EC)
+The Laplace Transform of the signal x(t) = u(t − 2) ∗ (t u(t)) is given by which of the following expressions? ["∗" represents convolution operator]
+(1) e⁻²ˢ/(s²(s − 2))
+(2) e⁻²⁽ˢ⁻²⁾/s³
+(3) s e⁻²ˢ/(s − 2)²
+(4) e⁻²ˢ/s³
+= 4
+~ Convolution in time becomes multiplication in the s-domain. L{u(t − 2)} = e⁻²ˢ/s by the time-shift property. L{t u(t)} = 1/s². So X(s) = (e⁻²ˢ/s)(1/s²) = e⁻²ˢ/s³. Answer (4).
+
+Q 14 | ec | Electronic Devices
+Consider carrier transport in a Zener diode in the breakdown region. Which is the dominant transport mechanism for current flow in this case?
+(1) Drift
+(2) Diffusion
+(3) Tunneling
+(4) Ballistic transport
+= 3
+~ A Zener diode is very heavily doped on both sides, so its depletion region is extremely thin. Under reverse bias the bands bend so much that filled valence-band states on the p side line up with empty conduction-band states on the n side across a barrier only a few nanometres wide. Electrons then pass straight through the barrier by quantum-mechanical band-to-band tunneling. This Zener breakdown current is a tunneling current. Answer (3).
+
+Q 15 | ec | Networks, Signals & Systems (EC)
+Two analog signals x₁(t) and x₂(t) (t in second), are sampled at a rate Fₛ = 40 Hz, where x₁(t) = cos(20πt), t ≥ 0, and x₂(t) = cos(100πt), t ≥ 0. The first ten samples (starting from t = 0) are considered for the analysis. Which of the following statements is TRUE?
+(1) All of the first three samples of x₁(t) are greater than the corresponding samples of x₂(t).
+(2) All of the last three samples of x₁(t) are greater than the corresponding samples of x₂(t).
+(3) All of the samples of x₂(t) are greater than the corresponding samples of x₁(t).
+(4) All of the fourth to seventh samples of x₁(t) are equal to the corresponding samples of x₂(t).
+= 4
+~ Sampling at t = n/40 gives x₁[n] = cos(πn/2) and x₂[n] = cos(5πn/2). Since 5πn/2 = πn/2 + 2πn, x₂[n] = x₁[n] for every n: the 50 Hz signal aliases onto 10 Hz (50 − 40 = 10). So every sample of x₁ equals the matching sample of x₂, which makes (1), (2) and (3) false and (4) true. Answer (4).
+
+Q 16 | ec | Networks, Signals & Systems (EC)
+The response of a discrete time system y[n] obeys the following relation: y[n] = (5/6) y[n − 1] − (1/6) y[n − 2] + x[n]. The input to the system is x[n] = δ[n] − (1/3) δ[n − 1]. Which of the following options is TRUE for y[n]?
+(1) Stable and causal response
+(2) Stable and non-causal response
+(3) Unstable and causal response
+(4) Unstable and non-causal response
+= 1
+~ Take z-transforms: Y(z)(1 − (5/6)z⁻¹ + (1/6)z⁻²) = X(z) = 1 − (1/3)z⁻¹. The denominator factors as (1 − (1/2)z⁻¹)(1 − (1/3)z⁻¹), so the factor (1 − (1/3)z⁻¹) cancels and Y(z) = 1/(1 − (1/2)z⁻¹). For a system starting at rest, y[n] = (1/2)ⁿ u[n]. It is zero for n < 0 (causal) and decays to zero, absolutely summable (stable). Answer (1).
+
+Q 17 | ec | Analog Circuits
+The ideal OP-AMP circuit shown in the Figure produces output voltage V_o = x when the Switch, S, is open. Which of the options represents the output voltage when S is closed?
+! img/gate26-ec-q017.png
+(1) x
+(2) (2/3) x
+(3) (3/4) x
+(4) (1/2) x
+= 3
+~ It is a non-inverting amplifier with Vᵢ = 1 V at the + input, 1 kΩ from the − input to ground and a feedback resistor R_f. With S open, R_f = 2 kΩ + 1 kΩ = 3 kΩ, so x = (1 + 3/1)·1 = 4 V. Closing S shorts the 1 kΩ, so R_f = 2 kΩ and V_o = (1 + 2/1)·1 = 3 V. So V_o = 3 = (3/4)x. Answer (3).
+
+Q 18 | ec | Analog Circuits
+Consider the circuit shown in the Figure with Vᵢ = 3 V and V_CC = 12 V. Assume V_BE = 0.7 V and β_dc = 99 for the BJT. Which of the following options is the correct value of the current I_o?
+! img/gate26-ec-q018.png
+(1) 60 μA
+(2) 6 μA
+(3) 3 μA
+(4) 30 μA
+= 4
+~ The op-amp's − input is tied to the emitter, so negative feedback forces the emitter voltage to equal Vᵢ = 3 V. The emitter current is I_E = 3 V/1 kΩ = 3 mA (the collector stays in the active region: V_C = 12 − 2·2.97 ≈ 6 V). The op-amp supplies the base current I_o = I_E/(β + 1) = 3 mA/100 = 30 μA. Answer (4).
+
+Q 19 | ec | Control Systems (EC)
+A control system is shown in the Figure. Which option represents the correct transfer function of the system?
+! img/gate26-ec-q019.png
+(1) 1/(s + 4)²
+(2) 1/(s + 4)
+(3) 2/(s + 4)
+(4) 1/(s² + 8s + 17)
+= 2
+~ Let E be the output of the first summer. Then C = E/(s + 4). The lower block also receives E, so it produces E/(s + 4) = C. The second summer forms C − E/(s + 4) = 0, so the feedback signal is zero. Then E = R and C(s)/R(s) = 1/(s + 4). Answer (2).
+
+Q 20 | ec | Digital Circuits
+In the circuit shown in the Figure, A and B are logic inputs and Y is the logic output. Which of the following logic operations is realized by the circuit?
+! img/gate26-ec-q020.png
+(1) NOR
+(2) OR
+(3) XOR
+(4) AND
+= 1
+~ This is a CMOS gate: two PMOS transistors driven by A and B are in series from V_DD to Y, and two NMOS transistors driven by A and B are in parallel from Y to ground. Y is pulled high only when both PMOS are on, i.e. A = B = 0. If either input is 1, its NMOS turns on and pulls Y low. So Y = (A + B)′, the NOR function. Answer (1).
+
+Q 21 | ec | Electromagnetics
+Consider the Friis' transmission equation P_R = (P_T G_T G_R λ²)/(4πD)², where P_R and P_T are the received and the transmitted powers, respectively. G_T and G_R are the gain of transmitting and receiving antennas, respectively, D is the distance between the transmitting and receiving antennas, and λ is the wavelength in free space. Given: G_T = G_R = 1.0, λ = 0.30 m and P_T = +10 dBm. Choose the distance (D), in km, from the following options at which the received power, P_R = −90 dBm?
+(1) 15/(4π)
+(2) 15/(2π)
+(3) 75/(2π)
+(4) 3/(4π)
+= 2
+~ The path loss is 10 − (−90) = 100 dB, so P_R/P_T = 10⁻¹⁰. With unity gains, (λ/(4πD))² = 10⁻¹⁰, so λ/(4πD) = 10⁻⁵. Then D = 0.30/(4π × 10⁻⁵) m = 30000/(4π) m = 30/(4π) km = 15/(2π) km. Answer (2).
+
+Q 22 | ec | Communications
+Consider a discrete memoryless source with an alphabet of four source symbols. s(t) is a multi-level (−1, 0, +1, +2) signal representing a long sequence of random symbols from the above source which is generating 10⁴ symbols per second. Which of the following options is the correct value of equivalent Nyquist bandwidth of s(t)?
+(1) 10 kHz
+(2) 64 kHz
+(3) 5 kHz
+(4) 20 kHz
+= 3
+~ Each symbol of the 4-level signal is one pulse, so the signalling (symbol) rate is Rₛ = 10⁴ symbols/s. By Nyquist's criterion, the minimum bandwidth needed to send Rₛ pulses per second without inter-symbol interference is Rₛ/2. So the Nyquist bandwidth is 10⁴/2 = 5 kHz. Answer (3).
+
+Q 23 | ec | Networks, Signals & Systems (EC)
+The relation between the input current (I) and the output voltage (V) of a circuit is governed by the equation: C dV/dt = I(t) − m(t). The circuit is excited by I(t) = q δ(t), where q is a real valued constant. V at t = 0⁻ is V₀. Which of the following is an equivalent representation of the above case?
+(1) C dV/dt = −m(t), with V(t = 0⁻) = V₀ + q/C
+(2) C dV/dt = −m(t), with V(t = 0⁻) = V₀ + q/C + m(t = 0⁻)
+(3) C dV/dt = −m(t), with V(t = 0⁻) = V₀ − q/C + m(t = 0⁻)
+(4) C dV/dt = −m(t), with V(t = 0⁻) = q/C
+= 1
+~ Integrate the equation across the impulse from 0⁻ to 0⁺: C[V(0⁺) − V(0⁻)] = q − ∫m dt, and the integral of the finite m(t) over a vanishing interval is zero. So the impulse simply delivers a charge q and makes V jump by q/C. For t > 0 the input is zero, leaving C dV/dt = −m(t). The impulse can therefore be replaced by the source-free equation with the starting voltage V₀ + q/C. Answer (1).
+
+Q 24 | ec | Electromagnetics
+The electric field of a monochromatic plane wave travelling in a lossless isotropic and homogenous medium is given by E⃗(z, t) = E₀[x̂ cos(ωt − kz) + ŷ sin(ωt − kz)] in a right-handed orthogonal co-ordinate system. Which of the following is the correct polarization of the electromagnetic wave?
+(1) Right-handed circularly polarized
+(2) Left-handed circularly polarized
+(3) Linearly polarized
+(4) Linearly polarized with −45° angle to x̂
+= 1
+~ The wave travels in +z (phase ωt − kz). Its x and y components have equal amplitude E₀ and differ in phase by 90°, so the polarization is circular, not linear. At z = 0, E = E₀(x̂ cos ωt + ŷ sin ωt): at ωt = 0 it points along +x and a quarter period later along +y, rotating from x̂ toward ŷ. With the thumb along the direction of travel (+z), that rotation follows the fingers of the right hand, so the wave is right-handed circularly polarized. Answer (1).
+
+Q 25 | ec | Electronic Devices
+(One or more options correct) Consider a p-n junction diode when it is forward biased with 2 V. Which of the following is/are the correct magnitude(s) of the energy difference between quasi Fermi-levels, E_fn in the n-side and E_fp in the p-side?
+(1) 2 eV
+(2) 1 eV
+(3) 2 V
+(4) 1 V
+= 1
+~ An applied bias V separates the electron and hole quasi-Fermi levels by qV across the junction: E_fn − E_fp = qV. With V = 2 V, the separation is q × 2 V = 2 eV. An energy difference is measured in eV, so options in volts are not energy magnitudes, and 1 eV is the wrong value. Answer (1).
+
+Q 26 | em | Linear Algebra
+(One or more options correct) Consider the matrix M = [[2, 1, 1], [1, 3, 0], [−1, a, b]]. Which of the following options is/are TRUE if det(M) ≠ 0?
+(1) a = −1/2 and b = −1/2
+(2) a = 1/2 and b = 1/2
+(3) a = −3 and b = 0
+(4) a = 1/2 and b = −3
+= 2,4
+~ Expand along the first row: det M = 2(3b − 0) − 1(b − 0) + 1(a + 3) = 5b + a + 3. (1): −5/2 − 1/2 + 3 = 0, singular. (2): 5/2 + 1/2 + 3 = 6 ≠ 0. (3): 0 − 3 + 3 = 0, singular. (4): −15 + 1/2 + 3 = −11.5 ≠ 0. So det(M) ≠ 0 holds for (2) and (4).
+
+Q 27 | ec | Digital Circuits
+(One or more options correct) A binary ripple counter is designed to count (0)₁₀ to (64)₁₀. Which of the following is/are the number of flip-flops required to design the counter?
+(1) 6
+(2) 7
+(3) 4
+(4) 5
+= 2
+~ Counting from 0 to 64 needs 65 distinct states. n flip-flops give 2ⁿ states, so we need 2ⁿ ≥ 65. 2⁶ = 64 is one short (64 = 1000000₂ needs 7 bits), while 2⁷ = 128 is enough. So 7 flip-flops are required. Answer (2).
+
+Q 28 | ec | Electromagnetics
+(One or more options correct) Which option(s) represents/represent the dielectric loss tangent of a substrate?
+(1) Ratio of the real to imaginary parts of the total displacement current
+(2) (ωε″ + σ)/(ωε′)
+(3) Ratio of the electric susceptibility to permittivity
+(4) Ratio of the polarization vector P⃗ to the displacement vector D⃗
+= 1,2
+~ With ε = ε′ − jε″ and conductivity σ, Ampère's law gives ∇ × H = (σ + ωε″)E + jωε′E. The first term is in phase with E (loss, the real part) and the second leads by 90° (storage, the imaginary part). The loss tangent is tan δ = (σ + ωε″)/(ωε′), i.e. the ratio of the real to the imaginary part of the total current: (1) and (2). χ/ε and P/D = χ/(1 + χ) describe how polarisable the material is, not its loss, so (3) and (4) are wrong.
+
+Q 29 | ec | Electronic Devices
+(One or more options correct) Figure shows the output characteristics of two different Bipolar Junction Transistors (BJT), BJT 1 with magnitude of Early voltage |V_A1|, and BJT 2 with magnitude of Early voltage |V_A2|. Which of the following options is/are correct regarding the Early voltages?
+! img/gate26-ec-q029.png
+(1) |V_A1| > |V_A2|
+(2) |V_A1| is infinitely large
+(3) |V_A1| < |V_A2|
+(4) |V_A2| is finite
+= 3,4
+~ In the active region, the slope of I_C against V_CE is roughly I_C/|V_A|. Extending the line back, it meets the V_CE axis at −V_A, so a steeper line means a smaller Early voltage. BJT 1's curve rises more steeply than BJT 2's, so |V_A1| < |V_A2|: (3) true and (1) false. Both curves have a nonzero slope, so neither Early voltage is infinite: (2) false and (4) true.
+
+Q 30 | ec | Networks, Signals & Systems (EC)
+(Numerical answer) The output voltage V_o (in Volt) for the network given in the Figure is __. (rounded off to two decimal places)
+! img/gate26-ec-q030.png
+= 0.95 to 1.05
+~ Call the top node T (V_o), the bottom node ground, and the left and right midpoints M₁ and M₂, with the 6 V source fixing M₂ − M₁ = ±6 V. KCL at T: (T − M₁)/1k + (T − M₂)/1k = 1 mA. Treat M₁ and M₂ (with the source) as a supernode: the current coming down from T equals the current going to ground, (T − M₁) + (T − M₂) = M₁ + M₂ (in mA with kΩ). So M₁ + M₂ = 1 and 2T − 1 = 1, giving T = 1 V whatever the source's polarity. V_o = 1.00 V.
+
+Q 31 | ec | Networks, Signals & Systems (EC)
+(Numerical answer) Consider the circuit shown in the Figure, where the input vᵢ(t) is in Volt. The average power (in mW) dissipated in the load resistance of 1 kΩ at the resonant frequency is __. (rounded off to two decimal places)
+! img/gate26-ec-q031.png
+= 71.50 to 72.50
+~ The 1 μF capacitor, 2.2 mH inductor and 1 kΩ resistor are all in parallel across the source. At resonance, ω₀ = 1/√(LC) ≈ 21.3 krad/s, the ideal LC pair looks like an open circuit. Either way the resistor has the full source voltage, peak 12 V, across it. Average power = V_m²/(2R) = 144/(2 × 1000) W = 0.072 W = 72.00 mW.
+
+Q 32 | ec | Communications
+(Numerical answer) A wireless digital transmission scheme is using 16-QAM over an additive white Gaussian noise channel and a maximum-likelihood receiver. Consider the information bit rate from source to be 4 × 10⁶ bits per second. The minimum transmission bandwidth (in MHz) of the modulated signal necessary for optimum recovery of information at the receiver is __. (rounded off to two decimal places)
+= 0.95 to 1.05
+~ 16-QAM carries log₂16 = 4 bits per symbol. The symbol rate is Rₛ = 4 × 10⁶/4 = 10⁶ symbols/s. With ideal Nyquist (sinc) pulses the baseband bandwidth is Rₛ/2, and modulation onto a carrier doubles it. So the minimum passband bandwidth is B = Rₛ = 1.00 MHz.
+
+Q 33 | ec | Electromagnetics
+(Numerical answer) The cutoff frequency (in GHz) for the dominant TE₁₀ mode of an air-filled rectangular waveguide of inner dimension 0.28 inch × 0.14 inch is __. (rounded off to two decimal places).
+= 20.50 to 21.50
+~ For TE₁₀, f_c = c/(2a), where a is the broad dimension. a = 0.28 inch × 2.54 cm/inch = 0.7112 cm. 2a = 1.4224 cm. f_c = 3 × 10¹⁰ cm/s / 1.4224 cm ≈ 2.109 × 10¹⁰ Hz ≈ 21.09 GHz.
+
+Q 34 | ec | Electromagnetics
+(Numerical answer) For a lossless passive two-port network, |S₁₁| and |S₂₁| intersect at −3 dB. For a lossy passive two-port network, |S₁₁| and |S₂₁| intersect at −4 dB. The percentage of power dissipated in the lossy network at the intersection frequency is __. (rounded off to two decimal places)
+= 20.00 to 21.00
+~ For a lossless network |S₁₁|² + |S₂₁|² = 1, so the curves meet where each is 1/2, i.e. −3 dB (a check). In the lossy network, at the crossing |S₁₁|² = |S₂₁|² = 10^(−4/10) = 0.3981. Reflected plus transmitted power is 2 × 0.3981 = 0.7962 of the incident power. Dissipated fraction = 1 − 0.7962 = 0.2038, i.e. about 20.38 %.
+
+Q 35 | ec | Digital Circuits
+(Numerical answer) The negative edge triggered JK flip-flop in the Figure has J and K inputs tied to Logic High and a square wave of 10 cycles/second is applied to its clock (C) input. The frequency of the output Q (in cycles/second) is __. (rounded off to two decimal places)
+= 4.90 to 5.10
+~ With J = K = 1 the JK flip-flop toggles on every active (falling) clock edge. A 10 Hz clock has 10 falling edges per second, so Q changes state 10 times per second. One full cycle of Q needs two toggles. So Q has a frequency of 10/2 = 5.00 cycles/second: the flip-flop divides by two.
+
+Q 36 | em | Calculus
+Consider the two series, S_A and S_B, where S_A = ∑_{n=1}^{∞} n²/2ⁿ and S_B = 1 + 1/2 + 1/8 + 1/16 + 1/64 + 1/128 + 1/512 + ⋯. Which of the following statements is correct for the two given series?
+(1) Both S_A and S_B converge.
+(2) Neither S_A nor S_B converges.
+(3) S_A converges but S_B does not converge.
+(4) S_B converges but S_A does not converge.
+= 1
+~ S_A, ratio test: a_{n+1}/a_n = (n + 1)²/(2n²) → 1/2 < 1, so it converges (its sum is in fact 6). S_B: every term is 1/2ᵏ with k taken from a subset of 0, 1, 2, … (k = 0, 1, 3, 4, 6, 7, 9, …), so its terms are positive and its partial sums stay below the geometric sum ∑1/2ᵏ = 2. A bounded series of positive terms converges. Both converge. Answer (1).
+
+Q 37 | ec | Networks, Signals & Systems (EC)
+The continuous time signal x(t) is real, periodic with period T and satisfies the Dirichlet conditions. The Fourier series representation of x(t) = ∑_{n=−∞}^{∞} aₙ e^(j2πnt/T) and x(t) satisfies the following: x(t − T/2) = −x(t). For any integer m, which of the following options is correct?
+(1) a₂ₘ = 0
+(2) a₂ₘ = 1
+(3) a₂ₘ = a₂ₘ₊₁
+(4) a₂ₘ = −1
+= 1
+~ Shifting by T/2 multiplies each coefficient by e^(−j2πn(T/2)/T) = e^(−jπn) = (−1)ⁿ. So x(t − T/2) has coefficients (−1)ⁿaₙ. The condition x(t − T/2) = −x(t) needs (−1)ⁿaₙ = −aₙ for every n. For even n = 2m this reads a₂ₘ = −a₂ₘ, so a₂ₘ = 0: a half-wave symmetric signal has only odd harmonics. Answer (1).
+
+Q 38 | em | Probability & Statistics
+Let X, N, Y and Z be random variables. The variables X and N are independent of each other. X is uniformly distributed between −1 and 1; N follows Normal distribution with zero mean and unity variance. Y and Z are defined as, Y = X + N and Z = X² + N. Which of the following pairs represents the values of correlation between X and Y and that between X and Z?
+(1) 1/3 and 0
+(2) 1/3 and 1/9
+(3) 1/3 and 1/3
+(4) 1 and 0
+= 1
+~ The correlation of two random variables is E[product]. E[X] = 0 and E[X²] = (1/2)∫₋₁¹ x² dx = 1/3. E[XY] = E[X²] + E[X]E[N] = 1/3 + 0 = 1/3, using independence. E[XZ] = E[X³] + E[X]E[N] = 0 + 0 = 0, because X is symmetric about 0 so its odd moments vanish. Answer (1).
+
+Q 39 | ec | Networks, Signals & Systems (EC)
+In the given circuit, L = 1 μH and C = 1 μF. The phasor diagram for I_C and I_L is also shown. Assume that the phase (θ₁ + θ₂) is 90° at a frequency of 159.15 kHz. Among the following options, what is the nearest integer value of R_C × R_L?
+! img/gate26-ec-q039.png
+(1) 0
+(2) 1
+(3) 2
+(4) 10
+= 2
+~ In the R_C–C branch the current leads V by θ₁ with tan θ₁ = 1/(ωC R_C). In the R_L–L branch it lags by θ₂ with tan θ₂ = ωL/R_L. θ₁ + θ₂ = 90° means tan θ₁·tan θ₂ = 1. So (1/(ωC R_C))(ωL/R_L) = 1, i.e. R_C R_L = L/C, and ω cancels. L/C = 10⁻⁶/10⁻⁶ = 1 Ω², so R_C × R_L = 1. Answer (2).
+
+Q 40 | ec | Control Systems (EC)
+For the control system shown in the Figure (unity negative feedback: R(s) → summer → C(s) → G(s) → Y(s), with Y fed back to the summer), the transfer function of a plant, G(s) = 1/((s + 1)(s + 2)) is connected in cascade with a compensator C(s) = K(s + α), where K and α are positive real valued constants. Which of the following pairs (K, α) represent the correct values for the closed loop system to have poles at (−3 ± j√5)?
+(1) 2, 3
+(2) 3, 4
+(3) 2, 4
+(4) 3, 3
+= 2
+~ The characteristic equation is 1 + K(s + α)/((s + 1)(s + 2)) = 0, i.e. s² + (3 + K)s + (2 + Kα) = 0. Poles at −3 ± j√5 give (s + 3)² + 5 = s² + 6s + 14. Matching coefficients: 3 + K = 6, so K = 3. Then 2 + 3α = 14, so α = 4. Answer (2).
+
+Q 41 | ec | Control Systems (EC)
+The state and output equations for a control system are: ẋ = [[−4, −1.5], [4, 0]] x + [[2], [0]] u, y = [1.5, 0.625] x. Which of the following expressions correctly represents the transfer function Y(s)/U(s) of the system with zero initial conditions?
+(1) 3s/(s² + 4s − 6)
+(2) (3s + 5)/(s² + 4s − 6)
+(3) (3s + 5)/(s² + 4s + 6)
+(4) 3s/(s² + 4s + 6)
+= 3
+~ Use G(s) = C(sI − A)⁻¹B. sI − A = [[s + 4, 1.5], [−4, s]], with determinant s(s + 4) + 6 = s² + 4s + 6. adj(sI − A) = [[s, −1.5], [4, s + 4]], so adj·B = [2s, 8]. Then C·adj·B = 1.5(2s) + 0.625(8) = 3s + 5. G(s) = (3s + 5)/(s² + 4s + 6). Answer (3).
+
+Q 42 | ec | Digital Circuits
+The address of the first location of a 256 kilo byte (KB) memory is (2500)H. Choose the correct address of the last location of the memory.
+(1) (2FFF)H
+(2) (124FF)H
+(3) (424FF)H
+(4) (324FF)H
+= 3
+~ 256 KB = 2¹⁸ bytes = 40000H locations. The last address is first + size − 1 = 2500H + 3FFFFH. Adding: 3FFFFH + 2500H = 424FFH. Answer (3).
+
+Q 43 | ec | Networks, Signals & Systems (EC)
+Consider a real signal x(t), −∞ < t < ∞, such that x(t) = 0 for t < 0, x(t) = 2 for 0 ≤ t < 1 and x(t) = 0 for t ≥ 1. Let E[x(t)] = ∫_{−∞}^{∞} [x(t)]² dt. Which of the following options correctly represents the ratio, E[x(t)]/E[3 x(−3t + 5)]?
+(1) 3
+(2) 1
+(3) 1/3
+(4) 1/9
+= 3
+~ E[x] = 2² × 1 = 4. For 3x(−3t + 5), the amplitude factor 3 multiplies the energy by 9. The time scaling by |−3| compresses the pulse and divides the energy by 3; the shift and reversal change nothing. So E[3x(−3t + 5)] = 9 × 4/3 = 12 and the ratio is 4/12 = 1/3. Answer (3).
+
+Q 44 | ec | Communications
+A QPSK modulated signal from an additive white Gaussian noise (AWGN) channel is received with an E_b/N₀ = 8.4 dB at the input of a coherent QPSK demodulator. A maximum-likelihood reception method is used in the demodulator. Assume the complimentary error function erfc(u) ≅ [1/(u√π)] exp(−u²). Which is the nearest bit error rate (BER) at the output of the demodulator?
+(1) 10⁻³
+(2) 10⁻⁴
+(3) 10⁻⁵
+(4) 10⁻⁶
+= 2
+~ Coherent QPSK (Gray coded) has the same BER as BPSK: P_b = (1/2) erfc(√(E_b/N₀)). E_b/N₀ = 10^0.84 ≈ 6.92, so u = √6.92 ≈ 2.63. erfc(u) ≈ e^(−6.92)/(2.63 × 1.772) ≈ 9.9 × 10⁻⁴/4.66 ≈ 2.1 × 10⁻⁴. P_b ≈ 1.06 × 10⁻⁴, nearest to 10⁻⁴. Answer (2).
+
+Q 45 | ec | Digital Circuits
+What is the 10′s complement of (47)₁₀?
+(1) 52
+(2) 53
+(3) 54
+(4) 55
+= 2
+~ The 10's complement of an n-digit decimal number N is 10ⁿ − N. Here n = 2, so it is 100 − 47 = 53. Equivalently, take the 9's complement (99 − 47 = 52) and add 1. Answer (2).
+
+Q 46 | ec | Networks, Signals & Systems (EC)
+Consider a real baseband signal x(t) = e⁻²ᵗ, for t (in seconds) ≥ 0. If 99% of energy of x(t) lies within B Hz, then which of the following options is TRUE for the value of B?
+(1) B > 1 kHz
+(2) 63/π Hz < B < 64/π Hz
+(3) 126/π Hz < B < 128/π Hz
+(4) B < 1 Hz
+= 2
+~ X(f) = 1/(2 + j2πf), so |X(f)|² = 1/(4(1 + π²f²)); the total energy is ∫₀^∞ e⁻⁴ᵗ dt = 1/4. Energy in |f| ≤ B is ∫₋B^B df/(4(1 + π²f²)) = (1/(2π)) tan⁻¹(πB). Setting the fraction (2/π) tan⁻¹(πB) = 0.99 gives tan⁻¹(πB) = 0.495π, so πB = tan(89.1°) ≈ 63.66. Thus B ≈ 63.66/π Hz, between 63/π and 64/π. Answer (2).
+
+Q 47 | ec | Networks, Signals & Systems (EC)
+Consider the discrete time system (S) with input x[n] and output y[n] as shown in the Figure. The two sub-systems represented by their impulse responses h₁[n] and h₂[n] are linear and time invariant. Which of the following statements is necessarily TRUE?
+! img/gate26-ec-q047.png
+(1) S is causal.
+(2) S is linear and time invariant.
+(3) S is linear and time varying.
+(4) S is non-linear.
+= 2
+~ From the figure: v = h₁ ∗ x, the lower summer forms w = x − v[n − 1], and y = v − (h₂ ∗ w)[n − 1]. Every block is an LTI operation (convolution with h₁ or h₂, a unit delay z⁻¹, addition or subtraction), and LTI blocks joined in cascade, parallel or by summing give an LTI system. Overall h[n] = h₁[n] − h₂[n − 1] + (h₂ ∗ h₁)[n − 2], so S is linear and time invariant. Causality depends on h₁ and h₂, which are not given as causal. Answer (2).
+
+Q 48 | ec | Digital Circuits
+A Boolean function, f(x, y, z) with x as MSB and z as LSB is realized by 4:1 multiplexer (MUX) with select lines, S₁ and S₀ (S₁ is MSB, S₀ is LSB) and inputs, I₀, I₁, I₂, I₃ as shown in the Figure. Which of the following options is the correct expression of f(x, y, z)?
+! img/gate26-ec-q048.png
+(1) xz + y
+(2) xy̅ + z
+(3) xy + z̅
+(4) x̅y + z̅
+= 3
+~ From the figure, S₁ = x and S₀ = z, with I₀ = 1, I₁ = 0, I₂ = 1 (wired to the same 1) and I₃ = y. So f = x̅z̅·1 + x̅z·0 + xz̅·1 + xz·y. Simplify: x̅z̅ + xz̅ = z̅, so f = z̅ + xyz. Since z̅ + xyz = z̅ + xy (absorption), f = xy + z̅. Answer (3).
+
+Q 49 | ec | Digital Circuits
+A shift-left Shift Register (SR) and a D flip-flop are connected to a synchronized clock as shown in the Figure. Assume that the SR and D flip-flops are initially cleared and the XOR gate has no propagation delay. Which of the following options gives the correct binary representation (b₇b₆b₅b₄b₃b₂b₁b₀) of the content of the shift register immediately after the 5th clock transition (positive edge)?
+! img/gate26-ec-q049.png
+(1) 00011111
+(2) 10111111
+(3) 00111111
+(4) 11000011
+= 1
+~ From the figure, the bit shifted out of b₇ feeds D, and the serial input b₀ is Q ⊕ 1 = Q̅. Initially SR = 00000000 and Q = 0. At each edge the SR shifts left taking in Q̅ (the old Q), while the flip-flop loads the old b₇. Edge 1: SR = 00000001, Q = 0. Edge 2: 00000011, Q = 0. Edge 3: 00000111, Q = 0. Edge 4: 00001111, Q = 0. Edge 5: 00011111, Q = 0 (b₇ is still 0). Answer (1).
+
+Q 50 | ec | Analog Circuits
+A small signal source, Vᵢ(t) = A cos(10⁵ t) + B sin(10⁷ t) is applied to a BJT circuit as shown in the Figure. Assume zero source resistance, V_BE = 0.7 V, β_dc = 99, Early voltage = 100 V and Thermal voltage = 25 mV. Effect of internal parasitic capacitances of the BJT may be neglected. Which expression is the best approximation of the output voltage V_o(t)?
+! img/gate26-ec-q050.png
+(1) −9.1[A cos(10⁵ t) + B sin(10⁷ t)]
+(2) 9.1[A cos(10⁵ t) − B sin(10⁷ t)]
+(3) −190.4[A cos(10⁵ t) + B sin(10⁷ t)]
+(4) 190.4[A cos(10⁵ t) − B sin(10⁷ t)]
+= 1
+~ DC: V_TH = 12 × 25/125 = 2 V and R_TH = 20 kΩ. I_B = (2 − 0.7)/(20k + 100 × 1.5k) ≈ 7.65 μA, so I_C ≈ 0.757 mA, r_e ≈ 25 mV/0.765 mA ≈ 32.7 Ω and r_o ≈ 132 kΩ. At both 10⁵ and 10⁷ rad/s, the 10 μF capacitor (|Z| ≤ 1 Ω) bypasses the 1 kΩ, and the 100 nF coupling capacitors (≤ 100 Ω) are negligible. The unbypassed 500 Ω remains, so the CE gain is ≈ −α·5k/(r_e + 500) ≈ −0.99 × 5000/532.7 ≈ −9.3, and r_o lowers it slightly to about −9.1. Both tones see the same inverting gain. Answer (1).
+
+Q 51 | ec | Networks, Signals & Systems (EC)
+Consider the two-port network as shown in the Figure. Which of the following options provides the correct set of values of A, B, C and D parameters?
+! img/gate26-ec-q051.png
+(1) A = 1/2, B = 3 × 10³ Ω, C = 10⁻³ Ω⁻¹, D = 1/2
+(2) A = 2, B = 3 Ω, C = 1 Ω⁻¹, D = 2
+(3) A = 2, B = 6 × 10³ Ω, C = 2 × 10⁻³ Ω⁻¹, D = 2
+(4) A = 2, B = 3 × 10³ Ω, C = 10⁻³ Ω⁻¹, D = 2
+= 4
+~ It is a T network with series arms Z₁ = Z₂ = 1 kΩ and shunt arm Z₃ = 1 kΩ. A = V₁/V₂ with port 2 open = 1 + Z₁/Z₃ = 2. B = Z₁ + Z₂ + Z₁Z₂/Z₃ = 1k + 1k + 1k = 3 × 10³ Ω. C = 1/Z₃ = 10⁻³ Ω⁻¹. D = 1 + Z₂/Z₃ = 2. Check: AD − BC = 4 − 3 = 1 (reciprocal). Answer (4).
+
+Q 52 | ec | Electromagnetics
+A complex load (in Ω) is represented as Γ_L = 0.5∠30° on the Smith chart. A co-axial cable with a characteristic impedance of 50 Ω is connected to the load. The new input impedance of the load now moves to a diametrically opposite point on the same Γ circle on the Smith chart. Which option is the nearest input impedance of the cable connected load (in Ω)?
+(1) 20.7 − j5.1
+(2) 17.7 − j11.8
+(3) 97.5 − j65.0
+(4) 97.5 + j65.0
+= 2
+~ The diametrically opposite point is Γ = 0.5∠210° = −0.433 − j0.25 (a quarter-wave section). Z = 50(1 + Γ)/(1 − Γ) = 50(0.567 − j0.25)/(1.433 + j0.25). Multiply by the conjugate: (0.567 − j0.25)(1.433 − j0.25) = 0.75 − j0.50, and |1.433 + j0.25|² = 2.116. So Z = 50(0.3544 − j0.2363) ≈ 17.7 − j11.8 Ω. Check: this is 50²/Z_L with Z_L ≈ 97.5 + j65 Ω. Answer (2).
+
+Q 53 | ec | Analog Circuits
+A circuit using an ideal OP-AMP is shown in the Figure. Which of the following options gives the correct value of the current I_X?
+! img/gate26-ec-q053.png
+(1) 2.0 mA
+(2) 1.5 mA
+(3) 3.0 mA
+(4) 0 mA
+= 3
+~ The + input is grounded, so the − input is a virtual ground. The input current is 2 V/1 kΩ = 2 mA, and all of it flows through the 1 kΩ feedback resistor into node N, so V_N = 0 − 2 mA × 1 kΩ = −2 V. The 2 kΩ from N to ground carries 2/2k = 1 mA from ground into N. KCL at N: 2 mA + 1 mA = 3 mA must leave through the 2 kΩ toward the op-amp output, the direction of I_X (output at −2 − 6 = −8 V). I_X = 3.0 mA. Answer (3).
+
+Q 54 | ec | Electronic Devices
+(One or more options correct) Consider an LED based on a direct bandgap semiconductor material with energy bandgap 1.3 eV. Given: Plank's constant, h = 6.63 × 10⁻³⁴ J s and speed of light in free space is 3 × 10⁸ m s⁻¹. In which of the following wavelength ranges the LED will NOT emit?
+(1) 1410 ± 20 nm
+(2) 1090 ± 20 nm
+(3) 950 ± 20 nm
+(4) 510 ± 20 nm
+= 1,2,4
+~ An LED emits photons from band-to-band recombination, with energy close to (just above) E_g. λ = hc/E_g = (6.63 × 10⁻³⁴ × 3 × 10⁸)/(1.3 × 1.6 × 10⁻¹⁹) ≈ 956 nm, so it emits in a narrow band near 950 nm. 1410 nm (≈ 0.88 eV) and 1090 nm (≈ 1.14 eV) are below the gap energy and cannot be produced. 510 nm (≈ 2.4 eV) is far above the band edge, where there is no emission. So the LED does not emit at (1), (2) and (4).
+
+Q 55 | ec | Communications
+(One or more options correct) Let the relevant bandwidth (B) of a digital communication system be 1 MHz and kT = −174 dBm/Hz, where k is Boltzmann's constant and 'T' is equivalent noise temperature of the receiver. The power (S) of signal received through an additive Gaussian channel is −80 dBm. Which of the following options is/are TRUE about Shannon capacity (C) of the channel?
+(1) C = B
+(2) C = 2B
+(3) C > 3B
+(4) C < B
+= 3
+~ Noise power N = kTB = −174 dBm/Hz + 10 log₁₀(10⁶) = −174 + 60 = −114 dBm. SNR = −80 − (−114) = 34 dB ≈ 2512. Shannon: C = B log₂(1 + SNR) = B log₂(2513) ≈ 11.3B. That exceeds 3B, and none of C = B, C = 2B or C < B holds. Answer (3).
+
+Q 56 | ec | Digital Circuits
+(One or more options correct) Consider the four-variable Boolean function, f(w, x, y, z) = ∑m(0, 2, 5, 7, 8, 10, 13, 14, 15) with 'w' as MSB and 'z' as LSB. Which of the following expressions is/are the valid form(s) of f(w, x, y, z)?
+(1) x̅z̅ + xz + wxy
+(2) xz + wxy + wx̅z̅ + w̅xyz̅
+(3) x̅z̅ + wxy + wx̅z̅ + w̅xyz̅
+(4) x̅z̅ + xz + wyz̅
+= 1,4
+~ On the K-map, x̅z̅ covers the four corners 0, 2, 8, 10, and xz covers 5, 7, 13, 15. Only minterm 14 (wxyz̅) is left. It can be covered by wxy (14, 15), giving (1), or by wyz̅ (10, 14), giving (4); both reproduce exactly the given minterms. (2) and (3) contain w̅xyz̅ = m6, which is not in f, and (2) misses 0 and 2 while (3) misses 5, 7 and 13. Answer (1), (4).
+
+Q 57 | ec | Communications
+(One or more options correct) Consider a real, narrowband signal x(t) = A(t) cos[2πf_c t + θ(t)] where the maximum frequency components of A(t) and θ(t) are f_M and f_c (= 1000 f_M), respectively. Which of the following statements is/are correct for −∞ < t < ∞?
+(1) x(t) represents a PSK modulated signal for suitable choices of A(t) and θ(t).
+(2) x(t) represents an amplitude modulated signal for suitable choices of A(t) and θ(t).
+(3) x(t) represents a band-limited Gaussian noise process.
+(4) x(t) never represents a narrowband FM signal.
+= 1,2,3
+~ This envelope–phase form is the general way to write a narrowband bandpass signal. Constant A with θ(t) switching between discrete values gives PSK: (1) true. Constant θ with a varying envelope A(t) gives AM: (2) true. Any narrowband (band-limited) Gaussian noise can be written as a random envelope and random phase on a carrier, R(t) cos[2πf_c t + φ(t)]: (3) true. Constant A with θ(t) = β sin 2πf_m t and small β is narrowband FM, so (4) is false. Answer (1), (2), (3).
+
+Q 58 | ec | Networks, Signals & Systems (EC)
+(One or more options correct) Let x₁(t) = cos(2πnt) and x₂(t) = 2 sin(4πnt) represent two sinusoids for a positive integer n and −∞ < t < ∞. Which of the following statements about x₁(t) and x₂(t) is/are valid?
+(1) x₁(t) and x₂(t) are orthogonal to each other over 0 ≤ t < 1/n.
+(2) x₁(t) and x₂(t) are orthonormal to each other over 0 ≤ t < 1/n.
+(3) x₂(t) is a harmonic of x₁(t).
+(4) x₁(t) and x₂(t) are non-orthogonal to each other over 0 ≤ t < 1/(2n).
+= 1,3,4
+~ x₁x₂ = 2 cos(2πnt) sin(4πnt) = sin(6πnt) + sin(2πnt). Over one full period 1/n of x₁ both terms integrate to zero, so they are orthogonal: (1) true. ∫₀^{1/n} x₁² dt = 1/(2n) ≠ 1 (and x₂ has energy 2/n), so they are not normalised: (2) false. x₂ has frequency 2n, twice x₁'s n, so it is the second harmonic: (3) true. Over 0 to 1/(2n): ∫ sin(6πnt) dt = 2/(6πn) and ∫ sin(2πnt) dt = 2/(2πn), total 4/(3πn) ≠ 0, so (4) is true. Answer (1), (3), (4).
+
+Q 59 | ec | Control Systems (EC)
+(Numerical answer) Consider the unity negative feedback control system shown in the Figure, with forward path G(s) = K/(s(s + 7)(s + 11)). The value of gain K (>0) at which the given system will remain marginally stable is __. (Answer in integer)
+= 1386 to 1386
+~ The characteristic equation is s(s + 7)(s + 11) + K = s³ + 18s² + 77s + K = 0. Routh array: row s³: 1, 77; row s²: 18, K; row s¹: (18 × 77 − K)/18; row s⁰: K. The system is marginally stable when the s¹ row is zero: K = 18 × 77 = 1386. Then 18s² + 1386 = 0 gives poles at s = ±j√77, on the jω-axis. K = 1386.
+
+Q 60 | ec | Analog Circuits
+(Numerical answer) An n-channel MOSFET is connected as shown in the Figure. Assume V_TH = 1 V, V_DD = 5 V, and μC_ox(W/L) = 2 mA V⁻² and neglect channel length modulation effects. The gate voltage (V_G) of the n-channel MOSFET (in Volt) is __. (rounded off to two decimal places)
+! img/gate26-ec-q060.png
+= 2.50 to 2.60
+~ The gate is tied to the drain, so V_DS = V_GS = V_G and the MOSFET is in saturation. I_D = (1/2)(2 mA/V²)(V_G − 1)² = (V_G − 1)² mA, and the same current flows through the 1 kΩ: I_D = (5 − V_G) mA. Let u = V_G − 1: u² = 4 − u, so u² + u − 4 = 0 and u = (−1 + √17)/2 ≈ 1.56 (taking the root with u > 0). V_G ≈ 2.56 V.
+
+Q 61 | em | Calculus
+(Numerical answer) Consider the square region R in the X-Y plane as shown with the dark shading in the Figure. The value of ∬_R (x² + y² − 1) dx dy is ____. (rounded off to two decimal places)
+! img/gate26-ec-q061.png
+= 0.60 to 0.70
+~ R is the square with vertices (0, 0), (1, 1), (2, 0), (1, −1): side √2, area 2, centre (1, 0). Put u = x − 1, so x² + y² − 1 = u² + y² + 2u. ∬2u dA = 0 by symmetry about the centre. ∬(u² + y²) dA is the polar moment of a square of side a about its centre, a⁴/6 = 4/6. So the integral is 2/3 ≈ 0.67.
+
+Q 62 | ec | Analog Circuits
+(Numerical answer) Consider an ideal OP-AMP circuit as shown in the Figure. The resistances R₁ = R₂ = R₃ = R₄ = 50 kΩ. The magnitude of the closed loop gain is ___. (rounded off to two decimal places)
+! img/gate26-ec-q062.png
+= 2.90 to 3.10
+~ It is an inverting amplifier with a T-network in the feedback path. The − input is a virtual ground, so the current vᵢ/R₁ flows through R₂ and the T-node sits at V_T = −vᵢR₂/R₁ = −vᵢ. KCL at the T-node: (0 − V_T)/R₂ = V_T/R₄ + (V_T − v_o)/R₃, i.e. vᵢ = −vᵢ − vᵢ − v_o (all resistors equal), so v_o = −3vᵢ. This matches gain = −(R₂ + R₃ + R₂R₃/R₄)/R₁ = −(50 + 50 + 50)/50 = −3. Magnitude 3.00.
+
+Q 63 | ec | Communications
+(Numerical answer) The average bit error rate at the input of a (7, 4, 1) Hamming decoder is 0.10. The probability that the decoder will fail to decode a received word correctly is __. (rounded off to two decimal places)
+= 0.10 to 0.20
+~ A (7, 4) Hamming code corrects any single error in a 7-bit word, so decoding fails only when 2 or more of the 7 bits are wrong. P(0 errors) = 0.9⁷ ≈ 0.4783. P(1 error) = 7 × 0.1 × 0.9⁶ ≈ 0.3720. P(fail) = 1 − 0.4783 − 0.3720 ≈ 0.15.
+
+Q 64 | ec | Electronic Devices
+(Numerical answer) Consider that the concentration of electrons in a semiconductor bar varies linearly from 2 × 10¹⁷ cm⁻³ at x = 1 μm to 1 × 10¹⁶ cm⁻³ at x = 4 μm along the x-direction. Assume that the concentration of electrons is not varying along other directions (that is along y- and z-directions). [Given: the mobility of electron is 1400 cm² V⁻¹ s⁻¹, thermal voltage is 25 mV and electronic charge is 1.6 × 10⁻¹⁹ Coulomb.] The density of electron diffusion current (in A/mm²) is __. (rounded off to two decimal places)
+= -36.50 to -34.50 or 34.50 to 36.50
+~ Einstein relation: Dₙ = μₙV_T = 1400 × 0.025 = 35 cm²/s. Gradient: dn/dx = (1 × 10¹⁶ − 2 × 10¹⁷)/(3 × 10⁻⁴ cm) = −6.33 × 10²⁰ cm⁻⁴. Jₙ = qDₙ dn/dx = 1.6 × 10⁻¹⁹ × 35 × (−6.33 × 10²⁰) ≈ −3547 A/cm². Since 1 cm² = 100 mm², Jₙ ≈ −35.47 A/mm² (magnitude 35.47; the sign only gives the direction).
+
+Q 65 | ec | Analog Circuits
+(Numerical answer) Consider the ideal diodes D1 and D2 as shown in the Figure with cut-in voltage V_γ = 0 Volt and vᵢ(t) is in Volt. The maximum voltage (Volt) of the output v_o(t) is __. (rounded off to two decimal places)
+! img/gate26-ec-q065.png
+= 3.70 to 4.30
+~ From the figure, D1 (anode at the output side) in series with 10 kΩ and a 2 V source conducts when v_o > 2 V. D2 has its anode on the 4 V source and its cathode on the output, so it conducts and holds v_o at 4 V whenever v_o would fall below 4 V. At the peak vᵢ = 6 V, with D1 on and D2 off, the divider gives v_o = (6 + 2)/2 = 4 V, exactly the boundary. So v_o never rises above 4 V. Maximum v_o = 4.00 V.

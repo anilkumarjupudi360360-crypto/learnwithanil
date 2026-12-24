@@ -1,0 +1,623 @@
+# GATE 2026 Computer Science & IT (CS-2), held 8 February 2026 (afternoon): IIT Guwahati's official question paper with IIT Guwahati's official answer key (gate2026.iitg.ac.in/QPs-answer-keys.html). 65 questions, 100 marks, 3 hours; General Aptitude Q1–10. Marks-to-all questions left out: none.
+
+Q 1 | ga | Verbal Aptitude
+Expedite, Hasten, Hurry, __________ Fill the blank by choosing a word with a meaning similar to that of the words given above.
+(1) Accelerate
+(2) Retard
+(3) Provide
+(4) Disable
+= 1
+~ Expedite, hasten and hurry all mean to make something happen faster. Accelerate means to speed up, so it fits the group. Retard means to slow down (the opposite), while provide and disable are unrelated in meaning. Answer (1) Accelerate.
+
+Q 2 | ga | Spatial Aptitude
+A black square PQRS has been cut into two parts. One part of it is shown in Panel I. Which one of the shapes in Panel II is the other part?
+! img/gate26-cs2-q002.png
+(1) (i)
+(2) (ii)
+(3) (iii)
+(4) (iv)
+= 3
+~ The missing part must exactly fill the white gap in Panel I (on a 6 × 6 grid of cells). Reading the gap row by row: top row has one cell at the left and two cells at the right edge; next row is a 4-cell bar; then a single cell under the third column; bottom row is a 3-cell bar from the left. Shape (iii) has exactly this outline: 2-cell arm at top right, single-cell neck, and a bottom bar of three cells ending under the neck. (i) and (ii) have bottom bars that are too long or shifted, and (iv) has a stepped neck. Answer (3) (iii).
+
+Q 3 | ga | Quantitative Aptitude
+A day can only be cloudy or sunny. The probability of a day being cloudy is 0.5, independent of the condition on other days. What is the probability that in any given four days, there will be three cloudy days and one sunny day?
+(1) 1/4
+(2) 3/4
+(3) 2/3
+(4) 3/8
+= 1
+~ The days are independent Bernoulli trials with p = 0.5. P(exactly 3 cloudy in 4) = C(4, 3) × 0.5³ × 0.5¹. = 4 × 1/16 = 1/4. Answer (1).
+
+Q 4 | ga | Quantitative Aptitude
+The values of Stock A and Stock B on a particular day are Rs. 50 and Rs. 80, respectively. An investor invests Rs. 100 in Stock A and Rs. 80 in Stock B. He sells all the stocks the next day when the value of Stock A is Rs. 55 and Stock B is Rs. 70. The profit made by the investor is Rs. ________
+(1) 0
+(2) 5
+(3) 10
+(4) 20
+= 1
+~ Rs. 100 buys 100/50 = 2 shares of A and Rs. 80 buys 80/80 = 1 share of B. Next day they are worth 2 × 55 + 1 × 70 = 110 + 70 = Rs. 180. The total invested was 100 + 80 = Rs. 180. Profit = 180 − 180 = 0. Answer (1).
+
+Q 5 | ga | Analytical Aptitude
+‘When it is raining, peacocks dance.’ Based only on this sentence, which one of the following options is necessarily true?
+(1) Peacocks dance only when it is raining.
+(2) When peacocks dance, it is raining.
+(3) When peacocks are not dancing, it is not raining.
+(4) When it is not raining, peacocks do not dance.
+= 3
+~ The sentence is a conditional: raining → peacocks dance. Its only logically equivalent form is the contrapositive: not dancing → not raining. Options (1) and (2) state the converse (dance → rain) and (4) states the inverse (no rain → no dance); neither follows. Answer (3).
+
+Q 6 | ga | Verbal Aptitude
+Water : P :: Food : Q Choose the P and Q combination from the options below to form a meaningful analogy.
+(1) P = Thirst; Q = Hunger
+(2) P = Drink; Q = Hunger
+(3) P = Thirst; Q = Satiated
+(4) P = Wet; Q = Critic
+= 1
+~ The relation is "thing that relieves a need : that need". Water relieves thirst, and food relieves hunger. Drink is an action, not the need, and satiated is the state after eating, so (2) and (3) break the parallel; (4) is unrelated. Answer (1) Thirst; Hunger.
+
+Q 7 | ga | Analytical Aptitude
+Two tiles are missing in Panel I. Which one of the options in Panel II is the appropriate choice for the missing tiles?
+! img/gate26-cs2-q007.png
+(1) (i)
+(2) (ii)
+(3) (iii)
+(4) (iv)
+= 1
+~ Count the black dots in each tile. Panel I reads 8, 1, 6 / 3, 5, ? / 4, 9, ? — the numbers of a 3 × 3 magic square, where every row and column sums to 15. Row 2 needs 15 − 3 − 5 = 7 and row 3 needs 15 − 4 − 9 = 2 (columns check: 6 + 7 + 2 = 15). Option (i) has 7 black dots on top and 2 below; (ii) and (iv) have 6 on top and (iii) has 3 below. Answer (1) (i).
+
+Q 8 | ga | Analytical Aptitude
+Figures (i) and (ii) represent intercity highway systems. The black dots represent cities and the line segments between them represent intercity highways. A salesperson needs to make a trip. She needs to start from a city, visit each of the remaining cities exactly once, and finally return to the same city from which she started. Which one of the following options is then true?
+! img/gate26-cs2-q008.png
+(1) Such a trip is possible for (i), but not for (ii).
+(2) Such a trip is possible for (ii), but not for (i).
+(3) Such a trip is possible for both (i) and (ii).
+(4) Such a trip is possible neither for (i) nor for (ii).
+= 1
+~ The trip is a Hamiltonian cycle. In the 4 × 4 grid (i), go along the top row, snake down and back through the inner columns and return up the left column — a closed tour of all 16 cities exists. In (ii), the middle city and the left city each have only two roads, both to the top-left and bottom cities, so a cycle using both of them is top-left → middle → bottom → left → top-left, which closes before reaching the top-right city. Hence no such trip in (ii). Answer (1).
+
+Q 9 | ga | Analytical Aptitude
+The figure in Panel I below is a grid of cells with four rows and four columns. The numbers on the top and on the left represent the number of cells that are to be shaded in that column and row, respectively. Which one of the options shown in Panel II below represents the grid shaded correctly?
+! img/gate26-cs2-q009.png
+(1) (i)
+(2) (ii)
+(3) (iii)
+(4) (iv)
+= 2
+~ Required row counts are 3, 1, 2, 2 and every column needs 2. In (ii) the rows have 3 (columns 1, 3, 4), 1 (column 2), 2 (columns 3, 4) and 2 (columns 1, 2), and each column has exactly 2 shaded cells. (i) has 2 shaded cells in row 2, (iii) has 2 in row 2 and 3 in column 3, and (iv) has 3 in row 4. Answer (2) (ii).
+
+Q 10 | ga | Quantitative Aptitude
+An unbiased six-faced dice whose faces are marked with numbers 1, 2, 3, 4, 5, and 6 is rolled twice in succession and the number on the top face is recorded each time. The probability that the sum of the two recorded numbers is a prime number is ________
+(1) 3/36
+(2) 13/36
+(3) 15/36
+(4) 19/36
+= 3
+~ There are 36 equally likely ordered outcomes; possible prime sums are 2, 3, 5, 7, 11. Ways: sum 2 → 1, sum 3 → 2, sum 5 → 4, sum 7 → 6, sum 11 → 2. Total = 1 + 2 + 4 + 6 + 2 = 15. Probability = 15/36. Answer (3).
+
+Q 11 | em | Discrete Mathematics
+For two different persons x and y, the predicate M(x, y) denotes that x knows y. Consider the following statement. There is a person who does not know anyone else, but that person is known by everyone else. Which one of the following expressions represents the above statement?
+(1) (∃y)(∀x) ((x ≠ y) → (M(x, y) ∧ ¬M(y, x)))
+(2) (∀y)(∃x) ((x ≠ y) → (M(x, y) ∧ ¬M(y, x)))
+(3) (∃y)(∃x) ((x ≠ y) → (M(x, y) ∧ ¬M(y, x)))
+(4) (∀y)(∀x) ((x ≠ y) → (M(x, y) ∧ ¬M(y, x)))
+= 1
+~ "There is a person" gives an outer ∃y; "everyone else" gives ∀x restricted by x ≠ y. For every other x we need x knows y, M(x, y), and y does not know x, ¬M(y, x). So (∃y)(∀x)((x ≠ y) → (M(x, y) ∧ ¬M(y, x))). The other options put ∀ on y or ∃ on x, changing the meaning. Answer (1).
+
+Q 12 | cs | Programming & Data Structures
+The set T represents various traversals over binary tree. The set S represents the order of visiting nodes during a traversal.
+T: I: Inorder ; II: Preorder ; III: Postorder
+S: L: left subtree, node, right subtree ; M: node, left subtree, right subtree ; N: left subtree, right subtree, node
+Which one of the following is the correct match from T to S ?
+(1) I – L, II – M, III – N
+(2) I – M, II – L, III – N
+(3) I – N, II – M, III – L
+(4) I – L, II – N, III – M
+= 1
+~ The prefix tells where the node is visited. Inorder visits the node in between: left, node, right (L). Preorder visits the node first: node, left, right (M). Postorder visits it last: left, right, node (N). Answer (1).
+
+Q 13 | cs | Theory of Computation
+Which one of the following statements is equivalent to the following assertion? Turing machine M decides the language L ⊆ {0,1}*
+(1) Turing machine M halts on all input strings in {0,1}*
+(2) Turing machine M accepts all input strings in L
+(3) Turing machine M rejects all input strings in {0,1}* − L
+(4) Turing machine M accepts all input strings in L and rejects all input strings in {0,1}* − L
+= 4
+~ A decider must halt on every input with the correct verdict. (1) says it halts but not with which answer; (2) alone only says M recognises at least L; (3) alone says nothing about strings in L. Deciding means accepting every string of L and rejecting (halting) on every string outside L, which is (4). Answer (4).
+
+Q 14 | em | Probability & Statistics
+The probability density function f(x) of a random variable X which takes real values is f(x) = (1/(3√(2π))) exp(−x²/18), x ∈ (−∞, +∞). Which one of the following statements is correct about the random variable X ?
+(1) X is an exponential random variable
+(2) X is a normal random variable
+(3) X is a Poisson random variable
+(4) X is a uniform random variable
+= 2
+~ The normal density is (1/(σ√(2π))) exp(−(x − μ)²/(2σ²)). Matching gives μ = 0 and σ = 3, since 2σ² = 18. The support is all real numbers, unlike exponential (x ≥ 0) or Poisson (integers), and the density is not constant (not uniform). X ~ N(0, 9). Answer (2).
+
+Q 15 | cs | Databases
+In the context of DBMS, consider the two sets T and S given below.
+T: I: Logical schema ; II: Physical schema ; III: External schema
+S: L: Views ; M: File organization and indexes ; N: Relations
+Which one of the following is the correct match from T to S ?
+(1) I – L, II – M, III – N
+(2) I – M, II – L, III – N
+(3) I – N, II – M, III – L
+(4) I – N, II – L, III – M
+= 3
+~ In the three-schema architecture, the logical (conceptual) schema describes the stored relations. The physical schema describes how they are stored: file organisation and indexes. The external schema describes what each user sees: views. So I – N, II – M, III – L. Answer (3).
+
+Q 16 | cs | Digital Logic
+Which one of the following options is not a property of Boolean Algebra? Note: + is OR operation, . is AND operation, and ′ is NOT operation
+(1) a + b = b + a
+(2) a . a′ = 1
+(3) a + a′ = 1
+(4) a . b = b . a
+= 2
+~ OR and AND are commutative, so (1) and (4) hold. The complement laws are a + a′ = 1 and a . a′ = 0. So (3) holds, but a . a′ = 1 is false (with a = 1, 1 . 0 = 0). Answer (2).
+
+Q 17 | cs | Programming & Data Structures
+In C runtime environment, which one of the following is stored in heap?
+(1) A static variable declared inside a function
+(2) An array of integers declared inside a function
+(3) A dynamically allocated array of integers created using malloc() function call
+(4) Return address of a function
+= 3
+~ Static variables live in the data/BSS segment. Local (automatic) arrays and return addresses live in the function's stack frame. Memory obtained with malloc() at run time comes from the heap. Answer (3).
+
+Q 18 | cs | Computer Organization & Architecture
+Consider the following two statements about interrupt handling mechanisms in a CPU.
+S1: In non-vectored interrupt mechanism, it usually takes more time to start the Interrupt Service Routine (ISR) when compared to that in a vectored interrupt mechanism.
+S2: In daisy-chain interrupt mechanism, the CPU polls all the input devices individually to determine the source of the interrupt.
+Which one of the following options is correct with respect to S1 and S2 ?
+(1) Both S1 and S2 are true
+(2) Both S1 and S2 are false
+(3) S1 is true and S2 is false
+(4) S1 is false and S2 is true
+= 3
+~ In a vectored scheme the device supplies the ISR address directly; in a non-vectored scheme the CPU jumps to a fixed location and software must find the source, so ISR start is slower: S1 true. In a daisy chain the interrupt-acknowledge signal passes serially through the devices in hardware and the first requesting device puts its vector on the bus. The CPU does not poll each device, so S2 is false. Answer (3).
+
+Q 19 | cs | Programming & Data Structures
+Consider the following three ANSI-C programs, P1, P2, and P3.
+P1:
+#include <stdio.h>
+int a=5;
+int main(){
+  int a=7;
+  return(0);
+}
+P2:
+#include <stdio.h>
+int main(){
+  int a=5;
+  int a=7;
+  return(0);
+}
+P3:
+#include <stdio.h>
+int main(){
+  int a=5;
+  float a=7;
+  return(0);
+}
+Which one of the following statements is true?
+(1) Only P1 will compile without any error
+(2) Only P2 will compile without any error
+(3) Only P3 will compile without any error
+(4) All three programs P1, P2, and P3 will compile without any error
+= 1
+~ In P1 the global a and the local a are in different scopes, so the local one simply shadows the global: legal. In P2 the same identifier a is defined twice in the same block scope: redefinition error. In P3 a is redefined in the same block with a different type: conflicting-types error. Only P1 compiles. Answer (1).
+
+Q 20 | cs | Databases
+Consider concurrent execution of two transactions T1 and T2 in a DBMS, both of which access a data object A. For these two transactions to not conflict on A, which one of the following statements must be true?
+(1) Both T1 and T2 only read A
+(2) T1 reads A and T2 writes A
+(3) T1 writes A and T2 reads A
+(4) Both T1 and T2 write A
+= 1
+~ Two operations on the same item conflict if they belong to different transactions and at least one of them is a write. Read–write, write–read and write–write pairs are conflicts. Only when both transactions just read A is there no conflict. Answer (1).
+
+Q 21 | cs | Computer Networks
+Consider a file of size 4 million bytes being transferred between two hosts connected via a path consisting of three consecutive links of bandwidth 2 Mbps, 500 kbps, and 1 Mbps, respectively. All processing delays and propagation delays are negligible. Assume that there is no other background traffic over the path and no other additional overhead to transfer the file. Which one of the following is the total time (in seconds) to transfer the file? Note: 1M = 10⁶, 1k = 10³
+(1) 731
+(2) 64
+(3) 8
+(4) 16
+= 2
+~ With the data flowing continuously along the path, end-to-end throughput is limited by the slowest link, the bottleneck. Bottleneck = min(2 Mbps, 500 kbps, 1 Mbps) = 500 kbps. File size = 4 × 10⁶ × 8 = 32 × 10⁶ bits. Time = 32 × 10⁶ / (5 × 10⁵) = 64 s. Answer (2).
+
+Q 22 | cs | Computer Networks
+Which one of the following protocols may need to broadcast some of its messages?
+(1) SMTP
+(2) FTP
+(3) DHCP
+(4) HTTP
+= 3
+~ SMTP, FTP and HTTP run over TCP connections to a known server, so they are always unicast. A DHCP client starts without an IP address and does not know the server. So it broadcasts DHCPDISCOVER (and DHCPREQUEST) to 255.255.255.255, and servers may broadcast replies. Answer (3).
+
+Q 23 | cs | Operating Systems
+Which one of the following CPU scheduling algorithms cannot be preemptive?
+(1) Shortest Remaining Time First (SRTF) Scheduling
+(2) First Come First Serve (FCFS) Scheduling
+(3) Round Robin Scheduling
+(4) Priority Scheduling
+= 2
+~ SRTF is the preemptive form of SJF, Round Robin preempts at every time quantum, and priority scheduling has a preemptive version. FCFS runs each process to completion (or until it blocks) in arrival order and never takes the CPU away. So FCFS is inherently non-preemptive. Answer (2).
+
+Q 24 | cs | Algorithms
+Consider the following functions, where n is a positive integer. n^(1/3), log(n), log(n!), 2^(log(n)) Which one of the following options lists the functions in increasing order of asymptotic growth rate? Note: Assume the base of log to be 2.
+(1) log(n), n^(1/3), 2^(log(n)), log(n!)
+(2) n^(1/3), log(n), log(n!), 2^(log(n))
+(3) log(n), n^(1/3), log(n!), 2^(log(n))
+(4) 2^(log(n)), n^(1/3), log(n), log(n!)
+= 1
+~ With base-2 logs, 2^(log n) = n. By Stirling, log(n!) = Θ(n log n). Any positive power of n beats log n, so log n < n^(1/3). Order: log n < n^(1/3) < n = 2^(log n) < n log n = log(n!). Answer (1).
+
+Q 25 | cs | Algorithms
+(One or more options correct) Which of the following can be recurrence relation(s) corresponding to an algorithm with time complexity Θ(n)?
+(1) T(n) = T(n − 1) + 1, T(1) = 1
+(2) T(n) = 2T(n/2) + 1, T(1) = 1
+(3) T(n) = 2T(n/2) + n, T(1) = 1
+(4) T(n) = T(n − 1) + n, T(1) = 1
+= 1,2
+~ (1) unrolls to T(n) = n: Θ(n). (2): Master theorem with a = 2, b = 2, n^(log₂2) = n dominating f(n) = 1, so Θ(n) (exactly 2n − 1). (3): f(n) = n equals n^(log₂2), so Θ(n log n). (4) sums 1 + 2 + … + n = Θ(n²). Answer (1) and (2).
+
+Q 26 | em | Discrete Mathematics
+(One or more options correct) Let R be a binary relation on the set {1, 2, … , 10}, where (x, y) ∈ R if the product of x and y is square of an integer. Which of the following properties is/are satisfied by R?
+(1) Reflexive
+(2) Symmetric
+(3) Transitive
+(4) Antisymmetric
+= 1,2,3
+~ Reflexive: x·x = x² is a square. Symmetric: xy = yx. Transitive: if xy = a² and yz = b², then xz·y² = (ab)², so xz = (ab/y)² is a rational square that is an integer, hence a perfect square. Not antisymmetric: (1, 4) and (4, 1) are both in R but 1 ≠ 4. Answer (1), (2), (3).
+
+Q 27 | em | Calculus
+(One or more options correct) For a real number a, let I(a) = ∫₋₁¹ (3x² − ax + 1) dx. Which of the following statements is/are true?
+(1) The value of I(a) is independent of the value of a
+(2) The value of I(a) can vary with the value of a
+(3) There exists a ∈ (−∞, +∞) such that I(a) is a positive real number
+(4) There exists a ∈ (−∞, +∞) such that I(a) is a negative real number
+= 1,3
+~ The term −ax is odd, so its integral over the symmetric interval [−1, 1] is 0. I(a) = ∫₋₁¹ (3x² + 1) dx = [x³ + x]₋₁¹ = 2 − (−2) = 4 for every a. So I(a) is independent of a and always positive (4 > 0); it never varies and is never negative. Answer (1) and (3).
+
+Q 28 | cs | Digital Logic
+(One or more options correct) In a system, numbers are represented using 4-bit two’s complement form. Consider four numbers N1 = 1011, N2 = 1101, N3 = 1010 and N4 = 1001 in the system. Which of the following operations will result in arithmetic overflow?
+(1) N1 + N2
+(2) N2 + N3
+(3) N3 − N4
+(4) N1 + N4
+= 2,4
+~ 4-bit two's complement covers −8 to +7. N1 = −5, N2 = −3, N3 = −6, N4 = −7. N1 + N2 = −8 (fits); N2 + N3 = −9 (overflow); N3 − N4 = −6 + 7 = 1 (fits); N1 + N4 = −12 (overflow). Answer (2) and (4).
+
+Q 29 | cs | Compiler Design
+(One or more options correct) Which of the following grammars is/are ambiguous?
+(1) S → aSb | ϵ
+(2) E → E + E | E ∗ E | id
+(3) S → aS | Sa | ϵ
+(4) S → aS | ϵ
+= 2,3
+~ (1) generates aⁿbⁿ with each string having exactly one derivation, so it is unambiguous; (4) generates a* with a unique right-recursive tree. (2) is ambiguous: id + id ∗ id has two parse trees (+ at the root or ∗ at the root). (3) is ambiguous: "a" has the trees S → aS → a(ϵ) and S → Sa → (ϵ)a. Answer (2) and (3).
+
+Q 30 | cs | Programming & Data Structures
+(Numerical answer) The keys 5, 28, 19, 15, 26, 33, 12, 17, 10 are inserted into a hash table using the hash function h(k) = k mod 9. The collisions are resolved by chaining. After all the keys are inserted, the length of the longest chain is __________. (answer in integer)
+= 3 to 3
+~ Compute k mod 9: 5→5, 28→1, 19→1, 15→6, 26→8, 33→6, 12→3, 17→8, 10→1. Slot 1 gets 28, 19, 10 (3 keys); slots 6 and 8 get 2 each; slots 3 and 5 get 1. Longest chain = 3.
+
+Q 31 | em | Linear Algebra
+(Numerical answer) Consider the system of linear equations given below. ax + y = b ; 16x + ay = 24 Suppose the values of a and b are chosen such that the system of linear equations produce multiple solutions. Then the product of a and b is __________. (answer in integer)
+= 24 to 24
+~ Multiple solutions need the two equations to be proportional: a/16 = 1/a = b/24. From a/16 = 1/a, a² = 16, so a = ±4. From 1/a = b/24, b = 24/a: a = 4 gives b = 6 and a = −4 gives b = −6. In both cases ab = 24.
+
+Q 32 | cs | Algorithms
+(Numerical answer) Consider an array A = [10, 7, 8, 19, 41, 35, 25, 31]. Suppose the merge sort algorithm is executed on array A to sort it in increasing order. The merge sort algorithm will carry out a total of 7 merge operations. A merge operation on sorted left array L and sorted right array R is said to be void if the output of the merge operation is the elements of array L followed by the elements of array R. The number of void merge operations among these 7 merge operations is __________. (answer in integer)
+= 3 to 3
+~ A merge is void exactly when max(L) < min(R). Level 1: [10]+[7] no, [8]+[19] void, [41]+[35] no, [25]+[31] void. Level 2: [7,10]+[8,19] no (10 > 8), [35,41]+[25,31] no. Level 3: [7,8,10,19]+[25,31,35,41] void (19 < 25). Total void merges = 3.
+
+Q 33 | cs | Computer Networks
+(Numerical answer) If an IP network uses a subnet mask of 255.255.240.0, the maximum number of IP addresses that can be assigned to network interfaces is __________. (answer in integer)
+= 4094 to 4094
+~ 255.255.240.0 = 11111111.11111111.11110000.00000000, a /20 mask. Host bits = 32 − 20 = 12, giving 2¹² = 4096 addresses. The all-0s (network) and all-1s (broadcast) addresses cannot be assigned. Assignable = 4096 − 2 = 4094.
+
+Q 34 | cs | Digital Logic
+(Numerical answer) The 32-bit IEEE 754 single precision representation of a number is 0xC2710000. The number in decimal representation is ________. (rounded off to two decimal places)
+= -60.25 to -60.25
+~ 0xC2710000 = 1100 0010 0111 0001 0000 … in binary. Sign = 1 (negative); exponent = 10000100 = 132, so the power is 132 − 127 = 5. Fraction = 1110001000…, value = 1.1110001₂ × 2⁵ = 111100.01₂. 111100.01₂ = 60 + 0.25 = 60.25, so the number is −60.25.
+
+Q 35 | cs | Compiler Design
+(Numerical answer) A lexical analyzer uses the following token definitions
+letter → [A−Za−z]
+digit → [0−9]
+id → letter (letter | digit)*
+number → digit+
+ws → (blank | tab | newline)+
+For the string given below,
+x1 23mm 78 y 7z zz5 14A 8H AaYcD
+the number of tokens (excluding ws) that will be produced by the lexical analyzer is __________. (answer in integer)
+= 13 to 13
+~ The lexer takes the longest match; an id must start with a letter, so a digit run followed by letters splits into a number and an id. x1 → id (1); 23mm → 23, mm (2); 78 → 1; y → 1; 7z → 7, z (2); zz5 → id (1); 14A → 14, A (2); 8H → 8, H (2); AaYcD → id (1). Total = 1 + 2 + 1 + 1 + 2 + 1 + 2 + 2 + 1 = 13.
+
+Q 36 | em | Discrete Mathematics
+Consider a complete graph Kₙ with n vertices (n > 4). Note that multiple spanning trees can be constructed over Kₙ. Each of these spanning trees is represented as a set of edges. The Jaccard coefficient between any two sets is defined as the ratio of the size of the intersection of the two sets to the size of the union of the two sets. Which one of the following options gives the lowest possible value for the Jaccard coefficient between any two spanning trees of Kₙ ?
+(1) 1/n
+(2) 1/(2n − 3)
+(3) 0
+(4) 1/(n − 1)
+= 3
+~ The Jaccard coefficient is 0 exactly when the two trees share no edge. Kₙ has n(n − 1)/2 edges, at least the 2(n − 1) needed for two disjoint trees when n ≥ 4, and such trees really exist. Example for n = 5: the Hamiltonian paths 1-2-3-4-5 and 3-1-4-2-5 have no common edge; similar zig-zag paths work for larger n. Their intersection is empty, so the coefficient is 0/(2n − 2) = 0, the lowest possible. Answer (3).
+
+Q 37 | cs | Algorithms
+Let G be a weighted directed acyclic graph with m edges and n vertices. Given G and a source vertex s in G, which one of the following options gives the worst case time complexity of the fastest algorithm to find the lengths of shortest paths from s to all vertices that are reachable from s in G?
+(1) Θ(m + n)
+(2) Θ(m + n log(n))
+(3) Θ(nm)
+(4) Θ(n³)
+= 1
+~ In a DAG, a topological sort takes Θ(m + n). Relaxing the out-edges of each vertex in topological order gives correct shortest distances (even with negative weights), since every predecessor is final first. Each edge is relaxed once, so the total is Θ(m + n), better than Dijkstra or Bellman–Ford. Answer (1).
+
+Q 38 | cs | Algorithms
+Consider an array A of integers of size n. The indices of A run from 1 to n. An algorithm is to be designed to check whether A satisfies the condition given below. ∀i, j ∈ {1, … , n − 1} such that i > j, (A[i + 1] − A[i]) > (A[j + 1] − A[j]) Which one of the following gives the worst case time complexity of the fastest algorithm that can be designed for the problem?
+(1) Θ(n)
+(2) Θ(log(n))
+(3) Θ(n log(n))
+(4) Θ(n²)
+= 1
+~ Let dᵢ = A[i + 1] − A[i]. The condition says the sequence d₁, …, dₙ₋₁ is strictly increasing. That holds iff dᵢ₊₁ > dᵢ for every consecutive pair (transitivity), so one left-to-right pass of n − 2 comparisons suffices. Every element can affect the answer, so Ω(n) is also needed. Answer (1) Θ(n).
+
+Q 39 | cs | Algorithms
+Consider a table T, where the elements T[i][j], 0 ≤ i, j ≤ n, represent the cost of the optimal solutions of different subproblems of a problem that is being solved using a dynamic programming algorithm. The recursive formulation to compute the table entries is as follows:
+T[0][k] = T[k][0] = 1 for k = 0, 1, 2, … , n
+T[i][j] = 2T[i − 1][j] + 3T[i][j − 1] for 1 ≤ i, j ≤ n
+Consider the following two algorithms to compute entries of T. Assume that for both the algorithms, for all 0 ≤ i, j ≤ n, T[i][j] has been initialized to 1.
+Algorithm B1: For i = 1, 2, … , n
+                  For j = 1, 2, … , n
+                      T[i][j] = 2T[i − 1][j] + 3T[i][j − 1]
+Algorithm B2: For s = 2, 3, … , 2n
+                  For i = 1, 2, … , n
+                      For j = 1, 2, … , n
+                          If (i + j == s)
+                              T[i][j] = 2T[i − 1][j] + 3T[i][j − 1]
+Algorithm Bₖ, k ∈ {1,2} is said to be correct if and only if it calculates the correct values of T[i][j], for all 0 ≤ i, j ≤ n, (as per the recursive formulation) at the end of the execution of the algorithm Bₖ. Which one of the following statements is true?
+(1) Both algorithms B1 and B2 are correct
+(2) Algorithm B1 is correct, but algorithm B2 is incorrect
+(3) Algorithm B2 is correct, but algorithm B1 is incorrect
+(4) Both algorithms B1 and B2 are incorrect
+= 1
+~ T[i][j] needs T[i − 1][j] and T[i][j − 1], and the boundary row/column are already 1. B1 (row-major): T[i − 1][j] was finished in the previous row and T[i][j − 1] earlier in the same row, so every value used is final. B2 fills anti-diagonals i + j = s in increasing s; both dependencies have index sum s − 1, already computed (or boundary). Each cell is computed exactly once from correct values in both orders. Answer (1).
+
+Q 40 | cs | Digital Logic
+Consider the following 4-variable Boolean function F(A, B, C, D) = Σm(0, 1, 2, 3, 8, 9, 10, 11) Consider A as MSB, D as LSB. Which one of the following options represents the minimal sum of products form for the above function? Note: + is OR operation, . is AND operation, ′ is NOT operation
+(1) A′ + B′ + C′ + D′
+(2) B′
+(3) A′ . B′ + A . B
+(4) A′
+= 2
+~ Write the minterms as ABCD: 0–3 are 00xx and 8–11 are 10xx. So F = 1 exactly when B = 0, whatever A, C, D are (8 minterms = an 8-cell K-map group). Minimal SOP: F = B′. Answer (2).
+
+Q 41 | cs | Compiler Design
+Consider the canonical LR(0) parsing of the grammar below using terminals {a, b, c} and non-terminals {A, B, C, S} with S as the start symbol.
+S → ACB
+A → aA | ϵ
+C → cC | ϵ
+B → bB | b
+Which one of the following options gives the number of shift-reduce conflicts that will occur in the LR(0) ACTION table?
+(1) 2
+(2) 3
+(3) 4
+(4) 5
+= 4
+~ An LR(0) state with a complete item reduces on every terminal, so a shift in it is a conflict. I0 = {S′→·S, S→·ACB, A→·aA, A→·}: shift a vs reduce A→ϵ (1). goto(I0, a) = {A→a·A, A→·aA, A→·}: same clash on a (2). goto(I0, A) = {S→A·CB, C→·cC, C→·}: shift c vs reduce C→ϵ (3); goto(·, c) = {C→c·C, C→·cC, C→·} (4). goto(·, b) = {B→b·B, B→b·, B→·bB, B→·b}: shift b vs reduce B→b (5). The other states hold a single complete item, so total = 5. Answer (4).
+
+Q 42 | cs | Databases
+In the context of schema normalization in relational DBMS, consider a set F of functional dependencies. The set of all functional dependencies implied by F is called the closure of F. To compute the closure of F, Armstrong’s Axioms can be applied. Consider X, Y, and Z as sets of attributes over a relational schema. The three rules of Armstrong’s Axioms are described as follows.
+Reflexivity: If Y ⊆ X, then X → Y
+Augmentation: If X → Y, then XZ → YZ for any Z
+Transitivity: If X → Y and Y → Z, then X → Z
+The additional rule of Union is defined as follows.
+Union: If X → Y and X → Z, then X → YZ
+It can be proved that the additional rule of Union is also implied by the three rules of Armstrong’s Axioms. Listed below are four combinations of these three rules. Which one of these combinations is both necessary and sufficient for the proof ?
+(1) Reflexivity, Augmentation, and Transitivity
+(2) Reflexivity and Augmentation
+(3) Transitivity
+(4) Augmentation and Transitivity
+= 4
+~ From X → Y, augment with X: X → XY (XX = X). From X → Z, augment with Y: XY → YZ. Transitivity on X → XY and XY → YZ gives X → YZ. The proof uses augmentation and transitivity only; reflexivity is not needed, and neither of the two can be dropped. Answer (4).
+
+Q 43 | cs | Computer Networks
+Consider the transmission of data bits 110001011 over a link that uses Cyclic Redundancy Check (CRC) code for error detection. If the generator bit pattern is given to be 1001, which one of the following options shows the remainder bit pattern appended to the data bits before transmission?
+(1) 011
+(2) 101
+(3) 000
+(4) 100
+= 4
+~ The generator 1001 has degree 3, so append three 0s: 110001011000, and find the remainder mod 1001 (XOR division). Since 1001 = x³ + 1, x³ ≡ 1, so the remainder is the XOR of the 3-bit groups of the padded message. 110 ⊕ 001 ⊕ 011 ⊕ 000 = 111 ⊕ 011 = 100. Long division by 1001 gives the same remainder 100, and the frame sent is 110001011100. Answer (4).
+
+Q 44 | cs | Computer Organization & Architecture
+Consider a processor that has 16 general purpose registers and it uses 2-byte instruction format for all its instructions. Variable-sized opcodes are permitted. There are three different types of instructions; M-type, R-type, and C-type. Each M-type instruction has 2 register operands and a 6-bit immediate operand. Each R-type instruction has 3 register operands. Each C-type instruction has a register operand and a 6-bit offset value. If there are 2 unique M-type opcodes and 7 unique R-type opcodes, which one of the following options gives the maximum number of unique opcodes possible for C-type instructions?
+(1) 8
+(2) 4
+(3) 64
+(4) 16
+= 2
+~ Instruction = 16 bits and a register field = 4 bits (16 registers), so use expanding opcodes. M-type: 4 + 4 + 6 = 14 operand bits leave a 2-bit opcode: 4 patterns, 2 used, 2 left. R-type: 12 operand bits leave 4 opcode bits; the 2 free prefixes give 2 × 4 = 8 codes, 7 used, 1 left. C-type: 4 + 6 = 10 operand bits leave 6 opcode bits; the 1 free 4-bit prefix extends by 2 bits into 2² = 4 codes. Answer (2) 4.
+
+Q 45 | cs | Compiler Design
+Consider the control flow graph given below.
+! img/gate26-cs2-q045.png
+Which one of the following options is the set of live variables at the exit point of each basic block?
+(1) B1:{a, b, c, e, f}, B2:{d, e}, B3:{b, c, e, f}, B4:∅
+(2) B1:∅, B2:{d, e}, B3:{a, c, f}, B4:∅
+(3) B1:{a, b, c, e, f}, B2:{d, e}, B3:{c, e, f}, B4:∅
+(4) B1:∅, B2:{d, e, f}, B3:{a, b, c, e, f}, B4:∅
+= 1
+~ Use backward liveness: OUT(B) = ∪ IN(successors), IN(B) = USE ∪ (OUT − DEF). Edges: B1→B2, B1→B3, B3→B1, B2→B4→EXIT. OUT(B4) = ∅, IN(B4) = {d, e}; OUT(B2) = {d, e}, IN(B2) = {a, e}. Iterating the loop: IN(B1) = {b, c} ∪ (OUT(B1) − {a}), IN(B3) = {a, f} ∪ (OUT(B3) − {e}). This converges to IN(B1) = {b, c, e, f}, IN(B3) = {a, b, c, f}, so OUT(B1) = IN(B2) ∪ IN(B3) = {a, b, c, e, f} and OUT(B3) = IN(B1) = {b, c, e, f}. Answer (1).
+
+Q 46 | cs | Databases
+An index in a DBMS is said to be dense if an index entry appears for every search-key value in the indexed file. Otherwise it is called a sparse index. Consider the following two statements.
+S1: A hash index must be a dense index
+S2: A B+ tree index can be a sparse index
+Which one of the following options is correct?
+(1) Both S1 and S2 are true
+(2) Both S1 and S2 are false
+(3) S1 is true and S2 is false
+(4) S1 is false and S2 is true
+= 1
+~ A hash index finds a record only by hashing its exact key value, and it keeps no order, so it cannot skip keys. Every search-key value needs its own entry: a hash index is always dense, S1 true. A B+ tree on a file sorted on the search key (clustered) can store one entry per data block, with range search finding the rest. So it can be sparse: S2 true. Answer (1).
+
+Q 47 | cs | Theory of Computation
+(One or more options correct) Consider the following two finite automata D₁ and D₂.
+! img/gate26-cs2-q047.png
+Which of the following statements is/are true?
+(1) L(D₁) = L(D₂)
+(2) L(D₁) is a proper subset of L(D₂)
+(3) L(D₁) ∩ L(D₂) = { ϵ}
+(4) (L(D₁) ∪ L(D₂))* consists of all strings in {0,1}* whose length is divisible by 3
+= 3,4
+~ In each automaton every cycle through the accepting start state has length 3. D₁'s loops spell 000, 001, 010 and 101, so L(D₁) = {000, 001, 010, 101}*. D₂'s loops spell 011, 111, 100 and 110, so L(D₂) = {011, 111, 100, 110}*. The two sets of 3-letter blocks are disjoint, and a string is cut into 3-blocks in only one way. So a non-empty string cannot be in both: L(D₁) ∩ L(D₂) = {ϵ}, and (1), (2) fail. Together the blocks are all 8 strings of length 3, so (L(D₁) ∪ L(D₂))* = ({0,1}³)*, exactly the strings with length divisible by 3. Answer (3) and (4).
+
+Q 48 | cs | Theory of Computation
+(One or more options correct) Let Σ = {a, b, c, d} and let L = {aⁱ bʲ cᵏ dˡ ∣ i, j, k, ℓ ≥ 0}. Which of the following constraints ensure(s) that the language L is context-free?
+(1) i + k = j + ℓ
+(2) i = k and j = ℓ
+(3) i = ℓ and j = k
+(4) i + j = k + ℓ
+= 1,3,4
+~ A PDA's stack can match counts only in nested (last-in, first-out) order. (1) needs one signed counter: a and c add 1, b and d subtract 1, ending at 0; a PDA keeps the sign with two kinds of stack symbol, so it is CFL. (3) is nested: push a's, push b's, pop b's with c's, pop a's with d's (S → aSd | T, T → bTc | ϵ). (4): push for a and b, pop for c and d, so it is CFL. (2) asks for crossing matches a–c and b–d; the pumping lemma shows aⁿbⁿcⁿdⁿ-type strings cannot be pumped, so it is not CFL. Answer (1), (3), (4).
+
+Q 49 | cs | Programming & Data Structures
+(One or more options correct) Consider a binary search tree (BST) with n leaf nodes (n > 0). Given any node V, the key present in the node is denoted as Val(V). All the keys present in the given BST are distinct. The keys belong to the set of real numbers. For a node V, let Suc(V) denote the node that is its inorder successor. If a node V does not have an inorder successor, then Suc(V) is NULL. As there are no duplicates, if Suc(V) is not NULL, then Val(V) < Val(Suc(V)). Corresponding to every leaf node Lᵢ that has a non-NULL Suc(Lᵢ), a new key kᵢ with the following property is to be inserted into the BST. Val(Lᵢ) < kᵢ < Val(Suc(Lᵢ)) Let K represent the list of all such new keys to be inserted into the BST. Which of the following statements is/are true?
+(1) K cannot have any duplicates
+(2) K will have at least one element
+(3) After inserting all keys from K, the height of the BST can increase at most by one
+(4) Number of nodes in the BST will double after inserting all keys from K
+= 1,3
+~ Each kᵢ lies strictly between two keys that are consecutive in sorted order. Different leaves give different, non-overlapping gaps, so the kᵢ are distinct: (1) true. If the only leaf is the maximum key (a single node, or a right-going chain), there is no successor and K is empty: (2) false. A key between leaf Lᵢ and its successor is inserted as the right child of Lᵢ (Lᵢ has no right subtree), so every new node hangs one level below an old leaf: (3) true. Only leaves get new keys, at most n of them, so the node count does not generally double: (4) false. Answer (1) and (3).
+
+Q 50 | cs | Programming & Data Structures
+(One or more options correct) Consider a stack S and a queue Q. Both of them are initially empty and have the capacity to store ten elements each. The elements 1, 2, 3, 4, and 5 arrive one by one, in that order. When an element arrives, it is assigned either to S (pushed on S) or to Q (enqueued to Q). Once all the five elements are stored, the output is generated in two steps. First, stack S is emptied by popping all elements. Then queue Q is emptied by dequeueing all elements. The output obtained by following this process is 4 3 1 2 5. Given the output, the objective is to predict whether an element was assigned to S or Q. Which of the following options is/are possible valid assignment(s) of the elements? Note: In the options, the notation xS denotes that element x was assigned to S and yQ denotes that element y was assigned to Q.
+(1) 1S, 2Q, 3S, 4S, 5Q
+(2) 1Q, 2Q, 3S, 4S, 5Q
+(3) 1Q, 2Q, 3Q, 4S, 5S
+(4) 1S, 2S, 3S, 4Q, 5Q
+= 1,2
+~ The output is (stack elements in decreasing order) followed by (queue elements in increasing order). Split 4 3 1 2 5 into a decreasing prefix and an increasing suffix: either S = {4, 3, 1}, Q = {2, 5} or S = {4, 3}, Q = {1, 2, 5}. (1) gives pops 4, 3, 1 then dequeues 2, 5. (2) gives pops 4, 3 then 1, 2, 5. (3) gives 5 4 1 2 3 and (4) gives 3 2 1 4 5. Answer (1) and (2).
+
+Q 51 | cs | Operating Systems
+(One or more options correct) Consider three processes P1, P2, and P3 running identical code, as shown in the pseudocode below. A and B are two binary semaphores initialized to 1 and 0, respectively. X is a shared variable initialized to 0. Each line in the pseudocode is executed atomically.
+Pseudocode of P1, P2, and P3
+Wait(A);
+Print(*);
+X = X+1;
+If (X == 2)
+   {
+      Print($);
+      Signal(B);
+   }
+Signal(A);
+Wait(B);
+Print(#);
+Signal(B);
+Assume that any of the three processes can start to execute first and context switching can happen between these processes at any arbitrary time and in any arbitrary order. Which of the following patterns is/are possible to be generated as an outcome of the execution of these three processes?
+(1) **$*###
+(2) **$#*##
+(3) **$##*#
+(4) ***$###
+= 1,2,3
+~ Wait(A) to Signal(A) is a critical section, so each * and its X++ run alone. The process that makes X = 2 prints $ inside that same section, so $ comes right after the second *; ***$ is impossible and (4) fails. B starts at 0 and is first signalled after $, so every # comes after $. Each # is followed by Signal(B), letting the next waiter go. After $, the third process's * can come before any # (1), after one # (2) or after two #s (3). All three of those are possible. Answer (1), (2), (3).
+
+Q 52 | cs | Computer Organization & Architecture
+(One or more options correct) Consider a system with a processor and a 4 KB direct mapped cache with block size of 16 bytes. The system has a 16 MB physical memory. Four words P, Q, R, and S are accessed by the processor in the same order 10 times. That is, there are a total of 40 memory references in the sequence P, Q, R, S, P, Q, R, S,… Assume that the cache memory is initially empty. The physical addresses of the words are given below (1 word = 1 byte). P: 0x845B32, Q: 0x845B26, R: 0x845B36, S: 0x846B32 Which of the following statements is/are true? Note: 1K = 2¹⁰ and 1M = 2²⁰
+(1) Every access to P results in a cache miss
+(2) Every access to R results in a cache hit
+(3) Every access to Q results in a cache miss
+(4) Except the first access to S, all subsequent accesses to S result in cache hits
+= 1,2
+~ 24-bit address = tag 12 | index 8 (256 lines) | offset 4. P = 845|B3|2, Q = 845|B2|6, R = 845|B3|6, S = 846|B3|2. P and R are in the same block (line B3, tag 845); S maps to line B3 with tag 846; Q alone uses line B2. In each round P misses (S evicted it, or the cache is cold), Q hits after its first miss, R hits on the block P just brought, and S misses and evicts that block. So P always misses and R always hits; Q and S statements are false. Answer (1) and (2).
+
+Q 53 | cs | Operating Systems
+(Numerical answer) To keep track of free blocks in a file system, one of the two approaches is generally used – using bitmaps (bit vectors) or using linked lists. Consider that the linked list approach is used to keep track of free blocks in a file system. Assume that the disk size is 16 GB, block size is 2 KB, and block numbers used are 32-bit long. A single pointer of size 4 bytes is used in each block of the list to point to the next block of the list. The number of blocks required to hold the free disk block numbers is ____________. (answer in integer) Note: 1K = 2¹⁰ and 1G = 2³⁰
+= 16417 to 16417
+~ Number of disk blocks = 2³⁴ / 2¹¹ = 2²³ = 8,388,608 (all may be free in the worst case). A 2 KB block holds 2048/4 = 512 four-byte entries; one is the next pointer, leaving 511 block numbers. Blocks needed = ⌈8,388,608 / 511⌉ = ⌈16416.06⌉. = 16417.
+
+Q 54 | cs | Operating Systems
+(Numerical answer) A system has a Translation Lookaside Buffer (TLB) that has a reach of 1 MB. TLB reach is defined as the total amount of physical memory that can be accessed through the TLB entries. The paging system uses pages of size 4 KB. The virtual address space is 64 GB and physical address space is 1 GB. If each TLB entry stores a 4-bit process id, page number, frame number, and a 2-bit control field, then the size of the TLB (in bytes) is ___________. (answer in integer) Note: 1K = 2¹⁰, 1M = 2²⁰, 1G = 2³⁰
+= 1536 to 1536
+~ Number of entries = reach / page size = 2²⁰ / 2¹² = 256. Page number bits = log₂(64 GB / 4 KB) = 36 − 12 = 24; frame number bits = 30 − 12 = 18. Entry = 4 + 24 + 18 + 2 = 48 bits = 6 bytes. TLB size = 256 × 6 = 1536 bytes.
+
+Q 55 | cs | Operating Systems
+(Numerical answer) Consider contiguous allocation of physical memory to processes using variable partitioning scheme. Suppose there are 8 holes in the memory of sizes 20 KB, 4 KB, 25 KB, 18 KB, 7 KB, 9 KB, 15 KB, and 12 KB. Assume that no two holes are adjacent. Two processes P1 of size 16 KB and P2 of size 9 KB arrive in that order, and they are allocated memory using the best-fit technique. After allocating space to P1 and P2, the number of holes of size less than 8 KB is ____________. (answer in integer) Note: 1K = 2¹⁰
+= 3 to 3
+~ Best fit picks the smallest hole that is large enough. P1 (16 KB): holes ≥ 16 are 20, 25, 18, so it takes 18, leaving a 2 KB hole. P2 (9 KB): the 9 KB hole fits exactly and disappears. Remaining holes: 20, 4, 25, 2, 7, 15, 12. Those below 8 KB: 4, 2, 7, so the count is 3.
+
+Q 56 | cs | Computer Organization & Architecture
+(Numerical answer) Consider a system with 1 MB physical memory and a word length of 1 byte. The system uses a direct mapped cache, with block numbers starting from 0. The word with physical address 0xA2C28 is mapped to the cache block number 176₁₀. The maximum possible size of the cache (in KB) for this configuration is ___________. (answer in integer) Note: 1K = 2¹⁰ and 1M = 2²⁰
+= 128 to 128
+~ Address (20 bits) = tag | index | offset, and the index field must equal 176 = 10110000₂ (at least 8 bits). 0xA2C28 = 1010 0010 1100 0010 1000. Taking 6 offset bits (64-byte blocks), the bits above are 10100010110000 = 10416, and 10416 mod 2¹¹ = 176, while mod 2¹² it is 2224 ≠ 176. No other offset gives 176 at all. So the largest cache has 2¹¹ lines × 64 B = 2¹⁷ B = 128 KB.
+
+Q 57 | cs | Computer Organization & Architecture
+(Numerical answer) A non-pipelined instruction execution unit that operates at 1.6 GHz clock takes an average of 5 clock cycles to complete the execution of an instruction. To improve the performance, the system was pipelined with a goal of achieving an average throughput of one instruction per clock cycle. However, it could operate only at 1.2 GHz due to pipeline overheads. While executing a program in the pipelined design, 30% of instructions encountered a stall of 2 cycles due to pipeline hazards. The speed-up obtained by the pipelined design over the non-pipelined one for this program is ___________. (rounded off to two decimal places) Note: 1G = 10⁹
+= 2.30 to 2.40
+~ Non-pipelined time per instruction = 5 cycles / 1.6 GHz = 3.125 ns. Pipelined CPI = 1 + 0.3 × 2 = 1.6, so time = 1.6 / 1.2 GHz = 1.333 ns. Speed-up = 3.125 / 1.333 = 2.34.
+
+Q 58 | cs | Computer Networks
+(Numerical answer) Consider a new TCP connection between a sender and a receiver. The receiver advertised window is constant at 48 KB, the maximum segment size (MSS) is 2 KB, and the slow start threshold for TCP congestion control is 16 KB. Assume that there are no timeouts or duplicate acknowledgements. The number of rounds of transmission required for the congestion control algorithm of the TCP connection to reach the congestion avoidance phase is ___________. (answer in integer) Note: 1K = 2¹⁰
+= 4 to 4
+~ Slow start begins with cwnd = 1 MSS = 2 KB and doubles every round (RTT). Rounds 1, 2, 3, 4 send cwnd = 2, 4, 8, 16 KB. cwnd reaches the threshold of 16 KB (8 MSS, below the 48 KB receiver window) in round 4. From there it grows linearly in congestion avoidance, so 4 rounds.
+
+Q 59 | cs | Digital Logic
+(Numerical answer) Consider the digital circuit shown below with two input lines A and B, two select lines S0 and S1, and an output line Y. The blocks Q and M represent active high 2:4 decoder and 4-to-1 multiplexer, respectively. Out of 16 possible input combinations, the number of combinations that produce Y=1 is ____________. (answer in integer) Note: One input combination is an instance of [A B S1 S0].
+! img/gate26-cs2-q059.png
+= 6 to 6
+~ Decoder outputs: D0 = A′B′ and D3 = AB. MUX inputs: I0 = D0, I1 = 0, I2 = 1, I3 = D3, selected by S1S0. S1S0 = 00: Y = A′B′, 1 combination (A = B = 0); S1S0 = 01: Y = 0, none. S1S0 = 10: Y = 1, all 4 AB values; S1S0 = 11: Y = AB, 1 combination. Total = 1 + 0 + 4 + 1 = 6.
+
+Q 60 | cs | Programming & Data Structures
+(Numerical answer) Consider the following ANSI-C program.
+#include <stdio.h>
+int main(){
+    int *ptr, a, b, c;
+    a=5; b=11; c=20;
+    ptr=&a; *ptr=c; ptr=&c;
+    a=*(&b); c=*ptr-a;
+    printf("%d",c);
+    return(0);
+}
+The output of this program is ____________. (answer in integer) Note: Assume that the program compiles and runs successfully.
+= 9 to 9
+~ Start with a = 5, b = 11, c = 20. ptr = &a; *ptr = c sets a = 20; then ptr = &c. a = *(&b) = b sets a = 11. c = *ptr − a = c − a = 20 − 11 = 9, and 9 is printed.
+
+Q 61 | cs | Programming & Data Structures
+(Numerical answer) Consider the following ANSI-C function.
+int func(int start, int end){
+    int length=end+1-start;
+    if((length<1)||(start<0)||(end<0)){ return(0); }
+    if(length%3==0){
+        return(func(start+1, end));
+    } else if(length%3==1){
+        return(1+func(start, end-1));
+    } else {
+        return(func(start+2, end));
+    }
+}
+The maximum possible value that can be returned from this function is ____________. (answer in integer) Note: Ignore syntax errors (if any) in the function.
+= 1 to 1
+~ Track only length L mod 3; only the L ≡ 1 branch adds 1. L ≡ 0 → L − 1 (≡ 2); L ≡ 2 → L − 2 (≡ 0); L ≡ 1 → 1 + call with L − 1 (≡ 0). Once L ≡ 0 the calls alternate ≡ 0 → ≡ 2 → ≡ 0 … with no more additions until length < 1 returns 0. So the +1 can be added at most once, at the very first call when L ≡ 1 (e.g. func(0, 0) = 1 + func(0, −1) = 1). Maximum = 1.
+
+Q 62 | em | Linear Algebra
+(Numerical answer) The determinant of a 4 × 4 matrix A is 3. The value of the determinant of 2A is ____________. (answer in integer)
+= 48 to 48
+~ Multiplying an n × n matrix by k multiplies each of its n rows by k, so det(kA) = kⁿ det(A). Here n = 4 and k = 2: det(2A) = 2⁴ × 3 = 16 × 3 = 48.
+
+Q 63 | em | Probability & Statistics
+(Numerical answer) Suppose an unbiased coin is tossed 6 times. Each coin toss is independent of all previous coin tosses. Let E₁ be the event that among the second, fourth, and sixth coin tosses, there are at least two heads. Let E₂ be the event that among the first, second, third, and fifth coin tosses, there are equal number of heads and tails. The conditional probability P(E₁ | E₂) is equal to ____________. (rounded off to one decimal place)
+= 0.5 to 0.5
+~ E₂ means exactly 2 heads among tosses 1, 2, 3, 5: C(4, 2) = 6 equally likely patterns, with toss 2 a head in 3 of them, so P(toss 2 = H | E₂) = 1/2. Tosses 4 and 6 are independent of E₂. If toss 2 is H, E₁ needs at least one H in tosses 4, 6: probability 3/4; if toss 2 is T, both must be H: 1/4. P(E₁ | E₂) = ½ × ¾ + ½ × ¼ = 0.5.
+
+Q 64 | em | Calculus
+(Numerical answer) Consider a function f: (0,1) → {0, 1} defined as follows. For a real number r ∈ (0,1), f(r) = 1 if the second digit after the decimal point in r is one of the four digits 2, 3, 6 and 7. Otherwise, f(r) is equal to 0. The number of points in (0,1) at which f is discontinuous is ___________. (answer in integer)
+= 40 to 40
+~ f is constant on each interval [k/100, (k+1)/100), so it can only jump at the points k/100. Its value depends on the second digit d: d = 0,1 → 0; 2,3 → 1; 4,5 → 0; 6,7 → 1; 8,9 → 0. f changes only as d goes 1→2, 3→4, 5→6, 7→8 (9→0 at the next tenth keeps 0). So jumps occur at 0.t2, 0.t4, 0.t6, 0.t8 for each tenths digit t = 0, …, 9. That is 4 × 10 = 40 points of discontinuity.
+
+Q 65 | cs | Computer Networks
+(Numerical answer) It is necessary to design a link-layer protocol between two hosts that are directly connected over a lossless link of length 3000 kilometers. Assume that the link bandwidth is 10⁸ bits per second and that the propagation delay in the link is 5 nanoseconds per meter. Every transmitted data byte is assigned a unique sequence number. Let N be the minimum number of bits needed for the sequence number field in the protocol header such that
+i. the sequence numbers do not wrap around before 60 seconds, and
+ii. the maximum utilization of the link is achieved.
+The value of N is ______. (answer in integer)
+= 30 to 30
+~ Wrap-around: bytes sent in 60 s = 10⁸/8 × 60 = 7.5 × 10⁸, so 2ᴺ ≥ 7.5 × 10⁸; 2²⁹ ≈ 5.4 × 10⁸ is too small and 2³⁰ ≈ 1.07 × 10⁹ suffices, so N ≥ 30. Utilisation: one-way delay = 3 × 10⁶ m × 5 ns = 15 ms, RTT = 30 ms, and the bandwidth-delay product = 10⁸ × 0.03 / 8 = 375,000 bytes. That needs only about 19–20 bits of sequence space, so it is weaker than the wrap-around condition. Both hold with N = 30.

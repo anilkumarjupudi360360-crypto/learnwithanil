@@ -1,0 +1,554 @@
+# GATE 2026 Mechanical Engineering (ME), held 14 February 2026 (afternoon): IIT Guwahati's official question paper with IIT Guwahati's official answer key (gate2026.iitg.ac.in/QPs-answer-keys.html). 65 questions, 100 marks, 3 hours; General Aptitude Q1–10. Marks-to-all questions left out: none.
+
+Q 1 | ga | Verbal Aptitude
+'The team ______ more than 300 runs in 20 overs ___________ rains. However, some players needed to improve their batting skills.' Choose the option with the correct sequence of words to fill the blanks.
+(1) score; despite
+(2) scoring; instead of
+(3) scored; despite
+(4) scoring; in spite of
+= 3
+~ The first blank needs a finite past-tense verb for the subject "The team", so "scored" (not "score" or "scoring"). The second blank needs a concessive preposition: the team scored well even though it rained, so "despite rains" fits ("instead of" changes the meaning). The sentence reads "The team scored more than 300 runs in 20 overs despite rains." Answer (3).
+
+Q 2 | ga | Quantitative Aptitude
+If a positive real x satisfies the following equation log₂ x + log_√2 x = 48, then the value of x is _________________
+(1) 2¹⁶
+(2) 4¹⁶
+(3) 2¹⁴
+(4) 4¹⁴
+= 1
+~ Change of base: log_√2 x = log₂ x / log₂ √2 = log₂ x / (1/2) = 2 log₂ x. So the equation becomes log₂ x + 2 log₂ x = 3 log₂ x = 48, giving log₂ x = 16. Hence x = 2¹⁶. Answer (1).
+
+Q 3 | ga | Analytical Aptitude
+The next figure (indicated by '?') in the sequence is
+! img/gate26-me-q003.png
+(1) Option A
+(2) Option B
+(3) Option C
+(4) Option D
+= 1
+~ Each grid has 3 columns and 4 rows. The triangle stays in column 3 and moves down one row each step: row 1 → row 2 → row 3, so next it is in row 4. The circle stays in column 1 and also moves down one row each step, wrapping from the bottom to the top: row 3 → row 4 → row 1, so next it is in row 2. The figure with the circle at row 2, column 1 and the triangle at row 4, column 3 is option A.
+
+Q 4 | ga | Analytical Aptitude
+'All the mangoes in the basket are good.' If the above statement is false, then which one of the following statements is necessarily true?
+(1) All the mangoes in the basket are not good.
+(2) No mango in the basket is good.
+(3) In the basket, some of the mangoes are good and some are not good.
+(4) There exists at least one mango in the basket that is not good.
+= 4
+~ The negation of "every mango is good" is "not every mango is good", i.e. at least one mango is not good. It does not say how many are bad, so "none is good" (1, 2) or "some are good" (3) are not forced; either could be false. Only "there exists at least one mango that is not good" must be true. Answer (4).
+
+Q 5 | ga | Analytical Aptitude
+Consider the following statements about four numbers: (S1) The average of the four numbers is 25. (S2) Each number is at most 40. (S3) Each number is at least 20. Choose the option that is necessarily correct.
+(1) (S1) and (S2) together imply (S3)
+(2) (S2) and (S3) together imply (S1)
+(3) (S1) and (S3) together imply (S2)
+(4) (S1) implies (S3)
+= 3
+~ (S1) means the sum is 100. With (S3), the other three numbers add to at least 60, so any one number is at most 100 − 60 = 40, which is (S2): (3) is correct. Counter-examples for the rest: 40, 40, 40, −20 satisfies S1 and S2 but not S3, killing (1) and (4); 30, 30, 30, 30 satisfies S2 and S3 but has average 30, killing (2). Answer (3).
+
+Q 6 | ga | Verbal Aptitude
+'People are crowding around ___ pit into which ___ elephant has fallen. I have never seen an elephant looking more bewildered ___ miserable. Here it is in a most undignified position, thrust into a pit and made to look up ___ a vast, curiosity-stricken crowd.' Choose the option with the correct sequence of words to fill the blanks.
+(1) an; a; at; and
+(2) a; an; and; at
+(3) and; a; an; at
+(4) at; a; an; and
+= 2
+~ "pit" begins with a consonant sound, so "a pit"; "elephant" begins with a vowel sound, so "an elephant". Two adjectives are joined: "more bewildered and miserable". One looks up at something: "look up at a vast crowd". The sequence is a; an; and; at. Answer (2).
+
+Q 7 | ga | Quantitative Aptitude
+The table lists the unit selling price of five products P, Q, R, S, and T. On a particular day, 250 items were sold with the average selling price of Rs. 60. The following observations were made: (i) The quantity of S sold was twice that of T. (ii) The quantity of R sold was thrice that of T. (iii) The quantity of Q sold was four times that of T.
+Product: P, Q, R, S, T
+Unit selling price (Rs.): 100, 50, 40, 60, 60
+What is the quantity of product P sold on that day?
+(1) 40
+(2) 50
+(3) 60
+(4) 70
+= 2
+~ Let T = t units; then S = 2t, R = 3t, Q = 4t and P = 250 − 10t. Total revenue = 250 × 60 = Rs. 15000. Revenue = 100(250 − 10t) + 50(4t) + 40(3t) + 60(2t) + 60t = 25000 − 1000t + 500t = 25000 − 500t. Setting 25000 − 500t = 15000 gives t = 20, so P = 250 − 200 = 50. Answer (2).
+
+Q 8 | ga | Quantitative Aptitude
+Consider a string P of length l that is laid out as a straight-line segment. Another string K is laid out as a semicircular arc with string P as its diameter, as represented in Figure (i). When both the strings are shortened by a length x they can be re-arranged such that the shortened string K forms a full circle with the shortened string P as its diameter, as represented in Figure (ii). The value of x/l is __________
+! img/gate26-me-q008.png
+(1) π
+(2) (π − 1)/(2π)
+(3) π/(2(π − 1))
+(4) π/(π − 1)
+= 3
+~ Initially K is a semicircle on diameter l, so its length is πl/2. After shortening, P has length l − x and K is a full circle on that diameter, so K's length is π(l − x). Hence πl/2 − x = π(l − x), i.e. πx − x = πl − πl/2 = πl/2. So x(π − 1) = πl/2 and x/l = π/(2(π − 1)). Answer (3).
+
+Q 9 | ga | Analytical Aptitude
+The Roman senator Meritorius, his brother, his son, and his daughter have varying oratory skill levels. They are seated in rows and columns as shown in the figure with exactly one person sitting in each box. It is known that (i) Meritorius' daughter and his brother are seated in the same column. (ii) His son is seated diagonally across the sibling of the worst orator. (iii) The best and worst orators are seated in the same row. Who is the best orator?
+Seating arrangement: a 2 × 2 grid of boxes (Row 1, Row 2; Column 1, Column 2).
+(1) Meritorius
+(2) Meritorius' brother
+(3) Meritorius' son
+(4) Meritorius' daughter
+= 2
+~ Sibling pairs: Meritorius–brother and son–daughter. The worst cannot be the daughter (her sibling is the son himself). If the worst is the brother, the son is diagonal to Meritorius, leaving the daughter and brother in different columns, violating (i). If the worst is Meritorius, the son is diagonal to the brother, the daughter sits below/above the brother, and Meritorius shares a row with the brother, so the best (same row as worst) is the brother. If the worst is the son, the son is diagonal to the daughter, the brother is in her column and hence in the son's row, so again the best is the brother. Answer (2).
+
+Q 10 | ga | Spatial Aptitude
+Which one of the patterns labelled P, Q, R, and S is used to generate the following figure?
+! img/gate26-me-q010.png
+(1) P
+(2) Q
+(3) R
+(4) S
+= 2
+~ The large figure is a single tile repeated three times side by side, so compare one third of it with each candidate cell by cell. P differs in the middle row (left part), R differs in the top row, and S differs in the bottom-left corner. Q matches the repeated block in every row. Answer (2).
+
+Q 11 | em | Calculus
+Domain A is bounded by curve x² = 4y, ordinate x = 2, and x axis. The value of ∬_A y dx dy is
+(1) 1/5
+(2) 1/3
+(3) 5/12
+(4) 1/2
+= 1
+~ For 0 ≤ x ≤ 2, y runs from 0 to x²/4. Inner integral: ∫₀^(x²/4) y dy = (x²/4)²/2 = x⁴/32. Outer integral: ∫₀² x⁴/32 dx = (1/32)(2⁵/5) = 32/160 = 1/5. Answer (1).
+
+Q 12 | em | Calculus
+Let φ be a scalar function. Then, ∇φ is
+(1) always perpendicular to the surface of constant φ
+(2) always parallel to the surface of constant φ
+(3) the minimum rate of change of scalar φ
+(4) always zero
+= 1
+~ Along any direction t tangent to a level surface φ = c, the change dφ = ∇φ · dr = 0, so ∇φ is orthogonal to every tangent direction, i.e. normal to the surface. Its magnitude is the maximum (not minimum) rate of change of φ, and it is not zero in general. Answer (1).
+
+Q 13 | em | Differential Equations
+The order and degree of the following differential equation are m and n, respectively. ∂³φ/∂x³ + (∂²φ/∂y²)(∂φ/∂x) + (∂²φ/∂x²)² + ∂φ/∂y = 0. The value of (m − n) is
+(1) 2
+(2) 3
+(3) 1
+(4) 0
+= 1
+~ The order is the highest derivative present: ∂³φ/∂x³, so m = 3. The degree is the power of that highest-order derivative once the equation is polynomial in derivatives: ∂³φ/∂x³ appears to the first power, so n = 1 (the square on the second-order term does not matter). m − n = 3 − 1 = 2. Answer (1).
+
+Q 14 | em | Numerical Methods
+Newton-Raphson method for solving algebraic equations is based on
+(1) Taylor series
+(2) Fourier series
+(3) Laurent series
+(4) Power series
+= 1
+~ Expand f about the current iterate: f(xₙ + h) ≈ f(xₙ) + h f′(xₙ), dropping higher-order terms of the Taylor series. Setting this to zero gives h = −f(xₙ)/f′(xₙ), i.e. xₙ₊₁ = xₙ − f(xₙ)/f′(xₙ). So the method rests on a first-order Taylor series. Answer (1).
+
+Q 15 | em | Numerical Methods
+The exact solution of ∫₀⁴ dx/(1 + x) is represented as n. If m represents numerically evaluated value of the above integral using Trapezoidal rule by considering four equal subintervals in the range of x, then (m − n) is
+(1) 0.074
+(2) −0.074
+(3) −0.003
+(4) 0.003
+= 1
+~ Exact: n = ln 5 = 1.6094. Trapezoidal with h = 1: f = 1, 1/2, 1/3, 1/4, 1/5 at x = 0…4. m = (1/2)[1 + 0.2 + 2(0.5 + 0.3333 + 0.25)] = (1/2)(1.2 + 2.1667) = 1.6833. m − n = 1.6833 − 1.6094 = 0.074 (positive, as the trapezoidal rule overestimates a convex function). Answer (1).
+
+Q 16 | me | Theory of Machines & Vibrations
+A horizontal disk has a radial frictionless slot in which a small block is confined to slide. The disk turns anticlockwise about its centre with a constant angular velocity of 3 rad/s. If the block slides along the slot with a constant speed of 0.2 m/s relative to the slot, then the magnitude of Coriolis acceleration in m/s² is
+(1) 1.2
+(2) 0.6
+(3) 2.4
+(4) 0.3
+= 1
+~ The Coriolis component for a point sliding along a rotating link is a_c = 2ωv, with v the sliding velocity relative to the link. Here ω = 3 rad/s and v = 0.2 m/s, perpendicular to each other. a_c = 2 × 3 × 0.2 = 1.2 m/s². Answer (1).
+
+Q 17 | me | Theory of Machines & Vibrations
+A gear train with five gears is shown in the figure below. The number of teeth on each gear is N₁, N₂, N₃, N₄, and N₅. The idler gear in this gear train is
+! img/gate26-me-q017.png
+(1) gear 4
+(2) gear 2
+(3) gear 3
+(4) gear 1
+= 1
+~ Gear 1 (driver) meshes with gear 2; gears 2 and 3 are on the same shaft (a compound pair); gear 3 meshes with gear 4, and gear 4 meshes with gear 5 (driven). Gear 4 alone on its shaft both receives from 3 and passes to 5, so its tooth number cancels in the speed ratio (N₃/N₄)(N₄/N₅) = N₃/N₅. It only changes the direction of rotation, so gear 4 is the idler. Answer (1).
+
+Q 18 | me | Theory of Machines & Vibrations
+In a single degree of freedom vibrating system with only viscous damping, the critical damping coefficient is 350 N s/m and the damping coefficient is 35 N s/m. The logarithmic decrement of the vibrating system is
+(1) 0.63
+(2) 1.26
+(3) 0.32
+(4) 1.89
+= 1
+~ Damping ratio ζ = c/c_c = 35/350 = 0.1. Logarithmic decrement δ = 2πζ/√(1 − ζ²) = 2π(0.1)/√0.99 = 0.6283/0.995 = 0.63. Answer (1).
+
+Q 19 | me | Machine Design
+A closely coiled helical compression spring of mean coil diameter D and wire diameter d, is loaded by an axial force F. The maximum shear stress developed in the wire is
+(1) 8FD/(πd³) + 4F/(πd²)
+(2) 8FD/(πd³) + 2F/(πd²)
+(3) 16FD/(πd³) + 4F/(πd²)
+(4) 32FD/(πd³) + 4F/(πd²)
+= 1
+~ The wire carries a torque T = F·D/2 and a direct shear force F. Torsional shear: 16T/(πd³) = 16(FD/2)/(πd³) = 8FD/(πd³). Direct shear: F/(πd²/4) = 4F/(πd²). Both add at the inner side of the coil: τ_max = 8FD/(πd³) + 4F/(πd²). Answer (1).
+
+Q 20 | me | Theory of Machines & Vibrations
+The rotor of an aeroplane engine has a mass moment of inertia 1.0 kg m². The engine rotates at a speed of 500 RPM in the clockwise direction if viewed from the front of the aeroplane. If the aeroplane while flying at 1200 km/hr turns with a radius of 2 km at same elevation, then the magnitude of the gyroscopic moment exerted by the rotor on the aeroplane structure in N m is
+(1) 8.73
+(2) 17.46
+(3) 4.37
+(4) 26.19
+= 1
+~ Gyroscopic couple C = I ω ω_p. Spin ω = 2π(500)/60 = 52.36 rad/s. Precession ω_p = V/R = (1200/3.6)/2000 = 333.33/2000 = 0.1667 rad/s. C = 1.0 × 52.36 × 0.1667 = 8.73 N m. Answer (1).
+
+Q 21 | me | Machine Design
+A rectangular plate is perfectly welded to a gusset plate with parallel fillet weld joints as shown in the figure below. The length of the weld is l and the fillet weld leg size is h. The allowable shear strength of the weldment is τ_all. A tensile force P is applied on the plate in a direction parallel to the length of the weld. Assuming the throat of the weld as the weakest section, the critical load is
+! img/gate26-me-q021.png
+(1) √2 h l τ_all
+(2) h l τ_all
+(3) h l τ_all/√2
+(4) h l τ_all/2
+= 1
+~ The throat of a 45° fillet weld is t = h cos 45° = h/√2, so each weld has throat area h l/√2. There are two parallel welds, so the shear area is 2 h l/√2 = √2 h l. The critical load is P = √2 h l τ_all. Answer (1).
+
+Q 22 | me | Machine Design
+Worm gearsets are used for transmitting rotary motion between
+(1) non-parallel and non-intersecting shafts
+(2) intersecting shafts
+(3) parallel shafts
+(4) non-parallel and intersecting shafts
+= 1
+~ A worm and worm wheel connect skew shafts, usually at 90° to each other but offset so that their axes never meet. Parallel shafts use spur/helical gears and intersecting shafts use bevel gears. So worm gearsets serve non-parallel, non-intersecting shafts. Answer (1).
+
+Q 23 | me | Thermodynamics & Applications
+For an ideal gas, starting from state point 1, two different processes take place. The corresponding final states in these two processes are 2 and 3, lying on same isotherm. If P and h represent pressure and enthalpy, respectively, then which one of the following options is correct?
+(1) h₂ = h₃
+(2) h₂ > h₃
+(3) P₂h₃ = P₃h₂
+(4) P₃h₃ = P₂h₂
+= 1
+~ For an ideal gas the enthalpy depends on temperature alone (dh = c_p dT). States 2 and 3 lie on the same isotherm, so T₂ = T₃ and therefore h₂ = h₃, whatever the path from state 1 and whatever the pressures. Answer (1).
+
+Q 24 | me | Fluid Mechanics
+A steady incompressible laminar flow passes through a 90° tube bend placed on a horizontal surface. In horizontal diametric plane, two pressure taps Pᵢ and Pₒ are provided across the cross-section at inner and outer walls of the bend, respectively. Which one of the following options is correct?
+(1) Pₒ > Pᵢ
+(2) Pₒ < Pᵢ
+(3) (Pₒ − Pᵢ) is directly proportional to the bend radius.
+(4) (Pᵢ − Pₒ) is inversely proportional to the average flow velocity.
+= 1
+~ Fluid following a curved path needs a centripetal force towards the centre of curvature, supplied by a pressure gradient ∂p/∂r = ρV²/r. Pressure therefore rises outward, so the outer wall pressure exceeds the inner: Pₒ > Pᵢ. The difference grows with V² and falls as the bend radius increases, ruling out (3) and (4). Answer (1).
+
+Q 25 | me | Fluid Mechanics
+An ideal gas passes isothermally through a long horizontal uniform cross-section pipe under steady flow. Consider that the pressure gradient in the pipe is sufficient for a finite change in the density of the gas. If the flow of the gas is purely pressure driven and subsonic throughout, then the average flow velocity
+(1) increases along the flow
+(2) decreases along the flow
+(3) does not change throughout the pipe
+(4) increases in the hydrodynamic entrance region and then decreases thereafter
+= 1
+~ Steady flow in a constant-area pipe keeps ρV constant. A pressure-driven flow has pressure falling along the pipe; at constant temperature an ideal gas has ρ = p/(RT), so density falls too. To keep ρV constant, V must increase along the flow. Answer (1).
+
+Q 26 | me | Fluid Mechanics
+Bernoulli's equation CANNOT be applied between
+(1) any two arbitrary points in the flow field for steady incompressible rotational flow
+(2) any two arbitrary points in the flow field for steady incompressible irrotational flow
+(3) any two points along a streamline for steady incompressible flow
+(4) any two points along a streamline for steady incompressible rotational flow
+= 1
+~ For steady, incompressible, inviscid flow the Bernoulli constant holds along each streamline, rotational or not (so (3) and (4) are valid). It holds between any two points in the field only when the flow is irrotational (so (2) is valid). In a rotational flow the constant differs from streamline to streamline, so Bernoulli cannot be applied between arbitrary points. Answer (1).
+
+Q 27 | me | Heat Transfer
+A quiescent fluid at temperature T₃ is confined between two vertical parallel plates. While plate 1 is kept at temperature T₁ and plate 2 is maintained at temperature T₂, a velocity profile between the plates, as shown in the figure below, is generated due to heat transfer. Which one of the following options shows the correct relations among T₁, T₂, and T₃?
+! img/gate26-me-q027.png
+(1) T₁ > T₃ and T₃ > T₂
+(2) T₁ > T₃ and T₃ < T₂
+(3) T₁ < T₃ and T₃ < T₂
+(4) T₁ < T₃ and T₃ > T₂
+= 1
+~ In natural convection, fluid heated by a wall becomes lighter and rises; fluid cooled by a wall becomes denser and sinks (gravity is downward). The profile shows upward flow next to plate 1, so plate 1 heats the fluid: T₁ > T₃. It shows downward flow next to plate 2, so plate 2 cools the fluid: T₃ > T₂. Answer (1).
+
+Q 28 | me | Thermodynamics & Applications
+For the isothermal expansion of an ideal gas in a piston cylinder system, the net heat supplied during the process is equal to the net work. Which one of the following statements is correct for the given process?
+(1) The process is possible.
+(2) The process is not possible as it violates the second law of thermodynamics.
+(3) The process is not possible as it violates the first law of thermodynamics.
+(4) The process is possible, however, it violates the second law of thermodynamics.
+= 1
+~ For an ideal gas U depends only on T, so in an isothermal process ΔU = 0 and the first law gives Q = W. A single process converting heat fully into work is not a cycle, so the Kelvin–Planck statement is not violated (the gas ends in a different state, at larger volume). The process is therefore possible and violates neither law. Answer (1).
+
+Q 29 | me | Fluid Mechanics
+A hydraulic crane supports a mass of 500 kg with its piston-cylinder actuator, inclined at 60° with horizontal, as shown in the figure below. The diameter of the piston is 30 cm and gravitational acceleration is 10 m/s². Neglecting mass of the piston, the reading of the pressure gage in kPa (gage) is
+! img/gate26-me-q029.png
+(1) 61.26
+(2) 6.13
+(3) 35.35
+(4) 70.71
+= 1
+~ The weight is W = 500 × 10 = 5000 N acting vertically; the actuator axis is at 60° to the horizontal, so the axial component the piston must carry is W sin 60° = 4330 N. Piston area A = π(0.3)²/4 = 0.07069 m². Gauge pressure p = 4330/0.07069 = 61260 Pa = 61.26 kPa. Answer (1).
+
+Q 30 | me | Manufacturing & Industrial Engineering
+In relation to metal casting defects, match the following. Defect: P Dross; Q Scab; R Scar. Description: I Shallow blow found on a flat casting surface; II Lighter impurities appearing on the top surface of a casting; III A rough, thin layer of metal, protruding above the casting surface, on top of a thin layer of sand.
+(1) P−II, Q−III, R−I
+(2) P−II, Q−I, R−III
+(3) P−III, Q−I, R−II
+(4) P−III, Q−II, R−I
+= 1
+~ Dross is the light oxide/slag impurity that floats up and appears on the top surface (II). A scab forms when sand from the mould face lifts and metal runs behind it, leaving a rough thin metal layer over a thin sand layer (III). A scar is a shallow blow, typically on a flat surface (I). So P−II, Q−III, R−I. Answer (1).
+
+Q 31 | me | Manufacturing & Industrial Engineering
+Which one of the following options is NOT an error associated with STereoLithography (STL) file in additive manufacturing?
+(1) Staircase effect
+(2) Missing facet
+(3) Non-manifold topology conditions
+(4) Degenerate facets
+= 1
+~ STL files describe a surface by triangular facets, and their typical defects are missing facets (gaps), degenerate facets (zero-area or collinear triangles) and non-manifold topology (edges shared by more than two facets, etc.). The staircase effect comes from building the part in finite layers on an inclined or curved surface; it is a slicing/process artefact, not an STL file error. Answer (1).
+
+Q 32 | me | Manufacturing & Industrial Engineering
+A work piece is to be firmly held in a fixture. It is to be machined by using a plain slab milling cutter as shown in the figure below. Which one of the following options is the most suitable value of height H of the fixture in mm?
+! img/gate26-me-q032.png
+(1) 200
+(2) 210
+(3) 150
+(4) 70
+= 1
+~ The cutter machines the top face of the 205 mm tall work piece and is fed across it, so the fixture must stay below the machined surface or the cutter will hit it: 210 mm is ruled out. At the same time the fixture should support the work piece as close to the cutting zone as possible to resist cutting forces and vibration, so 150 mm or 70 mm gives poor support. H = 200 mm, just below the 205 mm top, is the most suitable. Answer (1).
+
+Q 33 | me | Manufacturing & Industrial Engineering
+A two-dimensional surface profile is obtained over a sampling length by using a contact type stylus profilometer as shown in the figure below. A line AA parallel to the general lay of the trace is considered. The true heights from AA to the peaks and valleys (in μm) in the trace are also shown in the figure (not to scale). The ten-point height average in μm is
+! img/gate26-me-q033.png
+(1) 4.57
+(2) 5.99
+(3) 3.09
+(4) 2.90
+= 1
+~ Ten-point height Rz = [(sum of 5 highest peaks) − (sum of 5 deepest valleys)]/5. Highest peaks: 8.3 + 6.9 + 6.7 + 6.3 + 6.2 = 34.40 μm. Lowest valleys: 1.92 + 1.97 + 2.01 + 2.81 + 2.82 = 11.53 μm. Rz = (34.40 − 11.53)/5 = 22.87/5 = 4.57 μm. Answer (1).
+
+Q 34 | me | Machine Design
+(Numerical answer) A steel plate having yield strength of 550 MPa, is subjected to biaxial state of stress as σx = σ and σy = −2σ. Using distortion energy theory and considering the factor of safety as 2, the permissible value of σ that can be applied to the plate is ________ MPa (rounded off to 1 decimal place).
+= 102.0 to 105.0
+~ Von Mises stress for plane stress: σ_e = √(σx² − σxσy + σy²) = √(σ² + 2σ² + 4σ²) = √7 σ. Design condition: √7 σ = S_y/FOS = 550/2 = 275 MPa. σ = 275/√7 = 275/2.6458 = 103.9 MPa.
+
+Q 35 | me | Heat Transfer
+(Numerical answer) A sphere of radius 5 mm is initially in equilibrium at 400 ℃ in a furnace. It is suddenly removed from the furnace and dipped in a well-stirred water bath at 20 ℃, with a convection heat transfer coefficient of 500 W/(m² K). For the given range of temperatures, the thermophysical properties of the material of the sphere are: density ρ = 3000 kg/m³, thermal conductivity k = 10 W/(m K), and specific heat c = 1000 J/(kg K). Neglecting radiation heat transfer, the time required for the centre of the sphere to cool from 400 ℃ to 50 ℃ is ________ seconds (rounded off to 2 decimal places).
+= 24.50 to 26.00
+~ Characteristic length L_c = V/A = r/3 = 1.667 × 10⁻³ m; Bi = hL_c/k = 500 × 1.667 × 10⁻³/10 = 0.083 < 0.1, so the lumped model applies. Time constant τ = ρcL_c/h = 3000 × 1000 × 1.667 × 10⁻³/500 = 10 s. (T − T∞)/(Tᵢ − T∞) = e^(−t/τ): (50 − 20)/(400 − 20) = 30/380. t = 10 ln(380/30) = 10 × 2.539 = 25.39 s.
+
+Q 36 | em | Complex Variables
+If w = logₑ z = logₑ(x + iy), where i = √−1, then which one of the following statements is correct?
+(1) w is analytic everywhere except at z = 0
+(2) w is non-analytic everywhere
+(3) The conjugate functions of w are logₑ(x² + y²) and logₑ(x² − y²)
+(4) The conjugate functions of w are tan⁻¹(x/y) and tan⁻¹(y/x)
+= 1
+~ Write w = u + iv with u = (1/2) ln(x² + y²) and v = tan⁻¹(y/x). Then uₓ = x/(x² + y²) = v_y and u_y = y/(x² + y²) = −vₓ, so the Cauchy–Riemann equations hold, with continuous partials, wherever x² + y² ≠ 0. Equivalently dw/dz = 1/z exists for all z ≠ 0. So log z is analytic everywhere except at z = 0 (taking a single branch), and the conjugate pair is (1/2)ln(x² + y²), tan⁻¹(y/x), not those in (3) or (4). Answer (1).
+
+Q 37 | em | Differential Equations
+Consider the following differential equation ∂y/∂x = 3 ∂y/∂t + y. If y(x, 0) = 10e^(−2x), then the solution of the differential equation is
+(1) y(x, t) = 10e^(−2x−t)
+(2) y(x, t) = 10e^(−2x+t)
+(3) y(x, t) = 10e^(−2x−2t)
+(4) y(x, t) = 10e^(−2x+2t)
+= 1
+~ Separate variables: try y = 10e^(−2x + at), which matches y(x, 0) = 10e^(−2x). Then ∂y/∂x = −2y and ∂y/∂t = a y. Substituting: −2y = 3a y + y, so 3a = −3 and a = −1. Hence y = 10e^(−2x − t). Answer (1).
+
+Q 38 | em | Differential Equations
+Let f(t) be a function of t defined for all positive values of t. The Laplace transform of f(t) denoted by L{f(t)} = ∫₀^∞ e^(−st) f(t) dt, provided that the integral exists where s is a parameter which may be a real or complex number. The Laplace transform of f(t) = sin 2t sin 4t is
+(1) 16s/((s² + 4)(s² + 36))
+(2) 32s/((s² + 4)(s² + 36))
+(3) 16/((s² + 4)(s² + 36))
+(4) 32/((s² + 4)(s² + 36))
+= 1
+~ Product-to-sum: sin 2t sin 4t = (1/2)[cos 2t − cos 6t]. Using L{cos at} = s/(s² + a²): F(s) = (1/2)[s/(s² + 4) − s/(s² + 36)]. Combine: (1/2) s[(s² + 36) − (s² + 4)]/((s² + 4)(s² + 36)) = (1/2)(32s)/((s² + 4)(s² + 36)) = 16s/((s² + 4)(s² + 36)). Answer (1).
+
+Q 39 | em | Probability & Statistics
+A student council of 10 members consists of two students from engineering school, three students from science school and five students from arts school. The university administration selects three students from the council at random. What is the chance that out of the selected students, two belong to the same school and the third belongs to different school?
+(1) 79/120
+(2) 2/120
+(3) 89/120
+(4) 69/120
+= 1
+~ Total selections: C(10, 3) = 120. Count the complement. All three from one school: C(3, 3) + C(5, 3) = 1 + 10 = 11 (engineering has only 2). All from different schools: 2 × 3 × 5 = 30. Favourable = 120 − 11 − 30 = 79. Probability = 79/120. Answer (1).
+
+Q 40 | me | Mechanics of Materials
+A cantilever beam of length L is subjected to a concentrated load P and a moment M as shown in the figure below. Neglecting the mass of the beam, which one of the following options is the correct representation of shear force diagram (SFD) and bending moment diagram (BMD)?
+! img/gate26-me-q040.png
+(1) Option A
+(2) Option B
+(3) Option C
+(4) Option D
+= 1
+~ Shear force: only P acts as a transverse force, at midspan, so the shear is P between the fixed end and the load and zero over the outer half; this excludes (3) and (4). Bending moment: on the outer half only the end couple acts, so the moment is constant at M = PL/2. On the inner half, at distance a from the wall the moment is PL/2 − P(L/2 − a), which is linear from PL/2 at the load down to PL/2 − PL/2 = 0 at the wall: the load's moment cancels the couple at the support. So the BMD rises from 0 at the wall to PL/2 at midspan and stays at PL/2, as in option A. Answer (1).
+
+Q 41 | me | Engineering Mechanics
+Two structural members are connected by a hinge and they are externally loaded as shown in the figure below. A and B are roller supports, and C is a pin support. Neglecting the mass of the members, the magnitude of the vertical reaction force at C in kN is
+! img/gate26-me-q041.png
+(1) 5
+(2) 10
+(3) 20
+(4) 15
+= 1
+~ Left member A–hinge (1.0 m long) carries 10 kN at its midpoint; the hinge transmits no moment, so A and the hinge each take 5 kN. The right member then carries 5 kN down at the hinge, which is 0.2 m left of B; 25 kN at 0.2 m right of B; and C 0.8 m right of B. Moments about B: 5 × 0.2 − 25 × 0.2 + R_C × 0.8 = 0, so 1 − 5 + 0.8 R_C = 0 and R_C = 5 kN. Answer (1).
+
+Q 42 | me | Theory of Machines & Vibrations
+A 5 kg mass is suspended at the free end of an overhanging massless beam, having a pin support and a roller support, as shown in the figure below. Young's modulus of the material of the beam is 200 GPa and area moment of inertia of the beam is 10⁻⁸ m⁴. The natural frequency of the beam in rad/s is
+! img/gate26-me-q042.png
+(1) 10
+(2) 10/3
+(3) 5
+(4) 20/3
+= 1
+~ For a beam of span L between supports with an overhang a, a load at the free end deflects it by δ = P a²(L + a)/(3EI). Here L = 1 m, a = 2 m, EI = 200 × 10⁹ × 10⁻⁸ = 2000 N m². Stiffness k = 3EI/(a²(L + a)) = 3 × 2000/(4 × 3) = 500 N/m. ωₙ = √(k/m) = √(500/5) = 10 rad/s. Answer (1).
+
+Q 43 | me | Heat Transfer
+A very long fin of a uniform square cross-section is replaced by another very long fin of a uniform circular cross-section of the same material. Assume uniform and identical heat transfer coefficient for both the fins. If the diameter of the circular fin is equal to the side length of the square fin, then the ratio of heat transfer rates before and after the replacement is
+(1) 4/π
+(2) 16/π²
+(3) 1/π
+(4) 1/π²
+= 1
+~ For an infinitely long fin q = √(hPkA_c) θ_b, so with h, k and θ_b the same, q ∝ √(P A_c). Square of side a: P A_c = 4a · a² = 4a³. Circle of diameter a: P A_c = πa · πa²/4 = π²a³/4. Ratio q_square/q_circle = √(4a³/(π²a³/4)) = √(16/π²) = 4/π. Answer (1).
+
+Q 44 | me | Thermodynamics & Applications
+For an ideal regenerative Rankine cycle, as shown in the figure below, which one of the following options is the correct representation of temperature-entropy (T-s) diagram?
+! img/gate26-me-q044.png
+(1) Option A
+(2) Option B
+(3) Option C
+(4) Option D
+= 1
+~ In the ideal regenerative cycle the pumped feed water (1–2) flows through coils around the turbine, counter to the expanding steam, and is heated reversibly up to saturated liquid at 3 before entering the boiler (3–4). The steam expanding in the turbine (4–5) gives up exactly this heat, so its T-s path runs parallel to the liquid heating curve 2–3, shifted to the right, ending at 5 at condenser temperature. Condensation 5–1 is then a short horizontal line. Option A shows 4–5 parallel to 2–3. Answer (1).
+
+Q 45 | me | Manufacturing & Industrial Engineering
+Consider the Euler variables of polyhedral objects namely, P1, P2, P3, and P4 as given in the table below.
+Polyhedral object: Faces (F), Edges (E), Vertices (V), Faces' inner loops (L), Bodies (B), Genus (G)
+P1: 6, 12, 8, 0, 1, 0
+P2: 5, 8, 5, 0, 1, 0
+P3: 5, 12, 8, 0, 1, 0
+P4: 10, 24, 16, 0, 1, 0
+Which one of the following options is NOT a topologically valid closed polyhedral object as per Euler's law?
+(1) P3
+(2) P1
+(3) P4
+(4) P2
+= 1
+~ Euler–Poincaré law: F − E + V − L = 2(B − G); with L = 0, B = 1, G = 0 the right side is 2. P1: 6 − 12 + 8 = 2 ✓. P2: 5 − 8 + 5 = 2 ✓. P4: 10 − 24 + 16 = 2 ✓. P3: 5 − 12 + 8 = 1 ≠ 2, so P3 is not valid. Answer (1).
+
+Q 46 | me | Manufacturing & Industrial Engineering
+An objective function Z of primal variables (x₁ and x₂) is described below: Minimize Z = 0.07x₁ + 0.05x₂ subject to 0.1x₁ ≥ 0.4; 0.1x₂ ≥ 0.6; 0.1x₁ + 0.2x₂ ≥ 2.0; 0.2x₁ + 0.1x₂ ≥ 1.8; x₁, x₂ ≥ 0. W is the objective function of the dual of Z. k₁, k₂, k₃, and k₄ represent the corresponding dual variables. Which one of the following options represents the correct form of W?
+(1) Maximize W = 0.4k₁ + 0.6k₂ + 2.0k₃ + 1.8k₄ subject to 0.1k₁ + 0.1k₃ + 0.2k₄ ≤ 0.07; 0.1k₂ + 0.2k₃ + 0.1k₄ ≤ 0.05; k₁, k₂, k₃, k₄ ≥ 0
+(2) Maximize W = 0.4k₁ + 0.6k₂ + 2.0k₃ + 1.8k₄ subject to 0.1k₁ + 0.1k₂ + 0.2k₄ ≤ 0.07; 0.1k₂ + 0.2k₃ + 0.1k₄ ≤ 0.05; k₁, k₂, k₃, k₄ ≥ 0
+(3) Maximize W = 0.4k₁ + 0.6k₂ + 2.0k₃ + 1.8k₄ subject to 0.1k₁ + 0.1k₂ + 0.2k₄ ≤ 0.05; 0.1k₁ + 0.2k₃ + 0.1k₄ ≤ 0.07; k₁, k₂, k₃, k₄ ≥ 0
+(4) Maximize W = 0.4k₁ + 0.6k₂ + 2.0k₃ + 1.8k₄ subject to 0.1k₁ + 0.1k₃ + 0.2k₄ ≤ 0.05; 0.1k₂ + 0.2k₃ + 0.1k₄ ≤ 0.07; k₁, k₂, k₃, k₄ ≥ 0
+= 1
+~ A minimisation with ≥ constraints has a maximisation dual with ≤ constraints: the primal right-hand sides (0.4, 0.6, 2.0, 1.8) become the dual objective coefficients. Each dual constraint is a column of the primal coefficient matrix. Column of x₁: 0.1, 0, 0.1, 0.2, so 0.1k₁ + 0.1k₃ + 0.2k₄ ≤ 0.07. Column of x₂: 0, 0.1, 0.2, 0.1, so 0.1k₂ + 0.2k₃ + 0.1k₄ ≤ 0.05. All kᵢ ≥ 0. This is option (1).
+
+Q 47 | me | Manufacturing & Industrial Engineering
+Four jobs are on order in a factory. As on day 20 of the production calendar, the corresponding due date and work remaining to complete these jobs (in days) are given in the table below.
+Job: Due date, Work remaining (in days)
+M: 26, 5
+N: 24, 10
+O: 28, 10
+P: 31, 5
+Which job(s) has/have critical ratio less than unity?
+(1) Job N and Job O
+(2) Job M and Job N
+(3) Job P
+(4) Job O and Job P
+= 1
+~ Critical ratio CR = (due date − today)/work remaining, with today = day 20. M: (26 − 20)/5 = 1.2. N: (24 − 20)/10 = 0.4. O: (28 − 20)/10 = 0.8. P: (31 − 20)/5 = 2.2. CR < 1 (behind schedule) for jobs N and O. Answer (1).
+
+Q 48 | me | Engineering Mechanics
+(Numerical answer) A block of 50 kg mass is on an inclined plane. The block is connected to another hanging mass M by an inextensible massless string through two massless pulleys as shown in the figure below. The coefficient of static friction between the block and the inclined plane is 0.3. Neglecting pulley friction, the minimum value of M required to start the upward motion of the block is ________ kg (rounded off to 1 decimal place).
+! img/gate26-me-q048.png
+= 18.5 to 19.5
+~ The pulley attached to the block is a movable pulley with two string segments pulling it up the incline, so the block feels 2T while T = Mg. For impending upward motion, friction acts down the slope: 2T = mg(sin 30° + μ cos 30°). So 2Mg = 50g(0.5 + 0.3 × 0.866) = 50g × 0.7598. M = 25 × 0.7598 = 19.0 kg.
+
+Q 49 | me | Mechanics of Materials
+(Numerical answer) A simply supported beam is subjected to an external point load P as shown in the figure below. The beam has a rectangular cross-section of 20 mm × 45 mm. A is a pin support and B is a roller support. The shear stress developed at point C, lying on the neutral axis of the beam, is 3 MPa. Neglecting the mass of the beam, the magnitude of the applied load is _______ kN (rounded off to 1 decimal place).
+! img/gate26-me-q049.png
+= 2.9 to 3.1
+~ The span is 5 m with P at 2 m from A, so R_A = P × 3/5 = 0.6P; point C (1 m from A) lies left of the load, so the shear force there is V = 0.6P. On the neutral axis of a rectangle τ_max = 1.5V/A with A = 20 × 45 = 900 mm². 3 = 1.5 × 0.6P/900, so P = 3 × 900/0.9 = 3000 N = 3.0 kN.
+
+Q 50 | me | Engineering Mechanics
+(Numerical answer) A rigid slender bar, AB, is sliding against two mutually perpendicular frictionless walls, as shown in the figure below. The velocity of A in the downward direction at a given instant is 6 m/s. At that instant, the magnitude of absolute velocity of the midpoint G is ________ m/s (rounded off to 2 decimal places).
+! img/gate26-me-q050.png
+= 4.20 to 4.29
+~ A moves vertically and B horizontally; the bar's length is fixed, so with the bar at 45° to the floor v_B = v_A tan 45° = 6 m/s. The midpoint G has components equal to half of each end's velocity: horizontal v_B/2 = 3 m/s and vertical v_A/2 = 3 m/s. |v_G| = √(3² + 3²) = 4.24 m/s. (Equivalently, the instantaneous centre is at distance L/2 from G and ω = v_A/(L cos 45°).)
+
+Q 51 | me | Mechanics of Materials
+(Numerical answer) A cylindrical pressure vessel made of steel has diameter of 3 m and wall thickness of 15 mm. For steel, Young's modulus and Poisson's ratio are 210 GPa and 0.3, respectively. The cylinder is designed such that the allowable normal strain at the outer cylindrical surface is equal to 0.00034. The permissible pressure in the tank is ________ kPa (rounded off to 1 decimal place).
+= 838.0 to 842.0
+~ Thin cylinder: σ_h = pD/(2t), σ_l = pD/(4t). The larger normal strain is the hoop strain ε_h = (σ_h − νσ_l)/E = pD(2 − ν)/(4tE). Set ε_h = 0.00034: p = 0.00034 × 4 × 0.015 × 210 × 10⁹/(3 × 1.7) = 4.284 × 10⁶/5.1 = 840000 Pa = 840.0 kPa.
+
+Q 52 | me | Mechanics of Materials
+(Numerical answer) A welded square plate of 1 m × 1 m is subjected to biaxial stress of magnitude 6.5 MPa and 25 MPa, as shown in the figure below. The ratio of the normal stress acting in the perpendicular direction of the weld to the shear stress of the weld is ________ (rounded off to 2 decimal places).
+! img/gate26-me-q052.png
+= -0.61 to -0.57 or 0.57 to 0.61
+~ From the figure σ_y = +25 MPa (tension) and σ_x = −6.5 MPa (compression); the weld runs along the 45° diagonal, so its normal is at θ = 135° (cos 2θ = 0, sin 2θ = −1). Normal stress σ_n = (σx + σy)/2 + ((σx − σy)/2)cos 2θ = (−6.5 + 25)/2 = 9.25 MPa. Shear stress |τ| = |(σx − σy)/2 · sin 2θ| = 31.5/2 = 15.75 MPa. Ratio = 9.25/15.75 = 0.59 (sign depends on the shear sign convention).
+
+Q 53 | me | Fluid Mechanics
+(Numerical answer) Water with a density of 1000 kg/m³ comes out of an industrial condenser through a horizontal pipe of 15 cm radius at the flow rate of 4.5 m³/min. The outlet of the pipe is connected to a coaxial diffuser of 0.5 m length using a flange to raise the pressure of water to atmospheric condition without any backflow. The inner radius (r, in m) of the diffuser cross-section is expressed as r = 0.15 + 0.4x², where, x represents the axial distance of the diffuser in m, from its inlet. Considering frictionless flow, the magnitude of the force exerted by the diffuser on the flange is ________ N (rounded off to 2 decimal places).
+= 15.50 to 17.10
+~ Q = 4.5/60 = 0.075 m³/s. Inlet r₁ = 0.15 m, A₁ = 0.07069 m², V₁ = 1.061 m/s; outlet r₂ = 0.15 + 0.4(0.5)² = 0.25 m, A₂ = 0.19635 m², V₂ = 0.382 m/s. Bernoulli with p₂ = 0 gauge: p₁ = ρ(V₂² − V₁²)/2 = 500(0.1459 − 1.1258) = −489.9 Pa. Momentum on the control volume: p₁A₁ + F = ρQ(V₂ − V₁), so F = 75(−0.679) − (−489.9 × 0.07069) = −50.93 + 34.63 = −16.30 N on the fluid. The fluid therefore pushes the diffuser forward with 16.30 N, which the flange must hold: the force between diffuser and flange is about 16.30 N.
+
+Q 54 | me | Heat Transfer
+(Numerical answer) Two rectangular surfaces both having 1 m² area are placed perpendicular to each other with a common edge. One surface is hot, having a temperature of 1000 K and emissivity of 0.4, while the other is insulated and in radiant balance with a large surrounding room at 300 K. If the fraction of radiation leaving the hot surface which reaches the cold surface is 0.2, then the equivalent overall resistance for the radiation heat loss from the hot surface is _______ m⁻² (rounded off to 2 decimal places).
+= 2.50 to 2.60
+~ Network: hot surface 1, re-radiating surface R, room 3 (a large enclosure, so no surface resistance). Surface resistance of 1: (1 − ε)/(εA) = 0.6/0.4 = 1.5. F₁R = 0.2, so F₁₃ = 0.8; by symmetry F_R3 = 0.8. Space resistances: 1/(A F₁R) = 5, 1/(A F_R3) = 1.25, 1/(A F₁₃) = 1.25. The path through R is 5 + 1.25 = 6.25 in parallel with 1.25: 6.25 × 1.25/7.5 = 1.042. Total = 1.5 + 1.042 = 2.54 m⁻².
+
+Q 55 | me | Heat Transfer
+(Numerical answer) Convective heat transfer coefficients for Fluid 1 and Fluid 2 in a heat exchanger, as shown in the figure below, are 50 W/(m² K) and 80 W/(m² K), respectively. The inner tube is made of a material which has a thermal conductivity 386 W/(m K) for the given range of temperatures in the heat exchanger. The length of the heat exchanging surface, the inside radius of the inner tube, and thickness of the inner tube are 1 m, 10 mm, and 1 mm, respectively. Considering no heat exchange between the outer tube and the surrounding, the heat transfer rate for the heat exchanger is ________ W (rounded off to 1 decimal place).
+! img/gate26-me-q055.png
+= 49.5 to 51.5
+~ Counter-flow: Fluid 2 (inner tube) goes 20 → 30 ℃ while Fluid 1 (annulus) goes 60 → 40 ℃. ΔT at the ends: 60 − 30 = 30 and 40 − 20 = 20, so LMTD = (30 − 20)/ln(1.5) = 24.66 K. Resistances per 1 m: inside 1/(80 × 2π × 0.010) = 0.1989; wall ln(11/10)/(2π × 386) = 0.00004; outside 1/(50 × 2π × 0.011) = 0.2894; total 0.4884 K/W. Q = 24.66/0.4884 = 50.5 W.
+
+Q 56 | me | Thermodynamics & Applications
+(Numerical answer) A liquid comes out of the reactor of a chemical plant at 250 ℃ temperature with a flow rate of 100 LPM. The ambient temperature is 25 ℃. Density and specific heat of the liquid remain constant at 1000 kg/m³ and 4.18 kJ/kg K, respectively, for the given range of temperature. The rate of exergy associated with the hot liquid stream at the exit of the plant is ________ kW (rounded off to 2 decimal places).
+= 396.00 to 406.00
+~ Mass flow ṁ = 100 L/min × 1 kg/L = 1.667 kg/s. For an incompressible liquid the thermal flow exergy is ψ = c[(T − T₀) − T₀ ln(T/T₀)] with T = 523.15 K and T₀ = 298.15 K. ψ = 4.18[225 − 298.15 ln(1.7547)] = 4.18[225 − 167.65] = 4.18 × 57.35 = 239.7 kJ/kg. Exergy rate = 1.667 × 239.7 = 399.5 kW.
+
+Q 57 | me | Thermodynamics & Applications
+(Numerical answer) A rigid closed vertical cylindrical vessel of 15 cm diameter contains 5 kg water at 80 ℃ with 10% quality. The water is heated till its temperature reaches 130 ℃. Considering only a horizontal separated interface between liquid and vapor, the dip in the liquid level after the heating process is ________ cm (rounded off to 2 decimal places). Properties of water at various saturation temperatures are given in the table below.
+T (℃): v_f (m³/kg), v_g (m³/kg), u_f (kJ/kg), u_g (kJ/kg)
+80: 0.001029, 3.4053, 334.97, 2481.60
+130: 0.001070, 0.66808, 546.10, 2539.50
+T, v, and u are temperature, specific volume, and specific internal energy, respectively. Subscripts f and g represent saturated liquid and saturated vapor, respectively.
+= 11.00 to 11.90
+~ Rigid vessel, so v stays constant: v = 0.001029 + 0.1(3.4053 − 0.001029) = 0.34146 m³/kg. At 130 ℃: x₂ = (0.34146 − 0.00107)/(0.66808 − 0.00107) = 0.5103. Liquid volume before: 4.5 kg × 0.001029 = 0.0046305 m³; after: 5(1 − 0.5103) × 0.00107 = 2.4485 × 0.00107 = 0.0026199 m³. Drop in volume 0.0020106 m³ over area π(0.075)² = 0.017671 m² gives a level dip of 0.1138 m = 11.38 cm.
+
+Q 58 | me | Fluid Mechanics
+(Numerical answer) An inward flow reaction turbine, having an outer diameter of 1 m, runs at 600 RPM. The normal component of absolute velocity at the inlet is 10 m/s. If the guide blade angle is 15°, then the inlet vane angle of the runner is ________ degree (rounded off to 1 decimal place).
+= 57.5 to 61.5
+~ Blade speed at inlet u = πDN/60 = π × 1 × 600/60 = 31.42 m/s. Guide blade angle α = 15° with flow velocity V_f = 10 m/s gives the whirl component V_w = V_f/tan 15° = 37.32 m/s. Since V_w > u, the vane angle satisfies tan θ = V_f/(V_w − u) = 10/(37.32 − 31.42) = 10/5.90 = 1.694. θ = tan⁻¹(1.694) = 59.4°.
+
+Q 59 | me | Manufacturing & Industrial Engineering
+(Numerical answer) In a deep drawing operation of a rectangular sheet metal, 30% stretching in length results in 15% reduction in thickness. Assuming volume constancy, the normal anisotropy of the sheet metal is ________ (rounded off to 2 decimal places).
+= 0.59 to 0.63
+~ True strains: length ε_l = ln 1.30 = 0.2624, thickness ε_t = ln 0.85 = −0.1625. Volume constancy: ε_w = −(ε_l + ε_t) = −(0.2624 − 0.1625) = −0.0999. Normal anisotropy (Lankford ratio) r = ε_w/ε_t = (−0.0999)/(−0.1625) = 0.61.
+
+Q 60 | me | Manufacturing & Industrial Engineering
+(Numerical answer) The actual demand for castings in a factory is 500 units and 635 units for the months of January 2026 and February 2026, respectively. The forecasted demand for January 2026 is 250 units and smoothing constant is 0.7. Using the exponential smoothing method, the forecast of the demand for castings in March 2026 is________ units (in integer).
+= 572 to 572
+~ Exponential smoothing: F(t+1) = F(t) + α[D(t) − F(t)] with α = 0.7. February: F = 250 + 0.7(500 − 250) = 250 + 175 = 425. March: F = 425 + 0.7(635 − 425) = 425 + 147 = 572 units.
+
+Q 61 | me | Manufacturing & Industrial Engineering
+(Numerical answer) The inventory holding cost of an item is ₹ 0.50 per unit per month and the ordering cost per order is ₹ 550. A stockist needs to supply 10000 units of the item per year to the customers. Assume demand is fixed and shortage cost is infinite. Using classical economic order quantity (EOQ) model, the optimal lot size is ________ units per order (rounded off to nearest integer).
+= 1353 to 1355
+~ Put the holding cost on the same yearly basis as demand: H = 0.50 × 12 = ₹ 6 per unit per year. EOQ = √(2DC₀/H) = √(2 × 10000 × 550/6) = √1833333 = 1354 units per order.
+
+Q 62 | me | Manufacturing & Industrial Engineering
+(Numerical answer) A metal has FCC crystal structure with 2.71 g/cm³ of density and 26.98 g/mol of atomic weight. The Avogadro's number is 6.023 × 10²³. The atomic radius of the metal is ________ nm (rounded off to 2 decimal places).
+= 0.12 to 0.16
+~ An FCC unit cell holds n = 4 atoms, so ρ = nA/(a³N_A). a³ = 4 × 26.98/(2.71 × 6.023 × 10²³) = 6.612 × 10⁻²³ cm³, giving a = 4.045 × 10⁻⁸ cm = 0.4045 nm. In FCC atoms touch along the face diagonal: 4r = √2 a, so r = √2 × 0.4045/4 = 0.143 nm ≈ 0.14 nm.
+
+Q 63 | me | Manufacturing & Industrial Engineering
+(Numerical answer) During orthogonal turning by using a single point cutting tool, feed rate is 0.24 mm/rev. The uncut chip thickness is 0.23 mm. The shear angle, tangential force component, and radial force component are 20°, 800 N, and 150 N, respectively. The value of shear force is ________ N (rounded off to 2 decimal places).
+= 571.00 to 574.00
+~ Uncut thickness t = f sin κ, so sin κ = 0.23/0.24 = 0.9583 and cos κ = 0.2857 (κ = principal cutting edge angle). The radial force is the component of the thrust force F_t along the radial direction: F_r = F_t cos κ, so F_t = 150/0.2857 = 525.1 N. Shear force F_s = F_c cos φ − F_t sin φ = 800 cos 20° − 525.1 sin 20° = 751.8 − 179.6 = 572.2 N.
+
+Q 64 | me | Manufacturing & Industrial Engineering
+(Numerical answer) A drill bit during its lifetime can produce 150 through holes in a plate at a drill-speed of 200 RPM. If the drill-speed increases to 300 RPM, then it can produce 60 through holes in the same plate before the drill bit fails. Assume all other parameters remain constant. The value of the exponent in Taylor's tool life equation is ________ (rounded off to 2 decimal places).
+= 0.29 to 0.33
+~ With feed per revolution fixed, the time to drill one hole ∝ 1/N, so tool life T ∝ (holes)/N: T₁ ∝ 150/200 = 0.75 and T₂ ∝ 60/300 = 0.20. Cutting speed V ∝ N. Taylor: V₁T₁ⁿ = V₂T₂ⁿ, so (T₁/T₂)ⁿ = V₂/V₁, i.e. 3.75ⁿ = 1.5. n = ln 1.5/ln 3.75 = 0.4055/1.3218 = 0.31.
+
+Q 65 | me | Manufacturing & Industrial Engineering
+(Numerical answer) The activities of a PERT network and their corresponding activity time estimates (in weeks) i.e., optimistic (tₒ), most likely (tₘ), and pessimistic (tₚ) are given in the table below.
+Activity: tₒ, tₘ, tₚ
+1−2: 2, 4, 12
+1−3: 2, 4, 6
+1−4: 3, 4, 11
+2−5: 3, 6, 9
+3−4: 2, 5, 14
+3−5: 3, 3, 3
+4−5: 3, 6, 15
+5−6: 2, 5, 8
+The expected project length is ________ weeks (in integer).
+= 22 to 22
+~ Expected times tₑ = (tₒ + 4tₘ + tₚ)/6: 1−2 = 5, 1−3 = 4, 1−4 = 5, 2−5 = 6, 3−4 = 6, 3−5 = 3, 4−5 = 7, 5−6 = 5. Paths to node 6: 1−2−5−6 = 16; 1−3−5−6 = 12; 1−4−5−6 = 17; 1−3−4−5−6 = 4 + 6 + 7 + 5 = 22. The critical path is 1−3−4−5−6, so the expected project length is 22 weeks.
