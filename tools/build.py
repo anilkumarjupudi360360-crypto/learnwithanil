@@ -2233,6 +2233,14 @@ APL_PAPERS = [
   _apl('al24b', 2024, '5-year LLB', '', '9 June 2024', 'ఏపీ లాసెట్ 2024 — ఐదేళ్ల ఎల్‌ఎల్‌బీ'),
   _apl('al23a', 2023, '3-year LLB', 'Shift 2', '20 May 2023', 'ఏపీ లాసెట్ 2023 — మూడేళ్ల ఎల్‌ఎల్‌బీ'),
   _apl('al23b', 2023, '5-year LLB', 'Shift 2', '20 May 2023', 'ఏపీ లాసెట్ 2023 — ఐదేళ్ల ఎల్‌ఎల్‌బీ'),
+  _apl('al22a', 2022, '3-year LLB', 'Shift 2', '13 July 2022', 'ఏపీ లాసెట్ 2022 — మూడేళ్ల ఎల్‌ఎల్‌బీ'),
+  _apl('al22b', 2022, '5-year LLB', 'Shift 2', '13 July 2022', 'ఏపీ లాసెట్ 2022 — ఐదేళ్ల ఎల్‌ఎల్‌బీ'),
+  _apl('al21a', 2021, '3-year LLB', 'Shift 1', '22 September 2021', 'ఏపీ లాసెట్ 2021 — మూడేళ్ల ఎల్‌ఎల్‌బీ'),
+  _apl('al21b', 2021, '5-year LLB', 'Shift 1', '22 September 2021', 'ఏపీ లాసెట్ 2021 — ఐదేళ్ల ఎల్‌ఎల్‌బీ'),
+  _apl('al20a', 2020, '3-year LLB', 'Shift 2', '1 October 2020', 'ఏపీ లాసెట్ 2020 — మూడేళ్ల ఎల్‌ఎల్‌బీ'),
+  _apl('al20b', 2020, '5-year LLB', 'Shift 2', '1 October 2020', 'ఏపీ లాసెట్ 2020 — ఐదేళ్ల ఎల్‌ఎల్‌బీ'),
+  _apl('al19a', 2019, '3-year LLB', 'Shift 2', '6 May 2019', 'ఏపీ లాసెట్ 2019 — మూడేళ్ల ఎల్‌ఎల్‌బీ'),
+  _apl('al19b', 2019, '5-year LLB', 'Shift 2', '6 May 2019', 'ఏపీ లాసెట్ 2019 — ఐదేళ్ల ఎల్‌ఎల్‌బీ'),
 ]
 TGL_BLURB = ('TG LAWCET: 120 multiple-choice questions in 90 minutes on a computer, in English and Telugu, 1 mark each with no negative marking: '
              'General Knowledge & Mental Ability (30), Current Affairs (30) and Aptitude for the Study of Law (60).')
@@ -2240,12 +2248,25 @@ def _tgl(pid, year, course, shift, held, te):
     return _apl(pid, year, course, shift, held, te, ex='TG LAWCET', org='TGCHE', slugx='tg-lawcet', blurb=TGL_BLURB)
 TGL_PAPERS = [
   _tgl('tl26a', 2026, '3-year LLB', 'Shift 1', '18 May 2026', 'టీజీ లాసెట్ 2026 — మూడేళ్ల ఎల్‌ఎల్‌బీ (షిఫ్ట్ 1)'),
+  _tgl('tl26b', 2026, '3-year LLB', 'Shift 2', '18 May 2026', 'టీజీ లాసెట్ 2026 — మూడేళ్ల ఎల్‌ఎల్‌బీ (షిఫ్ట్ 2)'),
+  _tgl('tl26c', 2026, '5-year LLB', '', '18 May 2026', 'టీజీ లాసెట్ 2026 — ఐదేళ్ల ఎల్‌ఎల్‌బీ'),
   _tgl('tl25a', 2025, '3-year LLB', 'Shift 1', '6 June 2025', 'టీజీ లాసెట్ 2025 — మూడేళ్ల ఎల్‌ఎల్‌బీ (షిఫ్ట్ 1)'),
   _tgl('tl25b', 2025, '3-year LLB', 'Shift 2', '6 June 2025', 'టీజీ లాసెట్ 2025 — మూడేళ్ల ఎల్‌ఎల్‌బీ (షిఫ్ట్ 2)'),
   _tgl('tl25c', 2025, '5-year LLB', '', '6 June 2025', 'టీజీ లాసెట్ 2025 — ఐదేళ్ల ఎల్‌ఎల్‌బీ'),
   _tgl('tl24a', 2024, '3-year LLB', 'Shift 1', '3 June 2024', 'టీజీ లాసెట్ 2024 — మూడేళ్ల ఎల్‌ఎల్‌బీ (షిఫ్ట్ 1)'),
   _tgl('tl24b', 2024, '3-year LLB', 'Shift 2', '3 June 2024', 'టీజీ లాసెట్ 2024 — మూడేళ్ల ఎల్‌ఎల్‌బీ (షిఫ్ట్ 2)'),
   _tgl('tl24c', 2024, '5-year LLB', '', '3 June 2024', 'టీజీ లాసెట్ 2024 — ఐదేళ్ల ఎల్‌ఎల్‌బీ'),
+  _tgl('tl23a', 2023, '3-year LLB', 'Shift 1', '25 May 2023', 'టీజీ లాసెట్ 2023 — మూడేళ్ల ఎల్‌ఎల్‌బీ (షిఫ్ట్ 1)'),
+  _tgl('tl23b', 2023, '3-year LLB', 'Shift 2', '25 May 2023', 'టీజీ లాసెట్ 2023 — మూడేళ్ల ఎల్‌ఎల్‌బీ (షిఫ్ట్ 2)'),
+  _tgl('tl23c', 2023, '5-year LLB', '', '25 May 2023', 'టీజీ లాసెట్ 2023 — ఐదేళ్ల ఎల్‌ఎల్‌బీ'),
+  _tgl('tl22a', 2022, '3-year LLB', 'Shift 1', '21 July 2022', 'టీజీ లాసెట్ 2022 — మూడేళ్ల ఎల్‌ఎల్‌బీ (షిఫ్ట్ 1)'),
+  _tgl('tl22b', 2022, '3-year LLB', 'Shift 2', '21 July 2022', 'టీజీ లాసెట్ 2022 — మూడేళ్ల ఎల్‌ఎల్‌బీ (షిఫ్ట్ 2)'),
+  _tgl('tl22c', 2022, '5-year LLB', '', '22 July 2022', 'టీజీ లాసెట్ 2022 — ఐదేళ్ల ఎల్‌ఎల్‌బీ'),
+  _tgl('tl21a', 2021, '3-year LLB', 'Shift 1', '23 August 2021', 'టీజీ లాసెట్ 2021 — మూడేళ్ల ఎల్‌ఎల్‌బీ (షిఫ్ట్ 1)'),
+  _tgl('tl21b', 2021, '3-year LLB', 'Shift 2', '23 August 2021', 'టీజీ లాసెట్ 2021 — మూడేళ్ల ఎల్‌ఎల్‌బీ (షిఫ్ట్ 2)'),
+  _tgl('tl21c', 2021, '5-year LLB', '', '24 August 2021', 'టీజీ లాసెట్ 2021 — ఐదేళ్ల ఎల్‌ఎల్‌బీ'),
+  _tgl('tl20a', 2020, '3-year LLB', '', '9 October 2020', 'టీజీ లాసెట్ 2020 — మూడేళ్ల ఎల్‌ఎల్‌బీ'),
+  _tgl('tl20b', 2020, '5-year LLB', '', '9 October 2020', 'టీజీ లాసెట్ 2020 — ఐదేళ్ల ఎల్‌ఎల్‌బీ'),
 ]
 # ---------- AP EAPCET (Engineering stream) ----------
 # Anil, 23 Dec 2026: "can u do all at a time" (next-15 tasks). APSCHE's Master Question Papers with Preliminary Keys from
@@ -2304,8 +2325,8 @@ APL_SUBJ_TE = {'law': 'న్యాయ విద్య అభిరుచి (�
 def FAQ_APL(total, npapers):
     return [
       ('Where are the AP LAWCET previous year question papers?',
-       'APSCHE publishes the master question papers with the preliminary key on cets.apsche.ap.gov.in after each exam. This page has the AP LAWCET 2026, '
-       f'2025, 2024 and 2023 papers (3-year LLB and 5-year LLB), {total} questions in English and Telugu with APSCHE\'s key and an explanation for each.'),
+       'APSCHE publishes the master question papers with the preliminary key on cets.apsche.ap.gov.in after each exam. This page has the AP LAWCET papers '
+       f'of every year from 2026 to 2019 (3-year LLB and 5-year LLB), {total} questions in English and Telugu with APSCHE\'s key and an explanation for each.'),
       ('What is the AP LAWCET exam pattern?',
        '120 multiple-choice questions in 90 minutes, 1 mark each, no negative marking: Part A General Knowledge & Mental Ability 30, Part B Current Affairs 30 '
        'and Part C Aptitude for the Study of Law 60. The 3-year and 5-year LLB papers are separate but follow the same pattern. The qualifying mark is 35% '
@@ -2321,7 +2342,7 @@ def FAQ_APL(total, npapers):
 def FAQ_TGL(total, npapers):
     return [
       ('Where are the TG LAWCET previous year question papers?',
-       f'This page has {npapers} TG LAWCET papers (2026, 2025 and 2024, 3-year and 5-year LLB), {total} questions in English and Telugu with the official key and '
+       f'This page has {npapers} TG LAWCET papers (every year from 2026 to 2020, 3-year and 5-year LLB), {total} questions in English and Telugu with the official key and '
        'an explanation for each. TGCHE shows the master question papers with the preliminary key on lawcet.tgche.ac.in only during the objection period.'),
       ('What is the TG LAWCET exam pattern?',
        '120 multiple-choice questions in 90 minutes, 1 mark each, no negative marking: General Knowledge & Mental Ability 30, Current Affairs 30 and Aptitude '
@@ -7272,18 +7293,20 @@ def exam_confs():
            slugp='tg-lawcet', papers=TGL_PAPERS, subjects=APL_SUBJECTS, faq=FAQ_TGL, board='TGCHE', l2=L2_TE, pb='/tg-lawcet/',
            keyname="TGCHE's preliminary key", keyshort="TGCHE's key",
            te_name='టీజీ లాసెట్', te_paper='ప్రశ్నాపత్రం', subj_te=APL_SUBJ_TE,
-           title='TG LAWCET (TS LAWCET) Previous Year Question Papers with Answers – 2026, 2025 3-Year & 5-Year LLB, English & Telugu | Learn with Anil',
+           title='TG LAWCET (TS LAWCET) Previous Year Question Papers with Answers – 2026 to 2020, 3-Year & 5-Year LLB, English & Telugu | Learn with Anil',
            h1='TG LAWCET previous year question papers <em>with answers.</em>',
-           l2line='టీజీ లాసెట్ (టీఎస్ లాసెట్) 2026, 2025, 2024 ప్రశ్నాపత్రాలు (మూడేళ్ల, ఐదేళ్ల ఎల్‌ఎల్‌బీ) అధికారిక కీ సమాధానాలతో, ప్రతి ప్రశ్నకు వివరణ — తెలుగు, ఇంగ్లీష్‌లో.',
+           l2line='టీజీ లాసెట్ (టీఎస్ లాసెట్) 2026 నుంచి 2020 వరకు ప్రశ్నాపత్రాలు (మూడేళ్ల, ఐదేళ్ల ఎల్‌ఎల్‌బీ) అధికారిక కీ సమాధానాలతో, ప్రతి ప్రశ్నకు వివరణ — తెలుగు, ఇంగ్లీష్‌లో.',
            aka=('Telangana Law Common Entrance Test (TG LAWCET, earlier TS LAWCET) for admission to 3-year and 5-year LLB courses, conducted by '
                 'Osmania University for TGCHE (Telangana Council of Higher Education).'),
            aka_short='TG LAWCET / TS LAWCET (Telangana law entrance)',
-           desc=lambda t: (f"TG LAWCET (TS LAWCET) previous year question papers: 2026, 2025 and 2024 papers (3-year LLB shifts and 5-year LLB) with the official key, "
+           desc=lambda t: (f"TG LAWCET (TS LAWCET) previous year question papers: every year from 2026 to 2020 (3-year LLB shifts and 5-year LLB) with the official key, "
                            f"{t:,} questions in English and Telugu with explanations: GK & Mental Ability, Current Affairs and Aptitude for the Study of Law."),
-           eyebrow='TGCHE · TG LAWCET · 3-year &amp; 5-year LLB · 2026, 2025 &amp; 2024',
+           eyebrow='TGCHE · TG LAWCET · 3-year &amp; 5-year LLB · 2026 to 2020',
            papers_note=("Each paper is the official TG LAWCET master question paper with the preliminary key (the option marked correct there is the answer): "
-                        "the 2025 and 2024 papers from the council's master question paper PDFs (TSCHE in 2024), the 2026 3-year paper from the exam's official question-paper view. "
-                        "Every question is in English and Telugu as shown on the exam screen.")),
+                        "the 2025 and 2024 papers from the council's master question paper PDFs (TSCHE until 2024), the 2026 3-year Shift 1 paper from the exam's official question-paper view, "
+                        "and the other 2026 papers and the 2023 to 2020 papers from copies of the same master question papers. Every question is in English and Telugu as shown on the "
+                        "exam screen, except the 2023 5-year paper, which is the English-Urdu version and is given in English only. In the 2023 3-year Shift 2 paper, Q1 has no "
+                        "question text in the official paper; it is kept with a note. Where an answer looks doubtful, the explanation says so.")),
       dict(id='ap-high-court', dir='ap-high-court', src='ap-high-court', key='ap-hc', name='AP High Court', short='AP High Court', seo='AP High Court',
            slugp='ap-high-court', papers=AHC_PAPERS, subjects=AHC_SUBJECTS, faq=FAQ_AHC, board='High Court of A.P.', l2=L2_TE, pb='/ap-high-court/',
            keyname="the High Court's final key", keyshort="the High Court's key",
@@ -7304,17 +7327,19 @@ def exam_confs():
            slugp='ap-lawcet', papers=APL_PAPERS, subjects=APL_SUBJECTS, faq=FAQ_APL, board='APSCHE', l2=L2_TE, pb='/ap-lawcet/',
            keyname="APSCHE's preliminary key", keyshort="APSCHE's key",
            te_name='ఏపీ లాసెట్', te_paper='ప్రశ్నాపత్రం', subj_te=APL_SUBJ_TE,
-           title='AP LAWCET Previous Year Question Papers with Answers – 2026, 2025 3-Year & 5-Year LLB, English & Telugu | Learn with Anil',
+           title='AP LAWCET Previous Year Question Papers with Answers – 2026 to 2019, 3-Year & 5-Year LLB, English & Telugu | Learn with Anil',
            h1='AP LAWCET previous year question papers <em>with answers.</em>',
-           l2line='ఏపీ లాసెట్ 2026, 2025, 2024, 2023 ప్రశ్నాపత్రాలు (మూడేళ్ల, ఐదేళ్ల ఎల్‌ఎల్‌బీ) APSCHE కీ సమాధానాలతో, ప్రతి ప్రశ్నకు వివరణ — తెలుగు, ఇంగ్లీష్‌లో.',
+           l2line='ఏపీ లాసెట్ 2026 నుంచి 2019 వరకు ప్రశ్నాపత్రాలు (మూడేళ్ల, ఐదేళ్ల ఎల్‌ఎల్‌బీ) APSCHE కీ సమాధానాలతో, ప్రతి ప్రశ్నకు వివరణ — తెలుగు, ఇంగ్లీష్‌లో.',
            aka=('Andhra Pradesh Law Common Entrance Test (AP LAWCET) for admission to 3-year and 5-year LLB courses, '
                 'conducted by APSCHE (Andhra Pradesh State Council of Higher Education).'),
            aka_short='AP LAWCET (APSCHE law entrance)',
-           desc=lambda t: (f"AP LAWCET previous year question papers: 2026, 2025, 2024 and 2023 papers (3-year LLB and 5-year LLB) with APSCHE's key, "
+           desc=lambda t: (f"AP LAWCET previous year question papers: every year from 2026 to 2019 (3-year LLB and 5-year LLB) with APSCHE's key, "
                            f"{t:,} questions in English and Telugu with explanations: GK & Mental Ability, Current Affairs and Aptitude for the Study of Law."),
-           eyebrow='APSCHE · AP LAWCET · 3-year &amp; 5-year LLB · 2026 to 2023',
+           eyebrow='APSCHE · AP LAWCET · 3-year &amp; 5-year LLB · 2026 to 2019',
            papers_note=("Each paper is APSCHE's own Master Question Paper with Preliminary Key for AP LAWCET (cets.apsche.ap.gov.in): the option marked "
-                        "correct there is the answer. Every question is in English and Telugu as shown on the exam screen.")),
+                        "correct there is the answer; the 2022 to 2020 papers are copies of the same master question papers. The 2019 papers have no marked options, so "
+                        "their answers come from APSCHE's official key of 6 May 2019. Where APSCHE accepted two options, the explanation says so; a question "
+                        "with no correct option, for which APSCHE gave full marks to all, is left out. Every question is in English and Telugu as printed.")),
       dict(id='ap-eapcet', dir='ap-eapcet', src='ap-eapcet', key='ap-eap', name='AP EAPCET (Engineering)', short='AP EAPCET', seo='AP EAPCET',
            slugp='ap-eapcet', papers=EAP_PAPERS, subjects=EAP_SUBJECTS, faq=FAQ_EAP, board='APSCHE', l2=L2_TE, pb='/ap-eapcet/',
            keyname="APSCHE's preliminary key", keyshort="APSCHE's key",
