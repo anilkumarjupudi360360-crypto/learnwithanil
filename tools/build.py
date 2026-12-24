@@ -2995,7 +2995,7 @@ def FAQ_WBJEE(total, npapers):
 
 # ---------- JEE (Main) ----------
 # Anil, 24 Dec 2026: "continue". Source: NTA's official JEE (Main) 2026 Session 2 B.E./B.Tech question papers (jeemain.nta.nic.in, shift-wise
-# PDFs, 2-6 April 2026) with NTA's final answer key "on which result compiled" (Question ID -> Option ID, mapped to option numbers).
+# PDFs, 2-8 April 2026) with NTA's final answer key "on which result compiled" (Question ID -> Option ID, mapped to option numbers).
 # Dropped and marks-to-all questions are left out. Numerical-value questions have no options (quick recall in the app). English only.
 # Work files: /home/claude/jeemain.
 JM_BLURB = ('JEE (Main) B.E./B.Tech paper: 75 questions for 300 marks in 3 hours on a computer, 25 each in Mathematics, Physics and Chemistry '
@@ -3016,13 +3016,14 @@ JM_PAPERS = [
   _jm('jm26f', '5 April', 2, []),
   _jm('jm26g', '6 April', 1, []),
   _jm('jm26h', '6 April', 2, []),
+  _jm('jm26i', '8 April', 2, []),
 ]
 
 
 def FAQ_JM(total, npapers):
     return [
       ('Where can I get JEE Main 2026 question papers with answers?',
-       f'This page has {npapers} JEE (Main) 2026 Session 2 B.E./B.Tech shift papers (2 to 6 April 2026), {total} questions in Mathematics, '
+       f'This page has {npapers} JEE (Main) 2026 Session 2 B.E./B.Tech shift papers (2 to 8 April 2026), {total} questions in Mathematics, '
        'Physics and Chemistry, each with NTA\'s final answer and a worked solution.'),
       ('Are the answers official?',
        'Yes. Every answer is from NTA\'s final answer key on which the result was compiled. Questions NTA dropped or gave marks to all are '
@@ -7666,7 +7667,7 @@ def exam_confs():
                 'engineering colleges, and as the qualifier for JEE (Advanced).'),
            aka_short='JEE (Main), conducted by NTA',
            l2line='जेईई (मेन) 2026 सत्र 2 के शिफ्ट-वार प्रश्न पत्र, एनटीए की अंतिम उत्तर कुंजी और हल के साथ (अंग्रेज़ी में)।',
-           desc=lambda t: (f"JEE Main 2026 question papers with answers: Session 2 B.Tech shifts of 2 to 6 April 2026, {t:,} questions with NTA's "
+           desc=lambda t: (f"JEE Main 2026 question papers with answers: Session 2 B.Tech shifts of 2 to 8 April 2026, {t:,} questions with NTA's "
                            f"final answer key and a worked solution for each; practice and timed tests."),
            eyebrow='NTA · JEE (Main) · 2026 Session 2',
            papers_note=("Each paper is NTA's official JEE (Main) 2026 Session 2 question paper for that shift, with every answer from NTA's final "

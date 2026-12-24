@@ -1,0 +1,676 @@
+# JEE (Main) 2026 Session 2, B.E./B.Tech (Paper 1), 8 April 2026, Shift 2: NTA's official English question paper from jeemain.nta.nic.in, with answers from NTA's final answer key on which the result was compiled. Mathematics 1–25, Physics 26–50, Chemistry 51–75 (questions 21–25, 46–50 and 71–75 of each subject are numerical-value).
+
+Q 1 | mat | Functions & Algebra
+Consider the relation R on the set {−2, −1, 0, 1, 2} defined by (a, b) ∈ R if and only if 1 + ab > 0. Then, among the statements:
+I. The number of elements in R is 17
+II. R is an equivalence relation
+(1) Only I is true
+(2) Only II is true
+(3) Both I and II are true
+(4) Neither I nor II is true
+= 1
+~ For integers, 1 + ab > 0 means ab ≥ 0. Pairs with a zero: 5 + 5 − 1 = 9; both from {1, 2}: 4; both from {−2, −1}: 4; total 17, so I is true. (1, 0) ∈ R and (0, −1) ∈ R but 1 + (1)(−1) = 0, so (1, −1) ∉ R: R is not transitive, II is false. Only I is true.
+
+Q 2 | mat | Complex Numbers
+The number of values of z ∈ ℂ, satisfying the equations |z − (4 + 8i)| = √10 and |z − (3 + 5i)| + |z − (5 + 11i)| = 4√5, is:
+(1) 0
+(2) 2
+(3) 1
+(4) 4
+= 2
+~ The first is a circle with centre (4, 8) and radius √10. The second is an ellipse with foci (3, 5), (5, 11): centre (4, 8), 2a = 4√5 so a² = 20, and the focal distance 2c = √(2² + 6²) = 2√10, so c² = 10 and b² = 20 − 10 = 10. The circle is concentric with radius √10 = b, so it touches the ellipse only at the two ends of the minor axis: 2 values.
+
+Q 3 | mat | Matrices & Determinants
+If the system of linear equations: x + y + z = 6, x + 2y + 5z = 10, 2x + 3y + λz = μ has infinitely many solutions, then the value of λ + μ equals:
+(1) 12
+(2) 16
+(3) 22
+(4) 28
+= 3
+~ Coefficient determinant |1 1 1; 1 2 5; 2 3 λ| = (2λ − 15) − (λ − 10) + (3 − 4) = λ − 6 = 0 gives λ = 6. Then the third left side is the sum of the first two (2x + 3y + 6z), so consistency needs μ = 6 + 10 = 16. λ + μ = 22.
+
+Q 4 | mat | Matrices & Determinants
+Let A = [[α, 1, 2], [2, 3, 0], [0, 4, 5]] and B = [[1, 0, 0], [0, −5α, 0], [0, 4α, −2α]] + adj(A). If det(B) = 66, then det(adj(A)) equals:
+(1) 289
+(2) 361
+(3) 441
+(4) 529
+= 3
+~ Cofactors of A give adj(A) = [[15, 3, −6], [−10, 5α, 4], [8, −4α, 3α − 2]]. So B = [[16, 3, −6], [−10, 0, 4], [8, 0, α − 2]]. Expanding along column 2: det B = −3[−10(α − 2) − 32] = 30α + 36 = 66, so α = 1. det A = 15α − 10 + 16 = 21, and det(adj A) = (det A)² = 441.
+
+Q 5 | mat | Trigonometry
+Let α = 3 + 4 + 8 + 9 + 13 + 14 + … upto 40 terms. If (tan β)^(α/1020) is a root of the equation x² + x − 2 = 0, β ∈ (0, π/2), then sin²β + 3cos²β is equal to:
+(1) 2
+(2) 7/4
+(3) 5/2
+(4) 3/2
+= 1
+~ Pair the terms: 7 + 17 + 27 + … (20 pairs) = (20/2)(14 + 19·10) = 2040, so α/1020 = 2. Roots of x² + x − 2 = 0 are 1 and −2; tan²β ≥ 0 so tan²β = 1, β = π/4. Then sin²β + 3cos²β = 1/2 + 3/2 = 2.
+
+Q 6 | mat | Probability & Statistics
+A candidate has to go to the examination centre to appear in an examination. The candidate uses only one means of transportation for the entire distance out of bus, scooter and car. The probabilities of the candidate going by bus, scooter and car, respectively, are 2/5, 1/5 and 2/5. The probabilities that the candidate reaches late at the examination centre are 1/5, 1/3 and 1/4 if the candidate uses bus, scooter and car, respectively. Given that the candidate reached late at the examination centre, the probability that the candidate travelled by bus is:
+(1) 11/37
+(2) 12/37
+(3) 13/37
+(4) 14/37
+= 2
+~ Total probability of being late = (2/5)(1/5) + (1/5)(1/3) + (2/5)(1/4) = 12/150 + 10/150 + 15/150 = 37/150. By Bayes' theorem, P(bus | late) = (12/150)/(37/150) = 12/37.
+
+Q 7 | mat | Probability & Statistics
+A set of four observations has mean 1 and variance 13. Another set of six observations has mean 2 and variance 1. Then, the variance of all these 10 observations is equal to:
+(1) 5.96
+(2) 6.14
+(3) 6.04
+(4) 6.24
+= 3
+~ First set: Σx = 4, Σx² = 4(13 + 1) = 56. Second set: Σx = 12, Σx² = 6(1 + 4) = 30. Combined: mean = 16/10 = 1.6, Σx² = 86, so variance = 86/10 − 1.6² = 8.6 − 2.56 = 6.04.
+
+Q 8 | mat | Functions & Algebra
+If 26((2³/3)(¹²C₂) + (2⁵/5)(¹²C₄) + (2⁷/7)(¹²C₆) + … + (2¹³/13)(¹²C₁₂)) = 3¹³ − α, then α is equal to:
+(1) 45
+(2) 48
+(3) 51
+(4) 54
+= 3
+~ Use ¹²Cₖ/(k + 1) = ¹³Cₖ₊₁/13, so the bracket is (1/13) Σ ¹³Cⱼ 2ʲ over odd j = 3, 5, …, 13. The full odd sum Σ ¹³Cⱼ 2ʲ (j odd) = (3¹³ − (−1)¹³)/2 = (3¹³ + 1)/2; removing j = 1 (term 26) leaves (3¹³ + 1)/2 − 26. Multiply by 26/13 = 2: 3¹³ + 1 − 52 = 3¹³ − 51, so α = 51.
+
+Q 9 | mat | Probability & Statistics
+A person has three different bags and four different books. The number of ways, in which he can put these books in the bags so that no bag is empty, is:
+(1) 18
+(2) 36
+(3) 39
+(4) 72
+= 2
+~ Count onto maps from 4 books to 3 bags by inclusion–exclusion: 3⁴ − 3·2⁴ + 3·1⁴ = 81 − 48 + 3 = 36. (Equivalently, choose the bag with 2 books and its pair: 3 × ⁴C₂ × 2! = 36.)
+
+Q 10 | mat | Coordinate Geometry
+If a straight line drawn through the point of intersection of the lines 4x + 3y − 1 = 0 and 3x + 4y − 1 = 0, meets the co-ordinate axes at the points P and Q, then the locus of the mid point of PQ is:
+(1) x + y − 7 = 0
+(2) x + y − 14xy = 0
+(3) 2x + y + 14xy = 0
+(4) x + 2y − 14xy = 0
+= 2
+~ The lines meet at (1/7, 1/7). Write the line as x/a + y/b = 1 with P(a, 0), Q(0, b); passing through (1/7, 1/7) gives 1/a + 1/b = 7. Midpoint (h, k) = (a/2, b/2), so 1/(2h) + 1/(2k) = 7, i.e. h + k = 14hk. Locus: x + y − 14xy = 0.
+
+Q 11 | mat | Coordinate Geometry
+Let O be the vertex of the parabola y² = 4x and its chords OP and OQ are perpendicular to each other. If the locus of the mid-point of the line segment PQ is a conic C, then the length of its latus rectum is:
+(1) 1
+(2) 2
+(3) 4
+(4) 8
+= 2
+~ Take P(t₁², 2t₁), Q(t₂², 2t₂); slopes of OP, OQ are 2/t₁, 2/t₂, so perpendicularity gives t₁t₂ = −4. Midpoint: k = t₁ + t₂, h = (t₁² + t₂²)/2 = (k² − 2t₁t₂)/2 = (k² + 8)/2. Locus y² = 2x − 8 = 2(x − 4), a parabola with latus rectum 2.
+
+Q 12 | mat | Trigonometry
+Let α = 3 sin⁻¹(6/11) and β = 3 cos⁻¹(4/9), where inverse trigonometric functions take only the principal values. Given below are two statements:
+Statement I: cos(α + β) > 0.
+Statement II: cos(α) < 0.
+In the light of the above statements, choose the correct answer from the options given below:
+(1) Both Statement I and Statement II are true
+(2) Both Statement I and Statement II are false
+(3) Statement I is true but Statement II is false
+(4) Statement I is false but Statement II is true
+= 1
+~ 6/11 > 1/2, so sin⁻¹(6/11) > π/6 and α > π/2; also 6/11 < 1/√2 so α < 3π/4. Hence cos α < 0 (II true). 4/9 < 1/2 gives cos⁻¹(4/9) > π/3, and 4/9 > 0 gives it < π/2, so β ∈ (π, 3π/2). Numerically α ≈ 99.2°, β ≈ 190.8°, α + β ≈ 290° lies in (3π/2, 2π), so cos(α + β) > 0 (I true). Both true.
+
+Q 13 | mat | Calculus
+For the function f(x) = e^(sin|x|) − |x|, x ∈ ℝ, consider the following statements:
+Statement I: f is differentiable for all x ∈ ℝ.
+Statement II: f is increasing in (−π, −π/2).
+In the light of the above statements, choose the correct answer from the options given below:
+(1) Both Statement I and Statement II are true
+(2) Both Statement I and Statement II are false
+(3) Statement I is true but Statement II is false
+(4) Statement I is false but Statement II is true
+= 1
+~ Only x = 0 is doubtful. For x > 0, f′ = cos x·e^(sin x) − 1 → 0; for x < 0, f = e^(−sin x) + x, f′ = −cos x·e^(−sin x) + 1 → 0. Both one-sided derivatives are 0, so f is differentiable everywhere (I true). On (−π, −π/2), cos x < 0 so f′ = 1 + |cos x|e^(−sin x) > 0: f is increasing (II true).
+
+Q 14 | mat | Vector Algebra
+Let a⃗ = 4î − ĵ + 3k̂, b⃗ = 10î + 2ĵ − k̂ and a vector c⃗ be such that 2(a⃗ × b⃗) + 3(b⃗ × c⃗) = 0⃗. If a⃗·c⃗ = 15, then c⃗·(î + ĵ − 3k̂) is equal to:
+(1) −6
+(2) −5
+(3) −4
+(4) −3
+= 2
+~ The condition is b⃗ × (3c⃗ − 2a⃗) = 0⃗, so 3c⃗ = 2a⃗ + t b⃗. With a⃗·a⃗ = 26 and a⃗·b⃗ = 40 − 2 − 3 = 35: 3·15 = 52 + 35t gives t = −1/5. Now a⃗·(1, 1, −3) = −6 and b⃗·(1, 1, −3) = 15, so c⃗·(î + ĵ − 3k̂) = (2(−6) − 15/5)/3 = −15/3 = −5.
+
+Q 15 | mat | Vector Algebra
+Let the foot of perpendicular from the point (λ, 2, 3) on the line (x − 4)/1 = (y − 9)/2 = (z − 5)/1 be the point (1, μ, 2). Then the distance between the lines (x − 1)/2 = (y − 2)/3 = (z + 4)/6 and (x − λ)/2 = (y − μ)/3 = (z + 5)/6 is equal to:
+(1) 12/7
+(2) √145/7
+(3) √146/7
+(4) √143/7
+= 3
+~ On the line, x = 1 means parameter −3, so the foot is (1, 3, 2): μ = 3. Perpendicularity: (λ − 1, −1, 1)·(1, 2, 1) = λ − 2 = 0, so λ = 2. The two lines are parallel with direction (2, 3, 6), |d| = 7, through (1, 2, −4) and (2, 3, −5). Joining vector (1, 1, −1); (1, 1, −1) × (2, 3, 6) = (9, −8, 1), magnitude √146. Distance = √146/7.
+
+Q 16 | mat | Calculus
+The value of the integral ∫₀² √(x(x² + x + 1)) / ((√(x + 1))(√(x⁴ + x² + 1))) dx is equal to:
+(1) (1/3) logₑ(3 − 2√2)
+(2) (2/3) logₑ(4 + √2)
+(3) (2/3) logₑ(3 + 2√2)
+(4) (1/3) logₑ(1 + 6√2)
+= 3
+~ x⁴ + x² + 1 = (x² + x + 1)(x² − x + 1), and (x + 1)(x² − x + 1) = x³ + 1, so the integrand simplifies to √x/√(1 + x³). Put t = x^(3/2), dt = (3/2)√x dx: integral = (2/3)∫₀^(2√2) dt/√(1 + t²) = (2/3) ln(t + √(1 + t²)) from 0 to 2√2 = (2/3) ln(2√2 + 3).
+
+Q 17 | mat | Calculus
+Let y = y(x) be the solution of the differential equation x√(1 − x²) dy + (y√(1 − x²) − x cos⁻¹x) dx = 0, x ∈ (0, 1), lim(x→1⁻) y(x) = 1. Then y(1/2) equals:
+(1) 3 − π/√3
+(2) 4 − √3π
+(3) 4 − 2π/√3
+(4) 3 − π/(2√3)
+= 1
+~ Divide by x√(1 − x²): dy/dx + y/x = cos⁻¹x/√(1 − x²). Integrating factor x: d(xy)/dx = x cos⁻¹x/√(1 − x²). By parts with v = −√(1 − x²): xy = −√(1 − x²) cos⁻¹x − x + C. As x → 1⁻, 1 = −1 + C, so C = 2. At x = 1/2: y/2 = −(√3/2)(π/3) − 1/2 + 2, so y = 3 − π/√3.
+
+Q 18 | mat | Calculus
+Let f : (1, ∞) → ℝ be a function defined as f(x) = (x − 1)/(x + 1). Let f^(i+1)(x) = f(f^i(x)), i = 1, 2, …, 25, where f¹(x) = f(x). If g(x) + f²⁶(x) = 0, x ∈ (1, ∞), then the area of the region bounded by the curves y = g(x), 2y = 2x − 3, y = 0 and x = 4 is:
+(1) 1/8 + logₑ2
+(2) 1/4 + logₑ2
+(3) 5/6 + 3logₑ2
+(4) 5/6 + logₑ2
+= 1
+~ f(f(x)) = ((x − 1) − (x + 1))/((x − 1) + (x + 1)) = −1/x, so f⁴(x) = x and f²⁶ = f² = −1/x; hence g(x) = 1/x. The line y = x − 3/2 meets y = 0 at x = 3/2 and meets y = 1/x where 2x² − 3x − 2 = 0, i.e. x = 2. Area = ∫(3/2 to 2) (x − 3/2) dx + ∫(2 to 4) dx/x = 1/8 + ln 2.
+
+Q 19 | mat | Calculus
+Let f(x) = 1/3 for x ≤ π/2, and f(x) = b(1 − sin x)/(π − 2x)² for x > π/2. If f is continuous at x = π/2, then the value of ∫₀^(3b−6) |x² + 2x − 3| dx is:
+(1) 5
+(2) 2
+(3) 3
+(4) 4
+= 4
+~ Put x = π/2 + h: 1 − sin x = 1 − cos h ≈ h²/2 and (π − 2x)² = 4h², so the right limit is b/8 = 1/3, b = 8/3 and 3b − 6 = 2. x² + 2x − 3 = (x + 3)(x − 1) is negative on (0, 1). ∫₀¹ (3 − 2x − x²) dx = 5/3 and ∫₁² (x² + 2x − 3) dx = 7/3; total 4.
+
+Q 20 | mat | Coordinate Geometry
+Let x²/f(a² + 7a + 3) + y²/f(3a + 15) = 1 represent an ellipse with major axis along y-axis, where f is a strictly decreasing positive function on ℝ. If the set of all possible values of a is ℝ − [α, β], then α² + β² is equal to:
+(1) 28
+(2) 40
+(3) 61
+(4) 24
+= 2
+~ Major axis along y needs f(3a + 15) > f(a² + 7a + 3). As f is strictly decreasing, 3a + 15 < a² + 7a + 3, i.e. a² + 4a − 12 > 0, (a + 6)(a − 2) > 0. So a ∈ ℝ − [−6, 2], and α² + β² = 36 + 4 = 40.
+
+Q 21 | mat | Functions & Algebra
+(Numerical answer) The sum of squares of all the real solutions of the equation log₍ₓ₊₁₎(2x² + 5x + 3) = 4 − log₍₂ₓ₊₃₎(x² + 2x + 1) is equal to ______.
+= 2
+~ 2x² + 5x + 3 = (2x + 3)(x + 1) and x² + 2x + 1 = (x + 1)². With t = log₍ₓ₊₁₎(2x + 3) the equation is 1 + t = 4 − 2/t, i.e. t² − 3t + 2 = 0, t = 1 or 2. t = 1: 2x + 3 = x + 1, x = −2 (not allowed, base x + 1 < 0). t = 2: 2x + 3 = (x + 1)², x² = 2; only x = √2 satisfies x > −1. Sum of squares = 2.
+
+Q 22 | mat | Calculus
+(Numerical answer) If ∫(π/6 to π/4) (cot(x − π/3) cot(x + π/3) + 1) dx = α logₑ(√3 − 1), then 9α² is equal to ______.
+= 12
+~ With A = x − π/3, B = x + π/3: cot(B − A) = (cot A cot B + 1)/(cot A − cot B) and cot(2π/3) = −1/√3, so the integrand is −(1/√3)(cot A − cot B). Integral = −(1/√3)[ln|sin(x − π/3)/sin(x + π/3)|] from π/6 to π/4 = −(1/√3)[ln(2 − √3) − ln(1/2)] = −(1/√3) ln(4 − 2√3) = −(2/√3) ln(√3 − 1). So α = −2/√3 and 9α² = 12.
+
+Q 23 | mat | Vector Algebra
+(Numerical answer) Let a line L₁ pass through the origin and be perpendicular to the lines L₂: r⃗ = (3 + t)î + (2t − 1)ĵ + (2t + 4)k̂ and L₃: r⃗ = (3 + 2s)î + (3 + 2s)ĵ + (2 + s)k̂, t, s ∈ ℝ. If (a, b, c), a ∈ ℤ, is the point on L₃ at a distance of √17 from the point of intersection of L₁ and L₂, then (a + b + c)² is equal to ______.
+= 4
+~ Direction of L₁ = (1, 2, 2) × (2, 2, 1) = (−2, 3, −2). Points (−2k, 3k, −2k) meet L₂ when t = −1, k = −1: intersection P(2, −3, 2). A point (3 + 2s, 3 + 2s, 2 + s) of L₃ at distance √17: (1 + 2s)² + (6 + 2s)² + s² = 17 gives 9s² + 28s + 20 = 0, s = −2 or −10/9. Integer a needs s = −2: point (−1, −1, 0), so (a + b + c)² = 4.
+
+Q 24 | mat | Coordinate Geometry
+(Numerical answer) Consider the circle C: x² + y² − 6x − 8y − 11 = 0. Let a variable chord AB of the circle C subtend a right angle at the origin. If the locus of the foot of the perpendicular drawn from the origin on the chord AB is the circle x² + y² − αx − βy − γ = 0, then α + β + 2γ is equal to ______.
+= 18
+~ If the foot is (h, k), the chord is hx + ky = p with p = h² + k². Homogenising C with (hx + ky)/p = 1 gives x² + y² − (6x + 8y)(hx + ky)/p − 11(hx + ky)²/p² = 0. A right angle at O needs coefficient sum of x² and y² = 0: 2 − (6h + 8k)/p − 11/p = 0, i.e. h² + k² − 3h − 4k − 11/2 = 0. So α = 3, β = 4, γ = 11/2 and α + β + 2γ = 18.
+
+Q 25 | mat | Functions & Algebra
+(Numerical answer) Let f be a polynomial function such that log₂(f(x)) = (log₂(2 + 2/3 + 2/9 + …… ∞)) · log₃(1 + f(x)/f(1/x)), x > 0 and f(6) = 37. Then ∑(n=1 to 10) f(n) is equal to ______.
+= 395
+~ The series is 2/(1 − 1/3) = 3, and log₂3 · log₃(u) = log₂(u), so f(x) = 1 + f(x)/f(1/x), i.e. f(x)f(1/x) = f(x) + f(1/x). Polynomial solutions are f(x) = 1 ± xⁿ; f(6) = 37 = 1 + 6² gives f(x) = x² + 1. ∑ f(n) = 385 + 10 = 395.
+
+Q 26 | phy | Mechanics
+A new unit (α) of length is chosen such that it is equal to the speed of light in vacuum. What is the distance between Venus and Earth in terms of α units if light takes 6 min. 40 s to cover this distance?
+(1) 200 α
+(2) 400 α
+(3) 300 α
+(4) 500 α
+= 2
+~ The new unit α is the distance light travels in 1 s (numerically c). 6 min 40 s = 400 s, so the distance = c × 400 s = 400 α.
+
+Q 27 | phy | Electricity & Magnetism
+Consider the equation H = x^p ϵ^q E^r / t^s, where H = magnetic field; E = electric field, ϵ = permittivity, x = distance, t = time. The values of p, q, r and s respectively are:
+(1) 1, 1, 1, 1
+(2) −1, 1, 2, 1
+(3) 1, −1, −2, 1
+(4) −1, −2, −2, 1
+= 1
+~ H (magnetic field intensity) has unit A/m. ϵE has the unit of electric displacement, C/m². Then x·ϵE/t has unit m·(C/m²)/s = (C/s)/m = A/m, matching H. So p = q = r = s = 1.
+
+Q 28 | phy | Mechanics
+A car moving with a speed of 54 km/h takes a turn of radius 20 m. A simple pendulum is suspended from the ceiling of the car. Determine the angle made by the string of the pendulum with the vertical during the turning. (Take g = 10 m/s²)
+(1) tan⁻¹(0.5)
+(2) tan⁻¹(0.75)
+(3) tan⁻¹(1.125)
+(4) tan⁻¹(0.25)
+= 3
+~ v = 54 km/h = 15 m/s, so the centripetal acceleration is v²/r = 225/20 = 11.25 m/s². In the car frame the string lines up with the net of g and the pseudo-acceleration: tan θ = (v²/r)/g = 11.25/10 = 1.125, θ = tan⁻¹(1.125).
+
+Q 29 | phy | Mechanics
+A gas balloon is going up with a constant velocity of 10 m/s. When this balloon reached a height of 75 m, a stone is dropped from it and balloon keeps moving up with the same velocity. The height of the balloon when the stone hits the ground is ______ m. (Take g = 10 m/s²)
+(1) 85
+(2) 150
+(3) 129
+(4) 125
+= 4
+~ The stone starts with the balloon's velocity, 10 m/s upward. Taking up as positive: −75 = 10t − 5t², so t² − 2t − 15 = 0 and t = 5 s. Meanwhile the balloon rises 10 × 5 = 50 m, reaching 75 + 50 = 125 m.
+
+Q 30 | phy | Waves & Optics
+A thin biconvex lens is prepared from the glass (μ = 1.5) both curved surfaces of which have equal radii of 20 cm each. Left side surface of the lens is silvered from outside to make it reflecting. To have the position of image and object at the same place, the object should be placed, from the lens at a distance of ______ cm.
+(1) 10
+(2) 12.5
+(3) 13
+(4) 13.5
+= 1
+~ Lens: 1/f = (1.5 − 1)(1/20 + 1/20) = 1/20, f = 20 cm. Silvered surface acts as a concave mirror of focal length R/2 = 10 cm. Equivalent mirror power P = 2/f_lens + 1/f_mirror = 2/20 + 1/10 = 1/5, so F = 5 cm. The image coincides with the object when the object is at the centre of curvature of this system, 2F = 10 cm.
+
+Q 31 | phy | Mechanics
+Two identical bodies, projected with the same speed at two different angles cover the same horizontal range R. If the time of flight of these bodies are 5 s and 10 s, respectively, then the value of R is ______ m. (Take g = 10 m/s²)
+(1) 250
+(2) 25
+(3) 500
+(4) 125
+= 1
+~ Equal ranges at the same speed mean complementary angles θ and 90° − θ. Then T₁T₂ = (2u sin θ/g)(2u cos θ/g) = 2(u² sin 2θ/g)/g = 2R/g. So R = gT₁T₂/2 = 10 × 5 × 10/2 = 250 m.
+
+Q 32 | phy | Mechanics
+A solid cylinder having radius R and length L is slipping on a rough horizontal plane. At time t = 0 the cylinder has a translational velocity v₀ = 49 m/s, perpendicular to its axis and a rotational velocity v₀/4R about the centre. The time taken by the cylinder to start rolling is ______ seconds. (coefficient of kinetic friction μ_K = 0.25 and g = 9.8 m/s²)
+(1) 15
+(2) 5
+(3) 10
+(4) 7.5
+= 2
+~ Since v₀ > ω₀R, kinetic friction μmg acts backward: v = v₀ − μgt, and its torque speeds up rotation: α = μmgR/(mR²/2) = 2μg/R, so ωR = v₀/4 + 2μgt. Rolling starts when v = ωR: (3/4)v₀ = 3μgt, t = v₀/(4μg) = 49/(4 × 0.25 × 9.8) = 5 s.
+
+Q 33 | phy | Properties of Matter & Thermodynamics
+A liquid of density 600 kg/m³ flowing steadily in a tube of varying cross-section. The cross-section at a point A is 1.0 cm² and that at B is 20 mm². Both the points A and B are in same horizontal plane, the speed of the liquid at A is 10 cm/s. The difference in pressures at A and B points is ______ Pa.
+(1) 18
+(2) 144
+(3) 36
+(4) 72
+= 4
+~ Continuity: v_B = v_A × A_A/A_B = 0.1 × 100/20 = 0.5 m/s. Bernoulli on a horizontal line: P_A − P_B = ½ρ(v_B² − v_A²) = ½ × 600 × (0.25 − 0.01) = 72 Pa.
+
+Q 34 | phy | Properties of Matter & Thermodynamics
+A spherical liquid drop of radius R acquires the terminal velocity v₁ when falls through a gas of viscosity η. Now the drop is broken into 64 identical droplets and each droplet acquires terminal velocity v₂ falling through the same gas. The ratio of terminal velocities v₁/v₂ is ______.
+(1) 4
+(2) 0.25
+(3) 32
+(4) 16
+= 4
+~ Volume is conserved: 64r³ = R³, so r = R/4. Stokes' law gives terminal velocity ∝ radius², so v₁/v₂ = (R/r)² = 4² = 16.
+
+Q 35 | phy | Properties of Matter & Thermodynamics
+One mole of diatomic gas having rotational modes only is kept in a cylinder with a piston system. The cross-section area of the cylinder is 4 cm². The gas is heated slowly to raise the temperature by 1.2 °C during which the piston moves by 25 mm. The amount of heat supplied to the gas is ______ J. (Atmospheric pressure = 100 kPa, R = 8.3 J/mol. K) (Neglect mass of the piston)
+(1) 24.8
+(2) 25
+(3) 15.04
+(4) 29.98
+= 1,2
+~ With translational + rotational modes f = 5, so ΔU = n(5/2)RΔT = 1 × 2.5 × 8.3 × 1.2 = 24.9 J. The work against the atmosphere is PΔV = 10⁵ × (4 × 10⁻⁴ × 0.025) = 1 J, so Q = ΔU + W comes out near 25 J. The data are not fully consistent (for one mole at constant pressure PΔV should equal nRΔT ≈ 10 J), and the values around 25 J are the intended answer: NTA's final key accepts both option (1) 24.8 and option (2) 25.
+
+Q 36 | phy | Properties of Matter & Thermodynamics
+Initial pressure and volume of a monoatomic ideal gas are P and V. The change in internal energy of this gas in adiabatic expansion to volume V_final = 27 V is ______ J.
+(1) −2 PV(3√3 − 1)
+(2) (4/3) PV
+(3) −(4/3) PV
+(4) (3/4) PV
+= 3
+~ For a monoatomic gas γ = 5/3, so P_f = P(1/27)^(5/3) = P/243 and P_fV_f = 27PV/243 = PV/9. ΔU = nC_vΔT = (P_fV_f − PV)/(γ − 1) = (PV/9 − PV)/(2/3) = −(8/9)(3/2)PV = −(4/3)PV.
+
+Q 37 | phy | Mechanics
+The frequency of oscillation of a mass m suspended by a spring is v₁. If the length of the spring is cut to half, the same mass oscillates with frequency v₂. The value of v₂/v₁ is ______.
+(1) 1
+(2) 2
+(3) √2
+(4) √3
+= 3
+~ Spring constant is inversely proportional to length (kL = constant), so halving the length doubles k. Frequency ∝ √(k/m), so v₂/v₁ = √2.
+
+Q 38 | phy | Modern Physics & Electronics
+A monochromatic source of light operating at 15 kW emits 2.5 × 10²² photons/s. The region of an electromagnetic spectrum to which the emitted electromagnetic radiation belongs to ______. (Take h = 6.6 × 10⁻³⁴ J.s and c = 3 × 10⁸ m/s).
+(1) Microwave
+(2) Infrared
+(3) Visible
+(4) Ultraviolet
+= 4
+~ Energy per photon = 15000/(2.5 × 10²²) = 6 × 10⁻¹⁹ J. Wavelength λ = hc/E = (6.6 × 10⁻³⁴ × 3 × 10⁸)/(6 × 10⁻¹⁹) = 3.3 × 10⁻⁷ m = 330 nm, which is shorter than visible light (about 400–700 nm): ultraviolet.
+
+Q 39 | phy | Electricity & Magnetism
+A current carrying circular loop of radius 2 cm with unit normal n̂ = (k̂ + î)/√2 is placed in a magnetic field, B⃗ = B₀(3î + 2k̂). If B₀ = 4 × 10⁻³ T and current I = 100√2 A, the torque experienced by the loop is ______ Wb.A. (π = 3.14)
+(1) 16 × 10⁻⁵ k̂
+(2) 5024 × 10⁻⁷ k̂
+(3) 5024 × 10⁻⁷ î
+(4) 5024 × 10⁻⁷ ĵ
+= 4
+~ Magnetic moment m⃗ = Iπr² n̂ = 100√2 × 3.14 × 4 × 10⁻⁴ × (î + k̂)/√2 = 0.1256(î + k̂). Torque τ⃗ = m⃗ × B⃗ = 0.1256 × 4 × 10⁻³ [(î + k̂) × (3î + 2k̂)]. (î + k̂) × (3î + 2k̂) = 3ĵ − 2ĵ = ĵ, so τ⃗ = 5.024 × 10⁻⁴ ĵ = 5024 × 10⁻⁷ ĵ.
+
+Q 40 | phy | Electricity & Magnetism
+A 30 cm long solenoid has 10 turns per cm and area of 5 cm². The current through the solenoid coil varies from 2 A to 4 A in 3.14 s. The e.m.f. induced in the coil is α × 10⁻⁵ V. The value α is ______.
+(1) 60
+(2) 12
+(3) 120
+(4) 34
+= 2
+~ n = 1000 turns/m, so L = μ₀n²Al = 4π × 10⁻⁷ × 10⁶ × 5 × 10⁻⁴ × 0.3 = 6π × 10⁻⁵ H. dI/dt = 2/3.14 = 2/π A/s. emf = L dI/dt = 6π × 10⁻⁵ × 2/π = 12 × 10⁻⁵ V, so α = 12.
+
+Q 41 | phy | Electricity & Magnetism
+Two point charges q₁ = 3 μC and q₂ = −4 μC are placed at points (2î + 3ĵ + 3k̂) and (î + ĵ + k̂) respectively. Force on charge q₂ is ______ N. (Take 1/(4πϵ₀) = 9 × 10⁹ SI Units)
+(1) (12î + 24ĵ + 24k̂) × 10⁻³
+(2) (4î + 8ĵ + 8k̂) × 10⁻³
+(3) (3î + 6ĵ + 6k̂) × 10⁻³
+(4) (−4î − 8ĵ − 8k̂) × 10⁻³
+= 2
+~ Vector from q₁ to q₂: r⃗ = (−1, −2, −2), |r| = 3. F⃗ on q₂ = kq₁q₂ r⃗/r³ = 9 × 10⁹ × (3 × 10⁻⁶)(−4 × 10⁻⁶) × (−1, −2, −2)/27 = −4 × 10⁻³ × (−1, −2, −2) = (4î + 8ĵ + 8k̂) × 10⁻³ N, pointing towards q₁ as expected for attraction.
+
+Q 42 | phy | Waves & Optics
+Light ray incident along a vector AO⃗ (AO⃗ = 2î − 3ĵ) emerges out along vector OB⃗ (OB⃗ = Cî − 4ĵ) as shown in the figure below. The value of C is ______.
+! img/jm26-08apr-s2-q042.png
+(1) 1.6
+(2) 0.16
+(3) 11.6
+(4) 16
+= 1
+~ The normal is along ĵ, so sin α = 2/√13 and sin β = C/√(C² + 16). Snell's law 1 × sin α = 1.5 sin β: 4/13 = 2.25C²/(C² + 16), so 4C² + 64 = 29.25C², C² = 64/25.25 ≈ 2.53 and C ≈ 1.6.
+
+Q 43 | phy | Modern Physics & Electronics
+K₁ and K₂ be the maximum kinetic energies of photoelectrons emitted from a surface of a given material for the light of wavelength λ₁ and λ₂, respectively. If λ₁ = 2λ₂ then the work function of material is given by:
+(1) K₂ + 2K₁
+(2) 2K₂ − K₁
+(3) K₁ − 2K₂
+(4) K₂ − 2K₁
+= 4
+~ Let E = hc/λ₂; then hc/λ₁ = E/2. Einstein's equation: K₁ = E/2 − φ and K₂ = E − φ. From the first, E = 2K₁ + 2φ; substituting, K₂ = 2K₁ + φ, so φ = K₂ − 2K₁.
+
+Q 44 | phy | Modern Physics & Electronics
+Two radioactive substances A and B of mass numbers 200 and 212 respectively, shows spontaneous α-decay with same Q value of 1 MeV. The ratio of energies of α-rays produced by A and B is ______.
+(1) 2548/2650
+(2) 2706/2646
+(3) 2597/2600
+(4) 2862/2499
+= 3
+~ Momentum conservation shares Q so that K_α = Q(A − 4)/A. For A: 196/200 MeV; for B: 208/212 MeV. Ratio = (196 × 212)/(200 × 208) = 41552/41600 = 2597/2600.
+
+Q 45 | phy | Modern Physics & Electronics
+The output Y for the given inputs A and B to the circuit is:
+! img/jm26-08apr-s2-q045.png
+(1) Option 1
+(2) Option 2
+(3) Option 3
+(4) Option 4
+= 2
+~ The upper AND gate gets A and B, the lower one gets A through the inverting bubble and B, and the OR combines them: Y = AB + A̅B = B. From the input graphs B = 1 for 0–2 s and 0 for 2–3 s (A changes at 1 s and 3 s but does not matter). So Y is high from 0 to 2 s and low from 2 to 3 s, which is graph (2).
+
+Q 46 | phy | Electricity & Magnetism
+(Numerical answer) A parallel plate capacitor is having separation between plates 0.885 mm. It has a capacitance of 1 μF when the space between the plates is filled with an insulating material of resistivity 1 × 10¹³ Ωm and resistance 17.7 × 10¹⁴ Ω. Relative permittivity of the insulating material is α × 10⁷. The value of α is ______. (Take permittivity of free space = 8.85 × 10⁻¹² F/m)
+= 2
+~ For the same slab, R = ρd/A and C = ε₀εᵣA/d, so RC = ρε₀εᵣ (the geometry cancels). εᵣ = RC/(ρε₀) = (17.7 × 10¹⁴ × 10⁻⁶)/(10¹³ × 8.85 × 10⁻¹²) = 17.7 × 10⁸/88.5 = 2 × 10⁷. So α = 2.
+
+Q 47 | phy | Waves & Optics
+(Numerical answer) Some distant star is to be observed by some telescope of diameter of objective lens a, at an angular resolution of 3.0 × 10⁻⁷ radian. If the wavelength of light from the star reaching the telescope is 500 nm, the minimum diameter of the objective lens of the telescope is ______ cm. (nearest interger)
+= 203
+~ Rayleigh criterion for a circular aperture: θ = 1.22λ/a. So a = 1.22 × 500 × 10⁻⁹/(3.0 × 10⁻⁷) = 2.033 m ≈ 203 cm.
+
+Q 48 | phy | Electricity & Magnetism
+(Numerical answer) A 5 mg particle carrying a charge of 5π × 10⁻⁶ C is moving with velocity of (3î + 2k̂) × 10⁻² m/s in a region having magnetic field B⃗ = 0.1 k̂ Wb/m². It moves a distance of α meter along k̂ when it completes 5 revolutions. The value of α is ______.
+= 2
+~ The velocity component along B⃗ (0.02 m/s along k̂) is unchanged, so the path is a helix. Period T = 2πm/(qB) = 2π × 5 × 10⁻⁶/(5π × 10⁻⁶ × 0.1) = 20 s. Pitch = 0.02 × 20 = 0.4 m, so in 5 revolutions it moves 2 m: α = 2.
+
+Q 49 | phy | Electricity & Magnetism
+(Numerical answer) The stored charge in the capacitor in steady state of the following circuit is ______ μC.
+! img/jm26-08apr-s2-q049.png
+= 200
+~ In steady state no current flows in the 10 Ω–capacitor branch, so the capacitor voltage equals the voltage across the right-hand 4 Ω resistor. The 12 Ω is directly across the battery. The 10 Ω middle resistor is in parallel with 4 + 4 + 2 = 10 Ω, giving 5 Ω; with the 5 Ω and lower-left 2 Ω the series total is 12 Ω, so 1 A flows. 0.5 A goes through the 4 + 4 + 2 path, giving 0.5 × 4 = 2 V across the right 4 Ω. Q = 100 μF × 2 V = 200 μC.
+
+Q 50 | phy | Mechanics
+(Numerical answer) Two masses of 3.4 kg and 2.5 kg are accelerated from an initial speed of 5 m/s and 12 m/s, respectively. The distances traversed by the masses in the 5th second are 104 m and 129 m, respectively. The ratio of their momenta after 10 s is x/8. The value of x is ______.
+= 9
+~ Distance in the nth second = u + a(2n − 1)/2 = u + 4.5a. Mass 1: 5 + 4.5a = 104 gives a = 22, so v = 5 + 220 = 225 m/s and p = 3.4 × 225 = 765. Mass 2: 12 + 4.5a = 129 gives a = 26, v = 272 m/s and p = 2.5 × 272 = 680. Ratio 765/680 = 9/8, so x = 9.
+
+Q 51 | che | Physical Chemistry
+Match List - I with List - II.
+List - I (Mass of substance): A. 1.8 mg water; B. 9.8 mg sulphuric acid; C. 1.8 mg carbon; D. 5.85 mg salt (NaCl)
+List - II (Number of atoms): I. 2 × 10⁻⁴ × N_A; II. 1.5 × 10⁻⁴ × N_A; III. 3 × 10⁻⁴ × N_A; IV. 7 × 10⁻⁴ × N_A
+Choose the correct answer from the options given below:
+(1) A-IV, B-III, C-I, D-II
+(2) A-III, B-II, C-IV, D-I
+(3) A-III, B-IV, C-II, D-I
+(4) A-III, B-IV, C-I, D-II
+= 3
+~ Moles × atoms per formula unit: H₂O 1.8 mg/18 = 10⁻⁴ mol × 3 = 3 × 10⁻⁴ N_A (III); H₂SO₄ 9.8 mg/98 = 10⁻⁴ mol × 7 = 7 × 10⁻⁴ N_A (IV); C 1.8 mg/12 = 1.5 × 10⁻⁴ N_A (II); NaCl 5.85 mg/58.5 = 10⁻⁴ mol × 2 = 2 × 10⁻⁴ N_A (I).
+
+Q 52 | che | Physical Chemistry
+Given below are two statements:
+Given: Molar mass of C, H, O, Cl are 12, 1, 16 and 35.5 g mol⁻¹, respectively
+Statement I: In 30% (w/w) solution of methanol in CCl₄ (at T K), the mole fraction of CCl₄ is equal to 0.33.
+Statement II: Mixture of methanol and CCl₄ shows positive deviation from Raoult's law.
+In the light of the above statements, choose the correct answer from the options given below:
+(1) Both Statement I and Statement II are true
+(2) Both Statement I and Statement II are false
+(3) Statement I is true but Statement II is false
+(4) Statement I is false but Statement II is true
+= 1
+~ In 100 g: 30 g CH₃OH = 30/32 = 0.9375 mol and 70 g CCl₄ = 70/154 = 0.4545 mol, so x(CCl₄) = 0.4545/1.392 ≈ 0.33 (I true). CCl₄ breaks up the hydrogen bonding between methanol molecules, so the A–B attractions are weaker than A–A: positive deviation (II true).
+
+Q 53 | che | Inorganic Chemistry
+Bromine trifluoride autoionizes to form BrF₂⁺ and BrF₄⁻. The shapes of the cation and anion are respectively ______, and ______.
+(1) bent, square planar
+(2) linear, square planar
+(3) bent, see-saw
+(4) linear, tetrahedral
+= 1
+~ BrF₂⁺: Br has 7 − 1 = 6 valence electrons, 2 bond pairs + 2 lone pairs (sp³), so it is bent. BrF₄⁻: 7 + 1 = 8 electrons, 4 bond pairs + 2 lone pairs (sp³d², octahedral arrangement with lone pairs trans), so it is square planar.
+
+Q 54 | che | Physical Chemistry
+Which of the following statements are not correct?
+A. For water, magnitude of K_b is more than the magnitude of K_f.
+B. The elevation in boiling point of water when a non-volatile solute is added to it is larger in magnitude than its depression in freezing point.
+C. Osmotic pressure measurement is preferred over any other colligative property to determine molar mass of proteins and polymers.
+D. The dimerised form of benzoic acid in benzene is C₆H₅−C(=O)−OH ···· O=C(OH)−C₆H₅
+Choose the correct answer from the options given below:
+(1) A and B only
+(2) A and D only
+(3) A, B and D only
+(4) A, C and D only
+= 3
+~ For water K_b = 0.52 and K_f = 1.86 K kg mol⁻¹, so A is wrong, and for the same molality ΔT_b < ΔT_f, so B is wrong. C is correct (osmotic pressure is large enough to measure at room temperature for macromolecules). D is wrong: the benzoic acid dimer is a cyclic structure with two O−H···O=C hydrogen bonds, not a single bond as drawn. Not correct: A, B and D.
+
+Q 55 | che | Physical Chemistry
+Consider the following reactions in which all the reactants and products are present in gaseous state:
+2xy ⇌ x₂ + y₂, K₁ = 2.5 × 10⁵
+xy + (1/2)z₂ ⇌ xyz, K₂ = 5 × 10⁻³
+The value of K₃ for the equilibrium (1/2)x₂ + (1/2)y₂ + (1/2)z₂ ⇌ xyz is:
+(1) 2.5 × 10⁻³
+(2) 2.5 × 10³
+(3) 1.0 × 10⁻⁵
+(4) 5 × 10⁻³
+= 3
+~ Reverse the first reaction and halve it: (1/2)x₂ + (1/2)y₂ ⇌ xy has K = K₁^(−1/2) = 1/500 = 2 × 10⁻³. Adding the second reaction multiplies the constants: K₃ = 2 × 10⁻³ × 5 × 10⁻³ = 1.0 × 10⁻⁵.
+
+Q 56 | che | Physical Chemistry
+Given at 298 K: E°(Fe²⁺/Fe) = X Volt, E°(Fe³⁺/Fe) = Y Volt. The E°(Fe³⁺/Fe²⁺) in Volt at 298 K is given by:
+(1) 2X − 3Y
+(2) 3Y − 2X
+(3) 3Y + 2X
+(4) Y + X
+= 2
+~ Add free energies, not potentials. Fe³⁺ + 3e⁻ → Fe: ΔG° = −3FY. Fe → Fe²⁺ + 2e⁻: ΔG° = +2FX. Sum, Fe³⁺ + e⁻ → Fe²⁺: −F·E° = −3FY + 2FX, so E° = 3Y − 2X.
+
+Q 57 | che | Physical Chemistry
+Given below are two statements: R = 8.314 J K⁻¹ mol⁻¹ and 1 cal = 4.2 J
+Statement I: When Ea = 12.6 kcal/mol, the room temperature rate constant is doubled by a 10 °C increase in temperature (298 K to 308 K)
+Statement II: For a first order reactions A → B,
+! img/jm26-08apr-s2-q057.png
+Here [A]₀ is the initial concentration of A and t½ is half life of reaction.
+In the light of the above statements, choose the correct answer from the options given below:
+(1) Both Statement I and Statement II are true
+(2) Both Statement I and Statement II are false
+(3) Statement I is true but Statement II is false
+(4) Statement I is false but Statement II is true
+= 3
+~ Ea = 12.6 × 4.2 = 52.92 kJ/mol. ln(k₂/k₁) = (Ea/R)(1/298 − 1/308) = (52920/8.314)(10/91784) ≈ 0.693, so k₂/k₁ ≈ 2 (I true). For first order t½ = 0.693/k does not depend on [A]₀, so the t½ vs [A]₀ plot should be a horizontal line, not a rising line (II false).
+
+Q 58 | che | Inorganic Chemistry
+Match List - I with List - II.
+List - I (Electronic configuration of neutral atom (where n = 2)): A. ns²; B. ns²np¹; C. ns²np³; D. ns²np⁶
+List - II (1st Ionization Energy (kJ mol⁻¹)): I. 2080; II. 899; III. 800; IV. 1402
+Choose the correct answer from the options given below:
+(1) A-II, B-III, C-IV, D-I
+(2) A-IV, B-III, C-II, D-I
+(3) A-III, B-II, C-IV, D-I
+(4) A-III, B-II, C-I, D-IV
+= 1
+~ The atoms are Be (2s²), B (2s²2p¹), N (2s²2p³) and Ne (2s²2p⁶). B's lone 2p electron is easier to remove than Be's 2s electron, so B (800) < Be (899); half-filled N is 1402; noble gas Ne is highest, 2080. A-II, B-III, C-IV, D-I.
+
+Q 59 | che | Inorganic Chemistry
+Find the correct statements related to group 15 hydrides.
+A. Reducing nature increases from NH₃ to BiH₃
+B. Tendency to donate lone pair of electrons decreases from NH₃ to BiH₃
+C. The stability of hydrides decreases from NH₃ to BiH₃
+D. HEH bond angle decreases from NH₃ to SbH₃ (E = Elements of group 15)
+Choose the correct answer from the options given below:
+(1) A and B only
+(2) B and C only
+(3) A, B, C and D
+(4) A, C and D only
+= 3
+~ Down the group the E–H bond gets weaker, so thermal stability falls (C) and the hydrides give up H more easily, becoming stronger reducing agents (A). The lone pair sits in a larger, more diffuse orbital, so Lewis basicity falls (B). Bond angle drops from 107.8° (NH₃) to about 91° (SbH₃) as the bonds use almost pure p orbitals (D). All four are correct.
+
+Q 60 | che | Inorganic Chemistry
+Given below are two statements:
+Statement I: The number of pairs among [Ti⁴⁺, V²⁺], [V²⁺, Mn²⁺], [Mn²⁺, Fe³⁺] and [V²⁺, Cr²⁺] in which both ions are coloured is 3.
+Statement II: The number of pairs among [La³⁺, Yb²⁺], [Lu³⁺, Ce⁴⁺] and [Ac³⁺, Lr³⁺] ions in which both are diamagnetic is 3.
+In the light of the above statements, choose the correct from the options given below:
+(1) Both Statement I and Statement II are correct
+(2) Both Statement I and Statement II are incorrect
+(3) Statement I is correct but Statement II is incorrect
+(4) Statement I is incorrect but Statement II is correct
+= 1
+~ Ti⁴⁺ is 3d⁰ (colourless) while V²⁺ (d³), Mn²⁺ (d⁵), Fe³⁺ (d⁵) and Cr²⁺ (d⁴) are all coloured, so three pairs have both ions coloured (I correct). La³⁺ (4f⁰), Yb²⁺ (4f¹⁴), Lu³⁺ (4f¹⁴), Ce⁴⁺ (4f⁰), Ac³⁺ (5f⁰) and Lr³⁺ (5f¹⁴) all have empty or full f shells, so all three pairs are diamagnetic (II correct).
+
+Q 61 | che | Inorganic Chemistry
+Given below are two statements for catalytic properties of transition metals.
+Statement I: First row transition metals which act as catalyst utilise their 3d electrons only for formation of bonds between reactant molecules and atoms on the surface of catalyst.
+Statement II: There is increase in the concentration of reactants on the surface of catalyst which strengthens the bonds in reacting molecules.
+In the light of the above statements, choose the correct answer from the options given below:
+(1) Both Statement I and Statement II are correct
+(2) Both Statement I and Statement II are incorrect
+(3) Statement I is correct but Statement II is incorrect
+(4) Statement I is incorrect but Statement II is correct
+= 2
+~ Transition-metal catalysts use both 3d and 4s electrons to bond reactants to the surface, so the word "only" makes I incorrect. Adsorption does raise the surface concentration of reactants, but it weakens (not strengthens) the bonds in the reacting molecules, lowering the activation energy, so II is incorrect.
+
+Q 62 | che | Organic Chemistry
+Given below are two statements:
+Statement I: Vapours of the liquid with higher boiling point condense before vapours of the liquid with lower boiling points in fractional distillation.
+Statement II: The vapours rising up in the fractionating column become richer in high boiling component of the mixture.
+In the light of the above statements, choose the correct answer from the options given below:
+(1) Both Statement I and Statement II are true
+(2) Both Statement I and Statement II are false
+(3) Statement I is true but Statement II is false
+(4) Statement I is false but Statement II is true
+= 3
+~ In the fractionating column the higher-boiling component condenses first and runs back down (I true). As a result the vapour going up keeps getting richer in the lower-boiling (more volatile) component, not the higher-boiling one (II false).
+
+Q 63 | che | Organic Chemistry
+The major product of which of the following reaction is not obtained by rearrangement reaction?
+! img/jm26-08apr-s2-q063.png
+(1) Option 1
+(2) Option 2
+(3) Option 3
+(4) Option 4
+= 2
+~ (1) n-propyl chloride/AlCl₃ gives isopropylbenzene via a 1° → 2° carbocation hydride shift. (3) n-hexane with AlCl₃/HCl isomerises to 2-methylpentane, a skeletal rearrangement. (4) Neopentyl alcohol gives a 1° cation that undergoes a methyl shift to the 3° cation, giving 2-methylbut-2-ene. (2) tert-butyl alcohol forms the tert-butyl cation directly and loses H⁺ to give isobutene with no rearrangement. Answer (2).
+
+Q 64 | che | Organic Chemistry
+The total number of aromatic compounds/species from the following is
+! img/jm26-08apr-s2-q064.png
+(1) 6
+(2) 4
+(3) 3
+(4) 5
+= 3
+~ Hückel test (cyclic, planar, fully conjugated, (4n + 2) π electrons) for each whole species: p-benzoquinone has no cyclic π sextet (cross-conjugated C=O), so not aromatic; tropylium ion has 6π, aromatic; phenanthrene has 14π, aromatic; cyclobutadienyl dication has 2π (n = 0), aromatic; the cyclohexadienyl anion has an sp³ CH₂ in the ring, so it is not aromatic. The dihydronaphthalene has an sp³ CH₂CH₂ unit breaking conjugation across the bicyclic system, and the key does not count it as an aromatic species. That gives 3.
+
+Q 65 | che | Organic Chemistry
+n-Butane on monochlorination under photochemical condition gives an optically active compound "P". "P" on further chlorination gives dichloro compounds. The number of dichloro compounds obtained (ignore stereoisomers) is:
+(1) 3
+(2) 4
+(3) 5
+(4) 6
+= 2
+~ The chiral monochloride P is 2-chlorobutane, CH₃−CHCl−CH₂−CH₃. A second Cl can go on C1 (1,2-dichlorobutane), C2 (2,2-dichlorobutane), C3 (2,3-dichlorobutane) or C4 (1,3-dichlorobutane). That gives 4 structural isomers.
+
+Q 66 | che | Organic Chemistry
+Given below are two statements:
+Statement I: Due to increase in van der Waals forces, the order of boiling points is CH₃CH₂CH₂I > CH₃CH₂I > CH₃I.
+Statement II: As p-dichlorobenzene is more symmetric, its melting point is higher than o-dichlorobenzene, however its boiling point is lower than o-dichlorobenzene.
+In the light of the above statements, choose the correct answer from the options given below:
+(1) Both Statement I and Statement II are true
+(2) Both Statement I and Statement II are false
+(3) Statement I is true but Statement II is false
+(4) Statement I is false but Statement II is true
+= 1
+~ Boiling point rises with molecular size because van der Waals forces get stronger: propyl iodide > ethyl iodide > methyl iodide (I true). The symmetric para isomer packs better in the crystal (m.p. about 326 K vs 256 K for ortho), but the polar ortho isomer has the higher boiling point (about 453 K vs 447 K) (II true).
+
+Q 67 | che | Organic Chemistry
+Consider the following reaction. The major product (P) formed is:
+! img/jm26-08apr-s2-q067.png
+(1) Option 1
+(2) Option 2
+(3) Option 3
+(4) Option 4
+= 3
+~ NaBH₄ reduces only the aldehyde, giving N−CH(CH₃)−CH₂OH; the lactam (amide) carbonyl is untouched. Hot aqueous NaOH then hydrolyses the cyclic amide (δ-lactam), opening the ring to the carboxylate and the secondary amine. Acidification gives HOOC−(CH₂)₄−NH−CH(CH₃)−CH₂OH, structure (3).
+
+Q 68 | che | Organic Chemistry
+Which statements are True?
+A. In Hoffmann bromamide degradation, 4 moles of NaOH and 2 moles of Br₂ are consumed per mole of an amide
+B. Hoffmann bromamide reaction is not given by alkyl amides.
+C. Primary amines can be synthesized by Hoffmann bromamide degradation.
+D. Secondary amide on reaction with Br₂ and NaOH will give secondary amine.
+E. The by-products of Hoffmann degradation are Na₂CO₃, NaBr and H₂O.
+Choose the correct answer from the options given below:
+(1) A, C and E only
+(2) B, C and D only
+(3) C and E only
+(4) C, D and E only
+= 3
+~ RCONH₂ + Br₂ + 4NaOH → RNH₂ + Na₂CO₃ + 2NaBr + 2H₂O: only 1 mol Br₂ is used (A false), and the by-products are Na₂CO₃, NaBr and H₂O (E true). Alkyl and aryl primary amides both react (B false), and the product is a primary amine (C true). The reaction needs an N−H₂ amide, so a secondary amide does not give a secondary amine (D false). True: C and E only.
+
+Q 69 | che | Organic Chemistry
+The incorrect statement from the following with respect to carbohydrates is:
+(1) All monosaccharides are reducing sugars.
+(2) The monosaccharide units obtained from hydrolysis of oligosaccharides are always the same.
+(3) Starch and cellulose are typical examples of polysaccharides, which are very high molecular weight compounds of more than ten monosaccharide units.
+(4) Open chain and cyclic structures co-exist at equilibrium that are responsible for certain properties as in the case of D−(+)−glucose.
+= 2
+~ An oligosaccharide can give different monosaccharides on hydrolysis; for example sucrose gives glucose + fructose and lactose gives glucose + galactose. So "always the same" is incorrect. Statements (1), (3) and (4) are correct.
+
+Q 70 | che | Organic Chemistry
+Which of the following amino acid will give violet coloured complex with neutral ferric chloride solution?
+(1) Threonine
+(2) Serine
+(3) Tyrosine
+(4) Cysteine
+= 3
+~ Neutral FeCl₃ gives a violet colour with phenols. Of the four amino acids only tyrosine has a phenolic −OH (p-hydroxyphenyl side chain). Threonine and serine have alcoholic −OH and cysteine has −SH, so the answer is tyrosine.
+
+Q 71 | che | Inorganic Chemistry
+(Numerical answer) Number of paramagnetic complexes among the following is ______. [MnBr₄]²⁻, [NiCl₄]²⁻, [Ni(CN)₄]²⁻, [Ni(CO)₄], [CoF₆]³⁻, [Fe(CN)₆]⁴⁻, [Mn(CN)₆]³⁻, [Ti(CN)₆]³⁻, [Cu(H₂O)₆]²⁺, [Co(C₂O₄)₃]³⁻
+= 6
+~ Paramagnetic: [MnBr₄]²⁻ (Mn²⁺ d⁵, 5 unpaired), [NiCl₄]²⁻ (tetrahedral d⁸, 2), [CoF₆]³⁻ (high-spin d⁶, 4), [Mn(CN)₆]³⁻ (low-spin d⁴, 2), [Ti(CN)₆]³⁻ (d¹, 1), [Cu(H₂O)₆]²⁺ (d⁹, 1). Diamagnetic: [Ni(CN)₄]²⁻ (square planar d⁸), [Ni(CO)₄] (d¹⁰), [Fe(CN)₆]⁴⁻ and [Co(C₂O₄)₃]³⁻ (low-spin d⁶). Count = 6.
+
+Q 72 | che | Organic Chemistry
+(Numerical answer) 'x' is the product which is obtained from benzene by reacting it with carbon monoxide and hydrogen chloride in the presence of cuprous chloride. 'y' is the major product obtained from the benzene by reacting it with ethanoyl chloride in the presence of anhydrous AlCl₃. Product (major) obtained by heating x and y in the presence of alkali is z. Total number of π (pi) electrons in z is ______.
+= 16
+~ Gattermann–Koch gives x = benzaldehyde, and Friedel–Crafts acylation gives y = acetophenone. A base-catalysed crossed aldol (Claisen–Schmidt) with dehydration gives z = chalcone, C₆H₅−CH=CH−CO−C₆H₅. π electrons: two benzene rings 6 + 6, the C=C 2 and the C=O 2, total 16.
+
+Q 73 | che | Physical Chemistry
+(Numerical answer) Consider two radiations of wavelengths 1. λ₁ = 2000 Å 2. λ₂ = 6000 Å. The ratio of the energies of these two radiations (E₁/E₂) is ______ (Nearest integer).
+= 3
+~ Photon energy E = hc/λ is inversely proportional to wavelength. So E₁/E₂ = λ₂/λ₁ = 6000/2000 = 3.
+
+Q 74 | che | Physical Chemistry
+(Numerical answer) Consider the reaction 2H₂S(g) + 3O₂(g) → 2H₂O(l) + 2SO₂(g). The magnitude of enthalpy change for the reaction in kJ mol⁻¹ is ______. (Nearest integer) Given: Δ_fH°(H₂S) = −20.1 kJ mol⁻¹, Δ_fH°(H₂O) = −286.0 kJ mol⁻¹, Δ_fH°(SO₂) = −297.0 kJ mol⁻¹
+= 1126
+~ ΔH° = ΣΔ_fH°(products) − ΣΔ_fH°(reactants), with Δ_fH°(O₂) = 0. ΔH° = [2(−286.0) + 2(−297.0)] − [2(−20.1)] = −1166.0 + 40.2 = −1125.8 kJ mol⁻¹. Magnitude ≈ 1126.
+
+Q 75 | che | Physical Chemistry
+(Numerical answer) Solid carbon, CaO and CaCO₃ are mixed and allowed to attain equilibrium at T K. CaCO₃(s) ⇌ CaO(s) + CO₂(g), Kp₁ = 0.08 atm; C(s) + CO₂(g) ⇌ 2CO(g), Kp₂ = 2 atm. The partial pressure of CO is ______ × 10⁻¹ atm
+= 4
+~ With all three solids present, the first equilibrium fixes p(CO₂) = Kp₁ = 0.08 atm. The second then gives p(CO)² = Kp₂ × p(CO₂) = 2 × 0.08 = 0.16, so p(CO) = 0.4 atm = 4 × 10⁻¹ atm.
