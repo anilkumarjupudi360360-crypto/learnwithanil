@@ -52,7 +52,7 @@ def _sections(total, npapers, nmocks, price):
        'ಡೌನ್‌ಲೋಡ್ ಮಾಡಬೇಕು. ಅಂಚೆ ಮೂಲಕ ಕಳುಹಿಸುವುದಿಲ್ಲ. ಕಳೆದ ಬಾರಿ 25 ಜನವರಿ 2026ರ ಎಸ್‌ಡಿಎ ಪರೀಕ್ಷೆಗೆ 20 ಜನವರಿಯಂದು, ಅಂದರೆ ಸುಮಾರು ಐದು ದಿನ ಮೊದಲು, '
        'ಪ್ರವೇಶ ಪತ್ರ ಬಿಡುಗಡೆಯಾಗಿತ್ತು. ಈ ಬಾರಿ ಜನವರಿ 2027ರ ಮೊದಲ ದಿನಗಳಲ್ಲಿ ನಿರೀಕ್ಷಿಸಿ. ಎರಡು ಪ್ರತಿ ಪ್ರಿಂಟ್ ತೆಗೆದಿಟ್ಟುಕೊಳ್ಳಿ.</p>'),
       ('What are the exact exam dates and timings? Can I write both FDA and SDA?',
-       '<ul><li><b>Kannada language test:</b> Saturday 2 January 2027, 3 to 5 pm (moved from 8 January by KEA's notice of 11 December; only if you are not exempt).</li>'
+       '<ul><li><b>Kannada language test:</b> Saturday 2 January 2027, 3 to 5 pm (moved from 8 January by KEA\'s notice of 11 December; only if you are not exempt).</li>'
        '<li><b>FDA-level papers:</b> Saturday 9 January (Kalyana Karnataka) and Sunday 10 January 2027 (rest of Karnataka).</li>'
        '<li><b>SDA-level papers:</b> Saturday 16 January (Kalyana Karnataka) and Sunday 17 January 2027 (rest of Karnataka).</li>'
        '<li>Each day: Paper-1 from 10.30 am to 12.30 pm, Paper-2 from 2.30 to 4.30 pm.</li></ul>'
