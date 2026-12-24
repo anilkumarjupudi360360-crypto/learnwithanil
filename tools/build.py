@@ -13391,7 +13391,7 @@ MOCK_PACKS = {
                           for i in range(1, 6)]
                          # Anil, 24 Dec 2026: Mains mocks for the Office Assistant Main Examination of 30 Jan 2027 (200 questions, 2 hours composite,
                          # five sections of 40). Written by writer agents, checked by separate blind-checker agents; private source /home/claude/mocksrc.
-                         + [dict(id=f'bk-ibpsrrb-m-{i}', name=f'Mains Mock {i}', qn=200, mins=120, live=(i <= LIVE_IBPS_MAINS),
+                         + [dict(id=f'bk-ibpsrrb-m-{i}', name=f'Mains Mock {i}', cover='IBPS RRB Clerk Mains', qn=200, mins=120, live=(i <= LIVE_IBPS_MAINS),   # cover= names the cover only
                                  parts=[('rea', 'Reasoning Ability', ['rea']), ('comp', 'Computer Knowledge', ['comp']), ('ga', 'General Awareness', ['ga']),
                                         ('eng', 'English Language', ['eng']), ('qa', 'Numerical Ability', ['qa'])])
                             for i in range(1, 3)]),
@@ -14861,7 +14861,7 @@ def sec_mock_rows(conf, mk):
         for m in mk['mocks']:
             kind_lbl = re.sub(r'\s*Mock\s*\d+\s*$', '', m['name']).strip() if m.get('group') else ''
             if m.get('series'): kind_lbl = re.sub(r'^.*· ', '', m['name']).split(' (')[0]
-            cov = tcover('mock', m.get('series') or mk['name'], mock_num(m), kind_lbl, tc_hue(m['series']) if m.get('series') else hue, soon=not m['live'])
+            cov = tcover('mock', m.get('cover') or m.get('series') or mk['name'], mock_num(m), kind_lbl, tc_hue(m['series']) if m.get('series') else hue, soon=not m['live'])
             if not m['live']:
                 out += trow(cov, f'{m["name"]} sections', 'Coming soon, one by one', soon=True); continue
             parts = m.get('parts') or []
@@ -15106,7 +15106,7 @@ def mock_rows(conf, ms, app=False, series=''):
         n = mock_num(m)
         kind_lbl = re.sub(r'\s*Mock\s*\d+\s*$', '', m['name']).strip() if m.get('group') else ''
         if m.get('series'): kind_lbl = re.sub(r'^.*· ', '', m['name']).split(' (')[0]   # 'Paper IV'
-        cov = tcover('mock', m.get('series') or series, n, kind_lbl, tc_hue(m['series']) if m.get('series') else hue, soon=not m['live'])
+        cov = tcover('mock', m.get('cover') or m.get('series') or series, n, kind_lbl, tc_hue(m['series']) if m.get('series') else hue, soon=not m['live'])
         if not m['live']:
             out += trow(cov, m['name'], f'{m["qn"]} questions · {m["mins"]} min', soon=True); continue
         sh = f'{pb}?mock={m["id"]}'
