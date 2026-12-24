@@ -1,0 +1,1241 @@
+# UPSC Recruitment Test for 53 posts of Deputy Architect, CPWD (Advt. 13/2023), held 11 August 2024 (FN): Architecture, Series A, from UPSC's archived question paper, with UPSC's answer key (no question dropped).
+
+Q 1 | bc | Structures & Building Services
+The time in seconds taken for a sound to decrease in value by 60 dB is known as
+(1) placidity time
+(2) desorption time
+(3) absorption time
+(4) reverberation time
+= 4
+~ Reverberation time (RT60) is defined as the time needed for the sound level in a room to decay by 60 dB after the source stops. Sabine's formula T = 0.16V/A gives it from room volume and total absorption.
+
+Q 2 | bc | Structures & Building Services
+The absorption coefficient of brickwork at 125 Hz is
+(1) 0·05
+(2) 0·03
+(3) 0·02
+(4) 0·01
+= 1
+~ Brickwork is a hard, dense, reflective surface, so its absorption coefficient is very low; the official key takes about 0·05 as the value at the low frequency of 125 Hz.
+
+Q 3 | bc | Structures & Building Services
+What is the critical frequency for acoustic design?
+(1) 10000 Hz
+(2) 5000 Hz
+(3) 1000 Hz
+(4) 500 Hz
+= 3
+~ The official key takes 1000 Hz as the critical frequency for acoustic design, since the ear is most sensitive in the mid-frequency band around 1 kHz, where speech intelligibility is decided.
+
+Q 4 | bc | Structures & Building Services
+Which one of the following is the length of time taken for the sound energy to fall to one-millionth of the original level after switching off the sound source?
+(1) Reverberation time
+(2) Reflection time
+(3) Absorption time
+(4) Refracted time
+= 1
+~ A fall to one-millionth (10^-6) of the original sound energy is a drop of 60 dB, which is exactly the definition of reverberation time.
+
+Q 5 | bc | Structures & Building Services
+Which one of the following is defined as the amount or flow of wave energy crossing per unit time through a unit area taken perpendicular to the direction of propagation?
+(1) Loudness
+(2) Echo
+(3) Reverberation
+(4) Intensity of sound
+= 4
+~ Sound intensity is the sound power passing through unit area normal to the direction of propagation, measured in W/m²; loudness is the subjective perception of it.
+
+Q 6 | bc | Structures & Building Services
+Match the following lists :
+List-I — List-II
+P. Sound insulation — 1. Reduction in sound intensity
+Q. Transmission loss — 2. Reflection of sound
+R. Sound foci — 3. A measure used to reduce the level of sound
+S. Echoes — 4. Concentration of reflected sound waves
+Select the correct answer using the code given below.
+(1) P-4, Q-3, R-2, S-1
+(2) P-3, Q-1, R-4, S-2
+(3) P-3, Q-4, R-1, S-2
+(4) P-4, Q-3, R-1, S-2
+= 2
+~ Sound insulation is a measure to reduce sound level, transmission loss is the reduction in intensity as sound passes through a partition, sound foci are spots where reflected waves concentrate (e.g. from concave surfaces), and echoes are distinct reflections of sound.
+
+Q 7 | ad | History of Architecture
+Ludwig Mies van der Rohe's Farnsworth House, Plano, Illinois, 1951 is a unique example of
+(1) classicism
+(2) vernacular architecture
+(3) tropical architecture
+(4) minimalist architecture
+= 4
+~ The Farnsworth House is a single glass box on slender steel columns with an open plan and almost no ornament, a classic expression of Mies's minimalist "less is more" approach.
+
+Q 8 | ad | History of Architecture
+Name the architect who propagated the urban model of tube house in India.
+(1) Raj Rewal
+(2) A. P. Kanvinde
+(3) Charles Correa
+(4) Uttam C. Jain
+= 3
+~ Charles Correa designed the Tube House (Ahmedabad, 1962), a narrow low-cost row house with a sloping section that drives natural ventilation, as a model for dense urban housing.
+
+Q 9 | ad | History of Architecture
+In contemporary architecture, who among the following architects is known for 'kinetic architecture' style?
+(1) Kengo Kuma
+(2) Tadao Ando
+(3) Mario Botta
+(4) Santiago Calatrava
+= 4
+~ Santiago Calatrava is known for structures with moving parts, such as the opening brise-soleil of the Milwaukee Art Museum and movable bridges, making him the leading name in kinetic architecture.
+
+Q 10 | ad | History of Architecture
+Art Nouveau was the predominant architecture style of
+(1) Walter Gropius
+(2) Ludwig Mies van der Rohe
+(3) Antoni Gaudi
+(4) Le Corbusier
+= 3
+~ Antoni Gaudí's organic, curvilinear works in Barcelona (Casa Batlló, Casa Milà) belong to Catalan Modernisme, the Spanish form of Art Nouveau; the other three are Modernists.
+
+Q 11 | ad | Architectural Design & Theory
+Match the following lists :
+List-I (Architects) — List-II (Design philosophies)
+P. Ludwig Mies van der Rohe — 1. Organic architecture
+Q. Frank Lloyd Wright — 2. Form follows function
+R. Robert Venturi — 3. Less is more
+S. Louis Sullivan — 4. Less is bore
+Select the correct answer using the code given below.
+(1) P-4, Q-3, R-2, S-1
+(2) P-3, Q-1, R-4, S-2
+(3) P-3, Q-4, R-1, S-2
+(4) P-2, Q-3, R-4, S-1
+= 2
+~ Mies coined "less is more", Wright championed organic architecture, Venturi retorted "less is a bore", and Sullivan stated "form follows function".
+
+Q 12 | ad | History of Architecture
+Match the following lists :
+List-I (Projects) — List-II (Architects)
+P. Indian Parliament Library — 1. Charles Correa
+Q. Vidhan Bhawan Government Building — 2. Raj Rewal
+R. India International Centre, New Delhi — 3. Le Corbusier
+S. Villa Shodhan — 4. Joseph Allen Stein
+Select the correct answer using the code given below.
+(1) P-4, Q-3, R-2, S-1
+(2) P-3, Q-1, R-4, S-2
+(3) P-3, Q-4, R-1, S-2
+(4) P-2, Q-1, R-4, S-3
+= 4
+~ The Parliament Library is by Raj Rewal, Vidhan Bhawan in Bhopal by Charles Correa, the India International Centre by Joseph Allen Stein, and Villa Shodhan in Ahmedabad by Le Corbusier.
+
+Q 13 | up | Professional Practice, Codes & Estimation
+In the cost-volume relationship graph, which criterion is parallel to the output cost?
+(1) Total revenue
+(2) Profit
+(3) Variable cost
+(4) Fixed cost
+= 4
+~ Fixed cost does not change with output volume, so on a cost-volume-profit graph it plots as a horizontal line parallel to the output axis, while variable cost and revenue rise with volume.
+
+Q 14 | up | Professional Practice, Codes & Estimation
+Which one of the following is not used for estimating the cost of building construction?
+(1) Item-wise estimate
+(2) Cubic contents method
+(3) Building cost index
+(4) Density index
+= 4
+~ Item-wise (detailed) estimates, the cubic contents method and building cost indices are all used to estimate building cost; a density index is a planning measure, not an estimating method.
+
+Q 15 | up | Professional Practice, Codes & Estimation
+In estimating and costing, 'spot items' are
+(1) the items purchased from market
+(2) the items included after necessary inspection and measurement on site
+(3) the items purchased on spot for the construction of the building
+(4) the items prefabricated on site
+= 2
+~ Spot items are works whose quantities cannot be fixed from drawings and are included only after inspecting and measuring them at site, typical in repair and renovation estimates.
+
+Q 16 | up | Professional Practice, Codes & Estimation
+Consider the following statements for adopting long wall-short wall method in preparing building estimates :
+1. For long walls, long wall length out-to-out = centre to centre length + half breadth on one side + half breadth on another side.
+2. For short walls, short wall length in-to-in = centre to centre length – one breadth.
+Which of the above statements is/are correct?
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 3
+~ In the long wall-short wall method, long walls are measured out-to-out (c/c length plus half breadth at each end, i.e. plus one breadth) and short walls in-to-in (c/c length minus half breadth at each end, i.e. minus one breadth), so both statements are correct.
+
+Q 17 | up | Professional Practice, Codes & Estimation
+Consider the quantities of brickwork and plastering required in a wall 6 m long, 3 m high and 30 cm wide. If the cost of brickwork is ₹ 1,500/cu. m and plastering is ₹ 200/sq. m, the total cost including brickwork and plastering (2 sides) is
+(1) ₹ 11,300
+(2) ₹ 12,300
+(3) ₹ 13,300
+(4) ₹ 15,300
+= 4
+~ Brickwork = 6 × 3 × 0.3 = 5.4 m³ × ₹1,500 = ₹8,100; plaster on two faces = 2 × 6 × 3 = 36 m² × ₹200 = ₹7,200; total = ₹15,300.
+
+Q 18 | up | Professional Practice, Codes & Estimation
+For estimating and costing of timber roofing, the unit of measurement is
+(1) square metre
+(2) metre
+(3) cubic metre
+(4) per metre
+= 1
+~ Roof coverings such as timber roofing are measured by area, so their unit of measurement is the square metre.
+
+Q 19 | up | Urban & Regional Planning
+Match the following lists :
+List-I (Cities) — List-II (Planners)
+P. Islamabad — 1. Ebenezer Howard
+Q. Radburn — 2. Koenigsberger
+R. Welwyn — 3. C. A. Doxiadis
+S. Bhubaneswar — 4. Clarence Stein
+Select the correct answer using the code given below.
+(1) P-4, Q-3, R-2, S-1
+(2) P-2, Q-1, R-4, S-3
+(3) P-3, Q-4, R-1, S-2
+(4) P-2, Q-3, R-4, S-1
+= 3
+~ Islamabad was planned by C. A. Doxiadis, Radburn by Clarence Stein (with Henry Wright), Welwyn Garden City by Ebenezer Howard, and Bhubaneswar by Otto Koenigsberger.
+
+Q 20 | up | Urban & Regional Planning
+Gravity model is used in transport planning studies for
+(1) trip generation analysis
+(2) trip distribution analysis
+(3) travel assignment analysis
+(4) mode choice analysis
+= 2
+~ The gravity model distributes trips between zones in proportion to their trip productions and attractions and inversely to the travel impedance between them, so it is a trip distribution model.
+
+Q 21 | up | Urban & Regional Planning
+Match the following lists :
+List-I (Popular proponents in city planning) — List-II (Theories/Concepts)
+P. Patrick Geddes — 1. Garden city
+Q. Ebenezer Howard — 2. Neighbourhood unit
+R. Frank Lloyd Wright — 3. Broadacre city
+S. Charles Arthur Perry — 4. Place-work-folk interrelationships
+Select the correct answer using the code given below.
+(1) P-1, Q-2, R-3, S-4
+(2) P-4, Q-1, R-3, S-2
+(3) P-4, Q-1, R-2, S-3
+(4) P-4, Q-3, R-2, S-1
+= 2
+~ Geddes framed the Place-Work-Folk triad, Howard the Garden City, Wright the decentralised Broadacre City, and Clarence Perry the Neighbourhood Unit.
+
+Q 22 | up | Landscape & Environment
+Which one of the following meets the needs of present generations without compromising the ability of future generations to meet their own needs?
+(1) Human resource development
+(2) Sustainable development
+(3) Comprehensive development
+(4) Equitable development
+= 2
+~ This is the Brundtland Commission's (1987) definition of sustainable development.
+
+Q 23 | up | Urban & Regional Planning
+A hostel building is proposed in an urban area. The available plot size is 12 m × 30 m. If the permissible floor area ratio is 2·5 and the permissible ground coverage is 50%, the maximum number of floors to be achieved to build is
+(1) 4
+(2) 5
+(3) 6
+(4) 7
+= 2
+~ Plot area = 360 m², so permissible built-up area = 2.5 × 360 = 900 m²; ground coverage = 50% × 360 = 180 m²; floors = 900/180 = 5.
+
+Q 24 | up | Urban & Regional Planning
+Match the following lists :
+List-I (The components of travel demand) — List-II (The forecasting models)
+P. Trip generation — 1. Binary logit models
+Q. Trip distribution — 2. Regression models
+R. Traffic assignment — 3. Growth factors models
+S. Modal split — 4. Capacity restraint models
+Select the correct answer using the code given below.
+(1) P-4, Q-3, R-2, S-1
+(2) P-2, Q-1, R-4, S-3
+(3) P-3, Q-4, R-1, S-2
+(4) P-2, Q-3, R-4, S-1
+= 4
+~ In the four-stage model, trip generation uses regression, trip distribution uses growth-factor (or gravity) models, traffic assignment uses capacity-restraint methods, and modal split uses logit models such as the binary logit.
+
+Q 25 | up | Professional Practice, Codes & Estimation
+For the purposes of preparing the Register of Architects for the first time, who acts as the Secretary of the Tribunal?
+(1) The Chairperson
+(2) The Director
+(3) The Registrar
+(4) The Central Government Nominee
+= 3
+~ Under the Architects Act, 1972, when the first Register is prepared, the Registrar acts as Secretary of the Tribunal that hears claims for registration.
+
+Q 26 | up | Landscape & Environment
+For the purposes of examination by the World Heritage Committee, what is the periodic reporting cycle time period for the States Parties?
+(1) Every two years
+(2) Every three years
+(3) Every five years
+(4) Every six years
+= 4
+~ Under the Operational Guidelines of the World Heritage Convention, States Parties submit periodic reports on the state of conservation of their properties on a six-year cycle, region by region.
+
+Q 27 | up | Landscape & Environment
+Cultural heritage is understood to include monuments, groups of buildings and sites of cultural value as per which one of the following Articles of the World Heritage Convention?
+(1) Article 1
+(2) Article 2A
+(3) Article 2D
+(4) Article 1A
+= 1
+~ Article 1 of the 1972 World Heritage Convention defines cultural heritage as monuments, groups of buildings and sites; Article 2 defines natural heritage.
+
+Q 28 | up | Professional Practice, Codes & Estimation
+Consider the following statements with respect to the Council of Architecture :
+1. The Council of Architecture is a corporate body.
+2. The Council of Architecture can enroll persons holding recognized degree or diploma in Architecture; or persons who have been practising as architects for a period of 5 years before 1st September, 1972.
+Which of the above statements is/are correct?
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 3
+~ The Architects Act, 1972 makes the Council of Architecture a body corporate with perpetual succession, and the Act allowed registration of holders of recognised qualifications as well as persons with at least five years' practice before the appointed date (1 September 1972), so both statements are correct.
+
+Q 29 | up | Professional Practice, Codes & Estimation
+An architect sets up a private limited company in which he can take two or more directors who must be registered with the Council of Architecture. As far as income tax, provident fund and other laws are concerned, such a firm is considered as
+(1) professional firm only
+(2) business firm only
+(3) both professional and business firms
+(4) neither professional nor business firm
+= 2
+~ Although its directors are registered architects, a private limited company is a separate corporate entity, so for income tax, provident fund and similar laws it is treated as a business firm and not as a professional firm.
+
+Q 30 | up | Professional Practice, Codes & Estimation
+Consider the following statements with respect to folding of drawings in architectural practice :
+1. In foolscap size folding method, the prints are folded in rectangular or square sizes without any margin on the left side.
+2. In portfolio method, folding is done with a margin on side for punching holes for filing.
+Which of the above statements is/are correct?
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 4
+~ The statements swap the two methods: foolscap folding leaves a filing margin on the left for punching, while portfolio folding simply folds the print to size without a filing margin, so neither statement is correct.
+
+Q 31 | ad | Architectural Design & Theory
+What are the relational properties of forms that govern the pattern and composition of elements?
+(1) Shape, visual inertia, colour
+(2) Position, orientation, visual inertia
+(3) Size, orientation, position
+(4) Texture, visual inertia, colour
+= 2
+~ Following Ching, shape, size, colour and texture are visual properties of form, while position, orientation and visual inertia are relational properties that decide how forms relate to one another and to their field, governing pattern and composition.
+
+Q 32 | ad | Architectural Design & Theory
+Transformations of the primary solids are generated by
+(1) structural transformation, dimensional transformation, fluid transformation
+(2) pressure transformation, subtractive transformation, structural transformation
+(3) dimensional transformation, subtractive transformation, additive transformation
+(4) fluid transformation, dimensional transformation, additive transformation
+= 3
+~ Primary solids can be transformed in three ways: dimensional (changing one or more dimensions), subtractive (removing part of the volume) and additive (attaching elements to the volume).
+
+Q 33 | ad | Architectural Design & Theory
+Consider the following statements with respect to oblique approach :
+1. The path can be redirected one or more times to delay and prolong the sequence of the approach.
+2. It leads directly to the entrance of a building along a straight axial path.
+3. The path prolongs the sequence of the approach and emphasizes the three-dimensional form of a building as we move around its perimeter.
+Which of the above statements is/are correct?
+(1) 1 only
+(2) 2 only
+(3) 3 only
+(4) 1, 2 and 3
+= 1
+~ An oblique approach enhances the perspective of the facade and its path can be redirected one or more times to delay and prolong the approach sequence; a straight axial path describes the frontal approach, and moving around the perimeter describes the spiral approach.
+
+Q 34 | ad | Architectural Design & Theory
+In architecture, which one of the following refers to the size relationship of the element itself to a known or established standard?
+(1) Unity
+(2) Scale
+(3) Proportion
+(4) Pattern
+= 2
+~ Scale is how big something appears relative to a known standard or reference (such as the human body), whereas proportion is the relationship of parts to one another and to the whole.
+
+Q 35 | ad | Architectural Design & Theory
+The duplication or repetition of like elements to lead the visual motion within a space is
+(1) contrast
+(2) pattern
+(3) texture
+(4) emphasis
+= 2
+~ A pattern is formed by repeating like elements, and this repetition guides the eye and creates visual movement through a space.
+
+Q 36 | ad | Architectural Design & Theory
+Which one of the following is achieved through a balance of elements around a centre focal point?
+(1) Symmetrical balance
+(2) Asymmetrical balance
+(3) Radial balance
+(4) Cosmic balance
+= 3
+~ Radial balance arranges elements around a central point so that they radiate from or converge on that centre, as in a rose window or a domed centralised plan.
+
+Q 37 | ad | History of Architecture
+The bulbous, ribbed stone finial of a Shikhara in Indian architecture is known as
+(1) Aedicule
+(2) Apadana
+(3) Baldachin
+(4) Amalaka
+= 4
+~ The amalaka is the ribbed, disc-like stone that crowns a Nagara shikhara, named after the amla fruit; the kalasha finial sits above it.
+
+Q 38 | ad | History of Architecture
+A ceiling, soffit, or vault decorated with a pattern of recessed panels is referred to as
+(1) joist
+(2) lacunar
+(3) Kondo
+(4) intrados
+= 2
+~ A lacunar is a coffered ceiling, soffit or vault with a pattern of sunken panels (lacunae or coffers), a device common in Roman architecture such as the Pantheon dome.
+
+Q 39 | ad | Architectural Design & Theory
+Consider the following statements with respect to colour wheel :
+1. The first colour wheel was invented by Sir Isaac Newton.
+2. The analogous colour scheme uses colours that are adjacent to each other on the colour wheel.
+3. The complementary colour scheme is made of two colours that are opposite to each other on the colour wheel.
+Which of the above statements are correct?
+(1) 1, 2 and 3
+(2) 1 and 2 only
+(3) 2 and 3 only
+(4) 1 and 3 only
+= 1
+~ Newton drew the first colour circle in Opticks (1704); analogous schemes use neighbouring hues and complementary schemes use hues opposite each other, so all three statements are correct.
+
+Q 40 | ad | Architectural Design & Theory
+Consider the following statements with respect to transformation of form :
+1. A sphere can be transformed into any number of ovoid and ellipsoidal forms by elongating it along an axis.
+2. A pyramid cannot be transformed by altering the dimensions of the base, modifying the height of the apex, or tilting normally the vertical axis.
+Which of the above statements is/are correct?
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 1
+~ Elongating a sphere along an axis gives ovoid and ellipsoidal forms, so statement 1 is correct; a pyramid can be transformed dimensionally by changing its base, apex height or tilting its normally vertical axis, so statement 2 is wrong.
+
+Q 41 | bc | Structures & Building Services
+Which one of the following is measured as the reciprocal of the visual angle (expressed in minutes) subtended at the eye by the least perceptible detail?
+(1) Visual efficiency
+(2) Contrast sensitivity
+(3) Visual performance
+(4) Visual acuity
+= 4
+~ Visual acuity is the eye's ability to resolve fine detail and is expressed as the reciprocal of the smallest visual angle, in minutes of arc, that a just-perceptible detail subtends.
+
+Q 42 | ad | Architectural Design & Theory
+Which one of the following relates to a regular occurrence of similar and like effects?
+(1) Rhythm in architecture
+(2) Harmony in architecture
+(3) Balance in architecture
+(4) Variety in architecture
+= 1
+~ Rhythm is created by the regular or patterned recurrence of similar elements or effects, such as columns, windows or bays, which produces a sense of movement.
+
+Q 43 | ad | Architectural Design & Theory
+Which one of the following is a special number that can have one of two values : true or false, and is useful to do logic operations?
+(1) Pointer
+(2) String
+(3) Boolean
+(4) Float
+= 3
+~ A Boolean data type holds only one of two values, true or false, and is used in logical operations and conditions, for example in parametric and visual scripting tools.
+
+Q 44 | ad | Architectural Design & Theory
+Which one of the following is the process of repeating items in self-similar ways in parametric designs?
+(1) Recursion
+(2) Tiling
+(3) Weaving
+(4) Branching
+= 1
+~ Recursion applies a rule or procedure repeatedly to its own output, which produces self-similar, fractal-like repetition in parametric design.
+
+Q 45 | ad | Architectural Design & Theory
+Which one of the following commands is not a modify command in AutoCAD?
+(1) Circle
+(2) Move
+(3) Copy
+(4) Rotate
+= 1
+~ CIRCLE is a draw command that creates new geometry, while MOVE, COPY and ROTATE are on the Modify toolbar and edit existing objects.
+
+Q 46 | ad | Architectural Design & Theory
+Consider the following statements with respect to computer applications in architecture :
+1. Consider that an elementary school will design an addition to accommodate an increased number of student enrollment. Revit cannot classify parts of the elementary school renovation project in phases such as New, Existing, Demolished, or Temporary.
+2. One of the methods for creating topography in Revit is by placing points at a specific location and assigning each point an elevation height.
+Which of the above statements is/are correct?
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 2
+~ Revit's phasing tools do classify elements as New, Existing, Demolished or Temporary for renovation projects, so statement 1 is wrong; a toposurface can be created by placing points and assigning each one an elevation, so statement 2 is correct.
+
+Q 47 | ad | Architectural Design & Theory
+Consider the following statements with respect to raster and vector files :
+1. An Encapsulated PostScript file (.eps) denotes a raster file.
+2. Adobe Illustrator file (.ai) denotes a vector file.
+3. Raster files can be opened and edited in Adobe Illustrator.
+Which of the above statements are correct?
+(1) 1 and 2 only
+(2) 2 and 3 only
+(3) 1 and 3 only
+(4) 1, 2 and 3
+= 2
+~ EPS is a vector (PostScript) format, so statement 1 is wrong; .ai is a vector format and Illustrator can open, place and edit raster images (for example by Image Trace), so statements 2 and 3 are correct.
+
+Q 48 | ad | Architectural Design & Theory
+Identify the correct indication for the following point inferences in Google SketchUp.
+(1) Endpoint—green; Intersection—black; Midpoint—light blue
+(2) Endpoint—black; Intersection—green; Midpoint—light blue
+(3) Endpoint—light blue; Intersection—green; Midpoint—black
+(4) Endpoint—light blue; Intersection—black; Midpoint—green
+= 1
+~ SketchUp's inference engine shows a green dot for an endpoint, a light-blue (cyan) dot for a midpoint and a black/dark dot for an intersection.
+
+Q 49 | up | Landscape & Environment
+Black-body radiation is described by which one of the following equations?
+(1) Radiant equation
+(2) Stefan-Boltzmann equation
+(3) Ellipse equation
+(4) Penman equation
+= 2
+~ The Stefan-Boltzmann law (E = σT⁴) gives the total energy a black body radiates per unit area as proportional to the fourth power of its absolute temperature; the Penman equation estimates evaporation.
+
+Q 50 | up | Landscape & Environment
+Which one of the following effects is referring to aerosol-mediated changes in cloud albedo?
+(1) Albrecht effect
+(2) Hydrological effect
+(3) Twomey effect
+(4) Cloud lifetime effect
+= 3
+~ The Twomey effect is the increase in cloud albedo when more aerosol particles produce more but smaller cloud droplets; the Albrecht (cloud-lifetime) effect is about longer cloud lifetime and less precipitation.
+
+Q 51 | up | Landscape & Environment
+The plane in which the earth moves around the sun is called
+(1) autumnal equinox
+(2) eccentricity of the earth
+(3) vernal equinox
+(4) ecliptic of date
+= 4
+~ The ecliptic is the plane of Earth's orbit around the sun ("ecliptic of date" means its position at a given date); the equinoxes are points where the celestial equator crosses it.
+
+Q 52 | up | Landscape & Environment
+Which one of the following is the ratio of the actual amount of moisture present to the amount of moisture the air could hold at a given temperature expressed as percentage?
+(1) Relative humidity
+(2) Absolute humidity
+(3) Humidity factor
+(4) Humidity ratio
+= 1
+~ Relative humidity is the moisture actually present divided by the moisture the air could hold at saturation at that temperature, expressed as a percentage; absolute humidity is the mass of vapour per unit volume of air.
+
+Q 53 | up | Landscape & Environment
+Match the following lists :
+List-I (Thermal comfort) — List-II (Developers)
+P. Effective temperature — 1. Givoni
+Q. Equatorial comfort index — 2. Houghton and Yaglou
+R. Bioclimatic chart — 3. C. G. Webb
+S. Thermal stress index — 4. V. Olgyay
+Select the correct answer using the code given below.
+(1) P-4, Q-3, R-2, S-1
+(2) P-2, Q-1, R-4, S-3
+(3) P-3, Q-4, R-1, S-2
+(4) P-2, Q-3, R-4, S-1
+= 4
+~ Effective temperature was developed by Houghton and Yaglou (1923), the equatorial comfort index by C. G. Webb (Singapore), the bioclimatic chart by Victor Olgyay and the index of thermal stress by B. Givoni.
+
+Q 54 | bc | Structures & Building Services
+Which one of the following components is not associated with daylight factor?
+(1) Sky component
+(2) Design component
+(3) Externally reflected component
+(4) Internally reflected component
+= 2
+~ The daylight factor is the sum of the sky component, the externally reflected component and the internally reflected component; there is no "design component".
+
+Q 55 | ad | History of Architecture
+The housing unit having six-point support concrete skeleton with cantilevered slabs is called
+(1) Prairie housing system
+(2) Domino housing system
+(3) Ribbon housing system
+(4) Frame web housing system
+= 2
+~ Le Corbusier's Dom-ino House (1914) is a reinforced-concrete skeleton of slabs carried on six slender columns set back from the edges, with stairs linking the floors, which frees both plan and facade.
+
+Q 56 | up | Urban & Regional Planning
+As per C. A. Doxiadis, which one of the following is not an element of ekistics elements, which is essential for an inclusive approach to human settlements?
+(1) Man
+(2) Society
+(3) Nature
+(4) Climate
+= 4
+~ Doxiadis named five ekistic elements: Nature, Man (Anthropos), Society, Shells and Networks; climate is part of nature but is not a separate element.
+
+Q 57 | ad | Architectural Design & Theory
+A cube can be transformed into similar prismatic forms through discrete changes in height, width, or length, and can be compressed into a planar form or be stretched out into a linear one. This transformation is referred to as
+(1) dimensional transformation
+(2) subtractive transformation
+(3) additive transformation
+(4) multiplicative transformation
+= 1
+~ Changing one or more dimensions of a form while it keeps its identity as a member of the family is dimensional transformation, which can turn a cube into planar or linear prisms.
+
+Q 58 | bc | Building Materials & Construction
+The wedge-shaped stone, often embellished voussoir at the crown of an arch, serving to lock the other voussoirs in place, is called
+(1) springer
+(2) keystone
+(3) archivolt
+(4) intrados
+= 2
+~ The keystone is the central wedge-shaped voussoir at the crown that locks the arch together; the springer is the lowest voussoir, the archivolt is the moulding around the arch and the intrados is its inner curve.
+
+Q 59 | up | Urban & Regional Planning
+The 'Three Magnets' concept of city planning was drawn by
+(1) Alfred Marshall
+(2) Ebenezer Howard
+(3) Raymond Unwin
+(4) Barry Parker
+= 2
+~ Ebenezer Howard's Three Magnets diagram in To-morrow: A Peaceful Path to Real Reform (1898) set Town against Country and offered the Town-Country (Garden City) as the third magnet; Unwin and Parker later designed Letchworth.
+
+Q 60 | bc | Structures & Building Services
+Which one of the following is measured as the amount of flux falling on unit area?
+(1) Luminance
+(2) Illumination
+(3) Intensity
+(4) Spread of light
+= 2
+~ Illumination (illuminance) is the luminous flux falling on a unit area of a surface, measured in lux (lm/m²); luminance is the brightness of a surface in a given direction and intensity is flux per unit solid angle.
+
+Q 61 | bc | Building Materials & Construction
+The most important measure of environmental impact of a building material is the amount of energy used to produce a unit weight of the material. It is known as
+(1) stored energy
+(2) reserved energy
+(3) embodied energy
+(4) trans-energy
+= 3
+~ Embodied energy is the total energy used to extract, process, make and transport a material, usually expressed per unit weight (e.g. MJ/kg), and is the main measure of a material's environmental impact.
+
+Q 62 | up | Landscape & Environment
+During significant rainfall, sewers overflow, carrying combined household and industrial wastes directly to waterways. Materials discarded on streets or sidewalks are also carried directly to waterways. This kind of environmental pollution is known as
+(1) climate change
+(2) point source
+(3) non-point source
+(4) surface contamination
+= 3
+~ Pollution carried by runoff from many diffuse sources, such as streets, sidewalks and storm overflows, rather than from one identifiable outlet is called non-point source pollution.
+
+Q 63 | up | Landscape & Environment
+Which of the following natural heritage sites recognized under the UNESCO World Heritage List demonstrates the speciation related to the breakup of the ancient mass of Gondwanaland in the early Jurassic Period? It is also commonly referred to as an 'Evolutionary Ecotone' illustrating 'Out of Africa' and 'Out of Asia'.
+(1) Western Ghats
+(2) The Sundarbans
+(3) Nanda Devi and Valley of Flowers National Parks
+(4) Great Himalayan National Park Conservation Area
+= 1
+~ UNESCO's listing of the Western Ghats cites its biota as showing speciation linked to the breakup of Gondwanaland, and describes the range as an evolutionary ecotone showing both 'Out of Africa' and 'Out of Asia' dispersal.
+
+Q 64 | up | Urban & Regional Planning
+Consider the following statements with respect to eco-sensitive zone as mentioned in the URDPFI (2015) Guidelines:
+1. As general principle, the width of the eco-sensitive zone could go up to 10 km around a protected area as provided in the Wildlife Conservation Strategy, 2002.
+2. As per the National Wildlife Action Plan (NWAP), 2002-2016, "all identified areas around protected areas and wildlife corridors are to be declared as ecologically fragile under the Environment (Protection) Act, 1986".
+Which of the above statements is/are correct?
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 3
+~ URDPFI quotes both points: the Wildlife Conservation Strategy 2002 allows an eco-sensitive zone of up to 10 km around a protected area, and NWAP 2002-2016 requires such areas and corridors to be notified as ecologically fragile under the EP Act, 1986.
+
+Q 65 | up | Landscape & Environment
+Which one of the following is the portion of precipitation that is not evaporated?
+(1) Liquid precipitation
+(2) Runoff
+(3) Non-liquid precipitation
+(4) Base flow
+= 2
+~ Runoff is the part of precipitation that is not lost to evaporation (or evapotranspiration) and instead flows over or through the ground into streams.
+
+Q 66 | bc | Structures & Building Services
+Which one of the following is the temperature of a surface upon which moisture contained in the air will condense?
+(1) Condensation temperature
+(2) Wet-bulb temperature
+(3) Absolute temperature
+(4) Dew point temperature
+= 4
+~ When a surface is at or below the dew point temperature of the surrounding air, the air touching it becomes saturated and its water vapour condenses on the surface.
+
+Q 67 | up | Urban & Regional Planning
+The obsolescence factor in assessing the housing shortage is defined as which one of the following?
+(1) The ratio of households that are residing in unacceptably congested conditions
+(2) The ratio of households deprived from physical and socio-cultural viewpoints
+(3) The non-serviceable units are taken out of housing stock
+(4) The unlawfully constructed dwelling units are taken out of housing stock
+= 3
+~ In housing-shortage estimates, obsolescence counts dwellings that have become non-serviceable because of age or dilapidation. These must be replaced, so they are removed from the usable housing stock.
+
+Q 68 | up | Urban & Regional Planning
+In metropolitan cities for low-income housing, which one of the following statements is correct?
+(1) Plot sizes can be 100 square metres in colonies located in congested areas.
+(2) A minimum of 30 percent of the plot size shall be left open.
+(3) A minimum of 50 percent of the plot size shall be left open.
+(4) It shall not be made mandatory to leave setback on any side in colonies.
+= 4
+~ The norms for low-income housing allow very small plots in metropolitan cities and relax setbacks, so it is not mandatory to leave a setback on any side. The 100 sq m plot size and the fixed open-space percentages in the other options do not match these norms.
+
+Q 69 | ad | Architectural Design & Theory
+Rapoport, in 1969, classifies traditional buildings as
+(1) primitive, neo-vernacular, pre-industrial vernacular
+(2) traditional vernacular, pre-industrial vernacular, modern vernacular
+(3) primitive, pre-industrial vernacular, post-industrial vernacular
+(4) primitive, pre-industrial vernacular, modern vernacular
+= 4
+~ In 'House Form and Culture' (1969), Amos Rapoport divides traditional building into primitive building and vernacular building. He splits vernacular further into pre-industrial vernacular and modern vernacular.
+
+Q 70 | up | Urban & Regional Planning
+Net residential density does not include
+(1) children's play area within the housing site
+(2) parking spaces within the housing site
+(3) landscaped areas outside the housing site
+(4) roads surrounding the housing site
+= 3
+~ Net residential area covers the housing site itself, including its internal play areas, parking, access roads and (by convention) part of the surrounding roads. Landscaped or open areas outside the site belong to gross density only.
+
+Q 71 | up | Urban & Regional Planning
+Which one of the following is not an essential quality for a successful urban village as per the first report of the 'Urban Villages Forum (1992)' by Prince Charles Foundation?
+(1) Place to be within easy walking distance
+(2) Residential development and employment uses (1 : 1 ratio)
+(3) There should be a mixture of different types and sizes of buildings
+(4) 5000-10000 people in a notional area of 100 acres
+= 4
+~ The Urban Villages report asked for a walkable, mixed-use settlement with roughly one job per resident and a mix of building types and sizes. It suggested a population of about 3,000-5,000 on roughly 100 acres, so 5,000-10,000 people is not one of its qualities.
+
+Q 72 | up | Professional Practice, Codes & Estimation
+The height of all rooms for human habitation shall not be less than
+(1) 2.90 m
+(2) 2.75 m
+(3) 2.80 m
+(4) 3.15 m
+= 2
+~ The National Building Code sets a minimum clear height of 2.75 m for habitable rooms, measured from the finished floor to the lowest point of the ceiling or slab.
+
+Q 73 | ad | History of Architecture
+For centrally protected monuments in India, as per the provisions in the AMASR Act (1958), every area, beginning at the limit of the protected area or the protected monument, as the case may be, and extending to a distance of 100 metres in all directions, shall be called
+(1) unprotected area
+(2) prohibited area
+(3) fringe area
+(4) urban limit
+= 2
+~ Under the AMASR Act (as amended in 2010), the 100 m belt around a protected monument or area is the prohibited area, where new construction is barred. The next 200 m beyond it is the regulated area.
+
+Q 74 | ad | History of Architecture
+Match the following lists:
+List-I (ICOMOS Charters) — List-II (The focuses on which these Charters are laid out)
+P. The Venice Charter, 1964 — 1. For all types of places of cultural significance including natural, indigenous and historic places with cultural values
+Q. The Washington Charter, 1987 — 2. For the conservation and restoration of monuments and sites
+R. The Burra Charter, 1999 — 3. For the conservation of historic towns and urban areas
+Select the correct answer using the code given below.
+(1) P-1, Q-2, R-3
+(2) P-2, Q-1, R-3
+(3) P-2, Q-3, R-1
+(4) P-1, Q-3, R-2
+= 3
+~ The Venice Charter (1964) deals with the conservation and restoration of monuments and sites, the Washington Charter (1987) with historic towns and urban areas, and the Burra Charter (1999) with all places of cultural significance, giving P-2, Q-3, R-1.
+
+Q 75 | ad | History of Architecture
+Match the following lists:
+List-I (Items) — List-II (Descriptions)
+P. Conservation — 1. Returning a place to a known earlier state and distinguished by the introduction of materials
+Q. Preservation — 2. Returning of existing fabric of a place to a known earlier state by removing accretions without introducing new material
+R. Restoration — 3. Maintaining the fabric of a place in its existing state and retarding deterioration
+S. Reconstruction — 4. Processes of looking after a place so as to retain its historical significance
+Select the correct answer using the code given below.
+(1) P-4, Q-3, R-2, S-1
+(2) P-3, Q-1, R-4, S-2
+(3) P-3, Q-4, R-1, S-2
+(4) P-2, Q-1, R-4, S-3
+= 1
+~ These are the Burra Charter definitions. Conservation is looking after a place to keep its significance. Preservation keeps the fabric in its existing state. Restoration removes accretions without adding new material. Reconstruction returns a place to an earlier state by introducing new material.
+
+Q 76 | bc | Building Materials & Construction
+Match the following lists:
+List-I (Masonry problems) — List-II (Indications)
+P. Bulging — 1. Indicates movement within the wall
+Q. Cracking — 2. Indicates excessive dampness
+R. Straining — 3. Indicates moisture penetration due to poor brick or sandblasting
+S. Crumbling — 4. Indicates that the wall has moved
+Select the correct answer using the code given below.
+(1) P-4, Q-3, R-2, S-1
+(2) P-2, Q-1, R-4, S-3
+(3) P-3, Q-4, R-1, S-2
+(4) P-4, Q-1, R-2, S-3
+= 4
+~ A bulge shows that the wall as a whole has moved, and cracks show movement within the wall. Staining comes from excessive dampness, and crumbling comes from moisture getting into poor or sandblasted brick. That is P-4, Q-1, R-2, S-3.
+
+Q 77 | ad | History of Architecture
+Match the following lists:
+List-I (Conservation interventions) — List-II (Lingual definitions)
+P. Salvage — 1. To maintain the fabric of a property in its existing state
+Q. Preservation — 2. To save the property from fire and other damages
+R. Refurbishment — 3. To reproduce or the action of reproducing
+S. Replication — 4. To repolish or do up again
+Select the correct answer using the code given below.
+(1) P-4, Q-3, R-2, S-1
+(2) P-2, Q-1, R-4, S-3
+(3) P-3, Q-4, R-1, S-2
+(4) P-4, Q-1, R-2, S-3
+= 2
+~ Salvage means saving a property from fire or other damage, and preservation keeps its fabric in the existing state. Refurbishment means doing it up or repolishing, and replication means reproducing it, which gives P-2, Q-1, R-4, S-3.
+
+Q 78 | ad | History of Architecture
+The guidelines for preservation, conservation and restoration of monuments and heritage sites recommended by ICOMOS are associated with the
+(1) Chicago Charter
+(2) Athens Charter
+(3) Washington Charter
+(4) Venice Charter
+= 4
+~ The Venice Charter (1964), the International Charter for the Conservation and Restoration of Monuments and Sites, is the founding guideline that ICOMOS adopted for preserving and restoring monuments and heritage sites.
+
+Q 79 | bc | Structures & Building Services
+What are the two different mechanisms for generating alarms and events in BACnet?
+(1) Intrinsic reporting and algorithmic change reporting
+(2) Extrinsic reporting and normal change reporting
+(3) Extrinsic reporting and algorithmic change reporting
+(4) Intrinsic reporting and normal change reporting
+= 1
+~ BACnet generates alarms and events in two ways. In intrinsic reporting, the object monitors its own properties. In algorithmic change reporting, an Event Enrollment object watches another object's property.
+
+Q 80 | bc | Structures & Building Services
+For which one of the following applications is the 'priority level 5' a standard in BACnet?
+(1) Manual Operator
+(2) Manual-Life Safety
+(3) Critical Equipment Control
+(4) Automatic-Life Safety
+= 3
+~ In BACnet's 16-level command priority array, level 1 is Manual-Life Safety, level 2 is Automatic-Life Safety, level 5 is Critical Equipment Control and level 8 is Manual Operator.
+
+Q 81 | bc | Structures & Building Services
+Consider the following statements related to BACnet:
+1. BACnet is an object-oriented protocol.
+2. Every product in a BACnet network must have a device object.
+Which of the above statements is/are correct?
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 3
+~ BACnet represents all device data as standard objects with properties, so it is object-oriented. Every BACnet device must also contain exactly one Device object that identifies it on the network.
+
+Q 82 | bc | Structures & Building Services
+In building automation system, which of the following are used in a LAN to connect a number of nodes and allow them to communicate with each other?
+(1) Network switches
+(2) Databases that log activity
+(3) Web servers
+(4) Operator panels
+= 1
+~ Network switches are the LAN hardware that links many nodes and passes data between them. Databases, web servers and operator panels are only nodes on the network.
+
+Q 83 | bc | Structures & Building Services
+Which one of the following is correct with respect to display types with their descriptions in building automation system?
+(1) Detail : Displays detailed status information about system equipment
+(2) Trends : Graphically displays changes in values, over time, of one or more variables
+(3) Summary : Displays various types of information about related points on a single display
+(4) Group : Displays information, such as alarms and events, in list form
+= 2
+~ A trend display plots how one or more variables change over time, so that pair is correct. In the other options, the descriptions given for detail, summary and group displays are swapped.
+
+Q 84 | bc | Structures & Building Services
+In building automation, DALI refers to
+(1) Designed Application in Lighting Interface
+(2) Digital Addressable Lighting Interface
+(3) Designed Advanced Lighting Interface
+(4) Digital Advanced Lighting Interface
+= 2
+~ DALI stands for Digital Addressable Lighting Interface (IEC 62386), a two-wire protocol for individually addressing and controlling lighting ballasts and drivers.
+
+Q 85 | up | Professional Practice, Codes & Estimation
+As per Part 4 Fire and Life Safety Regulations mentioned in the NBC (2016), the space within a building that is enclosed by fire barrier or fire-resistant walls on all sides including top and bottom is defined as which one of the following terms?
+(1) Fire barrier
+(2) Fire compartment
+(3) Fire exit
+(4) Fire door assembly
+= 2
+~ NBC Part 4 defines a fire compartment as a space within a building enclosed on all sides, top and bottom included, by fire barriers or fire-resistant elements, so that fire is contained inside it.
+
+Q 86 | up | Professional Practice, Codes & Estimation
+Which one of the following statements is not correct for making the hotels/hospitality centres accessible in India?
+(1) Minimum ten percent of the total rooms including their toilet room, shower room, balcony, etc., shall be accessible.
+(2) The accessible rooms should preferably be provided on the ground floor for ease of evacuation in case of an emergency.
+(3) The clear door width of 900 mm shall be provided for all entrances.
+(4) The minimum passage width of 1200 mm in the rooms shall be provided.
+= 1
+~ The Indian accessibility guidelines ask for a smaller share of accessible rooms, not ten percent of all rooms. Ground-floor location, 900 mm clear doors and 1200 mm passages are all among their requirements.
+
+Q 87 | up | Professional Practice, Codes & Estimation
+In case of external staircases in buildings, which one of the following indicates a wrong requirement?
+(1) Spiral staircase shall be limited to low occupant load
+(2) Handrail, to be provided on one side, shall be of a height not less than 1000 mm
+(3) No external staircase shall be inclined at an angle greater than 45° from the horizontal
+(4) Entrance to the external stairs shall be separate and remote from the internal staircase
+= 2
+~ NBC Part 4 requires handrails at least 1000 mm high on both sides of an external staircase, so a handrail on only one side is the wrong requirement. The other three statements are in the code.
+
+Q 88 | bc | Structures & Building Services
+In case of intermittent water supply in buildings, which one of the following guidelines should be adopted for calculation of capacity?
+(1) When the supply is from main OHT, the capacity of individual OHT may be taken as one day demand.
+(2) In case of buildings like apartments, hotels, hospitals, and commercial, the capacity of UGT and OHT may be taken as one and a half days and half a day demand.
+(3) Wherever raw water and treated water are stored in separate UGTs, the combined storage capacity shall be of one day demand.
+(4) In case of sewage treatment plant, for treated water storage in respect of flushing, half a day flushing demand shall be stored in UGT or treated effluent storage tank which is part of the plant, and half a day demand shall be stored in OHT.
+= 2
+~ For intermittent supply, NBC Part 9 sizes storage for apartments, hotels, hospitals and commercial buildings at one and a half days' demand in the underground tank and half a day's demand in the overhead tank.
+
+Q 89 | bc | Structures & Building Services
+Distribution pipes in plumbing shall not be made with which of the following?
+(1) High-density polyethylene pipes
+(2) Asbestos cement pipes
+(3) Unplasticized PVC pipes
+(4) Wrought iron pipes
+= 4
+~ The pipe materials the code lists for distribution mains include HDPE, asbestos cement and uPVC. Wrought iron is not among them, since it corrodes and is no longer used for water distribution.
+
+Q 90 | bc | Structures & Building Services
+Which of the following colours are recommended for indicating sewers, wastewater pipes, rainwater pipes and existing work?
+(1) Sewers in red, wastewater pipes in blue, rainwater pipes in green, existing work in black
+(2) Sewers in black, wastewater pipes in blue, rainwater pipes in green, existing work in red
+(3) Sewers in red, wastewater pipes in blue, rainwater pipes in blue, existing work in black
+(4) Sewers in black, wastewater pipes in blue, rainwater pipes in blue, existing work in red
+= 3
+~ The standard drawing colour code shows sewers in red and both wastewater and rainwater pipes in blue. Existing work is drawn in black.
+
+Q 91 | bc | Structures & Building Services
+"An arbitrary index which combines into a single value the effect of temperature, humidity and air movement on the sensation of warmth or cold felt by the human body and its numerical value is that of the temperature of still saturated air which would induce an identical sensation" is called
+(1) dry-bulb temperature
+(2) globe temperature
+(3) wet-bulb temperature
+(4) effective temperature
+= 4
+~ Effective temperature (Houghten and Yaglou) is a thermal-comfort index that combines air temperature, humidity and air movement into one value. That value is the temperature of still, saturated air that would give the same sensation of warmth or cold.
+
+Q 92 | bc | Building Materials & Construction
+In interior design, liftoff butt hinges are used for
+(1) fire escape doors
+(2) lift doors
+(3) doors which have to be removed from time to time
+(4) heavy doors
+= 3
+~ A lift-off butt hinge has a loose pin fixed to one leaf, so the door can be lifted off its hinges without unscrewing them. This suits doors that have to be taken down from time to time.
+
+Q 93 | ad | Architectural Design & Theory
+Match the following lists :
+List-I (Graphical notations representing various patterns of clustering spatial organizations) — List-II (Descriptions)
+P. (figure P) — 1. Clustered about an entry
+Q. (figure Q) — 2. Centralized pattern
+R. (figure R) — 3. Contained within a space
+S. (figure S) — 4. Grouped along a path
+! img/arch24-q093.png
+Select the correct answer using the code given below.
+(1) P-1, Q-2, R-3, S-4
+(2) P-2, Q-3, R-4, S-1
+(3) P-2, Q-4, R-3, S-1
+(4) P-1, Q-4, R-2, S-3
+= 2
+~ In Ching's clustered organizations, P has spaces grouped around a central octagon, so it is centralized. Q has spaces enclosed by an outer boundary, so they are contained within a space. R strings spaces along a linear spine, so they are grouped along a path. S gathers spaces around an entrance, so it is clustered about an entry.
+
+Q 94 | ad | Architectural Design & Theory
+Match the following lists :
+List-I (Illustrations) — List-II (Concepts explaining the spatial relationships)
+P. (figure P) — 1. Adjacent spaces
+Q. (figure Q) — 2. Spaces linked by a common space
+R. (figure R) — 3. Interlocking spaces
+S. (figure S) — 4. Space within a space
+! img/arch24-q094.png
+Select the correct answer using the code given below.
+(1) P-1, Q-2, R-3, S-4
+(2) P-3, Q-1, R-4, S-2
+(3) P-3, Q-2, R-1, S-4
+(4) P-4, Q-3, R-1, S-2
+= 4
+~ P shows a small space fully inside a larger one, which is space within a space. Q shows two spaces that overlap, which is interlocking. R shows two spaces next to each other, divided by a plane, which is adjacent. S shows two spaces joined through an intermediate space, which is spaces linked by a common space.
+
+Q 95 | bc | Structures & Building Services
+For general lighting purpose, which type of lamp with highest efficacy would be appropriate for a residential area?
+(1) Metal halide lamp
+(2) High-pressure sodium lamp
+(3) High-pressure mercury lamp
+(4) Low-pressure sodium lamp
+= 3
+~ The key takes the high-pressure mercury lamp as the right choice for residential areas. Its fairly white light renders colours acceptably, its efficacy is reasonable, and it has a long life. Sodium lamps give more lumens per watt, but their yellow light renders colours poorly.
+
+Q 96 | bc | Building Materials & Construction
+Which one of the following is not an edge-to-edge joint option in case of wooden joints?
+(1) Tongue and groove
+(2) Dowel
+(3) Dado
+(4) Biscuit
+= 3
+~ Tongue-and-groove, dowelled and biscuit joints all join two boards along their edges to make a wider panel. A dado is a housing groove cut across the grain, so one member can fit into the face of another, such as a shelf into a side.
+
+Q 97 | up | Landscape & Environment
+Which one of the following regions is regarded as the 'canary in the coal mine' for global warming?
+(1) Alaska region
+(2) South Antarctica region
+(3) Tibetan Plateau region
+(4) Ladakh region
+= 4
+~ The keyed answer is Ladakh. This cold, high-altitude desert has fragile glaciers and ecosystems that react quickly to warming, which makes it an early warning sign of climate change, like a canary in a coal mine.
+
+Q 98 | up | Landscape & Environment
+Which one of the following countries has created a type of hybrid cyborg tree with the advancement of the 'super-tree', where biophysical trees have been replaced with tree-like cement structures covered in a 'living skin' of over 200 native plant species controlled by photovoltaic technology?
+(1) China
+(2) Singapore
+(3) Indonesia
+(4) Australia
+= 2
+~ Singapore's Supertree Grove at Gardens by the Bay has tall, tree-like concrete and steel structures covered in vertical gardens of many plant species. Their canopies carry photovoltaic cells.
+
+Q 99 | up | Urban & Regional Planning
+If the slope raises for 5 m in 1000 m, then the gradient (%) or percentage of slope is
+(1) 5%
+(2) 0.5%
+(3) 0.05%
+(4) 0.005%
+= 2
+~ Gradient % = (rise / run) × 100 = (5 / 1000) × 100 = 0.5%.
+
+Q 100 | up | Landscape & Environment
+Match the following lists :
+List-I (Graphical notations representing various circulation patterns in a landscape setting) — List-II (Concepts defining such line of induced movement)
+P. (figure P) — 1. Meandering
+Q. (figure Q) — 2. Dispersing
+R. (figure R) — 3. Congregating
+S. (figure S) — 4. Diverging
+! img/arch24-q100.png
+Select the correct answer using the code given below.
+(1) P-1, Q-2, R-3, S-4
+(2) P-2, Q-1, R-4, S-3
+(3) P-2, Q-4, R-3, S-1
+(4) P-1, Q-4, R-2, S-3
+= 2
+~ In P, arrows radiate outward from one point, so movement disperses. Q is a single winding line, so it is meandering. In R, a path splits into several branches, so it is diverging. In S, arrows converge on one point, so movement congregates.
+
+Q 101 | up | Urban & Regional Planning
+On a topographic map, if 2 cm on the map represents 1 km on the ground, what is the scale at which the map is produced?
+(1) 1 : 5000
+(2) 1 : 500
+(3) 1 : 50000
+(4) 1 : 20000
+= 3
+~ 1 km = 100000 cm, so 2 cm : 100000 cm reduces to 1 : 50000.
+
+Q 102 | bc | Building Materials & Construction
+Which one of the following is correct for the most appropriate partition wall considering sound insulation?
+(1) 5/8th inch gypsum wallboard
+(2) 3/8th inch gypsum lath plus 1/2 inch gypsum plaster with white coat finish on each side
+(3) 8-inch concrete block
+(4) Resilient clips 3/8th inch gypsum backer board plus 1/2 inch fiber board laminated on each side
+= 4
+~ Fixing the boards on resilient clips separates the two faces of the wall, so less vibration passes through. Layered gypsum and fibre board on each side adds mass and damping. Together these give the highest sound transmission class of the options.
+
+Q 103 | bc | Structures & Building Services
+Which one of the following is defined as the energy dissipated by inelastic cyclic deformations, given by the area within the load deformation curve?
+(1) Thermal energy
+(2) Latent energy
+(3) Hysteretic energy
+(4) Cyclic energy
+= 3
+~ Under cyclic inelastic loading, the load-deformation curve forms hysteresis loops. The area enclosed by the loops is the hysteretic energy dissipated, which is central to earthquake-resistant design.
+
+Q 104 | bc | Structures & Building Services
+A contour or line on a map bounding points of equal intensity for a particular earthquake is referred to as
+(1) crust
+(2) isoseismal
+(3) intraplate
+(4) hypocentre
+= 2
+~ An isoseismal line joins places that felt the same intensity of shaking in a given earthquake. Isoseismal maps are drawn from intensity reports.
+
+Q 105 | bc | Structures & Building Services
+The zone of earthquakes surrounding the Pacific Ocean, where about 90 percent of the world's earthquakes occur, is known as
+(1) the Alpide Belt
+(2) the Ring of Fire
+(3) oceanic spreading ridge
+(4) oceanic trench
+= 2
+~ The circum-Pacific belt, known as the Ring of Fire, follows the subduction zones around the Pacific Ocean. About 90% of the world's earthquakes and most active volcanoes occur there.
+
+Q 106 | bc | Structures & Building Services
+In earthquake-prone area, which of the following is/are the most safe placement(s)?
+! img/arch24-q106.png
+(1) Only P
+(2) P and S
+(3) Q and R
+(4) R and S
+= 1
+~ In P, the dashed line marks the original slope, so the building stands on firm cut ground set well back from the slope. The other placements put the building on a sloping surface or close to the toe or crest of a slope, where landslides and ground amplification are more likely during an earthquake.
+
+Q 107 | bc | Structures & Building Services
+Which one is the most dangerous shape amongst the given figures if the stability is concerned?
+! img/arch24-q107.png
+(1) P
+(2) Q
+(3) R
+(4) S
+= 1
+~ The L-shaped plan P is asymmetric and has a re-entrant corner. This causes torsion and stress concentration at the corner during an earthquake. The symmetric shapes, and blocks separated by a seismic joint, behave better.
+
+Q 108 | bc | Building Materials & Construction
+Match the following lists :
+List-I (Items of earthquake resilience design) — List-II (Descriptions)
+P. Adobe — 1. Pointed part of an outside wall of a building
+Q. Buttresses — 2. Vertical and horizontal elements made of bamboo
+R. Wattle and Daub — 3. For reinforcing the wall
+S. Gables — 4. Blocks of earth produced by throwing wet earth into a formwork
+Select the correct answer using the code given below.
+(1) P-4, Q-3, R-2, S-1
+(2) P-2, Q-1, R-4, S-3
+(3) P-3, Q-4, R-1, S-2
+(4) P-4, Q-1, R-2, S-3
+= 1
+~ Adobe is moulded earth blocks. Buttresses reinforce and stiffen a wall. Wattle and daub uses a woven frame of bamboo or sticks plastered with mud. A gable is the pointed triangular top of an end wall.
+
+Q 109 | up | Urban & Regional Planning
+Which one of the following is an urban element that is shaped by the city (its 'laboratory' setting) and then, in turn, shapes its context? Its purpose is the incremental, continuous regeneration of the urban fabric. It is not a single end product but an element that impels and guides subsequent development.
+(1) Urban greenway
+(2) Urban farming
+(3) Urban catalyst
+(4) Imageability
+= 3
+~ Attoe and Logan's urban catalyst is a project that the city shapes and that then reshapes its surroundings. It sets off further, guided development and gradually regenerates the urban fabric, instead of being a finished end product.
+
+Q 110 | ad | Architectural Design & Theory
+Match the following lists :
+List-I (Proponents) — List-II (Theories/Concepts/Manifestations/Books)
+P. Gordon Cullen — 1. Critical Regionalism
+Q. Christopher Alexander — 2. Pattern Language
+R. Kenneth Frampton — 3. Bioclimatic Skyscrapers
+S. Kenneth Yeang — 4. Serial Vision
+Select the correct answer using the code given below.
+(1) P-1, Q-2, R-3, S-4
+(2) P-2, Q-1, R-3, S-4
+(3) P-3, Q-2, R-1, S-4
+(4) P-4, Q-2, R-1, S-3
+= 4
+~ Cullen set out serial vision in Townscape. Alexander wrote A Pattern Language. Frampton advanced Critical Regionalism. Yeang is known for bioclimatic skyscrapers.
+
+Q 111 | up | Urban & Regional Planning
+Consider the following statements with respect to urban design framework :
+1. An urban design framework is a document describing and illustrating how planning and design policies and principles should be implemented in an area where there is a need to control, guide and promote change. It includes a two-dimensional vision of future infrastructure requirements.
+2. Urban design frameworks are used to coordinate more detailed development briefs and master plans.
+Which of the above statements is/are correct?
+(1) Both 1 and 2
+(2) 2 only
+(3) 1 only
+(4) Neither 1 nor 2
+= 1
+~ An urban design framework shows how policies and principles should apply in an area undergoing change, including a broad vision of future infrastructure. It also sits above, and coordinates, the more detailed development briefs and master plans, so both statements are correct.
+
+Q 112 | ad | Architectural Design & Theory
+Match the following lists :
+List-I (Qualitative indices of good urban design as articulated in theory of responsive environments) — List-II (Descriptions)
+P. Permeability — 1. Designing the spatial and constructional arrangement of individual buildings and outdoor places
+Q. Legibility — 2. Designing the overall layout of routes and development blocks
+R. Robustness — 3. Designing the massing of the buildings and the enclosure of public space
+S. Personalization — 4. Making the design to encourage the people to put their own mark on the places where they live and work
+Select the correct answer using the code given below.
+(1) P-1, Q-2, R-3, S-4
+(2) P-2, Q-3, R-1, S-4
+(3) P-3, Q-2, R-1, S-4
+(4) P-4, Q-3, R-2, S-1
+= 2
+~ In Bentley et al.'s Responsive Environments, permeability concerns the layout of routes and blocks. Legibility comes from building massing and the enclosure of public space. Robustness depends on how individual buildings and places are arranged spatially and constructionally. Personalization lets people put their own mark on places.
+
+Q 113 | ad | History of Architecture
+Match the following lists :
+List-I (Cities) — List-II (Designers)
+P. Savannah — 1. Thomas Holme
+Q. Philadelphia — 2. Pierre Charles
+R. Williamsburg — 3. James Oglethorpe
+S. Washington, DC — 4. Theodorick Bland
+Select the correct answer using the code given below.
+(1) P-4, Q-3, R-2, S-1
+(2) P-3, Q-1, R-4, S-2
+(3) P-3, Q-4, R-1, S-2
+(4) P-2, Q-1, R-4, S-3
+= 2
+~ James Oglethorpe laid out Savannah's ward-and-square plan. Thomas Holme surveyed Philadelphia for William Penn. Theodorick Bland is credited with the plan of Williamsburg. Pierre Charles L'Enfant planned Washington, DC.
+
+Q 114 | up | Urban & Regional Planning
+Match the following lists :
+List-I (Theories/Concepts) — List-II (Proponents)
+P. Central place theory — 1. Patrick Geddes
+Q. Garden city — 2. Homer Hoyt
+R. City region — 3. Walter Christaller
+S. Sector theory — 4. E. Howard
+Select the correct answer using the code given below.
+(1) P-4, Q-3, R-2, S-1
+(2) P-3, Q-4, R-2, S-1
+(3) P-3, Q-4, R-1, S-2
+(4) P-2, Q-1, R-4, S-3
+= 3
+~ Christaller proposed central place theory and Ebenezer Howard the Garden City. Patrick Geddes developed the city-region (conurbation) idea, and Homer Hoyt the sector model of urban land use.
+
+Q 115 | up | Professional Practice, Codes & Estimation
+"Improvement of low-cost products without impacting functional characteristics or reducing quality shows that innovation can yield products that cost less but maintain the expected levels of performance in construction management." It is called
+(1) value engineering
+(2) incentive engineering
+(3) brand building
+(4) cost management
+= 1
+~ Value engineering systematically looks for lower-cost ways to provide the required functions without losing quality or performance. In effect, it improves the ratio of function to cost.
+
+Q 116 | up | Professional Practice, Codes & Estimation
+In construction management, the difference between the Latest Start Time (LST) and the Earliest Start Time (EST) of an activity, a measure of the amount by which the start of an activity can be delayed in consistent with the completion of the project on time, is called
+(1) critical event
+(2) aberration
+(3) total float
+(4) stop loss
+= 3
+~ Total float = LST − EST (or LFT − EFT). It is the time by which an activity can be delayed without delaying the project's completion.
+
+Q 117 | up | Professional Practice, Codes & Estimation
+Due to some of the circumstances, the contractor may be compelled to set the project's completion time objectives lesser than the analyzed completion time. Such measure is known as
+(1) project time spreading
+(2) time crashing technique
+(3) time increased schedule
+(4) CPM
+= 2
+~ Crashing shortens the project below its normal analysed duration by adding resources to critical activities, which increases direct cost, so that a tighter completion target can be met.
+
+Q 118 | up | Professional Practice, Codes & Estimation
+Consider the following statements regarding time-cost trade-off :
+1. Time-cost trade-off analysis shall be done to obtain a minimum total cost of the project within the specified time.
+2. Time-cost trade-off analysis shall be done taking into consideration direct cost and indirect cost of the project.
+Which of the above statements is/are correct?
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 3
+~ Time-cost trade-off looks for the duration with the lowest total project cost within the required time. Total cost is direct cost, which rises as the project is crashed, plus indirect cost, which falls with shorter duration, so both statements are correct.
+
+Q 119 | up | Professional Practice, Codes & Estimation
+In construction management, especially in resource planning, the process where reallocation of slack resources from non-critical path to critical path activity to obtain a reduction of time or by shifting the activities within the floats available with them to obtain uniform resource requirements, is referred to
+(1) resource allocation
+(2) resource levelling
+(3) resource schedule
+(4) resource depletion
+= 2
+~ Resource levelling (smoothing) moves non-critical activities within their floats, or shifts spare resources to critical activities. This evens out peaks and troughs in resource demand, or reduces the duration.
+
+Q 120 | up | Professional Practice, Codes & Estimation
+Consider the following statements regarding critical path :
+1. Critical path will be the longest path, but the shortest duration for completing the project.
+2. Critical path will be the shortest path, but the longest duration for completing the project.
+Which of the above statements is/are correct?
+(1) 1 only
+(2) 2 only
+(3) Both 1 and 2
+(4) Neither 1 nor 2
+= 1
+~ The critical path is the longest path through the network, and its length is the shortest time in which the project can be finished. Statement 1 is right and statement 2 reverses it.

@@ -2487,6 +2487,58 @@ NEW['rpsc-ras-prelims-2026.html'] = dict(   # Anil, 23 Dec 2026 (RPSC RAS added)
     ])
 ASOF_PAGE['rpsc-ras-prelims-2026.html'] = '23 December 2026'
 
+NEW['upsc-administrative-officer-2024.html'] = dict(   # Anil, 24 Dec 2026 (UPSC Administrative Officer (DRDO SAO) added); facts from UPSC's archived paper and key on upsc.gov.in
+    exam='upsc-administrative-officer', board='UPSC', site='upsc.gov.in', crumb='Administrative Officer GAT 2024', faq_asof='24 December 2026',
+    title='UPSC Administrative Officer (DRDO SAO) – Paper, Pattern & Answer Key | Learn with Anil',
+    desc="UPSC Combined Recruitment Test (General Ability Test) for Administrative Officer posts, including 20 posts of Senior Administrative Officer Grade-II in DRDO: the 9 March 2024 paper, UPSC's answer key and the test pattern.",
+    h1='UPSC Administrative Officer (DRDO SAO): paper and key',
+    lede='UPSC held the Combined Recruitment Test (General Ability Test) for Administrative Officer posts, including 20 posts of Senior Administrative Officer Grade-II in DRDO on 9 March 2024 and has published the question paper and answer key in its archives.',
+    pdf='https://www.upsc.gov.in/recruitment-tests/answer-keys/archives/', pdfname='UPSC archived answer keys for recruitment tests, upsc.gov.in',
+    sections=[('Test pattern', 'list', ['General Ability Test: 120 multiple-choice questions for 300 marks in 2 hours, in Hindi and English.', "One-third of a question's marks is deducted for each wrong answer.", "UPSC's key dropped no question."])],
+    faqs=[('Where is the UPSC Administrative Officer (DRDO SAO) question paper?', "In UPSC's archived question papers for recruitment tests on upsc.gov.in."),
+          ('Where can I practise it?', "On Learn with Anil: the paper's questions with UPSC's official answers and an explanation for each.")])
+ASOF_PAGE['upsc-administrative-officer-2024.html'] = '24 December 2026'
+
+
+NEW['cpwd-architect-2024.html'] = dict(   # Anil, 24 Dec 2026 (UPSC CPWD Deputy Architect added); facts from UPSC's archived paper and key on upsc.gov.in
+    exam='cpwd-architect', board='UPSC', site='upsc.gov.in', crumb='CPWD Deputy Architect 2024', faq_asof='24 December 2026',
+    title='UPSC CPWD Deputy Architect – Paper, Pattern & Answer Key | Learn with Anil',
+    desc="UPSC Recruitment Test (Architecture) for 53 posts of Deputy Architect in the Central Public Works Department (CPWD): the 11 August 2024 paper, UPSC's answer key and the test pattern.",
+    h1='UPSC CPWD Deputy Architect: paper and key',
+    lede='UPSC held the Recruitment Test (Architecture) for 53 posts of Deputy Architect in the Central Public Works Department (CPWD) on 11 August 2024 and has published the question paper and answer key in its archives.',
+    pdf='https://www.upsc.gov.in/recruitment-tests/answer-keys/archives/', pdfname='UPSC archived answer keys for recruitment tests, upsc.gov.in',
+    sections=[('Test pattern', 'list', ['Architecture: 120 multiple-choice questions for 300 marks in 2 hours.', "One-third of a question's marks is deducted for each wrong answer.", "UPSC's key dropped no question."])],
+    faqs=[('Where is the UPSC CPWD Deputy Architect question paper?', "In UPSC's archived question papers for recruitment tests on upsc.gov.in."),
+          ('Where can I practise it?', "On Learn with Anil: the paper's questions with UPSC's official answers and an explanation for each.")])
+ASOF_PAGE['cpwd-architect-2024.html'] = '24 December 2026'
+
+
+NEW['upsc-scientist-b-civil-2024.html'] = dict(   # Anil, 24 Dec 2026 (UPSC Scientist B (Civil Engineering) added); facts from UPSC's archived paper and key on upsc.gov.in
+    exam='upsc-scientist-b-civil', board='UPSC', site='upsc.gov.in', crumb='Scientist B (Civil) 2024', faq_asof='24 December 2026',
+    title='UPSC Scientist B (Civil Engineering) – Paper, Pattern & Answer Key | Learn with Anil',
+    desc="UPSC Recruitment Test (Civil Engineering) for Scientist B (Civil Engineering) in the Ministry of Jal Shakti (Advts. 01/2023, 02/2024 and 06/2024): the 10 August 2024 paper, UPSC's answer key and the test pattern.",
+    h1='UPSC Scientist B (Civil Engineering): paper and key',
+    lede='UPSC held the Recruitment Test (Civil Engineering) for Scientist B (Civil Engineering) in the Ministry of Jal Shakti (Advts. 01/2023, 02/2024 and 06/2024) on 10 August 2024 and has published the question paper and answer key in its archives.',
+    pdf='https://www.upsc.gov.in/recruitment-tests/answer-keys/archives/', pdfname='UPSC archived answer keys for recruitment tests, upsc.gov.in',
+    sections=[('Test pattern', 'list', ['Civil Engineering: 120 multiple-choice questions for 300 marks in 2 hours.', "One-third of a question's marks is deducted for each wrong answer.", "UPSC's key dropped no question."])],
+    faqs=[('Where is the UPSC Scientist B (Civil Engineering) question paper?', "In UPSC's archived question papers for recruitment tests on upsc.gov.in."),
+          ('Where can I practise it?', "On Learn with Anil: the paper's questions with UPSC's official answers and an explanation for each.")])
+ASOF_PAGE['upsc-scientist-b-civil-2024.html'] = '24 December 2026'
+
+
+NEW['upsc-gdmo-delhi-2023.html'] = dict(   # Anil, 24 Dec 2026 (UPSC GDMO Medical Officer (Delhi) added); facts from UPSC's archived paper and key on upsc.gov.in
+    exam='upsc-gdmo-delhi', board='UPSC', site='upsc.gov.in', crumb='Delhi GDMO 2023', faq_asof='24 December 2026',
+    title='UPSC GDMO Medical Officer (Delhi) – Paper, Pattern & Answer Key | Learn with Anil',
+    desc="UPSC Recruitment Test (Medical Science) for 234 posts of Medical Officer (GDMO sub-cadre), Government of NCT of Delhi: the 2023 paper, UPSC's answer key and the test pattern.",
+    h1='UPSC GDMO Medical Officer (Delhi): paper and key',
+    lede='UPSC held the Recruitment Test (Medical Science) for 234 posts of Medical Officer (GDMO sub-cadre), Government of NCT of Delhi on 2023 and has published the question paper and answer key in its archives.',
+    pdf='https://www.upsc.gov.in/recruitment-tests/answer-keys/archives/', pdfname='UPSC archived answer keys for recruitment tests, upsc.gov.in',
+    sections=[('Test pattern', 'list', ['Medical Science: 120 multiple-choice questions for 300 marks in 2 hours.', "One-third of a question's marks is deducted for each wrong answer.", "UPSC's key dropped 1 question (Q99 of Series A)."])],
+    faqs=[('Where is the UPSC GDMO Medical Officer (Delhi) question paper?', "In UPSC's archived question papers for recruitment tests on upsc.gov.in."),
+          ('Where can I practise it?', "On Learn with Anil: the paper's questions with UPSC's official answers and an explanation for each.")])
+ASOF_PAGE['upsc-gdmo-delhi-2023.html'] = '24 December 2026'
+
+
 NEW['upsc-assistant-director-cost-2024.html'] = dict(   # Anil, 24 Dec 2026 (UPSC Assistant Director (Cost) added); facts from UPSC's archived paper and key on upsc.gov.in
     exam='upsc-assistant-director-cost', board='UPSC', site='upsc.gov.in', crumb='AD (Cost) 2024', faq_asof='24 December 2026',
     title='UPSC Assistant Director (Cost) – Paper, Pattern & Answer Key | Learn with Anil',
