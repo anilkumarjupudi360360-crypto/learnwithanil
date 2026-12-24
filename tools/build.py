@@ -13072,6 +13072,7 @@ PASS_UNTIL = {'ts-police-si': ('2026-11-30', 'TS Police SI Prelims on 29 Novembe
 # mock-test packs on sale (Anil sets the price per exam)
 UKM_LIVE = 10   # UKPSC Lower PCS mocks released (Mocks 5-8 on 4 Dec 2026, Mocks 9-10 on 6 Dec 2026)
 EO_LIVE = 10   # APPSC EO Grade-III mocks released (each = Paper I + Paper II); Mocks 5-10 (new PYQ-based questions, 100-200-word explanations) on 20 Dec 2026
+LIVE_IBPS_MAINS = 0   # set to 2 once the Mains mock keys are in the Passes sheet
 MOCK_PACKS = {
   # Mission Khaki (SI): Prelims mocks mk-si-1..11 (released 27 Oct - 25 Nov 2026, Mock 1 free for registered students: Anil, 28 Oct 2026; FREE_MOCKS in
   # the payments script). Anil, 2 Dec 2026: "start TGPSC mains and add one exam", "i mean TGPSC SI mains" -> Mission Khaki Mains (his pick, over Ramappa
@@ -13370,20 +13371,30 @@ MOCK_PACKS = {
                                       ('esi', 'Economic & Social Issues', ['esi']), ('ard', 'Agriculture & Rural Development', ['ard'])])
                           for i in range(1, 11)]),
   'ibps-rrb': dict(id='bk-ibpsrrb', name='IBPS RRB Clerk Prelims', price=149, src='ibps-rrb-mocks', dir='ibps-rrb', langs='English &amp; Hindi',
-                   title='IBPS RRB Clerk (Office Assistant) Prelims Mock Test Series – CRP RRBs-XV Pattern',
+                   title='IBPS RRB Clerk (Office Assistant) Prelims & Mains Mock Test Series – CRP RRBs-XV Pattern',
                    summary='5 full-length IBPS RRB Office Assistant (Clerk) Preliminary mock tests in the CRP RRBs-XV pattern, 80 questions in 45 minutes '
                            '(Reasoning 40 in 25 minutes, Numerical Ability 40 in 20 minutes), in English and Hindi, with an explanation for every answer. '
-                           'Each section can also be taken on its own with its real time limit.',
+                           'Each section can also be taken on its own with its real time limit. Plus 2 full-length Mains mocks: 200 questions in 2 hours (Reasoning, '
+                           'Computer Knowledge, General Awareness, English Language and Numerical Ability, 40 each).',
                    about=['New questions written by Learn with Anil for this series in the IBPS RRB Office Assistant Prelims pattern, not copied from coaching material, '
                           'memory-based papers or previous papers. IBPS does not publish its question papers, so these are mock tests, not PYQs.',
                           'Each mock: Reasoning 40 (three puzzle or seating sets, syllogism, inequality, blood relations, directions, coding, ranking and series) and '
                           'Numerical Ability 40 (simplification and approximation, number series, quadratic equations, data interpretation and arithmetic word problems), '
                           'five options per question; every puzzle is checked by computer to have exactly one solution.',
                           'The full mock runs on one 45-minute timer; take a section on its own for its real limit (Reasoning 25 minutes, Numerical Ability 20 minutes). '
-                          'Every question, option and explanation is in English and Hindi.'],
+                          'Every question, option and explanation is in English and Hindi.',
+                          'Mains mocks: 200 questions in 2 hours on one timer, five sections of 40 (Reasoning Ability, Computer Knowledge, General Awareness with '
+                          'banking awareness and current affairs from December 2025, English Language and Numerical Ability), five options per question; a quarter '
+                          'of a mark is cut for each wrong answer in the real exam. English Language is in English only; every other section is in English and Hindi.'],
                    mocks=[dict(id=f'bk-ibpsrrb-{i}', name=f'Mock {i}', qn=80, mins=45, live=(i <= 5), pmins={'rea': 25, 'qa': 20},   # Mocks 3-5 on 29 Nov 2026 (Anil: "upload only 3 tests of IBPS RRB clerk mocks"); series cut to 5 mocks (Anil, 9 Dec 2026)
                                parts=[('rea', 'Reasoning', ['rea']), ('qa', 'Numerical Ability', ['qa'])])
-                          for i in range(1, 6)]),
+                          for i in range(1, 6)]
+                         # Anil, 24 Dec 2026: Mains mocks for the Office Assistant Main Examination of 30 Jan 2027 (200 questions, 2 hours composite,
+                         # five sections of 40). Written by writer agents, checked by separate blind-checker agents; private source /home/claude/mocksrc.
+                         + [dict(id=f'bk-ibpsrrb-m-{i}', name=f'Mains Mock {i}', qn=200, mins=120, live=(i <= LIVE_IBPS_MAINS),
+                                 parts=[('rea', 'Reasoning Ability', ['rea']), ('comp', 'Computer Knowledge', ['comp']), ('ga', 'General Awareness', ['ga']),
+                                        ('eng', 'English Language', ['eng']), ('qa', 'Numerical Ability', ['qa'])])
+                            for i in range(1, 3)]),
   # Anil, 16 Nov 2026: "start a test series for this exam (KEA FDA & SDA) ... and upload 1st test"; chose "all new questions" and the name
   # "Vijaya FDA-SDA". Each mock = Paper-1 General Knowledge (100) + Paper-2 Kannada 35, English 35, Computer 30 (100), 2 hours each, as in
   # KEA's 2026 pattern. New questions written for the series by writer agents and checked by separate checker agents (private source
@@ -14067,7 +14078,7 @@ MOCK_PACKS = {
                                  'Every question and explanation is in Hindi and English. In the real exam a third of a mark is cut for each wrong answer, '
                                  'and since 2026 BPSC asks you to mark option E ("Not Attempted") for a question you skip: a question left fully blank '
                                  'also loses a third of a mark. Your score, accuracy and topic-wise analysis come after each mock.'],
-                          mocks=[dict(id=f'bk-bpmk-{i}', name=f'Mock {i}', qn=150, mins=120, live=(i <= 11),   # Mock 1 on 9 Dec 2026, Mocks 2-4 on 15 Dec 2026, Mock 5 on 23 Dec 2026, Mocks 6-11 on 24 Dec 2026
+                          mocks=[dict(id=f'bk-bpmk-{i}', name=f'Mock {i}', qn=150, mins=120, live=(i <= 10),   # Mock 1 on 9 Dec 2026, Mocks 2-4 on 15 Dec 2026, Mock 5 on 23 Dec 2026, Mocks 6-10 on 24 Dec 2026 (Mock 11 once its key row is in the sheet)
                                       parts=[('bih', 'Bihar GK', ['bih']), ('gs', 'General Studies', ['his', 'geo', 'pol', 'eco']),
                                              ('sci', 'Science & Computers', ['sci']), ('cur', 'Current Affairs', ['cur']), ('apt', 'Mental Ability', ['apt'])]) for i in range(1, 12)]),
   # Anil, 28 Nov 2026 (00:10 IST): "Karnataka GPSTR...add next 2 tests for it....TGPSC HMWSSB Manager..add 2 test." First mocks for both exams.
