@@ -4414,6 +4414,7 @@ CHSL_PAPERS = [
   _chsl('n21s1', '21 November', 1, '10:00 AM', 'chsl-2025-21nov-shift1.txt'),
   _chsl('n21s3', '21 November', 3, '5:00 PM', 'chsl-2025-21nov-shift3.txt'),
   _chsl('n22s2', '22 November', 2, '1:30 PM', 'chsl-2025-22nov-shift2.txt'),
+  _chsl('n25s1', '25 November', 1, '10:00 AM', 'chsl-2025-25nov-shift1.txt'),
   _chsl('n25s3', '25 November', 3, '5:00 PM', 'chsl-2025-25nov-shift3.txt'),
   _chsl('n26s2', '26 November', 2, '1:30 PM', 'chsl-2025-26nov-shift2.txt'),
   _chsl('n27s1', '27 November', 1, '10:00 AM', 'chsl-2025-27nov-shift1.txt'),
