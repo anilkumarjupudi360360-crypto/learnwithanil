@@ -1,0 +1,679 @@
+# JEE (Main) 2025 Session 2, B.E./B.Tech (Paper 1), 7 April 2025, Shift 2: NTA's official question paper (English version) from jeemain.nta.nic.in, with answers from NTA's final answer key of 18 April 2025. Mathematics 1–25, Physics 26–50, Chemistry 51–75 (questions 21–25, 46–50 and 71–75 of each subject are numerical-value).
+
+Q 1 | mat | Functions & Algebra
+Let A = {(α, β) ∈ R × R : |α − 1| ≤ 4 and |β − 5| ≤ 6} and B = {(α, β) ∈ R × R : 16(α − 2)² + 9(β − 6)² ≤ 144}. Then
+(1) A ⊂ B
+(2) B ⊂ A
+(3) A ∪ B = {(x, y) : −4 ≤ x ≤ 4, −1 ≤ y ≤ 11}
+(4) neither A ⊂ B nor B ⊂ A
+= 2
+~ A is the rectangle −3 ≤ α ≤ 5, −1 ≤ β ≤ 11. B is the elliptical region (α − 2)²/9 + (β − 6)²/16 ≤ 1, centre (2, 6), semi-axes 3 and 4, so it lies in −1 ≤ α ≤ 5, 2 ≤ β ≤ 10. That box sits inside the rectangle A, while A's corner (−3, −1) is not in B. Hence B ⊂ A.
+
+Q 2 | mat | Functions & Algebra
+If the range of the function f(x) = (5 − x)/(x² − 3x + 2), x ≠ 1, 2, is (−∞, α] ∪ [β, ∞), then α² + β² is equal to :
+(1) 188
+(2) 190
+(3) 192
+(4) 194
+= 4
+~ Put y = f(x): yx² + (1 − 3y)x + (2y − 5) = 0 must have a real root, so (1 − 3y)² − 4y(2y − 5) ≥ 0, i.e. y² + 14y + 1 ≥ 0. Roots y = −7 ± 4√3, so the range is (−∞, −7 − 4√3] ∪ [−7 + 4√3, ∞). α² + β² = 2(49 + 48) = 194.
+
+Q 3 | mat | Functions & Algebra
+The number of real roots of the equation x|x − 2| + 3|x − 3| + 1 = 0 is :
+(1) 1
+(2) 2
+(3) 3
+(4) 4
+= 1
+~ x ≥ 3: x² + x − 8 = 0 gives x = (−1 + √33)/2 ≈ 2.37 < 3, rejected. 2 ≤ x < 3: x² − 5x + 10 = 0 has negative discriminant. x < 2: −x² + 2x + 10 − 3x = 0, i.e. x² + x − 10 = 0, x = (−1 ± √41)/2; only (−1 − √41)/2 ≈ −3.70 is < 2. So exactly 1 real root.
+
+Q 4 | mat | Complex Numbers
+If the locus of z ∈ C, such that Re((z − 1)/(2z + i)) + Re((z̄ − 1)/(2z̄ − i)) = 2, is a circle of radius r and center (a, b), then 15ab/r² is equal to :
+(1) 12
+(2) 16
+(3) 18
+(4) 24
+= 3
+~ The second fraction is the conjugate of the first, so both have the same real part: Re((z − 1)/(2z + i)) = 1. With z = x + iy, Re = [2x(x − 1) + y(2y + 1)]/[4x² + (2y + 1)²] = 1, giving 2x² + 2y² + 2x + 3y + 1 = 0, i.e. x² + y² + x + (3/2)y + 1/2 = 0. Centre (−1/2, −3/4), r² = 1/4 + 9/16 − 1/2 = 5/16. 15ab/r² = 15(3/8)/(5/16) = 18.
+
+Q 5 | mat | Matrices & Determinants
+Let the system of equations x + 5y − z = 1, 4x + 3y − 3z = 7, 24x + y + λz = μ, λ, μ ∈ R, have infinitely many solutions. Then the number of the solutions of this system, if x, y, z are integers and satisfy 7 ≤ x + y + z ≤ 77, is :
+(1) 3
+(2) 4
+(3) 5
+(4) 6
+= 1
+~ For infinitely many solutions the third equation must be a combination p(eq1) + q(eq2): p + 4q = 24, 5p + 3q = 1 give q = 7, p = −4, so λ = −17, μ = 45. From the first two equations: z = 17y + 3 and x = 12y + 4, so x + y + z = 30y + 7. x, y, z integers forces y integer, and 7 ≤ 30y + 7 ≤ 77 gives y = 0, 1, 2: 3 solutions.
+
+Q 6 | mat | Functions & Algebra
+Let aₙ be the nth term of an A.P. If Sₙ = a₁ + a₂ + a₃ + … + aₙ = 700, a₆ = 7 and S₇ = 7, then aₙ is equal to :
+(1) 56
+(2) 64
+(3) 65
+(4) 70
+= 2
+~ S₇ = 7a₄ = 7 gives a₄ = 1; with a₆ = 7, d = 3 and a₁ = −8. Sₙ = (n/2)(−16 + 3(n − 1)) = n(3n − 19)/2 = 700 gives 3n² − 19n − 1400 = 0, n = 25. aₙ = a₂₅ = −8 + 24·3 = 64.
+
+Q 7 | mat | Functions & Algebra
+If the sum of the second, fourth and sixth terms of a G.P. of positive terms is 21 and the sum of its eighth, tenth and twelfth terms is 15309, then the sum of its first nine terms is :
+(1) 750
+(2) 755
+(3) 757
+(4) 760
+= 3
+~ ar(1 + r² + r⁴) = 21 and ar⁷(1 + r² + r⁴) = 15309; dividing, r⁶ = 729, r = 3. Then a·3·91 = 21 gives a = 1/13. S₉ = a(3⁹ − 1)/(3 − 1) = 19682/26 = 757.
+
+Q 8 | mat | Coordinate Geometry
+Let p be the number of all triangles that can be formed by joining the vertices of a regular polygon P of n sides and q be the number of all quadrilaterals that can be formed by joining the vertices of P. If p + q = 126, then the eccentricity of the ellipse x²/16 + y²/n = 1 is :
+(1) 1/2
+(2) 1/√2
+(3) √7/4
+(4) 3/4
+= 2
+~ p + q = ⁿC₃ + ⁿC₄ = ⁿ⁺¹C₄ = 126 = ⁹C₄, so n = 8. Ellipse x²/16 + y²/8 = 1: e² = 1 − 8/16 = 1/2, so e = 1/√2.
+
+Q 9 | mat | Probability & Statistics
+Let a random variable X take values 0, 1, 2, 3 with P(X = 0) = P(X = 1) = p, P(X = 2) = P(X = 3) and E(X²) = 2E(X). Then the value of 8p − 1 is :
+(1) 0
+(2) 2
+(3) 1
+(4) 3
+= 2
+~ Let P(X = 2) = P(X = 3) = q, so 2p + 2q = 1. E(X) = p + 5q and E(X²) = p + 13q. p + 13q = 2p + 10q gives p = 3q, so 8q = 1, q = 1/8, p = 3/8. 8p − 1 = 2, which is option (2).
+
+Q 10 | mat | Probability & Statistics
+A bag contains 19 unbiased coins and one coin with head on both sides. One coin drawn at random is tossed and head turns up. If the probability that the drawn coin was unbiased, is m/n, gcd(m, n) = 1, then n² − m² is equal to :
+(1) 60
+(2) 64
+(3) 72
+(4) 80
+= 4
+~ Bayes: P(H) = (19/20)(1/2) + (1/20)(1) = 21/40. P(unbiased | H) = (19/40)/(21/40) = 19/21, so m = 19, n = 21. n² − m² = 441 − 361 = 80.
+
+Q 11 | mat | Coordinate Geometry
+If the orthocenter of the triangle formed by the lines y = x + 1, y = 4x − 8 and y = mx + c is at (3, −1), then m − c is :
+(1) 0
+(2) 2
+(3) −2
+(4) 4
+= 1
+~ The first two lines meet at A(3, 4). The altitude from A passes through H(3, −1), so it is the vertical line x = 3; the opposite side y = mx + c is perpendicular to it, so m = 0. Vertex B on y = x + 1 and y = c is (c − 1, c); BH must be perpendicular to y = 4x − 8: (c + 1)/(c − 4) = −1/4 gives c = 0. Check: C = (2, 0), CH has slope −1, perpendicular to y = x + 1. m − c = 0.
+
+Q 12 | mat | Coordinate Geometry
+Let the length of a latus rectum of an ellipse x²/a² + y²/b² = 1 be 10. If its eccentricity is the minimum value of the function f(t) = t² + t + 11/12, t ∈ R, then a² + b² is equal to :
+(1) 115
+(2) 120
+(3) 125
+(4) 126
+= 4
+~ Minimum of f at t = −1/2: 1/4 − 1/2 + 11/12 = 2/3, so e = 2/3. Then b² = a²(1 − 4/9) = 5a²/9 and 2b²/a = 10 gives b² = 5a. So 5a²/9 = 5a, a = 9, a² = 81, b² = 45. a² + b² = 126.
+
+Q 13 | mat | Coordinate Geometry
+Let e₁ and e₂ be the eccentricities of the ellipse x²/b² + y²/25 = 1 and the hyperbola x²/16 − y²/b² = 1, respectively. If b < 5 and e₁e₂ = 1, then the eccentricity of the ellipse having its axes along the coordinate axes and passing through all four foci (two of the ellipse and two of the hyperbola) is :
+(1) √3/2
+(2) √7/4
+(3) 3/5
+(4) 4/5
+= 3
+~ e₁² = 1 − b²/25, e₂² = 1 + b²/16. (1 − b²/25)(1 + b²/16) = 1 gives b²(1/16 − 1/25) = b⁴/400, so b² = 9. Ellipse foci (0, ±√(25 − 9)) = (0, ±4); hyperbola foci (±√(16 + 9), 0) = (±5, 0). The ellipse through them is x²/25 + y²/16 = 1, with e = √(1 − 16/25) = 3/5.
+
+Q 14 | mat | Trigonometry
+The number of solutions of the equation cos 2θ cos(θ/2) + cos(5θ/2) = 2cos³(5θ/2) in [−π/2, π/2] is :
+(1) 5
+(2) 6
+(3) 7
+(4) 9
+= 3
+~ cos 2θ cos(θ/2) = ½[cos(5θ/2) + cos(3θ/2)] and 2cos³(5θ/2) = ½[cos(15θ/2) + 3cos(5θ/2)]. The equation becomes cos(3θ/2) = cos(15θ/2), so 15θ/2 = 2kπ ± 3θ/2: θ = kπ/3 or θ = 2kπ/9. In [−π/2, π/2]: 0, ±π/3, ±2π/9, ±4π/9, i.e. 7 solutions.
+
+Q 15 | mat | Vector Algebra
+Let a⃗ and b⃗ be the vectors of the same magnitude such that (|a⃗ + b⃗| + |a⃗ − b⃗|)/(|a⃗ + b⃗| − |a⃗ − b⃗|) = √2 + 1. Then |a⃗ + b⃗|²/|a⃗|² is :
+(1) 2 + √2
+(2) 4 + 2√2
+(3) 1 + √2
+(4) 2 + 4√2
+= 1
+~ Let p = |a⃗ + b⃗|, q = |a⃗ − b⃗|. By componendo–dividendo p/q = (√2 + 1 + 1)/(√2 + 1 − 1) = (2 + √2)/√2 = √2 + 1, so p² = (3 + 2√2)q². Since |a⃗| = |b⃗|, p² + q² = 4|a⃗|². Hence p²/|a⃗|² = 4(3 + 2√2)/(4 + 2√2) = (3 + 2√2)(2 − √2) = 2 + √2.
+
+Q 16 | mat | Vector Algebra
+If the equation of the line passing through the point (0, −1/2, 0) and perpendicular to the lines r⃗ = λ(î + aĵ + bk̂) and r⃗ = (î − ĵ − 6k̂) + μ(−bî + aĵ + 5k̂) is (x − 1)/(−2) = (y + 4)/d = (z − c)/(−4), then a + b + c + d is equal to :
+(1) 10
+(2) 12
+(3) 13
+(4) 14
+= 4
+~ (0, −1/2, 0) lies on the line: (0 − 1)/(−2) = 1/2, so (−1/2 + 4)/d = 1/2 gives d = 7 and (0 − c)/(−4) = 1/2 gives c = 2. Direction (−2, 7, −4) is perpendicular to (1, a, b): 7a − 4b = 2, and to (−b, a, 5): 7a + 2b = 20. Subtracting, 6b = 18, b = 3, a = 2. a + b + c + d = 2 + 3 + 2 + 7 = 14.
+
+Q 17 | mat | Vector Algebra
+Consider the lines L₁ : x − 1 = y − 2 = z and L₂ : x − 2 = y = z − 1. Let the feet of the perpendiculars from the point P(5, 1, −3) on the lines L₁ and L₂ be Q and R respectively. If the area of the triangle PQR is A, then 4A² is equal to :
+(1) 139
+(2) 143
+(3) 147
+(4) 151
+= 3
+~ On L₁ take Q = (1 + t, 2 + t, t): (Q − P)·(1, 1, 1) = (t − 4) + (t + 1) + (t + 3) = 0 gives t = 0, Q = (1, 2, 0). On L₂ take R = (2 + s, s, 1 + s): (s − 3) + (s − 1) + (s + 4) = 0 gives s = 0, R = (2, 0, 1). PQ⃗ = (−4, 1, 3), PR⃗ = (−3, −1, 4), PQ⃗ × PR⃗ = (7, 7, 7). A = ½|PQ⃗ × PR⃗|, so 4A² = 49·3 = 147.
+
+Q 18 | mat | Calculus
+Let f : R → R be a polynomial function of degree four having extreme values at x = 4 and x = 5. If lim(x→0) f(x)/x² = 5, then f(2) is equal to :
+(1) 8
+(2) 10
+(3) 12
+(4) 14
+= 2
+~ The limit forces f(x) = x²(ax² + bx + 5). f′(x) = 4ax³ + 3bx² + 10x = x(4ax² + 3bx + 10), and 4ax² + 3bx + 10 must vanish at 4 and 5: it equals 4a(x − 4)(x − 5), so 80a = 10, a = 1/8, and 3b = −36a, b = −3/2. f(2) = 4(1/2 − 3 + 5) = 10.
+
+Q 19 | mat | Calculus
+Let y = y(x) be the solution of the differential equation (x² + 1)y′ − 2xy = (x⁴ + 2x² + 1)cos x, y(0) = 1. Then ∫ from −3 to 3 of y(x) dx is :
+(1) 18
+(2) 24
+(3) 30
+(4) 36
+= 2
+~ Divide by x² + 1: y′ − [2x/(x² + 1)]y = (x² + 1)cos x. Integrating factor 1/(x² + 1): d/dx[y/(x² + 1)] = cos x, so y/(x² + 1) = sin x + C, and y(0) = 1 gives C = 1. y = (x² + 1)sin x + (x² + 1). The first part is odd, so ∫₋₃³ y dx = ∫₋₃³ (x² + 1) dx = 2(9 + 3) = 24.
+
+Q 20 | mat | Calculus
+If the area of the region {(x, y) : 1 + x² ≤ y ≤ min{x + 7, 11 − 3x}} is A, then 3A is equal to
+(1) 50
+(2) 49
+(3) 47
+(4) 46
+= 1
+~ The lines meet at x = 1. y = 1 + x² meets y = x + 7 at x = −2 (and 3), and y = 11 − 3x at x = 2 (and −5). A = ∫₋₂¹ (x + 6 − x²) dx + ∫₁² (10 − 3x − x²) dx = 27/2 + 19/6 = 50/3. So 3A = 50.
+
+Q 21 | mat | Functions & Algebra
+(Numerical answer) The sum of the series 2 × 1 × ²⁰C₄ − 3 × 2 × ²⁰C₅ + 4 × 3 × ²⁰C₆ − 5 × 4 × ²⁰C₇ + … + 18 × 17 × ²⁰C₂₀, is equal to ______.
+= 34
+~ The general term is (−1)ʳ(r − 2)(r − 3)·²⁰Cᵣ for r = 4 to 20. Since (r − 2)(r − 3) is a polynomial of degree 2 < 20, the full sum Σ from r = 0 to 20 of (−1)ʳ(r − 2)(r − 3)·²⁰Cᵣ = 0. The r = 0 to 3 terms are 6, −2·20 = −40, 0, 0, totalling −34. So the required sum = 0 − (−34) = 34.
+
+Q 22 | mat | Coordinate Geometry
+(Numerical answer) Let the lengths of the transverse and conjugate axes of a hyperbola in standard form be 2a and 2b, respectively, and one focus and the corresponding directrix of this hyperbola be (−5, 0) and 5x + 9 = 0, respectively. If the product of the focal distances of a point (α, 2√5) on the hyperbola is p, then 4p is equal to ______.
+= 189
+~ ae = 5 and a/e = 9/5 give a² = 9, e = 5/3, b² = a²(e² − 1) = 16: x²/9 − y²/16 = 1. For y = 2√5: α²/9 = 1 + 20/16 = 9/4, α² = 81/4. Focal distances are |eα ± a|, so p = e²α² − a² = (25/9)(81/4) − 9 = 189/4. 4p = 189.
+
+Q 23 | mat | Calculus
+(Numerical answer) For t > −1, let αₜ and βₜ be the roots of the equation ((t + 2)^(1/7) − 1)x² + ((t + 2)^(1/6) − 1)x + ((t + 2)^(1/21) − 1) = 0. If lim(t→−1⁺) αₜ = a and lim(t→−1⁺) βₜ = b, then 72(a + b)² is equal to ______.
+= 98
+~ Put u = t + 2 → 1. Using (u^k − 1)/(u − 1) → k, divide the equation by (u − 1): in the limit x²/7 + x/6 + 1/21 = 0, i.e. 6x² + 7x + 2 = 0. So a + b = −7/6 and 72(a + b)² = 72·49/36 = 98.
+
+Q 24 | mat | Calculus
+(Numerical answer) If ∫ (1/x + 1/x³)(3x⁻²⁴ + x⁻²⁶)^(1/23) dx = −α/(3(α + 1)) · (3x^β + x^γ)^((α + 1)/α) + C, x > 0, (α, β, γ ∈ Z), where C is the constant of integration, then α + β + γ is equal to ______.
+= 19
+~ Write 3x⁻²⁴ + x⁻²⁶ = x⁻²³(3x⁻¹ + x⁻³), so the 23rd root is x⁻¹(3x⁻¹ + x⁻³)^(1/23), and the integrand is (x⁻² + x⁻⁴)(3x⁻¹ + x⁻³)^(1/23). With t = 3x⁻¹ + x⁻³, dt = −3(x⁻² + x⁻⁴)dx, so I = −(1/3)∫t^(1/23) dt = −(23/(3·24))(3x⁻¹ + x⁻³)^(24/23) + C. Thus α = 23, β = −1, γ = −3, and α + β + γ = 19.
+
+Q 25 | mat | Calculus
+(Numerical answer) If the function f(x) = (tan(tan x) − sin(sin x))/(tan x − sin x) is continuous at x = 0, then f(0) is equal to ______.
+= 2
+~ Expand: tan(tan x) = tan x + tan³x/3 + … and sin(sin x) = sin x − sin³x/6 + … Numerator = (tan x − sin x) + x³/3 + x³/6 + … = x³/2 + x³/2 + … = x³ + …, while tan x − sin x = x³/2 + … Hence f(0) = lim = 2.
+
+Q 26 | phy | Electricity & Magnetism
+The dimension of √(μ₀/ε₀) is equal to that of : (μ₀ = Vacuum permeability and ε₀ = Vacuum permittivity)
+(1) Voltage
+(2) Resistance
+(3) Capacitance
+(4) Inductance
+= 2
+~ √(μ₀/ε₀) = μ₀c, the impedance of free space (≈ 377 Ω). Check: μ₀ has units H/m = Ω·s/m and c is m/s, so μ₀c is in ohms. It has the dimension of resistance.
+
+Q 27 | phy | Mechanics
+Match List - I with List - II.
+List - I: (A) Mass density (B) Impulse (C) Power (D) Moment of inertia
+List - II: (I) [ML²T⁻³] (II) [MLT⁻¹] (III) [ML²T⁰] (IV) [ML⁻³T⁰]
+Choose the correct answer from the options given below :
+(1) (A)-(II), (B)-(III), (C)-(IV), (D)-(I)
+(2) (A)-(IV), (B)-(II), (C)-(III), (D)-(I)
+(3) (A)-(I), (B)-(III), (C)-(IV), (D)-(II)
+(4) (A)-(IV), (B)-(II), (C)-(I), (D)-(III)
+= 4
+~ Mass density = mass/volume = [ML⁻³] → (IV). Impulse = force × time = [MLT⁻²][T] = [MLT⁻¹] → (II). Power = work/time = [ML²T⁻²]/[T] = [ML²T⁻³] → (I). Moment of inertia = mr² = [ML²] → (III). So A-IV, B-II, C-I, D-III.
+
+Q 28 | phy | Mechanics
+An object with mass 500 g moves along x-axis with speed v = 4√x m/s. The force acting on the object is :
+(1) 5 N
+(2) 4 N
+(3) 8 N
+(4) 6 N
+= 2
+~ a = v dv/dx = 4√x · (2/√x) = 8 m/s², a constant (equivalently v² = 16x = 2ax). F = ma = 0.5 × 8 = 4 N.
+
+Q 29 | phy | Mechanics
+A helicopter flying horizontally with a speed of 360 km/h at an altitude of 2 km, drops an object at an instant. The object hits the ground at a point O, 20 s after it is dropped. Displacement of 'O' from the position of helicopter where the object was released is : (use acceleration due to gravity g = 10 m/s² and neglect air resistance)
+(1) 2√5 km
+(2) 2√2 km
+(3) 4 km
+(4) 7.2 km
+= 2
+~ The object keeps the helicopter's horizontal velocity 360 km/h = 100 m/s, so in 20 s it moves 2000 m horizontally; it falls ½ × 10 × 20² = 2000 m = 2 km vertically. Displacement = √(2² + 2²) km = 2√2 km.
+
+Q 30 | phy | Mechanics
+Which one of the following forces cannot be expressed in terms of potential energy ?
+(1) Coulomb's force
+(2) Gravitational force
+(3) Restoring force
+(4) Frictional force
+= 4
+~ A potential energy can be defined only for a conservative force, whose work is path-independent. Coulomb, gravitational and spring-type restoring forces are conservative. Friction is non-conservative (its work depends on the path and is dissipated as heat), so it cannot be expressed through a potential energy.
+
+Q 31 | phy | Mechanics
+Given below are two statements : one is labelled as Assertion (A) and the other is labelled as Reason (R).
+Assertion (A) : The radius vector from the Sun to a planet sweeps out equal areas in equal intervals of time and thus areal velocity of planet is constant.
+Reason (R) : For a central force field the angular momentum is a constant.
+In the light of the above statements, choose the most appropriate answer from the options given below :
+(1) Both (A) and (R) are correct and (R) is the correct explanation of (A)
+(2) Both (A) and (R) are correct but (R) is not the correct explanation of (A)
+(3) (A) is correct but (R) is not correct
+(4) (A) is not correct but (R) is correct
+= 1
+~ Gravity on a planet is a central force, so its torque about the Sun is zero and angular momentum L is conserved. Areal velocity dA/dt = L/(2m) is then constant, which is Kepler's second law. Both are true and (R) explains (A).
+
+Q 32 | phy | Properties of Matter & Thermodynamics
+A capillary tube of radius 0.1 mm is partly dipped in water (surface tension 70 dyn/cm and glass water contact angle ≈ 0°) with 30° inclined with the vertical. The length of water risen in the capillary is ______ cm. (Take g = 9.8 m/s²)
+(1) 71/5
+(2) 82/5
+(3) 57/2
+(4) 68/5
+= 2
+~ Vertical rise h = 2T cos θ/(rρg) = (2 × 70)/(0.01 × 1 × 980) cm ≈ 14.3 cm, independent of tilt. In a tube inclined at 30° to the vertical the water column length is l = h/cos 30° = 14.29/0.866 ≈ 16.5 cm, closest to 82/5 = 16.4 cm.
+
+Q 33 | phy | Properties of Matter & Thermodynamics
+The helium and argon are put in the flask at the same room temperature (300 K). The ratio of average kinetic energies (per molecule) of helium and argon is : (Give : Molar mass of helium = 4 g/mol, Molar mass of argon = 40 g/mol)
+(1) 1 : 1
+(2) 1 : 10
+(3) 10 : 1
+(4) 1 : √10
+= 1
+~ The average translational kinetic energy per molecule is (3/2)kT, which depends only on temperature and not on molar mass (both are monatomic anyway). At the same 300 K the ratio is 1 : 1.
+
+Q 34 | phy | Properties of Matter & Thermodynamics
+Match List - I with List - II.
+List - I: (A) Isothermal (B) Adiabatic (C) Isobaric (D) Isochoric
+List - II: (I) ΔW (work done) = 0 (II) ΔQ (supplied heat) = 0 (III) ΔU (change in internal energy) ≠ 0 (IV) ΔU = 0
+Choose the correct answer from the options given below :
+(1) (A)-(III), (B)-(II), (C)-(I), (D)-(IV)
+(2) (A)-(IV), (B)-(I), (C)-(III), (D)-(II)
+(3) (A)-(II), (B)-(IV), (C)-(I), (D)-(III)
+(4) (A)-(IV), (B)-(II), (C)-(III), (D)-(I)
+= 4
+~ Isothermal (ideal gas): T constant so ΔU = 0 → (IV). Adiabatic: no heat exchange, ΔQ = 0 → (II). Isobaric: V and T both change, so ΔU ≠ 0 → (III). Isochoric: no volume change so ΔW = 0 → (I).
+
+Q 35 | phy | Waves & Optics
+The equation of a wave travelling on a string is y = sin[20πx + 10πt], where x and t are distance and time in SI units. The minimum distance between two points having the same oscillating speed is :
+(1) 2.5 cm
+(2) 5.0 cm
+(3) 10 cm
+(4) 20 cm
+= 2
+~ k = 20π m⁻¹, so λ = 2π/k = 0.1 m = 10 cm. Particle speed |∂y/∂t| = 10π|cos(20πx + 10πt)|; |cos| repeats when the phase changes by π, i.e. for points λ/2 apart at all times. Minimum distance = λ/2 = 5.0 cm.
+
+Q 36 | phy | Electricity & Magnetism
+Given below are two statements : one is labelled as Assertion (A) and the other is labelled as Reason (R).
+Assertion (A) : Magnetic monopoles do not exist.
+Reason (R) : Magnetic field lines are continuous and form closed loops.
+In the light of the above statements, choose the most appropriate answer from the options given below :
+(1) Both (A) and (R) are correct and (R) is the correct explanation of (A)
+(2) Both (A) and (R) are correct but (R) is not the correct explanation of (A)
+(3) (A) is correct but (R) is not correct
+(4) (A) is not correct but (R) is correct
+= 1
+~ No isolated magnetic poles have been found (Gauss's law for magnetism: net flux through any closed surface is zero). Because there are no sources or sinks, field lines neither start nor end, so they form closed loops. Both are true and (R) is taken as the explanation of (A).
+
+Q 37 | phy | Electricity & Magnetism
+A dipole with two electric charges of 2 μC magnitude each, with separation distance 0.5 μm, is placed between the plates of a capacitor such that its axis is parallel to an electric field established between the plates when a potential difference of 5 V is applied. Separation between the plates is 0.5 mm. If the dipole is rotated by 30° from the axis, it tends to realign in the direction due to a torque. The value of torque is :
+(1) 5 × 10⁻³ Nm
+(2) 5 × 10⁻⁹ Nm
+(3) 2.5 × 10⁻⁹ Nm
+(4) 2.5 × 10⁻¹² Nm
+= 2
+~ Dipole moment p = qd = 2 × 10⁻⁶ × 0.5 × 10⁻⁶ = 10⁻¹² C m. Field E = V/d = 5/(0.5 × 10⁻³) = 10⁴ V/m. Torque τ = pE sin 30° = 10⁻¹² × 10⁴ × 0.5 = 5 × 10⁻⁹ N m.
+
+Q 38 | phy | Electricity & Magnetism
+Given below are two statements : one is labelled as Assertion (A) and the other is labelled as Reason (R).
+Assertion (A) : The outer body of an air craft is made of metal which protects persons sitting inside from lightning-strikes.
+Reason (R) : The electric field inside the cavity enclosed by a conductor is zero.
+In the light of the above statements, choose the most appropriate answer from the options given below :
+(1) Both (A) and (R) are correct and (R) is the correct explanation of (A)
+(2) Both (A) and (R) are correct but (R) is not the correct explanation of (A)
+(3) (A) is correct but (R) is not correct
+(4) (A) is not correct but (R) is correct
+= 1
+~ The metal body acts as a Faraday cage: charge from a strike stays on the outer surface and flows around it. The field inside a charge-free cavity enclosed by a conductor is zero (electrostatic shielding), so passengers are safe. Both are true and (R) explains (A).
+
+Q 39 | phy | Electricity & Magnetism
+The unit of √(2I/(ε₀c)) is : (I = intensity of an electromagnetic wave, c : speed of light)
+(1) Vm
+(2) NC⁻¹
+(3) NC
+(4) Nm
+= 2
+~ The intensity of an EM wave is I = ½ε₀cE₀², so √(2I/(ε₀c)) = E₀, the amplitude of the electric field. Its unit is N C⁻¹ (equivalently V/m).
+
+Q 40 | phy | Waves & Optics
+A mirror is used to produce an image with magnification of 1/4. If the distance between object and its image is 40 cm, then the focal length of the mirror is ______.
+(1) 10 cm
+(2) 10.7 cm
+(3) 15 cm
+(4) 12.7 cm
+= 2
+~ A positive magnification of 1/4 (erect, diminished) means a convex mirror with a virtual image behind it. m = −v/u = 1/4: with u = −x, v = +x/4. Object–image distance x + x/4 = 40 gives x = 32 cm, v = 8 cm. 1/f = 1/v + 1/u = 1/8 − 1/32 = 3/32, so f = 32/3 ≈ 10.7 cm.
+
+Q 41 | phy | Waves & Optics
+Given below are two statements : one is labelled as Assertion (A) and the other is labelled as Reason (R).
+Assertion (A) : Refractive index of glass is higher than that of air.
+Reason (R) : Optical density of a medium is directly proportionate to its mass density which results in a proportionate refractive index.
+In the light of the above statements, choose the most appropriate answer from the options given below :
+(1) Both (A) and (R) are correct and (R) is the correct explanation of (A)
+(2) Both (A) and (R) are correct but (R) is not the correct explanation of (A)
+(3) (A) is correct but (R) is not correct
+(4) (A) is not correct but (R) is correct
+= 3
+~ Glass (n ≈ 1.5) is optically denser than air (n ≈ 1), so (A) is true. Optical density is not the same as mass density and is not proportional to it; e.g. turpentine has a higher refractive index than water though it is less dense. So (R) is false.
+
+Q 42 | phy | Waves & Optics
+A transparent block A having refractive index μ = 1.25 is surrounded by another medium of refractive index μ = 1.0 as shown in figure. A light ray is incident on the flat face of the block with incident angle θ as shown in figure. What is the maximum value of θ for which light suffers total internal reflection at the top surface of the block ?
+! img/jm25-07apr-s2-q042.png
+(1) tan⁻¹(3/4)
+(2) cos⁻¹(3/4)
+(3) sin⁻¹(3/4)
+(4) tan⁻¹(4/3)
+= 3
+~ Critical angle: sin θc = 1/1.25 = 4/5. If r is the refraction angle at the side face, the angle of incidence at the top face is 90° − r, and TIR needs 90° − r ≥ θc, i.e. cos r ≥ 4/5, sin r ≤ 3/5. Snell: sin θ = 1.25 sin r ≤ 1.25 × 3/5 = 3/4. So θmax = sin⁻¹(3/4).
+
+Q 43 | phy | Modern Physics & Electronics
+A photoemissive substance is illuminated with a radiation of wavelength λᵢ so that it releases electrons with de-Broglie wavelength λₑ. The longest wavelength of radiation that can emit photoelectron is λₒ. Expression for de-Broglie wavelength is given by : (m : mass of the electron, h : Planck's constant and c : speed of light)
+(1) λₑ = √(hλᵢ/(2mc))
+(2) λₑ = √(hλₒ/(2mc))
+(3) λₑ = h/√(2mc(1/λᵢ − 1/λₒ))
+(4) λₑ = √(h/(2mc(1/λᵢ − 1/λₒ)))
+= 4
+~ Work function φ = hc/λₒ, so the maximum kinetic energy is K = hc(1/λᵢ − 1/λₒ). λₑ = h/√(2mK) = h/√(2mhc(1/λᵢ − 1/λₒ)) = √(h/(2mc(1/λᵢ − 1/λₒ))), which is option (4).
+
+Q 44 | phy | Modern Physics & Electronics
+Given below are two statements : one is labelled as Assertion (A) and the other is labelled as Reason (R).
+Assertion (A) : The density of the copper (⁶⁴₂₉Cu) nucleus is greater than that of the carbon (¹²₆C) nucleus.
+Reason (R) : The nucleus of mass number A has a radius proportional to A^(1/3).
+In the light of the above statements, choose the most appropriate answer from the options given below :
+(1) Both (A) and (R) are correct and (R) is the correct explanation of (A)
+(2) Both (A) and (R) are correct but (R) is not the correct explanation of (A)
+(3) (A) is correct but (R) is not correct
+(4) (A) is not correct but (R) is correct
+= 4
+~ R = R₀A^(1/3), so (R) is true. Then nuclear volume ∝ R³ ∝ A while mass ∝ A, so nuclear density is (nearly) the same for all nuclei. Cu and C nuclei have about equal densities, so (A) is false.
+
+Q 45 | phy | Modern Physics & Electronics
+Consider the following logic circuit.
+! img/jm25-07apr-s2-q045.png
+The output is Y = 0 when :
+(1) A = 0 and B = 0
+(2) A = 0 and B = 1
+(3) A = 1 and B = 0
+(4) A = 1 and B = 1
+= 4
+~ The AND gate gives AB; the OR gate gets B and Ā (A through the NOT gate), giving Ā + B. The final NAND gives Y = (AB·(Ā + B))′ = (AB + ABĀ)′ = (AB)′. Y = 0 only when AB = 1, i.e. A = 1 and B = 1.
+
+Q 46 | phy | Mechanics
+(Numerical answer) M and R be the mass and radius of a disc. A small disc of radius R/3 is removed from the bigger disc as shown in figure. The moment of inertia of remaining part of bigger disc about an axis AB passing through the centre O and perpendicular to the plane of disc is (4/x)MR². The value of x is ______.
+! img/jm25-07apr-s2-q046.png
+= 9
+~ The removed disc has mass M/9 (area ratio 1/9) and, touching the rim, its centre O′ is 2R/3 from O. Its moment of inertia about the perpendicular axis through O: (M/9)(R/3)²/2 + (M/9)(2R/3)² = MR²/162 + 4MR²/81 = MR²/18. Remaining: MR²/2 − MR²/18 = 4MR²/9, so x = 9.
+
+Q 47 | phy | Properties of Matter & Thermodynamics
+(Numerical answer) Two cylindrical rods A and B made of different materials, are joined in a straight line. The ratios of lengths, radii and thermal conductivites of these rods are: L_A/L_B = 1/2, r_A/r_B = 2 and K_A/K_B = 1/2. The free ends of rods A and B are maintained at 400 K, 200 K, respectively. The temperature of rods interface is ______ K, when equilibrium is established.
+= 360
+~ Thermal resistance R = L/(KπR²): R_A/R_B = (1/2)/((1/2)(2²)) = 1/4. In series the same heat current flows, so the temperature drop divides as the resistances: drop across A = 200 × 1/(1 + 4) = 40 K. Interface temperature = 400 − 40 = 360 K.
+
+Q 48 | phy | Electricity & Magnetism
+(Numerical answer) An inductor of reactance 100 Ω, a capacitor of reactance 50 Ω, and a resistor of resistance 50 Ω are connected in series with an AC source of 10 V, 50 Hz. Average power dissipated by the circuit is ______ W.
+= 1
+~ Impedance Z = √(50² + (100 − 50)²) = 50√2 Ω. Irms = 10/(50√2) = 1/(5√2) A. Average power P = Irms²R = (1/50) × 50 = 1 W.
+
+Q 49 | phy | Electricity & Magnetism
+(Numerical answer) A parallel plate capacitor has charge 5 × 10⁻⁶ C. A dielectric slab is inserted between the plates and almost fills the space between the plates. If the induced charge on one face of the slab is 4 × 10⁻⁶ C then the dielectric constant of the slab is ______.
+= 5
+~ For a slab filling the gap, induced charge Q′ = Q(1 − 1/K). 4 × 10⁻⁶ = 5 × 10⁻⁶(1 − 1/K) gives 1/K = 1/5, so K = 5.
+
+Q 50 | phy | Electricity & Magnetism
+(Numerical answer) The electric field in a region is given by E⃗ = (2î + 4ĵ + 6k̂) × 10³ N/C. The flux of the field through a rectangular surface parallel to x-z plane is 6.0 Nm²C⁻¹. The area of the surface is ______ cm².
+= 15
+~ A surface parallel to the x-z plane has area vector along ĵ, so only E_y = 4 × 10³ N/C contributes: φ = E_y A. A = 6.0/(4 × 10³) = 1.5 × 10⁻³ m² = 15 cm².
+
+Q 51 | che | Inorganic Chemistry
+The extra stability of half-filled subshell is due to :
+(A) Symmetrical distribution of electrons
+(B) Smaller coulombic repulsion energy
+(C) The presence of electrons with the same spin in non-degenerate orbitals
+(D) Larger exchange energy
+(E) Relatively smaller shielding of electrons by one another
+Indentify the correct statements :
+(1) (A), (B) and (D) only
+(2) (B), (C) and (D) only
+(3) (A), (B), (D) and (E) only
+(4) (B), (D) and (E) only
+= 3
+~ Half-filled (and fully filled) subshells are extra stable because of the symmetrical distribution of electrons, relatively smaller shielding of electrons by one another, smaller coulombic repulsion and larger exchange energy (more pairs of parallel-spin electrons exchanging among degenerate orbitals). (C) is wrong: the parallel-spin electrons are in degenerate orbitals. So (A), (B), (D), (E).
+
+Q 52 | che | Physical Chemistry
+The correct statement amongst the following is :
+(1) The term 'standard state' implies that the temperature is 0°C.
+(2) The standard state of a pure gas is the pure gas at a pressure of 1 bar and temperature 273 K.
+(3) Δ_fH°₂₉₈ is zero for O(g)
+(4) Δ_fH°₅₀₀ is zero for O₂(g)
+= 4
+~ The standard state means pure substance at 1 bar at the specified temperature; no temperature is fixed, so (1) and (2) are wrong. The standard enthalpy of formation of an element in its reference state is zero at every temperature; O₂(g) is the reference state of oxygen, so Δ_fH°₅₀₀(O₂, g) = 0. Atomic O(g) is not the reference form, so its Δ_fH° ≠ 0.
+
+Q 53 | che | Physical Chemistry
+The hydration energies of K⁺ and Cl⁻ are −x and −y kJ/mol respectively. If lattice energy of KCl is −z kJ/mol, then the heat of solution of KCl is :
+(1) x + y + z
+(2) +x − y − z
+(3) −z − (x + y)
+(4) z − (x + y)
+= 4
+~ Dissolution = break the lattice + hydrate the ions. The lattice energy −z refers to forming the lattice from gaseous ions, so breaking it needs +z. ΔH_sol = +z + (−x) + (−y) = z − (x + y).
+
+Q 54 | che | Physical Chemistry
+Match List - I with List - II.
+List - I: (A) Solution of chloroform and acetone (B) Solution of ethanol and water (C) Solution of benzene and toluene (D) Solution of acetic acid in benzene
+List - II: (I) Minimum boiling azeotrope (II) Dimerizes (III) Maximum boiling azeotrope (IV) ΔV_mix = 0
+Choose the correct answer from the options given below :
+(1) (A)-(III), (B)-(IV), (C)-(I), (D)-(II)
+(2) (A)-(II), (B)-(I), (C)-(IV), (D)-(III)
+(3) (A)-(III), (B)-(I), (C)-(IV), (D)-(II)
+(4) (A)-(II), (B)-(IV), (C)-(I), (D)-(III)
+= 3
+~ Chloroform–acetone H-bond with each other (negative deviation) → maximum boiling azeotrope (III). Ethanol–water shows positive deviation → minimum boiling azeotrope (I). Benzene–toluene is nearly ideal → ΔV_mix = 0 (IV). Acetic acid in benzene forms H-bonded dimers (II).
+
+Q 55 | che | Physical Chemistry
+Liquid A and B form an ideal solution. The vapour pressures of pure liquids A and B are 350 and 750 mm Hg respectively at the same temperature. If x_A and x_B are the mole fraction of A and B in solution while y_A and y_B are the mole fraction of A and B in vapour phase then,
+(1) x_A/x_B > y_A/y_B
+(2) x_A/x_B = y_A/y_B
+(3) (x_A − y_A) < (x_B − y_B)
+(4) x_A/x_B < y_A/y_B
+= 1
+~ By Raoult's and Dalton's laws, y_A/y_B = p_A/p_B = (350 x_A)/(750 x_B) = (7/15)(x_A/x_B). Since 7/15 < 1, y_A/y_B < x_A/x_B: the vapour is richer in the more volatile B. So x_A/x_B > y_A/y_B.
+
+Q 56 | che | Physical Chemistry
+Given below are two statements : 1 M aqueous solutions of each of Cu(NO₃)₂, AgNO₃, Hg₂(NO₃)₂; Mg(NO₃)₂ are electrolysed using inert electrodes. Given : E°(Ag⁺/Ag) = 0.80 V, E°(Hg₂²⁺/Hg) = 0.79 V, E°(Cu²⁺/Cu) = 0.24 V and E°(Mg²⁺/Mg) = −2.37 V.
+Statement (I) : With increasing voltage, the sequence of deposition of metals on the cathode will be Ag, Hg and Cu.
+Statement (II) : Magnesium will not be deposited at cathode instead oxygen gas will be evolved at the cathode.
+In the light of the above statements, choose the most appropriate answer from the options given below :
+(1) Both Statement I and Statement II are correct
+(2) Both Statement I and Statement II are incorrect
+(3) Statement I is correct but Statement II is incorrect
+(4) Statement I is incorrect but Statement II is correct
+= 3
+~ At the cathode the ion with the highest reduction potential is reduced first: Ag⁺ (0.80 V), then Hg₂²⁺ (0.79 V), then Cu²⁺ (0.24 V), so (I) is correct. Mg²⁺ (−2.37 V) is not reduced; water is reduced instead, giving H₂ at the cathode. Oxygen is evolved at the anode, so (II) is incorrect.
+
+Q 57 | che | Physical Chemistry
+A(g) → B(g) + C(g) is a first order reaction. [Table: Time: t, ∞; p_system: p_t, p_∞] The reaction was started with reactant A only. Which of the following expression is correct for rate constant k ?
+(1) k = (1/t) ln(p_∞/p_t)
+(2) k = (1/t) ln[p_∞/(2(p_∞ − p_t))]
+(3) k = (1/t) ln[p_∞/(p_∞ − p_t)]
+(4) k = (1/t) ln[2(p_∞ − p_t)/p_t]
+= 2
+~ Let initial pressure be p₀. At time t: p_A = p₀ − x and p_t = p₀ + x; at completion p_∞ = 2p₀, so p₀ = p_∞/2. Then p_A = 2p₀ − p_t = p_∞ − p_t. k = (1/t) ln(p₀/p_A) = (1/t) ln[p_∞/(2(p_∞ − p_t))].
+
+Q 58 | che | Inorganic Chemistry
+In SO₂, NO₂⁻ and N₃⁻ the hybridizations at the central atom are respectively :
+(1) sp², sp and sp
+(2) sp, sp² and sp
+(3) sp², sp² and sp
+(4) sp², sp² and sp²
+= 3
+~ SO₂: S has 2 σ bonds + 1 lone pair → sp². NO₂⁻: N has 2 σ bonds + 1 lone pair → sp². N₃⁻ ([N=N=N]⁻) is linear; the central N has 2 σ bonds and no lone pair → sp. Answer sp², sp², sp.
+
+Q 59 | che | Inorganic Chemistry
+Choose the incorrect trend in the atomic radii (r) of the elements.
+(1) r_At < r_Cs
+(2) r_Mg < r_Al
+(3) r_Rb < r_Cs
+(4) r_Br < r_K
+= 2
+~ Across a period atomic radius decreases as nuclear charge rises, so Mg (≈160 pm) is larger than Al (≈143 pm); r_Mg < r_Al is the incorrect trend. The others are correct: At is to the right of Cs in period 6, Cs is below Rb, and Br is far to the right of K in period 4.
+
+Q 60 | che | Inorganic Chemistry
+The correct statements from the following are :
+(A) Tl³⁺ is a powerful oxidising agent
+(B) Al³⁺ does not get reduced easily
+(C) Both Al³⁺ and Tl³⁺ are very stable in solution
+(D) Tl⁺ is more stable than Tl³⁺
+(E) Al³⁺ and Tl⁺ are highly stable
+Choose the correct answer from the options given below :
+(1) (A), (C) and (D) only
+(2) (B), (D) and (E) only
+(3) (A), (B), (D) and (E) only
+(4) (A), (B), (C), (D) and (E)
+= 3
+~ Down group 13 the inert pair effect makes the +1 state more stable for Tl, so Tl⁺ is more stable than Tl³⁺ (D) and Tl³⁺ readily gains electrons, acting as a strong oxidising agent (A). Al³⁺ is very stable and hard to reduce (B), and Al³⁺ and Tl⁺ are the stable states (E). (C) is wrong because Tl³⁺ is not stable. So (A), (B), (D), (E).
+
+Q 61 | che | Inorganic Chemistry
+'X' is the number of acidic oxides among VO₂, V₂O₃, CrO₃, V₂O₅ and Mn₂O₇. The primary valency of cobalt in [Co(H₂NCH₂CH₂NH₂)₃]₂(SO₄)₃ is Y. The value of X + Y is ______.
+(1) 3
+(2) 2
+(3) 5
+(4) 4
+= 3
+~ Acidity of oxides rises with oxidation state: V₂O₃ is basic, VO₂ and V₂O₅ are amphoteric, while CrO₃ (+6) and Mn₂O₇ (+7) are acidic, so X = 2. In [Co(en)₃]₂(SO₄)₃ each complex ion is [Co(en)₃]³⁺ (en is neutral), so Co is +3 and its primary valency Y = 3. X + Y = 5.
+
+Q 62 | che | Inorganic Chemistry
+The number of unpaired electrons responsible for the paramagnetic nature of the following complex species are respectively : [Fe(CN)₆]³⁻, [FeF₆]³⁻, [CoF₆]³⁻, [Mn(CN)₆]³⁻
+(1) 1, 5, 5, 2
+(2) 1, 1, 4, 2
+(3) 1, 4, 4, 2
+(4) 1, 5, 4, 2
+= 4
+~ [Fe(CN)₆]³⁻: Fe³⁺ d⁵ with strong-field CN⁻, low spin t₂g⁵ → 1. [FeF₆]³⁻: Fe³⁺ d⁵, weak-field F⁻, high spin → 5. [CoF₆]³⁻: Co³⁺ d⁶ high spin t₂g⁴e_g² → 4. [Mn(CN)₆]³⁻: Mn³⁺ d⁴ low spin t₂g⁴ → 2. So 1, 5, 4, 2.
+
+Q 63 | che | Inorganic Chemistry
+Match List - I with List - II.
+List - I (Complex): (A) [Co(en)₂Cl₂]Cl (B) [Pt(NH₃)₂Cl(NO₂)] (C) Hg[Co(SCN)₄] (D) [Mg(EDTA)]²⁻
+List - II (Primary valency and Secondary valency): (I) 3, 6 (II) 3, 4 (III) 2, 6 (IV) 2, 4
+Choose the correct answer from the options given below :
+(1) (A)-(I), (B)-(III), (C)-(II), (D)-(IV)
+(2) (A)-(II), (B)-(III), (C)-(IV), (D)-(I)
+(3) (A)-(I), (B)-(IV), (C)-(II), (D)-(III)
+(4) (A)-(III), (B)-(I), (C)-(II), (D)-(IV)
+= 3
+~ Primary valency = oxidation state, secondary valency = coordination number. (A) Co³⁺ with two bidentate en and two Cl⁻ → 3, 6 (I). (B) Pt²⁺ with four monodentate ligands → 2, 4 (IV). (D) Mg²⁺ with hexadentate EDTA⁴⁻ → 2, 6 (III). With A-I, B-IV and D-III fixed, the only matching option is (3), which pairs (C) with (II) (coordination number 4 from four SCN⁻).
+
+Q 64 | che | Organic Chemistry
+Mixture of 1 g each of chlorobenzene, aniline and benzoic acid is dissolved in 50 mL ethyl acetate and placed in a separating funnel. 5 M NaOH (30 mL) was added in the same funnel. The funnel was shaken vigorously and then kept aside. The ethyl acetate layer in the funnel contains :
+(1) benzoic acid
+(2) benzoic acid and chlorobenzene
+(3) chlorobenzene and aniline
+(4) benzoic acid and aniline
+= 3
+~ NaOH converts benzoic acid into sodium benzoate, an ionic salt that moves into the aqueous layer. Chlorobenzene (neutral) and aniline (a base, not affected by NaOH) stay un-ionised and remain in the organic ethyl acetate layer.
+
+Q 65 | che | Organic Chemistry
+Given below are two statements :
+Statement (I) : cis-ClCH=CHCl is more polar than cis-BrCH=CHBr.
+Statement (II) : Boiling point of trans-BrCH=CHBr is lower than cis-BrCH=CHBr but it is more polar than cis-BrCH=CHBr.
+! img/jm25-07apr-s2-q065.png
+In the light of the above statements, choose the most appropriate answer from the options given below :
+(1) Both Statement I and Statement II are correct
+(2) Both Statement I and Statement II are incorrect
+(3) Statement I is correct but Statement II is incorrect
+(4) Statement I is incorrect but Statement II is correct
+= 3
+~ In the cis isomers the two C–X bond dipoles add; C–Cl is more polar than C–Br (Cl more electronegative), so cis-1,2-dichloroethene has the larger dipole moment: (I) is correct. trans-1,2-Dibromoethene has its bond dipoles cancelling (μ ≈ 0), so it has the lower boiling point but is LESS polar than the cis isomer: (II) is incorrect.
+
+Q 66 | che | Organic Chemistry
+The number of optically active products obtained from the complete ozonolysis of the given compound is :
+! img/jm25-07apr-s2-q066.png
+(1) 0
+(2) 1
+(3) 2
+(4) 4
+= 1
+~ The chain is CH₃–CH=CH–CH(CH₃)–CH=CH–CH(CH₃)–CH=CH–CH₃. Cleaving all three C=C bonds gives 2 CH₃CHO and 2 OHC–CH(CH₃)–CHO. In 2-methylpropanedial the former stereocentre now carries two identical CHO groups, so it is not chiral; acetaldehyde is achiral too. Number of optically active products = 0.
+
+Q 67 | che | Organic Chemistry
+Match List - I with List - II.
+List - I (Conversion): (A) chlorobenzene → phenol (B) 1-chloro-4-nitrobenzene → 4-nitrophenol (C) 1-chloro-2,4-dinitrobenzene → 2,4-dinitrophenol (D) 2-chloro-1,3,5-trinitrobenzene → 2,4,6-trinitrophenol
+List - II (Reagents, Conditions used): (I) Warm, H₂O (II) (a) NaOH, 368K; (b) H₃O⁺ (III) (a) NaOH, 443K; (b) H₃O⁺ (IV) (a) NaOH, 623K, 300 atm; (b) H₃O⁺
+Choose the correct answer from the options given below :
+(1) (A)-(III), (B)-(IV), (C)-(II), (D)-(I)
+(2) (A)-(IV), (B)-(III), (C)-(I), (D)-(II)
+(3) (A)-(II), (B)-(III), (C)-(I), (D)-(IV)
+(4) (A)-(IV), (B)-(III), (C)-(II), (D)-(I)
+= 4
+~ Aryl halides resist nucleophilic substitution, but each o/p-NO₂ group stabilises the Meisenheimer intermediate and makes it easier. Plain chlorobenzene needs NaOH at 623 K and 300 atm (IV); one p-NO₂ needs 443 K (III); two NO₂ groups need only 368 K (II); with three NO₂ groups warm water suffices (I). A-IV, B-III, C-II, D-I.
+
+Q 68 | che | Organic Chemistry
+"P" is an optically active compound with molecular formula C₆H₁₂O. When 'P' is treated with 2, 4-dinitrophenylhydrazine, it gives a positive test. However, in presence of Tollens reagent, "P" gives a negative test. Predict the structure of "P".
+(1) CH₃–CO–CH₂–CH(CH₃)–CH₃
+(2) CH₃–CO–CH(CH₃)–CH₂–CH₃
+(3) H–CO–CH₂–CH(CH₃)–CH₂–CH₃
+(4) CH₃–CO–CH₂–CH₂–CH₂–CH₃
+= 2
+~ A positive 2,4-DNP test shows a C=O group; a negative Tollens test rules out an aldehyde, so P is a ketone (excludes (3)). Of the ketones only 3-methylpentan-2-one, CH₃CO–CH(CH₃)–CH₂CH₃, has a chiral carbon (bearing H, CH₃, C₂H₅ and COCH₃), so it is optically active. (1) and (4) have no stereocentre.
+
+Q 69 | che | Organic Chemistry
+The descending order of basicity of following amines is :
+(A) aniline, C₆H₅NH₂
+(B) 4-methoxyaniline, MeO–C₆H₄–NH₂ (para)
+(C) 4-nitroaniline, O₂N–C₆H₄–NH₂ (para)
+(D) CH₃NH₂
+(E) (CH₃)₂NH
+Choose the correct answer from the options given below :
+(1) E > D > B > A > C
+(2) E > D > A > B > C
+(3) E > A > D > C > B
+(4) B > E > D > A > C
+= 1
+~ Aliphatic amines are stronger bases than aryl amines (no delocalisation of the N lone pair into a ring); in water (CH₃)₂NH > CH₃NH₂, so E > D. Among anilines, p-OMe donates electrons (+R) and raises basicity, while p-NO₂ withdraws (−R, −I) and lowers it: B > A > C. Overall E > D > B > A > C.
+
+Q 70 | che | Organic Chemistry
+Given below are two statements :
+Statement (I) : On hydrolysis, oligo peptides give rise to fewer number of α-amino acids while proteins give rise to a large number of β-amino acids.
+Statement (II) : Natural proteins are denatured by acids which convert the water soluble form of fibrous proteins to their water insoluble form.
+In the light of the above statements, choose the most appropriate answer from the options given below :
+(1) Both Statement I and Statement II are correct
+(2) Both Statement I and Statement II are incorrect
+(3) Statement I is correct but Statement II is incorrect
+(4) Statement I is incorrect but Statement II is correct
+= 2
+~ Proteins, like oligopeptides, are made of α-amino acids and give α-amino acids (not β) on hydrolysis, so (I) is incorrect. Denaturation (e.g. by acid or heat) turns water-soluble globular proteins into insoluble fibrous ones, as in curdling of milk or coagulation of egg albumin; fibrous proteins are already insoluble, so (II) as worded is incorrect.
+
+Q 71 | che | Physical Chemistry
+(Numerical answer) Butane reacts with oxygen to produce carbon dioxide and water following the equation given below. C₄H₁₀(g) + (13/2)O₂(g) → 4CO₂(g) + 5H₂O(l). If 174.0 kg of butane is mixed with 320.0 kg of O₂, the volume of water formed in liters is ______. (Nearest integer) [Given : (a) Molar mass of C, H, O are 12, 1, 16 g mol⁻¹ respectively, (b) Density of water = 1 g mL⁻¹]
+= 138
+~ Butane: 174000/58 = 3000 mol, which would need 3000 × 6.5 = 19500 mol O₂. Only 320000/32 = 10000 mol O₂ is present, so O₂ is limiting. Water formed = 10000 × 5/6.5 = 7692.3 mol = 7692.3 × 18 g ≈ 138461 g ≈ 138.5 kg, i.e. about 138 L.
+
+Q 72 | che | Physical Chemistry
+(Numerical answer) One litre buffer solution was prepared by adding 0.10 mol each of NH₃ and NH₄Cl in deionised water. The change in pH on addition of 0.05 mol of HCl to the above solution is ______ × 10⁻². (Nearest integer) Given : pK_b of NH₃ = 4.745 and log₁₀ 3 = 0.477
+= 48
+~ Initially pOH = pK_b + log([NH₄⁺]/[NH₃]) = 4.745 + log 1 = 4.745. HCl converts 0.05 mol NH₃ to NH₄⁺: NH₃ = 0.05, NH₄⁺ = 0.15, so pOH = 4.745 + log 3 = 5.222. pOH rises (pH falls) by 0.477 = 47.7 × 10⁻² ≈ 48 × 10⁻².
+
+Q 73 | che | Inorganic Chemistry
+(Numerical answer) The number of paramagnetic metal complex species among [Co(NH₃)₆]³⁺, [Co(C₂O₄)₃]³⁻, [MnCl₆]³⁻, [Mn(CN)₆]³⁻, [CoF₆]³⁻, [Fe(CN)₆]³⁻ and [FeF₆]³⁻ with same number of unpaired electrons is ______.
+= 2
+~ Unpaired electrons: [Co(NH₃)₆]³⁺ and [Co(C₂O₄)₃]³⁻ are low-spin d⁶ → 0 (diamagnetic); [MnCl₆]³⁻ high-spin d⁴ → 4; [Mn(CN)₆]³⁻ low-spin d⁴ → 2; [CoF₆]³⁻ high-spin d⁶ → 4; [Fe(CN)₆]³⁻ low-spin d⁵ → 1; [FeF₆]³⁻ high-spin d⁵ → 5. Only [MnCl₆]³⁻ and [CoF₆]³⁻ share the same count (4), so the answer is 2.
+
+Q 74 | che | Organic Chemistry
+(Numerical answer) In Dumas' method 292 mg of an organic compound released 50 mL of nitrogen gas (N₂) at 300 K temperature and 715 mm Hg pressure. The percentage composition of 'N' in the organic compound is ______% (Nearest integer) (Aqueous tension at 300 K = 15 mm Hg)
+= 18
+~ Pressure of dry N₂ = 715 − 15 = 700 mm Hg. n = PV/RT = (700/760 atm × 0.050 L)/(0.0821 × 300) ≈ 1.87 × 10⁻³ mol, mass = 1.87 × 10⁻³ × 28 ≈ 0.0524 g = 52.4 mg. %N = 52.4/292 × 100 ≈ 17.9 ≈ 18.
+
+Q 75 | che | Organic Chemistry
+(Numerical answer) Identify the structure of the final product (D) in the following sequence of the reactions : Ph–CO–CH₃ —(PCl₅, Δ)→ A —(3 eq. NaNH₂/NH₃)→ B —(Acidify)→ C —(1. B₂H₆; 2. H₂O₂/OH⁻)→ D. Total number of sp² hybridised carbon atoms in product D is ______.
+= 7
+~ PCl₅ converts the ketone to the gem-dichloride PhCCl₂CH₃ (A). Excess NaNH₂ eliminates 2 HCl and deprotonates the terminal alkyne: PhC≡C⁻Na⁺ (B); acidifying gives PhC≡CH (C). Hydroboration–oxidation of a terminal alkyne gives the aldehyde (anti-Markovnikov enol → tautomer): PhCH₂CHO (D). sp² carbons: 6 ring carbons + 1 CHO carbon = 7.

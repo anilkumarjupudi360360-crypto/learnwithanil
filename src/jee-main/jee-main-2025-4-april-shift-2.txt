@@ -1,0 +1,678 @@
+# JEE (Main) 2025 Session 2, B.E./B.Tech (Paper 1), 4 April 2025, Shift 2: NTA's official question paper (English version) from jeemain.nta.nic.in, with answers from NTA's final answer key of 18 April 2025. Mathematics 1–25, Physics 26–50, Chemistry 51–75 (questions 21–25, 46–50 and 71–75 of each subject are numerical-value).
+
+Q 1 | mat | Functions & Algebra
+Let the domains of the functions f(x) = log₄ log₃ log₇(8 − log₂(x² + 4x + 5)) and g(x) = sin⁻¹((7x + 10)/(x − 2)) be (α, β) and [γ, δ], respectively. Then α² + β² + γ² + δ² is equal to :
+(1) 13
+(2) 14
+(3) 15
+(4) 16
+= 3
+~ For f we need log₃ log₇(…) > 0, i.e. log₇(8 − log₂(x² + 4x + 5)) > 1, i.e. log₂(x² + 4x + 5) < 1, so x² + 4x + 5 < 2, i.e. (x + 1)(x + 3) < 0: domain (−3, −1). For g we need −1 ≤ (7x + 10)/(x − 2) ≤ 1: the right inequality gives (6x + 12)/(x − 2) ≤ 0 ⇒ −2 ≤ x < 2, the left gives (8x + 8)/(x − 2) ≥ 0 ⇒ x ≤ −1 or x > 2; together [−2, −1]. Sum = 9 + 1 + 4 + 1 = 15.
+
+Q 2 | mat | Functions & Algebra
+Let A = {−3, −2, −1, 0, 1, 2, 3} and R be a relation on A defined by xRy if and only if 2x − y ∈ {0, 1}. Let l be the number of elements in R. Let m and n be the minimum number of elements required to be added in R to make it reflexive and symmetric relations, respectively. Then l + m + n is equal to :
+(1) 15
+(2) 16
+(3) 17
+(4) 18
+= 3
+~ y = 2x or y = 2x − 1 with both in A: R = {(−1, −2), (−1, −3), (0, 0), (0, −1), (1, 2), (1, 1), (2, 3)}, so l = 7. Only (0, 0) and (1, 1) of the 7 diagonal pairs are present, so m = 5. Each of the 5 non-diagonal pairs needs its reverse, so n = 5. l + m + n = 17.
+
+Q 3 | mat | Complex Numbers
+Let the product of ω₁ = (8 + i)sinθ + (7 + 4i)cosθ and ω₂ = (1 + 8i)sinθ + (4 + 7i)cosθ be α + iβ, i = √−1. Let p and q be the maximum and the minimum values of α + β respectively. Then p + q is equal to :
+(1) 130
+(2) 140
+(3) 150
+(4) 160
+= 1
+~ (8 + i)(1 + 8i) = 65i, (8 + i)(4 + 7i) + (7 + 4i)(1 + 8i) = (25 + 60i) + (−25 + 60i) = 120i, (7 + 4i)(4 + 7i) = 65i. So ω₁ω₂ = i(65sin²θ + 120 sinθ cosθ + 65cos²θ) = i(65 + 60 sin2θ): α = 0, β = 65 + 60 sin2θ. α + β ranges over [5, 125], so p + q = 125 + 5 = 130.
+
+Q 4 | mat | Matrices & Determinants
+Let the matrix A = [[1, 0, 0], [1, 0, 1], [0, 1, 0]] satisfy Aⁿ = Aⁿ⁻² + A² − I for n ≥ 3. Then the sum of all the elements of A⁵⁰ is :
+(1) 52
+(2) 53
+(3) 44
+(4) 39
+= 2
+~ The relation gives A²ᵏ = A²ᵏ⁻² + (A² − I), so A⁵⁰ = A² + 24(A² − I) = 25A² − 24I. A² = [[1, 0, 0], [1, 1, 0], [1, 0, 1]], whose elements sum to 5. Sum for A⁵⁰ = 25 × 5 − 24 × 3 = 125 − 72 = 53.
+
+Q 5 | mat | Functions & Algebra
+If the sum of the first 20 terms of the series (4·1)/(4 + 3·1² + 1⁴) + (4·2)/(4 + 3·2² + 2⁴) + (4·3)/(4 + 3·3² + 3⁴) + (4·4)/(4 + 3·4² + 4⁴) + …. is m/n, where m and n are coprime, then m + n is equal to :
+(1) 420
+(2) 421
+(3) 422
+(4) 423
+= 2
+~ k⁴ + 3k² + 4 = (k² + 2)² − k² = (k² − k + 2)(k² + k + 2), so 4k/(k⁴ + 3k² + 4) = 2[1/(k² − k + 2) − 1/(k² + k + 2)]. Since (k + 1)² − (k + 1) + 2 = k² + k + 2, the sum telescopes: S₂₀ = 2[1/2 − 1/(400 + 20 + 2)] = 1 − 1/211 = 210/211. m + n = 421.
+
+Q 6 | mat | Functions & Algebra
+Consider two sets A and B, each containing three numbers in A.P. Let the sum and the product of the elements of A be 36 and p respectively and the sum and the product of the elements of B be 36 and q respectively. Let d and D be the common differences of AP's in A and B respectively such that D = d + 3, d > 0. If (p + q)/(p − q) = 19/5, then p − q is equal to
+(1) 540
+(2) 600
+(3) 630
+(4) 450
+= 1
+~ A = {12 − d, 12, 12 + d}, so p = 12(144 − d²); similarly q = 12(144 − D²). (p + q)/(p − q) = (288 − d² − D²)/(D² − d²) = 19/5 gives 24D² = 1440 + 14d². With D = d + 3: 5d² + 72d − 612 = 0, so d = 6 (d > 0), D = 9. p − q = 12(D² − d²) = 12(81 − 36) = 540.
+
+Q 7 | mat | Functions & Algebra
+If 1²·(¹⁵C₁) + 2²·(¹⁵C₂) + 3²·(¹⁵C₃) + … + 15²·(¹⁵C₁₅) = 2ᵐ·3ⁿ·5ᵏ, where m, n, k ∈ N, then m + n + k is equal to :
+(1) 18
+(2) 19
+(3) 20
+(4) 21
+= 2
+~ Standard result: ∑ k²·ⁿCₖ = n(n + 1)2ⁿ⁻² (differentiate x(1 + x)ⁿ twice-style, or use k² = k(k − 1) + k). For n = 15: 15 × 16 × 2¹³ = 2¹⁷·3·5. So m = 17, n = 1, k = 1 and m + n + k = 19.
+
+Q 8 | mat | Probability & Statistics
+Let the mean and the standard deviation of the observation 2, 3, 3, 4, 5, 7, a, b be 4 and √2 respectively. Then the mean deviation about the mode of these observations is :
+(1) 2
+(2) 1/2
+(3) 3/4
+(4) 1
+= 4
+~ Mean 4: 24 + a + b = 32, so a + b = 8. Variance 2: ∑x²/8 − 16 = 2, so ∑x² = 144; 112 + a² + b² = 144 gives a² + b² = 32, hence a = b = 4. Data 2, 3, 3, 4, 4, 4, 5, 7 has mode 4. Mean deviation about 4 = (2 + 1 + 1 + 0 + 0 + 0 + 1 + 3)/8 = 1.
+
+Q 9 | mat | Coordinate Geometry
+The axis of a parabola is the line y = x and its vertex and focus are in the first quadrant at distances √2 and 2√2 units from the origin, respectively. If the point (1, k) lies on the parabola, then a possible value of k is :
+(1) 3
+(2) 4
+(3) 8
+(4) 9
+= 4
+~ Vertex V(1, 1) and focus S(2, 2); the directrix is the line perpendicular to y = x at the reflection of S in V, i.e. through (0, 0): x + y = 0. Parabola: (x − 2)² + (y − 2)² = (x + y)²/2. Put (1, k): 2 + 2(k − 2)² = (1 + k)², i.e. k² − 10k + 9 = 0, so k = 1 or 9. Answer 9.
+
+Q 10 | mat | Coordinate Geometry
+Let for two distinct values of p the lines y = x + p touch the ellipse E : x²/4² + y²/3² = 1 at the points A and B. Let the line y = x intersect E at the points C and D. Then the area of the quadrilateral ABCD is equal to :
+(1) 20
+(2) 24
+(3) 36
+(4) 48
+= 2
+~ Tangency: p² = a²m² + b² = 16 + 9 = 25, p = ±5; contact point (−a²m/p, b²/p) = (−16/p, 9/p): A(−16/5, 9/5), B(16/5, −9/5). y = x meets E where x²(1/16 + 1/9) = 1, x = ±12/5: C(12/5, 12/5), D(−12/5, −12/5). Both diagonals bisect at O, so it is a parallelogram of area 2|OA × OC| = 2|(−16/5)(12/5) − (9/5)(12/5)| = 2 × 300/25 = 24.
+
+Q 11 | mat | Coordinate Geometry
+The centre of a circle C is at the centre of the ellipse E : x²/a² + y²/b² = 1, a > b. Let C pass through the foci F₁ and F₂ of E such that the circle C and the ellipse E intersect at four points. Let P be one of these four points. If the area of the triangle PF₁F₂ is 30 and the length of the major axis of E is 17, then the distance between the foci of E is :
+(1) 26
+(2) 13
+(3) 13/2
+(4) 12
+= 2
+~ F₁F₂ is a diameter of C, so ∠F₁PF₂ = 90°. With PF₁ + PF₂ = 2a and PF₁² + PF₂² = 4c², we get 2PF₁·PF₂ = 4a² − 4c² = 4b², so area = ½PF₁·PF₂ = b² = 30. 2a = 17 ⇒ a² = 289/4, c² = a² − b² = 169/4, c = 13/2. Distance between foci = 2c = 13.
+
+Q 12 | mat | Coordinate Geometry
+Let the sum of the focal distances of the point P(4, 3) on the hyperbola H : x²/a² − y²/b² = 1 be 8√(5/3). If for H, the length of the latus rectum is l and the product of the focal distances of the point P is m, then 9l² + 6m is equal to :
+(1) 184
+(2) 185
+(3) 186
+(4) 187
+= 2
+~ Focal distances of P are ex − a and ex + a (x = 4), sum 8e = 8√(5/3), so e² = 5/3 and b² = (2/3)a². P on H: 16/a² − 27/(2a²) = 1 ⇒ a² = 5/2, b² = 5/3. l² = 4b⁴/a² = 4(25/9)/(5/2) = 40/9, so 9l² = 40. m = e²·16 − a² = 80/3 − 5/2 = 145/6, so 6m = 145. Total = 185.
+
+Q 13 | mat | Trigonometry
+The sum of the infinite series cot⁻¹(7/4) + cot⁻¹(19/4) + cot⁻¹(39/4) + cot⁻¹(67/4) + …. is :
+(1) π/2 − cot⁻¹(1/2)
+(2) π/2 + tan⁻¹(1/2)
+(3) π/2 − tan⁻¹(1/2)
+(4) π/2 + cot⁻¹(1/2)
+= 3
+~ The numerators 7, 19, 39, 67 are 4n² + 3, so the nth term is cot⁻¹(n² + 3/4) = tan⁻¹[1/(1 + (n − ½)(n + ½))] = tan⁻¹(n + ½) − tan⁻¹(n − ½). The sum telescopes to lim tan⁻¹(n + ½) − tan⁻¹(½) = π/2 − tan⁻¹(1/2).
+
+Q 14 | mat | Vector Algebra
+Let the values of p, for which the shortest distance between the lines (x + 1)/3 = y/4 = z/5 and r⃗ = (pî + 2ĵ + k̂) + λ(2î + 3ĵ + 4k̂) is 1/√6, be a, b, (a < b). Then the length of the latus rectum of the ellipse x²/a² + y²/b² = 1 is :
+(1) 3/2
+(2) 2/3
+(3) 18
+(4) 9
+= 2
+~ Directions (3, 4, 5) and (2, 3, 4): cross product (1, −2, 1), magnitude √6. Points (−1, 0, 0) and (p, 2, 1) differ by (p + 1, 2, 1); dot with (1, −2, 1) is p − 2. SD = |p − 2|/√6 = 1/√6 ⇒ p = 1, 3, so a = 1, b = 3. Ellipse x²/1 + y²/9 = 1 has major axis along y, latus rectum = 2a²/b = 2/3.
+
+Q 15 | mat | Vector Algebra
+Let A be the point of intersection of the lines L₁ : (x − 7)/1 = (y − 5)/0 = (z − 3)/(−1) and L₂ : (x − 1)/3 = (y + 3)/4 = (z + 7)/5. Let B and C be the points on the lines L₁ and L₂ respectively such that AB = AC = √15. Then the square of the area of the triangle ABC is :
+(1) 54
+(2) 60
+(3) 63
+(4) 57
+= 1
+~ On L₂, y = 5 needs −3 + 4s = 5, s = 2, giving (7, 5, 3), which is on L₁: A = (7, 5, 3). The angle between directions (1, 0, −1) and (3, 4, 5): cosθ = (3 − 5)/(√2·√50) = −1/5, so sinθ = √24/5. Area = ½·15·sinθ = (3/2)√24, area² = (9/4)(24) = 54.
+
+Q 16 | mat | Calculus
+Let f be a differentiable function on R such that f(2) = 1, f′(2) = 4. Let lim(x→0) (f(2 + x))^(3/x) = e^α. Then the number of times the curve y = 4x³ − 4x² − 4(α − 7)x − α meets x-axis is :
+(1) 0
+(2) 1
+(3) 2
+(4) 3
+= 3
+~ 1^∞ form: α = lim 3(f(2 + x) − 1)/x = 3f′(2) = 12. Curve y = 4x³ − 4x² − 20x − 12 = 4(x³ − x² − 5x − 3) = 4(x + 1)²(x − 3). Roots x = −1 (double, touching) and x = 3, so the curve meets the x-axis at 2 points.
+
+Q 17 | mat | Calculus
+Let a > 0. If the function f(x) = 6x³ − 45ax² + 108a²x + 1 attains its local maximum and minimum values at the points x₁ and x₂ respectively such that x₁x₂ = 54, then a + x₁ + x₂ is equal to :
+(1) 13
+(2) 15
+(3) 18
+(4) 24
+= 3
+~ f′(x) = 18(x² − 5ax + 6a²) = 18(x − 2a)(x − 3a). With a > 0, f′ changes + to − at 2a (maximum) and − to + at 3a (minimum): x₁ = 2a, x₂ = 3a. 6a² = 54 ⇒ a = 3, x₁ = 6, x₂ = 9. a + x₁ + x₂ = 18.
+
+Q 18 | mat | Calculus
+Let f(x) + 2f(1/x) = x² + 5 and 2g(x) − 3g(1/2) = x, x > 0. If α = ∫₁² f(x) dx, and β = ∫₁² g(x) dx, then the value of 9α + β is :
+(1) 0
+(2) 1
+(3) 10
+(4) 11
+= 4
+~ Replacing x by 1/x: f(1/x) + 2f(x) = 1/x² + 5; solving, f(x) = (2/x² + 5 − x²)/3. α = (1/3)[∫₁² 2/x² dx + 5 − ∫₁² x² dx] = (1/3)(1 + 5 − 7/3) = 11/9, so 9α = 11. Putting x = 1/2 gives g(1/2) = −1/2, so g(x) = (x − 3/2)/2 and β = ½[x²/2 − 3x/2]₁² = 0. 9α + β = 11.
+
+Q 19 | mat | Calculus
+A line passing through the point A(−2, 0), touches the parabola P : y² = x − 2 at the point B in the first quadrant. The area, of the region bounded by the line AB, parabola P and the x-axis, is :
+(1) 2
+(2) 7/3
+(3) 3
+(4) 8/3
+= 4
+~ Take B(2 + t², t); tangent slope 1/(2t) must equal the slope of AB, t/(t² + 4): 2t² = t² + 4, t = 2, B(6, 2). In terms of y: line AB is x = 4y − 2, parabola x = y² + 2. Area = ∫₀² [(y² + 2) − (4y − 2)] dy = ∫₀² (y − 2)² dy = 8/3.
+
+Q 20 | mat | Calculus
+If a curve y = y(x) passes through the point (1, π/2) and satisfies the differential equation (7x⁴ cot y − eˣ cosec y) dx/dy = x⁵, x ≥ 1, then at x = 2, the value of cos y is :
+(1) (2e² − e)/64
+(2) (2e² − e)/128
+(3) (2e² + e)/64
+(4) (2e² + e)/128
+= 2
+~ Write x⁵ dy/dx = 7x⁴ cot y − eˣ cosec y and multiply by sin y: x⁵ sin y y′ = 7x⁴ cos y − eˣ. With u = cos y (u′ = −sin y y′): x⁵u′ + 7x⁴u = eˣ; multiply by x²: (x⁷u)′ = x²eˣ, so x⁷u = (x² − 2x + 2)eˣ + C. At x = 1, u = 0 ⇒ C = −e. At x = 2: 128 cos y = 2e² − e, cos y = (2e² − e)/128.
+
+Q 21 | mat | Complex Numbers
+(Numerical answer) If α is a root of the equation x² + x + 1 = 0 and ∑ₖ₌₁ⁿ (αᵏ + 1/αᵏ)² = 20, then n is equal to ______.
+= 11
+~ α = ω, a cube root of unity. (ωᵏ + ω⁻ᵏ)² equals (−1)² = 1 when 3 ∤ k and (1 + 1)² = 4 when 3 | k. So each block of three consecutive k contributes 1 + 1 + 4 = 6: after 9 terms the sum is 18, then 19 at n = 10 and 20 at n = 11. n = 11.
+
+Q 22 | mat | Functions & Algebra
+(Numerical answer) Let m and n, (m < n), be two 2-digit numbers. Then the total numbers of pairs (m, n), such that gcd(m, n) = 6, is ______.
+= 64
+~ Write m = 6a, n = 6b with gcd(a, b) = 1 and 10 ≤ 6a < 6b ≤ 99, i.e. 2 ≤ a < b ≤ 16. Counting coprime pairs for each b from 3 to 16 (the numbers in 2…b−1 coprime to b): 1, 1, 3, 1, 5, 3, 5, 3, 9, 3, 11, 5, 7, 7; total 64.
+
+Q 23 | mat | Probability & Statistics
+(Numerical answer) A card from a pack of 52 cards is lost. From the remaining 51 cards, n cards are drawn and are found to be spades. If the probability of the lost card to be a spade is 11/50, then n is equal to ______.
+= 2
+~ Bayes: P(lost spade | n spades drawn) = (1/4)·¹²Cₙ / [(1/4)·¹²Cₙ + (3/4)·¹³Cₙ] (common ⁵¹Cₙ cancels). Since ¹²Cₙ/¹³Cₙ = (13 − n)/13, this is (13 − n)/(13 − n + 39) = (13 − n)/(52 − n). Setting = 11/50: 650 − 50n = 572 − 11n, so n = 2.
+
+Q 24 | mat | Vector Algebra
+(Numerical answer) Let the three sides of a triangle ABC be given by the vectors 2î − ĵ + k̂, î − 3ĵ − 5k̂ and 3î − 4ĵ − 4k̂. Let G be the centroid of the triangle ABC. Then 6(|AG⃗|² + |BG⃗|² + |CG⃗|²) is equal to ______.
+= 164
+~ The first two vectors add to the third, so they do form a triangle with squared side lengths 6, 35 and 41. For any triangle, AG² + BG² + CG² = (a² + b² + c²)/3 = 82/3. Hence 6 × 82/3 = 164.
+
+Q 25 | mat | Calculus
+(Numerical answer) If ∫ (√(1 + x²) + x)¹⁰/(√(1 + x²) − x)⁹ dx = (1/m)((√(1 + x²) + x)ⁿ (n√(1 + x²) − x)) + C where C is the constant of integration and m, n ∈ N, then m + n is equal to ______.
+= 379
+~ Put t = √(1 + x²) + x; then √(1 + x²) − x = 1/t, so the integrand is t¹⁹, and x = (t − 1/t)/2 gives dx = (1 + 1/t²)/2 dt. Integral = ½∫(t¹⁹ + t¹⁷)dt = t²⁰/40 + t¹⁸/36 = t¹⁸(9t² + 10)/360. Also n√(1 + x²) − x = [(n − 1)t + (n + 1)/t]/2, and with n = 19, t¹⁹(18t + 20/t)/2 = t¹⁸(9t² + 10). So m = 360, n = 19, m + n = 379.
+
+Q 26 | phy | Mechanics
+For the determination of refractive index of glass slab, a travelling microscope is used whose main scale contains 300 equal divisions equals to 15 cm. The vernier scale attached to the microscope has 25 divisions equals to 24 divisions of main scale. The least count (LC) of the travelling microscope is (in cm) :
+(1) 0.001
+(2) 0.002
+(3) 0.0025
+(4) 0.0005
+= 2
+~ One main-scale division = 15 cm/300 = 0.05 cm. Since 25 VSD = 24 MSD, LC = 1 MSD − 1 VSD = MSD/25 = 0.05/25 = 0.002 cm.
+
+Q 27 | phy | Electricity & Magnetism
+In an electromagnetic system, a quantity defined as the ratio of electric dipole moment and magnetic dipole moment has dimension of [Mᴾ L^Q Tᴿ Aˢ]. The value of P and Q are :
+(1) 0, −1
+(2) −1, 1
+(3) 1, −1
+(4) −1, 0
+= 1
+~ Electric dipole moment p = qd has dimensions [A T L]; magnetic moment m = IA has dimensions [A L²]. Ratio = [A T L]/[A L²] = [M⁰ L⁻¹ T¹ A⁰], so P = 0 and Q = −1.
+
+Q 28 | phy | Mechanics
+A wheel is rolling on a plane surface. The speed of a particle on the highest point of the rim is 8 m/s. The speed of the particle on the rim of the wheel at the same level as the centre of wheel, will be :
+(1) 4 m/s
+(2) 8 m/s
+(3) 4√2 m/s
+(4) 8√2 m/s
+= 3
+~ In pure rolling the top point moves at 2v, so v = 4 m/s for the centre. A rim point level with the centre has the translational velocity v (horizontal) plus rotational velocity ωR = v (vertical), so its speed is √(v² + v²) = 4√2 m/s.
+
+Q 29 | phy | Mechanics
+An object is kept at rest at a distance of 3R above the earth's surface where R is earth's radius. The minimum speed with which it must be projected so that it does not return to earth is :
+(Assume M = mass of earth, G = Universal gravitational constant)
+(1) √(2GM/R)
+(2) √(GM/R)
+(3) √(3GM/R)
+(4) √(GM/(2R))
+= 4
+~ The object is at r = R + 3R = 4R from the centre. To escape, ½mv² − GMm/(4R) ≥ 0, so v_min = √(2GM/(4R)) = √(GM/(2R)).
+
+Q 30 | phy | Mechanics
+The displacement x versus time graph is shown below.
+! img/jm25-04apr-s2-q030.png
+(A) The average velocity during 0 to 3 s is 10 m/s
+(B) The average velocity during 3 to 5 s is 0 m/s
+(C) The instantaneous velocity at t = 2 s is 5 m/s
+(D) The average velocity during 5 to 7 s and instantaneous velocity at t = 6.5 s are equal
+(E) The average velocity from t = 0 to t = 9 s is zero
+Choose the correct answer from the options given below :
+(1) (A), (D), (E) only
+(2) (B), (C), (D) only
+(3) (B), (D), (E) only
+(4) (B), (C), (E) only
+= 4
+~ (A) x goes 0 → 5 m in 3 s: 5/3 m/s, false. (B) x = 5 m at both 3 s and 5 s: 0, true. (C) A(1, −5) to C(3, 5) has slope 10/2 = 5 m/s, true. (D) average 5–7 s = (0 − 5)/2 = −2.5 m/s, but at 6.5 s the slope of EF is −10 m/s, false. (E) x = 0 at t = 0 and t = 9 s, so average velocity 0, true. Answer (B), (C), (E).
+
+Q 31 | phy | Properties of Matter & Thermodynamics
+Consider a rectangular sheet of solid material of length l = 9 cm and width d = 4 cm. The coefficient of linear expansion is α = 3.1 × 10⁻⁵ K⁻¹ at room temperature and one atmospheric pressure. The mass of sheet m = 0.1 kg and the specific heat capacity Cᵥ = 900 J kg⁻¹K⁻¹. If the amount of heat supplied to the material is 8.1 × 10² J then change in area of the rectangular sheet is :
+(1) 2.0 × 10⁻⁶ m²
+(2) 4.0 × 10⁻⁷ m²
+(3) 6.0 × 10⁻⁷ m²
+(4) 3.0 × 10⁻⁷ m²
+= 1
+~ ΔT = Q/(mc) = 810/(0.1 × 900) = 9 K. Areal expansion coefficient β = 2α, so ΔA = 2αAΔT = 2 × 3.1 × 10⁻⁵ × 36 × 10⁻⁴ × 9 ≈ 2.0 × 10⁻⁶ m².
+
+Q 32 | phy | Properties of Matter & Thermodynamics
+A cylindrical rod of length 1 m and radius 4 cm is mounted vertically. It is subjected to a shear force of 10⁵ N at the top. Considering infinitesimally small displacement in the upper edge, the angular displacement θ of the rod axis from its original position would be : (shear moduli, G = 10¹⁰ N/m²)
+(1) 1/2π
+(2) 1/4π
+(3) 1/40π
+(4) 1/160π
+= 4
+~ Shear strain θ = stress/G = F/(AG). A = π(0.04)² = 16π × 10⁻⁴ m², so θ = 10⁵/(16π × 10⁻⁴ × 10¹⁰) = 10⁵/(16π × 10⁶) = 1/(160π).
+
+Q 33 | phy | Properties of Matter & Thermodynamics
+Match List - I with List - II.
+List - I: (A) Isobaric (B) Isochoric (C) Adiabatic (D) Isothermal
+List - II: (I) ΔQ = ΔW (II) ΔQ = ΔU (III) ΔQ = zero (IV) ΔQ = ΔU + PΔV
+ΔQ = Heat supplied, ΔW = Work done by the system, ΔU = Change in internal energy, P = Pressure of the system, ΔV = Change in volume of the system
+Choose the correct answer from the options given below :
+(1) (A)-(IV), (B)-(III), (C)-(II), (D)-(I)
+(2) (A)-(IV), (B)-(I), (C)-(III), (D)-(II)
+(3) (A)-(II), (B)-(IV), (C)-(III), (D)-(I)
+(4) (A)-(IV), (B)-(II), (C)-(III), (D)-(I)
+= 4
+~ First law ΔQ = ΔU + ΔW. Isobaric: ΔW = PΔV, so ΔQ = ΔU + PΔV (IV). Isochoric: ΔW = 0, ΔQ = ΔU (II). Adiabatic: ΔQ = 0 (III). Isothermal (ideal gas): ΔU = 0, ΔQ = ΔW (I). Option (4).
+
+Q 34 | phy | Waves & Optics
+Displacement of a wave is expressed as x(t) = 5cos(628t + π/2) m. The wavelength of the wave when its velocity is 300 m/s is :
+(π = 3.14)
+(1) 0.5 m
+(2) 3 m
+(3) 5 m
+(4) 0.33 m
+= 2
+~ ω = 628 rad/s = 2πf, so f = 628/6.28 = 100 Hz. λ = v/f = 300/100 = 3 m.
+
+Q 35 | phy | Electricity & Magnetism
+Three parallel plate capacitors C₁, C₂ and C₃ each of capacitance 5 μF are connected as shown in figure. The effective capacitance between points A and B, when the space between the parallel plates of C₁ capacitor is filled with a dielectric medium having dielectric constant of 4, is :
+! img/jm25-04apr-s2-q035.png
+(1) 7.5 μF
+(2) 30 μF
+(3) 9 μF
+(4) 22.5 μF
+= 3
+~ With the dielectric C₁ = 4 × 5 = 20 μF. C₁ and C₂ are in series: 20 × 5/25 = 4 μF. This branch is in parallel with C₃: 4 + 5 = 9 μF.
+
+Q 36 | phy | Electricity & Magnetism
+There are 'n' number of identical electric bulbs, each is designed to draw a power p independently from the mains supply. They are now joined in series across the mains supply. The total power drawn by the combination is :
+(1) p
+(2) p/n
+(3) np
+(4) p/n²
+= 2
+~ Each bulb has R = V²/p. In series the resistance is nR, so the power drawn is V²/(nR) = p/n.
+
+Q 37 | phy | Electricity & Magnetism
+From the combination of resistors with resistances values R₁ = R₂ = R₃ = 5 Ω and R₄ = 10 Ω, which of the following combination is the best circuit to get an equivalent resistance of 6 Ω ?
+! img/jm25-04apr-s2-q037.png
+(1) Option 1
+(2) Option 2
+(3) Option 3
+(4) Option 4
+= 3
+~ (1): (R₁ ∥ R₂) + R₃ = 2.5 + 5 = 7.5 Ω, in parallel with R₄ = 10 Ω gives 75/17.5 ≈ 4.3 Ω. (2): R₁ + R₂ + R₄ = 20 Ω in parallel with R₃ = 5 Ω gives 4 Ω. (3): (R₁ + R₂) = 10 Ω in parallel with (R₃ + R₄) = 15 Ω gives 150/25 = 6 Ω. (4): all in parallel gives 10/7 Ω. Answer (3).
+
+Q 38 | phy | Electricity & Magnetism
+A metallic ring is uniformly charged as shown in figure. AC and BD are two mutually perpendicular diameters. Electric field due to arc AB at 'O' is 'E' in magnitude. What would be the magnitude of electric field at 'O' due to arc ABC ?
+! img/jm25-04apr-s2-q038.png
+(1) 2E
+(2) E/2
+(3) √2 E
+(4) Zero
+= 3
+~ Arc ABC is made of two quarter arcs AB and BC, each giving a field E at O directed along the bisector of its arc (away from it). These two bisectors are 90° apart, so the resultant is √(E² + E²) = √2 E.
+
+Q 39 | phy | Waves & Optics
+A finite size object is placed normal to the principal axis at a distance of 30 cm from a convex mirror of focal length 30 cm. A plane mirror is now placed in such a way that the image produced by both the mirrors coincide with each other. The distance between the two mirrors is :
+(1) 45 cm
+(2) 7.5 cm
+(3) 15 cm
+(4) 22.5 cm
+= 2
+~ Convex mirror: 1/v + 1/u = 1/f with u = −30, f = +30 gives 1/v = 1/30 + 1/30, v = 15 cm behind the mirror, i.e. 45 cm from the object. The plane mirror (between object and convex mirror) forms an image as far behind as the object is in front, so it must be 45/2 = 22.5 cm from the object. Distance between mirrors = 30 − 22.5 = 7.5 cm.
+
+Q 40 | phy | Waves & Optics
+Two polarisers P₁ and P₂ are placed in such a way that the intensity of the transmitted light will be zero. A third polariser P₃ is inserted in between P₁ and P₂, at particular angle between P₂ and P₃. The transmitted intensity of the light passing the through all three polarisers is maximum. The angle between the polarisers P₂ and P₃ is :
+(1) π/8
+(2) π/6
+(3) π/3
+(4) π/4
+= 4
+~ P₁ ⊥ P₂. If P₃ makes angle θ with P₁, it makes 90° − θ with P₂, and by Malus's law I = I₁cos²θ sin²θ = (I₁/4)sin²2θ. This is maximum at 2θ = 90°, θ = 45°, so the angle between P₂ and P₃ is π/4.
+
+Q 41 | phy | Modern Physics & Electronics
+Given below are two statements :
+Statement (I) : The dimensions of Planck's constant and angular momentum are same.
+Statement (II) : In Bohr's model electron revolve around the nucleus only in those orbits for which angular momentum is integral multiple of Planck's constant.
+In the light of the above statements, choose the most appropriate answer from the options given below :
+(1) Both Statement I and Statement II are correct
+(2) Both Statement I and Statement II are incorrect
+(3) Statement I is correct but Statement II is incorrect
+(4) Statement I is incorrect but Statement II is correct
+= 3
+~ From E = hν, h has units J s = kg m² s⁻¹, the same as angular momentum mvr: Statement I is correct. Bohr's condition is mvr = nh/2π, an integral multiple of h/2π, not of h: Statement II is incorrect.
+
+Q 42 | phy | Modern Physics & Electronics
+A radioactive material P first decays into Q and then Q decays to non-radioactive material R. Which of the following figure represents time dependent mass of P, Q and R ?
+! img/jm25-04apr-s2-q042.png
+(1) Option 1
+(2) Option 2
+(3) Option 3
+(4) Option 4
+= 1
+~ P decays exponentially from its initial value. Q starts at zero, grows while P feeds it, reaches a maximum and then falls as it decays. R starts at zero and rises steadily, levelling off as everything ends up as R. Only graph (1) shows P falling, Q rising then falling, and R increasing.
+
+Q 43 | phy | Modern Physics & Electronics
+Consider a n-type semiconductor in which nₑ and nₕ are number of electrons and holes, respectively.
+(A) Holes are minority carriers
+(B) The dopant is a pentavalent atom
+(C) nₑnₕ ≠ nᵢ² (where nᵢ is number of electrons or holes in semiconductor when it is intrinsic form)
+(D) nₑnₕ ≥ nᵢ²
+(E) The holes are not generated due to the donors
+Choose the correct answer from the options given below :
+(1) (A), (B), (E) only
+(2) (A), (B), (C) only
+(3) (A), (C), (E) only
+(4) (A), (C), (D) only
+= 1
+~ In n-type material a pentavalent donor supplies extra electrons, so electrons are majority and holes minority carriers: (A) and (B) are true. Holes come only from thermal generation, not from donors: (E) true. The mass-action law gives nₑnₕ = nᵢ², so (C) is false; every option containing (C) is ruled out, leaving (A), (B), (E).
+
+Q 44 | phy | Mechanics
+A block of mass 25 kg is pulled along a horizontal surface by a force at an angle 45° with the horizontal. The friction coefficient between the block and the surface is 0.25. The block travels at a uniform velocity. The workdone by the applied force during a displacement of 5 m of the block is :
+(1) 245 J
+(2) 490 J
+(3) 735 J
+(4) 970 J
+= 1
+~ Uniform velocity: F cos45° = μ(mg − F sin45°), so (F/√2)(1 + μ) = μmg and F/√2 = 0.25 × 25 × 9.8/1.25 = 49 N. Work by the force = F cos45° × s = 49 × 5 = 245 J (taking g = 9.8 m/s²).
+
+Q 45 | phy | Properties of Matter & Thermodynamics
+There are two vessels filled with an ideal gas where volume of one is double the volume of other. The large vessel contains the gas at 8 kPa at 1000 K while the smaller vessel contains the gas at 7 kPa at 500 K. If the vessels are connected to each other by a thin tube allowing the gas to flow and the temperature of both vessels is maintained at 600 K, at steady state the pressure in the vessels will be (in kPa).
+(1) 6
+(2) 4.4
+(3) 18
+(4) 24
+= 1
+~ Moles are conserved: n = PV/RT. Initially n = (8 × 2V)/(1000R) + (7 × V)/(500R) = (0.016 + 0.014)V/R = 0.030V/R. Finally P × 3V/(600R) = 0.030V/R, so P = 6 kPa.
+
+Q 46 | phy | Waves & Optics
+(Numerical answer) In a Young's double slit experiment, two slits are located 1.5 mm apart. The distance of screen from slits is 2 m and the wavelength of the source is 400 nm. If the 20 maxima of the double slit pattern are contained within the central maximum of the single slit diffraction pattern, then the width of each slit is x × 10⁻³ cm, where x-value is ______.
+= 15
+~ Central diffraction maximum has width 2λD/a; the fringe width is λD/d. Fitting 20 maxima: 2λD/a = 20λD/d, so a = d/10 = 0.15 mm = 0.015 cm = 15 × 10⁻³ cm. x = 15.
+
+Q 47 | phy | Electricity & Magnetism
+(Numerical answer) If an optical medium possesses a relative permeability of 10/π and relative permittivity of 1/0.0885, then the velocity of light is greater in vacuum than that in this medium by ______ times.
+(μ₀ = 4π × 10⁻⁷ H/m, ε₀ = 8.85 × 10⁻¹² F/m, c = 3 × 10⁸ m/s)
+= 6
+~ c/v = n = √(μᵣεᵣ) = √[(10/π)/0.0885] = √(10/0.278) ≈ √36 = 6.
+
+Q 48 | phy | Electricity & Magnetism
+(Numerical answer) An inductor of self inductance 1 H is connected in series with a resistor of 100 π ohm and an ac supply of 100 π volt, 50 Hz. Maximum current flowing in the circuit is ______ A.
+= 1
+~ X_L = 2πfL = 100π Ω, so Z = √((100π)² + (100π)²) = 100π√2 Ω. With 100π V as the rms value, I_rms = 100π/(100π√2) = 1/√2 A, and the peak current I₀ = √2 × I_rms = 1 A.
+
+Q 49 | phy | Electricity & Magnetism
+(Numerical answer) A particle of charge 1.6 μC and mass 16 μg is present in a strong magnetic field of 6.28 T. The particle is then fired perpendicular to magnetic field. The time required for the particle to return to original location for the first time is ______ s. (π = 3.14)
+= 0
+~ The particle moves in a circle and first returns after one period T = 2πm/(qB) = (6.28 × 16 × 10⁻⁹)/(1.6 × 10⁻⁶ × 6.28) = 10⁻² s = 0.01 s. NTA's final key gives 0, i.e. 0.01 s rounded to the nearest integer.
+
+Q 50 | phy | Mechanics
+(Numerical answer) A solid sphere with uniform density and radius R is rotating initially with constant angular velocity (ω₁) about its diameter. After some time during the rotation its starts loosing mass at a uniform rate, with no change in its shape. The angular velocity of the sphere when its radius become R/2 is xω₁. The value of x is ______.
+= 32
+~ With no external torque, angular momentum (2/5)MR²ω is conserved. Uniform density and unchanged shape give M ∝ R³, so I ∝ R⁵. Halving R makes I fall by 2⁵ = 32, so ω = 32ω₁ and x = 32.
+
+Q 51 | che | Inorganic Chemistry
+Consider the ground state of chromium atom (Z = 24). How many electrons are with Azimuthal quantum number l = 1 and l = 2 respectively ?
+(1) 12 and 4
+(2) 12 and 5
+(3) 16 and 4
+(4) 16 and 5
+= 2
+~ Cr: 1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁵ 4s¹ (half-filled d is extra stable). l = 1 (p) electrons: 2p⁶ + 3p⁶ = 12; l = 2 (d) electrons: 3d⁵ = 5.
+
+Q 52 | che | Physical Chemistry
+Consider the given data :
+(a) HCl(g) + 10 H₂O(l) → HCl.10 H₂O ΔH = −69.01 kJ mol⁻¹
+(b) HCl(g) + 40 H₂O(l) → HCl.40 H₂O ΔH = −72.79 kJ mol⁻¹
+Choose the correct statement :
+(1) The heat of solution depends on the amount of solvent.
+(2) The heat of dilution for the HCl (HCl.10 H₂O to HCl.40 H₂O) is 3.78 kJ mol⁻¹.
+(3) Dissolution of gas in water is an endothermic process.
+(4) The heat of formation of HCl solution is represented by both (a) and (b).
+= 1
+~ The two enthalpies of solution differ (−69.01 vs −72.79 kJ mol⁻¹) only because the amount of water differs, so heat of solution depends on the amount of solvent: (1) true. Dilution (b) − (a) = −3.78 kJ mol⁻¹ (exothermic), not +3.78; dissolution here is exothermic; (a) and (b) are enthalpies of solution, not of formation.
+
+Q 53 | che | Physical Chemistry
+Given below are two statements :
+Statement (I) : Molal depression constant K_f is given by M₁RT_f/ΔS_fus, where symbols have their usual meaning.
+Statement (II) : K_f for benzene is less than the K_f for water.
+In the light of the above statements, choose the most appropriate answer from the options given below :
+(1) Both Statement I and Statement II are correct
+(2) Both Statement I and Statement II are incorrect
+(3) Statement I is correct but Statement II is incorrect
+(4) Statement I is incorrect but Statement II is correct
+= 3
+~ K_f = M₁RT_f²/ΔH_fus, and ΔH_fus = T_fΔS_fus, so K_f = M₁RT_f/ΔS_fus: Statement I is correct. K_f(benzene) = 5.12 K kg mol⁻¹ is larger than K_f(water) = 1.86 K kg mol⁻¹: Statement II is incorrect.
+
+Q 54 | che | Physical Chemistry
+Half life of zero order reaction A → product is 1 hour, when initial concentration of reactant is 2.0 mol L⁻¹. The time required to decrease concentration of A from 0.50 to 0.25 mol L⁻¹ is :
+(1) 4 hour
+(2) 0.5 hour
+(3) 15 min
+(4) 60 min
+= 3
+~ For zero order, t½ = [A]₀/(2k), so k = 2.0/(2 × 1) = 1 mol L⁻¹ h⁻¹. Concentration falls linearly: t = Δ[A]/k = (0.50 − 0.25)/1 = 0.25 h = 15 min.
+
+Q 55 | che | Physical Chemistry
+Consider the following plots of log of rate constant k (log k) vs 1/T for three different reactions. The correct order of activation energies of these reactions is :
+! img/jm25-04apr-s2-q055.png
+(1) Ea₂ > Ea₁ > Ea₃
+(2) Ea₁ > Ea₂ > Ea₃
+(3) Ea₃ > Ea₂ > Ea₁
+(4) Ea₁ > Ea₃ > Ea₂
+= 1
+~ Arrhenius: log k = log A − Ea/(2.303RT), so the slope of log k vs 1/T is −Ea/(2.303R); the steeper the line, the larger Ea. Line ② is steepest, then ①, and ③ is nearly flat: Ea₂ > Ea₁ > Ea₃.
+
+Q 56 | che | Inorganic Chemistry
+Given below are two statements :
+Statement (I) : For ClF₃ (with two lone pairs on Cl), all three possible structures may be drawn as follows.
+! img/jm25-04apr-s2-q056.png
+Statement (II) : Structure III is most stable, as the orbitals having the lone pairs are axial, where the lp−bp repulsion is minimum.
+In the light of the above statements, choose the most appropriate answer from the options given below :
+(1) Both Statement I and Statement II are correct
+(2) Both Statement I and Statement II are incorrect
+(3) Statement I is correct but Statement II is incorrect
+(4) Statement I is incorrect but Statement II is correct
+= 3
+~ ClF₃ has 3 bond pairs and 2 lone pairs (sp³d, trigonal bipyramidal); I, II and III are the three ways to place the two lone pairs, so Statement I is correct. Repulsions are minimised with lone pairs in the equatorial positions (structure I, T-shape), not axial as in III, so Statement II is incorrect.
+
+Q 57 | che | Inorganic Chemistry
+The elements of Group 13 with highest and lowest first ionisation enthalpies are respectively :
+(1) B & Ga
+(2) B & In
+(3) Tl & B
+(4) B & Tl
+= 2
+~ First ionisation enthalpies (kJ mol⁻¹): B 801, Al 577, Ga 579, In 558, Tl 589. Poor shielding by d and f electrons raises Ga and Tl above the simple trend, so B is highest and In lowest.
+
+Q 58 | che | Inorganic Chemistry
+Given below are two statements :
+Statement (I) : The first ionisation enthalpy of group 14 elements is higher than the corresponding elements of group 13.
+Statement (II) : Melting points and boiling points of group 13 elements are in general much higher than those of corresponding elements of group 14.
+In the light of the above statements, choose the most appropriate answer from the options given below :
+(1) Both Statement I and Statement II are correct
+(2) Both Statement I and Statement II are incorrect
+(3) Statement I is correct but Statement II is incorrect
+(4) Statement I is incorrect but Statement II is correct
+= 3
+~ Across a period nuclear charge increases and size decreases, so group 14 elements (C, Si, Ge, …) have higher first ionisation enthalpies than their group 13 neighbours: Statement I correct. Group 14 elements such as C and Si form giant covalent networks with very high melting/boiling points, higher than B, Al, Ga etc.: Statement II incorrect.
+
+Q 59 | che | Inorganic Chemistry
+'X' is the number of electrons in t₂g orbitals of the most stable complex ion among [Fe(NH₃)₆]³⁺, [FeCl₆]³⁻, [Fe(C₂O₄)₃]³⁻ and [Fe(H₂O)₆]³⁺. The nature of oxide of vanadium of the type V₂O_X is :
+(1) Neutral
+(2) Amphoteric
+(3) Basic
+(4) Acidic
+= 2
+~ The chelating oxalate complex [Fe(C₂O₄)₃]³⁻ is the most stable (chelate effect). Fe³⁺ is d⁵; taking the complex as low spin (t₂g⁵ e_g⁰), as NTA's key does, X = 5. V₂O₅ is amphoteric (dissolves in both acids and alkalis). (If the oxalate complex is treated as high spin, t₂g³ e_g², X = 3 and V₂O₃ would be basic; NTA's answer is amphoteric.)
+
+Q 60 | che | Inorganic Chemistry
+The correct order of [FeF₆]³⁻, [CoF₆]³⁻, [Ni(CO)₄] and [Ni(CN)₄]²⁻ complex species based on the number of unpaired electrons present is :
+(1) [FeF₆]³⁻ > [CoF₆]³⁻ > [Ni(CN)₄]²⁻ > [Ni(CO)₄]
+(2) [CoF₆]³⁻ > [FeF₆]³⁻ > [Ni(CO)₄] > [Ni(CN)₄]²⁻
+(3) [FeF₆]³⁻ > [CoF₆]³⁻ > [Ni(CN)₄]²⁻ = [Ni(CO)₄]
+(4) [Ni(CN)₄]²⁻ > [FeF₆]³⁻ > [CoF₆]³⁻ > [Ni(CO)₄]
+= 3
+~ F⁻ is a weak-field ligand: [FeF₆]³⁻ (Fe³⁺, d⁵ high spin) has 5 unpaired electrons and [CoF₆]³⁻ (Co³⁺, d⁶ high spin) has 4. [Ni(CN)₄]²⁻ (Ni²⁺ d⁸, square planar dsp²) has 0 and [Ni(CO)₄] (Ni⁰, d¹⁰, sp³) has 0. Order 5 > 4 > 0 = 0.
+
+Q 61 | che | Inorganic Chemistry
+The incorrect relationship in the following pairs in relation to ionisation enthalpies is :
+(1) Mn⁺ < Cr⁺
+(2) Mn²⁺ < Fe²⁺
+(3) Fe²⁺ < Fe³⁺
+(4) Mn⁺ < Mn²⁺
+= 2
+~ Ionising Mn²⁺ (3d⁵) breaks a stable half-filled shell, whereas Fe²⁺ (3d⁶) loses an electron to reach d⁵; so IE of Mn²⁺ (third IE of Mn, ≈ 3248 kJ mol⁻¹) is greater than that of Fe²⁺ (≈ 2957 kJ mol⁻¹). Hence Mn²⁺ < Fe²⁺ is incorrect. The others are correct: Cr⁺ (3d⁵) is harder to ionise than Mn⁺ (3d⁵4s¹), and higher charge always raises IE.
+
+Q 62 | che | Organic Chemistry
+Match List - I with List - II.
+List - I (Separation of): (A) Aniline from aniline-water mixture (B) Glycerol from spent-lye in soap industry (C) Different fractions of crude oil in petroleum industry (D) Chloroform-Aniline mixture
+List - II (Separation Technique): (I) Simple distillation (II) Fractional distillation (III) Distillation at reduced pressure (IV) Steam distillation
+Choose the correct answer from the options given below :
+(1) (A)-(I), (B)-(II), (C)-(III), (D)-(IV)
+(2) (A)-(IV), (B)-(III), (C)-(II), (D)-(I)
+(3) (A)-(III), (B)-(IV), (C)-(I), (D)-(II)
+(4) (A)-(II), (B)-(I), (C)-(IV), (D)-(III)
+= 2
+~ Aniline is steam-volatile and immiscible with water: steam distillation (IV). Glycerol decomposes at its boiling point, so it is distilled at reduced pressure (III). Crude-oil fractions with close boiling points need fractional distillation (II). Chloroform (b.p. 334 K) and aniline (b.p. 457 K) differ widely, so simple distillation (I).
+
+Q 63 | che | Organic Chemistry
+In which pairs, the first ion is more stable than the second ?
+! img/jm25-04apr-s2-q063.png
+(1) (A) & (C) only
+(2) (B) & (C) only
+(3) (A) & (B) only
+(4) (B) & (D) only
+= 3
+~ (A) The OMe-substituted cyclohexyl cation is stabilised by +M donation of the oxygen lone pair, more than by Me hyperconjugation: first more stable. (B) A carbanion next to an o-nitrophenyl ring is stabilised by delocalisation onto the −NO₂ group, while the carbocation is destabilised by it: first more stable. (C) The second cation is allylic (resonance-stabilised): second more stable. (D) The OMe-bearing cation is stabilised by +M: second more stable. Answer (A) and (B).
+
+Q 64 | che | Organic Chemistry
+The IUPAC name of the following compound is :
+HC≡C−CH₂−CH(OH)−CH₂−CH=CH₂
+(1) Hept-1-en-6-yn-4-ol
+(2) Hept-6-en-1-yn-4-ol
+(3) 4-Hydroxyhept-1-en-6-yne
+(4) 4-Hydroxyhept-6-en-1-yne
+= 1
+~ The 7-carbon chain contains both multiple bonds; −OH is the principal group (suffix -ol) and gets locant 4 from either end. The multiple bonds get {1, 6} from either end, so the tie is broken by giving the double bond ("en") the lower number: hept-1-en-6-yn-4-ol.
+
+Q 65 | che | Organic Chemistry
+Consider the following molecule (X). The structure of X is shown. The major product formed when the given molecule (X) is treated with HBr (1 eq) is :
+! img/jm25-04apr-s2-q065.png
+(1) Option 1
+(2) Option 2
+(3) Option 3
+(4) Option 4
+= 1
+~ HBr protonates the double bond that gives the most stable carbocation. Protonating the trisubstituted ring-fusion C=C at its CH end gives a tertiary carbocation at the ring-fusion carbon (the other C=C bonds would give only secondary cations). Br⁻ adds there (Markovnikov), giving the tertiary bromide shown in option (1).
+
+Q 66 | che | Organic Chemistry
+Given below are two statements :
+Statement (I) : Alcohols are formed when alkyl chlorides are treated with aqueous potassium hydroxide by elimination reaction.
+Statement (II) : In alcoholic potassium hydroxide, alkyl chlorides form alkenes by abstracting the hydrogen from the β-carbon.
+In the light of the above statements, choose the most appropriate answer from the options given below :
+(1) Both Statement I and Statement II are correct
+(2) Both Statement I and Statement II are incorrect
+(3) Statement I is correct but Statement II is incorrect
+(4) Statement I is incorrect but Statement II is correct
+= 4
+~ Aqueous KOH converts alkyl chlorides to alcohols by nucleophilic substitution (OH⁻ replaces Cl⁻), not elimination: Statement I is incorrect. Alcoholic KOH (alkoxide base) removes a β-hydrogen and gives an alkene by dehydrohalogenation (β-elimination): Statement II is correct.
+
+Q 67 | che | Organic Chemistry
+Which among the following compounds give yellow solid when reacted with NaOI/NaOH ?
+(A) CH₃−CH(OH)−C₂H₅
+(B) CH₃−CH₂−CH₂−OH
+(C) CH₃−CO−C₂H₅
+(D) CH₃−CO−OH
+(E) CH₃−CH₂−CHO
+Choose the correct answer from the options given below :
+(1) (A) and (C) Only
+(2) (A), (C) and (D) Only
+(3) (B), (C) and (E) Only
+(4) (C) and (D) Only
+= 1
+~ The yellow solid is iodoform (CHI₃), given by CH₃CO− compounds (methyl ketones, acetaldehyde) and by CH₃CH(OH)− alcohols. Butan-2-ol (A) is oxidised to butanone and gives it; butanone (C) gives it. Propan-1-ol (B) and propanal (E) lack the CH₃CO/CH₃CH(OH) unit, and acetic acid (D) does not respond (the carboxylate is not enolised). Answer (A) and (C).
+
+Q 68 | che | Organic Chemistry
+A toxic compound "A" when reacted with NaCN in aqueous acidic medium yields an edible cooking component and food preservative "B". "B" is converted to "C" by diborane and can be used as an additive to petrol to reduce emission. "C" upon reaction with oleum at 140°C yields an inhalable anesthetic "D". Identify "A", "B", "C" & "D", respectively :
+(1) Methanol; formaldehyde; methyl chloride; chloroform
+(2) Ethanol; acetonitrile; ethylamine; ethylene
+(3) Acetaldehyde; 2-hydroxypropanoic acid; propanoic acid; dipropyl ether
+(4) Methanol; acetic acid; ethanol; diethyl ether
+= 4
+~ A is toxic methanol; the one-carbon extension (via CH₃CN and acid hydrolysis) gives acetic acid B, the vinegar used in cooking and as a preservative. Diborane reduces the carboxylic acid to ethanol C, which is blended with petrol to cut emissions. Ethanol with conc. H₂SO₄ (oleum) at 413 K (140°C) dehydrates intermolecularly to diethyl ether D, an inhalation anaesthetic.
+
+Q 69 | che | Organic Chemistry
+The correct order of basicity for the following molecules is :
+! img/jm25-04apr-s2-q069.png
+(1) P > Q > R
+(2) Q > P > R
+(3) R > Q > P
+(4) R > P > Q
+= 3
+~ Amide nitrogens are weakly basic because their lone pair is delocalised into C=O. In R the N is at a bridgehead of a small bicyclic ring, so it cannot become planar for amide resonance (Bredt's rule): its lone pair is localised and R is most basic. In Q the C=C conjugated with C=O supplies electron density to the carbonyl, reducing its pull on the N lone pair, so Q is more basic than the simple lactam P. Order R > Q > P.
+
+Q 70 | che | Organic Chemistry
+A dipeptide, "x" on complete hydrolysis gives "y" and "z". "y" on treatment with aq. HNO₂ produces lactic acid. On the other hand "z" on heating gives the following cyclic molecule.
+! img/jm25-04apr-s2-q070.png
+Based on the information given, the dipeptide X is :
+(1) alanine-glycine
+(2) alanine-alanine
+(3) valine-glycine
+(4) valine-leucine
+= 1
+~ HNO₂ converts the −NH₂ of an α-amino acid to −OH; lactic acid CH₃CH(OH)COOH comes from alanine CH₃CH(NH₂)COOH, so y = alanine. The cyclic product (a diketopiperazine with two CH₂ groups) is formed by two glycine molecules condensing, so z = glycine. Dipeptide = alanine-glycine.
+
+Q 71 | che | Physical Chemistry
+(Numerical answer) x mg of Mg(OH)₂ (molar mass = 58) is required to be dissolved in 1.0 L of water to produce a pH of 10.0 at 298 K. The value of x is ______ mg. (Nearest integer)
+(Given : Mg(OH)₂ is assumed to dissociate completely in H₂O]
+= 3
+~ pH 10 ⇒ pOH 4 ⇒ [OH⁻] = 10⁻⁴ M. Each Mg(OH)₂ gives 2 OH⁻, so [Mg(OH)₂] = 5 × 10⁻⁵ M. Mass in 1 L = 5 × 10⁻⁵ × 58 g = 2.9 × 10⁻³ g = 2.9 mg ≈ 3 mg.
+
+Q 72 | che | Physical Chemistry
+(Numerical answer) The molar conductance of an infinitely dilute solution of ammonium chloride was found to be 185 S cm² mol⁻¹ and the ionic conductance of hydroxyl and chloride ions are 170 and 70 S cm² mol⁻¹, respectively. If molar conductance of 0.02 M solution of ammonium hydroxide is 85.5 S cm² mol⁻¹, its degree of dissociation is given by x × 10⁻¹. The value of x is ______. (Nearest integer)
+= 3
+~ Kohlrausch's law: Λ°(NH₄OH) = Λ°(NH₄Cl) + λ°(OH⁻) − λ°(Cl⁻) = 185 + 170 − 70 = 285 S cm² mol⁻¹. α = Λ/Λ° = 85.5/285 = 0.3 = 3 × 10⁻¹, so x = 3.
+
+Q 73 | che | Physical Chemistry
+(Numerical answer) Sea water, which can be considered as a 6 molar (6 M) solution of NaCl, has a density of 2 g mL⁻¹. The concentration of dissolved oxygen (O₂) in sea water is 5.8 ppm. Then the concentration of dissolved oxygen (O₂) in sea water, is x × 10⁻⁴ m. x = ______. (Nearest integer)
+Given : Molar mass of NaCl is 58.5 g mol⁻¹; Molar mass of O₂ is 32 g mol⁻¹
+= 2
+~ Take 1 L of sea water: mass 2000 g, containing 6 × 58.5 = 351 g NaCl, so water = 1649 g. O₂ (5.8 ppm by mass) = 5.8 × 10⁻⁶ × 2000 = 0.0116 g = 3.625 × 10⁻⁴ mol. Molality = 3.625 × 10⁻⁴/1.649 kg ≈ 2.2 × 10⁻⁴ m, so x ≈ 2.
+
+Q 74 | che | Physical Chemistry
+(Numerical answer) The amount of calcium oxide produced on heating 150 kg limestone (75% pure) is ______ kg. (Nearest integer)
+Given : Molar mass (in g mol⁻¹) of Ca-40, O-16, C-12
+= 63
+~ Pure CaCO₃ = 0.75 × 150 = 112.5 kg. CaCO₃ → CaO + CO₂, with molar masses 100 and 56, so CaO = 112.5 × 56/100 = 63 kg.
+
+Q 75 | che | Inorganic Chemistry
+(Numerical answer) A metal complex with a formula MCl₄.3NH₃ is involved in sp³d² hybridisation. It upon reaction with excess of AgNO₃ solution gives 'x' moles of AgCl. Consider 'x' is equal to the number of lone pairs of electron present in central atom of BrF₅. Then the number of geometrical isomers exhibited by the complex is ______.
+= 2
+~ BrF₅ (square pyramidal) has one lone pair on Br, so x = 1: only one Cl⁻ is ionisable and the complex is [MCl₃(NH₃)₃]Cl (octahedral, sp³d²). An octahedral MA₃B₃ complex has 2 geometrical isomers (fac and mer).
