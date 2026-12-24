@@ -3022,11 +3022,11 @@ def FAQ_WBJEE(total, npapers):
 # Work files: /home/claude/jeemain.
 JM_BLURB = ('JEE (Main) B.E./B.Tech paper: 75 questions for 300 marks in 3 hours on a computer, 25 each in Mathematics, Physics and Chemistry '
             '(20 multiple-choice and 5 numerical-value questions per subject), 4 marks for a correct answer and minus 1 for a wrong one.')
-def _jm(pid, day, sh, left):
-    sl = f'jee-main-2026-{day.lower().replace(" ", "-")}-shift-{sh}'
-    return dict(id=pid, file=f'{sl}.txt', year=2026, stage='Session 2', short=f'JEE Main 2026 · {day} · Shift {sh}', kwname=f'JEE Main 2026 {day} Shift {sh}',
-                title=f'JEE Main 2026 Question Paper with Answers & Solutions ({day} 2026, Shift {sh}, Session 2)',
-                notif=f'JEE (Main) 2026 Session 2 · B.Tech · {day} · Shift {sh}', held=f'{day} 2026, Shift {sh}',
+def _jm(pid, day, sh, left, yr=2026):
+    sl = f'jee-main-{yr}-{day.lower().replace(" ", "-")}-shift-{sh}'
+    return dict(id=pid, file=f'{sl}.txt', year=yr, stage='Session 2', short=f'JEE Main {yr} · {day} · Shift {sh}', kwname=f'JEE Main {yr} {day} Shift {sh}',
+                title=f'JEE Main {yr} Question Paper with Answers & Solutions ({day} {yr}, Shift {sh}, Session 2)',
+                notif=f'JEE (Main) {yr} Session 2 · B.Tech · {day} · Shift {sh}', held=f'{day} {yr}, Shift {sh}',
                 key="NTA's final answer key", fmt='mcq', slug=f'{sl}-question-paper-with-answers',
                 blurb=JM_BLURB + (f' Question(s) {", ".join(left)} were dropped or given marks to all by NTA and are left out here.' if left else ''), mins=180)
 JM_PAPERS = [
@@ -3039,13 +3039,21 @@ JM_PAPERS = [
   _jm('jm26g', '6 April', 1, []),
   _jm('jm26h', '6 April', 2, []),
   _jm('jm26i', '8 April', 2, []),
+  _jm('jm25a', '2 April', 1, [], 2025),
+  _jm('jm25b', '2 April', 2, [], 2025),
+  _jm('jm25c', '3 April', 1, ['37'], 2025),
+  _jm('jm25d', '3 April', 2, [], 2025),
+  _jm('jm25f', '4 April', 2, [], 2025),
+  _jm('jm25g', '7 April', 1, [], 2025),
+  _jm('jm25h', '7 April', 2, [], 2025),
+  _jm('jm25i', '8 April', 2, [], 2025),
 ]
 
 
 def FAQ_JM(total, npapers):
     return [
-      ('Where can I get JEE Main 2026 question papers with answers?',
-       f'This page has {npapers} JEE (Main) 2026 Session 2 B.E./B.Tech shift papers (2 to 8 April 2026), {total} questions in Mathematics, '
+      ('Where can I get JEE Main 2026 and 2025 question papers with answers?',
+       f'This page has {npapers} JEE (Main) Session 2 B.E./B.Tech shift papers of April 2026 and April 2025, {total} questions in Mathematics, '
        'Physics and Chemistry, each with NTA\'s final answer and a worked solution.'),
       ('Are the answers official?',
        'Yes. Every answer is from NTA\'s final answer key on which the result was compiled. Questions NTA dropped or gave marks to all are '
@@ -8156,13 +8164,13 @@ def exam_confs():
            slugp='jee-main', papers=JM_PAPERS, subjects=EAP_SUBJECTS, faq=FAQ_JM, board='NTA', l2=L2_HI, pb='/jee-main/',
            keyname="NTA's final answer key", keyshort="NTA's final key",
            hi_name='जेईई (मेन)', hi_paper='प्रश्न पत्र', subj_te={'mat': 'गणित', 'phy': 'भौतिकी', 'che': 'रसायन विज्ञान'},
-           title='JEE Main 2026 Question Papers with Answers & Solutions – Session 2 Shift-wise (Final Key) | Learn with Anil',
+           title='JEE Main 2026 & 2025 Question Papers with Answers & Solutions – Shift-wise (Final Key) | Learn with Anil',
            h1='JEE Main question papers <em>with answers and solutions.</em>',
            aka=('Joint Entrance Examination (Main), conducted by the National Testing Agency (NTA) for admission to NITs, IIITs and other '
                 'engineering colleges, and as the qualifier for JEE (Advanced).'),
            aka_short='JEE (Main), conducted by NTA',
            l2line='जेईई (मेन) 2026 सत्र 2 के शिफ्ट-वार प्रश्न पत्र, एनटीए की अंतिम उत्तर कुंजी और हल के साथ (अंग्रेज़ी में)।',
-           desc=lambda t: (f"JEE Main 2026 question papers with answers: Session 2 B.Tech shifts of 2 to 8 April 2026, {t:,} questions with NTA's "
+           desc=lambda t: (f"JEE Main 2026 & 2025 question papers with answers: Session 2 B.Tech shifts of April 2026 and April 2025, {t:,} questions with NTA's "
                            f"final answer key and a worked solution for each; practice and timed tests."),
            eyebrow='NTA · JEE (Main) · 2026 Session 2',
            papers_note=("Each paper is NTA's official JEE (Main) 2026 Session 2 question paper for that shift, with every answer from NTA's final "
