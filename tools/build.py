@@ -13859,12 +13859,12 @@ MOCK_PACKS = {
                  # Anil, 19 Dec 2026 (a student, Aruna: SA Biology "only shows SGT things"; her five parts as separate tests): SA Biological Science,
                  # 2 mocks (Anil: "upload 2 tests and stop"), published one at a time. Private source /home/claude/dsbio. Pattern of the Mega DSC 2025 SA Biology paper.
                  + [dict(id=f'bk-dscmk-sabs-{i}', name=f'Mock {i} · SA Biological Science', group=f'Mock {i}', track='sa-biological-science', qn=160, mins=150,
-                         live=(i <= 2),   # Mocks 1 and 2 on 19 Dec 2026
+                         live=(i <= 3),   # Mocks 1 and 2 on 19 Dec 2026; Mock 3 on 24 Dec 2026 (Anil: "More SA Bio mocks")
                          parts=[('gk', 'GK & Current Affairs', ['gk']), ('pie', 'Perspectives in Education', ['pie']),
                                 ('psy', 'Educational Psychology', ['psy']),
                                 ('bio', 'Biology Content (Class 6 to Inter)', ['bio'], ['Plant Biology', 'Animal Biology & Human Body', 'Cell Biology, Genetics & Evolution',
                                                                                      'Microbes, Health & Diseases', 'Ecology & Environment']),
-                                ('biom', 'Biology Methodology', ['bio'], ['Methodology'])]) for i in range(1, 3)]),
+                                ('biom', 'Biology Methodology', ['bio'], ['Methodology'])]) for i in range(1, 4)]),
   # Anil, 17 Nov 2026: "pls start test sereis for odisha exam...and 2 tests live". Chose Test 1 = Paper I, Test 2 = Paper II (English, as OPSC
   # prints them) and the name "Konark ASO". OPSC ASO written exam 17 Jan 2027 (Advt. 15 of 2026-27): P-I GA 100 (1½ h), P-II Reasoning 50 +
   # Maths 50 (1½ h), P-III English 100 + Odia 100 (2 h); 0.25 cut per wrong answer. Writer + checker agents, private source /home/claude/oasm;
