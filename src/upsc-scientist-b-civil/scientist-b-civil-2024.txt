@@ -1,0 +1,1179 @@
+# UPSC Recruitment Test for Scientist B (Civil Engineering), Ministry of Jal Shakti (Advts. 01/2023, 02/2024 and 06/2024), held 10 August 2024 (FN): Civil Engineering, Series A, from UPSC's archived question paper, with UPSC's answer key (no question dropped).
+
+Q 1 | cpm | Transportation & Environmental Engineering
+Estimate the number of bacterial cells after 2 hrs if the initial number of bacterial cells is 2 and generation time is 20 min.
+(1) 128
+(2) 64
+(3) 32
+(4) 16
+= 1
+~ In 2 hours (120 min) with a generation time of 20 min there are 120/20 = 6 generations, and each one doubles the population. So N = 2 × 2^6 = 128 cells.
+
+Q 2 | cpm | Transportation & Environmental Engineering
+What is the allowable 'lead' in drinking water as per BIS 10500 : 2012 ?
+(1) 0.3 mg/L
+(2) 0.5 mg/L
+(3) 0.1 mg/L
+(4) 0.8 mg/L
+= 3
+~ Lead is a toxic metal with a very low limit in IS 10500:2012 (actually 0.01 mg/L, with no relaxation). Of the values printed, 0.1 mg/L is the lowest and the only one intended to match, so option (3) is keyed.
+
+Q 3 | cpm | Transportation & Environmental Engineering
+If the average daily per capita demand of water is 100 lpcd, then the maximum daily demand is about
+(1) 1000 lpcd
+(2) 180 lpcd
+(3) 360 lpcd
+(4) 270 lpcd
+= 2
+~ Maximum daily demand is usually taken as 1.8 times the average daily demand. So 1.8 × 100 = 180 lpcd.
+
+Q 4 | cpm | Transportation & Environmental Engineering
+What is the allowable 'free residual chlorine' in drinking water as per BIS 10500 : 2012 ?
+(1) up to 0.3 mg/L
+(2) up to 0.5 mg/L
+(3) up to 0.4 mg/L
+(4) up to 0.2 mg/L
+= 4
+~ IS 10500:2012 sets the free residual chlorine requirement at 0.2 mg/L (a minimum, with up to 1 mg/L allowed where protection against viral organisms is needed). The keyed answer is 0.2 mg/L.
+
+Q 5 | cpm | Transportation & Environmental Engineering
+What is the fixed solids concentration in waste water using following data ?
+Volume of filterable sample = 50 mL
+Tare weight of the evaporating dish = 30.367 g
+Weight of evaporating dish with dry solids = 30.342 g
+Volatile solids concentration = 180 mg/L
+(1) 320 mg/L
+(2) 550 mg/L
+(3) 580 mg/L
+(4) 230 mg/L
+= 1
+~ The mass of solids is the difference of the two weights, 0.025 g = 25 mg (the two printed weights seem to be swapped). Total solids = 25 mg / 0.05 L = 500 mg/L, so fixed solids = 500 − 180 = 320 mg/L.
+
+Q 6 | cpm | Transportation & Environmental Engineering
+What is the origin of unpleasant odour in paper and pulp industries ?
+(1) Acrolein
+(2) Amines
+(3) Mercaptans
+(4) H2S
+= 4
+~ Kraft (sulphate) pulping releases reduced sulphur gases, and hydrogen sulphide, with its rotten-egg smell, is the main odour source. Mercaptans also come from the process. Acrolein and amines are linked to other industries, such as fat processing and fish processing.
+
+Q 7 | cpm | Transportation & Environmental Engineering
+What is the five day BOD value in waste water using the following data ?
+Volume of the BOD bottle = 100 mL
+Volume of wastewater in the bottle = 10 mL
+DO drop in the blank bottle = 1.0 mg/L
+DO drop in the sample bottle in a 5 day incubation = 5.9 mg/L
+(1) 59 mg/L
+(2) 100 mg/L
+(3) 50 mg/L
+(4) 110 mg/L
+= 3
+~ Dilution factor P = 10/100 = 0.1. BOD5 = (DO drop in sample − DO drop in blank)/P = (5.9 − 1.0)/0.1 = 49 mg/L ≈ 50 mg/L.
+
+Q 8 | cpm | Transportation & Environmental Engineering
+Which one of the following statements is NOT correct about Chemical Oxygen Demand (COD) of waste water ?
+(1) COD test is not capable to differentiate between biologically oxidisable and biologically inert organic matter
+(2) It does not provide any information about the rate at which the biologically oxidisable organic material would be stabilised under natural conditions
+(3) COD test is based on the principle that most organic compounds are oxidised to CO2 and H2O by strong oxidising agents under alkaline conditions
+(4) It gives erroneous results when certain inorganic reducing substances such as sulphites, sulphides, nitrites, thiosulphates ferrous (iron) are present and are oxidized by dichromate creating an inorganic COD.
+= 3
+~ In the COD test, organic matter is oxidised by potassium dichromate in strongly acidic conditions (sulphuric acid with silver sulphate catalyst), not alkaline conditions. So statement (3) is incorrect. The other three statements are true limitations of COD.
+
+Q 9 | cpm | Transportation & Environmental Engineering
+Which of the following statements is NOT correct about Total Organic Carbon (TOC) Test ?
+(1) The test is carried out using the sophisticated instrument called TOC Analyser
+(2) The basis of the test is that all the organic carbon (i.e., carbon associated with the organic compound) is converted to carbon dioxide (CO2) which is measured with an infrared analyser or by other means
+(3) As the concentration of organic matter is related to the measured CO2, it is necessary to remove inorganic carbon present in wastewater prior to the analysis
+(4) Certain resistant organic compounds may not be oxidised and hence the measured TOC value will be slightly higher than the actual amount present in the sample
+= 4
+~ If some resistant organic compounds are not oxidised, they produce no CO2. The measured TOC would then be slightly lower than the actual value, not higher. So statement (4) is wrong.
+
+Q 10 | cpm | Transportation & Environmental Engineering
+Which one of the following statements is NOT correct about sedimentation tank used in water treatment system ?
+(1) The terminal or critical settling velocity of particles Vo, permitting their complete removal is function of the surface area A of the sedimentation tank
+(2) The terminal or critical settling velocity of particles Vo increases with increase in the depth (H) and detention time (t)
+(3) All the particles with settling velocity Vo ≤ Vs are removed completely
+(4) The particles with settling velocity Vs < Vo are removed in proportion given by Vs/Vo
+= 2
+~ The critical settling velocity is the surface overflow rate, Vo = Q/A. It depends only on flow and plan area, not on depth. A deeper tank raises H and detention time t together, so Vo = H/t stays the same. Statement (2) is therefore incorrect.
+
+Q 11 | geo | Soil Mechanics & Foundations
+A fine grained soil is found to have a liquid limit of 90% and a plasticity index of 50. The natural water content in soil is 28%. What is the probable state of soil ?
+(1) Solid state
+(2) Semi-solid state
+(3) Plastic state
+(4) Liquid state
+= 2
+~ Plastic limit = LL − PI = 90 − 50 = 40%. The natural water content of 28% is below the plastic limit, so the soil is not plastic. For such a highly plastic clay it is most likely above the shrinkage limit, so it is in the semi-solid state.
+
+Q 12 | geo | Soil Mechanics & Foundations
+Soil sample has a liquid limit of 20% and plastic limit of 12%. The following data are available from sieve analysis :
+Sieve size — % passing
+2.032 mm — 100
+0.422 mm — 85
+0.075 mm — 38
+Classify the soil approximately according to IS classification system.
+(1) SC
+(2) SM
+(3) SW
+(4) SP
+= 1
+~ Only 38% passes 75 µm, so the soil is coarse grained. All of it passes 4.75 mm, so it is sand. Fines exceed 12%, so it is SM or SC. PI = 20 − 12 = 8, which is above 7 and above the A-line (A-line PI = 0.73(20 − 20) = 0), so the fines are clayey and the soil is SC.
+
+Q 13 | geo | Soil Mechanics & Foundations
+A sieve analysis indicates that the D10 size is 0.12 mm. What could be the degree of permeability ?
+(1) Impervious
+(2) Very low
+(3) Medium
+(4) High
+= 3
+~ By Hazen's formula, k ≈ 100 D10² (D10 in cm) = 100 × (0.012)² ≈ 1.4 × 10^-2 cm/s. This lies in the 10^-1 to 10^-3 cm/s range, which is classed as medium permeability.
+
+Q 14 | geo | Soil Mechanics & Foundations
+A glass container with pervious bottom containing fine sand in loose state (void ratio = 0.8) is subjected to hydrostatic pressure from underneath until quick condition occurs in the sand. If the specific gravity of sand particles = 2.65, area of cross-section of sand sample = 10 cm² and height of sample = 10 cm, what is the seepage force per unit volume? (Take unit weight of water γw as 10 kN/m³)
+(1) 7.56 kN/m³
+(2) 9.17 kN/m³
+(3) 15.50 kN/m³
+(4) 26.80 kN/m³
+= 2
+~ At quick condition the hydraulic gradient equals the critical gradient, ic = (G − 1)/(1 + e) = 1.65/1.8 = 0.917. Seepage force per unit volume = ic × γw = 0.917 × 10 = 9.17 kN/m³, which equals the submerged unit weight.
+
+Q 15 | geo | Soil Mechanics & Foundations
+A recently completed fill was 10 m thick and its initial average void ratio was 1.0. The fill was loaded on the surface by constructing an embankment covering a large area of the fill. Some months after the embankment was constructed, measurements of the fill indicated an average void ratio of 0.8. What is the compression of the fill ?
+(1) 1 m
+(2) 1.8 m
+(3) 2 m
+(4) 2.8 m
+= 1
+~ Settlement ΔH = H × Δe/(1 + e0) = 10 × (1.0 − 0.8)/(1 + 1.0) = 10 × 0.2/2 = 1 m.
+
+Q 16 | geo | Soil Mechanics & Foundations
+The loading period for a new building extended from June 2015 to June 2017. In June 2020, the average measured settlement was found to be 12 cm. It is known that the ultimate settlement will be about 36 cm. What is the settlement in June 2025 ? (Take double drainage to occur and also assume the time datum to be midway through the construction period)
+(1) 24 cm
+(2) 10 cm
+(3) 18 cm
+(4) 25 cm
+= 3
+~ Measuring time from June 2016, June 2020 is t = 4 years with U = 12/36 = 33.3%, and June 2025 is t = 9 years. For U < 60%, U is proportional to √t, so U = 33.3% × √(9/4) = 50%. The settlement is then 0.5 × 36 = 18 cm.
+
+Q 17 | geo | Soil Mechanics & Foundations
+A particular soil failed under a major principal stress of 300 kN/m² with a corresponding minor principal stress of 100 kN/m². If, for the same soil, the minor principal stress had been 200 kN/m², what is the major principal stress if the angle of shearing resistance φ = 0° ?
+(1) 100 kN/m²
+(2) 200 kN/m²
+(3) 400 kN/m²
+(4) 600 kN/m²
+= 3
+~ With φ = 0 the failure envelope is horizontal, so the deviator stress at failure (σ1 − σ3 = 2c) does not change with confining pressure. Here σ1 − σ3 = 300 − 100 = 200 kN/m², so σ1 = 200 + 200 = 400 kN/m².
+
+Q 18 | geo | Soil Mechanics & Foundations
+Which one of the following statements is correct regarding densification of soil ?
+(1) Densification of soil increases active earth pressure and decreases the passive earth pressure
+(2) Densification of soil decreases active earth pressure as well as the passive earth pressure
+(3) Densification of soil increases active earth pressure as well as the passive earth pressure
+(4) Densification of soil decreases active earth pressure and increases the passive earth pressure
+= 4
+~ Densifying a soil raises its angle of shearing resistance φ. A higher φ lowers Ka = (1 − sin φ)/(1 + sin φ) and raises Kp = (1 + sin φ)/(1 − sin φ). So active pressure falls and passive pressure rises.
+
+Q 19 | geo | Soil Mechanics & Foundations
+A pile is driven in a uniform clay of large depth. The clay has an unconfined compression strength of 100 kN/m². The pile is 30 cm diameter and 7 m long. What is the safe frictional resistance of the pile ? (Take factor of safety as 3 and the adhesion factor α = 0.7)
+(1) 55 kN
+(2) 77 kN
+(3) 30 kN
+(4) 107 kN
+= 2
+~ Cohesion c = qu/2 = 50 kN/m², and the shaft area = π × 0.3 × 7 = 6.60 m². Ultimate skin friction = α c As = 0.7 × 50 × 6.60 ≈ 231 kN. Safe value = 231/3 ≈ 77 kN.
+
+Q 20 | geo | Soil Mechanics & Foundations
+A rigid retaining wall 5 m high supports a backfill of cohesionless soil with angle of shearing resistance (φ) = 30°. The water table is below the base of the wall. The backfill is dry and has a unit weight of 18 kN/m³. What is the Rankine's passive earth pressure per metre length of the wall ?
+(1) 270 kN/m
+(2) 370 kN/m
+(3) 560 kN/m
+(4) 675 kN/m
+= 4
+~ Kp = (1 + sin 30°)/(1 − sin 30°) = 3. Passive thrust Pp = ½ Kp γ H² = 0.5 × 3 × 18 × 5² = 675 kN/m.
+
+Q 21 | cpm | Surveying
+A surveyor measured the distance between the two points on the plan drawn to a scale of 1 cm = 40 m and the result was 468 m. Later, however, he discovered that he used a scale of 1 cm = 20 m. What is the true distance between the two points ?
+(1) 836 m
+(2) 936 m
+(3) 986 m
+(4) 846 m
+= 2
+~ The 468 m was read with the wrong scale of 1 cm = 20 m, so the plan length is 468/20 = 23.4 cm. On the actual 1 cm = 40 m plan, the true distance is 23.4 × 40 = 936 m.
+
+Q 22 | cpm | Surveying
+Which of the following errors are NOT falling under the category of error due to manipulation and sighting ?
+1. Inaccurate levelling of the instrument
+2. Unequal refraction
+3. Incorrect position of the staff
+4. Bad visibility
+(1) 1, 2 and 4
+(2) 2 and 3 only
+(3) 2, 3 and 4
+(4) 2 and 4 only
+= 4
+~ Inaccurate levelling of the instrument and a wrongly held staff come from manipulation and sighting by the observer. Unequal refraction and bad visibility come from atmospheric conditions, so they are natural errors. So 2 and 4 only.
+
+Q 23 | geo | Soil Mechanics & Foundations
+The inter-limb angle is the angle measured between the two projected planes from the limbs of the fold. The fold is said to be open fold, if the inter-limb angle between them is
+(1) > 120°
+(2) between 120° and 70°
+(3) between 70° and 30°
+(4) < 30°
+= 2
+~ By inter-limb angle, folds are classed as gentle (180°–120°), open (120°–70°), close (70°–30°), tight (30°–0°) and isoclinal (about 0°). An open fold therefore has an inter-limb angle between 120° and 70°.
+
+Q 24 | geo | Soil Mechanics & Foundations
+Consider the following statements :
+1. The closeness of the interlocking of grains governs the porosity of the rock
+2. The more porous the rock, the more susceptible it is to chemical attack
+Which of the above statements is/are correct ?
+(1) Both 1 and 2
+(2) 1 only
+(3) 2 only
+(4) Neither 1 nor 2
+= 1
+~ Tightly interlocked grains leave few pores, so the closeness of interlocking controls porosity. A more porous rock lets more water and dissolved agents in, so it weathers chemically more easily. Both statements are correct.
+
+Q 25 | geo | Soil Mechanics & Foundations
+Which one of the following statements is NOT correct ?
+(1) The stronger the rock, the more likely it is to burst
+(2) Deeper the depth, the more probability of rock to burst
+(3) Popping is more violent form of failure
+(4) In case of shales, beds may slowly bend into the tunnel
+= 3
+~ Popping (spalling) is a mild failure in which small rock pieces flake off the tunnel surface. The violent form is a rock burst, which happens in strong, brittle rock at great depth. So statement (3) is incorrect.
+
+Q 26 | cpm | Surveying
+Contour Interval does NOT depend on
+(1) the scale of the map
+(2) the experience of the surveyor
+(3) the purpose and extent of survey
+(4) Time and expense of survey
+= 2
+~ The contour interval is chosen based on the nature of the ground, the map scale, the purpose and extent of the survey, and the time and funds available. The surveyor's experience is not one of these factors.
+
+Q 27 | cpm | Surveying
+What is the main advantage of rise and fall method as compared to height of instrument method of levelling ?
+(1) It is more rapid and less tedious
+(2) More number of readings can be taken from same instrument setting
+(3) It provides a full check in calculation for all sights (FS, BS and IS).
+(4) It is most suitable for profile levelling
+= 3
+~ In the rise and fall method, every reading, including intermediate sights, enters the rise and fall calculation. The arithmetic check ΣBS − ΣFS = ΣRise − ΣFall = last RL − first RL therefore covers all sights. The height of instrument method has no check on intermediate sights, although it is quicker.
+
+Q 28 | cpm | Surveying
+The process of locating intermediate point on a survey line is known as
+(1) Ranging
+(2) Offsetting
+(3) Chaining
+(4) Extending
+= 1
+~ Ranging means setting intermediate points (ranging rods) on the straight line between two end stations so that the line can be chained accurately.
+
+Q 29 | cpm | Surveying
+In chain surveying, biggest of the main survey line is called
+(1) Tie line
+(2) Check line
+(3) Base line
+(4) Main line
+= 3
+~ The longest main survey line, usually run through the middle of the area, is the base line. The framework of triangles is built on it and most other lines are plotted from it.
+
+Q 30 | cpm | Surveying
+Which one of the following is a classification based on the instruments used ?
+(1) Topographic surveying
+(2) Cadastral surveying
+(3) Traverse surveying
+(4) Hydrographic surveying
+= 3
+~ Surveys classed by instrument or method include chain, compass, plane-table, theodolite, traverse, tacheometric and photogrammetric surveying. Topographic and cadastral surveys are classed by purpose, and hydrographic surveys by the field of work, so traverse surveying is the answer.
+
+Q 31 | cpm | Transportation & Environmental Engineering
+Traffic in a congested multilane highway lane is observed to have an average spacing of 80 m, and an average headway of 4 sec. What is the speed of the traffic in this lane?
+(1) 72 km/h
+(2) 36 km/h
+(3) 48 km/h
+(4) 108 km/h
+= 1
+~ Speed equals spacing divided by headway: 80 m / 4 s = 20 m/s, which is 20 × 3.6 = 72 km/h.
+
+Q 32 | cpm | Transportation & Environmental Engineering
+Assume that a speed-density study carried out in a selected study stretch results in a relationship as S = 50 – 0.5D. What is the capacity of the road stretch? (Where S is speed and D is density)
+(1) 2500 veh/km/ln
+(2) 1250 veh/km/ln
+(3) 5000 veh/km/ln
+(4) 625 veh/km/ln
+= 2
+~ Flow q = S·D = 50D − 0.5D²; dq/dD = 0 gives the optimum density D = 50, at which S = 25, so maximum flow (capacity) = 25 × 50 = 1250 veh/h/lane (equivalently Vf·kj/4 = 50 × 100/4).
+
+Q 33 | cpm | Transportation & Environmental Engineering
+If the traffic volume at the selected site was observed as follows, what is the peak hour factor?
+1. 8:00 – 8:15 — 402
+2. 8:15 – 8:30 — 280
+3. 8:30 – 8:45 — 210
+4. 8:45 – 9:00 — 275
+5. 9:00 – 9:15 — 265
+6. 9:15 – 9:30 — 400
+7. 9:30 – 9:45 — 260
+8. 9:45 – 10:00 — 252
+(1) 0.725
+(2) 0.550
+(3) 0.750
+(4) 0.920
+= 3
+~ The highest four consecutive 15-min counts are 8:45–9:45 (275 + 265 + 400 + 260 = 1200 veh/h); the peak 15-min count in that hour is 400, so PHF = 1200/(4 × 400) = 0.75.
+
+Q 34 | cpm | Transportation & Environmental Engineering
+Match the following Lists:
+List I — List II
+P. Greenshields — 1. Polynomial V-K relation
+Q. Underwood — 2. Linear V-K relation
+R. Greenberg — 3. Logarithmic V-K relation
+S. May and Keller — 4. Exponential V-K relation
+Select the correct answer using the code given below:
+(1) P-3, Q-4, R-2, S-1
+(2) P-1, Q-2, R-4, S-3
+(3) P-2, Q-3, R-4, S-1
+(4) P-2, Q-3, R-1, S-4
+= 3
+~ Greenshields' model is the linear speed–density relation and the May and Keller generalised model is a polynomial (power) form, which fixes P-2 and S-1 as in the keyed code; strictly, Greenberg's model is logarithmic and Underwood's is exponential, so the official key treats the Q/R pairings loosely.
+
+Q 35 | cpm | Transportation & Environmental Engineering
+For a spot speed distribution, v:N[55, 49], what is the probability that the next observed speed will be 65 kmph?
+(1) 75.36%
+(2) 92.36%
+(3) 85.36%
+(4) 99.36%
+= 2
+~ The mean is 55 km/h and variance 49, so σ = 7; z = (65 − 55)/7 ≈ 1.43, and the normal table gives P(v ≤ 65) ≈ 0.9236, i.e. about 92.36% of observed speeds will be up to 65 km/h.
+
+Q 36 | cpm | Transportation & Environmental Engineering
+Control delay is a measure of effectiveness for what kind of facilities?
+(1) Transit services
+(2) Urban streets
+(3) Signalized intersections
+(4) Multilane highways
+= 3
+~ In HCM, control delay (deceleration, stopped and acceleration delay caused by the traffic control) is the service measure used to define the level of service of signalized intersections.
+
+Q 37 | cpm | Transportation & Environmental Engineering
+Which one of the following is used to calculate the capacity of the rotary intersection of road?
+(1) C_rot = 280w(1 – e/w)(1 – p/3) / (1 + w/l)
+(2) C_rot = 280w(1 + e/w)(1 – p/3) / (1 – w/l)
+(3) C_rot = 280w(1 + e/w)(1 – p/3) / (1 + w/l)
+(4) C_rot = 280w(1 – e/w)(1 – p/3) / (1 – w/l)
+= 3
+~ The Wardrop formula adopted by IRC gives the practical capacity of a weaving section as Qp = 280w(1 + e/w)(1 − p/3)/(1 + w/l), where w is weaving width, e average entry width, l weaving length and p the weaving proportion.
+
+Q 38 | cpm | Transportation & Environmental Engineering
+Which one of the following is a correct sequence in travel demand modelling?
+(1) Trip generation, Trip distribution, Traffic assignment, Mode choice
+(2) Mode choice, Trip generation, Trip distribution, Traffic assignment
+(3) Trip generation, Trip distribution, Mode choice, Traffic assignment
+(4) Trip generation, Traffic assignment, Trip distribution, Mode choice
+= 3
+~ The classical four-stage model first estimates how many trips are made (generation), then where they go (distribution), then by which mode (modal split), and finally which routes they take (traffic assignment).
+
+Q 39 | cpm | Transportation & Environmental Engineering
+The modulus of subgrade reaction of soil tested with a 500 mm diameter grid rigid plate is 6.0 MPa/mm. What is the modulus of subgrade reaction when a plate of diameter 750 mm is used instead?
+(1) 4.0 MPa/mm
+(2) 3.0 MPa/mm
+(3) 3.25 MPa/mm
+(4) 4.25 MPa/mm
+= 1
+~ For plate load tests the product K·a is roughly constant, so K2 = 6.0 × 500/750 = 4.0 MPa/mm.
+
+Q 40 | cpm | Transportation & Environmental Engineering
+The average normal flow of traffic on cross roads A and B during design period are 400 and 250 pcu per hour respectively. The saturation flow values on these roads are estimated as 1000 and 1250 pcu per hour respectively. The all red time required for pedestrian crossing is 12 seconds. What is the optimum cycle length required at this intersection as per Webster's method?
+(1) 72.5 seconds
+(2) 62.5 seconds
+(3) 82.5 seconds
+(4) 92.5 seconds
+= 1
+~ y_A = 400/1000 = 0.4 and y_B = 250/1250 = 0.2, so Y = 0.6; total lost time L = 12 s all-red + 2 × 2 s = 16 s, giving Co = (1.5L + 5)/(1 − Y) = (24 + 5)/0.4 = 72.5 s.
+
+Q 41 | cpm | Building Materials & Construction
+What are heavy duty bricks?
+(1) Bricks with minimum compressive strength of 50 N/mm²
+(2) Bricks with minimum compressive strength of 100 N/mm²
+(3) Bricks with minimum compressive strength of 30 N/mm²
+(4) Bricks with minimum compressive strength of 40 N/mm²
+= 4
+~ IS 2180 defines heavy duty burnt clay bricks (classes 400 and 450) as having an average compressive strength of not less than 40 N/mm².
+
+Q 42 | cpm | Building Materials & Construction
+What is the typical size of frog in brick?
+(1) The size of the frog should be 19 cm × 9 cm × 9 cm
+(2) The size of the frog should be 10 cm × 4 cm × 1 cm
+(3) The size of the frog should be 20 cm × 10 cm × 10 cm
+(4) The size of the frog should be 15 cm × 10 cm × 5 cm
+= 2
+~ The frog is a shallow depression on the bed face of a brick to hold mortar and form a key; for a standard 19 × 9 × 9 cm brick it is typically about 10 cm × 4 cm × 1 cm deep.
+
+Q 43 | cpm | Building Materials & Construction
+In static bending strength test (one point loading) of timber specimen with dimensions 50 mm × 50 mm × 750 mm, what is the typical rate of load application?
+(1) Load is applied continuously at a constant rate of 2.5 mm per minute
+(2) Load is applied continuously at a constant rate of 5 mm per minute
+(3) Load is applied continuously at a constant rate of 10 mm per minute
+(4) Load is applied continuously at a constant rate of 1 mm per minute
+= 1
+~ For the 50 × 50 × 750 mm specimen in the static bending test of IS 1708, the central load is applied continuously so that the movable head travels at a constant rate of 2.5 mm per minute.
+
+Q 44 | cpm | Building Materials & Construction
+Consider the following oxides:
+1. Al2O3
+2. CaO
+3. SiO2
+The correct sequence in increasing order of their percentage in ordinary Portland cement is
+(1) 2, 3, 1
+(2) 1, 3, 2
+(3) 3, 1, 2
+(4) 1, 2, 3
+= 2
+~ Typical OPC contains about 3–8% Al2O3, 17–25% SiO2 and 60–67% CaO, so the increasing order is Al2O3 < SiO2 < CaO.
+
+Q 45 | cpm | Building Materials & Construction
+The rate of heat of hydration of the four Bogue compounds in descending order is
+(1) C3S, C2S, C3A, C4AF
+(2) C3S, C3A, C2S, C4AF
+(3) C4AF, C3A, C2S, C3S
+(4) C4AF, C3A, C3S, C2S
+= 4
+~ In terms of how quickly they react and release heat in the early stages, C4AF and C3A hydrate almost immediately, C3S reacts rapidly over the first days, and C2S is the slowest, giving the keyed order C4AF > C3A > C3S > C2S.
+
+Q 46 | cpm | Building Materials & Construction
+Match the following Lists:
+List I (Apparatus) — List II (Property)
+P. Vicat's needles — 1. Setting time
+Q. Briquette test method — 2. Specific surface
+R. Le-Chatelier's apparatus — 3. Tensile strength
+S. Turbidimeter — 4. Soundness
+Select the correct answer using the code given below:
+(1) P-1, Q-2, R-3, S-4
+(2) P-1, Q-3, R-4, S-2
+(3) P-2, Q-4, R-3, S-1
+(4) P-3, Q-4, R-1, S-2
+= 2
+~ Vicat's needles measure setting times, briquettes are pulled to find tensile strength, the Le-Chatelier mould measures soundness (expansion), and Wagner's turbidimeter measures specific surface (fineness).
+
+Q 47 | cpm | Building Materials & Construction
+The maximum bulking of sand is likely to occur at a moisture content of
+(1) 5%
+(2) 8%
+(3) 11%
+(4) 14%
+= 1
+~ Surface moisture films push sand grains apart and bulking peaks at about 4–6% moisture content (typically about 5%), after which more water fills the voids and the volume reduces again.
+
+Q 48 | cpm | Building Materials & Construction
+The lime that sets on absorbing CO2 from atmosphere is
+(1) lean lime
+(2) feebly hydraulic lime
+(3) rich lime
+(4) fat lime
+= 1
+~ Non-hydraulic (air) limes harden only by absorbing atmospheric CO2 to re-form calcium carbonate; fat lime and rich lime are the same material listed twice, so the key picks lean (poor) lime, which is also non-hydraulic and sets by carbonation, whereas feebly hydraulic lime sets partly by reacting with water.
+
+Q 49 | cpm | Building Materials & Construction
+Consider the following statements with regard to fly ash to be used for making concrete:
+1. The carbon content should be as low as possible
+2. The fineness of fly ash should be as high as possible
+3. The silica in fly ash should be in finely divided state
+Which of the above statements is/are correct?
+(1) 1 only
+(2) 1 and 2 only
+(3) 1, 2 and 3
+(4) 2 and 3 only
+= 3
+~ Unburnt carbon (loss on ignition) absorbs admixtures and water so it should be minimal, while high fineness and finely divided reactive silica improve the pozzolanic reaction with Ca(OH)2, so all three statements are correct.
+
+Q 50 | cpm | Building Materials & Construction
+When combined with cement, which one of the following constituents of puzzolana combine with free lime released during the hydration of cement?
+(1) SiO2
+(2) Al2O3
+(3) Fe2O3
+(4) MgO
+= 1
+~ The pozzolanic reaction is mainly between reactive (amorphous) silica in the pozzolana and the calcium hydroxide liberated by cement hydration, forming additional C-S-H gel.
+
+Q 51 | str | Strength of Materials & Structural Analysis
+Classify the following beam? (A beam fixed at both ends, with two internal hinges along its length)
+! img/jsb24-q051.png
+(1) Statically determinate
+(2) Statically indeterminate to second degree
+(3) Statically indeterminate to third degree
+(4) Statically indeterminate to first degree
+= 4
+~ The two fixed supports give 6 reaction components, while 3 equilibrium equations plus one extra condition (zero moment) at each of the 2 internal hinges give 5 equations, so the beam is indeterminate to the first degree.
+
+Q 52 | str | Strength of Materials & Structural Analysis
+Classify the following structure? (Frame ABCD with a roller at A, pin connections at B and C, and a support at D)
+! img/jsb24-q052.png
+(1) Statically determinate and stable
+(2) Statically indeterminate to second degree and unstable
+(3) Statically indeterminate to third degree and stable
+(4) Statically indeterminate to first degree and unstable
+= 2
+~ With pins at B and C the frame has three members (9 equilibrium equations) but only the roller at A, the support at D and the two internal pins supply unknowns, leaving a mismatch of two, so the structure is a mechanism and unstable; the key matches it to option (b).
+
+Q 53 | str | Strength of Materials & Structural Analysis
+Which one of the following statement is correct?
+! img/jsb24-q053.png
+(1) The truss shown in (a) is stable
+(2) The truss shown in (b) is called as simple truss
+(3) The truss shown in (c) is unstable
+(4) The truss shown in (d) is stable
+= 3
+~ In (c) all three support reactions are vertical and parallel, so nothing resists horizontal force and the truss is externally unstable; (a) has concurrent reactions (unstable), (b) is a complex truss, and (d) has an unbraced panel (unstable).
+
+Q 54 | str | Strength of Materials & Structural Analysis
+Which one of the following statements is NOT correct regarding the equation of Castigliano's theorem for trusses?
+Δ = Σ N (∂N/∂P) L/(AE)
+(1) Δ is the external joint displacement of the truss
+(2) P external force applied to the truss joint in the direction perpendicular to Δ
+(3) N is the internal force in a member caused by both the force P and the loads on the truss
+(4) P external force applied to the truss joint in the direction of Δ
+= 2
+~ In Castigliano's theorem P is the (real or dummy) external force applied at the joint in the direction of the required displacement Δ, not perpendicular to it, so statement (b) is wrong.
+
+Q 55 | str | Strength of Materials & Structural Analysis
+For the two member frame and corresponding deflection curve shown in the following figures, if α is 10°, then what is the angle θ? (Figure (a) is a photograph of a portal frame; Figure (b) shows the deflected rigid joint.)
+! img/jsb24-q055.png
+(1) 5°
+(2) 20°
+(3) 10°
+(4) 25°
+= 3
+~ The beam–column joint is rigid, so both members rotate by the same angle and the original 90° between them is preserved; hence θ = α = 10°.
+
+Q 56 | str | Strength of Materials & Structural Analysis
+The three simple beams are resting on supports at A, B, C and D, as shown below. When a uniform distributed loading is applied to each beam, what is the maximum moment (M) produced?
+! img/jsb24-q056.png
+(1) 0.125 wL²
+(2) 0.525 wL³
+(3) 0.5 wL²
+(4) 0.100 wL³
+= 1
+~ Each beam acts independently as a simply supported span L under UDL w, so the maximum moment at each mid-span is wL²/8 = 0.125 wL².
+
+Q 57 | str | Strength of Materials & Structural Analysis
+Which of the following combinations is NOT correct? (Each option shows a loading on a beam segment with its shear force diagram and moment diagram.)
+! img/jsb24-q057.png
+(1) (a) Concentrated load P
+(2) (b) Concentrated couple M'
+(3) (c) Uniform load w0
+(4) (d) Linearly decreasing load from w1 to w2
+= 4
+~ Since dV/dx = −w, for a load decreasing from w1 to w2 the shear slope goes from −w1 to the smaller −w2, i.e. a negative decreasing slope (concave upward curve), so the diagram labelled "negative increasing slope" in (d) is wrong.
+
+Q 58 | str | Strength of Materials & Structural Analysis
+What is the tension in segment CD of the cable shown in the following figure?
+! img/jsb24-q058.png
+(1) 10 kN
+(2) 3.56 kN
+(3) 6.79 kN
+(4) 8 kN
+= 3
+~ CD rises 2 m over 1.5 m, so it has length 2.5 m and components 0.6T (horizontal) and 0.8T (vertical); taking moments about A, 3(2) + 8(4) = 0.8T(5.5) + 0.6T(2), so 38 = 5.6T and T_CD ≈ 6.79 kN.
+
+Q 59 | str | Strength of Materials & Structural Analysis
+What is the stiffness factor for the following member (Take EI as flexural rigidity and L as length of the beam)?
+! img/jsb24-q059.png
+(1) 6 EI/L²
+(2) 4 EI/L
+(3) 8 EI/L
+(4) 16 EI/L²
+= 2
+~ For a member pinned at the near end A and fixed at the far end B, the moment needed to produce a unit rotation at A is M = 4EI/L, which is the member stiffness factor.
+
+Q 60 | str | Strength of Materials & Structural Analysis
+What is the fixed end moment at point A?
+! img/jsb24-q060.png
+(1) 1000 N.m
+(2) 8000 N.m
+(3) 5000 N.m
+(4) 50000 N.m
+= 1
+~ For a fixed-fixed beam with a central point load, FEM = PL/8 = 800 × 10/8 = 1000 N·m.
+
+Q 61 | str | Strength of Materials & Structural Analysis
+Which one of the following is the equation for Bending Moment at the mid span when a simply supported beam is subjected to UDL ? (Take the BM at other end is zero)
+(1) wL²/8
+(2) wL²/24
+(3) wL²/12
+(4) wL²/6
+= 1
+~ Each support reaction is wL/2, so at mid span M = (wL/2)(L/2) − (wL/2)(L/4) = wL²/8, which is the maximum sagging moment of a simply supported beam under UDL.
+
+Q 62 | str | Strength of Materials & Structural Analysis
+Which one of the following is NOT the equation for stability in three dimensions with 'j' number of joints, 'b' number of bars and 'r' number of reactions ?
+(1) b + r < 3j for unstable truss
+(2) b + r = 3j for statically determinate-check stability
+(3) b + r > j for statically indeterminate-check stability
+(4) b + r > 3j for statically indeterminate-check stability
+= 3
+~ A space-truss joint has three equilibrium equations, so the comparison is always with 3j: b + r < 3j is unstable, b + r = 3j is determinate and b + r > 3j is indeterminate; the expression b + r > j is not a valid criterion.
+
+Q 63 | str | Strength of Materials & Structural Analysis
+What is the shape of the cable supported by a uniform load over a projected horizontal distance ?
+(1) Linear
+(2) Hyperbola
+(3) Parabola
+(4) Exponential
+= 3
+~ With a load uniformly distributed per horizontal length, the cable's moment-like equation H·y = wx²/2 gives a parabolic profile (a catenary arises only when the load is uniform along the cable length).
+
+Q 64 | str | Strength of Materials & Structural Analysis
+Which one of the following is NOT a condition for determining the absolute maximum bending moment ?
+(1) The maximum bending moment always occurs under a wheel load and not anywhere between two wheel loads
+(2) Absolute maximum bending moment always occurs at a section near the end of the span
+(3) The wheel load should be so selected that the centre of the span is midway between the C.G. of the load system and wheel load under consideration
+(4) The absolute maximum bending moment generally occurs under the heavier wheel load specially that which is very near to the C.G. of the load system
+= 2
+~ For a train of moving loads the absolute maximum moment occurs under a wheel (usually the heavy one near the resultant) placed so that mid-span bisects the distance between that wheel and the resultant, i.e. near the centre of the span, not near its ends.
+
+Q 65 | str | Strength of Materials & Structural Analysis
+Consider the following statements regarding the types of supports that are encountered in plane structures :
+1. A roller support consists of two rockers – the upper rocker and the lower rocker with a pin in between permitting the rotation of the upper rocker with respect to the lower one
+2. A hinge support in which the lower rocker is fixed and cannot move. The reaction passes through the centre of the pin but its magnitude and direction is unknown
+3. The determination of the reactions developed by this support doesn't require the knowledge of direction and magnitude of force passing through any chosen point
+Which of the above statements are correct ?
+(1) 1, 2 and 3
+(2) 1 and 2 only
+(3) 2 and 3 only
+(4) 1 and 3 only
+= 2
+~ A roller (rocker) bearing has upper and lower rockers with a pin allowing rotation, and a hinge fixes the lower rocker so its reaction passes through the pin with unknown magnitude and direction (two unknowns); statement 3 is wrong because finding the reaction does require determining both magnitude and direction.
+
+Q 66 | str | Strength of Materials & Structural Analysis
+Which one of the following is NOT a reason for the sway of the portal frames ?
+(1) Eccentric or unsymmetrical loading on the portal frame
+(2) Different end conditions of the columns of the portal frame
+(3) Uniform sections of the members of the frame
+(4) Settlement of the supports of the frame
+= 3
+~ Sway arises from asymmetry: unsymmetrical loading, unequal column end conditions or heights, non-uniform sections (unequal stiffness) and differential support settlement; uniform member sections are a symmetric feature and do not cause sway.
+
+Q 67 | str | Strength of Materials & Structural Analysis
+Which one of the following is the equation for frequency of vibrations of the shaft ?
+(where I moment of inertia, I₁ mass moment of inertia, J polar moment of inertia, L length)
+(1) n = (1/2π) √[NJ / ((I + 0.5I₁)L)]
+(2) n = (1/2π) √[N / ((I + 0.5I₁)JL)]
+(3) n = (1/2π) √[NJL / (I + 0.5I₁)]
+(4) n = (1/2π) √[J / ((I + 0.5I₁)NL)]
+= 1
+~ For torsional vibration n = (1/2π)√(q/I_eff), where the torsional stiffness of the shaft is q = NJ/L (N = modulus of rigidity) and the effective inertia includes a share of the shaft's own inertia, giving NJ/[(I + 0.5I₁)L] under the root.
+
+Q 68 | str | Strength of Materials & Structural Analysis
+What is the reaction at 'B' from the following statically determinate beam ?
+! img/jsb24-q068.png
+(1) 5.0 kN (Upward)
+(2) 37.0 kN (Downward)
+(3) 5.0 kN (Downward)
+(4) 37.0 kN (Upward)
+= 4
+~ Taking moments about A: R_B × 4 = (2×4)(2) + (6×2)(5) + 12×6 = 16 + 60 + 72 = 148, so R_B = 37 kN acting upward (and R_A = 32 − 37 = −5 kN, i.e. downward).
+
+Q 69 | str | Strength of Materials & Structural Analysis
+Which one of the following statements is NOT correct regarding
+(1) A joint in a plane truss has three degrees of freedom
+(2) A joint in a 3-D space truss possesses three degrees of freedom
+(3) A degree of freedom is a possible displacement of a joint in a structure
+(4) A joint in a 3-D space frame possesses six degrees of freedom
+= 2
+~ The official key marks (b); by standard theory, however, a pin joint of a plane truss has only two translational degrees of freedom while a space-truss joint has three, so statement (a) is the one that is actually incorrect and (b) is true.
+
+Q 70 | str | Strength of Materials & Structural Analysis
+When an elastic material is subjected to an axial stress in the direction of longitudinal axis of the member, the member is deformed not only in the direction of the axial stress but also in the transverse direction. The transverse contraction is proportional to the longitudinal extension and the ratio between the two is called
+(1) Shear Modulus
+(2) Poisson's Ratio
+(3) Young's Modulus
+(4) Modulus of Rupture
+= 2
+~ The ratio of lateral (transverse) strain to longitudinal strain under uniaxial stress within the elastic range is defined as Poisson's ratio.
+
+Q 71 | str | RCC & Steel Design
+The maximum effective slenderness ratio permissible in steel ties as per IS 800 is
+(1) 250
+(2) 350
+(3) 400
+(4) 450
+= 3
+~ IS 800:2007 (Table 3) limits the effective slenderness ratio of a member normally acting as a tie (tension member) to 400, with lower limits (180/250) for members subject to stress reversal.
+
+Q 72 | str | RCC & Steel Design
+As per IS 875 (Part 2), girders excluding the purlins can be designed for
+(1) complete live load on the roof
+(2) 2/3rd of live load on the roof
+(3) 1/4th of live load on the roof
+(4) 1/3rd of live load on the roof
+= 2
+~ IS 875 (Part 2) allows members such as trusses, beams and girders supporting roofs, other than purlins, to be designed for two-thirds of the imposed roof load, since full live load over large areas is unlikely.
+
+Q 73 | str | RCC & Steel Design
+Assume an I-section is connected to the other members of a structure with two gusset plates, which one of the following statements is correct ?
+(1) The shear lag reduces the effectiveness of the component plates of a tension member that are not connected directly to a gusset plate
+(2) The shear lag effect increases with increase in the connection length
+(3) The shear lag increases the effectiveness of the component plates of a tension member that are not connected directly to a gusset plate
+(4) The shear lag does not have any impact on the effectiveness of the component plates of a tension member that are not connected directly to a gusset plate
+= 1
+~ Shear lag makes the stress in outstanding (unconnected) elements lag behind the connected ones, reducing their effectiveness; the effect decreases, not increases, as the connection length grows.
+
+Q 74 | str | Strength of Materials & Structural Analysis
+The shape factor for a rectangular steel beam section is 1.5, then what is the shape factor for rectangular concrete beam section ?
+(1) 3
+(2) 1
+(3) 1.5
+(4) 0.75
+= 3
+~ Shape factor = plastic section modulus / elastic section modulus (Zp/Ze) depends only on the cross-section's geometry, so any rectangular section has a shape factor of 1.5 regardless of material.
+
+Q 75 | str | Strength of Materials & Structural Analysis
+Which one of the following statements is correct with respect to the plastic analysis of structures ?
+(1) The static method has a maximum factor of safety
+(2) The kinematic method has a maximum factor of safety
+(3) The kinematic method has a minimum factor of safety
+(4) The static method has a minimum factor of safety
+= 1
+~ The static (equilibrium) method is a lower-bound approach, so the collapse load it gives is less than or equal to the true value, i.e. it is on the safe side with the larger margin, whereas the kinematic (mechanism) method is an upper bound and unsafe.
+
+Q 76 | str | RCC & Steel Design
+What is the value of buckling coefficient k (as per Timoshenko and Gere, 1961) in case of a steel plate that is simply supported at both the edges ?
+(1) 6
+(2) 5.42
+(3) 6.97
+(4) 4
+= 4
+~ For a long plate under uniform compression with both unloaded edges simply supported, the minimum elastic plate buckling coefficient is k = 4 (it rises to about 6.97 when both edges are fixed).
+
+Q 77 | str | Strength of Materials & Structural Analysis
+How many plastic hinges are required to make the following beam a mechanism ?
+! img/jsb24-q077.png
+(1) 2
+(2) 3
+(3) 1
+(4) 4
+= 3
+~ The beam is simply supported and statically determinate (Ds = 0), so a single plastic hinge under the central load (Ds + 1 = 1) turns it into a collapse mechanism.
+
+Q 78 | str | Strength of Materials & Structural Analysis
+What is the number of possible independent mechanisms for the following steel frame ?
+! img/jsb24-q078.png
+(1) 2
+(2) 3
+(3) 1
+(4) 4
+= 1
+~ The fixed-base portal has Ds = 3 and possible hinge locations at A, B, C, D and E (N = 5), so the number of independent mechanisms is N − Ds = 5 − 3 = 2 (beam and sway, which combine into a third, combined mechanism).
+
+Q 79 | str | RCC & Steel Design
+As per IS 800:2007, which one of the following statements is correct about lacings ?
+(1) The radius of gyration of the combined column about the axis perpendicular to the plane of lacing should be smaller than the radius of gyration about the axis parallel to the plane of lacing
+(2) The slenderness ratio of lacing shall not exceed 150
+(3) The effective length shall be taken as the length between inner end bolts/rivets of the bar for single lacings and 0.7 times the length for double lacings effectively connected at intersections
+(4) The lacings need not be designed to resist any shear due to bending moment or lateral load on the member
+= 3
+~ IS 800:2007 takes the effective length of a lacing bar as the length between inner end fasteners for single lacing and 0.7 times that for double lacing connected at crossings; the lacing slenderness limit is 145, the combined r about the axis perpendicular to the lacing plane should not be smaller, and lacing must resist shear from moment or lateral load.
+
+Q 80 | str | RCC & Steel Design
+As per IS 800:2007, what is the limiting lateral deflection of gantry girders for the category "Relative between rails", if L is the length of the girder ?
+(1) L/500
+(2) L/750
+(3) L/1000
+(4) L/400
+= 4
+~ Table 6 of IS 800:2007 limits the relative lateral displacement between the rails supporting a crane to span/400.
+
+Q 81 | str | RCC & Steel Design
+Which one of the following is NOT the assumption in working stress method of RCC design ?
+(1) At any cross-section, plane section before bending remains uneven even after bending
+(2) All tensile stresses are taken by reinforcements and none by concrete
+(3) The stress strain relation, under working loads is linear both for steel and concrete
+(4) The modular ratio between steel and concrete remains constant
+= 1
+~ The working stress method assumes plane sections remain plane after bending (linear strain distribution); saying they become uneven contradicts this, while the other three are genuine WSM assumptions.
+
+Q 82 | str | RCC & Steel Design
+What is the reason for collapse of a structure ?
+(1) Rupture of sections, buckling, overturning
+(2) Ecstasy, bending, rarefaction
+(3) Exaltation, flexure, shear
+(4) Elation, expansion, torsion
+= 1
+~ The limit state of collapse covers loss of strength or stability, such as rupture of critical sections, buckling and overturning/loss of equilibrium; the other options mix in meaningless terms.
+
+Q 83 | str | RCC & Steel Design
+What are the additional relevant limits to be considered for special structures to withstand ?
+(1) Tension, compression, shear, torsion
+(2) Environment, curing, quality of constituent materials, cement and water
+(3) Vibration, fire resistance, chemical actions, catastrophic collapse
+(4) Leakages, corrosion, maintenance, deflections
+= 3
+~ Besides the usual limit states of collapse and serviceability, special structures must be checked for other relevant limits such as vibration, fire resistance, chemical and environmental actions, and accidental or catastrophic (progressive) collapse.
+
+Q 84 | cpm | Building Materials & Construction
+What is the range of water-cement needed chemically for low strength concretes ?
+(1) 0.8 – 0.9
+(2) 0.7 – 0.8
+(3) 0.6 – 0.7
+(4) 0.4 – 0.6
+= 4
+~ As keyed, the water-cement ratio used for low-strength concretes lies around 0.4–0.6; values of 0.7 and above give too weak and porous a concrete, while the water needed purely for hydration is only about 0.23–0.25.
+
+Q 85 | str | Strength of Materials & Structural Analysis
+Which one of the following is NOT a transient load ?
+(1) Earthquake
+(2) Wind
+(3) Water waves
+(4) Machine operation
+= 4
+~ Earthquake, wind gusts and water waves are short-lived transient dynamic loads, whereas machine operation produces a steady, repetitive periodic (harmonic) load for as long as the machine runs.
+
+Q 86 | str | Strength of Materials & Structural Analysis
+Consider the following statements regarding earthquake protective systems :
+1. Passive control systems : reduce the stiffness, increasing the natural time period of the system and provision of increased damping
+2. Active protective systems : keep forces, displacement and acceleration below specific bounds
+3. Hybrid protective systems : a base isolated structure equipped with actuators will passively control the enhancement of its performance
+Which of the above statements are correct ?
+(1) 1 and 3 only
+(2) 2 and 3 only
+(3) 1 and 2 only
+(4) 1, 2 and 3
+= 3
+~ Passive systems (base isolation, dampers) lengthen the period and add damping, and active systems use sensors and actuators to keep response within bounds; in a hybrid system the actuators actively, not passively, enhance the base-isolated structure's performance, so statement 3 is wrong.
+
+Q 87 | str | Strength of Materials & Structural Analysis
+From Pseudo-dynamic test how the dynamic conditions are simulated ?
+(1) Through on-line the load is applied statically at various positions of the test structure, based on restoring force directly measured during the test
+(2) Through on-line the load is applied dynamically at various positions of the test structure, based on restoring force directly measured during the test
+(3) Through on-line the load is applied harmonically at various positions of the test structure, based on restoring force directly measured during the test
+(4) Through on-line the load is applied quasi-statically at various positions of the test structure, based on restoring force directly measured during the test
+= 4
+~ In a pseudo-dynamic test a computer solves the equation of motion on-line step by step, using the measured restoring force, and actuators impose the computed displacements quasi-statically (slowly), so dynamic response is simulated without high-speed loading.
+
+Q 88 | str | Strength of Materials & Structural Analysis
+Which one of the following data is NOT captured by Quasi-Static test of earthquake resistant design ?
+(1) Energy dissipation capacity
+(2) Stiffness degradation
+(3) Hysteretic damping
+(4) Most stressed zones
+= 4
+~ Slow cyclic (quasi-static) testing yields hysteresis loops, from which energy dissipation, stiffness degradation and hysteretic damping are obtained; identifying the most stressed zones is not one of its recorded outputs.
+
+Q 89 | str | RCC & Steel Design
+The maximum spacing of the longitudinal reinforcement in columns proportioned for earthquake loads is
+(1) not more than 8 times the diameter of the smallest longitudinal bar
+(2) not more than 8 times the diameter of the largest longitudinal bar
+(3) not more than 6 times the diameter of the largest longitudinal bar
+(4) not more than 6 times the diameter of the smallest longitudinal bar
+= 4
+~ The keyed limit follows IS 13920, which in the confined (special confining reinforcement) zones of columns limits the hoop spacing to 6 times the diameter of the smallest longitudinal bar (and 100 mm), so ductile detailing is governed by the smallest bar.
+
+Q 90 | cpm | Building Materials & Construction
+Which one of the following statements is NOT correct related to the masonry walls ?
+(1) A concrete masonry wall is a vertical-load bearing member
+(2) Unbraced wall is designed to carry the horizontal loads and vertical loads
+(3) Braced walls carry only lateral (horizontal) loads
+(4) Plain wall contains either no reinforcement or less than the minimum quantity of reinforcement
+= 3
+~ A braced wall is one whose lateral loads are resisted by bracing (cross walls, floors, ties), so it is designed mainly for vertical loads; saying braced walls carry only lateral loads is incorrect.
+
+Q 91 | cpm | Estimating & Management
+The present cost of a machine is ₹16,000/-. By constant rate of declining balance method of depreciation, its salvage value after an expected life of 3 years is ₹2,000/-. What is the rate of depreciation?
+(1) 0.25
+(2) 0.30
+(3) 0.40
+(4) 0.50
+= 4
+~ In the declining balance method S = C(1 − r)^n, so 2000 = 16000(1 − r)^3 gives (1 − r)^3 = 1/8, i.e. 1 − r = 0.5 and r = 0.50.
+
+Q 92 | cpm | Estimating & Management
+Earliest start of an activity in construction is always
+(1) greater than or equal to latest event time of preceding node
+(2) less than or equal to latest event time of preceding node
+(3) equal to latest event time of preceding node
+(4) less than latest event time of preceding node
+= 1
+~ The official key takes option (a), i.e. the earliest start of an activity is never less than the event time of its preceding node, since an activity cannot begin before the event at its tail has been reached.
+
+Q 93 | cpm | Estimating & Management
+Consider the following statements with regard to valuation of a property:
+1. Cost: it means the actual cost of construction
+2. Value: it means the present market value
+3. The value does not depend upon supply and demand
+Which of the above statements is/are correct?
+(1) 1 only
+(2) 1 and 2
+(3) 2 and 3
+(4) 2 only
+= 2
+~ Cost is the actual expenditure incurred on construction, while value is the present (market) worth of the property; value is strongly influenced by supply and demand, so statement 3 is wrong and only 1 and 2 are correct.
+
+Q 94 | cpm | Estimating & Management
+What is the volume of earthwork of a tank which is excavated in level ground to a depth of 4 m, if the top of the tank is rectangular in shape with an area of 50 m × 40 m and the side slope of the tank is 2 : 1 using Trapezoidal formula?
+(1) 5476 m³
+(2) 5376 m³
+(3) 4576 m³
+(4) 4376 m³
+= 2
+~ With 2H:1V side slopes the bottom is 34 m × 24 m and the section at mid-depth is 42 m × 32 m = 1344 m²; the keyed answer takes mid-depth area × depth = 1344 × 4 = 5376 m³ (the end-area average would give 5632 m³ and the prismoidal formula about 5461 m³).
+
+Q 95 | cpm | Estimating & Management
+Which of the following features is/are NOT correct regarding the comparison(s) between CPM and PERT?
+Feature — CPM — PERT
+1. Time durations — These are deterministic — These are probabilistic
+2. Project Duration — It is fixed — It is expected
+3. Simulation — Can be used for CPM network — These cannot be used to PERT network
+(1) 1 and 2
+(2) 2 and 3
+(3) 3 only
+(4) 2 only
+= 3
+~ CPM uses deterministic times giving a fixed project duration while PERT uses probabilistic times giving an expected duration, so rows 1 and 2 are correct; simulation (e.g. Monte Carlo) is in fact widely applied to PERT networks, so row 3 is the incorrect one.
+
+Q 96 | cpm | Estimating & Management
+The error in which duration of an activity has no effect on total project duration is known as
+(1) Wagon wheel error
+(2) Looping error
+(3) Dangling error
+(4) Dummy error
+= 3
+~ A dangling activity is one left disconnected from the network (not leading to the end event), so its duration does not influence the total project duration; this network error is called dangling.
+
+Q 97 | cpm | Estimating & Management
+Difference between total float and free float of an activity is equal to
+(1) interfering float
+(2) independent float
+(3) slack
+(4) critical float
+= 1
+~ Free float = total float − head event slack, and the head event slack is called interfering float, so total float − free float = interfering float.
+
+Q 98 | cpm | Estimating & Management
+Which one of the following statements is NOT correct in respect of crash time?
+(1) It is the minimum possible time associated with the crash cost
+(2) Duration that cannot be reduced further even after expending the extra resources to any extent
+(3) It requires extra or special resources and overtime
+(4) It is the absolute minimum time required for completing an activity with lowest cost
+= 4
+~ Crash time is the minimum possible duration, achieved by spending extra resources and hence at the highest (crash) cost; the time associated with the lowest direct cost is the normal time, so statement (d) is wrong.
+
+Q 99 | cpm | Estimating & Management
+Which one of the following statements is correct regarding the project progresses?
+(1) Direct cost goes on decreasing and indirect cost goes on increasing
+(2) Direct cost goes on increasing and indirect cost remains constant
+(3) Both direct and indirect cost go on increasing
+(4) Both direct and indirect cost go on decreasing
+= 1
+~ As project duration is lengthened (less crashing), direct cost falls because fewer extra resources are needed, while time-dependent indirect costs (overheads, supervision) keep rising, which is the basis of the optimum-duration cost curve.
+
+Q 100 | cpm | Estimating & Management
+CPM is more suitable for
+(1) research and development projects
+(2) repetitive projects
+(3) new and unique projects
+(4) project with uncertainties
+= 2
+~ CPM is activity-oriented with deterministic time estimates, so it suits repetitive works such as construction where past experience gives reliable durations; R&D, new or uncertain projects are better handled by PERT.
+
+Q 101 | geo | Fluid Mechanics, Hydraulics & Hydrology
+Does a velocity field given by Velocity Field 1: V = (x + 2y)i + (x − y²)j, Velocity Field 2: V = (xt²)i + (x² − yt²)j represent a possible incompressible flow of fluid?
+(1) Both velocity fields represent incompressible flow of fluid
+(2) Both velocity fields will not represent incompressible flow of fluid
+(3) Only Velocity Field 1 represents incompressible flow of fluid
+(4) Only Velocity Field 2 represents incompressible flow of fluid
+= 2
+~ The test is ∂u/∂x + ∂v/∂y = 0: for field 1 it is 1 − 2y, which is not zero, so field 1 is not incompressible; the official key gives (b), though field 2 gives t² − t² = 0 on direct checking.
+
+Q 102 | geo | Fluid Mechanics, Hydraulics & Hydrology
+According to Ostwald-de Waele Model, τ = m|du/dy|^(n−1) (du/dy), match the following lists:
+List I — List II
+P. Ideal Fluid — 1. n = 1
+Q. Non-Newtonian dilatant — 2. n < 1
+R. Non-Newtonian pseudoplastic — 3. n > 1
+S. Newtonian — 4. n = 0
+Select the correct answer using the code given below:
+(1) P-4, Q-3, R-2, S-1
+(2) P-1, Q-3, R-2, S-4
+(3) P-4, Q-2, R-3, S-1
+(4) P-1, Q-2, R-3, S-4
+= 1
+~ In the power-law model n = 1 is Newtonian, n > 1 is shear-thickening (dilatant), n < 1 is shear-thinning (pseudoplastic), and the ideal fluid (no shear stress) corresponds to n = 0 in this listing, giving P-4, Q-3, R-2, S-1.
+
+Q 103 | geo | Fluid Mechanics, Hydraulics & Hydrology
+A cylinder consists of 0.4 m³ of air at 50°C and 275 kN/m² absolute. The air is compressed to 0.1 m³. Assuming isothermal conditions, what are the pressure at the new volume (p₂) and the isothermal bulk modulus of elasticity (E) at the new state respectively? (The ratio of specific heats of air is 1.4)
+(1) p₂ = 1100 kN/m² and E = 2.6 MN/m²
+(2) p₂ = 1400 kN/m² and E = 2.6 MN/m²
+(3) p₂ = 1400 kN/m² and E = 1.1 MN/m²
+(4) p₂ = 1100 kN/m² and E = 1.1 MN/m²
+= 4
+~ Isothermally p₁V₁ = p₂V₂, so p₂ = 275 × 0.4/0.1 = 1100 kN/m²; the isothermal bulk modulus equals the pressure, E = p₂ = 1.1 MN/m² (the ratio of specific heats is not needed).
+
+Q 104 | geo | Fluid Mechanics, Hydraulics & Hydrology
+What is the acceleration component at a point (1, 1, 2) for the following flow field?
+u = (2x² + 3y), v = (−2xy + 3y² + 3zy), w = −1.5z² + 2xz − 9y²z
+(1) aₓ = 32 units, a_y = −7.5 units, a_z = 23 units
+(2) aₓ = 41 units, a_y = 0 units, a_z = 28 units
+(3) aₓ = 41 units, a_y = −7.5 units, a_z = 23 units
+(4) aₓ = 32 units, a_y = −7.5 units, a_z = 28 units
+= 2
+~ At (1,1,2): u = 5, v = 7, w = −20; aₓ = u(4x) + v(3) = 20 + 21 = 41, a_y = u(−2y) + v(−2x + 6y + 3z) + w(3y) = −10 + 70 − 60 = 0, a_z = u(2z) + v(−18yz) + w(−3z + 2x − 9y²) = 20 − 252 + 260 = 28.
+
+Q 105 | geo | Fluid Mechanics, Hydraulics & Hydrology
+What is the intensity of pressure in the ocean at a depth of 1500 m, assuming that salt water is incompressible with a specific weight of 10050 N/m³?
+(1) 15.08 MN/m²
+(2) 6.75 MN/m²
+(3) 10.54 MN/m²
+(4) 7.52 MN/m²
+= 1
+~ For an incompressible liquid p = γh = 10050 × 1500 = 15.075 × 10⁶ N/m² ≈ 15.08 MN/m².
+
+Q 106 | geo | Fluid Mechanics, Hydraulics & Hydrology
+A crane is used to lower weights into the sea (density = 1000 kg/m³) for an underwater construction project. What are the tension in the rope of the crane due to a rectangular 0.4 m × 0.4 m × 3 m concrete block (density = 2300 kg/m³) when it is (i) suspended in the air and (ii) completely immersed in water respectively? (Take g = 10 m/s²)
+(1) 4.92 kN and 11.04 kN
+(2) 11.04 kN and 4.92 kN
+(3) 11.04 kN and 6.24 kN
+(4) 6.24 kN and 11.04 kN
+= 3
+~ Block volume = 0.48 m³, so its weight in air = 2300 × 10 × 0.48 = 11.04 kN; when immersed the buoyancy 1000 × 10 × 0.48 = 4.8 kN is subtracted, giving 6.24 kN.
+
+Q 107 | geo | Fluid Mechanics, Hydraulics & Hydrology
+In a fully developed flow through a pipe of 300 mm diameter, the shear stress at the wall is 56.25 Pa. The Darcy's friction factor f is 0.05. What is the rate of flow in case of water flowing through the pipe?
+(1) 0.85 m³/s
+(2) 0.42 m³/s
+(3) 0.21 m³/s
+(4) 1.7 m³/s
+= 1
+~ Wall shear stress τ₀ = fρV²/8 gives 56.25 = 0.05 × 1000 × V²/8, so V = 3 m/s; the keyed value 0.85 m³/s equals π × 0.3² × 3, whereas Q = (π/4)(0.3)² × 3 ≈ 0.21 m³/s.
+
+Q 108 | geo | Fluid Mechanics, Hydraulics & Hydrology
+Consider the following for the next TWO (2) items:
+Consider water at 15°C flows through a 300 m long galvanised steel pipe of 150 mm diameter at 0.05 m³/s with an average velocity of flow of 3 m/s. Consider density of water as 1000 kg/m³, g = 10 m/s², friction factor f = 0.02.
+What is the loss of head in friction?
+(1) 9 m
+(2) 18 m
+(3) 45 m
+(4) 36 m
+= 2
+~ Darcy–Weisbach: h_f = fLV²/(2gD) = 0.02 × 300 × 9/(2 × 10 × 0.15) = 54/3 = 18 m.
+
+Q 109 | geo | Fluid Mechanics, Hydraulics & Hydrology
+What is the pumping power required to maintain the above flow?
+(1) 45 kW
+(2) 9 kW
+(3) 18 kW
+(4) 36 kW
+= 2
+~ Power = ρgQh_f = 1000 × 10 × 0.05 × 18 = 9000 W = 9 kW.
+
+Q 110 | geo | Fluid Mechanics, Hydraulics & Hydrology
+The space between two parallel plates kept 3 mm apart is filled with an oil of dynamic viscosity 0.2 Pa.s. What is the shear stress on the lower fixed plate, if the upper one is moved with a velocity of 3.0 m/s?
+(1) 100 N/m²
+(2) 50 N/m²
+(3) 150 N/m²
+(4) 200 N/m²
+= 4
+~ With a linear velocity profile τ = μ(du/dy) = 0.2 × 3.0/0.003 = 200 N/m², the same on both plates.
+
+Q 111 | geo | Fluid Mechanics, Hydraulics & Hydrology
+The standard Symon's type rain gauge has a collecting area of
+(1) 12.7 cm diameter
+(2) 10 cm diameter
+(3) 5.08 cm diameter
+(4) 25.4 cm diameter
+= 1
+~ The standard Symons non-recording gauge has a funnel/collector of 12.7 cm (5 inch) diameter.
+
+Q 112 | geo | Fluid Mechanics, Hydraulics & Hydrology
+Which one of the following statements is NOT correct about hyetograph?
+(1) A hyetograph is a plot of the intensity of rainfall against the time interval
+(2) The hyetograph is derived from the mass curve
+(3) The area under a hyetograph represents the total precipitation received in the period
+(4) The time interval used in flood flow computations in large catchments, the intervals are of about 1 hour
+= 4
+~ A hyetograph (intensity vs time, derived from the mass curve, with area equal to total rainfall) uses short intervals of about 1 hour only for small catchments; for large catchments intervals of about 6 hours are used, so (d) is wrong.
+
+Q 113 | geo | Fluid Mechanics, Hydraulics & Hydrology
+The peak of flood hydrograph due to a 3-h duration isolated storm in a catchment is 270 m³/s. The total depth of rainfall is 5.9 cm. What is the peak of the 3-h unit hydrograph of this catchment? (Take an average infiltration loss of 0.3 cm/h and a constant base flow of 20 m³/s)
+(1) 45 m³/s
+(2) 50 m³/s
+(3) 55 m³/s
+(4) 60 m³/s
+= 2
+~ Effective rainfall = 5.9 − 0.3 × 3 = 5.0 cm and peak direct runoff = 270 − 20 = 250 m³/s, so the 3-h unit hydrograph peak = 250/5 = 50 m³/s.
+
+Q 114 | geo | Fluid Mechanics, Hydraulics & Hydrology
+Consider the following statements:
+1. For a given catchment, Instantaneous unit hydrograph is independent of rainfall characteristics.
+2. Instantaneous unit hydrograph is indicative of the catchment storage characteristics.
+Which of the above statements is/are correct?
+(1) 1 only
+(2) 2 only
+(3) Neither 1 nor 2
+(4) Both 1 and 2
+= 4
+~ The IUH results from unit effective rain applied instantaneously, so it is free of rainfall duration/intensity effects and depends only on the catchment, reflecting its storage and routing characteristics; both statements are correct.
+
+Q 115 | geo | Fluid Mechanics, Hydraulics & Hydrology
+Consider the following statements regarding Barrages:
+1. Because of the lower crest level of a barrage, the afflux during floods is high.
+2. Barrages offer better control on the river outflow as well as discharge in the off-taking canal.
+3. It is possible to provide a roadway across the river at a relatively small additional cost.
+Which of the above statements is/are correct?
+(1) 1 and 3 only
+(2) 2 and 3 only
+(3) 3 only
+(4) 1, 2 and 3
+= 2
+~ A barrage has a low crest with gates, so afflux during floods is small (statement 1 is wrong); gates give better control of river and canal supplies and the gate piers allow a road bridge at little extra cost.
+
+Q 116 | geo | Fluid Mechanics, Hydraulics & Hydrology
+In which one of the following types of barrage regulation methods, the under sluices near the divide wall are opened more while those near the head regulator are opened less?
+(1) Still pond method
+(2) Semi-open flow method
+(3) Wedge-flow method
+(4) Rugged-flow method
+= 3
+~ In wedge-flow regulation the gate openings are graded across the under-sluice bay, larger near the divide wall and smaller near the head regulator, producing a wedge-shaped flow pattern that draws sediment away from the canal intake.
+
+Q 117 | geo | Fluid Mechanics, Hydraulics & Hydrology
+Consider the following statements regarding river training structures for canal head works:
+1. They are required to prevent outflanking of the structure.
+2. They are required to maximize possible cross-flow through the barrage or weir.
+3. They are required to prevent flooding of the riverine lands upstream of the barrages.
+Which of the above statements is/are correct?
+(1) 1 and 3 only
+(2) 2 and 3 only
+(3) 3 only
+(4) 1, 2 and 3
+= 1
+~ River training works at headworks guide the river axially through the structure, preventing outflanking and protecting upstream lands from flooding; they aim to minimise, not maximise, cross-flow, so statement 2 is wrong.
+
+Q 118 | geo | Fluid Mechanics, Hydraulics & Hydrology
+Which of the following types of river training structures are constructed in a river transverse to the river flow, extending from the bank into the river?
+(1) Levees
+(2) Spurs
+(3) Guide Banks
+(4) Bank Protections
+= 2
+~ Spurs (groynes) are built transverse to the flow, projecting from the bank into the river to deflect the current away from the bank.
+
+Q 119 | geo | Fluid Mechanics, Hydraulics & Hydrology
+Which of the following types of river training structures are an embankment running parallel (or nearly so) to the river and is constructed to protect the area on one side of it from flooding?
+(1) Levees
+(2) Spurs
+(3) Guide Banks
+(4) Bank Protections
+= 1
+~ A levee (marginal embankment/dyke) is an earthen bank running roughly parallel to the river to keep flood water from spreading over the land behind it.
+
+Q 120 | geo | Fluid Mechanics, Hydraulics & Hydrology
+Which one of the following is an absolutely impermeable unit that will not transfer any water?
+(1) Aquifuge
+(2) Aquitard
+(3) Aquiclude
+(4) Sealed aquifuge
+= 1
+~ An aquifuge (e.g. massive unfractured granite) neither holds nor transmits water, whereas an aquiclude can hold water but not transmit it appreciably and an aquitard transmits it slowly.
