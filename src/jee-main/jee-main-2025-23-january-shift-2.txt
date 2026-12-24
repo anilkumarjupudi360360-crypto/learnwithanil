@@ -1,0 +1,524 @@
+# JEE (Main) 2025 Session 1, B.E./B.Tech (Paper 1), 23 January 2025, Shift 2: NTA's official question paper (English version) from jeemain.nta.nic.in, with answers from NTA's final answer key as on 10 February 2025. Mathematics 1–25, Physics 26–50, Chemistry 51–75 (questions 21–25, 46–50 and 71–75 of each subject are numerical-value). NTA's own PDF of this shift is damaged (blank or garbled pages), so questions 5, 11, 12, 18, 26, 31, 35, 36, 46, 51, 55, 59, 60 are left out because their English text or options cannot be read.
+
+Q 1 | mat | Functions & Algebra
+Let A = {(x, y) ∈ R × R : |x + y| ≥ 3} and B = {(x, y) ∈ R × R : |x| + |y| ≤ 3}. If C = {(x, y) ∈ A ∩ B : x = 0 or y = 0}, then ∑_{(x, y)∈C} |x + y| is :
+(1) 24
+(2) 18
+(3) 15
+(4) 12
+= 4
+~ On x = 0 the conditions become |y| ≥ 3 and |y| ≤ 3, so y = ±3; on y = 0 likewise x = ±3. Hence C = {(0, 3), (0, −3), (3, 0), (−3, 0)}, and each point gives |x + y| = 3. The sum is 4 × 3 = 12, option (4).
+
+Q 2 | mat | Functions & Algebra
+Let X = R × R. Define a relation R on X as : (a₁, b₁) R (a₂, b₂) ⇔ b₁ = b₂.
+Statement I : R is an equivalence relation.
+Statement II : For some (a, b) ∈ X, the set S = {(x, y) ∈ X : (x, y) R (a, b)} represents a line parallel to y = x.
+In the light of the above statements, choose the correct answer from the options given below :
+(1) Both Statement I and Statement II are true
+(2) Both Statement I and Statement II are false
+(3) Statement I is true but Statement II is false
+(4) Statement I is false but Statement II is true
+= 3
+~ "Same second coordinate" is reflexive, symmetric and transitive, so R is an equivalence relation: Statement I is true. For any (a, b), S = {(x, y) : y = b} is a horizontal line (parallel to the x-axis), never parallel to y = x: Statement II is false. Option (3).
+
+Q 3 | mat | Complex Numbers
+The number of complex numbers z, satisfying |z| = 1 and |z/z̄ + z̄/z| = 1, is :
+(1) 4
+(2) 6
+(3) 8
+(4) 10
+= 3
+~ Write z = e^{iθ}; then z/z̄ = e^{2iθ} and z̄/z = e^{−2iθ}, so the sum is 2cos 2θ. The condition |2cos 2θ| = 1 gives cos 2θ = ±1/2. As θ runs over [0, 2π), 2θ runs over [0, 4π), where cos 2θ = 1/2 has 4 solutions and cos 2θ = −1/2 has 4 more. So there are 8 such z, option (3).
+
+Q 4 | mat | Matrices & Determinants
+The system of equations
+x + y + z = 6,
+x + 2y + 5z = 9,
+x + 5y + λz = μ,
+has no solution if
+(1) λ = 17, μ ≠ 18
+(2) λ = 15, μ ≠ 17
+(3) λ ≠ 17, μ ≠ 18
+(4) λ = 17, μ = 18
+= 1
+~ Subtract the first equation from the others: y + 4z = 3 and 4y + (λ − 1)z = μ − 6. Subtract 4 times the first of these from the second: (λ − 17)z = μ − 18. The system is inconsistent exactly when λ − 17 = 0 but μ − 18 ≠ 0, i.e. λ = 17, μ ≠ 18, option (1).
+
+Q 6 | mat | Functions & Algebra
+If in the expansion of (1 + x)ᵖ (1 − x)^q, the coefficients of x and x² are 1 and −2, respectively, then p² + q² is equal to :
+(1) 8
+(2) 13
+(3) 18
+(4) 20
+= 2
+~ (1 + x)ᵖ(1 − x)^q = (1 + px + C(p,2)x² + …)(1 − qx + C(q,2)x² − …). Coefficient of x: p − q = 1. Coefficient of x²: C(p,2) + C(q,2) − pq = −2. Put p = q + 1: (q + 1)q/2 + q(q − 1)/2 − q(q + 1) = q² − q² − q = −q = −2, so q = 2, p = 3. Then p² + q² = 9 + 4 = 13, option (2).
+
+Q 7 | mat | Probability & Statistics
+A board has 16 squares as shown in the figure :
+! img/jm25-23jan-s2-q007.png
+Out of these 16 squares, two squares are chosen at random. The probability that they have no side in common is :
+(1) 23/30
+(2) 3/5
+(3) 7/10
+(4) 4/5
+= 4
+~ The board is a 4 × 4 grid. Total ways to choose 2 squares = C(16, 2) = 120. Pairs sharing a side: each of the 4 rows has 3 horizontally adjacent pairs (12) and each of the 4 columns has 3 vertically adjacent pairs (12), so 24 in all. Favourable = 120 − 24 = 96, probability 96/120 = 4/5, option (4).
+
+Q 8 | mat | Coordinate Geometry
+A rod of length eight units moves such that its ends A and B always lie on the lines x − y + 2 = 0 and y + 2 = 0, respectively. If the locus of the point P, that divides the rod AB internally in the ratio 2 : 1 is 9(x² + αy² + βxy + γx + 28y) − 76 = 0, then α − β − γ is equal to :
+(1) 21
+(2) 22
+(3) 23
+(4) 24
+= 3
+~ Take A = (a, a + 2) and B = (b, −2); AB = 8 gives (a − b)² + (a + 4)² = 64. P = (A + 2B)/3 = (h, k) gives k = (a − 2)/3, h = (a + 2b)/3, so a = 3k + 2 and b = (3h − 3k − 2)/2, hence a − b = 3(3k − h + 2)/2 and a + 4 = 3(k + 2). Substituting: 9(3k − h + 2)² + 36(k + 2)² = 256, which expands to 9h² + 117k² − 54hk − 36h + 252k − 76 = 0 = 9(h² + 13k² − 6hk − 4h + 28k) − 76. So α = 13, β = −6, γ = −4 and α − β − γ = 13 + 6 + 4 = 23, option (3).
+
+Q 9 | mat | Coordinate Geometry
+The length of the chord of the ellipse x²/4 + y²/2 = 1, whose mid-point is (1, 1/2), is :
+(1) √15
+(2) (1/3)√15
+(3) (5/3)√15
+(4) (2/3)√15
+= 4
+~ The chord with given mid-point is T = S₁: x(1)/4 + y(1/2)/2 = 1/4 + 1/8, i.e. x + y = 3/2. Substituting y = 3/2 − x into x² + 2y² = 4 gives 6x² − 12x + 1 = 0, so (x₁ − x₂)² = (x₁ + x₂)² − 4x₁x₂ = 4 − 2/3 = 10/3. With slope −1, length = √2 · √(10/3) = √(20/3) = (2/3)√15, option (4).
+
+Q 10 | mat | Coordinate Geometry
+Let the shortest distance from (a, 0), a > 0, to the parabola y² = 4x be 4. Then the equation of the circle passing through the point (a, 0) and the focus of the parabola, and having its centre on the axis of the parabola is :
+(1) x² + y² − 8x + 7 = 0
+(2) x² + y² − 10x + 9 = 0
+(3) x² + y² − 6x + 5 = 0
+(4) x² + y² − 4x + 3 = 0
+= 3
+~ The normal at (t², 2t) is y = −tx + 2t + t³; it passes through (a, 0) when t² = a − 2. The squared distance from (a, 0) to the foot is (a − t²)² + 4t² = 4 + 4(a − 2) = 4a − 4 = 16, so a = 5 (and a = 5 > 2 makes this the minimum). The circle through (5, 0) and the focus (1, 0) with centre on the x-axis has centre (3, 0), radius 2: (x − 3)² + y² = 4, i.e. x² + y² − 6x + 5 = 0, option (3).
+
+Q 13 | mat | Vector Algebra
+If the square of the shortest distance between the lines (x − 2)/1 = (y − 1)/2 = (z + 3)/(−3) and (x + 1)/2 = (y + 3)/4 = (z + 5)/(−5) is m/n, where m, n are coprime numbers, then m + n is equal to :
+(1) 6
+(2) 9
+(3) 14
+(4) 21
+= 2
+~ Points (2, 1, −3) and (−1, −3, −5), directions b₁ = (1, 2, −3), b₂ = (2, 4, −5). b₁ × b₂ = (−10 + 12, −6 + 5, 4 − 4) = (2, −1, 0), of length √5. The joining vector (−3, −4, −2) dotted with (2, −1, 0) is −6 + 4 = −2, so the shortest distance is 2/√5 and its square is 4/5. m + n = 4 + 5 = 9, option (2).
+
+Q 14 | mat | Calculus
+lim(x→∞) [(2x² − 3x + 5)(3x − 1)^{x/2}] / [(3x² + 5x + 4)√((3x + 2)^x)] is equal to :
+(1) 2e/3
+(2) 2/(3√e)
+(3) 2/√(3e)
+(4) 2e/√3
+= 2
+~ Since √((3x + 2)^x) = (3x + 2)^{x/2}, the limit is lim (2x² − 3x + 5)/(3x² + 5x + 4) × lim ((3x − 1)/(3x + 2))^{x/2}. The first factor → 2/3. For the second (1^∞ form), ((3x − 1)/(3x + 2))^{x/2} = (1 − 3/(3x + 2))^{x/2} → e^{lim (−3/(3x + 2))(x/2)} = e^{−1/2}. So the limit is (2/3)e^{−1/2} = 2/(3√e), option (2).
+
+Q 15 | mat | Calculus
+A spherical chocolate ball has a layer of ice-cream of uniform thickness around it. When the thickness of the ice-cream layer is 1 cm, the ice-cream melts at the rate of 81 cm³/min and the thickness of the ice-cream layer decreases at the rate of 1/(4π) cm/min. The surface area (in cm²) of the chocolate ball (without the ice-cream layer) is :
+(1) 196π
+(2) 128π
+(3) 256π
+(4) 225π
+= 3
+~ Let the chocolate radius be r (fixed) and the thickness h; ice-cream volume V = (4/3)π[(r + h)³ − r³], so dV/dt = 4π(r + h)² dh/dt. At h = 1: −81 = 4π(r + 1)² × (−1/(4π)), giving (r + 1)² = 81 and r = 8. Surface area of the ball = 4πr² = 4π × 64 = 256π, option (3).
+
+Q 16 | mat | Calculus
+If the area of the region {(x, y) : −1 ≤ x ≤ 1, 0 ≤ y ≤ a + e^{|x|} − e^{−x}, a > 0} is (e² + 8e + 1)/e, then the value of a is :
+(1) 5
+(2) 6
+(3) 7
+(4) 8
+= 1
+~ Since e^{|x|} ≥ e^{−x}, the upper boundary is non-negative and the area is ∫₋₁¹ (a + e^{|x|} − e^{−x}) dx = 2a + 2(e − 1) − (e − 1/e) = 2a + e − 2 + 1/e. Setting this equal to (e² + 8e + 1)/e = e + 8 + 1/e gives 2a − 2 = 8, so a = 5, option (1).
+
+Q 17 | mat | Calculus
+Let ∫x³ sin x dx = g(x) + C, where C is the constant of integration. If 8(g(π/2) + g′(π/2)) = απ³ + βπ² + γ, α, β, γ ∈ Z, then α + β − γ equals :
+(1) 55
+(2) 48
+(3) 47
+(4) 62
+= 1
+~ Repeated integration by parts gives g(x) = −x³cos x + 3x²sin x + 6x cos x − 6 sin x, and g′(x) = x³ sin x. At x = π/2: g = 3π²/4 − 6 and g′ = π³/8. So 8(g + g′) = π³ + 6π² − 48, i.e. α = 1, β = 6, γ = −48, and α + β − γ = 1 + 6 + 48 = 55, option (1).
+
+Q 19 | mat | Calculus
+Let x = x(y) be the solution of the differential equation y = (x − y dx/dy) sin(x/y), y > 0 and x(1) = π/2. Then cos(x(2)) is equal to :
+(1) 1 − 2(logₑ2)²
+(2) 2(logₑ2)² − 1
+(3) 2(logₑ2) − 1
+(4) 1 − 2(logₑ2)
+= 2
+~ Homogeneous: put x = vy, dx/dy = v + y dv/dy, so x − y dx/dy = −y² dv/dy. The equation becomes y = −y² (dv/dy) sin v, i.e. sin v dv = −dy/y, so cos v = ln y + c. At y = 1, v = π/2 gives c = 0, so cos(x/y) = ln y. At y = 2: cos(x(2)/2) = ln 2, hence cos(x(2)) = 2cos²(x(2)/2) − 1 = 2(logₑ2)² − 1, option (2).
+
+Q 20 | mat | Vector Algebra
+Let the point A divide the line segment joining the points P(−1, −1, 2) and Q(5, 5, 10) internally in the ratio r : 1 (r > 0). If O is the origin and (OQ⃗ · OA⃗) − (1/5)|OP⃗ × OA⃗|² = 10, then the value of r is :
+(1) 3
+(2) √7
+(3) 7
+(4) 14
+= 3
+~ OA⃗ = (rQ + P)/(r + 1) = ((5r − 1), (5r − 1), (10r + 2))/(r + 1), so OQ⃗ · OA⃗ = (150r + 10)/(r + 1). Also OP⃗ × OA⃗ = r(P × Q)/(r + 1) with P × Q = (−20, 20, 0), |P × Q|² = 800, so (1/5)|OP⃗ × OA⃗|² = 160r²/(r + 1)². The condition × (r + 1)²: (150r + 10)(r + 1) − 160r² = 10(r + 1)², i.e. −10r² + 160r + 10 = 10r² + 20r + 10, so 20r² = 140r and r = 7 (r > 0), option (3).
+
+Q 21 | mat | Functions & Algebra
+(Numerical answer) The roots of the quadratic equation 3x² − px + q = 0 are 10th and 11th terms of an arithmetic progression with common difference 3/2. If the sum of the first 11 terms of this arithmetic progression is 88, then q − 2p is equal to __________.
+= 474
+~ S₁₁ = 11·a₆ = 88 gives a₆ = 8, so a₁₀ = 8 + 4(3/2) = 14 and a₁₁ = 15.5. Sum of roots p/3 = 29.5 gives p = 88.5; product q/3 = 14 × 15.5 = 217 gives q = 651. Hence q − 2p = 651 − 177 = 474.
+
+Q 22 | mat | Functions & Algebra
+(Numerical answer) Let α, β be the roots of the equation x² − ax − b = 0 with Im(α) < Im(β). Let Pₙ = αⁿ − βⁿ. If P₃ = −5√7 i, P₄ = −3√7 i, P₅ = 11√7 i and P₆ = 45√7 i, then |α⁴ + β⁴| is equal to __________.
+= 31
+~ Since α² = aα + b and β² = aβ + b, Pₙ₊₁ = aPₙ + bPₙ₋₁. Dividing by √7 i: P₅: 11 = −3a − 5b and P₆: 45 = 11a − 3b; solving gives b = −4, a = 3. So α + β = 3, αβ = −b = 4, α² + β² = 9 − 8 = 1, and α⁴ + β⁴ = (α² + β²)² − 2(αβ)² = 1 − 32 = −31. Hence |α⁴ + β⁴| = 31.
+
+Q 23 | mat | Functions & Algebra
+(Numerical answer) The number of ways, 5 boys and 4 girls can sit in a row so that either all the boys sit together or no two boys sit together, is __________.
+= 17280
+~ All boys together: treat them as one block with the 4 girls, 5! arrangements, times 5! inside the block = 14400. No two boys together: arrange the 4 girls (4! ways), leaving 5 gaps for the 5 boys, 5! ways = 2880. The two cases cannot overlap, so the total is 14400 + 2880 = 17280.
+
+Q 24 | mat | Probability & Statistics
+(Numerical answer) The variance of the numbers 8, 21, 34, 47, . . ., 320 is __________.
+= 8788
+~ The numbers form an AP with first term 8 and common difference 13; 320 = 8 + 13(n − 1) gives n = 25 terms. Variance is unchanged by shifting and scales by d², and the variance of 1, 2, …, n is (n² − 1)/12. So variance = 13² × (625 − 1)/12 = 169 × 52 = 8788.
+
+Q 25 | mat | Coordinate Geometry
+(Numerical answer) The focus of the parabola y² = 4x + 16 is the centre of the circle C of radius 5. If the values of λ, for which C passes through the point of intersection of the lines 3x − y = 0 and x + λy = 4, are λ₁ and λ₂, λ₁ < λ₂, then 12λ₁ + 29λ₂ is equal to __________.
+= 15
+~ y² = 4(x + 4) has vertex (−4, 0) and a = 1, so the focus/centre is (−3, 0). The lines meet at x = 4/(1 + 3λ), y = 3x. On the circle: (x + 3)² + 9x² = 25 gives 5x² + 3x − 8 = 0, so x = 1 or x = −8/5. x = 1 gives 1 + 3λ = 4, λ = 1; x = −8/5 gives 1 + 3λ = −5/2, λ = −7/6. So λ₁ = −7/6, λ₂ = 1 and 12λ₁ + 29λ₂ = −14 + 29 = 15.
+
+Q 27 | phy | Mechanics
+The energy of a system is given as E(t) = α³ e^(−βt), where t is the time and β = 0.3 s⁻¹. The errors in the measurement of α and t are 1.2% and 1.6%, respectively. At t = 5 s, maximum percentage error in the energy is :
+(1) 6%
+(2) 4%
+(3) 11.6%
+(4) 8.4%
+= 1
+~ Take logs: ln E = 3 ln α − βt, so ΔE/E = 3(Δα/α) + βΔt. The α term gives 3 × 1.2% = 3.6%. Δt = 1.6% of 5 s = 0.08 s, so βΔt = 0.3 × 0.08 = 0.024 = 2.4%. Maximum error = 3.6% + 2.4% = 6%, option (1).
+
+Q 28 | phy | Mechanics
+A ball having kinetic energy KE, is projected at an angle of 60° from the horizontal. What will be the kinetic energy of ball at the highest point of its flight ?
+(1) (KE)/2
+(2) (KE)/8
+(3) (KE)/16
+(4) (KE)/4
+= 4
+~ At the highest point only the horizontal velocity u cos 60° = u/2 remains. Kinetic energy ∝ v², so it becomes KE × cos²60° = KE × 1/4 = (KE)/4, option (4).
+
+Q 29 | phy | Mechanics
+A circular disk of radius R meter and mass M kg is rotating around the axis perpendicular to the disk. An external torque is applied to the disk such that θ(t) = 5t² − 8t, where θ(t) is the angular position of the rotating disc as a function of time t. How much power is delivered by the applied torque, when t = 2 s ?
+(1) 8 MR²
+(2) 60 MR²
+(3) 72 MR²
+(4) 108 MR²
+= 2
+~ ω = dθ/dt = 10t − 8 = 12 rad/s at t = 2 s, and α = d²θ/dt² = 10 rad/s². With I = MR²/2 about the central perpendicular axis, τ = Iα = 5MR². Power P = τω = 5MR² × 12 = 60 MR², option (2).
+
+Q 30 | phy | Mechanics
+If a satellite orbiting the Earth is 9 times closer to the Earth than the Moon, what is the time period of rotation of the satellite? Given rotational time period of Moon = 27 days and gravitational attraction between the satellite and the moon is neglected.
+(1) 27 days
+(2) 3 days
+(3) 81 days
+(4) 1 day
+= 4
+~ Kepler's third law: T² ∝ r³, so T_s = T_m (r_s/r_m)^(3/2) = 27 × (1/9)^(3/2) = 27 × 1/27 = 1 day, option (4).
+
+Q 32 | phy | Properties of Matter & Thermodynamics
+Water flows in a horizontal pipe whose one end is closed with a valve. The reading of the pressure gauge attached to the pipe is P₁. The reading of the pressure gauge falls to P₂ when the valve is opened. The speed of water flowing in the pipe is proportional to
+(1) P₁ − P₂
+(2) √(P₁ − P₂)
+(3) (P₁ − P₂)²
+(4) (P₁ − P₂)⁴
+= 2
+~ Bernoulli along the horizontal pipe: with the valve closed the water is at rest at pressure P₁; when it flows with speed v, P₁ = P₂ + ½ρv². So v = √(2(P₁ − P₂)/ρ) ∝ √(P₁ − P₂), option (2).
+
+Q 33 | phy | Properties of Matter & Thermodynamics
+Using the given P-V diagram, the work done by an ideal gas along the path ABCD is :
+! img/jm25-23jan-s2-q033.png
+(1) 4 P₀V₀
+(2) −4 P₀V₀
+(3) 3 P₀V₀
+(4) −3 P₀V₀
+= 4
+~ Work = area under each segment with sign of ΔV. A→B (P₀, 2V₀ → 3V₀): +P₀V₀. B→C is isochoric: 0. C→D (2P₀, 3V₀ → V₀): 2P₀ × (−2V₀) = −4P₀V₀. Total W = P₀V₀ − 4P₀V₀ = −3 P₀V₀, option (4).
+
+Q 34 | phy | Properties of Matter & Thermodynamics
+Water of mass m gram is slowly heated to increase the temperature from T₁ to T₂. The change in entropy of the water, given specific heat of water is 1 J kg⁻¹ K⁻¹, is :
+(1) m ln(T₂/T₁)
+(2) m ln(T₁/T₂)
+(3) m(T₂ − T₁)
+(4) zero
+= 1
+~ For slow (reversible) heating dQ = mc dT, so ΔS = ∫ dQ/T = mc ∫(T₁→T₂) dT/T = mc ln(T₂/T₁). With c = 1 this is m ln(T₂/T₁) (in units fixed by the mass unit used), positive since T₂ > T₁; option (1).
+
+Q 37 | phy | Electricity & Magnetism
+A galvanometer having a coil of resistance 30 Ω need 20 mA of current for full-scale deflection. If a maximum current of 3 A is to be measured using this galvanometer, the resistance of the shunt to be added to the galvanometer should be 30/X Ω, where X is
+(1) 149
+(2) 298
+(3) 447
+(4) 596
+= 1
+~ The shunt carries I − I_g = 3 − 0.02 = 2.98 A at the same voltage as the coil: S = I_g G/(I − I_g) = (0.02 × 30)/2.98 = 0.6/2.98 = 30/149 Ω. So X = 149, option (1).
+
+Q 38 | phy | Electricity & Magnetism
+Two charges 7 μc and −4 μc are placed at (−7 cm, 0, 0) and (7 cm, 0, 0) respectively. Given, ε₀ = 8.85 × 10⁻¹² C² N⁻¹ m⁻², the electrostatic potential energy of the charge configuration is :
+(1) −1.2 J
+(2) −1.5 J
+(3) −1.8 J
+(4) −2.0 J
+= 3
+~ Separation r = 14 cm = 0.14 m. U = q₁q₂/(4πε₀r) = 9 × 10⁹ × (7 × 10⁻⁶)(−4 × 10⁻⁶)/0.14 = −0.252/0.14 = −1.8 J, option (3).
+
+Q 39 | phy | Waves & Optics
+A plane electromagnetic wave of frequency 20 MHz travels in free space along the +x direction. At a particular point in space and time, the electric field vector of the wave is E_y = 9.3 V m⁻¹. Then, the magnetic field vector of the wave at that point is
+(1) B_z = 6.2 × 10⁻⁸ T
+(2) B_z = 9.3 × 10⁻⁸ T
+(3) B_z = 3.1 × 10⁻⁸ T
+(4) B_z = 1.55 × 10⁻⁸ T
+= 3
+~ In vacuum B = E/c = 9.3/(3 × 10⁸) = 3.1 × 10⁻⁸ T. E⃗ × B⃗ must point along +x; with E along +y, ŷ × ẑ = x̂, so B is along +z: B_z = 3.1 × 10⁻⁸ T, option (3).
+
+Q 40 | phy | Waves & Optics
+The refractive index of the material of a glass prism is √3. The angle of minimum deviation is equal to the angle of the prism. What is the angle of the prism ?
+(1) 50°
+(2) 58°
+(3) 60°
+(4) 48°
+= 3
+~ μ = sin((A + δm)/2)/sin(A/2) with δm = A gives μ = sin A/sin(A/2) = 2 cos(A/2). So 2 cos(A/2) = √3 → A/2 = 30° → A = 60°, option (3).
+
+Q 41 | phy | Waves & Optics
+The width of one of the two slits in Young's double slit experiment is d while that of the other slit is xd. If the ratio of the maximum to the minimum intensity in the interference pattern on the screen is 9 : 4 then what is the value of x ? (Assume that the field strength varies according to the slit width.)
+(1) 4
+(2) 5
+(3) 3
+(4) 2
+= 2
+~ Field amplitude ∝ slit width, so the amplitudes are a and xa (x > 1). I_max/I_min = ((x + 1)/(x − 1))² = 9/4 → (x + 1)/(x − 1) = 3/2 → 2x + 2 = 3x − 3 → x = 5, option (2).
+
+Q 42 | phy | Waves & Optics
+A concave mirror of focal length f in air is dipped in a liquid of refractive index μ. Its focal length in the liquid will be :
+(1) f/μ
+(2) μf
+(3) f
+(4) f/(μ − 1)
+= 3
+~ A mirror's focal length f = R/2 depends only on its curvature, since reflection does not depend on the refractive index of the surrounding medium. So it stays f in the liquid, option (3).
+
+Q 43 | phy | Modern Physics & Electronics
+In photoelectric effect an em-wave is incident on a metal surface and electrons are ejected from the surface. If the work function of the metal is 2.14 eV and stopping potential is 2V, what is the wavelength of the em-wave ? (Given hc = 1242 eVnm where h is the Planck's constant and c is the speed of light in vaccum.)
+(1) 200 nm
+(2) 300 nm
+(3) 400 nm
+(4) 600 nm
+= 2
+~ Einstein's equation: photon energy E = φ + eV₀ = 2.14 + 2 = 4.14 eV. λ = hc/E = 1242/4.14 = 300 nm, option (2).
+
+Q 44 | phy | Modern Physics & Electronics
+Given below are two statements. One is labelled as Assertion (A) and the other is labelled as Reason (R).
+Assertion (A) : The binding energy per nucleon is found to be practically independent of the atomic number A, for nuclei with mass numbers between 30 and 170.
+Reason (R) : Nuclear force is long range.
+In the light of the above statements, choose the correct answer from the options given below :
+(1) Both (A) and (R) are true and (R) is the correct explanation of (A)
+(2) Both (A) and (R) are true but (R) is NOT the correct explanation of (A)
+(3) (A) is true but (R) is false
+(4) (A) is false but (R) is true
+= 3
+~ The binding energy curve is nearly flat (about 8 MeV per nucleon) for mass numbers 30–170, so (A) is true. This saturation happens because the nuclear force is short-ranged: each nucleon interacts only with its near neighbours. So (R), "long range", is false; option (3).
+
+Q 45 | phy | Modern Physics & Electronics
+What is the current through the battery in the circuit shown below ?
+! img/jm25-23jan-s2-q045.png
+(1) 0.25 A
+(2) 0.5 A
+(3) 1.0 A
+(4) 1.5 A
+= 2
+~ The battery's positive (long) plate is on the left, so current enters the left junction and both diodes point along it: both are forward biased and act as (ideal) closed switches. The two 20 Ω branches are in parallel: R = 10 Ω. I = 5 V/10 Ω = 0.5 A, option (2).
+
+Q 47 | phy | Properties of Matter & Thermodynamics
+(Numerical answer) An air bubble of radius 1.0 mm is observed at a depth of 20 cm below the free surface of a liquid having surface tension 0.095 J/m² and density 10³ kg/m³. The difference between pressure inside the bubble and atmospheric pressure is ______ N/m². (Take g = 10 m/s²)
+= 2190
+~ The liquid pressure at depth h exceeds atmospheric by ρgh = 10³ × 10 × 0.20 = 2000 N/m². An air bubble inside a liquid has one surface, so the inside pressure is higher by 2T/r = 2 × 0.095/(1.0 × 10⁻³) = 190 N/m². Difference = 2000 + 190 = 2190 N/m².
+
+Q 48 | phy | Electricity & Magnetism
+(Numerical answer) A time varying potential difference is applied between the plates of a parallel plate capacitor of capacitance 2.5 μF. The dielectric constant of the medium between the capacitor plates is 1. It produces an instantaneous displacement current of 0.25 mA in the intervening space between the capacitor plates, the magnitude of the rate of change of the potential difference will be ______ Vs⁻¹.
+= 100
+~ Displacement current equals the charging current: I_d = dq/dt = C dV/dt. So dV/dt = I_d/C = (0.25 × 10⁻³)/(2.5 × 10⁻⁶) = 100 V s⁻¹.
+
+Q 49 | phy | Electricity & Magnetism
+(Numerical answer) In a series LCR circuit, a resistor of 300 Ω, a capacitor of 25 nF and an inductor of 100 mH are used. For maximum current in the circuit, the angular frequency of the ac source is ______ × 10⁴ radians s⁻¹.
+= 2
+~ Current is maximum at resonance, ω = 1/√(LC) = 1/√(0.1 × 25 × 10⁻⁹) = 1/√(2.5 × 10⁻⁹) = 1/(5 × 10⁻⁵) = 2 × 10⁴ rad s⁻¹, so the answer is 2 (R does not affect ω).
+
+Q 50 | phy | Electricity & Magnetism
+(Numerical answer) At steady state the charge on the capacitor, as shown in the circuit below, is ______ μC.
+! img/jm25-23jan-s2-q050.png
+= 16
+~ At steady state no current flows through the capacitor, so the 10 Ω and 15 Ω resistors are in series: I = 5/(10 + 15) = 0.2 A. The capacitor is in parallel with the 10 Ω resistor, so V_C = 0.2 × 10 = 2 V. Q = CV = 8 μF × 2 V = 16 μC.
+
+Q 52 | che | Physical Chemistry
+The effect of temperature on spontaneity of reactions are represented as: (ΔH, ΔS, Temperature, Spontaneity) (A) +, −, any T, Non spontaneous; (B) +, +, low T, spontaneous; (C) −, −, low T, Non spontaneous; (D) −, +, any T, spontaneous. The incorrect combinations are:
+(1) (B) and (D) only
+(2) (A) and (C) only
+(3) (B) and (C) only
+(4) (A) and (D) only
+= 3
+~ Use ΔG = ΔH − TΔS. (A) ΔH > 0, ΔS < 0: ΔG > 0 always, non-spontaneous – correct. (B) ΔH > 0, ΔS > 0: ΔG < 0 only at HIGH T, so "spontaneous at low T" is wrong. (C) ΔH < 0, ΔS < 0: ΔG < 0 at LOW T, so "non-spontaneous at low T" is wrong. (D) ΔH < 0, ΔS > 0: always spontaneous – correct. Incorrect: (B) and (C), option (3).
+
+Q 53 | che | Physical Chemistry
+Standard electrode potentials for a few half cells are mentioned below: E°(Cu²⁺/Cu) = 0.34 V, E°(Zn²⁺/Zn) = −0.76 V, E°(Ag⁺/Ag) = 0.80 V, E°(Mg²⁺/Mg) = −2.37 V. Which one of the following cells gives the most negative value of ΔG°?
+(1) Ag | Ag⁺ (1M) || Mg²⁺ (1M) | Mg
+(2) Zn | Zn²⁺ (1M) || Mg²⁺ (1M) | Mg
+(3) Cu | Cu²⁺ (1M) || Ag⁺ (1M) | Ag
+(4) Zn | Zn²⁺ (1M) || Ag⁺ (1M) | Ag
+= 4
+~ ΔG° = −nFE°cell with E°cell = E°(right) − E°(left), and n = 2 for each cell as written. (1) −2.37 − 0.80 = −3.17 V and (2) −2.37 + 0.76 = −1.61 V give positive ΔG°. (3) 0.80 − 0.34 = 0.46 V; (4) 0.80 + 0.76 = 1.56 V. The largest positive E°cell, Zn | Zn²⁺ || Ag⁺ | Ag, gives the most negative ΔG° (≈ −2 × 96500 × 1.56 ≈ −301 kJ), option (4).
+
+Q 54 | che | Physical Chemistry
+When a non-volatile solute is added to the solvent, the vapour pressure of the solvent decreases by 10 mm of Hg. The mole fraction of the solute in the solution is 0.2. What would be the mole fraction of the solvent if decrease in vapour pressure is 20 mm of Hg?
+(1) 0.8
+(2) 0.6
+(3) 0.4
+(4) 0.2
+= 2
+~ Raoult's law: ΔP/P° = x(solute). First case: 10/P° = 0.2, so P° = 50 mm Hg. Second case: x(solute) = 20/50 = 0.4, so x(solvent) = 1 − 0.4 = 0.6, option (2).
+
+Q 56 | che | Physical Chemistry
+Consider the reaction X₂Y(g) ⇌ X₂(g) + (1/2)Y₂(g). The equation representing correct relationship between the degree of dissociation (x) of X₂Y(g) with its equilibrium constant Kp is ______. Assume x to be very very small.
+(1) x = ∛(Kp/p)
+(2) x = ∛(2Kp²/p)
+(3) x = ∛(Kp/(2p))
+(4) x = ∛(2Kp/p)
+= 2
+~ Start with 1 mol X₂Y: at equilibrium X₂Y = 1 − x, X₂ = x, Y₂ = x/2; total = 1 + x/2 ≈ 1 for very small x. Partial pressures ≈ (1)p, xp, (x/2)p. Kp = (xp)(xp/2)^(1/2)/p = x^(3/2) p^(1/2)/√2. Squaring: Kp² = x³p/2, so x = ∛(2Kp²/p), option (2).
+
+Q 57 | che | Physical Chemistry
+Which of the following graphs most appropriately represents a zero order reaction?
+! img/jm25-23jan-s2-q057.png
+(1) Option 1
+(2) Option 2
+(3) Option 3
+(4) Option 4
+= 4
+~ For a zero order reaction rate = k is independent of concentration, so the rate–time graph would be a horizontal line (not (1) or (3)). The integrated law [A] = [A]₀ − kt shows the reactant concentration falling linearly with time; a horizontal concentration line (2) would mean no reaction. Hence the straight line with negative slope in the concentration–time plot, option (4).
+
+Q 58 | che | Physical Chemistry
+pH of water is 7 at 25°C. If water is heated to 80°C, it's pH will:
+(1) Increase
+(2) Decrease
+(3) Remains the same
+(4) H⁺ concentration increases, OH⁻ concentration decreases
+= 2
+~ Self-ionisation H₂O ⇌ H⁺ + OH⁻ is endothermic, so Kw increases on heating (≈ 10⁻¹²·⁶ near 80°C). Pure water stays neutral, [H⁺] = [OH⁻] = √Kw, and both rise together (so (4) is wrong). Larger [H⁺] means pH = −log[H⁺] falls below 7: pH decreases, option (2).
+
+Q 61 | che | Inorganic Chemistry
+Consider the following reactions: K₂Cr₂O₇ —(KOH, −H₂O)→ [A] —(H₂SO₄, −H₂O)→ [B] + K₂SO₄. The products [A] and [B], respectively are:
+(1) K₂CrO₄ and Cr₂O₃
+(2) K₂CrO₄ and CrO
+(3) K₂CrO₄ and K₂Cr₂O₇
+(4) K₂Cr(OH)₆ and Cr₂O₃
+= 3
+~ Dichromate and chromate interconvert with pH (Cr stays +6). In base: K₂Cr₂O₇ + 2KOH → 2K₂CrO₄ + H₂O, so [A] = K₂CrO₄ (yellow). On acidifying: 2K₂CrO₄ + H₂SO₄ → K₂Cr₂O₇ + K₂SO₄ + H₂O, so [B] = K₂Cr₂O₇ (orange), option (3).
+
+Q 62 | che | Inorganic Chemistry
+Match List - I with List - II. List - I: (A) Bronze, (B) Brass, (C) UK silver coin, (D) Stainless steel. List - II: (I) Cu, Ni, (II) Fe, Cr, Ni, C, (III) Cu, Zn, (IV) Cu, Sn. Choose the correct answer from the options given below:
+(1) (A)-(III), (B)-(IV), (C)-(II), (D)-(I)
+(2) (A)-(IV), (B)-(III), (C)-(I), (D)-(II)
+(3) (A)-(III), (B)-(I), (C)-(IV), (D)-(II)
+(4) (A)-(IV), (B)-(II), (C)-(III), (D)-(I)
+= 2
+~ Bronze is copper + tin → (IV). Brass is copper + zinc → (III). UK "silver" coins are cupronickel, copper + nickel → (I). Stainless steel is iron with chromium, nickel and carbon → (II). So A-IV, B-III, C-I, D-II, option (2).
+
+Q 63 | che | Inorganic Chemistry
+Identify the coordination complexes in which the central metal ion has d⁴ configuration. (A) [FeO₄]²⁻ (B) [Mn(CN)₆]³⁻ (C) [Fe(CN)₆]³⁻ (D) Cr₂(O–C(=O)–Me)₄(H₂O)₂ (E) [NiF₆]²⁻. Choose the correct answer from the options given below:
+(1) (B) and (D) only
+(2) (A), (B) and (E) only
+(3) (C) and (E) only
+(4) (B), (C) and (D) only
+= 1
+~ Find oxidation states. (A) Fe(+6): 3d². (B) Mn(+3) (6 CN⁻ = −6, charge −3): 3d⁴. (C) Fe(+3): 3d⁵. (D) chromium(II) acetate dihydrate, Cr(+2): 3d⁴. (E) Ni(+4): 3d⁶. d⁴ ions: (B) and (D), option (1).
+
+Q 64 | che | Inorganic Chemistry
+Identify A, B and C in the given below reaction sequence: A —HNO₃→ Pb(NO₃)₂ —H₂SO₄→ B —[(1) Ammonium acetate, (2) Acetic acid, (3) K₂CrO₄]→ C (Yellow ppt).
+(1) PbCl₂, PbSO₄, PbCrO₄
+(2) PbCl₂, Pb(SO₄)₂, PbCrO₄
+(3) PbS, PbSO₄, Pb(CH₃COO)₂
+(4) PbS, PbSO₄, PbCrO₄
+= 4
+~ In group-II analysis the black PbS precipitate dissolves in hot dilute HNO₃ to give Pb(NO₃)₂, so A = PbS. With H₂SO₄ it gives white PbSO₄ (B). PbSO₄ dissolves in ammonium acetate (as lead acetate), and in acetic acid medium K₂CrO₄ precipitates yellow PbCrO₄ (C). Answer PbS, PbSO₄, PbCrO₄, option (4).
+
+Q 65 | che | Organic Chemistry
+Given below are two statements: Consider the following reaction: R–CO–R + H₂O ⇌ (K) R₂C(OH)₂ (a ketone/aldehyde in equilibrium with its gem-diol hydrate). Statement (I): In the case of formaldehyde (H–CO–H), K is about 2280, due to small substituents, hydration is faster. Statement (II): In the case of trichloro acetaldehyde (H–CO–CCl₃), K is about 2000 due to −I effect of −Cl. In the light of the above statements, choose the correct answer from the options given below:
+(1) Both Statement I and Statement II are true
+(2) Both Statement I and Statement II are false
+(3) Statement I is true but Statement II is false
+(4) Statement I is false but Statement II is true
+= 1
+~ Hydration is favoured when the carbonyl carbon is small/unhindered and electron-poor. Formaldehyde has only H substituents, little steric strain in the sp³ hydrate, so K is very large (~2 × 10³) – Statement I true. In chloral the three Cl atoms withdraw electrons (−I), destabilising the C=O and making it strongly electrophilic, so it forms the stable chloral hydrate with a large K (~2 × 10³) – Statement II true. Option (1).
+
+Q 66 | che | Organic Chemistry
+Match List - I with List - II. List - I (Isomers of C₁₀H₁₄) and List - II (Ozonolysis product) are shown below. Choose the correct answer from the options given below:
+! img/jm25-23jan-s2-q066.png
+(1) (A)-(III), (B)-(II), (C)-(I), (D)-(IV)
+(2) (A)-(II), (B)-(III), (C)-(I), (D)-(IV)
+(3) (A)-(I), (B)-(IV), (C)-(III), (D)-(II)
+(4) (A)-(III), (B)-(IV), (C)-(I), (D)-(II)
+= 4
+~ Ozonolysis cuts every C=C into two C=O, so each diene gives one open-chain tetracarbonyl; ring-fusion carbons become ketones, =CH becomes CHO and a methyl-bearing alkene carbon becomes a methyl ketone. (A) (methyl on CH₂ of the saturated 5-ring) → OHC–CO–CH₂–CH(CH₃)–CH₂–CO–CH₂CH₂–CHO = (III). (B) (2-methyl on the 5-ring C=C) → CH₃CO–CH₂–CO–(CH₂)₄–CO–CHO = (IV). (C) (methyl on the 6-ring) puts the CH₃ next to a CHO → (I). (D) (3-methyl) → CH₃CO–CO–(CH₂)₄–CO–CH₂–CHO = (II). So A-III, B-IV, C-I, D-II, option (4).
+
+Q 67 | che | Organic Chemistry
+The ascending order of relative rate of solvolysis of following compounds is:
+! img/jm25-23jan-s2-q067.png
+(1) (D) < (B) < (A) < (C)
+(2) (C) < (B) < (A) < (D)
+(3) (C) < (D) < (B) < (A)
+(4) (D) < (A) < (B) < (C)
+= 4
+~ Solvolysis goes by SN1, so rate follows carbocation stability. (D) gives a simple secondary alkyl cation – slowest. (A) gives a tertiary alkyl cation – faster. (B) gives a secondary benzylic cation stabilised by resonance with the fused ring – faster still. (C) gives the diphenylmethyl cation, delocalised over two rings – fastest. Order D < A < B < C, option (4).
+
+Q 68 | che | Organic Chemistry
+Identify the products [A] and [B], respectively in the following reaction:
+! img/jm25-23jan-s2-q068.png
+(1) Option 1
+(2) Option 2
+(3) Option 3
+(4) Option 4
+= 4
+~ Chlorobenzene with NaOH at 623 K and 300 atm (Dow process) gives sodium phenoxide, and acidification (H⁺) gives phenol, so [A] = phenol. Oxidation of phenol with acidified Na₂Cr₂O₇ gives p-benzoquinone (cyclohexa-2,5-diene-1,4-dione), so [B] = benzoquinone, option (4).
+
+Q 69 | che | Organic Chemistry
+Given below are two statements: Statement (I): The boiling points of alcohols and phenols increase with increase in the number of C-atoms. Statement (II): The boiling points of alcohols and phenols are higher in comparison to other class of compounds such as ethers, haloalkanes. In the light of the above statements, choose the correct answer from the options given below:
+(1) Both Statement I and Statement II are true
+(2) Both Statement I and Statement II are false
+(3) Statement I is true but Statement II is false
+(4) Statement I is false but Statement II is true
+= 1
+~ More carbon atoms means larger molecules with stronger van der Waals forces, so boiling points rise along a series – Statement I true. Alcohols and phenols have O–H groups that form intermolecular hydrogen bonds, which ethers and haloalkanes of similar mass lack, so their boiling points are higher – Statement II true. Option (1).
+
+Q 70 | che | Organic Chemistry
+The α - Helix and β - Pleated sheet structures of protein are associated with its:
+(1) primary structure
+(2) secondary structure
+(3) tertiary structure
+(4) quaternary structure
+= 2
+~ Primary structure is the amino-acid sequence. The regular folding of the peptide chain held by N–H···O=C hydrogen bonds between backbone groups – the α-helix and the β-pleated sheet – is the secondary structure. Tertiary is the overall 3-D folding and quaternary the arrangement of subunits. Option (2).
+
+Q 71 | che | Physical Chemistry
+(Numerical answer) When 81.0 g of aluminium is allowed to react with 128.0 g of oxygen gas, the mass of aluminium oxide produced in grams is ______. (Nearest integer) Given: Molar mass of Al is 27.0 g mol⁻¹; Molar mass of O is 16.0 g mol⁻¹.
+= 153
+~ Reaction 4Al + 3O₂ → 2Al₂O₃. Moles: Al = 81/27 = 3 mol, O₂ = 128/32 = 4 mol. 3 mol Al needs only 3 × 3/4 = 2.25 mol O₂, so Al is limiting. Al₂O₃ formed = 3/2 = 1.5 mol × 102 g mol⁻¹ = 153 g.
+
+Q 72 | che | Physical Chemistry
+(Numerical answer) The bond dissociation enthalpy of X₂, ΔH°bond, calculated from the given data is ______ kJ mol⁻¹. (Nearest integer) M⁺X⁻(s) → M⁺(g) + X⁻(g), ΔH°lattice = 800 kJ mol⁻¹; M(s) → M(g), ΔH°sub = 100 kJ mol⁻¹; M(g) → M⁺(g) + e⁻(g), ΔH°i = 500 kJ mol⁻¹; X(g) + e⁻(g) → X⁻(g), ΔH°eg = −300 kJ mol⁻¹; M(s) + (1/2)X₂(g) → M⁺X⁻(s), ΔH°f = −400 kJ mol⁻¹. [Given: M⁺X⁻ is a pure ionic compound and X forms a diatomic molecule X₂ in gaseous state]
+= 200
+~ Born–Haber cycle: ΔH°f = ΔH°sub + ΔH°i + (1/2)ΔH°bond + ΔH°eg − ΔH°lattice (lattice given as dissociation, so it is subtracted). −400 = 100 + 500 + (1/2)ΔH°bond − 300 − 800, so (1/2)ΔH°bond = −400 + 500 = 100. ΔH°bond = 200 kJ mol⁻¹.
+
+Q 73 | che | Physical Chemistry
+(Numerical answer) 0.01 mole of an organic compound (X) containing 10% hydrogen, on complete combustion produced 0.9 g H₂O. Molar mass of (X) is ______ g mol⁻¹.
+= 100
+~ Moles of H₂O = 0.9/18 = 0.05 mol, containing 0.10 mol H = 0.10 g hydrogen. This hydrogen is 10% of the mass of X taken, so mass of X = 0.10/0.10 = 1.0 g. Molar mass = 1.0 g/0.01 mol = 100 g mol⁻¹.
+
+Q 74 | che | Organic Chemistry
+(Numerical answer) A compound 'X' absorbs 2 moles of hydrogen and 'X' upon oxidation with KMnO₄ | H⁺ gives CH₃–CO–CH₃, CH₃–CO–OH and CH₃–CO–CH₂CH₂–CO–OH. The total number of σ bonds present in the compound 'X' is ______.
+= 27
+~ Two moles of H₂ means two C=C. Rejoin the oxidative-cleavage fragments: acetone (CH₃)₂C= comes from a tetrasubstituted end, levulinic acid supplies CH₃–C(=)–CH₂CH₂–CH(=) (its COOH carbon was a =CH), and acetic acid comes from =CH–CH₃. So X = (CH₃)₂C=C(CH₃)–CH₂–CH₂–CH=CH–CH₃, C₁₀H₁₈. σ bonds: 9 C–C (open chain of 10 C, one σ in each C=C) + 18 C–H = 27.
+
+Q 75 | che | Organic Chemistry
+(Numerical answer) Consider the following sequence of reactions. Total number of sp³ hybridised carbon atoms in the major product C formed is ______.
+! img/jm25-23jan-s2-q075.png
+= 4
+~ p-Ethoxyaniline is diazotised (NaNO₂/HCl, 0–5°C) to the diazonium salt A. Coupling with phenol in NaOH (then dil. HCl) at the para position gives B = 4-ethoxy-4′-hydroxyazobenzene, C₁₄H₁₄N₂O₂. NaOH then ethyl bromide (Williamson ether synthesis) ethylates the OH: C = 4,4′-diethoxyazobenzene, C₁₆H₁₈N₂O₂. All ring carbons are sp²; only the two –OCH₂CH₃ groups are sp³: 2 × 2 = 4.
+
