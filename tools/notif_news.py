@@ -2487,6 +2487,19 @@ NEW['rpsc-ras-prelims-2026.html'] = dict(   # Anil, 23 Dec 2026 (RPSC RAS added)
     ])
 ASOF_PAGE['rpsc-ras-prelims-2026.html'] = '23 December 2026'
 
+NEW['upsc-homoeopathy-medical-officer-2023.html'] = dict(   # Anil, 25 Dec 2026 (UPSC GDMO (Homoeopathy) & Assistant Professor (Homoeopathy) added); facts from UPSC's archived paper and key on upsc.gov.in
+    exam='upsc-homoeopathy-medical-officer', board='UPSC', site='upsc.gov.in', crumb='Homoeopathy GDMO 2023', faq_asof='25 December 2026',
+    title='UPSC GDMO (Homoeopathy) & Assistant Professor (Homoeopathy) – Paper, Pattern & Answer Key | Learn with Anil',
+    desc="UPSC Combined Recruitment Test (Homoeopathy) for 35 posts of General Duty Medical Officer (Homoeopathy) and Assistant Professor/Lecturer (Homoeopathic Pharmacy, Materia Medica, Organon of Medicine and Repertory), Directorate of AYUSH, Government of NCT of Delhi: the 5 November 2023 paper, UPSC's answer key and the test pattern.",
+    h1='UPSC GDMO (Homoeopathy) & Assistant Professor (Homoeopathy): paper and key',
+    lede='UPSC held the Combined Recruitment Test (Homoeopathy) for 35 posts of General Duty Medical Officer (Homoeopathy) and Assistant Professor/Lecturer (Homoeopathic Pharmacy, Materia Medica, Organon of Medicine and Repertory), Directorate of AYUSH, Government of NCT of Delhi on 5 November 2023 and has published the question paper and answer key in its archives.',
+    pdf='https://www.upsc.gov.in/recruitment-tests/answer-keys/archives/', pdfname='UPSC archived answer keys for recruitment tests, upsc.gov.in',
+    sections=[('Test pattern', 'list', ['Homoeopathy: 150 multiple-choice questions for 300 marks in 2 hours, in English.', "One-third of a question's marks is deducted for each wrong answer.", "UPSC's key dropped no question."])],
+    faqs=[('Where is the UPSC GDMO (Homoeopathy) & Assistant Professor (Homoeopathy) question paper?', "In UPSC's archived question papers for recruitment tests on upsc.gov.in."),
+          ('Where can I practise it?', "On Learn with Anil: the paper's questions with UPSC's official answers and an explanation for each.")])
+ASOF_PAGE['upsc-homoeopathy-medical-officer-2023.html'] = '25 December 2026'
+
+
 NEW['upsc-administrative-officer-2024.html'] = dict(   # Anil, 24 Dec 2026 (UPSC Administrative Officer (DRDO SAO) added); facts from UPSC's archived paper and key on upsc.gov.in
     exam='upsc-administrative-officer', board='UPSC', site='upsc.gov.in', crumb='Administrative Officer GAT 2024', faq_asof='24 December 2026',
     title='UPSC Administrative Officer (DRDO SAO) – Paper, Pattern & Answer Key | Learn with Anil',
