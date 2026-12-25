@@ -4524,7 +4524,7 @@ def mts_text():
 
 # ---------- SSC CHSL (Combined Higher Secondary Level, 10+2): Tier-I 2025 shift papers from SSC's own response sheets ----------
 # Anil, 16 Nov 2026: "SSC CHSL: Tier-1 runs 30 Nov – 31 Dec ... carry on". Sources: candidates' response sheets of CHSL 2025 Tier-I at the answer-key stage
-# (1 July 2024 Shifts 2, 3 and 4, 2 July 2024 Shifts 1-3 (2 July S2 omits Q85, whose keyed option is printed in another font on PW's copy) and 5 July 2024 Shifts 2 and 3, 17 August 2023 Shifts 1-3 via PW's Drive; 13, 18 and 25 November via Prepp's CDN, 25 November Shift 2, 14, 15, 17, 19, 20, 21, 22, 26, 27, 28 and 29 November via PW's Drive; 15 Nov Shift 3, 19 and 21 Nov omit Q1, whose key mark is missing on PW's copy; 27 Nov S1 omits Part C (Q51-75), which on PW's copy is the Shift 2 sheet's), answer = the option SSC marked correct (green, or yellow where the candidate missed it).
+# (1 July 2024 Shifts 2, 3 and 4, 2 July 2024 Shifts 1-4, 3 July 2024 Shifts 1-4 and 4 July 2024 Shift 1 (2 July S2 omits Q85, whose keyed option is printed in another font on PW's copy; 3 July S3 omits Q51, chart cut off; 3 July S4 omits Q76, provisional key wrong; 4 July S1 omits Q50, figure in two options) and 5 July 2024 Shifts 2 and 3, 17 August 2023 Shifts 1-3 via PW's Drive; 13, 18 and 25 November via Prepp's CDN, 25 November Shift 2, 14, 15, 17, 19, 20, 21, 22, 26, 27, 28 and 29 November via PW's Drive; 15 Nov Shift 3, 19 and 21 Nov omit Q1, whose key mark is missing on PW's copy; 27 Nov S1 omits Part C (Q51-75), which on PW's copy is the Shift 2 sheet's), answer = the option SSC marked correct (green, or yellow where the candidate missed it).
 # The sheets print Parts B-D in English and Hindi (SSC's own Hindi); Part A English only. Work files (container only): /home/claude/chsl.
 # 2024: 8 July 2024 Shift 1 = SSC's question paper with SSC's key marked (green tick), via PW's Drive (PW's SSC CHSL previous-year page); English only, Hindi is our translation.
 CHSL_BLURB = ('Tier-I: English Language, General Intelligence, Quantitative Aptitude and General Awareness, 25 questions each: 100 questions, 200 marks, '
@@ -4561,6 +4561,12 @@ CHSL_PAPERS = [
   _chsl('j2s1', '2 July', 1, '9:00 AM', 'chsl-2024-2jul-shift1.txt', year=2024),
   _chsl('j2s2', '2 July', 2, '11:45 AM', 'chsl-2024-2jul-shift2.txt', year=2024),
   _chsl('j2s3', '2 July', 3, '2:30 PM', 'chsl-2024-2jul-shift3.txt', year=2024),
+  _chsl('j2s4', '2 July', 4, '5:15 PM', 'chsl-2024-2jul-shift4.txt', year=2024),
+  _chsl('j3s1', '3 July', 1, '9:00 AM', 'chsl-2024-3jul-shift1.txt', year=2024),
+  _chsl('j3s2', '3 July', 2, '11:45 AM', 'chsl-2024-3jul-shift2.txt', year=2024),
+  _chsl('j3s3', '3 July', 3, '2:30 PM', 'chsl-2024-3jul-shift3.txt', year=2024),
+  _chsl('j3s4', '3 July', 4, '5:15 PM', 'chsl-2024-3jul-shift4.txt', year=2024),
+  _chsl('j4s1', '4 July', 1, '9:00 AM', 'chsl-2024-4jul-shift1.txt', year=2024),
   _chsl('jl8s1', '8 July', 1, '9:00 AM', 'chsl-2024-08jul-shift1.txt', year=2024, key="SSC's answer key as marked on SSC's question paper"),
   _chsl('j5s2', '5 July', 2, '11:45 AM', 'chsl-2024-5jul-shift2.txt', year=2024),
   _chsl('j5s3', '5 July', 3, '2:30 PM', 'chsl-2024-5jul-shift3.txt', year=2024),
