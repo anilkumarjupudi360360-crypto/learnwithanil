@@ -15840,7 +15840,7 @@ def pyq_page(conf, papers, questions):
                     f'{esc(p["held"])} · {p["count"]} questions · {p.get("mins") or p["count"]}-minute timer{esc(note)}', tk=f'paper:{p["id"]} test:{p["id"]}', start=f'{pb}?practice={p["id"]}',
                     start_label='Attempt this paper', alt=pdf)
     allp = ps + sorted(extra, key=lambda p: (-p['year'], p['id']))
-    others = [(x, h) for x, h in PAY.get('exam_links', []) if x != seo and h.strip('/') not in MOCKONLY | {'tgpsc-endowment-officer'}]   # SBI PO / IBPS SO have no PYQs page
+    others = [(x, h) for x, h in PAY.get('exam_links', []) if x != seo and h.strip('/') not in MOCKONLY | {'tgpsc-endowment-officer', 'prometric-nursing-exam'}]   # SBI PO / IBPS SO have no PYQs page
     sample = free_sample(conf, papers, questions)
     course = (f'<section class="course"><div class="chead"><div><p class="ck">🔒 All-in-One Pass · one pass for every exam, mock test &amp; book</p>'
               f'<h2>Every previous paper, one pass</h2>'
