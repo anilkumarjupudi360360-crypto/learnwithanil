@@ -645,7 +645,7 @@ def _pre_paper(y, gs):
 
 
 PRE_PAPERS = [_pre_paper(y, gs) for y in range(2026, 2017, -1) for gs in (True, False)]   # Anil, 16 Nov 2026 06:29: add Prelims back to 2019, a year at a time (2019 now)
-# ChatGPT traffic (Anil, 22 Dec 2026): 2018 GS Paper I added from UPSC's archived scanned booklet (Series A, OCR then checked) with UPSC's final Series A key (scan reproduced by BYJU'S); CSAT 2018 not yet (a missing file is skipped)
+# ChatGPT traffic (Anil, 22 Dec 2026): 2018 GS Paper I added from UPSC's archived scanned booklet (Series A, OCR then checked) with UPSC's final Series A key (scan reproduced by BYJU'S); CSAT 2018 added 25 Dec 2026 from UPSC's archived scanned booklet (Series A, CYRF-S-TXLD; OCR then checked against the scan) with UPSC's final Series A key (BYJU'S scan of the key)
 PRE_SUBJECTS = [
   ('ih',  'History & Culture', 'history-culture', ['Ancient India', 'Medieval India', 'Modern India & Freedom Struggle', 'Art & Culture']),
   ('geo', 'Geography', 'geography', ['Physical Geography', 'Indian Geography', 'World Geography']),
