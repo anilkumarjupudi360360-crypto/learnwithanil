@@ -6337,7 +6337,7 @@ RRB_OA_SUBJECTS = [   # IBPS RRB Office Assistant (Clerk) Prelims: Reasoning 40 
 BANK_SUBJ_HI = {'eng': 'अंग्रेज़ी भाषा', 'qa': 'संख्यात्मक अभियोग्यता', 'rea': 'तर्कशक्ति', 'pkit': 'व्यावसायिक ज्ञान: आईटी अधिकारी',
                 'pkag': 'व्यावसायिक ज्ञान: कृषि क्षेत्र अधिकारी', 'pkhr': 'व्यावसायिक ज्ञान: मानव संसाधन अधिकारी', 'pkmk': 'व्यावसायिक ज्ञान: विपणन अधिकारी'}
 NOTESONLY = {'tgfsl-computers': 'Live · 16 free chapters + book'}   # exams with notes/books and no MCQ papers (TG FSL Computers: descriptive exam; Anil, 23 Dec 2026: "pls place this exam and book live all other exams")
-MOCKONLY = {'sbi-po', 'ibps-so', 'ibps-rrb', 'haryana-cet-group-d', 'tgpsc-mpso-aso', 'tgpsc-eo', 'nabard-grade-a'}   # exams with a mock series and no previous papers on the site
+MOCKONLY = {'sbi-po', 'ibps-so', 'ibps-rrb', 'haryana-cet-group-d', 'tgpsc-mpso-aso', 'tgpsc-eo', 'nabard-grade-a', 'fmge', 'gulf-nursing'}   # exams with a mock series and no previous papers on the site
 def mo_nopub(conf):   # why a mock-only exam has no previous papers (conf 'nopub'; default: the board does not publish them), 20 Dec 2026
     return conf.get('nopub') or f"{conf['board']} does not publish its question papers, and the memory-based papers online are coaching institutes' write-ups"
 def mo_sec_limit(mk):   # sectional tests: the real section limit where the pack has one (bank exams: pmins), else a share of the full time
@@ -6571,6 +6571,78 @@ NB_SUBJ_HI = {'rea': 'तर्कशक्ति', 'eng': 'अंग्रे�
               'ga': 'सामान्य जागरूकता', 'esi': 'आर्थिक और सामाजिक मुद्दे', 'ard': 'कृषि और ग्रामीण विकास'}
 
 
+# ---------- FMGE (NBEMS Foreign Medical Graduate Examination) and Gulf Prometric nursing exams: mock tests only ----------
+# Anil, 25 Dec 2026 ("which exam we add to attract these [US$] payments fast?" -> FMGE and Gulf nurse licensing; "pls add them").
+# Neither NBEMS nor the Gulf regulators publish papers, so these are original Learn with Anil mocks: FMGE in the NBEMS blueprint
+# (300 Q, 1 mark each, no negative marking, pass 150) and the Gulf Registered Nurse exams (150 Q, 3 h; SNLE/Kuwait area weights
+# Fundamentals 20%, Adult 40%, Maternal-Child 30%, Management 10%). Private source /home/claude/mocksrc; sealed src/fmge-mocks/ and
+# src/gulf-nursing-mocks/; ids "bk-" (All-in-One Pass: Rs 149 in India, US$5 for phones outside India).
+FMGE_SUBJECTS = [(k, t, s, [t]) for k, t, s in [
+  ('ana', 'Anatomy', 'anatomy'), ('phy', 'Physiology', 'physiology'), ('bio', 'Biochemistry', 'biochemistry'),
+  ('pat', 'Pathology', 'pathology'), ('mic', 'Microbiology', 'microbiology'), ('pha', 'Pharmacology', 'pharmacology'),
+  ('fmt', 'Forensic Medicine', 'forensic-medicine'), ('med', 'Medicine', 'medicine'), ('psy', 'Psychiatry', 'psychiatry'),
+  ('der', 'Dermatology & STD', 'dermatology'), ('rth', 'Radiotherapy', 'radiotherapy'), ('sur', 'General Surgery', 'surgery'),
+  ('ans', 'Anaesthesiology', 'anaesthesiology'), ('ort', 'Orthopaedics', 'orthopaedics'), ('rad', 'Radiodiagnosis', 'radiodiagnosis'),
+  ('obg', 'Obstetrics & Gynaecology', 'obstetrics-gynaecology'), ('ped', 'Paediatrics', 'paediatrics'),
+  ('psm', 'Community Medicine', 'community-medicine'), ('oph', 'Ophthalmology', 'ophthalmology'), ('ent', 'ENT', 'ent')]]
+FMGE_SUBJ_HI = {'ana': 'शरीर रचना विज्ञान', 'phy': 'शरीर क्रिया विज्ञान', 'bio': 'जैव रसायन', 'pat': 'विकृति विज्ञान', 'mic': 'सूक्ष्मजीव विज्ञान',
+                'pha': 'औषध विज्ञान', 'fmt': 'विधि चिकित्सा', 'med': 'मेडिसिन', 'psy': 'मनोरोग विज्ञान', 'der': 'त्वचा रोग', 'rth': 'रेडियोथेरेपी',
+                'sur': 'सर्जरी', 'ans': 'एनेस्थीसिया', 'ort': 'अस्थि रोग', 'rad': 'रेडियोडायग्नोसिस', 'obg': 'प्रसूति एवं स्त्री रोग', 'ped': 'बाल रोग',
+                'psm': 'सामुदायिक चिकित्सा', 'oph': 'नेत्र रोग', 'ent': 'कान, नाक, गला'}
+GRN_SUBJECTS = [(k, t, s, [t]) for k, t, s in [
+  ('fun', 'Nursing Fundamentals', 'nursing-fundamentals'), ('adu', 'Adult Nursing', 'adult-nursing'),
+  ('mch', 'Maternal-Child Nursing', 'maternal-child-nursing'), ('mgt', 'Management & Leadership', 'nursing-management')]]
+GRN_SUBJ_HI = {'fun': 'नर्सिंग के मूल सिद्धांत', 'adu': 'वयस्क नर्सिंग', 'mch': 'मातृ एवं शिशु नर्सिंग', 'mgt': 'प्रबंधन और नेतृत्व'}
+
+
+def FAQ_FMGE(total, npapers):
+    return [
+      ('Are there FMGE previous year question papers on Learn with Anil?',
+       'No, and none can be published: NBEMS does not release FMGE question papers or an official answer key. The "recall" papers online are '
+       'coaching write-ups, so Learn with Anil does not copy them. This page has Learn with Anil\'s own Sanjeevani FMGE mock tests in the NBEMS '
+       'blueprint, with an explanation for every answer.'),
+      ('What is the FMGE exam pattern?',
+       '300 single-best-answer multiple-choice questions, one mark each, in two parts of 150 held on the same day; each part has three timed '
+       'sections of 50 questions in 50 minutes. There is no negative marking, and the pass mark is 150 out of 300. The exam is in English only.'),
+      ('How many questions come from each subject in FMGE?',
+       'NBEMS\'s blueprint: Anatomy 17, Physiology 17, Biochemistry 17, Pathology 13, Microbiology 13, Pharmacology 13, Forensic Medicine 10; '
+       'Medicine 33, General Surgery 32, Obstetrics & Gynaecology 30, Community Medicine 30, Paediatrics 15, Ophthalmology 15, ENT 15; and 5 each '
+       'from Psychiatry, Dermatology & STD, Radiotherapy, Anaesthesiology, Orthopaedics and Radiodiagnosis. Every Sanjeevani FMGE mock follows it.'),
+      ('When is the next FMGE?',
+       'NBEMS now holds FMGE three times a year. The October 2026 session was held on 31 October 2026. The session that was set for 9 January 2027 '
+       'has been moved to a later date in January or February 2027; NBEMS will notify the new date and the application window on natboard.edu.in.'),
+      ('How much do the FMGE mock tests cost?',
+       'They are in the All-in-One Pass: ₹149 for 12 months, or US$5 if your phone number is outside India (for students still abroad in Russia, '
+       'Kyrgyzstan, Kazakhstan, Georgia, Uzbekistan, the Philippines, China and elsewhere). The pass opens every exam and mock series on Learn with Anil.'),
+      ('Can I take one subject at a time?',
+       'Yes. Each mock is a full 300-question FMGE, and every section (pre-clinical, para-clinical, medicine, surgery, OBG and paediatrics, '
+       'community medicine with eye and ENT) can also be taken on its own as a sectional test, with your score and subject-wise analysis.'),
+    ]
+
+
+def FAQ_GRN(total, npapers):
+    return [
+      ('Which exams are these nursing mock tests for?',
+       'The Registered Nurse licensing exams of the Gulf: DHA (Dubai), DOH (Abu Dhabi), MOHAP (UAE), the Saudi Nursing Licensure Exam (SCFHS), '
+       'DHP Qatar (formerly QCHP), Kuwait MOH and OMSB Oman, usually called "the Prometric exam". Each regulator sets its own paper, but all of them '
+       'test the same four areas, which the Seva Gulf RN mocks follow.'),
+      ('What is the pattern of the Prometric nursing exam?',
+       'For DHA the Registered Nurse exam (RNT0312) has 150 multiple-choice questions in 3 hours, with a 50% pass mark. DHP Qatar is also 150 '
+       'questions in 3 hours with a 50% cut score, and Kuwait 150 questions in 170 minutes. The Saudi SNLE is different: 200 questions in two parts '
+       'of 100, scored on a scale. Check your regulator\'s current guideline before you book, as these can change.'),
+      ('What does the exam cover?',
+       'Nursing fundamentals (infection control, medication safety and dosage calculation, fluids, wound care, BLS), adult medical-surgical, critical '
+       'care and mental health nursing, maternal and child nursing, and management and leadership (delegation, ethics, law, quality). Each mock has '
+       'Fundamentals 30, Adult Nursing 60, Maternal-Child 45 and Management 15, the 20/40/30/10 split the SNLE and Kuwait exams publish.'),
+      ('Are these real Prometric questions?',
+       'No. The regulators do not publish their papers, so these are new questions written by Learn with Anil in the exam\'s style and level, each with '
+       'an explanation, not copied from recall papers or question banks.'),
+      ('How much do the nursing mock tests cost?',
+       'They are in the All-in-One Pass: US$5 for 12 months if your phone number is outside India (nurses already working in the Gulf), or ₹149 with '
+       'an Indian number. The pass opens every exam and mock series on Learn with Anil.'),
+    ]
+
+
 def FAQ_NABARD(total, npapers):
     return [
       ('Are there NABARD Grade A previous year question papers on Learn with Anil?',
@@ -6658,6 +6730,33 @@ def bank_confs():
                        'development and climate, each chapter with an explanation, fact tables, an exam hook and practice questions.'),
            notes_line='NABARD Grade A Current Affairs 2026: banking, economy, agriculture, rural development and climate, with 56 practice questions.',
            notes_tile='1 Learn with Anil book for NABARD Grade A: Current Affairs 2026 for the GA, ESI and ARD merit sections.'),
+      dict(id='fmge', dir='fmge', src='fmge', key='fmge', name='FMGE', short='FMGE', seo='FMGE', mockonly=True,
+           slugp='fmge', papers=[], subjects=FMGE_SUBJECTS, faq=FAQ_FMGE, board='NBEMS', l2=L2_HI, pb='/fmge/',
+           keyname="Learn with Anil's answer key", keyshort="Learn with Anil's answer key",
+           hi_name='एफएमजीई (विदेशी चिकित्सा स्नातक परीक्षा)', hi_paper='मॉक टेस्ट', subj_te=FMGE_SUBJ_HI,
+           title='FMGE Mock Test 2027 – Full-Length 300 Q in the NBEMS Blueprint, for Foreign Medical Graduates | Learn with Anil',
+           h1='FMGE mock tests <em>in the NBEMS blueprint.</em>',
+           aka='Foreign Medical Graduate Examination (FMGE screening test) by NBEMS: 300 MCQs in two parts of 150, one mark each, no negative marking, pass 150; Anatomy, Physiology and Biochemistry 17 each, Medicine 33, Surgery 32, OBG 30, Community Medicine 30.',
+           aka_short='Foreign Medical Graduate Examination (NBEMS screening test)',
+           l2line='एफएमजीई (विदेशी चिकित्सा स्नातक परीक्षा) के मॉक टेस्ट — 300 प्रश्न, NBEMS के विषयवार ब्लूप्रिंट में, हर उत्तर की व्याख्या के साथ (प्रश्न अंग्रेज़ी में)।',
+           desc=lambda t: ('FMGE mock tests by Learn with Anil (Sanjeevani FMGE series): full 300-question tests in the NBEMS subject blueprint, no negative marking, '
+                           'with an explanation for every answer and sectional tests, in the All-in-One Pass (₹149, or US$5 for students abroad).'),
+           eyebrow='NBEMS · Foreign Medical Graduate Examination · mock tests',
+           papers_note='NBEMS does not publish FMGE question papers, so this page has Learn with Anil\'s own mock tests, not previous papers.'),
+      dict(id='gulf-nursing', dir='prometric-nursing-exam', src='gulf-nursing', key='gulf-nursing', name='Gulf Prometric Nursing Exam (DHA, DOH, SNLE, Qatar)',
+           short='Prometric Nursing', seo='Prometric Nursing Exam', mockonly=True,
+           slugp='prometric-nursing-exam', papers=[], subjects=GRN_SUBJECTS, faq=FAQ_GRN, board='Gulf health regulators', l2=L2_HI, pb='/prometric-nursing-exam/',
+           keyname="Learn with Anil's answer key", keyshort="Learn with Anil's answer key",
+           hi_name='खाड़ी देशों की नर्स लाइसेंस परीक्षा (प्रोमेट्रिक)', hi_paper='मॉक टेस्ट', subj_te=GRN_SUBJ_HI,
+           title='Prometric Exam for Nurses – DHA, DOH, MOHAP, Saudi SNLE, Qatar Registered Nurse Mock Test, 150 Q | Learn with Anil',
+           h1='Gulf nurse licensing mock tests <em>for the Prometric exam.</em>',
+           aka='Registered Nurse licensing exams of the Gulf (Prometric / Pearson VUE): DHA Dubai RNT0312, DOH Abu Dhabi, MOHAP UAE, Saudi SNLE (SCFHS), DHP Qatar, Kuwait MOH and OMSB Oman; Fundamentals, Adult Nursing, Maternal-Child Nursing, Management & Leadership.',
+           aka_short='Gulf Registered Nurse licensing exams (DHA, DOH, MOHAP, SNLE, DHP Qatar, Kuwait, Oman)',
+           l2line='खाड़ी देशों (दुबई, अबू धाबी, सऊदी, क़तर, कुवैत, ओमान) की रजिस्टर्ड नर्स लाइसेंस परीक्षा के मॉक टेस्ट — 150 प्रश्न, 3 घंटे (प्रश्न अंग्रेज़ी में)।',
+           desc=lambda t: ('Prometric nursing exam mock tests by Learn with Anil (Seva Gulf RN series) for DHA, DOH, MOHAP, the Saudi SNLE, Qatar, Kuwait and Oman: '
+                           '150 questions in 3 hours, explanation for every answer, in the All-in-One Pass (US$5 for nurses abroad, ₹149 in India).'),
+           eyebrow='DHA · DOH · MOHAP · SCFHS · DHP Qatar · Kuwait · Oman · Registered Nurse mock tests',
+           papers_note='The Gulf regulators do not publish their nursing exam papers, so this page has Learn with Anil\'s own mock tests, not previous papers.'),
     ]
 
 
@@ -9330,6 +9429,8 @@ def exam_terms(e, cat):
     if 'amvi' in e['id']: words += ['amvi', 'motor vehicle inspector', 'mvi', 'rto', 'transport department', 'automobile engineering', 'automobile']
     if e['id'] == 'sbi-po': words += ['sbi', 'state bank', 'state bank of india', 'po', 'probationary officer', 'bank po', 'banking', 'bank exam', 'sbi po mock test']
     if e['id'] == 'ibps-so': words += ['ibps', 'so', 'specialist officer', 'it officer', 'agriculture field officer', 'afo', 'hr officer', 'personnel officer', 'marketing officer', 'banking', 'bank exam', 'ibps so mock test']
+    if e['id'] == 'fmge': words += ['fmge', 'fmge mock test', 'foreign medical graduate examination', 'nbems', 'screening test', 'mci screening', 'nmc', 'mbbs abroad', 'russia mbbs', 'kyrgyzstan', 'kazakhstan', 'georgia', 'uzbekistan', 'philippines', 'china mbbs', 'fmge previous year question paper', 'fmge questions', 'anatomy', 'physiology', 'pathology', 'pharmacology', 'medicine', 'surgery', 'obg', 'psm', 'community medicine']
+    if e['id'] == 'gulf-nursing': words += ['prometric', 'prometric exam for nurses', 'dha', 'dha exam', 'haad', 'doh', 'mohap', 'moh uae', 'snle', 'scfhs', 'saudi prometric', 'qchp', 'dhp qatar', 'kuwait moh', 'omsb', 'oman', 'bahrain nhra', 'gulf nurse', 'staff nurse abroad', 'registered nurse exam', 'nursing licensing exam', 'nclex', 'dubai nurse']
     if e['id'] == 'nabard-grade-a': words += ['nabard', 'grade a', 'assistant manager', 'rdbs', 'rural development banking service', 'esi', 'ard', 'economic and social issues', 'agriculture and rural development', 'nabard grade a mock', 'nabard prelims', 'rajbhasha']
     if e['id'] == 'ibps-rrb': words += ['ibps', 'rrb', 'regional rural bank', 'gramin bank', 'grameena bank', 'clerk', 'office assistant', 'multipurpose', 'rrb clerk', 'rrb po', 'officer scale', 'banking', 'bank exam', 'ibps rrb mock test', 'आरआरबी', 'क्लर्क']
     if e['id'] == 'karnataka-fda-sda': words += ['kea', 'karnataka examinations authority', 'kpsc', 'fda', 'sda', 'first division assistant', 'second division assistant', 'fda sda', 'karnataka fda', 'karnataka sda', 'group c', 'group-c', 'junior assistant', 'gp secretary', 'accounts assistant', 'warden', 'karnataka', 'kannada', 'general kannada', 'kalyana karnataka', 'hyderabad karnataka', 'legislative council', 'vidhana parishat', 'klc', 'assistant', 'kea sda', 'kea fda 2025', 'ಎಫ್‌ಡಿಎ', 'ಎಸ್‌ಡಿಎ', 'ಪ್ರಥಮ ದರ್ಜೆ ಸಹಾಯಕ', 'ದ್ವಿತೀಯ ದರ್ಜೆ ಸಹಾಯಕ', 'ಸಾಮಾನ್ಯ ಕನ್ನಡ']
@@ -9840,7 +9941,7 @@ EXAM_PHOTO = {   # one free-licence photo per live exam (Wikimedia Commons; Anil
 }
 # Exams that reuse another exam's tile photo (same picture and credit; files copied in src/static). Anil, 24 Dec 2026 ("ok" to the tile-photo task).
 for _d, _s in {'ap-high-court': 'appsc-group-2', 'ap-lawcet': 'appsc-group-2', 'ap-eapcet': 'appsc-group-2', 'tg-lawcet': 'tgpsc-group-4',
-               'jkssb-junior-assistant': 'jkssb-je-civil', 'kfd-beat-forester': 'upsc-ifos', 'keam': 'kerala-psc', 'htet': 'ap-tet', 'jee-advanced': 'ap-eapcet', 'gate': 'ap-eapcet', 'wbjee': 'ap-eapcet', 'jee-main': 'ap-eapcet', 'clat': 'ap-lawcet', 'upsc-drugs-inspector': 'upsc-cms', 'ib-dcio-tech': 'upsc-ese', 'dgca-ado': 'upsc-ese', 'esic-nursing-officer': 'upsc-cms', 'upsc-data-processing-assistant': 'upsc-ese', 'upsc-ayurveda-medical-officer': 'upsc-cms', 'esic-junior-engineer': 'upsc-ese', 'dgca-air-safety-officer': 'upsc-ese', 'upsc-adco-investigator': 'upsc-epfo', 'upsc-geology-recruitment': 'upsc-geo', 'upsc-chemist-recruitment': 'upsc-ese', 'upsc-msme-assistant-director': 'upsc-epfo', 'upsc-assistant-director-cost': 'upsc-epfo', 'upsc-gdmo-delhi': 'upsc-cms', 'upsc-scientist-b-civil': 'upsc-ese', 'cpwd-architect': 'upsc-ese', 'upsc-administrative-officer': 'upsc-epfo', 'upsc-homoeopathy-medical-officer': 'upsc-cms'}.items():
+               'jkssb-junior-assistant': 'jkssb-je-civil', 'kfd-beat-forester': 'upsc-ifos', 'keam': 'kerala-psc', 'htet': 'ap-tet', 'jee-advanced': 'ap-eapcet', 'gate': 'ap-eapcet', 'wbjee': 'ap-eapcet', 'jee-main': 'ap-eapcet', 'clat': 'ap-lawcet', 'upsc-drugs-inspector': 'upsc-cms', 'fmge': 'upsc-cms', 'gulf-nursing': 'upsc-cms', 'ib-dcio-tech': 'upsc-ese', 'dgca-ado': 'upsc-ese', 'esic-nursing-officer': 'upsc-cms', 'upsc-data-processing-assistant': 'upsc-ese', 'upsc-ayurveda-medical-officer': 'upsc-cms', 'esic-junior-engineer': 'upsc-ese', 'dgca-air-safety-officer': 'upsc-ese', 'upsc-adco-investigator': 'upsc-epfo', 'upsc-geology-recruitment': 'upsc-geo', 'upsc-chemist-recruitment': 'upsc-ese', 'upsc-msme-assistant-director': 'upsc-epfo', 'upsc-assistant-director-cost': 'upsc-epfo', 'upsc-gdmo-delhi': 'upsc-cms', 'upsc-scientist-b-civil': 'upsc-ese', 'cpwd-architect': 'upsc-ese', 'upsc-administrative-officer': 'upsc-epfo', 'upsc-homoeopathy-medical-officer': 'upsc-cms'}.items():
     EXAM_PHOTO.setdefault(_d, EXAM_PHOTO[_s])
 
 
@@ -14227,6 +14328,40 @@ MOCK_PACKS = {
   # Anil, 16 Nov 2026: "IBPS RRB Clerk: prelims on 6, 12 and 13 Dec ... carry on". IBPS publishes no papers, so (as for SBI PO / IBPS SO) Learn with
   # Anil's own Office Assistant Prelims mocks: Reasoning 40 (25 min) + Numerical Ability 40 (20 min), English and Hindi, writer + checker agents,
   # puzzles brute-force verified. Private source /home/claude/rrbm (container only); sealed files src/ibps-rrb-mocks/; ids "bk-" (All-in-One Pass).
+  # Anil, 25 Dec 2026: FMGE and Gulf nurse mocks for students abroad (US$5 pass). Names chosen by Claude: "Sanjeevani FMGE", "Seva Gulf RN".
+  'fmge': dict(id='bk-fmgmk', name='Sanjeevani FMGE', price=149, src='fmge-mocks', dir='fmge', langs='English',
+               title='Sanjeevani FMGE – Full-Length FMGE Mock Test Series in the NBEMS Blueprint (300 Q)',
+               summary='Full-length FMGE mock tests: 300 single-best-answer questions in the NBEMS subject blueprint (pre-clinical 51, para-clinical 49, '
+                       'clinical 200), one mark each with no negative marking, with an explanation for every answer. Every section can also be taken on its own.',
+               about=['New questions written by Learn with Anil for this series, not copied from coaching banks or recall papers. NBEMS does not release FMGE '
+                      'papers, so these are mock tests, not PYQs.',
+                      'Each mock has exactly the NBEMS marks per subject: Anatomy, Physiology and Biochemistry 17 each; Pathology, Microbiology and '
+                      'Pharmacology 13 each; Forensic Medicine 10; Medicine 33, Surgery 32, OBG 30, Community Medicine 30, Paediatrics, Ophthalmology and ENT 15 '
+                      'each; and 5 each from Psychiatry, Dermatology, Radiotherapy, Anaesthesiology, Orthopaedics and Radiodiagnosis. Indian programmes and '
+                      'the new criminal laws (BNS, BNSS, BSA) are used where FMGE asks about them.',
+                      'Every question was checked by a second reviewer who solved it blind. The real exam has no negative marking and a pass mark of 150, so '
+                      'answer every question; your score, accuracy and subject-wise analysis come after each mock.'],
+               mocks=[dict(id=f'bk-fmgmk-{i}', name=f'Mock {i}', qn=300, mins=300, live=(i <= 1),
+                           parts=[('pre', 'Anatomy, Physiology & Biochemistry', ['ana', 'phy', 'bio']),
+                                  ('para', 'Pathology, Microbiology, Pharmacology & Forensic Medicine', ['pat', 'mic', 'pha', 'fmt']),
+                                  ('med', 'Medicine & Allied', ['med', 'psy', 'der', 'rth']),
+                                  ('sur', 'Surgery & Allied', ['sur', 'ans', 'ort', 'rad']),
+                                  ('obg', 'Obstetrics, Gynaecology & Paediatrics', ['obg', 'ped']),
+                                  ('psm', 'Community Medicine, Ophthalmology & ENT', ['psm', 'oph', 'ent'])])
+                      for i in range(1, 11)]),
+  'gulf-nursing': dict(id='bk-gnmk', name='Seva Gulf RN', price=149, src='gulf-nursing-mocks', dir='prometric-nursing-exam', langs='English',
+               title='Seva Gulf RN – Registered Nurse Mock Test Series for the DHA, DOH, MOHAP, SNLE, Qatar, Kuwait and Oman Prometric Exams',
+               summary='Full-length Gulf Registered Nurse mock tests: 150 single-best-answer questions in 3 hours (Fundamentals 30, Adult Nursing 60, '
+                       'Maternal-Child Nursing 45, Management & Leadership 15), with an explanation for every answer. Every section can also be taken on its own.',
+               about=['New questions written by Learn with Anil for this series, in the style of the Prometric nursing exams: priority, safety, delegation, '
+                      'patient teaching and drug calculations, with lab values in SI units. The regulators do not publish their papers, so these are mock tests.',
+                      'The four areas follow the 20/40/30/10 split that the Saudi SNLE and Kuwait exams publish; DHA, DOH, MOHAP and DHP Qatar test the same '
+                      'areas. Standards are international (WHO, AHA 2025, CDC), not one country\'s law.',
+                      'Every question was checked by a second reviewer who solved it blind. Your score, accuracy and area-wise analysis come after each mock.'],
+               mocks=[dict(id=f'bk-gnmk-{i}', name=f'Mock {i}', qn=150, mins=180, live=(i <= 1),
+                           parts=[('fun', 'Nursing Fundamentals', ['fun']), ('adu', 'Adult Nursing', ['adu']),
+                                  ('mch', 'Maternal-Child Nursing', ['mch']), ('mgt', 'Management & Leadership', ['mgt'])])
+                      for i in range(1, 11)]),
   # Anil, 23 Dec 2026: "start test series...upload first test" for NABARD Grade A (Prelims 1 Feb 2027). Name chosen by Claude: "Grameen Grade A".
   # Each mock = the full Phase I (200 Q / 120 min). Private source /home/claude/nbm; sealed src/nabard-grade-a-mocks/; ids "bk-" (All-in-One Pass).
   'nabard-grade-a': dict(id='bk-nbmk', name='Grameen Grade A', price=149, src='nabard-grade-a-mocks', dir='nabard-grade-a', langs='English &amp; Hindi',
@@ -15139,6 +15274,8 @@ EXAM_CLOCK = {   # exam id: (exam name, date or None, where the date comes from)
   'rrb-ntpc': ('RRB NTPC 2026 CBT-1 (CEN 06/2026 and 07/2026)', '2026-12-23', 'RRB\'s notices of 1 and 8 December 2026 (tentative schedule): graduate CBT-1 (CEN 06/2026) on 23, 24, 28, 29, 30 and 31 December 2026; undergraduate CBT-1 (CEN 07/2026) on 2, 4, 5, 6, 7, 8, 9 and 11 January 2027. The exam city slip comes about 10 days before each date. (The 2026 papers on this page are from the previous cycle, CEN 06/2025 and 07/2025, whose exams were held in 2026.)'),
   'ssc-mts': ('SSC MTS & Havaldar 2026 Computer Based Examination', None, 'SSC Calendar 2026 had the MTS notice on 30 June 2026; it was postponed and SSC has not published the MTS 2026 notice or exam date yet.'),
   'ssc-chsl': ('SSC CHSL 2026 Tier-I computer-based exam', '2026-11-30', 'SSC CHSL 2026 notice (7 September 2026, 2,536 posts): Tier-I is being held from 30 November to 31 December 2026.'),
+  'fmge': ('FMGE (January/February 2027 session)', None, 'NBEMS notice (29 August 2026): the FMGE set for 9 January 2027 moves to a later date in January or February 2027, to be notified on natboard.edu.in; FMGE is now held three times a year.'),
+  'gulf-nursing': ('Gulf Registered Nurse exam (Prometric)', None, 'There is no fixed date: you book your own slot with Prometric (DHA, MOHAP, SCFHS, DHP Qatar, Kuwait, OMSB) or Pearson VUE (DOH Abu Dhabi) after the regulator approves your eligibility.'),
   'nabard-grade-a': ('NABARD Grade A (Assistant Manager) Phase I – Prelims', '2027-02-01', 'NABARD Advt. No. 06/Grade A/2026-27 (23 December 2026): Phase I online exam on 1 February 2027, Phase II on 14 March 2027.'),
   'ibps-rrb': ('IBPS RRB Office Assistant (Clerk) Prelims 2026 (CRP RRBs-XV)', '2026-12-06', 'IBPS CRP RRBs-XV schedule: Office Assistant Prelims on 6, 12 and 13 December 2026, Mains on 30 January 2027.'),
   'upsc-epfo': ('UPSC EPFO APFC Recruitment Test 2026', '2026-12-20', 'UPSC Special Advertisement 52/2026 (80 APFC posts): pen-and-paper Recruitment Test on 20 December 2026.'),
