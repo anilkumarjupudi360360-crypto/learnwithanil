@@ -2487,6 +2487,19 @@ NEW['rpsc-ras-prelims-2026.html'] = dict(   # Anil, 23 Dec 2026 (RPSC RAS added)
     ])
 ASOF_PAGE['rpsc-ras-prelims-2026.html'] = '23 December 2026'
 
+NEW['upsc-legal-recruitment-2023.html'] = dict(   # Anil, 25 Dec 2026 (UPSC Public Prosecutor (CBI & NIA) added); facts from UPSC's archived paper and key on upsc.gov.in
+    exam='upsc-legal-recruitment', board='UPSC', site='upsc.gov.in', crumb='Public Prosecutor (Law) 2023', faq_asof='25 December 2026',
+    title='UPSC Public Prosecutor (CBI & NIA) – Paper, Pattern & Answer Key | Learn with Anil',
+    desc="UPSC Combined Recruitment Test (Law) for 105 posts: Public Prosecutor in CBI (48) and NIA (23), Assistant Public Prosecutor in CBI (7), Prosecutor (12) and Assistant Director (Corporate Law) (13) in SFIO, and Legal Officer in DGCA (2): the 17 December 2023 paper, UPSC's answer key and the test pattern.",
+    h1='UPSC Public Prosecutor (CBI & NIA): paper and key',
+    lede='UPSC held the Combined Recruitment Test (Law) for 105 posts: Public Prosecutor in CBI (48) and NIA (23), Assistant Public Prosecutor in CBI (7), Prosecutor (12) and Assistant Director (Corporate Law) (13) in SFIO, and Legal Officer in DGCA (2) on 17 December 2023 and has published the question paper and answer key in its archives.',
+    pdf='https://www.upsc.gov.in/recruitment-tests/answer-keys/archives/', pdfname='UPSC archived answer keys for recruitment tests, upsc.gov.in',
+    sections=[('Test pattern', 'list', ['Law: 120 multiple-choice questions for 300 marks in 2 hours, in English.', "One-third of a question's marks is deducted for each wrong answer.", "UPSC's key dropped 1 question (Q52 of Series A)."])],
+    faqs=[('Where is the UPSC Public Prosecutor (CBI & NIA) question paper?', "In UPSC's archived question papers for recruitment tests on upsc.gov.in."),
+          ('Where can I practise it?', "On Learn with Anil: the paper's questions with UPSC's official answers and an explanation for each.")])
+ASOF_PAGE['upsc-legal-recruitment-2023.html'] = '25 December 2026'
+
+
 NEW['upsc-geophysics-recruitment-2023.html'] = dict(   # Anil, 25 Dec 2026 (UPSC Assistant Geophysicist (GSI) added); facts from UPSC's archived paper and key on upsc.gov.in
     exam='upsc-geophysics-recruitment', board='UPSC', site='upsc.gov.in', crumb='Asst Geophysicist 2023', faq_asof='25 December 2026',
     title='UPSC Assistant Geophysicist (GSI) – Paper, Pattern & Answer Key | Learn with Anil',
