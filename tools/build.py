@@ -3533,13 +3533,16 @@ CARC_PAPERS = [
   dict(id='arch24', file='deputy-architect-2024.txt', year=2024, stage='Recruitment Test', short='CPWD Deputy Architect 2024', kwname='UPSC CPWD Deputy Architect 2024',
        title='UPSC CPWD Deputy Architect Recruitment Test 2024 Question Paper with Answers (Official Key)', notif='Advt. 13/2023 · Series A · official key', held='11 August 2024',
        key="UPSC's official answer key", fmt='mcq', slug='upsc-cpwd-deputy-architect-2024-question-paper-with-answers', blurb='Architecture paper of the UPSC Recruitment Test for 53 posts of Deputy Architect in CPWD: architectural design and theory, history of architecture, building materials and construction, structures and building services, urban planning, landscape, and professional practice and codes (120 questions, 300 marks, 2 hours, one-third negative marking).', mins=120),
+  dict(id='aar23', file='assistant-architect-2023.txt', year=2023, stage='Recruitment Test', short='CPWD Assistant Architect 2023', kwname='UPSC CPWD Assistant Architect 2023',
+       title='UPSC CPWD Assistant Architect Recruitment Test 2023 Question Paper with Answers (Official Key)', notif='Advt. 19/2022 · Series A · official key', held='19 August 2023',
+       key="UPSC's official answer key", fmt='mcq', slug='upsc-cpwd-assistant-architect-2023-question-paper-with-answers', blurb='Architecture paper of the UPSC Recruitment Test for 13 posts of Assistant Architect in CPWD (Advt. 19/2022): architectural design, colour and form, history of architecture, building materials and construction, structures and building services, planning, landscape, and codes and practice (120 questions, 300 marks, 2 hours, one-third negative marking).', mins=120),
 ]
 
 
 def FAQ_CARC(total, npapers):
     return [
       ('Where can I get the UPSC CPWD Deputy Architect question paper with answers?',
-       f'This page has the Recruitment Test (Architecture) for 53 posts of Deputy Architect in the Central Public Works Department (CPWD) of 11 August 2024 (Series A), {total} questions with UPSC\'s official answers and an explanation for each.'),
+       f'This page has {npapers} UPSC Architecture recruitment tests for the Central Public Works Department (CPWD): Deputy Architect (53 posts, 11 August 2024) and Assistant Architect (13 posts, 19 August 2023), both Series A, {total} questions with UPSC\'s official answers and an explanation for each.'),
       ('Are the answers official?', 'Yes. Every answer is from UPSC\'s answer key for the test. The explanations are written by Learn with Anil.'),
       ('What is the UPSC CPWD Deputy Architect exam pattern?', "A 120-question multiple-choice Architecture paper for 300 marks in 2 hours, with one-third of a question's marks deducted for a wrong answer."),
     ]
@@ -8538,10 +8541,10 @@ def exam_confs():
            title='UPSC CPWD Deputy Architect Question Paper with Answers (Official Key) | Learn with Anil',
            h1='UPSC CPWD Deputy Architect question paper <em>with answers and explanations.</em>', aka='UPSC Recruitment Test for Deputy Architect in the Central Public Works Department (CPWD), Ministry of Housing and Urban Affairs.', aka_short='UPSC Recruitment Test for Deputy Architect, CPWD',
            l2line='यूपीएससी सीपीडब्ल्यूडी उप वास्तुकार भर्ती परीक्षा का प्रश्न पत्र, यूपीएससी की आधिकारिक उत्तर कुंजी और व्याख्या के साथ (अंग्रेज़ी में)।',
-           desc=lambda t: (f"UPSC CPWD Deputy Architect question paper with answers: {t:,} questions of the 11 August 2024 Recruitment Test with UPSC's official key "
+           desc=lambda t: (f"UPSC CPWD Deputy Architect & Assistant Architect question papers with answers: {t:,} questions of the 2024 and 2023 Recruitment Tests with UPSC's official key "
                            f"and an explanation for each; practice and timed tests."),
            eyebrow='UPSC · Recruitment Test · CPWD',
-           papers_note="The paper is UPSC's archived question booklet (Series A) with every answer from UPSC's official answer key. Questions are in English."),
+           papers_note="The papers are UPSC's archived question booklets (Series A) with every answer from UPSC's official answer key. Questions are in English."),
       dict(id='upsc-administrative-officer', dir='upsc-administrative-officer', src='upsc-administrative-officer', key='upsc-aog', name='UPSC Administrative Officer (DRDO SAO & others)', short='Administrative Officer', seo='UPSC Administrative Officer (DRDO SAO)',
            slugp='upsc-administrative-officer', papers=UAOG_PAPERS, subjects=UAOG_SUBJECTS, faq=FAQ_UAOG, board='UPSC', l2=L2_HI, pb='/upsc-administrative-officer/',
            keyname="UPSC's official answer key", keyshort="UPSC's official key", hi_name='यूपीएससी प्रशासनिक अधिकारी', hi_paper='प्रश्न पत्र',
