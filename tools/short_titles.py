@@ -38,6 +38,8 @@ EXAM_HOME_TITLES = {
     'tgpsc-mpso-aso': 'TGPSC MPSO / ASO Mock Test 2026 (Ganana Test Series)',
     'tgpsc-eo': 'TGPSC Endowment EO Mock Test 2026 (Telugu & English)',
     'nabard-grade-a': 'NABARD Grade A Mock Test 2027 – Phase I Prelims, 200 Q',
+    'fmge': 'FMGE Mock Test 2027 – 300 Q in the NBEMS Blueprint',
+    'gulf-nursing': 'Prometric Exam for Nurses – DHA, DOH, SNLE, Qatar Mock Test',
     'ibps-rrb': 'IBPS RRB Clerk Mock Test 2026 – Prelims & Mains, English & Hindi',
     'ibps-so': 'IBPS SO Mock Test 2026 – Prelims Mocks, English & Hindi',
     'jkssb-je-civil': 'JKSSB JE Civil Previous Year Question Papers with Answers',

@@ -126,6 +126,11 @@
    "id": "hr",
    "name": "HSSC & Haryana",
    "desc": "HSSC CET Group D and Group C, Haryana Police and HTET"
+  },
+  {
+   "id": "med",
+   "name": "Medical & Nursing Licensing",
+   "desc": "FMGE for foreign medical graduates and the Gulf nurse licensing (Prometric) exams"
   }
  ],
  "exams": [
@@ -1816,6 +1821,22 @@
    "t": "CTET",
    "n": "Central Teacher Eligibility Test (Paper I & II)",
    "live": "ctet/"
+  },
+  {
+   "id": "fmge",
+   "cat": "med",
+   "b": "NBEMS",
+   "t": "FMGE",
+   "n": "Foreign Medical Graduate Examination",
+   "live": "fmge/"
+  },
+  {
+   "id": "gulf-nursing",
+   "cat": "med",
+   "b": "DHA · SCFHS · DHP",
+   "t": "Prometric Nursing Exam",
+   "n": "Gulf Registered Nurse (DHA, DOH, MOHAP, SNLE, Qatar, Kuwait, Oman)",
+   "live": "prometric-nursing-exam/"
   }
  ],
  "timers": [
