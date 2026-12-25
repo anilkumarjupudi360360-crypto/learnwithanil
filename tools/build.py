@@ -6755,6 +6755,7 @@ def bank_confs():
            desc=lambda t: ('FMGE mock tests by Learn with Anil (Sanjeevani FMGE series): full 300-question tests in the NBEMS subject blueprint, no negative marking, '
                            'with an explanation for every answer and sectional tests, in the All-in-One Pass (₹149, or US$5 for students abroad).'),
            eyebrow='NBEMS · Foreign Medical Graduate Examination · mock tests',
+           nopub="NBEMS does not publish FMGE question papers or an official answer key, and the 'recall' papers online are coaching write-ups",
            papers_note='NBEMS does not publish FMGE question papers, so this page has Learn with Anil\'s own mock tests, not previous papers.'),
       dict(id='gulf-nursing', dir='prometric-nursing-exam', src='gulf-nursing', key='gulf-nursing', name='Gulf Prometric Nursing Exam (DHA, DOH, SNLE, Qatar)',
            short='Prometric Nursing', seo='Prometric Nursing Exam', mockonly=True,
@@ -6769,6 +6770,7 @@ def bank_confs():
            desc=lambda t: ('Prometric nursing exam mock tests by Learn with Anil (Seva Gulf RN series) for DHA, DOH, MOHAP, the Saudi SNLE, Qatar, Kuwait and Oman: '
                            '150 questions in 3 hours, explanation for every answer, in the All-in-One Pass (US$5 for nurses abroad, ₹149 in India).'),
            eyebrow='DHA · DOH · MOHAP · SCFHS · DHP Qatar · Kuwait · Oman · Registered Nurse mock tests',
+           nopub="The Gulf regulators (DHA, DOH, MOHAP, SCFHS, DHP Qatar, Kuwait MOH, OMSB) do not publish their nursing exam papers, and the 'recall' questions online are coaching write-ups",
            papers_note='The Gulf regulators do not publish their nursing exam papers, so this page has Learn with Anil\'s own mock tests, not previous papers.'),
     ]
 
@@ -8822,8 +8824,8 @@ def main():
             _mk = MOCK_PACKS[conf['id']]
             _live = list(dict.fromkeys(m.get('group', m['name']) for m in _mk['mocks'] if m['live']))
             _all = list(dict.fromkeys(m.get('group', m['name']) for m in _mk['mocks']))
-            HERO_P = (f'<p>{esc(_mk["title"])}: new questions by Learn with Anil in the real exam pattern, with an explanation for every answer, in English and {esc(conf["l2"]["name"])}. '
-                      f'{esc(conf["papers_note"])} Take a full mock or one section at a time, with one ₹149 All-in-One Pass for every exam on the site.</p>')
+            HERO_P = (f'<p>{esc(_mk["title"])}: new questions by Learn with Anil in the real exam pattern, with an explanation for every answer, ' + ('in English (as in the real exam). ' if _mk.get('langs') == 'English' else f'in English and {esc(conf["l2"]["name"])}. ') +
+                      f'{esc(conf["papers_note"])} Take a full mock or one section at a time, with one ₹149 All-in-One Pass for every exam on the site' + (' (US$5 if your phone number is outside India)' if conf['id'] in ('fmge', 'gulf-nursing') else '') + '.</p>')
             FIG12 = (f'      <div class="figure"><div class="v">{len(_live)}/{len(_all)}</div><div class="k">Mock tests released</div></div>\n'
                      f'      <div class="figure"><div class="v">{len(_mk["mocks"][0]["parts"])}</div><div class="k">Sections, each also as a sectional test</div></div>\n')
         if conf.get('ncert'): HERO_P, FIG12 = _ncert().hero(conf, papers, questions)   # NCERT: chapters, not previous papers
@@ -14362,7 +14364,7 @@ MOCK_PACKS = {
                                   ('obg', 'Obstetrics, Gynaecology & Paediatrics', ['obg', 'ped']),
                                   ('psm', 'Community Medicine, Ophthalmology & ENT', ['psm', 'oph', 'ent'])])
                       for i in range(1, 11)]),
-  'gulf-nursing': dict(id='bk-gnmk', name='Seva Gulf RN', price=149, src='gulf-nursing-mocks', dir='prometric-nursing-exam', langs='English',
+  'gulf-nursing': dict(id='bk-gnrmk', name='Seva Gulf RN', price=149, src='gulf-nursing-mocks', dir='prometric-nursing-exam', langs='English',
                title='Seva Gulf RN – Registered Nurse Mock Test Series for the DHA, DOH, MOHAP, SNLE, Qatar, Kuwait and Oman Prometric Exams',
                summary='Full-length Gulf Registered Nurse mock tests: 150 single-best-answer questions in 3 hours (Fundamentals 30, Adult Nursing 60, '
                        'Maternal-Child Nursing 45, Management & Leadership 15), with an explanation for every answer. Every section can also be taken on its own.',
@@ -14371,7 +14373,7 @@ MOCK_PACKS = {
                       'The four areas follow the 20/40/30/10 split that the Saudi SNLE and Kuwait exams publish; DHA, DOH, MOHAP and DHP Qatar test the same '
                       'areas. Standards are international (WHO, AHA 2025, CDC), not one country\'s law.',
                       'Every question was checked by a second reviewer who solved it blind. Your score, accuracy and area-wise analysis come after each mock.'],
-               mocks=[dict(id=f'bk-gnmk-{i}', name=f'Mock {i}', qn=150, mins=180, live=(i <= 1),
+               mocks=[dict(id=f'bk-gnrmk-{i}', name=f'Mock {i}', qn=150, mins=180, live=(i <= 1),
                            parts=[('fun', 'Nursing Fundamentals', ['fun']), ('adu', 'Adult Nursing', ['adu']),
                                   ('mch', 'Maternal-Child Nursing', ['mch']), ('mgt', 'Management & Leadership', ['mgt'])])
                       for i in range(1, 11)]),
@@ -15987,7 +15989,7 @@ def inapp_mocks(conf, papers):
     l2, mk = conf['l2'], MOCK_PACKS.get(conf['id'])
     if conf.get('mockonly'):   # SBI PO / IBPS SO: the mock series only
         return (pack + '<h2>How the mock test works</h2><ul>'
-                f'<li>Questions appear in English and {esc(l2["name"])} (the English Language section in English only). Switch language with the buttons at the top.</li>'
+                + (f'<li>Questions are in English only, as in the real exam.</li>' if MOCK_PACKS.get(conf['id'], {}).get('langs') == 'English' else f'<li>Questions appear in English and {esc(l2["name"])} (the English Language section in English only). Switch language with the buttons at the top.</li>') +
                 '<li><b>Start</b> is the exam-style test: answer, mark for review, and see your score with every answer and explanation when you submit.</li>'
                 '<li>The green <b>TIMER</b> switch at the top turns the timer off and on again. The timer also pauses while you are away from the test.</li>'
                 '<li>When you finish you get your score, accuracy and a topic-wise analysis, with the correct answer and an explanation for every question.</li>'
@@ -15997,7 +15999,7 @@ def inapp_mocks(conf, papers):
             + '<h2>How the mock test works</h2><ul>'
             + (f'<li>{esc(conf["l2_line"])} Switch language with the buttons at the top.</li>' if conf.get('l2_line') else
                f'<li>Questions appear in English and {esc(l2["name"])} as printed. Switch language with the buttons at the top.</li>' if not conf.get('mockonly') else
-               f'<li>Questions appear in English and {esc(l2["name"])} (the English Language section in English only). Switch language with the buttons at the top.</li>') +
+               (f'<li>Questions are in English only, as in the real exam.</li>' if MOCK_PACKS.get(conf['id'], {}).get('langs') == 'English' else f'<li>Questions appear in English and {esc(l2["name"])} (the English Language section in English only). Switch language with the buttons at the top.</li>')) +
             '<li><b>Start</b> is the exam-style test: answer, mark for review, and see your score with every answer and explanation when you submit.</li>'
             '<li>The green <b>TIMER</b> switch at the top turns the timer off and on again. The timer also pauses while you are away from the test.</li>'
             '<li>When you finish you get your score, accuracy and a topic-wise analysis, with the correct answer and an explanation for every question. Wrong answers go to your Mistakes notebook.</li>'
@@ -16443,11 +16445,12 @@ def mock_page(conf, papers, questions):
     pack, rows, info = mock_parts(conf, papers)
     if conf.get('mockonly'):   # SBI PO / IBPS SO: the mock series only
         # not the exam home's title ('… Mock Test 2026 – …', tools/short_titles.py); l2: Hindi for the banking/HSSC series, Telugu for Ganana MPSO-ASO (20 Dec 2026)
+        _langs = 'in English' if MOCK_PACKS.get(conf['id'], {}).get('langs') == 'English' else f'in English and {l2["name"]}'
         title = fit(65, f'{seo} Mock Test Series 2026 – Full-length Mocks with Answers', f'{seo} Mock Test Series 2026 – Full-length Mocks', f'{seo} Mock Test Series 2026')
-        desc = fit(155, f'{seo} mock test series 2026: {on} of {alln} full-length mocks live, in English and {l2["name"]}, with a score and an explanation for every answer{_pass}',
-                   f'{seo} mock test series 2026: {on} of {alln} full-length mocks live, in English and {l2["name"]}, every answer explained{_pass}')
+        desc = fit(155, f'{seo} mock test series 2026: {on} of {alln} full-length mocks live, {_langs}, with a score and an explanation for every answer{_pass}',
+                   f'{seo} mock test series 2026: {on} of {alln} full-length mocks live, {_langs}, every answer explained{_pass}')
         body = (pack + '<h2>How the mock test works</h2><ul>'
-                f'<li>Questions appear in English and {esc(l2["name"])} (the English Language section in English only). Switch language with the buttons at the top.</li>'
+                + (f'<li>Questions are in English only, as in the real exam.</li>' if MOCK_PACKS.get(conf['id'], {}).get('langs') == 'English' else f'<li>Questions appear in English and {esc(l2["name"])} (the English Language section in English only). Switch language with the buttons at the top.</li>') +
                 '<li><b>Start</b> is the exam-style test: answer, mark for review, and see your score with every answer and explanation when you submit.</li>'
                 '<li>When you finish you get your score, accuracy and a topic-wise analysis, with the correct answer and an explanation for every question.</li>'
                 f'<li>Every mock opens with the All-in-One Pass (one pass for every exam on the site, 12 months). Register once with your phone number.</li></ul>'
