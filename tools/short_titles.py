@@ -62,6 +62,7 @@ EXAM_HOME_TITLES = {
     'osssc-lab-technician': 'OSSSC Lab Technician Previous Year Question Paper with Answers',
     'rajasthan-cet': 'Rajasthan CET Previous Year Question Papers with Answers',
     'rajasthan-rssb': 'Rajasthan Patwari, LDC, VDO & 4th Grade Previous Year Papers with Answers',
+    'upsc-homoeopathy-medical-officer': 'UPSC GDMO (Homoeopathy) & Assistant Professor (Homoeopathy) Question Paper with Answers',
     'upsc-administrative-officer': 'UPSC Administrative Officer (DRDO SAO) Question Paper with Answers',
     'cpwd-architect': 'UPSC CPWD Deputy Architect Question Paper with Answers',
     'upsc-scientist-b-civil': 'UPSC Scientist B (Civil Engineering) Question Paper with Answers',
