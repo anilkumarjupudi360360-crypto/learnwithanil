@@ -4201,6 +4201,10 @@ KLP_SUBJECTS = [
 
 def FAQ_KLP(total, npapers):
     return [
+      ('Can I practise Kerala PSC papers from the Gulf or abroad?',
+       'Yes. Every paper on this page works on any phone or computer anywhere, with the questions and explanations in Malayalam and English. The All-in-One Pass is '
+       '₹149 with an Indian number, or US$5 if your phone number is outside India (for example in the UAE, Saudi Arabia, Qatar, Oman, Kuwait or Bahrain). Kerala PSC '
+       'exams themselves are held only in Kerala, so plan your leave for the exam date on your admission ticket.'),
       ('Where can I get Kerala PSC previous year question papers with answers?',
        f'This page has {total} questions from {npapers} Kerala PSC OMR papers of 2026: the Degree Level Preliminary (048/2026, 16 May), four Last '
        'Grade Servants, Storeman and LDC SSLC-level Preliminary papers (066/2026, 18 July; 072/2026 and 073/2026, 1 August; 080/2026, 22 August), the Peon / Watchman / LGS test (062/2026, 1 July), the Village Field Assistant test (094/2026, 31 October), the Special Branch Assistant (SBCID) test (093/2026, 28 October), the Police Constable / Woman '
@@ -11491,7 +11495,7 @@ def llms_txt(loaded, grand):
          f'a short explanation for every question, and online practice: question-by-question practice with a timer, timed tests, '
          f'subject-wise (sectional) tests and topic-wise quizzes. Made by Jupudi Anil Kumar, a civil-services educator in Hyderabad.', '',
          'Key facts:',
-         f'- {grand:,} questions from the official papers of {len(exams)} exams: ' + ', '.join(c['name'] for c in exams) + '.',
+         f'- {grand:,} questions from the official papers of {len([c for c in exams if c["id"] not in MOCKONLY])} exams: ' + ', '.join(c['name'] for c in exams if c['id'] not in MOCKONLY) + '. Mock tests only (no official papers exist or are published): ' + ', '.join(c['name'] for c in exams if c['id'] in MOCKONLY) + '.',
          '- Answers come only from the official keys published by the recruiting body (APPSC, TSLPRB/TGPRB, UPSC, TSPSC/TGPSC). '
          'For a few old APPSC papers (Group 1 2019 and 2023, Group 2 2019) APPSC printed only the correct answer; there the other three options are written by Learn with Anil and labelled.',
          '- Languages: English with Telugu for APPSC, TS Police and TGPSC exams; English with Hindi for UPSC exams.',
@@ -15502,7 +15506,7 @@ EXAM_NOTIF = {
     'ts-police-si': 'ts-police-si-exam-date-hall-ticket-2026.html', 'ts-police-constable': 'ts-police-constable-exam-date-hall-ticket-2026.html',
     # and new pages for the six exams that had none (tools/notif_news.py, 16 Nov 2026)
     'upsc-ifos': 'upsc-ifos-2027-notification.html', 'appsc-aso': 'appsc-aso-notification-2026.html', 'tgpsc-group-1': 'tgpsc-group-1-notification-2026.html',
-    'tgpsc-group-2': 'tgpsc-group-2-notification-2026.html', 'sbi-po': 'sbi-po-2026-notification.html', 'ibps-so': 'ibps-so-2026-notification.html', 'ibps-rrb': 'ibps-rrb-clerk-2026-notification.html',
+    'tgpsc-group-2': 'tgpsc-group-2-notification-2026.html', 'sbi-po': 'sbi-po-2026-notification.html', 'fmge': 'fmge-2027-exam-date-pattern-syllabus.html', 'gulf-nursing': 'prometric-exam-for-nurses-dha-doh-snle-qatar.html', 'ibps-so': 'ibps-so-2026-notification.html', 'ibps-rrb': 'ibps-rrb-clerk-2026-notification.html',
     'wbpsc-ido': 'wbpsc-ido-notification-2026.html', 'dsssb': 'dsssb-mts-je-notification-2026.html',
     'jkssb-je-civil': 'jkssb-je-civil-notification-2026.html', 'meghalaya-psc': 'meghalaya-psc-notification-2026.html',
     'ap-high-court': 'ap-high-court-notification-2026.html', 'jkssb-junior-assistant': 'jkssb-junior-assistant-result-2026.html', 'kfd-beat-forester': 'karnataka-forest-beat-forester-notification-2026.html', 'kerala-psc': 'kerala-psc-exams-2026.html', 'rajasthan-rssb': 'rajasthan-rssb-exams-2026.html', 'upsc-geophysics-recruitment': 'upsc-geophysics-recruitment-2023.html', 'upsc-homoeopathy-medical-officer': 'upsc-homoeopathy-medical-officer-2023.html', 'upsc-administrative-officer': 'upsc-administrative-officer-2024.html', 'cpwd-architect': 'cpwd-architect-2024.html', 'upsc-scientist-b-civil': 'upsc-scientist-b-civil-2024.html', 'upsc-gdmo-delhi': 'upsc-gdmo-delhi-2023.html', 'upsc-assistant-director-cost': 'upsc-assistant-director-cost-2024.html', 'upsc-msme-assistant-director': 'upsc-msme-assistant-director-2024.html', 'upsc-chemist-recruitment': 'upsc-chemist-recruitment-2023.html', 'upsc-geology-recruitment': 'upsc-geology-recruitment-2023.html', 'upsc-adco-investigator': 'upsc-adco-investigator-2023.html', 'dgca-air-safety-officer': 'dgca-air-safety-officer-2023.html', 'esic-junior-engineer': 'esic-junior-engineer-2023.html', 'upsc-ayurveda-medical-officer': 'upsc-ayurveda-medical-officer-2024.html', 'upsc-data-processing-assistant': 'upsc-data-processing-assistant-2022.html', 'esic-nursing-officer': 'esic-nursing-officer-2024.html', 'dgca-ado': 'dgca-ado-2025.html', 'ib-dcio-tech': 'ib-dcio-tech-2025.html', 'upsc-drugs-inspector': 'upsc-drugs-inspector-2025.html', 'clat': 'clat-2026.html', 'jee-main': 'jee-main-2026.html', 'wbjee': 'wbjee-2026.html', 'gate': 'gate-2026.html', 'jee-advanced': 'jee-advanced-2026.html', 'htet': 'htet-2024.html', 'keam': 'keam-2026.html', 'rpsc-ras': 'rpsc-ras-prelims-2026.html', 'ap-eapcet': 'ap-eapcet-2026.html',
