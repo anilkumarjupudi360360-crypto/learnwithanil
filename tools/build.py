@@ -4772,7 +4772,7 @@ def _chsl(pid, day, shift, time_, file_, year=2025, key="SSC's answer key as mar
                 title=f'SSC CHSL Tier-I {year}, {day} {hy}, Shift {shift}', notif=f'Shift {shift} ({time_}) · SSC key', held=f'{day} {hy}',
                 key=key, fmt='mcq',
                 slug=f'ssc-chsl-{year}-tier-1-{day.lower().replace(" ", "-")}-shift-{shift}-question-paper-with-answers',
-                alt='Tier 1', kwname=f'SSC CHSL {year} Tier 1 ({day} Shift {shift})', hi_paper=f'टियर-I ({day.replace("November", "नवंबर").replace("July", "जुलाई").replace("August", "अगस्त").replace("May", "मई")}{"" if hy == 2025 else f" {hy}"}, पाली {shift})',
+                alt='Tier 1', kwname=f'SSC CHSL {year} Tier 1 ({day} Shift {shift})', hi_paper=f'टियर-I ({day.replace("November", "नवंबर").replace("July", "जुलाई").replace("August", "अगस्त").replace("May", "मई").replace("October", "अक्टूबर")}{"" if hy == 2025 else f" {hy}"}, पाली {shift})',
                 blurb=CHSL_BLURB, mins=60)
 CHSL_PAPERS = [
   _chsl('n13s2', '13 November', 2, '1:30 PM', 'chsl-2025-13nov-shift2.txt'),
@@ -4828,6 +4828,8 @@ CHSL_PAPERS = [
   # 26 Dec 2026 (ChatGPT traffic): 5 Aug 2021 Shifts 1-2 (PW's Drive); S1 omits Q28 (doubtful Venn key), S2 omits Q32 (key 'niece' does not fit).
   _chsl('au5s1', '5 August', 1, '9:00 AM', 'chsl-2021-05aug-shift1.txt', year=2020, held_year=2021),
   _chsl('au5s2', '5 August', 2, '12:00 PM', 'chsl-2021-05aug-shift2.txt', year=2020, held_year=2021),
+  # 26 Dec 2026 (ChatGPT traffic): CHSL 2019 Tier-I, 12 Oct 2020 Shift 3 (PW's Drive, response sheet; key = green option); omits Q32 (embedded figure, re-solve did not reach the key) and Q84 (key 'President of India' vs Art 124(2) option).
+  _chsl('o12s3', '12 October', 3, '4:00 PM', 'chsl-2020-12oct-shift3.txt', year=2019, held_year=2020),
 ]
 CHSL_SUBJECTS = [x for x in CGL_SUBJECTS if x[0] != 'comp']
 CHSL_SUBJ_HI = {k: v for k, v in CGL_SUBJ_HI.items() if k != 'comp'}
