@@ -4733,6 +4733,9 @@ CHSL_PAPERS = [
   _chsl('au4s1', '4 August', 1, '9:00 AM', 'chsl-2021-04aug-shift1.txt', year=2020, held_year=2021),
   _chsl('au4s2', '4 August', 2, '12:00 PM', 'chsl-2021-04aug-shift2.txt', year=2020, held_year=2021),
   _chsl('au4s3', '4 August', 3, '3:00 PM', 'chsl-2021-04aug-shift3.txt', year=2020, held_year=2021),
+  # 26 Dec 2026 (ChatGPT traffic): 5 Aug 2021 Shifts 1-2 (PW's Drive); S1 omits Q28 (doubtful Venn key), S2 omits Q32 (key 'niece' does not fit).
+  _chsl('au5s1', '5 August', 1, '9:00 AM', 'chsl-2021-05aug-shift1.txt', year=2020, held_year=2021),
+  _chsl('au5s2', '5 August', 2, '12:00 PM', 'chsl-2021-05aug-shift2.txt', year=2020, held_year=2021),
 ]
 CHSL_SUBJECTS = [x for x in CGL_SUBJECTS if x[0] != 'comp']
 CHSL_SUBJ_HI = {k: v for k, v in CGL_SUBJ_HI.items() if k != 'comp'}
