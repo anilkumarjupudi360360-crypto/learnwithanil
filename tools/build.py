@@ -4836,6 +4836,8 @@ CHSL_PAPERS = [
   # 26 Dec 2026 (ChatGPT traffic): CHSL 2019 Tier-I, 13 Oct 2020 Shifts 1-2 (PW's Drive, response sheets; key = green tick); questions missing from the copy, garbled, or with doubtful keys left out (see each file's header).
   _chsl('o13s1', '13 October', 1, '10:00 AM', 'chsl-2020-13oct-shift1.txt', year=2019, held_year=2020),
   _chsl('o13s2', '13 October', 2, '1:00 PM', 'chsl-2020-13oct-shift2.txt', year=2019, held_year=2020),
+  # 26 Dec 2026 (ChatGPT traffic): CHSL 2019 Tier-I, 13 Oct 2020 Shift 3 (PW's Drive, response sheet; key = green tick, matched to the option content); omits Q49 (no rule in the number grid reaches the key) and Q51 (key 12% does not follow from the given cost price).
+  _chsl('o13s3', '13 October', 3, '4:00 PM', 'chsl-2020-13oct-shift3.txt', year=2019, held_year=2020),
 ]
 CHSL_SUBJECTS = [x for x in CGL_SUBJECTS if x[0] != 'comp']
 CHSL_SUBJ_HI = {k: v for k, v in CGL_SUBJ_HI.items() if k != 'comp'}
