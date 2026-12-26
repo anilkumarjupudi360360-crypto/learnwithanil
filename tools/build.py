@@ -1628,7 +1628,7 @@ def FAQ_KP(kind):
            'Yes. Tap ಕನ್ನಡ at the top of the page. Every question is shown in Kannada and English exactly as KEA printed them, and the explanations are '
            'in both languages too.'),
           ('Is there a Karnataka Police Constable mock test?',
-           'Yes. Each paper can be taken as a full 100-question mock test with the real 90-minute limit, and the sectional tests take all the previous '
+           'Yes. The Abhaya KSP series has full-length mock tests of 100 new questions in 90 minutes, in Kannada and English. Each previous paper can also be taken as a full mock test with the real 90-minute limit, and the sectional tests take all the previous '
            'questions of one subject, such as Current Affairs or Mental Ability. Answers and explanations open with the ₹149 All-in-One Pass, which covers '
            'every exam on the site.'),
           ('Which constable recruitments are these papers from?',
@@ -11546,7 +11546,7 @@ def llms_txt(loaded, grand):
          f'- All-in-One Pass: ₹{PAY["pyq_price"]} once for 12 months, covering everything on the site: every previous paper of every exam (and exams added later) with every explanation, practice in the app, timed tests, sectionals and study tools, every mock test series and the study books. Nothing else is sold.']
     for c in exams:
         mk = MOCK_PACKS.get(c['id']); up = UPCOMING_PACKS.get(c['id'])
-        if mk: L.append(f'- {mk["title"]}: {full_mocks(mk)} full-length mock tests ({live_text(mk).replace(" (included in the price)", "").rstrip(".")}), included in the ₹{PAY["pyq_price"]} All-in-One Pass. {SITE_URL}{c["pb"]}mock-test.html')
+        if mk: L.append(f'- {mk["title"]}: {full_mocks(mk)} full-length mock test{"" if full_mocks(mk) == 1 else "s"} ({live_text(mk).replace(" (included in the price)", "").rstrip(".")}), included in the ₹{PAY["pyq_price"]} All-in-One Pass. {SITE_URL}{c["pb"]}mock-test.html')
         elif up: L.append(f'- {up["name"]}: {up["n"]} mock tests, coming soon, included in the ₹{PAY["pyq_price"]} All-in-One Pass. {SITE_URL}{c["pb"]}mock-test.html')
     if BB_URL: L.append(f'- Bahubali Test Series (APPSC Group 2 Mains): 24 full-length tests, included in the ₹{PAY["pyq_price"]} All-in-One Pass. {SITE_URL}{BB_URL}')
     L += ['- Not affiliated with APPSC, TSLPRB, UPSC, TGPSC or any recruiting body.', '', '## Exams and their previous papers']
@@ -14603,6 +14603,27 @@ MOCK_PACKS = {
                                       ('sci', 'General Science & Technology', ['sci']), ('cur', 'Current Affairs', ['cur']),
                                       ('apt', 'Mental Ability & Arithmetic', ['apt']), ('comp', 'Computer Knowledge', ['comp'])])
                           for i in range(1, 11)]),
+  # Anil, 26 Dec 2026: "pls upload it" (a student asked for full-length KSP Constable mocks). Name "Abhaya KSP" (ಅಭಯ, fearless; assurance of safety).
+  # KSP Civil Police Constable pattern: 100 questions, 100 marks, 90 minutes, 0.25 negative, Kannada + English. Subject mix = the average of the five
+  # real 2026 papers on the site (private source, not in this repository). Sealed files: src/karnataka-police-constable-mocks/.
+  'karnataka-police-constable': dict(id='bk-kspcmk', name='Abhaya KSP', price=149, src='karnataka-police-constable-mocks', dir='karnataka-police-constable', langs='English &amp; Kannada',
+                   title='Abhaya KSP – Karnataka Police Constable (KSP) Mock Test Series', live_note='Mock 1 is available now',
+                   summary='Full-length Karnataka Police Constable mock tests in the pattern of the 2026 KSP written exam, 100 questions in 90 minutes each, in Kannada '
+                           'and English, with an explanation for every answer. Every subject can also be taken on its own as a sectional test.',
+                   about=['The questions are new, and most are built on a question asked in the KSP Civil Police Constable papers of 2026: the same topic '
+                          'from a new angle, with the PYQ named in the explanation. The rest cover other syllabus topics, such as the new criminal laws and '
+                          'recent current affairs. Practise the real papers on the previous-papers page.',
+                          'Each mock: History & Culture 20, Indian Constitution & Polity 19, General Science & Technology 16, Geography & Environment 15, '
+                          'Mental Ability & Arithmetic 14, Current Affairs 11 (with Karnataka news) and Economy 5: 100 questions, 100 marks, 90 minutes, as '
+                          'in the real exam (where a wrong answer costs 0.25 marks).',
+                          'Every question and every explanation is in Kannada and English. Your score, accuracy and topic-wise analysis come after '
+                          'each mock.'],
+                   mocks=[dict(id=f'bk-kspcmk-{i}', name=f'Mock {i}', qn=100, mins=90, live=(i <= 1),   # Mock 1 on 26 Dec 2026
+                               parts=[('sci', 'General Science & Technology', ['sci']), ('geo', 'Geography & Environment', ['geo']),
+                                      ('his', 'History & Culture', ['his']), ('apt', 'Mental Ability & Arithmetic', ['apt']),
+                                      ('cur', 'Current Affairs', ['cur']), ('eco', 'Economy', ['eco']),
+                                      ('pol', 'Indian Constitution & Polity', ['pol'])])
+                          for i in range(1, 2)]),
   # Anil, 22 Nov 2026: "add 2 more mock test series in maharastar exam ...based on pyqs" -> Mocks 2 and 3, every question built on an MPSC PYQ
   # (writer + blind-checker helper agents; private source /home/claude/mgc/w, tools/merge.py).
   # Anil, 16 Nov 2026: "start a test series ...add one test" (MPSC Group C). Name "Sahyadri Group-C". Each mock = 100 questions, 1 hour,
