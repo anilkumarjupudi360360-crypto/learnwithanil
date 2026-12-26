@@ -4642,6 +4642,9 @@ CHSL_PAPERS = [
   _chsl('my31s1', '31 May', 1, '9:00 AM', 'chsl-2022-31may-shift1.txt', year=2021, held_year=2022),
   _chsl('my31s2', '31 May', 2, '12:30 PM', 'chsl-2022-31may-shift2.txt', year=2021, held_year=2022),
   _chsl('my31s3', '31 May', 3, '4:00 PM', 'chsl-2022-31may-shift3.txt', year=2021, held_year=2022),
+  # 26 Dec 2026 (ChatGPT traffic): 30 May 2022 Shifts 2 and 3 (PW's Drive); S3 omits Q50 (printed only in Hindi) and Q52 (SSC's key 181, working gives 190).
+  _chsl('my30s2', '30 May', 2, '12:30 PM', 'chsl-2022-30may-shift2.txt', year=2021, held_year=2022),
+  _chsl('my30s3', '30 May', 3, '4:00 PM', 'chsl-2022-30may-shift3.txt', year=2021, held_year=2022),
 ]
 CHSL_SUBJECTS = [x for x in CGL_SUBJECTS if x[0] != 'comp']
 CHSL_SUBJ_HI = {k: v for k, v in CGL_SUBJ_HI.items() if k != 'comp'}
