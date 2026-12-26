@@ -9194,7 +9194,7 @@ def main():
                               else f'Questions are from {conf["board"]}\'s official question paper; answers from {conf["keyshort"]}.')
                      .replace('{{FROMPAPERS}}', conf['frompapers'] if conf.get('frompapers') else (f'{len(papers)} official papers' if len(papers) > 1 else f'the official {papers[0]["year"]} {esc(papers[0]["stage"])} question paper') if papers else '')
                      .replace('{{PAPERSK}}', conf.get('papersk') or (f'Official {conf["board"]} paper' + ('s' if len(papers) > 1 else '')))
-                     .replace('{{PYQ_LINKS}}', pyq_links).replace('{{HOME_PAPERS}}', home_papers).replace('{{PYQPAGE}}', conf['pb'] + 'pyqs.html').replace('{{HOME_SUBJECTS}}', home_subjects).replace('{{FAQ}}', faq_html)
+                     .replace('{{PYQ_LINKS}}', samples_html(conf['id']) + pyq_links).replace('{{MENTOR_LINE}}', mentor_line(conf['id'])).replace('{{HOME_PAPERS}}', home_papers).replace('{{PYQPAGE}}', conf['pb'] + 'pyqs.html').replace('{{HOME_SUBJECTS}}', home_subjects).replace('{{FAQ}}', faq_html)
                      .replace('{{DATA}}', data_json).replace('{{PHOTO}}', photo)
                      .replace('{{TOTAL}}', str(total)).replace('{{SITE}}', SITE_URL).replace('{{NPAPERS}}', str(len(papers)))
                      .replace('{{HUB_NOTES}}', '').replace('{{HOME_NOTES}}', '')   # Anil, 16 Nov 2026: "remove these strips or any other strips also in all exam boxs" (books: tile 06; Bahubali: G2 tile 02)
@@ -10322,6 +10322,31 @@ for _d, _s in {'ap-high-court': 'appsc-group-2', 'ap-lawcet': 'appsc-group-2', '
 def exam_photo(eid, kind='t'):
     return f'/ex-{eid}-{kind}.webp' if eid in EXAM_PHOTO and os.path.exists(os.path.join(SRC, 'static', f'ex-{eid}-{kind}.webp')) else ''
 
+
+# Free sample questions on the exam page and a fitting author line for the exams abroad (Anil, 26 Dec 2026: students of the
+# foreign exams were not registering because nothing on the page was free to try).
+def sample_list(eid):
+    import notif_news
+    return getattr(notif_news, 'SAMPLES_BY_EXAM', {}).get(eid, [])
+def samples_html(eid):
+    L = sample_list(eid)
+    if not L: return ''
+    items = []
+    for x in L:
+        q, _, a = x.partition(' Answer: ')
+        items.append(f'<details class="card" style="padding:12px 16px;margin:0 0 10px"><summary style="cursor:pointer"><b>{esc(q)}</b></summary>'
+                     f'<p style="margin:10px 0 0"><b>Answer:</b> {esc(a)}</p></details>')
+    return (f'<section class="wrap section" id="samples"><div class="section-title"><h2>Free sample questions with answers</h2></div>'
+            f'<p class="muted">Tap a question to see the answer and explanation. Mock 1 is free for every registered student: '
+            f'<a href="mocks/">take it now</a>.</p>' + ''.join(items) + '</section>\n')
+MED_INTL = {'fmge', 'gulf-nursing', 'nclex-rn', 'nmc-cbt', 'gulf-pharmacist', 'gulf-doctor', 'plab-1'}
+def mentor_line(eid):
+    if eid in MED_INTL:
+        return 'Founder, Learn with Anil · every question written to the official blueprint, with standard references, and solved blind by a second reviewer'
+    if eid in INTL_GEN:
+        return 'Founder, Learn with Anil · every question written to the official syllabus and solved blind by a second reviewer'
+    return 'Faculty &amp; mentor · 2.5 years of UPSC, APPSC &amp; TGPSC teaching and mentorship'
+INTL_GEN = {'life-in-the-uk', 'jamb-utme', 'philippines-cse'}
 
 def photo_credit(eid, prefix='Photo: '):
     t, a, lic, url = EXAM_PHOTO[eid]
@@ -14740,7 +14765,7 @@ MOCK_PACKS = {
                       'the new criminal laws (BNS, BNSS, BSA) are used where FMGE asks about them.',
                       'Every question was checked by a second reviewer who solved it blind. The real exam has no negative marking and a pass mark of 150, so '
                       'answer every question; your score, accuracy and subject-wise analysis come after each mock.'],
-               mocks=[dict(id=f'bk-fmgmk-{i}', name=f'Mock {i}', qn=300, mins=300, live=(i <= 1),
+               mocks=[dict(id=f'bk-fmgmk-{i}', name=f'Mock {i}', qn=300, mins=300, live=(i <= 1), free=(i == 1),   # Mock 1 free for registered students (Anil, 26 Dec 2026)
                            parts=[('pre', 'Anatomy, Physiology & Biochemistry', ['ana', 'phy', 'bio']),
                                   ('para', 'Pathology, Microbiology, Pharmacology & Forensic Medicine', ['pat', 'mic', 'pha', 'fmt']),
                                   ('med', 'Medicine & Allied', ['med', 'psy', 'der', 'rth']),
@@ -14757,7 +14782,7 @@ MOCK_PACKS = {
                       'The four areas follow the 20/40/30/10 split that the Saudi SNLE and Kuwait exams publish; DHA, DOH, MOHAP and DHP Qatar test the same '
                       'areas. Standards are international (WHO, AHA 2025, CDC), not one country\'s law.',
                       'Every question was checked by a second reviewer who solved it blind. Your score, accuracy and area-wise analysis come after each mock.'],
-               mocks=[dict(id=f'bk-gnrmk-{i}', name=f'Mock {i}', qn=150, mins=180, live=(i <= 1),
+               mocks=[dict(id=f'bk-gnrmk-{i}', name=f'Mock {i}', qn=150, mins=180, live=(i <= 1), free=(i == 1),   # Mock 1 free (Anil, 26 Dec 2026)
                            parts=[('fun', 'Nursing Fundamentals', ['fun']), ('adu', 'Adult Nursing', ['adu']),
                                   ('mch', 'Maternal-Child Nursing', ['mch']), ('mgt', 'Management & Leadership', ['mgt'])])
                       for i in range(1, 11)]),

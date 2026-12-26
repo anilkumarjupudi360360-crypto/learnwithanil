@@ -3708,3 +3708,7 @@ def apply(NOTIFS):
     for rel, N in NEW.items():
         N.setdefault('faq_asof', ASOF_PAGE.get(rel, ASOF))
         NOTIFS[rel] = N
+
+
+# Sample questions shown on each exam's main page (build.py samples_html), 26 Dec 2026.
+SAMPLES_BY_EXAM = {'fmge': FMGE_SAMPLES, 'gulf-nursing': GRN_SAMPLES}
