@@ -130,7 +130,12 @@
   {
    "id": "med",
    "name": "Medical & Nursing Licensing",
-   "desc": "FMGE for foreign medical graduates and the Gulf nurse licensing (Prometric) exams"
+   "desc": "FMGE, NCLEX-RN, NMC CBT, PLAB 1 and the Gulf (Prometric) nurse, pharmacist and GP licensing exams"
+  },
+  {
+   "id": "intl",
+   "name": "International Exams",
+   "desc": "Life in the UK Test, JAMB UTME (Nigeria) and the Philippine Civil Service Exam"
   }
  ],
  "exams": [
@@ -1885,6 +1890,70 @@
    "t": "Prometric Nursing Exam",
    "n": "Gulf Registered Nurse (DHA, DOH, MOHAP, SNLE, Qatar, Kuwait, Oman)",
    "live": "prometric-nursing-exam/"
+  },
+  {
+   "id": "nclex-rn",
+   "cat": "med",
+   "b": "NCSBN · USA",
+   "t": "NCLEX-RN",
+   "n": "US Registered Nurse licensing exam for internationally educated nurses",
+   "live": "nclex-rn/"
+  },
+  {
+   "id": "nmc-cbt",
+   "cat": "med",
+   "b": "NMC · UK",
+   "t": "NMC CBT",
+   "n": "UK Nursing and Midwifery Council Test of Competence, Part A and Part B",
+   "live": "nmc-cbt/"
+  },
+  {
+   "id": "gulf-pharmacist",
+   "cat": "med",
+   "b": "DHA · SCFHS · DHP",
+   "t": "Prometric Pharmacist Exam",
+   "n": "Gulf pharmacist licensing (DHA, DOH, MOHAP, Saudi SPLE, Qatar, Oman)",
+   "live": "prometric-pharmacist-exam/"
+  },
+  {
+   "id": "gulf-doctor",
+   "cat": "med",
+   "b": "DHA · SCFHS · DHP",
+   "t": "Prometric GP Exam",
+   "n": "Gulf doctor (General Practitioner) licensing: DHA, DOH, MOHAP, Saudi SMLE, Qatar",
+   "live": "prometric-gp-exam/"
+  },
+  {
+   "id": "life-in-the-uk",
+   "cat": "intl",
+   "b": "Home Office · UK",
+   "t": "Life in the UK Test",
+   "n": "British citizenship and settlement (ILR) test, 24 questions",
+   "live": "life-in-the-uk-test/"
+  },
+  {
+   "id": "jamb-utme",
+   "cat": "intl",
+   "b": "JAMB · Nigeria",
+   "t": "JAMB UTME",
+   "n": "Unified Tertiary Matriculation Examination (CBT): Use of English + 3 subjects",
+   "live": "jamb-utme/"
+  },
+  {
+   "id": "philippines-cse",
+   "cat": "intl",
+   "b": "CSC · Philippines",
+   "t": "Civil Service Exam",
+   "n": "Career Service Examination (CSE-PPT), Professional level",
+   "live": "civil-service-exam-philippines/"
+  },
+  {
+   "id": "plab-1",
+   "cat": "med",
+   "b": "GMC · UK",
+   "t": "PLAB 1",
+   "n": "UK GMC licensing exam for international medical graduates, 180 SBAs",
+   "live": "plab-1/"
   }
  ],
  "timers": [

@@ -3708,3 +3708,27 @@ def apply(NOTIFS):
     for rel, N in NEW.items():
         N.setdefault('faq_asof', ASOF_PAGE.get(rel, ASOF))
         NOTIFS[rel] = N
+
+
+# Sample questions shown on each exam's main page (build.py samples_html), 26 Dec 2026.
+SAMPLES_BY_EXAM = {'fmge': FMGE_SAMPLES, 'gulf-nursing': GRN_SAMPLES}
+
+# Eight exams abroad (26 Dec 2026): free sample questions from each Mock 1 (tools/foreign_samples.py) and an answer-first guide page each.
+import foreign_exams, foreign_samples
+SAMPLES_BY_EXAM.update(foreign_samples.SAMPLES)
+for _x in foreign_exams.FX:
+    _g = foreign_exams.GUIDE[_x['id']]
+    _secs = [('Exam pattern', 'table+', (['Item', 'Details'], _g['pattern'])),
+             ('What the exam covers', 'table+', (['Area', 'Weight / detail'], [(a, b or '-') for a, b in _g['areas']])),
+             ('', 'note', 'Check the exam body\'s current rules before you book: question counts, time, fees and pass marks can change.'),
+             ('How to get to the exam', 'list', _g['steps'])]
+    _s = foreign_samples.SAMPLES.get(_x['id'], [])
+    if _s:
+        _secs += [(f'Free {_x["short"]} sample questions with answers', 'list', _s),
+                  ('', 'note', f'These {len(_s)} questions are from {_x["pack"]["name"]} {"Test" if _x["id"] == "life-in-the-uk" else "Mock"} 1, Learn with Anil\'s own '
+                               f'{_x["short"]} practice test (every answer checked by a second reviewer who solved it blind). {_x["papers_note"]} '
+                               f'Mock 1 is free for every registered student.')]
+    NEW[_g['slug']] = dict(exam=_x['id'], board=_x['board'], site=_g['site'], crumb=_g['crumb'], faq_asof='26 December 2026', title=_g['title'],
+                           desc=_g['desc'], h1=_g['h1'], lede=_g['lede'], hi=_x['l2line'], pdf=_g['pdf'], pdfname=_g['pdfname'], sections=_secs,
+                           faqs=_x['faq'](0, 0))
+    ASOF_PAGE[_g['slug']] = '26 December 2026'
