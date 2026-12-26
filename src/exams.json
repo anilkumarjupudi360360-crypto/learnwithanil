@@ -1525,6 +1525,14 @@
    "live": "rajasthan-rssb/"
   },
   {
+   "id": "ap-icet",
+   "cat": "ap",
+   "b": "APSCHE",
+   "t": "AP ICET",
+   "n": "Integrated Common Entrance Test (MBA/MCA)",
+   "live": "ap-icet/"
+  },
+  {
    "id": "upsc-legal-recruitment",
    "cat": "upsc",
    "b": "UPSC",

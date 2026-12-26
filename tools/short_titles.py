@@ -64,6 +64,7 @@ EXAM_HOME_TITLES = {
     'osssc-lab-technician': 'OSSSC Lab Technician Previous Year Question Paper with Answers',
     'rajasthan-cet': 'Rajasthan CET Previous Year Question Papers with Answers',
     'rajasthan-rssb': 'Rajasthan Patwari, LDC, VDO & 4th Grade Previous Year Papers with Answers',
+    'ap-icet': 'AP ICET Question Paper with Answers & Explanations',
     'upsc-legal-recruitment': 'UPSC Public Prosecutor (CBI & NIA) Question Paper with Answers',
     'upsc-geophysics-recruitment': 'UPSC Assistant Geophysicist (GSI) Question Paper with Answers',
     'upsc-homoeopathy-medical-officer': 'UPSC GDMO (Homoeopathy) & Assistant Professor (Homoeopathy) Question Paper with Answers',

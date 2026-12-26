@@ -1,0 +1,1771 @@
+# AP ICET 2026 (APSCHE, conducted by Andhra University), 2 May 2026, Shift 1: APSCHE's Master Question Paper with Preliminary Key (cets.apsche.ap.gov.in), English version; the option marked correct there is the answer. Analytical Ability Q1-75, Communication Ability Q76-145, Mathematical Ability Q146-200. Questions 126-145 depend on reading-comprehension passages, which are not reproduced, so they are left out.
+
+Q 1 | aa | Data Sufficiency
+Data sufficiency: (1) I alone is sufficient, (2) II alone is sufficient, (3) I and II together are sufficient, (4) I and II together are not sufficient.
+What is the arithmetic mean of a list of six consecutive two-digit integers?
+I. The remainder obtained when the fourth integer is divided by 5 is 3.
+II. The ratio of the largest integer to the smallest integer is 5:4.
+(1) I alone is sufficient
+(2) II alone is sufficient
+(3) I and II together are sufficient, but neither alone is sufficient
+(4) I and II together are not sufficient
+= 2
+~ With smallest n, the largest is n+5, so (n+5)/n = 5/4 gives n = 20 and the mean is 22.5, so II alone works; I only fixes the fourth integer modulo 5, which many lists satisfy.
+
+Q 2 | aa | Data Sufficiency
+Data sufficiency: (1) I alone is sufficient, (2) II alone is sufficient, (3) I and II together are sufficient, (4) I and II together are not sufficient.
+In the figure, QRO is a semicircle drawn on OQ, where O is the centre of the big circle, P is on the circle and angle POQ = 90°. What is the area of the circle with centre at O?
+! img/icet26s1-q002.png
+I. Area of triangle POQ is 30.
+II. Length of the arc QRO is 2.5π.
+(1) I alone is sufficient
+(2) II alone is sufficient
+(3) I and II together are sufficient, but neither alone is sufficient
+(4) I and II together are not sufficient
+= 3
+~ OP and OQ are both radii r, so the official key takes the statements together (triangle area r²/2 and semicircle arc length πr/2) to fix r and hence the area πr²; the keyed answer is (3).
+
+Q 3 | aa | Data Sufficiency
+Data sufficiency: (1) I alone is sufficient, (2) II alone is sufficient, (3) I and II together are sufficient, (4) I and II together are not sufficient.
+Is triangle ABC a right-angled triangle?
+I. The sides are 36, 48 and 60 cm.
+II. One of the angles of the triangle is 45°.
+(1) I alone is sufficient
+(2) II alone is sufficient
+(3) I and II together are sufficient, but neither alone is sufficient
+(4) I and II together are not sufficient
+= 1
+~ 36² + 48² = 1296 + 2304 = 3600 = 60², so by the converse of Pythagoras the triangle is right-angled; II alone says nothing about a 90° angle.
+
+Q 4 | aa | Data Sufficiency
+Data sufficiency: (1) I alone is sufficient, (2) II alone is sufficient, (3) I and II together are sufficient, (4) I and II together are not sufficient.
+What is the present age of the father?
+I. 5 years ago the father's age was 3 times his son's age.
+II. Son's present age is 20.
+(1) I alone is sufficient
+(2) II alone is sufficient
+(3) I and II together are sufficient, but neither alone is sufficient
+(4) I and II together are not sufficient
+= 3
+~ From II the son was 15 five years ago, so from I the father was 45 then and is 50 now; neither statement alone fixes the father's age.
+
+Q 5 | aa | Data Sufficiency
+Data sufficiency: (1) I alone is sufficient, (2) II alone is sufficient, (3) I and II together are sufficient, (4) I and II together are not sufficient.
+At a company R, the average age of executives is 54 years and the average age of non-executives is 34 years. What is the average age of all the employees at R?
+I. There are 10 executives at R.
+II. The number of non-executives at R is 4 times the number of executives at R.
+(1) I alone is sufficient
+(2) II alone is sufficient
+(3) I and II together are sufficient, but neither alone is sufficient
+(4) I and II together are not sufficient
+= 2
+~ Only the ratio of the groups matters: with ratio 1:4 the average is (54 + 4×34)/5 = 190/5 = 38 years, so II alone suffices; I gives no non-executive count.
+
+Q 6 | aa | Data Sufficiency
+Data sufficiency: (1) I alone is sufficient, (2) II alone is sufficient, (3) I and II together are sufficient, (4) I and II together are not sufficient.
+Is x > y?
+I. xy < 0.
+II. x + y > 0.
+(1) I alone is sufficient
+(2) II alone is sufficient
+(3) I and II together are sufficient, but neither alone is sufficient
+(4) I and II together are not sufficient
+= 4
+~ Together x and y have opposite signs and the positive one is larger in size, but x = 3, y = −1 gives x > y while x = −1, y = 3 gives x < y, so the data is not sufficient.
+
+Q 7 | aa | Data Sufficiency
+Data sufficiency: (1) I alone is sufficient, (2) II alone is sufficient, (3) I and II together are sufficient, (4) I and II together are not sufficient.
+What is the sum of the 15 numbers a1, a2, ..., a15?
+I. Their middle term is 20.
+II. They are in arithmetic progression.
+(1) I alone is sufficient
+(2) II alone is sufficient
+(3) I and II together are sufficient, but neither alone is sufficient
+(4) I and II together are not sufficient
+= 3
+~ For an AP of 15 terms the sum is 15 × middle term = 15 × 20 = 300, so both statements are needed; neither alone fixes the sum.
+
+Q 8 | aa | Data Sufficiency
+Data sufficiency: (1) I alone is sufficient, (2) II alone is sufficient, (3) I and II together are sufficient, (4) I and II together are not sufficient.
+What is the probability of selecting a red ball?
+I. There are 5 red and 3 blue balls.
+II. Two balls are drawn randomly.
+(1) I alone is sufficient
+(2) II alone is sufficient
+(3) I and II together are sufficient, but neither alone is sufficient
+(4) I and II together are not sufficient
+= 1
+~ From I, the probability of picking a red ball is 5/(5+3) = 5/8, so I alone answers it; II gives no information about the colours.
+
+Q 9 | aa | Data Sufficiency
+Data sufficiency: (1) I alone is sufficient, (2) II alone is sufficient, (3) I and II together are sufficient, (4) I and II together are not sufficient.
+If x and y are both integers and xy < 0, what is the difference in value between x and y?
+I. x + y = 2.
+II. −3 < x < y.
+(1) I alone is sufficient
+(2) II alone is sufficient
+(3) I and II together are sufficient, but neither alone is sufficient
+(4) I and II together are not sufficient
+= 4
+~ Together x must be −2 or −1 and y = 2 − x, giving (−2, 4) or (−1, 3) with differences 6 or 4, so even both statements do not give a unique answer.
+
+Q 10 | aa | Data Sufficiency
+Data sufficiency: (1) I alone is sufficient, (2) II alone is sufficient, (3) I and II together are sufficient, (4) I and II together are not sufficient.
+Is n divisible by 12?
+I. n is divisible by 3.
+II. n is divisible by 4.
+(1) I alone is sufficient
+(2) II alone is sufficient
+(3) I and II together are sufficient, but neither alone is sufficient
+(4) I and II together are not sufficient
+= 3
+~ Since 3 and 4 are co-prime, a number divisible by both is divisible by 12; either fact alone is not enough (e.g. 6 or 8).
+
+Q 11 | aa | Data Sufficiency
+Data sufficiency: (1) I alone is sufficient, (2) II alone is sufficient, (3) I and II together are sufficient, (4) I and II together are not sufficient.
+What is the number of distinct roots of ax² + bx + c = 0?
+I. b² − 4ac = 0
+II. a > 0
+(1) I alone is sufficient
+(2) II alone is sufficient
+(3) I and II together are sufficient, but neither alone is sufficient
+(4) I and II together are not sufficient
+= 1
+~ A zero discriminant means the quadratic has two equal roots, i.e. exactly one distinct root, so I alone suffices; the sign of a does not matter.
+
+Q 12 | aa | Data Sufficiency
+Data sufficiency: (1) I alone is sufficient, (2) II alone is sufficient, (3) I and II together are sufficient, (4) I and II together are not sufficient.
+What is the time taken to complete the work by A and B together?
+I. A alone can do it in 10 days.
+II. B alone can do it in 15 days.
+(1) I alone is sufficient
+(2) II alone is sufficient
+(3) I and II together are sufficient, but neither alone is sufficient
+(4) I and II together are not sufficient
+= 3
+~ Together they do 1/10 + 1/15 = 1/6 of the work per day, so they finish in 6 days; both rates are needed.
+
+Q 13 | aa | Data Sufficiency
+Data sufficiency: (1) I alone is sufficient, (2) II alone is sufficient, (3) I and II together are sufficient, (4) I and II together are not sufficient.
+What is the value of x² + y²?
+I. (x, y) is a point on the circle with centre (0, 0) and radius 10.
+II. x − y = 10.
+(1) I alone is sufficient
+(2) II alone is sufficient
+(3) I and II together are sufficient, but neither alone is sufficient
+(4) I and II together are not sufficient
+= 1
+~ A point on the circle centred at the origin with radius 10 satisfies x² + y² = 100, so I alone suffices; II alone allows many values.
+
+Q 14 | aa | Data Sufficiency
+Data sufficiency: (1) I alone is sufficient, (2) II alone is sufficient, (3) I and II together are sufficient, (4) I and II together are not sufficient.
+What is the height of the building?
+I. The angle of elevation of the top of the building from a point on the ground 30 metres from the bottom of the building is 45°.
+II. A man can climb the building in a lift in 3 minutes.
+(1) I alone is sufficient
+(2) II alone is sufficient
+(3) I and II together are sufficient, but neither alone is sufficient
+(4) I and II together are not sufficient
+= 1
+~ Height = 30 × tan 45° = 30 m, so I alone suffices; II gives time but not the lift's speed.
+
+Q 15 | aa | Data Sufficiency
+Data sufficiency: (1) I alone is sufficient, (2) II alone is sufficient, (3) I and II together are sufficient, (4) I and II together are not sufficient.
+What is the relative velocity of two trains?
+I. The sum of their velocities is 180 km/h.
+II. The sum of the lengths of both the trains is 600 metres.
+(1) I alone is sufficient
+(2) II alone is sufficient
+(3) I and II together are sufficient, but neither alone is sufficient
+(4) I and II together are not sufficient
+= 4
+~ Relative velocity is the sum of speeds only if they move in opposite directions and the difference if in the same direction; the direction (and individual speeds) is not given, so the data is not sufficient.
+
+Q 16 | aa | Data Sufficiency
+Data sufficiency: (1) I alone is sufficient, (2) II alone is sufficient, (3) I and II together are sufficient, (4) I and II together are not sufficient.
+How many pencils did the shopkeeper sell on Sunday?
+I. On Sunday he sold 12 more pencils than he sold on the previous day.
+II. He sold 28 pencils each on Thursday and Saturday.
+(1) I alone is sufficient
+(2) II alone is sufficient
+(3) I and II together are sufficient, but neither alone is sufficient
+(4) I and II together are not sufficient
+= 3
+~ II gives Saturday's sale as 28, and I then gives Sunday's as 28 + 12 = 40; both are needed.
+
+Q 17 | aa | Data Sufficiency
+Data sufficiency: (1) I alone is sufficient, (2) II alone is sufficient, (3) I and II together are sufficient, (4) I and II together are not sufficient.
+How many students passed in both Maths and Science?
+I. 50 students passed in Maths.
+II. 60 students passed in Science and 90 students passed in at least one of Maths or Science.
+(1) I alone is sufficient
+(2) II alone is sufficient
+(3) I and II together are sufficient, but neither alone is sufficient
+(4) I and II together are not sufficient
+= 3
+~ n(M ∩ S) = n(M) + n(S) − n(M ∪ S) = 50 + 60 − 90 = 20, which needs both statements.
+
+Q 18 | aa | Data Sufficiency
+Data sufficiency: (1) I alone is sufficient, (2) II alone is sufficient, (3) I and II together are sufficient, (4) I and II together are not sufficient.
+Sunil drives the distance from home to beach in less than 2 hours. Is his average speed greater than 60 km/hr?
+I. The distance from home to beach is less than 125 km.
+II. The distance from home to beach is greater than 122 km.
+(1) I alone is sufficient
+(2) II alone is sufficient
+(3) I and II together are sufficient, but neither alone is sufficient
+(4) I and II together are not sufficient
+= 2
+~ With more than 122 km covered in under 2 hours, the speed exceeds 122/2 = 61 km/h > 60, so II alone answers yes; I allows speeds below 60.
+
+Q 19 | aa | Data Sufficiency
+Data sufficiency: (1) I alone is sufficient, (2) II alone is sufficient, (3) I and II together are sufficient, (4) I and II together are not sufficient.
+If Anil spent Rs. 40,000 of his earnings last month on rent, how much did he earn last month?
+I. Anil saved 1/3 of his earnings and spent half of the remainder on rent.
+II. Anil earned twice as much this month as last month.
+(1) I alone is sufficient
+(2) II alone is sufficient
+(3) I and II together are sufficient, but neither alone is sufficient
+(4) I and II together are not sufficient
+= 1
+~ From I, rent = (1/2)(2/3)E = E/3 = 40,000, so E = Rs. 1,20,000; II only compares with this month.
+
+Q 20 | aa | Data Sufficiency
+Data sufficiency: (1) I alone is sufficient, (2) II alone is sufficient, (3) I and II together are sufficient, (4) I and II together are not sufficient.
+A club conducted baseball games during June and July at a stadium. What was the average attendance for those games?
+I. The average numbers of people attending baseball games at the stadium during June and July were 23,100 and 25,200 respectively.
+II. 20 baseball games were played in June and 22 baseball games were played in July at the stadium.
+(1) I alone is sufficient
+(2) II alone is sufficient
+(3) I and II together are sufficient, but neither alone is sufficient
+(4) I and II together are not sufficient
+= 3
+~ The overall average is the weighted average (20×23,100 + 22×25,200)/42 = 10,16,400/42 = 24,200, which needs both the averages and the game counts.
+
+Q 21 | aa | Sequences & Series
+What is the missing number in the sequence: 5, 7, 11, ___, 35, 67?
+(1) 16
+(2) 17
+(3) 18
+(4) 19
+= 4
+~ The differences double each time: +2, +4, +8, +16, +32, so the missing term is 11 + 8 = 19 (and 19 + 16 = 35).
+
+Q 22 | aa | Date, Time & Arrangement
+Which is the odd one among the following pairs of <date, weekday> in the same month?
+(1) <1, Friday>
+(2) <18, Monday>
+(3) <6, Wednesday>
+(4) <28, Sunday>
+= 4
+~ If the 1st is a Friday, the 6th is a Wednesday and the 18th is a Monday (15th Friday + 3), but the 28th is a Thursday, so <28, Sunday> does not fit.
+
+Q 23 | aa | Sequences & Series
+Find the odd one from the following.
+(1) Football
+(2) Table-tennis
+(3) Chess
+(4) Badminton
+= 3
+~ Football, table-tennis and badminton are physical sports played with a ball or shuttle, while chess is a board game.
+
+Q 24 | aa | Sequences & Series
+Pick up the odd one.
+(1) Mango
+(2) Orange
+(3) Potato
+(4) Apple
+= 3
+~ Mango, orange and apple are fruits; potato is a vegetable (a tuber).
+
+Q 25 | aa | Sequences & Series
+Pick up the odd one.
+(1) Square
+(2) Rectangle
+(3) Circle
+(4) Quadrilateral
+= 3
+~ Square, rectangle and quadrilateral are four-sided figures with straight edges; a circle has no sides.
+
+Q 26 | aa | Sequences & Series
+What is the missing letter at the end of the series: A, C, E, G, ___?
+(1) H
+(2) I
+(3) J
+(4) K
+= 2
+~ Each letter skips one letter (A +2 = C, C +2 = E, E +2 = G), so the next is G +2 = I.
+
+Q 27 | aa | Sequences & Series
+Complete the series of 5 letters: A, D, I, P, ?
+(1) Y
+(2) U
+(3) Z
+(4) X
+= 1
+~ The letter positions are 1, 4, 9, 16 — perfect squares — so the next is 25, which is Y.
+
+Q 28 | aa | Sequences & Series
+Find the missing number: 17 : 4913 :: 19 : ?
+(1) 6859
+(2) 5832
+(3) 9261
+(4) 12167
+= 1
+~ 4913 = 17³, so the answer is 19³ = 6859.
+
+Q 29 | aa | Sequences & Series
+Find the missing number: 2730 : 196 :: 2184 : ____
+(1) 144
+(2) 169
+(3) 249
+(4) 244
+= 2
+~ 2730 = 14³ − 14 and 196 = 14²; likewise 2184 = 13³ − 13 = 2197 − 13, so the answer is 13² = 169.
+
+Q 30 | aa | Sequences & Series
+Painting : Artist :: Symphony : ____
+(1) Poet
+(2) Actor
+(3) Composer
+(4) Novelist
+= 3
+~ A painting is created by an artist, and a symphony is created by a composer.
+
+Q 31 | aa | Sequences & Series
+Find the odd one out from the following:
+(1) Q T W Z
+(2) N P S V
+(3) X A D G
+(4) B E H K
+= 2
+~ In QTWZ, XADG (wrapping Z to A) and BEHK each letter moves forward by 3 places; in NPSV the gaps are +2, +3, +3, so it is the odd one.
+
+Q 32 | aa | Sequences & Series
+Find the odd one out from the following:
+(1) 3, 4, 14
+(2) 4, 6, 26
+(3) 5, 7, 37
+(4) 8, 9, 76
+= 4
+~ The rule is (first × second) + 2 = third: 3×4+2 = 14, 4×6+2 = 26, 5×7+2 = 37, but 8×9+2 = 74, not 76, so (8, 9, 76) is the odd one.
+
+Q 33 | aa | Sequences & Series
+Find the missing: JFM, AMJ, JAS, ______.
+(1) FMA
+(2) OND
+(3) JJA
+(4) ASO
+= 2
+~ The groups are the initials of the months taken three at a time: Jan-Feb-Mar, Apr-May-Jun, Jul-Aug-Sep, so the next is Oct-Nov-Dec = OND.
+
+Q 34 | aa | Coding & Decoding
+Fill the last position: BREAD : 30 :: HONEY : ?
+(1) 55
+(2) 70
+(3) 60
+(4) 67
+= 4
+~ The number is the sum of the letters' alphabet positions: BREAD = 2+18+5+1+4 = 30, so HONEY = 8+15+14+5+25 = 67.
+
+Q 35 | aa | Sequences & Series
+Find the odd one out:
+(1) 8, 15, 17
+(2) 7, 24, 25
+(3) 9, 40, 41
+(4) 6, 35, 37
+= 4
+~ The first three are Pythagorean triples (64+225 = 289, 49+576 = 625, 81+1600 = 1681), but 36+1225 = 1261, which is not 37² = 1369, so (6, 35, 37) is the odd one.
+
+Q 36 | aa | Sequences & Series
+Find the odd one out:
+(1) D, 16, 4
+(2) H, 64, 8
+(3) L, 144, 12
+(4) P, 256, 15
+= 4
+~ In each group the letter's position n is followed by n² and n: D = 4 (16, 4), H = 8 (64, 8), L = 12 (144, 12); P = 16 should give 256, 16, so (P, 256, 15) is the odd one.
+
+Q 37 | aa | Sequences & Series
+Find the odd one out.
+(1) Ears
+(2) Eyes
+(3) Nose
+(4) Heart
+= 4
+~ Ears, eyes and nose are sense organs; the heart is an internal organ that pumps blood, so it is the odd one.
+
+Q 38 | aa | Sequences & Series
+What comes next in the series:
+441, 484, 529, 576, ____ ?
+(1) 625
+(2) 615
+(3) 679
+(4) 582
+= 1
+~ The terms are squares of consecutive numbers: 21², 22², 23², 24², so the next is 25² = 625.
+
+Q 39 | aa | Sequences & Series
+Pick up the wrong letter from the following:
+e, j, o, u
+(1) e
+(2) j
+(3) o
+(4) u
+= 2
+~ e, o and u are vowels while j is a consonant, so j is the letter that does not belong.
+
+Q 40 | aa | Sequences & Series
+Find the odd pair from the following:
+(1) Pakistan, Islamabad
+(2) Srilanka, Colombo
+(3) Dhaka, Bangladesh
+(4) India, New Delhi
+= 3
+~ Every pair is a country and its capital city, but only "Dhaka, Bangladesh" gives the capital first and the country second, so it is the odd pair.
+
+Q 41 | aa | Date, Time & Arrangement
+Pick the odd month from the following.
+(1) August
+(2) September
+(3) January
+(4) December
+= 2
+~ August, January and December each have 31 days, while September has only 30 days, so September is the odd month.
+
+Q 42 | aa | Date, Time & Arrangement
+Find the odd year from the following.
+(1) 1954
+(2) 1968
+(3) 1970
+(4) 1982
+= 2
+~ 1968 is divisible by 4 and so is a leap year; 1954, 1970 and 1982 are ordinary years, so 1968 is the odd one.
+
+Q 43 | aa | Sequences & Series
+Find the next number in the series:
+54, 135, 199, 248, 284, 309, _____?
+(1) 318
+(2) 325
+(3) 328
+(4) 335
+= 2
+~ The differences are 81, 64, 49, 36, 25, i.e. 9², 8², 7², 6², 5², so the next difference is 4² = 16 and the next term is 309 + 16 = 325.
+
+Q 44 | aa | Sequences & Series
+Find the next number in the series:
+2, 6, 15, 28, 55, 78, ___?
+(1) 119
+(2) 135
+(3) 216
+(4) 224
+= 1
+~ Each term is n × (nth prime): 1×2, 2×3, 3×5, 4×7, 5×11, 6×13, so the next term is 7×17 = 119.
+
+Q 45 | aa | Sequences & Series
+Find the next letter in the series:
+E, H, L, Q, _____?
+(1) S
+(2) X
+(3) W
+(4) Z
+= 3
+~ The positions are 5, 8, 12, 17 with gaps of 3, 4, 5, so the next gap is 6 and 17 + 6 = 23, which is W.
+
+Q 46 | aa | Data Analysis
+The table gives the number of cars manufactured (in thousands) for five brands from 2020 to 2024.
+Brand — 2020, 2021, 2022, 2023, 2024
+A — 420, 450, 480, 510, 540
+B — 380, 400, 390, 420, 460
+C — 300, 340, 360, 390, 410
+D — 500, 480, 470, 460, 450
+E — 260, 290, 320, 350, 380
+In which year was the difference between the highest and lowest car production among all five brands maximum?
+(1) 2020
+(2) 2021
+(3) 2022
+(4) 2024
+= 1
+~ Highest minus lowest: 2020 = 500 − 260 = 240, 2021 = 480 − 290 = 190, 2022 = 480 − 320 = 160, 2024 = 540 − 380 = 160, so the gap is largest in 2020.
+
+Q 47 | aa | Data Analysis
+The table gives the number of cars manufactured (in thousands) for five brands from 2020 to 2024.
+Brand — 2020, 2021, 2022, 2023, 2024
+A — 420, 450, 480, 510, 540
+B — 380, 400, 390, 420, 460
+C — 300, 340, 360, 390, 410
+D — 500, 480, 470, 460, 450
+E — 260, 290, 320, 350, 380
+Between 2020 and 2024, which brand recorded consistently decreasing annual sale in car manufacturing?
+(1) Brand A
+(2) Brand B
+(3) Brand C
+(4) Brand D
+= 4
+~ Brand D falls every year (500, 480, 470, 460, 450), while A, C and E rise every year and B rises overall with one dip.
+
+Q 48 | aa | Data Analysis
+The table gives the number of cars manufactured (in thousands) for five brands from 2020 to 2024.
+Brand — 2020, 2021, 2022, 2023, 2024
+A — 420, 450, 480, 510, 540
+B — 380, 400, 390, 420, 460
+C — 300, 340, 360, 390, 410
+D — 500, 480, 470, 460, 450
+E — 260, 290, 320, 350, 380
+If the total production of all brands in 2022 is taken as 100%, what is the approximate percentage share of Brand D in that year?
+(1) 24%
+(2) 27%
+(3) 30%
+(4) 33%
+= 1
+~ Total for 2022 = 480 + 390 + 360 + 470 + 320 = 2020, and Brand D's share = 470/2020 × 100 ≈ 23.3%, which is closest to 24%.
+
+Q 49 | aa | Data Analysis
+The table gives the number of cars manufactured (in thousands) for five brands from 2020 to 2024.
+Brand — 2020, 2021, 2022, 2023, 2024
+A — 420, 450, 480, 510, 540
+B — 380, 400, 390, 420, 460
+C — 300, 340, 360, 390, 410
+D — 500, 480, 470, 460, 450
+E — 260, 290, 320, 350, 380
+Suppose a policy mandates that a brand is classified as 'high growth' if its average increase in annual production during the period 2020 to 2024 is equal to or greater than 30 thousand cars per year. Which of the following brand(s) meets this criterion?
+(1) Brand A and Brand E only
+(2) Brand A, Brand C, and Brand E
+(3) Brand B and Brand C only
+(4) Brand A only
+= 1
+~ Average yearly increase = (2024 value − 2020 value)/4: A = 120/4 = 30, B = 80/4 = 20, C = 110/4 = 27.5, D is negative, E = 120/4 = 30, so only A and E reach 30 thousand.
+
+Q 50 | aa | Data Analysis
+A pie chart gives the percentage of students enrolled in the six colleges of a university:
+Arts — 12%
+Science — 18%
+Engineering — 31%
+Medicine — 22%
+Pharmacy — 13%
+Law — 4%
+If the number of students in the Pharmacy college is 1440 more than that of the Law college, then what is the number of students in the Engineering college?
+(1) 3520
+(2) 5080
+(3) 4960
+(4) 2880
+= 3
+~ Pharmacy − Law = 13% − 4% = 9% = 1440, so 1% = 160 students and Engineering = 31 × 160 = 4960.
+
+Q 51 | aa | Data Analysis
+A pie chart gives the percentage of students enrolled in the six colleges of a university:
+Arts — 12%
+Science — 18%
+Engineering — 31%
+Medicine — 22%
+Pharmacy — 13%
+Law — 4%
+The number of students in the Pharmacy college is 1440 more than that of the Law college. If 80% of the total students of both Science and Engineering colleges have got jobs in campus placements, how many students of Science and Engineering colleges got placed (in jobs)?
+(1) 6000
+(2) 6272
+(3) 4820
+(4) 5892
+= 2
+~ 9% (Pharmacy − Law) = 1440 gives a total of 16000 students; Science + Engineering = 49% = 7840, and 80% of 7840 = 6272.
+
+Q 52 | aa | Data Analysis
+A pie chart gives the percentage of students enrolled in the six colleges of a university:
+Arts — 12%
+Science — 18%
+Engineering — 31%
+Medicine — 22%
+Pharmacy — 13%
+Law — 4%
+The number of students in the Pharmacy college is 1440 more than that of the Law college. Among the students of Arts college, 75% are girl students. Among Medical college students, 50% are girls. Then what is the total number of girl students belonging to Arts and Medical colleges?
+(1) 3200
+(2) 1760
+(3) 3000
+(4) 2400
+= 1
+~ Total students = 1440/9% = 16000, so Arts = 1920 and Medicine = 3520; girls = 75% of 1920 + 50% of 3520 = 1440 + 1760 = 3200.
+
+Q 53 | aa | Data Analysis
+A pie chart gives the share of the cars in four major cities of a state (total 1,47,000 cars), and a table gives the ratio of diesel to petrol cars in each city:
+City A — 14% of cars, diesel : petrol = 3 : 4
+City B — 26% of cars, diesel : petrol = 6 : 7
+City C — 32% of cars, diesel : petrol = 5 : 3
+City D — 28% of cars, diesel : petrol = 3 : 11
+What is the difference between the number of diesel cars in city D and the number of petrol cars in city B?
+(1) 10670
+(2) 11760
+(3) 9420
+(4) 8760
+= 2
+~ City D has 28% of 147000 = 41160 cars, of which diesel = 3/14 × 41160 = 8820; city B has 38220 cars, of which petrol = 7/13 × 38220 = 20580; difference = 20580 − 8820 = 11760.
+
+Q 54 | aa | Data Analysis
+A pie chart gives the share of the cars in four major cities of a state (total 1,47,000 cars), and a table gives the ratio of diesel to petrol cars in each city:
+City A — 14% of cars, diesel : petrol = 3 : 4
+City B — 26% of cars, diesel : petrol = 6 : 7
+City C — 32% of cars, diesel : petrol = 5 : 3
+City D — 28% of cars, diesel : petrol = 3 : 11
+What is the average number of diesel cars in the four cities?
+(1) 16170
+(2) 17610
+(3) 15720
+(4) 14280
+= 1
+~ Diesel cars: A = 3/7 × 20580 = 8820, B = 6/13 × 38220 = 17640, C = 5/8 × 47040 = 29400, D = 3/14 × 41160 = 8820; total 64680, so the average is 64680/4 = 16170.
+
+Q 55 | aa | Data Analysis
+A pie chart gives the share of the cars in four major cities of a state (total 1,47,000 cars), and a table gives the ratio of diesel to petrol cars in each city:
+City A — 14% of cars, diesel : petrol = 3 : 4
+City B — 26% of cars, diesel : petrol = 6 : 7
+City C — 32% of cars, diesel : petrol = 5 : 3
+City D — 28% of cars, diesel : petrol = 3 : 11
+What is the ratio of the number of petrol cars in the two cities A and D?
+(1) 4 : 13
+(2) 5 : 12
+(3) 3 : 12
+(4) 4 : 11
+= 4
+~ Petrol in A = 4/7 × 20580 = 11760 and petrol in D = 11/14 × 41160 = 32340; dividing both by 2940 gives 11760 : 32340 = 4 : 11.
+
+Q 56 | aa | Coding & Decoding
+If A = D, B = E, C = F and so on, how is DOG written?
+(1) GRJ
+(2) GRK
+(3) GRI
+(4) HSK
+= 1
+~ Each letter moves 3 places forward: D → G, O → R, G → J, so DOG is written GRJ.
+
+Q 57 | aa | Coding & Decoding
+If each letter of the alphabet is coded as the 3rd letter from the current letter, how is 'PEN' coded?
+(1) RGP
+(2) RPG
+(3) QFO
+(4) SFO
+= 1
+~ Counting the current letter as the 1st, the 3rd letter is two places ahead: P → R, E → G, N → P, so PEN is coded RGP.
+
+Q 58 | aa | Coding & Decoding
+If ROSE is coded as 18-15-19-5, how is LILY coded?
+(1) 12-9-12-25
+(2) 12-9-11-25
+(3) 11-9-12-25
+(4) 12-8-12-25
+= 1
+~ Each letter is replaced by its position in the alphabet (R = 18, O = 15, S = 19, E = 5), so LILY = L12, I9, L12, Y25 = 12-9-12-25.
+
+Q 59 | aa | Coding & Decoding
+In a coding scheme IBM is coded as HCL. Then BBA is coded as
+(1) ACZ
+(2) CCA
+(3) CCB
+(4) CBZ
+= 1
+~ IBM → HCL uses the shifts −1, +1, −1 (I→H, B→C, M→L). Applying the same shifts to BBA gives B→A, B→C, A→Z (wrapping round the alphabet), so BBA is coded ACZ.
+
+Q 60 | aa | Coding & Decoding
+If each of the letters A, C, D, E, G, M, N, O, R, S denote different digits between 0 and 9 in the coded expression SEND + MORE = MONEY, then the value of M = ?
+(1) 1
+(2) 2
+(3) 0
+(4) 3
+= 1
+~ The sum of two 4-digit numbers is less than 20000, so the carry into the fifth place of MONEY can only be 1 (and a leading digit cannot be 0); hence M = 1 (the full solution is 9567 + 1085 = 10652).
+
+Q 61 | aa | Coding & Decoding
+If each of the letters from A to I are coded with the decimal digits starting from 1 to 9 (A = 1, B = 2, …, I = 9), what is the result of AED + BCA = ?
+(1) CHE
+(2) CEG
+(3) DBA
+(4) CAD
+= 1
+~ AED = 154 and BCA = 231; 154 + 231 = 385, and 3, 8, 5 correspond to C, H, E, so the answer is CHE.
+
+Q 62 | aa | Coding & Decoding
+If GALAXY is coded as DXIXUV, then the code word for STAR is
+(1) PQXN
+(2) PQXM
+(3) PQXO
+(4) PQOX
+= 3
+~ Each letter of GALAXY is moved 3 places back (G→D, A→X, L→I, X→U, Y→V). Doing the same to STAR gives S→P, T→Q, A→X, R→O, i.e. PQXO.
+
+Q 63 | aa | Coding & Decoding
+If GATE is coded as 10042308, then the word LURE is coded as ____
+(1) 15212108
+(2) 15241805
+(3) 15242108
+(4) 12182105
+= 3
+~ Each letter is written as (alphabet position + 3) in two digits: G = 7+3 = 10, A = 04, T = 23, E = 08. For LURE: L = 12+3 = 15, U = 24, R = 21, E = 08, giving 15242108.
+
+Q 64 | aa | Coding & Decoding
+If 'MAN' = 28, 'WOMAN' = 66, then 'BOY' = ?
+(1) 38
+(2) 42
+(3) 43
+(4) 45
+= 2
+~ The code is the sum of alphabet positions: MAN = 13+1+14 = 28 and WOMAN = 23+15+13+1+14 = 66. So BOY = 2+15+25 = 42.
+
+Q 65 | aa | Coding & Decoding
+In a code language "STUDENT" is coded as "A10B10A11B2A3B7B10". How will you code "FRIEND" in that code language?
+(1) B7A10A3B1B6A5
+(2) B3A5A7A11A9B12
+(3) B9A10A4B6A9B8
+(4) B3B9A5A3B7B2
+= 4
+~ Each letter becomes A (odd position) or B (even position) followed by half its position rounded up: S(19)→A10, T(20)→B10, U(21)→A11, D(4)→B2, etc. FRIEND: F(6)→B3, R(18)→B9, I(9)→A5, E(5)→A3, N(14)→B7, D(4)→B2, giving B3B9A5A3B7B2.
+
+Q 66 | aa | Date, Time & Arrangement
+If 1st January 2024 was a Monday, what day was 31st January 2024?
+(1) Tuesday
+(2) Wednesday
+(3) Thursday
+(4) Friday
+= 2
+~ 31 January is 30 days after 1 January; 30 = 4 weeks + 2 days, so it is 2 days after Monday, i.e. Wednesday.
+
+Q 67 | aa | Date, Time & Arrangement
+What is the angle between the hours hand and minutes hand at 3:30?
+(1) 60°
+(2) 75°
+(3) 90°
+(4) 105°
+= 2
+~ Angle = |30H − 5.5M| = |30×3 − 5.5×30| = |90 − 165| = 75°.
+
+Q 68 | aa | Date, Time & Arrangement
+How many times do the hands of a clock coincide in a day?
+(1) 22
+(2) 24
+(3) 11
+(4) 12
+= 1
+~ The hands coincide 11 times every 12 hours (only once between 11 and 1 o'clock), so in 24 hours they coincide 22 times.
+
+Q 69 | aa | Date, Time & Arrangement
+If A is the brother of E and father of B, and if B is the wife of C and mother of D, how is A related to C?
+(1) Grand father
+(2) Aunt
+(3) Son-in-law
+(4) Father-in-law
+= 4
+~ A is the father of B, and B is C's wife, so A is the father of C's wife, i.e. C's father-in-law.
+
+Q 70 | aa | Date, Time & Arrangement
+In a certain leap year 15th January is a Monday. Then what day is 2nd October of the same year?
+(1) Tuesday
+(2) Wednesday
+(3) Thursday
+(4) Friday
+= 2
+~ Days from 15 Jan to 2 Oct = 16 (Jan) + 29 + 31 + 30 + 31 + 30 + 31 + 31 + 30 + 2 = 261 = 37 weeks + 2 days, so 2 October is 2 days after Monday, i.e. Wednesday.
+
+Q 71 | aa | Date, Time & Arrangement
+In an island, Mother's day is celebrated on the second Sunday of June. In a year, Mother's day was celebrated in the island on 8th June. On what day will Mother's day be celebrated in the next year, which is not a leap year?
+(1) 9th June
+(2) 7th June
+(3) 14th June
+(4) 10th June
+= 3
+~ A non-leap year moves dates forward by one weekday, so 8 June next year is a Monday and 7 June is the first Sunday; the second Sunday is therefore 14 June.
+
+Q 72 | aa | Date, Time & Arrangement
+How many times does the minutes hand rotate in 12 hours?
+(1) 10
+(2) 12
+(3) 11
+(4) 13
+= 2
+~ The minute hand makes one full rotation every hour, so it makes 12 rotations in 12 hours.
+
+Q 73 | aa | Date, Time & Arrangement
+Six persons are sitting around a circular table at equal distances, facing centre. A is between B and C, D is between E and F, E is to the left of A and sat between B and D. Who is sitting opposite to C?
+(1) E
+(2) D
+(3) B
+(4) F
+= 1
+~ The seating in circular order is C, A, B, E, D, F (A between B and C, E between B and D, D between E and F, and F next to C). C and E are three seats apart, so E sits opposite C.
+
+Q 74 | aa | Date, Time & Arrangement
+Six persons are sitting around a circular table at equal distances, facing centre. A is between B and C, D is between E and F, E is to the left of A and sat between B and D. Who is sitting between A and F?
+(1) D
+(2) B
+(3) C
+(4) E
+= 3
+~ The circular order is C, A, B, E, D, F; A and F are both neighbours of C, so C sits between A and F.
+
+Q 75 | aa | Date, Time & Arrangement
+Six persons are sitting around a circular table at equal distances, facing centre. A is between B and C, D is between E and F, E is to the left of A and sat between B and D. Who are sitting between B and F?
+(1) A and D
+(2) A and C
+(3) A and E
+(4) C and D
+= 2
+~ In the circular order C, A, B, E, D, F, going from B to F on one side passes A and C (the other side passes E and D, which is not an option), so the answer is A and C.
+
+Q 76 | ca | Vocabulary
+Choose the option that is closest in meaning to the word escalate:
+(1) Suppress internal concerns
+(2) Increase in intensity or level
+(3) Archive unresolved issues
+(4) Stabilise performance metrics
+= 2
+~ To escalate is to become or make something more intense, serious or higher in level, so "increase in intensity or level" is the closest meaning.
+
+Q 77 | ca | Vocabulary
+Choose the option that is similar in meaning to the word align:
+(1) Harmonise objectives with strategy
+(2) Diversify into unrelated sectors
+(3) Terminate conflicting priorities
+(4) Audit financial compliance
+= 1
+~ To align means to bring things into agreement or line with each other, which matches harmonising objectives with strategy.
+
+Q 78 | ca | Vocabulary
+Choose the option that is NOT similar in meaning to the word recalibrate:
+(1) Fine-tune strategic direction
+(2) Adjust performance benchmarks
+(3) Maintain the status quo unchanged
+(4) Reassess operational metrics
+= 3
+~ To recalibrate is to readjust or reassess something; fine-tuning, adjusting and reassessing all fit, while keeping the status quo unchanged is the opposite.
+
+Q 79 | ca | Vocabulary
+Choose the option that is NOT similar in meaning to the word rationalise:
+(1) Streamline structural inefficiencies
+(2) Provide logical justification
+(3) Introduce deliberate redundancies
+(4) Reorganise overlapping functions
+= 3
+~ Rationalise means either to justify logically or to make an organisation more efficient by removing waste and overlap; introducing deliberate redundancies goes against this.
+
+Q 80 | ca | Vocabulary
+Which of the following is NOT similar in meaning to the word monetisation?
+(1) Convert assets into revenue streams
+(2) Generate income from user engagement
+(3) Provide services free of charge
+(4) Capitalise on intellectual property
+= 3
+~ Monetisation means turning something into a source of money; providing services free of charge earns nothing and is the opposite idea.
+
+Q 81 | ca | Vocabulary
+Choose the correct meaning of the following word: Quest
+(1) search
+(2) veneration
+(3) shake
+(4) amount
+= 1
+~ A quest is a long search or pursuit of something, so "search" is the correct meaning.
+
+Q 82 | ca | Vocabulary
+Choose the correct meaning of the following word: Aversion
+(1) New Verse
+(2) rejoice
+(3) jovial
+(4) dislike
+= 4
+~ Aversion is a strong feeling of dislike or unwillingness towards something.
+
+Q 83 | ca | Vocabulary
+Choose the correct opposite of the following word: Amiable
+(1) cowardly
+(2) lazy
+(3) greedy
+(4) hostile
+= 4
+~ Amiable means friendly and pleasant, so its opposite is hostile (unfriendly, aggressive).
+
+Q 84 | ca | Vocabulary
+Choose the correct meaning of the following word: Sleuth
+(1) a teacher
+(2) a mathematician
+(3) a detective
+(4) a botanist
+= 3
+~ A sleuth is a person who investigates crimes or mysteries, i.e. a detective.
+
+Q 85 | ca | Vocabulary
+Choose the correct opposite of the following word: Kindle
+(1) extinguish
+(2) ignite
+(3) put out
+(4) sympathetic
+= 1
+~ To kindle is to light a fire or arouse a feeling; its opposite is to extinguish. ("Ignite" is a synonym; "put out" also means extinguish, but the key gives the single word "extinguish".)
+
+Q 86 | ca | Vocabulary
+To corroborate a claim means to:
+(1) Contradict it with new data
+(2) Support or confirm it
+(3) Restate it in simpler terms
+(4) Dismiss it as irrelevant
+= 2
+~ To corroborate is to support or confirm a statement or claim with further evidence.
+
+Q 87 | ca | Functional English
+Choose the correct meaning of "to keep something under wraps."
+(1) to reveal a secret unexpectedly
+(2) to keep something confidential
+(3) to discuss an issue openly in public
+(4) to exaggerate a minor problem
+= 2
+~ To keep something under wraps means to keep it secret or confidential and not let others know about it.
+
+Q 88 | ca | Vocabulary
+Choose the word opposite in meaning to "Scarce."
+(1) Rare
+(2) Insufficient
+(3) Plentiful
+(4) Limited
+= 3
+~ Scarce means in short supply; rare, insufficient and limited are similar in meaning, while plentiful (available in large amounts) is the opposite.
+
+Q 89 | ca | Functional English
+Choose the correct meaning of the idiom "to throw in the towel."
+(1) To celebrate victory
+(2) To admit defeat
+(3) To delay a decision
+(4) To start a fight
+= 2
+~ The idiom comes from boxing, where throwing a towel into the ring signals surrender; it means to give up or admit defeat.
+
+Q 90 | ca | Business & Computer Terminology
+Choose the option that is closest in meaning to the term/phrase paradigm shift in the following sentence: The company's transition to a decentralised digital infrastructure marked a paradigm shift in its operating model.
+(1) Temporary structural adjustment
+(2) Fundamental change in underlying approach
+(3) Minor policy revision
+(4) Incremental workflow update
+= 2
+~ A paradigm shift is a fundamental change in the basic way of thinking or working, not a minor, temporary or incremental adjustment.
+
+Q 91 | ca | Functional English
+From the given options, identify the sentence that is most formal in tone and language:
+(1) It's great to have you here today; we'd love to share our ideas with you.
+(2) Thanks for making the time; we're excited to walk you through what we've been working on.
+(3) We sincerely appreciate the opportunity to present our proposal and value your time this morning.
+(4) Thank you for your time; we're eager to present our proposal.
+= 3
+~ Option 3 avoids contractions and casual phrases ("great", "we'd love", "walk you through") and uses formal vocabulary such as "sincerely appreciate" and "opportunity to present", so it is the most formal.
+
+Q 92 | ca | Grammar & Usage
+Choose the correct option to describe what type the following sentence is:
+Ensure that all contractual obligations are reviewed before initiating the acquisition process.
+(1) Declarative
+(2) Interrogative
+(3) Exclamatory
+(4) Imperative
+= 4
+~ The sentence begins with the base verb "Ensure" and has an understood subject "you"; it gives an instruction, so it is an imperative sentence.
+
+Q 93 | ca | Grammar & Usage
+Choose the correct verb forms to fill the gaps in the following sentence:
+If you ______ your company's data governance framework this quarter, you ______ regulatory penalties in the next audit cycle.
+(1) strengthens | is avoiding
+(2) will strengthen | avoided
+(3) strengthen | will avoid
+(4) have strengthened | will avoid
+= 3
+~ This is a first conditional: the if-clause takes the simple present ("you strengthen") and the main clause takes "will" + base verb ("you will avoid").
+
+Q 94 | ca | Grammar & Usage
+Which sentence is NOT in the active voice?
+(1) The lead researcher meticulously documented every stage of the experiment.
+(2) The policy committee will review the proposal after careful deliberation.
+(3) The manuscript was revised extensively in accordance with the recommendations of the reviewers.
+(4) The analyst evaluated the dataset and identified subtle patterns in the results.
+= 3
+~ In option 3 the subject "the manuscript" receives the action and the verb is "was revised" (be + past participle), so it is passive; the other three have the doer as subject.
+
+Q 95 | ca | Grammar & Usage
+Fill in the gap in the following sentence choosing the correct option:
+Despite months of speculation about internal disagreements within the leadership team, the board announced that the director ______ before the investigation was formally concluded.
+(1) been resigned
+(2) had resigned
+(3) have been resigned
+(4) to be resigned
+= 2
+~ The resignation happened before another past event (the investigation concluding) and is reported after "announced", so the past perfect "had resigned" is needed; "resign" is intransitive here, so passive forms are wrong.
+
+Q 96 | ca | Grammar & Usage
+Choose the direct speech for the following:
+Raj said that he wanted to become a doctor.
+(1) Raj said, "I wanting to become a doctor".
+(2) Raj said, "I wants to become a doctor".
+(3) Raj said, "I want to become a doctor".
+(4) Raj said, "I wanted to became a doctor".
+= 3
+~ In direct speech the reported past "wanted" goes back to the present "want", and "he" becomes "I"; "I want" is the only grammatical form among the options.
+
+Q 97 | ca | Grammar & Usage
+Choose the indirect speech for the following:
+He said to Ankit, "You can come with me tomorrow".
+(1) He told Ankit that he (Ankit) should go with him the next day.
+(2) He told Ankit that he (Ankit) could go with him the next day.
+(3) He told Ankit that he (Ankit) might go with him tomorrow.
+(4) He told Ankit that he (Ankit) will go with him tomorrow.
+= 2
+~ In indirect speech "said to" becomes "told", "can" becomes "could", "come" becomes "go" and "tomorrow" becomes "the next day", which gives option 2.
+
+Q 98 | ca | Functional English
+Choose the option that indicates the main function of this sentence:
+You should review the data carefully before drawing any conclusions.
+(1) Giving information
+(2) Making a request
+(3) Expressing regret
+(4) Giving advice
+= 4
+~ The modal "should" is used to recommend a course of action, so the sentence gives advice.
+
+Q 99 | ca | Grammar & Usage
+Which of the following sentences is in the passive voice?
+(1) The research team conducted a comprehensive analysis of the archival records.
+(2) The archival records were examined in detail for a comprehensive analysis by the research team.
+(3) The research team carefully examined the archival records during the study.
+(4) The research team had been examining the archival records throughout the project.
+= 2
+~ Option 2 has the receiver of the action ("the archival records") as subject with "were examined" and names the doer with "by the research team", so it is passive; the others are active.
+
+Q 100 | ca | Grammar & Usage
+From the options given, identify the correct direct speech form of the following sentence: The supervisor requested the interns to send the updated schedule by that evening.
+(1) The supervisor said to the interns, "Send the updated schedule tomorrow evening."
+(2) The supervisor told to interns, "Send the updated schedule by evening."
+(3) The supervisor said to the interns, "Please send the updated schedule by this evening."
+(4) The supervisor said that, "Please send the updated schedule by tomorrow evening."
+= 3
+~ "Requested" becomes "said to ... Please", and "that evening" goes back to "this evening" in direct speech, which gives option 3.
+
+Q 101 | ca | Grammar & Usage
+Identify the part of speech of the word "honesty" in the sentence:
+Honesty is an important virtue.
+(1) noun
+(2) adjective
+(3) adverb
+(4) verb
+= 1
+~ "Honesty" names a quality and is the subject of the sentence, so it is an (abstract) noun.
+
+Q 102 | ca | Grammar & Usage
+Choose the correct passive form of the sentence.
+They will complete the project next month.
+(1) The project will be completed next month.
+(2) The project will completed next month.
+(3) The project has been completed next month.
+(4) The project was completed next month.
+= 1
+~ The passive of the simple future "will complete" is "will be completed", and the object "the project" becomes the subject.
+
+Q 103 | ca | Grammar & Usage
+Choose the correct indirect speech:
+He said, "I will finish the work tomorrow."
+(1) He said that he can finish the work the next day.
+(2) He said that he wants to finish the work tomorrow.
+(3) He said that he finishes the work the next day.
+(4) He said that he would finish the work the next day.
+= 4
+~ With a past reporting verb "will" changes to "would", "I" becomes "he" and "tomorrow" becomes "the next day".
+
+Q 104 | ca | Grammar & Usage
+Choose the correct option to complete the sentence:
+He is ______ honest politician respected by many citizens.
+(1) an
+(2) a
+(3) the
+(4) no article needed
+= 1
+~ "Honest" begins with a silent h and so with a vowel sound, so the indefinite article "an" is used.
+
+Q 105 | ca | Grammar & Usage
+Choose the correct question tag:
+He is expected to attend the meeting, ______ ?
+(1) isn't he
+(2) is he
+(3) was he
+(4) wasn't he
+= 1
+~ A positive statement with the present-tense auxiliary "is" takes a negative tag with the same auxiliary: "isn't he?".
+
+Q 106 | ca | Vocabulary
+Fill in the blanks with suitable word/words:
+Please ______ my certificate.
+(1) look at
+(2) after
+(3) look through
+(4) look
+= 1
+~ "Look" needs the preposition "at" before an object, so "Please look at my certificate" means please examine it; "look" alone or "after" alone does not fit.
+
+Q 107 | ca | Grammar & Usage
+Each sentence places the word "only" in a different position, which changes the meaning.
+Choose the sentence that correctly conveys the meaning: The committee approved nothing else but the revised proposal.
+(1) Only the committee approved the revised proposal.
+(2) The only committee approved the revised proposal.
+(3) The committee approved only the revised proposal.
+(4) The committee approved the only revised proposal.
+= 3
+~ Placing "only" just before "the revised proposal" limits what was approved, meaning the committee approved nothing else; the other positions limit who approved or describe the committee or proposal.
+
+Q 108 | ca | Grammar & Usage
+Identify the sentence which has no errors in it:
+(1) The committee have been decided to postpone the conference until next month.
+(2) The committee has decided to postpone the conference until next month.
+(3) The committee were being decided to postpone the conference until next month.
+(4) The committee decides to postpone the conference will be next month.
+= 2
+~ "The committee has decided" uses the correct active present perfect with a singular collective noun; the others wrongly use passive forms or mix up the clause structure.
+
+Q 109 | ca | Grammar & Usage
+Fill in the gap in the following sentence choosing the correct option:
+Neither the manager nor the employees ______ aware of the sudden policy change.
+(1) have
+(2) been
+(3) were
+(4) has
+= 3
+~ With "neither ... nor" the verb agrees with the nearer subject, the plural "employees", and "aware" needs a form of "be", so "were" is correct.
+
+Q 110 | ca | Grammar & Usage
+Fill in the gap in the following sentence choosing the correct option:
+During the strategy retreat, the senior executives reminded ______ that meaningful organisational change often requires sustained collaboration.
+(1) oneself
+(2) themselfs
+(3) themselves
+(4) theirselves
+= 3
+~ The object refers back to the plural subject "the senior executives", so the reflexive pronoun is "themselves"; "themselfs" and "theirselves" are not standard words.
+
+Q 111 | ca | Business & Computer Terminology
+What does machine learning mean?
+(1) A programming language used for software development
+(2) A system that allows computers to repair hardware automatically
+(3) A branch of artificial intelligence that enables systems to learn from data
+(4) A type of artificial intelligence used only to generate images and artwork
+= 3
+~ Machine learning is the part of artificial intelligence in which systems learn patterns from data and improve without being explicitly programmed for every case.
+
+Q 112 | ca | Business & Computer Terminology
+A venture capitalist is ______.
+(1) an investor who provides funding to high-growth startups
+(2) a manager responsible for company funding and profits
+(3) a government official regulating high-growth startups and their equity shares
+(4) a consultant who arranges bank funding for high-growth startups
+= 1
+~ A venture capitalist invests money, usually in return for equity, in young companies with high growth potential.
+
+Q 113 | ca | Business & Computer Terminology
+In networking, what does the abbreviation VPN stand for?
+(1) Verified Protocol Node
+(2) Virtual Private Network
+(3) Virtual Processing Network
+(4) Variable Protection Network
+= 2
+~ VPN stands for Virtual Private Network, an encrypted connection over a public network that works like a private one.
+
+Q 114 | ca | Business & Computer Terminology
+What does the term due diligence refer to in business transactions?
+(1) A policy that allows companies to delay financial reporting
+(2) A comprehensive investigation or evaluation conducted before entering into an agreement or investment
+(3) A marketing strategy designed to increase brand visibility
+(4) A method used to reduce employee workload in large organisations
+= 2
+~ Due diligence is the careful investigation of a company's finances, legal position and risks carried out before signing a deal or making an investment.
+
+Q 115 | ca | Business & Computer Terminology
+What does the term bootstrapping mean in entrepreneurship?
+(1) Outsourcing product development
+(2) Borrowing large funds from venture capital firms
+(3) Funding a startup using personal savings and internal revenue
+(4) Expanding a company through mergers
+= 3
+~ Bootstrapping means building a business with the founder's own savings and the money the business itself earns, without outside investors.
+
+Q 116 | ca | Business & Computer Terminology
+Which type of storage device uses magnetic technology?
+(1) optical disk
+(2) compact disk
+(3) flash drive
+(4) hard disk
+= 4
+~ A hard disk stores data magnetically on spinning platters; optical and compact disks use lasers and flash drives use electronic (semiconductor) memory.
+
+Q 117 | ca | Business & Computer Terminology
+Which type of memory is the fastest in a computer system?
+(1) cache memory
+(2) RAM memory
+(3) ROM memory
+(4) virtual memory
+= 1
+~ Cache memory sits closest to the CPU and is made of very fast memory, so it is faster than RAM, ROM and disk-based virtual memory.
+
+Q 118 | ca | Business & Computer Terminology
+Which term refers to the total sales of a business before any expenses are deducted?
+(1) revenue
+(2) profit
+(3) capital
+(4) equity
+= 1
+~ Revenue is the total income from sales before expenses are subtracted; profit is what remains after expenses.
+
+Q 119 | ca | Business & Computer Terminology
+Which term refers to money borrowed by a business?
+(1) asset
+(2) liability
+(3) equity
+(4) income
+= 2
+~ Money a business has borrowed is an obligation it must repay, which makes it a liability; assets are what it owns, equity is the owners' stake, and income is what it earns.
+
+Q 120 | ca | Business & Computer Terminology
+Choose the correct term to complete the sentence.
+The financial year statement showing profit or loss is called a _______.
+(1) sales record
+(2) profit statement
+(3) balance sheet
+(4) cash receipt
+= 3
+~ The official key gives "balance sheet", the year-end financial statement that sets out a firm's financial position, including the profit or loss for the year carried to it; a sales record and a cash receipt only record single transactions.
+
+Q 121 | ca | Business & Computer Terminology
+Which of the following is typically NOT included in meeting minutes?
+(1) Names of attendees
+(2) Decisions made
+(3) Personal opinions of the chairperson
+(4) Date and time of the meeting
+= 3
+~ Minutes are an objective record of a meeting: who attended, when it was held and what was decided; the chairperson's personal opinions are not recorded.
+
+Q 122 | ca | Business & Computer Terminology
+Which of the following is a key ethical issue in business computing?
+(1) Data privacy
+(2) Faster internet connectivity
+(3) Increased use of spreadsheets
+(4) Enhanced video conferencing tools
+= 1
+~ Protecting the personal data of customers and employees is a central ethical concern in business computing; the other options are technical improvements, not ethical issues.
+
+Q 123 | ca | Business & Computer Terminology
+GUI stands for _____
+(1) General User Interface
+(2) Graphical User Interface
+(3) Global Utility Integration
+(4) General Utility Instruction
+= 2
+~ GUI means Graphical User Interface, which lets users work with a computer through windows, icons and menus instead of typed commands.
+
+Q 124 | ca | Business & Computer Terminology
+What does the Program Manager typically do in a Windows environment?
+(1) It manages the computer's hardware
+(2) It handles networking tasks and settings
+(3) It provides a graphical interface to launch and organize installed programs
+(4) It monitors system performance and resources
+= 3
+~ In Windows the Program Manager was the shell that showed program groups and icons, letting users start and organize their installed applications graphically.
+
+Q 125 | ca | Business & Computer Terminology
+In networking, bandwidth refers to _______.
+(1) the number of users connected
+(2) the maximum data transfer rate
+(3) the physical width of cables
+(4) the encryption strength
+= 2
+~ Bandwidth is the maximum amount of data a network link can carry per unit of time, usually measured in bits per second.
+
+Q 146 | ma | Arithmetic
+An employee's salary has been increased by 15000 rupees. If his annual salary now equals 90000 rupees, then what is the percentage of increment?
+(1) 15%
+(2) 20%
+(3) 22%
+(4) 25%
+= 2
+~ The salary before the increase was 90000 − 15000 = 75000, so the increment is 15000/75000 × 100 = 20%.
+
+Q 147 | ma | Arithmetic
+In a family, the father is older than the mother. The father is three times as old as his son, and the mother is twice as old as her daughter. The age difference between the parents is the same as the age difference between the children. Five years ago, the sum of the parents' ages was three times the sum of the children's ages. Which one of the following is correct?
+(1) Son's age is 15 years
+(2) Son's age is 20 years
+(3) Father's age is 35 years
+(4) Father's age is 40 years
+= 1
+~ Take son = 15: father = 45; with mother = 2d and 45 − 2d = d − 15 we get daughter 20, mother 40. Check five years ago: parents 40 + 35 = 75 and children 10 + 15 = 25, and 75 = 3 × 25, so the son is 15 (father 45), which fits every condition.
+
+Q 148 | ma | Algebra & Geometry
+If (x^(−3/2) · (xy^(−2))^(−1/2) · (x^(−1))^(−2/3))^3 = x^k y^l, then l − k = ?
+(1) 5
+(2) 6
+(3) 7
+(4) −7
+= 3
+~ Inside the bracket the power of x is −3/2 − 1/2 + 2/3 = −4/3 and the power of y is (−2)(−1/2) = 1; cubing gives x^(−4) y^3, so k = −4, l = 3 and l − k = 7.
+
+Q 149 | ma | Arithmetic
+A pump can fill a tank with water in 2 hours. Because of a leak, it took 2 1/3 hours to fill the tank. The leak alone can drain all the water of the tank in:
+(1) 4 1/3 hours
+(2) 7 hours
+(3) 8 hours
+(4) 14 hours
+= 4
+~ Leak rate = 1/2 − 1/(7/3) = 1/2 − 3/7 = 1/14 of the tank per hour, so the leak alone empties the tank in 14 hours.
+
+Q 150 | ma | Algebra & Geometry
+If a^x + a^(−x) = 3, then a^(4x) + a^(−4x) equals
+(1) 37
+(2) 42
+(3) 47
+(4) 52
+= 3
+~ Squaring gives a^(2x) + a^(−2x) = 3² − 2 = 7; squaring again gives a^(4x) + a^(−4x) = 7² − 2 = 47.
+
+Q 151 | ma | Statistics & Probability
+The average of 20 numbers is 0. At the most how many of them can be greater than 0?
+(1) 0
+(2) 1
+(3) 10
+(4) 19
+= 4
+~ The sum must be 0, so at least one number must be negative (or zero) to balance the positives; 19 numbers can be positive with the 20th equal to minus their sum.
+
+Q 152 | ma | Algebra & Geometry
+Let 0 < a < b < c be rational numbers such that 1/a + 1/b + 1/c = 1. Which of the following is always true?
+(1) a < 1 < b < c
+(2) a < b < 1 < c
+(3) a < b < c < 1
+(4) 1 < a < b < c
+= 4
+~ If a ≤ 1 then 1/a ≥ 1 and, with the positive terms 1/b and 1/c added, the sum would exceed 1; so a > 1 and hence 1 < a < b < c.
+
+Q 153 | ma | Arithmetic
+An equal amount of water and milk are mixed in a container. Of that mixture, 20% is removed and replaced with milk. From the resulting mixture, 20% is again removed and replaced with water. What is the percentage of milk in the final mixture?
+(1) 48%
+(2) 50%
+(3) 52%
+(4) 54%
+= 1
+~ Take 100 units with 50 milk: removing 20% leaves 40 milk and adding 20 milk gives 60; removing 20% again leaves 48 milk and water is added, so milk is 48%.
+
+Q 154 | ma | Arithmetic
+A shopkeeper marks an item 40% above the cost price and gives a discount of 20%. His profit percentage is:
+(1) 12%
+(2) 16%
+(3) 20%
+(4) 24%
+= 1
+~ Selling price = 1.40 × 0.80 = 1.12 times the cost price, so the profit is 12%.
+
+Q 155 | ma | Arithmetic
+The largest power of 3 which is a factor of 13 × 14 × 15 × … × 100 is denoted by 3^k, then k = ?
+(1) 42
+(2) 43
+(3) 45
+(4) 48
+= 2
+~ The product is 100!/12!; the power of 3 in 100! is 33 + 11 + 3 + 1 = 48 and in 12! is 4 + 1 = 5, so k = 48 − 5 = 43.
+
+Q 156 | ma | Algebra & Geometry
+If 5a/(6b) + 3b/(10a) = 1, then 5a : 4b = ?
+(1) 3 : 5
+(2) 3 : 4
+(3) 1 : 2
+(4) 5 : 7
+= 2
+~ With t = a/b, multiplying by 30t gives 25t² − 30t + 9 = 0, i.e. (5t − 3)² = 0, so a/b = 3/5; then 5a : 4b = 15 : 20 = 3 : 4.
+
+Q 157 | ma | Arithmetic
+A number a is 12% more than another number b, then a : b = ?
+(1) 27 : 25
+(2) 35 : 27
+(3) 35 : 28
+(4) 28 : 25
+= 4
+~ a = 1.12b, so a : b = 112 : 100 = 28 : 25.
+
+Q 158 | ma | Arithmetic
+A number a is 10% more than another number b. Then by what percent b is less than a?
+(1) 11 1/11%
+(2) 10%
+(3) 8 1/11%
+(4) 9 1/11%
+= 4
+~ If b = 100 then a = 110; b is 10 less than a, which is 10/110 × 100 = 9 1/11% of a.
+
+Q 159 | ma | Arithmetic
+A can do a work in 15 days and B in 20 days. They work together for 5 days. The fraction of work left is
+(1) 5/12
+(2) 1/3
+(3) 1/2
+(4) 3/5
+= 1
+~ Together they do 1/15 + 1/20 = 7/60 per day, so in 5 days they finish 35/60 = 7/12 and 5/12 of the work is left.
+
+Q 160 | ma | Arithmetic
+Two cars start from one point in the same direction. The first car moves at a constant speed of 90 km/hr. The second car travels at 60 km/hr for the first 2 hours, then it increases its speed to 120 km/hr. After how much time will the second car be 100 kilometers ahead of the first car?
+(1) 5 hours 20 minutes
+(2) 7 hours 40 minutes
+(3) 5 hours 40 minutes
+(4) 7 hours 20 minutes
+= 1
+~ After 2 hours the second car is 180 − 120 = 60 km behind; it then gains 120 − 90 = 30 km per hour and must gain 60 + 100 = 160 km, which takes 160/30 = 16/3 hours = 5 hours 20 minutes after it speeds up (the key counts the time from the speed change).
+
+Q 161 | ma | Algebra & Geometry
+The expression (2^(x+3) × 4^(2x−1))² × 8^(1−x) / (16^(x+1) × 2^(3−2x)) equals
+(1) 2^(5x+2)
+(2) 2^(7x−4)
+(3) 2^(3x−5)
+(4) 2^(5x−2)
+= 4
+~ Numerator = (2^(x+3) · 2^(4x−2))² · 2^(3−3x) = 2^(10x+2) · 2^(3−3x) = 2^(7x+5); denominator = 2^(4x+4) · 2^(3−2x) = 2^(2x+7); the quotient is 2^(5x−2).
+
+Q 162 | ma | Arithmetic
+Given that gcd(a, b, c) = 8, lcm(a, b) = 48, and lcm(b, c) = 72, what is the lcm(a, b, c)?
+(1) 120
+(2) 96
+(3) 72
+(4) 144
+= 4
+~ lcm(a, b, c) = lcm(lcm(a, b), lcm(b, c)) = lcm(48, 72) = lcm(2^4·3, 2^3·3^2) = 2^4·3^2 = 144.
+
+Q 163 | ma | Arithmetic
+In a group, the ratio of the number of men to women is 4:5, and the ratio of the number of women to children is 3:7. If there are 84 men in the group, the number of children is
+(1) 217
+(2) 245
+(3) 280
+(4) 294
+= 2
+~ Men : women : children = 12 : 15 : 35; 84 men means one part is 7, so children = 35 × 7 = 245.
+
+Q 164 | ma | Algebra & Geometry
+For what values of k are the roots of x² + (2k + 3)x + (k² + 3k + 1) = 0 imaginary?
+(1) for no real values of k
+(2) k = 2
+(3) k = −1
+(4) k = 1
+= 1
+~ The discriminant is (2k + 3)² − 4(k² + 3k + 1) = 9 − 4 = 5, which is always positive, so the roots are real for every real k and never imaginary.
+
+Q 165 | ma | Algebra & Geometry
+Let f: [0, ∞) → ℝ be defined as f(x) = x/(1 + x). Then which of the following is true?
+(1) f is bijective
+(2) f is one-one but not onto
+(3) f is onto but not one-one
+(4) f is neither one-one nor onto
+= 2
+~ f(x) = 1 − 1/(1 + x) is strictly increasing, so it is one-one, but its values lie only in [0, 1), not all of ℝ, so it is not onto.
+
+Q 166 | ma | Arithmetic
+A person sells an article, whose cost price is C, for rupees 999, with a profit percent equal to C%, then C = ?
+(1) 250
+(2) 270
+(3) 275
+(4) 300
+= 2
+~ C(1 + C/100) = 999 gives C² + 100C − 99900 = 0; C = 270 works since 270 × 370 = 99900 (selling at 270 × 1.37 = 999).
+
+Q 167 | ma | Arithmetic
+Two trains P and Q move with different speeds at different times, between two stations A and B which are at a distance 450 km apart. If P covers the distance in one hour earlier than Q, and if the speed of Q is 5 kmph less than P, then the speed of Q (in kmph) is
+(1) 48
+(2) 42
+(3) 45
+(4) 54
+= 3
+~ With Q's speed v, 450/v − 450/(v + 5) = 1 gives v(v + 5) = 2250, so v = 45 km/h (450/45 = 10 h versus 450/50 = 9 h).
+
+Q 168 | ma | Arithmetic
+In completing a job, the working efficiencies of three persons A, B and C are described as follows: A and B together can complete half of the job in 15 days, B and C together can finish the job in 12 days, A and C together can finish 1/7th of the job in 60 days. In how many days A, B and C together can finish the job?
+(1) 16.8
+(2) 7
+(3) 5
+(4) 8
+= 1
+~ Daily rates: A+B = 1/30, B+C = 1/12, A+C = 1/420; adding gives 2(A+B+C) = (14 + 35 + 1)/420 = 50/420, so A+B+C = 5/84 and the job takes 84/5 = 16.8 days.
+
+Q 169 | ma | Algebra & Geometry
+The length of a rectangle is 14 cm more than its breadth. If a diagonal of the rectangle is 26 cm, then what is the area (in cm²) of the rectangle?
+(1) 180
+(2) 210
+(3) 240
+(4) 250
+= 3
+~ b² + (b + 14)² = 676 gives b² + 14b − 240 = 0, so b = 10 and length = 24; area = 10 × 24 = 240 cm².
+
+Q 170 | ma | Arithmetic
+If x/y = 3/5, x + y = 64, then x = ?
+(1) 24
+(2) 36
+(3) 40
+(4) 48
+= 1
+~ x and y are 3 and 5 parts of 8 parts totalling 64, so one part is 8 and x = 24.
+
+Q 171 | ma | Arithmetic
+Let x = 1/(1 + 1/(1 + 1/(1 + 1/2))), then x = ?
+(1) 3/5
+(2) 5/8
+(3) 8/13
+(4) 13/21
+= 2
+~ Working from the bottom: 1 + 1/2 = 3/2, 1 + 2/3 = 5/3, 1 + 3/5 = 8/5, so x = 5/8.
+
+Q 172 | ma | Algebra & Geometry
+A cube is melted and recast into a sphere. If the edge of the cube is 6 cm, the radius of the sphere is:
+(1) 2.5 cm
+(2) 5 cm
+(3) 3.7 cm
+(4) 4.2 cm
+= 3
+~ Equal volumes: (4/3)πr³ = 216, so r³ = 648/(4π) ≈ 51.6 and r ≈ 3.72 cm, i.e. about 3.7 cm.
+
+Q 173 | ma | Arithmetic
+The ratio of the ages of A and B is 4:5. After 8 years, it becomes 5:6. Then the present age of A is
+(1) 24 years
+(2) 32 years
+(3) 40 years
+(4) 48 years
+= 2
+~ Let the ages be 4x and 5x; then (4x + 8)/(5x + 8) = 5/6 gives 24x + 48 = 25x + 40, so x = 8 and A is 4 × 8 = 32 years old.
+
+Q 174 | ma | Algebra & Geometry
+A wire of length L is bent to form a square. If instead it is bent into a circle, the ratio of areas (circle : square) is
+(1) π : 4
+(2) π : 2
+(3) 4 : π
+(4) π : 1
+= 3
+~ The square has side L/4, so its area is L²/16; the circle has radius L/(2π), so its area is L²/(4π). Circle : square = (1/(4π)) : (1/16) = 16 : 4π = 4 : π.
+
+Q 175 | ma | Arithmetic
+The remainder of 1³ + 2³ + 3³ + … + 20³ when it is divided by 9.
+(1) 0
+(2) 2
+(3) 3
+(4) 5
+= 1
+~ The sum of the first n cubes is [n(n+1)/2]², so the sum is 210² = 44100. Its digits add up to 9, so it is divisible by 9 and the remainder is 0.
+
+Q 176 | ma | Arithmetic
+Three persons P, Q and R invest in a joint business in the ratio 3 : 4 : 5. The year end profits are shared in the ratio 4 : 5 : 7. If Q receives Rs. 100000 towards his share in the profit which is equal to 1/5th of his investment, then what is the investment made by R?
+(1) Rs. 600000
+(2) Rs. 625000
+(3) Rs. 650000
+(4) Rs. 675000
+= 2
+~ Q's profit of Rs. 100000 is 1/5 of his investment, so Q invested Rs. 500000. Q has 4 parts of the 3 : 4 : 5 investment ratio, so one part is Rs. 125000 and R invested 5 × 125000 = Rs. 625000.
+
+Q 177 | ma | Arithmetic
+If m : n = 2 : 5 and lcm(m, n) = 6300, then
+(1) n = 3150
+(2) n = 1260
+(3) n = 1575
+(4) n = 2100
+= 1
+~ Write m = 2k and n = 5k, where k is their HCF; then lcm = 2 × 5 × k = 10k = 6300, so k = 630 and n = 5 × 630 = 3150.
+
+Q 178 | ma | Algebra & Geometry
+lim (x→0) [(1 − x)ⁿ − 1] / x =
+(1) 1
+(2) −1
+(3) n
+(4) −n
+= 4
+~ For small x, (1 − x)ⁿ ≈ 1 − nx, so the numerator is about −nx and the limit is −n. L'Hôpital's rule gives the same: −n(1 − x)ⁿ⁻¹ at x = 0 is −n.
+
+Q 179 | ma | Arithmetic
+A person travels from a place A to another place B. First half of the journey is covered with a speed of 48 kmph and the remaining half at a speed of 42 kmph. Then the average speed (in kmph) is
+(1) 44.8
+(2) 44.6
+(3) 44.4
+(4) 45
+= 1
+~ For two equal distances the average speed is the harmonic mean 2ab/(a + b) = (2 × 48 × 42)/90 = 4032/90 = 44.8 km/h.
+
+Q 180 | ma | Arithmetic
+Which one of the following is the correct ordering of the given rational numbers?
+(1) −3/2 < 7/(−4) < −1/3 < 5/6 < 8/3
+(2) 7/(−4) < −3/2 < −1/3 < 5/6 < 8/3
+(3) −3/2 < −1/3 < 7/(−4) < 5/6 < 8/3
+(4) −1/3 < −3/2 < 7/(−4) < 5/6 < 8/3
+= 2
+~ In decimals, 7/(−4) = −1.75, −3/2 = −1.5, −1/3 ≈ −0.33, 5/6 ≈ 0.83 and 8/3 ≈ 2.67, so the increasing order is 7/(−4) < −3/2 < −1/3 < 5/6 < 8/3.
+
+Q 181 | ma | Algebra & Geometry
+If abc ≠ 0 and 2b = 3c − a, then (a³ + 8b³ − 27c³)/(abc) = ?
+(1) 18
+(2) −18
+(3) 9
+(4) −9
+= 2
+~ The condition gives a + 2b + (−3c) = 0. When x + y + z = 0, x³ + y³ + z³ = 3xyz, so a³ + (2b)³ + (−3c)³ = 3·a·2b·(−3c) = −18abc. Dividing by abc gives −18.
+
+Q 182 | ma | Algebra & Geometry
+A solid is formed by placing a right circular cone perfectly on top of a right circular cylinder such that both have the same base radius. If the radius of the base is 7 cm, height of the cylinder is 24 cm, and height of the cone is 9 cm, then by considering π = 22/7, the volume of the solid in cm³ is
+(1) 3160
+(2) 3147
+(3) 4158
+(4) 4284
+= 3
+~ Volume = πr²h + (1/3)πr²H = πr²(24 + 3) = (22/7) × 49 × 27 = 154 × 27 = 4158 cm³.
+
+Q 183 | ma | Algebra & Geometry
+If a^(x−y) = 27 and a^(x+y) = 2187, then the value of a^(3y) is
+(1) 9
+(2) 81
+(3) 243
+(4) 729
+= 4
+~ Dividing the two equations gives a^(2y) = 2187/27 = 81, so a^y = 9 and a^(3y) = 9³ = 729.
+
+Q 184 | ma | Algebra & Geometry
+If p and q are any two propositions, then the statement logically equivalent to p → ~q is
+(1) p ∨ q
+(2) (p ∧ q)
+(3) ~(p ∨ q)
+(4) ~(p ∧ q)
+= 4
+~ An implication p → r is equivalent to ~p ∨ r, so p → ~q ≡ ~p ∨ ~q, which by De Morgan's law is ~(p ∧ q).
+
+Q 185 | ma | Algebra & Geometry
+Equation of cylinder with axis as z-axis and passing through the curve x² + y² − 2z = 0, x + y + z = 1 is:
+(1) x² + y² − 2x − 2y − 2 = 0
+(2) x² − y² − 2x + 2y − 2 = 0
+(3) x² + y² + 2x + 2y − 2 = 0
+(4) x² + y² − 2x − 2y + 2 = 0
+= 3
+~ A cylinder whose generators are parallel to the z-axis is found by eliminating z. Putting z = 1 − x − y into x² + y² − 2z = 0 gives x² + y² + 2x + 2y − 2 = 0.
+
+Q 186 | ma | Algebra & Geometry
+A path of 2 m width is built inside along the boundary of a rectangular park of 40 m long and 30 m wide. The area of the path in m² is
+(1) 219
+(2) 144
+(3) 296
+(4) 264
+= 4
+~ The park is 40 × 30 = 1200 m². The inner rectangle is (40 − 4) × (30 − 4) = 36 × 26 = 936 m², so the path covers 1200 − 936 = 264 m².
+
+Q 187 | ma | Algebra & Geometry
+If each edge of a cube is increased by 10% then the increase in its surface area is
+(1) 21%
+(2) 20%
+(3) 22%
+(4) 24%
+= 1
+~ Surface area varies as the square of the edge, so it is multiplied by 1.1² = 1.21, which is a 21% increase.
+
+Q 188 | ma | Arithmetic
+Which one of the following statements is true about the natural numbers?
+(1) Every prime number is odd.
+(2) Sum of two prime numbers is never a prime.
+(3) If a and b are relatively prime, then lcm(a, b) = ab.
+(4) The number of primes up to 20 is 7.
+= 3
+~ Since lcm(a, b) × hcf(a, b) = ab and coprime numbers have hcf 1, their lcm is ab. The others are false: 2 is an even prime, 2 + 3 = 5 is prime, and there are 8 primes up to 20.
+
+Q 189 | ma | Algebra & Geometry
+Solve for x if e^(2x) − 5eˣ + 6 = 0
+(1) ln 2, ln 5
+(2) ln 3, ln 7
+(3) ln 2, ln 3
+(4) ln 5, ln 7
+= 3
+~ Putting t = eˣ gives t² − 5t + 6 = (t − 2)(t − 3) = 0, so eˣ = 2 or 3 and x = ln 2 or ln 3.
+
+Q 190 | ma | Algebra & Geometry
+A chord of length 16 cm is drawn in a circle such that its distance from the center is 6 cm. The area of the square circumscribing the circle is
+(1) 64 cm²
+(2) 100 cm²
+(3) 256 cm²
+(4) 400 cm²
+= 4
+~ Half the chord (8 cm) and the distance from the centre (6 cm) form a right triangle with the radius, so r = √(64 + 36) = 10 cm. The circumscribing square has side 2r = 20 cm, so its area is 400 cm².
+
+Q 191 | ma | Statistics & Probability
+In five one day international matches, a batsman scored 31, 97, 112, 63, 12 runs. The standard deviation of this information is
+(1) 21.78
+(2) 37.89
+(3) 25.79
+(4) 26.77
+= 2
+~ The mean is 315/5 = 63. The deviations are −32, 34, 49, 0 and −51, and their squares add up to 1024 + 1156 + 2401 + 0 + 2601 = 7182. The variance is 7182/5 = 1436.4, so the SD is √1436.4 ≈ 37.9.
+
+Q 192 | ma | Statistics & Probability
+Let A = {5, 10, 15, 20, 25} and B = {3, 6, 9, 18, 21, 24, 27}. Two elements are drawn from them at random. What is the probability that one element comes from A and the other from B?
+(1) 35/66
+(2) 31/36
+(3) 35/65
+(4) 35/55
+= 1
+~ There are 12 elements in all, so there are C(12, 2) = 66 equally likely pairs. Pairs with one element from each set number 5 × 7 = 35, so the probability is 35/66.
+
+Q 193 | ma | Statistics & Probability
+The mean of four numbers is 26. The mean of the largest three numbers is 30. If the median of the four numbers is 25, what is the range of the data?
+(1) 14
+(2) 20
+(3) 26
+(4) 30
+= 3
+~ The total is 104 and the largest three sum to 90, so the smallest is 14. The median 25 means the two middle numbers sum to 50, so the largest is 90 − 50 = 40. The range is 40 − 14 = 26.
+
+Q 194 | ma | Statistics & Probability
+What is the median of the following data?
+x: 2, 4, 6, 8
+frequency: 3, 5, 4, 2
+(1) 5
+(2) 4
+(3) 6
+(4) 7
+= 2
+~ N = 14, so the median is the average of the 7th and 8th values. The cumulative frequencies are 3, 8, 12, 14, so both of those values are 4 and the median is 4.
+
+Q 195 | ma | Statistics & Probability
+Given that a number is chosen from 4-digit decimal numbers that contain no repeated digits, what is the probability that it contains 2?
+(1) 13/25
+(2) 11/27
+(3) 13/27
+(4) 11/25
+= 2
+~ There are 9 × 9 × 8 × 7 = 4536 four-digit numbers with distinct digits. Those without a 2 number 8 × 8 × 7 × 6 = 2688, so 1848 contain a 2. The probability is 1848/4536 = 11/27.
+
+Q 196 | ma | Statistics & Probability
+Let x be the median of 13, 8, 15, 14, 17, 9, 14, 16, 13, 17, 14, 15, 16, 15, 14. If 8 is replaced by 18, then the median of the data is y. What is the sum of the values of x and y?
+(1) 28
+(2) 29
+(3) 30
+(4) 27
+= 2
+~ Sorted, the 15 values are 8, 9, 13, 13, 14, 14, 14, 14, 15, 15, 15, 16, 16, 17, 17, and the 8th value is x = 14. With 8 replaced by 18 the sorted list is 9, 13, 13, 14, 14, 14, 14, 15, …, 18, so the 8th value is y = 15. Then x + y = 29.
+
+Q 197 | ma | Statistics & Probability
+A box contains 10 balls: 3 red, 4 blue, and 3 green. Two balls are drawn one after another without replacement. What is the probability that both balls are of the same color?
+(1) 2/15
+(2) 7/15
+(3) 4/15
+(4) 11/15
+= 3
+~ Same-colour pairs number C(3,2) + C(4,2) + C(3,2) = 3 + 6 + 3 = 12 out of C(10,2) = 45 pairs, so the probability is 12/45 = 4/15.
+
+Q 198 | ma | Statistics & Probability
+Find the mode of the following data
+class: 0-10, 10-20, 20-30, 30-40, 40-50
+frequency: 4, 7, 15, 10, 6
+(1) 26.45
+(2) 26.40
+(3) 26.15
+(4) 26.30
+= 3
+~ The modal class is 20-30, with f1 = 15, f0 = 7 and f2 = 10. Mode = 20 + (15 − 7)/(2×15 − 7 − 10) × 10 = 20 + 80/13 ≈ 26.15.
+
+Q 199 | ma | Statistics & Probability
+The arithmetic mean of a set of 10 numbers is 20. If each number is first multiplied by 2 and then increased by 5, then what is the mean of new numbers?
+(1) 20
+(2) 25
+(3) 40
+(4) 45
+= 4
+~ The mean undergoes the same linear change as each value, so the new mean is 2 × 20 + 5 = 45.
+
+Q 200 | ma | Statistics & Probability
+A bag contains 2 red, 3 green and 2 blue balls. Two balls are drawn at random. What is the probability that none of the balls drawn is blue?
+(1) 10/21
+(2) 11/21
+(3) 2/7
+(4) 5/7
+= 1
+~ There are 5 non-blue balls, so the probability is C(5,2)/C(7,2) = 10/21.
