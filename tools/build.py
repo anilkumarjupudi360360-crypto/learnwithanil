@@ -15710,6 +15710,14 @@ UPCOMING_PACKS = {   # (UPSC EPFO moved to MOCK_PACKS as Sankalpa EPFO on 16 Nov
 }
 
 
+# Exams that are over: their mocks are free for every registered student (Anil, 27 Dec 2026: "what ever the exams over make that
+# mock tests free"). Same ids in FREE_MOCKS of the payments script (v29). Later stages (TS SI Mains, IBPS RRB Mains) stay in the pass.
+FREE_OVER = ({f'mk-si-{i}' for i in range(1, 12)} | {f'bk-ibpsrrb-{i}' for i in range(1, 6)} | {f'bk-epfomk-{i}' for i in range(1, 12)}
+             | {'bk-epfoca-1', 'bk-epfoca-2', 'bk-epfoca-3', 'bk-ctmk-1', 'bk-kspcmk-1', 'bk-kspcmk-2', 'bk-kspcmk-3'})
+for _p in MOCK_PACKS.values():
+    for _m in _p['mocks']:
+        if _m['id'] in FREE_OVER: _m['free'] = True
+
 EXAM_CLOCK = {   # exam id: (exam name, date or None, where the date comes from) — the countdown under the exam tiles
   'appsc-group-2': ('APPSC Group 2 Screening Test', '2027-02-21', 'APPSC detailed notification 37/2026 of 10 November 2026, as reported by Sakshi and The Hans India; applications till 21 December 2026 (extended from 11 December).'),
   'appsc-group-1': ('APPSC Group 1 Screening Test', '2027-01-24', 'APPSC Notification 07/2026.'),
