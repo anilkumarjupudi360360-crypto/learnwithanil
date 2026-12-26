@@ -1,0 +1,1084 @@
+# AP PGECET 2026 (APSCHE, conducted by Andhra University), Civil Engineering, 29 April 2026, Shift 1: APSCHE's Master Question Paper with Preliminary Key (cets.apsche.ap.gov.in); the option marked correct there is the answer. Q1-120, all Civil Engineering.
+
+Q 1 | ce | Structural Analysis & Design
+A propped cantilever beam has a degree of static indeterminacy equal to ____
+(1) 2
+(2) 1
+(3) 3
+(4) 4
+= 2
+~ The fixed end gives 3 reactions and the prop gives 1, so there are 4 unknown reactions against 3 equilibrium equations for a planar beam; the degree of static indeterminacy is 4 − 3 = 1.
+
+Q 2 | ce | Structural Analysis & Design
+A three-hinged arch of span 8 m carries a central point load of 32 kN. If the central rise is 2 m, the horizontal thrust is ____
+(1) 12 kN
+(2) 16 kN
+(3) 24 kN
+(4) 32 kN
+= 4
+~ Each support carries a vertical reaction of 16 kN; taking moments about the crown hinge for the left half gives H × 2 = 16 × 4, so H = 32 kN (equivalently H = WL/4h = 32 × 8/(4 × 2)).
+
+Q 3 | ce | Structural Analysis & Design
+A cable of span 10 m carries a uniformly distributed load of 6 kN/m over the entire span. If the central dip is 3 m, the horizontal tension is ____
+(1) 20 kN
+(2) 25 kN
+(3) 30 kN
+(4) 35 kN
+= 2
+~ For a cable under full-span UDL the horizontal tension is H = wL²/(8d) = 6 × 10²/(8 × 3) = 600/24 = 25 kN.
+
+Q 4 | ce | Structural Analysis & Design
+A prestressing force of 300 kN is applied to a concrete member of cross-sectional area 15000 mm². Due to losses, 20% of the prestress is lost. The effective compressive stress in concrete is ____
+(1) 12 MPa
+(2) 14 MPa
+(3) 16 MPa
+(4) 18 MPa
+= 3
+~ Effective force after 20% loss = 0.8 × 300 = 240 kN, so the stress is 240000 N/15000 mm² = 16 MPa.
+
+Q 5 | ce | Structural Analysis & Design
+A steel tie of gross cross-sectional area 800 mm² has a hole of 20 mm diameter for a bolt. If the plate thickness is 10 mm and the tensile load is 140 kN, the net tensile stress in the member is ____
+(1) 210.10 MPa
+(2) 225.25 MPa
+(3) 233.33 MPa
+(4) 250.25 MPa
+= 3
+~ The hole removes 20 × 10 = 200 mm², leaving a net area of 600 mm²; net stress = 140000/600 = 233.33 MPa.
+
+Q 6 | ce | Structural Analysis & Design
+A steel column with pinned ends has a length of 2 m. The modulus of elasticity E = 2 × 10⁵ MPa and moment of inertia I = 8 × 10⁶ mm⁴. The Euler critical load is ____
+(1) 98.7 kN
+(2) 197.4 kN
+(3) 394.8 kN
+(4) 789.6 kN
+= 3
+~ The official key gives 394.8 kN, but it looks doubtful: Pcr = π²EI/L² = π² × 2 × 10⁵ × 8 × 10⁶/2000² = π² × 4 × 10⁵ N ≈ 3948 kN, which is ten times the keyed value; 394.8 kN would follow only if I were 8 × 10⁵ mm⁴.
+
+Q 7 | ce | Structural Analysis & Design
+A steel beam is subjected to a bending moment of 60 kN-m. If the allowable bending stress is 150 MPa, the required section modulus is ____
+(1) 2 × 10⁵ mm³
+(2) 3 × 10⁵ mm³
+(3) 4 × 10⁵ mm³
+(4) 5 × 10⁵ mm³
+= 3
+~ Z = M/σ = 60 × 10⁶ N·mm/150 N/mm² = 4 × 10⁵ mm³.
+
+Q 8 | ce | Structural Analysis & Design
+A simply supported beam of span 6 m carries a central point load. If the plastic moment capacity is 90 kN-m, the collapse load is ____
+(1) 45 kN
+(2) 60 kN
+(3) 75 kN
+(4) 90 kN
+= 2
+~ Collapse occurs when a plastic hinge forms under the load, where M = PL/4 = Mp; so Pc = 4Mp/L = 4 × 90/6 = 60 kN.
+
+Q 9 | ce | Structural Analysis & Design
+A bolt of diameter 16 mm carries a shear force of 40.2 kN in single shear. Shear stress in the bolt is ____
+(1) 150 MPa
+(2) 175 MPa
+(3) 200 MPa
+(4) 225 MPa
+= 3
+~ Shank area = π × 16²/4 = 201.06 mm²; shear stress = 40200/201.06 ≈ 200 MPa.
+
+Q 10 | ce | Structural Analysis & Design
+When a thin cylindrical shell is subjected to internal fluid pressure, the stresses developed in its wall?
+(1) Circumferential and longitudinal
+(2) Diagonal and bending
+(3) Vertical and bending
+(4) Irregular and bending
+= 1
+~ Internal pressure in a thin cylinder produces hoop (circumferential) stress pd/2t and longitudinal stress pd/4t in the wall; bending is neglected in thin-shell theory.
+
+Q 11 | ce | Structural Analysis & Design
+A hollow circular shaft has an outer diameter of 100 mm and a wall thickness of 25 mm. Allowable shear stress in the shaft is 125 MPa. The maximum torque the shaft can transmit is ____
+(1) 46 kN-m
+(2) 24.5 kN-m
+(3) 23 kN-m
+(4) 11.5 kN-m
+= 3
+~ Inner diameter = 50 mm; T = τπ(D⁴ − d⁴)/(16D) = 125 × π × (10⁸ − 6.25 × 10⁶)/(16 × 100) ≈ 23.0 × 10⁶ N·mm = 23 kN-m.
+
+Q 12 | ce | Structural Analysis & Design
+The effective length of a column of length "L" fixed against the rotation and translation at one end and free at the other end is ____
+(1) 0.5L
+(2) 0.7L
+(3) 1.414L
+(4) 2.0L
+= 4
+~ A column fixed at one end and free at the other buckles like half of a pin-ended column of double length, so its effective length is 2L.
+
+Q 13 | ce | Structural Analysis & Design
+The diameter of the kernel of a circular section of diameter 'd' is ____
+(1) d/2
+(2) d/3
+(3) d/4
+(4) d/√2
+= 3
+~ For no tension, the load eccentricity must not exceed Z/A = (πd³/32)/(πd²/4) = d/8, so the core (kernel) is a circle of diameter d/4.
+
+Q 14 | ce | Structural Analysis & Design
+Rotation contribution at the fixed end of a member is ____
+(1) 0.75
+(2) 0.5
+(3) 1.0
+(4) zero
+= 4
+~ In Kani's method the rotation contribution of a joint depends on its rotation; a fixed end cannot rotate, so its rotation contribution is zero.
+
+Q 15 | ce | Structural Analysis & Design
+Redundant frames may be analysed by using ____
+(1) Castingliano's first theorem
+(2) Castingliano's second theorem
+(3) Moment-area theorem
+(4) Funicular polygon
+= 2
+~ Castigliano's second theorem (the theorem of least work, ∂U/∂R = 0 for each redundant) gives the extra equations needed to solve statically indeterminate (redundant) frames.
+
+Q 16 | ce | Structural Analysis & Design
+The ratio of the maximum shear stress and the average shear stress in a circular section is ____
+(1) 3/4
+(2) 4/3
+(3) 2/3
+(4) 3/2
+= 2
+~ For a solid circular section the shear stress peaks at the neutral axis at 4/3 times the average value V/A (for a rectangle the ratio is 3/2).
+
+Q 17 | ce | Structural Analysis & Design
+The bending moment diagram for a cantilever beam subjected to a couple at the free end would be a ____
+(1) triangle
+(2) parabola
+(3) cubic parabola
+(4) rectangle
+= 4
+~ An end couple causes no shear force, so the bending moment equals the applied couple at every section and the diagram is a rectangle.
+
+Q 18 | ce | Structural Analysis & Design
+The flexibility matrix method is also known as ____
+(1) force method
+(2) displacement method
+(3) stiffness method
+(4) stress function method
+= 1
+~ The flexibility method takes redundant forces as the unknowns and solves compatibility equations, so it is called the force method; the stiffness method is the displacement method.
+
+Q 19 | ce | Structural Analysis & Design
+In the case of stiffness method of structural analysis, the quantity taken as redundant is ____
+(1) deflection or rotation
+(2) torsion
+(3) bending
+(4) strain energy
+= 1
+~ The stiffness (displacement) method takes the unknown joint displacements, i.e. deflections and rotations, as the basic unknowns, found from joint equilibrium equations.
+
+Q 20 | ce | Structural Analysis & Design
+As per IS 456-2000, the maximum spacing of vertical stirrups is to be limited to ____
+(1) 0.50d or 150 mm
+(2) 0.30d or 120 mm
+(3) 0.60d or 160 mm
+(4) 0.75d or 300 mm
+= 4
+~ IS 456 (clause 26.5.1.5) limits the spacing of vertical stirrups to 0.75d or 300 mm, whichever is less.
+
+Q 21 | ce | Structural Analysis & Design
+To avoid the limit state of collapse, the safety of RC structures is checked for appropriate combinations of dead load (DL), live load (LL), wind load (WL) and earthquake load (EQ). Which of the following combinations is not considered?
+(1) 1.5 DL+1.5 LL
+(2) 1.5 DL+1.5 WL+ 1.5 EQL
+(3) 0.9 DL+1.5 WL
+(4) 1.2 DL+1.2 LL+1.2 WL
+= 2
+~ Wind and earthquake are not assumed to act at the same time, so a combination containing both WL and EQ is not used; the other three are standard IS 456 limit-state combinations.
+
+Q 22 | ce | Structural Analysis & Design
+The maximum spacing of longitudinal bars measured along the periphery of a column is ____
+(1) 300 mm
+(2) 150 mm
+(3) 450 mm
+(4) 200 mm
+= 1
+~ IS 456 requires that longitudinal bars in a column be spaced not more than 300 mm apart measured along the periphery.
+
+Q 23 | ce | Structural Analysis & Design
+The diameter of the lateral ties in a column shall in no case be less than ____
+(1) 12 mm
+(2) 16 mm
+(3) 6 mm
+(4) 20 mm
+= 3
+~ IS 456 requires the tie diameter to be at least one quarter of the largest longitudinal bar diameter and in no case less than 6 mm.
+
+Q 24 | ce | Structural Analysis & Design
+What is the minimum grade of concrete recommended in coastal areas according to IS - 456-2000?
+(1) M20
+(2) M25
+(3) M30
+(4) M15
+= 3
+~ Coastal areas exposed to sea-water spray fall under severe exposure in IS 456 Table 3/5, for which the minimum grade for reinforced concrete is M30.
+
+Q 25 | ce | Structural Analysis & Design
+Which section is good from ductility point of view?
+(1) Under reinforced section
+(2) Balanced section
+(3) Over reinforced section
+(4) Section with special steel
+= 1
+~ In an under-reinforced section the steel yields before the concrete crushes, giving large deflections and warning before failure, i.e. ductile behaviour.
+
+Q 26 | ce | Structural Analysis & Design
+High strength/ high grade concrete is preferred for pre-stressed concrete for controlling ____
+(1) ductility
+(2) brittleness
+(3) shrinkage
+(4) creep
+= 4
+~ High-grade concrete has a higher modulus and lower creep, which reduces the time-dependent loss of prestress, so it is preferred in prestressed work to control creep.
+
+Q 27 | ce | Structural Analysis & Design
+Which one of the following is categorized as a long term loss of pre-stress in a pre-stressed concrete member?
+(1) Loss due to elastic shortening
+(2) Loss due to friction
+(3) Loss due to relaxation of strands
+(4) Loss due to anchorage slip
+= 3
+~ Elastic shortening, friction and anchorage slip occur immediately at transfer, whereas relaxation of the steel (like creep and shrinkage) develops over time, so it is a long-term loss.
+
+Q 28 | ce | Structural Analysis & Design
+A plate used for connecting two or more steel members is called ____
+(1) base plate
+(2) template
+(3) batten
+(4) gusset plate
+= 4
+~ A gusset plate is the plate at a joint to which two or more members (e.g. truss members) are bolted or welded to transfer forces between them.
+
+Q 29 | ce | Geotechnical Engineering
+Textural classifications are merely based on ____
+(1) consistency limit.
+(2) grain size.
+(3) grain size and plasticity index.
+(4) elasticity index.
+= 2
+~ Textural classification (e.g. the triangular chart) groups soils only by the percentages of sand, silt and clay, i.e. by grain size, without considering plasticity.
+
+Q 30 | ce | Geotechnical Engineering
+Compressibility of a field deposit is ____
+(1) greater than that shown by a laboratory sample.
+(2) smaller than that shown by a laboratory sample.
+(3) not at all related to that of a laboratory sample.
+(4) equal to that of a laboratory sample.
+= 1
+~ Sampling disturbance flattens the laboratory e–log p curve and lowers the measured compression index, so the undisturbed field deposit is more compressible than the laboratory sample indicates.
+
+Q 31 | ce | Geotechnical Engineering
+The pore water pressure in the capillary zone is ______
+(1) Positive.
+(2) Zero.
+(3) Negative.
+(4) very small.
+= 3
+~ Water in the capillary zone above the water table is held up by surface tension and is in tension, so its pore pressure is below atmospheric, i.e. negative (u = −γw·h at height h above the water table).
+
+Q 32 | ce | Geotechnical Engineering
+A clay deposit suffers a total settlement of 4 cm with one-way drainage, with two-way drainage, it suffers a total settlement of ________
+(1) 4 cm
+(2) 8 cm
+(3) 2 cm
+(4) 16 cm
+= 1
+~ The final (total) consolidation settlement depends only on the compressibility, thickness and load change, not on the drainage condition; two-way drainage only shortens the drainage path and makes the settlement happen faster (about 4 times faster), so the total settlement stays 4 cm.
+
+Q 33 | ce | Geotechnical Engineering
+The best method for compaction of cohesion-less soils is____
+(1) consolidation.
+(2) vibration.
+(3) process.
+(4) deterioration.
+= 2
+~ Cohesionless soils (sands, gravels) are densified most effectively by vibration, which rearranges the grains into a denser packing; vibratory rollers and vibroflotation are used for them.
+
+Q 34 | ce | Geotechnical Engineering
+The critical hydraulic gradient 'ic' for a soil with a grain specific gravity 'G' and a void ratio 'e' is given by
+(1) ic = (G − 1)/(1 + e)
+(2) ic = (G + 1)/(1 + e)
+(3) ic = (G + e)/(1 + e)
+(4) ic = (G − 1)/(1 − e)
+= 1
+~ At the critical state the upward seepage force i·γw equals the submerged unit weight γ' = (G − 1)γw/(1 + e), so ic = γ'/γw = (G − 1)/(1 + e), which is about 1 for typical soils.
+
+Q 35 | ce | Geotechnical Engineering
+The shear strength for a structural clay from the unconfined compression test is___
+(1) half the unconfined compression strength
+(2) same as the unconfined compression strength
+(3) twice the unconfined compression strength
+(4) not related to the unconfined compression strength
+= 1
+~ In the unconfined compression test σ3 = 0 and σ1 = qu; for a saturated clay (φ = 0) the Mohr circle radius gives the cohesion, so shear strength cu = qu/2.
+
+Q 36 | ce | Geotechnical Engineering
+When a retaining wall moves away from the back fill, the pressure exerted on the wall is termed as___
+(1) passive earth pressure
+(2) swelling pressure
+(3) pore pressure
+(4) active earth pressure
+= 4
+~ When the wall yields away from the backfill the soil expands laterally and the pressure drops to its minimum limiting value, the active earth pressure; movement towards the fill gives passive pressure.
+
+Q 37 | ce | Geotechnical Engineering
+During a CBR test, the load sustained by a re-moulded soil specimen at 5 mm penetration is 50 kg. The CBR value of the soil will be
+(1) 10%
+(2) 5%
+(3) 3.6%
+(4) 2.4%
+= 4
+~ The standard load at 5 mm penetration is 2055 kg, so CBR = 50/2055 × 100 ≈ 2.43% ≈ 2.4%.
+
+Q 38 | ce | Geotechnical Engineering
+The earth pressure distribution on braced sheeting is based on___
+(1) Rankin's theory
+(2) Coulomb's theory
+(3) Brinch Hansen's theory
+(4) empirical pressure diagrams inferred from experimental observations
+= 4
+~ Braced cuts do not deform like a rotating retaining wall, so classical Rankine/Coulomb distributions do not apply; strut loads are found from apparent (empirical) pressure envelopes such as Terzaghi–Peck's, derived from measured strut loads.
+
+Q 39 | ce | Geotechnical Engineering
+Quick sand consolidation occurs when___
+(1) the void ratio of the soil becomes 1.0.
+(2) the upward seepage pressure in soil becomes zero.
+(3) the upward seepage pressure in soil becomes equal to the saturated unit weight of soil.
+(4) the upward seepage pressure in soil becomes equal to the submerged unit of weight of the soil.
+= 4
+~ The quick (boiling) condition arises when the upward seepage force per unit volume, i·γw, equals the submerged unit weight γ', so the effective stress becomes zero and the sand loses its strength.
+
+Q 40 | ce | Geotechnical Engineering
+The failure of the bottom of a deep excavation in sand due to the lowering of the water level inside relative to the outside is due to the phenomenon of ________
+(1) sliding
+(2) piping
+(3) sludging
+(4) bearing
+= 2
+~ Lowering the water inside the excavation sets up an upward seepage gradient into its base; when it reaches the critical value the sand boils and erodes, i.e. bottom heave by piping.
+
+Q 41 | ce | Fluid Mechanics & Water Resources
+The type of flow, if ∂v/∂s = 0 is ________
+(1) uniform flow
+(2) non-uniform flow
+(3) steady flow
+(4) unsteady flow
+= 1
+~ ∂v/∂s = 0 means the velocity does not change with position along the flow at a given instant, which defines uniform flow; steady flow would instead be ∂v/∂t = 0.
+
+Q 42 | ce | Fluid Mechanics & Water Resources
+What is the non-dimensional number that results when the ratio of inertia force to gravity force is considered?
+(1) Reynold's number
+(2) Froude number
+(3) Mach number
+(4) Euler number
+= 2
+~ Froude number Fr = V/√(gL) is the square root of the ratio of inertia force to gravity force; Reynolds uses viscous force, Mach elastic force and Euler pressure force.
+
+Q 43 | ce | Fluid Mechanics & Water Resources
+What is the value of the included angle between two adjacent sides of the absolute best hydraulic trapezoidal open channel?
+(1) 60°
+(2) 30°
+(3) 120°
+(4) 90°
+= 3
+~ The most efficient trapezoidal section is half a regular hexagon, with side slopes at 60° to the horizontal; the interior angle between the bed and each side (and between adjacent sides of the hexagon) is therefore 120°.
+
+Q 44 | ce | Fluid Mechanics & Water Resources
+Flow over a spill way of a dam is to be treated as:
+(1) Flow over a weir
+(2) Flow through an orifice
+(3) Flow through a mouth piece
+(4) Flow through a pipeline
+= 1
+~ A spillway crest acts as a broad overflow structure with a free surface, so its discharge is computed like a weir, Q = C·L·H^(3/2).
+
+Q 45 | ce | Fluid Mechanics & Water Resources
+Hydraulic jump is ______
+(1) uniform flow
+(2) gradually varied flow
+(3) rapidly varied flow
+(4) critical flow
+= 3
+~ In a hydraulic jump the depth rises abruptly from supercritical to subcritical over a short distance, so it is a rapidly varied flow.
+
+Q 46 | ce | Fluid Mechanics & Water Resources
+Pressure inside the casting of an impulse turbine is_______
+(1) negative pressure
+(2) positive pressure
+(3) atmospheric pressure
+(4) atmospheric pressure
+= 3
+~ In an impulse (Pelton) turbine all the head is converted to jet velocity in the nozzle, and the runner works in a casing open to the atmosphere, so the pressure inside is atmospheric (options 3 and 4 are printed identically; the key gives option 3).
+
+Q 47 | ce | Fluid Mechanics & Water Resources
+The ratio of the weight of water consumed from various sources by a plant in order to produce one unit weight of plant above the root zone is called ______
+(1) irrigation
+(2) water ratio
+(3) evaporation ratio
+(4) transpiration ratio
+= 4
+~ The transpiration ratio is the weight of water used (transpired) by a plant divided by the weight of dry matter it produces.
+
+Q 48 | ce | Fluid Mechanics & Water Resources
+The technical term used to relate the volume of water and the area of crop it matures is _______
+(1) duty
+(2) delta
+(3) drip
+(4) transpiration ratio
+= 1
+~ Duty is the area of crop that a unit discharge (or volume) of water can bring to maturity, e.g. hectares per cumec; delta is the total depth of water needed.
+
+Q 49 | ce | Fluid Mechanics & Water Resources
+Total area of land in the irrigation boundary of a project (including the zones which can be cultivated and which cannot be cultivated) is known as _______
+(1) area to be irrigated
+(2) cultivable command area
+(3) gross command area
+(4) gross irrigated area
+= 3
+~ Gross command area is the whole area within the irrigation boundary, both cultivable and unculturable; the cultivable command area excludes the parts that cannot be cultivated.
+
+Q 50 | ce | Fluid Mechanics & Water Resources
+What type of dam is constructed using the hydraulic fill method?
+(1) Arch dam
+(2) Concrete gravity dam
+(3) Masonry gravity dam
+(4) Earthen dam
+= 4
+~ In the hydraulic fill method soil is transported and deposited by water, the fines settling in the core and coarse material at the shells; it is a construction method for earthen dams.
+
+Q 51 | ce | Fluid Mechanics & Water Resources
+What type of canal is aligned along the natural watershed line?
+(1) Contour canal
+(2) Ridge canal
+(3) Side slope canal
+(4) Protective canal
+= 2
+~ A canal aligned along the ridge (watershed) is a ridge or watershed canal; it can irrigate both sides by gravity and avoids crossing major drains.
+
+Q 52 | ce | Environmental Engineering
+Separation of solid wastes of different densities is done by ______
+(1) air classifiers
+(2) screens
+(3) shredders
+(4) magnetic devices
+= 1
+~ Air classifiers use an air stream to separate light fractions (paper, plastics) from heavier ones by density; screens separate by size, shredders reduce size and magnets remove ferrous metals.
+
+Q 53 | ce | Environmental Engineering
+Which kind of light energy is effectively absorbed by CO₂ in lower boundary of the Troposphere?
+(1) Visible light
+(2) Ultra-violet rays
+(3) X- rays
+(4) Infra - red rays
+= 4
+~ CO₂ is transparent to incoming visible radiation but absorbs the long-wave infra-red radiation re-emitted by the earth, which is the basis of its greenhouse effect.
+
+Q 54 | ce | Environmental Engineering
+Heating of solid wastes in an oxygen free atmosphere is called _______
+(1) Pyrolysis
+(2) Thermal decomposition
+(3) Carbonization
+(4) Incineration
+= 1
+~ Pyrolysis is the thermal breakdown of organic waste in the absence of oxygen into gases, oils and char; incineration is burning with excess air.
+
+Q 55 | ce | Environmental Engineering
+The Hydraulic mean radius of a circular sewer of diameter "D" is given by _____
+(1) D/4
+(2) D/2
+(3) D/3
+(4) D/6
+= 1
+~ For a circular sewer running full, R = A/P = (πD²/4)/(πD) = D/4 (the same value also holds for half-full flow).
+
+Q 56 | ce | Environmental Engineering
+Aerobic biochemical treatment of sewage effluent is essentially a process of ____
+(1) reduction
+(2) dehydration
+(3) alkalinisation
+(4) oxidation
+= 4
+~ In aerobic treatment, micro-organisms use dissolved oxygen to oxidise the organic matter to CO₂, water and stable products, so it is essentially an oxidation process.
+
+Q 57 | ce | Environmental Engineering
+Under normal conditions, the percentage of BOD removal during primary treatment is about _____
+(1) 30%
+(2) 10%
+(3) 70%
+(4) 85%
+= 1
+~ Primary sedimentation removes mostly settleable solids (about 60% of suspended solids) and only about 30–35% of the BOD; most BOD is removed in secondary treatment.
+
+Q 58 | ce | Environmental Engineering
+The design factors which are critical for an activated sludge treatment plant are __
+(1) maximum and minimum flow rate
+(2) maximum hourly flow
+(3) maximum hourly flow and maximum daily organic load
+(4) maximum hourly flow and minimum daily organic load
+= 3
+~ An activated sludge plant must handle both the hydraulic peak (maximum hourly flow, for clarifiers and detention) and the peak organic loading (maximum daily BOD load, for aeration and oxygen supply).
+
+Q 59 | ce | Environmental Engineering
+Greenhouse effect is considered to be due to the increased levels of _______
+(1) Carbon Monoxide
+(2) Carbon Dioxide
+(3) Sulphur Dioxide
+(4) Chlorofluoro Carbons
+= 2
+~ Carbon dioxide is the main greenhouse gas whose rising concentration traps outgoing infra-red radiation and warms the atmosphere; CFCs are mainly linked to ozone depletion.
+
+Q 60 | ce | Environmental Engineering
+The range of sound level of a jet aircraft at take-off stage is around _____
+(1) 80-90 dB
+(2) 90-100 dB
+(3) 100-110 dB
+(4) 70-80 dB
+= 3
+~ The official key gives 100–110 dB, the value listed in common environmental-engineering noise tables for a jet take-off heard at a distance; it is the highest range offered, and a jet at close range is louder still (over 120 dB).
+
+Q 61 | ce | Environmental Engineering
+Considering the four common air pollutants found in urban environment - NO, SO₂, Soot and O₃, which one of them is the secondary pollutant?
+(1) NO
+(2) SO₂
+(3) Soot
+(4) O₃
+= 4
+~ NO, SO₂ and soot are emitted directly by combustion sources (primary pollutants), whereas ground-level ozone forms in the atmosphere by photochemical reactions of NOx and hydrocarbons in sunlight, so O₃ is the secondary pollutant.
+
+Q 62 | ce | Environmental Engineering
+The slurry from a biogas plant is used as a ____
+(1) form oil
+(2) fertilizer
+(3) sanitary usage
+(4) fabric filter
+= 2
+~ The digested slurry left after anaerobic digestion in a biogas plant is rich in nitrogen, phosphorus and potassium and is stabilised, so it is used as an organic manure (fertilizer).
+
+Q 63 | ce | Transportation Engineering
+The maximum ruling gradient in a rolling terrain according to IRC can be ____
+(1) 1 in 15
+(2) 1 in 60
+(3) 1 in 90
+(4) 1 in 30
+= 4
+~ IRC specifies a ruling gradient of 3.3% (1 in 30) for plain and rolling terrain, with 5% (1 in 20) for mountainous and 6% (1 in 16.7) for steep terrain.
+
+Q 64 | ce | Transportation Engineering
+The length of road way between adjacent radial routes around a traffic round about is called ____
+(1) chord length
+(2) arc length
+(3) weaving length
+(4) radial length
+= 3
+~ In a rotary, vehicles entering from one radial road and leaving by the next must merge and diverge (weave) over the carriageway stretch between the two adjacent entries/exits; this stretch is called the weaving length.
+
+Q 65 | ce | Environmental Engineering
+A landfill receives 20 tonnes/day of waste with compacted density of 1000 kg/m³. The daily volume of landfill required is ____
+(1) 10 m³
+(2) 15 m³
+(3) 20 m³
+(4) 25 m³
+= 3
+~ Volume = mass/density = 20,000 kg/day ÷ 1000 kg/m³ = 20 m³ per day.
+
+Q 66 | ce | Environmental Engineering
+The sound intensity increases from I₁ = 10⁻⁶ W/m² to I₂ = 10⁻⁴ W/m². The increase in sound level is ____
+(1) 10 dB
+(2) 20 dB
+(3) 30 dB
+(4) 40 dB
+= 2
+~ Increase in level = 10 log₁₀(I₂/I₁) = 10 log₁₀(10⁻⁴/10⁻⁶) = 10 log₁₀(100) = 20 dB.
+
+Q 67 | ce | Transportation Engineering
+The total effective green time required for an intersection is 40 seconds, and total lost time per cycle is 20 seconds. The cycle length is ____
+(1) 40 seconds
+(2) 50 seconds
+(3) 60 seconds
+(4) 80 seconds
+= 3
+~ The cycle length is the sum of the total effective green time and the total lost time per cycle: C = 40 + 20 = 60 s.
+
+Q 68 | ce | Structural Analysis & Design
+Secant formula is applicable for ____
+(1) short columns under axial loading
+(2) long columns under axial loading
+(3) short columns under eccentric loading
+(4) long columns under eccentric loading
+= 4
+~ The secant formula σmax = (P/A)[1 + (ey/r²) sec((L/2r)√(P/AE))] accounts for the extra bending caused by deflection of a slender column carrying an eccentric load, so it is used for long columns under eccentric loading.
+
+Q 69 | ce | Structural Analysis & Design
+A fixed beam of span 'L' rises by 'Δ' upwards at right hand support. The fixed end moment at right hand support will be ____
+(1) 6EIΔ/L² clockwise
+(2) 6EIΔ/L² anticlockwise
+(3) 3EIΔ/L² clockwise
+(4) 3EIΔ/L² anticlockwise
+= 1
+~ Relative displacement Δ between the ends of a fixed beam induces end moments of magnitude 6EIΔ/L² at both ends; when the right end rises the chord rotates anticlockwise, so the restraining fixed end moments act clockwise (they would be anticlockwise for a downward sinking support).
+
+Q 70 | ce | Structural Analysis & Design
+The average permissible stress in bond for plain bars in tension is ____
+(1) increased by 25% for bars in compression zone
+(2) increased by 60% for bars in compression zone
+(3) decreased by 25% for bars in compression zone
+(4) decreased by 60% for bars in compression zone
+= 1
+~ IS 456 gives design bond stress values for plain bars in tension and states that for bars in compression these values are increased by 25% (and by 60% for deformed bars), so the compression-zone value is 25% higher.
+
+Q 71 | ce | Geotechnical Engineering
+In a soil sample of a consolidometer test, pore water pressure is ____
+(1) minimum at the centre
+(2) maximum at the top
+(3) maximum at the bottom
+(4) maximum at the centre
+= 4
+~ In a consolidometer the sample drains through porous stones at both top and bottom (double drainage), so excess pore pressure dissipates fastest at the faces and remains highest at mid-depth, i.e. maximum at the centre.
+
+Q 72 | ce | Geotechnical Engineering
+For soft sensitive soil, the area ratio of sample ____
+(1) should not exceed 20%
+(2) should not exceed 10%
+(3) should not exceed 15%
+(4) should not exceed 40%
+= 2
+~ Area ratio Ar = (Do² − Di²)/Di² × 100 measures sampler-wall disturbance; for good undisturbed samples it should be below about 10%, and this limit is essential for soft sensitive clays.
+
+Q 73 | ce | Geotechnical Engineering
+Cohesive soils are ____
+(1) good for backfill since they exert low earth pressure.
+(2) good for backfill because of their high shear strength.
+(3) poor for backfill because of large lateral earth pressure.
+(4) good for backfill as density is low.
+= 3
+~ Cohesive soils drain poorly, swell, shrink and lose strength when wet, so they develop large lateral pressures (including swelling and pore pressures) on retaining walls; free-draining granular soils are preferred as backfill.
+
+Q 74 | ce | Structural Analysis & Design
+The maximum shear stress (q_max) in a rectangular beam is ____
+(1) 1.25 times the average
+(2) 1.50 times the average
+(3) 1.75 times the average
+(4) 2.0 times the average
+= 2
+~ For a rectangular section q = (V/2I)(d²/4 − y²); at the neutral axis this gives q_max = 3V/(2bd) = 1.5 × V/(bd), i.e. 1.5 times the average shear stress.
+
+Q 75 | ce | Structural Analysis & Design
+The minimum web thickness from serviceability requirement in plate girder, when transverse stiffeners are not provided and web connected to flanges along both longitudinal edges shall satisfy the condition:
+(1) d/t_w ≥ 200 ε
+(2) d/t_w ≤ 200 ε
+(3) d/t_w ≥ 270 ε
+(4) d/t_w ≤ 270 ε
+= 2
+~ IS 800:2007 (serviceability requirement for webs) limits the web depth-to-thickness ratio to d/t_w ≤ 200ε when no transverse stiffeners are provided and the web is connected to flanges along both longitudinal edges; it is an upper limit on slenderness, so ≤.
+
+Q 76 | ce | Fluid Mechanics & Water Resources
+Flow in a pipe is laminar if Reynolds number is ____
+(1) less than 2000.
+(2) between 4000 and 6000.
+(3) between 2000 and 4000.
+(4) above 6000.
+= 1
+~ For pipe flow, Re < 2000 gives laminar flow, 2000–4000 is the transition range and Re > 4000 is turbulent.
+
+Q 77 | ce | Environmental Engineering
+Disinfection of water is done by ____
+(1) passing chlorine
+(2) heating and cooling
+(3) filtration
+(4) alum
+= 2
+~ The official key gives heating and cooling (boiling the water kills pathogens and it is then cooled for use), but this looks doubtful because chlorination (option 1) is the standard disinfection method in water treatment; filtration and alum (coagulation) only remove suspended matter.
+
+Q 78 | ce | Environmental Engineering
+The pH value of sea water is usually ____
+(1) 3 - 5
+(2) 8 - 8.3
+(3) 5 - 7
+(4) 7 - 7.3
+= 2
+~ Sea water is slightly alkaline because of dissolved carbonates and bicarbonates, with a typical pH of about 8.0–8.3.
+
+Q 79 | ce | Transportation Engineering
+For water bound macadam roads in places of heavy rainfall, the recommended value of camber is ____
+(1) 1 in 36
+(2) 1 in 30
+(3) 1 in 48
+(4) 1 in 60
+= 1
+~ WBM roads need a steep camber of about 2.5–3% to shed water quickly; for heavy rainfall areas the steeper value of about 1 in 33 to 1 in 36 is recommended, so 1 in 36 is the listed answer (flatter values like 1 in 48 suit low rainfall).
+
+Q 80 | ce | Transportation Engineering
+The ruling design speed on a National Highway in plain terrain as per IRC recommendations is ____
+(1) 60 kmph
+(2) 80 kmph
+(3) 100 kmph
+(4) 120 kmph
+= 3
+~ IRC recommends a ruling design speed of 100 km/h (minimum 80 km/h) for National and State Highways in plain terrain.
+
+Q 81 | ce | Surveying
+Contours of different elevations may cross each other only in the case of ____
+(1) an overhanging cliff
+(2) a vertical cliff
+(3) a saddle
+(4) an inclined plane
+= 1
+~ Contours of different values cannot normally intersect; at an overhanging cliff the higher ground projects beyond the lower, so in plan the contours appear to cross, whereas at a vertical cliff they merely coincide.
+
+Q 82 | ce | Fluid Mechanics & Water Resources
+If ψ = 3xy, the magnitude of the velocity vector at (2, -2) is ____
+(1) 4√2
+(2) 6√2
+(3) 12
+(4) 0
+= 2
+~ u = ∂ψ/∂y = 3x = 6 and v = −∂ψ/∂x = −3y = 6 at (2, −2), so |V| = √(6² + 6²) = 6√2 (the magnitude is the same with either sign convention).
+
+Q 83 | ce | Fluid Mechanics & Water Resources
+The minor losses due to sudden contraction is significantly attributed to ____
+(1) flow contraction
+(2) expansion of flow after sudden contraction
+(3) boundary friction
+(4) cavitation
+= 2
+~ Converging flow into the smaller pipe loses little energy; the main loss occurs downstream of the vena contracta, where the jet re-expands to fill the pipe and forms eddies, like a sudden expansion.
+
+Q 84 | ce | Fluid Mechanics & Water Resources
+An oil of kinematic viscosity 0.4 stokes flows through a pipe of diameter 10 cm. The flow may not be essentially laminar at a velocity of ____
+(1) 0.8 m/s
+(2) 8.0 m/s
+(3) 800 m/s
+(4) 8000 m/s
+= 1
+~ ν = 0.4 stoke = 0.4×10⁻⁴ m²/s, so Re = VD/ν = V×0.1/(4×10⁻⁵) = 2500V; at 0.8 m/s Re = 2000, the upper limit of laminar flow, so beyond this velocity the flow can no longer be counted on to be laminar (the key takes this critical velocity; the larger options give clearly turbulent flow, so the wording is loose).
+
+Q 85 | ce | Fluid Mechanics & Water Resources
+Flow duration curve is a plot of ____
+(1) flow against its time of occurrence in chronological order.
+(2) flow in ascending order against percentage time in chronological order.
+(3) flow that equated or exceeded against percentage time.
+(4) flow against duration of time for which it is situated.
+= 3
+~ A flow duration curve is drawn by arranging flows in descending order and plotting each discharge against the percentage of time it is equalled or exceeded; a plot against chronological time is a hydrograph.
+
+Q 86 | ce | Structural Analysis & Design
+Load on connection is not eccentric for ____
+(1) lap joint
+(2) single cover butt joint
+(3) double cover butt joint
+(4) tacked joint
+= 3
+~ In lap and single cover butt joints the forces in the connected plates are not collinear, producing an eccentricity and bending; a double cover butt joint is symmetric about the main plates, so the load is transmitted without eccentricity.
+
+Q 87 | ce | Structural Analysis & Design
+The slenderness ratio of single angle single bolted strut should be less than ____
+(1) 180
+(2) 250
+(3) 300
+(4) 350
+= 1
+~ A single angle strut is a compression member carrying dead and imposed loads, for which IS 800 limits the maximum effective slenderness ratio to 180.
+
+Q 88 | ce | Structural Analysis & Design
+A steel column in a multi-storeyed structure carries a load of 125kN. It is built up of 2 ISMC 350 channels connected by lacing. The lacing is designed load of ____
+(1) 125 kN
+(2) 12.5 kN
+(3) 3.125 kN
+(4) zero
+= 3
+~ Lacing of a built-up column is designed for a transverse shear equal to 2.5% of the axial load: 0.025 × 125 = 3.125 kN.
+
+Q 89 | ce | Structural Analysis & Design
+The neutral axis of the reinforced beam passes through ____
+(1) centre of gravity of the concrete section.
+(2) meta-centre of the concrete section.
+(3) centroid of the transformed section.
+(4) centroid of the concrete section.
+= 3
+~ In working stress analysis the steel area is converted to an equivalent concrete area (m·Ast), and the neutral axis is located at the centroid of this transformed (equivalent) section.
+
+Q 90 | ce | Structural Analysis & Design
+Lateral ties in reinforced concrete columns are provided to resist ____
+(1) bending moment
+(2) shear
+(3) buckling of longitudinal steel bars
+(4) both bending moment and shear
+= 3
+~ Lateral ties hold the longitudinal bars in position and reduce their unsupported length, preventing the bars from buckling outwards under compression (they also confine the concrete).
+
+Q 91 | ce | Structural Analysis & Design
+A reinforced slab built monolithically with the supporting columns and is reinforced in two or more directions, without any provision of beams, is called a
+(1) two way slab
+(2) flat slab
+(3) continuous slab
+(4) circular slab
+= 2
+~ A flat slab rests directly on columns (often with drops or column heads) with no beams, and is reinforced in two or more directions, which is exactly the description given.
+
+Q 92 | ce | Geotechnical Engineering
+The mineral responsible for swelling of black cotton soil is
+(1) Kaolinite
+(2) montmorillonite
+(3) illite
+(4) quartz
+= 2
+~ Montmorillonite has a weak bond between its sheets that lets water enter the lattice, so it swells and shrinks greatly; it is the dominant clay mineral in black cotton soil.
+
+Q 93 | ce | Geotechnical Engineering
+Name the field test to evaluate sensitivity of soft clay:
+(1) Standard penetration test
+(2) Plate load test
+(3) Pressure meter test
+(4) Vane shear test
+= 4
+~ Sensitivity is undisturbed strength divided by remoulded strength; the field vane shear test measures the undrained strength of soft clay in place and, after rotating the vane to remould the soil, its remoulded strength, giving sensitivity directly.
+
+Q 94 | ce | Geotechnical Engineering
+Permeability of soil:
+(1) Increases with increase in temperature.
+(2) Decreases with increase in temperature.
+(3) Is independent of temperature.
+(4) May increase/ decrease with temperature based on chemical composition of soil.
+= 1
+~ Permeability k is proportional to γw/μ; the viscosity of water falls as temperature rises, so permeability increases with temperature.
+
+Q 95 | ce | Geotechnical Engineering
+The minimum water content at which soil is fully saturated is ______
+(1) liquid limit
+(2) plastic limit
+(3) shrinkage limit
+(4) hygroscopic
+= 3
+~ The shrinkage limit is the water content below which the soil stops losing volume; at that point the soil is still fully saturated, so it is the lowest water content at which the soil can be fully saturated.
+
+Q 96 | ce | Geotechnical Engineering
+The Indian Standard Soil classification symbol for low compressible inorganic silt is _____
+(1) LS
+(2) SL
+(3) ML
+(4) LM
+= 3
+~ In the IS classification the first letter gives the soil type (M = inorganic silt) and the second gives compressibility (L = low, liquid limit below 35), so the symbol is ML.
+
+Q 97 | ce | Structural Analysis & Design
+What type of stresses are artificially induced by prestressed concrete in a structure before it is loaded?
+(1) Tensile
+(2) Compressive
+(3) Shear
+(4) Torsional
+= 2
+~ Prestressing puts the concrete into compression before service loads act, so that the tension caused later by loads is cancelled or reduced, since concrete is weak in tension.
+
+Q 98 | ce | Structural Analysis & Design
+For production of structural elements, which of the following system is used?
+(1) Freyssinet system
+(2) Magnel-Blaton system
+(3) Hoyer's system
+(4) Lee McCall system
+= 3
+~ Hoyer's system is the long-line pre-tensioning method in which wires are stretched between distant abutments and many elements are cast in a line, so it suits factory production of precast elements; the other three are post-tensioning anchorage systems.
+
+Q 99 | ce | Building Materials & Construction
+Normally, the tensile strength of concrete is about ______ of its compressive strength.
+(1) 10 to 12%
+(2) 15 to 20%
+(3) 20 to 25%
+(4) 25 to 30%
+= 1
+~ Concrete is weak in tension; its direct tensile strength is roughly a tenth of its compressive strength, so about 10 to 12% is the accepted figure.
+
+Q 100 | ce | Structural Analysis & Design
+The section in which concrete is not fully stressed to its maximum permissible value while stress in steel reaches its maximum value is called
+(1) under reinforced section
+(2) critical section
+(3) over reinforced section
+(4) balanced section
+= 1
+~ In an under-reinforced section the steel area is less than the balanced amount, so the steel reaches its permissible stress first while the concrete is still below its maximum stress.
+
+Q 101 | ce | Structural Analysis & Design
+Maximum longitudinal reinforcement in columns shall not exceed ______
+(1) 6% of effective sectional area.
+(2) 4% of gross sectional area.
+(3) 6% of gross sectional area.
+(4) 4% of effective sectional area.
+= 3
+~ IS 456 (cl. 26.5.3.1) limits longitudinal steel in columns to a maximum of 6% of the gross cross-sectional area (4% is recommended in practice to avoid congestion at laps).
+
+Q 102 | ce | Structural Analysis & Design
+The grade of concrete used for pre-stressed concrete shall not be less than ______
+(1) M20
+(2) M25
+(3) M35
+(4) M60
+= 3
+~ The official key gives M35, meaning prestressed work needs a high-strength concrete well above ordinary RCC grades; note this is doubtful, since IS 1343 specifies minimum grades of M30 for post-tensioned and M40 for pre-tensioned members rather than M35.
+
+Q 103 | ce | Structural Analysis & Design
+The analysis of slab spanning in one direction is done by assuming it to be a beam of _______
+(1) 1 m length
+(2) 1 m width
+(3) 1 m² area
+(4) 1 m³ of volume
+= 2
+~ A one-way slab is designed as a series of parallel beams, and a strip 1 m wide running along the span is taken as a rectangular beam of width 1000 mm.
+
+Q 104 | ce | Structural Analysis & Design
+The profile of the pre-stressing steel in pre-stressed concrete member follows
+(1) axial force diagram
+(2) shear force diagram
+(3) bending moment diagram
+(4) torsional moment diagram
+= 3
+~ The tendon eccentricity is varied along the member to match the bending moment diagram (e.g. parabolic for a uniformly loaded simply supported beam), so the prestress moment counteracts the load moment at every section.
+
+Q 105 | ce | Geotechnical Engineering
+Identify the roller best suitable for compaction of cohesionless soils.
+(1) Sheep Foot Roller
+(2) Grid roller
+(3) Vibratory Roller
+(4) Smooth steel roller
+= 3
+~ Cohesionless soils such as sands and gravels compact best by vibration, which rearranges the grains into a denser packing, so a vibratory roller is used; sheep-foot rollers suit cohesive soils.
+
+Q 106 | ce | Geotechnical Engineering
+The abutments of bridges are to be designed for
+(1) active earth pressure
+(2) at rest earth pressure
+(3) passive earth pressure
+(4) no lateral pressure
+= 2
+~ Bridge abutments are massive and restrained by the deck, so they cannot yield enough to mobilise the active state; the backfill stays near the at-rest condition, and they are designed for at-rest earth pressure.
+
+Q 107 | ce | Geotechnical Engineering
+The test performed on pile to separate load capacity into skin friction and end bearing components is______
+(1) lateral load test
+(2) cyclic pile load test
+(3) compression load test
+(4) uplift load test
+= 2
+~ In a cyclic pile load test the pile is loaded and unloaded repeatedly; the elastic rebound and settlement records allow the total capacity to be split into skin friction and point bearing.
+
+Q 108 | ce | Geotechnical Engineering
+The minimum number of piles to be used if the piles are installed by the method of driving is ______
+(1) 3
+(2) 1
+(3) 2
+(4) 4
+= 1
+~ Driven piles can deviate from their intended position, so at least three piles are used in a group under a column to give a stable arrangement that tolerates eccentricity; the official key gives 3.
+
+Q 109 | ce | Geotechnical Engineering
+Toughness index gives a measure of shear strength of soil at ______
+(1) Plastic limit
+(2) liquid limit
+(3) shrinkage limit
+(4) dry state
+= 1
+~ Toughness index is plasticity index divided by flow index; it indicates the shear strength of the soil at the plastic limit, a higher value meaning a tougher soil there.
+
+Q 110 | ce | Structural Analysis & Design
+What is the Indian Standard for pre-stressed concrete?
+(1) IS 1343
+(2) IS 456
+(3) IS 10262
+(4) IS 800
+= 1
+~ IS 1343 is the code of practice for prestressed concrete; IS 456 covers plain and reinforced concrete, IS 10262 concrete mix design, and IS 800 steel structures.
+
+Q 111 | ce | Engineering Mathematics
+If the matrix A = [[−8, 5], [2, 4]] satisfies the equation x² + 4x − k = 0, then the value of k is _____
+(1) 42
+(2) −22
+(3) −32
+(4) 22
+= 4
+~ The official key gives 22, but this looks wrong: trace A = −4 and det A = −32 − 10 = −42, so the characteristic equation is x² + 4x − 42 = 0 and by Cayley–Hamilton A² + 4A − 42I = 0, giving k = 42 (option 1).
+
+Q 112 | ce | Engineering Mathematics
+The integral ∫₀^(π/2) (sin x / xᵖ) dx converges if ____
+(1) p > 2
+(2) p > 3
+(3) p < 2
+(4) p > 4
+= 3
+~ Near x = 0, sin x/xᵖ behaves like x^(1−p) = 1/x^(p−1), whose integral from 0 converges only when p − 1 < 1, i.e. p < 2; the rest of the interval is finite.
+
+Q 113 | ce | Engineering Mathematics
+Suppose C is the closed curve defined as the circle x² + y² = 1 with C oriented anti-clockwise. The value of the line integral ∮_C (x dy − y dx) is equal to _____
+(1) 0
+(2) π
+(3) 2π
+(4) π/2
+= 3
+~ By Green's theorem ∮(x dy − y dx) = ∬(1 + 1) dA = 2 × area of the unit circle = 2π (directly: with x = cos t, y = sin t the integrand is 1·dt over 0 to 2π).
+
+Q 114 | ce | Engineering Mathematics
+If y = A(x)·e^(−x²) is a solution of the differential equation dy/dx + 2xy = 2e^(−x²) with y(0) = −3, then the value of A(1) is _____
+(1) −1
+(2) −2
+(3) −3
+(4) 2
+= 1
+~ Substituting, dy/dx = A′e^(−x²) − 2xAe^(−x²), so the equation reduces to A′ = 2 and A = 2x + C; y(0) = A(0) = −3 gives C = −3, hence A(1) = 2 − 3 = −1.
+
+Q 115 | ce | Engineering Mathematics
+If F(s) is a Laplace transform of the function f(t) = e^(−3t)(2 cos 5t − 3 sin 5t), then F(0) = ____
+(1) −19/29
+(2) −19/20
+(3) −7/26
+(4) −7/41
+= 4
+~ The official key gives −7/41, but this looks doubtful: F(s) = [2(s+3) − 15]/[(s+3)² + 25], so F(0) = (6 − 15)/34 = −9/34, which is not among the options; −7/41 is what results if the exponent were e^(−4t), i.e. (8 − 15)/(16 + 25).
+
+Q 116 | ce | Engineering Mathematics
+The value of the integral ∮_{|z|=2} (cos z / z³) dz is _____
+(1) πi
+(2) −πi
+(3) 2πi
+(4) −2πi
+= 2
+~ cos z/z³ = 1/z³ − 1/(2z) + …, so the residue at the only pole z = 0 (inside |z| = 2) is −1/2 and the integral is 2πi × (−1/2) = −πi.
+
+Q 117 | ce | Engineering Mathematics
+Suppose the probability that an individual suffers an adverse reaction from a particular drug is known to be 0.001. The probability that out of 2000 individuals, exactly three will suffer an adverse reaction is ______
+(1) 3e⁻³/2
+(2) e⁻³
+(3) 3e⁻²/2
+(4) 4e⁻²/3
+= 4
+~ Using the Poisson approximation with λ = np = 2000 × 0.001 = 2, P(X = 3) = e⁻²·2³/3! = 8e⁻²/6 = 4e⁻²/3.
+
+Q 118 | ce | Engineering Mathematics
+If X is a normal random variable with mean μ = 100 and variance σ² = 25, then P(90 < X < 120) is same as _____
+(1) P(−1 < Z < 1)
+(2) P(−2 < Z < 4)
+(3) P(4 < Z < 4.1)
+(4) P(−2 < Z < 3)
+= 2
+~ With σ = 5, Z = (X − 100)/5 gives (90 − 100)/5 = −2 and (120 − 100)/5 = 4, so the probability equals P(−2 < Z < 4).
+
+Q 119 | ce | Engineering Mathematics
+The values of x and f(x) of a curve are as follows:
+x: 2, 2.5, 3, 3.5, 4
+f(x): 3, 6, 8, 10, 12
+By Simpson's one-third rule, the area under the curve f(x) is _____
+(1) 26.3
+(2) 31.7
+(3) 13.2
+(4) 15.8
+= 4
+~ With h = 0.5, area = (h/3)[(3 + 12) + 4(6 + 10) + 2(8)] = (0.5/3)(15 + 64 + 16) = 95/6 ≈ 15.8.
+
+Q 120 | ce | Engineering Mathematics
+The coefficient of 1/z in the Laurent's series expansion of the function f(z) = 1/(z²(1 − z)) about z = 0, is _____
+(1) −1
+(2) 0
+(3) 1
+(4) 2
+= 3
+~ For |z| < 1, 1/(1 − z) = 1 + z + z² + …, so f(z) = 1/z² + 1/z + 1 + z + …, and the coefficient of 1/z is 1.

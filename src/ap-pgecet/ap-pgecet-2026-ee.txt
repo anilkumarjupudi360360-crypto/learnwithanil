@@ -1,0 +1,1086 @@
+# AP PGECET 2026 (APSCHE, conducted by Andhra University), Electrical Engineering, 29 April 2026, Shift 2: APSCHE's Master Question Paper with Preliminary Key (cets.apsche.ap.gov.in); the option marked correct there is the answer. Q1-120, all Electrical Engineering.
+
+Q 1 | ee | Analog & Digital Electronics
+Minimum number of 2-input NAND gates required for implementing the logic F = AB + A′C is:
+(1) 3
+(2) 4
+(3) 5
+(4) 6
+= 2
+~ A sum of products maps directly onto two-level NAND–NAND: one NAND makes A′ (A NAND A), one gives (AB)′, one gives (A′C)′, and a final NAND of these two gives AB + A′C, so 4 gates are needed.
+
+Q 2 | ee | Analog & Digital Electronics
+The Universal gate is:
+(1) AND
+(2) OR
+(3) NAND
+(4) XOR
+= 3
+~ NAND is a universal gate because NOT, AND and OR (and hence any Boolean function) can be built from NAND gates alone; AND, OR and XOR cannot do this by themselves.
+
+Q 3 | ee | Analog & Digital Electronics
+The MSB frequency of a 4-bit ripple counter with 16 MHz clock is
+(1) 1 MHz
+(2) 2 MHz
+(3) 4 MHz
+(4) 8 MHz
+= 1
+~ Each flip-flop stage divides the frequency by 2, so after 4 stages the MSB toggles at 16 MHz / 2⁴ = 1 MHz.
+
+Q 4 | ee | Analog & Digital Electronics
+A JK flip-flop with J=K=1 behaves as:
+(1) Reset
+(2) Set
+(3) Toggle
+(4) Hold
+= 3
+~ With J = K = 1 the next state is Q′, so the output toggles (complements) on every active clock edge.
+
+Q 5 | ee | Analog & Digital Electronics
+The Race-around occurs when:
+(1) Clock width small
+(2) Clock width > propagation delay
+(3) Input zero
+(4) Output constant
+= 1
+~ The official key gives option 1, but this looks doubtful: race-around in a level-triggered JK flip-flop with J = K = 1 occurs when the clock pulse width is greater than the propagation delay, so the output toggles repeatedly within one pulse (option 2); making the clock width small (less than the delay) is in fact one way to avoid it.
+
+Q 6 | ee | Analog & Digital Electronics
+The number of Select lines required for a 16:1 MUX is
+(1) 2
+(2) 3
+(3) 4
+(4) 5
+= 4
+~ The official key gives 5, but this looks wrong: a 2ⁿ:1 multiplexer needs n select lines, and since 16 = 2⁴ a 16:1 MUX needs 4 select lines (option 3).
+
+Q 7 | ee | Analog & Digital Electronics
+The Karnaugh map is used for:
+(1) Timing
+(2) Simplification
+(3) Storage
+(4) Speed
+= 2
+~ A Karnaugh map is a graphical method of grouping adjacent minterms to simplify (minimise) Boolean expressions.
+
+Q 8 | ee | Analog & Digital Electronics
+A full adder can be built using:
+(1) One Half-Adder (HA)
+(2) Two HAs + OR
+(3) XOR only
+(4) Three HAs
+= 2
+~ The first half adder adds A and B, the second adds that sum to Cin giving S = A⊕B⊕Cin, and an OR gate combines the two half-adder carries to give Cout.
+
+Q 9 | ee | Analog & Digital Electronics
+A Decoder with n inputs has the following number of outputs:
+(1) n
+(2) 2ⁿ
+(3) n²
+(4) log n
+= 2
+~ An n-input decoder activates one output for each of the 2ⁿ possible input combinations, so it has 2ⁿ outputs (e.g. 3-to-8 decoder).
+
+Q 10 | ee | Analog & Digital Electronics
+Setup time is the time:
+(1) After clock
+(2) Before the clock edge
+(3) During clock
+(4) Between outputs
+= 2
+~ Setup time is the minimum time for which the data input must be stable before the active clock edge; the time it must stay stable after the edge is the hold time.
+
+Q 11 | ee | Analog & Digital Electronics
+Mealy output depends on:
+(1) State
+(2) State and Input
+(3) Input
+(4) Previous state
+= 2
+~ In a Mealy machine the outputs are a function of both the present state and the present inputs, whereas a Moore machine's outputs depend only on the present state.
+
+Q 12 | ee | Measurements
+In a moving coil instruments, the deflecting torque is proportional to:
+(1) I²
+(2) I
+(3) V
+(4) Power
+= 2
+~ In a PMMC instrument the deflecting torque is Td = NBAI, and with N, B and A fixed it is directly proportional to the coil current I, giving a linear scale.
+
+Q 13 | ee | Measurements
+A Moving iron instrument measures:
+(1) DC only
+(2) AC only
+(3) AC and DC
+(4) Pulsating DC
+= 3
+~ The moving iron deflecting torque is proportional to I², so its direction does not depend on current direction and the instrument works on both AC and DC.
+
+Q 14 | ee | Measurements
+In an analogue instrument, the Controlling torque is provided by:
+(1) Springs only
+(2) Damping
+(3) Spring or gravity
+(4) Gravity only
+= 3
+~ Controlling torque, which opposes deflection and returns the pointer to zero, is provided either by spring control or by gravity control; damping is a separate torque.
+
+Q 15 | ee | Measurements
+In measuring instruments, The Damping torque is used to:
+(1) Increase Sensitivity
+(2) Reduce Oscillations
+(3) Increase Deflection
+(4) Measure Current
+= 2
+~ Damping torque acts only while the moving system is in motion and brings the pointer quickly to its final position without oscillating about it.
+
+Q 16 | ee | Measurements
+In a Voltmeter the sensitivity is given by:
+(1) Ω/V
+(2) V/Ω
+(3) A/V
+(4) W/V
+= 1
+~ Voltmeter sensitivity is the total meter resistance per volt of full-scale range, S = 1/I_fs, expressed in ohms per volt (Ω/V).
+
+Q 17 | ee | Measurements
+To minimize loading, the voltmeter should have:
+(1) Low Resistance
+(2) High Resistance
+(3) High Current
+(4) Low Voltage
+= 2
+~ A voltmeter is connected in parallel with the element being measured, so a high internal resistance draws very little current and disturbs the circuit least.
+
+Q 18 | ee | Measurements
+A Permanent Magnet Moving Coil (PMMC) instrument can be used to measure:
+(1) DC quantities only
+(2) AC quantities only
+(3) Both AC and DC quantities
+(4) Only high-frequency AC
+= 1
+~ The PMMC torque is proportional to the instantaneous current, so on AC the torque reverses every half cycle and averages to zero; hence it measures DC only (without a rectifier).
+
+Q 19 | ee | Measurements
+Which bridge is best suited for the measurement of a high-quality factor (Q) inductor?
+(1) Maxwell's Bridge
+(2) Hay's Bridge
+(3) Anderson's Bridge
+(4) Schering Bridge
+= 2
+~ Hay's bridge uses a resistor in series with the standard capacitor, and its balance equations become simple when Q is large (Q > 10), so it suits high-Q coils; Maxwell's bridge suits medium-Q (1 < Q < 10) coils.
+
+Q 20 | ee | Measurements
+A 100V voltmeter has an accuracy of ±2% of full-scale deflection (FSD). If it reads 50V, what is the limiting error?
+(1) ±2%
+(2) ±1%
+(3) ±4%
+(4) ±5%
+= 3
+~ The absolute error is fixed at 2% of 100 V = ±2 V, so at a reading of 50 V the relative limiting error is 2/50 × 100 = ±4%.
+
+Q 21 | ee | Measurements
+The "Creeping" phenomenon occurs in which type of instrument?
+(1) PMMC Ammeter
+(2) Induction type Energy Meter
+(3) Digital Multimeter
+(4) Dynamometer Wattmeter
+= 2
+~ Creeping is the slow continuous rotation of the disc of an induction-type energy meter when only the pressure coil is energised and no load current flows, often due to over-compensation for friction; holes drilled in the disc prevent it.
+
+Q 22 | ee | Measurements
+A digital voltmeter (DVM) with a 3½ digit display can show a maximum count of:
+(1) 999
+(2) 1999
+(3) 3999
+(4) 9999
+= 2
+~ A 3½ digit display has three full digits (0–9) and a leading half digit that can only be 0 or 1, so the maximum reading is 1999.
+
+Q 23 | ee | Measurements
+A Dynamometer-type instrument is primarily used as a "Transfer Instrument" because:
+(1) It has high sensitivity
+(2) It has a linear scale
+(3) It gives the same calibration for both AC and DC
+(4) It is very inexpensive
+= 3
+~ An electrodynamometer instrument reads correctly on both DC and AC (true RMS) with the same calibration, so it can be calibrated with DC standards and then used to measure AC, which is what a transfer instrument does.
+
+Q 24 | ee | Measurements
+A Q-meter works on the principle of:
+(1) Mutual Induction
+(2) Series Resonance
+(3) Parallel Resonance
+(4) Piezoelectric effect
+= 2
+~ In a Q-meter the coil is tuned to series resonance with a variable capacitor; at resonance the capacitor voltage is Q times the applied voltage, so the voltmeter across it reads Q directly.
+
+Q 25 | ee | Measurements
+Which of the following is an "Active" transducer?
+(1) Strain Gauge
+(2) Thermistor
+(3) Thermocouple
+(4) LVDT
+= 3
+~ A thermocouple produces its own emf from the temperature difference (Seebeck effect) without an external supply, so it is active; strain gauges, thermistors and LVDTs need external excitation and are passive.
+
+Q 26 | ee | Measurements
+The Lissajous patterns are used to measure:
+(1) Voltage and Current
+(2) Power and Energy
+(3) Frequency and Phase shift
+(4) Resistance and Inductance
+= 3
+~ Applying two signals to the X and Y plates of a CRO gives a Lissajous figure whose shape gives the frequency ratio (from tangency points) and the phase difference (from the ellipse intercepts).
+
+Q 27 | ee | Measurements
+The bridge used for the measurement of an unknown capacitance is:
+(1) Wheatstone Bridge
+(2) Wien Bridge
+(3) Schering Bridge
+(4) Kelvin Double Bridge
+= 3
+~ The Schering bridge is the standard AC bridge for measuring an unknown capacitance and its dissipation factor; Wheatstone and Kelvin bridges measure resistance and the Wien bridge is mainly used for frequency.
+
+Q 28 | ee | Control Systems
+For a Type-1 system, the steady-state error to a unit ramp input is:
+(1) Zero
+(2) 1/Kv
+(3) Infinite
+(4) 1/(1+Kp)
+= 2
+~ For a unit ramp e_ss = 1/Kv with Kv = lim s→0 sG(s)H(s); a Type-1 system has one pole at the origin, so Kv is finite and the error is 1/Kv.
+
+Q 29 | ee | Control Systems
+In the Routh-Hurwitz criterion, a system is stable if:
+(1) All elements in the first row are positive
+(2) All elements in the first column have the same sign
+(3) All roots are on the right-half plane
+(4) The determinant is zero
+= 2
+~ The number of sign changes in the first column of the Routh array equals the number of right-half-plane roots, so the system is stable when all first-column elements have the same sign (no sign change).
+
+Q 30 | ee | Control Systems
+The Root Locus always starts at the ______ and ends at the ________.
+(1) Zeros; Poles
+(2) Poles; Zeros
+(3) Origin; Infinity
+(4) Real axis; Imaginary axis
+= 2
+~ At K = 0 the closed-loop poles coincide with the open-loop poles, and as K → ∞ they approach the open-loop zeros (finite or at infinity), so the locus starts at poles and ends at zeros.
+
+Q 31 | ee | Power Electronics & Drives
+Boost converter output Vo is:
+(1) Less than Vin
+(2) Equal to Vin
+(3) Greater than Vin
+(4) Zero
+= 3
+~ For an ideal boost converter Vo = Vin/(1 − D), and since the duty ratio D lies between 0 and 1 the output voltage is always greater than the input voltage.
+
+Q 32 | ee | Control Systems
+A Gain Margin of 0 dB or a Phase Margin of 0 degrees indicates the system is:
+(1) Stable
+(2) Unstable
+(3) Marginally stable
+(4) Highly damped
+= 3
+~ Zero gain margin or zero phase margin means the open-loop plot passes exactly through the −1 + j0 point, so the closed loop has poles on the jω-axis and the system is marginally stable (sustained oscillations).
+
+Q 33 | ee | Control Systems
+Lead compensation is used primarily to:
+(1) Increase the steady-state accuracy
+(2) Reduce the bandwidth
+(3) Improve the transient response and increase speed
+(4) Eliminate noise
+= 3
+~ A lead compensator adds positive phase near the gain-crossover frequency, which raises the phase margin and increases bandwidth, so it improves the transient response and makes the system faster; steady-state accuracy is the job of lag compensation.
+
+Q 34 | ee | Control Systems
+In State-Space representation, the "State Vector" consists of:
+(1) Only the input variables
+(2) The minimum set of variables that describe the system's future behavior
+(3) The output variables only
+(4) The coefficients of the transfer function
+= 2
+~ The state variables are the smallest set of variables whose values at t₀, together with the input for t ≥ t₀, completely determine the future behaviour of the system; collected together they form the state vector.
+
+Q 35 | ee | Control Systems
+A system is "Controllable" if:
+(1) All states can be reached from an arbitrary initial state using an input
+(2) The output can be determined by observing the input
+(3) The eigenvalues are all negative
+(4) The transfer function has no zeros
+= 1
+~ A system is (completely state) controllable if some input can transfer it from any initial state to any desired state in finite time; negative eigenvalues relate to stability, not controllability.
+
+Q 36 | ee | Control Systems
+The State Transition Matrix φ(t) is given by:
+(1) ℒ⁻¹[sI − A]
+(2) ℒ⁻¹[(sI − A)⁻¹]
+(3) [sI − A]⁻¹
+(4) e^(−At)
+= 2
+~ Solving ẋ = Ax by Laplace transform gives X(s) = (sI − A)⁻¹x(0), so φ(t) = e^(At) = ℒ⁻¹[(sI − A)⁻¹]; (sI − A)⁻¹ itself is the resolvent in the s-domain, not φ(t).
+
+Q 37 | ee | Control Systems
+If the eigenvalues of the system matrix A are −2 and −5, the system is:
+(1) Stable
+(2) Unstable
+(3) Oscillatory
+(4) Critically stable
+= 1
+~ The eigenvalues of A are the system poles; −2 and −5 are both real and in the left half of the s-plane, so all modes decay (e^(−2t), e^(−5t)) and the system is stable without oscillation.
+
+Q 38 | ee | Control Systems
+Which plot is used to determine stability by looking at the encirclements of the point (−1, j0)?
+(1) Bode Plot
+(2) Root Locus
+(3) Nyquist Plot
+(4) Nichols Chart
+= 3
+~ The Nyquist criterion relates closed-loop stability to the number of encirclements of −1 + j0 by the polar plot of G(s)H(s): Z = P − N (with N counted anticlockwise).
+
+Q 39 | ee | Control Systems
+Adding a Zero to the transfer function generally:
+(1) Increases the overshoot and improves the speed of response
+(2) Decreases the overshoot
+(3) Makes the system unstable
+(4) Has no effect on the transient response
+= 1
+~ An added left-half-plane zero contributes a derivative-like term to the response, so the rise time falls (faster response) while the peak overshoot increases, especially when the zero is close to the dominant poles.
+
+Q 40 | ee | Analog & Digital Electronics
+A diode current increases from 1 mA to 10 mA. Dynamic resistance changes by:
+(1) 10× increase
+(2) 10× decrease
+(3) Same
+(4) 100× decrease
+= 2
+~ The dynamic resistance of a forward-biased diode is r_d = ηV_T/I, inversely proportional to current; raising I from 1 mA to 10 mA (10×) reduces r_d by a factor of 10 (e.g. about 26 Ω to 2.6 Ω for η = 1).
+
+Q 41 | ee | Electrical Machines
+A DC generator has flux doubled and speed halved. New EMF is
+(1) Doubled
+(2) Halved
+(3) Same
+(4) Zero
+= 3
+~ The generated EMF E = PφZN/(60A) is proportional to φN; with φ doubled and N halved the product is 2 × 0.5 = 1, so the EMF is unchanged.
+
+Q 42 | ee | Electrical Machines
+An autotransformer converts 200V to 100V supplying same load. Copper saving is
+(1) 25%
+(2) 50%
+(3) 75%
+(4) 100%
+= 2
+~ Copper saved compared with a two-winding transformer is k = V_LV/V_HV = 100/200 = 0.5 of the two-winding copper, i.e. 50% saving.
+
+Q 43 | ee | Electrical Machines
+A synchronous generator is over-excited and running in parallel with an identical generator at the same terminal voltage. The over-excited generator will:
+(1) Supply real power only
+(2) Supply reactive power only
+(3) Supply both real and reactive power
+(4) Absorb reactive power
+= 2
+~ For machines in parallel, field excitation only governs reactive power (real power is set by the prime-mover governor), so the extra excitation makes this machine deliver lagging reactive power to the other; the key's "reactive power only" refers to this effect of excitation, though in practice the machine still shares real load as set by its governor.
+
+Q 44 | ee | Power Systems
+A 6-pulse HVDC rectifier produces which harmonics in AC line current?
+(1) 5th, 7th, 11th, 13th …
+(2) 6th, 12th, 18th …
+(3) 3rd, 9th, 15th …
+(4) Only 1st
+= 1
+~ A p-pulse converter produces characteristic AC-side current harmonics of order pk ± 1; for p = 6 these are 5, 7, 11, 13, …, while the 6th, 12th, … appear on the DC side.
+
+Q 45 | ee | Power Systems
+A 12-pulse HVDC link: line voltage = 220 kV (LL), α = 30°. Approximate DC voltage:
+(1) 220 kV
+(2) 238 kV
+(3) 325 kV
+(4) 200 kV
+= 3
+~ The official key gives 325 kV, but this looks doubtful: with Vd = (3√2/π)·V_LL·cos α = 1.35 × 220 × 0.866 ≈ 257 kV per 6-pulse bridge, a 12-pulse unit (two bridges in series) gives about 514 kV, and neither value equals any option, so the key cannot be confirmed by the standard formula.
+
+Q 46 | ee | Power Systems
+An overcurrent relay operates at 1.2pu for 2 s. Fault current = 3pu. What is the expected operation time if relay is inverse-time type?
+(1) <2s
+(2) 2s
+(3) >2s
+(4) Depends on system voltage
+= 1
+~ In an inverse-time relay the operating time decreases as the current increases; since 3 pu is larger than 1.2 pu, the relay operates faster than the 2 s it takes at 1.2 pu.
+
+Q 47 | ee | Control Systems
+If A² = 0, then:
+(1) e^(At) = I
+(2) e^(At) = I + At
+(3) e^(At) = At
+(4) Infinite series required
+= 2
+~ e^(At) = I + At + A²t²/2! + A³t³/3! + …; if A² = 0 then every higher power of A is also zero, so the series stops after two terms and e^(At) = I + At.
+
+Q 48 | ee | Power Electronics & Drives
+An AC voltage controller reduces the RMS voltage across a resistive load to 0.5 of its original value. What is the reduction in power?
+(1) 50%
+(2) 75%
+(3) 25%
+(4) No change
+= 2
+~ Power in a resistor is P = V²/R, so halving the RMS voltage gives (0.5)² = 0.25 of the original power, which is a 75% reduction.
+
+Q 49 | ee | Control Systems
+The property of state transition matrix, φ(t₁ + t₂) =
+(1) φ(t₁) + φ(t₂)
+(2) φ(t₁) * φ(t₂)
+(3) φ(t₁) − φ(t₂)
+(4) φ(t₁)/φ(t₂)
+= 2
+~ Since φ(t) = e^(At), φ(t₁ + t₂) = e^(A(t₁+t₂)) = e^(At₁)·e^(At₂) = φ(t₁)·φ(t₂), the semigroup property of the state transition matrix.
+
+Q 50 | ee | Electric Circuits & Fields
+In a connected electrical network graph, which statement about Kirchhoff's Current Law (KCL) is most accurate?
+(1) KCL is derived from Faraday's law of electromagnetic induction and applies only to mesh analysis.
+(2) KCL is applicable only to resistive networks under steady state DC conditions and is not valid for AC circuits.
+(3) KCL is valid only for networks consisting of linear and time-invariant elements.
+(4) KCL is based on the principle of conservation of charge and states that the algebraic sum of currents at a node is zero
+= 3
+~ The official key gives option 3, but this looks wrong: KCL follows from conservation of charge and holds for any lumped network, linear or nonlinear, time-varying or not, so option 4 is the accurate statement and option 3 is false.
+
+Q 51 | ee | Electric Circuits & Fields
+A series RL circuit consists of a resistor R = 10 Ω and an inductor L = 1 H, connected to a DC voltage source of V = 20 V. The switch is closed at t = 0, and the initial current is zero. Determine the expression for the current i(t) through the inductor for t > 0, assuming ideal components.
+(1) i(t) = 2e^(−10t) A
+(2) i(t) = 2(1 − e^(−0.1t)) A
+(3) i(t) = 2(1 − e^(−10t)) A
+(4) i(t) = 2e^(−0.1t) A
+= 3
+~ The final current is V/R = 20/10 = 2 A and the time constant is τ = L/R = 1/10 = 0.1 s, so starting from zero i(t) = 2(1 − e^(−t/0.1)) = 2(1 − e^(−10t)) A.
+
+Q 52 | ee | Electric Circuits & Fields
+A series RLC circuit has R = 10 Ω, L = 1 H, C = 100 μF. At resonance, the impedance is:
+(1) 0 Ω
+(2) 10 Ω
+(3) 100 Ω
+(4) Depends on frequency
+= 2
+~ At resonance (ω₀ = 1/√(LC) = 100 rad/s) the inductive and capacitive reactances cancel (X_L = X_C = 100 Ω), so the impedance is purely the resistance, 10 Ω.
+
+Q 53 | ee | Electrical Machines
+In an induction motor, maximum torque occurs when:
+(1) R₂ = X₂
+(2) R₂ = sX₂
+(3) R₂/s = X₂
+(4) R₂/X₂ = s_m
+= 4
+~ Differentiating T ∝ sR₂/(R₂² + s²X₂²) with respect to s and setting it to zero gives R₂ = sX₂, i.e. maximum torque occurs at the slip s_m = R₂/X₂ (standstill rotor values).
+
+Q 54 | ee | Electric Circuits & Fields
+A balanced three-phase, star-connected source with a line-to-line RMS voltage of 400V supplies a balanced star-connected load. Each phase of the load has a resistance of 20 Ω. Neglect the line impedance. Calculate the total active power consumed by the load.
+(1) 6 kW
+(2) 4 kW
+(3) 12 kW
+(4) 8 kW
+= 2
+~ The official key gives 4 kW, but this looks wrong: phase voltage = 400/√3 ≈ 230.9 V, phase current = 230.9/20 ≈ 11.55 A, so P = 3 × 11.55² × 20 = V_L²/R = 400²/20 = 8000 W = 8 kW (option 4).
+
+Q 55 | ee | Electrical Machines
+In a Capacitor-start motor, main winding current is 2.0 pu, auxiliary winding current is 2.0 pu and the phase difference is 90°. Then the starting torque is,
+(1) 2.0 pu
+(2) 4.0 pu
+(3) 6.0 pu
+(4) 8.0 pu
+= 2
+~ Starting torque of a split-phase motor is proportional to I_m·I_a·sin α; here 2.0 × 2.0 × sin 90° = 4.0 pu.
+
+Q 56 | ee | Electrical Machines
+A stepper motor with a step angle 1.8° requires _____ steps per one revolution.
+(1) 180
+(2) 200
+(3) 360
+(4) 100
+= 2
+~ Steps per revolution = 360°/step angle = 360/1.8 = 200.
+
+Q 57 | ee | Electrical Machines
+Which of the following is true about hunting in synchronous machines?
+(1) Occurs at low speed only
+(2) Occurs when mechanical load fluctuates
+(3) Is due to sudden change in field current
+(4) Is due to interaction between rotor inertia and synchronizing torque
+= 2
+~ Hunting is the oscillation of the rotor about its new equilibrium load angle, and it is typically triggered by sudden changes or fluctuations in the mechanical load (or supply); the oscillation itself results from rotor inertia acting against the synchronizing torque, which is why option 4 is also partly descriptive.
+
+Q 58 | ee | Electric Circuits & Fields
+A series RL circuit has V = 10 V, R = 5 Ω, L = 2 H. With i(t) = (V/R)(1 − e^(−t/τ)), τ = L/R. Find i at t = 0.5 s.
+(1) 1.26 A
+(2) 1.428 A
+(3) 2.00 A
+(4) 0.95 A
+= 2
+~ τ = L/R = 2/5 = 0.4 s and V/R = 2 A, so i(0.5) = 2(1 − e^(−1.25)) = 2(1 − 0.2865) ≈ 1.427 A, i.e. about 1.428 A.
+
+Q 59 | ee | Electric Circuits & Fields
+A series RLC circuit has R = 20 Ω, L = 1 H, C = 0.01 F. Using ζ = R/(2√(L/C)), the response is:
+(1) Underdamped
+(2) Critically damped
+(3) Overdamped
+(4) Sustained oscillations
+= 2
+~ √(L/C) = √(1/0.01) = 10 Ω, so ζ = 20/(2 × 10) = 1, which is critical damping.
+
+Q 60 | ee | Electric Circuits & Fields
+A 4 A current source feeds 8 Ω and 4 Ω in parallel. Power in 8 Ω is:
+(1) 32 W
+(2) 16 W
+(3) 14.22 W
+(4) 10.67 W
+= 3
+~ By current division the 8 Ω branch carries 4 × 4/(8 + 4) = 1.333 A, so its power is (4/3)² × 8 = 128/9 ≈ 14.22 W.
+
+Q 61 | ee | Electric Circuits & Fields
+A 24 V source with internal resistance 6 Ω feeds a load. Maximum power to load is:
+(1) 24 W
+(2) 48 W
+(3) 36 W
+(4) 12 W
+= 1
+~ Maximum power is delivered when R_load = R_in = 6 Ω, giving P_max = V²/(4R_in) = 24²/(4×6) = 576/24 = 24 W.
+
+Q 62 | ee | Electric Circuits & Fields
+v(t) = 50√2 sin(ωt) is applied to Z = 3 + j4 Ω. Average power is:
+(1) 200 W
+(2) 250 W
+(3) 300 W
+(4) 400 W
+= 3
+~ V_rms = 50 V and |Z| = √(3²+4²) = 5 Ω, so I_rms = 10 A; average power is consumed only in the resistance: P = I²R = 10²×3 = 300 W.
+
+Q 63 | ee | Electric Circuits & Fields
+With dependent sources, Thevenin's resistance is found by:
+(1) Open-circuit method
+(2) Short-circuit method
+(3) Applying a test source (V/I)
+(4) Ignoring sources
+= 3
+~ Dependent sources cannot be switched off, so independent sources are deactivated and a test voltage (or current) is applied at the terminals; R_th = V_test/I_test.
+
+Q 64 | ee | Electric Circuits & Fields
+The Maximum power transfer in an AC network occurs when:
+(1) RL = RS
+(2) ZL = ZS*
+(3) ZL = ZS
+(4) RL = 0
+= 2
+~ For a complex source impedance, maximum power reaches the load when the load impedance is the complex conjugate of the source impedance (R_L = R_S and X_L = −X_S), so the reactances cancel.
+
+Q 65 | ee | Power Systems
+The Newton–Raphson method is preferred because it,
+(1) is simplest
+(2) has Quadratic Convergence
+(3) uses fewer equations
+(4) avoids iteration
+= 2
+~ Newton–Raphson load flow converges quadratically, needing only a few iterations largely independent of system size, though each iteration is more complex than Gauss–Seidel; it is still iterative.
+
+Q 66 | ee | Power Systems
+In a per-unit system, the base impedance (Z_base) is defined as:
+(1) V_base × I_base
+(2) V_base/I_base
+(3) I_base/V_base
+(4) V_base² × P_base
+= 2
+~ Base impedance follows Ohm's law applied to base quantities: Z_base = V_base/I_base, which is equivalently V_base²/S_base.
+
+Q 67 | ee | Power Systems
+The Swing Equation describes the relationship between:
+(1) Voltage and Current
+(2) Power Angle and Rotor Dynamics
+(3) Fault Current and Time
+(4) Real Power and Reactive Power
+= 2
+~ The swing equation (2H/ω_s)·d²δ/dt² = P_m − P_e links the rotor's angular acceleration (rotor dynamics) to the power angle δ through the accelerating power.
+
+Q 68 | ee | Power Systems
+In a Load Flow study, which parameters are known at a PQ (Load) bus?
+(1) P and V
+(2) V and δ
+(3) P and Q
+(4) Q and δ
+= 3
+~ At a load bus the real and reactive power demands P and Q are specified, while the voltage magnitude V and angle δ are the unknowns to be solved.
+
+Q 69 | ee | Power Systems
+The "Equal Area Criterion" is used to determine:
+(1) Economic Dispatch
+(2) Fault Current Magnitude
+(3) Transient Stability Limits
+(4) Transmission Line Losses
+= 3
+~ The equal area criterion checks transient stability of a machine against an infinite bus: the system stays stable if the decelerating area can equal the accelerating area, which gives the critical clearing angle.
+
+Q 70 | ee | Power Systems
+If the supply frequency increases, the Skin Effect in a conductor:
+(1) Increases
+(2) Decreases
+(3) Remains the same
+(4) Becomes zero
+= 1
+~ Skin depth δ = √(2ρ/(ωμ)) shrinks as frequency rises, so current crowds more toward the surface and the skin effect (and AC resistance) increases.
+
+Q 71 | ee | Power Systems
+A 100 MVA, 11 kV generator has a reactance of 0.2 pu. What is the reactance in ohms?
+(1) 0.242 Ω
+(2) 2.42 Ω
+(3) 24.2 Ω
+(4) 1.21 Ω
+= 1
+~ Z_base = kV²/MVA = 11²/100 = 1.21 Ω, so X = 0.2 × 1.21 = 0.242 Ω.
+
+Q 72 | ee | Power Systems
+The Differential protection is primarily used for:
+(1) Long Transmission Lines
+(2) Transformers and Generators
+(3) Distribution Feeders
+(4) Lightning Protection
+= 2
+~ Differential (Merz–Price) protection compares currents entering and leaving a compact zone, making it the standard primary protection for transformers and generators against internal faults.
+
+Q 73 | ee | Power Systems
+In Economic Load Dispatch, the most efficient operation occurs when:
+(1) All units operate at max capacity.
+(2) Incremental fuel costs of all units are equal.
+(3) Total fuel consumption is maximized.
+(4) All units carry equal loads.
+= 2
+~ Neglecting losses, total fuel cost is minimum when every unit runs at the same incremental cost dC/dP = λ (equal incremental cost criterion), within its limits.
+
+Q 74 | ee | Power Systems
+What is the primary purpose of a FACTS device like a STATCOM?
+(1) To break circuit arcs.
+(2) To provide fast-acting reactive power compensation.
+(3) To measure harmonic distortion.
+(4) To convert AC to DC
+= 2
+~ A STATCOM is a shunt voltage-source-converter device that rapidly injects or absorbs reactive power to support bus voltage and improve stability.
+
+Q 75 | ee | Power Systems
+HVDC transmission is preferred over HVAC for very long distances because:
+(1) DC equipment is cheaper.
+(2) There are no charging current losses or skin effect.
+(3) It doesn't require transformers.
+(4) It is easier to tap off power.
+= 2
+~ With DC there is no line capacitance charging current and no skin effect, so losses are lower and there is no stability/reactive limit on distance; terminal converters and transformers are still costly and tapping is hard.
+
+Q 76 | ee | Power Systems
+Which relay is most affected by power swings?
+(1) Mho Relay
+(2) Differential Relay
+(3) Over-current Relay
+(4) Buchholz Relay
+= 1
+~ During a power swing the apparent impedance seen by a distance relay moves across the R–X plane and may enter its characteristic, so the distance (mho) relay is the one prone to mal-operation, needing power-swing blocking; differential and Buchholz relays see no internal fault.
+
+Q 77 | ee | Power Systems
+The "Corona Effect" in a transmission line is most likely to occur during
+(1) High-voltage transmission in fair weather
+(2) Low-voltage transmission in humid weather
+(3) High-voltage transmission in rainy or foggy weather
+(4) Low-voltage transmission in dry weather
+= 3
+~ Corona needs a high surface field, so it occurs at high voltage, and rain or fog lowers the disruptive critical voltage, making corona more likely in wet weather.
+
+Q 78 | ee | Power Systems
+A symmetrical 3-phase fault occurs at a bus. If the pre-fault voltage is 1.0 pu and the Thevenin impedance is j0.2 pu, the fault current in per-unit is:
+(1) 0.2 pu
+(2) 2.0 pu
+(3) 5.0 pu
+(4) 10.0 pu
+= 3
+~ For a bolted symmetrical fault, I_f = V_pre/Z_th = 1.0/j0.2 = −j5, i.e. a fault current of 5.0 pu in magnitude.
+
+Q 79 | ee | Power Systems
+If a transmission line carries 100 MW at unity power factor, the reactive power is:
+(1) 0 MVAR
+(2) 50 MVAR
+(3) 1000 MVAR
+(4) 10 MVAR
+= 1
+~ At unity power factor φ = 0, so Q = S sin φ = 0 MVAR and all 100 MVA is real power.
+
+Q 80 | ee | Electrical Machines
+In a single-phase transformer, the core is laminated primarily to reduce:
+(1) Copper loss
+(2) Hysteresis loss
+(3) Eddy current loss
+(4) Friction loss
+= 3
+~ Thin insulated laminations break up the paths of circulating currents induced in the core, reducing eddy current loss (proportional to lamination thickness squared); hysteresis loss is reduced by the choice of silicon steel instead.
+
+Q 81 | ee | Electrical Machines
+A 200/100 V transformer has a primary resistance of 0.1 Ω. What is this resistance when referred to the secondary side?
+(1) 0.4 Ω
+(2) 0.2 Ω
+(3) 0.05 Ω
+(4) 0.025 Ω
+= 4
+~ Referred resistance R₁' = R₁(N₂/N₁)² = 0.1 × (100/200)² = 0.1 × 0.25 = 0.025 Ω.
+
+Q 82 | ee | Electrical Machines
+For two three-phase transformers to operate in parallel, which of these is an absolute requirement?
+(1) Same KVA rating
+(2) Same cooling method
+(3) Same phase sequence
+(4) Same percentage impedance
+= 3
+~ Paralleling three-phase transformers with different phase sequences would short-circuit them, so the same phase sequence (and phase displacement/polarity) is essential; equal kVA or impedance only affects load sharing.
+
+Q 83 | ee | Electrical Machines
+An auto-transformer is most efficient when the transformation ratio (K = V2/V1) is:
+(1) Near zero
+(2) Near unity (1.0)
+(3) Exactly 0.5
+(4) Greater than 10
+= 2
+~ Copper saving in an autotransformer is K times that of a two-winding transformer, and only (1−K) of the power is transformed inductively, so the advantage is greatest when K approaches 1.
+
+Q 84 | ee | Electrical Machines
+In a DC Machine, the function of the commutator is to:
+(1) Convert AC to DC in a generator
+(2) Convert DC to AC in a motor
+(3) Convert AC to DC in a generator and DC to AC in a motor
+(4) Increase the speed of the machine
+= 3
+~ The armature emf/current is alternating; the commutator acts as a mechanical rectifier giving DC at the terminals of a generator and as an inverter reversing coil current in a motor, so it does both.
+
+Q 85 | ee | Electrical Machines
+The effect of "Armature Reaction" in a DC generator mainly results in:
+(1) Cross-magnetization and demagnetization
+(2) Increased terminal voltage
+(3) Improved commutation
+(4) Reduction in mechanical friction
+= 1
+~ The armature mmf distorts the main field (cross-magnetizing) and, with saturation or brush shift, weakens it (demagnetizing), which lowers terminal voltage and worsens commutation.
+
+Q 86 | ee | Electrical Machines
+A 4-pole, 50 Hz induction motor has a synchronous speed of:
+(1) 1000 rpm
+(2) 1500 rpm
+(3) 3000 rpm
+(4) 750 rpm
+= 2
+~ Synchronous speed N_s = 120f/P = 120×50/4 = 1500 rpm; the rotor runs slightly below this at the slip speed.
+
+Q 87 | ee | Electrical Machines
+If the air gap of an induction motor is increased, then,
+(1) Efficiency will increase
+(2) Magnetizing current will increase
+(3) Power factor will improve
+(4) Speed will increase
+= 2
+~ A larger air gap raises the reluctance of the magnetic circuit, so more magnetizing current is needed for the same flux, which also worsens the power factor.
+
+Q 88 | ee | Electrical Machines
+The starting torque of a capacitor-start single-phase induction motor is:
+(1) Zero
+(2) Low
+(3) High
+(4) Same as a shaded-pole motor
+= 3
+~ The start capacitor makes the auxiliary winding current lead the main winding current by nearly 90°, producing a strong rotating field and a high starting torque (much higher than split-phase or shaded-pole motors).
+
+Q 89 | ee | Electrical Machines
+A synchronous motor can be used for power factor correction when it is:
+(1) Under-excited only
+(2) Over-excited only
+(3) Operating at no load only
+(4) Both Over-excited and Operating at no load
+= 2
+~ An over-excited synchronous motor draws leading current and supplies reactive power, improving the power factor; it does this whether loaded or not, so over-excitation is the essential condition.
+
+Q 90 | ee | Electrical Machines
+In a synchronous generator, "Voltage Regulation" is negative when the load is:
+(1) Purely resistive
+(2) Inductive (Lagging)
+(3) Capacitive (Leading)
+(4) Unity power factor
+= 3
+~ With a sufficiently leading load the armature reaction is magnetizing, so terminal voltage on load exceeds the no-load emf E and regulation (E−V)/V becomes negative.
+
+Q 91 | ee | Electrical Machines
+The "Hunting" in synchronous machines can be prevented by using:
+(1) Slip rings
+(2) Damper windings
+(3) Carbon brushes
+(4) Compensating windings
+= 2
+~ Hunting is the oscillation of the rotor about its synchronous position; damper (amortisseur) bars in the pole faces carry induced currents whenever the rotor departs from synchronous speed, producing a torque that damps these oscillations.
+
+Q 92 | ee | Electrical Machines
+A Servo Motor differs from a standard motor because it:
+(1) Cannot be used for AC
+(2) Operates only at very high speeds
+(3) Features a feedback mechanism for precise control
+(4) Does not have a rotor
+= 3
+~ A servo motor works in a closed loop: a position/speed sensor feeds back the actual output so the controller can drive it precisely to the commanded position or speed; servos exist in both AC and DC types and certainly have rotors.
+
+Q 93 | ee | Electrical Machines
+What happens if the field winding of a running DC Shunt motor suddenly opens?
+(1) The motor stops immediately
+(2) The motor speed remains constant
+(3) The motor attains dangerously high speed
+(4) The motor starts running in reverse
+= 3
+~ Speed N ∝ (V − IₐRₐ)/φ; when the field opens only the small residual flux remains, so the motor speeds up enormously (and draws heavy armature current) to generate the needed back EMF, which is why field-failure protection is used.
+
+Q 94 | ee | Electric Circuits & Fields
+A signal x(t) = cos(2πt) + sin(3πt) is:
+(1) Periodic only
+(2) Aperiodic only
+(3) Both periodic and even
+(4) Neither periodic nor odd
+= 1
+~ cos(2πt) has period 1 s and sin(3πt) has period 2/3 s; their ratio 3/2 is rational, so the sum is periodic with period LCM = 2 s, but it is neither even nor odd because it mixes a cosine and a sine.
+
+Q 95 | ee | Electric Circuits & Fields
+If x[n] = u[n] and h[n] = u[n − 2], find the value of y[5].
+(1) 3
+(2) 4
+(3) 5
+(4) 6
+= 2
+~ y[n] = Σ u[k]·u[n−2−k] counts k = 0 … n−2, so y[n] = (n−1)u[n−2] and y[5] = 4.
+
+Q 96 | ee | Electric Circuits & Fields
+If energy of x(t) = e⁻²ᵗu(t) is 0.25, find a:
+(1) 1
+(2) 3
+(3) 2
+(4) 1/4
+= 2
+~ The official key gives 3, but this looks doubtful: the question appears to intend x(t) = e⁻ᵃᵗu(t), whose energy is ∫₀^∞ e⁻²ᵃᵗ dt = 1/(2a) = 0.25, giving a = 2 (option 3); as printed, e⁻²ᵗu(t) indeed has energy 1/4, and no reading gives a = 3.
+
+Q 97 | ee | Electric Circuits & Fields
+If x(t) ↔ X(ω), then FT of t·x(t) is:
+(1) j dX(ω)/dω
+(2) −j dX(ω)/dω
+(3) jX(ω)
+(4) X(ω)/ω
+= 1
+~ Differentiating X(ω) = ∫x(t)e⁻ʲωᵗdt with respect to ω gives dX/dω = −j∫t·x(t)e⁻ʲωᵗdt, so FT{t·x(t)} = j dX(ω)/dω (frequency-differentiation property).
+
+Q 98 | ee | Electric Circuits & Fields
+A signal contains frequencies up to 4π rad/sec. Minimum sampling frequency is
+(1) 4π
+(2) 8π
+(3) 2π
+(4) 16π
+= 2
+~ By the Nyquist criterion the sampling rate must be at least twice the highest frequency: 2 × 4π = 8π rad/s.
+
+Q 99 | ee | Electric Circuits & Fields
+Given X(s) = 1/(s + 2), ROC: Re(s) > −2. Signal is:
+(1) e⁻²ᵗu(t)
+(2) −e⁻²ᵗu(−t)
+(3) e²ᵗu(t)
+(4) e⁻²ᵗu(−t)
+= 1
+~ A right-sided ROC (to the right of the pole at s = −2) corresponds to the causal signal, and L{e⁻²ᵗu(t)} = 1/(s+2) for Re(s) > −2; −e⁻²ᵗu(−t) would need Re(s) < −2.
+
+Q 100 | ee | Electric Circuits & Fields
+Find the z-transform of x[n] = δ[n] + δ[n + 1]:
+(1) 1 + z⁻¹
+(2) z + 1
+(3) 1 + z
+(4) z⁻¹
+= 3
+~ Z{δ[n]} = 1 and an advance by one sample multiplies by z, so Z{δ[n+1]} = z and X(z) = 1 + z (option 2, z + 1, is the same expression written differently, but the key marks option 3).
+
+Q 101 | ee | Electric Circuits & Fields
+If the Impulse response is h[n] = (0.5)ⁿu(n) then, the system is
+(1) unstable
+(2) stable
+(3) marginally stable
+(4) time-varying
+= 2
+~ BIBO stability requires Σ|h[n]| < ∞; here Σ(0.5)ⁿ = 1/(1 − 0.5) = 2 is finite (equivalently the pole z = 0.5 lies inside the unit circle), so the system is stable.
+
+Q 102 | ee | Electric Circuits & Fields
+The z-transform of aⁿu(n) is:
+(1) z/(z − a)
+(2) 1/(1 − az)
+(3) 1/(z − a)
+(4) 1/(1 + az)
+= 1
+~ Σ aⁿz⁻ⁿ for n ≥ 0 is a geometric series summing to 1/(1 − az⁻¹) = z/(z − a), valid for |z| > |a|.
+
+Q 103 | ee | Electric Circuits & Fields
+Which of the following system is linear?
+(1) y(t) = x²(t)
+(2) y(t) = 3x(t) + 2
+(3) y(t) = x(t) + x(t − 1)
+(4) y(t) = sin(x(t))
+= 3
+~ y(t) = x(t) + x(t−1) satisfies superposition and homogeneity; squaring and sin() are nonlinear, and 3x(t)+2 fails because zero input gives a nonzero output.
+
+Q 104 | ee | Electric Circuits & Fields
+A band limited signal with fₘₐₓ = 5 Hz is sampled at 8 kHz. The result is:
+(1) Perfect reconstruction
+(2) Aliasing
+(3) No distortion
+(4) Infinite bandwidth
+= 2
+~ The official key gives aliasing, but this looks doubtful as printed: the Nyquist rate is 2 × 5 Hz = 10 Hz and 8 kHz is far above it, so the signal can be perfectly reconstructed; the key only makes sense if fₘₐₓ was meant to be 5 kHz (Nyquist rate 10 kHz > 8 kHz, hence aliasing).
+
+Q 105 | ee | Electric Circuits & Fields
+Aliasing occurs when,
+(1) Sampling rate is higher than Nyquist rate
+(2) Sampling rate is lower than Nyquist rate
+(3) Signal is periodic
+(4) Signal is even
+= 2
+~ If the sampling rate is below the Nyquist rate (2fₘₐₓ), the shifted spectral copies overlap and high frequencies fold back as false lower frequencies, which is aliasing.
+
+Q 106 | ee | Power Electronics & Drives
+The SCR triggers when:
+(1) Gate pulse with forward bias
+(2) Reverse voltage
+(3) Temperature rises
+(4) Current zero
+= 1
+~ An SCR is normally turned on by applying a gate pulse while the anode is forward biased with respect to the cathode; reverse voltage and current zero are associated with turn-off.
+
+Q 107 | ee | Power Electronics & Drives
+3-φ fully controlled rectifier Vavg ∝:
+(1) (3Vₘ/π)cosα
+(2) (3√3Vₘ/π)cosα
+(3) (6Vₘ/π)cosα
+(4) (Vₘ/π)cosα
+= 2
+~ For a three-phase fully controlled bridge with peak phase voltage Vₘ, Vavg = (3√3Vₘ/π)cosα, which equals (3Vₘₗ/π)cosα in terms of peak line voltage Vₘₗ = √3Vₘ.
+
+Q 108 | ee | Analog & Digital Electronics
+The FIFO structure represents a:
+(1) Stack
+(2) Queue
+(3) Tree
+(4) Graph
+= 2
+~ First-In-First-Out means items leave in the order they arrived, which is a queue; a stack is Last-In-First-Out.
+
+Q 109 | ee | Analog & Digital Electronics
+The Output of the statement int x = 5; printf("%d", x++); is;
+(1) 5
+(2) 6
+(3) 0
+(4) Error
+= 1
+~ x++ is post-increment: the current value 5 is passed to printf and only afterwards is x incremented to 6, so 5 is printed.
+
+Q 110 | ee | Power Systems
+The Advantages of Renewable energy sources are:
+(1) High cost
+(2) Pollution
+(3) Sustainability
+(4) Low efficiency
+= 3
+~ Renewable sources such as solar, wind and hydro are replenished naturally and do not run out, so sustainability is their advantage; high cost and low efficiency are drawbacks, and low pollution (not pollution) is a benefit.
+
+Q 111 | ee | Engineering Mathematics
+Consider the following system of equations
+x − 2y + 3z = −1
+x − 3y + 4z = 1
+−2x + 4y − 6z = k
+The value of k for which the system has infinitely many solutions is ____
+(1) 0
+(2) 1
+(3) 2
+(4) −1
+= 3
+~ The third equation's left side is −2 times the first, so the coefficient matrix has rank 2; for consistency the right side must also be −2 × (−1) = 2, and then rank 2 < 3 unknowns gives infinitely many solutions.
+
+Q 112 | ee | Engineering Mathematics
+If a 2 × 2 matrix A has eigenvalues 1 and 4 with the corresponding eigenvectors (1, −1)ᵀ and (2, 1)ᵀ, respectively, then A is ____
+(1) [[−4, −8], [5, 9]]
+(2) [[9, −8], [5, −4]]
+(3) [[2, 2], [1, 3]]
+(4) [[3, 2], [1, 2]]
+= 4
+~ A = PDP⁻¹ with P = [[1, 2], [−1, 1]], D = diag(1, 4), P⁻¹ = (1/3)[[1, −2], [1, 1]], giving A = [[3, 2], [1, 2]]; check: A(1, −1)ᵀ = (1, −1)ᵀ and A(2, 1)ᵀ = (8, 4)ᵀ = 4(2, 1)ᵀ.
+
+Q 113 | ee | Engineering Mathematics
+Let f(x) be a differentiable function at x = a with f′(a) = 4 and f(a) = 8. Then,
+lim (x→a) [x·f(a) − a·f(x)]/(x − a) = ____
+(1) 4(1 − 2a)
+(2) 4(2a − 1)
+(3) 4(2 − a)
+(4) 4(a − 2)
+= 3
+~ Write x·f(a) − a·f(x) = (x − a)f(a) − a[f(x) − f(a)], so the limit is f(a) − a·f′(a) = 8 − 4a = 4(2 − a).
+
+Q 114 | ee | Engineering Mathematics
+The directional derivative of f(x, y) = x² + 3xy at the point (1, 2) in the direction of the vector 3î + 4ĵ is
+(1) 22/5
+(2) 24/5
+(3) 12/5
+(4) 36/5
+= 4
+~ ∇f = (2x + 3y, 3x) = (8, 3) at (1, 2); the unit vector is (3, 4)/5, so the directional derivative is (24 + 12)/5 = 36/5.
+
+Q 115 | ee | Engineering Mathematics
+If y(x) satisfies the differential equation (sin x) dy/dx + y cos x − 1 = 0 subject to the condition y(π/2) = 0, then y(π/6) = ____
+(1) π/3
+(2) −2π/3
+(3) −π/6
+(4) −π/3
+= 2
+~ The left side is d(y sin x)/dx = 1, so y sin x = x + C; y(π/2) = 0 gives C = −π/2, and at x = π/6: y·(1/2) = π/6 − π/2 = −π/3, so y = −2π/3.
+
+Q 116 | ee | Engineering Mathematics
+Which one of the following functions is analytic over the entire complex plane?
+(1) e^(1/z)
+(2) cos z
+(3) 2/(1 − z)
+(4) ln z
+= 2
+~ cos z has a power series converging for all z, so it is entire; e^(1/z) has an essential singularity at 0, 2/(1 − z) a pole at z = 1, and ln z a branch point at 0.
+
+Q 117 | ee | Engineering Mathematics
+Two dice are thrown. Let A be the event that the sum of the points on the faces is 9. Let B be the event that at least one of them is 6. Then, P(Ā ∪ B̄) = ____, where Ā and B̄ are the complementary events of A and B, respectively.
+(1) 17/18
+(2) 1/18
+(3) 1/9
+(4) 8/9
+= 1
+~ By De Morgan, Ā ∪ B̄ is the complement of A ∩ B; A ∩ B = {(3,6), (6,3)} has probability 2/36 = 1/18, so the answer is 1 − 1/18 = 17/18.
+
+Q 118 | ee | Engineering Mathematics
+Let C be the circle |z| = 3/2 in the complex plane that is oriented in the counter clockwise direction. The value of a for which ∮_C [(z + 1)/(z² − 3z + 2) + a/(z − 1)] dz = 0 is ____
+(1) 1
+(2) −1
+(3) 2
+(4) −2
+= 3
+~ z² − 3z + 2 = (z − 1)(z − 2) and only z = 1 lies inside |z| = 3/2; the residue there is (1 + 1)/(1 − 2) + a = −2 + a, which must be zero for the integral to vanish, so a = 2.
+
+Q 119 | ee | Engineering Mathematics
+The regression lines of a sample are x + 6y = 6 and 3x + 2y = 10. Then the sample means and the correlation coefficient are ____
+(1) x̄ = 3, ȳ = 1/2, r = −1/3
+(2) x̄ = 3, ȳ = 1/2, r = 1/3
+(3) x̄ = 1/2, ȳ = 3, r = −1/3
+(4) x̄ = 1/2, ȳ = 3, r = 1/3
+= 1
+~ The means lie at the intersection: solving gives x̄ = 3, ȳ = 1/2; taking x + 6y = 6 as y on x (b_yx = −1/6) and 3x + 2y = 10 as x on y (b_xy = −2/3) gives r² = 1/9 ≤ 1, and r takes the negative sign of the slopes, r = −1/3.
+
+Q 120 | ee | Engineering Mathematics
+Consider the fixed-point iteration xₖ₊₁ = g(xₖ) with g(x) = x/3 + 4/(3x). Which root-finding problem is this equivalent to?
+(1) x − 1/3 + 4/(3x²) = 0
+(2) x/3 + 4/(3x) = 0
+(3) 1/3 − 4/(3x²) = 0
+(4) x² − 2 = 0
+= 4
+~ A fixed point satisfies x = x/3 + 4/(3x); multiplying by 3x gives 3x² = x² + 4, i.e. x² − 2 = 0, so the iteration converges to √2.

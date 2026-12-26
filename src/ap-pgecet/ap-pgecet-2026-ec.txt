@@ -1,0 +1,1103 @@
+# AP PGECET 2026 (APSCHE, conducted by Andhra University), Electronics & Communication Engineering, 29 April 2026, Shift 1: APSCHE's Master Question Paper with Preliminary Key (cets.apsche.ap.gov.in); the option marked correct there is the answer. Q1-120, all Electronics & Communication Engineering.
+
+Q 1 | ec | Networks & Signals
+The number of nodes in a graph having 5 branches and 2 independent loops is
+(1) 3
+(2) 4
+(3) 5
+(4) 6
+= 2
+~ For a connected graph the number of independent loops is l = b − n + 1, so n = b − l + 1 = 5 − 2 + 1 = 4 nodes.
+
+Q 2 | ec | Networks & Signals
+For the given circuit, the values of Rth across the terminal AB and Vth are ___ and ___, respectively.
+! img/pgecet26ec-q002.png
+(1) 4.34 Ω, 5.54 V
+(2) 3.67 Ω, 3.33 V
+(3) 3.43 Ω, 6.67 V
+(4) 3.67 Ω, 6.67 V
+= 4
+~ Treating the 4 Ω resistor as the load and removing it, Vth is the voltage across the 2 Ω resistor (no current flows in the 3 Ω): Vth = 10 × 2/(1 + 2) = 6.67 V, and with the source shorted Rth = 3 + (1 ∥ 2) = 3 + 0.67 = 3.67 Ω. (If the 4 Ω were kept in the network, Rth would be 1.91 Ω and Vth 3.48 V, which is not offered, so the key assumes the 4 Ω is the load.)
+
+Q 3 | ec | Networks & Signals
+If a Delta circuit has branches Rab = 10 Ω, Rbc = 20 Ω, and Rca = 30 Ω, what is the equivalent Wye resistor Ra connected to node?
+(1) 10 Ω
+(2) 20 Ω
+(3) 30 Ω
+(4) 5 Ω
+= 4
+~ The star resistor at node a is the product of the two delta resistors meeting at a divided by the sum of all three: Ra = Rab·Rca/(Rab + Rbc + Rca) = 10 × 30/60 = 5 Ω.
+
+Q 4 | ec | Networks & Signals
+In sinusoidal steady-state analysis, which of the following best describes the use of phasors?
+(1) Phasors are used to simplify time-domain analysis of RLC circuits by representing sinusoidal signals as complex numbers
+(2) Phasors are only used for DC analysis
+(3) Phasors convert differential equations into algebraic equations in the time domain
+(4) Phasors are used to compute the time derivative of voltage or current
+= 1
+~ A phasor represents a sinusoid of known frequency by a complex number (magnitude and phase), so derivatives become multiplication by jω and RLC analysis reduces to complex algebra; the algebra is in the frequency (phasor) domain, not the time domain, and phasors do not apply to DC alone.
+
+Q 5 | ec | Networks & Signals
+What does the Laplace transform do the differential equation of an RLC circuit?
+(1) It simplifies the equation by transforming it from the frequency domain to the time domain
+(2) It retains the differential equation as it is
+(3) It converts the circuit parameters into phasor form
+(4) It converts a time-domain differential equation into an algebraic equation in the s-domain
+= 3
+~ The official key gives option 3, but this looks doubtful: the Laplace transform turns the time-domain differential equation of an RLC circuit into an algebraic equation in s (option 4), while phasor form is a sinusoidal steady-state (s = jω) special case; the key is kept as published.
+
+Q 6 | ec | Networks & Signals
+For a symmetrical two-port network, which of the following is NOT necessarily true?
+(1) z11 = z22
+(2) y11 = y22
+(3) A = D
+(4) h12 = h21
+= 4
+~ Symmetry means the ports can be interchanged, giving z11 = z22, y11 = y22, A = D and Δh = 1; h12 = h21 is not a symmetry condition (for a reciprocal network the condition is h12 = −h21), so it need not hold.
+
+Q 7 | ec | Electronic Devices & Analog Circuits
+Which of the following best describes the band structure of intrinsic silicon?
+(1) Single energy band
+(2) Completely overlapping conduction and valance bands
+(3) A wide band gap between the conduction and the valance bands
+(4) No conduction band
+= 3
+~ Silicon is a semiconductor whose filled valence band and empty conduction band are separated by a forbidden gap of about 1.12 eV at room temperature; overlapping bands describe metals, so among the choices the band-gap description is the correct one.
+
+Q 8 | ec | Electronic Devices & Analog Circuits
+The primary characteristic of a tunnel diode is its ___.
+(1) very high forward resistance
+(2) negative resistance
+(3) low breakdown resistance
+(4) high capacitance
+= 2
+~ Because of very heavy doping, quantum tunnelling gives a tunnel diode a region of its forward I–V curve where current falls as voltage rises, i.e. negative resistance, which is used in oscillators and fast switching.
+
+Q 9 | ec | Electronic Devices & Analog Circuits
+At very high electric fields in silicon, the drift velocity of electrons becomes independent of the electric field. This phenomenon is known as:
+(1) Velocity Saturation
+(2) Avalanche Breakdown
+(3) Negative Differential Resistance
+(4) Mobility Enhancement
+= 1
+~ At high fields carriers lose energy to optical-phonon scattering, so drift velocity stops growing with field and levels off near 10⁷ cm/s in silicon; this is called velocity saturation.
+
+Q 10 | ec | Electronic Devices & Analog Circuits
+In an n-channel JFET, if the gate voltage is made more negative than the pinch-off voltage, what happens to the drain current?
+(1) Drain current increases linearly
+(2) Drain current saturates
+(3) Drain current drops to near zero
+(4) Drain current reverses direction
+= 3
+~ When VGS is more negative than the gate–source cut-off (pinch-off) voltage, the depletion regions close the channel completely, so from ID = IDSS(1 − VGS/VP)² the drain current falls to practically zero (cut-off).
+
+Q 11 | ec | Electronic Devices & Analog Circuits
+Which of the following is a characteristic of the MOS capacitor?
+(1) The capacitance is zero when there is no applied voltage
+(2) The capacitance increases with increasing voltage applied to the gate
+(3) The capacitance is independent of the gate voltage
+(4) The MOS capacitor can only store holes
+= 2
+~ A MOS capacitor's capacitance depends on gate voltage (it changes as the surface moves between accumulation, depletion and inversion), so it is neither zero at 0 V nor voltage-independent; the key takes the case where the gate voltage drives the surface toward accumulation, e.g. an n-type substrate with positive gate bias, where capacitance rises toward the oxide value Cox.
+
+Q 12 | ec | Electronic Devices & Analog Circuits
+What distinguishes the light emitted by a LASER diode from an LED?
+(1) LED light is monochromatic
+(2) LASER light is coherent
+(3) LED light is directional
+(4) LASER light results from spontaneous emission
+= 2
+~ A laser diode works by stimulated emission in an optical cavity, so its output is coherent, narrow-band and directional, whereas an LED's spontaneous emission gives incoherent, broader-spectrum, widely spread light.
+
+Q 13 | ec | Electronic Devices & Analog Circuits
+In silicon IC fabrication, 'Dry Oxidation' is generally preferred over 'Wet Oxidation' for growing:
+(1) Thick field oxides
+(2) Gate oxides
+(3) Isolation layers
+(4) Passivation layers
+= 2
+~ Dry oxidation in O₂ is slow but gives dense, high-quality oxide with a clean Si–SiO₂ interface, which is what thin gate oxides need; the faster wet (steam) oxidation is used for thick field and masking oxides.
+
+Q 14 | ec | Electronic Devices & Analog Circuits
+In a MOSFET small-signal model, if the drain current is doubled while maintaining the same device dimensions, the trans-conductance will:
+(1) Remain the same
+(2) Increase by a factor of 2
+(3) Increase by a factor of √2
+(4) Decrease by a factor of √2
+= 3
+~ In saturation gm = √(2μnCox(W/L)·ID), so with W/L fixed gm ∝ √ID; doubling ID raises gm by √2.
+
+Q 15 | ec | Electronic Devices & Analog Circuits
+A positive clamper circuit with a 10V DC source is fed with a 20V p-p sinusoidal input. What is the minimum DC voltage level at the output?
+(1) 0 V
+(2) 10 V
+(3) 20 V
+(4) -10 V
+= 2
+~ A positive clamper with a +10 V bias source clamps the negative peaks of the input at the bias level, so (ideal diode) the output swings from +10 V up to +10 + 20 = +30 V, giving a minimum of 10 V.
+
+Q 16 | ec | Electronic Devices & Analog Circuits
+A negative feedback amplifier has an open-loop gain of 100 and a feedback factor β = 0.09. If the open-loop gain changes by 10% due to aging, what is the percentage change in the closed-loop gain of the amplifier?
+(1) 1 %
+(2) 10 %
+(3) 0.1 %
+(4) 0.9 %
+= 1
+~ The desensitivity factor is 1 + Aβ = 1 + 100 × 0.09 = 10, and dAf/Af = (dA/A)/(1 + Aβ) = 10%/10 = 1%.
+
+Q 17 | ec | Electronic Devices & Analog Circuits
+In an op-amp, which of the following best describes the 'virtual short' concept?
+(1) The op-amp behaves like a short circuit in feedback configuration
+(2) The op-amp input terminals are shorted together for operation
+(3) The output voltage of the op-amp is always zero
+(4) The voltage difference between the inverting and non-inverting inputs is close to zero in an ideal op-amp
+= 4
+~ With negative feedback and nearly infinite open-loop gain, the differential input needed for a finite output is about zero, so the two inputs sit at the same voltage (virtual short) although no current flows between them.
+
+Q 18 | ec | Electronic Devices & Analog Circuits
+A two-stage RC-coupled amplifier has stage-1 lower cutoff frequency fL1 = 100 Hz and stage-2 lower cutoff frequency fL2 = 1 kHz. The overall lower cutoff frequency of the amplifier is approximately:
+(1) 50 Hz
+(2) 100 Hz
+(3) 500 Hz
+(4) 1 kHz
+= 4
+~ The overall lower cutoff is set mainly by the stage with the higher lower cutoff; roughly fL ≈ √(fL1² + fL2²) = √(100² + 1000²) ≈ 1.005 kHz, i.e. about 1 kHz.
+
+Q 19 | ec | Electronic Devices & Analog Circuits
+Which of the following is a common application of a 555 timer in monostable mode?
+(1) To generate a constant output signal
+(2) To generate a fixed pulse with output signal
+(3) To oscillate continuously
+(4) To provide a frequency response
+= 2
+~ In monostable (one-shot) mode a trigger makes the 555 output go high for a fixed time T = 1.1RC and then return to its stable state, so it generates a pulse of fixed width; continuous oscillation is astable mode.
+
+Q 20 | ec | Electronic Devices & Analog Circuits
+A full-wave rectifier has a load resistor of 1 kΩ and a capacitor of 100 μF. Doubling the load resistor will ______.
+(1) double ripple voltage
+(2) halve ripple voltage
+(3) no change
+(4) quadruple ripple voltage
+= 2
+~ For a capacitor-filtered full-wave rectifier the peak-to-peak ripple is Vr ≈ Vm/(2fRC), inversely proportional to R, so doubling R halves the ripple voltage.
+
+Q 21 | ec | Digital Circuits & Microprocessors
+The minimal SOP expression for a 3-variable function having m in terms of Σm(1, 3, 5, 7) is
+(1) C
+(2) A+C
+(3) B
+(4) AB+C
+= 1
+~ With A as MSB, minterms 1, 3, 5, 7 (001, 011, 101, 111) are exactly the combinations with C = 1, and the four cells form one quad in the K-map, so F = C.
+
+Q 22 | ec | Digital Circuits & Microprocessors
+The logic family which is least affected by temperature variations, is
+(1) DTL
+(2) TTL
+(3) CMOS
+(4) ECL
+= 3
+~ The official key gives CMOS: its switching threshold sits near VDD/2 and its outputs swing almost rail to rail, so it keeps wide noise margins and stable logic levels over temperature, unlike the bipolar families DTL, TTL and ECL, whose levels depend on temperature-sensitive VBE.
+
+Q 23 | ec | Digital Circuits & Microprocessors
+In a positive edge-triggered JK flip-flop, the J input is connected to Q̄ (inverted output) and the K input is connected to Q (normal output). If the flip-flop is initially in the RESET state (Q=0, Q̄=1) and is subjected to 4 consecutive positive clock pulses, what will be the final state of Q?
+(1) 1
+(2) 0101 (oscillates)
+(3) 0
+(4) Indeterminate
+= 3
+~ With J = Q̄ and K = Q, the inputs always drive the flip-flop to the opposite state (Q=0 gives J=1,K=0 → set; Q=1 gives J=0,K=1 → reset), so Q toggles on every edge: 0→1→0→1→0, and after 4 pulses Q = 0.
+
+Q 24 | ec | Digital Circuits & Microprocessors
+If a sample and hold circuit is not used with an ADC, the result may be _____.
+(1) more accurate
+(2) constant
+(3) digitalized faster
+(4) erroneous due to changing input
+= 4
+~ An ADC needs a finite conversion time; if the analog input changes during conversion, the code no longer matches one input value, so a sample-and-hold freezes the input, and without it the result can be erroneous.
+
+Q 25 | ec | Digital Circuits & Microprocessors
+A ring counter (with 4 flip-flops) has how many unique states?
+(1) 2
+(2) 4
+(3) 8
+(4) 16
+= 2
+~ A ring counter circulates a single 1 through its flip-flops, so an n-flip-flop ring counter has n states; with 4 flip-flops there are 4 states (a Johnson counter would have 2n = 8).
+
+Q 26 | ec | Networks & Signals
+Signal distortionless transmission through an LTI system requires:
+(1) Constant magnitude response only
+(2) Linear phase only
+(3) Constant magnitude and linear phase
+(4) Zero group delay
+= 3
+~ Distortionless output y(t) = K·x(t − t₀) requires H(f) = K·e^(−j2πft₀), i.e. a constant magnitude and a phase linear in frequency (constant, not necessarily zero, group delay) over the signal band.
+
+Q 27 | ec | Networks & Signals
+The frequency response magnitude of a DT-LTI system tends to infinity when
+(1) Input is zero
+(2) Poles lie on the unit circle
+(3) Zeros lie on the unit circle
+(4) System is causal
+= 2
+~ The frequency response is H(z) evaluated on the unit circle z = e^(jω); if a pole lies on the unit circle, the denominator becomes zero at that frequency and |H(e^(jω))| goes to infinity (zeros on the unit circle make it zero instead).
+
+Q 28 | ec | Networks & Signals
+What is the primary difference between CTFT and DTFT?
+(1) CTFT is periodic and DTFT is non-periodic
+(2) CTFT transforms a discrete-time signal and DTFT transforms a continuous-time signal
+(3) CTFT is non-periodic and DTFT is periodic
+(4) CTFT is defined for periodic signals and DTFT is for non-periodic signals
+= 3
+~ The DTFT X(e^(jω)) of a discrete-time signal is always periodic in ω with period 2π because e^(jωn) repeats every 2π, whereas the CTFT of a continuous-time signal is in general not periodic.
+
+Q 29 | ec | Networks & Signals
+In a causal and stable LTI system, the impulse response h(t) must satisfy which condition ?
+(1) h(t) is always positive
+(2) h(t) is periodic
+(3) h(t) must be absolutely integrable
+(4) h(t) must be bounded
+= 3
+~ BIBO stability of an LTI system requires ∫|h(t)| dt < ∞ (absolute integrability), and causality adds h(t) = 0 for t < 0; boundedness alone is not enough (e.g. the unit step), and h(t) need not be positive.
+
+Q 30 | ec | Networks & Signals
+What is the Fourier Transform of a Gaussian function e^(−t²) ?
+(1) A delta function
+(2) A sinc function
+(3) Another Gaussian function
+(4) An exponential function
+= 3
+~ The Gaussian is its own transform shape: F{e^(−t²)} = √π·e^(−ω²/4), again a Gaussian in frequency.
+
+Q 31 | ec | Networks & Signals
+In FFT computation, reducing complexity from O(N²) to O(N log N) relies fundamentally on ______.
+(1) periodicity of time-domain signal
+(2) symmetry and periodicity of twiddle factors
+(3) linearity of DFT
+(4) convolution theorem
+= 2
+~ The FFT splits an N-point DFT into smaller DFTs and reuses products because the twiddle factor W_N = e^(−j2π/N) is periodic (W_N^(k+N) = W_N^k) and symmetric (W_N^(k+N/2) = −W_N^k); this removes redundant multiplications and gives O(N log N).
+
+Q 32 | ec | Networks & Signals
+If the impulse response of a discrete-time LTI system is finite in length, which property is always guaranteed?
+(1) Causality
+(2) Stability
+(3) Linearity
+(4) Time invariance
+= 2
+~ A finite-length impulse response (FIR) with finite sample values is always absolutely summable, Σ|h[n]| < ∞, so the system is always BIBO stable; causality is not guaranteed since h[n] may be non-zero for n < 0, and linearity/time invariance are already assumed by "LTI".
+
+Q 33 | ec | Networks & Signals
+For a discrete-time periodic signal with period N, how many distinct Fourier coefficients exist?
+(1) Infinite
+(2) N/2
+(3) N
+(4) 2N
+= 3
+~ The discrete-time Fourier series coefficients satisfy a_(k+N) = a_k because e^(j2πkn/N) repeats every N values of k, so only N distinct coefficients exist.
+
+Q 34 | ec | Control Systems
+The open loop transfer function of a unity feedback system is G(s) = 10/[s(s + 2)], what is the steady state error for a unit step input?
+(1) Infinite
+(2) 0
+(3) 0.1
+(4) 0.2
+= 2
+~ G(s) has one pole at the origin (type 1), so Kp = lim(s→0) G(s) = ∞ and the step error ess = 1/(1 + Kp) = 0.
+
+Q 35 | ec | Control Systems
+A second order system has ωn = 4 rad/sec and ζ = 0.5. What is the damped natural frequency ωd?
+(1) 4
+(2) 2
+(3) 1.73
+(4) 3.46
+= 4
+~ ωd = ωn√(1 − ζ²) = 4√(1 − 0.25) = 4 × 0.866 = 3.46 rad/s.
+
+Q 36 | ec | Control Systems
+The characteristic equation of a system is s³ + 3s² + 3s + 1 = 0. How many poles lie in the right half plane?
+(1) 0
+(2) 1
+(3) 2
+(4) 3
+= 1
+~ s³ + 3s² + 3s + 1 = (s + 1)³, so all three poles are at s = −1; the Routh column (1, 3, 8/3, 1) has no sign change, hence no right-half-plane poles.
+
+Q 37 | ec | Control Systems
+If the open-loop transfer function G(s)H(s) has one pole in the right-half of the s-plane, for the closed-loop system to be stable, the Nyquist plot must encircle the (−1, j0) point ____.
+(1) once in the clockwise direction
+(2) twice in the counter-clockwise direction
+(3) once in the counter-clockwise direction
+(4) zero times
+= 3
+~ Nyquist criterion: Z = P − N with N counted counter-clockwise; for Z = 0 closed-loop RHP poles with P = 1, we need N = 1, i.e. one counter-clockwise encirclement of −1 + j0.
+
+Q 38 | ec | Control Systems
+A phase-lead compensator is primarily used to ______.
+(1) decrease the steady-state error
+(2) increase the damping and improve transient response
+(3) reduce the bandwidth of the system
+(4) increase the rise time
+= 2
+~ A lead compensator adds positive phase near the gain crossover, raising the phase margin (more damping, less overshoot) and increasing bandwidth so the response becomes faster; reducing steady-state error is the job of a lag compensator.
+
+Q 39 | ec | Control Systems
+Which part of a PID controller is specifically responsible for eliminating the steady-state error?
+(1) Proportional term
+(2) Feedforward term
+(3) Derivative term
+(4) Integral term
+= 4
+~ The integral term adds a pole at the origin (raises system type), accumulating error until it becomes zero, so it eliminates steady-state error for step inputs.
+
+Q 40 | ec | Control Systems
+For the state equation ẋ = 3x, the system is ______.
+(1) stable
+(2) marginally stable
+(3) unstable
+(4) oscillatory
+= 3
+~ The solution is x(t) = x(0)e^(3t); the eigenvalue +3 lies in the right half plane, so the state grows without bound and the system is unstable.
+
+Q 41 | ec | Control Systems
+Gain cross over frequency is the frequency at which ____.
+(1) Phase is zero
+(2) Magnitude is 0 dB
+(3) Phase is −180°
+(4) Gain is maximum
+= 2
+~ Gain crossover frequency is where |G(jω)H(jω)| = 1, i.e. 0 dB; the frequency where the phase is −180° is the phase crossover frequency.
+
+Q 42 | ec | Communication Systems
+What is the primary advantage of using a super-heterodyne receiver?
+(1) Simplicity in construction
+(2) High frequency response
+(3) Improved signal selectivity and sensitivity
+(4) Direct conversion of the received signal
+= 3
+~ By converting every station to a fixed intermediate frequency, the superheterodyne receiver can use fixed, high-gain, sharply tuned IF amplifiers, giving much better selectivity and sensitivity than a TRF receiver.
+
+Q 43 | ec | Communication Systems
+Which of the following digital modulation schemes has the lowest probability of error at a given SNR?
+(1) ASK
+(2) FSK
+(3) PSK
+(4) DPSK
+= 3
+~ Coherent (binary) PSK uses antipodal signals with Pe = Q(√(2Eb/N0)), which is about 3 dB better than coherent FSK/ASK and also better than DPSK, so PSK has the lowest error probability for the same SNR.
+
+Q 44 | ec | Communication Systems
+Which of the following is a salient feature of GSM ____.
+(1) frequency modulation for voice transmission
+(2) digital communication with TDMA and FDMA
+(3) analog communication with digital encoding
+(4) use of Satellite communication for signal transmission
+= 2
+~ GSM is a second-generation digital cellular system that divides the band into 200 kHz carriers (FDMA) and shares each carrier among 8 users in time slots (TDMA).
+
+Q 45 | ec | Communication Systems
+In a coherent BPSK modulation scheme, if the input bit rate is doubled while keeping the symbol energy as constant, what is the effect on the transmission bandwidth (BW) and the probability of bit error (Pe)?
+(1) BW doubles, Pe increases
+(2) BW doubles, Pe remains same
+(3) BW remains same, Pe increases
+(4) BW doubles, Pe decreases
+= 2
+~ BPSK bandwidth is proportional to the bit rate (≈ 2Rb), so it doubles; Pe = Q(√(2Eb/N0)) depends only on the bit (symbol) energy, which is held constant, so Pe stays the same.
+
+Q 46 | ec | Communication Systems
+A Gaussian noise channel has a bandwidth of 4 kHz and a signal-to-noise power ratio (SNR) of 15. According to the Shannon-Hartley theorem, what is the maximum capacity of this channel?
+(1) 32 kbps
+(2) 16 kbps
+(3) 60 kbps
+(4) 64 kbps
+= 2
+~ C = B log₂(1 + SNR) = 4000 × log₂(16) = 4000 × 4 = 16 kbps.
+
+Q 47 | ec | Communication Systems
+The total average power of a signal equals:
+(1) Peak value of PSD
+(2) Integral of PSD over all frequencies
+(3) Fourier transform of PSD
+(4) Autocorrelation at infinity
+= 2
+~ Average power P = R(0) = ∫ S(f) df over −∞ to ∞, i.e. the area under the power spectral density; the Fourier transform of the PSD is the autocorrelation, not the power.
+
+Q 48 | ec | Communication Systems
+For a WSS random process, the autocorrelation Rx(τ) as τ → ∞ approaches:
+(1) Zero always
+(2) Mean square value
+(3) Square of the mean
+(4) Signal power
+= 3
+~ For a WSS process without periodic components, samples far apart become uncorrelated, so Rx(τ) = E[X(t)X(t+τ)] → E[X]·E[X] = μ², the square of the mean (it is zero only for a zero-mean process).
+
+Q 49 | ec | Electromagnetics & Microwaves
+The skin depth in a conductor is:
+(1) Inversely proportional to conductivity
+(2) Directly proportional to square root of conductivity
+(3) Inversely proportional to square root of conductivity
+(4) Independent of material properties
+= 3
+~ Skin depth δ = 1/√(πfμσ), so δ varies as 1/√σ: better conductors confine the current to a thinner surface layer.
+
+Q 50 | ec | Electromagnetics & Microwaves
+Which of the following statements is NOT true about Maxwell's equations in differential form?
+(1) Gauss's Law states that the electric flux density is proportional to the charge density.
+(2) Faraday's Law implies that a time-varying magnetic field produces an electric field.
+(3) Ampère's Law with Maxwell's correction shows that a time-varying electric field produces a magnetic field.
+(4) Gauss's Law for magnetism states that the magnetic flux density has a net source.
+= 4
+~ Gauss's law for magnetism is ∇·B = 0: there are no magnetic monopoles, so B has no net source (field lines are closed); the other statements correctly describe ∇·D = ρ, ∇×E = −∂B/∂t and ∇×H = J + ∂D/∂t.
+
+Q 51 | ec | Electromagnetics & Microwaves
+The radiation pattern of a dipole antenna is characterized by,
+(1) A constant radiation intensity in all directions
+(2) A doughnut-shaped distribution with maximum radiation perpendicular to the axis
+(3) Maximum radiation along the axis of the dipole
+(4) A uniform radiation pattern in the far field
+= 2
+~ A dipole's field varies roughly as sin θ (θ measured from the dipole axis), so radiation is zero along the axis and maximum broadside, giving a doughnut (torus) shaped 3-D pattern.
+
+Q 52 | ec | Electromagnetics & Microwaves
+The Poynting vector in electromagnetic theory represents,
+(1) The electric field strength at a point
+(2) The rate at which energy is transported by the electromagnetic wave
+(3) The potential energy in the electric field
+(4) The time-averaged power dissipated in a resistor
+= 2
+~ The Poynting vector P = E × H (W/m²) gives the power flow per unit area, i.e. the rate and direction of energy transport by the electromagnetic wave.
+
+Q 53 | ec | Electromagnetics & Microwaves
+Which of the following is the primary condition that must be satisfied at the boundary of a perfect electric conductor (PEC) for an electromagnetic wave?
+(1) The tangential component of the magnetic field is zero
+(2) The tangential component of the electric field is zero
+(3) The normal component of the electric field is zero
+(4) The normal component of the magnetic field is zero
+= 2
+~ Inside a PEC the fields are zero and tangential E is continuous across a boundary, so at the PEC surface the tangential electric field must vanish (E_t = 0); tangential H equals the surface current, and normal E equals the surface charge density over ε.
+
+Q 54 | ec | Networks & Signals
+Find current i₂ in the shown network.
+! img/pgecet26ec-q054.png
+(1) 0A
+(2) 3A
+(3) 1A
+(4) 2A
+= 1
+~ With both mesh currents clockwise: mesh 1 gives 18i₁ − 12i₂ = 36 and mesh 2 (9 Ω, 24 V source traversed + to −, 3 Ω, 12 Ω) gives −12i₁ + 24i₂ = −24; substituting i₁ = 2 + (2/3)i₂ gives 16i₂ = 0, so i₂ = 0 A (i₁ = 2 A).
+
+Q 55 | ec | Networks & Signals
+For every tree there will be ______ number of cut set matrices.
+(1) 1
+(2) 2
+(3) 3
+(4) 4
+= 1
+~ Each chosen tree defines a unique set of fundamental cut-sets (one per twig), so for every tree there is exactly one fundamental cut-set matrix.
+
+Q 56 | ec | Networks & Signals
+In the circuit shown, find the current through 4Ω resistor using Superposition theorem.
+! img/pgecet26ec-q056.png
+(1) 4
+(2) 5
+(3) 6
+(4) 7
+= 2
+~ V1 alone (current source open): 20/(5 + 4) = 2.22 A down through 4 Ω; I1 alone (V1 shorted): 5 A divides between 4 Ω and 5 Ω, giving 5 × 5/9 = 2.78 A down through 4 Ω; total = 2.22 + 2.78 = 5 A.
+
+Q 57 | ec | Networks & Signals
+Find the voltage at node P, shown in the figure.
+! img/pgecet26ec-q057.png
+(1) 9V
+(2) 3.6 V
+(3) 10V
+(4) 4.3V
+= 2
+~ From the battery symbols, V1 has its positive (long) plate toward R1 while V2 has its positive plate at the bottom node; KCL at P: (VP − 4)/2 + (VP + 6)/3 = 3, so VP(5/6) = 2 − 2 + 3 = 3 and VP = 3.6 V.
+
+Q 58 | ec | Networks & Signals
+In an R-C circuit, when the switch is closed, the response ________.
+(1) do not vary with time
+(2) decays with time
+(3) rises with time
+(4) first increases and then decreases
+= 2
+~ When the switch is closed the current i(t) = (V/R)e^(−t/RC) starts at its maximum and decays exponentially with time constant RC (the capacitor voltage rises meanwhile, so the question is somewhat loosely worded, but the keyed answer refers to the decaying current response).
+
+Q 59 | ec | Electronic Devices & Analog Circuits
+What type of semiconductor is used in LED ?
+(1) Intrinsic semiconductor
+(2) Compound semiconductor
+(3) Degenerated semiconductor
+(4) Compensated semiconductor
+= 2
+~ LEDs need direct-bandgap materials so that recombination emits light efficiently; these are compound semiconductors such as GaAs, GaP, GaAsP and GaN, not indirect-gap Si or Ge.
+
+Q 60 | ec | Electronic Devices & Analog Circuits
+The voltage equivalent of temperature (V_T) in a p-n junction is given by
+(1) T/1000 volts
+(2) T/300 volts
+(3) T/1600 volts
+(4) T/11600 volts
+= 4
+~ V_T = kT/q = T × (1.38 × 10⁻²³/1.6 × 10⁻¹⁹) ≈ T/11600 volts, about 26 mV at 300 K.
+
+Q 61 | ec | Electronic Devices & Analog Circuits
+The voltage equivalent of temperature (V_T) in a p-n junction is given by
+(1) T/1000 volts
+(2) T/300 volts
+(3) T/1600 volts
+(4) T/11600 volts
+= 4
+~ V_T = kT/q = (1.38×10⁻²³/1.6×10⁻¹⁹)·T ≈ T/11600 volts, which gives about 26 mV at 300 K.
+
+Q 62 | ec | Electronic Devices & Analog Circuits
+What is the behaviour of a PIN diode under reverse bias?
+(1) It conducts high current.
+(2) It acts as a variable resistor.
+(3) It acts as a variable capacitor.
+(4) It acts as a closed switch.
+= 3
+~ Under reverse bias the wide intrinsic region is depleted and the PIN diode carries almost no current, behaving as a small capacitance (depletion layer between P and N), so the official key picks the capacitor behaviour; the variable-resistor action belongs to forward bias.
+
+Q 63 | ec | Electronic Devices & Analog Circuits
+What is the role of input capacitance in the transistor amplifying circuit?
+(1) To prevent input variation from reaching output
+(2) To prevent DC content in the input from reaching transistor
+(3) There isn't any role for input capacitance
+(4) To increase input impedance
+= 2
+~ The input coupling capacitor passes the AC signal but blocks any DC in the source, so the transistor's bias point set by the biasing network is not disturbed.
+
+Q 64 | ec | Electronic Devices & Analog Circuits
+Given that R1=20kΩ, C1=2nF, R2=20kΩ, C2=2nF, find the approximate resonant frequency of a Wein bridge oscillator.
+(1) 4kHz
+(2) 3kHz
+(3) 25kHz
+(4) 15kHz
+= 1
+~ With equal R and C, f = 1/(2πRC) = 1/(2π × 20×10³ × 2×10⁻⁹) = 1/(2.513×10⁻⁴) ≈ 3979 Hz ≈ 4 kHz.
+
+Q 65 | ec | Electronic Devices & Analog Circuits
+Which among the following can be used to detect the missing heart beat?
+(1) Mono-stable multivibrator
+(2) Astable multivibrator
+(3) Schmitt trigger
+(4) Filter
+= 1
+~ A missing-pulse detector is built from a retriggerable monostable (e.g. 555): each heartbeat pulse retriggers it, and if a beat is missing the timing period runs out and the output changes, flagging the missing beat.
+
+Q 66 | ec | Electronic Devices & Analog Circuits
+In a low pass filter as below, find the cut-off frequency for the following circuit. Given that R1=20kΩ, R2=25kΩ, C1=10μF.
+! img/pgecet26ec-q066.png
+(1) 640 kHz
+(2) 637 Hz
+(3) 5.5 kHz
+(4) 200 Hz
+= 2
+~ For this inverting active low-pass filter the cut-off is set by the feedback pair: fc = 1/(2πR2C1); with C1 = 10 μF this is 1/(2π × 25×10³ × 10×10⁻⁶) ≈ 0.637 Hz, so the official key's 637 Hz is right only if C1 were 10 nF – the key looks doubtful by a factor of 1000, but 637 is clearly the intended figure.
+
+Q 67 | ec | Electronic Devices & Analog Circuits
+Which component is used to reduce ripples in a DC power supply?
+(1) Resistor
+(2) Filter
+(3) Transformer
+(4) Diode
+= 2
+~ After rectification the output is pulsating DC; a filter (typically a capacitor or LC section) smooths it and reduces the ripple, while the transformer only changes the voltage level and the diodes rectify.
+
+Q 68 | ec | Digital Circuits & Microprocessors
+Which of the following options comes under the non-saturated logic family?
+(1) Emitter – coupled Logic
+(2) High-Threshold Logic
+(3) Integrated – injection Logic
+(4) Diode – Transistor Logic
+= 1
+~ In ECL the transistors switch between cut-off and the active region and never enter saturation, avoiding storage delay; this makes it the classic non-saturated (fastest) bipolar logic family, whereas DTL, HTL and I²L are saturated families.
+
+Q 69 | ec | Digital Circuits & Microprocessors
+The result "X + XY = X" follows which of these laws?
+(1) Consensus law
+(2) Distributive law
+(3) Duality law
+(4) Absorption law
+= 4
+~ X + XY = X(1 + Y) = X·1 = X; the term XY is absorbed by X, which is the absorption law.
+
+Q 70 | ec | Digital Circuits & Microprocessors
+The device shown here is most likely a _______.
+! img/pgecet26ec-q070.png
+(1) Comparator
+(2) Multiplexer
+(3) Inverter
+(4) Demultiplexer
+= 4
+~ The block has one data input D, two select lines S0 and S1, an active-low enable and four (active-low) outputs Y̅0–Y̅3; routing one input to one of 2² = 4 outputs chosen by the select lines is a 1-to-4 demultiplexer.
+
+Q 71 | ec | Digital Circuits & Microprocessors
+How many select lines would be required for an 8-line-to-1-line multiplexer?
+(1) 2
+(2) 4
+(3) 8
+(4) 3
+= 4
+~ An n-select-line MUX chooses among 2ⁿ inputs; 2ⁿ = 8 gives n = 3 select lines.
+
+Q 72 | ec | Digital Circuits & Microprocessors
+Which of the following is a register-indirect addressing mode instruction set?
+(1) LDA 2700H
+(2) ADI 36H
+(3) DAA
+(4) LDAX B
+= 4
+~ LDAX B loads the accumulator from the memory location whose address is held in register pair BC, which is register-indirect addressing; LDA 2700H is direct, ADI 36H is immediate and DAA is implied.
+
+Q 73 | ec | Networks & Signals
+Find the ROC of x(t) = e⁻²ᵗ u(t) + e⁻³ᵗ u(t).
+(1) σ>2
+(2) σ>3
+(3) σ>-2
+(4) σ>-3
+= 3
+~ e⁻²ᵗu(t) has ROC σ > −2 and e⁻³ᵗu(t) has ROC σ > −3; the ROC of the sum is their intersection, σ > −2.
+
+Q 74 | ec | Networks & Signals
+Which of the following systems is memoryless?
+(1) y(t) = x(2t) + x(t)
+(2) y(t) = x(t) + 2x(t)
+(3) y(t) = -x(t) + x(1-t)
+(4) y(t) = x(t) + 2x(t+2)
+= 2
+~ y(t) = x(t) + 2x(t) = 3x(t) depends only on the input at the same instant, so it is memoryless; the others need x(2t), x(1−t) or x(t+2), i.e. values at other times.
+
+Q 75 | ec | Networks & Signals
+Find the convolution sum of sequences x1[n] = (1, 2, 3) and x2[n] = (2, 1, 4).
+(1) {2, 5, 12, 11, 12}
+(2) {2, 12, 5, 11, 12}
+(3) {2, 11, 5, 12, 12}
+(4) {-2, 5,-12, 11, 12}
+= 1
+~ y[0]=1·2=2, y[1]=1·1+2·2=5, y[2]=1·4+2·1+3·2=12, y[3]=2·4+3·1=11, y[4]=3·4=12, giving {2, 5, 12, 11, 12}.
+
+Q 76 | ec | Networks & Signals
+The total number of complex multiplications required to compute N point DFT by radix-2 FFT is?
+(1) (N/2)log₂N
+(2) Nlog₂N
+(3) (N/2)logN
+(4) (N/2)logN/2
+= 1
+~ A radix-2 FFT has log₂N stages, each with N/2 butterflies needing one complex multiplication, so the total is (N/2)log₂N (versus N² for direct DFT).
+
+Q 77 | ec | Control Systems
+The transfer function from D(s) to C(s) is ______
+Given G(s) = 2/(3s+1) and H(s) = 3
+! img/pgecet26ec-q077.png
+(1) 2/3s+7
+(2) 2/3s+1
+(3) 6/3s+7
+(4) 6/3s+7
+= 1
+~ With R(s)=0 and negative feedback, C/D = G/(1 + 3G) = [2/(3s+1)]/[1 + 6/(3s+1)] = 2/(3s+7), i.e. option (1) read as 2/(3s+7); options (3) and (4) are printed identically in the paper.
+
+Q 78 | ec | Control Systems
+The greater the Gain Margin in the control system, the greater is its _________.
+(1) stability
+(2) response
+(3) profit
+(4) delay
+= 1
+~ Gain margin is how much the loop gain can be raised before the system reaches the edge of instability, so a larger gain margin means a more (relatively) stable system.
+
+Q 79 | ec | Control Systems
+The system with the open loop transfer function 1/(s(1+s)) is:
+(1) Type 2 and order 1
+(2) Type 1 and order 1
+(3) Type 0 and order 0
+(4) Type 1 and order 2
+= 4
+~ Type is the number of poles at the origin (one, from s) and order is the highest power of s in the denominator s(1+s) = s + s² (two), so it is type 1, order 2.
+
+Q 80 | ec | Control Systems
+PD controller:
+(1) Decreases steady state error and improves stability
+(2) Rise time decreases
+(3) Transient response becomes poorer
+(4) Increases steady state error
+= 2
+~ The derivative action adds a zero that raises bandwidth and damping, improving the transient response and reducing rise time and overshoot, while having little effect on steady-state error (that is the job of integral action).
+
+Q 81 | ec | Communication Systems
+Calculate power in each sideband, if power of carrier wave is 176W and there is 60% modulation in amplitude modulated signal?
+(1) 13.36W
+(2) 52W
+(3) 67W
+(4) 15.84W
+= 4
+~ Each sideband carries m²Pc/4 = (0.6)² × 176/4 = 0.36 × 44 = 15.84 W.
+
+Q 82 | ec | Communication Systems
+In flat top sampling scheme, _______ is kept constant after sampling.
+(1) amplitude
+(2) phase
+(3) frequency
+(4) time period
+= 1
+~ In flat-top sampling each sample is held at a constant amplitude (sample-and-hold) for the pulse duration, so the pulse tops are flat instead of following the signal.
+
+Q 83 | ec | Communication Systems
+The matched filter is equivalent to which of the following?
+(1) A correlator
+(2) An envelope detector
+(3) A PLL
+(4) An equalizer
+= 1
+~ A matched filter has impulse response h(t) = s(T−t), so its output sampled at t = T equals ∫r(t)s(t)dt, exactly the output of a correlator with the known signal.
+
+Q 84 | ec | Communication Systems
+Which access technique is primarily used in the Global System for Mobile communications (GSM)?
+(1) CDMA
+(2) TDMA
+(3) FDMA
+(4) WDMA
+= 2
+~ GSM divides each 200 kHz carrier into 8 time slots shared by users, so its primary access technique is TDMA (used on top of FDMA carrier channels).
+
+Q 85 | ec | Electromagnetics & Microwaves
+The cut off frequency of the dominant mode in a TE wave in the line having a and b as 2.5 cm and 1 cm respectively is,
+(1) 4.5 GHz
+(2) 5 GHz
+(3) 5.5 GHz
+(4) 6 GHz
+= 4
+~ The dominant TE₁₀ mode of a rectangular waveguide has fc = c/(2a) = 3×10⁸/(2 × 0.025) = 6×10⁹ Hz = 6 GHz.
+
+Q 86 | ec | Electromagnetics & Microwaves
+Fresnel zone is also called as _____.
+(1) near Field
+(2) far Field
+(3) electrostatic Field
+(4) reactive Field
+= 1
+~ The Fresnel region is the radiating near-field region of an antenna, lying between the reactive near field and the Fraunhofer (far-field) region, so it is called the near field.
+
+Q 87 | ec | Electromagnetics & Microwaves
+What does the parameter S₁₁ represent in a two-port network?
+(1) Forward transmission coefficient
+(2) Reverse transmission coefficient.
+(3) Input reflection coefficient
+(4) Output reflection coefficient
+= 3
+~ S₁₁ = b₁/a₁ with port 2 matched: the wave reflected back at port 1 divided by the wave incident there, i.e. the input reflection coefficient (S₂₁ is forward transmission, S₁₂ reverse, S₂₂ output reflection).
+
+Q 88 | ec | Electronic Devices & Analog Circuits
+An amplifier without feedback has a voltage gain of 50, input resistance of 1kΩ and output resistance of 2.5kΩ. The input resistance of the current-shunt negative feedback amplifier using the above amplifier with a feedback factor of 0.2, is
+(1) (1/11) kΩ
+(2) (1/5) kΩ
+(3) 5kΩ
+(4) 11kΩ
+= 1
+~ Shunt mixing at the input lowers the input resistance by the factor 1 + βA = 1 + 0.2 × 50 = 11, so Rif = 1 kΩ/11 = (1/11) kΩ (the paper prints the units as "kW").
+
+Q 89 | ec | Electronic Devices & Analog Circuits
+To double the drain current of an N-channel enhancement mode MOSFET biased in saturation _____.
+(1) channel length should be doubled
+(2) channel width should be halved
+(3) channel length should be halved
+(4) oxide thickness should be doubled
+= 3
+~ In saturation I_D = (1/2)μnCox(W/L)(V_GS − V_T)² with Cox = εox/tox, so I_D ∝ W/(L·tox); halving L doubles I_D, while the other three changes would halve it.
+
+Q 90 | ec | Digital Circuits & Microprocessors
+The MUX shown in fig is 4 × 1 multiplexer. The output Z is
+! img/pgecet26ec-q090.png
+(1) ABC
+(2) A⊕B⊕C
+(3) A ∪ B ∪ C
+(4) A + B + C
+= 4
+~ The official key gives A + B + C, but it looks doubtful: with S1 = A, S0 = B, inputs I0, I1, I2 at +5 V (logic 1) and I3 = C, Z = 1 for AB = 00, 01, 10 and Z = C for AB = 11, i.e. Z = A̅ + B̅ + C; A + B + C would need C on I0 and logic 1 on I1–I3 (and option (3) A ∪ B ∪ C means the same as (4)).
+
+Q 91 | ec | Digital Circuits & Microprocessors
+The initial contents of the 4-bit serial-in-parallel out right-shift register shown in figure is 0110. After three clock pulse applied, the contents of the shift register will be
+! img/pgecet26ec-q091.png
+(1) 0000
+(2) 0101
+(3) 1010
+(4) 1111
+= 3
+~ The serial input is the XOR of the third and fourth bits; shifting right each clock: 0110 → (1⊕0=1) 1011 → (1⊕1=0) 0101 → (0⊕1=1) 1010, so after three pulses the register holds 1010.
+
+Q 92 | ec | Digital Circuits & Microprocessors
+The contents of accumulator after the execution of following instruction will be
+MVI A,B7H
+ORA A
+RAL
+(1) 6EH
+(2) 6FH
+(3) EEH
+(4) EFH
+= 1
+~ ORA A leaves A = B7H (1011 0111) but clears the carry flag; RAL rotates left through carry, so the old CY = 0 enters bit 0 and bit 7 goes to CY, giving 0110 1110 = 6EH.
+
+Q 93 | ec | Digital Circuits & Microprocessors
+Consider the circuit, the next state Q⁺ is
+! img/pgecet26ec-q093.png
+(1) PQ
+(2) PQ̄
+(3) P⊕Q
+(4) P ⊙ Q̄
+= 3
+~ The XNOR output (P⊙Q) drives R directly and S through an inverter, so S = P⊕Q and R = P⊙Q are always complementary; the SR flip-flop then sets when P⊕Q = 1 and resets otherwise, so Q⁺ = P⊕Q.
+
+Q 94 | ec | Networks & Signals
+A system is described by the differential equation d²y(t)/dt² + 6 dy(t)/dt + 5y(t) = x(t). Impulse response of the system is
+(1) h(t) = (1/4)[e⁻²ᵗ − e⁻³ᵗ]u(t)
+(2) h(t) = [e⁻ᵗ − e⁻⁵ᵗ]u(t)
+(3) h(t) = (1/4)[e⁻ᵗ − e⁻⁵ᵗ]u(t)
+(4) h(t) = (1/4)[e⁻³ᵗ − e²ᵗ]u(t)
+= 3
+~ H(s) = 1/(s² + 6s + 5) = 1/((s+1)(s+5)) = (1/4)[1/(s+1) − 1/(s+5)], whose inverse Laplace transform is (1/4)(e⁻ᵗ − e⁻⁵ᵗ)u(t).
+
+Q 95 | ec | Networks & Signals
+The Fourier transform of a real valued time signal has ______.
+(1) odd symmetry
+(2) even symmetry
+(3) conjugate symmetry
+(4) no symmetry
+= 3
+~ For a real x(t), X(−ω) = X*(ω), i.e. the spectrum is conjugate symmetric (even magnitude, odd phase).
+
+Q 96 | ec | Networks & Signals
+Consider a causal LTI system with frequency response H(jω) = 1/(jω + 3). This system produces the output to an input x(t) as y(t) = e⁻³ᵗu(t) − e⁻⁴ᵗu(t). The input x(t) is
+(1) (2e⁻⁴ᵗ − 3e⁻³ᵗ)u(t)
+(2) e⁻⁴ᵗu(t)
+(3) (3e⁻⁴ᵗ − 2e⁻³ᵗ)u(t)
+(4) −e⁻⁴ᵗu(t)
+= 2
+~ Y(jω) = 1/(jω+3) − 1/(jω+4) = 1/((jω+3)(jω+4)); dividing by H(jω) gives X(jω) = 1/(jω+4), so x(t) = e⁻⁴ᵗu(t).
+
+Q 97 | ec | Networks & Signals
+The convolution of two DT sequence is,
+x(n) = {1↑, 2, 0, 1}
+h(n) = {2, 2, 3}
+(1) {2↑, 4, 0, 2, 3, 6}
+(2) {2↑, 6, 7, 8, 2, 3}
+(3) {2, 6, 7, 8↑, 2, 3}
+(4) {2, 4, 0↑, 2, 3, 6}
+= 2
+~ With both sequences starting at n = 0: y(0) = 2, y(1) = 2+4 = 6, y(2) = 3+4+0 = 7, y(3) = 6+0+2 = 8, y(4) = 0+2 = 2, y(5) = 3, so y(n) = {2↑, 6, 7, 8, 2, 3}.
+
+Q 98 | ec | Control Systems
+The value of K for which the unity feedback system G(s) = K/(s(s+2)(s+4)) crosses the imaginary axis is,
+(1) 2
+(2) 4
+(3) 6
+(4) 48
+= 4
+~ The characteristic equation is s³ + 6s² + 8s + K = 0; the Routh s¹ row (48 − K)/6 vanishes at K = 48, where the root locus crosses the jω axis at ω = √8.
+
+Q 99 | ec | Control Systems
+A unity feedback second order system has G(s) = 100/(s² + 10s + 100). The 2% settling time is in second,
+(1) 0.4
+(2) 0.8
+(3) 1
+(4) 2
+= 2
+~ The s-term coefficient gives 2ζωₙ = 10, so ζωₙ = 5 (ωₙ = 10, ζ = 0.5), and the 2% settling time is 4/(ζωₙ) = 4/5 = 0.8 s.
+
+Q 100 | ec | Control Systems
+What is the transfer function for given bode plot shown in the figure?
+! img/pgecet26ec-q100.png
+(1) 4(s + 0.5)²/(s + 10)³
+(2) 4000(s + 0.5)²/(s + 10)³
+(3) 160(s + 0.5)²/(s + 10)³
+(4) 1600(s + 0.5)²/(s + 10)³
+= 4
+~ The slopes show a double zero at 0.5 and a triple pole at 10 (+40 to −20 dB/dec), so G = K(s+0.5)²/(s+10)³; the official key gives K = 1600, but this looks doubtful: 36 dB at ω = 2 on the +40 dB/dec line puts the low-frequency level at 36 − 40 log(4) ≈ 12 dB (gain 4), i.e. G = 4(1+2s)²/(1+0.1s)³ = 16000(s+0.5)²/(s+10)³, whereas K = 1600 gives only about 16 dB at ω = 2.
+
+Q 101 | ec | Control Systems
+Consider the unity feedback system with G(s) = 2/(s(s+1)(2s+1)). What is the phase margin?
+(1) 1/√3
+(2) √3/2
+(3) 1/√2
+(4) √3
+= 3
+~ The official key gives 1/√2, which is actually the phase crossover frequency (tan⁻¹ω + tan⁻¹2ω = 90° gives 2ω² = 1, ω = 1/√2 rad/s, where |G| = 4/3); the true phase margin is negative (gain crossover ≈ 0.81 rad/s, PM ≈ −7.5°), so the question/key is doubtful.
+
+Q 102 | ec | Control Systems
+Overall gain of the system shown in figure,
+! img/pgecet26ec-q102.png
+(1) (G₁ + G₂)/(1 + G₁G₂ + G₁H + G₂H)
+(2) G₁G₂/(1 + G₁ + G₂ + G₁H + G₂H)
+(3) G₁G₂/(1 + G₁G₂ + G₁H + G₂H)
+(4) (G₁ + G₂)/(1 + G₁ + G₁ + G₁H + G₂H)
+= 4
+~ The parallel blocks give G₁+G₂, enclosed by a unity negative loop and an outer loop H, so C/R = (G₁+G₂)/(1 + (G₁+G₂)(1+H)) = (G₁+G₂)/(1 + G₁ + G₂ + G₁H + G₂H); option 4 matches this (its second "G₁" is a misprint for G₂).
+
+Q 103 | ec | Communication Systems
+The carrier c(t) = A cos(2π × 10⁶ t) is angle modulated (PM or FM) by the signal m(t) = 2 cos(4000πt). The deviation constants are kₚ = 3 rad/V & k_f = 3000 Hz/V. The value of modulation indices β_f & β_p are
+(1) 6 & 3
+(2) 12 & 6
+(3) 3 & 6
+(4) 9 & 6
+= 3
+~ fₘ = 2000 Hz and Aₘ = 2 V, so β_f = k_f·Aₘ/fₘ = 3000×2/2000 = 3 and β_p = kₚ·Aₘ = 3×2 = 6.
+
+Q 104 | ec | Communication Systems
+A binary channel with bit rate of 56 kbps is available for uniform PCM voice transmission having signal bandwidth of 3.4 kHz, signal to noise ratio in decibel
+(1) 58.8
+(2) 76.9
+(3) 98.6
+(4) 108.5
+= 1
+~ The official key gives 58.8 dB, which matches SNR ≈ 4.8 + 6n with n = 9 bits; this looks doubtful because Nyquist sampling at 6.8 kHz allows only n = ⌊56/6.8⌋ = 8 bits, giving about 1.76 + 6.02×8 ≈ 49.9 dB (or ≈ 52.9 dB with 4.8 + 6n), but 58.8 is the only option in the right range.
+
+Q 105 | ec | Communication Systems
+A binary signal is transmitted at 10 kbps using NRZ signaling. Find the minimum channel bandwidth required in kHz
+(1) 2.5
+(2) 5
+(3) 1.5
+(4) 20
+= 2
+~ By the Nyquist criterion the minimum bandwidth for a binary NRZ stream is Rb/2 = 10/2 = 5 kHz.
+
+Q 106 | ec | Communication Systems
+In a DPSK system the input bit sequence is 1101, initial phase = 0. The transmitted phase sequence
+(1) 180°, 0°, 0°, 180°
+(2) 0°, 180°, 180°, 0°
+(3) 180°, 180°, 0°, 0°
+(4) 180°, 0°, 0°, 180°
+= 1
+~ Taking a 1 to toggle the phase and a 0 to keep it, starting from 0°: 1 → 180°, 1 → 0°, 0 → 0°, 1 → 180°, i.e. 180°, 0°, 0°, 180° (options 1 and 4 are printed identically).
+
+Q 107 | ec | Electromagnetics & Microwaves
+For electrostatic fields in charge free atmosphere, which one of the following is correct?
+(1) ∇ × E = 0 and ∇ · E = 0
+(2) ∇ × E ≠ 0 and ∇ · E = 0
+(3) ∇ × E = 0 and ∇ · E ≠ 0
+(4) ∇ × E ≠ 0 and ∇ · E ≠ 0
+= 1
+~ Electrostatic fields are conservative, so ∇ × E = 0, and with no charge Gauss's law gives ∇ · E = ρ/ε = 0.
+
+Q 108 | ec | Electromagnetics & Microwaves
+In a non-magnetic medium electric field E = E₀ cos ωt is applied. If the permittivity of medium is ε and the conductivity is σ then the ratio of the amplitudes of the conduction current density and displacement current density will be
+(1) μ₀/ωε
+(2) σ/ωε
+(3) σμ₀/ωε
+(4) ωε/σ
+= 2
+~ Conduction current density amplitude is σE₀ and displacement current density ε∂E/∂t has amplitude ωεE₀, so their ratio is σ/ωε (the loss tangent).
+
+Q 109 | ec | Electromagnetics & Microwaves
+If maximum and minimum voltage on a transmission line are 2V and 5V respectively, VSWR is
+(1) 0.5
+(2) 2
+(3) 1
+(4) 8
+= 2
+~ The official key gives 2, but this looks doubtful: VSWR = Vmax/Vmin must be ≥ 1, and with voltages of 2 V and 5 V it is 5/2 = 2.5 (the stated max/min appear swapped), which is not among the options; 2 is simply the nearest choice.
+
+Q 110 | ec | Electromagnetics & Microwaves
+If a transmission line of characteristic impedance 25 Ω is to be matched to a load of 100 Ω, then the characteristic impedance of the λ/4 transmission line to be used is:
+(1) 70.71 Ω
+(2) 50 Ω
+(3) 100 Ω
+(4) 75 Ω
+= 2
+~ A quarter-wave transformer needs Z = √(Z₀Z_L) = √(25 × 100) = 50 Ω.
+
+Q 111 | ec | Engineering Mathematics
+Let A be a 3 × 3 matrix with real entries such that det(A) = 6 and trace(A) = 0. If det(A + I) = 0, where I is the 3 × 3 identity matrix, then the eigenvalues of A are
+(1) −1, 2, 3
+(2) −1, 2, −3
+(3) 1, 2, −3
+(4) −1, −2, 3
+= 4
+~ det(A + I) = 0 means −1 is an eigenvalue; the other two then have sum 0 − (−1) = 1 and product 6/(−1) = −6, so they are 3 and −2, giving −1, −2, 3.
+
+Q 112 | ec | Engineering Mathematics
+Consider the following system of equations
+x − 2y + 3z = −1
+x − 3y + 4z = 1
+−2x + 4y − 6z = k
+The value of k for which the system has infinitely many solutions is ______.
+(1) 0
+(2) 1
+(3) 2
+(4) −1
+= 3
+~ The third equation's left side is −2 times the first's, so it is consistent only if k = −2 × (−1) = 2; then only two independent equations remain in three unknowns, giving infinitely many solutions.
+
+Q 113 | ec | Engineering Mathematics
+The value of the improper integral ∫₋∞⁰ eˣ/(e²ˣ + 1) dx is equal to ______.
+(1) 0
+(2) π/2
+(3) π/4
+(4) −∞
+= 3
+~ Substituting u = eˣ (du = eˣ dx, u from 0 to 1) gives ∫₀¹ du/(1 + u²) = tan⁻¹(1) − tan⁻¹(0) = π/4.
+
+Q 114 | ec | Engineering Mathematics
+Suppose C is the closed curve defined as the circle x² + y² = 1 with C oriented anti-clockwise. The value of the line integral ∮_C (x dy − y dx) is equal to ______.
+(1) 0
+(2) π
+(3) 2π
+(4) π/2
+= 3
+~ By Green's theorem ∮(x dy − y dx) = ∬(1 + 1) dA = 2 × area = 2π for the unit circle.
+
+Q 115 | ec | Engineering Mathematics
+The general solution of the differential equation x² d²y/dx² − 5x dy/dx + 13y = 0 is ______.
+(1) y = e³ˣ(C₁ cos 2x + C₂ sin 2x)
+(2) y = e³ˣ(C₁ cos x + C₂ sin x)
+(3) y = x³(C₁ cos(2 ln x) + C₂ sin(2 ln x))
+(4) y = x³(C₁ cos(ln x) + C₂ sin(ln x))
+= 3
+~ This Cauchy–Euler equation with y = xᵐ gives m(m−1) − 5m + 13 = m² − 6m + 13 = 0, so m = 3 ± 2i and y = x³[C₁ cos(2 ln x) + C₂ sin(2 ln x)].
+
+Q 116 | ec | Engineering Mathematics
+Let S be the surface of the cube bounded by x = 0, x = 1, y = 0, y = 1, z = 0, z = 1. The value of the surface integral ∬_S F · dS of a vector field F = 4xz î − y² ĵ + yz k̂ over the entire surface S of the cube, is ____.
+(1) 5/2
+(2) 1
+(3) 1/2
+(4) 3/2
+= 4
+~ By the divergence theorem, ∇·F = 4z − 2y + y = 4z − y, and its integral over the unit cube is 4(1/2) − 1/2 = 3/2.
+
+Q 117 | ec | Engineering Mathematics
+The value of the integral ∫_C (eᶻ/z³) dz, where C: |z| = 1 is
+(1) 0
+(2) 1
+(3) πi
+(4) 2πi
+= 3
+~ The pole of order 3 at z = 0 lies inside C and its residue is the z² coefficient of eᶻ, i.e. 1/2!, so the integral is 2πi × 1/2 = πi.
+
+Q 118 | ec | Engineering Mathematics
+The coefficient of 1/z in the Laurent's series expansion of the function f(z) = 1/(z²(1 − z)) about z = 0, is ______.
+(1) −1
+(2) 0
+(3) 1
+(4) 2
+= 3
+~ For |z| < 1, f(z) = (1/z²)(1 + z + z² + …) = 1/z² + 1/z + 1 + …, so the coefficient of 1/z is 1.
+
+Q 119 | ec | Engineering Mathematics
+Suppose that X has the density function f(x) = cx² for 0 ≤ x ≤ 1 and f(x) = 0 otherwise. What is P(0.1 ≤ X ≤ 0.5)?
+(1) 1/25
+(2) 6/25
+(3) 4/250
+(4) 31/250
+= 4
+~ Normalisation ∫₀¹ cx² dx = c/3 = 1 gives c = 3, so P = [x³] from 0.1 to 0.5 = 0.125 − 0.001 = 0.124 = 31/250.
+
+Q 120 | ec | Engineering Mathematics
+Consider the function f(x) = x³ − x − 1 for finding the root of the equation f(x) = 0. If the initial approximation is x₀ = 1, then the next approximation x₁ using the Newton–Raphson method is
+(1) 1.25
+(2) 1.75
+(3) 1.5
+(4) 2
+= 3
+~ f(1) = −1 and f′(x) = 3x² − 1 gives f′(1) = 2, so x₁ = 1 − (−1)/2 = 1.5.

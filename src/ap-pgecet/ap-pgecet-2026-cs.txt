@@ -1,0 +1,1119 @@
+# AP PGECET 2026 (APSCHE, conducted by Andhra University), Computer Science & Engineering, 28 April 2026, Shift 2: APSCHE's Master Question Paper with Preliminary Key (cets.apsche.ap.gov.in); the option marked correct there is the answer. Q1-120, all Computer Science & Engineering.
+
+Q 1 | cs | Discrete Mathematics & Theory of Computation
+How many different 5-character passwords can be formed using the digits 0-9 and lowercase letters a-z if the first character must be a letter and repetitions are allowed?
+(1) 26 × 36⁴
+(2) 36⁵
+(3) 26 × 35⁴
+(4) 26 × 10 × 36³
+= 1
+~ The first position must be one of the 26 letters, and each of the remaining 4 positions can be any of the 26 + 10 = 36 symbols since repetition is allowed, giving 26 × 36⁴.
+
+Q 2 | cs | Discrete Mathematics & Theory of Computation
+The number of ways to distribute 10 identical apples among 4 children such that every child receives at least one apple is:
+(1) ¹³C₃
+(2) ⁹C₃
+(3) ¹⁰C₄
+(4) ¹⁴C₄
+= 2
+~ Give each child one apple first, leaving 6 apples to distribute freely among 4 children; by stars and bars this is C(6+4−1, 3) = ⁹C₃ = 84 (equivalently C(n−1, k−1) with n = 10, k = 4).
+
+Q 3 | cs | Discrete Mathematics & Theory of Computation
+For a connected planar graph with 10 vertices and 15 edges, how many faces does the graph have?
+(1) 5
+(2) 6
+(3) 7
+(4) 8
+= 3
+~ By Euler's formula for connected planar graphs, V − E + F = 2, so F = 2 − 10 + 15 = 7 (counting the outer face).
+
+Q 4 | cs | Discrete Mathematics & Theory of Computation
+Two graphs G1 and G2 are isomorphic if which of the following conditions is satisfied?
+(1) Both graphs have the same number of vertices only
+(2) Both graphs have the same number of edges only
+(3) There exists a one-to-one correspondence between their vertices that preserves adjacency
+(4) Both graphs have the same number of vertices but different edges
+= 3
+~ Isomorphism is defined by a bijection between the vertex sets such that two vertices are adjacent in G1 exactly when their images are adjacent in G2; equal vertex or edge counts are only necessary conditions, not sufficient ones.
+
+Q 5 | cs | Discrete Mathematics & Theory of Computation
+A graph is said to be Eulerian if it contains a closed trail that includes every:
+(1) Vertex exactly once.
+(2) Edge exactly once.
+(3) Vertex at least once.
+(4) Edge at most once.
+= 2
+~ An Eulerian circuit is a closed trail that traverses every edge of the graph exactly once; visiting every vertex exactly once describes a Hamiltonian cycle instead.
+
+Q 6 | cs | Discrete Mathematics & Theory of Computation
+If a graph G has 10 vertices and each vertex has degree 3, how many edges does G have?
+(1) 30
+(2) 15
+(3) 10
+(4) 20
+= 2
+~ By the handshaking lemma, the sum of degrees equals twice the number of edges: 10 × 3 = 30 = 2E, so E = 15.
+
+Q 7 | cs | Discrete Mathematics & Theory of Computation
+In a simple undirected graph, the sum of the degrees of all vertices is 20. How many edges are present in the graph?
+(1) 8
+(2) 10
+(3) 12
+(4) 20
+= 2
+~ Each edge contributes 2 to the total degree (handshaking lemma), so the number of edges is 20/2 = 10.
+
+Q 8 | cs | Discrete Mathematics & Theory of Computation
+Which of the following propositions is logically equivalent to p → q?
+(1) p ∧ q
+(2) ¬p ∨ q
+(3) p ∨ q
+(4) ¬q → ¬p
+= 2
+~ The official key gives ¬p ∨ q, which is the standard equivalent of p → q (it is false only when p is true and q is false); note, however, that option (4), the contrapositive ¬q → ¬p, is also logically equivalent to p → q, so the question really has two correct options.
+
+Q 9 | cs | Computer Organisation & Digital Logic
+Which of the following circuits is a sequential circuit?
+(1) Multiplexer
+(2) Decoder
+(3) Flip-Flop
+(4) Adder
+= 3
+~ A flip-flop has memory: its output depends on the present inputs and on its stored previous state, which makes it a sequential circuit, whereas multiplexers, decoders and adders are purely combinational.
+
+Q 10 | cs | Computer Organisation & Digital Logic
+What is the 2's complement representation of the decimal number −5 in 8-bit binary?
+(1) 00000101
+(2) 11111011
+(3) 11111010
+(4) 00000110
+= 2
+~ +5 is 00000101; inverting all bits gives 11111010 (1's complement), and adding 1 gives 11111011, the 2's complement form of −5.
+
+Q 11 | cs | Computer Organisation & Digital Logic
+In which addressing mode does the instruction contain the actual operand value itself rather than the address of operand?
+(1) Direct Addressing
+(2) Indirect Addressing
+(3) Immediate Addressing
+(4) Register Addressing
+= 3
+~ In immediate addressing the operand (a constant) is part of the instruction itself, e.g. MOV A, #5, so no memory access is needed to fetch it; direct and indirect modes give addresses, and register mode names a register.
+
+Q 12 | cs | Computer Organisation & Digital Logic
+Which of the following statements about Arithmetic Logic Unit (ALU) is correct?
+(1) ALU stores instructions permanently.
+(2) ALU performs arithmetic and logical operations on data.
+(3) ALU controls the execution of programs.
+(4) ALU is responsible for input and output operations.
+= 2
+~ The ALU is the part of the CPU that carries out arithmetic (add, subtract) and logical (AND, OR, compare) operations on data; storage is done by memory, program control by the control unit, and I/O by I/O interfaces.
+
+Q 13 | cs | Computer Organisation & Digital Logic
+In CPU Control design, what is the primary difference between hardwired control and micro programmed control?
+(1) Hardwired control uses software programs, while micro programmed control used combinational circuits.
+(2) Hardwired control is faster but less flexible, while micro programmed control is slower but easier to modify.
+(3) Hardwired control cannot execute arithmetic operations, while micro programmed control can.
+(4) Hardwired control uses registers for control signals, while microprogrammed control does not.
+= 2
+~ Hardwired control generates control signals with fixed logic circuits, so it is fast but hard to change, while microprogrammed control fetches control words from a control memory, which is slower but makes the design easy to modify or extend.
+
+Q 14 | cs | Programming & Data Structures
+Which of the following statements about linked lists is true?
+(1) Elements of a linked list are stored in contiguous memory locations.
+(2) Accessing the nᵗʰ element of a linked list takes O(1) time.
+(3) In a singly linked list, each node contains a data part and a pointer to the next node.
+(4) A linked list cannot be dynamically resized.
+= 3
+~ A singly linked list node holds data plus a pointer to the next node; nodes need not be contiguous, access to the nᵗʰ node takes O(n) traversal, and lists grow or shrink dynamically.
+
+Q 15 | cs | Algorithms
+A connected undirected graph has 8 vertices and 12 edges. How many edges will its spanning tree contain?
+(1) 6
+(2) 7
+(3) 8
+(4) 12
+= 2
+~ Any spanning tree of a connected graph with V vertices has exactly V − 1 edges, regardless of how many edges the graph has, so 8 − 1 = 7.
+
+Q 16 | cs | Algorithms
+An algorithm repeatedly divides a problem into smaller sub-problems, solves them independently, and combines the results to obtain the final solution. Determine the algorithm that follows this strategy.
+(1) Linear search
+(2) Binary search
+(3) Breadth First search
+(4) Bubble sort
+= 2
+~ The description is the divide-and-conquer strategy, and among the options only binary search uses it, halving the search range at each step (strictly it keeps just one sub-problem, but it is the standard divide-and-conquer example here); linear search, BFS and bubble sort do not divide the problem.
+
+Q 17 | cs | Algorithms
+Consider the linear search algorithm on an array of size 'n'. What is the worst-case time complexity of linear search?
+(1) O(1)
+(2) O(log n)
+(3) O(n)
+(4) O(n²)
+= 3
+~ In the worst case (key at the last position or absent) linear search compares the key with all n elements, so it takes O(n) time.
+
+Q 18 | cs | Compiler Design & Software Engineering
+A grammar is given:
+E → E + T | T
+T → T * F | F
+F → (E) | id
+For the input: id + id * id, what is the correct interpretation?
+(1) (id + id) * id
+(2) id + (id * id)
+(3) (id + id * id)
+(4) Ambiguous expression
+= 2
+~ The grammar is unambiguous and puts * at a lower level (T → T * F) than + (E → E + T), so * binds tighter; the parse is E + T with T deriving id * id, i.e. id + (id * id).
+
+Q 19 | cs | Programming & Data Structures
+A program allocates memory dynamically using malloc() and does not free it. After repeated execution, what is the most likely outcome?
+(1) Deadlock
+(2) Memory Leak
+(3) Thrashing
+(4) Starvation
+= 2
+~ Memory obtained with malloc() that is never released with free() stays allocated but unreachable, so repeated allocation steadily consumes memory — a memory leak.
+
+Q 20 | cs | Algorithms
+Which of the following is TRUE about the Quick Sort algorithm?
+(1) It is a stable sorting algorithm.
+(2) Its worst-case complexity is O(n log n).
+(3) Its performance depends heavily on the choice of the pivot.
+(4) It requires O(n) auxiliary space for merging.
+= 3
+~ Quick sort runs in O(n log n) when pivots split the array evenly but degrades to O(n²) with bad pivots (e.g. sorted input with first-element pivot), so pivot choice is critical; it is not stable and does no merging.
+
+Q 21 | cs | Algorithms
+The Huffman coding algorithm used for data compression is based on which algorithmic strategy?
+(1) Divide and Conquer
+(2) Dynamic Programming
+(3) Backtracking
+(4) Greedy Method
+= 4
+~ Huffman coding repeatedly merges the two least-frequent symbols/trees, a locally optimal greedy choice that is proven to yield an optimal prefix code.
+
+Q 22 | cs | Programming & Data Structures
+Which of the following parameter passing mechanisms allows a function to modify the actual variable in the calling function?
+(1) Pass by value
+(2) Pass by constant
+(3) Pass by reference
+(4) Pass by result
+= 3
+~ In pass by reference the function receives the address/alias of the caller's variable, so any change made inside the function directly affects the actual variable, unlike pass by value which works on a copy.
+
+Q 23 | cs | Programming & Data Structures
+In a circular queue implemented using an array of size MAX, if 'front' and 'rear' are the indices, the condition for the queue being full is:
+(1) (rear + 1) % MAX == front
+(2) rear == MAX - 1
+(3) front == (rear + 1)
+(4) front == 0 && rear == MAX
+= 1
+~ In a circular queue the rear index wraps around using modulo MAX, so the queue is full when advancing rear by one position would land on front, i.e. (rear + 1) % MAX == front.
+
+Q 24 | cs | Compiler Design & Software Engineering
+Which data structure is used by the compiler to manage function calls and local variables (Activation Records)?
+(1) Queue
+(2) Linked List
+(3) Stack
+(4) Heap
+= 3
+~ Function calls nest in last-in-first-out order, so activation records holding parameters, locals and return addresses are pushed on the run-time stack at call and popped on return.
+
+Q 25 | cs | Computer Organisation & Digital Logic
+Boolean algebra is mainly used in which area?
+(1) Database design
+(2) Sorting algorithms
+(3) Circuit design
+(4) Graph theory
+= 3
+~ Boolean algebra describes and simplifies logic functions of binary variables, which is the basis of designing and minimizing digital logic circuits.
+
+Q 26 | cs | Programming & Data Structures
+Which data structure allows insertion and deletion at both ends?
+(1) Stack
+(2) Queue
+(3) Deque
+(4) Array
+= 3
+~ A deque (double-ended queue) supports insertion and deletion at both the front and the rear, unlike a stack (one end) or a queue (insert at rear, delete at front).
+
+Q 27 | cs | Programming & Data Structures
+Which tree traversal visits left subtree, root, then right subtree?
+(1) Preorder
+(2) Inorder
+(3) Postorder
+(4) Level order
+= 2
+~ Inorder traversal visits Left, Root, Right; preorder is Root, Left, Right and postorder is Left, Right, Root.
+
+Q 28 | cs | Programming & Data Structures
+Which data structure is used to implement priority scheduling?
+(1) Stack
+(2) Queue
+(3) Priority queue
+(4) Linked list
+= 3
+~ Priority scheduling always picks the process with the highest priority next, which is exactly the operation a priority queue (usually a heap) supports efficiently.
+
+Q 29 | cs | Programming & Data Structures
+Which data structure is used for level order traversal in trees?
+(1) Stack
+(2) Queue
+(3) Array
+(4) Tree
+= 2
+~ Level order (breadth-first) traversal processes nodes in FIFO order: dequeue a node, visit it, and enqueue its children, so a queue is used.
+
+Q 30 | cs | Algorithms
+Which sorting algorithm has the best-case time complexity of O(n) when the input array is already sorted?
+(1) Merge Sort
+(2) Quick Sort
+(3) Insertion Sort
+(4) Heap Sort
+= 3
+~ On a sorted array insertion sort makes just one comparison per element and no shifts, giving O(n), whereas merge sort and heap sort remain O(n log n) and quick sort can even degrade to O(n²).
+
+Q 31 | cs | Algorithms
+The Bellman-Ford algorithm is preferred over Dijkstra's algorithm when the graph contains:
+(1) Positive weight cycles
+(2) Large number of nodes
+(3) Negative weight edges
+(4) Disconnected components
+= 3
+~ Dijkstra's greedy choice assumes that once a vertex is finalised its distance can never decrease, which fails with negative edges; Bellman-Ford relaxes all edges V−1 times, so it handles negative weight edges and can also detect negative cycles.
+
+Q 32 | cs | Algorithms
+What is the time complexity of the optimal solution for the 0/1 Knapsack problem with n items and capacity W using Dynamic Programming?
+(1) O(n + W)
+(2) O(nW)
+(3) O(2ⁿ)
+(4) O(W²)
+= 2
+~ The DP table has (n+1)×(W+1) entries and each entry is filled in constant time from the previous row (take or skip the item), giving O(nW) time (pseudo-polynomial).
+
+Q 33 | cs | Discrete Mathematics & Theory of Computation
+A statement that is always false regardless of truth values is called ______
+(1) Contradiction
+(2) Tautology
+(3) Condition
+(4) Implication
+= 1
+~ A compound proposition that is false for every assignment of truth values (e.g. p ∧ ¬p) is a contradiction; one that is always true is a tautology.
+
+Q 34 | cs | Computer Organisation & Digital Logic
+Which circuit produces output only based on current inputs without memory?
+(1) Sequential circuit
+(2) Combinational circuit
+(3) Register circuit
+(4) Flip-flop circuit
+= 2
+~ A combinational circuit's output is a function of its present inputs only and it has no storage elements; sequential circuits, registers and flip-flops all store state.
+
+Q 35 | cs | Programming & Data Structures
+In a singly linked list, what is the time complexity to delete a node given a pointer to that specific node?
+(1) O(1)
+(2) O(n)
+(3) O(log n)
+(4) O(n²)
+= 2
+~ The official key gives O(n): to unlink the node properly you must update its predecessor's next pointer, and in a singly linked list the predecessor can only be found by traversing from the head, which takes O(n); note that the trick of copying the next node's data into it and deleting the next node gives O(1) for any node except the last, so the key is debatable.
+
+Q 36 | cs | Algorithms
+The problem solving technique which divides a problem into smaller sub problems and then combines their results ______
+(1) Greedy
+(2) Backtracking
+(3) Divide and conquer
+(4) Brute force
+= 3
+~ Divide and conquer splits the problem into smaller subproblems, solves them recursively and combines their solutions, as in merge sort and quick sort.
+
+Q 37 | cs | Algorithms
+Which algorithm is commonly used to find a minimum spanning tree?
+(1) Prim's
+(2) Dijkstra
+(3) Binary search
+(4) DFS
+= 1
+~ Prim's algorithm grows an MST by repeatedly adding the cheapest edge leaving the current tree; Dijkstra finds shortest paths, not a minimum spanning tree.
+
+Q 38 | cs | Algorithms
+Name the notation that represents the average-case complexity of an algorithm.
+(1) Big O
+(2) Little o
+(3) Big Omega
+(4) Big Theta
+= 4
+~ The official key gives Big Theta, following the common textbook convention that Big O describes the worst case, Big Omega the best case and Big Theta the average (tight) case; strictly speaking, Θ is a tight bound that can be applied to any case, so this convention is loose.
+
+Q 39 | cs | Algorithms
+Which time complexity grows the slowest as input size increases?
+(1) O(n)
+(2) O(log n)
+(3) O(n²)
+(4) O(2ⁿ)
+= 2
+~ For large n, log n < n < n² < 2ⁿ, so O(log n) grows the slowest of the four.
+
+Q 40 | cs | Programming & Data Structures
+Which of the following is true about a good hash function?
+(1) It always produces the same hash value for different keys.
+(2) It distributes keys uniformly across the hash table.
+(3) It always results in hash collisions.
+(4) It requires storing all keys in contiguous memory locations.
+= 2
+~ A good hash function spreads keys evenly over the table slots, which keeps collisions rare and gives average O(1) search and insert.
+
+Q 41 | cs | Discrete Mathematics & Theory of Computation
+What type of automaton is mainly used for simple pattern matching?
+(1) DFA
+(2) PDA
+(3) Turing machine
+(4) Grammar
+= 1
+~ Simple patterns are regular expressions, and regular languages are recognised by finite automata, so a DFA is used (e.g. in lexical analysers and string-search algorithms).
+
+Q 42 | cs | Discrete Mathematics & Theory of Computation
+Which type of grammar is mainly used in programming languages?
+(1) Regular
+(2) Context free
+(3) Unrestricted
+(4) Linear
+= 2
+~ The syntax of programming languages, with nested blocks and balanced parentheses, is described by context-free grammars (e.g. in BNF), which parsers are built from.
+
+Q 43 | cs | Discrete Mathematics & Theory of Computation
+Name the computational model that can simulate both PDA and DFA?
+(1) PDA
+(2) DFA
+(3) Compiler
+(4) Turing machine
+= 4
+~ A Turing machine is the most powerful of these models: it accepts every regular and context-free language, so it can simulate any DFA or PDA.
+
+Q 44 | cs | Discrete Mathematics & Theory of Computation
+In a deterministic finite automaton, the behaviour of transitions is strictly defined for every input symbol at each state. Identify the statement that correctly describes this property.
+(1) DFA can have ε (epsilon) transitions.
+(2) DFA can recognize all context-free languages.
+(3) DFA has exactly one transition for each symbol from every state.
+(4) DFA can have multiple start states.
+= 3
+~ In a DFA the transition function δ: Q × Σ → Q is total and single-valued, so every state has exactly one transition per input symbol; ε-moves and multiple start states belong to NFAs, and DFAs only accept regular languages.
+
+Q 45 | cs | Discrete Mathematics & Theory of Computation
+Consider the language L = {aⁿbⁿ | n ≥ 0}
+Choose the computational model that can recognize this language.
+(1) Finite Automata
+(2) Pushdown Automata
+(3) Turing Machine with no Stack
+(4) Linear Search Algorithm
+= 2
+~ aⁿbⁿ is context-free but not regular (pumping lemma), so a finite automaton cannot count the a's; a PDA pushes a symbol for each a and pops one for each b, accepting when the stack is empty.
+
+Q 46 | cs | Discrete Mathematics & Theory of Computation
+A pushdown automaton differs from a finite automaton due to the presence of a ______ that helps in handling nested structures.
+(1) Queue
+(2) Stack
+(3) Heap
+(4) Register
+= 2
+~ A PDA is a finite automaton plus an unbounded stack; the LIFO stack lets it match nested structures such as balanced parentheses.
+
+Q 47 | cs | Discrete Mathematics & Theory of Computation
+If a language L and its complement L' are both Recursively Enumerable (RE), then L is:
+(1) Context-sensitive
+(2) Recursive
+(3) Not accepted by any Turing Machine
+(4) Universal
+= 2
+~ Run the recognisers for L and L' in parallel on input w; one of them must accept, so the combined machine always halts with the right answer, which makes L decidable (recursive).
+
+Q 48 | cs | Discrete Mathematics & Theory of Computation
+According to the Rice's Theorem, any non-trivial property of the language recognized by a Turing Machine is:
+(1) Decidable.
+(2) Undecidable.
+(3) Context-free
+(4) Recursive
+= 2
+~ Rice's theorem states that every non-trivial semantic property of RE languages (one that holds for some but not all TM languages) is undecidable.
+
+Q 49 | cs | Algorithms
+Which class of problem solving is considered the easiest one?
+(1) NP
+(2) NP-hard
+(3) P
+(4) Complex
+= 3
+~ Class P contains problems solvable in polynomial time by a deterministic machine; P ⊆ NP and NP-hard problems are at least as hard as every NP problem, so P is the easiest class.
+
+Q 50 | cs | Compiler Design & Software Engineering
+A lexical analyser processes the input string
+int x = a + 10;
+How many tokens are generated?
+(1) 5
+(2) 6
+(3) 7
+(4) 8
+= 3
+~ The tokens are int, x, =, a, +, 10 and ; — that is 7 tokens (keyword, identifier, operator, identifier, operator, constant, punctuation).
+
+Q 51 | cs | Operating Systems
+A program requires more memory than the available physical memory. The system allows execution by loading only required parts of the program into memory while keeping the rest on disk. This mechanism is known as?
+(1) Paging
+(2) Virtual Memory
+(3) Deadlock
+(4) Multiprocessing
+= 2
+~ Virtual memory lets a process larger than physical memory run by keeping only the needed parts in RAM and the rest on disk, bringing pieces in on demand (usually via demand paging).
+
+Q 52 | cs | Discrete Mathematics & Theory of Computation
+Which type of graph does not contain any cycles?
+(1) Complete graph
+(2) Directed graph
+(3) Tree
+(4) Weighted graph
+= 3
+~ A tree is by definition a connected acyclic graph; complete graphs with 3 or more vertices always have cycles, and directed or weighted graphs may have them.
+
+Q 53 | cs | Compiler Design & Software Engineering
+Consider the code
+X = a * 2
+Y = a * 2
+After optimization, what is the most efficient transformation?
+(1) Keep both statements unchanged
+(2) Replace multiplication with addition
+(3) Compute once and reuse result
+(4) Remove both statements
+= 3
+~ a * 2 is a common subexpression with a unchanged between the two statements, so common subexpression elimination computes it once (t = a * 2) and reuses it for both X and Y.
+
+Q 54 | cs | Compiler Design & Software Engineering
+In a compiler, which phase is responsible for identifying the token types from the source program's stream of characters?
+(1) Syntax Analysis
+(2) Semantic Analysis
+(3) Lexical Analysis
+(4) Intermediate Code Generation
+= 3
+~ The lexical analyser (scanner) reads the character stream, groups characters into lexemes and classifies them as tokens such as keywords, identifiers and operators.
+
+Q 55 | cs | Compiler Design & Software Engineering
+Which of the following statements is TRUE regarding LL(1) grammars?
+(1) A grammar with left recursion can be LL(1).
+(2) Every LL(1) grammar is also LR(1).
+(3) LL(1) parsers are bottom-up parsers.
+(4) Ambiguous grammars can be LL(1).
+= 2
+~ LL(1) ⊂ LR(1): every LL(1) grammar is LR(1); left-recursive and ambiguous grammars are never LL(1), and LL(1) parsing is top-down.
+
+Q 56 | cs | Compiler Design & Software Engineering
+In Syntax Directed Translation (SDT), an attribute is called "inherited" if its value at a node in the parse tree is defined in terms of attributes at:
+(1) Its children only.
+(2) Its parent and/or its siblings.
+(3) Its left child only.
+(4) Its descendants only.
+= 2
+~ An inherited attribute gets its value from the parent and/or sibling nodes, while a synthesized attribute is computed from the node's children.
+
+Q 57 | cs | Compiler Design & Software Engineering
+Which of the following intermediate code representations is typically used to represent expressions where each instruction has at most three operands?
+(1) Postfix Notation
+(2) Syntax Trees
+(3) Three Address Code
+(4) Directed Acyclic Graph
+= 3
+~ Three-address code has instructions of the form x = y op z, using at most three addresses (two operands and a result).
+
+Q 58 | cs | Compiler Design & Software Engineering
+In the context of code optimization, "Loop Invariant Code Motion" refers to:
+(1) Removing loops that never execute.
+(2) Moving computations that yield the same result regardless of the loop iteration outside the loop.
+(3) Replacing expensive operations with cheaper ones inside a loop.
+(4) Combining two loops into a single loop.
+= 2
+~ Loop-invariant code motion moves computations whose value does not change from one iteration to the next out of the loop, so they run once; option 3 is strength reduction and option 4 is loop fusion.
+
+Q 59 | cs | Compiler Design & Software Engineering
+A handle in a bottom-up parser is a substring that matches the right-hand side of a production and whose reduction represents:
+(1) The next step in a derivation.
+(2) One step in the reverse of a rightmost derivation.
+(3) The leftmost leaf of the parse tree.
+(4) A terminal symbol to be shifted.
+= 2
+~ A shift-reduce parser builds a rightmost derivation in reverse, and reducing a handle to its left-hand side undoes exactly one step of that rightmost derivation.
+
+Q 60 | cs | Compiler Design & Software Engineering
+Which phase of a compiler checks variable declaration?
+(1) Lexical
+(2) Syntax
+(3) Semantic
+(4) Code generation
+= 3
+~ Checking that variables are declared before use, and type checking, need context that a context-free grammar cannot express, so they happen in semantic analysis using the symbol table.
+
+Q 61 | cs | Operating Systems
+A system has 4 redundant units of a resource. There are 3 processes, each requiring 2 units of the resource. Which of the following is TRUE?
+(1) Deadlock is certain to occur.
+(2) Deadlock can never occur.
+(3) Deadlock occurs only if all processes request resources at the same time.
+(4) The system is in an unsafe state.
+= 2
+~ In the worst case each of the 3 processes holds 1 unit (3 units used), and the 4th unit lets one process finish and release its units; deadlock is impossible whenever units ≥ n(k−1)+1 = 3(2−1)+1 = 4.
+
+Q 62 | cs | Operating Systems
+"Belady's Anomaly" refers to the phenomenon where the page fault rate increases as the number of allocated page frames increases. This is observed in which page replacement algorithm?
+(1) Optimal (OPT)
+(2) Least Recently Used (LRU)
+(3) First-In-First-Out (FIFO)
+(4) Stack-based algorithms
+= 3
+~ FIFO is not a stack algorithm, so adding frames can increase faults (e.g. reference string 1,2,3,4,1,2,5,1,2,3,4,5 gives 9 faults with 3 frames but 10 with 4); OPT and LRU are stack algorithms and never show the anomaly.
+
+Q 63 | cs | Computer Organisation & Digital Logic
+In an I/O system, "Direct Memory Access (DMA)" is used to:
+(1) Allow the CPU to execute I/O instructions faster.
+(2) Transfer data between I/O devices and memory without continuous CPU intervention.
+(3) Synchronize the speeds of the CPU and the disk.
+(4) Prevent deadlocks in peripheral devices.
+= 2
+~ A DMA controller takes over the bus and moves a whole block between the device and main memory, interrupting the CPU only when the transfer is complete, so the CPU is free during the transfer.
+
+Q 64 | cs | Programming & Data Structures
+Consider the following C function:
+int fun(int n){
+    if (n == 0)
+        return 0;
+    else
+        return n + fun(n - 1);
+}
+What does the function fun(4) return?
+(1) 4
+(2) 10
+(3) 24
+(4) 16
+= 2
+~ fun(n) returns the sum 1+2+…+n, so fun(4) = 4 + 3 + 2 + 1 + 0 = 10.
+
+Q 65 | cs | Operating Systems
+Three processes arrive at time 0 with burst times 5, 3, and 1 unit respectively. The scheduler always selects the process with the smallest burst time next. The order of execution will be?
+(1) 5 → 3 → 1
+(2) 1 → 3 → 5
+(3) 3 → 1 → 5
+(4) 1 → 5 → 3
+= 2
+~ This is Shortest Job First; with all processes present at time 0 they run in increasing order of burst time: 1, then 3, then 5.
+
+Q 66 | cs | Operating Systems
+Which memory technique creates the illusion of larger memory?
+(1) Virtual memory
+(2) Cache
+(3) Register
+(4) Buffer
+= 1
+~ Virtual memory uses secondary storage (paging/swapping) to give each process an address space larger than the physical RAM actually available.
+
+Q 67 | cs | Operating Systems
+What is the "Thrashing" phenomenon in virtual memory systems?
+(1) High CPU utilization due to heavy process loads.
+(2) Excessive paging activity where the system spends more time swapping than executing.
+(3) Frequent disk crashes due to high read/write speeds.
+(4) Corruption of the page table by a malicious process.
+= 2
+~ When processes do not have enough frames for their working sets, page faults occur continuously and the system spends most of its time paging, so CPU utilization actually drops.
+
+Q 68 | cs | Operating Systems
+What is the main purpose of a Translation Lookaside Buffer (TLB)?
+(1) To increase the size of physical memory.
+(2) To reduce the effective memory access time for virtual-to-physical address translation.
+(3) To store frequently used files for faster I/O.
+(4) To manage the CPU registers during a context switch.
+= 2
+~ The TLB is a small fast associative cache of recent page-table entries; a TLB hit avoids the extra memory access to the page table, lowering the effective access time.
+
+Q 69 | cs | Operating Systems
+Which of the following is a solution to the "Critical Section Problem" that satisfies mutual exclusion, progress, and bounded waiting?
+(1) Peterson's Solution
+(2) Test-and-Set Lock (hardware-only)
+(3) Busy Waiting
+(4) Shared Memory without synchronization
+= 1
+~ Peterson's two-process algorithm, using the flag[] array and the turn variable, guarantees mutual exclusion, progress and bounded waiting; a plain test-and-set lock does not guarantee bounded waiting, and the other options are not solutions.
+
+Q 70 | cs | Operating Systems
+Which of the following transitions is NOT possible in a standard process state transition diagram?
+(1) Running → Ready
+(2) Ready → Running
+(3) Blocked → Running
+(4) Running → Blocked
+= 3
+~ When the awaited event occurs, a blocked (waiting) process moves to the Ready queue, and only the scheduler can move it from Ready to Running, so Blocked → Running directly is not allowed.
+
+Q 71 | cs | Databases
+An ER model contains:
+• Student with attributes: StudentID, Name, Age
+• Course with attributes: CourseID, Title
+• A many-to-many relationship Enrols between Student and Course, with attribute Grade
+In the relational design, a separate table is needed to capture the relationship and its attribute. The correct schema design is?
+(1) The Enrols relationship can be represented as a table with columns: StudentID, CourseID, Grade only, with no foreign keys
+(2) The relational schema will have three tables: Student, Course, Enrols, where Enrols includes StudentID and CourseID as foreign keys referencing Student and Course
+(3) The relational schema can merge Enrols into Student table without violating normalization
+(4) The relational schema will have two tables only: Student and Course, since Enrols is many-to-many and does not require a separate table
+= 2
+~ A many-to-many relationship maps to its own table holding the primary keys of both entities as foreign keys (together forming its key) plus the relationship attribute Grade, giving three tables.
+
+Q 72 | cs | Databases
+Which of the following relational algebra operations is equivalent to a Cartesian product followed by a selection (sigma)?
+(1) Natural Join
+(2) Theta Join
+(3) Outer Join
+(4) Intersection
+= 2
+~ By definition R ⋈θ S = σθ(R × S), i.e. a theta join is a Cartesian product followed by selection on condition θ.
+
+Q 73 | cs | Databases
+A relation R is in 3NF if every non-prime attribute of R is:
+(1) Partially dependent on the primary key.
+(2) Non-transitively dependent on every candidate key.
+(3) Functionally dependent on a non-key attribute.
+(4) Multi-valued.
+= 2
+~ 3NF requires the relation to be in 2NF and every non-prime attribute to depend on each candidate key directly, not transitively through another non-key attribute.
+
+Q 74 | cs | Databases
+A database designer is refining a relation that has a composite primary key. Some non-key attributes depend only on part of this key, leading to redundancy. Removing such dependencies ensures the relation satisfies a higher normal form. The correct statement describing this transformation is_____.
+(1) First Normal Form (1NF) allows repeating groups and multi-valued attributes
+(2) Second Normal Form (2NF) eliminates partial dependencies on a composite key
+(3) Third Normal Form (3NF) allows transitive dependencies
+(4) Boyce-Codd Normal Form (BCNF) is weaker than 3NF
+= 2
+~ Dependence of a non-key attribute on only part of a composite key is a partial dependency, and removing it moves the relation from 1NF to 2NF; the other statements are false (1NF forbids repeating groups, 3NF forbids transitive dependencies, BCNF is stronger than 3NF).
+
+Q 75 | cs | Databases
+A relation R(A, B, C) has the following functional dependencies:
+A → B, B → C
+If attribute A is known, the value of C can be determined due to?
+(1) Partial dependency
+(2) Transitive dependency
+(3) Multivalued dependency
+(4) Trivial dependency
+= 2
+~ From A → B and B → C, the transitivity axiom gives A → C, so C is determined by A through B; this is a transitive dependency.
+
+Q 76 | cs | Databases
+Two transactions operate on the same data item:
+• T₁: Read(X), Write(X)
+• T₂: Read(X), Write(X)
+If both execute without proper control, the system may face?
+(1) Deadlock
+(2) Lost update problem
+(3) Starvation
+(4) Thrashing
+= 2
+~ If both read the same old value of X and then each writes, the second write overwrites the first, so one transaction's update is lost.
+
+Q 77 | cs | Databases
+What is the primary difference between a B-tree and a B+ tree?
+(1) B-trees have a higher fill factor.
+(2) B+ trees store data pointers only in the leaf nodes.
+(3) B-trees do not allow duplicate keys.
+(4) B+ trees cannot be used for primary indexing.
+= 2
+~ In a B+ tree internal nodes hold only keys for navigation and all record pointers sit in the leaves (which are linked for sequential access), whereas a B-tree keeps data pointers in internal nodes too.
+
+Q 78 | cs | Databases
+Which of the following is a conflict-serializable schedule?
+(1) One that is equivalent to some serial schedule.
+(2) One that uses only shared locks.
+(3) One that results in a deadlock.
+(4) One where all write operations occur at the end.
+= 1
+~ A schedule is conflict-serializable if, by swapping non-conflicting adjacent operations, it can be turned into (is conflict-equivalent to) some serial schedule, i.e. its precedence graph is acyclic.
+
+Q 79 | cs | Databases
+Two transactions execute concurrently, but their results are the same as if they were executed one after another. This property is called?
+(1) Atomicity
+(2) Durability
+(3) Consistency
+(4) Serializability
+= 4
+~ A concurrent schedule whose effect equals that of some serial execution of the transactions is called serializable.
+
+Q 80 | cs | Databases
+A file is stored such that records are placed in no particular order, and searching requires scanning the entire file. This organization is known as
+(1) Sequential file organization
+(2) Indexed file organization
+(3) Heap file organization
+(4) Clustered file organization
+= 3
+~ In a heap (unordered/pile) file, new records are placed wherever there is space, so a search needs a linear scan of the whole file.
+
+Q 81 | cs | Compiler Design & Software Engineering
+A development team conducts interviews, observations, and questionnaires before starting system design. The goal is to understand user expectations, constraints, and workflows. This activity primarily supports?
+(1) Requirement elicitation
+(2) Coding phase
+(3) Testing phase
+(4) Deployment
+= 1
+~ Interviews, observation and questionnaires are standard techniques for gathering (eliciting) requirements from stakeholders before design begins.
+
+Q 82 | cs | Compiler Design & Software Engineering
+Software project management involves multiple activities carried out throughout the project lifecycle, including planning, execution, and post-delivery support. Select the statement that correctly reflects this concept?
+(1) Project planning is only concerned with coding and testing schedules.
+(2) Effective project management includes estimating resources, scheduling tasks, and monitoring progress.
+(3) Risk management is not part of project management.
+(4) Project management continues through maintenance and support, even after software delivery.
+= 4
+~ The stem stresses that management spans the whole lifecycle including post-delivery support, which option 4 states; option 2 is also a true statement in general, so the question is ambiguous, but the official key gives option 4 as the one matching the concept described.
+
+Q 83 | cs | Compiler Design & Software Engineering
+During software development, the implementation phase focuses on transforming system design into an executable system. Select the activity that belongs to this phase?
+(1) Coding modules, integrating them, and testing the system.
+(2) Gathering requirements from users and analysing them.
+(3) Writing marketing materials for the software product.
+(4) Conducting post-deployment user training only.
+= 1
+~ Turning the design into a working system means writing the code for the modules, integrating them and testing; requirement gathering comes earlier and training/marketing are outside this phase.
+
+Q 84 | cs | Compiler Design & Software Engineering
+Which of the following statement about a Data Flow Diagram (DFD) is true?
+(1) A DFD represents the physical implementation of a system.
+(2) A DFD shows how data moves through a system, including processes, data stores, and external entities.
+(3) A DFD is used to write source code directly.
+(4) A DFD ignores the flow of data and focuses only on user interface design.
+= 2
+~ A DFD is a logical model built from processes, data flows, data stores and external entities (terminators), showing how data moves through the system rather than how it is implemented.
+
+Q 85 | cs | Compiler Design & Software Engineering
+A software application has been in use for two years. Users report that some features are not working as expected, and there are minor bugs that need fixing. The development team also wants to add a new reporting feature based on recent user requests. Which type(s) of software maintenance does this scenario involve?
+(1) Corrective maintenance only.
+(2) Adaptive maintenance only.
+(3) Both corrective and perfective maintenance.
+(4) Preventive maintenance only.
+= 3
+~ Fixing bugs and malfunctioning features is corrective maintenance, while adding a new feature requested by users is perfective maintenance, so both are involved.
+
+Q 86 | cs | Compiler Design & Software Engineering
+The "Cyclomatic Complexity" of a software module is primarily used to estimate:
+(1) The number of lines of code (LOC).
+(2) The number of linearly independent paths through the source code.
+(3) The total memory consumption of the module.
+(4) The time required for integration testing.
+= 2
+~ McCabe's cyclomatic complexity V(G) = E − N + 2P (or decisions + 1) equals the number of linearly independent paths in the control-flow graph, which gives the minimum number of basis-path test cases.
+
+Q 87 | cs | Compiler Design & Software Engineering
+A software project follows a spiral model for development. Which of the following statements is true about the spiral model compared to the traditional waterfall model?
+(1) The spiral model eliminates the need for risk analysis because all requirements are known upfront.
+(2) The spiral model allows iterative refinement of the system through multiple loops, incorporating risk assessment at each iteration.
+(3) In the spiral model, testing is performed only at the end, similar to the waterfall model.
+(4) The spiral model is suitable only for small projects with well-understood requirement.
+= 2
+~ Boehm's spiral model develops the system in repeated loops (planning, risk analysis, engineering, evaluation), with explicit risk assessment in every loop, and is suited to large, risky projects.
+
+Q 88 | cs | Compiler Design & Software Engineering
+Software testing plays a crucial role in ensuring reliability and correctness at different stages of development. Select the statement that correctly represents this role?
+(1) Software testing is only done after the software is fully implemented.
+(2) Unit testing verifies individual modules or components for correctness.
+(3) System testing tests only the hardware components of the system.
+(4) Testing is essential to identify defects and ensure software quality, even if the software is well-designed.
+= 4
+~ Even a well-designed system can contain defects, so testing is needed to find them and assure quality, which is the general role the stem describes; option 2 is also a true statement about unit testing, so the question is ambiguous, but the official key gives option 4.
+
+Q 89 | cs | Compiler Design & Software Engineering
+Cohesion is a measure of how strongly related the functions within a single module are. Which level of cohesion is considered the most desirable?
+(1) Coincidental cohesion
+(2) Logical cohesion
+(3) Functional cohesion
+(4) Procedural cohesion
+= 3
+~ Functional cohesion, where every element of the module contributes to one single well-defined task, is the highest and most desirable level; coincidental cohesion is the worst.
+
+Q 90 | cs | Compiler Design & Software Engineering
+Which testing technique focuses on exercising the internal logic, control flow, and data structures of a software module?
+(1) Black Box Testing
+(2) White Box Testing
+(3) Regression Testing
+(4) Beta Testing
+= 2
+~ White-box (structural/glass-box) testing designs test cases from the code itself, covering statements, branches, paths and internal data structures, unlike black-box testing which uses only the specification.
+
+Q 91 | cs | Compiler Design & Software Engineering
+Software coupling is a measure of the degree of interdependence between modules. Which of the following is the most desirable (best) type of coupling?
+(1) Content coupling
+(2) Control coupling
+(3) Data coupling
+(4) External coupling
+= 3
+~ Low coupling is desirable; in data coupling modules share only the elementary data passed as parameters, which is the loosest of the listed types, while control, external and especially content coupling create stronger dependencies.
+
+Q 92 | cs | Compiler Design & Software Engineering
+Which software process model is most appropriate for projects with poorly defined requirements that are expected to evolve significantly over time?
+(1) Waterfall Model
+(2) Iterative Prototyping
+(3) V-Model
+(4) Incremental Model
+= 2
+~ When requirements are unclear, iterative prototyping lets users try early versions and give feedback so the requirements can be refined repeatedly; Waterfall and the V-Model assume fixed requirements up front.
+
+Q 93 | cs | Compiler Design & Software Engineering
+In project management, the "Critical Path" in a PERT/CPM chart represents:
+(1) The shortest sequence of tasks in the project.
+(2) The path with the maximum slack/float.
+(3) The longest path of planned activities to the end of the project.
+(4) The path containing only non-essential tasks.
+= 3
+~ The critical path is the longest chain of dependent activities from start to finish; it fixes the minimum project duration and its activities have zero slack, so any delay on it delays the whole project.
+
+Q 94 | cs | Databases
+In a relational schema, a "Foreign Key" is used to enforce
+(1) Entity Integrity
+(2) Referential Integrity
+(3) Domain Integrity
+(4) Check Constraints
+= 2
+~ A foreign key requires that its value either matches a primary-key value in the referenced table or is null, which is exactly referential integrity; entity integrity is enforced by the primary key.
+
+Q 95 | cs | Computer Networks
+A developer is designing a network application. She needs reliable delivery of messages with error checking, sequencing, and acknowledgment, but another part of her application needs fast transmission of data without delay, and occasional data loss is acceptable. Identify the protocols should she use for the above two cases?
+(1) Use TCP for reliable delivery, and UDP for fast, unreliable transmission.
+(2) Use UDP for reliable delivery, and TCP for fast, unreliable transmission.
+(3) Use TCP for both reliable and fast transmission.
+(4) Use UDP for both cases because it's faster than TCP.
+= 1
+~ TCP is connection-oriented and provides sequencing, acknowledgments and retransmission for reliable delivery, while UDP is connectionless with low overhead and no retransmission, suiting fast delivery where some loss is tolerable.
+
+Q 96 | cs | Computer Networks
+A network uses a routing protocol where each router periodically shares its entire routing table with its immediate neighbours. Over time, the network experiences issues like slow convergence and routing loops (count-to-infinity problem). Determine the routing algorithm, which is most likely being used in this network.
+(1) Link State Routing
+(2) Distance Vector Routing
+(3) Flooding Algorithm
+(4) Hierarchical Routing
+= 2
+~ In distance vector routing (e.g. RIP) each router periodically sends its whole distance table to its neighbours only, and this neighbour-only exchange causes slow convergence and the count-to-infinity problem.
+
+Q 97 | cs | Computer Networks
+A user is using an encryption system where a pair of keys is generated. One key is shared publicly, while the other key is kept secret by the owner and is used to decrypt messages or create digital signatures. Which key is being described?
+(1) Public Key
+(2) Session key
+(3) Private key
+(4) Shared key
+= 3
+~ In asymmetric cryptography the key kept secret by its owner is the private key; it decrypts messages encrypted with the matching public key and is used to sign data.
+
+Q 98 | cs | Computer Networks
+Which application layer protocol is used to retrieve emails from a remote server to a local client?
+(1) SMTP
+(2) POP3
+(3) SNMP
+(4) FTP
+= 2
+~ POP3 is a mail access protocol that downloads messages from the mail server to the client; SMTP is used to send/push mail, SNMP manages network devices and FTP transfers files.
+
+Q 99 | cs | Computer Networks
+A "Digital Signature" provides which of the following security services?
+(1) Confidentiality and Privacy
+(2) Authentication and Non-repudiation
+(3) Availability and Auditing
+(4) Encryption and Compression
+= 2
+~ A digital signature is made with the sender's private key and checked with their public key, so it proves who sent the message (authentication, plus integrity) and the sender cannot later deny sending it (non-repudiation); it does not hide the content.
+
+Q 100 | cs | Computer Networks
+In Public Key Cryptography (RSA), if 'A' wants to send a confidential message to 'B', 'A' should encrypt the message using:
+(1) A's Private Key
+(2) A's Public Key
+(3) B's Public Key
+(4) B's Private Key
+= 3
+~ For confidentiality the message is encrypted with the receiver's public key, so only B, who holds the matching private key, can decrypt it.
+
+Q 101 | cs | Computer Networks
+What is the size of the total address space in IPv4?
+(1) 2¹²⁸
+(2) 2³²
+(3) 2⁶⁴
+(4) 2⁴⁸
+= 2
+~ An IPv4 address is 32 bits long, so there are 2³² (about 4.3 billion) possible addresses; 2¹²⁸ is the IPv6 address space and 48 bits is a MAC address length.
+
+Q 102 | cs | Computer Networks
+Which routing algorithm requires each router to inform all other routers in the network about its entire set of links and their current costs?
+(1) Distance Vector Routing
+(2) Link State Routing
+(3) Path Vector Routing
+(4) Flooding
+= 2
+~ In link state routing (e.g. OSPF) every router floods link-state packets describing its directly connected links and their costs to all routers, so each builds the full topology and runs Dijkstra's algorithm.
+
+Q 103 | cs | Computer Networks
+In the ISO/OSI reference model, which layer is responsible for dialog control, token management, and synchronization?
+(1) Presentation Layer
+(2) Session Layer
+(3) Transport Layer
+(4) Data Link Layer
+= 2
+~ The session layer (layer 5) establishes and manages sessions, controlling whose turn it is to talk (dialog control and token management) and inserting checkpoints for synchronization.
+
+Q 104 | cs | Computer Networks
+A web developer is creating a webpage where:
+• A heading is displayed at the top
+• A paragraph of text follows
+• A link is provided to navigate to another webpage
+Which of the following HTML code snippets correctly represents this structure?
+(1) <head> <h1> Title </h1> </head> <body> <p> Text </p><a href="page.html"> Link </a> </body>
+(2) <html> <h1> Title </h1> <p> Text </p> <a> Link </a> </html>
+(3) <html> <body> <h1> Title </h1> <p> Text</p> <a href="page.html"> Link </a> </body> </html>
+(4) <html> <title> Title </title> <p> Text </p> <link> page.html </link> </html>
+= 3
+~ Visible content (h1 heading, p paragraph) belongs inside <body> within <html>, and a hyperlink needs <a> with an href attribute; option 1 puts the heading in <head> and lacks <html>, option 2 has no href, and <title>/<link> in option 4 are not a visible heading or hyperlink.
+
+Q 105 | cs | Computer Networks
+A developer is creating a data file to store structured information about books. The file must be self-descriptive, allow custom tags, and ensure that all tags are properly nested and closed. Which of the following XML snippets is well formed?
+(1) <book><title>XML Guide<title><author>John</author></book>
+(2) <book><title>XML Guide</title><author>John</author></book>
+(3) <book><title>XML Guide</author><author>John</title></book>
+(4) <book><title>XML Guide</title><author>John</book>
+= 2
+~ Only option 2 closes every element in the correct nested order; option 1 never closes <title>, option 3 closes tags that do not match the open ones, and option 4 leaves <author> unclosed.
+
+Q 106 | cs | Computer Networks
+A user opens a web browser and requests a webpage. The request is sent to a remote machine, which processes the request and sends back the webpage content. In this scenario, which of the following correctly identifies the client and server roles?
+(1) The web browser is the server, and the remote machine is the client.
+(2) Both the web browser and remote machine act as servers.
+(3) The web browser is the client, and the remote machine is the server.
+(4) Both the web browser and remote machine act as clients.
+= 3
+~ The client is the side that sends the request (the browser) and the server is the side that processes it and returns the response (the remote machine).
+
+Q 107 | cs | Computer Networks
+In a client-server system, a company deploys a database application where multiple users send requests to access and update data stored in a centralized system. The system ensures that all users get consistent and updated information. Which of the following best describes the advantages of this client-server architecture?
+(1) Clients performs all processing without relying on the server.
+(2) No network is required for communication between clients and server.
+(3) Centralized control of data ensures consistency and easier management.
+(4) Data is stored separately on each client, improving redundancy.
+= 3
+~ Because the data lives on a central server, every client sees the same up-to-date copy and administration, backup and security are handled in one place, which is the main advantage described.
+
+Q 108 | cs | Computer Networks
+In the context of the Client-Server model, which HTTP response status code indicates that the requested resource was not found on the server?
+(1) 200
+(2) 302
+(3) 404
+(4) 500
+= 3
+~ HTTP 404 means Not Found; 200 is OK, 302 is a temporary redirect (Found) and 500 is an internal server error.
+
+Q 109 | cs | Computer Networks
+What is the primary purpose of the XML Document Type Definition (DTD)?
+(1) To style the XML document for browser display.
+(2) To define the legal building blocks and structure of an XML document.
+(3) To compress the XML data for faster transmission.
+(4) To convert XML data into a relational database format.
+= 2
+~ A DTD declares which elements and attributes are allowed and how they may be nested, so an XML document can be validated against that structure; styling is done by CSS/XSL instead.
+
+Q 110 | cs | Computer Networks
+In a Client-Server computing model, "Stateful" servers are characterized by:
+(1) Keeping track of the status of client interactions across multiple requests.
+(2) Treating each request as an independent transaction with no context.
+(3) Storing all client data only on the client-side machine.
+(4) Using only UDP for communication to increase speed.
+= 1
+~ A stateful server remembers session information about each client between requests, whereas a stateless server (option 2) treats every request independently.
+
+Q 111 | cs | Engineering Mathematics
+Let A, B be two events of a sample space such that P(A) = 1/4, P(A|B) = 1/4, P(B|A) = 1/2. Then, P(Ā|B) = ____ , where Ā is the complement of A.
+(1) 2/3
+(2) 1/3
+(3) 3/4
+(4) 1/4
+= 3
+~ Given B, the events A and Ā are complementary, so P(Ā|B) = 1 − P(A|B) = 1 − 1/4 = 3/4.
+
+Q 112 | cs | Engineering Mathematics
+Let 1 < a < 7 and b > 7. If both mean and median of the data set {1, 7, −7, a, b} are equal to 4, then the value of b is _____
+(1) 20
+(2) 15
+(3) −1
+(4) 5
+= 2
+~ Sorted, the data are −7, 1, a, 7, b, so the median is a = 4; then the mean (1 + 7 − 7 + 4 + b)/5 = 4 gives 5 + b = 20, so b = 15.
+
+Q 113 | cs | Discrete Mathematics & Theory of Computation
+Let G = ℝ* × ℝ, where ℝ is the set of all real numbers and ℝ* = ℝ − {0}. Define an operation o on G as (a, b) o (c, d) = (ac, bc + d). Then, the identity element of the group (G, o) is _____
+(1) (0,0)
+(2) (0,1)
+(3) (1,0)
+(4) (1,1)
+= 3
+~ We need (a, b) o (e, f) = (ae, be + f) = (a, b) for all (a, b), giving e = 1 and f = 0; check: (1, 0) o (c, d) = (c, 0·c + d) = (c, d), so (1, 0) is the identity.
+
+Q 114 | cs | Discrete Mathematics & Theory of Computation
+In a Boolean algebra theorem which of the following is TRUE? (x′ denotes the complement of x)
+(1) x + (x·y) = y
+(2) x·(x + y) = y
+(3) (x ∧ y) ∨ x′ ∨ y′ = 1
+(4) (x ∨ y) ∧ ((x ∧ y′) ∨ y)′ = 0
+= 3
+~ By De Morgan x′ ∨ y′ = (x ∧ y)′, so option 3 is (x ∧ y) ∨ (x ∧ y)′ = 1, which is true; options 1 and 2 are absorption laws that actually equal x. Note, however, that option 4 also simplifies to an identity, since (x ∧ y′) ∨ y = x ∨ y and (x ∨ y) ∧ (x ∨ y)′ = 0, so the question as printed has two true options; the official key gives option 3.
+
+Q 115 | cs | Discrete Mathematics & Theory of Computation
+Define two relations σ₁ and σ₂ on the set of all real numbers ℝ as follows:
+a σ₁ b ⇔ a − b is a rational number
+a σ₂ b ⇔ a − b is an integer
+Which one of the following is correct?
+(1) Both σ₁ and σ₂ are equivalence relations
+(2) Neither σ₁ nor σ₂ is an equivalence relation
+(3) σ₁ is an equivalence relation, but σ₂ is not an equivalence relation
+(4) σ₁ is not an equivalence relation, but σ₂ is an equivalence relation
+= 1
+~ Both are reflexive (a − a = 0 is rational and an integer), symmetric (b − a = −(a − b)) and transitive (a − c = (a − b) + (b − c), and sums of rationals or of integers stay rational or integer), so both are equivalence relations.
+
+Q 116 | cs | Engineering Mathematics
+Consider the following system of equations
+x + 3y + 2z = 1
+2x + 2y − 3z = 1
+4x + 4y − 6z = 2
+2x + 5y + 2z = 1
+The value of y² + z² is _______
+(1) 34
+(2) 41
+(3) 25
+(4) 18
+= 1
+~ The third equation is twice the second; subtracting the first from the fourth gives x + 2y = 0, so x = −2y, then the first gives y + 2z = 1 and the second gives −2y − 3z = 1, solving to z = 3, y = −5 (x = 10), hence y² + z² = 25 + 9 = 34.
+
+Q 117 | cs | Engineering Mathematics
+With the initial guess of x₀ = 1, x₁ = 2, the first iteration value using secant method for f(x) = x² + 5x + 4 will be _____
+(1) 0.5
+(2) −0.25
+(3) −0.75
+(4) −0.5
+= 2
+~ f(1) = 10 and f(2) = 18, so x₂ = x₁ − f(x₁)(x₁ − x₀)/(f(x₁) − f(x₀)) = 2 − 18·1/8 = 2 − 2.25 = −0.25.
+
+Q 118 | cs | Engineering Mathematics
+Let f(x) = x³ − x − 2. Using the bisection method on the interval [1, 2]. How many iterations are required to approximate a root correct to two decimal places?
+(1) 5
+(2) 6
+(3) 7
+(4) 8
+= 4
+~ After n bisections the error is at most (2 − 1)/2ⁿ, and two-decimal accuracy needs this below 0.005, i.e. 2ⁿ > 200; since 2⁷ = 128 and 2⁸ = 256, n = 8 iterations are needed.
+
+Q 119 | cs | Engineering Mathematics
+Consider the function f(x, y) = (x − 2)²(y + 3). Then
+(1) (2,−3) is not a stationary point of f.
+(2) f has a local minimum at (2,−3)
+(3) f has a local maximum at (2,−3)
+(4) f has neither a local maximum nor a local minimum at (2,−3)
+= 4
+~ fₓ = 2(x − 2)(y + 3) and f_y = (x − 2)² both vanish at (2, −3), so it is stationary, but f(2, −3) = 0 while near it f > 0 for y > −3 and f < 0 for y < −3 (x ≠ 2), so it is neither a maximum nor a minimum.
+
+Q 120 | cs | Engineering Mathematics
+The value of the improper integral ∫₀¹ 1/(4√(1 − x)) dx is equal to ______
+(1) 4
+(2) 1/4
+(3) 1/2
+(4) ∞
+= 3
+~ An antiderivative is −(1/2)√(1 − x), so the integral equals [−(1/2)√(1 − x)] from 0 to 1 = 0 − (−1/2) = 1/2; it converges despite the singularity at x = 1.

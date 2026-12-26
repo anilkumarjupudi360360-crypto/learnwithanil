@@ -1,0 +1,1103 @@
+# AP PGECET 2026 (APSCHE, conducted by Andhra University), Mechanical Engineering, 29 April 2026, Shift 2: APSCHE's Master Question Paper with Preliminary Key (cets.apsche.ap.gov.in); the option marked correct there is the answer. Q1-120, all Mechanical Engineering.
+
+Q 1 | me | Thermodynamics & Heat Transfer
+Consider an ideal vapour compression refrigeration cycle working on R-134a refrigerant. The COP of the cycle is 10 and the refrigeration capacity is 150 kJ/kg. The heat rejected by the refrigerant in the condenser is ______ kJ/kg
+(1) 165
+(2) 148
+(3) 126
+(4) 137
+= 1
+~ Compressor work = refrigerating effect/COP = 150/10 = 15 kJ/kg, so the condenser rejects 150 + 15 = 165 kJ/kg.
+
+Q 2 | me | Theory of Machines & Machine Design
+The critical speed of a rotating shaft depends on
+(1) Mass and stiffness
+(2) Mass and eccentricity
+(3) Stiffness and eccentricity
+(4) Mass, stiffness and eccentricity
+= 4
+~ The official key gives mass, stiffness and eccentricity; however, the critical speed ωc = √(k/m) depends only on mass and stiffness (eccentricity only sets the whirl amplitude), so option (1) looks more correct and the key is doubtful.
+
+Q 3 | me | Engineering Mechanics & Strength of Materials
+What happens to the total potential energy of a system if the external work done by applied loads is greater than the increase in internal strain energy?
+(1) The total potential energy decreases
+(2) The system is in unstable equilibrium
+(3) The material has exceeded its yield point
+(4) The system reaches a higher energy state
+= 1
+~ Total potential energy Π = U − W (strain energy minus work of external loads); if the work done exceeds the gain in strain energy, ΔΠ = ΔU − ΔW is negative, so Π decreases.
+
+Q 4 | me | Engineering Mechanics & Strength of Materials
+The truss which follows the law n = ______ is known as simple truss
+(1) n = 2j + 3
+(2) n = 2j − 3
+(3) n = 3j + 2
+(4) n = 3j − 2
+= 2
+~ A simple (perfect) plane truss has just enough members for stability: number of members n = 2j − 3, where j is the number of joints.
+
+Q 5 | me | Engineering Mechanics & Strength of Materials
+A solid uniform metal bar of diameter D and length L is hanging vertically from its upper end. The elongation of the bar due to self-weight is
+(1) Proportional to L and inversely proportional to D²
+(2) Proportional to L² and inversely proportional to D²
+(3) Proportional to L and independent to D
+(4) Proportional to D and inversely proportional to L²
+= 1
+~ The official key gives option (1), but the elongation under self-weight is δ = ρgL²/(2E) (equivalently WL/(2AE) with W = ρgAL), which is proportional to L² and independent of D; none of the options matches exactly and the key is doubtful (it holds only if the total weight W is treated as a fixed load, δ = WL/(2AE) ∝ L/D²).
+
+Q 6 | me | Manufacturing & Industrial Engineering
+Which of the following is NOT a characteristic of a transportation problem?
+(1) Supply and demand constraints
+(2) Minimization of transportation cost
+(3) Assignment of tasks to agents
+(4) Distribution of goods from sources to destinations
+= 3
+~ A transportation problem distributes goods from sources to destinations at minimum cost subject to supply and demand constraints; assigning tasks to agents one-to-one is the separate assignment problem.
+
+Q 7 | me | Fluid Mechanics & Turbomachinery
+Determine the atmospheric pressure at a location where the barometric reading is 700 mmHg and the gravitational acceleration is g = 10 m/s². Assume the mercury density is 14000 kg/m³.
+(1) 200 kPa
+(2) 100 kPa
+(3) 98 kPa
+(4) 101.03 kPa
+= 3
+~ p = ρgh = 14000 × 10 × 0.700 = 98000 Pa = 98 kPa.
+
+Q 8 | me | Fluid Mechanics & Turbomachinery
+The control volume approach in fluid mechanics is primarily used to analyse:
+(1) Fluid properties at a point
+(2) Fluid flow across a defined region
+(3) Molecular interactions in fluids
+(4) Surface tension effects
+= 2
+~ A control volume is a fixed region in space through whose boundaries fluid flows; mass, momentum and energy balances are applied to the flow crossing that defined region.
+
+Q 9 | me | Thermodynamics & Heat Transfer
+Which of the following processes is an example of an isothermal process?
+(1) A gas expanding with no heat exchange and increasing temperature.
+(2) A gas expanding at constant temperature.
+(3) A gas compressed rapidly causing temperature to rise.
+(4) A gas heated at constant volume.
+= 2
+~ An isothermal process is by definition one at constant temperature; the other options describe adiabatic or constant-volume processes in which the temperature changes.
+
+Q 10 | me | Thermodynamics & Heat Transfer
+In a Diesel cycle, the parameter that affects efficiency in addition to compression ratio is
+(1) Cut-off ratio
+(2) Pressure ratio
+(3) Heat rejection
+(4) Mean effective pressure
+= 1
+~ η_Diesel = 1 − (1/r^(γ−1))·(ρ^γ − 1)/(γ(ρ − 1)), so besides compression ratio r it depends on the cut-off ratio ρ; a larger cut-off ratio lowers efficiency.
+
+Q 11 | me | Thermodynamics & Heat Transfer
+What happens to the entropy of a pure substance during a phase change at constant temperature and pressure?
+(1) It decreases.
+(2) It remains constant.
+(3) It increases.
+(4) It becomes zero.
+= 3
+~ During a phase change such as melting or evaporation, latent heat is absorbed at constant T, so Δs = h_fg/T > 0 and entropy increases (the key assumes heat is added, as in melting or boiling).
+
+Q 12 | me | Thermodynamics & Heat Transfer
+In free convection, which dimensionless number represents the ratio of buoyancy forces to viscous forces?
+(1) Reynolds Number
+(2) Grashof Number
+(3) Prandtl Number
+(4) Nusselt Number
+= 2
+~ The Grashof number Gr = gβΔTL³/ν² compares buoyancy to viscous forces and plays the role of Reynolds number in natural convection.
+
+Q 13 | me | Engineering Mechanics & Strength of Materials
+Angle of twist of a shaft of diameter 'd' is inversely proportional to
+(1) d
+(2) d²
+(3) d³
+(4) d⁴
+= 4
+~ θ = TL/(GJ) with polar moment J = πd⁴/32, so for a given torque and length the angle of twist varies as 1/d⁴.
+
+Q 14 | me | Engineering Mechanics & Strength of Materials
+The ratio of modulus of rigidity to modulus of elasticity for a Poisson's ratio of 1 would be
+(1) 0.5
+(2) 0.4
+(3) 0.25
+(4) 1
+= 3
+~ E = 2G(1 + ν), so G/E = 1/(2(1 + ν)) = 1/(2 × 2) = 0.25 (formally; real materials have ν ≤ 0.5).
+
+Q 15 | me | Manufacturing & Industrial Engineering
+A solid cylinder of diameter 100 mm and height 50 mm is forged between two frictionless flat dies to a height of 25 mm. The percentage change in diameter is
+(1) 0
+(2) 2.07
+(3) 20.7
+(4) 41.4
+= 4
+~ Volume is constant, so D²h is constant: D₂ = 100 × √(50/25) = 141.4 mm, an increase of 41.4%.
+
+Q 16 | me | Thermodynamics & Heat Transfer
+Which dimensionless number characterizes the ratio of convective to conductive heat transfer in a fluid?
+(1) Reynolds number
+(2) Prandtl number
+(3) Nusselt number
+(4) Grashof number
+= 3
+~ The Nusselt number Nu = hL/k is the ratio of convective heat transfer to pure conduction across the fluid layer.
+
+Q 17 | me | Thermodynamics & Heat Transfer
+For an air refrigeration cycle, COP improves when
+(1) Compressor exit temperature increases
+(2) Turbine exit temperature decreases
+(3) Refrigeration temperature increases
+(4) Heat rejection temperature increases
+= 2
+~ The official key gives "turbine exit temperature decreases" (a colder expander exit gives a larger refrigerating effect per kg); however, for the Bell–Coleman cycle COP = T₄/(T₃ − T₄) = 1/(rp^((γ−1)/γ) − 1), and a lower turbine exit temperature at fixed T₃ means a higher pressure ratio and a lower COP, so option (3) looks more defensible and the key is doubtful.
+
+Q 18 | me | Thermodynamics & Heat Transfer
+What is the main cause of irreversibility in thermodynamic processes?
+(1) Perfect insulation.
+(2) Friction and unrestrained expansion.
+(3) Slow, quasi-static changes.
+(4) Reversible heat transfer.
+= 2
+~ Dissipative effects such as friction and unrestrained (free) expansion generate entropy and make processes irreversible; quasi-static changes and reversible heat transfer are idealisations of reversible processes.
+
+Q 19 | me | Thermodynamics & Heat Transfer
+In a concentric tube counter flow heat exchanger, hot oil enters at 102 °C and leaves at 65 °C. Cold water enters at 25 °C and leaves at 42 °C.
+The log mean temperature difference (LMTD) is ______
+(1) 65.25 °C
+(2) 49.32 °C
+(3) 74.12 °C
+(4) 102.6 °C
+= 2
+~ For counter flow, ΔT₁ = 102 − 42 = 60 °C and ΔT₂ = 65 − 25 = 40 °C, so LMTD = (60 − 40)/ln(60/40) = 20/0.4055 ≈ 49.3 °C.
+
+Q 20 | me | Theory of Machines & Machine Design
+The criterion of static load carrying capacity is the permanent deformation of the parts of bearing. The limiting value of permanent deformation is
+(1) 0.001 of the ball diameter
+(2) 0.0001 of the ball diameter
+(3) 0.1 of the ball diameter
+(4) 0.01 of the ball diameter
+= 2
+~ The static load capacity of a rolling bearing is defined as the load producing a total permanent deformation of ball and race equal to 0.0001 times the ball diameter.
+
+Q 21 | me | Manufacturing & Industrial Engineering
+What is the primary purpose of forecasting in production planning?
+(1) To determine the exact number of employees needed
+(2) To predict future demand for products or services
+(3) To schedule daily work shifts
+(4) To control inventory costs
+= 2
+~ Forecasting estimates future demand, which is the input on which production, workforce and inventory plans are then built.
+
+Q 22 | me | Manufacturing & Industrial Engineering
+In rolling of metals, when reduction per pass is increased while all other conditions are kept constant, the required rolling force
+(1) decreases due to smaller contact length
+(2) Increases because deformation zone and strain work increase
+(3) Remains constant
+(4) Becomes zero at large reductions
+= 2
+~ Roll force ≈ σ̄ × w × L with contact length L = √(RΔh); a larger reduction lengthens the contact arc and raises the strain (and flow stress), so the rolling force increases.
+
+Q 23 | me | Thermodynamics & Heat Transfer
+The compressor of a gas turbine plant, operating on an ideal intercooled Brayton cycle, accomplishes an overall pressure ratio of 6 in a two-stage compression process. Intercooling is used to cool the air coming out from the first stage to the inlet temperature of the first stage, before its entry to the second stage. Air enters the compressor at 300 K and 100 kPa. If the properties of gas are constant, the intercooling pressure for minimum compressor work is ______
+(1) 321.15 kPa
+(2) 479.16 kPa
+(3) 244.95 kPa
+(4) 195.35 kPa
+= 3
+~ For minimum work with perfect intercooling, p_i = √(p₁p₂) = √(100 × 600) = 244.95 kPa.
+
+Q 24 | me | Thermodynamics & Heat Transfer
+In forced convection inside a pipe, the Nusselt number for fully developed laminar flow with constant wall temperature is:
+(1) 3.66
+(2) 4.36
+(3) 5.66
+(4) 6.36
+= 1
+~ For fully developed laminar pipe flow Nu = 3.66 with constant wall temperature (4.36 applies to constant wall heat flux).
+
+Q 25 | me | Theory of Machines & Machine Design
+The two plates are welded by a butt joint and is subjected to tensile force P as shown in figure (plate thickness h, weld length l). The average tensile stress in the weld is
+(1) σt = 2P/(hl)
+(2) σt = P/(2hl)
+(3) σt = P/(hl)
+(4) σt = 2P/(3hl)
+= 3
+~ In a butt weld the throat equals the plate thickness h, so the load P acts on area h·l and the average tensile stress is P/(hl).
+
+Q 26 | me | Theory of Machines & Machine Design
+Which theory is commonly used to predict the failure of ductile materials under multiaxial stress states?
+(1) Coulomb's theory
+(2) Rankine's theory
+(3) Maximum distortion energy theory
+(4) Tresca's theory
+= 3
+~ The maximum distortion energy (von Mises) theory agrees best with experiments on ductile materials under combined stresses; Rankine's theory suits brittle materials and Tresca is more conservative.
+
+Q 27 | me | Thermodynamics & Heat Transfer
+In a Carnot cycle, which process occurs between the two isothermal processes?
+(1) Isobaric processes
+(2) Isochoric processes
+(3) Adiabatic processes
+(4) Isenthalpic processes
+= 3
+~ The Carnot cycle consists of two reversible isothermal processes connected by two reversible adiabatic (isentropic) processes.
+
+Q 28 | me | Engineering Mechanics & Strength of Materials
+The virtual work done by external active forces on an ideal mechanical system in equilibrium is ______ for any and all virtual displacements consistent with the constraints.
+(1) Zero
+(2) Unit
+(3) Twice
+(4) Thrice
+= 1
+~ The principle of virtual work states that a system with ideal constraints is in equilibrium when the total virtual work of the active forces is zero for every admissible virtual displacement.
+
+Q 29 | me | Thermodynamics & Heat Transfer
+One kg of air, initially at a temperature of 127 °C expands reversibly at a constant pressure until the volume is doubled. If the gas constant of air is 287 J/kg K, the magnitude of work transfer is ______ kJ.
+(1) 168.12
+(2) 203.48
+(3) 196.56
+(4) 114.8
+= 4
+~ At constant pressure doubling volume doubles T from 400 K to 800 K, so W = p(V₂ − V₁) = mRΔT = 1 × 0.287 × 400 = 114.8 kJ.
+
+Q 30 | me | Engineering Mechanics & Strength of Materials
+A cylindrical vessel is said to be thin if the ratio of its internal diameter to the wall thickness is
+(1) Less than 20
+(2) Equal to 20
+(3) More than 20
+(4) Equal to 25
+= 3
+~ A cylinder is treated as thin-walled when d/t exceeds about 20 (t < d/20), so that hoop stress can be taken as uniform across the wall.
+
+Q 31 | me | Theory of Machines & Machine Design
+If the coefficient of friction between brake lining and drum decreases, the braking effort required
+(1) Increases
+(2) Decreases
+(3) Remains constant
+(4) Becomes zero
+= 1
+~ The braking torque is the friction force μN times the drum radius, so if μ falls, a larger normal force (and hence a larger applied braking effort) is needed to produce the same braking torque.
+
+Q 32 | me | Thermodynamics & Heat Transfer
+A surface behaves as a perfect black body at 600 K. Another black body is at 300 K. The ratio of emissive powers is:
+(1) 2
+(2) 4
+(3) 8
+(4) 16
+= 4
+~ By the Stefan–Boltzmann law E = σT⁴, so E₁/E₂ = (600/300)⁴ = 2⁴ = 16.
+
+Q 33 | me | Thermodynamics & Heat Transfer
+A cylinder contains 5 m³ of an ideal gas at a pressure of 1 bar. The gas is compressed in a reversible isothermal process until the pressure increases to 5 bar. Determine the work required for this compression (kJ).
+(1) 804.7
+(2) 953.2
+(3) 981.7
+(4) 1012.2
+= 1
+~ For a reversible isothermal process W = p₁V₁ ln(p₂/p₁) = 100 kPa × 5 m³ × ln 5 = 500 × 1.6094 ≈ 804.7 kJ of work input.
+
+Q 34 | me | Manufacturing & Industrial Engineering
+A strip of 200 mm wide and 10 mm thick is reduced to 8 mm in one pass. Roll diameter = 100 mm, average flow stress = 200 MPa. Rolling load is:
+(1) 0.4 MN
+(2) 0.8 MN
+(3) 1.2 MN
+(4) 1.6 MN
+= 1
+~ Projected contact length L = √(R·Δh) = √(50 × 2) = 10 mm, so rolling load F = σ̄·w·L = 200 × 200 × 10 = 400000 N = 0.4 MN.
+
+Q 35 | me | Manufacturing & Industrial Engineering
+Which forecasting method is most appropriate when the data exhibits trend but no seasonality?
+(1) Simple moving average
+(2) Naive forecasting
+(3) Double exponential smoothing
+(4) Seasonal index method
+= 3
+~ Double (Holt's) exponential smoothing smooths both the level and the trend, so it tracks trending data without seasonality, whereas simple moving averages and naive forecasts lag behind a trend and seasonal indices are only needed when seasonality exists.
+
+Q 36 | me | Engineering Mechanics & Strength of Materials
+Virtual work method is particularly useful for analysing
+(1) Determinate structures
+(2) Indeterminate structures
+(3) Simple beams
+(4) Particles
+= 2
+~ The virtual work (unit load) method gives deflections from which compatibility equations can be written, which makes it a key tool for analysing statically indeterminate structures where equilibrium alone is insufficient.
+
+Q 37 | me | Thermodynamics & Heat Transfer
+Air (ideal gas) enters a perfect insulated compressor of a temperature of 310 K. The pressure ratio of compressor is 6, Specific heat at constant pressure for air 1005 J/kgK and ratio of specific heats at constant pressure and constant volume is 1.4. Assume that specific heat of air is constant. If the isentropic efficiency of the compressor is 85 percent, the difference in enthalpies of air between the exit and inlet of the compressor is _______
+(1) 148.2 kJ/kg
+(2) 245.2 kJ/kg
+(3) 238.2 kJ/kg
+(4) 198.3 kJ/kg
+= 2
+~ T₂s = 310 × 6^(0.4/1.4) ≈ 517.2 K, so the isentropic rise is 207.2 K; actual Δh = cp·ΔTs/η = 1.005 × 207.2/0.85 ≈ 245 kJ/kg, matching 245.2 kJ/kg.
+
+Q 38 | me | Fluid Mechanics & Turbomachinery
+What is the primary cause of buoyant force acting on a submerged object?
+(1) The object's weight
+(2) The pressure difference between the top and bottom of the object
+(3) The viscosity of the fluid
+(4) The surface tension of the fluid
+= 2
+~ Hydrostatic pressure increases with depth, so the upward pressure on the bottom of the body exceeds the downward pressure on its top; this net pressure force is the buoyant force.
+
+Q 39 | me | Fluid Mechanics & Turbomachinery
+The Reynolds number for flow of oil through a 1 cm diameter pipe is 1000. The kinematic viscosity, ν = 1.0 × 10⁻⁶ m²/s. What is the velocity at a point 0.25 cm away from the wall?
+(1) 0.1 m/s
+(2) 0.15 m/s
+(3) 0.2 m/s
+(4) 0.3 m/s
+= 2
+~ Mean velocity V = Re·ν/D = 1000 × 10⁻⁶/0.01 = 0.1 m/s; the flow is laminar so u_max = 2V = 0.2 m/s, and at r = 0.25 cm (R = 0.5 cm) u = 0.2[1 − (0.25/0.5)²] = 0.15 m/s.
+
+Q 40 | me | Engineering Mechanics & Strength of Materials
+Two beams of equal cross sectional areas are subjected to equal bending moment. If one beam has square cross section and the other has circular section, then
+(1) Both beams will be equally stronger
+(2) Circular section beam will be stronger
+(3) Square section beam will be stronger
+(4) Cannot comment
+= 3
+~ For equal area A, the square has Z = A^1.5/6 ≈ 0.167A^1.5 while the circle has Z = A^1.5/(4√π) ≈ 0.141A^1.5, so the square has the larger section modulus and is stronger in bending.
+
+Q 41 | me | Engineering Mechanics & Strength of Materials
+A bar having a cross sectional area of 700 mm² is subjected to axial loads at the positions indicated in figure. Find the value of stress in the segment QR?
+! img/pgecet26me-q041.png
+(1) 60 MPa
+(2) 70 MPa
+(3) 120 MPa
+(4) 40 MPa
+= 4
+~ The loads are 63 kN to the left at P, 35 kN to the right at Q, 49 kN to the right at R and 21 kN to the left at S (they balance); cutting QR, the left part carries 63 − 35 = 28 kN tension, so stress = 28000/700 = 40 MPa.
+
+Q 42 | me | Thermodynamics & Heat Transfer
+A solid sphere has characteristic length Lc = 0.02 m, thermal conductivity K = 40 W/mK, and convective heat transfer coefficient h = 10 W/m²K. Find the correct statement.
+(1) Lumped system valid
+(2) Lumped system not valid
+(3) Boundary layer negligible
+(4) Steady state condition
+= 1
+~ Biot number Bi = hLc/k = 10 × 0.02/40 = 0.005, which is well below 0.1, so internal temperature gradients are negligible and lumped system analysis is valid.
+
+Q 43 | me | Manufacturing & Industrial Engineering
+What is the main difference between PERT and CPM?
+(1) PERT uses deterministic activity times; CPM uses probabilistic times
+(2) CPM uses deterministic activity times; PERT uses probabilistic times
+(3) PERT uses deterministic activity times; CPM uses deterministic activity times
+(4) CPM uses probabilistic times; PERT uses probabilistic times
+= 2
+~ CPM assumes a single known (deterministic) duration for each activity, while PERT uses three time estimates (optimistic, most likely, pessimistic) with a beta distribution, i.e. probabilistic times.
+
+Q 44 | me | Manufacturing & Industrial Engineering
+Match the processes with their characteristics
+P. Electrical Discharge Machining — 1. No residual stress
+Q. Ultrasonic machining — 2. Machining of electrically conductive materials
+R. Chemical machining — 3. Machining of glass
+S. Ion Beam Machining — 4. Nanomachining
+(1) P-2, Q-3, R-1, S-4
+(2) P-3, Q-2, R-1, S-4
+(3) P-3, Q-2, R-4, S-1
+(4) P-2, Q-4, R-3, S-1
+= 1
+~ EDM needs an electrically conductive workpiece (P-2), USM suits hard brittle materials such as glass (Q-3), chemical machining removes material without mechanical or thermal load so leaves no residual stress (R-1), and ion beam machining removes atoms at the nanoscale (S-4).
+
+Q 45 | me | Thermodynamics & Heat Transfer
+For a closed, simple compressible system, which of the following thermodynamic relations is always valid, irrespective of the process, assuming only reversible processes and equilibrium states?
+(1) (∂U/∂V)_T = T(∂P/∂T)_V − P
+(2) (∂H/∂P)_T = −T(∂V/∂T)_P − V
+(3) (∂S/∂P)_T = −(∂V/∂T)_P
+(4) (∂S/∂P)_T = −(∂V/∂T)_P − P
+= 3
+~ Option 3 is the Maxwell relation obtained from dG = −S dT + V dP, valid for any simple compressible substance; note that option 1 (the energy equation from dU = T dS − P dV) is also a correct general relation, so the question is ambiguous, but the official key gives option 3 (option 2 is wrong since (∂H/∂P)_T = V − T(∂V/∂T)_P).
+
+Q 46 | me | Manufacturing & Industrial Engineering
+In a probabilistic inventory model, which distribution is commonly used to model demand?
+(1) Uniform distribution
+(2) Normal distribution
+(3) Exponential distribution
+(4) Binomial distribution
+= 2
+~ In probabilistic inventory models (e.g. safety stock and reorder point calculations) demand during lead time is most commonly assumed to be normally distributed, so the service level is set with a z-value.
+
+Q 47 | me | Thermodynamics & Heat Transfer
+The logarithmic mean temperature difference (LMTD) method is used to:
+(1) Calculate heat exchanger effectiveness
+(2) Determine heat exchanger pressure drop
+(3) Calculate the average temperature difference during heat transfer
+(4) Find the overall heat transfer coefficient
+= 3
+~ Since the temperature difference between the fluids varies along a heat exchanger, the LMTD gives the effective average temperature difference used in Q = UA·ΔTm.
+
+Q 48 | me | Manufacturing & Industrial Engineering
+A mould cavity of 1200 cm³ volume has to be filled through a sprue of 10 cm length feeding a horizontal runner. Cross-sectional area at the base of the sprue is 2 cm². Consider acceleration due to gravity as 9.81 m/s². Neglecting frictional losses due to molten metal flow, the time taken to fill the mould cavity is
+(1) 4.28 s
+(2) 5.26 s
+(3) 7.23 s
+(4) 5.36 s
+= 1
+~ Velocity at the sprue base v = √(2gh) = √(2 × 9.81 × 0.1) ≈ 1.40 m/s = 140.1 cm/s, so the flow rate is 2 × 140.1 = 280.1 cm³/s and fill time = 1200/280.1 ≈ 4.28 s.
+
+Q 49 | me | Fluid Mechanics & Turbomachinery
+The Reynolds number is a ratio of:
+(1) Inertial forces to viscous forces
+(2) Gravitational forces to inertial forces
+(3) Viscous forces to pressure forces
+(4) Surface tension forces to inertial forces
+= 1
+~ Reynolds number Re = ρVL/μ expresses the ratio of inertial forces to viscous forces and governs whether flow is laminar or turbulent.
+
+Q 50 | me | Manufacturing & Industrial Engineering
+What is the name of the surface that is generated with linear interpolation of two curves?
+(1) Bezier surface
+(2) B-spline surface
+(3) Planar surface
+(4) Ruled surface
+= 4
+~ A ruled (lofted) surface is produced by joining corresponding points of two boundary curves with straight lines, i.e. by linear interpolation between the two curves.
+
+Q 51 | me | Thermodynamics & Heat Transfer
+The emissivity of a grey surface is:
+(1) Equal to 1
+(2) Less than 1 and independent of wavelength
+(3) Greater than 1
+(4) Equal to the absorptivity at all wavelengths
+= 2
+~ A grey body is defined as one whose monochromatic emissivity is the same at all wavelengths and less than unity (a black body has ε = 1, and no surface can exceed 1).
+
+Q 52 | me | Theory of Machines & Machine Design
+Two shafts A and B are made up of the same material. The diameter of the shaft A is twice as that of shaft B. The power transmitted by the shaft A will be 'X' times of shaft B. What is the value of 'X'?
+(1) 2
+(2) 4
+(3) 8
+(4) 16
+= 3
+~ For the same allowable shear stress, torque T = (π/16)τd³, and at the same speed power ∝ T ∝ d³, so doubling the diameter gives 2³ = 8 times the power.
+
+Q 53 | me | Fluid Mechanics & Turbomachinery
+Maximum velocity in laminar flow in a pipe is
+(1) Equal to the average velocity
+(2) Twice the average velocity
+(3) Half the average velocity
+(4) Four times the average velocity
+= 2
+~ In Hagen–Poiseuille flow the velocity profile is parabolic, and averaging it over the circular section gives a mean velocity equal to half the centreline value, so u_max = 2V.
+
+Q 54 | me | Engineering Mechanics & Strength of Materials
+A cantilever beam of rectangular cross section is subjected to a load W at its free end. If the depth of the beam is doubled and the load is halved, the deflection of the free end as compared to original deflection will be _______.
+(1) 1/2
+(2) 1/8
+(3) 1/16
+(4) 2.0
+= 3
+~ Tip deflection δ = WL³/(3EI) with I = bd³/12; doubling d multiplies I by 8 and halving W halves the load, so the new deflection is (1/2)/8 = 1/16 of the original.
+
+Q 55 | me | Thermodynamics & Heat Transfer
+What is the significance of availability (or exergy) in thermodynamics?
+(1) It measures the total energy content of a system.
+(2) It quantifies the maximum useful work obtainable from a system.
+(3) It is the heat lost during a process.
+(4) It represents the entropy generated in a process.
+= 2
+~ Availability (exergy) is the maximum useful work that can be obtained as a system is brought reversibly into equilibrium with its surroundings (the dead state).
+
+Q 56 | me | Manufacturing & Industrial Engineering
+A hole of 25H₇ is to be checked. IT7 tolerance = 0.021 mm. Hole limits are:
+(1) 25.000 – 25.021 mm
+(2) 24.979 – 25.000 mm
+(3) 25.021 – 25.042 mm
+(4) 24.979 – 25.021 mm
+= 1
+~ For an H hole the fundamental (lower) deviation is zero, so the lower limit is the basic size 25.000 mm and the upper limit is 25.000 + 0.021 = 25.021 mm.
+
+Q 57 | me | Manufacturing & Industrial Engineering
+A 50 mm diameter disc is to be punched out from a carbon steel sheet 1.0 mm thick. The diameter of the punch should be
+(1) 49.925 mm
+(2) 50.00 mm
+(3) 50.075 mm
+(4) 49.754 mm
+= 2
+~ The official key gives 50.00 mm, which would follow if the hole were the product (piercing, where the punch is made to the hole size); this looks doubtful because here the disc is the required part (blanking), where the die is made to 50 mm and the punch is smaller by twice the clearance, which points to 49.925 mm.
+
+Q 58 | me | Manufacturing & Industrial Engineering
+In the Basic Economic Order Quantity (EOQ) model, if the holding cost per unit increases, the EOQ will:
+(1) Increase
+(2) Decrease
+(3) Remain unaffected
+(4) Double
+= 2
+~ EOQ = √(2DS/H), so it varies inversely with the square root of the holding cost H; a higher holding cost makes smaller, more frequent orders economical.
+
+Q 59 | me | Manufacturing & Industrial Engineering
+Which aggregate production planning strategy focuses on maintaining a stable workforce and using inventory to absorb demand fluctuations?
+(1) Chase strategy
+(2) Level strategy
+(3) Hybrid strategy
+(4) Just-in-time strategy
+= 2
+~ A level strategy keeps the production rate and workforce constant and lets inventory build up or deplete (or backorders occur) to absorb demand variations, unlike a chase strategy that varies output to follow demand.
+
+Q 60 | me | Engineering Mechanics & Strength of Materials
+A rod of steel of 1 cm² in cross-sectional area and 100 cm long is subjected to an axial pull of 20000 N. If E = 20 × 10⁶ N/cm², the elongation will be
+(1) 1 cm
+(2) 0.2 cm
+(3) 0.1 cm
+(4) 0.15 cm
+= 3
+~ Elongation δ = PL/(AE) = 20000 × 100/(1 × 20 × 10⁶) = 0.1 cm.
+
+Q 61 | me | Thermodynamics & Heat Transfer
+The relative humidity of ambient air at 300 K is 50% with a partial pressure of water vapour equal to Pv. The saturation pressure of water at 300 K is psat. The correct relation for the air-water mixture is
+(1) Pv = psat
+(2) Pv = 0.622 psat
+(3) Pv = 0.5 psat
+(4) Pv = 2 psat
+= 3
+~ Relative humidity is φ = Pv/psat at the same temperature, so φ = 0.5 gives Pv = 0.5 psat; 0.622 belongs to the specific humidity formula, not to relative humidity.
+
+Q 62 | me | Theory of Machines & Machine Design
+Fatigue failure occurs due to
+(1) Single static load
+(2) Repeated or fluctuating stresses
+(3) High temperature
+(4) Creep deformation
+= 2
+~ Fatigue is progressive crack growth under cyclic (repeated or fluctuating) stresses, often well below the static strength; creep and high temperature cause time-dependent deformation, a different failure mode.
+
+Q 63 | me | Thermodynamics & Heat Transfer
+If a heat exchanger has effectiveness = 1, it means:
+(1) No heat transfer
+(2) Maximum possible heat transfer occurs
+(3) Temperature difference becomes zero
+(4) Both fluids exit at same temperature
+= 2
+~ Effectiveness ε = Q_actual/Q_max, so ε = 1 means the exchanger transfers the thermodynamically maximum possible heat Cmin(Th,in − Tc,in), which needs an infinitely large (counter-flow) exchanger.
+
+Q 64 | me | Manufacturing & Industrial Engineering
+During heat treatment of steel, the hardness of various structures in increasing order is
+(1) martensite, fine pearlite, coarse pearlite, spherodite
+(2) fine pearlite, coarse pearlite, spherodite, martensite
+(3) martensite, coarse pearlite, fine pearlite, spherodite
+(4) spherodite, coarse pearlite, fine pearlite, martensite
+= 4
+~ Spheroidite (globular carbides in ferrite) is the softest, coarse pearlite is harder, fine pearlite (closer lamellae) harder still, and martensite (supersaturated BCT) is the hardest.
+
+Q 65 | me | Manufacturing & Industrial Engineering
+In a project network, two parallel activities start from the same node and merge at the same succeeding node. Their durations are:
+Activity A = 6 days
+Activity B = 9 days
+Which statement is correct?
+(1) Both activities lie on the critical path
+(2) Only Activity A lies on the critical path
+(3) Only Activity B lies on the critical path
+(4) Neither activity lies on the critical path
+= 3
+~ Between the two common nodes the longer path governs: B (9 days) has zero float and is critical, while A (6 days) has 9 − 6 = 3 days of float and is not critical.
+
+Q 66 | me | Thermodynamics & Heat Transfer
+Water (Cp = 4.18 kJ/kg·K) at 80°C enters a counter-flow heat exchanger with a mass flow rate of 0.5 kg/s. Air (Cp = 1 kJ/kg·K) enters at 30°C with a mass flow rate of 2.09 kg/s. If the effectiveness of the heat exchanger is 0.8, the LMTD (°C) is
+(1) 40
+(2) 20
+(3) 10
+(4) 5
+= 3
+~ C_water = 0.5×4.18 = 2.09 kW/K and C_air = 2.09×1 = 2.09 kW/K are equal, so each fluid changes by 0.8×(80 − 30) = 40°C: water leaves at 40°C, air at 70°C; in counter-flow both end differences are 80 − 70 = 10 and 40 − 30 = 10, so LMTD = 10°C.
+
+Q 67 | me | Fluid Mechanics & Turbomachinery
+The continuity equation for an incompressible fluid states that:
+(1) The velocity is constant everywhere
+(2) The volume flow rate is constant along a streamline
+(3) The pressure is constant along a streamline
+(4) The density changes with velocity
+= 2
+~ With constant density, conservation of mass reduces to A·V = constant, i.e. the volume flow rate is the same at every section of a stream tube; velocity itself changes with area.
+
+Q 68 | me | Thermodynamics & Heat Transfer
+The Number of Transfer Units (NTU) method is primarily used to:
+(1) Design heat exchangers based on effectiveness
+(2) Calculate pressure drop in pipes
+(3) Determine fluid velocity in convection
+(4) Analyze radiation heat transfer
+= 1
+~ The ε–NTU method (NTU = UA/Cmin) relates heat exchanger effectiveness to its size and capacity ratio, and is used to size or rate exchangers, especially when outlet temperatures are unknown.
+
+Q 69 | me | Thermodynamics & Heat Transfer
+Consider a simple gas turbine (Brayton) cycle and a gas turbine with perfect regeneration. In both the cycles, the pressure ratio is 6 and the ratio of the specific heats of the working medium is 1.4. The ratio of minimum to maximum temperatures is 0.3 (with temperatures expressed in K) in the regenerative cycle. The ratio of the thermal efficiency of the simple cycle to that of the regenerative cycle is
+(1) 0.1859
+(2) 0.8141
+(3) 0.6256
+(4) 0.3744
+= 2
+~ rp^((γ−1)/γ) = 6^0.2857 = 1.6685, so η_simple = 1 − 1/1.6685 = 0.4007 and η_regen = 1 − (Tmin/Tmax)·rp^((γ−1)/γ) = 1 − 0.3×1.6685 = 0.4994; the ratio works out to about 0.80, and the official key gives the nearest option, 0.8141.
+
+Q 70 | me | Theory of Machines & Machine Design
+In a clock mechanism, hour and minute hands are connected by _______ gear train.
+(1) Simple
+(2) Epicyclic
+(3) Compound
+(4) Reverted
+= 4
+~ The hour and minute hands turn about the same axis, so the first and last gears must be coaxial, which is exactly what a reverted gear train provides (12:1 reduction with input and output shafts in line).
+
+Q 71 | me | Thermodynamics & Heat Transfer
+Which of the following processes is isobaric?
+(1) Expansion of gas at constant pressure.
+(2) Compression of gas at constant volume.
+(3) Heating of gas with no change in temperature.
+(4) Expansion of gas with no heat exchange.
+= 1
+~ Isobaric means constant pressure; constant volume is isochoric, constant temperature is isothermal and no heat exchange is adiabatic.
+
+Q 72 | me | Theory of Machines & Machine Design
+What is the primary reason for using a key in shaft and gear assemblies?
+(1) To reduce friction between shaft and gear
+(2) To transmit torque without relative rotation
+(3) To allow axial movement of the gear
+(4) To increase the shaft diameter
+= 2
+~ A key fits in keyways of shaft and hub and locks them together so torque passes from one to the other without the hub slipping round the shaft; axial sliding is the job of a feather key or splines, not the basic purpose.
+
+Q 73 | me | Thermodynamics & Heat Transfer
+Heat transfer of 800 kJ occurs from a source at 500 K to surroundings at 300 K. Calculate maximum available work.
+(1) 320 KJ
+(2) 280 KJ
+(3) 420 KJ
+(4) 340 KJ
+= 1
+~ The available part of heat is the Carnot work W = Q(1 − T0/T) = 800 × (1 − 300/500) = 800 × 0.4 = 320 kJ; the remaining 480 kJ is unavailable energy.
+
+Q 74 | me | Theory of Machines & Machine Design
+What is the significance of the "instantaneous center of zero velocity" in mechanism analysis?
+(1) It is the point where velocity is maximum
+(2) It is the point about which a link is instantaneously rotating
+(3) It is the point where acceleration is zero
+(4) It is the point where torque is applied
+= 2
+~ At the instant considered the link moves as if in pure rotation about its instantaneous centre, which has zero velocity; every point's velocity is ω times its distance from it, though its acceleration is generally not zero.
+
+Q 75 | me | Theory of Machines & Machine Design
+A shaft is required to transmit a power of 25 kW at 360 rpm. The force analysis due to attached parts results in Bending Moment of 830 Nm at a section between bearings. If permissible stresses in the shaft are 60 N/mm² in bending and 40 N/mm² in shear, calculate the diameter of the shaft.
+(1) 51 mm
+(2) 41 mm
+(3) 36 mm
+(4) 60 mm
+= 1
+~ T = 25000×60/(2π×360) = 663.1 N·m and Te = √(M² + T²) = √(830² + 663.1²) = 1062.4 N·m, so from shear d = (16Te/πτ)^(1/3) = (16×1062.4×10³/(π×40))^(1/3) ≈ 51.3 mm, the keyed 51 mm; note the bending criterion Me = (M + Te)/2 = 946.2 N·m with σ = 60 MPa gives about 54.4 mm, so a full design would take the larger value and the key looks doubtful.
+
+Q 76 | me | Fluid Mechanics & Turbomachinery
+In the entrance region of a pipe, the boundary layer grows and the inviscid core accelerates. This is accompanied by the fluid's pressure drop per unit length is
+(1) lower compared to the fully developed region
+(2) same compared to the fully developed region
+(3) Lower or same compared to the fully developed region
+(4) higher compared to the fully developed region
+= 4
+~ In the entrance region the wall shear is higher (thin boundary layer, steep velocity gradient) and extra pressure is also needed to accelerate the core, so the pressure gradient exceeds the fully developed value.
+
+Q 77 | me | Manufacturing & Industrial Engineering
+What is the main difference between annealing and tempering?
+(1) Annealing increases hardness, while tempering decreases hardness
+(2) Tempering produces martensite while annealing produces pearlite
+(3) Annealing softens the metal, tempering reduces brittleness after quenching
+(4) Annealing is a rapid cooling process; tempering is slow cooling
+= 3
+~ Annealing (heating then slow furnace cooling) softens steel and relieves stresses, whereas tempering reheats quenched, martensitic steel below the lower critical temperature to cut brittleness and restore toughness.
+
+Q 78 | me | Thermodynamics & Heat Transfer
+Air enters an adiabatic nozzle at 300 kPa and 500 K with a velocity of 10 m/s. It leaves the nozzle at 100 kPa with a velocity of 180 m/s. The specific heat of air Cp = 1008 J/kg·K. The exit temperature of air is
+(1) 516 K
+(2) 532 K
+(3) 484 K
+(4) 468 K
+= 3
+~ Steady flow energy equation with no heat or work: Cp(T1 − T2) = (V2² − V1²)/2, so T2 = 500 − (180² − 10²)/(2×1008) = 500 − 32300/2016 = 500 − 16.0 ≈ 484 K.
+
+Q 79 | me | Manufacturing & Industrial Engineering
+Which comparator type uses a dial indicator to measure deviations from a standard?
+(1) Optical comparator
+(2) Mechanical comparator
+(3) Electronic comparator
+(4) Pneumatic comparator
+= 2
+~ A dial indicator magnifies plunger movement through a rack, pinion and gear train, which makes it a mechanical comparator; the other types magnify optically, electrically or by air flow/pressure.
+
+Q 80 | me | Thermodynamics & Heat Transfer
+In a counter flow heat exchanger, hot fluid enters at 120°C and leaves at 80°C. Cold fluid enters at 20°C and leaves at 60°C. Find the log mean temperature difference (LMTD).
+(1) 30°C
+(2) 40°C
+(3) 60°C
+(4) 80°C
+= 3
+~ In counter-flow ΔT1 = 120 − 60 = 60°C and ΔT2 = 80 − 20 = 60°C; since they are equal the LMTD equals this common value, 60°C.
+
+Q 81 | me | Thermodynamics & Heat Transfer
+For an ideal Rankine cycle operating between pressure of 30 bar and 0.04 bar the work output from the turbine is 903kJ/kg and the work input to the feed pump is 3kJ/kg. The specific steam consumption is _________ kg/kWh
+(1) 2
+(2) 4
+(3) 6
+(4) 8
+= 2
+~ Net work = 903 − 3 = 900 kJ/kg, and SSC = 3600/W_net = 3600/900 = 4 kg/kWh.
+
+Q 82 | me | Fluid Mechanics & Turbomachinery
+The device used to demonstrate laminar and turbulent flow in pipes is:
+(1) Pitot tube
+(2) Venturimeter
+(3) Reynolds apparatus
+(4) Orifice meter
+= 3
+~ Reynolds' dye-injection apparatus shows a straight dye filament in laminar flow that breaks up and mixes in turbulent flow; the other devices measure velocity or discharge.
+
+Q 83 | me | Manufacturing & Industrial Engineering
+Which of the following is a key assumption in linear programming?
+(1) The relationship between variables is nonlinear
+(2) Variables can only take integer values
+(3) The objective function and constraints are linear
+(4) There are no constraints on variables
+= 3
+~ LP assumes proportionality and additivity, i.e. a linear objective and linear constraints, with continuous (divisible) non-negative variables; integer restriction belongs to integer programming.
+
+Q 84 | me | Manufacturing & Industrial Engineering
+The number of atoms per unit cell and the number of slip system, respectively, for a face-centered cubic (FCC) crystal are
+(1) 4, 12
+(2) 3, 12
+(3) 3, 3
+(4) 4, 48
+= 1
+~ FCC has 8×1/8 + 6×1/2 = 4 atoms per cell, and slip on the 4 {111} planes in 3 <110> directions each gives 4 × 3 = 12 slip systems.
+
+Q 85 | me | Thermodynamics & Heat Transfer
+A closed system undergoes a process in which it interacts with the surroundings maintained at T₀ = 300 K and P₀ = 100 kPa. During the process:
+The system receives 1000 kJ of heat from a reservoir at 1200 K.
+The system does 500 kJ of boundary work on the surroundings.
+There is no change in kinetic or potential energy, and the process ends at the dead state (equilibrium with surroundings).
+Which of the following statements is most correct?
+(1) The maximum useful work (availability) from the given heat input is 750 kJ, and the irreversibility is 750 kJ.
+(2) The maximum useful work (availability) from the given heat input is 500 kJ, and the irreversibility is 250 kJ.
+(3) The maximum useful work (availability) from the given heat input is 750 kJ, and the irreversibility is 500 kJ.
+(4) The maximum useful work (availability) from the given heat input is 750 kJ, and the irreversibility is 250 kJ.
+= 4
+~ The availability of 1000 kJ supplied at 1200 K is Q(1 − T0/T) = 1000 × (1 − 300/1200) = 750 kJ; with 500 kJ of work actually obtained, the irreversibility (lost work) is 750 − 500 = 250 kJ.
+
+Q 86 | me | Manufacturing & Industrial Engineering
+Computer Integrated Manufacturing (CIM) primarily refers to
+(1) Using computers only in design
+(2) Integration of manufacturing activities through computer systems
+(3) Manual control of manufacturing operations
+(4) Replacement of machines by computers
+= 2
+~ CIM links design (CAD), planning, manufacturing (CAM), handling, quality control and business functions through a common computer network and database, so the whole manufacturing enterprise works as one integrated system.
+
+Q 87 | me | Thermodynamics & Heat Transfer
+For an air-standard Otto cycle, the compression ratio is 8 and the ratio of specific heats (γ) is 1.4. The air-standard efficiency of the cycle is _______.
+(1) 56.5
+(2) 62.8
+(3) 35.8
+(4) 49.8
+= 1
+~ η = 1 − 1/r^(γ−1) = 1 − 1/8^0.4 = 1 − 1/2.297 = 1 − 0.435 = 0.565, i.e. 56.5%.
+
+Q 88 | me | Fluid Mechanics & Turbomachinery
+Consider a large cubic ice block floating in water with top surface of the ice block parallel to the surface of the sea. The specific gravities of ice and seawater are 0.9 and 1.0, respectively. If a 20-cm-high portion of the ice block extends above the surface of the water, determine the height of the ice block below the surface.
+(1) 0.9 m
+(2) 1.0 m
+(3) 1.6 m
+(4) 1.8 m
+= 4
+~ For floating equilibrium the submerged fraction equals the specific gravity ratio 0.9/1.0, so the 0.2 m above water is 10% of the height H; H = 2 m and the depth below the surface is 0.9 × 2 = 1.8 m.
+
+Q 89 | me | Manufacturing & Industrial Engineering
+Which of the following is NOT a primary mechanism of material removal in Electrical Discharge Machining (EDM)
+(1) Thermal melting and vaporization by spark energy
+(2) Electrochemical dissolution in the dielectric
+(3) Re-solidification and flushing of molten droplets
+(4) No direct mechanical contact
+= 2
+~ EDM removes metal thermally: sparks melt and vaporise tiny craters and the dielectric flushes the debris away; electrochemical dissolution is the mechanism of ECM, which uses an electrolyte, not a dielectric.
+
+Q 90 | me | Fluid Mechanics & Turbomachinery
+In turbulent flow through a pipe, the Reynolds number is typically:
+(1) Less than 2000
+(2) Between 2000 and 4000
+(3) Greater than 4000
+(4) Exactly 2300
+= 3
+~ In pipes, flow is laminar below about Re = 2000, transitional between about 2000 and 4000, and turbulent above about 4000.
+
+Q 91 | me | Fluid Mechanics & Turbomachinery
+A liquid of specific gravity 1.0 flows in a pipe at a rate of 900 lit/s, from point 1 to point 2 which is 1 m above point 1. The areas at section 1 and 2 are 0.6 m² and 0.3 m² respectively. If the pressure at section 1 is 20 kPa, determine the pressure at section 2. (Assume g = 10 m/s²)
+(1) 6.625 kPa
+(2) 3.3125 kPa
+(3) 13.25 kPa
+(4) 16.625 kPa
+= 1
+~ V₁ = 0.9/0.6 = 1.5 m/s and V₂ = 0.9/0.3 = 3 m/s; Bernoulli gives p₂ = p₁ + ρ(V₁² − V₂²)/2 − ρg(z₂ − z₁) = 20000 + 1000(2.25 − 9)/2 − 1000·10·1 = 20000 − 3375 − 10000 = 6625 Pa = 6.625 kPa.
+
+Q 92 | me | Engineering Mechanics & Strength of Materials
+In the case of bi-axial state of normal stresses, the normal stress on 45° plane is equal to ________.
+(1) the sum of the normal stresses
+(2) the difference of normal stresses
+(3) half the sum of the normal stresses
+(4) half the difference of normal stresses
+= 3
+~ σθ = (σ₁ + σ₂)/2 + (σ₁ − σ₂)/2·cos 2θ; at θ = 45°, cos 90° = 0, so the normal stress is (σ₁ + σ₂)/2, half the sum of the normal stresses (the shear stress there is half their difference).
+
+Q 93 | me | Engineering Mechanics & Strength of Materials
+In Mohr's circle for plane stress, what do the points on the circle represent?
+(1) Principal stresses and their directions
+(2) Shear stresses only
+(3) Normal stresses only
+(4) Strain energy values
+= 1
+~ Each point on Mohr's circle gives the normal and shear stress on one plane through the point; the extreme points on the σ-axis are the principal stresses and the angle to them on the circle (2θ) fixes the principal directions, which is what the key intends.
+
+Q 94 | me | Theory of Machines & Machine Design
+Which type of bearing is best suited for high-speed applications with moderate radial loads?
+(1) Plain (sliding) bearing
+(2) Ball bearing
+(3) Roller bearing
+(4) Thrust bearing
+= 2
+~ Ball bearings have point contact and very low friction, so they run well at high speeds under light to moderate radial loads; roller bearings suit heavier loads, and thrust bearings carry axial load.
+
+Q 95 | me | Theory of Machines & Machine Design
+A viscous damping system with free vibrations is said to be critically damped if the damping factor is
+(1) Less than one
+(2) More than one
+(3) One
+(4) Zero
+= 3
+~ The damping factor ζ = c/c_c; ζ = 1 is critical damping (fastest return without oscillation), ζ < 1 is under-damped, ζ > 1 over-damped and ζ = 0 undamped.
+
+Q 96 | me | Thermodynamics & Heat Transfer
+During an adiabatic process in an ideal gas, which of the following is true?
+(1) Heat is transferred to the system.
+(2) Temperature remains constant.
+(3) No heat is transferred to or from the system.
+(4) Pressure remains constant.
+= 3
+~ By definition an adiabatic process has Q = 0; the work done changes the internal energy, so temperature and pressure both change.
+
+Q 97 | me | Manufacturing & Industrial Engineering
+A mould has a down sprue whose length is 20 cm and the cross-sectional area at the base of the down sprue is 1 cm². The down sprue feeds a horizontal runner leading into the mould cavity of volume 1000 cm³. The time required to fill the mould cavity will be
+(1) 4.05 s
+(2) 5.05 s
+(3) 6.05 s
+(4) 7.25 s
+= 2
+~ Velocity at the sprue base v = √(2gh) = √(2 × 981 × 20) ≈ 198.1 cm/s, so flow rate Q = 1 × 198.1 = 198.1 cm³/s and filling time = 1000/198.1 ≈ 5.05 s.
+
+Q 98 | me | Engineering Mechanics & Strength of Materials
+The thermal stress in terms of modulus of elasticity (E), co-efficient of thermal expansion (α), Temperature (T) is given by
+(1) EαT
+(2) ET/α
+(3) Eα/T
+(4) 1/EαT
+= 1
+~ A fully restrained bar has thermal strain αT prevented, so the stress is σ = E × strain = EαT.
+
+Q 99 | me | Manufacturing & Industrial Engineering
+In bulk metal forming, the load required for forging depends primarily on:
+(1) Surface finish of the workpiece
+(2) Flow stress and deformation volume
+(3) Ambient temperature only
+(4) Type of lubricant used
+= 2
+~ Forging load is essentially the material's flow stress multiplied by the contact area (with a friction factor), and the forging energy depends on flow stress times the deformed volume, so flow stress and deformation volume govern it.
+
+Q 100 | me | Manufacturing & Industrial Engineering
+What is the main goal of the assignment problem?
+(1) To minimize the total cost of assigning tasks to agents
+(2) To maximize the flow in a network
+(3) To schedule project activities
+(4) To determine the shortest route for transportation
+= 1
+~ The assignment problem allots n jobs to n agents one-to-one so that the total cost (or time) is minimum, typically solved by the Hungarian method.
+
+Q 101 | me | Engineering Mechanics & Strength of Materials
+A thin cylindrical shell of diameter 'd', length 'l' and thickness 't' is subjected to an internal pressure 'P'. What is the ratio of longitudinal strain to hoop strain in terms of Poisson's ratio (1/m)
+(1) (m−2)/(2m+1)
+(2) (2m−1)/(m−2)
+(3) (m−2)/(2m−1)
+(4) (2m+1)/(m−2)
+= 3
+~ With σ_h = Pd/2t = 2σ_L: ε_L = (σ_L − σ_h/m)/E ∝ (1/2 − 1/m) and ε_h = (σ_h − σ_L/m)/E ∝ (1 − 1/(2m)), so ε_L/ε_h = (m − 2)/(2m − 1).
+
+Q 102 | me | Engineering Mechanics & Strength of Materials
+The bending moment on a section is maximum where shearing force is _____
+(1) One
+(2) Maximum
+(3) Minimum
+(4) Changing sign
+= 4
+~ Since dM/dx = V, the bending moment has its extreme value where the shear force is zero, i.e. where it changes sign.
+
+Q 103 | me | Thermodynamics & Heat Transfer
+The shape factor in radiative heat transfer depends on:
+(1) Surface temperatures only
+(2) Surface emissivities only
+(3) Geometry and relative orientation of surfaces
+(4) Thermal conductivity of surfaces
+= 3
+~ The view (shape) factor is the fraction of radiation leaving one surface that reaches another; it is purely geometric, depending on sizes, distance and orientation, not on temperature or surface properties.
+
+Q 104 | me | Manufacturing & Industrial Engineering
+In a DC arc welding operation, the voltage-arc length characteristic was obtained as V_arc = 20 + 5L, where the arc length L was varied between 5 mm and 7 mm. Here V_arc denotes the arc voltage in volts. The arc current was varied from 400 A to 500 A. Assuming linear power source characteristics, the open circuit voltage and short circuit current for the welding operation are:
+(1) 45 V, 450 A
+(2) 75 V, 550 A
+(3) 95 V, 950 A
+(4) 150 V, 1500 A
+= 3
+~ L = 5 mm gives 45 V (at 500 A) and L = 7 mm gives 55 V (at 400 A); the source line V = V₀ − (V₀/I_s)I through these points has slope 10/100 = 0.1 V/A, so V₀ = 45 + 0.1 × 500 = 95 V and I_s = 95/0.1 = 950 A.
+
+Q 105 | me | Manufacturing & Industrial Engineering
+Which of the following is a critical design consideration for gating systems in casting?
+(1) Minimizing turbulence of molten metal flow
+(2) Maximizing mould weight
+(3) Increasing solidification time
+(4) Reducing mould permeability
+= 1
+~ A gating system must deliver metal smoothly; turbulence causes mould erosion, aspiration of air and entrapped oxides/dross, so minimizing turbulence is a key design aim.
+
+Q 106 | me | Thermodynamics & Heat Transfer
+In a reversed Brayton refrigeration cycle, the refrigerating effect is increased if
+(1) pressure ratio increases
+(2) pressure ratio decreases
+(3) compressor efficiency decreases
+(4) turbine efficiency decreases
+= 2
+~ The official key gives "pressure ratio decreases", which is the condition for a higher COP of the Bell-Coleman cycle (COP = 1/(r_p^((γ−1)/γ) − 1)); strictly, the refrigerating effect per kg cp(T₁ − T₄) grows with a higher pressure ratio because the turbine exit temperature T₄ falls, so the key looks doubtful as worded.
+
+Q 107 | me | Manufacturing & Industrial Engineering
+What is the effect of increasing the rake angle of a cutting tool?
+(1) Increases cutting forces
+(2) Reduces cutting forces and improves chip flow
+(3) Increases tool wear
+(4) Decreases tool life drastically
+= 2
+~ A larger positive rake angle increases the shear angle, reducing chip thickness, shear-plane area and friction, so cutting forces and power fall and chips flow more freely.
+
+Q 108 | me | Thermodynamics & Heat Transfer
+A heat engine operates between a hot source at T_H = 900 K and a cold sink at the ambient temperature T₀ = T_C = 300 K. During one cycle the engine receives Q_H = 12,000 kJ from the hot source and rejects Q_C = 8,000 kJ to the cold sink. Which of the following statements is correct?
+(1) The entropy generation per cycle is Sgen = 4.00 kJ/K.
+(2) The process is reversible because the work equals the Carnot work for these temperatures.
+(3) The entropy generation per cycle is Sgen = 13.333 kJ/K
+(4) The entropy generation is zero.
+= 3
+~ Sgen = −Q_H/T_H + Q_C/T_C = −12000/900 + 8000/300 = −13.333 + 26.667 = 13.333 kJ/K; the work 4000 kJ is far below the Carnot work 12000 × (1 − 300/900) = 8000 kJ, so the engine is irreversible.
+
+Q 109 | me | Engineering Mechanics & Strength of Materials
+The relationship between modulus of elasticity (E), Poisson's ratio (μ) and bulk modulus (K) is given by
+(1) K = E/[3(1 − 2μ)]
+(2) K = E/[3(1 + 2μ)]
+(3) G = E/[2(1 + μ)]
+(4) G = E/[2(1 − μ)]
+= 1
+~ Under equal triaxial stress σ the volumetric strain is 3σ(1 − 2μ)/E, so K = σ/εᵥ = E/[3(1 − 2μ)], i.e. E = 3K(1 − 2μ); option 3 is the relation for G, not K.
+
+Q 110 | me | Manufacturing & Industrial Engineering
+A slot of 25 mm × 25 mm is to be milled in a workpiece of 300 mm length using a side and face milling cutter of diameter 100 mm, width 25 mm, and having 20 teeth. For a depth of cut of 5 mm, feed per tooth 0.1 mm, cutting speed 35 m/min, and approach distance and over-travel distance of 5 mm each, determine the time required for milling the slot.
+(1) 8.07 s
+(2) 8.07 min
+(3) 9.02 min
+(4) 9.02 s
+= 2
+~ N = 1000V/(πD) = 35000/(π × 100) ≈ 111.4 rpm and table feed = 0.1 × 20 × 111.4 ≈ 222.8 mm/min; taking travel = 300 + 5 + 5 + D/2 (50) = 360 mm, one pass takes 360/222.8 ≈ 1.616 min and the 25 mm depth needs 5 passes, giving ≈ 8.07 min.
+
+Q 111 | me | Engineering Mathematics
+Let A = [[2026, 2025, 2024], [2025, 2024, 2023], [2024, 2023, 2023]] be a matrix. Then, det(A) is equal to ______
+(1) −1
+(2) 0
+(3) 1
+(4) −4051
+= 1
+~ Replacing R1 by R1 − R2 = (1, 1, 1) and R2 by R2 − R3 = (1, 1, 0) leaves det of [[1,1,1],[1,1,0],[2024,2023,2023]] = 1(2023) − 1(2023) + 1(2023 − 2024) = −1.
+
+Q 112 | me | Engineering Mathematics
+If a 2 × 2 matrix A has eigenvalues 1 and 4 with the corresponding eigenvectors (1, −1)ᵀ and (2, 1)ᵀ, respectively, then A is ______
+(1) [[−4, −8], [5, 9]]
+(2) [[9, −8], [5, −4]]
+(3) [[2, 2], [1, 3]]
+(4) [[3, 2], [1, 2]]
+= 4
+~ Check [[3,2],[1,2]]: it maps (1, −1) to (1, −1) = 1·(1, −1) and (2, 1) to (8, 4) = 4·(2, 1), so it has exactly the given eigenpairs (trace 5 = 1 + 4, determinant 4 = 1 × 4).
+
+Q 113 | me | Engineering Mathematics
+Consider the statements.
+I. If sₙ = 1/n, the sequence {sₙ} is divergent.
+II. If sₙ = 1 + 1/2 + 1/3 + ⋯ + 1/n, the sequence {sₙ} is convergent.
+Which one of the following is correct?
+(1) Both I and II are true
+(2) I is true, but II is false
+(3) I is false, but II is true
+(4) Neither I nor II is true
+= 4
+~ 1/n → 0, so the sequence in I converges (I is false); the partial sums of the harmonic series grow without bound, so the sequence in II diverges (II is false).
+
+Q 114 | me | Engineering Mathematics
+Consider the statements.
+I. If f is a differentiable scalar field, then curl(grad f) = 0⃗.
+II. If f⃗ is a differentiable vector field, then div(curl f⃗) = 0.
+Which one of the following is correct?
+(1) I is true, but II is false
+(2) I is false, but II is true
+(3) Both I and II are true
+(4) Neither I nor II is true
+= 3
+~ For fields with continuous second derivatives the mixed partial derivatives are equal, so ∇ × (∇f) = 0⃗ and ∇·(∇ × f⃗) = 0 are both standard identities.
+
+Q 115 | me | Engineering Mathematics
+The solution of the differential equation x d²y/dx² + dy/dx = 0 is
+(1) y = c₁ sin x + c₂
+(2) y = c₁ cos x + c₂
+(3) y = c₁ log x + c₂
+(4) y = c₁eˣ + c₂e⁻ˣ
+= 3
+~ The equation is d/dx(x dy/dx) = 0, so x dy/dx = c₁, dy/dx = c₁/x and y = c₁ log x + c₂.
+
+Q 116 | me | Engineering Mathematics
+The absolute maximum of the function f(x) = x³ − 3x + 2 in the interval [0, 2] is ______
+(1) 0
+(2) 2
+(3) 4
+(4) 6
+= 3
+~ f′(x) = 3x² − 3 = 0 gives x = 1 in the interval; f(0) = 2, f(1) = 0, f(2) = 8 − 6 + 2 = 4, so the absolute maximum is 4 at x = 2.
+
+Q 117 | me | Engineering Mathematics
+The system of equation x − y + 3z = 0, x + z = 0, x + y − z = 0 has ___
+(1) a unique solution
+(2) finitely many solutions
+(3) infinitely many solutions
+(4) no solution
+= 3
+~ The coefficient determinant is 1(0 − 1) + 1(−1 − 1) + 3(1 − 0) = 0, so this homogeneous system has rank 2 < 3 and has infinitely many solutions (e.g. x = −z, y = 2z).
+
+Q 118 | me | Engineering Mathematics
+If A, B and C are mutually exclusive and exhaustive events of a random experiment such that P(A) = (1/3)P(B) and P(B) = 2P(C), then P(A ∪ C) is equal to ______
+(1) 7/11
+(2) 5/13
+(3) 7/13
+(4) 5/11
+= 4
+~ Let P(C) = c; then P(B) = 2c and P(A) = 2c/3, and their sum 11c/3 = 1 gives c = 3/11; P(A ∪ C) = 2/11 + 3/11 = 5/11.
+
+Q 119 | me | Engineering Mathematics
+A continuous random variable X has a probability density function f(x) = 3x² if 0 ≤ x ≤ 1, and 0 otherwise. If P(X ≤ a) = P(X > a), then the value of a is equal to ______
+(1) 1/3^(1/3)
+(2) 1/3^(1/2)
+(3) 1/2^(1/2)
+(4) 1/2^(1/3)
+= 4
+~ P(X ≤ a) = ∫₀ᵃ 3x² dx = a³ must equal 1/2 (the median), so a = 1/2^(1/3).
+
+Q 120 | me | Engineering Mathematics
+The values of a function f(x) obtained for different values of x are given below
+x: 0, 1/4, 1/2, 3/4, 1
+f(x): 0.9, 2.0, 1.5, 1.8, 0.4
+Using Simpson's one-third rule, the value of ∫₀¹ f(x) dx is approximately equal to__
+(1) 1.4
+(2) 1.5
+(3) 1.6
+(4) 1.7
+= 3
+~ With h = 1/4: (h/3)[f₀ + f₄ + 4(f₁ + f₃) + 2f₂] = (1/12)[1.3 + 4(3.8) + 2(1.5)] = 19.5/12 = 1.625 ≈ 1.6.

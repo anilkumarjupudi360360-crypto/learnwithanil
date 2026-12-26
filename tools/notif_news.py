@@ -2487,6 +2487,51 @@ NEW['rpsc-ras-prelims-2026.html'] = dict(   # Anil, 23 Dec 2026 (RPSC RAS added)
     ])
 ASOF_PAGE['rpsc-ras-prelims-2026.html'] = '23 December 2026'
 
+NEW['ap-pgecet-2026.html'] = dict(   # Anil, 26 Dec 2026 (AP PGECET added); facts from APSCHE's AP PGECET 2026 pages on cets.apsche.ap.gov.in
+    exam='ap-pgecet', board='APSCHE', site='cets.apsche.ap.gov.in', crumb='AP PGECET 2026', faq_asof='26 December 2026',
+    title='AP PGECET 2026 – Question Papers, Pattern & Preliminary Key | Learn with Anil',
+    desc='AP PGECET 2026: the April 2026 subject papers, APSCHE\'s preliminary key and the exam pattern.',
+    h1='AP PGECET 2026: question papers and key',
+    lede='Andhra University held AP PGECET 2026 for APSCHE from 28 to 30 April 2026; APSCHE has published the master question papers with the preliminary key for 13 subjects.',
+    pdf='https://cets.apsche.ap.gov.in/PGECET/PGECET/PGECET_ExamPaper.aspx', pdfname='APSCHE AP PGECET 2026 exam papers page',
+    sections=[
+      ('Exam pattern', 'list', [
+        '120 multiple-choice questions for 120 marks in 2 hours, all from the chosen subject.',
+        'No negative marking.']),
+      ('Subjects', 'list', [
+        '13 papers, including Computer Science, Electronics & Communication, Civil, Mechanical, Electrical, Pharmacy, Chemical, Biotechnology, Food Technology, Geo-Informatics, Instrumentation, Metallurgy and Nanotechnology.']),
+    ],
+    faqs=[
+      ('Where is the AP PGECET 2026 question paper?', 'On cets.apsche.ap.gov.in, as subject-wise master question papers with key.'),
+      ('Where can I practise AP PGECET 2026 questions?', 'On Learn with Anil: CSE, ECE, Civil, Mechanical, Electrical and Pharmacy papers with APSCHE\'s answers and an explanation for each.'),
+    ])
+ASOF_PAGE['ap-pgecet-2026.html'] = '26 December 2026'
+
+
+NEW['ap-edcet-2026.html'] = dict(   # Anil, 26 Dec 2026 (AP EdCET added); facts from APSCHE's AP EdCET 2026 pages on cets.apsche.ap.gov.in
+    exam='ap-edcet', board='APSCHE', site='cets.apsche.ap.gov.in', crumb='AP EdCET 2026', faq_asof='26 December 2026',
+    title='AP EdCET 2026 – Question Papers, Pattern & Preliminary Key | Learn with Anil',
+    desc='AP EdCET 2026: the 8 May 2026 methodology papers, APSCHE\'s preliminary key and the exam pattern.',
+    h1='AP EdCET 2026: question papers and key',
+    lede='Dravidian University held AP EdCET 2026 for APSCHE on 8 May 2026 in two shifts; APSCHE has published the master question papers with the preliminary key.',
+    pdf='https://cets.apsche.ap.gov.in/EDCET/EDCET/EDCET_ExamPapersKeys.aspx', pdfname='APSCHE AP EdCET 2026 exam papers and keys page',
+    sections=[
+      ('Exam pattern', 'list', [
+        '150 multiple-choice questions for 150 marks in 2 hours.',
+        'Part A: General English 25, General Knowledge 15, Teaching Aptitude 10.',
+        'Part B: the chosen methodology 100 (Mathematics, Physical Science, Biological Science, Social Studies or English).',
+        'No negative marking.']),
+      ('Shifts', 'list', [
+        'Shift 1: Mathematics, Physical Science and Biological Science.',
+        'Shift 2: English and Social Studies.']),
+    ],
+    faqs=[
+      ('Where is the AP EdCET 2026 question paper?', 'On cets.apsche.ap.gov.in, as methodology-wise master question papers with key.'),
+      ('Where can I practise AP EdCET 2026 questions?', 'On Learn with Anil: all five methodology papers with APSCHE\'s answers and an explanation for each.'),
+    ])
+ASOF_PAGE['ap-edcet-2026.html'] = '26 December 2026'
+
+
 NEW['ap-ecet-2026.html'] = dict(   # Anil, 26 Dec 2026 (AP ECET added); facts from APSCHE's AP ECET 2026 pages on cets.apsche.ap.gov.in
     exam='ap-ecet', board='APSCHE', site='cets.apsche.ap.gov.in', crumb='AP ECET 2026', faq_asof='26 December 2026',
     title='AP ECET 2026 – Question Papers, Pattern & Preliminary Key | Learn with Anil',

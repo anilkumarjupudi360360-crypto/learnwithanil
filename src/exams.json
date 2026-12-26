@@ -1525,6 +1525,22 @@
    "live": "rajasthan-rssb/"
   },
   {
+   "id": "ap-pgecet",
+   "cat": "ap",
+   "b": "APSCHE",
+   "t": "AP PGECET",
+   "n": "Post Graduate Engineering Common Entrance Test (M.Tech / M.Pharm)",
+   "live": "ap-pgecet/"
+  },
+  {
+   "id": "ap-edcet",
+   "cat": "ap",
+   "b": "APSCHE",
+   "t": "AP EdCET",
+   "n": "Education Common Entrance Test (B.Ed admission)",
+   "live": "ap-edcet/"
+  },
+  {
    "id": "ap-ecet",
    "cat": "ap",
    "b": "APSCHE",

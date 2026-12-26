@@ -64,6 +64,8 @@ EXAM_HOME_TITLES = {
     'osssc-lab-technician': 'OSSSC Lab Technician Previous Year Question Paper with Answers',
     'rajasthan-cet': 'Rajasthan CET Previous Year Question Papers with Answers',
     'rajasthan-rssb': 'Rajasthan Patwari, LDC, VDO & 4th Grade Previous Year Papers with Answers',
+    'ap-pgecet': 'AP PGECET Question Papers with Answers & Explanations',
+    'ap-edcet': 'AP EdCET Question Papers with Answers & Explanations',
     'ap-ecet': 'AP ECET Question Papers with Answers & Explanations',
     'ap-icet': 'AP ICET Question Paper with Answers & Explanations',
     'upsc-legal-recruitment': 'UPSC Public Prosecutor (CBI & NIA) Question Paper with Answers',
