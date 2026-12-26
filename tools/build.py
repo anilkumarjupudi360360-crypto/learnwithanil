@@ -6621,7 +6621,7 @@ RRB_OA_SUBJECTS = [   # IBPS RRB Office Assistant (Clerk) Prelims: Reasoning 40 
 BANK_SUBJ_HI = {'eng': 'अंग्रेज़ी भाषा', 'qa': 'संख्यात्मक अभियोग्यता', 'rea': 'तर्कशक्ति', 'pkit': 'व्यावसायिक ज्ञान: आईटी अधिकारी',
                 'pkag': 'व्यावसायिक ज्ञान: कृषि क्षेत्र अधिकारी', 'pkhr': 'व्यावसायिक ज्ञान: मानव संसाधन अधिकारी', 'pkmk': 'व्यावसायिक ज्ञान: विपणन अधिकारी'}
 NOTESONLY = {'tgfsl-computers': 'Live · 16 free chapters + book'}   # exams with notes/books and no MCQ papers (TG FSL Computers: descriptive exam; Anil, 23 Dec 2026: "pls place this exam and book live all other exams")
-MOCKONLY = {'sbi-po', 'ibps-so', 'ibps-rrb', 'haryana-cet-group-d', 'tgpsc-mpso-aso', 'tgpsc-eo', 'nabard-grade-a', 'fmge', 'gulf-nursing', 'prometric-nursing-exam'} | {x['id'] for x in foreign_exams.FX}   # exams with a mock series and no previous papers on the site
+MOCKONLY = {'sbi-po', 'ibps-so', 'ibps-rrb', 'haryana-cet-group-d', 'tgpsc-mpso-aso', 'tgpsc-eo', 'nabard-grade-a', 'fmge', 'gulf-nursing', 'prometric-nursing-exam'} | {x['id'] for x in foreign_exams.FX} | {x['dir'] for x in foreign_exams.FX}   # exams with a mock series and no previous papers on the site
 def mo_nopub(conf):   # why a mock-only exam has no previous papers (conf 'nopub'; default: the board does not publish them), 20 Dec 2026
     return conf.get('nopub') or f"{conf['board']} does not publish its question papers, and the memory-based papers online are coaching institutes' write-ups"
 def mo_sec_limit(mk):   # sectional tests: the real section limit where the pack has one (bank exams: pmins), else a share of the full time
