@@ -6090,7 +6090,7 @@ def FAQ_SUP(total, npapers):
        'Women with a bachelor\'s degree in Home Science or Social Work, or one of the degrees the notification lists (Sociology, or B.Sc. in Food & Nutrition and related '
        'subjects with the listed science combinations), aged 18 to 44 on 1 July 2026, with the usual relaxations.'),
       ('Is there a full-length mock test for APPSC Supervisor Grade-I?',
-       'Yes. Mock 1 has both papers, Paper I General Studies & Mental Ability and Paper II Home Science & Social Work, each of 150 new questions in 150 minutes, '
+       'Yes, two so far. Mock 1 and Mock 2 each have both papers, Paper I General Studies & Mental Ability and Paper II Home Science & Social Work, each paper of 150 new questions in 150 minutes, '
        'in English and Telugu with explanations. See the <a href="/appsc-supervisor/mock-test.html">mock test page</a>. The 2022 papers can also be taken as timed tests.'),
       ('Do I need to register?',
        'Only once, and it is free. Before your first quiz or test you enter your name, phone, email and district one time; after that one ₹149 '
@@ -15176,8 +15176,8 @@ MOCK_PACKS = {
                           'Paper I: current affairs of 2026, science, history and culture, geography, environment and disaster management, polity, economy, '
                           'AP Reorganisation Act and mental ability.',
                           'Each paper: 150 questions, 150 marks, 150 minutes, as in the real exam. Your score, accuracy and topic-wise analysis come after each paper.'],
-                   mocks=[m for i in range(1, 2) for m in (
-                       dict(id=f'bk-supmk-{i}a', name=f'Mock {i} · Paper I (GS & Mental Ability)', group=f'Mock {i}', qn=150, mins=150, live=True,   # Mock 1 on 26 Dec 2026
+                   mocks=[m for i in range(1, 3) for m in (
+                       dict(id=f'bk-supmk-{i}a', name=f'Mock {i} · Paper I (GS & Mental Ability)', group=f'Mock {i}', qn=150, mins=150, live=True,   # Mocks 1 and 2 on 26 Dec 2026
                             parts=[('cur', 'Current Affairs', ['cur']), ('sci', 'General Science', ['sci']), ('ih', 'History & Culture', ['ih']),
                                    ('geo', 'Geography, Environment & Disaster Management', ['geo']), ('pol', 'Polity & Governance', ['pol']),
                                    ('eco', 'Economy & AP Issues', ['eco', 'apr']), ('men', 'Mental Ability', ['men'])]),

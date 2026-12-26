@@ -546,7 +546,7 @@ async def main():
             if not any(f.startswith(_m + '-') and f.endswith('.bin') for f in os.listdir(os.path.join(SITE, 'tgpsc-endowment-officer', 'mk'))): errors.append(f'tgpsc-endowment-officer/mk: sealed {_m} missing')
         _t = open(os.path.join(SITE, 'appsc-supervisor', 'mock-test.html'), encoding='utf-8').read()   # APPSC Supervisor Grade-I series, live since 26 Dec 2026
         if 'APPSC Supervisor Grade-I Test Series' not in _t or '?buy=mock' in _t: errors.append('appsc-supervisor/mock-test.html: should show the Supervisor Grade-I series in the All-in-One Pass')
-        for _m in ('bk-supmk-1a', 'bk-supmk-1b'):
+        for _m in ('bk-supmk-1a', 'bk-supmk-1b', 'bk-supmk-2a', 'bk-supmk-2b'):
             if f'?mock={_m}' not in _t: errors.append(f'appsc-supervisor/mock-test.html: no link to {_m}')
             if not any(f.startswith(_m + '-') and f.endswith('.bin') for f in os.listdir(os.path.join(SITE, 'appsc-supervisor', 'mk'))): errors.append(f'appsc-supervisor/mk: sealed {_m} missing')
         _t = open(os.path.join(SITE, 'tgpsc-mpso-aso', 'mock-test.html'), encoding='utf-8').read()   # Ganana MPSO-ASO (TGPSC MPSO / ASO), mock-only, live since 20 Dec 2026

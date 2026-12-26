@@ -1366,6 +1366,22 @@
    "mock": "bk-supmk-1b",
    "name": "LearnWithAnil-Supervisor-Grade-I-Mock-1-Paper-II-Home-Science-Social-Work-Mock-Test.pdf",
    "pages": 31
+  },
+  "supmk2a": {
+   "bytes": 595195,
+   "file": "appsc-supervisor-supmk2a-ab92641115.bin",
+   "key": "bk-appsc-supervisor-supmk2a",
+   "mock": "bk-supmk-2a",
+   "name": "LearnWithAnil-Supervisor-Grade-I-Mock-2-Paper-I-GS-Mental-Ability-Mock-Test.pdf",
+   "pages": 26
+  },
+  "supmk2b": {
+   "bytes": 672415,
+   "file": "appsc-supervisor-supmk2b-1959e3a9de.bin",
+   "key": "bk-appsc-supervisor-supmk2b",
+   "mock": "bk-supmk-2b",
+   "name": "LearnWithAnil-Supervisor-Grade-I-Mock-2-Paper-II-Home-Science-Social-Work-Mock-Test.pdf",
+   "pages": 30
   }
  },
  "cg-vyapam-group-2": {
