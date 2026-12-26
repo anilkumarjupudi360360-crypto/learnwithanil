@@ -517,6 +517,9 @@ async def main():
         if 'Sahyadri Group-C' not in mgc or '?buy=mock' in mgc: errors.append('mpsc-group-c/mock-test.html: should show the Sahyadri Group-C series in the All-in-One Pass')
         for _n in range(1, 9):   # Sahyadri Mocks 1-8 live (Mock 8 since 6 Dec 2026)
             if not any(f.startswith(f'bk-mgcmk-{_n}-') and f.endswith('.bin') for f in os.listdir(os.path.join(SITE, 'mpsc-group-c', 'mk'))): errors.append(f'mpsc-group-c/mk: sealed bk-mgcmk-{_n} missing')
+        ksp = open(os.path.join(SITE, 'karnataka-police-constable', 'mock-test.html'), encoding='utf-8').read()   # Abhaya KSP (KSP Constable), Mock 1 live since 26 Dec 2026
+        if 'Abhaya KSP' not in ksp or '?buy=mock' in ksp: errors.append('karnataka-police-constable/mock-test.html: should show the Abhaya KSP series in the All-in-One Pass')
+        if not any(f.startswith('bk-kspcmk-1-') and f.endswith('.bin') for f in os.listdir(os.path.join(SITE, 'karnataka-police-constable', 'mk'))): errors.append('karnataka-police-constable/mk: sealed bk-kspcmk-1 missing')
         for _n in (1, 2, 3):   # Pariksha Lab Mocks 1-3 live (Mocks 2-3 since 22 Nov 2026)
             if not any(f.startswith(f'bk-anmk-{_n}-') and f.endswith('.bin') for f in os.listdir(os.path.join(SITE, 'appsc-analyst-grade-2', 'mk'))): errors.append(f'appsc-analyst-grade-2/mk: sealed bk-anmk-{_n} missing')
         aee = open(os.path.join(SITE, 'appsc-assistant-environmental-engineer', 'mock-test.html'), encoding='utf-8').read()   # Harita AEE (APPSC AEE Paper II), live since 18 Nov 2026
@@ -541,6 +544,11 @@ async def main():
         for _m in ('bk-tgeomk-1a', 'bk-tgeomk-1b'):
             if f'?mock={_m}' not in _t: errors.append(f'tgpsc-endowment-officer/mock-test.html: no link to {_m}')
             if not any(f.startswith(_m + '-') and f.endswith('.bin') for f in os.listdir(os.path.join(SITE, 'tgpsc-endowment-officer', 'mk'))): errors.append(f'tgpsc-endowment-officer/mk: sealed {_m} missing')
+        _t = open(os.path.join(SITE, 'appsc-supervisor', 'mock-test.html'), encoding='utf-8').read()   # APPSC Supervisor Grade-I series, live since 26 Dec 2026
+        if 'APPSC Supervisor Grade-I Test Series' not in _t or '?buy=mock' in _t: errors.append('appsc-supervisor/mock-test.html: should show the Supervisor Grade-I series in the All-in-One Pass')
+        for _m in ('bk-supmk-1a', 'bk-supmk-1b'):
+            if f'?mock={_m}' not in _t: errors.append(f'appsc-supervisor/mock-test.html: no link to {_m}')
+            if not any(f.startswith(_m + '-') and f.endswith('.bin') for f in os.listdir(os.path.join(SITE, 'appsc-supervisor', 'mk'))): errors.append(f'appsc-supervisor/mk: sealed {_m} missing')
         _t = open(os.path.join(SITE, 'tgpsc-mpso-aso', 'mock-test.html'), encoding='utf-8').read()   # Ganana MPSO-ASO (TGPSC MPSO / ASO), mock-only, live since 20 Dec 2026
         if 'Ganana MPSO-ASO' not in _t or '?buy=mock' in _t: errors.append('tgpsc-mpso-aso/mock-test.html: should show the Ganana MPSO-ASO series in the All-in-One Pass')
         for _m in ('bk-gnmk-1a', 'bk-gnmk-1b', 'bk-gnmk-2a', 'bk-gnmk-2b'):
