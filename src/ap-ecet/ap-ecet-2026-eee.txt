@@ -1,0 +1,1801 @@
+# AP ECET 2026 (APSCHE, conducted by JNTU Anantapur), Electrical & Electronics Engineering, 23 April 2026, Shift 1: APSCHE's Master Question Paper with Preliminary Key (cets.apsche.ap.gov.in); the option marked correct there is the answer. Mathematics Q1-50, Physics Q51-75, Chemistry Q76-100 (the same for every branch of Shift 1), Electrical & Electronics Engineering Q101-200.
+
+Q 1 | mat | Algebra & Matrices
+In the matrix A = [1 2 3; 4 5 6; 7 4 9], the minor M₂₃ of the element a₂₃ is
+(1) 10
+(2) -10
+(3) -6
+(4) 6
+= 2
+~ Delete row 2 and column 3 to leave the determinant |1 2; 7 4| = 1·4 − 2·7 = 4 − 14 = −10, so M₂₃ = −10.
+
+Q 2 | mat | Algebra & Matrices
+If |2x 5; 8 x| = |6 −2; 7 3|, then the value of x is
+(1) 3
+(2) ±6
+(3) -3
+(4) ±2
+= 2
+~ The left determinant is 2x² − 40 and the right one is 18 + 14 = 32, so 2x² = 72, x² = 36 and x = ±6.
+
+Q 3 | mat | Algebra & Matrices
+If A is a square matrix of order 3 and |A| = 5, then the value of |2Aᵀ| is
+(1) -10
+(2) 10
+(3) 40
+(4) -40
+= 3
+~ For an n×n matrix |kA| = kⁿ|A| and |Aᵀ| = |A|, so |2Aᵀ| = 2³ × 5 = 40.
+
+Q 4 | mat | Algebra & Matrices
+Which of the following systems has non trivial solution?
+(1) AX = 0, |A| = 4
+(2) AX = 0, |A| = −4
+(3) AX = 0, |A| = 0
+(4) AX = B, |B| = 5
+= 3
+~ A homogeneous system AX = 0 has a non-trivial solution only when its coefficient matrix is singular, that is |A| = 0; with |A| ≠ 0 the only solution is X = 0.
+
+Q 5 | mat | Algebra & Matrices
+If [x+y 2; 1 x−y] = [4 2; 1 2], then the values of x and y are:
+(1) x = 3, y = 1
+(2) x = 1, y = 3
+(3) x = 2, y = 3
+(4) x = 1, y = 1
+= 1
+~ Equating corresponding entries gives x + y = 4 and x − y = 2; adding gives 2x = 6, so x = 3 and y = 1.
+
+Q 6 | mat | Algebra & Matrices
+If (x+4)/[(x+2)²(x+3)] = A/(x+2)² + B/(x+2) + C/(x+3), then A + B + C =
+(1) 2
+(2) 1
+(3) -1
+(4) 3
+= 1
+~ x + 4 = A(x+3) + B(x+2)(x+3) + C(x+2)²; x = −2 gives A = 2, x = −3 gives C = 1, and comparing x² terms gives B + C = 0, so B = −1. Hence A + B + C = 2 − 1 + 1 = 2.
+
+Q 7 | mat | Algebra & Matrices
+If x/[(x−1)²(x+2)] = A/(x−1)² + 2/[9(x−1)] + B/(x+2), then A + B =
+(1) 1/3
+(2) 1/9
+(3) -1/3
+(4) 2/3
+= 2
+~ x = A(x+2) + (2/9)(x−1)(x+2) + B(x−1)²; putting x = 1 gives 3A = 1, A = 1/3, and x = −2 gives 9B = −2, B = −2/9. So A + B = 3/9 − 2/9 = 1/9.
+
+Q 8 | mat | Trigonometry & Complex Numbers
+If tan A = 1/2 and tan B = 1/3, then A + B =
+(1) 30°
+(2) 45°
+(3) 60°
+(4) 90°
+= 2
+~ tan(A + B) = (1/2 + 1/3)/(1 − 1/6) = (5/6)/(5/6) = 1, so A + B = 45°.
+
+Q 9 | mat | Trigonometry & Complex Numbers
+If 2sin⁻¹x = sin⁻¹k, then k =
+(1) 2x√(1 − x²)
+(2) 2x
+(3) x²
+(4) 1 − 2x²
+= 1
+~ Put x = sin θ; then sin⁻¹k = 2θ, so k = sin 2θ = 2 sin θ cos θ = 2x√(1 − x²).
+
+Q 10 | mat | Trigonometry & Complex Numbers
+If sin⁻¹(5/x) + sin⁻¹(12/x) = π/2, then x =
+(1) 12
+(2) 7
+(3) 13
+(4) 15
+= 3
+~ sin⁻¹(12/x) = π/2 − sin⁻¹(5/x) = cos⁻¹(5/x), so 12/x = √(1 − 25/x²), i.e. 144 = x² − 25, x² = 169 and x = 13.
+
+Q 11 | mat | Trigonometry & Complex Numbers
+The number of solutions of the equation sin 2x − cos 2x = 2 − sin 2x lying in the interval [0, π] is
+(1) 0
+(2) 1
+(3) 2
+(4) 3
+= 3
+~ The equation is 2 sin 2x − cos 2x = 2; with t = tan x this becomes 4t − (1 − t²) = 2(1 + t²), i.e. t² − 4t + 3 = 0, so tan x = 1 or 3. That gives x = π/4 and x = tan⁻¹3 in [0, π] (x = π/2 does not satisfy it), so there are 2 solutions.
+
+Q 12 | mat | Trigonometry & Complex Numbers
+If tan θ + sec θ = √3, then the principal value of θ in [0, 2π] is
+(1) π/4
+(2) π/6
+(3) π/2
+(4) 2π/3
+= 2
+~ tan θ + sec θ = (1 + sin θ)/cos θ; at θ = π/6 this is (3/2)/(√3/2) = √3. (Solving: √3 cos θ − sin θ = 1 gives cos(θ + π/6) = 1/2, whose valid root in the range is θ = π/6.)
+
+Q 13 | mat | Trigonometry & Complex Numbers
+(tan x − 1 + sec x)/(tan x − sec x + 1) =
+(1) (1 − sin x)/cos x
+(2) (1 + sin x)/cos x
+(3) (1 + cos x)/sin x
+(4) (1 − cos x)/sin x
+= 2
+~ Replace the 1 in the numerator by sec²x − tan²x: the numerator becomes (tan x + sec x)(1 − sec x + tan x), which cancels the denominator and leaves tan x + sec x = (1 + sin x)/cos x.
+
+Q 14 | mat | Trigonometry & Complex Numbers
+tan 9° − tan 27° − tan 63° + tan 81° =
+(1) 2
+(2) 1
+(3) 4
+(4) 3
+= 3
+~ tan θ + cot θ = 2/sin 2θ, so tan 9° + tan 81° = 2/sin 18° and tan 27° + tan 63° = 2/sin 54°. With sin 18° = (√5 − 1)/4 and sin 54° = (√5 + 1)/4, the value is 8/(√5 − 1) − 8/(√5 + 1) = 8·2/4 = 4.
+
+Q 15 | mat | Trigonometry & Complex Numbers
+If cos θ = (1/2)(a + 1/a), then 4cos³θ − 3cos θ =
+(1) a³ + 1/a³
+(2) (1/2)(a³ + 1/a³)
+(3) (1/4)(a³ + 1/a³)
+(4) (1/3)(a³ + 1/a³)
+= 2
+~ 4cos³θ − 3cos θ = (1/2)(a + 1/a)³ − (3/2)(a + 1/a) = (1/2)[a³ + 1/a³ + 3(a + 1/a)] − (3/2)(a + 1/a) = (1/2)(a³ + 1/a³).
+
+Q 16 | mat | Trigonometry & Complex Numbers
+cos 6° sin 24° cos 72° =
+(1) 1/4
+(2) -1/8
+(3) -1/4
+(4) 1/8
+= 4
+~ sin 24° cos 6° = (1/2)(sin 30° + sin 18°) and cos 72° = sin 18°, so the product is (1/2)[(1/2)sin 18° + sin²18°]; with sin 18° = (√5 − 1)/4 the bracket is (√5 − 1)/8 + (3 − √5)/8 = 1/4, giving 1/8.
+
+Q 17 | mat | Trigonometry & Complex Numbers
+tan⁻¹1 + tan⁻¹2 + tan⁻¹3 =
+(1) 3π/4
+(2) π/2
+(3) π
+(4) 2π
+= 3
+~ Since 2·3 > 1, tan⁻¹2 + tan⁻¹3 = π + tan⁻¹[(2 + 3)/(1 − 6)] = π − π/4 = 3π/4; adding tan⁻¹1 = π/4 gives π.
+
+Q 18 | mat | Trigonometry & Complex Numbers
+If z₁ = 4i⁴⁰ − 5i³⁵ + 6i¹⁷ + 2, z₂ = −1 + i, then |z₁ + z₂| =
+(1) 13
+(2) 5
+(3) 15
+(4) 12
+= 1
+~ i⁴⁰ = 1, i³⁵ = i³ = −i and i¹⁷ = i, so z₁ = 4 + 5i + 6i + 2 = 6 + 11i. Then z₁ + z₂ = 5 + 12i and its modulus is √(25 + 144) = 13.
+
+Q 19 | mat | Trigonometry & Complex Numbers
+The conjugate of (1 + i)³ is
+(1) 1 + 2i
+(2) −2 + 2i
+(3) −2 − 2i
+(4) 1 − 2i
+= 3
+~ (1 + i)² = 2i, so (1 + i)³ = 2i(1 + i) = −2 + 2i, whose conjugate is −2 − 2i.
+
+Q 20 | mat | Analytical Geometry
+The equation of a circle whose centre is (−3, 2) and area is 176 units is
+(1) x² + y² + 6x − 4y − 36 = 0
+(2) x² + y² + 6x − 4y − 43 = 0
+(3) x² + y² − 6x + 4y − 36 = 0
+(4) x² + y² − 6x + 4y − 43 = 0
+= 2
+~ πr² = 176 with π = 22/7 gives r² = 56. The circle (x + 3)² + (y − 2)² = 56 expands to x² + y² + 6x − 4y + 13 − 56 = 0, i.e. x² + y² + 6x − 4y − 43 = 0.
+
+Q 21 | mat | Analytical Geometry
+The equation of a circle whose centre is (2, −1) and which passes through the point (3, 6) is
+(1) x² + y² + 4x + 2y − 45 = 0
+(2) x² + y² − 2x + 2y − 50 = 0
+(3) x² + y² + 2x + 2y − 50 = 0
+(4) x² + y² − 4x + 2y − 45 = 0
+= 4
+~ r² = (3 − 2)² + (6 + 1)² = 50, so (x − 2)² + (y + 1)² = 50, which expands to x² + y² − 4x + 2y + 5 − 50 = 0, i.e. x² + y² − 4x + 2y − 45 = 0.
+
+Q 22 | mat | Analytical Geometry
+If the parabola y² = 4ax passes through the point (3, 2) then the length of its latus rectum is:
+(1) 4/3
+(2) 4
+(3) 2/3
+(4) 1/3
+= 1
+~ Substituting (3, 2) gives 4 = 12a, so a = 1/3, and the latus rectum 4a = 4/3.
+
+Q 23 | mat | Analytical Geometry
+The line y = mx + 2 is a tangent to the parabola y² = 8x if
+(1) m = 1
+(2) m = 2
+(3) m = 3
+(4) m = 4
+= 1
+~ For y² = 4ax (here a = 2), y = mx + c is a tangent when c = a/m; so 2 = 2/m and m = 1.
+
+Q 24 | mat | Analytical Geometry
+The length of the latus rectum and eccentricity of the hyperbola 9x² − 16y² = 144 are
+(1) (9/4, 5/4)
+(2) (9/2, 5/4)
+(3) (9/2, 5/2)
+(4) (9, 5/2)
+= 2
+~ In standard form x²/16 − y²/9 = 1, so a = 4, b = 3; latus rectum 2b²/a = 18/4 = 9/2 and e = √(1 + 9/16) = 5/4.
+
+Q 25 | mat | Analytical Geometry
+The equation of the ellipse with foci at (±3, 0) and the eccentricity as 1/3 is:
+(1) x²/81 + y²/72 = 1
+(2) x²/9 + y²/8 = 1
+(3) x²/8 + y²/9 = 1
+(4) x²/3 + y²/2 = 1
+= 1
+~ ae = 3 with e = 1/3 gives a = 9, so a² = 81 and b² = a²(1 − e²) = 81 − 9 = 72, giving x²/81 + y²/72 = 1.
+
+Q 26 | mat | Calculus
+lim (x→∞) (1 + 1/x)ˣ =
+(1) 0
+(2) 1
+(3) e
+(4) ∞
+= 3
+~ This is the standard 1^∞ limit that defines e: lim (1 + 1/x)ˣ as x→∞ equals e.
+
+Q 27 | mat | Calculus
+lim (x→0) [√(1+x) − 1]/x =
+(1) 0
+(2) 1/2
+(3) 1
+(4) ∞
+= 2
+~ Multiply numerator and denominator by √(1+x) + 1: the expression becomes 1/(√(1+x) + 1), which tends to 1/2 as x→0.
+
+Q 28 | mat | Calculus
+If y = (a cos x + b sin x + c)/sin x, then dy/dx =
+(1) −a cosec²x − c cosec x cot x
+(2) −a
+(3) −a cosec²x + b sec²x + c cosec x cot x
+(4) a cosec²x − c cosec x cot x
+= 1
+~ Write y = a cot x + b + c cosec x. Differentiating term by term gives dy/dx = −a cosec²x − c cosec x cot x (the constant b vanishes).
+
+Q 29 | mat | Calculus
+If y = √(x + √(x + √(x + … ∞))), then dy/dx =
+(1) 1/(2y)
+(2) 1/(1 − 2y)
+(3) 1/(2(1 − 2y))
+(4) −1/(1 − 2y)
+= 4
+~ The expression repeats, so y = √(x + y), i.e. y² = x + y. Differentiating, 2y·y′ = 1 + y′, so y′ = 1/(2y − 1) = −1/(1 − 2y).
+
+Q 30 | mat | Calculus
+Slope of the tangent to the curve y = 9x² + 7x⁴ + 5 at the point x = 1 is
+(1) 28
+(2) 16
+(3) 46
+(4) 1/46
+= 3
+~ dy/dx = 18x + 28x³; at x = 1 the slope is 18 + 28 = 46.
+
+Q 31 | mat | Calculus
+If f(x) = 4(5ˣ) for x < 0 and f(x) = 8k + x for x ≥ 0, then f′(−1) =
+(1) (2/5) log 5
+(2) (4/5) log 5
+(3) (3/5) log 5
+(4) 20 log 5
+= 2
+~ Near x = −1 the function is 4·5ˣ, so f′(x) = 4·5ˣ·log 5. At x = −1 this is 4·(1/5)·log 5 = (4/5) log 5.
+
+Q 32 | mat | Calculus
+If 2ˣ + 2ʸ = 2ˣ⁺ʸ, then dy/dx =
+(1) 1 − 2ʸ
+(2) 1 − 1/2ʸ
+(3) 1 + 2⁻ʸ
+(4) 1 + 2ʸ
+= 1
+~ Differentiating gives 2ˣ + 2ʸy′ = 2ˣ⁺ʸ(1 + y′), so y′ = 2ˣ(2ʸ − 1)/[2ʸ(1 − 2ˣ)]. From the given relation 2ˣ = 2ʸ/(2ʸ − 1), so 1 − 2ˣ = −1/(2ʸ − 1). Substituting gives y′ = −(2ʸ − 1) = 1 − 2ʸ.
+
+Q 33 | mat | Calculus
+If y + sin⁻¹(1 − x²) = eˣ, then dy/dx =
+(1) eˣ − 2/√(2 − x²)
+(2) eˣ − 2/√(2 + x²)
+(3) eˣ + 2/√(2 − x²)
+(4) eˣ + 2/√(2 + x²)
+= 3
+~ y = eˣ − sin⁻¹(1 − x²). The derivative of sin⁻¹(1 − x²) is −2x/√(1 − (1 − x²)²) = −2x/(x√(2 − x²)) = −2/√(2 − x²) for x > 0, so dy/dx = eˣ + 2/√(2 − x²).
+
+Q 34 | mat | Calculus
+If y(x) = xˣ, x > 0, then y″(2) − 2y′(2) =
+(1) 4 logₑ2 − 2
+(2) 4 logₑ2 + 2
+(3) 4 (logₑ2)² + 2
+(4) 4 (logₑ2)² − 2
+= 4
+~ y′ = xˣ(1 + ln x) and y″ = xˣ[(1 + ln x)² + 1/x]. At x = 2: y′ = 4(1 + ln 2) and y″ = 4(1 + ln 2)² + 2. So y″ − 2y′ = 4 + 8 ln 2 + 4(ln 2)² + 2 − 8 − 8 ln 2 = 4(ln 2)² − 2.
+
+Q 35 | mat | Calculus
+If z = x²y³ + eʸ sin x, then ∂²z/∂x∂y =
+(1) 6xy² + eʸ cos x
+(2) 3x²y² + eʸ sin x
+(3) 3x²y² + eʸ cos x
+(4) 6xy² + eʸ sin x
+= 1
+~ ∂z/∂x = 2xy³ + eʸ cos x. Differentiating this with respect to y gives 6xy² + eʸ cos x.
+
+Q 36 | mat | Calculus
+∫ dx/(sin²x cos²x) =
+(1) tan x + cot x + c
+(2) tan x − cot x + c
+(3) tan x cot x + c
+(4) tan x + sec x + c
+= 2
+~ Write 1 = sin²x + cos²x, so the integrand is sec²x + cosec²x. Its integral is tan x − cot x + c.
+
+Q 37 | mat | Calculus
+∫ dx/(√(x + 1) + √x) =
+(1) (2/3)[(x + 1)^(3/2) − x^(3/2)] + c
+(2) (2/3)[(x + 1)^(3/2) + x^(3/2)] + c
+(3) (3/2)[(x + 1)^(3/2) − x^(3/2)] + c
+(4) (3/2)[(x + 1)^(3/2) + x^(3/2)] + c
+= 1
+~ Rationalising, 1/(√(x+1) + √x) = √(x+1) − √x because (x+1) − x = 1. Integrating gives (2/3)[(x+1)^(3/2) − x^(3/2)] + c.
+
+Q 38 | mat | Calculus
+If ∫ (sin³x + cos³x)/(sin²x cos²x) dx = A sec x + B cosec x + c, then (A, B) are
+(1) (1, 1)
+(2) (−1, −1)
+(3) (1, −1)
+(4) (−1, 1)
+= 3
+~ The integrand splits into sin x/cos²x + cos x/sin²x = sec x tan x + cosec x cot x. Integrating gives sec x − cosec x + c, so A = 1 and B = −1.
+
+Q 39 | mat | Calculus
+The integral of f(x) = 1 + x² + x⁴ with respect to x² is
+(1) x + x³/3 + x⁵/5 + C
+(2) x³/3 + x⁵/5 + C
+(3) x² + x⁴/4 + x⁶/6 + C
+(4) x² + x⁴/2 + x⁶/3 + C
+= 4
+~ Put t = x². Then ∫(1 + t + t²) dt = t + t²/2 + t³/3 + C = x² + x⁴/2 + x⁶/3 + C.
+
+Q 40 | mat | Calculus
+∫₀^(π/2) sin¹⁰⁰x/(sin¹⁰⁰x + cos¹⁰⁰x) dx =
+(1) π/2
+(2) π/4
+(3) 100
+(4) 50
+= 2
+~ Replacing x by π/2 − x turns the integrand into cos¹⁰⁰x/(sin¹⁰⁰x + cos¹⁰⁰x). Adding the two forms gives 2I = ∫₀^(π/2) 1 dx = π/2, so I = π/4.
+
+Q 41 | mat | Calculus
+∫₀¹ x√(x² + 4) dx =
+(1) (1/3)[5√5 − 4]
+(2) (1/2)[5√5 − 8]
+(3) (1/3)[5√5 − 8]
+(4) (1/3)[5√5 + 4]
+= 3
+~ An antiderivative is (1/3)(x² + 4)^(3/2). From 0 to 1 this gives (1/3)(5^(3/2) − 4^(3/2)) = (1/3)(5√5 − 8).
+
+Q 42 | mat | Calculus
+∫ from −π/6 to π/6 of (sin⁵x cos³x)/x⁴ dx =
+(1) π/2
+(2) π/4
+(3) 0
+(4) 1
+= 3
+~ sin⁵x is odd while cos³x and x⁴ are even, so the integrand is odd. The integral of an odd function over a symmetric interval [−a, a] is 0.
+
+Q 43 | mat | Calculus
+∫ dx/√(16 − 25x²) =
+(1) (1/5) sin⁻¹(5x/4) + c
+(2) sin⁻¹(5x/4) + c
+(3) (1/5) sin⁻¹(x/4) + c
+(4) (1/5) sin⁻¹(4x/5) + c
+= 1
+~ √(16 − 25x²) = 5√((4/5)² − x²), and ∫dx/√(a² − x²) = sin⁻¹(x/a). This gives (1/5) sin⁻¹(5x/4) + c.
+
+Q 44 | mat | Differential Equations & Laplace Transforms
+The solution of the differential equation x dy/dx + y = 0 passing through the point (1, 1) is y =
+(1) x²
+(2) x⁻¹
+(3) x⁻²
+(4) x
+= 2
+~ x dy/dx + y = d(xy)/dx = 0, so xy = c. The point (1, 1) gives c = 1, so y = 1/x = x⁻¹.
+
+Q 45 | mat | Differential Equations & Laplace Transforms
+Degree of the differential equation y = x dy/dx + a√(1 + (dy/dx)²) is
+(1) 4
+(2) 3
+(3) 2
+(4) 1
+= 3
+~ Clearing the radical gives (y − x dy/dx)² = a²(1 + (dy/dx)²), a polynomial in dy/dx whose highest power is 2. So the degree is 2.
+
+Q 46 | mat | Differential Equations & Laplace Transforms
+The order of the differential equation of all circles passing through the origin and having their centers on the x-axis is
+(1) 4
+(2) 3
+(3) 2
+(4) 1
+= 4
+~ Such circles are x² + y² − 2ax = 0, with only one arbitrary constant a. Eliminating one constant needs one differentiation, so the order is 1.
+
+Q 47 | mat | Differential Equations & Laplace Transforms
+If a and b are arbitrary constants, then the differential equation representing the family of curves y = a sin(x + b) is
+(1) d²y/dx² − y = 0
+(2) d²y/dx² + y = 0
+(3) d²y/dx² − y² = 0
+(4) dy/dx − y = 0
+= 2
+~ y′ = a cos(x + b) and y″ = −a sin(x + b) = −y. Eliminating both constants gives d²y/dx² + y = 0.
+
+Q 48 | mat | Differential Equations & Laplace Transforms
+The differential equation is dy/dx + y/x = 0 and y(1) = 2. Then the value of y(3) =
+(1) 2
+(2) 3
+(3) 2/3
+(4) 1
+= 3
+~ Separating variables, dy/y = −dx/x, so xy = c. y(1) = 2 gives c = 2, so y = 2/x and y(3) = 2/3.
+
+Q 49 | mat | Differential Equations & Laplace Transforms
+The general solution of the differential equation dy/dx = eˣ⁻ʸ + x²e⁻ʸ is
+(1) e⁻ʸ = eˣ + x³/3 + c
+(2) eʸ = eˣ + x³/3 + c
+(3) eʸ = eˣ + x³ + c
+(4) eʸ = eˣ + c
+= 2
+~ dy/dx = e⁻ʸ(eˣ + x²), so eʸ dy = (eˣ + x²) dx. Integrating both sides gives eʸ = eˣ + x³/3 + c.
+
+Q 50 | mat | Differential Equations & Laplace Transforms
+The differential equation is dy/dx + y tan x = sec x and y(0) = 1. Then the value of y(π/4) =
+(1) 0
+(2) √2
+(3) 1
+(4) −1
+= 2
+~ The integrating factor is e^(∫tan x dx) = sec x, so y sec x = ∫sec²x dx = tan x + c. y(0) = 1 gives c = 1, so y = (tan x + 1) cos x. At π/4 this is 2·(1/√2) = √2.
+
+Q 51 | phy | Mechanics & Properties of Matter
+If P = F·v sin βt, where F is force and v is velocity, then the dimensions of P and β are
+(1) ML²T⁻³, T⁻¹
+(2) MLT⁻², T⁻²
+(3) ML²T⁻¹, T⁻¹
+(4) ML²T³, T⁻²
+= 1
+~ The argument of a sine must be dimensionless, so βt has no dimensions and β has dimensions T⁻¹. P = F·v is power, [MLT⁻²][LT⁻¹] = ML²T⁻³.
+
+Q 52 | phy | Mechanics & Properties of Matter
+If velocity V, energy E and time T are chosen as fundamental quantities, then the dimensional representation of surface tension in this system will be
+(1) E¹V⁻²T⁻²
+(2) E¹V⁻¹T⁻²
+(3) E⁻²V⁻¹T⁻³
+(4) E¹V⁻²T⁻¹
+= 1
+~ Surface tension is energy per unit area. A length can be written as velocity × time (VT), so area is V²T², giving surface tension = E/(V²T²) = E¹V⁻²T⁻².
+
+Q 53 | phy | Mechanics & Properties of Matter
+If |A + B| = |A − B|, then the angle between the two vectors A and B is
+(1) 0°
+(2) 180°
+(3) 120°
+(4) 90°
+= 4
+~ Squaring both sides gives A² + B² + 2AB cos θ = A² + B² − 2AB cos θ, so 4AB cos θ = 0 and cos θ = 0. The vectors are perpendicular, θ = 90°.
+
+Q 54 | phy | Mechanics & Properties of Matter
+An aeroplane is moving in a circular path with a speed of 450 km/h. What is the change in velocity in half revolution?
+(1) 0 km/h
+(2) 450 km/h
+(3) 250 km/h
+(4) 900 km/h
+= 4
+~ After half a revolution the velocity has the same magnitude but points in the opposite direction. The change is v − (−v) = 2v = 2 × 450 = 900 km/h.
+
+Q 55 | phy | Mechanics & Properties of Matter
+The ratio between maximum and minimum values of two vectors A and B (A > B) is 1:4. Then the ratio between the magnitudes of two vectors is
+(1) 3:2
+(2) 5:3
+(3) 2:3
+(4) 3:5
+= 2
+~ The resultant is largest (A + B) when the vectors are parallel and smallest (A − B) when antiparallel; taking the intended ratio of maximum to minimum as 4:1, (A + B)/(A − B) = 4 gives A + B = 4A − 4B, so 3A = 5B and A:B = 5:3.
+
+Q 56 | phy | Mechanics & Properties of Matter
+The magnitudes of three vectors A, B and C are 12, 5 and 13 units respectively and A + B = C. The angle between A and B is
+(1) 0°
+(2) 120°
+(3) 90°
+(4) 45°
+= 3
+~ C² = A² + B² + 2AB cos θ gives 169 = 144 + 25 + 120 cos θ, so cos θ = 0. Since 12² + 5² = 13², the vectors A and B are at 90°.
+
+Q 57 | phy | Mechanics & Properties of Matter
+A body falling from height 'H' takes time 'T' seconds to reach the ground. The time taken to cover the second half of height is
+(1) T/√2
+(2) √2 T
+(3) ((√2 − 1)/√2) T
+(4) (1/(√2 − 1)) T
+= 3
+~ From rest, h = ½gt², so time ∝ √h. The first half of the height (H/2) takes T/√2. The second half therefore takes T − T/√2 = ((√2 − 1)/√2) T.
+
+Q 58 | phy | Mechanics & Properties of Matter
+With what speed should a body be thrown upwards so that the distances covered in the 5th second and 6th second are equal?
+(1) 75 m/s
+(2) √98 m/s
+(3) 49 m/s
+(4) 19.8 m/s
+= 3
+~ The distances in the 5th and 6th seconds are equal only if the body reaches its highest point at t = 5 s, so that the motion is symmetric about that instant. Then u = gt = 9.8 × 5 = 49 m/s.
+
+Q 59 | phy | Mechanics & Properties of Matter
+A body of mass 1 kg starts moving from rest under the action of a force which varies with displacement as F = 2x + 5 (in newtons). The work done by this force to displace the body from x = 0 to x = 2 m is:
+(1) 8 J
+(2) 10 J
+(3) 12 J
+(4) 14 J
+= 4
+~ W = ∫₀² (2x + 5) dx = [x² + 5x]₀² = 4 + 10 = 14 J.
+
+Q 60 | phy | Mechanics & Properties of Matter
+The potential energy of a particle is given by U(x) = 20 + (x − 2)², where U is in joules and x in metres. The minimum potential energy and the position where it occurs are:
+(1) 20 J at x = 2
+(2) 2 J at x = 20 m
+(3) 22 J at x = 2 m
+(4) 0 J at x = 2 m
+= 1
+~ The squared term (x − 2)² is never negative and is zero at x = 2 m. So the least value of U is 20 + 0 = 20 J, at x = 2 m.
+
+Q 61 | phy | Mechanics & Properties of Matter
+Power supplied to a particle of mass 2 kg varies with time as P = 3t²/2 watt, where t is in seconds. If velocity at t = 0 is zero, the velocity at t = 2 s is:
+(1) 1 m/s
+(2) 2 m/s
+(3) √2 m/s
+(4) 4 m/s
+= 2
+~ Work done = ∫₀² (3t²/2) dt = [t³/2]₀² = 4 J, and all of it becomes kinetic energy. ½ × 2 × v² = 4 gives v² = 4, so v = 2 m/s.
+
+Q 62 | phy | Mechanics & Properties of Matter
+A pump is used to deliver water at a certain rate from a given pipe. To obtain twice the volume of water from the same pipe in the same time, by what factor must the power of the motor pump be increased? (Assume ideal conditions, g = 10 m s⁻²)
+(1) 4
+(2) 8
+(3) 16
+(4) 32
+= 2
+~ With the same pipe area, twice the volume per second needs twice the water speed. The power goes into the water's kinetic energy per second, P = ½(ρAv)v² = ½ρAv³, so doubling v multiplies the power by 2³ = 8.
+
+Q 63 | phy | Waves, Sound & Optics
+Two identical piano wires, when tuned to a fundamental frequency of 400 Hz, produce no beats. One wire is then slightly tightened, and the beat frequency heard is 2 Hz. What is the new fundamental frequency of the tightened wire?
+(1) 398 Hz
+(2) 402 Hz
+(3) 404 Hz
+(4) 396 Hz
+= 2
+~ The frequency of a stretched string rises with tension (f ∝ √T), so the tightened wire's frequency goes above 400 Hz. A beat frequency of 2 Hz means it differs by 2 Hz, so it is 402 Hz.
+
+Q 64 | phy | Waves, Sound & Optics
+A source of sound of frequency 500 Hz is moving towards an observer with velocity 30 m/s. The speed of sound is 330 m/s. The frequency heard by the observer will be:
+(1) 450 Hz
+(2) 550 Hz
+(3) 600 Hz
+(4) 500 Hz
+= 2
+~ For a source moving towards a stationary observer, f' = f·v/(v − vs) = 500 × 330/(330 − 30) = 500 × 330/300 = 550 Hz.
+
+Q 65 | phy | Waves, Sound & Optics
+In acoustics, 'noise' is generally characterized by:
+(1) Irregular and non-periodic vibrations
+(2) A constant pitch and frequency
+(3) Vibrations that follow a harmonic series
+(4) Regular and periodic vibrations
+= 1
+~ Musical sound comes from regular, periodic vibrations with a definite pitch. Noise comes from irregular, non-periodic vibrations with no definite pitch.
+
+Q 66 | phy | Waves, Sound & Optics
+If the volume of a room is doubled and the total absorption is halved, the reverberation time will:
+(1) Remain unchanged
+(2) Be doubled
+(3) Become four times
+(4) Be halved
+= 3
+~ By Sabine's formula T = 0.161 V/A, the reverberation time is proportional to V/A. Doubling V and halving A multiplies V/A by 2 × 2 = 4, so the reverberation time becomes four times.
+
+Q 67 | phy | Waves, Sound & Optics
+In a closed hall of volume 5000 m³, the total absorption of the interior surfaces is 200 metric sabin. The reverberation time is:
+(1) 1 s
+(2) 2 s
+(3) 3 s
+(4) 4 s
+= 4
+~ Sabine's formula gives T = 0.161 V/A = 0.161 × 5000/200 = 4.025 s, which is about 4 s.
+
+Q 68 | phy | Heat & Thermodynamics
+In an isothermal process
+(1) Internal energy of the system never remains constant
+(2) Total heat energy of the system remains constant
+(3) Volume of the system remains constant
+(4) Temperature of the system remains constant
+= 4
+~ An isothermal process is one carried out at constant temperature. For an ideal gas this also keeps the internal energy constant, while heat flows in or out and the volume changes.
+
+Q 69 | phy | Heat & Thermodynamics
+If the pressure of an ideal gas is doubled and its absolute temperature is halved, the volume will become:
+(1) 1/4 of initial volume
+(2) 1/2 initial volume
+(3) Same as initial volume
+(4) 2 times of initial volume
+= 1
+~ From PV = nRT, V ∝ T/P. With T halved and P doubled, V becomes (1/2)/2 = 1/4 of the initial volume.
+
+Q 70 | phy | Heat & Thermodynamics
+At constant temperature, the product PV is plotted against pressure P for an ideal gas. The graph obtained is:
+(1) Straight line parallel to P-axis
+(2) Straight line with positive slope
+(3) Straight line through origin
+(4) Parabola
+= 1
+~ By Boyle's law, PV = nRT is constant at constant temperature whatever the pressure. A PV against P graph is therefore a horizontal straight line parallel to the P-axis.
+
+Q 71 | phy | Heat & Thermodynamics
+A bubble of an ideal gas rises from the bottom of a lake to the surface. At the bottom, the pressure is 3 atm and the temperature is 7 °C. At the surface, the pressure is 1 atm and the temperature is 27 °C. If the initial volume of the bubble was V₀, what is its volume Vf at the surface?
+(1) 3 V₀
+(2) 3.21 V₀
+(3) 0.9 V₀
+(4) 5.4 V₀
+= 2
+~ Using P₁V₁/T₁ = P₂V₂/T₂ with T₁ = 280 K and T₂ = 300 K: Vf = V₀ × (3/1) × (300/280) = 3.214 V₀ ≈ 3.21 V₀.
+
+Q 72 | phy | Heat & Thermodynamics
+The R.M.S. speed of oxygen molecules at 27 °C is v. At 927 °C, the rms speed will be:
+(1) v
+(2) v/2
+(3) 2v
+(4) 4v
+= 3
+~ The rms speed is proportional to √T (absolute). T rises from 300 K to 1200 K, four times, so the rms speed becomes √4 × v = 2v.
+
+Q 73 | phy | Electricity, Magnetism & Modern Physics
+In a photoelectric experiment, the stopping potential for incident light of wavelength 4000 Å is 2 V. If the wavelength is changed to 3000 Å, the new stopping potential will be approximately: (Use h = 4.14 × 10⁻¹⁵ eV·s, c = 3 × 10⁸ m/s)
+(1) 2 V
+(2) 3.03 V
+(3) 4.14 V
+(4) 1.5 V
+= 2
+~ hc = 4.14 × 10⁻¹⁵ × 3 × 10⁸ = 1.242 × 10⁻⁶ eV·m, so photon energies are 3.105 eV at 4000 Å and 4.14 eV at 3000 Å. The work function is 3.105 − 2 = 1.105 eV, so the new stopping potential is 4.14 − 1.105 ≈ 3.03 V.
+
+Q 74 | phy | Waves, Sound & Optics
+In optical fibre communication, the signal is transmitted in the form of:
+(1) Electrical pulses
+(2) Light pulses
+(3) Radio waves
+(4) Sound waves
+= 2
+~ An optical fibre guides light by total internal reflection. The information is sent as pulses of light, usually from a laser or LED, along the fibre.
+
+Q 75 | phy | Electricity, Magnetism & Modern Physics
+In a superconducting ring, a persistent current has been flowing without decay for years. This is possible because:
+(1) Resistance is exactly zero and flux is quantized
+(2) Resistance is very small but finite
+(3) The ring is at absolute zero temperature
+(4) Magnetic field lines are expelled
+= 1
+~ Below its critical temperature a superconductor has exactly zero DC resistance, so no energy is lost as heat. The magnetic flux through the ring is locked to a whole number of flux quanta and cannot change, so the current keeps flowing without decay.
+
+Q 76 | che | Atomic Structure & Bonding
+The pair of orbitals with electron density maximum along the axes is
+(1) dxy, dyz
+(2) dz², dx²−y²
+(3) dxz, dz²
+(4) dxz, pz
+= 2
+~ The lobes of dz² lie along the z-axis and those of dx²−y² lie along the x- and y-axes, so both have maximum electron density on the axes. The dxy, dyz and dxz orbitals have their lobes between the axes.
+
+Q 77 | che | Atomic Structure & Bonding
+The angular momentum of an electron in an orbit X of hydrogen atom is 2h/π. Maximum number of orbitals possible in X is
+(1) 4
+(2) 9
+(3) 16
+(4) 25
+= 3
+~ Bohr's condition gives mvr = nh/2π; setting nh/2π = 2h/π gives n = 4. The shell n = 4 has n² = 16 orbitals.
+
+Q 78 | che | Atomic Structure & Bonding
+The four quantum numbers for the electron in the outermost orbital of potassium (Z=19) are
+(1) n=4, l=2, m=−1, s=+1/2
+(2) n=4, l=0, m=0, s=+1/2
+(3) n=3, l=0, m=1, s=+1/2
+(4) n=4, l=3, m=−2, s=−1/2
+= 2
+~ Potassium is [Ar] 4s¹, so its outermost electron is in the 4s orbital: n = 4, l = 0, m = 0, s = +1/2. Option (3) is also impossible because m cannot be 1 when l = 0.
+
+Q 79 | che | Atomic Structure & Bonding
+In which of the following, the number of bonding electrons and non-bonding electrons are in 3:2 ratio?
+(1) N₂
+(2) O₂
+(3) HCl
+(4) F₂
+= 1
+~ In N≡N there are 3 bond pairs (6 bonding electrons) and one lone pair on each N (4 non-bonding electrons), giving 6:4 = 3:2. O₂ has 4:8, HCl 2:6 and F₂ 2:12.
+
+Q 80 | che | Atomic Structure & Bonding
+Which one of the following statements is not correct?
+(1) Ionic bond is non directional bond
+(2) The maximum number of bond pairs between two atoms is 3
+(3) Covalent compounds conduct electricity in fused state
+(4) Ionic compounds are generally soluble in water
+= 3
+~ Covalent compounds are made of neutral molecules with no free ions, so they do not conduct electricity even when molten. It is ionic compounds that conduct in the fused state, so statement (3) is the wrong one.
+
+Q 81 | che | Solutions, Acids & Electrochemistry
+12.6 g of oxalic acid, H₂C₂O₄.2H₂O (M.wt 126) is present in 1500 mL of solution. The normality of that solution is
+(1) 0.266 N
+(2) 0.133 N
+(3) 0.399 N
+(4) 0.430 N
+= 2
+~ Oxalic acid is dibasic, so its equivalent weight is 126/2 = 63. Equivalents = 12.6/63 = 0.2, and normality = 0.2/1.5 L = 0.133 N.
+
+Q 82 | che | Solutions, Acids & Electrochemistry
+Which of the following has highest equivalent weight? (Given: At.wt H=1, C=12, O=16, S=32, Na=23, Ca=40)
+(1) Sulphuric acid
+(2) Sodium carbonate
+(3) Sodium sulphate
+(4) Calcium carbonate
+= 3
+~ Equivalent weights: H₂SO₄ = 98/2 = 49, Na₂CO₃ = 106/2 = 53, Na₂SO₄ = 142/2 = 71, CaCO₃ = 100/2 = 50. Sodium sulphate has the highest value.
+
+Q 83 | che | Solutions, Acids & Electrochemistry
+Identify the pair of gases which have same number of molecules at S.T.P?
+(1) 11 g of CO₂ and 14 g of N₂
+(2) 16 g of O₃ and 16 g of CH₄
+(3) 5 g of H₂ and 40 g of CH₄
+(4) 28 g of N₂ and 22 g of CO₂
+= 3
+~ 5 g H₂ = 5/2 = 2.5 mol and 40 g CH₄ = 40/16 = 2.5 mol, so they have equal numbers of molecules. The other pairs are unequal: 0.25 vs 0.5, 1/3 vs 1, and 1 vs 0.5 mol.
+
+Q 84 | che | Solutions, Acids & Electrochemistry
+100 mL of 0.1 M HCl and 100 mL of 0.05 M H₂SO₄ are mixed and the solution is diluted to 2.0 L by adding water. The pH of the resulting solution is
+(1) 1
+(2) 3
+(3) 2
+(4) 4
+= 3
+~ H⁺ from HCl = 0.1 × 0.1 = 0.01 mol and from H₂SO₄ = 2 × 0.05 × 0.1 = 0.01 mol, a total of 0.02 mol. In 2.0 L, [H⁺] = 0.01 M, so pH = 2.
+
+Q 85 | che | Solutions, Acids & Electrochemistry
+According to Arrhenius theory of acids and bases, which of the following is an example of Arrhenius base?
+(1) H₂SO₄
+(2) NH₃
+(3) NaOH
+(4) CaO
+= 3
+~ An Arrhenius base is a substance that gives OH⁻ ions directly on dissolving in water. NaOH contains OH⁻ and releases it in water, so it is the textbook Arrhenius base. H₂SO₄ is an acid, and NH₃ and CaO contain no OH group.
+
+Q 86 | che | Solutions, Acids & Electrochemistry
+Electrolysis of an aqueous solution of Na₂SO₄ between Pt electrodes liberates a gas X at anode and gas Y at cathode. X and Y respectively are
+(1) H₂, O₂
+(2) O₂, H₂
+(3) SO₂, H₂
+(4) H₂, SO₂
+= 2
+~ Water is oxidised at the anode in preference to sulphate ions, giving O₂. Water is reduced at the cathode in preference to Na⁺, giving H₂. So X = O₂ and Y = H₂.
+
+Q 87 | che | Solutions, Acids & Electrochemistry
+The wrong statement regarding Galvanic cell is
+(1) In this spontaneous redox reaction occurs
+(2) Salt bridge maintains electrical neutrality between the two solutions
+(3) Anode is represented by (+) and cathode by (−)
+(4) At anode oxidation occurs
+= 3
+~ In a galvanic cell the anode, where oxidation releases electrons, is the negative terminal and the cathode is positive. Statement (3) has the signs reversed, so it is the wrong one.
+
+Q 88 | che | Solutions, Acids & Electrochemistry
+Which of the following is a weak electrolyte?
+(1) H₂CO₃
+(2) H₂SO₄
+(3) NaCl
+(4) NaOH
+= 1
+~ Carbonic acid ionises only partly in water, so it is a weak electrolyte. H₂SO₄, NaCl and NaOH ionise almost completely and are strong electrolytes.
+
+Q 89 | che | Water, Corrosion & Polymers
+The exhausted anion-exchange resin is regenerated with
+(1) dilute NaOH solution
+(2) dilute NaCl solution
+(3) dilute HCl solution
+(4) dilute Na₂SO₄ solution
+= 1
+~ An anion-exchange resin swaps its OH⁻ ions for anions in the water. Treating the exhausted resin with dilute NaOH puts OH⁻ back in place of the held anions. Dilute HCl is used to regenerate the cation-exchange resin.
+
+Q 90 | che | Water, Corrosion & Polymers
+A sample of water is known to contain Mg(HCO₃)₂ = 7.3 mg/L, Ca(HCO₃)₂ = 8.1 mg/L and 27.2 mg/L of CaSO₄. The total hardness associated with water sample (in ppm) in equivalents of CaCO₃ is (At.wt H=1, C=12, O=16, Mg=24, Ca=40, S=32)
+(1) 20
+(2) 25
+(3) 30
+(4) 40
+= 3
+~ CaCO₃ equivalents: Mg(HCO₃)₂ = 7.3 × 100/146 = 5, Ca(HCO₃)₂ = 8.1 × 100/162 = 5, CaSO₄ = 27.2 × 100/136 = 20. Total hardness = 5 + 5 + 20 = 30 ppm.
+
+Q 91 | che | Water, Corrosion & Polymers
+The type of functional group associated with cation exchange resin is
+(1) −OH
+(2) −SO₃H
+(3) −NH₂
+(4) −CHO
+= 2
+~ Cation-exchange resins carry acidic groups such as −SO₃H (or −COOH), whose H⁺ ions are exchanged for Ca²⁺ and Mg²⁺ in the water. Basic groups such as −NH₂ or −OH are found on anion-exchange resins.
+
+Q 92 | che | Water, Corrosion & Polymers
+Identify the incorrect statement about the corrosion
+(1) In the composition type of galvanic cell, metal with lower standard reduction potential undergoes corrosion
+(2) In stress cell type of galvanic cell, corrosion occurs at the stressed area of the metal
+(3) The rate of corrosion is more, when the area of cathode is smaller
+(4) In concentration cell type of galvanic cell, the metal below the water level undergoes corrosion readily
+= 3
+~ Corrosion is fastest when the anode is small and the cathode is large, because the current from a large cathode is concentrated on a small anode. A smaller cathode therefore slows corrosion, which makes statement (3) incorrect.
+
+Q 93 | che | Water, Corrosion & Polymers
+In galvanised iron
+(1) Zn acts as anode and Fe acts as cathode
+(2) Zn acts as cathode and Fe acts as anode
+(3) Sn acts as anode and Fe acts as cathode
+(4) Sn acts as cathode and Fe acts as anode
+= 1
+~ Galvanising coats iron with zinc. Zinc is more electropositive (lower reduction potential) than iron, so it acts as the sacrificial anode and the iron is protected as the cathode.
+
+Q 94 | che | Water, Corrosion & Polymers
+During vulcanization of raw rubber, the chemical added to it is
+(1) Sulphur
+(2) Phosphorus
+(3) Iodine
+(4) Sodium
+= 1
+~ Vulcanization means heating raw rubber with sulphur. The sulphur forms cross-links between the polymer chains, which makes the rubber harder, more elastic and less sticky.
+
+Q 95 | che | Water, Corrosion & Polymers
+Which of the following is a natural polymer?
+(1) Cellulose
+(2) Teflon
+(3) Polyvinylchloride
+(4) Neoprene rubber
+= 1
+~ Cellulose is a polysaccharide made by plants, so it is a natural polymer. Teflon, PVC and neoprene are all synthetic.
+
+Q 96 | che | Water, Corrosion & Polymers
+The structure of Buna-S polymer is
+(1) −[CH₂−CH=CH−CH₂−CH(C₆H₅)−CH₂]−n
+(2) −[CH₂−CH=CH−CH₂−CH₂−CH(CN)]−n
+(3) −[CH₂−C(Cl)=CH−CH₂]−n
+(4) −[NH−CO−NH−CH₂]−n
+= 1
+~ Buna-S is a copolymer of 1,3-butadiene and styrene, so its repeat unit is −CH₂−CH=CH−CH₂− joined to −CH(C₆H₅)−CH₂−. Option (2) is Buna-N (with acrylonitrile), (3) is neoprene and (4) is urea-formaldehyde.
+
+Q 97 | che | Water, Corrosion & Polymers
+The polymer used in making gaskets and non-stick coating utensils is
+(1) Polyvinyl chloride
+(2) Polystyrene
+(3) Polytetrafluoroethylene
+(4) Polythene
+= 3
+~ Polytetrafluoroethylene (Teflon) is chemically inert, heat resistant and has a very low coefficient of friction. That makes it suitable for non-stick cookware coatings and gaskets.
+
+Q 98 | che | Fuels, Environment & Engineering Materials
+Which of the following is not to be considered as a primary fuel?
+(1) Wood
+(2) Petroleum
+(3) Coke
+(4) Coal
+= 3
+~ Wood, petroleum and coal occur in nature and are primary fuels. Coke is made by carbonising coal, so it is a secondary (derived) fuel.
+
+Q 99 | che | Fuels, Environment & Engineering Materials
+The oxide of nitrogen responsible for depletion of ozone layer is
+(1) N₂O
+(2) NO₂
+(3) NO
+(4) N₂O₃
+= 3
+~ Nitric oxide destroys ozone catalytically: NO + O₃ → NO₂ + O₂, and NO₂ + O → NO + O₂ regenerates NO. So one NO molecule can break down many ozone molecules.
+
+Q 100 | che | Fuels, Environment & Engineering Materials
+The BOD of highly polluted water is
+(1) 17 ppm
+(2) 10 ppm
+(3) 8 ppm
+(4) 12 ppm
+= 1
+~ Clean water has a BOD of only a few ppm, while highly polluted water has a BOD of about 17 ppm or more. Of the values given, 17 ppm is the only one in the highly polluted range.
+
+Q 101 | eee | Electrical Circuits & Machines
+Kirchhoff's first law (ΣI = 0) is based on the conservation of
+(1) Energy
+(2) Charge
+(3) Momentum
+(4) Mass
+= 2
+~ KCL says the currents entering a junction equal the currents leaving it, because charge cannot pile up or vanish at a node; so the law comes from conservation of charge (KVL comes from conservation of energy).
+
+Q 102 | eee | Electrical Circuits & Machines
+Three resistances each of value 3 Ω are connected in delta. Their value in each branch of equivalent star connection will be
+(1) 9 Ω
+(2) 1 Ω
+(3) 6 Ω
+(4) 3 Ω
+= 2
+~ For a balanced delta, each star arm is R_Y = R_Δ/3 (from R_Y = R·R/(R+R+R)), so 3/3 = 1 Ω.
+
+Q 103 | eee | Electrical Circuits & Machines
+Which theorem simplifies a complex network into a single voltage source in series with a resistor?
+(1) Norton's theorem
+(2) Superposition theorem
+(3) Thevenin's theorem
+(4) Maximum Power transfer theorem
+= 3
+~ Thevenin's theorem replaces any linear two-terminal network by an open-circuit voltage source V_th in series with the equivalent resistance R_th; Norton's gives a current source in parallel with a resistance instead.
+
+Q 104 | eee | Electrical Circuits & Machines
+Who discovered the magnetic effect of electric current?
+(1) Faraday
+(2) Oersted
+(3) Ampere
+(4) Bohr
+= 2
+~ In 1820 Hans Christian Oersted saw a compass needle deflect near a current-carrying wire, showing that an electric current produces a magnetic field.
+
+Q 105 | eee | Electrical Circuits & Machines
+Which of the following has a zero temperature coefficient of resistance?
+(1) Copper
+(2) Aluminum
+(3) Manganese
+(4) Carbon
+= 3
+~ The intended answer is manganin, a copper–manganese–nickel alloy whose resistance hardly changes with temperature (temperature coefficient almost zero), which is why it is used for standard resistors and shunts; copper and aluminium have positive and carbon negative coefficients.
+
+Q 106 | eee | Electrical Circuits & Machines
+Which material is best suited for making a permanent magnet?
+(1) Soft iron
+(2) Copper
+(3) Hard steel
+(4) Aluminum
+= 3
+~ A permanent magnet needs high retentivity and high coercivity so that it keeps its magnetism; hard steel has both, whereas soft iron loses its magnetism easily and copper and aluminium are non-magnetic.
+
+Q 107 | eee | Electrical Circuits & Machines
+Among the following which material has the highest dielectric strength?
+(1) Ceramic
+(2) Glass
+(3) Mica
+(4) Vacuum
+= 4
+~ The key takes vacuum, since with no gas molecules to ionise there is ideally nothing to break down, so a vacuum gap can withstand a very high voltage gradient (the basis of vacuum circuit breakers); among the solids, mica is the strongest.
+
+Q 108 | eee | Electrical Circuits & Machines
+The number of parallel paths for a 4-pole duplex lap winding will be
+(1) 2
+(2) 4
+(3) 6
+(4) 8
+= 4
+~ For a lap winding A = m × P, where m is the multiplicity; duplex means m = 2, so A = 2 × 4 = 8 parallel paths.
+
+Q 109 | eee | Electrical Circuits & Machines
+Number of tapping to each equalizer ring is equal to number of
+(1) Poles
+(2) Pole pairs
+(3) Parallel paths
+(4) Commutator segments
+= 2
+~ Equalizer rings join armature points that are exactly two pole pitches apart (points at the same potential), so each ring has one tapping per pair of poles, i.e. P/2 tappings.
+
+Q 110 | eee | Electrical Circuits & Machines
+Flashing of field of DC generator means
+(1) Neutralization of residual magnetism
+(2) Creation of residual magnetism by a DC source
+(3) Increasing flux density
+(4) Decreasing flux density
+= 2
+~ If a self-excited generator has lost its residual magnetism it cannot build up voltage; the field winding is briefly connected to an external DC source (such as a battery) to re-establish the residual flux, which is called flashing the field.
+
+Q 111 | eee | Electrical Circuits & Machines
+External characteristics of a DC generator is a curve plotted between
+(1) Terminal voltage Vs Armature current
+(2) Terminal voltage Vs Load current
+(3) Induced emf Vs Armature current
+(4) No load voltage Vs Field current
+= 2
+~ The external (load) characteristic shows terminal voltage V against load current I_L; E against I_a is the internal characteristic, and no-load E against field current is the magnetisation (OCC) curve.
+
+Q 112 | eee | Electrical Circuits & Machines
+In a DC shunt motor, if the armature current is doubled, the torque developed will be
+(1) Halved
+(2) Remain same
+(3) Doubled
+(4) Quadrupled
+= 3
+~ T ∝ φ·I_a, and in a shunt motor the field flux is practically constant, so T ∝ I_a; doubling I_a doubles the torque (in a series motor φ ∝ I_a, so it would be four times).
+
+Q 113 | eee | Electrical Circuits & Machines
+At the moment a DC motor starts, the back emf (E_b) is
+(1) Maximum
+(2) Equal to the supply voltage
+(3) Zero
+(4) Half the supply voltage
+= 3
+~ E_b = PφZN/(60A) is proportional to speed; at the instant of starting N = 0, so E_b = 0 and the current is limited only by the armature resistance (hence a starter is needed).
+
+Q 114 | eee | Electrical Circuits & Machines
+Friction and windage losses in a DC motor are classified as
+(1) Electrical losses
+(2) Mechanical losses
+(3) Magnetic losses
+(4) Copper losses
+= 2
+~ Bearing and brush friction and air friction (windage) of the rotating armature are mechanical losses; copper losses are electrical, and hysteresis and eddy-current losses are magnetic (iron) losses.
+
+Q 115 | eee | Electrical Circuits & Machines
+Swinburne's test is performed at
+(1) Full load
+(2) Half load
+(3) No load
+(4) Variable load
+= 3
+~ Swinburne's test is an indirect method: the machine is run as a motor at no load to measure its constant (iron + mechanical) losses, and the efficiency at any load is then calculated from these.
+
+Q 116 | eee | Measurements & Control Systems
+Permanent Magnet Moving Coil (PMMC) instruments can be used only for
+(1) AC measurements
+(2) DC measurements
+(3) Both AC and DC
+(4) High frequency only
+= 2
+~ In a PMMC instrument the deflecting torque is proportional to the current in a fixed permanent-magnet field, so it reverses with the current; on AC the average torque is zero, so it works only on DC (unless a rectifier is added).
+
+Q 117 | eee | Measurements & Control Systems
+The operation of a thermocouple is primarily governed by which effect?
+(1) Peltier effect
+(2) Joule effect
+(3) Seebeck effect
+(4) Thomson effect
+= 3
+~ In the Seebeck effect, two different metals joined at junctions kept at different temperatures produce an emf that depends on the temperature difference; a thermocouple measures temperature from this emf.
+
+Q 118 | eee | Measurements & Control Systems
+Creeping in an energy meter is a phenomenon where the disc rotates slowly when,
+(1) The load is very high
+(2) The power factor is unity
+(3) Only the voltage coil is energized and there is no load current
+(4) The braking magnet is removed
+= 3
+~ Creeping is the slow continuous rotation of the disc when the pressure (voltage) coil is energised but no load current flows, usually because of over-compensation for friction or overvoltage; holes drilled in the disc prevent it.
+
+Q 119 | eee | Measurements & Control Systems
+Which of the following is an "active" transducer commonly used in electronic instrumentation?
+(1) Resistance Temperature Detector (RTD)
+(2) LVDT
+(3) Thermocouple
+(4) Strain gauge
+= 3
+~ An active (self-generating) transducer produces its own electrical output without an external supply; a thermocouple generates an emf from temperature, while the RTD, LVDT and strain gauge are passive and need external excitation.
+
+Q 120 | eee | Electrical Circuits & Machines
+The Q-factor of a series resonant circuit is a measure of its
+(1) Power consumption
+(2) Selectivity
+(3) Frequency range
+(4) Voltage drop
+= 2
+~ Q = f₀/bandwidth, so a higher Q gives a narrower bandwidth and a sharper resonance curve; Q therefore measures the selectivity of the circuit.
+
+Q 121 | eee | Electrical Circuits & Machines
+If two branches in a parallel circuit have currents of 3 A (resistive) and 4 A (purely inductive), the total line current is
+(1) 7 A
+(2) 1 A
+(3) 5 A
+(4) 12 A
+= 3
+~ The resistive current is in phase with the voltage and the inductive current lags it by 90°, so they add as phasors: I = √(3² + 4²) = √25 = 5 A.
+
+Q 122 | eee | Measurements & Control Systems
+In the two-wattmeter method, if one wattmeter reads zero, the power factor of the load is
+(1) Unity
+(2) 0.5
+(3) Zero
+(4) 0.866
+= 2
+~ The two readings are W₁ = V_L I_L cos(30° − φ) and W₂ = V_L I_L cos(30° + φ); W₂ = 0 when 30° + φ = 90°, i.e. φ = 60°, so the power factor = cos 60° = 0.5.
+
+Q 123 | eee | Electrical Circuits & Machines
+For a pure sine wave, the ratio of RMS value to Average value is
+(1) Peak factor
+(2) Form factor
+(3) Quality factor
+(4) Power factor
+= 2
+~ Form factor = RMS/average, which is (0.707 Vm)/(0.637 Vm) ≈ 1.11 for a sine wave; peak (crest) factor is peak/RMS = 1.414.
+
+Q 124 | eee | Electrical Circuits & Machines
+In a balanced 3-phase star connected system, if the phase current is 15 A, the line current is
+(1) 8.66 A
+(2) 25.98 A
+(3) 15 A
+(4) 45 A
+= 3
+~ In a star connection each line is in series with one phase winding, so I_L = I_ph = 15 A (only the line voltage is √3 times the phase voltage).
+
+Q 125 | eee | Electrical Circuits & Machines
+In a shell type transformer, the magnetic circuit has
+(1) Only one path for flux
+(2) Two paths for flux
+(3) Three paths for flux
+(4) No path for flux
+= 2
+~ In a shell-type core the windings sit on the central limb and the flux from it divides into two parallel return paths through the two outer limbs (the core type has a single magnetic path).
+
+Q 126 | eee | Electrical Circuits & Machines
+If a transformer has R_pu = 0.03 and X_pu = 0.04, its regulation at 0.8 power factor lagging is
+(1) 1.2%
+(2) 2.4%
+(3) 4.8%
+(4) 3.6%
+= 3
+~ Regulation ≈ R_pu cos φ + X_pu sin φ = 0.03 × 0.8 + 0.04 × 0.6 = 0.024 + 0.024 = 0.048, i.e. 4.8%.
+
+Q 127 | eee | Electrical Circuits & Machines
+A 2000/200 V transformer has a primary resistance of 2 Ω. What is the primary resistance referred to the secondary side?
+(1) 0.2 Ω
+(2) 0.02 Ω
+(3) 200 Ω
+(4) 0.002 Ω
+= 2
+~ K = V₂/V₁ = 200/2000 = 0.1, and R₁' = K²R₁ = 0.01 × 2 = 0.02 Ω.
+
+Q 128 | eee | Electrical Circuits & Machines
+To ensure that two transformers share the load in proportion to their kVA ratings, they should have the same
+(1) Core losses
+(2) Per unit (percentage) impedance
+(3) Efficiency
+(4) Magnetizing current
+= 2
+~ Parallel transformers share load inversely to their ohmic impedances; if their per-unit (percentage) impedances on their own ratings are equal, each takes load in proportion to its kVA rating.
+
+Q 129 | eee | Electrical Circuits & Machines
+Heat dissipation in a transformer occurs through which of the following processes?
+(1) Conduction only
+(2) Convection only
+(3) Radiation only
+(4) Conduction, Convection and Radiation
+= 4
+~ Heat from the core and windings is conducted to the oil and tank, carried away by convection of oil and air, and radiated from the tank and radiator surfaces, so all three processes take part.
+
+Q 130 | eee | Electrical Circuits & Machines
+Which connection is best suited for 3-phase, 4-wire distribution (e.g. Residential)?
+(1) Delta – Delta
+(2) Star – Star
+(3) Delta – Star
+(4) Star – Delta
+= 3
+~ Distribution transformers are usually delta on the HV side and star on the LV side; the star secondary gives a neutral for the 4-wire supply (both 415 V and 230 V), and the delta primary handles unbalanced loads and third harmonics.
+
+Q 131 | eee | Electrical Circuits & Machines
+What is the major disadvantage of an auto transformer?
+(1) High cost
+(2) Low efficiency
+(3) Lack of electrical isolation between primary and secondary
+(4) Very heavy weight
+= 3
+~ An autotransformer has one common winding, so primary and secondary are electrically connected; a fault such as an open winding can put full primary voltage on the secondary side, whereas it is actually cheaper, lighter and more efficient than a two-winding transformer.
+
+Q 132 | eee | Electrical Circuits & Machines
+If an alternator has a flux per pole of 0.05 Wb, a frequency of 50 Hz, and 100 turns per phase (assume pitch factor and distribution factor is 1), the RMS phase emf is approximately
+(1) 222 V
+(2) 1110 V
+(3) 555 V
+(4) 444 V
+= 2
+~ E_ph = 4.44 k_p k_d f φ T = 4.44 × 1 × 1 × 50 × 0.05 × 100 = 1110 V.
+
+Q 133 | eee | Electrical Circuits & Machines
+Which method provides the most accurate results for the voltage regulation of a non-salient pole alternator?
+(1) EMF method
+(2) MMF method
+(3) Poitier Triangle method
+(4) Direct loading test
+= 3
+~ The EMF (synchronous impedance) method gives a pessimistic value and the MMF method an optimistic one; the Potier triangle (zero power factor) method separates leakage reactance and armature reaction properly and is the most accurate of the indirect methods.
+
+Q 134 | eee | Electrical Circuits & Machines
+Two alternators A and B are in parallel. Alternator A is adjusted to have a leading power factor. This will cause Alternator B to
+(1) Also have a leading power factor
+(2) Have a lagging power factor
+(3) Stop rotating
+(4) Carry zero current
+= 2
+~ The total reactive power taken by the load is fixed; if A is under-excited so it runs at leading power factor (absorbing reactive power), B must supply that much more lagging reactive current, so B's power factor becomes more lagging.
+
+Q 135 | eee | Electrical Circuits & Machines
+A Synchronous motor used specifically for power factor correction (running at no load and over excited) is called a
+(1) Synchronous generator
+(2) Synchronous condenser
+(3) Induction generator
+(4) Variable speed drive
+= 2
+~ An over-excited synchronous motor running without mechanical load draws leading current and so behaves like a capacitor bank; used this way purely to supply reactive power and improve power factor, it is called a synchronous condenser (synchronous capacitor).
+
+Q 136 | eee | Electrical Circuits & Machines
+In the V-curve of a Synchronous motor, the minimum point of the curve corresponds to
+(1) Lagging power factor
+(2) Unity power factor
+(3) Minimum speed
+(4) Leading power factor
+= 2
+~ A V-curve plots armature current against field current at constant load; the armature current is least when the motor draws no reactive current, i.e. at normal excitation and unity power factor, with lagging pf on the under-excited side and leading pf on the over-excited side.
+
+Q 137 | eee | Electrical Circuits & Machines
+What is a Pony motor in the context of starting a Synchronous motor?
+(1) A motor that runs on DC only
+(2) A small auxiliary motor used to bring the main motor up to speed
+(3) The main cooling fan
+(4) A motor used to reverse the direction
+= 2
+~ A synchronous motor is not self-starting, so a small auxiliary (pony) motor, often an induction motor, can be coupled to run it up to near synchronous speed before it is excited and synchronised to the supply.
+
+Q 138 | eee | Electrical Circuits & Machines
+A motor has synchronous speed of 1000 rpm and runs at 950 rpm. If the torque at this slip is 10 Nm. What is the torque if the slip is doubled? (assume low slip region)
+(1) 5 Nm
+(2) 10 Nm
+(3) 20 Nm
+(4) 40 Nm
+= 3
+~ In the low-slip region of an induction motor torque is proportional to slip (T ∝ s); the slip is (1000 − 950)/1000 = 0.05 and doubling it to 0.10 doubles the torque to 2 × 10 = 20 Nm.
+
+Q 139 | eee | Electrical Circuits & Machines
+In an Induction motor, the rotor copper loss is equal to
+(1) Slip × rotor input power
+(2) (1-slip) × rotor input power
+(3) Rotor input power/slip
+(4) Slip² × rotor input power
+= 1
+~ The air-gap (rotor input) power P₂ divides in the ratio P₂ : rotor Cu loss : gross mechanical power = 1 : s : (1 − s), so rotor copper loss = s × P₂.
+
+Q 140 | eee | Electrical Circuits & Machines
+The pole changing method of speed control is only applicable to which type of motor?
+(1) Slip ring induction motor
+(2) Squirrel cage induction motor
+(3) Synchronous motor
+(4) DC shunt motor
+= 2
+~ Changing the stator pole number changes synchronous speed; a squirrel-cage rotor automatically forms the same number of poles as the stator, whereas a wound (slip-ring) rotor would also need its winding reconnected, so pole changing is used with squirrel-cage motors.
+
+Q 141 | eee | Electrical Circuits & Machines
+Regenerative braking occurs only when the motor speed (N)
+(1) Is less than the synchronous speed
+(2) Is greater than the synchronous speed
+(3) Is exactly equal to synchronous speed
+(4) Is zero
+= 2
+~ When an induction machine is driven above synchronous speed its slip becomes negative, it acts as a generator and feeds energy back to the supply, producing a braking torque; this is regenerative braking.
+
+Q 142 | eee | Electrical Circuits & Machines
+A single phase induction motor is
+(1) Inherently self-starting
+(2) Not inherently self-starting
+(3) Self-starting only at high voltages
+(4) Always started by a DC motor
+= 2
+~ A single-phase winding produces a pulsating field (two equal and opposite rotating fields), so the net starting torque is zero; an auxiliary winding, capacitor or shaded pole is needed to start it.
+
+Q 143 | eee | Electrical Circuits & Machines
+A universal motor is designed to operate on
+(1) DC supply only
+(2) AC supply only
+(3) Both AC and DC supply
+(4) 3-phase supply only
+= 3
+~ A universal motor is a series-wound commutator motor with a laminated field; since both field and armature currents reverse together, torque stays in the same direction, so it runs on both DC and single-phase AC.
+
+Q 144 | eee | Electrical Circuits & Machines
+In a BLDC motor, the windings are placed on the
+(1) Rotor
+(2) Stator
+(3) Shaft
+(4) Commutator
+= 2
+~ A brushless DC motor carries permanent magnets on the rotor and the armature windings on the stator, which are switched electronically, so no brushes or mechanical commutator are needed.
+
+Q 145 | eee | Electrical Circuits & Machines
+The number of pulses applied to a Stepper motor determines the
+(1) Speed of rotation
+(2) Torque produced
+(3) Total angle or distance of rotation
+(4) Direction of rotation
+= 3
+~ Each input pulse moves a stepper motor through one fixed step angle, so the number of pulses fixes the total angle turned (angle = pulses × step angle), while the pulse rate sets the speed and the phase sequence sets the direction.
+
+Q 146 | eee | Power Systems
+Which type of generating station is best suited for peak load operation due to its quick starting ability?
+(1) Nuclear power plant
+(2) Gas turbine power plant
+(3) Thermal power plant
+(4) Solar power plant
+= 2
+~ A gas turbine plant can be started and loaded within minutes, so it suits peak-load duty, whereas nuclear and steam thermal plants take hours to start and are run as base-load stations, and solar output cannot be dispatched on demand.
+
+Q 147 | eee | Power Systems
+Which of the following is a byproduct of coal combustion that can be repurposed by the construction industry?
+(1) Flue gas
+(2) Fly ash
+(3) Nitrogen oxide
+(4) Sludge
+= 2
+~ Fly ash, the fine ash collected from the flue gases of coal-fired plants, is widely reused in construction, for example in fly-ash bricks, blended cement and concrete.
+
+Q 148 | eee | Power Systems
+If the area under a 24 hour daily load curve is 480 MWh. The average load for that day is
+(1) 10 MW
+(2) 20 MW
+(3) 40 MW
+(4) 480 MW
+= 2
+~ The area under the load curve is the energy supplied, so average load = energy/time = 480 MWh/24 h = 20 MW.
+
+Q 149 | eee | Power Systems
+Which tariff is most suitable for industrial consumers with a significant reactive power load?
+(1) Flat rate tariff
+(2) Block rate tariff
+(3) Maximum demand tariff
+(4) KVA maximum demand tariff
+= 4
+~ Charging on maximum demand in kVA rather than kW makes a low-power-factor consumer pay more (kVA = kW/pf), so the kVA maximum demand tariff penalises heavy reactive loads and encourages pf improvement.
+
+Q 150 | eee | Power Systems
+A factory has a load of 400 kW at a power factor of 0.8 lagging. If the power factor is to be improved to unity, the required KVAR of the capacitor bank is
+(1) 400 KVAR
+(2) 300 KVAR
+(3) 500 KVAR
+(4) 100 KVAR
+= 2
+~ At 0.8 pf, tan φ = 0.6/0.8 = 0.75, so the load reactive power is 400 × 0.75 = 300 kVAR; raising pf to unity means cancelling all of it, so the capacitor bank must supply 300 kVAR.
+
+Q 151 | eee | Power Systems
+Which circuit breaker is preferred for high voltage (up to 765 KV) and extra high voltage system?
+(1) Vacuum Circuit Breaker (VCB)
+(2) Air Circuit Breaker
+(3) SF₆ Circuit Breaker
+(4) Miniature Circuit Breaker (MCB)
+= 3
+~ SF₆ gas has very high dielectric strength and excellent arc-quenching properties, so SF₆ breakers are used at high and extra-high voltages, while vacuum breakers are mainly used at medium voltages and air breakers and MCBs at low voltage.
+
+Q 152 | eee | Power Systems
+Why the current limiting reactors usually "Air-cored" rather than "Iron-cored"?
+(1) To reduce weight
+(2) To improve cooling
+(3) To avoid magnetic saturation during heavy fault currents
+(4) To decrease the cost of iron
+= 3
+~ An iron core would saturate under large fault currents, causing its reactance to fall just when it is needed; an air core has constant reactance at all currents, so the reactor limits fault current reliably.
+
+Q 153 | eee | Power Systems
+Which type of distance relay is inherently "directional" and does not require an additional directional unit?
+(1) Impedance relay
+(2) Reactance relay
+(3) MHO relay
+(4) Plain offset relay
+= 3
+~ The mho relay's operating characteristic is a circle passing through the origin of the R–X plane, so it responds only to faults in one direction and is inherently directional, unlike impedance and reactance relays which need a separate directional unit.
+
+Q 154 | eee | Power Systems
+Bus bar protection is usually not provided for which type of system?
+(1) Extra high voltage systems
+(2) Small distribution substation
+(3) Power house bus bars
+(4) 132 KV substations
+= 2
+~ Bus-zone faults are rare and dedicated bus-bar protection is costly, so it is justified only for important stations such as power houses and high or extra-high voltage substations; small distribution substations rely on the back-up protection of the connected feeders and transformers.
+
+Q 155 | eee | Power Systems
+Which type of lightening arrester is also known as a "Surge Diverter"?
+(1) Rod gap
+(2) Horn gap
+(3) Expulsion type
+(4) Valve type
+= 4
+~ The valve-type (non-linear resistor) arrester conducts surge current to earth and then restores insulation by cutting off power-follow current, and is the type commonly called a surge diverter.
+
+Q 156 | eee | Power Systems
+If the radius of a conductor in a transmission line is doubled (keeping the spacing constant), the inductance of the line will
+(1) Increase
+(2) Decrease
+(3) Remains unchanged
+(4) Double
+= 2
+~ Inductance per conductor is L = 2 × 10⁻⁷ ln(D/r′) H/m, where r′ = 0.7788r; increasing r with D fixed reduces D/r′ and hence the logarithm, so the inductance decreases (only slightly, not by half).
+
+Q 157 | eee | Power Systems
+The sending end voltage of a line is 33 KV and the receiving end voltage is 30 KV. The voltage regulation of the line is
+(1) 3%
+(2) 5%
+(3) 10%
+(4) 11%
+= 3
+~ Voltage regulation = (Vs − Vr)/Vr × 100 = (33 − 30)/30 × 100 = 10%.
+
+Q 158 | eee | Power Systems
+A long transmission line is energized at the sending end but kept open circuited at the receiving end. If the sending end voltage is 100 KV, the receiving end voltage is likely to be
+(1) 90 KV
+(2) 100 KV
+(3) 105 KV
+(4) 0 KV
+= 3
+~ On a lightly loaded or open-circuited long line the capacitive charging current flowing through the line inductance makes the receiving-end voltage rise above the sending-end voltage (Ferranti effect), so a value slightly above 100 kV, such as 105 kV, is expected.
+
+Q 159 | eee | Power Systems
+What happens to the corona effect if the spacing between conductors is increased?
+(1) Corona increases
+(2) Corona decreases
+(3) Corona is absent
+(4) No effect
+= 2
+~ The disruptive critical voltage Vc = m₀g₀δr ln(d/r) increases with spacing d, because the surface electric stress falls, so corona starts at a higher voltage and corona loss decreases.
+
+Q 160 | eee | Power Systems
+The converter used at the sending end of an HVDC system acts as a
+(1) Inverter
+(2) Rectifier
+(3) Cycloconverter
+(4) Chopper
+= 2
+~ At the sending end of an HVDC link the AC system power is converted to DC for transmission, so that converter works as a rectifier, while the receiving-end converter works as an inverter.
+
+Q 161 | eee | Power Systems
+If the length of the span between two level supports is increased by 20%, the sag will increase by approximately
+(1) 20%
+(2) 40%
+(3) 44%
+(4) 50%
+= 3
+~ For level supports sag S = wl²/8T, so S ∝ l²; with the span multiplied by 1.2 the sag becomes 1.2² = 1.44 times, an increase of 44%.
+
+Q 162 | eee | Power Systems
+A string of 3 discs can withstand a total voltage of 25.76 KV. If each unit can individually withstand a maximum of 11 KV. Then the string efficiency is
+(1) 68.75%
+(2) 65%
+(3) 78%
+(4) 85%
+= 3
+~ String efficiency = voltage across string/(number of discs × voltage across the disc nearest the conductor) = 25.76/(3 × 11) × 100 = 25.76/33 × 100 ≈ 78%.
+
+Q 163 | eee | Power Systems
+A 10 km long cable has an insulation resistance of 2 MΩ. What will be the insulation resistance for a 50 km length of the same cable?
+(1) 10 MΩ
+(2) 0.4 MΩ
+(3) 0.2 MΩ
+(4) 1 MΩ
+= 2
+~ Insulation resistance R = (ρ/2πl) ln(R₂/R₁) is inversely proportional to length (longer cable means more leakage paths in parallel), so R = 2 × 10/50 = 0.4 MΩ.
+
+Q 164 | eee | Power Systems
+In a substation Single Line Diagram (SLD), which equipment is typically placed closest to the incoming line?
+(1) Circuit breaker
+(2) Current transformer
+(3) Surge arrester
+(4) Power transformer
+= 3
+~ The lightning or surge arrester is placed at the entry of the incoming line, ahead of the isolators, CTs, breaker and transformer, so that travelling surges are diverted to earth before they reach the costly substation equipment.
+
+Q 165 | eee | Power Systems
+A single phase AC distributor has a total resistance of 0.2 Ω and a reactance of 0.3 Ω. If the load current is 100 A at 0.8 p.f lagging. The approximate voltage drop is
+(1) 16 V
+(2) 34 V
+(3) 50 V
+(4) 25 V
+= 2
+~ Approximate drop = I(R cos φ + X sin φ) = 100 × (0.2 × 0.8 + 0.3 × 0.6) = 100 × (0.16 + 0.18) = 34 V.
+
+Q 166 | eee | Power Electronics & Drives
+Which of the following is the standard electrification system used by Indian railways for mainline trains?
+(1) 1500 V DC
+(2) 33 KV AC, 50 Hz
+(3) 25 KV AC, 50 Hz
+(4) 11 KV DC
+= 3
+~ Indian Railways uses the single-phase 25 kV, 50 Hz AC overhead system as its standard for mainline traction, as it allows fewer substations and lighter overhead equipment than DC systems.
+
+Q 167 | eee | Power Electronics & Drives
+The distance between 2 stops is 5 km. the average speed is 50 km/h and the stop time is 2 minutes. Find the scheduled speed.
+(1) 37.5 km/h
+(2) 42.5 km/h
+(3) 30 km/h
+(4) 50 km/h
+= 1
+~ Running time = 5/50 h = 6 min; adding the 2 min stop gives a schedule time of 8 min, so scheduled speed = 5 km ÷ (8/60) h = 37.5 km/h.
+
+Q 168 | eee | Power Systems
+The unit of Specific Energy Consumption (SEC) is
+(1) Watt-hours
+(2) kWh/km
+(3) Watt hours/(tonne-km)
+(4) Joules/Tonne
+= 3
+~ Specific energy consumption of a train is the energy drawn from the supply per tonne of train weight per kilometre run, so it is expressed in watt-hours per tonne-km.
+
+Q 169 | eee | Power Systems
+A compressor in an electric locomotive is driven by an auxiliary motor to provide air for
+(1) Air conditioning only
+(2) Air brakes, horns, and sanders
+(3) Turbine rotation
+(4) Pantograph lowering only
+= 2
+~ The motor-driven compressor supplies compressed air for the pneumatic auxiliaries of the locomotive, mainly the air brakes, horns and sanders (and other pneumatic controls), not just one function.
+
+Q 170 | eee | Power Systems
+In which type of wiring system is highly skilled labor required?
+(1) Cleat wiring
+(2) Casing – Capping wiring
+(3) Conduit wiring
+(4) Batten wiring
+= 3
+~ Conduit wiring needs pipes to be cut, threaded, bent and fixed (often concealed in walls) and cables drawn through them, so it demands highly skilled labour, unlike simple cleat or batten wiring.
+
+Q 171 | eee | Power Systems
+What is the purpose of "contingencies" in a cost estimate?
+(1) To pay for marketing
+(2) To cover unexpected, small costs
+(3) To increase contractor profit
+(4) To pay for taxes
+= 2
+~ A small percentage (typically a few per cent) is added to an estimate as contingencies to meet unforeseen minor expenses that could not be itemised when the estimate was prepared.
+
+Q 172 | eee | Power Systems
+As per Rural Electrification Corporation (REC) specifications, what is the maximum permissible span from a pole to a house?
+(1) 5 m
+(2) 10 m
+(3) 35 m
+(4) 100 m
+= 3
+~ As per the key, REC specifications limit the service-connection span from the distribution pole to the consumer's house to 35 m; longer spans need an intermediate support.
+
+Q 173 | eee | Power Systems
+The earth resistance of an electrical installation should be
+(1) As high as possible
+(2) Extremely low (ideally < 1 ohm for substation)
+(3) Exactly 100 ohms
+(4) Infinite
+= 2
+~ Earth resistance must be as low as possible so that fault current flows readily to earth, operating the protective devices and keeping touch voltages safe; for substations it is kept below about 1 Ω.
+
+Q 174 | eee | Electronics & Digital Circuits
+Which region of an NPN transistor is the most heavily doped?
+(1) Base
+(2) Collector
+(3) Emitter
+(4) They all are equal
+= 3
+~ The emitter is heavily doped so that it can inject a large number of charge carriers (electrons in NPN) into the base; the base is lightly doped and the collector moderately doped.
+
+Q 175 | eee | Electronics & Digital Circuits
+To ensure a Zener diode acts as a regulator, it must be operated in which biasing condition?
+(1) Forward bias
+(2) Reverse bias below breakdown voltage
+(3) Reverse bias above breakdown voltage (Zener region)
+(4) Zero bias
+= 3
+~ In the reverse breakdown (Zener) region the voltage across the diode stays almost constant over a wide range of current, which is what makes it work as a voltage regulator.
+
+Q 176 | eee | Measurements & Control Systems
+Lissajous patterns are used in a CRO to measure
+(1) Voltage and current
+(2) Frequency and phase shift
+(3) Resistance and Inductance
+(4) Power factor
+= 2
+~ Applying one signal to the X plates and another to the Y plates gives a Lissajous figure whose shape gives the frequency ratio (from the tangency points) and the phase difference (from the ellipse dimensions).
+
+Q 177 | eee | Electronics & Digital Circuits
+A ripple frequency of a full wave rectifier with an input frequency of 50 Hz is
+(1) 25 Hz
+(2) 50 Hz
+(3) 100 Hz
+(4) 200 Hz
+= 3
+~ A full-wave rectifier gives two output pulses per input cycle, so the ripple frequency is 2 × 50 = 100 Hz.
+
+Q 178 | eee | Electronics & Digital Circuits
+What is the primary purpose of biasing a transistor in an amplifier circuit?
+(1) To increase the gain
+(2) To ensure the transistor operates in the active region
+(3) To reduce the output impedance
+(4) To eliminate noise
+= 2
+~ Biasing sets a suitable DC operating (Q) point with the emitter-base junction forward biased and collector-base junction reverse biased, keeping the transistor in the active region for faithful amplification.
+
+Q 179 | eee | Electronics & Digital Circuits
+What is the conduction angle of a Class-A amplifier?
+(1) 90°
+(2) 180°
+(3) 270°
+(4) 360°
+= 4
+~ In a Class-A amplifier the Q-point is at the middle of the load line, so the transistor conducts for the entire input cycle, i.e. 360°.
+
+Q 180 | eee | Electronics & Digital Circuits
+Which of the following oscillator types uses a capacitive voltage divider for feedback?
+(1) Hartley oscillator
+(2) Colpitts oscillator
+(3) Wein Bridge oscillator
+(4) Crystal oscillator
+= 2
+~ The Colpitts oscillator's tank uses two capacitors in series (C1, C2) with an inductor, and the capacitive divider provides the feedback; the Hartley uses a tapped inductor instead.
+
+Q 181 | eee | Electronics & Digital Circuits
+Which of the following is not a typical application of an oscillator?
+(1) Signal generator
+(2) Radio transmitter
+(3) Rectifier
+(4) Digital gate
+= 3
+~ A rectifier converts AC to DC and needs no oscillator, whereas signal generators, radio transmitters (carrier) and digital systems (clock) all rely on oscillators.
+
+Q 182 | eee | Electronics & Digital Circuits
+What is the result of the binary addition: 1₂ + 1₂?
+(1) 1
+(2) 2
+(3) 10
+(4) 11
+= 3
+~ In binary, 1 + 1 gives sum 0 with carry 1, so the result is 10₂ (which equals decimal 2).
+
+Q 183 | eee | Electronics & Digital Circuits
+The absorption law in Boolean algebra is
+(1) A+AB=B
+(2) A+AB=A
+(3) A(A+B)=B
+(4) A+A'B=A+B
+= 2
+~ A + AB = A(1 + B) = A·1 = A, which is the absorption law; A + A'B = A + B is a different (redundancy) theorem.
+
+Q 184 | eee | Electronics & Digital Circuits
+The register is a type of
+(1) Sequential circuit
+(2) Combinational circuit
+(3) CPU
+(4) Latches
+= 1
+~ A register is a group of flip-flops that stores binary data, and since its output depends on stored past inputs it is a sequential circuit.
+
+Q 185 | eee | Electronics & Digital Circuits
+The fastest type of memory storage located within the CPU is
+(1) Cache
+(2) Main memory
+(3) Registers
+(4) ROM
+= 3
+~ Registers sit inside the CPU and are accessed directly by the ALU in a single clock cycle, so they are faster than cache, main memory or ROM.
+
+Q 186 | eee | Electronics & Digital Circuits
+Which instruction is used to set the carry flag?
+(1) CLR C
+(2) SETB C
+(3) CPL C
+(4) MOV C, #1
+= 2
+~ In the 8051, SETB C sets the carry flag to 1; CLR C clears it and CPL C complements it, while MOV C,#1 is not a valid instruction.
+
+Q 187 | eee | Electronics & Digital Circuits
+What is the size of the Stack Pointer (SP) in 8051 microcontroller?
+(1) 4-bit
+(2) 8-bit
+(3) 16-bit
+(4) 32-bit
+= 2
+~ The 8051 stack pointer is an 8-bit SFR (address 81H) that points into the internal RAM, and it is initialised to 07H on reset.
+
+Q 188 | eee | Power Electronics & Drives
+A DIAC remains in the 'OFF' state until the applied voltage reaches the
+(1) Peak voltage
+(2) Break over voltage
+(3) Holding voltage
+(4) Knee voltage
+= 2
+~ A DIAC blocks current in either direction until the applied voltage reaches its break-over voltage, after which it conducts and the voltage across it falls.
+
+Q 189 | eee | Power Electronics & Drives
+What happens to the firing angle of the SCR if the resistance (R) in the UJT's RC circuit is increased?
+(1) Firing angle increases (delay increases)
+(2) Firing angle decreases
+(3) Firing angle remains the same
+(4) The SCR will stay permanently ON
+= 1
+~ A larger R increases the time constant RC, so the capacitor takes longer to charge to the UJT peak-point voltage; the trigger pulse comes later and the firing angle increases.
+
+Q 190 | eee | Power Electronics & Drives
+The process of turning OFF a conducting SCR is known as
+(1) Triggering
+(2) Biasing
+(3) Commutation
+(4) Rectification
+= 3
+~ Turning off an SCR by reducing its anode current below the holding current (and applying reverse voltage for the turn-off time) is called commutation.
+
+Q 191 | eee | Power Electronics & Drives
+A class C chopper is formed by connecting
+(1) Class A and Class B in series
+(2) Class A and Class B in parallel
+(3) Two Class D Choppers
+(4) A step-up and step-down choppers in series
+= 2
+~ A Class C (two-quadrant, current-reversible) chopper combines a Class A (first quadrant) and a Class B (second quadrant) chopper in parallel across the load, so load current can flow in either direction.
+
+Q 192 | eee | Power Electronics & Drives
+What is the main disadvantage of phase angle control in AC voltage controllers?
+(1) It is very expensive
+(2) It cannot be used with DC
+(3) Introduction of harmonics in the system
+(4) It is very bulky
+= 3
+~ Phase angle control chops each half cycle of the supply, producing a non-sinusoidal output and current that inject harmonics into the supply and lower the power factor.
+
+Q 193 | eee | Power Electronics & Drives
+To obtain "Four-Quadrant" operation of a DC motor, which of the following is required?
+(1) A single-phase semi converter
+(2) Dual converter
+(3) Full-wave bridge rectifier
+(4) Step down chopper
+= 2
+~ A dual converter has two full converters in anti-parallel, so it can give both polarities of voltage and both directions of current, allowing motoring and braking in both directions (four quadrants).
+
+Q 194 | eee | Power Electronics & Drives
+A 3-phase AC voltage regulator used for motor control typically employs
+(1) Six diodes in a bridge
+(2) Six SCRs connected in anti-parallel pairs
+(3) One TRIAC per phase
+(4) Four MOSFETS and a capacitor
+= 2
+~ A three-phase AC voltage controller uses one pair of anti-parallel SCRs in each line, i.e. six SCRs, to control both half cycles of each phase voltage applied to the motor.
+
+Q 195 | eee | Power Electronics & Drives
+The typical switching frequency of a modern SMPS ranges from
+(1) 50 Hz to 100 Hz
+(2) 1 Hz to 5 Hz
+(3) 20 KHz to several MHz
+(4) 25 Hz to 50 Hz
+= 3
+~ SMPS switch at high frequencies, from about 20 kHz (above the audible range) up to several MHz, which allows small, light transformers and filter components.
+
+Q 196 | eee | Power Electronics & Drives
+What is the transfer time for a high quality online UPS?
+(1) 30 milli seconds
+(2) Zero milli seconds
+(3) One second
+(4) 40 milli seconds
+= 2
+~ In an online UPS the load is always fed through the inverter from the battery-backed DC link, so when mains fails there is no switchover and the transfer time is zero.
+
+Q 197 | eee | Power Electronics & Drives
+What is the main advantage of regenerative braking in EVs?
+(1) It stops the car faster
+(2) It recovers kinetic energy to charge the battery
+(3) It eliminates the need for brake pads
+(4) It increases the top speed
+= 2
+~ During regenerative braking the motor runs as a generator, converting the vehicle's kinetic energy into electrical energy that is fed back to charge the battery, extending range.
+
+Q 198 | eee | Power Electronics & Drives
+What is the primary material used as the anode in most Lithium-Ion batteries for EVs?
+(1) Lithium metal
+(2) Cobalt
+(3) Graphite
+(4) Aluminum
+= 3
+~ Most EV lithium-ion cells use graphite as the anode, into which lithium ions intercalate during charging; cobalt appears in cathode materials and aluminium is the cathode current collector.
+
+Q 199 | eee | Power Electronics & Drives
+The charging rate of a battery typically decreases with
+(1) An increase in temperature
+(2) A decrease in temperature
+(3) Decrease in internal resistance
+(4) An increase in plate surface area
+= 2
+~ At low temperature the electrochemical reactions slow down and internal resistance rises, so the battery accepts charge more slowly; lower resistance or larger plate area would raise the charging rate.
+
+Q 200 | eee | Power Electronics & Drives
+In a BMS, what does "Thermal Management" refer to?
+(1) Only cooling the battery
+(2) Only heating the battery
+(3) Monitoring and controlling the battery's temperature to operate within safe limits
+(4) Maximizing battery weight
+= 3
+~ Thermal management in a battery management system monitors cell temperatures and cools or heats the pack as needed to keep it within its safe operating temperature range.

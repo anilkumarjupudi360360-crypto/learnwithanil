@@ -1,0 +1,1803 @@
+# AP ECET 2026 (APSCHE, conducted by JNTU Anantapur), Electronics & Communication Engineering, 23 April 2026, Shift 2: APSCHE's Master Question Paper with Preliminary Key (cets.apsche.ap.gov.in); the option marked correct there is the answer. Mathematics Q1-50, Physics Q51-75, Chemistry Q76-100 (the same for every branch of Shift 2), Electronics & Communication Engineering Q101-200.
+
+Q 1 | mat | Algebra & Matrices
+If 3A + 4Bᵀ = [7 −10 17; 0 6 31] and 2B − 3Aᵀ = [−1 18; 4 −6; −5 −7], then B = ____
+(1) [1 3; −1 0; −2 −4]
+(2) [1 3; 1 0; 2 4]
+(3) [1 3; −1 0; 2 4]
+(4) [−1 −3; 1 0; 2 4]
+= 3
+~ Transposing the first equation gives 3Aᵀ + 4B = [7 0; −10 6; 17 31]; adding 2B − 3Aᵀ eliminates Aᵀ, so 6B = [6 18; −6 0; 12 24] and B = [1 3; −1 0; 2 4].
+
+Q 2 | mat | Algebra & Matrices
+If A and B are 4×4 matrices such that A² + B = A²B, then which of the following is correct?
+(1) AB = I
+(2) A²B = I
+(3) A²B = BA²
+(4) A² = I or B = I
+= 3
+~ A²B − A² − B = 0 can be written (A² − I)(B − I) = I, so (A² − I) and (B − I) are inverses and also commute: (B − I)(A² − I) = I, i.e. BA² = A² + B = A²B.
+
+Q 3 | mat | Algebra & Matrices
+If A is a matrix of order 3×3 and |adj(adj(adj A))| = 12⁴, then the value of |A⁻¹ adj A| = ____
+(1) 1
+(2) 12
+(3) 2√3
+(4) √6
+= 3
+~ For a 3×3 matrix |adj(adj(adj A))| = |A|^((n−1)³) = |A|⁸ = 12⁴, so |A| = √12 = 2√3; then |A⁻¹ adj A| = |A|⁻¹·|A|² = |A| = 2√3.
+
+Q 4 | mat | Algebra & Matrices
+If A is a 4×4 matrix and |2A| = 64, B = adj A, then |adj B| = ____
+(1) 2¹⁸
+(2) 2³⁶
+(3) 2⁶
+(4) 2⁹
+= 1
+~ |2A| = 2⁴|A| = 64 gives |A| = 4; |B| = |adj A| = |A|³ = 4³, and |adj B| = |B|³ = |A|⁹ = 4⁹ = 2¹⁸.
+
+Q 5 | mat | Algebra & Matrices
+For what value of λ, the system of equations x + 2y + λz = 0, x + 2y + z = 6, x + 2y + 3z = 10, has no solution. ____
+(1) 2
+(2) 3
+(3) 4
+(4) 5
+= 2
+~ From the last two equations z = 2 and x + 2y = 4; the first then needs 4 + 2λ = 0, so the system is consistent only for λ = −2 and has no solution for λ = 3 (the keyed value; strictly, 2, 4 and 5 also give no solution).
+
+Q 6 | mat | Algebra & Matrices
+If (42 − 19x)/((x² + 1)(x − 4)) = (Ax + B)/(x² + 1) + C/(x − 4), then B = ____
+(1) −11
+(2) 11
+(3) −2
+(4) 2
+= 1
+~ 42 − 19x = (Ax + B)(x − 4) + C(x² + 1); x = 4 gives 17C = −34 so C = −2, the x² terms give A = 2, and the constant term gives −4B − 2 = 42, so B = −11.
+
+Q 7 | mat | Algebra & Matrices
+If (x + 1)²/(x³ + x) = A/x + (Bx + C)/(x² + 1), then sin⁻¹(A/C) =
+(1) π/6
+(2) π/4
+(3) π/3
+(4) π/2
+= 1
+~ (x + 1)² = A(x² + 1) + (Bx + C)x; x = 0 gives A = 1, the x² terms give B = 0 and the x terms give C = 2, so sin⁻¹(1/2) = π/6.
+
+Q 8 | mat | Trigonometry & Complex Numbers
+If sin θ + cos θ = 1/5 and 0 ≤ θ < π then tan θ is ____
+(1) −4/3
+(2) 3/4
+(3) −3/4
+(4) 4/3
+= 1
+~ Squaring gives 2 sin θ cos θ = −24/25, so θ is in the second quadrant; sin θ and cos θ are roots of t² − t/5 − 12/25 = 0, giving sin θ = 4/5, cos θ = −3/5 and tan θ = −4/3.
+
+Q 9 | mat | Trigonometry & Complex Numbers
+If f(x) = sin⁶x + cos⁶x then the range of f(x) is ____
+(1) (1/4, 3/4)
+(2) [1/4, 3/4]
+(3) [1/4, 1]
+(4) [3/4, 1]
+= 3
+~ sin⁶x + cos⁶x = 1 − 3sin²x cos²x = 1 − (3/4)sin²2x, and sin²2x runs over [0, 1], so f(x) takes all values in [1/4, 1].
+
+Q 10 | mat | Trigonometry & Complex Numbers
+cos 20° + cos 80° − √3 cos 50° = ____
+(1) −1
+(2) 0
+(3) 1
+(4) √3
+= 2
+~ cos 20° + cos 80° = 2 cos 50° cos 30° = √3 cos 50°, so the expression equals 0.
+
+Q 11 | mat | Trigonometry & Complex Numbers
+If A = sin 45° + cos 45° and B = sin 44° + cos 44° then which of the following is TRUE
+(1) A > B
+(2) A < B
+(3) A = B
+(4) AB = 1
+= 1
+~ sin x + cos x = √2 sin(x + 45°), which reaches its maximum √2 at x = 45°; so A = √2 while B = √2 sin 89° is slightly smaller, giving A > B.
+
+Q 12 | mat | Trigonometry & Complex Numbers
+If A, B, C are angles of a triangle such that cot(A/2) = 3 tan(C/2) then sin A, sin B, sin C are in ____
+(1) Arithmetic Progression
+(2) Geometric Progression
+(3) Harmonic Progression
+(4) Arithmetic Geometric Progression
+= 1
+~ tan(A/2)tan(C/2) = (s − b)/s = 1/3 gives 2s = 3b, i.e. a + c = 2b; by the sine rule sin A + sin C = 2 sin B, so they are in AP.
+
+Q 13 | mat | Trigonometry & Complex Numbers
+In ΔABC, if sin A = sin²B and 2cos²A = 3cos²B then the triangle ABC is ____
+(1) equilateral
+(2) isosceles
+(3) obtuse angled
+(4) right angled
+= 3
+~ Writing cos² as 1 − sin² gives 2 − 2sin²A = 3 − 3 sin A, so sin A = 1/2 (sin A = 1 would force B = 90° too); then sin B = 1/√2, so A = 30° with B = 45° or 135°, and C is 105° or B is 135° — either way the triangle is obtuse.
+
+Q 14 | mat | Trigonometry & Complex Numbers
+sec 855° = ____
+(1) 1
+(2) √2
+(3) −√2
+(4) −1
+= 3
+~ 855° = 720° + 135°, so sec 855° = sec 135° = −sec 45° = −√2.
+
+Q 15 | mat | Trigonometry & Complex Numbers
+The number of solutions of sin x = x/10 is ____
+(1) 10
+(2) 3
+(3) 5
+(4) 7
+= 4
+~ Solutions need |x| ≤ 10 (about 3.18π); for x > 0 the line y = x/10 meets the sine curve once in (0, π) and twice in (2π, 3π), the same happens for x < 0 by symmetry, and x = 0 is a root, giving 3 + 3 + 1 = 7.
+
+Q 16 | mat | Trigonometry & Complex Numbers
+Which of the following is not the solution of the equation sin 5x = 16 sin⁵x (n ∈ Z)?
+(1) nπ + π/6
+(2) nπ − π/6
+(3) nπ
+(4) nπ + π/3
+= 4
+~ sin 5x = 16sin⁵x − 20sin³x + 5 sin x, so the equation reduces to 5 sin x(1 − 4sin²x) = 0, giving x = nπ or x = nπ ± π/6; nπ + π/3 is not a solution.
+
+Q 17 | mat | Trigonometry & Complex Numbers
+If π/2 ≤ θ ≤ 3π/4 then cos⁻¹((5/13) sin θ + (12/13) cos θ) = ____
+(1) θ − tan⁻¹(4/3)
+(2) θ + tan⁻¹(5/12)
+(3) θ + tan⁻¹(4/5)
+(4) θ − tan⁻¹(5/12)
+= 4
+~ With α = tan⁻¹(5/12) (cos α = 12/13, sin α = 5/13) the expression is cos(θ − α); since θ − α lies between about 67° and 112°, inside [0, π], cos⁻¹ returns θ − tan⁻¹(5/12).
+
+Q 18 | mat | Trigonometry & Complex Numbers
+If z is a complex number such that |z| + z = 3 + i, where i = √−1, then |z| = ____
+(1) 5/3
+(2) 5/4
+(3) √34/3
+(4) √41/4
+= 1
+~ Let z = x + iy; then y = 1 and √(x² + 1) = 3 − x, which gives x = 4/3, so |z| = 3 − 4/3 = 5/3.
+
+Q 19 | mat | Trigonometry & Complex Numbers
+In the complex plane, if the points A and B represent (1 + i) and (−1 + i) then the angle between OA and OB is
+(1) 3π/4
+(2) π
+(3) π/4
+(4) π/2
+= 4
+~ arg(1 + i) = π/4 and arg(−1 + i) = 3π/4, so the angle between OA and OB is π/2 (equivalently (−1 + i)/(1 + i) = i).
+
+Q 20 | mat | Analytical Geometry
+The largest distance from (−3, 2) to the circle x² + y² − 2x + 2y + 1 = 0 ____
+(1) 8
+(2) 4
+(3) 18
+(4) 6
+= 4
+~ The circle has centre (1, −1) and radius √(1 + 1 − 1) = 1; the point is √(16 + 9) = 5 from the centre, so the largest distance is 5 + 1 = 6.
+
+Q 21 | mat | Analytical Geometry
+If the line 3x − 2y + 6 = 0 meets x-axis and y-axis respectively at A and B, then the equation of the circle with radius AB and centre at A is ____
+(1) x² + y² + 4x + 9 = 0
+(2) x² + y² + 4x − 9 = 0
+(3) x² + y² + 4x + 4 = 0
+(4) x² + y² + 4x − 4 = 0
+= 2
+~ A = (−2, 0) and B = (0, 3), so AB² = 4 + 9 = 13 and the circle is (x + 2)² + y² = 13, i.e. x² + y² + 4x − 9 = 0.
+
+Q 22 | mat | Analytical Geometry
+The equation 16x² + y² + 8xy − 74x − 78y + 212 = 0 represents ____
+(1) a circle
+(2) a parabola
+(3) an ellipse
+(4) hyperbola
+= 2
+~ Here a = 16, b = 1, h = 4, so h² = ab and the second-degree terms form the perfect square (4x + y)²; as the determinant Δ is non-zero, the conic is a parabola.
+
+Q 23 | mat | Analytical Geometry
+The equation of major axis of the ellipse (x − 1)²/9 + (y − 6)²/4 = 1 is
+(1) y − 2 = 0
+(2) y = 6
+(3) x − 1 = 0
+(4) x = 9
+= 2
+~ The centre is (1, 6) and the larger denominator 9 is under the x-term, so the major axis is horizontal through the centre: y = 6.
+
+Q 24 | mat | Analytical Geometry
+The equation x²/(7 − k) + y²/(5 − k) = 1 represents a hyperbola if ____
+(1) 5 < k < 7
+(2) k > 5
+(3) k < 5 or k > 7
+(4) k ≠ 5, k ≠ 7
+= 1
+~ The curve is a hyperbola when the two denominators have opposite signs, i.e. (7 − k)(5 − k) < 0, which holds for 5 < k < 7.
+
+Q 25 | mat | Analytical Geometry
+The vertex of the parabola y = ax² + bx + c is ____
+(1) (b/2a, (b² − 4ac)/4a)
+(2) (b/2a, (4ac − b²)/4a)
+(3) (−b/2a, (b² − 4ac)/4a)
+(4) (−b/2a, (4ac − b²)/4a)
+= 4
+~ Completing the square, y = a(x + b/2a)² + (4ac − b²)/4a, so the vertex is (−b/2a, (4ac − b²)/4a).
+
+Q 26 | mat | Calculus
+lim (x→0) (|x|/x + x + 2) = ______
+(1) 0
+(2) 1
+(3) 2
+(4) does not exist
+= 4
+~ |x|/x equals +1 for x > 0 and −1 for x < 0, so the right-hand limit is 1 + 0 + 2 = 3 and the left-hand limit is −1 + 0 + 2 = 1. The one-sided limits differ, so the limit does not exist.
+
+Q 27 | mat | Calculus
+lim (x→0) (e^(x²) − cos x)/sin²x = ______
+(1) 3
+(2) 3/2
+(3) 5/4
+(4) 2
+= 2
+~ For small x, e^(x²) ≈ 1 + x² and cos x ≈ 1 − x²/2, so the numerator ≈ (3/2)x², while sin²x ≈ x². The limit is 3/2.
+
+Q 28 | mat | Calculus
+Which of the following functions have finite number of points of discontinuity?
+(1) tan x
+(2) x[x]
+(3) |x|/x
+(4) cot x
+= 3
+~ |x|/x is discontinuous only at x = 0, a single point. tan x and cot x are discontinuous at infinitely many points (odd multiples of π/2 and multiples of π), and x[x] jumps at every non-zero integer.
+
+Q 29 | mat | Calculus
+If (x/a)ⁿ + (y/b)ⁿ = 2, then dy/dx at (a, b) is ______
+(1) a/b
+(2) −a/b
+(3) b/a
+(4) −b/a
+= 4
+~ Differentiating: n xⁿ⁻¹/aⁿ + n yⁿ⁻¹ (dy/dx)/bⁿ = 0. At (a, b) this gives 1/a + (1/b)(dy/dx) = 0, so dy/dx = −b/a.
+
+Q 30 | mat | Calculus
+The set of all points of differentiability of the function f(x) = e^(−|x|) is
+(1) (0, ∞)
+(2) [0, ∞)
+(3) (−∞, ∞)
+(4) (−∞, ∞) − {0}
+= 4
+~ For x ≠ 0, f is e^(−x) or e^(x), both differentiable. At x = 0 the right derivative is −1 and the left derivative is +1, so f is not differentiable there; the set is ℝ − {0}.
+
+Q 31 | mat | Calculus
+If there is an error of 3/10 % in the volume of a sphere, then the percentage error in its radius is
+(1) 1/10
+(2) 2/10
+(3) 3/10
+(4) 3
+= 1
+~ V = (4/3)πr³ gives dV/V = 3 dr/r. So 3 × (percentage error in r) = 3/10 %, and the error in the radius is 1/10 %.
+
+Q 32 | mat | Calculus
+The value of p such that the line joining (0, 3), (5, −2) is a tangent to the curve y = p/(x + 1) is
+(1) 23
+(2) 4
+(3) 3
+(4) 1
+= 2
+~ The line is y = 3 − x (slope −1). On the curve, dy/dx = −p/(x + 1)² = −1 gives p = (x + 1)², so y = x + 1. Setting x + 1 = 3 − x gives x = 1, so p = (1 + 1)² = 4.
+
+Q 33 | mat | Calculus
+The interval in which f(x) = 2x² − log x increases is ______
+(1) (−1/2, 0)
+(2) (0, 1/2)
+(3) (−1/2, 1/2)
+(4) (1/2, ∞)
+= 4
+~ The domain is x > 0 and f′(x) = 4x − 1/x = (4x² − 1)/x. This is positive when 4x² > 1, i.e. x > 1/2, so f increases on (1/2, ∞).
+
+Q 34 | mat | Calculus
+The function y = xeˣ has ______
+(1) Minimum value at x = −1
+(2) Minimum value at x = 0
+(3) Maximum value at x = −1
+(4) Maximum value at x = 0
+= 1
+~ y′ = (1 + x)eˣ = 0 gives x = −1. y″ = (2 + x)eˣ equals e⁻¹ > 0 at x = −1, so the function has a minimum there.
+
+Q 35 | mat | Calculus
+A particle is moving in a straight line such that its distance at any time t is given by s = t⁴/4 − 2t³ + 4t² + 7, then its acceleration is minimum at t = ______
+(1) 1
+(2) 2
+(3) 1/2
+(4) 3/2
+= 2
+~ v = t³ − 6t² + 8t and a = 3t² − 12t + 8. da/dt = 6t − 12 = 0 at t = 2, and d²a/dt² = 6 > 0, so the acceleration is minimum at t = 2.
+
+Q 36 | mat | Calculus
+If ∫ dx/[(x + 100)√(x + 99)] = f(x) + c, then f(x) = ______
+(1) 2√(x + 100)
+(2) 3√(x + 100)
+(3) 2 tan⁻¹√(x + 99)
+(4) 2 tan⁻¹√(x + 100)
+= 3
+~ Put t = √(x + 99), so x + 100 = t² + 1 and dx = 2t dt. The integral becomes ∫ 2 dt/(t² + 1) = 2 tan⁻¹t, so f(x) = 2 tan⁻¹√(x + 99).
+
+Q 37 | mat | Calculus
+∫ (1 + cos 4x)/(cot x − tan x) dx = ______
+(1) (1/4) cos 4x + c
+(2) (1/8) cos 4x + c
+(3) −(1/4) cos 4x + c
+(4) −(1/8) cos 4x + c
+= 4
+~ 1 + cos 4x = 2cos²2x and cot x − tan x = cos 2x/(sin x cos x) = 2cos 2x/sin 2x. The integrand simplifies to sin 2x cos 2x = (1/2) sin 4x, whose integral is −(1/8) cos 4x + c.
+
+Q 38 | mat | Calculus
+If Iₙ = ∫ tⁿ/(1 + t²) dt, then I₆ + I₄ = ______
+(1) t³/3
+(2) t⁴/4
+(3) t⁵/5
+(4) t⁷/7
+= 3
+~ I₆ + I₄ = ∫ t⁴(t² + 1)/(1 + t²) dt = ∫ t⁴ dt = t⁵/5 (plus a constant).
+
+Q 39 | mat | Calculus
+∫ (x + 1)² eˣ dx = ______
+(1) xeˣ + c
+(2) x²eˣ + c
+(3) (x + 1)eˣ + c
+(4) (x² + 1)eˣ + c
+= 4
+~ (x + 1)² = (x² + 1) + 2x, which has the form f(x) + f′(x) with f(x) = x² + 1. Since ∫ eˣ[f(x) + f′(x)] dx = eˣ f(x) + c, the answer is (x² + 1)eˣ + c.
+
+Q 40 | mat | Calculus
+If ∫ (2x² + a²)/[x²(x² + a²)] dx = k/x + (1/a) tan⁻¹(x/a) + c, then k = ______
+(1) 0
+(2) −1
+(3) 1
+(4) 1/a
+= 2
+~ (2x² + a²)/[x²(x² + a²)] = 1/x² + 1/(x² + a²). Integrating gives −1/x + (1/a) tan⁻¹(x/a) + c, so k = −1.
+
+Q 41 | mat | Calculus
+If k ∫₀¹ x f(3x) dx = ∫₀³ t f(t) dt, then k = ______
+(1) 9
+(2) 3
+(3) 1/9
+(4) 1/3
+= 1
+~ In ∫₀³ t f(t) dt put t = 3x, so dt = 3 dx and the limits become 0 to 1. The integral becomes ∫₀¹ 3x f(3x)·3 dx = 9 ∫₀¹ x f(3x) dx, so k = 9.
+
+Q 42 | mat | Calculus
+∫ₐᵇ (|x − a| + |x − b|) dx = ______, (0 < a < b)
+(1) (b − a)²
+(2) (b − a)
+(3) (b + a)
+(4) (b + a)²
+= 1
+~ For a ≤ x ≤ b, |x − a| + |x − b| = (x − a) + (b − x) = b − a, a constant. Integrating a constant over an interval of length (b − a) gives (b − a)².
+
+Q 43 | mat | Calculus
+∫₀² [x²] dx = ______ (where [ ] denotes the greatest integer function)
+(1) 0
+(2) 5 − √2 − √3
+(3) 5 + √2 + √3
+(4) √2 + √3 + √5
+= 2
+~ [x²] equals 0 on [0, 1), 1 on [1, √2), 2 on [√2, √3) and 3 on [√3, 2). The integral is (√2 − 1) + 2(√3 − √2) + 3(2 − √3) = 5 − √2 − √3.
+
+Q 44 | mat | Differential Equations & Laplace Transforms
+If the order and degree of the differential equation (d⁴y/dx⁴ + d²y/dx²)^(5/2) = 10 d²y/dx² are p and q respectively, then p + q =
+(1) 9
+(2) 6
+(3) 7
+(4) 10
+= 1
+~ Squaring removes the fractional power: (d⁴y/dx⁴ + d²y/dx²)⁵ = 100 (d²y/dx²)². The highest derivative is d⁴y/dx⁴ (order p = 4), and its power is 5 (degree q = 5), so p + q = 9.
+
+Q 45 | mat | Differential Equations & Laplace Transforms
+The differential equation of the family of concentric circles with Centre at the origin is
+(1) x = y dy/dx
+(2) dy/dx = y/x
+(3) x dx + y dx = 0
+(4) x dy + y dx = 0
+= 3
+~ The family is x² + y² = r². Differentiating gives 2x dx + 2y dy = 0, i.e. x dx + y dy = 0. The keyed option is printed as "x dx + y dx = 0", which appears to be a misprint of this equation.
+
+Q 46 | mat | Differential Equations & Laplace Transforms
+dy/dx = xy + x + y + 1 has the solution
+(1) log(y + 1) = x² + x + c
+(2) log(y + 1) = x + c
+(3) log(y + 1) = −x + c
+(4) log(y + 1) = x²/2 + x + c
+= 4
+~ The right side factors as (x + 1)(y + 1), so dy/(y + 1) = (x + 1) dx. Integrating gives log(y + 1) = x²/2 + x + c.
+
+Q 47 | mat | Differential Equations & Laplace Transforms
+The general solution of (y dx − x dy)/y² = 0 represents a family of
+(1) Straight lines passing through the origin
+(2) Circles
+(3) parabolas
+(4) Hyperbolas
+= 1
+~ (y dx − x dy)/y² = d(x/y), so x/y = c, i.e. x = cy. These are straight lines through the origin.
+
+Q 48 | mat | Differential Equations & Laplace Transforms
+Which of the following is an integrating factor for the differential equation x cos x dy/dx + (x sin x + cos x) y = 1?
+(1) x cos x
+(2) x sin x
+(3) x sec x
+(4) x cosec x
+= 3
+~ Dividing by x cos x gives dy/dx + (tan x + 1/x) y = 1/(x cos x). Here ∫P dx = log sec x + log x, so the integrating factor is e^(∫P dx) = x sec x.
+
+Q 49 | mat | Differential Equations & Laplace Transforms
+The equation of the curve passing through the origin and satisfying the differential equation dy/dx = (x − y)² is ______
+(1) e^(2x)(1 − x + y) = 1 + x − y
+(2) e^(2x)(1 + x − y) = 1 − x + y
+(3) e^(2x)(1 + x + y) = 1 − x + y
+(4) e^(2x)(1 − x + y) = −(1 + x + y)
+= 1
+~ Put u = x − y, so du/dx = 1 − u² and du/(1 − u²) = dx, giving (1/2) log[(1 + u)/(1 − u)] = x + c. The curve passes through (0, 0), so c = 0 and (1 + u)/(1 − u) = e^(2x), i.e. e^(2x)(1 − x + y) = 1 + x − y.
+
+Q 50 | mat | Differential Equations & Laplace Transforms
+If the solution y(x) of the given differential equation (eʸ + 1) cos x dx + eʸ sin x dy = 0 passes through the point (π/2, 0), then the value of e^(y(π/6)) is
+(1) 2
+(2) 3
+(3) e²
+(4) e⁻³
+= 2
+~ Separating variables: eʸ dy/(eʸ + 1) = −cot x dx, so log(eʸ + 1) + log sin x = constant, i.e. (eʸ + 1) sin x = C. At (π/2, 0), C = 2. At x = π/6, (eʸ + 1)(1/2) = 2, so eʸ = 3.
+
+Q 51 | phy | Mechanics & Properties of Matter
+If F is the force, S is the displacement and V is the velocity of the particle, the dimensions of the ratio FS/V² will be
+(1) M⁰LT⁰
+(2) M¹L⁰T⁰
+(3) M⁰L⁰T
+(4) M⁰L⁰T⁰
+= 2
+~ FS is work with dimensions ML²T⁻², and V² has dimensions L²T⁻². Dividing gives ML²T⁻²/L²T⁻² = M, i.e. M¹L⁰T⁰ (FS/V² has the form of a mass, like 2KE/v²).
+
+Q 52 | phy | Mechanics & Properties of Matter
+Among the following, unit less quantity is
+(1) Velocity gradient
+(2) Pressure gradient
+(3) Displacement gradient
+(4) Force gradient
+= 3
+~ A gradient is a change per unit length. Displacement gradient = displacement/length = m/m, so it has no unit. Velocity gradient has unit s⁻¹, pressure gradient Pa m⁻¹ and force gradient N m⁻¹.
+
+Q 53 | phy | Mechanics & Properties of Matter
+If the component of one vector in the direction of another vector is zero, then those two vectors are
+(1) parallel to each other
+(2) perpendicular to each other
+(3) opposite to each other
+(4) coplanar vectors
+= 2
+~ The component of A along B is A cos θ. It is zero (for non-zero A) only when cos θ = 0, i.e. θ = 90°, so the vectors are perpendicular.
+
+Q 54 | phy | Mechanics & Properties of Matter
+If the resultant of two vectors is equal to either of vectors, the angle between them is
+(1) 30°
+(2) 60°
+(3) 90°
+(4) 120°
+= 4
+~ With both vectors of magnitude A and resultant also A: A² = A² + A² + 2A² cos θ, so cos θ = −1/2 and θ = 120°.
+
+Q 55 | phy | Mechanics & Properties of Matter
+The angle made by the vector (2î + 2ĵ) with X-axis is
+(1) 45°
+(2) 60°
+(3) 90°
+(4) 120°
+= 1
+~ tan θ = y-component/x-component = 2/2 = 1, so θ = 45° with the X-axis.
+
+Q 56 | phy | Mechanics & Properties of Matter
+The length of a vector (3î + ĵ + 2k̂) in XY plane is
+(1) √14
+(2) 2
+(3) √10
+(4) √5
+= 3
+~ The projection on the XY plane keeps only the x and y components, 3î + ĵ, whose length is √(3² + 1²) = √10. (√14 would be the full length including the z-component.)
+
+Q 57 | phy | Mechanics & Properties of Matter
+A stone projected up with a velocity 'u' reaches two points A and B at a distance 'h' with velocities u/2 and u/3. The maximum height reached by the stone is
+(1) 9h/5
+(2) 27h/4
+(3) 36h/27
+(4) 36h/5
+= 4
+~ From v² = u² − 2gy: height of A = (u²/2g)(1 − 1/4) = (3/4)H and height of B = (u²/2g)(1 − 1/9) = (8/9)H, where H = u²/2g. Their separation h = (8/9 − 3/4)H = (5/36)H, so H = 36h/5.
+
+Q 58 | phy | Mechanics & Properties of Matter
+A ball is thrown at a speed of 20 m s⁻¹ at an angle of 30° with the horizontal. The maximum height reached by the ball is (g = 10 m s⁻²)
+(1) 2 m
+(2) 3 m
+(3) 4 m
+(4) 5 m
+= 4
+~ H = u² sin²θ / 2g = (400 × 1/4)/(2 × 10) = 100/20 = 5 m.
+
+Q 59 | phy | Mechanics & Properties of Matter
+A body of mass 2 kg is moving with a constant acceleration of (2î + 3ĵ − k̂) m s⁻². If the displacement made by the body is (3î − ĵ + 2k̂) m then the work done is
+(1) 2 J
+(2) 10 J
+(3) 12 J
+(4) 22 J
+= 1
+~ Force F = ma = (4î + 6ĵ − 2k̂) N. Work W = F·s = 4×3 + 6×(−1) + (−2)×2 = 12 − 6 − 4 = 2 J.
+
+Q 60 | phy | Mechanics & Properties of Matter
+The average power generated by a 90 kg mountain climber who climbs a summit of height 600 m in 90 minutes is (g = 10 m s⁻²)
+(1) 100 W
+(2) 25 W
+(3) 200 W
+(4) 50 W
+= 1
+~ Work done = mgh = 90 × 10 × 600 = 5.4 × 10⁵ J, and time = 90 × 60 = 5400 s. Average power = 5.4 × 10⁵ / 5400 = 100 W.
+
+Q 61 | phy | Mechanics & Properties of Matter
+A body of mass 16 kg explodes into two pieces of masses 4 kg and 12 kg. The velocity of the 12 kg mass is 4 m s⁻¹. The kinetic energy of the second piece is
+(1) 96 J
+(2) 144 J
+(3) 192 J
+(4) 288 J
+= 4
+~ The body was at rest, so momentum is conserved: 4v = 12 × 4 gives v = 12 m s⁻¹ for the 4 kg piece. Its KE = ½ × 4 × 12² = 288 J (the 12 kg piece has only 96 J).
+
+Q 62 | phy | Mechanics & Properties of Matter
+Two bodies of masses of 1 g and 4 g are moving with equal kinetic energies. The ratio of the magnitudes of their linear momenta is
+(1) 4 : 1
+(2) √2 : 1
+(3) 1 : 2
+(4) 1 : 16
+= 3
+~ p = √(2mK), so with equal K the momentum varies as √m. p₁ : p₂ = √1 : √4 = 1 : 2.
+
+Q 63 | phy | Waves, Sound & Optics
+A sound absorber attenuates the sound level by 20 dB. The intensity decreases by a factor of
+(1) 10
+(2) 100
+(3) 1000
+(4) 10000
+= 2
+~ A change in level ΔL = 10 log₁₀(I₁/I₂). With ΔL = 20 dB, log₁₀(I₁/I₂) = 2, so the intensity falls by a factor of 10² = 100.
+
+Q 64 | phy | Waves, Sound & Optics
+A source of sound is moving towards a wall with a speed of 20 m s⁻¹. The frequency of the sound produced by the source is 400 Hz. If the speed of the sound is 340 m s⁻¹, the beat frequency heard by a person standing near the wall is
+(1) 0 Hz
+(2) 2 Hz
+(3) 5 Hz
+(4) 10 Hz
+= 1
+~ The person near the wall receives the direct sound at 400 × 340/(340 − 20) = 425 Hz, and the wall receives (and reflects unchanged) exactly the same 425 Hz. Both sounds have the same frequency, so the beat frequency is 0 Hz.
+
+Q 65 | phy | Waves, Sound & Optics
+A person standing between two parallel hills fires a gun. He hears the first echo after 1.5 s and second echo after 2.5 s. If the speed of sound is 332 m s⁻¹, the distance between the hills is
+(1) 654 m
+(2) 664 m
+(3) 674 m
+(4) 684 m
+= 2
+~ Distance to the nearer hill = 332 × 1.5/2 = 249 m and to the farther hill = 332 × 2.5/2 = 415 m. The hills are 249 + 415 = 664 m apart.
+
+Q 66 | phy | Waves, Sound & Optics
+The velocity of sound in air is 330 m s⁻¹. To increase the apparent frequency of the sound by 50 %, the source should move towards the stationary observer with a velocity equal to
+(1) 330 m s⁻¹
+(2) 220 m s⁻¹
+(3) 165 m s⁻¹
+(4) 110 m s⁻¹
+= 4
+~ For a source approaching a stationary observer, f' = f v/(v − vs). Setting f' = 1.5f gives v − vs = 330/1.5 = 220, so vs = 110 m s⁻¹.
+
+Q 67 | phy | Waves, Sound & Optics
+If the total absorption of a hall is doubled, the reverberation time will
+(1) Double
+(2) Become half
+(3) Remain same
+(4) Become four times
+= 2
+~ By Sabine's formula T = 0.161 V/A, the reverberation time is inversely proportional to the total absorption A. Doubling A halves T.
+
+Q 68 | phy | Heat & Thermodynamics
+The volume V of an enclosure contains a mixture of gases like 16 g of oxygen, 28 g of nitrogen and 44 g of carbon dioxide at absolute temperature T. The pressure of the mixture of gases is (R is universal gas constant)
+(1) 3RT/V
+(2) 4RT/V
+(3) 5RT/2V
+(4) 88RT/V
+= 3
+~ Moles: O₂ = 16/32 = 0.5, N₂ = 28/28 = 1, CO₂ = 44/44 = 1, total 2.5 mol. By Dalton's law P = nRT/V = 2.5RT/V = 5RT/2V.
+
+Q 69 | phy | Heat & Thermodynamics
+Certain quantity of heat is supplied to a monoatomic ideal gas which expands at constant pressure. The percentage of heat that goes into work done by the gas is
+(1) 20%
+(2) 40%
+(3) 60%
+(4) 80%
+= 2
+~ At constant pressure Q = nCpΔT and W = nRΔT, so W/Q = R/Cp. For a monoatomic gas Cp = 5R/2, giving W/Q = 2/5 = 40%.
+
+Q 70 | phy | Heat & Thermodynamics
+The wrong statement among the following is
+(1) During free expansion, temperature of ideal gas does not change
+(2) During free expansion, temperature of real gas decreases
+(3) During free expansion of real gas temperature does not change
+(4) Free expansion is conducted in adiabatic manner
+= 3
+~ Free expansion is adiabatic with no work done, so internal energy stays constant. For an ideal gas that means no temperature change, but a real gas does work against intermolecular attraction and usually cools, so saying its temperature does not change is wrong.
+
+Q 71 | phy | Heat & Thermodynamics
+A monoatomic ideal gas, initially at temperature T₁ is enclosed in a cylinder fitted with a frictionless piston. The gas is allowed to expand adiabatically to a temperature T₂ by releasing the piston suddenly. If L₁ and L₂ are the lengths of the gas column, before and after the expansion, then the value of T₁/T₂ will be
+(1) (L₁/L₂)^(2/3)
+(2) (L₂/L₁)^(2/3)
+(3) L₂/L₁
+(4) L₁/L₂
+= 2
+~ For an adiabatic process TV^(γ−1) is constant, and γ − 1 = 2/3 for a monoatomic gas. Since V is proportional to L, T₁L₁^(2/3) = T₂L₂^(2/3), so T₁/T₂ = (L₂/L₁)^(2/3).
+
+Q 72 | phy | Heat & Thermodynamics
+A gas behaves more closely as an ideal gas at
+(1) Low pressure and low temperature
+(2) Low pressure and high temperature
+(3) High pressure and low temperature
+(4) High pressure and high temperature
+= 2
+~ At low pressure the molecules are far apart, so their own volume is negligible, and at high temperature their kinetic energy outweighs intermolecular attraction. These are the assumptions of an ideal gas.
+
+Q 73 | phy | Electricity, Magnetism & Modern Physics
+If the maximum kinetic energy of emitted photo electrons from a metal is 0.9 eV and work function is 2.2 eV then the energy and wavelength of incident radiation are
+(1) 3.1 eV, 4000 Å
+(2) 2.2 eV, 2000 Å
+(3) 2.2 eV, 4000 Å
+(4) 3.1 eV, 2000 Å
+= 1
+~ By Einstein's equation, photon energy E = W + KEmax = 2.2 + 0.9 = 3.1 eV. Wavelength λ = 12400/E (Å, with E in eV) = 12400/3.1 = 4000 Å.
+
+Q 74 | phy | Waves, Sound & Optics
+The core of an optical fibre is surrounded by
+(1) Cladding
+(2) Plastic jacket
+(3) Air
+(4) Metal sheath
+= 1
+~ The core is directly surrounded by the cladding, which has a slightly lower refractive index so that light is kept in the core by total internal reflection. The protective jacket goes over the cladding.
+
+Q 75 | phy | Electricity, Magnetism & Modern Physics
+The favourable condition for superconducting state of a matter is
+(1) A weak electron-phonon interaction
+(2) A strong electron-phonon interaction
+(3) A strong phonon-phonon interaction
+(4) A weak phonon-phonon interaction
+= 2
+~ In BCS theory, electrons form Cooper pairs through an attraction carried by lattice vibrations (phonons). A strong electron–phonon interaction makes this pairing easier and so favours superconductivity.
+
+Q 76 | che | Atomic Structure & Bonding
+In which of the following, the number of unpaired electrons is maximum?
+(1) P³⁻ (Z=15)
+(2) S (Z=16)
+(3) Cl (Z=17)
+(4) Al³⁺ (Z=13)
+= 2
+~ P³⁻ (3p⁶) and Al³⁺ (1s²2s²2p⁶) have no unpaired electrons and Cl (3p⁵) has one, while S (3s²3p⁴) has two unpaired electrons in its 3p orbitals by Hund's rule, the maximum.
+
+Q 77 | che | Atomic Structure & Bonding
+The n, l values possible for a sublevel with seven degenerate orbitals are respectively (where n, l represent the symbols of principal and azimuthal quantum numbers respectively)
+(1) 4, 3
+(2) 3, 4
+(3) 5, 1
+(4) 6, 2
+= 1
+~ A sublevel has 2l + 1 orbitals, so seven orbitals means l = 3 (an f sublevel); since l can be at most n − 1, n must be at least 4, so (4, 3) is the valid pair.
+
+Q 78 | che | Atomic Structure & Bonding
+The number of electrons with magnetic quantum number mₗ = 0 in chloride ion is (Cl (Z=17))
+(1) 6
+(2) 8
+(3) 10
+(4) 18
+= 3
+~ Cl⁻ has 18 electrons: 1s² 2s² 2p⁶ 3s² 3p⁶; all s electrons (1s², 2s², 3s² = 6) have mₗ = 0, and each full p subshell has one mₗ = 0 orbital holding 2 electrons (2p and 3p give 4), so the total is 6 + 4 = 10.
+
+Q 79 | che | Atomic Structure & Bonding
+Atomic numbers of four elements A, B, C and D are (Z−1), (Z+2), Z and (Z+1), respectively. If Z = 9, the type of bonding between A and B is (where Z = atomic number of element)
+(1) Dative bond
+(2) Polar covalent bond
+(3) Electrovalent bond
+(4) Non polar covalent bond
+= 3
+~ With Z = 9, A has Z = 8 (oxygen, a non-metal) and B has Z = 11 (sodium, an alkali metal); Na transfers electrons to O, so the bond between them is ionic (electrovalent), as in Na₂O.
+
+Q 80 | che | Atomic Structure & Bonding
+Identify the molecule in which central atom is not obeying the octet rule.
+(1) H₂O
+(2) PCl₃
+(3) BF₃
+(4) NH₃
+= 3
+~ In BF₃ boron forms three bonds and has only 6 electrons in its valence shell (an incomplete octet), whereas O in H₂O, P in PCl₃ and N in NH₃ each have 8 electrons counting lone pairs.
+
+Q 81 | che | Solutions, Acids & Electrochemistry
+The mass of Na₂CO₃ (in g) (M.wt = 106) present in 1.0 L of 0.05 M solution is
+(1) 0.53
+(2) 53.0
+(3) 26.5
+(4) 5.30
+= 4
+~ Moles = molarity × volume = 0.05 × 1.0 = 0.05 mol, and mass = 0.05 × 106 = 5.30 g.
+
+Q 82 | che | Solutions, Acids & Electrochemistry
+A gaseous mixture contains 14 g of N₂, 8.0 g of O₂ and 8.0 g of H₂. Total number of molecules present in the mixture is (N_A = Avogadro number) (At.wt: H=1, N=14, O=16)
+(1) 2.75 N_A
+(2) 3.75 N_A
+(3) 4.75 N_A
+(4) 1.50 N_A
+= 3
+~ Moles: N₂ = 14/28 = 0.5, O₂ = 8/32 = 0.25, H₂ = 8/2 = 4.0; total = 4.75 mol, so the mixture contains 4.75 N_A molecules.
+
+Q 83 | che | Solutions, Acids & Electrochemistry
+The ratio of equivalent weights of HNO₃ and H₂SO₄ is
+(1) 9:5
+(2) 6:5
+(3) 7:9
+(4) 9:7
+= 4
+~ HNO₃ is monobasic, so its equivalent weight is 63/1 = 63; H₂SO₄ is dibasic, so its equivalent weight is 98/2 = 49; 63 : 49 = 9 : 7.
+
+Q 84 | che | Solutions, Acids & Electrochemistry
+Which of the following cannot act as a buffer?
+(1) NH₄OH + NH₄Cl
+(2) CH₃COOH + CH₃COONa
+(3) H₂CO₃ + Na₂CO₃
+(4) HCl + NaCl
+= 4
+~ A buffer needs a weak acid or weak base with its salt; HCl is a strong acid and NaCl a neutral salt of a strong acid and strong base, so the mixture cannot resist pH changes.
+
+Q 85 | che | Solutions, Acids & Electrochemistry
+200 mL of 0.1 M NaOH is allowed to react completely with 100 mL of 0.1 M HCl and the solution is diluted to 1.0 L by adding water. The pH of the mixture is
+(1) 3
+(2) 11
+(3) 2
+(4) 12
+= 4
+~ NaOH = 0.2 × 0.1 = 0.02 mol and HCl = 0.1 × 0.1 = 0.01 mol, leaving 0.01 mol OH⁻ in 1.0 L; [OH⁻] = 10⁻² M, so pOH = 2 and pH = 14 − 2 = 12.
+
+Q 86 | che | Solutions, Acids & Electrochemistry
+Which of the following is an example of non-electrolyte?
+(1) CH₃COONa
+(2) NaCl
+(3) NaOH
+(4) C₂H₅OH
+= 4
+~ Ethanol is a covalent compound that dissolves as neutral molecules without producing ions, so its solution does not conduct electricity; the other three are ionic and dissociate into ions.
+
+Q 87 | che | Solutions, Acids & Electrochemistry
+In a galvanic cell, electrons flow from
+(1) anode to cathode through the solution
+(2) cathode to anode through the solution
+(3) anode to cathode through the external circuit
+(4) cathode to anode through the external circuit
+= 3
+~ Oxidation at the anode releases electrons, which travel through the external wire to the cathode where reduction takes place; inside the solution, charge is carried by ions, not electrons.
+
+Q 88 | che | Solutions, Acids & Electrochemistry
+Saturated solution of KNO₃ is used to make salt bridge because
+(1) Velocity of K⁺ is greater than NO₃⁻
+(2) Velocity of NO₃⁻ is greater than K⁺
+(3) Velocity of K⁺ approximately equal to NO₃⁻
+(4) KNO₃ is highly soluble in water
+= 3
+~ An electrolyte for a salt bridge should have cation and anion with nearly equal ionic mobilities, so that they migrate at similar rates and the liquid-junction potential is minimised; K⁺ and NO₃⁻ have nearly equal mobilities.
+
+Q 89 | che | Water, Corrosion & Polymers
+A 2 kg water sample contains 408 mg of CaSO₄ (M.wt = 136). The hardness in terms of CaCO₃ equivalents (in ppm) is
+(1) 100
+(2) 136
+(3) 150
+(4) 204
+= 3
+~ CaSO₄ = 408 mg in 2 kg = 204 mg/kg = 204 ppm; converting to CaCO₃ equivalents, 204 × 100/136 = 150 ppm.
+
+Q 90 | che | Water, Corrosion & Polymers
+Which of following is responsible for temporary hardness of water?
+(1) NaHCO₃
+(2) Ca(HCO₃)₂
+(3) NaHSO₄
+(4) CaCl₂
+= 2
+~ Temporary hardness comes from the bicarbonates of calcium and magnesium, which decompose on boiling to insoluble carbonates; CaCl₂ gives permanent hardness, and sodium salts cause no hardness.
+
+Q 91 | che | Water, Corrosion & Polymers
+Demineralised water can be obtained by using
+(1) Clark's method
+(2) Permutit method
+(3) Calgon's method
+(4) Ion exchange resin method
+= 4
+~ Passing water through cation-exchange (H⁺) and anion-exchange (OH⁻) resins removes all dissolved cations and anions, giving demineralised (deionised) water; the other methods only remove or mask hardness.
+
+Q 92 | che | Water, Corrosion & Polymers
+Which of the following is considered as high corrosive resistant material?
+(1) Cast iron
+(2) Stainless steel
+(3) Zinc
+(4) Mild steel
+= 2
+~ Stainless steel contains chromium (and often nickel), which forms a thin protective, self-healing chromium oxide film, so it resists corrosion far better than cast iron, mild steel or zinc.
+
+Q 93 | che | Water, Corrosion & Polymers
+The wrong statement about corrosion is
+(1) Corrosion involves oxidation
+(2) Hydrated ferric oxide is called rust
+(3) Lesser the potential difference between the two metals, greater will be the corrosion of anodic metal
+(4) Coating of zinc on iron is an example of anodic coating
+= 3
+~ In galvanic corrosion, the greater the potential difference between two metals, the faster the anodic metal corrodes; statement 3 says the opposite, so it is wrong, while the other three statements are correct.
+
+Q 94 | che | Water, Corrosion & Polymers
+An example for condensation polymer is
+(1) Neoprene rubber
+(2) Natural rubber
+(3) Urea-formaldehyde resin
+(4) Polytetrafluoroethylene
+= 3
+~ Urea-formaldehyde resin forms when urea and formaldehyde join with loss of water molecules, which is condensation polymerisation; neoprene, natural rubber and PTFE are addition polymers.
+
+Q 95 | che | Water, Corrosion & Polymers
+Buna-S is a polymer of monomers X and Y. If X is CH₂=CH–CH=CH₂, then what is Y?
+(1) C₆H₅–CHO (benzaldehyde)
+(2) C₆H₅–CH=CH₂ (styrene)
+(3) C₆H₅–C(CH₃)=CH₂ (α-methylstyrene)
+(4) C₆H₅–OH (phenol)
+= 2
+~ Buna-S (styrene-butadiene rubber) is a copolymer of 1,3-butadiene (Bu), polymerised with sodium (Na), and styrene (S), so Y is styrene, C₆H₅–CH=CH₂.
+
+Q 96 | che | Water, Corrosion & Polymers
+Which of the following is an elastomer?
+(1) Neoprene
+(2) Polyvinyl chloride
+(3) Bakelite
+(4) Teflon
+= 1
+~ Neoprene (polychloroprene) is a synthetic rubber that can be stretched and returns to shape, so it is an elastomer; PVC and Teflon are thermoplastics and Bakelite is a thermosetting resin.
+
+Q 97 | che | Water, Corrosion & Polymers
+The monomer of Teflon is
+(1) F₂C=CF(Cl)
+(2) F₂C=CCl₂
+(3) F₂C=C(Br)Cl
+(4) F₂C=CF₂
+= 4
+~ Teflon is polytetrafluoroethylene (PTFE), made by addition polymerisation of tetrafluoroethylene, F₂C=CF₂.
+
+Q 98 | che | Fuels, Environment & Engineering Materials
+The major component of biogas is
+(1) CH₄
+(2) CO
+(3) N₂
+(4) NH₃
+= 1
+~ Biogas from anaerobic digestion of organic waste is mainly methane (roughly 55–65%), with carbon dioxide as the next largest part.
+
+Q 99 | che | Fuels, Environment & Engineering Materials
+Ageing of skin, cataract and skin cancer are the result of
+(1) Acid rain
+(2) Green-house effect
+(3) Depletion of O₃ layer
+(4) CO pollution
+= 3
+~ Thinning of the stratospheric ozone layer lets more harmful UV radiation reach the earth, which causes skin ageing, cataracts and skin cancer.
+
+Q 100 | che | Fuels, Environment & Engineering Materials
+Which of the following is not a green-house effect gas?
+(1) N₂O
+(2) CH₄
+(3) CO₂
+(4) N₂
+= 4
+~ N₂O, CH₄ and CO₂ absorb infrared radiation and trap heat, but N₂ is a symmetric diatomic molecule that does not absorb IR, so it is not a greenhouse gas.
+
+Q 101 | ece | Electronic Devices & Circuits
+Conduction electrons have more mobility than holes because they
+(1) have more mass
+(2) experience collisions more frequently
+(3) have negative charge
+(4) need less energy to move them
+= 4
+~ Free electrons move in the conduction band and have a smaller effective mass than holes, whose motion relies on valence electrons hopping between bonds; so electrons need less energy to move and have higher mobility.
+
+Q 102 | ece | Electronic Devices & Circuits
+The depletion region in a semiconductor p-n junction diode has
+(1) Electrons and holes
+(2) Positive and negative ions on either side
+(3) Neither electrons nor ions
+(4) No electrons
+= 2
+~ Near the junction the free carriers diffuse across and recombine, leaving uncovered immobile ions: positive donor ions on the n-side and negative acceptor ions on the p-side, which form the depletion region.
+
+Q 103 | ece | Electronic Devices & Circuits
+A junction FET can be used as a voltage variable resistor
+(1) At pinch-off condition
+(2) Beyond pinch-off region
+(3) Well below pinch-off condition
+(4) For any value of VDS
+= 3
+~ At small VDS, well below pinch-off (ohmic region), the drain current is nearly proportional to VDS and the channel resistance is set by VGS, so the JFET acts as a voltage-controlled resistor; beyond pinch-off the current saturates.
+
+Q 104 | ece | Electronic Devices & Circuits
+Thermal runaway will take place if the quiescent point is such that
+(1) VCE > ½ VCC
+(2) VCE < VCC
+(3) VCE < 2 VCC
+(4) VCE < ½ VCC
+= 1
+~ In a CE stage the collector dissipation P = VCE·IC rises with IC only while VCE > VCC/2 (dP/dIC = VCC − 2IC·RC > 0); then heating raises IC further and runaway can occur, whereas with VCE < VCC/2 the circuit is self-protecting.
+
+Q 105 | ece | Electronic Devices & Circuits
+A 1 msec pulse can be stretched to 1 sec pulse by using
+(1) An astable multivibrator
+(2) A monostable multivibrator
+(3) A bistable multivibrator
+(4) A Schmitt trigger circuit
+= 2
+~ A monostable multivibrator, when triggered by a short pulse, produces one output pulse whose width is fixed by its RC timing network, so it can stretch a 1 ms trigger into a 1 s pulse.
+
+Q 106 | ece | Electronic Devices & Circuits
+The voltage gain of an amplifier without feedback and with negative feedback respectively are 100 and 20. The percentage of negative feedback (β) would be
+(1) 4%
+(2) 5%
+(3) 20%
+(4) 80%
+= 1
+~ Af = A/(1 + Aβ) gives 20 = 100/(1 + 100β), so 1 + 100β = 5 and β = 0.04 = 4%.
+
+Q 107 | ece | Electronic Devices & Circuits
+An RC amplifier stage has a bandwidth of 500 kHz. What will be the rise time of this amplifier stage?
+(1) 0.35 μs
+(2) 0.7 μs
+(3) 1.0 μs
+(4) 2.0 μs
+= 2
+~ Rise time tr ≈ 0.35/BW = 0.35/(500 × 10³) = 0.7 × 10⁻⁶ s = 0.7 μs.
+
+Q 108 | ece | Electronic Devices & Circuits
+A CE amplifier has RL = 10 kΩ. Given hie = 1 kΩ, hfe = 50, hre = 0 and 1/hoe = 40 kΩ, what is the voltage gain?
+(1) −500
+(2) −400
+(3) −50
+(4) −40
+= 2
+~ With hre = 0 the effective load is RL ∥ (1/hoe) = 10k ∥ 40k = 8 kΩ, so Av = −hfe·R'L/hie = −50 × 8k/1k = −400.
+
+Q 109 | ece | Electronic Devices & Circuits
+What is the main advantage of JFET amplifier?
+(1) High voltage gain
+(2) Low output impedance
+(3) Very low input capacitance
+(4) High input impedance
+= 4
+~ The JFET gate-channel junction is reverse biased, so almost no gate current flows and the amplifier has a very high input impedance (of the order of megohms), its main advantage over a BJT amplifier.
+
+Q 110 | ece | Electronic Devices & Circuits
+Which type of amplifier has maximum efficiency?
+(1) Class A
+(2) Class AB
+(3) Class B
+(4) Class C
+= 4
+~ A Class C amplifier conducts for less than half a cycle, so the device dissipates very little power and efficiency can exceed 90%, higher than Class A (≤50%), Class B (78.5%) and Class AB.
+
+Q 111 | ece | Electronic Devices & Circuits
+The maximum efficiency of full wave rectification is
+(1) 40.6%
+(2) 100%
+(3) 81.2%
+(4) 85.6%
+= 3
+~ For a full-wave rectifier η = Pdc/Pac = (2Im/π)²/(Im/√2)² = 8/π² ≈ 0.812, i.e. 81.2%, twice the half-wave value of 40.6%.
+
+Q 112 | ece | Electronic Devices & Circuits
+What would be the value of feedback voltage in a negative feedback amplifier with A = 100, β = 0.03 and input signal voltage = 40 mV?
+(1) 0.03 V
+(2) 0.06 V
+(3) 0.09 V
+(4) 0.12 V
+= 1
+~ Af = A/(1 + Aβ) = 100/(1 + 3) = 25, so Vo = 25 × 40 mV = 1 V and the feedback voltage Vf = βVo = 0.03 × 1 = 0.03 V.
+
+Q 113 | ece | Electronic Devices & Circuits
+Which of the following oscillator is the most stable oscillator?
+(1) Crystal controlled
+(2) Wein bridge
+(3) Colpitts
+(4) Hartley
+= 1
+~ A quartz crystal behaves as a resonant circuit with an extremely high Q, so a crystal-controlled oscillator holds its frequency far more steadily than RC or LC oscillators such as Wien bridge, Colpitts and Hartley.
+
+Q 114 | ece | Electronic Devices & Circuits
+An ideal op-amp has
+(1) Infinite output impedance
+(2) Zero output impedance
+(3) Low voltage gain
+(4) Zero input impedance
+= 2
+~ An ideal op-amp has infinite open-loop gain, infinite input impedance and zero output impedance, so of the options only zero output impedance is correct.
+
+Q 115 | ece | Electronic Devices & Circuits
+In a bistable multivibrator circuit, commutating capacitor is used
+(1) to provide ac coupling
+(2) to reduce gain
+(3) to increase base storage charge
+(4) to increase the speed of response
+= 4
+~ Commutating (speed-up) capacitors across the coupling resistors pass the fast edges directly to the other transistor's base, helping remove stored charge quickly so the flip-flop switches states faster.
+
+Q 116 | ece | Networks, Measurements & Instruments
+When a network has 10 nodes and 17 branches in all, then the number of node pair voltages would be
+(1) 7
+(2) 9
+(3) 10
+(4) 45
+= 4
+~ Each pair of nodes defines one node-pair voltage, so the number is ¹⁰C₂ = 10 × 9/2 = 45 (of which only n − 1 = 9 are independent).
+
+Q 117 | ece | Networks, Measurements & Instruments
+A resistance of 5 ohms is further drawn so that its length becomes double. Its resistance will now be
+(1) 5 ohms
+(2) 7.5 ohms
+(3) 10 ohms
+(4) 20 ohms
+= 4
+~ Drawing keeps the volume constant, so doubling the length halves the area; R = ρL/A then becomes 2 × 2 = 4 times larger, i.e. 4 × 5 = 20 Ω.
+
+Q 118 | ece | Networks, Measurements & Instruments
+The impedance of an inductive reactance varies
+(1) linearly with frequency
+(2) parabolically with frequency
+(3) exponentially with frequency
+(4) linearly with frequency in a decreasing manner
+= 1
+~ Inductive reactance XL = 2πfL is directly proportional to frequency, so it increases linearly with frequency.
+
+Q 119 | ece | Networks, Measurements & Instruments
+A series RLC circuit resonates at 3 MHz and has 3 dB bandwidth of 10 kHz. The Q of the circuit at resonance is
+(1) 30
+(2) 300/√2
+(3) 300
+(4) 300√2
+= 3
+~ For a series resonant circuit Q = fr/BW = (3 × 10⁶)/(10 × 10³) = 300.
+
+Q 120 | ece | Networks, Measurements & Instruments
+A coil of resistance of 5 Ω and inductance 0.4 H is connected to a 50 V D.C. supply. The energy stored in the field is
+(1) 10 J
+(2) 20 J
+(3) 40 J
+(4) 80 J
+= 2
+~ In steady state on DC the current is I = V/R = 50/5 = 10 A, so the stored magnetic energy is ½LI² = ½ × 0.4 × 10² = 20 J.
+
+Q 121 | ece | Networks, Measurements & Instruments
+When VSWR is 3, the magnitude of the reflection coefficient will be
+(1) 1/4
+(2) 1/3
+(3) 1/2
+(4) 1
+= 3
+~ |Γ| = (VSWR − 1)/(VSWR + 1) = (3 − 1)/(3 + 1) = 2/4 = 1/2.
+
+Q 122 | ece | Networks, Measurements & Instruments
+In a parallel RLC circuit at resonance, the current drawn from source is
+(1) Minimum
+(2) Maximum
+(3) Zero
+(4) Equal to branch currents
+= 1
+~ At parallel resonance the inductive and capacitive branch currents cancel, the admittance is minimum (impedance maximum, equal to R), so the line current drawn from the source is minimum.
+
+Q 123 | ece | Networks, Measurements & Instruments
+What is the inverse Laplace transform of e⁻ᵃˢ/s?
+(1) e⁻ᵃᵗ
+(2) u(t − a)
+(3) δ(t − a)
+(4) (t − a)u(t − a)
+= 2
+~ 1/s is the transform of the unit step u(t), and multiplying by e⁻ᵃˢ shifts it in time by a (time-shifting theorem), giving u(t − a).
+
+Q 124 | ece | Networks, Measurements & Instruments
+Which of the following theorems can be applied to any network — linear or non-linear, active or passive, time-variant or time-invariant?
+(1) Thevenin theorem
+(2) Norton theorem
+(3) Tellegen theorem
+(4) Superposition theorem
+= 3
+~ Tellegen's theorem (sum of vₖiₖ over all branches = 0) depends only on KVL, KCL and network topology, not on the nature of the elements, so it holds for any lumped network; Thevenin, Norton and superposition need linearity.
+
+Q 125 | ece | Networks, Measurements & Instruments
+A series RLC circuit has R = 2 Ω, L = 1 mH and C = 0.4 μF. Its Q factor is
+(1) 5
+(2) 50
+(3) 25
+(4) 100
+= 3
+~ Q = (1/R)√(L/C) = (1/2)√(10⁻³/0.4 × 10⁻⁶) = (1/2)√2500 = 50/2 = 25.
+
+Q 126 | ece | Networks, Measurements & Instruments
+A transmission line having 50 Ω impedance is terminated with a load of (40 + j30) Ω. The VSWR is
+(1) 1/3
+(2) 0.8 + j0.6
+(3) 1
+(4) 2
+= 4
+~ Γ = (ZL − Z₀)/(ZL + Z₀) = (−10 + j30)/(90 + j30), so |Γ| = √1000/√9000 = 1/3 and VSWR = (1 + 1/3)/(1 − 1/3) = 2.
+
+Q 127 | ece | Networks, Measurements & Instruments
+Characteristic impedance Z₀ for a lossless line is
+(1) 1/√(LC)
+(2) √(C/L)
+(3) √(LC)
+(4) √(L/C)
+= 4
+~ Z₀ = √((R + jωL)/(G + jωC)); for a lossless line R = G = 0, so Z₀ = √(L/C), a pure resistance.
+
+Q 128 | ece | Networks, Measurements & Instruments
+In an ideal transmission line with matched load, the VSWR and reflection coefficient are respectively
+(1) 1 and 1
+(2) 0 and 1
+(3) infinity and 0
+(4) 1 and 0
+= 4
+~ With ZL = Z₀ there is no reflected wave, so Γ = 0 and VSWR = (1 + 0)/(1 − 0) = 1.
+
+Q 129 | ece | Networks, Measurements & Instruments
+If three resistors of each 16 Ω are connected in parallel then the equivalent resistance is
+(1) 48 Ω
+(2) 5.33 Ω
+(3) 24 Ω
+(4) 5 Ω
+= 2
+~ For n equal resistors in parallel 1/Req = n/R, so Req = R/n = 16/3 ≈ 5.33 Ω.
+
+Q 130 | ece | Networks, Measurements & Instruments
+The shape of time base signal for CRO is
+(1) Sine wave
+(2) Square wave
+(3) Rectangular wave
+(4) Saw tooth wave
+= 4
+~ The horizontal deflection plates are driven by a sawtooth voltage that rises linearly to sweep the spot across the screen at constant speed and then falls quickly for flyback, giving a linear time axis.
+
+Q 131 | ece | Networks, Measurements & Instruments
+Range of ammeter is extended by
+(1) by connecting resistor in series with ammeter
+(2) by increasing applied voltage
+(3) by connecting resistor in shunt with ammeter
+(4) by using step-up transformer
+= 3
+~ A low-value shunt resistor in parallel with the meter bypasses most of the current, so the meter carries only its full-scale current while the total measured current is larger (Rsh = Rm/(m − 1)).
+
+Q 132 | ece | Networks, Measurements & Instruments
+To minimize loading effect of circuit under test, the input impedance of device must
+(1) be very high
+(2) be capacitive
+(3) be very low
+(4) match with input impedance of circuit
+= 1
+~ A measuring device connected across a circuit draws current from it; a very high input impedance draws negligible current and so hardly disturbs the voltage being measured, minimising the loading effect.
+
+Q 133 | ece | Networks, Measurements & Instruments
+The internal resistance of an ideal ammeter is
+(1) Zero
+(2) Very low
+(3) Very high
+(4) Infinite
+= 1
+~ An ammeter is connected in series, so ideally it should have zero resistance to cause no voltage drop and no change in the circuit current.
+
+Q 134 | ece | Communication Systems
+What is the main function of a microphone?
+(1) Amplify signals
+(2) Convert electrical signals to sound
+(3) Convert sound to electrical signals
+(4) Play background music
+= 3
+~ A microphone is an input transducer that converts sound (acoustic pressure variations) into a corresponding electrical signal; the reverse conversion is done by a loudspeaker.
+
+Q 135 | ece | Networks, Measurements & Instruments
+Sound power level is expressed in
+(1) Hertz
+(2) Radians
+(3) Phon
+(4) Decibels
+= 4
+~ Sound power level is a logarithmic ratio of the sound power to a reference power (10⁻¹² W), so it is expressed in decibels; the phon is a unit of perceived loudness, not power level.
+
+Q 136 | ece | Networks, Measurements & Instruments
+Which of the following is NOT a common name for a signal generator?
+(1) Test signal generator
+(2) Tone generator
+(3) Oscilloscope
+(4) Function generator
+= 3
+~ Test signal generators, tone generators and function generators all produce signals, whereas an oscilloscope is a display/measuring instrument that views signals rather than generating them.
+
+Q 137 | ece | Networks, Measurements & Instruments
+In a standard function generator, what determines the frequency of the output signal?
+(1) amplitude setting
+(2) resistance-capacitance (RC) network
+(3) duty cycle
+(4) output impedance
+= 2
+~ The frequency of a function generator is set by the RC timing network (the capacitor charge/discharge rate in the integrator), selected by the range switch and fine-tuned by a variable resistor.
+
+Q 138 | ece | Networks, Measurements & Instruments
+In a digital voltmeter (DVM), the AC voltage is typically converted to DC using:
+(1) Oscillators
+(2) Rectifiers and filters
+(3) Resistors
+(4) Inductors
+= 2
+~ A DVM's A/D converter measures DC, so an AC input is first rectified and filtered to a proportional DC level before conversion.
+
+Q 139 | ece | Networks, Measurements & Instruments
+What is the primary use of Lissajous figures on a CRO?
+(1) Measuring voltage
+(2) Measuring frequency and phase difference
+(3) Increasing brightness
+(4) Adjusting focus
+= 2
+~ Applying two sinusoids to the X and Y plates produces a Lissajous pattern whose shape gives the frequency ratio (from the number of tangent points) and the phase difference (from the ellipse dimensions).
+
+Q 140 | ece | Networks, Measurements & Instruments
+To measure amplitude using a CRO, where is the input voltage applied?
+(1) Vertical input
+(2) Horizontal input
+(3) Time base generator
+(4) Intensity control
+= 1
+~ The signal is applied to the vertical (Y) input, so its amplitude appears as vertical deflection that is read using the volts/div setting, while the time base sweeps horizontally.
+
+Q 141 | ece | Electronic Devices & Circuits
+SMPS is used for
+(1) obtaining controlled ac power supply
+(2) obtaining controlled dc power supply
+(3) storage of dc power
+(4) switch from one source to another
+= 2
+~ A switched-mode power supply uses high-frequency switching and feedback control to provide a regulated (controlled) DC output efficiently.
+
+Q 142 | ece | Electronic Devices & Circuits
+Which of the following is used to turn off an SCR?
+(1) Gate current
+(2) Reducing anode voltage below holding current
+(3) Increasing anode voltage
+(4) Reducing gate voltage
+= 2
+~ Once an SCR latches the gate loses control, so it turns off only when the anode voltage is reduced (or reversed) until the anode current falls below the holding current.
+
+Q 143 | ece | Electronic Devices & Circuits
+LED is what type of device
+(1) P-N diode
+(2) Thermistor
+(3) Gate
+(4) Transistor
+= 1
+~ An LED is a forward-biased P-N junction diode in which recombination of electrons and holes releases energy as light.
+
+Q 144 | ece | Networks, Measurements & Instruments
+In photoconductive cell, the resistance of the semiconductor material varies ______ with the intensity of incident light
+(1) directly
+(2) inversely
+(3) exponentially
+(4) logarithmically
+= 2
+~ More light generates more electron–hole pairs and raises conductivity, so the resistance of a photoconductive cell falls as light intensity rises, i.e. it varies inversely.
+
+Q 145 | ece | Networks, Measurements & Instruments
+Which of the following represent active transducer?
+(1) Strain gauge
+(2) Thermistor
+(3) LVDT
+(4) Thermocouple
+= 4
+~ A thermocouple generates its own emf (Seebeck effect) without an external supply, making it an active transducer; the strain gauge, thermistor and LVDT need external excitation and are passive.
+
+Q 146 | ece | Networks, Measurements & Instruments
+Which of the following can be measured using Piezo-electric transducer?
+(1) Low frequency
+(2) Static Displacement
+(3) Dynamic Force
+(4) DC Temperature
+= 3
+~ Piezoelectric charge leaks away under a steady load, so these transducers cannot measure static quantities and are used for dynamic (changing) force, pressure and vibration.
+
+Q 147 | ece | Networks, Measurements & Instruments
+The closed-loop transfer function of a unity feedback control system is 25/(s² + 10s + 25). What is the open loop transfer function of the system?
+(1) 25/(s² + 10s)
+(2) 25/(s² + 25)
+(3) 25/(s + 25)
+(4) 25/(s + 10)
+= 1
+~ For unity feedback T = G/(1 + G), so G = T/(1 − T) = 25/(s² + 10s + 25 − 25) = 25/(s² + 10s).
+
+Q 148 | ece | Networks, Measurements & Instruments
+A unity feedback system has open loop transfer function G(s) = 16/(s(s + 1.6)). The natural frequency of the system in rad/sec is
+(1) 16
+(2) 8
+(3) 2
+(4) 4
+= 4
+~ The characteristic equation is s² + 1.6s + 16 = 0; comparing with s² + 2ζωₙs + ωₙ² gives ωₙ² = 16, so ωₙ = 4 rad/s.
+
+Q 149 | ece | Electronic Devices & Circuits
+The phenomenon of injection electro luminescence is the basis of working of
+(1) Photodiodes
+(2) Light Emitting Diodes
+(3) Phototransistors
+(4) Solar cells
+= 2
+~ In an LED, carriers injected across a forward-biased junction recombine and emit light, which is injection electroluminescence; the other devices convert light into electrical signals.
+
+Q 150 | ece | Microwave, TV & Optical Communication
+Which photodetector provides internal gain?
+(1) PN Photodiode
+(2) PIN Photodiode
+(3) Avalanche Photodiode
+(4) Solar Cell
+= 3
+~ An avalanche photodiode operates at high reverse bias so photo-generated carriers cause impact ionisation, multiplying the current and giving internal gain; PN and PIN diodes have unity gain.
+
+Q 151 | ece | Communication Systems
+A broadcast radio transmitter radiates 20 KW when the modulation percentage is 60. The carrier power will be
+(1) 1.2 KW
+(2) 1.45 KW
+(3) 16.94 KW
+(4) 20 KW
+= 3
+~ Pt = Pc(1 + m²/2), so Pc = 20/(1 + 0.36/2) = 20/1.18 ≈ 16.95 kW, which matches 16.94 kW.
+
+Q 152 | ece | Communication Systems
+Spectral density of white noise
+(1) varies with frequency
+(2) is constant
+(3) varies with bandwidth
+(4) varies with phase
+= 2
+~ White noise by definition has a flat power spectral density (N₀/2) that is the same at all frequencies.
+
+Q 153 | ece | Communication Systems
+Which type of demodulator is used to recover SSB signals?
+(1) Envelope detector
+(2) Phase discriminator
+(3) Product detector
+(4) Slope detector
+= 3
+~ SSB has a suppressed carrier, so it needs coherent detection: a product detector multiplies it with a locally generated carrier and low-pass filters the result to recover the message.
+
+Q 154 | ece | Communication Systems
+For F₁ layer the maximum density is 2.3 × 10⁶ electron per c.c. The critical frequency for that layer will be
+(1) 1.36 MHz
+(2) 13.6 MHz
+(3) 136 MHz
+(4) 1360 MHz
+= 2
+~ fc = 9√Nmax with N in electrons/m³: 2.3 × 10⁶ per cm³ = 2.3 × 10¹² per m³, √ = 1.517 × 10⁶, so fc ≈ 9 × 1.517 × 10⁶ ≈ 13.6 MHz.
+
+Q 155 | ece | Communication Systems
+A 1000 KHz carrier is simultaneously modulated with 300 Hz and 2 KHz audio sine waves. Which of the following frequencies will not be present in the output?
+(1) 700 KHz
+(2) 998 KHz
+(3) 999.7 KHz
+(4) 1000.3 KHz
+= 1
+~ The AM output contains the carrier and sidebands at 1000 ± 0.3 kHz and 1000 ± 2 kHz (999.7, 1000.3, 998, 1002 kHz), so 700 kHz does not appear.
+
+Q 156 | ece | Communication Systems
+The SSB can be obtained from balanced modulator by connecting at its output a
+(1) filter
+(2) adder
+(3) buffer
+(4) clipper
+= 1
+~ A balanced modulator gives DSB-SC; a sideband filter at its output removes one sideband to leave SSB (the filter method).
+
+Q 157 | ece | Communication Systems
+The function of a pre-emphasis circuit in a communication system is to boost
+(1) the amplitude of modulated signal
+(2) the higher audio frequencies
+(3) the lower audio frequencies
+(4) the whole audio band
+= 2
+~ Noise in FM rises with modulating frequency, so pre-emphasis boosts the higher audio frequencies before modulation (and de-emphasis restores them at the receiver) to improve SNR.
+
+Q 158 | ece | Communication Systems
+In a commercial FM broadcasting the maximum frequency deviation is
+(1) 15 KHz
+(2) 20 KHz
+(3) 200 KHz
+(4) 75 KHz
+= 4
+~ Commercial FM broadcast uses a maximum frequency deviation of ±75 kHz, with 15 kHz maximum audio and about 200 kHz channel spacing.
+
+Q 159 | ece | Communication Systems
+A super heterodyne receiver with an IF of 450 KHz is tuned to a signal at 1200 KHz. The image frequency is
+(1) 900 KHz
+(2) 1800 KHz
+(3) 2100 KHz
+(4) 1550 KHz
+= 3
+~ With the local oscillator above the signal, f_image = fs + 2·IF = 1200 + 2 × 450 = 2100 kHz.
+
+Q 160 | ece | Communication Systems
+Which one is not digital modulation technique?
+(1) Amplitude Shift Keying
+(2) Pulse width modulation
+(3) Frequency Shift Keying
+(4) QAM
+= 2
+~ ASK, FSK and QAM modulate a carrier with digital data, whereas pulse width modulation is an analog pulse modulation in which pulse width varies continuously with the sample amplitude.
+
+Q 161 | ece | Communication Systems
+In a communication system, the probabilities of message occurrences are 1/8, 3/8, 1/8 and 3/8. The source entropy will be
+(1) 1.8 bits/message
+(2) 2.8 bits/message
+(3) 3.4 bits/message
+(4) 5.6 bits/message
+= 1
+~ H = Σ p log₂(1/p) = 2 × (1/8)(3) + 2 × (3/8)log₂(8/3) = 0.75 + 2 × 0.375 × 1.415 ≈ 0.75 + 1.061 ≈ 1.81 bits/message.
+
+Q 162 | ece | Communication Systems
+The process of converting the analog sample into discrete form is called
+(1) Modulation
+(2) Multiplexing
+(3) Quantization
+(4) Sampling
+= 3
+~ Sampling makes the signal discrete in time, and quantization then rounds each analog sample amplitude to one of a finite set of discrete levels.
+
+Q 163 | ece | Communication Systems
+The sequence of operations to obtain PCM is
+(1) sampling, quantizing, encoding
+(2) quantizing, encoding, sampling
+(3) quantizing, sampling, encoding
+(4) Sampling only
+= 1
+~ In a PCM transmitter the analog signal is first sampled, each sample is then quantized to a level, and the level is finally encoded as a binary code word.
+
+Q 164 | ece | Communication Systems
+In digital transmission, the modulation technique that requires minimum bandwidth is
+(1) Delta modulation
+(2) PCM
+(3) DPCM
+(4) PAM
+= 1
+~ Delta modulation sends only one bit per sample (step up or down), so it needs a lower bit rate and less bandwidth than PCM or DPCM, which send several bits per sample.
+
+Q 165 | ece | Communication Systems
+QPSK is a modulation scheme where each symbol consists of
+(1) 4 bits
+(2) 2 bits
+(3) 1 bits
+(4) m number of bits, depending upon the requirement
+= 2
+~ QPSK has 4 phase states, and since log₂4 = 2, each symbol carries 2 bits (a dibit).
+
+Q 166 | ece | Microwave, TV & Optical Communication
+For global communication the number of satellites needed is
+(1) 1
+(2) 2
+(3) 3
+(4) 5
+= 3
+~ A geostationary satellite sees about one third of the Earth, so three satellites spaced 120° apart in the geostationary orbit cover almost the whole globe.
+
+Q 167 | ece | Microwave, TV & Optical Communication
+A satellite earth station has
+(1) only transmitting equipment
+(2) only receiving equipment
+(3) both transmitting as well as receiving equipment
+(4) neither transmitting nor receiving equipment
+= 3
+~ An earth station sends the uplink to the satellite and receives the downlink from it, so it has both transmitting and receiving equipment.
+
+Q 168 | ece | Microwave, TV & Optical Communication
+Strapping is used in cavity magnetron to
+(1) prevent bunching
+(2) prevent cathode back heating
+(3) improve the phase focussing effect
+(4) prevent mode jumping
+= 4
+~ Straps join alternate anode segments so they stay at the same potential; this separates the π-mode frequency from the other modes and stops the magnetron from jumping between modes.
+
+Q 169 | ece | Communication Systems
+The distance of a geostationary satellite from the surface of the earth is nearly
+(1) 360 km
+(2) 3600 km
+(3) 36,000 km
+(4) 3,60,0000 km
+= 3
+~ A geostationary satellite orbits at about 42,164 km from the earth's centre, i.e. about 35,786 km (≈ 36,000 km) above the equator, so that its period equals one sidereal day.
+
+Q 170 | ece | Communication Systems
+In end fire array the main lobe direction of the radiation
+(1) is perpendicular to the array axis
+(2) is perpendicular to the array axis and also to the plane containing the array elements
+(3) coincides with the direction of the array axis
+(4) is 45° to the direction of array axis
+= 3
+~ In an end-fire array the progressive phase shift between elements makes the fields add along the line of the array, so maximum radiation is along the array axis (a broadside array radiates perpendicular to it).
+
+Q 171 | ece | Communication Systems
+The channel capacity C of a band limited Gaussian channel equals
+(1) B log₂(1 + S/N)
+(2) B log(S/N)
+(3) (1/B) log₂(S/N)
+(4) (1/B) log₂(1 + S/N)
+= 1
+~ By the Shannon–Hartley theorem, a channel of bandwidth B with additive white Gaussian noise has capacity C = B log₂(1 + S/N) bits per second.
+
+Q 172 | ece | Microwave, TV & Optical Communication
+Electromagnetic transmission in rectangular wave guide uses
+(1) TE₁₀ mode
+(2) TEM mode
+(3) TE₂₀ mode
+(4) TE₁₁
+= 1
+~ A hollow rectangular waveguide cannot carry TEM waves; its dominant mode, with the lowest cut-off frequency (fc = c/2a), is TE₁₀, which is the mode normally used.
+
+Q 173 | ece | Communication Systems
+The standard reference antenna for the directive gain is the
+(1) halfwave dipole
+(2) isotropic antenna
+(3) infinitesimal dipole
+(4) elementary doublet
+= 2
+~ Directive gain is defined as the radiation intensity in a given direction divided by the average radiation intensity, i.e. relative to a hypothetical isotropic antenna radiating the same power equally in all directions.
+
+Q 174 | ece | Microwave, TV & Optical Communication
+The biggest disadvantage of CW Doppler radar is that
+(1) it does not give the target velocity
+(2) it does not give the target position
+(3) a transponder is required at the target
+(4) it does not give the target range
+= 4
+~ An unmodulated CW radar measures the Doppler shift and hence velocity, but since the transmitted signal carries no timing mark it cannot measure echo delay, so it cannot give the target's range.
+
+Q 175 | ece | Microwave, TV & Optical Communication
+The COHO in MTI radar operates at the
+(1) intermediate frequency
+(2) transmitted frequency
+(3) receive frequency
+(4) pulse repetition frequency
+= 1
+~ The coherent oscillator (COHO) in an MTI radar runs at the intermediate frequency and provides the phase reference against which the IF echo is phase-detected to separate moving targets from fixed clutter.
+
+Q 176 | ece | Digital Electronics & Microprocessors
+In a signed magnitude representation, the binary equivalent of 22.5625 is
+(1) 010110.1011
+(2) 010110.1001
+(3) 110101.1001
+(4) 110110.1001
+= 2
+~ 22 = 10110₂ and 0.5625 = 0.5 + 0.0625 = 0.1001₂; the number is positive, so the sign bit is 0, giving 0 10110.1001 = 010110.1001.
+
+Q 177 | ece | Digital Electronics & Microprocessors
+Which one of the following can be used as parallel to series converter?
+(1) Decoder
+(2) Digital Counter
+(3) Multiplexer
+(4) De multiplexer
+= 3
+~ A multiplexer with its parallel data on the inputs and its select lines stepped by a counter sends the inputs one after another onto a single output line, converting parallel data to serial.
+
+Q 178 | ece | Digital Electronics & Microprocessors
+Y = f(A, B) = ΠM(0, 1, 2, 3) represents
+(1) NOR gate
+(2) NAND gate
+(3) OR gate
+(4) A situation where output is independent of input
+= 4
+~ With two variables there are only four maxterms (0–3); including all of them makes Y = 0 for every input combination, so the output is constant and independent of the inputs.
+
+Q 179 | ece | Digital Electronics & Microprocessors
+Minimum number of J-K flip flops needed to construct a BCD counter is
+(1) 2
+(2) 3
+(3) 4
+(4) 5
+= 3
+~ A BCD (decade) counter has 10 states; since 2³ = 8 < 10 ≤ 16 = 2⁴, at least 4 flip-flops are needed.
+
+Q 180 | ece | Digital Electronics & Microprocessors
+Which one of the following D/A converters has the resolution of approximately 0.4% of its full-scale range?
+(1) 8- bit
+(2) 10- bit
+(3) 12- bit
+(4) 16- bit
+= 1
+~ Percentage resolution ≈ 100/(2ⁿ − 1); for n = 8 this is 100/255 ≈ 0.39% ≈ 0.4%, whereas 10 bits gives about 0.1%.
+
+Q 181 | ece | Digital Electronics & Microprocessors
+The product of which of the following gives the figure of merit of a logic family?
+(1) Gain and bandwidth
+(2) Propagation delay time and power dissipation
+(3) Fan out and Propagation delay time
+(4) Noise margin and power dissipation
+= 2
+~ The figure of merit of a logic family is the speed–power product, i.e. propagation delay × power dissipation (usually in picojoules); smaller is better.
+
+Q 182 | ece | Digital Electronics & Microprocessors
+Which one of the following difference equations will satisfy the JK flip-flop Truth table?
+(1) Qₙ₊₁ = JₙQ̄ₙ + K̄ₙQₙ
+(2) Qₙ₊₁ = J̄ₙQ̄ₙ + K̄ₙQₙ
+(3) Qₙ₊₁ = JₙQₙ + KₙQₙ
+(4) Qₙ₊₁ = J̄ₙQ̄ₙ + K̄ₙQ̄ₙ
+= 1
+~ The JK characteristic equation is Q(n+1) = J·Q̄ + K̄·Q: J=K=0 holds Q, J=1,K=0 sets, J=0,K=1 resets and J=K=1 gives Q̄ (toggle).
+
+Q 183 | ece | Digital Electronics & Microprocessors
+Which one of the following logic families is the fastest?
+(1) I²L
+(2) ECL
+(3) TTL
+(4) CMOS
+= 2
+~ ECL keeps its transistors out of saturation (current-mode switching), so there is no storage delay, giving the smallest propagation delay (about 1 ns or less) of the listed families.
+
+Q 184 | ece | Digital Electronics & Microprocessors
+Which one of the following memories is volatile?
+(1) ROM
+(2) EPROM
+(3) Static RAM
+(4) Hard disk
+= 3
+~ Static RAM stores bits in flip-flops that need continuous power, so its contents are lost when power is removed; ROM, EPROM and a hard disk retain data without power.
+
+Q 185 | ece | Digital Electronics & Microprocessors
+A 10-bit A/D converter is used to digitize an analog signal in the 0 to 5 V range. What is the maximum peak to peak ripple voltage (approximately) that can be allowed in the dc supply voltage?
+(1) 200 mV
+(2) 20 mV
+(3) 25 mV
+(4) 5 mV
+= 4
+~ One LSB = 5 V/2¹⁰ = 5/1024 ≈ 4.9 mV; ripple must stay below about one LSB so it does not change the digital output, so about 5 mV peak to peak is allowed.
+
+Q 186 | ece | Digital Electronics & Microprocessors
+8051 series has how many 16 bit registers?
+(1) 2
+(2) 3
+(3) 1
+(4) 0
+= 1
+~ The 8051 has two 16-bit registers: the program counter (PC) and the data pointer (DPTR); all other registers are 8-bit.
+
+Q 187 | ece | Digital Electronics & Microprocessors
+When 8051 wakes up then 0x00 is loaded to which register?
+(1) PSW
+(2) SP
+(3) PC
+(4) R6
+= 3
+~ On reset the program counter is cleared to 0000H, so the 8051 starts executing from address 0000H (the SP, by contrast, is set to 07H).
+
+Q 188 | ece | Digital Electronics & Microprocessors
+When the microcontroller executes some arithmetic operations, then the flag bits of which register are affected?
+(1) PSW
+(2) SP
+(3) DPTR
+(4) PC
+= 1
+~ The program status word holds the CY, AC, OV and P flags, which are updated by arithmetic instructions such as ADD, ADDC and SUBB.
+
+Q 189 | ece | Digital Electronics & Microprocessors
+How are the status of the carry, auxiliary carry and parity flag affected if the write instruction
+MOV A, #9C
+ADD A, #64H
+(1) CY=0, AC=0, P=0
+(2) CY=1, AC=1, P=0
+(3) CY=0, AC=1, P=0
+(4) CY=1, AC=0, P=1
+= 2
+~ 9CH + 64H = 100H: the low nibbles C + 4 = 10H give a carry from bit 3 (AC = 1), the result overflows 8 bits (CY = 1) and A = 00H has zero 1s, i.e. even parity, so P = 0.
+
+Q 190 | ece | Digital Electronics & Microprocessors
+How are the bits of the register PSW affected if we select Bank2 of 8051?
+(1) PSW.5=0 and PSW.4=1
+(2) PSW.2=0 and PSW.3=1
+(3) PSW.3=1 and PSW.4=1
+(4) PSW.3=0 and PSW.4=1
+= 4
+~ The bank is chosen by RS1 (PSW.4) and RS0 (PSW.3); bank 2 = binary 10, so PSW.4 = 1 and PSW.3 = 0.
+
+Q 191 | ece | Digital Electronics & Microprocessors
+On power up, the 8051 uses which RAM locations for register R0- R7?
+(1) 00-2F
+(2) 00-07
+(3) 00-7F
+(4) 00-0F
+= 2
+~ After reset PSW = 00H, selecting register bank 0, so R0–R7 occupy internal RAM addresses 00H–07H.
+
+Q 192 | ece | Digital Electronics & Microprocessors
+How many bytes of bit addressable memory is present in 8051?
+(1) 8 bytes
+(2) 32 bytes
+(3) 16 bytes
+(4) 128 bytes
+= 3
+~ Internal RAM locations 20H–2FH, i.e. 16 bytes (128 bits, bit addresses 00H–7FH), are bit addressable in the 8051.
+
+Q 193 | ece | Digital Electronics & Microprocessors
+The 8051 microcontroller is of ____ pin package as a ______ processor.
+(1) 30, 1byte
+(2) 20, 1 byte
+(3) 40, 8 bit
+(4) 40, 8 byte
+= 3
+~ The 8051 comes in a 40-pin DIP package and is an 8-bit microcontroller (8-bit ALU and data bus).
+
+Q 194 | ece | Communication Systems
+Which of the following is not a guided medium?
+(1) Twisted wire
+(2) Coaxial cable
+(3) Fiber-optic
+(4) Atmosphere
+= 4
+~ Twisted pair, coaxial cable and optical fibre confine the signal in a physical path (guided media), while the atmosphere carries radio waves freely and is an unguided (wireless) medium.
+
+Q 195 | ece | Communication Systems
+IPV4 Address is
+(1) 8 bit
+(2) 16 bit
+(3) 32 bit
+(4) 64 bit
+= 3
+~ An IPv4 address is 32 bits long, usually written as four 8-bit octets in dotted-decimal form (e.g. 192.168.1.1); IPv6 uses 128 bits.
+
+Q 196 | ece | Communication Systems
+Router operates in which layer of OSI Reference Model?
+(1) Physical Layer
+(2) Network Layer
+(3) Transport Layer
+(4) Application Layer
+= 2
+~ A router forwards packets between networks using logical (IP) addresses and routing tables, which is a function of the network layer (layer 3).
+
+Q 197 | ece | Communication Systems
+What is a Firewall in Computer Network?
+(1) The physical boundary of Network
+(2) An operating System of Computer Network
+(3) A system designed to prevent unauthorized access
+(4) A web browsing Software
+= 3
+~ A firewall is hardware or software that filters traffic between a trusted network and others according to security rules, blocking unauthorised access.
+
+Q 198 | ece | Communication Systems
+Bridge works in which layer of the OSI model
+(1) Application layer
+(2) Transport layer
+(3) Network layer
+(4) Datalink layer
+= 4
+~ A bridge joins LAN segments and forwards frames based on MAC addresses, which is a data link layer (layer 2) function.
+
+Q 199 | ece | Communication Systems
+Which of the following is not the Networking Device?
+(1) Gateways
+(2) Linux
+(3) Routers
+(4) Firewalls
+= 2
+~ Gateways, routers and firewalls are network devices that handle traffic, whereas Linux is an operating system, not a networking device.
+
+Q 200 | ece | Communication Systems
+Which of the following can be strictly Software?
+(1) Router
+(2) Firewall
+(3) Gateway
+(4) Modem
+= 2
+~ A firewall can be implemented purely as a program (e.g. a host-based software firewall), whereas routers, gateways and modems are normally hardware devices.

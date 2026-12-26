@@ -1,0 +1,1809 @@
+# AP ECET 2026 (APSCHE, conducted by JNTU Anantapur), Computer Science & Engineering, 23 April 2026, Shift 1: APSCHE's Master Question Paper with Preliminary Key (cets.apsche.ap.gov.in); the option marked correct there is the answer. Mathematics Q1-50, Physics Q51-75, Chemistry Q76-100 (the same for every branch of Shift 1), Computer Science & Engineering Q101-200.
+
+Q 1 | mat | Algebra & Matrices
+In the matrix A = [1 2 3; 4 5 6; 7 4 9], the minor M₂₃ of the element a₂₃ is
+(1) 10
+(2) -10
+(3) -6
+(4) 6
+= 2
+~ Delete row 2 and column 3 to leave the determinant |1 2; 7 4| = 1·4 − 2·7 = 4 − 14 = −10, so M₂₃ = −10.
+
+Q 2 | mat | Algebra & Matrices
+If |2x 5; 8 x| = |6 −2; 7 3|, then the value of x is
+(1) 3
+(2) ±6
+(3) -3
+(4) ±2
+= 2
+~ The left determinant is 2x² − 40 and the right one is 18 + 14 = 32, so 2x² = 72, x² = 36 and x = ±6.
+
+Q 3 | mat | Algebra & Matrices
+If A is a square matrix of order 3 and |A| = 5, then the value of |2Aᵀ| is
+(1) -10
+(2) 10
+(3) 40
+(4) -40
+= 3
+~ For an n×n matrix |kA| = kⁿ|A| and |Aᵀ| = |A|, so |2Aᵀ| = 2³ × 5 = 40.
+
+Q 4 | mat | Algebra & Matrices
+Which of the following systems has non trivial solution?
+(1) AX = 0, |A| = 4
+(2) AX = 0, |A| = −4
+(3) AX = 0, |A| = 0
+(4) AX = B, |B| = 5
+= 3
+~ A homogeneous system AX = 0 has a non-trivial solution only when its coefficient matrix is singular, that is |A| = 0; with |A| ≠ 0 the only solution is X = 0.
+
+Q 5 | mat | Algebra & Matrices
+If [x+y 2; 1 x−y] = [4 2; 1 2], then the values of x and y are:
+(1) x = 3, y = 1
+(2) x = 1, y = 3
+(3) x = 2, y = 3
+(4) x = 1, y = 1
+= 1
+~ Equating corresponding entries gives x + y = 4 and x − y = 2; adding gives 2x = 6, so x = 3 and y = 1.
+
+Q 6 | mat | Algebra & Matrices
+If (x+4)/[(x+2)²(x+3)] = A/(x+2)² + B/(x+2) + C/(x+3), then A + B + C =
+(1) 2
+(2) 1
+(3) -1
+(4) 3
+= 1
+~ x + 4 = A(x+3) + B(x+2)(x+3) + C(x+2)²; x = −2 gives A = 2, x = −3 gives C = 1, and comparing x² terms gives B + C = 0, so B = −1. Hence A + B + C = 2 − 1 + 1 = 2.
+
+Q 7 | mat | Algebra & Matrices
+If x/[(x−1)²(x+2)] = A/(x−1)² + 2/[9(x−1)] + B/(x+2), then A + B =
+(1) 1/3
+(2) 1/9
+(3) -1/3
+(4) 2/3
+= 2
+~ x = A(x+2) + (2/9)(x−1)(x+2) + B(x−1)²; putting x = 1 gives 3A = 1, A = 1/3, and x = −2 gives 9B = −2, B = −2/9. So A + B = 3/9 − 2/9 = 1/9.
+
+Q 8 | mat | Trigonometry & Complex Numbers
+If tan A = 1/2 and tan B = 1/3, then A + B =
+(1) 30°
+(2) 45°
+(3) 60°
+(4) 90°
+= 2
+~ tan(A + B) = (1/2 + 1/3)/(1 − 1/6) = (5/6)/(5/6) = 1, so A + B = 45°.
+
+Q 9 | mat | Trigonometry & Complex Numbers
+If 2sin⁻¹x = sin⁻¹k, then k =
+(1) 2x√(1 − x²)
+(2) 2x
+(3) x²
+(4) 1 − 2x²
+= 1
+~ Put x = sin θ; then sin⁻¹k = 2θ, so k = sin 2θ = 2 sin θ cos θ = 2x√(1 − x²).
+
+Q 10 | mat | Trigonometry & Complex Numbers
+If sin⁻¹(5/x) + sin⁻¹(12/x) = π/2, then x =
+(1) 12
+(2) 7
+(3) 13
+(4) 15
+= 3
+~ sin⁻¹(12/x) = π/2 − sin⁻¹(5/x) = cos⁻¹(5/x), so 12/x = √(1 − 25/x²), i.e. 144 = x² − 25, x² = 169 and x = 13.
+
+Q 11 | mat | Trigonometry & Complex Numbers
+The number of solutions of the equation sin 2x − cos 2x = 2 − sin 2x lying in the interval [0, π] is
+(1) 0
+(2) 1
+(3) 2
+(4) 3
+= 3
+~ The equation is 2 sin 2x − cos 2x = 2; with t = tan x this becomes 4t − (1 − t²) = 2(1 + t²), i.e. t² − 4t + 3 = 0, so tan x = 1 or 3. That gives x = π/4 and x = tan⁻¹3 in [0, π] (x = π/2 does not satisfy it), so there are 2 solutions.
+
+Q 12 | mat | Trigonometry & Complex Numbers
+If tan θ + sec θ = √3, then the principal value of θ in [0, 2π] is
+(1) π/4
+(2) π/6
+(3) π/2
+(4) 2π/3
+= 2
+~ tan θ + sec θ = (1 + sin θ)/cos θ; at θ = π/6 this is (3/2)/(√3/2) = √3. (Solving: √3 cos θ − sin θ = 1 gives cos(θ + π/6) = 1/2, whose valid root in the range is θ = π/6.)
+
+Q 13 | mat | Trigonometry & Complex Numbers
+(tan x − 1 + sec x)/(tan x − sec x + 1) =
+(1) (1 − sin x)/cos x
+(2) (1 + sin x)/cos x
+(3) (1 + cos x)/sin x
+(4) (1 − cos x)/sin x
+= 2
+~ Replace the 1 in the numerator by sec²x − tan²x: the numerator becomes (tan x + sec x)(1 − sec x + tan x), which cancels the denominator and leaves tan x + sec x = (1 + sin x)/cos x.
+
+Q 14 | mat | Trigonometry & Complex Numbers
+tan 9° − tan 27° − tan 63° + tan 81° =
+(1) 2
+(2) 1
+(3) 4
+(4) 3
+= 3
+~ tan θ + cot θ = 2/sin 2θ, so tan 9° + tan 81° = 2/sin 18° and tan 27° + tan 63° = 2/sin 54°. With sin 18° = (√5 − 1)/4 and sin 54° = (√5 + 1)/4, the value is 8/(√5 − 1) − 8/(√5 + 1) = 8·2/4 = 4.
+
+Q 15 | mat | Trigonometry & Complex Numbers
+If cos θ = (1/2)(a + 1/a), then 4cos³θ − 3cos θ =
+(1) a³ + 1/a³
+(2) (1/2)(a³ + 1/a³)
+(3) (1/4)(a³ + 1/a³)
+(4) (1/3)(a³ + 1/a³)
+= 2
+~ 4cos³θ − 3cos θ = (1/2)(a + 1/a)³ − (3/2)(a + 1/a) = (1/2)[a³ + 1/a³ + 3(a + 1/a)] − (3/2)(a + 1/a) = (1/2)(a³ + 1/a³).
+
+Q 16 | mat | Trigonometry & Complex Numbers
+cos 6° sin 24° cos 72° =
+(1) 1/4
+(2) -1/8
+(3) -1/4
+(4) 1/8
+= 4
+~ sin 24° cos 6° = (1/2)(sin 30° + sin 18°) and cos 72° = sin 18°, so the product is (1/2)[(1/2)sin 18° + sin²18°]; with sin 18° = (√5 − 1)/4 the bracket is (√5 − 1)/8 + (3 − √5)/8 = 1/4, giving 1/8.
+
+Q 17 | mat | Trigonometry & Complex Numbers
+tan⁻¹1 + tan⁻¹2 + tan⁻¹3 =
+(1) 3π/4
+(2) π/2
+(3) π
+(4) 2π
+= 3
+~ Since 2·3 > 1, tan⁻¹2 + tan⁻¹3 = π + tan⁻¹[(2 + 3)/(1 − 6)] = π − π/4 = 3π/4; adding tan⁻¹1 = π/4 gives π.
+
+Q 18 | mat | Trigonometry & Complex Numbers
+If z₁ = 4i⁴⁰ − 5i³⁵ + 6i¹⁷ + 2, z₂ = −1 + i, then |z₁ + z₂| =
+(1) 13
+(2) 5
+(3) 15
+(4) 12
+= 1
+~ i⁴⁰ = 1, i³⁵ = i³ = −i and i¹⁷ = i, so z₁ = 4 + 5i + 6i + 2 = 6 + 11i. Then z₁ + z₂ = 5 + 12i and its modulus is √(25 + 144) = 13.
+
+Q 19 | mat | Trigonometry & Complex Numbers
+The conjugate of (1 + i)³ is
+(1) 1 + 2i
+(2) −2 + 2i
+(3) −2 − 2i
+(4) 1 − 2i
+= 3
+~ (1 + i)² = 2i, so (1 + i)³ = 2i(1 + i) = −2 + 2i, whose conjugate is −2 − 2i.
+
+Q 20 | mat | Analytical Geometry
+The equation of a circle whose centre is (−3, 2) and area is 176 units is
+(1) x² + y² + 6x − 4y − 36 = 0
+(2) x² + y² + 6x − 4y − 43 = 0
+(3) x² + y² − 6x + 4y − 36 = 0
+(4) x² + y² − 6x + 4y − 43 = 0
+= 2
+~ πr² = 176 with π = 22/7 gives r² = 56. The circle (x + 3)² + (y − 2)² = 56 expands to x² + y² + 6x − 4y + 13 − 56 = 0, i.e. x² + y² + 6x − 4y − 43 = 0.
+
+Q 21 | mat | Analytical Geometry
+The equation of a circle whose centre is (2, −1) and which passes through the point (3, 6) is
+(1) x² + y² + 4x + 2y − 45 = 0
+(2) x² + y² − 2x + 2y − 50 = 0
+(3) x² + y² + 2x + 2y − 50 = 0
+(4) x² + y² − 4x + 2y − 45 = 0
+= 4
+~ r² = (3 − 2)² + (6 + 1)² = 50, so (x − 2)² + (y + 1)² = 50, which expands to x² + y² − 4x + 2y + 5 − 50 = 0, i.e. x² + y² − 4x + 2y − 45 = 0.
+
+Q 22 | mat | Analytical Geometry
+If the parabola y² = 4ax passes through the point (3, 2) then the length of its latus rectum is:
+(1) 4/3
+(2) 4
+(3) 2/3
+(4) 1/3
+= 1
+~ Substituting (3, 2) gives 4 = 12a, so a = 1/3, and the latus rectum 4a = 4/3.
+
+Q 23 | mat | Analytical Geometry
+The line y = mx + 2 is a tangent to the parabola y² = 8x if
+(1) m = 1
+(2) m = 2
+(3) m = 3
+(4) m = 4
+= 1
+~ For y² = 4ax (here a = 2), y = mx + c is a tangent when c = a/m; so 2 = 2/m and m = 1.
+
+Q 24 | mat | Analytical Geometry
+The length of the latus rectum and eccentricity of the hyperbola 9x² − 16y² = 144 are
+(1) (9/4, 5/4)
+(2) (9/2, 5/4)
+(3) (9/2, 5/2)
+(4) (9, 5/2)
+= 2
+~ In standard form x²/16 − y²/9 = 1, so a = 4, b = 3; latus rectum 2b²/a = 18/4 = 9/2 and e = √(1 + 9/16) = 5/4.
+
+Q 25 | mat | Analytical Geometry
+The equation of the ellipse with foci at (±3, 0) and the eccentricity as 1/3 is:
+(1) x²/81 + y²/72 = 1
+(2) x²/9 + y²/8 = 1
+(3) x²/8 + y²/9 = 1
+(4) x²/3 + y²/2 = 1
+= 1
+~ ae = 3 with e = 1/3 gives a = 9, so a² = 81 and b² = a²(1 − e²) = 81 − 9 = 72, giving x²/81 + y²/72 = 1.
+
+Q 26 | mat | Calculus
+lim (x→∞) (1 + 1/x)ˣ =
+(1) 0
+(2) 1
+(3) e
+(4) ∞
+= 3
+~ This is the standard 1^∞ limit that defines e: lim (1 + 1/x)ˣ as x→∞ equals e.
+
+Q 27 | mat | Calculus
+lim (x→0) [√(1+x) − 1]/x =
+(1) 0
+(2) 1/2
+(3) 1
+(4) ∞
+= 2
+~ Multiply numerator and denominator by √(1+x) + 1: the expression becomes 1/(√(1+x) + 1), which tends to 1/2 as x→0.
+
+Q 28 | mat | Calculus
+If y = (a cos x + b sin x + c)/sin x, then dy/dx =
+(1) −a cosec²x − c cosec x cot x
+(2) −a
+(3) −a cosec²x + b sec²x + c cosec x cot x
+(4) a cosec²x − c cosec x cot x
+= 1
+~ Write y = a cot x + b + c cosec x. Differentiating term by term gives dy/dx = −a cosec²x − c cosec x cot x (the constant b vanishes).
+
+Q 29 | mat | Calculus
+If y = √(x + √(x + √(x + … ∞))), then dy/dx =
+(1) 1/(2y)
+(2) 1/(1 − 2y)
+(3) 1/(2(1 − 2y))
+(4) −1/(1 − 2y)
+= 4
+~ The expression repeats, so y = √(x + y), i.e. y² = x + y. Differentiating, 2y·y′ = 1 + y′, so y′ = 1/(2y − 1) = −1/(1 − 2y).
+
+Q 30 | mat | Calculus
+Slope of the tangent to the curve y = 9x² + 7x⁴ + 5 at the point x = 1 is
+(1) 28
+(2) 16
+(3) 46
+(4) 1/46
+= 3
+~ dy/dx = 18x + 28x³; at x = 1 the slope is 18 + 28 = 46.
+
+Q 31 | mat | Calculus
+If f(x) = 4(5ˣ) for x < 0 and f(x) = 8k + x for x ≥ 0, then f′(−1) =
+(1) (2/5) log 5
+(2) (4/5) log 5
+(3) (3/5) log 5
+(4) 20 log 5
+= 2
+~ Near x = −1 the function is 4·5ˣ, so f′(x) = 4·5ˣ·log 5. At x = −1 this is 4·(1/5)·log 5 = (4/5) log 5.
+
+Q 32 | mat | Calculus
+If 2ˣ + 2ʸ = 2ˣ⁺ʸ, then dy/dx =
+(1) 1 − 2ʸ
+(2) 1 − 1/2ʸ
+(3) 1 + 2⁻ʸ
+(4) 1 + 2ʸ
+= 1
+~ Differentiating gives 2ˣ + 2ʸy′ = 2ˣ⁺ʸ(1 + y′), so y′ = 2ˣ(2ʸ − 1)/[2ʸ(1 − 2ˣ)]. From the given relation 2ˣ = 2ʸ/(2ʸ − 1), so 1 − 2ˣ = −1/(2ʸ − 1). Substituting gives y′ = −(2ʸ − 1) = 1 − 2ʸ.
+
+Q 33 | mat | Calculus
+If y + sin⁻¹(1 − x²) = eˣ, then dy/dx =
+(1) eˣ − 2/√(2 − x²)
+(2) eˣ − 2/√(2 + x²)
+(3) eˣ + 2/√(2 − x²)
+(4) eˣ + 2/√(2 + x²)
+= 3
+~ y = eˣ − sin⁻¹(1 − x²). The derivative of sin⁻¹(1 − x²) is −2x/√(1 − (1 − x²)²) = −2x/(x√(2 − x²)) = −2/√(2 − x²) for x > 0, so dy/dx = eˣ + 2/√(2 − x²).
+
+Q 34 | mat | Calculus
+If y(x) = xˣ, x > 0, then y″(2) − 2y′(2) =
+(1) 4 logₑ2 − 2
+(2) 4 logₑ2 + 2
+(3) 4 (logₑ2)² + 2
+(4) 4 (logₑ2)² − 2
+= 4
+~ y′ = xˣ(1 + ln x) and y″ = xˣ[(1 + ln x)² + 1/x]. At x = 2: y′ = 4(1 + ln 2) and y″ = 4(1 + ln 2)² + 2. So y″ − 2y′ = 4 + 8 ln 2 + 4(ln 2)² + 2 − 8 − 8 ln 2 = 4(ln 2)² − 2.
+
+Q 35 | mat | Calculus
+If z = x²y³ + eʸ sin x, then ∂²z/∂x∂y =
+(1) 6xy² + eʸ cos x
+(2) 3x²y² + eʸ sin x
+(3) 3x²y² + eʸ cos x
+(4) 6xy² + eʸ sin x
+= 1
+~ ∂z/∂x = 2xy³ + eʸ cos x. Differentiating this with respect to y gives 6xy² + eʸ cos x.
+
+Q 36 | mat | Calculus
+∫ dx/(sin²x cos²x) =
+(1) tan x + cot x + c
+(2) tan x − cot x + c
+(3) tan x cot x + c
+(4) tan x + sec x + c
+= 2
+~ Write 1 = sin²x + cos²x, so the integrand is sec²x + cosec²x. Its integral is tan x − cot x + c.
+
+Q 37 | mat | Calculus
+∫ dx/(√(x + 1) + √x) =
+(1) (2/3)[(x + 1)^(3/2) − x^(3/2)] + c
+(2) (2/3)[(x + 1)^(3/2) + x^(3/2)] + c
+(3) (3/2)[(x + 1)^(3/2) − x^(3/2)] + c
+(4) (3/2)[(x + 1)^(3/2) + x^(3/2)] + c
+= 1
+~ Rationalising, 1/(√(x+1) + √x) = √(x+1) − √x because (x+1) − x = 1. Integrating gives (2/3)[(x+1)^(3/2) − x^(3/2)] + c.
+
+Q 38 | mat | Calculus
+If ∫ (sin³x + cos³x)/(sin²x cos²x) dx = A sec x + B cosec x + c, then (A, B) are
+(1) (1, 1)
+(2) (−1, −1)
+(3) (1, −1)
+(4) (−1, 1)
+= 3
+~ The integrand splits into sin x/cos²x + cos x/sin²x = sec x tan x + cosec x cot x. Integrating gives sec x − cosec x + c, so A = 1 and B = −1.
+
+Q 39 | mat | Calculus
+The integral of f(x) = 1 + x² + x⁴ with respect to x² is
+(1) x + x³/3 + x⁵/5 + C
+(2) x³/3 + x⁵/5 + C
+(3) x² + x⁴/4 + x⁶/6 + C
+(4) x² + x⁴/2 + x⁶/3 + C
+= 4
+~ Put t = x². Then ∫(1 + t + t²) dt = t + t²/2 + t³/3 + C = x² + x⁴/2 + x⁶/3 + C.
+
+Q 40 | mat | Calculus
+∫₀^(π/2) sin¹⁰⁰x/(sin¹⁰⁰x + cos¹⁰⁰x) dx =
+(1) π/2
+(2) π/4
+(3) 100
+(4) 50
+= 2
+~ Replacing x by π/2 − x turns the integrand into cos¹⁰⁰x/(sin¹⁰⁰x + cos¹⁰⁰x). Adding the two forms gives 2I = ∫₀^(π/2) 1 dx = π/2, so I = π/4.
+
+Q 41 | mat | Calculus
+∫₀¹ x√(x² + 4) dx =
+(1) (1/3)[5√5 − 4]
+(2) (1/2)[5√5 − 8]
+(3) (1/3)[5√5 − 8]
+(4) (1/3)[5√5 + 4]
+= 3
+~ An antiderivative is (1/3)(x² + 4)^(3/2). From 0 to 1 this gives (1/3)(5^(3/2) − 4^(3/2)) = (1/3)(5√5 − 8).
+
+Q 42 | mat | Calculus
+∫ from −π/6 to π/6 of (sin⁵x cos³x)/x⁴ dx =
+(1) π/2
+(2) π/4
+(3) 0
+(4) 1
+= 3
+~ sin⁵x is odd while cos³x and x⁴ are even, so the integrand is odd. The integral of an odd function over a symmetric interval [−a, a] is 0.
+
+Q 43 | mat | Calculus
+∫ dx/√(16 − 25x²) =
+(1) (1/5) sin⁻¹(5x/4) + c
+(2) sin⁻¹(5x/4) + c
+(3) (1/5) sin⁻¹(x/4) + c
+(4) (1/5) sin⁻¹(4x/5) + c
+= 1
+~ √(16 − 25x²) = 5√((4/5)² − x²), and ∫dx/√(a² − x²) = sin⁻¹(x/a). This gives (1/5) sin⁻¹(5x/4) + c.
+
+Q 44 | mat | Differential Equations & Laplace Transforms
+The solution of the differential equation x dy/dx + y = 0 passing through the point (1, 1) is y =
+(1) x²
+(2) x⁻¹
+(3) x⁻²
+(4) x
+= 2
+~ x dy/dx + y = d(xy)/dx = 0, so xy = c. The point (1, 1) gives c = 1, so y = 1/x = x⁻¹.
+
+Q 45 | mat | Differential Equations & Laplace Transforms
+Degree of the differential equation y = x dy/dx + a√(1 + (dy/dx)²) is
+(1) 4
+(2) 3
+(3) 2
+(4) 1
+= 3
+~ Clearing the radical gives (y − x dy/dx)² = a²(1 + (dy/dx)²), a polynomial in dy/dx whose highest power is 2. So the degree is 2.
+
+Q 46 | mat | Differential Equations & Laplace Transforms
+The order of the differential equation of all circles passing through the origin and having their centers on the x-axis is
+(1) 4
+(2) 3
+(3) 2
+(4) 1
+= 4
+~ Such circles are x² + y² − 2ax = 0, with only one arbitrary constant a. Eliminating one constant needs one differentiation, so the order is 1.
+
+Q 47 | mat | Differential Equations & Laplace Transforms
+If a and b are arbitrary constants, then the differential equation representing the family of curves y = a sin(x + b) is
+(1) d²y/dx² − y = 0
+(2) d²y/dx² + y = 0
+(3) d²y/dx² − y² = 0
+(4) dy/dx − y = 0
+= 2
+~ y′ = a cos(x + b) and y″ = −a sin(x + b) = −y. Eliminating both constants gives d²y/dx² + y = 0.
+
+Q 48 | mat | Differential Equations & Laplace Transforms
+The differential equation is dy/dx + y/x = 0 and y(1) = 2. Then the value of y(3) =
+(1) 2
+(2) 3
+(3) 2/3
+(4) 1
+= 3
+~ Separating variables, dy/y = −dx/x, so xy = c. y(1) = 2 gives c = 2, so y = 2/x and y(3) = 2/3.
+
+Q 49 | mat | Differential Equations & Laplace Transforms
+The general solution of the differential equation dy/dx = eˣ⁻ʸ + x²e⁻ʸ is
+(1) e⁻ʸ = eˣ + x³/3 + c
+(2) eʸ = eˣ + x³/3 + c
+(3) eʸ = eˣ + x³ + c
+(4) eʸ = eˣ + c
+= 2
+~ dy/dx = e⁻ʸ(eˣ + x²), so eʸ dy = (eˣ + x²) dx. Integrating both sides gives eʸ = eˣ + x³/3 + c.
+
+Q 50 | mat | Differential Equations & Laplace Transforms
+The differential equation is dy/dx + y tan x = sec x and y(0) = 1. Then the value of y(π/4) =
+(1) 0
+(2) √2
+(3) 1
+(4) −1
+= 2
+~ The integrating factor is e^(∫tan x dx) = sec x, so y sec x = ∫sec²x dx = tan x + c. y(0) = 1 gives c = 1, so y = (tan x + 1) cos x. At π/4 this is 2·(1/√2) = √2.
+
+Q 51 | phy | Mechanics & Properties of Matter
+If P = F·v sin βt, where F is force and v is velocity, then the dimensions of P and β are
+(1) ML²T⁻³, T⁻¹
+(2) MLT⁻², T⁻²
+(3) ML²T⁻¹, T⁻¹
+(4) ML²T³, T⁻²
+= 1
+~ The argument of a sine must be dimensionless, so βt has no dimensions and β has dimensions T⁻¹. P = F·v is power, [MLT⁻²][LT⁻¹] = ML²T⁻³.
+
+Q 52 | phy | Mechanics & Properties of Matter
+If velocity V, energy E and time T are chosen as fundamental quantities, then the dimensional representation of surface tension in this system will be
+(1) E¹V⁻²T⁻²
+(2) E¹V⁻¹T⁻²
+(3) E⁻²V⁻¹T⁻³
+(4) E¹V⁻²T⁻¹
+= 1
+~ Surface tension is energy per unit area. A length can be written as velocity × time (VT), so area is V²T², giving surface tension = E/(V²T²) = E¹V⁻²T⁻².
+
+Q 53 | phy | Mechanics & Properties of Matter
+If |A + B| = |A − B|, then the angle between the two vectors A and B is
+(1) 0°
+(2) 180°
+(3) 120°
+(4) 90°
+= 4
+~ Squaring both sides gives A² + B² + 2AB cos θ = A² + B² − 2AB cos θ, so 4AB cos θ = 0 and cos θ = 0. The vectors are perpendicular, θ = 90°.
+
+Q 54 | phy | Mechanics & Properties of Matter
+An aeroplane is moving in a circular path with a speed of 450 km/h. What is the change in velocity in half revolution?
+(1) 0 km/h
+(2) 450 km/h
+(3) 250 km/h
+(4) 900 km/h
+= 4
+~ After half a revolution the velocity has the same magnitude but points in the opposite direction. The change is v − (−v) = 2v = 2 × 450 = 900 km/h.
+
+Q 55 | phy | Mechanics & Properties of Matter
+The ratio between maximum and minimum values of two vectors A and B (A > B) is 1:4. Then the ratio between the magnitudes of two vectors is
+(1) 3:2
+(2) 5:3
+(3) 2:3
+(4) 3:5
+= 2
+~ The resultant is largest (A + B) when the vectors are parallel and smallest (A − B) when antiparallel; taking the intended ratio of maximum to minimum as 4:1, (A + B)/(A − B) = 4 gives A + B = 4A − 4B, so 3A = 5B and A:B = 5:3.
+
+Q 56 | phy | Mechanics & Properties of Matter
+The magnitudes of three vectors A, B and C are 12, 5 and 13 units respectively and A + B = C. The angle between A and B is
+(1) 0°
+(2) 120°
+(3) 90°
+(4) 45°
+= 3
+~ C² = A² + B² + 2AB cos θ gives 169 = 144 + 25 + 120 cos θ, so cos θ = 0. Since 12² + 5² = 13², the vectors A and B are at 90°.
+
+Q 57 | phy | Mechanics & Properties of Matter
+A body falling from height 'H' takes time 'T' seconds to reach the ground. The time taken to cover the second half of height is
+(1) T/√2
+(2) √2 T
+(3) ((√2 − 1)/√2) T
+(4) (1/(√2 − 1)) T
+= 3
+~ From rest, h = ½gt², so time ∝ √h. The first half of the height (H/2) takes T/√2. The second half therefore takes T − T/√2 = ((√2 − 1)/√2) T.
+
+Q 58 | phy | Mechanics & Properties of Matter
+With what speed should a body be thrown upwards so that the distances covered in the 5th second and 6th second are equal?
+(1) 75 m/s
+(2) √98 m/s
+(3) 49 m/s
+(4) 19.8 m/s
+= 3
+~ The distances in the 5th and 6th seconds are equal only if the body reaches its highest point at t = 5 s, so that the motion is symmetric about that instant. Then u = gt = 9.8 × 5 = 49 m/s.
+
+Q 59 | phy | Mechanics & Properties of Matter
+A body of mass 1 kg starts moving from rest under the action of a force which varies with displacement as F = 2x + 5 (in newtons). The work done by this force to displace the body from x = 0 to x = 2 m is:
+(1) 8 J
+(2) 10 J
+(3) 12 J
+(4) 14 J
+= 4
+~ W = ∫₀² (2x + 5) dx = [x² + 5x]₀² = 4 + 10 = 14 J.
+
+Q 60 | phy | Mechanics & Properties of Matter
+The potential energy of a particle is given by U(x) = 20 + (x − 2)², where U is in joules and x in metres. The minimum potential energy and the position where it occurs are:
+(1) 20 J at x = 2
+(2) 2 J at x = 20 m
+(3) 22 J at x = 2 m
+(4) 0 J at x = 2 m
+= 1
+~ The squared term (x − 2)² is never negative and is zero at x = 2 m. So the least value of U is 20 + 0 = 20 J, at x = 2 m.
+
+Q 61 | phy | Mechanics & Properties of Matter
+Power supplied to a particle of mass 2 kg varies with time as P = 3t²/2 watt, where t is in seconds. If velocity at t = 0 is zero, the velocity at t = 2 s is:
+(1) 1 m/s
+(2) 2 m/s
+(3) √2 m/s
+(4) 4 m/s
+= 2
+~ Work done = ∫₀² (3t²/2) dt = [t³/2]₀² = 4 J, and all of it becomes kinetic energy. ½ × 2 × v² = 4 gives v² = 4, so v = 2 m/s.
+
+Q 62 | phy | Mechanics & Properties of Matter
+A pump is used to deliver water at a certain rate from a given pipe. To obtain twice the volume of water from the same pipe in the same time, by what factor must the power of the motor pump be increased? (Assume ideal conditions, g = 10 m s⁻²)
+(1) 4
+(2) 8
+(3) 16
+(4) 32
+= 2
+~ With the same pipe area, twice the volume per second needs twice the water speed. The power goes into the water's kinetic energy per second, P = ½(ρAv)v² = ½ρAv³, so doubling v multiplies the power by 2³ = 8.
+
+Q 63 | phy | Waves, Sound & Optics
+Two identical piano wires, when tuned to a fundamental frequency of 400 Hz, produce no beats. One wire is then slightly tightened, and the beat frequency heard is 2 Hz. What is the new fundamental frequency of the tightened wire?
+(1) 398 Hz
+(2) 402 Hz
+(3) 404 Hz
+(4) 396 Hz
+= 2
+~ The frequency of a stretched string rises with tension (f ∝ √T), so the tightened wire's frequency goes above 400 Hz. A beat frequency of 2 Hz means it differs by 2 Hz, so it is 402 Hz.
+
+Q 64 | phy | Waves, Sound & Optics
+A source of sound of frequency 500 Hz is moving towards an observer with velocity 30 m/s. The speed of sound is 330 m/s. The frequency heard by the observer will be:
+(1) 450 Hz
+(2) 550 Hz
+(3) 600 Hz
+(4) 500 Hz
+= 2
+~ For a source moving towards a stationary observer, f' = f·v/(v − vs) = 500 × 330/(330 − 30) = 500 × 330/300 = 550 Hz.
+
+Q 65 | phy | Waves, Sound & Optics
+In acoustics, 'noise' is generally characterized by:
+(1) Irregular and non-periodic vibrations
+(2) A constant pitch and frequency
+(3) Vibrations that follow a harmonic series
+(4) Regular and periodic vibrations
+= 1
+~ Musical sound comes from regular, periodic vibrations with a definite pitch. Noise comes from irregular, non-periodic vibrations with no definite pitch.
+
+Q 66 | phy | Waves, Sound & Optics
+If the volume of a room is doubled and the total absorption is halved, the reverberation time will:
+(1) Remain unchanged
+(2) Be doubled
+(3) Become four times
+(4) Be halved
+= 3
+~ By Sabine's formula T = 0.161 V/A, the reverberation time is proportional to V/A. Doubling V and halving A multiplies V/A by 2 × 2 = 4, so the reverberation time becomes four times.
+
+Q 67 | phy | Waves, Sound & Optics
+In a closed hall of volume 5000 m³, the total absorption of the interior surfaces is 200 metric sabin. The reverberation time is:
+(1) 1 s
+(2) 2 s
+(3) 3 s
+(4) 4 s
+= 4
+~ Sabine's formula gives T = 0.161 V/A = 0.161 × 5000/200 = 4.025 s, which is about 4 s.
+
+Q 68 | phy | Heat & Thermodynamics
+In an isothermal process
+(1) Internal energy of the system never remains constant
+(2) Total heat energy of the system remains constant
+(3) Volume of the system remains constant
+(4) Temperature of the system remains constant
+= 4
+~ An isothermal process is one carried out at constant temperature. For an ideal gas this also keeps the internal energy constant, while heat flows in or out and the volume changes.
+
+Q 69 | phy | Heat & Thermodynamics
+If the pressure of an ideal gas is doubled and its absolute temperature is halved, the volume will become:
+(1) 1/4 of initial volume
+(2) 1/2 initial volume
+(3) Same as initial volume
+(4) 2 times of initial volume
+= 1
+~ From PV = nRT, V ∝ T/P. With T halved and P doubled, V becomes (1/2)/2 = 1/4 of the initial volume.
+
+Q 70 | phy | Heat & Thermodynamics
+At constant temperature, the product PV is plotted against pressure P for an ideal gas. The graph obtained is:
+(1) Straight line parallel to P-axis
+(2) Straight line with positive slope
+(3) Straight line through origin
+(4) Parabola
+= 1
+~ By Boyle's law, PV = nRT is constant at constant temperature whatever the pressure. A PV against P graph is therefore a horizontal straight line parallel to the P-axis.
+
+Q 71 | phy | Heat & Thermodynamics
+A bubble of an ideal gas rises from the bottom of a lake to the surface. At the bottom, the pressure is 3 atm and the temperature is 7 °C. At the surface, the pressure is 1 atm and the temperature is 27 °C. If the initial volume of the bubble was V₀, what is its volume Vf at the surface?
+(1) 3 V₀
+(2) 3.21 V₀
+(3) 0.9 V₀
+(4) 5.4 V₀
+= 2
+~ Using P₁V₁/T₁ = P₂V₂/T₂ with T₁ = 280 K and T₂ = 300 K: Vf = V₀ × (3/1) × (300/280) = 3.214 V₀ ≈ 3.21 V₀.
+
+Q 72 | phy | Heat & Thermodynamics
+The R.M.S. speed of oxygen molecules at 27 °C is v. At 927 °C, the rms speed will be:
+(1) v
+(2) v/2
+(3) 2v
+(4) 4v
+= 3
+~ The rms speed is proportional to √T (absolute). T rises from 300 K to 1200 K, four times, so the rms speed becomes √4 × v = 2v.
+
+Q 73 | phy | Electricity, Magnetism & Modern Physics
+In a photoelectric experiment, the stopping potential for incident light of wavelength 4000 Å is 2 V. If the wavelength is changed to 3000 Å, the new stopping potential will be approximately: (Use h = 4.14 × 10⁻¹⁵ eV·s, c = 3 × 10⁸ m/s)
+(1) 2 V
+(2) 3.03 V
+(3) 4.14 V
+(4) 1.5 V
+= 2
+~ hc = 4.14 × 10⁻¹⁵ × 3 × 10⁸ = 1.242 × 10⁻⁶ eV·m, so photon energies are 3.105 eV at 4000 Å and 4.14 eV at 3000 Å. The work function is 3.105 − 2 = 1.105 eV, so the new stopping potential is 4.14 − 1.105 ≈ 3.03 V.
+
+Q 74 | phy | Waves, Sound & Optics
+In optical fibre communication, the signal is transmitted in the form of:
+(1) Electrical pulses
+(2) Light pulses
+(3) Radio waves
+(4) Sound waves
+= 2
+~ An optical fibre guides light by total internal reflection. The information is sent as pulses of light, usually from a laser or LED, along the fibre.
+
+Q 75 | phy | Electricity, Magnetism & Modern Physics
+In a superconducting ring, a persistent current has been flowing without decay for years. This is possible because:
+(1) Resistance is exactly zero and flux is quantized
+(2) Resistance is very small but finite
+(3) The ring is at absolute zero temperature
+(4) Magnetic field lines are expelled
+= 1
+~ Below its critical temperature a superconductor has exactly zero DC resistance, so no energy is lost as heat. The magnetic flux through the ring is locked to a whole number of flux quanta and cannot change, so the current keeps flowing without decay.
+
+Q 76 | che | Atomic Structure & Bonding
+The pair of orbitals with electron density maximum along the axes is
+(1) dxy, dyz
+(2) dz², dx²−y²
+(3) dxz, dz²
+(4) dxz, pz
+= 2
+~ The lobes of dz² lie along the z-axis and those of dx²−y² lie along the x- and y-axes, so both have maximum electron density on the axes. The dxy, dyz and dxz orbitals have their lobes between the axes.
+
+Q 77 | che | Atomic Structure & Bonding
+The angular momentum of an electron in an orbit X of hydrogen atom is 2h/π. Maximum number of orbitals possible in X is
+(1) 4
+(2) 9
+(3) 16
+(4) 25
+= 3
+~ Bohr's condition gives mvr = nh/2π; setting nh/2π = 2h/π gives n = 4. The shell n = 4 has n² = 16 orbitals.
+
+Q 78 | che | Atomic Structure & Bonding
+The four quantum numbers for the electron in the outermost orbital of potassium (Z=19) are
+(1) n=4, l=2, m=−1, s=+1/2
+(2) n=4, l=0, m=0, s=+1/2
+(3) n=3, l=0, m=1, s=+1/2
+(4) n=4, l=3, m=−2, s=−1/2
+= 2
+~ Potassium is [Ar] 4s¹, so its outermost electron is in the 4s orbital: n = 4, l = 0, m = 0, s = +1/2. Option (3) is also impossible because m cannot be 1 when l = 0.
+
+Q 79 | che | Atomic Structure & Bonding
+In which of the following, the number of bonding electrons and non-bonding electrons are in 3:2 ratio?
+(1) N₂
+(2) O₂
+(3) HCl
+(4) F₂
+= 1
+~ In N≡N there are 3 bond pairs (6 bonding electrons) and one lone pair on each N (4 non-bonding electrons), giving 6:4 = 3:2. O₂ has 4:8, HCl 2:6 and F₂ 2:12.
+
+Q 80 | che | Atomic Structure & Bonding
+Which one of the following statements is not correct?
+(1) Ionic bond is non directional bond
+(2) The maximum number of bond pairs between two atoms is 3
+(3) Covalent compounds conduct electricity in fused state
+(4) Ionic compounds are generally soluble in water
+= 3
+~ Covalent compounds are made of neutral molecules with no free ions, so they do not conduct electricity even when molten. It is ionic compounds that conduct in the fused state, so statement (3) is the wrong one.
+
+Q 81 | che | Solutions, Acids & Electrochemistry
+12.6 g of oxalic acid, H₂C₂O₄.2H₂O (M.wt 126) is present in 1500 mL of solution. The normality of that solution is
+(1) 0.266 N
+(2) 0.133 N
+(3) 0.399 N
+(4) 0.430 N
+= 2
+~ Oxalic acid is dibasic, so its equivalent weight is 126/2 = 63. Equivalents = 12.6/63 = 0.2, and normality = 0.2/1.5 L = 0.133 N.
+
+Q 82 | che | Solutions, Acids & Electrochemistry
+Which of the following has highest equivalent weight? (Given: At.wt H=1, C=12, O=16, S=32, Na=23, Ca=40)
+(1) Sulphuric acid
+(2) Sodium carbonate
+(3) Sodium sulphate
+(4) Calcium carbonate
+= 3
+~ Equivalent weights: H₂SO₄ = 98/2 = 49, Na₂CO₃ = 106/2 = 53, Na₂SO₄ = 142/2 = 71, CaCO₃ = 100/2 = 50. Sodium sulphate has the highest value.
+
+Q 83 | che | Solutions, Acids & Electrochemistry
+Identify the pair of gases which have same number of molecules at S.T.P?
+(1) 11 g of CO₂ and 14 g of N₂
+(2) 16 g of O₃ and 16 g of CH₄
+(3) 5 g of H₂ and 40 g of CH₄
+(4) 28 g of N₂ and 22 g of CO₂
+= 3
+~ 5 g H₂ = 5/2 = 2.5 mol and 40 g CH₄ = 40/16 = 2.5 mol, so they have equal numbers of molecules. The other pairs are unequal: 0.25 vs 0.5, 1/3 vs 1, and 1 vs 0.5 mol.
+
+Q 84 | che | Solutions, Acids & Electrochemistry
+100 mL of 0.1 M HCl and 100 mL of 0.05 M H₂SO₄ are mixed and the solution is diluted to 2.0 L by adding water. The pH of the resulting solution is
+(1) 1
+(2) 3
+(3) 2
+(4) 4
+= 3
+~ H⁺ from HCl = 0.1 × 0.1 = 0.01 mol and from H₂SO₄ = 2 × 0.05 × 0.1 = 0.01 mol, a total of 0.02 mol. In 2.0 L, [H⁺] = 0.01 M, so pH = 2.
+
+Q 85 | che | Solutions, Acids & Electrochemistry
+According to Arrhenius theory of acids and bases, which of the following is an example of Arrhenius base?
+(1) H₂SO₄
+(2) NH₃
+(3) NaOH
+(4) CaO
+= 3
+~ An Arrhenius base is a substance that gives OH⁻ ions directly on dissolving in water. NaOH contains OH⁻ and releases it in water, so it is the textbook Arrhenius base. H₂SO₄ is an acid, and NH₃ and CaO contain no OH group.
+
+Q 86 | che | Solutions, Acids & Electrochemistry
+Electrolysis of an aqueous solution of Na₂SO₄ between Pt electrodes liberates a gas X at anode and gas Y at cathode. X and Y respectively are
+(1) H₂, O₂
+(2) O₂, H₂
+(3) SO₂, H₂
+(4) H₂, SO₂
+= 2
+~ Water is oxidised at the anode in preference to sulphate ions, giving O₂. Water is reduced at the cathode in preference to Na⁺, giving H₂. So X = O₂ and Y = H₂.
+
+Q 87 | che | Solutions, Acids & Electrochemistry
+The wrong statement regarding Galvanic cell is
+(1) In this spontaneous redox reaction occurs
+(2) Salt bridge maintains electrical neutrality between the two solutions
+(3) Anode is represented by (+) and cathode by (−)
+(4) At anode oxidation occurs
+= 3
+~ In a galvanic cell the anode, where oxidation releases electrons, is the negative terminal and the cathode is positive. Statement (3) has the signs reversed, so it is the wrong one.
+
+Q 88 | che | Solutions, Acids & Electrochemistry
+Which of the following is a weak electrolyte?
+(1) H₂CO₃
+(2) H₂SO₄
+(3) NaCl
+(4) NaOH
+= 1
+~ Carbonic acid ionises only partly in water, so it is a weak electrolyte. H₂SO₄, NaCl and NaOH ionise almost completely and are strong electrolytes.
+
+Q 89 | che | Water, Corrosion & Polymers
+The exhausted anion-exchange resin is regenerated with
+(1) dilute NaOH solution
+(2) dilute NaCl solution
+(3) dilute HCl solution
+(4) dilute Na₂SO₄ solution
+= 1
+~ An anion-exchange resin swaps its OH⁻ ions for anions in the water. Treating the exhausted resin with dilute NaOH puts OH⁻ back in place of the held anions. Dilute HCl is used to regenerate the cation-exchange resin.
+
+Q 90 | che | Water, Corrosion & Polymers
+A sample of water is known to contain Mg(HCO₃)₂ = 7.3 mg/L, Ca(HCO₃)₂ = 8.1 mg/L and 27.2 mg/L of CaSO₄. The total hardness associated with water sample (in ppm) in equivalents of CaCO₃ is (At.wt H=1, C=12, O=16, Mg=24, Ca=40, S=32)
+(1) 20
+(2) 25
+(3) 30
+(4) 40
+= 3
+~ CaCO₃ equivalents: Mg(HCO₃)₂ = 7.3 × 100/146 = 5, Ca(HCO₃)₂ = 8.1 × 100/162 = 5, CaSO₄ = 27.2 × 100/136 = 20. Total hardness = 5 + 5 + 20 = 30 ppm.
+
+Q 91 | che | Water, Corrosion & Polymers
+The type of functional group associated with cation exchange resin is
+(1) −OH
+(2) −SO₃H
+(3) −NH₂
+(4) −CHO
+= 2
+~ Cation-exchange resins carry acidic groups such as −SO₃H (or −COOH), whose H⁺ ions are exchanged for Ca²⁺ and Mg²⁺ in the water. Basic groups such as −NH₂ or −OH are found on anion-exchange resins.
+
+Q 92 | che | Water, Corrosion & Polymers
+Identify the incorrect statement about the corrosion
+(1) In the composition type of galvanic cell, metal with lower standard reduction potential undergoes corrosion
+(2) In stress cell type of galvanic cell, corrosion occurs at the stressed area of the metal
+(3) The rate of corrosion is more, when the area of cathode is smaller
+(4) In concentration cell type of galvanic cell, the metal below the water level undergoes corrosion readily
+= 3
+~ Corrosion is fastest when the anode is small and the cathode is large, because the current from a large cathode is concentrated on a small anode. A smaller cathode therefore slows corrosion, which makes statement (3) incorrect.
+
+Q 93 | che | Water, Corrosion & Polymers
+In galvanised iron
+(1) Zn acts as anode and Fe acts as cathode
+(2) Zn acts as cathode and Fe acts as anode
+(3) Sn acts as anode and Fe acts as cathode
+(4) Sn acts as cathode and Fe acts as anode
+= 1
+~ Galvanising coats iron with zinc. Zinc is more electropositive (lower reduction potential) than iron, so it acts as the sacrificial anode and the iron is protected as the cathode.
+
+Q 94 | che | Water, Corrosion & Polymers
+During vulcanization of raw rubber, the chemical added to it is
+(1) Sulphur
+(2) Phosphorus
+(3) Iodine
+(4) Sodium
+= 1
+~ Vulcanization means heating raw rubber with sulphur. The sulphur forms cross-links between the polymer chains, which makes the rubber harder, more elastic and less sticky.
+
+Q 95 | che | Water, Corrosion & Polymers
+Which of the following is a natural polymer?
+(1) Cellulose
+(2) Teflon
+(3) Polyvinylchloride
+(4) Neoprene rubber
+= 1
+~ Cellulose is a polysaccharide made by plants, so it is a natural polymer. Teflon, PVC and neoprene are all synthetic.
+
+Q 96 | che | Water, Corrosion & Polymers
+The structure of Buna-S polymer is
+(1) −[CH₂−CH=CH−CH₂−CH(C₆H₅)−CH₂]−n
+(2) −[CH₂−CH=CH−CH₂−CH₂−CH(CN)]−n
+(3) −[CH₂−C(Cl)=CH−CH₂]−n
+(4) −[NH−CO−NH−CH₂]−n
+= 1
+~ Buna-S is a copolymer of 1,3-butadiene and styrene, so its repeat unit is −CH₂−CH=CH−CH₂− joined to −CH(C₆H₅)−CH₂−. Option (2) is Buna-N (with acrylonitrile), (3) is neoprene and (4) is urea-formaldehyde.
+
+Q 97 | che | Water, Corrosion & Polymers
+The polymer used in making gaskets and non-stick coating utensils is
+(1) Polyvinyl chloride
+(2) Polystyrene
+(3) Polytetrafluoroethylene
+(4) Polythene
+= 3
+~ Polytetrafluoroethylene (Teflon) is chemically inert, heat resistant and has a very low coefficient of friction. That makes it suitable for non-stick cookware coatings and gaskets.
+
+Q 98 | che | Fuels, Environment & Engineering Materials
+Which of the following is not to be considered as a primary fuel?
+(1) Wood
+(2) Petroleum
+(3) Coke
+(4) Coal
+= 3
+~ Wood, petroleum and coal occur in nature and are primary fuels. Coke is made by carbonising coal, so it is a secondary (derived) fuel.
+
+Q 99 | che | Fuels, Environment & Engineering Materials
+The oxide of nitrogen responsible for depletion of ozone layer is
+(1) N₂O
+(2) NO₂
+(3) NO
+(4) N₂O₃
+= 3
+~ Nitric oxide destroys ozone catalytically: NO + O₃ → NO₂ + O₂, and NO₂ + O → NO + O₂ regenerates NO. So one NO molecule can break down many ozone molecules.
+
+Q 100 | che | Fuels, Environment & Engineering Materials
+The BOD of highly polluted water is
+(1) 17 ppm
+(2) 10 ppm
+(3) 8 ppm
+(4) 12 ppm
+= 1
+~ Clean water has a BOD of only a few ppm, while highly polluted water has a BOD of about 17 ppm or more. Of the values given, 17 ppm is the only one in the highly polluted range.
+
+Q 101 | cse | Digital Electronics & Microprocessors
+Which logic gate produces an output of 0 only when all inputs are 1?
+(1) AND
+(2) OR
+(3) NAND
+(4) NOR
+= 3
+~ A NAND gate is an AND followed by NOT, so its output is 0 only when every input is 1 and is 1 for every other input combination.
+
+Q 102 | cse | Digital Electronics & Microprocessors
+The Boolean expression A + AB simplifies to
+(1) A
+(2) AB
+(3) B
+(4) 1 + B
+= 1
+~ By the absorption law, A + AB = A(1 + B) = A·1 = A.
+
+Q 103 | cse | Digital Electronics & Microprocessors
+Which flip-flop has an invalid state?
+(1) D
+(2) JK
+(3) T
+(4) SR
+= 4
+~ In an SR flip-flop the input S = R = 1 is forbidden because it tries to set and reset at the same time, giving an invalid or indeterminate output; the JK flip-flop removes this by toggling instead.
+
+Q 104 | cse | Digital Electronics & Microprocessors
+Convert the binary number 101101 into its decimal equivalent.
+(1) 43
+(2) 45
+(3) 44
+(4) 46
+= 2
+~ Using place values 32, 16, 8, 4, 2, 1: 101101₂ = 32 + 0 + 8 + 4 + 0 + 1 = 45.
+
+Q 105 | cse | Digital Electronics & Microprocessors
+The number of outputs of a 4-bit decoder is
+(1) 4
+(2) 8
+(3) 16
+(4) 32
+= 3
+~ An n-input decoder has 2ⁿ outputs, so a 4-bit decoder has 2⁴ = 16 output lines.
+
+Q 106 | cse | Digital Electronics & Microprocessors
+Which flip-flop toggles its output on every clock pulse when input is HIGH?
+(1) SR flip-flop
+(2) JK flip-flop
+(3) D flip-flop
+(4) T flip-flop
+= 4
+~ A T (toggle) flip-flop complements its output on each clock pulse when T = 1 and holds its state when T = 0.
+
+Q 107 | cse | Software Engineering & Web Technologies
+________ model follows the approach where partial functionality is delivered early and enhanced in successive versions.
+(1) Waterfall
+(2) Incremental
+(3) V-Model
+(4) Prototyping
+= 2
+~ The incremental model builds and delivers the software in increments: a working core is released first and each later increment adds more functionality.
+
+Q 108 | cse | Software Engineering & Web Technologies
+Which factor MOST affects software project cost estimation?
+(1) Programming language syntax
+(2) Team communication
+(3) Project size and complexity
+(4) User interface design
+= 3
+~ Effort and cost estimates (for example COCOMO, which works from lines of code) depend mainly on the size and complexity of the project; the other factors have a smaller effect.
+
+Q 109 | cse | Software Engineering & Web Technologies
+Testing that verifies software against user requirements is known as
+(1) Unit testing
+(2) Integration testing
+(3) Validation testing
+(4) Regression testing
+= 3
+~ Validation testing checks that the finished software meets the user's requirements ("are we building the right product?"), unlike unit or integration testing, which check pieces and their interfaces.
+
+Q 110 | cse | Software Engineering & Web Technologies
+________ testing technique does NOT require knowledge of internal code structure.
+(1) Black-box testing
+(2) Control flow testing
+(3) Path testing
+(4) White-box testing
+= 1
+~ Black-box testing derives test cases only from the specification of inputs and expected outputs; control-flow, path and white-box testing all need knowledge of the code's internal structure.
+
+Q 111 | cse | Software Engineering & Web Technologies
+A design principle that limits the interaction between modules is called
+(1) High cohesion
+(2) Low coupling
+(3) Functional dependence
+(4) Stepwise refinement
+= 2
+~ Coupling measures how much modules depend on and interact with each other; keeping coupling low limits these interactions. Cohesion is about how closely related the elements inside one module are.
+
+Q 112 | cse | Software Engineering & Web Technologies
+Software reliability refers to the probability that software will
+(1) Run faster
+(2) Be reused
+(3) Consume less memory
+(4) Operate without failure
+= 4
+~ Software reliability is the probability that the software operates without failure for a specified time in a specified environment.
+
+Q 113 | cse | Computer Organisation & Operating Systems
+The register that holds the address of the next instruction to be executed is
+(1) Instruction Register
+(2) Stack Pointer
+(3) Flag Register
+(4) Program Counter
+= 4
+~ The Program Counter holds the memory address of the next instruction to be fetched. The Instruction Register holds the current instruction, and the Stack Pointer points to the top of the stack.
+
+Q 114 | cse | Computer Organisation & Operating Systems
+Which addressing mode specifies the operand within the instruction itself?
+(1) Direct
+(2) Immediate
+(3) Indirect
+(4) Register
+= 2
+~ In immediate addressing the operand value is part of the instruction (e.g. MVI A, 05H), so no memory or register lookup is needed to get the data.
+
+Q 115 | cse | Digital Electronics & Microprocessors
+How many address lines are available in the 8086 microprocessor?
+(1) 16
+(2) 20
+(3) 24
+(4) 32
+= 2
+~ The 8086 has a 20-bit address bus (AD0–AD15 and A16–A19), so it can address 2²⁰ = 1 MB of memory.
+
+Q 116 | cse | Digital Electronics & Microprocessors
+In 2's complement representation, the most significant bit (MSB) indicates
+(1) Magnitude
+(2) Carry
+(3) Overflow
+(4) Sign of the number
+= 4
+~ In 2's complement, the MSB is the sign bit: 0 means the number is positive or zero and 1 means it is negative.
+
+Q 117 | cse | Digital Electronics & Microprocessors
+Which of the following is a status flag in 8086?
+(1) Direction flag
+(2) Interrupt flag
+(3) Trap flag
+(4) Overflow flag
+= 4
+~ The 8086 has six status flags (CF, PF, AF, ZF, SF, OF) set by the result of operations, and three control flags (DF, IF, TF) set by the programmer; overflow is a status flag.
+
+Q 118 | cse | Computer Organisation & Operating Systems
+The main advantage of cache memory is that it
+(1) Increases storage capacity
+(2) Reduces access time
+(3) Stores permanent data
+(4) Supports I/O operations
+= 2
+~ Cache is a small, fast memory between the CPU and main memory that holds frequently used data, so it reduces the average memory access time.
+
+Q 119 | cse | Digital Electronics & Microprocessors
+Which number representation is commonly used to represent negative integers in computers?
+(1) Sign-magnitude
+(2) 1's complement
+(3) 2's complement
+(4) BCD
+= 3
+~ 2's complement is used because it has a single representation of zero and lets subtraction be done with the same adder used for addition.
+
+Q 120 | cse | Digital Electronics & Microprocessors
+Which binary arithmetic operation is easiest to implement using shift operations?
+(1) Addition
+(2) Subtraction
+(3) Multiplication
+(4) Division
+= 3
+~ Shifting a binary number left by one place multiplies it by 2, so multiplication (by powers of 2, and in general shift-and-add) is implemented directly with shifts.
+
+Q 121 | cse | Programming & Data Structures
+Which searching technique requires the data to be sorted before searching?
+(1) Linear Search
+(2) Hashing
+(3) Binary Search
+(4) Sequential Search
+= 3
+~ Binary search compares the key with the middle element and discards half of the list each step, which works only if the list is sorted.
+
+Q 122 | cse | Programming & Data Structures
+Which operation removes an element from the top of a stack?
+(1) Push
+(2) Pop
+(3) Remove
+(4) Delete
+= 2
+~ Pop removes and returns the top element of a stack; push adds an element on top.
+
+Q 123 | cse | Programming & Data Structures
+Queue follows the principle of
+(1) FIFO
+(2) FILO
+(3) LIFO
+(4) Random
+= 1
+~ In a queue, elements are inserted at the rear and removed from the front, so the first element in is the first out (FIFO).
+
+Q 124 | cse | Programming & Data Structures
+A tree data structure is best described as
+(1) Linear Structure
+(2) Sequential Structure
+(3) Non-linear structure
+(4) Circular Structure
+= 3
+~ A tree stores data hierarchically, with each node able to have several children, so its elements are not in a single sequence; it is a non-linear data structure.
+
+Q 125 | cse | Programming & Data Structures
+The best-case time complexity of Bubble Sort is
+(1) O(n²)
+(2) O(n log n)
+(3) O(n)
+(4) O(log n)
+= 3
+~ With the optimised version that stops when a pass makes no swaps, an already sorted list needs only one pass of n − 1 comparisons, giving O(n).
+
+Q 126 | cse | Programming & Data Structures
+Which data structure is best suited for implementing recursion?
+(1) Array
+(2) Stack
+(3) Linked List
+(4) Queue
+= 2
+~ Each recursive call pushes its return address and local variables onto the call stack and they are popped in reverse order as calls return, so recursion is implemented with a stack.
+
+Q 127 | cse | Programming & Data Structures
+Which sorting algorithm follows the divide-and-conquer strategy?
+(1) Merge sort
+(2) Bubble sort
+(3) Selection sort
+(4) Insertion sort
+= 1
+~ Merge sort divides the list into halves, sorts each half recursively and then merges the sorted halves, which is the divide-and-conquer approach.
+
+Q 128 | cse | Programming & Data Structures
+The time complexity of linear search in the worst case is
+(1) O(1)
+(2) O(log n)
+(3) O(n)
+(4) O(n log n)
+= 3
+~ In the worst case (key at the end or absent) linear search compares the key with all n elements, so it takes O(n) time.
+
+Q 129 | cse | Programming & Data Structures
+Which data structure is best suited to represent hierarchical data?
+(1) Array
+(2) Stack
+(3) Queue
+(4) Tree
+= 4
+~ A tree has a root and parent–child links, which naturally represent hierarchies such as file systems or organisation charts.
+
+Q 130 | cse | Programming & Data Structures
+Which queue variation allows insertion and deletion at both ends?
+(1) Circular queue
+(2) Priority queue
+(3) Deque
+(4) Simple queue
+= 3
+~ A deque (double-ended queue) allows elements to be inserted and deleted at both the front and the rear.
+
+Q 131 | cse | DBMS & Computer Networks
+A network covering a university campus is classified as
+(1) PAN
+(2) WAN
+(3) MAN
+(4) LAN
+= 4
+~ A LAN covers a limited area such as a building or campus; a MAN covers a city, a WAN covers countries, and a PAN covers a few metres around one person.
+
+Q 132 | cse | DBMS & Computer Networks
+________ topology provides maximum reliability in computer networks.
+(1) Mesh
+(2) Star
+(3) Bus
+(4) Ring
+= 1
+~ In a full mesh every device has a dedicated link to every other device, so there are many alternate paths and one link failure does not cut off communication.
+
+Q 133 | cse | DBMS & Computer Networks
+Which of the following is a valid IPv4 address?
+(1) 192.168.1.256
+(2) 172.16.5
+(3) 10.0.0.1
+(4) 300.25.1.5
+= 3
+~ An IPv4 address has four octets, each from 0 to 255. 10.0.0.1 meets this; 256 and 300 exceed 255, and 172.16.5 has only three octets.
+
+Q 134 | cse | DBMS & Computer Networks
+________ enables efficient IP address usage, improved performance, and enhanced security control.
+(1) Routing
+(2) Subnetting
+(3) Address Resolution
+(4) Switching
+= 2
+~ Subnetting divides a network into smaller subnetworks, which wastes fewer addresses, reduces broadcast traffic and lets traffic between subnets be controlled for security.
+
+Q 135 | cse | DBMS & Computer Networks
+_______ is a technique which converts readable data into an unreadable form to ensure confidentiality.
+(1) Authentication
+(2) Authorization
+(3) Encryption
+(4) Logging
+= 3
+~ Encryption turns readable plaintext into unreadable ciphertext using a key, so only someone with the right key can read it; this is what gives confidentiality. Authentication and authorization deal with identity and permissions, and logging only records events.
+
+Q 136 | cse | DBMS & Computer Networks
+_______ to a computing system is a set of circumstances that has the potential to cause loss or harm.
+(1) Vulnerability
+(2) Threat
+(3) Attack
+(4) Risk
+= 2
+~ A threat is any set of circumstances that could cause loss or harm to a system. A vulnerability is a weakness a threat could exploit, an attack is an actual attempt to exploit it, and risk is the likelihood and impact of harm.
+
+Q 137 | cse | Computer Organisation & Operating Systems
+A program in execution is referred to as a
+(1) Job
+(2) Process
+(3) Thread
+(4) Task Manager
+= 2
+~ A program is a passive file on disk; once it is loaded and running, with its own program counter, registers and memory, it is called a process. A thread is a unit of execution inside a process.
+
+Q 138 | cse | Computer Organisation & Operating Systems
+Which OS component is responsible for keeping track of the state of a process?
+(1) Page Table
+(2) Process Control Block
+(3) Scheduler queue
+(4) File descriptor
+= 2
+~ The OS keeps a Process Control Block (PCB) for each process. It stores the process state, program counter, registers, scheduling details and memory and I/O information, so the OS can track the process and switch it in and out of the CPU.
+
+Q 139 | cse | Computer Organisation & Operating Systems
+Deadlock can occur only if
+(1) Resources are sharable
+(2) CPU scheduling is preemptive
+(3) Circular wait condition exists
+(4) A process releases all its resources while waiting
+= 3
+~ Deadlock needs all four Coffman conditions at once: mutual exclusion, hold and wait, no preemption and circular wait. Of the options, only circular wait is one of these conditions. Sharable resources, preemption and releasing resources while waiting all prevent deadlock.
+
+Q 140 | cse | Computer Organisation & Operating Systems
+In paging, the logical address is divided into
+(1) Page number and offset
+(2) Segment number and offset
+(3) Frame number and offset
+(4) Block number and index
+= 1
+~ In paging, a logical address is split into a page number p, used as an index into the page table, and a page offset d. The page table maps p to a frame number, and that frame number with d forms the physical address.
+
+Q 141 | cse | Computer Organisation & Operating Systems
+Which disk scheduling strategy services requests closest to the current head position?
+(1) FCFS
+(2) SCAN
+(3) SSTF
+(4) C-SCAN
+= 3
+~ Shortest Seek Time First (SSTF) always picks the pending request nearest to the current head position, which keeps the seek distance small each time. Its drawback is that far-away requests can starve.
+
+Q 142 | cse | Computer Organisation & Operating Systems
+_______ state indicates that a process is waiting for an I/O operation to complete.
+(1) Blocked
+(2) Ready
+(3) Running
+(4) Terminated
+= 1
+~ A process waiting for an event such as I/O completion is in the blocked (waiting) state. When the I/O finishes it moves to the ready state and waits for the CPU.
+
+Q 143 | cse | Computer Organisation & Operating Systems
+_______ is a memory allocation technique which divides memory into fixed-size blocks.
+(1) Segmentation
+(2) Compaction
+(3) Paging
+(4) Swapping
+= 3
+~ Paging splits physical memory into fixed-size frames and logical memory into pages of the same size. This removes external fragmentation. Segmentation uses variable-size segments instead.
+
+Q 144 | cse | Computer Organisation & Operating Systems
+The mapping between virtual addresses and physical addresses is maintained by
+(1) CPU
+(2) Disk controller
+(3) File system
+(4) Page Table
+= 4
+~ The page table stores, for each virtual page, the physical frame it is in, along with valid and protection bits. The MMU uses it, with the help of the TLB, to translate virtual addresses into physical ones.
+
+Q 145 | cse | Computer Organisation & Operating Systems
+Which page replacement algorithm replaces the page that will not be used for the longest time in future?
+(1) FIFO
+(2) Optimal
+(3) LRU
+(4) LFU
+= 2
+~ The Optimal (OPT/MIN, Belady's) algorithm evicts the page whose next use is furthest in the future, which gives the fewest page faults. It needs future knowledge, so it is used as a benchmark. LRU instead looks back at past use.
+
+Q 146 | cse | Computer Organisation & Operating Systems
+_______ disk scheduling algorithm moves the disk arm in one direction servicing requests.
+(1) FIFO
+(2) SCAN
+(3) SSTF
+(4) FCFS
+= 2
+~ SCAN (the elevator algorithm) moves the head in one direction, serving every request on the way until it reaches the end, and then reverses. FCFS/FIFO serve requests in arrival order and SSTF picks the nearest request.
+
+Q 147 | cse | DBMS & Computer Networks
+A foreign key is mainly used to
+(1) Improve indexing
+(2) Enforce referential integrity
+(3) Speed up queries
+(4) Remove redundancy
+= 2
+~ A foreign key in one table refers to the primary key of another table. The DBMS then accepts only values that exist in the referenced table (or NULL), which enforces referential integrity between related tables.
+
+Q 148 | cse | DBMS & Computer Networks
+Which SQL clause is used to filter grouped results?
+(1) WHERE
+(2) GROUP BY
+(3) HAVING
+(4) ORDER BY
+= 3
+~ HAVING applies a condition to the groups made by GROUP BY, and it can use aggregates, e.g. HAVING COUNT(*) > 5. WHERE filters single rows before grouping, and ORDER BY only sorts.
+
+Q 149 | cse | DBMS & Computer Networks
+_______ SQL statement is used to remove a table permanently
+(1) TRUNCATE
+(2) DELETE
+(3) REMOVE
+(4) DROP
+= 4
+~ DROP TABLE removes the whole table, its structure and its data, from the database. TRUNCATE and DELETE only remove rows and leave the table in place, and REMOVE is not an SQL command.
+
+Q 150 | cse | DBMS & Computer Networks
+MongoDB stores data in the form of
+(1) Documents
+(2) Tables
+(3) Rows
+(4) Columns
+= 1
+~ MongoDB is a document-oriented NoSQL database. It stores records as JSON-like BSON documents grouped into collections, not as rows and columns in tables.
+
+Q 151 | cse | DBMS & Computer Networks
+Which SQL command adds a new column to an existing table?
+(1) UPDATE
+(2) ALTER
+(3) MODIFY
+(4) INSERT
+= 2
+~ ALTER TABLE changes a table's structure, e.g. ALTER TABLE t ADD col datatype adds a column. UPDATE changes values in existing rows and INSERT adds new rows.
+
+Q 152 | cse | DBMS & Computer Networks
+Which of the following is a key feature of NoSQL databases?
+(1) Fixed schema
+(2) Vertical scaling only
+(3) Schema flexibility
+(4) Mandatory joins
+= 3
+~ NoSQL databases are schema-less or have flexible schemas, so records in the same collection can have different fields. They also scale horizontally and do not depend on joins.
+
+Q 153 | cse | DBMS & Computer Networks
+Which PL/SQL structure allows repeated execution of a block of code?
+(1) IF
+(2) LOOP
+(3) SELECT
+(4) REPEAT
+= 2
+~ PL/SQL repeats statements using LOOP (basic LOOP ... END LOOP, WHILE LOOP and FOR LOOP). IF is for conditions, SELECT is a query, and REPEAT is not a PL/SQL loop keyword.
+
+Q 154 | cse | DBMS & Computer Networks
+Which of the following is an advantage of NoSQL over traditional RDBMS?
+(1) Strong schema enforcement
+(2) Limited scalability
+(3) Horizontal scalability
+(4) Mandatory normalization
+= 3
+~ NoSQL systems are built to scale out by adding more commodity servers and spreading data across them (sharding). Traditional RDBMSs usually scale up on a single, bigger machine.
+
+Q 155 | cse | Programming & Data Structures
+_______ keyword is used to prevent a method from being overridden.
+(1) static
+(2) abstract
+(3) private
+(4) final
+= 4
+~ In Java, a method declared final cannot be overridden by a subclass. A final class cannot be extended, and a final variable cannot be reassigned.
+
+Q 156 | cse | Programming & Data Structures
+Which Java construct is used to achieve multiple inheritance?
+(1) Abstract classes
+(2) Interfaces
+(3) Packages
+(4) final
+= 2
+~ A Java class can extend only one class but can implement many interfaces. Multiple inheritance of type is therefore done through interfaces.
+
+Q 157 | cse | Programming & Data Structures
+Which keyword is used to explicitly throw an exception in Java?
+(1) throws
+(2) throw
+(3) try
+(4) catch
+= 2
+~ The throw statement raises an exception object explicitly, e.g. throw new IllegalArgumentException(). throws only declares in a method signature which exceptions the method may pass on, and try and catch handle exceptions.
+
+Q 158 | cse | Programming & Data Structures
+_______ interface must be implemented to create a thread in Java.
+(1) Thread
+(2) IO
+(3) Runnable
+(4) Start
+= 3
+~ To create a thread through an interface, a class implements Runnable and defines run(), and the object is then passed to a Thread. Thread is a class that you extend, not an interface.
+
+Q 159 | cse | Programming & Data Structures
+Which Java collection does not allow duplicate elements?
+(1) Vector
+(2) List
+(3) ArrayList
+(4) Set
+= 4
+~ A Set (HashSet, TreeSet, etc.) holds only unique elements, so adding a duplicate leaves it unchanged. List, ArrayList and Vector are ordered collections that allow duplicates.
+
+Q 160 | cse | Programming & Data Structures
+An applet's execution begins with which method?
+(1) start()
+(2) main()
+(3) init()
+(4) paint()
+= 3
+~ An applet has no main(). The browser calls init() first to initialise it, then start(), and paint() is called whenever it has to be drawn.
+
+Q 161 | cse | Programming & Data Structures
+Which event is generated when a button is clicked in AWT?
+(1) MouseEvent
+(2) ActionEvent
+(3) WindowEvent
+(4) KeyEvent
+= 2
+~ Clicking an AWT Button creates an ActionEvent. An ActionListener handles it in its actionPerformed() method.
+
+Q 162 | cse | Programming & Data Structures
+Which exception occurs when dividing a number by zero?
+(1) ArithmeticException
+(2) IOException
+(3) NumberFormatException
+(4) NullPointerException
+= 1
+~ In Java, integer division by zero throws ArithmeticException ("/ by zero"). Floating-point division by zero gives Infinity or NaN and does not throw.
+
+Q 163 | cse | Programming & Data Structures
+_______ in Java is the process of hiding implementation details and showing only the essential features of an object.
+(1) Inheritance
+(2) Polymorphism
+(3) Encapsulation
+(4) Abstraction
+= 4
+~ Abstraction shows only what an object does and hides how it does it, using abstract classes and interfaces. Encapsulation is about bundling data with methods and restricting access to that data.
+
+Q 164 | cse | Programming & Data Structures
+What is the output of the java Pseudo code
+int a = 7;
+double b = 2;
+System.out.println(a / b);
+(1) 3
+(2) 3.0
+(3) 3.5
+(4) Compilation error
+= 3
+~ Since b is a double, a is promoted to double and the division is done in floating point: 7.0/2.0 = 3.5, which is what gets printed. Integer division (giving 3) happens only when both operands are integers.
+
+Q 165 | cse | Software Engineering & Web Technologies
+_______ HTML tag is used to define a hyperlink.
+(1) <link>
+(2) <url>
+(3) <href>
+(4) <a>
+= 4
+~ The anchor tag <a> makes a hyperlink, and its href attribute gives the target, e.g. <a href="page.html">Go</a>. <link> connects external resources such as stylesheets, and href is an attribute, not a tag.
+
+Q 166 | cse | Software Engineering & Web Technologies
+_______ CSS property controls the space inside an element's border.
+(1) margin
+(2) padding
+(3) border-spacing
+(4) spacing
+= 2
+~ In the CSS box model, padding is the space between the content and the border, inside the border. Margin is the space outside the border, and border-spacing applies only to table cells.
+
+Q 167 | cse | Software Engineering & Web Technologies
+JavaScript is mainly executed on the
+(1) Web server
+(2) Database server
+(3) Client browser
+(4) Mail server
+= 3
+~ JavaScript is mainly a client-side scripting language. The browser's JavaScript engine runs it to make pages interactive, although server-side runtimes such as Node.js also exist.
+
+Q 168 | cse | Software Engineering & Web Technologies
+Which JavaScript function displays a message in a pop-up message box?
+(1) print()
+(2) display()
+(3) message()
+(4) alert()
+= 4
+~ alert() is a built-in browser (window) method that opens a modal dialog showing the given message with an OK button; print() opens the print dialog and display()/message() are not standard functions.
+
+Q 169 | cse | Software Engineering & Web Technologies
+Which XML rule is mandatory?
+(1) Tags can be unclosed
+(2) Tags must be properly nested
+(3) Tags are case-insensitive
+(4) Multiple root elements allowed
+= 2
+~ A well-formed XML document must have properly nested (and closed) elements; XML tags are case-sensitive, every tag must be closed, and only one root element is allowed.
+
+Q 170 | cse | Software Engineering & Web Technologies
+In JSP, which tag is used to insert Java code directly into the page?
+(1) <jsp:include>
+(2) <%= %>
+(3) <% %>
+(4) <jsp:script>
+= 3
+~ The scriptlet tag <% ... %> holds arbitrary Java statements that run in the service method; <%= %> is an expression tag that only prints a value, and <jsp:include> includes another resource.
+
+Q 171 | cse | Software Engineering & Web Technologies
+Which symbol is used to declare a variable in PHP?
+(1) #
+(2) @
+(3) &
+(4) $
+= 4
+~ Every PHP variable name begins with the dollar sign, e.g. $count = 5; # starts a comment, @ suppresses errors and & makes a reference.
+
+Q 172 | cse | Software Engineering & Web Technologies
+The "A" in AJAX stands for
+(1) Application
+(2) Asynchronous
+(3) Automatic
+(4) Advanced
+= 2
+~ AJAX stands for Asynchronous JavaScript and XML: the page exchanges data with the server in the background without reloading the whole page.
+
+Q 173 | cse | DBMS & Computer Networks
+Which characteristic of Big Data refers to the speed at which data is generated and processed?
+(1) Volume
+(2) Velocity
+(3) Veracity
+(4) Variety
+= 2
+~ Of the V's of Big Data, Velocity is the rate at which data arrives and must be processed; Volume is size, Variety is the range of formats and Veracity is reliability.
+
+Q 174 | cse | DBMS & Computer Networks
+Which framework is widely used for distributed storage and processing of Big Data?
+(1) MySQL
+(2) Hadoop
+(3) Apache Tomcat
+(4) Bootstrap
+= 2
+~ Apache Hadoop stores data across a cluster with HDFS and processes it in parallel with MapReduce/YARN; MySQL is a relational DBMS, Tomcat a servlet container and Bootstrap a CSS framework.
+
+Q 175 | cse | Software Engineering & Web Technologies
+__________ cloud service model provides virtual machines and storage resources.
+(1) IaaS
+(2) PaaS
+(3) SaaS
+(4) DaaS
+= 1
+~ Infrastructure as a Service delivers raw computing infrastructure such as virtual machines, storage and networks; PaaS gives a development platform and SaaS gives ready-to-use applications.
+
+Q 176 | cse | DBMS & Computer Networks
+Data mining is mainly used to
+(1) Store raw data
+(2) Process transactions
+(3) Discover hidden patterns in data
+(4) Encrypt data
+= 3
+~ Data mining analyses large data sets to extract previously unknown, useful patterns, trends and relationships (knowledge discovery), not to store, transact or encrypt data.
+
+Q 177 | cse | DBMS & Computer Networks
+Which data mining technique is used to group similar data objects?
+(1) Classification
+(2) Clustering
+(3) Regression
+(4) Sorting
+= 2
+~ Clustering is unsupervised grouping of objects so that those in one cluster are similar to each other; classification assigns objects to predefined labelled classes and regression predicts numeric values.
+
+Q 178 | cse | Software Engineering & Web Technologies
+A __________ is a cloud computing environment dedicated to a single organization.
+(1) Public cloud
+(2) Private cloud
+(3) Hybrid cloud
+(4) Community cloud
+= 2
+~ A private cloud's infrastructure is used exclusively by one organization; a public cloud is shared by the general public, a community cloud by several organizations with common needs, and a hybrid cloud mixes these.
+
+Q 179 | cse | Software Engineering & Web Technologies
+__________ file contains the configuration details of an Android application.
+(1) MainActivity.java
+(2) build.gradle
+(3) layout.xml
+(4) AndroidManifest.xml
+= 4
+~ AndroidManifest.xml declares the app's package, components (activities, services, receivers, providers), permissions and other essential configuration that the Android system reads.
+
+Q 180 | cse | Software Engineering & Web Technologies
+Which component represents a single screen with a user interface?
+(1) Service
+(2) BroadcastReceiver
+(3) Activity
+(4) Intent
+= 3
+~ In Android an Activity is one screen with a user interface; a Service runs in the background without UI, a BroadcastReceiver reacts to broadcasts and an Intent is a message object.
+
+Q 181 | cse | Software Engineering & Web Technologies
+__________ class is used to send messages between Android components.
+(1) Message
+(2) Intent
+(3) Context
+(4) Bundle
+= 2
+~ An Intent is a messaging object used to request an action from another component, e.g. start an activity or service or deliver a broadcast; a Bundle only carries data inside it.
+
+Q 182 | cse | Software Engineering & Web Technologies
+Which database is commonly used in Android for local storage?
+(1) MySQL
+(2) MongoDB
+(3) Oracle
+(4) SQLite
+= 4
+~ Android has the lightweight, serverless SQLite database built in for storing structured data locally on the device.
+
+Q 183 | cse | Software Engineering & Web Technologies
+__________ component responds to system-wide broadcast messages.
+(1) BroadcastReceiver
+(2) ContentProvider
+(3) BroadcastService
+(4) ContentReceiver
+= 1
+~ A BroadcastReceiver listens for and responds to system-wide broadcast announcements such as battery low or boot completed; ContentProvider shares data, and the other two are not Android components.
+
+Q 184 | cse | Software Engineering & Web Technologies
+__________ file defines the user interface layout in Android.
+(1) Java file
+(2) XML layout file
+(3) Manifest file
+(4) Gradle file
+= 2
+~ Android UI layouts are declared in XML layout files under res/layout, which the activity inflates (e.g. setContentView(R.layout.activity_main)).
+
+Q 185 | cse | DBMS & Computer Networks
+Which component in IoT collects data from the physical environment?
+(1) Actuator
+(2) Sensor
+(3) Gateway
+(4) Server
+= 2
+~ A sensor measures physical quantities such as temperature or motion and converts them into data; an actuator does the reverse by acting on the environment.
+
+Q 186 | cse | DBMS & Computer Networks
+__________ protocol is commonly used in IoT for lightweight messaging.
+(1) HTTP
+(2) FTP
+(3) SMTP
+(4) MQTT
+= 4
+~ MQTT (Message Queuing Telemetry Transport) is a lightweight publish/subscribe messaging protocol with small headers, designed for low-bandwidth, constrained IoT devices.
+
+Q 187 | cse | DBMS & Computer Networks
+Which IoT layer handles data storage and analytics?
+(1) Application layer
+(2) Network layer
+(3) Perception layer
+(4) Physical layer
+= 1
+~ In the three-layer IoT model (perception, network, application), the perception layer senses and the network layer transmits, while the application layer stores, analyses and presents the data to users.
+
+Q 188 | cse | DBMS & Computer Networks
+Which protocol is widely used for constrained IoT devices and is based on UDP?
+(1) CoAP
+(2) FTP
+(3) TCP
+(4) XMPP
+= 1
+~ CoAP (Constrained Application Protocol) is a RESTful protocol for constrained nodes that runs over UDP; FTP and XMPP run over TCP, and TCP itself is not UDP-based.
+
+Q 189 | cse | DBMS & Computer Networks
+Which communication technology is commonly used for short-range IoT connectivity?
+(1) 4G LTE
+(2) Bluetooth
+(3) Satellite
+(4) Fiber optic
+= 2
+~ Bluetooth (especially Bluetooth Low Energy) is a short-range (about 10 m) low-power wireless technology widely used to connect IoT devices; 4G and satellite are long-range and fiber is wired.
+
+Q 190 | cse | DBMS & Computer Networks
+Which IoT application focuses on real-time patient monitoring?
+(1) Smart Home
+(2) Smart healthcare
+(3) Smart Cities
+(4) Smart Energy
+= 2
+~ Smart healthcare uses wearable and connected medical sensors to monitor patients' vital signs in real time and alert doctors remotely.
+
+Q 191 | cse | DBMS & Computer Networks
+In smart homes, IoT devices often communicate using which short-range protocol?
+(1) Zigbee
+(2) FTP
+(3) ICMP
+(4) SMTP
+= 1
+~ Zigbee (IEEE 802.15.4 based) is a low-power, short-range mesh networking protocol widely used for smart-home devices such as lights and sensors; the others are internet application or control protocols.
+
+Q 192 | cse | DBMS & Computer Networks
+An IoT connected irrigation system that adjusts water supply based on soil conditions primarily improves
+(1) Random water usage
+(2) Agricultural efficiency
+(3) Manual farming
+(4) Network bandwidth utilization
+= 2
+~ By supplying water only when soil-moisture sensors show it is needed, smart irrigation saves water and labour and improves crop yield, i.e. agricultural efficiency.
+
+Q 193 | cse | Programming & Data Structures
+Python is categorized as which type of programming language?
+(1) Compiled only
+(2) Interpreted high-level language
+(3) Assembly language
+(4) Markup language
+= 2
+~ Python is a high-level language whose programs are executed by an interpreter (compiled to bytecode and run by the Python virtual machine) rather than compiled ahead to machine code.
+
+Q 194 | cse | Programming & Data Structures
+Which of the following is a valid variable name in Python?
+(1) 2value
+(2) value-1
+(3) _value
+(4) value@
+= 3
+~ A Python identifier must start with a letter or underscore and contain only letters, digits and underscores, so _value is valid; 2value starts with a digit and - and @ are not allowed.
+
+Q 195 | cse | Programming & Data Structures
+How many times will this loop execute?
+for i in range(1,5):
+    print(i)
+(1) 5
+(2) 4
+(3) 3
+(4) Error
+= 2
+~ range(1,5) yields 1, 2, 3, 4 (the stop value 5 is excluded), so the body runs 5 − 1 = 4 times.
+
+Q 196 | cse | Programming & Data Structures
+__________ statement is used to exit a loop immediately.
+(1) skip
+(2) stop
+(3) break
+(4) continue
+= 3
+~ break terminates the innermost loop at once and control passes to the statement after the loop; continue only skips to the next iteration.
+
+Q 197 | cse | Programming & Data Structures
+Which data structure does not allow duplicate elements?
+(1) List
+(2) Tuple
+(3) Set
+(4) Dictionary
+= 3
+~ A Python set is an unordered collection of unique elements, so duplicates are discarded, e.g. {1,1,2} becomes {1,2}; lists and tuples allow repeats (dictionary values may repeat too).
+
+Q 198 | cse | Programming & Data Structures
+What is the output?
+L = [1,2,3]
+L.insert(1, 9)
+print(L)
+(1) [1,2,3,9]
+(2) [1,9,2,3]
+(3) [9,1,2,3]
+(4) Error
+= 2
+~ insert(i, x) puts x before the element currently at index i; inserting 9 at index 1 shifts 2 and 3 right, giving [1, 9, 2, 3].
+
+Q 199 | cse | Programming & Data Structures
+Which method reads one line at a time?
+(1) read()
+(2) readline()
+(3) line()
+(4) readall()
+= 2
+~ A file object's readline() returns the next single line (including the newline), whereas read() returns the whole remaining content and readlines() returns a list of all lines.
+
+Q 200 | cse | Programming & Data Structures
+Which statement is used to manually raise an exception in Python?
+(1) throw
+(2) error
+(3) except
+(4) raise
+= 4
+~ The raise statement throws an exception explicitly, e.g. raise ValueError("bad"); throw is Java/C++ syntax and except is used to catch exceptions.

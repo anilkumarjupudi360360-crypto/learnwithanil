@@ -2487,6 +2487,29 @@ NEW['rpsc-ras-prelims-2026.html'] = dict(   # Anil, 23 Dec 2026 (RPSC RAS added)
     ])
 ASOF_PAGE['rpsc-ras-prelims-2026.html'] = '23 December 2026'
 
+NEW['ap-ecet-2026.html'] = dict(   # Anil, 26 Dec 2026 (AP ECET added); facts from APSCHE's AP ECET 2026 pages on cets.apsche.ap.gov.in
+    exam='ap-ecet', board='APSCHE', site='cets.apsche.ap.gov.in', crumb='AP ECET 2026', faq_asof='26 December 2026',
+    title='AP ECET 2026 – Question Papers, Pattern & Preliminary Key | Learn with Anil',
+    desc='AP ECET 2026: the 23 April 2026 branch papers, APSCHE\'s preliminary key, the exam pattern and the result date.',
+    h1='AP ECET 2026: question papers and key',
+    lede='JNTU Anantapur held AP ECET 2026 for APSCHE on 23 April 2026 in two shifts; the master question papers with the preliminary key came out on 27 April 2026.',
+    pdf='https://cets.apsche.ap.gov.in/ECET/ECET/ECET_ExamPapersKeys.aspx', pdfname='APSCHE AP ECET 2026 exam papers and keys page',
+    sections=[
+      ('Exam pattern (engineering branches)', 'list', [
+        '200 multiple-choice questions for 200 marks in 3 hours.',
+        'Mathematics 50, Physics 25, Chemistry 25, branch subject 100.',
+        'No negative marking.']),
+      ('Key and result', 'list', [
+        'Master question papers with preliminary key: 27 April 2026 (objections until 29 April 2026).',
+        'Results: 7 May 2026. APSCHE did not publish a separate final key.']),
+    ],
+    faqs=[
+      ('Where is the AP ECET 2026 question paper?', 'On cets.apsche.ap.gov.in, as branch-wise master question papers with key.'),
+      ('Where can I practise AP ECET 2026 questions?', 'On Learn with Anil: CSE, ECE, EEE, Mechanical and Civil papers with APSCHE\'s answers and an explanation for each.'),
+    ])
+ASOF_PAGE['ap-ecet-2026.html'] = '26 December 2026'
+
+
 NEW['ap-icet-2026.html'] = dict(   # Anil, 26 Dec 2026 (AP ICET added); facts from APSCHE's AP ICET 2026 pages on cets.apsche.ap.gov.in
     exam='ap-icet', board='APSCHE', site='cets.apsche.ap.gov.in', crumb='AP ICET 2026', faq_asof='26 December 2026',
     title='AP ICET 2026 – Question Papers, Pattern & Preliminary Key | Learn with Anil',

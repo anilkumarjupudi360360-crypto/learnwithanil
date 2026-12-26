@@ -1525,6 +1525,14 @@
    "live": "rajasthan-rssb/"
   },
   {
+   "id": "ap-ecet",
+   "cat": "ap",
+   "b": "APSCHE",
+   "t": "AP ECET",
+   "n": "Engineering Common Entrance Test (diploma lateral entry)",
+   "live": "ap-ecet/"
+  },
+  {
    "id": "ap-icet",
    "cat": "ap",
    "b": "APSCHE",

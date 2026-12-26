@@ -1,0 +1,1804 @@
+# AP ECET 2026 (APSCHE, conducted by JNTU Anantapur), Mechanical Engineering, 23 April 2026, Shift 2: APSCHE's Master Question Paper with Preliminary Key (cets.apsche.ap.gov.in); the option marked correct there is the answer. Mathematics Q1-50, Physics Q51-75, Chemistry Q76-100 (the same for every branch of Shift 2), Mechanical Engineering Q101-200.
+
+Q 1 | mat | Algebra & Matrices
+If 3A + 4Bᵀ = [7 −10 17; 0 6 31] and 2B − 3Aᵀ = [−1 18; 4 −6; −5 −7], then B = ____
+(1) [1 3; −1 0; −2 −4]
+(2) [1 3; 1 0; 2 4]
+(3) [1 3; −1 0; 2 4]
+(4) [−1 −3; 1 0; 2 4]
+= 3
+~ Transposing the first equation gives 3Aᵀ + 4B = [7 0; −10 6; 17 31]; adding 2B − 3Aᵀ eliminates Aᵀ, so 6B = [6 18; −6 0; 12 24] and B = [1 3; −1 0; 2 4].
+
+Q 2 | mat | Algebra & Matrices
+If A and B are 4×4 matrices such that A² + B = A²B, then which of the following is correct?
+(1) AB = I
+(2) A²B = I
+(3) A²B = BA²
+(4) A² = I or B = I
+= 3
+~ A²B − A² − B = 0 can be written (A² − I)(B − I) = I, so (A² − I) and (B − I) are inverses and also commute: (B − I)(A² − I) = I, i.e. BA² = A² + B = A²B.
+
+Q 3 | mat | Algebra & Matrices
+If A is a matrix of order 3×3 and |adj(adj(adj A))| = 12⁴, then the value of |A⁻¹ adj A| = ____
+(1) 1
+(2) 12
+(3) 2√3
+(4) √6
+= 3
+~ For a 3×3 matrix |adj(adj(adj A))| = |A|^((n−1)³) = |A|⁸ = 12⁴, so |A| = √12 = 2√3; then |A⁻¹ adj A| = |A|⁻¹·|A|² = |A| = 2√3.
+
+Q 4 | mat | Algebra & Matrices
+If A is a 4×4 matrix and |2A| = 64, B = adj A, then |adj B| = ____
+(1) 2¹⁸
+(2) 2³⁶
+(3) 2⁶
+(4) 2⁹
+= 1
+~ |2A| = 2⁴|A| = 64 gives |A| = 4; |B| = |adj A| = |A|³ = 4³, and |adj B| = |B|³ = |A|⁹ = 4⁹ = 2¹⁸.
+
+Q 5 | mat | Algebra & Matrices
+For what value of λ, the system of equations x + 2y + λz = 0, x + 2y + z = 6, x + 2y + 3z = 10, has no solution. ____
+(1) 2
+(2) 3
+(3) 4
+(4) 5
+= 2
+~ From the last two equations z = 2 and x + 2y = 4; the first then needs 4 + 2λ = 0, so the system is consistent only for λ = −2 and has no solution for λ = 3 (the keyed value; strictly, 2, 4 and 5 also give no solution).
+
+Q 6 | mat | Algebra & Matrices
+If (42 − 19x)/((x² + 1)(x − 4)) = (Ax + B)/(x² + 1) + C/(x − 4), then B = ____
+(1) −11
+(2) 11
+(3) −2
+(4) 2
+= 1
+~ 42 − 19x = (Ax + B)(x − 4) + C(x² + 1); x = 4 gives 17C = −34 so C = −2, the x² terms give A = 2, and the constant term gives −4B − 2 = 42, so B = −11.
+
+Q 7 | mat | Algebra & Matrices
+If (x + 1)²/(x³ + x) = A/x + (Bx + C)/(x² + 1), then sin⁻¹(A/C) =
+(1) π/6
+(2) π/4
+(3) π/3
+(4) π/2
+= 1
+~ (x + 1)² = A(x² + 1) + (Bx + C)x; x = 0 gives A = 1, the x² terms give B = 0 and the x terms give C = 2, so sin⁻¹(1/2) = π/6.
+
+Q 8 | mat | Trigonometry & Complex Numbers
+If sin θ + cos θ = 1/5 and 0 ≤ θ < π then tan θ is ____
+(1) −4/3
+(2) 3/4
+(3) −3/4
+(4) 4/3
+= 1
+~ Squaring gives 2 sin θ cos θ = −24/25, so θ is in the second quadrant; sin θ and cos θ are roots of t² − t/5 − 12/25 = 0, giving sin θ = 4/5, cos θ = −3/5 and tan θ = −4/3.
+
+Q 9 | mat | Trigonometry & Complex Numbers
+If f(x) = sin⁶x + cos⁶x then the range of f(x) is ____
+(1) (1/4, 3/4)
+(2) [1/4, 3/4]
+(3) [1/4, 1]
+(4) [3/4, 1]
+= 3
+~ sin⁶x + cos⁶x = 1 − 3sin²x cos²x = 1 − (3/4)sin²2x, and sin²2x runs over [0, 1], so f(x) takes all values in [1/4, 1].
+
+Q 10 | mat | Trigonometry & Complex Numbers
+cos 20° + cos 80° − √3 cos 50° = ____
+(1) −1
+(2) 0
+(3) 1
+(4) √3
+= 2
+~ cos 20° + cos 80° = 2 cos 50° cos 30° = √3 cos 50°, so the expression equals 0.
+
+Q 11 | mat | Trigonometry & Complex Numbers
+If A = sin 45° + cos 45° and B = sin 44° + cos 44° then which of the following is TRUE
+(1) A > B
+(2) A < B
+(3) A = B
+(4) AB = 1
+= 1
+~ sin x + cos x = √2 sin(x + 45°), which reaches its maximum √2 at x = 45°; so A = √2 while B = √2 sin 89° is slightly smaller, giving A > B.
+
+Q 12 | mat | Trigonometry & Complex Numbers
+If A, B, C are angles of a triangle such that cot(A/2) = 3 tan(C/2) then sin A, sin B, sin C are in ____
+(1) Arithmetic Progression
+(2) Geometric Progression
+(3) Harmonic Progression
+(4) Arithmetic Geometric Progression
+= 1
+~ tan(A/2)tan(C/2) = (s − b)/s = 1/3 gives 2s = 3b, i.e. a + c = 2b; by the sine rule sin A + sin C = 2 sin B, so they are in AP.
+
+Q 13 | mat | Trigonometry & Complex Numbers
+In ΔABC, if sin A = sin²B and 2cos²A = 3cos²B then the triangle ABC is ____
+(1) equilateral
+(2) isosceles
+(3) obtuse angled
+(4) right angled
+= 3
+~ Writing cos² as 1 − sin² gives 2 − 2sin²A = 3 − 3 sin A, so sin A = 1/2 (sin A = 1 would force B = 90° too); then sin B = 1/√2, so A = 30° with B = 45° or 135°, and C is 105° or B is 135° — either way the triangle is obtuse.
+
+Q 14 | mat | Trigonometry & Complex Numbers
+sec 855° = ____
+(1) 1
+(2) √2
+(3) −√2
+(4) −1
+= 3
+~ 855° = 720° + 135°, so sec 855° = sec 135° = −sec 45° = −√2.
+
+Q 15 | mat | Trigonometry & Complex Numbers
+The number of solutions of sin x = x/10 is ____
+(1) 10
+(2) 3
+(3) 5
+(4) 7
+= 4
+~ Solutions need |x| ≤ 10 (about 3.18π); for x > 0 the line y = x/10 meets the sine curve once in (0, π) and twice in (2π, 3π), the same happens for x < 0 by symmetry, and x = 0 is a root, giving 3 + 3 + 1 = 7.
+
+Q 16 | mat | Trigonometry & Complex Numbers
+Which of the following is not the solution of the equation sin 5x = 16 sin⁵x (n ∈ Z)?
+(1) nπ + π/6
+(2) nπ − π/6
+(3) nπ
+(4) nπ + π/3
+= 4
+~ sin 5x = 16sin⁵x − 20sin³x + 5 sin x, so the equation reduces to 5 sin x(1 − 4sin²x) = 0, giving x = nπ or x = nπ ± π/6; nπ + π/3 is not a solution.
+
+Q 17 | mat | Trigonometry & Complex Numbers
+If π/2 ≤ θ ≤ 3π/4 then cos⁻¹((5/13) sin θ + (12/13) cos θ) = ____
+(1) θ − tan⁻¹(4/3)
+(2) θ + tan⁻¹(5/12)
+(3) θ + tan⁻¹(4/5)
+(4) θ − tan⁻¹(5/12)
+= 4
+~ With α = tan⁻¹(5/12) (cos α = 12/13, sin α = 5/13) the expression is cos(θ − α); since θ − α lies between about 67° and 112°, inside [0, π], cos⁻¹ returns θ − tan⁻¹(5/12).
+
+Q 18 | mat | Trigonometry & Complex Numbers
+If z is a complex number such that |z| + z = 3 + i, where i = √−1, then |z| = ____
+(1) 5/3
+(2) 5/4
+(3) √34/3
+(4) √41/4
+= 1
+~ Let z = x + iy; then y = 1 and √(x² + 1) = 3 − x, which gives x = 4/3, so |z| = 3 − 4/3 = 5/3.
+
+Q 19 | mat | Trigonometry & Complex Numbers
+In the complex plane, if the points A and B represent (1 + i) and (−1 + i) then the angle between OA and OB is
+(1) 3π/4
+(2) π
+(3) π/4
+(4) π/2
+= 4
+~ arg(1 + i) = π/4 and arg(−1 + i) = 3π/4, so the angle between OA and OB is π/2 (equivalently (−1 + i)/(1 + i) = i).
+
+Q 20 | mat | Analytical Geometry
+The largest distance from (−3, 2) to the circle x² + y² − 2x + 2y + 1 = 0 ____
+(1) 8
+(2) 4
+(3) 18
+(4) 6
+= 4
+~ The circle has centre (1, −1) and radius √(1 + 1 − 1) = 1; the point is √(16 + 9) = 5 from the centre, so the largest distance is 5 + 1 = 6.
+
+Q 21 | mat | Analytical Geometry
+If the line 3x − 2y + 6 = 0 meets x-axis and y-axis respectively at A and B, then the equation of the circle with radius AB and centre at A is ____
+(1) x² + y² + 4x + 9 = 0
+(2) x² + y² + 4x − 9 = 0
+(3) x² + y² + 4x + 4 = 0
+(4) x² + y² + 4x − 4 = 0
+= 2
+~ A = (−2, 0) and B = (0, 3), so AB² = 4 + 9 = 13 and the circle is (x + 2)² + y² = 13, i.e. x² + y² + 4x − 9 = 0.
+
+Q 22 | mat | Analytical Geometry
+The equation 16x² + y² + 8xy − 74x − 78y + 212 = 0 represents ____
+(1) a circle
+(2) a parabola
+(3) an ellipse
+(4) hyperbola
+= 2
+~ Here a = 16, b = 1, h = 4, so h² = ab and the second-degree terms form the perfect square (4x + y)²; as the determinant Δ is non-zero, the conic is a parabola.
+
+Q 23 | mat | Analytical Geometry
+The equation of major axis of the ellipse (x − 1)²/9 + (y − 6)²/4 = 1 is
+(1) y − 2 = 0
+(2) y = 6
+(3) x − 1 = 0
+(4) x = 9
+= 2
+~ The centre is (1, 6) and the larger denominator 9 is under the x-term, so the major axis is horizontal through the centre: y = 6.
+
+Q 24 | mat | Analytical Geometry
+The equation x²/(7 − k) + y²/(5 − k) = 1 represents a hyperbola if ____
+(1) 5 < k < 7
+(2) k > 5
+(3) k < 5 or k > 7
+(4) k ≠ 5, k ≠ 7
+= 1
+~ The curve is a hyperbola when the two denominators have opposite signs, i.e. (7 − k)(5 − k) < 0, which holds for 5 < k < 7.
+
+Q 25 | mat | Analytical Geometry
+The vertex of the parabola y = ax² + bx + c is ____
+(1) (b/2a, (b² − 4ac)/4a)
+(2) (b/2a, (4ac − b²)/4a)
+(3) (−b/2a, (b² − 4ac)/4a)
+(4) (−b/2a, (4ac − b²)/4a)
+= 4
+~ Completing the square, y = a(x + b/2a)² + (4ac − b²)/4a, so the vertex is (−b/2a, (4ac − b²)/4a).
+
+Q 26 | mat | Calculus
+lim (x→0) (|x|/x + x + 2) = ______
+(1) 0
+(2) 1
+(3) 2
+(4) does not exist
+= 4
+~ |x|/x equals +1 for x > 0 and −1 for x < 0, so the right-hand limit is 1 + 0 + 2 = 3 and the left-hand limit is −1 + 0 + 2 = 1. The one-sided limits differ, so the limit does not exist.
+
+Q 27 | mat | Calculus
+lim (x→0) (e^(x²) − cos x)/sin²x = ______
+(1) 3
+(2) 3/2
+(3) 5/4
+(4) 2
+= 2
+~ For small x, e^(x²) ≈ 1 + x² and cos x ≈ 1 − x²/2, so the numerator ≈ (3/2)x², while sin²x ≈ x². The limit is 3/2.
+
+Q 28 | mat | Calculus
+Which of the following functions have finite number of points of discontinuity?
+(1) tan x
+(2) x[x]
+(3) |x|/x
+(4) cot x
+= 3
+~ |x|/x is discontinuous only at x = 0, a single point. tan x and cot x are discontinuous at infinitely many points (odd multiples of π/2 and multiples of π), and x[x] jumps at every non-zero integer.
+
+Q 29 | mat | Calculus
+If (x/a)ⁿ + (y/b)ⁿ = 2, then dy/dx at (a, b) is ______
+(1) a/b
+(2) −a/b
+(3) b/a
+(4) −b/a
+= 4
+~ Differentiating: n xⁿ⁻¹/aⁿ + n yⁿ⁻¹ (dy/dx)/bⁿ = 0. At (a, b) this gives 1/a + (1/b)(dy/dx) = 0, so dy/dx = −b/a.
+
+Q 30 | mat | Calculus
+The set of all points of differentiability of the function f(x) = e^(−|x|) is
+(1) (0, ∞)
+(2) [0, ∞)
+(3) (−∞, ∞)
+(4) (−∞, ∞) − {0}
+= 4
+~ For x ≠ 0, f is e^(−x) or e^(x), both differentiable. At x = 0 the right derivative is −1 and the left derivative is +1, so f is not differentiable there; the set is ℝ − {0}.
+
+Q 31 | mat | Calculus
+If there is an error of 3/10 % in the volume of a sphere, then the percentage error in its radius is
+(1) 1/10
+(2) 2/10
+(3) 3/10
+(4) 3
+= 1
+~ V = (4/3)πr³ gives dV/V = 3 dr/r. So 3 × (percentage error in r) = 3/10 %, and the error in the radius is 1/10 %.
+
+Q 32 | mat | Calculus
+The value of p such that the line joining (0, 3), (5, −2) is a tangent to the curve y = p/(x + 1) is
+(1) 23
+(2) 4
+(3) 3
+(4) 1
+= 2
+~ The line is y = 3 − x (slope −1). On the curve, dy/dx = −p/(x + 1)² = −1 gives p = (x + 1)², so y = x + 1. Setting x + 1 = 3 − x gives x = 1, so p = (1 + 1)² = 4.
+
+Q 33 | mat | Calculus
+The interval in which f(x) = 2x² − log x increases is ______
+(1) (−1/2, 0)
+(2) (0, 1/2)
+(3) (−1/2, 1/2)
+(4) (1/2, ∞)
+= 4
+~ The domain is x > 0 and f′(x) = 4x − 1/x = (4x² − 1)/x. This is positive when 4x² > 1, i.e. x > 1/2, so f increases on (1/2, ∞).
+
+Q 34 | mat | Calculus
+The function y = xeˣ has ______
+(1) Minimum value at x = −1
+(2) Minimum value at x = 0
+(3) Maximum value at x = −1
+(4) Maximum value at x = 0
+= 1
+~ y′ = (1 + x)eˣ = 0 gives x = −1. y″ = (2 + x)eˣ equals e⁻¹ > 0 at x = −1, so the function has a minimum there.
+
+Q 35 | mat | Calculus
+A particle is moving in a straight line such that its distance at any time t is given by s = t⁴/4 − 2t³ + 4t² + 7, then its acceleration is minimum at t = ______
+(1) 1
+(2) 2
+(3) 1/2
+(4) 3/2
+= 2
+~ v = t³ − 6t² + 8t and a = 3t² − 12t + 8. da/dt = 6t − 12 = 0 at t = 2, and d²a/dt² = 6 > 0, so the acceleration is minimum at t = 2.
+
+Q 36 | mat | Calculus
+If ∫ dx/[(x + 100)√(x + 99)] = f(x) + c, then f(x) = ______
+(1) 2√(x + 100)
+(2) 3√(x + 100)
+(3) 2 tan⁻¹√(x + 99)
+(4) 2 tan⁻¹√(x + 100)
+= 3
+~ Put t = √(x + 99), so x + 100 = t² + 1 and dx = 2t dt. The integral becomes ∫ 2 dt/(t² + 1) = 2 tan⁻¹t, so f(x) = 2 tan⁻¹√(x + 99).
+
+Q 37 | mat | Calculus
+∫ (1 + cos 4x)/(cot x − tan x) dx = ______
+(1) (1/4) cos 4x + c
+(2) (1/8) cos 4x + c
+(3) −(1/4) cos 4x + c
+(4) −(1/8) cos 4x + c
+= 4
+~ 1 + cos 4x = 2cos²2x and cot x − tan x = cos 2x/(sin x cos x) = 2cos 2x/sin 2x. The integrand simplifies to sin 2x cos 2x = (1/2) sin 4x, whose integral is −(1/8) cos 4x + c.
+
+Q 38 | mat | Calculus
+If Iₙ = ∫ tⁿ/(1 + t²) dt, then I₆ + I₄ = ______
+(1) t³/3
+(2) t⁴/4
+(3) t⁵/5
+(4) t⁷/7
+= 3
+~ I₆ + I₄ = ∫ t⁴(t² + 1)/(1 + t²) dt = ∫ t⁴ dt = t⁵/5 (plus a constant).
+
+Q 39 | mat | Calculus
+∫ (x + 1)² eˣ dx = ______
+(1) xeˣ + c
+(2) x²eˣ + c
+(3) (x + 1)eˣ + c
+(4) (x² + 1)eˣ + c
+= 4
+~ (x + 1)² = (x² + 1) + 2x, which has the form f(x) + f′(x) with f(x) = x² + 1. Since ∫ eˣ[f(x) + f′(x)] dx = eˣ f(x) + c, the answer is (x² + 1)eˣ + c.
+
+Q 40 | mat | Calculus
+If ∫ (2x² + a²)/[x²(x² + a²)] dx = k/x + (1/a) tan⁻¹(x/a) + c, then k = ______
+(1) 0
+(2) −1
+(3) 1
+(4) 1/a
+= 2
+~ (2x² + a²)/[x²(x² + a²)] = 1/x² + 1/(x² + a²). Integrating gives −1/x + (1/a) tan⁻¹(x/a) + c, so k = −1.
+
+Q 41 | mat | Calculus
+If k ∫₀¹ x f(3x) dx = ∫₀³ t f(t) dt, then k = ______
+(1) 9
+(2) 3
+(3) 1/9
+(4) 1/3
+= 1
+~ In ∫₀³ t f(t) dt put t = 3x, so dt = 3 dx and the limits become 0 to 1. The integral becomes ∫₀¹ 3x f(3x)·3 dx = 9 ∫₀¹ x f(3x) dx, so k = 9.
+
+Q 42 | mat | Calculus
+∫ₐᵇ (|x − a| + |x − b|) dx = ______, (0 < a < b)
+(1) (b − a)²
+(2) (b − a)
+(3) (b + a)
+(4) (b + a)²
+= 1
+~ For a ≤ x ≤ b, |x − a| + |x − b| = (x − a) + (b − x) = b − a, a constant. Integrating a constant over an interval of length (b − a) gives (b − a)².
+
+Q 43 | mat | Calculus
+∫₀² [x²] dx = ______ (where [ ] denotes the greatest integer function)
+(1) 0
+(2) 5 − √2 − √3
+(3) 5 + √2 + √3
+(4) √2 + √3 + √5
+= 2
+~ [x²] equals 0 on [0, 1), 1 on [1, √2), 2 on [√2, √3) and 3 on [√3, 2). The integral is (√2 − 1) + 2(√3 − √2) + 3(2 − √3) = 5 − √2 − √3.
+
+Q 44 | mat | Differential Equations & Laplace Transforms
+If the order and degree of the differential equation (d⁴y/dx⁴ + d²y/dx²)^(5/2) = 10 d²y/dx² are p and q respectively, then p + q =
+(1) 9
+(2) 6
+(3) 7
+(4) 10
+= 1
+~ Squaring removes the fractional power: (d⁴y/dx⁴ + d²y/dx²)⁵ = 100 (d²y/dx²)². The highest derivative is d⁴y/dx⁴ (order p = 4), and its power is 5 (degree q = 5), so p + q = 9.
+
+Q 45 | mat | Differential Equations & Laplace Transforms
+The differential equation of the family of concentric circles with Centre at the origin is
+(1) x = y dy/dx
+(2) dy/dx = y/x
+(3) x dx + y dx = 0
+(4) x dy + y dx = 0
+= 3
+~ The family is x² + y² = r². Differentiating gives 2x dx + 2y dy = 0, i.e. x dx + y dy = 0. The keyed option is printed as "x dx + y dx = 0", which appears to be a misprint of this equation.
+
+Q 46 | mat | Differential Equations & Laplace Transforms
+dy/dx = xy + x + y + 1 has the solution
+(1) log(y + 1) = x² + x + c
+(2) log(y + 1) = x + c
+(3) log(y + 1) = −x + c
+(4) log(y + 1) = x²/2 + x + c
+= 4
+~ The right side factors as (x + 1)(y + 1), so dy/(y + 1) = (x + 1) dx. Integrating gives log(y + 1) = x²/2 + x + c.
+
+Q 47 | mat | Differential Equations & Laplace Transforms
+The general solution of (y dx − x dy)/y² = 0 represents a family of
+(1) Straight lines passing through the origin
+(2) Circles
+(3) parabolas
+(4) Hyperbolas
+= 1
+~ (y dx − x dy)/y² = d(x/y), so x/y = c, i.e. x = cy. These are straight lines through the origin.
+
+Q 48 | mat | Differential Equations & Laplace Transforms
+Which of the following is an integrating factor for the differential equation x cos x dy/dx + (x sin x + cos x) y = 1?
+(1) x cos x
+(2) x sin x
+(3) x sec x
+(4) x cosec x
+= 3
+~ Dividing by x cos x gives dy/dx + (tan x + 1/x) y = 1/(x cos x). Here ∫P dx = log sec x + log x, so the integrating factor is e^(∫P dx) = x sec x.
+
+Q 49 | mat | Differential Equations & Laplace Transforms
+The equation of the curve passing through the origin and satisfying the differential equation dy/dx = (x − y)² is ______
+(1) e^(2x)(1 − x + y) = 1 + x − y
+(2) e^(2x)(1 + x − y) = 1 − x + y
+(3) e^(2x)(1 + x + y) = 1 − x + y
+(4) e^(2x)(1 − x + y) = −(1 + x + y)
+= 1
+~ Put u = x − y, so du/dx = 1 − u² and du/(1 − u²) = dx, giving (1/2) log[(1 + u)/(1 − u)] = x + c. The curve passes through (0, 0), so c = 0 and (1 + u)/(1 − u) = e^(2x), i.e. e^(2x)(1 − x + y) = 1 + x − y.
+
+Q 50 | mat | Differential Equations & Laplace Transforms
+If the solution y(x) of the given differential equation (eʸ + 1) cos x dx + eʸ sin x dy = 0 passes through the point (π/2, 0), then the value of e^(y(π/6)) is
+(1) 2
+(2) 3
+(3) e²
+(4) e⁻³
+= 2
+~ Separating variables: eʸ dy/(eʸ + 1) = −cot x dx, so log(eʸ + 1) + log sin x = constant, i.e. (eʸ + 1) sin x = C. At (π/2, 0), C = 2. At x = π/6, (eʸ + 1)(1/2) = 2, so eʸ = 3.
+
+Q 51 | phy | Mechanics & Properties of Matter
+If F is the force, S is the displacement and V is the velocity of the particle, the dimensions of the ratio FS/V² will be
+(1) M⁰LT⁰
+(2) M¹L⁰T⁰
+(3) M⁰L⁰T
+(4) M⁰L⁰T⁰
+= 2
+~ FS is work with dimensions ML²T⁻², and V² has dimensions L²T⁻². Dividing gives ML²T⁻²/L²T⁻² = M, i.e. M¹L⁰T⁰ (FS/V² has the form of a mass, like 2KE/v²).
+
+Q 52 | phy | Mechanics & Properties of Matter
+Among the following, unit less quantity is
+(1) Velocity gradient
+(2) Pressure gradient
+(3) Displacement gradient
+(4) Force gradient
+= 3
+~ A gradient is a change per unit length. Displacement gradient = displacement/length = m/m, so it has no unit. Velocity gradient has unit s⁻¹, pressure gradient Pa m⁻¹ and force gradient N m⁻¹.
+
+Q 53 | phy | Mechanics & Properties of Matter
+If the component of one vector in the direction of another vector is zero, then those two vectors are
+(1) parallel to each other
+(2) perpendicular to each other
+(3) opposite to each other
+(4) coplanar vectors
+= 2
+~ The component of A along B is A cos θ. It is zero (for non-zero A) only when cos θ = 0, i.e. θ = 90°, so the vectors are perpendicular.
+
+Q 54 | phy | Mechanics & Properties of Matter
+If the resultant of two vectors is equal to either of vectors, the angle between them is
+(1) 30°
+(2) 60°
+(3) 90°
+(4) 120°
+= 4
+~ With both vectors of magnitude A and resultant also A: A² = A² + A² + 2A² cos θ, so cos θ = −1/2 and θ = 120°.
+
+Q 55 | phy | Mechanics & Properties of Matter
+The angle made by the vector (2î + 2ĵ) with X-axis is
+(1) 45°
+(2) 60°
+(3) 90°
+(4) 120°
+= 1
+~ tan θ = y-component/x-component = 2/2 = 1, so θ = 45° with the X-axis.
+
+Q 56 | phy | Mechanics & Properties of Matter
+The length of a vector (3î + ĵ + 2k̂) in XY plane is
+(1) √14
+(2) 2
+(3) √10
+(4) √5
+= 3
+~ The projection on the XY plane keeps only the x and y components, 3î + ĵ, whose length is √(3² + 1²) = √10. (√14 would be the full length including the z-component.)
+
+Q 57 | phy | Mechanics & Properties of Matter
+A stone projected up with a velocity 'u' reaches two points A and B at a distance 'h' with velocities u/2 and u/3. The maximum height reached by the stone is
+(1) 9h/5
+(2) 27h/4
+(3) 36h/27
+(4) 36h/5
+= 4
+~ From v² = u² − 2gy: height of A = (u²/2g)(1 − 1/4) = (3/4)H and height of B = (u²/2g)(1 − 1/9) = (8/9)H, where H = u²/2g. Their separation h = (8/9 − 3/4)H = (5/36)H, so H = 36h/5.
+
+Q 58 | phy | Mechanics & Properties of Matter
+A ball is thrown at a speed of 20 m s⁻¹ at an angle of 30° with the horizontal. The maximum height reached by the ball is (g = 10 m s⁻²)
+(1) 2 m
+(2) 3 m
+(3) 4 m
+(4) 5 m
+= 4
+~ H = u² sin²θ / 2g = (400 × 1/4)/(2 × 10) = 100/20 = 5 m.
+
+Q 59 | phy | Mechanics & Properties of Matter
+A body of mass 2 kg is moving with a constant acceleration of (2î + 3ĵ − k̂) m s⁻². If the displacement made by the body is (3î − ĵ + 2k̂) m then the work done is
+(1) 2 J
+(2) 10 J
+(3) 12 J
+(4) 22 J
+= 1
+~ Force F = ma = (4î + 6ĵ − 2k̂) N. Work W = F·s = 4×3 + 6×(−1) + (−2)×2 = 12 − 6 − 4 = 2 J.
+
+Q 60 | phy | Mechanics & Properties of Matter
+The average power generated by a 90 kg mountain climber who climbs a summit of height 600 m in 90 minutes is (g = 10 m s⁻²)
+(1) 100 W
+(2) 25 W
+(3) 200 W
+(4) 50 W
+= 1
+~ Work done = mgh = 90 × 10 × 600 = 5.4 × 10⁵ J, and time = 90 × 60 = 5400 s. Average power = 5.4 × 10⁵ / 5400 = 100 W.
+
+Q 61 | phy | Mechanics & Properties of Matter
+A body of mass 16 kg explodes into two pieces of masses 4 kg and 12 kg. The velocity of the 12 kg mass is 4 m s⁻¹. The kinetic energy of the second piece is
+(1) 96 J
+(2) 144 J
+(3) 192 J
+(4) 288 J
+= 4
+~ The body was at rest, so momentum is conserved: 4v = 12 × 4 gives v = 12 m s⁻¹ for the 4 kg piece. Its KE = ½ × 4 × 12² = 288 J (the 12 kg piece has only 96 J).
+
+Q 62 | phy | Mechanics & Properties of Matter
+Two bodies of masses of 1 g and 4 g are moving with equal kinetic energies. The ratio of the magnitudes of their linear momenta is
+(1) 4 : 1
+(2) √2 : 1
+(3) 1 : 2
+(4) 1 : 16
+= 3
+~ p = √(2mK), so with equal K the momentum varies as √m. p₁ : p₂ = √1 : √4 = 1 : 2.
+
+Q 63 | phy | Waves, Sound & Optics
+A sound absorber attenuates the sound level by 20 dB. The intensity decreases by a factor of
+(1) 10
+(2) 100
+(3) 1000
+(4) 10000
+= 2
+~ A change in level ΔL = 10 log₁₀(I₁/I₂). With ΔL = 20 dB, log₁₀(I₁/I₂) = 2, so the intensity falls by a factor of 10² = 100.
+
+Q 64 | phy | Waves, Sound & Optics
+A source of sound is moving towards a wall with a speed of 20 m s⁻¹. The frequency of the sound produced by the source is 400 Hz. If the speed of the sound is 340 m s⁻¹, the beat frequency heard by a person standing near the wall is
+(1) 0 Hz
+(2) 2 Hz
+(3) 5 Hz
+(4) 10 Hz
+= 1
+~ The person near the wall receives the direct sound at 400 × 340/(340 − 20) = 425 Hz, and the wall receives (and reflects unchanged) exactly the same 425 Hz. Both sounds have the same frequency, so the beat frequency is 0 Hz.
+
+Q 65 | phy | Waves, Sound & Optics
+A person standing between two parallel hills fires a gun. He hears the first echo after 1.5 s and second echo after 2.5 s. If the speed of sound is 332 m s⁻¹, the distance between the hills is
+(1) 654 m
+(2) 664 m
+(3) 674 m
+(4) 684 m
+= 2
+~ Distance to the nearer hill = 332 × 1.5/2 = 249 m and to the farther hill = 332 × 2.5/2 = 415 m. The hills are 249 + 415 = 664 m apart.
+
+Q 66 | phy | Waves, Sound & Optics
+The velocity of sound in air is 330 m s⁻¹. To increase the apparent frequency of the sound by 50 %, the source should move towards the stationary observer with a velocity equal to
+(1) 330 m s⁻¹
+(2) 220 m s⁻¹
+(3) 165 m s⁻¹
+(4) 110 m s⁻¹
+= 4
+~ For a source approaching a stationary observer, f' = f v/(v − vs). Setting f' = 1.5f gives v − vs = 330/1.5 = 220, so vs = 110 m s⁻¹.
+
+Q 67 | phy | Waves, Sound & Optics
+If the total absorption of a hall is doubled, the reverberation time will
+(1) Double
+(2) Become half
+(3) Remain same
+(4) Become four times
+= 2
+~ By Sabine's formula T = 0.161 V/A, the reverberation time is inversely proportional to the total absorption A. Doubling A halves T.
+
+Q 68 | phy | Heat & Thermodynamics
+The volume V of an enclosure contains a mixture of gases like 16 g of oxygen, 28 g of nitrogen and 44 g of carbon dioxide at absolute temperature T. The pressure of the mixture of gases is (R is universal gas constant)
+(1) 3RT/V
+(2) 4RT/V
+(3) 5RT/2V
+(4) 88RT/V
+= 3
+~ Moles: O₂ = 16/32 = 0.5, N₂ = 28/28 = 1, CO₂ = 44/44 = 1, total 2.5 mol. By Dalton's law P = nRT/V = 2.5RT/V = 5RT/2V.
+
+Q 69 | phy | Heat & Thermodynamics
+Certain quantity of heat is supplied to a monoatomic ideal gas which expands at constant pressure. The percentage of heat that goes into work done by the gas is
+(1) 20%
+(2) 40%
+(3) 60%
+(4) 80%
+= 2
+~ At constant pressure Q = nCpΔT and W = nRΔT, so W/Q = R/Cp. For a monoatomic gas Cp = 5R/2, giving W/Q = 2/5 = 40%.
+
+Q 70 | phy | Heat & Thermodynamics
+The wrong statement among the following is
+(1) During free expansion, temperature of ideal gas does not change
+(2) During free expansion, temperature of real gas decreases
+(3) During free expansion of real gas temperature does not change
+(4) Free expansion is conducted in adiabatic manner
+= 3
+~ Free expansion is adiabatic with no work done, so internal energy stays constant. For an ideal gas that means no temperature change, but a real gas does work against intermolecular attraction and usually cools, so saying its temperature does not change is wrong.
+
+Q 71 | phy | Heat & Thermodynamics
+A monoatomic ideal gas, initially at temperature T₁ is enclosed in a cylinder fitted with a frictionless piston. The gas is allowed to expand adiabatically to a temperature T₂ by releasing the piston suddenly. If L₁ and L₂ are the lengths of the gas column, before and after the expansion, then the value of T₁/T₂ will be
+(1) (L₁/L₂)^(2/3)
+(2) (L₂/L₁)^(2/3)
+(3) L₂/L₁
+(4) L₁/L₂
+= 2
+~ For an adiabatic process TV^(γ−1) is constant, and γ − 1 = 2/3 for a monoatomic gas. Since V is proportional to L, T₁L₁^(2/3) = T₂L₂^(2/3), so T₁/T₂ = (L₂/L₁)^(2/3).
+
+Q 72 | phy | Heat & Thermodynamics
+A gas behaves more closely as an ideal gas at
+(1) Low pressure and low temperature
+(2) Low pressure and high temperature
+(3) High pressure and low temperature
+(4) High pressure and high temperature
+= 2
+~ At low pressure the molecules are far apart, so their own volume is negligible, and at high temperature their kinetic energy outweighs intermolecular attraction. These are the assumptions of an ideal gas.
+
+Q 73 | phy | Electricity, Magnetism & Modern Physics
+If the maximum kinetic energy of emitted photo electrons from a metal is 0.9 eV and work function is 2.2 eV then the energy and wavelength of incident radiation are
+(1) 3.1 eV, 4000 Å
+(2) 2.2 eV, 2000 Å
+(3) 2.2 eV, 4000 Å
+(4) 3.1 eV, 2000 Å
+= 1
+~ By Einstein's equation, photon energy E = W + KEmax = 2.2 + 0.9 = 3.1 eV. Wavelength λ = 12400/E (Å, with E in eV) = 12400/3.1 = 4000 Å.
+
+Q 74 | phy | Waves, Sound & Optics
+The core of an optical fibre is surrounded by
+(1) Cladding
+(2) Plastic jacket
+(3) Air
+(4) Metal sheath
+= 1
+~ The core is directly surrounded by the cladding, which has a slightly lower refractive index so that light is kept in the core by total internal reflection. The protective jacket goes over the cladding.
+
+Q 75 | phy | Electricity, Magnetism & Modern Physics
+The favourable condition for superconducting state of a matter is
+(1) A weak electron-phonon interaction
+(2) A strong electron-phonon interaction
+(3) A strong phonon-phonon interaction
+(4) A weak phonon-phonon interaction
+= 2
+~ In BCS theory, electrons form Cooper pairs through an attraction carried by lattice vibrations (phonons). A strong electron–phonon interaction makes this pairing easier and so favours superconductivity.
+
+Q 76 | che | Atomic Structure & Bonding
+In which of the following, the number of unpaired electrons is maximum?
+(1) P³⁻ (Z=15)
+(2) S (Z=16)
+(3) Cl (Z=17)
+(4) Al³⁺ (Z=13)
+= 2
+~ P³⁻ (3p⁶) and Al³⁺ (1s²2s²2p⁶) have no unpaired electrons and Cl (3p⁵) has one, while S (3s²3p⁴) has two unpaired electrons in its 3p orbitals by Hund's rule, the maximum.
+
+Q 77 | che | Atomic Structure & Bonding
+The n, l values possible for a sublevel with seven degenerate orbitals are respectively (where n, l represent the symbols of principal and azimuthal quantum numbers respectively)
+(1) 4, 3
+(2) 3, 4
+(3) 5, 1
+(4) 6, 2
+= 1
+~ A sublevel has 2l + 1 orbitals, so seven orbitals means l = 3 (an f sublevel); since l can be at most n − 1, n must be at least 4, so (4, 3) is the valid pair.
+
+Q 78 | che | Atomic Structure & Bonding
+The number of electrons with magnetic quantum number mₗ = 0 in chloride ion is (Cl (Z=17))
+(1) 6
+(2) 8
+(3) 10
+(4) 18
+= 3
+~ Cl⁻ has 18 electrons: 1s² 2s² 2p⁶ 3s² 3p⁶; all s electrons (1s², 2s², 3s² = 6) have mₗ = 0, and each full p subshell has one mₗ = 0 orbital holding 2 electrons (2p and 3p give 4), so the total is 6 + 4 = 10.
+
+Q 79 | che | Atomic Structure & Bonding
+Atomic numbers of four elements A, B, C and D are (Z−1), (Z+2), Z and (Z+1), respectively. If Z = 9, the type of bonding between A and B is (where Z = atomic number of element)
+(1) Dative bond
+(2) Polar covalent bond
+(3) Electrovalent bond
+(4) Non polar covalent bond
+= 3
+~ With Z = 9, A has Z = 8 (oxygen, a non-metal) and B has Z = 11 (sodium, an alkali metal); Na transfers electrons to O, so the bond between them is ionic (electrovalent), as in Na₂O.
+
+Q 80 | che | Atomic Structure & Bonding
+Identify the molecule in which central atom is not obeying the octet rule.
+(1) H₂O
+(2) PCl₃
+(3) BF₃
+(4) NH₃
+= 3
+~ In BF₃ boron forms three bonds and has only 6 electrons in its valence shell (an incomplete octet), whereas O in H₂O, P in PCl₃ and N in NH₃ each have 8 electrons counting lone pairs.
+
+Q 81 | che | Solutions, Acids & Electrochemistry
+The mass of Na₂CO₃ (in g) (M.wt = 106) present in 1.0 L of 0.05 M solution is
+(1) 0.53
+(2) 53.0
+(3) 26.5
+(4) 5.30
+= 4
+~ Moles = molarity × volume = 0.05 × 1.0 = 0.05 mol, and mass = 0.05 × 106 = 5.30 g.
+
+Q 82 | che | Solutions, Acids & Electrochemistry
+A gaseous mixture contains 14 g of N₂, 8.0 g of O₂ and 8.0 g of H₂. Total number of molecules present in the mixture is (N_A = Avogadro number) (At.wt: H=1, N=14, O=16)
+(1) 2.75 N_A
+(2) 3.75 N_A
+(3) 4.75 N_A
+(4) 1.50 N_A
+= 3
+~ Moles: N₂ = 14/28 = 0.5, O₂ = 8/32 = 0.25, H₂ = 8/2 = 4.0; total = 4.75 mol, so the mixture contains 4.75 N_A molecules.
+
+Q 83 | che | Solutions, Acids & Electrochemistry
+The ratio of equivalent weights of HNO₃ and H₂SO₄ is
+(1) 9:5
+(2) 6:5
+(3) 7:9
+(4) 9:7
+= 4
+~ HNO₃ is monobasic, so its equivalent weight is 63/1 = 63; H₂SO₄ is dibasic, so its equivalent weight is 98/2 = 49; 63 : 49 = 9 : 7.
+
+Q 84 | che | Solutions, Acids & Electrochemistry
+Which of the following cannot act as a buffer?
+(1) NH₄OH + NH₄Cl
+(2) CH₃COOH + CH₃COONa
+(3) H₂CO₃ + Na₂CO₃
+(4) HCl + NaCl
+= 4
+~ A buffer needs a weak acid or weak base with its salt; HCl is a strong acid and NaCl a neutral salt of a strong acid and strong base, so the mixture cannot resist pH changes.
+
+Q 85 | che | Solutions, Acids & Electrochemistry
+200 mL of 0.1 M NaOH is allowed to react completely with 100 mL of 0.1 M HCl and the solution is diluted to 1.0 L by adding water. The pH of the mixture is
+(1) 3
+(2) 11
+(3) 2
+(4) 12
+= 4
+~ NaOH = 0.2 × 0.1 = 0.02 mol and HCl = 0.1 × 0.1 = 0.01 mol, leaving 0.01 mol OH⁻ in 1.0 L; [OH⁻] = 10⁻² M, so pOH = 2 and pH = 14 − 2 = 12.
+
+Q 86 | che | Solutions, Acids & Electrochemistry
+Which of the following is an example of non-electrolyte?
+(1) CH₃COONa
+(2) NaCl
+(3) NaOH
+(4) C₂H₅OH
+= 4
+~ Ethanol is a covalent compound that dissolves as neutral molecules without producing ions, so its solution does not conduct electricity; the other three are ionic and dissociate into ions.
+
+Q 87 | che | Solutions, Acids & Electrochemistry
+In a galvanic cell, electrons flow from
+(1) anode to cathode through the solution
+(2) cathode to anode through the solution
+(3) anode to cathode through the external circuit
+(4) cathode to anode through the external circuit
+= 3
+~ Oxidation at the anode releases electrons, which travel through the external wire to the cathode where reduction takes place; inside the solution, charge is carried by ions, not electrons.
+
+Q 88 | che | Solutions, Acids & Electrochemistry
+Saturated solution of KNO₃ is used to make salt bridge because
+(1) Velocity of K⁺ is greater than NO₃⁻
+(2) Velocity of NO₃⁻ is greater than K⁺
+(3) Velocity of K⁺ approximately equal to NO₃⁻
+(4) KNO₃ is highly soluble in water
+= 3
+~ An electrolyte for a salt bridge should have cation and anion with nearly equal ionic mobilities, so that they migrate at similar rates and the liquid-junction potential is minimised; K⁺ and NO₃⁻ have nearly equal mobilities.
+
+Q 89 | che | Water, Corrosion & Polymers
+A 2 kg water sample contains 408 mg of CaSO₄ (M.wt = 136). The hardness in terms of CaCO₃ equivalents (in ppm) is
+(1) 100
+(2) 136
+(3) 150
+(4) 204
+= 3
+~ CaSO₄ = 408 mg in 2 kg = 204 mg/kg = 204 ppm; converting to CaCO₃ equivalents, 204 × 100/136 = 150 ppm.
+
+Q 90 | che | Water, Corrosion & Polymers
+Which of following is responsible for temporary hardness of water?
+(1) NaHCO₃
+(2) Ca(HCO₃)₂
+(3) NaHSO₄
+(4) CaCl₂
+= 2
+~ Temporary hardness comes from the bicarbonates of calcium and magnesium, which decompose on boiling to insoluble carbonates; CaCl₂ gives permanent hardness, and sodium salts cause no hardness.
+
+Q 91 | che | Water, Corrosion & Polymers
+Demineralised water can be obtained by using
+(1) Clark's method
+(2) Permutit method
+(3) Calgon's method
+(4) Ion exchange resin method
+= 4
+~ Passing water through cation-exchange (H⁺) and anion-exchange (OH⁻) resins removes all dissolved cations and anions, giving demineralised (deionised) water; the other methods only remove or mask hardness.
+
+Q 92 | che | Water, Corrosion & Polymers
+Which of the following is considered as high corrosive resistant material?
+(1) Cast iron
+(2) Stainless steel
+(3) Zinc
+(4) Mild steel
+= 2
+~ Stainless steel contains chromium (and often nickel), which forms a thin protective, self-healing chromium oxide film, so it resists corrosion far better than cast iron, mild steel or zinc.
+
+Q 93 | che | Water, Corrosion & Polymers
+The wrong statement about corrosion is
+(1) Corrosion involves oxidation
+(2) Hydrated ferric oxide is called rust
+(3) Lesser the potential difference between the two metals, greater will be the corrosion of anodic metal
+(4) Coating of zinc on iron is an example of anodic coating
+= 3
+~ In galvanic corrosion, the greater the potential difference between two metals, the faster the anodic metal corrodes; statement 3 says the opposite, so it is wrong, while the other three statements are correct.
+
+Q 94 | che | Water, Corrosion & Polymers
+An example for condensation polymer is
+(1) Neoprene rubber
+(2) Natural rubber
+(3) Urea-formaldehyde resin
+(4) Polytetrafluoroethylene
+= 3
+~ Urea-formaldehyde resin forms when urea and formaldehyde join with loss of water molecules, which is condensation polymerisation; neoprene, natural rubber and PTFE are addition polymers.
+
+Q 95 | che | Water, Corrosion & Polymers
+Buna-S is a polymer of monomers X and Y. If X is CH₂=CH–CH=CH₂, then what is Y?
+(1) C₆H₅–CHO (benzaldehyde)
+(2) C₆H₅–CH=CH₂ (styrene)
+(3) C₆H₅–C(CH₃)=CH₂ (α-methylstyrene)
+(4) C₆H₅–OH (phenol)
+= 2
+~ Buna-S (styrene-butadiene rubber) is a copolymer of 1,3-butadiene (Bu), polymerised with sodium (Na), and styrene (S), so Y is styrene, C₆H₅–CH=CH₂.
+
+Q 96 | che | Water, Corrosion & Polymers
+Which of the following is an elastomer?
+(1) Neoprene
+(2) Polyvinyl chloride
+(3) Bakelite
+(4) Teflon
+= 1
+~ Neoprene (polychloroprene) is a synthetic rubber that can be stretched and returns to shape, so it is an elastomer; PVC and Teflon are thermoplastics and Bakelite is a thermosetting resin.
+
+Q 97 | che | Water, Corrosion & Polymers
+The monomer of Teflon is
+(1) F₂C=CF(Cl)
+(2) F₂C=CCl₂
+(3) F₂C=C(Br)Cl
+(4) F₂C=CF₂
+= 4
+~ Teflon is polytetrafluoroethylene (PTFE), made by addition polymerisation of tetrafluoroethylene, F₂C=CF₂.
+
+Q 98 | che | Fuels, Environment & Engineering Materials
+The major component of biogas is
+(1) CH₄
+(2) CO
+(3) N₂
+(4) NH₃
+= 1
+~ Biogas from anaerobic digestion of organic waste is mainly methane (roughly 55–65%), with carbon dioxide as the next largest part.
+
+Q 99 | che | Fuels, Environment & Engineering Materials
+Ageing of skin, cataract and skin cancer are the result of
+(1) Acid rain
+(2) Green-house effect
+(3) Depletion of O₃ layer
+(4) CO pollution
+= 3
+~ Thinning of the stratospheric ozone layer lets more harmful UV radiation reach the earth, which causes skin ageing, cataracts and skin cancer.
+
+Q 100 | che | Fuels, Environment & Engineering Materials
+Which of the following is not a green-house effect gas?
+(1) N₂O
+(2) CH₄
+(3) CO₂
+(4) N₂
+= 4
+~ N₂O, CH₄ and CO₂ absorb infrared radiation and trap heat, but N₂ is a symmetric diatomic molecule that does not absorb IR, so it is not a greenhouse gas.
+
+Q 101 | mec | Manufacturing Technology
+In carpentry (wood working), the chisel with curved blade for cutting concave shapes or carving is called ________
+(1) Firmer
+(2) Mortise
+(3) Gouge
+(4) Paring
+= 3
+~ A gouge is a chisel whose blade is curved (U- or V-shaped) in cross-section, so it scoops out hollows and is used for carving concave shapes; firmer, mortise and paring chisels all have flat blades.
+
+Q 102 | mec | Manufacturing Technology
+In metal working, the hammer used for riveting and shaping metal is known as ________ hammer.
+(1) Sledge
+(2) Ball-peen
+(3) Claw
+(4) Rubber
+= 2
+~ The ball-peen hammer has a flat face and a rounded (ball) peen; the ball end is used to spread and close rivet heads and to peen or shape metal, which makes it the standard fitter's hammer.
+
+Q 103 | mec | Manufacturing Technology
+Sheet metal worker's anvil, the stake used to make straight sharp bends, for folding and bending edges is called:
+(1) Hollow mandrel stake
+(2) Hatchet stake
+(3) Blow-horn stake
+(4) Double seaming stake
+= 2
+~ The hatchet stake has a sharp, straight horizontal edge like a hatchet blade, over which sheet is folded to make sharp straight bends and turn edges; mandrel and blow-horn stakes are for curved work and the double seaming stake for seams.
+
+Q 104 | mec | Manufacturing Technology
+Which type of force is applied through a die in forging operation?
+(1) Compressive force
+(2) Tensile force
+(3) Shear force
+(4) Drawing force.
+= 1
+~ Forging shapes hot or cold metal by squeezing or hammering it between dies, so the die applies a compressive force that makes the metal flow plastically into shape.
+
+Q 105 | mec | Manufacturing Technology
+In sand moulding, the top flask is known as: ________
+(1) Cope
+(2) Drag
+(3) Cheek
+(4) Riddle
+= 1
+~ In a moulding box the upper part is the cope and the lower part is the drag; a cheek is an intermediate part in three-part flasks, and a riddle is a sieve for sand.
+
+Q 106 | mec | Manufacturing Technology
+The property of a moulding sand that allows the gasses and steam to pass through (escape from) the mould is:
+(1) Adhesiveness
+(2) Cohesiveness
+(3) Collapsibility
+(4) Permeability
+= 4
+~ Permeability (porosity) of moulding sand is its ability to let gases and steam generated during pouring escape through the sand; low permeability causes blow holes in the casting.
+
+Q 107 | mec | Manufacturing Technology
+The defect of a casting due to mis-alignment of the two halves of the mould, is called:
+(1) Shift
+(2) Scab
+(3) Cold shut
+(4) Hot tears
+= 1
+~ A mould shift (mismatch) occurs when the cope and drag are not correctly aligned, so the casting is displaced at the parting line; scab, cold shut and hot tears have other causes.
+
+Q 108 | mec | Machine Design & Drawing
+Which of the following is NOT a type of section used in machine drawing.
+(1) Full section
+(2) Half section
+(3) Revolved section
+(4) Oblong section
+= 4
+~ Standard sectional views include full, half, offset, broken (partial), revolved and removed sections; there is no "oblong section" in machine drawing practice.
+
+Q 109 | mec | Machine Design & Drawing
+With respect to limits, fits, and tolerances of components, the difference between the maximum limit of size (dimension) and minimum limit of size (dimension) is called:
+(1) Allowance
+(2) Tolerance
+(3) Interference
+(4) Interchangeability
+= 2
+~ Tolerance is the permissible variation in a dimension, equal to upper limit minus lower limit; allowance is the intentional difference between mating parts (e.g. minimum hole minus maximum shaft).
+
+Q 110 | mec | Manufacturing Technology
+Which of the following gauge is used for checking the clearance or gap between two components.
+(1) Plug gauge
+(2) Ring gauge
+(3) Snap Gauge
+(4) Feeler Gauge
+= 4
+~ A feeler gauge is a set of thin steel leaves of known thickness inserted into a gap to measure clearance (e.g. valve tappet clearance); plug, ring and snap gauges check holes and shafts.
+
+Q 111 | mec | Manufacturing Technology
+In Oxy-acetylene gas welding, which flame consists of three zones: a bright inner zone, a white feather and outer blue envelope.
+(1) Neutral
+(2) Carburizing
+(3) Oxidizing
+(4) Hissing
+= 2
+~ With excess acetylene the carburizing (reducing) flame shows three zones: a bright inner cone, an intermediate whitish acetylene feather and an outer bluish envelope; the neutral flame has only the inner cone and outer envelope.
+
+Q 112 | mec | Manufacturing Technology
+The welding process, where the arc is hidden under a blanket of granular flux, used for high speed deep penetration welding is called ________ welding.
+(1) Submerged Arc
+(2) Thermite
+(3) Plasma Arc
+(4) Metal Inert Gas
+= 1
+~ In submerged arc welding the arc burns beneath a layer of granular flux, so it is not visible; it allows high currents, deep penetration and high welding speeds on thick plates.
+
+Q 113 | mec | Manufacturing Technology
+The welding defect caused by trapped gasses, forming bubbles in the molten weld pool that solidify into small pores or cavities, is called ________.
+(1) Spatter
+(2) Undercut
+(3) Slag inclusions
+(4) Porosity
+= 4
+~ Porosity is the presence of gas pores or cavities in the weld metal, formed when gases dissolved or trapped in the molten pool cannot escape before solidification.
+
+Q 114 | mec | Manufacturing Technology
+Which of the following Lathe operation is NOT a metal cutting operation.
+(1) Facing
+(2) Knurling
+(3) Turning
+(4) Grooving
+= 2
+~ Knurling presses a hardened patterned wheel into the rotating work to form a diamond or straight pattern by plastic deformation, without removing chips; facing, turning and grooving remove metal.
+
+Q 115 | mec | Manufacturing Technology
+The most common point angle (angle between the cutting edges) for a standard general-purpose twist drill bit is ________.
+(1) 90°
+(2) 118°
+(3) 155°
+(4) 32°
+= 2
+~ A standard twist drill for general work such as mild steel is ground with a point angle of 118° (59° each side of the axis).
+
+Q 116 | mec | Manufacturing Technology
+In a shaping process, the cutting tool moves in ________ path.
+(1) a parabolic
+(2) an elliptical
+(3) a circular
+(4) a straight line
+= 4
+~ In a shaper the single-point tool fixed to the ram reciprocates, cutting during the forward stroke along a straight line while the work is fed sideways between strokes.
+
+Q 117 | mec | Manufacturing Technology
+In up-milling operation, the chip thickness is ________ at the beginning of the cut and it reaches to the ________ when the cut terminates.
+(1) minimum, minimum
+(2) maximum, maximum
+(3) minimum, maximum
+(4) maximum, minimum
+= 3
+~ In up (conventional) milling the cutter rotates against the feed, so each tooth enters with zero (minimum) chip thickness and the chip thickens to its maximum as the tooth leaves the cut.
+
+Q 118 | mec | Manufacturing Technology
+In jigs & fixtures, which of the following clamp is considered as "quick acting" clamp.
+(1) Screw clamp
+(2) Bridge clamp
+(3) Strap clamp
+(4) Cam-operated clamp
+= 4
+~ A cam-operated clamp locks or releases the work with a fraction of a turn of the cam lever, so it acts much faster than screw-tightened screw, bridge or strap clamps.
+
+Q 119 | mec | Manufacturing Technology
+In which of the unconventional machining process, mechanical material removal process using high velocity gas and abrasive particles.
+(1) Abrasive jet machining
+(2) Electric discharge machining
+(3) Ultrasonic machining
+(4) Electro chemical machining
+= 1
+~ Abrasive jet machining directs a high-velocity stream of gas (air, CO₂ or N₂) carrying fine abrasive particles at the work, removing material by mechanical erosion; USM uses an abrasive slurry and a vibrating tool, EDM and ECM are electrical/chemical.
+
+Q 120 | mec | Manufacturing Technology
+Electroplating works on the principle of ________
+(1) Electrolysis
+(2) Oxidation
+(3) Reduction
+(4) Nitriding
+= 1
+~ Electroplating passes direct current through an electrolyte with the work as cathode, so metal ions are deposited on it by electrolysis (Faraday's laws).
+
+Q 121 | mec | Manufacturing Technology
+With reference to the part programme on CNC lathe, code M09 refers to:
+(1) Spindle stop
+(2) Coolant off
+(3) Tool Change
+(4) Optional stop
+= 2
+~ In standard M-codes, M08 switches the coolant on and M09 switches it off; spindle stop is M05, tool change M06 and optional stop M01.
+
+Q 122 | mec | Manufacturing Technology
+Which is NOT a robot configuration system.
+(1) Cartesian
+(2) Cylindrical
+(3) Polar
+(4) Conical
+= 4
+~ Basic robot configurations are Cartesian (rectangular), cylindrical, polar (spherical) and jointed-arm (articulated, including SCARA); "conical" is not one of them.
+
+Q 123 | mec | Manufacturing Technology
+Which of the following is NOT a type of flexible manufacturing system (FMS) layout.
+(1) Closed loop
+(2) Ladder
+(3) Open field
+(4) Stepped
+= 4
+~ FMS layouts are classified as in-line (progressive), loop, ladder, open-field and robot-centred cell; a "stepped" layout is not one of them.
+
+Q 124 | mec | Manufacturing Technology
+In the rapid prototyping process of fused deposition method (FDM), the raw material used is in the form of ________.
+(1) Sheet
+(2) Wire or Filament
+(3) Powder
+(4) Molten material
+= 2
+~ FDM feeds a thermoplastic filament (wire) through a heated nozzle that melts and extrudes it layer by layer; sheets are used in LOM and powders in SLS.
+
+Q 125 | mec | Engineering Mechanics & Strength of Materials
+The mechanical property of a material to resist surface indentation, scratching or abrasion is known as ________.
+(1) Fatigue
+(2) Hardness
+(3) Creep
+(4) Toughness
+= 2
+~ Hardness is the resistance of a material to indentation, scratching, abrasion and wear, measured by Brinell, Rockwell or Vickers tests; toughness is energy absorption before fracture.
+
+Q 126 | mec | Manufacturing Technology
+Which of the following is a non-destructive testing method?
+(1) Impact
+(2) Torsion
+(3) Ultrasonic
+(4) Tensile
+= 3
+~ Ultrasonic testing sends high-frequency sound waves into a part and detects internal flaws from the reflections without damaging it; impact, torsion and tensile tests break or deform the specimen.
+
+Q 127 | mec | Manufacturing Technology
+The percentage of carbon by weight in Grey Cast Iron is in the range of ________.
+(1) 0.25% to 0.75%
+(2) 1.25% to 1.75%
+(3) 2.50% to 4.00%
+(4) 5.00% to 8.00%
+= 3
+~ Cast irons contain more than about 2% carbon; grey cast iron typically has about 2.5–4% carbon with silicon, much of it present as graphite flakes.
+
+Q 128 | mec | Manufacturing Technology
+In iron-carbon iron diagram, the percentage of carbon at the eutectic point is ________
+(1) 2.46
+(2) 3.04
+(3) 3.43
+(4) 4.30
+= 4
+~ On the Fe–Fe₃C diagram the eutectic (liquid → austenite + cementite, ledeburite) occurs at about 4.3% carbon and 1147 °C; the eutectoid point is at 0.8% carbon.
+
+Q 129 | mec | Manufacturing Technology
+The process of reheating the hardened steel to a predetermined temperature (below critical point), holding at this temperature for some time and then cooling to room temperature, usually in still air, is known as ________.
+(1) Annealing
+(2) Normalizing
+(3) Tempering
+(4) Nitriding
+= 3
+~ Tempering reheats hardened (martensitic) steel to a temperature below the lower critical point, holds and cools it, relieving stresses and reducing brittleness while improving toughness.
+
+Q 130 | mec | Manufacturing Technology
+Which of the following is NOT a copper alloy.
+(1) Brass
+(2) Bronze
+(3) Nickel silver
+(4) Duralumin
+= 4
+~ Brass (Cu–Zn), bronze (Cu–Sn) and nickel silver (Cu–Zn–Ni) are copper based, whereas duralumin is an aluminium alloy containing only about 4% copper.
+
+Q 131 | mec | Engineering Mechanics & Strength of Materials
+If the X-component of a force of 50 N is 30N, then the Y-component of the force is
+(1) 20 N
+(2) 30 N
+(3) 40 N
+(4) 10 N
+= 3
+~ The rectangular components satisfy F² = Fx² + Fy², so Fy = √(50² − 30²) = √(2500 − 900) = √1600 = 40 N.
+
+Q 132 | mec | Engineering Mechanics & Strength of Materials
+The relationship between the three elastic constants is
+(Where E = Modulus of Elasticity, G = Modulus of Rigidity and K = Bulk modulus.)
+(1) 9/E = 1/K + 3/G
+(2) 3/E = 9/K + 1/G
+(3) 1/E = 9/K + 3/G
+(4) 9/E = 3/K + 1/G
+= 1
+~ From E = 9KG/(3K + G), dividing gives 1/E = (3K + G)/(9KG) = 1/(3G) + 1/(9K), i.e. 9/E = 3/G + 1/K.
+
+Q 133 | mec | Engineering Mechanics & Strength of Materials
+The bending moment diagram of a cantilever beam carrying a concentrated load at its free end is a ________
+(1) Right angle triangle
+(2) Square
+(3) Parabola
+(4) Ellipse
+= 1
+~ For a point load W at the free end, M = W·x varies linearly from zero at the free end to WL at the fixed end, so the BMD is a right-angled triangle.
+
+Q 134 | mec | Engineering Mechanics & Strength of Materials
+If the span (length) of a simply supported beam is doubled, then the deflection under a concentrated load at the centre will increase by ________ times.
+(1) Two
+(2) Four
+(3) Eight
+(4) Sixteen
+= 3
+~ Central deflection is δ = WL³/(48EI), so it varies as L³; doubling L gives 2³ = 8 times the deflection.
+
+Q 135 | mec | Engineering Mechanics & Strength of Materials
+If a circular shaft of radius R is subjected to torsion T, then the relationship between shear stress developed (τ), modulus of rigidity (G), angle of twist (θ) and length of the shaft (L) is
+(1) τ/L = Gθ/R
+(2) τ/R = Gθ/L
+(3) τ/L = G/(Rθ)
+(4) τ/R = G/(Lθ)
+= 2
+~ The torsion equation is T/J = τ/R = Gθ/L, so the shear stress at radius R divided by R equals Gθ/L.
+
+Q 136 | mec | Machine Design & Drawing
+The length of a flat belt required for a cross belt drive in terms of centre distance between pulleys C, diameters of pulleys D and d is ______.
+(1) π(D + d)/2 + 2C + (D + d)²/(4C)
+(2) π(D − d)/2 + 2C + (D + d)²/(4C)
+(3) π(D + d)/2 + 2C + (D − d)²/(4C)
+(4) π(D − d)/2 + 2C + (D − d)²/(4C)
+= 1
+~ For a cross belt, L = π(D + d)/2 + 2C + (D + d)²/(4C); the (D − d)² term belongs to an open belt drive.
+
+Q 137 | mec | Machine Design & Drawing
+The gear train used in the differential gear of an automobile is ______ gear train.
+(1) Simple
+(2) Compound
+(3) Reverted
+(4) Epicyclic
+= 4
+~ In an automobile differential the bevel pinions revolve with the cage around the axis of the sun (side) gears, which makes it an epicyclic gear train; this lets the two rear wheels turn at different speeds on a turn.
+
+Q 138 | mec | Machine Design & Drawing
+If the maximum and minimum speeds of a flywheel are 410 rpm and 390 rpm respectively, then the coefficient of fluctuation of speed is ______.
+(1) 0.01
+(2) 0.05
+(3) 0.02
+(4) 0.04
+= 2
+~ Mean speed N = (410 + 390)/2 = 400 rpm, so Cs = (N₁ − N₂)/N = (410 − 390)/400 = 20/400 = 0.05.
+
+Q 139 | mec | Machine Design & Drawing
+Which of the following centrifugal governors is a spring loaded governor?
+(1) Watt
+(2) Porter
+(3) Proell
+(4) Hartnell
+= 4
+~ The Hartnell governor controls the sleeve with a compressed spring, whereas Watt, Porter and Proell governors are pendulum or dead-weight (gravity) loaded types.
+
+Q 140 | mec | Machine Design & Drawing
+In a cam and follower motion, the follower has a constant acceleration when it moves with ______ motion.
+(1) Involute
+(2) Parabolic
+(3) Simple Harmonic
+(4) Cycloidal
+= 2
+~ In uniform acceleration and retardation motion the displacement varies as the square of time (a parabola), so parabolic follower motion has constant acceleration; SHM and cycloidal motions have varying acceleration.
+
+Q 141 | mec | Machine Design & Drawing
+In riveted joints, the difference between the centre of one rivet to the centre of the adjacent rivet in the same row is called ______.
+(1) Margin
+(2) Back Pitch
+(3) Pitch
+(4) Diagonal Pitch
+= 3
+~ Pitch is the centre-to-centre distance of adjacent rivets in the same row; back pitch is between adjacent rows, diagonal pitch is between rivets in adjacent rows, and margin is from a rivet centre to the plate edge.
+
+Q 142 | mec | Machine Design & Drawing
+The designation of screw thread M 24 × 2 means:
+(1) Metric thread of 24 mm outside diameter and 2 mm pitch.
+(2) Metric thread of 24 mm core diameter and 2 mm pitch.
+(3) Metric thread of 24 mm pitch diameter and 2 mm lead.
+(4) Cross sectional area of the thread is 48 mm².
+= 1
+~ In ISO metric designation, M stands for metric thread, the first number is the nominal (major/outside) diameter in mm and the number after × is the pitch in mm (fine pitch here).
+
+Q 143 | mec | Machine Design & Drawing
+In a fillet weld, the ratio of throat to leg of the weld is ______.
+(1) 0.5
+(2) 0.707
+(3) 1.0
+(4) 1.414
+= 2
+~ For a 45° fillet weld the throat is the perpendicular from the root to the hypotenuse, t = s·sin 45° = 0.707 s, so throat/leg = 0.707.
+
+Q 144 | mec | Machine Design & Drawing
+When the gear is required to slide on the shaft, then the type of key used is ______.
+(1) Saddle Key
+(2) Feather Key
+(3) Woodruff Key
+(4) Round Key
+= 2
+~ A feather key is fixed to one member and allows the hub (such as a gear) to slide axially along the shaft while still transmitting torque.
+
+Q 145 | mec | Machine Design & Drawing
+For a sliding contact bearing, if Z = absolute viscosity of the lubricant in kg/m-s, N = journal speed in r.p.m. and p = bearing pressure in N/mm², then the bearing characteristic number is ______.
+(1) ZN/p
+(2) Zp/N
+(3) pN/Z
+(4) Z/(Np)
+= 1
+~ The bearing characteristic number (bearing modulus) is ZN/p, the dimensionless group that governs the coefficient of friction in a journal bearing.
+
+Q 146 | mec | Machine Design & Drawing
+When a closely coiled helical compression spring is subjected to an axial compressive load, then the type of stress induced in the spring wire is ______.
+(1) Tensile stress
+(2) Compressive stress
+(3) Shear stress
+(4) Residual stress
+= 3
+~ In a close-coiled helical spring the axial load produces a twisting moment WD/2 on the wire, so the wire is mainly under torsional shear stress, τ = 8WD/(πd³) (times Wahl's factor).
+
+Q 147 | mec | Thermal Engineering & Fluid Mechanics
+Which of the following is an extensive property of a thermodynamic system?
+(1) Volume
+(2) Pressure
+(3) Temperature
+(4) Density
+= 1
+~ An extensive property depends on the mass of the system; volume doubles when the mass doubles, while pressure, temperature and density are intensive.
+
+Q 148 | mec | Thermal Engineering & Fluid Mechanics
+Measurement of temperature is based on which law of thermodynamics?
+(1) First law
+(2) Second law
+(3) Third law
+(4) Zeroth law
+= 4
+~ The zeroth law says two bodies each in thermal equilibrium with a third are in equilibrium with each other, which is the basis of using a thermometer to measure temperature.
+
+Q 149 | mec | Thermal Engineering & Fluid Mechanics
+In the polytropic process equation pvⁿ = Constant, where p = pressure, v = volume and n = polytropic index. If n = 0, then the process is termed as ______ process.
+(1) Constant volume
+(2) Constant pressure
+(3) Constant Temperature
+(4) Adiabatic
+= 2
+~ With n = 0, pv⁰ = p = constant, which is a constant pressure (isobaric) process; n = 1 is isothermal, n = γ is adiabatic and n = ∞ is constant volume.
+
+Q 150 | mec | Thermal Engineering & Fluid Mechanics
+An air standard diesel cycle consists of ______.
+(1) Two isometric, one constant pressure and one constant volume processes
+(2) Two isometric and two isothermal processes
+(3) Two isometric and two constant pressure processes
+(4) Two isometric and two constant volume processes
+= 1
+~ The diesel cycle has two reversible adiabatic (isentropic) processes, heat addition at constant pressure and heat rejection at constant volume; "isometric" in the options is evidently meant as isentropic, which makes option (1) the correct description.
+
+Q 151 | mec | Thermal Engineering & Fluid Mechanics
+The working cycle in a four stroke diesel engine is completed in ______ revolutions of the crank shaft.
+(1) Half
+(2) One
+(3) Two
+(4) Four
+= 3
+~ A four-stroke engine needs four piston strokes (suction, compression, power, exhaust), and each revolution gives two strokes, so one cycle takes two crankshaft revolutions.
+
+Q 152 | mec | Thermal Engineering & Fluid Mechanics
+An IC engine at full load delivers 180 kW brake power. The frictional power of the engine is 10 kW. The mechanical efficiency of the engine at half full load is
+(1) 90 %
+(2) 80 %
+(3) 70 %
+(4) 60 %
+= 1
+~ Friction power is taken as constant, so at half load BP = 90 kW and IP = 90 + 10 = 100 kW, giving ηm = 90/100 = 90 %.
+
+Q 153 | mec | Thermal Engineering & Fluid Mechanics
+Which of the following is NOT an absorption type dynamometer (used to measure power)?
+(1) Prony brake
+(2) Rope brake
+(3) Hydraulic
+(4) Torsion
+= 4
+~ Prony brake, rope brake and hydraulic dynamometers absorb the power as friction or fluid heat, while a torsion dynamometer measures the twist of the shaft and transmits the power, so it is a transmission type.
+
+Q 154 | mec | Thermal Engineering & Fluid Mechanics
+In a two stage reciprocating air compressor, the suction pressure is 1.5 bar and delivery pressure is 54 bar with a perfect intercooler. If both stages follow the same polytropic process, then the intermediate pressure will be equal to ______.
+(1) 6 bar
+(2) 9 bar
+(3) 12 bar
+(4) 24 bar
+= 2
+~ For minimum work with perfect intercooling the intermediate pressure is p₂ = √(p₁p₃) = √(1.5 × 54) = √81 = 9 bar.
+
+Q 155 | mec | Thermal Engineering & Fluid Mechanics
+The main function of a diffuser in a centrifugal air compressor is to convert ______ energy into ______ energy.
+(1) Potential, Kinetic
+(2) Pressure, Potential
+(3) Heat, Kinetic
+(4) Kinetic, Pressure
+= 4
+~ Air leaves the impeller at high velocity; the diffuser's widening passages slow it down and convert this kinetic energy into a rise in pressure.
+
+Q 156 | mec | Thermal Engineering & Fluid Mechanics
+A closed cycle gas turbine works on ______ thermodynamic cycle.
+(1) Carnot
+(2) Brayton
+(3) Dual
+(4) Rankine
+= 2
+~ Gas turbines, open or closed, work on the Brayton (Joule) cycle: isentropic compression, constant-pressure heat addition, isentropic expansion and constant-pressure heat rejection.
+
+Q 157 | mec | Thermal Engineering & Fluid Mechanics
+Which of the following is NOT a jet propulsion system?
+(1) Turbo – jet
+(2) Ram – jet
+(3) Turbo – prop
+(4) Water – jet
+= 4
+~ Turbo-jet, ram-jet and turbo-prop are air-breathing gas turbine jet propulsion systems studied under jet propulsion, while a water jet is not among them.
+
+Q 158 | mec | Thermal Engineering & Fluid Mechanics
+In fluid flows, Newton's law of viscosity is given by the relation: ______
+(Where τ = shear stress in fluid flow; μ = coefficient of dynamic viscosity of fluid; and du/dy = rate of shear deformation or velocity gradient in fluid.)
+(1) τ = √μ (du/dy)
+(2) τ = μ (du/dy)
+(3) τ = μ² (du/dy)
+(4) τ = (1/μ)(du/dy)
+= 2
+~ Newton's law of viscosity states that shear stress is directly proportional to the velocity gradient, the constant being the dynamic viscosity: τ = μ du/dy.
+
+Q 159 | mec | Engineering Mechanics & Strength of Materials
+Bulk modulus of elasticity is the ratio of ______
+(1) Tensile stress to tensile strain
+(2) Compressive stress to compressive strain
+(3) Compressive stress to volumetric strain
+(4) Tensile stress to volumetric strain
+= 3
+~ Bulk modulus K is the ratio of the uniform (direct compressive) stress applied on all faces to the resulting volumetric strain, K = p/(δV/V).
+
+Q 160 | mec | Thermal Engineering & Fluid Mechanics
+For a uniform fluid flow, the stream and velocity potential lines intersect each other at an ______ angle at all points of intersection.
+(1) Zero
+(2) Acute
+(3) Obtuse
+(4) Orthogonal
+= 4
+~ Streamlines and equipotential lines form a flow net in which the product of their slopes is −1, so they always cross at right angles (orthogonally).
+
+Q 161 | mec | Thermal Engineering & Fluid Mechanics
+In a fluid flow, both the static pressure as well as stagnation pressure can be measured using a device known as ______.
+(1) Pitot static tube
+(2) Orifice meter
+(3) Venturi meter
+(4) Rotameter
+= 1
+~ A Pitot-static tube has a front opening facing the flow that senses stagnation pressure and side holes that sense static pressure; their difference gives the velocity.
+
+Q 162 | mec | Thermal Engineering & Fluid Mechanics
+In flow through pipes, for a circular cross-section pipe of diameter 60 mm, the hydraulic depth is given by:
+(1) 5 mm
+(2) 10 mm
+(3) 15 mm
+(4) 20 mm
+= 3
+~ Hydraulic mean depth = area/wetted perimeter = (πD²/4)/(πD) = D/4 = 60/4 = 15 mm.
+
+Q 163 | mec | Thermal Engineering & Fluid Mechanics
+The force exerted by a jet of water on a stationary inclined plate in the direction of jet is:
+(The plate is inclined 'θ' degrees with the horizontal. ρ = density of water, a = nozzle cross sectional area, and v = velocity of jet.)
+(1) ρ a v² sin θ
+(2) ρ a v sin² θ
+(3) ρ a v sin θ
+(4) ρ a v² sin² θ
+= 4
+~ The normal force on the plate is Fn = ρav·v sin θ = ρav² sin θ; its component along the jet direction is Fn sin θ = ρav² sin²θ.
+
+Q 164 | mec | Thermal Engineering & Fluid Mechanics
+If the mechanical efficiency and hydraulic efficiency of a Pelton wheel are 80 % and 70 % respectively, then the overall efficiency is ______.
+(1) 52 %
+(2) 56 %
+(3) 68 %
+(4) 75 %
+= 2
+~ Overall efficiency = hydraulic efficiency × mechanical efficiency = 0.70 × 0.80 = 0.56, i.e. 56 %.
+
+Q 165 | mec | Thermal Engineering & Fluid Mechanics
+In a Francis turbine, water enters the runner ______ and leaves ______
+(1) Radially, Axially
+(2) Axially, Radially
+(3) Radially, Radially
+(4) Axially, Axially
+= 1
+~ The modern Francis turbine is a mixed-flow reaction turbine: water enters the runner radially inward and is discharged axially into the draft tube.
+
+Q 166 | mec | Thermal Engineering & Fluid Mechanics
+In a reciprocating pump, air vessels are used to ______
+(1) Obtain uniform flow rate
+(2) Reduce suction head
+(3) Increase delivery head
+(4) Decrease water pressure
+= 1
+~ Air vessels fitted near the cylinder on the suction and delivery pipes store and release water so that the flow in the pipes is nearly uniform, reducing acceleration head and saving work.
+
+Q 167 | mec | Thermal Engineering & Fluid Mechanics
+Dryness fraction of a steam which has 4 kg of water in suspension with 36 kg of steam is
+(1) 0.95
+(2) 0.90
+(3) 0.865
+(4) 0.8
+= 2
+~ Dryness fraction x = mass of dry steam/(mass of dry steam + mass of water) = 36/(36 + 4) = 36/40 = 0.90.
+
+Q 168 | mec | Thermal Engineering & Fluid Mechanics
+In temperature (on Y-axis) and entropy (on X-axis) diagram for steam, an isothermal process is represented by a
+(1) Horizontal line
+(2) Vertical line
+(3) Upward inclined line (from left to right)
+(4) curved line
+= 1
+~ On a T–s diagram temperature is the vertical coordinate, so a process at constant temperature keeps the same height while entropy changes, giving a horizontal line. An isentropic process would be the vertical line.
+
+Q 169 | mec | Thermal Engineering & Fluid Mechanics
+Which of the following steam boiler is a water tube boiler.
+(1) Babcock and Wilcox
+(2) Cochran
+(3) Lancashire
+(4) Locomotive
+= 1
+~ In the Babcock and Wilcox boiler, water flows inside the tubes and the hot flue gases pass over them, so it is a water tube boiler. Cochran, Lancashire and Locomotive boilers are fire tube boilers, where the hot gases pass through the tubes.
+
+Q 170 | mec | Thermal Engineering & Fluid Mechanics
+Which of the following is a steam boiler accessory.
+(1) Feed check valve
+(2) Blow-off cock
+(3) Water level indicator
+(4) Air preheater
+= 4
+~ Accessories are fitted to raise a boiler's efficiency. Examples are the economiser, superheater, air preheater and feed pump. The feed check valve, blow-off cock and water level indicator are mountings, which are needed for safe control of the boiler.
+
+Q 171 | mec | Thermal Engineering & Fluid Mechanics
+With respect to steam turbine, which of the following is NOT a governing method.
+(1) Throttle
+(2) Nozzle
+(3) By-pass
+(4) Condenser
+= 4
+~ Steam turbines are governed by throttle governing, nozzle control governing and by-pass governing. A condenser takes in the exhaust steam and is not a way of governing the turbine.
+
+Q 172 | mec | Thermal Engineering & Fluid Mechanics
+If α = steam nozzle angle, then the maximum blade efficiency for Parson's reaction steam turbine is given by:
+(1) cos α/(1 + cos α)
+(2) 2 cos α/(1 + cos α)
+(3) 2 cos²α/(1 + cos²α)
+(4) (1 + cos²α)/(2 cos²α)
+= 3
+~ For a 50% reaction (Parsons) stage with symmetric blading, blade efficiency is highest when the speed ratio u/V₁ equals cos α. At that ratio the efficiency is η_max = 2cos²α/(1 + cos²α).
+
+Q 173 | mec | Thermal Engineering & Fluid Mechanics
+For which of the following steam turbine, the degree of reaction is 50 %.
+(1) Parson's reaction turbine
+(2) Curtis Impulse turbine
+(3) Rateau Impulse turbine
+(4) De-Laval steam turbine
+= 1
+~ In a Parsons reaction turbine the fixed and moving blades have the same shape, so the enthalpy drop is split equally between them and the degree of reaction is 50%. Impulse turbines such as the De-Laval, Curtis and Rateau have a degree of reaction of about zero.
+
+Q 174 | mec | Thermal Engineering & Fluid Mechanics
+A steam nozzle is defined as a passage of varying cross section, through which ______ energy of steam is converted into ______ energy.
+(1) Potential, Kinetic
+(2) Kinetic, Heat
+(3) Heat, Kinetic
+(4) Heat, Potential
+= 3
+~ As steam expands through a nozzle its enthalpy (heat energy) drops, and that drop becomes kinetic energy in the form of a high-velocity jet.
+
+Q 175 | mec | Thermal Engineering & Fluid Mechanics
+The isentropic expansion of steam flowing through the nozzle, is approximately given by an equation pvⁿ = Constant. Where p = pressure, v = velocity and n = index. For the steam initially dry saturated at inlet, the value of n is ______.
+(1) 1.0
+(2) 1.135
+(3) 1.3
+(4) 1.4
+= 2
+~ For isentropic expansion, n is about 1.135 when the steam starts dry saturated and about 1.3 when it starts superheated. Here v is really the specific volume, even though the question calls it velocity.
+
+Q 176 | mec | Thermal Engineering & Fluid Mechanics
+An air pump used in steam condensers, is having a piston with conical head is ______
+(1) Edward's pump
+(2) Rotary pump
+(3) Steam jet air pump
+(4) Water jet pump
+= 1
+~ The Edwards air pump is a reciprocating pump. Its piston has a conical head, and the condensate and air flow into the space below it through ports in the cylinder wall.
+
+Q 177 | mec | Thermal Engineering & Fluid Mechanics
+Air refrigeration cycle works on ______ cycle.
+(1) Carnot
+(2) Rankine
+(3) Bell-Coleman
+(4) Atlas
+= 3
+~ Air refrigeration works on the Bell-Coleman cycle, also called the reversed Brayton or reversed Joule cycle. It has isentropic compression, constant-pressure cooling, isentropic expansion and constant-pressure heat absorption.
+
+Q 178 | mec | Thermal Engineering & Fluid Mechanics
+Which of the following is NOT a part of a simple vapour compression refrigeration system.
+(1) Compressor
+(2) Condenser
+(3) Turbine
+(4) Evaporator
+= 3
+~ A simple vapour compression system has four parts: a compressor, a condenser, an expansion valve and an evaporator. It uses a throttling device rather than a turbine.
+
+Q 179 | mec | Thermal Engineering & Fluid Mechanics
+Electrolux vapour absorption refrigeration system, is a ______ fluid absorption system.
+(1) Single
+(2) Two or double
+(3) Three
+(4) Four
+= 3
+~ The Electrolux refrigerator uses three fluids: ammonia as the refrigerant, water as the absorbent and hydrogen to equalise pressure. Because it has three fluids it needs no pump.
+
+Q 180 | mec | Thermal Engineering & Fluid Mechanics
+The chemical formula 'CHClF₂' refers to, which of the following refrigerant.
+(1) Freon-12 (R-12)
+(2) Freon-22 (R-22)
+(3) Freon-100 (R-100)
+(4) Freon-30 (R-30)
+= 2
+~ CHClF₂ is chlorodifluoromethane. By the refrigerant numbering rule the digits are (C−1)=0, (H+1)=2 and F=2, which gives R-22. R-12 is CCl₂F₂.
+
+Q 181 | mec | Thermal Engineering & Fluid Mechanics
+Which of the following component is used as an expansion device in vapour compression refrigeration system.
+(1) Ball valve
+(2) Butterfly valve
+(3) Gate valve
+(4) Solenoid valve
+= 4
+~ The key takes the solenoid valve, an electrically operated valve fitted in the liquid line that controls the flow of refrigerant to the expansion and evaporator side. Ball, gate and butterfly valves are only on-off or isolating valves. The usual expansion devices are the capillary tube and the thermostatic expansion valve.
+
+Q 182 | mec | Thermal Engineering & Fluid Mechanics
+In which of the following psychrometric processes 'enthalpy' is constant.
+(1) Sensible cooling
+(2) Sensible heating
+(3) Cooling with adiabatic humidification
+(4) Humidification by steam injection
+= 3
+~ In adiabatic (evaporative) humidification, the sensible heat given up by the air evaporates the water. The total enthalpy stays about the same, so the process follows a constant wet-bulb, constant-enthalpy line. Sensible heating, sensible cooling and steam injection all change enthalpy.
+
+Q 183 | mec | Industrial Engineering & Management
+In work study, what does the symbol 'O' represents:
+(1) Operation
+(2) Inspection
+(3) Transportation
+(4) Delay
+= 1
+~ In ASME process chart symbols, the circle (O) stands for an operation. A square is inspection, an arrow is transportation, a D is delay and a triangle is storage.
+
+Q 184 | mec | Industrial Engineering & Management
+In statistical control charts, which of the following is NOT a control chart.
+(1) C-chart
+(2) p-chart
+(3) R-chart
+(4) y-chart
+= 4
+~ The standard control charts are the X̄ and R charts for variables, and the p, np and c charts for attributes. There is no standard "y-chart".
+
+Q 185 | mec | Industrial Engineering & Management
+Which of the following is an example for product layout.
+(1) Bottling plant
+(2) Aeroplane manufacturing industry
+(3) Ship building industry
+(4) Construction of Bridges
+= 1
+~ A product (line) layout arranges machines in the order of operations to mass-produce one standard product, as in a bottling plant. Aircraft, ships and bridges are made with a fixed-position layout.
+
+Q 186 | mec | Industrial Engineering & Management
+In Economic Order Quantity (EOQ) model; if the unit ordering cost is doubled then the EOQ
+(1) is halved
+(2) is doubled
+(3) increases √2 times
+(4) decrease √2 times
+= 3
+~ EOQ = √(2DS/H), so EOQ varies as the square root of the ordering cost S. If S is doubled, EOQ is multiplied by √2.
+
+Q 187 | mec | Industrial Engineering & Management
+With respect to industrial safety, which of the colour is generally used for caution sign.
+(1) Yellow
+(2) Red
+(3) Green
+(4) Blue
+= 1
+~ By safety colour code, yellow (often with black) marks caution and warning signs. Red is for danger, stop and fire equipment, green is for safety and first aid, and blue is for mandatory or information signs.
+
+Q 188 | mec | Industrial Engineering & Management
+An individual who takes the risk of starting a new business to make a profit is called
+(1) Manager
+(2) Investor
+(3) Entrepreneur
+(4) Intrapreneur
+= 3
+~ An entrepreneur starts and organises a new business and bears its risk in the hope of profit. An intrapreneur innovates inside an existing organisation.
+
+Q 189 | mec | Industrial Engineering & Management
+ISO 9000:2015 based on how many quality management principles?
+(1) Three
+(2) Five
+(3) Six
+(4) Seven
+= 4
+~ ISO 9000:2015 is based on seven quality management principles: customer focus, leadership, engagement of people, process approach, improvement, evidence-based decision making and relationship management.
+
+Q 190 | mec | Thermal Engineering & Fluid Mechanics
+The angle made by the sun's rays with a normal to the horizontal surface is called ______ angle.
+(1) Altitude
+(2) Azimuth
+(3) Hour
+(4) Zenith
+= 4
+~ The zenith angle is the angle between the sun's rays and the vertical, which is the normal to a horizontal surface. It is the complement of the solar altitude angle.
+
+Q 191 | mec | Thermal Engineering & Fluid Mechanics
+If the wind speed is doubled, then the wind power density is increased by a factor of
+(1) Two
+(2) Four
+(3) Six
+(4) Eight
+= 4
+~ Wind power per unit area is P/A = ½ρV³, so it varies as the cube of wind speed. Doubling V gives 2³ = 8 times the power density.
+
+Q 192 | mec | Thermal Engineering & Fluid Mechanics
+In the context of power generation, MHD stands for:
+(1) Magneto Hydraulic Dynamo
+(2) Magneto Hydro Dimensions
+(3) Magneto Hydro Dynamics
+(4) Magneto Hydraulic Discharge
+= 3
+~ MHD stands for magnetohydrodynamics. An MHD generator produces electricity directly by passing a hot, electrically conducting gas (plasma) through a strong magnetic field.
+
+Q 193 | mec | Thermal Engineering & Fluid Mechanics
+The thermo-chemical conversion, in which biomass is heated in the absence of oxygen is called
+(1) Incineration
+(2) Pyrolysis
+(3) Gasification
+(4) Fluidised bed combustion
+= 2
+~ Pyrolysis is the thermal breakdown of biomass with no oxygen present, giving char, bio-oil and gas. Gasification uses a limited supply of oxygen, while incineration and combustion use excess air.
+
+Q 194 | mec | Thermal Engineering & Fluid Mechanics
+Which of the following material is used as moderator in Nuclear power plant reactors?
+(1) Aluminium
+(2) Magnesium
+(3) Graphite
+(4) Zirconium
+= 3
+~ A moderator slows fast neutrons to thermal speeds. Graphite works as a moderator because it has light carbon nuclei and absorbs few neutrons. Zirconium and magnesium alloys are used for fuel cladding.
+
+Q 195 | mec | Thermal Engineering & Fluid Mechanics
+The time during which one-half of the number of radioactive species decay is called
+(1) Average life
+(2) Full life
+(3) Half-life
+(4) Medium life
+= 3
+~ Half-life is the time it takes for half of the radioactive nuclei present to decay. It equals 0.693/λ, where λ is the decay constant.
+
+Q 196 | mec | Industrial Engineering & Management
+Which type of current is used in electric vehicles?
+(1) Static current
+(2) Direct current
+(3) Ocean current
+(4) Eddy current
+= 2
+~ An EV battery stores and supplies direct current. The traction motors draw this DC, either directly or through an inverter that runs AC motors.
+
+Q 197 | mec | Industrial Engineering & Management
+Which type of battery is commonly used in electric vehicles?
+(1) Zinc – Carbon
+(2) Iron – Cadmium
+(3) Lithium – Ion
+(4) Copper – Zinc
+= 3
+~ Lithium-ion batteries are the usual choice for electric vehicles because they have high energy density, a long cycle life and low self-discharge.
+
+Q 198 | mec | Industrial Engineering & Management
+Which of the following electric vehicle cannot be plugged-in to charge the battery? The battery is charged through regenerative braking system and an IC engine.
+(1) Battery Electric Vehicle
+(2) Hybrid Electric Vehicle
+(3) Plug-in Hybrid Electric Vehicle
+(4) Fuel Cell Electric Vehicle
+= 2
+~ A conventional (non-plug-in) hybrid electric vehicle has no charging port. Its battery is charged only by the IC engine and by regenerative braking.
+
+Q 199 | mec | Industrial Engineering & Management
+Which of the following component is NOT present in Battery Electric Vehicles?
+(1) Electric motor
+(2) Controller
+(3) Exhaust pipe
+(4) Battery
+= 3
+~ A battery electric vehicle runs only on its battery, controller and electric motor. It has no combustion engine, so it needs no exhaust pipe.
+
+Q 200 | mec | Industrial Engineering & Management
+Which of the following fuel cell is used in Fuel Cell Electric Vehicle?
+(1) Hydrogen – Oxygen Cell
+(2) Nitrogen – Acetylene Cell
+(3) Carbon dioxide – Oxygen Cell
+(4) Propane – Butane Cell
+= 1
+~ Fuel cell EVs use hydrogen–oxygen fuel cells, usually of the PEM type. Hydrogen combines with oxygen from the air to give electricity, with water as the only by-product.

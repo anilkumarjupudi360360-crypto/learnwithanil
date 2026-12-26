@@ -1,0 +1,1801 @@
+# AP ECET 2026 (APSCHE, conducted by JNTU Anantapur), Civil Engineering, 23 April 2026, Shift 1: APSCHE's Master Question Paper with Preliminary Key (cets.apsche.ap.gov.in); the option marked correct there is the answer. Mathematics Q1-50, Physics Q51-75, Chemistry Q76-100 (the same for every branch of Shift 1), Civil Engineering Q101-200.
+
+Q 1 | mat | Algebra & Matrices
+In the matrix A = [1 2 3; 4 5 6; 7 4 9], the minor M₂₃ of the element a₂₃ is
+(1) 10
+(2) -10
+(3) -6
+(4) 6
+= 2
+~ Delete row 2 and column 3 to leave the determinant |1 2; 7 4| = 1·4 − 2·7 = 4 − 14 = −10, so M₂₃ = −10.
+
+Q 2 | mat | Algebra & Matrices
+If |2x 5; 8 x| = |6 −2; 7 3|, then the value of x is
+(1) 3
+(2) ±6
+(3) -3
+(4) ±2
+= 2
+~ The left determinant is 2x² − 40 and the right one is 18 + 14 = 32, so 2x² = 72, x² = 36 and x = ±6.
+
+Q 3 | mat | Algebra & Matrices
+If A is a square matrix of order 3 and |A| = 5, then the value of |2Aᵀ| is
+(1) -10
+(2) 10
+(3) 40
+(4) -40
+= 3
+~ For an n×n matrix |kA| = kⁿ|A| and |Aᵀ| = |A|, so |2Aᵀ| = 2³ × 5 = 40.
+
+Q 4 | mat | Algebra & Matrices
+Which of the following systems has non trivial solution?
+(1) AX = 0, |A| = 4
+(2) AX = 0, |A| = −4
+(3) AX = 0, |A| = 0
+(4) AX = B, |B| = 5
+= 3
+~ A homogeneous system AX = 0 has a non-trivial solution only when its coefficient matrix is singular, that is |A| = 0; with |A| ≠ 0 the only solution is X = 0.
+
+Q 5 | mat | Algebra & Matrices
+If [x+y 2; 1 x−y] = [4 2; 1 2], then the values of x and y are:
+(1) x = 3, y = 1
+(2) x = 1, y = 3
+(3) x = 2, y = 3
+(4) x = 1, y = 1
+= 1
+~ Equating corresponding entries gives x + y = 4 and x − y = 2; adding gives 2x = 6, so x = 3 and y = 1.
+
+Q 6 | mat | Algebra & Matrices
+If (x+4)/[(x+2)²(x+3)] = A/(x+2)² + B/(x+2) + C/(x+3), then A + B + C =
+(1) 2
+(2) 1
+(3) -1
+(4) 3
+= 1
+~ x + 4 = A(x+3) + B(x+2)(x+3) + C(x+2)²; x = −2 gives A = 2, x = −3 gives C = 1, and comparing x² terms gives B + C = 0, so B = −1. Hence A + B + C = 2 − 1 + 1 = 2.
+
+Q 7 | mat | Algebra & Matrices
+If x/[(x−1)²(x+2)] = A/(x−1)² + 2/[9(x−1)] + B/(x+2), then A + B =
+(1) 1/3
+(2) 1/9
+(3) -1/3
+(4) 2/3
+= 2
+~ x = A(x+2) + (2/9)(x−1)(x+2) + B(x−1)²; putting x = 1 gives 3A = 1, A = 1/3, and x = −2 gives 9B = −2, B = −2/9. So A + B = 3/9 − 2/9 = 1/9.
+
+Q 8 | mat | Trigonometry & Complex Numbers
+If tan A = 1/2 and tan B = 1/3, then A + B =
+(1) 30°
+(2) 45°
+(3) 60°
+(4) 90°
+= 2
+~ tan(A + B) = (1/2 + 1/3)/(1 − 1/6) = (5/6)/(5/6) = 1, so A + B = 45°.
+
+Q 9 | mat | Trigonometry & Complex Numbers
+If 2sin⁻¹x = sin⁻¹k, then k =
+(1) 2x√(1 − x²)
+(2) 2x
+(3) x²
+(4) 1 − 2x²
+= 1
+~ Put x = sin θ; then sin⁻¹k = 2θ, so k = sin 2θ = 2 sin θ cos θ = 2x√(1 − x²).
+
+Q 10 | mat | Trigonometry & Complex Numbers
+If sin⁻¹(5/x) + sin⁻¹(12/x) = π/2, then x =
+(1) 12
+(2) 7
+(3) 13
+(4) 15
+= 3
+~ sin⁻¹(12/x) = π/2 − sin⁻¹(5/x) = cos⁻¹(5/x), so 12/x = √(1 − 25/x²), i.e. 144 = x² − 25, x² = 169 and x = 13.
+
+Q 11 | mat | Trigonometry & Complex Numbers
+The number of solutions of the equation sin 2x − cos 2x = 2 − sin 2x lying in the interval [0, π] is
+(1) 0
+(2) 1
+(3) 2
+(4) 3
+= 3
+~ The equation is 2 sin 2x − cos 2x = 2; with t = tan x this becomes 4t − (1 − t²) = 2(1 + t²), i.e. t² − 4t + 3 = 0, so tan x = 1 or 3. That gives x = π/4 and x = tan⁻¹3 in [0, π] (x = π/2 does not satisfy it), so there are 2 solutions.
+
+Q 12 | mat | Trigonometry & Complex Numbers
+If tan θ + sec θ = √3, then the principal value of θ in [0, 2π] is
+(1) π/4
+(2) π/6
+(3) π/2
+(4) 2π/3
+= 2
+~ tan θ + sec θ = (1 + sin θ)/cos θ; at θ = π/6 this is (3/2)/(√3/2) = √3. (Solving: √3 cos θ − sin θ = 1 gives cos(θ + π/6) = 1/2, whose valid root in the range is θ = π/6.)
+
+Q 13 | mat | Trigonometry & Complex Numbers
+(tan x − 1 + sec x)/(tan x − sec x + 1) =
+(1) (1 − sin x)/cos x
+(2) (1 + sin x)/cos x
+(3) (1 + cos x)/sin x
+(4) (1 − cos x)/sin x
+= 2
+~ Replace the 1 in the numerator by sec²x − tan²x: the numerator becomes (tan x + sec x)(1 − sec x + tan x), which cancels the denominator and leaves tan x + sec x = (1 + sin x)/cos x.
+
+Q 14 | mat | Trigonometry & Complex Numbers
+tan 9° − tan 27° − tan 63° + tan 81° =
+(1) 2
+(2) 1
+(3) 4
+(4) 3
+= 3
+~ tan θ + cot θ = 2/sin 2θ, so tan 9° + tan 81° = 2/sin 18° and tan 27° + tan 63° = 2/sin 54°. With sin 18° = (√5 − 1)/4 and sin 54° = (√5 + 1)/4, the value is 8/(√5 − 1) − 8/(√5 + 1) = 8·2/4 = 4.
+
+Q 15 | mat | Trigonometry & Complex Numbers
+If cos θ = (1/2)(a + 1/a), then 4cos³θ − 3cos θ =
+(1) a³ + 1/a³
+(2) (1/2)(a³ + 1/a³)
+(3) (1/4)(a³ + 1/a³)
+(4) (1/3)(a³ + 1/a³)
+= 2
+~ 4cos³θ − 3cos θ = (1/2)(a + 1/a)³ − (3/2)(a + 1/a) = (1/2)[a³ + 1/a³ + 3(a + 1/a)] − (3/2)(a + 1/a) = (1/2)(a³ + 1/a³).
+
+Q 16 | mat | Trigonometry & Complex Numbers
+cos 6° sin 24° cos 72° =
+(1) 1/4
+(2) -1/8
+(3) -1/4
+(4) 1/8
+= 4
+~ sin 24° cos 6° = (1/2)(sin 30° + sin 18°) and cos 72° = sin 18°, so the product is (1/2)[(1/2)sin 18° + sin²18°]; with sin 18° = (√5 − 1)/4 the bracket is (√5 − 1)/8 + (3 − √5)/8 = 1/4, giving 1/8.
+
+Q 17 | mat | Trigonometry & Complex Numbers
+tan⁻¹1 + tan⁻¹2 + tan⁻¹3 =
+(1) 3π/4
+(2) π/2
+(3) π
+(4) 2π
+= 3
+~ Since 2·3 > 1, tan⁻¹2 + tan⁻¹3 = π + tan⁻¹[(2 + 3)/(1 − 6)] = π − π/4 = 3π/4; adding tan⁻¹1 = π/4 gives π.
+
+Q 18 | mat | Trigonometry & Complex Numbers
+If z₁ = 4i⁴⁰ − 5i³⁵ + 6i¹⁷ + 2, z₂ = −1 + i, then |z₁ + z₂| =
+(1) 13
+(2) 5
+(3) 15
+(4) 12
+= 1
+~ i⁴⁰ = 1, i³⁵ = i³ = −i and i¹⁷ = i, so z₁ = 4 + 5i + 6i + 2 = 6 + 11i. Then z₁ + z₂ = 5 + 12i and its modulus is √(25 + 144) = 13.
+
+Q 19 | mat | Trigonometry & Complex Numbers
+The conjugate of (1 + i)³ is
+(1) 1 + 2i
+(2) −2 + 2i
+(3) −2 − 2i
+(4) 1 − 2i
+= 3
+~ (1 + i)² = 2i, so (1 + i)³ = 2i(1 + i) = −2 + 2i, whose conjugate is −2 − 2i.
+
+Q 20 | mat | Analytical Geometry
+The equation of a circle whose centre is (−3, 2) and area is 176 units is
+(1) x² + y² + 6x − 4y − 36 = 0
+(2) x² + y² + 6x − 4y − 43 = 0
+(3) x² + y² − 6x + 4y − 36 = 0
+(4) x² + y² − 6x + 4y − 43 = 0
+= 2
+~ πr² = 176 with π = 22/7 gives r² = 56. The circle (x + 3)² + (y − 2)² = 56 expands to x² + y² + 6x − 4y + 13 − 56 = 0, i.e. x² + y² + 6x − 4y − 43 = 0.
+
+Q 21 | mat | Analytical Geometry
+The equation of a circle whose centre is (2, −1) and which passes through the point (3, 6) is
+(1) x² + y² + 4x + 2y − 45 = 0
+(2) x² + y² − 2x + 2y − 50 = 0
+(3) x² + y² + 2x + 2y − 50 = 0
+(4) x² + y² − 4x + 2y − 45 = 0
+= 4
+~ r² = (3 − 2)² + (6 + 1)² = 50, so (x − 2)² + (y + 1)² = 50, which expands to x² + y² − 4x + 2y + 5 − 50 = 0, i.e. x² + y² − 4x + 2y − 45 = 0.
+
+Q 22 | mat | Analytical Geometry
+If the parabola y² = 4ax passes through the point (3, 2) then the length of its latus rectum is:
+(1) 4/3
+(2) 4
+(3) 2/3
+(4) 1/3
+= 1
+~ Substituting (3, 2) gives 4 = 12a, so a = 1/3, and the latus rectum 4a = 4/3.
+
+Q 23 | mat | Analytical Geometry
+The line y = mx + 2 is a tangent to the parabola y² = 8x if
+(1) m = 1
+(2) m = 2
+(3) m = 3
+(4) m = 4
+= 1
+~ For y² = 4ax (here a = 2), y = mx + c is a tangent when c = a/m; so 2 = 2/m and m = 1.
+
+Q 24 | mat | Analytical Geometry
+The length of the latus rectum and eccentricity of the hyperbola 9x² − 16y² = 144 are
+(1) (9/4, 5/4)
+(2) (9/2, 5/4)
+(3) (9/2, 5/2)
+(4) (9, 5/2)
+= 2
+~ In standard form x²/16 − y²/9 = 1, so a = 4, b = 3; latus rectum 2b²/a = 18/4 = 9/2 and e = √(1 + 9/16) = 5/4.
+
+Q 25 | mat | Analytical Geometry
+The equation of the ellipse with foci at (±3, 0) and the eccentricity as 1/3 is:
+(1) x²/81 + y²/72 = 1
+(2) x²/9 + y²/8 = 1
+(3) x²/8 + y²/9 = 1
+(4) x²/3 + y²/2 = 1
+= 1
+~ ae = 3 with e = 1/3 gives a = 9, so a² = 81 and b² = a²(1 − e²) = 81 − 9 = 72, giving x²/81 + y²/72 = 1.
+
+Q 26 | mat | Calculus
+lim (x→∞) (1 + 1/x)ˣ =
+(1) 0
+(2) 1
+(3) e
+(4) ∞
+= 3
+~ This is the standard 1^∞ limit that defines e: lim (1 + 1/x)ˣ as x→∞ equals e.
+
+Q 27 | mat | Calculus
+lim (x→0) [√(1+x) − 1]/x =
+(1) 0
+(2) 1/2
+(3) 1
+(4) ∞
+= 2
+~ Multiply numerator and denominator by √(1+x) + 1: the expression becomes 1/(√(1+x) + 1), which tends to 1/2 as x→0.
+
+Q 28 | mat | Calculus
+If y = (a cos x + b sin x + c)/sin x, then dy/dx =
+(1) −a cosec²x − c cosec x cot x
+(2) −a
+(3) −a cosec²x + b sec²x + c cosec x cot x
+(4) a cosec²x − c cosec x cot x
+= 1
+~ Write y = a cot x + b + c cosec x. Differentiating term by term gives dy/dx = −a cosec²x − c cosec x cot x (the constant b vanishes).
+
+Q 29 | mat | Calculus
+If y = √(x + √(x + √(x + … ∞))), then dy/dx =
+(1) 1/(2y)
+(2) 1/(1 − 2y)
+(3) 1/(2(1 − 2y))
+(4) −1/(1 − 2y)
+= 4
+~ The expression repeats, so y = √(x + y), i.e. y² = x + y. Differentiating, 2y·y′ = 1 + y′, so y′ = 1/(2y − 1) = −1/(1 − 2y).
+
+Q 30 | mat | Calculus
+Slope of the tangent to the curve y = 9x² + 7x⁴ + 5 at the point x = 1 is
+(1) 28
+(2) 16
+(3) 46
+(4) 1/46
+= 3
+~ dy/dx = 18x + 28x³; at x = 1 the slope is 18 + 28 = 46.
+
+Q 31 | mat | Calculus
+If f(x) = 4(5ˣ) for x < 0 and f(x) = 8k + x for x ≥ 0, then f′(−1) =
+(1) (2/5) log 5
+(2) (4/5) log 5
+(3) (3/5) log 5
+(4) 20 log 5
+= 2
+~ Near x = −1 the function is 4·5ˣ, so f′(x) = 4·5ˣ·log 5. At x = −1 this is 4·(1/5)·log 5 = (4/5) log 5.
+
+Q 32 | mat | Calculus
+If 2ˣ + 2ʸ = 2ˣ⁺ʸ, then dy/dx =
+(1) 1 − 2ʸ
+(2) 1 − 1/2ʸ
+(3) 1 + 2⁻ʸ
+(4) 1 + 2ʸ
+= 1
+~ Differentiating gives 2ˣ + 2ʸy′ = 2ˣ⁺ʸ(1 + y′), so y′ = 2ˣ(2ʸ − 1)/[2ʸ(1 − 2ˣ)]. From the given relation 2ˣ = 2ʸ/(2ʸ − 1), so 1 − 2ˣ = −1/(2ʸ − 1). Substituting gives y′ = −(2ʸ − 1) = 1 − 2ʸ.
+
+Q 33 | mat | Calculus
+If y + sin⁻¹(1 − x²) = eˣ, then dy/dx =
+(1) eˣ − 2/√(2 − x²)
+(2) eˣ − 2/√(2 + x²)
+(3) eˣ + 2/√(2 − x²)
+(4) eˣ + 2/√(2 + x²)
+= 3
+~ y = eˣ − sin⁻¹(1 − x²). The derivative of sin⁻¹(1 − x²) is −2x/√(1 − (1 − x²)²) = −2x/(x√(2 − x²)) = −2/√(2 − x²) for x > 0, so dy/dx = eˣ + 2/√(2 − x²).
+
+Q 34 | mat | Calculus
+If y(x) = xˣ, x > 0, then y″(2) − 2y′(2) =
+(1) 4 logₑ2 − 2
+(2) 4 logₑ2 + 2
+(3) 4 (logₑ2)² + 2
+(4) 4 (logₑ2)² − 2
+= 4
+~ y′ = xˣ(1 + ln x) and y″ = xˣ[(1 + ln x)² + 1/x]. At x = 2: y′ = 4(1 + ln 2) and y″ = 4(1 + ln 2)² + 2. So y″ − 2y′ = 4 + 8 ln 2 + 4(ln 2)² + 2 − 8 − 8 ln 2 = 4(ln 2)² − 2.
+
+Q 35 | mat | Calculus
+If z = x²y³ + eʸ sin x, then ∂²z/∂x∂y =
+(1) 6xy² + eʸ cos x
+(2) 3x²y² + eʸ sin x
+(3) 3x²y² + eʸ cos x
+(4) 6xy² + eʸ sin x
+= 1
+~ ∂z/∂x = 2xy³ + eʸ cos x. Differentiating this with respect to y gives 6xy² + eʸ cos x.
+
+Q 36 | mat | Calculus
+∫ dx/(sin²x cos²x) =
+(1) tan x + cot x + c
+(2) tan x − cot x + c
+(3) tan x cot x + c
+(4) tan x + sec x + c
+= 2
+~ Write 1 = sin²x + cos²x, so the integrand is sec²x + cosec²x. Its integral is tan x − cot x + c.
+
+Q 37 | mat | Calculus
+∫ dx/(√(x + 1) + √x) =
+(1) (2/3)[(x + 1)^(3/2) − x^(3/2)] + c
+(2) (2/3)[(x + 1)^(3/2) + x^(3/2)] + c
+(3) (3/2)[(x + 1)^(3/2) − x^(3/2)] + c
+(4) (3/2)[(x + 1)^(3/2) + x^(3/2)] + c
+= 1
+~ Rationalising, 1/(√(x+1) + √x) = √(x+1) − √x because (x+1) − x = 1. Integrating gives (2/3)[(x+1)^(3/2) − x^(3/2)] + c.
+
+Q 38 | mat | Calculus
+If ∫ (sin³x + cos³x)/(sin²x cos²x) dx = A sec x + B cosec x + c, then (A, B) are
+(1) (1, 1)
+(2) (−1, −1)
+(3) (1, −1)
+(4) (−1, 1)
+= 3
+~ The integrand splits into sin x/cos²x + cos x/sin²x = sec x tan x + cosec x cot x. Integrating gives sec x − cosec x + c, so A = 1 and B = −1.
+
+Q 39 | mat | Calculus
+The integral of f(x) = 1 + x² + x⁴ with respect to x² is
+(1) x + x³/3 + x⁵/5 + C
+(2) x³/3 + x⁵/5 + C
+(3) x² + x⁴/4 + x⁶/6 + C
+(4) x² + x⁴/2 + x⁶/3 + C
+= 4
+~ Put t = x². Then ∫(1 + t + t²) dt = t + t²/2 + t³/3 + C = x² + x⁴/2 + x⁶/3 + C.
+
+Q 40 | mat | Calculus
+∫₀^(π/2) sin¹⁰⁰x/(sin¹⁰⁰x + cos¹⁰⁰x) dx =
+(1) π/2
+(2) π/4
+(3) 100
+(4) 50
+= 2
+~ Replacing x by π/2 − x turns the integrand into cos¹⁰⁰x/(sin¹⁰⁰x + cos¹⁰⁰x). Adding the two forms gives 2I = ∫₀^(π/2) 1 dx = π/2, so I = π/4.
+
+Q 41 | mat | Calculus
+∫₀¹ x√(x² + 4) dx =
+(1) (1/3)[5√5 − 4]
+(2) (1/2)[5√5 − 8]
+(3) (1/3)[5√5 − 8]
+(4) (1/3)[5√5 + 4]
+= 3
+~ An antiderivative is (1/3)(x² + 4)^(3/2). From 0 to 1 this gives (1/3)(5^(3/2) − 4^(3/2)) = (1/3)(5√5 − 8).
+
+Q 42 | mat | Calculus
+∫ from −π/6 to π/6 of (sin⁵x cos³x)/x⁴ dx =
+(1) π/2
+(2) π/4
+(3) 0
+(4) 1
+= 3
+~ sin⁵x is odd while cos³x and x⁴ are even, so the integrand is odd. The integral of an odd function over a symmetric interval [−a, a] is 0.
+
+Q 43 | mat | Calculus
+∫ dx/√(16 − 25x²) =
+(1) (1/5) sin⁻¹(5x/4) + c
+(2) sin⁻¹(5x/4) + c
+(3) (1/5) sin⁻¹(x/4) + c
+(4) (1/5) sin⁻¹(4x/5) + c
+= 1
+~ √(16 − 25x²) = 5√((4/5)² − x²), and ∫dx/√(a² − x²) = sin⁻¹(x/a). This gives (1/5) sin⁻¹(5x/4) + c.
+
+Q 44 | mat | Differential Equations & Laplace Transforms
+The solution of the differential equation x dy/dx + y = 0 passing through the point (1, 1) is y =
+(1) x²
+(2) x⁻¹
+(3) x⁻²
+(4) x
+= 2
+~ x dy/dx + y = d(xy)/dx = 0, so xy = c. The point (1, 1) gives c = 1, so y = 1/x = x⁻¹.
+
+Q 45 | mat | Differential Equations & Laplace Transforms
+Degree of the differential equation y = x dy/dx + a√(1 + (dy/dx)²) is
+(1) 4
+(2) 3
+(3) 2
+(4) 1
+= 3
+~ Clearing the radical gives (y − x dy/dx)² = a²(1 + (dy/dx)²), a polynomial in dy/dx whose highest power is 2. So the degree is 2.
+
+Q 46 | mat | Differential Equations & Laplace Transforms
+The order of the differential equation of all circles passing through the origin and having their centers on the x-axis is
+(1) 4
+(2) 3
+(3) 2
+(4) 1
+= 4
+~ Such circles are x² + y² − 2ax = 0, with only one arbitrary constant a. Eliminating one constant needs one differentiation, so the order is 1.
+
+Q 47 | mat | Differential Equations & Laplace Transforms
+If a and b are arbitrary constants, then the differential equation representing the family of curves y = a sin(x + b) is
+(1) d²y/dx² − y = 0
+(2) d²y/dx² + y = 0
+(3) d²y/dx² − y² = 0
+(4) dy/dx − y = 0
+= 2
+~ y′ = a cos(x + b) and y″ = −a sin(x + b) = −y. Eliminating both constants gives d²y/dx² + y = 0.
+
+Q 48 | mat | Differential Equations & Laplace Transforms
+The differential equation is dy/dx + y/x = 0 and y(1) = 2. Then the value of y(3) =
+(1) 2
+(2) 3
+(3) 2/3
+(4) 1
+= 3
+~ Separating variables, dy/y = −dx/x, so xy = c. y(1) = 2 gives c = 2, so y = 2/x and y(3) = 2/3.
+
+Q 49 | mat | Differential Equations & Laplace Transforms
+The general solution of the differential equation dy/dx = eˣ⁻ʸ + x²e⁻ʸ is
+(1) e⁻ʸ = eˣ + x³/3 + c
+(2) eʸ = eˣ + x³/3 + c
+(3) eʸ = eˣ + x³ + c
+(4) eʸ = eˣ + c
+= 2
+~ dy/dx = e⁻ʸ(eˣ + x²), so eʸ dy = (eˣ + x²) dx. Integrating both sides gives eʸ = eˣ + x³/3 + c.
+
+Q 50 | mat | Differential Equations & Laplace Transforms
+The differential equation is dy/dx + y tan x = sec x and y(0) = 1. Then the value of y(π/4) =
+(1) 0
+(2) √2
+(3) 1
+(4) −1
+= 2
+~ The integrating factor is e^(∫tan x dx) = sec x, so y sec x = ∫sec²x dx = tan x + c. y(0) = 1 gives c = 1, so y = (tan x + 1) cos x. At π/4 this is 2·(1/√2) = √2.
+
+Q 51 | phy | Mechanics & Properties of Matter
+If P = F·v sin βt, where F is force and v is velocity, then the dimensions of P and β are
+(1) ML²T⁻³, T⁻¹
+(2) MLT⁻², T⁻²
+(3) ML²T⁻¹, T⁻¹
+(4) ML²T³, T⁻²
+= 1
+~ The argument of a sine must be dimensionless, so βt has no dimensions and β has dimensions T⁻¹. P = F·v is power, [MLT⁻²][LT⁻¹] = ML²T⁻³.
+
+Q 52 | phy | Mechanics & Properties of Matter
+If velocity V, energy E and time T are chosen as fundamental quantities, then the dimensional representation of surface tension in this system will be
+(1) E¹V⁻²T⁻²
+(2) E¹V⁻¹T⁻²
+(3) E⁻²V⁻¹T⁻³
+(4) E¹V⁻²T⁻¹
+= 1
+~ Surface tension is energy per unit area. A length can be written as velocity × time (VT), so area is V²T², giving surface tension = E/(V²T²) = E¹V⁻²T⁻².
+
+Q 53 | phy | Mechanics & Properties of Matter
+If |A + B| = |A − B|, then the angle between the two vectors A and B is
+(1) 0°
+(2) 180°
+(3) 120°
+(4) 90°
+= 4
+~ Squaring both sides gives A² + B² + 2AB cos θ = A² + B² − 2AB cos θ, so 4AB cos θ = 0 and cos θ = 0. The vectors are perpendicular, θ = 90°.
+
+Q 54 | phy | Mechanics & Properties of Matter
+An aeroplane is moving in a circular path with a speed of 450 km/h. What is the change in velocity in half revolution?
+(1) 0 km/h
+(2) 450 km/h
+(3) 250 km/h
+(4) 900 km/h
+= 4
+~ After half a revolution the velocity has the same magnitude but points in the opposite direction. The change is v − (−v) = 2v = 2 × 450 = 900 km/h.
+
+Q 55 | phy | Mechanics & Properties of Matter
+The ratio between maximum and minimum values of two vectors A and B (A > B) is 1:4. Then the ratio between the magnitudes of two vectors is
+(1) 3:2
+(2) 5:3
+(3) 2:3
+(4) 3:5
+= 2
+~ The resultant is largest (A + B) when the vectors are parallel and smallest (A − B) when antiparallel; taking the intended ratio of maximum to minimum as 4:1, (A + B)/(A − B) = 4 gives A + B = 4A − 4B, so 3A = 5B and A:B = 5:3.
+
+Q 56 | phy | Mechanics & Properties of Matter
+The magnitudes of three vectors A, B and C are 12, 5 and 13 units respectively and A + B = C. The angle between A and B is
+(1) 0°
+(2) 120°
+(3) 90°
+(4) 45°
+= 3
+~ C² = A² + B² + 2AB cos θ gives 169 = 144 + 25 + 120 cos θ, so cos θ = 0. Since 12² + 5² = 13², the vectors A and B are at 90°.
+
+Q 57 | phy | Mechanics & Properties of Matter
+A body falling from height 'H' takes time 'T' seconds to reach the ground. The time taken to cover the second half of height is
+(1) T/√2
+(2) √2 T
+(3) ((√2 − 1)/√2) T
+(4) (1/(√2 − 1)) T
+= 3
+~ From rest, h = ½gt², so time ∝ √h. The first half of the height (H/2) takes T/√2. The second half therefore takes T − T/√2 = ((√2 − 1)/√2) T.
+
+Q 58 | phy | Mechanics & Properties of Matter
+With what speed should a body be thrown upwards so that the distances covered in the 5th second and 6th second are equal?
+(1) 75 m/s
+(2) √98 m/s
+(3) 49 m/s
+(4) 19.8 m/s
+= 3
+~ The distances in the 5th and 6th seconds are equal only if the body reaches its highest point at t = 5 s, so that the motion is symmetric about that instant. Then u = gt = 9.8 × 5 = 49 m/s.
+
+Q 59 | phy | Mechanics & Properties of Matter
+A body of mass 1 kg starts moving from rest under the action of a force which varies with displacement as F = 2x + 5 (in newtons). The work done by this force to displace the body from x = 0 to x = 2 m is:
+(1) 8 J
+(2) 10 J
+(3) 12 J
+(4) 14 J
+= 4
+~ W = ∫₀² (2x + 5) dx = [x² + 5x]₀² = 4 + 10 = 14 J.
+
+Q 60 | phy | Mechanics & Properties of Matter
+The potential energy of a particle is given by U(x) = 20 + (x − 2)², where U is in joules and x in metres. The minimum potential energy and the position where it occurs are:
+(1) 20 J at x = 2
+(2) 2 J at x = 20 m
+(3) 22 J at x = 2 m
+(4) 0 J at x = 2 m
+= 1
+~ The squared term (x − 2)² is never negative and is zero at x = 2 m. So the least value of U is 20 + 0 = 20 J, at x = 2 m.
+
+Q 61 | phy | Mechanics & Properties of Matter
+Power supplied to a particle of mass 2 kg varies with time as P = 3t²/2 watt, where t is in seconds. If velocity at t = 0 is zero, the velocity at t = 2 s is:
+(1) 1 m/s
+(2) 2 m/s
+(3) √2 m/s
+(4) 4 m/s
+= 2
+~ Work done = ∫₀² (3t²/2) dt = [t³/2]₀² = 4 J, and all of it becomes kinetic energy. ½ × 2 × v² = 4 gives v² = 4, so v = 2 m/s.
+
+Q 62 | phy | Mechanics & Properties of Matter
+A pump is used to deliver water at a certain rate from a given pipe. To obtain twice the volume of water from the same pipe in the same time, by what factor must the power of the motor pump be increased? (Assume ideal conditions, g = 10 m s⁻²)
+(1) 4
+(2) 8
+(3) 16
+(4) 32
+= 2
+~ With the same pipe area, twice the volume per second needs twice the water speed. The power goes into the water's kinetic energy per second, P = ½(ρAv)v² = ½ρAv³, so doubling v multiplies the power by 2³ = 8.
+
+Q 63 | phy | Waves, Sound & Optics
+Two identical piano wires, when tuned to a fundamental frequency of 400 Hz, produce no beats. One wire is then slightly tightened, and the beat frequency heard is 2 Hz. What is the new fundamental frequency of the tightened wire?
+(1) 398 Hz
+(2) 402 Hz
+(3) 404 Hz
+(4) 396 Hz
+= 2
+~ The frequency of a stretched string rises with tension (f ∝ √T), so the tightened wire's frequency goes above 400 Hz. A beat frequency of 2 Hz means it differs by 2 Hz, so it is 402 Hz.
+
+Q 64 | phy | Waves, Sound & Optics
+A source of sound of frequency 500 Hz is moving towards an observer with velocity 30 m/s. The speed of sound is 330 m/s. The frequency heard by the observer will be:
+(1) 450 Hz
+(2) 550 Hz
+(3) 600 Hz
+(4) 500 Hz
+= 2
+~ For a source moving towards a stationary observer, f' = f·v/(v − vs) = 500 × 330/(330 − 30) = 500 × 330/300 = 550 Hz.
+
+Q 65 | phy | Waves, Sound & Optics
+In acoustics, 'noise' is generally characterized by:
+(1) Irregular and non-periodic vibrations
+(2) A constant pitch and frequency
+(3) Vibrations that follow a harmonic series
+(4) Regular and periodic vibrations
+= 1
+~ Musical sound comes from regular, periodic vibrations with a definite pitch. Noise comes from irregular, non-periodic vibrations with no definite pitch.
+
+Q 66 | phy | Waves, Sound & Optics
+If the volume of a room is doubled and the total absorption is halved, the reverberation time will:
+(1) Remain unchanged
+(2) Be doubled
+(3) Become four times
+(4) Be halved
+= 3
+~ By Sabine's formula T = 0.161 V/A, the reverberation time is proportional to V/A. Doubling V and halving A multiplies V/A by 2 × 2 = 4, so the reverberation time becomes four times.
+
+Q 67 | phy | Waves, Sound & Optics
+In a closed hall of volume 5000 m³, the total absorption of the interior surfaces is 200 metric sabin. The reverberation time is:
+(1) 1 s
+(2) 2 s
+(3) 3 s
+(4) 4 s
+= 4
+~ Sabine's formula gives T = 0.161 V/A = 0.161 × 5000/200 = 4.025 s, which is about 4 s.
+
+Q 68 | phy | Heat & Thermodynamics
+In an isothermal process
+(1) Internal energy of the system never remains constant
+(2) Total heat energy of the system remains constant
+(3) Volume of the system remains constant
+(4) Temperature of the system remains constant
+= 4
+~ An isothermal process is one carried out at constant temperature. For an ideal gas this also keeps the internal energy constant, while heat flows in or out and the volume changes.
+
+Q 69 | phy | Heat & Thermodynamics
+If the pressure of an ideal gas is doubled and its absolute temperature is halved, the volume will become:
+(1) 1/4 of initial volume
+(2) 1/2 initial volume
+(3) Same as initial volume
+(4) 2 times of initial volume
+= 1
+~ From PV = nRT, V ∝ T/P. With T halved and P doubled, V becomes (1/2)/2 = 1/4 of the initial volume.
+
+Q 70 | phy | Heat & Thermodynamics
+At constant temperature, the product PV is plotted against pressure P for an ideal gas. The graph obtained is:
+(1) Straight line parallel to P-axis
+(2) Straight line with positive slope
+(3) Straight line through origin
+(4) Parabola
+= 1
+~ By Boyle's law, PV = nRT is constant at constant temperature whatever the pressure. A PV against P graph is therefore a horizontal straight line parallel to the P-axis.
+
+Q 71 | phy | Heat & Thermodynamics
+A bubble of an ideal gas rises from the bottom of a lake to the surface. At the bottom, the pressure is 3 atm and the temperature is 7 °C. At the surface, the pressure is 1 atm and the temperature is 27 °C. If the initial volume of the bubble was V₀, what is its volume Vf at the surface?
+(1) 3 V₀
+(2) 3.21 V₀
+(3) 0.9 V₀
+(4) 5.4 V₀
+= 2
+~ Using P₁V₁/T₁ = P₂V₂/T₂ with T₁ = 280 K and T₂ = 300 K: Vf = V₀ × (3/1) × (300/280) = 3.214 V₀ ≈ 3.21 V₀.
+
+Q 72 | phy | Heat & Thermodynamics
+The R.M.S. speed of oxygen molecules at 27 °C is v. At 927 °C, the rms speed will be:
+(1) v
+(2) v/2
+(3) 2v
+(4) 4v
+= 3
+~ The rms speed is proportional to √T (absolute). T rises from 300 K to 1200 K, four times, so the rms speed becomes √4 × v = 2v.
+
+Q 73 | phy | Electricity, Magnetism & Modern Physics
+In a photoelectric experiment, the stopping potential for incident light of wavelength 4000 Å is 2 V. If the wavelength is changed to 3000 Å, the new stopping potential will be approximately: (Use h = 4.14 × 10⁻¹⁵ eV·s, c = 3 × 10⁸ m/s)
+(1) 2 V
+(2) 3.03 V
+(3) 4.14 V
+(4) 1.5 V
+= 2
+~ hc = 4.14 × 10⁻¹⁵ × 3 × 10⁸ = 1.242 × 10⁻⁶ eV·m, so photon energies are 3.105 eV at 4000 Å and 4.14 eV at 3000 Å. The work function is 3.105 − 2 = 1.105 eV, so the new stopping potential is 4.14 − 1.105 ≈ 3.03 V.
+
+Q 74 | phy | Waves, Sound & Optics
+In optical fibre communication, the signal is transmitted in the form of:
+(1) Electrical pulses
+(2) Light pulses
+(3) Radio waves
+(4) Sound waves
+= 2
+~ An optical fibre guides light by total internal reflection. The information is sent as pulses of light, usually from a laser or LED, along the fibre.
+
+Q 75 | phy | Electricity, Magnetism & Modern Physics
+In a superconducting ring, a persistent current has been flowing without decay for years. This is possible because:
+(1) Resistance is exactly zero and flux is quantized
+(2) Resistance is very small but finite
+(3) The ring is at absolute zero temperature
+(4) Magnetic field lines are expelled
+= 1
+~ Below its critical temperature a superconductor has exactly zero DC resistance, so no energy is lost as heat. The magnetic flux through the ring is locked to a whole number of flux quanta and cannot change, so the current keeps flowing without decay.
+
+Q 76 | che | Atomic Structure & Bonding
+The pair of orbitals with electron density maximum along the axes is
+(1) dxy, dyz
+(2) dz², dx²−y²
+(3) dxz, dz²
+(4) dxz, pz
+= 2
+~ The lobes of dz² lie along the z-axis and those of dx²−y² lie along the x- and y-axes, so both have maximum electron density on the axes. The dxy, dyz and dxz orbitals have their lobes between the axes.
+
+Q 77 | che | Atomic Structure & Bonding
+The angular momentum of an electron in an orbit X of hydrogen atom is 2h/π. Maximum number of orbitals possible in X is
+(1) 4
+(2) 9
+(3) 16
+(4) 25
+= 3
+~ Bohr's condition gives mvr = nh/2π; setting nh/2π = 2h/π gives n = 4. The shell n = 4 has n² = 16 orbitals.
+
+Q 78 | che | Atomic Structure & Bonding
+The four quantum numbers for the electron in the outermost orbital of potassium (Z=19) are
+(1) n=4, l=2, m=−1, s=+1/2
+(2) n=4, l=0, m=0, s=+1/2
+(3) n=3, l=0, m=1, s=+1/2
+(4) n=4, l=3, m=−2, s=−1/2
+= 2
+~ Potassium is [Ar] 4s¹, so its outermost electron is in the 4s orbital: n = 4, l = 0, m = 0, s = +1/2. Option (3) is also impossible because m cannot be 1 when l = 0.
+
+Q 79 | che | Atomic Structure & Bonding
+In which of the following, the number of bonding electrons and non-bonding electrons are in 3:2 ratio?
+(1) N₂
+(2) O₂
+(3) HCl
+(4) F₂
+= 1
+~ In N≡N there are 3 bond pairs (6 bonding electrons) and one lone pair on each N (4 non-bonding electrons), giving 6:4 = 3:2. O₂ has 4:8, HCl 2:6 and F₂ 2:12.
+
+Q 80 | che | Atomic Structure & Bonding
+Which one of the following statements is not correct?
+(1) Ionic bond is non directional bond
+(2) The maximum number of bond pairs between two atoms is 3
+(3) Covalent compounds conduct electricity in fused state
+(4) Ionic compounds are generally soluble in water
+= 3
+~ Covalent compounds are made of neutral molecules with no free ions, so they do not conduct electricity even when molten. It is ionic compounds that conduct in the fused state, so statement (3) is the wrong one.
+
+Q 81 | che | Solutions, Acids & Electrochemistry
+12.6 g of oxalic acid, H₂C₂O₄.2H₂O (M.wt 126) is present in 1500 mL of solution. The normality of that solution is
+(1) 0.266 N
+(2) 0.133 N
+(3) 0.399 N
+(4) 0.430 N
+= 2
+~ Oxalic acid is dibasic, so its equivalent weight is 126/2 = 63. Equivalents = 12.6/63 = 0.2, and normality = 0.2/1.5 L = 0.133 N.
+
+Q 82 | che | Solutions, Acids & Electrochemistry
+Which of the following has highest equivalent weight? (Given: At.wt H=1, C=12, O=16, S=32, Na=23, Ca=40)
+(1) Sulphuric acid
+(2) Sodium carbonate
+(3) Sodium sulphate
+(4) Calcium carbonate
+= 3
+~ Equivalent weights: H₂SO₄ = 98/2 = 49, Na₂CO₃ = 106/2 = 53, Na₂SO₄ = 142/2 = 71, CaCO₃ = 100/2 = 50. Sodium sulphate has the highest value.
+
+Q 83 | che | Solutions, Acids & Electrochemistry
+Identify the pair of gases which have same number of molecules at S.T.P?
+(1) 11 g of CO₂ and 14 g of N₂
+(2) 16 g of O₃ and 16 g of CH₄
+(3) 5 g of H₂ and 40 g of CH₄
+(4) 28 g of N₂ and 22 g of CO₂
+= 3
+~ 5 g H₂ = 5/2 = 2.5 mol and 40 g CH₄ = 40/16 = 2.5 mol, so they have equal numbers of molecules. The other pairs are unequal: 0.25 vs 0.5, 1/3 vs 1, and 1 vs 0.5 mol.
+
+Q 84 | che | Solutions, Acids & Electrochemistry
+100 mL of 0.1 M HCl and 100 mL of 0.05 M H₂SO₄ are mixed and the solution is diluted to 2.0 L by adding water. The pH of the resulting solution is
+(1) 1
+(2) 3
+(3) 2
+(4) 4
+= 3
+~ H⁺ from HCl = 0.1 × 0.1 = 0.01 mol and from H₂SO₄ = 2 × 0.05 × 0.1 = 0.01 mol, a total of 0.02 mol. In 2.0 L, [H⁺] = 0.01 M, so pH = 2.
+
+Q 85 | che | Solutions, Acids & Electrochemistry
+According to Arrhenius theory of acids and bases, which of the following is an example of Arrhenius base?
+(1) H₂SO₄
+(2) NH₃
+(3) NaOH
+(4) CaO
+= 3
+~ An Arrhenius base is a substance that gives OH⁻ ions directly on dissolving in water. NaOH contains OH⁻ and releases it in water, so it is the textbook Arrhenius base. H₂SO₄ is an acid, and NH₃ and CaO contain no OH group.
+
+Q 86 | che | Solutions, Acids & Electrochemistry
+Electrolysis of an aqueous solution of Na₂SO₄ between Pt electrodes liberates a gas X at anode and gas Y at cathode. X and Y respectively are
+(1) H₂, O₂
+(2) O₂, H₂
+(3) SO₂, H₂
+(4) H₂, SO₂
+= 2
+~ Water is oxidised at the anode in preference to sulphate ions, giving O₂. Water is reduced at the cathode in preference to Na⁺, giving H₂. So X = O₂ and Y = H₂.
+
+Q 87 | che | Solutions, Acids & Electrochemistry
+The wrong statement regarding Galvanic cell is
+(1) In this spontaneous redox reaction occurs
+(2) Salt bridge maintains electrical neutrality between the two solutions
+(3) Anode is represented by (+) and cathode by (−)
+(4) At anode oxidation occurs
+= 3
+~ In a galvanic cell the anode, where oxidation releases electrons, is the negative terminal and the cathode is positive. Statement (3) has the signs reversed, so it is the wrong one.
+
+Q 88 | che | Solutions, Acids & Electrochemistry
+Which of the following is a weak electrolyte?
+(1) H₂CO₃
+(2) H₂SO₄
+(3) NaCl
+(4) NaOH
+= 1
+~ Carbonic acid ionises only partly in water, so it is a weak electrolyte. H₂SO₄, NaCl and NaOH ionise almost completely and are strong electrolytes.
+
+Q 89 | che | Water, Corrosion & Polymers
+The exhausted anion-exchange resin is regenerated with
+(1) dilute NaOH solution
+(2) dilute NaCl solution
+(3) dilute HCl solution
+(4) dilute Na₂SO₄ solution
+= 1
+~ An anion-exchange resin swaps its OH⁻ ions for anions in the water. Treating the exhausted resin with dilute NaOH puts OH⁻ back in place of the held anions. Dilute HCl is used to regenerate the cation-exchange resin.
+
+Q 90 | che | Water, Corrosion & Polymers
+A sample of water is known to contain Mg(HCO₃)₂ = 7.3 mg/L, Ca(HCO₃)₂ = 8.1 mg/L and 27.2 mg/L of CaSO₄. The total hardness associated with water sample (in ppm) in equivalents of CaCO₃ is (At.wt H=1, C=12, O=16, Mg=24, Ca=40, S=32)
+(1) 20
+(2) 25
+(3) 30
+(4) 40
+= 3
+~ CaCO₃ equivalents: Mg(HCO₃)₂ = 7.3 × 100/146 = 5, Ca(HCO₃)₂ = 8.1 × 100/162 = 5, CaSO₄ = 27.2 × 100/136 = 20. Total hardness = 5 + 5 + 20 = 30 ppm.
+
+Q 91 | che | Water, Corrosion & Polymers
+The type of functional group associated with cation exchange resin is
+(1) −OH
+(2) −SO₃H
+(3) −NH₂
+(4) −CHO
+= 2
+~ Cation-exchange resins carry acidic groups such as −SO₃H (or −COOH), whose H⁺ ions are exchanged for Ca²⁺ and Mg²⁺ in the water. Basic groups such as −NH₂ or −OH are found on anion-exchange resins.
+
+Q 92 | che | Water, Corrosion & Polymers
+Identify the incorrect statement about the corrosion
+(1) In the composition type of galvanic cell, metal with lower standard reduction potential undergoes corrosion
+(2) In stress cell type of galvanic cell, corrosion occurs at the stressed area of the metal
+(3) The rate of corrosion is more, when the area of cathode is smaller
+(4) In concentration cell type of galvanic cell, the metal below the water level undergoes corrosion readily
+= 3
+~ Corrosion is fastest when the anode is small and the cathode is large, because the current from a large cathode is concentrated on a small anode. A smaller cathode therefore slows corrosion, which makes statement (3) incorrect.
+
+Q 93 | che | Water, Corrosion & Polymers
+In galvanised iron
+(1) Zn acts as anode and Fe acts as cathode
+(2) Zn acts as cathode and Fe acts as anode
+(3) Sn acts as anode and Fe acts as cathode
+(4) Sn acts as cathode and Fe acts as anode
+= 1
+~ Galvanising coats iron with zinc. Zinc is more electropositive (lower reduction potential) than iron, so it acts as the sacrificial anode and the iron is protected as the cathode.
+
+Q 94 | che | Water, Corrosion & Polymers
+During vulcanization of raw rubber, the chemical added to it is
+(1) Sulphur
+(2) Phosphorus
+(3) Iodine
+(4) Sodium
+= 1
+~ Vulcanization means heating raw rubber with sulphur. The sulphur forms cross-links between the polymer chains, which makes the rubber harder, more elastic and less sticky.
+
+Q 95 | che | Water, Corrosion & Polymers
+Which of the following is a natural polymer?
+(1) Cellulose
+(2) Teflon
+(3) Polyvinylchloride
+(4) Neoprene rubber
+= 1
+~ Cellulose is a polysaccharide made by plants, so it is a natural polymer. Teflon, PVC and neoprene are all synthetic.
+
+Q 96 | che | Water, Corrosion & Polymers
+The structure of Buna-S polymer is
+(1) −[CH₂−CH=CH−CH₂−CH(C₆H₅)−CH₂]−n
+(2) −[CH₂−CH=CH−CH₂−CH₂−CH(CN)]−n
+(3) −[CH₂−C(Cl)=CH−CH₂]−n
+(4) −[NH−CO−NH−CH₂]−n
+= 1
+~ Buna-S is a copolymer of 1,3-butadiene and styrene, so its repeat unit is −CH₂−CH=CH−CH₂− joined to −CH(C₆H₅)−CH₂−. Option (2) is Buna-N (with acrylonitrile), (3) is neoprene and (4) is urea-formaldehyde.
+
+Q 97 | che | Water, Corrosion & Polymers
+The polymer used in making gaskets and non-stick coating utensils is
+(1) Polyvinyl chloride
+(2) Polystyrene
+(3) Polytetrafluoroethylene
+(4) Polythene
+= 3
+~ Polytetrafluoroethylene (Teflon) is chemically inert, heat resistant and has a very low coefficient of friction. That makes it suitable for non-stick cookware coatings and gaskets.
+
+Q 98 | che | Fuels, Environment & Engineering Materials
+Which of the following is not to be considered as a primary fuel?
+(1) Wood
+(2) Petroleum
+(3) Coke
+(4) Coal
+= 3
+~ Wood, petroleum and coal occur in nature and are primary fuels. Coke is made by carbonising coal, so it is a secondary (derived) fuel.
+
+Q 99 | che | Fuels, Environment & Engineering Materials
+The oxide of nitrogen responsible for depletion of ozone layer is
+(1) N₂O
+(2) NO₂
+(3) NO
+(4) N₂O₃
+= 3
+~ Nitric oxide destroys ozone catalytically: NO + O₃ → NO₂ + O₂, and NO₂ + O → NO + O₂ regenerates NO. So one NO molecule can break down many ozone molecules.
+
+Q 100 | che | Fuels, Environment & Engineering Materials
+The BOD of highly polluted water is
+(1) 17 ppm
+(2) 10 ppm
+(3) 8 ppm
+(4) 12 ppm
+= 1
+~ Clean water has a BOD of only a few ppm, while highly polluted water has a BOD of about 17 ppm or more. Of the values given, 17 ppm is the only one in the highly polluted range.
+
+Q 101 | civ | Strength of Materials & Structures
+The maximum value of Poisson's ratio is
+(1) 0.25
+(2) 0.50
+(3) 0.75
+(4) 1.0
+= 2
+~ Volumetric strain ε(1 − 2μ) cannot be negative under tension for a stable material, so 1 − 2μ ≥ 0 and μ can be at most 0.5 (the value for a perfectly incompressible material such as rubber).
+
+Q 102 | civ | Strength of Materials & Structures
+A rectangular bar of length L and cross section b × d is subjected to a tensile stress of σ. If μ is the Poisson's ratio of the material, then the volumetric strain is
+(1) (σ/2E)(1 − μ)
+(2) (σ/bdE)(1 − 2μ)
+(3) (σ/2E)(1 + 2μ)
+(4) (σ/E)(1 − 2μ)
+= 4
+~ The longitudinal strain is σ/E and each lateral strain is −μσ/E, so the volumetric strain is σ/E − 2μσ/E = (σ/E)(1 − 2μ).
+
+Q 103 | civ | Strength of Materials & Structures
+The percentage elongation and reduction in an area of sample tested to failure in tension is a measure of
+(1) Ductility
+(2) Brittleness
+(3) Malleability
+(4) Hardness
+= 1
+~ Ductility is the ability to deform plastically in tension before fracture, and it is quantified by the percentage elongation and percentage reduction in area in a tensile test.
+
+Q 104 | civ | Strength of Materials & Structures
+A compound bar made of steel and brass of equal length is subjected to a tensile load of 100 kN. The cross-sectional area of steel bar is twice that of the brass bar. The modulus of elasticity of steel and brass are 200 GPa and 100 GPa respectively. The load taken by the brass bar is
+(1) 20 kN
+(2) 25 kN
+(3) 50 kN
+(4) 75 kN
+= 1
+~ Both bars stretch equally, so loads are in the ratio of AE: Ps/Pb = (2A × 200)/(A × 100) = 4; with Ps + Pb = 100 kN, 5Pb = 100 and Pb = 20 kN.
+
+Q 105 | civ | Strength of Materials & Structures
+A uniform bar of length L, cross sectional area A, modulus of elasticity E is having self-weight W is hung at one end and attached a load equal to self-weight W at the other end. The elongation of a bar compared to that due to self-weight will be
+(1) half
+(2) twice
+(3) thrice
+(4) four times
+= 3
+~ Self-weight alone gives WL/(2AE); the end load W adds WL/(AE), so the total is 3WL/(2AE), which is three times the self-weight elongation.
+
+Q 106 | civ | Strength of Materials & Structures
+A simply supported beam of span 6 m is subjected to a uniformly distributed load of 24 kN/m over the left half of the span. The magnitude of shear force at mid-span is
+(1) zero
+(2) 18 kN
+(3) 36 kN
+(4) 54 kN
+= 2
+~ The total load is 24 × 3 = 72 kN acting 1.5 m from the left, so R_B = 72 × 1.5/6 = 18 kN and R_A = 54 kN; at mid-span the shear is 54 − 72 = −18 kN, i.e. 18 kN in magnitude (equal to R_B).
+
+Q 107 | civ | Strength of Materials & Structures
+If a simply supported beam AB of span 6 m is subjected to two concentrated loads each of magnitude 40 kN acting at the middle third points, then
+(1) shear force is maximum at mid-span
+(2) bending moment varies linearly between the loads
+(3) bending moment is constant between the loads
+(4) shear force varies linearly from support to load
+= 3
+~ With symmetric loads each reaction is 40 kN, so the shear force between the two loads is 40 − 40 = 0; zero shear means the bending moment is constant (40 × 2 = 80 kNm) in that middle third (pure bending).
+
+Q 108 | civ | Strength of Materials & Structures
+A simply supported beam AB of span 8 m is subjected to a uniformly distributed load of 24 kN/m throughout the length. The bending moment at 2 m from the left end A is equal to
+(1) 48 kNm
+(2) 128 kNm
+(3) 144 kNm
+(4) 192 kNm
+= 3
+~ Each reaction is 24 × 8/2 = 96 kN, so M at x = 2 m is 96 × 2 − 24 × 2 × 1 = 192 − 48 = 144 kNm.
+
+Q 109 | civ | Strength of Materials & Structures
+The slope of bending moment diagram between two points gives
+(1) Slope
+(2) Couple
+(3) Axial force
+(4) Shear force
+= 4
+~ Since dM/dx = V, the rate of change (slope) of the bending moment diagram at any section equals the shear force there.
+
+Q 110 | civ | Strength of Materials & Structures
+The shape of shear force diagram of a cantilever beam subjected to a concentrated load at the free end is
+(1) Rectangle
+(2) Triangle
+(3) Parabola
+(4) Ellipse
+= 1
+~ The shear force equals W at every section from the free end to the support, so the SFD is a constant band, i.e. a rectangle.
+
+Q 111 | civ | Strength of Materials & Structures
+For a beam subjected to constant bending moment M and flexural rigidity EI, then M/EI represents
+(1) Flexural stress
+(2) Rigidity of section
+(3) Radius of curvature
+(4) Curvature
+= 4
+~ From the bending equation M/I = E/R, 1/R = M/EI, so M/EI is the curvature (the reciprocal of the radius of curvature).
+
+Q 112 | civ | Strength of Materials & Structures
+For the same material, the ratio of flexural rigidity of beam of size b × d to that of another beam of size b × 2d is
+(1) 1/2
+(2) 1/4
+(3) 1/8
+(4) 1/16
+= 3
+~ With E the same, flexural rigidity EI is proportional to I = bd³/12, so the ratio is d³/(2d)³ = 1/8.
+
+Q 113 | civ | Strength of Materials & Structures
+For a given beam length, cross sectional area and material, maximum flexural resistance occurs when
+(1) depth of section is maximum
+(2) section modulus is maximum
+(3) moment of inertia is maximum
+(4) radius of gyration is minimum
+= 2
+~ The moment of resistance is M = σZ, so for a given permissible stress the beam resists the greatest bending moment when its section modulus Z = I/y_max is largest.
+
+Q 114 | civ | Strength of Materials & Structures
+If a cantilever beam is subjected to a downward concentrated load at the free end, then the nature of stress across the cross section developed will be
+(1) tensile at top and compressive at bottom
+(2) compressive at top and tensile at bottom
+(3) tensile at top and compressive at neutral axis
+(4) compressive at top and tensile at neutral axis
+= 1
+~ A cantilever under a downward load bends with a hogging (negative) moment, curving convex upward, so the top fibres are stretched (tension) and the bottom fibres are shortened (compression).
+
+Q 115 | civ | Strength of Materials & Structures
+If the section modulus for a rectangular beam having depth of 300 mm is 3 × 10⁶ mm³, then the width of beam is equal to
+(1) 90 mm
+(2) 100 mm
+(3) 150 mm
+(4) 200 mm
+= 4
+~ For a rectangle Z = bd²/6, so b = 6Z/d² = 6 × 3 × 10⁶/300² = 18 × 10⁶/90000 = 200 mm.
+
+Q 116 | civ | Strength of Materials & Structures
+For a symmetrical I-section, the intensity of shear stress is maximum at
+(1) the extreme fibers
+(2) centroid of the section
+(3) in web at the junction of flange and web
+(4) in flange at the junction of flange and web
+= 2
+~ In τ = VAȳ/(Ib), the first moment Aȳ is greatest at the neutral axis and the width b there is the thin web, so the shear stress peaks at the centroidal (neutral) axis of the I-section.
+
+Q 117 | civ | Strength of Materials & Structures
+The variation of shear stress over a solid circular section of beam follows
+(1) an inclined line
+(2) a circular curve
+(3) an elliptical curve
+(4) a parabolic curve
+= 4
+~ For a solid circular section the shear stress works out to τ = (4V/3πR⁴)(R² − y²), a parabola in y that is zero at the top and bottom and maximum at the neutral axis.
+
+Q 118 | civ | Strength of Materials & Structures
+If the maximum shear stress permitted in a rectangular beam of width 100 mm and depth 200 mm is 15 N/mm², then the corresponding maximum shear force is equal to
+(1) 100 kN
+(2) 150 kN
+(3) 200 kN
+(4) 300 kN
+= 3
+~ For a rectangle τ_max = 1.5V/(bd), so V = τ_max × bd/1.5 = 15 × 100 × 200/1.5 = 200000 N = 200 kN.
+
+Q 119 | civ | Strength of Materials & Structures
+If the maximum and average shear stress in a solid circular section are represented by τ_max and τ_avg respectively, then
+(1) τ_avg = 1.33 τ_max
+(2) τ_avg = 0.75 τ_max
+(3) τ_max = 0.67 τ_avg
+(4) τ_max = 1.5 τ_avg
+= 2
+~ For a solid circular section τ_max = (4/3)τ_avg, so τ_avg = (3/4)τ_max = 0.75 τ_max.
+
+Q 120 | civ | Strength of Materials & Structures
+The strain energy per unit volume of a bar having modulus of elasticity E subjected to an axial tensile stress of σ is
+(1) σ²/E
+(2) σ²/2E
+(3) σ²/4E
+(4) σ²/8E
+= 2
+~ Strain energy per unit volume is the area under the linear stress–strain line, ½ × σ × ε = ½ × σ × σ/E = σ²/2E (the modulus of resilience at the elastic limit).
+
+Q 121 | civ | Strength of Materials & Structures
+A simply supported beam of span L is subjected to a concentrated load of W acting at midspan. If the load is changed to a uniformly distributed load over the whole span, then the ratio of maximum deflection at mid-span will be
+(1) 8/5
+(2) 5/8
+(3) 1/4
+(4) 1/2
+= 1
+~ The central point load gives WL³/48EI and the same total load spread as a UDL gives 5WL³/384EI, so the ratio is (1/48)/(5/384) = 384/240 = 8/5.
+
+Q 122 | civ | Strength of Materials & Structures
+Which of the following methods are used for computing the deflections in beams
+(1) Moment area method and Mohr's circle method
+(2) Moment area method and double integration method
+(3) Macaulay's method and Mohr's circle method
+(4) Macaulay's method and Hardy cross method
+= 2
+~ The moment-area method and the double-integration method are both standard ways of finding beam slopes and deflections; Mohr's circle is for stress transformation and Hardy Cross is for pipe networks or moment distribution, not deflection.
+
+Q 123 | civ | Strength of Materials & Structures
+The slope at the free end of a cantilever beam of length 3 m subjected to a concentrated load of 25 kN is 0.01 radians. The deflection at the free end is
+(1) 20 mm
+(2) 16.6 mm
+(3) 12 mm
+(4) 8 mm
+= 1
+~ For an end point load θ = WL²/2EI and δ = WL³/3EI, so δ = (2L/3)θ = (2 × 3000/3) × 0.01 = 20 mm.
+
+Q 124 | civ | Strength of Materials & Structures
+A cantilever beam of span 2L is subjected to a uniformly distributed load of w/m over the entire span. If the flexural rigidity of the beam is EI, then the deflection at the free end is equal to
+(1) wL⁴/8EI
+(2) wL⁴/6EI
+(3) wL⁴/3EI
+(4) 2wL⁴/EI
+= 4
+~ The free-end deflection of a cantilever under UDL is wℓ⁴/8EI; with ℓ = 2L this is w(16L⁴)/8EI = 2wL⁴/EI.
+
+Q 125 | civ | Strength of Materials & Structures
+A simply supported beam AB of span L is subjected to a concentrated load of W at a distance of L/3 from the left end A. Which of the following statement is correct?
+(1) Maximum slope occurs at the left support A
+(2) Maximum slope occurs at the right support B
+(3) Maximum slope occurs under the concentrated load
+(4) Maximum deflection occurs under the concentrated load
+= 1
+~ With a = L/3 and b = 2L/3, θ_A = Wab(L + b)/6EIL and θ_B = Wab(L + a)/6EIL; since b > a, θ_A is larger, so the greatest slope is at support A, the support nearer the load (maximum deflection lies between the load and midspan, not under the load).
+
+Q 126 | civ | Strength of Materials & Structures
+A cantilever beam AB is fixed at A and supported by a prop at B. If it is subjected to a uniformly distributed load of w/m over the whole span, then
+(1) The maximum bending moment occurs at mid-span
+(2) The maximum shear force occurs at the prop support B
+(3) The maximum sagging bending moment occurs at the support A
+(4) The maximum hogging bending moment occurs at the support A
+= 4
+~ The prop reaction is 3wL/8, giving a hogging moment of wL²/8 at the fixed end A (larger than the maximum sagging moment 9wL²/128 at 3L/8 from B); the maximum shear 5wL/8 is also at A, not at the prop.
+
+Q 127 | civ | Strength of Materials & Structures
+In a long column, the permissible stress can be increased by increasing the
+(1) Slenderness ratio
+(2) Radius of gyration
+(3) Length of column
+(4) Eccentricity
+= 2
+~ The buckling stress of a long column is π²E/(Le/k)², so increasing the radius of gyration k lowers the slenderness ratio and raises the permissible stress; increasing length, slenderness or eccentricity reduces it.
+
+Q 128 | civ | Strength of Materials & Structures
+The slenderness ratio of a column is zero when its length is
+(1) equal to its radius of gyration
+(2) very large
+(3) equal to actual length
+(4) supported on all sides throughout its length
+= 4
+~ A column restrained laterally on all sides along its whole length cannot buckle, so its effective (unsupported) length and hence the slenderness ratio Le/k is taken as zero.
+
+Q 129 | civ | Strength of Materials & Structures
+If the equivalent length of a column with one end fixed and the other free is 6 m, then the actual length of column is
+(1) 3 m
+(2) 4.24 m
+(3) 6 m
+(4) 12 m
+= 1
+~ For a column fixed at one end and free at the other the effective length is 2L, so 2L = 6 m and L = 3 m.
+
+Q 130 | civ | Strength of Materials & Structures
+A solid circular column of 200 mm diameter and 5 m long is hinged at both ends. Slenderness ratio of column is equal to
+(1) 40
+(2) 50
+(3) 100
+(4) 250
+= 3
+~ For a solid circle k = d/4 = 50 mm, and with both ends hinged Le = L = 5000 mm, so the slenderness ratio is 5000/50 = 100.
+
+Q 131 | civ | Strength of Materials & Structures
+The buckling load for a column of length L and flexural rigidity EI with both ends hinged is
+(1) π²EI/L²
+(2) π²L²/EI
+(3) 2π²EI/L²
+(4) π²EI/2L²
+= 1
+~ Euler's crippling load is π²EI/Le², and for both ends hinged the effective length Le equals L, giving π²EI/L².
+
+Q 132 | civ | Strength of Materials & Structures
+In a simple triangular truss subjected to a vertical load at its apex, how is the load primarily transferred to the supports?
+(1) Entirely as vertical forces in the side members
+(2) An axial forces along the inclined members, creating compression and tension
+(3) As bending moments in the horizontal base member
+(4) Equally divided into shear forces at each joint
+= 2
+~ Truss members are pin-jointed two-force members, so the apex load is carried as axial forces: the inclined rafters go into compression and the horizontal tie goes into tension, delivering the load to the supports.
+
+Q 133 | civ | Strength of Materials & Structures
+If a statically determinate pin jointed plane truss consists of 3 unknown reaction components with 5 joints, then the number of members required is
+(1) 5
+(2) 6
+(3) 7
+(4) 8
+= 3
+~ For a statically determinate plane truss m + r = 2j, so m = 2 × 5 − 3 = 7 members.
+
+Q 134 | civ | Strength of Materials & Structures
+For no tension to be developed at the base of the retaining wall of width 6 m, the resultant force will intersect the base at a distance of
+(1) 1 m from the center line of base
+(2) 1 m from the heel
+(3) 1 m from the toe
+(4) 0.75 m from the center line of base
+= 1
+~ No tension requires the resultant to lie within the middle third, i.e. eccentricity e ≤ b/6 = 6/6 = 1 m, so at the limit it cuts the base 1 m from the centre line.
+
+Q 135 | civ | Strength of Materials & Structures
+A cantilever retaining wall of height 4 m retains soil of 18 kN/m³ density up to top. If the coefficient of active earth pressure is 1/3, then the maximum bending moment induced in the stem is
+(1) 72 kNm
+(2) 48 kNm
+(3) 64 kNm
+(4) 128 kNm
+= 3
+~ Active thrust per metre P = Ka·γ·H²/2 = (1/3)(18)(4²)/2 = 48 kN, acting H/3 = 4/3 m above the base. The stem moment at the base is M = 48 × 4/3 = 64 kNm.
+
+Q 136 | civ | Strength of Materials & Structures
+If the effective length and diameter of the column are 3 m and 300 mm respectively, then the type of column is
+(1) Short column
+(2) Medium column
+(3) Long column
+(4) Slender column
+= 1
+~ Slenderness ratio Le/D = 3000/300 = 10, which is less than 12, so as per IS 456 it is a short column.
+
+Q 137 | civ | Strength of Materials & Structures
+The direct stress due to self-weight and extreme bending stress at the base of masonry dam are 200 kN/m² and 300 kN/m² respectively. The maximum and minimum stresses respectively are
+(1) 30 kN/m², 10 kN/m²
+(2) 50 kN/m², 10 kN/m²
+(3) 50 kN/m², −10 kN/m²
+(4) 30 kN/m², −10 kN/m²
+= 3
+~ Resultant stresses are direct ± bending: σmax = 200 + 300 = 500 kN/m² and σmin = 200 − 300 = −100 kN/m² (tension). The keyed option has the same pattern (sum, negative difference) but is printed one-tenth of these values.
+
+Q 138 | civ | Strength of Materials & Structures
+If the diameter of the column increases by two times, then Euler's buckling load
+(1) decreases by four times
+(2) increases by four times
+(3) decreases by eight times
+(4) increases by sixteen times
+= 4
+~ Euler load P = π²EI/Le² and for a circular section I = πd⁴/64, so P ∝ d⁴. Doubling d multiplies the load by 2⁴ = 16.
+
+Q 139 | civ | Strength of Materials & Structures
+If the crushing load of a column is 1000 kN and the Euler load is 1000 kN, then the Rankine load is
+(1) 500 kN
+(2) 1000 kN
+(3) 1500 kN
+(4) 2000 kN
+= 1
+~ Rankine's formula: 1/PR = 1/Pc + 1/PE = 1/1000 + 1/1000 = 2/1000, so PR = 500 kN.
+
+Q 140 | civ | Strength of Materials & Structures
+If φ is the angle of internal friction for cohesionless soil, then the coefficient of active earth pressure is
+(1) (1 − sin φ)/(1 + sin φ)
+(2) (1 + sin φ)/(1 − sin φ)
+(3) (1 − tan φ)/(1 + tan φ)
+(4) (1 − cos φ)/(1 + cos φ)
+= 1
+~ By Rankine's theory for a cohesionless soil with a vertical smooth wall and level backfill, Ka = (1 − sin φ)/(1 + sin φ) = tan²(45° − φ/2); its reciprocal is the passive coefficient Kp.
+
+Q 141 | civ | Construction, Materials & Estimation
+As per IS:456-2000, for concrete to be used in RCC works, the permissible limit of inorganic solids in water is
+(1) 400 mg/l
+(2) 500 mg/l
+(3) 2000 mg/l
+(4) 3000 mg/l
+= 4
+~ IS 456 (Table 1) limits inorganic solids in mixing water to 3000 mg/l; organic solids are limited to 200 mg/l.
+
+Q 142 | civ | Construction, Materials & Estimation
+The target mean compressive strength for mix design of M25 grade concrete is
+(1) 25 N/mm²
+(2) 29.5 N/mm²
+(3) 31.6 N/mm²
+(4) 33.25 N/mm²
+= 3
+~ Target mean strength f'ck = fck + 1.65s; for M25 the assumed standard deviation s = 4 N/mm², so f'ck = 25 + 1.65 × 4 = 31.6 N/mm².
+
+Q 143 | civ | Construction, Materials & Estimation
+The characteristic compressive strength of M25 grade concrete is
+(1) 25 MPa
+(2) 50 MPa
+(3) 75 MPa
+(4) 100 MPa
+= 1
+~ The number in a grade designation is the characteristic 28-day cube compressive strength, so M25 has fck = 25 N/mm² = 25 MPa.
+
+Q 144 | civ | Strength of Materials & Structures
+The minimum effective depth of a cantilever beam of span 3.5 m to satisfy the vertical deflection limit is
+(1) 175 mm
+(2) 350 mm
+(3) 400 mm
+(4) 500 mm
+= 4
+~ IS 456 gives a basic span/effective depth ratio of 7 for cantilevers, so d = 3500/7 = 500 mm.
+
+Q 145 | civ | Strength of Materials & Structures
+The minimum tension reinforcement of Fe 500 grade required for the beam of width 300 mm and effective depth 500 mm is
+(1) 225 mm²
+(2) 255 mm²
+(3) 375 mm²
+(4) 6000 mm²
+= 2
+~ IS 456 minimum tension steel: As/(bd) = 0.85/fy, so As = 0.85 × 300 × 500/500 = 255 mm².
+
+Q 146 | civ | Strength of Materials & Structures
+A rectangular beam of width 230 mm and effective depth 400 mm is reinforced with Fe 415 steel reinforcement. The limiting depth of neutral axis is
+(1) 144 mm
+(2) 180 mm
+(3) 192 mm
+(4) 212 mm
+= 3
+~ For Fe 415, xu,max/d = 0.48, so xu,max = 0.48 × 400 = 192 mm (the width does not enter).
+
+Q 147 | civ | Strength of Materials & Structures
+The effective length of a cantilever beam of length 2 m having an effective depth of 400 mm embedded into a support of 300 mm width is
+(1) 2.15 m
+(2) 2.2 m
+(3) 2.3 m
+(4) 2.4 m
+= 2
+~ IS 456 takes the effective length of a cantilever as its length to the face of the support plus half the effective depth: 2 + 0.4/2 = 2.2 m.
+
+Q 148 | civ | Strength of Materials & Structures
+A T-beam behave as a rectangular beam of width equal to its flange, if its neutral axis
+(1) falls within the flange
+(2) falls below the flange
+(3) falls below the centroidal axis of the beam
+(4) coincides with the geometrical center of the beam
+= 1
+~ If the neutral axis lies within the flange, the whole compression zone is a rectangle of width bf, and the concrete below the NA is in tension and ignored, so the section is designed as a rectangular beam of width bf.
+
+Q 149 | civ | Strength of Materials & Structures
+In a rectangular beam of width 300 mm and effective depth 600 mm, if the design shear strength of concrete is 0.5 N/mm², then the shear capacity of beam without shear reinforcement is
+(1) 9 kN
+(2) 90 kN
+(3) 540 kN
+(4) 900 kN
+= 2
+~ Vc = τc·b·d = 0.5 × 300 × 600 = 90 000 N = 90 kN.
+
+Q 150 | civ | Construction, Materials & Estimation
+The length of the straight portion of a steel bar of diameter φ beyond the end of the hook should not be less than
+(1) 2φ
+(2) 4φ
+(3) 8φ
+(4) 16φ
+= 2
+~ A standard hook must be finished with a straight extension of at least 4φ beyond the end of the bend.
+
+Q 151 | civ | Strength of Materials & Structures
+As per IS:456-2000, maximum spacing for main reinforcement in a slab of effective depth d is
+(1) 3d or 300 mm whichever is less
+(2) 3d or 300 mm whichever is more
+(3) 5d or 450 mm whichever is less
+(4) 5d or 450 mm whichever is more
+= 1
+~ IS 456 limits main bars in slabs to the smaller of 3d and 300 mm; distribution bars are limited to the smaller of 5d and 450 mm.
+
+Q 152 | civ | Strength of Materials & Structures
+As per IS:456-2000, for slabs spanning in two directions with corners held down, the width of middle strip is
+(1) half the width of the slab
+(2) two-third of the width of the slab
+(3) three-fourth of the width of the slab
+(4) four-fifth of the width of the slab
+= 3
+~ In IS 456 Annex D, each direction is divided into a middle strip of three-quarters of the width and two edge strips of one-eighth each.
+
+Q 153 | civ | Strength of Materials & Structures
+If σcbc is the permissible compressive stress in bending in concrete, σst is the permissible tensile stress in steel, d is effective depth of beam and x is depth of neutral axis, then which of the following relation holds in working stress method of design.
+(1) σcbc = (σst/m)·x/(d − x)
+(2) σcbc = (σst/m)·(d − x)/x
+(3) σcbc = m·σst·x/(d − x)
+(4) σcbc = m·σst·(d − x)/x
+= 1
+~ From the linear strain diagram, concrete stress at the extreme fibre and steel stress divided by m are in the ratio of their distances from the NA: σcbc/(σst/m) = x/(d − x), which gives option 1.
+
+Q 154 | civ | Strength of Materials & Structures
+For a singly reinforced beam, if d and x are effective depth and depth of neutral axis respectively, then the lever arm of the beam is
+(1) d − x/2
+(2) d + x/2
+(3) d + x/3
+(4) d − x/3
+= 4
+~ In working stress design the compressive stress is triangular, so its resultant acts x/3 below the top fibre and the lever arm to the steel is z = d − x/3.
+
+Q 155 | civ | Strength of Materials & Structures
+In working stress method of design, the allowable tensile stress in High Yield Strength Deformed steel used in reinforced cement concrete is
+(1) 140 N/mm²
+(2) 180 N/mm²
+(3) 230 N/mm²
+(4) 415 N/mm²
+= 3
+~ For HYSD bars (Fe 415) the permissible tensile stress in working stress design is 230 N/mm²; 140 N/mm² applies to mild steel.
+
+Q 156 | civ | Strength of Materials & Structures
+As per IS:456-2000, the maximum compressive strain in concrete in axial compression is
+(1) 0.03
+(2) 0.003
+(3) 0.02
+(4) 0.002
+= 4
+~ IS 456 limits the concrete strain to 0.002 in axial compression; 0.0035 is the limit in bending.
+
+Q 157 | civ | Strength of Materials & Structures
+A short axially loaded square column of size 500 mm × 500 mm, the minimum area of longitudinal reinforcement as per IS: 456 is
+(1) 2500 mm²
+(2) 2000 mm²
+(3) 1250 mm²
+(4) 375 mm²
+= 2
+~ The minimum longitudinal steel in a column is 0.8% of the gross area: 0.008 × 500 × 500 = 2000 mm².
+
+Q 158 | civ | Strength of Materials & Structures
+When designing a short RCC column subjected to axial compression, the permissible stress in concrete is taken as
+(1) The full characteristic strength of concrete
+(2) Equal to the yield strength of steel reinforcement
+(3) A fraction of the characteristic strength, reduced by a factor of safety
+(4) Independent of the grade of concrete used
+= 3
+~ Design and permissible stresses in concrete are always a fraction of fck obtained by applying a factor of safety (e.g. 0.4fck in the short-column formula), never the full strength.
+
+Q 159 | civ | Strength of Materials & Structures
+According to IS:456-2000, for an RCC footing on soil, the thickness of footing at the edge shall not be less than
+(1) 50 mm
+(2) 100 mm
+(3) 150 mm
+(4) 200 mm
+= 3
+~ IS 456 requires the edge thickness of a reinforced concrete footing on soil to be at least 150 mm (300 mm for footings on piles).
+
+Q 160 | civ | Strength of Materials & Structures
+A square footing for a column carries an axial load of 1800 kN. The self-weight of footing is taken as 10% of the column load. If the safe bearing capacity of soil is 180 kN/m², then the minimum area of footing required will be
+(1) 10 m²
+(2) 11 m²
+(3) 18 m²
+(4) 19 m²
+= 2
+~ Total load = 1800 + 180 = 1980 kN, so the area needed is 1980/180 = 11 m².
+
+Q 161 | civ | Surveying
+The line joining main survey stations is called
+(1) Tie line
+(2) Check line
+(3) Survey line
+(4) Proof line
+= 3
+~ A line joining two main survey stations is a main survey line; tie lines join subsidiary stations and check (proof) lines are run only to check the framework.
+
+Q 162 | civ | Surveying
+During distance measurement in chaining, the compensating error is caused by
+(1) sag in chain
+(2) bad ranging
+(3) pull in chain
+(4) careless holding and marking
+= 4
+~ Errors from careless holding and marking are as likely to make a reading too long as too short, so they tend to cancel (compensating); sag and bad ranging always make the measured length too long (cumulative).
+
+Q 163 | civ | Surveying
+The fore bearing of the line AB and BC are 30° and 150° respectively. The included angle between AB and BC is
+(1) 30°
+(2) 60°
+(3) 90°
+(4) 120°
+= 2
+~ At B, the back bearing of AB is 30° + 180° = 210°, so the included angle ABC = 210° − 150° = 60° (the deflection angle is 120°).
+
+Q 164 | civ | Surveying
+If the whole circle bearing of a line AB is 293°30′, then the reduced bearing of line BA is
+(1) N 23°30′ W
+(2) N 66°30′ W
+(3) S 23°30′ E
+(4) S 66°30′ E
+= 4
+~ The WCB of BA is 293°30′ − 180° = 113°30′, which lies in the SE quadrant, so its reduced bearing is S (180° − 113°30′) E = S 66°30′ E.
+
+Q 165 | civ | Surveying
+In a fly levelling, if the staff reading of back sight is greater than the staff reading of fore sight, then the ground level indicates a
+(1) fall
+(2) rise
+(3) level surface
+(4) horizontal surface
+= 2
+~ A smaller staff reading means higher ground, so when BS > FS the forward point is higher and BS − FS is a rise.
+
+Q 166 | civ | Surveying
+The ratio of correction for curvature to correction for refraction is
+(1) 4
+(2) 6
+(3) 7
+(4) 9
+= 3
+~ Curvature correction = 0.0785d² and refraction correction = 0.0112d² (one-seventh of it), so the ratio is 7.
+
+Q 167 | civ | Surveying
+For measuring vertical angles, the theodolite must be levelled with reference to the
+(1) bubble tube on the plate level
+(2) altitude bubble on the telescope
+(3) altitude bubble on the index frame
+(4) altitude bubble on both telescope and the index frame
+= 3
+~ Vertical angles are read against the vernier (index) frame, so before taking them the altitude bubble on the index frame must be centred to make the vernier zero line horizontal.
+
+Q 168 | civ | Surveying
+If the latitude and departure of a line AB are 40 m and 30 m respectively, then the length of line AB is
+(1) 10 m
+(2) 35 m
+(3) 50 m
+(4) 70 m
+= 3
+~ Length = √(latitude² + departure²) = √(40² + 30²) = √2500 = 50 m.
+
+Q 169 | civ | Surveying
+If the sum of north latitudes is more than the sum of south latitudes and sum of west departures is more than the sum of east departures, then the bearing of the closed line is in
+(1) NW quadrant
+(2) NE quadrant
+(3) SW quadrant
+(4) SE quadrant
+= 1
+~ The net latitude is positive (northward) and the net departure is westward, so the closing line (closing error) has N and W components and its bearing lies in the NW quadrant.
+
+Q 170 | civ | Surveying
+In which of the following circumstances can the contour lines of different elevations intersect each other
+(1) Pond
+(2) Cave
+(3) Valley
+(4) River
+= 2
+~ Contours of different elevations can cross only where the ground overhangs, as in a cave or an overhanging cliff, so that two levels lie above the same plan position.
+
+Q 171 | civ | Surveying
+Which of the following methods are used for computing the area?
+(1) Bowditch method and Transit method
+(2) Bowditch method and Trapezoidal method
+(3) Simpson's method and Manning's method
+(4) Simpson's method and Trapezoidal method
+= 4
+~ The trapezoidal rule and Simpson's one-third rule compute areas from offsets; Bowditch and transit rules adjust traverses and Manning's formula is for open-channel flow.
+
+Q 172 | civ | Surveying
+Stadia interval factor is the ratio of
+(1) focal length of objective to stadia interval
+(2) stadia interval to focal length of objective
+(3) multiplying constant to additive constant
+(4) additive constant to multiplying constant
+= 1
+~ The multiplying constant (stadia interval factor) k = f/i, the focal length of the objective divided by the stadia hair interval, usually made equal to 100.
+
+Q 173 | civ | Surveying
+Global positioning system can be used for
+(1) preparation of maps and detection of underground mines
+(2) preparation of maps and tracking of movement of vehicles
+(3) detection of underground mines and tracking of movement of vehicles
+(4) design of hydraulic structures and quantity surveying
+= 2
+~ GPS gives positions from satellite signals, so it is used for mapping and for tracking vehicles; its signals do not reach underground, so it cannot detect mines.
+
+Q 174 | civ | Surveying
+Which of the following options represent the relation between fundamental lines of theodolite?
+(1) The trunnion axis must be parallel to the line of sight
+(2) The axis of the plate level must be parallel to the vertical axis
+(3) The axis of altitude level must be parallel to the line of collimation
+(4) The axis of the striding level must be perpendicular to the transit axis
+= 3
+~ In a properly adjusted theodolite, the axis of the altitude (telescope) level is parallel to the line of collimation; the other options reverse the true relations (the trunnion axis is perpendicular to the line of sight, the plate level axis is perpendicular to the vertical axis, and the striding level axis is parallel to the trunnion axis).
+
+Q 175 | civ | Surveying
+The RL of point A is 100.0 m and its back sight is 2.000 m. If the next reading on the change point is 1.500 m, then the RL of change point is
+(1) 98.5 m
+(2) 100.5 m
+(3) 102.0 m
+(4) 103.5 m
+= 2
+~ Height of instrument = 100.0 + 2.000 = 102.0 m; RL of change point = 102.0 − 1.500 = 100.5 m.
+
+Q 176 | civ | Hydraulics & Water Resources
+Flow of fluid takes place due to
+(1) Viscosity
+(2) Surface tension
+(3) Compressibility
+(4) Deformation under shear force
+= 4
+~ A fluid deforms continuously under any shear force, however small, and this continuous deformation is what we call flow.
+
+Q 177 | civ | Hydraulics & Water Resources
+A fluid whose viscosity does not change with the rate of deformation or shear strain is known as
+(1) Ideal fluid
+(2) Real fluid
+(3) Newtonian fluid
+(4) Non-Newtonian fluid
+= 3
+~ A Newtonian fluid obeys τ = μ du/dy with μ constant, so its viscosity does not depend on the rate of shear strain.
+
+Q 178 | civ | Hydraulics & Water Resources
+Centre of pressure on an inclined plane is
+(1) at metacenter
+(2) at the centroid
+(3) above the centroid
+(4) below the centroid
+= 4
+~ Pressure increases with depth, so the resultant acts at a depth h̄ + I_G sin²θ/(A h̄), which is greater than the centroid depth; the centre of pressure lies below the centroid.
+
+Q 179 | civ | Hydraulics & Water Resources
+A U-tube manometer is commonly used to measure
+(1) The velocity of fluid flow
+(2) The pressure difference between two points
+(3) The temperature of a fluid
+(4) The density of a solid
+= 2
+~ A U-tube (differential) manometer balances liquid columns to measure the pressure at a point or the pressure difference between two points.
+
+Q 180 | civ | Hydraulics & Water Resources
+Steady flow occurs when
+(1) fluid parameters change steadily with time
+(2) velocity of flow at any point remains constant
+(3) fluid parameters do not change with time at any point
+(4) fluid parameters do not change from point to point
+= 3
+~ In steady flow all flow properties (velocity, pressure, density) at a given point do not change with time; no change from point to point would be uniform flow.
+
+Q 181 | civ | Hydraulics & Water Resources
+In Bernoulli's equation, each term represents
+(1) Specific energy
+(2) Energy per unit mass
+(3) Energy per unit volume
+(4) Energy per unit weight
+= 4
+~ In the form p/ρg + V²/2g + z = constant, each term has units of metres (head), that is, energy per unit weight of fluid.
+
+Q 182 | civ | Hydraulics & Water Resources
+The minor loss due to sudden contraction is due to
+(1) cavitation
+(2) flow contraction
+(3) boundary friction
+(4) expansion of flow after sudden contraction
+= 4
+~ After a sudden contraction the jet forms a vena contracta and then expands to fill the smaller pipe; the head loss comes mainly from this expansion after the vena contracta.
+
+Q 183 | civ | Hydraulics & Water Resources
+If the pipes are connected in parallel, the total loss of head is
+(1) the same in each pipe
+(2) equal to sum of head losses in each pipe
+(3) equal to sum of the squares of head losses in each pipe
+(4) equal to the reciprocal of the sum of head losses in each pipe
+= 1
+~ Parallel pipes join the same two junctions, so the head loss across each pipe is the same, while the discharges add up.
+
+Q 184 | civ | Hydraulics & Water Resources
+The tangent drawn to the instantaneous velocity in a flow field is called
+(1) Path line
+(2) Time line
+(3) Stream line
+(4) Streak line
+= 3
+~ A streamline is a curve whose tangent at every point gives the direction of the instantaneous velocity there.
+
+Q 185 | civ | Hydraulics & Water Resources
+The Reynold's number for a laminar flow through pipes should be
+(1) less than 2000
+(2) less than 4000
+(3) greater than 2000
+(4) between 2000 and 4000
+= 1
+~ Pipe flow is laminar for Re below about 2000, transitional from 2000 to 4000 and turbulent above 4000.
+
+Q 186 | civ | Hydraulics & Water Resources
+The most economical channel section has a
+(1) maximum area for a given flow
+(2) minimum wetted perimeter
+(3) minimum roughness coefficient
+(4) maximum velocity of flow
+= 2
+~ For a given area, slope and roughness, the discharge is greatest when the hydraulic radius is greatest, that is, when the wetted perimeter is a minimum; this is the most economical section.
+
+Q 187 | civ | Hydraulics & Water Resources
+The Chezy's constant
+(1) is dimensionless
+(2) has the dimension of velocity
+(3) has the dimension of L^(1/2)T⁻¹
+(4) has the dimension of L^(3/2)T⁻¹
+= 3
+~ From V = C√(RS), C = V/√(RS); with S dimensionless, C has dimensions (L T⁻¹)/L^(1/2) = L^(1/2)T⁻¹.
+
+Q 188 | civ | Hydraulics & Water Resources
+If the depth of flow in a rectangular notch is H, then the discharge is
+(1) directly proportional to H^(3/2)
+(2) directly proportional to H^(5/2)
+(3) inversely proportional to H^(3/2)
+(4) inversely proportional to H^(5/2)
+= 1
+~ For a rectangular notch Q = (2/3) Cd L √(2g) H^(3/2), so Q ∝ H^(3/2); H^(5/2) applies to a triangular notch.
+
+Q 189 | civ | Hydraulics & Water Resources
+The priming of a centrifugal pump is necessary to
+(1) reduce pressure
+(2) increase discharge
+(3) reduce the temperature of pump
+(4) remove air from the parts of pump
+= 4
+~ Priming fills the suction pipe, casing and delivery pipe up to the valve with liquid and drives out air, because an impeller spinning in air cannot produce enough suction to lift water.
+
+Q 190 | civ | Hydraulics & Water Resources
+Which of the following is an impulse turbine?
+(1) Pelton wheel
+(2) Kaplan turbine
+(3) Francis turbine
+(4) Centrifugal pump
+= 1
+~ The Pelton wheel converts all the available head into jet kinetic energy at atmospheric pressure, so it is an impulse turbine; Kaplan and Francis are reaction turbines, and a centrifugal pump is not a turbine.
+
+Q 191 | civ | Hydraulics & Water Resources
+Precipitation in the form of irregular pellets or lumps of ice of size more than 8 mm is known as
+(1) Fog
+(2) Glaze
+(3) Sleet
+(4) Hail
+= 4
+~ Hail is precipitation as irregular balls or lumps of ice larger than about 8 mm; sleet is frozen raindrops, glaze is ice coating formed by freezing rain, and fog is a suspension of tiny droplets.
+
+Q 192 | civ | Hydraulics & Water Resources
+For a catchment, the duration and intensity of rainfall are 2 hours and 3 cm/hour respectively. If the infiltration and evaporation losses are 16 mm and 8 mm respectively, then the runoff of catchment is
+(1) 68 mm
+(2) 36 mm
+(3) 28 mm
+(4) 12 mm
+= 2
+~ Rainfall = 2 h × 30 mm/h = 60 mm; runoff = 60 − (16 + 8) = 36 mm.
+
+Q 193 | civ | Hydraulics & Water Resources
+The flood absorption capacity of a reservoir is
+(1) equal to the dead storage
+(2) the water it can absorb through seepage
+(3) the storage between dead storage level and full supply level
+(4) the storage between full supply level and maximum water level
+= 4
+~ The surcharge storage between the full reservoir (supply) level and the maximum water level is what absorbs flood inflow; storage between dead storage level and FRL is the useful (live) storage.
+
+Q 194 | civ | Hydraulics & Water Resources
+Which method of irrigation has the highest irrigation efficiency?
+(1) Furrow irrigation
+(2) Sprinkler irrigation
+(3) Drip irrigation
+(4) Border strip irrigation
+= 3
+~ Drip irrigation delivers water slowly right at the root zone with very little evaporation, runoff or deep percolation, so its efficiency (about 90% or more) is the highest.
+
+Q 195 | civ | Hydraulics & Water Resources
+The saturation capacity, field capacity, optimum moisture content and permanent wilting point of a soil are 47%, 27%, 18% and 14% respectively. The available moisture for the crops grown in the soil is
+(1) 4%
+(2) 13%
+(3) 20%
+(4) 33%
+= 2
+~ Available moisture = field capacity − permanent wilting point = 27% − 14% = 13%.
+
+Q 196 | civ | Hydraulics & Water Resources
+The actual depth of watering in the field is 16 cm, conveyance losses are 20% and irrigation efficiency is 80%. The depth of water required at the canal outlet is
+(1) 16 cm
+(2) 20 cm
+(3) 25 cm
+(4) 100 cm
+= 3
+~ Water needed at the field = 16/0.80 = 20 cm; with 20% conveyance loss, depth at the canal outlet = 20/0.80 = 25 cm.
+
+Q 197 | civ | Hydraulics & Water Resources
+For lined canals, the free board is measured from the
+(1) top of the lining to the bed of the canal
+(2) full supply level to the top of the lining
+(3) full supply level to the top of the bank
+(4) top of the bank to the top of the lining
+= 2
+~ In a lined canal, freeboard is the vertical distance from the full supply level to the top of the lining; for unlined canals it is measured to the top of the bank.
+
+Q 198 | civ | Hydraulics & Water Resources
+A cross-drainage work in which a canal is provided above the natural drainage is called
+(1) an aqueduct
+(2) a canal syphon
+(3) a level crossing
+(4) super passage
+= 1
+~ In an aqueduct the canal is carried over the drain on a bridge-like structure, with the drain flowing freely below; in a super passage the drain passes over the canal.
+
+Q 199 | civ | Hydraulics & Water Resources
+The sloping floor below and in continuation of the raised crest of a weir is known as
+(1) Downstream fall
+(2) Downstream slope
+(3) Downstream grade
+(4) Glacis
+= 4
+~ The sloping floor that continues from the raised crest of a weir down to the downstream floor is called the glacis; the hydraulic jump forms on it.
+
+Q 200 | civ | Hydraulics & Water Resources
+The function of a check dam is to
+(1) protect surrounding areas of a river from floods
+(2) reduce the runoff velocity in stream channels
+(3) arrest sediments and the surface runoff in agricultural lands
+(4) dispose of excess water from the reservoir to protect dam from overturning
+= 2
+~ A check dam is a small barrier across a stream or gully that reduces the flow velocity, which controls erosion and helps water seep into the ground.
