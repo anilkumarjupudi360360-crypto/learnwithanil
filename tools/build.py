@@ -12,6 +12,7 @@ import tssi_checker26   # marks checker across institute keys for the same exam 
 import tspc_key26   # Learn with Anil key for the TS Constable prelims of 20 Dec 2026 (booklet B)
 import tspc_checker26   # marks checker across institute keys for the TS Constable prelims (20 Dec 2026)
 import epfo_key26   # Learn with Anil provisional key for the UPSC EPFO APFC test of 20 Dec 2026 (Series B)
+import foreign_exams   # eight exams taken abroad (26 Dec 2026)
 import telegram_channels   # one Telegram channel per exam family (30 Nov 2026)
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -6620,7 +6621,7 @@ RRB_OA_SUBJECTS = [   # IBPS RRB Office Assistant (Clerk) Prelims: Reasoning 40 
 BANK_SUBJ_HI = {'eng': 'अंग्रेज़ी भाषा', 'qa': 'संख्यात्मक अभियोग्यता', 'rea': 'तर्कशक्ति', 'pkit': 'व्यावसायिक ज्ञान: आईटी अधिकारी',
                 'pkag': 'व्यावसायिक ज्ञान: कृषि क्षेत्र अधिकारी', 'pkhr': 'व्यावसायिक ज्ञान: मानव संसाधन अधिकारी', 'pkmk': 'व्यावसायिक ज्ञान: विपणन अधिकारी'}
 NOTESONLY = {'tgfsl-computers': 'Live · 16 free chapters + book'}   # exams with notes/books and no MCQ papers (TG FSL Computers: descriptive exam; Anil, 23 Dec 2026: "pls place this exam and book live all other exams")
-MOCKONLY = {'sbi-po', 'ibps-so', 'ibps-rrb', 'haryana-cet-group-d', 'tgpsc-mpso-aso', 'tgpsc-eo', 'nabard-grade-a', 'fmge', 'gulf-nursing', 'prometric-nursing-exam'}   # exams with a mock series and no previous papers on the site
+MOCKONLY = {'sbi-po', 'ibps-so', 'ibps-rrb', 'haryana-cet-group-d', 'tgpsc-mpso-aso', 'tgpsc-eo', 'nabard-grade-a', 'fmge', 'gulf-nursing', 'prometric-nursing-exam'} | {x['id'] for x in foreign_exams.FX}   # exams with a mock series and no previous papers on the site
 def mo_nopub(conf):   # why a mock-only exam has no previous papers (conf 'nopub'; default: the board does not publish them), 20 Dec 2026
     return conf.get('nopub') or f"{conf['board']} does not publish its question papers, and the memory-based papers online are coaching institutes' write-ups"
 def mo_sec_limit(mk):   # sectional tests: the real section limit where the pack has one (bank exams: pmins), else a share of the full time
@@ -6926,6 +6927,21 @@ def FAQ_GRN(total, npapers):
     ]
 
 
+# ---------- Eight exams taken abroad (Anil, 26 Dec 2026): data in tools/foreign_exams.py; mock series only, Mock 1 free ----------
+def fx_confs():
+    out = []
+    for x in foreign_exams.FX:
+        subj = [(k, t, sl, [t]) for k, t, sl in x['subjects']]
+        out.append(dict(id=x['id'], dir=x['dir'], src=x['id'], key=x['id'], name=x['name'], short=x['short'], seo=x['seo'], mockonly=True,
+                        slugp=x['dir'], papers=[], subjects=subj, faq=x['faq'], board=x['board'], l2=L2_HI, pb='/' + x['dir'] + '/',
+                        keyname="Learn with Anil's answer key", keyshort="Learn with Anil's answer key",
+                        hi_name=x['short'], hi_paper='मॉक टेस्ट', subj_te={k: t for k, t, sl in x['subjects']},
+                        title=x['title'], h1=x['h1'], aka=x['aka'], aka_short=x['aka_short'], l2line=x['l2line'],
+                        desc=(lambda d: (lambda t: d))(x['desc']), eyebrow=x['eyebrow'], papers_note=x['papers_note']))
+    return out
+
+
+
 def FAQ_NABARD(total, npapers):
     return [
       ('Are there NABARD Grade A previous year question papers on Learn with Anil?',
@@ -7042,7 +7058,7 @@ def bank_confs():
            eyebrow='DHA · DOH · MOHAP · SCFHS · DHP Qatar · Kuwait · Oman · Registered Nurse mock tests',
            nopub="The Gulf regulators (DHA, DOH, MOHAP, SCFHS, DHP Qatar, Kuwait MOH, OMSB) do not publish their nursing exam papers, and the 'recall' questions online are coaching write-ups",
            papers_note='The Gulf regulators do not publish their nursing exam papers, so this page has Learn with Anil\'s own mock tests, not previous papers.'),
-    ]
+    ] + fx_confs()
 
 
 def exam_confs():
@@ -9798,6 +9814,7 @@ def exam_terms(e, cat):
     if e['id'] == 'sbi-po': words += ['sbi', 'state bank', 'state bank of india', 'po', 'probationary officer', 'bank po', 'banking', 'bank exam', 'sbi po mock test']
     if e['id'] == 'ibps-so': words += ['ibps', 'so', 'specialist officer', 'it officer', 'agriculture field officer', 'afo', 'hr officer', 'personnel officer', 'marketing officer', 'banking', 'bank exam', 'ibps so mock test']
     if e['id'] == 'fmge': words += ['fmge', 'fmge mock test', 'foreign medical graduate examination', 'nbems', 'screening test', 'mci screening', 'nmc', 'mbbs abroad', 'russia mbbs', 'kyrgyzstan', 'kazakhstan', 'georgia', 'uzbekistan', 'philippines', 'china mbbs', 'fmge previous year question paper', 'fmge questions', 'anatomy', 'physiology', 'pathology', 'pharmacology', 'medicine', 'surgery', 'obg', 'psm', 'community medicine']
+    words += next((x['words'] for x in foreign_exams.FX if x['id'] == e['id']), [])
     if e['id'] == 'gulf-nursing': words += ['prometric', 'prometric exam for nurses', 'dha', 'dha exam', 'haad', 'doh', 'mohap', 'moh uae', 'snle', 'scfhs', 'saudi prometric', 'qchp', 'dhp qatar', 'kuwait moh', 'omsb', 'oman', 'bahrain nhra', 'gulf nurse', 'staff nurse abroad', 'registered nurse exam', 'nursing licensing exam', 'nclex', 'dubai nurse']
     if e['id'] == 'nabard-grade-a': words += ['nabard', 'grade a', 'assistant manager', 'rdbs', 'rural development banking service', 'esi', 'ard', 'economic and social issues', 'agriculture and rural development', 'nabard grade a mock', 'nabard prelims', 'rajbhasha']
     if e['id'] == 'ibps-rrb': words += ['ibps', 'rrb', 'regional rural bank', 'gramin bank', 'grameena bank', 'clerk', 'office assistant', 'multipurpose', 'rrb clerk', 'rrb po', 'officer scale', 'banking', 'bank exam', 'ibps rrb mock test', 'आरआरबी', 'क्लर्क']
@@ -10315,7 +10332,7 @@ EXAM_PHOTO = {   # one free-licence photo per live exam (Wikimedia Commons; Anil
 }
 # Exams that reuse another exam's tile photo (same picture and credit; files copied in src/static). Anil, 24 Dec 2026 ("ok" to the tile-photo task).
 for _d, _s in {'ap-high-court': 'appsc-group-2', 'ap-lawcet': 'appsc-group-2', 'ap-eapcet': 'appsc-group-2', 'tg-lawcet': 'tgpsc-group-4',
-               'jkssb-junior-assistant': 'jkssb-je-civil', 'fmge': 'upsc-cms', 'gulf-nursing': 'upsc-cms', 'kfd-beat-forester': 'upsc-ifos', 'keam': 'kerala-psc', 'htet': 'ap-tet', 'jee-advanced': 'ap-eapcet', 'gate': 'ap-eapcet', 'wbjee': 'ap-eapcet', 'jee-main': 'ap-eapcet', 'clat': 'ap-lawcet', 'upsc-drugs-inspector': 'upsc-cms', 'ib-dcio-tech': 'upsc-ese', 'dgca-ado': 'upsc-ese', 'esic-nursing-officer': 'upsc-cms', 'upsc-data-processing-assistant': 'upsc-ese', 'upsc-ayurveda-medical-officer': 'upsc-cms', 'esic-junior-engineer': 'upsc-ese', 'dgca-air-safety-officer': 'upsc-ese', 'upsc-adco-investigator': 'upsc-epfo', 'upsc-geology-recruitment': 'upsc-geo', 'upsc-chemist-recruitment': 'upsc-ese', 'upsc-msme-assistant-director': 'upsc-epfo', 'upsc-assistant-director-cost': 'upsc-epfo', 'upsc-gdmo-delhi': 'upsc-cms', 'upsc-scientist-b-civil': 'upsc-ese', 'cpwd-architect': 'upsc-ese', 'upsc-administrative-officer': 'upsc-epfo', 'upsc-homoeopathy-medical-officer': 'upsc-cms', 'upsc-geophysics-recruitment': 'upsc-geo', 'upsc-legal-recruitment': 'upsc-epfo', 'ap-icet': 'ap-lawcet', 'ap-ecet': 'ap-lawcet', 'ap-edcet': 'ap-lawcet', 'ap-pgecet': 'ap-lawcet'}.items():
+               'jkssb-junior-assistant': 'jkssb-je-civil', 'fmge': 'upsc-cms', 'gulf-nursing': 'upsc-cms', 'nclex-rn': 'upsc-cms', 'nmc-cbt': 'upsc-cms', 'gulf-pharmacist': 'upsc-cms', 'gulf-doctor': 'upsc-cms', 'plab-1': 'upsc-cms', 'life-in-the-uk': 'ncert-class-12', 'jamb-utme': 'ncert-class-11', 'philippines-cse': 'ncert-class-12', 'kfd-beat-forester': 'upsc-ifos', 'keam': 'kerala-psc', 'htet': 'ap-tet', 'jee-advanced': 'ap-eapcet', 'gate': 'ap-eapcet', 'wbjee': 'ap-eapcet', 'jee-main': 'ap-eapcet', 'clat': 'ap-lawcet', 'upsc-drugs-inspector': 'upsc-cms', 'ib-dcio-tech': 'upsc-ese', 'dgca-ado': 'upsc-ese', 'esic-nursing-officer': 'upsc-cms', 'upsc-data-processing-assistant': 'upsc-ese', 'upsc-ayurveda-medical-officer': 'upsc-cms', 'esic-junior-engineer': 'upsc-ese', 'dgca-air-safety-officer': 'upsc-ese', 'upsc-adco-investigator': 'upsc-epfo', 'upsc-geology-recruitment': 'upsc-geo', 'upsc-chemist-recruitment': 'upsc-ese', 'upsc-msme-assistant-director': 'upsc-epfo', 'upsc-assistant-director-cost': 'upsc-epfo', 'upsc-gdmo-delhi': 'upsc-cms', 'upsc-scientist-b-civil': 'upsc-ese', 'cpwd-architect': 'upsc-ese', 'upsc-administrative-officer': 'upsc-epfo', 'upsc-homoeopathy-medical-officer': 'upsc-cms', 'upsc-geophysics-recruitment': 'upsc-geo', 'upsc-legal-recruitment': 'upsc-epfo', 'ap-icet': 'ap-lawcet', 'ap-ecet': 'ap-lawcet', 'ap-edcet': 'ap-lawcet', 'ap-pgecet': 'ap-lawcet'}.items():
     EXAM_PHOTO.setdefault(_d, EXAM_PHOTO[_s])
 
 
@@ -14786,6 +14803,11 @@ MOCK_PACKS = {
                            parts=[('fun', 'Nursing Fundamentals', ['fun']), ('adu', 'Adult Nursing', ['adu']),
                                   ('mch', 'Maternal-Child Nursing', ['mch']), ('mgt', 'Management & Leadership', ['mgt'])])
                       for i in range(1, 11)]),
+  **{x['id']: dict(id=x['pack']['id'], name=x['pack']['name'], price=149, src=x['id'] + '-mocks', dir=x['dir'], langs='English',
+                   title=x['pack']['title'], summary=x['pack']['summary'], about=x['pack']['about'],
+                   mocks=[dict(id=f"{x['pack']['id']}-{i}", name=(f'Test {i}' if x['id'] == 'life-in-the-uk' else f'Mock {i}'), qn=x['pack']['qn'], mins=x['pack']['mins'],
+                               live=(i <= 1), free=(i == 1), parts=x['pack']['parts']) for i in range(1, 11)])
+     for x in foreign_exams.FX},   # eight exams abroad, Mock 1 free (Anil, 26 Dec 2026)
   # Anil, 23 Dec 2026: "start test series...upload first test" for NABARD Grade A (Prelims 1 Feb 2027). Name chosen by Claude: "Grameen Grade A".
   # Each mock = the full Phase I (200 Q / 120 min). Private source /home/claude/nbm; sealed src/nabard-grade-a-mocks/; ids "bk-" (All-in-One Pass).
   'nabard-grade-a': dict(id='bk-nbmk', name='Grameen Grade A', price=149, src='nabard-grade-a-mocks', dir='nabard-grade-a', langs='English &amp; Hindi',
@@ -15748,6 +15770,7 @@ EXAM_CLOCK = {   # exam id: (exam name, date or None, where the date comes from)
   'ssc-mts': ('SSC MTS & Havaldar 2026 Computer Based Examination', None, 'SSC Calendar 2026 had the MTS notice on 30 June 2026; it was postponed and SSC has not published the MTS 2026 notice or exam date yet.'),
   'ssc-chsl': ('SSC CHSL 2026 Tier-I computer-based exam', '2026-11-30', 'SSC CHSL 2026 notice (7 September 2026, 2,536 posts): Tier-I is being held from 30 November to 31 December 2026.'),
   'fmge': ('FMGE (January/February 2027 session)', None, 'NBEMS notice (29 August 2026): the FMGE set for 9 January 2027 moves to a later date in January or February 2027, to be notified on natboard.edu.in; FMGE is now held three times a year.'),
+  **{x['id']: (x['clock'][0], None, x['clock'][1]) for x in foreign_exams.FX},
   'gulf-nursing': ('Gulf Registered Nurse exam (Prometric)', None, 'There is no fixed date: you book your own slot with Prometric (DHA, MOHAP, SCFHS, DHP Qatar, Kuwait, OMSB) or Pearson VUE (DOH Abu Dhabi) after the regulator approves your eligibility.'),
   'nabard-grade-a': ('NABARD Grade A (Assistant Manager) Phase I – Prelims', '2027-02-01', 'NABARD Advt. No. 06/Grade A/2026-27 (23 December 2026): Phase I online exam on 1 February 2027, Phase II on 14 March 2027.'),
   'ibps-rrb': ('IBPS RRB Office Assistant (Clerk) Prelims 2026 (CRP RRBs-XV)', '2026-12-06', 'IBPS CRP RRBs-XV schedule: Office Assistant Prelims on 6, 12 and 13 December 2026, Mains on 30 January 2027.'),
@@ -15921,7 +15944,7 @@ EXAM_NOTIF = {
     'ts-police-si': 'ts-police-si-exam-date-hall-ticket-2026.html', 'ts-police-constable': 'ts-police-constable-exam-date-hall-ticket-2026.html',
     # and new pages for the six exams that had none (tools/notif_news.py, 16 Nov 2026)
     'upsc-ifos': 'upsc-ifos-2027-notification.html', 'appsc-aso': 'appsc-aso-notification-2026.html', 'tgpsc-group-1': 'tgpsc-group-1-notification-2026.html',
-    'tgpsc-group-2': 'tgpsc-group-2-notification-2026.html', 'sbi-po': 'sbi-po-2026-notification.html', 'fmge': 'fmge-2027-exam-date-pattern-syllabus.html', 'gulf-nursing': 'prometric-exam-for-nurses-dha-doh-snle-qatar.html', 'ibps-so': 'ibps-so-2026-notification.html', 'ibps-rrb': 'ibps-rrb-clerk-2026-notification.html',
+    'tgpsc-group-2': 'tgpsc-group-2-notification-2026.html', 'sbi-po': 'sbi-po-2026-notification.html', 'fmge': 'fmge-2027-exam-date-pattern-syllabus.html', **{x['id']: foreign_exams.GUIDE[x['id']]['slug'] for x in foreign_exams.FX}, 'gulf-nursing': 'prometric-exam-for-nurses-dha-doh-snle-qatar.html', 'ibps-so': 'ibps-so-2026-notification.html', 'ibps-rrb': 'ibps-rrb-clerk-2026-notification.html',
     'wbpsc-ido': 'wbpsc-ido-notification-2026.html', 'dsssb': 'dsssb-mts-je-notification-2026.html',
     'jkssb-je-civil': 'jkssb-je-civil-notification-2026.html', 'meghalaya-psc': 'meghalaya-psc-notification-2026.html',
     'ap-high-court': 'ap-high-court-notification-2026.html', 'jkssb-junior-assistant': 'jkssb-junior-assistant-result-2026.html', 'kfd-beat-forester': 'karnataka-forest-beat-forester-notification-2026.html', 'kerala-psc': 'kerala-psc-exams-2026.html', 'rajasthan-rssb': 'rajasthan-rssb-exams-2026.html', 'ap-pgecet': 'ap-pgecet-2026.html', 'ap-edcet': 'ap-edcet-2026.html', 'ap-ecet': 'ap-ecet-2026.html', 'ap-icet': 'ap-icet-2026.html', 'upsc-legal-recruitment': 'upsc-legal-recruitment-2023.html', 'upsc-geophysics-recruitment': 'upsc-geophysics-recruitment-2023.html', 'upsc-homoeopathy-medical-officer': 'upsc-homoeopathy-medical-officer-2023.html', 'upsc-administrative-officer': 'upsc-administrative-officer-2024.html', 'cpwd-architect': 'cpwd-architect-2024.html', 'upsc-scientist-b-civil': 'upsc-scientist-b-civil-2024.html', 'upsc-gdmo-delhi': 'upsc-gdmo-delhi-2023.html', 'upsc-assistant-director-cost': 'upsc-assistant-director-cost-2024.html', 'upsc-msme-assistant-director': 'upsc-msme-assistant-director-2024.html', 'upsc-chemist-recruitment': 'upsc-chemist-recruitment-2023.html', 'upsc-geology-recruitment': 'upsc-geology-recruitment-2023.html', 'upsc-adco-investigator': 'upsc-adco-investigator-2023.html', 'dgca-air-safety-officer': 'dgca-air-safety-officer-2023.html', 'esic-junior-engineer': 'esic-junior-engineer-2023.html', 'upsc-ayurveda-medical-officer': 'upsc-ayurveda-medical-officer-2024.html', 'upsc-data-processing-assistant': 'upsc-data-processing-assistant-2022.html', 'esic-nursing-officer': 'esic-nursing-officer-2024.html', 'dgca-ado': 'dgca-ado-2025.html', 'ib-dcio-tech': 'ib-dcio-tech-2025.html', 'upsc-drugs-inspector': 'upsc-drugs-inspector-2025.html', 'clat': 'clat-2026.html', 'jee-main': 'jee-main-2026.html', 'wbjee': 'wbjee-2026.html', 'gate': 'gate-2026.html', 'jee-advanced': 'jee-advanced-2026.html', 'htet': 'htet-2024.html', 'keam': 'keam-2026.html', 'rpsc-ras': 'rpsc-ras-prelims-2026.html', 'ap-eapcet': 'ap-eapcet-2026.html',
