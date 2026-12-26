@@ -1124,6 +1124,13 @@ _N_B23 = ("KEA recruitment 2023 for boards and corporations (KSEDC / KFCSC / KBO
           "Second Division Assistant (Building & Other Construction Workers' Welfare Board) and Welfare Organiser (Sainik Welfare) · question text from a "
           "candidate's copy of KEA's booklet")
 KFS_PAPERS = [
+  # 26 Dec 2026 (a student asked Anil for more KEA Paper-2 "communication" papers, Kannada medium): KEA's VAO 2026 Paper-2 booklets (QP2026 archive)
+  _kfs('v25k', 'VAO', 'KK', 2, '25 October 2026', 'A1', 'HKGA251026A', "KEA Kalyana Karnataka recruitment 2026 (Village Administrative Officer, Land Surveyor and Social Welfare residential school teachers), Notifications ED/KEA/Ne.Vi/19, 27 and 39/2026 (KK)",
+       '4 November 2026', 'kea-vao-land-swd-kk-2026-paper-2.txt', 'kea-vao-land-surveyor-kalyana-karnataka-2026-kannada-english-computer-question-paper-with-answers',
+       label='KEA VAO / Land Surveyor 2026 (Kalyana Karnataka)', short='VAO KK Oct 2026 · P2', stage='VAO / Land Surveyor Paper-2', kw='KEA VAO 2026 Kalyana Karnataka Kannada English Computer'),
+  _kfs('v04k', 'VAO', 'RPC', 2, '4 October 2026', 'A1', 'NHKGA41026A', 'KEA Village Administrative Officer recruitment 2026 (RPC), Notification ED/KEA/26/Ne.Vi./2026',
+       '16 October 2026', 'kea-vao-rpc-2026-paper-2.txt', 'kea-vao-2026-kannada-english-computer-question-paper-with-answers',
+       label='KEA VAO 2026', short='VAO Oct 2026 · P2', stage='VAO Paper-2', kw='KEA VAO 2026 Kannada English Computer'),
   _kfs('e26g', 'SDA', 'RPC', 1, '26 October 2026', 'A1', 'NHKGS261026M', _N_KEA26, '4 November 2026', 'kea-sda-oct-2026-paper-1.txt', 'kea-sda-october-2026-general-knowledge-question-paper-with-answers',
        label='KEA SDA Oct 2026 (KEA office posts)', short='SDA Oct 2026 · P1', kw='KEA SDA October 2026 General Knowledge'),
   _kfs('e26k', 'SDA', 'RPC', 2, '27 October 2026', 'A1', 'NHKEC271026A', _N_KEA26, '4 November 2026', 'kea-sda-oct-2026-paper-2.txt', 'kea-sda-october-2026-kannada-english-computer-question-paper-with-answers',
