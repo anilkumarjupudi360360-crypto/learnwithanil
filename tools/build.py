@@ -7318,6 +7318,14 @@ def exam_confs():
            l2_line=("Questions are shown in English and in Hindi: the 2024 papers as printed in SSC's Hindi paper, the 2022 and 2023 papers in Learn with Anil's Hindi translation. "
                     "The English section is in English only.")),
       dict(id='ssc-chsl', dir='ssc-chsl', src='ssc-chsl', key='ssc-chsl', name='SSC CHSL', short='SSC CHSL', seo='SSC CHSL',
+           notes_title='Study material for SSC CHSL',   # Anil, 27 Dec 2026: a student asked for the SSC CHSL maths book; "pls develop those books and upload it in website" (book sscma-en)
+           notes_seo=('SSC CHSL Maths Book 2026-27 – Mathematics Made Easy with 1,347 Previous Questions Solved (Free Sample PDF) | Learn with Anil',
+                      "SSC CHSL maths book by Jupudi Anil Kumar: 18 chapters and 91 shortcuts in plain English, all 1,347 maths questions of 55 SSC CHSL Tier-I papers (2019 to 2025) solved with SSC's answer, and 181 practice questions. Free sample chapter."),
+           notes_lede=("Mathematics Made Easy for SSC CHSL by Jupudi Anil Kumar: 18 chapters and 91 shortcuts, each explained in plain words with a daily-life example and the common trap, then all "
+                       "1,347 maths questions of 55 SSC CHSL Tier-I papers (2019 to 2025) solved with SSC's answer, chart questions included, and 181 practice questions with worked answers. "
+                       "Each chapter ends with a one-box revision. Where SSC's key looks doubtful the book says so."),
+           notes_line="Mathematics Made Easy: 18 chapters, 91 shortcuts, all 1,347 SSC CHSL maths questions of 55 papers solved with SSC's answer, 181 practice questions, in plain English.",
+           notes_tile="1 Learn with Anil book: Mathematics Made Easy, with all 1,347 SSC CHSL maths questions of 55 papers solved.",
            slugp='ssc-chsl', papers=CHSL_PAPERS, subjects=CHSL_SUBJECTS, faq=FAQ_CHSL, board='SSC', l2=L2_HI, pb='/ssc-chsl/',
            keyname="SSC's answer key", keyshort="SSC's answer key (as marked on the response sheets)",
            hi_name='एसएससी सीएचएसएल', hi_paper='प्रश्न पत्र', subj_te=CHSL_SUBJ_HI,
@@ -8969,6 +8977,15 @@ def exam_confs():
                         "is in English, as printed.")),
       dict(id='kfd-beat-forester', dir='kfd-beat-forester', src='kfd-beat-forester', key='ka-kfd', name='Karnataka Forest Beat Forester',
            short='Karnataka Beat Forester', seo='Karnataka Beat Forester',
+           notes_title='Study material for Karnataka Beat Forester',   # Anil, 27 Dec 2026: a student asked for the Beat Forester maths book; "pls develop those books and upload it in website" (book kbfma-en)
+           notes_seo=('Karnataka Beat Forester Maths Book 2026-27 – PUC Level, 2021 & 2025 Questions Solved (Free Sample PDF) | Learn with Anil',
+                      "Karnataka Beat Forester (Forest Guard) maths book by Jupudi Anil Kumar: PUC-level maths in plain English, 20 chapters and 74 shortcuts, all 80 maths-section questions of the 2021 and 2025 papers solved, and 157 practice questions. Free sample chapter."),
+           notes_lede=("Mathematics carries 40 of the 100 marks of the Beat Forester written exam. Mathematics Made Easy by Jupudi Anil Kumar covers it at II PUC level in 20 short chapters and 74 shortcuts: "
+                       "arithmetic, sets and functions, algebra and logarithms, complex numbers, sequences, permutations, matrices and linear programming, vectors, trigonometry, coordinate and 3D geometry, "
+                       "calculus, differential equations, statistics, probability and reasoning. All 80 maths-section questions of the 2021 and 2025 papers are solved with the Forest Department's answers, "
+                       "with 157 practice questions and worked answers. The book is in English."),
+           notes_line="Mathematics Made Easy (II PUC level, 40 marks): 20 chapters, 74 shortcuts, all 80 maths-section questions of the 2021 and 2025 papers solved, 157 practice questions. In English.",
+           notes_tile="1 Learn with Anil book: Mathematics Made Easy (II PUC level), with all 80 maths-section questions of the 2021 and 2025 papers solved. In English.",
            slugp='kfd-beat-forester', papers=KBF_PAPERS, subjects=KBF_SUBJECTS, faq=FAQ_KBF, board='Karnataka Forest Department', l2=L2_KN, pb='/kfd-beat-forester/',
            keyname="the Forest Department's key answers", keyshort="the Forest Department's keys", bits=True,
            kn_name='ಗಸ್ತು ಅರಣ್ಯ ಪಾಲಕ', subj_te=KBF_SUBJ_KN,

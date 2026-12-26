@@ -59,6 +59,8 @@ SLUGS = {
     'kgeng-en': 'general-english-short-notes-kea-fda-sda-book',   # 13 Dec 2026
     'kgkan-kn': 'general-kannada-short-notes-kea-fda-sda-book',   # 13 Dec 2026
     'ntpcma-en': 'rrb-ntpc-mathematics-made-easy-book',
+    'sscma-en': 'ssc-chsl-mathematics-made-easy-book',   # 27 Dec 2026
+    'kbfma-en': 'karnataka-beat-forester-mathematics-made-easy-book',   # 27 Dec 2026
     'ntpcga-en': 'rrb-ntpc-general-awareness-made-easy-book',
     'aso2-en': 'appsc-aso-paper-2-economics-accounting-computers-statistics-book',   # 13 Dec 2026
     'mgcgk-en': 'general-knowledge-mpsc-group-c-book',   # 19 Dec 2026
