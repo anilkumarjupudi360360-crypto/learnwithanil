@@ -14600,13 +14600,13 @@ MOCK_PACKS = {
                          'Each mock: English 25 (in English only, as in the real exam), Arithmetic 25, Reasoning & Mental Ability 25 and General Studies 125 '
                          '(history, Telangana, science, geography, polity, economy, society and current affairs), 3 hours.',
                          'Every other question is in English and Telugu, with an explanation in both. Your score, accuracy and topic-wise analysis come after each mock.',
-                         'Mock 1 is free: register once and take it. Writing the SI exam too? Mission Khaki (SI) is included in the same ₹149 All-in-One Pass.'],
+                         'All 12 Prelims mocks and Mains Test 1 are free: register once and take them. Mains Tests 2-10 and Mission Khaki (SI) are in the ₹149 All-in-One Pass.'],
                   mocks=[dict(id=f'bk-pcm-{i}', name=f'Mains Test {i} · Final Written Exam', group=f'Mains Test {i}', track='mains-tests', series='Mission Khaki Mains – Constable', extra=True, qn=200, mins=180,
-                              live=(i <= LIVE_PCM),   # Tests 1-2 on 23 Dec 2026, Test 3 on 26 Dec 2026
+                              live=(i <= LIVE_PCM), free=(i == 1),   # Mains Test 1 free (Anil, 27 Dec 2026); Tests 1-2 on 23 Dec 2026, Test 3 on 26 Dec 2026
                               parts=[('eng', 'English', ['eng']), ('ari', 'Arithmetic', ['ari']), ('rea', 'Reasoning', ['rea']), ('sci', 'General Science', ['sci']),
                                      ('ih', 'History', ['ih']), ('gpe', 'Geography, Polity & Economy', ['geo', 'pol', 'eco']), ('cur', 'Current Affairs', ['cur']),
                                      ('soc', 'Social Sensitivity', ['soc']), ('tg', 'Telangana', ['tg'])]) for i in range(1, 11)]
-                       + [dict(id=f'mk-pc-{i}', name=f'Mock {i}' + (' (SI level)' if i >= 11 else ''), track='prelims-tests', qn=200, mins=180, live=(i <= 12), free=(i == 1),   # Mocks 11-12 (hard, SI level) on 9 Dec 2026: Anil "add 2 more tests for PC contsbale TG.....make tests hard...like SI"
+                       + [dict(id=f'mk-pc-{i}', name=f'Mock {i}' + (' (SI level)' if i >= 11 else ''), track='prelims-tests', qn=200, mins=180, live=(i <= 12), free=True,   # all 12 Prelims mocks free after the 20 Dec 2026 prelims (Anil, 27 Dec 2026)   # Mocks 11-12 (hard, SI level) on 9 Dec 2026: Anil "add 2 more tests for PC contsbale TG.....make tests hard...like SI"
                                 # Mock 2 added 1 Nov 2026, Mock 3 on 3 Nov 2026, Mock 4 on 8 Nov 2026, Mock 5 on 15 Nov 2026, Mocks 6-7 on 23 Nov 2026, Mocks 8-9 (PYQ-based) on 26 Nov 2026, Mock 10 (PYQ-based) on 29 Nov 2026 (Anil)
                               parts=[('eng', 'English', ['eng']), ('ari', 'Arithmetic', ['ari']), ('rea', 'Reasoning', ['rea']),
                                      ('gs', 'General Studies', ['ih', 'tg', 'soc', 'sci', 'eco', 'geo', 'pol', 'cur'])]) for i in range(1, 13)]),
