@@ -4838,9 +4838,11 @@ CHSL_PAPERS = [
   _chsl('o13s2', '13 October', 2, '1:00 PM', 'chsl-2020-13oct-shift2.txt', year=2019, held_year=2020),
   # 26 Dec 2026 (ChatGPT traffic): CHSL 2019 Tier-I, 13 Oct 2020 Shift 3 (PW's Drive, response sheet; key = green tick, matched to the option content); omits Q49 (no rule in the number grid reaches the key) and Q51 (key 12% does not follow from the given cost price).
   _chsl('o13s3', '13 October', 3, '4:00 PM', 'chsl-2020-13oct-shift3.txt', year=2019, held_year=2020),
-  # 26 Dec 2026 (ChatGPT traffic): CHSL 2018 Tier-I, 2 July 2019 Shift 3 and 3 July 2019 Shift 1 (PW's Drive, response sheets; key = green option); questions whose figure is missing and the whole Quantitative Aptitude section (pictures not in the copy) left out (see each file's header).
+  # 26 Dec 2026 (ChatGPT traffic): CHSL 2018 Tier-I, 2 July 2019 Shift 3 and 3 July 2019 Shifts 1-3 (PW's Drive, response sheets; key = green option); questions whose figure is missing and the whole Quantitative Aptitude section (pictures not in the copy) left out (see each file's header).
   _chsl('jy2s3', '2 July', 3, '4:00 PM', 'chsl-2019-02jul-shift3.txt', year=2018, held_year=2019),
   _chsl('jy3s1', '3 July', 1, '10:00 AM', 'chsl-2019-03jul-shift1.txt', year=2018, held_year=2019),
+  _chsl('jy3s2', '3 July', 2, '1:00 PM', 'chsl-2019-03jul-shift2.txt', year=2018, held_year=2019),
+  _chsl('jy3s3', '3 July', 3, '4:00 PM', 'chsl-2019-03jul-shift3.txt', year=2018, held_year=2019),
 ]
 CHSL_SUBJECTS = [x for x in CGL_SUBJECTS if x[0] != 'comp']
 CHSL_SUBJ_HI = {k: v for k, v in CGL_SUBJ_HI.items() if k != 'comp'}
