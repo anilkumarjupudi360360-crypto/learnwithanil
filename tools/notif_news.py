@@ -2487,6 +2487,29 @@ NEW['rpsc-ras-prelims-2026.html'] = dict(   # Anil, 23 Dec 2026 (RPSC RAS added)
     ])
 ASOF_PAGE['rpsc-ras-prelims-2026.html'] = '23 December 2026'
 
+NEW['ap-icet-2026.html'] = dict(   # Anil, 26 Dec 2026 (AP ICET added); facts from APSCHE's AP ICET 2026 pages on cets.apsche.ap.gov.in
+    exam='ap-icet', board='APSCHE', site='cets.apsche.ap.gov.in', crumb='AP ICET 2026', faq_asof='26 December 2026',
+    title='AP ICET 2026 – Question Papers, Pattern & Preliminary Key | Learn with Anil',
+    desc='AP ICET 2026: both shifts of 2 May 2026, APSCHE\'s preliminary key, the exam pattern and the result date.',
+    h1='AP ICET 2026: question papers and key',
+    lede='Andhra University held AP ICET 2026 for APSCHE on 2 May 2026 in two shifts; the master question papers with the preliminary key came out on 6 May 2026.',
+    pdf='https://cets.apsche.ap.gov.in/ICET/ICET/ICET_ExamPapersKeys.aspx', pdfname='APSCHE AP ICET 2026 exam papers and keys page',
+    sections=[
+      ('Exam pattern', 'list', [
+        '200 multiple-choice questions for 200 marks in 150 minutes.',
+        'Analytical Ability 75, Communication Ability 70, Mathematical Ability 55.',
+        'No negative marking.']),
+      ('Key and result', 'list', [
+        'Master question papers with preliminary key: 6 May 2026 (objections until 8 May 2026).',
+        'Results: 16 May 2026. APSCHE did not publish a separate final key.']),
+    ],
+    faqs=[
+      ('Where is the AP ICET 2026 question paper?', 'On cets.apsche.ap.gov.in, as the Shift 1 and Shift 2 master question papers with key.'),
+      ('Where can I practise AP ICET 2026 questions?', 'On Learn with Anil: both shifts with APSCHE\'s answers and an explanation for each.'),
+    ])
+ASOF_PAGE['ap-icet-2026.html'] = '26 December 2026'
+
+
 NEW['upsc-legal-recruitment-2023.html'] = dict(   # Anil, 25 Dec 2026 (UPSC Public Prosecutor (CBI & NIA) added); facts from UPSC's archived paper and key on upsc.gov.in
     exam='upsc-legal-recruitment', board='UPSC', site='upsc.gov.in', crumb='Public Prosecutor (Law) 2023', faq_asof='25 December 2026',
     title='UPSC Public Prosecutor (CBI & NIA) – Paper, Pattern & Answer Key | Learn with Anil',
