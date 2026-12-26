@@ -4830,6 +4830,9 @@ CHSL_PAPERS = [
   _chsl('au5s2', '5 August', 2, '12:00 PM', 'chsl-2021-05aug-shift2.txt', year=2020, held_year=2021),
   # 26 Dec 2026 (ChatGPT traffic): CHSL 2019 Tier-I, 12 Oct 2020 Shift 3 (PW's Drive, response sheet; key = green option); omits Q32 (embedded figure, re-solve did not reach the key) and Q84 (key 'President of India' vs Art 124(2) option).
   _chsl('o12s3', '12 October', 3, '4:00 PM', 'chsl-2020-12oct-shift3.txt', year=2019, held_year=2020),
+  # 26 Dec 2026 (ChatGPT traffic): CHSL 2019 Tier-I, 12 Oct 2020 Shifts 1-2 (PW's Drive, response sheets; key = green tick / green option label); questions missing from the copy or with garbled figures, and doubtful keys, left out (see each file's header).
+  _chsl('o12s1', '12 October', 1, '10:00 AM', 'chsl-2020-12oct-shift1.txt', year=2019, held_year=2020),
+  _chsl('o12s2', '12 October', 2, '1:00 PM', 'chsl-2020-12oct-shift2.txt', year=2019, held_year=2020),
 ]
 CHSL_SUBJECTS = [x for x in CGL_SUBJECTS if x[0] != 'comp']
 CHSL_SUBJ_HI = {k: v for k, v in CGL_SUBJ_HI.items() if k != 'comp'}
