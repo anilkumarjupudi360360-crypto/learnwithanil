@@ -14414,8 +14414,8 @@ PASS_UNTIL = {'ts-police-si': ('2026-11-30', 'TS Police SI Prelims on 29 Novembe
 UKM_LIVE = 10   # UKPSC Lower PCS mocks released (Mocks 5-8 on 4 Dec 2026, Mocks 9-10 on 6 Dec 2026)
 EO_LIVE = 10   # APPSC EO Grade-III mocks released (each = Paper I + Paper II); Mocks 5-10 (new PYQ-based questions, 100-200-word explanations) on 20 Dec 2026
 LIVE_IBPS_MAINS = 2
-LIVE_TET = 0   # Guru TET mocks live (Mock 1 being written, 26 Dec 2026)
-LIVE_PCM = 2   # Mission Khaki Mains - Constable tests live (Test 3 being written, 26 Dec 2026)   # Mains Mocks 1-2 live on 24 Dec 2026 (key rows in the Passes sheet)
+LIVE_TET = 1   # Guru TET Mock 1 (Paper I, Paper II M&S, Paper II Social) on 26 Dec 2026
+LIVE_PCM = 3   # Mission Khaki Mains - Constable Tests 1-2 on 23 Dec, Test 3 on 26 Dec 2026
 MOCK_PACKS = {
   # Mission Khaki (SI): Prelims mocks mk-si-1..11 (released 27 Oct - 25 Nov 2026, Mock 1 free for registered students: Anil, 28 Oct 2026; FREE_MOCKS in
   # the payments script). Anil, 2 Dec 2026: "start TGPSC mains and add one exam", "i mean TGPSC SI mains" -> Mission Khaki Mains (his pick, over Ramappa
