@@ -4578,17 +4578,18 @@ def mts_text():
 
 # ---------- SSC CHSL (Combined Higher Secondary Level, 10+2): Tier-I 2025 shift papers from SSC's own response sheets ----------
 # Anil, 16 Nov 2026: "SSC CHSL: Tier-1 runs 30 Nov – 31 Dec ... carry on". Sources: candidates' response sheets of CHSL 2025 Tier-I at the answer-key stage
-# (1 July 2024 Shifts 2, 3 and 4, 2 July 2024 Shifts 1-4, 3 July 2024 Shifts 1-4, 4 July 2024 Shifts 1-4 and 5 July 2024 Shift 1 (2 July S2 omits Q85, whose keyed option is printed in another font on PW's copy; 3 July S3 omits Q51, chart cut off; 3 July S4 omits Q76, provisional key wrong; 4 July S1 omits Q50, figure in two options; 4 July S4 omits Q2 and 5 July S1 omits Q62, provisional key doubtful) and 5 July 2024 Shifts 2 and 3, 17 August 2023 Shifts 1-3 via PW's Drive; 13, 18 and 25 November via Prepp's CDN, 25 November Shift 2, 14, 15, 17, 19, 20, 21, 22, 26, 27, 28 and 29 November via PW's Drive; 15 Nov Shift 3, 19 and 21 Nov omit Q1, whose key mark is missing on PW's copy; 27 Nov S1 omits Part C (Q51-75), which on PW's copy is the Shift 2 sheet's), answer = the option SSC marked correct (green, or yellow where the candidate missed it).
+# (1 July 2024 Shifts 2, 3 and 4, 2 July 2024 Shifts 1-4, 3 July 2024 Shifts 1-4, 4 July 2024 Shifts 1-4 and 5 July 2024 Shift 1 (2 July S2 omits Q85, whose keyed option is printed in another font on PW's copy; 3 July S3 omits Q51, chart cut off; 3 July S4 omits Q76, provisional key wrong; 4 July S1 omits Q50, figure in two options; 4 July S4 omits Q2 and 5 July S1 omits Q62, provisional key doubtful) and 5 July 2024 Shifts 2 and 3, 17 August 2023 Shifts 1-3 and CHSL 2021 Tier-I of 31 May 2022 Shifts 1-3 (S1 omits Q39, no consistent series rule, and Q74, keyed answer is not the total surface area asked) via PW's Drive; 13, 18 and 25 November via Prepp's CDN, 25 November Shift 2, 14, 15, 17, 19, 20, 21, 22, 26, 27, 28 and 29 November via PW's Drive; 15 Nov Shift 3, 19 and 21 Nov omit Q1, whose key mark is missing on PW's copy; 27 Nov S1 omits Part C (Q51-75), which on PW's copy is the Shift 2 sheet's), answer = the option SSC marked correct (green, or yellow where the candidate missed it).
 # The sheets print Parts B-D in English and Hindi (SSC's own Hindi); Part A English only. Work files (container only): /home/claude/chsl.
 # 2024: 8 July 2024 Shift 1 = SSC's question paper with SSC's key marked (green tick), via PW's Drive (PW's SSC CHSL previous-year page); English only, Hindi is our translation.
 CHSL_BLURB = ('Tier-I: English Language, General Intelligence, Quantitative Aptitude and General Awareness, 25 questions each: 100 questions, 200 marks, '
               '60 minutes, 0.5 mark cut for a wrong answer. In the 2026 cycle each section has its own 15-minute timer. Tier-I shortlists for Tier-II.')
-def _chsl(pid, day, shift, time_, file_, year=2025, key="SSC's answer key as marked on the candidate's response sheet"):
+def _chsl(pid, day, shift, time_, file_, year=2025, key="SSC's answer key as marked on the candidate's response sheet", held_year=None):
+    hy = held_year or year   # CHSL 2021 Tier-I was held in May-June 2022
     return dict(id=pid, file=file_, year=year, stage='Tier-I', short=f'CHSL {year} · {day} S{shift}',
-                title=f'SSC CHSL Tier-I {year}, {day} {year}, Shift {shift}', notif=f'Shift {shift} ({time_}) · SSC key', held=f'{day} {year}',
+                title=f'SSC CHSL Tier-I {year}, {day} {hy}, Shift {shift}', notif=f'Shift {shift} ({time_}) · SSC key', held=f'{day} {hy}',
                 key=key, fmt='mcq',
                 slug=f'ssc-chsl-{year}-tier-1-{day.lower().replace(" ", "-")}-shift-{shift}-question-paper-with-answers',
-                alt='Tier 1', kwname=f'SSC CHSL {year} Tier 1 ({day} Shift {shift})', hi_paper=f'टियर-I ({day.replace("November", "नवंबर").replace("July", "जुलाई").replace("August", "अगस्त")}{"" if year == 2025 else f" {year}"}, पाली {shift})',
+                alt='Tier 1', kwname=f'SSC CHSL {year} Tier 1 ({day} Shift {shift})', hi_paper=f'टियर-I ({day.replace("November", "नवंबर").replace("July", "जुलाई").replace("August", "अगस्त").replace("May", "मई")}{"" if hy == 2025 else f" {hy}"}, पाली {shift})',
                 blurb=CHSL_BLURB, mins=60)
 CHSL_PAPERS = [
   _chsl('n13s2', '13 November', 2, '1:30 PM', 'chsl-2025-13nov-shift2.txt'),
@@ -4631,6 +4632,9 @@ CHSL_PAPERS = [
   _chsl('a17s1', '17 August', 1, '9:00 AM', 'chsl-2023-17aug-shift1.txt', year=2023),
   _chsl('a17s2', '17 August', 2, '11:45 AM', 'chsl-2023-17aug-shift2.txt', year=2023),
   _chsl('a17s3', '17 August', 3, '2:30 PM', 'chsl-2023-17aug-shift3.txt', year=2023),
+  _chsl('my31s1', '31 May', 1, '9:00 AM', 'chsl-2022-31may-shift1.txt', year=2021, held_year=2022),
+  _chsl('my31s2', '31 May', 2, '12:30 PM', 'chsl-2022-31may-shift2.txt', year=2021, held_year=2022),
+  _chsl('my31s3', '31 May', 3, '4:00 PM', 'chsl-2022-31may-shift3.txt', year=2021, held_year=2022),
 ]
 CHSL_SUBJECTS = [x for x in CGL_SUBJECTS if x[0] != 'comp']
 CHSL_SUBJ_HI = {k: v for k, v in CGL_SUBJ_HI.items() if k != 'comp'}
@@ -4645,9 +4649,10 @@ def chsl_text():
         days = []
         for p in have:
             if p['year'] != y: continue
-            d = p['held'].replace(f' {y}', '')
+            d = p['held'][:-5]
             if d not in days: days.append(d)
-        groups.append((', '.join(days[:-1]) + ' and ' + days[-1] if len(days) > 1 else (days[0] if days else '13 November')) + f' {y}')
+        hy = int(have[[p['year'] for p in have].index(y)]['held'][-4:]) if days else y
+        groups.append((', '.join(days[:-1]) + ' and ' + days[-1] if len(days) > 1 else (days[0] if days else '13 November')) + (f' {y}' if hy == y else f' {hy} (CHSL {y})'))
     days = '; '.join(groups)
     yrs = ' and '.join(str(y) for y in sorted(years))
     return dict(n=len(have), days=days, yrs=yrs, what=f'{len(have)} Tier-I shift paper{"s" if len(have) != 1 else ""}')
