@@ -14413,7 +14413,9 @@ PASS_UNTIL = {'ts-police-si': ('2026-11-30', 'TS Police SI Prelims on 29 Novembe
 # mock-test packs on sale (Anil sets the price per exam)
 UKM_LIVE = 10   # UKPSC Lower PCS mocks released (Mocks 5-8 on 4 Dec 2026, Mocks 9-10 on 6 Dec 2026)
 EO_LIVE = 10   # APPSC EO Grade-III mocks released (each = Paper I + Paper II); Mocks 5-10 (new PYQ-based questions, 100-200-word explanations) on 20 Dec 2026
-LIVE_IBPS_MAINS = 2   # Mains Mocks 1-2 live on 24 Dec 2026 (key rows in the Passes sheet)
+LIVE_IBPS_MAINS = 2
+LIVE_TET = 0   # Guru TET mocks live (Mock 1 being written, 26 Dec 2026)
+LIVE_PCM = 2   # Mission Khaki Mains - Constable tests live (Test 3 being written, 26 Dec 2026)   # Mains Mocks 1-2 live on 24 Dec 2026 (key rows in the Passes sheet)
 MOCK_PACKS = {
   # Mission Khaki (SI): Prelims mocks mk-si-1..11 (released 27 Oct - 25 Nov 2026, Mock 1 free for registered students: Anil, 28 Oct 2026; FREE_MOCKS in
   # the payments script). Anil, 2 Dec 2026: "start TGPSC mains and add one exam", "i mean TGPSC SI mains" -> Mission Khaki Mains (his pick, over Ramappa
@@ -14528,7 +14530,7 @@ MOCK_PACKS = {
                          'Every other question is in English and Telugu, with an explanation in both. Your score, accuracy and topic-wise analysis come after each mock.',
                          'Mock 1 is free: register once and take it. Writing the SI exam too? Mission Khaki (SI) is included in the same ₹149 All-in-One Pass.'],
                   mocks=[dict(id=f'bk-pcm-{i}', name=f'Mains Test {i} · Final Written Exam', group=f'Mains Test {i}', track='mains-tests', series='Mission Khaki Mains – Constable', extra=True, qn=200, mins=180,
-                              live=(i <= 2),   # Tests 1-2 on 23 Dec 2026
+                              live=(i <= LIVE_PCM),   # Tests 1-2 on 23 Dec 2026, Test 3 on 26 Dec 2026
                               parts=[('eng', 'English', ['eng']), ('ari', 'Arithmetic', ['ari']), ('rea', 'Reasoning', ['rea']), ('sci', 'General Science', ['sci']),
                                      ('ih', 'History', ['ih']), ('gpe', 'Geography, Polity & Economy', ['geo', 'pol', 'eco']), ('cur', 'Current Affairs', ['cur']),
                                      ('soc', 'Social Sensitivity', ['soc']), ('tg', 'Telangana', ['tg'])]) for i in range(1, 11)]
@@ -14692,6 +14694,29 @@ MOCK_PACKS = {
   # Anil, 16 Nov 2026: "IBPS RRB Clerk: prelims on 6, 12 and 13 Dec ... carry on". IBPS publishes no papers, so (as for SBI PO / IBPS SO) Learn with
   # Anil's own Office Assistant Prelims mocks: Reasoning 40 (25 min) + Numerical Ability 40 (20 min), English and Hindi, writer + checker agents,
   # puzzles brute-force verified. Private source /home/claude/rrbm (container only); sealed files src/ibps-rrb-mocks/; ids "bk-" (All-in-One Pass).
+  # Anil, 26 Dec 2026: "exams mocks that need to be uploaded as per date ... then start" - TG TET (CBT 3-15 Jan 2027) comes first by date.
+  'tg-tet': dict(id='bk-tet', name='Guru TET', price=149, src='tg-tet-mocks', dir='tg-tet', langs='English &amp; Telugu',
+                 title='Guru TET – TG TET Mock Test Series: Paper I and Paper II (Maths & Science, Social Studies), Telugu Medium',
+                 summary='Full-length TG TET mock tests in the 2026 computer-based pattern: Paper I (Classes I-V) and Paper II (Classes VI-VIII, '
+                         'Mathematics & Science or Social Studies), 150 questions in 2 hours 30 minutes each, in Telugu and English, with an explanation '
+                         'for every answer. Every section can also be taken on its own.',
+                 about=['New questions written by Learn with Anil for this series, each built on a question the School Education Department actually asked '
+                        'in TG TET 2026 (same topic and style, new facts and numbers), not copied from coaching material.',
+                        'Paper I: Child Development & Pedagogy 30, Language I Telugu 30, Language II English 30, Mathematics 30, Environmental Studies 30. '
+                        'Paper II: Child Development & Pedagogy 30, Telugu 30, English 30, and Mathematics 30 + Science 30 or Social Studies 60. '
+                        'One mark each, no negative marking, as in the real exam.',
+                        'Telugu is in Telugu only and English in English only, as the exam prints them; every other section is in Telugu and English. '
+                        'Your score, accuracy and topic-wise analysis come after each paper.'],
+                 mocks=[m for i in range(1, 11) for m in (
+                     dict(id=f'bk-tetp1-{i}', name=f'Mock {i} · Paper I (Classes I-V)', group=f'Mock {i}', qn=150, mins=150, live=(i <= LIVE_TET),
+                          parts=[('cdp', 'Child Development & Pedagogy', ['cdp']), ('tel', 'Language I Telugu', ['tel']), ('eng', 'Language II English', ['eng']),
+                                 ('mat', 'Mathematics', ['mat']), ('evs', 'Environmental Studies', ['evs'])]),
+                     dict(id=f'bk-tetms-{i}', name=f'Mock {i} · Paper II Mathematics & Science', group=f'Mock {i}', qn=150, mins=150, live=(i <= LIVE_TET),
+                          parts=[('cdp', 'Child Development & Pedagogy', ['cdp']), ('tel', 'Language I Telugu', ['tel']), ('eng', 'Language II English', ['eng']),
+                                 ('mat', 'Mathematics', ['mat']), ('sci', 'Science', ['sci'])]),
+                     dict(id=f'bk-tetss-{i}', name=f'Mock {i} · Paper II Social Studies', group=f'Mock {i}', qn=150, mins=150, live=(i <= LIVE_TET),
+                          parts=[('cdp', 'Child Development & Pedagogy', ['cdp']), ('tel', 'Language I Telugu', ['tel']), ('eng', 'Language II English', ['eng']),
+                                 ('soc', 'Social Studies', ['soc'])]))]),
   # Anil, 25 Dec 2026: FMGE and Gulf nurse mocks for students abroad (US$5 pass). Names chosen by Claude: "Sanjeevani FMGE", "Seva Gulf RN".
   'fmge': dict(id='bk-fmgmk', name='Sanjeevani FMGE', price=149, src='fmge-mocks', dir='fmge', langs='English',
                title='Sanjeevani FMGE – Full-Length FMGE Mock Test Series in the NBEMS Blueprint (300 Q)',
