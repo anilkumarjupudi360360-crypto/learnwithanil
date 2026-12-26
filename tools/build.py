@@ -4411,7 +4411,7 @@ def FAQ_KLP(total, npapers):
     return [
       ('Can I practise Kerala PSC papers from the Gulf or abroad?',
        'Yes. Every paper on this page works on any phone or computer anywhere, with the questions and explanations in Malayalam and English. The All-in-One Pass is '
-       '₹149 with an Indian number, or US$5 if your phone number is outside India (for example in the UAE, Saudi Arabia, Qatar, Oman, Kuwait or Bahrain). Kerala PSC '
+       '₹149 with an Indian number, or US$5 if your phone number is outside India (US$2 in Nigeria, Ghana, Kenya and the Philippines; for example in the UAE, Saudi Arabia, Qatar, Oman, Kuwait or Bahrain). Kerala PSC '
        'exams themselves are held only in Kerala, so plan your leave for the exam date on your admission ticket.'),
       ('Where can I get Kerala PSC previous year question papers with answers?',
        f'This page has {total} questions from {npapers} Kerala PSC OMR papers of 2026: the Degree Level Preliminary (048/2026, 16 May), four Last '
@@ -6899,7 +6899,7 @@ def FAQ_FMGE(total, npapers):
        'NBEMS now holds FMGE three times a year. The October 2026 session was held on 31 October 2026. The session that was set for 9 January 2027 '
        'has been moved to a later date in January or February 2027; NBEMS will notify the new date and the application window on natboard.edu.in.'),
       ('How much do the FMGE mock tests cost?',
-       'They are in the All-in-One Pass: ₹149 for 12 months, or US$5 if your phone number is outside India (for students still abroad in Russia, '
+       'They are in the All-in-One Pass: ₹149 for 12 months, or US$5 if your phone number is outside India (US$2 in Nigeria, Ghana, Kenya and the Philippines; for students still abroad in Russia, '
        'Kyrgyzstan, Kazakhstan, Georgia, Uzbekistan, the Philippines, China and elsewhere). The pass opens every exam and mock series on Learn with Anil.'),
       ('Can I take one subject at a time?',
        'Yes. Each mock is a full 300-question FMGE, and every section (pre-clinical, para-clinical, medicine, surgery, OBG and paediatrics, '
@@ -9197,7 +9197,7 @@ def main():
             _live = list(dict.fromkeys(m.get('group', m['name']) for m in _mk['mocks'] if m['live']))
             _all = list(dict.fromkeys(m.get('group', m['name']) for m in _mk['mocks']))
             HERO_P = (f'<p>{esc(_mk["title"])}: new questions by Learn with Anil in the real exam pattern, with an explanation for every answer, ' + ('in English (as in the real exam). ' if _mk.get('langs') == 'English' else f'in English and {esc(conf["l2"]["name"])}. ') +
-                      f'{esc(conf["papers_note"])} Take a full mock or one section at a time, with one ₹149 All-in-One Pass for every exam on the site' + (' (US$5 if your phone number is outside India)' if conf['id'] in ('fmge', 'gulf-nursing') else '') + '.</p>')
+                      f'{esc(conf["papers_note"])} Take a full mock or one section at a time, with one ₹149 All-in-One Pass for every exam on the site' + (' (US$5 if your phone number is outside India; US$2 in Nigeria, Ghana, Kenya and the Philippines)' if conf['id'] in ('fmge', 'gulf-nursing') or conf['id'] in MED_INTL or conf['id'] in INTL_GEN else '') + '.</p>')
             FIG12 = (f'      <div class="figure"><div class="v">{len(_live)}/{len(_all)}</div><div class="k">Mock tests released</div></div>\n'
                      f'      <div class="figure"><div class="v">{len(_mk["mocks"][0]["parts"])}</div><div class="k">Sections, each also as a sectional test</div></div>\n')
         if conf.get('ncert'): HERO_P, FIG12 = _ncert().hero(conf, papers, questions)   # NCERT: chapters, not previous papers

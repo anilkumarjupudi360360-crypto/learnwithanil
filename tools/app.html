@@ -1458,9 +1458,10 @@ function mockKinds(m){   // "10 Tier-I + 3 Tier-II"
 }
 /* Anil, 22 Dec 2026: a student registered with a phone number outside India (+ and a country code) pays US$5, charged in
    USD by Razorpay (PYQ_USD in the payments script); everyone else pays the rupee price. */
-const INTL_USD = 5;
+const INTL_USD = 5, LOW_CC = ["+234", "+233", "+254", "+63"];   // Anil, 27 Dec 2026: US$2 for Nigeria, Ghana, Kenya, Philippines (usdPrice_ in the payments script)
 const isIntl = ()=> String(ST.phone||"").charAt(0)==="+";
-const priceTxt = ()=> isIntl() ? "US$" + INTL_USD : "₹" + (PAYC ? PAYC.pyq.price : 149);
+const intlUsd = ()=> LOW_CC.some(c=> String(ST.phone||"").indexOf(c)===0) ? 2 : INTL_USD;
+const priceTxt = ()=> isIntl() ? "US$" + intlUsd() : "₹" + (PAYC ? PAYC.pyq.price : 149);
 const rupeeTxt = t=> isIntl() ? String(t).split("₹" + (PAYC ? PAYC.pyq.price : 149)).join(priceTxt()) : t;
 function payInfo(kind){   // Anil, 26 Oct 2026: one ₹149 All-in-One Pass for everything; mock packs and the combo are no longer sold on their own
   return {name: "All-in-One Pass · all exams", price: priceTxt(), valid: "Valid for 12 months from the day you pay", btn: `Pay ${priceTxt()} for all exams`,

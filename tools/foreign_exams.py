@@ -6,7 +6,7 @@
 def _faq(*pairs):
     return lambda total, npapers: list(pairs)
 
-PASS = ('They are in the All-in-One Pass: US$5 for 12 months if your phone number is outside India, or ₹149 with an Indian number. '
+PASS = ('They are in the All-in-One Pass: US$5 for 12 months if your phone number is outside India (US$2 in Nigeria, Ghana, Kenya and the Philippines), or ₹149 with an Indian number. '
         'Mock 1 is free for every registered student. The pass opens every exam and mock series on Learn with Anil.')
 
 FX = [
@@ -195,7 +195,7 @@ FX = [
           'Most people aged 18 to 64 applying for British citizenship or indefinite leave to remain (settlement). Check GOV.UK for exemptions and to book.'),
          ('Are these the real test questions?',
           'No. The Home Office does not publish them. These are new questions written by Learn with Anil from the handbook\'s facts, with an explanation for each answer.'),
-         ('How much do the practice tests cost?', 'Test 1 is free for every registered student. The rest are in the All-in-One Pass: US$5 for 12 months with a phone number outside India, or ₹149 with an Indian number.'))),
+         ('How much do the practice tests cost?', 'Test 1 is free for every registered student. The rest are in the All-in-One Pass: US$5 for 12 months with a phone number outside India (US$2 in Nigeria, Ghana, Kenya and the Philippines), or ₹149 with an Indian number.'))),
 
   dict(id='jamb-utme', dir='jamb-utme', name='JAMB UTME', short='JAMB UTME', seo='JAMB UTME', board='JAMB (Nigeria)', cat='intl',
        tile=('JAMB · Nigeria', 'JAMB UTME', 'Unified Tertiary Matriculation Examination (CBT): Use of English + 3 subjects'),
@@ -217,7 +217,7 @@ FX = [
        aka='Unified Tertiary Matriculation Examination (UTME) by JAMB: computer-based, 180 questions in 2 hours (Use of English 60 + three subjects 40 each), scored out of 400.',
        aka_short='Unified Tertiary Matriculation Examination (JAMB, Nigeria)',
        l2line='',
-       desc='JAMB UTME 2027 CBT mock tests by Learn with Anil (Naija UTME series): Use of English 60, Mathematics, Physics, Chemistry and Biology 40 each, with an explanation for every answer. Mock 1 free.',
+       desc='JAMB UTME 2027 CBT mock tests by Learn with Anil (Naija UTME series): Use of English 60, Mathematics, Physics, Chemistry and Biology 40 each, with an explanation for every answer. Mock 1 free; US$2 pass.',
        eyebrow='JAMB · UTME 2027 · CBT mock tests',
        papers_note='JAMB does not publish UTME question papers, so this page has Learn with Anil\'s own CBT mock tests, not past questions.',
        clock=('JAMB UTME 2027', 'JAMB: registration 7 December 2026 to 17 January 2027, mock exam 20 February 2027, UTME 15 to 25 March 2027 (as announced on 30 November 2026; check jamb.gov.ng).'),
@@ -229,7 +229,7 @@ FX = [
           'JAMB announced registration from 7 December 2026 to 17 January 2027, the optional mock exam on 20 February 2027 and the UTME from 15 to 25 March 2027. Always confirm on jamb.gov.ng.'),
          ('Are these JAMB past questions?',
           'No. These are new questions written by Learn with Anil on the JAMB syllabus, each with an explanation. JAMB does not publish its papers.'),
-         ('How much do the JAMB mock tests cost?', 'Mock 1 is free for every registered student. The rest are in the All-in-One Pass (US$5 for 12 months with a phone number outside India).'))),
+         ('How much do the JAMB mock tests cost?', 'Mock 1 is free for every registered student. The rest are in the All-in-One Pass (US$2 for 12 months with a Nigerian phone number).'))),
 
   dict(id='philippines-cse', dir='civil-service-exam-philippines', name='Philippines Civil Service Exam (CSE-PPT)', short='Civil Service Exam',
        seo='Civil Service Exam', board='CSC Philippines', cat='intl',
@@ -252,7 +252,7 @@ FX = [
        aka='Career Service Examination, Pen and Paper Test (CSE-PPT) by the Civil Service Commission: Professional level 170 items in 3 hours 10 minutes; Verbal, Numerical, Analytical and General Information; passing rating 80.00.',
        aka_short='Philippine Career Service Examination (CSE-PPT)',
        l2line='',
-       desc='Civil Service Exam reviewer mock tests by Learn with Anil (Bayanihan CSE series) for the Philippine CSE-PPT Professional level: 150 items with explanations. Mock 1 free.',
+       desc='Civil Service Exam reviewer mock tests by Learn with Anil (Bayanihan CSE series) for the Philippine CSE-PPT Professional level: 150 items with explanations. Mock 1 free; US$2 pass.',
        eyebrow='Civil Service Commission · CSE-PPT Professional · mock tests',
        papers_note='The CSC does not publish its exam papers, so this page has Learn with Anil\'s own reviewer mock tests, not previous papers.',
        clock=('Civil Service Exam (CSE-PPT), March 2027', 'CSC calendar for 2027: 14 March 2027 and 8 August 2027 (as reported from Examination Announcement No. 05, s. 2026; confirm on csc.gov.ph).'),
@@ -264,7 +264,7 @@ FX = [
           'The CSC set 14 March 2027 and 8 August 2027 for the 2027 pen-and-paper tests; applications for March opened in November 2026. Confirm dates and deadlines on csc.gov.ph.'),
          ('What is in General Information?',
           'The 1987 Philippine Constitution, RA 6713 (Code of Conduct and Ethical Standards for Public Officials and Employees), peace and human rights, and environment management and protection.'),
-         ('How much do the reviewer mock tests cost?', 'Mock 1 is free for every registered student. The rest are in the All-in-One Pass (US$5 for 12 months with a phone number outside India).'))),
+         ('How much do the reviewer mock tests cost?', 'Mock 1 is free for every registered student. The rest are in the All-in-One Pass (US$2 for 12 months with a Philippine phone number).'))),
 
   dict(id='plab-1', dir='plab-1', name='PLAB 1', short='PLAB 1', seo='PLAB 1', board='GMC (UK)', cat='med',
        tile=('GMC · UK', 'PLAB 1', 'UK GMC licensing exam for international medical graduates, 180 SBAs'),
