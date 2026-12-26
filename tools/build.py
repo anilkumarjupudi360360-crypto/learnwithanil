@@ -6043,6 +6043,9 @@ def FAQ_SUP(total, npapers):
       ('Who can apply for APPSC Supervisor Grade-I?',
        'Women with a bachelor\'s degree in Home Science or Social Work, or one of the degrees the notification lists (Sociology, or B.Sc. in Food & Nutrition and related '
        'subjects with the listed science combinations), aged 18 to 44 on 1 July 2026, with the usual relaxations.'),
+      ('Is there a full-length mock test for APPSC Supervisor Grade-I?',
+       'Yes. Mock 1 has both papers, Paper I General Studies & Mental Ability and Paper II Home Science & Social Work, each of 150 new questions in 150 minutes, '
+       'in English and Telugu with explanations. See the <a href="/appsc-supervisor/mock-test.html">mock test page</a>. The 2022 papers can also be taken as timed tests.'),
       ('Do I need to register?',
        'Only once, and it is free. Before your first quiz or test you enter your name, phone, email and district one time; after that one ₹149 '
        'All-in-One Pass opens the previous papers of every exam for 12 months. There is no password.'),
@@ -15096,6 +15099,28 @@ MOCK_PACKS = {
                             parts=[('epi', 'Ramayanam & Mahabharatham', ['ram', 'mbh']), ('pur', 'Bhagavatham, Puranas & Agamas', ['bhg', 'pur', 'aga']),
                                    ('tem', 'Festivals & Telangana Temples', ['fes', 'tgt']), ('ved', 'Vedic Culture, Philosophies & Family Law', ['ved', 'phi', 'fam']),
                                    ('act', 'Temple Income, EO & Endowment Lands', ['inc', 'eod', 'lan'])]))]),
+  # Anil, 26 Dec 2026: a student asked for full-length mocks ("pls upload it also"): Supervisor Grade-I Mock 1 = Paper I GS & Mental Ability
+  # (150 Q / 150 min) + Paper II Home Science & Social Work (150 Q / 150 min), English + Telugu, in the subject mix of the 2022 papers.
+  # Sealed files: src/appsc-supervisor-mocks/ (tools/mk_seal.py scheme). Ids start with "bk-" (All-in-One Pass).
+  'appsc-supervisor': dict(id='bk-supmk', name='Supervisor Grade-I', price=149, src='appsc-supervisor-mocks', dir='appsc-supervisor', langs='English &amp; Telugu',
+                   title='APPSC Supervisor Grade-I Test Series – Paper I & Paper II Full-Length Mock Tests',
+                   summary='Full-length APPSC Supervisor Grade-I (Women Development & Child Welfare) mock tests, each with Paper I General Studies & Mental Ability '
+                           '(150 questions, 150 minutes) and Paper II Home Science & Social Work (150 questions, 150 minutes), in English and Telugu, '
+                           'with an explanation for every answer. Every section can also be taken on its own as a sectional test.',
+                   about=['New questions written by Learn with Anil for this series, following the two-paper pattern of APPSC\'s Supervisor (Extension Officer) '
+                          'Grade-I exam; the real 2022 papers are on the previous-papers page, in the same pass.',
+                          'Paper II: food science and nutrition 60, child development 18, extension education and rural development 20, social work and women welfare 52. '
+                          'Paper I: current affairs of 2026, science, history and culture, geography, environment and disaster management, polity, economy, '
+                          'AP Reorganisation Act and mental ability.',
+                          'Each paper: 150 questions, 150 marks, 150 minutes, as in the real exam. Your score, accuracy and topic-wise analysis come after each paper.'],
+                   mocks=[m for i in range(1, 2) for m in (
+                       dict(id=f'bk-supmk-{i}a', name=f'Mock {i} · Paper I (GS & Mental Ability)', group=f'Mock {i}', qn=150, mins=150, live=True,   # Mock 1 on 26 Dec 2026
+                            parts=[('cur', 'Current Affairs', ['cur']), ('sci', 'General Science', ['sci']), ('ih', 'History & Culture', ['ih']),
+                                   ('geo', 'Geography, Environment & Disaster Management', ['geo']), ('pol', 'Polity & Governance', ['pol']),
+                                   ('eco', 'Economy & AP Issues', ['eco', 'apr']), ('men', 'Mental Ability', ['men'])]),
+                       dict(id=f'bk-supmk-{i}b', name=f'Mock {i} · Paper II (Home Science & Social Work)', group=f'Mock {i}', qn=150, mins=150, live=True,
+                            parts=[('fsn', 'Food Science & Nutrition', ['fsn']), ('chd', 'Child Development', ['chd']),
+                                   ('ext', 'Extension Education & Rural Development', ['ext']), ('swk', 'Social Work & Women Welfare', ['swk'])]))]),
   # Anil, 20 Dec 2026: "ok go ahead" / "one test at a time": Ganana MPSO-ASO for TGPSC MPSO / ASO (Notification 07/G/ES/2026, exam January 2027).
   # Each mock = Paper I General Studies & General Abilities (150 Q / 150 min) + Paper II Statistics (150 Q / 150 min), English + Telugu.
   # Writers + independent blind checkers; private source /home/claude/gnm. Sealed files: src/tgpsc-mpso-aso-mocks/. Ids "bk-" (All-in-One Pass).
