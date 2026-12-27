@@ -127,7 +127,7 @@ MOCK_NOTE_ID = {   # single mocks built differently from the rest of their serie
 
 # Mock series whose match questions are pipe tables ("List-I | List-II" rows, drawn as a table in the app): their booklets print
 # those rows as two aligned columns. Opt-in per exam so other booklets keep their content hash (and their keys-tab file names).
-PIPE_COLS = {'appsc-analyst'}   # Pariksha Lab Mocks 2-3 (22 Nov 2026)
+PIPE_COLS = {'appsc-analyst', 'appsc-aee'}   # Pariksha Lab Mocks 2-3 (22 Nov 2026), APPSC AEE Mocks 1-2 (27 Dec 2026)
 
 
 def pipe_cols(q):
@@ -211,6 +211,7 @@ def time_marks(conf, p):
     if conf['id'] == 'appsc-eo': return '150 Minutes', 150   # EO Grade-III: each paper 150 questions, 150 marks
     if conf['id'] == 'appsc-analyst': return '150 Minutes', (150 if p['id'] == 'n2025a' else 300)   # Analyst 2025: Paper I 1 mark, Paper II 2 marks a question
     if conf['id'] == 'appsc-env-engineer': return '150 Minutes', (300 if p['id'] == 'v25c' else 150)   # AEE 2025: Paper II 2 marks a question, Paper I 1 mark
+    if conf['id'] == 'appsc-aee': return '150 Minutes', 150   # AEE (Executive Engineer): each paper 150 questions, 150 marks
     if conf['id'] == 'appsc-aso': return '150 Minutes', 150   # ASO Paper II: 150 questions, 150 marks
     if conf['id'] == 'ap-dsc': return (('180 Minutes', 100) if p.get('mins') == 180 else ('150 Minutes', 80))   # DSC: 160 Q / 80 marks; SA PE and PET 200 Q / 100 marks
     if conf['id'] in ('tgpsc-group-1', 'tgpsc-group-2'): return '150 Minutes', 150   # TG Group-I Prelims and each Group-II paper: 150 questions, 150 marks

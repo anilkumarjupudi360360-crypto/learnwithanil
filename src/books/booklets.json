@@ -486,6 +486,24 @@
    "pages": 60
   }
  },
+ "appsc-aee": {
+  "aexemk1": {
+   "bytes": 367829,
+   "file": "appsc-aee-aexemk1-848f2d5a61.bin",
+   "key": "bk-appsc-aee-aexemk1",
+   "mock": "bk-aexemk-1",
+   "name": "LearnWithAnil-APPSC-AEE-Mock-1-Paper-II-Civil-Mechanical-Mock-Test.pdf",
+   "pages": 19
+  },
+  "aexemk2": {
+   "bytes": 359646,
+   "file": "appsc-aee-aexemk2-a793d06d91.bin",
+   "key": "bk-appsc-aee-aexemk2",
+   "mock": "bk-aexemk-2",
+   "name": "LearnWithAnil-APPSC-AEE-Mock-2-Paper-II-Civil-Mechanical-Mock-Test.pdf",
+   "pages": 18
+  }
+ },
  "appsc-amvi": {
   "amvimk1": {
    "bytes": 580124,

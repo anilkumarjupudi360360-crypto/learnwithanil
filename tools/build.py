@@ -11153,6 +11153,9 @@ def FAQ_AEXE(total, npapers):
       ('What is the APPSC AEE exam pattern?',
        'Three objective papers of degree standard, 150 questions, 150 marks and 150 minutes each, with one-third of a mark deducted for each wrong answer: Paper I General Studies &amp; Mental Ability, '
        'Paper II Civil &amp; Mechanical Engineering (Common) (Electrical Engineering for electrical posts) and Paper III in the candidate\'s branch (Civil, Mechanical or Electrical Engineering).'),
+      ('Is there a full-length mock test for APPSC AEE?',
+       'Yes, two so far, both for Paper II Civil &amp; Mechanical Engineering (Common): 150 new questions each in 150 minutes, in English as APPSC sets the paper, with an explanation for every answer. '
+       'See the <a href="/appsc-assistant-executive-engineer/mock-test.html">mock test page</a>. The previous papers can also be taken as timed tests.'),
       ('Why do the 2019 papers have no options?',
        'For the 2019 Main examination and Screening Test APPSC published final keys that print each question with only its correct answer, so those papers are quick-recall questions here. '
        'Questions APPSC deleted, and the few whose printed answer only makes sense with the missing options (such as "All of the above"), are left out.'),
@@ -15204,6 +15207,26 @@ MOCK_PACKS = {
                                                 ('eng', 'Materials, Fluids & Thermodynamics', ['emt', 'flu', 'ptd']),
                                                 ('pol', 'Pollution Control & Waste', ['apc', 'swm']),
                                                 ('law', 'Laws, Conventions & EIA', ['gel', 'eia'])]) for i in range(1, 7)]),
+  # Anil, 27 Dec 2026: a student asked "APPSC AEE mock tests add cheyandi"; "pls add next 2 mock tests". Assistant Executive Engineer (exam id
+  # appsc-aee, 503 posts, Notification 27/2026) had no mock: Mocks 1 and 2 on Paper II Civil & Mechanical (Common), written by every civil and
+  # mechanical candidate. Topic mix of the 2026 paper: mechanics and trusses 14, SOM 61, fluid mechanics and machines 75; English, as APPSC sets it.
+  # Not the same series as Harita AEE (Assistant Environmental Engineer, bk-aeemk). Sealed files: src/appsc-aee-exec-mocks/ (tools/mk_seal.py scheme).
+  'appsc-aee': dict(id='bk-aexemk', name='APPSC AEE', price=149, src='appsc-aee-exec-mocks', dir='appsc-assistant-executive-engineer', langs='English',
+                    title='APPSC AEE Test Series – Paper II Civil & Mechanical Engineering (Common) Full-Length Mock Tests',
+                    summary='Full-length mock tests for APPSC Assistant Executive Engineer Paper II, Civil & Mechanical Engineering (Common), 150 questions in 150 minutes, '
+                            'with an explanation for every answer. Each part of the syllabus can also be taken on its own as a sectional test.',
+                    about=['New questions written by Learn with Anil for this series, in the topic mix of APPSC\'s 2026 AEE Paper II but not copied from it. '
+                           'Paper II is common to civil and mechanical candidates and is in English, as APPSC sets it. The real 2026, 2023 and 2019 papers are on the '
+                           'previous-papers page, in the same pass.',
+                           'Each mock: engineering mechanics and trusses 14 (equilibrium, friction, centroid and moment of inertia, trusses), strength of materials 61 '
+                           '(stresses and strains, shear force and bending moment, bending and shear stresses, principal stresses, torsion, springs and cylinders, columns, '
+                           'deflection) and fluid mechanics and hydraulic machines 75 (properties and statics, kinematics and dynamics, pipe flow and boundary layer, '
+                           'open channels, dimensional analysis, turbines and pumps): 150 questions in 150 minutes.',
+                           'Concept, statement, match-the-list and assertion–reason questions with many short numericals, at degree level. Your score, accuracy and '
+                           'topic-wise analysis come after each mock. In the real exam a wrong answer costs one-third of a mark, so practise skipping blind guesses.'],
+                    mocks=[dict(id=f'bk-aexemk-{i}', name=f'Mock {i} · Paper II (Civil & Mechanical)', qn=150, mins=150, live=True,   # Mocks 1 and 2 on 27 Dec 2026
+                                parts=[('mec', 'Engineering Mechanics & Trusses', ['emc', 'sta']), ('som', 'Strength of Materials', ['som']),
+                                       ('flm', 'Fluid Mechanics & Hydraulic Machines', ['flm'])]) for i in range(1, 3)]),
   # Anil, 22 Nov 2026 (12:22 IST): "start test series for appsc AVMI ...and add one test", then "based on pyqs". He chose Paper II
   # (Automobile Engineering) and the name "Chakra AMVI" (chakra = wheel). Every question is new but built on a concept from APPSC's AMVI
   # Paper II PYQs (2026, 2023, 2019; TGPSC 2023 as a second reference), with the topic mix of those papers: thm 16, ice 58, chs 40,

@@ -527,6 +527,11 @@ async def main():
         if 'Harita AEE' not in aee or '?buy=mock' in aee: errors.append('appsc-assistant-environmental-engineer/mock-test.html: should show the Harita AEE series in the All-in-One Pass')
         for _n in range(1, 7):   # Mocks 4-6 live since 22 Nov 2026
             if not any(f.startswith(f'bk-aeemk-{_n}-') and f.endswith('.bin') for f in os.listdir(os.path.join(SITE, 'appsc-assistant-environmental-engineer', 'mk'))): errors.append(f'appsc-assistant-environmental-engineer/mk: sealed bk-aeemk-{_n} missing')
+        _t = open(os.path.join(SITE, 'appsc-assistant-executive-engineer', 'mock-test.html'), encoding='utf-8').read()   # APPSC AEE (Assistant Executive Engineer) Paper II, live since 27 Dec 2026
+        if 'APPSC AEE Test Series' not in _t or '?buy=mock' in _t: errors.append('appsc-assistant-executive-engineer/mock-test.html: should show the APPSC AEE series in the All-in-One Pass')
+        for _m in ('bk-aexemk-1', 'bk-aexemk-2'):
+            if f'?mock={_m}' not in _t: errors.append(f'appsc-assistant-executive-engineer/mock-test.html: no link to {_m}')
+            if not any(f.startswith(_m + '-') and f.endswith('.bin') for f in os.listdir(os.path.join(SITE, 'appsc-assistant-executive-engineer', 'mk'))): errors.append(f'appsc-assistant-executive-engineer/mk: sealed {_m} missing')
         amv = open(os.path.join(SITE, 'appsc-amvi', 'mock-test.html'), encoding='utf-8').read()   # Chakra AMVI (APPSC AMVI Paper II), live since 22 Nov 2026
         if 'Chakra AMVI' not in amv or '?buy=mock' in amv: errors.append('appsc-amvi/mock-test.html: should show the Chakra AMVI series in the All-in-One Pass')
         if not any(f.startswith('bk-amvimk-1-') and f.endswith('.bin') for f in os.listdir(os.path.join(SITE, 'appsc-amvi', 'mk'))): errors.append('appsc-amvi/mk: sealed bk-amvimk-1 missing')
