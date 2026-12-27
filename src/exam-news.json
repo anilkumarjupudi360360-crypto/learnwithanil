@@ -1,7 +1,15 @@
 {
   "about": "Daily exam news for the start-page pill and the 'Latest exam news' list on /exam-notifications.html. Not site updates. Refreshed every morning (scheduled task, Anil 17 Nov 2026). Newest first is not required; the build sorts by date. Fields: date (YYYY-MM-DD the news came out), tag (Notification, Admit card, Exam date, Result, Answer key, Last date, Correction window, Notice), short (pill text, under about 80 characters), text (one or two sentences for the list), url (the board's own website), via (news source used, if not the board's site), exam (site exam id, optional, for a Practise link).",
-  "updated": "2026-12-21",
+  "updated": "2026-12-27",
   "items": [
+    {
+      "date": "2026-12-23",
+      "tag": "Exam date",
+      "short": "Karnataka teacher recruitment (GPSTR/HSTR): exam postponed to 15 Feb 2027",
+      "text": "The School Education Department has put off the 2026-27 teacher recruitment exam to 15 February 2027. Applications under the amended recruitment rules are invited till 31 December 2026; the detailed timetable will come with the corrigendum notifications.",
+      "url": "https://schooleducation.karnataka.gov.in/cacell/en",
+      "exam": "karnataka-gpstr"
+    },
     {
       "date": "2026-12-20",
       "tag": "Notice",

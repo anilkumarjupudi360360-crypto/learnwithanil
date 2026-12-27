@@ -1134,15 +1134,15 @@ ASOF_PAGE['kea-fda-sda-notification-2026.html'] = '6 December 2026'
 
 
 NEW['karnataka-teacher-recruitment-notification-2026.html'] = dict(   # Anil, 16 Nov 2026: Karnataka Teacher Recruitment (GPSTR); facts from the department's candidate guidelines of 17 Aug 2026 (in Kannada) and news of the date extensions, read on 16 Nov 2026
-    exam='karnataka-gpstr', board='the School Education Department, Karnataka', site='schooleducation.karnataka.gov.in', crumb='Karnataka Teacher Recruitment 2026', faq_asof='16 November 2026',
-    title='Karnataka Teacher Recruitment 2026: 15,000 Posts (GPT 9,000, AM 4,950, PST 1,050), Exam Pattern, Last Date & GPSTR Previous Papers | Learn with Anil',
+    exam='karnataka-gpstr', board='the School Education Department, Karnataka', site='schooleducation.karnataka.gov.in', crumb='Karnataka Teacher Recruitment 2026', faq_asof='27 December 2026',
+    title='Karnataka Teacher Recruitment 2026: 15,000 Posts (GPT 9,000, AM 4,950, PST 1,050), Exam on 15 Feb 2027, HSTR Mysuru 748 Posts, Pattern & GPSTR Previous Papers | Learn with Anil',
     desc='Karnataka teacher recruitment 2026 (GPSTR): 15,000 posts in government primary and high schools, Graduate Primary Teacher and Computer Science Teacher 9,000, '
-         'Assistant Master and PE Grade-1 4,950, Primary School Teacher and PE Grade-2 1,050. Online applications till 16 November 2026, exam pattern (two 100-mark papers, '
+         'Assistant Master and PE Grade-1 4,950, Primary School Teacher and PE Grade-2 1,050. Exam postponed to 15 February 2027 (notice of 23 December 2026), fresh applications under the amended rules till 31 December 2026, HSTR Mysuru Division 748 posts, exam pattern (two 100-mark papers, '
          '35% in each), merit weightage and GPSTR previous year papers with answers in Kannada and English.',
-    h1='Karnataka teacher recruitment 2026: 15,000 posts, exam date awaited',
+    h1='Karnataka teacher recruitment 2026: exam postponed to 15 February 2027',
     lede='The School Education Department of Karnataka is filling 15,000 teacher posts in government primary and high schools for 2026-27: Graduate Primary Teachers (GPT) '
          'and Computer Science Teachers for classes 6–8, Assistant Masters and PE teachers for high schools, and Primary School Teachers for classes 1–5. Its Centralised '
-         'Admission Cell (K.G. Road, Bengaluru) conducts the competitive exam. Below: the dates, the posts, the exam pattern and the GPSTR previous papers to practise.',
+         'Admission Cell (K.G. Road, Bengaluru) conducts the competitive exam. On 23 December 2026 the department put the exam off to 15 February 2027. Below: the dates, the posts, the Mysuru Division high school (HSTR) notification, the exam pattern and the GPSTR previous papers to practise.',
     kn='ಶಾಲಾ ಶಿಕ್ಷಣ ಇಲಾಖೆ: ಸರ್ಕಾರಿ ಪ್ರಾಥಮಿಕ ಮತ್ತು ಪ್ರೌಢ ಶಾಲೆಗಳಲ್ಲಿ 15,000 ಶಿಕ್ಷಕರ ಹುದ್ದೆಗಳ ನೇಮಕಾತಿ 2026 (ಜಿಪಿಟಿ/ಸಿಎಸ್‌ಟಿ 9,000; ಪ್ರೌಢ ಶಾಲಾ ಸಹಶಿಕ್ಷಕರು/ದೈ.ಶಿ.ಶಿ ಗ್ರೇಡ್-1 4,950; '
        'ಪ್ರಾಥಮಿಕ ಶಾಲಾ ಶಿಕ್ಷಕರು/ದೈ.ಶಿ.ಶಿ ಗ್ರೇಡ್-2 1,050). ಪತ್ರಿಕೆ-1 ಮತ್ತು ಪತ್ರಿಕೆ-2 ಕಡ್ಡಾಯ, ಪ್ರತಿ ಪತ್ರಿಕೆಯಲ್ಲಿ ಕನಿಷ್ಠ ಶೇ.35 ಅಂಕಗಳು.',
     pdf='https://schooleducation.karnataka.gov.in/uploads/media_to_upload1786967745.pdf',
@@ -1153,7 +1153,8 @@ NEW['karnataka-teacher-recruitment-notification-2026.html'] = dict(   # Anil, 16
         ('Government notification', 'No. EP 80 DPB 2026, 10 August 2026 (district-wise notifications by the appointing authorities)'),
         ('Candidate guidelines', 'No. DPI-CPIOCAC(ODEX)/1/2026, 17 August 2026'),
         ('Online application', 'Opened 18 August 2026; the last date (first 7 September) was extended several times, finally to 16 November 2026. Corrections till 18 November; fee till 28 November 2026 (as reported)'),
-        ('Exam date', 'Not announced as of 16 November 2026. The August guidelines had a timetable for 5–22 October 2026, which was dropped when the application dates were extended'),
+        ('Applications under the amended rules', 'After the second amendment to the 2026 recruitment rules, applications are invited till 31 December 2026 (notice of 23 December 2026)'),
+        ('Exam date', 'From 15 February 2027 (notice No. DPI-CPIOCAC(GPST)/81/2026-CAC/2026-27, 23 December 2026). The detailed timetable will come in the corrigendum notifications of the appointing authorities. The HSTR notifications had printed 12–13 October 2026 and the August guidelines 5–22 October 2026; both were dropped'),
         ('Admit card', 'On the department website about 10 days before the exam')]),
       ('Posts (15,000)', 'table+', (['Cadre', 'Classes', 'Posts'], [
         ('Graduate Primary Teacher (GPT) and Computer Science Teacher (CST)', '6–8 (CST 1–8)', '9,000'),
@@ -1168,16 +1169,31 @@ NEW['karnataka-teacher-recruitment-notification-2026.html'] = dict(   # Anil, 16
                             'Kannada, English); CST: Computer Science; AM: Science, Arts, Kannada or English', '100 · 100 · 2 hours')])),
       ('', 'note', 'Objective multiple-choice questions on OMR sheets, printed in Kannada and English. Both papers are compulsory, and a candidate must score at least 35% in each '
                    'paper to be considered. Merit (2026 rules): the exam carries 70% weightage, the TET score 20% and academic and teacher-education marks the rest.'),
+      ('HSTR 2026: Mysuru Division (748 posts)', 'table+', (['Post', 'Medium', 'Posts'], [
+        ('Assistant Master, Kannada language', 'Kannada', '169'),
+        ('Assistant Master, English language', 'English', '170'),
+        ('Assistant Master, Arts', 'Kannada medium', '83'),
+        ('Assistant Master, Arts', 'English medium', '126'),
+        ('Assistant Master, Science (CBZ)', 'Kannada medium', '76'),
+        ('Assistant Master, Science (CBZ)', 'English medium', '90'),
+        ('Physical Education Teacher Grade-1', '', '34'),
+        ('Total (8 districts)', '', '748')])),
+      ('', 'note', 'From the notification No. 12/…001/2026-27 of the Joint Director, School Education, Mysuru Division (Karnataka Gazette Part V, No. 643, 12 August 2026; its date was corrected from 11 to 12 August by an amendment of 11 December 2026). '
+                   'HSTR Paper-1 (100 marks): general knowledge and current affairs 20, Kannada 10, English 10, educational psychology 15, mental ability 15, computer literacy 15, health education 15. Paper-2: 100 questions in the subject. '
+                   'Merit for Assistant Masters: the exam 85%, the degree 13% and B.Ed 2%. Fee Rs. 750 (Rs. 500 for reserved categories); upper age 40, 43 or 45 by category. '
+                   'No HSTR 2026 question paper or key exists yet, because the exam has not been held; the papers will be added here with the official key after the exam.'),
     ],
     faqs=[
-      ('What is the last date to apply for Karnataka teacher recruitment 2026?', '16 November 2026, after several extensions (first 7 September). Corrections are allowed till 18 November and the fee till 28 November 2026, as reported.'),
-      ('When is the Karnataka GPSTR exam 2026?', 'Not announced as of 16 November 2026. The department\'s August guidelines listed exams from 5 to 22 October 2026, but that timetable was dropped when the application dates were extended.'),
+      ('What is the last date to apply for Karnataka teacher recruitment 2026?', 'The first round closed on 16 November 2026. After the second amendment to the recruitment rules, the department\'s notice of 23 December 2026 says applications are invited till 31 December 2026.'),
+      ('When is the Karnataka GPSTR / HSTR exam 2026?', 'From 15 February 2027, by the department\'s notice of 23 December 2026. The detailed timetable will be in the appointing authorities\' corrigendum notifications. The earlier October 2026 dates were dropped.'),
+      ('How many HSTR posts are there in Mysuru Division?', '748: 714 Assistant Master posts (Kannada 169, English 170, Arts 209, Science CBZ 166) and 34 PE Teacher Grade-1 posts, across 8 districts.'),
+      ('Is the HSTR 2026 question paper or key available?', 'Not yet. The exam is due from 15 February 2027, so no paper or key has been released. Learn with Anil will add the papers with the official key after the exam.'),
       ('How many teacher posts are there in Karnataka 2026?', '15,000: 9,000 GPT and Computer Science teacher posts, 4,950 Assistant Master and PE Grade-1 posts and 1,050 Primary School Teacher and PE Grade-2 posts.'),
       ('What is the GPSTR exam pattern in 2026?', 'Two compulsory OMR papers of 100 questions and 100 marks each, 2 hours each: Paper-1 General and Paper-2 in the subject, in Kannada and English. You need at least 35% in each paper.'),
       ('Is TET compulsory for Karnataka teacher recruitment?', 'For PST (TET Paper-1), GPT and Computer Science teacher posts (TET Paper-2), yes, and the TET score carries 20% weightage in the merit list. The guidelines say Assistant Masters and PE teachers (Grade-1 and Grade-2) do not need a TET certificate.'),
       ('Where can I practise GPSTR previous papers?', 'On Learn with Anil: the GPSTR 2022 Paper-1 General Studies with the department\'s key answers and explanations in Kannada and English, as a timed test or subject-wise practice.'),
     ])
-ASOF_PAGE['karnataka-teacher-recruitment-notification-2026.html'] = '16 November 2026'
+ASOF_PAGE['karnataka-teacher-recruitment-notification-2026.html'] = '27 December 2026'
 
 
 KP_ASOF = '22 November 2026'
