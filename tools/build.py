@@ -6629,7 +6629,7 @@ RRB_OA_SUBJECTS = [   # IBPS RRB Office Assistant (Clerk) Prelims: Reasoning 40 
 BANK_SUBJ_HI = {'eng': 'अंग्रेज़ी भाषा', 'qa': 'संख्यात्मक अभियोग्यता', 'rea': 'तर्कशक्ति', 'pkit': 'व्यावसायिक ज्ञान: आईटी अधिकारी',
                 'pkag': 'व्यावसायिक ज्ञान: कृषि क्षेत्र अधिकारी', 'pkhr': 'व्यावसायिक ज्ञान: मानव संसाधन अधिकारी', 'pkmk': 'व्यावसायिक ज्ञान: विपणन अधिकारी'}
 NOTESONLY = {'tgfsl-computers': 'Live · 16 free chapters + book'}   # exams with notes/books and no MCQ papers (TG FSL Computers: descriptive exam; Anil, 23 Dec 2026: "pls place this exam and book live all other exams")
-MOCKONLY = {'sbi-po', 'ibps-so', 'ibps-rrb', 'haryana-cet-group-d', 'tgpsc-mpso-aso', 'tgpsc-eo', 'nabard-grade-a', 'fmge', 'gulf-nursing', 'prometric-nursing-exam'} | {x['id'] for x in foreign_exams.FX} | {x['dir'] for x in foreign_exams.FX}   # exams with a mock series and no previous papers on the site
+MOCKONLY = {'sbi-po', 'ssc-je', 'rrb-je', 'ibps-so', 'ibps-rrb', 'haryana-cet-group-d', 'tgpsc-mpso-aso', 'tgpsc-eo', 'nabard-grade-a', 'fmge', 'gulf-nursing', 'prometric-nursing-exam'} | {x['id'] for x in foreign_exams.FX} | {x['dir'] for x in foreign_exams.FX}   # exams with a mock series and no previous papers on the site
 def mo_nopub(conf):   # why a mock-only exam has no previous papers (conf 'nopub'; default: the board does not publish them), 20 Dec 2026
     return conf.get('nopub') or f"{conf['board']} does not publish its question papers, and the memory-based papers online are coaching institutes' write-ups"
 def mo_sec_limit(mk):   # sectional tests: the real section limit where the pack has one (bank exams: pmins), else a share of the full time
@@ -6971,6 +6971,82 @@ def FAQ_NABARD(total, npapers):
       ('How much do the mock tests cost?',
        'They are included in the ₹149 All-in-One Pass, which opens every exam, mock series and study book on Learn with Anil for 12 months.'),
     ]
+
+
+# ---------- SSC JE and RRB JE: subject-wise technical tests only ----------
+# Anil, 27 Dec 2026: a student asked for SSC JE / RRB JE PYQs and subject-wise tests; Anil: "ok pls go ahead" to 300 new practice questions
+# (Civil, Electrical, Mechanical, 100 each, 10 subjects of 10). The papers exist but are given only to candidates by login (SSC: saved copy for
+# personal use and self-analysis only), so none are copied here. Same questions in both exams. Source: private (/home/claude/je), sealed.
+JE_SUBJECTS = [
+  ('bm', 'Building Materials', 'civil-building-materials', ['Building Materials']),
+  ('est', 'Estimating, Costing & Construction', 'civil-estimating-costing-construction', ['Estimating, Costing & Construction']),
+  ('sur', 'Surveying', 'civil-surveying', ['Surveying']),
+  ('soi', 'Soil Mechanics & Foundations', 'civil-soil-mechanics-foundations', ['Soil Mechanics & Foundations']),
+  ('hyd', 'Hydraulics', 'civil-hydraulics', ['Hydraulics']),
+  ('irr', 'Irrigation Engineering', 'civil-irrigation-engineering', ['Irrigation Engineering']),
+  ('env', 'Environmental Engineering', 'civil-environmental-engineering', ['Environmental Engineering']),
+  ('tra', 'Transportation Engineering', 'civil-transportation-engineering', ['Transportation Engineering']),
+  ('str', 'Structures & Strength of Materials', 'civil-structures-strength-of-materials', ['Structures & Strength of Materials']),
+  ('rcc', 'Concrete, RCC & Steel Design', 'civil-concrete-rcc-steel-design', ['Concrete, RCC & Steel Design']),
+  ('ebc', 'Basic Concepts & Circuit Law', 'electrical-basic-concepts-circuit-law', ['Basic Concepts & Circuit Law']),
+  ('eac', 'AC Fundamentals', 'electrical-ac-fundamentals', ['AC Fundamentals']),
+  ('emg', 'Magnetic Circuits', 'electrical-magnetic-circuits', ['Magnetic Circuits']),
+  ('eme', 'Measurements & Instruments', 'electrical-measurements-instruments', ['Measurements & Instruments']),
+  ('edc', 'DC Machines', 'electrical-dc-machines', ['DC Machines']),
+  ('etr', 'Transformers', 'electrical-transformers', ['Transformers']),
+  ('ein', 'Induction & Synchronous Machines', 'electrical-induction-synchronous-machines', ['Induction & Synchronous Machines']),
+  ('eps', 'Power Systems', 'electrical-power-systems', ['Power Systems']),
+  ('eut', 'Estimation, Costing & Utilisation', 'electrical-estimation-costing-utilisation', ['Estimation, Costing & Utilisation']),
+  ('eel', 'Basic Electronics', 'electrical-basic-electronics', ['Basic Electronics']),
+  ('mem', 'Engineering Mechanics', 'mechanical-engineering-mechanics', ['Engineering Mechanics']),
+  ('mso', 'Strength of Materials', 'mechanical-strength-of-materials', ['Strength of Materials']),
+  ('mto', 'Theory of Machines', 'mechanical-theory-of-machines', ['Theory of Machines']),
+  ('mmd', 'Machine Design', 'mechanical-machine-design', ['Machine Design']),
+  ('mth', 'Thermodynamics', 'mechanical-thermodynamics', ['Thermodynamics']),
+  ('mic', 'IC Engines', 'mechanical-ic-engines', ['IC Engines']),
+  ('mst', 'Steam, Boilers & Refrigeration', 'mechanical-steam-boilers-refrigeration', ['Steam, Boilers & Refrigeration']),
+  ('mfl', 'Fluid Mechanics', 'mechanical-fluid-mechanics', ['Fluid Mechanics']),
+  ('mhm', 'Hydraulic Machines', 'mechanical-hydraulic-machines', ['Hydraulic Machines']),
+  ('mpr', 'Production & Materials', 'mechanical-production-materials', ['Production & Materials']),
+]
+JE_PARTS = {b: [(k, n, [k]) for k, n, _, _ in JE_SUBJECTS if k in ids] for b, ids in {
+    'c': ['bm', 'est', 'sur', 'soi', 'hyd', 'irr', 'env', 'tra', 'str', 'rcc'], 'e': ['ebc', 'eac', 'emg', 'eme', 'edc', 'etr', 'ein', 'eps', 'eut', 'eel'], 'm': ['mem', 'mso', 'mto', 'mmd', 'mth', 'mic', 'mst', 'mfl', 'mhm', 'mpr']}.items()}
+def _faq_je(nm, other, link, access):
+    def f(total, npapers):
+        return [
+          (f'Does Learn with Anil have {nm} previous year question papers?',
+           f'Not yet. {access} So this page has practice questions written fresh by Learn with Anil on the technical syllabus. They are not previous year questions.'),
+          (f'Which branches do the {nm} tests cover?',
+           'Civil, Electrical and Mechanical Engineering: 100 questions for each branch, in 10 subjects of 10 questions. An explanation is given for every answer.'),
+          (f'Can I take one subject at a time?',
+           'Yes. Open a subject on the sectional tests page, or take all 100 questions of your branch as one timed test. Practice mode shows each answer as you go.'),
+          (f'Do these tests cover the full {nm} exam?',
+           'No. They cover only the technical (engineering) part. General Awareness, Reasoning and the other general subjects are not included.'),
+          (f'Are the {other} tests different?', f'No. The technical syllabus is mostly common, so the same 300 questions are on the {other} page too.'),
+          (f'How much do the {nm} tests cost?', 'They are included in the ₹149 All-in-One Pass, which opens every exam, mock series and study book on Learn with Anil for 12 months.'),
+        ]
+    return f
+_JE_ACC = {'ssc-je': 'SSC gives its Junior Engineer question papers to candidates through their own login, and has said the saved paper is only for personal use and self-analysis.',
+           'rrb-je': 'The RRBs show the Junior Engineer question papers and keys to candidates through their own login for a few days after each exam.'}
+FAQ_SSCJE = _faq_je('SSC JE', 'RRB JE', '/rrb-je/', _JE_ACC['ssc-je'])
+FAQ_RRBJE = _faq_je('RRB JE', 'SSC JE', '/ssc-je/', _JE_ACC['rrb-je'])
+def je_confs():
+    out = []
+    for eid, nm, board, full, faq, hi in (('ssc-je', 'SSC JE', 'SSC', 'Staff Selection Commission Junior Engineer (Civil, Electrical and Mechanical) Examination', FAQ_SSCJE, 'एसएससी जेई'),
+                                          ('rrb-je', 'RRB JE', 'RRB', 'Railway Recruitment Boards Junior Engineer (Civil, Electrical and Mechanical) CBT', FAQ_RRBJE, 'आरआरबी जेई')):
+        out.append(dict(id=eid, dir=eid, src=eid, key=eid, name=nm, short=nm, seo=nm, mockonly=True, slugp=eid, papers=[], subjects=JE_SUBJECTS, faq=faq, board=board,
+             l2=L2_HI, pb=f'/{eid}/', keyname="Learn with Anil's answer key", keyshort="Learn with Anil's answer key", hi_name=hi, hi_paper='विषयवार टेस्ट', subj_te={},
+             nopub=_JE_ACC[eid].rstrip('.'), hero_what='new practice questions by Learn with Anil on the technical syllabus',
+             foot=f'Practice questions written by Learn with Anil; they are not previous year questions of {board}.',
+             title=f'{nm} Subject-wise Tests – Civil, Electrical & Mechanical, 300 Practice Questions | Learn with Anil',
+             h1=f'{nm} subject-wise tests <em>for Civil, Electrical and Mechanical.</em>',
+             aka=f'{full}: subject-wise practice tests for the technical part, 100 questions for each branch.', aka_short=full,
+             l2line=f'{hi} के तकनीकी विषयों के अभ्यास टेस्ट — सिविल, इलेक्ट्रिकल और मैकेनिकल, हर उत्तर की व्याख्या के साथ (प्रश्न अंग्रेज़ी में)।',
+             desc=lambda t, nm=nm: (f'{nm} subject-wise tests by Learn with Anil: 300 new practice questions, 100 each for Civil, Electrical and Mechanical Engineering, 10 subjects per branch, '
+                             'with an explanation for every answer, in the ₹149 All-in-One Pass.'),
+             eyebrow=f'{board} · Junior Engineer · Civil, Electrical and Mechanical',
+             papers_note='These are practice questions, not previous year questions, and cover only the technical part of the exam.'))
+    return out
 
 
 def bank_confs():
@@ -9023,7 +9099,7 @@ def exam_confs():
            papers_note=("Each paper is MPSC's own Series I booklet (published on mpsc.meghalaya.gov.in), with every answer from the answer key MPSC published for "
                         "that exam. All papers are in English, as printed. The MCS Prelims papers and the LDA test cover the General English, General "
                         "Knowledge & Current Affairs and Aptitude & Reasoning parts that MPSC's screening tests ask.")),
-    ] + bank_confs() + _ncert().confs(sys.modules[__name__])   # NCERT Class 11 & 12 chapter-wise MCQs (tools/ncert.py; Anil, 16 Nov 2026)
+    ] + bank_confs() + je_confs() + _ncert().confs(sys.modules[__name__])   # NCERT Class 11 & 12 chapter-wise MCQs (tools/ncert.py; Anil, 16 Nov 2026)
 
 
 def main():
@@ -9192,7 +9268,7 @@ def main():
         if _nm or total:
             _ex = conf.get('seo') or conf['name']
             faq = list(faq) + [(f'How many previous-year questions and mock test questions does Learn with Anil have for {_ex}?',
-                                (f'{0 if conf.get("mockonly") else total:,} previous-year questions (PYQs) with answers' if not conf.get('mockonly') and total else 'No previous-year questions (the recruiting body does not publish its papers)')
+                                (f'{0 if conf.get("mockonly") else total:,} previous-year questions (PYQs) with answers' if not conf.get('mockonly') and total else ('No previous-year questions (the papers are open only to candidates through their login)' if conf.get('hero_what') else 'No previous-year questions (the recruiting body does not publish its papers)'))
                                 + (f', and {_nm:,} mock test questions in the {_mk.get("name", "")} test series' + (f' ({_mk["n"]} full-length mocks of {_mk["qn"]} questions each)' if 'mocks' not in _mk else f' ({len(_mk["mocks"])} mocks)' if not any(m.get('series') for m in _mk['mocks'])
                                    else f' ({_mk["n"]} Paper 1 mocks and {sum(1 for m in _mk["mocks"] if m.get("series"))} Paper 2 {_mk["dual"]["seo_what"].replace("Paper 2 ", "")} mocks)' if _mk.get('dual')
                                    else f' ({_mk["n"]} Prelims mocks and {sum(1 for m in _mk["mocks"] if m.get("series"))} Mains papers)') + (', counting the mocks still to be released' if not ('mocks' in _mk and all(m.get('live') for m in _mk['mocks'])) else '') if _nm else '')
@@ -9218,7 +9294,7 @@ def main():
             _mk = MOCK_PACKS[conf['id']]
             _live = list(dict.fromkeys(m.get('group', m['name']) for m in _mk['mocks'] if m['live']))
             _all = list(dict.fromkeys(m.get('group', m['name']) for m in _mk['mocks']))
-            HERO_P = (f'<p>{esc(_mk["title"])}: new questions by Learn with Anil in the real exam pattern, with an explanation for every answer, ' + ('in English (as in the real exam). ' if _mk.get('langs') == 'English' else f'in English and {esc(conf["l2"]["name"])}. ') +
+            HERO_P = (f'<p>{esc(_mk["title"])}: {conf.get("hero_what", "new questions by Learn with Anil in the real exam pattern")}, with an explanation for every answer, ' + (('in English. ' if conf.get('hero_what') else 'in English (as in the real exam). ') if _mk.get('langs') == 'English' else f'in English and {esc(conf["l2"]["name"])}. ') +
                       f'{esc(conf["papers_note"])} Take a full mock or one section at a time, with one ₹149 All-in-One Pass for every exam on the site' + (' (US$5 if your phone number is outside India; US$2 in Nigeria, Ghana, Kenya and the Philippines)' if conf['id'] in ('fmge', 'gulf-nursing') or conf['id'] in MED_INTL or conf['id'] in INTL_GEN else '') + '.</p>')
             FIG12 = (f'      <div class="figure"><div class="v">{len(_live)}/{len(_all)}</div><div class="k">Mock tests released</div></div>\n'
                      f'      <div class="figure"><div class="v">{len(_mk["mocks"][0]["parts"])}</div><div class="k">Sections, each also as a sectional test</div></div>\n')
@@ -9836,6 +9912,7 @@ def exam_terms(e, cat):
     if 'police' in e['id'] and e['cat'] == 'tg': words += ['ts police', 'tg police', 'tslprb', 'tgprb', 'si', 'constable']
     if 'police' in e['id'] and e['cat'] == 'ap': words += ['ap police', 'andhra police', 'slprb', 'apslprb', 'si', 'sub inspector', 'constable', 'pc', 'rsi', 'fireman', 'warder']
     if 'amvi' in e['id']: words += ['amvi', 'motor vehicle inspector', 'mvi', 'rto', 'transport department', 'automobile engineering', 'automobile']
+    if e['id'] in ('ssc-je', 'rrb-je'): words += ['je', 'junior engineer', 'civil', 'electrical', 'mechanical', 'engineering', 'subject wise tests', 'ssc' if e['id'] == 'ssc-je' else 'railway', e['id'].replace('-', ' ') + ' mock test']
     if e['id'] == 'sbi-po': words += ['sbi', 'state bank', 'state bank of india', 'po', 'probationary officer', 'bank po', 'banking', 'bank exam', 'sbi po mock test']
     if e['id'] == 'ibps-so': words += ['ibps', 'so', 'specialist officer', 'it officer', 'agriculture field officer', 'afo', 'hr officer', 'personnel officer', 'marketing officer', 'banking', 'bank exam', 'ibps so mock test']
     if e['id'] == 'fmge': words += ['fmge', 'fmge mock test', 'foreign medical graduate examination', 'nbems', 'screening test', 'mci screening', 'nmc', 'mbbs abroad', 'russia mbbs', 'kyrgyzstan', 'kazakhstan', 'georgia', 'uzbekistan', 'philippines', 'china mbbs', 'fmge previous year question paper', 'fmge questions', 'anatomy', 'physiology', 'pathology', 'pharmacology', 'medicine', 'surgery', 'obg', 'psm', 'community medicine']
@@ -11719,7 +11796,7 @@ def static_page(rel_depth, title, desc, canonical, h1, lede, body_html, crumbs, 
     elif conf and conf.get('foot'):
         foot = conf['foot']
     elif conf and conf.get('mockonly'):   # mock-only exams: no official papers on the page (20 Dec 2026)
-        foot = (f'Mock tests written by Learn with Anil ({board} does not publish its question papers). Explanations are by '
+        foot = ((conf['foot'] + ' ' if conf.get('hero_what') else f'Mock tests written by Learn with Anil ({board} does not publish its question papers). ') + f'Explanations are by '
                 f'Jupudi Anil Kumar, Learn with Anil (Instagram: @{INSTAGRAM}). Not affiliated with {board}.')
     elif board == 'APPSC':
         foot = (f'Questions and answers are taken from APPSC\'s official final keys. Explanations are by Jupudi Anil Kumar, '
@@ -14735,6 +14812,26 @@ MOCK_PACKS = {
                    mocks=[dict(id=f'bk-g2mk-{i}', name=f'Mock {i}', qn=150, mins=150, live=(i <= 10), free=(i == 1),   # Mocks 1-3 on 8 Nov 2026, Mock 4 on 15 Nov 2026, Mocks 5-6 on 24 Nov 2026, Mocks 7-8 on 25 Nov 2026, Mock 9 on 2 Dec 2026, Mock 10 on 15 Dec 2026
                                parts=[('ih', 'Indian History', ['ih']), ('geo', 'Geography', ['geo']), ('soc', 'Indian Society', ['soc']),
                                       ('cur', 'Current Affairs', ['cur']), ('men', 'Mental Ability', ['men'])]) for i in range(1, 11)]),
+  # SSC JE / RRB JE subject-wise technical tests (Anil, 27 Dec 2026), see JE_SUBJECTS
+  'ssc-je': dict(id='bk-sscje', name='SSC JE Technical', price=149, src='ssc-je-mocks', dir='ssc-je', langs='English',
+                 title='SSC JE Subject-wise Tests – Civil, Electrical & Mechanical Engineering',
+                 summary='300 new practice questions for the technical part of SSC JE: 100 each for Civil, Electrical and Mechanical Engineering, 10 subjects in each branch, '
+                         'with an explanation for every answer. Take one subject at a time or all 100 questions of your branch.',
+                 about=['New practice questions written by Learn with Anil. They are not previous year questions and are not copied from any paper or book. In English.',
+                        'Only the technical part is covered. General Awareness, Reasoning and other general subjects are not included. The same 300 questions are on the SSC JE and RRB JE pages, '
+                        'because the technical syllabus is mostly common.'],
+                 mocks=[dict(id=f'bk-sscje-{b}', name=n, qn=100, mins=60, live=True, parts=JE_PARTS[b])
+                        for b, n in (('c', 'Civil Engineering'), ('e', 'Electrical Engineering'), ('m', 'Mechanical Engineering'))]),
+  # SSC JE / RRB JE subject-wise technical tests (Anil, 27 Dec 2026), see JE_SUBJECTS
+  'rrb-je': dict(id='bk-rrbje', name='RRB JE Technical', price=149, src='rrb-je-mocks', dir='rrb-je', langs='English',
+                 title='RRB JE Subject-wise Tests – Civil, Electrical & Mechanical Engineering',
+                 summary='300 new practice questions for the technical part of RRB JE: 100 each for Civil, Electrical and Mechanical Engineering, 10 subjects in each branch, '
+                         'with an explanation for every answer. Take one subject at a time or all 100 questions of your branch.',
+                 about=['New practice questions written by Learn with Anil. They are not previous year questions and are not copied from any paper or book. In English.',
+                        'Only the technical part is covered. General Awareness, Reasoning and other general subjects are not included. The same 300 questions are on the SSC JE and RRB JE pages, '
+                        'because the technical syllabus is mostly common.'],
+                 mocks=[dict(id=f'bk-rrbje-{b}', name=n, qn=100, mins=80, live=True, parts=JE_PARTS[b])
+                        for b, n in (('c', 'Civil Engineering'), ('e', 'Electrical Engineering'), ('m', 'Mechanical Engineering'))]),
   # Anil, 8 Nov 2026: SBI PO and IBPS SO — original Learn with Anil mocks (no previous papers exist to publish; see BANK_SUBJECTS).
   # Ids start with "bk-" (any paid All-in-One Pass holder; no payments-script change). Five options per question, as in the real exams.
   # pmins: the real 20-minute limit of each section when it is taken on its own (the full mock runs on one timer).
@@ -16183,7 +16280,7 @@ def tiles_html(conf, papers, questions, extra_links, mains=()):
     if conf.get('mockonly'):   # SBI PO / IBPS SO: tile 1 says why there are no previous papers and what there is instead
         t1 = (f'<a class="etile" href="{pb}mocks/"><span class="etile-k">01 · Previous papers</span><b>No official papers to publish</b>'
               f'<span class="etile-p">{esc(mo_nopub(conf))}. '
-              f'So Learn with Anil wrote its own mocks in the real pattern instead.</span><span class="etile-price">→ Take the mock tests</span></a>')
+              f'So Learn with Anil wrote its own {"practice tests on the technical syllabus" if conf.get("hero_what") else "mocks in the real pattern"} instead.</span><span class="etile-price">→ Take the mock tests</span></a>')
         t3 = (f'<a class="etile" href="{pb}sectionals/"><span class="etile-k">03 · Sectional tests</span><b>Section-wise tests</b>'
               f'<span class="etile-p">Each section of every {esc(mk["name"])} mock as its own test, {mo_sec_limit(mk)}.</span>'
               f'<span class="etile-price" data-paidtxt="✓ Unlocked · your All-in-One Pass is active">🔒 With the All-in-One Pass</span></a>')
@@ -16244,7 +16341,7 @@ def plans_html(conf):
         rows.append((esc(up['name']), 'Included (coming soon)', f'{up["n"]} full-length {esc(conf["seo"])} mock tests, {up["qn"]} questions each, with explanations. They open for All-in-One Pass holders as each mock is released.', 'With the All-in-One Pass'))
     if mk:
         free = [m['name'] for m in mk.get('mocks', []) if m.get('free')]
-        rows.append((esc(mk['name']), 'Included', f'{full_mocks(mk)} full-length {esc(conf["seo"])} mock tests and their sectional tests, with explanations.'
+        rows.append((esc(mk['name']), 'Included', (f'300 {esc(conf["seo"])} technical practice questions as 30 subject-wise tests and 3 branch tests, with explanations.' if conf.get('hero_what') else f'{full_mocks(mk)} full-length {esc(conf["seo"])} mock tests and their sectional tests, with explanations.')
                      + (f' {" and ".join(free)} {"is" if len(free) == 1 else "are"} free for every registered student.' if free else ''),
                      'With the All-in-One Pass'))
     return ('<table class="facts plans"><tr><th style="width:17%">Plan</th><th style="width:17%">Price</th><th>What you get</th><th style="width:19%">Valid</th></tr>'
@@ -16502,13 +16599,13 @@ def sectional_page(conf, papers, questions):
     if conf.get('mockonly'):   # SBI PO / IBPS SO: no previous papers, so the sectional tests are the mocks' sections (with the real 20-minute limit)
         soon = list(dict.fromkeys(m.get('group', m['name']) for m in mk['mocks'] if not m['live']))
         secrows = sec_mock_rows(conf, mk)
-        title = f'{seo} Sectional Tests – Section-wise Mock Tests with the Real Time Limit | Learn with Anil'
-        desc = f'{seo} sectional tests: each section of the {mk["name"]} mocks as its own timed test, in English and {conf["l2"]["name"]}, with explanations. {INCL}.'
+        title = f'{seo} Sectional Tests – ' + ('Subject-wise Practice for Civil, Electrical & Mechanical' if conf.get('hero_what') else 'Section-wise Mock Tests with the Real Time Limit') + ' | Learn with Anil'
+        desc = f'{seo} sectional tests: each section of the {mk["name"]} mocks as its own timed test, in English{"" if conf.get("hero_what") else " and " + conf["l2"]["name"]}, with explanations. {INCL}.'
         body = (f'<h2>{esc(mk["name"])} sectional mocks</h2>{secrows}'
                 + (urgent_note(f'the next {mk["name"]} sectional mocks for {seo}') if soon else '')
                 + f'<p>Every section of each mock opens as a separate test {mo_sec_limit(mk)}, in exam mode or practice mode. {INCL}.</p>'
                 + buy_box(conf, 'pyq') + '<h2>Plans</h2>' + plans_html(conf))
-        lede = esc(f'Practise {seo} one section at a time with the real time limit: the sections of every {mk["name"]} mock.')
+        lede = esc(f'Practise {seo} one {"subject at a time with a timer: 10 subjects each for Civil, Electrical and Mechanical." if conf.get("hero_what") else "section at a time with the real time limit: the sections of every " + mk["name"] + " mock."}')
         return rel, static_page(0 if conf['dir'] else 1, title, desc, can, f'{seo} sectional tests', lede, body,
                                 [('Home', SITE_URL + '/'), (conf['name'], SITE_URL + pb), ('Sectional tests', can)], conf)
     body = (f'<h2>PYQ sectionals</h2><p>Each test has every real previous question from one subject, in one go, with a timer. 🔒 Opens with the All-in-One Pass, which also opens every mock test series and the study books.</p>'
@@ -16526,7 +16623,7 @@ def inapp_mocks(conf, papers):
     l2, mk = conf['l2'], MOCK_PACKS.get(conf['id'])
     if conf.get('mockonly'):   # SBI PO / IBPS SO: the mock series only
         return (pack + '<h2>How the mock test works</h2><ul>'
-                + (f'<li>Questions are in English only, as in the real exam.</li>' if MOCK_PACKS.get(conf['id'], {}).get('langs') == 'English' else f'<li>Questions appear in English and {esc(l2["name"])} (the English Language section in English only). Switch language with the buttons at the top.</li>') +
+                + (f'<li>Questions are in English only{"" if conf.get("hero_what") else ", as in the real exam"}.</li>' if MOCK_PACKS.get(conf['id'], {}).get('langs') == 'English' else f'<li>Questions appear in English and {esc(l2["name"])} (the English Language section in English only). Switch language with the buttons at the top.</li>') +
                 '<li><b>Start</b> is the exam-style test: answer, mark for review, and see your score with every answer and explanation when you submit.</li>'
                 '<li>The green <b>TIMER</b> switch at the top turns the timer off and on again. The timer also pauses while you are away from the test.</li>'
                 '<li>When you finish you get your score, accuracy and a topic-wise analysis, with the correct answer and an explanation for every question.</li>'
@@ -16536,7 +16633,7 @@ def inapp_mocks(conf, papers):
             + '<h2>How the mock test works</h2><ul>'
             + (f'<li>{esc(conf["l2_line"])} Switch language with the buttons at the top.</li>' if conf.get('l2_line') else
                f'<li>Questions appear in English and {esc(l2["name"])} as printed. Switch language with the buttons at the top.</li>' if not conf.get('mockonly') else
-               (f'<li>Questions are in English only, as in the real exam.</li>' if MOCK_PACKS.get(conf['id'], {}).get('langs') == 'English' else f'<li>Questions appear in English and {esc(l2["name"])} (the English Language section in English only). Switch language with the buttons at the top.</li>')) +
+               (f'<li>Questions are in English only{"" if conf.get("hero_what") else ", as in the real exam"}.</li>' if MOCK_PACKS.get(conf['id'], {}).get('langs') == 'English' else f'<li>Questions appear in English and {esc(l2["name"])} (the English Language section in English only). Switch language with the buttons at the top.</li>')) +
             '<li><b>Start</b> is the exam-style test: answer, mark for review, and see your score with every answer and explanation when you submit.</li>'
             '<li>The green <b>TIMER</b> switch at the top turns the timer off and on again. The timer also pauses while you are away from the test.</li>'
             '<li>When you finish you get your score, accuracy and a topic-wise analysis, with the correct answer and an explanation for every question. Wrong answers go to your Mistakes notebook.</li>'
@@ -16986,14 +17083,18 @@ def mock_page(conf, papers, questions):
         title = fit(65, f'{seo} Mock Test Series 2026 – Full-length Mocks with Answers', f'{seo} Mock Test Series 2026 – Full-length Mocks', f'{seo} Mock Test Series 2026')
         desc = fit(155, f'{seo} mock test series 2026: {on} of {alln} full-length mocks live, {_langs}, with a score and an explanation for every answer{_pass}',
                    f'{seo} mock test series 2026: {on} of {alln} full-length mocks live, {_langs}, every answer explained{_pass}')
+        if conf.get('hero_what'):   # SSC JE / RRB JE: technical subjects only, not full-length mocks
+            title = fit(65, f'{seo} Tests – Civil, Electrical & Mechanical, 300 Questions', f'{seo} Technical Tests 2026')
+            desc = fit(155, f'{seo} technical practice tests: 100 new questions each for Civil, Electrical and Mechanical, in English, with an explanation for every answer{_pass}',
+                       f'{seo} technical practice tests: 100 new questions each for Civil, Electrical and Mechanical, every answer explained')
         body = (pack + '<h2>How the mock test works</h2><ul>'
-                + (f'<li>Questions are in English only, as in the real exam.</li>' if MOCK_PACKS.get(conf['id'], {}).get('langs') == 'English' else f'<li>Questions appear in English and {esc(l2["name"])} (the English Language section in English only). Switch language with the buttons at the top.</li>') +
+                + (f'<li>Questions are in English only{"" if conf.get("hero_what") else ", as in the real exam"}.</li>' if MOCK_PACKS.get(conf['id'], {}).get('langs') == 'English' else f'<li>Questions appear in English and {esc(l2["name"])} (the English Language section in English only). Switch language with the buttons at the top.</li>') +
                 '<li><b>Start</b> is the exam-style test: answer, mark for review, and see your score with every answer and explanation when you submit.</li>'
                 '<li>When you finish you get your score, accuracy and a topic-wise analysis, with the correct answer and an explanation for every question.</li>'
                 f'<li>Every mock opens with the All-in-One Pass (one pass for every exam on the site, 12 months). Register once with your phone number.</li></ul>'
                 + '<h2>Plans</h2>' + plans_html(conf)
                 + f'<p><a class="cta alt" href="{pb}sectional-tests.html">Sectional tests</a></p>')
-        lede = esc(f'{mk["title"]}: new questions by Learn with Anil in the real exam pattern, with an explanation for every answer.')
+        lede = esc(f'{mk["title"]}: {conf.get("hero_what") or "new questions by Learn with Anil in the real exam pattern"}, with an explanation for every answer.')
         return rel, static_page(0 if conf['dir'] else 1, title, desc, can, f'{seo} mock tests', lede, body,
                                 [('Home', SITE_URL + '/'), (conf['name'], SITE_URL + pb), ('Mock test', can)], conf)
     body = (pack + (f'<p class="note">{esc(info)}</p>' if info else '')

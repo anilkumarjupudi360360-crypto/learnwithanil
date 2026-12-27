@@ -803,7 +803,8 @@
    "cat": "ssc",
    "b": "SSC",
    "t": "JE",
-   "n": "Junior Engineer"
+   "n": "Junior Engineer",
+    "live": "ssc-je/"
   },
   {
    "id": "ssc-selection",
@@ -910,7 +911,8 @@
    "cat": "rail",
    "b": "RRB",
    "t": "JE",
-   "n": "Junior Engineer"
+   "n": "Junior Engineer",
+    "live": "rrb-je/"
   },
   {
    "id": "rrb-technician",
