@@ -44,8 +44,12 @@ EXAM_HOME_TITLES = {
     'nmc-cbt': 'NMC CBT Mock Test – Part A & B Practice, Free Mock 1',
     'gulf-pharmacist': 'Prometric Pharmacist Exam – DHA, SPLE, Qatar Mock Test',
     'gulf-doctor': 'Prometric GP Exam – DHA, SMLE, Qatar Doctor Mock Test',
-    'life-in-the-uk': 'Life in the UK Test – Practice Tests with Answers, 24 Q',
+    'life-in-the-uk-test': 'Life in the UK Test 2027 – Free Practice Tests, 24 Q',
     'jamb-utme': 'JAMB 2027 CBT Mock Test – UTME Practice with Answers',
+    'prometric-pharmacist-exam': 'Prometric Pharmacist Exam Mock Test – DHA, DOH, SPLE',
+    'prometric-gp-exam': 'Prometric GP Exam Mock Test – DHA, DOH, Saudi SMLE',
+    'prometric-nursing-exam': 'Prometric Nursing Exam Mock Test – DHA, DOH, SNLE',
+    'civil-service-exam-philippines': 'Civil Service Exam Reviewer 2027 – Free CSE Mock Test',
     'philippines-cse': 'Civil Service Exam Reviewer 2027 – CSE Mock Test, Answers',
     'plab-1': 'PLAB 1 Mock Test 2027 – 180 SBA, MLA Content Map',
     'ibps-rrb': 'IBPS RRB Clerk Mock Test 2026 – Prelims & Mains, English & Hindi',
@@ -160,3 +164,60 @@ def apply(site_dir):
             open(fp, 'w', encoding='utf-8').write(s2)
             n += 1
     print(f'  short titles: {n} exam home pages')
+
+
+# Short <title> and meta description for the foreign exam pages and their guides (Anil, 27 Dec 2026: Bing flagged
+# "Title too long" / "Meta Description too long or too short"). Titles <= 60 characters, descriptions 110-160.
+PAGE_META = {
+    'nclex-rn/index.html': (None, 'Free NCLEX-RN Mock 1: 150 questions on the 2026 test plan Client Needs, with an explanation for every answer. Take it in full or by category.'),
+    'nmc-cbt/index.html': (None, 'Free NMC CBT Mock 1 in the Test of Competence pattern: Part A numeracy (15) and Part B clinical (100), with an explanation for every answer.'),
+    'prometric-pharmacist-exam/index.html': (None, 'Free Gulf pharmacist Mock 1: 150 questions in 3 hours on the SPLE blueprint, for DHA, DOH, MOHAP, Saudi SPLE, Qatar and Oman, with explanations.'),
+    'prometric-gp-exam/index.html': (None, 'Free Gulf GP Mock 1: 150 questions in 3 hours on the SMLE blueprint (Medicine, OB/GYN, Paediatrics, Surgery) for DHA, DOH, MOHAP and Qatar.'),
+    'life-in-the-uk-test/index.html': (None, 'Free Life in the UK practice test in the real format: 24 questions, 45 minutes, pass mark 18, on the official handbook, with explanations.'),
+    'jamb-utme/index.html': (None, 'Free JAMB UTME CBT Mock 1: Use of English (60) and Maths, Physics, Chemistry, Biology (40 each) on the JAMB syllabus, with explanations.'),
+    'civil-service-exam-philippines/index.html': (None, 'Free Civil Service Exam (Professional) mock: 150 items in Verbal, Numerical and Analytical Ability and General Information, with explanations.'),
+    'plab-1/index.html': (None, 'Free PLAB 1 Mock 1: 180 single best answer questions in 3 hours on the GMC MLA content map, NICE and BNF, with an explanation for every answer.'),
+    'fmge/index.html': (None, 'Free FMGE Mock 1: 300 questions in the NBEMS subject blueprint, no negative marking, with an explanation for every answer and sectional tests.'),
+    'prometric-nursing-exam/index.html': (None, 'Free Gulf nursing Mock 1: 150 questions in 3 hours for the DHA, DOH, MOHAP, Saudi SNLE, Qatar, Kuwait and Oman RN exams, with explanations.'),
+    'nclex-rn-exam-pattern-2026-test-plan-free-questions.html': ('NCLEX-RN 2027: Pattern, Test Plan, Fees & Free Questions',
+        'NCLEX-RN explained: 85-150 adaptive items in up to 5 hours, the 2026 test plan percentages, fees, testing in India and free practice questions.'),
+    'nmc-cbt-exam-pattern-part-a-part-b-free-questions.html': ('NMC CBT 2027: Part A & B Pattern, Pass Mark & Free Questions',
+        'UK NMC CBT for overseas nurses: Part A numeracy (15 Q, pass 13), Part B (100 Q in 2.5 hours), fee, 3 attempts and free practice questions.'),
+    'prometric-exam-for-pharmacists-dha-doh-sple-qatar.html': ('Prometric Pharmacist Exam 2027: DHA, DOH, SPLE, Qatar',
+        'Gulf pharmacist exams compared: DHA and Qatar (150 Q, 60% pass), Saudi SPLE (200 Q), DOH, the SPLE blueprint and free practice questions.'),
+    'prometric-exam-for-doctors-dha-doh-smle-qatar-gp.html': ('Prometric Exam for Doctors 2027: DHA, DOH, SMLE, Qatar GP',
+        'Gulf GP exams compared: DHA and Qatar (150 Q, 60% pass), DOH (120 Q), Saudi SMLE (200 Q) and its blueprint, with free GP practice questions.'),
+    'life-in-the-uk-test-2027-questions-pass-mark.html': ('Life in the UK Test 2027: Pass Mark, Fee & Free Questions',
+        'Life in the UK Test: 24 questions in 45 minutes, pass mark 18, £50 fee, the official handbook, who needs it, and free practice questions.'),
+    'jamb-2027-utme-date-registration-cbt-questions.html': ('JAMB 2027: UTME Date, Registration & Free CBT Questions',
+        'JAMB UTME 2027: registration to 17 Jan 2027, exam 15-25 March; 180 questions in 2 hours, the Use of English novel and free CBT practice questions.'),
+    'civil-service-exam-2027-philippines-date-coverage-reviewer.html': ('Civil Service Exam 2027 Philippines: Date & Coverage',
+        'CSE-PPT 2027 on 14 March and 8 August: Professional 170 items, Subprofessional 165, coverage, passing rate 80 and free reviewer questions.'),
+    'plab-1-2027-dates-pattern-mla-free-questions.html': ('PLAB 1 2027: Pattern, Fee, Dates & Free Practice Questions',
+        'PLAB 1: 180 single best answer questions in 3 hours on the MLA content map, fee £283, 2027 dates, India centre changes and free practice questions.'),
+    'fmge-2027-exam-date-pattern-syllabus.html': ('FMGE 2027: Exam Date, Pattern, Syllabus & Free Questions',
+        'FMGE 2027: date to be notified by NBEMS, 300 MCQs in two parts, pass 150/300, no negative marking, the subject blueprint and free questions.'),
+    'prometric-exam-for-nurses-dha-doh-snle-qatar.html': ('Prometric Exam for Nurses 2027: DHA, DOH, SNLE, Qatar',
+        'Gulf nursing exams compared: DHA (150 Q, 3 hours), Saudi SNLE (200 Q), DOH, MOHAP, Qatar and Kuwait, eligibility and free practice questions.'),
+}
+DESC_RE = re.compile(r'(<meta name="description" content=")[^"]*(")')
+OGD_RE = re.compile(r'(<meta property="og:description" content=")[^"]*(")')
+OGT_RE = re.compile(r'(<meta property="og:title" content=")[^"]*(")')
+
+
+def apply_meta(site_dir):
+    n = 0
+    for rel, (t, d) in PAGE_META.items():
+        fp = os.path.join(site_dir, rel)
+        if not os.path.exists(fp):
+            continue
+        s = open(fp, encoding='utf-8').read(); s2 = s
+        if t:
+            s2 = TITLE_RE.sub('<title>' + html.escape(t, quote=False) + '</title>', s2, count=1)
+            s2 = OGT_RE.sub(lambda m: m.group(1) + html.escape(t) + m.group(2), s2, count=1)
+        if d:
+            s2 = DESC_RE.sub(lambda m: m.group(1) + html.escape(d) + m.group(2), s2, count=1)
+            s2 = OGD_RE.sub(lambda m: m.group(1) + html.escape(d) + m.group(2), s2, count=1)
+        if s2 != s:
+            open(fp, 'w', encoding='utf-8').write(s2); n += 1
+    print(f'  short titles and descriptions: {n} foreign exam and guide pages')

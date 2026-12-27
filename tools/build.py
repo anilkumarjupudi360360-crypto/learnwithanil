@@ -17651,3 +17651,4 @@ if __name__ == '__main__':
     main()
     import short_titles   # short hand-written <title> on each exam home page (Anil, 10 Dec 2026; Bing: "Title too long")
     short_titles.apply(os.path.join(DIST, 'site'))
+    short_titles.apply_meta(os.path.join(DIST, 'site'))
