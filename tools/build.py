@@ -4847,6 +4847,11 @@ CHSL_PAPERS = [
   # 26 Dec 2026 (ChatGPT traffic): CHSL 2018 Tier-I, 4 July 2019 Shifts 1-2 (PW's Drive, response sheets; key = green option); figure questions, S1 Q15-Q19 (page missing from the copy) and the Quantitative Aptitude section (pictures) left out.
   _chsl('jy4s1', '4 July', 1, '10:00 AM', 'chsl-2019-04jul-shift1.txt', year=2018, held_year=2019),
   _chsl('jy4s2', '4 July', 2, '1:00 PM', 'chsl-2019-04jul-shift2.txt', year=2018, held_year=2019),
+  # 27 Dec 2026 (ChatGPT traffic): CHSL 2018 Tier-I, 4 July 2019 Shift 3 and 5 July 2019 Shifts 1-3 (PW's Drive, response sheets; key = green tick); figure questions and the Quantitative Aptitude section (pictures) left out.
+  _chsl('jy4s3', '4 July', 3, '4:00 PM', 'chsl-2019-04jul-shift3.txt', year=2018, held_year=2019),
+  _chsl('jy5s1', '5 July', 1, '10:00 AM', 'chsl-2019-05jul-shift1.txt', year=2018, held_year=2019),
+  _chsl('jy5s2', '5 July', 2, '1:00 PM', 'chsl-2019-05jul-shift2.txt', year=2018, held_year=2019),
+  _chsl('jy5s3', '5 July', 3, '4:00 PM', 'chsl-2019-05jul-shift3.txt', year=2018, held_year=2019),
 ]
 CHSL_SUBJECTS = [x for x in CGL_SUBJECTS if x[0] != 'comp']
 CHSL_SUBJ_HI = {k: v for k, v in CGL_SUBJ_HI.items() if k != 'comp'}
