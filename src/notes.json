@@ -2821,5 +2821,97 @@
    "ts-police-constable"
   ],
   "syllabus": "TGPSC Group-II Paper III: Economy and Development, Part C Telangana Economy and Development · Group-I Mains · Group-III"
+ },
+ {
+  "id": "apeng-en",
+  "lang": "en",
+  "series": "AP Police Constable Prelims · General English",
+  "subject": "General English",
+  "title": "General English for AP Police Constable",
+  "title_en": "General English for AP Police Constable",
+  "subtitle": "For the AP Police Constable (SCT PC Civil & APSP) Preliminary Written Test and AP Police SI: parts of speech, articles, tenses, subject–verb agreement, conditionals and modals, active and passive voice, direct and indirect speech, prepositions and conjunctions, clauses, punctuation and spotting errors, synonyms and antonyms, one-word substitutes, idioms and spellings, jumbled sentences and reading comprehension; every English question of the 2019 and 2023 Prelims solved with the official key, and 180 practice questions",
+  "medium": "English Medium",
+  "medium_en": "English Medium",
+  "product": "General English for AP Police Constable, 2027 (English Medium)",
+  "pages": 150,
+  "chapters": [
+   "Parts of Speech: Nouns, Pronouns and Adjectives",
+   "Articles and Determiners",
+   "Verbs and Tenses",
+   "Subject–Verb Agreement",
+   "Conditionals and Modals",
+   "Active and Passive Voice",
+   "Direct and Indirect Speech",
+   "Prepositions and Conjunctions",
+   "Clauses, Punctuation and Spotting Errors",
+   "Vocabulary: Synonyms and Antonyms",
+   "One-Word Substitutes, Idioms and Phrases, Spellings",
+   "Jumbled Sentences and Reading Comprehension"
+  ],
+  "subject_label": "General English",
+  "chapters_label": "12 chapters · 60 AP Police Constable English questions (2019, 2023) solved with the official key · 180 practice questions",
+  "product_en": "General English for AP Police Constable, 2027 (English Medium)",
+  "cover": "notes-apeng-en-cover.jpg",
+  "samples": [
+   "notes-apeng-en-p1.jpg",
+   "notes-apeng-en-p2.jpg"
+  ],
+  "free": "/LearnWithAnil-General-English-AP-Police-Constable-Free-Sample.pdf",
+  "vol": null,
+  "pyqs": 60,
+  "price": 45,
+  "badge": "AP Police Constable",
+  "buy": "",
+  "exams": [
+   "ap-police-constable",
+   "ap-police-si"
+  ],
+  "syllabus": "AP Police Constable Preliminary Written Test: English (about 30 of 200 questions)"
+ },
+ {
+  "id": "apsci-en",
+  "lang": "en",
+  "series": "AP Police Constable Prelims · General Science",
+  "subject": "General Science",
+  "title": "General Science for AP Police Constable",
+  "title_en": "General Science for AP Police Constable",
+  "subtitle": "For the AP Police Constable (SCT PC Civil & APSP) Preliminary Written Test and AP Police SI Paper II: units, motion and force, work, energy and gravitation, heat, light and sound, electricity and modern physics, acids, bases and salts, atoms and bonding, metals and carbon compounds, plant physiology, the human body, nutrition and diseases, genetics, evolution and classification, and science and technology to 2026; every science question of the AP PC 2019 and 2023 Prelims and AP SI 2023 Paper II solved with the official key, and 180 practice questions",
+  "medium": "English Medium",
+  "medium_en": "English Medium",
+  "product": "General Science for AP Police Constable, 2027 (English Medium)",
+  "pages": 183,
+  "chapters": [
+   "Units, Measurement, Motion and Force",
+   "Work, Energy, Gravitation and Properties of Matter",
+   "Heat, Light, Sound and Waves",
+   "Electricity, Magnetism and Modern Physics",
+   "Acids, Bases and Salts",
+   "Atoms, Chemical Bonding and Chemical Reactions",
+   "Metals, Metallurgy, Carbon Compounds and Everyday Chemistry",
+   "Cell, Plant Physiology and Reproduction in Plants",
+   "Human Body: Digestion, Respiration, Circulation and Other Systems",
+   "Nutrition, Health and Diseases",
+   "Genetics, Evolution and Classification of Living Things",
+   "Science and Technology: Space, Defence, Communication and Environment"
+  ],
+  "subject_label": "General Science",
+  "chapters_label": "12 chapters · 75 AP Police questions (PC 2019, 2023; SI 2023) solved with the official key · 180 practice questions",
+  "product_en": "General Science for AP Police Constable, 2027 (English Medium)",
+  "cover": "notes-apsci-en-cover.jpg",
+  "samples": [
+   "notes-apsci-en-p1.jpg",
+   "notes-apsci-en-p2.jpg"
+  ],
+  "free": "/LearnWithAnil-General-Science-AP-Police-Constable-Free-Sample.pdf",
+  "vol": null,
+  "pyqs": 75,
+  "price": 45,
+  "badge": "AP Police Constable",
+  "buy": "",
+  "exams": [
+   "ap-police-constable",
+   "ap-police-si"
+  ],
+  "syllabus": "AP Police Constable Preliminary Written Test: General Science (about 29 of 200 questions); AP Police SI Paper II"
  }
 ]
