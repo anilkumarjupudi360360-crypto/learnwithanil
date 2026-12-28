@@ -14645,7 +14645,7 @@ MOCK_PACKS = {
                         'Each mock follows the Paper III syllabus: Computer Hardware 30, Operating Systems & Software 30, Database Management 30, MS Office 55 '
                         '(Word, Excel, PowerPoint, Access) and Networking & Security 55: 200 questions, 200 marks, 3 hours.',
                         'Your score, accuracy and topic-wise analysis come after each mock.'],
-                 mocks=[dict(id=f'bk-fpbmk-{i}', name=f'Mock {i}', qn=200, mins=180, live=(i == 1),
+                 mocks=[dict(id=f'bk-fpbmk-{i}', name=f'Mock {i}', qn=200, mins=180, live=(i <= 2),   # Mock 2 on 28 Dec 2026 (private source /home/claude/mk2)
                              parts=[('hw', 'Computer Hardware', ['chw']), ('os', 'Operating Systems & Software', ['osw']), ('db', 'Database Management', ['dbm']),
                                     ('ms', 'MS Office', ['mso']), ('net', 'Networking & Security', ['net'])]) for i in range(1, 6)]),
   # packs with a 'mocks' list (several kinds of mock, each with its own parts and time limit): generic pages and app code
@@ -15242,7 +15242,7 @@ MOCK_PACKS = {
                           'English 10, Computer Knowledge 5 (the common part). OLM has not published how its 100 questions are split, so this is our '
                           'pattern; the real CBT has 100 questions in 90 minutes with 0.33 cut for each wrong answer, so skip blind guesses.',
                           'Your score, accuracy and topic-wise analysis come after each mock.'],
-                   mocks=[dict(id=f'bk-olmmk-{i}', name=f'Mock {i}', qn=100, mins=90, live=(i <= 1),   # Mock 1 on 23 Nov 2026
+                   mocks=[dict(id=f'bk-olmmk-{i}', name=f'Mock {i}', qn=100, mins=90, live=(i <= 2),   # Mock 1 on 23 Nov 2026; Mock 2 on 28 Dec 2026 (private source /home/claude/mk2)
                                parts=[('liv', 'Livelihoods, SHGs & Mission Shakti', ['liv']), ('rd', 'Rural Development & Panchayati Raj', ['rd']),
                                       ('fin', 'Financial Inclusion & Rural Credit', ['fin']), ('gk', 'General Awareness', ['gk']),
                                       ('rea', 'Reasoning', ['rea']), ('apt', 'Quantitative Aptitude', ['apt']), ('eng', 'English', ['eng']),
@@ -15367,7 +15367,7 @@ MOCK_PACKS = {
                            'Direct, statement, match-the-list and assertion–reason questions with short numericals, in English and Telugu (computer '
                            'questions in English, as APPSC sets them). Your score, accuracy and topic-wise analysis come after each mock. In the real '
                            'exam a wrong answer costs one-third of a mark, so practise skipping blind guesses.'],
-                    mocks=[dict(id=f'bk-asomk-{i}', name=f'Mock {i}', qn=150, mins=150, live=(i <= 2),   # Mocks 1-2 on 4 Dec 2026
+                    mocks=[dict(id=f'bk-asomk-{i}', name=f'Mock {i}', qn=150, mins=150, live=(i <= 3),   # Mocks 1-2 on 4 Dec 2026; Mock 3 on 28 Dec 2026 (private source /home/claude/mk2)
                                 parts=[('eco', 'Economics', ['ect', 'ine', 'ind']),
                                        ('acc', 'Financial Accounting', ['acc']),
                                        ('sta', 'Statistics', ['sdc', 'mct', 'dsp', 'cor', 'tsi']),
@@ -15421,12 +15421,12 @@ MOCK_PACKS = {
                            'A wrong answer costs one-third of the marks in the real exam, so practise skipping blind guesses. Your score, accuracy '
                            'and topic-wise analysis come after each paper.'],
                     mocks=[m for i in range(1, 11) for m in (
-                        dict(id=f'bk-srcds-{i}a', name=f'Mock {i} · English', group=f'Mock {i}', qn=120, mins=120, live=(i == 1),   # Mock 1 on 27 Nov 2026
+                        dict(id=f'bk-srcds-{i}a', name=f'Mock {i} · English', group=f'Mock {i}', qn=120, mins=120, live=(i <= 2),   # Mock 1 on 27 Nov 2026; Mock 2 on 28 Dec 2026 (private source /home/claude/mk2)
                              parts=[('eng', 'English', ['eng'])]),
-                        dict(id=f'bk-srcds-{i}b', name=f'Mock {i} · General Knowledge', group=f'Mock {i}', qn=120, mins=120, live=(i == 1),
+                        dict(id=f'bk-srcds-{i}b', name=f'Mock {i} · General Knowledge', group=f'Mock {i}', qn=120, mins=120, live=(i <= 2),
                              parts=[('hg', 'History & Geography', ['his', 'geo']), ('pe', 'Polity & Economy', ['pol', 'eco']),
                                     ('sci', 'General Science', ['sci']), ('cur', 'Current Affairs & Defence', ['cur'])]),
-                        dict(id=f'bk-srcds-{i}c', name=f'Mock {i} · Elementary Mathematics', group=f'Mock {i}', qn=100, mins=120, live=(i == 1),
+                        dict(id=f'bk-srcds-{i}c', name=f'Mock {i} · Elementary Mathematics', group=f'Mock {i}', qn=100, mins=120, live=(i <= 2),
                              parts=[('ari', 'Arithmetic & Statistics', ['ari', 'sts']), ('alg', 'Algebra', ['alg']),
                                     ('gmt', 'Geometry, Mensuration & Trigonometry', ['gm', 'trg'])]))]),
   'upsc-nda': dict(id='bk-prnda', name='Parakram NDA', price=149, src='upsc-nda-mocks', dir='upsc-nda', langs='English',
