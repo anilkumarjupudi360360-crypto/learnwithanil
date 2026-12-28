@@ -15020,7 +15020,7 @@ MOCK_PACKS = {
                           'ability at SSLC level. 200 marks each; the real exam deducts a quarter of the marks for a wrong answer.',
                           'Every question and every explanation is in Kannada and English. Your score, accuracy and topic-wise analysis come after each paper.'],
                    mocks=[m for i in range(1, 11) for m in (
-                       dict(id=f'bk-kasmk-{i}a', name=f'Test {i} · Paper-I', group=f'Test {i}', qn=100, mins=120, live=(i <= 1),   # Test 1 on 6 Dec 2026
+                       dict(id=f'bk-kasmk-{i}a', name=f'Test {i} · Paper-I', group=f'Test {i}', qn=100, mins=120, live=(i <= 1),   # Test 1 on 6 Dec 2026, Test 2 on 28 Dec 2026
                             parts=[('cur', 'Current Affairs & Science', ['cur', 'sci']), ('his', 'History & Culture', ['his']), ('eco', 'Economy', ['eco']),
                                    ('pol', 'Polity & Governance', ['pol']), ('geo', 'Geography & Environment', ['geo', 'env'])]),
                        dict(id=f'bk-kasmk-{i}b', name=f'Test {i} · Paper-II', group=f'Test {i}', qn=100, mins=120, live=(i <= 1),
@@ -15741,7 +15741,7 @@ MOCK_PACKS = {
                                  'General Kannada is in Kannada only and General English in English only, as the department prints them; every other question is '
                                  'in Kannada and English, and every answer has an explanation in both. You need 35% in each paper. Your score, accuracy and '
                                  'topic-wise analysis come after each mock.'],
-                          mocks=[dict(id=f'bk-gpsmk-{i}', name=f'Mock {i}', qn=100, mins=120, live=(i <= 3),   # Mocks 1-2 on 28 Nov 2026, Mock 3 on 4-5 Dec 2026; series cut to 5 mocks (Anil, 4 Dec 2026)
+                          mocks=[dict(id=f'bk-gpsmk-{i}', name=f'Mock {i}', qn=100, mins=120, live=(i <= 5),   # Mocks 1-2 on 28 Nov 2026, Mock 3 on 4-5 Dec 2026, Mocks 4-5 on 28 Dec 2026; series cut to 5 mocks (Anil, 4 Dec 2026)
                                       parts=[('kan', 'General Kannada', ['kan']), ('eng', 'General English', ['eng']),
                                              ('gk', 'General Knowledge & Mental Ability', ['gk', 'apt']),
                                              ('psy', 'Educational Psychology & Pedagogy', ['psy']),
