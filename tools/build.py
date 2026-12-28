@@ -14889,12 +14889,12 @@ MOCK_PACKS = {
                    title='Lakshya Prelims – UPSC Civil Services Prelims GS Paper I Mock Test Series (English & Hindi)',
                    summary='Full-length UPSC Prelims General Studies Paper I mock tests, 100 questions in 2 hours, in English and Hindi, with an explanation for '
                            'every answer. Every subject can also be taken on its own as a sectional test.',
-                   about=['New questions written by Learn with Anil for this series, each built on a question of the UPSC Prelims GS Paper I of 2024, 2025 or 2026 '
+                   about=['New questions written by Learn with Anil for this series, each built on a question of the UPSC Prelims GS Paper I of 2023 to 2026 '
                           '(the explanation names it): the same theme and question type, with a different fact. The real papers are on the previous-papers page, in the same pass.',
                           'Each mock follows the mix of the 2026 paper: history and culture 20, current affairs 19, economy 16, science and technology 16, polity 13, '
                           'geography 8 and environment 8. In the real exam one-third of the marks is cut for each wrong answer.',
                           'Every question and every explanation is in English and Hindi. Your score, accuracy and topic-wise analysis come after each mock.'],
-                   mocks=[dict(id=f'bk-upscpre-{i}', name=f'Test {i} · GS Paper I', group=f'Test {i}', qn=100, mins=120, live=(i <= 1),   # Test 1 on 28 Dec 2026
+                   mocks=[dict(id=f'bk-upscpre-{i}', name=f'Test {i} · GS Paper I', group=f'Test {i}', qn=100, mins=120, live=(i <= 3),   # Tests 1-3 on 28 Dec 2026
                                parts=[('ih', 'History & Culture', ['ih']), ('pol', 'Polity & Governance', ['pol']), ('geo', 'Geography & Environment', ['geo', 'env']),
                                       ('eco', 'Economy', ['eco']), ('sci', 'Science & Technology', ['sci']), ('cur', 'Current Affairs', ['cur'])]) for i in range(1, 6)]),
   # Anil, 8 Nov 2026: SBI PO and IBPS SO — original Learn with Anil mocks (no previous papers exist to publish; see BANK_SUBJECTS).
