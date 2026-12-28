@@ -11477,7 +11477,7 @@ def FAQ_TS(post, mains=()):
           *([('Is there a TS Police SI Mains (Final Written Exam) mock test?',
               'Yes. Mission Khaki Mains is a test series for the TGPRB SI Final Written Examination: 10 tests, each with Paper III (Arithmetic and Reasoning / Mental Ability) '
               'and Paper IV (General Studies, including ethics, gender and social sensitivity), 200 questions in 3 hours per paper as in the real exam, in English and Telugu, '
-              f'with an explanation for every answer. Every question is modelled on a real TSLPRB question. {series_text(mkp)}. It is included in the ₹{PAY["pyq_price"]} All-in-One Pass, '
+              f'with an explanation for every answer. The questions are modelled on real TSLPRB questions. {series_text(mkp)}. It is included in the ₹{PAY["pyq_price"]} All-in-One Pass, '
               'and the real 2023 Final Written Exam papers III and IV are on the previous-papers page.')] if si and mkp and series_text(mkp) else []),
           ('Do I need to register?',
            'Only once, and it is free. Before your first quiz or test you enter your name, phone, email and district one time; after that one ₹149 All-in-One Pass opens the previous papers of every exam for 12 months. There is no password.'),
@@ -14588,15 +14588,15 @@ MOCK_PACKS = {
                        tracks=[('mains-tests', 'Mission Khaki Mains · SI Final Written Exam · Paper III & Paper IV · 200 questions · 3 hours each'),
                                ('prelims-tests', 'Mission Khaki · SI Prelims mocks · 200 questions · 3 hours')],
                        about=['Mission Khaki Mains: full-length tests for the TGPRB SI Final Written Examination, Paper III (Arithmetic and Reasoning / Mental Ability) and '
-                              'Paper IV (General Studies, including ethics, gender and social sensitivity), 200 questions in 3 hours each, as in the real exam. Every question '
-                              'is modelled on a real TSLPRB question (Final Written Exam and Prelims papers), freshly written, and its explanation names that question.',
+                              'Paper IV (General Studies, including ethics, gender and social sensitivity), 200 questions in 3 hours each, as in the real exam. The questions '
+                              'are modelled on real TSLPRB questions (Final Written Exam and Prelims papers), freshly written, and the explanation names the question it is modelled on.',
                               'Prelims mocks: fresh questions in the TS SI Prelims pattern, not copied from coaching material: Arithmetic & Reasoning (100) and General Studies (100). '
                               'Mock 1 is free: register once and take it.',
                               'Every question is in English and Telugu, with an explanation (100–200 words) in both. Your score, accuracy and topic-wise analysis come after each test, '
                               'and each test\'s sections can also be taken on their own as sectional tests.'],
                        mocks=[dict(id=f'bk-mkm-{i}-p{p}', name=f'Mains Test {i} · Paper {"III (Arithmetic & Reasoning)" if p == 3 else "IV (General Studies)"}',
                                    group=f'Mains Test {i}', track='mains-tests', series='Mission Khaki Mains', extra=True, qn=200, mins=180,
-                                   live=(i <= 4),   # Tests 3-4 (Paper III + IV) on 23 Dec 2026 (Anil: "also add 2 tests to tg si mains"; private source /home/claude/mkm/new); Test 1 Paper IV on 2 Dec 2026, Paper III on 3 Dec 2026 (private source /home/claude/mkm); Test 2 Paper IV and Paper III on 13 Dec 2026 (/home/claude/mkm2, /home/claude/mkm3)
+                                   live=(i <= 7),   # Tests 5-7 (Paper III + IV) on 28 Dec 2026 (Anil: "upload the next 3 tests for TG SI & constable"; writer + blind-checker agents); Tests 3-4 (Paper III + IV) on 23 Dec 2026 (Anil: "also add 2 tests to tg si mains"; private source /home/claude/mkm/new); Test 1 Paper IV on 2 Dec 2026, Paper III on 3 Dec 2026 (private source /home/claude/mkm); Test 2 Paper IV and Paper III on 13 Dec 2026 (/home/claude/mkm2, /home/claude/mkm3)
                                    parts=([('ari', 'Arithmetic', ['ari']), ('rea', 'Reasoning & Mental Ability', ['rea'])] if p == 3 else
                                           [('sci', 'General Science', ['sci']), ('cur', 'Current Affairs', ['cur']), ('geo', 'Geography', ['geo']),
                                            ('ih', 'History & Culture', ['ih']), ('pe', 'Polity & Economy', ['pol', 'eco']),

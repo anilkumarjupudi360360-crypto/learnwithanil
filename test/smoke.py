@@ -582,6 +582,9 @@ async def main():
         if not any(f.startswith('bk-mkm-1-p4-') and f.endswith('.bin') for f in os.listdir(os.path.join(SITE, 'ts-police-si', 'mk'))): errors.append('ts-police-si/mk: sealed bk-mkm-1-p4 missing')
         if '?mock=bk-mkm-2-p4' not in _t or not any(f.startswith('bk-mkm-2-p4-') and f.endswith('.bin') for f in os.listdir(os.path.join(SITE, 'ts-police-si', 'mk'))): errors.append('ts-police-si: Mission Khaki Mains Test 2 Paper IV (bk-mkm-2-p4) should be live with its sealed file')
         if '?mock=bk-mkm-2-p3' not in _t or not any(f.startswith('bk-mkm-2-p3-') and f.endswith('.bin') for f in os.listdir(os.path.join(SITE, 'ts-police-si', 'mk'))): errors.append('ts-police-si: Mission Khaki Mains Test 2 Paper III (bk-mkm-2-p3) should be live with its sealed file')
+        for _i in (5, 6, 7):   # Mission Khaki Mains Tests 5-7, both papers, live since 28 Dec 2026
+            for _p in (3, 4):
+                if f'?mock=bk-mkm-{_i}-p{_p}' not in _t or not any(f.startswith(f'bk-mkm-{_i}-p{_p}-') and f.endswith('.bin') for f in os.listdir(os.path.join(SITE, 'ts-police-si', 'mk'))): errors.append(f'ts-police-si: Mission Khaki Mains Test {_i} Paper {_p} (bk-mkm-{_i}-p{_p}) should be live with its sealed file')
         _h = open(os.path.join(SITE, 'ts-police-si', 'index.html'), encoding='utf-8').read()
         if 'etile-dual' not in _h or '/ts-police-si/mocks/#mains-tests' not in _h: errors.append('ts-police-si home: the Mock tests tile should have Prelims and Mains parts')
         _t = open(os.path.join(SITE, 'tgpsc-hmwssb-manager', 'mock-test.html'), encoding='utf-8').read()   # Jaladhara CSE (HMWSSB Paper 2 CS & IT), 14 Dec 2026
