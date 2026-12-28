@@ -538,6 +538,11 @@ async def main():
         for _m in ('bk-aexemk-1', 'bk-aexemk-2'):
             if f'?mock={_m}' not in _t: errors.append(f'appsc-assistant-executive-engineer/mock-test.html: no link to {_m}')
             if not any(f.startswith(_m + '-') and f.endswith('.bin') for f in os.listdir(os.path.join(SITE, 'appsc-assistant-executive-engineer', 'mk'))): errors.append(f'appsc-assistant-executive-engineer/mk: sealed {_m} missing')
+        for _d, _ids in (('kpsc-kas', ('bk-kasmk-2a', 'bk-kasmk-2b')), ('karnataka-police-si', ('bk-kpsimk-2',)), ('appsc-amvi', ('bk-amvimk-5',))):   # live since 28 Dec 2026
+            _t = open(os.path.join(SITE, _d, 'mock-test.html'), encoding='utf-8').read()
+            for _m in _ids:
+                if f'?mock={_m}' not in _t: errors.append(f'{_d}/mock-test.html: no link to {_m}')
+                if not any(f.startswith(_m + '-') and f.endswith('.bin') for f in os.listdir(os.path.join(SITE, _d, 'mk'))): errors.append(f'{_d}/mk: sealed {_m} missing')
         amv = open(os.path.join(SITE, 'appsc-amvi', 'mock-test.html'), encoding='utf-8').read()   # Chakra AMVI (APPSC AMVI Paper II), live since 22 Nov 2026
         if 'Chakra AMVI' not in amv or '?buy=mock' in amv: errors.append('appsc-amvi/mock-test.html: should show the Chakra AMVI series in the All-in-One Pass')
         if not any(f.startswith('bk-amvimk-1-') and f.endswith('.bin') for f in os.listdir(os.path.join(SITE, 'appsc-amvi', 'mk'))): errors.append('appsc-amvi/mk: sealed bk-amvimk-1 missing')

@@ -15020,10 +15020,10 @@ MOCK_PACKS = {
                           'ability at SSLC level. 200 marks each; the real exam deducts a quarter of the marks for a wrong answer.',
                           'Every question and every explanation is in Kannada and English. Your score, accuracy and topic-wise analysis come after each paper.'],
                    mocks=[m for i in range(1, 11) for m in (
-                       dict(id=f'bk-kasmk-{i}a', name=f'Test {i} · Paper-I', group=f'Test {i}', qn=100, mins=120, live=(i <= 1),   # Test 1 on 6 Dec 2026, Test 2 on 28 Dec 2026
+                       dict(id=f'bk-kasmk-{i}a', name=f'Test {i} · Paper-I', group=f'Test {i}', qn=100, mins=120, live=(i <= 2),   # Test 1 on 6 Dec 2026, Test 2 on 28 Dec 2026, Test 2 on 28 Dec 2026
                             parts=[('cur', 'Current Affairs & Science', ['cur', 'sci']), ('his', 'History & Culture', ['his']), ('eco', 'Economy', ['eco']),
                                    ('pol', 'Polity & Governance', ['pol']), ('geo', 'Geography & Environment', ['geo', 'env'])]),
-                       dict(id=f'bk-kasmk-{i}b', name=f'Test {i} · Paper-II', group=f'Test {i}', qn=100, mins=120, live=(i <= 1),
+                       dict(id=f'bk-kasmk-{i}b', name=f'Test {i} · Paper-II', group=f'Test {i}', qn=100, mins=120, live=(i <= 2),
                             parts=[('gs', 'General Studies (Karnataka & current affairs)', ['cur', 'his', 'geo', 'eco', 'pol']),
                                    ('sci', 'Science, Technology & Environment', ['sci', 'env']), ('apt', 'General Mental Ability', ['apt'])]))]),
   # Anil, 18 Dec 2026 (a student's request): "upload pyqs first...then start test series and add 1st test" (KEA AO & AAO). Name "Annadata AO-AAO" (his pick;
@@ -15068,7 +15068,7 @@ MOCK_PACKS = {
                           'questions, 150 marks, 90 minutes, as in the real exam (where a wrong answer costs 0.375 marks, so skip blind guesses).',
                           'Every question and every explanation is in Kannada and English. Your score, accuracy and topic-wise analysis come after '
                           'each mock.'],
-                   mocks=[dict(id=f'bk-kpsimk-{i}', name=f'Mock {i}', qn=100, mins=90, live=(i <= 1),   # Mock 1 on 23 Nov 2026
+                   mocks=[dict(id=f'bk-kpsimk-{i}', name=f'Mock {i}', qn=100, mins=90, live=(i <= 2),   # Mock 1 on 23 Nov 2026, Mock 2 on 28 Dec 2026
                                parts=[('his', 'History & Culture', ['his']), ('geo', 'Geography & Environment', ['geo']),
                                       ('pol', 'Indian Constitution & Polity', ['pol']), ('eco', 'Economy', ['eco']),
                                       ('sci', 'General Science & Technology', ['sci']), ('cur', 'Current Affairs', ['cur']),
@@ -15343,7 +15343,7 @@ MOCK_PACKS = {
                             'Direct concept, statement, match-the-list and assertion–reason questions with short numericals, at diploma level, in English as '
                             'APPSC sets Paper II. Your score, accuracy and topic-wise analysis come after each mock. In the real exam a wrong answer costs '
                             'one-third of a mark, so practise skipping blind guesses.'],
-                     mocks=[dict(id=f'bk-amvimk-{i}', name=f'Mock {i}', qn=150, mins=150, live=(i <= 4),   # Mock 1 on 22 Nov 2026, Mocks 2-4 on 13 Dec 2026
+                     mocks=[dict(id=f'bk-amvimk-{i}', name=f'Mock {i}', qn=150, mins=150, live=(i <= 5),   # Mock 1 on 22 Nov 2026, Mocks 2-4 on 13 Dec 2026, Mock 5 on 28 Dec 2026
                                  parts=[('eng', 'IC Engines, Fuels & Emissions', ['ice']),
                                         ('chs', 'Chassis & Transmission', ['chs']),
                                         ('thm', 'Thermodynamics, Mechanics & Materials', ['thm', 'mec', 'mfg', 'flu']),
