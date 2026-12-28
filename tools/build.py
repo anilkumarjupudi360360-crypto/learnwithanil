@@ -14649,9 +14649,9 @@ MOCK_PACKS = {
                              parts=[('hw', 'Computer Hardware', ['chw']), ('os', 'Operating Systems & Software', ['osw']), ('db', 'Database Management', ['dbm']),
                                     ('ms', 'MS Office', ['mso']), ('net', 'Networking & Security', ['net'])]) for i in range(1, 6)]),
   # packs with a 'mocks' list (several kinds of mock, each with its own parts and time limit): generic pages and app code
-  'ssc-cgl': dict(id='mk-cgl', name='Mission CGL', price=149, src='mission-cgl', langs='English &amp; Hindi',   # Anil, 24 Oct 2026: ₹149, 10 Tier-I + 3 Tier-II
+  'ssc-cgl': dict(id='mk-cgl', name='Mission CGL', price=149, src='mission-cgl', langs='English &amp; Hindi',   # Anil, 24 Oct 2026: ₹149, 10 Tier-I + 3 Tier-II; 28 Dec 2026: Tier-II Mocks 2-4 added (4 Tier-II)
                   title='Mission CGL – SSC CGL Mock Test Series (Tier-I & Tier-II)',
-                  summary='10 full-length Tier-I and 3 full-length Tier-II (Paper I) SSC CGL mock tests in the latest pattern, in English and Hindi, '
+                  summary='10 full-length Tier-I and 4 full-length Tier-II (Paper I) SSC CGL mock tests in the latest pattern, in English and Hindi, '
                           'with an explanation for every answer. Each mock\'s sections can also be taken on their own as sectional tests.',
                   about=['New questions written for this series in the SSC CGL pattern, not copied from coaching material or previous papers.',
                          'Tier-I mocks: Reasoning, General Awareness, Quantitative Aptitude and English, 25 questions each, 60 minutes. '
@@ -14661,9 +14661,9 @@ MOCK_PACKS = {
                   mocks=[dict(id=f'mk-cgl-t1-{i}', name=f'Tier-I Mock {i}', qn=100, mins=60, live=(i == 1),
                               parts=[('rea', 'Reasoning', ['rea']), ('ga', 'General Awareness', ['ih', 'pol', 'geo', 'eco', 'sci', 'cur']),
                                      ('qa', 'Quantitative Aptitude', ['qa']), ('eng', 'English', ['eng'])]) for i in range(1, 11)]
-                        + [dict(id=f'mk-cgl-t2-{i}', name=f'Tier-II Mock {i}', qn=150, mins=135, live=(i == 1),
+                        + [dict(id=f'mk-cgl-t2-{i}', name=f'Tier-II Mock {i}', qn=150, mins=135, live=True,
                                 parts=[('qa', 'Mathematical Abilities', ['qa']), ('rea', 'Reasoning', ['rea']), ('eng', 'English', ['eng']),
-                                       ('ga', 'General Awareness', ['ih', 'pol', 'geo', 'eco', 'sci', 'cur']), ('comp', 'Computer Knowledge', ['comp'])]) for i in range(1, 4)]),
+                                       ('ga', 'General Awareness', ['ih', 'pol', 'geo', 'eco', 'sci', 'cur']), ('comp', 'Computer Knowledge', ['comp'])]) for i in range(1, 5)]),
   # Anil, 23 Dec 2026: "start a mains test series of tg constable...and upload 2 tests" -> Mission Khaki Mains – Constable: the TGPRB Constable
   # Final Written Examination, one paper of 200 questions in 3 hours (English 20, Arithmetic 25, Science 20, History 22, Geography 14, Polity 12,
   # Economy 8, Current Affairs 20, Reasoning 25, Social Sensitivity 12, Telangana 22, in the FWE 2019 order), English + Telugu (English section in
