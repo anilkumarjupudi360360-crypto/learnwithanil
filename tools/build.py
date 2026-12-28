@@ -14832,6 +14832,71 @@ MOCK_PACKS = {
                         'because the technical syllabus is mostly common.'],
                  mocks=[dict(id=f'bk-rrbje-{b}', name=n, qn=100, mins=80, live=True, parts=JE_PARTS[b])
                         for b, n in (('c', 'Civil Engineering'), ('e', 'Electrical Engineering'), ('m', 'Mechanical Engineering'))]),
+  # Anil, 28 Dec 2026 (16:41 IST): "start all these test series and upload 1st test" (TGPSC Group 2, UPPSC RO/ARO, SSC CHSL, RRB Group D, UPSC Prelims).
+  # Every question is new and built on a previous question of the same exam (named in its explanation); writer + separate checker helper agents;
+  # answers balanced over the options. Ids start with "bk-" (All-in-One Pass; no payments-script change). Private source not in this repository.
+  'tgpsc-group-2': dict(id='bk-tgg2mk', name='Kakatiya Group-II', price=149, src='tgpsc-group-2-mocks', dir='tgpsc-group-2', langs='English &amp; Telugu',
+                   title='Kakatiya Group-II – TGPSC Group 2 Paper I Mock Test Series (General Studies & General Abilities)',
+                   summary='Full-length TGPSC Group 2 Paper I (General Studies and General Abilities) mock tests, 150 questions in 150 minutes, in English and '
+                           'Telugu, with an explanation for every answer. Every subject can also be taken on its own as a sectional test.',
+                   about=['New questions written by Learn with Anil for this series, each built on a question of the TGPSC Group 2 Paper I held on 15 December 2024 '
+                          '(the explanation names it): the same topic and type, with a different fact. The real papers are on the previous-papers page, in the same pass.',
+                          'Each mock follows the subject mix of that paper: current affairs 17, international relations 12, science and technology 15, geography 13, '
+                          'environment and disaster management 10, history and Telangana heritage 15, polity, policies, economy and society 19, reasoning 26 and English 23.',
+                          'Questions and explanations are in English and Telugu (the English-language questions are in English only). Your score, accuracy and '
+                          'topic-wise analysis come after each mock.'],
+                   mocks=[dict(id=f'bk-tgg2mk-{i}', name=f'Test {i} · Paper I', group=f'Test {i}', qn=150, mins=150, live=(i <= 1),   # Test 1 on 28 Dec 2026
+                               parts=[('cur', 'Current Affairs & International Relations', ['cur', 'irl']), ('sci', 'Science & Environment', ['sci', 'env']),
+                                      ('gs', 'History, Geography, Polity & Economy', ['ih', 'tsh', 'geo', 'pol', 'tsp', 'eco', 'dev', 'soc']),
+                                      ('men', 'Reasoning', ['men']), ('eng', 'English', ['eng'])]) for i in range(1, 6)]),
+  'uppsc-ro-aro': dict(id='bk-uraro', name='Awadh RO-ARO', price=149, src='uppsc-ro-aro-mocks', dir='uppsc-ro-aro', langs='Hindi &amp; English',
+                   title='Awadh RO-ARO – UPPSC RO/ARO Prelims Mock Test Series (General Studies & General Hindi)',
+                   summary='Full-length UPPSC RO/ARO Prelims mock tests, 200 questions in 3 hours (General Studies 140 and General Hindi 60), with an '
+                           'explanation for every answer. Every subject can also be taken on its own as a sectional test.',
+                   about=['New questions written by Learn with Anil for this series, each built on a question of the UPPSC RO/ARO Prelims of 2025 or 2021 '
+                          '(the explanation names it): the same topic and type, with a different fact. The real papers are on the previous-papers page, in the same pass.',
+                          'Each mock has General Studies 140 (history 28, geography and ecology 28, science 21, economy 15, current affairs 15, reasoning 15, '
+                          'Uttar Pradesh GK 10, polity 8) and General Hindi 60, the mix of the 2025 paper: 200 questions, 200 marks.',
+                          'General Studies is in Hindi and English; General Hindi is in Hindi only. Your score, accuracy and topic-wise analysis come after each mock.'],
+                   mocks=[dict(id=f'bk-uraro-{i}', name=f'Test {i}', qn=200, mins=180, live=(i <= 1),   # Test 1 on 28 Dec 2026
+                               parts=[('his', 'History', ['his']), ('geo', 'Geography & Ecology', ['geo']), ('sci', 'General Science', ['sci']),
+                                      ('gk', 'Polity, Economy & Uttar Pradesh GK', ['pol', 'eco', 'upgk']), ('cur', 'Current Affairs', ['cur']),
+                                      ('ment', 'Reasoning', ['ment']), ('hin', 'General Hindi', ['hin'])]) for i in range(1, 6)]),
+  'ssc-chsl': dict(id='bk-chslmk', name='Mission CHSL', price=149, src='ssc-chsl-mocks', dir='ssc-chsl', langs='English &amp; Hindi',
+                   title='Mission CHSL – SSC CHSL Tier-I Mock Test Series (English & Hindi)',
+                   summary='Full-length SSC CHSL Tier-I mock tests, 100 questions in 60 minutes (English, General Intelligence, Quantitative Aptitude and General '
+                           'Awareness, 25 each), with an explanation for every answer. Every section can also be taken on its own as a sectional test.',
+                   about=['New questions written by Learn with Anil for this series, each built on a question of the SSC CHSL Tier-I papers of November 2025 '
+                          '(the explanation names it): the same topic and type, with new numbers or a different fact. The real papers are on the previous-papers page, in the same pass.',
+                          'Each mock follows SSC\'s Tier-I pattern: 100 questions, 200 marks, 60 minutes. In the real exam half a mark is cut for each wrong answer. '
+                          'Figure-based reasoning questions are replaced by text questions of the same skill.',
+                          'Questions and explanations are in English and Hindi (the English section is in English only). Your score, accuracy and topic-wise analysis come after each mock.'],
+                   mocks=[dict(id=f'bk-chslmk-{i}', name=f'Mock {i}', qn=100, mins=60, live=(i <= 1),   # Mock 1 on 28 Dec 2026
+                               parts=[('eng', 'English Language', ['eng']), ('rea', 'General Intelligence', ['rea']), ('qa', 'Quantitative Aptitude', ['qa']),
+                                      ('ga', 'General Awareness', ['ih', 'pol', 'geo', 'eco', 'sci', 'cur'])]) for i in range(1, 6)]),
+  'rrb-group-d': dict(id='bk-rrbdmk', name='Mission Group D', price=149, src='rrb-group-d-mocks', dir='rrb-group-d', langs='English &amp; Hindi',
+                   title='Mission Group D – RRB Group D (Level-1) CBT Mock Test Series (English & Hindi)',
+                   summary='Full-length RRB Group D mock tests, 100 questions in 90 minutes (General Science 25, Mathematics 25, Reasoning 30, General Awareness 20), '
+                           'in English and Hindi, with an explanation for every answer. Every section can also be taken on its own as a sectional test.',
+                   about=['New questions written by Learn with Anil for this series, each built on a question of the RRB Group D papers of February 2026 '
+                          '(the explanation names it): the same topic and type, with new numbers or a different fact. The real papers are on the previous-papers page, in the same pass.',
+                          'Each mock follows the pattern of those papers: 100 questions, 100 marks, 90 minutes. In the real exam one-third of a mark is cut for each wrong answer.',
+                          'Every question and every explanation is in English and Hindi. Your score, accuracy and topic-wise analysis come after each mock.'],
+                   mocks=[dict(id=f'bk-rrbdmk-{i}', name=f'Mock {i}', qn=100, mins=90, live=(i <= 1),   # Mock 1 on 28 Dec 2026
+                               parts=[('sci', 'General Science', ['sci']), ('qa', 'Mathematics', ['qa']), ('rea', 'General Intelligence & Reasoning', ['rea']),
+                                      ('ga', 'General Awareness & Current Affairs', ['ga'])]) for i in range(1, 6)]),
+  'upsc-prelims': dict(id='bk-upscpre', name='Lakshya Prelims', price=149, src='upsc-prelims-mocks', dir='upsc-prelims', langs='English &amp; Hindi',
+                   title='Lakshya Prelims – UPSC Civil Services Prelims GS Paper I Mock Test Series (English & Hindi)',
+                   summary='Full-length UPSC Prelims General Studies Paper I mock tests, 100 questions in 2 hours, in English and Hindi, with an explanation for '
+                           'every answer. Every subject can also be taken on its own as a sectional test.',
+                   about=['New questions written by Learn with Anil for this series, each built on a question of the UPSC Prelims GS Paper I of 2024, 2025 or 2026 '
+                          '(the explanation names it): the same theme and question type, with a different fact. The real papers are on the previous-papers page, in the same pass.',
+                          'Each mock follows the mix of the 2026 paper: history and culture 20, current affairs 19, economy 16, science and technology 16, polity 13, '
+                          'geography 8 and environment 8. In the real exam one-third of the marks is cut for each wrong answer.',
+                          'Every question and every explanation is in English and Hindi. Your score, accuracy and topic-wise analysis come after each mock.'],
+                   mocks=[dict(id=f'bk-upscpre-{i}', name=f'Test {i} · GS Paper I', group=f'Test {i}', qn=100, mins=120, live=(i <= 1),   # Test 1 on 28 Dec 2026
+                               parts=[('ih', 'History & Culture', ['ih']), ('pol', 'Polity & Governance', ['pol']), ('geo', 'Geography & Environment', ['geo', 'env']),
+                                      ('eco', 'Economy', ['eco']), ('sci', 'Science & Technology', ['sci']), ('cur', 'Current Affairs', ['cur'])]) for i in range(1, 6)]),
   # Anil, 8 Nov 2026: SBI PO and IBPS SO — original Learn with Anil mocks (no previous papers exist to publish; see BANK_SUBJECTS).
   # Ids start with "bk-" (any paid All-in-One Pass holder; no payments-script change). Five options per question, as in the real exams.
   # pmins: the real 20-minute limit of each section when it is taken on its own (the full mock runs on one timer).
