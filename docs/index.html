@@ -436,6 +436,31 @@ function setPasses(p){   // from the payments script: {pyq, trial, paid, mock}
    the free sample; the others (questions marked "wx") are in an encrypted bundle, /books/<DATA.exb.file>. With a valid PYQ
    Pass the payments script gives its key (the 'mock' action, id DATA.exb.key) and the bundle is decrypted here, once per
    tab (kept in sessionStorage), then the explanations are put back on the questions. */
+/* Sealed files (explanations, booklets, books). Some internet providers and office networks block or stall GitHub's file server,
+   which left "Loading the explanation…" on screen for good (Shankar, 29 Dec 2026). If the first address has not delivered in
+   6 seconds (or failed), the same encrypted file is also asked from jsDelivr, then from GitHub's API; the first to arrive wins. */
+const BOOKS_BASE = "https://raw.githubusercontent.com/anilkumarjupudi360360-crypto/learnwithanil/books/";
+function sealedGet(file, ms){
+  const m = BOOKS_BASE.match(/^https:\/\/raw\.githubusercontent\.com\/([^/]+\/[^/]+)\/([^/]+)\/$/), ctl = new AbortController();
+  const from = [[BOOKS_BASE + file]];
+  if(m) from.push(["https://cdn.jsdelivr.net/gh/" + m[1] + "@" + m[2] + "/" + file], ["https://api.github.com/repos/" + m[1] + "/contents/" + file + "?ref=" + m[2], {Accept:"application/vnd.github.raw"}]);
+  return new Promise((done, fail)=>{
+    let i = 0, open = 0, over = false, t = 0;
+    const end = (f, v)=>{ if(over) return; over = true; clearTimeout(t); clearTimeout(all); f(v); ctl.abort(); };
+    const all = setTimeout(()=>end(fail, new Error("timeout")), ms || 180000);
+    const next = ()=>{
+      clearTimeout(t); if(over) return;
+      if(i >= from.length){ if(!open) end(fail, new Error("download")); return; }
+      const [u, headers] = from[i++]; open++;
+      fetch(u, {signal: ctl.signal, headers: headers || {}}).then(r=>{ if(!r.ok) throw new Error("download"); return r.arrayBuffer(); })
+        .then(b=>{ if(b.byteLength < 40) throw new Error("download"); end(done, new Uint8Array(b)); }, ()=>{ throw new Error("download"); })
+        .catch(()=>{ open--; next(); });
+      t = setTimeout(next, 6000);
+    };
+    next();
+  });
+}
+const inTime = (p, ms)=> Promise.race([p, new Promise((_, no)=>setTimeout(()=>no(new Error("timeout")), ms))]);
 let EXS = 0;   // 0 not loaded, 1 loading, 2 loaded, 3 failed (tried again on the next view that needs it)
 window.lwaExRetry = ()=>{ EXS = 0; EXERR = ""; exLoad(); render(); };
 async function exLoad(){
@@ -448,14 +473,13 @@ async function exLoad(){
     if(!txt){
       const KK = "lwa-exk-" + x.file;   // the bundle's key, saved on this phone after the first unlock (cleared if the pass ends)
       let k64 = ""; try{ k64 = localStorage.getItem(KK) || ""; }catch(_){}
-      const resP = fetch("https://raw.githubusercontent.com/anilkumarjupudi360360-crypto/learnwithanil/books/" + x.file);   // download the bundle while the key is fetched
+      const resP = sealedGet(x.file, 90000); resP.catch(()=>{});   // download the bundle while the key is fetched
       if(!k64){
-        const r = await payCall({action:"mock", exam:PAYC.exam, id:x.key, phone:ST.phone, email:ST.email||"", device:DEVICE});
+        const r = await inTime(payCall({action:"mock", exam:PAYC.exam, id:x.key, phone:ST.phone, email:ST.email||"", device:DEVICE}), 45000);
         if(!r || !r.ok || !r.key){ EXS = 3; EXERR = (r && r.error) || ""; if(r && r.need) markLocks(); exRedraw(); return; }
         k64 = r.key;
       }
-      const res = await resP; if(!res.ok) throw new Error("bundle");
-      const blob = new Uint8Array(await res.arrayBuffer());
+      const blob = await resP;
       const key = await crypto.subtle.importKey("raw", Uint8Array.from(atob(k64), c=>c.charCodeAt(0)), "AES-GCM", false, ["decrypt"]);
       try{ txt = new TextDecoder().decode(await crypto.subtle.decrypt({name:"AES-GCM", iv: blob.slice(0,12), additionalData: new TextEncoder().encode(x.key)}, key, blob.slice(12))); }
       catch(e){ try{ localStorage.removeItem(KK); }catch(_){} throw e; }   // an old saved key: ask again next time
@@ -705,8 +729,7 @@ async function bookDownload(id, btn){
   try{
     const r = await payCall({action:"mock", exam:PAYC.exam, id:"bk-"+id, phone:ST.phone, email:ST.email||"", device:DEVICE});
     if(!r || !r.ok){ if(r && r.need) openPay("pyq"); else toast((r && r.error) || "Could not get the book. Please try again."); return; }
-    const res = await fetch("https://raw.githubusercontent.com/anilkumarjupudi360360-crypto/learnwithanil/books/" + r.file); if(!res.ok) throw new Error("download");
-    const blob = new Uint8Array(await res.arrayBuffer());
+    const blob = await sealedGet(r.file);
     const key = await crypto.subtle.importKey("raw", Uint8Array.from(atob(r.key), c=>c.charCodeAt(0)), "AES-GCM", false, ["decrypt"]);
     const pdf = await crypto.subtle.decrypt({name:"AES-GCM", iv: blob.slice(0,12), additionalData: new TextEncoder().encode("bk-"+id)}, key, blob.slice(12));
     savePdf(pdf, b.dl || ("LearnWithAnil-" + id + ".pdf"), t0);
@@ -728,8 +751,7 @@ async function paperPdf(pid, btn){
     const kid = bk.key;
     const r = await payCall({action:"mock", exam:PAYC.exam, id:kid, phone:ST.phone, email:ST.email||"", device:DEVICE});
     if(!r || !r.ok){ if(r && r.need) openPay("pyq"); else toast((r && r.error) || "Could not get the PDF. Please try again."); return; }
-    const res = await fetch("https://raw.githubusercontent.com/anilkumarjupudi360360-crypto/learnwithanil/books/" + r.file); if(!res.ok) throw new Error("download");
-    const blob = new Uint8Array(await res.arrayBuffer());
+    const blob = await sealedGet(r.file);
     const key = await crypto.subtle.importKey("raw", Uint8Array.from(atob(r.key), c=>c.charCodeAt(0)), "AES-GCM", false, ["decrypt"]);
     const pdf = await crypto.subtle.decrypt({name:"AES-GCM", iv: blob.slice(0,12), additionalData: new TextEncoder().encode(kid)}, key, blob.slice(12));
     savePdf(pdf, bk.name, t0);
