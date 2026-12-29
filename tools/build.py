@@ -9218,7 +9218,7 @@ def main():
         pub_qs, stale = public_questions(questions, exb)
         if stale: print(f'  NOTE {conf["id"]}: {stale} paid explanations are not sealed yet and stay in the public app data; run tools/ex_seal.py {conf["id"]}')
         data = dict(mockHtml='' if conf.get('ncert') else inapp_mocks(conf, papers), secHtml='' if conf.get('ncert') else inapp_sectionals(conf, papers, questions), ncert=bool(conf.get('ncert')),
-                    pdfs={k: dict(key=v['key'], name=v['name'], pages=v['pages']) for k, v in bks.items()}, papers=papers, subjects=subjects, questions=pub_qs, instagram=INSTAGRAM,
+                    pdfs={k: dict(key=v['key'], name=v['name'], pages=v['pages'], **({'all': 1, 'n': v.get('n', 0)} if v.get('all') else {})) for k, v in bks.items()}, papers=papers, subjects=subjects, questions=pub_qs, instagram=INSTAGRAM,
                     exb=dict(key=exb['key'], file=exb['file']) if exb else None, site=SITE_URL, notes=enotes, wa=WHATSAPP, booksSoon=not enotes and not is_root,
                     mains=emains, mainsP5=MAINS_P5 if emains else None, mainsLink=('/appsc-group-1/mains/' if enotes else ''),
                     ranks=_ranks_for(conf['short']),
@@ -16557,7 +16557,7 @@ def pyq_page(conf, papers, questions):
                     f'{esc(conf["board"])}\'s original question booklet with its answer key, or an exam-booklet style PDF with the answer key and explanations where the original is not available.' if any(v.get('orig') for v in paper_bks(conf)) else
                     f'exam-booklet style, English &amp; {esc(l2["name"])}, with the official answer key and explanations.')
                  + (' Every original booklet also has an <b>Answers &amp; explanations</b> PDF: each question with its answer and explanation.' if any(v.get('ex') for v in BOOKLETS[conf['id']].values()) else '')
-                 + ' Tap <b>⬇ Download PDF</b> under any paper below (with the All-in-One Pass).</p>'
+                 + ' Tap <b>⬇ Download PDF</b> under any paper below (with the All-in-One Pass).</p>' + all_pdf_html(conf)
                  if BOOKLETS.get(conf['id']) else '') +
               f'<h3>{esc(seo)} papers in this course ({len(allp)} papers, {len(questions):,} questions)</h3><div class="tlist">' + ''.join(row(p) for p in allp) + '</div>'
               + (f'<h3>Also in the same pass</h3><p>Every paper of these exams, and of every exam added to the site later:</p>'
@@ -16749,7 +16749,18 @@ def mock_pdf_link(conf, mock_id):
 
 def paper_bks(conf):
     """The booklets of an exam's previous papers themselves (not the mocks' booklets or the Answers & explanations PDFs)."""
-    return [v for v in BOOKLETS.get(conf['id'], {}).values() if not v.get('mock') and not v.get('ex') and not v.get('sec')]
+    return [v for v in BOOKLETS.get(conf['id'], {}).values() if not v.get('mock') and not v.get('ex') and not v.get('sec') and not v.get('all')]
+
+
+def all_pdf_html(conf):
+    """Big '⬇ All N papers in one PDF' button (KEA FDA/SDA, Anil 29 Dec 2026: a student asked for "pyqs downloadable form along with
+    all 16 paper questions with answers"): the booklets.json entry with all=1, made by joining every paper's booklet. Else ''."""
+    hit = [(k, v) for k, v in BOOKLETS.get(conf['id'], {}).items() if v.get('all')]
+    if not hit: return ''
+    k, v = hit[0]
+    np_ = len(paper_bks(conf))
+    return (f'<p style="margin:10px 0"><a class="cta" style="background:#0E7A43;border-color:#0E7A43;color:#fff" href="{conf["pb"]}?pdf={k}"{pdf_attrs(conf, k)}>'
+            f'<span class="lk" aria-hidden="true">🔒 </span>⬇ All {np_} papers in one PDF · {v.get("n", 0):,} questions with answers · {v["pages"]} pages ({round(v["bytes"] / 1048576)} MB)</a></p>')
 
 
 def sec_pdfs_html(conf):

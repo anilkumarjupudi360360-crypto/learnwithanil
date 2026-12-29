@@ -1641,6 +1641,29 @@
   }
  },
  "karnataka-fda-sda": {
+  "all16": {
+   "all": 1,
+   "bytes": 28160644,
+   "file": "karnataka-fda-sda-all16-5b6bbdc4a8.bin",
+   "key": "bk-karnataka-fda-sda-all16",
+   "n": 1586,
+   "name": "LearnWithAnil-KEA-FDA-SDA-All-16-Previous-Papers-with-Answers.pdf",
+   "pages": 624
+  },
+  "b29g": {
+   "bytes": 1071642,
+   "file": "karnataka-fda-sda-b29g-c30b1a1a48.bin",
+   "key": "bk-karnataka-fda-sda-b29g",
+   "name": "LearnWithAnil-KEA-SDA-Junior-Assistant-2023-General-Knowledge-Question-Paper.pdf",
+   "pages": 57
+  },
+  "b29k": {
+   "bytes": 748432,
+   "file": "karnataka-fda-sda-b29k-82f17c5eb8.bin",
+   "key": "bk-karnataka-fda-sda-b29k",
+   "name": "LearnWithAnil-KEA-SDA-Junior-Assistant-2023-Kannada-English-Computer-Question-Paper.pdf",
+   "pages": 34
+  },
   "d21g": {
    "bytes": 6354702,
    "file": "karnataka-fda-sda-d21g-77b0fcf362.bin",
@@ -1890,6 +1913,20 @@
    "key": "bk-karnataka-fda-sda-s25k",
    "name": "LearnWithAnil-KEA-SDA-2026-Kannada-English-Computer-Question-Paper.pdf",
    "pages": 17
+  },
+  "v04k": {
+   "bytes": 1093736,
+   "file": "karnataka-fda-sda-v04k-0817661741.bin",
+   "key": "bk-karnataka-fda-sda-v04k",
+   "name": "LearnWithAnil-KEA-VAO-2026-Kannada-English-Computer-Question-Paper.pdf",
+   "pages": 39
+  },
+  "v25k": {
+   "bytes": 1200745,
+   "file": "karnataka-fda-sda-v25k-806af9336d.bin",
+   "key": "bk-karnataka-fda-sda-v25k",
+   "name": "LearnWithAnil-KEA-VAO-2026-Kalyana-Karnataka-Kannada-English-Computer-Question-Paper.pdf",
+   "pages": 40
   }
  },
  "karnataka-gpstr": {
