@@ -380,9 +380,11 @@ function setPasses(p){   // from the payments script: {pyq, trial, paid, mock}
    Pass the payments script gives its key (the 'mock' action, id DATA.exb.key) and the bundle is decrypted here, once per
    tab (kept in sessionStorage), then the explanations are put back on the questions. */
 let EXS = 0;   // 0 not loaded, 1 loading, 2 loaded, 3 failed (tried again on the next view that needs it)
+window.lwaExRetry = ()=>{ EXS = 0; EXERR = ""; exLoad(); render(); };
 async function exLoad(){
   const x = DATA.exb;
-  if(!x || EXS===1 || EXS===2 || !PAYC || !PAYC.api || !ST.phone || !passOK("pyq")) return;
+  if(!x || EXS===1 || EXS===2 || !PAYC || !PAYC.api || !passOK("pyq")) return;
+  if(!ST.phone){ EXS = 3; EXERR = "please log in with the phone number you paid with (My account)."; exRedraw(); return; }
   EXS = 1;
   try{
     let txt = ""; try{ txt = sessionStorage.getItem("lwa-ex-" + x.file) || ""; }catch(_){}
@@ -392,7 +394,7 @@ async function exLoad(){
       const resP = fetch("https://raw.githubusercontent.com/anilkumarjupudi360360-crypto/learnwithanil/books/" + x.file);   // download the bundle while the key is fetched
       if(!k64){
         const r = await payCall({action:"mock", exam:PAYC.exam, id:x.key, phone:ST.phone, email:ST.email||"", device:DEVICE});
-        if(!r || !r.ok || !r.key){ EXS = 3; if(r && r.need) markLocks(); return; }
+        if(!r || !r.ok || !r.key){ EXS = 3; EXERR = (r && r.error) || ""; if(r && r.need) markLocks(); exRedraw(); return; }
         k64 = r.key;
       }
       const res = await resP; if(!res.ok) throw new Error("bundle");
@@ -407,8 +409,10 @@ async function exLoad(){
     for(const id in j){ const q = QMAP[id]; if(q && !q.w){ q.w = j[id][0]; if(j[id][1]) q.wt = j[id][1]; delete q.wx; } }
     EXS = 2;
     if(["quiz","result","explain","bank","mistakes","smart","bookmarks"].includes(current)) render();
-  }catch(_){ EXS = 3; }
+  }catch(_){ EXS = 3; exRedraw(); }
 }
+let EXERR = "";   // why the paid explanations could not be opened (the payments script's own words), shown under "Explanation"
+function exRedraw(){ setTimeout(()=>{ if(["quiz","result","explain","bank","mistakes","smart","bookmarks"].includes(current)) render(); }, 0); }   // failures used to leave "Loading the explanation…" on screen for good (Shankar, 29 Dec 2026)
 function markLocks(){   // 🔒 on PYQ buttons and tiles without the All-in-One Pass; "✓ Unlocked" with it
   if(!PAYC || !PAYC.on) return; const ok = passOK("pyq");
   document.querySelectorAll(".lk").forEach(e=>{ e.textContent = ok ? "✓ " : "🔒 "; });
@@ -1168,9 +1172,10 @@ function whyBox(w, wt, l){   // the explanation in the reader's language, with t
 }
 function whyHTML(q){
   if(!q.w && q.wx){   // a paid explanation that is not loaded yet (see exLoad)
-    const ok = passOK("pyq"); if(ok) exLoad();
-    const msg = !ok ? `The explanation comes with the All-in-One Pass.` : EXS===3 ? "Could not load the explanation. Check your connection and open this question again." : "Loading the explanation…";
-    return `<div class="why"><h4>Explanation</h4><p class="muted">${esc(msg)}</p></div>` + videoBtn(q);
+    const ok = passOK("pyq"); if(ok && !EXS) exLoad();   // after a failure only the Try again button asks again (no loop of calls)
+    const msg = !ok ? `The explanation comes with the All-in-One Pass.` : EXS===3 ? "Could not load the explanation" + (EXERR ? ": " + EXERR : ". Check your connection and try again.") : "Loading the explanation…";
+    const again = ok && EXS===3 ? ` <button class="btn btn-secondary btn-sm" type="button" onclick="this.disabled=true;window.lwaExRetry&&window.lwaExRetry()">Try again</button>` : "";
+    return `<div class="why"><h4>Explanation</h4><p class="muted">${esc(msg)}${again}</p></div>` + videoBtn(q);
   }
   return whyBox(q.w, q.wt, P.lang===L2.code ? L2.code : "en") + videoBtn(q);
 }
