@@ -9653,7 +9653,7 @@ def main():
     # half of Google's crawls going to one-question pages (googlebot-noindex since 2 Nov) and app-state links (?q=, ?sec=, ?buy=, canonical to the
     # exam page). Googlebot now skips both, so its crawl budget goes to the exam, paper, subject, notification and Mains pages; Bing and the AI
     # crawlers keep the one-question pages. The app links still work for visitors.
-    app_params = 'Disallow: /*?q=\nDisallow: /*?sec=\nDisallow: /*?buy=\n'
+    app_params = 'Disallow: /*?q=\nDisallow: /*?x=\nDisallow: /*?sec=\nDisallow: /*?buy=\n'
     open(os.path.join(DIST, 'site', 'robots.txt'), 'w').write(
         f'User-agent: *\nAllow: /\n{kit_dirs}Disallow: /books/\n{app_params}\n'
         f'User-agent: Googlebot\nAllow: /\n{kit_dirs}Disallow: /books/\nDisallow: /*/q/\n{app_params}\n'
@@ -17569,7 +17569,7 @@ def build_static(conf, papers, subjects, questions, subj):
     home_crumbs = [('Home', SITE_URL + '/')] + ([(conf['name'], base)] if conf['dir'] else [])
     name, seo, slugp = conf['name'], conf['seo'], conf['slugp']
     free = sample_ids(questions)
-    unl = lambda q: None if q['id'] in free else f'{conf["pb"]}?q={q["id"]}'
+    unl = lambda q: None if q['id'] in free else f'{conf["pb"]}?x={q["id"]}'
     short_t = short_paper_titles(conf, papers) if short_on(conf) else {}
     for p in papers:
         qs = by_p[p['id']]
@@ -17682,7 +17682,7 @@ def question_pages(conf, papers, questions, subj):
                    + (f'<a href="{next_q["id"]}.html">Q{next_q["n"]} →</a>' if next_q else '')
                    + f'<a href="{paper_url}">All questions of this paper</a></nav>')
             locked = q['id'] not in free
-            body = (f'<ol class="qs">{q_html(q, p["short"], f"{p["short"]} · Q{q["n"]}", subj, l2, None, f"{pb}?q={q["id"]}" if locked else None)}</ol>'
+            body = (f'<ol class="qs">{q_html(q, p["short"], f"{p["short"]} · Q{q["n"]}", subj, l2, None, f"{pb}?x={q["id"]}" if locked else None)}</ol>'
                     f'<p><a class="cta" href="{pb}?q={q["id"]}">Answer it in the practice app</a>'
                     f'<a class="cta alt" href="{pb}practice/">Make a topic-wise quiz</a></p>' + nav)
             lede = esc(f'Question {q["n"]} of the {p["title"]} ({p["held"]}). '

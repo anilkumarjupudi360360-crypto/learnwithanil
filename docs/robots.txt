@@ -3,6 +3,7 @@ Allow: /
 Disallow: /appsc-group-1/mains/kit/
 Disallow: /books/
 Disallow: /*?q=
+Disallow: /*?x=
 Disallow: /*?sec=
 Disallow: /*?buy=
 
@@ -12,6 +13,7 @@ Disallow: /appsc-group-1/mains/kit/
 Disallow: /books/
 Disallow: /*/q/
 Disallow: /*?q=
+Disallow: /*?x=
 Disallow: /*?sec=
 Disallow: /*?buy=
 
@@ -27,6 +29,7 @@ Allow: /
 Disallow: /appsc-group-1/mains/kit/
 Disallow: /books/
 Disallow: /*?q=
+Disallow: /*?x=
 Disallow: /*?sec=
 Disallow: /*?buy=
 

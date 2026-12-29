@@ -414,7 +414,7 @@ async function exLoad(){
     const j = JSON.parse(txt);
     for(const id in j){ const q = QMAP[id]; if(q && !q.w){ q.w = j[id][0]; if(j[id][1]) q.wt = j[id][1]; delete q.wx; } }
     EXS = 2;
-    if(["quiz","result","bank","mistakes","smart","bookmarks"].includes(current)) render();
+    if(["quiz","result","explain","bank","mistakes","smart","bookmarks"].includes(current)) render();
   }catch(_){ EXS = 3; }
 }
 function markLocks(){   // 🔒 on PYQ buttons and tiles without the All-in-One Pass; "✓ Unlocked" with it
@@ -955,13 +955,13 @@ async function logoutHere(){
 }
 
 /* ---------- routing ---------- */
-const VIEWS = ["exams","exam","home","papers","practice","quiz","result","bank","mistakes","smart","bookmarks","heatmap","about","join","notes","mains","mocks","sectionals","account"];
+const VIEWS = ["explain","exams","exam","home","papers","practice","quiz","result","bank","mistakes","smart","bookmarks","heatmap","about","join","notes","mains","mocks","sectionals","account"];
 let current = "";
 // On the website each view has its own address (/appsc-group-1/bank/); in a single-file copy the old #bank links are used.
 const HUBPAGE = !!DATA.hub && !!document.getElementById("hub-static");   // the exam list is only on the start page
 const PB = DATA.pb || "", PATHMODE = !!PB && /^https?:$/.test(location.protocol), HUBP = "/";
 const ROUTES = new Set(["home","papers","practice","quiz","result","bank","mistakes","smart","bookmarks","heatmap","about","join","notes","mains","exams","mocks","sectionals","account"]);
-const isRoute = h => ROUTES.has(h) || /^(exam|q)\/[\w-]+$/.test(h) || h==="appsc-group-2";
+const isRoute = h => ROUTES.has(h) || /^(exam|q|x)\/[\w-]+$/.test(h) || h==="appsc-group-2";
 function pathOf(v){
   if(v==="exams" || v==="") return HUBP;
   if(/^exam\//.test(v)) return HUBP + v + "/";
@@ -1006,6 +1006,13 @@ function route(){
     if(e && e.live && e.live.includes("/")){ location.href = e.live; return "exams"; }
     if(e && e.live){ history.replaceState(null, "", PATHMODE ? pathOf(e.live) : "#"+e.live); v = e.live; } else if(e){ UI.exam = e.id; v = "exam"; } else v = "exams"; }
   else if(v==="exam") v = UI.exam ? "exam" : "exams";
+  const dx = v.match(/^x\/([\w-]+)$/);   // one question with its answer and explanation (the "Explanation" link on the paper pages, 29 Dec 2026)
+  if(dx && QMAP[dx[1]]){
+    if(ST.name && !pyqOpen([dx[1]]) && ST.phone && PAYC && PAYC.on && !UI.xChecked){   // bought on another device: ask the payments script once
+      UI.xChecked = true; UI.xq = dx[1]; v = "explain"; refreshPasses().then(()=>render(), ()=>render()); }
+    else if(!ST.name || !pyqOpen([dx[1]])) v = "q/" + dx[1];   // no pass: same as the practice link (registration, then the pass checkout)
+    else { UI.xq = dx[1]; v = "explain"; }
+  }
   const dq = v.match(/^q\/([\w-]+)$/);   // shareable link to one question: #q/m2025p2-117
   if(dq && QMAP[dq[1]]){
     const q = QMAP[dq[1]], ids = QS.filter(x=>x.p===q.p).map(x=>x.id), k = ids.indexOf(q.id), order = ids.slice(k).concat(ids.slice(0,k));
@@ -1053,7 +1060,7 @@ function render(){
     // same view re-drawn (an option picked, a question jumped to): keep the page and the question palette where they were,
     // so a student on question 35 or 100 is not sent back to the top / to question 1 (Anil, 29 Oct 2026)
     const pg0 = host.querySelector(".pgrid"), keepY = changed ? null : window.scrollY, keepPg = (!changed && pg0) ? pg0.scrollTop : null;
-    host.innerHTML = gateOK(v) ? ({exam:vExam,papers:vPapers,practice:vPractice,quiz:vQuiz,result:vResult,bank:vBank,mistakes:vMistakes,smart:vSmart,bookmarks:vBookmarks,heatmap:vHeatmap,about:vAbout,join:vJoin,account:vAccount,notes:vNotes,mains:vMains,mocks:vMocks,sectionals:vSectionals})[v]() : vLocked(v);
+    host.innerHTML = gateOK(v) ? ({exam:vExam,papers:vPapers,practice:vPractice,quiz:vQuiz,result:vResult,explain:vExplain,bank:vBank,mistakes:vMistakes,smart:vSmart,bookmarks:vBookmarks,heatmap:vHeatmap,about:vAbout,join:vJoin,account:vAccount,notes:vNotes,mains:vMains,mocks:vMocks,sectionals:vSectionals})[v]() : vLocked(v);
     host.querySelectorAll("[data-mixed]").forEach(el=>{ el.indeterminate = true; });
     if(v==="quiz") keepPalette(keepPg);
     if(keepY!==null && Math.abs(window.scrollY - keepY) > 1) window.scrollTo(0, keepY);
@@ -1074,7 +1081,7 @@ function viewTitle(v){
   if((v==="home" || v==="exam") && DATA.homeTitle) return DATA.homeTitle;
   const x = DATA.examSeo || DATA.examShort || "";
   const t = {papers:`${x} Previous Question Papers`, practice:`Create a ${x} Quiz`, bank:`${x} Question Bank`, mistakes:"My Mistakes", smart:"My Mistakes",
-             bookmarks:"Bookmarks", heatmap:"Topic Heatmap", about:"About Jupudi Anil Kumar", account:"My Account", join:"Log in or Register", notes:"Study Material 2026-27", mains:"Group-1 Mains Answer Writing Tool Kit", mocks:`${x} Mock Tests`, sectionals:`${x} Sectional Tests`, quiz:"Quiz", result:"Your Result", join:"Your Details"}[v];
+             bookmarks:"Bookmarks", heatmap:"Topic Heatmap", about:"About Jupudi Anil Kumar", account:"My Account", join:"Log in or Register", notes:"Study Material 2026-27", mains:"Group-1 Mains Answer Writing Tool Kit", mocks:`${x} Mock Tests`, sectionals:`${x} Sectional Tests`, quiz:"Quiz", explain:"Answer & Explanation", result:"Your Result", join:"Your Details"}[v];
   return t ? `${t} | Learn with Anil` : BASE_TITLE;
 }
 window.addEventListener("hashchange", ()=>{ if(PATHMODE){ const h = location.hash.slice(1); if(isRoute(h)){ history.replaceState(null, "", pathOf(h)); } else return; } render(); });
@@ -1866,6 +1873,22 @@ function startQuiz(ids, title, mode, source, mins, tk){   // mins: the real time
   try{ if(source!=="mock" && !localStorage.getItem("lwa-tm-hint")){ localStorage.setItem("lwa-tm-hint","1"); setTimeout(()=>toast("Tip: the green TIMER switch at the top turns the timer off, and on again."), 900); } }catch(_){}   // shown once per device
 }
 
+/* ---------- one question with its answer and explanation (from the paper pages) ---------- */
+function vExplain(){
+  const q = QMAP[UI.xq]; if(!q) return `<div class="wrap view"><p>That question is not on this page.</p></div>`;
+  if(!pyqOpen([q.id])) return `<div class="wrap view"><div class="boot chk" role="status"><span class="spin" aria-hidden="true"></span><span>Checking your All-in-One Pass…</span></div></div>`;
+  const pp = PMAP[q.p] || {};
+  const prac = PATHMODE ? location.pathname.replace(/x\/[\w-]+\/?$/,"") + "?practice=" + q.p : "?practice=" + q.p;
+  return `<div class="wrap view"><div style="display:flex;flex-direction:column;gap:16px;max-width:860px">
+    <div><p class="eyebrow">Answer &amp; explanation</p><h1>${esc(pp.title||"")}</h1></div>
+    <article class="card qcard">
+      <div class="qhead"><div class="qmeta"><span class="qnum">Question ${q.n}</span>${tags(q)}</div><div class="qacts">${bmBtn(q.id)}</div></div>
+      ${stemHTML(q)}${isMCQ(q) ? optsStatic(q, undefined, true) : ""}${answerBox(q)}${whyHTML(q)}
+    </article>
+    <div class="row"><button class="btn btn-secondary" type="button" onclick="history.back()">← Back to the paper</button><a class="btn btn-primary" href="${esc(prac)}">Practise this whole paper</a></div>
+  </div></div>`;
+}
+
 /* ---------- quiz player ---------- */
 function vQuiz(){
   const q = QMAP[QZ.ids[QZ.i]], i = QZ.i, total = QZ.ids.length, chosen = QZ.ans[q.id], checked = !!QZ.chk[q.id], test = QZ.mode==="test", mcq = isMCQ(q);
@@ -2005,6 +2028,7 @@ function finishQuiz(){
     else if(m){ m.recall=0; }
   });
   if(QZ.source==="daily"){ S.daily = {d: dayIST(), c: res.c, n: res.ids.length}; res.streak = bumpStreak().n; track("daily_done", {exam: DATA.examShort||"", correct: res.c}); }
+  if(QZ.mode!=="test" && done.length<QZ.ids.length) res.more = QZ.ids.filter(id=>!done.includes(id));   // practice: the questions not attempted still show with their answer and explanation (Shankar, 29 Dec 2026); they don't count in the score
   if(QZ.source==="try") res.tryPaper = QZ.tryPaper;
   if(QZ.tk){ tresSave(QZ.tk, res); runDel(QZ.tk); }
   resStore(res, QZ.tk);
@@ -2078,8 +2102,10 @@ function vResult(){
   r.ids.forEach(id=>{ const q=QMAP[id], k=tkey(q); const e=byT[k]||(byT[k]={s:q.s,t:q.t,n:0,c:0,w:0,k:0}); e.n++; const a=r.ans[id]; if(a===undefined)e.k++; else if(isCorrect(q,a))e.c++; else e.w++; });
   const rows = Object.values(byT).sort((a,b)=>pct(a.c,a.n)-pct(b.c,b.n)).map(e=>{ const p=pct(e.c,e.n), b=band(p); const col = b==="good"?"var(--good)":b==="warn"?"var(--warn)":"var(--bad)"; return `<tr><td><div style="font-weight:600">${esc(e.t)}</div><div class="muted" style="font-size:13px">${esc(SUBJ[e.s].name)}</div></td><td class="num">${e.c}/${e.n}</td><td class="num">${e.w}</td><td class="num">${e.k}</td><td style="width:30%"><div class="row" style="flex-wrap:nowrap;gap:10px"><div class="bar" style="flex:1"><i style="width:${p}%;background:${col}"></i></div><span class="mono" style="min-width:3.2em;text-align:right">${p}%</span></div></td></tr>`; }).join("");
   const f = UI.rFilter;
+  const more = (r.more||[]).filter(id=>QMAP[id]);
   const list = r.ids.map((id,j)=>({q:QMAP[id],j,a:r.ans[id]})).filter(x=> f==="all" || (f==="wrong"&&x.a!==undefined&&!isCorrect(x.q,x.a)) || (f==="skip"&&x.a===undefined) || (f==="right"&&isCorrect(x.q,x.a)));
-  const verdict = x=> x.a===undefined? `<p class="verdict skip">Skipped</p>` : isCorrect(x.q,x.a)? `<p class="verdict good">Correct</p>` : `<p class="verdict bad">Wrong</p>`;
+  if(f==="all" || f==="na") more.forEach(id=>list.push({q:QMAP[id], j:QMAP[id].n-1, a:undefined, na:true}));
+  const verdict = x=> x.na? `<p class="verdict skip">Not attempted</p>` : x.a===undefined? `<p class="verdict skip">Skipped</p>` : isCorrect(x.q,x.a)? `<p class="verdict good">Correct</p>` : `<p class="verdict bad">Wrong</p>`;
   const retry = r.ids.filter(id=>!isCorrect(QMAP[id], r.ans[id]));
   return `<div class="wrap view">
     ${head("Result · "+(r.mode==="test"?"Timed test":"Practice"), esc(r.title), "", `<div class="row">${retry.length?`<button class="btn btn-primary" type="button" data-act="retry">Re-attempt ${retry.length} missed</button>`:""}<a class="btn btn-secondary" href="/dsssb/practice/">New quiz</a></div>`)}
@@ -2106,7 +2132,7 @@ function vResult(){
     </section>
     <section class="section">
       <div class="section-title"><h2>Review answers</h2>
-        <div class="row">${[["all","All",n],["wrong","Wrong",r.w],["skip","Skipped",r.k],["right","Correct",r.c]].map(([id,l,c])=>`<button type="button" class="chip" data-act="rfilter" data-f="${id}" aria-pressed="${f===id}">${l} <span class="n">${c}</span></button>`).join("")}</div></div>
+        <div class="row">${[["all","All",n+more.length],["wrong","Wrong",r.w],["skip","Skipped",r.k],["right","Correct",r.c]].concat(more.length?[["na","Not attempted",more.length]]:[]).map(([id,l,c])=>`<button type="button" class="chip" data-act="rfilter" data-f="${id}" aria-pressed="${f===id}">${l} <span class="n">${c}</span></button>`).join("")}</div></div>
       <div class="list">${list.length? list.map(x=>reviewCard(x.q, x.j+1, {chosen:x.a, extra:verdict(x)})).join("") : emptyHTML("Nothing in this filter","Choose another filter to see those questions.","")}</div>
     </section>
   </div>`;
@@ -3106,6 +3132,8 @@ function start(data){
     if(red && routeFromPath(red)!==null) history.replaceState(null, "", red);
     const qp = new URLSearchParams(location.search).get("q");
     if(qp && QMAP[qp]) history.replaceState(null, "", pathOf("q/"+qp));
+    const xp = new URLSearchParams(location.search).get("x");
+    if(xp && QMAP[xp]) history.replaceState(null, "", pathOf("x/"+xp));
     const sp = new URLSearchParams(location.search);
     if(sp.get("payment_request_id") || sp.get("cf_order") || sp.get("razorpay_payment_link_id")){ syncLang(); render(); payReturn(sp); return; }   // back from Instamojo, Cashfree or Razorpay
     setTimeout(payResume, 500);   // back from Instamojo by the back button, without paying
