@@ -501,7 +501,7 @@ async function exLoad(){
     const j = JSON.parse(txt);
     for(const id in j){ const q = QMAP[id]; if(q && !q.w){ q.w = j[id][0]; if(j[id][1]) q.wt = j[id][1]; delete q.wx; } }
     EXS = 2;
-    if(["quiz","result","explain","bank","mistakes","smart","bookmarks"].includes(current)) render();
+    exRedraw();   // later, never inside the render that called us: with the bundle already in this tab this ran inside render(), and that render then drew "Loading the explanation…" over it (Shankar, 29 Dec 2026)
   }catch(_){ EXS = 3; exRedraw(); }
 }
 let EXERR = "";   // why the paid explanations could not be opened (the payments script's own words), shown under "Explanation"
