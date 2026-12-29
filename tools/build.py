@@ -1870,6 +1870,60 @@ def FAQ_GCC(total, npapers):
        'All-in-One Pass opens the previous papers of every exam for 12 months. There is no password.'),
     ]
 
+# ---------- Gujarat Police LRD (Lokrakshak Cadre: Unarmed / Armed Police Constable, SRPF, Jail Sepoy), GPRB ----------
+# Anil, 29 Dec 2026: a student asked for "Gujarat Police (GPRB) LRD (Lokrakshak (Police Constable)) previous papers ... within a week"; Anil: "pls upload now".
+# Paper: GPRB's own master-set booklet (M) of the Lokrakshak Cadre written exam of 14 June 2026 (Advt. GPRB/202526/1) with the final answers highlighted
+# (gprb.gujarat.gov.in, Final Answer Key of 8 July 2026: Q16 -> (B), Q18-20 cancelled, Q168 (B) or (C)). Printed in Gujarati only; the English is
+# Learn with Anil's translation. Work files: /home/claude/lrd (SPEC.md, p26/ page images, out/).
+GJL_BLURB = ('Written exam (OMR): 200 questions, 200 marks, 3 hours — Part A (80): Reasoning & Data Interpretation 30, Quantitative Aptitude 30, '
+             'Gujarati Comprehension 20; Part B (120): Constitution of India 30, Current Affairs, Science & Technology 40, History, Cultural Heritage '
+             '& Geography 50 — in Gujarati; a quarter mark is deducted for each wrong answer, and 40% is needed in each part.')
+GJL_PAPERS = [
+  dict(id='l26', file='gprb-lrd-2026-written-exam.txt', year=2026, stage='Written Exam', short='LRD Written Exam 2026',
+       title='Gujarat Police LRD (Lokrakshak) Written Exam 2026 (Advt. GPRB/202526/1): Question Paper', notif='Advt. No. GPRB/202526/1 · master set (M)',
+       held='14 June 2026', key="GPRB's final answer key (8 July 2026)", fmt='mcq', slug='gujarat-police-lrd-2026-question-paper-with-answers',
+       kwname='Gujarat LRD 2026', gu_paper='લોકરક્ષક લેખિત પરીક્ષા ૨૦૨૬', blurb=GJL_BLURB, mins=180),
+]
+GJL_SUBJECTS = [
+  ('rea', 'Reasoning & Data Interpretation', 'reasoning', ['Series & Coding', 'Puzzles & Arrangements', 'Direction & Blood Relations', 'Logical Reasoning', 'Data Interpretation']),
+  ('qa', 'Quantitative Aptitude', 'quantitative-aptitude', ['Number System & Simplification', 'Arithmetic', 'Algebra, Geometry & Mensuration']),
+  ('guj', 'Gujarati Comprehension', 'gujarati', ['Comprehension', 'Grammar & Usage']),
+  ('con', 'Constitution of India', 'constitution', ['Constitution & Polity', 'Public Administration & Governance']),
+  ('cur', 'Current Affairs, Science & Technology', 'current-affairs', ['National & International', 'Gujarat', 'Science & Technology', 'Sports, Awards & Misc.']),
+  ('hcg', 'History, Cultural Heritage & Geography', 'history-geography', ['History of India', 'History of Gujarat', 'Cultural Heritage', 'Geography of India', 'Geography of Gujarat & World']),
+]
+GJL_SUBJ_GU = {'rea': 'તાર્કિક કસોટી અને ડેટા અર્થઘટન', 'qa': 'ગાણિતિક કસોટી', 'guj': 'ગુજરાતી ભાષા (ગદ્યસમીક્ષા)', 'con': 'ભારતનું બંધારણ',
+               'cur': 'વર્તમાન પ્રવાહો, વિજ્ઞાન અને ટેકનોલોજી', 'hcg': 'ઇતિહાસ, સાંસ્કૃતિક વારસો અને ભૂગોળ'}
+
+
+def FAQ_GJL(total, npapers):
+    return [
+      ('Where can I get the Gujarat Police LRD previous year question paper with answers?',
+       f'This page has {total} questions from GPRB\'s own Lokrakshak Cadre written exam of 14 June 2026 (Advt. No. GPRB/202526/1): the master-set booklet '
+       'that GPRB published with its final answer key on 8 July 2026. Every question is shown in Gujarati as printed and in English, with GPRB\'s answer and an '
+       'explanation in Gujarati and English.'),
+      ('Are the answers official?',
+       'Yes. Each answer is from GPRB\'s Final Answer Key of 8 July 2026 (master set). GPRB cancelled questions 18, 19 and 20, which are left out here; it changed '
+       'the answer of question 16 to (B), and accepted (B) or (C) for question 168, so both are marked correct. The explanations and the English translation are '
+       'written by Learn with Anil.'),
+      ('What is the Gujarat Police LRD written exam pattern?',
+       'One OMR paper of 200 questions for 200 marks in 3 hours. Part A (80 marks): Reasoning & Data Interpretation 30, Quantitative Aptitude 30 and Gujarati '
+       'Language Comprehension 20. Part B (120 marks): The Constitution of India 30, Current Affairs, Science & Technology 40 and History, Cultural Heritage & '
+       'Geography 50. A quarter mark is cut for each wrong answer, and a candidate must score at least 40% in Part A and in Part B.'),
+      ('Is the LRD question paper in Gujarati?',
+       'GPRB prints the paper in Gujarati. Tap ગુજરાતી at the top of the page to read every question exactly as printed; the English version is a translation '
+       'by Learn with Anil to help with practice. Every explanation is in Gujarati and English.'),
+      ('When is the Gujarat Police LRD 2026-27 exam?',
+       'GPRB\'s new Lokrakshak Cadre recruitment is Advt. No. GPRB/202627/1: online applications on ojas.gujarat.gov.in ran from 26 November to 16 December 2026. '
+       'The physical test comes first; GPRB has not announced the written exam date yet.'),
+      ('Is there a Gujarat LRD mock test?',
+       'Yes. The whole 2026 paper can be taken as a full 200-question test with its real 3-hour limit, and every question can be practised subject by subject '
+       '(Reasoning, Maths, Gujarati, Constitution, Current Affairs, History and Geography). Everything opens with the ₹149 All-in-One Pass, which covers every exam on the site.'),
+      ('Do I need to register?',
+       'Only once, and it is free. Before your first quiz or test you enter your name, phone, email and district one time; after that one ₹149 '
+       'All-in-One Pass opens the previous papers of every exam for 12 months. There is no password.'),
+    ]
+
 # ---------- UPSSSC Intermediate-level Mains (Combined Lower Subordinate Services, PET-2025 based) ----------
 # Anil, 15 Nov 2026: "UP: UPSSSC Inter level (1 Dec)"; 16 Nov 2026: "do 3 exams at a time". Advt. No. 26-Exam/2026 (published 16 Oct 2026; 1,784 posts;
 # apply 10 Nov - 1 Dec 2026) is the first combined Intermediate-level Mains. Its scheme (100 questions, 2 hours, 1/4 negative, five options) was used in
@@ -8220,6 +8274,23 @@ def exam_confs():
            papers_note=("Every paper is GSSSB's own computer-based Preliminary question paper, which GSSSB published with the final answers. Reasoning and Quantitative "
                         "Aptitude are in English and Gujarati, and both are shown here; the English section is in English only and the Gujarati section in Gujarati only. "
                         "Questions GSSSB ignored are left out; where GSSSB accepted either of two options, both are marked correct.")),
+      dict(id='gj-lrd', dir='gujarat-police-lrd', src='gujarat-police-lrd', key='gj-lrd', name='Gujarat Police LRD', short='Gujarat LRD', seo='Gujarat Police LRD (Lokrakshak)',
+           slugp='gujarat-police-lrd', papers=GJL_PAPERS, subjects=GJL_SUBJECTS, faq=FAQ_GJL, board='GPRB', l2=L2_GU, pb='/gujarat-police-lrd/',
+           keyname="GPRB's final answer key", keyshort="GPRB's final answer key",
+           gu_name='ગુજરાત પોલીસ લોકરક્ષક (LRD)', subj_te=GJL_SUBJ_GU,
+           title="Gujarat Police LRD Previous Year Question Paper with Answers – Lokrakshak 2026, Gujarati & English | Learn with Anil",
+           h1='Gujarat Police LRD (Lokrakshak) previous year question paper <em>with answers.</em>',
+           aka=('Gujarat Police Recruitment Board (GPRB) Lokrakshak Cadre: Unarmed Police Constable, Armed Police Constable, SRPF Constable and Jail Sepoy. '
+                'GPRB\'s own written exam paper of 14 June 2026 with its final answer key.'),
+           aka_short='GPRB Lokrakshak Cadre (Police Constable, SRPF, Jail Sepoy)',
+           l2line='ગુજરાત પોલીસ લોકરક્ષક (LRD) લેખિત પરીક્ષા ૨૦૨૬ નું પ્રશ્નપત્ર આખરી જવાબો સાથે — રિઝનિંગ, ગણિત, ગુજરાતી, બંધારણ, વર્તમાન પ્રવાહો, ઇતિહાસ અને ભૂગોળ; ગુજરાતી અને અંગ્રેજીમાં સમજૂતી.',
+           desc=lambda t: (f"Gujarat Police LRD (Lokrakshak) previous year question paper with answers: GPRB's own written exam of 14 June 2026 (Advt. GPRB/202526/1) "
+                           f"with its final answer key. {t:,} questions in Gujarati and English with explanations; Reasoning, Maths, Gujarati, Constitution, "
+                           f"Current Affairs, History and Geography practice and a 3-hour mock test for the LRD 2026-27 written exam."),
+           eyebrow='GPRB · Gujarat Police Lokrakshak Cadre (LRD)',
+           papers_note=("The paper is GPRB's own master-set question booklet of the Lokrakshak Cadre written exam of 14 June 2026, which GPRB published with its "
+                        "final answers (8 July 2026). It is printed in Gujarati, shown here as printed, with an English translation by Learn with Anil. "
+                        "Questions GPRB cancelled (18, 19, 20) are left out; where GPRB accepted either of two options (question 168), both are marked correct.")),
       dict(id='upsssc-inter-level', dir='upsssc-inter-level', src='upsssc-inter-level', key='up-inter', name='UPSSSC Inter Level Mains', short='UPSSSC Inter Mains',
            seo='UPSSSC Inter Level Mains', slugp='upsssc-inter-level', papers=USI_PAPERS, subjects=USI_SUBJECTS, faq=FAQ_USI, board='UPSSSC', l2=L2_HI,
            pb='/upsssc-inter-level/', keyname="UPSSSC's revised answer key (master set)", keyshort="UPSSSC's revised answer key (master set)",
