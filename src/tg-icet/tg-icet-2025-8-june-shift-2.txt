@@ -1,0 +1,1907 @@
+# TG ICET 2025, 8 June 2025, Shift 2: TGCHE's own master question paper from icet.tgche.ac.in (Test Papers), with the answer of every question as marked in it (Actual Answer Key). Analytical Ability 1–75, Mathematical Ability 76–150, Communication Ability 151–200. English text (the paper prints English and Telugu).
+
+Q 1 | ana | Data Sufficiency
+Directions: Each question is followed by two statements, (I) and (II). Mark (1) if statement (I) alone is sufficient but (II) alone is not; (2) if statement (II) alone is sufficient but (I) alone is not; (3) if both statements together are sufficient but neither alone is; (4) if both statements together are not sufficient and more data is needed.
+Is the positive integer p a prime?
+(I) p is an even number.
+(II) The sum of positive integers which are less than or equal to p is 91.
+(1) Statement (I) alone is sufficient
+(2) Statement (II) alone is sufficient
+(3) Both statements together are sufficient
+(4) Both statements together are not sufficient
+= 2
+~ From (II), 1 + 2 + … + p = p(p + 1)/2 = 91, so p(p + 1) = 182 = 13 × 14 and p = 13, which is prime. So (II) alone answers the question. Statement (I) alone is not enough: p = 2 is even and prime, while p = 4 is even and not prime. (Together the statements even contradict each other, since 13 is odd.) Hence the answer is (2).
+
+Q 2 | ana | Data Sufficiency
+Directions: Each question is followed by two statements, (I) and (II). Mark (1) if statement (I) alone is sufficient but (II) alone is not; (2) if statement (II) alone is sufficient but (I) alone is not; (3) if both statements together are sufficient but neither alone is; (4) if both statements together are not sufficient and more data is needed.
+What is the area of the circular path enclosed between the circular garden and its circular outer fence?
+(I) The diameter of the garden is 50 meters.
+(II) The radius of the circle formed with the outer fence is 28 meters.
+(1) Statement (I) alone is sufficient
+(2) Statement (II) alone is sufficient
+(3) Both statements together are sufficient
+(4) Both statements together are not sufficient
+= 3
+~ The path is the ring between two circles, so its area is π(R² − r²). Statement (I) gives the garden radius r = 25 m and (II) gives the fence radius R = 28 m. Neither alone gives both radii, but together the area is π(28² − 25²) = π(784 − 625) = 159π sq. m. Answer (3).
+
+Q 3 | ana | Data Sufficiency
+Directions: Each question is followed by two statements, (I) and (II). Mark (1) if statement (I) alone is sufficient but (II) alone is not; (2) if statement (II) alone is sufficient but (I) alone is not; (3) if both statements together are sufficient but neither alone is; (4) if both statements together are not sufficient and more data is needed.
+For non zero real numbers a and b, is a/b < 0?
+(I) ab < 0
+(II) a + b < 0
+(1) Statement (I) alone is sufficient
+(2) Statement (II) alone is sufficient
+(3) Both statements together are sufficient
+(4) Both statements together are not sufficient
+= 1
+~ a/b and ab always have the same sign, because a/b = ab/b² and b² > 0. So (I) ab < 0 tells us a/b < 0: the answer is 'yes'. Statement (II) alone does not settle it: a = −1, b = −2 gives a + b < 0 with a/b > 0, while a = 1, b = −2 gives a + b < 0 with a/b < 0. Answer (1).
+
+Q 4 | ana | Data Sufficiency
+Directions: Each question is followed by two statements, (I) and (II). Mark (1) if statement (I) alone is sufficient but (II) alone is not; (2) if statement (II) alone is sufficient but (I) alone is not; (3) if both statements together are sufficient but neither alone is; (4) if both statements together are not sufficient and more data is needed.
+How many birds are there on the tree?
+(I) If four birds fly away there will be less than 10 birds on the tree.
+(II) If four new birds perched on the tree there will be more than 16 birds on the tree.
+(1) Statement (I) alone is sufficient
+(2) Statement (II) alone is sufficient
+(3) Both statements together are sufficient
+(4) Both statements together are not sufficient
+= 3
+~ Let n be the number of birds. (I) gives n − 4 < 10, so n < 14, i.e. n ≤ 13. (II) gives n + 4 > 16, so n > 12, i.e. n ≥ 13. Each alone leaves many values, but together n = 13. Both statements are needed: answer (3).
+
+Q 5 | ana | Data Sufficiency
+Directions: Each question is followed by two statements, (I) and (II). Mark (1) if statement (I) alone is sufficient but (II) alone is not; (2) if statement (II) alone is sufficient but (I) alone is not; (3) if both statements together are sufficient but neither alone is; (4) if both statements together are not sufficient and more data is needed.
+What is the perimeter of the rectangle which has positive integers as lengths of all its sides?
+(I) Its breadth is 5 cm.
+(II) Its diagonal is 13 cm.
+(1) Statement (I) alone is sufficient
+(2) Statement (II) alone is sufficient
+(3) Both statements together are sufficient
+(4) Both statements together are not sufficient
+= 2
+~ From (II), l² + b² = 169 with l and b positive integers. The only such pair is 12 and 5 (144 + 25 = 169), so the perimeter is 2(12 + 5) = 34 cm, and (II) alone is enough. Statement (I) gives only the breadth, so the length is unknown. Answer (2).
+
+Q 6 | ana | Data Sufficiency
+Directions: Each question is followed by two statements, (I) and (II). Mark (1) if statement (I) alone is sufficient but (II) alone is not; (2) if statement (II) alone is sufficient but (I) alone is not; (3) if both statements together are sufficient but neither alone is; (4) if both statements together are not sufficient and more data is needed.
+Find the integer m satisfying 0 < m < 99.
+(I) m is a multiple of 11.
+(II) The digit in units place of m is 8.
+(1) Statement (I) alone is sufficient
+(2) Statement (II) alone is sufficient
+(3) Both statements together are sufficient
+(4) Both statements together are not sufficient
+= 3
+~ Multiples of 11 between 0 and 99 are 11, 22, …, 88, so (I) leaves eight choices. Numbers ending in 8 are 8, 18, …, 98, so (II) leaves ten. The only number in both lists is 88. Both statements together are needed: answer (3).
+
+Q 7 | ana | Data Sufficiency
+Directions: Each question is followed by two statements, (I) and (II). Mark (1) if statement (I) alone is sufficient but (II) alone is not; (2) if statement (II) alone is sufficient but (I) alone is not; (3) if both statements together are sufficient but neither alone is; (4) if both statements together are not sufficient and more data is needed.
+What is the average weight of a student in the class of 30 students?
+(I) In the class, 20 students are girls.
+(II) The total weight of all the students put together is 780 kgs.
+(1) Statement (I) alone is sufficient
+(2) Statement (II) alone is sufficient
+(3) Both statements together are sufficient
+(4) Both statements together are not sufficient
+= 2
+~ Average weight = total weight ÷ number of students. Statement (II) gives the total 780 kg and the question already gives 30 students, so the average is 780 ÷ 30 = 26 kg. Statement (I), the number of girls, does not help. Answer (2).
+
+Q 8 | ana | Data Sufficiency
+Directions: Each question is followed by two statements, (I) and (II). Mark (1) if statement (I) alone is sufficient but (II) alone is not; (2) if statement (II) alone is sufficient but (I) alone is not; (3) if both statements together are sufficient but neither alone is; (4) if both statements together are not sufficient and more data is needed.
+What is the total surface area of the cuboid?
+(I) Volume of the cuboid is 240 cm³.
+(II) Length and breadth of the cuboid are in the ratio 4 : 3.
+(1) Statement (I) alone is sufficient
+(2) Statement (II) alone is sufficient
+(3) Both statements together are sufficient
+(4) Both statements together are not sufficient
+= 4
+~ Let the length and breadth be 4k and 3k and the height h. Then (I) gives 12k²h = 240, i.e. k²h = 20. This one equation has many solutions (k = 1, h = 20; k = 2, h = 5; …), giving different surface areas 2(lb + bh + hl). So even together the statements are not sufficient: answer (4).
+
+Q 9 | ana | Data Sufficiency
+Directions: Each question is followed by two statements, (I) and (II). Mark (1) if statement (I) alone is sufficient but (II) alone is not; (2) if statement (II) alone is sufficient but (I) alone is not; (3) if both statements together are sufficient but neither alone is; (4) if both statements together are not sufficient and more data is needed.
+Find the cost price of the article.
+(I) The profit percent on the article is equal to discount percent announced on its marked price.
+(II) The profit percent on the article is 10%.
+(1) Statement (I) alone is sufficient
+(2) Statement (II) alone is sufficient
+(3) Both statements together are sufficient
+(4) Both statements together are not sufficient
+= 4
+~ Both statements give only percentages (profit 10% and discount 10%). They fix the ratio between cost price, selling price and marked price (for example SP = 1.1 × CP and SP = 0.9 × MP), but no actual rupee amount is given anywhere. So the cost price cannot be found: answer (4).
+
+Q 10 | ana | Data Sufficiency
+Directions: Each question is followed by two statements, (I) and (II). Mark (1) if statement (I) alone is sufficient but (II) alone is not; (2) if statement (II) alone is sufficient but (I) alone is not; (3) if both statements together are sufficient but neither alone is; (4) if both statements together are not sufficient and more data is needed.
+If the numbers a, b, c, d are in geometric progression, what is the value of b/c?
+(I) The product of a and d is 64.
+(II) The common ratio of the progression is 4.
+(1) Statement (I) alone is sufficient
+(2) Statement (II) alone is sufficient
+(3) Both statements together are sufficient
+(4) Both statements together are not sufficient
+= 2
+~ In a GP, c = b × r, so b/c = 1/r. Statement (II) gives r = 4, so b/c = 1/4 directly. Statement (I) gives ad = bc = 64, which does not fix the ratio (for example b = c = 8 or b = 4, c = 16). Answer (2).
+
+Q 11 | ana | Data Sufficiency
+Directions: Each question is followed by two statements, (I) and (II). Mark (1) if statement (I) alone is sufficient but (II) alone is not; (2) if statement (II) alone is sufficient but (I) alone is not; (3) if both statements together are sufficient but neither alone is; (4) if both statements together are not sufficient and more data is needed.
+Is integer n divisible by 14?
+(I) n is an even integer divisible by 7.
+(II) n is a multiple of 7.
+(1) Statement (I) alone is sufficient
+(2) Statement (II) alone is sufficient
+(3) Both statements together are sufficient
+(4) Both statements together are not sufficient
+= 1
+~ 14 = 2 × 7 and 2 and 7 are co-prime, so a number divisible by both 2 and 7 is divisible by 14. Statement (I) says exactly this, so the answer is 'yes'. Statement (II) alone is not enough: 14 is a multiple of 7 and divisible by 14, but 21 is a multiple of 7 and not. Answer (1).
+
+Q 12 | ana | Data Sufficiency
+Directions: Each question is followed by two statements, (I) and (II). Mark (1) if statement (I) alone is sufficient but (II) alone is not; (2) if statement (II) alone is sufficient but (I) alone is not; (3) if both statements together are sufficient but neither alone is; (4) if both statements together are not sufficient and more data is needed.
+In the adjacent figure, arc QRO is a semicircle. What is the area of the circle with centre O? (In the figure, P and Q lie on the big circle with centre O, and the semicircle QRO is drawn on OQ as diameter.)
+(I) Area of ΔPOQ = 30 sq.units.
+(II) Length of QRO = 2.5π.
+(1) Statement (I) alone is sufficient
+(2) Statement (II) alone is sufficient
+(3) Both statements together are sufficient
+(4) Both statements together are not sufficient
+= 3
+~ OQ is a radius r of the big circle and also the diameter of the semicircle QRO, whose arc length is π × (r/2). From (II), πr/2 = 2.5π gives r = 5, so the area is 25π. Statement (I) alone does not fix r, because the angle POQ is not given. TGCHE's key is (3), both statements together. By the working above, (II) alone already seems sufficient (and if ∠POQ were 90°, (I) would give r² = 60, which does not match r = 5), but we keep TGCHE's answer.
+! img/tgicet25s2-q012.png
+
+Q 13 | ana | Data Sufficiency
+Directions: Each question is followed by two statements, (I) and (II). Mark (1) if statement (I) alone is sufficient but (II) alone is not; (2) if statement (II) alone is sufficient but (I) alone is not; (3) if both statements together are sufficient but neither alone is; (4) if both statements together are not sufficient and more data is needed.
+How many men are required to complete the work in 10 days?
+(I) 4 women can together complete the work in 20 days.
+(II) 6 men and 4 women can complete the work in 15 days.
+(1) Statement (I) alone is sufficient
+(2) Statement (II) alone is sufficient
+(3) Both statements together are sufficient
+(4) Both statements together are not sufficient
+= 3
+~ From (I), one woman does 1/80 of the work per day. From (II), 6 men + 4 women do 1/15 per day, so 6 men do 1/15 − 4/80 = 1/15 − 1/20 = 1/60, and one man does 1/360 per day. To finish in 10 days we need 1/10 ÷ 1/360 = 36 men. Neither statement alone works, so the answer is (3).
+
+Q 14 | ana | Data Sufficiency
+Directions: Each question is followed by two statements, (I) and (II). Mark (1) if statement (I) alone is sufficient but (II) alone is not; (2) if statement (II) alone is sufficient but (I) alone is not; (3) if both statements together are sufficient but neither alone is; (4) if both statements together are not sufficient and more data is needed.
+If A, B are any two sets, find the set B.
+(I) A ∩ B = {1, 2, 3, 4, 5, 6}
+(II) A − B = {7, 8, 9, 10, 11, 12}
+(1) Statement (I) alone is sufficient
+(2) Statement (II) alone is sufficient
+(3) Both statements together are sufficient
+(4) Both statements together are not sufficient
+= 4
+~ B is made of the elements it shares with A (A ∩ B) and the elements that are in B but not in A (B − A). Statement (I) gives A ∩ B and (II) gives A − B, which is about A, not B. Nothing tells us B − A, so B could be {1, …, 6} or contain more elements. Even together the statements are not sufficient: answer (4).
+
+Q 15 | ana | Data Sufficiency
+Directions: Each question is followed by two statements, (I) and (II). Mark (1) if statement (I) alone is sufficient but (II) alone is not; (2) if statement (II) alone is sufficient but (I) alone is not; (3) if both statements together are sufficient but neither alone is; (4) if both statements together are not sufficient and more data is needed.
+What is the amount of money Rajesh invested in a post office savings scheme?
+(I) An increase of simple interest rate from 25/3 % to 10% on his investment in the post office savings scheme increases his yearly income by Rs.600.
+(II) If the rate of simple interest is 12% per annum, then his investment gets doubled in 8⅓ years.
+(1) Statement (I) alone is sufficient
+(2) Statement (II) alone is sufficient
+(3) Both statements together are sufficient
+(4) Both statements together are not sufficient
+= 1
+~ From (I), the rate rises by 10 − 25/3 = 5/3 %, and 5/3 % of P = 600 gives P = 600 × 3/5 × 100 = Rs.36,000. Statement (II) is true for any sum: at 12% simple interest every amount doubles in 100/12 = 8⅓ years, so it says nothing about P. Answer (1).
+
+Q 16 | ana | Data Sufficiency
+Directions: Each question is followed by two statements, (I) and (II). Mark (1) if statement (I) alone is sufficient but (II) alone is not; (2) if statement (II) alone is sufficient but (I) alone is not; (3) if both statements together are sufficient but neither alone is; (4) if both statements together are not sufficient and more data is needed.
+A conical vessel of height 18 cm contains water upto 50% of its volume. If this water is transferred to a cylindrical vessel, then what is the height of the water in the cylindrical vessel?
+(I) The height and base radius of the cylindrical vessel are 20 cm and 4 cm respectively.
+(II) The base radius of the conical vessel is half of the height of the water level in the cylindrical vessel.
+(1) Statement (I) alone is sufficient
+(2) Statement (II) alone is sufficient
+(3) Both statements together are sufficient
+(4) Both statements together are not sufficient
+= 3
+~ Water = ½ × ⅓πR² × 18 = 3πR², where R is the cone's radius. With cylinder radius 4 (from I), the water height h satisfies 16πh = 3πR², so h = 3R²/16; this needs R, which (II) gives as R = h/2. Then h = 3h²/64, so h = 64/3 ≈ 21.3 cm. Neither statement alone works. TGCHE's key is (3). Note that 21.3 cm is more than the cylinder's 20 cm height, so strictly the water would overflow, but we keep TGCHE's answer.
+
+Q 17 | ana | Data Sufficiency
+Directions: Each question is followed by two statements, (I) and (II). Mark (1) if statement (I) alone is sufficient but (II) alone is not; (2) if statement (II) alone is sufficient but (I) alone is not; (3) if both statements together are sufficient but neither alone is; (4) if both statements together are not sufficient and more data is needed.
+In the Tenth class annual examination many students failed in English or Mathematics or both. How many students failed in both English and Mathematics?
+(I) The number of passes in Mathematics exceed the number of passes in English by 2500.
+(II) The number of students who passed both in English and Mathematics is 1400.
+(1) Statement (I) alone is sufficient
+(2) Statement (II) alone is sufficient
+(3) Both statements together are sufficient
+(4) Both statements together are not sufficient
+= 4
+~ To count students who failed in both we need the total number of students and the numbers who passed (or failed) in each subject. Statement (I) gives only a difference of passes and (II) gives only the number who passed both. The total and the individual pass counts are unknown, so even together the statements are not sufficient: answer (4).
+
+Q 18 | ana | Data Sufficiency
+Directions: Each question is followed by two statements, (I) and (II). Mark (1) if statement (I) alone is sufficient but (II) alone is not; (2) if statement (II) alone is sufficient but (I) alone is not; (3) if both statements together are sufficient but neither alone is; (4) if both statements together are not sufficient and more data is needed.
+How is A related to X?
+(I) A's father is the only son of X's mother.
+(II) X is the mother of two children.
+(1) Statement (I) alone is sufficient
+(2) Statement (II) alone is sufficient
+(3) Both statements together are sufficient
+(4) Both statements together are not sufficient
+= 4
+~ From (I), A's father is the only son of X's mother, so A's father is X's brother (or X himself if X were male). (II) tells us X is a woman, so A's father is X's brother and A is X's nephew or niece. But A's gender is not known, so the exact relation still cannot be named. TGCHE's key is (4): even together the statements are not sufficient.
+
+Q 19 | ana | Data Sufficiency
+Directions: Each question is followed by two statements, (I) and (II). Mark (1) if statement (I) alone is sufficient but (II) alone is not; (2) if statement (II) alone is sufficient but (I) alone is not; (3) if both statements together are sufficient but neither alone is; (4) if both statements together are not sufficient and more data is needed.
+Is the area of a quadrilateral R greater than the area of quadrilateral S?
+(I) Perimeter of R > Perimeter of S.
+(II) R and S are both trapeziums.
+(1) Statement (I) alone is sufficient
+(2) Statement (II) alone is sufficient
+(3) Both statements together are sufficient
+(4) Both statements together are not sufficient
+= 4
+~ A larger perimeter does not mean a larger area: a long thin trapezium can have a big perimeter but a tiny area, while a compact trapezium with a smaller perimeter can enclose more area. Knowing that both are trapeziums does not fix their dimensions. So the comparison cannot be made even with both statements: answer (4).
+
+Q 20 | ana | Data Sufficiency
+Directions: Each question is followed by two statements, (I) and (II). Mark (1) if statement (I) alone is sufficient but (II) alone is not; (2) if statement (II) alone is sufficient but (I) alone is not; (3) if both statements together are sufficient but neither alone is; (4) if both statements together are not sufficient and more data is needed.
+What is the volume of a rectangular box?
+(I) The height of the box is 25 cm.
+(II) Total surface area of the box is 6 sq.m.
+(1) Statement (I) alone is sufficient
+(2) Statement (II) alone is sufficient
+(3) Both statements together are sufficient
+(4) Both statements together are not sufficient
+= 4
+~ Volume = l × b × h. With h = 25 cm = 0.25 m from (I), statement (II) gives 2(lb + 0.25b + 0.25l) = 6, one equation in two unknowns l and b. Different pairs (l, b) satisfy it and give different volumes lb × 0.25. So even together the statements are not sufficient: answer (4).
+
+Q 21 | ana | Sequences & Series
+AZ : 25/27 :: DP : ____
+(1) 7/5
+(2) 3/5
+(3) 19/17
+(4) 21/19
+= 2
+~ A = 1 and Z = 26. The fraction is (26 − 1)/(26 + 1) = 25/27, i.e. (Z − A)/(Z + A). For DP, D = 4 and P = 16, so (16 − 4)/(16 + 4) = 12/20 = 3/5. Answer: 3/5.
+
+Q 22 | ana | Sequences & Series
+(3, 14) : (39, 84) :: (155, 258) : ____
+(1) (399, 582)
+(2) (399, 586)
+(3) (399, 584)
+(4) (399, 588)
+= 3
+~ Each number is n³ + n² + n: for n = 1, 2, 3, 4, 5, 6 this gives 3, 14, 39, 84, 155, 258. So the pairs are (f(1), f(2)), (f(3), f(4)) and (f(5), f(6)). The next pair is (f(7), f(8)) = (343 + 49 + 7, 512 + 64 + 8) = (399, 584).
+
+Q 23 | ana | Coding & Decoding
+PEN : K5M :: YES : ____
+(1) H5B
+(2) F5C
+(3) A5G
+(4) B5H
+= 4
+~ Each consonant is replaced by its opposite letter in the alphabet (the letter at position 27 − n), and the vowel E is replaced by its position 5. PEN: P(16) → K(11), E → 5, N(14) → M(13), giving K5M. YES: Y(25) → B(2), E → 5, S(19) → H(8), giving B5H.
+
+Q 24 | ana | Sequences & Series
+40320 : 13440 :: ____ : 384
+(1) 2688
+(2) 2689
+(3) 2680
+(4) 2690
+= 1
+~ 40320 = 8! = 8 × 7 × 6 × 5 × 4 × 3 × 2 × 1 and 13440 = 40320 ÷ 3, so the second number is the first divided by a single factor. 384 = 8 × 6 × 4 × 2, and 2688 = 8 × 7 × 6 × 4 × 2 = 7 × 384. Of the options, 2688 is the only multiple of 384 (the others leave remainders), so the answer is 2688.
+
+Q 25 | ana | Coding & Decoding
+CALM : 841 :: EVEN : ____
+(1) 1936
+(2) 1849
+(3) 2116
+(4) 1600
+= 3
+~ Add the alphabet positions and square the sum. CALM: 3 + 1 + 12 + 13 = 29 and 29² = 841. EVEN: 5 + 22 + 5 + 14 = 46 and 46² = 2116. The same rule, applied to the second word, gives the answer 2116.
+
+Q 26 | ana | Coding & Decoding
+K3D : N5F :: ____ : T9J
+(1) Q8H
+(2) Q7H
+(3) Q7J
+(4) Q6H
+= 2
+~ From K3D to N5F, the first letter moves 3 steps (K → N), the number grows by 2 (3 → 5) and the last letter moves 2 steps (D → F). Working back from T9J: T − 3 = Q, 9 − 2 = 7 and J − 2 = H, giving Q7H.
+
+Q 27 | ana | Sequences & Series
+(10, −10/3) : (2, −4) :: (10/9, −10/27) : ____
+(1) (−8, −16)
+(2) (8, 16)
+(3) (8, −16)
+(4) (−8, 16)
+= 3
+~ 10, −10/3, 10/9, −10/27 are consecutive terms of a GP with common ratio −1/3; the first pair is terms 1–2 and the third pair is terms 3–4. Likewise 2, −4 are terms 1–2 of a GP with ratio −2, so terms 3–4 are 8 and −16. Answer (8, −16).
+
+Q 28 | ana | Coding & Decoding
+TALE : GZOV :: HERO : ____
+(1) SVIL
+(2) SVIM
+(3) TUIL
+(4) TVIL
+= 1
+~ Each letter is replaced by its opposite letter (position n → 27 − n): T(20) → G(7), A → Z, L(12) → O(15), E(5) → V(22). For HERO: H(8) → S(19), E → V, R(18) → I(9), O(15) → L(12), giving SVIL.
+
+Q 29 | ana | Sequences & Series
+(2, 4; 20) : (4, 6; 52) :: (6, 8; 100) : ____
+(1) (8, 10; 164)
+(2) (8, 9; 145)
+(3) (8, 10; 461)
+(4) (8, 10; 149)
+= 1
+~ The third number is the sum of squares of the first two: 2² + 4² = 20, 4² + 6² = 52, 6² + 8² = 100. The first two numbers go up by 2 each time, so the next pair is 8 and 10 with 8² + 10² = 64 + 100 = 164: (8, 10; 164).
+
+Q 30 | ana | Sequences & Series
+(2, 3; M) : (3, 4; Y) :: ____ : (5, 6; I)
+(1) (4, 5; P)
+(2) (4, 5; N)
+(3) (4, 5; M)
+(4) (4, 5; O)
+= 4
+~ The letter is at position a² + b², counted round the alphabet (subtract 26 if needed). 2² + 3² = 13 = M and 3² + 4² = 25 = Y. 5² + 6² = 61, and 61 − 52 = 9 = I. For (4, 5): 16 + 25 = 41 and 41 − 26 = 15 = O, so the answer is (4, 5; O).
+
+Q 31 | ana | Sequences & Series
+Find the odd one out: MX, KV, IS, GR, EP, CN
+(1) GR
+(2) IS
+(3) EP
+(4) KV
+= 2
+~ Using alphabet positions, the gap between the two letters is 11 in every pair except one: M(13)–X(24), K(11)–V(22), G(7)–R(18), E(5)–P(16), C(3)–N(14). IS is I(9)–S(19), a gap of only 10, so IS is the odd one. All the other pairs keep the same gap of 11 letters.
+
+Q 32 | ana | Sequences & Series
+Find the odd one out: 12/15, 19/24, 28/36, 39/48, 52/63
+(1) 19/24
+(2) 28/36
+(3) 39/48
+(4) 12/15
+= 2
+~ The denominators should be n² − 1: 4² − 1 = 15, 5² − 1 = 24, 6² − 1 = 35, 7² − 1 = 48, 8² − 1 = 63. The numerators 12, 19, 28, 39, 52 grow by 7, 9, 11, 13, which fits. Only 28/36 breaks the rule (its denominator should be 35), so it is the odd one.
+
+Q 33 | ana | Sequences & Series
+Find the odd one out: 51/46, 67/61, 85/78, 97/89, 127/118, 151/141
+(1) 97/89
+(2) 85/78
+(3) 67/61
+(4) 151/141
+= 1
+~ The numerators follow n² + (n − 5): 7² + 2 = 51, 8² + 3 = 67, 9² + 4 = 85, 10² + 5 = 105, 11² + 6 = 127, 12² + 7 = 151. So the fourth fraction should have numerator 105 (and denominator 105 − 8 = 97), but it shows 97/89. Hence 97/89 is the odd one.
+
+Q 34 | ana | Sequences & Series
+Find the odd one out: Carrots, Potatoes, Onion, Turnips, Ginger, Beetroot, Tomato
+(1) Ginger
+(2) Tomato
+(3) Turnip
+(4) Onion
+= 2
+~ Carrots, potatoes, onions, turnips, ginger and beetroot are all parts of the plant that grow under the ground (roots, tubers, bulbs or rhizomes). The tomato is a fruit that grows above the ground on the plant, so it is the odd one out.
+
+Q 35 | ana | Sequences & Series
+Find the odd one out: 64, 56, 72, 82, 48, 92, 76
+(1) 72
+(2) 48
+(3) 92
+(4) 82
+= 4
+~ 64, 56, 72, 48, 92 and 76 are all divisible by 4 (64 = 4 × 16, 56 = 4 × 14, 72 = 4 × 18, 48 = 4 × 12, 92 = 4 × 23, 76 = 4 × 19). 82 = 4 × 20 + 2 is not, so 82 is the odd one.
+
+Q 36 | ana | Sequences & Series
+E, G, K, O, W, A, ____
+(1) I
+(2) N
+(3) O
+(4) P
+= 1
+~ With A–Z numbered 1–26 and counting on round the alphabet, the steps are E → G (+2), G → K (+4), K → O (+4), O → W (+8), W → A (+4, going past Z). Continuing with steps of 4 and 8 alternately after the start, the next step is +8: A → I. TGCHE's answer is I.
+
+Q 37 | ana | Sequences & Series
+3, 24, 48, 120, 168, ____, 360
+(1) 289
+(2) 292
+(3) 288
+(4) 298
+= 3
+~ Each term is one less than the square of a prime: 2² − 1 = 3, 5² − 1 = 24, 7² − 1 = 48, 11² − 1 = 120, 13² − 1 = 168, 17² − 1 = 288, 19² − 1 = 360. The missing term is 288.
+
+Q 38 | ana | Sequences & Series
+67/76, 85/94, ____, 127/136, 151/160, 177/186
+(1) 105/114
+(2) 85/94
+(3) 67/76
+(4) 148/160
+= 1
+~ The numerators are n² + (n − 5): 8² + 3 = 67, 9² + 4 = 85, 10² + 5 = 105, 11² + 6 = 127, 12² + 7 = 151, 13² + 8 = 177. Each denominator is the numerator plus 9. So the missing term is 105/114.
+
+Q 39 | ana | Sequences & Series
+6, 24, 27, 108, 111, 444, ____
+(1) 462
+(2) 452
+(3) 448
+(4) 447
+= 4
+~ The operations alternate: × 4, then + 3. 6 × 4 = 24, 24 + 3 = 27, 27 × 4 = 108, 108 + 3 = 111, 111 × 4 = 444, and then 444 + 3 = 447.
+
+Q 40 | ana | Sequences & Series
+2, 6, 12, 20, 30, 42, ____, 72
+(1) 58
+(2) 56
+(3) 54
+(4) 52
+= 2
+~ The terms are n(n + 1): 1 × 2, 2 × 3, 3 × 4, 4 × 5, 5 × 6, 6 × 7, 7 × 8 = 56, 8 × 9 = 72. (The differences 4, 6, 8, 10, 12, 14, 16 also show this.) The missing term is 56.
+
+Q 41 | ana | Sequences & Series
+4, 8, 13, 5, 10, 15, 6, ____, 17
+(1) 10
+(2) 13
+(3) 11
+(4) 12
+= 4
+~ The series is in groups of three: (4, 8, 13), (5, 10, 15), (6, ?, 17). In each group the second number is double the first and the third is 5 more than the second: 4, 8, 13; 5, 10, 15; 6, 12, 17. The missing number is 12.
+
+Q 42 | ana | Sequences & Series
+1, 2, 4, 7, 11, 16, 22, 29, ____, 46
+(1) 35
+(2) 36
+(3) 37
+(4) 38
+= 3
+~ The differences are 1, 2, 3, 4, 5, 6, 7, … So after 29 we add 8 to get 37, and then 37 + 9 = 46, which matches the last term. The missing term is 37, since each gap is one more than the gap before it.
+
+Q 43 | ana | Sequences & Series
+100, 98, 95, 91, 86, 80, ____, 65
+(1) 71
+(2) 73
+(3) 72
+(4) 74
+= 2
+~ The terms decrease by 2, 3, 4, 5, 6, … So after 80 we subtract 7 to get 73, and then 73 − 8 = 65, matching the last term. The missing term is 73, since each drop is one more than the drop before it.
+
+Q 44 | ana | Coding & Decoding
+If SWACHBHARAT is written as HD_X_Y_Z_ZG, then the sequence of missing letters is
+(1) Z, U, U, I
+(2) Z, S, S, I
+(3) Z, T, T, I
+(4) Z, R, R, I
+= 2
+~ Each letter is replaced by its opposite letter (position n → 27 − n): S → H, W → D, A → Z, C → X, H → S, B → Y, H → S, A → Z, R → I, A → Z, T → G. So SWACHBHARAT becomes HDZXSYSZIZG, and the blanks are Z, S, S, I.
+
+Q 45 | ana | Sequences & Series
+6, 24, 60, 120, 210, 336, ____
+(1) 374
+(2) 436
+(3) 504
+(4) 618
+= 3
+~ Each term is n³ − n = (n − 1)n(n + 1): 1 × 2 × 3 = 6, 2 × 3 × 4 = 24, 3 × 4 × 5 = 60, 4 × 5 × 6 = 120, 5 × 6 × 7 = 210, 6 × 7 × 8 = 336, and next 7 × 8 × 9 = 504.
+
+Q 46 | ana | Data Analysis
+The sales in one month of mobile phones of brands A, B, C, D and E through 5 outlets I, II, III, IV and V are given below (outlets I, II, III, IV, V): A 210, 340, 260, 190, 250; B 130, 175, 240, 260, 165; C 190, 260, 140, 180, 160; D 385, 425, 290, 180, 195; E 65, 80, 45, 75, 110.
+What is the total number of mobiles of all brands sold through all the outlets in the month?
+(1) 4000
+(2) 4500
+(3) 5000
+(4) 5550
+= 3
+~ Brand totals: A = 210 + 340 + 260 + 190 + 250 = 1250; B = 130 + 175 + 240 + 260 + 165 = 970; C = 190 + 260 + 140 + 180 + 160 = 930; D = 385 + 425 + 290 + 180 + 195 = 1475; E = 65 + 80 + 45 + 75 + 110 = 375. Grand total = 1250 + 970 + 930 + 1475 + 375 = 5000.
+
+Q 47 | ana | Data Analysis
+The sales in one month of mobile phones of brands A, B, C, D and E through 5 outlets I, II, III, IV and V are given below (outlets I, II, III, IV, V): A 210, 340, 260, 190, 250; B 130, 175, 240, 260, 165; C 190, 260, 140, 180, 160; D 385, 425, 290, 180, 195; E 65, 80, 45, 75, 110.
+What is the percentage of the total number of mobiles of brand D in the total number of mobiles of all brands sold through all the outlets?
+(1) 49.5
+(2) 39.5
+(3) 35.5
+(4) 29.5
+= 4
+~ Brand D sold 385 + 425 + 290 + 180 + 195 = 1475 mobiles. The total of all brands at all outlets is 5000. So the share of D is 1475/5000 × 100 = 29.5%. So brand D alone accounts for nearly 30% of all mobiles sold in the month.
+
+Q 48 | ana | Data Analysis
+The sales in one month of mobile phones of brands A, B, C, D and E through 5 outlets I, II, III, IV and V are given below (outlets I, II, III, IV, V): A 210, 340, 260, 190, 250; B 130, 175, 240, 260, 165; C 190, 260, 140, 180, 160; D 385, 425, 290, 180, 195; E 65, 80, 45, 75, 110.
+The ratio of the maximum number of mobiles of all brands sold in the month by a store to the minimum number of mobiles of all brands sold in the month by a store is
+(1) 9 : 5
+(2) 11 : 7
+(3) 13 : 8
+(4) 16 : 11
+= 4
+~ Outlet totals: I = 210 + 130 + 190 + 385 + 65 = 980; II = 340 + 175 + 260 + 425 + 80 = 1280; III = 975; IV = 885; V = 250 + 165 + 160 + 195 + 110 = 880. Maximum 1280 (outlet II), minimum 880 (outlet V). 1280 : 880 = 16 : 11.
+
+Q 49 | ana | Data Analysis
+In the following pie-chart, the distribution of the number of cars in four major cities of a state is given (A 14%, B 26%, C 32%, D the rest). The table gives the ratio of diesel cars to petrol cars in each city: A 3:4, B 6:7, C 5:3, D 3:11. The total number of cars in the four cities is 147000.
+What is the difference of the number of diesel cars in city D and the number of petrol cars in city B?
+(1) 12120
+(2) 12010
+(3) 11960
+(4) 11760
+= 4
+~ City D has 100 − (14 + 26 + 32) = 28% of 147000 = 41160 cars; diesel is 3/14 of these = 8820. City B has 26% of 147000 = 38220 cars; petrol is 7/13 of these = 20580. Difference = 20580 − 8820 = 11760.
+! img/tgicet25s2-q049.png
+
+Q 50 | ana | Data Analysis
+In the following pie-chart, the distribution of the number of cars in four major cities of a state is given (A 14%, B 26%, C 32%, D the rest). The table gives the ratio of diesel cars to petrol cars in each city: A 3:4, B 6:7, C 5:3, D 3:11. The total number of cars in the four cities is 147000.
+How much percent of petrol cars in city C is greater than the petrol cars in city A?
+(1) 50
+(2) 48
+(3) 45
+(4) 42
+= 1
+~ City C: 32% of 147000 = 47040 cars, petrol 3/8 = 17640. City A: 14% of 147000 = 20580 cars, petrol 4/7 = 11760. Excess = 17640 − 11760 = 5880, and 5880/11760 × 100 = 50%. So city C has 50% more petrol cars than city A.
+! img/tgicet25s2-q049.png
+
+Q 51 | ana | Data Analysis
+The pie chart shows the distribution of the number of cars in four major cities of a state: A 14%, B 26%, C 32%, D the rest. The table gives the ratio of diesel cars to petrol cars in each city: A 3:4, B 6:7, C 5:3, D 3:11. The total number of cars in the four cities is 147000 (answer questions 49 to 51).
+What is the ratio of 20% of petrol cars in city B to the 25% of petrol cars in city C?
+! img/tgicet25s2-q049.png
+(1) 12 : 15
+(2) 13 : 15
+(3) 14 : 15
+(4) 15 : 17
+= 3
+~ City B has 26% of 147000 = 38220 cars; petrol is 7/13 of them, so 38220 × 7/13 = 20580 petrol cars, and 20% of that is 4116. City C has 32% of 147000 = 47040 cars; petrol is 3/8 of them, so 17640 petrol cars, and 25% of that is 4410. The ratio 4116 : 4410 divides by 294 to give 14 : 15.
+
+Q 52 | ana | Data Analysis
+In the Venn diagram, A is the set of all natural numbers less than 25, B is the set of all positive integers that contain the digit 5 and C is the set of all primes less than 30. The regions are: J = only A, I = A and B only, K = only B, G = all three, F = A and C only, H = B and C only, L = only C. Using this information answer the questions 52 to 55.
+The number of integers in the region I is
+! img/tgicet25s2-q052.png
+(1) 1
+(2) 2
+(3) 3
+(4) 4
+= 1
+~ Numbers below 25 that contain the digit 5 are 5 and 15, so A ∩ B = {5, 15}. Region I is A and B but not C. Since 5 is prime it goes to G (all three), leaving only 15 in region I. So region I has exactly 1 integer.
+
+Q 53 | ana | Data Analysis
+In the Venn diagram, A is the set of all natural numbers less than 25, B is the set of all positive integers that contain the digit 5 and C is the set of all primes less than 30. The regions are: J = only A, I = A and B only, K = only B, G = all three, F = A and C only, H = B and C only, L = only C. Using this information answer the questions 52 to 55.
+Number of integers in the region F is
+! img/tgicet25s2-q052.png
+(1) 10
+(2) 9
+(3) 8
+(4) 7
+= 3
+~ Region F holds primes less than 25 that do not contain the digit 5. The primes below 25 are 2, 3, 5, 7, 11, 13, 17, 19, 23. Removing 5 (it contains the digit 5, so it belongs to G) leaves 2, 3, 7, 11, 13, 17, 19, 23, which is 8 integers.
+
+Q 54 | ana | Data Analysis
+In the Venn diagram, A is the set of all natural numbers less than 25, B is the set of all positive integers that contain the digit 5 and C is the set of all primes less than 30. The regions are: J = only A, I = A and B only, K = only B, G = all three, F = A and C only, H = B and C only, L = only C. Using this information answer the questions 52 to 55.
+The number of elements in the region K is
+! img/tgicet25s2-q052.png
+(1) 1
+(2) 2
+(3) 3
+(4) Infinite
+= 4
+~ Region K holds numbers that contain the digit 5 but are neither below 25 nor primes below 30. Every number from 25 upwards that has a 5 in it (25, 35, 50, 55, 150, 555 and so on) lies in K, because none of them is below 25 and no prime from 25 to 29 contains a 5. This list never ends, so K has infinitely many elements.
+
+Q 55 | ana | Data Analysis
+In the Venn diagram, A is the set of all natural numbers less than 25, B is the set of all positive integers that contain the digit 5 and C is the set of all primes less than 30. The regions are: J = only A, I = A and B only, K = only B, G = all three, F = A and C only, H = B and C only, L = only C. Using this information answer the questions 52 to 55.
+The total number of elements in the regions J and L together is
+! img/tgicet25s2-q052.png
+(1) 16
+(2) 15
+(3) 14
+(4) 12
+= 2
+~ A has 24 numbers (1 to 24). Of these, 5 and 15 are in B, and the eight primes 2, 3, 7, 11, 13, 17, 19, 23 are in C, so 10 numbers leave A-only. J = 24 − 10 = 14. L holds primes below 30 that are not below 25 and have no digit 5: only 29, so L = 1. Together J + L = 14 + 1 = 15.
+
+Q 56 | ana | Coding & Decoding
+In a certain code, the nth letter of the English alphabet is coded as the (n − 4)th mod 26 letter if n is even and the (n + 4) mod 26 letter if n is odd. The inverse process is used for decoding. Using this information answer the questions 56 to 60.
+Code word for ABORDS is
+(1) EXSNZV
+(2) EXSMZW
+(3) EXTNZZ
+(4) EXSNZW
+= 4
+~ Odd positions move forward 4 and even positions move back 4. A (1, odd) → 5 = E; B (2, even) → −2 mod 26 = 24 = X; O (15, odd) → 19 = S; R (18, even) → 14 = N; D (4, even) → 0, which is the 26th letter Z; S (19, odd) → 23 = W. So ABORDS is coded as EXSNZW.
+
+Q 57 | ana | Coding & Decoding
+In a certain code, the nth letter of the English alphabet is coded as the (n − 4)th mod 26 letter if n is even and the (n + 4) mod 26 letter if n is odd. The inverse process is used for decoding. Using this information answer the questions 56 to 60.
+Code word for PAIRED is
+(1) LEMNIZ
+(2) LEMOIZ
+(3) LENMIZ
+(4) LEPNIZ
+= 1
+~ P is 16 (even) → 12 = L; A is 1 (odd) → 5 = E; I is 9 (odd) → 13 = M; R is 18 (even) → 14 = N; E is 5 (odd) → 9 = I; D is 4 (even) → 0, i.e. 26 = Z. So PAIRED is coded as LEMNIZ.
+
+Q 58 | ana | Coding & Decoding
+In a certain code, the nth letter of the English alphabet is coded as the (n − 4)th mod 26 letter if n is even and the (n + 4) mod 26 letter if n is odd. The inverse process is used for decoding. Using this information answer the questions 56 to 60.
+JANITOR is coded as
+(1) FEJQPSN
+(2) FEJMQSN
+(3) FEJMPSN
+(4) FEJQPSN
+= 3
+~ J is 10 (even) → 6 = F; A is 1 (odd) → 5 = E; N is 14 (even) → 10 = J; I is 9 (odd) → 13 = M; T is 20 (even) → 16 = P; O is 15 (odd) → 19 = S; R is 18 (even) → 14 = N. So JANITOR becomes FEJMPSN. (Options 1 and 4 are printed identically in the paper; neither is correct.)
+
+Q 59 | ana | Coding & Decoding
+In a certain code, the nth letter of the English alphabet is coded as the (n − 4)th mod 26 letter if n is even and the (n + 4) mod 26 letter if n is odd. The inverse process is used for decoding. Using this information answer the questions 56 to 60.
+Which word is coded as JACKLEG?
+(1) NWYHPAC
+(2) NWYGPAC
+(3) NWGYPAC
+(4) NWYGAPC
+= 2
+~ Code each option and compare, or decode: a code letter came either from an odd letter 4 back or an even letter 4 ahead. J (10) comes from N (14, even). A (1) comes from W (23, odd). C (3) comes from Y (25, odd). K (11) comes from G (7, odd). L (12) comes from P (16, even). E (5) comes from A (1, odd). G (7) comes from C (3, odd). So the word is NWYGPAC.
+
+Q 60 | ana | Coding & Decoding
+In a certain code, the nth letter of the English alphabet is coded as the (n − 4)th mod 26 letter if n is even and the (n + 4) mod 26 letter if n is odd. The inverse process is used for decoding. Using this information answer the questions 56 to 60.
+Which word is coded as WAGONS?
+(1) SWCKOR
+(2) SWCRKO
+(3) SWKCRO
+(4) SWCKRO
+= 4
+~ Decode each letter. W (23) comes from S (19, odd, +4). A (1) comes from W (23, odd, +4 wraps to 27 − 26 = 1). G (7) comes from C (3, odd). O (15) comes from K (11, odd). N (14) comes from R (18, even, −4). S (19) comes from O (15, odd). So the word is SWCKRO; coding SWCKRO back gives WAGONS.
+
+Q 61 | ana | Coding & Decoding
+In a certain code, JNU is written as 101714132106. In the same code PUSA is written as
+(1) 1611210619080126
+(2) 1611210619080162
+(3) 1611210619086201
+(4) 1161216019080126
+= 1
+~ Each letter is written as its position followed by its reverse position (27 − position), using two digits. J = 10 and 17, N = 14 and 13, U = 21 and 06, giving 101714132106. For PUSA: P = 16, 11; U = 21, 06; S = 19, 08; A = 01, 26. Joined together this is 1611210619080126.
+
+Q 62 | ana | Coding & Decoding
+If ROAD is coded as URDG, then EVEREST is coded as
+(1) HYHVHWX
+(2) HYHUHVX
+(3) HYHUHVW
+(4) HYHUHWY
+= 3
+~ Every letter moves 3 places forward: R → U, O → R, A → D, D → G. Applying the same shift to EVEREST: E → H, V → Y, E → H, R → U, E → H, S → V, T → W. So EVEREST is coded as HYHUHVW.
+
+Q 63 | ana | Coding & Decoding
+If PROFIT is coded as MOLCFQ, then the code for EXAMPLE is
+(1) BUXKMIB
+(2) BUXJMIB
+(3) BUXJNIB
+(4) BUXJMHB
+= 2
+~ Every letter moves 3 places back: P → M, R → O, O → L, F → C, I → F, T → Q. For EXAMPLE: E → B, X → U, A → X (wrapping round), M → J, P → M, L → I, E → B. So the code is BUXJMIB.
+
+Q 64 | ana | Coding & Decoding
+If CALCULATOR is coded as ACCLLUTARO, the code for COMPUTER is
+(1) OCPMUTRE
+(2) OCPMTURE
+(3) OCPMTUER
+(4) OCMPTURE
+= 2
+~ The word is split into pairs and each pair is reversed: CA LC UL AT OR → AC CL LU TA RO = ACCLLUTARO. COMPUTER splits as CO MP UT ER, and reversing each pair gives OC PM TU RE = OCPMTURE.
+
+Q 65 | ana | Coding & Decoding
+In a certain code if UNCLE is coded as DMBOT, then the AUNTY is coded as
+(1) ZSOTB
+(2) ZUDVB
+(3) XSMTZ
+(4) XUMVZ
+= 4
+~ Write the word backwards and then shift the letters alternately −1, +1, −1, +1, −1. UNCLE reversed is ELCNU: E → D, L → M, C → B, N → O, U → T gives DMBOT. AUNTY reversed is YTNUA: Y → X, T → U, N → M, U → V, A → Z gives XUMVZ.
+
+Q 66 | ana | Date, Time & Arrangement Problems
+Which day of the week falls on 3rd September 2018?
+(1) Friday
+(2) Saturday
+(3) Sunday
+(4) Monday
+= 4
+~ Use a known date: 1 January 2018 was a Monday. From 1 January to 3 September is 31 + 28 + 31 + 30 + 31 + 30 + 31 + 31 + 2 = 245 days later (2018 is not a leap year). 245 = 35 × 7, so there are no odd days, and 3 September 2018 is also a Monday.
+
+Q 67 | ana | Date, Time & Arrangement Problems
+The small angle between the hours hand and minutes hand in a clock when the time is 4.52 pm is
+(1) 154°
+(2) 166°
+(3) 206°
+(4) 194°
+= 2
+~ Angle = |30H − 5.5M| = |30 × 4 − 5.5 × 52| = |120 − 286| = 166°. Here the hour hand moves 30° per hour and the minute hand gains 5.5° per minute on it. Since 166° is less than 180°, it is already the smaller angle (the reflex angle would be 194°). So the hands are 166° apart at 4:52.
+
+Q 68 | ana | Date, Time & Arrangement Problems
+At what time between 8 and 9 o'clock will the hands of a clock be in the straight line, but not together?
+(1) 12 9/11 min. past 8
+(2) 10 10/11 min. past 8
+(3) 6 5/11 min. past 8
+(4) 9 8/11 min. past 8
+= 2
+~ The hands are in a straight line but opposite when the angle is 180°. At 8:00 the hour hand is 240° ahead. The minute hand gains 5.5° per minute, so it needs to close 240 − 180 = 60°: 60 ÷ 5.5 = 120/11 = 10 10/11 minutes. So at 10 10/11 minutes past 8.
+
+Q 69 | ana | Date, Time & Arrangement Problems
+Pointing to the lady at a bus stop, Lakshmi said "She is the sister of the father of my mother's son". How is the lady related to Lakshmi?
+(1) Mother
+(2) Grandmother
+(3) Aunt
+(4) Cousin
+= 3
+~ Lakshmi's mother's son is Lakshmi's brother. The father of her brother is Lakshmi's own father. The sister of Lakshmi's father is her paternal aunt (atta in Telugu). So the lady is Lakshmi's aunt. Reading such chains from the end and replacing each pair by one relation keeps the working short.
+
+Q 70 | ana | Date, Time & Arrangement Problems
+Reaching the venue of a meeting 20 minutes before 8.50 hours, Anil found himself 30 minutes earlier than the Chairman who came 40 minutes late to the meeting. Then the scheduled time of the meeting is
+(1) 08.00
+(2) 08.05
+(3) 08.10
+(4) 08.20
+= 4
+~ Anil arrived 20 minutes before 8:50, that is at 8:30. The Chairman came 30 minutes after Anil, at 9:00. The Chairman was 40 minutes late, so the meeting was scheduled for 9:00 − 40 minutes = 8:20. Check: Anil at 8:30 is 10 minutes late, and the Chairman at 9:00 is 30 minutes after him.
+
+Q 71 | ana | Date, Time & Arrangement Problems
+Two persons A and B decided to meet at a venue at the scheduled time. After his arrival at 5.15 pm, A found that he came 50 minutes earlier than B, who came 35 minutes late to the meeting. What is the scheduled time of the meeting?
+(1) 5.40 pm
+(2) 5.30 pm
+(3) 5.35 pm
+(4) 6.05 pm
+= 2
+~ A arrived at 5:15 pm and B came 50 minutes later, at 6:05 pm. B was 35 minutes late, so the meeting was scheduled for 6:05 − 0:35 = 5:30 pm. Check: A arrived 15 minutes early (5:15), and B arrived 35 minutes late (6:05), which is 50 minutes after A.
+
+Q 72 | ana | Date, Time & Arrangement Problems
+Three women P, Q, R and three men A, B, C sit at a round table facing the centre. A sits between P and B, C sits between Q and R. Q is not a neighbour of B. Who is between P and C?
+(1) A
+(2) B
+(3) Q
+(4) R
+= 3
+~ Place P, A, B in a row round the table. The remaining three seats take Q, C, R with C in the middle. B's other neighbour cannot be Q, so it must be R, giving the order P, A, B, R, C, Q round the circle. Q then sits next to both C and P, so Q is between P and C.
+
+Q 73 | ana | Date, Time & Arrangement Problems
+If a ① b = a + 2b + 5 and a Ⓣ b = 3a − b + 4, then {(3 ① 4) Ⓣ 5} ① {6 Ⓣ 5} =
+(1) 72
+(2) 86
+(3) 32
+(4) 64
+= 2
+~ Work from the inside. 3 ① 4 = 3 + 8 + 5 = 16. 16 Ⓣ 5 = 48 − 5 + 4 = 47. 6 Ⓣ 5 = 18 − 5 + 4 = 17. Finally 47 ① 17 = 47 + 34 + 5 = 86.
+
+Q 74 | ana | Date, Time & Arrangement Problems
+If the notation * is defined by the relation x* = x² + x + 1, then [(3*)* + (2*)* + 12] / [(3*)* − (2*)*] =
+(1) −1
+(2) 0
+(3) 1
+(4) 2
+= 4
+~ 3* = 9 + 3 + 1 = 13, so (3*)* = 169 + 13 + 1 = 183. 2* = 4 + 2 + 1 = 7, so (2*)* = 49 + 7 + 1 = 57. The value is (183 + 57 + 12)/(183 − 57) = 252/126 = 2.
+
+Q 75 | ana | Date, Time & Arrangement Problems
+If xΔy = xy + x − y, then √{[(3Δ2)Δ(3Δ2)] / [(2Δ3)Δ(2Δ3)]} =
+(1) 7/5
+(2) √(7/5)
+(3) 7/5
+(4) √(5/7)
+= 1
+~ 3Δ2 = 6 + 3 − 2 = 7, and 7Δ7 = 49 + 7 − 7 = 49. 2Δ3 = 6 + 2 − 3 = 5, and 5Δ5 = 25. So the value is √(49/25) = 7/5. The paper prints 7/5 as both option 1 and option 3; TGCHE's key marks option 1.
+
+Q 76 | mat | Arithmetical Ability
+If x + y + z = 0 and a > 0, then a^(x²/yz) · a^(y²/xz) · a^(z²/xy) =
+(1) 1
+(2) a
+(3) a²
+(4) a³
+= 4
+~ Adding the powers: x²/yz + y²/xz + z²/xy = (x³ + y³ + z³)/xyz. When x + y + z = 0, the identity x³ + y³ + z³ = 3xyz holds. So the total power is 3xyz/xyz = 3, and the product is a³.
+
+Q 77 | mat | Arithmetical Ability
+If 3^(x − y) = 27 and 3^(x + y) = 243, then x =
+(1) 0
+(2) 2
+(3) 4
+(4) 6
+= 3
+~ 27 = 3³ and 243 = 3⁵, so x − y = 3 and x + y = 5. Adding the two equations gives 2x = 8, so x = 4 (and y = 1). Check: 3^(4 − 1) = 27 and 3^(4 + 1) = 243, as given.
+
+Q 78 | mat | Arithmetical Ability
+60 Kgs of an alloy A is mixed with 100 Kgs of Alloy B. If alloy A has lead and tin in the ratio 3 : 2 and alloy B has tin and copper in the ratio 1 : 4. Then the amount of tin in the new alloy is (in kgs)
+(1) 36
+(2) 44
+(3) 52
+(4) 60
+= 2
+~ Tin in alloy A = 2/5 × 60 = 24 kg. Tin in alloy B = 1/5 × 100 = 20 kg. Total tin in the new alloy = 24 + 20 = 44 kg. The lead (36 kg) and copper (80 kg) do not matter here; together the new alloy weighs 160 kg.
+
+Q 79 | mat | Arithmetical Ability
+The ratio of passengers travelling in first and third AC in trains between Hyderabad and Vijayawada is 1 : 50 and the ratio between their charges is 3 : 1. The total fare collected on a particular day for these passengers between these stations is Rs.132500, then the amount collected from third AC passengers is (in rupees)
+(1) 118400
+(2) 120500
+(3) 125000
+(4) 126200
+= 3
+~ Money collected is passengers × fare. First AC : third AC = (1 × 3) : (50 × 1) = 3 : 50. Third AC share = 50/53 × 132500 = 50 × 2500 = ₹125000, and first AC brought in the other 3 × 2500 = ₹7500.
+
+Q 80 | mat | Arithmetical Ability
+If √7/(√11 − √5) + √11/(√7 − √5) − √5/(√11 − √7) = x√77 + y√55 + z√35, then 3x + 5y − 9z =
+(1) 4
+(2) 3
+(3) 2
+(4) 1
+= 1
+~ Rationalise each term. √7/(√11 − √5) = √7(√11 + √5)/6 = (√77 + √35)/6. √11/(√7 − √5) = (√77 + √55)/2. √5/(√11 − √7) = (√55 + √35)/4. Collecting: √77 has 1/6 + 1/2 = 2/3; √55 has 1/2 − 1/4 = 1/4; √35 has 1/6 − 1/4 = −1/12. So 3x + 5y − 9z = 2 + 5/4 + 3/4 = 4.
+
+Q 81 | mat | Arithmetical Ability
+If (4 + √15)^(3/2) + (4 − √15)^(3/2) = p√10, then the value of p is
+(1) 4
+(2) 5
+(3) 6
+(4) 7
+= 4
+~ Note that 4 + √15 = ((√10 + √6)/2)², because (10 + 6 + 2√60)/4 = 4 + √15. So (4 ± √15)^(3/2) = ((√10 ± √6)/2)³. Adding the two cubes, only the odd powers of √10 survive: (2/8)[(√10)³ + 3√10 × 6] = (1/4)(10√10 + 18√10) = 7√10. So p = 7.
+
+Q 82 | mat | Arithmetical Ability
+Sum of the digits in the largest 4 digit number exactly divisible by 77 is
+(1) 30
+(2) 32
+(3) 24
+(4) 28
+= 3
+~ The largest 4-digit number is 9999. 9999 ÷ 77 gives quotient 129 and remainder 9999 − 9933 = 66. So the largest multiple of 77 with four digits is 77 × 129 = 9933. Its digit sum is 9 + 9 + 3 + 3 = 24.
+
+Q 83 | mat | Arithmetical Ability
+The digit in the units place of the number (1 × 2 × 3 × … × 183) + 3^183 is
+(1) 7
+(2) 6
+(3) 3
+(4) 1
+= 1
+~ The product 1 × 2 × … × 183 contains 2 and 5, so it ends in 0. Units digits of powers of 3 repeat in the cycle 3, 9, 7, 1. 183 = 4 × 45 + 3, so 3^183 ends in 7. Hence the sum ends in 0 + 7 = 7.
+
+Q 84 | mat | Arithmetical Ability
+Three traffic lights A, B, C at the cross roads on a highway are set to show red signal at 10 am. If they turn to green after 15 secs, 25 secs and 30 secs respectively, when will they show red signal again immediately after 10 am?
+(1) 10h:2m:30s am
+(2) 10h:1m:45s am
+(3) 10h:1m:50s am
+(4) 10h:2m:00 am
+= 1
+~ The lights change together again after the LCM of 15, 25 and 30 seconds. 15 = 3 × 5, 25 = 5², 30 = 2 × 3 × 5, so the LCM is 2 × 3 × 5² = 150 seconds = 2 minutes 30 seconds. They next show red together at 10:02:30 am.
+
+Q 85 | mat | Arithmetical Ability
+What is the least number of square tiles required to pave the floor of a room of dimensions 24 m 78 cm × 22 m 26 cm?
+(1) 3027
+(2) 3127
+(3) 3227
+(4) 2727
+= 2
+~ In centimetres the room is 2478 × 2226. The largest square tile has side HCF(2478, 2226): 2478 − 2226 = 252, 2226 = 8 × 252 + 210, 252 − 210 = 42, and 210 = 5 × 42, so the HCF is 42 cm. Tiles needed = (2478/42) × (2226/42) = 59 × 53 = 3127.
+
+Q 86 | mat | Arithmetical Ability
+If m/n = 14.7̄ (7 recurring), where m, n are positive integers with no common divisors except 1, then 3m + 2n =
+(1) 293
+(2) 417
+(3) 142
+(4) 426
+= 2
+~ 14.777… = 14 + 7/9 = 133/9. 133 = 7 × 19 and 9 = 3², so the fraction is already in lowest terms: m = 133 and n = 9. Then 3m + 2n = 399 + 18 = 417.
+
+Q 87 | mat | Arithmetical Ability
+(1.75 × 1.75 × 1.75 + 1.25 × 1.25 × 1.25) / (1.75 × 1.75 − 1.75 × 1.25 + 1.25 × 1.25) =
+(1) 1
+(2) 2
+(3) 3
+(4) 4
+= 3
+~ With a = 1.75 and b = 1.25, the expression is (a³ + b³)/(a² − ab + b²). Since a³ + b³ = (a + b)(a² − ab + b²), it simplifies to a + b = 1.75 + 1.25 = 3.
+
+Q 88 | mat | Arithmetical Ability
+If P = 2³⁵² · 5⁴¹¹ · 3¹⁵², Q = 2³⁵² · 5⁴¹⁰ · 3¹⁵³, R = 2³⁵⁰ · 5⁴¹² · 3⁴¹⁹ and S = 2³⁵³ · 5⁴⁰⁹ · 3¹⁵⁰, then the ascending order of the numbers P, Q, R and S is
+(1) S, R, P, Q
+(2) S, R, Q, P
+(3) P, Q, S, R
+(4) Q, R, S, P
+= 2
+~ Divide each by the common part 2³⁵⁰ · 5⁴⁰⁹ · 3¹⁵⁰. Then P → 2² · 5² · 3² = 900, Q → 2² · 5 · 3³ = 540, S → 2³ = 8, and R → 5³ · 3^(power − 150). If R's power of 3 were about 150 (R → 125 or 375), the order would be S, R, Q, P, which is TGCHE's key. As printed, R has 3⁴¹⁹, which would make R the largest; this looks like a misprint, and we keep the official answer.
+
+Q 89 | mat | Arithmetical Ability
+Find the decreasing order of the following numbers: a = √17 − 4, b = √6 − 2, c = 8 − √63, d = 6 − √35, e = 5 − √24
+(1) d, c, e, a, b
+(2) c, d, e, a, b
+(3) a, b, e, d, c
+(4) b, a, e, d, c
+= 4
+~ Approximate each: a = 4.123 − 4 = 0.123; b = 2.449 − 2 = 0.449; c = 8 − 7.937 = 0.063; d = 6 − 5.916 = 0.084; e = 5 − 4.899 = 0.101. From largest to smallest: b, a, e, d, c. (Also, for √(n+1) − √n type numbers, the larger the roots, the smaller the difference.)
+
+Q 90 | mat | Arithmetical Ability
+In an election contested by two candidates A and B, 5% of the voters did not vote. The winning candidate B won by 7600 votes majority securing 51% of the votes polled. How many votes were secured by B?
+(1) 190000
+(2) 193800
+(3) 192000
+(4) 191000
+= 2
+~ B got 51% of the votes polled, so A got 49%. The majority of 2% of the polled votes equals 7600, so the votes polled = 7600 × 50 = 380000. B's votes = 51% of 380000 = 193800. (The 5% who did not vote do not affect this.)
+
+Q 91 | mat | Arithmetical Ability
+Ratio of incomes of Praveen in the years 2019 and 2020 is 5 : 7. In 2019, he has spent 45% of his income and saved Rs.4510. If he spends 70% of his income in 2020, then his savings in 2020 (in rupees) is
+(1) 3244
+(2) 3324
+(3) 3444
+(4) 3464
+= 3
+~ In 2019 he saved 55% of his income, so income = 4510 ÷ 0.55 = ₹8200. Income in 2020 = 8200 × 7/5 = ₹11480. Spending 70% leaves 30% as savings: 0.3 × 11480 = ₹3444. Note that the savings fall even though the income rose, because he now spends a larger share.
+
+Q 92 | mat | Arithmetical Ability
+A wholesaler sells 50 articles at the marked price of 40 articles to the retailer. The retailer, in turn, sells them at the marked price of the article. Find the gain or loss percent of the retailer.
+(1) 25
+(2) 30
+(3) 25
+(4) 30
+= 1
+~ Let the marked price be ₹1 per article. The retailer pays ₹40 for 50 articles and sells them for ₹50, a gain of ₹10 on ₹40 = 25% gain. The paper prints 25 and 30 twice each (probably gain and loss versions with the words missing); TGCHE's key marks option 1.
+
+Q 93 | mat | Arithmetical Ability
+An article was sold at a loss of 10%. If it was sold for Rs.140 more, there would have been a profit of 4%. Then the cost price of the article (in rupees) is
+(1) 1140
+(2) 860
+(3) 800
+(4) 1000
+= 4
+~ Moving from a 10% loss to a 4% profit is a change of 14% of the cost price. So 14% of CP = ₹140, which gives CP = 140 × 100/14 = ₹1000. Check: sold at ₹900, and ₹1040 would give a 4% profit.
+
+Q 94 | mat | Arithmetical Ability
+Three persons A, B and C start a partnership business where A invested 4/5 of the total capital of B and C together and B invested one third of the total capital of C and A. If the annual profit is Rs.36 lakhs, then the share of C in lakhs of rupees is
+(1) 9
+(2) 11
+(3) 13
+(4) 15
+= 2
+~ Let the total capital be T. A = 4/5 (T − A) gives 9A = 4T, so A = 4T/9. B = 1/3 (T − B) gives 4B = T, so B = T/4. C = T − 4T/9 − T/4 = 11T/36. Profit is shared in the ratio of capital, so C gets 11/36 × 36 = ₹11 lakh.
+
+Q 95 | mat | Arithmetical Ability
+Three persons A, B and C start a partnership by investing 20 lakhs, 30 lakhs and 40 lakhs respectively. After one year A withdrew his money and exited the partnership but B and C continued for one more year. If the profit at the end of 2 year period is 32 lakhs, then the share of the profit of A (in lakhs) is
+(1) 6
+(2) 5
+(3) 4
+(4) 3
+= 3
+~ Profit is shared by capital × time. A: 20 × 1 = 20; B: 30 × 2 = 60; C: 40 × 2 = 80. The ratio is 20 : 60 : 80 = 1 : 3 : 4, total 8 parts. A's share = 1/8 × 32 = ₹4 lakh.
+
+Q 96 | mat | Arithmetical Ability
+Three taps P, Q and R can fill a cistern in 10 minutes, 15 minutes and 18 minutes respectively. The cistern being empty, all the three taps are kept open and after 3 minutes the tap R is closed. In how many minutes more will the cistern be full?
+(1) 1
+(2) 2
+(3) 3
+(4) 4
+= 2
+~ Together the taps fill 1/10 + 1/15 + 1/18 = (9 + 6 + 5)/90 = 2/9 per minute. In 3 minutes they fill 2/3 of the cistern. P and Q together fill 1/10 + 1/15 = 1/6 per minute, so the remaining 1/3 takes (1/3) ÷ (1/6) = 2 more minutes.
+
+Q 97 | mat | Arithmetical Ability
+Two pipes A and B can fill an empty tank in 16 hours and 12 hours respectively. The pipes are used alternately for each one hour starting with pipe A at 9 am. Then the time at which tank is filled is
+(1) 7.30 pm
+(2) 9.15 pm
+(3) 10.45 pm
+(4) 11.30 pm
+= 3
+~ In each 2-hour cycle A and B fill 1/16 + 1/12 = 7/48. After 6 cycles (12 hours, at 9 pm) 42/48 is full and 6/48 remains. A then works one hour (9–10 pm) and fills 3/48, leaving 3/48. B fills 4/48 per hour, so it needs 3/4 hour = 45 minutes. The tank is full at 10:45 pm.
+
+Q 98 | mat | Arithmetical Ability
+Praveen travels in his car from city A to city B at a speed for 60 kmph and returns from B to A at a speed of 40 kmph. If the total time of the round trip travel takes 10 hours, what is the distance between the cities A and B (in kms)?
+(1) 240
+(2) 280
+(3) 320
+(4) 360
+= 1
+~ Let the distance be d km. Time going = d/60 and time returning = d/40. So d/60 + d/40 = 10, i.e. (2d + 3d)/120 = 10, which gives 5d = 1200 and d = 240 km. Check: 4 hours + 6 hours = 10 hours.
+
+Q 99 | mat | Arithmetical Ability
+Anitha drove a car from a point X, 10 kms to East, 24 kms North and 17 kms to West to reach a point Y. Find the linear distance between X and Y (in kms).
+(1) 22
+(2) 25
+(3) 28
+(4) 30
+= 2
+~ East 10 km then West 17 km leaves her 7 km West of X; she is also 24 km North. The straight-line distance is the hypotenuse of a right triangle: √(7² + 24²) = √(49 + 576) = √625 = 25 km (the 7–24–25 triple).
+
+Q 100 | mat | Arithmetical Ability
+Two persons A and B can complete a piece of work in 16, 24 days respectively. A started the work alone. After few days B joined him and the work is finished in a total of 12 days. After how many days did B join with A?
+(1) 3
+(2) 4
+(3) 6
+(4) 8
+= 3
+~ A worked all 12 days and did 12/16 = 3/4 of the work. B did the remaining 1/4, which at 1/24 per day takes 6 days. So B worked the last 6 days, joining after 12 − 6 = 6 days.
+
+Q 101 | mat | Arithmetical Ability
+Working 6 hours a day 15 men can complete a road work in 24 days. In addition to 15 men some more men are employed and all of them work 8 hours a day can complete the same work in 15 days. Then the number of additional men employed is
+(1) 6
+(2) 5
+(3) 4
+(4) 3
+= 4
+~ Measure the work in man-hours. The road needs 15 × 6 × 24 = 2160 man-hours. If x men in all work 8 hours a day for 15 days, then x × 8 × 15 = 120x = 2160, so x = 18 men. Since 15 men were already working, the number of additional men employed is 18 − 15 = 3.
+
+Q 102 | mat | Arithmetical Ability
+The dimensions of a rectangular garden are 80m × 60m. There are two paths of the width 10m in the middle of the garden one parallel to the length and the other parallel to the breadth. Excluding the paths, what is the area of the rest of the garden in square meters?
+(1) 3500
+(2) 3600
+(3) 4000
+(4) 4200
+= 1
+~ Garden area = 80 × 60 = 4800 sq.m. The path parallel to the length has area 80 × 10 = 800 sq.m and the one parallel to the breadth has area 60 × 10 = 600 sq.m, but the 10 × 10 = 100 sq.m square where they cross is counted twice. Path area = 800 + 600 − 100 = 1300 sq.m. Remaining garden = 4800 − 1300 = 3500 sq.m.
+
+Q 103 | mat | Arithmetical Ability
+If the diagonal of a square is √72 cm, then its area, in sq.cm., is
+(1) 25
+(2) 36
+(3) 49
+(4) 64
+= 2
+~ For a square with diagonal d, the area is d²/2 (because d = a√2, so a² = d²/2). Here d² = 72, so the area is 72 ÷ 2 = 36 sq.cm. Check: side = 6 cm and 6√2 = √72.
+
+Q 104 | mat | Arithmetical Ability
+The inner measurements of the length, the breadth and the depth of a rectangular tank in meters are 37⅓, 12, 8 respectively. If 1 cubic meter of water weighs 1000 kg, what will be the weight of the water in the tank when it is full (in 1000 kgs)?
+(1) 3284
+(2) 2484
+(3) 3584
+(4) 3684
+= 3
+~ Volume = 37⅓ × 12 × 8 = (112/3) × 96 = 112 × 32 = 3584 cubic metres. Each cubic metre of water weighs 1000 kg, so the full tank holds 3584 × 1000 kg, that is 3584 in units of 1000 kg.
+
+Q 105 | mat | Arithmetical Ability
+The inner dimensions of a closed box are 35 cm, 75 cm and 115 cm. The thickness of the wood of which the box is made is 2.5 cm. The total volume of the wood, in cm³, is
+(1) 82125
+(2) 81225
+(3) 62125
+(4) 72125
+= 1
+~ A closed box has wood on both sides of every dimension, so each outer dimension is 2 × 2.5 = 5 cm more: 40, 80 and 120 cm. Outer volume = 40 × 80 × 120 = 384000 cm³. Inner volume = 35 × 75 × 115 = 301875 cm³. Volume of wood = 384000 − 301875 = 82125 cm³.
+
+Q 106 | mat | Arithmetical Ability
+The area of four walls of a room is 128 sq.m. and the length of the room is equal to its width and the height is 4 m. If the cost of tiling the floor is Rs.100 per sq.m., then the cost of tiling the floor, in rupees, is
+(1) 6400
+(2) 4800
+(3) 4200
+(4) 3600
+= 1
+~ Area of four walls = 2(l + b) × h. With l = b and h = 4, this is 2 × 2l × 4 = 16l = 128, so l = 8 m. The floor is 8 × 8 = 64 sq.m, and tiling at Rs.100 per sq.m costs 64 × 100 = Rs.6400.
+
+Q 107 | mat | Arithmetical Ability
+The base and attitude of a parallelogram are in the ratio 3 : 2 and its area is 216 sq.cm. Then the length of the altitude, in cm, is
+(1) 9
+(2) 15
+(3) 12
+(4) 18
+= 3
+~ Let the base be 3k and the altitude 2k ("attitude" in the paper means altitude). Area of a parallelogram = base × altitude = 6k² = 216, so k² = 36 and k = 6. The altitude is 2 × 6 = 12 cm (and the base 18 cm).
+
+Q 108 | mat | Arithmetical Ability
+If the perimeter of a semicircle 144 cm, then its area, in sq.cm., is
+(1) 1332
+(2) 1232
+(3) 1322
+(4) 1242
+= 2
+~ Perimeter of a semicircle = πr + 2r = r(22/7 + 2) = 36r/7. Setting 36r/7 = 144 gives r = 28 cm. Area = ½πr² = ½ × 22/7 × 28 × 28 = 11 × 4 × 28 = 1232 sq.cm.
+
+Q 109 | mat | Arithmetical Ability
+If a₁, a₂, a₃, a₄, a₅, a₆, a₇ are the remainders respectively when each of the numbers 5², 6², 7², 8², 9², 10², 11² is divided by 15, then greatest integer among a₁, a₂, a₃, a₄, a₅, a₆, a₇ is
+(1) 4
+(2) 6
+(3) 8
+(4) 10
+= 4
+~ Divide each square by 15: 25 → 10, 36 → 6, 49 → 4, 64 → 4, 81 → 6, 100 → 10, 121 → 1. The remainders are 10, 6, 4, 4, 6, 10, 1, and the greatest of them is 10.
+
+Q 110 | mat | Arithmetical Ability
+The remainder when 2⁵⁰ is divided by 5 is
+(1) 4
+(2) 1
+(3) 2
+(4) 3
+= 1
+~ 2² = 4 ≡ −1 (mod 5). So 2⁵⁰ = (2²)²⁵ ≡ (−1)²⁵ = −1 ≡ 4 (mod 5). Another way: the last digits of powers of 2 repeat 2, 4, 8, 6 every 4 steps; 50 leaves remainder 2 on division by 4, so 2⁵⁰ ends in 4, and the remainder on division by 5 is 4.
+
+Q 111 | mat | Algebraical & Geometrical Ability
+Set A has m elements and set B has n elements. If the number of elements in the power set of A is 48 more than the number of elements in the power set of B, then m + n =
+(1) 10
+(2) 9
+(3) 8
+(4) 6
+= 1
+~ The power set of a set with m elements has 2ᵐ elements. So 2ᵐ − 2ⁿ = 48. Writing 2ⁿ(2ᵐ⁻ⁿ − 1) = 48 = 16 × 3 gives 2ⁿ = 16 and 2ᵐ⁻ⁿ − 1 = 3, so n = 4 and m = 6 (64 − 16 = 48). Hence m + n = 10.
+
+Q 112 | mat | Algebraical & Geometrical Ability
+If A = {1, 2, 3, 4, 5, 6, 7}, then the number of subsets of A containing only odd integers is
+(1) 32
+(2) 8
+(3) 16
+(4) 24
+= 3
+~ The odd integers in A are 1, 3, 5 and 7, four elements. Every subset made only of odd numbers is a subset of {1, 3, 5, 7}, and that set has 2⁴ = 16 subsets. TGCHE's answer 16 counts the empty set as well; if the empty set were left out the count would be 15, which is not an option.
+
+Q 113 | mat | Algebraical & Geometrical Ability
+Given that one of the zeroes of the cubic polynomial ax³ + bx² + cx + d is zero, the product of the other two zeroes is
+(1) −c/a
+(2) c/a
+(3) 0
+(4) −b/a
+= 2
+~ If 0 is a zero, then d = 0 and the polynomial is x(ax² + bx + c). The other two zeroes are the roots of ax² + bx + c = 0, whose product is c/a. (Equivalently, with zeroes 0, β, γ, the sum of products two at a time is 0·β + 0·γ + βγ = c/a.)
+
+Q 114 | mat | Algebraical & Geometrical Ability
+If α, β are the roots of x² − 5x + 6 = 0, then the quadratic equation whose roots are α² + β and β² + α is
+(1) x² − 18x + 77 = 0
+(2) x² − 15x + 63 = 0
+(3) x² + 18x − 77 = 0
+(4) x² − 32x − 247 = 0
+= 1
+~ x² − 5x + 6 = (x − 2)(x − 3), so α = 2, β = 3. The new roots are α² + β = 4 + 3 = 7 and β² + α = 9 + 2 = 11 (swapping α and β gives the same pair). Sum = 18, product = 77, so the equation is x² − 18x + 77 = 0.
+
+Q 115 | mat | Algebraical & Geometrical Ability
+Let a ≠ 0 and p(x) be a polynomial of degree greater than 3. If p(x) leaves remainders a and −a when divided by x + a and x − a respectively, then the remainder when p(x) is divided by x² − a² is
+(1) −2x
+(2) −x
+(3) x
+(4) 2x
+= 2
+~ The remainder on division by the quadratic x² − a² is linear, say rx + s. By the remainder theorem, p(−a) = a and p(a) = −a, so −ra + s = a and ra + s = −a. Adding gives s = 0; then ra = −a gives r = −1. The remainder is −x.
+
+Q 116 | mat | Algebraical & Geometrical Ability
+If x² − 3x + 2 divides 2x⁴ − 5x³ + 2x² + ax + b, then 10a + 24b =
+(1) 3
+(2) 1
+(3) 28
+(4) 38
+= 4
+~ x² − 3x + 2 = (x − 1)(x − 2), so x = 1 and x = 2 must be zeros of the quartic. x = 1: 2 − 5 + 2 + a + b = 0, so a + b = 1. x = 2: 32 − 40 + 8 + 2a + b = 0, so 2a + b = 0. Subtracting, a = −1 and b = 2. Then 10a + 24b = −10 + 48 = 38.
+
+Q 117 | mat | Algebraical & Geometrical Ability
+2/3 of Mr A's present age is equal to 4/3 of Mr B's present age. Six years ago, the age of Mr.A is equal to the age of Mr.B after 5 years. Then the greatest common divisor of the ages of Mr.A and Mr.B. (as numbers) is
+(1) 9
+(2) 10
+(3) 11
+(4) 12
+= 3
+~ From (2/3)A = (4/3)B we get A = 2B. "Six years ago A's age equals B's age after 5 years" gives A − 6 = B + 5. Substituting, 2B − 6 = B + 5, so B = 11 and A = 22. The greatest common divisor of 22 and 11 is 11.
+
+Q 118 | mat | Algebraical & Geometrical Ability
+In a triangle ABC, ∠A, ∠B and ∠C are respectively (2x + y)°, x° and (2y)° and ∠C is 30° more than ∠B then ΔABC is a
+(1) Equilateral triangle
+(2) Right angled triangle
+(3) Isosceles triangle
+(4) Scalene triangle
+= 2
+~ Angle sum: (2x + y) + x + 2y = 3x + 3y = 180, so x + y = 60. Also ∠C = ∠B + 30: 2y = x + 30. Putting x = 60 − y gives 2y = 90 − y, so y = 30 and x = 30. The angles are ∠A = 90°, ∠B = 30°, ∠C = 60°, so the triangle is right angled.
+
+Q 119 | mat | Algebraical & Geometrical Ability
+If one root of the equation x² − x + k = 0 (k is an integer) is the square of the other, then k =
+(1) −1
+(2) 1
+(3) 2
+(4) −2
+= 1
+~ TGCHE's answer is −1. Let the roots be r and r². Then r + r² = 1 and k = r³. From r² = 1 − r, r³ = r − r² = 2r − 1, and r = (−1 ± √5)/2, which gives k = −2 ± √5, not an integer. So strictly no option fits; the question appears to be faulty, but we keep TGCHE's key (−1).
+
+Q 120 | mat | Algebraical & Geometrical Ability
+The sum of the first 10 terms of an arithmetic progression is 120 and the sum of the next 10 terms is 320. Then the fifth term of that arithmetic progression is
+(1) 19
+(2) 17
+(3) 11
+(4) 15
+= 3
+~ S₁₀ = 5(2a + 9d) = 120, so 2a + 9d = 24. The first 20 terms add to 120 + 320 = 440, so S₂₀ = 10(2a + 19d) = 440 and 2a + 19d = 44. Subtracting, 10d = 20, d = 2, and then a = 3. The fifth term is a + 4d = 3 + 8 = 11.
+
+Q 121 | mat | Algebraical & Geometrical Ability
+The sum of an infinite number of terms of a geometric progression is 23 and the sum of its squares is 69. What is the common ratio of that geometric progression?
+(1) 2/3
+(2) 1/3
+(3) 10/13
+(4) 13/23
+= 3
+~ a/(1 − r) = 23 and the squares form a GP with first term a² and ratio r², so a²/(1 − r²) = 69. Dividing the second by the first gives a/(1 + r) = 3. So a = 23(1 − r) = 3(1 + r), giving 23 − 23r = 3 + 3r, 26r = 20 and r = 10/13.
+
+Q 122 | mat | Algebraical & Geometrical Ability
+In triangle ABC, ∠B = 60°, then (sin A + sin C)/cos((A − C)/2) =
+(1) 2√3
+(2) √3/2
+(3) 1/√3
+(4) √3
+= 4
+~ sin A + sin C = 2 sin((A + C)/2) cos((A − C)/2). Since ∠B = 60°, A + C = 120° and (A + C)/2 = 60°. So the expression = 2 sin 60° = 2 × √3/2 = √3.
+
+Q 123 | mat | Algebraical & Geometrical Ability
+sin 90° + cos 180° + tan 60° + cosec 30° =
+(1) √3/2 + √3 + 2
+(2) √3 + 2
+(3) 1/√3 + √3 + 2
+(4) 4 + √3
+= 2
+~ sin 90° = 1, cos 180° = −1, tan 60° = √3 and cosec 30° = 2. The sum is 1 − 1 + √3 + 2 = √3 + 2.
+
+Q 124 | mat | Algebraical & Geometrical Ability
+√(sin⁴x + 4cos²x) − √(cos⁴x + 4sin²x) =
+(1) 1
+(2) cos 2x
+(3) 2 cos x
+(4) 5
+= 2
+~ sin⁴x + 4cos²x = sin⁴x + 4 − 4sin²x = (2 − sin²x)², so the first root is 2 − sin²x (positive). Similarly cos⁴x + 4sin²x = (2 − cos²x)², so the second root is 2 − cos²x. The difference is (2 − sin²x) − (2 − cos²x) = cos²x − sin²x = cos 2x.
+
+Q 125 | mat | Algebraical & Geometrical Ability
+For any angle A, 3(sin⁴A + cos⁴A) − 2(sin⁶A + cos⁶A) =
+(1) 1
+(2) −1
+(3) 2
+(4) −2
+= 1
+~ Let p = sin²A cos²A. Then sin⁴A + cos⁴A = (sin²A + cos²A)² − 2p = 1 − 2p, and sin⁶A + cos⁶A = (sin²A + cos²A)³ − 3p(sin²A + cos²A) = 1 − 3p. The expression is 3(1 − 2p) − 2(1 − 3p) = 3 − 6p − 2 + 6p = 1.
+
+Q 126 | mat | Algebraical & Geometrical Ability
+The angles of elevation of the top of a tower and the top of a flag post on the tower from a point on the ground 100 m from the foot of the tower are respectively 30° and 60°. Then the length of the flag post, in meters, is
+(1) 100√3
+(2) 200/√3
+(3) 200√3
+(4) 100/√3
+= 2
+~ Height of the tower = 100 tan 30° = 100/√3 m. Height of the top of the flag post = 100 tan 60° = 100√3 m. Length of the flag post = 100√3 − 100/√3 = (300 − 100)/√3 = 200/√3 m.
+
+Q 127 | mat | Algebraical & Geometrical Ability
+The perimeter of a triangle with vertices (0, 4), (0, 0) and (3, 0) is
+(1) 5
+(2) 12
+(3) 11
+(4) 7 + √5
+= 2
+~ The sides along the axes are 4 (from (0, 0) to (0, 4)) and 3 (from (0, 0) to (3, 0)). The third side, from (0, 4) to (3, 0), is √(3² + 4²) = 5. Perimeter = 3 + 4 + 5 = 12.
+
+Q 128 | mat | Algebraical & Geometrical Ability
+Let ABC be a triangle with AB = 3 cm, BC = 4 cm, CA = 5 cm and D be the mid point of BC. Then AD² =
+(1) 11
+(2) 12
+(3) 13
+(4) 14
+= 3
+~ Since 3² + 4² = 5², the triangle is right-angled at B. D is the midpoint of BC, so BD = 2 cm. In right triangle ABD, AD² = AB² + BD² = 9 + 4 = 13. (The median formula AD² = (2AB² + 2AC² − BC²)/4 = (18 + 50 − 16)/4 = 13 agrees.)
+
+Q 129 | mat | Algebraical & Geometrical Ability
+The area of a trapezium is 312 sq.m. The perpendicular distance between its parallel sides is 24m and the difference between the lengths of the parallel sides is 8 meters. The lengths of parallel sides of that trapezium are (in meters)
+(1) 12, 18
+(2) 11, 17
+(3) 9, 17
+(4) 8, 17
+= 3
+~ Area = ½ × (sum of parallel sides) × height, so ½ × (a + b) × 24 = 312, giving a + b = 26. With b − a = 8, we get b = 17 and a = 9. The parallel sides are 9 m and 17 m.
+
+Q 130 | mat | Algebraical & Geometrical Ability
+ABCD is a quadrilateral with diagonal AC = 8 cm, DF and BE are perpendiculars drawn from D and B on AC. If BE = 4 cm and area of ABCD is 20 sq.cm., then DF (in cm) is
+(1) 1
+(2) 2
+(3) 3
+(4) 4
+= 1
+~ The diagonal AC splits the quadrilateral into triangles ABC and ADC with heights BE and DF on the common base AC. Area = ½ × AC × (BE + DF) = ½ × 8 × (4 + DF) = 20, so 4 + DF = 5 and DF = 1 cm.
+
+Q 131 | mat | Algebraical & Geometrical Ability
+In the given figure, AT is a tangent to the circle with centre O, such that OT = 4cm and ∠OTA = 30°. Then AT (in cm) is equal to
+! img/tgicet25s2-q131.png
+(1) 4
+(2) 2
+(3) 2√3
+(4) 4√3
+= 3
+~ The radius OA is perpendicular to the tangent AT at the point of contact A, so triangle OAT is right-angled at A with hypotenuse OT = 4 cm. Then AT = OT cos 30° = 4 × √3/2 = 2√3 cm (and OA = OT sin 30° = 2 cm).
+
+Q 132 | mat | Algebraical & Geometrical Ability
+If the area of a circle is 144π cm² and if an arc AB of the circle subtends an angle π/3 at the centre C of the circle, then the perimeter of the sector ABC of the circle, in cm, is
+(1) 12 + π
+(2) 12 + 2π
+(3) 24 + π
+(4) 24 + 4π
+= 4
+~ πr² = 144π gives r = 12 cm. Arc length = rθ = 12 × π/3 = 4π cm. The perimeter of the sector is the two radii plus the arc: 12 + 12 + 4π = 24 + 4π cm.
+
+Q 133 | mat | Algebraical & Geometrical Ability
+If the points (5, k), (5/2, 4), (0, 6) are collinear, then the value of k =
+(1) 6
+(2) 2
+(3) 3
+(4) 4
+= 2
+~ Slope from (0, 6) to (5/2, 4) is (4 − 6)/(5/2 − 0) = −2 ÷ 5/2 = −4/5. The line is y = 6 − (4/5)x. At x = 5, y = 6 − 4 = 2, so k = 2. (Also, (5/2, 4) is the midpoint of (0, 6) and (5, 2).)
+
+Q 134 | mat | Algebraical & Geometrical Ability
+The equation of the straight line dividing the line segment joining the points (1, 1) and (2, 4) in the ratio 2 : 3 internally and having slope 10 is
+(1) 50x − 5y − 59 = 0
+(2) 20x − 2y − 59 = 0
+(3) 10x − y − 29 = 0
+(4) 40x − 4y − 39 = 0
+= 1
+~ The point dividing (1, 1) and (2, 4) internally in the ratio 2 : 3 is ((2×2 + 3×1)/5, (2×4 + 3×1)/5) = (7/5, 11/5). The line through it with slope 10 is y − 11/5 = 10(x − 7/5). Multiplying by 5: 5y − 11 = 50x − 70, that is 50x − 5y − 59 = 0.
+
+Q 135 | mat | Algebraical & Geometrical Ability
+If line meets the coordinate axes in A(−7, 0) and B(0, 8), then the slope of the line which is perpendicular to AB is
+(1) 7/8
+(2) −7/8
+(3) 8/7
+(4) −8/7
+= 2
+~ Slope of AB = (8 − 0)/(0 − (−7)) = 8/7. A perpendicular line has slope equal to the negative reciprocal, −7/8 (product of slopes = −1).
+
+Q 136 | mat | Algebraical & Geometrical Ability
+The equation of a line which is parallel to the line passing through the points (−3, 2) and (5, −4) and passing through the origin is
+(1) 3x + 4y = 0
+(2) 3x − 4y = 0
+(3) 4x − 3y = 0
+(4) 4x + 3y = 0
+= 1
+~ Slope through (−3, 2) and (5, −4) = (−4 − 2)/(5 + 3) = −6/8 = −3/4. A parallel line through the origin is y = −(3/4)x, that is 4y = −3x, or 3x + 4y = 0.
+
+Q 137 | mat | Algebraical & Geometrical Ability
+The equation of a straight line passing through (1, 1) and which makes an angle 2π/3 with the positive direction of X-axis is
+(1) √3x − y = √3 − 1
+(2) √3x + y = √3 + 1
+(3) 2x − y − 1 = 0
+(4) x + y − 2 = 0
+= 2
+~ Slope = tan(2π/3) = tan 120° = −√3. The line through (1, 1) is y − 1 = −√3(x − 1), so y − 1 = −√3x + √3, which rearranges to √3x + y = √3 + 1.
+
+Q 138 | mat | Algebraical & Geometrical Ability
+The equation of the straight line which makes an intercept of 4 units on the positive side of the Y-axis and is inclined at an angle θ to X-axis where tan θ = 3/4 is
+(1) 4y − 3x − 16 = 0
+(2) 3x − 4y − 16 = 0
+(3) 3x + 4y + 4 = 0
+(4) 4x + 3y + 4 = 0
+= 1
+~ The slope is m = tan θ = 3/4 and the y-intercept is c = 4. Using y = mx + c: y = (3/4)x + 4. Multiplying by 4: 4y = 3x + 16, that is 4y − 3x − 16 = 0.
+
+Q 139 | mat | Algebraical & Geometrical Ability
+The X-intercept of the line 2x + 3y + 7 = 0 is
+(1) 7/2
+(2) −7/2
+(3) 2/7
+(4) −7/3
+= 2
+~ The X-intercept is where the line meets the X-axis, so put y = 0: 2x + 7 = 0, giving x = −7/2. (Putting x = 0 would give the Y-intercept −7/3, which is option 4.)
+
+Q 140 | mat | Algebraical & Geometrical Ability
+The equation of the straight line passing through the point (4, 5) with the slope −2 is
+(1) 2x + y + 13 = 0
+(2) 2x + y − 9 = 0
+(3) 2y + x − 9 = 0
+(4) 2x + y − 13 = 0
+= 4
+~ Point-slope form: y − 5 = −2(x − 4), so y − 5 = −2x + 8, which gives 2x + y − 13 = 0. Check: 2(4) + 5 − 13 = 0, so (4, 5) lies on it.
+
+Q 141 | mat | Statistical Ability
+The average age of 120 students in a class is 16 years. 60% of students are girls and the rest are boys. If the ratio of the average ages of girls and boys is 6 : 7, then the average age (in years) of the girls is
+(1) 13
+(2) 15½
+(3) 16
+(4) 15
+= 4
+~ Girls = 60% of 120 = 72, boys = 48. Let the average ages be 6k and 7k. Total age = 72 × 6k + 48 × 7k = 432k + 336k = 768k, and this equals 120 × 16 = 1920. So k = 2.5, and the girls' average age is 6 × 2.5 = 15 years (boys 17.5 years).
+
+Q 142 | mat | Statistical Ability
+The salaries of 10 workers in a factory are given below. Then the mean salary of the workers in the factory (in rupees) is
+Salary (in rupees): 15000, 20000, 30000, 45000, 60000
+No. of workers: 2, 2, 3, 2, 1
+(1) 25000
+(2) 35000
+(3) 31000
+(4) 28000
+= 3
+~ Total salary = 15000×2 + 20000×2 + 30000×3 + 45000×2 + 60000×1 = 30000 + 40000 + 90000 + 90000 + 60000 = 310000 rupees. There are 10 workers, so the mean salary is 310000 ÷ 10 = Rs.31000.
+
+Q 143 | mat | Statistical Ability
+If the mean of the set of 10 observations x₁, x₂, …, x₁₀ is 20, then the mean of x₁ + 4, x₂ + 8, x₃ + 12, …, x₁₀ + 40 is
+(1) 34
+(2) 38
+(3) 40
+(4) 42
+= 4
+~ The sum of the original observations is 10 × 20 = 200. The amounts added are 4, 8, …, 40 = 4(1 + 2 + … + 10) = 4 × 55 = 220. New sum = 200 + 220 = 420, so the new mean is 420 ÷ 10 = 42.
+
+Q 144 | mat | Statistical Ability
+What is the median of the following frequency distribution?
+Class: 10–20, 20–30, 30–40, 40–50, 50–60, 60–70
+Frequency: 18, 32, 43, 55, 39, 13
+(1) 44 3/11
+(2) 43 3/11
+(3) 42 3/11
+(4) 41 3/11
+= 4
+~ N = 200, so N/2 = 100. Cumulative frequencies: 18, 50, 93, 148, … The 100th value lies in 40–50. Median = L + ((N/2 − cf)/f) × h = 40 + ((100 − 93)/55) × 10 = 40 + 70/55 = 40 + 14/11 = 41 3/11.
+
+Q 145 | mat | Statistical Ability
+What is the median of the following observations?
+8, 12, 11, 2, 4, 5, 10, 9, 10, 7, 8, 9
+(1) 8
+(2) 11.5
+(3) 13.5
+(4) 14
+= 1
+~ TGCHE's answer is 8. In order the 12 values are 2, 4, 5, 7, 8, 8, 9, 9, 10, 10, 11, 12. With an even count the median is the average of the 6th and 7th values, (8 + 9)/2 = 8.5, which is not an option; 8 is the 6th value and the only option close to it, so we keep TGCHE's key.
+
+Q 146 | mat | Statistical Ability
+The mode of the following distribution of the marks obtained by the students in an examination is
+Marks obtained: 0–20, 20–40, 40–60, 60–80, 80–100
+No. of students: 15, 18, 21, 29, 17
+(1) 58
+(2) 68
+(3) 53
+(4) 78
+= 2
+~ The highest frequency, 29, is in the class 60–80, so it is the modal class: L = 60, f₁ = 29, f₀ = 21, f₂ = 17, h = 20. Mode = L + ((f₁ − f₀)/(2f₁ − f₀ − f₂)) × h = 60 + (8/(58 − 38)) × 20 = 60 + 8 = 68.
+
+Q 147 | mat | Statistical Ability
+The mode of the distribution whose mean 25 and the median 24 is
+(1) 26
+(2) 27
+(3) 28
+(4) 29
+= 3
+~ TGCHE's answer is 28. The usual empirical relation is Mode = 3 Median − 2 Mean = 3 × 24 − 2 × 25 = 72 − 50 = 22, which is not among the options; 28 would come out only with different data (for example median 26 and mean 25). The question seems faulty, but we keep TGCHE's key.
+
+Q 148 | mat | Statistical Ability
+If a number is selected from the first 25 natural numbers, then the probability that it is not a prime number is
+(1) 9/25
+(2) 16/25
+(3) 3/5
+(4) 11/25
+= 2
+~ The primes from 1 to 25 are 2, 3, 5, 7, 11, 13, 17, 19 and 23, nine numbers. So 25 − 9 = 16 numbers are not prime (1 is not a prime), and the probability is 16/25.
+
+Q 149 | mat | Statistical Ability
+10 students are standing in a row. If two out of them are chosen at random, then the probability that the chosen two students are adjacent to each other is
+(1) 4/5
+(2) 1/5
+(3) 3/5
+(4) 2/5
+= 2
+~ The number of ways to choose 2 of the 10 students is ¹⁰C₂ = 45. In a row of 10 there are 9 adjacent pairs (positions 1–2, 2–3, …, 9–10). The probability is 9/45 = 1/5.
+
+Q 150 | mat | Statistical Ability
+If three fair dice are thrown simultaneously, then the probability of getting sum 15 is
+(1) 5/108
+(2) 2/27
+(3) 3/216
+(4) 5/72
+= 1
+~ There are 6³ = 216 outcomes. Sum 15 comes from (6, 6, 3) in 3 orders, (6, 5, 4) in 6 orders and (5, 5, 5) in 1 way, a total of 10 outcomes. Probability = 10/216 = 5/108.
+
+Q 151 | com | Vocabulary
+His handwriting is legible. (The underlined word "legible" means)
+(1) readable
+(2) vague
+(3) unreadable
+(4) ambiguous
+= 1
+~ "Legible" means clear enough to be read easily, so legible handwriting is handwriting you can read without difficulty. "Readable" has the same meaning. "Unreadable" is the opposite (illegible). "Vague" means not clear in meaning and "ambiguous" means open to more than one interpretation; both describe meaning, not how easy the letters are to read. So the answer is readable.
+
+Q 152 | com | Vocabulary
+He is known to have acquired wealth through dubious means. (The underlined word "dubious" means)
+(1) careful
+(2) trustworthy
+(3) lawful
+(4) doubtful
+= 4
+~ "Dubious" means not to be relied on, suspect or of questionable honesty, so wealth acquired through dubious means is wealth gained in a doubtful, possibly dishonest way. "Doubtful" is the closest meaning. "Trustworthy" and "lawful" are nearly the opposite, and "careful" has nothing to do with honesty or suspicion. So the answer is doubtful.
+
+Q 153 | com | Vocabulary
+The matter has to be approached in a discreet manner. (The underlined word "discreet" means)
+(1) interesting
+(2) powerful
+(3) prudent
+(4) impatient
+= 3
+~ "Discreet" means careful and sensible in what one says or does, especially so as not to cause embarrassment or reveal private things. "Prudent" (wise, cautious, showing good judgement) is the closest meaning. Do not confuse it with "discrete", which means separate. "Interesting", "powerful" and "impatient" have unrelated meanings. So the answer is prudent.
+
+Q 154 | com | Vocabulary
+We are all amenable to law. (The underlined word "amenable" means)
+(1) irresponsible
+(2) ignorant
+(3) responsible
+(4) vulnerable
+= 3
+~ "Amenable" has two senses: willing to be persuaded, and (in a legal sense) answerable or subject to something, as in "amenable to law". Here it means that all of us are answerable to the law, that is, responsible to it. So "responsible" is the answer. "Irresponsible" is the opposite, "ignorant" means lacking knowledge, and "vulnerable" means easily harmed.
+
+Q 155 | com | Vocabulary
+Her remarks were impetuous. (The underlined word "impetuous" means)
+(1) studied
+(2) hasty
+(3) bold
+(4) conscious
+= 2
+~ "Impetuous" means acting or speaking quickly without thinking carefully, on impulse. Impetuous remarks are made hastily, without thought, so "hasty" is the answer. "Studied" means deliberate and carefully planned, the opposite. "Bold" means daring or confident, which is not the same as rash, and "conscious" means aware. So the answer is hasty.
+
+Q 156 | com | Vocabulary
+The synonym of 'impromptu' is ______
+(1) prepared
+(2) unprepared
+(3) prompt
+(4) careless
+= 2
+~ "Impromptu" means done without being planned or rehearsed, as in an impromptu speech made on the spot. "Unprepared" is the synonym. "Prepared" is the opposite. "Prompt" only looks similar; it means quick or punctual. "Careless" means not paying attention, which is a different idea. So the synonym of impromptu is unprepared.
+
+Q 157 | com | Vocabulary
+Synonym of 'excruciating'
+(1) pleasant
+(2) acute
+(3) cute
+(4) mute
+= 2
+~ "Excruciating" means intensely painful or extremely severe, as in excruciating pain. Among the options, "acute" (severe and intense, as in acute pain) comes closest. "Pleasant" is the opposite, while "cute" (attractive) and "mute" (silent) are unrelated words chosen because they rhyme with acute. So the answer is acute.
+
+Q 158 | com | Vocabulary
+The synonym of 'sagacious' is
+(1) wise
+(2) dense
+(3) obtuse
+(4) simple
+= 1
+~ "Sagacious" means having or showing keen judgement and good sense; it is related to "sage", a wise person. So the synonym is "wise". "Dense" and "obtuse" both mean slow to understand, which is the opposite, and "simple" here would suggest lacking intelligence or being plain. So the answer is wise.
+
+Q 159 | com | Vocabulary
+The antonym of 'vilify' is
+(1) reset
+(2) exhilarate
+(3) venerate
+(4) elate
+= 3
+~ "Vilify" means to speak or write about someone in an abusive, insulting way so as to lower their reputation. Its opposite is "venerate", meaning to regard with great respect and honour. "Exhilarate" and "elate" both mean to make someone very happy or excited, and "reset" means to set again; none is the opposite of vilify. So the antonym is venerate.
+
+Q 160 | com | Vocabulary
+The antonym of 'vigorous'
+(1) energetic
+(2) dynamic
+(3) sluggish
+(4) robust
+= 3
+~ "Vigorous" means strong, healthy and full of energy. "Energetic", "dynamic" and "robust" are all synonyms of it. The opposite is "sluggish", meaning slow-moving and lacking energy or alertness. For example, a vigorous walk is brisk and lively, while a sluggish walk is slow and tired. So the antonym of vigorous is sluggish.
+
+Q 161 | com | Functional Grammar
+I ______ my purse yesterday.
+(1) lost
+(2) have lost
+(3) had lost
+(4) lose
+= 1
+~ The time expression "yesterday" refers to a finished time in the past, so the simple past tense is used: "I lost my purse yesterday." The present perfect "have lost" cannot be used with a definite past time like yesterday. The past perfect "had lost" needs another past action to come before, and "lose" is present tense. So the answer is lost.
+
+Q 162 | com | Functional Grammar
+We asked him why he ______ applied for the job earlier.
+(1) hasn't
+(2) haven't
+(3) didn't
+(4) hadn't
+= 4
+~ The main clause "We asked" is in the past tense, so the reported clause shifts back one tense. His not applying happened before the asking, and "earlier" stresses that, so the past perfect is needed: "why he hadn't applied". "Hasn't" and "haven't" are present perfect (and "haven't" does not agree with "he"), and "didn't applied" is ungrammatical because "didn't" takes the base form "apply". So the answer is hadn't.
+
+Q 163 | com | Functional Grammar
+Had the equipment reached us in time, we ______ the bridge.
+(1) could complete
+(2) Can have completed
+(3) could have completed
+(4) had completed
+= 3
+~ "Had the equipment reached us in time" is an inverted form of "If the equipment had reached us in time", a third conditional about an unreal past situation. The result clause of a third conditional uses would/could/might + have + past participle: "we could have completed the bridge". "Could complete" fits the second conditional, "can have completed" is not used this way, and "had completed" is wrong in the result clause.
+
+Q 164 | com | Functional Grammar
+When Tina was a little girl, she ______ spend hours in her backyard playing.
+(1) was
+(2) used to
+(3) is
+(4) should
+= 2
+~ "Used to" + base verb describes a past habit or repeated action that no longer happens: "she used to spend hours in her backyard playing." "Was spend" and "is spend" are ungrammatical, and "is" is also the wrong tense. "Should spend" expresses advice or duty, not a past habit. So the answer is used to.
+
+Q 165 | com | Functional Grammar
+What do you think ______ after ten years.
+(1) you did
+(2) you have been doing
+(3) you will be doing
+(4) you were doing
+= 3
+~ "After ten years" points to a time in the future, and the question asks what activity will be in progress at that time. The future continuous tense (will be + -ing) is used for an action in progress at a future time: "What do you think you will be doing after ten years?" "You did" and "you were doing" are past, and "you have been doing" is present perfect continuous, so they do not fit.
+
+Q 166 | com | Vocabulary
+It took me a month to ______ the fatigue.
+(1) get over
+(2) get out
+(3) get into
+(4) get off
+= 1
+~ The phrasal verb "get over" means to recover from an illness, shock or unpleasant feeling, so "It took me a month to get over the fatigue" means it took a month to recover from tiredness. "Get out" means to leave or escape, "get into" means to enter or become involved in, and "get off" means to leave a vehicle or escape punishment. So the answer is get over.
+
+Q 167 | com | Vocabulary
+The bank ______ the company's debt.
+(1) wrote off
+(2) wrote of
+(3) wrote out
+(4) wrote by
+= 1
+~ To "write off" a debt means to cancel it formally and accept that it will not be repaid, recording it as a loss. Banks write off bad loans. "Write out" means to write something in full (for example a cheque), while "wrote of" and "wrote by" are not phrasal verbs with a business meaning here. So the bank wrote off the company's debt.
+
+Q 168 | com | Vocabulary
+Sudhir can be annoying at times but his heart is in the right place. (The underlined idiom "his heart is in the right place" means)
+(1) He is healthy.
+(2) He has good intentions.
+(3) He can be arrogant at times.
+(4) He is stupid at times.
+= 2
+~ The idiom "someone's heart is in the right place" means that the person is kind and means well, even if what they do is sometimes annoying or clumsy. So the sentence says Sudhir has good intentions. It has nothing to do with physical health, and it does not describe arrogance or stupidity, which would be criticisms rather than praise. So the answer is "He has good intentions."
+
+Q 169 | com | Vocabulary
+'We need to hash the procedure out' (What is the meaning of the underlined phrase "hash the procedure out"?)
+(1) We need to check the procedure.
+(2) We need to abandon the procedure.
+(3) We need to discuss the procedure at length.
+(4) We need to avoid the procedure.
+= 3
+~ The phrasal verb "hash out" (or "hash something out") means to discuss a matter thoroughly, often with some argument, until an agreement is reached. So "We need to hash the procedure out" means we need to discuss the procedure at length and settle its details. It does not mean simply checking, abandoning or avoiding the procedure.
+
+Q 170 | com | Vocabulary
+An attack of COVID pulled him down. (What does the underlined idiom "pulled him down" mean?)
+(1) strengthened
+(2) forced
+(3) threw
+(4) weakened
+= 4
+~ To "pull someone down" means to weaken them physically or in spirits, especially used of an illness: "the fever pulled him down" means it left him weak. So an attack of COVID pulled him down means it weakened him. "Strengthened" is the opposite, and "forced" and "threw" do not describe the effect of an illness. So the answer is weakened.
+
+Q 171 | com | Functional Grammar
+Shikar is so sharp that he can solve any problem ______ ease.
+(1) for
+(2) in
+(3) with
+(4) by
+= 3
+~ The fixed phrase is "with ease", meaning easily or without difficulty. So the sentence reads "he can solve any problem with ease." English uses "with" before nouns of manner such as with ease, with care, with difficulty. "For ease", "in ease" and "by ease" are not idiomatic in this sense ("at ease" means relaxed, which is a different meaning). So the answer is with.
+
+Q 172 | com | Functional Grammar
+He is an amateur. He draws pictures ______ pleasure.
+(1) for
+(2) above
+(3) by
+(4) from
+= 1
+~ An amateur does something as a hobby, not as a paid job. The phrase "for pleasure" gives the purpose or reason: he draws pictures for pleasure, i.e. for enjoyment. "For" is the preposition of purpose, as in "for fun" or "for money". "Above", "by" and "from" do not express this purpose. So the answer is for.
+
+Q 173 | com | Functional Grammar
+______ man over there seems to be ill.
+(1) A
+(2) An
+(3) The
+(4) Since
+= 3
+~ The phrase "over there" points to one particular man whom both the speaker and listener can see, so he is a specific, identified person. The definite article "the" is used for specific nouns: "The man over there seems to be ill." "A" and "an" are used for a person not yet identified, and "since" is a conjunction/preposition, not an article. So the answer is The.
+
+Q 174 | com | Functional Grammar
+He was one minute late to ______ examination centre and was not allowed in.
+(1) a
+(2) that
+(3) an
+(4) the
+= 4
+~ The sentence refers to a particular examination centre: the one where he had to write his exam, known from context. So the definite article "the" is needed: "late to the examination centre". "An" (needed before a vowel sound) would make it any examination centre, and "a" is wrong before the vowel sound of "examination". "That" would point to a centre mentioned before, which has not happened. So the answer is the.
+
+Q 175 | com | Functional Grammar
+Though fashionable, this is ______ ugly dress.
+(1) a
+(2) an
+(3) the
+(4) with
+= 2
+~ The word after the blank, "ugly", begins with a vowel sound, so the indefinite article "an" is used: "this is an ugly dress." The dress is being described in general terms, not as a specific known one, so "the" is not suitable, and "with" is a preposition that makes no sense here. "A" is used only before consonant sounds. So the answer is an.
+
+Q 176 | com | Business & Computer Terminology
+Which unit is used to measure the speed of a CPU?
+(1) GHz
+(2) MBPS
+(3) Megabytes
+(4) Pixels
+= 1
+~ A CPU's clock speed, the number of cycles it performs per second, is measured in hertz, and modern processors run in gigahertz (GHz), for example 3.2 GHz = 3.2 billion cycles per second. MBPS (megabits per second) measures data transfer or internet speed, megabytes measure storage or memory size, and pixels measure screen or image resolution. So the answer is GHz.
+
+Q 177 | com | Business & Computer Terminology
+Which type of memory is volatile and loses data when the power is turned off?
+(1) Hard drive
+(2) ROM
+(3) RAM
+(4) Flash Memory
+= 3
+~ RAM (Random Access Memory) is volatile memory: it holds data and programs only while the computer is powered on and loses its contents when power is switched off. ROM (Read Only Memory), the hard drive and flash memory (such as pen drives and SSDs) are non-volatile, so they keep their data without power. So the answer is RAM.
+
+Q 178 | com | Business & Computer Terminology
+Which of the following is a cyber threat?
+(1) Firewall
+(2) Phishing
+(3) Data encryption
+(4) VPN
+= 2
+~ Phishing is a cyber attack in which criminals send fake emails, messages or websites that look genuine in order to trick people into revealing passwords, bank details or other sensitive information. A firewall, data encryption and a VPN (Virtual Private Network) are all security measures that protect against such threats, not threats themselves. So the answer is phishing.
+
+Q 179 | com | Business & Computer Terminology
+Which type of malware replicates itself to spread across computers?
+(1) Spyware
+(2) Trojan
+(3) Ransomware
+(4) worm
+= 4
+~ A worm is a self-replicating malware program: it copies itself and spreads from computer to computer across a network on its own, without needing to attach to a host file or user action. Spyware secretly collects information, a Trojan disguises itself as useful software but does not self-replicate, and ransomware encrypts files and demands payment. So the answer is worm.
+
+Q 180 | com | Business & Computer Terminology
+Which component is responsible for rendering graphics in a computer?
+(1) CPU
+(2) RAM
+(3) GPU
+(4) SSD
+= 3
+~ The GPU (Graphics Processing Unit) is the processor designed to render images, video and animations for display, handling many calculations in parallel. The CPU is the general-purpose processor, RAM is temporary working memory, and an SSD (Solid State Drive) is storage. So the component responsible for rendering graphics is the GPU.
+
+Q 181 | com | Business & Computer Terminology
+At the meeting, the Managing Director put forth ______ to introduce more part time positions in the company.
+(1) a motion
+(2) an agenda
+(3) minutes
+(4) a referendum
+= 1
+~ In meeting terminology, a "motion" is a formal proposal put before a meeting for discussion and a decision, so the MD "put forth a motion to introduce more part-time positions". An agenda is the list of items to be discussed, minutes are the written record of what happened, and a referendum is a public vote by all citizens or members. So the answer is a motion.
+
+Q 182 | com | Business & Computer Terminology
+A measure of profitability of an investment is called ______.
+(1) Equity
+(2) Loss
+(3) Cash flow
+(4) Return of Investment
+= 4
+~ Return on Investment (ROI), printed in the paper as "Return of Investment", measures how profitable an investment is: ROI = (gain from investment − cost of investment) ÷ cost × 100%. Equity is the owners' share in a business, loss is the opposite of profit, and cash flow is the movement of money in and out of a business. So the answer is Return of Investment.
+
+Q 183 | com | Business & Computer Terminology
+The ______ of the tech company was 10% higher than that of its nearest competitor.
+(1) start up
+(2) turnover
+(3) stock market
+(4) manufacture
+= 2
+~ Turnover is the total sales revenue a company earns in a given period, so it can be compared between companies, as in "its turnover was 10% higher than its competitor's". A start-up is a new company, the stock market is where shares are traded, and "manufacture" is the process of making goods; none can be 10% higher than "that of" a competitor in this sense. So the answer is turnover.
+
+Q 184 | com | Business & Computer Terminology
+The business is more than doubled since the company went into ______ with a multinational company.
+(1) profit
+(2) market
+(3) partnership
+(4) break
+= 3
+~ To "go into partnership with" someone means to join them in a business arrangement, sharing investment, risks and profits. A partnership with a multinational company would explain why the business more than doubled. "Went into profit with", "went into market with" and "went into break with" are not idiomatic business phrases. So the answer is partnership.
+
+Q 185 | com | Business & Computer Terminology
+Ravi works for a well-known law ______.
+(1) business
+(2) company
+(3) factory
+(4) firm
+= 4
+~ A business of lawyers who work together is called a "law firm"; "firm" is the usual word for partnerships of professionals such as lawyers, accountants and architects. "Law company", "law business" and "law factory" are not standard terms. So Ravi works for a well-known law firm.
+
+Q 186 | com | Reading Comprehension
+Read the passage and answer the question. Passage: A permanent steno-typist was now needed in Miss Dick's place, and I was fortunate in getting another girl. She was Miss Schlesin. Introduced to me by Mr. Kallenback, whom the reader will know in due course. She is at present a teacher in one of the High Schools in the Transvaal. She was about seventeen when she came to me. Some of her idiosyncrasies were at times too much for Mr. Kallenbach and me. She had come less to work as a steno-typist than to gain experience. Colour prejudice was foreign to her temperament. She seemed to mind neither age nor experience. She would not hesitate even to the point of insulting a man and telling him to his face what she thought of him. Her impetuosity often landed me in difficulties but her open and guileless temperament removed them as soon as they were created. I have often signed without revision letter typed by her, as I considered her English to be better than mine, and had the fullest confidence of her loyalty. Her sacrifice was great. For a considerable period, she did not draw more than 6 pounds, and refused ever to receive more than 10 pounds a month. When I urged her to take more, she would give me a scolding and say, 'I am not here to draw a salary from you. I am here because I like to work with you and I like your ideals.'
+Question: Who introduced the new steno-typist to the author?
+(1) Miss Dick
+(2) Miss Schlesin
+(3) Mr Kallenbach
+(4) The author himself
+= 3
+~ The passage says the new steno-typist, Miss Schlesin, was "Introduced to me by Mr. Kallenback" (spelled Kallenbach later in the passage). Miss Dick was the earlier steno-typist whose place had to be filled, and Miss Schlesin is the new typist herself. So Mr Kallenbach introduced her to the author.
+
+Q 187 | com | Reading Comprehension
+Read the passage and answer the question. Passage: A permanent steno-typist was now needed in Miss Dick's place, and I was fortunate in getting another girl. She was Miss Schlesin. Introduced to me by Mr. Kallenback, whom the reader will know in due course. She is at present a teacher in one of the High Schools in the Transvaal. She was about seventeen when she came to me. Some of her idiosyncrasies were at times too much for Mr. Kallenbach and me. She had come less to work as a steno-typist than to gain experience. Colour prejudice was foreign to her temperament. She seemed to mind neither age nor experience. She would not hesitate even to the point of insulting a man and telling him to his face what she thought of him. Her impetuosity often landed me in difficulties but her open and guileless temperament removed them as soon as they were created. I have often signed without revision letter typed by her, as I considered her English to be better than mine, and had the fullest confidence of her loyalty. Her sacrifice was great. For a considerable period, she did not draw more than 6 pounds, and refused ever to receive more than 10 pounds a month. When I urged her to take more, she would give me a scolding and say, 'I am not here to draw a salary from you. I am here because I like to work with you and I like your ideals.'
+Question: 'Colour prejudice was foreign to her temperament', what does it mean?
+(1) She discriminated against the blacks.
+(2) She was prejudiced against the whites.
+(3) Indians were treated by her as foreigners.
+(4) She was not prejudiced against the Indians on the basis of their 'colour'
+= 4
+~ If something is "foreign to" a person's temperament, it is not part of their nature at all. So "Colour prejudice was foreign to her temperament" means she had no prejudice based on skin colour; she did not look down on Indians, such as the author, because of their colour. Options 1 to 3 all describe some form of prejudice or discrimination, which is the opposite of what the passage says. So option 4 is correct.
+
+Q 188 | com | Reading Comprehension
+Read the passage and answer the question. Passage: A permanent steno-typist was now needed in Miss Dick's place, and I was fortunate in getting another girl. She was Miss Schlesin. Introduced to me by Mr. Kallenback, whom the reader will know in due course. She is at present a teacher in one of the High Schools in the Transvaal. She was about seventeen when she came to me. Some of her idiosyncrasies were at times too much for Mr. Kallenbach and me. She had come less to work as a steno-typist than to gain experience. Colour prejudice was foreign to her temperament. She seemed to mind neither age nor experience. She would not hesitate even to the point of insulting a man and telling him to his face what she thought of him. Her impetuosity often landed me in difficulties but her open and guileless temperament removed them as soon as they were created. I have often signed without revision letter typed by her, as I considered her English to be better than mine, and had the fullest confidence of her loyalty. Her sacrifice was great. For a considerable period, she did not draw more than 6 pounds, and refused ever to receive more than 10 pounds a month. When I urged her to take more, she would give me a scolding and say, 'I am not here to draw a salary from you. I am here because I like to work with you and I like your ideals.'
+Question: What is the meaning of the word 'impetuosity'?
+(1) laziness
+(2) impulsiveness
+(3) calmness
+(4) indifference
+= 2
+~ "Impetuosity" is the quality of acting quickly and rashly without thinking. The passage shows this: she would not hesitate even to insult a man and tell him to his face what she thought of him, which landed the author in difficulties. So it means impulsiveness. "Calmness" is the opposite, and "laziness" and "indifference" do not fit her outspoken, energetic behaviour.
+
+Q 189 | com | Reading Comprehension
+Read the passage and answer the question. Passage: A permanent steno-typist was now needed in Miss Dick's place, and I was fortunate in getting another girl. She was Miss Schlesin. Introduced to me by Mr. Kallenback, whom the reader will know in due course. She is at present a teacher in one of the High Schools in the Transvaal. She was about seventeen when she came to me. Some of her idiosyncrasies were at times too much for Mr. Kallenbach and me. She had come less to work as a steno-typist than to gain experience. Colour prejudice was foreign to her temperament. She seemed to mind neither age nor experience. She would not hesitate even to the point of insulting a man and telling him to his face what she thought of him. Her impetuosity often landed me in difficulties but her open and guileless temperament removed them as soon as they were created. I have often signed without revision letter typed by her, as I considered her English to be better than mine, and had the fullest confidence of her loyalty. Her sacrifice was great. For a considerable period, she did not draw more than 6 pounds, and refused ever to receive more than 10 pounds a month. When I urged her to take more, she would give me a scolding and say, 'I am not here to draw a salary from you. I am here because I like to work with you and I like your ideals.'
+Question: The author says, 'I have often signed without revision letters typed by her.' Why?
+(1) Because his language was better than hers.
+(2) Because he did not want to trouble her with more work.
+(3) Because her language was better than his.
+(4) Because he was afraid of her impetuous temperament.
+= 3
+~ The passage gives the reason directly: he signed her letters without revising them "as I considered her English to be better than mine, and had the fullest confidence of her loyalty." So he trusted her language more than his own. Option 1 reverses this, and the passage does not mention sparing her extra work or fear of her temperament as the reason. So option 3 is correct.
+
+Q 190 | com | Reading Comprehension
+Read the passage and answer the question. Passage: A permanent steno-typist was now needed in Miss Dick's place, and I was fortunate in getting another girl. She was Miss Schlesin. Introduced to me by Mr. Kallenback, whom the reader will know in due course. She is at present a teacher in one of the High Schools in the Transvaal. She was about seventeen when she came to me. Some of her idiosyncrasies were at times too much for Mr. Kallenbach and me. She had come less to work as a steno-typist than to gain experience. Colour prejudice was foreign to her temperament. She seemed to mind neither age nor experience. She would not hesitate even to the point of insulting a man and telling him to his face what she thought of him. Her impetuosity often landed me in difficulties but her open and guileless temperament removed them as soon as they were created. I have often signed without revision letter typed by her, as I considered her English to be better than mine, and had the fullest confidence of her loyalty. Her sacrifice was great. For a considerable period, she did not draw more than 6 pounds, and refused ever to receive more than 10 pounds a month. When I urged her to take more, she would give me a scolding and say, 'I am not here to draw a salary from you. I am here because I like to work with you and I like your ideals.'
+Question: How much salary did the steno-typist draw from the author?
+(1) 12 pounds a month.
+(2) 6 dollars a month
+(3) 12 dollars a month
+(4) 6 pounds a month.
+= 4
+~ The passage says, "For a considerable period, she did not draw more than 6 pounds, and refused ever to receive more than 10 pounds a month." So she drew 6 pounds a month. The amounts in dollars are wrong because the passage uses pounds, and 12 pounds is more than the 10-pound limit she set for herself. So the answer is 6 pounds a month.
+
+Q 191 | com | Reading Comprehension
+Read the passage and answer the question. Passage: A comet is a small, icy and dusty celestial body that orbits the Sun. It consists of a nucleolus which is the solid centre of the comet, and a coma which is the cloud of gas and dust surrounding the nucleolus. When a comet passes close to the Sun, the Sun's heat expands the comet and creates a bright glowing halo called a coma. Comets are often called dirty snow balls because they are composed of water, methane and other volatiles. They are believed to be remnants of the early solar system and many provide insight into the formation and evolution of the planets.
+Question: A comet is ______
+(1) a small icy and dark celestial body that orbits the universe.
+(2) a small icy and dusty celestial body that orbits the Sun.
+(3) a large cold and dark celestial body that orbits the Moon.
+(4) a small icy and dusty earthly body that orbits the Sun.
+= 2
+~ The first sentence of the passage defines it: "A comet is a small, icy and dusty celestial body that orbits the Sun." Option 2 repeats this exactly. Option 1 says "dark" and "orbits the universe", option 3 says "large" and "orbits the Moon", and option 4 calls it an "earthly" body instead of a celestial one, so each changes the definition.
+
+Q 192 | com | Reading Comprehension
+Read the passage and answer the question. Passage: A comet is a small, icy and dusty celestial body that orbits the Sun. It consists of a nucleolus which is the solid centre of the comet, and a coma which is the cloud of gas and dust surrounding the nucleolus. When a comet passes close to the Sun, the Sun's heat expands the comet and creates a bright glowing halo called a coma. Comets are often called dirty snow balls because they are composed of water, methane and other volatiles. They are believed to be remnants of the early solar system and many provide insight into the formation and evolution of the planets.
+Question: ______ ___ ______ form parts of a comet.
+(1) A solid and a coma
+(2) A coma and a halo
+(3) A nucleolus and a coma
+(4) A nucleolus and a halo
+= 3
+~ The passage states that a comet "consists of a nucleolus which is the solid centre of the comet, and a coma which is the cloud of gas and dust surrounding the nucleolus." So its two parts are a nucleolus (usually called the nucleus) and a coma. "Solid" only describes the nucleolus, and the "halo" is the glow formed near the Sun, so the answer is "A nucleolus and a coma".
+
+Q 193 | com | Reading Comprehension
+Read the passage and answer the question. Passage: A comet is a small, icy and dusty celestial body that orbits the Sun. It consists of a nucleolus which is the solid centre of the comet, and a coma which is the cloud of gas and dust surrounding the nucleolus. When a comet passes close to the Sun, the Sun's heat expands the comet and creates a bright glowing halo called a coma. Comets are often called dirty snow balls because they are composed of water, methane and other volatiles. They are believed to be remnants of the early solar system and many provide insight into the formation and evolution of the planets.
+Question: The bright glowing halo around the comet is caused by ______ .
+(1) the cloud and dust expanding the nucleus.
+(2) the sun's light reflecting off the comet.
+(3) the collision of the nucleus with the comet.
+(4) the sun's heat expanding the comet.
+= 4
+~ The passage says, "When a comet passes close to the Sun, the Sun's heat expands the comet and creates a bright glowing halo called a coma." So the halo is caused by the Sun's heat expanding the comet. The passage does not mention reflected sunlight, a collision, or the cloud expanding the nucleus. So option 4 is correct.
+
+Q 194 | com | Reading Comprehension
+Read the passage and answer the question. Passage: A comet is a small, icy and dusty celestial body that orbits the Sun. It consists of a nucleolus which is the solid centre of the comet, and a coma which is the cloud of gas and dust surrounding the nucleolus. When a comet passes close to the Sun, the Sun's heat expands the comet and creates a bright glowing halo called a coma. Comets are often called dirty snow balls because they are composed of water, methane and other volatiles. They are believed to be remnants of the early solar system and many provide insight into the formation and evolution of the planets.
+Question: Coma is ______ .
+(1) the cloud of gas and dust surrounding the nucleolus.
+(2) the cloud of gas and dust surrounding the comet.
+(3) the bright glowing light around the sun.
+(4) the dull glowing light around the sun.
+= 1
+~ The passage defines the coma as "the cloud of gas and dust surrounding the nucleolus". Option 1 matches it word for word. Option 2 says it surrounds the comet, but the coma is part of the comet and surrounds its centre, the nucleolus. Options 3 and 4 put the glow around the Sun, which the passage never says. So option 1 is correct.
+
+Q 195 | com | Reading Comprehension
+Read the passage and answer the question. Passage: A comet is a small, icy and dusty celestial body that orbits the Sun. It consists of a nucleolus which is the solid centre of the comet, and a coma which is the cloud of gas and dust surrounding the nucleolus. When a comet passes close to the Sun, the Sun's heat expands the comet and creates a bright glowing halo called a coma. Comets are often called dirty snow balls because they are composed of water, methane and other volatiles. They are believed to be remnants of the early solar system and many provide insight into the formation and evolution of the planets.
+Question: The word 'remnant' means
+(1) whole
+(2) bulk
+(3) residue
+(4) addition
+= 3
+~ A "remnant" is a small part that remains after the rest has been used up or has gone. The passage says comets are believed to be remnants of the early solar system, that is, leftovers from the time the planets formed. "Residue" (what remains) is the closest meaning. "Whole" and "bulk" mean all or most of something, and "addition" means something added.
+
+Q 196 | com | Reading Comprehension
+Read the passage and answer the question. Passage: Hundred years ago, as humans we had an uncomplicated biological connect. We drew roughly 3000 calories of energy each, out of the earth for our food and life's sustenance. Today it has grown to 1,00,000 calories. We need only 3000 calories each to nourish life even now. All the rest of the energy is what we extract from the earth for everything else besides keeping ourselves alive. How to soften this abuse of resources and move towards sustainable development? Beyond the ceremonial planting of green, getting people to run marathons in support of environment, is there more that we can do for the sustainability of development? Of course, it helps to avoid a plastic bag and use a jute bag which you can reuse without the abuse of the earth. However, there's actually quite a bit you and I can do without compromise on comfort, with very little cost incurred, with financial savings so that we can gain on energy and water use to secure our present as well as future development without the abuse of earth.
+Question: Human connect with nature in olden days was
+(1) simple
+(2) complex
+(3) inaccessible
+(4) exacting
+= 1
+~ The passage begins, "Hundred years ago, as humans we had an uncomplicated biological connect," and explains that we drew only about 3000 calories each from the earth, just enough for food and life. "Uncomplicated" means simple, so the answer is simple. "Complex" is the opposite, and "inaccessible" and "exacting" (demanding) are not suggested by the passage.
+
+Q 197 | com | Reading Comprehension
+Read the passage and answer the question. Passage: Hundred years ago, as humans we had an uncomplicated biological connect. We drew roughly 3000 calories of energy each, out of the earth for our food and life's sustenance. Today it has grown to 1,00,000 calories. We need only 3000 calories each to nourish life even now. All the rest of the energy is what we extract from the earth for everything else besides keeping ourselves alive. How to soften this abuse of resources and move towards sustainable development? Beyond the ceremonial planting of green, getting people to run marathons in support of environment, is there more that we can do for the sustainability of development? Of course, it helps to avoid a plastic bag and use a jute bag which you can reuse without the abuse of the earth. However, there's actually quite a bit you and I can do without compromise on comfort, with very little cost incurred, with financial savings so that we can gain on energy and water use to secure our present as well as future development without the abuse of earth.
+Question: The author asks us to use jute bag because ______ .
+(1) To promote the use of resources.
+(2) To lessen the abuse of resources.
+(3) Jute bags are fashionable.
+(4) Jute Bags consume only 3000 calories.
+= 2
+~ The author asks how we can "soften this abuse of resources" and says it helps to avoid a plastic bag and use a jute bag "which you can reuse without the abuse of the earth." So the reason is to lessen the abuse of resources. The passage does not want to promote more use of resources, says nothing about fashion, and the 3000 calories refer to human energy needs, not bags.
+
+Q 198 | com | Reading Comprehension
+Read the passage and answer the question. Passage: Hundred years ago, as humans we had an uncomplicated biological connect. We drew roughly 3000 calories of energy each, out of the earth for our food and life's sustenance. Today it has grown to 1,00,000 calories. We need only 3000 calories each to nourish life even now. All the rest of the energy is what we extract from the earth for everything else besides keeping ourselves alive. How to soften this abuse of resources and move towards sustainable development? Beyond the ceremonial planting of green, getting people to run marathons in support of environment, is there more that we can do for the sustainability of development? Of course, it helps to avoid a plastic bag and use a jute bag which you can reuse without the abuse of the earth. However, there's actually quite a bit you and I can do without compromise on comfort, with very little cost incurred, with financial savings so that we can gain on energy and water use to secure our present as well as future development without the abuse of earth.
+Question: According to the author sustainable development is
+(1) Using earth's resources for present development.
+(2) Abusing earth's resources for present development.
+(3) Using earth's resources with care for present and future development.
+(4) Abusing earth's resources for present and future development.
+= 3
+~ The author ends by saying we can save energy and water "to secure our present as well as future development without the abuse of earth." That is the idea of sustainable development: using the earth's resources carefully so that both present and future needs are met. Options 1 and 2 mention only the present, and options 2 and 4 involve abusing resources, which the author wants to avoid. So option 3 is correct.
+
+Q 199 | com | Reading Comprehension
+Read the passage and answer the question. Passage: Hundred years ago, as humans we had an uncomplicated biological connect. We drew roughly 3000 calories of energy each, out of the earth for our food and life's sustenance. Today it has grown to 1,00,000 calories. We need only 3000 calories each to nourish life even now. All the rest of the energy is what we extract from the earth for everything else besides keeping ourselves alive. How to soften this abuse of resources and move towards sustainable development? Beyond the ceremonial planting of green, getting people to run marathons in support of environment, is there more that we can do for the sustainability of development? Of course, it helps to avoid a plastic bag and use a jute bag which you can reuse without the abuse of the earth. However, there's actually quite a bit you and I can do without compromise on comfort, with very little cost incurred, with financial savings so that we can gain on energy and water use to secure our present as well as future development without the abuse of earth.
+Question: Sustainable development involves ______ .
+(1) Lot of cost, compromise on comfort and savings, losing on energy and water usage.
+(2) Very little cost, no compromise on comfort and savings gain on water and energy usage.
+(3) No additional cost but lot of compromise on comfort and savings, losing on energy and water usage.
+(4) Very little cost, but compromise on comfort and savings gain on water and energy usage.
+= 2
+~ The passage says there is quite a bit we can do "without compromise on comfort, with very little cost incurred, with financial savings so that we can gain on energy and water use". Option 2 lists exactly these points: very little cost, no compromise on comfort, savings and a gain in water and energy use. The other options add a lot of cost or a compromise on comfort, or speak of losing on energy and water, which the passage contradicts.
+
+Q 200 | com | Reading Comprehension
+Read the passage and answer the question. Passage: Hundred years ago, as humans we had an uncomplicated biological connect. We drew roughly 3000 calories of energy each, out of the earth for our food and life's sustenance. Today it has grown to 1,00,000 calories. We need only 3000 calories each to nourish life even now. All the rest of the energy is what we extract from the earth for everything else besides keeping ourselves alive. How to soften this abuse of resources and move towards sustainable development? Beyond the ceremonial planting of green, getting people to run marathons in support of environment, is there more that we can do for the sustainability of development? Of course, it helps to avoid a plastic bag and use a jute bag which you can reuse without the abuse of the earth. However, there's actually quite a bit you and I can do without compromise on comfort, with very little cost incurred, with financial savings so that we can gain on energy and water use to secure our present as well as future development without the abuse of earth.
+Question: In the context of the given passage, which of the following statements is true?
+(1) We aren't abusing earth's resources.
+(2) We can't do anything about the abuse of earth's resources.
+(3) We are consuming earth's resources in proportion to our requirement.
+(4) We used to consume earth's resources in proportion to our requirements.
+= 4
+~ A hundred years ago each person drew about 3000 calories from the earth, which is exactly what we need to live, so consumption then matched our requirement. Today we draw 1,00,000 calories while still needing only 3000, so we now consume far more than we need. Hence "We used to consume earth's resources in proportion to our requirements" is true. Options 1 and 3 deny today's abuse, and option 2 contradicts the author's suggestions for what we can do.

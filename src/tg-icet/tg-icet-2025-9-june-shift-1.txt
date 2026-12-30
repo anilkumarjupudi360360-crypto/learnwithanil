@@ -1,0 +1,1930 @@
+# TG ICET 2025, 9 June 2025, Shift 1: TGCHE's own master question paper from icet.tgche.ac.in (Test Papers), with the answer of every question as marked in it (Actual Answer Key). Analytical Ability 1–75, Mathematical Ability 76–150, Communication Ability 151–200. English text (the paper prints English and Telugu).
+
+Q 1 | ana | Data Sufficiency
+Directions: Each question is followed by two statements, (I) and (II). Mark (1) if statement (I) alone is sufficient but (II) alone is not; (2) if statement (II) alone is sufficient but (I) alone is not; (3) if both statements together are sufficient but neither alone is; (4) if both statements together are not sufficient and more data is needed.
+Find the area of the equilateral triangle.
+(I) Each angle of the triangle is 60°.
+(II) The height of the triangle is 4 cm.
+(1) Statement (I) alone is sufficient
+(2) Statement (II) alone is sufficient
+(3) Both statements together are sufficient
+(4) Both statements together are not sufficient
+= 2
+~ Statement (I) only repeats what is already known: every angle of an equilateral triangle is 60°, so it gives no size. Statement (II) gives the height h = 4 cm. For an equilateral triangle h = (√3/2)a, so a = 8/√3 cm and the area = (√3/4)a² = 16/√3 = 16√3/3 sq.cm. So (II) alone is sufficient and the answer is (2).
+
+Q 2 | ana | Data Sufficiency
+Directions: Each question is followed by two statements, (I) and (II). Mark (1) if statement (I) alone is sufficient but (II) alone is not; (2) if statement (II) alone is sufficient but (I) alone is not; (3) if both statements together are sufficient but neither alone is; (4) if both statements together are not sufficient and more data is needed.
+What is the selling price of the shirt?
+(I) The marked price of that shirt is Rs.800 and the profit percent is equal to its discount percent.
+(II) The cost price is Rs.600.
+(1) Statement (I) alone is sufficient
+(2) Statement (II) alone is sufficient
+(3) Both statements together are sufficient
+(4) Both statements together are not sufficient
+= 3
+~ Let the discount (= profit) be d%. Selling price = 800(1 − d/100) and also = CP(1 + d/100). Statement (I) alone has two unknowns (CP and d), and (II) alone gives only the cost price. Together: 800(1 − d/100) = 600(1 + d/100) gives 200 = 14d, so d = 100/7 and SP = 800 × 6/7 ≈ Rs.685.71. Both statements together are needed: answer (3).
+
+Q 3 | ana | Data Sufficiency
+Directions: Each question is followed by two statements, (I) and (II). Mark (1) if statement (I) alone is sufficient but (II) alone is not; (2) if statement (II) alone is sufficient but (I) alone is not; (3) if both statements together are sufficient but neither alone is; (4) if both statements together are not sufficient and more data is needed.
+Is the perimeter of the rectangle more than 65 cm, given that length of the rectangle is greater than its breadth?
+(I) Its length is less than 16cm.
+(II) Its breadth is greater than 10cm.
+(1) Statement (I) alone is sufficient
+(2) Statement (II) alone is sufficient
+(3) Both statements together are sufficient
+(4) Both statements together are not sufficient
+= 1
+~ From (I), length < 16 cm, and since breadth < length, breadth < 16 cm too. So the perimeter 2(l + b) < 2(16 + 16) = 64 cm, which is less than 65 cm. The answer 'No' is certain from (I) alone. Statement (II) alone (b > 10, l > b) allows perimeters both below and above 65 cm, for example 11 × 12 gives 46 and 11 × 30 gives 82. Answer (1).
+
+Q 4 | ana | Data Sufficiency
+Directions: Each question is followed by two statements, (I) and (II). Mark (1) if statement (I) alone is sufficient but (II) alone is not; (2) if statement (II) alone is sufficient but (I) alone is not; (3) if both statements together are sufficient but neither alone is; (4) if both statements together are not sufficient and more data is needed.
+For real numbers a and b, is a < b ?
+(I) c is a real number and a² + b² + c² = 0.
+(II) c is a real number and c > a − b.
+(1) Statement (I) alone is sufficient
+(2) Statement (II) alone is sufficient
+(3) Both statements together are sufficient
+(4) Both statements together are not sufficient
+= 1
+~ A sum of squares of real numbers is zero only when each one is zero, so (I) gives a = b = c = 0. Then a < b is false, and the question is answered (No) by (I) alone. Statement (II) only says c > a − b with c unknown, so a − b can be positive or negative; it decides nothing. Answer (1).
+
+Q 5 | ana | Data Sufficiency
+Directions: Each question is followed by two statements, (I) and (II). Mark (1) if statement (I) alone is sufficient but (II) alone is not; (2) if statement (II) alone is sufficient but (I) alone is not; (3) if both statements together are sufficient but neither alone is; (4) if both statements together are not sufficient and more data is needed.
+How many Sundays are there in that year?
+(I) February has 29 days in that year.
+(II) That year starts on Saturday.
+(1) Statement (I) alone is sufficient
+(2) Statement (II) alone is sufficient
+(3) Both statements together are sufficient
+(4) Both statements together are not sufficient
+= 3
+~ From (I) the year is a leap year of 366 days = 52 weeks + 2 days, but without the starting day we cannot tell whether one of the 2 extra days is a Sunday. From (II) alone we know the first day but not whether the year has 365 or 366 days. Together: the 2 extra days are Saturday and Sunday, so the year has 53 Sundays. Both are needed: answer (3).
+
+Q 6 | ana | Data Sufficiency
+Directions: Each question is followed by two statements, (I) and (II). Mark (1) if statement (I) alone is sufficient but (II) alone is not; (2) if statement (II) alone is sufficient but (I) alone is not; (3) if both statements together are sufficient but neither alone is; (4) if both statements together are not sufficient and more data is needed.
+In ΔABC, what is ∠B ?
+(I) ∠A = 60°
+(II) ΔABC is an equilateral triangle.
+(1) Statement (I) alone is sufficient
+(2) Statement (II) alone is sufficient
+(3) Both statements together are sufficient
+(4) Both statements together are not sufficient
+= 2
+~ (The English line of the paper prints 'ΔAC'; the Telugu line reads ΔABC.) If ΔABC is equilateral, every angle is 60°, so ∠B = 60° from (II) alone. Statement (I) gives only ∠A = 60°, and ∠B can still be any value with ∠B + ∠C = 120°. Hence (II) alone is sufficient: answer (2).
+
+Q 7 | ana | Data Sufficiency
+Directions: Each question is followed by two statements, (I) and (II). Mark (1) if statement (I) alone is sufficient but (II) alone is not; (2) if statement (II) alone is sufficient but (I) alone is not; (3) if both statements together are sufficient but neither alone is; (4) if both statements together are not sufficient and more data is needed.
+What is the remainder obtained when the number x is divided by 9?
+(I) When x is divided by 3, the remainder is zero.
+(II) The sum of the digits in x is 30.
+(1) Statement (I) alone is sufficient
+(2) Statement (II) alone is sufficient
+(3) Both statements together are sufficient
+(4) Both statements together are not sufficient
+= 2
+~ A number leaves the same remainder on division by 9 as the sum of its digits. From (II), the digit sum is 30 and 30 = 9 × 3 + 3, so the remainder is 3. Statement (I) says x is a multiple of 3, which allows remainders 0, 3 or 6 on division by 9, so it is not enough. Answer (2).
+
+Q 8 | ana | Data Sufficiency
+Directions: Each question is followed by two statements, (I) and (II). Mark (1) if statement (I) alone is sufficient but (II) alone is not; (2) if statement (II) alone is sufficient but (I) alone is not; (3) if both statements together are sufficient but neither alone is; (4) if both statements together are not sufficient and more data is needed.
+Find the average of 100 natural numbers.
+(I) The numbers leave remainder 1 when divided by 6.
+(II) They start with the number 7.
+(1) Statement (I) alone is sufficient
+(2) Statement (II) alone is sufficient
+(3) Both statements together are sufficient
+(4) Both statements together are not sufficient
+= 4
+~ Statement (I) says each number is of the form 6k + 1, and (II) says the first one is 7. But nothing says the numbers are consecutive terms of this form (7, 13, 19, ...) or that they are distinct; any 100 numbers of the form 6k + 1 starting with 7 would fit, and their averages differ. So even together the statements do not fix the average. TGCHE's answer is (4).
+
+Q 9 | ana | Data Sufficiency
+Directions: Each question is followed by two statements, (I) and (II). Mark (1) if statement (I) alone is sufficient but (II) alone is not; (2) if statement (II) alone is sufficient but (I) alone is not; (3) if both statements together are sufficient but neither alone is; (4) if both statements together are not sufficient and more data is needed.
+Find the discount percent announced on the list price of the article.
+(I) The discount percent is equal to profit percent of that article.
+(II) The discount on the article is Rs.300.
+(1) Statement (I) alone is sufficient
+(2) Statement (II) alone is sufficient
+(3) Both statements together are sufficient
+(4) Both statements together are not sufficient
+= 4
+~ To find the discount percent we need the discount and the list price. (II) gives the discount Rs.300 but not the list price. (I) links discount % to profit %, but without the cost price or list price this gives no number. Together we still have unknown list price and cost price, so the discount percent cannot be found. Answer (4).
+
+Q 10 | ana | Data Sufficiency
+Directions: Each question is followed by two statements, (I) and (II). Mark (1) if statement (I) alone is sufficient but (II) alone is not; (2) if statement (II) alone is sufficient but (I) alone is not; (3) if both statements together are sufficient but neither alone is; (4) if both statements together are not sufficient and more data is needed.
+What is the average of the numbers p, q, r and s?
+(I) 8(p + q + s) = 128 and r = 8
+(II) p + q + s = r + 64
+(1) Statement (I) alone is sufficient
+(2) Statement (II) alone is sufficient
+(3) Both statements together are sufficient
+(4) Both statements together are not sufficient
+= 1
+~ From (I), p + q + s = 128/8 = 16 and r = 8, so p + q + r + s = 24 and the average is 24/4 = 6. (I) alone is sufficient. Statement (II) gives p + q + s = r + 64, so the total is 2r + 64, which depends on the unknown r; it is not sufficient alone. Answer (1).
+
+Q 11 | ana | Data Sufficiency
+Directions: Each question is followed by two statements, (I) and (II). Mark (1) if statement (I) alone is sufficient but (II) alone is not; (2) if statement (II) alone is sufficient but (I) alone is not; (3) if both statements together are sufficient but neither alone is; (4) if both statements together are not sufficient and more data is needed.
+What is the cost price of the television ?
+(I) The selling price of the television is Rs.50000.
+(II) The profit on it is 10%.
+(1) Statement (I) alone is sufficient
+(2) Statement (II) alone is sufficient
+(3) Both statements together are sufficient
+(4) Both statements together are not sufficient
+= 3
+~ Cost price = SP × 100/(100 + profit%). Statement (I) alone gives only SP, and (II) alone gives only the profit percent. Together: CP = 50000 × 100/110 ≈ Rs.45454.55. Both statements are needed: answer (3).
+
+Q 12 | ana | Data Sufficiency
+Directions: Each question is followed by two statements, (I) and (II). Mark (1) if statement (I) alone is sufficient but (II) alone is not; (2) if statement (II) alone is sufficient but (I) alone is not; (3) if both statements together are sufficient but neither alone is; (4) if both statements together are not sufficient and more data is needed.
+What is the ratio of the velocity of train A to that of train B?
+(I) The ratio of the length of train A to that of train B is 3 : 2.
+(II) The time taken by train A to cross train B when they are moving in the same direction is 4 times the time taken by A to cross B when moving in opposite direction.
+(1) Statement (I) alone is sufficient
+(2) Statement (II) alone is sufficient
+(3) Both statements together are sufficient
+(4) Both statements together are not sufficient
+= 2
+~ To cross each other the trains cover the sum of their lengths L. Same direction: time = L/(a − b); opposite directions: time = L/(a + b). From (II), L/(a − b) = 4L/(a + b), so a + b = 4a − 4b, giving 3a = 5b and a : b = 5 : 3. The lengths cancel, so (I) is not needed, and (I) alone says nothing about speeds. Answer (2).
+
+Q 13 | ana | Data Sufficiency
+Directions: Each question is followed by two statements, (I) and (II). Mark (1) if statement (I) alone is sufficient but (II) alone is not; (2) if statement (II) alone is sufficient but (I) alone is not; (3) if both statements together are sufficient but neither alone is; (4) if both statements together are not sufficient and more data is needed.
+How much money each person contributed to the feast?
+(I) All contribute equally to a total of Rs.7500.
+(II) Had there been 5 persons more, each person's contribution would have been reduced by Rs.50.
+(1) Statement (I) alone is sufficient
+(2) Statement (II) alone is sufficient
+(3) Both statements together are sufficient
+(4) Both statements together are not sufficient
+= 3
+~ Let there be n persons. (I) alone gives each share 7500/n with n unknown; (II) alone has no total. Together: 7500/n − 7500/(n + 5) = 50, so 7500 × 5 = 50n(n + 5), i.e. n² + 5n − 750 = 0, giving n = 25. Each person contributed 7500/25 = Rs.300. Both statements are needed: answer (3).
+
+Q 14 | ana | Data Sufficiency
+Directions: Each question is followed by two statements, (I) and (II). Mark (1) if statement (I) alone is sufficient but (II) alone is not; (2) if statement (II) alone is sufficient but (I) alone is not; (3) if both statements together are sufficient but neither alone is; (4) if both statements together are not sufficient and more data is needed.
+What percent of 64 is x ?
+(I) 200 percent of x is less than 1.
+(II) x is 10 percent of 10.
+(1) Statement (I) alone is sufficient
+(2) Statement (II) alone is sufficient
+(3) Both statements together are sufficient
+(4) Both statements together are not sufficient
+= 2
+~ From (II), x = 10% of 10 = 1, so x is (1/64) × 100 = 1.5625% of 64. (II) alone is sufficient. Statement (I) only says 2x < 1, i.e. x < 0.5, which does not fix x. Answer (2).
+
+Q 15 | ana | Data Sufficiency
+Directions: Each question is followed by two statements, (I) and (II). Mark (1) if statement (I) alone is sufficient but (II) alone is not; (2) if statement (II) alone is sufficient but (I) alone is not; (3) if both statements together are sufficient but neither alone is; (4) if both statements together are not sufficient and more data is needed.
+In a company C, the average age of Class-I employees is 54 years and the average age of remaining employees is 34 years. What is the average age of all the employees in C?
+(I) There are ten Class-I employees in C.
+(II) Number of other employees at C is four times the number of Class-I employees in C.
+(1) Statement (I) alone is sufficient
+(2) Statement (II) alone is sufficient
+(3) Both statements together are sufficient
+(4) Both statements together are not sufficient
+= 2
+~ A combined average needs only the ratio of the two group sizes. From (II), if there are k Class-I employees there are 4k others, so the average = (54k + 34 × 4k)/5k = (54 + 136)/5 = 38 years. (I) alone gives only the number of Class-I employees, not the others. Answer (2).
+
+Q 16 | ana | Data Sufficiency
+Directions: Each question is followed by two statements, (I) and (II). Mark (1) if statement (I) alone is sufficient but (II) alone is not; (2) if statement (II) alone is sufficient but (I) alone is not; (3) if both statements together are sufficient but neither alone is; (4) if both statements together are not sufficient and more data is needed.
+What is Anil's rank from the top in a class of strength 40?
+(I) There are 10 students between Anil and Naveen.
+(II) Naveen is 20th student from the top.
+(1) Statement (I) alone is sufficient
+(2) Statement (II) alone is sufficient
+(3) Both statements together are sufficient
+(4) Both statements together are not sufficient
+= 4
+~ Statement (II) places Naveen at rank 20. With 10 students between them (I), Anil can be either above Naveen at rank 20 − 11 = 9 or below him at rank 20 + 11 = 31. Both are possible in a class of 40, so even together the statements do not give a single rank. Answer (4).
+
+Q 17 | ana | Data Sufficiency
+Directions: Each question is followed by two statements, (I) and (II). Mark (1) if statement (I) alone is sufficient but (II) alone is not; (2) if statement (II) alone is sufficient but (I) alone is not; (3) if both statements together are sufficient but neither alone is; (4) if both statements together are not sufficient and more data is needed.
+6 persons A, B, C, D, E and F sat around a round table facing the centre. Are B and C sat adjacent to each other?
+(I) E has C and F on either side.
+(II) B sat adjacent to F.
+(1) Statement (I) alone is sufficient
+(2) Statement (II) alone is sufficient
+(3) Both statements together are sufficient
+(4) Both statements together are not sufficient
+= 4
+~ From (I), C, E and F sit together with E in the middle (C–E–F). From (II), B is F's other neighbour, giving C–E–F–B in a row, so the remaining two seats (for A and D) lie between B and C on the other side. That seems to show B and C are not adjacent, which would make (3) the answer. TGCHE's master paper marks (4), and we keep TGCHE's answer.
+
+Q 18 | ana | Data Sufficiency
+Directions: Each question is followed by two statements, (I) and (II). Mark (1) if statement (I) alone is sufficient but (II) alone is not; (2) if statement (II) alone is sufficient but (I) alone is not; (3) if both statements together are sufficient but neither alone is; (4) if both statements together are not sufficient and more data is needed.
+In the adjacent figure what is the value of P + Q + R + S ?
+(I) P + Q = R + S
+(II) A + B = 90°
+(1) Statement (I) alone is sufficient
+(2) Statement (II) alone is sufficient
+(3) Both statements together are sufficient
+(4) Both statements together are not sufficient
+= 2
+~ In the figure the left triangle has angles P, Q and B, and the right triangle has angles R, S and A. So P + Q = 180° − B and R + S = 180° − A, giving P + Q + R + S = 360° − (A + B). From (II), A + B = 90°, so the sum is 270°. Statement (I) only relates the two pairs and gives no value. Answer (2).
+! img/tgicet25s3-q018.png
+
+Q 19 | ana | Data Sufficiency
+Directions: Each question is followed by two statements, (I) and (II). Mark (1) if statement (I) alone is sufficient but (II) alone is not; (2) if statement (II) alone is sufficient but (I) alone is not; (3) if both statements together are sufficient but neither alone is; (4) if both statements together are not sufficient and more data is needed.
+A, B and C are siblings. How many brothers does C have?
+(I) A has two sisters.
+(II) B has only one sister.
+(1) Statement (I) alone is sufficient
+(2) Statement (II) alone is sufficient
+(3) Both statements together are sufficient
+(4) Both statements together are not sufficient
+= 3
+~ From (I), A's two sisters must be B and C, so B and C are girls, but A's gender is unknown. From (II) alone we know little about the others. Together: B is a girl with only one sister, and C is already a sister, so A is not a girl; A is a brother. Hence C has exactly one brother (A). Both statements are needed: answer (3).
+
+Q 20 | ana | Data Sufficiency
+Directions: Each question is followed by two statements, (I) and (II). Mark (1) if statement (I) alone is sufficient but (II) alone is not; (2) if statement (II) alone is sufficient but (I) alone is not; (3) if both statements together are sufficient but neither alone is; (4) if both statements together are not sufficient and more data is needed.
+How many days will the person B take to complete a piece of work?
+(I) Worker A will take 16 days to complete this work.
+(II) A and B working together will take 8 days to complete the same work.
+(1) Statement (I) alone is sufficient
+(2) Statement (II) alone is sufficient
+(3) Both statements together are sufficient
+(4) Both statements together are not sufficient
+= 3
+~ B's one-day work = (A and B together) − A = 1/8 − 1/16 = 1/16, so B takes 16 days. This needs both A's time from (I) and the joint time from (II); neither alone is enough. Answer (3).
+
+Q 21 | ana | Sequences & Series
+Find the missing term: (B, C, 1.5) : (C, E, 1.6̄) :: (E, G, 1.4) : ______  (a bar means the digits repeat)
+(1) (G, K, 1.5̄7̄1̄)
+(2) (G, K, 1.5̄7̄1̄4̄2̄)
+(3) (G, K, 1.5̄7̄1̄4̄2̄8̄)
+(4) (G, K, 1.5̄7̄4̄2̄)
+= 3
+~ The letters stand for consecutive primes: B = 2, C = 3, E = 5, G = 7, K = 11. The number is the second letter's value divided by the first: 3/2 = 1.5, 5/3 = 1.666..., 7/5 = 1.4. So the next term is (G, K, 11/7) and 11/7 = 1.571428571428..., with the block 571428 repeating. Answer (3).
+
+Q 22 | ana | Sequences & Series
+(3C, 14N) : (14N, 39M) :: (39M, 84F) : ______
+(1) (84F, 155Y)
+(2) (84F, 156Y)
+(3) (84F, 157Y)
+(4) (84F, 160Y)
+= 1
+~ The numbers are n³ + n² + n: n = 1 → 3, 2 → 14, 3 → 39, 4 → 84, 5 → 125 + 25 + 5 = 155. Each letter is the number's position in the alphabet counted in cycles of 26: 3 = C, 14 = N, 39 − 26 = 13 = M, 84 − 78 = 6 = F, and 155 − 130 = 25 = Y. So the missing pair is (84F, 155Y). Answer (1).
+
+Q 23 | ana | Sequences & Series
+AB 14 : BC 9 :: CD 12 : ____
+(1) DE 10
+(2) DE 11
+(3) DE 23
+(4) DE 14
+= 3
+~ The letter pairs simply move one step forward (AB → BC, CD → DE). For the number, TGCHE's key gives 23, which equals 14 + 9, the sum of the two numbers in the first pair. The paper gives no clearer rule for the numbers, and none of the other options fits a consistent pattern better, so we follow TGCHE's key: DE 23. Answer (3).
+
+Q 24 | ana | Sequences & Series
+13440 : 10080 :: 8064 : ______
+(1) 6721
+(2) 6725
+(3) 6724
+(4) 6720
+= 4
+~ All the numbers are 8! = 40320 divided by consecutive numbers: 40320/3 = 13440, 40320/4 = 10080, 40320/5 = 8064, and so the next is 40320/6 = 6720. Answer (4).
+
+Q 25 | ana | Sequences & Series
+67/260 : ______ :: 219/1300 : 346/2405
+(1) 127/1299
+(2) 128/1299
+(3) 128/629
+(4) 127/1300
+= 3
+~ Each fraction is (n³ + 3)/(n⁴ + 4). For n = 4: 67/260; for n = 6: 219/1300; for n = 7: 346/2405. The missing term is n = 5: (125 + 3)/(625 + 4) = 128/629. Answer (3).
+
+Q 26 | ana | Sequences & Series
+K7D : _______ :: Q12H : T19J
+(1) N6F
+(2) N12F
+(3) N8F
+(4) N9F
+= 2
+~ From Q12H to T19J the first letter moves 3 places (Q → T) and the last letter 2 places (H → J). Applying the same to K7D gives N _ F. For the number, TGCHE's key is 12, giving N12F. (In the second pair the number rises by 7, which would give 14, not an option; the number part is not clearly defined in the question, so we follow TGCHE's key.) Answer (2).
+
+Q 27 | ana | Sequences & Series
+2 + √6 : 5√2 + 4√3 :: ____ : 40√3 + 49√2
+(1) 22 + 9√6
+(2) 21 + 9√6
+(3) 20 + 9√6
+(4) 18 + 9√6
+= 3
+~ Let t = √2 + √3. Then √2·t = 2 + √6 and √2·t² = √2(5 + 2√6) = 5√2 + 4√3, so each term is the previous one times t. Also √2·t⁴ = √2(49 + 20√6) = 49√2 + 40√3, so the missing term should be √2·t³ = √2(11√2 + 9√3) = 22 + 9√6, which is option (1). TGCHE's master paper marks (3), 20 + 9√6, and we keep TGCHE's answer.
+
+Q 28 | ana | Sequences & Series
+CZAR : XAZI :: ROME : _______
+(1) ILNL
+(2) INLL
+(3) ILMV
+(4) ILNV
+= 4
+~ Each letter is replaced by its opposite letter in the alphabet (the pair adds up to 27): C ↔ X, Z ↔ A, A ↔ Z, R ↔ I. For ROME: R ↔ I, O ↔ L, M ↔ N, E ↔ V, giving ILNV. Answer (4).
+
+Q 29 | ana | Sequences & Series
+35/2 : 24 :: 63/2 : ______
+(1) 30
+(2) 40
+(3) 50
+(4) 45
+= 2
+~ Each term is (n² − 1)/2 for consecutive n: (6² − 1)/2 = 35/2 and (7² − 1)/2 = 48/2 = 24. Likewise (8² − 1)/2 = 63/2, so the next is (9² − 1)/2 = 80/2 = 40. Answer (2).
+
+Q 30 | ana | Sequences & Series
+DP : EY :: FJ : ______
+(1) GV
+(2) GW
+(3) GX
+(4) GZ
+= 2
+~ The second letter is the square of the first letter's position (counted in cycles of 26). D = 4, 4² = 16 = P; E = 5, 25 = Y; F = 6, 36 − 26 = 10 = J. For G = 7, 49 − 26 = 23 = W, so the answer is GW. Answer (2).
+
+Q 31 | ana | Sequences & Series
+Find the odd one out: Z/1, W/3, S/4, K/5, B/6
+(1) S/4
+(2) K/5
+(3) B/6
+(4) Z/1
+= 1
+~ Count each letter's position from the end of the alphabet (Z = 1): Z = 1, W = 4, S = 8, K = 16, B = 25. These are the squares 1, 4, 16, 25, and the square 9 is missing; S (8) is the only letter that is not at a square position (it should be R = 9). So S/4 is the odd one. Answer (1).
+
+Q 32 | ana | Sequences & Series
+Find the odd one out: 10/6, 18/11, 28/18, 40/28, 54/38, 70/51, 88/66
+(1) 88/66
+(2) 40/28
+(3) 18/11
+(4) 70/51
+= 2
+~ Numerators 10, 18, 28, 40, 54, 70, 88 rise by 8, 10, 12, 14, 16, 18. Denominators should rise by 5, 7, 9, 11, 13, 15: 6, 11, 18, 27, 38, 51, 66. The fourth denominator is printed as 28 instead of 27, so 40/28 is the odd one. Answer (2).
+
+Q 33 | ana | Sequences & Series
+Find the odd one out: 37/42, 50/56, 65/72, 74/82, 101/110, 122/132
+(1) 50/56
+(2) 74/82
+(3) 65/72
+(4) 122/132
+= 2
+~ The fractions follow (n² + 1)/(n(n + 1)): n = 6 → 37/42, 7 → 50/56, 8 → 65/72, 10 → 101/110, 11 → 122/132. For n = 9 the term should be 82/90, but 74/82 is given instead. So 74/82 is the odd one. Answer (2).
+
+Q 34 | ana | Sequences & Series
+Find the odd one out: Hyderabad, Chennai, Bhuvaneshwar, Pune, Patna, Bengaluru, Bhopal
+(1) Patna
+(2) Bhopal
+(3) Hyderabad
+(4) Pune
+= 4
+~ Hyderabad (Telangana), Chennai (Tamil Nadu), Bhubaneswar (Odisha), Patna (Bihar), Bengaluru (Karnataka) and Bhopal (Madhya Pradesh) are all state capitals. Pune is a major city of Maharashtra, but the capital of Maharashtra is Mumbai. So Pune is the odd one. Answer (4).
+
+Q 35 | ana | Sequences & Series
+Find the odd one out: 4, 13, 29, 54, 90, 137, 203
+(1) 13
+(2) 54
+(3) 137
+(4) 203
+= 3
+~ The differences should be consecutive squares 3², 4², 5², ...: 4 + 9 = 13, + 16 = 29, + 25 = 54, + 36 = 90, + 49 = 139, + 64 = 203. The sixth term should be 139, not 137, so 137 is the odd one. Answer (3).
+
+Q 36 | ana | Sequences & Series
+Find the missing term: L, B, Z, T, P, F, ________
+(1) X
+(2) Y
+(3) Z
+(4) A
+= 3
+~ In alphabet positions the terms are 12, 2, 26, 20, 16, 6. Counting backwards around the alphabet, the steps are 10, 2, 6, 4 and 10. TGCHE's key gives Z (26), which is 6 steps back from F when counted round the alphabet (F → E → D → C → B → A → Z). The paper does not state the rule, and we follow TGCHE's key. Answer (3).
+
+Q 37 | ana | Sequences & Series
+1/3, −1/6, −2/3, −1 1/6, _______, −2 1/6
+(1) −1 1/2
+(2) −1 1/3
+(3) −1 2/3
+(4) −1 3/4
+= 3
+~ Each term is 1/2 less than the one before: 1/3 − 1/2 = −1/6, −1/6 − 1/2 = −2/3, −2/3 − 1/2 = −7/6 = −1 1/6. Next: −7/6 − 1/2 = −10/6 = −5/3 = −1 2/3, and −5/3 − 1/2 = −13/6 = −2 1/6 checks the last term. Answer (3).
+
+Q 38 | ana | Sequences & Series
+2, 5, 12, 27, 58, 121, _______
+(1) 246
+(2) 238
+(3) 248
+(4) 260
+= 3
+~ Each term is twice the previous plus an increasing number: 2 × 2 + 1 = 5, 5 × 2 + 2 = 12, 12 × 2 + 3 = 27, 27 × 2 + 4 = 58, 58 × 2 + 5 = 121. Next: 121 × 2 + 6 = 248. Answer (3).
+
+Q 39 | ana | Sequences & Series
+x² − 4x + 4, x² − 6x + 9, x² − 10x + 25, x² − 14x + 49, ________, x² − 26x + 169
+(1) x² − 18x + 81
+(2) x² − 22x + 121
+(3) x² − 20x + 100
+(4) x² − 24x + 144
+= 2
+~ The terms are (x − 2)², (x − 3)², (x − 5)², (x − 7)², ..., (x − 13)², using the prime numbers 2, 3, 5, 7, 11, 13. The missing term is (x − 11)² = x² − 22x + 121. Answer (2).
+
+Q 40 | ana | Sequences & Series
+20, 60, 120, 200, ______, 420, 560, 720
+(1) 260
+(2) 300
+(3) 320
+(4) 380
+= 2
+~ The differences are 40, 60, 80, 100, 120, 140, 160. So the missing term is 200 + 100 = 300, and 300 + 120 = 420 checks. (The terms are 10 × n(n + 1): 20, 60, 120, 200, 300, 420, ...) Answer (2).
+
+Q 41 | ana | Sequences & Series
+0, 7/5, 26/10, 63/17, _____, 215/37, 340/50, 511/65
+(1) 115/23
+(2) 118/24
+(3) 120/25
+(4) 124/26
+= 4
+~ The terms are (n³ − 1)/(n² + 1): n = 1 → 0/2 = 0, 2 → 7/5, 3 → 26/10, 4 → 63/17, 6 → 215/37, 7 → 340/50, 8 → 511/65. For n = 5: (125 − 1)/(25 + 1) = 124/26. Answer (4).
+
+Q 42 | ana | Sequences & Series
+54, 135, 199, 248, 284, 309, ______
+(1) 364
+(2) 325
+(3) 318
+(4) 346
+= 2
+~ The differences are falling squares: 135 − 54 = 81 (9²), 64 (8²), 49 (7²), 36 (6²), 25 (5²). The next difference is 4² = 16, so the next term is 309 + 16 = 325. Answer (2).
+
+Q 43 | ana | Sequences & Series
+27, 30, 37, 50, 69, ______ , 135
+(1) 93
+(2) 98
+(3) 108
+(4) 117
+= 2
+~ The differences are alternate prime numbers: 3, 7, 13, 19, 29, 37 (skipping 5, 11, 17, 23, 31). So the missing term is 69 + 29 = 98, and 98 + 37 = 135 checks. Answer (2).
+
+Q 44 | ana | Sequences & Series
+1 8/9, 2 2/9, 2 5/9, 2 8/9, ___, 3 5/9, 3 8/9
+(1) 3 1/9
+(2) 3 2/9
+(3) 3 3/9
+(4) 3 4/9
+= 2
+~ Each term increases by 3/9: 17/9, 20/9, 23/9, 26/9, 29/9, 32/9, 35/9. The missing term is 29/9 = 3 2/9. Answer (2).
+
+Q 45 | ana | Sequences & Series
+22 2/9, 25, 28 4/7, _____, 40, 50, 66 2/3
+(1) 29 1/3
+(2) 31 1/3
+(3) 33 1/3
+(4) 37 1/3
+= 3
+~ Each term is 200 divided by 9, 8, 7, 6, 5, 4, 3: 200/9 = 22 2/9, 200/8 = 25, 200/7 = 28 4/7, 200/5 = 40, 200/4 = 50, 200/3 = 66 2/3. The missing term is 200/6 = 33 1/3. Answer (3).
+
+Q 46 | ana | Data Analysis
+The following table shows the production (in tonnes) of cereals from 2019 to 2024 in a village. Based on this answer the questions from 46 to 48.
+Year: Rice, Wheat, Barley, Oats, Maize
+2019: 2415, 825, 530, 410, 740
+2020: 2320, 940, 480, 590, 760
+2021: 2617, 1060, 460, 610, 775
+2022: 2720, 1120, 520, 630, 790
+2023: 2516, 1040, 670, 720, 810
+2024: 2810, 960, 720, 810, 825
+The average production of rice in the given period (in tonnes) is
+(1) 2366
+(2) 2266
+(3) 2566
+(4) 2766
+= 3
+~ Total rice production = 2415 + 2320 + 2617 + 2720 + 2516 + 2810 = 15398 tonnes over 6 years. Average = 15398/6 ≈ 2566.3, i.e. about 2566 tonnes. Answer (3).
+
+Q 47 | ana | Data Analysis
+The following table shows the production (in tonnes) of cereals from 2019 to 2024 in a village. Based on this answer the questions from 46 to 48.
+Year: Rice, Wheat, Barley, Oats, Maize
+2019: 2415, 825, 530, 410, 740
+2020: 2320, 940, 480, 590, 760
+2021: 2617, 1060, 460, 610, 775
+2022: 2720, 1120, 520, 630, 790
+2023: 2516, 1040, 670, 720, 810
+2024: 2810, 960, 720, 810, 825
+In the year 2022, the cereal that yielded highest growth percent over the previous year is
+(1) Barley
+(2) Oats
+(3) Wheat
+(4) Maize
+= 1
+~ Growth from 2021 to 2022: Barley (520 − 460)/460 ≈ 13.0%; Wheat (1120 − 1060)/1060 ≈ 5.7%; Oats (630 − 610)/610 ≈ 3.3%; Maize (790 − 775)/775 ≈ 1.9%; Rice (2720 − 2617)/2617 ≈ 3.9%. Barley has the highest growth. Answer (1).
+
+Q 48 | ana | Data Analysis
+The following table shows the production (in tonnes) of cereals from 2019 to 2024 in a village. Based on this answer the questions from 46 to 48.
+Year: Rice, Wheat, Barley, Oats, Maize
+2019: 2415, 825, 530, 410, 740
+2020: 2320, 940, 480, 590, 760
+2021: 2617, 1060, 460, 610, 775
+2022: 2720, 1120, 520, 630, 790
+2023: 2516, 1040, 670, 720, 810
+2024: 2810, 960, 720, 810, 825
+The percentage of increase in rice production in 2024 over 2023 is approximately
+(1) 8.72
+(2) 11.66
+(3) 10.67
+(4) 12.02
+= 2
+~ Increase = 2810 − 2516 = 294 tonnes. Percentage = 294/2516 × 100 ≈ 11.7%. The nearest option is 11.66, which TGCHE marks as the answer. Answer (2).
+
+Q 49 | ana | Data Analysis
+The following pie chart shows the marks obtained by a student in five subjects and the total marks are 900. Based on this information, answer the questions from 49 to 51.
+(Pie chart angles: Telugu 40°, English 80°, Mathematics 90°, Physics 70°, Chemistry ?)
+The total marks obtained in the two languages is
+(1) 360
+(2) 300
+(3) 280
+(4) 320
+= 2
+~ Each degree of the pie stands for 900/360 = 2.5 marks. The two languages, Telugu (40°) and English (80°), together take 120°, so the marks are 120 × 2.5 = 300. Answer (2).
+! img/tgicet25s3-q049.png
+
+Q 50 | ana | Data Analysis
+The following pie chart shows the marks obtained by a student in five subjects and the total marks are 900. Based on this information, answer the questions from 49 to 51.
+(Pie chart angles: Telugu 40°, English 80°, Mathematics 90°, Physics 70°, Chemistry ?)
+Marks obtained in Chemistry are
+(1) 160
+(2) 220
+(3) 180
+(4) 200
+= 4
+~ The angles of a pie chart add up to 360°, so Chemistry's angle = 360° − (40° + 80° + 90° + 70°) = 80°. At 900/360 = 2.5 marks per degree, Chemistry gets 80 × 2.5 = 200 marks. Answer (4).
+! img/tgicet25s3-q049.png
+
+Q 51 | ana | Data Analysis
+! img/tgicet25s3-q049.png
+The following pie chart shows the marks obtained by a student in five subjects, and the total marks are 900 (answer questions 49 to 51). Sector angles: Telugu 40°, English 80°, Mathematics 90°, Physics 70°, Chemistry the rest (not marked).
+The marks in Mathematics, Physics and Chemistry put together is
+(1) 650
+(2) 500
+(3) 600
+(4) 550
+= 3
+~ First find the Chemistry angle: 360 − (40 + 80 + 90 + 70) = 360 − 280 = 80°. Mathematics, Physics and Chemistry together take 90 + 70 + 80 = 240°. Since the whole circle stands for 900 marks, each degree is worth 900 ÷ 360 = 2.5 marks. So the three subjects together carry 240 × 2.5 = 600 marks. (Check: Telugu and English take 120°, that is 300 marks, and 300 + 600 = 900.)
+
+Q 52 | ana | Data Analysis
+The following Venn diagram gives the percentage of people speaking different languages (English, Hindi, Telugu, Malayalam, Tamil and Spanish) in a city. The total population of the city is 200000. Using this data answer questions 52 to 55.
+Find the number of people who speak at least three languages.
+! img/tgicet25s3-q052.png
+(1) 42000
+(2) 54000
+(3) 44000
+(4) 48000
+= 1
+~ Read the regions that lie inside three circles at once. There are three of them: 6 (English, Hindi and Malayalam), 7 (Hindi, Malayalam and Tamil) and 8 (Hindi, Telugu and Tamil). No region lies in four or more circles. So 6 + 7 + 8 = 21% of the people speak at least three languages, and 21% of 200000 = 42000.
+
+Q 53 | ana | Data Analysis
+The following Venn diagram gives the percentage of people speaking different languages (English, Hindi, Telugu, Malayalam, Tamil and Spanish) in a city. The total population of the city is 200000. Using this data answer questions 52 to 55.
+Find the number of people who can speak exactly any two languages.
+! img/tgicet25s3-q052.png
+(1) 78000
+(2) 84000
+(3) 82000
+(4) 80000
+= 3
+~ Add the regions that lie in exactly two circles: English–Hindi 4, Hindi–Telugu 10, English–Malayalam 8, Hindi–Malayalam 5, Hindi–Tamil 9, Telugu–Tamil 3 and Malayalam–Tamil 2. The total is 4 + 10 + 8 + 5 + 9 + 3 + 2 = 41%. So 41% of 200000 = 82000 people speak exactly two languages.
+
+Q 54 | ana | Data Analysis
+The following Venn diagram gives the percentage of people speaking different languages (English, Hindi, Telugu, Malayalam, Tamil and Spanish) in a city. The total population of the city is 200000. Using this data answer questions 52 to 55.
+Find the number of people who can speak only one language.
+! img/tgicet25s3-q052.png
+(1) 80000
+(2) 74000
+(3) 78000
+(4) 76000
+= 4
+~ The single-language regions are English only 10, Hindi only 9, Telugu only 4, Malayalam only 8, Tamil only 4, and the 3% who speak Spanish (shown outside the other circles). Total = 10 + 9 + 4 + 8 + 4 + 3 = 38%, and 38% of 200000 = 76000. Check: 38% (one) + 41% (two) + 21% (three) = 100%.
+
+Q 55 | ana | Data Analysis
+The following Venn diagram gives the percentage of people speaking different languages (English, Hindi, Telugu, Malayalam, Tamil and Spanish) in a city. The total population of the city is 200000. Using this data answer questions 52 to 55.
+Find the number of people in the city who cannot speak Hindi.
+! img/tgicet25s3-q052.png
+(1) 86000
+(2) 84000
+(3) 82000
+(4) 80000
+= 2
+~ Add every region inside the Hindi circle: 9 (Hindi only) + 4 + 10 + 6 + 5 + 9 + 7 + 8 = 58%. The people who cannot speak Hindi are the remaining 100 − 58 = 42%. So 42% of 200000 = 84000 people.
+
+Q 56 | ana | Coding & Decoding
+In the English alphabet a code is designed as follows: (i) if the nth letter is a consonant, it is coded as the (n + 10)th letter, counting cyclically in the clockwise direction; (ii) each vowel is coded as the next vowel cyclically in the clockwise direction. For example, D is coded as N, T as D, E as I and U as A. Based on this code, answer questions 56 to 60.
+The code for INDIA is
+(1) SXNSK
+(2) OYNOE
+(3) OXNOE
+(4) OXMOE
+= 3
+~ Vowels move to the next vowel (A→E, E→I, I→O, O→U, U→A); consonants move 10 places forward, wrapping after Z. I → O; N (14th) → 24th letter X; D (4th) → 14th letter N; I → O; A → E. So INDIA is coded as OXNOE.
+
+Q 57 | ana | Coding & Decoding
+In the English alphabet a code is designed as follows: (i) if the nth letter is a consonant, it is coded as the (n + 10)th letter, counting cyclically in the clockwise direction; (ii) each vowel is coded as the next vowel cyclically in the clockwise direction. For example, D is coded as N, T as D, E as I and U as A. Based on this code, answer questions 56 to 60.
+The code for TGICET is
+(1) DRCSMI
+(2) DQOMID
+(3) DRONID
+(4) CDOMID
+= 2
+~ T (20th) + 10 = 30th, which wraps to the 4th letter D. G (7th) → 17th letter Q. I is a vowel → O. C (3rd) → 13th letter M. E → I. T → D again. So TGICET becomes DQOMID.
+
+Q 58 | ana | Coding & Decoding
+In the English alphabet a code is designed as follows: (i) if the nth letter is a consonant, it is coded as the (n + 10)th letter, counting cyclically in the clockwise direction; (ii) each vowel is coded as the next vowel cyclically in the clockwise direction. For example, D is coded as N, T as D, E as I and U as A. Based on this code, answer questions 56 to 60.
+The code for EXAMS is
+(1) IHEWC
+(2) IGEWC
+(3) SHOWD
+(4) IGEWC
+= 1
+~ E is a vowel → I. X (24th) + 10 = 34th, which wraps to the 8th letter H. A → E. M (13th) → 23rd letter W. S (19th) + 10 = 29th, which wraps to the 3rd letter C. So EXAMS is coded as IHEWC. (Options 2 and 4 are printed identically in the official paper; both are wrong.)
+
+Q 59 | ana | Coding & Decoding
+In the English alphabet a code is designed as follows: (i) if the nth letter is a consonant, it is coded as the (n + 10)th letter, counting cyclically in the clockwise direction; (ii) each vowel is coded as the next vowel cyclically in the clockwise direction. For example, D is coded as N, T as D, E as I and U as A. Based on this code, answer questions 56 to 60.
+The code for NALGONDA is
+(1) XEVQUXME
+(2) XEVQUYNE
+(3) XEVRUXNE
+(4) XEVQUXNE
+= 4
+~ Code letter by letter: N (14th) → X (24th); A → E; L (12th) → V (22nd); G (7th) → Q (17th); O → U; N → X; D (4th) → N (14th); A → E. Putting them together gives XEVQUXNE. Option 1 has M in place of N for D, and options 2 and 3 change other letters.
+
+Q 60 | ana | Coding & Decoding
+In the English alphabet a code is designed as follows: (i) if the nth letter is a consonant, it is coded as the (n + 10)th letter, counting cyclically in the clockwise direction; (ii) each vowel is coded as the next vowel cyclically in the clockwise direction. For example, D is coded as N, T as D, E as I and U as A. Based on this code, answer questions 56 to 60.
+The code for PRAYAGRAJ is
+(1) ZBEJEQBET
+(2) ZBEIERBET
+(3) ZBEIEQBET
+(4) ZBEIEQBES
+= 3
+~ P (16th) → Z (26th); R (18th) + 10 = 28th → B; A → E; Y (25th, treated as a consonant) + 10 = 35th → I; A → E; G (7th) → Q; R → B; A → E; J (10th) → T (20th). So PRAYAGRAJ is coded as ZBEIEQBET.
+
+Q 61 | ana | Coding & Decoding
+In a certain code, the word SHIP is coded as 208 and the word NOTE is coded as 216. Then, the code of the word BACK is
+(1) 196
+(2) 158
+(3) 86
+(4) 68
+= 4
+~ Add the alphabet positions and multiply by 4. SHIP: 19 + 8 + 9 + 16 = 52, and 52 × 4 = 208. NOTE: 14 + 15 + 20 + 5 = 54, and 54 × 4 = 216. BACK: 2 + 1 + 3 + 11 = 17, and 17 × 4 = 68.
+
+Q 62 | ana | Coding & Decoding
+In a code language if GRASP is coded as TIZHK, then the word that is coded as OVTZXB is
+(1) LEAVEN
+(2) LEAGUE
+(3) LEGACY
+(4) LEDGER
+= 3
+~ Each letter is replaced by its opposite letter in the alphabet (the two positions add up to 27): G (7) ↔ T (20), R (18) ↔ I (9), A ↔ Z, S (19) ↔ H (8), P (16) ↔ K (11). Decoding OVTZXB the same way: O → L, V → E, T → G, Z → A, X → C, B → Y, which spells LEGACY.
+
+Q 63 | ana | Coding & Decoding
+In a specific code language, if RATIONAL is coded as CLETZYLW then the code for EXPERIENCE in the same code is
+(1) OIZOCTOYMO
+(2) QJBDUQZOQP
+(3) OHZBSOXMOP
+(4) PIAPCTPYNP
+= 4
+~ Every letter moves 11 places forward, wrapping after Z: R (18) → 29 → C, A → L, T (20) → 31 → E, I → T, O → Z, N → Y, A → L, L → W. Apply +11 to EXPERIENCE: E → P, X (24) → 35 → I, P (16) → 27 → A, E → P, R → C, I → T, E → P, N → Y, C → N, E → P. The code is PIAPCTPYNP.
+
+Q 64 | ana | Coding & Decoding
+If LENGTH is coded as PIRKXL in a certain code, then the word which is coded as ZSPYQI is
+(1) PYTHON
+(2) SQUARE
+(3) VOLUME
+(4) HEIGHT
+= 3
+~ Each letter is moved 4 places forward: L → P, E → I, N → R, G → K, T → X, H → L. To decode, move each letter of ZSPYQI 4 places back: Z → V, S → O, P → L, Y → U, Q → M, I → E. The word is VOLUME.
+
+Q 65 | ana | Coding & Decoding
+If the word CERTAIN is coded as NIATREC, then QUESTION is coded as
+(1) NOITSEUQ
+(2) NOTISEUQ
+(3) NOITESUQ
+(4) NOITSEUQ
+= 4
+~ NIATREC is simply CERTAIN written backwards. Writing QUESTION backwards gives N-O-I-T-S-E-U-Q, that is NOITSEUQ. In the official paper options 1 and 4 are printed with the same word; TGCHE's key marks option 4. The other two options swap letters in the middle, so they are not exact reversals.
+
+Q 66 | ana | Date, Time & Arrangement Problems
+November 21st of 2020 falls on the day
+(1) Wednesday
+(2) Saturday
+(3) Sunday
+(4) Tuesday
+= 2
+~ Count odd days. 1 January 2020 was a Wednesday. 2020 is a leap year, so from 1 January to 21 November there are 31 + 29 + 31 + 30 + 31 + 30 + 31 + 31 + 30 + 31 = 305 days (to 31 October) plus 20 more days = 325 days after 1 January. 325 = 46 × 7 + 3, so the day moves 3 places on from Wednesday, giving Saturday.
+
+Q 67 | ana | Date, Time & Arrangement Problems
+The angle between the hours hand and minutes hand of a clock when it shows 4.45 pm is
+(1) 135°
+(2) 125°
+(3) 132½°
+(4) 127½°
+= 4
+~ Use angle = |30H − 5.5M|. With H = 4 and M = 45: 30 × 4 = 120 and 5.5 × 45 = 247.5. The difference is 247.5 − 120 = 127.5°, that is 127½°. (The minute hand is at 270° and the hour hand has moved 120 + 22.5 = 142.5°, which gives the same result.)
+
+Q 68 | ana | Date, Time & Arrangement Problems
+At what time between 7 o'clock and 8 o'clock will the hands of a clock be in straight line but not together?
+(1) 7 5/11 min. past 7 o'clock
+(2) 4 5/11 min. past 7 o'clock
+(3) 6 5/11 min. past 7 o'clock
+(4) 5 5/11 min. past 7 o'clock
+= 4
+~ "In a straight line but not together" means the hands are 180° apart. At 7:00 they are 210° apart. The minute hand gains 5.5° per minute on the hour hand, so it must gain 210 − 180 = 30°. Time needed = 30 ÷ 5.5 = 60/11 = 5 5/11 minutes. So the hands are opposite at 5 5/11 minutes past 7.
+
+Q 69 | ana | Date, Time & Arrangement Problems
+If A says, his father B is the only son of C's mother, how is C related to A?
+(1) Aunt
+(2) Nephew
+(3) Son
+(4) Uncle
+= 1
+~ B is the only son of C's mother, so B and C are children of the same mother. Since B is the only son, C must be a daughter, that is B's sister. B is A's father, so C is the sister of A's father, which makes C A's aunt.
+
+Q 70 | ana | Date, Time & Arrangement Problems
+Reaching the place of meeting on Monday 15 minutes before 8.30 am, Anant found himself 35 minutes earlier than a man who was 50 minutes late. What was the schedule time of meeting?
+(1) 8.15 am
+(2) 8.00 am
+(3) 8.20 am
+(4) 7.50 am
+= 2
+~ Anant arrived 15 minutes before 8.30, that is at 8.15 am. The other man arrived 35 minutes after Anant, at 8.50 am. That man was 50 minutes late, so the meeting was scheduled for 8.50 − 50 minutes = 8.00 am.
+
+Q 71 | ana | Date, Time & Arrangement Problems
+At an airport, flight A scheduled to depart at 7.40 am is delayed by 35 minutes. Anil had to wait in the airport for 72 minutes to board flight A. Then the time at which Anil came to airport is
+(1) 8.52 am
+(2) 7.03 am
+(3) 7.25 am
+(4) 6.53 am
+= 2
+~ The delayed flight leaves at 7.40 + 35 minutes = 8.15 am. Anil waited 72 minutes (1 hour 12 minutes) before boarding it, so he reached the airport at 8.15 − 1 hour 12 minutes = 7.03 am. Note that the wait is counted up to the actual (delayed) departure, not the scheduled 7.40.
+
+Q 72 | ana | Date, Time & Arrangement Problems
+Radhika, Mounika, Kamini, Sonia, Deepti and Punam sit around a circular table facing its centre. Sonia and Radhika are opposite to each other. Kamini sat to the right of Sonia and to the left of Mounika. If Deepti, Kamini as well as Mounika, Radhika exchanged their seats with each other, then who is sitting opposite to Sonia?
+(1) Radhika
+(2) Mounika
+(3) Punam
+(4) Deepti
+= 2
+~ Six seats: Sonia and Radhika take two opposite seats. Kamini sits immediately to Sonia's right and Mounika is on Kamini's other side, so Mounika is next to Radhika; Deepti and Punam fill Sonia's left side. Now Mounika and Radhika swap seats, so Mounika moves into Radhika's old seat, which is opposite Sonia. (The Deepti–Kamini swap does not touch that seat.) So Mounika sits opposite Sonia.
+
+Q 73 | ana | Date, Time & Arrangement Problems
+If the symbols α, β, γ and δ represent the ordinary arithmetic operations +, −, × and ÷ respectively, then [(44 δ 4) β (5 γ 2)] ÷ {[(12 γ 12) β 145] α [(9 γ 4) β 34]} =
+(1) 4
+(2) 3
+(3) 1
+(4) 0
+= 3
+~ Replace the symbols: α = +, β = −, γ = ×, δ = ÷. Numerator: (44 ÷ 4) − (5 × 2) = 11 − 10 = 1. Denominator: [(12 × 12) − 145] + [(9 × 4) − 34] = (144 − 145) + (36 − 34) = −1 + 2 = 1. The value is 1 ÷ 1 = 1.
+
+Q 74 | ana | Date, Time & Arrangement Problems
+Let α₁ mean >, α₂ mean <, α₃ mean ≥, α₄ mean ≤ and α₅ mean =. If (7B) α₅ (6C) and (6A) α₂ (3C), then
+(1) (12A) α₁ (7B)
+(2) (7B) α₁ (12A)
+(3) (7B) α₅ (12A)
+(4) (12A) α₅ (8B)
+= 2
+~ The statements say 7B = 6C and 6A < 3C. Doubling the second gives 12A < 6C. Since 6C = 7B, we get 12A < 7B, that is 7B > 12A, which is written (7B) α₁ (12A). Options 3 and 4 claim equality, which does not follow, and option 1 reverses the inequality.
+
+Q 75 | ana | Date, Time & Arrangement Problems
+If + denotes multiplication, × denotes subtraction, ÷ denotes addition and − denotes division, then 40 ÷ 8 − 6 + 12 × 5 + 9 − 3 =
+(1) 65
+(2) 61
+(3) 45
+(4) 41
+= 4
+~ Rewrite with the real operations: 40 + 8 ÷ 6 × 12 − 5 × 9 ÷ 3. Do division and multiplication first, left to right: 8 ÷ 6 × 12 = 16 and 5 × 9 ÷ 3 = 15. Then 40 + 16 − 15 = 41.
+
+Q 76 | mat | Arithmetical Ability
+If (64)^(2x) = (256)^(−y) = 2^(5/2), then 3x + 2y =
+(1) 1
+(2) 0
+(3) −1
+(4) 1/2
+= 2
+~ Write everything as powers of 2. 64^(2x) = 2^(12x), so 12x = 5/2 and x = 5/24. 256^(−y) = 2^(−8y), so −8y = 5/2 and y = −5/16. Then 3x + 2y = 15/24 − 10/16 = 5/8 − 5/8 = 0.
+
+Q 77 | mat | Arithmetical Ability
+If (√3)⁵ × 9² = 3ⁿ × 3√3, then the value of n is
+(1) 2
+(2) 3
+(3) 4
+(4) 5
+= 4
+~ Write both sides as powers of 3. Left: (√3)⁵ = 3^(5/2) and 9² = 3⁴, so the left side is 3^(5/2 + 4) = 3^(13/2). Right: 3√3 = 3^(3/2), so the right side is 3^(n + 3/2). Equating powers: n + 3/2 = 13/2, so n = 5.
+
+Q 78 | mat | Arithmetical Ability
+If a, b, c, d are non zero real numbers such that a : b = 4 : 7, b : c = c : d, a : d = 7 : 8 and d = 32, then the positive value of c is
+(1) 28
+(2) 28√2
+(3) 56
+(4) 56√2
+= 2
+~ From a : d = 7 : 8 and d = 32, a = 28. From a : b = 4 : 7, b = 28 × 7/4 = 49. Since b : c = c : d, c is the mean proportional: c² = bd = 49 × 32 = 1568 = 784 × 2. So c = 28√2 (taking the positive value).
+
+Q 79 | mat | Arithmetical Ability
+A bag contains Rs.10, Rs.20, Rs.50 notes in the ratio 9 : 8 : 5. If the total amount in the bag is Rs.625000, then the total value of Rs.10 and Rs.20 notes in the bag (in rupees) is
+(1) 312500
+(2) 12500
+(3) 156250
+(4) 3125
+= 1
+~ Let the numbers of notes be 9k, 8k and 5k. Their values are 90k, 160k and 250k, totalling 500k = 625000, so k = 1250. The Rs.10 and Rs.20 notes are worth 90k + 160k = 250k = 250 × 1250 = Rs.312500 (exactly half the total).
+
+Q 80 | mat | Arithmetical Ability
+1/√(11 + 2√18) + 1/√(11 − 2√18) =
+(1) 3/7
+(2) 4/7
+(3) 5/7
+(4) 6/7
+= 4
+~ 2√18 = 6√2, and 11 ± 6√2 = (3 ± √2)² because 9 + 2 = 11 and 2 × 3 × √2 = 6√2. So the square roots are 3 + √2 and 3 − √2. Then 1/(3 + √2) + 1/(3 − √2) = [(3 − √2) + (3 + √2)] / (9 − 2) = 6/7.
+
+Q 81 | mat | Arithmetical Ability
+If √[√(13 + 4√10) + √(14 − 6√5)] = m + √n, then 5m² + 2n² =
+(1) 11
+(2) 12
+(3) 13
+(4) 14
+= 3
+~ 13 + 4√10 = (2√2 + √5)², since 8 + 5 = 13 and 2 × 2√2 × √5 = 4√10. 14 − 6√5 = (3 − √5)², since 9 + 5 = 14. Adding the roots: 2√2 + √5 + 3 − √5 = 3 + 2√2 = (1 + √2)². Its square root is 1 + √2, so m = 1 and n = 2. Then 5m² + 2n² = 5 + 8 = 13.
+
+Q 82 | mat | Arithmetical Ability
+Find the number of positive integers less than 100 which are not relatively prime to 100.
+(1) 40
+(2) 60
+(3) 70
+(4) 65
+= 2
+~ 100 = 2² × 5², so the numbers from 1 to 100 that are coprime to 100 number φ(100) = 100 × (1 − 1/2)(1 − 1/5) = 40. The rest, 100 − 40 = 60, share a factor 2 or 5 with 100, and TGCHE's key gives 60. Strictly, "less than 100" leaves out 100 itself, which would give 59; the key's answer counts up to 100.
+
+Q 83 | mat | Arithmetical Ability
+The number of positive divisors of 2025 is
+(1) 13
+(2) 14
+(3) 15
+(4) 16
+= 3
+~ Factorise: 2025 = 45² = (3² × 5)² = 3⁴ × 5². The number of divisors is the product of (each exponent + 1): (4 + 1)(2 + 1) = 5 × 3 = 15. This works because every divisor is 3ᵃ × 5ᵇ with a from 0 to 4 and b from 0 to 2.
+
+Q 84 | mat | Arithmetical Ability
+What is the maximum number of students among whom 200 pens and 320 pencils can be distributed in equal number?
+(1) 18
+(2) 24
+(3) 36
+(4) 40
+= 4
+~ The number of students must divide both 200 and 320, and we want the largest such number, which is the HCF. 200 = 2³ × 5² and 320 = 2⁶ × 5, so HCF = 2³ × 5 = 40. Each of the 40 students gets 5 pens and 8 pencils.
+
+Q 85 | mat | Arithmetical Ability
+If the GCD of the polynomials 2x² − 9x + l and 2x² + x − k is 2x − 5, then k² + l² =
+(1) 400
+(2) 425
+(3) 320
+(4) 325
+= 4
+~ Since 2x − 5 divides both, x = 5/2 is a root of each. First: 2(25/4) − 9(5/2) + l = 12.5 − 22.5 + l = 0, so l = 10. Second: 12.5 + 2.5 − k = 0, so k = 15. Then k² + l² = 225 + 100 = 325.
+
+Q 86 | mat | Arithmetical Ability
+Which of the following is a rational number?
+(1) √(8√2 + 2√30) / ⁴√2
+(2) √(8√2 + 2√30) / [⁴√2 (√3 − √5)]
+(3) √(8√2 + 2√30) / [⁴√2 (√3 + √5)]
+(4) √(8√2 + 2√30) / [∛2 (√3 + √2)]
+= 3
+~ Take √2 out: 8√2 + 2√30 = √2 (8 + 2√15) = √2 (√3 + √5)², because 3 + 5 = 8 and 2√3√5 = 2√15. So √(8√2 + 2√30) = ⁴√2 (√3 + √5). Dividing by ⁴√2 (√3 + √5) gives exactly 1, a rational number. The other options leave √3, √5 or roots of 2 behind.
+
+Q 87 | mat | Arithmetical Ability
+Which positive integer among the following has its square root not a rational number?
+(1) 3025
+(2) 6025
+(3) 9025
+(4) 11025
+= 2
+~ A whole number has a rational square root only if it is a perfect square. 3025 = 55², 9025 = 95² and 11025 = 105². But 77² = 5929 and 78² = 6084, so 6025 lies between two squares and is not a perfect square; its square root is irrational.
+
+Q 88 | mat | Arithmetical Ability
+Let a = 7 − 4√3, b = 4 − √15, c = 8 − 3√7, d = 5 − 2√6, e = 6 − √35. Then the increasing order of these numbers is
+(1) d, b, a, e, c
+(2) b, d, e, a, c
+(3) c, a, e, d, b
+(4) b, d, a, e, c
+= 3
+~ Each number has product 1 with its conjugate, e.g. (7 − 4√3)(7 + 4√3) = 49 − 48 = 1. So a = 1/(7 + 4√3) ≈ 1/13.93, b = 1/(4 + √15) ≈ 1/7.87, c = 1/(8 + 3√7) ≈ 1/15.94, d = 1/(5 + 2√6) ≈ 1/9.90, e = 1/(6 + √35) ≈ 1/11.92. The bigger the denominator, the smaller the number, so the increasing order is c, a, e, d, b.
+
+Q 89 | mat | Arithmetical Ability
+Let a = 2^(5/32), b = 2^(1/12) · 3^(1/48), c = 6^(1/18), d = 2^(1/8) · 3^(1/24). Then the decreasing order of these numbers is
+(1) d, a, b, c
+(2) a, d, c, b
+(3) d, a, c, b
+(4) a, b, c, d
+= 3
+~ Compare logarithms (log 2 ≈ 0.301, log 3 ≈ 0.477). log a = 5/32 × 0.301 ≈ 0.0470; log b = 0.301/12 + 0.477/48 ≈ 0.0251 + 0.0099 = 0.0350; log c = (0.301 + 0.477)/18 ≈ 0.0432; log d = 0.301/8 + 0.477/24 ≈ 0.0376 + 0.0199 = 0.0575. Largest to smallest: d, a, c, b.
+
+Q 90 | mat | Arithmetical Ability
+The price of coffee powder is increased by 25%. How much percent a house holder must reduce the consumption of coffee powder, so as not to increase the expenditure on coffee?
+(1) 25%
+(2) 30%
+(3) 20%
+(4) 22%
+= 3
+~ If the price rises by r%, consumption must fall by r/(100 + r) × 100%. Here 25/125 × 100 = 20%. Check: price 100 → 125; with consumption 0.8 of before, spending is 125 × 0.8 = 100, unchanged. Note that the cut (20%) is smaller than the price rise (25%), because the higher price is the base.
+
+Q 91 | mat | Arithmetical Ability
+An ore contains 20% of metal. How many tons of ore is required to obtain 690 tons of metal?
+(1) 3150
+(2) 3250
+(3) 3450
+(4) 3650
+= 3
+~ 20% of the ore is metal, so ore × 0.20 = 690. Ore = 690 ÷ 0.20 = 690 × 5 = 3450 tons. Check: 20% of 3450 is 690 tons of metal, as required. In other words, every 5 tons of ore yield 1 ton of metal.
+
+Q 92 | mat | Arithmetical Ability
+The marked price of TV is Rs.48000. By allowing a festival discount of 10% the profit on the sale is 8%. If there is no discount, what would be the percentage of profit?
+(1) 27
+(2) 24
+(3) 22
+(4) 20
+= 4
+~ Selling price after a 10% discount = 0.9 × 48000 = Rs.43200. This gives 8% profit, so cost price = 43200 ÷ 1.08 = Rs.40000. Without discount the TV sells at Rs.48000, a profit of 8000 on 40000, which is 20%.
+
+Q 93 | mat | Arithmetical Ability
+If the profit that can be derived on selling an article for Rs.950 is twice the profit that can be derived on selling the same article for Rs.650, then to derive a profit of 30% on the same article, the article has to be sold for (in rupees)
+(1) 400
+(2) 410
+(3) 455
+(4) 460
+= 3
+~ Let the cost price be C. Then 950 − C = 2(650 − C) = 1300 − 2C, which gives C = 350. For a 30% profit the selling price is 1.3 × 350 = Rs.455. Check: at Rs.950 the profit is 600 and at Rs.650 it is 300, and 600 is indeed twice 300.
+
+Q 94 | mat | Arithmetical Ability
+Three persons A, B and C start a business with investments Rs.40000, Rs.50000, Rs.60000 respectively. After a few months C left the business. At the end of the year, C's share in the year end profit is 4/13 of the total profit. Then C stayed in the business only for first
+(1) 9 months
+(2) 8 months
+(3) 7 months
+(4) 6 months
+= 2
+~ Profit is shared in the ratio of investment × time. A: 40000 × 12 = 480000; B: 50000 × 12 = 600000; C: 60000 × t. C's share: 60000t / (1080000 + 60000t) = 4/13. In thousands: 13 × 60t = 4(1080 + 60t), so 780t = 4320 + 240t, 540t = 4320 and t = 8 months.
+
+Q 95 | mat | Arithmetical Ability
+In a business investment of Xavier, Younus are in the ratio 3 : 4. The time for which Xavier was there in the business is 2 times that of Younus. If the total profit was Rs.120000 at the end of the year, then the share of Xavier (in rupees) is
+(1) 68000
+(2) 75000
+(3) 48000
+(4) 72000
+= 4
+~ Profit ratio = investment × time. Xavier: 3 × 2 = 6; Younus: 4 × 1 = 4. So the ratio is 6 : 4 = 3 : 2, and Xavier's share is 3/5 × 120000 = Rs.72000, and Younus gets the remaining Rs.48000. Note that the longer stay more than makes up for Xavier's smaller investment.
+
+Q 96 | mat | Arithmetical Ability
+Pipe A can fill an empty tank in 6 hours and another pipe B can empty the full tank in 4 hours. Pipe A is opened at 6.00 am and after 3 hours pipe B is opened. The time by which the tank will be empty is
+(1) 12.30 pm
+(2) 2.00 pm
+(3) 2.30 pm
+(4) 3.00 pm
+= 4
+~ In the first 3 hours A fills 3/6 = 1/2 of the tank, so at 9.00 am it is half full. With both open, the tank empties at 1/4 − 1/6 = 1/12 of the tank per hour. Emptying half the tank takes (1/2) ÷ (1/12) = 6 hours, so it is empty at 9.00 am + 6 hours = 3.00 pm.
+
+Q 97 | mat | Arithmetical Ability
+Two pipes A and B can separately fill an empty cistern in 48 minutes and 60 minutes respectively. If both A and B are opened together and after 20 minutes B is turned off, then how many minutes will it take for the cistern to be filled?
+(1) 42
+(2) 40
+(3) 36
+(4) 32
+= 4
+~ Together the pipes fill 1/48 + 1/60 = 5/240 + 4/240 = 9/240 per minute. In 20 minutes they fill 180/240 = 3/4. The remaining 1/4 is filled by A alone in (1/4) × 48 = 12 minutes. Total time = 20 + 12 = 32 minutes.
+
+Q 98 | mat | Arithmetical Ability
+One-third of a certain journey is covered at 25 kmph, one-fourth at 30 kmph and the rest at 50 kmph. What is the average speed during the whole journey?
+(1) 32⅓ kmph
+(2) 35⅓ kmph
+(3) 33⅓ kmph
+(4) 38⅓ kmph
+= 3
+~ Take the journey as 300 km (divisible by 3 and 4). First 100 km at 25 kmph takes 4 h; next 75 km at 30 kmph takes 2.5 h; the remaining 125 km at 50 kmph takes 2.5 h. Total time 9 h, so the average speed is 300 ÷ 9 = 33⅓ kmph.
+
+Q 99 | mat | Arithmetical Ability
+Two persons P and Q walk from A to B, a distance of 14 km at 3 and 4 kmph respectively. Q reaches B and returns immediately and meets P at C. What is the distance between A and C (in kms)?
+(1) 12
+(2) 13
+(3) 10
+(4) 9
+= 1
+~ When they meet, together they have walked the full way to B and Q's extra part back, which is 2 × 14 = 28 km. Their combined speed is 3 + 4 = 7 kmph, so they meet after 28 ÷ 7 = 4 hours. In that time P walks 3 × 4 = 12 km, so AC = 12 km.
+
+Q 100 | mat | Arithmetical Ability
+Working independently A and B can complete a piece of work in 6 days and 10 days respectively. Now A starts the work and after 2 days B joins A. In how many days will the work be completed from the day A starts working?
+(1) 5½
+(2) 5
+(3) 4½
+(4) 4
+= 3
+~ In the first 2 days A does 2/6 = 1/3 of the work, leaving 2/3. Together A and B do 1/6 + 1/10 = 8/30 = 4/15 per day, so the rest takes (2/3) ÷ (4/15) = 10/4 = 2½ days. Total time = 2 + 2½ = 4½ days.
+
+Q 101 | mat | Arithmetical Ability
+Two persons A and B together can complete a piece of work in 12 days, whereas B and C together can complete the same work in 16 days. All the three persons start working together to complete the work. For some reasons A quits after working for 5 days and B leaves the job after working for 7 days, and C continues till the completion of the work, working 13 days from the beginning. How many days will it take for B alone to complete the work?
+(1) 40
+(2) 42
+(3) 45
+(4) 48
+= 4
+~ Let the daily work rates be a, b, c, with a + b = 1/12 and b + c = 1/16. The whole work is 5a + 7b + 13c = 1. Write this as 5(a + b) + 2(b + c) + 11c = 1, i.e. 5/12 + 2/16 + 11c = 1, so 11c = 1 − 10/24 − 3/24 = 11/24 and c = 1/24. Then b = 1/16 − 1/24 = 1/48, so B alone needs 48 days.
+
+Q 102 | mat | Arithmetical Ability
+If the diagonals of a rhombus are 12 cm and 16 cm, then its area, in sq. cm, is
+(1) 72
+(2) 192
+(3) 88
+(4) 96
+= 4
+~ The area of a rhombus is half the product of its diagonals: ½ × 12 × 16 = 96 sq. cm. (192 is the full product, a common slip when the ½ is forgotten.)
+
+Q 103 | mat | Arithmetical Ability
+A rectangular park has dimensions 64 m and 48 m. A path of width 4 m is laid down inside around the park wall. The cost of fixing tiles on this path at the rate of Rs. 70 per sq. m, in rupees, is
+(1) 58240
+(2) 64320
+(3) 42640
+(4) 72160
+= 1
+~ The path is inside, so the inner rectangle measures (64 − 8) × (48 − 8) = 56 × 40 = 2240 sq. m. The park is 64 × 48 = 3072 sq. m. Path area = 3072 − 2240 = 832 sq. m. Cost = 832 × 70 = Rs. 58,240.
+
+Q 104 | mat | Arithmetical Ability
+If a solid sphere of radius 10 cm is moulded into 8 spherical balls of equal radius, then the surface area of each ball is (in sq. cm)
+(1) 500π
+(2) 250π
+(3) 510π
+(4) 75π
+= 3
+~ Volume is conserved: (4/3)π(10)³ = 8 × (4/3)πr³, so r³ = 1000/8 = 125 and r = 5 cm. Each ball's surface area is 4πr² = 4π × 25 = 100π sq. cm. TGCHE's master paper marks 510π (option 3), which is kept here as the official answer, but by this working the correct value is 100π, which is not among the options.
+
+Q 105 | mat | Arithmetical Ability
+If the breadth of a rectangular plot is 75% of its length and the perimeter of the plot is 1050 metres, then what is its area (in sq. m)?
+(1) 650
+(2) 75000
+(3) 57500
+(4) 67500
+= 4
+~ Let length = l, breadth = 0.75l. Perimeter 2(l + 0.75l) = 3.5l = 1050, so l = 300 m and breadth = 225 m. Area = 300 × 225 = 67,500 sq. m.
+
+Q 106 | mat | Arithmetical Ability
+A solid hemisphere of radius 8 cm is melted and cast to form a solid right circular cylinder such that the ratio of the curved surface area to the total surface area of the cylinder is 4 : 7. Then the cube of the base radius of the cylinder is
+(1) 128
+(2) 256
+(3) 512
+(4) 64
+= 2
+~ For the cylinder, CSA/TSA = 2πrh / 2πr(h + r) = h/(h + r) = 4/7, so 7h = 4h + 4r and h = 4r/3. Volume of hemisphere = (2/3)π(8)³ = 1024π/3. Cylinder volume πr²h = πr² × 4r/3 = 4πr³/3. Equating: 4r³ = 1024, so r³ = 256.
+
+Q 107 | mat | Arithmetical Ability
+The perimeter of a circle is equal to that of a square, then the ratio of their areas is
+(1) 22 : 7
+(2) 14 : 11
+(3) 7 : 22
+(4) 11 : 14
+= 2
+~ Let the circle's radius be r and the square's side a. 2πr = 4a gives a = πr/2. Area ratio = πr² : (πr/2)² = πr² : π²r²/4 = 4 : π. With π = 22/7, 4 : 22/7 = 28 : 22 = 14 : 11. The circle always encloses more area than a square of the same perimeter.
+
+Q 108 | mat | Arithmetical Ability
+Find the time taken by a man to make 5 rounds of a square field with side 300 m at a speed of 4 kmph.
+(1) 90 min
+(2) 60 min
+(3) 80 min
+(4) 120 min
+= 1
+~ One round = perimeter = 4 × 300 = 1200 m, so 5 rounds = 6000 m = 6 km. Time = distance/speed = 6/4 = 1.5 hours = 90 minutes.
+
+Q 109 | mat | Arithmetical Ability
+If x₁, x₂, x₃, x₄, x₅ and x₆ are respectively the remainders when 150, 250, 350, 450, 550 and 650 are divided by 19, then what is the greatest number among x₁, x₂, x₃, x₄, x₅ and x₆?
+(1) x₄
+(2) x₃
+(3) x₅
+(4) x₆
+= 3
+~ Find each remainder: 150 = 19×7 + 17; 250 = 19×13 + 3; 350 = 19×18 + 8; 450 = 19×23 + 13; 550 = 19×28 + 18; 650 = 19×34 + 4. So x₁…x₆ = 17, 3, 8, 13, 18, 4. The greatest is 18 = x₅.
+
+Q 110 | mat | Arithmetical Ability
+The remainder when 23⁸⁵ + 15⁸⁵ is divided by 19 is
+(1) 0
+(2) 17
+(3) 7
+(4) 11
+= 1
+~ For an odd power n, aⁿ + bⁿ is always divisible by a + b. Here n = 85 is odd and a + b = 23 + 15 = 38 = 2 × 19. So 23⁸⁵ + 15⁸⁵ is divisible by 38, hence by 19, and the remainder is 0.
+
+Q 111 | mat | Algebraical & Geometrical Ability
+In a hostel of 220 inmates, 80 people read newspaper A, 100 people read newspaper B, 120 people read newspaper C, 40 read both A and B, 50 read both B and C, 60 read both A and C and 25 read all three newspapers. Then the number of inmates who do not read any of these papers A, B, C, is
+(1) 175
+(2) 45
+(3) 125
+(4) 95
+= 2
+~ By inclusion–exclusion, n(A ∪ B ∪ C) = 80 + 100 + 120 − 40 − 50 − 60 + 25 = 175 inmates read at least one paper. Those who read none = 220 − 175 = 45. (175 is the trap answer: it counts readers, not non-readers.)
+
+Q 112 | mat | Algebraical & Geometrical Ability
+If A, B are two sets, then A − [A − {A − (A − B)}] =
+(1) A ∩ B
+(2) B
+(3) A − B
+(4) A ∪ B
+= 1
+~ Work from the inside out. A − B removes the common part, so A − (A − B) = A ∩ B. Next, A − (A ∩ B) = A − B. Finally, A − (A − B) = A ∩ B. So the whole expression equals A ∩ B.
+
+Q 113 | mat | Algebraical & Geometrical Ability
+Two cubic polynomials f(x) and g(x) have 2x² + 7x + 5 as a common factor. If 1 and 2 are respectively the zeros of f(x) and g(x), then the zeros of (f(x) − g(x)) are
+(1) 0, 5
+(2) both positive
+(3) both negative
+(4) of opposite signs
+= 3
+~ Take f(x) = (2x² + 7x + 5)(x − 1) and g(x) = (2x² + 7x + 5)(x − 2). Then f(x) − g(x) = (2x² + 7x + 5)[(x − 1) − (x − 2)] = 2x² + 7x + 5 = (2x + 5)(x + 1). Its zeros are −1 and −5/2, both negative.
+
+Q 114 | mat | Algebraical & Geometrical Ability
+If one of the zeros of the cubic polynomial x³ + ax² + bx + c is −1, then the product of the other two zeros is
+(1) b − a + 1
+(2) b − a − 1
+(3) a − b + 1
+(4) a − b − 1
+= 1
+~ Since −1 is a zero, (−1)³ + a(1) + b(−1) + c = 0, i.e. c = 1 − a + b. For a monic cubic, the product of the three zeros is −c. If the other zeros are p and q, then (−1)pq = −c, so pq = c = b − a + 1.
+
+Q 115 | mat | Algebraical & Geometrical Ability
+If ax⁴ + bx³ + 2x² + 4 is divisible by x² − x − 2, then (a, b) =
+(1) (5/2, 7/2)
+(2) (5/2, −7/2)
+(3) (−5/2, 7/2)
+(4) (−5/2, −7/2)
+= 3
+~ x² − x − 2 = (x − 2)(x + 1), so the polynomial must vanish at x = 2 and x = −1. At x = 2: 16a + 8b + 8 + 4 = 0, i.e. 4a + 2b = −3. At x = −1: a − b + 2 + 4 = 0, i.e. a − b = −6. Doubling the second and adding: 6a = −15, so a = −5/2 and b = a + 6 = 7/2.
+
+Q 116 | mat | Algebraical & Geometrical Ability
+The remainders when the polynomial f(x) is divided by (x − 1) and (x + 1) are 6 and 8 respectively. Then the remainder when f(x) is divided by (x − 1)(x + 1) is
+(1) x + 7
+(2) −x + 7
+(3) x − 7
+(4) −x − 7
+= 2
+~ Dividing by a quadratic leaves a remainder of degree at most 1, say px + q. By the remainder theorem, f(1) = p + q = 6 and f(−1) = −p + q = 8. Adding gives 2q = 14, q = 7, and then p = −1. The remainder is −x + 7.
+
+Q 117 | mat | Algebraical & Geometrical Ability
+If 12/(3x − y) + 13/(2x + y) = 14 and 18/(3x − y) + 39/(2x + y) = 21, then x − y =
+(1) 7/10
+(2) −7/10
+(3) −17/10
+(4) 17/10
+= 1
+~ Put u = 1/(3x − y) and v = 1/(2x + y): 12u + 13v = 14 and 18u + 39v = 21. Tripling the first gives 36u + 39v = 42; subtracting the second gives 18u = 21, u = 7/6, and then 13v = 14 − 14 = 0. As printed, v = 1/(2x + y) cannot be 0, so the system has no solution; the paper's data seem to contain a misprint. TGCHE's master paper marks 7/10 (option 1), and that official answer is kept here.
+
+Q 118 | mat | Algebraical & Geometrical Ability
+The present age of a father is 5 times the age of his son. Five years hence the father's age will be three times the age of the son. Then the present age of the father exceeds the present age of his son by
+(1) 25
+(2) 20
+(3) 15
+(4) 18
+= 2
+~ Let the son be s years old, so the father is 5s. In five years: 5s + 5 = 3(s + 5) = 3s + 15, so 2s = 10 and s = 5. The father is 25, and the difference is 25 − 5 = 20 years.
+
+Q 119 | mat | Algebraical & Geometrical Ability
+α + 12/α = 3 ⇒ α³ + 3α + 72 =
+(1) 36
+(2) 18
+(3) 12
+(4) −36
+= 1
+~ Multiply by α: α² − 3α + 12 = 0, so α² = 3α − 12. Then α³ = α·α² = 3α² − 12α = 3(3α − 12) − 12α = −3α − 36. Hence α³ + 3α + 72 = −3α − 36 + 3α + 72 = 36.
+
+Q 120 | mat | Algebraical & Geometrical Ability
+1·(1/5) + 2·(1/5²) + 4·(1/5³) + … + 512·(1/5¹⁰) =
+(1) ¼(1 − (2/5)¹⁰)
+(2) ⅓(1 + (2/5)¹⁰)
+(3) ⅓(1 − (2/5)¹⁰)
+(4) ⅙(1 + (2/5)¹⁰)
+= 3
+~ The terms are 1/5, 2/25, 4/125, …, a geometric progression with first term a = 1/5 and common ratio r = 2/5; 512 = 2⁹, so there are 10 terms. Sum = a(1 − r¹⁰)/(1 − r) = (1/5)(1 − (2/5)¹⁰)/(3/5) = ⅓(1 − (2/5)¹⁰).
+
+Q 121 | mat | Algebraical & Geometrical Ability
+9 + 99 + 999 + … (to n terms) =
+(1) 10(10ⁿ − 1)/9 − n
+(2) (1/99)((10ⁿ − 1)/9 − n)
+(3) 10(10ⁿ − 1)/9 + n
+(4) (10ⁿ − 1)/9 + n
+= 1
+~ Write each term as a power of 10 minus 1: (10 − 1) + (10² − 1) + … + (10ⁿ − 1) = (10 + 10² + … + 10ⁿ) − n. The GP sum is 10(10ⁿ − 1)/(10 − 1) = 10(10ⁿ − 1)/9. So the total is 10(10ⁿ − 1)/9 − n. Check with n = 2: 10 × 99/9 − 2 = 108 = 9 + 99.
+
+Q 122 | mat | Algebraical & Geometrical Ability
+(sin A + sin 3A)/(cos A + cos 3A) =
+(1) sin 2A
+(2) cos 2A
+(3) tan A
+(4) tan 2A
+= 4
+~ Use sum-to-product formulas: sin 3A + sin A = 2 sin 2A cos A and cos 3A + cos A = 2 cos 2A cos A. Dividing, the common factor 2 cos A cancels, leaving sin 2A/cos 2A = tan 2A.
+
+Q 123 | mat | Algebraical & Geometrical Ability
+√(tan⁴x + 4sec²x) =
+(1) 2 − sec²x
+(2) 1 − sec²x
+(3) 1 + sec²x
+(4) 2 + sec²x
+= 3
+~ Using sec²x = 1 + tan²x: tan⁴x + 4sec²x = tan⁴x + 4tan²x + 4 = (tan²x + 2)². The square root is tan²x + 2 (always positive) = (sec²x − 1) + 2 = 1 + sec²x.
+
+Q 124 | mat | Algebraical & Geometrical Ability
+sin θ + cosec θ = 2 ⇒ sin²θ + cosec²θ =
+(1) 1
+(2) 4
+(3) 2
+(4) 0
+= 3
+~ Square both sides: sin²θ + 2 sin θ cosec θ + cosec²θ = 4. Since sin θ · cosec θ = 1, this gives sin²θ + cosec²θ = 4 − 2 = 2. (Indeed sin θ = 1 is the only solution, and 1 + 1 = 2.)
+
+Q 125 | mat | Algebraical & Geometrical Ability
+(sin 23° + cos 48° + sin 43° + cos 61°)/(cos 47° + sin 29° + sin 42° + cos 67°) =
+(1) 1/2
+(2) 1
+(3) √3/2
+(4) −1
+= 2
+~ Use sin θ = cos(90° − θ). In the numerator: sin 23° = cos 67°, cos 48° = sin 42°, sin 43° = cos 47° and cos 61° = sin 29°. So the numerator becomes cos 67° + sin 42° + cos 47° + sin 29°, exactly the denominator. The ratio is 1.
+
+Q 126 | mat | Algebraical & Geometrical Ability
+Two persons standing on either side of a temple of 30 m height observe its top at angles of elevation 30° and 60° respectively. Then the distance (in metres) between the two persons is
+(1) 30√3
+(2) 40
+(3) 40√3
+(4) 30(√3 + 1)
+= 3
+~ Distance of each person from the foot = height × cot(angle). First person: 30 cot 30° = 30√3 m. Second: 30 cot 60° = 30/√3 = 10√3 m. They stand on opposite sides, so the distance between them is 30√3 + 10√3 = 40√3 m.
+
+Q 127 | mat | Algebraical & Geometrical Ability
+The points (−4, 0), (4, 0) and (0, 3) are the vertices of a
+(1) Right angled triangle
+(2) Isosceles triangle
+(3) Equilateral triangle
+(4) Scalene triangle
+= 2
+~ Side lengths: between (−4, 0) and (4, 0) is 8; from (0, 3) to each of the other points is √(16 + 9) = 5. Two equal sides (5, 5) and a third of 8 make it isosceles. It is not right-angled, since 5² + 5² = 50 ≠ 64.
+
+Q 128 | mat | Algebraical & Geometrical Ability
+In the following figure, three lines l₁, l₂, l₃ are concurrent at the point O. Find the value of k.
+(1) 2/3
+(2) 7/8
+(3) 7/9
+(4) 1/3
+= 3
+~ Below line l₃, the angles x°, y° and 100° together make a straight angle: x + y + 100 = 180, so x + y = 80. The angle y° is vertically opposite to (x + 10)°, so y = x + 10. Solving, 2x + 10 = 80, x = 35 and y = 45. The angle ky° is vertically opposite to x°, so ky = 35 and k = 35/45 = 7/9.
+! img/tgicet25s3-q128.png
+
+Q 129 | mat | Algebraical & Geometrical Ability
+If the lengths of adjacent sides of a parallelogram are 12 cm and 14 cm and the length of one of its diagonals is 16 cm, then the length of the other diagonal (in cm) is
+(1) √106
+(2) 2√106
+(3) 3√106
+(4) √212
+= 2
+~ In a parallelogram the sum of the squares of the diagonals equals the sum of the squares of all four sides: d₁² + d₂² = 2(a² + b²) = 2(144 + 196) = 680. With d₁ = 16, d₂² = 680 − 256 = 424, so d₂ = √424 = 2√106 cm.
+
+Q 130 | mat | Algebraical & Geometrical Ability
+ABCD is a trapezium in which AB is parallel to CD. P and Q are midpoints of AD and BC respectively. If AB = 8 cm and PQ = 6 cm, then CD = (in cm)
+(1) 2
+(2) 7
+(3) 3
+(4) 4
+= 4
+~ The segment joining the midpoints of the non-parallel sides of a trapezium (the mid-segment) equals half the sum of the parallel sides: PQ = (AB + CD)/2. So 6 = (8 + CD)/2, giving CD = 12 − 8 = 4 cm.
+
+Q 131 | mat | Algebraical & Geometrical Ability
+PAB and PCD are secants drawn from an external point P to a circle, cutting the circle in A, B and C, D respectively. If PA = 5 cm, AB = 8 cm, PC = 4 cm and CD = x cm, then x =
+(1) 49/4
+(2) 7/2
+(3) 25/4
+(4) 5/2
+= 1
+~ By the secant–secant (power of a point) theorem, PA × PB = PC × PD. PB = 5 + 8 = 13 and PD = 4 + x. So 5 × 13 = 4(4 + x), 65 = 16 + 4x, 4x = 49 and x = 49/4 cm.
+
+Q 132 | mat | Algebraical & Geometrical Ability
+From a point Q, the length of the tangent to a circle is 24 cm and the distance of Q from the centre is 25 cm. The radius of the circle, in cm, is
+(1) 7
+(2) 12
+(3) 15
+(4) 24.5
+= 1
+~ The radius to the point of contact is perpendicular to the tangent, so radius, tangent and the line to the centre form a right triangle with hypotenuse 25. Radius = √(25² − 24²) = √(625 − 576) = √49 = 7 cm.
+
+Q 133 | mat | Algebraical & Geometrical Ability
+If the slope of the line passing through the points (5, 6) and (4, k) is 3, then k =
+(1) 3/2
+(2) 2
+(3) 3
+(4) 3/4
+= 3
+~ Slope = (k − 6)/(4 − 5) = (k − 6)/(−1) = 6 − k. Setting 6 − k = 3 gives k = 3.
+
+Q 134 | mat | Algebraical & Geometrical Ability
+If A(2, 3), B(5, k) and C(3, 4) form a triangle with the slope of AB being 2, what is the area (in sq. units) of ΔABC?
+(1) 9/2
+(2) 5
+(3) 4
+(4) 3/2
+= 1
+~ Slope of AB = (k − 3)/(5 − 2) = 2 gives k = 9, so B = (5, 9). Area = ½|x₁(y₂ − y₃) + x₂(y₃ − y₁) + x₃(y₁ − y₂)| = ½|2(9 − 4) + 5(4 − 3) + 3(3 − 9)| = ½|10 + 5 − 18| = 3/2. TGCHE's master paper marks 9/2 (option 1), which is kept here as the official answer, although this working gives 3/2 (option 4).
+
+Q 135 | mat | Algebraical & Geometrical Ability
+The equation of the line passing through the point (−4, 5) and parallel to the Y-axis is
+(1) y − 5 = 0
+(2) x + 4 = 0
+(3) x + 5 = 0
+(4) y + 5 = 0
+= 2
+~ A line parallel to the Y-axis is vertical, so every point on it has the same x-coordinate. Through (−4, 5) that is x = −4, i.e. x + 4 = 0. (y − 5 = 0 would be the line parallel to the X-axis.)
+
+Q 136 | mat | Algebraical & Geometrical Ability
+If θ is the acute angle between the lines y = 5x and y = 7x, then tan θ =
+(1) 12/35
+(2) −12/35
+(3) 1/18
+(4) −1/18
+= 3
+~ For slopes m₁ = 5 and m₂ = 7, the acute angle satisfies tan θ = |(m₂ − m₁)/(1 + m₁m₂)| = |2/(1 + 35)| = 2/36 = 1/18. It is positive because θ is acute.
+
+Q 137 | mat | Algebraical & Geometrical Ability
+The equation of the straight line which is inclined at an angle of 135° to the X-axis and making an intercept of 0 units on the Y-axis is
+(1) x − y = 0
+(2) x + √3y = 0
+(3) √2x + y = 0
+(4) x + y = 0
+= 4
+~ Slope m = tan 135° = −1 and the y-intercept is c = 0. Using y = mx + c: y = −x, i.e. x + y = 0. The line passes through the origin and makes 45° with the negative X-axis.
+
+Q 138 | mat | Algebraical & Geometrical Ability
+The equation of the straight line whose slope is 2/3 and y-intercept 2 is
+(1) 2x + 3y − 6 = 0
+(2) 2x − 3y − 6 = 0
+(3) 2x + 3y + 6 = 0
+(4) 2x − 3y + 6 = 0
+= 4
+~ Using y = mx + c with m = 2/3 and c = 2: y = (2/3)x + 2. Multiply by 3: 3y = 2x + 6, i.e. 2x − 3y + 6 = 0. Check: x = 0 gives y = 2.
+
+Q 139 | mat | Algebraical & Geometrical Ability
+If the line y = 7x + 9 meets the coordinate axes in A, B respectively, then the area of triangle OAB, in square units, is
+(1) 9/7
+(2) 81/7
+(3) 81/28
+(4) 81/14
+= 4
+~ On the X-axis (y = 0): x = −9/7, so A = (−9/7, 0). On the Y-axis (x = 0): y = 9, so B = (0, 9). OAB is right-angled at O with legs 9/7 and 9. Area = ½ × 9/7 × 9 = 81/14 square units.
+
+Q 140 | mat | Algebraical & Geometrical Ability
+The equation of the median AD of the triangle ABC, where D is the midpoint of BC and the vertices are A(−6, −7), B(4, 6) and C(2, 4), is
+(1) 9y − 12x − 9 = 0
+(2) 12y + 9x − 12 = 0
+(3) 6x + 7y + 18 = 0
+(4) 7y + 6x − 18 = 0
+= 1
+~ D = ((4 + 2)/2, (6 + 4)/2) = (3, 5). Slope of AD = (5 − (−7))/(3 − (−6)) = 12/9 = 4/3. Line: y − 5 = (4/3)(x − 3), so 3y − 15 = 4x − 12, i.e. 3y − 4x − 3 = 0. Multiplying by 3 gives 9y − 12x − 9 = 0.
+
+Q 141 | mat | Statistical Ability
+If the mean of 9, 12, 15, 9, 16, 18, 16, 19, 14, 15, x, 18 is 2x, then the value of x is
+(1) 8
+(2) 7
+(3) 6
+(4) 5
+= 2
+~ There are 12 values. The known eleven add up to 9 + 12 + 15 + 9 + 16 + 18 + 16 + 19 + 14 + 15 + 18 = 161. Mean = (161 + x)/12 = 2x, so 161 + x = 24x, 23x = 161 and x = 7.
+
+Q 142 | mat | Statistical Ability
+The arithmetic mean of a data containing 50 observations is 30. While calculating the mean, instead of 54, 96, the numbers 32, 18 were taken into account. Now the actual mean is
+(1) 31
+(2) 32
+(3) 29
+(4) 33
+= 2
+~ Wrong total = 50 × 30 = 1500. Remove the wrong values (32 + 18 = 50) and add the correct ones (54 + 96 = 150): correct total = 1500 − 50 + 150 = 1600. Actual mean = 1600/50 = 32.
+
+Q 143 | mat | Statistical Ability
+The arithmetic mean of 10 numbers is 18 and the arithmetic mean of another n numbers is 36. If the arithmetic mean of all the numbers is 30, then n =
+(1) 15
+(2) 25
+(3) 30
+(4) 20
+= 4
+~ Total of the first group = 10 × 18 = 180; of the second = 36n. Combined mean: (180 + 36n)/(10 + n) = 30, so 180 + 36n = 300 + 30n, 6n = 120 and n = 20.
+
+Q 144 | mat | Statistical Ability
+If each one of 5², 6², 7², 8², 9², 10², 11² and 12² when divided by 13 leaves remainders a₁, a₂, a₃, a₄, a₅, a₆, a₇, a₈ respectively, then the median of these aᵢ's is
+(1) 8.5
+(2) 9.5
+(3) 10
+(4) 12
+= 2
+~ Remainders on division by 13: 25 → 12, 36 → 10, 49 → 10, 64 → 12, 81 → 3, 100 → 9, 121 → 4, 144 → 1. In order: 1, 3, 4, 9, 10, 10, 12, 12. With 8 values the median is the average of the 4th and 5th: (9 + 10)/2 = 9.5.
+
+Q 145 | mat | Statistical Ability
+Median of the following data is
+Marks: 23, 35, 40, 50, 55, 60, 80
+Frequency: 7, 8, 12, 10, 15, 10, 11
+(1) 55
+(2) 50
+(3) 40
+(4) 60
+= 2
+~ Total frequency N = 7 + 8 + 12 + 10 + 15 + 10 + 11 = 73, an odd number, so the median is the (73 + 1)/2 = 37th value. Cumulative frequencies: 7, 15, 27, 37, … The 37th value falls at marks 50 (cumulative frequency reaches 37 there), so the median is 50.
+
+Q 146 | mat | Statistical Ability
+Find the mode of the following frequency distribution.
+Class: 10–20, 20–30, 30–40, 40–50, 50–60, 60–70, 70–80
+Frequency: 5, 6, 8, 7, 6, 4, 4
+(1) 38.6
+(2) 36.6
+(3) 39.6
+(4) 40.6
+= 2
+~ The modal class is 30–40 (highest frequency 8). Mode = L + (f₁ − f₀)/(2f₁ − f₀ − f₂) × h = 30 + (8 − 6)/(16 − 6 − 7) × 10 = 30 + 2/3 × 10 = 30 + 6.67 ≈ 36.67. Among the options this is 36.6.
+
+Q 147 | mat | Statistical Ability
+In a distribution, the mode is 120 and the median is 140, then find the arithmetic mean.
+(1) 140
+(2) 170
+(3) 160
+(4) 150
+= 4
+~ Use the empirical relation Mode = 3 Median − 2 Mean. So 120 = 3 × 140 − 2 × Mean = 420 − 2 Mean, giving 2 Mean = 300 and Mean = 150.
+
+Q 148 | mat | Statistical Ability
+When three fair dice are rolled, the probability that a prime number does not appear on any one of their faces is
+(1) 1/3
+(2) 1/2
+(3) 1/6
+(4) 1/8
+= 4
+~ The primes on a die are 2, 3 and 5, so each die shows a non-prime (1, 4 or 6) with probability 3/6 = 1/2. The three dice are independent, so the probability that none shows a prime is (1/2)³ = 1/8.
+
+Q 149 | mat | Statistical Ability
+A four digit number is formed with the digits 1, 2, 6 and 5 with no repetitions. Find the probability that a randomly selected such number is divisible by 5.
+(1) 1/3
+(2) 1/4
+(3) 1/6
+(4) 1/5
+= 2
+~ The four digits can be arranged in 4! = 24 ways. A number is divisible by 5 only if it ends in 5 (there is no 0); fixing 5 in the units place leaves 3! = 6 arrangements. Probability = 6/24 = 1/4.
+
+Q 150 | mat | Statistical Ability
+From the first 50 natural numbers, a number is selected at random. Find the probability that it is neither a multiple of 3 nor a multiple of 4.
+(1) 12/25
+(2) 11/25
+(3) 13/25
+(4) 17/25
+= 3
+~ Multiples of 3 up to 50: 16; multiples of 4: 12; multiples of both (i.e. of 12): 4. Multiples of 3 or 4 = 16 + 12 − 4 = 24. Neither = 50 − 24 = 26. Probability = 26/50 = 13/25.
+
+Q 151 | com | Vocabulary
+The dictator rules almost entirely by _______.
+(1) fiat
+(2) unanimity
+(3) euphoria
+(4) persuasion
+= 1
+~ A "fiat" is an order or decree given by someone with absolute authority, so a dictator who rules "by fiat" simply issues commands that must be obeyed without debate. "Unanimity" means complete agreement of everyone, which is not how a dictator works. "Euphoria" is a feeling of great happiness, and "persuasion" means convincing people with reasons. Only fiat fits the idea of one-man rule by decree.
+
+Q 152 | com | Vocabulary
+The _______ rainfall was welcome by farmers in the parched land.
+(1) capricious
+(2) copious
+(3) brazen
+(4) analogous
+= 2
+~ "Copious" means abundant or plentiful, so copious rainfall is a lot of rain, exactly what farmers on parched (very dry) land would welcome. "Capricious" means unpredictable or changing suddenly, which would not be welcome. "Brazen" means bold and shameless, used for people, and "analogous" means similar or comparable. So the word that fits the sentence is copious.
+
+Q 153 | com | Vocabulary
+Results are ________ .
+(1) awaited
+(2) waited
+(3) waiting
+(4) waits
+= 1
+~ "Await" is a transitive verb meaning to wait for something, so it can be used in the passive: "Results are awaited" means people are waiting for the results. "Wait" normally needs "for" (we wait for results), so "results are waited" is incorrect. "Results are waiting" would mean the results themselves are waiting, and "results are waits" is ungrammatical. Hence awaited is correct.
+
+Q 154 | com | Vocabulary
+The monk spent three years of his life as a ______ , praying and meditating.
+(1) pleasure-seeker
+(2) hedonist
+(3) tyrant
+(4) recluse
+= 4
+~ A "recluse" is a person who lives alone, away from society, often for religious reasons, which fits a monk spending years in prayer and meditation. A "pleasure-seeker" and a "hedonist" both mean someone devoted to enjoyment and pleasure, the opposite of a monk's life. A "tyrant" is a cruel ruler. So the monk lived as a recluse.
+
+Q 155 | com | Vocabulary
+Judges are expected to conduct themselves with _______.
+(1) propriety
+(2) quorum
+(3) indiscipline
+(4) indiscretion
+= 1
+~ "Propriety" means behaviour that is correct, proper and morally acceptable, which is exactly what judges are expected to show. A "quorum" is the minimum number of members needed for a meeting to be valid, so it does not fit. "Indiscipline" (lack of discipline) and "indiscretion" (careless or unwise behaviour) are the opposite of what is expected from a judge. So the answer is propriety.
+
+Q 156 | com | Vocabulary
+Choose the word or phrase similar in meaning to the word 'abeyance'
+(1) obedience
+(2) excitement
+(3) suspended action
+(4) discussion
+= 3
+~ "Abeyance" is a state of temporary suspension or inactivity: a plan "held in abeyance" is put on hold for now. So the closest meaning is suspended action. "Obedience" is a common trap because it sounds similar to "obeisance", but it means following orders. "Excitement" and "discussion" have no connection with the word.
+
+Q 157 | com | Vocabulary
+Synonym of the word 'efface'
+(1) face
+(2) encourage
+(3) obliterate
+(4) recognize
+= 3
+~ To "efface" means to rub out, erase or remove something completely, as in time had effaced the inscription. "Obliterate" also means to destroy or wipe out completely, so it is the synonym. "Face" only looks similar in spelling, "encourage" means to give support or confidence, and "recognize" means to identify something known. So efface = obliterate.
+
+Q 158 | com | Vocabulary
+Synonym of the word 'gaudy'
+(1) holy
+(2) whimsical
+(3) nervous
+(4) showy
+= 4
+~ "Gaudy" describes something extravagantly bright or showy, often in a tasteless way, such as gaudy jewellery or gaudy colours. "Showy" means striking and meant to attract attention, so it is the synonym. "Holy" means sacred, "whimsical" means playful or fanciful, and "nervous" means anxious, none of which relate to a flashy appearance.
+
+Q 159 | com | Vocabulary
+Antonym of the word 'tranquility'
+(1) calmness
+(2) commotion
+(3) peace
+(4) repose
+= 2
+~ "Tranquility" means a state of peace and calm. Its opposite is "commotion", a state of noisy confusion and disturbance. "Calmness", "peace" and "repose" (rest, quietness) are all synonyms of tranquility, not antonyms. For example, the tranquility of the village was broken by the commotion of the festival crowd. So the antonym is commotion.
+
+Q 160 | com | Vocabulary
+Antonym of the word 'nebulous'
+(1) indistinct
+(2) hazy
+(3) clear
+(4) vague
+= 3
+~ "Nebulous" means unclear, vague or ill-defined, like a nebulous idea; the word comes from "nebula", a cloud. Its opposite is "clear", meaning easy to see or understand. "Indistinct", "hazy" and "vague" all mean much the same as nebulous, so they are synonyms. The antonym is clear.
+
+Q 161 | com | Functional Grammar
+The boat was crossing the river (Change the voice)
+(1) The boat has crossed the river.
+(2) The river was being crossed by the boat.
+(3) The river was crossed by the boat.
+(4) The boat was crossed by the river.
+= 2
+~ The sentence is in the past continuous active (was + crossing). In the passive, the object "the river" becomes the subject and the verb becomes was/were + being + past participle: "The river was being crossed by the boat." Option 3 is past simple passive and loses the continuous sense, option 1 changes the tense and is still active, and option 4 swaps the meaning.
+
+Q 162 | com | Functional Grammar
+I ______ the house before he came.
+(1) am left
+(2) has left
+(3) had left
+(4) had leaved
+= 3
+~ When two actions happened in the past, the earlier one takes the past perfect (had + past participle) and the later one takes the simple past. My leaving came before his coming, so "I had left the house before he came." "Has left" does not agree with "I" and is present perfect, "am left" is passive in meaning, and "leaved" is not a correct form, since the past participle of leave is left.
+
+Q 163 | com | Functional Grammar
+By the time the meeting ends, he _____________ for four hours.
+(1) worked
+(2) will work
+(3) will have worked
+(4) works
+= 3
+~ "By the time + present simple" points to a moment in the future, and the action (working for four hours) will be complete at that moment. This calls for the future perfect tense: will have + past participle. So "By the time the meeting ends, he will have worked for four hours." "Worked" is past, "works" is present, and "will work" is simple future, which does not show completion before a future point.
+
+Q 164 | com | Functional Grammar
+I _________ the work yesterday.
+(1) have finished
+(2) had finished
+(3) will be finishing
+(4) finished
+= 4
+~ "Yesterday" names a definite time in the past, so the simple past tense is used: "I finished the work yesterday." The present perfect ("have finished") cannot be used with a finished past time like yesterday. The past perfect ("had finished") needs a second, later past action to compare with, and "will be finishing" is future continuous, which clashes with yesterday.
+
+Q 165 | com | Functional Grammar
+May God bless you.
+(Change the voice)
+(1) God will bless you.
+(2) May you be blessed by God.
+(3) God has been blessing you.
+(4) You are blessed by God.
+= 2
+~ This is an optative sentence, one that expresses a wish or prayer and begins with "May". In the passive, "May" stays at the front, the object "you" becomes the subject and the verb becomes "be + past participle": May you be blessed by God. Options 1 and 3 are still active and change the meaning, and option 4 is a plain statement in the present, not a wish.
+
+Q 166 | com | Vocabulary
+The boy felt ______ when none of his friends went to watch him play.
+(1) let up
+(2) let down
+(3) let in
+(4) let off
+= 2
+~ To feel "let down" means to feel disappointed because someone failed to support you or do what you expected. The boy expected his friends to come and watch him play, and none came, so he felt let down. "Let up" means to become less intense (the rain let up), "let in" means to allow to enter, and "let off" means to excuse from punishment.
+
+Q 167 | com | Vocabulary
+The thieves _______ the room.
+(1) breaked
+(2) broke into
+(3) broke up
+(4) broke away
+= 2
+~ "Break into" means to enter a building or room by force, usually to steal, so "The thieves broke into the room" is correct. "Breaked" is not a word, because the past tense of break is broke. "Broke up" means ended a relationship or fell apart, and "broke away" means escaped or separated from a group, so neither fits thieves entering a room.
+
+Q 168 | com | Vocabulary
+The rebellion was put down in no time.
+Choose the meaning of the underlined phrase 'put down'.
+(1) encouraged
+(2) won
+(3) suppressed
+(4) suspended
+= 3
+~ To "put down" a rebellion, revolt or riot means to stop it by force, that is, to suppress or crush it. So "the rebellion was put down in no time" means it was suppressed very quickly. "Encouraged" is the opposite, "won" does not suit the subject, and "suspended" means temporarily stopped, which is not the meaning of putting down a rebellion.
+
+Q 169 | com | Vocabulary
+Sony ______ with her neighbour when he was treating her dog badly.
+(1) fell around
+(2) fell about
+(3) fell in
+(4) fell out
+= 4
+~ To "fall out with" someone means to quarrel with them and stop being friendly. Sony quarrelled with her neighbour because he treated her dog badly, so "Sony fell out with her neighbour" is right. "Fall about" means to laugh uncontrollably, "fall in" means to collapse inward or line up (soldiers), and "fell around" is not a standard phrasal verb.
+
+Q 170 | com | Vocabulary
+The list of assets are _______ in the company's report.
+(1) set out
+(2) set up
+(3) set forth
+(4) set in
+= 3
+~ "Set forth" means to state or present something clearly and in detail, especially in writing, so the assets are set forth (presented) in the company's report; this is the answer in TGCHE's key. "Set up" means to establish, and "set in" means to begin and continue (winter set in). "Set out" can also mean to present in an organised way, but the key accepts only set forth. Strictly, "the list ... is" would be better grammar than "are".
+
+Q 171 | com | Functional Grammar
+Manasa came to the city ______ train.
+(1) by
+(2) in
+(3) off
+(4) at
+= 1
+~ The preposition "by" is used with means of transport when no article comes before the noun: by train, by bus, by car, by air. So "Manasa came to the city by train." We could say "in the train" or "on the train" only with an article, so "in train" is wrong, and "off" and "at" do not express the means of travel.
+
+Q 172 | com | Functional Grammar
+The cat hid _______ the table.
+(1) underneath
+(2) on
+(3) upon
+(4) over
+= 1
+~ "Underneath" means directly below something, often hidden by it, so a cat hiding underneath the table makes sense. "On" and "upon" mean resting on the surface, and "over" means above; an animal on or over a table would be in full view and not hiding. So the correct preposition is underneath.
+
+Q 173 | com | Functional Grammar
+Ravi stood first ______ the class.
+(1) among
+(2) in
+(3) from
+(4) at
+= 2
+~ The usual idiom is "to stand first in the class" (or in the examination), where "in" shows the group within which a rank is held. "Among" is used for being one of several people but not for a rank in a class, and "from" and "at" do not fit. So "Ravi stood first in the class."
+
+Q 174 | com | Functional Grammar
+He is confident _______ himself.
+(1) in
+(2) of
+(3) with
+(4) about
+= 2
+~ TGCHE's key gives "of", following the traditional pattern "confident of" (confident of success, confident of himself), meaning sure of. In modern usage "confident in himself" is also heard when speaking of self-belief, but the answer marked in the master paper is of. "With" and "about" are not used in this sense with a reflexive pronoun.
+
+Q 175 | com | Functional Grammar
+Lakshman always agrees _______ Rama.
+(1) to
+(2) at
+(3) with
+(4) for
+= 3
+~ We "agree with" a person or an opinion, "agree to" a proposal or plan, and "agree on/about" a subject. Here the object is a person, Rama, so "Lakshman always agrees with Rama" is correct. "At" and "for" are not used after agree in this sense.
+
+Q 176 | com | Business & Computer Terminology
+A multi-disciplinary field that uses scientific methods, algorithms, and programming to extract knowledge and insight from data that facilitate decision-making and problem solving is called.
+(1) A.I.
+(2) Data Science
+(3) Machine Learning
+(4) Management Science
+= 2
+~ Data Science combines statistics, mathematics, programming and domain knowledge to collect, clean and analyse data and draw insights that support decisions. Artificial Intelligence is the broader field of making machines act intelligently, Machine Learning is a branch of AI where systems learn patterns from data, and Management Science applies quantitative methods to management problems. The description of extracting knowledge and insight from data matches Data Science.
+
+Q 177 | com | Business & Computer Terminology
+A digital currency, which is an alternative form of payment created using encryption algorithms, is called
+(1) UPI
+(2) Fintech currency
+(3) Digital wallet
+(4) Crypto currency
+= 4
+~ A cryptocurrency, such as Bitcoin or Ethereum, is a digital currency secured by cryptography (encryption algorithms) and usually recorded on a blockchain rather than issued by a central bank. UPI (Unified Payments Interface) is an Indian system for instant bank-to-bank transfers, a digital wallet is an app that stores money or card details for payments, and "fintech currency" is not a standard term. So the answer is crypto currency.
+
+Q 178 | com | Business & Computer Terminology
+A technology that creates immersive, computer-generated environments and devices like headsets that allow user to interact with the virtual world is
+(1) Cloud computing.
+(2) Neural computing.
+(3) Virtual reality technology.
+(4) Block chain technology.
+= 3
+~ Virtual reality (VR) uses computer-generated 3D environments, viewed through headsets and controlled with sensors or hand controllers, so the user feels present inside a virtual world and can interact with it. Cloud computing delivers computing services over the internet, neural computing models systems on the brain's neural networks, and blockchain is a shared, tamper-resistant digital ledger. So the answer is virtual reality technology.
+
+Q 179 | com | Business & Computer Terminology
+A multidisciplinary field comprising aspects of Computer Science, Physics and Mathematics that utilizes quantum mechanics to solve complex problems is called
+(1) Super computing
+(2) Cloud computing
+(3) Quantum computing
+(4) Multi-server system
+= 3
+~ Quantum computing uses principles of quantum mechanics such as superposition and entanglement, with qubits that can represent 0 and 1 at once, to tackle problems that are too complex for ordinary computers. It draws on computer science, physics and mathematics. Supercomputing uses very fast classical computers, cloud computing provides services over the internet, and a multi-server system simply links several servers. So the answer is quantum computing.
+
+Q 180 | com | Business & Computer Terminology
+A machine learning model that uses algorithms to understand and generate human language is called
+(1) SLM
+(2) Fuzzy logic
+(3) Satten recognition receptors
+(4) LLM
+= 4
+~ An LLM (Large Language Model) is a machine learning model, trained on huge amounts of text, that can understand and generate human language; chatbots such as ChatGPT are built on LLMs. Fuzzy logic deals with degrees of truth rather than true/false, and option 3 (printed as "Satten", probably "pattern recognition receptors") is a term from biology. SLM (small language model) is a smaller relative of an LLM, but the answer marked in TGCHE's key is LLM.
+
+Q 181 | com | Business & Computer Terminology
+Average income earned per person in a country in a year is termed as
+(1) GDP
+(2) Per capita income
+(3) Repo rate
+(4) Human development index
+= 2
+~ Per capita income is the average income per person, found by dividing a country's total national income by its population for a year. GDP is the total value of goods and services produced in the country, not an average per person. The repo rate is the rate at which the central bank lends to commercial banks, and the Human Development Index combines health, education and income. So the answer is per capita income.
+
+Q 182 | com | Business & Computer Terminology
+A marketing technique that promotes a product by advertising another product made by the same company is called
+(1) Subliminal advertising.
+(2) Surrogate advertising.
+(3) Sub optimal advertising.
+(4) Surreptitious advertising.
+= 2
+~ Surrogate advertising promotes a brand through a substitute product carrying the same brand name, usually because advertising the main product is banned, for example liquor brands advertising soda or music CDs. Subliminal advertising tries to influence people through hidden messages below conscious awareness, and surreptitious advertising means secret, undisclosed promotion. "Sub optimal advertising" is not a marketing term. So the answer is surrogate advertising.
+
+Q 183 | com | Business & Computer Terminology
+A person who represents and advertises for a company, supporting its offers and acting as the embodiment of the corporate identity, is known as
+(1) Manager.
+(2) Brand ambassador.
+(3) Company honcho.
+(4) Salesman.
+= 2
+~ A brand ambassador is a person, often a celebrity, hired to represent a company or brand, promote its products and become the public face of its corporate identity. A manager runs part of an organisation, "honcho" is an informal word for a boss or leader, and a salesman sells products directly to customers without embodying the brand. So the answer is brand ambassador.
+
+Q 184 | com | Business & Computer Terminology
+Debt securities issued by corporation in order to raise money to grow business, make capital investments are called
+(1) Securities
+(2) Shares
+(3) Bonds
+(4) Blue chips
+= 3
+~ Bonds are debt instruments: the company borrows money from investors and promises to repay the principal on maturity along with regular interest. Shares are ownership (equity) securities, not debt. "Securities" is the general term covering both shares and bonds, so it is too broad, and blue chips are shares of large, well-established and financially sound companies. So debt securities issued by corporations are bonds.
+
+Q 185 | com | Business & Computer Terminology
+Moderate or normal psychological stress interpreted as beneficial to the one engaged in productive activities is called
+(1) Tension-free.
+(2) Stress buster.
+(3) Recreation.
+(4) Eustress.
+= 4
+~ Eustress is positive or "good" stress, the moderate pressure that motivates a person and improves performance, such as before a challenge or a new job. The prefix "eu-" means good, as in euphoria. Its opposite is distress, harmful stress. "Tension-free" means having no stress at all, a "stress buster" is something that relieves stress, and recreation is leisure activity. So the answer is eustress.
+
+Q 186 | com | Reading Comprehension
+Read the passage and answer the question. Passage: As per the Human Development Report (HDR) 2011 published by the United Nations Development Programme (UNDP) (which estimates the human development index UDI in terms of three basic capabilities; to live a long and healthy life, to be educated and knowledgeable, and to enjoy a decent economic standard of living), the HDI for India was 0.547 in 2011 with an overall global ranking of 134 (out of 187 countries) compared to 119 (out of 169 countries) in HDR 2010. We have to examine the major dimension of inclusive development like poverty alleviation, employment generation, health, education, women's empowerment and social welfare besides reviewing the progress of important government programmes in these sectors. Inclusive development includes social inclusion along with financial inclusion and in most cases the socially excluded are also financially excluded. Many a segment of the population like landless agricultural labourers, marginal farmers, scheduled castes (SCs), scheduled tribes (STs), and other backward classes (OBCs) continue to suffer social and financial exclusion. The government's policies are directed towards bringing these marginalized sections of the society into the mainstream as it also reflected in social-sector expenditure of the government.
+Question: Which of the following is an indicator for estimating HDI?
+(1) Illness.
+(2) Illiteracy.
+(3) Decent economic level.
+(4) Lack of sanitation.
+= 3
+~ The passage says the HDI is estimated in terms of three basic capabilities: living a long and healthy life, being educated and knowledgeable, and enjoying a decent economic standard of living. Of the options, only a decent economic level is one of these indicators. Illness, illiteracy and lack of sanitation are problems that lower human development; they are not the capabilities named as indicators in the passage.
+
+Q 187 | com | Reading Comprehension
+Read the passage and answer the question. Passage: As per the Human Development Report (HDR) 2011 published by the United Nations Development Programme (UNDP) (which estimates the human development index UDI in terms of three basic capabilities; to live a long and healthy life, to be educated and knowledgeable, and to enjoy a decent economic standard of living), the HDI for India was 0.547 in 2011 with an overall global ranking of 134 (out of 187 countries) compared to 119 (out of 169 countries) in HDR 2010. We have to examine the major dimension of inclusive development like poverty alleviation, employment generation, health, education, women's empowerment and social welfare besides reviewing the progress of important government programmes in these sectors. Inclusive development includes social inclusion along with financial inclusion and in most cases the socially excluded are also financially excluded. Many a segment of the population like landless agricultural labourers, marginal farmers, scheduled castes (SCs), scheduled tribes (STs), and other backward classes (OBCs) continue to suffer social and financial exclusion. The government's policies are directed towards bringing these marginalized sections of the society into the mainstream as it also reflected in social-sector expenditure of the government.
+Question: What does India's overall global ranking (134 out of 187) indicate?
+(1) Human development index.
+(2) Poor human development index
+(3) Advanced human development index.
+(4) Encouraging human development index
+= 2
+~ A rank of 134 out of 187 countries places India in the lower part of the list, and the passage notes that the rank had slipped from 119 (out of 169) in 2010. An HDI of 0.547 is also modest. So the ranking shows a poor human development index, not an advanced or encouraging one. Option 1 only names the index and says nothing about what the rank indicates.
+
+Q 188 | com | Reading Comprehension
+Read the passage and answer the question. Passage: As per the Human Development Report (HDR) 2011 published by the United Nations Development Programme (UNDP) (which estimates the human development index UDI in terms of three basic capabilities; to live a long and healthy life, to be educated and knowledgeable, and to enjoy a decent economic standard of living), the HDI for India was 0.547 in 2011 with an overall global ranking of 134 (out of 187 countries) compared to 119 (out of 169 countries) in HDR 2010. We have to examine the major dimension of inclusive development like poverty alleviation, employment generation, health, education, women's empowerment and social welfare besides reviewing the progress of important government programmes in these sectors. Inclusive development includes social inclusion along with financial inclusion and in most cases the socially excluded are also financially excluded. Many a segment of the population like landless agricultural labourers, marginal farmers, scheduled castes (SCs), scheduled tribes (STs), and other backward classes (OBCs) continue to suffer social and financial exclusion. The government's policies are directed towards bringing these marginalized sections of the society into the mainstream as it also reflected in social-sector expenditure of the government.
+Question: Which of the following is not a dimension of inclusive development?
+(1) Alleviation of poverty.
+(2) Empowerment of women.
+(3) Social welfare.
+(4) Social exclusion.
+= 4
+~ The passage lists the major dimensions of inclusive development as poverty alleviation, employment generation, health, education, women's empowerment and social welfare. Social exclusion is not a dimension of inclusive development; it is the problem that inclusive development tries to remove, since excluded groups such as landless labourers, SCs, STs and OBCs are to be brought into the mainstream. So the answer is social exclusion.
+
+Q 189 | com | Reading Comprehension
+Read the passage and answer the question. Passage: As per the Human Development Report (HDR) 2011 published by the United Nations Development Programme (UNDP) (which estimates the human development index UDI in terms of three basic capabilities; to live a long and healthy life, to be educated and knowledgeable, and to enjoy a decent economic standard of living), the HDI for India was 0.547 in 2011 with an overall global ranking of 134 (out of 187 countries) compared to 119 (out of 169 countries) in HDR 2010. We have to examine the major dimension of inclusive development like poverty alleviation, employment generation, health, education, women's empowerment and social welfare besides reviewing the progress of important government programmes in these sectors. Inclusive development includes social inclusion along with financial inclusion and in most cases the socially excluded are also financially excluded. Many a segment of the population like landless agricultural labourers, marginal farmers, scheduled castes (SCs), scheduled tribes (STs), and other backward classes (OBCs) continue to suffer social and financial exclusion. The government's policies are directed towards bringing these marginalized sections of the society into the mainstream as it also reflected in social-sector expenditure of the government.
+Question: Which of the following words is similar in meaning to the word 'reviewing' as used in the passage?
+(1) missing
+(2) neglecting
+(3) reconsidering
+(4) challenging
+= 3
+~ In the passage, "reviewing the progress of important government programmes" means examining or assessing that progress again. Of the options, "reconsidering" (thinking about something again carefully) is closest in meaning and is TGCHE's answer. "Missing" and "neglecting" suggest ignoring the programmes, the opposite of reviewing, and "challenging" means questioning or opposing, which is not the sense here.
+
+Q 190 | com | Reading Comprehension
+Read the passage and answer the question. Passage: As per the Human Development Report (HDR) 2011 published by the United Nations Development Programme (UNDP) (which estimates the human development index UDI in terms of three basic capabilities; to live a long and healthy life, to be educated and knowledgeable, and to enjoy a decent economic standard of living), the HDI for India was 0.547 in 2011 with an overall global ranking of 134 (out of 187 countries) compared to 119 (out of 169 countries) in HDR 2010. We have to examine the major dimension of inclusive development like poverty alleviation, employment generation, health, education, women's empowerment and social welfare besides reviewing the progress of important government programmes in these sectors. Inclusive development includes social inclusion along with financial inclusion and in most cases the socially excluded are also financially excluded. Many a segment of the population like landless agricultural labourers, marginal farmers, scheduled castes (SCs), scheduled tribes (STs), and other backward classes (OBCs) continue to suffer social and financial exclusion. The government's policies are directed towards bringing these marginalized sections of the society into the mainstream as it also reflected in social-sector expenditure of the government.
+Question: The purpose of inclusive development is
+(1) to exclude the downtrodden from development.
+(2) to bring the downtrodden into the mainstream by developing.
+(3) to develop the advanced sections of the society.
+(4) to weaken the socially advanced sections.
+= 2
+~ The passage ends by saying government policies are directed towards bringing the marginalized sections of society into the mainstream, which is the aim of inclusive development. So its purpose is to bring the downtrodden into the mainstream by developing them. Excluding them (option 1) is the opposite, and the passage says nothing about developing only advanced sections or weakening them.
+
+Q 191 | com | Reading Comprehension
+Read the passage and answer the question. Passage: Yesterday Professor Bose got up at 7 O' clock. He was late! Hurriedly, he got out of bed and ran into the bathroom. He cut his chin while shaving. As he switched on the geyser, the lights went off, so he skipped the bath and settled for a cold wash. He then went into the dining room and bolted his breakfast. A piece of toast stuck in his throat and he coughed and coughed. Next, he burnt his tongue drinking very hot coffee. Breakfast over, Professor Bose got dressed. Because he was in such a great hurry, he forgot to tie his shoe-laces, and as he was hurrying out of the front door, he tripped and fell. He quickly picked himself up, knotted the laces and ran to the bus stop. Alas, he was late by a couple of minutes, and all that he saw was the back of the Arts College bus disappearing in the distance. Grumbling, he waved to a taxi and got in. "Arts College!" he roared to the taxi driver, 'and in double quick time. I have a class ten minutes from now.' The driver drove fast, and Professor Bose arrived at the college just in time for his lecture. But there were no students; there was no tell-tale noise, nothing. It was a Sunday.
+Question: Choose the list of things chronologically that Professor Bose did on getting up.
+(1) Running in to the bathroom, eating his breakfast, shaving, having a cold wash.
+(2) Running into the bathroom, having a cold wash, shaving, eating his breakfast.
+(3) Running into the bathroom, eating his breakfast, shaving, running for the bus.
+(4) Running into the bathroom, shaving, having a cold wash, eating his breakfast.
+= 4
+~ Follow the order in the story: he ran into the bathroom, cut his chin while shaving, then, when the lights went off, settled for a cold wash, and after that went to the dining room and bolted his breakfast. So the sequence is bathroom, shaving, cold wash, breakfast, which is option 4. Options 1 and 3 put breakfast before shaving, and option 2 puts the cold wash before shaving.
+
+Q 192 | com | Reading Comprehension
+Read the passage and answer the question. Passage: Yesterday Professor Bose got up at 7 O' clock. He was late! Hurriedly, he got out of bed and ran into the bathroom. He cut his chin while shaving. As he switched on the geyser, the lights went off, so he skipped the bath and settled for a cold wash. He then went into the dining room and bolted his breakfast. A piece of toast stuck in his throat and he coughed and coughed. Next, he burnt his tongue drinking very hot coffee. Breakfast over, Professor Bose got dressed. Because he was in such a great hurry, he forgot to tie his shoe-laces, and as he was hurrying out of the front door, he tripped and fell. He quickly picked himself up, knotted the laces and ran to the bus stop. Alas, he was late by a couple of minutes, and all that he saw was the back of the Arts College bus disappearing in the distance. Grumbling, he waved to a taxi and got in. "Arts College!" he roared to the taxi driver, 'and in double quick time. I have a class ten minutes from now.' The driver drove fast, and Professor Bose arrived at the college just in time for his lecture. But there were no students; there was no tell-tale noise, nothing. It was a Sunday.
+Question: Point of the story is
+(1) Professor Bose was to raise.
+(2) Professor Bose was an intelligent professor.
+(3) All professors are absent-minded.
+(4) Professor Bose could do nothing right.
+= 4
+~ From the moment he woke up, everything went wrong for Professor Bose: he cut his chin, missed his bath, choked on toast, burnt his tongue, tripped over his laces, missed the bus, and finally rushed to college only to find it was Sunday. The story shows a man who could do nothing right that day, which is TGCHE's answer. It says nothing about his intelligence, and one professor's bad day does not show that all professors are absent-minded.
+
+Q 193 | com | Reading Comprehension
+Read the passage and answer the question. Passage: Yesterday Professor Bose got up at 7 O' clock. He was late! Hurriedly, he got out of bed and ran into the bathroom. He cut his chin while shaving. As he switched on the geyser, the lights went off, so he skipped the bath and settled for a cold wash. He then went into the dining room and bolted his breakfast. A piece of toast stuck in his throat and he coughed and coughed. Next, he burnt his tongue drinking very hot coffee. Breakfast over, Professor Bose got dressed. Because he was in such a great hurry, he forgot to tie his shoe-laces, and as he was hurrying out of the front door, he tripped and fell. He quickly picked himself up, knotted the laces and ran to the bus stop. Alas, he was late by a couple of minutes, and all that he saw was the back of the Arts College bus disappearing in the distance. Grumbling, he waved to a taxi and got in. "Arts College!" he roared to the taxi driver, 'and in double quick time. I have a class ten minutes from now.' The driver drove fast, and Professor Bose arrived at the college just in time for his lecture. But there were no students; there was no tell-tale noise, nothing. It was a Sunday.
+Question: Professor Bose bolted his breakfast.
+(What is the meaning of the underlined word 'bolted'?)
+(1) threw out
+(2) shut
+(3) ate hurriedly.
+(4) set aside
+= 3
+~ To "bolt" food means to eat it very quickly, without chewing properly. This fits the story: Professor Bose was late and in a hurry, and a piece of toast stuck in his throat because he ate so fast. "Bolt" can also mean to lock a door (shut) or to run away, but with breakfast it means ate hurriedly. "Threw out" and "set aside" are not meanings of bolt here.
+
+Q 194 | com | Reading Comprehension
+Read the passage and answer the question. Passage: Yesterday Professor Bose got up at 7 O' clock. He was late! Hurriedly, he got out of bed and ran into the bathroom. He cut his chin while shaving. As he switched on the geyser, the lights went off, so he skipped the bath and settled for a cold wash. He then went into the dining room and bolted his breakfast. A piece of toast stuck in his throat and he coughed and coughed. Next, he burnt his tongue drinking very hot coffee. Breakfast over, Professor Bose got dressed. Because he was in such a great hurry, he forgot to tie his shoe-laces, and as he was hurrying out of the front door, he tripped and fell. He quickly picked himself up, knotted the laces and ran to the bus stop. Alas, he was late by a couple of minutes, and all that he saw was the back of the Arts College bus disappearing in the distance. Grumbling, he waved to a taxi and got in. "Arts College!" he roared to the taxi driver, 'and in double quick time. I have a class ten minutes from now.' The driver drove fast, and Professor Bose arrived at the college just in time for his lecture. But there were no students; there was no tell-tale noise, nothing. It was a Sunday.
+Question: Why couldn't Professor Bose find students in the class?
+(1) It was Monday.
+(2) It was Sunday.
+(3) Students went for breakfast.
+(4) It was the playtime.
+= 2
+~ The last line of the story gives the twist: there were no students and no noise because "It was a Sunday." In his hurry Professor Bose had forgotten that it was a holiday, so the college was empty. The passage does not mention Monday, students going for breakfast or playtime.
+
+Q 195 | com | Reading Comprehension
+Read the passage and answer the question. Passage: Yesterday Professor Bose got up at 7 O' clock. He was late! Hurriedly, he got out of bed and ran into the bathroom. He cut his chin while shaving. As he switched on the geyser, the lights went off, so he skipped the bath and settled for a cold wash. He then went into the dining room and bolted his breakfast. A piece of toast stuck in his throat and he coughed and coughed. Next, he burnt his tongue drinking very hot coffee. Breakfast over, Professor Bose got dressed. Because he was in such a great hurry, he forgot to tie his shoe-laces, and as he was hurrying out of the front door, he tripped and fell. He quickly picked himself up, knotted the laces and ran to the bus stop. Alas, he was late by a couple of minutes, and all that he saw was the back of the Arts College bus disappearing in the distance. Grumbling, he waved to a taxi and got in. "Arts College!" he roared to the taxi driver, 'and in double quick time. I have a class ten minutes from now.' The driver drove fast, and Professor Bose arrived at the college just in time for his lecture. But there were no students; there was no tell-tale noise, nothing. It was a Sunday.
+Question: How did Professor Bose go to Arts College?
+(1) On foot.
+(2) By auto.
+(3) By taxi.
+(4) By train.
+= 3
+~ Professor Bose missed the Arts College bus by a couple of minutes, so, grumbling, he waved to a taxi, got in and told the driver to take him to Arts College quickly. The driver drove fast and he reached just in time. So he went by taxi. He did not walk, and no auto or train is mentioned.
+
+Q 196 | com | Reading Comprehension
+Read the passage and answer the question. Passage: There are three ways a star can die. If it is of the same size as our Sun, it will exhaust its hydrogen fuel, expend to a red giant and then slowly shrink to a white dwarf. Eventually it will cool to a black dwarf, a permanently embalmed corpse that never changes. If a star is moderately more massive than the Sun, it is likely to explode into a supernova leaving a still more dense residue of neutron star astronomers called pulsar, because it sends out absolutely regular pulses or beeps of radio waves, sometimes beeps of visible light. Finally, if a star is much more massive than the Sun, it is expected to expire in a manner so bizarre that its ultimate fate is still in an unresolved mystery. On expiry it undergoes a catastrophic implosion, a sort of explosion in reverse, so that even neutrons are unable to withstand its enormous gravitational compression. All particles are crushed out of existence and the laws of physics cease to have any meaning. It has entered a 'singular' state called blackhole. While our milky way is littered with stellar corpses of the first two kinds-white/black dwarfs and pulsars – no corpse of the third type – a black hole – has been discovered.
+Question: A white dwarf will eventually change into a
+(1) black dwarf.
+(2) red giant.
+(3) supernova.
+(4) pulsar.
+= 1
+~ The passage says a Sun-sized star exhausts its hydrogen, expands into a red giant, shrinks to a white dwarf, and "eventually it will cool to a black dwarf", a dead star that never changes. The red giant comes before the white dwarf, not after it. Supernova and pulsar belong to the path of a star moderately more massive than the Sun. So a white dwarf eventually becomes a black dwarf.
+
+Q 197 | com | Reading Comprehension
+Read the passage and answer the question. Passage: There are three ways a star can die. If it is of the same size as our Sun, it will exhaust its hydrogen fuel, expend to a red giant and then slowly shrink to a white dwarf. Eventually it will cool to a black dwarf, a permanently embalmed corpse that never changes. If a star is moderately more massive than the Sun, it is likely to explode into a supernova leaving a still more dense residue of neutron star astronomers called pulsar, because it sends out absolutely regular pulses or beeps of radio waves, sometimes beeps of visible light. Finally, if a star is much more massive than the Sun, it is expected to expire in a manner so bizarre that its ultimate fate is still in an unresolved mystery. On expiry it undergoes a catastrophic implosion, a sort of explosion in reverse, so that even neutrons are unable to withstand its enormous gravitational compression. All particles are crushed out of existence and the laws of physics cease to have any meaning. It has entered a 'singular' state called blackhole. While our milky way is littered with stellar corpses of the first two kinds-white/black dwarfs and pulsars – no corpse of the third type – a black hole – has been discovered.
+Question: An actual black hole
+(1) has not been discovered so far.
+(2) is already discovered.
+(3) undergoes catastrophic implosion.
+(4) withstands gravitational compression.
+= 1
+~ The last sentence says our Milky Way has many corpses of the first two kinds, white/black dwarfs and pulsars, but "no corpse of the third type – a black hole – has been discovered." So, according to the passage, an actual black hole has not been discovered so far. The catastrophic implosion is what the dying star undergoes before it becomes a black hole, and nothing withstands the compression, so options 3 and 4 do not describe the black hole.
+
+Q 198 | com | Reading Comprehension
+Read the passage and answer the question. Passage: There are three ways a star can die. If it is of the same size as our Sun, it will exhaust its hydrogen fuel, expend to a red giant and then slowly shrink to a white dwarf. Eventually it will cool to a black dwarf, a permanently embalmed corpse that never changes. If a star is moderately more massive than the Sun, it is likely to explode into a supernova leaving a still more dense residue of neutron star astronomers called pulsar, because it sends out absolutely regular pulses or beeps of radio waves, sometimes beeps of visible light. Finally, if a star is much more massive than the Sun, it is expected to expire in a manner so bizarre that its ultimate fate is still in an unresolved mystery. On expiry it undergoes a catastrophic implosion, a sort of explosion in reverse, so that even neutrons are unable to withstand its enormous gravitational compression. All particles are crushed out of existence and the laws of physics cease to have any meaning. It has entered a 'singular' state called blackhole. While our milky way is littered with stellar corpses of the first two kinds-white/black dwarfs and pulsars – no corpse of the third type – a black hole – has been discovered.
+Question: After the implosion of a star more massive than the Sun, what remains is
+(1) neutrons
+(2) pulsars
+(3) supernova
+(4) black hole
+= 4
+~ The passage says a star much more massive than the Sun undergoes a catastrophic implosion in which even neutrons cannot withstand the gravitational compression; all particles are crushed and it enters a singular state called a black hole. So what remains after the implosion is a black hole. Neutrons are crushed, and supernova and pulsar come from a star only moderately more massive than the Sun, which explodes rather than implodes.
+
+Q 199 | com | Reading Comprehension
+Read the passage and answer the question. Passage: There are three ways a star can die. If it is of the same size as our Sun, it will exhaust its hydrogen fuel, expend to a red giant and then slowly shrink to a white dwarf. Eventually it will cool to a black dwarf, a permanently embalmed corpse that never changes. If a star is moderately more massive than the Sun, it is likely to explode into a supernova leaving a still more dense residue of neutron star astronomers called pulsar, because it sends out absolutely regular pulses or beeps of radio waves, sometimes beeps of visible light. Finally, if a star is much more massive than the Sun, it is expected to expire in a manner so bizarre that its ultimate fate is still in an unresolved mystery. On expiry it undergoes a catastrophic implosion, a sort of explosion in reverse, so that even neutrons are unable to withstand its enormous gravitational compression. All particles are crushed out of existence and the laws of physics cease to have any meaning. It has entered a 'singular' state called blackhole. While our milky way is littered with stellar corpses of the first two kinds-white/black dwarfs and pulsars – no corpse of the third type – a black hole – has been discovered.
+Question: The dense residue of neutron star is called pulsar because
+(1) It does not undergo catastrophic implosion.
+(2) It sends out irregular pulses of radio waves.
+(3) It does not send visible light.
+(4) It sends out regular beeps of radio waves.
+= 4
+~ The passage says astronomers called the neutron star a pulsar "because it sends out absolutely regular pulses or beeps of radio waves". So the name comes from its regular beeps of radio waves. Option 2 says irregular, the opposite. Option 3 is wrong because it sometimes sends beeps of visible light, and option 1, though true, is not the reason for the name.
+
+Q 200 | com | Reading Comprehension
+Read the passage and answer the question. Passage: There are three ways a star can die. If it is of the same size as our Sun, it will exhaust its hydrogen fuel, expend to a red giant and then slowly shrink to a white dwarf. Eventually it will cool to a black dwarf, a permanently embalmed corpse that never changes. If a star is moderately more massive than the Sun, it is likely to explode into a supernova leaving a still more dense residue of neutron star astronomers called pulsar, because it sends out absolutely regular pulses or beeps of radio waves, sometimes beeps of visible light. Finally, if a star is much more massive than the Sun, it is expected to expire in a manner so bizarre that its ultimate fate is still in an unresolved mystery. On expiry it undergoes a catastrophic implosion, a sort of explosion in reverse, so that even neutrons are unable to withstand its enormous gravitational compression. All particles are crushed out of existence and the laws of physics cease to have any meaning. It has entered a 'singular' state called blackhole. While our milky way is littered with stellar corpses of the first two kinds-white/black dwarfs and pulsars – no corpse of the third type – a black hole – has been discovered.
+Question: Which of the following statements is true?
+(1) White dwarfs are less voluminous than red giants.
+(2) Pulsars always send beeps of visible light.
+(3) Pulsar eventually become neutron stars.
+(4) In catastrophic implosion, neutrons can withstand gravitational compression.
+= 1
+~ A Sun-sized star expands to a red giant and then "slowly shrinks" to a white dwarf, so a white dwarf is smaller (less voluminous) than a red giant; option 1 is true. Pulsars only sometimes send beeps of visible light, so option 2 is false. A pulsar is itself the neutron star residue, so option 3 is false. In the implosion even neutrons cannot withstand the compression, so option 4 is false.
