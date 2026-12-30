@@ -3865,3 +3865,25 @@ NEW['ailet-2027-answer-key-question-paper.html'] = dict(   # added 30 Dec 2026, 
       ('Where can I practise the AILET 2027 paper?', 'On Learn with Anil: the B.A.LL.B. paper with NLU Delhi\'s final answers and explanations.'),
     ])
 ASOF_PAGE['ailet-2027-answer-key-question-paper.html'] = '30 December 2026'
+
+NEW['jkssb-constable-exam-2026-answer-key.html'] = dict(   # added 30 Dec 2026, from JKSSB's own notices and 2024 paper (jkssb.nic.in)
+    exam='jk-police-constable', board='JKSSB', site='jkssb.nic.in', crumb='JKSSB Constable', faq_asof='30 December 2026',
+    title='JKSSB Constable Exam 2026 – Answer Key Dates & Previous Paper with Answers | Learn with Anil',
+    desc='JKSSB held the Constable (Executive) exam on 13 December 2026 and Constable (Armed/IRP/SDRF) on 20 December 2026 and posted provisional '
+         'answer keys; practise the 2024 Constable paper with JKSSB\'s final answers.',
+    h1='JKSSB Constable: 2026 exams and previous paper',
+    lede='JKSSB posted provisional answer keys for the Constable (Executive) exam of 13 December 2026 and the Constable (Armed/IRP/SDRF) exam of 20 December 2026 on jkssb.nic.in.',
+    pdf='https://jkssb.nic.in/Whatsnew.html', pdfname="What's New, jkssb.nic.in",
+    sections=[
+      ('Constable exams at a glance', 'table', [
+        ('Constable (Executive)', '13 December 2026, provisional key posted'),
+        ('Constable (Armed/IRP/SDRF)', '20 December 2026, provisional key posted'),
+        ('2024 exam', '1 December 2024: 100 questions, 120 minutes, ¼ mark negative'),
+      ]),
+      ('Previous paper on Learn with Anil', 'list', ['Constable 2024 (Series A) with JKSSB\'s final answer key of 15 January 2025.']),
+    ],
+    faqs=[
+      ('When was the JKSSB Constable exam held in 2026?', 'Constable (Executive) on 13 December 2026 and Constable (Armed/IRP/SDRF) on 20 December 2026.'),
+      ('What is the JKSSB Constable exam pattern?', 'The 2024 paper had 100 multiple-choice questions in 120 minutes, with a quarter mark deducted for each wrong answer.'),
+    ])
+ASOF_PAGE['jkssb-constable-exam-2026-answer-key.html'] = '30 December 2026'

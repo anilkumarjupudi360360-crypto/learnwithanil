@@ -103,6 +103,7 @@ EXAM_HOME_TITLES = {
     'clat': 'CLAT Question Paper with Answers & Explanations',
     'jee-main': 'JEE Main Question Papers with Answers & Solutions',
     'wbjee': 'WBJEE Previous Year Question Papers with Answers',
+    'jk-police-constable': 'J&K Constable Previous Year Question Papers with Answers',
     'tg-icet': 'TG ICET Previous Year Question Papers with Answers',
     'ailet': 'AILET Previous Year Question Papers with Answers',
     'cbse-board': 'CBSE Board Previous Year Question Papers with Answers',

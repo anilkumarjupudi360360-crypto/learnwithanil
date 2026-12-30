@@ -1997,6 +1997,14 @@
    "t": "AILET",
    "n": "All India Law Entrance Test (NLU Delhi)",
    "live": "ailet/"
+  },
+  {
+   "id": "jk-police-constable",
+   "cat": "jk",
+   "b": "JKSSB",
+   "t": "J&K Police Constable",
+   "n": "Constable (Executive/Armed/IRP/SDRF)",
+   "live": "jk-police-constable/"
   }
  ],
  "timers": [
