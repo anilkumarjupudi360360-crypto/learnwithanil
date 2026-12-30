@@ -1,0 +1,152 @@
+# CBSE Class 12 Chemistry 2026, Set 56/1/3 (Section A): CBSE's official question paper from cbse.gov.in, with answers from CBSE's marking scheme (2026). Section A, Q1–16 (12 MCQs and 4 assertion-reason).
+
+Q 1 | c12 | Amines & Biomolecules
+In the ring structure of fructose, the anomeric carbon is
+(1) C – 1
+(2) C – 2
+(3) C – 3
+(4) C – 5
+= 2
+~ Fructose is a ketohexose with its keto group at C-2. In the five-membered (furanose) ring, the C-5 hydroxyl attacks the C-2 carbonyl to form a hemiketal. The new chiral centre created at C-2 is the anomeric carbon, giving α- and β-anomers. In glucose, by contrast, the anomeric carbon is C-1.
+
+Q 2 | c12 | Solutions & Electrochemistry
+Which of the following is the correct expression of K_f which depends upon the nature of solvent ?
+(1) K_f = (M₁ × T_f²) / (R × 1000 × Δ_fusH)
+(2) K_f = (R × M₁ × Δ_fusH) / (1000 × T_f²)
+(3) K_f = (R × T_f² × Δ_fusH) / (1000 × M₁)
+(4) K_f = (R × M₁ × T_f²) / (1000 × Δ_fusH)
+= 4
+~ The cryoscopic constant is K_f = R·M₁·T_f² / (1000·Δ_fusH), where M₁ is the molar mass of the solvent, T_f its freezing point and Δ_fusH its enthalpy of fusion. All these are properties of the solvent, so K_f depends only on the solvent. A higher freezing point raises K_f, while a larger enthalpy of fusion lowers it.
+
+Q 3 | c12 | d- & f-Block & Coordination Compounds
+Which of the following transition metals has lowest enthalpy of atomisation ?
+(1) Cr
+(2) V
+(3) Mn
+(4) Fe
+= 3
+~ Enthalpy of atomisation depends on the strength of metallic bonding, which grows with the number of unpaired electrons available. Manganese (3d⁵4s²) has a stable half-filled d⁵ configuration whose electrons are held tightly and take little part in metallic bonding. So Mn has an unusually low enthalpy of atomisation in the 3d series.
+
+Q 4 | c12 | Chemical Kinetics
+Which of the following curve represents the first order reaction ?
+! img/c12-5613-q04.png
+(1) Graph (A): t½ against [R]₀ is a straight line rising from the origin
+(2) Graph (B): t½ against [R]₀ is a horizontal line
+(3) Graph (C): rate against concentration is a horizontal line
+(4) Graph (D): rate against concentration falls in a curve
+= 2
+~ For a first order reaction t½ = 0.693/k, which does not depend on the initial concentration [R]₀, so a plot of t½ against [R]₀ is a horizontal line (graph B). A straight line through the origin for t½ against [R]₀ belongs to a zero order reaction (t½ = [R]₀/2k). A horizontal rate–concentration line is also zero order, while for first order the rate rises in direct proportion to concentration (rate = k[R]), so neither C nor D fits.
+
+Q 5 | c12 | Amines & Biomolecules
+Aniline on direct nitration yields
+(1) 51%-ortho, 47%-para, 2%-meta derivatives
+(2) 51%-meta, 47%-ortho, 2%-para derivatives
+(3) 51%-para, 47%-meta, 2%-ortho derivatives
+(4) 51%-ortho, 47%-meta, 2%-para derivatives
+= 3
+~ In the strongly acidic nitrating mixture, much of the aniline is protonated to the anilinium ion (C₆H₅NH₃⁺), which is meta-directing. So besides the ortho and para products, a large amount of meta product forms. The observed mixture is about 51% p-nitroaniline, 47% m-nitroaniline and only 2% o-nitroaniline. This is why the –NH₂ group is first protected by acetylation when the para product is wanted.
+
+Q 6 | c12 | Haloalkanes & Haloarenes
+Which of the following is ‘not’ true about enantiomers ?
+(1) They have the same chemical reactivity.
+(2) They have the same specific rotation.
+(3) They have the same melting or boiling point.
+(4) They have the same refractive index.
+= 2
+~ Enantiomers are non-superimposable mirror images. They have identical physical properties such as melting point, boiling point and refractive index, and react the same way with achiral reagents. They differ only in the direction in which they rotate plane-polarised light: the rotation has the same magnitude but opposite sign (+ and –). So saying they have the same specific rotation is not true.
+
+Q 7 | c12 | d- & f-Block & Coordination Compounds
+The secondary valency of Co in [Co(en)₃]³⁺ is
+(1) 4
+(2) 3
+(3) 5
+(4) 6
+= 4
+~ Secondary valency is the coordination number. Ethane-1,2-diamine (en) is a bidentate ligand, binding through both nitrogen atoms. Three en ligands therefore provide 3 × 2 = 6 donor atoms, so the coordination number of cobalt is 6, with an octahedral arrangement.
+
+Q 8 | c12 | Alcohols, Phenols & Ethers
+At low temperature, phenol on reaction with Br₂ in CS₂ gives
+(1) 2, 4, 6-Tribromophenol
+(2) a mixture of ortho-and para-bromophenol
+(3) ortho-bromophenol only
+(4) para-bromophenol only
+= 2
+~ In a solvent of low polarity such as CS₂ or CHCl₃ at low temperature, phenol is brominated only once, giving a mixture of o-bromophenol and p-bromophenol (para major). With bromine water, the polar medium ionises phenol and the ring is so activated that 2,4,6-tribromophenol is formed as a white precipitate.
+
+Q 9 | c12 | Solutions & Electrochemistry
+How the conductivity varies on decreasing concentration for both weak and strong electrolytes ?
+(1) It increases for weak electrolyte and decreases for strong electrolyte.
+(2) It decreases for weak electrolyte and increases for strong electrolyte.
+(3) It increases for both weak and strong electrolytes.
+(4) It decreases for both weak and strong electrolytes.
+= 4
+~ Conductivity (κ) is the conductance of a unit volume of solution, so it depends on the number of ions per unit volume. On dilution the number of ions per cm³ falls, so conductivity decreases for both weak and strong electrolytes. Molar conductivity behaves the opposite way: it increases on dilution for both.
+
+Q 10 | c12 | Amines & Biomolecules
+CH₃–NH₂ on reaction with (CH₃CO)₂O gives
+(1) CH₃CONH₂
+(2) CH₃COONHCH₃
+(3) CH₃–NH–CO–CH₃
+(4) CH₃–CO–CH₂–NH₂
+= 3
+~ This is acetylation (acylation) of a primary amine. The nitrogen of methylamine attacks a carbonyl carbon of acetic anhydride, and an acetyl group replaces one hydrogen on nitrogen: CH₃NH₂ + (CH₃CO)₂O → CH₃NHCOCH₃ + CH₃COOH. The product is N-methylethanamide (N-methylacetamide).
+
+Q 11 | c12 | Chemical Kinetics
+The activation energy of a reaction can be determined from the slope of which of the following curves ?
+(1) ln k vs. T
+(2) ln k vs. 1/T
+(3) ln (k/T) vs. T
+(4) 1/ln k vs. T
+= 2
+~ Taking logarithms of the Arrhenius equation gives ln k = ln A – Eₐ/(RT). A plot of ln k against 1/T is a straight line with slope –Eₐ/R and intercept ln A. So Eₐ = –R × slope can be found from the ln k versus 1/T graph.
+
+Q 12 | c12 | Aldehydes, Ketones & Carboxylic Acids
+Identify ‘X’ in the following reaction :
+CH₃–CO–CH₂–COOCH₃ —(NaBH₄)→ ‘X’
+‘X’ is
+(1) CH₃–CH(OH)–CH₂–COOCH₃
+(2) CH₃–CO–CH₂–CH₂–OH
+(3) CH₃–CH(OH)–CH₂–CH₂–OH
+(4) CH₃–CH(OH)–CH₂–COOH
+= 1
+~ Sodium borohydride is a mild reducing agent. It reduces aldehydes and ketones to alcohols but normally does not reduce esters. So only the ketone group of methyl 3-oxobutanoate is reduced, to a secondary alcohol, while the –COOCH₃ group stays: X is CH₃CH(OH)CH₂COOCH₃ (methyl 3-hydroxybutanoate).
+
+Q 13 | c12 | Alcohols, Phenols & Ethers
+Assertion (A) : The presence of –OH group in phenols directs the incoming group at ortho- and para- positions.
+Reason (R) : –OH group in phenols deactivates the aromatic ring.
+(1) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).
+(2) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).
+(3) Assertion (A) is true, but Reason (R) is false.
+(4) Assertion (A) is false, but Reason (R) is true.
+= 3
+~ The –OH group releases electrons into the benzene ring by resonance, increasing electron density at the ortho and para positions, so incoming electrophiles go there. The assertion is true. The same electron donation activates the ring, so the claim that –OH deactivates the ring is false.
+
+Q 14 | c12 | d- & f-Block & Coordination Compounds
+Assertion (A) : Actinoids show irregularities in their electronic configurations.
+Reason (R) : Due to varying stabilities of f⁰, f⁷ and f¹⁴ occupancies of the 5f orbitals.
+(1) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).
+(2) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).
+(3) Assertion (A) is true, but Reason (R) is false.
+(4) Assertion (A) is false, but Reason (R) is true.
+= 1
+~ The electronic configurations of actinoids are irregular, for example Th has no 5f electron and Cm is 5f⁷6d¹7s². These irregularities arise because empty (f⁰), half-filled (f⁷) and completely filled (f¹⁴) 5f subshells have extra stability. Both statements are true, and the reason explains the assertion.
+
+Q 15 | c12 | Amines & Biomolecules
+Assertion (A) : The pentaacetate of glucose does not react with H₂N–OH.
+Reason (R) : It indicates the absence of free –CHO group in glucose.
+(1) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).
+(2) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).
+(3) Assertion (A) is true, but Reason (R) is false.
+(4) Assertion (A) is false, but Reason (R) is true.
+= 1
+~ Glucose pentaacetate does not form an oxime with hydroxylamine. This shows that in the cyclic form the –CHO group is not free; it has combined with the C-5 hydroxyl to form a hemiacetal ring. Both statements are true and the reason explains the assertion, which is evidence for the cyclic structure of glucose.
+
+Q 16 | c12 | Solutions & Electrochemistry
+Assertion (A) : It is not possible to separate the components of an azeotrope by fractional distillation.
+Reason (R) : Minimum boiling azeotrope is formed by the solutions showing large positive deviation from Raoult’s law.
+(1) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).
+(2) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).
+(3) Assertion (A) is true, but Reason (R) is false.
+(4) Assertion (A) is false, but Reason (R) is true.
+= 2
+~ An azeotrope cannot be separated by fractional distillation because its liquid and vapour have the same composition. It is also true that solutions with large positive deviation form minimum boiling azeotropes (for example ethanol–water). But the reason only says which solutions form one type of azeotrope; it does not explain why separation fails.

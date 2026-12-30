@@ -1,0 +1,150 @@
+# CBSE Class 12 Chemistry 2026, Set 56/1/2 (Section A): CBSE's official question paper from cbse.gov.in, with answers from CBSE's marking scheme (2026). Section A, Q1–16 (12 MCQs and 4 assertion-reason).
+
+Q 1 | c12 | d- & f-Block & Coordination Compounds
+Which of the following is most basic ?
+(1) Mn₂O₇
+(2) MnO₂
+(3) MnO
+(4) Mn₂O₃
+= 3
+~ For oxides of the same metal, basic character falls and acidic character rises as the oxidation state increases. MnO (+2) is basic, Mn₂O₃ (+3) and MnO₂ (+4) are amphoteric, and Mn₂O₇ (+7) is acidic. So MnO, with the lowest oxidation state, is the most basic.
+
+Q 2 | c12 | Chemical Kinetics
+Which of the following curve represents the first order reaction ?
+! img/c12-5612-q02.png
+(1) Graph (A): t½ against [R]₀ is a straight line rising from the origin
+(2) Graph (B): t½ against [R]₀ is a horizontal line
+(3) Graph (C): rate against concentration is a horizontal line
+(4) Graph (D): rate against concentration falls in a curve
+= 2
+~ For a first order reaction t½ = 0.693/k, which does not depend on the initial concentration [R]₀, so a plot of t½ against [R]₀ is a horizontal line (graph B). A straight line through the origin for t½ against [R]₀ belongs to a zero order reaction (t½ = [R]₀/2k). A horizontal rate–concentration line is also zero order, while for first order the rate rises in direct proportion to concentration (rate = k[R]), so neither C nor D fits.
+
+Q 3 | c12 | Solutions & Electrochemistry
+Which of the following solutions will have the highest osmotic pressure ?
+(1) 0.1 M KCl
+(2) 0.1 M CaCl₂
+(3) 0.1 M Glucose
+(4) 0.1 M Urea
+= 2
+~ Osmotic pressure π = iCRT, so at the same molarity and temperature it depends on the van't Hoff factor i. Glucose and urea do not ionise (i = 1), KCl gives two ions (i = 2) and CaCl₂ gives three ions (i = 3). Hence 0.1 M CaCl₂ produces the most particles and the highest osmotic pressure.
+
+Q 4 | c12 | Chemical Kinetics
+For a reaction : N₂ + 3H₂ → 2NH₃, the rate of reaction with respect to NH₃ is
+(1) +(1/3) Δ[NH₃]/Δt
+(2) –(1/2) Δ[NH₃]/Δt
+(3) +(1/4) Δ[NH₃]/Δt
+(4) +(1/2) Δ[NH₃]/Δt
+= 4
+~ The rate of reaction is the rate of change of concentration of any species divided by its stoichiometric coefficient: rate = –Δ[N₂]/Δt = –(1/3)Δ[H₂]/Δt = +(1/2)Δ[NH₃]/Δt. NH₃ is a product, so the sign is positive, and its coefficient is 2, so the factor is 1/2.
+
+Q 5 | c12 | Solutions & Electrochemistry
+How many Faradays are required to reduce 1 mol of Cr₂O₇²⁻ to Cr³⁺ in acidic medium ?
+(1) 2
+(2) 3
+(3) 6
+(4) 4
+= 3
+~ Cr₂O₇²⁻ + 14H⁺ + 6e⁻ → 2Cr³⁺ + 7H₂O. Each chromium goes from +6 to +3, gaining 3 electrons, and there are two chromium atoms, so 6 mol of electrons are needed per mole of dichromate. One Faraday is the charge of one mole of electrons, so 6 F are required.
+
+Q 6 | c12 | Alcohols, Phenols & Ethers
+Which of the following Grignard Reagent will be used to prepare cyclohexylmethanol (C₆H₁₁–CH₂OH) when treated with methanal ?
+(1) CH₃MgBr
+(2) C₆H₁₁–CH₂MgBr (cyclohexylmethylmagnesium bromide)
+(3) C₆H₁₁–MgBr (cyclohexylmagnesium bromide)
+(4) C₆H₁₁–CH₂CH₂MgBr
+= 3
+~ A Grignard reagent RMgX adds to methanal (HCHO) and, after hydrolysis, gives the primary alcohol R–CH₂OH, adding one carbon. To get C₆H₁₁–CH₂OH, R must be the cyclohexyl group, so cyclohexylmagnesium bromide is used: C₆H₁₁MgBr + HCHO → C₆H₁₁CH₂OMgBr → (H₂O) C₆H₁₁CH₂OH.
+
+Q 7 | c12 | d- & f-Block & Coordination Compounds
+The secondary valency of Pt in [Pt(en)₂Cl₂]²⁺ is
+(1) 6
+(2) 5
+(3) 4
+(4) 2
+= 1
+~ Secondary valency is the coordination number. Ethane-1,2-diamine (en) is bidentate, so two en ligands supply 2 × 2 = 4 donor atoms, and the two Cl⁻ ions supply 2 more. The coordination number of platinum is therefore 4 + 2 = 6.
+
+Q 8 | c12 | Alcohols, Phenols & Ethers
+(CH₃)₃C–OC₂H₅ on reaction with HI gives
+(1) (CH₃)₃C–I and C₂H₅–I
+(2) (CH₃)₃C–OH and C₂H₅–I
+(3) (CH₃)₃C–I and C₂H₅–OH
+(4) (CH₃)₃C–OH and C₂H₅–OH
+= 3
+~ When one alkyl group of an ether is tertiary, cleavage by HI follows an SN1 path. After protonation of oxygen, the C–O bond breaks to give the stable tertiary carbocation (CH₃)₃C⁺, which combines with I⁻. So the products are tert-butyl iodide, (CH₃)₃C–I, and ethanol, C₂H₅–OH.
+
+Q 9 | c12 | Amines & Biomolecules
+Aniline on direct nitration yields
+(1) 51%-ortho, 47%-para, 2%-meta derivatives
+(2) 51%-meta, 47%-ortho, 2%-para derivatives
+(3) 51%-para, 47%-meta, 2%-ortho derivatives
+(4) 51%-ortho, 47%-meta, 2%-para derivatives
+= 3
+~ In the strongly acidic nitrating mixture, much of the aniline is protonated to the anilinium ion (C₆H₅NH₃⁺), which is meta-directing. So besides the ortho and para products, a large amount of meta product forms. The observed mixture is about 51% p-nitroaniline, 47% m-nitroaniline and only 2% o-nitroaniline. This is why the –NH₂ group is first protected by acetylation when the para product is wanted.
+
+Q 10 | c12 | Haloalkanes & Haloarenes
+Which of the following is ‘not’ true about enantiomers ?
+(1) They have the same chemical reactivity.
+(2) They have the same specific rotation.
+(3) They have the same melting or boiling point.
+(4) They have the same refractive index.
+= 2
+~ Enantiomers are non-superimposable mirror images. They have identical physical properties such as melting point, boiling point and refractive index, and react the same way with achiral reagents. They differ only in the direction in which they rotate plane-polarised light: the rotation has the same magnitude but opposite sign (+ and –). So saying they have the same specific rotation is not true.
+
+Q 11 | c12 | Amines & Biomolecules
+An example of non-reducing sugar is
+(1) Glucose
+(2) Sucrose
+(3) Lactose
+(4) Maltose
+= 2
+~ A reducing sugar has a free aldehyde or ketone group (a free hemiacetal carbon) that reduces Tollens' and Fehling's reagents. In sucrose, glucose and fructose are joined through C1 of glucose and C2 of fructose, so both reducing groups are used in the glycosidic bond. Sucrose is therefore non-reducing, while glucose, lactose and maltose are reducing.
+
+Q 12 | c12 | Amines & Biomolecules
+Benzene diazonium chloride on reaction with phenol in weakly basic medium gives
+(1) Azobenzene
+(2) Benzene
+(3) Chlorobenzene
+(4) p-hydroxyazobenzene
+= 4
+~ This is a coupling reaction. In weakly basic medium phenol forms the phenoxide ion, whose para position is very electron rich. The diazonium ion attacks it, giving the orange azo dye p-hydroxyazobenzene, C₆H₅–N=N–C₆H₄–OH. The –N=N– group is kept, unlike reactions such as the Sandmeyer reaction that replace it.
+
+Q 13 | c12 | Alcohols, Phenols & Ethers
+Assertion (A) : The presence of –OH group in phenols directs the incoming group to ortho and para positions.
+Reason (R) : –OH group in phenols activates the aromatic ring towards electrophilic substitution reaction.
+(1) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).
+(2) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).
+(3) Assertion (A) is true, but Reason (R) is false.
+(4) Assertion (A) is false, but Reason (R) is true.
+= 1
+~ The lone pair on oxygen is delocalised into the ring by resonance, building up negative charge at the ortho and para positions. This electron donation both activates the ring and makes ortho and para positions the sites of attack. Both statements are true, and the activating electron donation is the reason for the ortho/para direction.
+
+Q 14 | c12 | d- & f-Block & Coordination Compounds
+Assertion (A) : Actinoids show irregularities in their electronic configurations.
+Reason (R) : In actinoids 5f, 6d and 7s orbitals are of comparable energies.
+(1) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).
+(2) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).
+(3) Assertion (A) is true, but Reason (R) is false.
+(4) Assertion (A) is false, but Reason (R) is true.
+= 2
+~ Both statements are true. CBSE's marking scheme treats the reason as not the correct explanation. In NCERT, the irregular configurations of actinoids are linked to the extra stability of f⁰, f⁷ and f¹⁴ occupancies of the 5f orbitals, while the comparable energies of 5f, 6d and 7s orbitals are used mainly to explain their wide range of oxidation states.
+
+Q 15 | c12 | Solutions & Electrochemistry
+Assertion (A) : Components of azeotropes are easily separated by fractional distillation.
+Reason (R) : Components of an azeotrope have same composition in liquid and vapour phase.
+(1) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).
+(2) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).
+(3) Assertion (A) is true, but Reason (R) is false.
+(4) Assertion (A) is false, but Reason (R) is true.
+= 4
+~ An azeotrope boils at a constant temperature and gives vapour with the same composition as the liquid. Because distillation cannot change the composition, the components cannot be separated by fractional distillation, so the assertion is false. The reason is a correct statement about azeotropes.
+
+Q 16 | c12 | Amines & Biomolecules
+Assertion (A) : The two strands of DNA are complementary to each other.
+Reason (R) : The hydrogen bonds are formed between specific pairs of bases.
+(1) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).
+(2) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).
+(3) Assertion (A) is true, but Reason (R) is false.
+(4) Assertion (A) is false, but Reason (R) is true.
+= 1
+~ In the DNA double helix, adenine always pairs with thymine (two hydrogen bonds) and guanine with cytosine (three hydrogen bonds). Because base pairing is specific, the sequence of one strand fixes the sequence of the other, making the strands complementary. Both are true and the reason explains the assertion.

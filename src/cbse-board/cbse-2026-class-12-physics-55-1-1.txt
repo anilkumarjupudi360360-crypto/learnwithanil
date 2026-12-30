@@ -1,0 +1,153 @@
+# CBSE Class 12 Physics (042) Board Exam 2026, Set 55/1/1 (held 20 February 2026): CBSE's official question paper from cbse.gov.in, with answers from CBSE's marking scheme (2026) for this set. Section A only: Q 1–12 MCQs, Q 13–16 Assertion–Reason. None dropped. Explanations by Learn with Anil.
+
+
+Q 1 | p12 | Electrostatics
+In a region, the electric potential varies as V = 10 − 50x, where V is in volts and x in meters. The electric field in the region is
+(1) 10 N/C along +x
+(2) 10 N/C along −x
+(3) 50 N/C along +x
+(4) 50 N/C along −x
+= 3
+~ The field is the negative gradient of potential: E = −dV/dx = −(−50) = +50 V/m = 50 N/C. The positive sign means the field points along +x, the direction in which the potential decreases. The constant 10 V does not affect the field.
+
+Q 2 | p12 | Electrostatics
+A conducting wire connects two charged metallic spheres A and B of radii r₁ and r₂ respectively. The distance between the spheres is very large compared to their radii. The ratio of electric fields (E_A/E_B) at the surfaces of spheres A and B will be
+(1) r₁/r₂
+(2) r₂/r₁
+(3) r₁²/r₂²
+(4) r₂²/r₁²
+= 2
+~ Connected spheres reach the same potential: kq₁/r₁ = kq₂/r₂, so q₁/q₂ = r₁/r₂. The surface field is E = kq/r², so E_A/E_B = (q₁/q₂)(r₂²/r₁²) = (r₁/r₂)(r₂²/r₁²) = r₂/r₁. The smaller sphere has the larger surface field, which is why charge leaks most easily from sharp points.
+
+Q 3 | p12 | Magnetism & EMI
+A long straight wire of circular cross-section (radius a) carries a steady current I. The current is uniformly distributed across this cross-section. The magnitude of the magnetic field produced at a point at a distance (a/2) from the axis of the wire will be
+(1) Zero
+(2) μ₀I/2πa
+(3) μ₀I/4πa
+(4) μ₀I/6πa
+= 3
+~ Inside the wire, Ampère's law with a circle of radius r encloses current I(r²/a²), so B = μ₀Ir/(2πa²). At r = a/2: B = μ₀I(a/2)/(2πa²) = μ₀I/(4πa). This is half the field at the surface (μ₀I/2πa).
+
+Q 4 | p12 | Optics
+The shape of the interference fringes in Young's double-slit experiment, when the distance between the slit and the screen is very large as compared to the slit-separation, is nearly
+(1) straight
+(2) parabolic
+(3) circular
+(4) hyperbolic
+= 1
+~ The bright and dark fringes are loci of constant path difference from the two slits, which are strictly hyperbolic curves. When the screen is very far away compared with the slit separation, only a small part of each hyperbola near its vertex falls on the screen, and these parts look like straight lines parallel to the slits. So the fringes are nearly straight.
+
+Q 5 | p12 | AC & EM Waves
+An electromagnetic wave passes from vacuum into a dielectric medium with relative electrical permittivity (3/2) and relative magnetic permeability (8/3). Then, its
+(1) wavelength is doubled and frequency remains unchanged.
+(2) wavelength is doubled and frequency is halved.
+(3) wavelength is halved and frequency remains unchanged.
+(4) wavelength and frequency both will remain unchanged.
+= 3
+~ The refractive index is n = √(εᵣμᵣ) = √((3/2)(8/3)) = √4 = 2. The speed in the medium is v = c/n = c/2. Frequency is set by the source and does not change at a boundary, so λ = v/f becomes half of its vacuum value. Hence the wavelength is halved and the frequency remains unchanged.
+
+Q 6 | p12 | AC & EM Waves
+In a series LCR circuit, the voltage across the resistor, capacitor and inductor is 10 V each. If the capacitor is short circuited, the voltage across the inductor will be
+(1) 10 V
+(2) 5√2 V
+(3) 5/√2 V
+(4) 10√2 V
+= 2
+~ With V_L = V_C the circuit is at resonance, so the supply voltage is V = V_R = 10 V; also V_R = V_L means R = X_L. After shorting the capacitor only R and L remain, with equal reactance and resistance, so V_R = V_L and V² = V_R² + V_L² = 2V_L². Hence V_L = 10/√2 = 5√2 V.
+
+Q 7 | p12 | AC & EM Waves
+Electromagnetic waves used in a diagnostic tool in medicine have a wavelength range
+(1) 1 nm to 10⁻³ nm
+(2) 400 nm to 1 nm
+(3) 1 mm to 700 nm
+(4) 0.1 m to 1 mm
+= 1
+~ X-rays are the diagnostic tool (radiographs, CT scans). Their wavelength range is roughly 1 nm down to 10⁻³ nm, between ultraviolet and gamma rays. 400 nm to 1 nm is ultraviolet, 1 mm to 700 nm is infrared and 0.1 m to 1 mm is microwaves.
+
+Q 8 | p12 | Dual Nature, Atoms & Nuclei
+The 'distance of closest approach' of an alpha-particle is 'd' when it moves with a velocity v head-on towards the target nucleus. If the velocity of alpha particle is halved, the new 'distance of closest approach' will be
+(1) d/2
+(2) 2d
+(3) d/4
+(4) 4d
+= 4
+~ At closest approach all kinetic energy becomes electrostatic potential energy: ½mv² = k(2e)(Ze)/d, so d ∝ 1/v². Halving the velocity reduces the kinetic energy to one quarter, so the distance of closest approach becomes 4 times larger: 4d.
+
+Q 9 | p12 | Optics
+A concave lens of focal length 10 cm is cut into two identical plano-concave lenses. The focal length of each lens will be
+(1) 20 cm
+(2) 30 cm
+(3) 40 cm
+(4) 5 cm
+= 1
+~ By the lens maker's formula a symmetric biconcave lens has 1/f = (n − 1)(2/R) = 1/10, so (n − 1)/R = 1/20. Each plano-concave half has one curved face only: 1/f′ = (n − 1)/R = 1/20, giving f′ = 20 cm in magnitude (still diverging). Each half has twice the focal length.
+
+Q 10 | p12 | Optics
+Four independent waves are expressed as
+(i) y₁ = A₁ sin ωt   (ii) y₂ = A₂ sin 2ωt
+(iii) y₃ = A₃ cos ωt   (iv) y₄ = A₄ sin (ωt + π/3)
+The interference between two of these waves is possible in
+(1) (i) and (iii) only
+(2) (iii) and (iv) only
+(3) (i), (iii) and (iv) only
+(4) All of them
+= 3
+~ Sustained interference needs waves of the same frequency with a constant phase difference. Waves (i), (iii) and (iv) all have angular frequency ω; cos ωt is just sin(ωt + π/2), and (iv) has a fixed phase π/3, so any pair among them interferes. Wave (ii) has frequency 2ω, so it cannot give a steady interference pattern with the others.
+
+Q 11 | p12 | Current Electricity
+Two heaters rated as (P₁, V) and (P₂, V) are connected in series across a dc source of V/2 volt. The power consumed by the combination will be
+(1) (P₁ + P₂)
+(2) (P₁ + P₂)/2
+(3) P₁P₂/2(P₁ + P₂)
+(4) P₁P₂/4(P₁ + P₂)
+= 4
+~ Resistances are R₁ = V²/P₁ and R₂ = V²/P₂, so in series R = V²(P₁ + P₂)/(P₁P₂). Across V/2 the power is (V/2)²/R = (V²/4) × P₁P₂/[V²(P₁ + P₂)] = P₁P₂/4(P₁ + P₂).
+
+Q 12 | p12 | Semiconductor Electronics
+In an unbiased p-n junction, at equilibrium, which of the following statements is true?
+(1) Diffusion current is zero but drift current exists.
+(2) Diffusion current exists but drift current is zero.
+(3) Diffusion and drift currents are equal and opposite.
+(4) Both the diffusion and drift currents exist but are unequal.
+= 3
+~ When a p-n junction is formed, majority carriers diffuse across and set up a depletion layer and barrier field. This field drives a drift current of minority carriers in the opposite direction. At equilibrium (no bias) the barrier settles exactly where the drift current balances the diffusion current, so the two are equal and opposite and the net current is zero. Both currents still exist, so options (1), (2) and (4) are wrong.
+
+Q 13 | p12 | Magnetism & EMI
+Assertion (A): All atoms have a net magnetic moment.
+Reason (R): A current loop does not always behave as a magnetic dipole.
+(1) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).
+(2) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).
+(3) Assertion (A) is true, but Reason (R) is false.
+(4) Both Assertion (A) and Reason (R) are false.
+= 4
+~ In diamagnetic atoms (for example noble gases) the orbital and spin magnetic moments of the electrons cancel, so the atom has zero net magnetic moment; the Assertion is false. A current loop always behaves as a magnetic dipole with moment m = NIA, so the Reason is also false. Both statements are false, so the answer is (D).
+
+Q 14 | p12 | Dual Nature, Atoms & Nuclei
+Assertion (A): If accelerated electrons are passed through a narrow slit, a diffraction pattern is observed.
+Reason (R): Electrons behave as both particles and waves.
+(1) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).
+(2) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).
+(3) Assertion (A) is true, but Reason (R) is false.
+(4) Both Assertion (A) and Reason (R) are false.
+= 1
+~ Moving electrons have a de Broglie wavelength λ = h/p. When this wavelength is comparable to the slit width, the electrons spread out and form a diffraction pattern, as seen in electron diffraction experiments. This happens precisely because electrons show wave nature as well as particle nature, so both statements are true and the Reason explains the Assertion.
+
+Q 15 | p12 | Dual Nature, Atoms & Nuclei
+Assertion (A): The mass of a nucleus is less than the sum of the masses of the constituent nucleons.
+Reason (R): Energy is absorbed when the nucleons are bound together to form a nucleus.
+(1) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).
+(2) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).
+(3) Assertion (A) is true, but Reason (R) is false.
+(4) Both Assertion (A) and Reason (R) are false.
+= 3
+~ The nucleus is lighter than its separate nucleons; this difference is the mass defect Δm, so the Assertion is true. When nucleons bind together, energy equal to the binding energy Δm·c² is released, not absorbed. That released energy is why the mass decreases. So the Reason is false and the answer is (C). (The paper labels the first statement "Reason (A)"; it is the Assertion.)
+
+Q 16 | p12 | Dual Nature, Atoms & Nuclei
+Assertion (A): In Bohr model of hydrogen atom, the energy levels are discrete and quantised.
+Reason (R): In a hydrogen atom, the electrostatic force on the electron provides the necessary centripetal force to it to revolve around the nucleus.
+(1) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).
+(2) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).
+(3) Assertion (A) is true, but Reason (R) is false.
+(4) Both Assertion (A) and Reason (R) are false.
+= 2
+~ Both statements are true. The Coulomb attraction does supply the centripetal force, but on its own that allows any orbit radius and any energy. The levels become discrete only because of Bohr's quantisation condition, mvr = nh/2π. So the Reason is true but does not explain the Assertion: answer (B). (The paper labels the first statement "Reason (A)"; it is the Assertion.)

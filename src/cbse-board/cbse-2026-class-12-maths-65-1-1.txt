@@ -1,0 +1,192 @@
+# CBSE Class 12 Mathematics 2026 (Set 65/1/1), Section A: CBSE's official question paper from cbse.gov.in, with answers from CBSE's marking scheme (2026). Q1–18 multiple choice, Q19–20 assertion-reason; nothing withdrawn.
+
+Q 1 | x12 | Relations, Functions & Inverse Trigonometry
+If 2 cos⁻¹x = y, then
+(1) 0 ≤ y ≤ π
+(2) −π ≤ y ≤ π
+(3) 0 ≤ y ≤ 2π
+(4) −π ≤ y ≤ 0
+= 3
+~ The principal value branch of cos⁻¹x is [0, π], so 0 ≤ cos⁻¹x ≤ π for every x in [−1, 1]. Multiplying all parts of this inequality by 2 gives 0 ≤ 2 cos⁻¹x ≤ 2π. Since y = 2 cos⁻¹x, the range of y is 0 ≤ y ≤ 2π, which is option (3), as in CBSE's marking scheme.
+
+Q 2 | x12 | Matrices & Determinants
+Which of the following cannot be the order of a row-matrix ?
+(1) 2 × 1
+(2) 1 × 2
+(3) 1 × 1
+(4) 1 × n
+= 1
+~ A row matrix has exactly one row, so its order is 1 × n for some natural number n. The orders 1 × 2, 1 × 1 and 1 × n all have one row, so they can be row matrices (a 1 × 1 matrix is both a row and a column matrix). A 2 × 1 matrix has two rows and one column, so it is a column matrix, not a row matrix. The answer is 2 × 1.
+
+Q 3 | x12 | Matrices & Determinants
+Which of the following properties is/are true for two matrices of suitable orders ?
+(i) (A + B)′ = A′ + B′
+(ii) (A – B)′ = B′ – A′
+(iii) (AB)′ = A′B′
+(iv) (kAB)′ = kB′A′ (k is a scalar)
+(1) (i) only
+(2) (i), (ii) and (iii)
+(3) (i) and (ii)
+(4) (i) and (iv)
+= 4
+~ Check each property. (i) The transpose of a sum is the sum of transposes: true. (ii) (A − B)′ = A′ − B′, not B′ − A′, so it is false. (iii) The transpose of a product reverses the order: (AB)′ = B′A′, so A′B′ is false in general. (iv) (kAB)′ = k(AB)′ = kB′A′: true. So only (i) and (iv) are correct, option (4).
+
+Q 4 | x12 | Matrices & Determinants
+If Δ₁ = |1 0 0; 0 2 0; 0 0 3| and Δ₂ = |0 2 0; 1 0 0; 0 0 6|, then
+(rows of each determinant are separated by semicolons)
+(1) Δ₁ = 2Δ₂
+(2) Δ₂ = −2Δ₁
+(3) Δ₁ = Δ₂
+(4) Δ₂ = −Δ₁
+= 2
+~ Δ₁ is the determinant of a diagonal matrix, so it equals the product of the diagonal entries: 1 × 2 × 3 = 6. For Δ₂, expand along the third column (only the 6 is non-zero): Δ₂ = 6 × |0 2; 1 0| = 6 × (0 − 2) = −12. Since −12 = −2 × 6, we get Δ₂ = −2Δ₁, option (2).
+
+Q 5 | x12 | Matrices & Determinants
+One of the values of x for which |cos x  sin x; −cos x  sin x| = 1 is
+(rows of the determinant are separated by a semicolon)
+(1) 0
+(2) π/4
+(3) π/3
+(4) π/2
+= 2
+~ Expanding the 2 × 2 determinant: cos x · sin x − (sin x)(−cos x) = 2 sin x cos x = sin 2x. Setting sin 2x = 1 gives 2x = π/2, so x = π/4. Check: sin(π/2) = 1. The other options give sin 0 = 0, sin(2π/3) = √3/2 and sin π = 0. The answer is π/4.
+
+Q 6 | x12 | Matrices & Determinants
+If A and B are skew symmetric matrices of same order, then which of the following matrices is also skew symmetric ?
+(1) AB
+(2) AB + BA
+(3) (A + B)²
+(4) A – B
+= 4
+~ Skew symmetric means A′ = −A and B′ = −B. Then (A − B)′ = A′ − B′ = −A + B = −(A − B), so A − B is skew symmetric. For AB + BA: (AB + BA)′ = B′A′ + A′B′ = BA + AB, which is symmetric. (A + B)² is also symmetric, and AB need not be skew symmetric. The answer is A − B.
+
+Q 7 | x12 | Continuity, Differentiability & Applications of Derivatives
+The least value of f(x) = x³ – 12x, x ∈ [0, 3] is
+(1) –16
+(2) –9
+(3) 0
+(4) 16
+= 1
+~ f′(x) = 3x² − 12 = 0 gives x = ±2; only x = 2 lies in [0, 3]. Compare the critical point with the end points: f(0) = 0, f(2) = 8 − 24 = −16, f(3) = 27 − 36 = −9. The smallest of these is −16, so the least (absolute minimum) value on [0, 3] is −16.
+
+Q 8 | x12 | Integrals & Their Applications
+If ∫ 3ax/(b² + c²x²) dx = A log |b² + c²x²| + K, then the value of A is
+(1) 3a
+(2) 3a/(2b²)
+(3) 3a/(b²c²)
+(4) 3a/(2c²)
+= 4
+~ Put t = b² + c²x², so dt = 2c²x dx and x dx = dt/(2c²). The integral becomes ∫ 3a/(2c²) · dt/t = (3a/(2c²)) log |t| + K = (3a/(2c²)) log |b² + c²x²| + K. Comparing with A log |b² + c²x²| + K gives A = 3a/(2c²), option (4).
+
+Q 9 | x12 | Integrals & Their Applications
+The value of ∫₋₁¹ x³/(x² + 2|x| + 1) dx is
+(1) 0
+(2) log 2
+(3) 2 log 2
+(4) (1/2) log 2
+= 1
+~ Let f(x) = x³/(x² + 2|x| + 1). The denominator is unchanged when x is replaced by −x, but the numerator changes sign, so f(−x) = −f(x): f is an odd function. The integral of an odd function over a symmetric interval [−a, a] is 0. Hence the value is 0, option (1).
+
+Q 10 | x12 | Integrals & Their Applications
+The area bounded by the curve y = x|x|, x-axis and the ordinates x = –1 and x = 1 is given by
+(1) 0
+(2) 1/3
+(3) 2/3
+(4) 4/3
+= 3
+~ For x ≥ 0, y = x², and for x < 0, y = −x², so the curve is below the x-axis on [−1, 0]. Area is always taken as positive: Area = ∫₋₁⁰ x² dx + ∫₀¹ x² dx = 1/3 + 1/3 = 2/3. Option (1), 0, is the value of the definite integral, not the area. The answer is 2/3.
+
+Q 11 | x12 | Differential Equations
+The integrating factor of differential equation R(dx/dy) + Px = Q where P, Q, R are functions of y is
+(1) e^(∫(P/Q) dy)
+(2) e^(∫P dy)
+(3) e^(∫(P/R) dy)
+(4) e^(∫(P/R) dx)
+= 3
+~ Divide by R to get the standard linear form dx/dy + (P/R)x = Q/R, in which x is the dependent variable and the coefficients are functions of y. For dx/dy + P₁x = Q₁ the integrating factor is e^(∫P₁ dy). Here P₁ = P/R, so the integrating factor is e^(∫(P/R) dy), option (3).
+
+Q 12 | x12 | Differential Equations
+The order and degree of the differential equation (d/dx)(eʸ) = 0 respectively are
+(1) 0, 1
+(2) 1, 1
+(3) 2, 1
+(4) 1, not defined
+= 2
+~ Differentiating, (d/dx)(eʸ) = eʸ · dy/dx, so the equation is eʸ (dy/dx) = 0. The highest derivative present is dy/dx, so the order is 1. The equation is a polynomial in dy/dx with highest power 1, so the degree is 1. Hence order and degree are 1, 1, option (2).
+
+Q 13 | x12 | Vectors & 3D Geometry
+The value of p for which vectors î + 2ĵ + 3k̂ and 2î – pĵ + k̂ are perpendicular to each other is
+(1) 0
+(2) 1
+(3) 5/2
+(4) −5/2
+= 3
+~ Two vectors are perpendicular when their dot product is zero. (î + 2ĵ + 3k̂)·(2î − pĵ + k̂) = 1×2 + 2×(−p) + 3×1 = 5 − 2p. Setting 5 − 2p = 0 gives p = 5/2, option (3).
+
+Q 14 | x12 | Vectors & 3D Geometry
+The value of m for which the points with position vectors –î – ĵ + 2k̂, 2î + mĵ + 5k̂ and 3î + 11ĵ + 6k̂ are collinear, is
+(1) 8
+(2) –8
+(3) 2
+(4) 5/2
+= 1
+~ Call the points A, B, C. AB = (2 + 1)î + (m + 1)ĵ + (5 − 2)k̂ = 3î + (m + 1)ĵ + 3k̂ and AC = 4î + 12ĵ + 4k̂. For collinearity AB must be a multiple of AC: 3/4 = (m + 1)/12 = 3/4. So m + 1 = 9 and m = 8, option (1).
+
+Q 15 | x12 | Vectors & 3D Geometry
+If |a⃗| = 8, |b⃗| = 3 and |a⃗ × b⃗| = 12, then the value of |a⃗ · b⃗|
+(1) 6√3
+(2) 8√3
+(3) 12√3
+(4) 3√12
+= 3
+~ |a⃗ × b⃗| = |a⃗||b⃗| sin θ, so 12 = 8 × 3 × sin θ, giving sin θ = 1/2 and |cos θ| = √3/2. Then |a⃗ · b⃗| = |a⃗||b⃗||cos θ| = 24 × √3/2 = 12√3. (Check: |a⃗ × b⃗|² + (a⃗ · b⃗)² = 144 + 432 = 576 = (24)².) The answer is 12√3.
+
+Q 16 | x12 | Vectors & 3D Geometry
+The length of perpendicular drawn from point (2, 5, 7) on line x/1 = y/0 = z/0 is
+(1) 2
+(2) 5
+(3) √74
+(4) √78
+= 3
+~ The line x/1 = y/0 = z/0 passes through the origin with direction ratios 1, 0, 0, so it is the x-axis. The foot of the perpendicular from (2, 5, 7) to the x-axis is (2, 0, 0). The length is √(0² + 5² + 7²) = √(25 + 49) = √74, option (3).
+
+Q 17 | x12 | Linear Programming & Probability
+The feasible region of a linear programming problem with objective function Z = 5x + 7y is shown below :
+(The shaded region has corner points (0, 0), (0, 2), (3, 4) and (7, 0).)
+The maximum value of Z – minimum value of Z is
+! img/x12-6511-q17.png
+(1) 8
+(2) 29
+(3) 35
+(4) 43
+= 4
+~ In an LPP the maximum and minimum of Z over a bounded feasible region occur at corner points. From the figure the corners are (0, 0), (0, 2), (3, 4) and (7, 0). Z = 5x + 7y gives 0, 14, 15 + 28 = 43 and 35 respectively. Maximum = 43, minimum = 0, so maximum − minimum = 43, option (4).
+
+Q 18 | x12 | Linear Programming & Probability
+The degree of an objective function of a linear programming problem is
+(1) 0
+(2) 1
+(3) 2
+(4) Any natural number
+= 2
+~ In a linear programming problem the objective function has the form Z = ax + by, a linear function of the decision variables. A linear expression has degree 1 (no squares or products of variables). So the degree of the objective function is 1, option (2).
+
+Q 19 | x12 | Linear Programming & Probability
+Assertion (A) : In an experiment of throwing an unbiased die, the probability of getting a prime number given that number appearing on the die being odd is 2/3.
+Reason (R) : For any two events A and B, P(A|B) = P(A ∪ B)/P(B)
+(1) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).
+(2) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).
+(3) Assertion (A) is true and Reason (R) is false.
+(4) Assertion (A) is false and Reason (R) is true.
+= 3
+~ Assertion: let B = odd number = {1, 3, 5} and A = prime = {2, 3, 5}. A ∩ B = {3, 5}, so P(A|B) = P(A ∩ B)/P(B) = (2/6)/(3/6) = 2/3. The Assertion is true. The Reason is false: conditional probability uses the intersection, P(A|B) = P(A ∩ B)/P(B), not the union. So A is true and R is false, option (3).
+
+Q 20 | x12 | Vectors & 3D Geometry
+Assertion (A) : Lines given by x = py + q, z = ry + s and x = p′y + q′, z = r′y + s′ are perpendicular to each other when pp′ + rr′ = 1.
+Reason (R) : Two lines r⃗ = a⃗₁ + λb⃗₁ and r⃗ = a⃗₂ + μb⃗₂ are perpendicular to each other if b⃗₁ · b⃗₂ = 0.
+(1) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).
+(2) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).
+(3) Assertion (A) is true and Reason (R) is false.
+(4) Assertion (A) is false and Reason (R) is true.
+= 4
+~ From x = py + q and z = ry + s, the first line is (x − q)/p = y/1 = (z − s)/r, with direction ratios p, 1, r. Similarly the second has p′, 1, r′. They are perpendicular when pp′ + 1 + rr′ = 0, i.e. pp′ + rr′ = −1, not 1. So the Assertion is false. The Reason (zero dot product of direction vectors) is true. Option (4).

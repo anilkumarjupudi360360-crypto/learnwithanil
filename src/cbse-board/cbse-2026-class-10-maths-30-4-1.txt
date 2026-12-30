@@ -1,0 +1,189 @@
+# CBSE Class 10 Mathematics (Standard) 2026 (Set 30/4/1), Section A: CBSE's official question paper from cbse.gov.in, with answers from CBSE's marking scheme (2026). Q1–18 multiple choice, Q19–20 assertion-reason; nothing withdrawn; Q1 has two accepted answers (k = 3 or −3).
+
+Q 1 | m10 | Linear & Quadratic Equations
+If the quadratic equation 9x² + 8kx + 16 = 0 has real and equal roots, then the value of k is
+(1) 3
+(2) −3
+(3) −4
+(4) 3/2
+= 1,2
+~ For equal roots the discriminant must be zero: b² − 4ac = (8k)² − 4 × 9 × 16 = 64k² − 576 = 0. So k² = 9 and k = 3 or k = −3. Both values make the roots equal, so CBSE's marking scheme accepts option (1) 3 as well as option (2) −3.
+
+Q 2 | m10 | Triangles & Coordinate Geometry
+It is given that ΔABC ~ ΔEDF. Which of the following is not true?
+(1) Perimeter of ΔABC / Perimeter of ΔEDF = AB/ED
+(2) AB/ED = AC/EF
+(3) ∠A = ∠D, ∠C = ∠F
+(4) (AB + BC)/AC = (DE + DF)/EF
+= 3
+~ The order of letters in ΔABC ~ ΔEDF tells which vertices match: A ↔ E, B ↔ D, C ↔ F. So ∠A = ∠E, ∠B = ∠D and ∠C = ∠F, and AB/ED = BC/DF = AC/EF = ratio of perimeters. Options (1), (2) and (4) all follow from these equal ratios, but ∠A = ∠D is not true (∠A equals ∠E). Hence option (3).
+
+Q 3 | m10 | Arithmetic Progressions
+The nᵗʰ term of an A.P. is √2 n + 1. Its common difference is
+(1) √2
+(2) √2 n
+(3) 1
+(4) √2 + 1
+= 1
+~ The common difference is aₙ₊₁ − aₙ. Here aₙ₊₁ − aₙ = [√2(n + 1) + 1] − [√2 n + 1] = √2. Equivalently, a₁ = √2 + 1 and a₂ = 2√2 + 1, whose difference is √2. In general, when the nᵗʰ term is pn + q, the common difference is the coefficient p. So the answer is √2, option (1).
+
+Q 4 | m10 | Circles
+If PQ and PR are tangents to the circle with centre O and radius 4 cm such that ∠QPR = 90°, then the length OP is
+(1) 4 cm
+(2) 4√2 cm
+(3) 8 cm
+(4) 2√2 cm
+= 2
+~ The radius is perpendicular to the tangent, so ∠OQP = ∠ORP = 90°. With ∠QPR = 90° too, OQPR is a square of side 4 cm (OQ = OR and PQ = PR). OP is its diagonal: OP = √(4² + 4²) = 4√2 cm. Alternatively, OP bisects ∠QPR, so in right ΔOQP, sin 45° = OQ/OP gives OP = 4√2 cm. Option (2).
+! img/m10-3041-q04.png
+
+Q 5 | m10 | Real Numbers & Polynomials
+Observe the graph of polynomial p(x). Number of zeroes of p(x) is
+(1) 5
+(2) 4
+(3) 6
+(4) 3
+= 4
+~ The zeroes of a polynomial are the x-coordinates of the points where its graph meets the x-axis. The curve y = p(x) in the figure crosses the x-axis at three distinct points (two to the left of the origin and one to the right). So p(x) has 3 zeroes, option (3). Turning points that do not touch the x-axis do not count as zeroes.
+! img/m10-3041-q05.png
+
+Q 6 | m10 | Triangles & Coordinate Geometry
+In the given figure, DE ∥ BC. If AD/DB = 1/3 and AC = 6 cm, then length AE is
+(1) 1.5 cm
+(2) 1 cm
+(3) 2 cm
+(4) 3 cm
+= 1
+~ By the Basic Proportionality Theorem, since DE ∥ BC, AD/DB = AE/EC = 1/3. So AE is one part and EC three parts of AC, which has 4 parts in all. AE = (1/4) × 6 = 1.5 cm. Check: EC = 4.5 cm and 1.5/4.5 = 1/3. Option (1).
+! img/m10-3041-q06.png
+
+Q 7 | m10 | Triangles & Coordinate Geometry
+In the given figure, a circle is centred at (1, 2). The diameter of the circle is
+(1) 4
+(2) 2√2
+(3) √5
+(4) 2√5
+= 4
+~ The figure shows the circle passing through the origin O(0, 0). So the radius is the distance from the centre (1, 2) to O: r = √(1² + 2²) = √5. The diameter is 2r = 2√5. (The diameter drawn joins (0, 4) and (2, 0), whose length is √(4 + 16) = √20 = 2√5, the same.) Option (4).
+! img/m10-3041-q07.png
+
+Q 8 | m10 | Linear & Quadratic Equations
+The value of k for which the system of linear equations x/2 + y/3 = 5 and 2x + ky = 7 is inconsistent, is
+(1) 3/4
+(2) 4/3
+(3) 1/3
+(4) 3
+= 2
+~ A pair a₁x + b₁y = c₁, a₂x + b₂y = c₂ is inconsistent when a₁/a₂ = b₁/b₂ ≠ c₁/c₂. Here a₁ = 1/2, b₁ = 1/3, c₁ = 5 and a₂ = 2, b₂ = k, c₂ = 7. So (1/2)/2 = (1/3)/k gives 1/4 = 1/(3k), so k = 4/3. Then c₁/c₂ = 5/7 ≠ 1/4, so the lines are parallel and the system has no solution. Option (2).
+
+Q 9 | m10 | Areas & Volumes
+A circle is divided into 16 identical sectors. If radius of the circle is 7 cm, area of each sector is
+(1) 77/4 cm²
+(2) 77 cm²
+(3) 154 cm²
+(4) 77/8 cm²
+= 4
+~ Area of the whole circle = πr² = (22/7) × 7 × 7 = 154 cm². The 16 identical sectors share this area equally, so each sector has area 154/16 = 77/8 cm² (about 9.6 cm²). Equivalently, each sector has a central angle of 360°/16 = 22.5°, and (22.5/360) × 154 = 77/8. Option (4).
+
+Q 10 | m10 | Statistics & Probability
+Two different dice are rolled together. The probability that both the obtained numbers are less than 4, is
+(1) 2/9
+(2) 7/36
+(3) 1/4
+(4) 2/3
+= 3
+~ Rolling two dice gives 6 × 6 = 36 equally likely outcomes. Numbers less than 4 are 1, 2 and 3, so each die has 3 favourable faces and both together have 3 × 3 = 9 favourable outcomes: (1,1), (1,2), (1,3), (2,1), (2,2), (2,3), (3,1), (3,2), (3,3). Probability = 9/36 = 1/4. Option (3).
+
+Q 11 | m10 | Trigonometry & Its Applications
+When sin A = 1/3, the value of cot A is
+(1) 2√2/3
+(2) 2√2
+(3) 1/(2√2)
+(4) 3
+= 2
+~ Take a right triangle with opposite side 1 and hypotenuse 3 for angle A. The adjacent side is √(3² − 1²) = √8 = 2√2. Then cot A = adjacent/opposite = 2√2/1 = 2√2. Using identities: cos A = √(1 − 1/9) = 2√2/3, so cot A = cos A/sin A = (2√2/3)/(1/3) = 2√2. Option (2).
+
+Q 12 | m10 | Trigonometry & Its Applications
+(1 + tan² A)/(1 + cot² A) equals to:
+(1) tan² A
+(2) −1
+(3) − tan² A
+(4) cot² A
+= 1
+~ Use the identities 1 + tan² A = sec² A and 1 + cot² A = cosec² A. The expression becomes sec² A/cosec² A = (1/cos² A)/(1/sin² A) = sin² A/cos² A = tan² A. Quick check with A = 45°: both 1 + tan² A and 1 + cot² A equal 2, so the ratio is 1 = tan² 45°. Option (1).
+
+Q 13 | m10 | Areas & Volumes
+Three tennis balls are just packed in a cylindrical jar. If radius of each ball is r, volume of air inside the jar is
+(1) 2πr³
+(2) 3πr³
+(3) 5πr³
+(4) 4πr³
+= 1
+~ The balls just fit, so the jar's radius is r and its height is three diameters, 6r. Volume of jar = πr² × 6r = 6πr³. Volume of three balls = 3 × (4/3)πr³ = 4πr³. Air inside = 6πr³ − 4πr³ = 2πr³. Option (1).
+! img/m10-3041-q13.png
+
+Q 14 | m10 | Circles
+PQ is tangent to a circle with centre O. If ∠POR = 65°, then m∠PTR is
+(1) 65°
+(2) 58.5°
+(3) 57.5°
+(4) 45°
+= 3
+~ PS is a diameter (it passes through O). The angle at the circumference is half the angle at the centre on the same arc PR, so ∠PSR = 65°/2 = 32.5°. The radius OP is perpendicular to the tangent PQ, so ∠SPT = 90°. In triangle SPT, ∠PTS = 180° − 90° − 32.5° = 57.5°, and ∠PTR is the same angle. Option (3).
+! img/m10-3041-q14.png
+
+Q 15 | m10 | Triangles & Coordinate Geometry
+The distance between the points (a cos θ + b sin θ, 0) and (0, a sin θ − b cos θ) is
+(1) √(a² + b²)
+(2) a² − b²
+(3) √(a² − b²)
+(4) a² + b²
+= 1
+~ Distance² = (a cos θ + b sin θ)² + (a sin θ − b cos θ)². Expanding, the cross terms +2ab sin θ cos θ and −2ab sin θ cos θ cancel, leaving a²(cos² θ + sin² θ) + b²(sin² θ + cos² θ) = a² + b². So the distance is √(a² + b²). Option (1).
+
+Q 16 | m10 | Areas & Volumes
+An ice-cream cone of radius r and height h is completely filled by two spherical scoopes of ice-cream. If radius of each spherical scoop is r/2, then h : 2r equals
+(1) 1 : 8
+(2) 1 : 2
+(3) 1 : 1
+(4) 2 : 1
+= 2
+~ Volume of the cone = volume of two scoops: (1/3)πr²h = 2 × (4/3)π(r/2)³ = 2 × (4/3)π r³/8 = (1/3)πr³. Cancelling (1/3)πr² gives h = r. So h : 2r = r : 2r = 1 : 2. Option (2).
+
+Q 17 | m10 | Areas & Volumes
+Arc PQ subtends an angle θ at the centre of the circle with radius 6.3 cm. If arc PQ = 11 cm, then the value of θ is
+(1) 10°
+(2) 60°
+(3) 45°
+(4) 100°
+= 4
+~ Arc length = (θ/360°) × 2πr. So 11 = (θ/360) × 2 × (22/7) × 6.3 = (θ/360) × 39.6. Then θ = 11 × 360/39.6 = 3960/39.6 = 100°. Check: (100/360) × 39.6 = 11 cm, which matches the given arc length. Option (4).
+
+Q 18 | m10 | Statistics & Probability
+Mean and Median of a frequency distribution are 43 and 40 respectively. The value of mode is
+(1) 34
+(2) 43
+(3) 38.5
+(4) 41.5
+= 1
+~ Use the empirical relation Mode = 3 Median − 2 Mean. Mode = 3 × 40 − 2 × 43 = 120 − 86 = 34. This relation holds well for moderately skewed distributions; here mean > median, so the mode lies below the median, which fits 34. Option (1).
+
+Q 19 | m10 | Statistics & Probability
+Assertion (A): If probability of happening of an event is 0.2p, p > 0, then p can’t be more than 5.
+Reason (R): P(Ē) = 1 − P(E) for an event E.
+(1) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).
+(2) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A).
+(3) Assertion (A) is true, but Reason (R) is false.
+(4) Assertion (A) is false, but Reason (R) is true.
+= 2
+~ Any probability lies between 0 and 1, so 0.2p ≤ 1, which gives p ≤ 5: the Assertion is true. The Reason, P(Ē) = 1 − P(E), is also a true fact about complementary events. But the Assertion follows from 0 ≤ P(E) ≤ 1, not from the complement rule, so the Reason does not explain it. Option (2), as in CBSE's marking scheme.
+
+Q 20 | m10 | Real Numbers & Polynomials
+Assertion (A): (√3 + √5) is an irrational number.
+Reason (R): Sum of the any two irrational numbers is always irrational.
+(1) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).
+(2) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A).
+(3) Assertion (A) is true, but Reason (R) is false.
+(4) Assertion (A) is false, but Reason (R) is true.
+= 3
+~ If √3 + √5 = r were rational, squaring gives 8 + 2√15 = r², so √15 would be rational, which is false; hence √3 + √5 is irrational and the Assertion is true. The Reason is false: for example √2 and −√2 are both irrational but their sum is 0, which is rational. Option (3).

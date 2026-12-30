@@ -1,0 +1,552 @@
+# KCET 2021 Chemistry (version A1): KEA's official question paper from cetonline.karnataka.gov.in, with answers from KEA's answer key (1 Sep 2021). Questions 1–60; none marked grace; KEA accepts two options for Q24.
+
+Q 1 | che | Physical Chemistry
+In Chrysoberyl, a compound containing Beryllium, Aluminium and oxygen, oxide ions form cubic close packed structure. Aluminium ions occupy 1/4th of tetrahedral voids and Beryllium ions occupy 1/4th of octahedral voids. The formula of the compound is
+(1) BeAlO₄
+(2) BeAl₂O₄
+(3) Be₂AlO₂
+(4) BeAlO₂
+= 2
+~ In ccp, take 4 oxide ions per unit cell; there are 4 octahedral and 8 tetrahedral voids. Al occupies 1/4 of 8 tetrahedral voids = 2, and Be occupies 1/4 of 4 octahedral voids = 1. Ratio Be : Al : O = 1 : 2 : 4, so the formula is BeAl₂O₄ (charges +2 +6 −8 balance).
+
+Q 2 | che | Physical Chemistry
+The correct statement regarding defects in solids is
+(1) Frenkel defect is a vacancy defect
+(2) Schottky defect is a dislocation defect
+(3) Trapping of an electron in the lattices leads to the formation of F-centre
+(4) Schottky defect has no effect on density.
+= 3
+~ Frenkel defect is a dislocation (interstitial) defect and Schottky defect is a vacancy defect, which lowers the density. An F-centre is an anion vacancy occupied by an unpaired electron, so trapping of an electron in the lattice forms an F-centre — this gives crystals like NaCl a yellow colour when heated in Na vapour.
+
+Q 3 | che | Physical Chemistry
+A metal crystallises in BCC lattice with unit cell edge length of 300 pm and density 6.15 g cm⁻³. The molar mass of the metal is
+(1) 50 g mol⁻¹
+(2) 60 g mol⁻¹
+(3) 40 g mol⁻¹
+(4) 70 g mol⁻¹
+= 1
+~ Density ρ = ZM/(a³N_A), with Z = 2 for BCC. a = 300 pm = 3 × 10⁻⁸ cm, so a³ = 2.7 × 10⁻²³ cm³. M = ρa³N_A/Z = 6.15 × 2.7 × 10⁻²³ × 6.022 × 10²³/2 ≈ 50 g mol⁻¹.
+
+Q 4 | che | Physical Chemistry
+Henry's law constant for the solubility of N₂ gas in water at 298 K is 1.0 × 10⁵ atm. The mole fraction of N₂ in air is 0.8. The number of moles of N₂ from air dissolved in 10 moles of water at 298 K and 5 atm pressure is
+(1) 4.0 × 10⁻⁴
+(2) 4.0 × 10⁻⁵
+(3) 5.0 × 10⁻⁴
+(4) 4.0 × 10⁻⁶
+= 1
+~ Partial pressure of N₂ = 0.8 × 5 = 4 atm. Henry's law p = K_H·x gives x = 4/(1.0 × 10⁵) = 4 × 10⁻⁵. Since x is tiny, n(N₂) ≈ x × n(water) = 4 × 10⁻⁵ × 10 = 4.0 × 10⁻⁴ mol.
+
+Q 5 | che | Physical Chemistry
+A pure compound contains 2.4 g of C, 1.2 × 10²³ atoms of H, 0.2 moles of oxygen atoms. Its empirical formula is
+(1) C₂HO
+(2) C₂H₂O₂
+(3) CH₂O
+(4) CHO
+= 4
+~ Moles of C = 2.4/12 = 0.2. Moles of H = 1.2 × 10²³/6.0 × 10²³ = 0.2. Moles of O = 0.2. The ratio C : H : O = 1 : 1 : 1, so the empirical formula is CHO.
+
+Q 6 | che | Physical Chemistry
+Choose the correct statement
+(1) K_H value is same for a gas in any solvent
+(2) Higher the K_H value more the solubility of gas
+(3) K_H value increases on increasing the temperature of the solution
+(4) Easily liquefiable gases usually has lesser K_H values
+= 3
+~ Henry's law is p = K_H·x, so a larger K_H means lower solubility (option 2 is wrong), and K_H depends on the solvent too (option 1 is wrong). Gases dissolve less in warm water, so K_H increases as the temperature of the solution rises — KEA's answer. Easily liquefiable gases do tend to be more soluble, with smaller K_H, so option (4) also looks true; we follow KEA's key, which accepts only (3).
+
+Q 7 | che | Physical Chemistry
+The K_H value (K bar) of Argon (I), Carbondioxide (II), formaldehyde (III) and methane (IV) are respectively 40.3, 1.67, 1.83 × 10⁻⁵ and 0.413 at 298 K. The increasing order of solubility of gas in liquid is
+(1) I < II < IV < III
+(2) III < IV < II < I
+(3) I < III < II < IV
+(4) I < IV < II < III
+= 1
+~ Solubility is inversely related to K_H: the larger K_H, the less soluble the gas. Arranging K_H from largest to smallest — Ar (40.3) > CO₂ (1.67) > CH₄ (0.413) > HCHO (1.83 × 10⁻⁵) — gives increasing solubility I < II < IV < III.
+
+Q 8 | che | Physical Chemistry
+The vapour pressure of pure liquids A and B are 450 and 700 mm of Hg at 350 K respectively. If the total vapour pressure of the mixture is 600 mm of Hg, the composition of the mixture in the solution is
+(1) x_A = 0.4, x_B = 0.6
+(2) x_A = 0.6, x_B = 0.4
+(3) x_A = 0.3, x_B = 0.7
+(4) x_A = 0.7, x_B = 0.3
+= 1
+~ By Raoult's law, P = p°_A x_A + p°_B(1 − x_A). 600 = 450x_A + 700 − 700x_A, so 250x_A = 100 and x_A = 0.4. Then x_B = 0.6. Check: 450 × 0.4 + 700 × 0.6 = 180 + 420 = 600 mm Hg, matching the given total vapour pressure.
+
+Q 9 | che | Physical Chemistry
+Consider the following electrodes
+P = Zn²⁺ (0.0001 M)/Zn   Q = Zn²⁺ (0.1 M)/Zn
+R = Zn²⁺ (0.01 M)/Zn   S = Zn²⁺ (0.001 M)/Zn
+E°(Zn²⁺/Zn) = −0.76 V. Electrode potentials of the above electrodes in volts are in the order
+(1) P > S > R > Q
+(2) S > R > Q > P
+(3) Q > R > S > P
+(4) P > Q > R > S
+= 3
+~ Nernst equation for the reduction potential: E = E° + (0.059/2) log[Zn²⁺]. The higher the Zn²⁺ concentration, the less negative (higher) the potential. Concentrations: Q (0.1) > R (0.01) > S (0.001) > P (0.0001), so Q > R > S > P.
+
+Q 10 | che | Physical Chemistry
+The number of angular and radial nodes in 3p orbital respectively are
+(1) 3, 1
+(2) 1, 1
+(3) 2, 1
+(4) 2, 3
+= 2
+~ For 3p, n = 3 and l = 1. Angular nodes = l = 1. Radial nodes = n − l − 1 = 3 − 1 − 1 = 1. So there is 1 angular and 1 radial node.
+
+Q 11 | che | Physical Chemistry
+The resistance of 0.01 m KCl solution at 298 K is 1500 Ω. If the conductivity of 0.01 m KCl solution at 298 K is 0.146 × 10⁻³ S cm⁻¹. The cell constant of the conductivity cell in cm⁻¹ is
+(1) 0.219
+(2) 0.291
+(3) 0.301
+(4) 0.194
+= 1
+~ Conductivity κ = (cell constant)/R, so cell constant = κ × R = 0.146 × 10⁻³ × 1500 = 0.219 cm⁻¹. The cell constant is l/A of the cell. It is fixed by the cell's geometry, which is why a standard KCl solution of known conductivity is used to find it.
+
+Q 12 | che | Physical Chemistry
+H₂(g) + 2AgCl(s) ⇌ 2Ag(s) + 2HCl(aq)
+E°cell at 25°C for the cell is 0.22 V. The equilibrium constant at 25°C is
+(1) 2.8 × 10⁷
+(2) 5.2 × 10⁸
+(3) 2.8 × 10⁵
+(4) 5.2 × 10⁴
+= 1
+~ Two electrons are transferred (n = 2). log K = nE°/0.0591 = 2 × 0.22/0.0591 ≈ 7.44. K = 10^7.44 ≈ 2.8 × 10⁷. The relation comes from ΔG° = −nFE° = −2.303RT log K, with 2.303RT/F = 0.0591 V at 25°C. A positive E° gives K greater than 1.
+
+Q 13 | che | Physical Chemistry
+For a reaction A + 2B → Products, when concentration of B alone is increased half life remains the same. If concentration of A alone is doubled, rate remains the same. The unit of rate constant for the reaction is
+(1) s⁻¹
+(2) L mol⁻¹ s⁻¹
+(3) mol L⁻¹ s⁻¹
+(4) atm⁻¹
+= 1
+~ A half-life that does not change when [B] alone is increased means the reaction is first order in B. No change in rate when [A] alone is doubled means zero order in A. Rate = k[B], an overall first-order reaction, and for first order the unit of k is (mol L⁻¹ s⁻¹)/(mol L⁻¹) = s⁻¹.
+
+Q 14 | che | Inorganic Chemistry
+The third ionisation enthalpy is highest in
+(1) Alkali metals
+(2) Alkaline earth metals
+(3) Chalcogens
+(4) Pnictogens
+= 2
+~ Alkaline earth metals (ns²) lose two electrons to reach a noble-gas core; the third electron must come from that stable, compact core with a high effective nuclear charge (a +2 ion). For example, the third ionisation enthalpy of Be (about 14,850 kJ mol⁻¹) exceeds that of Li (about 11,815 kJ mol⁻¹). So the third ionisation enthalpy is highest for alkaline earth metals.
+
+Q 15 | che | Physical Chemistry
+If the rate constant for a first order reaction is k, the time (t) required for the completion of 99% of the reaction is given by
+(1) t = 4.606/k
+(2) t = 2.303/k
+(3) t = 0.693/k
+(4) t = 6.909/k
+= 1
+~ For first order, t = (2.303/k) log([A]₀/[A]). After 99% completion, [A] = 0.01[A]₀, so log 100 = 2. t = 2 × 2.303/k = 4.606/k. Similarly, for 90% completion t = 2.303/k and for 99.9% completion t = 6.909/k, so the other options correspond to other extents of reaction.
+
+Q 16 | che | Physical Chemistry
+The rate of a gaseous reaction is given by the expression k[A][B]². If the volume of vessel is reduced to one half of the initial volume, the reaction rate as compared to original rate is
+(1) 1/16
+(2) 1/8
+(3) 8
+(4) 16
+= 3
+~ Halving the volume doubles every concentration. New rate = k(2[A])(2[B])² = 8k[A][B]². The rate becomes 8 times the original. The reaction is third order overall (1 + 2), so the rate scales as the cube of the concentration factor: 2³ = 8. Rate constant k does not change because the temperature is unchanged.
+
+Q 17 | che | Organic Chemistry
+The correct IUPAC name of the compound shown (a benzene ring carrying NO₂, F on the next carbon, and an ethyl group) is
+(1) 4-Ethyl-1-Fluoro-2-nitrobenzene
+(2) 1-Ethyl-4-Fluoro-3-nitrobenzene
+(3) 3-Ethyl-6-Fluoronitrobenzene
+(4) 5-Ethyl-2-Fluoronitrobenzene
+= 1
+! img/kc21c-q017.png
+~ The substituents are ethyl, fluoro and nitro, all prefixes on benzene. Numbering to give the lowest locant set gives {1, 2, 4} (F = 1, NO₂ = 2, ethyl = 4, or the alternative with ethyl = 1 giving {1, 3, 4}). The set 1,2,4 is lower, and the prefixes are written alphabetically: 4-ethyl-1-fluoro-2-nitrobenzene.
+
+Q 18 | che | Physical Chemistry
+Higher order (> 3) reactions are rare due to
+(1) Shifting of equilibrium towards reactants due to elastic collisions
+(2) Loss of active species on collision
+(3) Low probability of simultaneous collision of all reacting species
+(4) Increase in entropy as more molecules are involved
+= 3
+~ A reaction of order higher than 3 in one step would need four or more molecules to collide at the same instant with proper energy and orientation. The chance of such a simultaneous collision is extremely small, so such reactions are rare; complex reactions instead proceed through simpler elementary steps.
+
+Q 19 | che | Organic Chemistry
+Arrange benzene, n-hexane and ethyne in decreasing order of their acidic behaviour
+(1) Benzene > n-hexane > ethyne
+(2) n-hexane > Benzene > ethyne
+(3) ethyne > n-hexane > Benzene
+(4) ethyne > Benzene > n-hexane
+= 4
+~ Acidity of a C–H bond rises with the s-character of the carbon: sp (50%) in ethyne > sp² (33%) in benzene > sp³ (25%) in n-hexane. Greater s-character holds the electron pair of the conjugate base closer to the nucleus, stabilising it. So ethyne > benzene > n-hexane.
+
+Q 20 | che | Physical Chemistry
+A colloidal solution is subjected to an electric field than colloidal particles move towards anode. The amount of electrolytes of BaCl₂, AlCl₃ and NaCl required to coagulate the given colloid is in the order
+(1) NaCl > BaCl₂ > AlCl₃
+(2) BaCl₂ > AlCl₃ > NaCl
+(3) AlCl₃ = NaCl = BaCl₂
+(4) AlCl₃ > BaCl₂ > NaCl
+= 1
+~ Particles moving to the anode are negatively charged, so cations cause coagulation. By the Hardy–Schulze rule, coagulating power rises with the cation's charge: Al³⁺ > Ba²⁺ > Na⁺. The amount needed is the reverse: NaCl > BaCl₂ > AlCl₃. So the least amount of AlCl₃ is needed.
+
+Q 21 | che | Inorganic Chemistry
+Which of the following is an incorrect statement?
+(1) Hydrogen bonding is stronger than dispersion forces
+(2) Sigma bonds are stronger than π-bonds
+(3) Ionic bonding is non-directional
+(4) σ-electrons are referred to as mobile electrons
+= 4
+~ Hydrogen bonds are stronger than dispersion forces, σ bonds (head-on overlap) are stronger than π bonds, and ionic attraction acts equally in all directions. But σ electrons are localised between two nuclei; it is π electrons (especially in conjugated systems) that are called mobile electrons. So statement (4) is incorrect.
+
+Q 22 | che | Physical Chemistry
+Zeta potential is
+(1) Potential required to bring about coagulation of a colloidal sol.
+(2) Potential required to give the particle a speed of 1 cm s⁻¹
+(3) Potential difference between fixed charged layer and the diffused layer having opposite charges
+(4) Potential energy of the colloidal particles.
+= 3
+~ A colloidal particle carries a fixed layer of charge, surrounded by a diffuse layer of opposite charge (the Helmholtz electrical double layer). The potential difference between the fixed layer and the diffuse layer is called the electrokinetic or zeta potential.
+
+Q 23 | che | Inorganic Chemistry
+Which of the following compound on heating gives N₂O?
+(1) Pb(NO₃)₂
+(2) NH₄NO₃
+(3) NH₄NO₂
+(4) NaNO₃
+= 2
+~ Ammonium nitrate decomposes on heating: NH₄NO₃ → N₂O + 2H₂O. In contrast, NH₄NO₂ gives N₂, Pb(NO₃)₂ gives PbO, NO₂ and O₂, and NaNO₃ gives NaNO₂ and O₂. Thermal decomposition of nitrates and nitrites is a common source question, so it is worth remembering which product each salt gives.
+
+Q 24 | che | Inorganic Chemistry
+Which of the following property is true for the given sequence NH₃ > PH₃ > AsH₃ > SbH₃ > BiH₃?
+(1) Reducing property
+(2) Thermal stability
+(3) Bond angle
+(4) Acidic character
+= 2,3
+~ Down group 15 the E–H bond becomes longer and weaker, so thermal stability falls from NH₃ to BiH₃. The bond angle also falls (107° in NH₃ to about 90° in BiH₃) because, as the central atom becomes larger and less electronegative, the bond pairs lie farther from it and repel each other less. Reducing character increases down the group, so it is the reverse order. KEA's key accepts both (2) and (3).
+
+Q 25 | che | Inorganic Chemistry
+The correct order of boiling point in the following compounds is
+(1) HF > H₂O > NH₃
+(2) H₂O > HF > NH₃
+(3) NH₃ > H₂O > HF
+(4) NH₃ > HF > H₂O
+= 2
+~ All three are hydrogen bonded. Water forms up to four hydrogen bonds per molecule (two H and two lone pairs), giving an extended network and the highest boiling point (373 K). HF has stronger individual H-bonds but forms only chains (292 K). NH₃ has the weakest H-bonding (240 K). So H₂O > HF > NH₃.
+
+Q 26 | che | Inorganic Chemistry
+XeF₆ on partial hydrolysis gives a compound X, which has square pyramidal geometry. 'X' is
+(1) XeO₃
+(2) XeO₄
+(3) XeOF₄
+(4) XeO₂F₂
+= 3
+~ Partial hydrolysis: XeF₆ + H₂O → XeOF₄ + 2HF. In XeOF₄, xenon has five bonding pairs and one lone pair (sp³d² hybridisation), giving a square pyramidal shape. Complete hydrolysis would give XeO₃ (pyramidal). XeOF₄ is a colourless, volatile liquid at room temperature.
+
+Q 27 | che | Inorganic Chemistry
+A colourless, neutral, paramagnetic oxide of Nitrogen 'P' on oxidation gives reddish brown gas Q. Q on cooling gives colourless gas R. R on reaction with P gives blue solid S. Identify P, Q, R, S, respectively
+(1) N₂O, NO, NO₂, N₂O₅
+(2) N₂O, NO₂, N₂O₄, N₂O₃
+(3) NO, NO₂, N₂O₄, N₂O₃
+(4) NO, NO, N₂O₄, N₂O₅
+= 3
+~ NO is colourless, neutral and paramagnetic (odd electron). It is oxidised by air to reddish-brown NO₂ (Q), which dimerises on cooling to colourless N₂O₄ (R). N₂O₄ reacts with NO at low temperature to give N₂O₃, a blue solid (S): 2NO + N₂O₄ → 2N₂O₃.
+
+Q 28 | che | Inorganic Chemistry
+Which of the following does not represent property stated against it?
+(1) Co²⁺ < Fe²⁺ < Mn²⁺ – Ionic size
+(2) Ti < V < Mn – Number of oxidation states
+(3) Cr²⁺ < Mn²⁺ < Fe²⁺ – Paramagnetic behaviour
+(4) Sc > Cr > Fe – Density
+= 4
+~ Across the 3d series density generally increases: Sc (about 3.0 g cm⁻³) < Cr (7.2) < Fe (7.9). So Sc > Cr > Fe is the wrong order for density. KEA's key gives (4). (The paramagnetism order in (3) is also doubtful, since Mn²⁺ with five unpaired electrons is the most paramagnetic, but we follow KEA's key.)
+
+Q 29 | che | Inorganic Chemistry
+Which one of the following is correct for all elements from Sc to Cu?
+(1) The lowest oxidation state shown by them is +2
+(2) 4S orbital is completely filled in the ground state
+(3) 3d orbital is not completely filled in the ground state
+(4) The ions in +2 oxidation states are paramagnetic
+= 4
+~ The M²⁺ ions from Sc to Cu have configurations 3d¹ to 3d⁹, all with at least one unpaired electron, so they are all paramagnetic. The other statements fail: Cr (3d⁵4s¹) and Cu (3d¹⁰4s¹) have half-filled 4s, Cu has a full 3d, and elements such as Cu show +1.
+
+Q 30 | che | Physical Chemistry
+When the absolute temperature of ideal gas is doubled and pressure is halved, the volume of gas
+(1) will be half of original volume
+(2) will be 4 times the original volume
+(3) will be 2 times the original volume
+(4) will be 1/4th times the original volume
+= 2
+~ From the gas equation V = nRT/P, V is proportional to T/P. Doubling T and halving P gives V′ = (2T)/(P/2) × nR = 4V. The volume becomes 4 times the original. This follows from combining Boyle's law (V ∝ 1/P) and Charles's law (V ∝ T); each change separately doubles the volume.
+
+Q 31 | che | Inorganic Chemistry
+Which of the following pairs has both the ions coloured in aqueous solution? [Atomic numbers of Sc = 21, Ti = 22, Ni = 28, Cu = 29, Mn = 25]
+(1) Sc³⁺, Mn²⁺
+(2) Ni²⁺, Ti⁴⁺
+(3) Ti³⁺, Cu⁺
+(4) Mn²⁺, Ti³⁺
+= 4
+~ Ions are coloured when they have partly filled d orbitals allowing d–d transitions. Sc³⁺ (3d⁰), Ti⁴⁺ (3d⁰) and Cu⁺ (3d¹⁰) are colourless. Mn²⁺ (3d⁵, pale pink) and Ti³⁺ (3d¹, purple) both have unpaired d electrons and are coloured. Ni²⁺ (3d⁸) is green but it is paired with colourless Ti⁴⁺.
+
+Q 32 | che | Inorganic Chemistry
+For the crystal field splitting in octahedral complexes,
+(1) the energy of the e_g orbitals will decrease by (3/5)Δ₀ and that of the t₂g will increase by (2/5)Δ₀
+(2) the energy of the e_g orbitals will increase by (3/5)Δ₀ and that of the t₂g will decrease by (2/5)Δ₀
+(3) the energy of the e_g orbitals will increase by (3/5)Δ₀ and that of the t₂g will increase by (2/5)Δ₀
+(4) the energy of the e_g orbitals will decrease by (3/5)Δ₀ and that of the t₂g will decrease by (2/5)Δ₀
+= 2
+~ In an octahedral field, the e_g orbitals (d_x²−y², d_z²) point at the ligands and are raised in energy, while t₂g orbitals lie between them and are lowered. The barycentre is kept: two e_g orbitals rise by (3/5)Δ₀ and three t₂g orbitals fall by (2/5)Δ₀, since 2(3/5) = 3(2/5).
+
+Q 33 | che | Organic Chemistry
+Peroxide effect is observed with the addition of HBr but not with the addition of HI to unsymmetrical alkene because
+(1) H-I bond is stronger than H-Br and is not cleaved by the free radical
+(2) H-I bond is weaker than H-Br bond so that iodine free radicals combine to form iodine molecules
+(3) Bond strength of HI and HBr are same but free radicals are formed in HBr
+(4) All of these
+= 2
+~ The H–I bond is weaker than H–Br, so iodine radicals form easily, but they are not reactive enough to add to the alkene; instead they combine to give I₂. (With HCl the H–Cl bond is too strong to break.) So only HBr shows the anti-Markovnikov peroxide (Kharasch) effect.
+
+Q 34 | che | Inorganic Chemistry
+The IUPAC name of [Co(NH₃)₅(CO₃)]Cl is
+(1) Pentaamminecarbonatocobalt (III) Chloride
+(2) Carbonatopentamminecobalt (III) Chloride
+(3) Pentaamminecarbonatocobaltate (III) Chloride
+(4) Pentaammine cobalt (III) Carbonate Chloride
+= 1
+~ Ligands are named in alphabetical order ignoring multiplying prefixes: ammine (a) before carbonato (c), giving pentaamminecarbonato. The complex is a cation, so the metal is simply 'cobalt'. Oxidation state: x + 0 − 2 = +1, so x = +3. Name: pentaamminecarbonatocobalt(III) chloride.
+
+Q 35 | che | Inorganic Chemistry
+Homoleptic complexes among the following are
+(A) K₃[Al(C₂O₄)₃], (B) [CoCl₂(en)₂]⁺, (C) K₂[Zn(OH)₄]
+(1) A only
+(2) (A) and (B) only
+(3) (A) and (C) only
+(4) (C) only
+= 3
+~ A homoleptic complex has only one kind of ligand bound to the metal. [Al(C₂O₄)₃]³⁻ has only oxalate and [Zn(OH)₄]²⁻ only hydroxide, so both are homoleptic. [CoCl₂(en)₂]⁺ has chloride and ethylenediamine, so it is heteroleptic. Homoleptic means only one type of donor group; heteroleptic means more than one type.
+
+Q 36 | che | Inorganic Chemistry
+The correct order for wavelengths of light absorbed in the complex ions [CoCl(NH₃)₅]²⁺, [Co(NH₃)₆]³⁺ and [Co(CN)₆]³⁻ is
+(1) [CoCl(NH₃)₅]²⁺ > [Co(NH₃)₆]³⁺ > [Co(CN)₆]³⁻
+(2) [Co(NH₃)₆]³⁺ > [Co(CN)₆]³⁻ > [CoCl(NH₃)₅]²⁺
+(3) [Co(CN)₆]³⁻ > [CoCl(NH₃)₅]²⁺ > [Co(CN)₆]³⁻
+(4) [Co(NH₃)₆]³⁺ > [CoCl(NH₃)₅]²⁺ > [Co(CN)₆]³⁻
+= 1
+~ In the spectrochemical series Cl⁻ < NH₃ < CN⁻. Replacing one NH₃ by Cl⁻ lowers Δ₀, and six CN⁻ raise it most. A larger Δ₀ means higher energy, i.e. shorter wavelength absorbed. So wavelength absorbed: [CoCl(NH₃)₅]²⁺ > [Co(NH₃)₆]³⁺ > [Co(CN)₆]³⁻.
+
+Q 37 | che | Organic Chemistry
+1-Ethyl-4-nitrobenzene (shown) reacts with Br₂ in UV light to give A. The compound A (major product) is
+(1) Structure (A)
+(2) Structure (B)
+(3) Structure (C)
+(4) Structure (D)
+= 2
+! img/kc21c-q037.png
+~ In UV light bromine forms free radicals, which substitute on the side chain, not the ring. The benzylic C–H (on the carbon next to the ring) is attacked preferentially because the benzylic radical is resonance-stabilised. So the product is 1-(1-bromoethyl)-4-nitrobenzene, O₂N–C₆H₄–CHBr–CH₃, structure (B).
+
+Q 38 | che | Physical Chemistry
+Bond enthalpies of A₂, B₂ and AB are in the ratio 2 : 1 : 2. If bond enthalpy of formation of AB is −100 kJ mol⁻¹. The bond enthalpy of B₂ is
+(1) 100 kJ mol⁻¹
+(2) 50 kJ mol⁻¹
+(3) 200 kJ mol⁻¹
+(4) 150 kJ mol⁻¹
+= 3
+~ Let the bond enthalpies be A₂ = 2x, B₂ = x, AB = 2x. For ½A₂ + ½B₂ → AB, ΔH = ½(2x) + ½(x) − 2x = −x/2. Setting −x/2 = −100 gives x = 200, so the bond enthalpy of B₂ is 200 kJ mol⁻¹.
+
+Q 39 | che | Organic Chemistry
+The order of reactivity of the compounds C₆H₅CH₂Br, C₆H₅CH(C₆H₅)Br, C₆H₅CH(CH₃)Br and C₆H₅C(CH₃)(C₆H₅)Br in S_N2 reaction is
+(1) C₆H₅C(CH₃)(C₆H₅)Br < C₆H₅CH(C₆H₅)Br < C₆H₅CH(CH₃)Br < C₆H₅CH₂Br
+(2) C₆H₅CH₂Br < C₆H₅CH(CH₃)Br < C₆H₅CH(C₆H₅)Br < C₆H₅C(CH₃)(C₆H₅)Br
+(3) C₆H₅CH(CH₃)Br < C₆H₅CH₂Br < C₆H₅CH(C₆H₅)Br < C₆H₅C(CH₃)(C₆H₅)Br
+(4) C₆H₅CH(C₆H₅)Br < C₆H₅CH₂Br < C₆H₅CH(CH₃)Br < C₆H₅C(CH₃)(C₆H₅)Br
+= 1
+~ S_N2 needs back-side attack, so it slows as the carbon bearing Br becomes more crowded. The tertiary halide with a methyl and two phenyls is most hindered, then the secondary with two phenyls, then the secondary with a methyl, and the primary benzyl bromide is least hindered and fastest. That is order (1).
+
+Q 40 | che | Organic Chemistry
+The major product of the following reaction is CH₂=CH–CH₂–OH —(HBr, excess)→ product
+(1) CH₃–CHBr–CH₂Br
+(2) CH₂=CH–CH₂Br
+(3) CH₃–CHBr–CH₂–OH
+(4) CH₃–CHOH–CH₂OH
+= 1
+~ Excess HBr reacts at both functional groups. The –OH of the allylic alcohol is replaced by Br (via its protonated form), and HBr adds across the C=C bond following Markovnikov's rule, putting Br on the middle carbon. The product is 1,2-dibromopropane, CH₃–CHBr–CH₂Br.
+
+Q 41 | che | Organic Chemistry
+Cumene (C₆H₅CH(CH₃)₂) + O₂ → cumene hydroperoxide (C₆H₅C(CH₃)₂–O–OH), which with H⁺/H₂O gives A + B. The product 'A' gives white precipitate when treated with bromine water. The product 'B' is treated with Barium hydroxide to give the product C. The compound C is heated strongly to form product D. The product D is
+(1) 4-Methylpent-3-en-2-one
+(2) But-2-enal
+(3) 3-Methylpent-3-en-2-one
+(4) 2-Methylbut-2-enal
+= 1
+~ Acid cleavage of cumene hydroperoxide gives phenol (A, white precipitate of 2,4,6-tribromophenol with bromine water) and acetone (B). Ba(OH)₂ causes aldol condensation of acetone to diacetone alcohol, (CH₃)₂C(OH)CH₂COCH₃ (C). Heating dehydrates it to mesityl oxide, (CH₃)₂C=CHCOCH₃ — 4-methylpent-3-en-2-one (D). This is the industrial cumene process for phenol and acetone.
+
+Q 42 | che | Physical Chemistry
+For the reaction A(g) + B(g) ⇌ C(g) + D(g); ΔH = −Q kJ, the equilibrium constant cannot be disturbed by
+(1) Addition of A
+(2) Addition of D
+(3) Increasing of pressure
+(4) Increasing of temperature
+= 3
+~ Here Δn(gas) = 2 − 2 = 0, so changing the pressure has no effect on the equilibrium position. Adding A or D shifts the equilibrium (by Le Chatelier's principle), and since the reaction is exothermic, raising the temperature changes K itself. KEA's key gives increasing pressure. (Strictly, adding A or D also leaves the value of K unchanged, but we follow KEA's answer.)
+
+Q 43 | che | Organic Chemistry
+An organic compound 'X' on treatment with PCC in dichloromethane gives the compound Y. Compound 'Y' reacts with I₂ and alkali to form yellow precipitate of triiodomethane. The compound X is
+(1) CH₃CHO
+(2) CH₃COCH₃
+(3) CH₃CH₂OH
+(4) CH₃COOH
+= 3
+~ PCC oxidises a primary alcohol only to the aldehyde. Ethanol (X) gives acetaldehyde, CH₃CHO (Y), which has the CH₃CO– group and so gives the iodoform test (yellow CHI₃) with I₂ and NaOH. The other options are not alcohols and are not oxidised by PCC in this way.
+
+Q 44 | che | Organic Chemistry
+A compound 'A' (C₇H₈O) is insoluble in NaHCO₃ solution but dissolve in NaOH and gives a characteristic colour with neutral FeCl₃ solution. When treated with Bromine water compound 'A' forms the compound B with the formula C₇H₅OBr₃. 'A' is
+(1) C₆H₅CH₂OH (benzyl alcohol)
+(2) 3-methylphenol (m-cresol)
+(3) 2-methylphenol (o-cresol)
+(4) 4-methylphenol (p-cresol)
+= 2
+~ Solubility in NaOH but not in NaHCO₃, and a colour with neutral FeCl₃, show a phenol, so A is a cresol (benzyl alcohol is ruled out). Tribromination needs three free positions ortho and para to –OH. In m-cresol positions 2, 4 and 6 are all free, giving C₇H₅OBr₃; o- and p-cresol have only two such positions free.
+
+Q 45 | che | Organic Chemistry
+In set of reactions, identify D:
+CH₃COOH —(SOCl₂)→ A —(Benzene, anhyd. AlCl₃)→ B —(HCN)→ C —(H₂O)→ D
+(1) C₆H₅CH₂C(OH)(CH₃)COOH
+(2) C₆H₅C(OH)(CH₃)CN
+(3) C₆H₅CH₂C(OH)(CH₃)CN
+(4) C₆H₅C(OH)(CH₃)COOH
+= 4
+~ SOCl₂ converts acetic acid to acetyl chloride (A). Friedel–Crafts acylation of benzene gives acetophenone, C₆H₅COCH₃ (B). HCN adds to the carbonyl to form the cyanohydrin C₆H₅C(OH)(CH₃)CN (C), and hydrolysis turns –CN into –COOH: D = C₆H₅C(OH)(CH₃)COOH (2-hydroxy-2-phenylpropanoic acid). The product D is also called atrolactic acid.
+
+Q 46 | che | Physical Chemistry
+Kₐ values for acids H₂SO₃, HNO₂, CH₃COOH and HCN are respectively 1.3 × 10⁻², 4 × 10⁻⁴, 1.8 × 10⁻⁵ and 4 × 10⁻¹⁰, which of the above acids produces stronger conjugate base in aqueous solution?
+(1) H₂SO₃
+(2) HNO₂
+(3) CH₃COOH
+(4) HCN
+= 4
+~ For a conjugate acid-base pair, Kₐ × K_b = K_w, so the weakest acid has the strongest conjugate base. HCN has the smallest Kₐ (4 × 10⁻¹⁰), so CN⁻ is the strongest conjugate base. Conversely, H₂SO₃ is the strongest acid in the list and gives the weakest conjugate base, HSO₃⁻.
+
+Q 47 | che | Organic Chemistry
+A —(HgSO₄/H₂SO₄, H₂O)→ acetaldehyde; B —(PCC)→ acetaldehyde; C —((i) SnCl₂/HCl, (ii) H₃O⁺)→ acetaldehyde.
+A, B and C respectively are
+(1) ethanol, ethane nitrile and ethyne
+(2) ethane nitrile, ethanol and ethyne
+(3) ethyne, ethanol and ethane nitrile
+(4) ethyne, ethane nitrile and ethanol
+= 3
+~ Hydration of ethyne with HgSO₄/H₂SO₄ gives acetaldehyde (A = ethyne). PCC oxidises ethanol to acetaldehyde (B = ethanol). Stephen reduction — SnCl₂/HCl then hydrolysis — converts ethanenitrile (CH₃CN) to acetaldehyde (C = ethane nitrile). The three reactions are useful named routes to aldehydes from different starting materials.
+
+Q 48 | che | Organic Chemistry
+The reagent which can do the conversion CH₃COOH → CH₃–CH₂–OH is
+(1) LiAlH₄ / ether
+(2) H₂, Pt
+(3) NaBH₄
+(4) Na and C₂H₅OH
+= 1
+~ Carboxylic acids are hard to reduce. Lithium aluminium hydride in dry ether is strong enough to reduce –COOH to –CH₂OH, giving ethanol. NaBH₄ and catalytic hydrogenation under ordinary conditions do not reduce carboxylic acids. Na/C₂H₅OH (Bouveault–Blanc) reduces esters, not free acids, to alcohols.
+
+Q 49 | che | Organic Chemistry
+CH₃CHO —((i) CH₃MgBr, (ii) H₃O⁺)→ A —(Conc. H₂SO₄, Δ)→ B —((i) B₂H₆, (ii) H₂O, OH⁻)→ C
+A and C are
+(1) Identical
+(2) Position isomers
+(3) Functional isomers
+(4) Optical isomers
+= 2
+~ CH₃MgBr adds to acetaldehyde to give propan-2-ol (A). Dehydration gives propene (B). Hydroboration–oxidation adds water anti-Markovnikov, giving propan-1-ol (C). Propan-2-ol and propan-1-ol differ only in the position of –OH, so they are position isomers. Both are C₃H₈O alcohols with the same carbon chain.
+
+Q 50 | che | Physical Chemistry
+Which of the following is not true for oxidation?
+(1) addition of oxygen
+(2) addition of electronegative element
+(3) removal of hydrogen
+(4) removal of electronegative element
+= 4
+~ In the classical definition, oxidation is addition of oxygen or an electronegative element, or removal of hydrogen or an electropositive element. Removal of an electronegative element is reduction, not oxidation. Oxidation and reduction always occur together in a redox reaction. The modern definition of oxidation is loss of electrons, or an increase in oxidation number.
+
+Q 51 | che | Organic Chemistry
+Which is the most suitable reagent for the following conversion?
+CH₃–CH=CH–CH₂–CO–CH₃ → CH₃–CH=CH–CH₂–COOH
+(1) Tollen's reagent
+(2) Benzoyl peroxide
+(3) I₂ and NaOH solution with subsequent acidification
+(4) Sn and NaOH solution
+= 3
+~ The methyl ketone group –COCH₃ is converted to –COOH (one carbon fewer) by the haloform reaction: I₂/NaOH gives CHI₃ and the sodium carboxylate, which on acidification gives the acid. The reagent does not attack the C=C double bond. Tollens' reagent does not oxidise ketones.
+
+Q 52 | che | Organic Chemistry
+C₆H₅CH₂Cl —(alc. NH₃)→ A —(2CH₃Cl)→ B. The product B is
+(1) N,N-Dimethyl phenyl methanamine
+(2) N,N-Dimethyl benzenamine
+(3) N-Benzyl-N-methyl methanamine
+(4) phenyl-N,N-dimethyl methanamine
+= 1
+~ Ammonolysis of benzyl chloride gives benzylamine, C₆H₅CH₂NH₂ (A). Two successive methylations with CH₃Cl give C₆H₅CH₂N(CH₃)₂ (B), named N,N-dimethylphenylmethanamine (the parent is phenylmethanamine, with two methyls on N). Option (3), N-benzyl-N-methylmethanamine, describes the same structure in another style; KEA's key gives (1). Option (2) would be C₆H₅N(CH₃)₂, which is a different compound.
+
+Q 53 | che | Organic Chemistry
+The method by which aniline cannot be prepared is
+(1) Nitration of benzene followed by reduction with Sn and con HCl
+(2) Degradation of benzamide with bromine in alkaline solution
+(3) Reduction of nitrobenzene with H₂ / Pd in ethanol
+(4) Potassium salt of phthalimide treated with chlorobenzene followed by the hydrolysis with aqueous NaOH solution
+= 4
+~ Gabriel phthalimide synthesis needs an S_N2 attack by the phthalimide anion on an alkyl halide. Aryl halides such as chlorobenzene do not undergo nucleophilic substitution under these conditions, so aniline cannot be made this way. The other three methods all give aniline.
+
+Q 54 | che | Inorganic Chemistry
+Permanent hardness cannot be removed by
+(1) Using washing soda
+(2) Calgon's method
+(3) Clark's method
+(4) Ion exchange method
+= 3
+~ Clark's method adds slaked lime, which removes only temporary hardness (calcium and magnesium bicarbonates) by precipitating CaCO₃ and Mg(OH)₂. Permanent hardness (chlorides and sulphates) is removed by washing soda, Calgon (sodium hexametaphosphate) or ion exchange. Washing soda precipitates Ca²⁺ and Mg²⁺ as carbonates.
+
+Q 55 | che | Organic Chemistry
+A hydrocarbon A (C₄H₈) on reaction with HCl gives a compound B (C₄H₉Cl) which on reaction with 1 mol of NH₃ gives compound C (C₄H₁₀N). On reacting with NaNO₂ and HCl followed by treatment with water, compound C yields an optically active compound D. The D is
+(1) CH₃–CH(Cl)–CH₂CH₃
+(2) CH₃–CH(OH)–CH₂CH₃
+(3) CH₃–CH(NH₂)–CH₂CH₃
+(4) CH₃–CH₂–CH₂CH₃
+= 2
+~ Butene (A) adds HCl to give 2-chlorobutane (B). With NH₃ it gives butan-2-amine (C). Nitrous acid converts a primary aliphatic amine to an alcohol with loss of N₂, so D is butan-2-ol, CH₃CH(OH)CH₂CH₃, which has a chiral carbon (H, OH, CH₃, C₂H₅) and is optically active.
+
+Q 56 | che | Organic Chemistry
+RNA and DNA are chiral molecules, their chirality is due to the presence of
+(1) D-Sugar component
+(2) L-Sugar component
+(3) Chiral bases
+(4) Chiral phosphate ester unit
+= 1
+~ The nitrogenous bases and the phosphate groups are achiral. The chirality of DNA and RNA comes from their sugars — β-D-2-deoxyribose in DNA and β-D-ribose in RNA — which contain chiral carbon atoms and occur in the D-form. Nucleic acid chains are polymers of nucleotides, each made of a base, a sugar and a phosphate group.
+
+Q 57 | che | Inorganic Chemistry
+The property of the alkaline earth metals that increases with their atomic number is
+(1) Ionisation enthalpy
+(2) Electronegativity
+(3) Solubility of their hydroxide in water
+(4) Solubility of their sulphate in water
+= 3
+~ Down group 2, ionisation enthalpy and electronegativity decrease. The solubility of hydroxides increases (Be(OH)₂ is insoluble, Ba(OH)₂ fairly soluble) because lattice enthalpy falls faster than hydration enthalpy, while sulphate solubility decreases (BaSO₄ is insoluble) because hydration enthalpy falls faster. So hydroxides become more soluble and more basic down the group.
+
+Q 58 | che | Organic Chemistry
+Primary structure in a nucleic acid chain contains bases as G A T G C ........ The chain which is complementary to this chain is
+(1) G G T G A ........
+(2) T G A A G ........
+(3) C T A C G ........
+(4) T T T A G ........
+= 3
+~ In DNA, guanine pairs with cytosine and adenine pairs with thymine. So G A T G C pairs with C T A C G. This base pairing (two hydrogen bonds for A–T, three for G–C) holds the two strands of the double helix together. RNA uses uracil in place of thymine.
+
+Q 59 | che | Inorganic Chemistry
+In the detection of II group acid radical, the salt containing chloride is treated with concentrated sulphuric acid, the colourless gas is liberated. The name of the gas is
+(1) Hydrogen chloride gas
+(2) Chlorine gas
+(3) Sulphur dioxide gas
+(4) Hydrogen gas
+= 1
+~ Concentrated H₂SO₄ displaces the more volatile acid from a chloride: NaCl + H₂SO₄ → NaHSO₄ + HCl. Colourless HCl gas is evolved, which gives dense white fumes with a glass rod dipped in ammonia. Chlorine gas would be greenish-yellow, and it is liberated only if an oxidising agent such as MnO₂ is added along with the acid.
+
+Q 60 | che | Inorganic Chemistry
+The number of six membered and five membered rings in Buckminster Fullerene respectively is
+(1) 20, 12
+(2) 12, 20
+(3) 14, 18
+(4) 14, 11
+= 1
+~ Buckminsterfullerene, C₆₀, has a soccer-ball shape made of 20 six-membered rings and 12 five-membered rings. Each carbon is sp² hybridised and bonded to three others; no two five-membered rings share an edge. It was discovered in 1985 and named after the architect Buckminster Fuller, whose geodesic domes it resembles.

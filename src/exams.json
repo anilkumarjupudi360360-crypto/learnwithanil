@@ -804,7 +804,7 @@
    "b": "SSC",
    "t": "JE",
    "n": "Junior Engineer",
-    "live": "ssc-je/"
+   "live": "ssc-je/"
   },
   {
    "id": "ssc-selection",
@@ -912,7 +912,7 @@
    "b": "RRB",
    "t": "JE",
    "n": "Junior Engineer",
-    "live": "rrb-je/"
+   "live": "rrb-je/"
   },
   {
    "id": "rrb-technician",
@@ -1957,6 +1957,30 @@
    "t": "PLAB 1",
    "n": "UK GMC licensing exam for international medical graduates, 180 SBAs",
    "live": "plab-1/"
+  },
+  {
+   "id": "cbse-board",
+   "cat": "ncert",
+   "b": "CBSE",
+   "t": "CBSE Class 10 & 12",
+   "n": "CBSE Class 10 & 12 Board Exams",
+   "live": "cbse-board/"
+  },
+  {
+   "id": "tg-high-court",
+   "cat": "tg",
+   "b": "Telangana High Court",
+   "t": "TS High Court",
+   "n": "Telangana High Court Copyist & Typist Exam",
+   "live": "tg-high-court/"
+  },
+  {
+   "id": "kcet",
+   "cat": "ka",
+   "b": "KEA",
+   "t": "KCET (UGCET)",
+   "n": "Karnataka Common Entrance Test",
+   "live": "kcet/"
   }
  ],
  "timers": [

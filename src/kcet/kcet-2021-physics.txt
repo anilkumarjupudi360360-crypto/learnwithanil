@@ -1,0 +1,547 @@
+# KCET 2021 Physics (version A1): KEA's official question paper from cetonline.karnataka.gov.in, with answers from KEA's answer key (1 Sep 2021). Questions 1–60; Q36 and Q54 are left out because KEA marked them grace.
+
+Q 1 | phy | Mechanics
+For a body moving along a straight line, the following v-t graph is obtained. According to the graph, the displacement during
+(1) uniform acceleration is greater than that during uniform motion.
+(2) uniform acceleration is less than that during uniform motion.
+(3) uniform acceleration is equal to that during uniform motion.
+(4) uniform motion is zero.
+= 2
+! img/kc21p-q001.png
+~ Displacement is the area under a v-t graph. During the acceleration phase the area is a trapezium whose top touches the constant speed only at the end, and that phase is also shorter on the time axis. During uniform motion the area is a full rectangle of height equal to the top speed over a longer time. So the displacement during uniform acceleration is less than during uniform motion.
+
+Q 2 | phy | Mechanics
+A particle starts from rest. Its acceleration 'a' versus time 't' is shown in the figure (a falls linearly from 8 m s⁻² at t = 0 to zero at t = 10 s). The maximum speed of the particle will be:
+(1) 80 m s⁻¹
+(2) 40 m s⁻¹
+(3) 18 m s⁻¹
+(4) 2 m s⁻¹
+= 2
+! img/kc21p-q002.png
+~ The change in velocity equals the area under the a-t graph. The particle keeps speeding up as long as a is positive, so the speed is maximum at t = 10 s. Area of the triangle = ½ × 10 × 8 = 40 m s⁻¹. Starting from rest, the maximum speed is 40 m s⁻¹.
+
+Q 3 | phy | Mechanics
+The maximum range of a gun on horizontal plane is 16 km. If g = 10 m s⁻², then muzzle velocity of a shell is
+(1) 160 m s⁻¹
+(2) 200√2 m s⁻¹
+(3) 400 m s⁻¹
+(4) 800 m s⁻¹
+= 3
+~ The maximum range (at 45°) is R = u²/g. So u² = Rg = 16000 × 10 = 1.6 × 10⁵, giving u = 400 m s⁻¹. A gun fired at 45° gives the greatest horizontal range for a given muzzle speed, which is why the maximum range is used here.
+
+Q 4 | phy | Mechanics
+The trajectory of a projectile is
+(1) semicircle
+(2) an ellipse
+(3) a parabola always
+(4) a parabola in the absence of air resistance
+= 4
+~ With only constant gravity acting, x = (u cos θ)t and y = (u sin θ)t − ½gt². Eliminating t gives y = x tan θ − gx²/(2u² cos²θ), which is a parabola. Air resistance adds a velocity-dependent force that distorts this path, so the trajectory is a parabola only in the absence of air resistance.
+
+Q 5 | phy | Mechanics
+For a projectile motion, the angle between the velocity and acceleration is minimum and acute at
+(1) only one point
+(2) two points
+(3) three points
+(4) four points
+= 1
+~ The acceleration g always points straight down. At launch the angle between v and g is 90° + θ (obtuse); it falls to 90° at the top and becomes acute only while the projectile descends, getting smaller all the way down. So the angle is acute and minimum at just one point — the instant just before the projectile lands.
+
+Q 6 | phy | Mechanics
+A particle starts from the origin at t = 0 s with a velocity of 10ĵ m s⁻¹ and moves in the x-y plane with a constant acceleration of (8î + 2ĵ) m s⁻². At an instant when the x-coordinate of the particle is 16 m, y-coordinate of the particle is:
+(1) 16 m
+(2) 28 m
+(3) 36 m
+(4) 24 m
+= 4
+~ Along x: initial velocity 0, so x = ½(8)t² = 4t². For x = 16 m, t = 2 s. Along y: y = 10t + ½(2)t² = 20 + 4 = 24 m. The x and y motions are independent, so each can be handled with s = ut + ½at² separately.
+
+Q 7 | phy | Mechanics
+A coin placed on a rotating turn table just slips if it is placed at a distance of 4 cm from the centre. If the angular velocity of the turn table is doubled it will just slip at a distance of:
+(1) 1 cm
+(2) 2 cm
+(3) 4 cm
+(4) 8 cm
+= 1
+~ The coin just slips when the needed centripetal force equals maximum friction: mω²r = μmg, so r = μg/ω². Doubling ω makes r four times smaller: 4 cm ÷ 4 = 1 cm. Friction does not change with ω, so the slipping radius depends only on 1/ω².
+
+Q 8 | phy | Mechanics
+A 1 kg ball moving at 12 m s⁻¹ collides with a 2 kg ball moving in opposite direction at 24 m s⁻¹. If the coefficient of restitution is 2/3, then their velocities after the collision are
+(1) −4 m s⁻¹, −28 m s⁻¹
+(2) −28 m s⁻¹, −4 m s⁻¹
+(3) 4 m s⁻¹, 28 m s⁻¹
+(4) 28 m s⁻¹, 4 m s⁻¹
+= 2
+~ Take u₁ = +12, u₂ = −24. Momentum: 1(12) + 2(−24) = −36 = v₁ + 2v₂. Restitution: v₂ − v₁ = e(u₁ − u₂) = (2/3)(36) = 24. Solving, 3v₂ = −36 + 24 = −12, so v₂ = −4 m s⁻¹ and v₁ = −28 m s⁻¹.
+
+Q 9 | phy | Mechanics
+A ball hits the floor and rebounds after an inelastic collision. In this case
+(1) the momentum of the ball is conserved
+(2) the mechanical energy of the ball is conserved
+(3) the total momentum of the ball and the earth is conserved
+(4) the total mechanical energy of the ball and the earth is conserved
+= 3
+~ The floor exerts an external force on the ball, reversing its momentum, so the ball's momentum alone is not conserved. In an inelastic collision kinetic energy is lost to heat and sound, so mechanical energy is not conserved either. For the ball + earth system the forces are internal, so their total momentum is conserved.
+
+Q 10 | phy | Mechanics
+In figure E and V_cm represent the total energy and speed of centre of mass of an object of mass 1 kg in pure rolling (the E versus V²_cm line passes through E = 3 J at V²_cm = 4 m² s⁻²). The object is:
+(1) sphere
+(2) ring
+(3) disc
+(4) Hollow Cylinder
+= 3
+! img/kc21p-q010.png
+~ For pure rolling, E = ½mv²(1 + k²/R²). With m = 1 kg, v² = 4 and E = 3 J: 3 = ½ × 1 × 4 × (1 + k²/R²), so 1 + k²/R² = 1.5 and k²/R² = ½. That is the value for a solid disc (or solid cylinder).
+
+Q 11 | phy | Mechanics
+Two bodies of masses 8 kg are placed at the vertices A and B of an equilateral triangle ABC. A third body of mass 2 kg is placed at the centroid G of the triangle. If AG = BG = CG = 1 m, where should a fourth body of mass 4 kg be placed so that the resultant force on the 2 kg body is zero?
+(1) at C
+(2) at a point P on the line CG such that PG = 1/√2 m
+(3) at a point P on the line CG such that PG = 0.5 m
+(4) at a point P on the line CG such that PG = 2 m
+= 2
+~ Each 8 kg mass pulls the 2 kg body with F = G(8)(2)/1² = 16G. The two pulls are 120° apart, so their resultant is also 16G, directed away from C along CG. The 4 kg body must pull equally towards C: G(4)(2)/d² = 16G gives d² = ½, so d = 1/√2 m on line CG.
+
+Q 12 | phy | Mechanics
+Two capillary tubes P and Q are dipped vertically in water. The height of water level in capillary tube P is 2/3 of the height in capillary tube Q. The ratio of their diameter is ______.
+(1) 2 : 3
+(2) 3 : 2
+(3) 3 : 4
+(4) 4 : 3
+= 2
+~ Capillary rise h = 2T cos θ/(rρg), so h is inversely proportional to the radius (or diameter). Since h_P/h_Q = 2/3, d_P/d_Q = 3/2, i.e. 3 : 2. Surface tension, contact angle and density are the same for both tubes because the liquid is water in each.
+
+Q 13 | phy | Heat, Thermodynamics & Waves
+Which of the following curves represent the variation of coefficient of volume expansion of an ideal gas at constant pressure?
+(1) Graph (A): α_v against T, a straight line rising from the origin
+(2) Graph (B): α_v against 1/T, a straight line rising from the origin
+(3) Graph (C): α_v against 1/T, a horizontal line
+(4) Graph (D): α_v against T, a falling straight line
+= 2
+! img/kc21p-q013.png
+~ At constant pressure, V = nRT/P, so dV/dT = nR/P = V/T. The coefficient of volume expansion α_v = (1/V)(dV/dT) = 1/T. A plot of α_v against 1/T is therefore a straight line through the origin, which is graph (B).
+
+Q 14 | phy | Heat, Thermodynamics & Waves
+A number of Carnot engines are operated at identical cold reservoir temperatures (T_L). However, their hot reservoir temperatures are kept different. A graph of the efficiency of the engines versus hot reservoir temperature (T_H) is plotted. The correct graphical representation is
+(1) Graph (A)
+(2) Graph (B)
+(3) Graph (C)
+(4) Graph (D)
+= 2
+! img/kc21p-q014.png
+~ Carnot efficiency η = 1 − T_L/T_H. It is zero when T_H = T_L and rises as T_H increases, but ever more slowly, approaching 1 without reaching it. That is a curve starting at T_L on the axis and bending over (concave down) — graph (B).
+
+Q 15 | phy | Heat, Thermodynamics & Waves
+A gas mixture contains monoatomic and diatomic molecules of 2 moles each. The mixture has a total internal energy of (symbols have usual meanings)
+(1) 3 RT
+(2) 5 RT
+(3) 8 RT
+(4) 9 RT
+= 3
+~ Internal energy U = (f/2)nRT. Monoatomic gas has f = 3: U = (3/2)(2)RT = 3RT. Diatomic gas (at ordinary temperatures) has f = 5: U = (5/2)(2)RT = 5RT. Total = 8RT. Each degree of freedom contributes ½RT per mole, which is the law of equipartition of energy.
+
+Q 16 | phy | Heat, Thermodynamics & Waves
+A pendulum oscillates simple harmonically if and only if
+(I) the size of the bob of pendulum is negligible in comparison with the length of the pendulum.
+(II) the angular amplitude is less than 10°.
+(1) Both (I) and (II) are correct
+(2) Both (I) and (II) are incorrect
+(3) Only (I) is correct
+(4) Only (II) is correct
+= 1
+~ The simple pendulum formula T = 2π√(l/g) assumes a point-like bob (so the bob's size does not change the effective length or add rotational inertia) and a small amplitude (so sin θ ≈ θ and the restoring force is proportional to displacement). Both conditions are needed, so both statements are correct.
+
+Q 17 | phy | Heat, Thermodynamics & Waves
+To propagate both longitudinal and transverse waves, a material must have
+(1) Bulk and shear moduli
+(2) Only bulk modulus
+(3) Only shear modulus
+(4) Young's and Bulk modulus
+= 4
+~ Longitudinal waves need resistance to compression (bulk modulus), and transverse waves need resistance to change of shape, which only solids provide. KEA's key gives Young's and Bulk modulus — the elastic properties of a solid. Strictly, transverse waves depend on the shear (rigidity) modulus, so option (1) also describes the requirement; we follow KEA's answer.
+
+Q 18 | phy | Electrostatics & Current Electricity
+A copper rod AB of length l is rotated about end A with a constant angular velocity ω. The electric field at a distance x from the axis of rotation is
+(1) mω²x/e
+(2) mωx/(el)
+(3) mx/(ω²l)
+(4) me/(ω²x)
+= 1
+~ Free electrons in the rotating rod need a centripetal force mω²x to move in a circle of radius x. This force is supplied by an electric field set up inside the rod by the redistribution of electrons: eE = mω²x. So E = mω²x/e.
+
+Q 19 | phy | Electrostatics & Current Electricity
+Electric field due to infinite, straight uniformly charged wire varies with distance 'r' as
+(1) r
+(2) 1/r
+(3) 1/r²
+(4) r²
+= 2
+~ Using Gauss's law with a cylindrical surface of radius r and length L around the wire: E(2πrL) = λL/ε₀, so E = λ/(2πε₀r). The field varies as 1/r. Compare: a point charge gives 1/r², an infinite plane sheet gives a field independent of r.
+
+Q 20 | phy | Electrostatics & Current Electricity
+A 2-gram object, located in a region of uniform electric field E = (300 N C⁻¹)î carries a charge Q. The object released from rest at x = 0, has a kinetic energy of 0.12 J at x = 0.5 m. Then Q is
+(1) 400 μC
+(2) −400 μC
+(3) 800 μC
+(4) −800 μC
+= 3
+~ Work done by the field equals the kinetic energy gained: QEx = 0.12 J. So Q = 0.12/(300 × 0.5) = 8 × 10⁻⁴ C = 800 μC. It is positive because the object moved along +x, the direction of the field.
+
+Q 21 | phy | Electrostatics & Current Electricity
+If a slab of insulating material (conceptual) 4 × 10⁻³ m thick is introduced between the plates of a parallel plate capacitor, the separation between the plates has to be increased by 3.5 × 10⁻³ m to restore the capacity to original value. The dielectric constant of the material will be
+(1) 6
+(2) 8
+(3) 10
+(4) 12
+= 2
+~ A slab of thickness t and dielectric constant K reduces the effective separation by t(1 − 1/K). To restore C, the plates are moved apart by exactly this amount: 4 × 10⁻³ (1 − 1/K) = 3.5 × 10⁻³. So 1 − 1/K = 0.875, 1/K = 0.125 and K = 8.
+
+Q 22 | phy | Electrostatics & Current Electricity
+Eight drops of mercury of equal radii combine to form a big drop. The capacitance of a bigger drop as compared to each smaller drop is
+(1) 2 times
+(2) 8 times
+(3) 4 times
+(4) 16 times
+= 1
+~ Volume is conserved: (4/3)πR³ = 8 × (4/3)πr³, so R = 2r. The capacitance of a sphere is C = 4πε₀R, proportional to radius, so the big drop has 2 times the capacitance of each small drop. Each small drop has C = 4πε₀r, so the ratio C_big/C_small = R/r = 2.
+
+Q 23 | phy | Electrostatics & Current Electricity
+Which of the statements is false in the case of polar molecules?
+(1) Centers of positive and negative charges are separated in the absence of external electric field.
+(2) Centers of positive and negative charges are separated in the presence of external electric field.
+(3) Do not possess permanent dipole moments.
+(4) Ionic molecule HCl is the example of polar molecule.
+= 3
+~ A polar molecule is one whose positive and negative charge centres do not coincide even without an external field, so it has a permanent dipole moment (HCl and H₂O are examples). The statement that polar molecules do not possess permanent dipole moments is therefore false.
+
+Q 24 | phy | Electrostatics & Current Electricity
+An electrician requires a capacitance of 6 μF in a circuit across a potential difference of 1.5 kV. A large number of 2 μF capacitors which can withstand a potential difference of not more than 500 V are available. The minimum number of capacitors required for the purpose is
+(1) 3
+(2) 9
+(3) 6
+(4) 27
+= 4
+~ To share 1500 V with at most 500 V each, 3 capacitors must be in series in each row; one row has capacitance 2/3 μF. To reach 6 μF, rows are connected in parallel: n × 2/3 = 6 gives n = 9 rows. Total = 9 × 3 = 27 capacitors.
+
+Q 25 | phy | Electrostatics & Current Electricity
+In figure, charge on the capacitor is plotted against potential difference across the capacitor (Q = 120 μC at V = 10 V). The capacitance and energy stored in the capacitor are respectively.
+(1) 12 μF, 1200 μJ
+(2) 12 μF, 600 μJ
+(3) 24 μF, 600 μJ
+(4) 24 μF, 1200 μJ
+= 2
+! img/kc21p-q025.png
+~ Capacitance is the slope: C = Q/V = 120 μC/10 V = 12 μF. Energy stored is the area under the Q-V line: U = ½QV = ½ × 120 × 10⁻⁶ × 10 = 600 × 10⁻⁶ J = 600 μJ.
+
+Q 26 | phy | Electrostatics & Current Electricity
+A wire of resistance 3 Ω is stretched to twice its original length. The resistance of the new wire will be
+(1) 1.5 Ω
+(2) 3 Ω
+(3) 6 Ω
+(4) 12 Ω
+= 4
+~ Stretching keeps the volume constant, so doubling the length halves the cross-section area. R = ρl/A becomes ρ(2l)/(A/2) = 4R. New resistance = 4 × 3 = 12 Ω. In general, stretching a wire n times multiplies its resistance by n².
+
+Q 27 | phy | Electrostatics & Current Electricity
+In the given arrangement of experiment on metre bridge, if AD corresponding to null deflection of the galvanometer is X, what would be its value if the radius of the wire AB is doubled?
+(1) X
+(2) X/4
+(3) 4X
+(4) 2X
+= 1
+! img/kc21p-q027.png
+~ At balance R₁/R₂ = (resistance of AD)/(resistance of DB) = X/(100 − X), because both parts of the uniform wire have the same resistance per unit length. Doubling the radius changes the resistance per unit length of the whole wire equally, so the ratio — and hence the balance length X — is unchanged.
+
+Q 28 | phy | Electrostatics & Current Electricity
+A copper wire of length 1 m and uniform cross-sectional area 5 × 10⁻⁷ m² carries a current of 1 A. Assuming that there are 8 × 10²⁸ free electrons per m³ in copper, how long will an electron take to drift from one end of the wire to the other?
+(1) 0.8 × 10³ s
+(2) 1.6 × 10³ s
+(3) 3.2 × 10³ s
+(4) 6.4 × 10³ s
+= 4
+~ Drift speed v = I/(neA) = 1/(8 × 10²⁸ × 1.6 × 10⁻¹⁹ × 5 × 10⁻⁷) = 1/6400 m s⁻¹. Time to travel 1 m: t = l/v = 6400 s = 6.4 × 10³ s. This very slow drift is why electrons take over an hour and a half to cross even a 1 m wire, though the current starts almost instantly.
+
+Q 29 | phy | Electrostatics & Current Electricity
+Consider an electrical conductor connected across a potential difference V. Let Δq be a small charge moving through it in time Δt. If I is the electric current through it,
+(I) the kinetic energy of the charge increases by IVΔt.
+(II) the electric potential energy of the charge decreases by IVΔt.
+(III) the thermal energy of the conductor increases by IVΔt.
+Then the correct statement/s is / are
+(1) (I)
+(2) (I), (II)
+(3) (I) and (III)
+(4) (II), (III)
+= 4
+~ Charge Δq = IΔt falling through potential difference V loses potential energy VΔq = IVΔt. In steady current the charges drift at constant average speed, so their kinetic energy does not increase; the lost energy appears as heat in the conductor (Joule heating, IVΔt). So statements (II) and (III) are correct.
+
+Q 30 | phy | Magnetism, EMI & AC
+A strong magnetic field is applied on a stationary electron. Then the electron
+(1) moves in the direction of the field
+(2) moves in an opposite direction of the field
+(3) remains stationary
+(4) starts spinning
+= 3
+~ The magnetic force on a charge is F = q(v × B). For a stationary electron v = 0, so the force is zero however strong the field. A static magnetic field exerts no force on a charge at rest, so the electron remains stationary.
+
+Q 31 | phy | Magnetism, EMI & AC
+Two parallel wires in free space are 10 cm apart and each carries a current of 10 A in the same direction. The force exerted by one wire on the other [per unit length] is
+(1) 2 × 10⁻⁴ N m⁻¹ [attractive]
+(2) 2 × 10⁻⁷ N m⁻¹ [attractive]
+(3) 2 × 10⁻⁴ N m⁻¹ [repulsive]
+(4) 2 × 10⁻⁷ N m⁻¹ [repulsive]
+= 1
+~ Force per unit length F/l = μ₀I₁I₂/(2πd) = (2 × 10⁻⁷ × 10 × 10)/0.1 = 2 × 10⁻⁴ N m⁻¹. Parallel currents in the same direction attract each other. Wires carrying currents in opposite directions would repel with the same force.
+
+Q 32 | phy | Magnetism, EMI & AC
+A toroid with thick windings of N turns has inner and outer radii R₁ and R₂ respectively. If it carries certain steady current I, the variation of the magnetic field due to the toroid with radial distance is correctly graphed in
+(1) Graph (A)
+(2) Graph (B)
+(3) Graph (C)
+(4) Graph (D)
+= 4
+! img/kc21p-q032.png
+~ By Ampère's law the field is zero inside the hole (r < R₁) and outside the toroid (r > R₂), because the net current enclosed is zero there. Within the windings the field is μ₀NI/(2πr); for a toroid it is usually taken as uniform at its value at the mean radius (R₁ + R₂)/2, i.e. μ₀NI/[π(R₁ + R₂)]. KEA's key picks graph (D), which shows this constant value between R₁ and R₂ and zero elsewhere.
+
+Q 33 | phy | Magnetism, EMI & AC
+A tightly wound long solenoid has 'n' turns per unit length, a radius 'r' and carries a current I. A particle having charge 'q' and mass 'm' is projected from a point on the axis in a direction perpendicular to the axis. The maximum speed of the particle for which the particle does not strike the solenoid is
+(1) μ₀nIqr/m
+(2) μ₀nIqr/(2m)
+(3) μ₀nIqr/(4m)
+(4) μ₀nIqr/(8m)
+= 2
+~ Inside the solenoid B = μ₀nI along the axis, so the particle moves in a circle of radius R = mv/(qB). Starting on the axis, the circle's farthest point is 2R from the axis, which must not exceed r: R ≤ r/2. So mv/(qμ₀nI) ≤ r/2, giving v_max = μ₀nIqr/(2m).
+
+Q 34 | phy | Magnetism, EMI & AC
+Earth's magnetic field always has a horizontal component except at
+(1) equator
+(2) magnetic poles
+(3) a latitude of 60°
+(4) an altitude of 60°
+= 2
+~ At the magnetic poles the angle of dip is 90°, so the earth's field is entirely vertical and its horizontal component B cos δ is zero. Everywhere else the dip is less than 90° and a horizontal component exists (it is largest at the magnetic equator).
+
+Q 35 | phy | Magnetism, EMI & AC
+Which of the field pattern given below is valid for electric field as well as for magnetic field?
+(1) Pattern (A): lines radiating outwards from a point
+(2) Pattern (B): lines converging inwards to a point
+(3) Pattern (C): concentric closed circles
+(4) Pattern (D): dipole-shaped loops
+= 3
+! img/kc21p-q035.png
+~ Radial patterns (A) and (B) need a point source or sink, which magnetic fields cannot have (no magnetic monopoles). Magnetic field lines always form closed loops, and an electric field induced by a changing magnetic flux also forms closed loops, so the concentric closed circles (C) are valid for both. KEA's key gives (C).
+
+Q 37 | phy | Magnetism, EMI & AC
+The physical quantity which is measured in the unit of Wb A⁻¹ is
+(1) Self inductance
+(2) Mutual inductance
+(3) Magnetic flux
+(4) Both (A) and (B)
+= 4
+~ Self inductance L = Φ/I and mutual inductance M = Φ₂/I₁ are both flux per unit current, so both are measured in weber per ampere (Wb A⁻¹ = henry). Magnetic flux itself is measured in weber. One henry is the inductance in which a current of 1 A produces a flux linkage of 1 Wb.
+
+Q 38 | phy | Magnetism, EMI & AC
+What will be the reading in the voltmeter and ammeter of the circuit shown? (A 90 V AC source drives X_C = 4 Ω, X_L = 4 Ω and R = 45 Ω in series; the voltmeter is across the capacitor and inductor together.)
+(1) 90 V, 2 A
+(2) 0 V, 2 A
+(3) 90 V, 1 A
+(4) 0 V, 1 A
+= 2
+! img/kc21p-q038.png
+~ Since X_L = X_C = 4 Ω the series circuit is at resonance and the impedance is just R = 45 Ω. Current I = 90/45 = 2 A. The voltages across L and C are equal (8 V each) but opposite in phase, so the voltmeter connected across both together reads 0 V.
+
+Q 39 | phy | Magnetism, EMI & AC
+LC oscillations are similar and analogous to the mechanical oscillations of a block attached to a spring. The electrical equivalent of the force constant of the spring is
+(1) reciprocal of capacitive reactance
+(2) capacitive reactance
+(3) reciprocal of capacitance
+(4) capacitance
+= 3
+~ Compare energies: spring ½kx² with capacitor q²/(2C), and ½mv² with ½LI². Charge q plays the role of displacement x, so 1/C plays the role of the spring constant k (and L that of mass m). The electrical equivalent of k is the reciprocal of capacitance.
+
+Q 40 | phy | Magnetism, EMI & AC
+In an oscillating LC circuit, L = 3.00 mH and C = 2.70 μF. At t = 0 the charge on the capacitor is zero and the current is 2.00 A. The maximum charge that will appear on the capacitor will be:
+(1) 1.8 × 10⁻⁵ C
+(2) 18 × 10⁻⁵ C
+(3) 9 × 10⁻⁵ C
+(4) 90 × 10⁻⁵ C
+= 2
+~ Energy conservation: ½LI₀² = Q₀²/(2C), so Q₀ = I₀√(LC). √(3 × 10⁻³ × 2.7 × 10⁻⁶) = √(8.1 × 10⁻⁹) = 9 × 10⁻⁵ s. Q₀ = 2 × 9 × 10⁻⁵ = 18 × 10⁻⁵ C. Here all the energy starts in the inductor (q = 0) and is fully transferred to the capacitor a quarter period later.
+
+Q 41 | phy | Optics & EM Waves
+Suppose that the electric field amplitude of electromagnetic wave is E₀ = 120 N C⁻¹ and its frequency is f = 50 MHz. Then which of the following value is incorrectly computed?
+(1) Magnetic field amplitude is 400 nT.
+(2) Angular frequency of EM wave is π × 10⁸ rad/s
+(3) Propagation constant (angular wave number) is 2.1 rad/m
+(4) Wavelength of the EM wave is 6 m.
+= 3
+~ B₀ = E₀/c = 120/(3 × 10⁸) = 4 × 10⁻⁷ T = 400 nT (correct). ω = 2πf = π × 10⁸ rad/s (correct). λ = c/f = 3 × 10⁸/5 × 10⁷ = 6 m (correct). But k = ω/c = π × 10⁸/3 × 10⁸ ≈ 1.05 rad/m, not 2.1 rad/m, so (3) is incorrect.
+
+Q 42 | phy | Optics & EM Waves
+The source of electromagnetic waves can be a charge
+(1) Moving with a constant velocity
+(2) Moving in a circular orbit.
+(3) At rest
+(4) Moving parallel to the magnetic field
+= 2
+~ Only accelerated charges radiate electromagnetic waves. A charge at rest produces only a static electric field, and one moving with constant velocity (including along a magnetic field, where it feels no force) produces steady fields. A charge moving in a circle has centripetal acceleration, so it radiates.
+
+Q 43 | phy | Optics & EM Waves
+In refraction, light waves are bent on passing from one medium to second medium because, in the second medium,
+(1) frequency is different
+(2) speed is different
+(3) coefficient of elasticity is different
+(4) amplitude is smaller.
+= 2
+~ The frequency of light is set by the source and does not change on refraction. Light bends because its speed changes in the new medium (v = c/n); by Huygens' construction, the part of a wavefront that enters first slows down (or speeds up), turning the wavefront. Snell's law follows: sin i/sin r = v₁/v₂.
+
+Q 44 | phy | Optics & EM Waves
+If the refractive index from air to glass is 3/2 and that from air to water is 4/3, then the ratio of focal lengths of a glass lens in water and in air is
+(1) 1 : 2
+(2) 2 : 1
+(3) 1 : 4
+(4) 4 : 1
+= 4
+~ By the lens maker's formula, 1/f ∝ (n_lens/n_medium − 1). In air: 1.5 − 1 = 0.5. In water: (3/2)/(4/3) − 1 = 9/8 − 1 = 1/8. So f_water/f_air = 0.5/(1/8) = 4, a ratio of 4 : 1.
+
+Q 45 | phy | Optics & EM Waves
+Two thin biconvex lenses have focal lengths f₁ and f₂. A third thin biconcave lens has focal length of f₃. If the two biconvex lenses are in contact, the total power of the lenses is P₁. If the first convex lens is in contact with the third lens, the total power is P₂. If the second lens is in contact with the third lens, the total power is P₃, then
+(1) P₁ = f₁f₂/(f₁ − f₂), P₂ = f₁f₃/(f₃ − f₁) and P₃ = f₂f₃/(f₃ − f₂)
+(2) P₁ = (f₁ − f₂)/(f₁f₂), P₂ = (f₃ − f₁)/(f₃ + f₁) and P₃ = (f₃ − f₂)/(f₂f₃)
+(3) P₁ = (f₁ − f₂)/(f₁f₂), P₂ = (f₃ − f₁)/(f₁f₃) and P₃ = (f₃ − f₂)/(f₂f₃)
+(4) P₁ = (f₁ + f₂)/(f₁f₂), P₂ = (f₃ − f₁)/(f₁f₃) and P₃ = (f₃ − f₂)/(f₂f₃)
+= 4
+~ Powers add for lenses in contact. Convex lenses have positive power and the concave lens negative power (−1/f₃, taking f₃ as its magnitude). P₁ = 1/f₁ + 1/f₂ = (f₁ + f₂)/(f₁f₂). P₂ = 1/f₁ − 1/f₃ = (f₃ − f₁)/(f₁f₃). P₃ = 1/f₂ − 1/f₃ = (f₃ − f₂)/(f₂f₃).
+
+Q 46 | phy | Optics & EM Waves
+The size of the image of an object, which is at infinity, as formed by a convex lens of focal length 30 cm is 2 cm. If a concave lens of focal length 20 cm is placed between the convex lens and the image at a distance of 26 cm from the lens, the new size of the image is:
+(1) 1.25 cm
+(2) 2.5 cm
+(3) 1.05 cm
+(4) 2 cm
+= 2
+~ The convex lens alone forms the image 30 cm away, i.e. 4 cm beyond the concave lens; this acts as a virtual object, u = +4 cm, for the concave lens (f = −20 cm). 1/v = 1/f + 1/u = −1/20 + 1/4 = 4/20, so v = +5 cm. Magnification m = v/u = 5/4, so the new size is 2 × 1.25 = 2.5 cm.
+
+Q 47 | phy | Optics & EM Waves
+A slit of width 'a' is illuminated by red light of wavelength 6500 Å. If the first diffraction minimum falls at 30°, then the value of 'a' is ______
+(1) 6.5 × 10⁻⁴ mm
+(2) 1.3 micron
+(3) 3250 Å
+(4) 2.6 × 10⁻⁴ cm
+= 2
+~ For single-slit diffraction, the first minimum satisfies a sin θ = λ. So a = λ/sin 30° = 2 × 6500 Å = 13000 Å = 1.3 × 10⁻⁶ m = 1.3 micron. Note 1.3 μm = 1.3 × 10⁻³ mm, so option (1) is ten times too small numerically.
+
+Q 48 | phy | Optics & EM Waves
+Which of the statements are correct with reference to single slit diffraction pattern?
+(i) Fringes are of unequal width
+(ii) Fringes are of equal width
+(iii) Light energy is conserved
+(iv) Intensities of all bright fringes are equal
+(1) (i) and (iii)
+(2) (i) and (iv)
+(3) (ii) and (iv)
+(4) (ii) and (iii)
+= 1
+~ In single-slit diffraction the central bright fringe is twice as wide as the others, so fringes are of unequal width. The intensity of successive bright fringes falls off sharply, so they are not equal. Diffraction only redistributes light energy on the screen; the total energy is conserved. So (i) and (iii) are correct.
+
+Q 49 | phy | Optics & EM Waves
+In the Young's double slit experiment a monochromatic source of wavelength λ is used. The intensity of light passing through each slit is I₀. The intensity of light reaching the screen S_c at a point P, a distance x from O is given by (Take d << D).
+(1) I₀ cos²(πDx/(λd))
+(2) 4I₀ cos²(πdx/(λD))
+(3) I₀ sin²(πdx/(2λD))
+(4) 4I₀ cos(πdx/(2λD))
+= 2
+! img/kc21p-q049.png
+~ The path difference at P is dx/D, giving phase difference φ = 2πdx/(λD). Two waves of intensity I₀ combine to I = 4I₀ cos²(φ/2) = 4I₀ cos²(πdx/(λD)). The bright fringes (maxima of 4I₀) occur where dx/D = nλ, and dark fringes where it is an odd multiple of λ/2.
+
+Q 50 | phy | Modern Physics & Electronics
+The work function of a metal is 1 eV. Light of wavelength 3000 Å is incident on this metal surface. The velocity of emitted photoelectrons will be
+(1) 10 m s⁻¹
+(2) 1 × 10³ m s⁻¹
+(3) 1 × 10⁴ m s⁻¹
+(4) 1 × 10⁶ m s⁻¹
+= 4
+~ Photon energy E = 12400/3000 ≈ 4.1 eV, so the maximum kinetic energy is about 3.1 eV = 5 × 10⁻¹⁹ J. v = √(2K/m) = √(2 × 5 × 10⁻¹⁹/9.1 × 10⁻³¹) ≈ √(1.1 × 10¹²) ≈ 1 × 10⁶ m s⁻¹.
+
+Q 51 | phy | Modern Physics & Electronics
+A proton moving with a momentum P₁ has a kinetic energy 1/8 th of its rest mass energy. Another light photon having energy equal to the kinetic energy of the proton possesses a momentum P₂. Then the ratio (P₁ − P₂)/P₁ is equal to
+(1) 1
+(2) 1/4
+(3) 1/2
+(4) 3/4
+= 4
+~ Treating the proton classically, K = mc²/8 and P₁ = √(2mK) = √(m²c²/4) = mc/2. The photon has energy E = mc²/8, so P₂ = E/c = mc/8. Then (P₁ − P₂)/P₁ = (1/2 − 1/8)/(1/2) = 3/4. The proton's speed is well below c here, so the classical relation p = √(2mK) is a fair approximation.
+
+Q 52 | phy | Modern Physics & Electronics
+According to Einstein's photoelectric equation the graph between kinetic energy of photoelectrons ejected and the frequency of incident radiation is
+(1) Graph (A)
+(2) Graph (B)
+(3) Graph (C)
+(4) Graph (D)
+= 4
+! img/kc21p-q052.png
+~ Einstein's equation K_max = hν − φ₀ = h(ν − ν₀) is a straight line of slope h. Kinetic energy is zero up to the threshold frequency ν₀ and rises linearly beyond it, so the line meets the frequency axis at ν₀ > 0 and is never negative. That is graph (D).
+
+Q 53 | phy | Modern Physics & Electronics
+Energy of an electron in the second orbit of hydrogen atom is E₂. The energy of electron in the third orbit of He⁺ will be
+(1) (9/16)E₂
+(2) (16/9)E₂
+(3) (3/16)E₂
+(4) (16/3)E₂
+= 2
+~ For hydrogen-like ions, Eₙ = −13.6 Z²/n² eV. Hydrogen, n = 2: E₂ = −13.6 × 1/4. He⁺ (Z = 2), n = 3: E = −13.6 × 4/9. Ratio = (4/9)/(1/4) = 16/9, so the energy is (16/9)E₂. Both energies are negative, and the He⁺ level is the more tightly bound one.
+
+Q 55 | phy | Modern Physics & Electronics
+An electron in an excited state of Li²⁺ ion has angular momentum 3h/2π. The de Broglie wavelength of electron in this state is Pπa₀ (where a₀ = Bohr radius). The value of P is
+(1) 3
+(2) 2
+(3) 1
+(4) 4
+= 2
+~ Angular momentum nh/2π = 3h/2π gives n = 3. Orbit radius rₙ = a₀n²/Z = a₀ × 9/3 = 3a₀. Bohr's condition 2πr = nλ gives λ = 2π(3a₀)/3 = 2πa₀, so P = 2. The radius grows as n² but shrinks as 1/Z for hydrogen-like ions.
+
+Q 56 | phy | Modern Physics & Electronics
+Which graph in the following diagrams correctly represents the potential energy of a pair of nucleons as a function of their separation?
+(1) Graph (A)
+(2) Graph (B)
+(3) Graph (C)
+(4) Graph (D)
+= 4
+! img/kc21p-q056.png
+~ The nuclear force is strongly repulsive below about 0.8 fm and attractive at slightly larger separations, falling to zero beyond a few fm. So the potential energy is large and positive at very small r, dips to a minimum of about −100 MeV near 0.8–1 fm, then rises towards zero. The energy scale is MeV and the distance scale is fm — graph (D).
+
+Q 57 | phy | Modern Physics & Electronics
+In a nuclear reactor heavy nuclei is not used as moderators because
+(1) They will break up
+(2) Elastic collision of neutrons with heavy nuclei will not slow them down.
+(3) The net weight of the reactor would be unbearably high
+(4) Substances with heavy nuclei do not occur in liquid or gaseous state at room temperature.
+= 2
+~ A moderator slows fast neutrons by elastic collisions. A neutron loses most energy when it hits a nucleus of similar mass (like hydrogen or deuterium); hitting a heavy nucleus it just bounces back with nearly the same speed, like a ball off a wall. So heavy nuclei are useless as moderators.
+
+Q 58 | phy | Modern Physics & Electronics
+The circuit given represents which of the logic operations? (A NAND gate whose output goes to a NOT gate.)
+(1) OR
+(2) AND
+(3) NOT
+(4) NOR
+= 2
+! img/kc21p-q058.png
+~ The first gate is a NAND gate, giving Y′ = NOT(A·B). The second gate inverts this again: Y = NOT(NOT(A·B)) = A·B. A NAND followed by an inverter therefore works as an AND gate. Truth table check: output is 1 only when both inputs are 1.
+
+Q 59 | phy | Modern Physics & Electronics
+Identify the incorrect statement:
+(1) when a P-N junction diode is forward biased, the width of the depletion region decreases.
+(2) when a P-N junction diode is reverse biased, the barrier potential increases.
+(3) a photo diode is operated in the reverse bias.
+(4) an LED is a lightly doped P-N junction diode which emits spontaneous radiation on forward biasing.
+= 4
+~ Forward bias narrows the depletion region, reverse bias raises the barrier, and photodiodes work in reverse bias — all correct. An LED, however, is a heavily doped p-n junction that emits light by spontaneous radiation when forward biased. Calling it lightly doped makes statement (4) incorrect.
+
+Q 60 | phy | Modern Physics & Electronics
+Three photodiodes D₁, D₂ and D₃ are made of semiconductors having band gaps of 2.5 eV, 2 eV and 3 eV respectively. Which one will be able to detect light of wavelength 600 nm?
+(1) D₁ only
+(2) Both D₁ and D₃
+(3) D₂ only
+(4) All the three diodes
+= 3
+~ Photon energy E = 1240/600 ≈ 2.07 eV. A photodiode detects light only if the photon energy exceeds its band gap. Only D₂ (2 eV) has a band gap below 2.07 eV; D₁ (2.5 eV) and D₃ (3 eV) need more energetic photons.

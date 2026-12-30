@@ -1,0 +1,528 @@
+# KCET 2021 Mathematics (version A1): KEA's official question paper from cetonline.karnataka.gov.in, with answers from KEA's answer key for version A1 (1 Sep 2021). Questions 1–60; questions 44 and 49 are left out because KEA gave grace marks for them; KEA accepted every option for Q21 and two options for Q47.
+
+Q 1 | mat | Algebra
+In a certain town 65% families own cellphones, 15000 families own scooter and 15% families own both. Taking into consideration that the families own at least one of the two, the total number of families in the town is
+(1) 20000
+(2) 30000
+(3) 40000
+(4) 50000
+= 2
+~ Every family owns at least one, so n(C ∪ S) = 100%. Using n(C ∪ S) = n(C) + n(S) − n(C ∩ S): 100% = 65% + n(S) − 15%, so n(S) = 50% of the families. Since 15000 families own a scooter, 50% of the total is 15000, giving a total of 30000 families.
+
+Q 2 | mat | Algebra
+A and B are non-singleton sets and n(A × B) = 35. If B ⊂ A then n(A)C n(B), i.e. the number of combinations C(n(A), n(B)), =
+(1) 28
+(2) 35
+(3) 42
+(4) 21
+= 4
+~ n(A) × n(B) = 35 = 5 × 7 (the factorisation 35 × 1 is ruled out because neither set is a singleton). Since B ⊂ A, n(B) ≤ n(A), so n(A) = 7 and n(B) = 5. Then ⁷C₅ = ⁷C₂ = 21.
+
+Q 3 | mat | Algebra
+Domain of f(x) = x / (1 − |x|) is
+(1) R − [−1, 1]
+(2) (−∞, 1)
+(3) (−∞, 1) ∪ (0, 1)
+(4) R − {−1, 1}
+= 4
+~ The function is defined everywhere except where the denominator is zero. 1 − |x| = 0 when |x| = 1, that is x = 1 or x = −1. So the domain is all real numbers except −1 and 1, written R − {−1, 1}. Option (1) wrongly removes the whole interval [−1, 1].
+
+Q 4 | mat | Trigonometry
+The value of cos 1200° + tan 1485° is
+(1) ½
+(2) 3/2
+(3) −3/2
+(4) −½
+= 1
+~ cos 1200° = cos(3 × 360° + 120°) = cos 120° = −½. tan 1485° = tan(4 × 360° + 45°) = tan 45° = 1. Adding: −½ + 1 = ½.
+
+Q 5 | mat | Trigonometry
+The value of tan 1° tan 2° tan 3° ……… tan 89° is
+(1) 0
+(2) 1
+(3) ½
+(4) −1
+= 2
+~ Pair the angles that add up to 90°: tan θ · tan(90° − θ) = tan θ · cot θ = 1. So tan 1°·tan 89° = 1, tan 2°·tan 88° = 1, and so on up to tan 44°·tan 46° = 1. The middle term tan 45° = 1. The whole product is therefore 1.
+
+Q 6 | mat | Algebra
+If ((1 + i)/(1 − i))ˣ = 1 then
+(1) x = 4n + 1; n ∈ N
+(2) x = 2n + 1; n ∈ N
+(3) x = 2n; n ∈ N
+(4) x = 4n; n ∈ N
+= 4
+~ (1 + i)/(1 − i) = (1 + i)²/((1 − i)(1 + i)) = (1 + 2i − 1)/2 = i. So the condition is iˣ = 1. Powers of i repeat with period 4 (i, −1, −i, 1), and iˣ = 1 exactly when x is a multiple of 4. Hence x = 4n, n ∈ N.
+
+Q 7 | mat | Algebra
+The cost and revenue functions of a product are given by C(x) = 20x + 4000 and R(x) = 60x + 2000 respectively where x is the number of items produced and sold. The value of x to earn profit is
+(1) > 50
+(2) > 60
+(3) > 80
+(4) > 40
+= 1
+~ Profit means revenue exceeds cost: R(x) > C(x). So 60x + 2000 > 20x + 4000, which gives 40x > 2000, so x > 50. The firm must produce and sell more than 50 items to make a profit.
+
+Q 8 | mat | Algebra
+A student has to answer 10 questions, choosing at least 4 from each of the parts A and B. If there are 6 questions in part A and 7 in part B, then the number of ways can the student choose 10 questions is
+(1) 256
+(2) 352
+(3) 266
+(4) 426
+= 3
+~ Possible splits (A, B) with at least 4 from each: (4, 6), (5, 5), (6, 4). Ways: ⁶C₄ × ⁷C₆ = 15 × 7 = 105; ⁶C₅ × ⁷C₅ = 6 × 21 = 126; ⁶C₆ × ⁷C₄ = 1 × 35 = 35. Total = 105 + 126 + 35 = 266.
+
+Q 9 | mat | Algebra
+If the middle term of the A.P is 300 then the sum of its first 51 terms is
+(1) 15300
+(2) 14800
+(3) 16500
+(4) 14300
+= 1
+~ With 51 terms, the middle term is the 26th term, and in an A.P. the middle term equals the average of all the terms (first and last terms average to it, and so on). So the sum = number of terms × middle term = 51 × 300 = 15300.
+
+Q 10 | mat | Coordinate Geometry & Vectors
+The equation of straight line which passes through the point (a cos³θ, a sin³θ) and perpendicular to x secθ + y cosecθ = a is
+(1) x/a + y/a = a cosθ
+(2) x cosθ − y sinθ = a cos2θ
+(3) x cosθ + y sinθ = a cos2θ
+(4) x cosθ − y sinθ = −a cos2θ
+= 2
+~ The given line x secθ + y cosecθ = a can be written x/cosθ + y/sinθ = a, i.e. x sinθ + y cosθ = a sinθ cosθ. A perpendicular line has the form x cosθ − y sinθ = k. Putting in the point: k = a cos⁴θ − a sin⁴θ = a(cos²θ − sin²θ)(cos²θ + sin²θ) = a cos2θ. So the line is x cosθ − y sinθ = a cos2θ.
+
+Q 11 | mat | Coordinate Geometry & Vectors
+The mid points of the sides of a triangle are (1, 5, −1), (0, 4, −2) and (2, 3, 4) then centroid of the triangle
+(1) (1, 4, 3)
+(2) (1, 4, 1/3)
+(3) (−1, 4, 3)
+(4) (1/3, 2, 4)
+= 2
+~ The triangle formed by the midpoints of the sides has the same centroid as the original triangle. So the centroid is the average of the three midpoints: x = (1 + 0 + 2)/3 = 1, y = (5 + 4 + 3)/3 = 4, z = (−1 − 2 + 4)/3 = 1/3. The centroid is (1, 4, 1/3).
+
+Q 12 | mat | Calculus
+Consider the following statements:
+Statement 1: lim(x→1) (ax² + bx + c)/(cx² + bx + a) is 1 (where a + b + c ≠ 0)
+Statement 2: lim(x→−2) (1/x + 1/2)/(x + 2) is 1/4
+(1) Only statement 2 is true
+(2) Only statement 1 is true
+(3) Both statements 1 and 2 are true
+(4) Both statements 1 and 2 are false
+= 2
+~ Statement 1: substituting x = 1 gives (a + b + c)/(c + b + a) = 1, and the denominator is not zero, so it is true. Statement 2: 1/x + 1/2 = (x + 2)/(2x), so the expression is 1/(2x) for x ≠ −2, and the limit at x = −2 is −1/4, not 1/4. So only statement 1 is true.
+
+Q 13 | mat | Calculus
+If a and b are fixed non-zero constants, then the derivative of a/x⁴ − b/x² + cos x is ma + nb − p where
+(1) m = 4x³; n = −2/x³; p = sin x
+(2) m = −4/x⁵; n = 2/x³; p = sin x
+(3) m = −4/x⁵; n = −2/x³; p = −sin x
+(4) m = 4x³; n = 2/x³; p = −sin x
+= 2
+~ d/dx(a x⁻⁴) = −4a x⁻⁵, d/dx(−b x⁻²) = 2b x⁻³, and d/dx(cos x) = −sin x. So the derivative is a(−4/x⁵) + b(2/x³) − sin x. Matching with ma + nb − p gives m = −4/x⁵, n = 2/x³ and p = sin x.
+
+Q 14 | mat | Probability & Statistics
+The Standard Deviation of the numbers 31, 32, 33, ……, 46, 47 is
+(1) √(17/12)
+(2) √((47² − 1)/12)
+(3) 2√6
+(4) 4√3
+= 3
+~ Subtracting 30 does not change the standard deviation, so use 1, 2, …, 17 (n = 17 consecutive integers). The variance of the first n natural numbers is (n² − 1)/12 = (289 − 1)/12 = 24. The standard deviation is √24 = 2√6.
+
+Q 15 | mat | Probability & Statistics
+If P(A) = 0.59, P(B) = 0.30 and P(A ∩ B) = 0.21 then P(A′ ∩ B′) =
+(1) 0.11
+(2) 0.38
+(3) 0.32
+(4) 0.35
+= 3
+~ By De Morgan's law, A′ ∩ B′ = (A ∪ B)′. P(A ∪ B) = 0.59 + 0.30 − 0.21 = 0.68. So P(A′ ∩ B′) = 1 − 0.68 = 0.32.
+
+Q 16 | mat | Algebra
+f : R → R defined by f(x) = 2x for x > 3; x² for 1 < x ≤ 3; 3x for x ≤ 1. Then f(−2) + f(3) + f(4) is
+(1) 14
+(2) 9
+(3) 5
+(4) 11
+= 4
+~ Pick the right piece for each input. −2 ≤ 1, so f(−2) = 3(−2) = −6. 3 lies in 1 < x ≤ 3, so f(3) = 3² = 9. 4 > 3, so f(4) = 2 × 4 = 8. Sum = −6 + 9 + 8 = 11.
+
+Q 17 | mat | Algebra
+Let A = {x : x ∈ R; x is not a positive integer}. Define f : A → R as f(x) = 2x/(x − 1), then f is
+(1) injective but not surjective
+(2) surjective but not injective
+(3) bijective
+(4) neither injective nor surjective
+= 1
+~ Injective: if 2x/(x − 1) = 2y/(y − 1), cross-multiplying gives 2xy − 2x = 2xy − 2y, so x = y. Surjective: solving y = 2x/(x − 1) gives x = y/(y − 2), which is impossible for y = 2 (2x = 2x − 2 has no solution). So the value 2 in R is never taken, and f is injective but not surjective.
+
+Q 18 | mat | Trigonometry
+The function f(x) = √3 sin2x − cos2x + 4 is one-one in the interval
+(1) [−π/6, π/3]
+(2) (π/6, −π/3]
+(3) [−π/2, π/2]
+(4) [−π/6, −π/3)
+= 1
+~ √3 sin2x − cos2x = 2(sin2x cos(π/6) − cos2x sin(π/6)) = 2 sin(2x − π/6), so f(x) = 2 sin(2x − π/6) + 4. Sine is one-one (increasing) when its angle lies in [−π/2, π/2]: −π/2 ≤ 2x − π/6 ≤ π/2 gives −π/6 ≤ x ≤ π/3. So f is one-one on [−π/6, π/3].
+
+Q 19 | mat | Algebra
+Domain of the function f(x) = 1/√([x]² − [x] − 6) where [x] is greatest integer ≤ x is
+(1) (−∞, −2) ∪ [4, ∞)
+(2) (−∞, −2) ∪ [3, ∞)
+(3) [−∞, −2] ∪ [4, ∞)
+(4) [−∞, −2] ∪ (3, ∞)
+= 1
+~ We need [x]² − [x] − 6 > 0, i.e. ([x] − 3)([x] + 2) > 0, so [x] > 3 or [x] < −2. Since [x] is an integer, [x] ≥ 4 means x ≥ 4, and [x] ≤ −3 means x < −2. So the domain is (−∞, −2) ∪ [4, ∞).
+
+Q 20 | mat | Trigonometry
+cos[cot⁻¹(−√3) + π/6] =
+(1) 0
+(2) 1
+(3) 1/√2
+(4) −1
+= 4
+~ The principal value of cot⁻¹ lies in (0, π). cot(5π/6) = −√3, so cot⁻¹(−√3) = 5π/6. Then the angle is 5π/6 + π/6 = π, and cos π = −1.
+
+Q 21 | mat | Trigonometry
+tan⁻¹[(1/√3) sin(5π/2)] sin⁻¹[cos(sin⁻¹(√3/2))] =
+(1) 0
+(2) π/6
+(3) π/3
+(4) π
+= 1,2,3,4
+~ KEA's key accepts all four options for this question. Working it out: sin(5π/2) = 1, so the first factor is tan⁻¹(1/√3) = π/6. sin⁻¹(√3/2) = π/3 and cos(π/3) = ½, so the second factor is sin⁻¹(½) = π/6. Read as a product, the value is π²/36, which is not among the options; this is likely why every answer was accepted.
+
+Q 22 | mat | Algebra
+If A = [[1, −2, 1], [2, 1, 3]] and B = [[2, 1], [3, 2], [1, 1]] then (AB)′ is equal to
+(1) [[−3, −2], [10, 7]]
+(2) [[−3, 10], [−2, 7]]
+(3) [[−3, 7], [10, 2]]
+(4) [[−3, 7], [10, −2]]
+= 2
+~ AB is 2 × 2. Row 1: (1)(2) + (−2)(3) + (1)(1) = −3 and (1)(1) + (−2)(2) + (1)(1) = −2. Row 2: (2)(2) + (1)(3) + (3)(1) = 10 and (2)(1) + (1)(2) + (3)(1) = 7. So AB = [[−3, −2], [10, 7]], and its transpose is [[−3, 10], [−2, 7]].
+
+Q 23 | mat | Algebra
+Let M be 2 × 2 symmetric matrix with integer entries, then M is invertible if
+(1) the first column of M is the transpose of second row of M
+(2) the second row of M is the transpose of first column of M
+(3) M is a diagonal matrix with non-zero entries in the principal diagonal
+(4) The product of entries in the principal diagonal of M is the product of entries in the other diagonal
+= 3
+~ A matrix is invertible when its determinant is non-zero. A diagonal matrix diag(a, d) with a, d ≠ 0 has determinant ad ≠ 0, so it is invertible. For a symmetric [[a, b], [b, d]], options (1) and (2) only force a = b = d, giving determinant 0, and option (4) says ad = b², which is exactly determinant 0. So only (3) guarantees invertibility.
+
+Q 24 | mat | Algebra
+If A and B are matrices of order 3 and |A| = 5, |B| = 3 then |3AB| is
+(1) 425
+(2) 405
+(3) 565
+(4) 585
+= 2
+~ For an n × n matrix, |kM| = kⁿ|M|, and |AB| = |A||B|. Here n = 3, so |3AB| = 3³ × |A| × |B| = 27 × 5 × 3 = 405.
+
+Q 25 | mat | Algebra
+If A and B are invertible matrices then which of the following is not correct?
+(1) adj A = |A| A⁻¹
+(2) det(A⁻¹) = [det(A)]⁻¹
+(3) (AB)⁻¹ = B⁻¹A⁻¹
+(4) (A + B)⁻¹ = B⁻¹ + A⁻¹
+= 4
+~ Since A⁻¹ = adj A/|A|, (1) is correct. det(A⁻¹) = 1/det A, so (2) is correct. The reversal law (AB)⁻¹ = B⁻¹A⁻¹ makes (3) correct. There is no such rule for sums; for example with A = B = I, (A + B)⁻¹ = ½I but A⁻¹ + B⁻¹ = 2I. So (4) is not correct.
+
+Q 26 | mat | Calculus
+If f(x) = |cos x, 1, 0; 0, 2cos x, 3; 0, 1, 2cos x| (a determinant, rows separated by semicolons), then lim(x→π) f(x) =
+(1) −1
+(2) 1
+(3) 0
+(4) 3
+= 1
+~ Expanding along the first column (only the top entry is non-zero): f(x) = cos x × (2cos x · 2cos x − 3 × 1) = cos x(4cos²x − 3). f is continuous, so put x = π: cos π = −1, giving (−1)(4 − 3) = −1.
+
+Q 27 | mat | Algebra
+If x³ − 2x² − 9x + 18 = 0 and A = |1, 2, 3; 4, x, 6; 7, 8, 9| (a determinant, rows separated by semicolons), then the maximum value of A is
+(1) 96
+(2) 36
+(3) 24
+(4) 120
+= 1
+~ x³ − 2x² − 9x + 18 = x²(x − 2) − 9(x − 2) = (x − 2)(x − 3)(x + 3), so x = 2, 3 or −3. Expanding: A = 1(9x − 48) − 2(36 − 42) + 3(32 − 7x) = 9x − 48 + 12 + 96 − 21x = 60 − 12x. This is largest for x = −3: A = 60 + 36 = 96.
+
+Q 28 | mat | Calculus
+At x = 1, the function f(x) = x³ − 1 for 1 < x < ∞; x − 1 for −∞ < x ≤ 1 is
+(1) continuous and differentiable
+(2) continuous and non-differentiable
+(3) discontinuous and differentiable
+(4) discontinuous and non-differentiable
+= 2
+~ Both pieces give 0 at x = 1 (1³ − 1 = 0 and 1 − 1 = 0), and f(1) = 0, so f is continuous at 1. Left derivative: d/dx(x − 1) = 1. Right derivative: d/dx(x³ − 1) = 3x² = 3 at x = 1. Since 1 ≠ 3, f is not differentiable at x = 1.
+
+Q 29 | mat | Calculus
+If y = (cos x²)², then dy/dx is equal to
+(1) −4x sin2x²
+(2) −x sin x²
+(3) −2x sin2x²
+(4) −x cos2x²
+= 3
+~ By the chain rule, dy/dx = 2cos x² × (−sin x²) × 2x = −2x(2 sin x² cos x²) = −2x sin(2x²). This matches option (3).
+
+Q 30 | mat | Calculus
+For constant a, d/dx (xˣ + xᵃ + aˣ + aᵃ) is
+(1) xˣ(1 + log x) + axᵃ⁻¹
+(2) xˣ(1 + log x) + axᵃ⁻¹ + aˣ log a
+(3) xˣ(1 + log x) + aᵃ(1 + log x)
+(4) xˣ(1 + log x) + aᵃ(1 + log a) + axᵃ⁻¹
+= 2
+~ Differentiate term by term. For y = xˣ, log y = x log x gives y′ = xˣ(1 + log x). d/dx(xᵃ) = axᵃ⁻¹ (power rule). d/dx(aˣ) = aˣ log a (exponential rule). aᵃ is a constant, so its derivative is 0. Adding gives option (2).
+
+Q 31 | mat | Calculus
+Consider the following statements:
+Statement 1: If y = log₁₀x + logₑx then dy/dx = (log₁₀e)/x + 1/x
+Statement 2: d/dx (log₁₀x) = log x/log 10 and d/dx (logₑx) = log x/log e
+(1) Statement 1 is true; statement 2 is false
+(2) Statement 1 is false; statement 2 is true
+(3) Both statements 1 and 2 are true
+(4) Both statements 1 and 2 are false
+= 1
+~ log₁₀x = logₑx × log₁₀e, so its derivative is (log₁₀e)/x, and the derivative of logₑx is 1/x. So statement 1 is true. Statement 2 writes the functions themselves (log₁₀x = log x/log 10) instead of their derivatives, which would be 1/(x log 10) and 1/x. So statement 2 is false.
+
+Q 32 | mat | Calculus
+If the parametric equation of a curve is given by x = cosθ + log tan(θ/2) and y = sinθ, then the points for which dy/dx = 0 are given by
+(1) θ = nπ/2, n ∈ Z
+(2) θ = (2n + 1)π/2, n ∈ Z
+(3) θ = (2n + 1)π, n ∈ Z
+(4) θ = nπ, n ∈ Z
+= 4
+~ dx/dθ = −sinθ + (½ sec²(θ/2))/tan(θ/2) = −sinθ + 1/sinθ = cos²θ/sinθ. dy/dθ = cosθ. So dy/dx = cosθ × sinθ/cos²θ = tanθ. dy/dx = 0 when tanθ = 0, that is θ = nπ, n ∈ Z, as in KEA's key.
+
+Q 33 | mat | Calculus
+If y = (x − 1)²(x − 2)³(x − 3)⁵ then dy/dx at x = 4 is equal to
+(1) 108
+(2) 54
+(3) 36
+(4) 516
+= 4
+~ Use logarithmic differentiation: (1/y)(dy/dx) = 2/(x − 1) + 3/(x − 2) + 5/(x − 3). At x = 4, y = 3² × 2³ × 1⁵ = 72, and the bracket is 2/3 + 3/2 + 5 = 43/6. So dy/dx = 72 × 43/6 = 12 × 43 = 516.
+
+Q 34 | mat | Calculus
+A particle starts from rest and its angular displacement (in radians) is given by θ = t²/20 + t/5. If the angular velocity at the end of t = 4 is k, then the value of 5k is
+(1) 0.6
+(2) 5
+(3) 5k
+(4) 3
+= 4
+~ Angular velocity ω = dθ/dt = 2t/20 + 1/5 = t/10 + 1/5. At t = 4, ω = 0.4 + 0.2 = 0.6, so k = 0.6. Then 5k = 5 × 0.6 = 3.
+
+Q 35 | mat | Calculus
+If the parabola y = αx² − 6x + β passes through the point (0, 2) and has its tangent at x = 3/2 parallel to x axis, then
+(1) α = 2, β = −2
+(2) α = −2, β = 2
+(3) α = 2, β = 2
+(4) α = −2, β = −2
+= 3
+~ Passing through (0, 2): 2 = 0 − 0 + β, so β = 2. A tangent parallel to the x-axis means slope zero: dy/dx = 2αx − 6 = 0 at x = 3/2 gives 3α − 6 = 0, so α = 2. Hence α = 2, β = 2.
+
+Q 36 | mat | Calculus
+The function f(x) = x² − 2x is strictly decreasing in the interval
+(1) (−∞, 1)
+(2) (1, ∞)
+(3) R
+(4) (−∞, ∞)
+= 1
+~ f′(x) = 2x − 2. A function is strictly decreasing where its derivative is negative: 2x − 2 < 0 gives x < 1. So f is strictly decreasing on (−∞, 1) and increasing on (1, ∞).
+
+Q 37 | mat | Calculus
+The maximum slope of the curve y = −x³ + 3x² + 2x − 27 is
+(1) 1
+(2) 23
+(3) 5
+(4) −23
+= 3
+~ Slope m(x) = dy/dx = −3x² + 6x + 2. To maximise it, m′(x) = −6x + 6 = 0 gives x = 1, and m″(x) = −6 < 0 confirms a maximum. The maximum slope is m(1) = −3 + 6 + 2 = 5.
+
+Q 38 | mat | Calculus
+∫ x³ sin(tan⁻¹(x⁴)) / (1 + x⁸) dx is equal to
+(1) −cos(tan⁻¹(x⁴))/4 + C
+(2) cos(tan⁻¹(x⁴))/4 + C
+(3) −cos(tan⁻¹(x³))/3 + C
+(4) sin(tan⁻¹(x⁴))/4 + C
+= 1
+~ Substitute u = tan⁻¹(x⁴). Then du = 4x³/(1 + x⁸) dx, so x³ dx/(1 + x⁸) = du/4. The integral becomes (1/4)∫ sin u du = −(1/4) cos u + C = −cos(tan⁻¹(x⁴))/4 + C.
+
+Q 39 | mat | Calculus
+The value of ∫ x² dx / √(x⁶ + a⁶) is equal to
+(1) log|x³ + √(x⁶ + a⁶)| + c
+(2) log|x³ − √(x⁶ + a⁶)| + c
+(3) (1/3) log|x³ + √(x⁶ + a⁶)| + c
+(4) (1/3) log|x³ − √(x⁶ + a⁶)| + c
+= 3
+~ Put t = x³, so dt = 3x² dx and x² dx = dt/3. The integral becomes (1/3)∫ dt/√(t² + (a³)²) = (1/3) log|t + √(t² + a⁶)| + c, using the standard form ∫dt/√(t² + k²) = log|t + √(t² + k²)|. Substituting back gives (1/3) log|x³ + √(x⁶ + a⁶)| + c.
+
+Q 40 | mat | Calculus
+The value of ∫ xeˣ dx / (1 + x)² is equal to
+(1) eˣ(1 + x) + c
+(2) eˣ(1 + x²) + c
+(3) eˣ(1 + x)² + c
+(4) eˣ/(1 + x) + c
+= 4
+~ Write x/(1 + x)² = ((1 + x) − 1)/(1 + x)² = 1/(1 + x) − 1/(1 + x)². With f(x) = 1/(1 + x), f′(x) = −1/(1 + x)², so the integrand is eˣ[f(x) + f′(x)]. Using ∫eˣ[f + f′] dx = eˣ f(x) + c, the answer is eˣ/(1 + x) + c.
+
+Q 41 | mat | Calculus
+The value of ∫ eˣ [(1 + sin x)/(1 + cos x)] dx is equal to
+(1) eˣ tan(x/2) + c
+(2) eˣ tan x + c
+(3) eˣ(1 + cos x) + c
+(4) eˣ(1 + sin x) + c
+= 1
+~ Use half angles: 1 + cos x = 2cos²(x/2) and sin x = 2 sin(x/2) cos(x/2). So (1 + sin x)/(1 + cos x) = ½ sec²(x/2) + tan(x/2). With f(x) = tan(x/2), f′(x) = ½ sec²(x/2), so the integrand is eˣ[f + f′], and the integral is eˣ tan(x/2) + c.
+
+Q 42 | mat | Calculus
+If Iₙ = ∫₀^(π/4) tanⁿx dx where n is positive integer then I₁₀ + I₈ is equal to
+(1) 9
+(2) 1/7
+(3) 1/8
+(4) 1/9
+= 4
+~ Iₙ + Iₙ₋₂ = ∫₀^(π/4) tanⁿ⁻²x (tan²x + 1) dx = ∫₀^(π/4) tanⁿ⁻²x sec²x dx. Putting t = tan x, this is ∫₀¹ tⁿ⁻² dt = 1/(n − 1). With n = 10, I₁₀ + I₈ = 1/9.
+
+Q 43 | mat | Calculus
+The value of ∫₀^4042 √x dx / (√x + √(4042 − x)) is equal to
+(1) 4042
+(2) 2021
+(3) 8084
+(4) 1010
+= 2
+~ Call the integral I. Replacing x by 4042 − x (the property ∫₀ᵃ f(x) dx = ∫₀ᵃ f(a − x) dx) gives I = ∫₀^4042 √(4042 − x) dx/(√(4042 − x) + √x). Adding the two forms: 2I = ∫₀^4042 1 dx = 4042, so I = 2021.
+
+Q 45 | mat | Coordinate Geometry & Vectors
+If the area of the ellipse x²/25 + y²/λ² = 1 is 20π square units, then λ is
+(1) ±4
+(2) ±3
+(3) ±2
+(4) ±1
+= 1
+~ The area of the ellipse x²/a² + y²/b² = 1 is πab. Here a = 5 and b = |λ|, so 5π|λ| = 20π, giving |λ| = 4, i.e. λ = ±4.
+
+Q 46 | mat | Calculus
+Solution of Differential Equation x dy − y dx = 0 represents
+(1) A rectangular Hyperbola
+(2) Parabola whose vertex is at origin
+(3) Straight line passing through origin
+(4) A circle whose centre is origin
+= 3
+~ Separate the variables: dy/y = dx/x. Integrating, log|y| = log|x| + log|c|, so y = cx. This is a family of straight lines through the origin.
+
+Q 47 | mat | Calculus
+The number of solutions of dy/dx = (y + 1)/(x − 1) when y(1) = 2 is
+(1) three
+(2) one
+(3) infinite
+(4) two
+= 2,3
+~ KEA's key accepts both "one" and "infinite". Separating variables, dy/(y + 1) = dx/(x − 1), so y + 1 = c(x − 1). Every curve of this family passes through (1, −1), so none can satisfy y(1) = 2; strictly the initial condition cannot be met at x = 1, where the equation itself is undefined. Because the question is not well posed, KEA gave credit for options (2) and (3).
+
+Q 48 | mat | Coordinate Geometry & Vectors
+A vector a⃗ makes equal acute angles on the coordinate axis. Then the projection of vector b⃗ = 5î + 7ĵ − k̂ on a⃗ is
+(1) 11/15
+(2) 11/√3
+(3) 4/5
+(4) 3/(5√3)
+= 2
+~ Equal acute angles with all three axes means the direction cosines are equal and positive: l = m = n = 1/√3, so the unit vector along a⃗ is (î + ĵ + k̂)/√3. Projection of b⃗ on a⃗ = b⃗ · â = (5 + 7 − 1)/√3 = 11/√3.
+
+Q 50 | mat | Coordinate Geometry & Vectors
+If a⃗ · b⃗ = 0 and a⃗ + b⃗ makes an angle 60° with a⃗ then
+(1) |a⃗| = 2|b⃗|
+(2) 2|a⃗| = |b⃗|
+(3) |a⃗| = √3|b⃗|
+(4) √3|a⃗| = |b⃗|
+= 4
+~ a⃗ · b⃗ = 0 means a⃗ ⊥ b⃗, so a⃗, b⃗ and a⃗ + b⃗ form a right triangle with a⃗ + b⃗ as hypotenuse. The angle between a⃗ + b⃗ and a⃗ satisfies tan 60° = |b⃗|/|a⃗|. So |b⃗| = √3|a⃗|.
+
+Q 51 | mat | Coordinate Geometry & Vectors
+If the area of the parallelogram with a⃗ and b⃗ as two adjacent sides is 15 sq. units then the area of the parallelogram having 3a⃗ + 2b⃗ and a⃗ + 3b⃗ as two adjacent sides in sq. units is
+(1) 45
+(2) 75
+(3) 105
+(4) 120
+= 3
+~ Area = |cross product of the sides|. (3a⃗ + 2b⃗) × (a⃗ + 3b⃗) = 9(a⃗ × b⃗) + 2(b⃗ × a⃗) = 9(a⃗ × b⃗) − 2(a⃗ × b⃗) = 7(a⃗ × b⃗), since a⃗ × a⃗ = b⃗ × b⃗ = 0. So the new area is 7 × 15 = 105 sq. units.
+
+Q 52 | mat | Coordinate Geometry & Vectors
+The equation of the line joining the points (−3, 4, 11) and (1, −2, 7) is
+(1) (x + 3)/2 = (y − 4)/3 = (z − 11)/4
+(2) (x + 3)/−2 = (y − 4)/3 = (z − 11)/2
+(3) (x + 3)/−2 = (y + 4)/3 = (z + 11)/4
+(4) (x + 3)/2 = (y + 4)/−3 = (z + 11)/2
+= 2
+~ Direction ratios: (1 − (−3), −2 − 4, 7 − 11) = (4, −6, −4), proportional to (−2, 3, 2). The line through (−3, 4, 11) is (x + 3)/−2 = (y − 4)/3 = (z − 11)/2, which is option (2).
+
+Q 53 | mat | Coordinate Geometry & Vectors
+The angle between the lines whose direction cosines are (√3/4, 1/4, √3/2) and (√3/4, 1/4, −√3/2) is
+(1) π
+(2) π/2
+(3) π/3
+(4) π/4
+= 3
+~ cos θ = l₁l₂ + m₁m₂ + n₁n₂ = 3/16 + 1/16 − 3/4 = 4/16 − 12/16 = −½. The angle between the direction vectors is 2π/3, and the (acute) angle between the lines is π − 2π/3 = π/3.
+
+Q 54 | mat | Coordinate Geometry & Vectors
+If a plane meets the coordinate axes at A, B and C in such a way that the centroid of triangle ABC is at the point (1, 2, 3) then the equation of the plane is
+(1) x/1 + y/2 + z/3 = 1
+(2) x/3 + y/6 + z/9 = 1
+(3) x/1 + y/2 + z/3 = 1/3
+(4) x/1 − y/2 + z/3 = −1
+= 2
+~ Let the intercepts be A(a, 0, 0), B(0, b, 0), C(0, 0, c). The centroid is (a/3, b/3, c/3) = (1, 2, 3), so a = 3, b = 6, c = 9. The intercept form of the plane is x/3 + y/6 + z/9 = 1.
+
+Q 55 | mat | Coordinate Geometry & Vectors
+The area of the quadrilateral ABCD, when A(0, 4, 1), B(2, 3, −1), C(4, 5, 0) and D(2, 6, 2) is equal to
+(1) 9 sq. units
+(2) 18 sq. units
+(3) 27 sq. units
+(4) 81 sq. units
+= 1
+~ Area of a quadrilateral = ½|AC⃗ × BD⃗|. AC⃗ = (4, 1, −1), BD⃗ = (0, 3, 3). AC⃗ × BD⃗ = (1·3 − (−1)·3, (−1)·0 − 4·3, 4·3 − 1·0) = (6, −12, 12), with magnitude √(36 + 144 + 144) = 18. Area = ½ × 18 = 9 sq. units.
+
+Q 56 | mat | Algebra
+The shaded region is the solution set of the inequalities
+(1) 5x + 4y ≥ 20, x ≤ 6, y ≥ 3, x ≥ 0, y ≥ 0
+(2) 5x + 4y ≤ 20, x ≤ 6, y ≤ 3, x ≥ 0, y ≥ 0
+(3) 5x + 4y ≥ 20, x ≤ 6, y ≤ 3, x ≥ 0, y ≥ 0
+(4) 5x + 4y ≥ 20, x ≥ 6, y ≤ 3, x ≥ 0, y ≥ 0
+= 3
+! img/kc21m-q056.png
+~ The slanted line through (4, 0) and (0, 5) is 5x + 4y = 20. The shaded region lies on the side away from the origin (the origin gives 0 ≥ 20, false), so 5x + 4y ≥ 20. It is to the left of x = 6 (x ≤ 6), below y = 3 (y ≤ 3) and in the first quadrant. That is option (3).
+
+Q 57 | mat | Probability & Statistics
+Given that A and B are two events such that P(B) = 3/5, P(A/B) = 1/2 and P(A ∪ B) = 4/5 then P(A) =
+(1) 3/10
+(2) 1/2
+(3) 1/5
+(4) 3/5
+= 2
+~ P(A ∩ B) = P(A/B) × P(B) = ½ × 3/5 = 3/10. From P(A ∪ B) = P(A) + P(B) − P(A ∩ B): 4/5 = P(A) + 3/5 − 3/10, so P(A) = 4/5 − 3/5 + 3/10 = 2/10 + 3/10 = 1/2.
+
+Q 58 | mat | Probability & Statistics
+If A, B and C are three independent events such that P(A) = P(B) = P(C) = P then P(at least two of A, B, C occur) =
+(1) P³ − 3P
+(2) 3P − 2P²
+(3) 3P² − 2P³
+(4) 3P²
+= 3
+~ At least two means exactly two or all three. Exactly two: choose which two occur (3 ways), each with probability P²(1 − P), giving 3P²(1 − P). All three: P³. Total = 3P² − 3P³ + P³ = 3P² − 2P³.
+
+Q 59 | mat | Probability & Statistics
+Two dice are thrown. If it is known that the sum of numbers on the dice was less than 6 the probability of getting a sum as 3 is
+(1) 1/18
+(2) 5/18
+(3) 1/5
+(4) 2/5
+= 3
+~ Outcomes with sum less than 6: sum 2 (1 way), sum 3 (2 ways), sum 4 (3 ways), sum 5 (4 ways), 10 outcomes in all. Of these, 2 give sum 3: (1, 2) and (2, 1). The conditional probability is 2/10 = 1/5.
+
+Q 60 | mat | Probability & Statistics
+A car manufacturing factory has two plants X and Y. Plant X manufactures 70% of cars and plant Y manufactures 30% of cars. 80% of cars at plant X and 90% of cars at plant Y are rated as standard quality. A car is chosen at random and is found to be of standard quality. The probability that it has come from plant X is
+(1) 56/73
+(2) 56/84
+(3) 56/83
+(4) 56/79
+= 3
+~ By Bayes' theorem: P(X | standard) = P(X)P(S|X) / [P(X)P(S|X) + P(Y)P(S|Y)] = (0.7 × 0.8)/(0.7 × 0.8 + 0.3 × 0.9) = 0.56/(0.56 + 0.27) = 0.56/0.83 = 56/83.

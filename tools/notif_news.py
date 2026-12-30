@@ -3748,3 +3748,80 @@ for _x in foreign_exams.FX:
                            desc=_g['desc'], h1=_g['h1'], lede=_g['lede'], hi=_x['l2line'], pdf=_g['pdf'], pdfname=_g['pdfname'], sections=_secs,
                            faqs=_x['faq'](0, 0))
     ASOF_PAGE[_g['slug']] = '26 December 2026'
+
+
+# ---------- added 30 Dec 2026: CBSE Board, TG High Court, KCET (facts from each body's own papers, keys and notices) ----------
+NEW['cbse-board-exam-2027-date-sheet.html'] = dict(   # CBSE date sheet letter CBSE/Date Sheet/X-XII/2026-27 of 6 Nov 2026
+    exam='cbse-board', board='CBSE', site='cbse.gov.in', crumb='CBSE Board Exam 2027', faq_asof='30 December 2026',
+    title='CBSE Board Exam 2027 – Date Sheet, Start Date & Previous Year Papers with Answers | Learn with Anil',
+    desc='CBSE Board Examinations 2027 for Class 10 and 12 begin on 16 February 2027 (date sheet of 6 November 2026), at 10:30 am. '
+         'Practise the Section A questions of CBSE\'s 2026 papers with answers from the official marking scheme.',
+    h1='CBSE Board Exam 2027: date sheet and previous papers',
+    lede='CBSE released the date sheets for the Class 10 and Class 12 Board Examinations 2027 on 6 November 2026; the exams begin on 16 February 2027.',
+    pdf='https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf', pdfname='CBSE date sheet 2027 (Class X & XII), cbse.gov.in',
+    sections=[
+      ('CBSE Board Exam 2027 at a glance', 'table', [
+        ('Date sheet released', '6 November 2026'),
+        ('Exams begin', '16 February 2027 (Tuesday)'),
+        ('Start time', '10:30 am (IST) for every paper'),
+        ('Subjects', 'Class 10: 83 subjects; Class 12: 121 subjects'),
+      ]),
+      ('Previous papers on Learn with Anil', 'list', [
+        'Class 10 Mathematics (Standard) and Science: Section A of three 2026 sets each.',
+        'Class 12 Physics, Chemistry and Mathematics: Section A of three 2026 sets each.',
+        'Every answer is from CBSE\'s official marking scheme for that set.']),
+    ],
+    faqs=[
+      ('When do the CBSE Board Exams 2027 start?', 'On 16 February 2027, as per CBSE\'s date sheet of 6 November 2026. Every paper starts at 10:30 am.'),
+      ('Where can I practise CBSE 2026 board papers with answers?', 'On Learn with Anil: the Section A questions of CBSE\'s 2026 papers with marking-scheme answers and explanations.'),
+    ])
+ASOF_PAGE['cbse-board-exam-2027-date-sheet.html'] = '30 December 2026'
+
+NEW['tg-high-court-copyist-typist-exam.html'] = dict(   # from the High Court's own 2019 question papers (tshc.gov.in)
+    exam='tg-high-court', board='High Court for the State of Telangana', site='tshc.gov.in', crumb='TS High Court Copyist & Typist', faq_asof='30 December 2026',
+    title='Telangana High Court Copyist & Typist Exam – Pattern & Previous Papers with Answers | Learn with Anil',
+    desc='Telangana High Court Copyist and Typist written exam: the 4 November 2019 computer-based test pattern (50 questions: General Knowledge and '
+         'General English) and the High Court\'s own papers with answers.',
+    h1='Telangana High Court Copyist & Typist exam: pattern and papers',
+    lede='The High Court for the State of Telangana held the Copyist and Typist written exam as a computer-based test on 4 November 2019; its question papers, '
+         'with the answers marked, are on tshc.gov.in.',
+    pdf='https://tshc.gov.in/', pdfname='Recruitment section, tshc.gov.in',
+    sections=[
+      ('2019 written exam at a glance', 'table', [
+        ('Exam date', '4 November 2019 (computer-based test)'),
+        ('Questions', '50 multiple-choice questions'),
+        ('Sections', 'General Knowledge 25 (English and Telugu), General English 25'),
+      ]),
+      ('Previous papers on Learn with Anil', 'list', [
+        'Copyist (Shift 3) and Typist (Shift 2) papers of 4 November 2019.',
+        'Every answer is the one marked in the High Court\'s own paper.']),
+    ],
+    faqs=[
+      ('What is asked in the Telangana High Court Copyist and Typist exam?', 'The 2019 written exam had 50 questions: 25 on General Knowledge and 25 on General English.'),
+      ('Where can I see the new notification?', 'The High Court publishes its recruitment notifications on tshc.gov.in.'),
+    ])
+ASOF_PAGE['tg-high-court-copyist-typist-exam.html'] = '30 December 2026'
+
+NEW['kcet-ugcet-exam-pattern-previous-papers.html'] = dict(   # from KEA's own KCET 2021 booklets and key (cetonline.karnataka.gov.in)
+    exam='kcet', board='KEA', site='cetonline.karnataka.gov.in', crumb='KCET (UGCET)', faq_asof='30 December 2026',
+    title='KCET (UGCET) – Exam Pattern & Previous Year Papers with Answers | Learn with Anil',
+    desc='KCET (UGCET) by KEA: four papers of 60 questions each (Physics, Chemistry, Mathematics, Biology), 80 minutes each, and KEA\'s own 2021 papers '
+         'with answers.',
+    h1='KCET (UGCET): exam pattern and previous papers',
+    lede='The Karnataka Examinations Authority (KEA) conducts KCET (UGCET); its 2021 question papers and answer keys are in the archive on cetonline.karnataka.gov.in.',
+    pdf='https://cetonline.karnataka.gov.in/kea/Qpaper.aspx', pdfname='KEA previous question papers with key answers',
+    sections=[
+      ('KCET pattern', 'table', [
+        ('Papers', 'Physics, Chemistry, Mathematics, Biology'),
+        ('Questions', '60 per paper, 1 mark each'),
+        ('Time', '80 minutes per paper'),
+      ]),
+      ('Previous papers on Learn with Anil', 'list', [
+        'KCET 2021 (28-29 August 2021), version A1: all four papers.',
+        'Every answer is from KEA\'s answer key of 1 September 2021; grace questions are left out.']),
+    ],
+    faqs=[
+      ('How many questions are there in KCET?', 'Each of the four papers has 60 questions for 60 marks, in 80 minutes.'),
+      ('Where can I see KCET 2027 details?', 'KEA publishes UGCET 2027 details on cetonline.karnataka.gov.in.'),
+    ])
+ASOF_PAGE['kcet-ugcet-exam-pattern-previous-papers.html'] = '30 December 2026'
