@@ -1981,6 +1981,22 @@
    "t": "KCET (UGCET)",
    "n": "Karnataka Common Entrance Test",
    "live": "kcet/"
+  },
+  {
+   "id": "tg-icet",
+   "cat": "tg",
+   "b": "TGCHE",
+   "t": "TG ICET",
+   "n": "Integrated Common Entrance Test (MBA & MCA)",
+   "live": "tg-icet/"
+  },
+  {
+   "id": "ailet",
+   "cat": "net",
+   "b": "NLU Delhi",
+   "t": "AILET",
+   "n": "All India Law Entrance Test (NLU Delhi)",
+   "live": "ailet/"
   }
  ],
  "timers": [

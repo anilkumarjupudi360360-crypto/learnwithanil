@@ -3825,3 +3825,43 @@ NEW['kcet-ugcet-exam-pattern-previous-papers.html'] = dict(   # from KEA's own K
       ('Where can I see KCET 2027 details?', 'KEA publishes UGCET 2027 details on cetonline.karnataka.gov.in.'),
     ])
 ASOF_PAGE['kcet-ugcet-exam-pattern-previous-papers.html'] = '30 December 2026'
+
+NEW['tg-icet-exam-pattern-previous-papers.html'] = dict(   # added 30 Dec 2026, from TGCHE's own TG ICET 2025 master paper
+    exam='tg-icet', board='TGCHE', site='icet.tgche.ac.in', crumb='TG ICET', faq_asof='30 December 2026',
+    title='TG ICET – Exam Pattern & Previous Year Question Papers with Answers | Learn with Anil',
+    desc='TG ICET: 200 questions in 150 minutes (Analytical 75, Mathematical 75, Communication 50) and TGCHE\'s own 2025 paper with the marked answers.',
+    h1='TG ICET: exam pattern and previous papers',
+    lede='TGCHE publishes the TG ICET master question papers on icet.tgche.ac.in (Test Papers); the 2025 exam was held on 8 and 9 June 2025.',
+    pdf='https://icet.tgche.ac.in/UI/TestPapers.aspx', pdfname='TG ICET test papers, icet.tgche.ac.in',
+    sections=[
+      ('TG ICET pattern', 'table', [
+        ('Questions', '200 multiple-choice, 1 mark each'), ('Time', '150 minutes'),
+        ('Sections', 'Analytical Ability 75, Mathematical Ability 75, Communication Ability 50'),
+      ]),
+      ('Previous papers on Learn with Anil', 'list', ['TG ICET 2025, 8 June 2025, Shift 1: all 200 questions with the answers marked in TGCHE\'s master paper.']),
+    ],
+    faqs=[
+      ('How many questions are there in TG ICET?', '200 multiple-choice questions in 150 minutes: Analytical 75, Mathematical 75 and Communication 50.'),
+      ('Where are the official TG ICET papers?', 'TGCHE publishes them on icet.tgche.ac.in under Test Papers.'),
+    ])
+ASOF_PAGE['tg-icet-exam-pattern-previous-papers.html'] = '30 December 2026'
+
+NEW['ailet-2027-answer-key-question-paper.html'] = dict(   # added 30 Dec 2026, from NLU Delhi's notices and booklet
+    exam='ailet', board='NLU Delhi', site='nationallawuniversitydelhi.in', crumb='AILET 2027', faq_asof='30 December 2026',
+    title='AILET 2027 – Exam Date, Final Answer Key & Question Paper with Answers | Learn with Anil',
+    desc='AILET 2027 was held on 13 December 2026; NLU Delhi published the final answer key on 17 December 2026. Practise the B.A.LL.B. paper with answers.',
+    h1='AILET 2027: final key and question paper',
+    lede='NLU Delhi held AILET 2027 on 13 December 2026 and published the final answer keys and question booklets on 17 December 2026.',
+    pdf='https://nationallawuniversitydelhi.in/ballb/answer-key.html', pdfname='AILET 2027 B.A.LL.B. booklets and keys, NLU Delhi',
+    sections=[
+      ('AILET 2027 at a glance', 'table', [
+        ('Exam date', '13 December 2026'), ('Final answer key', '17 December 2026'), ('Result', '17 December 2026'),
+        ('B.A.LL.B. paper', '150 questions, 120 minutes: English 50, GK 30, Logical Reasoning 70'),
+      ]),
+      ('Previous papers on Learn with Anil', 'list', ['AILET 2027 B.A.LL.B. Set A with NLU Delhi\'s final answers (question 59 withdrawn).']),
+    ],
+    faqs=[
+      ('When was AILET 2027 held?', 'On 13 December 2026. NLU Delhi published the final answer keys and the results on 17 December 2026.'),
+      ('Where can I practise the AILET 2027 paper?', 'On Learn with Anil: the B.A.LL.B. paper with NLU Delhi\'s final answers and explanations.'),
+    ])
+ASOF_PAGE['ailet-2027-answer-key-question-paper.html'] = '30 December 2026'

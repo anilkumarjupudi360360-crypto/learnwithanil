@@ -1,0 +1,1916 @@
+# TG ICET 2025, 8 June 2025, Shift 1: TGCHE's own master question paper from icet.tgche.ac.in (Test Papers), with the answer of every question as marked in it (Actual Answer Key). Analytical Ability 1–75, Mathematical Ability 76–150, Communication Ability 151–200. English text (the paper prints English and Telugu).
+
+Q 1 | ana | Data Sufficiency
+Directions: Each question is followed by two statements, (I) and (II). Mark (1) if statement (I) alone is sufficient but (II) alone is not; (2) if statement (II) alone is sufficient but (I) alone is not; (3) if both statements together are sufficient but neither alone is; (4) if both statements together are not sufficient and more data is needed.
+What is the area of the circle?
+(I) The perimeter of the circle is 54π cm.
+(II) The area of the triangle inscribed in the circle is 365 sq.cm.
+(1) Statement (I) alone is sufficient
+(2) Statement (II) alone is sufficient
+(3) Both statements together are sufficient
+(4) Both statements together are not sufficient
+= 1
+~ From (I), circumference 2πr = 54π gives r = 27 cm, so the area is πr² = 729π sq.cm. Statement (I) alone answers the question. Statement (II) is of no use: many different triangles with area 365 sq.cm can be inscribed in circles of different sizes, so the area of a triangle does not fix the radius of its circumcircle. Hence the answer is (1).
+
+Q 2 | ana | Data Sufficiency
+Directions: Each question is followed by two statements, (I) and (II). Mark (1) if statement (I) alone is sufficient but (II) alone is not; (2) if statement (II) alone is sufficient but (I) alone is not; (3) if both statements together are sufficient but neither alone is; (4) if both statements together are not sufficient and more data is needed.
+Find the digit in units place of the natural number n, where 62 ≤ n ≤ 83.
+(I) n is a multiple of 12.
+(II) n gives remainder 2 when divided by 7.
+(1) Statement (I) alone is sufficient
+(2) Statement (II) alone is sufficient
+(3) Both statements together are sufficient
+(4) Both statements together are not sufficient
+= 3
+~ Multiples of 12 from 62 to 83: 12 × 6 = 72 and 12 × 7 = 84 (outside), so (I) gives n = 72 and the units digit 2. From (II), numbers in the range leaving remainder 2 on division by 7 are 65, 72 and 79, so (II) alone is not enough; together they again give 72. TGCHE's key is (3), both statements together. Strictly, (I) alone already fixes n = 72, so (1) also looks correct, but we keep TGCHE's answer.
+
+Q 3 | ana | Data Sufficiency
+Directions: Each question is followed by two statements, (I) and (II). Mark (1) if statement (I) alone is sufficient but (II) alone is not; (2) if statement (II) alone is sufficient but (I) alone is not; (3) if both statements together are sufficient but neither alone is; (4) if both statements together are not sufficient and more data is needed.
+What is the sum of marks obtained in Physics and Chemistry by Ram?
+(I) Ram got 8 marks more in Physics than in Chemistry.
+(II) Ram got 72 marks average in Physics and Chemistry.
+(1) Statement (I) alone is sufficient
+(2) Statement (II) alone is sufficient
+(3) Both statements together are sufficient
+(4) Both statements together are not sufficient
+= 2
+~ Statement (II) says the average of the two subjects is 72, so the sum is 2 × 72 = 144 marks. That answers the question by itself. Statement (I) only gives the difference between the two marks (P − C = 8), which cannot give the sum. Hence (II) alone is sufficient and the answer is (2).
+
+Q 4 | ana | Data Sufficiency
+Directions: Each question is followed by two statements, (I) and (II). Mark (1) if statement (I) alone is sufficient but (II) alone is not; (2) if statement (II) alone is sufficient but (I) alone is not; (3) if both statements together are sufficient but neither alone is; (4) if both statements together are not sufficient and more data is needed.
+What is the cost of erecting a fence around a rectangular field?
+(I) The cost of fencing is Rs.150 per meter.
+(II) The area of the field is 20000 sq. meters.
+(1) Statement (I) alone is sufficient
+(2) Statement (II) alone is sufficient
+(3) Both statements together are sufficient
+(4) Both statements together are not sufficient
+= 4
+~ The fencing cost needs the perimeter of the field. Statement (II) gives only the area, lb = 20000, and many rectangles (for example 200 × 100 or 400 × 50) have this area with different perimeters. So even with the rate of Rs.150 per metre from (I), the cost cannot be found. Both statements together are not sufficient: answer (4).
+
+Q 5 | ana | Data Sufficiency
+Directions: Each question is followed by two statements, (I) and (II). Mark (1) if statement (I) alone is sufficient but (II) alone is not; (2) if statement (II) alone is sufficient but (I) alone is not; (3) if both statements together are sufficient but neither alone is; (4) if both statements together are not sufficient and more data is needed.
+What is the simple interest earned by the depositor on a fixed deposit?
+(I) The deposit is kept for one year.
+(II) The amount deposited is Rs.10000.
+(1) Statement (I) alone is sufficient
+(2) Statement (II) alone is sufficient
+(3) Both statements together are sufficient
+(4) Both statements together are not sufficient
+= 4
+~ Simple interest = P × R × T ÷ 100. Statement (I) gives T = 1 year and statement (II) gives P = Rs.10000, but the rate of interest R is not given anywhere. So the interest cannot be found even using both statements. Answer (4).
+
+Q 6 | ana | Data Sufficiency
+Directions: Each question is followed by two statements, (I) and (II). Mark (1) if statement (I) alone is sufficient but (II) alone is not; (2) if statement (II) alone is sufficient but (I) alone is not; (3) if both statements together are sufficient but neither alone is; (4) if both statements together are not sufficient and more data is needed.
+Are the roots of the equation 4ax² + 5bx + 6c = 0 real numbers?
+(I) a : b : c = 2 : 3 : 4
+(II) a + b + c = 27
+(1) Statement (I) alone is sufficient
+(2) Statement (II) alone is sufficient
+(3) Both statements together are sufficient
+(4) Both statements together are not sufficient
+= 1
+~ Roots are real when the discriminant (5b)² − 4(4a)(6c) = 25b² − 96ac ≥ 0. From (I) take a = 2k, b = 3k, c = 4k: 25 × 9k² − 96 × 8k² = 225k² − 768k² = −543k² < 0, so the roots are not real. Statement (I) alone answers the question. Statement (II) alone gives only a sum and many different a, b, c. Answer (1).
+
+Q 7 | ana | Data Sufficiency
+Directions: Each question is followed by two statements, (I) and (II). Mark (1) if statement (I) alone is sufficient but (II) alone is not; (2) if statement (II) alone is sufficient but (I) alone is not; (3) if both statements together are sufficient but neither alone is; (4) if both statements together are not sufficient and more data is needed.
+What is the volume of the right circular cone?
+(I) Semi vertical angle of the cone is 30°.
+(II) Slant height of the cone is 17 cm.
+(1) Statement (I) alone is sufficient
+(2) Statement (II) alone is sufficient
+(3) Both statements together are sufficient
+(4) Both statements together are not sufficient
+= 3
+~ Volume = ⅓πr²h needs both r and h. With slant height l = 17 cm from (II) and semi-vertical angle 30° from (I): r = l sin 30° = 8.5 cm and h = l cos 30° = 17√3/2 cm, so the volume can be found. Neither statement alone gives both r and h. Answer (3).
+
+Q 8 | ana | Data Sufficiency
+Directions: Each question is followed by two statements, (I) and (II). Mark (1) if statement (I) alone is sufficient but (II) alone is not; (2) if statement (II) alone is sufficient but (I) alone is not; (3) if both statements together are sufficient but neither alone is; (4) if both statements together are not sufficient and more data is needed.
+Find the average of 10 numbers, written in ascending order.
+(I) The average of first four and the last four together of these is 20.
+(II) The sum of middle two numbers is 15.
+(1) Statement (I) alone is sufficient
+(2) Statement (II) alone is sufficient
+(3) Both statements together are sufficient
+(4) Both statements together are not sufficient
+= 3
+~ From (I), the eight numbers (first four and last four) have sum 8 × 20 = 160. From (II), the remaining middle two numbers have sum 15. Together, the total of all 10 numbers is 175 and the average is 17.5. Neither statement alone covers all ten numbers. Answer (3).
+
+Q 9 | ana | Data Sufficiency
+Directions: Each question is followed by two statements, (I) and (II). Mark (1) if statement (I) alone is sufficient but (II) alone is not; (2) if statement (II) alone is sufficient but (I) alone is not; (3) if both statements together are sufficient but neither alone is; (4) if both statements together are not sufficient and more data is needed.
+What is the mode of the frequency distribution?
+(I) The total number of observations is 100.
+(II) The median of the distribution is 68.43.
+(1) Statement (I) alone is sufficient
+(2) Statement (II) alone is sufficient
+(3) Both statements together are sufficient
+(4) Both statements together are not sufficient
+= 4
+~ The mode can be found from the empirical relation Mode = 3 Median − 2 Mean, or from the class frequencies. Here we know the median (68.43) and the number of observations (100), but neither the mean nor the frequency table. So the mode cannot be found even with both statements. Answer (4).
+
+Q 10 | ana | Data Sufficiency
+Directions: Each question is followed by two statements, (I) and (II). Mark (1) if statement (I) alone is sufficient but (II) alone is not; (2) if statement (II) alone is sufficient but (I) alone is not; (3) if both statements together are sufficient but neither alone is; (4) if both statements together are not sufficient and more data is needed.
+What is the number of persons between two persons A and B in a row of 29 persons?
+(I) A is 24th person from the beginning.
+(II) B is 19th person from the end.
+(1) Statement (I) alone is sufficient
+(2) Statement (II) alone is sufficient
+(3) Both statements together are sufficient
+(4) Both statements together are not sufficient
+= 3
+~ B is 19th from the end of 29, so B is 29 − 19 + 1 = 11th from the beginning. A is 24th from the beginning. Persons between them = 24 − 11 − 1 = 12. Both positions are needed, and neither statement alone gives them both. Answer (3).
+
+Q 11 | ana | Data Sufficiency
+Directions: Each question is followed by two statements, (I) and (II). Mark (1) if statement (I) alone is sufficient but (II) alone is not; (2) if statement (II) alone is sufficient but (I) alone is not; (3) if both statements together are sufficient but neither alone is; (4) if both statements together are not sufficient and more data is needed.
+If an empty tank is filled by two pipes A and B, then what is the time taken to fill the tank by the pipe A alone?
+(I) A alone fills it in 5 hours faster than does the pipe B.
+(II) B fills 1/15 of the tank in 1 hour.
+(1) Statement (I) alone is sufficient
+(2) Statement (II) alone is sufficient
+(3) Both statements together are sufficient
+(4) Both statements together are not sufficient
+= 3
+~ From (II), B alone fills the tank in 15 hours. From (I), A takes 5 hours less than B, so A alone takes 15 − 5 = 10 hours. Statement (I) alone gives only a difference, and (II) alone says nothing about A. Both together are needed. Answer (3).
+
+Q 12 | ana | Data Sufficiency
+Directions: Each question is followed by two statements, (I) and (II). Mark (1) if statement (I) alone is sufficient but (II) alone is not; (2) if statement (II) alone is sufficient but (I) alone is not; (3) if both statements together are sufficient but neither alone is; (4) if both statements together are not sufficient and more data is needed.
+For positive integers a and b, is √(a² + b²) an integer?
+(I) a² + b² is an integer.
+(II) a² − 24b² = 0
+(1) Statement (I) alone is sufficient
+(2) Statement (II) alone is sufficient
+(3) Both statements together are sufficient
+(4) Both statements together are not sufficient
+= 2
+~ Statement (I) is always true for integers and tells us nothing (a² + b² = 2 gives √2, while 25 gives 5). From (II), a² = 24b², so a² + b² = 25b² and √(a² + b²) = 5b, an integer. So (II) alone answers the question (strictly, no positive integers satisfy a² = 24b², but the intended answer is (2), TGCHE's key).
+
+Q 13 | ana | Data Sufficiency
+Directions: Each question is followed by two statements, (I) and (II). Mark (1) if statement (I) alone is sufficient but (II) alone is not; (2) if statement (II) alone is sufficient but (I) alone is not; (3) if both statements together are sufficient but neither alone is; (4) if both statements together are not sufficient and more data is needed.
+In how many days 8 men and 8 women together can complete the work?
+(I) 4 men or 6 women can complete that work in 10 days.
+(II) 4 men and 6 women together can complete that work in 5 days.
+(1) Statement (I) alone is sufficient
+(2) Statement (II) alone is sufficient
+(3) Both statements together are sufficient
+(4) Both statements together are not sufficient
+= 1
+~ From (I), 4 men = 6 women, so 1 woman = ⅔ man and the work = 4 × 10 = 40 man-days. 8 men + 8 women = 8 + 16/3 = 40/3 men, so days = 40 ÷ (40/3) = 3 days. Statement (I) alone is enough. Statement (II) gives one equation in two unknown rates, so it alone cannot give the answer. Answer (1).
+
+Q 14 | ana | Data Sufficiency
+Directions: Each question is followed by two statements, (I) and (II). Mark (1) if statement (I) alone is sufficient but (II) alone is not; (2) if statement (II) alone is sufficient but (I) alone is not; (3) if both statements together are sufficient but neither alone is; (4) if both statements together are not sufficient and more data is needed.
+Is n a natural number?
+(I) n = ((3 + √5)/(√2 + √(3 + √5)) + (3 − √5)/(√2 − √(3 − √5)))²
+(II) n² is a positive integer.
+(1) Statement (I) alone is sufficient
+(2) Statement (II) alone is sufficient
+(3) Both statements together are sufficient
+(4) Both statements together are not sufficient
+= 1
+~ Use √(3 + √5) = (√5 + 1)/√2 and √(3 − √5) = (√5 − 1)/√2. Then the first term is √2(3 + √5)/(3 + √5) = √2, and the second is √2(3 − √5)/(3 − √5) = √2. So the bracket is 2√2 and n = 8, a natural number: (I) alone answers it. From (II) alone, n² = 2 gives n = √2, not natural, while n² = 4 gives n = 2, so (II) is not enough. Answer (1).
+
+Q 15 | ana | Data Sufficiency
+Directions: Each question is followed by two statements, (I) and (II). Mark (1) if statement (I) alone is sufficient but (II) alone is not; (2) if statement (II) alone is sufficient but (I) alone is not; (3) if both statements together are sufficient but neither alone is; (4) if both statements together are not sufficient and more data is needed.
+What is the measure of the angle x in the adjacent figure?
+(I) y = 80°
+(II) The straight lines AB and CD are parallel.
+(1) Statement (I) alone is sufficient
+(2) Statement (II) alone is sufficient
+(3) Both statements together are sufficient
+(4) Both statements together are not sufficient
+= 3
+~ In the figure a transversal cuts AB and CD; x is the angle above AB and y the angle below CD, both on the same side. If AB ∥ CD, these angles add up to 180° (x and the angle corresponding to y form a linear pair), so x = 180° − 80° = 100°. Without (II) the lines need not be parallel, and without (I) no angle value is known. Both are needed: answer (3). (The paper prints statement (I) as '= 80°'; it refers to y.)
+! img/tgicet25s1-q015.png
+
+Q 16 | ana | Data Sufficiency
+Directions: Each question is followed by two statements, (I) and (II). Mark (1) if statement (I) alone is sufficient but (II) alone is not; (2) if statement (II) alone is sufficient but (I) alone is not; (3) if both statements together are sufficient but neither alone is; (4) if both statements together are not sufficient and more data is needed.
+How many brothers does Githa have?
+(I) Ramu has two sisters and no brothers.
+(II) Rita, one of Ramu's sister, has only one sister Githa.
+(1) Statement (I) alone is sufficient
+(2) Statement (II) alone is sufficient
+(3) Both statements together are sufficient
+(4) Both statements together are not sufficient
+= 3
+~ From (II), Githa is Rita's only sister, so Githa is also Ramu's sister. From (I), Ramu has no brothers and only two sisters (Rita and Githa), so the only boy among the siblings is Ramu. Hence Githa has exactly one brother. Neither statement alone links Githa to Ramu's family completely. Answer (3).
+
+Q 17 | ana | Data Sufficiency
+Directions: Each question is followed by two statements, (I) and (II). Mark (1) if statement (I) alone is sufficient but (II) alone is not; (2) if statement (II) alone is sufficient but (I) alone is not; (3) if both statements together are sufficient but neither alone is; (4) if both statements together are not sufficient and more data is needed.
+In a group of 30 students, 18 are enrolled in English and 16 are enrolled in Mathematics. How many are enrolled in both English and Mathematics?
+(I) 20 students are enrolled in exactly one of these two subjects.
+(II) 3 students are not enrolled in either of these subjects.
+(1) Statement (I) alone is sufficient
+(2) Statement (II) alone is sufficient
+(3) Both statements together are sufficient
+(4) Both statements together are not sufficient
+= 1
+~ Let x take both. From (I): (18 − x) + (16 − x) = 20, so 34 − 2x = 20 and x = 7. So (I) alone answers it. Note that (II) also works on its own: students in at least one subject = 30 − 3 = 27 = 18 + 16 − x, giving x = 7, so 'either statement alone' would be the strict answer. TGCHE's key gives (1), and we keep it.
+
+Q 18 | ana | Data Sufficiency
+Directions: Each question is followed by two statements, (I) and (II). Mark (1) if statement (I) alone is sufficient but (II) alone is not; (2) if statement (II) alone is sufficient but (I) alone is not; (3) if both statements together are sufficient but neither alone is; (4) if both statements together are not sufficient and more data is needed.
+Five friends A, B, C, D and E stand in a line for a photograph in some order. Who is the middle one?
+(I) B is fourth from the right end and immediate left to C.
+(II) D is neither neighbour to A nor B.
+(1) Statement (I) alone is sufficient
+(2) Statement (II) alone is sufficient
+(3) Both statements together are sufficient
+(4) Both statements together are not sufficient
+= 1
+~ In a line of 5, fourth from the right is second from the left, so B is in position 2. C is immediately right of B, so C is in position 3, the middle. Statement (I) alone answers the question. Statement (II) gives no position for anyone, so it alone cannot. Answer (1).
+
+Q 19 | ana | Data Sufficiency
+Directions: Each question is followed by two statements, (I) and (II). Mark (1) if statement (I) alone is sufficient but (II) alone is not; (2) if statement (II) alone is sufficient but (I) alone is not; (3) if both statements together are sufficient but neither alone is; (4) if both statements together are not sufficient and more data is needed.
+Is the positive integer a divisible by 35?
+(I) a is divisible by 15.
+(II) a is divisible by 14.
+(1) Statement (I) alone is sufficient
+(2) Statement (II) alone is sufficient
+(3) Both statements together are sufficient
+(4) Both statements together are not sufficient
+= 3
+~ 35 = 5 × 7. From (I), a is divisible by 3 and 5; from (II), a is divisible by 2 and 7. Together a is divisible by 5 and 7, hence by 35. Alone, (I) gives 5 but not 7 (a = 15 is not a multiple of 35), and (II) gives 7 but not 5 (a = 14 is not). Answer (3).
+
+Q 20 | ana | Data Sufficiency
+Directions: Each question is followed by two statements, (I) and (II). Mark (1) if statement (I) alone is sufficient but (II) alone is not; (2) if statement (II) alone is sufficient but (I) alone is not; (3) if both statements together are sufficient but neither alone is; (4) if both statements together are not sufficient and more data is needed.
+If the sentence 'They are fine' is called as 'Lit monk Zip', then which code word stands for 'fine'?
+(I) In the same code language 'You are fine' is coded as 'Zip monk Cat'.
+(II) In the same code language 'They are rich' is coded as 'dog Lit zip'.
+(1) Statement (I) alone is sufficient
+(2) Statement (II) alone is sufficient
+(3) Both statements together are sufficient
+(4) Both statements together are not sufficient
+= 3
+~ 'They are fine' = Lit monk Zip. From (I), 'are fine' is common with 'You are fine' and 'monk Zip' is the common code, but we cannot tell which is 'fine'. From (II), 'They are' is common with 'They are rich', so 'They, are' = 'Lit, Zip'. Combining both, 'are' = Zip and therefore 'fine' = monk. Both statements are needed: answer (3).
+
+Q 21 | ana | Sequences & Series
+Analogy: RSab : STcd :: TUvw : ____
+(1) VUxy
+(2) UVxy
+(3) VUxy
+(4) uVab
+= 2
+~ In the first pair each capital letter moves one step forward (R→S, S→T) and the small letters move to the next pair of the alphabet (ab→cd). Applying the same to TUvw: T→U, U→V, and vw→xy, giving UVxy. (Options 1 and 3 are printed identically in the paper.)
+
+Q 22 | ana | Sequences & Series
+Analogy: 4DH : 9LP :: ____ : 14NR
+(1) 9EI
+(2) 9FK
+(3) 9FJ
+(4) 9PQ
+= 3
+~ From 4DH to 9LP the number increases by 5 and each letter moves 8 places forward (D→L, H→P). The missing term must change to 14NR in the same way: 14 − 5 = 9, N − 8 = F and R − 8 = J. So the term is 9FJ.
+
+Q 23 | ana | Sequences & Series
+Analogy: U⊗W : 21⊗23 :: L⊗M : ____
+(1) 11⊗12
+(2) 13⊗11
+(3) 13⊗12
+(4) 12⊗13
+= 4
+~ Each letter is replaced by its position in the alphabet: U = 21 and W = 23, giving 21⊗23. In the same way L = 12 and M = 13, so L⊗M becomes 12⊗13. The symbol ⊗ between the letters is kept unchanged in the answer, and the order of the two letters is kept as well, so 13⊗12 is wrong.
+
+Q 24 | ana | Sequences & Series
+Analogy: 7/6 : 77/42 :: 143/56 : ____
+(1) 26/9
+(2) 247/72
+(3) 221/72
+(4) 65/18
+= 3
+~ Write the fractions as products: 7/6 = 7/(2×3), 77/42 = (7×11)/(6×7), 143/56 = (11×13)/(7×8). Numerators are products of consecutive primes 7, 11, 13, 17… and denominators are products of consecutive numbers 6×7, 7×8, 8×9. The next term is (13×17)/(8×9) = 221/72.
+
+Q 25 | ana | Sequences & Series
+Analogy: ABC : ZYX :: DEF : ____
+(1) UVW
+(2) WVU
+(3) VWU
+(4) UWV
+= 2
+~ Each letter is replaced by its opposite letter in the alphabet (A↔Z, B↔Y, C↔X). Likewise D↔W, E↔V, F↔U, so DEF becomes WVU. A quick check: the positions of a letter and its opposite always add up to 27, for example D (4) + W (23) = 27, E (5) + V (22) = 27 and F (6) + U (21) = 27.
+
+Q 26 | ana | Sequences & Series
+Analogy: BEYOND : ____ :: WOULD : TLRIA
+(1) YCWKLA
+(2) YAUJMA
+(3) YBVLKA
+(4) YDXNPA
+= 3
+~ In WOULD → TLRIA each letter moves 3 places back (W→T, O→L, U→R, L→I, D→A). Doing the same with BEYOND: B→Y, E→B, Y→V, O→L, N→K, D→A, which gives YBVLKA. Note that B moving back 3 places wraps round from the start of the alphabet to Y, just as D moves back to A.
+
+Q 27 | ana | Sequences & Series
+Analogy: LAKE5 : PEOI8 :: ____ : QIEX7
+(1) TEAM4
+(2) TAME4
+(3) MATE4
+(4) MEAT4
+= 4
+~ In LAKE5 → PEOI8 each letter moves 4 places forward (L→P, A→E, K→O, E→I) and the number increases by 3. Working backwards from QIEX7: Q→M, I→E, E→A, X→T and 7 − 3 = 4, giving MEAT4. The other choices use the same letters in a different order, which does not match the letter-by-letter shift.
+
+Q 28 | ana | Sequences & Series
+Analogy: ____ : PEQT :: JUMP : NYQT
+(1) AMPL
+(2) ALMP
+(3) LIMP
+(4) LAMP
+= 4
+~ In JUMP → NYQT each letter moves 4 places forward (J→N, U→Y, M→Q, P→T). So the missing word is PEQT with every letter moved 4 places back: P→L, E→A, Q→M, T→P, giving LAMP. The other options use the same letters in other orders, but only LAMP turns into PEQT when each letter is moved 4 places forward.
+
+Q 29 | ana | Sequences & Series
+Analogy: (8)Z : (27)Y :: (64)B : ____
+(1) 125A
+(2) 125C
+(3) 216A
+(4) 125F
+= 1
+~ The numbers are cubes of consecutive numbers: 8 = 2³, 27 = 3³. The letter moves one step back: Z → Y. So after 64 = 4³ comes 5³ = 125, and B moves one step back to A, giving 125A.
+
+Q 30 | ana | Sequences & Series
+Analogy: ____ : JUBA :: CRSY : APQW
+(1) LWDC
+(2) LXEB
+(3) LYCD
+(4) LZDA
+= 1
+~ In CRSY → APQW each letter moves 2 places back (C→A, R→P, S→Q, Y→W). The missing term moved 2 places back must give JUBA, so move each letter of JUBA 2 places forward: J→L, U→W, B→D, A→C. The answer is LWDC.
+
+Q 31 | ana | Sequences & Series
+Find the odd one out: 21/11, 31/19, 43/29, 57/41, 73/55, 91/70
+(1) 21/11
+(2) 91/70
+(3) 73/55
+(4) 31/19
+= 2
+~ Numerators 21, 31, 43, 57, 73, 91 increase by 10, 12, 14, 16, 18. Denominators 11, 19, 29, 41, 55 increase by 8, 10, 12, 14, so the next should be 55 + 16 = 71. The last fraction should be 91/71, so 91/70 is the odd one.
+
+Q 32 | ana | Sequences & Series
+Find the odd one out: 75, 57, 54, 64, 36, 87, 69, 93
+(1) 54
+(2) 36
+(3) 93
+(4) 64
+= 4
+~ All the numbers except 64 are multiples of 3 (their digit sums 12, 12, 9, 9, 15, 15, 12 are divisible by 3). The digit sum of 64 is 10, so 64 is not divisible by 3 and is the odd one out.
+
+Q 33 | ana | Sequences & Series
+Find the odd one out: 45, 75, 175, 245, 315, 605, 845
+(1) 315
+(2) 405
+(3) 75
+(4) 245
+= 1
+~ Each number is of the form p × q² with two different primes: 45 = 5×3², 75 = 3×5², 175 = 7×5², 245 = 5×7², 605 = 5×11², 845 = 5×13². But 315 = 3² × 5 × 7 has three different prime factors, so 315 is the odd one.
+
+Q 34 | ana | Sequences & Series
+Find the odd one out: 83, 31, 29, 23, 17, 19, 39, 53
+(1) 39
+(2) 53
+(3) 83
+(4) 19
+= 1
+~ All the numbers are primes except 39, which equals 3 × 13. So 39 is the odd one out. Check the others: 83, 31, 29, 23, 17, 19 and 53 have no factor other than 1 and themselves, while 39 is divisible by 3 (3 + 9 = 12).
+
+Q 35 | ana | Sequences & Series
+Find the odd one out: Mahanadi, Tapati, Sutlej, Chambal, Ghaghara, Jhelum, Indus, Aravalli
+(1) Aravalli
+(2) Ghaghara
+(3) Chambal
+(4) Tapati
+= 1
+~ Mahanadi, Tapati, Sutlej, Chambal, Ghaghara, Jhelum and Indus are all rivers of India. The Aravalli is a mountain range in north-western India, so it is the odd one out. It is not a river, even though it appears in the same list as the rivers.
+
+Q 36 | ana | Sequences & Series
+Find the missing letter: E, J, Z, X, R, ____, D, X
+(1) M
+(2) N
+(3) O
+(4) P
+= 2
+~ Take the primes 2, 3, 5, 7, 11, 13, 17, 19 and compute p² + 1: 5, 10, 26, 50, 122, 170, 290, 362. Counting round the alphabet (subtracting multiples of 26): 5 = E, 10 = J, 26 = Z, 50 − 26 = 24 = X, 122 − 104 = 18 = R, 170 − 156 = 14 = N, 290 − 286 = 4 = D, 362 − 338 = 24 = X. The missing letter is N.
+
+Q 37 | ana | Sequences & Series
+Find the missing number: 2, 5, 10, 15, 50, 45, 250, ____
+(1) 225
+(2) 135
+(3) 175
+(4) 315
+= 2
+~ Two series alternate. Odd places: 2, 10, 50, 250 (each × 5). Even places: 5, 15, 45, … (each × 3). The next even-place term is 45 × 3 = 135. Check: 5 × 3 = 15, 15 × 3 = 45, 45 × 3 = 135, while the odd-place series 2, 10, 50, 250 multiplies by 5 each time.
+
+Q 38 | ana | Sequences & Series
+Fill in the blanks in order: ICETMGU, KAG__OEW, MYIPQC__, O__KNSAA, QUM__UYC, __SOJWWE, UQ__HYUG
+(1) S, X, W, M, S, Q
+(2) R, Y, W, L, S, Q
+(3) R, X, X, L, S, Q
+(4) S, X, W, L, R, Q
+= 2
+~ Read the 7 words letter by letter in columns. 1st letters I, K, M, O, Q, S, U (+2); 2nd letters C, A, Y, W, U, S, Q (−2); 3rd letters E, G, I, K, M, O, Q (+2); 4th letters T, R, P, N, L, J, H (−2); 7th letters U, W, Y, A, C, E, G (+2). So the blanks, in order, are R (KAGROEW), Y (MYIPQCY), W (OWKNSAA), L (QUMLUYC), S (SSOJWWE) and Q (UQQHYUG).
+
+Q 39 | ana | Sequences & Series
+Find the missing number: 67, 71, 73, ____, 83, 89, 97, 101
+(1) 81
+(2) 77
+(3) 79
+(4) 76
+= 3
+~ The series lists consecutive prime numbers: 67, 71, 73, 79, 83, 89, 97, 101. The prime after 73 is 79 (75 and 77 = 7 × 11 are not prime), so the answer is 79. After 79 the list continues with the next primes 83, 89, 97 and 101, confirming the pattern.
+
+Q 40 | ana | Sequences & Series
+Find the missing number: 55, 56, 59, 68, 95, 176, ____
+(1) 249
+(2) 337
+(3) 419
+(4) 521
+= 3
+~ The differences are 1, 3, 9, 27, 81, which are powers of 3. The next difference is 243, so the next term is 176 + 243 = 419. Check: 55 + 1 = 56, 56 + 3 = 59, 59 + 9 = 68, 68 + 27 = 95, 95 + 81 = 176, 176 + 243 = 419.
+
+Q 41 | ana | Sequences & Series
+Find the missing number: 5, 6, 13, 12, 21, 24, 29, 48, ____
+(1) 64
+(2) 56
+(3) 43
+(4) 37
+= 4
+~ Two series alternate. Odd places: 5, 13, 21, 29, … increase by 8. Even places: 6, 12, 24, 48 double each time. The series has 9 terms, so the missing ninth term is in the odd places: 29 + 8 = 37. (The even series would next give 96, which is not asked.)
+
+Q 42 | ana | Sequences & Series
+Find the missing number: 123, 78, 112, 87, 101, 96, ____, 105
+(1) 90
+(2) 97
+(3) 103
+(4) 111
+= 1
+~ Two series alternate. Odd places: 123, 112, 101, … decrease by 11. Even places: 78, 87, 96, 105 increase by 9. The missing term is the seventh, an odd place: 101 − 11 = 90. The last term 105 = 96 + 9 confirms the even-place pattern.
+
+Q 43 | ana | Sequences & Series
+Fill in the blanks in order: USTRUMP, __RUMPUS, U__PUSTR, PU__TRUM, STR__MPU, RUMP__ST, MPUST__U
+(1) T, M, S, U, U, R
+(2) U, S, M, T, U, R
+(3) T, S, U, M, U, R
+(4) U, M, S, T, U, R
+= 1
+~ Each term is the cyclic letter group U-S-T-R-U-M-P started at a different point, giving TRUMPUS, UMPUSTR, PUSTRUM, STRUMPU, RUMPUST and MPUSTRU. The blanks are therefore T, M, S, U, U and R. Each new term begins one or two letters further along the same circular word.
+
+Q 44 | ana | Sequences & Series
+Find the missing number: 4, 18, 48, 100, 180, ____, 448
+(1) 196
+(2) 326
+(3) 244
+(4) 294
+= 4
+~ The n-th term is n(n + 1)²: 1×4 = 4, 2×9 = 18, 3×16 = 48, 4×25 = 100, 5×36 = 180, 6×49 = 294, 7×64 = 448. The missing term is 294. Equivalently, the terms are n³ + 2n² + n for n = 1 to 7.
+
+Q 45 | ana | Sequences & Series
+Find the missing term: 2, 3, 9/2, 27/4, ____, 243/16, 729/32
+(1) 54/6
+(2) 81/6
+(3) 45/8
+(4) 81/8
+= 4
+~ Each term is 3/2 times the previous: 2 × 3/2 = 3, 3 × 3/2 = 9/2, 9/2 × 3/2 = 27/4. The next term is 27/4 × 3/2 = 81/8, and 81/8 × 3/2 = 243/16 confirms it.
+
+Q 46 | ana | Data Analysis
+The following table depicts the trends of admissions in MBA in five colleges A to E during five years from 2020 to 2024 (College: 2020, 2021, 2022, 2023, 2024) — A: 140, 135, 150, 140, 160; B: 180, 170, 190, 210, 200; C: 120, 100, 110, 125, 140; D: 200, 210, 205, 220, 230; E: 150, 145, 160, 155, 170.
+Which of the five colleges had the highest total admissions over 5 years?
+(1) B
+(2) E
+(3) D
+(4) A
+= 3
+~ Add each row: A = 140+135+150+140+160 = 725; B = 180+170+190+210+200 = 950; C = 120+100+110+125+140 = 595; D = 200+210+205+220+230 = 1065; E = 150+145+160+155+170 = 780. College D has the highest total, 1065, followed by B with 950.
+
+Q 47 | ana | Data Analysis
+The following table depicts the trends of admissions in MBA in five colleges A to E during five years from 2020 to 2024 (College: 2020, 2021, 2022, 2023, 2024) — A: 140, 135, 150, 140, 160; B: 180, 170, 190, 210, 200; C: 120, 100, 110, 125, 140; D: 200, 210, 205, 220, 230; E: 150, 145, 160, 155, 170.
+Out of all admissions in the year 2024, the percentage of admissions in college B is
+(1) 20.12
+(2) 19.52
+(3) 23.32
+(4) 22.22
+= 4
+~ Total admissions in 2024 = 160 + 200 + 140 + 230 + 170 = 900. College B had 200 of them, so the share is 200 ÷ 900 × 100 = 22.22%. College D had the largest share in 2024, 230 of 900, but the question asks only about B.
+
+Q 48 | ana | Data Analysis
+The following table depicts the trends of admissions in MBA in five colleges A to E during five years from 2020 to 2024 (College: 2020, 2021, 2022, 2023, 2024) — A: 140, 135, 150, 140, 160; B: 180, 170, 190, 210, 200; C: 120, 100, 110, 125, 140; D: 200, 210, 205, 220, 230; E: 150, 145, 160, 155, 170.
+Which college has witnessed highest growth percentage in admissions in 2024 when compared to 2020?
+(1) B
+(2) C
+(3) D
+(4) E
+= 2
+~ Growth from 2020 to 2024: A 20/140 = 14.3%; B 20/180 = 11.1%; C 20/120 = 16.7%; D 30/200 = 15%; E 20/150 = 13.3%. College C has the highest growth, 16.7%. Note that D had the largest increase in numbers (30), but on a bigger base, so its percentage growth is lower.
+
+Q 49 | ana | Data Analysis
+The following pie-charts depict the students who play different games in two colleges A and B. Number of students in college A = 1000; in college B = 1500. College A: Cricket 10%, Football 20%, Tennis 20%, Chess 20%, Boxing (the rest, 30%). College B: Cricket 108°, Football 108°, Tennis 36°, Boxing 36°, Chess (the rest, 72°).
+Find the total number of students who play football in both colleges A and B together.
+(1) 700
+(2) 650
+(3) 600
+(4) 680
+= 2
+~ College A: 20% of 1000 = 200 play football. College B: football is 108° of 360°, i.e. 108/360 = 30% of 1500 = 450. Together 200 + 450 = 650 students. Remember that a pie-chart angle is converted to a share by dividing by 360°.
+! img/tgicet25s1-q049.png
+
+Q 50 | ana | Data Analysis
+The following pie-charts depict the students who play different games in two colleges A and B. Number of students in college A = 1000; in college B = 1500. College A: Cricket 10%, Football 20%, Tennis 20%, Chess 20%, Boxing (the rest, 30%). College B: Cricket 108°, Football 108°, Tennis 36°, Boxing 36°, Chess (the rest, 72°).
+Both the colleges put together, which is the game least played?
+(1) Tennis
+(2) Boxing
+(3) Cricket
+(4) Football
+= 1
+~ College A (1000): cricket 100, football 200, tennis 200, chess 200, boxing 300. College B (1500, 1° = 1500/360 students): cricket 450, football 450, tennis 150, boxing 150, chess 300. Totals: tennis 350, boxing 450, chess 500, cricket 550, football 650. Tennis is played least.
+! img/tgicet25s1-q049.png
+
+Q 51 | ana | Data Analysis
+The pie charts show the students who play different games in two colleges A and B (answer questions 49 to 51). Number of students in college A = 1000; number of students in college B = 1500. College A: Football 20%, Tennis 20%, Chess 20%, Cricket 10%, Boxing the rest. College B: Football 108°, Cricket 108°, Tennis 36°, Boxing 36°, Chess the rest.
+In the college B, find the difference between number of players of Football and Chess.
+! img/tgicet25s1-q049.png
+(1) 175
+(2) 180
+(3) 150
+(4) 200
+= 3
+~ In college B the angles given add up to 108 + 108 + 36 + 36 = 288°, so Chess takes 360 − 288 = 72°. Football players = 108/360 × 1500 = 450. Chess players = 72/360 × 1500 = 300. The difference is 450 − 300 = 150 students. A quicker way: the angle difference is 108 − 72 = 36°, which is one tenth of the circle, and one tenth of 1500 is 150.
+
+Q 52 | ana | Data Analysis
+U = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16} is the universal set, I = {1, 3, 5, 7, 9, 11, 13, 15}, II = {1, 4, 9, 16} and III = {2, 3, 5, 7, 11, 13}. In the Venn diagram, A = only I, B = only II, C = only III, D = I and II only, E = I and III only, F = II and III only, G = all three, H = outside all three. Based on this data, answer questions 52 to 55.
+Empty regions in the Venn diagram are
+! img/tgicet25s1-q052.png
+(1) C, G
+(2) G, F
+(3) A, C
+(4) B, C
+= 2
+~ Fill each region. I ∩ II = {1, 9}; neither 1 nor 9 is in III, so D = {1, 9} and G (all three) = ∅. II ∩ III: II has 1, 4, 9, 16 and III has none of them, so F = ∅. The other regions are A = {15}, B = {4, 16}, C = {2}, E = {3, 5, 7, 11, 13} and H = {6, 8, 10, 12, 14}. So the empty regions are G and F.
+
+Q 53 | ana | Data Analysis
+U = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16} is the universal set, I = {1, 3, 5, 7, 9, 11, 13, 15}, II = {1, 4, 9, 16} and III = {2, 3, 5, 7, 11, 13}. In the Venn diagram, A = only I, B = only II, C = only III, D = I and II only, E = I and III only, F = II and III only, G = all three, H = outside all three. Based on this data, answer questions 52 to 55.
+Which are the only regions that contain two integers?
+! img/tgicet25s1-q052.png
+(1) C, D
+(2) B, C
+(3) B
+(4) B, D
+= 4
+~ Work out each region: A = {15} (1 element), B = only II = {4, 16} (2 elements), C = only III = {2} (1 element), D = I and II but not III = {1, 9} (2 elements), E = {3, 5, 7, 11, 13} (5 elements), F and G are empty, and H = {6, 8, 10, 12, 14} (5 elements). Only B and D have exactly two integers.
+
+Q 54 | ana | Data Analysis
+U = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16} is the universal set, I = {1, 3, 5, 7, 9, 11, 13, 15}, II = {1, 4, 9, 16} and III = {2, 3, 5, 7, 11, 13}. In the Venn diagram, A = only I, B = only II, C = only III, D = I and II only, E = I and III only, F = II and III only, G = all three, H = outside all three. Based on this data, answer questions 52 to 55.
+The set representing A is
+! img/tgicet25s1-q052.png
+(1) {15}
+(2) {2, 15}
+(3) {1, 15}
+(4) Empty set
+= 1
+~ Region A holds the elements of I that are in neither II nor III. Start with I = {1, 3, 5, 7, 9, 11, 13, 15}. Remove those in II (1 and 9) and those in III (3, 5, 7, 11, 13). Only 15 is left, so A = {15}. Note that 2 is not even in I, and 1 belongs to II, so the other sets are wrong.
+
+Q 55 | ana | Data Analysis
+U = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16} is the universal set, I = {1, 3, 5, 7, 9, 11, 13, 15}, II = {1, 4, 9, 16} and III = {2, 3, 5, 7, 11, 13}. In the Venn diagram, A = only I, B = only II, C = only III, D = I and II only, E = I and III only, F = II and III only, G = all three, H = outside all three. Based on this data, answer questions 52 to 55.
+How many elements are there in region E?
+! img/tgicet25s1-q052.png
+(1) 5
+(2) 4
+(3) 3
+(4) 6
+= 1
+~ Region E is the part common to I and III but outside II. I ∩ III = {3, 5, 7, 11, 13}. None of these is in II = {1, 4, 9, 16}, so all five stay in E. Region E therefore has 5 elements.
+
+Q 56 | ana | Coding & Decoding
+Based on the table and rules below, answer questions 56 to 60. Codes: 1 = @, 0 = A, 5 = #, 2 = C, 6 = K, 3 = $, 9 = %, 7 = G, 4 = *, 8 = ©. Rules: (1) If the first digit is even and the last digit is odd, both are coded with the code of the first digit. (2) If the first digit is odd and the last digit is even, their codes are interchanged. (3) If the first and last digits are both odd, both are denoted by the code of the last digit. (4) If the first and last digits are both even, both are denoted by the code of the greatest digit.
+What is the code for 243578?
+(1) ©*$G#©
+(2) ©*$#G©
+(3) C*$#G©
+(4) C*$#GC
+= 2
+~ In 243578 the first digit 2 and the last digit 8 are both even, so rule 4 applies: both ends take the code of the greatest digit in the number, which is 8 = ©. The middle digits are coded normally: 4 = *, 3 = $, 5 = #, 7 = G. The code is © * $ # G ©, that is ©*$#G©. Option 1 swaps # and G, and options 3 and 4 use C for 2, which ignores rule 4.
+
+Q 57 | ana | Coding & Decoding
+Based on the table and rules below, answer questions 56 to 60. Codes: 1 = @, 0 = A, 5 = #, 2 = C, 6 = K, 3 = $, 9 = %, 7 = G, 4 = *, 8 = ©. Rules: (1) If the first digit is even and the last digit is odd, both are coded with the code of the first digit. (2) If the first digit is odd and the last digit is even, their codes are interchanged. (3) If the first and last digits are both odd, both are denoted by the code of the last digit. (4) If the first and last digits are both even, both are denoted by the code of the greatest digit.
+What is the code for 1245678?
+(1) @CC*#K©
+(2) GC*#KK@
+(3) @GC*K#G
+(4) ©C*#KG@
+= 4
+~ In 1245678 the first digit 1 is odd and the last digit 8 is even, so rule 2 applies: the codes of the first and last digits are swapped. Normally 1 = @ and 8 = ©, so the first place gets © and the last place gets @. The middle digits 2, 4, 5, 6, 7 become C, *, #, K, G. The code is ©C*#KG@.
+
+Q 58 | ana | Coding & Decoding
+Based on the table and rules below, answer questions 56 to 60. Codes: 1 = @, 0 = A, 5 = #, 2 = C, 6 = K, 3 = $, 9 = %, 7 = G, 4 = *, 8 = ©. Rules: (1) If the first digit is even and the last digit is odd, both are coded with the code of the first digit. (2) If the first digit is odd and the last digit is even, their codes are interchanged. (3) If the first and last digits are both odd, both are denoted by the code of the last digit. (4) If the first and last digits are both even, both are denoted by the code of the greatest digit.
+What is the code for 697845?
+(1) K%G©*K
+(2) K%G©*#
+(3) #%G©*#
+(4) #%G©*#
+= 1
+~ In 697845 the first digit 6 is even and the last digit 5 is odd, so rule 1 applies: both ends take the code of the first digit, 6 = K. The middle digits 9, 7, 8, 4 become %, G, ©, *. The code is K%G©*K. (Options 3 and 4 are printed identically in the official paper; neither is correct.)
+
+Q 59 | ana | Coding & Decoding
+Based on the table and rules below, answer questions 56 to 60. Codes: 1 = @, 0 = A, 5 = #, 2 = C, 6 = K, 3 = $, 9 = %, 7 = G, 4 = *, 8 = ©. Rules: (1) If the first digit is even and the last digit is odd, both are coded with the code of the first digit. (2) If the first digit is odd and the last digit is even, their codes are interchanged. (3) If the first and last digits are both odd, both are denoted by the code of the last digit. (4) If the first and last digits are both even, both are denoted by the code of the greatest digit.
+What is the code for 987366?
+(1) %©G$KK
+(2) K©G$K%
+(3) %©G$K%
+(4) K©G$KK
+= 2
+~ In 987366 the first digit 9 is odd and the last digit 6 is even, so rule 2 applies and their codes are interchanged. Normally 9 = % and 6 = K, so the first place gets K and the last place gets %. The middle digits 8, 7, 3, 6 become ©, G, $, K. The code is K©G$K%.
+
+Q 60 | ana | Coding & Decoding
+Based on the table and rules below, answer questions 56 to 60. Codes: 1 = @, 0 = A, 5 = #, 2 = C, 6 = K, 3 = $, 9 = %, 7 = G, 4 = *, 8 = ©. Rules: (1) If the first digit is even and the last digit is odd, both are coded with the code of the first digit. (2) If the first digit is odd and the last digit is even, their codes are interchanged. (3) If the first and last digits are both odd, both are denoted by the code of the last digit. (4) If the first and last digits are both even, both are denoted by the code of the greatest digit.
+What is the code for 928657?
+(1) %C©K#G
+(2) %C©K#%
+(3) GC©K#G
+(4) GC©K#%
+= 3
+~ In 928657 the first digit 9 and the last digit 7 are both odd, so rule 3 applies: both ends take the code of the last digit, 7 = G. The middle digits 2, 8, 6, 5 become C, ©, K, #. The code is GC©K#G.
+
+Q 61 | ana | Coding & Decoding
+In a certain code PROBLEM is coded as KILYOVN, then SOLUTION is coded as
+(1) HLOFGRLM
+(2) MHOFGSHN
+(3) MKOEGRKS
+(4) HMOFGSMN
+= 1
+~ Each letter is replaced by its opposite letter in the alphabet (A↔Z, B↔Y, …), so the two positions always add up to 27: P(16)↔K(11), R(18)↔I(9), O(15)↔L(12), B(2)↔Y(25), L↔O, E↔V, M↔N. For SOLUTION: S↔H, O↔L, L↔O, U↔F, T↔G, I↔R, O↔L, N↔M. The code is HLOFGRLM.
+
+Q 62 | ana | Coding & Decoding
+In a certain code the word NICE is coded as PLGJ and the word HAND is coded as JDRI. In the same code the word SWIM is coded as
+(1) UGLO
+(2) UANQ
+(3) UZMR
+(4) UYOP
+= 3
+~ The letters are moved forward by 2, 3, 4 and 5 places in turn. NICE: N+2 = P, I+3 = L, C+4 = G, E+5 = J. HAND: H+2 = J, A+3 = D, N+4 = R, D+5 = I, which confirms the rule. SWIM: S+2 = U, W+3 = Z, I+4 = M, M+5 = R, giving UZMR.
+
+Q 63 | ana | Coding & Decoding
+In a certain code DOG is coded as 420 and CAT is coded as 60. Then in the same code FLY is coded as
+(1) 1800
+(2) 900
+(3) 450
+(4) 360
+= 1
+~ The code is the product of the alphabet positions of the letters. DOG: D = 4, O = 15, G = 7, and 4 × 15 × 7 = 420. CAT: 3 × 1 × 20 = 60. FLY: F = 6, L = 12, Y = 25, so 6 × 12 × 25 = 1800.
+
+Q 64 | ana | Coding & Decoding
+In a certain code PRIME is coded as NFIOQ, and MANGO is coded as HPNLZ, then in the same code the word GRAPE is coded as
+(1) QFAHS
+(2) QFAFQ
+(3) ODAFQ
+(4) ODAHS
+= 2
+~ The middle letter stays. Letters 1 and 4 swap, and so do letters 2 and 5; the letters moved to the front go one step forward and those moved to the back go one step back. PRIME: M+1 = N, E+1 = F, I, P−1 = O, R−1 = Q → NFIOQ. MANGO: G+1 = H, O+1 = P, N, M−1 = L, A−1 = Z → HPNLZ. GRAPE: P+1 = Q, E+1 = F, A, G−1 = F, R−1 = Q → QFAFQ.
+
+Q 65 | ana | Coding & Decoding
+In a certain code PYTHAGORUS is coded as OZSGBHPQVT, then which word is coded as CJQJDGKFS?
+(1) DIRICHLET
+(2) BHASKARAN
+(3) ALEXANDER
+(4) CATHERINE
+= 1
+~ In PYTHAGORUS → OZSGBHPQVT every letter moves exactly one step, either back or forward (P→O, Y→Z, T→S, H→G, A→B, …). So each letter of CJQJDGKFS must sit one step from the letter of the hidden word. DIRICHLET fits: D→C, I→J, R→Q, I→J, C→D, H→G, L→K, E→F, T→S. The others fail at once: BHASKARAN has H→J (two steps), ALEXANDER has A→C, CATHERINE has C→C.
+
+Q 66 | ana | Date, Time & Arrangement Problems
+If today is Friday, then 214th day from today falls on which day?
+(1) Wednesday
+(2) Monday
+(3) Tuesday
+(4) Sunday
+= 3
+~ Days repeat every 7. 214 ÷ 7 = 30 weeks with remainder 4 (since 7 × 30 = 210). So the 214th day from today falls 4 days after Friday: Saturday, Sunday, Monday, Tuesday. The answer is Tuesday.
+
+Q 67 | ana | Date, Time & Arrangement Problems
+What is the least time required after 4 o'clock for the hours hand and the minutes hand of a clock to be 54° apart?
+(1) 11 minutes
+(2) 10 minutes
+(3) 13 minutes
+(4) 12 minutes
+= 4
+~ At 4 o'clock the minute hand is 120° behind the hour hand. The minute hand gains 6 − 0.5 = 5.5° per minute on the hour hand. To be 54° apart for the first time, the gap must shrink from 120° to 54°, a gain of 66°. Time = 66 ÷ 5.5 = 12 minutes.
+
+Q 68 | ana | Date, Time & Arrangement Problems
+At what time between 6 hours and 7 hours will the two hands in a clock be at right angle for the second time?
+(1) 6 hours 16 4/11 minutes
+(2) 6 hours 44 6/11 minutes
+(3) 6 hours 41 9/11 minutes
+(4) 6 hours 49 1/11 minutes
+= 4
+~ At 6:00 the hands are 180° apart and the minute hand gains 5.5° per minute. The first right angle comes when the gap falls to 90°: 90 ÷ 5.5 = 16 4/11 minutes. The second comes after the minute hand has passed the hour hand and is 90° ahead, i.e. a gain of 180 + 90 = 270°: 270 ÷ 5.5 = 540/11 = 49 1/11 minutes. So the time is 6 hours 49 1/11 minutes.
+
+Q 69 | ana | Date, Time & Arrangement Problems
+Ramana is a son of Murthy's father's sister and Lakshmi is the paternal grand mother of Murthy. Then Ramana is related to Laxmi as
+(1) Son
+(2) Nephew
+(3) Father
+(4) Grandson
+= 4
+~ Lakshmi is Murthy's paternal grandmother, so she is the mother of Murthy's father. Murthy's father's sister is therefore also Lakshmi's daughter. Ramana is the son of that daughter, so Ramana is Lakshmi's daughter's son, i.e. her grandson.
+
+Q 70 | ana | Date, Time & Arrangement Problems
+At Vijayawada bus station a board says there is a bus to Hyderabad for every 45 minutes. An announcement says "a bus to Hyderabad has left 13 minutes ago and the next bus to Hyderabad is at 5.18 pm." Then the time at which the announcement came is
+(1) 4.20 pm
+(2) 4.33 pm
+(3) 4.46 pm
+(4) 4.51 pm
+= 3
+~ Buses run every 45 minutes, so the bus before the 5.18 pm bus left at 5.18 − 0.45 = 4.33 pm. The announcement says that bus left 13 minutes ago, so the announcement was made at 4.33 + 0.13 = 4.46 pm. Check: from 4.46 pm the next bus at 5.18 pm is 32 minutes away, and 13 + 32 = 45.
+
+Q 71 | ana | Date, Time & Arrangement Problems
+Sunil arrived at a place on Friday and came to know that he was three days earlier than the scheduled day of meeting. Had he reached there on the following Sunday, he would have been early/late by
+(1) One day earlier
+(2) One day late
+(3) Two days earlier
+(4) Two days late
+= 1
+~ Arriving on Friday was three days early, so the meeting is three days after Friday, on Monday. If he had come on the following Sunday, he would still be one day before Monday, so he would have been one day early.
+
+Q 72 | ana | Date, Time & Arrangement Problems
+Six persons A, B, C, D, E and F sat for a meeting around a round table facing the centre. C is the immediate left of E, F is between B and C, D is between A and E and A is to the immediate left of B. Who is sitting between F and E?
+(1) A
+(2) B
+(3) C
+(4) D
+= 3
+~ For people facing the centre, a person's left is the next seat clockwise. A is to B's immediate left, so clockwise we have B, A. D is between A and E, giving B, A, D, E. C is to E's immediate left, giving B, A, D, E, C. The last seat, between C and B, goes to F, which matches "F is between B and C". So the order is F, C, E going round, and C sits between F and E.
+
+Q 73 | ana | Date, Time & Arrangement Problems
+If ⊠, ⊖, ⊗, ⊕ respectively denote +, ÷, −, ×, then [(16 ⊗ 4) ⊖ (8 ⊗ 4)] / [(4 ⊕ 8) ⊗ (2 ⊕ 16) ⊠ 2] =
+(1) −3/2
+(2) −3/4
+(3) 3/4
+(4) 3/2
+= 4
+~ Replace the symbols: ⊠ = +, ⊖ = ÷, ⊗ = −, ⊕ = ×. Numerator: (16 − 4) ÷ (8 − 4) = 12 ÷ 4 = 3. Denominator: (4 × 8) − (2 × 16) + 2 = 32 − 32 + 2 = 2. The value is 3/2.
+
+Q 74 | ana | Date, Time & Arrangement Problems
+If a α b = (a + 2b)/3, a γ b = (2a + b)/2 and a β b = (a + b)/2, then (2 α (3 γ 1)) β 4 =
+(1) 7/3
+(2) 7
+(3) 7/2
+(4) 14
+= 3
+~ Work from the inside out. 3 γ 1 = (2×3 + 1)/2 = 7/2. Then 2 α (7/2) = (2 + 2 × 7/2)/3 = (2 + 7)/3 = 3. Finally 3 β 4 = (3 + 4)/2 = 7/2.
+
+Q 75 | ana | Date, Time & Arrangement Problems
+If a * b = 2a + b, a ⊕ b = (a + b)/2 and a # b = 2(a + b), then [{(1 * 1) ⊕ 1} ⊕ 1] # 1 =
+(1) 2
+(2) 5
+(3) 3
+(4) 4
+= 2
+~ Work from the innermost bracket. 1 * 1 = 2×1 + 1 = 3. Then 3 ⊕ 1 = (3 + 1)/2 = 2. Next 2 ⊕ 1 = (2 + 1)/2 = 3/2. Finally (3/2) # 1 = 2(3/2 + 1) = 2 × 5/2 = 5.
+
+Q 76 | mat | Arithmetical Ability
+If 2^(mⁿ²) = (2ᵐ)ⁿ², then m in terms of n is
+(1) n^((n² − 1)/2)
+(2) n^(2/(n² − 1))
+(3) n^(1/(n² − 1))
+(4) n^(n²/2 − 1)
+= 2
+~ The right side is (2ᵐ)ⁿ² = 2^(m·n²). The bases are equal, so the exponents are equal: m^(n²) = m·n². Divide by m: m^(n² − 1) = n². Raise both sides to the power 1/(n² − 1): m = (n²)^(1/(n² − 1)) = n^(2/(n² − 1)).
+
+Q 77 | mat | Arithmetical Ability
+If x ≥ 0 and x is an integer, then 2³ˣ + 2³ˣ⁺² + 2³ˣ⁺³ is always divisible by the integer
+(1) 17
+(2) 11
+(3) 13
+(4) 7
+= 3
+~ Take 2³ˣ common: 2³ˣ + 2³ˣ⁺² + 2³ˣ⁺³ = 2³ˣ(1 + 2² + 2³) = 2³ˣ(1 + 4 + 8) = 13 × 2³ˣ. Since x is a non-negative integer, 2³ˣ is a whole number, so the expression is always a multiple of 13. Check with x = 0: 1 + 4 + 8 = 13.
+
+Q 78 | mat | Arithmetical Ability
+Rs. 4000 is divided among P, Q and R, so that P gets as much as Q and R together get and Q gets Rs. 1000 more than R. Then R's share, in rupees, is
+(1) 1000
+(2) 500
+(3) 2500
+(4) 1500
+= 2
+~ P = Q + R and P + Q + R = 4000, so P = 2000 and Q + R = 2000. Also Q − R = 1000. Adding the two equations gives 2Q = 3000, so Q = 1500 and R = 2000 − 1500 = Rs. 500.
+
+Q 79 | mat | Arithmetical Ability
+70 litres of mixture contains milk and water in the ratio 4 : 1. How much water (in litres) must be added to this mixture so as to have milk and water in the ratio 2 : 1?
+(1) 21
+(2) 7
+(3) 12
+(4) 14
+= 4
+~ Milk = 4/5 × 70 = 56 litres and water = 14 litres. For milk : water = 2 : 1 with the same 56 litres of milk, water must be 56 ÷ 2 = 28 litres. So 28 − 14 = 14 litres of water must be added.
+
+Q 80 | mat | Arithmetical Ability
+2/√(10 + 2√21) − 1/√(12 − 2√35) + 1/√(8 − 2√15) =
+(1) 0
+(2) √3
+(3) √5
+(4) √7
+= 1
+~ Write each root as a perfect square: 10 + 2√21 = (√7 + √3)², 12 − 2√35 = (√7 − √5)², 8 − 2√15 = (√5 − √3)². Rationalise: 2/(√7 + √3) = 2(√7 − √3)/4 = (√7 − √3)/2; 1/(√7 − √5) = (√7 + √5)/2; 1/(√5 − √3) = (√5 + √3)/2. The sum is [(√7 − √3) − (√7 + √5) + (√5 + √3)]/2 = 0.
+
+Q 81 | mat | Arithmetical Ability
+⁴√(49 + 20√6) =
+(1) 2 + √3
+(2) √2 + √3
+(3) √2 + 3
+(4) √2 − √3
+= 2
+~ First, 49 + 20√6 = 25 + 24 + 2·5·2√6 = (5 + 2√6)², so its square root is 5 + 2√6. Next, 5 + 2√6 = 2 + 3 + 2√2·√3 = (√2 + √3)², so its square root is √2 + √3. Hence the fourth root of 49 + 20√6 is √2 + √3.
+
+Q 82 | mat | Arithmetical Ability
+For what values of x and y, the 6 digit number 7x342y is divisible by 88?
+(1) x = 4; y = 6
+(2) x = 6; y = 8
+(3) x = 4; y = 4
+(4) x = 8; y = 4
+= 3
+~ 88 = 8 × 11, so the number must pass both tests. Divisible by 8: the last three digits 42y must be a multiple of 8; 424 = 8 × 53 works, so y = 4. Divisible by 11: (sum of digits in odd places) − (sum in even places) = (7 + 3 + 2) − (x + 4 + 4) = 4 − x must be 0 or a multiple of 11, so x = 4. The number is 743424 = 88 × 8448.
+
+Q 83 | mat | Arithmetical Ability
+What is the least value of x for which the number 73x421 is divisible by 9?
+(1) 5
+(2) 4
+(3) 3
+(4) 1
+= 4
+~ A number is divisible by 9 when the sum of its digits is a multiple of 9. Here 7 + 3 + x + 4 + 2 + 1 = 17 + x. The smallest multiple of 9 that is at least 17 is 18, so x = 1. (The next choice would be x = 10, which is not a digit.)
+
+Q 84 | mat | Arithmetical Ability
+The least common multiple of two prime numbers a and b is 319 (a < b). Then 5a − 8b =
+(1) −177
+(2) 69
+(3) −109
+(4) 57
+= 1
+~ The LCM of two different primes is their product, so a × b = 319. Factorising, 319 = 11 × 29, and since a < b, a = 11 and b = 29. Then 5a − 8b = 55 − 232 = −177.
+
+Q 85 | mat | Arithmetical Ability
+A rectangular floor of dimensions 4.96 m × 1.86 m is to be paved with square tiles of side x cm each. Then the greatest value of x is
+(1) 93
+(2) 51
+(3) 62
+(4) 31
+= 3
+~ The tile side must divide both lengths exactly, so the largest tile has side equal to the HCF of 496 cm and 186 cm. By division: 496 = 2 × 186 + 124, 186 = 1 × 124 + 62, 124 = 2 × 62. So the HCF is 62, and the greatest tile side is 62 cm (8 × 3 tiles).
+
+Q 86 | mat | Arithmetical Ability
+The rational number represented by the recurring decimal 0.57̄ (only 7 recurring) is
+(1) 23/43
+(2) 25/43
+(3) 26/45
+(4) 27/44
+= 3
+~ Let x = 0.5777… Then 100x = 57.777… and 10x = 5.777… Subtracting, 90x = 52, so x = 52/90 = 26/45. Shortcut for a mixed recurring decimal: (whole digits − non-recurring digits)/(one 9 per recurring digit, one 0 per non-recurring digit) = (57 − 5)/90. Check: 26 ÷ 45 = 0.5777…
+
+Q 87 | mat | Arithmetical Ability
+What is the least positive rational number to be added to 3 2/3 + 6 7/12 + 4 1/4 + 7 1/12 to make it an integer?
+(1) 11/12
+(2) 7/12
+(3) 5/12
+(4) 3/11
+= 3
+~ Whole parts: 3 + 6 + 4 + 7 = 20. Fraction parts over 12: 8/12 + 7/12 + 3/12 + 1/12 = 19/12 = 1 7/12. The total is 21 7/12. To reach the next integer, 22, we must add 5/12.
+
+Q 88 | mat | Arithmetical Ability
+The ascending order of the fractions a = 5/7; b = 13/16; c = 3/5; d = 97/104 is
+(1) a, b, c, d
+(2) b, c, d, a
+(3) c, d, b, a
+(4) d, b, a, c
+= 4
+~ In decimals: a = 5/7 ≈ 0.714, b = 13/16 = 0.8125, c = 3/5 = 0.6, d = 97/104 ≈ 0.933. TGCHE's key marks d, b, a, c. Note politely that this is actually the descending order (largest to smallest); the true ascending order c, a, b, d is not among the options, so the key has taken the reverse order.
+
+Q 89 | mat | Arithmetical Ability
+The smallest number among 7^(2/3), 5^(3/2), 135^(1/2), 59^(1/3) is
+(1) 5^(3/2)
+(2) 7^(2/3)
+(3) 59^(1/3)
+(4) 135^(1/2)
+= 2
+~ Compare cube roots and square roots: 7^(2/3) = ∛49 and 59^(1/3) = ∛59, so 7^(2/3) < 59^(1/3) (both about 3.7–3.9). 5^(3/2) = √125 ≈ 11.2 and 135^(1/2) ≈ 11.6 are much bigger. So the smallest is 7^(2/3) = ∛49 ≈ 3.66.
+
+Q 90 | mat | Arithmetical Ability
+The radius of a circle is increased by 20%. Find the percentage increase in the area of the circle.
+(1) 48
+(2) 25
+(3) 20
+(4) 44
+= 4
+~ Area is proportional to r². If r becomes 1.2r, the area becomes (1.2)² = 1.44 times the old area. The increase is 1.44 − 1 = 0.44, i.e. 44%. Formula: 20 + 20 + (20 × 20)/100 = 44%.
+
+Q 91 | mat | Arithmetical Ability
+Three persons P, Q and R whose salaries together amounts to Rs. 28800, spend 75%, 85% and 80% of their salaries respectively. If the savings of P, Q and R are in the ratio 20 : 9 : 8, then salary of Q (in rupees) is
+(1) 10600
+(2) 9800
+(3) 9400
+(4) 9600
+= 4
+~ They save 25%, 15% and 20% of their salaries. So 0.25P : 0.15Q : 0.20R = 20 : 9 : 8, giving P = 80k, Q = 60k, R = 40k. Total = 180k = 28800, so k = 160. Q's salary = 60 × 160 = Rs. 9600.
+
+Q 92 | mat | Arithmetical Ability
+A shop keeper fixes the marked price of an article 15% more than the cost price. He sold 75% of the articles at marked price and the remaining 25% at a discount of 20% on the marked price. Then the percentage of his total profit is
+(1) 9
+(2) 9.25
+(3) 9.50
+(4) 9.75
+= 2
+~ Take 100 articles costing Rs. 100 each (cost Rs. 10000). Marked price = Rs. 115. 75 articles at 115 give Rs. 8625. The other 25 sell at 115 × 0.8 = Rs. 92, giving Rs. 2300. Total sales = Rs. 10925, so profit = Rs. 925 on Rs. 10000, i.e. 9.25%.
+
+Q 93 | mat | Arithmetical Ability
+A merchant sells his goods 15% less than the cost price. But he deceptively uses 800 gm weight instead of 1 kg while weighing the goods. Then the loss/profit percent is
+(1) 5 1/2% loss
+(2) 6% profit
+(3) 6 1/4% profit
+(4) 6 3/4% loss
+= 3
+~ Let the cost be Rs. 100 per kg. He charges 15% less, i.e. Rs. 85 for "1 kg", but actually gives only 800 g, which cost him Rs. 80. Profit = 85 − 80 = Rs. 5 on Rs. 80, which is 5/80 × 100 = 6.25% = 6 1/4% profit.
+
+Q 94 | mat | Arithmetical Ability
+Three persons X, Y and Z started a business and Y left after 6 months. Z left after 8 months. If at the end of the year profits of X, Y, Z were shared in the ratio 1/6 : 1/4 : 1/3, then the ratio of the investments of X, Y and Z is
+(1) 1 : 2 : 3
+(2) 1 : 3 : 3
+(3) 2 : 5 : 4
+(4) 1 : 4 : 5
+= 2
+~ Profit ratio 1/6 : 1/4 : 1/3 = 2 : 3 : 4 (multiply by 12). Profit share = investment × months, and the months are 12, 6 and 8. So investments are 2/12 : 3/6 : 4/8 = 1/6 : 1/2 : 1/2 = 1 : 3 : 3.
+
+Q 95 | mat | Arithmetical Ability
+A sum of Rs. 58500 is divided among three persons P, Q and R in such a way that the ratio of the share of P and that of Q and R together is 1 : 2 and the ratio of the share of Q and that of P and R together is 3 : 10. Then the share of Q in rupees is
+(1) 27000
+(2) 19750
+(3) 13500
+(4) 11600
+= 3
+~ Q : (P + R) = 3 : 10, so Q gets 3 parts out of 3 + 10 = 13 parts of the total. Q = 3/13 × 58500 = 3 × 4500 = Rs. 13500. (For completeness, P = 1/3 × 58500 = 19500 and R = 58500 − 19500 − 13500 = 25500.)
+
+Q 96 | mat | Arithmetical Ability
+Two pipes X and Y can fill an empty tank in 4 hours and 6 hours respectively. They are opened alternatively, starting with X for 15 minutes each. How much time is taken to fill the tank?
+(1) 4 hours 18 minutes
+(2) 4 hours 48 minutes
+(3) 4 hours 36 minutes
+(4) 4 hours 28 minutes
+= 2
+~ TGCHE's key gives 4 hours 48 minutes. This comes from the shortcut: together X and Y fill 1/4 + 1/6 = 5/12 per hour, i.e. 2.4 hours; working alternately each runs half the time, so 2 × 2.4 = 4.8 hours = 4 h 48 min. Note politely that an exact count gives 4 h 45 min: each 30-minute X-then-Y round fills 1/16 + 1/24 = 5/48, nine rounds (4 h 30 min) fill 45/48, and X's next 15 minutes fill the last 3/48.
+
+Q 97 | mat | Arithmetical Ability
+Pipe A can fill an empty tank in 8 hours and B can fill it in 12 hours. But due to a leak at the bottom, they together take 1 hour 12 minutes extra to fill the tank. The time in hours in which the leak alone can empty the full tank is
+(1) 20
+(2) 21
+(3) 22
+(4) 24
+= 4
+~ Together A and B fill 1/8 + 1/12 = 5/24 per hour, so they need 24/5 = 4.8 hours. With the leak they take 4.8 + 1.2 = 6 hours, so the net rate is 1/6 = 4/24. The leak empties 5/24 − 4/24 = 1/24 per hour, so alone it empties the full tank in 24 hours.
+
+Q 98 | mat | Arithmetical Ability
+A train T₁ runs at a speed of 80 kmph. Another train T₂ runs at a speed of 100 kmph. T₁ starts at 7 am from a station and T₂ starts from the same station at 9 am. At what distance (in kms) from the starting point do they meet each other?
+(1) 600
+(2) 700
+(3) 800
+(4) 850
+= 3
+~ By 9 am T₁ has gone 2 × 80 = 160 km. T₂ gains 100 − 80 = 20 km every hour, so it catches up in 160 ÷ 20 = 8 hours. In 8 hours T₂ covers 8 × 100 = 800 km, so they meet 800 km from the station (T₁: 10 h × 80 = 800 km, which agrees).
+
+Q 99 | mat | Arithmetical Ability
+How much time (in seconds) does a train 110 m long travelling at 70 kmph take to cross another train 240 m long standing on a parallel track?
+(1) 20
+(2) 18
+(3) 17
+(4) 16
+= 2
+~ To cross a standing train the moving train must cover both lengths: 110 + 240 = 350 m. Speed = 70 × 5/18 = 175/9 m/s. Time = 350 ÷ (175/9) = 350 × 9/175 = 18 seconds.
+
+Q 100 | mat | Arithmetical Ability
+Two persons A and B can complete a piece of work in 24 days, B and C can complete the same work in 30 days. If A works twice as much as C, then in how many days B alone can complete that work?
+(1) 36
+(2) 39
+(3) 40
+(4) 42
+= 3
+~ Daily work: A + B = 1/24 and B + C = 1/30. Subtracting, A − C = 1/24 − 1/30 = 1/120. With A = 2C this gives C = 1/120 and A = 1/60. Then B = 1/24 − 1/60 = (5 − 2)/120 = 1/40, so B alone takes 40 days.
+
+Q 101 | mat | Arithmetical Ability
+6 women can make 12 toys in 4 days, working 6 hours per day. In how many days 8 women can make 24 toys working 4 hours per day?
+(1) 15
+(2) 9
+(3) 8
+(4) 12
+= 2
+~ Find the work needed per toy in woman-hours. 6 women × 4 days × 6 hours = 144 woman-hours make 12 toys, so one toy needs 12 woman-hours. 24 toys need 24 × 12 = 288 woman-hours. 8 women working 4 hours a day give 8 × 4 = 32 woman-hours per day. Days needed = 288 ÷ 32 = 9 days.
+
+Q 102 | mat | Arithmetical Ability
+If the area of a trapezium whose lengths of parallel sides differ by 4 cm and whose height is 8 cm is 112 cm², then the length of the larger side of the parallel sides, in cm, is
+(1) 16
+(2) 24
+(3) 28
+(4) 12
+= 1
+~ Let the shorter parallel side be a cm, so the longer one is a + 4 cm. Area of a trapezium = ½ × (sum of parallel sides) × height, so ½ × (2a + 4) × 8 = 112. This gives 4(2a + 4) = 112, so 2a + 4 = 28 and a = 12. The larger parallel side is 12 + 4 = 16 cm.
+
+Q 103 | mat | Arithmetical Ability
+The area (in sq.m.) of a rectangular plot whose perimeter is 18 m., and diagonal is 5 m. is
+(1) 30
+(2) 28
+(3) 26
+(4) 24
+= 2
+~ Let the sides be l and b. Perimeter 18 gives l + b = 9, and the diagonal gives l² + b² = 25. Using (l + b)² = l² + b² + 2lb: 81 = 25 + 2lb, so 2lb = 56 and the area lb = 28 sq.m, which is TGCHE's answer. Strictly, no real rectangle has these measurements (two numbers with sum 9 and product 28 are not real, since 9² < 4 × 28), but the intended identity-based answer is 28.
+
+Q 104 | mat | Arithmetical Ability
+A wall of dimensions 16m × 6m × 20 cm is to be built using bricks each of dimensions 30 cm × 20 cm × 5 cm. The number of bricks required is
+(1) 1600
+(2) 3200
+(3) 6400
+(4) 4800
+= 3
+~ Convert everything to centimetres. Volume of the wall = 1600 × 600 × 20 = 1,92,00,000 cm³. Volume of one brick = 30 × 20 × 5 = 3000 cm³. Number of bricks = 1,92,00,000 ÷ 3000 = 6400. Always convert all measurements to the same unit before dividing volumes.
+
+Q 105 | mat | Arithmetical Ability
+The circumference of the base of a cylinder is 24π cm. If the height of the cylinder is equal to the diameter of the base of the cylinder, then its volume (in cu.cm.) is
+(1) 1728π
+(2) 1828π
+(3) 2456π
+(4) 3456π
+= 4
+~ Circumference 2πr = 24π gives r = 12 cm, so the diameter and hence the height is 24 cm. Volume = πr²h = π × 144 × 24 = 3456π cu.cm. (Option 1, 1728π, is what you get by wrongly taking the height as 12 cm, the radius, instead of the diameter.)
+
+Q 106 | mat | Arithmetical Ability
+A room is in the shape of a cuboid. Its length is twice its breadth and its height is 11 meters. If the area of its four walls is 660 m² and square tile of side of length 2 meters costs Rs.450, then the cost of tiling its floor area (in rupees) is
+(1) 22500
+(2) 20000
+(3) 45000
+(4) 90000
+= 1
+~ Let the breadth be b, so the length is 2b. Area of four walls = 2(l + b)h = 2(3b)(11) = 66b = 660, so b = 10 m and l = 20 m. Floor area = 20 × 10 = 200 m². Each tile covers 2 × 2 = 4 m², so 200 ÷ 4 = 50 tiles are needed. Cost = 50 × 450 = Rs. 22,500.
+
+Q 107 | mat | Arithmetical Ability
+The length and breadth of a rectangular field are in the ratio 7:5. The length is reduced by 2 meters and breadth is increased by 3 meters as a result, the area is increased by 60 sq.meters. Then the cost of fencing around the field in new dimensions at the rate of Rs.400/- per meter (in rupees) is
+(1) 56400
+(2) 58400
+(3) 54600
+(4) 52400
+= 2
+~ Let the length be 7x and breadth 5x. New area (7x − 2)(5x + 3) = 35x² + 60. Expanding: 35x² + 21x − 10x − 6 = 35x² + 60, so 11x = 66 and x = 6. Original sides 42 m and 30 m; new sides 40 m and 33 m. New perimeter = 2(40 + 33) = 146 m. Cost = 146 × 400 = Rs. 58,400.
+
+Q 108 | mat | Arithmetical Ability
+If the length of the side of a rhombus is 20 cm and the length of its shorter diagonal is 24 cm, then the area of the rhombus (in cm²), is
+(1) 192
+(2) 96
+(3) 288
+(4) 384
+= 4
+~ The diagonals of a rhombus bisect each other at right angles. Half the shorter diagonal is 12 cm, so half the longer diagonal is √(20² − 12²) = √256 = 16 cm, making the longer diagonal 32 cm. Area = ½ × d₁ × d₂ = ½ × 24 × 32 = 384 cm².
+
+Q 109 | mat | Arithmetical Ability
+Let m, n be any two positive integers. If m * n is the remainder obtained when m²n is divided by 23, then 7 * 3 =
+(1) 7
+(2) 9
+(3) 13
+(4) 16
+= 2
+~ By the definition, 7 * 3 is the remainder when 7² × 3 = 49 × 3 = 147 is divided by 23. Since 23 × 6 = 138, the remainder is 147 − 138 = 9. The * here is just a made-up operation, so apply its rule exactly as defined.
+
+Q 110 | mat | Arithmetical Ability
+The average of the numbers a₁, a₂, a₃, a₄, a₅ which are remainders of 6², 7², 8², 9², 10² respectively when each one is divided by 18 is
+(1) 8.4
+(2) 8.2
+(3) 8
+(4) 7.8
+= 1
+~ Divide each square by 18: 36 leaves 0, 49 leaves 13, 64 leaves 10 (64 − 54), 81 leaves 9 (81 − 72) and 100 leaves 10 (100 − 90). The sum of the remainders is 0 + 13 + 10 + 9 + 10 = 42, and their average is 42 ÷ 5 = 8.4.
+
+Q 111 | mat | Algebraical & Geometrical Ability
+If A = {3k : k ∈ ℕ, 1 ≤ k ≤ 200} and B = {6k : k ∈ ℕ, 1 ≤ k ≤ 100}. Then the number of elements in A − B is
+(1) 100
+(2) 150
+(3) 200
+(4) 0
+= 1
+~ A is the set of multiples of 3 from 3 to 600, so it has 200 elements. B is the set of multiples of 6 from 6 to 600, which has 100 elements, and every multiple of 6 is also a multiple of 3, so B ⊂ A. Hence n(A − B) = n(A) − n(B) = 200 − 100 = 100 (the odd multiples of 3).
+
+Q 112 | mat | Algebraical & Geometrical Ability
+For non empty sets A, B and C, which of the following statements are true?
+(a) A − B = A − (A ∩ B)
+(b) A − (B ∪ C) = (A − B) ∪ (A − C)
+(c) A = (A ∩ B) ∪ (A − B)
+(1) (a), (b)
+(2) (a), (c)
+(3) (b), (c)
+(4) (c)
+= 2
+~ (a) is true: removing B from A removes exactly the part of A that lies in B, i.e. A ∩ B. (c) is true: every element of A is either in B (so in A ∩ B) or not in B (so in A − B). (b) is false: by De Morgan's law, A − (B ∪ C) = (A − B) ∩ (A − C), an intersection, not a union. So (a) and (c) are true.
+
+Q 113 | mat | Algebraical & Geometrical Ability
+(2x² − x)² − 4(2x² − x) + 3 =
+(1) (2x + 3)(2x + 1)(x − 1)(x + 1)
+(2) (2x − 3)(2x − 1)(x − 1)(x + 1)
+(3) (2x − 3)(2x + 1)(x − 1)(x + 1)
+(4) (x − 3)(x + 1)(2x − 1)(x + 3)
+= 3
+~ Put y = 2x² − x. The expression becomes y² − 4y + 3 = (y − 1)(y − 3). Now 2x² − x − 1 = (2x + 1)(x − 1) and 2x² − x − 3 = (2x − 3)(x + 1). So the expression equals (2x − 3)(2x + 1)(x − 1)(x + 1).
+
+Q 114 | mat | Algebraical & Geometrical Ability
+If α, β are the zeroes of the polynomial x² − 7x + k such that α − β = 9, then the polynomial for which k is a zero among the following is
+(1) 2x² + 6x − 40
+(2) x² + 11x + 24
+(3) 3x² + 41x + 138
+(4) 4x² + 33x + 18
+= 2
+~ The sum of zeroes is α + β = 7 and we are told α − β = 9. Adding gives α = 8 and so β = −1. Then k = αβ = −8. Check the options at x = −8: x² + 11x + 24 = 64 − 88 + 24 = 0, so −8 is a zero of option (2). (Indeed x² + 11x + 24 = (x + 8)(x + 3).)
+
+Q 115 | mat | Algebraical & Geometrical Ability
+If the polynomial 3x⁴ + 5x³ + 6x² + ax + b is divisible by x² − 3x + 2, then the sum of the digits of the number b − a is equal to
+(1) 11
+(2) 24
+(3) 32
+(4) 182
+= 1
+~ x² − 3x + 2 = (x − 1)(x − 2), so f(1) = 0 and f(2) = 0. f(1) = 3 + 5 + 6 + a + b = 0 gives a + b = −14. f(2) = 48 + 40 + 24 + 2a + b = 0 gives 2a + b = −112. Subtracting, a = −98 and b = 84. Then b − a = 84 + 98 = 182, whose digit sum is 1 + 8 + 2 = 11.
+
+Q 116 | mat | Algebraical & Geometrical Ability
+If (x − 2) and (x + 2) divide 2x³ + 3x² + ax + b, then (a, b) =
+(1) (8, −12)
+(2) (−8, −12)
+(3) (−8, 12)
+(4) (8, 12)
+= 2
+~ By the factor theorem, f(2) = 0 and f(−2) = 0. f(2) = 16 + 12 + 2a + b = 0 gives 2a + b = −28. f(−2) = −16 + 12 − 2a + b = 0 gives −2a + b = 4. Adding: 2b = −24, so b = −12, and then 2a = −28 + 12 = −16, so a = −8. Hence (a, b) = (−8, −12).
+
+Q 117 | mat | Algebraical & Geometrical Ability
+If (x + y)/2 − (x − y)/3 = 8 and (x + y)/3 + (x − y)/4 = 11, then x − 3y + 3 =
+(1) 1
+(2) 2
+(3) 3
+(4) −3
+= 3
+~ Let p = x + y and q = x − y. The equations become 3p − 2q = 48 and 4p + 3q = 132. Multiply the first by 3 and the second by 2 and add: 9p + 8p = 144 + 264, so 17p = 408 and p = 24. Then 2q = 72 − 48 = 24, so q = 12. Hence x = 18, y = 6, and x − 3y + 3 = 18 − 18 + 3 = 3.
+
+Q 118 | mat | Algebraical & Geometrical Ability
+If (x + y) : (y + z) : (z + x) = 13 : 15 : 17 and x + y + z = 360, then x + 2y + 3z =
+(1) 688
+(2) 784
+(3) 752
+(4) 750
+= 3
+~ Adding the three sums gives 2(x + y + z) = 720, which corresponds to 13 + 15 + 17 = 45 parts, so one part is 16. Hence x + y = 208, y + z = 240 and z + x = 272. Then z = 360 − 208 = 152, x = 360 − 240 = 120 and y = 360 − 272 = 88. So x + 2y + 3z = 120 + 176 + 456 = 752.
+
+Q 119 | mat | Algebraical & Geometrical Ability
+If x² − 12x − 1 = 0, then (x² + 50x − 1)/(x³ + x⁻¹) =
+(1) 39/76
+(2) 35/73
+(3) 32/75
+(4) 31/73
+= 4
+~ From x² − 1 = 12x, the numerator is 12x + 50x = 62x, and dividing the equation by x gives x − 1/x = 12. The denominator is x³ + 1/x = (x⁴ + 1)/x, so the expression is 62x²/(x⁴ + 1) = 62/(x² + 1/x²). Now x² + 1/x² = (x − 1/x)² + 2 = 144 + 2 = 146. The value is 62/146 = 31/73.
+
+Q 120 | mat | Algebraical & Geometrical Ability
+In an arithmetic progression, if the sum of first 10 terms is 3000 and the sum of first 20 terms is 12000, then the sum of first 30 terms is
+(1) 36000
+(2) 18000
+(3) 9000
+(4) 27000
+= 4
+~ Use Sₙ = (n/2)(2a + (n − 1)d). S₁₀ = 5(2a + 9d) = 3000 gives 2a + 9d = 600. S₂₀ = 10(2a + 19d) = 12000 gives 2a + 19d = 1200. Subtracting, 10d = 600, so d = 60 and 2a = 60. Then S₃₀ = 15(2a + 29d) = 15(60 + 1740) = 15 × 1800 = 27000.
+
+Q 121 | mat | Algebraical & Geometrical Ability
+1·(1/3) + 2·(1/9) + 4·(1/27) + 8·(1/81) + ⋯ =
+(1) 4
+(2) 2
+(3) 3
+(4) 1
+= 4
+~ The terms are 1/3, 2/9, 4/27, 8/81, … Each term is 2/3 of the one before, so this is an infinite geometric series with first term a = 1/3 and common ratio r = 2/3 (|r| < 1). Its sum is a/(1 − r) = (1/3)/(1/3) = 1.
+
+Q 122 | mat | Algebraical & Geometrical Ability
+(4 sec 45° cosec 60° sin² 30° cot 30°)/(sec 60° cos² 45°) =
+(1) 2√2
+(2) 3√2
+(3) 2√3
+(4) 3/2
+= 1
+~ Substitute standard values: sec 45° = √2, cosec 60° = 2/√3, sin² 30° = 1/4, cot 30° = √3, sec 60° = 2 and cos² 45° = 1/2. Numerator = 4 × √2 × (2/√3) × (1/4) × √3 = 2√2. Denominator = 2 × 1/2 = 1. The value is 2√2.
+
+Q 123 | mat | Algebraical & Geometrical Ability
+(sin 75° + sin 15°)/(cos 75° + cos 15°) =
+(1) 1/2
+(2) 1
+(3) √3/2
+(4) √3
+= 2
+~ Since 75° and 15° are complementary, sin 75° = cos 15° and cos 75° = sin 15°. So the numerator is cos 15° + sin 15° and the denominator is sin 15° + cos 15°: they are equal, and the value is 1.
+
+Q 124 | mat | Algebraical & Geometrical Ability
+tan A = 1/2, tan B = 1/3 ⇒ tan(2A + B) =
+(1) 1
+(2) 2
+(3) 3
+(4) 4
+= 3
+~ First tan 2A = 2tan A/(1 − tan² A) = 1/(1 − 1/4) = 4/3. Then tan(2A + B) = (tan 2A + tan B)/(1 − tan 2A·tan B) = (4/3 + 1/3)/(1 − 4/9) = (5/3)/(5/9) = 3. Using tan 2A first keeps the work short.
+
+Q 125 | mat | Algebraical & Geometrical Ability
+cos(x − y) = 3 cos(x + y) ⇒ tan x·tan y =
+(1) 2
+(2) 3/2
+(3) 1
+(4) 1/2
+= 4
+~ Expand both sides: cos x cos y + sin x sin y = 3 cos x cos y − 3 sin x sin y. Collecting terms, 4 sin x sin y = 2 cos x cos y. Dividing by 4 cos x cos y gives tan x·tan y = 2/4 = 1/2.
+
+Q 126 | mat | Algebraical & Geometrical Ability
+B₁ and B₂ are two boats 300 mts apart and in a horizontal straight line passing through the foot of light house. The angles of depression of B₁ and B₂ from the top of light house are 30° and 60° respectively. Find the height of the light house (in meters).
+(1) 150√3
+(2) 350√3
+(3) 180√3
+(4) 250√3
+= 1
+~ Let the height be h, with both boats on the same side. The boat seen at 60° is at distance h/tan 60° = h/√3, and the boat seen at 30° is at h/tan 30° = h√3. Their gap is h√3 − h/√3 = 2h/√3 = 300, so h = 150√3 m (about 259.8 m).
+
+Q 127 | mat | Algebraical & Geometrical Ability
+The equation of line passing through the point (α, β) and perpendicular to line joining (x₁, y₁) and (x₂, y₂) is
+(1) (y₂ − x₂)y + (y₁ − x₁)x = (y₂ − y₁)α + β(x₂ − x₁)
+(2) (y₂ + y₁)y + (x₂ + x₁)x = (x₂ + x₁)α + β(y₂ + y₁)β
+(3) (y₂ + x₂)y + (y₁ + x₁)x = (y₂ + y₁)α + (x₂ + x₁)β
+(4) (y₂ − y₁)y + (x₂ − x₁)x = (x₂ − x₁)α + β(y₂ − y₁)
+= 4
+~ The vector (x₂ − x₁, y₂ − y₁) runs along the given line, so it is a normal to the required line. A line through (α, β) with this normal is (x₂ − x₁)(x − α) + (y₂ − y₁)(y − β) = 0, i.e. (y₂ − y₁)y + (x₂ − x₁)x = (x₂ − x₁)α + β(y₂ − y₁), which is option (4).
+
+Q 128 | mat | Algebraical & Geometrical Ability
+In ΔABC, D and E are points respectively on AB and AC. If DE is parallel to BC, AD = x + 3, BD = 2x − 3, AE = x + 1, BC = 2x − 2, then x =
+(1) 3/5
+(2) 2/5
+(3) 2/3
+(4) 3/4
+= 1
+~ TGCHE's answer comes from the basic proportionality theorem with the last length read as CE = 2x − 2 (BC is printed, apparently a slip). Then AD/DB = AE/EC: (x + 3)/(2x − 3) = (x + 1)/(2x − 2). Cross-multiplying, 2x² + 4x − 6 = 2x² − x − 3, so 5x = 3 and x = 3/5. Note that with x = 3/5 the length BD = 2x − 3 is negative, so the question is flawed, but 3/5 is the marked answer.
+
+Q 129 | mat | Algebraical & Geometrical Ability
+ABCD is a quadrilateral, AB = 2AD, ∠DAB = 90°, BD = 10 cm and the altitude from C onto BD has measure 5 cm. Then the area (in sq.cm.) of the quadrilateral ABCD is
+(1) 36
+(2) 42
+(3) 45
+(4) 49
+= 3
+~ Diagonal BD splits ABCD into triangles ABD and CBD. In right triangle ABD, AD² + (2AD)² = 10², so 5AD² = 100 and AD² = 20. Its area is ½ × AD × 2AD = AD² = 20 sq.cm. Triangle CBD has area ½ × 10 × 5 = 25 sq.cm. Total area = 20 + 25 = 45 sq.cm.
+
+Q 130 | mat | Algebraical & Geometrical Ability
+An agricultural land is in the form of a quadrilateral ABCD. The length of the diagonal AC is 100m and the lengths of the perpendicular drawn from B and D on AC are 48 and 52m. The area of the quadrilateral in sq.m, is
+(1) 4200
+(2) 4560
+(3) 4850
+(4) 5000
+= 4
+~ Diagonal AC divides the quadrilateral into triangles ABC and ADC with heights 48 m and 52 m on the common base AC. Area = ½ × AC × (sum of perpendiculars) = ½ × 100 × (48 + 52) = 5000 sq.m.
+
+Q 131 | mat | Algebraical & Geometrical Ability
+P, Q, R are points on a circle with centre O as shown in the adjacent diagram. If ∠PQR = 100°, then ∠OPR =
+! img/tgicet25s1-q131.png
+(1) 10°
+(2) 20°
+(3) 30°
+(4) 45°
+= 1
+~ ∠PQR = 100° is the inscribed angle on the major arc PR (the arc not containing Q), so that arc measures 200° and the reflex angle POR is 200°. Hence the angle POR inside triangle OPR is 360° − 200° = 160°. Triangle OPR is isosceles (OP = OR, radii), so ∠OPR = (180° − 160°)/2 = 10°.
+
+Q 132 | mat | Algebraical & Geometrical Ability
+In the following figure ABCD is a rectangle, E and F are points on AB and BC respectively with AE = 1 cm, BE = 3 cm, BF = 2 cm and FC = 4 cm. Then find the area (in sq.cm) of the shaded region.
+! img/tgicet25s1-q132.png
+(1) 8
+(2) 9
+(3) 10
+(4) 11
+= 3
+~ The rectangle has AB = 1 + 3 = 4 cm and BC = 2 + 4 = 6 cm, so its area is 24 sq.cm. The shaded triangle DEF is what remains after removing three right triangles: AED = ½ × 1 × 6 = 3, EBF = ½ × 3 × 2 = 3 and FCD = ½ × 4 × 4 = 8. Shaded area = 24 − (3 + 3 + 8) = 10 sq.cm.
+
+Q 133 | mat | Algebraical & Geometrical Ability
+The line 3x + 4y = 12 cuts X, Y-axes at A, B respectively. P is a point on AB that divides AB in the ratio 2 : 3 internally. Then the point P is
+(1) (6, 2)
+(2) (12, 6)
+(3) (12/5, 6/5)
+(4) (6/5, 12/5)
+= 3
+~ Putting y = 0 gives A(4, 0) and putting x = 0 gives B(0, 3). By the section formula for ratio 2 : 3, P = ((2·0 + 3·4)/5, (2·3 + 3·0)/5) = (12/5, 6/5). In the section formula for ratio m : n, the point is ((m·x₂ + n·x₁)/(m + n), (m·y₂ + n·y₁)/(m + n)), where the ratio is measured from A towards B.
+
+Q 134 | mat | Algebraical & Geometrical Ability
+If (x₁, y₁) and (x₂, y₂) are the points of trisection of the line segment intercepted by the line 3x + 5y = 15 between coordinate axes, then x₁ + x₂ + y₁ + y₂ =
+(1) 15/4
+(2) 12
+(3) 25/4
+(4) 8
+= 4
+~ The line meets the axes at A(5, 0) and B(0, 3). The trisection points are (2A + B)/3 = (10/3, 1) and (A + 2B)/3 = (5/3, 2). So x₁ + x₂ = 5 and y₁ + y₂ = 3 (the two trisection points always add up to A + B), giving a total of 8.
+
+Q 135 | mat | Algebraical & Geometrical Ability
+Which of the following lines makes X-intercept 4 and Y-intercept 5?
+(1) 2x + y = 10
+(2) x + 2y = 10
+(3) 4x + 5y = 20
+(4) 5x + 4y = 20
+= 4
+~ The intercept form of a line is x/a + y/b = 1. With a = 4 and b = 5: x/4 + y/5 = 1. Multiplying by 20 gives 5x + 4y = 20. Check: y = 0 gives x = 4 and x = 0 gives y = 5.
+
+Q 136 | mat | Algebraical & Geometrical Ability
+The equation of the straight line passing through the origin and is inclined at an angle of 150° with the positive side of the X-axis is
+(1) y = x
+(2) y = √3x
+(3) y = −(1/√3)x
+(4) x + y = √3
+= 3
+~ The slope is m = tan 150° = −tan 30° = −1/√3. A line through the origin has equation y = mx, so the line is y = −(1/√3)x. Since 150° lies in the second quadrant, the line falls from left to right, so its slope must be negative; only option (3) has a negative slope.
+
+Q 137 | mat | Algebraical & Geometrical Ability
+The slope of the line which is perpendicular to the line 2x + 3y + 7 = 0 is
+(1) −2/3
+(2) 2/3
+(3) 3/2
+(4) −3/2
+= 3
+~ For ax + by + c = 0 the slope is −a/b, so the given line has slope −2/3. Perpendicular lines have slopes whose product is −1, so the required slope is −1 ÷ (−2/3) = 3/2. Check: (−2/3) × (3/2) = −1, as required for perpendicular lines.
+
+Q 138 | mat | Algebraical & Geometrical Ability
+If the line x/5 + y/6 = 1 is put in the form y = mx + c, then m² + c² =
+(1) 936/25
+(2) 61/25
+(3) 903/25
+(4) 613/25
+= 1
+~ Multiply x/5 + y/6 = 1 by 6: 6x/5 + y = 6, so y = −(6/5)x + 6. Hence m = −6/5 and c = 6. Then m² + c² = 36/25 + 36 = 36/25 + 900/25 = 936/25.
+
+Q 139 | mat | Algebraical & Geometrical Ability
+The equation of straight line which makes an angle 210° with the positive direction of X-axis and making an intercept √3 units on Y-axis is
+(1) x + √3y + 3 = 0
+(2) x − √3y − 3 = 0
+(3) x − √3y + 3 = 0
+(4) √3x − y + 3 = 0
+= 3
+~ Slope m = tan 210° = tan 30° = 1/√3, and the y-intercept is c = √3. So y = x/√3 + √3. Multiplying by √3 gives √3y = x + 3, i.e. x − √3y + 3 = 0.
+
+Q 140 | mat | Algebraical & Geometrical Ability
+If the lines y − 5 = 3(x − 4) and y + 6 = 5(x + 2) meets at the point A(α, β), then α² + β² =
+(1) 283½
+(2) 382½
+(3) 582½
+(4) 683½
+= 3
+~ The lines are y = 3x − 7 and y = 5x + 4. Equating, 3x − 7 = 5x + 4, so x = −11/2 and y = 3(−11/2) − 7 = −47/2. Then α² + β² = 121/4 + 2209/4 = 2330/4 = 582.5 = 582½.
+
+Q 141 | mat | Statistical Ability
+What is the mean of the following frequency distribution?
+Class: 0–6, 6–12, 12–18, 18–24, 24–30
+Frequency: 12, 8, 5, 3, 2
+(1) 10
+(2) 12
+(3) 15
+(4) 17
+= 1
+~ Use the class mid-points 3, 9, 15, 21, 27. Σfx = 12×3 + 8×9 + 5×15 + 3×21 + 2×27 = 36 + 72 + 75 + 63 + 54 = 300, and Σf = 30. Mean = 300 ÷ 30 = 10.
+
+Q 142 | mat | Statistical Ability
+The marks obtained by 12 students in mathematics examination has mean 65. Later it was found that two observations are wrongly taken as 75 and 69 instead of 58 and 62 respectively. Then the correct mean of their marks is
+(1) 57
+(2) 60
+(3) 63
+(4) 55
+= 3
+~ The wrong total is 12 × 65 = 780. Remove the wrong values (75 + 69 = 144) and add the correct ones (58 + 62 = 120): correct total = 780 − 144 + 120 = 756. Correct mean = 756 ÷ 12 = 63.
+
+Q 143 | mat | Statistical Ability
+If the arithmetic mean of 6, 12, k, 24, 30 and 36 is 21, then k =
+(1) 24
+(2) 18
+(3) 20
+(4) 22
+= 2
+~ There are 6 numbers with mean 21, so their total is 6 × 21 = 126. The known numbers add up to 6 + 12 + 24 + 30 + 36 = 108. Hence k = 126 − 108 = 18.
+
+Q 144 | mat | Statistical Ability
+Median of the following frequency distribution is
+Class: 0–10, 10–20, 20–30, 30–40, 40–50, 50–60
+Frequency: 4, 7, 12, 16, 8, 3
+(1) 29.75
+(2) 33.50
+(3) 34.75
+(4) 31.25
+= 4
+~ N = 50, so N/2 = 25. Cumulative frequencies are 4, 11, 23, 39, 47, 50, so the median class is 30–40 (first cf above 25), with L = 30, cf before it = 23, f = 16 and h = 10. Median = L + ((N/2 − cf)/f) × h = 30 + (2/16) × 10 = 30 + 1.25 = 31.25.
+
+Q 145 | mat | Statistical Ability
+If a data contains the natural numbers 1, 2, 3, …, 8 with frequencies 1², 2², 3², …, 8² respectively, then the median of the data is
+(1) 7
+(2) 6
+(3) 5
+(4) 4
+= 1
+~ Total frequency N = 1² + 2² + … + 8² = 8 × 9 × 17/6 = 204, so the median is the average of the 102nd and 103rd values. Cumulative frequencies are 1, 5, 14, 30, 55, 91, 140, 204. Values 92 to 140 are all 7, so both the 102nd and 103rd values are 7, and the median is 7.
+
+Q 146 | mat | Statistical Ability
+The mode of the following frequency distribution is (approximately)
+Class: 10–20, 20–30, 30–40, 40–50, 50–60, 60–70, 70–80
+Frequency: 2, 5, 8, 12, 16, 9, 3
+(1) 53.64
+(2) 52.14
+(3) 49.26
+(4) 48.78
+= 1
+~ The modal class is 50–60 (highest frequency 16), with L = 50, f₁ = 16, f₀ = 12, f₂ = 9 and h = 10. Mode = L + ((f₁ − f₀)/(2f₁ − f₀ − f₂)) × h = 50 + (4/(32 − 21)) × 10 = 50 + 40/11 ≈ 50 + 3.64 = 53.64.
+
+Q 147 | mat | Statistical Ability
+If the mean and median of a frequency distribution are 36 and 44 respectively, then the mode is
+(1) 40
+(2) 60
+(3) 65
+(4) 72
+= 2
+~ Use the empirical relation for a moderately skewed distribution: Mode = 3 Median − 2 Mean. Mode = 3 × 44 − 2 × 36 = 132 − 72 = 60. This relation (Karl Pearson's) is an approximation that holds well for distributions that are only moderately skewed, and it is the standard way to answer such questions.
+
+Q 148 | mat | Statistical Ability
+If three unbiased coins are tossed simultaneously, then the probability of getting exactly 2 heads is
+(1) 1/8
+(2) 3/8
+(3) 5/8
+(4) 7/8
+= 2
+~ Three coins give 2³ = 8 equally likely outcomes. Exactly two heads occurs in HHT, HTH and THH, i.e. 3 outcomes (³C₂ = 3). Probability = 3/8. Equivalently, by the binomial formula, P = ³C₂ × (1/2)² × (1/2) = 3/8.
+
+Q 149 | mat | Statistical Ability
+If two fair dice are rolled, what is the probability that the sum of the numbers that show up add to 8?
+(1) 2/9
+(2) 1/6
+(3) 7/16
+(4) 5/36
+= 4
+~ Two dice give 6 × 6 = 36 equally likely outcomes. A sum of 8 comes from (2,6), (3,5), (4,4), (5,3) and (6,2), which is 5 outcomes. Probability = 5/36. Note that (3,5) and (5,3) are different outcomes, because the two dice are distinct; only (4,4) appears once.
+
+Q 150 | mat | Statistical Ability
+What is the probability that a non-leap year should have 53 Mondays?
+(1) 6/7
+(2) 4/7
+(3) 2/7
+(4) 1/7
+= 4
+~ A non-leap year has 365 days = 52 weeks + 1 extra day. The 52 weeks give 52 Mondays; there is a 53rd Monday only if the one extra day is a Monday. That day is equally likely to be any of the 7 weekdays, so the probability is 1/7.
+
+Q 151 | com | Vocabulary
+Choose the word that means: Planned or done in secret, especially for an illicit purpose _____ .
+(1) unplanned
+(2) legal
+(3) clandestine
+(4) open
+= 3
+~ "Clandestine" describes something kept secret or done secretly, usually because it is illegal or not approved, as in a clandestine meeting. "Unplanned" means not arranged in advance, "legal" means allowed by law, and "open" means done publicly, which is the opposite of secret. So the one word for "planned or done in secret, especially for an illicit purpose" is clandestine.
+
+Q 152 | com | Vocabulary
+Choose the word that means: That which lasts for a very short time _____ .
+(1) permanent
+(2) timeless
+(3) lasting
+(4) ephemeral
+= 4
+~ "Ephemeral" means lasting for a very short time, like the ephemeral beauty of a sunset or a mayfly's ephemeral life. The other three words all mean the opposite: "permanent" means lasting forever, "timeless" means not affected by time, and "lasting" means continuing for a long time. So the correct one-word substitute is ephemeral.
+
+Q 153 | com | Vocabulary
+Choose the word that means: That which is concise and forcefully expressed ______.
+(1) pithy
+(2) voluntary
+(3) violent
+(4) lengthy
+= 1
+~ "Pithy" describes a remark or piece of writing that is brief but full of meaning and forcefully expressed, for example a pithy saying. "Voluntary" means done by choice, "violent" means using physical force, and "lengthy" means long, which is the opposite of concise. So the word for something concise and forcefully expressed is pithy.
+
+Q 154 | com | Vocabulary
+Choose the word that means: He has a voice that is loud and powerful _________.
+(1) feeble
+(2) active
+(3) passive
+(4) stentorian
+= 4
+~ "Stentorian" means very loud and powerful, used especially of a voice. The word comes from Stentor, a Greek herald in Homer's Iliad whose voice was as loud as fifty men. "Feeble" means weak, the opposite. "Active" and "passive" describe energy or involvement, not loudness. So a loud and powerful voice is a stentorian voice.
+
+Q 155 | com | Vocabulary
+His suggestion is absurd. (The underlined word "absurd" means.)
+(1) absolute
+(2) unreasonable
+(3) reasonable
+(4) abstract
+= 2
+~ "Absurd" means wildly unreasonable, illogical or silly, so "His suggestion is absurd" means the suggestion makes no sense. "Unreasonable" is the closest meaning. "Reasonable" is the opposite. "Absolute" means complete or total, and "abstract" means existing as an idea rather than a physical thing; both only look similar in spelling.
+
+Q 156 | com | Vocabulary
+The antonym of 'bleak'
+(1) black
+(2) grim
+(3) bright
+(4) dark
+= 3
+~ "Bleak" means cold, bare and cheerless, or (of a future) without hope, as in a bleak winter day or bleak prospects. Its opposite is "bright", meaning full of light or hope, as in a bright future. "Grim" and "dark" are close in meaning to bleak (synonyms), and "black" is a colour that also suggests gloom, so none of them is an antonym.
+
+Q 157 | com | Vocabulary
+The synonym of 'compassion'
+(1) kindness
+(2) passion
+(3) compression
+(4) cruelty
+= 1
+~ "Compassion" is sympathy and concern for the suffering of others, a feeling of kindness. So "kindness" is its synonym. "Passion" means a strong emotion or enthusiasm and only sounds similar. "Compression" means pressing something together. "Cruelty" is the opposite of compassion. Hence the answer is kindness.
+
+Q 158 | com | Vocabulary
+The synonym of 'cheap'
+(1) expensive
+(2) costly
+(3) easy
+(4) inexpensive
+= 4
+~ "Cheap" means low in price, costing little money. "Inexpensive" has the same meaning, so it is the synonym. "Expensive" and "costly" mean high in price, which are antonyms of cheap. "Easy" means not difficult and has nothing to do with price. So the synonym of cheap is inexpensive.
+
+Q 159 | com | Vocabulary
+The antonym of 'condemn'
+(1) disagree
+(2) approve
+(3) condone
+(4) conducive
+= 2
+~ To "condemn" is to express strong disapproval of something, as in "Everyone condemned the attack." The opposite is "approve", to think something is good or acceptable. "Condone" means to overlook or forgive wrongdoing; it is close but not the direct opposite. "Disagree" is near in sense to condemn, and "conducive" means helpful in bringing something about. TGCHE's key marks approve.
+
+Q 160 | com | Vocabulary
+The antonym of 'fanatical' is
+(1) intolerant
+(2) fantastic
+(3) moderate
+(4) tactical
+= 3
+~ "Fanatical" means filled with excessive, extreme zeal for a belief or cause. Its opposite is "moderate", meaning avoiding extremes and holding balanced views. "Intolerant" (unwilling to accept other views) is close to fanatical in meaning. "Fantastic" only looks similar in spelling, and "tactical" relates to planned actions. So the antonym is moderate.
+
+Q 161 | com | Functional Grammar
+He _________ English for the last ten years.
+(1) is learning
+(2) learns
+(3) has been learning
+(4) Will be learning
+= 3
+~ The phrase "for the last ten years" shows an action that began in the past and is still continuing now. Such actions take the present perfect continuous tense: has/have + been + verb-ing. With the singular subject "He" we use "has been learning". "Is learning" and "learns" do not connect the past with the present, and "will be learning" refers to the future.
+
+Q 162 | com | Functional Grammar
+The author _________ the story just now.
+(1) have completed
+(2) has been completed
+(3) completes
+(4) has completed
+= 4
+~ "Just now" signals an action finished a moment ago, which in Indian and British usage takes the present perfect tense: has/have + past participle. The subject "The author" is singular, so "has completed" is correct. "Have completed" does not agree with a singular subject, "has been completed" is passive (the author did the completing, so active voice is needed), and "completes" is simple present.
+
+Q 163 | com | Functional Grammar
+Attend to this work immediately. (Rewrite in passive voice)
+(1) Let us attend to this work immediately.
+(2) He has attended to this work immediately.
+(3) Let this work be attended to immediately.
+(4) This work was attended to immediately
+= 3
+~ An imperative sentence (a command) is changed to the passive with the pattern: Let + object + be + past participle. Here the object is "this work" and the verb is the phrasal verb "attend to", so the passive is "Let this work be attended to immediately." The preposition "to" stays with the verb. Options 1, 2 and 4 change the meaning or tense instead of keeping it a command.
+
+Q 164 | com | Functional Grammar
+Who wrote My Experiments with Truth? (Rewrite in passive voice)
+(1) By whom is My Experiments with Truth written?
+(2) By whom was My Experiments with Truth written?
+(3) My Experiments with Truth written by who?
+(4) By whom has My Experiments with Truth written?
+= 2
+~ In the passive of a question beginning with "Who", "Who" becomes "By whom". The active verb "wrote" is simple past, so the passive uses "was + past participle": "By whom was My Experiments with Truth written?" Option 1 uses present tense "is", option 4 uses "has" without "been", and option 3 is not a properly formed question. So option 2 is correct.
+
+Q 165 | com | Functional Grammar
+No sooner ______ the station than the train arrived.
+(1) as I reached
+(2) have I reached
+(3) than I reached
+(4) had I reached
+= 4
+~ "No sooner ... than" is used for two past events happening one right after the other. When a sentence begins with "No sooner", the subject and auxiliary are inverted, and the first event takes the past perfect: "No sooner had I reached the station than the train arrived." "Have I reached" is the wrong tense, and "as I reached" or "than I reached" break the structure.
+
+Q 166 | com | Vocabulary
+Though the boss is strict, he knows how to ______ his subordinates.
+(1) get over with
+(2) get along with
+(3) get away with
+(4) get out with
+= 2
+~ The phrasal verb "get along with" means to have a friendly, working relationship with someone. The sentence says that although the boss is strict, he still maintains a good relationship with his subordinates, so "get along with" fits. "Get away with" means to escape punishment for something, and "get over with" means to finish something unpleasant; neither makes sense here.
+
+Q 167 | com | Vocabulary
+The controller of Examinations decided to ______ the examinations due to the strike.
+(1) put off
+(2) put of
+(3) put in
+(4) put out
+= 1
+~ "Put off" means to postpone or delay an event to a later time. Because of the strike, the examinations were postponed, so "put off" is correct. "Put of" is not a phrasal verb. "Put in" means to install or to spend time or effort, and "put out" means to extinguish (a fire) or to publish. Only "put off" suits the sentence.
+
+Q 168 | com | Vocabulary
+Despite their hostility for long, they decided to bury the hatchet and become friends again. The underlined idiom "to bury the hatchet" means.
+(1) To oppose tooth and nail.
+(2) To reconcile after a conflict.
+(3) To end their friendship.
+(4) To sharpen their knives.
+= 2
+~ The idiom "bury the hatchet" means to end a quarrel and make peace. It comes from the old custom of burying a hatchet (a small axe) to mark the end of fighting. The sentence itself says they "become friends again", which confirms the meaning "to reconcile after a conflict". The other options describe fighting or ending friendship, the opposite idea.
+
+Q 169 | com | Vocabulary
+I went to principal's chamber to protest, but I got cold feet at the last moment. The underlined idiom "cold feet" means
+(1) nervous and did not protest.
+(2) bold and protested.
+(3) chills due to cold.
+(4) cough and cold.
+= 1
+~ To "get cold feet" means to suddenly become nervous or frightened about doing something you had planned, and so not do it. The word "but" in the sentence shows a change of plan: the speaker went to protest, but lost courage at the last moment. So the meaning is "nervous and did not protest". The literal meanings about cold or illness are wrong.
+
+Q 170 | com | Vocabulary
+When he got the letter of appointment, he was on cloud nine. The underlined idiom "on cloud nine" means.
+(1) He felt disappointed.
+(2) He felt like flying.
+(3) He felt extremely happy.
+(4) He felt it raised.
+= 3
+~ "On cloud nine" is an idiom meaning extremely happy or delighted. Getting a letter of appointment (a job offer) is good news, so he was overjoyed. "Felt disappointed" is the opposite feeling. "Felt like flying" takes the cloud image too literally, and "felt it raised" makes no sense. So the idiom means he felt extremely happy.
+
+Q 171 | com | Functional Grammar
+I read _______ New York Times online every day.
+(1) a
+(2) the
+(3) an
+(4) one
+= 2
+~ Names of newspapers always take the definite article "the": The Hindu, The Times of India, The New York Times. The newspaper is one particular, known publication, so "a", "an" or "one" cannot be used. Hence the sentence is "I read the New York Times online every day."
+
+Q 172 | com | Functional Grammar
+The Pacific Ocean is _______ deepest of all the oceans.
+(1) a
+(2) an
+(3) the
+(4) with
+= 3
+~ A superlative adjective such as "deepest", "tallest" or "best" is normally preceded by the definite article "the", because it picks out one particular thing from a group. So we say "the deepest of all the oceans". "A" and "an" are indefinite articles and cannot go with a superlative, and "with" is a preposition that does not fit the sentence.
+
+Q 173 | com | Functional Grammar
+The Waste Land is a poem ________ T.S. Eliot.
+(1) on
+(2) off
+(3) in
+(4) by
+= 4
+~ The preposition "by" is used to name the creator or author of a work: a poem by T.S. Eliot, a novel by R.K. Narayan, a painting by Ravi Varma. "On" would introduce the subject of a poem (a poem on nature), and "in" or "off" make no sense here. So the correct preposition is "by".
+
+Q 174 | com | Functional Grammar
+He has been working in the University ______ 2010.
+(1) from
+(2) since
+(3) for
+(4) after
+= 2
+~ With perfect tenses, "since" is used before a point of time (since 2010, since Monday), and "for" is used before a period of time (for ten years). "2010" is a point of time and the verb "has been working" is present perfect continuous, so "since" is correct. "From" needs a "to" or a non-perfect tense, and "after" changes the meaning.
+
+Q 175 | com | Functional Grammar
+He hit him hard ______ the spur of the moment and regretted later.
+(1) in
+(2) with
+(3) on
+(4) at
+= 2
+~ TGCHE's master paper marks "with". The phrase means acting suddenly, without thinking, and the sentence shows he regretted his sudden act later. Note, politely, that standard English dictionaries give the idiom as "on the spur of the moment" (option 3), so learners should normally write "on". For this exam the official answer, as marked in the master paper, is option 2.
+
+Q 176 | com | Business & Computer Terminology
+It is a program in charge of rejecting unwanted incoming connection requests.
+(1) Hacker
+(2) Firewall
+(3) Flash
+(4) Browser
+= 2
+~ A firewall is a security program (or device) that watches network traffic and blocks unwanted or unauthorised incoming connections according to set rules, while allowing trusted traffic through. A hacker is a person who breaks into systems, Flash was a multimedia software platform, and a browser is used to view web pages. So the program that rejects unwanted incoming connection requests is a firewall.
+
+Q 177 | com | Business & Computer Terminology
+Which of the following is used by bankers to process large volumes of cheques and drafts?
+(1) Optical Character Recognition Scanner.
+(2) Optical Mask Reader Scanner.
+(3) Magnetic Ink Character Recognition reader.
+(4) Barcode reader.
+= 3
+~ Banks print the cheque number, bank code (MICR code) and account details at the bottom of cheques in special magnetic ink. A Magnetic Ink Character Recognition (MICR) reader reads these characters quickly and accurately, even if the cheque is stamped or written over, so banks use it to process large volumes of cheques and drafts. OCR and barcode readers are used for printed text and product codes.
+
+Q 178 | com | Business & Computer Terminology
+Which of the following is secondary memory?
+(1) Cache memory
+(2) Non-volatile ROM
+(3) Volatile RAM
+(4) Magnetic memory
+= 4
+~ Secondary memory is permanent storage that is not directly accessed by the CPU, such as hard disks, magnetic tapes, CDs and pen drives. Magnetic memory (hard disks and tapes) is secondary storage. Cache memory, RAM and ROM are all primary (main) memory, directly connected to the processor. So the answer is magnetic memory.
+
+Q 179 | com | Business & Computer Terminology
+The highest memory is
+(1) Terra Byte
+(2) Geop Byte
+(3) Peta Byte
+(4) Giga Byte
+= 2
+~ Memory units in increasing order are: byte, kilobyte, megabyte, gigabyte, terabyte, petabyte, exabyte, zettabyte, yottabyte, brontobyte and geopbyte, each about 1024 times the one before. Among the options, gigabyte < terabyte < petabyte < geopbyte, so the geopbyte is the largest. (Brontobyte and geopbyte are informal names, but they are the ones used in such questions.)
+
+Q 180 | com | Business & Computer Terminology
+MIME stands for
+(1) Multipurpose Internal Memory Exchange.
+(2) Multipurpose Intra Memory Education.
+(3) Multipurpose Internet Mail Exchange.
+(4) Mass Index of Memory Exchange.
+= 3
+~ MIME is the internet standard that lets e-mail carry text in many character sets and attachments such as images, audio and files. Its official expansion is "Multipurpose Internet Mail Extensions". None of the options prints "Extensions" exactly, but option 3, "Multipurpose Internet Mail Exchange", is the one that matches the standard and is marked correct in TGCHE's master paper.
+
+Q 181 | com | Business & Computer Terminology
+A record of the money that other people and business owe you.
+(1) Accounts Receivable
+(2) Capital
+(3) Accounts Payable
+(4) Accounts closed
+= 1
+~ Accounts receivable is the money that customers and other businesses owe you for goods or services already supplied on credit; it is shown as an asset. Accounts payable is the opposite: money you owe to others. Capital is the owner's investment in the business. So a record of the money others owe you is accounts receivable.
+
+Q 182 | com | Business & Computer Terminology
+Expenses such as utilities, rent and employee salaries are considered as
+(1) Variable costs.
+(2) Gross income.
+(3) Net Income.
+(4) Fixed costs.
+= 4
+~ Fixed costs are expenses that stay roughly the same each period regardless of how much the business produces or sells, such as rent, salaries and regular utility bills. Variable costs change with output, like raw materials. Gross income and net income are earnings, not expenses. So rent, utilities and salaries are treated as fixed costs.
+
+Q 183 | com | Business & Computer Terminology
+KPI stands for
+(1) Key Prints Information.
+(2) Key Performance Indicators.
+(3) Knowledge performance Indicators.
+(4) Kinetic permission Indication.
+= 2
+~ KPI stands for Key Performance Indicator. KPIs are measurable values that show how well a company, team or person is achieving important goals, for example monthly sales growth, customer satisfaction score or on-time delivery rate. The other expansions are made up and are not used in business.
+
+Q 184 | com | Business & Computer Terminology
+Defining capability that distinguishes a company from its competitors
+(1) Ability to be changed in size.
+(2) Core competency.
+(3) Lack of competency at the core.
+(4) Performance Received.
+= 2
+~ A core competency is a company's defining strength, a unique skill, technology or resource, that gives it an advantage over competitors and is hard to copy, such as Apple's design or Toyota's production system. "Ability to be changed in size" describes scalability. The other two options do not describe a distinguishing capability. So the answer is core competency.
+
+Q 185 | com | Business & Computer Terminology
+CMS stands for
+(1) Centimeters
+(2) Content Monitoring system.
+(3) Content Management system.
+(4) Conflict Management service.
+= 3
+~ CMS stands for Content Management System, software that lets users create, edit, organise and publish digital content, such as web pages, without writing code. WordPress, Drupal and Joomla are well-known examples. "Centimeters" is abbreviated cm, and the other two expansions are not the standard meaning of CMS.
+
+
+Q 186 | com | Reading Comprehension
+Read the passage and answer the question. Passage: A few days ago, I ran into an old friend who is currently one of the officials deciding India's economic and financial policies. He asked, 'And so, how is IIT doing?' I responded with 'Not so well actually. Your market friendly policies have forced us to raise the fee. So, we have 50% fewer Ph.D. applicants this year.' Not batting an eyelid, he shot back, "obviously your Ph.D. students don't have any market value." Such people who look at everything as consumer products classify higher education as non-merit goods. Non-merit goods are those where only the individual benefits from acquiring them and not the society as a whole.
+Question: The author of the passage is _______.
+(1) someone working for IIT.
+(2) someone working for the government.
+(3) someone related to students' organization.
+(4) social activist in educational field
+= 1
+~ The author answers the friend's question "how is IIT doing?" by saying "Your market friendly policies have forced us to raise the fee. So, we have 50% fewer Ph.D. applicants". The words "us" and "we" show the author speaks for IIT, so the author is someone working for IIT. It is the friend, not the author, who works for the government, and nothing suggests a students' organization or an activist.
+
+Q 187 | com | Reading Comprehension
+Read the passage and answer the question. Passage: A few days ago, I ran into an old friend who is currently one of the officials deciding India's economic and financial policies. He asked, 'And so, how is IIT doing?' I responded with 'Not so well actually. Your market friendly policies have forced us to raise the fee. So, we have 50% fewer Ph.D. applicants this year.' Not batting an eyelid, he shot back, "obviously your Ph.D. students don't have any market value." Such people who look at everything as consumer products classify higher education as non-merit goods. Non-merit goods are those where only the individual benefits from acquiring them and not the society as a whole.
+Question: The friend of the author is ________.
+(1) A technocrat.
+(2) An alumnus of IIT.
+(3) A policy maker in the government.
+(4) An educationist.
+= 3
+~ The passage introduces the friend as "one of the officials deciding India's economic and financial policies", and the author later blames "your market friendly policies". So the friend is a policy maker in the government. Nothing in the passage says he is a technocrat, an IIT alumnus or an educationist; in fact his remark about Ph.D. students having no market value shows a purely economic view.
+
+Q 188 | com | Reading Comprehension
+Read the passage and answer the question. Passage: A few days ago, I ran into an old friend who is currently one of the officials deciding India's economic and financial policies. He asked, 'And so, how is IIT doing?' I responded with 'Not so well actually. Your market friendly policies have forced us to raise the fee. So, we have 50% fewer Ph.D. applicants this year.' Not batting an eyelid, he shot back, "obviously your Ph.D. students don't have any market value." Such people who look at everything as consumer products classify higher education as non-merit goods. Non-merit goods are those where only the individual benefits from acquiring them and not the society as a whole.
+Question: The author thinks increasing the fee has resulted in _____?
+(1) more admissions into Ph.D.
+(2) less number of applications for Ph.D.
+(3) increased number of applications for Ph.D.
+(4) hasn't made any difference.
+= 2
+~ The author says the policies "have forced us to raise the fee. So, we have 50% fewer Ph.D. applicants this year." The word "So" links the fee increase to the fall in applicants. Therefore, in the author's view, the higher fee has led to fewer applications for Ph.D., which is option 2. The other options contradict this clear statement.
+
+Q 189 | com | Reading Comprehension
+Read the passage and answer the question. Passage: A few days ago, I ran into an old friend who is currently one of the officials deciding India's economic and financial policies. He asked, 'And so, how is IIT doing?' I responded with 'Not so well actually. Your market friendly policies have forced us to raise the fee. So, we have 50% fewer Ph.D. applicants this year.' Not batting an eyelid, he shot back, "obviously your Ph.D. students don't have any market value." Such people who look at everything as consumer products classify higher education as non-merit goods. Non-merit goods are those where only the individual benefits from acquiring them and not the society as a whole.
+Question: The friend of the author is of the opinion that _______ .
+(1) education benefits neither society nor individual.
+(2) education benefits the society only.
+(3) education benefits both the society and the individual.
+(4) education benefits the individual only.
+= 4
+~ The friend looks at everything as a consumer product. The passage says such people classify higher education as a "non-merit good", and defines non-merit goods as those "where only the individual benefits from acquiring them and not the society as a whole". So the friend believes education benefits the individual only, which is option 4.
+
+Q 190 | com | Reading Comprehension
+Read the passage and answer the question. Passage: A few days ago, I ran into an old friend who is currently one of the officials deciding India's economic and financial policies. He asked, 'And so, how is IIT doing?' I responded with 'Not so well actually. Your market friendly policies have forced us to raise the fee. So, we have 50% fewer Ph.D. applicants this year.' Not batting an eyelid, he shot back, "obviously your Ph.D. students don't have any market value." Such people who look at everything as consumer products classify higher education as non-merit goods. Non-merit goods are those where only the individual benefits from acquiring them and not the society as a whole.
+Question: The express 'not batting an eyelid' means ____
+(1) not blinking the eye.
+(2) not telling a lie.
+(3) not telling the truth.
+(4) not showing any concern.
+= 4
+~ "Not to bat an eyelid" is an idiom meaning to show no surprise, shock or concern. In the passage the friend hears that Ph.D. applications have fallen by 50%, yet he replies at once without any sign of worry. So the expression means "not showing any concern". The literal meaning, not blinking the eye, is not what is intended, and it has nothing to do with lying or truth.
+
+Q 191 | com | Reading Comprehension
+Read the passage and answer the question. Passage: These gentlemen brought their respect for the law with them and proclaimed it loudly while in the very act of breaking the law. Theirs was the law of slavery. The law of free speech and the law for the protection of public meetings they trampled underfoot, while they greatly magnified the law of slavery... No right was deemed by the fathers of the Government more sacred than the right of speech. It was in their eyes, as in the eyes of all thoughtful men, the great moral renovator of society and government. Daniel Webster called it a homebred right, a fireside privilege. Liberty is meaningless where the right to utter one's thoughts and opinions has ceased to exist. That, of all rights, is the dread of tyrants. It is the right which they first of all strike down. They know its power. Thrones, dominions, principalities, and power, founded in justice and wrong, are sure to tremble, if men are allowed to reason of righteousness, temperance, and of a judgment to come in their presence. Slavery cannot tolerate free speech. Five years of its exercise would banish the auction block and break every chain in the South. They will have none of it there, for they have the power. But shall it be so here?
+Question: The author of the passage is against
+(1) Freedom of expression.
+(2) Law of slavery.
+(3) Liberty.
+(4) Temperance.
+= 2
+~ The author criticises "these gentlemen" who trampled the law of free speech while magnifying "the law of slavery". He praises the right of speech as sacred and says that free speech would "banish the auction block and break every chain in the South". So the author supports freedom of speech and liberty and is against the law of slavery, option 2.
+
+Q 192 | com | Reading Comprehension
+Read the passage and answer the question. Passage: These gentlemen brought their respect for the law with them and proclaimed it loudly while in the very act of breaking the law. Theirs was the law of slavery. The law of free speech and the law for the protection of public meetings they trampled underfoot, while they greatly magnified the law of slavery... No right was deemed by the fathers of the Government more sacred than the right of speech. It was in their eyes, as in the eyes of all thoughtful men, the great moral renovator of society and government. Daniel Webster called it a homebred right, a fireside privilege. Liberty is meaningless where the right to utter one's thoughts and opinions has ceased to exist. That, of all rights, is the dread of tyrants. It is the right which they first of all strike down. They know its power. Thrones, dominions, principalities, and power, founded in justice and wrong, are sure to tremble, if men are allowed to reason of righteousness, temperance, and of a judgment to come in their presence. Slavery cannot tolerate free speech. Five years of its exercise would banish the auction block and break every chain in the South. They will have none of it there, for they have the power. But shall it be so here?
+Question: What is 'the great moral renovator of society and government' according to the constitutional experts?
+(1) Injustice and wrong.
+(2) Thrones.
+(3) Principalities.
+(4) Right of speech.
+= 2
+~ TGCHE's master paper marks option 2, "Thrones", and that is the official answer kept here. Note, politely, that in the passage the sentence "It was in their eyes ... the great moral renovator of society and government" refers back to "the right of speech" in the previous sentence, so by the passage option 4 appears to be the intended meaning. Thrones are mentioned only as things that tremble before free speech.
+
+Q 193 | com | Reading Comprehension
+Read the passage and answer the question. Passage: These gentlemen brought their respect for the law with them and proclaimed it loudly while in the very act of breaking the law. Theirs was the law of slavery. The law of free speech and the law for the protection of public meetings they trampled underfoot, while they greatly magnified the law of slavery... No right was deemed by the fathers of the Government more sacred than the right of speech. It was in their eyes, as in the eyes of all thoughtful men, the great moral renovator of society and government. Daniel Webster called it a homebred right, a fireside privilege. Liberty is meaningless where the right to utter one's thoughts and opinions has ceased to exist. That, of all rights, is the dread of tyrants. It is the right which they first of all strike down. They know its power. Thrones, dominions, principalities, and power, founded in justice and wrong, are sure to tremble, if men are allowed to reason of righteousness, temperance, and of a judgment to come in their presence. Slavery cannot tolerate free speech. Five years of its exercise would banish the auction block and break every chain in the South. They will have none of it there, for they have the power. But shall it be so here?
+Question: What is the synonym for 'tyrant'?
+(1) Democrat
+(2) Dictator
+(3) Slave
+(4) King
+= 2
+~ A tyrant is a ruler who uses power cruelly and unjustly, with absolute control and no respect for people's rights. A dictator is a ruler with total power who governs without consent, so it is the closest synonym. A democrat supports rule by the people, the opposite idea. A slave is someone who is ruled, and a king need not be cruel or unjust.
+
+Q 194 | com | Reading Comprehension
+Read the passage and answer the question. Passage: These gentlemen brought their respect for the law with them and proclaimed it loudly while in the very act of breaking the law. Theirs was the law of slavery. The law of free speech and the law for the protection of public meetings they trampled underfoot, while they greatly magnified the law of slavery... No right was deemed by the fathers of the Government more sacred than the right of speech. It was in their eyes, as in the eyes of all thoughtful men, the great moral renovator of society and government. Daniel Webster called it a homebred right, a fireside privilege. Liberty is meaningless where the right to utter one's thoughts and opinions has ceased to exist. That, of all rights, is the dread of tyrants. It is the right which they first of all strike down. They know its power. Thrones, dominions, principalities, and power, founded in justice and wrong, are sure to tremble, if men are allowed to reason of righteousness, temperance, and of a judgment to come in their presence. Slavery cannot tolerate free speech. Five years of its exercise would banish the auction block and break every chain in the South. They will have none of it there, for they have the power. But shall it be so here?
+Question: Who called freedom of speech 'homebred right'?
+(1) The author.
+(2) The southerners.
+(3) Daniel Webster.
+(4) The gentlemen.
+= 3
+~ The passage says directly: "Daniel Webster called it a homebred right, a fireside privilege." Here "it" is the right of speech mentioned in the previous sentences. So the person who called freedom of speech a homebred right is Daniel Webster. The author only quotes him, and the gentlemen and southerners opposed free speech.
+
+Q 195 | com | Reading Comprehension
+Read the passage and answer the question. Passage: These gentlemen brought their respect for the law with them and proclaimed it loudly while in the very act of breaking the law. Theirs was the law of slavery. The law of free speech and the law for the protection of public meetings they trampled underfoot, while they greatly magnified the law of slavery... No right was deemed by the fathers of the Government more sacred than the right of speech. It was in their eyes, as in the eyes of all thoughtful men, the great moral renovator of society and government. Daniel Webster called it a homebred right, a fireside privilege. Liberty is meaningless where the right to utter one's thoughts and opinions has ceased to exist. That, of all rights, is the dread of tyrants. It is the right which they first of all strike down. They know its power. Thrones, dominions, principalities, and power, founded in justice and wrong, are sure to tremble, if men are allowed to reason of righteousness, temperance, and of a judgment to come in their presence. Slavery cannot tolerate free speech. Five years of its exercise would banish the auction block and break every chain in the South. They will have none of it there, for they have the power. But shall it be so here?
+Question: When does liberty become meaningless?
+(1) If the law of slavery is not imposed.
+(2) If there are no restrictions on speech.
+(3) If there is excess of liberty.
+(4) If one is not allowed to express one's thoughts and opinions.
+= 4
+~ The passage states: "Liberty is meaningless where the right to utter one's thoughts and opinions has ceased to exist." So liberty loses its meaning when one is not allowed to express one's thoughts and opinions, option 4. The other options go against the passage, which praises free speech and opposes slavery.
+
+Q 196 | com | Reading Comprehension
+Read the passage and answer the question. Passage: The two teachers who helped Gandhiji to found Sevagram were previously associated with Tagore's Indian Centre for International Education at Shantiniketan. There, the great poet, artist, and international lecturer, conceived and brought to birth a plan of education completely short of the super facilities of western pedagogy. Nothing was supplied unless it contributed the immediate extension of the humanity of the students. Tagore's 'Invitation to the world' was based upon certain tangible educational goals. First, to concentrate in Shantiniketan, in the midst of the ashram educational canopy (ashram originally meant 'work' of a practical nature) the different cultures of the East, especially those having their origin in India or sheltered and fostered there. Secondly, to lay in Shantiniketan and in the rural Reconstruction Department in Surul (named Sriniketan), the foundations of a happy, contented and human life for the villagers. In the rural Institute, practical work is done in farm and field in addition to classroom training. Experiments on useful lines go on constantly. Tagore's philosophy of a complete life thus made him link up vocational training with mental development and a culture that is broad-based on the whole human experience. Third, to seek to establish a living relationship between East and West, to promote inter-cultural and inter-racial amity and understanding, and to fulfil the highest mission of the present age—the unification of mankind.
+Question: Tagore's Indian Centre for International Education was at
+(1) Sevagram.
+(2) Rural Reconstruction Department.
+(3) Shantiniketan.
+(4) Poona.
+= 3
+~ The first sentence says the two teachers "were previously associated with Tagore's Indian Centre for International Education at Shantiniketan." So the centre was at Shantiniketan. Sevagram is the place Gandhiji founded with their help, and the Rural Reconstruction Department was at Surul (Sriniketan). Poona is not mentioned in the passage.
+
+Q 197 | com | Reading Comprehension
+Read the passage and answer the question. Passage: The two teachers who helped Gandhiji to found Sevagram were previously associated with Tagore's Indian Centre for International Education at Shantiniketan. There, the great poet, artist, and international lecturer, conceived and brought to birth a plan of education completely short of the super facilities of western pedagogy. Nothing was supplied unless it contributed the immediate extension of the humanity of the students. Tagore's 'Invitation to the world' was based upon certain tangible educational goals. First, to concentrate in Shantiniketan, in the midst of the ashram educational canopy (ashram originally meant 'work' of a practical nature) the different cultures of the East, especially those having their origin in India or sheltered and fostered there. Secondly, to lay in Shantiniketan and in the rural Reconstruction Department in Surul (named Sriniketan), the foundations of a happy, contented and human life for the villagers. In the rural Institute, practical work is done in farm and field in addition to classroom training. Experiments on useful lines go on constantly. Tagore's philosophy of a complete life thus made him link up vocational training with mental development and a culture that is broad-based on the whole human experience. Third, to seek to establish a living relationship between East and West, to promote inter-cultural and inter-racial amity and understanding, and to fulfil the highest mission of the present age—the unification of mankind.
+Question: Which of the following statements are true?
+a. Tagore was interested in western pedagogy.
+b. Tagore's focus in education was on practical work.
+c. Tagore's concept of education aimed at fulfilling the highest mission of the unification of mankind.
+d. Tagore aimed at a happy, contented and human life for the cities
+(1) a and b
+(2) b and c
+(3) c and d
+(4) a and d
+= 2
+~ Statement a is false: his plan was "completely short of the super facilities of western pedagogy". Statement b is true: ashram meant practical work, and practical work in farm and field was done along with classroom training. Statement c is true: his third goal was "the unification of mankind". Statement d is false: the happy, contented life was planned for the villagers, not cities. So b and c are true.
+
+Q 198 | com | Reading Comprehension
+Read the passage and answer the question. Passage: The two teachers who helped Gandhiji to found Sevagram were previously associated with Tagore's Indian Centre for International Education at Shantiniketan. There, the great poet, artist, and international lecturer, conceived and brought to birth a plan of education completely short of the super facilities of western pedagogy. Nothing was supplied unless it contributed the immediate extension of the humanity of the students. Tagore's 'Invitation to the world' was based upon certain tangible educational goals. First, to concentrate in Shantiniketan, in the midst of the ashram educational canopy (ashram originally meant 'work' of a practical nature) the different cultures of the East, especially those having their origin in India or sheltered and fostered there. Secondly, to lay in Shantiniketan and in the rural Reconstruction Department in Surul (named Sriniketan), the foundations of a happy, contented and human life for the villagers. In the rural Institute, practical work is done in farm and field in addition to classroom training. Experiments on useful lines go on constantly. Tagore's philosophy of a complete life thus made him link up vocational training with mental development and a culture that is broad-based on the whole human experience. Third, to seek to establish a living relationship between East and West, to promote inter-cultural and inter-racial amity and understanding, and to fulfil the highest mission of the present age—the unification of mankind.
+Question: Tagore's Rural Reconstruction Department was interested in
+(1) Strict class room training alone.
+(2) Western culture.
+(3) Classroom training as well as practical work in farms.
+(4) Education without goals.
+= 3
+~ The passage says that in the rural Institute (the Rural Reconstruction Department at Surul, named Sriniketan), "practical work is done in farm and field in addition to classroom training." So it combined classroom training with practical farm work, option 3. It was not classroom training alone, and the passage stresses Tagore's tangible educational goals, so "education without goals" is wrong.
+
+Q 199 | com | Reading Comprehension
+Read the passage and answer the question. Passage: The two teachers who helped Gandhiji to found Sevagram were previously associated with Tagore's Indian Centre for International Education at Shantiniketan. There, the great poet, artist, and international lecturer, conceived and brought to birth a plan of education completely short of the super facilities of western pedagogy. Nothing was supplied unless it contributed the immediate extension of the humanity of the students. Tagore's 'Invitation to the world' was based upon certain tangible educational goals. First, to concentrate in Shantiniketan, in the midst of the ashram educational canopy (ashram originally meant 'work' of a practical nature) the different cultures of the East, especially those having their origin in India or sheltered and fostered there. Secondly, to lay in Shantiniketan and in the rural Reconstruction Department in Surul (named Sriniketan), the foundations of a happy, contented and human life for the villagers. In the rural Institute, practical work is done in farm and field in addition to classroom training. Experiments on useful lines go on constantly. Tagore's philosophy of a complete life thus made him link up vocational training with mental development and a culture that is broad-based on the whole human experience. Third, to seek to establish a living relationship between East and West, to promote inter-cultural and inter-racial amity and understanding, and to fulfil the highest mission of the present age—the unification of mankind.
+Question: Tagore's concept of education is
+(1) Holistic.
+(2) Partial.
+(3) Theoretical.
+(4) Abstract.
+= 1
+~ Holistic means dealing with the whole of something rather than separate parts. The passage says Tagore's "philosophy of a complete life" linked vocational training with mental development and a culture "broad-based on the whole human experience". This whole-person approach is holistic. It was practical, not theoretical or abstract, and complete rather than partial.
+
+Q 200 | com | Reading Comprehension
+Read the passage and answer the question. Passage: The two teachers who helped Gandhiji to found Sevagram were previously associated with Tagore's Indian Centre for International Education at Shantiniketan. There, the great poet, artist, and international lecturer, conceived and brought to birth a plan of education completely short of the super facilities of western pedagogy. Nothing was supplied unless it contributed the immediate extension of the humanity of the students. Tagore's 'Invitation to the world' was based upon certain tangible educational goals. First, to concentrate in Shantiniketan, in the midst of the ashram educational canopy (ashram originally meant 'work' of a practical nature) the different cultures of the East, especially those having their origin in India or sheltered and fostered there. Secondly, to lay in Shantiniketan and in the rural Reconstruction Department in Surul (named Sriniketan), the foundations of a happy, contented and human life for the villagers. In the rural Institute, practical work is done in farm and field in addition to classroom training. Experiments on useful lines go on constantly. Tagore's philosophy of a complete life thus made him link up vocational training with mental development and a culture that is broad-based on the whole human experience. Third, to seek to establish a living relationship between East and West, to promote inter-cultural and inter-racial amity and understanding, and to fulfil the highest mission of the present age—the unification of mankind.
+Question: Tagore wanted to promote
+(1) Gulf between East and West.
+(2) Disintegration of mankind.
+(3) Inter-cultural and inter-racial amity.
+(4) Parochial attitude.
+= 3
+~ Tagore's third goal, as given in the passage, was "to establish a living relationship between East and West, to promote inter-cultural and inter-racial amity and understanding". So he wanted to promote inter-cultural and inter-racial amity. The other options are the opposite of his aims: he wanted to bridge, not widen, the gulf between East and West and to unify mankind, not divide it.
+
