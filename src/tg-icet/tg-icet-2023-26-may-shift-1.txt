@@ -1,0 +1,1921 @@
+# TS ICET 2023, 26 May 2023, Shift 1: TSCHE's own master question paper from icet.tgche.ac.in (Test Papers), with the answer of every question as marked in it (Actual Answer Key). Analytical Ability 1–75, Mathematical Ability 76–150, Communication Ability 151–200. English text (the paper prints English and Telugu).
+
+Q 1 | ana | Data Sufficiency
+Directions: Each question is followed by two statements, (I) and (II). Mark (1) if statement (I) alone is sufficient but (II) alone is not; (2) if statement (II) alone is sufficient but (I) alone is not; (3) if both statements together are sufficient but neither alone is; (4) if both statements together are not sufficient and more data is needed.
+What is the third term of that geometric progression?
+(I) The fifth term of that geometric progression is 32.
+(II) Product of the first five terms of that geometric progression is 1024.
+(1) Statement (I) alone is sufficient
+(2) Statement (II) alone is sufficient
+(3) Both statements together are sufficient
+(4) Both statements together are not sufficient
+= 2
+~ In a GP the first five terms are a₃/r², a₃/r, a₃, a₃r, a₃r², so their product is a₃⁵. From (II), a₃⁵ = 1024 = 4⁵, so the third term is 4. Statement (I) gives only a₅ = a₃r² = 32, which has many solutions (r unknown). So (II) alone is sufficient: answer (2).
+
+Q 2 | ana | Data Sufficiency
+Directions: Each question is followed by two statements, (I) and (II). Mark (1) if statement (I) alone is sufficient but (II) alone is not; (2) if statement (II) alone is sufficient but (I) alone is not; (3) if both statements together are sufficient but neither alone is; (4) if both statements together are not sufficient and more data is needed.
+What is the value of sin θ?
+(I) cos θ = 4/5
+(II) tan θ is negative
+(1) Statement (I) alone is sufficient
+(2) Statement (II) alone is sufficient
+(3) Both statements together are sufficient
+(4) Both statements together are not sufficient
+= 3
+~ From (I), sin²θ = 1 − 16/25 = 9/25, so sin θ = ±3/5; the sign is unknown. (II) alone gives no size at all. Together: cos θ is positive and tan θ is negative, so sin θ must be negative (fourth quadrant), giving sin θ = −3/5. Both statements are needed: answer (3).
+
+Q 3 | ana | Data Sufficiency
+Directions: Each question is followed by two statements, (I) and (II). Mark (1) if statement (I) alone is sufficient but (II) alone is not; (2) if statement (II) alone is sufficient but (I) alone is not; (3) if both statements together are sufficient but neither alone is; (4) if both statements together are not sufficient and more data is needed.
+What is the value of x?
+(I) x + y = 24
+(II) x² + y² = 2⁹⁶
+(1) Statement (I) alone is sufficient
+(2) Statement (II) alone is sufficient
+(3) Both statements together are sufficient
+(4) Both statements together are not sufficient
+= 4
+~ Neither statement alone fixes x. Together, x and y are the roots of t² − 24t + xy = 0 with xy = (24² − 2⁹⁶)/2, so x is one of two different roots, and the equations are symmetric in x and y – we cannot tell which root is x. Hence even both statements together do not give a unique x: answer (4).
+
+Q 4 | ana | Data Sufficiency
+Directions: Each question is followed by two statements, (I) and (II). Mark (1) if statement (I) alone is sufficient but (II) alone is not; (2) if statement (II) alone is sufficient but (I) alone is not; (3) if both statements together are sufficient but neither alone is; (4) if both statements together are not sufficient and more data is needed.
+Is b > a?
+(I) x + 3 is a factor of x⁶ − 27ᵇ.
+(II) x − 2 is a factor of x² − 4aᵇ.
+(1) Statement (I) alone is sufficient
+(2) Statement (II) alone is sufficient
+(3) Both statements together are sufficient
+(4) Both statements together are not sufficient
+= 3
+~ From (I), putting x = −3: 729 − 27ᵇ = 0, so 3⁶ = 3³ᵇ and b = 2. This alone says nothing about a. From (II), putting x = 2: 4 − 4aᵇ = 0, so aᵇ = 1, which alone cannot fix a and b. Together, a² = 1, so a = ±1 < 2 = b. Yes, b > a, using both statements: answer (3).
+
+Q 5 | ana | Data Sufficiency
+Directions: Each question is followed by two statements, (I) and (II). Mark (1) if statement (I) alone is sufficient but (II) alone is not; (2) if statement (II) alone is sufficient but (I) alone is not; (3) if both statements together are sufficient but neither alone is; (4) if both statements together are not sufficient and more data is needed.
+What is the angle subtended by the sector at the centre of the circle?
+(I) Perimeter of the sector is 16 cm.
+(II) Arc length of the sector is 10 cm.
+(1) Statement (I) alone is sufficient
+(2) Statement (II) alone is sufficient
+(3) Both statements together are sufficient
+(4) Both statements together are not sufficient
+= 3
+~ The perimeter of a sector is 2r + l and the angle is θ = l/r radians. (I) or (II) alone leaves r or l unknown. Together, 2r + 10 = 16 gives r = 3 cm, so θ = 10/3 radians. Both statements are needed: answer (3).
+
+Q 6 | ana | Data Sufficiency
+Directions: Each question is followed by two statements, (I) and (II). Mark (1) if statement (I) alone is sufficient but (II) alone is not; (2) if statement (II) alone is sufficient but (I) alone is not; (3) if both statements together are sufficient but neither alone is; (4) if both statements together are not sufficient and more data is needed.
+What is the median of the integers in set S consisting of six integers?
+(I) Range of the set is 40.
+(II) Arithmetic mean of the integers in S is 15.
+(1) Statement (I) alone is sufficient
+(2) Statement (II) alone is sufficient
+(3) Both statements together are sufficient
+(4) Both statements together are not sufficient
+= 4
+~ The median of six integers is the average of the 3rd and 4th values. Knowing only the range (largest − smallest = 40) and the mean (sum = 90) still allows many different middle values, e.g. {0, 0, 10, 10, 30, 40} has median 10 while {0, 5, 20, 20, 5, 40} sorted {0, 5, 5, 20, 20, 40} has median 12.5. So even together the data are not sufficient: answer (4).
+
+Q 7 | ana | Data Sufficiency
+Directions: Each question is followed by two statements, (I) and (II). Mark (1) if statement (I) alone is sufficient but (II) alone is not; (2) if statement (II) alone is sufficient but (I) alone is not; (3) if both statements together are sufficient but neither alone is; (4) if both statements together are not sufficient and more data is needed.
+Is x + y > 0?
+(I) 2 log₁₀ x + 2 log₁₀ y = 10
+(II) log_y x = 0
+(1) Statement (I) alone is sufficient
+(2) Statement (II) alone is sufficient
+(3) Both statements together are sufficient
+(4) Both statements together are not sufficient
+= 2
+~ From (II), log_y x = 0 means x = 1 and the base y must be positive (y ≠ 1), so x + y > 0: (II) alone answers the question. The official key is (2). Note, however, that (I) also needs x > 0 and y > 0 for the logarithms to exist, so it too gives x + y > 0; on that reading 'either statement alone' would be correct, which is not an option. We keep TGCHE's key (2).
+
+Q 8 | ana | Data Sufficiency
+Directions: Each question is followed by two statements, (I) and (II). Mark (1) if statement (I) alone is sufficient but (II) alone is not; (2) if statement (II) alone is sufficient but (I) alone is not; (3) if both statements together are sufficient but neither alone is; (4) if both statements together are not sufficient and more data is needed.
+Is x a perfect square of an integer?
+(I) x leaves remainder 2 when divided by 4.
+(II) x leaves remainder 1 when divided by 4.
+(1) Statement (I) alone is sufficient
+(2) Statement (II) alone is sufficient
+(3) Both statements together are sufficient
+(4) Both statements together are not sufficient
+= 1
+~ A perfect square leaves remainder 0 or 1 when divided by 4 (even squares give 0, odd squares give 1). So (I), remainder 2, answers 'No, x is not a perfect square'. Statement (II) does not decide: 9 leaves remainder 1 and is a square, while 5 leaves remainder 1 and is not. Answer (1).
+
+Q 9 | ana | Data Sufficiency
+Directions: Each question is followed by two statements, (I) and (II). Mark (1) if statement (I) alone is sufficient but (II) alone is not; (2) if statement (II) alone is sufficient but (I) alone is not; (3) if both statements together are sufficient but neither alone is; (4) if both statements together are not sufficient and more data is needed.
+If a, b, c are real numbers, are the roots of the quadratic equation ax² + bx + c = 0 (a ≠ 0) imaginary?
+(I) a + c > 0
+(II) a·c < 0
+(1) Statement (I) alone is sufficient
+(2) Statement (II) alone is sufficient
+(3) Both statements together are sufficient
+(4) Both statements together are not sufficient
+= 2
+~ The roots are imaginary when b² − 4ac < 0. From (II), ac < 0 makes −4ac positive, so b² − 4ac > 0 and the roots are real: the question is answered ('No'). Statement (I), a + c > 0, does not decide, since the discriminant depends on b and the product ac. Answer (2).
+
+Q 10 | ana | Data Sufficiency
+Directions: Each question is followed by two statements, (I) and (II). Mark (1) if statement (I) alone is sufficient but (II) alone is not; (2) if statement (II) alone is sufficient but (I) alone is not; (3) if both statements together are sufficient but neither alone is; (4) if both statements together are not sufficient and more data is needed.
+If A, B are two sets such that n(A ∪ B) = 75, then what is the number of elements in the set A ∩ B? (Here n(S) denotes the number of elements in the set S)
+(I) n(A) = 60
+(II) n(B) = 50
+(1) Statement (I) alone is sufficient
+(2) Statement (II) alone is sufficient
+(3) Both statements together are sufficient
+(4) Both statements together are not sufficient
+= 3
+~ Use n(A ∩ B) = n(A) + n(B) − n(A ∪ B). Each statement alone gives only one of n(A), n(B). Together, n(A ∩ B) = 60 + 50 − 75 = 35. Both statements are needed: answer (3). This is the standard formula for two overlapping sets.
+
+Q 11 | ana | Data Sufficiency
+Directions: Each question is followed by two statements, (I) and (II). Mark (1) if statement (I) alone is sufficient but (II) alone is not; (2) if statement (II) alone is sufficient but (I) alone is not; (3) if both statements together are sufficient but neither alone is; (4) if both statements together are not sufficient and more data is needed.
+What is the average of the real numbers a + 7, b − 3, c + 14, d − 5?
+(I) a − b + c − d = 0
+(II) a + b + c + d = 63
+(1) Statement (I) alone is sufficient
+(2) Statement (II) alone is sufficient
+(3) Both statements together are sufficient
+(4) Both statements together are not sufficient
+= 2
+~ The sum of the four numbers is (a + b + c + d) + 7 − 3 + 14 − 5 = (a + b + c + d) + 13. From (II) this is 63 + 13 = 76, so the average is 76/4 = 19. Statement (I) does not give a + b + c + d. Answer (2).
+
+Q 12 | ana | Data Sufficiency
+Directions: Each question is followed by two statements, (I) and (II). Mark (1) if statement (I) alone is sufficient but (II) alone is not; (2) if statement (II) alone is sufficient but (I) alone is not; (3) if both statements together are sufficient but neither alone is; (4) if both statements together are not sufficient and more data is needed.
+What is the ratio of the areas of a circle and a square?
+(I) The radius of the circle is 4 cm.
+(II) The circle circumscribes the square.
+(1) Statement (I) alone is sufficient
+(2) Statement (II) alone is sufficient
+(3) Both statements together are sufficient
+(4) Both statements together are not sufficient
+= 3
+~ If the circle circumscribes the square, the square's diagonal is 2r, so its area is 2r², and the ratio of areas is πr² : 2r² = π : 2. TGCHE's key is (3), taking both statements; strictly, (II) alone already gives π : 2 because r cancels, so (2) looks more accurate. (I) alone is clearly not enough. We keep the official answer (3).
+
+Q 13 | ana | Data Sufficiency
+Directions: Each question is followed by two statements, (I) and (II). Mark (1) if statement (I) alone is sufficient but (II) alone is not; (2) if statement (II) alone is sufficient but (I) alone is not; (3) if both statements together are sufficient but neither alone is; (4) if both statements together are not sufficient and more data is needed.
+What is the rate of simple interest?
+(I) Principal is Rs. 1000.
+(II) Amount in 3 years Rs. 1195.
+(1) Statement (I) alone is sufficient
+(2) Statement (II) alone is sufficient
+(3) Both statements together are sufficient
+(4) Both statements together are not sufficient
+= 3
+~ Simple interest for 3 years = 1195 − 1000 = Rs. 195, so the rate = 195 × 100/(1000 × 3) = 6.5% per annum. This needs both the principal from (I) and the amount from (II); neither alone is enough. Answer (3).
+
+Q 14 | ana | Data Sufficiency
+Directions: Each question is followed by two statements, (I) and (II). Mark (1) if statement (I) alone is sufficient but (II) alone is not; (2) if statement (II) alone is sufficient but (I) alone is not; (3) if both statements together are sufficient but neither alone is; (4) if both statements together are not sufficient and more data is needed.
+What is the profit/loss percent earned/incurred by selling an article for Rs. 24000?
+(I) The difference between the cost price and the selling price of the article is Rs. 9600.
+(II) The ratio of the selling price to the cost price of the article is 5:3.
+(1) Statement (I) alone is sufficient
+(2) Statement (II) alone is sufficient
+(3) Both statements together are sufficient
+(4) Both statements together are not sufficient
+= 2
+~ From (II), SP : CP = 5 : 3, so there is a profit of 2/3 of CP, i.e. 66⅔%, whatever the actual prices. Statement (I) does not say whether the cost price is 9600 more or less than the selling price, so it could be a profit or a loss. Answer (2).
+
+Q 15 | ana | Data Sufficiency
+Directions: Each question is followed by two statements, (I) and (II). Mark (1) if statement (I) alone is sufficient but (II) alone is not; (2) if statement (II) alone is sufficient but (I) alone is not; (3) if both statements together are sufficient but neither alone is; (4) if both statements together are not sufficient and more data is needed.
+If the persons M, N, D, P and K are arranged in the decreasing order of their earnings, then who is the last but one among them?
+(I) M earns more than P who earns less than K.
+(II) N earns more than M and P but less than only D.
+(1) Statement (I) alone is sufficient
+(2) Statement (II) alone is sufficient
+(3) Both statements together are sufficient
+(4) Both statements together are not sufficient
+= 4
+~ From (II), D is first and N second, with M and P below N. From (I), P earns less than M and K. Together, P is last, but we cannot tell whether M or K earns more, so the last but one can be M or K. Even both statements are not sufficient: answer (4).
+
+Q 16 | ana | Data Sufficiency
+Directions: Each question is followed by two statements, (I) and (II). Mark (1) if statement (I) alone is sufficient but (II) alone is not; (2) if statement (II) alone is sufficient but (I) alone is not; (3) if both statements together are sufficient but neither alone is; (4) if both statements together are not sufficient and more data is needed.
+How many sons does the person P have?
+(I) S and T are brothers of M.
+(II) The mother of T is P and P has only one daughter.
+(1) Statement (I) alone is sufficient
+(2) Statement (II) alone is sufficient
+(3) Both statements together are sufficient
+(4) Both statements together are not sufficient
+= 3
+~ From (I), S and T are male and are siblings of M. From (II), P is the mother of T, so S, T and M are P's children, and P has only one daughter. TGCHE's key takes M as that daughter, giving P two sons, S and T, so both statements are needed: answer (3). Note that M's gender is not actually stated, so the data are arguably incomplete; we keep the official key.
+
+Q 17 | ana | Data Sufficiency
+Directions: Each question is followed by two statements, (I) and (II). Mark (1) if statement (I) alone is sufficient but (II) alone is not; (2) if statement (II) alone is sufficient but (I) alone is not; (3) if both statements together are sufficient but neither alone is; (4) if both statements together are not sufficient and more data is needed.
+Among six persons A, B, C, D, E, F who is the tallest person?
+(I) A is shorter than only two persons. E is taller than F and shorter than C. C is shorter than A and B is shorter than D.
+(II) C is taller than only two persons. B is taller than A and E is taller than F only.
+(1) Statement (I) alone is sufficient
+(2) Statement (II) alone is sufficient
+(3) Both statements together are sufficient
+(4) Both statements together are not sufficient
+= 1
+~ From (I), A is third tallest. C, E and F are all shorter than A (F < E < C < A), so the two people taller than A must be B and D, and B < D. Hence D is the tallest, from (I) alone. Statement (II) gives F < E < C, B > A but says nothing to place D. Answer (1).
+
+Q 18 | ana | Data Sufficiency
+Directions: Each question is followed by two statements, (I) and (II). Mark (1) if statement (I) alone is sufficient but (II) alone is not; (2) if statement (II) alone is sufficient but (I) alone is not; (3) if both statements together are sufficient but neither alone is; (4) if both statements together are not sufficient and more data is needed.
+What is the value of (x + y + z)²/(x² + xy + y²)?
+(I) x : y = 3 : 4
+(II) y : z = 3 : 4
+(1) Statement (I) alone is sufficient
+(2) Statement (II) alone is sufficient
+(3) Both statements together are sufficient
+(4) Both statements together are not sufficient
+= 3
+~ The expression is homogeneous of degree 0, so we need the ratio x : y : z. (I) gives only x : y and (II) only y : z. Together, x : y : z = 9 : 12 : 16, and the value is (37)²/(81 + 108 + 144) = 1369/333. Both are needed: answer (3).
+
+Q 19 | ana | Data Sufficiency
+Directions: Each question is followed by two statements, (I) and (II). Mark (1) if statement (I) alone is sufficient but (II) alone is not; (2) if statement (II) alone is sufficient but (I) alone is not; (3) if both statements together are sufficient but neither alone is; (4) if both statements together are not sufficient and more data is needed.
+Five persons A, B, C, D and E are sitting along a circular table facing the centre. Who is sitting to the immediate left of D?
+(I) C is sitting second to the left of A. B and D are immediate neighbours of each other.
+(II) D is sitting to the immediate left of B. E is not an immediate neighbour of D and B.
+(1) Statement (I) alone is sufficient
+(2) Statement (II) alone is sufficient
+(3) Both statements together are sufficient
+(4) Both statements together are not sufficient
+= 3
+~ From (II), going to the left: B, D, then two seats, with E not next to D or B, so the order to the left is B, D, ?, E, ?. A and C fill the two blanks, so (II) alone cannot say who is left of D. Adding (I), C is second to the left of A, which fits only B, D, A, E, C. So A is to the immediate left of D. Both statements are needed: answer (3).
+
+Q 20 | ana | Data Sufficiency
+Directions: Each question is followed by two statements, (I) and (II). Mark (1) if statement (I) alone is sufficient but (II) alone is not; (2) if statement (II) alone is sufficient but (I) alone is not; (3) if both statements together are sufficient but neither alone is; (4) if both statements together are not sufficient and more data is needed.
+How is A related to B?
+(I) C is a brother of B.
+(II) A is a daughter of C.
+(1) Statement (I) alone is sufficient
+(2) Statement (II) alone is sufficient
+(3) Both statements together are sufficient
+(4) Both statements together are not sufficient
+= 3
+~ (I) alone does not mention A, and (II) alone does not mention B. Together: A is the daughter of C, and C is B's brother, so A is B's niece. Both statements are needed: answer (3). Since A is female, she is the niece (not the nephew) of B; without either statement the link through C would be missing.
+
+Q 21 | ana | Sequences & Series
+In each question two pairs of groups (of letters, or letters and numbers) are given. The pattern in one pair is followed by the other pair. Fill in the blank.
+DBCE : QOPR :: JLKI : ____
+(1) WXYV
+(2) WYVX
+(3) WYXV
+(4) YWXU
+= 3
+~ Each letter of DBCE moves 13 places forward: D(4)→Q(17), B(2)→O(15), C(3)→P(16), E(5)→R(18). Applying +13 to JLKI: J(10)→W(23), L(12)→Y(25), K(11)→X(24), I(9)→V(22). The answer is WYXV, option (3). Check: the gap of 13 letters holds for every letter of both pairs, so the pattern is consistent.
+
+Q 22 | ana | Sequences & Series
+In each question two pairs of groups (of letters, or letters and numbers) are given. The pattern in one pair is followed by the other pair. Fill in the blank.
+RING : 57 :: PUSH : ____
+(1) 85
+(2) 80
+(3) 75
+(4) 70
+= 1
+~ Add the alphabet positions of the letters and add the vowel once more. RING: R18 + I9 + N14 + G7 = 48, plus the vowel I (9) = 57. PUSH: P16 + U21 + S19 + H8 = 64, plus the vowel U (21) = 85. The answer is option (1).
+
+Q 23 | ana | Sequences & Series
+In each question two pairs of groups (of letters, or letters and numbers) are given. The pattern in one pair is followed by the other pair. Fill in the blank.
+624 : 48 :: 736 : ____
+(1) 126
+(2) 174
+(3) 182
+(4) 198
+= 1
+~ The number on the right is the product of the digits on the left: 6 × 2 × 4 = 48. So 736 gives 7 × 3 × 6 = 126. The answer is option (1). Check with the first pair once more: 6 × 2 = 12 and 12 × 4 = 48, so the rule fits.
+
+Q 24 | ana | Sequences & Series
+In each question two pairs of groups (of letters, or letters and numbers) are given. The pattern in one pair is followed by the other pair. Fill in the blank.
+2²3³ : 12 :: 5³7³ : ____
+(1) 18
+(2) 27
+(3) 16
+(4) 12
+= 3
+~ The number on the right is the number of divisors of the number on the left. For 2²·3³ the divisor count is (2 + 1)(3 + 1) = 12. For 5³·7³ it is (3 + 1)(3 + 1) = 16. The answer is option (3).
+
+Q 25 | ana | Sequences & Series
+In each question two pairs of groups (of letters, or letters and numbers) are given. The pattern in one pair is followed by the other pair. Fill in the blank.
+BC(0503) : DE(0706) :: GH(1009) : JM(____)
+(1) 1312
+(2) 1510
+(3) 1512
+(4) 1310
+= 3
+~ In DE(0706) and GH(1009) the code is the second letter's position + 2 followed by the first letter's position + 2: E5+2 = 07, D4+2 = 06; H8+2 = 10, G7+2 = 09. For JM: M13 + 2 = 15 and J10 + 2 = 12, giving 1512. (The first pair, BC(0503), does not fit this rule exactly.) The answer is option (3).
+
+Q 26 | ana | Sequences & Series
+In each question two pairs of groups (of letters, or letters and numbers) are given. The pattern in one pair is followed by the other pair. Fill in the blank.
+ENGLISH : 130 :: SANSKRIT : ____
+(1) 125
+(2) 137
+(3) 148
+(4) 151
+= 4
+~ TGCHE's master paper marks 151, option (4). We could not find a simple rule that gives both numbers: the plain sum of alphabet positions is 74 for ENGLISH and 111 for SANSKRIT, which does not lead to 130 in a way that also gives one of the options for SANSKRIT. The official answer 151 is kept as marked; treat this question as one where the intended pattern is unclear.
+
+Q 27 | ana | Sequences & Series
+In each question two pairs of groups (of letters, or letters and numbers) are given. The pattern in one pair is followed by the other pair. Fill in the blank.
+4DH : 12LP :: ____ : 14NR
+(1) 13DQ
+(2) 14ER
+(3) 6FJ
+(4) 6GI
+= 3
+~ In each group the number is the position of the first letter, and the second letter is 4 places after the first: 4DH (D = 4, H = 8), 12LP (L = 12, P = 16). The second group is 8 places ahead of the first. Going 8 places back from 14NR gives 6FJ (F = 6, J = 10). The answer is option (3).
+
+Q 28 | ana | Sequences & Series
+In each question two pairs of groups (of letters, or letters and numbers) are given. The pattern in one pair is followed by the other pair. Fill in the blank.
+144 : 20736 : 288 : ____
+(1) 82941
+(2) 82942
+(3) 82943
+(4) 82944
+= 4
+~ 20736 = 144². By the same rule the blank is 288² = 82944. The answer is option (4). So the rule is 'the second number is the square of the first'. A quick check of the last digit helps: 288 ends in 8 and 8² = 64 ends in 4, so only 82944 can be right.
+
+Q 29 | ana | Sequences & Series
+In each question two pairs of groups (of letters, or letters and numbers) are given. The pattern in one pair is followed by the other pair. Fill in the blank.
+RSab : STcd :: ____ : UVxy
+(1) TUvw
+(2) VWwx
+(3) VWxz
+(4) WXya
+= 1
+~ From the first group to the second, the capital letters move 1 place (R→S, S→T) and the small letters move 2 places (a→c, b→d). Working backwards from UVxy: U−1 = T, V−1 = U, x−2 = v, y−2 = w, giving TUvw. The answer is option (1).
+
+Q 30 | ana | Sequences & Series
+In each question two pairs of groups (of letters, or letters and numbers) are given. The pattern in one pair is followed by the other pair. Fill in the blank.
+257 : G :: 879 : ____
+(1) J
+(2) K
+(3) L
+(4) M
+= 3
+~ Half the sum of the digits gives the letter's position. 2 + 5 + 7 = 14, half is 7 = G. 8 + 7 + 9 = 24, half is 12 = L. The answer is option (3). Check the first pair again: 14 ÷ 2 = 7 and G is the 7th letter. The other options J, K and M correspond to 10, 11 and 13, which do not fit.
+
+Q 31 | ana | Sequences & Series
+Pick the odd one out.
+15, 35, 143, 323, 437, 899, 1763
+(1) 143
+(2) 323
+(3) 437
+(4) 899
+= 3
+~ Each number is a product of twin primes: 15 = 3 × 5, 35 = 5 × 7, 143 = 11 × 13, 323 = 17 × 19, 899 = 29 × 31, 1763 = 41 × 43. But 437 = 19 × 23, and 19 and 23 are not twin primes. So 437 is the odd one, option (3).
+
+Q 32 | ana | Sequences & Series
+Pick the odd one out.
+x² − 8x + 15, x² − 12x + 35, x² − 18x + 77, x² − 24x + 143, x² − 36x + 323, x² − 60x + 899, x² − 84x + 1763
+(1) x² − 84x + 1763
+(2) x² − 36x + 323
+(3) x² − 24x + 143
+(4) x² − 18x + 77
+= 4
+~ Factorise each: (x − 3)(x − 5), (x − 5)(x − 7), (x − 7)(x − 11), (x − 11)(x − 13), (x − 17)(x − 19), (x − 29)(x − 31), (x − 41)(x − 43). All have twin-prime roots except x² − 18x + 77, whose roots 7 and 11 are not twin primes. Answer (4).
+
+Q 33 | ana | Sequences & Series
+Pick the odd one out.
+125, 343, 729, 1331, 2197, 4913, 6859
+(1) 4913
+(2) 1331
+(3) 729
+(4) 125
+= 3
+~ These are cubes: 5³, 7³, 9³, 11³, 13³, 17³, 19³. All the bases are prime except 9. So 729 = 9³ is the odd one, option (3). So the series is the cubes of odd primes, and 9 breaks the pattern because 9 = 3 × 3 is composite. The other options 4913 = 17³, 1331 = 11³ and 125 = 5³ all fit.
+
+Q 34 | ana | Sequences & Series
+Pick the odd one out.
+Crowd, Union, Swarm, Team, Flock, Throng
+(1) Crowd
+(2) Flock
+(3) Team
+(4) Swarm
+= 3
+~ Crowd, swarm, flock and throng all describe a large, loose mass of people, insects or animals gathered together. A team is a small organised group working together for a common goal, so among the options it is the odd one. TGCHE's answer is option (3), Team.
+
+Q 35 | ana | Sequences & Series
+Pick the odd one out.
+71, 73, 79, 83, 87, 89, 97
+(1) 73
+(2) 83
+(3) 87
+(4) 97
+= 3
+~ All the numbers are prime except 87, which is 3 × 29. So 87 is the odd one, option (3). Quick test: the digit sum of 87 is 15, which is divisible by 3, so 87 is divisible by 3. The other listed numbers have no factor other than 1 and themselves.
+
+Q 36 | ana | Sequences & Series
+Each series follows a definite pattern. Fill in the blank with the suitable term.
+66 2/3, 50, 40, 33 2/6, 28 4/7, ____, 22 2/9, 20
+(1) 27
+(2) 26
+(3) 25
+(4) 24
+= 3
+~ The terms are 200/3, 200/4, 200/5, 200/6 (= 33 2/6), 200/7 (= 28 4/7), …, 200/9, 200/10. The missing term is 200/8 = 25. The answer is option (3). Note that 33 2/6 is the same as 33 1/3 = 200/6. Checking the next term, 200/9 = 22 2/9, confirms the rule.
+
+Q 37 | ana | Sequences & Series
+Each series follows a definite pattern. Fill in the blank with the suitable term.
+500, 333 1/3, 200, 142 6/7, 90 10/11, 76 12/13, ____
+(1) 67 13/15
+(2) 58 14/17
+(3) 63 8/15
+(4) 55 13/17
+= 2
+~ The terms are 1000 divided by successive primes: 1000/2, 1000/3, 1000/5, 1000/7, 1000/11, 1000/13. The next is 1000/17 = 58 14/17. The answer is option (2). Check: 1000/11 = 90 10/11 and 1000/13 = 76 12/13, exactly as printed, so the divisors really are the primes 2, 3, 5, 7, 11, 13, 17.
+
+Q 38 | ana | Sequences & Series
+Each series follows a definite pattern. Fill in the blank with the suitable term.
+0, 4, 18, 48, 100, ____, 294, 448
+(1) 160
+(2) 180
+(3) 210
+(4) 214
+= 2
+~ The nth term is n³ − n²: 1 − 1 = 0, 8 − 4 = 4, 27 − 9 = 18, 64 − 16 = 48, 125 − 25 = 100, 216 − 36 = 180, 343 − 49 = 294, 512 − 64 = 448. The answer is 180, option (2).
+
+Q 39 | ana | Sequences & Series
+Each series follows a definite pattern. Fill in the blank with the suitable term.
+1, 5, 14, 30, ____, 91, 140
+(1) 45
+(2) 55
+(3) 65
+(4) 75
+= 2
+~ These are sums of squares: 1, 1 + 4, + 9, + 16, + 25, + 36, + 49. So the missing term is 30 + 25 = 55, and 55 + 36 = 91, 91 + 49 = 140 confirm it. The answer is option (2).
+
+Q 40 | ana | Sequences & Series
+Each series follows a definite pattern. Fill in the blank with the suitable term.
+1, 6, 20, 56, 144, ____, 832, 1920
+(1) 352
+(2) 496
+(3) 532
+(4) 768
+= 1
+~ The nth term is (2n − 1) × 2ⁿ⁻¹: 1 × 1, 3 × 2, 5 × 4, 7 × 8, 9 × 16, 11 × 32, 13 × 64, 15 × 128. The missing term is 11 × 32 = 352. The answer is option (1).
+
+Q 41 | ana | Sequences & Series
+Each series follows a definite pattern. Fill in the blank with the suitable term.
+1/3, −1/6, −2/3, −1 1/6, −1 2/3, ____, −2 2/3, −3 1/6
+(1) −2 1/6
+(2) −2 1/4
+(3) −2 1/3
+(4) −2 1/2
+= 1
+~ Each term is 1/2 less than the previous one: 1/3 → −1/6 → −2/3 → −7/6 → −5/3 → −13/6 → −8/3 → −19/6. The missing term is −13/6 = −2 1/6. The answer is option (1). In sixths the terms are 2/6, −1/6, −4/6, −7/6, −10/6, −13/6, −16/6, −19/6, falling by 3/6 each time.
+
+Q 42 | ana | Sequences & Series
+Each series follows a definite pattern. Fill in the blank with the suitable term.
+23, 20, 14, 5, ____, −22, −40
+(1) −7
+(2) −9
+(3) −19
+(4) −12
+= 1
+~ The differences are −3, −6, −9, −12, −15, −18. So the missing term is 5 − 12 = −7; then −7 − 15 = −22 and −22 − 18 = −40 confirm it. The answer is option (1). The differences go down by 3 each time, which makes this a second-order arithmetic pattern.
+
+Q 43 | ana | Sequences & Series
+Each series follows a definite pattern. Fill in the blank with the suitable term.
+4 1/2, 8 1/3, 9 4/5, 17 2/7, ____, 22 3/13, 21 4/17
+(1) 15 4/11
+(2) 18 3/11
+(3) 19 5/11
+(4) 21 7/11
+= 1
+~ As improper fractions the terms are 9/2, 25/3, 49/5, 121/7, …, 289/13, 361/17: the square of a prime divided by the previous prime (3²/2, 5²/3, 7²/5, 11²/7, …, 17²/13, 19²/17). The missing term is 13²/11 = 169/11 = 15 4/11. The answer is option (1).
+
+Q 44 | ana | Sequences & Series
+Each series follows a definite pattern. Fill in the blank with the suitable term.
+7, 13, 31, 57, 133, ____, 307
+(1) 183
+(2) 227
+(3) 251
+(4) 279
+= 1
+~ Each term is p² + p + 1 for successive primes p: 2 → 7, 3 → 13, 5 → 31, 7 → 57, 11 → 133, 13 → 183, 17 → 307. The answer is 183, option (1). The rule also fits 307: 17² + 17 + 1 = 289 + 18 = 307.
+
+Q 45 | ana | Sequences & Series
+Each series follows a definite pattern. Fill in the blank with the suitable term.
+1, 4, 12, 32, 80, 192, ____
+(1) 264
+(2) 324
+(3) 448
+(4) 542
+= 3
+~ The nth term is n × 2ⁿ⁻¹: 1, 2 × 2, 3 × 4, 4 × 8, 5 × 16, 6 × 32, 7 × 64. The next term is 448, option (3). Equivalently each term is roughly double the previous plus a power of 2: 192 × 2 + 64 = 448.
+
+Q 46 | ana | Data Analysis
+Study the data and answer (work out a missing value if the question needs it). State M — 2018: 320 appeared, 60% qualified; 2019: 420 appeared, qualified % missing; 2020: 350 appeared, 50% qualified; 2021: appeared missing, 40% qualified; 2022: appeared missing, 55% qualified. State N — 2018: 640 appeared, 55% qualified; 2019: 500 appeared, qualified % missing; 2020: appeared missing, 65% qualified; 2021: 550 appeared, 40% qualified; 2022: 400 appeared, 29% qualified.
+If the average number of qualified candidates from State M in 2018, 2019, 2020 is 180, what is the number of qualified candidates from State M in 2019?
+(1) 173
+(2) 169
+(3) 177
+(4) 167
+= 1
+~ Total qualified over the three years = 3 × 180 = 540. In 2018, 60% of 320 = 192 qualified; in 2020, 50% of 350 = 175. So 2019 had 540 − 192 − 175 = 173 qualified candidates. The answer is option (1).
+
+Q 47 | ana | Data Analysis
+Study the data and answer (work out a missing value if the question needs it). State M — 2018: 320 appeared, 60% qualified; 2019: 420 appeared, qualified % missing; 2020: 350 appeared, 50% qualified; 2021: appeared missing, 40% qualified; 2022: appeared missing, 55% qualified. State N — 2018: 640 appeared, 55% qualified; 2019: 500 appeared, qualified % missing; 2020: appeared missing, 65% qualified; 2021: 550 appeared, 40% qualified; 2022: 400 appeared, 29% qualified.
+If the respective ratio between the number of qualified candidates from State N in 2018 and 2019 is 11 : 7, what is the number of qualified candidates from State N in 2019?
+(1) 196
+(2) 210
+(3) 252
+(4) 224
+= 4
+~ Qualified from State N in 2018 = 55% of 640 = 352. With the ratio 11 : 7, the 2019 figure is 352 × 7/11 = 224. The answer is option (4). Check: 224/352 = 7/11, so the ratio holds.
+
+Q 48 | ana | Data Analysis
+Study the data and answer (work out a missing value if the question needs it). State M — 2018: 320 appeared, 60% qualified; 2019: 420 appeared, qualified % missing; 2020: 350 appeared, 50% qualified; 2021: appeared missing, 40% qualified; 2022: appeared missing, 55% qualified. State N — 2018: 640 appeared, 55% qualified; 2019: 500 appeared, qualified % missing; 2020: appeared missing, 65% qualified; 2021: 550 appeared, 40% qualified; 2022: 400 appeared, 29% qualified.
+The number of appeared candidates from State M increased by 100% from 2021 to 2022. If the total number of qualified candidates from State M in 2021 and 2022 together is 405, what is the number of appeared candidates from State M in 2021?
+(1) 360
+(2) 330
+(3) 270
+(4) 250
+= 3
+~ Let x appear in 2021; then 2x appear in 2022. Qualified: 40% of x + 55% of 2x = 0.4x + 1.1x = 1.5x = 405, so x = 270. The answer is option (3). Check: 40% of 270 = 108 and 55% of 540 = 297; 108 + 297 = 405, as given.
+
+Q 49 | ana | Data Analysis
+A pie chart shows how a cricket team scored 540 runs in an innings: Singles 96°, Twos 72°, Threes 18°, Fours 120°, Sixers 36°, and Extras (the remaining sector).
+The number of extra runs included in the score is
+(1) 24
+(2) 26
+(3) 27
+(4) 36
+= 3
+~ The extras sector is 360° − (96 + 72 + 18 + 120 + 36)° = 360° − 342° = 18°. Runs = 540 × 18/360 = 27. The answer is option (3). A shortcut: every 1° of the pie stands for 540/360 = 1.5 runs, so 18° gives 18 × 1.5 = 27 runs.
+
+Q 50 | ana | Data Analysis
+A pie chart shows how a cricket team scored 540 runs in an innings: Singles 96°, Twos 72°, Threes 18°, Fours 120°, Sixers 36°, and Extras (the remaining sector).
+How many sixers are hit in the innings?
+(1) 54
+(2) 36
+(3) 18
+(4) 9
+= 4
+~ Runs from sixers = 540 × 36/360 = 54. Each sixer is worth 6 runs, so the number of sixers is 54 ÷ 6 = 9. The answer is option (4). Remember to convert runs into the number of hits: the 36° sector is a run total, not a count of shots.
+
+Q 51 | ana | Data Analysis
+A pie chart shows how a cricket team scored 540 runs in an innings: Singles 96°, Twos 72°, Threes 18°, Fours 120°, Sixers 36°, and Extras (the remaining sector).
+The number of twos in the innings is
+(1) 54
+(2) 64
+(3) 72
+(4) 108
+= 1
+~ Runs from twos = 540 × 72/360 = 108. Each two is worth 2 runs, so the number of twos is 108 ÷ 2 = 54. The answer is option (1). Again the sector gives runs, so divide by the value of each scoring shot to count the twos.
+
+Q 52 | ana | Data Analysis
+In a school of 250 students, 78 play cricket, 83 play hockey, 97 play football, 41 play both cricket and hockey, 53 play hockey and football, 37 play football and cricket, and 27 play all the 3 games.
+The number of students who play a single game is
+(1) 77
+(2) 87
+(3) 97
+(4) 107
+= 1
+~ Work out the Venn diagram regions. Exactly two: cricket-hockey only 41 − 27 = 14, hockey-football only 53 − 27 = 26, football-cricket only 37 − 27 = 10. Only cricket 78 − 14 − 10 − 27 = 27, only hockey 83 − 14 − 26 − 27 = 16, only football 97 − 26 − 10 − 27 = 34. Students playing a single game = 27 + 16 + 34 = 77. The answer is option (1).
+
+Q 53 | ana | Data Analysis
+In a school of 250 students, 78 play cricket, 83 play hockey, 97 play football, 41 play both cricket and hockey, 53 play hockey and football, 37 play football and cricket, and 27 play all the 3 games.
+The number of students who do not play any of the three games is
+(1) 108
+(2) 102
+(3) 96
+(4) 90
+= 3
+~ By inclusion–exclusion, students playing at least one game = 78 + 83 + 97 − 41 − 53 − 37 + 27 = 154. So 250 − 154 = 96 students play none of the games. The answer is option (3).
+
+Q 54 | ana | Data Analysis
+In a school of 250 students, 78 play cricket, 83 play hockey, 97 play football, 41 play both cricket and hockey, 53 play hockey and football, 37 play football and cricket, and 27 play all the 3 games.
+The number of students who play exactly two games is
+(1) 75
+(2) 67
+(3) 63
+(4) 50
+= 4
+~ Remove those who play all three games from each pair: (41 − 27) + (53 − 27) + (37 − 27) = 14 + 26 + 10 = 50 students play exactly two games. The answer is option (4). These 50 students, together with 77 playing one game and 27 playing all three, make up the 154 who play at least one game.
+
+Q 55 | ana | Data Analysis
+In a school of 250 students, 78 play cricket, 83 play hockey, 97 play football, 41 play both cricket and hockey, 53 play hockey and football, 37 play football and cricket, and 27 play all the 3 games.
+The number of students who play hockey or football or both is
+(1) 43
+(2) 120
+(3) 127
+(4) 180
+= 3
+~ n(H ∪ F) = n(H) + n(F) − n(H ∩ F) = 83 + 97 − 53 = 127. The answer is option (3). Using the Venn regions: only hockey 16 + only football 34 + hockey-football only 26 + cricket-hockey only 14 + football-cricket only 10 + all three 27 = 127, the same answer.
+
+Q 56 | ana | Coding & Decoding
+The letters of the English alphabet, taken in order, are arranged around a circle in the clockwise direction and coded as follows: 1. A vowel is coded as the second vowel from it taken in the anti-clockwise direction. 2. A consonant is coded as the fifth consonant from it taken in the anti-clockwise direction. 3. For decoding, the reverse process is followed.
+What is the code for ICET?
+(1) AXUN
+(2) EHUO
+(3) AHUN
+(4) AWUN
+= 4
+~ Going anti-clockwise means going backwards in the alphabet (wrapping round). I: vowels back are E, A → A. C: consonants back are B, Z, Y, X, W → W. E: vowels back are A, U → U. T: consonants back are S, R, Q, P, N → N. So ICET is coded AWUN, option (4).
+
+Q 57 | ana | Coding & Decoding
+The letters of the English alphabet, taken in order, are arranged around a circle in the clockwise direction and coded as follows: 1. A vowel is coded as the second vowel from it taken in the anti-clockwise direction. 2. A consonant is coded as the fifth consonant from it taken in the anti-clockwise direction. 3. For decoding, the reverse process is followed.
+The string of letters that is coded as FAIL is
+(1) LIRU
+(2) YOIL
+(3) LIUR
+(4) YOFI
+= 3
+~ To decode, go forward (clockwise). F: five consonants forward G, H, J, K, L → L. A: two vowels forward E, I → I. I: O, U → U. L: M, N, P, Q, R → R. So the word coded as FAIL is LIUR, option (3).
+
+Q 58 | ana | Coding & Decoding
+The letters of the English alphabet, taken in order, are arranged around a circle in the clockwise direction and coded as follows: 1. A vowel is coded as the second vowel from it taken in the anti-clockwise direction. 2. A consonant is coded as the fifth consonant from it taken in the anti-clockwise direction. 3. For decoding, the reverse process is followed.
+NEIZB is a code of the word
+(1) TOUGH
+(2) TONES
+(3) TOURS
+(4) TOUCH
+= 1
+~ Decode by going forward. N: P, Q, R, S, T → T. E: I, O → O. I: O, U → U. Z: B, C, D, F, G → G. B: C, D, F, G, H → H. So NEIZB is the code of TOUGH, option (1).
+
+Q 59 | ana | Coding & Decoding
+The letters of the English alphabet, taken in order, are arranged around a circle in the clockwise direction and coded as follows: 1. A vowel is coded as the second vowel from it taken in the anti-clockwise direction. 2. A consonant is coded as the fifth consonant from it taken in the anti-clockwise direction. 3. For decoding, the reverse process is followed.
+The string of letters that is coded as LOVELY is
+(1) RAOBRF
+(2) RABORF
+(3) QABOUF
+(4) RAOUFS
+= 2
+~ Decode each letter by going forward. L: M, N, P, Q, R → R. O: U, A → A. V: W, X, Y, Z, B → B. E: I, O → O. L → R. Y: Z, B, C, D, F → F. So the string is RABORF, option (2).
+
+Q 60 | ana | Coding & Decoding
+The letters of the English alphabet, taken in order, are arranged around a circle in the clockwise direction and coded as follows: 1. A vowel is coded as the second vowel from it taken in the anti-clockwise direction. 2. A consonant is coded as the fifth consonant from it taken in the anti-clockwise direction. 3. For decoding, the reverse process is followed.
+DOING WELL is coded in this code language as
+(1) YIATM RIFF
+(2) YEASM QIFF
+(3) XIATN QOFF
+(4) XEATM QUFF
+= 4
+~ Coding backwards: D → C, B, Z, Y, X = X; O → I, E = E; I → E, A = A; W → V, T, S, R, Q = Q; E → A, U = U; L → K, J, H, G, F = F. This gives X E A _ _ and Q U F F, matching only option (4), the official answer. Strictly, N and G would code to H and Z by the rule (the printed T and M come from going forward), so the option has a slip, but (4) is clearly the intended choice.
+
+Q 61 | ana | Coding & Decoding
+If PLACEMENT is coded in a language as MIXZBJBKQ, then the word that is coded as JLRPB is
+(1) MOULD
+(2) MOUSE
+(3) MONEY
+(4) MOPED
+= 2
+~ Each letter is moved 3 places back: P→M, L→I, A→X, C→Z, E→B, M→J, E→B, N→K, T→Q. To decode JLRPB, move each letter 3 places forward: J→M, L→O, R→U, P→S, B→E, giving MOUSE. The answer is option (2). Check one letter of the answer: M moved 3 back gives J, which is the first letter of the code.
+
+Q 62 | ana | Coding & Decoding
+If HOCKEY is coded as FMAICW, then the code for PENALTY is
+(1) NDMZKSW
+(2) NCLYJRW
+(3) MBKXIQV
+(4) MCLYJRV
+= 2
+~ Each letter moves 2 places back: H→F, O→M, C→A, K→I, E→C, Y→W. For PENALTY: P→N, E→C, N→L, A→Y, L→J, T→R, Y→W, giving NCLYJRW. The answer is option (2). Every letter in the word is shifted by the same amount, so the code is easy to apply letter by letter. Check: P − 2 = N and Y − 2 = W match the first and last letters.
+
+Q 63 | ana | Coding & Decoding
+In a certain code the word CALENDER is coded as MCDQDBMF, then in the same code the word EQUATION is coded as
+(1) UJPODPTZ
+(2) UJPOFRVB
+(3) SHNMFRVB
+(4) SHNMDPTZ
+= 3
+~ Split CALENDER into CALE and NDER. The code begins with NDER moved 1 back (MCDQ) and ends with CALE moved 1 forward (DBMF). For EQUATION, split into EQUA and TION: TION moved 1 back is SHNM and EQUA moved 1 forward is FRVB. The code is SHNMFRVB, option (3).
+
+Q 64 | ana | Coding & Decoding
+If QUESTION is coded as UYIWXMSR, then the word that is coded as RYQFIV is
+(1) SPACES
+(2) ANSWER
+(3) NUMBER
+(4) TSICET
+= 3
+~ Each letter moves 4 places forward: Q→U, U→Y, E→I, S→W, T→X, I→M, O→S, N→R. To decode RYQFIV, move each letter 4 back: R→N, Y→U, Q→M, F→B, I→E, V→R, giving NUMBER. The answer is option (3). Check: N + 4 = R and R + 4 = V, matching the first and last letters of RYQFIV.
+
+Q 65 | ana | Coding & Decoding
+In a certain code language COMPUTER is written as RFUVQNPD. Then how is MEDICINE written in the same code language?
+(1) EOJDEJFM
+(2) MFEDJJFN
+(3) EOJDJEFN
+(4) MEFDJJOE
+= 3
+~ Write the word in reverse (RETUPMOC), keep the first letter and move every other letter 1 place forward: R, F, U, V, Q, N, P, D. MEDICINE reversed is ENICIDEM; keep E and shift the rest: O, J, D, J, E, F, N. The code is EOJDJEFN, option (3).
+
+Q 66 | ana | Date, Time & Arrangement Problems
+If 16th March 2023 is Thursday, the day on 24th February 2008 is
+(1) Sunday
+(2) Monday
+(3) Wednesday
+(4) Friday
+= 1
+~ From 24 Feb 2008 to 24 Feb 2023 is 15 years with 4 leap days (29 Feb 2008, 2012, 2016, 2020), i.e. 15 + 4 = 19 odd days ≡ 5. From 24 Feb 2023 to 16 Mar 2023 is 20 days ≡ 6 odd days. Total 11 ≡ 4 odd days. Going 4 days back from Thursday gives Sunday. The answer is option (1).
+
+Q 67 | ana | Date, Time & Arrangement Problems
+If a clock shows 15 minutes past 5 O'clock, then the angle between the hands of that clock is
+(1) 58 1/2°
+(2) 64°
+(3) 67 1/2°
+(4) 72 1/2°
+= 3
+~ Angle = |30H − 5.5M| = |30 × 5 − 5.5 × 15| = |150 − 82.5| = 67.5° = 67 1/2°. The answer is option (3). Here H = 5 is the hour and M = 15 the minutes; the formula works because the minute hand moves 6° per minute and the hour hand 0.5° per minute.
+
+Q 68 | ana | Date, Time & Arrangement Problems
+At which time between 8 o'clock and 9 o'clock, the hours hand and minutes hand coincide is
+(1) 8 hours 41 9/11 min
+(2) 8 hours 43 7/11 min
+(3) 8 hours 45 5/11 min
+(4) 8 hours 47 3/11 min
+= 2
+~ At 8:00 the minute hand is 40 minute-spaces behind the hour hand and gains 11/12 of a space per minute. It catches up after 40 × 12/11 = 480/11 = 43 7/11 minutes. The hands coincide at 8 hours 43 7/11 minutes, option (2).
+
+Q 69 | ana | Date, Time & Arrangement Problems
+Seetha's father's mother-in-law's only daughter's son is B. How is Seetha related to B?
+(1) Brother
+(2) Brother-in-law
+(3) Nephew
+(4) Sister
+= 1
+~ Seetha's father's mother-in-law is Seetha's maternal grandmother. Her only daughter is Seetha's mother, and that mother's son is B. So Seetha and B are siblings. TGCHE's key marks (1) Brother; since Seetha is normally a girl's name, 'Sister' (4) would seem more natural, but we keep the official answer.
+
+Q 70 | ana | Date, Time & Arrangement Problems
+The departure of a local train at a station is every 45 minutes. A person A arrives at the station and found that the train left 5 minutes ago and the next train is at 7.45 am. What is the arrival time of A at the station?
+(1) 7.00 am
+(2) 7.05 am
+(3) 7.10 am
+(4) 7.15 am
+= 2
+~ Trains leave every 45 minutes, so the train before the 7.45 am train left at 7.00 am. A arrived 5 minutes after it left, i.e. at 7.05 am. The answer is option (2). So the 7.00 am train is the one that 'left 5 minutes ago', and A must now wait 40 minutes for the 7.45 am train.
+
+Q 71 | ana | Date, Time & Arrangement Problems
+Anil reached a meeting place 32 minutes before 10.20 am and he is 55 minutes earlier to Sunil who was 38 minutes late to that meeting. Then the scheduled meeting time is
+(1) 10.10 am
+(2) 10.15 am
+(3) 10.05 am
+(4) 10.18 am
+= 3
+~ Anil arrived at 10.20 − 32 min = 9.48 am. Sunil came 55 minutes later, at 10.43 am, and he was 38 minutes late. So the meeting was scheduled for 10.43 − 38 min = 10.05 am. The answer is option (3).
+
+Q 72 | ana | Date, Time & Arrangement Problems
+6 persons A, B, C, D, E, F sit on one side of a long table. B and E are immediate neighbours of A. D is between E and F. B is not at the extreme places. Then the person/persons adjacent to C is/are
+(1) A, B
+(2) B
+(3) D
+(4) D, F
+= 2
+~ B and E sit on either side of A, and D sits between E and F, giving the block B A E D F. B is not at an end, so C must sit at B's end: C B A E D F. C's only neighbour is B. The answer is option (2).
+
+Q 73 | ana | Date, Time & Arrangement Problems
+a * b = (a + b − 1)² − 1 ⇒ (1 * 2) * (3 * 3) =
+(1) 675
+(2) 575
+(3) 371
+(4) 71
+= 1
+~ 1 * 2 = (1 + 2 − 1)² − 1 = 4 − 1 = 3. 3 * 3 = (3 + 3 − 1)² − 1 = 25 − 1 = 24. Then 3 * 24 = (3 + 24 − 1)² − 1 = 26² − 1 = 676 − 1 = 675. The answer is option (1).
+
+Q 74 | ana | Date, Time & Arrangement Problems
+For a, b ∈ ℝ, define a ⊗ b = 2a − 3b and a ⊥ b = 3a + 4b, then (5 ⊗ 1) ⊥ (3 ⊗ 4) =
+(1) −3
+(2) 3
+(3) 24
+(4) −24
+= 1
+~ 5 ⊗ 1 = 10 − 3 = 7 and 3 ⊗ 4 = 6 − 12 = −6. Then 7 ⊥ (−6) = 21 − 24 = −3. The answer is option (1). Work the brackets first, then apply the outer operation.
+
+Q 75 | ana | Date, Time & Arrangement Problems
+Consider the series E5!6 * I4 < OU7 ? H~8LQ∧A2G / 1V + 9W − 3. How many vowels are there that are immediately proceeded by a symbol?
+(1) 4
+(2) 2
+(3) 1
+(4) 3
+= 4
+~ Look at each vowel and the character just before it (the question means 'preceded'). E is first, with nothing before it. I is preceded by *, O by <, U by O (a letter), and A by ∧. So I, O and A – three vowels – are immediately preceded by a symbol. The answer is option (4).
+
+Q 76 | mat | Arithmetical Ability
+If aˣ = b^(1/y) = c^(3/z) and b³ = ac², then 9xy − 2xz =
+(1) 2
+(2) 3
+(3) 4
+(4) 6
+= 2
+~ Let each expression equal k. Then a = k^(1/x), b = k^y and c = k^(z/3). b³ = ac² gives k^(3y) = k^(1/x + 2z/3), so 3y = 1/x + 2z/3. Multiplying by 3x: 9xy = 3 + 2xz, so 9xy − 2xz = 3. The answer is option (2).
+
+Q 77 | mat | Arithmetical Ability
+If 2^(m^(n²)) = (2^m)^(n²), then m in terms of n is
+(1) 1
+(2) √3
+(3) n^(2/(n² − 1))
+(4) m^((n² − 1)/2)
+= 3
+~ The right side is 2^(m·n²). Equating exponents: m^(n²) = m·n², so m^(n² − 1) = n². Taking the (n² − 1)th root, m = n^(2/(n² − 1)). The answer is option (3). Check with n = 2: m⁴ = 4m gives m³ = 4, so m = 2^(2/3), and the formula n^(2/3) gives the same value.
+
+Q 78 | mat | Arithmetical Ability
+In a party the ratio of gents and ladies is 2 : 3. If 3 gents left and 3 more ladies joined the party, then the ratio is 1 : 3, then the number of ladies in the party at the end is
+(1) 15
+(2) 12
+(3) 20
+(4) 18
+= 1
+~ Let there be 2x gents and 3x ladies. Then (2x − 3)/(3x + 3) = 1/3, so 6x − 9 = 3x + 3 and x = 4. At the start there were 12 ladies, and at the end 12 + 3 = 15. The answer is option (1).
+
+Q 79 | mat | Arithmetical Ability
+Two numbers are in the ratio 3 : 5. If 25 is added to both the numbers, then the ratio between them becomes 2 : 3. The smallest of the two numbers is
+(1) 65
+(2) 75
+(3) 25
+(4) 45
+= 2
+~ Let the numbers be 3x and 5x. (3x + 25)/(5x + 25) = 2/3 gives 9x + 75 = 10x + 50, so x = 25. The numbers are 75 and 125, and the smaller one is 75. The answer is option (2).
+
+Q 80 | mat | Arithmetical Ability
+If x = (√3 + 1)/(√3 − 1) and y = (√3 − 1)/(√3 + 1), then x³ + y³ =
+(1) 14
+(2) 28
+(3) 42
+(4) 52
+= 4
+~ Rationalising, x = (√3 + 1)²/2 = 2 + √3 and y = 2 − √3. So x + y = 4 and xy = 1. Then x³ + y³ = (x + y)³ − 3xy(x + y) = 64 − 12 = 52. The answer is option (4).
+
+Q 81 | mat | Arithmetical Ability
+√(11 + 2√7 + 2√3 + 2√21) =
+(1) 1 + √5 + √11
+(2) 1 + √5 + √7
+(3) 1 + √3 + √7
+(4) 1 + √3 + √5
+= 3
+~ (a + b + c)² = a² + b² + c² + 2ab + 2bc + 2ca. With a = 1, b = √3, c = √7: 1 + 3 + 7 + 2√3 + 2√21 + 2√7 = 11 + 2√7 + 2√3 + 2√21. So the square root is 1 + √3 + √7, option (3).
+
+Q 82 | mat | Arithmetical Ability
+The least (positive) remainder obtained when 17³⁰ is divided by 5 is
+(1) 4
+(2) 3
+(3) 2
+(4) 1
+= 1
+~ 17 ≡ 2 (mod 5), so 17³⁰ ≡ 2³⁰. Since 2⁴ = 16 ≡ 1, 2³⁰ = (2⁴)⁷ × 2² ≡ 4. The remainder is 4, option (1). The powers of 2 modulo 5 repeat in a cycle of 4 (2, 4, 3, 1), and 30 leaves remainder 2 on division by 4, so the answer is the second term of the cycle, 4.
+
+Q 83 | mat | Arithmetical Ability
+What is the least number to be added to 4259 to make it a multiple of 35?
+(1) 16
+(2) 11
+(3) 6
+(4) 1
+= 2
+~ 35 × 121 = 4235, so 4259 leaves remainder 24 when divided by 35. Adding 35 − 24 = 11 gives 4270 = 35 × 122. The answer is option (2). Check: 4259 + 11 = 4270 and 4270 ÷ 35 = 122 exactly.
+
+Q 84 | mat | Arithmetical Ability
+The least positive integer to be subtracted from 10000, so that remaining number is exactly divisible by 7, 9, 11 is
+(1) 79
+(2) 158
+(3) 298
+(4) 437
+= 3
+~ LCM(7, 9, 11) = 693. 693 × 14 = 9702, and 10000 − 9702 = 298. So 298 must be subtracted. The answer is option (3). Since 7, 9 and 11 have no common factor, the LCM is simply their product, 7 × 9 × 11 = 693. Check: 9702 ÷ 693 = 14.
+
+Q 85 | mat | Arithmetical Ability
+The largest 4-digit number that leaves remainder 7 in each case when divided by 36, 60, 96 is
+(1) 8767
+(2) 8647
+(3) 9217
+(4) 9837
+= 2
+~ LCM(36, 60, 96) = 1440. The largest 4-digit multiple of 1440 is 1440 × 6 = 8640 (since 1440 × 7 = 10080). Adding the remainder 7 gives 8647. The answer is option (2). Check: 8647 − 7 = 8640 is divisible by 36 (240), 60 (144) and 96 (90).
+
+Q 86 | mat | Arithmetical Ability
+(1 + 1/2)(1 − 1/2)(1 + 1/3)(1 − 1/3)(1 + 1/4)(1 − 1/4)(1 + 1/5)(1 − 1/5) =
+(1) 3/5
+(2) 5/8
+(3) 8/11
+(4) 11/14
+= 1
+~ Group the factors: (1 − 1/2)(1 − 1/3)(1 − 1/4)(1 − 1/5) = 1/2 × 2/3 × 3/4 × 4/5 = 1/5, and (1 + 1/2)(1 + 1/3)(1 + 1/4)(1 + 1/5) = 3/2 × 4/3 × 5/4 × 6/5 = 3. The product is 3/5, option (1).
+
+Q 87 | mat | Arithmetical Ability
+If 1/24th of a number is subtracted from 1/8th of the same number, we get 210, then that number is
+(1) 5040
+(2) 2520
+(3) 1260
+(4) 630
+= 2
+~ x/8 − x/24 = 3x/24 − x/24 = 2x/24 = x/12. So x/12 = 210 and x = 2520. The answer is option (2). Check: 2520/8 = 315 and 2520/24 = 105, and 315 − 105 = 210, exactly as required.
+
+Q 88 | mat | Arithmetical Ability
+The difference between the largest and the smallest of the following rational numbers is: 13/18, 5/6, 19/36, 6/11
+(1) 17/36
+(2) 13/36
+(3) 11/36
+(4) 7/36
+= 3
+~ In decimals: 13/18 ≈ 0.722, 5/6 ≈ 0.833, 19/36 ≈ 0.528, 6/11 ≈ 0.545. Largest is 5/6 = 30/36 and smallest is 19/36. The difference is 11/36, option (3). Writing all four over a common denominator is the safest way to compare them, but decimals give the order quickly.
+
+Q 89 | mat | Arithmetical Ability
+If 77 < x < 123 and 45 < y < 62, then the interval in which x − y lies is
+(1) (32, 61)
+(2) (32, 78)
+(3) (15, 61)
+(4) (15, 78)
+= 4
+~ x − y is smallest when x is smallest and y largest: 77 − 62 = 15; it is largest when x is largest and y smallest: 123 − 45 = 78. So x − y lies in (15, 78), option (4).
+
+Q 90 | mat | Arithmetical Ability
+In an election contested by two candidates A and B, A got 68% of the votes and won by 7200 votes. What is the strength of the electorate?
+(1) 17000
+(2) 18000
+(3) 19000
+(4) 20000
+= 4
+~ B got 32%, so the winning margin is 68% − 32% = 36% of the votes. 36% = 7200 gives 100% = 7200 × 100/36 = 20000. The answer is option (4). Check: A got 13600 and B got 6400 votes; the difference is 7200.
+
+Q 91 | mat | Arithmetical Ability
+The population of a city increases constantly at the rate of 5% every year. If the current population of the city is 8379, then the population of the city two years back was
+(1) 7000
+(2) 7300
+(3) 7600
+(4) 7800
+= 3
+~ Two years back the population P satisfies P × (1.05)² = 8379, i.e. P × 1.1025 = 8379, so P = 7600. The answer is option (3). Check: 7600 × 1.05 = 7980 after one year and 7980 × 1.05 = 8379 after two years.
+
+Q 92 | mat | Arithmetical Ability
+If the cost price of 20 articles is equal to selling price of 16 articles, then the percentage of profit is
+(1) 15
+(2) 20
+(3) 25
+(4) 30
+= 3
+~ Let each article cost Rs. 1. Then 16 articles sell for Rs. 20, so the SP of one article is 20/16 = 1.25. The profit is 25%, option (3). In general, if the CP of x articles equals the SP of y articles, the profit percent is (x − y)/y × 100 = 4/16 × 100 = 25%.
+
+Q 93 | mat | Arithmetical Ability
+By allowing a discount of 15% on the marked price of an article a dealer gets 20% profit. Then the ratio of marked price to the cost price of that article is
+(1) 17/24
+(2) 17/20
+(3) 20/17
+(4) 24/17
+= 4
+~ Selling price = 0.85 × MP = 1.20 × CP, so MP/CP = 1.20/0.85 = 120/85 = 24/17. The answer is option (4). Check: with CP = 17, MP = 24; a 15% discount gives SP = 20.4, which is 20% above 17.
+
+Q 94 | mat | Arithmetical Ability
+In a business A invests half as much as B and B invests thrice as much of C. At the end of the year, if C gets Rs. 52800 as his share in the year end profit, then A's share in the profit, in rupees, is
+(1) 79200
+(2) 105600
+(3) 24600
+(4) 13200
+= 1
+~ Let C invest x. Then B invests 3x and A invests 1.5x, so A : B : C = 1.5 : 3 : 1 = 3 : 6 : 2. C's share of 2 parts is Rs. 52800, so one part is 26400 and A's share is 3 × 26400 = Rs. 79200. The answer is option (1).
+
+Q 95 | mat | Arithmetical Ability
+Three persons A, B, C started a partnership business in which A invested 3/4 of the total investment of B and C; and B invested 1/3 of the total investment of A and C. If the total profit at the end of the year is Rs. 17.5 lakhs, then the share of the profit of C (in lakhs of rupees) is
+(1) 5.8
+(2) 5.625
+(3) 5.275
+(4) 5.0
+= 2
+~ Let T be the total. A = 3/4(T − A) gives A = 3T/7. B = 1/3(T − B) gives B = T/4. So C = T − 3T/7 − T/4 = 9T/28. C's share = 17.5 × 9/28 = 5.625 lakhs. The answer is option (2).
+
+Q 96 | mat | Arithmetical Ability
+Two taps A, B can fill a tank in 15 min. and 20 min. respectively, while tap C can empty it in 30 min. If all the three taps are opened simultaneously, then how much time (in minutes) it will take to fill the tank?
+(1) 18
+(2) 12
+(3) 15
+(4) 17
+= 2
+~ Net filling per minute = 1/15 + 1/20 − 1/30 = (4 + 3 − 2)/60 = 5/60 = 1/12 of the tank. So the tank fills in 12 minutes, option (2). Remember that an emptying pipe's rate is subtracted, not added.
+
+Q 97 | mat | Arithmetical Ability
+A cistern has 3 pipes A, B and C. The pipes A and B can fill it independently in 4 and 5 hours respectively, while C can empty a full tank in 2 hours. If the 3 pipes A, B and C are opened at 5 am, 6 am and 7 am respectively, the time at which the cistern will be empty is
+(1) 6 pm
+(2) 7 pm
+(3) 8 pm
+(4) 9 pm
+= 4
+~ By 7 am, A has run 2 hours (2/4 = 1/2) and B 1 hour (1/5), so the tank is 7/10 full. With all three open the net rate is 1/4 + 1/5 − 1/2 = −1/20 per hour, so emptying 7/10 takes 14 hours. 7 am + 14 h = 9 pm, option (4).
+
+Q 98 | mat | Arithmetical Ability
+Two persons A, B start from the same point at 7 am and move at the rate of 5 kmph and 8 kmph respectively in the opposite directions. Then the time at which they will be 78 km apart is
+(1) 11 am
+(2) 12 noon
+(3) 1 pm
+(4) 2 pm
+= 3
+~ Moving in opposite directions, they separate at 5 + 8 = 13 km per hour. To be 78 km apart takes 78/13 = 6 hours, i.e. at 7 am + 6 h = 1 pm. The answer is option (3).
+
+Q 99 | mat | Arithmetical Ability
+A car travels 1/3rd of the journey at 20 kmph, next 1/3rd of journey at 40 kmph and the rest of the journey at 60 kmph. If it takes 7 1/3 hours to complete the journey, then the length of the journey, in kms, is
+(1) 240
+(2) 210
+(3) 180
+(4) 150
+= 1
+~ Let the journey be d km. Time = (d/3)(1/20 + 1/40 + 1/60) = (d/3)(11/120) = 11d/360. Setting 11d/360 = 22/3 gives d = 240 km. The answer is option (1). Check: 80 km at 20 kmph = 4 h, 80 km at 40 kmph = 2 h, 80 km at 60 kmph = 4/3 h; total 7 1/3 hours.
+
+Q 100 | mat | Arithmetical Ability
+If 15 men can prepare 40 toys in 8 days by working 9 hours a day, then the number of days required for 12 men to prepare 60 toys working 9 hours per day is
+(1) 15
+(2) 12
+(3) 9
+(4) 18
+= 1
+~ Use M₁D₁H₁/W₁ = M₂D₂H₂/W₂: 15 × 8 × 9/40 = 12 × D × 9/60. So D = 15 × 8 × 60/(40 × 12) = 7200/480 = 15 days. The answer is option (1). Since the hours per day are the same (9) in both cases, they cancel, and the answer follows from men × days ∝ toys.
+
+
+Q 101 | mat | Arithmetical Ability
+Persons P and Q together can do a piece of work in 18 days, Q and R together can do that work in 24 days, P and R together can do that work in 36 days. The time taken (in days) by P alone to do that work is
+(1) 51
+(2) 48
+(3) 45
+(4) 42
+= 2
+~ One day's work: P + Q = 1/18, Q + R = 1/24, P + R = 1/36. Adding, 2(P + Q + R) = 4/72 + 3/72 + 2/72 = 9/72 = 1/8, so P + Q + R = 1/16. Then P alone = (P + Q + R) − (Q + R) = 1/16 − 1/24 = (3 − 2)/48 = 1/48. So P alone finishes the work in 48 days.
+
+Q 102 | mat | Arithmetical Ability
+Taking π = 22/7, the perimeter of the sector of a circle of area 38½ cm², that makes an angle 60° at the centre, in cms, is
+(1) 16/3
+(2) 24/3
+(3) 32/3
+(4) 48/3
+= 3
+~ The circle has area πr² = 38½ = 77/2, so r² = (77/2) × (7/22) = 49/4 and r = 7/2 cm. The arc of a 60° sector is (60/360) × 2πr = (1/6) × 2 × (22/7) × (7/2) = 22/6 = 11/3 cm. The sector's perimeter adds two radii: 11/3 + 2 × 7/2 = 11/3 + 7 = 32/3 cm.
+
+Q 103 | mat | Arithmetical Ability
+A rectangle whose length is 5 times its breadth and a square have same perimeter. Then the ratio of their areas, in that order, is
+(1) 5 : 9
+(2) 4 : 9
+(3) 9 : 5
+(4) 9 : 4
+= 1
+~ Let the breadth be b, so the length is 5b and the perimeter is 2(5b + b) = 12b. The square with the same perimeter has side 12b/4 = 3b. Areas: rectangle = 5b × b = 5b², square = (3b)² = 9b². The ratio rectangle : square = 5 : 9.
+
+Q 104 | mat | Arithmetical Ability
+If the volume of a cuboid whose length, breadth, height are in the ratio 4 : 3 : 2 is 648 cm³, then the total surface area of that cuboid (in cm²) is
+(1) 117
+(2) 234
+(3) 351
+(4) 468
+= 4
+~ Let the sides be 4x, 3x and 2x. Volume = 24x³ = 648, so x³ = 27 and x = 3. The sides are 12, 9 and 6 cm. Total surface area = 2(lb + bh + hl) = 2(12×9 + 9×6 + 6×12) = 2(108 + 54 + 72) = 2 × 234 = 468 cm².
+
+Q 105 | mat | Arithmetical Ability
+If the volume of a sphere and a cube are equal, then the ratio of their respective surface area is
+(1) ∛11 : 1
+(2) ∛11 : √21
+(3) ∛11 : ∛21
+(4) 3 : 7
+= 3
+~ For a common volume V, a sphere has surface area ∛(36π) × V^(2/3) and a cube has surface area 6 × V^(2/3). The ratio is ∛(36π) : 6 = ∛(36π/216) : 1 = ∛(π/6) : 1. With π = 22/7, π/6 = 22/42 = 11/21, so the ratio is ∛11 : ∛21.
+
+Q 106 | mat | Arithmetical Ability
+A road roller is in the shape of a cylinder (horizontal) of radius 25 cm and height 75 cm. Then the area covered by it in 112 revolutions, in m², is (take π = 22/7)
+(1) 99
+(2) 132
+(3) 66
+(4) 198
+= 2
+~ In one revolution the roller covers its curved surface area: 2πrh = 2 × (22/7) × 25 × 75 = 82500/7 cm². In 112 revolutions it covers 112 × 82500/7 = 16 × 82500 = 13,20,000 cm². Since 1 m² = 10,000 cm², this is 132 m².
+
+Q 107 | mat | Arithmetical Ability
+The total surface area of a solid hemisphere of radius 12 cm (in sq.cm.) is
+(1) 144π
+(2) 288π
+(3) 432π
+(4) 576π
+= 3
+~ A solid hemisphere has a curved surface 2πr² plus a flat circular face πr², so its total surface area is 3πr². With r = 12 cm, this is 3 × π × 144 = 432π sq. cm. A hollow hemisphere would have only the curved surface, 2πr² = 288π.
+
+Q 108 | mat | Arithmetical Ability
+If the base radius and the height of a cylinder are increased by 20% each, then the percentage increase in its volume is
+(1) 48.75
+(2) 72.8
+(3) 113.75
+(4) 172.8
+= 2
+~ Volume of a cylinder is πr²h. When r and h each become 1.2 times, the volume becomes (1.2)² × 1.2 = 1.2³ = 1.728 times the original. So the volume increases by 0.728, that is, by 72.8%. Note the radius counts twice because it is squared.
+
+Q 109 | mat | Arithmetical Ability
+The remainder when 2⁷¹ is divided by 13 is
+(1) 7
+(2) 8
+(3) 9
+(4) 10
+= 1
+~ By Fermat's little theorem, 2¹² ≡ 1 (mod 13). Since 71 = 5 × 12 + 11, 2⁷¹ ≡ 2¹¹ (mod 13). Now 2¹¹ = 2048 and 13 × 157 = 2041, so 2048 leaves remainder 7. Hence 2⁷¹ divided by 13 leaves remainder 7.
+
+Q 110 | mat | Arithmetical Ability
+The digit in the units place of the number 13¹³¹ is
+(1) 1
+(2) 3
+(3) 5
+(4) 7
+= 4
+~ The units digit of 13ⁿ follows that of 3ⁿ, which repeats in the cycle 3, 9, 7, 1 (length 4). 131 = 4 × 32 + 3, so the units digit is the third in the cycle, which is 7.
+
+Q 111 | mat | Algebraical & Geometrical Ability
+If A is the set of all natural numbers from 1 to 100 both inclusive and B is the set of composite numbers in A, then the number of elements in A − B is
+(1) 23
+(2) 24
+(3) 25
+(4) 26
+= 4
+~ A − B contains the numbers from 1 to 100 that are not composite: the number 1 (neither prime nor composite) and all the primes up to 100. There are 25 primes up to 100, so A − B has 25 + 1 = 26 elements.
+
+Q 112 | mat | Algebraical & Geometrical Ability
+If A has 8 elements, then the number of subsets of A, which have at least two elements is
+(1) 254
+(2) 247
+(3) 124
+(4) 510
+= 2
+~ A set with 8 elements has 2⁸ = 256 subsets. Remove those with fewer than two elements: the empty set (1) and the single-element subsets (8). The number of subsets with at least two elements is 256 − 1 − 8 = 247.
+
+Q 113 | mat | Algebraical & Geometrical Ability
+[(x² − y²)³ + (y² − z²)³ + (z² − x²)³] / [(x − y)³ + (y − z)³ + (z − x)³] =
+(1) x + y + z
+(2) x² + y² + z²
+(3) x³ + y³ + z³
+(4) (x + y)(y + z)(z + x)
+= 4
+~ If a + b + c = 0 then a³ + b³ + c³ = 3abc. In the numerator the three terms add to zero, so it equals 3(x² − y²)(y² − z²)(z² − x²). The denominator likewise equals 3(x − y)(y − z)(z − x). Dividing, each factor x² − y² ÷ (x − y) leaves x + y, so the value is (x + y)(y + z)(z + x).
+
+Q 114 | mat | Algebraical & Geometrical Ability
+If ax⁴ + bx³ + 2x² + 4 is exactly divisible by x² − x − 2, then a : b =
+(1) 5 : 7
+(2) −5 : 7
+(3) −2 : 3
+(4) 5 : −7
+= 2
+~ x² − x − 2 = (x − 2)(x + 1), so the polynomial is zero at x = 2 and x = −1. At x = 2: 16a + 8b + 8 + 4 = 0, so 4a + 2b = −3. At x = −1: a − b + 2 + 4 = 0, so a − b = −6. Solving, 6a = −15, a = −5/2 and b = 7/2. So a : b = −5 : 7.
+
+Q 115 | mat | Algebraical & Geometrical Ability
+If a polynomial in x leaves a remainder −2 and 19 respectively when divided by x + 3 and x − 4, then the remainder left when it is divided by x² − x − 12 is
+(1) 3x + 7
+(2) 3x − 7
+(3) 2x + 5
+(4) 2x − 1
+= 1
+~ x² − x − 12 = (x + 3)(x − 4), so the remainder has the form ax + b with f(−3) = −2 and f(4) = 19. Then −3a + b = −2 and 4a + b = 19. Subtracting, 7a = 21, so a = 3 and b = 7. The remainder is 3x + 7.
+
+Q 116 | mat | Algebraical & Geometrical Ability
+A polynomial p(x) leaves remainders 7, 1 when divided by x + 4, x − 2 respectively. If f(x) is the remainder when p(x) is divided by x² + 2x − 8, then the remainder when f(x) is divided by x + 6 is
+(1) 9
+(2) 7
+(3) 5
+(4) 3
+= 1
+~ x² + 2x − 8 = (x + 4)(x − 2), so f(x) = ax + b with f(−4) = 7 and f(2) = 1. Then −4a + b = 7 and 2a + b = 1, giving 6a = −6, a = −1 and b = 3. So f(x) = −x + 3. The remainder on dividing f(x) by x + 6 is f(−6) = 6 + 3 = 9.
+
+Q 117 | mat | Algebraical & Geometrical Ability
+r is a fraction such that if 2 is added to its denominator, its value is 1/2. If 5 is subtracted from its numerator, its value is 1/3. Then (1 + r)/(1 − r) =
+(1) 13/24
+(2) 18/25
+(3) 37/11
+(4) 26/11
+= 3
+~ Let r = n/d. Then n/(d + 2) = 1/2 gives d = 2n − 2, and (n − 5)/d = 1/3 gives d = 3n − 15. So 2n − 2 = 3n − 15, n = 13 and d = 24, giving r = 13/24. Then (1 + r)/(1 − r) = (37/24)/(11/24) = 37/11.
+
+Q 118 | mat | Algebraical & Geometrical Ability
+If 6/(x + y) + 1/(x − y) = 1 and 24/(x + y) + 6/(x − y) = 5, then xy =
+(1) 24
+(2) 30
+(3) 32
+(4) 35
+= 4
+~ Put u = 1/(x + y) and v = 1/(x − y): 6u + v = 1 and 24u + 6v = 5. From the first, v = 1 − 6u; substituting, 24u + 6 − 36u = 5, so u = 1/12 and v = 1/2. Thus x + y = 12 and x − y = 2, giving x = 7, y = 5 and xy = 35.
+
+Q 119 | mat | Algebraical & Geometrical Ability
+x⁴ + 1/x⁴ = 194 ⟹ x³ + 1/x³ =
+(1) 62
+(2) 72
+(3) 52
+(4) 42
+= 3
+~ (x² + 1/x²)² = x⁴ + 1/x⁴ + 2 = 196, so x² + 1/x² = 14. Then (x + 1/x)² = 14 + 2 = 16, so x + 1/x = 4 (taking the positive value). Finally x³ + 1/x³ = (x + 1/x)³ − 3(x + 1/x) = 64 − 12 = 52.
+
+Q 120 | mat | Algebraical & Geometrical Ability
+If the sum of first 27 terms of an A.P. is 189, then the 14th term of that A.P. is
+(1) 5
+(2) 7
+(3) 9
+(4) 11
+= 2
+~ For an odd number of terms of an A.P., the sum equals the number of terms times the middle term. The middle of 27 terms is the 14th term, so 27 × t₁₄ = 189 and t₁₄ = 7. (Check: S₂₇ = 27/2 × (2a + 26d) = 27(a + 13d) = 27 t₁₄.)
+
+Q 121 | mat | Algebraical & Geometrical Ability
+If the 4th and 7th terms of a Geometric Progression are respectively the 5th and 47th terms of the Arithmetic Progression whose first term is 12 common difference is 6, then the first term of the Geometric Progression is
+(1) 6
+(2) 9/2
+(3) 12
+(4) 15/2
+= 2
+~ In the A.P., t₅ = 12 + 4 × 6 = 36 and t₄₇ = 12 + 46 × 6 = 288. So the G.P. has ar³ = 36 and ar⁶ = 288. Dividing, r³ = 8 and r = 2. Then a = 36/8 = 9/2.
+
+Q 122 | mat | Algebraical & Geometrical Ability
+(4 sec 45° · cosec 60° · sin² 30° · cot 30°) / (sec 60° · cos² 45° · tan² 60°) =
+(1) 2√2/3
+(2) (1/3)√2
+(3) 2/3
+(4) 2√(2/3)
+= 1
+~ Numerator: 4 × √2 × (2/√3) × (1/4) × √3 = 2√2. Denominator: sec 60° = 2, cos² 45° = 1/2, tan² 60° = 3, so 2 × (1/2) × 3 = 3. The value is 2√2/3. Here sec 45° = √2, cosec 60° = 2/√3, sin 30° = 1/2 and cot 30° = √3.
+
+Q 123 | mat | Algebraical & Geometrical Ability
+If (sec² 30° + tan² 60°)/(cos² 45° + sin² 90°) = p/q and G.C.D. of p, q is 1, then (p² + q²)/(p² − q²) =
+(1) 173/165
+(2) 657/495
+(3) 757/595
+(4) 685/667
+= 3
+~ sec² 30° = 4/3 and tan² 60° = 3, so the numerator is 13/3. cos² 45° = 1/2 and sin² 90° = 1, so the denominator is 3/2. p/q = (13/3) ÷ (3/2) = 26/9, already in lowest terms. Then p² + q² = 676 + 81 = 757 and p² − q² = 676 − 81 = 595, giving 757/595.
+
+Q 124 | mat | Algebraical & Geometrical Ability
+7 sin θ + 24 cos θ = 25 ⟹ 7 cosec θ − 24 tan θ =
+(1) 18
+(2) 17
+(3) 31
+(4) 32
+= 1
+~ The largest value of 7 sin θ + 24 cos θ is √(49 + 576) = 25, reached when sin θ = 7/25 and cos θ = 24/25. Then cosec θ = 25/7 and tan θ = 7/24. So 7 cosec θ − 24 tan θ = 25 − 7 = 18.
+
+Q 125 | mat | Algebraical & Geometrical Ability
+If sec θ + tan θ = k, then (k² + 1)/(k² − 1) =
+(1) cos θ
+(2) cosec θ
+(3) tan θ
+(4) sec θ
+= 2
+~ k² = sec²θ + tan²θ + 2 sec θ tan θ. Using sec²θ = 1 + tan²θ: k² + 1 = 2sec²θ + 2 sec θ tan θ = 2 sec θ (sec θ + tan θ), and k² − 1 = 2tan²θ + 2 sec θ tan θ = 2 tan θ (sec θ + tan θ). Dividing, (k² + 1)/(k² − 1) = sec θ/tan θ = 1/sin θ = cosec θ.
+
+Q 126 | mat | Algebraical & Geometrical Ability
+B is the foot of a pole AB. Two points C, D on the ground are such that C, D, B are collinear and the distance between C and D is 20 m. If the angles of elevation to the top of the pole from C and D are respectively 30° and 45°, then height of the pole AB (in meters) is
+(1) 20(√2 + 1)
+(2) 10(√3 − 1)
+(3) 10(√3 + 1)
+(4) 30
+= 3
+~ Let the height be h. From D (45°), DB = h. From C (30°), CB = h cot 30° = h√3. C is farther, so CB − DB = 20: h√3 − h = 20, h = 20/(√3 − 1) = 20(√3 + 1)/2 = 10(√3 + 1) m.
+
+Q 127 | mat | Algebraical & Geometrical Ability
+D is the mid point of the side BC of △ABC. If AB = 5 cm, AC = 11 cm, BC = 6 cm, then the length of AD (in cm) is
+(1) 6
+(2) 7
+(3) 8
+(4) 9
+= 3
+~ By Apollonius' theorem, AB² + AC² = 2(AD² + BD²), where BD = BC/2 = 3. So 25 + 121 = 2(AD² + 9), giving 146 = 2AD² + 18, AD² = 64 and AD = 8 cm. (Apollonius: a median AD satisfies AB² + AC² = 2AD² + 2BD².)
+
+Q 128 | mat | Algebraical & Geometrical Ability
+In △ABC, if AB² + BC² + CA² = AB·BC + BC·CA + CA·AB, then that triangle is
+(1) A scalene triangle
+(2) An isosceles triangle
+(3) A right angled triangle
+(4) An equilateral triangle
+= 4
+~ Write a = BC, b = CA, c = AB. Then a² + b² + c² − ab − bc − ca = ½[(a − b)² + (b − c)² + (c − a)²]. This is zero only when a = b = c. So all three sides are equal and the triangle is equilateral.
+
+Q 129 | mat | Algebraical & Geometrical Ability
+If the perimeter and diagonal of a rectangle are 34 cm and 13 cm respectively, then the area of that rectangle (in sq. cm) is
+(1) 24
+(2) 60
+(3) 30
+(4) 34
+= 2
+~ Let the sides be l and b. Then 2(l + b) = 34 gives l + b = 17, and l² + b² = 13² = 169. Since (l + b)² = l² + b² + 2lb, 289 = 169 + 2lb, so lb = 60. The area is 60 sq. cm (the sides are 12 and 5).
+
+Q 130 | mat | Algebraical & Geometrical Ability
+If the ratio between the exterior and the interior angles of a regular polygon is 2 : 3, then the number of sides of that polygon is
+(1) 5
+(2) 6
+(3) 8
+(4) 10
+= 1
+~ An exterior and an interior angle add to 180°. In the ratio 2 : 3, the exterior angle is (2/5) × 180° = 72°. The exterior angles of a regular polygon total 360°, so the number of sides is 360/72 = 5.
+
+Q 131 | mat | Algebraical & Geometrical Ability
+The number of common tangents that can be drawn to circles when (a) they intersect each other, (b) they do not intersect each other and, then (c) they touch each other externally are respectively
+(1) 2, 3, 1
+(2) 2, 2, 1
+(3) 2, 4, 3
+(4) 1, 3, 2
+= 3
+~ Two intersecting circles have 2 common tangents (both direct). Two circles that do not meet and lie outside each other have 4 common tangents: 2 direct and 2 transverse. Circles touching externally have 3 common tangents: 2 direct and the one at the point of contact. So the answer is 2, 4, 3.
+
+Q 132 | mat | Algebraical & Geometrical Ability
+△ABC is right angled. A circle with AB as diameter is drawn to intersect the hypotenuse AC in P. If the tangent at P to the circle meets BC in Q, then BQ : BC =
+(1) 1 : 1
+(2) 2 : 1
+(3) 2 : 3
+(4) 1 : 2
+= 4
+~ Here the right angle is at B, so BC touches the circle at B. QB and QP are tangents from Q, so QB = QP. Since AB is a diameter, ∠APB = 90°, so ∠BPC = 90°. In right triangle BPC, QP = QB makes ∠QPB = ∠QBP, and so ∠QPC = ∠QCP, giving QP = QC. Hence Q is the midpoint of BC and BQ : BC = 1 : 2.
+
+Q 133 | mat | Algebraical & Geometrical Ability
+If the distance between the points A(x, 3) and B(7, 9) is 10 units, then the sum of the squares of the possible values of x is
+(1) 65
+(2) 74
+(3) 130
+(4) 226
+= 4
+~ (7 − x)² + (9 − 3)² = 10², so (7 − x)² = 100 − 36 = 64 and 7 − x = ±8. Thus x = −1 or x = 15. The sum of the squares is 1 + 225 = 226.
+
+Q 134 | mat | Algebraical & Geometrical Ability
+If the points A(2, 1), B(5, x) and C(−4, 5) are collinear, then the ratio in which C divides AB is
+(1) 1 : 3 internally
+(2) 1 : 3 externally
+(3) 2 : 3 internally
+(4) 2 : 3 externally
+= 4
+~ Let C divide AB in the ratio k : 1. Using x-coordinates: (5k + 2)/(k + 1) = −4, so 5k + 2 = −4k − 4, 9k = −6 and k = −2/3. A negative ratio means external division, so C divides AB externally in the ratio 2 : 3.
+
+Q 135 | mat | Algebraical & Geometrical Ability
+The slope of the line passing through the point which divides the line segment joining the points (3, −8) and (−5, 8) in the ratio 3 : 1 internally and the point that divides the line segment joining the points (−2, 7) and (6, −1) in the ratio 1 : 3 externally is
+(1) 7/3
+(2) −8/7
+(3) −7/3
+(4) 8/7
+= 3
+~ Internal 3 : 1 point: ((3 × −5 + 1 × 3)/4, (3 × 8 + 1 × −8)/4) = (−12/4, 16/4) = (−3, 4). External 1 : 3 point: ((1 × 6 − 3 × −2)/(1 − 3), (1 × −1 − 3 × 7)/(1 − 3)) = (12/−2, −22/−2) = (−6, 11). Slope = (11 − 4)/(−6 + 3) = 7/(−3) = −7/3.
+
+Q 136 | mat | Algebraical & Geometrical Ability
+If θ is the acute angle between the lines 2x + 3y = 0 and x = 2y, then tan θ =
+(1) 7/4
+(2) 1/2
+(3) 7
+(4) 2
+= 1
+~ The slopes are m₁ = −2/3 and m₂ = 1/2. For the acute angle, tan θ = |(m₁ − m₂)/(1 + m₁m₂)| = |(−2/3 − 1/2)/(1 − 1/3)| = |(−7/6)/(2/3)| = 7/4. Writing the lines as y = −(2/3)x and y = x/2 gives these slopes directly.
+
+Q 137 | mat | Algebraical & Geometrical Ability
+If the line y = 7x is rotated about origin in anti clock wise direction through an angle of 45°, then the equation of the line in final position is
+(1) 3x − 4y = 0
+(2) 2y − 5x = 0
+(3) 4x + 3y = 0
+(4) 5y + 2x = 0
+= 3
+~ The line makes angle α with tan α = 7. After rotating 45° anticlockwise the new slope is tan(α + 45°) = (7 + 1)/(1 − 7 × 1) = 8/(−6) = −4/3. The line still passes through the origin, so y = −(4/3)x, that is 4x + 3y = 0.
+
+Q 138 | mat | Algebraical & Geometrical Ability
+The equation of the straight line passing through the intersection of the lines 2x − 5y + 1 = 0, 3x + 2y − 8 = 0 and making equal intercepts on the coordinate axes is
+(1) y = 2x − 3
+(2) y = x − 1
+(3) y = −x + 3
+(4) y = (2/3)x − 1/3
+= 3
+~ Solve 2x − 5y = −1 and 3x + 2y = 8: multiplying, 4x − 10y = −2 and 15x + 10y = 40, so 19x = 38, x = 2 and y = 1. A line with equal intercepts is x + y = c; through (2, 1), c = 3. So x + y = 3, that is y = −x + 3.
+
+Q 139 | mat | Algebraical & Geometrical Ability
+The equation of the line passing through the point (2, 7) and parallel to the line 3x + 8y − 7 = 0 is
+(1) 3x + 8y − 13 = 0
+(2) 3x + 8y − 62 = 0
+(3) 3x + 8y − 26 = 0
+(4) 3x + 8y − 9 = 0
+= 2
+~ A line parallel to 3x + 8y − 7 = 0 has the form 3x + 8y + k = 0. Passing through (2, 7): 6 + 56 + k = 0, so k = −62. The line is 3x + 8y − 62 = 0.
+
+Q 140 | mat | Algebraical & Geometrical Ability
+The equation of the line passing through the points (5, 3) and (2, 1)
+(1) 7x + 3y + 3 = 0
+(2) 6x − 8y + 2 = 0
+(3) 2x − 3y − 1 = 0
+(4) 3x + 2y + 5 = 0
+= 3
+~ The slope is (3 − 1)/(5 − 2) = 2/3. Using point (2, 1): y − 1 = (2/3)(x − 2), so 3y − 3 = 2x − 4, giving 2x − 3y − 1 = 0. Check with (5, 3): 10 − 9 − 1 = 0.
+
+Q 141 | mat | Statistical Ability
+The mean of the following data is
+x: 1, 3, 5, 7, …, 19
+f: 1², 2², 3², 4², …, 10²
+(1) 55
+(2) 103/7
+(3) 110/7
+(4) 100
+= 2
+~ The k-th value is 2k − 1 with frequency k², k = 1 to 10. Σf = Σk² = 385. Σfx = Σk²(2k − 1) = 2Σk³ − Σk² = 2 × 3025 − 385 = 5665. Mean = 5665/385 = 103/7 (dividing both by 55).
+
+Q 142 | mat | Statistical Ability
+The arithmetic mean of the measures of the angle of pentagon is
+(1) 72°
+(2) 90°
+(3) 108°
+(4) 144°
+= 3
+~ The interior angles of any pentagon add to (5 − 2) × 180° = 540°. Their arithmetic mean is 540° ÷ 5 = 108°. This holds for any pentagon, not only a regular one, because the mean depends only on the total. In a regular pentagon each angle is exactly 108°.
+
+Q 143 | mat | Statistical Ability
+If the means of marks obtained in Mathematics of 3 sections containing 120, 100, 80 students are x, 2x, 3x respectively and if the mean of the 3 sections combined is 112, then x =
+(1) 30
+(2) 40
+(3) 50
+(4) 60
+= 4
+~ Combined mean = total marks ÷ total students: (120x + 100 × 2x + 80 × 3x)/(120 + 100 + 80) = 560x/300 = 112. So 560x = 33600 and x = 60. Check: the means are 60, 120 and 180; total = 7200 + 12000 + 14400 = 33600, and 33600/300 = 112.
+
+Q 144 | mat | Statistical Ability
+A data consists of the first 20 odd integers with frequencies 1², 2², …, 20² respectively, then the median of the data is
+(1) 29
+(2) 31
+(3) 33
+(4) 35
+= 2
+~ The k-th odd number 2k − 1 has frequency k². Total N = Σk² for k = 1 to 20 = 20 × 21 × 41/6 = 2870, so the median lies at about the 1435th–1436th observation. Cumulative frequency up to k = 15 is 15 × 16 × 31/6 = 1240; up to k = 16 it is 1240 + 256 = 1496. So the median is the 16th odd number, 31.
+
+Q 145 | mat | Statistical Ability
+The following observations are in descending order. 94, 84, 74, x + 2, x, 68, 64, 58. If the median of this data is 72, then the value of x =
+(1) 68
+(2) 69
+(3) 71
+(4) 73
+= 3
+~ There are 8 observations, so the median is the mean of the 4th and 5th: ((x + 2) + x)/2 = x + 1. Setting x + 1 = 72 gives x = 71. (The order holds: 74 > 73 > 71 > 68.)
+
+Q 146 | mat | Statistical Ability
+The mode for the following frequency distribution is
+Class: 52-55, 55-58, 58-61, 61-64
+Frequency: 15, 20, 25, 10
+(1) 56.75
+(2) 62.25
+(3) 58.75
+(4) 68.25
+= 3
+~ The modal class is 58-61 (highest frequency 25). Mode = l + (f₁ − f₀)/(2f₁ − f₀ − f₂) × h, with l = 58, f₁ = 25, f₀ = 20, f₂ = 10 and h = 3. Mode = 58 + 5/(50 − 30) × 3 = 58 + 0.75 = 58.75.
+
+Q 147 | mat | Statistical Ability
+If the Mean and Median of a frequency distribution are 20 and 15 respectively, then the Mode is
+(1) 30
+(2) 25
+(3) 5
+(4) 4
+= 3
+~ Use the empirical relation Mode = 3 Median − 2 Mean. Mode = 3 × 15 − 2 × 20 = 45 − 40 = 5. This relation holds approximately for moderately skewed distributions. Here the mean exceeds the median, so the mode lies below both, consistent with positive skew.
+
+Q 148 | mat | Statistical Ability
+If three coins are tossed, then the probability of getting at least one head is
+(1) 1/8
+(2) 3/8
+(3) 5/8
+(4) 7/8
+= 4
+~ Three coins give 2³ = 8 equally likely outcomes. Only one of them, TTT, has no head. So P(at least one head) = 1 − 1/8 = 7/8. Equivalently, P(no head) = (1/2)³ = 1/8, and the complement rule gives the answer. Listing the outcomes HHH, HHT, HTH, THH, HTT, THT, TTH, TTT confirms 7 favourable cases.
+
+Q 149 | mat | Statistical Ability
+If the letters of the word TSICET are arranged at random, then the probability that the T's do not come together is
+(1) 1/3
+(2) 2/3
+(3) 1/12
+(4) 1/120
+= 2
+~ TSICET has 6 letters with T repeated twice, so there are 6!/2! = 360 arrangements. Treating the two T's as one block leaves 5 units: 5! = 120 arrangements with the T's together. P(together) = 120/360 = 1/3, so P(not together) = 1 − 1/3 = 2/3.
+
+Q 150 | mat | Statistical Ability
+When a fair coin is tossed 5 times, the probability that head appears at least two times is
+(1) 13/16
+(2) 5/16
+(3) 3/16
+(4) 17/32
+= 1
+~ There are 2⁵ = 32 outcomes. Zero heads: 1 way; exactly one head: 5 ways. So P(at least two heads) = 1 − (1 + 5)/32 = 26/32 = 13/16. Using combinations: P(0 heads) = ⁵C₀/32 = 1/32 and P(1 head) = ⁵C₁/32 = 5/32, so the complement is 1 − 6/32.
+
+Q 151 | com | Vocabulary
+Choose the word for the meaning: Existing everywhere
+(1) omnipresent
+(2) omnivorous
+(3) omniscient
+(4) omnibus
+= 1
+~ "Omnipresent" means present or existing everywhere at the same time ("omni" = all, "present"). "Omnivorous" means eating both plants and animals, "omniscient" means knowing everything, and "omnibus" is a bus or a volume containing several works. So omnipresent is the word for existing everywhere.
+
+Q 152 | com | Vocabulary
+Choose the word for the meaning: Something that has not been included
+(1) commission
+(2) permission
+(3) omission
+(4) remission
+= 2
+~ TGCHE's master paper marks option 2, "permission", and that official answer is kept here. Respectfully, the word that matches the meaning is "omission", which means something left out or not included. "Permission" means consent to do something, "commission" is a task or a fee, and "remission" is a reduction or a period of recovery. Learners should know omission as the correct meaning.
+
+Q 153 | com | Vocabulary
+Choose the word for the meaning: Relating to an authority.
+(1) officious
+(2) official
+(3) unofficial
+(4) private
+= 2
+~ "Official" means relating to an authority or public body, or approved by it. "Officious" describes a person who is too eager to give orders or interfere. "Unofficial" and "private" are the opposite of authority-related. So official is correct. For example, an official notice comes from a government office.
+
+Q 154 | com | Vocabulary
+Choose the word for the meaning: Big and strong or heavy
+(1) hefty
+(2) lean
+(3) emaciated
+(4) tall
+= 1
+~ "Hefty" means large, heavy and powerful, for example a hefty wrestler. "Lean" means thin, "emaciated" means abnormally thin and weak, and "tall" refers only to height, not strength or weight. So hefty fits the meaning. It can also describe a large amount, as in a hefty fine.
+
+Q 155 | com | Vocabulary
+Choose the word for the meaning: Accepting different opinions or kinds of behaviour
+(1) conservative
+(2) revolutionary
+(3) opinionated
+(4) liberal
+= 4
+~ "Liberal" describes someone who is open to and tolerant of opinions and behaviour different from their own. "Conservative" means holding on to traditional ways, "revolutionary" means favouring sweeping change, and "opinionated" means firmly sure of one's own views. So liberal is correct.
+
+Q 156 | com | Vocabulary
+'perspective' means
+(1) plucking
+(2) viewpoint
+(3) idealism
+(4) phenomenon
+= 2
+~ A "perspective" is a particular way of looking at something, that is, a point of view or viewpoint. For example, "from the customer's perspective" means from the customer's viewpoint. The other words are unrelated in meaning. So viewpoint is the synonym.
+
+Q 157 | com | Vocabulary
+'Cosy' means
+(1) comfortable
+(2) uncomfortable
+(3) sorrowful
+(4) distracted
+= 1
+~ "Cosy" describes a place or feeling that is warm, snug and comfortable, such as a cosy room. "Uncomfortable" is its opposite, while "sorrowful" and "distracted" are unrelated. So comfortable is the synonym. For example, "a cosy blanket on a cold night" suggests warmth and ease.
+
+Q 158 | com | Vocabulary
+Antonym of 'grateful'
+(1) careful
+(2) careless
+(3) thankless
+(4) thankful
+= 3
+~ "Grateful" means feeling or showing thanks. Its opposite is "thankless" (also "ungrateful"), meaning not showing thanks. "Thankful" is a synonym, and "careful" and "careless" are unrelated. So thankless is the antonym. For example, "a thankless child" is one who does not appreciate what others do for them.
+
+Q 159 | com | Vocabulary
+Give the antonym of 'eager'.
+(1) indifferent
+(2) incoherent
+(3) inconsistent
+(4) inappropriate
+= 1
+~ "Eager" means keenly wanting to do or have something. The opposite is "indifferent", meaning having no interest or concern. "Incoherent" means unclear, "inconsistent" means not uniform, and "inappropriate" means unsuitable, so none of these is opposite to eager. For example, an eager student volunteers to answer, while an indifferent one does not care.
+
+Q 160 | com | Vocabulary
+Antonym of 'unique'
+(1) great
+(2) accomplished
+(3) common
+(4) pleasant
+= 3
+~ "Unique" means being the only one of its kind, unlike anything else. Its opposite is "common", meaning ordinary or found often. "Great", "accomplished" and "pleasant" are not opposites of unique. So common is the antonym. For example, a unique design has no copies, while a common design is seen everywhere.
+
+Q 161 | com | Functional Grammar
+Fill in the blank: Ramya _____ ill for three weeks. She is still in hospital.
+(1) had been
+(2) has been
+(3) is
+(4) was
+= 2
+~ The illness began in the past and still continues ("She is still in hospital"), and "for three weeks" gives the duration up to now. An action continuing up to the present takes the present perfect: "Ramya has been ill for three weeks." "Had been" would place it entirely in the past, and "is" or "was" do not fit with "for three weeks".
+
+Q 162 | com | Functional Grammar
+Fill in the blank: Rarely _____ so heavily in the month of March.
+(1) did it rained
+(2) has it rain
+(3) had it raining
+(4) does it rain
+= 4
+~ When a negative adverb such as "rarely" begins a sentence, the subject and auxiliary are inverted, as in a question: "Rarely does it rain so heavily in March." After the auxiliary "does", the verb stays in the base form (rain). "Did it rained", "has it rain" and "had it raining" use the wrong verb forms.
+
+Q 163 | com | Functional Grammar
+Fill in the blank: Had they _____ earlier they would have come prepared for the test.
+(1) being told
+(2) been told
+(3) told
+(4) tell
+= 2
+~ This is an inverted third conditional: "Had they been told earlier" means "If they had been told earlier". The people were the receivers of the information, so the passive "had been told" is needed. "Being told", "told" (active sense) and "tell" do not fit the structure.
+
+Q 164 | com | Functional Grammar
+Fill in the blank: The office _____ lists of the eligible candidates and then send them letters for the interviews.
+(1) will prepared
+(2) has prepare
+(3) will prepare
+(4) is prepared
+= 3
+~ The second verb "send" is in the base form after "and then", which shows both verbs share the modal "will": "The office will prepare lists ... and then (will) send them letters." After "will" the base form "prepare" is used. "Will prepared" and "has prepare" are ungrammatical, and "is prepared" is passive.
+
+Q 165 | com | Functional Grammar
+Fill in the blank: As you can see, the guest rooms _____ cleaned and kept ready for the visitors.
+(1) are been
+(2) has been
+(3) have being
+(4) have been
+= 4
+~ "As you can see" shows a present result of a completed action, so the present perfect passive is needed: have/has + been + past participle. The subject "the guest rooms" is plural, so "have been cleaned" is correct. "Has been" is singular, and "are been" and "have being" are ungrammatical.
+
+Q 166 | com | Functional Grammar
+Fill in the blank: He failed to understand how the leader ____ the crime.
+(1) got over with
+(2) got up with
+(3) got under
+(4) got away with
+= 4
+~ "Get away with" something means to do something wrong without being caught or punished. "He failed to understand how the leader got away with the crime" makes sense. "Get over with" means to finish something unpleasant, and "got up with" and "got under" do not fit the meaning.
+
+Q 167 | com | Functional Grammar
+Fill in the blank: With practice, typing becomes ______ .
+(1) first nature
+(2) second nature
+(3) second thought
+(4) second in nature
+= 2
+~ The idiom "second nature" means a skill or habit practised so much that it is done easily and automatically. "With practice, typing becomes second nature." "Second thought" means reconsideration, and "first nature" and "second in nature" are not idioms. It suggests the action feels as natural as an inborn trait.
+
+Q 168 | com | Functional Grammar
+Fill in the blank: Laxmi is _____ to opt for the job.
+(1) on pressure
+(2) in pressure
+(3) under pressure
+(4) over pressure
+= 3
+~ The correct phrase is "under pressure", meaning being pushed or forced by others to do something. "Laxmi is under pressure to opt for the job." "On pressure", "in pressure" and "over pressure" are not used in this sense. For example, "players perform well under pressure".
+
+Q 169 | com | Functional Grammar
+Fill in the blank: The car stopped as it _____ fuel.
+(1) ran out of
+(2) ran out on
+(3) ran of
+(4) ran off
+= 1
+~ "Run out of" something means to use it all up so that none is left. "The car stopped as it ran out of fuel." "Run out on" means to abandon someone, "ran off" means to leave quickly, and "ran of" is not a phrasal verb.
+
+Q 170 | com | Functional Grammar
+He had butterflies in his stomach before he began his performance on the stage. The underlined idiom (butterflies in his stomach) means:
+(1) He was confident.
+(2) He was irritant.
+(3) He was hungry.
+(4) He was nervous.
+= 4
+~ To have "butterflies in one's stomach" means to feel nervous or anxious, typically before an important event such as a stage performance or an exam. It has nothing to do with hunger or irritation, and it is the opposite of feeling confident. So "He was nervous" is correct.
+
+Q 171 | com | Functional Grammar
+Fill in the blank: The more he talks, _____ less they understand.
+(1) a
+(2) an
+(3) the
+(4) in
+= 3
+~ The comparative correlative structure is "the + comparative ..., the + comparative ...", as in "the more, the merrier". So the sentence reads "The more he talks, the less they understand." The articles "a" and "an" and the preposition "in" do not fit this pattern.
+
+Q 172 | com | Functional Grammar
+Fill in the blank: 'The Princes' is _____ historical novel.
+(1) an
+(2) the
+(3) a
+(4) of
+= 3
+~ The sentence introduces the book as one of many historical novels, so an indefinite article is needed. "Historical" begins with a consonant sound (h is pronounced), so "a" is used: "'The Princes' is a historical novel." ("The Princes" is Manohar Malgonkar's novel.) "The" would point to a particular known novel, and "of" does not fit.
+
+Q 173 | com | Functional Grammar
+Fill in the blank: He has taken a fancy _____ growing vegetables.
+(1) on
+(2) upon
+(3) to
+(4) of
+= 3
+~ The idiom is "take a fancy to" something or someone, meaning to begin to like it. "He has taken a fancy to growing vegetables." The prepositions "on", "upon" and "of" are not used with this expression. For example, "The child took a fancy to the puppy" means the child began to like it.
+
+Q 174 | com | Functional Grammar
+Fill in the blank: You are not cut _____ for this job.
+(1) out
+(2) off
+(3) in
+(4) up
+= 1
+~ "Cut out for" something means naturally suited to it. "You are not cut out for this job" means you do not have the right qualities for it. "Cut off" means to disconnect, "cut up" means to cut into pieces or to upset, and "cut in" means to interrupt.
+
+Q 175 | com | Functional Grammar
+Fill in the blank: There has been slight misunderstanding, but we cleared it _____ now.
+(1) of
+(2) up
+(3) on
+(4) upon
+= 2
+~ "Clear up" a misunderstanding means to resolve it or explain it away. "We cleared it up now" completes the phrasal verb. "Clear of", "clear on" and "clear upon" do not carry the meaning of resolving a misunderstanding. For example, "Let us clear up the confusion before the meeting."
+
+Q 176 | com | Business & Computer Terminology
+A small symbol or picture that represents a program or other things.
+(1) icon
+(2) GIF
+(3) logo
+(4) image
+= 1
+~ On a computer screen, an icon is a small picture or symbol that stands for a program, file, folder or command; clicking it opens that item. A GIF is an image file format, a logo is a brand symbol, and "image" is any picture in general. So icon is correct.
+
+Q 177 | com | Business & Computer Terminology
+What is the full form of e-mail?
+(1) Electric mail
+(2) Exchange mail
+(3) Electronic mail
+(4) Engaging mail.
+= 3
+~ E-mail stands for electronic mail: messages sent and received electronically over a computer network such as the internet. The "e" prefix (as in e-commerce and e-book) means electronic, not electric. So option 3 is correct. The first such messages were sent over ARPANET in the early 1970s.
+
+Q 178 | com | Business & Computer Terminology
+Which one of the following is not an operating system (OS)?
+(1) Windows 10
+(2) Linux
+(3) POS
+(4) Ms Excel
+= 4
+~ An operating system manages the computer's hardware and runs other programs. Windows 10 and Linux are operating systems, and POS here refers to point-of-sale system software. MS Excel is an application program (a spreadsheet) that runs on top of an operating system, so it is not an OS.
+
+Q 179 | com | Business & Computer Terminology
+A byte is equal to
+(1) 8 bits
+(2) 16 bits
+(3) 32 bits
+(4) 64 bits
+= 1
+~ A bit is a single binary digit (0 or 1), and one byte is a group of 8 bits. A byte can hold 2⁸ = 256 different values, enough to store one character in older text encodings. 16, 32 and 64 bits are common word sizes, not a byte.
+
+Q 180 | com | Business & Computer Terminology
+RAM is a memory of this type:
+(1) Volatile
+(2) Non-volatile
+(3) Short
+(4) Long
+= 3
+~ TGCHE's master paper marks option 3, "Short", and that official answer is kept here; it may treat RAM as short-term (temporary) working memory. Respectfully, the standard textbook answer is "Volatile": RAM loses its contents when power is switched off, unlike non-volatile storage such as ROM or a hard disk. Learners should know RAM as volatile, temporary memory.
+
+Q 181 | com | Business & Computer Terminology
+Which of the following is not an element of delegation?
+(1) informal organisation.
+(2) responsibility.
+(3) authority.
+(4) accountability.
+= 1
+~ Delegation has three classic elements: assigning responsibility (the duty to do a task), granting authority (the power needed to do it) and creating accountability (answering for the result). Informal organisation, the network of personal relationships among staff, is not an element of delegation.
+
+Q 182 | com | Business & Computer Terminology
+Which of the following is correct?
+(1) Sales management subsumes marketing management
+(2) Marketing management subsumes sales management
+(3) Both are independent
+(4) Marketing management has nothing to do with sales management
+= 2
+~ Marketing management is the broader function: it covers market research, product, pricing, promotion, distribution and selling. Sales management, which deals with the sales force and selling activities, is one part of it. So marketing management subsumes (includes) sales management. Selling is only one stage after the product, price and channels are planned.
+
+Q 183 | com | Business & Computer Terminology
+Who is the originator of POSDCORB?
+(1) Henri Fayal
+(2) Luther Gullick
+(3) Koontz and O'donnell
+(4) Newman and summer
+= 2
+~ POSDCORB, standing for Planning, Organising, Staffing, Directing, Co-ordinating, Reporting and Budgeting, was coined by Luther Gulick (with Lyndall Urwick) in 1937 to describe the functions of an executive. Henri Fayol gave the earlier list of management functions, and Koontz and O'Donnell gave their own classification.
+
+Q 184 | com | Business & Computer Terminology
+All else being equal an organisation can increase supply by _____ .
+(1) rise in income of the consumer.
+(2) increase in the income of the producer.
+(3) rise in the price of the product.
+(4) improvement in techniques of production.
+= 4
+~ An improvement in production technology lowers the cost of producing each unit, so the firm can supply more at every price; the supply curve shifts outward. A rise in consumers' income affects demand, not supply. A rise in the product's own price only moves along the supply curve. So improved techniques of production increase supply.
+
+Q 185 | com | Business & Computer Terminology
+Who is known as the father of scientific management?
+(1) Max weber
+(2) Henry Fayol
+(3) F.W. Taylor
+(4) S. George
+= 3
+~ Frederick Winslow Taylor is called the father of scientific management for his time-and-motion studies and principles of work efficiency (The Principles of Scientific Management, 1911). Henri Fayol is the father of modern (administrative) management, and Max Weber is known for the theory of bureaucracy.
+
+Q 186 | com | Reading Comprehension
+Read the passage and answer the question. Passage: It is said that the strongest chain is no stronger than its weakest link. In the Southern part of our country there are twenty-two millions of your brethren who are bound to you by ties which you cannot tear asunder if you would. The most intelligent man in your community has his intelligence darkened by the ignorance of a fellow citizen in the Mississippi bottoms. The wealthiest in your city would be wealthier but for the poverty of a fellow being in the Carolina rice swamps. The most moral and religious among you has his religion and morality modified by the degradation of the man in the South whose religion is a mere matter of form or emotionalism. The vote in your state that is cast for the highest and purest form of government is largely neutralized by the vote of the man in Louisiana whose ballot is stolen or cast in ignorance. When the South is poor, you are poor; when the South commits crime, you commit crime. My friends, there is no mistake; you must help us to raise the character of our civilization or yours will be lowered.
+Question: What does the statement 'The strongest chain is no stronger than its weakest link' mean in the context of the passage?
+(1) The need for coordination among the races.
+(2) The need for manufacturing stronger chains.
+(3) The need to remove weak links in the chain.
+(4) The need to divide the nation.
+= 1
+~ The speaker uses the chain as a metaphor for the nation: the most intelligent, wealthiest and most moral people are pulled down by the ignorance and poverty of their fellow citizens in the South. The point is that all parts of the nation are bound together, so the races must work together and help one another. It is not about real chains, removing anyone or dividing the nation.
+
+Q 187 | com | Reading Comprehension
+Read the passage and answer the question. Passage: It is said that the strongest chain is no stronger than its weakest link. In the Southern part of our country there are twenty-two millions of your brethren who are bound to you by ties which you cannot tear asunder if you would. The most intelligent man in your community has his intelligence darkened by the ignorance of a fellow citizen in the Mississippi bottoms. The wealthiest in your city would be wealthier but for the poverty of a fellow being in the Carolina rice swamps. The most moral and religious among you has his religion and morality modified by the degradation of the man in the South whose religion is a mere matter of form or emotionalism. The vote in your state that is cast for the highest and purest form of government is largely neutralized by the vote of the man in Louisiana whose ballot is stolen or cast in ignorance. When the South is poor, you are poor; when the South commits crime, you commit crime. My friends, there is no mistake; you must help us to raise the character of our civilization or yours will be lowered.
+Question: How many people were there in the South part of USA as mentioned in the passage?
+(1) Twenty-two lakhs
+(2) Twenty-two thousand
+(3) Two crore twenty lakhs
+(4) Twenty-two crores
+= 3
+~ The passage mentions "twenty-two millions" of brethren in the Southern part of the country. One million is ten lakh, so twenty-two million = 220 lakh = 2 crore 20 lakh. Twenty-two lakh would be only 2.2 million, and twenty-two crore would be 220 million.
+
+Q 188 | com | Reading Comprehension
+Read the passage and answer the question. Passage: It is said that the strongest chain is no stronger than its weakest link. In the Southern part of our country there are twenty-two millions of your brethren who are bound to you by ties which you cannot tear asunder if you would. The most intelligent man in your community has his intelligence darkened by the ignorance of a fellow citizen in the Mississippi bottoms. The wealthiest in your city would be wealthier but for the poverty of a fellow being in the Carolina rice swamps. The most moral and religious among you has his religion and morality modified by the degradation of the man in the South whose religion is a mere matter of form or emotionalism. The vote in your state that is cast for the highest and purest form of government is largely neutralized by the vote of the man in Louisiana whose ballot is stolen or cast in ignorance. When the South is poor, you are poor; when the South commits crime, you commit crime. My friends, there is no mistake; you must help us to raise the character of our civilization or yours will be lowered.
+Question: The expression 'When the South is poor, you are poor' suggests
+(1) Both the Northern and Southern parts of the country are poor.
+(2) Without balanced development, the country cannot progress.
+(3) Northern part is poorer than the South.
+(4) There is uniform development in the country.
+= 2
+~ The speaker argues that the fortunes of all regions are linked: the poverty of the South holds back the wealth of the rest of the country. So the country as a whole cannot progress unless all its parts develop together. The sentence does not say the North is actually poor, poorer than the South, or that development is already uniform.
+
+Q 189 | com | Reading Comprehension
+Read the passage and answer the question. Passage: It is said that the strongest chain is no stronger than its weakest link. In the Southern part of our country there are twenty-two millions of your brethren who are bound to you by ties which you cannot tear asunder if you would. The most intelligent man in your community has his intelligence darkened by the ignorance of a fellow citizen in the Mississippi bottoms. The wealthiest in your city would be wealthier but for the poverty of a fellow being in the Carolina rice swamps. The most moral and religious among you has his religion and morality modified by the degradation of the man in the South whose religion is a mere matter of form or emotionalism. The vote in your state that is cast for the highest and purest form of government is largely neutralized by the vote of the man in Louisiana whose ballot is stolen or cast in ignorance. When the South is poor, you are poor; when the South commits crime, you commit crime. My friends, there is no mistake; you must help us to raise the character of our civilization or yours will be lowered.
+Question: The phrase 'the highest and purest form of government' indicates
+(1) Bureaucracy
+(2) Dictatorship
+(3) Democracy
+(4) Religious state
+= 3
+~ The phrase appears in the context of voting: "the vote ... cast for the highest and purest form of government". Government chosen by citizens through their votes is democracy. Bureaucracy, dictatorship and a religious state are not formed by the people's ballot, so democracy is meant.
+
+Q 190 | com | Reading Comprehension
+Read the passage and answer the question. Passage: It is said that the strongest chain is no stronger than its weakest link. In the Southern part of our country there are twenty-two millions of your brethren who are bound to you by ties which you cannot tear asunder if you would. The most intelligent man in your community has his intelligence darkened by the ignorance of a fellow citizen in the Mississippi bottoms. The wealthiest in your city would be wealthier but for the poverty of a fellow being in the Carolina rice swamps. The most moral and religious among you has his religion and morality modified by the degradation of the man in the South whose religion is a mere matter of form or emotionalism. The vote in your state that is cast for the highest and purest form of government is largely neutralized by the vote of the man in Louisiana whose ballot is stolen or cast in ignorance. When the South is poor, you are poor; when the South commits crime, you commit crime. My friends, there is no mistake; you must help us to raise the character of our civilization or yours will be lowered.
+Question: According to the author, the Blacks in the South are
+(1) ignorant
+(2) well-educated
+(3) honest
+(4) intelligent
+= 1
+~ The author speaks of "the ignorance of a fellow citizen in the Mississippi bottoms" and of a man "whose ballot is stolen or cast in ignorance", describing the people in the South as kept in ignorance and poverty. Nothing in the passage calls them well-educated, intelligent or honest. So the answer is ignorant.
+
+Q 191 | com | Reading Comprehension
+Read the passage and answer the question. Passage: Today the world is home to a transformative generation of 900 million adolescent girls and women poised to shape the future of work and growth. If this cohort of young women could be equipped with the right resources and opportunities to nurture the 21st century skills, they would become the largest segment of women leaders, change makers, entrepreneurs, and innovators in history. India, home to one of the largest generations of girls and young women, has undertaken wide-ranging initiatives across the critical domains of education, health, digital and financial inclusion to help in the achievement of Sustainable Development Goal 5, which envisions the world to be a more gender equal place by 2030. To unleash the gender dividend and create conditions for female leadership to flourish women at all levels of society must have inclusion in the Information and Communication Technology (ICT), bodily autonomy and safety, shared responsibility within the household and equal participation in decision-making spaces. The World Bank notes that over 43% of Indian STEM (Science, Technology, Engineering and Mathematics) graduates are women. However, not all of them are represented in the work force and tech leadership. STEM education appears to have picked up pace but there are prevailing stereotypes that characterise it as a traditionally masculine domain.
+Question: The passage is about:
+(1) 21st century skills.
+(2) STEM
+(3) women's failure to keep pace with men.
+(4) female leadership.
+= 4
+~ The whole passage is about enabling young women to become leaders: equipping them to be "women leaders, change makers, entrepreneurs", creating "conditions for female leadership to flourish", and noting their low representation in tech leadership. 21st century skills and STEM are mentioned only as parts of this theme, and the passage does not blame women for failing to keep pace.
+
+Q 192 | com | Reading Comprehension
+Read the passage and answer the question. Passage: Today the world is home to a transformative generation of 900 million adolescent girls and women poised to shape the future of work and growth. If this cohort of young women could be equipped with the right resources and opportunities to nurture the 21st century skills, they would become the largest segment of women leaders, change makers, entrepreneurs, and innovators in history. India, home to one of the largest generations of girls and young women, has undertaken wide-ranging initiatives across the critical domains of education, health, digital and financial inclusion to help in the achievement of Sustainable Development Goal 5, which envisions the world to be a more gender equal place by 2030. To unleash the gender dividend and create conditions for female leadership to flourish women at all levels of society must have inclusion in the Information and Communication Technology (ICT), bodily autonomy and safety, shared responsibility within the household and equal participation in decision-making spaces. The World Bank notes that over 43% of Indian STEM (Science, Technology, Engineering and Mathematics) graduates are women. However, not all of them are represented in the work force and tech leadership. STEM education appears to have picked up pace but there are prevailing stereotypes that characterise it as a traditionally masculine domain.
+Question: For shaping future growth, what do men need?
+(1) Resources and opportunities.
+(2) Domestic responsibilities.
+(3) Restrictions to work.
+(4) Parental guidance.
+= 1
+~ The question as printed says "men", but the passage talks about young women: if they "could be equipped with the right resources and opportunities", they would shape the future of work and growth. The official answer, resources and opportunities, follows that sentence. Domestic responsibilities, restrictions to work and parental guidance are not given in the passage as what is needed.
+
+Q 193 | com | Reading Comprehension
+Read the passage and answer the question. Passage: Today the world is home to a transformative generation of 900 million adolescent girls and women poised to shape the future of work and growth. If this cohort of young women could be equipped with the right resources and opportunities to nurture the 21st century skills, they would become the largest segment of women leaders, change makers, entrepreneurs, and innovators in history. India, home to one of the largest generations of girls and young women, has undertaken wide-ranging initiatives across the critical domains of education, health, digital and financial inclusion to help in the achievement of Sustainable Development Goal 5, which envisions the world to be a more gender equal place by 2030. To unleash the gender dividend and create conditions for female leadership to flourish women at all levels of society must have inclusion in the Information and Communication Technology (ICT), bodily autonomy and safety, shared responsibility within the household and equal participation in decision-making spaces. The World Bank notes that over 43% of Indian STEM (Science, Technology, Engineering and Mathematics) graduates are women. However, not all of them are represented in the work force and tech leadership. STEM education appears to have picked up pace but there are prevailing stereotypes that characterise it as a traditionally masculine domain.
+Question: Sustainable Development Goal 5 envisions the world to be a
+(1) Peaceful federation.
+(2) Gender equal place.
+(3) Female dominated world.
+(4) Male-dominated society.
+= 2
+~ The passage states directly that Sustainable Development Goal 5 "envisions the world to be a more gender equal place by 2030". It speaks of equality, not domination by either gender, and it does not mention a peaceful federation. So "gender equal place" is correct.
+
+Q 194 | com | Reading Comprehension
+Read the passage and answer the question. Passage: Today the world is home to a transformative generation of 900 million adolescent girls and women poised to shape the future of work and growth. If this cohort of young women could be equipped with the right resources and opportunities to nurture the 21st century skills, they would become the largest segment of women leaders, change makers, entrepreneurs, and innovators in history. India, home to one of the largest generations of girls and young women, has undertaken wide-ranging initiatives across the critical domains of education, health, digital and financial inclusion to help in the achievement of Sustainable Development Goal 5, which envisions the world to be a more gender equal place by 2030. To unleash the gender dividend and create conditions for female leadership to flourish women at all levels of society must have inclusion in the Information and Communication Technology (ICT), bodily autonomy and safety, shared responsibility within the household and equal participation in decision-making spaces. The World Bank notes that over 43% of Indian STEM (Science, Technology, Engineering and Mathematics) graduates are women. However, not all of them are represented in the work force and tech leadership. STEM education appears to have picked up pace but there are prevailing stereotypes that characterise it as a traditionally masculine domain.
+Question: Critical domains include
+(1) Education and financial inclusion.
+(2) Freedom and healthy practices.
+(3) Liberty in decision-making.
+(4) Becoming champions of change.
+= 1
+~ The passage lists "the critical domains of education, health, digital and financial inclusion". Of the options, only "education and financial inclusion" names items from that list. Freedom, liberty in decision-making and becoming champions of change are not given as critical domains.
+
+Q 195 | com | Reading Comprehension
+Read the passage and answer the question. Passage: Today the world is home to a transformative generation of 900 million adolescent girls and women poised to shape the future of work and growth. If this cohort of young women could be equipped with the right resources and opportunities to nurture the 21st century skills, they would become the largest segment of women leaders, change makers, entrepreneurs, and innovators in history. India, home to one of the largest generations of girls and young women, has undertaken wide-ranging initiatives across the critical domains of education, health, digital and financial inclusion to help in the achievement of Sustainable Development Goal 5, which envisions the world to be a more gender equal place by 2030. To unleash the gender dividend and create conditions for female leadership to flourish women at all levels of society must have inclusion in the Information and Communication Technology (ICT), bodily autonomy and safety, shared responsibility within the household and equal participation in decision-making spaces. The World Bank notes that over 43% of Indian STEM (Science, Technology, Engineering and Mathematics) graduates are women. However, not all of them are represented in the work force and tech leadership. STEM education appears to have picked up pace but there are prevailing stereotypes that characterise it as a traditionally masculine domain.
+Question: For female leadership to flourish, women need to have inclusion in
+(1) Sustainable development.
+(2) STEM.
+(3) Masculine domain.
+(4) ICT.
+= 4
+~ The passage says that to "create conditions for female leadership to flourish women at all levels of society must have inclusion in the Information and Communication Technology (ICT)", along with bodily autonomy, shared household responsibility and equal participation in decisions. So ICT is the answer.
+
+Q 196 | com | Reading Comprehension
+Read the passage and answer the question. Passage: Interpersonal communication refers to the sharing of information among people. To compare it with other forms of communication, such as intrapersonal, organizational, etc., we need to examine how many people are involved, how close they are to one another physically, how many sensory channels are used, and the feedback provided. Interpersonal communication differs from other forms of communication in that there are few participants involved, they in close physical proximity to each other, many sensory channels are used, and feedback is immediate. Also, the roles of the sender and receiver keep alternating. This form of communication is advantageous because direct and immediate feedback is possible. If a doubt occurs, it can be instantly clarified. Note that non-verbal communication plays a major role in the interpretation of a message in this form of communication due to proximity of the people involved. Interpersonal communication can be formal and informal. For example, your interaction with a sales clerk in a store is different from that with your friends and family members; the interaction between the panel members and the candidate appearing at an interview is different from the conversation between two candidates waiting outside. Hence, depending on the formality of the situation, interpersonal communication takes on different styles.
+Question: Inter personal communication is communication between
+(1) one to many.
+(2) one to none.
+(3) one to a few.
+(4) one to oneself.
+= 3
+~ The passage says interpersonal communication differs from other forms "in that there are few participants involved", who are close to each other. So it is communication between one person and a few others. One-to-many describes mass or public communication, and communication with oneself is intrapersonal.
+
+Q 197 | com | Reading Comprehension
+Read the passage and answer the question. Passage: Interpersonal communication refers to the sharing of information among people. To compare it with other forms of communication, such as intrapersonal, organizational, etc., we need to examine how many people are involved, how close they are to one another physically, how many sensory channels are used, and the feedback provided. Interpersonal communication differs from other forms of communication in that there are few participants involved, they in close physical proximity to each other, many sensory channels are used, and feedback is immediate. Also, the roles of the sender and receiver keep alternating. This form of communication is advantageous because direct and immediate feedback is possible. If a doubt occurs, it can be instantly clarified. Note that non-verbal communication plays a major role in the interpretation of a message in this form of communication due to proximity of the people involved. Interpersonal communication can be formal and informal. For example, your interaction with a sales clerk in a store is different from that with your friends and family members; the interaction between the panel members and the candidate appearing at an interview is different from the conversation between two candidates waiting outside. Hence, depending on the formality of the situation, interpersonal communication takes on different styles.
+Question: Intrapersonal communication takes place ____ .
+(1) between one and many.
+(2) within oneself.
+(3) between human beings and non-human entities.
+(4) between a person and an organization.
+= 2
+~ The prefix "intra-" means within, while "inter-" means between. Intrapersonal communication is the communication that takes place within oneself, such as thinking, self-talk or reflection. The passage lists it as a form different from interpersonal communication, which is between a few people.
+
+Q 198 | com | Reading Comprehension
+Read the passage and answer the question. Passage: Interpersonal communication refers to the sharing of information among people. To compare it with other forms of communication, such as intrapersonal, organizational, etc., we need to examine how many people are involved, how close they are to one another physically, how many sensory channels are used, and the feedback provided. Interpersonal communication differs from other forms of communication in that there are few participants involved, they in close physical proximity to each other, many sensory channels are used, and feedback is immediate. Also, the roles of the sender and receiver keep alternating. This form of communication is advantageous because direct and immediate feedback is possible. If a doubt occurs, it can be instantly clarified. Note that non-verbal communication plays a major role in the interpretation of a message in this form of communication due to proximity of the people involved. Interpersonal communication can be formal and informal. For example, your interaction with a sales clerk in a store is different from that with your friends and family members; the interaction between the panel members and the candidate appearing at an interview is different from the conversation between two candidates waiting outside. Hence, depending on the formality of the situation, interpersonal communication takes on different styles.
+Question: Non-verbal communication involves _____ .
+(1) signs and gestures.
+(2) close conversation
+(3) distant communication.
+(4) absence of communication.
+= 1
+~ Non-verbal communication conveys meaning without words, through signs, gestures, facial expressions, eye contact and body language. The passage notes it plays a major role when people are physically close. A conversation is verbal, and non-verbal communication is still communication, so signs and gestures is correct.
+
+Q 199 | com | Reading Comprehension
+Read the passage and answer the question. Passage: Interpersonal communication refers to the sharing of information among people. To compare it with other forms of communication, such as intrapersonal, organizational, etc., we need to examine how many people are involved, how close they are to one another physically, how many sensory channels are used, and the feedback provided. Interpersonal communication differs from other forms of communication in that there are few participants involved, they in close physical proximity to each other, many sensory channels are used, and feedback is immediate. Also, the roles of the sender and receiver keep alternating. This form of communication is advantageous because direct and immediate feedback is possible. If a doubt occurs, it can be instantly clarified. Note that non-verbal communication plays a major role in the interpretation of a message in this form of communication due to proximity of the people involved. Interpersonal communication can be formal and informal. For example, your interaction with a sales clerk in a store is different from that with your friends and family members; the interaction between the panel members and the candidate appearing at an interview is different from the conversation between two candidates waiting outside. Hence, depending on the formality of the situation, interpersonal communication takes on different styles.
+Question: Doubts can be clarified instantly in _____
+(1) intrapersonal communication.
+(2) extrapersonal communication.
+(3) interpersonal communication.
+(4) non-verbal communication.
+= 3
+~ The passage says interpersonal communication "is advantageous because direct and immediate feedback is possible. If a doubt occurs, it can be instantly clarified." So doubts are cleared instantly in interpersonal communication. Intrapersonal communication happens within oneself, and the other options are not described this way.
+
+Q 200 | com | Reading Comprehension
+Read the passage and answer the question. Passage: Interpersonal communication refers to the sharing of information among people. To compare it with other forms of communication, such as intrapersonal, organizational, etc., we need to examine how many people are involved, how close they are to one another physically, how many sensory channels are used, and the feedback provided. Interpersonal communication differs from other forms of communication in that there are few participants involved, they in close physical proximity to each other, many sensory channels are used, and feedback is immediate. Also, the roles of the sender and receiver keep alternating. This form of communication is advantageous because direct and immediate feedback is possible. If a doubt occurs, it can be instantly clarified. Note that non-verbal communication plays a major role in the interpretation of a message in this form of communication due to proximity of the people involved. Interpersonal communication can be formal and informal. For example, your interaction with a sales clerk in a store is different from that with your friends and family members; the interaction between the panel members and the candidate appearing at an interview is different from the conversation between two candidates waiting outside. Hence, depending on the formality of the situation, interpersonal communication takes on different styles.
+Question: Which of the following involves formal communication?
+(1) Conversation with your uncle.
+(2) Interaction with your friend.
+(3) Interaction with your Bank Manager.
+(4) Interaction with your fiancée
+= 3
+~ The passage contrasts formal interactions, such as with a sales clerk or an interview panel, with informal ones among friends and family. Talking to a bank manager is a professional, official interaction, so it is formal. Conversations with an uncle, a friend or a fiancée are personal and informal.
