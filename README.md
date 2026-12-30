@@ -13,7 +13,7 @@ website shows in the app at once. Only the app name, icon, colours and Play Bill
 - Signing: the release bundle is signed with the private upload key (`learnwithanil-upload.jks`,
   alias `upload`), which is never committed. Google Play re-signs it with the app signing key
   (Play App Signing). Upload key SHA-256:
-  `F8:15:F2:9C:70:26:71:F2:EC:F3:C8:54:C0:2A:B2:3E:43:C8:7A:69:C0:96:74:A2:27:FD:86:15:41:FD:9A:10`
+  `A0:05:CE:37:88:D4:8E:E6:75:20:75:CA:CD:45:7A:E6:FC:3A:56:1E:40:BD:D8:4E:C6:A7:D2:10:1F:57:91:A5` (new key `learnwithanil-upload-2026.jks`, Play upload key reset requested 30 Dec 2026, valid from 1 Jan 2027; the 2026-12 key F8:15:…:9A:10 was lost)
 - The website's `/.well-known/assetlinks.json` must list the SHA-256 of the upload key and of
   Google's app signing key (Play Console → Test and release → App integrity), or the app shows a
   browser address bar.
