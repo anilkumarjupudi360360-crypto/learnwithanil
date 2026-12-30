@@ -77,6 +77,9 @@
       <div class="row"><button class="btn btn-primary" type="button" data-act="hubscroll" data-i18n="find">Find your exam</button><button class="btn btn-secondary" type="button" data-act="qotdscroll" data-i18n="today">Today's question</button></div>
       <div class="hero-stats"><span><b>91,966</b> PYQs</span><span><b>133</b> exams live</span><span><b>9</b> languages</span><span><b>₹149</b> one pass</span></div>
       <div class="hero-boards" aria-hidden="true"><span>UPSC</span><span>APPSC</span><span>TGPSC</span><span>TS Police</span><span>SSC</span><span>Railways</span><span>Banks</span></div>
+      <!-- iPhone note (Anil, 30 Dec 2026: the app is on Google Play only; iPhone students add the site to the Home Screen). Shown only on iPhone/iPad Safari, not when already opened from the Home Screen. -->
+      <p id="ios-note" hidden style="margin-top:14px;padding:10px 14px;border-radius:12px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);font-size:.95rem;line-height:1.45">📱 <b>On iPhone?</b> Our app is on Google Play (Android) for now. On iPhone, tap <b>Share ⬆</b> in Safari, then <b>“Add to Home Screen”</b>: Learn with Anil opens from your home screen like an app, with your login and pass.</p>
+      <script>(function(){try{var ua=navigator.userAgent||"",ios=/iPhone|iPad|iPod/.test(ua)||(navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1),sa=navigator.standalone===true||(window.matchMedia&&matchMedia("(display-mode: standalone)").matches);if(ios&&!sa)document.getElementById("ios-note").hidden=false}catch(e){}})();</script>
     </div>
     <a class="mentor" href="/appsc-group-2/about/" style="color:inherit;text-decoration:none">
       <span class="ph"><img src="anil.jpg" alt="Jupudi Anil Kumar" width="210" height="210"><span class="hero-float f1">✓ Official answer keys</span><span class="hero-float f3">Every answer explained</span></span>
