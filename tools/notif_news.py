@@ -3838,7 +3838,7 @@ NEW['tg-icet-exam-pattern-previous-papers.html'] = dict(   # added 30 Dec 2026, 
         ('Questions', '200 multiple-choice, 1 mark each'), ('Time', '150 minutes'),
         ('Sections', 'Analytical Ability 75, Mathematical Ability 75, Communication Ability 50'),
       ]),
-      ('Previous papers on Learn with Anil', 'list', ['TG ICET 2025, 8 June 2025, Shift 1: all 200 questions with the answers marked in TGCHE\'s master paper.']),
+      ('Previous papers on Learn with Anil', 'list', ['TG ICET 2025, 8 June 2025, Shifts 1 and 2, and 9 June 2025, Shift 1: 200 questions each with the answers marked in TGCHE\'s master papers.', 'TS ICET 2023, 26 May 2023, Shift 1: 200 questions with the answers marked in TSCHE\'s master paper.']),
     ],
     faqs=[
       ('How many questions are there in TG ICET?', '200 multiple-choice questions in 150 minutes: Analytical 75, Mathematical 75 and Communication 50.'),
@@ -3887,3 +3887,45 @@ NEW['jkssb-constable-exam-2026-answer-key.html'] = dict(   # added 30 Dec 2026, 
       ('What is the JKSSB Constable exam pattern?', 'The 2024 paper had 100 multiple-choice questions in 120 minutes, with a quarter mark deducted for each wrong answer.'),
     ])
 ASOF_PAGE['jkssb-constable-exam-2026-answer-key.html'] = '30 December 2026'
+
+
+NEW['wbpsc-clerkship-2024-answer-key-question-paper.html'] = dict(   # added 30 Dec 2026, from WBPSC's own booklets and key of 28 Dec 2026
+    exam='wbpsc-clerkship', board='WBPSC', site='psc.wb.gov.in', crumb='WBPSC Clerkship', faq_asof='30 December 2026',
+    title='WBPSC Clerkship 2024 Answer Key & Question Papers (Part-I) | Learn with Anil',
+    desc='WBPSC Clerkship (Part-I) 2024: question papers of all 3 sessions (26–27 December 2026) with WBPSC\'s answer key of 28 December 2026, and the exam pattern.',
+    h1='WBPSC Clerkship 2024: answer key and question papers',
+    lede='WBPSC held the Clerkship Examination (Part-I), 2024 (Advt. No. 13/2024) in three sessions on 26 and 27 December 2026 and published the question papers and answer keys on 28–29 December 2026; candidates can report discrepancies from 30 December 2026 to 1 January 2027.',
+    pdf='https://psc.wb.gov.in/answer_key.jsp', pdfname='WBPSC answer keys, psc.wb.gov.in',
+    sections=[
+      ('Clerkship (Part-I) pattern', 'table', [
+        ('Questions', '100 objective questions, 1 mark each'), ('Time', '1½ hours (90 minutes)'),
+        ('Subjects', 'English, General Studies and Arithmetic'), ('Negative marking', '0.25 mark for each wrong answer'),
+      ]),
+      ('Previous papers on Learn with Anil', 'list', ['WBPSC Clerkship (Part-I) 2024, Sessions I, II and III (Series A): 100 questions each with WBPSC\'s answer key of 28 December 2026.']),
+    ],
+    faqs=[
+      ('When was the WBPSC Clerkship 2024 Part-I exam held?', 'In three sessions on 26 and 27 December 2026. WBPSC published the answer keys on 28 December 2026.'),
+      ('How can I report a wrong answer in the WBPSC Clerkship key?', 'WBPSC asked candidates to report discrepancies through the link on its website between 30 December 2026 and 1 January 2027, giving the booklet series and question number.'),
+    ])
+ASOF_PAGE['wbpsc-clerkship-2024-answer-key-question-paper.html'] = '30 December 2026'
+
+NEW['wbcs-prelims-2024-final-answer-key-question-paper.html'] = dict(   # added 30 Dec 2026, from WBPSC's own booklet and final key of 27 Aug 2026
+    exam='wbcs', board='WBPSC', site='psc.wb.gov.in', crumb='WBCS Prelims', faq_asof='30 December 2026',
+    title='WBCS Prelims 2024 Final Answer Key & Question Paper | Learn with Anil',
+    desc='WBCS (Exe) etc. Preliminary 2024 (held 14 June 2026): WBPSC\'s question paper with the final answer keys of 27 August 2026, and the exam pattern.',
+    h1='WBCS Prelims 2024: final answer key and question paper',
+    lede='WBPSC held the W.B.C.S. (Exe) etc. Preliminary Examination, 2024 (Advt. No. 08/2024) on 14 June 2026 and published the final answer keys on 27 August 2026.',
+    pdf='https://psc.wb.gov.in/answer_key.jsp', pdfname='WBPSC answer keys, psc.wb.gov.in',
+    sections=[
+      ('WBCS Prelims pattern', 'table', [
+        ('Questions', '200 objective questions, 1 mark each'), ('Time', '2½ hours (150 minutes)'),
+        ('Areas', 'English, General Science, Current Events, History of India, Geography of India, Indian Polity & Economy, Indian National Movement, General Mental Ability'),
+        ('Negative marking', '0.25 mark for each wrong answer'),
+      ]),
+      ('Previous papers on Learn with Anil', 'list', ['WBCS Prelims 2024 (Series A): 198 questions with WBPSC\'s final answer keys; Q10 and Q192 were cancelled.']),
+    ],
+    faqs=[
+      ('When was the WBCS Prelims 2024 held?', 'On 14 June 2026. WBPSC published the final answer keys on 27 August 2026.'),
+      ('Is there negative marking in WBCS Prelims?', 'Yes. The question booklet says 0.25 mark is deducted for each wrong answer.'),
+    ])
+ASOF_PAGE['wbcs-prelims-2024-final-answer-key-question-paper.html'] = '30 December 2026'

@@ -2005,6 +2005,22 @@
    "t": "J&K Police Constable",
    "n": "Constable (Executive/Armed/IRP/SDRF)",
    "live": "jk-police-constable/"
+  },
+  {
+   "id": "wbpsc-clerkship",
+   "cat": "wb",
+   "b": "WBPSC",
+   "t": "Clerkship",
+   "n": "Clerkship Examination (Part-I)",
+   "live": "wbpsc-clerkship/"
+  },
+  {
+   "id": "wbcs",
+   "cat": "wb",
+   "b": "WBPSC",
+   "t": "WBCS",
+   "n": "West Bengal Civil Service (Exe) Preliminary",
+   "live": "wbcs/"
   }
  ],
  "timers": [

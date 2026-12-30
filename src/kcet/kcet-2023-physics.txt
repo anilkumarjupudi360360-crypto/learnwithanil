@@ -1,0 +1,547 @@
+# KCET 2023 Physics (version D-3): KEA's official question paper from cetonline.karnataka.gov.in, with answers from KEA's final answer key (9 June 2023). Questions 1–60; Q18 is left out because KEA awarded a grace mark for it; Q47 has two accepted answers in the key.
+
+Q 1 | phy | Electrostatics & Current Electricity
+A uniform electric field vector E exists along horizontal direction as shown. The electric potential at A is V_A. A small point charge q is slowly taken from A to B along the curved path as shown. The potential energy of the charge when it is at point B is
+(1) q[V_A + Ex]
+(2) q[Ex − V_A]
+(3) qEx
+(4) q[V_A − Ex]
+= 4
+! img/kc23p-q001.png
+~ The electrostatic field is conservative, so the path shape does not matter; only the separation x along the field counts. Potential falls in the direction of the field: V_B = V_A − Ex. The potential energy of charge q at B is therefore U = qV_B = q[V_A − Ex].
+
+Q 2 | phy | Electrostatics & Current Electricity
+A parallel plate capacitor of capacitance C₁ with a dielectric slab in between its plates is connected to a battery. It has a potential difference V₁ across its plates. When the dielectric slab is removed, keeping the capacitor connected to the battery, the new capacitance and potential difference are C₂ and V₂ respectively. Then,
+(1) V₁ > V₂, C₁ > C₂
+(2) V₁ < V₂, C₁ > C₂
+(3) V₁ = V₂, C₁ > C₂
+(4) V₁ = V₂, C₁ < C₂
+= 3
+~ While the battery stays connected, the potential difference across the plates is fixed by the battery, so V₁ = V₂. Removing the dielectric of constant K reduces the capacitance from KC₀ to C₀, so C₁ > C₂. (The stored charge Q = CV also falls.)
+
+Q 3 | phy | Electrostatics & Current Electricity
+A cubical Gaussian surface has side of length a = 10 cm. Electric field lines are parallel to x-axis as shown. The magnitudes of electric fields through surfaces ABCD and EFGH are 6 kN C⁻¹ and 9 kN C⁻¹ respectively. Then the total charge enclosed by the cube is [Take ε₀ = 9 × 10⁻¹² F m⁻¹]
+(1) 1.35 nC
+(2) −1.35 nC
+(3) 0.27 nC
+(4) −0.27 nC
+= 3
+! img/kc23p-q003.png
+~ Only the two faces normal to x have flux. Field enters face ABCD (flux −6000 × 0.01) and leaves face EFGH (flux +9000 × 0.01), so net flux Φ = (9000 − 6000) × 0.01 = 30 N m² C⁻¹. By Gauss's law q = ε₀Φ = 9 × 10⁻¹² × 30 = 2.7 × 10⁻¹⁰ C = 0.27 nC (positive, since more flux leaves than enters).
+
+Q 4 | phy | Electrostatics & Current Electricity
+Electric field at a distance 'r' from an infinitely long uniformly charged straight conductor, having linear charge density λ is E₁. Another uniformly charged conductor having same linear charge density λ is bent into a semicircle of radius 'r'. The electric field at its centre is E₂. Then
+(1) E₂ = E₁/r
+(2) E₁ = E₂
+(3) E₁ = πrE₂
+(4) E₂ = πrE₁
+= 2
+~ For an infinite line charge, E₁ = λ/(2πε₀r) = 2kλ/r. For a semicircular arc of radius r, components along the diameter cancel and the perpendicular parts add: E₂ = ∫ kλ r dθ sinθ / r² from 0 to π = 2kλ/r. Hence E₁ = E₂.
+
+Q 5 | phy | Electrostatics & Current Electricity
+Five capacitors each of value 1 μF are connected as shown in the figure. The equivalent capacitance between A and B is
+(1) 1 μF
+(2) 2 μF
+(3) 5 μF
+(4) 3 μF
+= 1
+! img/kc23p-q005.png
+~ A is joined to the top and bottom wires through one 1 μF capacitor each, and so is B; the middle 1 μF capacitor joins the top and bottom wires. This is a balanced bridge: by symmetry the top and bottom wires are at the same potential, so the middle capacitor carries no charge. Each path A–top–B and A–bottom–B is two 1 μF in series = 0.5 μF; the two in parallel give 1 μF.
+
+Q 6 | phy | Electrostatics & Current Electricity
+For a given electric current the drift velocity of conduction electrons in a copper wire is v_d and their mobility is μ. When the current is increased at constant temperature
+(1) v_d remains the same, μ increases
+(2) v_d decreases, μ remains the same
+(3) v_d remains the same, μ decreases
+(4) v_d increases, μ remains the same
+= 4
+~ Current I = neAv_d, so for the same wire a larger current means a larger drift velocity. Mobility μ = eτ/m depends only on the material and the relaxation time, which is unchanged at constant temperature. So v_d increases while μ stays the same.
+
+Q 7 | phy | Electrostatics & Current Electricity
+Ten identical cells each emf 2 V and internal resistance 1 Ω are connected in series with two cells wrongly connected. A resistor of 10 Ω is connected to the combination. What is the current through the resistor?
+(1) 2.4 A
+(2) 0.6 A
+(3) 1.2 A
+(4) 1.8 A
+= 2
+~ Each reversed cell cancels one correct cell, so net emf = (10 − 2 × 2) × 2 V = 12 V. Internal resistances still add: 10 × 1 Ω = 10 Ω. Total resistance = 10 + 10 = 20 Ω, so I = 12/20 = 0.6 A.
+
+Q 8 | phy | Electrostatics & Current Electricity
+The equivalent resistance between the points A and B in the following circuit is (the ladder of 2 Ω resistors continues indefinitely, as shown by the dotted lines)
+(1) 5.5 Ω
+(2) 0.05 Ω
+(3) 5 Ω
+(4) 0.5 Ω
+= 1
+! img/kc23p-q008.png
+~ Each section of the infinite ladder has 2 Ω in the top line, 2 Ω in the bottom line and a 2 Ω rung. Adding one more section does not change the total R, so R = 4 + 2R/(2 + R). This gives R² − 4R − 8 = 0, so R = 2 + √12 ≈ 5.46 Ω ≈ 5.5 Ω.
+
+Q 9 | phy | Magnetism, EMI & AC
+A charged particle is subjected to acceleration in a cyclotron as shown. The charged particle undergoes increase in its speed
+(1) Only inside D₂
+(2) Inside D₁, D₂ and the gaps
+(3) Only inside D₁
+(4) Only in the gap between D₁ and D₂
+= 4
+! img/kc23p-q009.png
+~ Inside the dees there is no electric field (they are hollow conductors); only the magnetic field acts, and a magnetic force is always perpendicular to velocity, so it bends the path without changing speed. The oscillating electric field exists only across the gap between D₁ and D₂, so the particle gains speed only while crossing the gap.
+
+Q 10 | phy | Electrostatics & Current Electricity
+The resistance of a carbon resistor is 4.7 kΩ ± 5%. The colour of the third band is
+(1) red
+(2) violet
+(3) orange
+(4) gold
+= 1
+~ 4.7 kΩ = 4700 Ω = 47 × 10². The first band is yellow (4), the second violet (7) and the third band is the multiplier 10², which is red (2). The fourth band, gold, gives the ±5% tolerance.
+
+Q 11 | phy | Electrostatics & Current Electricity
+The four bands of a colour coded resistor are of the colours gray, red, gold and gold. The value of the resistance of the resistor is
+(1) 82 Ω ± 10%
+(2) 8.2 Ω ± 5%
+(3) 82 Ω ± 5%
+(4) 5.2 Ω ± 5%
+= 2
+~ Gray = 8 and red = 2 give the digits 82. A gold third band is the multiplier 10⁻¹, so R = 82 × 0.1 = 8.2 Ω. A gold fourth band means a tolerance of ±5%. Hence 8.2 Ω ± 5%.
+
+Q 12 | phy | Electrostatics & Current Electricity
+A wire of resistance R is connected across a cell of emf ε and internal resistance r. The current through the circuit is I. In time t, the work done by the battery to establish the current I is
+(1) ε²t/R
+(2) IRt
+(3) I²Rt
+(4) εIt
+= 4
+~ The cell does work ε on each unit of charge it drives round the circuit. In time t a charge q = It passes, so the work done by the battery is W = εq = εIt. Part of this (I²Rt) is dissipated in R and the rest (I²rt) inside the cell.
+
+Q 13 | phy | Magnetism, EMI & AC
+The Curie temperatures of Cobalt and iron are 1400 K and 1000 K respectively. At T = 1600 K, the ratio of magnetic susceptibility of Cobalt to that of iron is
+(1) 3
+(2) 7/5
+(3) 5/7
+(4) 1/3
+= 1
+~ Above the Curie temperature a ferromagnet becomes paramagnetic and obeys the Curie–Weiss law χ = C/(T − T_c). At 1600 K: χ_Co ∝ 1/(1600 − 1400) = 1/200 and χ_Fe ∝ 1/(1600 − 1000) = 1/600. Taking the same constant, χ_Co/χ_Fe = 600/200 = 3.
+
+Q 14 | phy | Magnetism, EMI & AC
+The torque acting on a magnetic dipole placed in uniform magnetic field is zero, when the angle between the dipole axis and the magnetic field is _______.
+(1) 45°
+(2) 60°
+(3) 90°
+(4) zero
+= 4
+~ Torque on a magnetic dipole τ = mB sinθ. It is zero when sinθ = 0, i.e. θ = 0° (stable equilibrium) or 180° (unstable). Among the options, zero is the answer; at 90° the torque is maximum.
+
+Q 15 | phy | Magnetism, EMI & AC
+The horizontal component of Earth's magnetic field at a place is 3 × 10⁻⁵ T. If the dip at that place is 45°, the resultant magnetic field at that place is
+(1) (3/√2) × 10⁻⁵ T
+(2) (3/2)√3 × 10⁻⁵ T
+(3) 3√2 × 10⁻⁵ T
+(4) 3 × 10⁻⁵ T
+= 3
+~ The horizontal component is B_H = B cos δ, where δ is the angle of dip. So B = B_H / cos 45° = 3 × 10⁻⁵ × √2 = 3√2 × 10⁻⁵ T.
+
+Q 16 | phy | Magnetism, EMI & AC
+A proton and an alpha-particle moving with the same velocity enter a uniform magnetic field with their velocities perpendicular to the magnetic field. The ratio of radii of their circular paths is
+(1) 1 : 4
+(2) 4 : 1
+(3) 1 : 2
+(4) 2 : 1
+= 3
+~ Radius r = mv/(qB). With the same v and B, r ∝ m/q. Proton: m/e. Alpha particle: 4m/2e = 2m/e. So r_p : r_α = 1 : 2.
+
+Q 17 | phy | Magnetism, EMI & AC
+A moving coil galvanometer is converted into an ammeter of range 0 to 5 mA. The galvanometer resistance is 90 Ω and the shunt resistance has a value of 10 Ω. If there are 50 divisions in the galvanometer-turned-ammeter on either sides of zero, its current sensitivity is
+(1) 1 × 10⁵ A/div
+(2) 2 × 10⁴ A/div
+(3) 1 × 10⁵ div/A
+(4) 2 × 10⁴ div/A
+= 3
+~ The galvanometer and shunt share the same voltage: I_g × 90 = (5 mA − I_g) × 10, so I_g = 0.5 mA for full-scale deflection of 50 divisions. Current sensitivity of the galvanometer = 50 div / 0.5 × 10⁻³ A = 1 × 10⁵ div/A.
+
+Q 19 | phy | Magnetism, EMI & AC
+In series LCR circuit at resonance, the phase difference between voltage and current is
+(1) π
+(2) π/4
+(3) π/2
+(4) zero
+= 4
+~ At resonance X_L = X_C, so the reactances cancel and the impedance is purely resistive, Z = R. The phase angle φ given by tan φ = (X_L − X_C)/R is zero, so voltage and current are in phase.
+
+Q 20 | phy | Magnetism, EMI & AC
+An ideal transformer has a turns ratio of 10. When the primary is connected to 220 V, 50 Hz ac source, the power output is
+(1) 1/10th the power input
+(2) equal to power input
+(3) zero
+(4) 10 times the power input
+= 2
+~ An ideal transformer has no losses, so whatever the turns ratio, it only changes voltage and current in inverse proportion (V_s I_s = V_p I_p). The output power therefore equals the input power.
+
+Q 21 | phy | Magnetism, EMI & AC
+The current in a coil changes from 2 A to 5 A in 0.3 s. The magnitude of emf induced in the coil is 1.0 V. The value of self-inductance of the coil is
+(1) 100 mH
+(2) 0.1 mH
+(3) 10 mH
+(4) 1.0 mH
+= 1
+~ |e| = L (ΔI/Δt). Here ΔI/Δt = (5 − 2)/0.3 = 10 A s⁻¹. So L = 1.0/10 = 0.1 H = 100 mH.
+
+Q 22 | phy | Magnetism, EMI & AC
+A metallic rod of length 1 m held along east-west direction is allowed to fall down freely. Given horizontal component of earth's magnetic field B_H = 3 × 10⁻⁵ T. The emf induced in the rod at an instant t = 2 s after it is released is (Take g = 10 m s⁻²)
+(1) 3 × 10⁻³ V
+(2) 3 × 10⁻⁴ V
+(3) 6 × 10⁻³ V
+(4) 6 × 10⁻⁴ V
+= 4
+~ After 2 s of free fall, v = gt = 20 m s⁻¹ (downwards). The rod (east–west) moving vertically cuts the horizontal (north–south) component of the field, so e = B_H v l = 3 × 10⁻⁵ × 20 × 1 = 6 × 10⁻⁴ V.
+
+Q 23 | phy | Magnetism, EMI & AC
+A square loop of side 2 cm enters a magnetic field with a constant speed of 2 cm s⁻¹ as shown. The front edge enters the field at t = 0 s. Which of the following graph correctly depicts the induced emf in the loop? (Take clockwise direction positive)
+(1) Graph (A)
+(2) Graph (B)
+(3) Graph (C)
+(4) Graph (D)
+= 3
+! img/kc23p-q023.png
+~ emf = Bvl = 0.5 × 0.02 × 0.02 = 2 × 10⁻⁴ V while the loop is entering (0–1 s) and leaving (5–6 s); while fully inside (1–5 s) the flux is constant and emf is zero. On entry, the inward flux grows, so the induced current is anticlockwise (negative); on exit it is clockwise (positive). Constant-height rectangles, negative then positive: graph (C).
+
+Q 24 | phy | Optics & EM Waves
+For a given pair of transparent media, the critical angle for which colour is maximum?
+(1) Red
+(2) Blue
+(3) Violet
+(4) Green
+= 1
+~ sin C = 1/μ (relative refractive index). The refractive index is least for the longest wavelength, red light, so sin C, and hence the critical angle, is greatest for red.
+
+Q 25 | phy | Optics & EM Waves
+An equiconvex lens made of glass of refractive index 3/2 has focal length f in air. It is completely immersed in water of refractive index 4/3. The percentage change in the focal length is
+(1) 300% decrease
+(2) 400% decrease
+(3) 300% increase
+(4) 400% increase
+= 3
+~ By the lens-maker's formula, 1/f ∝ (μ_rel − 1). In air: 3/2 − 1 = 1/2. In water: (3/2)/(4/3) − 1 = 9/8 − 1 = 1/8. So f_water = 4f. The change is 3f, i.e. an increase of 300%.
+
+Q 26 | phy | Optics & EM Waves
+A point object is moving at a constant speed of 1 m s⁻¹ along the principal axis of a convex lens of focal length 10 cm. The speed of the image is also 1 m s⁻¹, when the object is at _______ cm from the optic centre of the lens.
+(1) 15
+(2) 20
+(3) 5
+(4) 10
+= 2
+~ Differentiating the lens formula gives v_image = (v/u)² × v_object, so the speeds are equal when the magnification has magnitude 1. For a convex lens this happens when the object is at 2f, where the image is also at 2f. So the object is at 2 × 10 = 20 cm.
+
+Q 27 | phy | Optics & EM Waves
+When light propagates through a given homogeneous medium, the velocities of
+(1) primary wavefronts are lesser than those of secondary wavelets.
+(2) primary wavefronts are greater than or equal to those of secondary wavelets.
+(3) primary wavefront and wavelets are equal.
+(4) primary wavefront are larger than those of secondary wavelets.
+= 3
+~ In Huygens' construction, every point on a wavefront sends out secondary wavelets that travel with the speed of light in that medium, and the new wavefront is their forward envelope. In a homogeneous medium the wavefront therefore advances with the same speed as the wavelets.
+
+Q 28 | phy | Magnetism, EMI & AC
+Total impedance of a series LCR circuit varies with angular frequency of the AC source connected to it as shown in the graph. The quality factor Q of the series LCR circuit is
+(1) 2.5
+(2) 5
+(3) 1
+(4) 0.4
+= 1
+! img/kc23p-q028.png
+~ Impedance is minimum (= R) at resonance, ω₀ = 500 rad s⁻¹. Where Z = √2 Z_min, the current falls to 1/√2 of its peak — these are the half-power frequencies, 400 and 600 rad s⁻¹, so the bandwidth Δω = 200 rad s⁻¹. Quality factor Q = ω₀/Δω = 500/200 = 2.5.
+
+Q 29 | phy | Optics & EM Waves
+The ratio of the magnitudes of electric field to the magnetic field of an electromagnetic wave is of the order of
+(1) 10⁵ m s⁻¹
+(2) 10⁻⁵ m s⁻¹
+(3) 10⁸ m s⁻¹
+(4) 10⁻⁸ m s⁻¹
+= 3
+~ In an electromagnetic wave the field amplitudes are related by E₀/B₀ = c, the speed of light, which is 3 × 10⁸ m s⁻¹ in vacuum. So the ratio is of the order of 10⁸ m s⁻¹.
+
+Q 30 | phy | Optics & EM Waves
+For a point object, which of the following always produces virtual image in air?
+(1) Plano-convex lens
+(2) Convex mirror
+(3) Biconvex lens
+(4) Concave mirror
+= 2
+~ A convex mirror diverges reflected light, so for any real object the reflected rays only appear to come from a point behind the mirror: the image is always virtual, erect and diminished. Convex lenses and concave mirrors form real images when the object is beyond the focus.
+
+Q 31 | phy | Modern Physics & Electronics
+In an experiment to study photo-electric effect the observed variation of stopping potential with frequency of incident radiation is as shown in the figure. The slope and y-intercept are respectively
+(1) hν/e, ν₀
+(2) hν/e, −h/e
+(3) hν, −hν₀
+(4) h/e, −hν₀/e
+= 4
+! img/kc23p-q031.png
+~ Einstein's equation: eV₀ = hν − hν₀, so V₀ = (h/e)ν − hν₀/e. This is a straight line in ν with slope h/e and intercept on the V₀ axis −hν₀/e (= −φ/e).
+
+Q 32 | phy | Modern Physics & Electronics
+In the Rutherford's alpha scattering experiment, as the impact parameter increases, the scattering angle of the alpha particle
+(1) is always 90°
+(2) decreases
+(3) increases
+(4) remains the same
+= 2
+~ The impact parameter b is related to the scattering angle θ by b ∝ cot(θ/2). An alpha particle passing far from the nucleus (large b) feels a weaker repulsion and is deflected only slightly. So as b increases, θ decreases; a head-on approach (b = 0) gives θ = 180°.
+
+Q 33 | phy | Modern Physics & Electronics
+Three energy levels of hydrogen atom and the corresponding wavelength of the emitted radiation due to different electron transition are as shown. Then
+(1) λ₁ = λ₂λ₃/(λ₂ + λ₃)
+(2) λ₂ = λ₁ + λ₃
+(3) λ₂ = λ₁λ₃/(λ₁ + λ₃)
+(4) λ₃ = λ₁λ₂/(λ₁ + λ₂)
+= 3
+! img/kc23p-q033.png
+~ From the diagram, λ₁ is for E₂ → E₁, λ₃ for E₃ → E₂ and λ₂ for E₃ → E₁. Energies add: E₃ − E₁ = (E₃ − E₂) + (E₂ − E₁), so hc/λ₂ = hc/λ₃ + hc/λ₁. Hence 1/λ₂ = 1/λ₁ + 1/λ₃, giving λ₂ = λ₁λ₃/(λ₁ + λ₃).
+
+Q 34 | phy | Optics & EM Waves
+An unpolarised light of intensity I is passed through two polaroids kept one after the other with their planes parallel to each other. The intensity of light emerging from second polaroid is I/4. The angle between the pass axes of the polaroids is
+(1) 0°
+(2) 60°
+(3) 30°
+(4) 45°
+= 4
+~ The first polaroid passes half the unpolarised intensity, I/2. By Malus's law the second passes (I/2)cos²θ. Setting (I/2)cos²θ = I/4 gives cos²θ = 1/2, so θ = 45°.
+
+Q 35 | phy | Optics & EM Waves
+In the Young's double slit experiment, the intensity of light passing through each of the two double slits is 2 × 10⁻² W m⁻². The screen-slit distance is very large in comparison with slit-slit distance. The fringe width is β. The distance between the central maximum and a point P on the screen is x = β/3. Then the total light intensity at that point is
+(1) 4 × 10⁻² W m⁻²
+(2) 2 × 10⁻² W m⁻²
+(3) 16 × 10⁻² W m⁻²
+(4) 8 × 10⁻² W m⁻²
+= 2
+~ A shift of one fringe width β corresponds to a phase difference 2π, so at x = β/3 the phase difference is φ = 2π/3. Resultant intensity I = 4I₀cos²(φ/2) = 4I₀cos²(60°) = I₀ = 2 × 10⁻² W m⁻².
+
+Q 36 | phy | Modern Physics & Electronics
+A 60 W source emits monochromatic light of wavelength 662.5 nm. The number of photons emitted per second is
+(1) 2 × 10²⁰
+(2) 5 × 10²⁶
+(3) 2 × 10²⁹
+(4) 5 × 10¹⁷
+= 1
+~ Energy of one photon E = hc/λ = (6.625 × 10⁻³⁴ × 3 × 10⁸)/(662.5 × 10⁻⁹) = 3 × 10⁻¹⁹ J. Number emitted per second n = P/E = 60/(3 × 10⁻¹⁹) = 2 × 10²⁰.
+
+Q 37 | phy | Modern Physics & Electronics
+When a p-n junction diode is in forward bias, which type of charge carriers flows in the connecting wire?
+(1) Ions
+(2) Protons
+(3) Holes
+(4) Free electrons
+= 4
+~ Holes exist only inside the p-type semiconductor. In the external metal connecting wires, the current is carried entirely by free electrons, which flow from the battery into the n-side and leave from the p-side.
+
+Q 38 | phy | Modern Physics & Electronics
+A full-wave rectifier with diodes D₁ and D₂ is used to rectify 50 Hz alternating voltage. The diode D₁ conducts _______ times in one second.
+(1) 25
+(2) 75
+(3) 50
+(4) 100
+= 3
+~ In a full-wave rectifier each diode conducts during one half of every cycle: D₁ in the positive half and D₂ in the negative half. A 50 Hz supply has 50 cycles per second, so D₁ conducts 50 times per second (the output has 100 pulses per second in all).
+
+Q 39 | phy | Modern Physics & Electronics
+The truth table for the given circuit is
+(1) Table (A): Y = 1, 0, 1, 1 for (A, B) = (1, 1), (1, 0), (0, 1), (0, 0)
+(2) Table (B): Y = 1, 1, 1, 1 for (A, B) = (1, 1), (1, 0), (0, 1), (0, 0)
+(3) Table (C): Y = 1, 1, 1, 0 for (A, B) = (1, 1), (1, 0), (0, 1), (0, 0)
+(4) Table (D): Y = 1, 1, 0, 1 for (A, B) = (1, 1), (1, 0), (0, 1), (0, 0)
+= 2
+! img/kc23p-q039.png
+~ A and B feed a NOR gate and an AND gate, whose outputs go into a NAND gate. NOR(A, B) is 1 only when both inputs are 0, while AND(A, B) is 1 only when both are 1, so the two can never be 1 together. The NAND output is 0 only when both its inputs are 1, which never happens; so Y = 1 for every input — table (B).
+
+Q 40 | phy | Modern Physics & Electronics
+The energy gap of an LED is 2.4 eV. When the LED is switched 'ON', the momentum of the emitted photons is
+(1) 2.56 × 10⁻²⁷ kg m s⁻¹
+(2) 1.28 × 10⁻¹¹ kg m s⁻¹
+(3) 0.64 × 10⁻²⁷ kg m s⁻¹
+(4) 1.28 × 10⁻²⁷ kg m s⁻¹
+= 4
+~ The emitted photon energy equals the band gap, E = 2.4 × 1.6 × 10⁻¹⁹ = 3.84 × 10⁻¹⁹ J. A photon's momentum is p = E/c = 3.84 × 10⁻¹⁹/(3 × 10⁸) = 1.28 × 10⁻²⁷ kg m s⁻¹.
+
+Q 41 | phy | Modern Physics & Electronics
+In the following equation representing β⁻ decay, the number of neutrons in the nucleus X is
+²¹⁰₈₃Bi → X + e⁻¹ + ν̄
+(1) 127
+(2) 125
+(3) 84
+(4) 126
+= 4
+~ In β⁻ decay a neutron turns into a proton, so the mass number stays 210 and the atomic number rises by 1 to 84. The number of neutrons in X is N = A − Z = 210 − 84 = 126 (one fewer than the 127 in bismuth-210).
+
+Q 42 | phy | Modern Physics & Electronics
+A nucleus with mass number 220 initially at rest emits an alpha particle. If the Q value of reaction is 5.5 MeV, calculate the value of kinetic energy of alpha particle.
+(1) 5.4 MeV
+(2) 7.4 MeV
+(3) 4.5 MeV
+(4) 6.5 MeV
+= 1
+~ Momentum is conserved, so the alpha particle and the daughter (mass 216) share Q in inverse ratio of their masses. K_α = Q × (A − 4)/A = 5.5 × 216/220 = 5.4 MeV; the recoiling daughter takes the remaining 0.1 MeV.
+
+Q 43 | phy | Modern Physics & Electronics
+A radioactive sample has half-life of 3 years. The time required for the activity of the sample to reduce to 1/5th of its initial value is about
+(1) 7 years
+(2) 15 years
+(3) 5 years
+(4) 10 years
+= 1
+~ A = A₀(1/2)^(t/T). For A/A₀ = 1/5, t = T log₂5 = 3 × 2.32 ≈ 7 years. (Check: after 6 years the activity is 1/4, after 9 years 1/8, so 1/5 lies at about 7 years.)
+
+Q 44 | phy | Mechanics
+A body of mass 10 kg is kept on a horizontal surface. The coefficient of kinetic friction between the body and the surface is 0.5. A horizontal force of 60 N is applied on the body. The resulting acceleration of the body is about
+(1) 5 m s⁻²
+(2) 6 m s⁻²
+(3) zero
+(4) 1 m s⁻²
+= 4
+~ Kinetic friction f = μmg = 0.5 × 10 × 10 = 50 N (taking g = 10 m s⁻²). Net force = 60 − 50 = 10 N, so a = 10/10 = 1 m s⁻².
+
+Q 45 | phy | Mechanics
+A ball of mass 0.2 kg is thrown vertically down from a height of 10 m. It collides with the floor and loses 50% of its energy and then rises back to the same height. The value of its initial velocity is
+(1) 14 m s⁻¹
+(2) 196 m s⁻¹
+(3) 20 m s⁻¹
+(4) zero
+= 1
+~ After the bounce the ball has just enough energy, mgh, to rise 10 m. That is half of its energy before impact, so it hit the floor with 2mgh. Energy at the start: ½mv₀² + mgh = 2mgh, so v₀ = √(2gh) = √(2 × 9.8 × 10) = 14 m s⁻¹.
+
+Q 46 | phy | Mechanics
+The moment of inertia of a rigid body about an axis
+(1) does not depend on its shape.
+(2) depends on the position of axis of rotation.
+(3) does not depend on its size.
+(4) does not depend on its mass.
+= 2
+~ I = Σmr² depends on the mass, on how that mass is distributed (shape and size) and on the distances from the chosen axis. Shifting or tilting the axis changes those distances, so the moment of inertia depends on the position of the axis of rotation.
+
+Q 47 | phy | Mechanics
+Seven identical discs are arranged in a planar pattern, so as to touch each other as shown in the figure. Each disc has mass 'm' radius R. What is the moment of inertia of system of six discs about an axis passing through the centre of central disc and normal to plane of all discs?
+(1) 100 mR²
+(2) 55 mR²/2
+(3) 85 mR²/2
+(4) 27 mR²
+= 2,4
+! img/kc23p-q047.png
+~ Each outer disc has its centre 2R from the axis, so by the parallel-axis theorem its I = ½mR² + m(2R)² = 9mR²/2. Six outer discs give 27 mR². Adding the central disc (½mR²) gives 55mR²/2 for all seven. The question says "six discs" but the figure shows seven, so KEA's final key accepts both 27 mR² and 55mR²/2.
+
+Q 48 | phy | Mechanics
+The true length of a wire is 3.678 cm. When the length of this wire is measured using instrument A, the length of the wire is 3.5 cm. When the length of the wire is measured using instrument B, it is found to have length 3.38 cm. Then the
+(1) measurement with A is more accurate while measurement with B is more precise.
+(2) measurement with B is more accurate and precise.
+(3) measurement with A is more precise while measurement with B is more accurate.
+(4) measurement with A is more accurate and precise.
+= 1
+~ Accuracy is closeness to the true value: A's reading 3.5 cm is off by 0.178 cm, B's 3.38 cm by 0.298 cm, so A is more accurate. Precision is the resolution of the instrument: B reads to 0.01 cm while A reads only to 0.1 cm, so B is more precise.
+
+Q 49 | phy | Mechanics
+A body is moving along a straight line with initial velocity v₀. Its acceleration a is constant. After t seconds, its velocity becomes v. The average velocity of the body over the given time interval is
+(1) v̄ = (v² + v₀²)/(2at)
+(2) v̄ = (v² + v₀²)/(at)
+(3) v̄ = (v² − v₀²)/(2at)
+(4) v̄ = (v² − v₀²)/(at)
+= 3
+~ For constant acceleration v̄ = (v + v₀)/2. Since v − v₀ = at, multiply top and bottom by (v − v₀): v̄ = (v + v₀)(v − v₀)/[2(v − v₀)] = (v² − v₀²)/(2at). (Equivalently, displacement s = (v² − v₀²)/2a divided by t.)
+
+Q 50 | phy | Mechanics
+A particle is in uniform circular motion. Related to one complete revolution of the particle, which among the statements is incorrect?
+(1) Displacement of the particle is zero.
+(2) Average speed of the particle is zero.
+(3) Average velocity of the particle is zero.
+(4) Average acceleration of the particle is zero.
+= 2
+~ After one full revolution the particle is back where it started with the same velocity, so displacement, average velocity (displacement/time) and average acceleration (change in velocity/time) are all zero. But it has covered a distance 2πr, so the average speed is 2πr/T, not zero — that statement is incorrect.
+
+Q 51 | phy | Heat, Thermodynamics & Waves
+100 g of ice at 0 °C is mixed with 100 g of water at 100 °C. The final temperature of the mixture is [Take L_f = 3.36 × 10⁵ J kg⁻¹ and S_w = 4.2 × 10³ J kg⁻¹ K⁻¹]
+(1) 10 °C
+(2) 50 °C
+(3) 1 °C
+(4) 40 °C
+= 1
+~ Melting the ice needs 0.1 × 3.36 × 10⁵ = 33 600 J. Hot water cooling to 0 °C could give 0.1 × 4200 × 100 = 42 000 J, so all the ice melts. Balance: 0.1 × 4200 × (100 − T) = 33 600 + 0.1 × 4200 × T, so 42 000 − 420T = 33 600 + 420T, giving T = 10 °C.
+
+Q 52 | phy | Heat, Thermodynamics & Waves
+The P-V diagram of a Carnot's engine is shown in the graph below. The engine uses 1 mole of an ideal gas as working substance. From the graph, the area enclosed by the P-V diagram is [The heat supplied to the gas is 8000 J]
+(1) 2000 J
+(2) 3000 J
+(3) 1000 J
+(4) 1200 J
+= 2
+! img/kc23p-q052.png
+~ For one mole, T = PV/R. The hot isotherm passes through A (1600 kPa, 2.5 cm³), PV = 4000 units; the cold isotherm passes through C (400 kPa, 6.25 cm³), PV = 2500 units. Efficiency η = 1 − T_C/T_H = 1 − 2500/4000 = 3/8. The enclosed area is the net work W = ηQ = 3/8 × 8000 = 3000 J.
+
+Q 53 | phy | Mechanics
+When a planet revolves around the Sun, in general, for the planet
+(1) linear momentum and aerial velocity are constant.
+(2) kinetic and potential energy of the planet are constant.
+(3) angular momentum about the Sun and aerial velocity of the planet are constant.
+(4) linear momentum and linear velocity are constant.
+= 3
+~ Gravity on the planet always points to the Sun, so its torque about the Sun is zero and angular momentum L is conserved. Areal velocity dA/dt = L/2m is then constant (Kepler's second law). On an elliptical orbit the speed, linear momentum, KE and PE all change.
+
+Q 54 | phy | Mechanics
+A stretched wire of a material whose Young's modulus Y = 2 × 10¹¹ N m⁻² has Poisson's ratio 0.25. Its lateral strain ε_l = 10⁻³. The elastic energy density of the wire is
+(1) 1 × 10⁵ J m⁻³
+(2) 4 × 10⁵ J m⁻³
+(3) 8 × 10⁵ J m⁻³
+(4) 16 × 10⁵ J m⁻³
+= 4
+~ Poisson's ratio = lateral strain / longitudinal strain, so longitudinal strain = 10⁻³/0.25 = 4 × 10⁻³. Energy density u = ½ Y (strain)² = ½ × 2 × 10¹¹ × (4 × 10⁻³)² = 10¹¹ × 16 × 10⁻⁶ = 16 × 10⁵ J m⁻³.
+
+Q 55 | phy | Mechanics
+A closed water tank has cross-sectional area A. It has a small hole at a depth of h from the free surface of water. The radius of the hole is r so that r << √(A/π). If P₀ is the pressure inside the tank above water level, and Pₐ is the atmospheric pressure, the rate of flow of the water coming out of the hole is [ρ is the density of water]
+(1) πr²√(2gh + 2(P₀ − Pₐ)/ρ)
+(2) πr²√(2gH)
+(3) πr²√(gh + 2(P₀ − Pₐ)/ρ)
+(4) πr²√(2gh)
+= 1
+! img/kc23p-q055.png
+~ The hole is tiny compared with the tank, so the water surface is nearly at rest. Bernoulli between the surface and the jet: P₀ + ρgh = Pₐ + ½ρv², giving v = √(2gh + 2(P₀ − Pₐ)/ρ). Volume flow rate = (area of hole) × v = πr²√(2gh + 2(P₀ − Pₐ)/ρ).
+
+Q 56 | phy | Electrostatics & Current Electricity
+A positively charged glass rod is brought near uncharged metal sphere, which is mounted on an insulated stand. If the glass rod is removed, the net charge on the metal sphere is
+(1) Zero
+(2) 1.6 × 10⁻¹⁹ C
+(3) Positive charge
+(4) Negative charge
+= 1
+~ The nearby rod only induces a separation of charge: electrons gather on the near side, leaving positive charge on the far side, but no charge enters or leaves the insulated sphere. When the rod is taken away the charges redistribute and the sphere's net charge is still zero.
+
+Q 57 | phy | Electrostatics & Current Electricity
+In the situation shown in the diagram, magnitude of q << |Q| and r >> a. The net force on the free charge −q and net torque on it about O at the instant shown are respectively [p = 2aQ is the dipole moment]
+(1) (1/4πε₀)(pq/r²) k̂, (1/4πε₀)(pq/r³) î
+(2) −(1/4πε₀)(pq/r²) k̂, −(1/4πε₀)(pq/r³) î
+(3) (1/4πε₀)(pq/r³) î, +(1/4πε₀)(pq/r²) k̂
+(4) (1/4πε₀)(pq/r³) î, −(1/4πε₀)(pq/r²) k̂
+= 4
+! img/kc23p-q057.png
+~ P lies on the equatorial line of the dipole (−Q at A, +Q at B, so p points along +x). There the field is E = −(1/4πε₀)(p/r³) î. Force on −q: F = −qE = (1/4πε₀)(pq/r³) î. Its position from O is r ĵ, so torque τ = r ĵ × F î = −(1/4πε₀)(pq/r²) k̂.
+
+Q 58 | phy | Heat, Thermodynamics & Waves
+Pressure of ideal gas at constant volume is proportional to _______.
+(1) average potential energy of the molecules
+(2) total energy of the gas
+(3) average kinetic energy of the molecules
+(4) force between the molecules
+= 2
+~ Kinetic theory gives P = (2/3)(E/V), where E is the total (kinetic) energy of the ideal-gas molecules, so at constant volume P ∝ E. KEA's final key gives "total energy of the gas". Note that for a fixed amount of gas the average kinetic energy per molecule is also proportional to P, so option (3) is arguably correct too, but the key accepts only (2).
+
+Q 59 | phy | Heat, Thermodynamics & Waves
+A block of mass m is connected to a light spring of force constant k. The system is placed inside a damping medium of damping constant b. The instantaneous values of displacement, acceleration and energy of the block are x, a and E respectively. The initial amplitude of oscillation is A and ω′ is the angular frequency of oscillations. The incorrect expression related to the damped oscillations is
+(1) ω′ = √(k/m − b²/4m²)
+(2) E = ½kA²e^(−bt/m)
+(3) m d²x/dt² + b dx/dt + kx = 0
+(4) x = Ae^(−bt/m) cos(ω′t + φ)
+= 4
+~ For a damping force −bv, the equation is m d²x/dt² + b dx/dt + kx = 0, with solution x = Ae^(−bt/2m) cos(ω′t + φ) and ω′ = √(k/m − b²/4m²). Energy ∝ amplitude², so E = ½kA²e^(−bt/m). Option (4) has e^(−bt/m) instead of e^(−bt/2m) in the displacement, so it is the incorrect one.
+
+Q 60 | phy | Heat, Thermodynamics & Waves
+The speed of sound in an ideal gas at a given temperature T is v. The rms speed of gas molecules at that temperature is v_rms. The ratio of the velocities v and v_rms for helium and oxygen gases are X and X′ respectively. Then X/X′ is equal to
+(1) 5/√21
+(2) √(5/21)
+(3) 21/5
+(4) 21/√5
+= 1
+~ v = √(γRT/M) and v_rms = √(3RT/M), so v/v_rms = √(γ/3), independent of M. Helium γ = 5/3, oxygen γ = 7/5. X/X′ = √(γ_He/γ_O₂) = √((5/3)/(7/5)) = √(25/21) = 5/√21.
