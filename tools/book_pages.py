@@ -56,6 +56,11 @@ SLUGS = {
     'kgeo-en': 'geography-environment-short-notes-kea-fda-sda-book',   # 13 Dec 2026
     'kieco-en': 'indian-economy-short-notes-kea-fda-sda-book',   # 13 Dec 2026
     'kgsci-en': 'general-science-short-notes-kea-fda-sda-book',   # 13 Dec 2026
+    'kpol-kn': 'indian-polity-short-notes-kea-fda-sda-book-kannada',   # 30 Dec 2026, Kannada medium
+    'kihis-kn': 'indian-history-short-notes-kea-fda-sda-book-kannada',   # 30 Dec 2026, Kannada medium
+    'kgeo-kn': 'geography-environment-short-notes-kea-fda-sda-book-kannada',   # 30 Dec 2026, Kannada medium
+    'kieco-kn': 'indian-economy-short-notes-kea-fda-sda-book-kannada',   # 30 Dec 2026, Kannada medium
+    'kgsci-kn': 'general-science-short-notes-kea-fda-sda-book-kannada',   # 30 Dec 2026, Kannada medium
     'kgeng-en': 'general-english-short-notes-kea-fda-sda-book',   # 13 Dec 2026
     'kgkan-kn': 'general-kannada-short-notes-kea-fda-sda-book',   # 13 Dec 2026
     'ntpcma-en': 'rrb-ntpc-mathematics-made-easy-book',
