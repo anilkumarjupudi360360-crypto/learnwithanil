@@ -996,7 +996,7 @@
   "subject": "Karnataka History",
   "title": "ಕರ್ನಾಟಕದ ಇತಿಹಾಸ, ಸಂಸ್ಕೃತಿ ಮತ್ತು ಭೂಗೋಳ – ಕೆಇಎ FDA ಮತ್ತು SDA ಸಂಕ್ಷಿಪ್ತ ಟಿಪ್ಪಣಿಗಳು (ಕನ್ನಡ ಮಾಧ್ಯಮ)",
   "title_en": "Karnataka History, Culture & Geography for KEA FDA & SDA",
-  "subtitle": "ಸಾಮಾನ್ಯ ಜ್ಞಾನ ಪತ್ರಿಕೆಯ ಕರ್ನಾಟಕ ವಿಭಾಗ: ಪ್ರಾಗೈತಿಹಾಸದಿಂದ ಏಕೀಕರಣದವರೆಗೆ, ಸಾಹಿತ್ಯ-ಸಂಸ್ಕೃತಿ, ನದಿಗಳು, ವನ್ಯಜೀವಿ ಮತ್ತು ಆಡಳಿತ; ಕೆಇಎ 2025–26ರ ಎಲ್ಲ 78 ಪ್ರಶ್ನೆಗಳು ಕೆಇಎ ಮುದ್ರಿಸಿದ ಕನ್ನಡದಲ್ಲೇ ಅಧಿಕೃತ ಉತ್ತರಗಳೊಂದಿಗೆ",
+  "subtitle": "ಸಾಮಾನ್ಯ ಜ್ಞಾನ ಪತ್ರಿಕೆಯ ಕರ್ನಾಟಕ ವಿಭಾಗ: ಪ್ರಾಗೈತಿಹಾಸದಿಂದ ಏಕೀಕರಣದವರೆಗೆ, ಸಾಹಿತ್ಯ-ಸಂಸ್ಕೃತಿ, ನದಿಗಳು, ವನ್ಯಜೀವಿ ಮತ್ತು ಆಡಳಿತ; ಕೆಇಎ ಪತ್ರಿಕೆಗಳ 78 ಕರ್ನಾಟಕ ಪ್ರಶ್ನೆಗಳು ಕೆಇಎ ಮುದ್ರಿಸಿದ ಕನ್ನಡದಲ್ಲೇ ಅಧಿಕೃತ ಉತ್ತರಗಳೊಂದಿಗೆ",
   "medium": "ಕನ್ನಡ ಮಾಧ್ಯಮ",
   "medium_en": "Kannada Medium",
   "product": "ಕರ್ನಾಟಕದ ಇತಿಹಾಸ, ಸಂಸ್ಕೃತಿ ಮತ್ತು ಭೂಗೋಳ – ಕೆಇಎ FDA ಮತ್ತು SDA, 2026-27 (ಕನ್ನಡ ಮಾಧ್ಯಮ)",
@@ -1023,7 +1023,7 @@
   "syllabus": "KEA FDA & SDA · Paper 1 General Knowledge (Karnataka) · also KPSC Group-C, VAO, PDO",
   "badge": "KEA FDA & SDA",
   "subject_label": "Karnataka History, Culture & Geography",
-  "chapters_label": "15 ಚಿಕ್ಕ ಅಧ್ಯಾಯಗಳು · ಕೆಇಎಯ ಎಲ್ಲ 78 ಪ್ರಶ್ನೆಗಳು (2025–26) ಕನ್ನಡದಲ್ಲಿ ಅಧಿಕೃತ ಉತ್ತರಗಳೊಂದಿಗೆ · ★ ಕೆಇಎ ಕೇಳಿದ ಪ್ರತಿ ಅಂಶ · 45 ಅಭ್ಯಾಸ ಪ್ರಶ್ನೆಗಳು · ಇಂಗ್ಲಿಷ್ ಆವೃತ್ತಿಯೂ ಲಭ್ಯ",
+  "chapters_label": "15 ಚಿಕ್ಕ ಅಧ್ಯಾಯಗಳು · ಕೆಇಎ ಪತ್ರಿಕೆಗಳ 78 ಕರ್ನಾಟಕ ಪ್ರಶ್ನೆಗಳು (2023–26) ಕನ್ನಡದಲ್ಲಿ ಅಧಿಕೃತ ಉತ್ತರಗಳೊಂದಿಗೆ · ★ ಕೆಇಎ ಕೇಳಿದ ಪ್ರತಿ ಅಂಶ · 45 ಅಭ್ಯಾಸ ಪ್ರಶ್ನೆಗಳು · ಇಂಗ್ಲಿಷ್ ಆವೃತ್ತಿಯೂ ಲಭ್ಯ",
   "product_en": "Karnataka History, Culture & Geography for KEA FDA & SDA, 2026-27 (Kannada Medium)",
   "cover": "notes-kahis-kn-cover.jpg",
   "samples": [
@@ -2466,6 +2466,49 @@
    "appsc-fro"
   ],
   "free": "/LearnWithAnil-APPSC-FRO-Indian-Forestry-Short-Notes-Free-Sample.pdf"
+ },
+ {
+  "id": "aeegs-en",
+  "lang": "en",
+  "vol": null,
+  "series": "APPSC AEE · Paper I General Studies & Mental Ability (common to all branches)",
+  "subject": "General Studies & Mental Ability",
+  "title": "General Studies & Mental Ability for APPSC AEE (Paper I) with Current Affairs 2026",
+  "title_en": "General Studies & Mental Ability for APPSC AEE (Paper I) with Current Affairs 2026",
+  "subtitle": "The complete Paper I syllabus in 10 units: geography of India and AP, environment, disaster management, polity and e-governance, economy, modern India and Andhra history, science and IT, the AP Reorganisation Act, mental ability and Current Affairs 2026, with all 437 APPSC AEE Paper I questions (2019, 2023, 2026) solved with the final key",
+  "medium": "English Medium",
+  "medium_en": "English Medium",
+  "product": "General Studies & Mental Ability for APPSC AEE Paper I with Current Affairs 2026, 2026-27 (English Medium)",
+  "pages": 87,
+  "chapters": [
+   "Physical Geography of India, Andhra Pradesh and the World",
+   "Environment, Ecology and Sustainable Development",
+   "Disaster Management",
+   "Indian Polity, Governance and e-Governance",
+   "Economic Development of India and Andhra Pradesh",
+   "Modern India, the Freedom Struggle and Andhra History",
+   "General Science and its Applications, Science and Technology, IT",
+   "Bifurcation of Andhra Pradesh and its Implications",
+   "Logical Reasoning, Arithmetic and Data Interpretation",
+   "Current Affairs 2026: Andhra Pradesh, India and the World"
+  ],
+  "pyqs": 437,
+  "price": 45,
+  "syllabus": "APPSC Assistant Executive Engineer · Paper I General Studies & Mental Ability (common to AEE, ACE and AD), 150 questions, 150 marks",
+  "badge": "APPSC AEE",
+  "subject_label": "General Studies & Mental Ability (Paper I)",
+  "chapters_label": "10 units, one per Paper I syllabus area · all 437 APPSC AEE Paper I questions (2019, 2023, 2026) with the final key and explanations · Current Affairs 2026 (AP, India, world)",
+  "product_en": "General Studies & Mental Ability for APPSC AEE Paper I with Current Affairs 2026, 2026-27 (English Medium)",
+  "cover": "notes-aeegs-en-cover.jpg",
+  "samples": [
+   "notes-aeegs-en-p1.jpg",
+   "notes-aeegs-en-p2.jpg"
+  ],
+  "buy": "",
+  "exams": [
+   "appsc-aee"
+  ],
+  "free": "/LearnWithAnil-General-Studies-Mental-Ability-APPSC-AEE-Paper-1-Free-Sample.pdf"
  },
  {
   "id": "aeesfm-en",
