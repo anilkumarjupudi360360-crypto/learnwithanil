@@ -11619,10 +11619,10 @@ def FAQ_AP(post):
             'One objective paper of 200 questions for 200 marks in 3 hours (Intermediate standard): English, Arithmetic, Reasoning / Mental Ability, General Science, history and culture, '
             'geography, polity and economy, and current events. The qualifying marks are 40% for OC (and EWS), 35% for BC and 30% for SC and ST. Qualified candidates take the PMT/PET and then the Final Written Examination.')),
           ('Who can apply?',
-           ('A degree from a recognised university (SC and ST candidates who passed Intermediate and studied a degree are also eligible), age 21 to 27 years as on 1 July 2026 with the usual relaxations. '
+           ('A degree from a recognised university (SC and ST candidates who passed Intermediate and studied a degree are also eligible), age 21 to 29 years as on 1 July 2026 with the usual relaxations. '
             'Height at least 167.6 cm for men and 152.5 cm for women (lower for Aboriginal ST candidates of the agency areas). Fee ₹600 (₹300 for SC and ST of AP).'
             if si else
-            'Intermediate passed (SC and ST candidates who passed SSC and appeared for Intermediate are also eligible), age 18 to 24 years as on 1 July 2026 for SCT PC (Civil) and (AR) with the usual relaxations. '
+            'Intermediate passed (SC and ST candidates who passed SSC and appeared for Intermediate are also eligible), age 18 to 26 years as on 1 July 2026 for SCT PC (Civil) and (AR) with the usual relaxations. '
             'Height at least 167.6 cm for men and 152.5 cm for women (lower for Aboriginal ST candidates of the agency areas). Fee ₹300 (half that for SC and ST candidates of AP).')),
           (f'Are the {name} questions available in Telugu?',
            'Yes. Every question that the booklet printed in Telugu is here exactly as printed. Tap తెలుగు at the top of the page to practise in Telugu.'
@@ -14068,7 +14068,7 @@ NOTIFS = {
         ('Total', '378'),
         ('Separate notification', '50 SI (Communications) and 10 SI (PTO)')]),
       ('Who can apply', 'p', 'A degree from a university recognised in India, as on 1 July 2026; SC and ST candidates who passed Intermediate and studied a degree are also eligible. '
-                          'Age 21 to 27 years as on 1 July 2026 (born between 2 July 1999 and 1 July 2005), relaxed by up to 5 years for SC, ST, BC and EWS candidates and for AP government employees. '
+                          'Age 21 to 29 years as on 1 July 2026 (born between 2 July 1997 and 1 July 2005; the upper limit was raised by 2 years on 16 December 2026), relaxed by up to 5 years for SC, ST, BC and EWS candidates and for AP government employees. '
                           'Fee ₹600 (₹300 for SC and ST candidates of AP; non-local candidates pay ₹600 as open category).'),
       ('Physical standards (PMT) and physical test (PET)', 'p',
        'Height at least 167.6 cm and chest 86.3 cm with 5 cm expansion for men; height 152.5 cm and weight 40 kg for women (lower heights for Aboriginal ST candidates of the agency areas). '
@@ -14113,7 +14113,7 @@ NOTIFS = {
         ('Total', '1,156'),
         ('Separate notifications', '200 PC (Communications) and 213 PC (Mechanics 15, Drivers 198)')]),
       ('Who can apply', 'p', 'Intermediate or an equivalent examination passed as on 1 July 2026; SC and ST candidates who passed SSC and studied and appeared for both years of Intermediate are also eligible. '
-                          'Age for SCT PC (Civil) and (AR): 18 to 24 years as on 1 July 2026 (born between 2 July 2002 and 1 July 2008), with the usual relaxations (Home Guards up to 32). '
+                          'Age for SCT PC (Civil) and (AR): 18 to 26 years as on 1 July 2026 (born between 2 July 2000 and 1 July 2008; the upper limit was raised by 2 years on 16 December 2026), with the usual relaxations (Home Guards up to 32). '
                           'Fee ₹300 (half that for SC and ST candidates of AP; non-local candidates pay ₹300 as open category).'),
       ('Physical standards (PMT) and physical test (PET)', 'p',
        'Height at least 167.6 cm and chest 86.3 cm with 5 cm expansion for men; height 152.5 cm and weight 40 kg for women (lower heights for Aboriginal ST candidates of the agency areas). '
