@@ -33,6 +33,8 @@ SLUGS = {
     'eohp-en': 'hindu-philosophy-temple-system-appsc-eo-grade-3-book',
     'eohp-te': 'hindu-philosophy-temple-system-appsc-eo-grade-3-book-telugu',
     'eogs-en': 'general-studies-short-notes-appsc-eo-grade-3-paper-1-book',   # 20 Dec 2026
+    'fbogs-en': 'general-studies-current-affairs-appsc-forest-beat-officer-book',   # 1 Jan 2027
+    'aeegs-en': 'general-studies-mental-ability-appsc-aee-paper-1-book',   # 31 Dec 2026
     'eoca-en': 'current-affairs-2026-appsc-eo-grade-3-book',   # 20 Dec 2026
     'frogf-en': 'indian-forestry-short-notes-appsc-fro-general-forestry-book',   # 22 Dec 2026
     'aeesfm-en': 'som-engineering-mechanics-fluid-mechanics-appsc-aee-paper-2-book',   # 22 Dec 2026
@@ -82,6 +84,7 @@ SLUGS = {
     'mgcca-en': 'mpsc-group-c-current-affairs-2026-book',   # 19 Dec 2026
     'kfsca-en': 'karnataka-current-affairs-2026-kea-fda-sda-book',   # 18 Dec 2026
     'kfsca-kn': 'karnataka-current-affairs-2026-kea-fda-sda-book-kannada',   # 30 Dec 2026, Kannada medium
+    'kahis-kn': 'karnataka-history-culture-geography-kea-fda-sda-book-kannada',   # 31 Dec 2026, Kannada medium
     'ntpcca-en': 'rrb-ntpc-current-affairs-2026-book',   # 18 Dec 2026
     'kaoent-en': 'agricultural-entomology-for-kea-ao-and-aao-book',   # 23 Dec 2026
     'kaopath-en': 'plant-pathology-for-kea-ao-and-aao-book',   # 23 Dec 2026

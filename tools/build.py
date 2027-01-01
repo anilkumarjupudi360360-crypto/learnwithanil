@@ -4549,7 +4549,8 @@ def FAQ_KBF(total, npapers):
       ('Is Forest Guard the same as Beat Forester?',
        'Yes. The Forest Department notifies the post as Gasthu Aranya Palaka (Beat Forester); the recruitment rules call it Aranya Rakshak (Forest Guard).'),
       ('Is there a Karnataka Beat Forester mock test?',
-       'Yes. Each paper can be taken as a full 2-hour mock test, and the subject-wise tests take all previous questions of one subject. Answers and explanations '
+       'Yes. The Vanasiri KFD series has 3 full-length mock tests of 100 new questions in 2 hours, in English and Kannada, with an explanation for every answer. '
+       'Each previous paper can also be taken as a full 2-hour mock test, and the subject-wise tests take all previous questions of one subject. Answers and explanations '
        'open with the ₹149 All-in-One Pass, which covers every exam on the site.'),
       ('Do I need to register?',
        'Only once, and it is free. Before your first quiz or test you enter your name, phone, email and district one time; after that one ₹149 '
@@ -15688,6 +15689,26 @@ MOCK_PACKS = {
                                       ('his', 'History & Culture', ['his']), ('apt', 'Mental Ability & Arithmetic', ['apt']),
                                       ('cur', 'Current Affairs', ['cur']), ('eco', 'Economy', ['eco']),
                                       ('pol', 'Indian Constitution & Polity', ['pol'])])
+                          for i in range(1, 4)]),
+  # Anil, 1 Jan 2027: "pls do it as early as possible" (a student asked for full-length Beat Forester mocks in English with explanations). Name "Vanasiri KFD"
+  # (ವನಸಿರಿ, wealth of the forest). Written exam pattern: 100 questions, 100 marks, 2 hours, 0.25 negative: Mathematics 40 + GK 60. GK mix = the average of the
+  # 2021 and 2025 papers (private source, not in this repository). Sealed files: src/kfd-beat-forester-mocks/.
+  'kfd-beat-forester': dict(id='bk-kbfmk', name='Vanasiri KFD', price=149, src='kfd-beat-forester-mocks', dir='kfd-beat-forester', langs='English &amp; Kannada',
+                   title='Vanasiri KFD – Karnataka Beat Forester (Forest Guard) Mock Test Series',
+                   summary='3 full-length Karnataka Beat Forester mock tests in the pattern of the written exam, 100 questions in 2 hours each, in English '
+                           'and Kannada, with an explanation for every answer. Every subject can also be taken on its own as a sectional test.',
+                   about=['The questions are new, at II PUC level, on the topics of the 2026 notification and the Forest Department papers of 2025 and 2021. '
+                          'Where a question is on the same topic as a previous-year question, the explanation names it. Practise the real papers on the '
+                          'previous-papers page.',
+                          'Each mock: Mathematics 40 (algebra, calculus, matrices and vectors, geometry and trigonometry, probability, arithmetic, reasoning) and '
+                          'General Knowledge 60 (Environment, Forests & Wildlife 15, General Science 13, History & Culture 10, Indian Polity 8, Geography 7, '
+                          'Current Affairs & Sports 4, Economy 3): 100 questions, 100 marks, 2 hours, as in the real exam (where a wrong answer costs 0.25 marks).',
+                          'Every question and every explanation is in English and Kannada. Your score, accuracy and topic-wise analysis come after '
+                          'each mock.'],
+                   mocks=[dict(id=f'bk-kbfmk-{i}', name=f'Mock {i}', qn=100, mins=120, live=(i <= 3),   # Mocks 1-3 on 1 Jan 2027
+                               parts=[('mat', 'Mathematics', ['mat']), ('env', 'Environment, Forests & Wildlife', ['env']),
+                                      ('his', 'History & Culture', ['his']), ('geo', 'Geography', ['geo']), ('pol', 'Indian Polity', ['pol']),
+                                      ('eco', 'Economy', ['eco']), ('sci', 'General Science', ['sci']), ('cur', 'Current Affairs & Sports', ['cur'])])
                           for i in range(1, 4)]),
   # Anil, 22 Nov 2026: "add 2 more mock test series in maharastar exam ...based on pyqs" -> Mocks 2 and 3, every question built on an MPSC PYQ
   # (writer + blind-checker helper agents; private source /home/claude/mgc/w, tools/merge.py).
