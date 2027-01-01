@@ -14,3 +14,6 @@ without its sources:
 
 Paths assume the decrypted books in /home/claude/lwa-books/paid/orig-<id>.pdf (keys from the Passes sheet keys tab)
 and the scripts in /home/claude/covers/tools. The Mental Ability book (ma-en) was held back by Anil on 22 Nov 2026.
+
+## QR codes in every PDF (Anil, 1 Jan 2027: "now onwards pls add qr codes to the pdf uploaded to website")
+Every PDF put on the site (paid books, free samples, guides) carries QR codes: on the cover (free PYQ practice page of the exam), on the contents/front page (the book's own /study-material/<slug>.html page) and at the start of every chapter. See /home/claude/mechbk/render.py qr_svg() for the pattern. Check one decodes before publishing.

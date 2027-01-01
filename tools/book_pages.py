@@ -38,6 +38,9 @@ SLUGS = {
     'aeesfm-en': 'som-engineering-mechanics-fluid-mechanics-appsc-aee-paper-2-book',   # 22 Dec 2026
     'strciv-en': 'structural-analysis-rcc-steel-appsc-aee-paper-3-civil-book',   # 22 Dec 2026
     'geociv-en': 'geotechnical-transportation-surveying-appsc-aee-paper-3-civil-book',   # 22 Dec 2026
+    'thmmech-en': 'thermal-engineering-fluid-machinery-appsc-aee-paper-3-mechanical-book',   # 1 Jan 2027
+    'desmech-en': 'theory-of-machines-machine-design-appsc-aee-paper-3-mechanical-book',   # 1 Jan 2027
+    'prodmech-en': 'manufacturing-metrology-industrial-engineering-appsc-aee-paper-3-mechanical-book',   # 1 Jan 2027
     'watciv-en': 'water-resources-environmental-construction-appsc-aee-paper-3-civil-book',   # 22 Dec 2026
     'fslcs-en': 'tg-fsl-computers-forensic-science-book',   # 22 Dec 2026
     'nbca-en': 'nabard-grade-a-current-affairs-2026-book',   # 23 Dec 2026

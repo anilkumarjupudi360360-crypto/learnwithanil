@@ -2593,6 +2593,128 @@
   "free": "/LearnWithAnil-APPSC-AEE-Paper-3-Civil-Water-Resources-Environmental-Construction-Free-Sample.pdf"
  },
  {
+  "id": "thmmech-en",
+  "lang": "en",
+  "vol": null,
+  "medium": "English Medium",
+  "medium_en": "English Medium",
+  "price": 45,
+  "buy": "",
+  "exams": [
+   "appsc-aee"
+  ],
+  "series": "APPSC AEE · Paper III Mechanical · Book 1 of 3",
+  "subject": "Thermal Engineering & Fluid Machinery",
+  "title": "Thermal Engineering & Fluid Machinery for APPSC AEE Paper III (Mechanical)",
+  "title_en": "Thermal Engineering & Fluid Machinery for APPSC AEE Paper III (Mechanical)",
+  "subtitle": "Book 1 of the Paper III Mechanical set, explained topic by topic in 6 chapters: thermodynamics, steam and gas power plants, IC engines, refrigeration and air conditioning, heat transfer, and hydraulic turbines, pumps and compressors; with formula tables, 40 solved numericals, 124 official APPSC AEE 2023 and 2019 Paper III Mechanical questions with the final key, 72 practice MCQs, 143 statement points and 59 common traps.",
+  "product": "Thermal Engineering & Fluid Machinery for APPSC AEE Paper III Mechanical, 2026-27 (English Medium)",
+  "pages": 93,
+  "chapters": [
+   "Thermodynamics: Laws, Properties, Entropy and Cycles",
+   "Steam, Power Plants, Steam and Gas Turbines",
+   "IC Engines",
+   "Refrigeration and Air Conditioning",
+   "Heat Transfer: Conduction, Convection, Radiation, Heat Exchangers",
+   "Fluid Machinery: Turbines, Pumps, Compressors and Models"
+  ],
+  "pyqs": 124,
+  "syllabus": "APPSC Assistant Executive Engineer · Paper III Mechanical Engineering (150 questions, English only)",
+  "badge": "APPSC AEE",
+  "subject_label": "Thermal Engineering & Fluid Machinery",
+  "chapters_label": "6 chapters · every topic explained, then formula tables · 40 solved numericals · all 124 APPSC AEE 2023 and 2019 Paper III Mechanical questions of these topics with the final key · 72 practice MCQs · 143 statement points and 59 \"spot the wrong statement\" traps",
+  "product_en": "Thermal Engineering & Fluid Machinery for APPSC AEE Paper III Mechanical, 2026-27 (English Medium)",
+  "cover": "notes-thmmech-en-cover.jpg",
+  "samples": [
+   "notes-thmmech-en-p1.jpg",
+   "notes-thmmech-en-p2.jpg"
+  ],
+  "free": "/LearnWithAnil-APPSC-AEE-Paper-3-Mechanical-Thermal-Engineering-Free-Sample.pdf"
+ },
+ {
+  "id": "desmech-en",
+  "lang": "en",
+  "vol": null,
+  "medium": "English Medium",
+  "medium_en": "English Medium",
+  "price": 45,
+  "buy": "",
+  "exams": [
+   "appsc-aee"
+  ],
+  "series": "APPSC AEE · Paper III Mechanical · Book 2 of 3",
+  "subject": "Theory of Machines, Machine Design, Drawing & Maths",
+  "title": "Theory of Machines, Machine Design, Drawing & Maths for APPSC AEE Paper III (Mechanical)",
+  "title_en": "Theory of Machines, Machine Design, Drawing & Maths for APPSC AEE Paper III (Mechanical)",
+  "subtitle": "Book 2 of the Paper III Mechanical set, explained topic by topic in 8 chapters: mechanisms, cams, belts, brakes, gears and gear trains, flywheels, governors, balancing and vibrations, machine design (failure theories, fatigue, joints, shafts, keys, bearings, gears, springs), engineering drawing and CAD, and numerical methods; with formula tables, 53 solved numericals, 68 official APPSC AEE 2023 and 2019 Paper III Mechanical questions with the final key, 92 practice MCQs, 186 statement points and 73 common traps.",
+  "product": "Theory of Machines, Machine Design, Drawing & Maths for APPSC AEE Paper III Mechanical, 2026-27 (English Medium)",
+  "pages": 88,
+  "chapters": [
+   "Mechanisms, Kinematics and Dynamics of Machines",
+   "Cams, Belts, Ropes, Brakes and Clutches",
+   "Gears and Gear Trains",
+   "Flywheels, Governors, Balancing and Vibrations",
+   "Design Basics, Failure Theories, Fatigue, Joints, Shafts and Keys",
+   "Design of Bearings, Gears and Springs",
+   "Engineering Drawing, Limits & Fits and CAD",
+   "Numerical Methods, Engineering Mathematics and Programming"
+  ],
+  "pyqs": 68,
+  "syllabus": "APPSC Assistant Executive Engineer · Paper III Mechanical Engineering (150 questions, English only)",
+  "badge": "APPSC AEE",
+  "subject_label": "Theory of Machines, Machine Design, Drawing & Maths",
+  "chapters_label": "8 chapters · every topic explained, then formula tables · 53 solved numericals · all 68 APPSC AEE 2023 and 2019 Paper III Mechanical questions of these topics with the final key · 92 practice MCQs · 186 statement points and 73 \"spot the wrong statement\" traps",
+  "product_en": "Theory of Machines, Machine Design, Drawing & Maths for APPSC AEE Paper III Mechanical, 2026-27 (English Medium)",
+  "cover": "notes-desmech-en-cover.jpg",
+  "samples": [
+   "notes-desmech-en-p1.jpg",
+   "notes-desmech-en-p2.jpg"
+  ],
+  "free": "/LearnWithAnil-APPSC-AEE-Paper-3-Mechanical-Machines-Design-Free-Sample.pdf"
+ },
+ {
+  "id": "prodmech-en",
+  "lang": "en",
+  "vol": null,
+  "medium": "English Medium",
+  "medium_en": "English Medium",
+  "price": 45,
+  "buy": "",
+  "exams": [
+   "appsc-aee"
+  ],
+  "series": "APPSC AEE · Paper III Mechanical · Book 3 of 3",
+  "subject": "Manufacturing, Materials, Metrology & Industrial Engineering",
+  "title": "Manufacturing, Materials, Metrology & Industrial Engineering for APPSC AEE Paper III (Mechanical)",
+  "title_en": "Manufacturing, Materials, Metrology & Industrial Engineering for APPSC AEE Paper III (Mechanical)",
+  "subtitle": "Book 3 of the Paper III Mechanical set, explained topic by topic in 9 chapters: engineering materials and heat treatment, casting, forming, welding, machining, non-traditional machining and CNC, metrology, production planning and control, work study, quality and operations research; with formula tables, 55 solved numericals, 105 official APPSC AEE 2023 and 2019 Paper III Mechanical questions with the final key, 106 practice MCQs, 207 statement points and 85 common traps.",
+  "product": "Manufacturing, Materials, Metrology & Industrial Engineering for APPSC AEE Paper III Mechanical, 2026-27 (English Medium)",
+  "pages": 99,
+  "chapters": [
+   "Engineering Materials and Heat Treatment",
+   "Casting",
+   "Metal Forming",
+   "Welding and Joining",
+   "Machining and Machine Tools",
+   "Non-traditional Machining, CNC and Automation",
+   "Metrology and Inspection",
+   "Production Planning & Control, Work Study and Quality",
+   "Operations Research"
+  ],
+  "pyqs": 105,
+  "syllabus": "APPSC Assistant Executive Engineer · Paper III Mechanical Engineering (150 questions, English only)",
+  "badge": "APPSC AEE",
+  "subject_label": "Manufacturing, Materials, Metrology & Industrial Engineering",
+  "chapters_label": "9 chapters · every topic explained, then formula tables · 55 solved numericals · all 105 APPSC AEE 2023 and 2019 Paper III Mechanical questions of these topics with the final key · 106 practice MCQs · 207 statement points and 85 \"spot the wrong statement\" traps",
+  "product_en": "Manufacturing, Materials, Metrology & Industrial Engineering for APPSC AEE Paper III Mechanical, 2026-27 (English Medium)",
+  "cover": "notes-prodmech-en-cover.jpg",
+  "samples": [
+   "notes-prodmech-en-p1.jpg",
+   "notes-prodmech-en-p2.jpg"
+  ],
+  "free": "/LearnWithAnil-APPSC-AEE-Paper-3-Mechanical-Manufacturing-IE-Free-Sample.pdf"
+ },
+ {
   "id": "kaosoil-en",
   "lang": "en",
   "vol": null,

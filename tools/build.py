@@ -8225,8 +8225,8 @@ def exam_confs():
                        "columns; fluid properties and statics; kinematics, Bernoulli and flow measurement; pipe flow, boundary layer, model laws and open channels; and turbines "
                        "and pumps. Each chapter has the standard results and special cases in tables, solved numericals, an APPSC trap, every usable APPSC AEE Paper II "
                        "question of 2023 and 2026 with the final-key answer, ten practice MCQs and a quick-revision box."),
-           notes_line="4 explained books: Paper II (SOM, Engineering Mechanics & Fluid Mechanics) and Paper III Civil in 3 books (Structures, RCC & Steel; Geotechnical, Transportation & Surveying; Water Resources, Environmental & Construction).",
-           notes_tile="4 Learn with Anil books for Paper II and Paper III Civil, every topic explained, with all usable APPSC AEE questions solved and practice MCQs.",
+           notes_line="7 explained books: Paper II (SOM, Engineering Mechanics & Fluid Mechanics), Paper III Civil in 3 books (Structures, RCC & Steel; Geotechnical, Transportation & Surveying; Water Resources, Environmental & Construction) and Paper III Mechanical in 3 books (Thermal Engineering & Fluid Machinery; Theory of Machines, Machine Design, Drawing & Maths; Manufacturing, Materials, Metrology & Industrial Engineering).",   # Mechanical set added 1 Jan 2027
+           notes_tile="7 Learn with Anil books for Paper II, Paper III Civil and Paper III Mechanical, every topic explained, with all usable APPSC AEE questions solved and practice MCQs.",
            te_name='ఏపీపీఎస్సీ అసిస్టెంట్ ఎగ్జిక్యూటివ్ ఇంజనీర్ (AEE)', te_paper='రాత పరీక్ష', subj_te=AEXE_SUBJ_TE,
            title='APPSC AEE Previous Question Papers with Answers – Assistant Executive Engineer 2026, 2023 & 2019 Civil, Mechanical, Electrical | Learn with Anil',
            h1='APPSC Assistant Executive Engineer (AEE) previous question papers <em>with answers.</em>',
