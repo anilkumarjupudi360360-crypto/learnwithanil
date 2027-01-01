@@ -33,6 +33,7 @@ SLUGS = {
     'eohp-en': 'hindu-philosophy-temple-system-appsc-eo-grade-3-book',
     'eohp-te': 'hindu-philosophy-temple-system-appsc-eo-grade-3-book-telugu',
     'eogs-en': 'general-studies-short-notes-appsc-eo-grade-3-paper-1-book',   # 20 Dec 2026
+    'fbogs-en': 'general-studies-current-affairs-appsc-forest-beat-officer-book',   # 1 Jan 2027
     'aeegs-en': 'general-studies-mental-ability-appsc-aee-paper-1-book',   # 31 Dec 2026
     'eoca-en': 'current-affairs-2026-appsc-eo-grade-3-book',   # 20 Dec 2026
     'frogf-en': 'indian-forestry-short-notes-appsc-fro-general-forestry-book',   # 22 Dec 2026
