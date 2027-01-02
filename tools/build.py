@@ -15542,7 +15542,7 @@ MOCK_PACKS = {
                           'MSPs, the 2026 monsoon and NABARD\'s own work. Every puzzle is checked by computer to have exactly one solution, and answers are spread evenly over A–E.',
                           'Your score, accuracy and topic-wise analysis come after each mock. In the real exam a quarter of a mark is cut for a wrong answer, and there are '
                           'cut-offs in every section, so practise skipping blind guesses.'],
-                   mocks=[dict(id=f'bk-nbmk-{i}', name=f'Mock {i}', qn=200, mins=120, live=(i <= 2),   # Mocks 1-2 on 23 Dec 2026 (Anil: "add to both": Mock 2 and Hindi)
+                   mocks=[dict(id=f'bk-nbmk-{i}', name=f'Mock {i}', qn=200, mins=120, live=(i <= 10),   # Mocks 1-2 on 23 Dec 2026 (Anil: "add to both": Mock 2 and Hindi), Mocks 3-10 on 2 Jan 2027
                                parts=[('rea', 'Reasoning', ['rea']), ('eng', 'English Language', ['eng']), ('cmp', 'Computer Knowledge', ['cmp']),
                                       ('qa', 'Quantitative Aptitude', ['qa']), ('dm', 'Decision Making', ['dm']), ('ga', 'General Awareness', ['ga']),
                                       ('esi', 'Economic & Social Issues', ['esi']), ('ard', 'Agriculture & Rural Development', ['ard'])])

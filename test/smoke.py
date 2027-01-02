@@ -523,6 +523,8 @@ async def main():
             if not any(f.startswith(f'bk-kspcmk-{_n}-') and f.endswith('.bin') for f in os.listdir(os.path.join(SITE, 'karnataka-police-constable', 'mk'))): errors.append(f'karnataka-police-constable/mk: sealed bk-kspcmk-{_n} missing')
         kbf = open(os.path.join(SITE, 'kfd-beat-forester', 'mock-test.html'), encoding='utf-8').read()   # Vanasiri KFD (Karnataka Beat Forester), Mocks 1-3 live since 1 Jan 2027, 4-10 since 2 Jan 2027
         if 'Vanasiri KFD' not in kbf or '?buy=mock' in kbf: errors.append('kfd-beat-forester/mock-test.html: should show the Vanasiri KFD series in the All-in-One Pass')
+        for _n in range(1, 11):   # Grameen Grade A (NABARD) Mocks 1-10 live
+            if not any(f.startswith(f'bk-nbmk-{_n}-') and f.endswith('.bin') for f in os.listdir(os.path.join(SITE, 'nabard-grade-a', 'mk'))): errors.append(f'nabard-grade-a/mk: sealed bk-nbmk-{_n} missing')
         for _n in range(1, 11):   # Vanasiri KFD Mocks 1-10 live
             if not any(f.startswith(f'bk-kbfmk-{_n}-') and f.endswith('.bin') for f in os.listdir(os.path.join(SITE, 'kfd-beat-forester', 'mk'))): errors.append(f'kfd-beat-forester/mk: sealed bk-kbfmk-{_n} missing')
         for _n in (1, 2, 3):   # Pariksha Lab Mocks 1-3 live (Mocks 2-3 since 22 Nov 2026)
