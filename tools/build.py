@@ -15441,7 +15441,7 @@ MOCK_PACKS = {
                         'blood relations, directions, coding), five options per question.',
                         'The full mock runs on one 60-minute timer; take a section on its own for the real 20-minute section limit. Quantitative Aptitude and Reasoning '
                         'are in English and Hindi with explanations in both; English Language is in English only, as in the real exam.'],
-                 mocks=[dict(id=f'bk-sbipo-{i}', name=f'Mock {i}', qn=100, mins=60, live=(i == 1), pmins={'eng': 20, 'qa': 20, 'rea': 20},
+                 mocks=[dict(id=f'bk-sbipo-{i}', name=f'Mock {i}', qn=100, mins=60, live=(i <= 9), pmins={'eng': 20, 'qa': 20, 'rea': 20},
                              parts=[('eng', 'English Language', ['eng']), ('qa', 'Quantitative Aptitude', ['qa']), ('rea', 'Reasoning Ability', ['rea'])])
                         for i in range(1, 11)]),
   'ibps-so': dict(id='bk-ibpsso', name='IBPS SO Prelims', price=149, src='ibps-so-mocks', dir='ibps-so', langs='English &amp; Hindi',
@@ -16636,6 +16636,8 @@ def live_text(mk):
         allg = list(dict.fromkeys(m.get('group', m['name']) for m in mk['mocks'] if not m.get('extra')))
         if len(on) == len(allg): return mk.get('live_note') or f'All {len(on)} mocks are available now'
         names = on[0] if len(on) == 1 else ', '.join(on[:-1]) + ' and ' + on[-1]
+        rest = [x for x in allg if x not in on and x + ' (free)' not in on]
+        if len(rest) == 1: return f'{names} are available now; {rest[0]} is coming soon (included in the price)'
         return f'{names} {"is" if len(on) == 1 else "are"} available now; the other {len(allg) - len(on)} mocks are coming soon (included in the price)'
     a, n = mk['live'], mk['n']
     if a >= n: return f'All {n} mocks are available now'
