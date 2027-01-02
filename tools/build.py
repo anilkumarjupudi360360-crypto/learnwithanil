@@ -15102,7 +15102,7 @@ UKM_LIVE = 10   # UKPSC Lower PCS mocks released (Mocks 5-8 on 4 Dec 2026, Mocks
 EO_LIVE = 10   # APPSC EO Grade-III mocks released (each = Paper I + Paper II); Mocks 5-10 (new PYQ-based questions, 100-200-word explanations) on 20 Dec 2026
 LIVE_IBPS_MAINS = 2
 LIVE_TET = 1   # Guru TET Mock 1 (Paper I, Paper II M&S, Paper II Social) on 26 Dec 2026
-LIVE_PCM = 6   # Mission Khaki Mains - Constable Tests 1-2 on 23 Dec, Test 3 on 26 Dec, Tests 4-6 on 28 Dec 2026
+LIVE_PCM = 8   # Mission Khaki Mains - Constable Tests 1-2 on 23 Dec, Test 3 on 26 Dec, Tests 4-6 on 28 Dec 2026, Tests 7-8 on 2 Jan 2027
 MOCK_PACKS = {
   # Mission Khaki (SI): Prelims mocks mk-si-1..11 (released 27 Oct - 25 Nov 2026, Mock 1 free for registered students: Anil, 28 Oct 2026; FREE_MOCKS in
   # the payments script). Anil, 2 Dec 2026: "start TGPSC mains and add one exam", "i mean TGPSC SI mains" -> Mission Khaki Mains (his pick, over Ramappa
