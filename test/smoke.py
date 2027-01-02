@@ -555,10 +555,11 @@ async def main():
         if 'Nallamala FRO' not in fro or '?buy=mock' in fro: errors.append('appsc-forest-range-officer/mock-test.html: should show the Nallamala FRO series in the All-in-One Pass')
         for _m in ('bk-nlmk-1a', 'bk-nlmk-1b'):
             if not any(f.startswith(_m + '-') and f.endswith('.bin') for f in os.listdir(os.path.join(SITE, 'appsc-forest-range-officer', 'mk'))): errors.append(f'appsc-forest-range-officer/mk: sealed {_m} missing')
-        for _d, _nm, _ids in (('upsc-cds', 'Shaurya CDS', ('bk-srcds-1a', 'bk-srcds-1b', 'bk-srcds-1c')), ('upsc-nda', 'Parakram NDA', ('bk-prnda-1a', 'bk-prnda-1b'))):   # live since 27 Nov 2026
+        for _d, _nm, _ids in (('upsc-cds', 'Shaurya CDS', tuple(f'bk-srcds-{i}{x}' for i in (1, 2, 3, 4) for x in 'abc')), ('upsc-nda', 'Parakram NDA', tuple(f'bk-prnda-{i}{x}' for i in (1, 2) for x in 'ab'))):   # Mock 1 live since 27 Nov 2026; NDA Mock 2, CDS Mocks 3 and 4 since 2 Jan 2027
             _t = open(os.path.join(SITE, _d, 'mock-test.html'), encoding='utf-8').read()
             if _nm not in _t or '?buy=mock' in _t: errors.append(f'{_d}/mock-test.html: should show the {_nm} series in the All-in-One Pass')
             for _m in _ids:
+                if f'?mock={_m}' not in _t: errors.append(f'{_d}/mock-test.html: no link to {_m}')
                 if not any(f.startswith(_m + '-') and f.endswith('.bin') for f in os.listdir(os.path.join(SITE, _d, 'mk'))): errors.append(f'{_d}/mk: sealed {_m} missing')
         _t = open(os.path.join(SITE, 'tgpsc-endowment-officer', 'mock-test.html'), encoding='utf-8').read()   # Devadaya EO (Telangana Endowment EO), mock-only, live since 22 Dec 2026
         if 'Devadaya EO' not in _t: errors.append('tgpsc-endowment-officer/mock-test.html: should show the Devadaya EO series')

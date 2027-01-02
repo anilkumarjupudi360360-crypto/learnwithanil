@@ -16027,7 +16027,7 @@ MOCK_PACKS = {
                     summary='10 full-length UPSC CDS mock tests, each with the three papers of the exam: English (120 questions), General Knowledge '
                             '(120) and Elementary Mathematics (100), 2 hours each, with an explanation for every answer. Each part can also be taken '
                             'on its own as a sectional test.',
-                    about=['Built on UPSC\'s own CDS papers (2023 to 2025, on the previous-papers page in the same pass): every question is new, but '
+                    about=['Built on UPSC\'s own CDS papers (2023 to 2026, on the previous-papers page in the same pass): every question is new, but '
                            'each one tests the same topic in the same style as a question UPSC has asked, and its explanation names that question.',
                            'The papers follow UPSC\'s order and mix: English with synonyms, idioms, spotting errors, sentence ordering, cloze and '
                            'comprehension; General Knowledge with history, geography, polity, economy, science and current affairs including defence; '
@@ -16036,12 +16036,12 @@ MOCK_PACKS = {
                            'A wrong answer costs one-third of the marks in the real exam, so practise skipping blind guesses. Your score, accuracy '
                            'and topic-wise analysis come after each paper.'],
                     mocks=[m for i in range(1, 11) for m in (
-                        dict(id=f'bk-srcds-{i}a', name=f'Mock {i} · English', group=f'Mock {i}', qn=120, mins=120, live=(i <= 2),   # Mock 1 on 27 Nov 2026; Mock 2 on 28 Dec 2026 (private source /home/claude/mk2)
+                        dict(id=f'bk-srcds-{i}a', name=f'Mock {i} · English', group=f'Mock {i}', qn=120, mins=120, live=(i <= 4),   # Mock 1 on 27 Nov 2026; Mock 2 on 28 Dec 2026 (private source /home/claude/mk2); Mocks 3 and 4 on 2 Jan 2027
                              parts=[('eng', 'English', ['eng'])]),
-                        dict(id=f'bk-srcds-{i}b', name=f'Mock {i} · General Knowledge', group=f'Mock {i}', qn=120, mins=120, live=(i <= 2),
+                        dict(id=f'bk-srcds-{i}b', name=f'Mock {i} · General Knowledge', group=f'Mock {i}', qn=120, mins=120, live=(i <= 4),
                              parts=[('hg', 'History & Geography', ['his', 'geo']), ('pe', 'Polity & Economy', ['pol', 'eco']),
                                     ('sci', 'General Science', ['sci']), ('cur', 'Current Affairs & Defence', ['cur'])]),
-                        dict(id=f'bk-srcds-{i}c', name=f'Mock {i} · Elementary Mathematics', group=f'Mock {i}', qn=100, mins=120, live=(i <= 2),
+                        dict(id=f'bk-srcds-{i}c', name=f'Mock {i} · Elementary Mathematics', group=f'Mock {i}', qn=100, mins=120, live=(i <= 4),
                              parts=[('ari', 'Arithmetic & Statistics', ['ari', 'sts']), ('alg', 'Algebra', ['alg']),
                                     ('gmt', 'Geometry, Mensuration & Trigonometry', ['gm', 'trg'])]))]),
   'upsc-nda': dict(id='bk-prnda', name='Parakram NDA', price=149, src='upsc-nda-mocks', dir='upsc-nda', langs='English',
@@ -16049,7 +16049,7 @@ MOCK_PACKS = {
                     summary='10 full-length UPSC NDA & NA mock tests, each with both papers of the exam: Mathematics (120 questions) and the General '
                             'Ability Test (150 questions: English 50, General Knowledge 100), 2½ hours each, with an explanation for every answer. '
                             'Each part can also be taken on its own as a sectional test.',
-                    about=['Built on UPSC\'s own NDA papers (2023 to 2025, on the previous-papers page in the same pass): every question is new, but '
+                    about=['Built on UPSC\'s own NDA papers (2023 to 2026, on the previous-papers page in the same pass): every question is new, but '
                            'each one tests the same topic in the same style as a question UPSC has asked, and its explanation names that question; '
                            'every maths answer is worked out step by step.',
                            'Mathematics follows UPSC\'s order: algebra, matrices and determinants, trigonometry, analytical geometry, calculus, '
@@ -16058,10 +16058,10 @@ MOCK_PACKS = {
                            'A wrong answer costs one-third of the marks in the real exam, so practise skipping blind guesses. Your score, accuracy '
                            'and topic-wise analysis come after each paper.'],
                     mocks=[m for i in range(1, 11) for m in (
-                        dict(id=f'bk-prnda-{i}a', name=f'Mock {i} · Mathematics', group=f'Mock {i}', qn=120, mins=150, live=(i == 1),   # Mock 1 on 27 Nov 2026
+                        dict(id=f'bk-prnda-{i}a', name=f'Mock {i} · Mathematics', group=f'Mock {i}', qn=120, mins=150, live=(i <= 2),   # Mock 1 on 27 Nov 2026; Mock 2 on 2 Jan 2027
                              parts=[('alg', 'Algebra, Matrices & Trigonometry', ['alg', 'mat', 'trg']), ('cal', 'Analytical Geometry & Calculus', ['ag', 'cal']),
                                     ('vsp', 'Vectors, Statistics & Probability', ['vec', 'sp'])]),
-                        dict(id=f'bk-prnda-{i}b', name=f'Mock {i} · General Ability Test', group=f'Mock {i}', qn=150, mins=150, live=(i == 1),
+                        dict(id=f'bk-prnda-{i}b', name=f'Mock {i} · General Ability Test', group=f'Mock {i}', qn=150, mins=150, live=(i <= 2),
                              parts=[('eng', 'Part A · English', ['eng']), ('sci', 'Physics, Chemistry & Biology', ['phy', 'chm', 'bio']),
                                     ('sst', 'History, Geography, Polity & Current Events', ['his', 'geo', 'pol', 'cur'])]))]),
   # Anil, 22 Nov 2026: "pls start mock test series for gujarat exam...and 2 tests". Chose the name "Girnar CCE", new questions on GSSSB's
