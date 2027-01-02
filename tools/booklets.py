@@ -116,9 +116,9 @@ MOCK_NOTE_ID = {   # single mocks built differently from the rest of their serie
                    'Constable Final Written Exams; the explanation names that previous question)',
     'bk-mkm-2-p3': 'New questions written by Learn with Anil, each modelled on a real TGPRB/TSLPRB question (SI Prelims 2026 and 2022 first, then the '
                    'SI Final Written Exam 2023 Paper III; the explanation names that previous question)',
-    # Mission Khaki Mains Tests 5-7 (28 Dec 2026)
+    # Mission Khaki Mains Tests 5-7 (28 Dec 2026) and 8-10 (2 Jan 2027)
     **{f'bk-mkm-{i}-p{p}': 'New questions written by Learn with Anil, modelled on real TSLPRB questions (SI and Constable Prelims and Final Written '
-                           'Exams, 2016–2023; the explanation names the previous question)' for i in (5, 6, 7) for p in (3, 4)},
+                           'Exams, 2016–2023; the explanation names the previous question)' for i in range(5, 11) for p in (3, 4)},
     # Jaladhara CSE (HMWSSB Paper 2 Computer Science & IT, 14 Dec 2026): every question built on TSPSC's 2015 CS & IT paper
     **{f'bk-hmcs-{i}': 'New questions written by Learn with Anil, each built on a question TSPSC asked in the HMWSSB Manager 2015 Paper 2 '
                        'Computer Science & IT (the explanation names that previous question), in the subject mix of the real paper' for i in range(1, 6)},

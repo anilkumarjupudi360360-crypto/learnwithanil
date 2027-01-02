@@ -3205,6 +3205,22 @@
   }
  },
  "ts-police-si": {
+  "mkm10p3": {
+   "bytes": 1592158,
+   "file": "ts-police-si-mkm10p3-fca7e6ecfc.bin",
+   "key": "bk-ts-police-si-mkm10p3",
+   "mock": "bk-mkm-10-p3",
+   "name": "LearnWithAnil-Mission-Khaki-Mains-Test-10-Paper-III-Arithmetic-Reasoning-Mock-Test.pdf",
+   "pages": 84
+  },
+  "mkm10p4": {
+   "bytes": 1862361,
+   "file": "ts-police-si-mkm10p4-c90674470d.bin",
+   "key": "bk-ts-police-si-mkm10p4",
+   "mock": "bk-mkm-10-p4",
+   "name": "LearnWithAnil-Mission-Khaki-Mains-Test-10-Paper-IV-General-Studies-Mock-Test.pdf",
+   "pages": 83
+  },
   "mkm1p3": {
    "bytes": 1732110,
    "file": "ts-police-si-mkm1p3-c4559a6007.bin",
@@ -3316,6 +3332,38 @@
    "mock": "bk-mkm-7-p4",
    "name": "LearnWithAnil-Mission-Khaki-Mains-Test-7-Paper-IV-General-Studies-Mock-Test.pdf",
    "pages": 85
+  },
+  "mkm8p3": {
+   "bytes": 1619399,
+   "file": "ts-police-si-mkm8p3-ae96706385.bin",
+   "key": "bk-ts-police-si-mkm8p3",
+   "mock": "bk-mkm-8-p3",
+   "name": "LearnWithAnil-Mission-Khaki-Mains-Test-8-Paper-III-Arithmetic-Reasoning-Mock-Test.pdf",
+   "pages": 85
+  },
+  "mkm8p4": {
+   "bytes": 1864291,
+   "file": "ts-police-si-mkm8p4-e5a19ed3fa.bin",
+   "key": "bk-ts-police-si-mkm8p4",
+   "mock": "bk-mkm-8-p4",
+   "name": "LearnWithAnil-Mission-Khaki-Mains-Test-8-Paper-IV-General-Studies-Mock-Test.pdf",
+   "pages": 86
+  },
+  "mkm9p3": {
+   "bytes": 1613581,
+   "file": "ts-police-si-mkm9p3-3726576fa6.bin",
+   "key": "bk-ts-police-si-mkm9p3",
+   "mock": "bk-mkm-9-p3",
+   "name": "LearnWithAnil-Mission-Khaki-Mains-Test-9-Paper-III-Arithmetic-Reasoning-Mock-Test.pdf",
+   "pages": 84
+  },
+  "mkm9p4": {
+   "bytes": 1841656,
+   "file": "ts-police-si-mkm9p4-db4cccbf1e.bin",
+   "key": "bk-ts-police-si-mkm9p4",
+   "mock": "bk-mkm-9-p4",
+   "name": "LearnWithAnil-Mission-Khaki-Mains-Test-9-Paper-IV-General-Studies-Mock-Test.pdf",
+   "pages": 83
   },
   "mksi1": {
    "bytes": 922277,
