@@ -15149,7 +15149,7 @@ MOCK_PACKS = {
                         'Mathematics 20 and Part D English 20: 80 questions, 160 marks, 60 minutes, with ¼ mark cut for a wrong answer, as in the real exam.',
                         'Parts A–C are in English and Hindi, with explanations in both; Part D is in English. Your score, accuracy and topic-wise analysis '
                         'come after each mock.'],
-                 mocks=[dict(id=f'bk-gdmk-{i}', name=f'Mock {i}', qn=80, mins=60, live=(i <= 5),   # Mock 1 sealed 5 Dec 2026; Mocks 2-5 on 23 Dec 2026 (Anil: "finish atleast half of the test series")
+                 mocks=[dict(id=f'bk-gdmk-{i}', name=f'Mock {i}', qn=80, mins=60, live=True,   # Mock 1 sealed 5 Dec 2026; Mocks 2-5 on 23 Dec 2026 (Anil: "finish atleast half of the test series"); Mocks 6-10 on 2 Jan 2027
                              parts=[('rea', 'General Intelligence & Reasoning', ['rea']), ('ga', 'General Knowledge & Awareness', ['ih', 'pol', 'geo', 'eco', 'sci', 'cur']),
                                     ('qa', 'Elementary Mathematics', ['qa']), ('eng', 'English', ['eng'])]) for i in range(1, 11)]),
   'rrb-ntpc': dict(id='bk-ntpcmk', name='Mission NTPC', price=149, src='rrb-ntpc-mocks', dir='rrb-ntpc', langs='English &amp; Hindi',
