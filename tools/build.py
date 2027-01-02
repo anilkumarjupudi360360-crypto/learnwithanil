@@ -4549,7 +4549,7 @@ def FAQ_KBF(total, npapers):
       ('Is Forest Guard the same as Beat Forester?',
        'Yes. The Forest Department notifies the post as Gasthu Aranya Palaka (Beat Forester); the recruitment rules call it Aranya Rakshak (Forest Guard).'),
       ('Is there a Karnataka Beat Forester mock test?',
-       'Yes. The Vanasiri KFD series has 10 full-length mock tests of 100 new questions in 2 hours, in English and Kannada, with an explanation for every answer: Mocks 1 to 3 are available now and Mocks 4 to 10 are coming soon. '
+       'Yes. The Vanasiri KFD series has 10 full-length mock tests of 100 new questions in 2 hours, in English and Kannada, with an explanation for every answer. All 10 are available now. '
        'Each previous paper can also be taken as a full 2-hour mock test, and the subject-wise tests take all previous questions of one subject. Answers and explanations '
        'open with the ₹149 All-in-One Pass, which covers every exam on the site.'),
       ('Do I need to register?',
@@ -15705,7 +15705,7 @@ MOCK_PACKS = {
                           'Current Affairs & Sports 4, Economy 3): 100 questions, 100 marks, 2 hours, as in the real exam (where a wrong answer costs 0.25 marks).',
                           'Every question and every explanation is in English and Kannada. Your score, accuracy and topic-wise analysis come after '
                           'each mock.'],
-                   mocks=[dict(id=f'bk-kbfmk-{i}', name=f'Mock {i}', qn=100, mins=120, live=(i <= 3),   # Mocks 1-3 on 1 Jan 2027; 10 in all (Anil, 1 Jan 2027: "only mock tests are 10 ... add later")
+                   mocks=[dict(id=f'bk-kbfmk-{i}', name=f'Mock {i}', qn=100, mins=120, live=(i <= 10),   # Mocks 1-3 on 1 Jan 2027, Mocks 4-10 on 2 Jan 2027; 10 in all (Anil, 1 Jan 2027: "only mock tests are 10 ... add later")
                                parts=[('mat', 'Mathematics', ['mat']), ('env', 'Environment, Forests & Wildlife', ['env']),
                                       ('his', 'History & Culture', ['his']), ('geo', 'Geography', ['geo']), ('pol', 'Indian Polity', ['pol']),
                                       ('eco', 'Economy', ['eco']), ('sci', 'General Science', ['sci']), ('cur', 'Current Affairs & Sports', ['cur'])])
