@@ -16036,12 +16036,12 @@ MOCK_PACKS = {
                            'A wrong answer costs one-third of the marks in the real exam, so practise skipping blind guesses. Your score, accuracy '
                            'and topic-wise analysis come after each paper.'],
                     mocks=[m for i in range(1, 11) for m in (
-                        dict(id=f'bk-srcds-{i}a', name=f'Mock {i} · English', group=f'Mock {i}', qn=120, mins=120, live=(i <= 6),   # Mock 1 on 27 Nov 2026; Mock 2 on 28 Dec 2026 (private source /home/claude/mk2); Mocks 3 to 6 on 2 Jan 2027
+                        dict(id=f'bk-srcds-{i}a', name=f'Mock {i} · English', group=f'Mock {i}', qn=120, mins=120, live=(i <= 10),   # Mock 1 on 27 Nov 2026; Mock 2 on 28 Dec 2026 (private source /home/claude/mk2); Mocks 3 to 10 on 2 Jan 2027, series complete
                              parts=[('eng', 'English', ['eng'])]),
-                        dict(id=f'bk-srcds-{i}b', name=f'Mock {i} · General Knowledge', group=f'Mock {i}', qn=120, mins=120, live=(i <= 6),
+                        dict(id=f'bk-srcds-{i}b', name=f'Mock {i} · General Knowledge', group=f'Mock {i}', qn=120, mins=120, live=(i <= 10),
                              parts=[('hg', 'History & Geography', ['his', 'geo']), ('pe', 'Polity & Economy', ['pol', 'eco']),
                                     ('sci', 'General Science', ['sci']), ('cur', 'Current Affairs & Defence', ['cur'])]),
-                        dict(id=f'bk-srcds-{i}c', name=f'Mock {i} · Elementary Mathematics', group=f'Mock {i}', qn=100, mins=120, live=(i <= 6),
+                        dict(id=f'bk-srcds-{i}c', name=f'Mock {i} · Elementary Mathematics', group=f'Mock {i}', qn=100, mins=120, live=(i <= 10),
                              parts=[('ari', 'Arithmetic & Statistics', ['ari', 'sts']), ('alg', 'Algebra', ['alg']),
                                     ('gmt', 'Geometry, Mensuration & Trigonometry', ['gm', 'trg'])]))]),
   'upsc-nda': dict(id='bk-prnda', name='Parakram NDA', price=149, src='upsc-nda-mocks', dir='upsc-nda', langs='English',
